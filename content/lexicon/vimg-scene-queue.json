@@ -277,12 +277,6 @@
    "why": "vision description-sentence sim 0.1804",
    "b": "46086649175"
   },
-  "clause#n": {
-   "at": "2026-10-24",
-   "tries": 4,
-   "why": "vision description-sentence sim 0.0577",
-   "b": "40088424311"
-  },
   "clone#v": {
    "at": "2026-11-28",
    "tries": 76,
@@ -571,12 +565,6 @@
    "why": "text: SO SS",
    "b": "45940252840"
   },
-  "edit access#n": {
-   "at": "2026-10-24",
-   "tries": 4,
-   "why": "vision: no (spreadsheet grid, edit access action); vision: text; clip-sentence sim 0.1935; vision description-sentence sim 0.1772",
-   "b": "40088424311"
-  },
   "editorial#n": {
    "at": "2026-11-27",
    "tries": 78,
@@ -775,12 +763,6 @@
    "why": "meaning check: no (Is the glass filled all the way to the top with wa)",
    "b": "46086649175"
   },
-  "future#n": {
-   "at": "2026-10-26",
-   "tries": 4,
-   "why": "clip-sentence sim 0.1617",
-   "b": "40276144478"
-  },
   "generalization#n": {
    "at": "2026-11-28",
    "tries": 76,
@@ -870,12 +852,6 @@
    "tries": 72,
    "why": "meaning check: no (Is there a large loss of red fluid from a wound?)",
    "b": "45940252840"
-  },
-  "here#adv": {
-   "at": "2026-10-24",
-   "tries": 4,
-   "why": "text: Wa; clip-sentence sim 0.189; vision description-sentence sim 0.0822",
-   "b": "40088424311"
   },
   "heritage#n": {
    "at": "2026-11-28",
@@ -1092,12 +1068,6 @@
    "tries": 18,
    "why": "vision: no (brown brain and spinal cord)",
    "b": "45940252840"
-  },
-  "mention#v": {
-   "at": "2026-10-24",
-   "tries": 4,
-   "why": "clip-sentence sim 0.1906; vision description-sentence sim 0.1274",
-   "b": "40088424311"
   },
   "metaphorical#adj": {
    "at": "2026-11-28",
@@ -1332,12 +1302,6 @@
    "tries": 76,
    "why": "meaning check: no (Is the person offering a single object as a possib)",
    "b": "46086649175"
-  },
-  "postal#adj": {
-   "at": "2026-10-24",
-   "tries": 4,
-   "why": "vision: no (postal code, form details); clip-sentence sim 0.2015; vision description-sentence sim 0.0852",
-   "b": "40088424311"
   },
   "power of attorney#n": {
    "at": "2026-11-28",
@@ -1836,12 +1800,6 @@
    "tries": 84,
    "why": "meaning check: no (Is the person moving their hand side to side in a )",
    "b": "45940252840"
-  },
-  "website#n": {
-   "at": "2026-11-09",
-   "tries": 12,
-   "why": "meaning check: no (Is there a collection of pages with pictures about)",
-   "b": "42578883435"
   },
   "wholly#adv": {
    "at": "2026-11-28",

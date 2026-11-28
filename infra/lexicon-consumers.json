@@ -247,6 +247,11 @@
   "scripts/content-qa/lesson-sample.mjs": {
    "what": "lấy mẫu phân tầng nội dung người học để chấm mù (docs/research/lesson-qa-1511.md); chỉ đọc, không ghi kho",
    "skip": "chỉ lấy mẫu từ kho viết tay để đo lỗi; mục mở rộng 20k có cổng QA riêng khi nhập"
+  },
+  "scripts/lexicon/vocab-stats.mjs": {
+   "what": "đo nhẹ chỉ đọc: số nghĩa/từ gốc, cấp, loại, độ phủ ví dụ/IPA/ảnh (docs/research/vocab-top1-2311.md)",
+   "via": "loadAllPlus",
+   "job": "chạy tay / content-qa"
   }
  },
  "todo": {
