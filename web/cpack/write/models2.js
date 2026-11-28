@@ -2,6 +2,12 @@
 (function (g) {
   g.MODELS = (g.MODELS || []).concat([
     { id: 't2-p2', task: 2, ref: 'p2', band: '8.0', words: 279,
+      notes: {
+          "TR": "Bàn đủ hai quan điểm đúng yêu cầu rồi nêu ý kiến \"technology has, on balance, made life easier\". Phía phức tạp hóa có email ngoài giờ và mật khẩu, phía đơn giản hóa có thanh toán, video call; ý kiến cá nhân rõ và nhất quán.",
+          "CC": "Mở bài có câu định hướng \"This essay will discuss both views...\". Chuyển ý mượt với \"However, I side with\", \"In addition\", \"In my view\". Các đoạn đối xứng, kết bài tóm lược lập trường và hàm ý \"Used wisely\".",
+          "LR": "Diễn đạt tự nhiên và chính xác: \"blurring the line between work and rest\", \"intrude into evenings and weekends\", \"user-friendly\", \"set clear boundaries\". Biến đổi từ tốt, ít lặp.",
+          "GRA": "Cấu trúc phong phú: mệnh đề quan hệ \"which can be particularly frustrating\", \"no longer have to queue\", phân từ \"allowing families separated by thousands of kilometres to...\". Dùng \"stem largely from\" chính xác, không lỗi đáng kể."
+      },
       text: `<<Mở bài>> [[It is often claimed that|Người ta thường cho rằng]] modern technology has [[made everyday life more stressful and confusing|khiến cuộc sống hằng ngày căng thẳng và rối rắm hơn]], {{while}} others insist that it has [[simplified almost every task|đơn giản hóa hầu hết mọi việc]]. This essay will discuss both views before explaining why I believe technology has, [[on balance|nhìn chung]], made life easier.
 
 <<Thân bài 1>> <<Câu chủ đề>> Those who feel that technology complicates life [[have a valid point|có lý lẽ xác đáng]]. <<Giải thích>> Smartphones keep people [[constantly connected|kết nối liên tục]], so work emails and messages [[intrude into|xâm lấn vào]] evenings and weekends, [[blurring the line between|làm mờ ranh giới giữa]] work and rest. {{Moreover}}, people must now manage dozens of passwords, apps and software updates, which can be [[particularly frustrating for|đặc biệt gây bực bội cho]] older users. <<Ví dụ>> {{For example}}, a simple task such as booking a doctor's appointment may now require downloading an app and [[creating an online account|tạo tài khoản trực tuyến]].
@@ -12,6 +18,12 @@
 
 <<Kết bài>> {{In conclusion}}, {{although}} technology [[brings new sources of stress|mang lại những nguồn căng thẳng mới]], its benefits in terms of [[speed, convenience and connection|tốc độ, sự tiện lợi và kết nối]] are far greater. [[Used wisely|Nếu được sử dụng khôn ngoan]], it makes our lives [[simpler rather than more complicated|đơn giản hơn chứ không phức tạp hơn]].` },
     { id: 't2-p3', task: 2, ref: 'p3', band: '8.0', words: 287,
+      notes: {
+          "TR": "Đáp ứng cả hai phần đề: nguyên nhân (xe cá nhân tăng, giao thông công cộng yếu, quy hoạch kém) và giải pháp (metro, phí tắc nghẽn, phân tán kinh tế). Ví dụ cụ thể như Hanoi, Jakarta, London, Singapore làm bài thuyết phục.",
+          "CC": "Cấu trúc rõ: nguyên nhân rồi giải pháp, đánh dấu bằng \"The most obvious cause\", \"Furthermore\", \"In addition\", \"First\", \"Second\". Câu \"In the longer term\" tạo lớp thời gian cho giải pháp, kết bài tóm lại mọi ý.",
+          "LR": "Dùng từ chuyên đề sát nghĩa: \"private vehicle ownership\", \"mass transit\", \"dedicated bus lanes\", \"congestion charges\", \"decentralise economic activity\". Ít lặp từ, collocation tự nhiên.",
+          "GRA": "Kết hợp tốt câu phức: \"As incomes increase, more families can afford a car, yet road networks...\", mệnh đề \"which gives people little reason to switch\", \"so that public transport becomes a genuine alternative\". Chính xác, đa dạng."
+      },
       text: `<<Mở bài>> [[Traffic congestion|Ùn tắc giao thông]] has become [[a daily nightmare|cơn ác mộng hằng ngày]] for residents of many major cities, [[wasting time and fuel|lãng phí thời gian và nhiên liệu]] and [[worsening air quality|làm chất lượng không khí xấu đi]]. This essay will examine the main causes of this problem and suggest several measures to [[tackle it|giải quyết nó]].
 
 <<Thân bài 1>> <<Câu chủ đề>> The most obvious cause is [[the rapid rise in private vehicle ownership|sự gia tăng nhanh chóng của số lượng xe cá nhân]]. <<Giải thích>> As incomes increase, more families can [[afford a car|đủ khả năng mua ô tô]], yet road networks in older cities were never designed to [[cope with|đáp ứng]] such volumes. {{Furthermore}}, [[public transport is often unreliable|giao thông công cộng thường thiếu tin cậy]] or overcrowded, so commuters see driving as [[the only practical option|lựa chọn thực tế duy nhất]]. <<Ví dụ>> {{For instance}}, in cities such as Hanoi and Jakarta, buses [[are stuck in the same jams|bị kẹt trong cùng những đám tắc]] as cars, which gives people little reason to [[switch to|chuyển sang]] them. {{In addition}}, [[poor urban planning|quy hoạch đô thị kém]] concentrates offices in the city centre, forcing millions of people to travel in the same direction [[at the same time|vào cùng một thời điểm]].
@@ -22,6 +34,12 @@
 
 <<Kết bài>> {{In conclusion}}, traffic congestion [[results mainly from|chủ yếu xuất phát từ]] rising car ownership, inadequate public transport and poor planning. [[A combination of|Sự kết hợp giữa]] better transit, road pricing and smarter urban design offers [[the most promising solution|giải pháp hứa hẹn nhất]].` },
     { id: 't2-p4', task: 2, ref: 'p4', band: '8.0', words: 285,
+      notes: {
+          "TR": "Lập trường \"advantages clearly outweigh\" rõ ngay mở bài, giữ đến cuối. Thừa nhận cô lập và ranh giới công việc, rồi lợi ích cho nhân viên (đi lại, linh hoạt), nhà tuyển dụng và môi trường; đề xuất mô hình hybrid giải quyết nhược điểm.",
+          "CC": "Bố cục \"Admittedly\", \"However\", \"Employers and society also stand to gain\" tạo mạch thuyết phục. Cụm \"As for the problem of isolation\" trả lời lại nhược điểm đã nêu, gắn kết toàn bài rất tốt.",
+          "LR": "Từ vựng phong phú và tự nhiên: \"take a toll on\", \"spontaneous exchanges of ideas\", \"open-plan office\", \"boosts productivity\", \"hybrid arrangements\". Ít lặp, dùng đúng văn cảnh.",
+          "GRA": "Cấu trúc đa dạng: \"Someone who previously spent two hours a day in traffic can devote...\", mệnh đề quan hệ \"in which staff come to the office\", \"regardless of where they live\". Ngữ pháp chính xác, không lỗi."
+      },
       text: `<<Mở bài>> [[Remote working|Làm việc từ xa]] has [[become increasingly common|ngày càng trở nên phổ biến]], {{particularly}} since the pandemic [[forced companies to adapt|buộc các công ty phải thích nghi]]. {{Although}} working from home [[has certain drawbacks|có một số nhược điểm]], I believe that its advantages [[clearly outweigh them|vượt trội rõ rệt so với chúng]] for both employees and employers.
 
 <<Thân bài 1>> <<Nhượng bộ>> [[Admittedly|Phải thừa nhận rằng]], remote work [[can take a toll on|có thể gây tổn hại đến]] [[social interaction|sự tương tác xã hội]]. <<Giải thích>> Employees who rarely meet their colleagues may [[feel isolated|cảm thấy cô lập]], and [[spontaneous exchanges of ideas|những trao đổi ý tưởng tự phát]] that happen in an office are harder to [[replicate online|tái tạo trên mạng]]. {{Moreover}}, some people struggle to [[separate their work and home lives|tách bạch công việc và cuộc sống gia đình]], ending up working longer hours and checking emails late into the evening. <<Ví dụ>> {{For instance}}, junior staff may find it difficult to learn from experienced colleagues when communication is [[limited to video calls|chỉ giới hạn ở các cuộc gọi video]].
@@ -32,6 +50,12 @@
 
 <<Kết bài>> {{In conclusion}}, {{while}} working from home may [[reduce face-to-face contact|giảm tiếp xúc trực tiếp]], its benefits in terms of time, cost, flexibility and the environment are [[far more significant|quan trọng hơn nhiều]]. I therefore believe that the advantages of this trend [[outweigh its disadvantages|lấn át những bất lợi của nó]].` },
     { id: 't2-p6', task: 2, ref: 'p6', band: '8.0', words: 277,
+      notes: {
+          "TR": "Trả lời đủ hai ý đề: nguyên nhân (chế độ ăn, lối sống ít vận động) và giải pháp cho cha mẹ lẫn nhà trường. Ví dụ chai nước ngọt chứa nhiều đường và bữa trưa ở Nhật tăng sức thuyết phục, phát triển cân đối.",
+          "CC": "Rõ ràng: \"The first cause\", \"The second cause\", rồi giải pháp. Dùng \"In addition\", \"meanwhile\" và \"For instance\" mạch lạc. Câu kết \"If parents and schools work together\" nối nguyên nhân với giải pháp ở kết bài.",
+          "LR": "Từ vựng chuyên đề tốt: \"processed food\", \"sedentary lifestyle\", \"ready meals\", \"make informed choices\", \"physical education lessons\". Collocation chính xác, diễn đạt đa dạng.",
+          "GRA": "Câu đa dạng: \"while busy parents increasingly rely on...\", phân từ \"glued to screens, playing video games\", \"which helps to explain the country's low rate...\", câu điều kiện loại 1. Chính xác và mạch lạc."
+      },
       text: `<<Mở bài>> [[Childhood obesity|Béo phì ở trẻ em]] has [[reached alarming levels|đạt đến mức báo động]] in many parts of the world. This essay will explain [[the main reasons behind|những lý do chính đằng sau]] this trend and suggest what parents and schools can do to [[reverse it|đảo ngược nó]].
 
 <<Thân bài 1>> <<Câu chủ đề>> The first cause is [[a dramatic change in children's diets|sự thay đổi mạnh mẽ trong chế độ ăn của trẻ]]. <<Giải thích>> [[Processed food|Thực phẩm chế biến sẵn]] and [[sugary drinks|đồ uống có đường]] are cheap, widely available and [[heavily marketed to|được quảng cáo rầm rộ tới]] young people, {{while}} busy parents increasingly rely on [[ready meals|đồ ăn làm sẵn]] and takeaways. <<Ví dụ>> {{For example}}, a single bottle of soft drink can contain more sugar than a child should consume [[in an entire day|trong cả một ngày]].
@@ -42,6 +66,12 @@
 
 <<Kết bài>> {{In conclusion}}, rising obesity among children is [[largely the result of|phần lớn là kết quả của]] poor diets and inactive lifestyles. [[If parents and schools work together|Nếu cha mẹ và nhà trường phối hợp với nhau]] to promote healthy eating and regular exercise, this worrying trend can [[be brought under control|được kiểm soát]].` },
     { id: 't2-p7', task: 2, ref: 'p7', band: '8.0', words: 272,
+      notes: {
+          "TR": "Bàn đủ hai quan điểm rồi nêu ý \"a ban on advertising to young children is justified\" rõ ràng. Phía phản đối có thông tin sản phẩm và nguồn tài trợ nội dung; phía ủng hộ có nghiên cứu về trẻ dưới tám tuổi và ví dụ Thụy Điển.",
+          "CC": "Mỗi đoạn một quan điểm, mở bằng câu chủ đề: \"Those who oppose a ban\", \"On the other hand, supporters\", \"I side with the second view\". Dùng \"As a result\" và \"Since\" chặt chẽ, kết bài hợp lý.",
+          "LR": "Từ vựng chính xác: \"persuasive messages\", \"take claims at face value\", \"pester their parents until they give in\", \"manipulative marketing\", \"critical thinking skills\". Biến hóa tốt.",
+          "GRA": "Cấu trúc đa dạng: mệnh đề \"a child who sees the same snack advertised repeatedly\", \"provided it follows strict guidelines\", câu bị động hiện tại hoàn thành \"has banned\". Rất ít lỗi, dấu câu đúng."
+      },
       text: `<<Mở bài>> [[Advertising aimed at children|Quảng cáo nhắm vào trẻ em]] is [[a controversial issue|một vấn đề gây tranh cãi]]. Some people argue that it should be [[banned outright|cấm hoàn toàn]], {{whereas}} others consider it [[a normal part of|một phần bình thường của]] a market economy. In my opinion, a ban on advertising to young children is justified.
 
 <<Thân bài 1>> <<Câu chủ đề>> Those who oppose a ban [[put forward several arguments|đưa ra một số lập luận]]. <<Giải thích>> They claim that advertising [[provides useful information|cung cấp thông tin hữu ích]] about new products and that parents, not governments, should decide what their children are exposed to. {{Furthermore}}, many children's television channels and websites [[rely on advertising revenue|dựa vào doanh thu quảng cáo]] to [[fund high-quality content|tài trợ cho nội dung chất lượng cao]]. <<Ví dụ>> Without this income, some educational programmes might [[no longer be produced|không còn được sản xuất]].
@@ -52,6 +82,12 @@
 
 <<Kết bài>> {{In conclusion}}, {{although}} advertising [[supports some children's media|hỗ trợ tài chính cho một số kênh truyền thông dành cho trẻ em]], I believe that protecting young children from [[manipulative marketing|tiếp thị mang tính thao túng]] should [[take precedence|được ưu tiên]], so advertising aimed at them should be banned.` },
     { id: 't2-p9', task: 2, ref: 'p9', band: '8.0', words: 274,
+      notes: {
+          "TR": "Trả lời cả hai phần đề: cho rằng xu hướng này \"largely a negative development\". Nêu mặt tích cực (cha mẹ tự quyết, ông bà nghỉ hưu năng động) rồi nhấn mạnh tác hại với trẻ, gia đình và người già cô đơn, có ví dụ cụ thể.",
+          "CC": "Cấu trúc rõ với \"There are some positive aspects\", \"However\", \"Furthermore\", \"Meanwhile\". Cụm \"A child who hears stories...\" tạo mạch chuyển từ trẻ sang gánh nặng xã hội, kết bài khớp lập trường.",
+          "LR": "Dùng từ chính xác: \"intergenerational bonds\", \"sense of identity and belonging\", \"expensive childcare\", \"skilled workforce\", \"loneliness\". Cách diễn đạt đa dạng, ít lặp.",
+          "GRA": "Cấu trúc đa dạng: \"Parents who raise their children without relying on...\", \"avoiding disagreements over discipline or diet\", \"who have less contact with their families are more likely to suffer from\". Chính xác."
+      },
       text: `<<Mở bài>> [[In the past|Trước đây]], grandparents were often [[closely involved in|gắn bó mật thiết với]] bringing up their grandchildren, but this is [[becoming less common|đang trở nên ít phổ biến hơn]] in many families today. {{Although}} this change has some benefits, I believe it is [[largely a negative development|phần lớn là một sự phát triển tiêu cực]].
 
 <<Thân bài 1>> <<Nhượng bộ>> [[There are some positive aspects to|Có một số khía cạnh tích cực trong]] this trend. <<Giải thích>> Parents who raise their children [[without relying on|mà không phụ thuộc vào]] the older generation can [[apply their own parenting methods|áp dụng phương pháp nuôi dạy của riêng mình]], avoiding [[disagreements over|bất đồng về]] discipline or diet. {{In addition}}, grandparents themselves may enjoy [[a more active retirement|một tuổi nghỉ hưu năng động hơn]], with time to travel, pursue hobbies or continue working. <<Ví dụ>> {{For example}}, many retired people today [[take up volunteering|tham gia hoạt động tình nguyện]] or learn new skills rather than [[spending every day|dành mỗi ngày]] looking after toddlers.
@@ -62,6 +98,12 @@
 
 <<Kết bài>> {{In conclusion}}, {{while}} the reduced role of grandparents gives parents and older people [[greater independence|sự độc lập lớn hơn]], I believe the [[loss of intergenerational bonds|sự mất đi mối gắn kết giữa các thế hệ]] makes this [[a mainly negative trend|một xu hướng chủ yếu là tiêu cực]].` },
     { id: 't2-p10', task: 2, ref: 'p10', band: '8.0', words: 276,
+      notes: {
+          "TR": "Nêu rõ \"disagree\" việc ưu tiên bảo tàng hơn thể thao và giữ nhất quán. Công nhận giá trị văn hóa (Louvre, du lịch) rồi so sánh lợi ích sức khỏe, cộng đồng của thể thao; đề xuất phân bổ theo nhu cầu địa phương.",
+          "CC": "Cân đối: \"It is true that\", \"However\", \"Consequently\", \"Moreover\", \"In my view\". Câu \"whereas many people visit a museum only occasionally\" làm so sánh rõ, đoạn kết trước kết bài hợp lý.",
+          "LR": "Từ vựng tốt: \"preserve a nation's heritage\", \"cultural institutions\", \"stay physically active\", \"ease the pressure on healthcare systems\", \"well-rounded society\". Chính xác, đa dạng.",
+          "GRA": "Cấu trúc đa dạng: \"which reduces the risk of obesity, heart disease and depression\", \"A town without any sports facilities... may need...\", \"whereas a historic city may benefit\". Không lỗi đáng kể."
+      },
       text: `<<Mở bài>> [[How public funds should be allocated|Ngân sách công nên được phân bổ như thế nào]] is [[a constant source of debate|nguồn tranh luận không ngừng]]. Some argue that museums and galleries deserve [[priority over|sự ưu tiên hơn]] sports facilities. {{Although}} I recognise the value of cultural institutions, I disagree that they should be funded [[at the expense of|bằng cái giá của]] sport.
 
 <<Thân bài 1>> <<Nhượng bộ>> [[It is true that|Đúng là]] museums and galleries [[perform an important function|thực hiện một chức năng quan trọng]]. <<Giải thích>> They [[preserve a nation's heritage|bảo tồn di sản của một quốc gia]], educate young people about history and art, and [[attract international tourists|thu hút du khách quốc tế]], who [[bring significant revenue|mang lại nguồn thu đáng kể]] to the local economy. <<Ví dụ>> {{For instance}}, the Louvre in Paris [[draws millions of visitors|thu hút hàng triệu du khách]] every year, supporting thousands of jobs in hotels, restaurants and shops. Without public support, many smaller museums would [[struggle to survive|chật vật để tồn tại]].
@@ -72,6 +114,12 @@
 
 <<Kết bài>> {{In conclusion}}, {{while}} museums and galleries [[deserve public support|xứng đáng nhận được hỗ trợ từ nhà nước]], I disagree that they should be favoured over sports facilities. [[A balanced allocation of funds|Sự phân bổ ngân sách cân bằng]] would serve citizens best.` },
     { id: 't2-p11', task: 2, ref: 'p11', band: '8.0', words: 280,
+      notes: {
+          "TR": "Lập trường rõ: cạnh tranh gay gắt \"more negative than positive\". Thừa nhận động lực và đổi mới, rồi phát triển bốn tác hại: kiệt sức, làm việc quá giờ, hủy hoại làm việc nhóm, bất bình đẳng. Ví dụ ngắn gọn nhưng đủ.",
+          "CC": "Trình bày chặt: \"Admittedly\", \"However\", \"Moreover\", \"On a wider scale\" mở rộng từ cá nhân sang xã hội. Mỗi đoạn một ý, \"I therefore consider\" kết nối hợp lý lập trường.",
+          "LR": "Từ vựng giàu sắc thái: \"fierce rivalry\", \"anxiety and burnout\", \"sacrifice their health\", \"erode trust\", \"undermine teamwork\". Cụm \"a heavy price to pay\" tự nhiên, ít lặp.",
+          "GRA": "Kết hợp tốt: \"When employees see one another as rivals, they become reluctant to...\", \"so the organisation as a whole becomes less efficient\", \"that measures worth only by winning\". Ngữ pháp vững, dấu câu đúng."
+      },
       text: `<<Mở bài>> [[In today's job market|Trong thị trường việc làm ngày nay]], being highly competitive is widely regarded as [[a key to success|chìa khóa dẫn đến thành công]]. {{While}} a degree of competition can [[bring out the best in people|phát huy những điều tốt nhất ở con người]], I believe that the growing emphasis on [[fierce rivalry|sự ganh đua khốc liệt]] is [[more negative than positive|tiêu cực nhiều hơn tích cực]] for both individuals and society.
 
 <<Thân bài 1>> <<Nhượng bộ>> [[Admittedly|Phải thừa nhận rằng]], competition has [[certain advantages|một số lợi thế nhất định]]. <<Giải thích>> It [[motivates employees to|thúc đẩy nhân viên]] work harder, [[set ambitious goals|đặt ra mục tiêu đầy tham vọng]] and continually improve their skills. [[At the level of society|Ở cấp độ xã hội]], competitive companies tend to [[innovate faster|đổi mới nhanh hơn]], producing better products at lower prices. <<Ví dụ>> {{For example}}, sales teams that compete for bonuses often [[achieve higher targets|đạt chỉ tiêu cao hơn]] than those with fixed salaries.
@@ -82,6 +130,12 @@
 
 <<Kết bài>> {{In conclusion}}, {{although}} healthy competition can drive [[personal growth and innovation|sự phát triển cá nhân và đổi mới]], the current [[obsession with|sự ám ảnh với]] being highly competitive harms workers' health and weakens cooperation. I therefore consider it a largely negative trend.` },
     { id: 't2-p12', task: 2, ref: 'p12', band: '8.0', words: 281,
+      notes: {
+          "TR": "Đáp ứng hai câu hỏi: nguyên nhân tái phạm (rào cản việc làm, mất hỗ trợ, nhà tù không giải quyết gốc) và giải pháp (phục hồi, ưu đãi tuyển dụng, án cộng đồng). Ví dụ Na Uy rõ, phát triển cân đối.",
+          "CC": "Rõ ràng: \"The main reason\", \"In addition\", rồi giải pháp với \"First\", \"Second\", \"Finally\". \"Several measures could break this cycle\" làm cầu nối giữa hai phần, kết bài tóm lược đủ ý.",
+          "LR": "Chính xác và chuyên đề: \"criminal record\", \"support network\", \"vocational training\", \"underlying problems\", \"law-abiding lives\". Đa dạng hóa từ vựng ngay cả với chủ đề lặp.",
+          "GRA": "Cấu trúc đa dạng: \"A criminal record makes it extremely difficult to find a job\", \"picking up new criminal skills and contacts\", \"Norway, which places great emphasis on rehabilitation, has...\". Chính xác."
+      },
       text: `<<Mở bài>> [[A significant proportion of|Một tỉ lệ đáng kể]] former prisoners [[return to crime|quay lại con đường phạm tội]] soon after their release. This essay will discuss the main reasons for this pattern and propose [[practical measures|những biện pháp thiết thực]] to reduce it.
 
 <<Thân bài 1>> <<Câu chủ đề>> The main reason why ex-prisoners reoffend is that they [[face enormous obstacles|đối mặt với những trở ngại to lớn]] when trying to [[rebuild their lives|xây dựng lại cuộc sống]]. <<Giải thích>> [[A criminal record|Tiền án]] makes it extremely difficult to find a job, {{and}} without a regular income, some people [[turn back to|quay lại với]] theft or drug dealing simply to survive. Many also [[lose touch with|mất liên lạc với]] family and friends during their sentence, leaving them without [[a support network|mạng lưới hỗ trợ]] or even a place to live. <<Ví dụ>> {{For example}}, a young man released after five years may find that employers [[reject his applications|từ chối hồ sơ của anh ta]] [[as soon as they learn|ngay khi họ biết]] about his past.
@@ -92,6 +146,12 @@
 
 <<Kết bài>> {{In conclusion}}, reoffending [[is largely caused by|chủ yếu xuất phát từ]] unemployment, social isolation and the failure of prisons to [[tackle underlying problems|giải quyết các vấn đề gốc rễ]]. By investing in rehabilitation and support after release, societies can help ex-prisoners [[lead law-abiding lives|sống tuân thủ pháp luật]].` },
     { id: 't2-p13', task: 2, ref: 'p13', band: '8.0', words: 274,
+      notes: {
+          "TR": "Bàn đủ hai quan điểm (tự do cá nhân và hạn chế của chính phủ) rồi nêu ý kiến \"some degree of regulation is necessary\". Ví dụ Cape Town 2018 và đề xuất giá bậc thang cụ thể, ý kiến nhất quán và tinh tế.",
+          "CC": "Mỗi đoạn một góc nhìn, dẫn bằng \"Those who support\", \"On the other hand\", \"In my opinion\". Dùng \"Moreover\" và \"For instance\" mượt, kết bài tổng kết hợp lý lập trường.",
+          "LR": "Từ vựng chính xác: \"personal liberty\", \"finite\", \"tiered pricing\", \"heavy users\", \"future generations will bear the consequences\". Cụm \"shared asset\" tự nhiên.",
+          "GRA": "Cấu trúc đa dạng: \"If individuals use resources wastefully, poorer communities... will bear...\", \"so that basic needs remain affordable but heavy users pay much more\", \"although regulation should be flexible\". Chính xác."
+      },
       text: `<<Mở bài>> [[Natural resources such as water|Tài nguyên thiên nhiên như nước]] are [[essential for human survival|thiết yếu cho sự sống của con người]], yet people disagree about who should control their use. Some believe individuals should be free to consume as much as they wish, {{whereas}} others argue for [[strict government limits|giới hạn nghiêm ngặt của chính phủ]]. I believe that [[some degree of regulation|một mức độ quản lý nhất định]] is necessary.
 
 <<Thân bài 1>> <<Câu chủ đề>> Those who support individual freedom [[make several reasonable points|đưa ra một số luận điểm hợp lý]]. <<Giải thích>> They argue that people who [[pay their bills|thanh toán hóa đơn]] have the right to decide how much water or energy they use, and that [[government interference|sự can thiệp của chính phủ]] in private homes [[restricts personal liberty|hạn chế tự do cá nhân]]. {{Moreover}}, strict limits would be [[difficult and expensive to enforce|khó khăn và tốn kém để thực thi]], requiring [[constant monitoring|sự giám sát liên tục]] of households and businesses. <<Ví dụ>> Farmers, {{in particular}}, may [[need large quantities of water|cần lượng nước lớn]] to grow crops and could lose their livelihoods if supplies were [[cut sharply|cắt giảm mạnh]].

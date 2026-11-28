@@ -39,12 +39,36 @@ fr: { plural: true, hFlag: true, mix: { informal: INFORMAL.fr, formal: /(?<!\p{L
 // ja (japanese-course.md §2, §5, §8): không giống/số nhiều (noGender); câu không cách từ (sub); kana bắt buộc + romaji/IPA phải đúng bằng ja-kana.mjs sinh từ kana (một quy ước, không gõ tay lệch);
 // cao độ pitch = vị trí hạ 0…số mora; jlpt 5…1; động từ có vclass (ichidan|godan|irregular), tính từ có aclass (i|na) và khớp đuôi; câu ví dụ chính = thể lịch sự です/ます (end),
 // chữ Nhật thuần (lint: không chữ Latin/số Ả Rập/khoảng trắng/katakana bán độ rộng), kết thúc 。 hoặc ？
-ja: { noGender: true, sub: true, kana: true, end: /(です|ます|ました|ません|でした|ましょう|ませんか|ください|でしょう)か?[。？]$/u, lint: [/[A-Za-z0-9\s]/u, /[\uff61-\uff9f]/u] } };
+ja: { noGender: true, sub: true, kana: true, derive: deriveJa, end: /(です|ます|ました|ません|でした|ましょう|ませんか|ください|でしょう)か?[。？]$/u, lint: [/[A-Za-z0-9\s]/u, /[\uff61-\uff9f]/u] } };
 // ko (korean-course.md §2, §5, §8): không giống/số nhiều; từ đứng đầu 어절 (sub 'lead'); hangul: pron (표준 발음) + romaja (RR 2000) + IPA phải đúng bằng ko-hangul.mjs sinh từ chữ
 // (ngoại lệ theo từ khai ở pronX, không gõ tay lệch); topik 1…6; vị từ (v/adj) dạng từ điển …다 + lớp chia conj khớp hình thức gốc; hanja (tuỳ chọn) đủ số âm tiết;
 // câu ví dụ chính = 해요체 lịch sự (end …요. / …요?), chữ Hàn thuần (lint: không Latin, không Hán tự trong câu, không jamo rời/NFD)
 TL_RULES.ko = { noGender: true, sub: 'lead', hangul: true, end: /요[.?]$/u, lint: [/[A-Za-z]/u, /\p{Script=Han}/u, /[\u1100-\u11ff\u3131-\u318e]/u] };
+// gen.mjs (W1): cách đọc + cấp JLPT theo DANH SÁCH NGUỒN khi người soạn giữ đúng mục từ (hint = { kana, jlpt, en }); romaji + IPA SINH từ kana (không tin chữ AI gõ);
+// cao độ AI trả chỉ là chỗ giữ – bước CI tl_ja_fill.py ghi đè bằng OpenJTalk (khớp NHK 30/30 trên seed), ngoài 0…mora → 0 + qa.pitchAi để cổng không loại oan trước bước đó.
+function deriveJa(e, hint) {
+  const o = { ...e }; delete o.gender; delete o.plural;
+  if (hint && o.word === hint.form) { o.kana = hint.kana; o.jlpt = hint.jlpt; }
+  if (JA.isKana(o.kana)) {
+    try { o.romaji = JA.romaji(o.kana); o.ipa = JA.ipa(o.kana, { verb: o.pos === 'v' }); } catch { /* kana lạ → cổng báo */ }
+    if (!Number.isInteger(o.pitch) || o.pitch < 0 || o.pitch > JA.morae(o.kana)) { o.qa = { ...(o.qa || {}), pitchAi: o.pitch ?? null }; o.pitch = 0; }
+  }
+  return o;
+}
 const VCLASS = { ichidan: /[いきしちにひみりぎじびぴえけせてねへめれげぜべぺ]る$/u, godan: /[うくぐすつぬぶむる]$/u, irregular: /^(する|くる)$|する$/u };
+
+// trường hợp lệ của một mục (mọi tl; trường riêng bị chặn theo bảng trong validate) – gen.mjs lấy đúng các trường này từ người soạn
+export const FIELDS = ['word', 'pos', 'gender', 'plural', 'h', 'kana', 'romaji', 'pitch', 'jlpt', 'vclass', 'aclass', 'pron', 'romaja', 'topik', 'conj', 'hanja', 'pronX', 'ipa', 'emoji', 'img', 'gl', 'ex', 'exForm', 'rank', 'qa'];
+/** Trường SINH từ chữ theo bảng (một quy ước, không tin người soạn): hangul (ko) → pron/romaja/ipa bằng ko-hangul.mjs (giữ pronX hợp lệ của người soạn).
+ *  Giá trị người soạn lệch → qa.<trường>Ai (gắn cờ, giám khảo/soát tay xem). Trả mục mới; chữ không hợp lệ → giữ nguyên để validate() báo lỗi. */
+export function derive(e, tl) {
+  const R = TL_RULES[tl] || {};
+  if (!R.hangul || !KO.isHangul(e.word)) return e;
+  const o = { verb: e.pos === 'v' || e.pos === 'adj', x: e.pronX }, out = { ...e }, qa = { ...(e.qa || {}) };
+  try { for (const [k, f] of [['pron', KO.pron], ['romaja', KO.romaja], ['ipa', KO.ipa]]) { const v = f(e.word, o); if (e[k] !== undefined && e[k] !== v) qa[k + 'Ai'] = e[k]; out[k] = v; } } catch { return e; }
+  if (Object.keys(qa).length) out.qa = qa;
+  return out;
+}
 
 /** Kiểm một bộ từ → mảng lỗi (rỗng = đạt). o.img = Set khóa ảnh tiếng Anh hợp lệ (content/lexicon/img.json). */
 export function validate(deck, o = {}) {
@@ -53,9 +77,11 @@ export function validate(deck, o = {}) {
   if (!deck || !/^[a-z]{2}$/.test(deck.tl || '')) err.push('tl sai');
   const words = (deck && deck.words) || [];
   if (!Array.isArray(words) || !words.length) err.push('words rỗng');
-  const ALLOWED = new Set(['word', 'pos', 'gender', 'plural', 'h', 'kana', 'romaji', 'pitch', 'jlpt', 'vclass', 'aclass', 'pron', 'romaja', 'topik', 'conj', 'hanja', 'pronX', 'ipa', 'emoji', 'img', 'gl', 'ex', 'exForm', 'rank', 'qa']);
+  const ALLOWED = new Set(FIELDS);
   for (const w of words) {
     const id = (w && w.word) || '?', bad = m => err.push(`${id}: ${m}`);
+    // AI trả sai kiểu (run 45821771094: exForm không phải chuỗi → TypeError làm mất cả lượt sau 2 giờ) → báo lỗi cổng, không ném
+    if (typeof w.word !== 'string' || (w.exForm !== undefined && typeof w.exForm !== 'string') || (w.ex && Object.values(w.ex).some(x => typeof x !== 'string'))) { bad('word/exForm/ex phải là chuỗi'); continue; }
     for (const k of Object.keys(w || {})) if (!ALLOWED.has(k)) bad('trường lạ ' + k);
     if (!/^\p{L}[\p{L}' -]*$/u.test(w.word || '')) bad('word sai');
     const key = String(w.word || '').toLowerCase() + '#' + w.pos;
@@ -140,6 +166,13 @@ export async function kaikki(lang, w) {
   }
   console.error('✗ kaikki.org không trả lời (' + w + ') – dừng lượt'); process.exit(3);
 }
+
+// espeak-ng in cờ đổi ngôn ngữ ((en)ʃəʊ(fr)) khi từ điển của nó coi từ là từ ngoại → IPA đó sai cho người học tl. wiktIpa: IPA đầu tiên hợp lệ của các mục Wiktionary
+// (bỏ / [ ] dấu nhấn ‿ ngắt âm tiết như quy ước espeak không nhấn; bỏ biến thể có âm tuỳ chọn trong ngoặc) – '' khi không có
+// nghĩa vi để nguyên tiếng Anh (gen.mjs cổng: lô fr 3 có 20 mục "region/Thursday…" lọt 2 giám khảo + dịch ngược) – có dấu tiếng Việt thì không tính
+export const viUntranslated = gl => { const n = x => String(x || '').trim().toLowerCase().replace(/^to /, ''); return !!(gl && gl.vi && n(gl.vi) === n(gl.en) && !/[\u00c0-\u1ef9]/.test(gl.vi)); };
+export const LANG_SWITCH = /\([a-z]{2,3}(-[a-z]+)?\)/;
+export const wiktIpa = es => es.flatMap(e => (e.sounds || []).map(x => x.ipa)).filter(x => x && !/[()]/.test(x)).map(x => x.replace(/[/[\]ˈˌ‿.]/g, '').trim()).find(x => x && IPA_OK.test(x.normalize('NFD'))) || '';
 
 // LanguageTool tự chạy trên runner (spanish-course.md §5.1; dựng bằng scripts/ci/lt-up.sh): mọi lỗi (kể cả chính tả/dấu câu) = loại; lỗi mạng = ném (dừng lượt, không bỏ cổng)
 export async function ltErrors(url, lang, text) {

@@ -7,10 +7,12 @@
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
 import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path';
-import { holdForQueue, QUEUE_PAUSE, plan, dedupeLines, pick, MAX, mergeEntries, regenCmds, merge3, retryable } from '../pr-unconflict.mjs';
+import { holdForQueue, QUEUE_PAUSE, plan, dedupeLines, pick, MAX, mergeEntries, regenCmds, merge3, retryable, rateWait } from '../pr-unconflict.mjs';
 // 12/11: một lần GitHub 503 từng làm chết cả lượt (không PR nào được gỡ) → 5xx/429 thử lại, 4xx ném ngay.
 assert.ok(retryable(503) && retryable(502) && retryable(429), '5xx/429 phải thử lại');
 assert.ok(!retryable(404) && !retryable(422) && !retryable(401), '4xx không thử lại');
+{ const H = o => ({ get: k => o[k] ?? null }); assert.equal(rateWait(403, H({ 'retry-after': '20' })), 20, '403 + retry-after → chờ đúng số giây'); assert.equal(rateWait(403, H({ 'x-ratelimit-remaining': '0' })), 45, '403 hết hạn mức → chờ');
+  assert.equal(rateWait(403, H({}), 'You have exceeded a secondary rate limit'), 45, '403 secondary rate limit → chờ'); assert.equal(rateWait(403, H({ 'x-ratelimit-remaining': '900' }), 'Resource not accessible'), 0, '403 thiếu quyền → không thử lại'); assert.equal(rateWait(404, H({ 'retry-after': '5' })), 0, 'không phải 403 → 0'); }
 
 assert.deepEqual(plan(['docs/CODEMAP.md', 'scripts/test/suite.txt']), [{ f: 'docs/CODEMAP.md', how: 'main' }, { f: 'scripts/test/suite.txt', how: 'union' }]);
 assert.equal(plan(['docs/CODEMAP.md', 'web/js/home.js']), null, 'có tệp người viết thì không tự gỡ');
@@ -26,6 +28,11 @@ assert.equal(merge3({ a: 1 }, { a: 2 }, { a: 3 }), null, 'hai phía sửa cùng 
 assert.deepEqual(merge3({ a: 1 }, { a: 2 }, { a: 2 }), { a: 2 }, 'cùng sửa giống nhau → nhận');
 assert.deepEqual(regenCmds([{ f: 'docs/CODEMAP.md' }]), []);
 assert.deepEqual(plan(['content/pipeline/LEARN.md', 'content/pipeline/SCORE.md', 'docs/JOBS.md']).map(s => s.how), ['main', 'main', 'main'], '#985: báo cáo sinh lấy main');
+for (const f of ['native/android/design/src/main/kotlin/com/lexkite/app/i18n/generated/L10nKey.kt', 'native/ios/LexkiteKit/Sources/LKStrings/Generated/L10nKey.swift', 'native/shared/gen/strings/de.json']) {
+  assert.deepEqual(plan([f]), [{ f, how: 'main' }], f + ': xung đột tệp native sinh → lấy main');   // 25/11: L10nKey.kt xung đột lặp lại trên ~13 PR
+  assert.deepEqual(regenCmds([{ f }]).map(c => c.join(' ')), ['node scripts/native/gen.mjs'], f + ': rồi sinh lại từ nguồn đã gộp');
+}
+assert.equal(plan(['native/shared/strings.json']), null, 'native/shared/strings.json là NGUỒN → người gỡ');
 assert.deepEqual(regenCmds([{ f: 'docs/JOBS.md' }]).map(c => c.join(' ')), ['node scripts/jobs/gen.mjs --write'], 'tệp có cổng khớp nguồn → sinh lại');
 assert.deepEqual(regenCmds([{ f: 'content/pipeline/LEARN.md' }]), [], 'báo cáo do bot main sinh → chỉ lấy main');
 assert.deepEqual(regenCmds([{ f: 'i18n/ui/de/ux1.js' }]).map(c => c.join(' ')), ['node scripts/fmt-stable.mjs'], 'gói dịch + extension/app không dựng/commit trong PR');

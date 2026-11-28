@@ -2,6 +2,12 @@
 (function (g) {
   g.MODELS = [
     { id: 't1-energy', task: 1, ref: 'energy', band: '8.0', words: 164,
+      notes: {
+          "TA": "Tổng quan nêu rõ hai xu hướng đối lập (gas giảm đều, năng lượng tái tạo tăng vọt) và số liệu chọn lọc đúng mốc 1990/1995/2020; so sánh khoảng cách cuối kì (2 và 4 điểm phần trăm) rất sắc.",
+          "CC": "Bốn đoạn đúng trình tự mở bài – tổng quan – hai thân bài; liên kết bằng Overall, By contrast, Meanwhile, However, As a result.",
+          "LR": "Cụm học thuật chính xác: dominant heating source, edged up to a peak, levelling off, growth accelerated considerably, trailed gas by just four points.",
+          "GRA": "Đa dạng cấu trúc: although/whereas, phân từ (reaching just 35%, climbing to 31%), so sánh hơn kém; gần như không có lỗi."
+      },
       text: `<<Mở bài>> The line graph [[illustrates|minh họa]] [[the proportion of households|tỉ lệ hộ gia đình]] in a European country that relied on gas, electricity and renewable sources [[for heating|để sưởi ấm]] [[over the thirty-year period from 1990 to 2020|trong giai đoạn 30 năm từ 1990 đến 2020]].
 
 <<Tổng quan>> {{Overall}}, gas [[remained the dominant heating source|vẫn là nguồn sưởi chủ đạo]] throughout the period, {{although}} its share [[declined steadily|giảm đều đặn]]. {{By contrast}}, renewables [[saw a dramatic increase|có sự gia tăng đáng kể]] and had [[almost caught up with|gần như bắt kịp]] gas by the final year.
@@ -31,6 +37,12 @@
 } },
 
     { id: 't1-leisure', task: 1, ref: 'leisure', band: '8.0', words: 188,
+      notes: {
+          "TA": "Tổng quan khái quát mối quan hệ nghịch giữa tuổi và thời gian dùng mạng xã hội, ngược lại với đọc sách; số liệu đủ cho cả bốn nhóm tuổi mà không sa vào liệt kê.",
+          "CC": "Nhóm thông tin theo hai hoạt động chính, sau đó dùng sport làm đoạn kết; liên kết tự nhiên với whereas, while, Reading showed the reverse pattern, meanwhile.",
+          "LR": "Từ vựng linh hoạt, tránh lặp: devoted far more time, inversely related, pastime, dropped sharply, a mere two hours.",
+          "GRA": "Cấu trúc so sánh phong phú (more than double, seven times as much as, equally popular) kèm phân từ và mệnh đề quan hệ; chính xác."
+      },
       text: `<<Mở bài>> The bar chart [[compares the average amount of time|so sánh lượng thời gian trung bình]] that people in four age groups [[spent each week on|dành mỗi tuần cho]] social media, sport and reading in 2022.
 
 <<Tổng quan>> {{Overall}}, time spent on social media [[was inversely related to age|tỉ lệ nghịch với tuổi tác]], {{whereas}} the opposite was true for reading. Young people [[devoted far more time to|dành nhiều thời gian hơn hẳn cho]] social media than to any other activity, {{while}} reading was [[the most popular pastime|thú vui phổ biến nhất]] among those aged 65 and over.
@@ -60,6 +72,12 @@
 } },
 
     { id: 't1-spending', task: 1, ref: 'spending', band: '8.0', words: 165,
+      notes: {
+          "TA": "Overall nêu đúng hai thay đổi nổi bật nhất (food nhường chỗ cho housing, leisure gần gấp đôi); số liệu 1980 và 2020 so sánh đối xứng, có kết luận 'twice as much on housing as on food'.",
+          "CC": "Đoạn thân 1 xử lý hai hạng mục dẫn đầu, đoạn 2 các mục còn lại; nối ý bằng However, whereas, Turning to, Consequently.",
+          "LR": "Diễn đạt thay thế đa dạng: allocated, the positions had been reversed, fallen by about half, dipped marginally, devoted to.",
+          "GRA": "Dùng tốt thì hoàn thành quá khứ, so sánh gấp bội và cấu trúc đảo vị trí (the positions had been reversed); không lỗi đáng kể."
+      },
       text: `<<Mở bài>> The two pie charts [[illustrate how household income was allocated|minh họa thu nhập hộ gia đình được phân bổ ra sao]] across five main categories of spending in one country in 1980 and 2020.
 
 <<Tổng quan>> {{Overall}}, [[the most striking change|thay đổi nổi bật nhất]] was [[a shift from food to housing|sự chuyển dịch từ thực phẩm sang nhà ở]] as the main household expense. {{In addition}}, the share spent on leisure [[almost doubled|gần như tăng gấp đôi]] [[over the forty-year period|trong suốt 40 năm]].
@@ -89,6 +107,12 @@
 } },
 
     { id: 't1-students', task: 1, ref: 'students', band: '8.0', words: 174,
+      notes: {
+          "TA": "Bảng số liệu được tóm lược bằng xu hướng chung và hai quốc gia tăng mạnh nhất; chọn số liệu có chủ đích, nhấn vào chuyện Country B vượt Country A.",
+          "CC": "Gom nhóm theo kiểu biến động (A và C tăng rồi giảm; B và D tăng liên tục; E dao động); liên kết rõ ràng bằng By contrast, Even more remarkable, Despite.",
+          "LR": "Từ vựng đa dạng cho xu hướng: climbed, fell back slightly, nearly doubling, almost tripled, fluctuated, recovering.",
+          "GRA": "Kết hợp mệnh đề quan hệ (which allowed it to overtake...) với phân từ và nhượng bộ although; câu dài vẫn được kiểm soát tốt."
+      },
       text: `<<Mở bài>> The table [[provides information about|cung cấp thông tin về]] [[the number of international students|số lượng sinh viên quốc tế]] enrolled at universities in five countries in 2010, 2015 and 2020.
 
 <<Tổng quan>> {{Overall}}, most of the countries [[attracted more overseas students|thu hút nhiều du học sinh hơn]] over the decade, with Countries B and D [[recording the most significant growth|ghi nhận mức tăng trưởng đáng kể nhất]]. Country E, {{meanwhile}}, [[remained the least popular destination|vẫn là điểm đến kém hấp dẫn nhất]] [[throughout the period|trong suốt giai đoạn]].
@@ -118,6 +142,12 @@
 } },
 
     { id: 't1-museums', task: 1, ref: 'museums', band: '8.0', words: 170,
+      notes: {
+          "TA": "Tổng quan chỉ ra bảo tàng dẫn đầu sau 2008 và cú giảm chung ở năm cuối; số liệu đỉnh và đáy từng đường đều có, kèm phép so sánh 'two fifths'.",
+          "CC": "Thân bài 1 kể về hai bảo tàng lớn đến 2016, thân bài 2 gom Art Gallery và giai đoạn sụt giảm; chuyển ý bằng However, meanwhile, In the final period.",
+          "LR": "Từ vựng chính xác: overtaken, went on to peak, rose more modestly, fell dramatically, lost two fifths, almost halved.",
+          "GRA": "Đa dạng thì và cấu trúc (overtaken, went on to peak, against 145,000); mệnh đề quan hệ không xác định dùng chuẩn."
+      },
       text: `<<Mở bài>> The line graph [[shows changes in|cho thấy sự thay đổi của]] [[visitor numbers|lượng khách tham quan]] at three museums in a city [[between 2000 and 2020|từ năm 2000 đến 2020]].
 
 <<Tổng quan>> {{Overall}}, the Science Centre [[became the most visited attraction|trở thành điểm tham quan đông khách nhất]] after 2008, {{while}} the Art Gallery [[consistently attracted the fewest visitors|luôn thu hút ít khách nhất]]. [[It is also noticeable that|Cũng có thể thấy rằng]] all three museums [[experienced a sharp drop|trải qua sự sụt giảm mạnh]] in the final year.
@@ -147,6 +177,12 @@
 } },
 
     { id: 't1-commute', task: 1, ref: 'commute', band: '8.0', words: 176,
+      notes: {
+          "TA": "Overall mô tả đặc trưng riêng của từng thành phố thay vì liệt kê; mọi con số đều chính xác và được so sánh bằng tỉ lệ (almost twice, nearly double).",
+          "CC": "Mỗi đoạn xử lý hai thành phố có đặc điểm tương phản; nối bằng In contrast, Nevertheless, whereas.",
+          "LR": "Từ vựng phong phú, tránh lặp: dominant, a more balanced distribution, stood out for, preferred option, not far behind.",
+          "GRA": "Câu phức phong phú, dùng chuẩn mệnh đề quan hệ và so sánh bội số; dấu câu chính xác."
+      },
       text: `<<Mở bài>> The bar chart [[compares the proportion of workers|so sánh tỉ lệ người lao động]] in four cities who [[travelled to work by|đi làm bằng]] car, public transport or bicycle in 2021.
 
 <<Tổng quan>> {{Overall}}, [[each city had a distinct commuting pattern|mỗi thành phố có thói quen đi lại riêng]]: cars [[were the dominant mode of transport|là phương tiện chủ đạo]] in City W, public transport was most popular in City X, {{and}} cycling [[played a much larger role|đóng vai trò lớn hơn nhiều]] in City Z than elsewhere.
@@ -176,6 +212,12 @@
 } },
 
     { id: 't1-glass', task: 1, ref: 'glass', band: '8.0', words: 174,
+      notes: {
+          "TA": "Tổng quan nêu số giai đoạn (bảy) và bản chất tuần hoàn của quy trình; đầy đủ mọi bước từ thu gom đến giao hàng, kể cả điều kiện 1.500°C.",
+          "CC": "Trình tự thời gian mạch lạc: First, Next, Once it is clean, In the next stage, Finally; vòng khép kín được nối lại ở câu cuối.",
+          "LR": "Thuật ngữ quy trình chính xác: sorting plant, impurities, cullet, molten glass, furnace, được giải thích gọn bằng mệnh đề quan hệ.",
+          "GRA": "Dùng thể bị động nhất quán và đa dạng (is collected, is crushed, being cleaned) cùng mệnh đề quan hệ và cấu trúc kết quả; không lỗi."
+      },
       text: `<<Mở bài>> The diagram [[illustrates the process by which|minh họa quy trình mà qua đó]] used glass bottles [[are recycled into|được tái chế thành]] new ones.
 
 <<Tổng quan>> {{Overall}}, there are seven stages [[in the process|trong quy trình]], [[beginning with|bắt đầu với]] the collection of used bottles and [[culminating in|kết thúc bằng]] the delivery of new bottles to shops, which means that [[the process forms a continuous cycle|quy trình tạo thành một vòng tuần hoàn liên tục]].
@@ -205,6 +247,12 @@
 } },
 
     { id: 't1-town', task: 1, ref: 'town', band: '8.0', words: 185,
+      notes: {
+          "TA": "Tổng quan nêu hướng thay đổi chính (công nghiệp nhường chỗ nhà ở và giải trí) và những gì được giữ nguyên; mô tả vị trí đầy đủ theo phương hướng.",
+          "CC": "Chia theo phía tây và phía đông đường Main Street rất rõ ràng, kết bằng câu tổng kết 'all of the changes were confined to the western half'.",
+          "LR": "Từ vựng bản đồ chính xác: occupied by, replaced by, demolished, divided between, has been preserved, remained largely unchanged.",
+          "GRA": "Dùng nhuần nhuyễn hiện tại hoàn thành và quá khứ để đối chiếu hai thời điểm; bị động đa dạng, mệnh đề quan hệ chuẩn."
+      },
       text: `<<Mở bài>> The maps [[illustrate the changes that have taken place in|minh họa những thay đổi đã diễn ra ở]] the centre of a small town [[between 2000 and the present day|từ năm 2000 đến nay]].
 
 <<Tổng quan>> {{Overall}}, the town centre [[has become more residential|đã trở nên mang tính dân cư hơn]] and [[better served by public transport|được phục vụ tốt hơn bởi giao thông công cộng]], with the industrial area [[making way for|nhường chỗ cho]] housing and entertainment. {{However}}, the shops and the park [[have been retained|được giữ lại]].
@@ -234,6 +282,12 @@
 } },
 
     { id: 't2-p1', task: 2, ref: 'p1', band: '8.0', words: 279,
+      notes: {
+          "TR": "Trả lời đúng câu hỏi mức độ đồng ý: chấp nhận ý \"cost should never prevent talented young people from studying\" nhưng phản đối đại học miễn phí hoàn toàn, lập trường giữ nhất quán đến kết bài. Cả lợi ích (các nước Bắc Âu) lẫn gánh nặng thuế, quá tải giảng đường đều có lý do và ví dụ, rồi đề xuất giải pháp thay thế.",
+          "CC": "Bố cục bốn thân bài rõ: lợi ích, phản biện, giải pháp, kết. Các từ nối \"However\", \"Moreover\" và \"In this way\" dẫn dắt tự nhiên, không lạm dụng. Mỗi đoạn mở bằng câu chủ đề, và \"which means that\" nối hệ quả về thuế rất mạch lạc.",
+          "LR": "Từ vựng học thuật chính xác và đúng collocation: \"crippling debts\", \"a more highly skilled workforce\", \"means-tested grants\", \"income-contingent loans\". Dùng \"subsidising\" thay cho paying, \"disadvantaged backgrounds\" tránh lặp từ, ít lỗi chọn từ.",
+          "GRA": "Câu phức đa dạng: mệnh đề nhượng bộ \"While I accept that...\", mệnh đề quan hệ \"many of whom never attended university\", câu bị động \"no longer be deterred\" và \"would be determined by ability rather than wealth\". Gần như không có lỗi ngữ pháp hay dấu câu."
+      },
       text: `<<Mở bài>> [[The question of who should pay for higher education|Vấn đề ai nên chi trả cho giáo dục đại học]] [[has long been a matter of debate|từ lâu đã là chủ đề tranh luận]]. {{While}} I accept that [[cost should never prevent|chi phí không bao giờ nên ngăn cản]] talented young people from studying, I do not believe that university should be completely free for everyone.
 
 <<Thân bài 1>> <<Nhượng bộ>> [[It is undeniable that|Không thể phủ nhận rằng]] free tuition [[would bring certain benefits|sẽ mang lại một số lợi ích]]. <<Giải thích>> Students from low-income families would no longer [[be deterred by|bị cản bước bởi]] high fees or [[graduate with crippling debts|tốt nghiệp với khoản nợ nặng nề]], and society as a whole [[would gain from|sẽ được hưởng lợi từ]] a more highly skilled workforce. <<Ví dụ>> {{For instance}}, several Nordic countries [[offer tuition-free degrees|cung cấp bằng đại học miễn học phí]], and they [[consistently rank among|liên tục nằm trong nhóm]] the best-educated nations in the world.
@@ -245,6 +299,12 @@
 <<Kết bài>> {{In conclusion}}, {{although}} free university education [[appears attractive|có vẻ hấp dẫn]] [[at first glance|thoạt nhìn]], I believe that [[a targeted system of financial aid|hệ thống hỗ trợ tài chính có trọng tâm]] is [[a more sustainable and equitable solution|giải pháp bền vững và công bằng hơn]], as it protects both opportunity and public finances.` },
 
     { id: 't2-p5', task: 2, ref: 'p5', band: '8.0', words: 267,
+      notes: {
+          "TR": "Phản hồi trực diện quan điểm \"should take priority\": đồng ý tăng chi môi trường nhưng không đặt trên y tế, giáo dục, và nhất quán đến \"a balanced approach\". Lý lẽ về lũ lụt, bệnh nhân chờ phẫu thuật và thuế carbon có ví dụ cụ thể, thuyết phục.",
+          "CC": "Mạch lập luận rõ: thừa nhận mối đe dọa môi trường, rồi \"Nevertheless\" chuyển sang dịch vụ thiết yếu, sau đó \"Furthermore\" cho thấy hai mục tiêu không cạnh tranh. Dùng \"In addition\" và \"For instance\" đúng chỗ, kết bài thu gọn gọn gàng.",
+          "LR": "Dùng từ chính xác theo chủ đề: \"flood defences\", \"reconstruction costs\", \"carbon taxes\", \"the most vulnerable groups\". Cụm \"serve several goals at once\" và \"generate revenue rather than consume it\" diễn đạt tự nhiên, ít lặp từ.",
+          "GRA": "Cấu trúc đa dạng: câu nhượng bộ \"Although I agree that...\", mệnh đề quan hệ \"which integrates\"... nối bằng \"which\", cụm phân từ \"benefiting both the environment and society\". Ngữ pháp chính xác, dấu câu chuẩn."
+      },
       text: `<<Mở bài>> [[In recent years|Trong những năm gần đây]], [[the effects of climate change|tác động của biến đổi khí hậu]] have led some people to argue that environmental protection should [[receive a larger share of|nhận phần lớn hơn của]] public funding than any other service. {{Although}} I agree that environmental spending must increase, I disagree that it should [[take priority over|được ưu tiên hơn]] essential services such as healthcare and education.
 
 <<Thân bài 1>> <<Nhượng bộ>> [[There is no doubt that|Không còn nghi ngờ gì rằng]] environmental problems [[pose a serious threat to|gây ra mối đe dọa nghiêm trọng cho]] human well-being. <<Giải thích>> Floods, droughts and air pollution [[cause enormous economic losses|gây thiệt hại kinh tế khổng lồ]] and [[put pressure on|gây áp lực lên]] other public services, {{especially}} hospitals. <<Ví dụ>> {{For example}}, a city that invests in flood defences today may [[save far more|tiết kiệm được nhiều hơn hẳn]] in reconstruction costs [[in the long run|về lâu dài]].
@@ -256,6 +316,12 @@
 <<Kết bài>> {{In conclusion}}, {{while}} the environment clearly deserves greater investment, I believe that [[a balanced approach|một cách tiếp cận cân bằng]] which [[integrates environmental goals into|lồng ghép mục tiêu môi trường vào]] all areas of public spending is far more effective than [[placing it above|đặt nó lên trên]] everything else.` },
 
     { id: 't2-p8', task: 2, ref: 'p8', band: '8.0', words: 263,
+      notes: {
+          "TR": "Nêu rõ lập trường \"strongly disagree\" và giữ đến kết bài, vẫn thừa nhận lợi ích răn đe và ngăn tái phạm. Phát triển đầy đủ vì sao án dài không hiệu quả (tội phạm bốc đồng, nhà tù \"breeding grounds\") rồi đề xuất phòng ngừa và phục hồi.",
+          "CC": "Cấu trúc nhượng bộ rồi phản bác rõ ràng với \"Admittedly\", \"However\", \"In my view\". Chuỗi nhân quả \"As a result\" nối ý mượt, \"Likewise\" và \"Such programmes\" giúp ý liền mạch giữa các câu.",
+          "LR": "Từ vựng chuyên đề tốt: \"act as a deterrent\", \"reoffending rates\", \"rehabilitation schemes\", \"root causes\", \"reintegrate into society\". Biến hóa từ gốc (reoffend, offenders, criminals) khéo, không lặp thô.",
+          "GRA": "Kết hợp tốt câu phức: \"Many crimes are committed on impulse..., so offenders rarely weigh up...\", mệnh đề \"as inmates mix with more experienced criminals\", cấu trúc bị động \"have been shown to\". Không thấy lỗi đáng kể."
+      },
       text: `<<Mở bài>> Some people argue that [[imposing longer prison sentences|áp dụng án tù dài hơn]] is the most effective way to [[tackle crime|giải quyết tội phạm]]. {{Although}} harsh punishment [[may have a role to play|có thể có vai trò nhất định]] for serious offenders, I strongly disagree that it is the best solution.
 
 <<Thân bài 1>> <<Nhượng bộ>> [[Admittedly|Phải thừa nhận rằng]], longer sentences [[offer some advantages|mang lại một số lợi ích]]. <<Giải thích>> Dangerous criminals who are kept behind bars [[are unable to reoffend|không thể tái phạm]], {{and}} the threat of a lengthy sentence [[may act as a deterrent|có thể đóng vai trò răn đe]] for some potential offenders. {{Moreover}}, [[victims and their families|nạn nhân và gia đình họ]] often feel that justice has been done when punishment is severe.
@@ -267,6 +333,12 @@
 <<Kết bài>> {{In conclusion}}, {{while}} lengthy sentences may be [[justified for|hợp lý đối với]] the most violent criminals, they are not the best way to reduce crime. [[Prevention and rehabilitation|Phòng ngừa và cải tạo]] offer a far more lasting solution, benefiting both offenders and society.` },
 
     { id: 't2-p14', task: 2, ref: 'p14', band: '8.0', words: 269,
+      notes: {
+          "TR": "Trả lời đúng ý \"largely agree\": phòng bệnh hiệu quả chi phí hơn nhưng không bỏ rơi người bệnh. Lý do rõ (tiết kiệm, chất lượng sống) kèm ví dụ chiến dịch chống thuốc lá và đột quỵ, đồng thời có đoạn phản biện hợp lý \"Nevertheless\".",
+          "CC": "Mỗi đoạn một ý chính với \"The main argument\", \"Furthermore\", \"Nevertheless\". Từ nối đối lập \"By contrast\" và \"whereas\" giúp so sánh phòng bệnh với chữa bệnh rõ ràng. Kết bài nhắc lại cả hai vế cân đối.",
+          "LR": "Vốn từ y tế phong phú, chính xác: \"chronic conditions\", \"cost-effective\", \"follow-up care\", \"partially disabled\", \"materialise\". Cụm \"easing the pressure on hospitals\" tự nhiên, ít lặp từ.",
+          "GRA": "Đa dạng cấu trúc: so sánh \"far more cost-effective\", mệnh đề \"A campaign that persuades people to...\", \"whereas even successful treatment often leaves...\", \"since many are caused by genetic factors or ageing\". Chính xác về thì và dấu câu."
+      },
       text: `<<Mở bài>> Governments [[face difficult choices|đối mặt với những lựa chọn khó khăn]] about how to spend limited health budgets. I largely agree that [[public health campaigns|các chiến dịch y tế cộng đồng]] aimed at preventing illness [[represent better value for money|đáng đồng tiền hơn]] than treatment, {{although}} the needs of those who are already ill [[must not be neglected|không được phép bị xem nhẹ]].
 
 <<Thân bài 1>> <<Câu chủ đề>> The main argument for prevention is that it is [[far more cost-effective|hiệu quả về chi phí hơn nhiều]]. <<Giải thích>> Treating chronic conditions such as diabetes and heart disease [[requires expensive medication|đòi hỏi thuốc men đắt đỏ]], long hospital stays and [[years of follow-up care|nhiều năm chăm sóc theo dõi]]. {{By contrast}}, a campaign that [[persuades people to|thuyết phục mọi người]] stop smoking or [[exercise regularly|tập thể dục thường xuyên]] costs relatively little [[yet benefits millions|nhưng mang lại lợi ích cho hàng triệu người]]. <<Ví dụ>> {{For example}}, [[anti-smoking campaigns|các chiến dịch chống hút thuốc]] in many countries [[have contributed to|đã góp phần vào]] a steady fall in smoking rates, [[easing the pressure on|giảm bớt áp lực lên]] hospitals.
@@ -278,6 +350,12 @@
 <<Kết bài>> {{In conclusion}}, I believe that prevention should [[receive a greater share of|nhận phần lớn hơn của]] health spending because it [[saves both money and lives|tiết kiệm cả tiền bạc lẫn sinh mạng]] [[in the long term|về lâu dài]]. {{However}}, this should be achieved [[without compromising|mà không làm ảnh hưởng đến]] care for existing patients.` },
 
     { id: 't2-p17', task: 2, ref: 'p17', band: '8.0', words: 275,
+      notes: {
+          "TR": "Lập trường \"completely disagree\" rõ ngay mở bài, giữ đến cuối. Thừa nhận lợi ích internet rồi phản bác bằng hai lý lẽ: \"access to information is not the same as education\" và vai trò xã hội của trường. Có ví dụ đại dịch và học nhóm.",
+          "CC": "Thân bài chia rõ: nhượng bộ, vai trò giáo viên, phát triển xã hội, với \"However\", \"Moreover\", \"In addition\", \"Indeed\". Mỗi đoạn có câu chủ đề, câu kết \"Rather than disappearing\" nâng ý thành dự báo hợp lý.",
+          "LR": "Từ vựng chính xác và đa dạng: \"reliable sources\", \"misleading ones\", \"the discipline to study independently\", \"social development\", \"resolve conflicts\". Thay đổi cách nói tốt, ít lặp.",
+          "GRA": "Câu phức đúng và linh hoạt: \"Children need teachers to guide..., explain... and help them distinguish...\", mệnh đề quan hệ \"which are essential skills for adult life\", cấu trúc \"when schools closed...\". Gần như không lỗi."
+      },
       text: `<<Mở bài>> [[The rapid growth of online resources|Sự phát triển nhanh chóng của tài nguyên trực tuyến]] has led some people to predict that schools will soon [[become obsolete|trở nên lỗi thời]]. I completely disagree with this view, {{as}} schools provide [[far more than just|nhiều hơn hẳn chứ không chỉ]] access to information.
 
 <<Thân bài 1>> <<Nhượng bộ>> [[It is true that|Đúng là]] the internet has [[transformed the way people learn|thay đổi cách con người học tập]]. <<Giải thích>> Students can now watch lectures by leading experts, [[take online courses|tham gia các khóa học trực tuyến]] and find answers to almost any question [[within seconds|chỉ trong vài giây]]. <<Ví dụ>> {{For instance}}, many learners [[have mastered|đã thành thạo]] programming or foreign languages [[entirely through|hoàn toàn thông qua]] free websites and video tutorials. {{In addition}}, digital platforms allow people in remote areas to [[gain access to|tiếp cận]] high-quality materials that were once [[available only to|chỉ dành cho]] students in major cities.
@@ -289,6 +367,12 @@
 <<Kết bài>> {{In conclusion}}, {{although}} online information is [[a valuable supplement to|nguồn bổ trợ quý giá cho]] classroom learning, it cannot replace schools. [[Rather than disappearing|Thay vì biến mất]], schools are likely to [[adapt by integrating|thích nghi bằng cách tích hợp]] digital tools into their teaching.` },
 
     { id: 't2-p24', task: 2, ref: 'p24', band: '8.0', words: 270,
+      notes: {
+          "TR": "Nêu rõ quan điểm lợi lớn hơn hại và giữ đến cuối. Phần bất lợi (học phí cao, \"culture shock\") được thừa nhận, rồi ba lợi ích: ngôn ngữ, độc lập, nghề nghiệp, đều có ví dụ cụ thể như sinh viên Việt Nam học kỹ thuật ở Úc.",
+          "CC": "Trình tự liệt kê rõ với \"Firstly\", \"Secondly\", \"In addition\" sau đoạn nhượng bộ \"Admittedly\". Câu \"these challenges are usually temporary, whereas the advantages last a lifetime\" làm cầu nối tốt giữa hai phần.",
+          "LR": "Từ vựng chính xác và tự nhiên: \"daunting experience\", \"homesickness\", \"enhance career prospects\", \"cross-cultural communication skills\", \"resilient\". Cụm \"up-to-date technical knowledge\" dùng đúng ngữ cảnh.",
+          "GRA": "Câu đa dạng: mệnh đề thời gian \"when they must adapt to...\", \"since students use it every day\", cụm \"a student who arrives in the UK with intermediate English may become...\". Ngữ pháp và dấu câu ổn định, không lỗi."
+      },
       text: `<<Mở bài>> [[A growing number of|Ngày càng nhiều]] young people are choosing to [[pursue their degrees overseas|theo học đại học ở nước ngoài]]. {{Although}} this choice [[involves certain difficulties|kéo theo một số khó khăn]], I believe that the benefits [[clearly outweigh|vượt trội rõ rệt so với]] the drawbacks.
 
 <<Thân bài 1>> <<Nhượng bộ>> [[Admittedly|Phải thừa nhận rằng]], studying abroad [[can be a daunting experience|có thể là một trải nghiệm đầy thử thách]]. <<Giải thích>> International students often [[pay significantly higher tuition fees|trả học phí cao hơn đáng kể]] than local students, {{in addition to}} the cost of accommodation and travel. Many also [[struggle with homesickness|vật lộn với nỗi nhớ nhà]] and [[culture shock|sốc văn hóa]], {{especially}} in their first year, when they must [[adapt to|thích nghi với]] unfamiliar food, weather and teaching methods.

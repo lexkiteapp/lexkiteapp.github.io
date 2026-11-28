@@ -9,7 +9,7 @@ const rj = f => JSON.parse(fs.readFileSync(f, 'utf8'));
 // (a) kế hoạch
 const { pts } = build(), px = buildPx().topics, P = buildPath(pts, px), W = pathWords();
 ok(P.days.length === pts.length && P.days.every((d, n) => d[2] === pts[n].id && d[3] === pts[n].level), `${P.days.length} ngày = ${pts.length} điểm ngữ pháp, mỗi điểm đúng 1 ngày, theo thứ tự cấp`);
-ok(P.days[0][0] === 0 && P.days.at(-1)[1] === W.length && P.days.every((d, n) => n === 0 || (d[0] === P.days[n - 1][1] && d[1] > d[0])), `từ phủ liên tục ${W.length} từ, ngày nào cũng có từ mới`);
+ok(P.days[0][0] === 0 && P.days.at(-1)[1] === Math.min(W.length, P.days.length * 8) && P.days.every((d, n) => n === 0 || (d[0] === P.days[n - 1][1] && d[1] > d[0])), `từ phủ liên tục ${P.days.at(-1)[1]}/${W.length} từ (≤ 8/ngày; phần sau vào Ôn tập qua "Từ mở rộng" của hub), ngày nào cũng có từ mới`);
 ok(P.days.length === P.plan.g.length && P.files['dy.js'].includes('ESX.dyp=function planDay'), 'dy.js mang đúng hàm planDay của path-lib (một nguồn, trình duyệt tính lại ngày)');
 const cids = P.days.map(d => d[6]).filter(Boolean);
 ok(new Set(cids).size === cids.length && cids.length === Math.min(P.calls.length, Math.floor(P.days.length / CALL_EVERY)) && cids.every(id => P.calls.some(c => c.id === id)), `cuộc gọi: ${cids.length} lần, mỗi cuộc đúng 1 lần, id có thật`);
@@ -40,11 +40,39 @@ require('./lazyfix.js')(w, fs, path, WEB, errors);
 const tick = (ms = 20) => new Promise(r => setTimeout(r, ms)); for (let k = 0; k < 100 && !w.document.querySelector('#modeGrid'); k++) await tick(100); // chờ route khởi động (#/practice) vẽ xong, tránh nó vẽ đè lên màn đang thử
 ok(!errors.length, 'nạp mã + bundle esday không lỗi' + (errors.length ? ': ' + errors.join(' | ') : ''));
 const { App, UI } = w, $ = x => w.document.querySelector(x), $$ = x => [...w.document.querySelectorAll(x)];
-App.loadScript = async src => { w.eval(fs.readFileSync(path.join(WEB, src), 'utf8')); };
+App.loadScript = async src => { w.eval(fs.readFileSync(path.join(WEB, src), 'utf8')); }; App.loadCss = async () => {};
 UI.tts = () => {}; w.localStorage.clear(); w.sessionStorage.clear();
 await App.esday(); await tick(60);
 ok(fetched.some(u => /packs\/es\/wd\.json\?v=/.test(u)) && fetched.some(u => /wd-en\.json/.test(u)) && !Object.keys(P.files).some(f => /^wd/.test(f)), 'từ lộ trình tải từ packs/es/*.json kèm ?v=băm (ngoài web/cpack)');
-ok($$('a.chip[href*="esd?d="]').length === P.days.length && $('a.btn.primary[href="#/practice/esd?d=1"]'), 'hub: mọi ngày có ô, nút Bắt đầu ngày 1');
+// Hub mới (owner 23/11: bỏ lưới 125 ô): hero vòng tiến độ + thẻ Hôm nay + tuần thu gọn, trạng thái rõ, thưởng tuần
+const WKS = Math.ceil(P.days.length / 7), DAYK = 'lk.es.day', WKK = 'lk.es.wk';
+ok($('.tp .tp-ring[role=progressbar]') && $('.tp-hero h1') && $('.tp-today a.tp-go[href="#/practice/esd?d=1"]') && $$('.tp-today li').length >= 2, 'hub: hero có vòng tiến độ, thẻ Hôm nay liệt kê các phần + nút Bắt đầu ngày 1');
+ok($$('details.tp-w').length === WKS && $$('details.tp-w[open]').length === 1 && $$('.tp-d').length === 7 && !$('a.chip[href*="esd?d="]') && !$$('details.tp-w:not([open]) .tp-d').length, `hub: ${WKS} tuần, chỉ tuần hiện tại mở (7 ngày), tuần sau chưa vẽ hàng, không còn lưới ô số`);
+ok($('.tp-d.today[aria-current=step]') && $$('.tp-d.lock').length === 6 && $$('.tp-d.done').length === 0 && $('.tp-d.today .tp-st').textContent.includes('▶') && $('.tp-d.lock .tp-st').textContent.includes('🔒'), 'hub: trạng thái hôm nay / chưa tới (mờ + khoá)');
+// Đợt 3: thẻ Ôn tập (số từ đến hạn của ngôn ngữ này → #/review) + kết quả kiểm tra cấp lấy từ điểm đề thi đã lưu (≥ 70 = đạt)
+{ await tick(40); const rv = $('#tpRev');
+  ok(rv && !rv.hidden && /\S/.test(rv.textContent) && !/\{n\}/.test(rv.textContent), 'hub: thẻ Ôn tập hiện (chưa có từ đến hạn → "không có gì để ôn")');
+  w.localStorage.setItem('lk.es.x', JSON.stringify({ A1: { 1: { rd: 55, ls: 85 } } })); await App.esday(); await tick(60);
+  ok($('.tp-stg li.on .tp-sgt.ok') && !$$('.tp-stg li:not(.on) .tp-sgt').length, 'hub: điểm đề thi A1 85 ≥ 70 → chặng A1 hiện "Đạt"');
+  w.localStorage.setItem('lk.es.x', JSON.stringify({ A1: { 1: { rd: 55 } } })); await App.esday(); await tick(60);
+  ok($('.tp-stg li.on .tp-sgt') && !$('.tp-stg li.on .tp-sgt.ok') && /55/.test($('.tp-stg li.on .tp-sgt').textContent), 'hub: điểm 55 < 70 → hiện điểm cao nhất, chưa đạt');
+  w.localStorage.removeItem('lk.es.x'); await App.esday(); await tick(60); }
+// Đợt 2: mỗi ngày có mục tiêu "làm được gì" (cando.json, 15 ngôn ngữ) hiện ở thẻ Hôm nay; thẻ chặng có nút kiểm tra cấp (đề DELE/SIELE sẵn có)
+{ const cd = JSON.parse(fs.readFileSync('content/target/es/cando.json', 'utf8')), LG = Object.keys(JSON.parse(fs.readFileSync('content/target/es/path-ui.json', 'utf8')));
+  ok(LG.length === 15 && LG.every(l => P.days.every((d, n) => (cd[l] || {})[pts[n].id] && cd[l][pts[n].id].length <= 160)), 'cando.json: mục tiêu mỗi ngày đủ 15 ngôn ngữ, ≤ 160 ký tự');
+  ok(/^🎯 /.test($('.tp-today .tp-goal').textContent) && $$('.tp-stg a.tp-btn[href^="#/practice/esx?lv="]').length >= 3, 'hub: thẻ Hôm nay có mục tiêu 🎯; mỗi chặng có nút kiểm tra cấp (esx?lv=)'); }
+// Khung chặng CEFR (đợt 1 khung khóa đa ngôn ngữ): thẻ chặng A1/A2/B1 (+B2 sắp có) có tên + mục tiêu + tiến độ; lần đầu hỏi trình độ → điểm bắt đầu, không đánh dấu xong ngày nào
+{ const A1n = P.days.filter(d => d[3] === 'A1').length, A2at = P.days.findIndex(d => d[3] === 'A2');
+  ok($$('.tp-stg li').length === 4 && $$('.tp-stg li.on').length === 1 && $$('.tp-stg li.soon').length === 1 && /0\/\d+/.test($('.tp-stg li.on small').textContent) && /Español|Spanish/.test($('.tp-stg li.on .tp-sgc').textContent) && !/\{[a-zA-Z]\}/.test($('.tp-stg').textContent), 'hub: thẻ chặng A1/A2/B1 + B2 sắp có, có mục tiêu "làm được gì" (tên ngôn ngữ thay {L}) và tiến độ x/y ngày');
+  ok($$('#tpAsk [data-start]').length === 3, 'hub: lần đầu hỏi trình độ (3 lựa chọn)');
+  $$('#tpAsk [data-start]')[1].click(); await tick(20);
+  ok(w.localStorage.getItem('lk.es.start') === String(A2at) && !$('#tpAsk') && $(`.tp-today a.tp-go[href="#/practice/esd?d=${A2at + 1}"]`) && !w.localStorage.getItem('lk.es.day'), `hub: chọn "biết cơ bản" → hôm nay nhảy tới ngày ${A2at + 1} (đầu A2, sau ${A1n} ngày A1), không đánh dấu xong ngày nào`);
+  w.localStorage.removeItem('lk.es.start'); await App.esday(); await tick(60); }
+{ const w2 = $$('details.tp-w')[1]; w2.open = true; w2.dispatchEvent(new w.Event('toggle')); ok($$('details.tp-w')[1].querySelectorAll('.tp-d').length === 7 && $$('details.tp-w[open] .tp-rw').length === 2, 'hub: mở tuần 2 → vẽ lười 7 ngày + hàng thưởng tuần'); }
+w.localStorage.setItem(DAYK, JSON.stringify(Object.fromEntries(P.days.slice(0, 7).map((d, n) => [n, 'wgpc'])))); await App.esday(); await tick(60);
+{ const sec = $$('details.tp-w')[0]; sec.open = true; sec.dispatchEvent(new w.Event('toggle')); ok(sec.classList.contains('done') && $$('.tp-d.done').length === 7 && $('.tp-today a.tp-go[href="#/practice/esd?d=8"]'), 'hub: xong 7 ngày → tuần 1 ✓, hôm nay nhảy sang ngày 8');
+  const b = sec.querySelector('[data-claim="0"]'); ok(b && !b.disabled, 'hub: tuần xong → nút nhận thưởng'); if (b) { b.click(); await tick(20); ok(JSON.parse(w.localStorage.getItem(WKK))['0'] === 1 && $$('details.tp-w')[0].querySelector('[data-claim="0"]').disabled, 'hub: nhận thưởng một lần (ghi lk.es.wk, nút khoá)'); } }
+w.localStorage.removeItem(DAYK); w.localStorage.removeItem(WKK); await App.esday(); await tick(60);
 await App.esday('1'); await tick(60);
 ok($$('section.card').length === 3 && $$('[data-sp]').length >= 6 && $('a[href^="#/practice/es?lv=A1&p=ser-identity"]') && $('a[href^="#/practice/esp?tp="]'), 'ngày 1: từ mới + ngữ pháp (đúng điểm) + phát âm, có nút nghe');
 $('#dsMk').click(); await tick(20);

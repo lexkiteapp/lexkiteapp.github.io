@@ -8,7 +8,7 @@
 //   2) gợi ý ngôn ngữ (cuối <body>): trình duyệt/ app dùng ngôn ngữ khác trang đang xem → dải nhỏ, đóng được (chỉ người thật, sau khi vẽ).
 // Nội dung: content/landing/<lang>.json (en là gốc – khóa thiếu lấy từ en; vi viết riêng). Nhãn nhỏ dùng lại bản dịch app (web/js/i18n/<lang>.js).
 // Dùng: node scripts/build-landing.mjs [--check]   (--check: không ghi, báo lỗi nếu file trong web/ chưa dựng lại – chạy trong npm test)
-import { slimCss } from './lib/landing-slim.mjs';
+import { slimCss, dropDead } from './lib/landing-slim.mjs';
 import fs from 'node:fs';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
@@ -77,7 +77,7 @@ export const installSection = (c, D = INSTALL) => { const phone = esc(c.install.
   return `<section id="install" data-install class="w-full mb-20"><div class="mb-8"><h2 class="${RES_H}">${esc(c.install.h)}</h2><p class="${RES_P}">${esc(c.install.p)}</p></div><div class="inst">${liveChannels(D).filter(ch => ch.id !== 'cws').map(ch => `<a class="${GA_V3}" href="${esc(storeHref(ch, 'inst', D))}" target="_blank" data-ch="${ch.id}">${SLIM(/^(ios|play)$/.test(ch.id) ? PHONE : DESK)}<span class="inst-t"><small>${esc(ch.devices)}</small><b>${esc(ch.name)}</b></span></a>`).join('')}</div><p class="inst-n ${RES_P}">${phone}</p><p class="inst-m" lang="en">${esc(D.trademarks)}</p></section>`; };
 // Từ nổi bật → trang từ /<lang>/words/<từ> (liên kết sâu từ trang chủ, 13 ngôn ngữ; nguồn content/seo/home-words.json do scripts/seo/home-words.mjs chọn, test kiểm còn index được).
 const HW = fs.existsSync(new URL('content/seo/home-words.json', R)) ? JSON.parse(rd('content/seo/home-words.json')) : {};
-const HW_H = { es: 'Palabras en inglés más consultadas', pt: 'Palavras em inglês mais pesquisadas', fr: 'Mots anglais les plus recherchés', de: 'Meistgesuchte englische Wörter', id: 'Kata bahasa Inggris yang paling sering dicari', th: 'คำศัพท์ภาษาอังกฤษที่คนค้นหามากที่สุด', zh: '最常查询的英语单词', ja: 'よく調べられる英単語', ko: '많이 찾는 영어 단어', hi: 'सबसे ज़्यादा खोजे जाने वाले अंग्रेज़ी शब्द', ar: 'أكثر الكلمات الإنجليزية بحثًا', ru: 'Популярные английские слова', tr: 'En çok aranan İngilizce kelimeler' };
+const HW_H = { vi: 'Từ tiếng Anh được tra nhiều nhất', en: 'Most looked-up English words', es: 'Palabras en inglés más consultadas', pt: 'Palavras em inglês mais pesquisadas', fr: 'Mots anglais les plus recherchés', de: 'Meistgesuchte englische Wörter', id: 'Kata bahasa Inggris yang paling sering dicari', th: 'คำศัพท์ภาษาอังกฤษที่คนค้นหามากที่สุด', zh: '最常查询的英语单词', ja: 'よく調べられる英単語', ko: '많이 찾는 영어 단어', hi: 'सबसे ज़्यादा खोजे जाने वाले अंग्रेज़ी शब्द', ar: 'أكثر الكلمات الإنجليزية بحثًا', ru: 'Популярные английские слова', tr: 'En çok aranan İngilizce kelimeler' };
 const TW_CSS = '.tw{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0;margin:0 0 1rem}.tw a{display:inline-flex;align-items:center;min-height:44px;padding:0 .9rem;border:1px solid color-mix(in srgb,currentColor 25%,transparent);border-radius:999px;text-decoration:none;color:inherit}';
 export const wordsSection = lang => { const L = (HW[lang] || []); if (!L.length) return '';
   return `<section id="top-words" class="w-full mb-20"><div class="mb-8"><h2 class="${RES_H}">${esc(HW_H[lang])}</h2></div><ul class="tw">${L.map(([sl, w, g]) => `<li><a href="/${lang}/words/${sl}"><span lang="en"${lang === 'ar' ? ' dir="ltr"' : ''}>${esc(w)}</span>${g ? ` · ${esc(g)}` : ''}</a></li>`).join('')}</ul></section>`; };
@@ -112,7 +112,7 @@ export function purgeCss(css, page) {
 }
 // Khung Stitch: CSS biên dịch cho cả nhóm trang → compact() (scripts/lib/st-web.mjs) chỉ giữ luật trang dùng, bỏ nhánh data-theme (trang tĩnh theo
 // prefers-color-scheme), bỏ biến --st-* thừa và đổi tên lớp Tailwind dài thành tên ngắn – không đổi hình, giữ landing ≤ 16 KB gzip.
-function renderPurged(lang) { return compact(themePage(renderFull(lang))); } // themePage (PR 303): chống nháy + luật màu theo nút giao diện → compact giữ nhánh [data-theme]
+function renderPurged(lang) { return dropDead(compact(themePage(renderFull(lang)))); } // themePage (PR 303): chống nháy + luật màu theo nút giao diện → compact giữ nhánh [data-theme]
 // ----- Thu gọn JS nội tuyến (terser: bỏ khoảng trắng/chú thích, đổi tên biến cục bộ – không đổi hành vi) sau khi đã lọc CSS (lọc CSS đọc tên lớp trong script
 // từ bản gốc). 27/10: ru 16489 B gzip trên Node 22 > 16384 → còn ≈ 16 000 B, không cắt nội dung/tính năng, không nâng ngân sách.
 // render() giữ đồng bộ: mọi đoạn script của 15 trang được thu gọn sẵn một lần lúc nạp module (await cấp cao nhất, xem MINI bên dưới).

@@ -125,7 +125,10 @@
       view.innerHTML = `<div class="study-wrap"><div class="card empty"><div class="em">🃏</div><h2>${t('Chưa có flashcard nào')}</h2><p>${t('Thêm từ từ thư viện hoặc tra từ điển để bắt đầu.')}</p><div class="row center"><a class="btn primary" href="#/library">${t('Mở thư viện')}</a><a class="btn" href="#/dict">${t('Tra từ')}</a></div></div></div>`;
       return;
     }
-    session = { queue: buildQueue(ahead), done: 0, again: 0, missed: [], total: 0, xp: 0, g: [0, 0, 0, 0], t0: Date.now(), reverse: !!session && session.reverse, mode: session && session.mode };
+    session = {
+      queue: buildQueue(ahead), done: 0, again: 0, missed: [], total: 0, xp: 0, g: [0, 0, 0, 0],
+      t0: Date.now(), reverse: !!session && session.reverse, mode: session && session.mode,
+    };
     // Từ widget màn hình chính/khóa (#/review?w=từ): đưa đúng thẻ đang hiện lên đầu phiên ôn
     const pin = query && query.get && String(query.get('w') || '').toLowerCase();
     if (pin && state.cards[pin]) session.queue = [pin, ...session.queue.filter(k => k !== pin)];
@@ -397,6 +400,7 @@
   let games = null;
   const lazyGame = k => (...a) => { const h = location.hash; return App.lazy('pgames').then(() => { if (location.hash !== h || !window.StudyGames) return; games = games || StudyGames({ accent, emptySource, haptic, head, mean, norm, picOk, pool, practiceDone, runQuiz, srcName }); games[k](...a); }).catch(() => toast(t('Không tải được – thử lại sau'))); };
   const runMatch = lazyGame('runMatch'), runSpeak = lazyGame('runSpeak'), runBlitz = lazyGame('runBlitz'), runRhythm = lazyGame('runRhythm');
+  const runPicmatch = lazyGame('runPicmatch'), runCrossword = lazyGame('runCrossword');
 
   // ================= TRUNG TÂM LUYỆN TẬP =================
   const MODES = {
@@ -407,6 +411,8 @@
     test: { em: '📝', get name() { return t('Bài kiểm tra'); }, run: src => runQuiz(src, 'test') },
     blitz: { em: '⏱️', get name() { return t('Thử thách 60 giây'); }, run: runBlitz },
     rhythm: { em: '🥁', get name() { return t('Nhịp điệu'); }, run: runRhythm },
+    picmatch: { em: '🖼️', get name() { return t('Ghép tranh'); }, run: runPicmatch },
+    crossword: { em: '🧩', get name() { return t('Ô chữ mỗi ngày'); }, run: runCrossword },
     match: { em: '⚡', get name() { return t('Ghép thẻ'); }, run: runMatch },
     speak: { em: '🎙️', get name() { return t('Luyện phát âm'); }, run: runSpeak },
     esp: { em: '🇪🇸', get name() { return t('Luyện phát âm'); }, run: (src, q) => App.need('espr').then(() => App.espron && App.espron(q.get('tp'), q.get('m'))) }, // phát âm TBN W3 (js/cpack/es-app/pron-ui.js; danh sách chủ đề khi không có m)
@@ -588,7 +594,7 @@
   function runQuiz(src, mode, as) {
     const FX = window.LessonFx;
     const list = pool(src);
-    const n = mode === 'test' ? 20 : 10;
+    const n = mode === 'test' ? 20 : /[?&]mini=1\b/.test(location.hash) ? 6 : 10; // ?mini=1 = bài 3 phút (Hôm nay) – 6 câu
     const items = shuffle(list).slice(0, Math.min(n, list.length));
     if (!items.length) return emptySource(src);
     const types = { mcq: ['mcq-vi'], cloze: ['type-cloze'], listen: ['type-listen'], test: ['mcq-vi', 'mcq-en', 'type-cloze', 'type-listen', 'type-vi'] }[mode];

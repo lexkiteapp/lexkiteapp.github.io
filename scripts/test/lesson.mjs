@@ -78,6 +78,36 @@ const C = {
   ok(keys === base, 'mpic: không làm lệch thứ tự/loại của các dạng khác');
 }
 {
+  // dict: chép chính tả câu ngắn (opts.dict – web bật; mặc định không sinh → vectors native không đổi)
+  const P = E.pickWords(C, { now: NOW, n: 6 }), seeds = Array.from({ length: 30 }, (_, k) => k + 1), mk = (seed, o) => E.build(P, Object.assign({ seed, perWord: 2 }, o));
+  const hit = seeds.filter(sd => mk(sd, { dict: true }).some(i => i.type === 'dict')), it = mk(hit[0], { dict: true }).find(i => i.type === 'dict');
+  ok(hit.length >= 3, `dict: có xuất hiện (${hit.length}/${seeds.length} bài)`);
+  ok(seeds.every(sd => mk(sd, { dict: true }).filter(i => i.type === 'dict').length <= 1), 'dict: tối đa 1 bài/bài học');
+  const nw = E.toks(it.answer).length;
+  ok(it.card && nw >= 3 && nw <= 8 && it.hints.length === 0 && E.HARD(it) && E.check(it, it.answer) && E.check(it, it.answer.toUpperCase() + '.') && !E.check(it, it.answer + ' extra') && !E.check(it, ''), 'dict: câu 3–8 từ, chấm không phân biệt hoa/thường + dấu câu, thiếu/thừa từ = sai');
+  ok(!seeds.some(sd => mk(sd, {}).some(i => i.type === 'dict')) && !seeds.some(sd => mk(sd, { dict: true, off: { listen: true } }).some(i => i.type === 'dict')), 'dict: không bật opts.dict / tắt âm thanh → không sinh');
+  ok(!seeds.some(sd => mk(sd, { dict: true, only: E.KIND.speak }).some(i => i.type === 'dict')), 'dict: nút/làn có only[] không chứa → không sinh');
+  const ad = E.adapt(it, { listen: true });
+  ok(ad.type === 'build' && ad.tiles.length === nw && ad.prompt && E.check(ad, ad.tiles.slice().sort((x, y) => E.toks(it.answer).indexOf(x) - E.toks(it.answer).indexOf(y))), 'dict: không nghe được → thành xếp câu (đủ ô, có đề)');
+  const D = E.diffWords('She go to scool every day', 'She goes to school every day.');
+  ok(D.map(x => x.w).join(' ') === 'She go to scool every day' && D.filter(x => !x.ok).map(x => x.w).join() === 'go,scool' && E.diffWords('a b c', 'a c').filter(x => !x.ok).map(x => x.w).join() === 'b', 'dict: diffWords đánh dấu từ sai/thừa');
+  ok(E.HINTS.dict === undefined && E.KIND.listen.join() === 'gap,build,type,match', 'dict: HINTS/KIND xuất ra (đối chiếu native) không đổi');
+}
+{
+  // fix: sửa lỗi câu (bật bằng opts.gold – mục lỗi có sẵn; mặc định không sinh → vectors native không đổi)
+  const GE = [{ w: 'She go to school every day.', r: 'She goes to school every day.', why: 'Add -es after she.' }];
+  const gold = w => (w === 'afraid' ? GE : []), P = E.pickWords(C, { now: NOW, n: 6 }), seeds = Array.from({ length: 30 }, (_, k) => k + 1), mk = (seed, o) => E.build(P, Object.assign({ seed, perWord: 2 }, o));
+  const F = E.fixOf(GE[0], E.rng(5));
+  ok(F && F.answer === 'go' && F.fixed === GE[0].r && F.options.length === 4 && F.options.includes('go') && new Set(F.options.map(E.norm)).size === 4 && F.options.every(o => E.toks(F.sent).includes(o)), 'fix: fixOf → từ sai duy nhất + 4 ô lấy từ chính câu');
+  ok(!E.fixOf({ w: 'The school provides us books.', r: 'The school provides us with books.' }, E.rng(1)) && !E.fixOf({ w: 'Want to play together this weekend?', r: 'Want to hang out this weekend?' }, E.rng(1)) && !E.fixOf({ w: 'It is it is good.', r: 'It is good.' }, E.rng(1)) && !E.fixOf({ w: 'Go home.', r: 'Go now.' }, E.rng(1)) && !E.fixOf(null, E.rng(1)), 'fix: thiếu từ / đổi cả cụm / từ lặp / câu quá ngắn / không dữ liệu → null');
+  const hit = seeds.filter(sd => mk(sd, { gold }).some(i => i.type === 'fix')), it = mk(hit[0], { gold }).find(i => i.type === 'fix');
+  ok(hit.length >= 3 && hit.length < seeds.length, `fix: hiếm nhưng có (${hit.length}/${seeds.length} bài)`);
+  ok(it.card && it.answer === 'go' && it.options.includes('go') && it.fixed === GE[0].r && it.sent === GE[0].w && it.hints.join() === 'fifty' && !E.HARD(it) && E.check(it, 'go') && !E.check(it, 'school'), 'fix: đề + đáp án + chấm (chọn từ sai)');
+  ok(!seeds.some(sd => mk(sd, {}).some(i => i.type === 'fix')) && !seeds.some(sd => mk(sd, { gold: () => [] }).some(i => i.type === 'fix')), 'fix: không bật opts.gold / không có mục lỗi → không sinh');
+  ok(!seeds.some(sd => mk(sd, { gold, only: E.KIND.listen }).some(i => i.type === 'fix')), 'fix: nút/làn có only[] → không sinh');
+  ok(E.HINTS.fix === undefined && E.KIND.listen.join() === 'gap,build,type,match', 'fix: HINTS/KIND xuất ra (đối chiếu native) không đổi');
+}
+{
   const has = w => w === 'key card';
   const items = E.build(E.pickWords(C, { now: NOW, n: 6 }), { seed: 3, hasImg: has, perWord: 2 });
   const of = w => items.filter(i => i.word === w).map(i => i.type);
@@ -242,11 +272,19 @@ async function solve(right) {
   if (it.type === 'q') { const opts = [...w.document.querySelectorAll('.lsn-opts .lsn-opt')]; (right ? opts.find(o => o.dataset.o === it.answer) : opts.find(o => o.dataset.o !== it.answer)).click(); $('#lsnCheck').click(); await tick(); return; }
   if (it.type === 'match') {
     const B = s2 => [...w.document.querySelectorAll(`.lsn-match .lsn-opt[data-s="${s2}"]`)];
-    if (!right) { const a = B('w')[0], b = B('m').find(x => x.dataset.m !== a.dataset.m); a.click(); b.click(); }
+    if (!right) { const a = B('w')[0], b = B('m').find(x => x.dataset.m !== a.dataset.m); a.click(); b.click(); if (w.document.querySelector('.lsn-xframe .lsn-match.v2s-ex-match')) ok(b.textContent.length > 3 && !b.disabled && !a.disabled && a.getAttribute('aria-pressed') === 'false', 'ghép cặp: sai có phản hồi trên ô, ô vẫn bấm lại được'); }
+    const X = w.document.querySelector('.lsn-xframe .lsn-match.v2s-ex-match');
+    if (X) { // Ghép cặp có hình: ô hình + loa riêng (không lồng nút) trên MỌI ô tiếng Anh, đếm cặp; mỗi cặp đúng 1 màu + 1 dây; sai có trạng thái thấy được rồi tự trả về
+      ok(B('w').every(b => b.querySelector('.lsn-xpic') && (b.querySelector('.lsn-xpic img') || b.querySelector('.lsn-xpic .material-symbols-outlined'))), 'ghép cặp: mọi ô tiếng Anh có ảnh hoặc icon');
+      ok(X.querySelectorAll('.lsn-msay').length === B('w').length && !X.querySelector('button button'), 'ghép cặp: loa trên mọi ô tiếng Anh, không lồng button');
+      ok(/0\/4/.test($('#lsnPairs').textContent), 'ghép cặp: đếm cặp 0/4');
+      ok(B('w').concat(B('m')).every(b => b.textContent === b.textContent.trim() || b.dataset.s), 'ghép cặp: ô giữ nguyên móc');
+    }
     for (const a of B('w')) { if (a.disabled) continue; a.click(); B('m').find(x => x.dataset.m === a.dataset.m).click(); }
+    if (X) { ok(new Set(B('w').map(b => b.dataset.p)).size === 4 && X.querySelectorAll('.lsn-wires g').length === 4 && /4\/4/.test($('#lsnPairs').textContent), 'ghép cặp: 4 cặp đúng = 4 màu + 4 dây + đếm 4/4'); }
     await tick(300); return;
   }
-  if (it.type === 'type') { const inp = $('#lsnIn'); inp.value = right ? it.answer : 'nope'; inp.dispatchEvent(new w.Event('input')); $('#lsnCheck').click(); await tick(); return; }
+  if (it.type === 'type' || it.type === 'dict') { const inp = $('#lsnIn'); inp.value = right ? it.answer : 'nope'; inp.dispatchEvent(new w.Event('input')); $('#lsnCheck').click(); await tick(); return; }
   if (it.type === 'build' || it.type === 'tr') {
     const want = right ? it.answer.split(' ') : it.answer.split(' ').reverse();
     for (const word of want) { const b = [...w.document.querySelectorAll('#lsnBank .lsn-tile:not(.used)')].find(x => x.textContent === word); if (b) b.click(); }
@@ -312,7 +350,7 @@ w.localStorage.setItem('lk.lsn.path.demo', '0'); w.localStorage.removeItem('lk.l
 w.location.hash = '#/lesson/go?demo=1'; await App.routes.lesson('go'); await tick(320);
 {
   const D = w.document, V = $('#lsn.lsn-v2'), say0 = [];
-  ok(V && D.querySelector('.v2-lesson-question') && $('.lsn-bar') && $('#lsnBub').textContent.length > 3, 'v2: dựng khung Stitch (thanh tiến độ + lời nhắc), giữ #lsn');
+  ok(V && D.querySelector('.v2-ex-frame') && $('.lsn-bar') && $('#lsnBub').textContent.length > 3, 'v2: dựng khung Stitch (thanh tiến độ + lời nhắc), giữ #lsn');
   ok(!D.querySelector('.lsn-ask, .lsn-duo') && $('a.lsn-x') && $('a.lsn-x').getAttribute('href') === '#/lesson?demo=1', 'v2: nút ✕ thoát về bản đồ; không còn khối giáo viên cũ');
   ok($('.lsn-bar').getAttribute('role') === 'progressbar' && $('#lsnFill') && /%$/.test($('#lsnPct').textContent) && $('#lsnQn'), 'v2: thanh tiến độ ARIA + % + Câu n/m');
   const T = st().teacher, tw = $('.lsn-tchw'), card = $('.lsn-qcard');
@@ -325,7 +363,7 @@ w.location.hash = '#/lesson/go?demo=1'; await App.routes.lesson('go'); await tic
     const f = $('#lsnFoot'), still = () => ($('#lsnTch .tch-still') || {}).src || '';
     ok(f && f.classList.contains('bad') && !f.hidden && f.querySelector('.v2s-feedback-wrong') && $('#lsn').contains(f) && !/\blsn-foot\b/.test(f.className), 'v2: sai → tấm Stitch feedback-wrong nằm TRONG luồng (không cố định → không che đáp án)');
     ok(it0.type === 'match' || f.textContent.includes(ans0.split(' ')[0]), 'v2: tấm sai có đáp án đúng');
-    ok(/concern/.test(still()) && $('#lsnTch .tch-rig').classList.contains('posed'), 'v2: sai → Ama ảnh tĩnh concern ngay chỗ cũ (sau thẻ đề bài)');
+    ok(/concern/.test(still()) && $('#lsnTch .tch-rig').classList.contains('posed'), 'v2: sai → Ama ảnh tĩnh concern ngay chỗ cũ (cạnh bong bóng)');
     ok($('#lsnNext') && $('#lsnNext').textContent.trim().length > 2 && !$('#lsnCheck').offsetParent, 'v2: nút Đã hiểu (#lsnNext) thay chân Kiểm tra');
     if (it0.card) { const dk = f.querySelector('.lsn-dict'), sp = dk ? [...dk.querySelectorAll('button[data-speak]')] : []; ok(dk && dk.textContent.includes(it0.card.word) && (sp.length === 2 ? new Set(sp.map(b => b.dataset.accent)).size === 2 : sp.length === 1) && sp.every(b => b.getAttribute('aria-label')), 'v2.1 dict: thẻ từ điển Stitch trong tấm sai – từ + loa đúng giọng (UK ≠ US → 2 loa, giống nhau → 1 loa), có aria-label'); }
     if (['q', 'gap', 'mean', 'pic'].includes(it0.type) && (it0.options || []).length) { const os = [...D.querySelectorAll('#lsnBody.lsn-opts .lsn-opt')]; ok(D.querySelectorAll('#lsnBody .lsn-otag').length === (os.some(b => b.dataset.o === st().pick) ? 2 : 1) && os.every(b => b.querySelector('.text-\\[22px\\]')) && D.querySelector('#lsnBody .lsn-osub'), 'v2.1 sai: thẻ đáp án chữ to + nhãn phụ (nghĩa) + tag Đáp án của bạn / Lựa chọn đúng (Stitch feedback-wrong)'); }
@@ -337,7 +375,7 @@ w.location.hash = '#/lesson/go?demo=1'; await App.routes.lesson('go'); await tic
   const seen = new Set(); let g2 = 0;
   while (st() && st().sess && !st().sess.done && g2++ < 40) {
     const it = st().sess.cur; seen.add(it.type);
-    const listens = !it.noAudio && ['gap', 'build', 'say', 'type'].includes(it.type), speaks = it.type === 'say' || (it.type === 'pic' && !it.choice);
+    const listens = !it.noAudio && ['gap', 'build', 'say', 'type', 'dict'].includes(it.type), speaks = it.type === 'say' || (it.type === 'pic' && !it.choice);
     ok(!!$('#lsnPlay').hidden === !listens && (!speaks || $('#lsnNoS')) && (!listens || $('#lsnNoL')) && $('#lsnRep'), `v2: nút nghe/bỏ qua đúng dạng (${it.type})`);
     if (['q', 'gap', 'mean', 'pic'].includes(it.type) && (it.options || []).length) { const og = $('#lsnBody.lsn-opts'); ok(og && og.querySelectorAll('.lsn-opt[data-o]').length === it.options.length && !D.querySelector('#card-A, #card-B'), `v2: lưới đáp án A–D (${it.type})`); }
     await solve(true);
@@ -583,6 +621,57 @@ for (const v2 of [true, false]) {
     let g3 = 0; while (st() && st().sess && !st().sess.done && g3++ < 40) { const c = st().sess.cur; await solve(true); if (c.type !== 'line') { $('#lsnNext').click(); await tick(); } }
   }
   delete w.VImg; w.localStorage.removeItem('lk.lsn.path.demo');
+}
+for (const v2 of [true, false]) {
+  // fix trên giao diện v2 + v1: câu sai trong đề (lang=en) + 4 từ, chọn từ sai → đúng; chọn nhầm → tấm sai có câu đã sửa
+  App.ux1On = () => v2;
+  w.LESSON_GOLD = new Proxy({}, { get: (_, k) => (typeof k === 'string' ? [{ w: 'She go to school every day.', r: 'She goes to school every day.', why: 'Add -es after she.' }] : undefined) });
+  let F1 = null;
+  w.localStorage.setItem('lk.lsn.off', JSON.stringify({ listen: Date.now() + 36e5 })); // đang không nghe được → không sinh dict (nó tranh chỗ dạng fix trong bài demo cố định hạt giống)
+  for (let pos = 0; pos < 24 && !F1; pos++) {
+    w.localStorage.setItem('lk.lsn.path.demo', String(pos)); w.location.hash = '#/lesson/go?demo=1'; await App.routes.lesson('go'); await tick(120);
+    if (st() && st().items.some(i => i.type === 'fix')) F1 = st();
+  }
+  ok(F1, 'fix UI: bài demo có dạng tìm từ sai khi có mục lỗi sẵn');
+  if (F1) {
+    let g = 0;
+    while (st() && st().sess && !st().sess.done && st().sess.cur.type !== 'fix' && g++ < 40) { const c0 = st().sess.cur; await solve(true); if (c0.type !== 'line') { $('#lsnNext').click(); await tick(); } }
+    const it = st().sess.cur, D = w.document;
+    if (it.type === 'fix') {
+      const tiles = () => [...D.querySelectorAll('#lsnBody .lsn-opt')], sentEl = [...D.querySelectorAll('[lang="en"]')].find(x => x.textContent.includes('She go to school'));
+      ok(tiles().length === 4 && tiles().some(b => b.dataset.o === 'go') && sentEl && !D.querySelector('#lsnBub').textContent.includes('goes'), 'fix UI: câu sai nằm trong đề (lang=en), 4 ô từ, không lộ câu đúng');
+      ok(!$('#lsnPlay') || $('#lsnPlay').hidden, 'fix UI: không có nút nghe');
+      if (v2) { $('#lsnHint').click(); await tick(20); ok(tiles().length === 3 && tiles().some(b => b.dataset.o === 'go'), 'fix UI: gợi ý fifty bỏ 1 ô sai, còn đáp án'); }
+      tiles().find(b => b.dataset.o !== 'go').click(); $('#lsnCheck').click(); await tick();
+      ok($('#lsnFoot.bad') && D.querySelector('#lsnFoot').textContent.includes('She goes to school every day.') && !errors.length, 'fix UI: chọn sai → tấm đỏ + câu đã sửa');
+      $('#lsnNext').click(); await tick();
+    }
+    let g3 = 0; while (st() && st().sess && !st().sess.done && g3++ < 40) { const c = st().sess.cur; await solve(true); if (c.type === 'fix') ok(!!$('#lsnFoot.ok'), 'fix UI: chọn đúng từ sai → đúng'); if (c.type !== 'line') { $('#lsnNext').click(); await tick(); } }
+  }
+  delete w.LESSON_GOLD; w.localStorage.removeItem('lk.lsn.path.demo'); w.localStorage.removeItem('lk.lsn.off');
+}
+{
+  // dict UI: nghe + gõ cả câu; sai → tấm đỏ có câu đúng + câu đã gõ (từ sai gạch ngang)
+  let D1 = null;
+  for (let pos = 0; pos < 24 && !D1; pos++) {
+    w.localStorage.setItem('lk.lsn.path.demo', String(pos)); w.location.hash = '#/lesson/go?demo=1'; await App.routes.lesson('go'); await tick(120);
+    if (st() && st().items.some(i => i.type === 'dict')) D1 = st();
+  }
+  ok(D1, 'dict UI: bài demo có dạng nghe và chép câu');
+  if (D1) {
+    let g = 0;
+    while (st() && st().sess && !st().sess.done && st().sess.cur.type !== 'dict' && g++ < 40) { const c0 = st().sess.cur; await solve(true); if (c0.type !== 'line') { $('#lsnNext').click(); await tick(); } }
+    const it = st().sess.cur, D = w.document;
+    if (it.type === 'dict') {
+      ok(!!$('#lsnIn') && !!$('#lsnPlay') && !D.querySelector('#lsnBub').textContent.includes(it.answer), 'dict UI: có ô gõ + nút nghe, đề không lộ câu');
+      const ws = it.answer.split(' '); ws[ws.length - 1] = 'zzzq';
+      const inp = $('#lsnIn'); inp.value = ws.join(' '); inp.dispatchEvent(new w.Event('input')); $('#lsnCheck').click(); await tick();
+      ok($('#lsnFoot.bad') && D.querySelector('#lsnFoot').textContent.includes(it.answer) && !!D.querySelector('#lsnFoot .lsn-ddiff s') && !errors.length, 'dict UI: gõ sai → tấm đỏ + câu đúng + từ sai gạch ngang');
+      $('#lsnNext').click(); await tick();
+    }
+    let g3 = 0; while (st() && st().sess && !st().sess.done && g3++ < 40) { const c = st().sess.cur; await solve(true); if (c.type === 'dict') ok(!!$('#lsnFoot.ok'), 'dict UI: gõ đúng câu → đúng'); if (c.type !== 'line') { $('#lsnNext').click(); await tick(); } }
+  }
+  w.localStorage.removeItem('lk.lsn.path.demo');
 }
 console.log(`\n${total - fails}/${total} lesson`);
 // Nội dung mọi từ × dạng × ngôn ngữ (docs/LESSON-UX-V2.md §4) – chạy kèm tại đây để package.json không đổi

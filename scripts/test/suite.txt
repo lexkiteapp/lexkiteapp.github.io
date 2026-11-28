@@ -30,15 +30,20 @@ node scripts/speak/build.mjs
 node scripts/test/speak-split.mjs
 node scripts/test/speak.mjs
 node scripts/test/i18n-single.mjs
+node scripts/test/rtl-i18n.mjs
 node scripts/test/i18n-pack.mjs
 node scripts/test/fmt-stable.mjs
 node scripts/test/gen-guard.mjs
+node scripts/test/gen-pool-fallback.mjs
+node scripts/test/call-tl-order.mjs
+node scripts/test/stray-files.mjs
 node scripts/test/lexicon-expand.mjs
 node scripts/test/sentence-asr.mjs
 node scripts/test/i18n-english.mjs
 node scripts/test/tsc-check.mjs
 node scripts/test/unit.mjs
 node scripts/test/syntax-check.mjs
+node scripts/test/no-conflict-markers.mjs
 node scripts/blog-pipeline.mjs gate
 node scripts/test/ci-header-scope.mjs
 node scripts/test/feel.mjs
@@ -95,6 +100,7 @@ node scripts/test/feedback-eval.mjs
 node scripts/test/route-race.mjs
 node scripts/test/exit-guard.mjs
 node scripts/test/focus-early.mjs
+node scripts/test/skills-skel.mjs
 node scripts/test/review-done.mjs
 node scripts/test/league.mjs
 node scripts/test/speak-ipa.mjs
@@ -121,6 +127,7 @@ node scripts/test/social-admin.mjs
 node scripts/test/social-meta.mjs
 node scripts/test/social-meta-oauth.mjs
 node scripts/test/social-first-comment.mjs
+node scripts/test/social-carousel.mjs
 node scripts/test/studio.mjs
 node scripts/test/report.mjs
 node scripts/test/report-ui.mjs
@@ -137,6 +144,7 @@ node scripts/test/pages-skip.mjs
 node scripts/test/sync-pack.mjs
 node scripts/test/target-lang.mjs
 node scripts/test/tl-picker.mjs
+node scripts/test/exam-sheet.mjs
 node scripts/test/es-conjugate.mjs
 node scripts/test/fr-conjugate.mjs
 node scripts/test/sync-ctx.mjs
@@ -177,6 +185,7 @@ node scripts/test/accounts.mjs
 node scripts/test/ios-sign-patch.mjs
 node scripts/test/asc-signing.mjs
 node scripts/test/ai-pool.mjs
+node scripts/test/ai-share.mjs
 node scripts/test/ai-local.mjs
 node scripts/test/admin-prefs.mjs
 node scripts/test/mail-prefs.mjs
@@ -222,6 +231,8 @@ node scripts/test/i18n-switch.mjs web
 ! node scripts/test/a11y.js web 2>/dev/null | grep -q NOLABEL
 node scripts/test/explain-check.mjs
 node scripts/test/size-budget.mjs
+node scripts/test/cpack-pr-clean.mjs
+node scripts/test/budget-shape.mjs
 node scripts/test/js-budget.mjs
 node scripts/test/readtest-dedupe.mjs
 node scripts/test/shell-size.mjs
@@ -277,6 +288,7 @@ node scripts/test/brand-check.mjs
 node scripts/test/token-contrast.mjs
 node scripts/stitch-sync-palette.mjs --check
 node scripts/social/build-channel-kit.mjs --check
+node scripts/test/channel-kit-media.mjs
 node scripts/social/build-page-info.mjs --check
 node scripts/test/characters-gate.mjs
 node scripts/test/teacher-native.mjs
@@ -294,6 +306,9 @@ node scripts/test/crawl.js web
 node scripts/test/links-js.mjs dist
 node scripts/test/seo-sitemap.mjs dist
 node scripts/test/seo-pages.mjs dist
+node scripts/test/seo-topics.mjs dist dist-words
+node scripts/test/ielts-band.mjs
+node scripts/test/seo-verb-forms.mjs
 node scripts/test/word-depth.mjs
 node scripts/test/tools-pages.mjs
 node scripts/test/authority-pages.mjs
@@ -307,7 +322,10 @@ node scripts/test/pron-features.mjs
 node scripts/test/crashlytics.mjs
 node scripts/test/deep-links.mjs
 node scripts/test/stories.mjs
+node scripts/test/stories-chip.mjs
+node scripts/stories/build-lib.mjs --check
 node scripts/content-qa/exam-format-check.mjs
+node scripts/test/ielts-type-coverage.mjs
 node scripts/test/lesson-why.mjs
 node scripts/test/lesson-card.mjs
 node scripts/test/sentence-punct.mjs
@@ -336,6 +354,7 @@ node scripts/test/shell-lazy.mjs
 node scripts/test/css-lazy.mjs
 node scripts/test/ux1-route-bundles.mjs
 node scripts/test/path-skel.mjs
+node scripts/test/native-lazy.mjs
 node scripts/test/build-hash.mjs
 node scripts/test/self-fonts.mjs
 node scripts/test/video-pron.mjs
@@ -347,6 +366,9 @@ node scripts/test/lesson-drag.mjs
 node scripts/test/theme-switch.mjs web
 node scripts/test/review-lookup.js web
 node scripts/test/hit-retry.mjs
+node scripts/test/tr-race.mjs
+node scripts/test/topic-leave.mjs
+node scripts/test/tr-packs.mjs
 node scripts/test/ci-policy.mjs
 node scripts/test/ffmpeg-setup-policy.mjs
 node scripts/test/scroll-boot.mjs
@@ -362,6 +384,7 @@ node scripts/test/vocab-img-worth.mjs
 node scripts/test/lastmod.mjs
 node scripts/test/sitemap-lastmod.mjs
 node scripts/test/indexnow-wait.mjs
+node scripts/test/serp-overrides.mjs
 node scripts/test/outcomes.mjs
 node scripts/test/today-debt.mjs
 node scripts/test/ci-shards-busy.mjs
@@ -402,6 +425,9 @@ node scripts/test/cpack.mjs
 node scripts/test/scan-roots.mjs
 node scripts/test/token-drift.mjs --self
 node scripts/test/token-drift.mjs
+node scripts/test/speak-pre-cls.mjs
+node scripts/test/route-longtask.mjs
+node scripts/test/sweep-longtask-scope.mjs
 node scripts/test/st-web-i18n.mjs
 node scripts/test/store-submit.mjs
 node scripts/store/release-notes.mjs --check
@@ -442,12 +468,15 @@ node scripts/test/is-main-guard.mjs
 node scripts/test/big-data.mjs
 node scripts/test/heavy-rerun.mjs
 node scripts/test/heavy-main.mjs
+node scripts/test/main-guards.mjs
 node scripts/test/json-dupkeys.mjs
 node scripts/test/cls-chrome.mjs
 node scripts/test/es-practice.mjs
 node scripts/test/es-pron.mjs
 node scripts/test/fr-pron.mjs
+node scripts/test/tl-audio.mjs
 node scripts/test/es-path.mjs
+node scripts/test/tl-day-routes.mjs
 node scripts/test/ext-version.mjs
 node scripts/test/skills-hub.mjs
 node scripts/test/phrasebook.mjs
@@ -476,6 +505,7 @@ node scripts/test/yt-stats-op.mjs
 node scripts/test/social-stats-ui.mjs
 node scripts/test/l1-notes.mjs
 node scripts/test/qengine-flag.mjs
+node scripts/test/qengine-norm.mjs
 node scripts/test/qwk.mjs
 node scripts/test/es-native-bundle.mjs
 node scripts/test/workflow-injection.mjs
@@ -514,7 +544,25 @@ node scripts/test/dialog.mjs
 node scripts/test/main-no-cancel.mjs
 node scripts/test/workflow-startup.mjs
 node scripts/test/score-card.mjs
+node scripts/test/voice-diary.mjs
 node scripts/stitch-v2-convert.mjs --check
 node scripts/test/reward-rules.mjs
 node scripts/test/game-end.mjs
 node scripts/say-native/slang.mjs --check
+node scripts/test/topic-depth.mjs
+node scripts/test/play-crossword.mjs
+node scripts/test/play-picmatch.mjs
+node scripts/test/gt-bands.mjs
+node scripts/test/qengine-types.mjs
+node scripts/test/meta-attr.mjs
+node scripts/test/social-audit.mjs
+node scripts/test/select-cta-guard.mjs
+node scripts/test/home-cta-one.mjs
+node scripts/test/lesson-lip-late.mjs
+node scripts/test/review-queue-size.mjs
+node scripts/test/interpret-frame.mjs
+node scripts/test/test-cache.mjs
+node scripts/test/size-guard-warn.mjs
+node scripts/test/gh-direct-fetch.mjs
+node scripts/test/gh-quota.mjs
+node scripts/test/seo-word-images.mjs

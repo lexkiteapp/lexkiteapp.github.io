@@ -170,6 +170,14 @@ export function violations(file, src) {
     if (!t.events.has('push') || !/^  push:\s*\n(?:    .*\n)*?    branches:\s*\[?\s*main\b/m.test(String(src))) out.push(`${file}: workflow nặng phải có trigger push vào main cùng paths (luật 18: việc nặng chạy sau gộp)`);
     for (const j of js) if (j.id !== 'gate' && !/^    uses:/m.test(j.text) ? !(/^    needs:[^\n]*\bgate\b/m.test(j.text) && /^    if:[^\n]*needs\.gate\.outputs\.go == 'true'/m.test(j.text)) : false) out.push(`${file}: job "${j.id}" phải needs: gate và if: … needs.gate.outputs.go == 'true' (luật 11: việc nặng chờ npm test xanh)`);
   }
+  // luật 19 (24/11, hàng chờ 236 lượt): workflow npm-gate (native iOS/Android – macOS đắt) có job gate chờ npm test xanh cùng sha; mọi job khác needs: gate + if go
+  if (/^# ci-policy: npm-gate\b/m.test(src)) {
+    const js = jobs(src), g = js.find(j => j.id === 'gate');
+    if (!g || !/check_name=npm%20test/.test(g.text) || !/outputs:\s*\{\s*go:/.test(g.text) || !/sleep \d+/.test(g.text)) out.push(`${file}: npm-gate cần job "gate" chờ check-run npm test và xuất output go`);
+    for (const j of js) if (j.id !== 'gate' && !(/^    needs:[^\n]*\bgate\b/m.test(j.text) && /^    if:[^\n]*needs\.gate\.outputs\.go == 'true'/m.test(j.text))) out.push(`${file}: job "${j.id}" phải needs: gate và if: … needs.gate.outputs.go == 'true' (luật 19)`);
+  }
+  if (t.events.has('pull_request') && /runs-on:\s*macos/.test(String(src).replace(/^\s*#.*$/gm, '')) && !/^# ci-policy: (npm-gate|heavy-gate)\b/m.test(src) && !reason(src, 'fast-lane'))
+    out.push(`${file}: job macOS chạy trên PR mà không chờ npm test (luật 19) – thêm "# ci-policy: npm-gate" + job gate (mẫu native-ios.yml)`);
   // 10) (06/11 – stitch-web đỏ vì `timeout 600 npx playwright install --with-deps` treo apt hết 600 s, #780): cài Playwright qua scripts/ci/pw-install.sh
   //     (mỗi lượt ≤ 4 phút, thử lại 3 lượt, giết apt treo) – một lượt treo không còn làm đỏ job. Trừ mobile-qa.yml (nội dung bị mqa-parity khoá) và vòng thử lại tự viết.
   if (!/(^|\/)mobile-qa\.yml$/.test(file)) String(src).split('\n').forEach((l, n) => { if (!/^\s*#/.test(l) && /npx\s+(?:--yes\s+)?playwright(?:@[\w.]+)?\s+install\b/.test(l) && !/\bif timeout \d+ npx/.test(l)) out.push(`${file}:${n + 1}: cài Playwright trần – dùng \`bash scripts/ci/pw-install.sh [--with-deps] <trình duyệt>\` (trần + thử lại, luật 10)`); });
@@ -196,6 +204,23 @@ export function workflowRunList(src) {
   return blk ? [...blk[1].matchAll(/^      - ['"]?([^'"\n#]+?)['"]?\s*(?:#.*)?$/gm)].map(x => x[1].trim()) : [];
 }
 /** Vòng workflow_run trên cả thư mục: files = [[file, src]] → ['A → B → A', …]. */
+/** Luật 20 (26/11, GitHub Merge Queue cho main): ruleset main đòi status REQUIRED_CONTEXTS; trên nhánh hàng đợi gh-readonly-queue/* chỉ sự kiện `merge_group` sinh được chúng
+ *  (bộ canh required-gate.yml chỉ đánh giá head PR). Phải có đúng một workflow `merge_group` ghi từng context trên github.event.merge_group.head_sha, gom lượt theo head_sha,
+ *  mọi job có timeout; workflow khác nghe merge_group (không có `paths`, chạy MỌI PR trong hàng) phải ghi `# ci-policy: merge-group – <lý do>`. Trả [] nếu đạt. files = [[tên, nội dung]]. */
+export const REQUIRED_CONTEXTS = ['required-gate'];   // = required_status_checks của ruleset main (id 26316463) – đổi ruleset thì đổi ở đây
+export function mergeGroupViolations(files, required = REQUIRED_CONTEXTS) {
+  const out = [], mg = files.filter(([, s]) => triggers(s).events.has('merge_group'));
+  for (const ctx of required) {
+    const w = mg.filter(([, s]) => new RegExp(`context\\W{1,6}${ctx}\\b`).test(s));   // khớp "context":"x", context: x và dạng thoát \\"context\\":\\"x\\" trong lệnh curl
+    if (w.length !== 1) out.push(`ruleset đòi status "${ctx}" nhưng ${w.length} workflow merge_group ghi nó (cần đúng 1) – hàng đợi sẽ kẹt không bao giờ xanh`);
+    for (const [f, s] of w) {
+      if (!/concurrency:\s*\n?\s*group:[^\n]*merge_group\.head_sha/.test(s)) out.push(`${f}: concurrency phải gom theo github.event.merge_group.head_sha`);
+      if (!/statuses:\s*write/.test(s)) out.push(`${f}: thiếu permissions statuses: write để ghi "${ctx}"`);
+    }
+  }
+  for (const [f, s] of mg) if (!/^# ci-policy: (all-paths|merge-group)\b/m.test(s)) out.push(`${f}: nghe merge_group (không có paths) mà thiếu dòng "# ci-policy: all-paths – <lý do>"`);
+  return out;
+}
 export function chainCycles(files) {
   const name = (f, s) => ((s.match(/^name:\s*(.+)$/m) || [])[1] || f).trim().replace(/^['"]|['"]$/g, '');
   const edges = new Map();   // workflow nguồn → workflow bị kích hoạt
@@ -319,6 +344,13 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
     ok(+((ss.match(/const FPS_MIN = (\d+)/) || [])[1]) >= 50 && /m\.fps >= FPS_MIN/.test(ss), 'luật 15: story-stage FPS_MIN ≥ 50 và cổng dùng FPS_MIN');
     const rm = rg.match(/const FPS_MIN = \{ 1: (\d+), 4: (\d+) \}/); ok(rm && +rm[1] >= 55 && +rm[2] >= 50 && /good = m => m\.fps >= min/.test(rg), 'luật 15: teacher-rig FPS_MIN 1× ≥ 55, 4× ≥ 50');
     ok(/runSet\(15\)/.test(ss) && /runSet\(rate === 4 \? 15 : 5\)/.test(rg) && /fps-samples\.json/.test(ss) && /fps-samples\.json/.test(rg), 'luật 15: đo 15 mẫu + ghi fps-samples.json cho cả hai cổng'); }
+  { // luật 19: npm-gate (native) + job macOS trên PR
+    const ni = fs.readFileSync(path.join(WF, 'native-ios.yml'), 'utf8');
+    ok(!violations('native-ios.yml', ni).some(v => /luật 19/.test(v)), 'luật 19: native-ios.yml đạt');
+    ok(violations('native-ios.yml', ni.replace("  ios:\n    needs: gate\n", "  ios:\n")).some(v => /luật 19/.test(v)), 'luật 19: job ios thiếu needs: gate → lỗi');
+    ok(violations('native-ios.yml', ni.replace(/^# ci-policy: npm-gate.*\n/m, '')).some(v => /luật 19/.test(v)), 'luật 19: macOS trên PR không npm-gate/heavy-gate → lỗi');
+    const nt = fs.readFileSync(path.join(WF, 'npm-test.yml'), 'utf8'); ok(/^  shard:\n(?:.*\n)*?    needs: fast$/m.test(nt), 'luật 19: shard npm test phải needs: fast');
+  }
   // --- quét repo
   const files = fs.readdirSync(WF).filter(f => /\.ya?ml$/.test(f)), srcs = files.map(f => [f, fs.readFileSync(path.join(WF, f), 'utf8')]);
   for (const [f, s] of srcs) for (const v of violations(f, s)) ok(false, v);
@@ -394,6 +426,14 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
     const { ungated } = await import('../ci/bot-test-gate.mjs');
     for (const [f, s] of srcs) for (const why of ungated(s)) ok(false, `luật 17: ${f}: ${why}`); }
   for (const c of chainCycles(srcs)) ok(false, `vòng workflow_run: ${c}`);
+  for (const v of mergeGroupViolations(srcs)) ok(false, `luật 20 (merge queue): ${v}`);
+  { // luật 20: hồi quy – hàng đợi bật mà không workflow nào ghi required-gate → mọi PR kẹt
+    const good = 'on:\n  merge_group:\n    types: [checks_requested]\n# ci-policy: all-paths – x\npermissions: { statuses: write }\nconcurrency:\n  group: mq-${{ github.event.merge_group.head_sha }}\njobs:\n  g:\n    steps:\n      - run: |\n          curl -d \'{"state":"success","context":"required-gate"}\' x\n';
+    ok(mergeGroupViolations([['mq.yml', good]]).length === 0, 'luật 20: workflow merge_group đủ (context + head_sha + statuses:write) → đạt');
+    ok(mergeGroupViolations([]).length === 1 && /kẹt/.test(mergeGroupViolations([])[0]), 'luật 20: không có workflow merge_group nào ghi required-gate → đỏ');
+    ok(mergeGroupViolations([['mq.yml', good.replace('merge_group.head_sha', 'sha')]]).some(x => /head_sha/.test(x)), 'luật 20: concurrency không theo head_sha → đỏ');
+    ok(mergeGroupViolations([['mq.yml', good], ['b.yml', 'on:\n  merge_group:\njobs: {}\n']]).some(x => /b\.yml/.test(x)), 'luật 20: workflow merge_group thứ hai thiếu lý do all-paths → đỏ');
+    ok(mergeGroupViolations([['mq.yml', good.replace(/permissions:[^\n]*\n/, '')]]).some(x => /statuses: write/.test(x)), 'luật 20: thiếu statuses: write → đỏ'); }
   for (const k of ciParity(fs.readFileSync(path.join(WF, 'ci.yml'), 'utf8'), fs.readFileSync(path.join(ROOT, 'scripts/test/suite.txt'), 'utf8'))) ok(false, `ci.yml chạy "${k}" nhưng suite.txt (cổng PR) không có → PR xanh vẫn làm main đỏ`);
   ok(ciParity('run: node scripts/a.mjs\n- run: npx tsc -p x.json', 'node scripts/a.mjs').join() === 'tsc -p', 'ciParity bắt lệnh thiếu');
   // luật 15 (13/11): "tạm không chặn" phải có hạn – dòng `# tạm-không-chặn-tới: YYYY-MM-DD (issue #N)`; quá hạn mà còn marker → đỏ (không để bỏ chặn thành vĩnh viễn)

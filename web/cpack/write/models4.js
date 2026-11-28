@@ -2,6 +2,12 @@
 (function (g) {
   g.MODELS = (g.MODELS || []).concat([
     { id: 't2-p27', task: 2, ref: 'p27', band: '8.0', words: 274,
+      notes: {
+          "TR": "Nêu rõ lập trường \"largely a negative development\" và giữ nhất quán. Có nhượng bộ (\"Admittedly\") với ví dụ thật về quyên góp từ thiện, rồi phát triển phía tiêu cực bằng nhiều lý do: coi trọng hình ảnh, quảng cáo sản phẩm, thử thách nguy hiểm trên mạng.",
+          "CC": "Dùng trình tự rõ ràng \"Admittedly\", \"However\", \"Firstly\", \"Secondly\", \"Moreover\" để dẫn người đọc từ nhượng bộ đến lập luận chính. Kết bài \"In conclusion, while a minority of celebrities\" khớp lại với mở bài và chuyển tự nhiên sang khuyến nghị.",
+          "LR": "Dùng chính xác các từ chủ đề: \"celebrity culture\", \"low self-esteem\", \"impulsive consumers\", \"glamorises risky behaviour\". Cặp \"image over substance\" cô đọng, ít lặp từ và đúng văn phong học thuật.",
+          "GRA": "Đa dạng cấu trúc: mệnh đề thời gian \"When a famous person dismisses\", mệnh đề lý do \"since they lack the experience\", mệnh đề quan hệ \"which encourages young people to value image over substance\", cụm phân từ \"turning their followers into impulsive consumers\". Rất ít lỗi."
+      },
       text: `<<Mở bài>> In the age of social media, singers, actors and online influencers [[shape the attitudes and behaviour|định hình thái độ và hành vi]] of young people [[more than ever before|hơn bao giờ hết]]. {{Although}} this influence can sometimes be beneficial, I believe it is [[largely a negative development|phần lớn là một xu hướng tiêu cực]].
 
 <<Thân bài 1>> <<Câu chủ đề>> [[Admittedly|Phải thừa nhận rằng]], some celebrities use their fame [[for good causes|vì những mục đích tốt đẹp]]. <<Giải thích>> When a famous footballer [[speaks openly about|nói công khai về]] mental health or a popular singer [[campaigns against|vận động chống lại]] plastic waste, millions of teenagers may [[pay attention to|chú ý đến]] issues they would otherwise ignore. <<Ví dụ>> {{For instance}}, charity appeals [[backed by|được ủng hộ bởi]] well-known stars often raise far more money than ordinary campaigns. Such examples show that fame can [[raise awareness|nâng cao nhận thức]] of important social issues.
@@ -12,6 +18,12 @@
 
 <<Kết bài>> {{In conclusion}}, {{while}} a minority of celebrities act as [[positive role models|tấm gương tích cực]], their growing influence mainly encourages [[materialism and unrealistic expectations|chủ nghĩa vật chất và những kỳ vọng phi thực tế]]. Young people therefore need guidance to [[follow famous figures more critically|theo dõi người nổi tiếng một cách tỉnh táo hơn]].` },
     { id: 't2-p28', task: 2, ref: 'p28', band: '8.0', words: 278,
+      notes: {
+          "TR": "Trả lời thẳng mức độ đồng ý: \"I largely agree\" và giữ đến kết. Lý do chính (nhu cầu cơ bản đã đủ nên hạnh phúc phụ thuộc yếu tố phi vật chất) được hỗ trợ bằng so sánh nước nghèo/giàu, khảo sát và ví dụ các thành phố châu Á. Đoạn \"That said\" cân bằng hợp lý.",
+          "CC": "Cấu trúc 4 đoạn rõ, liên kết tốt: \"The main reason\", \"Furthermore\", \"That said\", \"In conclusion\". Có đại từ tham chiếu mạch lạc (\"It generates tax revenue\", \"all of which contribute indirectly\") và câu kết quay lại luận điểm.",
+          "LR": "Từ vựng kinh tế - xã hội chính xác: \"economic growth\", \"inequality\", \"life satisfaction\", \"burnout\", \"stagnant economies\". Cụm \"relatively little\", \"widen inequality\" tự nhiên; paraphrase đề tốt.",
+          "GRA": "Nhiều dạng câu phức: điều kiện không thật \"Without it, governments would struggle\", câu so sánh \"judge their wealth relative to others\", mệnh đề quan hệ \"which is one of the strongest causes of unhappiness\". Chính xác và linh hoạt."
+      },
       text: `<<Mở bài>> It is sometimes argued that [[beyond a certain level of wealth|vượt qua một mức độ giàu có nhất định]], further economic growth hardly makes citizens any happier. I [[largely agree with this view|phần lớn đồng ý với quan điểm này]], {{although}} I accept that growth still brings some important benefits.
 
 <<Thân bài 1>> <<Câu chủ đề>> The main reason for my agreement is that, once [[basic needs are met|các nhu cầu cơ bản được đáp ứng]], happiness depends more on [[non-material factors|các yếu tố phi vật chất]]. <<Giải thích>> In a poor country, higher incomes mean better food, housing and healthcare, which [[dramatically improve wellbeing|cải thiện đáng kể sự hạnh phúc]]. In a rich society, {{however}}, an extra car or a larger television adds little to life satisfaction. <<Ví dụ>> Surveys in several developed nations show that average incomes have [[risen steadily|tăng đều đặn]] over decades {{while}} reported happiness has [[remained flat|giữ nguyên]].
@@ -22,6 +34,12 @@
 
 <<Kết bài>> {{In conclusion}}, I agree that in rich countries extra growth does [[relatively little|tương đối ít]] to raise happiness, {{since}} health, relationships and free time matter more. Governments should therefore [[measure success|đánh giá thành công]] by wellbeing as well as by GDP.` },
     { id: 't2-p29', task: 2, ref: 'p29', band: '8.0', words: 284,
+      notes: {
+          "TR": "Đề hỏi nguyên nhân và đánh giá tích cực/tiêu cực; bài làm đủ cả hai: \"two main reasons\" (thực tế/rẻ và truyền thông toàn cầu hóa) rồi lập trường \"mainly a negative trend\". Phần lợi ích được thừa nhận trước khi phản bác bằng bản sắc văn hóa và nghề thủ công.",
+          "CC": "Mở bài báo trước cấu trúc (\"This essay will explain\"), thân bài đánh số bằng \"Firstly\", \"Secondly\", sau đó \"Admittedly\", \"Nevertheless\". Mỗi đoạn một ý trung tâm và kết bài lặp lại cả nguyên nhân lẫn đánh giá.",
+          "LR": "Từ vựng sát chủ đề: \"traditional garments\", \"mass-produced clothing\", \"cultural heritage\", \"national identity\", \"cultural diversity\". Có cụm \"die out\", \"giving way to\" tự nhiên, dùng ít lặp.",
+          "GRA": "Cấu trúc đa dạng: \"whereas mass-produced clothing is cheap\", mệnh đề quan hệ \"that were once worn daily\", câu điều kiện/khả năng \"This would leave future generations with\", \"time-consuming to make\". Gần như không lỗi."
+      },
       text: `<<Mở bài>> In many parts of the world, [[traditional costumes|trang phục truyền thống]] are increasingly [[giving way to|nhường chỗ cho]] jeans, T-shirts and global brands. This essay will explain why this shift is occurring and argue that, {{although}} it has some advantages, it is [[mainly a negative trend|chủ yếu là một xu hướng tiêu cực]].
 
 <<Thân bài 1>> <<Câu chủ đề>> There are two main reasons for this change. <<Giải thích>> {{Firstly}}, international fashion is [[practical and affordable|tiện dụng và giá cả phải chăng]]. Traditional garments are often expensive, [[time-consuming to make|tốn thời gian để may]] and unsuitable for modern jobs, whereas [[mass-produced clothing|quần áo sản xuất hàng loạt]] is cheap and comfortable. {{Secondly}}, [[globalisation and the media|toàn cầu hóa và truyền thông]] spread Western styles everywhere. <<Ví dụ>> Young people who watch foreign films and follow international celebrities online naturally want to [[dress like their idols|ăn mặc giống thần tượng]], {{so}} they [[associate traditional clothes with|gắn trang phục truyền thống với]] older generations.
@@ -32,6 +50,12 @@
 
 <<Kết bài>> {{In conclusion}}, traditional clothing is declining because global fashion is cheaper, more convenient and [[heavily promoted by the media|được truyền thông quảng bá mạnh mẽ]]. {{Although}} this offers more choice, it [[threatens cultural diversity|đe dọa sự đa dạng văn hóa]], so traditional dress deserves to be [[actively preserved|được chủ động gìn giữ]].` },
     { id: 't2-p30', task: 2, ref: 'p30', band: '8.0', words: 283,
+      notes: {
+          "TR": "Lập trường có điều kiện rõ: \"I agree to a large extent, provided that\" và được giữ đến kết. Lý do (sáng tạo, cảm xúc/xã hội, công bằng cho học sinh nghèo) có ví dụ cụ thể; phản biện \"not every student enjoys\" được giải quyết bằng phương án đa dạng lựa chọn.",
+          "CC": "Tiến trình lập luận rõ nhờ \"The strongest argument\", \"In addition\", \"Furthermore\", \"On the other hand\". Đoạn phản biện nối bằng \"This problem can be solved by\" nên không bị đứt mạch.",
+          "LR": "Từ vựng phong phú, tự nhiên: \"think outside the box\", \"persist despite failure\", \"relieve stress\", \"counterproductive\", \"nurture creativity\". Ví dụ \"film-making or music technology\" cụ thể, ít lặp từ.",
+          "GRA": "Dùng tốt gerund làm chủ ngữ (\"Drawing, composing or playing an instrument teaches\"), câu điều kiện \"if these subjects were optional\", \"might never have\", mệnh đề quan hệ \"who cannot afford private lessons\". Chính xác."
+      },
       text: `<<Mở bài>> There is [[ongoing debate|cuộc tranh luận không ngừng]] about whether art and music should be [[compulsory|bắt buộc]] for every secondary school student. I [[agree to a large extent|đồng ý ở mức độ lớn]], provided that these subjects are taught [[flexibly|một cách linh hoạt]] and do not [[take time away from|lấy bớt thời gian của]] core subjects.
 
 <<Thân bài 1>> <<Câu chủ đề>> The strongest argument for making them compulsory is that they [[develop creativity|phát triển khả năng sáng tạo]], a skill that is [[increasingly valued|ngày càng được coi trọng]] in the modern economy. <<Giải thích>> Drawing, composing or playing an instrument teaches students to [[experiment with ideas|thử nghiệm ý tưởng]], solve problems in original ways and [[persist despite failure|kiên trì dù thất bại]]. <<Ví dụ>> Many designers, engineers and entrepreneurs credit their early artistic training with helping them [[think outside the box|tư duy đột phá]]. Such qualities are useful in almost every career.
@@ -42,6 +66,12 @@
 
 <<Kết bài>> {{In conclusion}}, I believe art and music should be compulsory at secondary level {{because}} they [[nurture creativity and wellbeing|nuôi dưỡng sự sáng tạo và sức khỏe tinh thần]], {{as long as}} schools give students [[genuine choice|sự lựa chọn thực sự]] within these subjects.` },
     { id: 't2-p32', task: 2, ref: 'p32', band: '8.0', words: 281,
+      notes: {
+          "TR": "Trả lời đúng ý \"mandatory\": \"I disagree that they should be imposed\" và giữ nhất quán. Thừa nhận lợi ích (nghỉ ngơi, năng suất, thử nghiệm ở châu Âu), rồi phản biện bằng bệnh viện, doanh nghiệp nhỏ và đề xuất giải pháp tự nguyện kèm ưu đãi thuế.",
+          "CC": "Đoạn 2 mở bằng \"There is no doubt\" rồi chuyển \"However, a one-size-fits-all law\" để đổi hướng; đoạn 4 \"A better approach\" dẫn tới giải pháp. Kết bài \"In conclusion, although\" tóm gọn cả hai phía.",
+          "LR": "Từ vựng chính xác về việc làm: \"staff turnover\", \"profit margins\", \"work-life balance\", \"burnout\", \"tax incentives\", \"pilot schemes\". \"One-size-fits-all\" và \"absorb these costs\" dùng tự nhiên.",
+          "GRA": "Linh hoạt: câu bị động/khả năng \"could be forced to cut jobs\", mệnh đề tương phản \"whereas a hospital could reduce shift lengths\", cấu trúc \"encourage rather than enforce\", mệnh đề \"which reduces burnout\". Rất ít lỗi."
+      },
       text: `<<Mở bài>> Some people believe that governments should [[make a four-day working week mandatory|bắt buộc áp dụng tuần làm việc bốn ngày]] for all employees while [[keeping salaries unchanged|giữ nguyên lương]]. {{Although}} shorter working weeks have clear benefits, I [[disagree that|không đồng ý rằng]] they should be imposed on every workplace by law.
 
 <<Thân bài 1>> <<Câu chủ đề>> [[There is no doubt that|Không thể phủ nhận rằng]] a four-day week can [[benefit both workers and employers|mang lại lợi ích cho cả người lao động lẫn chủ doanh nghiệp]]. <<Giải thích>> Employees with an extra day off have more time to rest, [[care for their families|chăm sóc gia đình]] and pursue hobbies, which [[reduces burnout|giảm tình trạng kiệt sức]]. Refreshed staff tend to be more focused and productive. <<Ví dụ>> {{For example}}, several trials in Europe found that many companies [[maintained their output|duy trì được sản lượng]] after cutting a day, {{while}} [[staff turnover|tỷ lệ nghỉ việc]] fell.
@@ -52,6 +82,12 @@
 
 <<Kết bài>> {{In conclusion}}, {{although}} a four-day week can improve [[work-life balance|sự cân bằng giữa công việc và cuộc sống]] and productivity, making it compulsory for everyone would harm essential services and small firms. Governments should promote it [[on a voluntary basis|trên cơ sở tự nguyện]] instead.` },
     { id: 't2-p33', task: 2, ref: 'p33', band: '8.0', words: 283,
+      notes: {
+          "TR": "Trả lời mạnh và rõ: \"I strongly agree\" với lập trường nhất quán đến \"I firmly believe\". Hai lý do chính (polluter pays; khuyến khích bền vững) đều có ví dụ, và phản biện giá tăng được xử lý trực tiếp trong đoạn \"Critics argue\".",
+          "CC": "Trình tự lập luận gọn: \"The first reason\", \"Secondly\", rồi nêu phản biện và bác bỏ bằng \"While this is possible\". Các đoạn kết nối bằng đại từ chỉ ngữ cảnh (\"This principle already applies\", \"the same logic\") nên mạch lạc.",
+          "LR": "Từ vựng tốt: \"the polluter should pay\", \"overproduction\", \"throwaway consumption\", \"financial incentive\", \"sustainable practices\". Cụm \"fewer but better items\" ngắn gọn, thuyết phục.",
+          "GRA": "Câu điều kiện loại 2 \"If brands had to pay\", \"they would have\", mệnh đề danh từ \"that the companies which create the problem should bear the cost\", cấu trúc \"It is only fair that\", phân từ \"reducing waste at the source\". Chính xác."
+      },
       text: `<<Mở bài>> The rise of [[fast fashion|thời trang nhanh]] has produced [[mountains of discarded clothing|hàng núi quần áo bị vứt bỏ]], much of which ends up in landfill. I [[strongly agree|hoàn toàn đồng ý]] that clothing companies should be legally required to pay for collecting and recycling the garments they sell.
 
 <<Thân bài 1>> <<Câu chủ đề>> The first reason is that [[the polluter should pay|người gây ô nhiễm phải trả tiền]]. <<Giải thích>> Fashion brands earn [[huge profits|lợi nhuận khổng lồ]] by encouraging consumers to buy cheap clothes and replace them frequently, yet the cost of [[disposing of|xử lý]] this waste currently [[falls on|đổ lên vai]] taxpayers and local councils. It is only fair that the companies which create the problem should [[bear the cost of|chịu chi phí của]] solving it. <<Ví dụ>> This principle already applies in many countries to [[electronic goods and packaging|đồ điện tử và bao bì]], and the same logic should [[extend to|mở rộng sang]] textiles.
@@ -62,6 +98,12 @@
 
 <<Kết bài>> {{In conclusion}}, I firmly believe that clothing companies should be made [[responsible for|chịu trách nhiệm về]] the collection and recycling of their products. This would be fairer to taxpayers and would [[drive meaningful change|tạo ra sự thay đổi thực chất]] in a highly polluting industry.` },
     { id: 't2-p34', task: 2, ref: 'p34', band: '8.0', words: 277,
+      notes: {
+          "TR": "Lập trường rõ: \"a positive change overall\" và nhắc lại \"I largely agree\" ở kết. Ưu điểm (tiện lợi, hiệu quả, giảm lây nhiễm) và hạn chế (khám thực thể, người thiếu internet) đều có ví dụ cụ thể như nông dân vùng xa, nốt phát ban.",
+          "CC": "Mỗi đoạn một chủ đề: tiện lợi, hiệu quả, hạn chế. Từ nối \"In addition\", \"Nevertheless\", \"Moreover\" dùng đúng chỗ; câu \"These risks mean that video calls should complement rather than replace\" khép đoạn mượt.",
+          "LR": "Từ vựng y tế chính xác: \"face-to-face appointments\", \"repeat prescriptions\", \"physical examination\", \"misdiagnosed\", \"limited mobility\". Cụm \"pick up on subtle signs\" tự nhiên.",
+          "GRA": "Đa dạng: \"Patients no longer need to take time off work\", câu bị động \"could be left at a disadvantage\", mệnh đề quan hệ \"who lack reliable internet access\", mệnh đề \"as the COVID-19 pandemic clearly showed\". Chính xác."
+      },
       text: `<<Mở bài>> [[Advances in digital technology|Những tiến bộ trong công nghệ số]] mean that many medical consultations may soon take place by video call rather than [[in person|trực tiếp]]. I believe this would be [[a positive change overall|nhìn chung là một thay đổi tích cực]], {{although}} face-to-face appointments must remain available when they are [[medically necessary|cần thiết về mặt y khoa]].
 
 <<Thân bài 1>> <<Câu chủ đề>> The main advantage of online consultations is [[convenience and accessibility|sự tiện lợi và khả năng tiếp cận]]. <<Giải thích>> Patients no longer need to [[take time off work|nghỉ làm]], travel long distances or sit in [[crowded waiting rooms|phòng chờ đông đúc]]. This is especially valuable for people in [[remote rural areas|vùng nông thôn hẻo lánh]], the elderly and those with [[limited mobility|khả năng đi lại hạn chế]]. <<Ví dụ>> {{For instance}}, a farmer living hours from the nearest city could [[seek advice from|xin ý kiến của]] a specialist [[within minutes|chỉ trong vài phút]].
@@ -72,6 +114,12 @@
 
 <<Kết bài>> {{In conclusion}}, I largely agree that a shift towards video consultations is a good thing, {{as}} it saves time and [[widens access to healthcare|mở rộng khả năng tiếp cận y tế]]. {{However}}, in-person appointments must remain an option for [[complex cases|các ca phức tạp]] and for patients who cannot use the technology.` },
     { id: 't2-p35', task: 2, ref: 'p35', band: '8.0', words: 278,
+      notes: {
+          "TR": "Trả lời đúng: \"I largely agree that historic buildings should be preserved\" và giữ nhất quán. Lý do văn hóa và kinh tế có ví dụ thật (Phố cổ Hà Nội, Hội An); đoạn \"Admittedly\" thừa nhận nhu cầu nhà ở rồi đưa giải pháp thay thế như \"brownfield sites\".",
+          "CC": "Luồng ý rõ: \"Furthermore\" dẫn sang lợi ích kinh tế, \"Admittedly\", \"However\" chuyển sang phản biện. Câu kết quay lại \"cultural and economic value\" đã nêu ở thân bài, nên bố cục chặt chẽ.",
+          "LR": "Từ vựng đô thị phù hợp: \"brownfield sites\", \"higher-density housing\", \"historic districts\", \"irreplaceable\", \"indistinguishable from countless others\". Cách diễn đạt \"glass towers\" hình ảnh và chính xác.",
+          "GRA": "Cấu trúc phong phú: \"once demolished, they can never be restored\", \"precisely because its ancient streets have been carefully protected\", câu bị động hoàn thành, danh sách song song \"redevelop\", \"build\", \"or convert\". Gần như không lỗi."
+      },
       text: `<<Mở bài>> As cities grow, there is [[mounting pressure|áp lực ngày càng lớn]] to replace old buildings in central areas with modern housing. {{Although}} [[the housing shortage|tình trạng thiếu nhà ở]] is a serious problem, I [[largely agree|phần lớn đồng ý]] that historic buildings should be preserved, {{since}} new homes can be created in other ways.
 
 <<Thân bài 1>> <<Câu chủ đề>> Old buildings are [[an irreplaceable part of|một phần không thể thay thế của]] a city's identity. <<Giải thích>> They [[tell the story of|kể lại câu chuyện của]] how a community lived, worked and worshipped over centuries, and once demolished, they [[can never be restored|không bao giờ có thể khôi phục]]. <<Ví dụ>> The Old Quarter of Hanoi or the historic centre of Rome, {{for example}}, give residents [[a sense of belonging|cảm giác gắn bó]] and [[continuity with the past|sự tiếp nối với quá khứ]] that glass towers cannot provide.
@@ -82,6 +130,12 @@
 
 <<Kết bài>> {{In conclusion}}, I believe old buildings in city centres deserve protection {{because}} of their cultural and economic value. The need for housing is real, but it can be met through [[careful urban planning|quy hoạch đô thị cẩn trọng]] rather than [[at the expense of|bằng cái giá của]] a city's heritage.` },
     { id: 't2-p37', task: 2, ref: 'p37', band: '8.0', words: 281,
+      notes: {
+          "TR": "Lập trường mạnh, nhất quán: \"I completely agree\" rằng tội phạm mạng đáng bị phạt nặng ngang trộm cắp. Các lý do (tác hại thực, quy mô lớn hơn, khó truy vết) có ví dụ ransomware và nạn nhân cao tuổi; phản biện \"no physical violence\" cũng được xử lý.",
+          "CC": "Bố cục logic: \"The main reason\", \"Moreover\", rồi phản bác \"Some argue\", \"However\". Cụm \"by contrast\" so sánh với trộm cắp giúp liên kết ý; kết bài tóm tắt đúng hai luận điểm chính.",
+          "LR": "Từ vựng chuyên đề tốt: \"identity theft\", \"ransomware\", \"deterrent\", \"high-reward\", \"violates people's privacy and property\". Cụm \"low-risk, high-reward activity\" cô đọng, ít lặp.",
+          "GRA": "Đa dạng: \"Victims of identity theft may lose\", \"have their credit ruined and spend months\", mệnh đề \"who are tricked into revealing\", \"so the scale of damage\", \"is often far greater\", cụm \"notoriously difficult to trace\". Chính xác."
+      },
       text: `<<Mở bài>> As more of our lives [[move online|chuyển sang môi trường trực tuyến]], crimes such as hacking and [[identity theft|đánh cắp danh tính]] have become [[increasingly common|ngày càng phổ biến]]. I [[completely agree|hoàn toàn đồng ý]] that these offences should be punished as severely as physical crimes like burglary.
 
 <<Thân bài 1>> <<Câu chủ đề>> The main reason is that the harm caused by cybercrime is [[just as real|cũng thực tế không kém]] as that caused by a break-in. <<Giải thích>> Victims of identity theft may [[lose their life savings|mất toàn bộ tiền tiết kiệm]], [[have their credit ruined|bị hủy hoại lịch sử tín dụng]] and spend months [[proving their innocence|chứng minh mình vô can]] to banks. The [[psychological impact|tác động tâm lý]] is {{also}} serious: many feel [[violated and anxious|bị xâm phạm và lo âu]], just as burglary victims do. <<Ví dụ>> {{For example}}, elderly people who are [[tricked into revealing|bị lừa tiết lộ]] their bank details often lose trust in using any online service.
@@ -92,6 +146,12 @@
 
 <<Kết bài>> {{In conclusion}}, {{since}} hacking and identity theft can cause [[severe financial and emotional damage|thiệt hại nghiêm trọng về tài chính và tinh thần]] on a massive scale, they deserve penalties [[equal to|ngang bằng với]] those for physical crimes.` },
     { id: 't2-p38', task: 2, ref: 'p38', band: '8.0', words: 277,
+      notes: {
+          "TR": "Nêu rõ lập trường có điều kiện: \"I agree with this policy, although the quota should be set at a reasonable level\". Hai lý do (bảo vệ văn hóa; hỗ trợ ngành phim nội) có ví dụ Hàn Quốc; phản biện về tự do lựa chọn được xử lý bằng mức \"25 per cent\".",
+          "CC": "Bố cục rõ: \"The most important reason\", \"Secondly\", rồi \"Critics claim\", \"This concern is valid if\". Việc dùng \"However\" và \"Moreover\" ở đoạn cuối giúp bác bỏ phản biện mượt và dẫn tới kết luận.",
+          "LR": "Từ vựng chính xác: \"screen quotas\", \"domestic studios\", \"cultural identity\", \"global marketing networks\", \"safeguards\". Cách dùng \"lose touch with their own traditions\" tự nhiên.",
+          "GRA": "Câu phức đa dạng: mệnh đề điều kiện \"If audiences watch only foreign content\", \"may lose touch\", \"which has enormous budgets\", cấu trúc \"force cinemas to show low-quality local films that nobody wants to watch\", \"used screen quotas for decades\". Chính xác."
+      },
       text: `<<Mở bài>> In many countries, cinemas and television schedules are [[dominated by|bị chi phối bởi]] Hollywood productions. Some people therefore argue that broadcasters should be required to show [[a minimum quota of|một hạn ngạch tối thiểu]] domestic films and programmes. I [[agree with this policy|đồng ý với chính sách này]], {{although}} the quota should be [[set at a reasonable level|đặt ở mức hợp lý]].
 
 <<Thân bài 1>> <<Câu chủ đề>> The most important reason is that quotas help [[protect national culture|bảo vệ văn hóa dân tộc]]. <<Giải thích>> Films and television programmes [[reflect a country's language, values and history|phản ánh ngôn ngữ, giá trị và lịch sử của một quốc gia]]. If audiences watch only foreign content, young people in particular may [[lose touch with|mất kết nối với]] their own traditions and [[adopt foreign lifestyles uncritically|tiếp nhận lối sống nước ngoài một cách thiếu chọn lọc]]. <<Ví dụ>> {{For instance}}, local dramas set in [[rural villages|làng quê]] help urban children understand how their grandparents lived.
@@ -102,6 +162,12 @@
 
 <<Kết bài>> {{In conclusion}}, I believe that requiring cinemas and broadcasters to show a minimum proportion of domestic content is [[justified|là chính đáng]], {{as}} it [[safeguards cultural identity|bảo vệ bản sắc văn hóa]] and [[nurtures local talent|nuôi dưỡng tài năng trong nước]]. The key is to keep quotas moderate so that audiences still enjoy [[a diverse range of|nhiều loại đa dạng]] films.` },
     { id: 't2-p41', task: 2, ref: 'p41', band: '8.0', words: 288,
+      notes: {
+          "TR": "Đề yêu cầu thảo luận hai quan điểm và nêu ý kiến; bài làm đủ: đoạn bi quan, đoạn lạc quan, rồi \"In my opinion, the optimistic view is more convincing\" kèm điều kiện hỗ trợ người lao động. Ví dụ ngân hàng cắt nhân viên tổng đài và thợ đánh máy cụ thể.",
+          "CC": "Mở bài báo cấu trúc \"This essay will discuss both views before arguing\". Thân bài dùng \"On the other hand\", \"Similarly\", \"therefore\" nối ý trơn tru; đoạn ý kiến cá nhân nối ngược lại lo ngại ở đoạn 2.",
+          "LR": "Từ vựng chuyên đề đúng: \"white-collar\", \"displaced workers\", \"lifelong learning\", \"safety net\", \"make certain jobs obsolete\", \"machine learning engineers\". Ít lặp, dùng chính xác.",
+          "GRA": "Cấu trúc đa dạng: \"If such changes happen quickly, millions could be left without work\", \"While some believe\", \"others fear\", \"When computers replaced typists\", \"a middle-aged clerk who loses his position\". Chính xác."
+      },
       text: `<<Mở bài>> [[Artificial intelligence|Trí tuệ nhân tạo]] is transforming the way we work, and opinions differ sharply about its effect on employment. {{While}} some believe it will create more jobs than it [[eliminates|loại bỏ]], others fear [[mass unemployment|thất nghiệp hàng loạt]]. This essay will discuss both views before arguing that AI is likely to [[create new opportunities|tạo ra cơ hội mới]], {{provided that}} workers are helped to adapt.
 
 <<Thân bài 1>> <<Câu chủ đề>> Those who are pessimistic point out that AI can now perform tasks [[once thought to require|từng được cho là đòi hỏi]] human intelligence. <<Giải thích>> Chatbots handle customer service, software [[translates documents|dịch tài liệu]] and algorithms analyse legal contracts, threatening [[white-collar as well as manual jobs|cả công việc văn phòng lẫn lao động chân tay]]. <<Ví dụ>> {{For instance}}, many banks have already [[cut staff in call centres|cắt giảm nhân viên tổng đài]] after introducing [[automated assistants|trợ lý tự động]]. If such changes happen quickly, millions could be [[left without work|rơi vào cảnh không có việc làm]].

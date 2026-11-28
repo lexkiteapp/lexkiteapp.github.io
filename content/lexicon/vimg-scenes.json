@@ -271,6 +271,20 @@
    "by": "@cf/openai/gpt-oss-120b",
    "tries": 2
   },
+  "abstinence#n": {
+   "ex": "People may choose to practice abstinence for other reasons.",
+   "ps": "a person at a kitchen counter pushes a chocolate cake away with a determined face",
+   "sc": "a person at a kitchen counter pushes a chocolate cake away with a determined face",
+   "check": "Is the person refusing a tempting treat by pushing it away with a firm expression?",
+   "cap": "a person pushes a candy bar away with a firm expression",
+   "key": "a hand pushing away a candy bar; a determined facial expression",
+   "who": 1,
+   "draw": 4,
+   "v": "e6",
+   "by": "openai/gpt-oss-120b",
+   "tries": 3,
+   "refix": 2
+  },
   "abstract art#n": {
    "ex": "Many visitors find abstract art difficult to interpret.",
    "ps": "a man stands before a bright, non‑representational painting, scratching his head",
@@ -2063,6 +2077,20 @@
    "v": "e6",
    "by": "@cf/openai/gpt-oss-120b",
    "up": "e4"
+  },
+  "adverb#n": {
+   "ex": "When must an adverb be used?",
+   "ps": "a man runs fast while a woman walks slowly on a path",
+   "sc": "a man runs fast while a woman walks slowly on a path",
+   "check": "Is there a clear difference in the way the two people are moving?",
+   "cap": "two people moving differently on a path",
+   "key": "one person sprinting with long strides; the other person walking with short steps",
+   "who": 2,
+   "draw": 4,
+   "v": "e6",
+   "by": "openai/gpt-oss-120b",
+   "tries": 3,
+   "refix": 1
   },
   "adversary#n": {
    "ex": "He prepared to fight his adversary.",
@@ -5191,6 +5219,18 @@
    "tries": 3,
    "refix": 2
   },
+  "approach#v": {
+   "ex": "She approached the door cautiously.",
+   "ps": "a woman in a light coat steps slowly toward a closed wooden door, hand raised",
+   "sc": "a woman in a light coat steps slowly toward a closed wooden door, hand raised",
+   "check": "Is the person moving closer to the door?",
+   "cap": "a woman stepping toward a closed door",
+   "key": "woman stepping forward toward a closed door; her hand raised",
+   "who": 1,
+   "draw": 5,
+   "v": "e6",
+   "by": "openai/gpt-oss-120b"
+  },
   "appropriate#adj": {
    "ex": "Jeans are not appropriate for a job interview.",
    "ps": "a man in jeans and a woman in a suit sit at a table for an interview",
@@ -5647,6 +5687,18 @@
    "skip": "Concept is abstract programming data structure; cannot depict without symbols or",
    "by": "@cf/openai/gpt-oss-120b"
   },
+  "arrest#n": {
+   "ex": "No arrests have been made.",
+   "ps": "a police officer in a dark uniform places handcuffs on a suspect's wrists, both standing on a sidewalk",
+   "sc": "a police officer in a dark uniform places handcuffs on a suspect's wrists, both standing on a sidewalk",
+   "check": "Is the person being restrained with handcuffs?",
+   "cap": "a police officer cuffing a suspect on a sidewalk",
+   "key": "handcuffs on the suspect's wrists; police officer holding the handcuffs",
+   "who": 2,
+   "draw": 5,
+   "v": "e6",
+   "by": "openai/gpt-oss-120b"
+  },
   "arrival#n": {
    "ex": "We waited for the arrival of the train.",
    "sc": "person A and person B stand on a railway platform, looking toward the tracks as a train pulls into the station, their faces showing anticipation.",
@@ -5781,6 +5833,18 @@
    "by": "openai/gpt-oss-120b",
    "tries": 3,
    "refix": 1
+  },
+  "arthralgia#n": {
+   "ex": "Adverse effects often include arthralgia and fluid retention.",
+   "ps": "a woman sits on a chair, gripping her knee with a grimace, her other hand on her hip",
+   "sc": "a woman sits on a chair, gripping her knee with a grimace, her other hand on her hip",
+   "check": "Is the person showing pain in a joint?",
+   "cap": "a woman holding her knee with a painful expression",
+   "key": "a hand gripping a knee; a grimacing facial expression",
+   "who": 1,
+   "draw": 5,
+   "v": "e6",
+   "by": "openai/gpt-oss-120b"
   },
   "article#n": {
    "ex": "I read an interesting article about sleep.",
@@ -7628,6 +7692,18 @@
    "tries": 3,
    "refix": 1
   },
+  "bacteriology#n": {
+   "ex": "Bacteriology is the study of bacteria.",
+   "ps": "a scientist in a white lab coat examines a petri dish with many tiny red spots on a lab bench",
+   "sc": "a scientist in a white lab coat examines a petri dish with many tiny red spots on a lab bench",
+   "check": "Is the scientist looking at a dish with visible bacterial colonies?",
+   "cap": "a scientist examining a petri dish with colonies",
+   "key": "petri dish with visible bacterial colonies; scientist looking at the dish",
+   "who": 1,
+   "draw": 5,
+   "v": "e6",
+   "by": "openai/gpt-oss-120b"
+  },
   "bad#adj": {
    "ex": "The weather was so bad that the flight was cancelled.",
    "sc": "person A stands on an airport tarmac looking up at dark swirling clouds and heavy rain, while a grounded airplane with its doors open and luggage carts sit idle nearby",
@@ -7666,6 +7742,18 @@
    "by": "@cf/openai/gpt-oss-120b",
    "tries": 3,
    "refix": 1
+  },
+  "bagasse#n": {
+   "ex": "Strand board can also be made from bagasse.",
+   "ps": "a pile of brown fibrous pulp lies next to a cut sugarcane stalk",
+   "sc": "a pile of brown fibrous pulp lies next to a cut sugarcane stalk",
+   "check": "Is there a brown fibrous material that comes from processed sugarcane?",
+   "cap": "dry pulp beside a piece of sugarcane",
+   "key": "a pile of brown fibrous pulp; a cut sugarcane stalk",
+   "who": 0,
+   "draw": 5,
+   "v": "e6",
+   "by": "openai/gpt-oss-120b"
   },
   "baggage allowance#n": {
    "ex": "The economy ticket includes a baggage allowance of twenty kilograms.",
@@ -9603,6 +9691,18 @@
    "v": "e6",
    "by": "hand-written 2026-11-23"
   },
+  "boardinghouse#n": {
+   "ex": "Some of the other children ran hotels or boardinghouses.",
+   "ps": "a small two-story house with a porch, a woman standing at the door holding a plate of food",
+   "sc": "a small two-story house with a porch, a woman standing at the door holding a plate of food",
+   "check": "Is there a house where a person offers a meal to a guest?",
+   "cap": "a woman holding a plate at the doorway of a house",
+   "key": "a woman holding a plate of food; the house with a visible porch",
+   "who": 1,
+   "draw": 5,
+   "v": "e6",
+   "by": "openai/gpt-oss-120b"
+  },
   "boardroom#n": {
    "ex": "The directors are meeting in the boardroom to discuss the budget.",
    "ps": "a woman and a man sit at one end of a very long polished table with many leather chairs and a big window behind",
@@ -9842,8 +9942,8 @@
    "draw": 4,
    "v": "e4",
    "by": "@cf/openai/gpt-oss-120b",
-   "e4bad": 9,
-   "badAt": "2026-11-21T19:45:45.028Z"
+   "e4bad": 11,
+   "badAt": "2026-11-28T00:15:42.998Z"
   },
   "boolean#n": {
    "ex": "The flag is stored as a boolean in the settings table.",
@@ -9922,6 +10022,18 @@
    "v": "e6",
    "by": "@cf/openai/gpt-oss-120b",
    "tries": 3
+  },
+  "borough#n": {
+   "ex": "The appearance of the city boroughs is quite different.",
+   "ps": "a man stands near a municipal building with columns in a city street",
+   "sc": "a man stands near a municipal building with columns in a city street",
+   "check": "Is there a person standing close to a city administrative building?",
+   "cap": "a man beside a city hall style building",
+   "key": "a municipal building with columns; the man's presence",
+   "who": 1,
+   "draw": 4,
+   "v": "e6",
+   "by": "openai/gpt-oss-120b"
   },
   "borrow#v": {
    "ex": "Can I borrow your pen?",
@@ -10927,6 +11039,20 @@
    "v": "e6",
    "by": "@cf/openai/gpt-oss-120b"
   },
+  "bulwark#n": {
+   "ex": "Today remnants of the brick bulwark are still visible under a blanket of weeds.",
+   "ps": "a tall thick stone wall stands solid with a man standing behind it",
+   "sc": "a tall thick stone wall stands solid with a man standing behind it",
+   "check": "Is there a massive stone wall that looks built for protection?",
+   "cap": "a massive stone wall with a person behind it",
+   "key": "tall thick stone wall; a man standing behind the wall",
+   "who": 1,
+   "draw": 4,
+   "v": "e6",
+   "by": "openai/gpt-oss-120b",
+   "tries": 3,
+   "refix": 1
+  },
   "bunch#n": {
    "ex": "She bought a bunch of bananas.",
    "ps": "a girl holds a bunch of yellow bananas while standing near a market stall",
@@ -11107,8 +11233,8 @@
    "draw": 5,
    "v": "e4",
    "by": "@cf/openai/gpt-oss-120b",
-   "e4bad": 10,
-   "badAt": "2026-11-23T02:49:48.593Z"
+   "e4bad": 12,
+   "badAt": "2026-11-28T00:15:10.757Z"
   },
   "bush#n": {
    "ex": "How do you like my rose bushes?",
@@ -24394,6 +24520,10 @@
    "v": "e4",
    "by": "@cf/openai/gpt-oss-120b"
   },
+  "dentate#adj": {
+   "e4bad": 1,
+   "badAt": "2026-11-28T07:35:55.141Z"
+  },
   "dentition#n": {
    "ex": "Between species, the dentition varied considerably.",
    "ps": "a wide open human mouth showing a full set of white teeth in a bright smile",
@@ -25049,8 +25179,8 @@
    "by": "openai/gpt-oss-120b"
   },
   "desktop#n": {
-   "e4bad": 8,
-   "badAt": "2026-11-21T03:53:59.480Z"
+   "e4bad": 11,
+   "badAt": "2026-11-28T07:36:01.105Z"
   },
   "desolate#adj": {
    "ex": "Some of the routes go through more desolate landscapes.",
@@ -27280,8 +27410,8 @@
    "draw": 4,
    "v": "e4",
    "by": "@cf/openai/gpt-oss-120b",
-   "e4bad": 10,
-   "badAt": "2026-11-23T03:24:39.021Z"
+   "e4bad": 12,
+   "badAt": "2026-11-28T00:15:10.222Z"
   },
   "distance#n": {
    "skip": "sentence refers to specific places; cannot depict without text or symbols",
@@ -27392,16 +27522,16 @@
   },
   "distraction#n": {
    "ex": "Mobile phones are a major distraction during long business meetings.",
-   "ps": "a man glances at his phone while a woman sits at a meeting table",
-   "sc": "a man glances at his phone while a woman sits at a meeting table",
-   "check": "Is someone looking at a phone during a meeting, distracting others?",
-   "cap": "a person checking a phone during a meeting",
-   "who": 2,
+   "ps": "a man in a meeting looks surprised as a brown dog jumps onto the table",
+   "sc": "a man in a meeting looks surprised as a brown dog jumps onto the table",
+   "check": "Is there something causing the people to look away from the meeting?",
+   "cap": "a man and a dog interrupt a business meeting",
+   "key": "a dog jumping onto a meeting table; the man's surprised face",
+   "who": 1,
    "draw": 4,
-   "v": "e4",
-   "by": "@cf/openai/gpt-oss-120b",
-   "e4bad": 10,
-   "badAt": "2026-11-23T02:49:57.186Z"
+   "v": "e6",
+   "by": "openai/gpt-oss-120b",
+   "tries": 3
   },
   "distractor#n": {
    "ex": "Read carefully because one option is a distractor.",
@@ -29049,8 +29179,8 @@
    "cap": "employees learning on computers in a meeting",
    "who": 2,
    "by": "openai/gpt-oss-120b",
-   "e4bad": 9,
-   "badAt": "2026-11-21T19:45:45.028Z"
+   "e4bad": 12,
+   "badAt": "2026-11-28T07:36:01.105Z"
   },
   "eager#adj": {
    "ex": "The new staff members are eager to learn about our products.",
@@ -30402,12 +30532,22 @@
    "draw": 4,
    "v": "e4",
    "by": "@cf/openai/gpt-oss-120b",
-   "e4bad": 9,
-   "badAt": "2026-11-21T19:45:45.028Z"
+   "e4bad": 11,
+   "badAt": "2026-11-27T04:32:28.842Z"
   },
   "email#v": {
-   "e4bad": 9,
-   "badAt": "2026-11-23T02:41:03.303Z"
+   "ex": "They didn't email me today.",
+   "ps": "a woman sits at a desk pressing a button on a glowing rectangular device with an antenna",
+   "sc": "a woman sits at a desk pressing a button on a glowing rectangular device with an antenna",
+   "check": "Is the person sending a message using electronic mail?",
+   "cap": "a person pressing a button on a glowing communication box",
+   "key": "a glowing rectangular device with an antenna; a person pressing a button on the device",
+   "who": 1,
+   "draw": 4,
+   "v": "e6",
+   "by": "openai/gpt-oss-120b",
+   "tries": 3,
+   "refix": 1
   },
   "embalmer#n": {
    "ex": "Military authorities also permitted private embalmers to work in military-controlled areas.",
@@ -43404,6 +43544,20 @@
    "v": "e6",
    "by": "openai/gpt-oss-120b"
   },
+  "horsemeat#n": {
+   "ex": "Others are bred solely for horsemeat.",
+   "ps": "a large red steak on a white plate sits beside a standing brown horse",
+   "sc": "a large red steak on a white plate sits beside a standing brown horse",
+   "check": "Is there a large red piece of meat on a plate next to a horse?",
+   "cap": "a red steak on a plate next to a horse",
+   "key": "large red steak on a white plate; a standing brown horse beside the plate",
+   "who": 0,
+   "draw": 4,
+   "v": "e6",
+   "by": "openai/gpt-oss-120b",
+   "tries": 3,
+   "refix": 1
+  },
   "horsepower#n": {
    "skip": "concept relies on abstract measurement symbols, not easily shown concretely",
    "by": "@cf/openai/gpt-oss-120b"
@@ -44040,6 +44194,20 @@
    "by": "openai/gpt-oss-120b",
    "tries": 3,
    "refix": 2
+  },
+  "hydrologist#n": {
+   "ex": "A hydrologist from the U.S.",
+   "ps": "a man kneels by a flowing river holding a clear water sampling bottle",
+   "sc": "a man kneels by a flowing river holding a clear water sampling bottle",
+   "check": "Is the person collecting a water sample from a river?",
+   "cap": "a person collecting water from a river",
+   "key": "man kneeling by a river; clear water sampling bottle",
+   "who": 1,
+   "draw": 5,
+   "v": "e6",
+   "by": "openai/gpt-oss-120b",
+   "tries": 3,
+   "refix": 1
   },
   "hydrology#n": {
    "ex": "Hydrology is the study of the water cycle.",
@@ -48453,8 +48621,18 @@
    "tries": 2
   },
   "intercalary#adj": {
-   "e4bad": 1,
-   "badAt": "2026-11-23T02:49:59.966Z"
+   "ex": "The old intercalary month was abolished.",
+   "ps": "a row of twelve identical circles is followed by one extra circle of a different color",
+   "sc": "a row of twelve identical circles is followed by one extra circle of a different color",
+   "check": "Is there an extra circle added beyond a regular set of twelve circles?",
+   "cap": "a series of circles with one extra colored circle added",
+   "key": "a row of twelve identical circles; one extra circle of a different color",
+   "who": 0,
+   "draw": 4,
+   "v": "e6",
+   "by": "openai/gpt-oss-120b",
+   "tries": 3,
+   "refix": 1
   },
   "intercept#v": {
    "ex": "Customs officers intercepted the shipment at the port.",
@@ -50873,6 +51051,20 @@
    "tries": 3,
    "refix": 2
   },
+  "landward#adv": {
+   "ex": "Internal waters are landward of the baseline.",
+   "ps": "a small wooden boat glides across calm water toward a sandy shoreline with trees",
+   "sc": "a small wooden boat glides across calm water toward a sandy shoreline with trees",
+   "check": "Is the boat moving toward the land?",
+   "cap": "a boat heading toward a sandy shore",
+   "key": "a boat moving toward a sandy shoreline; the water beside the land",
+   "who": 0,
+   "draw": 5,
+   "v": "e6",
+   "by": "openai/gpt-oss-120b",
+   "tries": 3,
+   "refix": 2
+  },
   "lane swimming#n": {
    "ex": "Lane swimming is available every weekday from 7 to 9 a.m.",
    "ps": "a man swims forward in a clear pool lane marked by floating ropes",
@@ -51199,6 +51391,20 @@
    "cap": "driver fastening seat belt as officer observes",
    "who": 2,
    "by": "openai/gpt-oss-120b"
+  },
+  "lawfulness#n": {
+   "ex": "Initially, the Soviets tried to give the executions an appearance of lawfulness.",
+   "ps": "a police officer raises a hand to stop traffic while a driver in a car stops behind the officer",
+   "sc": "a police officer raises a hand to stop traffic while a driver in a car stops behind the officer",
+   "check": "Is the driver stopping because of the police officer's hand signal?",
+   "cap": "a police officer signaling stop and a car halted behind",
+   "key": "police officer raising hand to signal stop; car stopped behind the officer",
+   "who": 2,
+   "draw": 4,
+   "v": "e6",
+   "by": "openai/gpt-oss-120b",
+   "tries": 3,
+   "refix": 2
   },
   "lawmaker#n": {
    "ex": "Lawmakers therefore need to consider cost of compliance.",
@@ -52675,6 +52881,18 @@
    "v": "e4",
    "by": "@cf/openai/gpt-oss-120b"
   },
+  "limnology#n": {
+   "ex": "Limnology is the study of inland aquatic ecosystems.",
+   "ps": "a woman in a hat uses a net to collect water from a clear lake while a man watches",
+   "sc": "a woman in a hat uses a net to collect water from a clear lake while a man watches",
+   "check": "Are the people studying a freshwater lake by collecting water samples?",
+   "cap": "two people gathering water samples from a lake",
+   "key": "a net collecting water; a clear lake",
+   "who": 2,
+   "draw": 4,
+   "v": "e6",
+   "by": "openai/gpt-oss-120b"
+  },
   "limp#v": {
    "ex": "I'm still limping a bit.",
    "ps": "a man walks with a pronounced limp, holding a cane and favoring his right leg",
@@ -52795,15 +53013,17 @@
   },
   "lioness#n": {
    "ex": "The lioness had three cubs.",
-   "ps": "two lions stand side by side, the front one has no mane at all and the one behind has a huge mane",
-   "sc": "two lions stand side by side, the front one has no mane at all and the one behind has a huge mane",
-   "check": "Is the lion at the front a female one, lacking any hair around its head?",
-   "cap": "two lions standing together, one with a big mane behind",
-   "key": "a lion with no mane in front; a lion with a huge mane behind",
+   "ps": "a large tawny female lion lying on grass beside three small cubs",
+   "sc": "a large tawny female lion lying on grass beside three small cubs",
+   "check": "Is there a large tawny cat without a mane, accompanied by young cubs?",
+   "cap": "a tawny female cat resting with three tiny cubs",
+   "key": "a large tawny cat without a mane; three small cubs beside it",
    "who": 0,
-   "draw": 4,
+   "draw": 5,
    "v": "e6",
-   "by": "hand-written 2026-11-23"
+   "by": "openai/gpt-oss-120b",
+   "tries": 3,
+   "refix": 1
   },
   "lipstick#n": {
    "ex": "Wearing lipstick is against school rules.",
@@ -57253,8 +57473,8 @@
    "by": "openai/gpt-oss-120b"
   },
   "missal#n": {
-   "e4bad": 4,
-   "badAt": "2026-11-21T19:45:45.029Z"
+   "e4bad": 5,
+   "badAt": "2026-11-24T01:14:59.141Z"
   },
   "missile#n": {
    "skip": "weapon content not allowed",
@@ -57279,6 +57499,18 @@
    "v": "e6",
    "by": "openai/gpt-oss-120b",
    "tries": 2
+  },
+  "misstate#v": {
+   "ex": "Some misstate the maximum amount of the tax credit.",
+   "ps": "a man at a podium speaks while a large blank sheet with a big red cross mark hovers nearby",
+   "sc": "a man at a podium speaks while a large blank sheet with a big red cross mark hovers nearby",
+   "check": "Is the speaker's statement shown as wrong by a red cross on a sheet?",
+   "cap": "a speaker with a red cross indicating an incorrect statement",
+   "key": "a large blank sheet with a big red cross mark; the man's hand near his mouth",
+   "who": 1,
+   "draw": 4,
+   "v": "e6",
+   "by": "openai/gpt-oss-120b"
   },
   "misstatement#n": {
    "ex": "The impact of misstatement must be considered when determining an acceptable audit risk.",
@@ -57892,8 +58124,17 @@
    "refix": 1
   },
   "monocyte#n": {
-   "e4bad": 1,
-   "badAt": "2026-11-23T01:58:23.483Z"
+   "ex": "The monocytes in turn are formed from stem cells in the bone marrow.",
+   "ps": "a large pale round cell with a single kidney‑shaped dark nucleus floating in clear fluid",
+   "sc": "a large pale round cell with a single kidney‑shaped dark nucleus floating in clear fluid",
+   "check": "Is there a white blood cell with a single kidney‑shaped nucleus?",
+   "cap": "a single white blood cell with a distinctive nucleus in fluid",
+   "key": "a pale round cell; a kidney‑shaped dark nucleus inside the cell",
+   "who": 0,
+   "draw": 5,
+   "v": "e6",
+   "by": "openai/gpt-oss-120b",
+   "tries": 3
   },
   "monopolist#n": {
    "ex": "A monopolist is a sole firm in an industry.",
@@ -58772,8 +59013,17 @@
    "by": "openai/gpt-oss-120b"
   },
   "myocarditis#n": {
-   "e4bad": 1,
-   "badAt": "2026-11-23T02:49:57.187Z"
+   "ex": "Myocarditis is inflammation of the heart muscle.",
+   "ps": "a doctor holds a red swollen heart model while a patient looks worried",
+   "sc": "a doctor holds a red swollen heart model while a patient looks worried",
+   "check": "Is the heart model shown as red and swollen, suggesting inflammation?",
+   "cap": "a doctor shows a swollen heart model to a worried patient",
+   "key": "a red swollen heart model; a doctor pointing at it while a patient looks worried",
+   "who": 2,
+   "draw": 4,
+   "v": "e6",
+   "by": "openai/gpt-oss-120b",
+   "tries": 2
   },
   "myopia#n": {
    "ex": "Myopia is categorized in two groups.",
@@ -62775,6 +63025,20 @@
    "v": "e4",
    "by": "@cf/openai/gpt-oss-120b"
   },
+  "orthodontics#n": {
+   "ex": "The faculty also offers an Advanced Diploma in Orthodontics.",
+   "ps": "a dentist holds pliers and tightens a metal brace on a child's front tooth",
+   "sc": "a dentist holds pliers and tightens a metal brace on a child's front tooth",
+   "check": "Is a person using pliers to adjust a metal brace on a tooth?",
+   "cap": "a dentist adjusting metal braces on a child's tooth",
+   "key": "dental pliers in hand; metal braces on a tooth",
+   "who": 2,
+   "draw": 5,
+   "v": "e6",
+   "by": "openai/gpt-oss-120b",
+   "tries": 3,
+   "refix": 2
+  },
   "orthopedics#n": {
    "ex": "He works in orthopedics, mainly on knee replacements.",
    "ps": "a doctor holds a large bone while a patient wears a leg cast",
@@ -63459,6 +63723,20 @@
    "v": "e6",
    "by": "@cf/openai/gpt-oss-120b",
    "tries": 3
+  },
+  "overemphasis#n": {
+   "ex": "An overemphasis on one side of the equation can threaten the entire undertaking.",
+   "ps": "a man stands by a balance scale with many boxes on the left pan and none on the right",
+   "sc": "a man stands by a balance scale with many boxes on the left pan and none on the right",
+   "check": "Is there a scale heavily loaded on one side while the other side is empty?",
+   "cap": "a man with a scale loaded on one side only",
+   "key": "many boxes on left pan; empty right pan",
+   "who": 1,
+   "draw": 4,
+   "v": "e6",
+   "by": "openai/gpt-oss-120b",
+   "tries": 3,
+   "refix": 1
   },
   "overemphasize#v": {
    "ex": "The value of education can't be overemphasized.",
@@ -64278,6 +64556,20 @@
    "draw": 4,
    "v": "e6",
    "by": "@cf/openai/gpt-oss-120b",
+   "tries": 3,
+   "refix": 1
+  },
+  "palpably#adv": {
+   "ex": "The atmosphere within Northern Ireland remained palpably tense as a result.",
+   "ps": "a man presses his hand against a thick rope stretched tightly across a room",
+   "sc": "a man presses his hand against a thick rope stretched tightly across a room",
+   "check": "Is the rope stretched so tightly that the man can feel its tension?",
+   "cap": "a man feeling the tight pull of a stretched rope",
+   "key": "a thick rope stretched tightly across the room; the man's hand pressing on the rope",
+   "who": 1,
+   "draw": 5,
+   "v": "e6",
+   "by": "openai/gpt-oss-120b",
    "tries": 3,
    "refix": 1
   },
@@ -66068,6 +66360,20 @@
    "v": "e6",
    "by": "@cf/openai/gpt-oss-120b"
   },
+  "perfumer#n": {
+   "ex": "Sinclair is one of the youngest Master Perfumers active today.",
+   "ps": "a person holds a small bottle, inhales deeply, a bouquet of flowers nearby",
+   "sc": "a person holds a small bottle, inhales deeply, a bouquet of flowers nearby",
+   "check": "Is the person smelling a fragrance from a bottle?",
+   "cap": "a person holds a small bottle, inhales deeply, a bouquet of flowers nearby",
+   "key": "a person holding a small bottle and inhaling; a bouquet of flowers nearby",
+   "who": 1,
+   "draw": 5,
+   "v": "e6",
+   "by": "openai/gpt-oss-120b",
+   "tries": 3,
+   "refix": 1
+  },
   "perhaps#adv": {
    "ex": "Perhaps we should leave earlier to avoid the traffic.",
    "sc": "person A and person B stand beside a parked car; person A holds the car door open while person B points toward a long line of stopped cars on the road ahead, both looking thoughtful",
@@ -66184,8 +66490,8 @@
    "by": "openai/gpt-oss-120b"
   },
   "peripheral#n": {
-   "e4bad": 9,
-   "badAt": "2026-11-23T02:49:48.593Z"
+   "e4bad": 11,
+   "badAt": "2026-11-28T00:15:42.998Z"
   },
   "perishable goods#n": {
    "ex": "Perishable goods receive priority handling at the airport.",
@@ -67886,6 +68192,20 @@
    "tries": 3,
    "refix": 2
   },
+  "pleurisy#n": {
+   "ex": "The girl died at around eight years-old of pleurisy.",
+   "ps": "a young girl clutches her chest and looks in pain with a red glow around her lungs",
+   "sc": "a young girl clutches her chest and looks in pain with a red glow around her lungs",
+   "check": "Is the child showing signs of chest pain with a red area near her lungs?",
+   "cap": "a girl holding her chest with a red lung area",
+   "key": "young girl clutching her chest; red glow around lung area",
+   "who": 1,
+   "draw": 4,
+   "v": "e6",
+   "by": "openai/gpt-oss-120b",
+   "tries": 3,
+   "refix": 1
+  },
   "plosive#n": {
    "ex": "Plosives are formed by the sudden release of air.",
    "ps": "a man opens his mouth wide, a white puff of air bursts outward",
@@ -69451,6 +69771,10 @@
    "by": "@cf/openai/gpt-oss-120b",
    "tries": 3,
    "refix": 1
+  },
+  "preeclampsia#n": {
+   "e4bad": 1,
+   "badAt": "2026-11-28T07:35:55.142Z"
   },
   "prefer#v": {
    "ex": "I prefer tea to coffee.",
@@ -73958,8 +74282,8 @@
    "by": "openai/gpt-oss-120b"
   },
   "reactance#n": {
-   "e4bad": 3,
-   "badAt": "2026-11-22T01:36:05.142Z"
+   "e4bad": 4,
+   "badAt": "2026-11-27T04:32:23.879Z"
   },
   "reactant#n": {
    "ex": "Two reactants yield two products.",
@@ -74082,8 +74406,8 @@
    "draw": 4,
    "v": "e4",
    "by": "@cf/openai/gpt-oss-120b",
-   "e4bad": 10,
-   "badAt": "2026-11-23T02:49:57.186Z"
+   "e4bad": 12,
+   "badAt": "2026-11-28T07:36:01.105Z"
   },
   "readjustment#n": {
    "ex": "A difficult period of economic readjustment started.",
@@ -74431,6 +74755,20 @@
    "draw": 4,
    "v": "e6",
    "by": "openai/gpt-oss-120b"
+  },
+  "recalculation#n": {
+   "ex": "The following are the preliminary results after the recalculation was undertaken.",
+   "ps": "a man sits at a table moving beads on a large wooden abacus again",
+   "sc": "a man sits at a table moving beads on a large wooden abacus again",
+   "check": "Is the person repeating a calculation with the beads on the abacus?",
+   "cap": "a man adjusting beads on a wooden abacus",
+   "key": "a large wooden abacus with movable beads; the man's hand sliding beads a second time",
+   "who": 1,
+   "draw": 4,
+   "v": "e6",
+   "by": "openai/gpt-oss-120b",
+   "tries": 3,
+   "refix": 2
   },
   "recall#v": {
    "ex": "I can't recall the name of the hotel.",
@@ -77103,8 +77441,21 @@
    "refix": 1
   },
   "republish#v": {
-   "e4bad": 3,
-   "badAt": "2026-11-21T19:45:45.029Z"
+   "e4bad": 6,
+   "badAt": "2026-11-28T07:36:01.105Z"
+  },
+  "repurchase#n": {
+   "ex": "The treaty also included the possibility of a repurchase of Luxembourg by Belgium.",
+   "ps": "a man hands a bicycle to a shopkeeper, who hands back an identical bicycle",
+   "sc": "a man hands a bicycle to a shopkeeper, who hands back an identical bicycle",
+   "check": "Is the person receiving back the same item they previously gave away?",
+   "cap": "a man swapping a bicycle with a shopkeeper",
+   "key": "two identical bicycles being exchanged between the people",
+   "who": 2,
+   "draw": 4,
+   "v": "e6",
+   "by": "openai/gpt-oss-120b",
+   "tries": 3
   },
   "reputation management#n": {
    "ex": "Online reputation management includes replying politely to negative reviews.",
@@ -80547,15 +80898,17 @@
   },
   "scheduling conflict#n": {
    "ex": "I have a scheduling conflict: two of my required classes meet on Tuesday mornings.",
-   "ps": "a girl stands in the middle, pulled toward a piano on her left and a football on her right, looking torn",
-   "sc": "a girl stands in the middle, pulled toward a piano on her left and a football on her right, looking torn",
-   "check": "Does the girl have to be in two places at the same time?",
-   "cap": "a girl between a piano and a football looking torn",
-   "key": "piano on the left and football on the right; girl in the middle looking torn",
+   "ps": "a man holds a basketball in one hand and a violin in the other, looking stressed",
+   "sc": "a man holds a basketball in one hand and a violin in the other, looking stressed",
+   "check": "Is the person trying to do two different activities at the same time?",
+   "cap": "a man juggling a ball and a violin, looking worried",
+   "key": "a basketball representing a sports activity; a violin representing a music activity",
    "who": 1,
    "draw": 4,
    "v": "e6",
-   "by": "hand-written 2026-11-23"
+   "by": "openai/gpt-oss-120b",
+   "tries": 3,
+   "refix": 2
   },
   "scheme#n": {
    "ex": "The council started a recycling scheme.",
@@ -85810,6 +86163,19 @@
    "by": "openai/gpt-oss-120b",
    "tries": 3,
    "refix": 1
+  },
+  "squalor#n": {
+   "ex": "Father and daughter have since resided at home in near isolation and increasing squalor.",
+   "ps": "a woman sits on a cracked chair in a dim room surrounded by piles of dirty clothes and broken dishes",
+   "sc": "a woman sits on a cracked chair in a dim room surrounded by piles of dirty clothes and broken dishes",
+   "check": "Is the scene showing extreme dirtiness and neglect?",
+   "cap": "a woman in a filthy dim room with broken furniture",
+   "key": "piles of dirty clothes and broken dishes; cracked chair in a dim room",
+   "who": 1,
+   "draw": 5,
+   "v": "e6",
+   "by": "openai/gpt-oss-120b",
+   "tries": 3
   },
   "squander#v": {
    "ex": "He squandered all his money.",
@@ -91834,8 +92200,17 @@
    "by": "openai/gpt-oss-120b"
   },
   "thrombus#n": {
-   "e4bad": 3,
-   "badAt": "2026-11-21T19:45:34.974Z"
+   "ex": "A mural thrombus can affect any heart chamber.",
+   "ps": "a doctor holds a clear tube with a bright red clot inside, looking concerned",
+   "sc": "a doctor holds a clear tube with a bright red clot inside, looking concerned",
+   "check": "Is there a blood clot attached inside a vessel shown in the tube?",
+   "cap": "a doctor examining a tube containing a red clot",
+   "key": "bright red clot inside a clear tube; doctor's concerned face",
+   "who": 1,
+   "draw": 4,
+   "v": "e6",
+   "by": "openai/gpt-oss-120b",
+   "tries": 2
   },
   "throne#n": {
    "ex": "He approached the throne reverently.",
@@ -93467,16 +93842,17 @@
   },
   "transliteration#n": {
    "ex": "The following are the most common transliterations.",
-   "ps": "a person at a table swaps a Cyrillic alphabet block for a matching Latin alphabet block",
-   "sc": "a person at a table swaps a Cyrillic alphabet block for a matching Latin alphabet block",
-   "check": "Is a person exchanging a Cyrillic-shaped block for a Latin-shaped block?",
-   "cap": "a person swapping a Cyrillic block with a Latin block",
-   "key": "a Cyrillic alphabet block; a Latin alphabet block being swapped",
+   "ps": "a woman points from a blue cluster of abstract symbols to a red cluster of abstract symbols, both groups large and distinct",
+   "sc": "a woman points from a blue cluster of abstract symbols to a red cluster of abstract symbols, both groups large and distinct",
+   "check": "Is someone showing a change from one set of symbols to a different set?",
+   "cap": "a woman pointing from a blue symbol group to a red symbol group",
+   "key": "a woman pointing from one group of symbols to another; two distinct groups of colored abstract symbols",
    "who": 1,
    "draw": 4,
    "v": "e6",
    "by": "openai/gpt-oss-120b",
-   "tries": 2
+   "tries": 3,
+   "refix": 2
   },
   "transmission#n": {
    "ex": "The data transmission to the head office failed overnight.",
@@ -96527,6 +96903,20 @@
    "v": "e6",
    "by": "@cf/openai/gpt-oss-120b"
   },
+  "uselessly#adv": {
+   "ex": "The blade would often spin above the grass uselessly.",
+   "ps": "a man swings a large scythe over a patch of green grass without cutting anything",
+   "sc": "a man swings a large scythe over a patch of green grass without cutting anything",
+   "check": "Is the scythe moving over the grass without affecting it?",
+   "cap": "a man swings a scythe over untouched grass",
+   "key": "a large scythe swinging over grass; the grass remains untouched",
+   "who": 1,
+   "draw": 5,
+   "v": "e6",
+   "by": "openai/gpt-oss-120b",
+   "tries": 3,
+   "refix": 2
+  },
   "user account#n": {
    "ex": "IT will create your user account on your first day.",
    "ps": "a person holding a key standing before a locked door",
@@ -96814,6 +97204,19 @@
    "by": "openai/gpt-oss-120b",
    "tries": 3
   },
+  "vaginitis#n": {
+   "ex": "Vaginitis may also be due to a yeast infection.",
+   "ps": "a woman holds her lower abdomen, wincing, with a red swollen area on her belly",
+   "sc": "a woman holds her lower abdomen, wincing, with a red swollen area on her belly",
+   "check": "Is the woman showing discomfort with a visible red swelling on her lower belly?",
+   "cap": "a woman wincing while holding a painful lower belly",
+   "key": "a red swollen area on lower abdomen; the woman's pained facial expression",
+   "who": 1,
+   "draw": 4,
+   "v": "e6",
+   "by": "openai/gpt-oss-120b",
+   "tries": 3
+  },
   "vague#adj": {
    "ex": "His answer was too vague to be useful.",
    "ps": "two clouds in the sky, left one a sharp circle, right one fuzzy and indistinct",
@@ -97076,15 +97479,17 @@
   },
   "variate#n": {
    "ex": "Assume a random variate has a distribution  .",
-   "ps": "a man reaches into a sack and pulls out one ball while three balls on the table are each a different color",
-   "sc": "a man reaches into a sack and pulls out one ball while three balls on the table are each a different color",
-   "check": "Does each ball pulled out turn out different and unpredictable?",
-   "cap": "a man drawing a ball from a sack beside three colored balls",
-   "key": "one ball pulled from a sack; three balls of three different colors",
+   "ps": "a man watches a large thermometer as the mercury level moves up and down unpredictably",
+   "sc": "a man watches a large thermometer as the mercury level moves up and down unpredictably",
+   "check": "Is there a quantity shown that changes unpredictably?",
+   "cap": "a person watches a thermometer's level rise and fall randomly",
+   "key": "a large thermometer with mercury moving up and down; a person watching the changing level",
    "who": 1,
    "draw": 4,
    "v": "e6",
-   "by": "hand-written 2026-11-23"
+   "by": "openai/gpt-oss-120b",
+   "tries": 3,
+   "refix": 2
   },
   "variation#n": {
    "ex": "There is a lot of variation in prices between shops.",
@@ -97115,6 +97520,10 @@
   "vary#v": {
    "skip": "hard to show price variation without numbers or text",
    "by": "@cf/openai/gpt-oss-120b"
+  },
+  "vasculitis#n": {
+   "e4bad": 1,
+   "badAt": "2026-11-28T07:36:01.105Z"
   },
   "vasoconstriction#n": {
    "ex": "Higher doses also cause vasoconstriction that further increases blood pressure.",
@@ -100083,6 +100492,18 @@
    "draw": 5,
    "v": "e4",
    "by": "@cf/openai/gpt-oss-120b"
+  },
+  "wonderment#n": {
+   "ex": "Beauty does create in us a strange wonderment and awe.",
+   "ps": "a child stands under a night sky full of bright fireworks, eyes wide and mouth open",
+   "sc": "a child stands under a night sky full of bright fireworks, eyes wide and mouth open",
+   "check": "Is the child showing a clear feeling of amazement?",
+   "cap": "a child watching fireworks with wide eyes",
+   "key": "child's wide eyes and open mouth; colorful fireworks overhead",
+   "who": 1,
+   "draw": 5,
+   "v": "e6",
+   "by": "openai/gpt-oss-120b"
   },
   "woodcut#n": {
    "ex": "Japanese woodcuts had a strong influence on European painters.",

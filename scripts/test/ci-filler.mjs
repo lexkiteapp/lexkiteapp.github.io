@@ -8,6 +8,7 @@ let fail = 0; const ok = (c, m) => { if (!c) { fail++; console.error('✗ ' + m)
 ok(capacity({ busy: 13, starved: 0 }) === 19, '13 busy → 40 − 13 − 8 = 19');
 ok(capacity({ busy: 32, starved: 0 }) === 0 && capacity({ busy: 35, starved: 0 }) === 0, 'busy ≥ 32 → 0');
 ok(capacity({ busy: 5, starved: 1 }) === 0, 'có job đói runner → 0');
+ok(capacity({ busy: 0, queued: 31 }) === 0 && capacity({ busy: 2, queued: 10 }) === 20 && capacity({ busy: 0, queued: 30 }) === 2, '25/11: > 30 job xếp hàng → không nạp việc nền (busy thấp cũng vậy)');
 // hồi quy 02/11 04:21Z: busy 20, queued 118 (đói 0) → mã cũ bơm 12 job (40/40, check PR #406/#418 không có runner) – phải 0
 ok(capacity({ busy: 20, queued: 118, starved: 0 }) === 0, '04:21Z busy 20 + queued 118 → 0 shard');
 ok(capacity({ busy: 20, queued: 5, starved: 0 }) === 7, 'busy + queued + shard ≤ 32 → 32 − 20 − 5 = 7');
@@ -48,6 +49,8 @@ ok(logLine({ ts: 't', busy: 13, queued: 0, dispatched: 0, backlog: 0 }).endsWith
 const r = report('2026-11-01T10:04Z\t10\t0\t6\t1\t160\n2026-11-01T10:14Z\t30\t0\t0\t1\t20\n2026-10-30T10:04Z\t1\t0\t0\t1\t310\n', now);
 ok(r.samples === 2 && r.peak === 30 && r.idle === 180 && r.per[0].h === '10' && r.per[0].avg === 23, 'báo cáo 24 h: TB/đỉnh theo giờ + idle');
 
+// 26/11: probe teach-video (verify toàn bộ hàng) quá 90 s → ETIMEDOUT → mục lớn nhất (24 shard) bị bỏ qua, runner nằm không
+ok(loadRegistry().entries.find(e => e.id === 'teach-video').probe.timeout_s >= 150, 'teach-video: probe.timeout_s ≥ 150');
 // --- sổ ↔ workflow thật
 const reg = loadRegistry(), ids = new Set();
 ok(reg.total_runners === 40 && reg.reserve === 8, 'sổ: 40 runner, chừa 8');

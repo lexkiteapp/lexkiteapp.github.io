@@ -23,6 +23,7 @@ import { REGISTRIES } from './lib/fmt-registry.mjs';
 import { loadDictFile, writeSrc } from './lib/i18n-pack.mjs';
 import { writeFixed } from './lib/fixed-json.mjs';
 import { GEN_DIRS, isGenerated } from './lib/generated.mjs';
+import { ghFetch } from './lib/retry5xx.mjs';
 
 const REGISTRY_FILES = [...new Set(REGISTRIES.map(r => r.file))];
 
@@ -31,10 +32,13 @@ const REGISTRY_FILES = [...new Set(REGISTRIES.map(r => r.file))];
 export const TAKE_MAIN = ['docs/CODEMAP.md', 'docs/codemap.json', 'content/pipeline/SCORE.md', 'content/pipeline/LEARN.md', 'content/pipeline/WORLD.md', 'docs/QA-BACKLOG.md',
   'reports/content-score.json', 'reports/learnability.json'];
 export const LEGAL_PAGE = /^web\/(?:[a-z]{2}\/)?(?:privacy|terms|schools|credits)\.html$/; // scripts/build-legal.mjs
+export const NATIVE_GEN = /^native\/(shared\/gen\/|ios\/LexkiteKit\/Sources\/LK\w+\/Generated\/|android\/[\w-]+\/src\/main\/kotlin\/com\/lexkite\/app\/[\w/]*generated\/)/;
 // Tệp sinh CÓ cổng khớp nguồn trên PR → lấy main rồi chạy lại đúng lệnh sinh trên nguồn đã gộp (regenCmds).
 export const REGEN = [
   { re: /^(docs\/JOBS\.md|infra\/jobs\.json|infra\/lexicon-consumers\.json)$/, cmd: ['node', 'scripts/jobs/gen.mjs', '--write'] },
   { re: /^docs\/DESIGN-SYSTEM\.md$/, cmd: ['node', 'scripts/build-tokens.mjs'] },
+  // 25/11: native sinh từ native/shared/strings.json + web (scripts/native/gen.mjs; cổng `gen.mjs --check` trong npm test): L10nKey.kt/.swift, Tokens, gen/** xung đột mỗi khi hai PR thêm chuỗi → lấy main rồi sinh lại từ nguồn đã gộp
+  { re: NATIVE_GEN, cmd: ['node', 'scripts/native/gen.mjs'] },
   { re: LEGAL_PAGE, cmd: ['node', 'scripts/build-legal.mjs'] }, // 15/11: web/<lang>/{privacy,terms,schools,credits}.html (15 ngôn ngữ × 4) xung đột mỗi lần đổi chân trang
 ];
 export const UNION = ['scripts/test/suite.txt', 'docs/INDEX.md']; // danh sách chỉ thêm dòng: gộp union + khử trùng (docs-budget vẫn kiểm INDEX)
@@ -137,13 +141,16 @@ const tryGit = (...a) => { try { return { ok: true, out: git(...a) }; } catch (e
 
 /** Lỗi tạm của GitHub (5xx/429) → thử lại có giãn cách; lỗi khác ném ngay. */
 export const retryable = s => s === 429 || s >= 500;
+/** 403 do giới hạn tốc độ (primary: x-ratelimit-remaining=0, secondary: có retry-after/chữ "rate limit") cũng là lỗi tạm – 403 do thiếu quyền thì không. Trả số giây chờ hoặc 0. */
+export const rateWait = (status, h, text = '') => status !== 403 ? 0 : h.get('retry-after') ? Math.min(90, +h.get('retry-after') || 30) : (h.get('x-ratelimit-remaining') === '0' || /rate limit|abuse/i.test(text)) ? 45 : 0;
 async function gh(path, tries = 4) {
   for (let i = 0; ; i++) {
-    const r = await fetch(`https://api.github.com/repos/${process.env.GITHUB_REPOSITORY}${path}`, {
+    const r = await ghFetch(`https://api.github.com/repos/${process.env.GITHUB_REPOSITORY}${path}`, {
       headers: { authorization: `Bearer ${process.env.GITHUB_TOKEN}`, accept: 'application/vnd.github+json' } });
     if (r.ok) return r.json();
-    if (i + 1 >= tries || !retryable(r.status)) throw new Error(`GitHub ${path} → HTTP ${r.status}`);
-    await new Promise(res => setTimeout(res, 3000 * 2 ** i));
+    const rw = rateWait(r.status, r.headers, r.status === 403 ? await r.text().catch(() => '') : ''); // 26/11: scheduled run đỏ vì 403 (secondary rate limit) khi runner chen nhau
+    if (i + 1 >= tries || (!retryable(r.status) && !rw)) throw new Error(`GitHub ${path} → HTTP ${r.status}`);
+    await new Promise(res => setTimeout(res, rw ? rw * 1000 : 3000 * 2 ** i));
   }
 }
 
@@ -242,7 +249,7 @@ export function regenCmds(steps) { // steps: [{ f }] tệp đổi so với nhán
   if (any(/^web\/css\/st-/) || fs_.includes('scripts/build-stitch-css.mjs')) cmds.push(['node', 'scripts/build-stitch-css.mjs']);
   return cmds;
 }
-const REGEN_PATHS = ['docs/JOBS.md', 'infra/jobs.json', 'infra/lexicon-consumers.json', 'docs/DESIGN-SYSTEM.md', 'i18n/ui', 'web/css', ...REGISTRY_FILES];
+const REGEN_PATHS = ['native/shared/gen', 'native/ios/LexkiteKit/Sources', 'native/android', 'web/data', 'docs/JOBS.md', 'infra/jobs.json', 'infra/lexicon-consumers.json', 'docs/DESIGN-SYSTEM.md', 'i18n/ui', 'web/css', ...REGISTRY_FILES];
 export function regen(steps) {
   if (!steps.length) return '';
   for (const c of regenCmds(steps)) { try { execFileSync(c[0], c.slice(1), { stdio: ['ignore', 'ignore', 'pipe'], encoding: 'utf8' }); } catch (e) { return `${c.join(' ')}: ${String(e.stderr || e.message).trim().split('\n').pop()}`; } }
