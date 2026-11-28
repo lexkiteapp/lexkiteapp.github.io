@@ -391,14 +391,17 @@ def T_mistake():
     D = EP['data']; series_chip(); t_out = start('q') - 0.2
     ph = EP['hook']['text'].split('“')[-1].rstrip('”'); t_h = start('w') - 0.2
     y = title([['Stop saying', 'ink']], 96, RY0 + 120, None, t_h, hook=True)
-    title([[f'“{ph}”!', 'coral']], 96, y, None, t_h, hook=True)
+    hs = 96
+    while hs > 72 and tw(f'“{ph}”!', hs) > RX1 - RX0: hs -= 4   # one-line hook: a wrapped hook pushed the tip card past the card region (t2a_mistake_ec31bdce, 25 px)
+    title([[f'“{ph}”!', 'coral']], hs, y, None, t_h, hook=True)
+    CG = 14 if max(len(Card(0, w=RW - 70).wrap([[D[k], 'ink']], S['body'], width=RW - 70 - 2 * PAD - 96)) for k in ('wrong', 'right')) > 1 else 30   # two-line bubbles: tighter gap between cards
     c = Card(RY0, tone='bubble_bad', w=RW - 70, badge='cross', t_badge=start('w')); c.tail = 'l'
     tn = c.text([[D['wrong'], 'onbad']], S['body'], start('w')); b1 = c.place(start('w'), t_out, 'a')
     strike_on(tn, D['strike'], at('w', D['strike'].split()[0]) + 0.15)
     if 'g' in LINES: NODES.append(dict(id='guess', type='qmark', size=96, box=[RX1 - 114, b1[1] + 20, RX1 - 4, b1[1] + 130], **{'in': cue(start('g'))}, out=dict(t=round(at('r', 'better') - 0.2, 3))))
-    c = Card(b1[3] + 30, tone='bubble_good', x0=RX0 + 70, w=RW - 70, badge='check', t_badge=at('r', 'better')); c.tail = 'r'
+    c = Card(b1[3] + CG, tone='bubble_good', x0=RX0 + 70, w=RW - 70, badge='check', t_badge=at('r', 'better')); c.tail = 'r'
     c.text([[D['right'], 'ongood']], S['body'], at('r', 'better')); b2 = c.place(at('r', 'better'), t_out, 'b')
-    c = Card(b2[3] + 30, tone='card'); c.text([['⚡ ', 'accent'], [D['why'], 'ink']], S['sub'], start('y')); c.place(start('y'), t_out, 'c')   # memory trick -> save card
+    c = Card(b2[3] + CG, tone='card'); c.text([['⚡ ', 'accent'], [D['why'], 'ink']], S['sub'], start('y')); c.place(start('y'), t_out, 'c')   # memory trick -> save card
     q = D['quiz']; quiz_card([[q['stem'], 'ink']], q['options'], q['answer'], start('q'), at('a', 0), start('sh') - 0.2)
     save_card([[[D['right'], 'good']], [[D['memory'], 'muted']]], start('sh'), start('c') - 0.2)
     end_card()
