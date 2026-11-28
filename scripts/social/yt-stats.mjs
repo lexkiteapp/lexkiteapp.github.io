@@ -4,6 +4,17 @@ import fs from 'node:fs';
 import { pathToFileURL } from 'node:url';
 import { ytApi } from '../video/yt-upload.mjs';
 
+/** `stats` chỉ đọc → thử lại khi cổng/nguồn quá giờ (502/503/504/524, lỗi mạng): run 46137455755 đỏ vì 524 một lần. Lỗi khác (quota, 4xx) ném ngay. */
+export async function statsRetry(call = () => ytApi('stats'), { tries = 3, wait = ms => new Promise(r => setTimeout(r, ms)), base = 20000 } = {}) {
+  for (let i = 1; ; i++) {
+    try { return await call(); } catch (e) {
+      const transient = !e.status || [502, 503, 504, 524].includes(e.status);
+      if (!transient || i >= tries) throw e;
+      console.log(`yt-stats: ${e.status || e.message} – thử lại ${i}/${tries - 1}`); await wait(base * i);
+    }
+  }
+}
+
 /** Mở 1 issue nhãn social-alert (GitHub gửi email); trùng tiêu đề đang mở → thêm bình luận – cùng cơ chế scripts/social/auto.mjs. */
 export async function raise(a, env = process.env, fetcher = fetch) {
   console.log('⚠️', a.k, '–', a.text);
@@ -43,7 +54,7 @@ export function table(s) {
 }
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   try {
-    const s = summarize(await ytApi('stats')), t = table(s); console.log(t);
+    const s = summarize(await statsRetry()), t = table(s); console.log(t);
     for (const a of s.alerts) await raise(a);
     const j = process.argv.indexOf('--json'); if (j > 0) fs.writeFileSync(process.argv[j + 1], JSON.stringify(s, null, 1));
     if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, t + '\n');
