@@ -965,13 +965,9 @@ HAND_F = f'{ROOT}/content/video/teach2d/hand.json'
 HAND_REVIEWER = 'gen.py --hand gates v1 (data == gold bank row · level <= B1 NGSL · hook <= 6 words, true for the facts · no duplicate gold row / approved sample / L1 error) + independent review by a fresh Opus reviewer 15/11/2026, score >= 90 per row (hand.json)'
 
 
-NOLEAD_ANSWER = {'sb_9a0040a5', 'sb_87515b33', 'sb_f61282a1'}
-
-
 def hand_answer(g):   # the spoken quiz answer: right option + the stem filled in ("Discuss! We need to discuss the budget.")
     q = g['quiz']; opt = q['options'][q['answer']]
     if '___' not in q['q'] or opt.startswith('('): return None
-    if g['id'] in NOLEAD_ANSWER: return q['q'].replace('___', opt)   # whisper drops/merges the lone lead word when the filled sentence repeats it (caption_sync heard < 0.9 + 28.28 s > 28 s short) -> say the sentence only
     return f"{opt[0].upper()}{opt[1:]}! {q['q'].replace('___', opt)}"
 
 
