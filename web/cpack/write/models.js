@@ -282,12 +282,6 @@
 } },
 
     { id: 't2-p1', task: 2, ref: 'p1', band: '8.0', words: 279,
-      notes: {
-          "TR": "Trả lời đúng câu hỏi mức độ đồng ý: chấp nhận ý \"cost should never prevent talented young people from studying\" nhưng phản đối đại học miễn phí hoàn toàn, lập trường giữ nhất quán đến kết bài. Cả lợi ích (các nước Bắc Âu) lẫn gánh nặng thuế, quá tải giảng đường đều có lý do và ví dụ, rồi đề xuất giải pháp thay thế.",
-          "CC": "Bố cục bốn thân bài rõ: lợi ích, phản biện, giải pháp, kết. Các từ nối \"However\", \"Moreover\" và \"In this way\" dẫn dắt tự nhiên, không lạm dụng. Mỗi đoạn mở bằng câu chủ đề, và \"which means that\" nối hệ quả về thuế rất mạch lạc.",
-          "LR": "Từ vựng học thuật chính xác và đúng collocation: \"crippling debts\", \"a more highly skilled workforce\", \"means-tested grants\", \"income-contingent loans\". Dùng \"subsidising\" thay cho paying, \"disadvantaged backgrounds\" tránh lặp từ, ít lỗi chọn từ.",
-          "GRA": "Câu phức đa dạng: mệnh đề nhượng bộ \"While I accept that...\", mệnh đề quan hệ \"many of whom never attended university\", câu bị động \"no longer be deterred\" và \"would be determined by ability rather than wealth\". Gần như không có lỗi ngữ pháp hay dấu câu."
-      },
       text: `<<Mở bài>> [[The question of who should pay for higher education|Vấn đề ai nên chi trả cho giáo dục đại học]] [[has long been a matter of debate|từ lâu đã là chủ đề tranh luận]]. {{While}} I accept that [[cost should never prevent|chi phí không bao giờ nên ngăn cản]] talented young people from studying, I do not believe that university should be completely free for everyone.
 
 <<Thân bài 1>> <<Nhượng bộ>> [[It is undeniable that|Không thể phủ nhận rằng]] free tuition [[would bring certain benefits|sẽ mang lại một số lợi ích]]. <<Giải thích>> Students from low-income families would no longer [[be deterred by|bị cản bước bởi]] high fees or [[graduate with crippling debts|tốt nghiệp với khoản nợ nặng nề]], and society as a whole [[would gain from|sẽ được hưởng lợi từ]] a more highly skilled workforce. <<Ví dụ>> {{For instance}}, several Nordic countries [[offer tuition-free degrees|cung cấp bằng đại học miễn học phí]], and they [[consistently rank among|liên tục nằm trong nhóm]] the best-educated nations in the world.
@@ -299,12 +293,6 @@
 <<Kết bài>> {{In conclusion}}, {{although}} free university education [[appears attractive|có vẻ hấp dẫn]] [[at first glance|thoạt nhìn]], I believe that [[a targeted system of financial aid|hệ thống hỗ trợ tài chính có trọng tâm]] is [[a more sustainable and equitable solution|giải pháp bền vững và công bằng hơn]], as it protects both opportunity and public finances.` },
 
     { id: 't2-p5', task: 2, ref: 'p5', band: '8.0', words: 267,
-      notes: {
-          "TR": "Phản hồi trực diện quan điểm \"should take priority\": đồng ý tăng chi môi trường nhưng không đặt trên y tế, giáo dục, và nhất quán đến \"a balanced approach\". Lý lẽ về lũ lụt, bệnh nhân chờ phẫu thuật và thuế carbon có ví dụ cụ thể, thuyết phục.",
-          "CC": "Mạch lập luận rõ: thừa nhận mối đe dọa môi trường, rồi \"Nevertheless\" chuyển sang dịch vụ thiết yếu, sau đó \"Furthermore\" cho thấy hai mục tiêu không cạnh tranh. Dùng \"In addition\" và \"For instance\" đúng chỗ, kết bài thu gọn gọn gàng.",
-          "LR": "Dùng từ chính xác theo chủ đề: \"flood defences\", \"reconstruction costs\", \"carbon taxes\", \"the most vulnerable groups\". Cụm \"serve several goals at once\" và \"generate revenue rather than consume it\" diễn đạt tự nhiên, ít lặp từ.",
-          "GRA": "Cấu trúc đa dạng: câu nhượng bộ \"Although I agree that...\", mệnh đề quan hệ \"which integrates\"... nối bằng \"which\", cụm phân từ \"benefiting both the environment and society\". Ngữ pháp chính xác, dấu câu chuẩn."
-      },
       text: `<<Mở bài>> [[In recent years|Trong những năm gần đây]], [[the effects of climate change|tác động của biến đổi khí hậu]] have led some people to argue that environmental protection should [[receive a larger share of|nhận phần lớn hơn của]] public funding than any other service. {{Although}} I agree that environmental spending must increase, I disagree that it should [[take priority over|được ưu tiên hơn]] essential services such as healthcare and education.
 
 <<Thân bài 1>> <<Nhượng bộ>> [[There is no doubt that|Không còn nghi ngờ gì rằng]] environmental problems [[pose a serious threat to|gây ra mối đe dọa nghiêm trọng cho]] human well-being. <<Giải thích>> Floods, droughts and air pollution [[cause enormous economic losses|gây thiệt hại kinh tế khổng lồ]] and [[put pressure on|gây áp lực lên]] other public services, {{especially}} hospitals. <<Ví dụ>> {{For example}}, a city that invests in flood defences today may [[save far more|tiết kiệm được nhiều hơn hẳn]] in reconstruction costs [[in the long run|về lâu dài]].
@@ -316,12 +304,6 @@
 <<Kết bài>> {{In conclusion}}, {{while}} the environment clearly deserves greater investment, I believe that [[a balanced approach|một cách tiếp cận cân bằng]] which [[integrates environmental goals into|lồng ghép mục tiêu môi trường vào]] all areas of public spending is far more effective than [[placing it above|đặt nó lên trên]] everything else.` },
 
     { id: 't2-p8', task: 2, ref: 'p8', band: '8.0', words: 263,
-      notes: {
-          "TR": "Nêu rõ lập trường \"strongly disagree\" và giữ đến kết bài, vẫn thừa nhận lợi ích răn đe và ngăn tái phạm. Phát triển đầy đủ vì sao án dài không hiệu quả (tội phạm bốc đồng, nhà tù \"breeding grounds\") rồi đề xuất phòng ngừa và phục hồi.",
-          "CC": "Cấu trúc nhượng bộ rồi phản bác rõ ràng với \"Admittedly\", \"However\", \"In my view\". Chuỗi nhân quả \"As a result\" nối ý mượt, \"Likewise\" và \"Such programmes\" giúp ý liền mạch giữa các câu.",
-          "LR": "Từ vựng chuyên đề tốt: \"act as a deterrent\", \"reoffending rates\", \"rehabilitation schemes\", \"root causes\", \"reintegrate into society\". Biến hóa từ gốc (reoffend, offenders, criminals) khéo, không lặp thô.",
-          "GRA": "Kết hợp tốt câu phức: \"Many crimes are committed on impulse..., so offenders rarely weigh up...\", mệnh đề \"as inmates mix with more experienced criminals\", cấu trúc bị động \"have been shown to\". Không thấy lỗi đáng kể."
-      },
       text: `<<Mở bài>> Some people argue that [[imposing longer prison sentences|áp dụng án tù dài hơn]] is the most effective way to [[tackle crime|giải quyết tội phạm]]. {{Although}} harsh punishment [[may have a role to play|có thể có vai trò nhất định]] for serious offenders, I strongly disagree that it is the best solution.
 
 <<Thân bài 1>> <<Nhượng bộ>> [[Admittedly|Phải thừa nhận rằng]], longer sentences [[offer some advantages|mang lại một số lợi ích]]. <<Giải thích>> Dangerous criminals who are kept behind bars [[are unable to reoffend|không thể tái phạm]], {{and}} the threat of a lengthy sentence [[may act as a deterrent|có thể đóng vai trò răn đe]] for some potential offenders. {{Moreover}}, [[victims and their families|nạn nhân và gia đình họ]] often feel that justice has been done when punishment is severe.
@@ -333,12 +315,6 @@
 <<Kết bài>> {{In conclusion}}, {{while}} lengthy sentences may be [[justified for|hợp lý đối với]] the most violent criminals, they are not the best way to reduce crime. [[Prevention and rehabilitation|Phòng ngừa và cải tạo]] offer a far more lasting solution, benefiting both offenders and society.` },
 
     { id: 't2-p14', task: 2, ref: 'p14', band: '8.0', words: 269,
-      notes: {
-          "TR": "Trả lời đúng ý \"largely agree\": phòng bệnh hiệu quả chi phí hơn nhưng không bỏ rơi người bệnh. Lý do rõ (tiết kiệm, chất lượng sống) kèm ví dụ chiến dịch chống thuốc lá và đột quỵ, đồng thời có đoạn phản biện hợp lý \"Nevertheless\".",
-          "CC": "Mỗi đoạn một ý chính với \"The main argument\", \"Furthermore\", \"Nevertheless\". Từ nối đối lập \"By contrast\" và \"whereas\" giúp so sánh phòng bệnh với chữa bệnh rõ ràng. Kết bài nhắc lại cả hai vế cân đối.",
-          "LR": "Vốn từ y tế phong phú, chính xác: \"chronic conditions\", \"cost-effective\", \"follow-up care\", \"partially disabled\", \"materialise\". Cụm \"easing the pressure on hospitals\" tự nhiên, ít lặp từ.",
-          "GRA": "Đa dạng cấu trúc: so sánh \"far more cost-effective\", mệnh đề \"A campaign that persuades people to...\", \"whereas even successful treatment often leaves...\", \"since many are caused by genetic factors or ageing\". Chính xác về thì và dấu câu."
-      },
       text: `<<Mở bài>> Governments [[face difficult choices|đối mặt với những lựa chọn khó khăn]] about how to spend limited health budgets. I largely agree that [[public health campaigns|các chiến dịch y tế cộng đồng]] aimed at preventing illness [[represent better value for money|đáng đồng tiền hơn]] than treatment, {{although}} the needs of those who are already ill [[must not be neglected|không được phép bị xem nhẹ]].
 
 <<Thân bài 1>> <<Câu chủ đề>> The main argument for prevention is that it is [[far more cost-effective|hiệu quả về chi phí hơn nhiều]]. <<Giải thích>> Treating chronic conditions such as diabetes and heart disease [[requires expensive medication|đòi hỏi thuốc men đắt đỏ]], long hospital stays and [[years of follow-up care|nhiều năm chăm sóc theo dõi]]. {{By contrast}}, a campaign that [[persuades people to|thuyết phục mọi người]] stop smoking or [[exercise regularly|tập thể dục thường xuyên]] costs relatively little [[yet benefits millions|nhưng mang lại lợi ích cho hàng triệu người]]. <<Ví dụ>> {{For example}}, [[anti-smoking campaigns|các chiến dịch chống hút thuốc]] in many countries [[have contributed to|đã góp phần vào]] a steady fall in smoking rates, [[easing the pressure on|giảm bớt áp lực lên]] hospitals.
@@ -350,12 +326,6 @@
 <<Kết bài>> {{In conclusion}}, I believe that prevention should [[receive a greater share of|nhận phần lớn hơn của]] health spending because it [[saves both money and lives|tiết kiệm cả tiền bạc lẫn sinh mạng]] [[in the long term|về lâu dài]]. {{However}}, this should be achieved [[without compromising|mà không làm ảnh hưởng đến]] care for existing patients.` },
 
     { id: 't2-p17', task: 2, ref: 'p17', band: '8.0', words: 275,
-      notes: {
-          "TR": "Lập trường \"completely disagree\" rõ ngay mở bài, giữ đến cuối. Thừa nhận lợi ích internet rồi phản bác bằng hai lý lẽ: \"access to information is not the same as education\" và vai trò xã hội của trường. Có ví dụ đại dịch và học nhóm.",
-          "CC": "Thân bài chia rõ: nhượng bộ, vai trò giáo viên, phát triển xã hội, với \"However\", \"Moreover\", \"In addition\", \"Indeed\". Mỗi đoạn có câu chủ đề, câu kết \"Rather than disappearing\" nâng ý thành dự báo hợp lý.",
-          "LR": "Từ vựng chính xác và đa dạng: \"reliable sources\", \"misleading ones\", \"the discipline to study independently\", \"social development\", \"resolve conflicts\". Thay đổi cách nói tốt, ít lặp.",
-          "GRA": "Câu phức đúng và linh hoạt: \"Children need teachers to guide..., explain... and help them distinguish...\", mệnh đề quan hệ \"which are essential skills for adult life\", cấu trúc \"when schools closed...\". Gần như không lỗi."
-      },
       text: `<<Mở bài>> [[The rapid growth of online resources|Sự phát triển nhanh chóng của tài nguyên trực tuyến]] has led some people to predict that schools will soon [[become obsolete|trở nên lỗi thời]]. I completely disagree with this view, {{as}} schools provide [[far more than just|nhiều hơn hẳn chứ không chỉ]] access to information.
 
 <<Thân bài 1>> <<Nhượng bộ>> [[It is true that|Đúng là]] the internet has [[transformed the way people learn|thay đổi cách con người học tập]]. <<Giải thích>> Students can now watch lectures by leading experts, [[take online courses|tham gia các khóa học trực tuyến]] and find answers to almost any question [[within seconds|chỉ trong vài giây]]. <<Ví dụ>> {{For instance}}, many learners [[have mastered|đã thành thạo]] programming or foreign languages [[entirely through|hoàn toàn thông qua]] free websites and video tutorials. {{In addition}}, digital platforms allow people in remote areas to [[gain access to|tiếp cận]] high-quality materials that were once [[available only to|chỉ dành cho]] students in major cities.
@@ -367,12 +337,6 @@
 <<Kết bài>> {{In conclusion}}, {{although}} online information is [[a valuable supplement to|nguồn bổ trợ quý giá cho]] classroom learning, it cannot replace schools. [[Rather than disappearing|Thay vì biến mất]], schools are likely to [[adapt by integrating|thích nghi bằng cách tích hợp]] digital tools into their teaching.` },
 
     { id: 't2-p24', task: 2, ref: 'p24', band: '8.0', words: 270,
-      notes: {
-          "TR": "Nêu rõ quan điểm lợi lớn hơn hại và giữ đến cuối. Phần bất lợi (học phí cao, \"culture shock\") được thừa nhận, rồi ba lợi ích: ngôn ngữ, độc lập, nghề nghiệp, đều có ví dụ cụ thể như sinh viên Việt Nam học kỹ thuật ở Úc.",
-          "CC": "Trình tự liệt kê rõ với \"Firstly\", \"Secondly\", \"In addition\" sau đoạn nhượng bộ \"Admittedly\". Câu \"these challenges are usually temporary, whereas the advantages last a lifetime\" làm cầu nối tốt giữa hai phần.",
-          "LR": "Từ vựng chính xác và tự nhiên: \"daunting experience\", \"homesickness\", \"enhance career prospects\", \"cross-cultural communication skills\", \"resilient\". Cụm \"up-to-date technical knowledge\" dùng đúng ngữ cảnh.",
-          "GRA": "Câu đa dạng: mệnh đề thời gian \"when they must adapt to...\", \"since students use it every day\", cụm \"a student who arrives in the UK with intermediate English may become...\". Ngữ pháp và dấu câu ổn định, không lỗi."
-      },
       text: `<<Mở bài>> [[A growing number of|Ngày càng nhiều]] young people are choosing to [[pursue their degrees overseas|theo học đại học ở nước ngoài]]. {{Although}} this choice [[involves certain difficulties|kéo theo một số khó khăn]], I believe that the benefits [[clearly outweigh|vượt trội rõ rệt so với]] the drawbacks.
 
 <<Thân bài 1>> <<Nhượng bộ>> [[Admittedly|Phải thừa nhận rằng]], studying abroad [[can be a daunting experience|có thể là một trải nghiệm đầy thử thách]]. <<Giải thích>> International students often [[pay significantly higher tuition fees|trả học phí cao hơn đáng kể]] than local students, {{in addition to}} the cost of accommodation and travel. Many also [[struggle with homesickness|vật lộn với nỗi nhớ nhà]] and [[culture shock|sốc văn hóa]], {{especially}} in their first year, when they must [[adapt to|thích nghi với]] unfamiliar food, weather and teaching methods.
