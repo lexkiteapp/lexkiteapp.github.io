@@ -61,6 +61,12 @@
   ]);
   g.MODELS = (g.MODELS || []).concat([
     { id: 't2-p31', task: 2, ref: 'p31', band: '8.0', words: 285,
+      notes: {
+          "TR": "Lập trường rõ: AI nên được phép nhưng \"only under clear conditions that keep the real thinking in the student's hands\". Cả lý lẽ ủng hộ (chuẩn bị cho công việc, lệnh cấm khó thực thi) và hạn chế được phát triển với ví dụ và giải pháp cụ thể như khai báo cách dùng.",
+          "CC": "Mạch lập luận rõ: \"Moreover\" bổ sung lý do, \"That said\" chuyển sang hạn chế, \"Therefore\" dẫn đến quy tắc. Ví dụ \"For instance\" được đặt đúng chỗ, kết bài \"In conclusion\" nhắc lại điều kiện minh bạch.",
+          "LR": "Từ vựng tinh tế: \"an integral part of modern working life\", \"wrestle with difficult questions\", \"cognitive effort\", \"distinguish support from substitution\". Từ ngữ học thuật chính xác, ít lặp.",
+          "GRA": "Cấu trúc đa dạng: \"much as earlier generations used a dictionary\", \"if a machine produces the text\", \"provided that they declare how they used it\", \"where essays are written by hand\". Chính xác."
+      },
       text: `<<Mở bài>> Since generative AI became [[freely available|được cung cấp miễn phí]], teachers have been [[struggling to decide|loay hoay quyết định]] whether tools such as chatbots belong in students' homework. In my view, they should be permitted, but only [[under clear conditions|với những điều kiện rõ ràng]] that keep the real thinking in the student's hands.
 
 <<Thân bài 1>> <<Câu chủ đề>> The strongest argument for allowing these tools is that they are already [[an integral part of|một phần không thể thiếu của]] modern working life. <<Giải thích>> Banning them in school would leave young people [[ill-prepared for|thiếu sự chuẩn bị cho]] workplaces where drafting, summarising and checking are routinely assisted by software. {{Moreover}}, a ban is almost impossible to enforce, so it mainly [[penalises honest students|gây thiệt thòi cho học sinh trung thực]] while others use the tools secretly. <<Ví dụ>> {{For instance}}, a pupil who asks an AI to explain a difficult reading passage in simpler language is [[making legitimate use of|sử dụng một cách chính đáng]] the technology, much as earlier generations used a dictionary or a tutor. Used in this way, AI can act as [[a patient personal assistant|một trợ lý cá nhân kiên nhẫn]] for students who cannot afford private lessons.
@@ -70,6 +76,12 @@
 <<Kết bài>> {{In conclusion}}, I largely agree that AI writing tools should be allowed for homework, {{since}} prohibiting them is both unrealistic and [[short-sighted|thiển cận]]. {{However}}, their use must be transparent and limited, so that technology [[supports rather than replaces|hỗ trợ chứ không thay thế]] students' own learning.` },
 
     { id: 't2-p36', task: 2, ref: 'p36', band: '8.0', words: 293,
+      notes: {
+          "TR": "Lập trường có sắc thái rõ ràng: \"platforms should bear some legal responsibility\" nhưng không phải \"for every single post\". Luận điểm \"not neutral noticeboards\" được chứng minh bằng thuật toán, ví dụ đại dịch, rồi phản biện về tự do ngôn luận và giải pháp thực tế.",
+          "CC": "Mạch văn chặt: đoạn 2 nêu lý do, \"Nevertheless\" mở phản biện, \"In other words\" diễn giải. Câu kết \"just as any other powerful industry\" gắn với lập luận so sánh báo chí ở đoạn thân bài.",
+          "LR": "Từ vựng chính xác, học thuật: \"amplify sensational content\", \"generates more engagement\", \"freedom of expression\", \"swiftly\", \"dangerous misinformation\". Ít lặp, hầu như không lỗi từ.",
+          "GRA": "Cấu trúc phức đa dạng: \"If a newspaper published such claims, it could be sued\", \"to be transparent about how their algorithms work\", \"that reach far larger audiences than any newspaper ever has\". Độ chính xác cao."
+      },
       text: `<<Mở bài>> As more people [[turn to social media for news|tìm đến mạng xã hội để đọc tin tức]], false information can reach millions of users within hours. I agree that platforms should [[bear some legal responsibility|chịu một phần trách nhiệm pháp lý]] for this content, {{although}} holding them liable for every single post would be neither fair nor workable.
 
 <<Thân bài 1>> <<Câu chủ đề>> The main reason for regulation is that these companies are not [[neutral noticeboards|những bảng tin trung lập]]. <<Giải thích>> Their algorithms decide which posts are shown to whom, and they tend to [[amplify sensational content|khuếch đại nội dung giật gân]] because it [[generates more engagement|tạo ra nhiều tương tác hơn]] and {{therefore}} more advertising revenue. {{In other words}}, they [[profit directly from|kiếm lợi trực tiếp từ]] the spread of misleading material. <<Ví dụ>> During the pandemic, {{for example}}, fake cures [[circulated widely|lan truyền rộng rãi]] online, and some people [[suffered serious harm|chịu tổn hại nghiêm trọng]] as a result. If a newspaper published such claims, it could be sued, so it seems reasonable to expect similar standards from platforms that [[reach far larger audiences|tiếp cận lượng khán giả lớn hơn nhiều]] than any newspaper ever has.
@@ -79,6 +91,12 @@
 <<Kết bài>> {{In conclusion}}, {{while}} social media firms cannot reasonably check every post in advance, they [[shape what users see|định hình những gì người dùng nhìn thấy]] and should be held accountable for [[how quickly and effectively|nhanh chóng và hiệu quả đến mức nào]] they deal with dangerous misinformation, {{just as}} any other powerful industry is answerable for the harm its products cause.` },
 
     { id: 't2-p39', task: 2, ref: 'p39', band: '8.0', words: 292,
+      notes: {
+          "TR": "Lập trường rõ ngay mở bài: \"I disagree that cash should be phased out entirely\", giữ đến kết bài. Có nhượng bộ ưu điểm của thanh toán điện tử (Thụy Điển) rồi phản biện ba lớp: nhóm yếu thế, sự cố công nghệ, quyền riêng tư.",
+          "CC": "Phát triển mạch lạc: \"Admittedly\" mở nhượng bộ, \"However\" chuyển sang phản đối, \"Furthermore\" thêm lý do công nghệ, \"There is also the issue of privacy\" mở đoạn mới. Kết bài khớp, dùng \"safety net\" nhất quán.",
+          "LR": "Từ vựng phong phú: \"tax evasion\", \"a lifeline\", \"cyberattack\", \"unprecedented insight\", \"civil liberties\". Cụm \"not a habit but a lifeline\" gọn, tự nhiên, không lặp từ.",
+          "GRA": "Cấu trúc đa dạng: \"Sweden, where only a small minority of purchases are now made in cash\", \"whereas cash continues to work in any emergency\", \"only as reliable as the technology behind it\". Ít lỗi."
+      },
       text: `<<Mở bài>> In many cities, including Hanoi and Ho Chi Minh City, paying by QR code has become [[second nature|thói quen tự nhiên]] for young people. {{Despite}} the obvious convenience of digital payments, I disagree that cash should be [[phased out entirely|loại bỏ dần cho đến hết]].
 
 <<Thân bài 1>> <<Nhượng bộ>> {{Admittedly}}, a cashless economy [[offers clear advantages|mang lại những lợi thế rõ ràng]]. <<Giải thích>> Electronic transactions are faster, leave [[a digital record|dấu vết điện tử]] that makes [[tax evasion|trốn thuế]] harder, and reduce the risks of carrying large sums of money. <<Ví dụ>> Sweden, where only a small minority of purchases are now made in cash, has seen a sharp fall in bank robberies. Such a system also [[saves businesses the cost of|giúp doanh nghiệp tiết kiệm chi phí]] handling, storing and transporting notes and coins.
@@ -90,6 +108,12 @@
 <<Kết bài>> {{In conclusion}}, {{although}} digital payments will [[almost certainly|gần như chắc chắn]] [[continue to dominate|tiếp tục chiếm ưu thế]], cash should remain available as [[a safety net|tấm lưới an toàn]] for those who depend on it and as [[a safeguard against|biện pháp phòng vệ trước]] technical failure and excessive surveillance.` },
 
     { id: 't2-p40', task: 2, ref: 'p40', band: '8.0', words: 286,
+      notes: {
+          "TR": "Lập trường rõ: trẻ \"benefit more from play-based learning until the age of six or seven\", nhất quán đến kết bài. Phía bắt đầu sớm được trình bày trung thực (head start, hỗ trợ cha mẹ đi làm), phản biện bằng ví dụ Phần Lan thuyết phục.",
+          "CC": "Cấu trúc cân bằng: \"Supporters of early schooling argue\" rồi \"On the other hand, many educators believe\". Từ nối \"In addition\", \"instead\", ví dụ \"In the UK, for instance\" giúp mạch rõ, câu kết đoạn nối với luận điểm.",
+          "LR": "Từ vựng sát chủ đề: \"play-based learning\", \"unstructured play\", \"developmentally ready\", \"put them off learning altogether\", \"lay the foundation\". Ít lặp, chính xác.",
+          "GRA": "Đa dạng: \"which lay the foundation for later academic success\", \"Pushing them to sit still\" … \"can instead put them off\", \"where formal schooling begins at seven\". Chính xác, ít lỗi."
+      },
       text: `<<Mở bài>> Countries differ considerably in [[the age at which|độ tuổi mà]] children start formal lessons in reading, writing and arithmetic. {{While}} an early start has some appeal, I believe young children benefit more from [[play-based learning|học thông qua vui chơi]] until the age of six or seven.
 
 <<Thân bài 1>> <<Câu chủ đề>> Supporters of early schooling argue that it [[gives children a head start|giúp trẻ có lợi thế xuất phát sớm]]. <<Giải thích>> Young brains [[absorb information remarkably quickly|tiếp thu thông tin nhanh đến kinh ngạc]], so introducing letters and numbers at four or five may help pupils [[keep up with|theo kịp]] increasingly demanding curricula later on. {{In addition}}, school provides [[a structured environment|một môi trường có nề nếp]], which can be particularly valuable for children whose parents work long hours or cannot support their learning at home. <<Ví dụ>> In the UK, {{for instance}}, most children begin school at four, partly to [[narrow the gap|thu hẹp khoảng cách]] between richer and poorer families. Early entry also helps parents [[return to work|quay lại làm việc]] sooner, which benefits the wider economy.
@@ -99,6 +123,12 @@
 <<Kết bài>> {{In conclusion}}, {{although}} early schooling may offer practical benefits for some families, I am convinced that the early years are best spent on [[purposeful play|vui chơi có mục đích]], {{since}} this builds the curiosity and confidence that formal education [[depends on|phụ thuộc vào]].` },
 
     { id: 't2-p42', task: 2, ref: 'p42', band: '8.0', words: 286,
+      notes: {
+          "TR": "Lập trường cân bằng rõ ràng: \"renewables should receive the lion's share of investment, but nuclear energy still has a limited role\". Cả hai phía có luận cứ và ví dụ (\"Fukushima\", \"France\"), kết bài giữ nhất quán với \"a modest nuclear capacity\".",
+          "CC": "Phân đoạn rõ ràng: đoạn 2 cho tái tạo, đoạn 3 mở bằng \"On the other hand\" cho hạt nhân. \"Moreover\" và \"therefore\" liên kết ý tốt; câu \"complement renewables rather than compete with them\" nối hai đoạn.",
+          "LR": "Từ vựng chuyên đề chính xác: \"intermittent\", \"baseload\", \"radioactive waste\", \"runs vastly over budget\", \"plummeted\". Cụm \"the lion's share\" tự nhiên, đa dạng.",
+          "GRA": "Cấu trúc phức đa dạng: \"whereas a nuclear plant often takes more than ten years\", \"which generates around two thirds of its electricity\", \"that still rely heavily on coal and gas\". Chính xác, ít lỗi."
+      },
       text: `<<Mở bài>> As governments race to [[cut carbon emissions|cắt giảm khí thải carbon]], there is [[fierce disagreement|sự bất đồng gay gắt]] over whether nuclear power has a place in a clean energy future. In my opinion, renewables should [[receive the lion's share of|nhận phần lớn nhất của]] investment, but nuclear energy still has a limited role to play.
 
 <<Thân bài 1>> <<Câu chủ đề>> Those who favour renewables point to their falling costs and lower risks. <<Giải thích>> The price of solar panels and wind turbines has [[plummeted over the past decade|giảm mạnh trong thập kỷ qua]], and such projects can be built in a year or two, {{whereas}} a nuclear plant often takes more than ten years and frequently [[runs vastly over budget|vượt ngân sách rất nhiều]]. {{Moreover}}, nuclear power [[carries the risk of|tiềm ẩn nguy cơ]] accidents and produces [[radioactive waste|chất thải phóng xạ]] that must be stored safely for thousands of years. <<Ví dụ>> The Fukushima disaster in 2011 showed how a single failure can [[displace entire communities|khiến cả cộng đồng phải rời bỏ nơi ở]], and public anxiety after such events often makes new plants [[politically difficult to approve|khó được phê duyệt về mặt chính trị]].
@@ -108,6 +138,12 @@
 <<Kết bài>> {{In conclusion}}, {{although}} nuclear power is costly and slow to build, [[dismissing it altogether|gạt bỏ nó hoàn toàn]] would be a mistake. I believe the wisest strategy is to [[prioritise|ưu tiên]] solar and wind energy {{while}} retaining a modest nuclear capacity to [[guarantee a reliable supply|đảm bảo nguồn cung điện ổn định]] [[during the transition|trong giai đoạn chuyển đổi]].` },
 
     { id: 't2-p45', task: 2, ref: 'p45', band: '8.0', words: 283,
+      notes: {
+          "TR": "Lập trường rõ: \"young people gain more when they volunteer of their own accord\". Phía bắt buộc được trình bày đầy đủ (care home, Mỹ), rồi phản biện bằng \"box-ticking exercise\", áp lực học tập và đề xuất khuyến khích thay vì bắt buộc.",
+          "CC": "Mạch tốt: \"Furthermore\" thêm lý do, \"However, I side with those\" chuyển phản biện, \"In fact\" và \"Besides\" làm rõ hệ quả. Kết bài \"genuine commitment cannot be imposed\" nhắc lại luận điểm chính.",
+          "LR": "Từ vựng tốt: \"civic responsibility\", \"foster empathy\", \"clock up hours\", \"breed resentment\", \"juggle heavy study loads\". Có nhiều thành ngữ tự nhiên, ít lặp.",
+          "GRA": "Đa dạng: \"Teenagers who are made to clock up hours often treat the task\", \"not only those whose parents encourage such activities\", \"the pressure they are under\". Chính xác."
+      },
       text: `<<Mở bài>> [[Community service|Hoạt động phục vụ cộng đồng]] is increasingly seen as part of [[a well-rounded education|một nền giáo dục toàn diện]], and some argue that it should be [[made mandatory|trở thành bắt buộc]] for all teenagers [[as a condition of graduating|như một điều kiện để tốt nghiệp]]. {{Although}} I understand this view, I believe that young people gain more when they volunteer [[of their own accord|một cách tự nguyện]].
 
 <<Thân bài 1>> <<Câu chủ đề>> Advocates of compulsory schemes argue that they [[expose teenagers to|cho thanh thiếu niên tiếp xúc với]] realities they would otherwise never see. <<Giải thích>> Helping at a care home or a food bank can [[foster empathy|nuôi dưỡng sự đồng cảm]] and [[a sense of civic responsibility|tinh thần trách nhiệm công dân]], qualities that are not easily taught in a classroom. {{Furthermore}}, making the work compulsory ensures that every student benefits, not only those whose parents [[encourage such activities|khuyến khích những hoạt động như vậy]]. <<Ví dụ>> Some schools in the United States already require a set number of service hours before students can graduate, and supporters claim that many of these students [[go on to|về sau tiếp tục]] volunteer long after the requirement has ended.
@@ -117,6 +153,12 @@
 <<Kết bài>> {{In conclusion}}, {{while}} compulsory community work aims to build responsible citizens, I believe that genuine commitment [[cannot be imposed|không thể bị áp đặt]], and that encouragement is more effective than obligation. Schools should {{therefore}} [[nurture a genuine interest in|nuôi dưỡng sự quan tâm thực sự đến]] helping others rather than simply counting hours.` },
 
     { id: 't2-p47', task: 2, ref: 'p47', band: '8.0', words: 285,
+      notes: {
+          "TR": "Bài đáp ứng đủ vấn đề và giải pháp: nêu mặt hại (\"oversimplify complex issues\", tin chưa kiểm chứng, \"echo chambers\") rồi bốn giải pháp (giáo dục truyền thông, gắn liên kết, làm chậm video lan truyền, báo chí chính thống). Phân tích sâu, cụ thể.",
+          "CC": "Mạch lạc: \"The most obvious problem\", \"In addition\", \"Finally\" cho vấn đề; \"Firstly\", \"Secondly\", \"Thirdly\", \"Meanwhile\" cho giải pháp. Câu \"Several measures could mitigate these problems\" nối hai phần tự nhiên.",
+          "LR": "Từ vựng phong phú: \"media literacy\", \"echo chambers\", \"superficial understanding\", \"digital natives\", \"harden political divisions\". \"turn a weakness into a strength\" tự nhiên, ít lặp.",
+          "GRA": "Cấu trúc đa dạng: \"A dramatic video taken out of context can be shared millions of times before any correction appears\", \"meet young audiences where they are\", \"as several international broadcasters have already begun to do\". Chính xác."
+      },
       text: `<<Mở bài>> For many teenagers today, the news arrives not in newspapers or bulletins but in sixty-second clips [[scrolled through|được lướt qua]] on a phone. This habit [[raises several concerns|làm dấy lên nhiều mối lo ngại]], but they can be reduced through education and better platform design.
 
 <<Thân bài 1>> <<Câu chủ đề>> The most obvious problem is that short videos [[oversimplify complex issues|đơn giản hóa quá mức các vấn đề phức tạp]]. <<Giải thích>> A topic such as inflation or a war cannot be explained properly in under a minute, so viewers are left with [[a superficial understanding|hiểu biết hời hợt]] and strong opinions based on very little evidence. {{In addition}}, anyone can post such clips, which means that [[unverified claims|những thông tin chưa được kiểm chứng]] often look just as credible as professional journalism. <<Ví dụ>> A dramatic video [[taken out of context|bị cắt khỏi ngữ cảnh]] can be shared millions of times before any correction appears. {{Finally}}, recommendation algorithms tend to show users more of what they already agree with, [[trapping them in echo chambers|nhốt họ trong “buồng vang” thông tin]]. Over time, this can [[harden political divisions|làm chia rẽ chính trị thêm sâu sắc]] and make compromise harder.
@@ -126,6 +168,12 @@
 <<Kết bài>> {{In conclusion}}, short-form news can [[distort young people's understanding of the world|làm sai lệch hiểu biết của người trẻ về thế giới]], but a combination of critical thinking, responsible platform design and quality journalism can [[turn a weakness into a strength|biến điểm yếu thành điểm mạnh]], [[equipping|trang bị cho]] a generation of digital natives to become better-informed citizens.` },
 
     { id: 't2-p48', task: 2, ref: 'p48', band: '8.0', words: 281,
+      notes: {
+          "TR": "Bài trả lời trọn vẹn đề nguyên nhân + giải pháp: nguyên nhân gồm ranh giới công việc - gia đình mờ đi và khối lượng việc dồn lên ít người, giải pháp chia ba tầng (chính phủ, quản lý, cá nhân). Ví dụ \"nurses and teachers\" làm thêm giờ không lương và mô hình Pháp, Bồ Đào Nha làm ý có sức nặng; kết bài tóm lại đúng hai nhóm vấn đề.",
+          "CC": "Tiến trình rõ: đoạn nguyên nhân dùng \"Furthermore\" và \"In addition\", đoạn giải pháp đánh số bằng \"Firstly\", \"Secondly\", \"Finally\" tự nhiên, không máy móc. Mỗi đoạn có câu chủ đề (\"One major cause is that...\", \"Tackling burnout requires change at an organisational level\") nên người đọc luôn biết mạch lập luận.",
+          "LR": "Từ vựng chủ đề chính xác và đa dạng: \"chronic physical and mental exhaustion\", \"switch off\", \"unpaid overtime\", \"right to disconnect\", \"autonomy\". Collocation tự nhiên như \"setting firm boundaries\", \"penalised for ignoring messages\"; ít lặp từ nhờ paraphrase \"burnout\" thành \"stress\", \"well-being\".",
+          "GRA": "Cấu trúc đa dạng: mệnh đề lý do \"Because smartphones and messaging apps keep staff permanently reachable...\", mệnh đề quan hệ không xác định \"which have introduced a legal right to disconnect\", phân từ \"meaning that staff cannot be penalised\", \"although this works only if...\". Gần như không lỗi ngữ pháp, dấu câu chuẩn."
+      },
       text: `<<Mở bài>> [[Workplace burnout|Tình trạng kiệt sức vì công việc]], a state of [[chronic physical and mental exhaustion|kiệt quệ thể chất và tinh thần kéo dài]], is now reported by employees in almost every industry. The problem [[stems largely from|bắt nguồn phần lớn từ]] the way modern work is organised, and solving it requires action from employers as well as individuals.
 
 <<Thân bài 1>> <<Câu chủ đề>> One major cause is that [[the boundary between work and home|ranh giới giữa công việc và gia đình]] has largely disappeared. <<Giải thích>> Because smartphones and messaging apps keep staff [[permanently reachable|lúc nào cũng có thể bị liên lạc]], many people answer emails late at night and never fully [[switch off|thực sự nghỉ ngơi]]. {{Furthermore}}, companies trying to cut costs often [[spread the same workload across fewer staff|dồn cùng một khối lượng công việc cho ít nhân viên hơn]], so employees face [[unrealistic deadlines|những hạn chót phi thực tế]] with little control over how they work. <<Ví dụ>> {{For example}}, nurses and teachers in many countries regularly work unpaid overtime simply to complete their basic duties. {{In addition}}, a culture that [[celebrates long hours|tôn vinh việc làm thêm giờ]] can make employees feel guilty for taking breaks or using their full holiday allowance.
@@ -135,6 +183,12 @@
 <<Kết bài>> {{In conclusion}}, burnout is largely [[a product of|hệ quả của]] constant connectivity and excessive workloads. No single measure is enough on its own, but clearer legal protections, better management and healthier personal habits together offer the most [[promising way forward|hướng đi đầy triển vọng]].` },
 
     { id: 't2-p53', task: 2, ref: 'p53', band: '8.0', words: 282,
+      notes: {
+          "TR": "Nêu rõ lập trường \"on balance a negative development, at least in its current form\" ngay mở bài và giữ nhất quán đến kết. Ghi nhận mặt tích cực (sinh viên, phụ huynh có con nhỏ) trước khi phản biện, rồi phát triển mặt tiêu cực bằng lý do cụ thể: không có sick pay, thu nhập khó đoán, rủi ro bị đẩy từ công ty sang cá nhân.",
+          "CC": "Bố cục nhượng bộ - phản biện mạch lạc: \"It must be acknowledged that...\" chuyển sang \"However, for people who depend on this work...\" rồi \"Moreover\" bổ sung luận điểm. Kết bài \"In conclusion, while...\" đối xứng với mở bài và kèm khuyến nghị cho chính phủ, các đoạn nối liền nhau.",
+          "LR": "Dùng từ chính xác và có sắc thái: \"gig economy\", \"barriers to entry\", \"pension contributions\", \"plunge them into financial difficulty\", \"deactivate accounts\", \"make ends meet\". Cặp đối lập \"a supplement\" và \"insecurity\" giúp lập luận sắc gọn, hầu như không lặp từ.",
+          "GRA": "Câu phức đa dạng và chính xác: \"Because they are classified as self-employed, most gig workers are not entitled to...\", \"as platforms can change pay rates overnight or deactivate accounts\", cụm phân từ \"with no guarantee of earnings on quiet days\". Dùng tốt \"rather than a compromise\", không có lỗi đáng kể."
+      },
       text: `<<Mở bài>> Food delivery riders, freelance designers and online tutors are all part of [[the rapidly expanding gig economy|nền kinh tế việc làm tự do đang phát triển nhanh chóng]], in which people find short-term work through apps and websites. {{Although}} this model offers genuine freedom, I believe it is [[on balance|xét tổng thể]] a negative development, {{at least}} in its current form.
 
 <<Thân bài 1>> <<Nhượng bộ>> [[It must be acknowledged that|Phải thừa nhận rằng]] platform work suits certain people very well. <<Giải thích>> Students, parents with young children and those seeking extra income can choose when and how much they work, and [[the barriers to entry|rào cản gia nhập]] are low. <<Ví dụ>> A university student in Ho Chi Minh City, {{for instance}}, can [[earn a modest income|kiếm một khoản thu nhập khiêm tốn]] by delivering food in the evenings without [[committing to a fixed schedule|bị ràng buộc vào lịch làm việc cố định]]. For such people, the [[flexibility|sự linh hoạt]] of platform work is a genuine advantage rather than a compromise.
@@ -144,6 +198,12 @@
 <<Kết bài>> {{In conclusion}}, {{while}} the flexibility of platform work [[benefits those who use it as a supplement|có lợi cho những ai coi đó là nguồn thu phụ]], the insecurity it creates makes it a largely negative trend. Governments should {{therefore}} ensure that gig workers [[receive basic protections|được hưởng những quyền lợi bảo vệ cơ bản]] [[comparable to those of|tương đương với quyền lợi của]] ordinary employees.` },
 
     { id: 't2-p54', task: 2, ref: 'p54', band: '8.0', words: 290,
+      notes: {
+          "TR": "Đề hỏi ưu/nhược điểm và đánh giá chung; bài nêu lập trường rõ \"largely a negative development\". Phần \"Admittedly\" cho lớp học đông bốn mươi học sinh là lý do thuyết phục, ba hạn chế (mất thời gian nghỉ, nới rộng khoảng cách giàu nghèo, làm yếu trường chính khóa) đều có giải thích; kết bài đề xuất giải pháp thực tế.",
+          "CC": "Cấu trúc nhượng bộ rồi phản biện rõ ràng: \"Admittedly, tutoring has its merits\" rồi \"Nevertheless, when tutoring becomes the norm...\". Ba luận điểm đánh số \"Firstly\", \"Secondly\", \"Finally\" mỗi ý một câu rõ, ví dụ \"A student who falls behind in mathematics, for example\" cụ thể, chuyển đoạn trơn tru.",
+          "LR": "Vốn từ học thuật tự nhiên: \"targeted exam practice\", \"widens the gap between rich and poor\", \"undermine mainstream schooling\", \"conflict of interest\", \"fall further behind\". Cụm \"costs outweigh its benefits\" và \"an unfair burden\" thể hiện đánh giá, ít lỗi chọn từ.",
+          "GRA": "Đa dạng cấu trúc: câu điều kiện lồng \"if parents assume that real learning happens elsewhere, there is less pressure on schools\", \"In crowded classrooms of forty or more pupils, teachers cannot...\", mệnh đề quan hệ \"which are essential for their physical and mental health\", \"so that success no longer depends on...\". Chính xác và mượt."
+      },
       text: `<<Mở bài>> In Vietnam and much of East Asia, it is common for teenagers to spend their evenings and weekends in [[extra classes|các lớp học thêm]] after a full day at school, often [[at considerable expense to|tốn kém đáng kể cho]] their parents. {{While}} private tutoring can help individual students, I believe its widespread use is [[largely a negative development|phần lớn là một xu hướng tiêu cực]].
 
 <<Thân bài 1>> <<Nhượng bộ>> {{Admittedly}}, tutoring [[has its merits|cũng có những ưu điểm nhất định]]. <<Giải thích>> In crowded classrooms of forty or more pupils, teachers cannot [[give every child individual attention|quan tâm riêng đến từng em]], so a tutor can [[fill gaps in understanding|lấp những lỗ hổng kiến thức]] and help weaker students [[catch up|bắt kịp các bạn]]. <<Ví dụ>> A student who [[falls behind in|bị tụt lại ở môn]] mathematics, {{for example}}, may regain confidence after a few months of one-to-one lessons. For students preparing for highly competitive entrance exams, extra lessons may also provide [[targeted exam practice|luyện thi có trọng tâm]].
@@ -153,6 +213,12 @@
 <<Kết bài>> {{In conclusion}}, {{although}} private tutoring offers valuable support to students who are struggling, its excessive use [[places an unfair burden on|đặt gánh nặng không công bằng lên]] young people and their families. Investment in smaller classes and better teaching would be a far more effective way to [[raise standards|nâng cao chất lượng giáo dục]] for everyone, so that success no longer depends on how much a family can pay.` },
 
     { id: 't2-p56', task: 2, ref: 'p56', band: '8.0', words: 282,
+      notes: {
+          "TR": "Bài xử lý đủ hai phần của đề: nguyên nhân (giá nhà, học lâu hơn, hợp đồng bất ổn) và đánh giá tác động với lập trường \"mixed but broadly positive\". Ví dụ Thành phố Hồ Chí Minh (\"more than half of their monthly salary\") gắn với thực tế, và phần \"Admittedly\" cho thấy nhìn cả mặt trái trước khi khẳng định.",
+          "CC": "Mở bài nêu hiện tượng và lập trường, đoạn hai là nguyên nhân với \"The most important reason\", \"In addition\", đoạn ba chuyển sang đánh giá bằng \"In my view\". Thân bài dùng \"Admittedly... However, these problems can be avoided\" để cân bằng mạch lạc, kết bài nhắc lại đúng luận điểm.",
+          "LR": "Từ ngữ chính xác theo ngữ cảnh: \"soaring cost of housing\", \"insecure, short-term contracts\", \"long-term tenancy\", \"a rational financial decision rather than a sign of immaturity\", \"strengthen family ties\". Paraphrase tốt (\"remain with their parents\" thay \"share a home\"), ít lặp lại.",
+          "GRA": "Cấu trúc phong phú: \"rents and property prices have risen far faster than salaries, so many young workers simply cannot afford...\", mệnh đề quan hệ \"which makes it risky to take on...\", cấu trúc \"Living at home allows young adults to save...\", \"Provided that they contribute fairly...\" ở kết bài. Chính xác và tự nhiên."
+      },
       text: `<<Mở bài>> It is increasingly common for adults [[well into their twenties or thirties|đã ngoài hai mươi, thậm chí ba mươi tuổi]] to share a home with their parents. This trend is driven mainly by economic pressures, and I believe its effects are [[mixed but broadly positive|lẫn lộn nhưng nhìn chung tích cực]].
 
 <<Thân bài 1>> <<Câu chủ đề>> The most important reason is [[the soaring cost of housing|chi phí nhà ở tăng vọt]]. <<Giải thích>> In major cities, rents and property prices have risen far faster than salaries, so many young workers simply cannot afford to [[live independently|sống độc lập]]. {{In addition}}, people now spend longer in education and often begin their careers on [[insecure, short-term contracts|những hợp đồng ngắn hạn, bấp bênh]], which makes it risky to [[take on|gánh vác]] a long-term tenancy or a mortgage. <<Ví dụ>> In Ho Chi Minh City, {{for example}}, renting a small apartment can cost a recent graduate more than half of their monthly salary. Under these circumstances, moving back home is often [[a rational financial decision|một quyết định tài chính hợp lý]] rather than a sign of immaturity.
@@ -162,6 +228,12 @@
 <<Kết bài>> {{In conclusion}}, the tendency for young adults to remain with their parents [[stems largely from|bắt nguồn phần lớn từ]] unaffordable housing and job insecurity. {{Provided that}} they contribute fairly to family life, I consider this a largely positive trend.` },
 
     { id: 't2-p57', task: 2, ref: 'p57', band: '8.0', words: 285,
+      notes: {
+          "TR": "Phát triển trọn vẹn cả nguyên nhân (màn hình, giờ làm dài, ca kíp) và hệ quả (cá nhân rồi xã hội) như đề yêu cầu. Luận điểm có chiều sâu: \"Drowsy driving\" gây tai nạn và gánh nặng cho \"taxpayers\" nối hậu quả cá nhân với xã hội, kết bài nâng thành vấn đề y tế công cộng.",
+          "CC": "Chia đoạn theo trục nguyên nhân rồi hệ quả; hệ quả tách hai tầng \"For individuals\" và \"For society\" rất gọn. Từ nối đúng chỗ: \"Moreover\", \"As a result\", \"Students, similarly\" và câu chủ đề mỗi đoạn (\"The most obvious cause is...\") dẫn mạch rõ ràng.",
+          "LR": "Vốn từ rộng, chính xác: \"interferes with the body's natural sleep signals\", \"chronic sleep deprivation\", \"impairs concentration and memory\", \"round-the-clock services\", \"Drowsy driving\". Collocation như \"takes a heavy toll\", \"costs economies billions\" tự nhiên và giàu sức nặng.",
+          "GRA": "Cấu trúc đa dạng: \"the light from these devices interferes with...\", \"while the expectation of being available online means that...\", cụm phân từ \"putting the lives of other road users at risk\", \"Since inadequate sleep undermines health... it deserves to be treated as...\". Không thấy lỗi đáng kể."
+      },
       text: `<<Mở bài>> Research suggests that adults in many countries now sleep noticeably less than previous generations did. This is largely [[a consequence of|hệ quả của]] modern technology and working patterns, and it [[takes a heavy toll on|gây tổn hại nặng nề cho]] both personal health and society as a whole.
 
 <<Thân bài 1>> <<Câu chủ đề>> The most obvious cause is the presence of screens in the bedroom. <<Giải thích>> Many people [[scroll through social media|lướt mạng xã hội]] or watch videos late into the night, and the light from these devices [[interferes with|cản trở]] the body's natural sleep signals. {{Moreover}}, [[long working hours|giờ làm việc kéo dài]] and lengthy commutes leave little time for rest, {{while}} the expectation of being available online means that some people [[check work messages|kiểm tra tin nhắn công việc]] right up until bedtime. <<Ví dụ>> Students, {{similarly}}, often [[stay up late|thức khuya]] revising for exams or playing games, [[sacrificing sleep|hy sinh giấc ngủ]] for short-term goals. Shift work and the growth of [[round-the-clock services|các dịch vụ hoạt động suốt ngày đêm]] have also [[disrupted|làm xáo trộn]] the natural rhythms of millions of workers.
@@ -197,6 +269,12 @@
   ]);
   g.MODELS = (g.MODELS || []).concat([
     { id: 't2-p81', task: 2, ref: 'p81', band: '8.0', words: 273,
+      notes: {
+          "TR": "Trả lời đúng câu hỏi mức độ đồng ý: nêu rõ lập trường \"largely agree\" kèm lưu ý không bỏ hẳn kiến thức, giữ nhất quán đến kết bài. Hai phía được phát triển bằng lý do và ví dụ cụ thể (sinh viên tốt nghiệp học phần mềm mới, học sinh thiếu nền tảng lịch sử đánh giá bài báo về chiến tranh).",
+          "CC": "Lập luận theo trục \"The main reason...\" rồi \"However, independent learning cannot take place in a vacuum\" và \"Therefore, schools should teach core facts...\", dẫn đến cân bằng hợp lý. Từ nối \"By contrast\", \"For example\", \"for instance\" đúng vai trò, mỗi đoạn một ý chính.",
+          "LR": "Dùng từ nhấn đúng ý: \"facts quickly become outdated\", \"rote memorisation\", \"self-directed study\", \"evaluate new information\", \"solid base of knowledge\", \"absorbing essential content\". Có paraphrase tốt giữa \"independent learning\" và \"learning skills\", ít lặp.",
+          "GRA": "Cấu trúc đa dạng, chính xác: \"A student who has memorised a long list of dates or formulas gains little if they cannot locate...\", \"in order to ask meaningful questions and to notice when...\", \"so that pupils practise thinking critically while still absorbing\", \"provided that a basic framework...\"."
+      },
       text: `<<Mở bài>> In a world where information is [[freely available|có sẵn miễn phí]] at the touch of a screen, the ability to find and judge knowledge may matter more than the knowledge itself. I largely agree that schools should [[give priority to|ưu tiên]] independent learning, although facts should not be [[neglected altogether|bị bỏ qua hoàn toàn]].
 
 <<Thân bài 1>> <<Câu chủ đề>> The main reason for this view is that facts quickly become [[outdated|lỗi thời]]. <<Giải thích>> A student who has memorised a long list of dates or formulas gains little if they cannot [[locate and evaluate|tìm và đánh giá]] new information once the textbook is closed. {{By contrast}}, learners who know how to plan their study, ask good questions and [[check their sources|kiểm tra nguồn tin]] can [[adapt to|thích nghi với]] any subject throughout their lives. <<Ví dụ>> {{For example}}, a graduate who must learn a new software system at work will succeed if they have the habit of [[self-directed study|tự học có định hướng]], whatever they were taught at school.
@@ -205,6 +283,12 @@
 
 <<Kết bài>> {{In conclusion}}, I agree that schools should place more emphasis on learning skills than on [[rote memorisation|học thuộc lòng]], {{provided that}} a basic framework of knowledge is still [[taught alongside|được dạy song song]] these skills.` },
     { id: 't2-p82', task: 2, ref: 'p82', band: '8.0', words: 256,
+      notes: {
+          "TR": "Bày tỏ lập trường một phần đồng ý (\"only partly agree\") và giữ nhất quán: công nhận lợi ích (ô nhiễm, không gian công cộng, tai nạn) rồi chỉ ra điểm yếu của lệnh cấm tuyệt đối (người khuyết tật, giao hàng, xe cấp cứu). Đề xuất lộ trình từng bước dựa trên bằng chứng nên lập luận thuyết phục.",
+          "CC": "Cấu trúc cân bằng rõ: \"There are strong arguments in favour of restricting cars\" rồi \"Nevertheless, an absolute ban would create real problems\". Từ nối \"Moreover\", \"For example\", \"otherwise\" dùng đúng chỗ, kết bài \"In conclusion\" gom đúng đề xuất đã nêu ở thân bài.",
+          "LR": "Từ vựng phù hợp quy hoạch đô thị: \"a leading source of air and noise pollution\", \"car-free zones\", \"peak hours\", \"reliable and affordable public transport network\", \"dominance of private cars\", \"ban cars outright\". Dùng \"extreme\", \"absolute\" đa dạng, hầu như không lặp.",
+          "GRA": "Câu đa dạng: \"that could be used for parks, cafés and wide pavements\", \"A ban would also fail unless the city already has...\", \"so that decisions are based on evidence rather than on opinion\", câu so sánh \"a more realistic approach is to... rather than to ban\". Chính xác và tự nhiên."
+      },
       text: `<<Mở bài>> Many city centres are [[choked by|ngột ngạt vì]] traffic, and some planners now propose removing private cars completely. While I accept that this would bring clear benefits, I believe a total ban is [[too extreme|quá cực đoan]], and I only partly agree with the proposal.
 
 <<Thân bài 1>> <<Câu chủ đề>> There are strong arguments in favour of restricting cars. <<Giải thích>> Vehicles are a leading source of [[air and noise pollution|ô nhiễm không khí và tiếng ồn]], and they take up enormous amounts of public space that could be used for [[parks, cafés and wide pavements|công viên, quán cà phê và vỉa hè rộng]]. <<Ví dụ>> {{For example}}, when several European cities [[closed their main squares to traffic|đóng cửa các quảng trường chính với xe cộ]], local shops reported more customers and residents enjoyed cleaner air. {{Moreover}}, fewer cars means fewer road accidents, which makes the centre safer for children and older people.
@@ -213,6 +297,12 @@
 
 <<Kết bài>> {{In conclusion}}, cities should certainly [[reduce the dominance of|giảm sự thống trị của]] private cars, {{but}} a more realistic approach is to charge fees, create car-free zones at busy times and invest heavily in public transport {{rather than}} to ban cars outright.` },
     { id: 't2-p83', task: 2, ref: 'p83', band: '8.0', words: 251,
+      notes: {
+          "TR": "Lập trường \"strongly agree\" rõ ràng ngay mở bài và nhất quán đến kết. Lý do chính (muối đường ẩn trong bánh mì, sốt, ngũ cốc) được giải thích kỹ, dẫn chứng Anh với mục tiêu muối tự nguyện thuyết phục; phần phản biện của doanh nghiệp được đáp lại trực diện bằng lập luận công bằng cạnh tranh.",
+          "CC": "Mạch lập luận chặt: \"The most convincing reason is that...\", \"As a result\", \"For instance\", rồi đoạn hai mở bằng \"Reducing these ingredients also brings wider social benefits\". Cặp \"Admittedly... However\" xử lý phản đối gọn và \"It is also worth noting that\" bổ sung ý nhãn thực phẩm.",
+          "LR": "Từ vựng chuẩn xác: \"processed products\", \"hidden in\", \"diet-related illness\", \"competitive disadvantage\", \"reformulated their recipes\", \"safeguard public health\". Dùng \"compel manufacturers\" ngay từ đề rồi paraphrase bằng \"legislation\" và \"rules\".",
+          "GRA": "Câu phức đa dạng: \"so even careful shoppers consume more than they realise\", \"when the United Kingdom set voluntary salt targets... average salt intake fell noticeably without customers having to change\", \"if the rules apply to every manufacturer, no company is at a competitive disadvantage\", \"because shoppers could then compare\". Rất ít lỗi."
+      },
       text: `<<Mở bài>> Diets that are high in salt and sugar are [[closely linked to|liên quan chặt chẽ tới]] heart disease and diabetes. I strongly agree that governments should [[compel|buộc]] manufacturers to reduce these ingredients, because individual choice alone has [[failed to solve|không giải quyết được]] the problem.
 
 <<Thân bài 1>> <<Câu chủ đề>> The most convincing reason is that consumers cannot easily control what is already in their food. <<Giải thích>> Much of the salt and sugar people eat is [[hidden in processed products|ẩn trong thực phẩm chế biến sẵn]] such as bread, sauces and breakfast cereals, so even careful shoppers [[consume more than they realise|ăn nhiều hơn họ nghĩ]]. {{As a result}}, health campaigns that [[urge people to eat less|kêu gọi người dân ăn ít đi]] have limited effect. <<Ví dụ>> {{For instance}}, when the United Kingdom set voluntary salt targets for manufacturers, average salt intake fell noticeably without customers having to change their habits.
@@ -221,6 +311,12 @@
 
 <<Kết bài>> {{In conclusion}}, {{since}} so much salt and sugar is added before food reaches the shopper, I believe legislation is a fair and effective way to [[safeguard public health|bảo vệ sức khỏe cộng đồng]].` },
     { id: 't2-p84', task: 2, ref: 'p84', band: '8.0', words: 253,
+      notes: {
+          "TR": "Lập trường \"I disagree\" nhưng có chừng mực, thừa nhận giám sát hợp lý để bảo vệ dữ liệu; ví dụ ngân hàng quét tin nhắn gửi đi rõ ràng. Phần phản biện (quyền riêng tư, căng thẳng, niềm tin, nhân viên nghỉ việc) phát triển đủ sâu, đề xuất chính sách minh bạch gắn chặt với lập luận chính.",
+          "CC": "Bố cục \"Employers do have legitimate reasons\" rồi \"Nevertheless, monitoring everything goes too far\" tạo đối lập rõ. Từ nối \"which in turn undermines\", \"therefore\", \"In this way\" liên kết nhân quả tốt; đoạn hai hơi dài nhưng mạch ý vẫn liền.",
+          "LR": "Từ ngữ phù hợp: \"legitimate reasons\", \"security breaches\", \"deter misconduct\", \"invasion of privacy\", \"erode trust\", \"undermines morale and creativity\", \"dignity\". Collocation tự nhiên, thể hiện sắc thái đánh giá tốt mà không lặp.",
+          "GRA": "Cấu trúc đa dạng: \"a careless or dishonest employee could cause serious security breaches\", \"since employees often need to check personal messages or book a medical appointment\", \"Knowing that every click is recorded can also create stress\", \"give staff a separate way of handling personal matters, which would protect both security and dignity\". Độ chính xác cao."
+      },
       text: `<<Mở bài>> Software now allows companies to record keystrokes, emails and browsing history on work devices. I disagree that employers should be allowed to monitor everything, {{although}} some [[reasonable oversight|sự giám sát hợp lý]] is justified.
 
 <<Thân bài 1>> <<Câu chủ đề>> Employers do have legitimate reasons to keep an eye on work computers. <<Giải thích>> Companies hold sensitive data belonging to clients, and a careless or dishonest employee could cause [[serious security breaches|vi phạm an ninh nghiêm trọng]]. Monitoring can also [[deter|ngăn chặn]] misconduct such as harassment by email. <<Ví dụ>> {{For example}}, a bank may reasonably scan outgoing messages to stop confidential customer details from being leaked.
@@ -229,6 +325,12 @@
 
 <<Kết bài>> {{In conclusion}}, companies should be permitted to monitor only what is necessary to protect their data and legal interests, {{provided that}} staff are told clearly what is recorded. Total surveillance is neither fair nor [[productive in the long run|hiệu quả về lâu dài]].` },
     { id: 't2-p85', task: 2, ref: 'p85', band: '8.0', words: 256,
+      notes: {
+          "TR": "Lập trường \"I agree... potential to make roads safer\" kèm lưu ý thời gian (\"will not appear overnight\") và được giữ đến kết bài. Lý do lỗi người lái và xe giao tiếp với nhau có ví dụ băng trơn khúc cua; phần hạn chế (cảm biến, tuyết, lòng tin công chúng) làm bài cân bằng và thực tế.",
+          "CC": "Từ đoạn lợi ích sang đoạn hạn chế qua \"However, the technology is not yet perfect\", kết luận rút ra bằng \"Safety will therefore improve only if...\". \"In addition\", \"For instance\", \"whereas\" dùng tự nhiên; đoạn ba hơi dài vì thêm ý bảo hiểm nhưng vẫn có mạch.",
+          "LR": "Từ vựng tốt: \"human error\", \"impaired by alcohol\", \"react in a fraction of a second\", \"hazards ahead\", \"strict testing standards\", \"public confidence\", \"human oversight\". Paraphrase ổn (\"self-driving vehicles\", \"automated cars\", \"driverless cars\").",
+          "GRA": "Câu đa dạng: \"Drivers become tired, distracted by phones or impaired by alcohol, whereas a computer-controlled vehicle never loses concentration\", \"if one car detects ice on a bend, every vehicle approaching that bend could slow down automatically\", \"only trust driverless cars once the statistics clearly show that...\". Chính xác."
+      },
       text: `<<Mở bài>> Companies around the world are developing cars that can drive themselves without human input. I agree that this technology has the potential to make roads safer, {{though}} the benefits will not appear [[overnight|ngay lập tức]].
 
 <<Thân bài 1>> <<Câu chủ đề>> The main argument for safety is that most accidents are caused by human error. <<Giải thích>> Drivers become tired, distracted by phones or impaired by alcohol, whereas a computer-controlled vehicle [[never loses concentration|không bao giờ mất tập trung]] and can react in a fraction of a second. {{In addition}}, such vehicles can [[communicate with each other|giao tiếp với nhau]], so they can warn one another about hazards ahead. <<Ví dụ>> {{For instance}}, if one car detects ice on a bend, every vehicle approaching that bend could slow down automatically.
@@ -237,6 +339,12 @@
 
 <<Kết bài>> {{In conclusion}}, {{because}} human error is the root of most collisions, self-driving vehicles could eventually make roads far safer, {{provided that}} the technology is thoroughly tested and regulated.` },
     { id: 't2-p86', task: 2, ref: 'p86', band: '8.0', words: 276,
+      notes: {
+          "TR": "Thảo luận cả hai lựa chọn rồi nêu ý kiến \"I personally favour the second\" cho giai đoạn đầu sự nghiệp, đúng yêu cầu đề. Công ty lớn (lương, đào tạo, danh tiếng) và công ty nhỏ (trách nhiệm rộng, quan hệ gần quản lý) đều có ví dụ cụ thể như kỹ sư và studio thiết kế.",
+          "CC": "Bố cục hai phía rõ: \"Large multinational firms offer several clear advantages\" rồi \"On the other hand, small businesses offer a different kind of experience\". \"whereas a counterpart in a large firm\" làm đối chiếu sắc nét, kết bài \"For this reason\" nối thẳng với lập trường.",
+          "LR": "Từ vựng nghề nghiệp phù hợp: \"structured training\", \"A well-known name on a CV also opens doors\", \"broader responsibilities\", \"build a broad skill set\", \"specialise in\", \"prestige\". Diễn đạt tự nhiên, thay đổi từ tốt, hầu như không lặp.",
+          "GRA": "Cấu trúc đa dạng: \"Staff are often given broader responsibilities much earlier, because there are fewer people to share the work\", \"A junior employee at a local design studio might therefore deal with clients, plan projects and learn...\", cụm phân từ \"by starting in a small firm to build...\". Chính xác."
+      },
       text: `<<Mở bài>> Choosing an employer is one of the most important decisions in a career. While large international companies attract many graduates, others prefer the [[familiar atmosphere|bầu không khí quen thuộc]] of a small local business. Both options have merit, but I personally favour the second for the early stage of a career.
 
 <<Thân bài 1>> <<Câu chủ đề>> Large multinational firms offer several clear advantages. <<Giải thích>> They usually pay higher salaries, provide structured training and give employees a chance to [[work abroad|làm việc ở nước ngoài]] or move between departments. A well-known name on a CV also [[opens doors|mở ra cơ hội]] later on. <<Ví dụ>> {{For example}}, a young engineer at a global manufacturer may be sent on courses in several countries and meet colleagues from many cultures.
@@ -245,6 +353,12 @@
 
 <<Kết bài>> {{In conclusion}}, big companies provide [[security and prestige|sự ổn định và uy tín]], {{while}} small businesses give faster [[personal development|sự phát triển cá nhân]]. {{For this reason}}, I believe the latter is the better place to begin, {{although}} the right choice ultimately depends on one's personality and goals.` },
     { id: 't2-p87', task: 2, ref: 'p87', band: '8.0', words: 260,
+      notes: {
+          "TR": "Bàn đủ hai quan điểm và nêu ý kiến riêng rõ ràng: \"teacher quality is more important, although class size still has some influence\". Lớp nhỏ có ví dụ lớp ngoại ngữ mười hai so với bốn mươi học sinh; chất lượng giáo viên được chứng minh bằng các nước điểm cao dù lớp đông, kèm nhận định về ngân sách hạn chế.",
+          "CC": "Cấu trúc đều: đoạn một cho phía lớp nhỏ, đoạn hai bắt đầu \"However, I believe the teacher's skill matters more\". \"In addition\", \"By contrast\", \"Of course\" và \"In short\" chuyển ý tự nhiên, kết bài nhắc lại đúng ý kiến đã nêu.",
+          "LR": "Vốn từ phù hợp: \"individual attention\", \"tailor explanations\", \"discipline is easier to maintain\", \"professional development\", \"a better return\", \"recruiting and training excellent teachers\". Từ ngữ chính xác, không lặp \"class size\" quá nhiều nhờ \"number of pupils\", \"size of the room\".",
+          "GRA": "Câu đa dạng, chính xác: \"a language teacher with twelve students can let everyone speak in every lesson, which is impossible with forty\", \"Several countries with consistently high test scores have fairly large classes but invest heavily...\", \"when budgets are limited, spending on the quality of teaching is likely to bring...\"."
+      },
       text: `<<Mở bài>> Parents and policy makers often argue about whether smaller classes lead to better results. Some people believe that they do, {{while}} others claim that the teacher is the deciding factor. In my opinion, teacher quality is more important, although class size still has some influence.
 
 <<Thân bài 1>> <<Câu chủ đề>> Those who favour small classes argue that pupils receive more individual attention. <<Giải thích>> With fewer students, a teacher can notice who is [[falling behind|tụt lại phía sau]], give detailed feedback and [[tailor|điều chỉnh cho phù hợp]] explanations to each child. {{In addition}}, discipline is easier to maintain, so more time is spent on learning. <<Ví dụ>> {{For example}}, a language teacher with twelve students can let everyone speak in every lesson, which is impossible with forty.
@@ -253,6 +367,12 @@
 
 <<Kết bài>> {{In conclusion}}, small classes can help, {{but}} I believe that governments would see greater improvements by [[recruiting and training excellent teachers|tuyển dụng và đào tạo giáo viên xuất sắc]] than by simply reducing the number of pupils in each room.` },
     { id: 't2-p88', task: 2, ref: 'p88', band: '8.0', words: 257,
+      notes: {
+          "TR": "Lập trường \"I agree with the first view, with some reservations\" rõ và nhất quán. Phía nhà nước chi trả có lý do (nghèo hóa vì chi phí, khám sớm rẻ hơn) và ví dụ phát hiện ung thư sớm; phía cá nhân trả được ghi nhận rồi bác bỏ, kèm đề xuất mô hình hỗn hợp thực tế.",
+          "CC": "Cấu trúc hai phía cân đối: \"There are strong reasons why governments should fund medical care\" rồi \"On the other hand, those who support individual payment have a point\". \"Such an approach, however, would penalise the poor\" chen đúng chỗ, câu \"Overall\" khép đoạn gọn.",
+          "LR": "Từ ngữ chuyên đề y tế chính xác: \"universal health systems\", \"long waiting lists\", \"unnecessary visits\", \"non-urgent services\", \"the chronically ill\", \"regardless of income\". Có paraphrase tốt \"individual payment\", \"charging patients\".",
+          "GRA": "Cấu trúc đa dạng: \"expensive treatment could push families into poverty if they had to pay it themselves\", \"A system funded entirely by taxes can become overstretched, leading to long waiting lists\", \"ensuring that no one is turned away because of an inability to pay\". Chính xác, mượt."
+      },
       text: `<<Mở bài>> Healthcare costs are rising in almost every country, which has [[reopened the debate|làm sống lại cuộc tranh luận]] over who should pay. Some people argue that the state should cover all treatment, while others believe individuals should bear the cost. I agree with the first view, with some reservations.
 
 <<Thân bài 1>> <<Câu chủ đề>> There are strong reasons why governments should fund medical care. <<Giải thích>> Illness can strike anyone, and expensive treatment could [[push families into poverty|đẩy các gia đình vào cảnh nghèo]] if they had to pay it themselves. Free care also encourages people to see a doctor early, which is cheaper than treating advanced disease. <<Ví dụ>> {{For example}}, patients in countries with universal health systems are more likely to attend regular check-ups, so illnesses such as cancer are often found at an earlier stage.
@@ -261,6 +381,12 @@
 
 <<Kết bài>> {{In conclusion}}, {{although}} charging patients may reduce misuse, I believe that governments should pay for essential healthcare so that everyone has [[equal access to treatment|cơ hội tiếp cận điều trị bình đẳng]], {{regardless of}} income.` },
     { id: 't2-p89', task: 2, ref: 'p89', band: '8.0', words: 254,
+      notes: {
+          "TR": "Trả lời đúng câu hỏi chọn phương án: \"I believe that museums should be free\" nhất quán đến kết. Phía thu phí được trình bày công bằng (nguồn thu ổn định, bảo tồn) rồi phản bác bằng lý do công bằng xã hội và số liệu Anh bỏ phí vào cửa, cùng cách bù thu bằng quà lưu niệm, quán cà phê.",
+          "CC": "Mạch lập luận rõ: \"Those who favour charging argue that...\" rồi \"Nevertheless, I believe free entry is better for society\". \"For example\", \"Many museums have also found that\" bổ sung đúng vị trí, kết bài \"I therefore support it\" gói lại gọn.",
+          "LR": "Từ vựng chuẩn: \"reliable source of income\", \"new acquisitions and restoration work\", \"exclude low-income families\", \"diverse audience\", \"voluntary donations\", \"public interest\". Dùng \"free entry\", \"free admission\", \"free access\" thay nhau để tránh lặp.",
+          "GRA": "Câu đa dạng: \"ticket sales can reduce the burden on taxpayers\", \"Some people also feel that visitors value an experience more when they have paid for it\", \"When the United Kingdom abolished entry charges..., visitor numbers rose sharply, and many of the new visitors came from groups that rarely attended\", \"so the lost ticket income is often partly recovered\". Chính xác."
+      },
       text: `<<Mở bài>> Museums preserve a nation's history and art, yet they are expensive to run. Opinions differ on whether they should be free or charge an entry fee. Although fees can raise money, I believe that museums should be free.
 
 <<Thân bài 1>> <<Câu chủ đề>> Those who favour charging argue that museums need a reliable source of income. <<Giải thích>> Looking after collections, running exhibitions and employing specialist staff are all costly, and ticket sales can reduce the [[burden on taxpayers|gánh nặng lên người đóng thuế]]. Some people also feel that visitors [[value|trân trọng]] an experience more when they have paid for it. <<Ví dụ>> {{For example}}, several private galleries use ticket revenue to fund new acquisitions and restoration work.
@@ -269,6 +395,12 @@
 
 <<Kết bài>> {{In conclusion}}, {{while}} entry fees bring in money, free access serves the public interest by making culture available to all, and I therefore support it.` },
     { id: 't2-p90', task: 2, ref: 'p90', band: '8.0', words: 257,
+      notes: {
+          "TR": "Nêu lập trường \"I mostly support the first view\" và giữ nhất quán. Phía nghĩa vụ đạo đức có lý do (nguồn lực, luật quốc tế, đóng góp kinh tế) và ví dụ người tị nạn mở doanh nghiệp; phía ưu tiên công dân được thừa nhận (\"These concerns are real\") rồi giải quyết bằng chia sẻ gánh nặng và quy hoạch.",
+          "CC": "Cấu trúc cân bằng: \"Wealthy countries have both the means and the obligation to help\" rồi \"On the other hand, those who prioritise citizens raise practical worries\". \"Moreover\", \"For instance\", \"In the end\" nối ý tự nhiên, kết bài có điều kiện \"provided that\" khớp với mở bài.",
+          "LR": "Từ ngữ nhân đạo và chính sách chính xác: \"moral duty\", \"seek protection\", \"fair burden-sharing\", \"integration\", \"compassion\", \"put their own citizens first\", \"filled shortages of doctors and builders\". Cụm \"rather than by closing the door\" giàu hình ảnh mà không phô trương.",
+          "GRA": "Câu đa dạng: \"A sudden arrival of large numbers of people can put pressure on housing, schools and public services, particularly in areas that are already poor\", \"These concerns are real, but they can be addressed through...\", \"does not come at the expense of services for existing residents\". Chính xác."
+      },
       text: `<<Mở bài>> As conflict and persecution force millions of people to flee their homes, countries disagree about their responsibility to help. Some argue that rich nations have a [[moral duty|nghĩa vụ đạo đức]] to offer shelter, {{while}} others believe governments must put their own citizens first. I mostly support the first view, {{although}} the second raises valid concerns.
 
 <<Thân bài 1>> <<Câu chủ đề>> Wealthy countries have both the means and the obligation to help. <<Giải thích>> They have the housing, healthcare and education systems needed to [[support newcomers|hỗ trợ những người mới đến]], and international law recognises the right of people in danger to seek protection. {{Moreover}}, refugees often contribute to their new societies once they have settled. <<Ví dụ>> {{For instance}}, many refugees have started businesses or filled shortages of doctors and builders, which benefits the whole economy.
@@ -277,6 +409,12 @@
 
 <<Kết bài>> {{In conclusion}}, I believe rich countries should accept refugees, {{provided that}} they plan carefully and [[invest in integration|đầu tư vào việc hòa nhập]], so that both newcomers and existing residents can benefit.` },
     { id: 't2-p91', task: 2, ref: 'p91', band: '8.0', words: 260,
+      notes: {
+          "TR": "Đề nguyên nhân + giải pháp được trả lời đủ: hai nguyên nhân (sản xuất nhựa dùng một lần, quản lý rác kém) và nhiều giải pháp (thuế/cấm, cơ sở hạ tầng, ký quỹ chai, truyền thông, vật liệu phân hủy). Ví dụ \"return rates above ninety per cent\" làm biện pháp có sức thuyết phục.",
+          "CC": "Mở bài báo trước cấu trúc (\"This essay will examine...\"), rồi \"Firstly\", \"Secondly\", \"In addition\" cho nguyên nhân và \"At the same time\", \"Finally\" cho giải pháp. Mỗi đoạn một chức năng rõ, kết bài tóm đúng hai nguyên nhân và ba nhóm biện pháp.",
+          "LR": "Vốn từ môi trường chính xác: \"disposable plastic\", \"waste management\", \"recycling facilities\", \"single-use products\", \"biodegradable alternatives\", \"Deposit schemes\", \"used for minutes but lasts for centuries\". Dùng từ giàu hình ảnh và gần như không lặp.",
+          "GRA": "Cấu trúc đa dạng: \"where rubbish is not collected regularly or recycling facilities are lacking, plastic is dumped or washed into drains\", \"Deposit schemes, in which shoppers receive a small refund for returning bottles, have achieved...\", \"because lasting progress requires replacing plastic where possible, not just collecting it\". Chính xác."
+      },
       text: `<<Mở bài>> Millions of tonnes of plastic enter the world's rivers and seas every year, [[harming marine life|gây hại cho sinh vật biển]] and damaging coastal economies. This essay will examine the main causes of the problem and suggest several measures to reduce it.
 
 <<Thân bài 1>> <<Câu chủ đề>> The pollution has two main causes. <<Giải thích>> Firstly, the world produces vast quantities of [[disposable|dùng một lần]] plastic, such as bags, bottles and food packaging, which is used for minutes but lasts for centuries. Secondly, waste management is inadequate in many regions. <<Ví dụ>> {{For example}}, where rubbish is not collected regularly or recycling facilities are [[lacking|thiếu]], plastic is dumped or [[washed into|bị cuốn vào]] drains and eventually reaches the sea. {{In addition}}, consumers often [[lack the habit|thiếu thói quen]] of sorting their waste.
@@ -285,6 +423,12 @@
 
 <<Kết bài>> {{In conclusion}}, plastic pollution results from [[excessive production|sản xuất quá mức]] and poor waste management, {{and}} it can be reduced through regulation, better infrastructure and public education.` },
     { id: 't2-p92', task: 2, ref: 'p92', band: '8.0', words: 261,
+      notes: {
+          "TR": "Trả lời đủ hai phần của đề: lý do mất tập trung (thiết kế ứng dụng, văn hóa trả lời nhanh nơi làm việc) và giải pháp ở ba cấp (cá nhân, doanh nghiệp, công ty công nghệ). Ví dụ \"quiet hours\" trong buổi chiều và số liệu hơn hai mươi phút để quay lại việc khó giúp luận điểm cụ thể.",
+          "CC": "Báo cấu trúc ở mở bài (\"This essay will explain...\"), đoạn hai dùng \"Furthermore\", \"For instance\", đoạn ba mở bằng \"Fortunately, there are several solutions\". Đoạn giải pháp phân nhóm theo chủ thể rõ ràng, kết bài lặp lại hai nhân tố chính.",
+          "LR": "Từ vựng phù hợp: \"attention-grabbing design\", \"trigger a small reward\", \"non-essential notifications\", \"less intrusive apps\", \"a limited resource\". Cụm \"red badges and endless feeds\" cụ thể và sinh động; diễn đạt \"Setting such limits is not a sign of weakness\" có sắc thái riêng.",
+          "GRA": "Câu đa dạng: \"using alerts, red badges and endless feeds that trigger a small reward each time we check them\", \"so people develop a habit of reaching for their phones without thinking\", \"it is a recognition that attention is a limited resource and that protecting it is as important as managing time or money\". Chính xác."
+      },
       text: `<<Mở bài>> Many people complain that they can no longer concentrate on a task for more than a few minutes because their phones keep buzzing. This essay will explain why this happens and suggest practical ways of regaining [[focus|sự tập trung]].
 
 <<Thân bài 1>> <<Câu chủ đề>> The problem is partly a matter of design. <<Giải thích>> Apps are built to [[capture attention|thu hút sự chú ý]], using alerts, red badges and endless feeds that trigger a small reward each time we check them, so people develop a habit of [[reaching for their phones|với tay lấy điện thoại]] without thinking. {{Furthermore}}, many workplaces expect rapid replies to messages, which makes it hard to [[switch off|ngắt kết nối]]. <<Ví dụ>> {{For instance}}, research suggests that after an interruption, it can take over twenty minutes to return fully to a demanding task.
@@ -293,6 +437,12 @@
 
 <<Kết bài>> {{In conclusion}}, constant notifications are a result of [[attention-grabbing design|thiết kế nhằm thu hút sự chú ý]] and workplace culture, {{but}} individuals and organisations can reduce their impact with simple, deliberate habits.` },
     { id: 't2-p93', task: 2, ref: 'p93', band: '8.0', words: 264,
+      notes: {
+          "TR": "Trả lời đủ nguyên nhân và giải pháp: nhịp sống nhanh, không biết hàng xóm, xa gia đình, mạng xã hội thay giao tiếp trực tiếp; giải pháp có chính quyền, nơi làm việc, trường học và cá nhân. Ví dụ \"befriending\" ghép người già với tình nguyện viên trẻ cụ thể, kết bài gắn lại ba nguyên nhân.",
+          "CC": "Mở bài nêu nghịch lý và báo cấu trúc, đoạn hai dùng \"In addition\", \"For example\"; đoạn ba mở bằng \"There are, however, practical ways to tackle the problem\" chuyển rõ. \"Over time\" dẫn tới câu kết đoạn có chiều sâu, đoạn văn liền mạch.",
+          "LR": "Từ vựng giàu hình ảnh và chính xác: \"urban loneliness\", \"fast and impersonal\", \"start from scratch\", \"superficial online interaction\", \"shared spaces\", \"genuine friendships\". Cụm \"far from being the cause of loneliness\" thể hiện khả năng dùng từ linh hoạt.",
+          "GRA": "Cấu trúc đa dạng: \"so they have to start from scratch\", \"social media may replace face-to-face contact with superficial online interaction, which leaves people feeling isolated even when they are connected\", \"Individuals, for their part, can make an effort to join clubs\". Chính xác và tự nhiên."
+      },
       text: `<<Mở bài>> It seems paradoxical that people living in crowded cities often feel lonely, yet this is increasingly reported. This essay will outline the main reasons for this feeling and propose some ways of reducing it.
 
 <<Thân bài 1>> <<Câu chủ đề>> Several factors explain urban loneliness. <<Giải thích>> City life is fast and [[impersonal|thiếu tính cá nhân]]: people commute long hours, work long days and rarely know their neighbours. Many have also moved far from family and old friends for work, so they have to start from scratch. {{In addition}}, social media may replace face-to-face contact with [[superficial|hời hợt]] online interaction, which leaves people feeling [[isolated|cô lập]] even when they are connected. <<Ví dụ>> {{For example}}, a young professional in a new city may chat online every evening yet go days without a real conversation.
@@ -301,6 +451,12 @@
 
 <<Kết bài>> {{In conclusion}}, loneliness in cities stems from busy lifestyles, [[weak community ties|mối liên kết cộng đồng yếu]] and digital substitutes for real contact, {{and}} it can be reduced through better public spaces and a little personal initiative.` },
     { id: 't2-p94', task: 2, ref: 'p94', band: '8.0', words: 254,
+      notes: {
+          "TR": "Trả lời đủ nguyên nhân và giải pháp: học phí và việc làm thêm, chọn nhầm ngành vì thiếu hướng nghiệp, cô lập; giải pháp gồm học bổng, tư vấn hướng nghiệp, cố vấn năm nhất và học nghề cấp bằng. Ví dụ \"enrolled in engineering because of family pressure\" cụ thể.",
+          "CC": "Mở bài báo cấu trúc, đoạn hai \"The main reasons are financial and academic\" rồi \"Others\", \"In addition\" liên kết tốt; đoạn ba mở \"Several measures could reduce dropout rates\" và dùng \"while\", \"as well\" nối các giải pháp trơn tru, kết bài tóm gọn.",
+          "LR": "Từ vựng học đường chính xác: \"Tuition fees and living costs\", \"dropout rates\", \"scholarships, grants and flexible part-time options\", \"mentoring and counselling services\", \"degree apprenticeships\", \"completion rates\". Paraphrase tốt \"leave university\" và \"dropout\".",
+          "GRA": "Cấu trúc đa dạng: \"so many students must work long hours, leaving little time to study\", \"a student who enrolled in engineering... may struggle with the content and decide to leave\", \"so that money is less of an obstacle\", \"so that students who find a traditional course unsuitable can still gain qualifications while earning a salary\". Chính xác."
+      },
       text: `<<Mở bài>> In many countries, a significant proportion of students leave university without a degree, which wastes both money and potential. This essay will discuss the main reasons for this trend and suggest some ways of addressing it.
 
 <<Thân bài 1>> <<Câu chủ đề>> The main reasons are financial and academic. <<Giải thích>> Tuition fees and living costs are high, so many students must work long hours, leaving little time to study, and some eventually conclude that they can no longer afford to continue. Others [[choose the wrong course|chọn nhầm ngành học]] because they lacked guidance at school and later lose motivation. <<Ví dụ>> {{For example}}, a student who enrolled in engineering because of family pressure may struggle with the content and decide to leave after the first year. {{In addition}}, some students feel isolated or overwhelmed by the [[transition|sự chuyển đổi]] from school to university.
@@ -309,6 +465,12 @@
 
 <<Kết bài>> {{In conclusion}}, students leave university mainly because of financial pressure and [[poor course choices|lựa chọn ngành học không phù hợp]], {{but}} better funding, advice and support could help many more of them to graduate.` },
     { id: 't2-p95', task: 2, ref: 'p95', band: '8.0', words: 256,
+      notes: {
+          "TR": "Bài nêu hậu quả của bất bình đẳng (hạn chế cơ hội, làm suy yếu gắn kết xã hội) rồi giải pháp của chính phủ (thuế lũy tiến, lương tối thiểu, giáo dục). Dẫn chứng các nước Bắc Âu và mối liên hệ với tội phạm giúp luận điểm có cơ sở, kết bài tóm đúng hai vế.",
+          "CC": "Đoạn hậu quả đánh số \"Firstly\", \"Secondly\", dẫn tiếp bằng \"For instance\". Đoạn giải pháp mở \"Governments have several tools to narrow the gap\" rồi \"equally important\" nối ý giáo dục; kết bài mở bằng \"because\" gắn nhân quả với giải pháp rất mạch lạc.",
+          "LR": "Từ vựng kinh tế - xã hội chính xác: \"wealth gap\", \"social cohesion\", \"move up the social ladder\", \"progressive tax system\", \"disadvantaged people\", \"well targeted and monitored\". Paraphrase \"inequality\" thành \"wealth gap\" giúp tránh lặp.",
+          "GRA": "Câu đa dạng: \"children from poor families often attend weaker schools and have less access to healthcare, so they find it hard to move up\", \"A progressive tax system, in which high earners pay a larger percentage, can fund public services\", \"poorly designed policies may be costly without actually helping those in greatest need\". Chính xác."
+      },
       text: `<<Mở bài>> In many countries, a small group of people owns a growing share of the wealth, {{while}} millions struggle to afford basic needs. This essay will explain the problems this [[inequality|bất bình đẳng]] creates and suggest what governments can do about it.
 
 <<Thân bài 1>> <<Câu chủ đề>> A large wealth gap has serious consequences. <<Giải thích>> {{Firstly}}, it limits opportunity: children from poor families often attend weaker schools and have less access to healthcare, so they find it hard to [[move up the social ladder|vươn lên trong xã hội]]. {{Secondly}}, it can damage social cohesion, because people who feel excluded may lose trust in institutions and become [[more likely to turn to crime|dễ có nguy cơ phạm tội hơn]]. <<Ví dụ>> {{For instance}}, studies have found that countries with greater inequality tend to have higher crime rates and poorer public health.
@@ -317,6 +479,12 @@
 
 <<Kết bài>> {{In conclusion}}, {{because}} inequality harms opportunity and social stability, governments should respond with fairer taxation, decent wages and investment in education.` },
     { id: 't2-p96', task: 2, ref: 'p96', band: '8.0', words: 256,
+      notes: {
+          "TR": "Trả lời đúng câu hỏi ưu - nhược: lập trường \"the advantages of travelling alone outweigh the disadvantages\" nhất quán. Ưu điểm (tự do, tự tin, dễ gặp người địa phương) có ví dụ ba lô được mời bữa cơm gia đình; nhược điểm (an toàn, chi phí, cô đơn) kèm cách giảm thiểu.",
+          "CC": "Mỗi đoạn một chức năng rõ: \"The main advantage is freedom\" rồi \"However, there are disadvantages\". \"Furthermore\", \"For example\", \"Nevertheless\" nối đúng ý; đoạn nhược điểm kết bằng giải pháp (nhà trọ, tour) khớp logic.",
+          "LR": "Từ vựng du lịch tự nhiên: \"compromise with companions\", \"language barriers\", \"lone backpacker\", \"organised tours\", \"fellow travellers\", \"personal growth\". Dùng \"solo traveller\", \"lone backpacker\", \"travelling alone\" thay đổi để tránh lặp.",
+          "GRA": "Cấu trúc đa dạng: \"without having to compromise with companions who want different things\", \"since travellers must solve problems such as missed trains\", \"experiences that are less likely when one is part of a large party\", \"Safety is the most common worry, as a solo traveller has no one to help\". Chính xác."
+      },
       text: `<<Mở bài>> Solo travel, once considered unusual, is [[growing in popularity|ngày càng phổ biến]], particularly among young adults. In my view, the advantages of travelling alone [[outweigh|lớn hơn]] the disadvantages, {{although}} there are some real drawbacks.
 
 <<Thân bài 1>> <<Câu chủ đề>> The main advantage is freedom. <<Giải thích>> A solo traveller can choose where to go, how long to stay and what to do without having to [[compromise|thỏa hiệp]] with companions who want different things. Travelling alone also [[builds confidence and independence|xây dựng sự tự tin và tính độc lập]], since travellers must solve problems such as missed trains or language barriers themselves. {{Furthermore}}, people on their own are often more open to [[meeting locals|gặp gỡ người địa phương]] and other travellers. <<Ví dụ>> {{For example}}, a lone backpacker may be invited to a family meal or join a group hiking trip, experiences that are less likely when one is part of a large party.
@@ -325,6 +493,12 @@
 
 <<Kết bài>> {{In conclusion}}, {{although}} travelling alone involves some risks and expense, I believe that the independence and personal growth it offers make it a worthwhile choice.` },
     { id: 't2-p97', task: 2, ref: 'p97', band: '8.0', words: 260,
+      notes: {
+          "TR": "Nêu lập trường \"advantages... are greater than the drawbacks, provided that the courses are well designed\" và giữ đến kết. Lợi ích (dễ tiếp cận, rẻ hơn) có ví dụ y tá nông thôn học quản lý buổi tối; hạn chế (thiếu tiếp xúc, tự kỷ luật, môn thực hành) được xử lý bằng biện pháp giảm thiểu.",
+          "CC": "Cấu trúc đối chiếu rõ: \"The main benefit of online degrees is accessibility\" rồi \"On the other hand, studying online has real disadvantages\". \"As a result\", \"Even so\" và câu \"In short, quality assurance...\" dẫn dắt mạch lạc, kết bài ngắn nhưng khớp.",
+          "LR": "Từ vựng giáo dục chính xác: \"accessibility\", \"at their own pace\", \"self-discipline\", \"laboratory work\", \"mitigate these problems\", \"properly accredited\", \"quality assurance\". Cụm \"separates a valuable degree from a worthless one\" giàu sức thuyết phục.",
+          "GRA": "Câu đa dạng: \"Students who live far from a university, who work full time or who have family responsibilities can study at their own pace\", \"which would otherwise be impossible\", \"Subjects that require laboratory work... are also difficult to teach remotely\", \"before they commit time and money to it\". Chính xác."
+      },
       text: `<<Mở bài>> Thanks to improved internet technology, many universities now allow students to earn a full degree without ever entering a classroom. I believe that the advantages of this development are greater than the drawbacks, {{provided that}} the courses are well designed.
 
 <<Thân bài 1>> <<Câu chủ đề>> The main benefit of online degrees is accessibility. <<Giải thích>> Students who live far from a university, who work full time or who have family responsibilities can study [[at their own pace|theo tốc độ của riêng mình]] and from home, which would otherwise be impossible. Online courses are also usually cheaper, because students save on accommodation and travel. <<Ví dụ>> {{For example}}, a nurse in a rural area can complete a management degree in the evenings while continuing to work, {{and}} a student abroad can attend a prestigious university [[without relocating|mà không cần chuyển chỗ ở]].
@@ -333,6 +507,12 @@
 
 <<Kết bài>> {{In conclusion}}, online degrees [[widen access|mở rộng cơ hội tiếp cận]] to higher education, and with proper support their advantages outweigh their limitations.` },
     { id: 't2-p98', task: 2, ref: 'p98', band: '8.0', words: 258,
+      notes: {
+          "TR": "Lập trường \"positive development overall, although it must be handled carefully\" rõ và nhất quán. Lợi ích kinh tế (thuế, lương hưu) và cá nhân (thu nhập, ý nghĩa, giao tiếp) có lý do và ví dụ chuyển giao kinh nghiệm; hạn chế (nghề nặng nhọc, cơ hội người trẻ) dẫn đến đề xuất nghỉ hưu linh hoạt.",
+          "CC": "Đoạn lợi ích dùng \"From an economic point of view\" và \"On a personal level\", đoạn hạn chế \"However, there are drawbacks\" rồi \"Therefore\" dẫn đề xuất. \"In the long term\" và \"In this way\" khép lại mạch lạc, kết bài cân bằng.",
+          "LR": "Từ vựng phù hợp: \"life expectancy\", \"pension systems\", \"strain on state pensions\", \"cognitive decline\", \"physically demanding jobs\", \"phased retirement\", \"retrain older staff\". Diễn đạt tự nhiên và chính xác, không lặp \"retire\".",
+          "GRA": "Cấu trúc đa dạng: \"state pensions, which are hard to fund when the number of retired people is growing faster than the number of workers\", \"people in physically demanding jobs such as construction may be exhausted or injured by their sixties\", \"so that experience is not lost overnight\". Chính xác."
+      },
       text: `<<Mở bài>> As life expectancy rises and pension systems come under pressure, many governments are raising the age at which people retire. I believe this is a positive development overall, {{although}} it must be handled carefully.
 
 <<Thân bài 1>> <<Câu chủ đề>> The benefits are both economic and personal. <<Giải thích>> {{From an economic point of view}}, a larger working population pays more tax and reduces the strain on state pensions, which are hard to fund when the number of retired people is [[growing faster than|tăng nhanh hơn]] the number of workers. {{On a personal level}}, many older people are healthy and wish to remain active, and continuing to work gives them income, purpose and social contact. <<Ví dụ>> {{For example}}, experienced staff can pass their skills on to younger colleagues, {{and}} studies suggest that people who work longer have a lower risk of [[loneliness and cognitive decline|sự cô đơn và suy giảm nhận thức]].
@@ -341,6 +521,12 @@
 
 <<Kết bài>> {{In conclusion}}, later retirement helps public finances and can benefit older people themselves, but it should be [[accompanied by|đi kèm với]] flexibility and protection for those in demanding jobs.` },
     { id: 't2-p99', task: 2, ref: 'p99', band: '8.0', words: 273,
+      notes: {
+          "TR": "Đề kết hợp lý do phổ biến và đánh giá; bài giải thích ba lý do (kỹ năng cao thủ, cộng đồng, miễn phí) rồi nêu quan điểm \"mostly harmless, provided that it is kept in balance\". Có thừa nhận rủi ro (ngủ ít, nội dung không phù hợp, áp lực chi tiền) và đề xuất giới hạn hợp lý.",
+          "CC": "Đoạn lý do đánh số \"Firstly\", \"Secondly\", \"In addition\", ví dụ \"a lonely teenager\" gắn với ý cộng đồng. Đoạn đánh giá dùng \"Nevertheless\" cho rủi ro và \"Overall\" kết đoạn; kết bài khớp hoàn toàn với luận điểm mở bài.",
+          "LR": "Từ vựng chính xác: \"live streaming sites\", \"professional sport\", \"sense of community\", \"excessive amounts of time\", \"neglected schoolwork\", \"one entertainment option among many\". Dùng \"stream\", \"streamer\", \"spectators\" đa dạng, ít lặp.",
+          "GRA": "Cấu trúc đa dạng: \"much as they enjoy watching professional sport\", \"because viewers can chat with the streamer and one another in real time\", \"it is no more passive than watching television\", \"spectators who treat streams as one entertainment option among many are unlikely to come to any harm\". Chính xác."
+      },
       text: `<<Mở bài>> Watching other people play video games online, through platforms such as live streaming sites, has become a daily habit for millions. This essay will suggest why it is so popular and argue that it is largely harmless when done in moderation.
 
 <<Thân bài 1>> <<Câu chủ đề>> There are several reasons for its popularity. <<Giải thích>> Firstly, viewers enjoy the skill and entertainment of expert players, much as they enjoy watching professional sport, and they can learn tactics that help them to improve their own play. Secondly, live streams create a sense of [[community|cộng đồng]], because viewers can chat with the streamer and one another in real time. {{In addition}}, the content is free and available at any hour. <<Ví dụ>> {{For instance}}, a lonely teenager might [[feel part of a group|cảm thấy mình thuộc về một nhóm]] by joining a favourite streamer's chat every evening.
@@ -349,6 +535,12 @@
 
 <<Kết bài>> {{In conclusion}}, game streams are popular because they combine entertainment, learning and community, and they are a harmless way to spend time {{as long as}} they do not [[crowd out|chiếm chỗ của]] other important activities.` },
     { id: 't2-p100', task: 2, ref: 'p100', band: '8.0', words: 263,
+      notes: {
+          "TR": "Trả lời đủ hai phần: lý do bỏ thịt (môi trường, đạo đức, sức khỏe) và lập trường \"governments should encourage, rather than compel\". Ví dụ sinh viên ngừng ăn thịt vì lượng nước sản xuất thịt bò; phần chính sách (bữa ăn thực vật ở trường, bệnh viện, nhãn mác) cụ thể và có lý do tự do cá nhân.",
+          "CC": "Báo cấu trúc ở mở bài, đoạn hai dùng \"The first is environmental\" và \"The second is ethical\" rồi \"In addition\". Đoạn ba mở \"I believe governments should encourage...\" và \"However, forbidding meat would be unpopular\" tạo phản biện gọn, kết bài khớp.",
+          "LR": "Từ vựng chính xác: \"livestock farming\", \"greenhouse gases\", \"carbon footprint\", \"plant-based diet\", \"legumes\", \"cruelty\", \"gentle incentives\", \"informed choices\". Dùng \"avoid meat\", \"giving up meat\", \"plant-based\" đa dạng, tránh lặp.",
+          "GRA": "Cấu trúc đa dạng: \"livestock farming produces a large share of greenhouse gases and requires huge areas of land and water, so a plant-based diet has a smaller carbon footprint\", \"since diets rich in vegetables are linked to lower rates of heart disease\", \"without feeling that they are being told what to eat\". Chính xác."
+      },
       text: `<<Mở bài>> A growing number of people are giving up meat, or eating much less of it. This essay will explain the main motives behind this decision and argue that governments should encourage it, {{though}} not force it.
 
 <<Thân bài 1>> <<Câu chủ đề>> People choose not to eat meat for two main reasons. <<Giải thích>> The first is environmental: livestock farming produces a large share of greenhouse gases and requires huge areas of land and water, so a plant-based diet has a smaller [[carbon footprint|dấu chân carbon]]. The second is ethical, as many people object to the conditions in which farm animals are kept and prefer not to [[take part in|tham gia vào]] what they regard as cruelty. {{In addition}}, some people are motivated by health, since diets rich in vegetables are linked to lower rates of heart disease. <<Ví dụ>> {{For example}}, a student may stop eating meat after learning that beef production uses far more water than growing vegetables.
