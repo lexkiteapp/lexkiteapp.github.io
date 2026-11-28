@@ -15424,6 +15424,21 @@
    "state": "banked",
    "tries": 0
   },
+  "t2a_mistake_1c160466": {
+   "run": "46175836390",
+   "at": "2026-11-28T19:24Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "1a3a097c8e25ce3f",
+    "wide": "f3e8eae45c09ceb2"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
   "t2a_mistake_23d1d6e3": {
    "run": "46129490967",
    "at": "2026-11-28T09:57Z",
@@ -15464,6 +15479,21 @@
    "sha": {
     "short": "96f0b664c5374d22",
     "wide": "e756395c0864ad77"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2a_mistake_287f44f3": {
+   "run": "46175836390",
+   "at": "2026-11-28T19:24Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "00dc3e003f181158",
+    "wide": "e717e541ce6ab267"
    },
    "why": [],
    "state": "banked",
@@ -16172,6 +16202,21 @@
    "sha": {
     "short": "7261c238cf3d1e65",
     "wide": "1b891af6f4cc0b14"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2a_mistake_ff076731": {
+   "run": "46175836390",
+   "at": "2026-11-28T19:24Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "a49144ecadd08481",
+    "wide": "6512845652ae9d11"
    },
    "why": [],
    "state": "banked",
@@ -20325,6 +20370,24 @@
    },
    "why": [],
    "state": "banked",
+   "tries": 0
+  },
+  "t2a_rule_silentkn_1": {
+   "run": "46175836390",
+   "at": "2026-11-28T19:24Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "5a51c007a0b100ca",
+    "wide": "3d0345e3d260cd31"
+   },
+   "why": [],
+   "state": "banked",
+   "publish_block": [
+    "topic"
+   ],
    "tries": 0
   },
   "t2a_stress_artistic": {
