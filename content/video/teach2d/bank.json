@@ -15313,6 +15313,25 @@
    ],
    "tries": 0
   },
+  "t2a_band_traffic_1": {
+   "run": "46280020668",
+   "at": "2026-11-29T16:25Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "3ede6ce207dd631a",
+    "wide": "5779e70910d88672"
+   },
+   "why": [],
+   "state": "banked",
+   "publish_block": [
+    "template:draft",
+    "topic"
+   ],
+   "tries": 0
+  },
   "t2a_band_travel_1": {
    "run": "46269306150",
    "at": "2026-11-29T14:45Z",
@@ -23231,6 +23250,108 @@
    },
    "why": [],
    "state": "banked",
+   "tries": 0
+  },
+  "t2s_basic": {
+   "run": "46280020668",
+   "at": "2026-11-29T16:25Z",
+   "score": {},
+   "sha": {},
+   "why": [
+    "short: no render",
+    "wide: no render"
+   ],
+   "state": "failed",
+   "tries": 1
+  },
+  "t2s_beef": {
+   "run": "46280020668",
+   "at": "2026-11-29T16:25Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "cb85da527af2b087",
+    "wide": "31e6c594b8ec7bd8"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2s_bet": {
+   "run": "46280020668",
+   "at": "2026-11-29T16:25Z",
+   "score": {},
+   "sha": {},
+   "why": [
+    "short: no render",
+    "wide: no render"
+   ],
+   "state": "failed",
+   "tries": 1
+  },
+  "t2s_imdead": {
+   "run": "46280020668",
+   "at": "2026-11-29T16:25Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "6dfd1969ee571895",
+    "wide": "05184e4b149ccc62"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2s_nocap": {
+   "run": "46280020668",
+   "at": "2026-11-29T16:25Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "90b8737164f6fa5c",
+    "wide": "ae997fd440ed7069"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2s_pigout": {
+   "run": "46280020668",
+   "at": "2026-11-29T16:25Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "74abbaeba640c7ba",
+    "wide": "8b505ad86cb6d65f"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2s_salty": {
+   "run": "46280020668",
+   "at": "2026-11-29T16:25Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "05f0bb9b40935de3",
+    "wide": "f2d98a7c5adbf6c0"
+   },
+   "why": [],
+   "state": "banked",
+   "publish_block": [
+    "cefr"
+   ],
    "tries": 0
   }
  }
