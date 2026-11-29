@@ -10093,3 +10093,9 @@ electromyography	cut_wordis: câu mang: "The word is electromeography." · dot10
 colonnaded	ok	ok
 ungentlemanly	ok	ok
 unmemorable	ok	ok
+pubis	ok	ok
+contralateral	ok	ok
+arteritis	ok	ok
+monarchism	cut_wordis:"It's monarchism." 0.98s · cut_wordis:"Monochism" 0.96s · dot100:"Monochism" 0.98s · cut_wordis100:"It's monarchism." 0.96s · cut_wordis100:"Monochism" 0.87s · cut_next:"Monochism" 0.96s · cut_next:"Monochism." 0.77s · plain095:"Monochism" 0.92s · dot090:"Monochism." 1.07s	ok
+educationalist	ok	ok
+xerostomia	ok	ok
