@@ -15104,6 +15104,63 @@
    ],
    "tries": 0
   },
+  "t2a_band_climate_1": {
+   "run": "46275077513",
+   "at": "2026-11-29T15:33Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "bc9389edf68ca837",
+    "wide": "c9fcd2c5c7359ce9"
+   },
+   "why": [],
+   "state": "banked",
+   "publish_block": [
+    "template:draft",
+    "topic"
+   ],
+   "tries": 0
+  },
+  "t2a_band_environment_1": {
+   "run": "46275077513",
+   "at": "2026-11-29T15:33Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "320a8b0288aa8197",
+    "wide": "887886698e60fb95"
+   },
+   "why": [],
+   "state": "banked",
+   "publish_block": [
+    "template:draft",
+    "topic"
+   ],
+   "tries": 0
+  },
+  "t2a_band_food_1": {
+   "run": "46275077513",
+   "at": "2026-11-29T15:33Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "fa9a6d4289c8ff31",
+    "wide": "e5c8e14afa9dc9d6"
+   },
+   "why": [],
+   "state": "banked",
+   "publish_block": [
+    "template:draft",
+    "topic"
+   ],
+   "tries": 0
+  },
   "t2a_band_health_1": {
    "run": "46269306150",
    "at": "2026-11-29T14:45Z",
@@ -15123,6 +15180,25 @@
    ],
    "tries": 0
   },
+  "t2a_band_jobs_1": {
+   "run": "46275077513",
+   "at": "2026-11-29T15:33Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "f8134637d237c37e",
+    "wide": "876085bc7ebc751b"
+   },
+   "why": [],
+   "state": "banked",
+   "publish_block": [
+    "template:draft",
+    "topic"
+   ],
+   "tries": 0
+  },
   "t2a_band_money_1": {
    "run": "46269306150",
    "at": "2026-11-29T14:45Z",
@@ -15133,6 +15209,82 @@
    "sha": {
     "short": "746ea24fe420c0ca",
     "wide": "e2ea952569e38db0"
+   },
+   "why": [],
+   "state": "banked",
+   "publish_block": [
+    "template:draft",
+    "topic"
+   ],
+   "tries": 0
+  },
+  "t2a_band_reading_1": {
+   "run": "46275077513",
+   "at": "2026-11-29T15:33Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "1417c936a71f99b9",
+    "wide": "faf116851f607bad"
+   },
+   "why": [],
+   "state": "banked",
+   "publish_block": [
+    "template:draft",
+    "topic"
+   ],
+   "tries": 0
+  },
+  "t2a_band_sleep_1": {
+   "run": "46275077513",
+   "at": "2026-11-29T15:33Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "b14b01d9e5473138",
+    "wide": "e010f73e27f313dc"
+   },
+   "why": [],
+   "state": "banked",
+   "publish_block": [
+    "template:draft",
+    "topic"
+   ],
+   "tries": 0
+  },
+  "t2a_band_socialmedia_1": {
+   "run": "46275077513",
+   "at": "2026-11-29T15:33Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "643e79a8ad384374",
+    "wide": "b460c97347f9dd37"
+   },
+   "why": [],
+   "state": "banked",
+   "publish_block": [
+    "template:draft",
+    "topic"
+   ],
+   "tries": 0
+  },
+  "t2a_band_teamwork_1": {
+   "run": "46275077513",
+   "at": "2026-11-29T15:33Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "2fb3680463e4476c",
+    "wide": "4784ec67b7061cc6"
    },
    "why": [],
    "state": "banked",
