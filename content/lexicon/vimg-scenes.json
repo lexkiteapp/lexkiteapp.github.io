@@ -3011,6 +3011,20 @@
    "v": "e6",
    "by": "@cf/openai/gpt-oss-120b"
   },
+  "alienable#adj": {
+   "ex": "Land is alienable according to the laws of the state.",
+   "ps": "a man hands a small brown box to a woman, both smiling",
+   "sc": "a man hands a small brown box to a woman, both smiling",
+   "check": "Is an object being given from one person to another?",
+   "cap": "a man giving a small box to a smiling woman",
+   "key": "a small brown box being handed from one person to another; the giver's outstretched hand",
+   "who": 2,
+   "draw": 5,
+   "v": "e6",
+   "by": "openai/gpt-oss-120b",
+   "tries": 3,
+   "refix": 1
+  },
   "align#v": {
    "ex": "We need to align our marketing with our sales strategy.",
    "ps": "a man places three bright blocks on a table, moving them until they form a straight line",
@@ -4558,6 +4572,20 @@
    "v": "e6",
    "by": "@cf/openai/gpt-oss-120b"
   },
+  "antiemetic#n": {
+   "ex": "Antiemetics may be administered if the patient is vomiting.",
+   "ps": "a man holds a large white pill, hand on his stomach, smiling relieved",
+   "sc": "a man holds a large white pill, hand on his stomach, smiling relieved",
+   "check": "Is there a drug that stops a person from feeling sick and vomiting?",
+   "cap": "a man holding a pill looks relieved after stomach upset",
+   "key": "a large white pill in hand; the person's hand on stomach and relieved face",
+   "who": 1,
+   "draw": 5,
+   "v": "e6",
+   "by": "openai/gpt-oss-120b",
+   "tries": 3,
+   "refix": 1
+  },
   "antifreeze#n": {
    "ex": "Tom accidentally drank some antifreeze.",
    "ps": "a clear bottle filled with bright green liquid sits beside a car radiator",
@@ -5816,6 +5844,18 @@
    "v": "e6",
    "by": "openai/gpt-oss-120b",
    "tries": 3
+  },
+  "arteritis#n": {
+   "ex": "Temporal arteritis is not uncommon in North America.",
+   "ps": "a woman holds her left forearm, which is red and swollen, while a doctor in a white coat points at it",
+   "sc": "a woman holds her left forearm, which is red and swollen, while a doctor in a white coat points at it",
+   "check": "Is the woman's arm visibly red and swollen as the doctor points?",
+   "cap": "a doctor pointing at a woman's swollen red arm",
+   "key": "red swollen forearm; doctor pointing",
+   "who": 2,
+   "draw": 4,
+   "v": "e6",
+   "by": "openai/gpt-oss-120b"
   },
   "artery#n": {
    "ex": "The bullet cut through an artery.",
@@ -15837,6 +15877,18 @@
    "by": "@cf/openai/gpt-oss-120b",
    "tries": 2
   },
+  "colonnaded#adj": {
+   "ex": "The entrance to the church may be protected by a colonnaded arcade.",
+   "ps": "a stone building front with a row of evenly spaced tall columns beside a plain wall",
+   "sc": "a stone building front with a row of evenly spaced tall columns beside a plain wall",
+   "check": "Does the picture show a series of regularly spaced pillars?",
+   "cap": "a building front with evenly spaced columns next to a plain wall",
+   "key": "row of evenly spaced tall columns; plain wall without columns",
+   "who": 0,
+   "draw": 5,
+   "v": "e6",
+   "by": "openai/gpt-oss-120b"
+  },
   "colony#n": {
    "ex": "An ant colony can contain millions of workers but only one queen.",
    "ps": "a mound of earth shows many ants crawling and a larger queen ant nearby",
@@ -19263,6 +19315,20 @@
    "by": "@cf/openai/gpt-oss-120b",
    "tries": 3,
    "refix": 2
+  },
+  "contralateral#adj": {
+   "ex": "The contralateral orbit, however, is wider than usual.",
+   "ps": "a man raises his left hand while lifting his right foot",
+   "sc": "a man raises his left hand while lifting his right foot",
+   "check": "Is the person using limbs on opposite sides of his body?",
+   "cap": "a man raising left hand while lifting right foot",
+   "key": "left hand raised; right foot lifted",
+   "who": 1,
+   "draw": 5,
+   "v": "e6",
+   "by": "openai/gpt-oss-120b",
+   "tries": 3,
+   "refix": 1
   },
   "contrary#adj": {
    "ex": "Contrary to popular belief, older drivers are relatively safe.",
@@ -24581,8 +24647,16 @@
    "by": "@cf/openai/gpt-oss-120b"
   },
   "dentate#adj": {
-   "e4bad": 2,
-   "badAt": "2026-11-29T03:11:21.424Z"
+   "ex": "The white-grey, somewhat dentate  median band is rather broad.",
+   "ps": "a green leaf with a jagged, toothlike edge next to a similar leaf with a smooth edge",
+   "sc": "a green leaf with a jagged, toothlike edge next to a similar leaf with a smooth edge",
+   "check": "Is one of the leaves showing a jagged edge like teeth?",
+   "cap": "two leaves side by side, one with a jagged edge",
+   "key": "a leaf with a jagged, toothlike edge; a leaf with a smooth edge",
+   "who": 0,
+   "draw": 5,
+   "v": "e6",
+   "by": "openai/gpt-oss-120b"
   },
   "dentition#n": {
    "ex": "Between species, the dentition varied considerably.",
@@ -29941,6 +30015,10 @@
    "by": "@cf/openai/gpt-oss-120b",
    "up": "e4"
   },
+  "educationalist#n": {
+   "skip": "requires writing-related props which are prohibited",
+   "by": "openai/gpt-oss-120b"
+  },
   "educative#adj": {
    "ex": "Responses to questions can be educative.",
    "ps": "a man points at a globe while a girl watches attentively",
@@ -30359,6 +30437,10 @@
    "draw": 4,
    "v": "e6",
    "by": "openai/gpt-oss-120b"
+  },
+  "electromyography#n": {
+   "e4bad": 1,
+   "badAt": "2026-11-29T12:31:24.615Z"
   },
   "electron#n": {
    "ex": "An electron has a negative charge and moves around the centre of an atom.",
@@ -42425,6 +42507,20 @@
    "who": 2,
    "by": "openai/gpt-oss-120b"
   },
+  "hearer#n": {
+   "ex": "There are approximately equal percentages of male and female hearers.",
+   "ps": "a woman cups her hand over one ear and leans forward attentively",
+   "sc": "a woman cups her hand over one ear and leans forward attentively",
+   "check": "Is the person shown listening closely with a hand over the ear?",
+   "cap": "a woman cupping her ear and leaning forward attentively",
+   "key": "hand cupped over ear; leaning forward posture",
+   "who": 1,
+   "draw": 5,
+   "v": "e6",
+   "by": "openai/gpt-oss-120b",
+   "tries": 3,
+   "refix": 1
+  },
   "hearing#n": {
    "ex": "The next hearing in the land dispute is scheduled for October.",
    "ps": "a lawyer stands before a judge at a bench, speaking while the judge listens",
@@ -42751,6 +42847,10 @@
    "v": "e6",
    "by": "openai/gpt-oss-120b",
    "tries": 2
+  },
+  "hemothorax#n": {
+   "skip": "condition is internal and hard to show without disallowed medical symbols",
+   "by": "openai/gpt-oss-120b"
   },
   "hence#adv": {
    "skip": "cause‑effect picture may not convey the word 'hence' clearly",
@@ -47344,6 +47444,20 @@
    "draw": 4,
    "v": "e6",
    "by": "@cf/openai/gpt-oss-120b"
+  },
+  "inheritor#n": {
+   "ex": "The last inheritor of the estate, Rev.",
+   "ps": "an elderly man hands a golden ring to a younger man who looks relieved",
+   "sc": "an elderly man hands a golden ring to a younger man who looks relieved",
+   "check": "Is the younger person receiving a valuable item from an older person?",
+   "cap": "an elderly man handing a golden ring to a younger man",
+   "key": "golden ring being handed; elderly man's outstretched hand",
+   "who": 2,
+   "draw": 4,
+   "v": "e6",
+   "by": "openai/gpt-oss-120b",
+   "tries": 3,
+   "refix": 1
   },
   "inhibit#v": {
    "ex": "High taxes may inhibit economic growth.",
@@ -58139,6 +58253,18 @@
    "draw": 5,
    "v": "e6",
    "by": "@cf/openai/gpt-oss-120b"
+  },
+  "monarchism#n": {
+   "ex": "The two major global ideologies, monarchism and democracy, led to several civil wars.",
+   "ps": "a man in a regal robe holds a golden crown while a woman beside him nods approvingly",
+   "sc": "a man in a regal robe holds a golden crown while a woman beside him nods approvingly",
+   "check": "Are the two people showing approval of a ruler?",
+   "cap": "a man with a crown and a woman showing approval",
+   "key": "a golden crown held by a man; a woman nodding approvingly",
+   "who": 2,
+   "draw": 4,
+   "v": "e6",
+   "by": "openai/gpt-oss-120b"
   },
   "monarchy#n": {
    "ex": "Tom lives in a monarchy.",
@@ -69914,8 +70040,17 @@
    "refix": 1
   },
   "preeclampsia#n": {
-   "e4bad": 2,
-   "badAt": "2026-11-29T04:02:21.590Z"
+   "ex": "Medical reasons for early delivery include preeclampsia.",
+   "ps": "a pregnant woman sits while a nurse inflates a blood pressure cuff on her arm and holds a urine cup",
+   "sc": "a pregnant woman sits while a nurse inflates a blood pressure cuff on her arm and holds a urine cup",
+   "check": "Is a pregnant woman having her blood pressure measured and a urine sample taken?",
+   "cap": "a pregnant woman with a cuff and a urine test cup",
+   "key": "inflated blood pressure cuff on the arm; urine sample cup held by nurse",
+   "who": 2,
+   "draw": 4,
+   "v": "e6",
+   "by": "openai/gpt-oss-120b",
+   "tries": 3
   },
   "prefer#v": {
    "ex": "I prefer tea to coffee.",
@@ -72725,6 +72860,20 @@
    "tries": 3,
    "refix": 2
   },
+  "pubis#n": {
+   "ex": "The treatment consisted of monthly injections to ligament attachments on the pubis.",
+   "ps": "a front view of a skeletal pelvis with the front arch area colored bright pink",
+   "sc": "a front view of a skeletal pelvis with the front arch area colored bright pink",
+   "check": "Is the highlighted pink part the front arch of the hip bone?",
+   "cap": "a skeletal pelvis front view with pink highlighted arch",
+   "key": "front arch area colored bright pink; front view of skeletal pelvis",
+   "who": 0,
+   "draw": 4,
+   "v": "e6",
+   "by": "openai/gpt-oss-120b",
+   "tries": 3,
+   "refix": 1
+  },
   "public administration#n": {
    "ex": "He studied public administration before joining the ministry.",
    "ps": "a man in a simple government building points to different doors as a line of people wait",
@@ -74431,8 +74580,17 @@
    "by": "openai/gpt-oss-120b"
   },
   "reactance#n": {
-   "e4bad": 4,
-   "badAt": "2026-11-27T04:32:23.879Z"
+   "ex": "There are several important differences between reactance and resistance, though.",
+   "ps": "a person frowns while a big coil of wire and a metal capacitor sit beside a silent fan",
+   "sc": "a person frowns while a big coil of wire and a metal capacitor sit beside a silent fan",
+   "check": "Is there something that hinders alternating electric current?",
+   "cap": "a person puzzled by a coil and capacitor near a silent fan",
+   "key": "a large coil of wire; a pair of metal plates",
+   "who": 1,
+   "draw": 4,
+   "v": "e6",
+   "by": "openai/gpt-oss-120b",
+   "tries": 3
   },
   "reactant#n": {
    "ex": "Two reactants yield two products.",
@@ -84205,6 +84363,18 @@
    "by": "@cf/openai/gpt-oss-120b",
    "tries": 3,
    "refix": 1
+  },
+  "slanderous#adj": {
+   "ex": "Yet, slanderous talk took place.",
+   "ps": "a man with a megaphone shouts angrily at a woman who looks upset",
+   "sc": "a man with a megaphone shouts angrily at a woman who looks upset",
+   "check": "Is one person saying false harmful words to the other?",
+   "cap": "a man with a megaphone shouting at an upset woman",
+   "key": "a megaphone in the man's hand; the woman's upset facial expression",
+   "who": 2,
+   "draw": 4,
+   "v": "e6",
+   "by": "openai/gpt-oss-120b"
   },
   "slang#n": {
    "ex": "What's your favorite slang expression?",
@@ -96025,6 +96195,18 @@
    "v": "e6",
    "by": "openai/gpt-oss-120b"
   },
+  "ungentlemanly#adj": {
+   "ex": "Dean was dismissed from the service for ungentlemanly conduct.",
+   "ps": "a man in dark coat slams a door shut, another man in light coat holds a door open",
+   "sc": "a man in dark coat slams a door shut, another man in light coat holds a door open",
+   "check": "Is the man acting without polite manners?",
+   "cap": "two men showing opposite manners toward a door",
+   "key": "a man slamming a door shut; another man holding a door open",
+   "who": 2,
+   "draw": 4,
+   "v": "e6",
+   "by": "openai/gpt-oss-120b"
+  },
   "ungrateful#adj": {
    "ex": "Please don't think me ungrateful.",
    "ps": "a man turns his back to a woman offering a gift box, frowning",
@@ -96330,6 +96512,19 @@
    "draw": 4,
    "v": "e6",
    "by": "@cf/openai/gpt-oss-120b"
+  },
+  "unmemorable#adj": {
+   "ex": "Even the opening number is unmemorable.",
+   "ps": "a bright multicolored balloon floats left, a plain gray balloon floats right",
+   "sc": "a bright multicolored balloon floats left, a plain gray balloon floats right",
+   "check": "Is the right balloon plain and unremarkable compared to the left?",
+   "cap": "two balloons, one colorful and one plain, side by side",
+   "key": "bright multicolored balloon; plain gray balloon",
+   "who": 0,
+   "draw": 4,
+   "v": "e6",
+   "by": "openai/gpt-oss-120b",
+   "tries": 2
   },
   "unnamed#adj": {
    "ex": "Most documents start out as unnamed.",
@@ -101190,6 +101385,19 @@
   "wrong#adj": {
    "skip": "concept relies on showing a number, which requires text or symbols",
    "by": "openai/gpt-oss-120b"
+  },
+  "xerostomia#n": {
+   "ex": "Xerostomia is a very common symptom.",
+   "ps": "a woman holds a glass of water, her hand covering her mouth, looking thirsty",
+   "sc": "a woman holds a glass of water, her hand covering her mouth, looking thirsty",
+   "check": "Is the person looking like they need water because their mouth feels dry?",
+   "cap": "a woman covering her mouth while holding water",
+   "key": "hand covering mouth; glass of water",
+   "who": 1,
+   "draw": 4,
+   "v": "e6",
+   "by": "openai/gpt-oss-120b",
+   "tries": 2
   },
   "yang#n": {
    "ex": "The yin is dark, while the yang bright.",
