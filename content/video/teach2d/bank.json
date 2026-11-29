@@ -23252,9 +23252,9 @@
    "state": "banked",
    "tries": 0
   },
-  "t2s_basic": {
-   "run": "46280020668",
-   "at": "2026-11-29T16:25Z",
+  "t2s_aesthetic": {
+   "run": "46284878312",
+   "at": "2026-11-29T17:13Z",
    "score": {},
    "sha": {},
    "why": [
@@ -23263,6 +23263,69 @@
    ],
    "state": "failed",
    "tries": 1
+  },
+  "t2s_afk": {
+   "run": "46284878312",
+   "at": "2026-11-29T17:13Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "96e5f4cb62dbe4b3",
+    "wide": "bd702e9790e847cf"
+   },
+   "why": [],
+   "state": "banked",
+   "publish_block": [
+    "cefr"
+   ],
+   "tries": 0
+  },
+  "t2s_anytime": {
+   "run": "46284878312",
+   "at": "2026-11-29T17:13Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "c851fca599788673",
+    "wide": "c8c5b81ddc3100c3"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2s_basic": {
+   "run": "46284878312",
+   "at": "2026-11-29T17:13Z",
+   "score": {},
+   "sha": {},
+   "why": [
+    "short: no render",
+    "wide: no render"
+   ],
+   "state": "failed",
+   "tries": 2
+  },
+  "t2s_beatsme": {
+   "run": "46284878312",
+   "at": "2026-11-29T17:13Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "1a65b5b2eff36453",
+    "wide": "ee010ff2b6daf7e1"
+   },
+   "why": [],
+   "state": "banked",
+   "publish_block": [
+    "cefr"
+   ],
+   "tries": 0
   },
   "t2s_beef": {
    "run": "46280020668",
@@ -23280,8 +23343,35 @@
    "tries": 0
   },
   "t2s_bet": {
-   "run": "46280020668",
-   "at": "2026-11-29T16:25Z",
+   "run": "46284878312",
+   "at": "2026-11-29T17:13Z",
+   "score": {},
+   "sha": {},
+   "why": [
+    "short: no render",
+    "wide: no render"
+   ],
+   "state": "failed",
+   "tries": 2
+  },
+  "t2s_blowafuse": {
+   "run": "46284878312",
+   "at": "2026-11-29T17:13Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "2ba55867bec52481",
+    "wide": "d7b6e1a9833bd2e4"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2s_bussin": {
+   "run": "46284878312",
+   "at": "2026-11-29T17:13Z",
    "score": {},
    "sha": {},
    "why": [
