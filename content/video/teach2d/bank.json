@@ -20387,6 +20387,21 @@
    "state": "banked",
    "tries": 0
   },
+  "t2a_roots_aud_2": {
+   "run": "46263782525",
+   "at": "2026-11-29T13:39Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "938b7fdd53a51489",
+    "wide": "8ced47650ee4a4ed"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
   "t2a_roots_cede_1": {
    "run": "46213356517",
    "at": "2026-11-29T02:38Z",
@@ -20487,6 +20502,21 @@
    "sha": {
     "short": "dbf2d0932492f04a",
     "wide": "60ced9508f480898"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2a_roots_cide_2": {
+   "run": "46263782525",
+   "at": "2026-11-29T13:39Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "3f214d27e78aa98d",
+    "wide": "ae3bbdfa80187061"
    },
    "why": [],
    "state": "banked",
@@ -20642,6 +20672,21 @@
    "state": "banked",
    "tries": 0
   },
+  "t2a_roots_fact_3": {
+   "run": "46263782525",
+   "at": "2026-11-29T13:39Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "397098ebca11946d",
+    "wide": "70836680da49a02a"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
   "t2a_roots_fer_1": {
    "run": "46208274232",
    "at": "2026-11-29T01:44Z",
@@ -20667,6 +20712,21 @@
    "sha": {
     "short": "ef0a4ddd5f783933",
     "wide": "a4b87a4300868cce"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2a_roots_fer_3": {
+   "run": "46263782525",
+   "at": "2026-11-29T13:39Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "b5ede2b518a9b217",
+    "wide": "a709e996fc85e964"
    },
    "why": [],
    "state": "banked",
@@ -20864,6 +20924,36 @@
    "state": "banked",
    "tries": 0
   },
+  "t2a_roots_jus_2": {
+   "run": "46263782525",
+   "at": "2026-11-29T13:39Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "b9659bbd2a036f51",
+    "wide": "1cdcd5c6c6bb8ef7"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2a_roots_jus_3": {
+   "run": "46263782525",
+   "at": "2026-11-29T13:39Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "60cf5ec05df33a6d",
+    "wide": "1ab41c00b62dec86"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
   "t2a_roots_lect_1": {
    "run": "46258353317",
    "at": "2026-11-29T12:34Z",
@@ -20934,6 +21024,21 @@
    "sha": {
     "short": "282c6e1732aa1120",
     "wide": "daf8061fafa612d4"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2a_roots_man_3": {
+   "run": "46263782525",
+   "at": "2026-11-29T13:39Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "45359470000eff71",
+    "wide": "13f4751d5522f574"
    },
    "why": [],
    "state": "banked",
@@ -21084,6 +21189,21 @@
    "sha": {
     "short": "45075a8d9e61c6b1",
     "wide": "49973244d4eb3381"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2a_roots_port_3": {
+   "run": "46263782525",
+   "at": "2026-11-29T13:39Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "4c0e21d63ab9e55d",
+    "wide": "98eabceb32977c80"
    },
    "why": [],
    "state": "banked",
