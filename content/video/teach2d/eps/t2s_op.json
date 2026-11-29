@@ -12,7 +12,7 @@
   {
    "id": "h",
    "text": "That sword beats every other one!",
-   "pause": 1.25
+   "pause": 0.55
   },
   {
    "id": "k",
@@ -37,10 +37,6 @@
   }
  ],
  "expr": "shock",
- "pose": {
-  "clip": "surprise",
-  "after": "h"
- },
  "data": {
   "key": "OP",
   "forms": [
@@ -88,8 +84,8 @@
  },
  "est": {
   "words": 20,
-  "seconds": 11.5,
-  "wpm": 104
+  "seconds": 10.8,
+  "wpm": 111
  },
  "publish": {
   "title": "What does \"OP\" mean?",

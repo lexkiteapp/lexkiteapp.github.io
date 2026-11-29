@@ -12,7 +12,7 @@
   {
    "id": "h",
    "text": "Sad day? Warm soup!",
-   "pause": 1.25
+   "pause": 0.55
   },
   {
    "id": "k",
@@ -37,10 +37,6 @@
   }
  ],
  "expr": "love",
- "pose": {
-  "clip": "clap",
-  "after": "h"
- },
  "data": {
   "key": "comfort food",
   "forms": [
@@ -88,8 +84,8 @@
  },
  "est": {
   "words": 20,
-  "seconds": 11.5,
-  "wpm": 104
+  "seconds": 10.8,
+  "wpm": 111
  },
  "publish": {
   "title": "What does \"comfort food\" mean?",

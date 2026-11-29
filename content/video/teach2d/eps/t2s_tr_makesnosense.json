@@ -12,7 +12,7 @@
   {
    "id": "h",
    "text": "Rules changed again. Why?",
-   "pause": 1.25
+   "pause": 0.55
   },
   {
    "id": "k",
@@ -37,10 +37,6 @@
   }
  ],
  "expr": "confused",
- "pose": {
-  "clip": "thinking",
-  "after": "h"
- },
  "data": {
   "key": "makes no sense",
   "forms": [],
@@ -103,8 +99,8 @@
  "lang": "tr",
  "est": {
   "words": 20,
-  "seconds": 11.7,
-  "wpm": 102
+  "seconds": 11.0,
+  "wpm": 109
  },
  "publish": {
   "title": "“makes no sense” ne demek?",

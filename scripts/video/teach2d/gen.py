@@ -484,6 +484,7 @@ T['react'] = react; SERIES['react'] = 'Say it like a native'   # 9:16 reaction-c
 
 
 # ---------------- slang: "Slang Card" 7-12 s reels (content/say-native/slang.json, docs/SAY-NATIVE.md "Slang Card") ----------------
+SLANG_SOFT = 11.5
 SLANG_F, SLANG_SPEED, SLANG_WORDS, SLANG_SECS = f'{ROOT}/content/say-native/slang.json', 1.1, (10, 24), (7.0, 12.0)   # owner 22/11: 7-12 s vertical, ≤ 150 wpm (silences included)
 _SX = None
 
@@ -537,7 +538,7 @@ def slang(p):   # Slang Card: hook + STRONG expression (drawn face or approved p
              L('m', it['mean'], 0.2),
              L('e', ex['text'], 2.2 if var == 'quiz' else 2.4, quiz=True),   # silent card in this pause: 2-option quiz (answer lights on 'c') or the misuse card
              L('c', 'lexkite.com', 0.5)]
-        if secs(lines) <= SLANG_SECS[1]: break
+        if secs(lines) <= SLANG_SOFT: break   # real clips run ~1.4-1.9 s over the estimate (end card + slower voice): 11.5 est -> 13.0 s gate; above it the drawn face (0.7 s shorter) carries the expression
     pose = dict(clip=X['g'][g]['pose'], after='h') if g and pose_ok else None
     out = dict(lines=lines, expr=it['expr'], **({'pose': pose} if pose else {}),
                 data=dict(key=it['key'], forms=it.get('forms') or [], ipa=it['ipa'], mean=it['mean'], define=it['def'], vi=it['vi'], reg=it['reg'], region=it['region'], level=it['level'],

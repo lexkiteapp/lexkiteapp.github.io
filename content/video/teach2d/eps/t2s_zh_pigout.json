@@ -12,7 +12,7 @@
   {
    "id": "h",
    "text": "The whole pizza is gone!",
-   "pause": 1.25
+   "pause": 0.55
   },
   {
    "id": "k",
@@ -37,10 +37,6 @@
   }
  ],
  "expr": "laugh",
- "pose": {
-  "clip": "laugh",
-  "after": "h"
- },
  "data": {
   "key": "pig out",
   "forms": [
@@ -105,8 +101,8 @@
  "lang": "zh",
  "est": {
   "words": 20,
-  "seconds": 11.5,
-  "wpm": 104
+  "seconds": 10.8,
+  "wpm": 111
  },
  "publish": {
   "title": "“pig out”是什么意思？",

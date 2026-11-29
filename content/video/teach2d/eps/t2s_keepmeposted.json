@@ -12,7 +12,7 @@
   {
    "id": "h",
    "text": "Test results come out tomorrow?",
-   "pause": 1.25
+   "pause": 0.55
   },
   {
    "id": "k",
@@ -37,10 +37,6 @@
   }
  ],
  "expr": "love",
- "pose": {
-  "clip": "clap",
-  "after": "h"
- },
  "data": {
   "key": "keep me posted",
   "forms": [],
@@ -86,8 +82,8 @@
  },
  "est": {
   "words": 21,
-  "seconds": 11.9,
-  "wpm": 106
+  "seconds": 11.2,
+  "wpm": 113
  },
  "publish": {
   "title": "What does \"keep me posted\" mean?",

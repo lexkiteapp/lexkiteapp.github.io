@@ -12,7 +12,7 @@
   {
    "id": "h",
    "text": "Gotta go. Class starts now!",
-   "pause": 1.25
+   "pause": 0.55
   },
   {
    "id": "k",
@@ -37,10 +37,6 @@
   }
  ],
  "expr": "hype",
- "pose": {
-  "clip": "cheer",
-  "after": "h"
- },
  "data": {
   "key": "catch you later",
   "forms": [],
@@ -103,8 +99,8 @@
  "lang": "zh",
  "est": {
   "words": 20,
-  "seconds": 11.7,
-  "wpm": 102
+  "seconds": 11.0,
+  "wpm": 109
  },
  "publish": {
   "title": "“catch you later”是什么意思？",
