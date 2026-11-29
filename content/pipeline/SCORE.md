@@ -20,13 +20,13 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 
 | Thành phần | Có / chuẩn | % | Trọng số |
 |---|---|---|---|
-| từ#loại duy nhất | 10600 / 20000 | 53% | 25 |
-| IPA·nghĩa·định nghĩa·ví dụ·CEFR | 10600 / 10600 | 100% | 20 |
-| collocation | 5064 / 20000 | 25% | 12 |
-| đồng nghĩa | 3182 / 20000 | 16% | 8 |
-| IPA Mỹ | 7062 / 20000 | 35% | 5 |
-| ảnh theo nghĩa | 8367 / 20000 | 42% | 15 |
-| C2 | 1305 / 1000 | 100% | 10 |
+| từ#loại duy nhất | 10615 / 20000 | 53% | 25 |
+| IPA·nghĩa·định nghĩa·ví dụ·CEFR | 10615 / 10615 | 100% | 20 |
+| collocation | 5065 / 20000 | 25% | 12 |
+| đồng nghĩa | 3185 / 20000 | 16% | 8 |
+| IPA Mỹ | 7071 / 20000 | 35% | 5 |
+| ảnh theo nghĩa | 8378 / 20000 | 42% | 15 |
+| C2 | 1319 / 1000 | 100% | 10 |
 | A1 | 871 / 1000 | 87% | 5 |
 
 ## Ngữ pháp
@@ -109,7 +109,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 |---|---|---|---|
 | mục tiêu LKF tự soạn | 585 / 600 | 98% | 25 |
 | ô kỹ năng × cấp đủ ≥ 15 | 36 / 36 | 100% | 15 |
-| nội dung có lo hợp lệ | 11980 / 11980 | 100% | 35 |
+| nội dung có lo hợp lệ | 11995 / 11995 | 100% | 35 |
 | mục tiêu đã có nội dung luyện | 197 / 600 | 33% | 25 |
 
 ## Dễ học – dễ nhớ
