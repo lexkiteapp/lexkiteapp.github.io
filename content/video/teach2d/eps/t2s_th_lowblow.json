@@ -12,7 +12,7 @@
   {
    "id": "h",
    "text": "He mentioned her old mistake!",
-   "pause": 1.25
+   "pause": 0.55
   },
   {
    "id": "k",
@@ -37,10 +37,6 @@
   }
  ],
  "expr": "shock",
- "pose": {
-  "clip": "surprise",
-  "after": "h"
- },
  "data": {
   "key": "low blow",
   "forms": [],
@@ -103,8 +99,8 @@
  "lang": "th",
  "est": {
   "words": 20,
-  "seconds": 11.5,
-  "wpm": 104
+  "seconds": 10.8,
+  "wpm": 111
  },
  "publish": {
   "title": "“low blow” แปลว่าอะไร?",

@@ -12,7 +12,7 @@
   {
    "id": "h",
    "text": "What should we cook tonight?",
-   "pause": 1.25
+   "pause": 0.55
   },
   {
    "id": "k",
@@ -37,10 +37,6 @@
   }
  ],
  "expr": "confused",
- "pose": {
-  "clip": "thinking",
-  "after": "h"
- },
  "data": {
   "key": "no clue",
   "forms": [],
@@ -86,8 +82,8 @@
  },
  "est": {
   "words": 20,
-  "seconds": 11.7,
-  "wpm": 102
+  "seconds": 11.0,
+  "wpm": 109
  },
  "publish": {
   "title": "What does \"no clue\" mean?",

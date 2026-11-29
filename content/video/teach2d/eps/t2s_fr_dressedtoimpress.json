@@ -12,7 +12,7 @@
   {
    "id": "h",
    "text": "Interview day. Suit and tie!",
-   "pause": 1.25
+   "pause": 0.55
   },
   {
    "id": "k",
@@ -37,10 +37,6 @@
   }
  ],
  "expr": "proud",
- "pose": {
-  "clip": "thumbs_up",
-  "after": "h"
- },
  "data": {
   "key": "dressed to impress",
   "forms": [
@@ -105,8 +101,8 @@
  "lang": "fr",
  "est": {
   "words": 21,
-  "seconds": 11.9,
-  "wpm": 106
+  "seconds": 11.2,
+  "wpm": 113
  },
  "publish": {
   "title": "Que veut dire « dressed… » ?",

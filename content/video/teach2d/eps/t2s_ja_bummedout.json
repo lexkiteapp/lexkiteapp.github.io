@@ -12,7 +12,7 @@
   {
    "id": "h",
    "text": "Trip canceled. Everyone is sad!",
-   "pause": 1.25
+   "pause": 0.55
   },
   {
    "id": "k",
@@ -37,10 +37,6 @@
   }
  ],
  "expr": "sad",
- "pose": {
-  "clip": "empathy",
-  "after": "h"
- },
  "data": {
   "key": "bummed out",
   "forms": [
@@ -105,8 +101,8 @@
  "lang": "ja",
  "est": {
   "words": 20,
-  "seconds": 11.5,
-  "wpm": 104
+  "seconds": 10.8,
+  "wpm": 111
  },
  "publish": {
   "title": "「bummed out」ってどういう意味？",

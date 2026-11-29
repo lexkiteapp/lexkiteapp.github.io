@@ -12,7 +12,7 @@
   {
    "id": "h",
    "text": "Who is the best ever?",
-   "pause": 1.25
+   "pause": 0.55
   },
   {
    "id": "k",
@@ -37,10 +37,6 @@
   }
  ],
  "expr": "proud",
- "pose": {
-  "clip": "thumbs_up",
-  "after": "h"
- },
  "data": {
   "key": "GOAT",
   "forms": [
@@ -88,8 +84,8 @@
  },
  "est": {
   "words": 20,
-  "seconds": 11.5,
-  "wpm": 104
+  "seconds": 10.8,
+  "wpm": 111
  },
  "publish": {
   "title": "What does \"GOAT\" mean?",

@@ -12,7 +12,7 @@
   {
    "id": "h",
    "text": "Surprise! Take out paper!",
-   "pause": 1.25
+   "pause": 0.55
   },
   {
    "id": "k",
@@ -37,10 +37,6 @@
   }
  ],
  "expr": "shock",
- "pose": {
-  "clip": "surprise",
-  "after": "h"
- },
  "data": {
   "key": "pop quiz",
   "forms": [],
@@ -86,8 +82,8 @@
  },
  "est": {
   "words": 21,
-  "seconds": 11.9,
-  "wpm": 106
+  "seconds": 11.2,
+  "wpm": 113
  },
  "publish": {
   "title": "What does \"pop quiz\" mean?",

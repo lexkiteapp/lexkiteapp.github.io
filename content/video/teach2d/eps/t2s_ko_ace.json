@@ -12,7 +12,7 @@
   {
    "id": "h",
    "text": "Test day. How did you do?",
-   "pause": 1.25
+   "pause": 0.55
   },
   {
    "id": "k",
@@ -37,10 +37,6 @@
   }
  ],
  "expr": "proud",
- "pose": {
-  "clip": "thumbs_up",
-  "after": "h"
- },
  "data": {
   "key": "ace",
   "forms": [],
@@ -103,8 +99,8 @@
  "lang": "ko",
  "est": {
   "words": 21,
-  "seconds": 11.9,
-  "wpm": 106
+  "seconds": 11.2,
+  "wpm": 113
  },
  "publish": {
   "title": "“ace” 무슨 뜻일까요?",

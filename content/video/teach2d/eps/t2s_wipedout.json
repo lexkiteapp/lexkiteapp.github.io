@@ -12,7 +12,7 @@
   {
    "id": "h",
    "text": "Movie tonight? I can't move!",
-   "pause": 1.25
+   "pause": 0.55
   },
   {
    "id": "k",
@@ -37,10 +37,6 @@
   }
  ],
  "expr": "sad",
- "pose": {
-  "clip": "empathy",
-  "after": "h"
- },
  "data": {
   "key": "wiped out",
   "forms": [
@@ -88,8 +84,8 @@
  },
  "est": {
   "words": 20,
-  "seconds": 11.7,
-  "wpm": 102
+  "seconds": 11.0,
+  "wpm": 109
  },
  "publish": {
   "title": "What does \"wiped out\" mean?",

@@ -12,7 +12,7 @@
   {
    "id": "h",
    "text": "Finals next week. Panic time!",
-   "pause": 1.25
+   "pause": 0.55
   },
   {
    "id": "k",
@@ -37,10 +37,6 @@
   }
  ],
  "expr": "panic",
- "pose": {
-  "clip": "concern",
-  "after": "h"
- },
  "data": {
   "key": "hit the books",
   "forms": [
@@ -105,8 +101,8 @@
  "lang": "ko",
  "est": {
   "words": 20,
-  "seconds": 11.7,
-  "wpm": 102
+  "seconds": 11.0,
+  "wpm": 109
  },
  "publish": {
   "title": "“hit the books” 무슨 뜻일까요?",

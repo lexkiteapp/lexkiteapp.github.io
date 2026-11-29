@@ -12,7 +12,7 @@
   {
    "id": "h",
    "text": "I love this band so much!",
-   "pause": 1.25
+   "pause": 0.55
   },
   {
    "id": "k",
@@ -37,10 +37,6 @@
   }
  ],
  "expr": "love",
- "pose": {
-  "clip": "clap",
-  "after": "h"
- },
  "data": {
   "key": "stan",
   "forms": [
@@ -88,8 +84,8 @@
  },
  "est": {
   "words": 20,
-  "seconds": 11.7,
-  "wpm": 102
+  "seconds": 11.0,
+  "wpm": 109
  },
  "publish": {
   "title": "What does \"stan\" mean?",
