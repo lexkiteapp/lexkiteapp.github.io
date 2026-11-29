@@ -376,15 +376,17 @@
   },
   "academic calendar#n": {
    "ex": "Check the academic calendar for registration and exam dates.",
-   "ps": "a girl points at a big wall grid of plain colored squares with green rows and one red row, beside a school building",
-   "sc": "a girl points at a big wall grid of plain colored squares with green rows and one red row, beside a school building",
-   "check": "Is a student looking at a plan of study periods and breaks shown in colored blocks?",
-   "cap": "a girl pointing at a wall grid of colored squares near a school",
-   "key": "a wall grid of green, red and blue squares; a girl pointing at it",
+   "ps": "a student points at three horizontal colored bars on a wall board representing school terms",
+   "sc": "a student points at three horizontal colored bars on a wall board representing school terms",
+   "check": "Is the person viewing a visual schedule of school periods?",
+   "cap": "a student looking at three colored bars that show term periods",
+   "key": "three colored bars on a board; the student's pointing hand",
    "who": 1,
-   "draw": 4,
+   "draw": 5,
    "v": "e6",
-   "by": "hand-written 2026-11-23"
+   "by": "openai/gpt-oss-120b",
+   "tries": 3,
+   "refix": 1
   },
   "academic integrity#n": {
    "ex": "All students sign a pledge of academic integrity at enrolment.",
@@ -17486,17 +17488,17 @@
   },
   "conditionally#adv": {
    "ex": "I will conditionally agree to the proposal.",
-   "ps": "a man shakes a woman's hand while holding up one finger, both looking thoughtful",
-   "sc": "a man shakes a woman's hand while holding up one finger, both looking thoughtful",
-   "check": "Is the agreement shown as dependent on a condition?",
-   "cap": "a man shakes hands while holding up one finger thoughtfully",
-   "key": "the man holding up one finger; the handshake",
-   "who": 2,
+   "ps": "a man shakes one hand while raising his other hand with an index finger pointed up, looking thoughtful",
+   "sc": "a man shakes one hand while raising his other hand with an index finger pointed up, looking thoughtful",
+   "check": "Is the person showing agreement but also a hesitant gesture that depends on a condition?",
+   "cap": "a man shaking one hand and raising a finger in a hesitant pose",
+   "key": "the hand shaking in agreement; the other hand raised with index finger",
+   "who": 1,
    "draw": 4,
    "v": "e6",
    "by": "openai/gpt-oss-120b",
    "tries": 3,
-   "refix": 1
+   "refix": 2
   },
   "conditioning#n": {
    "ex": "Through conditioning, the pigeons learned to peck a key to get food.",
@@ -19953,17 +19955,17 @@
   },
   "corporate income tax#n": {
    "ex": "The government lowered corporate income tax for startups.",
-   "ps": "a man in a suit with a briefcase gives a gold coin to a uniformed official",
-   "sc": "a man in a suit with a briefcase gives a gold coin to a uniformed official",
-   "check": "Is a business person giving money to a government official as a tax?",
-   "cap": "a company owner pays a coin to a tax collector",
-   "key": "a briefcase indicating a business; a gold coin being handed",
-   "who": 2,
+   "ps": "a man in a suit takes a bag of coins from a small office building",
+   "sc": "a man in a suit takes a bag of coins from a small office building",
+   "check": "Is a bag of money being taken from a company as a tax?",
+   "cap": "a tax collector receiving money from a company building",
+   "key": "man in suit holding a bag of coins; small office building from which the bag is taken",
+   "who": 1,
    "draw": 4,
    "v": "e6",
    "by": "openai/gpt-oss-120b",
    "tries": 3,
-   "refix": 1
+   "refix": 2
   },
   "corporate rate#n": {
    "ex": "Employees of our partner firms receive a corporate rate.",
@@ -20692,15 +20694,17 @@
   },
   "coupon#n": {
    "ex": "Use this coupon to get ten percent off.",
-   "ps": "a woman hands a small colored slip to a shop assistant and pays only a few coins for a full bag of groceries",
-   "sc": "a woman hands a small colored slip to a shop assistant and pays only a few coins for a full bag of groceries",
-   "check": "Is the woman paying very little for a lot of shopping thanks to a slip?",
-   "cap": "a woman giving a small slip to a clerk beside a full grocery bag",
-   "key": "a small colored slip handed over; only a few coins paid for a full bag",
+   "ps": "a woman hands a round red token with a green tick to a smiling cashier",
+   "sc": "a woman hands a round red token with a green tick to a smiling cashier",
+   "check": "Is there a token that gives a discount on a purchase?",
+   "cap": "a woman offering a red token with a green tick to a cashier",
+   "key": "a round red token with a green tick; the woman's hand offering it",
    "who": 2,
    "draw": 4,
    "v": "e6",
-   "by": "hand-written 2026-11-23"
+   "by": "openai/gpt-oss-120b",
+   "tries": 3,
+   "refix": 1
   },
   "courage#n": {
    "ex": "She had the courage to say it.",
@@ -24620,15 +24624,17 @@
   },
   "deny#v": {
    "ex": "He denied taking the money.",
-   "ps": "a woman points an accusing finger at a man who shakes his head with both palms held out",
-   "sc": "a woman points an accusing finger at a man who shakes his head with both palms held out",
-   "check": "Is a person firmly saying no to something he is accused of?",
-   "cap": "a woman pointing at a man who shakes his head and shows his palms",
-   "key": "a man shaking his head with both palms out; a woman pointing at him",
-   "who": 2,
-   "draw": 4,
+   "ps": "a man raises his hand with palm outward and shakes his head",
+   "sc": "a man raises his hand with palm outward and shakes his head",
+   "check": "Is the person clearly refusing or saying something is not true?",
+   "cap": "a man refusing with a raised palm and shaking head",
+   "key": "raised palm facing outward; head shaking side to side",
+   "who": 1,
+   "draw": 5,
    "v": "e6",
-   "by": "hand-written 2026-11-23"
+   "by": "openai/gpt-oss-120b",
+   "tries": 3,
+   "refix": 2
   },
   "depart#v": {
    "ex": "The train departs from platform three at 8:15.",
@@ -26287,15 +26293,17 @@
   },
   "dining hall#n": {
    "ex": "Your meal card works in any dining hall on campus.",
-   "ps": "two young people carry trays of food toward a long table in a huge hall filled with many long tables",
-   "sc": "two young people carry trays of food toward a long table in a huge hall filled with many long tables",
-   "check": "Is this a very big room where many students sit to eat together?",
-   "cap": "two young people with trays in a huge room of long tables",
-   "key": "a huge hall of many long tables; trays of food carried",
-   "who": 2,
+   "ps": "a large bright room with long wooden tables and a serving counter holding a big steaming tray of food",
+   "sc": "a large bright room with long wooden tables and a serving counter holding a big steaming tray of food",
+   "check": "Is the scene a big room with tables and a food tray for many people to eat?",
+   "cap": "a bright room filled with long tables and a food tray",
+   "key": "long wooden tables in a big room; a serving counter with a steaming food tray",
+   "who": 0,
    "draw": 4,
    "v": "e6",
-   "by": "hand-written 2026-11-23"
+   "by": "openai/gpt-oss-120b",
+   "tries": 3,
+   "refix": 1
   },
   "dip#n": {
    "ex": "There was a slight dip in visitor numbers in 2015, followed by a recovery.",
@@ -29804,15 +29812,17 @@
   },
   "edit access#n": {
    "ex": "Could you give me edit access to the spreadsheet?",
-   "ps": "a woman holds out a pencil to a man at a desk where a blank sheet carries a small open padlock",
-   "sc": "a woman holds out a pencil to a man at a desk where a blank sheet carries a small open padlock",
-   "check": "Is the man being allowed to make changes to the page, shown by an unlocked padlock?",
-   "cap": "a woman offering a pencil to a man beside a sheet with an open padlock",
-   "key": "a small open padlock on a blank sheet; a pencil held out",
+   "ps": "a woman hands a big green tick mark on a blank sheet to a man",
+   "sc": "a woman hands a big green tick mark on a blank sheet to a man",
+   "check": "Do the two people show one giving permission to change something?",
+   "cap": "a woman giving a marked sheet to a man",
+   "key": "a big green tick mark on a blank sheet; the woman's hand giving the sheet to the man",
    "who": 2,
    "draw": 4,
    "v": "e6",
-   "by": "hand-written 2026-11-23"
+   "by": "openai/gpt-oss-120b",
+   "tries": 3,
+   "refix": 2
   },
   "edit#v": {
    "ex": "I need to edit my essay before I submit it.",
@@ -30660,15 +30670,17 @@
   },
   "embassy#n": {
    "ex": "You should apply for your business visa at the embassy.",
-   "ps": "a woman with a small suitcase stands at a tall iron gate before a grand white columned building",
-   "sc": "a woman with a small suitcase stands at a tall iron gate before a grand white columned building",
-   "check": "Is the woman at the entrance of a big official building of a foreign country?",
-   "cap": "a woman with a suitcase at a gate of a grand columned building",
-   "key": "tall iron gate; grand white building with columns",
-   "who": 2,
-   "draw": 4,
+   "ps": "a large stone building with tall columns and a wide central doorway",
+   "sc": "a large stone building with tall columns and a wide central doorway",
+   "check": "Is there a large stone building with tall columns serving as a foreign office?",
+   "cap": "a grand stone building with tall columns and a wide entrance",
+   "key": "tall columns on a large stone building; a wide central doorway",
+   "who": 0,
+   "draw": 5,
    "v": "e6",
-   "by": "hand-written 2026-11-23"
+   "by": "openai/gpt-oss-120b",
+   "tries": 3,
+   "refix": 2
   },
   "embed#v": {
    "ex": "You can embed the video in your presentation.",
@@ -31797,15 +31809,17 @@
   },
   "enrich#v": {
    "ex": "Reading widely in English can enrich your vocabulary and improve your writing.",
-   "ps": "a woman spreads dark soft compost from a bucket around a small green plant growing in pale dry soil",
-   "sc": "a woman spreads dark soft compost from a bucket around a small green plant growing in pale dry soil",
-   "check": "Is a person adding dark nutrient-rich material to soil to make it better for a plant?",
-   "cap": "a woman putting dark soil from a bucket around a small plant",
-   "key": "a bucket of dark compost being spread; a small green plant in pale soil",
+   "ps": "a woman sprinkling golden powder onto a plain white soup bowl, brightening it",
+   "sc": "a woman sprinkling golden powder onto a plain white soup bowl, brightening it",
+   "check": "Is a person adding a bright ingredient to improve the soup?",
+   "cap": "a woman adding golden dust to a simple soup",
+   "key": "a woman sprinkling golden powder; the plain white soup becoming brighter",
    "who": 1,
-   "draw": 4,
+   "draw": 5,
    "v": "e6",
-   "by": "hand-written 2026-11-23"
+   "by": "openai/gpt-oss-120b",
+   "tries": 3,
+   "refix": 1
   },
   "enrichment#n": {
    "ex": "The talk was a great enrichment for all.",
@@ -32064,17 +32078,17 @@
   },
   "entrance exam#n": {
    "ex": "Thousands of students sat the entrance exam for the gifted school.",
-   "ps": "a student sits at a desk with a blank sheet, a stern proctor watches from behind",
-   "sc": "a student sits at a desk with a blank sheet, a stern proctor watches from behind",
-   "check": "Is the student taking a serious test on a blank sheet while being watched?",
-   "cap": "a student writing on a blank sheet under a watchful proctor",
-   "key": "a blank sheet on the desk; the proctor observing the student",
-   "who": 2,
-   "draw": 5,
+   "ps": "a student sits at a desk with blank sheets, holding a large golden key near a big closed door",
+   "sc": "a student sits at a desk with blank sheets, holding a large golden key near a big closed door",
+   "check": "Is the student holding a key in front of a closed door after taking papers?",
+   "cap": "a student with papers and a key by a closed door",
+   "key": "the large golden key; the stack of blank sheets",
+   "who": 1,
+   "draw": 4,
    "v": "e6",
    "by": "openai/gpt-oss-120b",
    "tries": 3,
-   "refix": 1
+   "refix": 2
   },
   "entrance#n": {
    "ex": "Meet me at the main entrance of the museum.",
@@ -33511,15 +33525,17 @@
   },
   "excess#n": {
    "ex": "Cut off any excess paper.",
-   "ps": "a tall red cup is so full that water runs over the rim and forms a puddle on the table",
-   "sc": "a tall red cup is so full that water runs over the rim and forms a puddle on the table",
-   "check": "Is a container too full, with extra water spilling over its edge?",
-   "cap": "a tall red cup with liquid running down onto a table",
-   "key": "water spilling over the rim; a puddle on the table",
+   "ps": "a kitchen counter with a tall stack of plates, one plate jutting out above the rest",
+   "sc": "a kitchen counter with a tall stack of plates, one plate jutting out above the rest",
+   "check": "Is there a pile of plates where one clearly exceeds the rest?",
+   "cap": "a tall stack of plates with one extra plate",
+   "key": "a tall stack of plates; an extra plate protruding above the rest",
    "who": 0,
-   "draw": 4,
+   "draw": 5,
    "v": "e6",
-   "by": "hand-written 2026-11-23"
+   "by": "openai/gpt-oss-120b",
+   "tries": 3,
+   "refix": 2
   },
   "excessive#adj": {
    "ex": "Excessive overtime can lower employee productivity over the long term.",
@@ -36470,17 +36486,17 @@
   },
   "fiscal year#n": {
    "ex": "Our fiscal year begins on the first of April.",
-   "ps": "a man holds an open ledger with twelve thick blank pages, turning the first page",
-   "sc": "a man holds an open ledger with twelve thick blank pages, turning the first page",
-   "check": "Is the person beginning a twelve‑month accounting period?",
-   "cap": "a man opening the first page of a twelve‑page ledger",
-   "key": "a ledger with twelve thick blank pages; the first page being turned",
+   "ps": "an accountant holds a blank sheet with twelve circles while standing in an office",
+   "sc": "an accountant holds a blank sheet with twelve circles while standing in an office",
+   "check": "Is the person looking at a sheet showing twelve month symbols?",
+   "cap": "an accountant examining a sheet marked with twelve circles",
+   "key": "a blank sheet with twelve circles; a person in an office holding the sheet",
    "who": 1,
    "draw": 4,
    "v": "e6",
    "by": "openai/gpt-oss-120b",
    "tries": 3,
-   "refix": 1
+   "refix": 2
   },
   "fiscal#adj": {
    "ex": "The government must adopt a responsible fiscal policy to reduce its debt.",
@@ -37037,17 +37053,17 @@
   },
   "flywheel#n": {
    "ex": "Flywheels store energy in a spinning mass.",
-   "ps": "a large metal wheel with spokes rotates on an axle attached to a motor, showing motion",
-   "sc": "a large metal wheel with spokes rotates on an axle attached to a motor, showing motion",
-   "check": "Is there a big metal wheel on an axle that appears to be rotating?",
-   "cap": "a heavy metal wheel turning on an axle beside a motor",
-   "key": "a large metal wheel with spokes; a motor attached to the wheel",
-   "who": 0,
-   "draw": 5,
+   "ps": "a large metal wheel with thick spokes is turned by a hand on a crank, showing motion",
+   "sc": "a large metal wheel with thick spokes is turned by a hand on a crank, showing motion",
+   "check": "Is a big wheel being turned to store energy?",
+   "cap": "a heavy wheel being spun by a hand on a crank",
+   "key": "large metal wheel with thick spokes; hand turning the wheel on a crank",
+   "who": 1,
+   "draw": 4,
    "v": "e6",
    "by": "openai/gpt-oss-120b",
    "tries": 3,
-   "refix": 1
+   "refix": 2
   },
   "fob#n": {
    "ex": "We quote all prices FOB Hai Phong port.",
@@ -37752,15 +37768,17 @@
   },
   "fortuitous#adj": {
    "ex": "Their meeting at the airport was entirely fortuitous.",
-   "ps": "a woman and a man at an airport gate spot each other and wave with big surprised smiles, each with one rolling suitcase",
-   "sc": "a woman and a man at an airport gate spot each other and wave with big surprised smiles, each with one rolling suitcase",
-   "check": "Are two people delighted to have met unexpectedly?",
-   "cap": "two travelers waving with surprised smiles at an airport gate",
-   "key": "two surprised smiling faces; each pulling a rolling suitcase",
-   "who": 2,
-   "draw": 4,
+   "ps": "a man walks and steps on a bright four‑leaf clover, smiling in surprise",
+   "sc": "a man walks and steps on a bright four‑leaf clover, smiling in surprise",
+   "check": "Did the person unexpectedly find a lucky four‑leaf clover?",
+   "cap": "a man stepping on a four‑leaf clover, surprised",
+   "key": "a man stepping on a four‑leaf clover; a surprised happy face",
+   "who": 1,
+   "draw": 5,
    "v": "e6",
-   "by": "hand-written 2026-11-23"
+   "by": "openai/gpt-oss-120b",
+   "tries": 3,
+   "refix": 1
   },
   "fortunate#adj": {
    "ex": "We were fortunate to have good weather.",
@@ -40672,15 +40690,17 @@
   },
   "grandson#n": {
    "ex": "How old is your grandson?",
-   "ps": "a gray-haired woman hugs a young boy tightly and they both smile",
-   "sc": "a gray-haired woman hugs a young boy tightly and they both smile",
-   "check": "Is an elderly relative cuddling a young boy of her own family?",
-   "cap": "a gray-haired woman hugging a smiling young boy",
-   "key": "a gray-haired woman hugging; a young boy smiling",
+   "ps": "an elderly woman hugs a small boy with a gentle smile",
+   "sc": "an elderly woman hugs a small boy with a gentle smile",
+   "check": "Is the older woman holding a young boy who is her child's son?",
+   "cap": "an elderly woman hugging a small boy",
+   "key": "elderly woman's arms around a small boy; the boy's childlike size",
    "who": 2,
-   "draw": 4,
+   "draw": 5,
    "v": "e6",
-   "by": "hand-written 2026-11-23"
+   "by": "openai/gpt-oss-120b",
+   "tries": 3,
+   "refix": 1
   },
   "grandstand#n": {
    "ex": "A new grandstand was built.",
@@ -41603,15 +41623,17 @@
   },
   "haggle#v": {
    "ex": "Do you know how to haggle?",
-   "ps": "a woman holds up two fingers and shakes her head at a market seller holding up four, a clay pot between them",
-   "sc": "a woman holds up two fingers and shakes her head at a market seller holding up four, a clay pot between them",
-   "check": "Are a buyer and a seller bargaining over what a pot should cost?",
-   "cap": "a woman and a seller arguing with fingers up over a clay pot",
-   "key": "buyer shaking her head with two fingers up; seller with four fingers up",
+   "ps": "a man and a woman each hold a blank sheet, one with a red cross, the other with a green tick",
+   "sc": "a man and a woman each hold a blank sheet, one with a red cross, the other with a green tick",
+   "check": "Are the two people negotiating over a price?",
+   "cap": "two people holding opposite marked sheets while bargaining",
+   "key": "a blank sheet with a red cross; a blank sheet with a green tick",
    "who": 2,
-   "draw": 4,
+   "draw": 5,
    "v": "e6",
-   "by": "hand-written 2026-11-23"
+   "by": "openai/gpt-oss-120b",
+   "tries": 3,
+   "refix": 2
   },
   "hail#v": {
    "ex": "It has started to hail.",
@@ -45369,17 +45391,17 @@
   },
   "import duty#n": {
    "ex": "Thanks to the trade agreement, import duty on wine fell to zero.",
-   "ps": "a customs officer in uniform examines a cardboard box while a small pile of coins sits on the box",
-   "sc": "a customs officer in uniform examines a cardboard box while a small pile of coins sits on the box",
-   "check": "Is the customs officer handling a box that has a tax shown by coins on it?",
-   "cap": "a customs officer inspecting a box with coins",
-   "key": "the customs officer inspecting the box; the pile of coins on the box",
-   "who": 1,
+   "ps": "customs officer holds a big coin as a truck driver hands it beside a loaded truck",
+   "sc": "customs officer holds a big coin as a truck driver hands it beside a loaded truck",
+   "check": "Is the officer collecting money for goods entering the country?",
+   "cap": "a customs officer takes a large coin from a truck driver beside a cargo truck",
+   "key": "the big coin being exchanged between officer and driver; the loaded truck indicating imported goods",
+   "who": 2,
    "draw": 4,
    "v": "e6",
    "by": "openai/gpt-oss-120b",
    "tries": 3,
-   "refix": 1
+   "refix": 2
   },
   "import#n": {
    "ex": "Imports of industrial machinery increased by twenty percent last year.",
@@ -47385,17 +47407,17 @@
   },
   "initial public offering#n": {
    "ex": "The initial public offering raised two hundred million dollars.",
-   "ps": "a man at a podium opens a big transparent box spilling many gold coins to a woman",
-   "sc": "a man at a podium opens a big transparent box spilling many gold coins to a woman",
-   "check": "Is the person offering many gold coins from a box to a woman for the first time?",
-   "cap": "a man opening a box spilling gold coins to a woman",
-   "key": "a man opening a big transparent box spilling gold coins; a woman watching the coins",
+   "ps": "a businessperson hands a bag of coins to a customer",
+   "sc": "a businessperson hands a bag of coins to a customer",
+   "check": "Is a person giving a bag of coins to another person as a first public sale?",
+   "cap": "a person giving a bag of coins to another",
+   "key": "businessperson holding a bag of coins; hand passing bag to another",
    "who": 2,
-   "draw": 4,
+   "draw": 5,
    "v": "e6",
    "by": "openai/gpt-oss-120b",
    "tries": 3,
-   "refix": 1
+   "refix": 2
   },
   "initial#adj": {
    "ex": "My initial reaction was surprise.",
@@ -51582,15 +51604,17 @@
   },
   "layaway#n": {
    "ex": "She bought the sofa on layaway and paid for it over three months.",
-   "ps": "a woman drops one coin into a jar beside a big sofa wrapped in a red ribbon, with a green tick",
-   "sc": "a woman drops one coin into a jar beside a big sofa wrapped in a red ribbon, with a green tick",
-   "check": "Is the sofa being kept for her while she pays a little at a time?",
-   "cap": "a woman putting a coin in a jar next to a ribboned sofa",
-   "key": "one coin dropping into a jar; sofa wrapped in a red ribbon",
-   "who": 1,
-   "draw": 4,
+   "ps": "a woman hands several coins to a clerk who holds a sofa behind a counter",
+   "sc": "a woman hands several coins to a clerk who holds a sofa behind a counter",
+   "check": "Is the store keeping the sofa while the buyer pays with coins?",
+   "cap": "a buyer giving coins while the shopkeeper holds a sofa",
+   "key": "a woman giving coins; the clerk holding a sofa",
+   "who": 2,
+   "draw": 5,
    "v": "e6",
-   "by": "hand-written 2026-11-23"
+   "by": "openai/gpt-oss-120b",
+   "tries": 3,
+   "refix": 1
   },
   "layer#n": {
    "ex": "Wear several layers of clothing in the mountains.",
@@ -55059,17 +55083,17 @@
   },
   "market research#n": {
    "ex": "Market research showed strong demand for healthy snacks.",
-   "ps": "a man with a large magnifying glass looks at a person holding a snack bag",
-   "sc": "a man with a large magnifying glass looks at a person holding a snack bag",
-   "check": "Is the person using a magnifying glass to learn about the snack?",
-   "cap": "a man inspecting snack bags with a magnifying glass",
-   "key": "a large magnifying glass held by the man; the other person holding a snack bag",
+   "ps": "a woman holds a large magnifying glass over a pile of assorted product boxes while a man watches",
+   "sc": "a woman holds a large magnifying glass over a pile of assorted product boxes while a man watches",
+   "check": "Are the people gathering information about products and customers?",
+   "cap": "a woman examines assorted product boxes with a big magnifying glass",
+   "key": "a large magnifying glass over assorted product boxes; a man watching the examination",
    "who": 2,
    "draw": 4,
    "v": "e6",
    "by": "openai/gpt-oss-120b",
    "tries": 3,
-   "refix": 1
+   "refix": 2
   },
   "market segmentation#n": {
    "skip": "requires abstract grouping of customers, difficult without symbols",
@@ -55203,15 +55227,17 @@
   },
   "mascot#n": {
    "ex": "I really like their mascot.",
-   "ps": "a person in a big fluffy bear costume waves with a smiling face while a boy hugs its leg",
-   "sc": "a person in a big fluffy bear costume waves with a smiling face while a boy hugs its leg",
-   "check": "Is a costumed character cheering up a young fan?",
-   "cap": "a big fluffy bear costume waving at a hugging boy",
-   "key": "a big fluffy bear costume; a boy hugging its leg",
-   "who": 2,
+   "ps": "a large fluffy bear costume with a big pom‑pom stands on a green field",
+   "sc": "a large fluffy bear costume with a big pom‑pom stands on a green field",
+   "check": "Is there an animal costume used as a symbol for a group?",
+   "cap": "a big bear costume holding a pom‑pom on a field",
+   "key": "large fluffy bear costume; big pom‑pom held in front",
+   "who": 0,
    "draw": 4,
    "v": "e6",
-   "by": "hand-written 2026-11-23"
+   "by": "openai/gpt-oss-120b",
+   "tries": 3,
+   "refix": 2
   },
   "mask#n": {
    "ex": "Workers must wear masks in the paint area.",
@@ -58221,16 +58247,17 @@
   },
   "monocyte#n": {
    "ex": "The monocytes in turn are formed from stem cells in the bone marrow.",
-   "ps": "a large pale round cell with a single kidney‑shaped dark nucleus floating in clear fluid",
-   "sc": "a large pale round cell with a single kidney‑shaped dark nucleus floating in clear fluid",
-   "check": "Is there a white blood cell with a single kidney‑shaped nucleus?",
-   "cap": "a single white blood cell with a distinctive nucleus in fluid",
-   "key": "a pale round cell; a kidney‑shaped dark nucleus inside the cell",
+   "ps": "a large pale round cell with a big kidney-shaped nucleus floating in clear fluid",
+   "sc": "a large pale round cell with a big kidney-shaped nucleus floating in clear fluid",
+   "check": "Is there a large white blood cell with a kidney-shaped nucleus that can become a bigger immune cell?",
+   "cap": "a single pale cell with a distinctive kidney-shaped nucleus",
+   "key": "large pale round cell with a kidney-shaped nucleus; the cell floating in clear fluid",
    "who": 0,
-   "draw": 5,
+   "draw": 4,
    "v": "e6",
    "by": "openai/gpt-oss-120b",
-   "tries": 3
+   "tries": 3,
+   "refix": 1
   },
   "monopolist#n": {
    "ex": "A monopolist is a sole firm in an industry.",
@@ -58283,15 +58310,17 @@
   },
   "monotony#n": {
    "ex": "Art breaks the monotony of our life.",
-   "ps": "a man sits beside a belt carrying a long line of identical gray boxes, doing one task with a flat bored face",
-   "sc": "a man sits beside a belt carrying a long line of identical gray boxes, doing one task with a flat bored face",
-   "check": "Is the man doing the same dull thing again and again with a bored face?",
-   "cap": "a bored man beside a belt of identical gray boxes",
-   "key": "long line of identical gray boxes; flat bored face",
+   "ps": "a woman sits at a plain desk surrounded by many identical gray boxes, yawning with a bored expression",
+   "sc": "a woman sits at a plain desk surrounded by many identical gray boxes, yawning with a bored expression",
+   "check": "Is the person looking bored while surrounded by many identical items?",
+   "cap": "a woman yawning at a desk full of gray boxes",
+   "key": "many identical gray boxes; a yawning bored expression",
    "who": 1,
-   "draw": 4,
+   "draw": 5,
    "v": "e6",
-   "by": "hand-written 2026-11-23"
+   "by": "openai/gpt-oss-120b",
+   "tries": 3,
+   "refix": 2
   },
   "month#n": {
    "skip": "cannot depict a monthly time period without calendar symbols or numbers",
@@ -58933,17 +58962,17 @@
   },
   "musicological#adj": {
    "ex": "The society also promotes musicological research in dialogue with other disciplines.",
-   "ps": "a woman with a magnifying glass examines a violin, while a man holds a guitar casually",
-   "sc": "a woman with a magnifying glass examines a violin, while a man holds a guitar casually",
-   "check": "Is a person closely examining a violin as if studying music?",
-   "cap": "a woman inspecting a violin with a magnifying glass beside a man with a guitar",
-   "key": "woman examining a violin with a magnifying glass; man holding a guitar",
-   "who": 2,
+   "ps": "a woman holds a violin and examines it closely with a magnifying glass",
+   "sc": "a woman holds a violin and examines it closely with a magnifying glass",
+   "check": "Is the person examining a musical instrument closely as if researching it?",
+   "cap": "a woman studies a violin closely with a magnifying glass",
+   "key": "woman holding a violin; magnifying glass over the violin",
+   "who": 1,
    "draw": 4,
    "v": "e6",
    "by": "openai/gpt-oss-120b",
    "tries": 3,
-   "refix": 1
+   "refix": 2
   },
   "musicologist#n": {
    "ex": "Musicologists study all kinds of music.",
@@ -62450,17 +62479,17 @@
   },
   "operational#adj": {
    "ex": "The new factory will be operational by June.",
-   "ps": "a large factory machine with spinning gears, a green power light on, and steam",
-   "sc": "a large factory machine with spinning gears, a green power light on, and steam",
-   "check": "Is the machine turned on and moving?",
-   "cap": "a factory machine with moving gears and a lit power light",
-   "key": "spinning gears on the machine; a green power indicator light",
+   "ps": "two factory machines side by side, left one glows green and its gear turns, right one is dark and still",
+   "sc": "two factory machines side by side, left one glows green and its gear turns, right one is dark and still",
+   "check": "Is the left machine shown as running and in use?",
+   "cap": "a working factory machine beside an idle one",
+   "key": "green glowing indicator on left machine; gear turning on left machine",
    "who": 0,
-   "draw": 5,
+   "draw": 4,
    "v": "e6",
    "by": "openai/gpt-oss-120b",
    "tries": 3,
-   "refix": 1
+   "refix": 2
   },
   "operative#adj": {
    "ex": "The new safety rules become operative at all of our sites next month.",
@@ -68484,15 +68513,17 @@
   },
   "poaching#n": {
    "ex": "Poaching for ivory has caused a dramatic fall in elephant numbers.",
-   "ps": "a man in a dark hood tiptoes through tall grass dragging a big sack while a baby elephant watches sadly",
-   "sc": "a man in a dark hood tiptoes through tall grass dragging a big sack while a baby elephant watches sadly",
-   "check": "Is a thief sneaking away with something from a wild animal?",
-   "cap": "a hooded man sneaking through grass beside a sad baby elephant",
-   "key": "dark-hooded man tiptoeing with a big sack; baby elephant with sad eyes",
+   "ps": "a man crouches near a large elephant, holding a net open, looking secretive",
+   "sc": "a man crouches near a large elephant, holding a net open, looking secretive",
+   "check": "Is the person secretly trying to catch the elephant with a net?",
+   "cap": "a man sneaking with an open net near a large elephant",
+   "key": "the man holding an open net; the large elephant nearby",
    "who": 1,
-   "draw": 4,
+   "draw": 5,
    "v": "e6",
-   "by": "hand-written 2026-11-23"
+   "by": "openai/gpt-oss-120b",
+   "tries": 3,
+   "refix": 2
   },
   "podium#n": {
    "ex": "The chairperson is standing at the podium with a microphone.",
@@ -69883,8 +69914,8 @@
    "refix": 1
   },
   "preeclampsia#n": {
-   "e4bad": 1,
-   "badAt": "2026-11-28T07:35:55.142Z"
+   "e4bad": 2,
+   "badAt": "2026-11-29T04:02:21.590Z"
   },
   "prefer#v": {
    "ex": "I prefer tea to coffee.",
@@ -70331,15 +70362,17 @@
   },
   "presumption of innocence#n": {
    "ex": "The presumption of innocence is a basic right of the accused.",
-   "ps": "a judge in a black robe raises an open palm toward a calm man before the bench, balanced scales on the table",
-   "sc": "a judge in a black robe raises an open palm toward a calm man before the bench, balanced scales on the table",
-   "check": "Is the man being treated as blameless until shown otherwise?",
-   "cap": "a judge with a raised palm and a calm man beside balanced scales",
-   "key": "a judge with a raised open palm; balanced scales and a calm man",
+   "ps": "a judge holds balanced scales while a defendant stands free with a calm face",
+   "sc": "a judge holds balanced scales while a defendant stands free with a calm face",
+   "check": "Is the defendant being treated as not guilty while the judge holds balanced scales?",
+   "cap": "a judge holding scales while a defendant stands calmly",
+   "key": "a judge holding balanced scales; a defendant standing free",
    "who": 2,
-   "draw": 4,
+   "draw": 5,
    "v": "e6",
-   "by": "hand-written 2026-11-23"
+   "by": "openai/gpt-oss-120b",
+   "tries": 3,
+   "refix": 1
   },
   "presupposition#n": {
    "ex": "The interpretation of reality depends on our presuppositions.",
@@ -79880,15 +79913,17 @@
   },
   "rude#adj": {
    "ex": "People here are so rude.",
-   "ps": "a man leans back with muddy boots up on a dining table while a woman holding a teapot frowns at him",
-   "sc": "a man leans back with muddy boots up on a dining table while a woman holding a teapot frowns at him",
-   "check": "Is the man acting without manners and upsetting the woman?",
-   "cap": "a man with boots on a table and a frowning woman with a teapot",
-   "key": "muddy boots on the table; woman frowning with a teapot",
+   "ps": "a scowling man with crossed arms stands beside a smiling woman with open hands",
+   "sc": "a scowling man with crossed arms stands beside a smiling woman with open hands",
+   "check": "Is the scowling person behaving impolitely?",
+   "cap": "a scowling man beside a smiling woman with open hands",
+   "key": "a scowling face with crossed arms; a gentle smile with open hands",
    "who": 2,
-   "draw": 5,
+   "draw": 4,
    "v": "e6",
-   "by": "hand-written 2026-11-23"
+   "by": "openai/gpt-oss-120b",
+   "tries": 3,
+   "refix": 2
   },
   "rugby#n": {
    "ex": "He is good at rugby.",
@@ -85271,15 +85306,17 @@
   },
   "source code#n": {
    "ex": "Developers must review the source code before each release.",
-   "ps": "a woman types on a laptop seen from behind while a small gray robot waits beside her",
-   "sc": "a woman types on a laptop seen from behind while a small gray robot waits beside her",
-   "check": "Is a person giving a computer instructions to run a robot?",
-   "cap": "a woman typing at a laptop with a robot next to her",
-   "key": "a woman typing at a desk; a small gray robot waiting beside her",
-   "who": 1,
-   "draw": 4,
+   "ps": "a man types on a keyboard while a small robot watches him, both focused",
+   "sc": "a man types on a keyboard while a small robot watches him, both focused",
+   "check": "Is the person creating instructions for the robot?",
+   "cap": "a programmer typing while a robot watches attentively",
+   "key": "the man typing on a keyboard; the robot watching attentively",
+   "who": 2,
+   "draw": 5,
    "v": "e6",
-   "by": "hand-written 2026-11-23"
+   "by": "openai/gpt-oss-120b",
+   "tries": 3,
+   "refix": 2
   },
   "source#n": {
    "ex": "The river is the main source of water for the town.",
@@ -89387,17 +89424,17 @@
   },
   "surgery#n": {
    "ex": "He needs surgery on his knee.",
-   "ps": "a doctor in green scrubs leans over a patient on a blue operating table, holding a large scalpel",
-   "sc": "a doctor in green scrubs leans over a patient on a blue operating table, holding a large scalpel",
-   "check": "Is the doctor cutting into the patient during a medical operation?",
-   "cap": "a doctor performing an operation on a patient",
-   "key": "doctor holding a large scalpel over the patient; patient lying on an operating table with an open chest",
+   "ps": "a doctor in green scrubs holds a large silver scalpel over a patient lying on an operating table",
+   "sc": "a doctor in green scrubs holds a large silver scalpel over a patient lying on an operating table",
+   "check": "Is a medical professional holding a cutting tool over a person on a table?",
+   "cap": "a doctor with a scalpel over a patient on a table",
+   "key": "the silver scalpel; the patient on the operating table",
    "who": 2,
    "draw": 5,
    "v": "e6",
    "by": "openai/gpt-oss-120b",
    "tries": 3,
-   "refix": 1
+   "refix": 2
   },
   "surgical#adj": {
    "ex": "The patient needed surgical treatment after the accident.",
@@ -93539,15 +93576,17 @@
   },
   "trade-off#n": {
    "ex": "There is a trade-off between speed and accuracy in this test.",
-   "ps": "a woman holds a cake slice in one hand and an apple in the other, looking puzzled",
-   "sc": "a woman holds a cake slice in one hand and an apple in the other, looking puzzled",
-   "check": "Is the woman choosing between two things, able to take only one?",
-   "cap": "a woman looking at a cake slice and an apple in her hands",
-   "key": "a cake slice in one hand; an apple in the other hand",
-   "who": 1,
-   "draw": 4,
+   "ps": "a scale with a running shoe on one pan and a bullseye target on the other, tipped toward the shoe",
+   "sc": "a scale with a running shoe on one pan and a bullseye target on the other, tipped toward the shoe",
+   "check": "Is there a scale with two different objects on its pans showing one side higher than the other?",
+   "cap": "a scale balancing a shoe and a target, tipped to one side",
+   "key": "a scale with a running shoe on one pan; a bullseye target on the other pan",
+   "who": 0,
+   "draw": 5,
    "v": "e6",
-   "by": "hand-written 2026-11-23"
+   "by": "openai/gpt-oss-120b",
+   "tries": 3,
+   "refix": 2
   },
   "trademark#n": {
    "ex": "The company's logo is a registered trademark in many countries.",
@@ -97993,17 +98032,17 @@
   },
   "verdict#n": {
    "ex": "The court will deliver its verdict on Friday.",
-   "ps": "a judge in a black robe raises a wooden gavel above a block while a defendant looks anxious",
-   "sc": "a judge in a black robe raises a wooden gavel above a block while a defendant looks anxious",
-   "check": "Is a judge about to announce a decision on someone's guilt?",
-   "cap": "a judge raises a gavel while a defendant looks anxious",
-   "key": "a raised gavel about to strike a block; the defendant's worried face",
+   "ps": "a judge in robes raises a wooden gavel while a man in a suit looks relieved",
+   "sc": "a judge in robes raises a wooden gavel while a man in a suit looks relieved",
+   "check": "Have the two people just decided the outcome of a court case?",
+   "cap": "a judge delivering a decision to a defendant",
+   "key": "judge raising a wooden gavel; defendant looking relieved",
    "who": 2,
-   "draw": 5,
+   "draw": 4,
    "v": "e6",
    "by": "openai/gpt-oss-120b",
    "tries": 3,
-   "refix": 1
+   "refix": 2
   },
   "verify#v": {
    "ex": "Other scientists have not yet been able to verify these results.",
@@ -99538,15 +99577,17 @@
   },
   "wave#v": {
    "ex": "I waved back at him.",
-   "ps": "a man on a pier raises one arm high and swings his open hand at a small distant boat",
-   "sc": "a man on a pier raises one arm high and swings his open hand at a small distant boat",
-   "check": "Is a person swinging his raised hand to greet or say goodbye?",
-   "cap": "a man on a pier with a raised arm and a faraway boat",
-   "key": "a man's raised open hand swinging; a small distant boat",
+   "ps": "a man lifts his right hand, palm open, moving it side to side in greeting",
+   "sc": "a man lifts his right hand, palm open, moving it side to side in greeting",
+   "check": "Is the person moving his hand back and forth to greet?",
+   "cap": "a smiling man greeting by moving his hand",
+   "key": "the man's right hand moving side to side; the open palm",
    "who": 1,
-   "draw": 4,
+   "draw": 5,
    "v": "e6",
-   "by": "hand-written 2026-11-23"
+   "by": "openai/gpt-oss-120b",
+   "tries": 3,
+   "refix": 2
   },
   "wavelength#n": {
    "ex": "Plants absorb red and blue light but reflect green wavelengths.",
