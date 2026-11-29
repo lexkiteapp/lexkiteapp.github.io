@@ -485,6 +485,7 @@ T['react'] = react; SERIES['react'] = 'Say it like a native'   # 9:16 reaction-c
 
 # ---------------- slang: "Slang Card" 7-12 s reels (content/say-native/slang.json, docs/SAY-NATIVE.md "Slang Card") ----------------
 SLANG_SOFT = 11.5
+SLANG_HOOK_SPEED = 1.4
 SLANG_F, SLANG_SPEED, SLANG_WORDS, SLANG_SECS = f'{ROOT}/content/say-native/slang.json', 1.1, (10, 24), (7.0, 12.0)   # owner 22/11: 7-12 s vertical, ≤ 150 wpm (silences included)
 _SX = None
 
@@ -533,7 +534,8 @@ def slang(p):   # Slang Card: hook + STRONG expression (drawn face or approved p
     said = it['key'][0].upper() + it['key'][1:]
     def secs(ls): return sum(len(words(l['text'])) for l in ls) / (2.55 * SLANG_SPEED) + sum(l['pause'] for l in ls)   # = make()'s estimate
     for pose_ok in ((True, False) if g else (False,)):   # the approved pose image needs a long reaction silence; when the card would pass 12 s the drawn face carries the expression alone
-        lines = [L('h', it['hook'], 1.25 if pose_ok else 0.55),                   # the reaction silence: a pose gesture needs a voiced gap >= rig_plan LONG (1.2 s) to split the speak blocks; a drawn face just holds (T.expr)
+        lines = [L('h', it['hook'], 1.25 if pose_ok else 0.55, **({'speed': SLANG_HOOK_SPEED} if len(words(it['hook'])) >= 5 else {})),   # QC 'hook': spoken by 2.2 s – a 5-6 word hook at 1.1 ends at 2.2-2.6 s (t2s_classact/drip/bro)
+                               # the reaction silence: a pose gesture needs a voiced gap >= rig_plan LONG (1.2 s) to split the speak blocks; a drawn face just holds (T.expr)
              L('k', said.rstrip('.!?') + '!', 0.25),
              L('m', it['mean'], 0.2),
              L('e', ex['text'], 2.2 if var == 'quiz' else 2.4, quiz=True),   # silent card in this pause: 2-option quiz (answer lights on 'c') or the misuse card
