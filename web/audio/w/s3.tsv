@@ -10061,6 +10061,22 @@ horsemeat	ok	ok
 bagasse	cut_wordis: câu mang: "The word is bagus." · dot100:"baggers" 0.70s · cut_wordis100: câu mang: "The word is bagus." · cut_next: câu mang: "Next word bagerses" · plain095:"Beggars" 0.68s · dot090:"Bagas" 0.76s	cut_wordis: câu mang: "The word is baguess." · dot100:"baguess" 0.68s · cut_wordis100: câu mang: "The word is baguess." · cut_next: câu mang: "Next word, baguess." · plain095:"bag us" 0.68s · dot090:"Bag us." 0.72s
 vasculitis	ok	ok
 pleurisy	ok	ok
+slanderous	ok	ok
+hearer	cut_wordis: câu mang: "The word is hereth." · dot100:"Heera" 0.90s · cut_wordis100:"is Hera." 0.73s · cut_wordis100:"Keirah" 0.59s · cut_next:"Hero." 0.76s · cut_next:"Deereth" 0.63s · plain095:"Teara" 0.62s · dot090:"Hereth." 1.01s	cut_wordis:"It's Hero." 0.81s · cut_wordis:"Here are." 0.59s · dot100:"Kira." 0.59s · cut_wordis100:"It's Kira." 0.68s · cut_wordis100:"Hero." 0.54s · cut_next:"Hero." 0.62s · cut_next:"Gira." 0.51s · plain095:"Kira" 0.62s · dot090:"Kira." 0.67s
+antiemetic	ok	cut_wordis:"It's antiematic." 0.99s · cut_wordis:"Anteomatic." 0.81s · dot100:"Anteomatic." 0.93s · cut_wordis100:"It's antiematic." 0.91s · cut_wordis100:"Anteomatic" 0.77s · cut_next:"Antiematic" 0.83s · cut_next:"Anteomatic" 0.80s · plain095:"Anteomatic." 0.86s · dot090:"Anteomatic" 1.00s
+hemothorax	ok	ok
+alienable	ok	ok
+inheritor	ok	ok
+electromyography	cut_wordis: câu mang: "The word is electromeography." · dot100:"Electromiography" 1.31s · cut_wordis100: câu mang: "The word is electromeography." · cut_next: câu mang: "Next word, electromeography." · plain095:"Electromeography" 1.31s · dot090:"Electromeography" 1.50s	cut_wordis: câu mang: "The word is electromeography." · dot100:"Electromiography" 1.26s · cut_wordis100: câu mang: "The word is, electromeography." · cut_next: câu mang: "Next word, electromeography." · plain095:"Electromiography" 1.28s · dot090:"Electromeography" 1.33s
+colonnaded	ok	ok
+ungentlemanly	ok	ok
+unmemorable	ok	ok
+pubis	ok	ok
+contralateral	ok	ok
+arteritis	ok	ok
+monarchism	cut_wordis:"It's monarchism." 0.98s · cut_wordis:"Monochism" 0.96s · dot100:"Monochism" 0.98s · cut_wordis100:"It's monarchism." 0.96s · cut_wordis100:"Monochism" 0.87s · cut_next:"Monochism" 0.96s · cut_next:"Monochism." 0.77s · plain095:"Monochism" 0.92s · dot090:"Monochism." 1.07s	ok
+educationalist	ok	ok
+xerostomia	ok	ok
 retaliate	ok	ok
 alimony	ok	ok
 incoherent	ok	ok
@@ -10083,19 +10099,4 @@ gasification	ok	ok
 anoint	ok	cut_wordis: câu mang: "The word is a night." · dot100:"At night." 0.66s · cut_wordis100: câu mang: "The word is a night." · cut_next: câu mang: "Next word, a night." · plain095:"A night." 0.65s · dot090:"At night." 0.74s
 porpoise	ok	ok
 systematics	ok	ok
-slanderous	ok	ok
-hearer	cut_wordis: câu mang: "The word is hereth." · dot100:"Heera" 0.90s · cut_wordis100:"is Hera." 0.73s · cut_wordis100:"Keirah" 0.59s · cut_next:"Hero." 0.76s · cut_next:"Deereth" 0.63s · plain095:"Teara" 0.62s · dot090:"Hereth." 1.01s	cut_wordis:"It's Hero." 0.81s · cut_wordis:"Here are." 0.59s · dot100:"Kira." 0.59s · cut_wordis100:"It's Kira." 0.68s · cut_wordis100:"Hero." 0.54s · cut_next:"Hero." 0.62s · cut_next:"Gira." 0.51s · plain095:"Kira" 0.62s · dot090:"Kira." 0.67s
-antiemetic	ok	cut_wordis:"It's antiematic." 0.99s · cut_wordis:"Anteomatic." 0.81s · dot100:"Anteomatic." 0.93s · cut_wordis100:"It's antiematic." 0.91s · cut_wordis100:"Anteomatic" 0.77s · cut_next:"Antiematic" 0.83s · cut_next:"Anteomatic" 0.80s · plain095:"Anteomatic." 0.86s · dot090:"Anteomatic" 1.00s
-hemothorax	ok	ok
-alienable	ok	ok
-inheritor	ok	ok
-electromyography	cut_wordis: câu mang: "The word is electromeography." · dot100:"Electromiography" 1.31s · cut_wordis100: câu mang: "The word is electromeography." · cut_next: câu mang: "Next word, electromeography." · plain095:"Electromeography" 1.31s · dot090:"Electromeography" 1.50s	cut_wordis: câu mang: "The word is electromeography." · dot100:"Electromiography" 1.26s · cut_wordis100: câu mang: "The word is, electromeography." · cut_next: câu mang: "Next word, electromeography." · plain095:"Electromiography" 1.28s · dot090:"Electromeography" 1.33s
-colonnaded	ok	ok
-ungentlemanly	ok	ok
-unmemorable	ok	ok
-pubis	ok	ok
-contralateral	ok	ok
-arteritis	ok	ok
-monarchism	cut_wordis:"It's monarchism." 0.98s · cut_wordis:"Monochism" 0.96s · dot100:"Monochism" 0.98s · cut_wordis100:"It's monarchism." 0.96s · cut_wordis100:"Monochism" 0.87s · cut_next:"Monochism" 0.96s · cut_next:"Monochism." 0.77s · plain095:"Monochism" 0.92s · dot090:"Monochism." 1.07s	ok
-educationalist	ok	ok
-xerostomia	ok	ok
+mesmerism	ok	ok
