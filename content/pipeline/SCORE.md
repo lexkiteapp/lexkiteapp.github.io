@@ -6,7 +6,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 
 | Mảng | Điểm | Sàn | Độ phủ | Qua cổng | Lỗi |
 |---|---|---|---|---|---|
-| Kho từ | **60** | 59.9 | 60% | 100% | 0 |
+| Kho từ | **60.1** | 59.9 | 60.1% | 100% | 0 |
 | Ngữ pháp | **72.8** | 72.8 | 72.8% | 100% | 0 |
 | Giao tiếp | **89.7** | 89.7 | 89.7% | 100% | 0 |
 | 4 kỹ năng | **97.6** | 97.6 | 97.6% | 100% | 0 |
@@ -20,13 +20,13 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 
 | Thành phần | Có / chuẩn | % | Trọng số |
 |---|---|---|---|
-| từ#loại duy nhất | 10615 / 20000 | 53% | 25 |
-| IPA·nghĩa·định nghĩa·ví dụ·CEFR | 10615 / 10615 | 100% | 20 |
+| từ#loại duy nhất | 10631 / 20000 | 53% | 25 |
+| IPA·nghĩa·định nghĩa·ví dụ·CEFR | 10631 / 10631 | 100% | 20 |
 | collocation | 5065 / 20000 | 25% | 12 |
-| đồng nghĩa | 3185 / 20000 | 16% | 8 |
-| IPA Mỹ | 7071 / 20000 | 35% | 5 |
-| ảnh theo nghĩa | 8378 / 20000 | 42% | 15 |
-| C2 | 1319 / 1000 | 100% | 10 |
+| đồng nghĩa | 3188 / 20000 | 16% | 8 |
+| IPA Mỹ | 7079 / 20000 | 35% | 5 |
+| ảnh theo nghĩa | 8523 / 20000 | 43% | 15 |
+| C2 | 1335 / 1000 | 100% | 10 |
 | A1 | 871 / 1000 | 87% | 5 |
 
 ## Ngữ pháp
@@ -109,7 +109,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 |---|---|---|---|
 | mục tiêu LKF tự soạn | 585 / 600 | 98% | 25 |
 | ô kỹ năng × cấp đủ ≥ 15 | 36 / 36 | 100% | 15 |
-| nội dung có lo hợp lệ | 11995 / 11995 | 100% | 35 |
+| nội dung có lo hợp lệ | 12011 / 12011 | 100% | 35 |
 | mục tiêu đã có nội dung luyện | 197 / 600 | 33% | 25 |
 
 ## Dễ học – dễ nhớ
@@ -118,7 +118,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 |---|---|---|---|
 | Ngữ pháp | 96.9 / 100 | 97% | 25 |
 | Bài lộ trình | 100 / 100 | 100% | 25 |
-| Bộ từ | 74 / 100 | 74% | 25 |
+| Bộ từ | 74.1 / 100 | 74% | 25 |
 | Kỹ năng | 96.1 / 100 | 96% | 25 |
 
 ## i18n
