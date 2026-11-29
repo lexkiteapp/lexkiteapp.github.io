@@ -1602,8 +1602,8 @@
 | t2s_blowafuse | 100.0 | 100.0 | banked | 46284878312 |
 | t2s_boredstiff | 100.0 | 100.0 | banked | 46297717636 |
 | t2s_brainrot | – | 100.0 | red ×2: short: no render | 46305964174 |
-| t2s_bro | – | – | red ×1: short: no render; wide: no render | 46310739029 |
-| t2s_bummedout | – | – | red ×1: short: no render; wide: no render | 46310739029 |
+| t2s_bro | – | – | red ×2: short: no render; wide: no render | 46314557715 |
+| t2s_bummedout | – | – | red ×2: short: no render; wide: no render | 46314557715 |
 | t2s_bundleup | 100.0 | 100.0 | banked | 46305964174 |
 | t2s_burnedout | 100.0 | 100.0 | banked | 46293720130 |
 | t2s_bussin | – | – | red ×2: short: no render; wide: no render | 46288799939 |
@@ -1616,12 +1616,12 @@
 | t2s_cheesy | 100.0 | 100.0 | banked | 46305964174 |
 | t2s_chefskiss | 100.0 | 100.0 | banked | 46310739029 |
 | t2s_circleback | 100.0 | 100.0 | banked | 46305964174 |
-| t2s_clapback | – | – | red ×1: short: no render; wide: no render | 46310739029 |
+| t2s_clapback | – | – | red ×2: short: no render; wide: no render | 46314557715 |
 | t2s_cooked | 100.0 | 100.0 | banked | 46310739029 |
 | t2s_cool | 100.0 | 100.0 | banked | 46293720130 |
 | t2s_countmein | 100.0 | 100.0 | banked | 46301832162 |
 | t2s_dressedtoimpress | – | – | red ×2: short: no render; wide: no render | 46301832162 |
-| t2s_drip | – | – | red ×1: short: no render; wide: no render | 46310739029 |
+| t2s_drip | – | – | red ×2: short: no render; wide: no render | 46314557715 |
 | t2s_fairenough | 100.0 | 100.0 | banked | 46305964174 |
 | t2s_hottake | – | 100.0 | red ×2: short: no render; wide: duplicate video | 46301832162 |
 | t2s_imdead | 100.0 | 100.0 | banked | 46280020668 |
