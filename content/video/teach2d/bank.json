@@ -20372,6 +20372,96 @@
    "state": "banked",
    "tries": 0
   },
+  "t2a_roots_cept_1": {
+   "run": "46203216688",
+   "at": "2026-11-29T00:42Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "3f1484aac06a6850",
+    "wide": "3dd4680c02c08a4b"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2a_roots_dict_1": {
+   "run": "46203216688",
+   "at": "2026-11-29T00:42Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "7267800075defb2e",
+    "wide": "2f1c9e9abebea7d9"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2a_roots_duc_1": {
+   "run": "46203216688",
+   "at": "2026-11-29T00:42Z",
+   "score": {
+    "wide": 100.0
+   },
+   "sha": {
+    "wide": "6115108d5195bd38"
+   },
+   "why": [
+    "short: no render"
+   ],
+   "state": "failed",
+   "tries": 1
+  },
+  "t2a_roots_ject_1": {
+   "run": "46203216688",
+   "at": "2026-11-29T00:42Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "09ae9dc4cc02699b",
+    "wide": "0298568ff7f0eb7c"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2a_roots_mit_1": {
+   "run": "46203216688",
+   "at": "2026-11-29T00:42Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "7fddbda3adab1be2",
+    "wide": "6122dd16e78f3591"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2a_roots_port_1": {
+   "run": "46203216688",
+   "at": "2026-11-29T00:42Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "e9090a81a27b36b8",
+    "wide": "e6d6d95cd0631314"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
   "t2a_roots_pos_1": {
    "run": "46198070405",
    "at": "2026-11-28T23:37Z",
@@ -20382,6 +20472,36 @@
    "sha": {
     "short": "33bc90cc6d3cccfc",
     "wide": "1c97117ab7fbe6f8"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2a_roots_scrib_1": {
+   "run": "46203216688",
+   "at": "2026-11-29T00:42Z",
+   "score": {
+    "wide": 100.0
+   },
+   "sha": {
+    "wide": "bcf24d066acf9b34"
+   },
+   "why": [
+    "short: no render"
+   ],
+   "state": "failed",
+   "tries": 1
+  },
+  "t2a_roots_spect_1": {
+   "run": "46203216688",
+   "at": "2026-11-29T00:42Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "fd7cf2c7188fc693",
+    "wide": "6ed099b6bf51c529"
    },
    "why": [],
    "state": "banked",
