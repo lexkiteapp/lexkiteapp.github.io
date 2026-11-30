@@ -138,7 +138,7 @@ const parseMethod = html => {
   const prin = A(/<div class="card mprin">[\s\S]*?<h3 style="margin:0">(.*?)<\/h3><div class="tiny muted">(.*?)<\/div><\/div><\/div>\s*<p class="small" style="margin:\.6rem 0">(.*?)<\/p>\s*<div class="example-box small"[^>]*><b>.*?<\/b> (.*?)<\/div>\s*<div class="row between"[^>]*><span class="chip">.*? (.*?)<\/span><div class="row">(.*?)<\/div><\/div>/g).map(m => ({ title: tk(m[1]), who: tk(m[2]), idea: tk(m[3]), how: tk(m[4]), stat: tk(m[5]), links: A(/<a class="btn sm (?:ghost)?" href="(.*?)">(.*?) →<\/a>/g, m[6]).map(l => ({ href: l[1], label: tk(l[2]) })) }));
   const faq = A(/<details><summary><b>(.*?)<\/b><\/summary><p class="small">([\s\S]*?)<\/p><\/details>/g).map(m => ({ q: tk(m[1]), a: tk(m[2]) }));
   const weakest = /Mạch đang thiếu: <b>\{name\}<\/b>\.⟦(.*?)⟧/.exec(html);
-  const hero = tk(/<span class="chip" style="background:rgba\(255,255,255,\.2\);color:#fff">(.*?)<\/span>/.exec(html)[1]);
+  const hero = tk(/<span class="chip hero-chip">(.*?)<\/span>/.exec(html)[1]);
   const cta = /Mạch đang thiếu[\s\S]*?<a href="(.*?)">(.*?) →<\/a>/.exec(html);
   return { loop, loopDone: hero.v.done, strands, plan, planName, mstats, prin, faq, weakest: weakest ? tk('x⟦' + unesc(weakest[1]) + '⟧').v.name : null, cta: cta ? { href: cta[1], label: tk(cta[2]) } : null };
 };
