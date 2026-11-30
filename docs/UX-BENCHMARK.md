@@ -12,7 +12,7 @@ _Tự sinh từ `content/pipeline/WORLD.md` (2026-11-30)._
 | # | Trục | Lexkite → mục tiêu | Tác động | Chi phí | Ưu tiên | Hiện trạng |
 |---|---|---|---|---|---|---|
 | 1 | Giải thích "vì sao" + lỗi theo tiếng mẹ đẻ (15 ngôn ngữ) | 25.2 → 100 | 5 | 3 | 124.7 | 1/15 ngôn ngữ đạt đích; có "vì sao" (en 1169, ar 7, de 11, es 12, fr 11, hi 193, id 85, ja 8, ko 7, pt 10, ru 8, th 9, tr 7, vi 179, zh 9; đích 200/ngôn ngữ) |
-| 2 | Cổng QA máy xanh trên main (visual-qa, new-ui-qa, mobile-qa, journey-e2e, npm test) | 55.6 → 100 | 4 | 2 | 88.8 | ✓npm-test ✓visual-qa ∅new-ui-qa ✓mobile-qa ✗journey-e2e ✓stitch-quality-qc ✗ext-e2e ✓native-auth-e2e ✗qa-bot · mobile-qa LCP 6371 ms, CLS 0.0022, INP 128 ms |
+| 2 | Cổng QA máy xanh trên main (visual-qa, new-ui-qa, mobile-qa, journey-e2e, npm test) | 55.6 → 100 | 4 | 2 | 88.8 | ✓npm-test ✓visual-qa ∅new-ui-qa ✓mobile-qa ✗journey-e2e ✓stitch-quality-qc ✗ext-e2e ✓native-auth-e2e ✗qa-bot · mobile-qa LCP 6092 ms, CLS 0.0022, INP 192 ms |
 | 3 | Cỡ tải khung app (KB gz; 100 khi ≤ 300, 0 ở trần 374) | 17.4 → 100 | 3 | 3 | 82.6 | 361.1 / 374.0 KB gz (đích 300) |
 | 4 | Cá nhân hoá: SRS theo người (FSRS) + lỗi theo tiếng mẹ đẻ | 60 → 100 | 5 | 3 | 66.7 | ✓ FSRS theo người · lỗi L1 3/15 ngôn ngữ (≥100 mục) |
 | 5 | Tới câu đúng đầu tiên từ màn đầu (giây máy, số chạm) | 77.8 → 100 | 5 | 2 | 55.5 | 5.8 s · 9 chạm (probe 2026-11-30) |
