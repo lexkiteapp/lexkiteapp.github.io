@@ -1,10 +1,10 @@
 {
- "total": 83.3,
+ "total": 82.4,
  "areas": {
   "vocab": {
    "name": "Kho từ",
-   "score": 61.1,
-   "coverage": 61.1,
+   "score": 61.4,
+   "coverage": 61.4,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -31,7 +31,7 @@
     },
     {
      "k": "đồng nghĩa",
-     "have": 3188,
+     "have": 3943,
      "std": 20000,
      "w": 8,
      "future": false
@@ -284,8 +284,8 @@
   },
   "exam": {
    "name": "Đề thi",
-   "score": 74.6,
-   "coverage": 74.6,
+   "score": 66.6,
+   "coverage": 66.6,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -375,14 +375,14 @@
     },
     {
      "k": "Cambridge A2",
-     "have": 6,
+     "have": 3,
      "std": 6,
      "w": 8,
      "future": true
     },
     {
      "k": "Cambridge B1",
-     "have": 6,
+     "have": 3,
      "std": 6,
      "w": 8,
      "future": true
@@ -412,8 +412,8 @@
   },
   "quality": {
    "name": "Chất lượng đề",
-   "score": 96.2,
-   "coverage": 96.2,
+   "score": 96.1,
+   "coverage": 96.1,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -433,14 +433,14 @@
     },
     {
      "k": "lời giải riêng từng câu (rập khuôn ≤ 2 %)",
-     "have": 92.8,
+     "have": 92.1,
      "std": 100,
      "w": 15,
      "future": false
     },
     {
      "k": "không trùng câu / đáp án nhiễu trùng",
-     "have": 94.9,
+     "have": 94.7,
      "std": 100,
      "w": 15,
      "future": false
@@ -493,8 +493,8 @@
   },
   "learn": {
    "name": "Dễ học – dễ nhớ",
-   "score": 91.8,
-   "coverage": 91.8,
+   "score": 91.9,
+   "coverage": 91.9,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -514,7 +514,7 @@
     },
     {
      "k": "Bộ từ",
-     "have": 74.2,
+     "have": 74.8,
      "std": 100,
      "w": 25,
      "future": false
@@ -567,8 +567,8 @@
   },
   "target:es": {
    "name": "Đích es",
-   "score": 83.8,
-   "coverage": 83.8,
+   "score": 68.7,
+   "coverage": 68.7,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -588,14 +588,14 @@
     },
     {
      "k": "câu điền từ (3/điểm)",
-     "have": 495,
+     "have": 375,
      "std": 495,
      "w": 15,
      "future": true
     },
     {
      "k": "mục Can-do (15 ngôn ngữ)",
-     "have": 165,
+     "have": 125,
      "std": 150,
      "w": 10,
      "future": true
@@ -616,7 +616,7 @@
     },
     {
      "k": "kiểm tra cấp độ trong khóa",
-     "have": 40,
+     "have": 0,
      "std": 40,
      "w": 8,
      "future": true
@@ -625,8 +625,8 @@
   },
   "target:fr": {
    "name": "Đích fr",
-   "score": 100,
-   "coverage": 100,
+   "score": 90.9,
+   "coverage": 90.9,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -674,7 +674,7 @@
     },
     {
      "k": "kiểm tra cấp độ trong khóa",
-     "have": 40,
+     "have": 0,
      "std": 40,
      "w": 8,
      "future": true
@@ -857,7 +857,7 @@
   },
   "target": {
    "name": "Ngôn ngữ đích",
-   "score": 76.5,
+   "score": 71.7,
    "coverage": 0,
    "pass": 100,
    "errors": 0,
