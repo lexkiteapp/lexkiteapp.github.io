@@ -9,6 +9,8 @@ import path from 'path';
 import crypto from 'crypto';
 import { withUtm, clipLang, FC_MODE, fcIssue, FC_MAX } from '../../functions/api/_first_comment.js';
 import { withInstall } from '../../functions/api/_install_links.js'; // link cài theo nền tảng: infra/install-links.json (docs/VIDEO.md)
+import { MAX_TRIES, classify, backoffMs, budgetResetAt } from './gc-retry.mjs'; // thử lại có backoff 429/5xx; 503 db_budget_guard → dừng tới 00:00Z
+import * as ledger from './post-ledger.mjs'; // sổ cái pending/posted/failed + khóa chống trùng (env POST_LEDGER)
 
 const args = process.argv.slice(2), flag = n => args.includes('--' + n), opt = n => { const i = args.indexOf('--' + n); return i >= 0 ? args[i + 1] : undefined; };
 const die = m => { console.error('✗ publish-grabcast: ' + m); process.exit(1); };
@@ -40,16 +42,20 @@ const scrub = s => (KEY ? String(s).split(KEY).join('***') : String(s));
 
 async function gc(method, p, body, extra = {}) {
   const url = `${BASE}/api/social/${p}`;
-  for (let attempt = 0; attempt < 3; attempt++) {
+  for (let attempt = 0; attempt < MAX_TRIES; attempt++) {
     const ctl = new AbortController(), t = setTimeout(() => ctl.abort(), 15000);
-    let r;
-    try { r = await fetch(url, { method, headers: { 'X-API-Key': KEY, 'X-Workspace': WS, Accept: 'application/json', ...(body ? { 'Content-Type': 'application/json' } : {}), ...extra }, body: body ? JSON.stringify(body) : undefined, signal: ctl.signal }); }
-    catch (e) { clearTimeout(t); if (attempt < 2) { await new Promise(res => setTimeout(res, 2000 * (attempt + 1))); continue; } throw new Error(`${method} ${p}: ${ctl.signal.aborted ? 'timeout 15 s' : 'lỗi mạng'}`); }
+    let r, j, status = 0, retryAfter = 0;
+    try {
+      r = await fetch(url, { method, headers: { 'X-API-Key': KEY, 'X-Workspace': WS, Accept: 'application/json', ...(body ? { 'Content-Type': 'application/json' } : {}), ...extra }, body: body ? JSON.stringify(body) : undefined, signal: ctl.signal });
+      status = r.status; retryAfter = +(r.headers.get('Retry-After') || 0);
+      const text = await r.text(); try { j = JSON.parse(text); } catch (e) { j = { raw: text.slice(0, 300) }; }
+    } catch (e) { j = { error: ctl.signal.aborted ? 'timeout 15 s' : 'lỗi mạng' }; }
     clearTimeout(t);
-    const text = await r.text(); let j; try { j = JSON.parse(text); } catch (e) { j = { raw: text.slice(0, 300) }; }
-    if (r.status === 429 && attempt < 2) { const wait = Math.min(65, +(r.headers.get('Retry-After') || 30)); console.log(`… GrabCast giới hạn tần suất, chờ ${wait}s`); await new Promise(res => setTimeout(res, wait * 1000)); continue; }
-    if (!r.ok) throw new Error(scrub(`${method} ${p} → ${r.status} ${JSON.stringify(j).slice(0, 400)}`));
-    return j;
+    const k = classify(status, j);
+    if (k === 'ok') return j;
+    if (k === 'budget') { const at = new Date(budgetResetAt()).toISOString(); if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `budget_stop_until=${at}\n`); console.error(scrub(`✗ publish-grabcast: GrabCast 503 db_budget_guard (Neon hết ngân sách) → dừng, không gọi thêm tới ${at}`)); process.exit(75); }
+    if (k === 'fatal' || attempt === MAX_TRIES - 1) throw new Error(scrub(`${method} ${p} → ${status || 'mạng'} ${JSON.stringify(j).slice(0, 400)}`));
+    const wait = backoffMs(attempt, retryAfter); console.log(`… GrabCast ${status || 'lỗi mạng'}, thử lại ${attempt + 2}/${MAX_TRIES} sau ${Math.round(wait / 1000)}s`); await new Promise(res => setTimeout(res, wait));
   }
 }
 const pick = (o, ...ks) => { for (const k of ks) if (o && o[k] != null && o[k] !== '') return o[k]; return undefined; };
@@ -113,8 +119,11 @@ if (!mediaId) die('GrabCast không trả về media_id');
 const payload = post([mediaId]); payload.targets = targetsAcc.map(a => { const o = platOf(a) && capFor(platOf(a)); return { account_id: a.id, kind: kindFor(a), options: fcOptions(a), ...(o && o !== caption ? { caption_override: o } : {}) }; }); // link đo riêng từng nền tảng
 const v = await gc('POST', 'validate', payload), errs = [...(v.errors || []), ...((v.targets || []).flatMap(t => t.errors || []))];
 if (v.valid === false || v.ok === false || errs.length) die('validate không qua: ' + JSON.stringify(errs.length ? errs : v).slice(0, 600));
-const created = await gc('POST', 'posts', payload, { 'Idempotency-Key': idemFor(targetsAcc.map(a => String(a.id))) });
+const LEDGER = process.env.POST_LEDGER || '', lkey = idemFor(targetsAcc.map(a => String(a.id)));
+const lk = ledger.begin(LEDGER, lkey); if (!lk.ok) { console.log(`⏭ bỏ qua: bài này đã ${lk.why === 'posted' ? 'tạo (' + lk.post_id + ')' : 'đang chạy'} theo sổ cái (khóa chống trùng)`); process.exit(0); }
+let created; try { created = await gc('POST', 'posts', payload, { 'Idempotency-Key': lkey }); } catch (e) { ledger.finish(LEDGER, lkey, { code: String(e.message).slice(0, 60) }); throw e; }
 const postId = pick(created, 'id') || pick(created.post || created.data || {}, 'id');
+ledger.finish(LEDGER, lkey, { post_id: postId, code: 'no-post-id' });
 if (!postId) die('GrabCast không trả về post id');
 if (AT) await gc('POST', `posts/${encodeURIComponent(postId)}/schedule`, { scheduled_at: new Date(AT).toISOString(), consent: true });
 console.log(`✓ bài ${postId} · ${targetsAcc.length} kênh · ${AT ? 'lên lịch ' + new Date(AT).toISOString() : 'nháp (chưa lên lịch)'}`);
