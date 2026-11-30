@@ -110,7 +110,7 @@ mark.cbt-hl { background: #fde047; color: #111; cursor: pointer; border-radius: 
     view.innerHTML = `
       <div class="page-head"><div><h1>🖥️ ${t('Thi thử Reading trên máy tính')}</h1><p class="muted">${t('Làm quen giao diện thi IELTS trên máy: đồng hồ đếm ngược, tô sáng văn bản, đánh dấu câu cần xem lại và thanh điều hướng câu hỏi.')}</p></div></div>
       <div class="grid g2">
-        <a class="card hover" href="#/cbt/${full.join(',')}" style="color:var(--text)"><div style="font-size:2.4rem">${UI.icon('flag')}</div><h2>${t('Bài thi đầy đủ · 3 passage')}</h2><p class="muted">${t('60 phút · {n} câu · độ khó tăng dần B1 → B2 → C1', { n: full.length * 5 })}</p><span class="btn primary">${t('Bắt đầu thi')} →</span></a>
+        <a class="card hover" href="#/cbt/${full.join(',')}" data-lk-primary style="color:var(--text)"><div style="font-size:2.4rem">${UI.icon('flag')}</div><h2>${t('Bài thi đầy đủ · 3 passage')}</h2><p class="muted">${t('60 phút · {n} câu · độ khó tăng dần B1 → B2 → C1', { n: full.length * 5 })}</p><span class="btn primary">${t('Bắt đầu thi')} →</span></a>
         <div class="card"><h3>📌 ${t('Mẹo thi trên máy')}</h3><ul class="small" style="padding-left:1.1rem;line-height:1.8"><li>${t('<b>Bôi đen</b> từ khóa trong bài rồi bấm “Tô sáng” – giống bút highlight trên giấy.')}</li><li>${t('Tích <b>“Xem lại”</b> cho câu chưa chắc, cuối giờ bấm vào số câu có cờ 🚩 để quay lại.')}</li><li>${t('Không bị trừ điểm khi sai – <b>đừng bỏ trống</b> câu nào.')}</li><li>${t('Phân bổ ~20 phút cho mỗi passage; passage 3 thường khó nhất.')}</li></ul></div>
       </div>
       <div class="section-title"><h2>${t('Luyện từng passage (20 phút)')}</h2></div>
@@ -170,7 +170,7 @@ mark.cbt-hl { background: #fde047; color: #111; cursor: pointer; border-radius: 
             <button class="btn sm" id="hideC" type="button">${t('Ẩn giờ')}</button>`}
             <button class="btn sm" id="fsDown" type="button" title="${t('Giảm cỡ chữ')}">A−</button>
             <button class="btn sm" id="fsUp" type="button" title="${t('Tăng cỡ chữ')}">A+</button>
-            <button class="btn sm primary" id="submit" type="button">${t('Nộp bài')}</button>
+            <button class="btn sm primary" id="submit" type="button" data-lk-primary>${t('Nộp bài')}</button>
           </div>
           <div class="cbt-pacing-pop" id="pacingPop" role="dialog" aria-label="${t('Ước tính nhịp độ làm bài')}" hidden></div>
         </header>
