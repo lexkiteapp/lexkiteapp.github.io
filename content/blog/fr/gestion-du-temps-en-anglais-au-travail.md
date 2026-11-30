@@ -18,7 +18,7 @@ qualityScore: 95
 
 Dans les entreprises multinationales et les équipes agiles internationales, maîtriser la **gestion du temps en anglais au travail** (workplace time management) dépasse largement la tenue d'une simple liste de tâches. Il s'agit d'une compétence stratégique essentielle pour négocier les calendriers de livraison, poser des limites professionnelles claires et aligner les attentes avec les parties prenantes étrangères avec tact et assurance.
 
-Faute de vocabulaire adapté et de tournures diplomatiques en anglais des affaires, les professionnels non natifs s'exposent à deux écueils majeurs : accepter aveuglément chaque nouvelle sollicitation jusqu'à l'épuisement et au manquement des échéances, ou refuser avec une rudesse qui compromet la collaboration d'équipe. Ce guide associe la célèbre matrice d'Eisenhower à des formulations professionnelles incontournables pour piloter votre charge de travail avec brio. Pour enrichir vos bases lexicales, n'hésitez pas à parcourir nos [fiches de vocabulaire en anglais](/fr/vocabulary/).
+Faute de vocabulaire adapté et de tournures diplomatiques en anglais des affaires, les professionnels non natifs s'exposent à deux écueils majeurs : accepter aveuglément chaque nouvelle sollicitation jusqu'à l'épuisement et au manquement des échéances, ou refuser avec une rudesse qui compromet la collaboration d'équipe. Ce guide associe la célèbre matrice d'Eisenhower à des formulations professionnelles incontournables pour piloter votre charge de travail avec brio. Pour enrichir vos bases lexicales, n'hésitez pas à parcourir nos [fiches de vocabulaire en anglais](/en/vocabulary/).
 
 ## La matrice d'Eisenhower appliquée au management international
 

@@ -132,7 +132,7 @@ Schließe mit einem prägnanten Resümee:
 
 Um deine Vorbereitung optimal abzustimmen, lies unseren umfassenden Vergleich [TOEFL oder IELTS im Vergleich](/de/blog/toefl-oder-ielts-vergleich/) und vergleiche die Kriterien mit [IELTS Writing Task 2 Tipps](/de/blog/ielts-writing-task-2-tipps/).
 
-Für formelle Korrespondenzregeln schau in [Business English E-Mails schreiben](/de/blog/business-english-email-schreiben/) und erweitere dein Wortschatzarsenal mit [Englisch Vokabeln lernen](/de/blog/englisch-vokabeln-lernen/). Wirf auch einen Blick auf geprüfte [Schreibmuster](/samples/) zur Vertiefung.
+Für formelle Korrespondenzregeln schau in [Business English E-Mails schreiben](/de/blog/business-english-email-schreiben/) und erweitere dein Wortschatzarsenal mit [Englisch Vokabeln lernen](/de/blog/englisch-vokabeln-lernen/). Wirf auch einen Blick auf geprüfte [Schreibmuster](/en/samples/) zur Vertiefung.
 
 {{cta: /app/#/toefl | TOEFL Vorbereitung auf Lexkite starten}}
 

@@ -65,7 +65,7 @@ qualityScore: 94
 - *In this essay, I will explore both perspectives before explaining why I believe that government investment in public transportation yields far greater societal benefits than road expansion.*
 - *While acknowledgeable economic challenges exist, this essay will demonstrate that technological integration in education fundamentally elevates students' future employability.*
 
-คุณสามารถศึกษาตัวอย่างบทความสมบูรณ์ที่ได้รับคะแนน Band 8.0 ได้ในหน้า [คลังตัวอย่างบทความเอสเส](/samples/)
+คุณสามารถศึกษาตัวอย่างบทความสมบูรณ์ที่ได้รับคะแนน Band 8.0 ได้ในหน้า [คลังตัวอย่างบทความเอสเส](/en/samples/)
 
 อ่านต่อ: [Connected Speech ภาษาอังกฤษ: กฎการเชื่อมเสียงและเทคนิคฟังเร็ว](/th/blog/connected-speech-chueam-siang-phasa-angkrit/) · [If-Clause สรุปครบทุก Type: โครงสร้าง ตัวอย่าง และวิธีใช้](/th/blog/if-clause-phasa-angkrit-sarup-khrap-thuk-type/) · [Passive Voice สรุปครบ 8 Tenses ภาษาอังกฤษ โครงสร้างและวิธีใช้](/th/blog/passive-voice-phasa-angkrit-khrongsang-withi-chai/)
 

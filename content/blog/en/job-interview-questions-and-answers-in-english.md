@@ -18,7 +18,7 @@ qualityScore: 95
 
 Sitting for a job interview at a multinational corporation or high-growth startup is an exhilarating yet demanding milestone. Even accomplished professionals who excel at daily operational tasks often freeze when asked to summarize their achievements under the spotlight of an executive hiring panel.
 
-Preparing structured responses for common **job interview questions in english** gives you the clarity and composure needed to present your value proposition persuasively. In the corporate world, an interview is not a test of complex grammar or esoteric vocabulary; it is an evaluation of structured problem-solving, emotional maturity, and the ability to articulate business impact clearly. To broaden your professional terminology, explore our comprehensive [English vocabulary resources](/en/tu-vung/).
+Preparing structured responses for common **job interview questions in english** gives you the clarity and composure needed to present your value proposition persuasively. In the corporate world, an interview is not a test of complex grammar or esoteric vocabulary; it is an evaluation of structured problem-solving, emotional maturity, and the ability to articulate business impact clearly. To broaden your professional terminology, explore our comprehensive [English vocabulary resources](/en/vocabulary/).
 
 ## The STAR Method: The Gold Standard for Behavioral Questions
 

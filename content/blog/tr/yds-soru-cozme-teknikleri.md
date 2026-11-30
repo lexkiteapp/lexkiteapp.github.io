@@ -53,7 +53,7 @@ YDS'de bağlaçlar sınavın omurgasını oluşturur. Cümle tamamlama ve gramer
 
 ![Çoktan seçmeli test alıştırması](media:practice-test "'run out of' gibi phrasal verb'lerin anlamını 4 seçenek arasından bulma alıştırması")
 
-Gramer sorularında hız kazanmak için [dilbilgisi test modülü](/#/practice/test) üzerinden pratik yapabilir ve zaman yapılarını pekiştirmek için [Present Perfect ve Simple Past farkı](/tr/blog/present-perfect-simple-past-farki/) yazımızı ve kapsamlı [dilbilgisi kılavuzları](/ngu-phap/) sayfamızı inceleyebilirsiniz.
+Gramer sorularında hız kazanmak için [dilbilgisi test modülü](/#/practice/test) üzerinden pratik yapabilir ve zaman yapılarını pekiştirmek için [Present Perfect ve Simple Past farkı](/tr/blog/present-perfect-simple-past-farki/) yazımızı ve kapsamlı [dilbilgisi kılavuzları](/en/grammar/) sayfamızı inceleyebilirsiniz.
 
 ### 2. Çeviri Sorularında "Özne ve Yüklem Avı"
 

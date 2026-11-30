@@ -18,7 +18,7 @@ qualityScore: 95
 
 When applying for positions at multinational corporations, fast-growing tech startups, or international organizations, your application rarely lands directly on a hiring manager's desk. Before any recruiter reviews your work history, your resume must pass through an automated filter known as an **Applicant Tracking System (ATS)**. Studies reveal that over 75% of qualified applicants are eliminated during this automated parsing phase simply because their documents use incompatible layouts, complex graphical elements, or miss critical industry keywords.
 
-Mastering **how to write an ats friendly resume** does not require fancy graphic design skills or colorful templates. In fact, recruitment algorithms and global hiring managers favor straightforward typography, logical hierarchy, clean section headers, and high-impact action verbs backed by quantifiable metrics. To build the professional vocabulary necessary for an impressive application, you can also explore our [English vocabulary directory](/en/tu-vung/).
+Mastering **how to write an ats friendly resume** does not require fancy graphic design skills or colorful templates. In fact, recruitment algorithms and global hiring managers favor straightforward typography, logical hierarchy, clean section headers, and high-impact action verbs backed by quantifiable metrics. To build the professional vocabulary necessary for an impressive application, you can also explore our [English vocabulary directory](/en/vocabulary/).
 
 ## What is an ATS and how do parsing algorithms work?
 

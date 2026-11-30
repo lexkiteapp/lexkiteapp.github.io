@@ -460,7 +460,7 @@
       vi: (local && local.vi) || (gg && gg.vi && gg.vi.toLowerCase() !== word ? gg.vi : '') || senseVi || '',
       def: (local && local.def) || (gFirst && gFirst.def) || (fFirst && fFirst.defs[0] && fFirst.defs[0].def) || '',
       ex: (local && local.ex) || (anyEx && anyEx.ex) || (sents && sents[0] && sents[0].en) || '',
-      col: (local && local.col) || [],
+      col: local ? (typeof ColX !== 'undefined' ? ColX.of(local) : local.col || []) : [],
       syn: (local && local.syn && local.syn.length ? local.syn : (gg && gg.syn.length ? gg.syn : (fd ? fd.syn : []))),
       level: (local && local.level) || '',
       emoji: (local && local.emoji) || '',

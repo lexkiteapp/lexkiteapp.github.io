@@ -159,7 +159,7 @@ Pour consolider vos réflexes sans répéter de fautes, surveillez attentivement
 - **Ajouter un complément d'agent superflu :** ne terminez pas vos phrases par *by people*, *by someone* ou *by them* si ces mentions n'apportent aucun éclairage factuel précis.
 - **Confondre les verbes intransitifs :** un verbe qui ne supporte pas de complément d'objet direct (comme *happen, die, disappear, arrive*) ne peut en aucun cas se conjuguer à la voix passive. Une phrase comme *the accident was happened* est grammaticalement incorrecte.
 
-Consultez également nos [exercices de grammaire](/ngu-phap/) pour pratiquer ces transformations en contexte réel.
+Consultez également nos [exercices de grammaire](/en/grammar/) pour pratiquer ces transformations en contexte réel.
 
 {{cta: /app/#/grammar | Pratiquer la voix passive en anglais}}
 

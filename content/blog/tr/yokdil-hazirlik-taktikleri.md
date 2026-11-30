@@ -35,7 +35,7 @@ YÖKDİL, toplam 80 çoktan seçmeli sorudan oluşur ve adaylara 180 dakika (3 s
 | **Anlam Bütünlüğünü Bozan Cümle** | 60 – 65 (6 Soru) | Konu dışına çıkan veya tonu bozan cümleyi eleme |
 | **Okuma Paragrafları** | 66 – 80 (15 Soru) | 5 farklı okuma parçası, her biri 3 sorudan oluşur |
 
-Sınav sorularının önemli bir kısmı doğrudan veya dolaylı olarak bağlaç bilgisine dayanır. Zaman yapıları ve cümle kurma mantığını tazelemek için [İngilizce Zamanlar Tablosu](/tr/blog/ingilizce-zamanlar-tablosu/) ve [İngilizce Gramer Kuralları](/ngu-phap/) sayfalarımızı referans alabilirsiniz. Akademik paragraflarda sık geçen *which* ve kısaltılmış yan cümleler için [İngilizce relative clauses konu anlatımı](/tr/blog/ingilizce-relative-clauses-konu-anlatimi/) yazısına bakabilirsin.
+Sınav sorularının önemli bir kısmı doğrudan veya dolaylı olarak bağlaç bilgisine dayanır. Zaman yapıları ve cümle kurma mantığını tazelemek için [İngilizce Zamanlar Tablosu](/tr/blog/ingilizce-zamanlar-tablosu/) ve [İngilizce Gramer Kuralları](/en/grammar/) sayfalarımızı referans alabilirsiniz. Akademik paragraflarda sık geçen *which* ve kısaltılmış yan cümleler için [İngilizce relative clauses konu anlatımı](/tr/blog/ingilizce-relative-clauses-konu-anlatimi/) yazısına bakabilirsin.
 
 ## 2. YÖKDİL Hazırlık Taktikleri: Alan Bazlı Çalışma Stratejisi
 
@@ -95,7 +95,7 @@ Düzenli bir plan olmadan başarıya ulaşmak zordur. Aşağıdaki program günd
 
 Çalışma metodolojinizi şekillendirmek için [İngilizce Nasıl Öğrenilir](/tr/blog/ingilizce-nasil-ogrenilir/) rehberimizi okuyabilirsiniz.
 
-Akademik sınavlara yönelik seviyelendirilmiş örnek çalışma metinleri için [Örnek Soru ve Kalıplar](/samples/) sayfamızı inceleyebilirsiniz.
+Akademik sınavlara yönelik seviyelendirilmiş örnek çalışma metinleri için [Örnek Soru ve Kalıplar](/en/samples/) sayfamızı inceleyebilirsiniz.
 
 {{youtube: | YÖKDİL Hazırlık Taktikleri: Alan Seçimi, Çeviri ve Soru Çözüm Yöntemleri}}
 

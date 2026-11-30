@@ -152,7 +152,7 @@ Commercial Payment Milestones:
 | **turnkey** | คำคุณศัพท์ | พร้อมใช้งาน, แบบเบ็ดเสร็จ | *"We provide a turnkey inspection solution encompassing hardware, software, and training."* |
 | **recoup** | คำกริยา | ได้รับคืน, คืนทุน | *"The customer is projected to recoup initial capital outlays within eight operating months."* |
 
-ผู้ที่ต้องการพัฒนาคลังคำศัพท์เพิ่มเติมสามารถเข้าไปเรียนรู้ได้ที่ [คลังคำศัพท์ Lexkite](/th/tu-vung/) ซึ่งรวบรวมคำศัพท์ตามระดับ CEFR อย่างเป็นระบบ
+ผู้ที่ต้องการพัฒนาคลังคำศัพท์เพิ่มเติมสามารถเข้าไปเรียนรู้ได้ที่ [คลังคำศัพท์ Lexkite](/en/vocabulary/) ซึ่งรวบรวมคำศัพท์ตามระดับ CEFR อย่างเป็นระบบ
 
 ---
 

@@ -148,7 +148,7 @@ Une préparation harmonieuse à l'IELTS ne cloisonne jamais l'oral et l'écrit :
 * L'acuité auditive développée grâce à nos [Conseils IELTS Listening](/fr/blog/conseils-ielts-listening/) vous aidera à saisir instantanément les questions complexes de l'examinateur.
 * Pour affiner votre vitesse de lecture et de compréhension, découvrez les techniques de [IELTS Reading Skimming Scanning](/fr/blog/ielts-reading-skimming-scanning/).
 * Travaillez les sons difficiles et les intonations naturelles avec nos [Prononciation anglaise astuces](/fr/blog/prononciation-anglaise-astuces/).
-* Consultez également notre section dédiée aux techniques orales sur notre [Module de préparation Speaking](/speaking/).
+* Consultez également notre section dédiée aux techniques orales sur notre [Module de préparation Speaking](/en/speaking/).
 
 {{cta: /app/#/speaking | S entraîner à l IELTS Speaking sur Lexkite}}
 

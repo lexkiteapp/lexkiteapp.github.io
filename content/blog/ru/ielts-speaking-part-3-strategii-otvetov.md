@@ -140,7 +140,7 @@ All in all, I believe the solution lies in long-term planning rather than quick 
    - *"Well, if we consider the long-term effects on communities, it seems to me that..."*
 3. **Прямое повторение формулировок экзаменатора:** Заменяйте ключевые глаголы и прилагательные синонимами или трансформируйте части речи.
 
-Для совершенствования интонационной выразительности изучите материал о [фразовом ударении в английском языке](/ru/blog/frazoe-udarenie-v-angliyskom-yazyke/) и регулярно практикуйте [метод shadowing в английском](/ru/blog/metod-shadowing-angliyskiy-yazyk/). Пополняйте свой запас выражений через наш раздел [тематического английского словаря](/ru/tu-vung/).
+Для совершенствования интонационной выразительности изучите материал о [фразовом ударении в английском языке](/ru/blog/frazoe-udarenie-v-angliyskom-yazyke/) и регулярно практикуйте [метод shadowing в английском](/ru/blog/metod-shadowing-angliyskiy-yazyk/). Пополняйте свой запас выражений через наш раздел [тематического английского словаря](/en/vocabulary/).
 
 {{youtube: | Как развернуть ответы и аргументировать позицию в IELTS Speaking Part 3}}
 

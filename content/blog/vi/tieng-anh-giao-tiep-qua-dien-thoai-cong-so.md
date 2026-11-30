@@ -18,7 +18,7 @@ qualityScore: 95
 
 Trong môi trường làm việc đa quốc gia, nhận hoặc thực hiện một cuộc gọi trao đổi công việc với đối tác quốc tế luôn là thử thách tâm lý lớn đối với nhiều nhân sự. Khác với giao tiếp trực tiếp mặt đối mặt, khi nói chuyện qua ống nghe hoặc tai nghe, bạn hoàn toàn không thể quan sát khẩu hình miệng, ánh mắt hay ngôn ngữ cơ thể của người đối diện. Yếu tố này kết hợp cùng tốc độ nói nhanh của người bản xứ và tạp âm đường truyền rất dễ gây ra cảm giác hoang mang, bối rối.
 
-Trang bị bài bản kỹ năng **tiếng anh giao tiếp qua điện thoại** sẽ giúp bạn hoàn toàn làm chủ mọi tình huống đối thoại công việc thường nhật. Gọi điện thoại trong kinh doanh không đòi hỏi những cấu trúc ngữ pháp quá hoa mỹ, mà tập trung vào sự ngắn gọn, rõ ràng, lịch sự và độ chính xác tuyệt đối trong việc tiếp nhận thông tin. Để mở rộng thêm phản xạ giao tiếp trong văn phòng, bạn có thể tham khảo [từ vựng tiếng Anh chuyên đề](/vi/tu-vung/) của chúng tôi.
+Trang bị bài bản kỹ năng **tiếng anh giao tiếp qua điện thoại** sẽ giúp bạn hoàn toàn làm chủ mọi tình huống đối thoại công việc thường nhật. Gọi điện thoại trong kinh doanh không đòi hỏi những cấu trúc ngữ pháp quá hoa mỹ, mà tập trung vào sự ngắn gọn, rõ ràng, lịch sự và độ chính xác tuyệt đối trong việc tiếp nhận thông tin. Để mở rộng thêm phản xạ giao tiếp trong văn phòng, bạn có thể tham khảo [từ vựng tiếng Anh chuyên đề](/tu-vung/) của chúng tôi.
 
 ## Cấu trúc chuẩn 5 giai đoạn của một cuộc gọi công việc quốc tế
 

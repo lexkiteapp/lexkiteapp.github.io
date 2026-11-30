@@ -83,7 +83,7 @@ qualityScore: 94
 4. *It slipped my mind completely.* (यह बात मेरे दिमाग से बिल्कुल निकल गई थी।)
 5. *Let's catch up over coffee this weekend.* (चलिए इस वीकेंड कॉफी पर मिलते हैं।)
 
-अधिक संदर्भों और लिखित संवादों के लिए आप [स्पोकन इंग्लिश लाइब्रेरी](/speaking/) का अध्ययन कर सकते हैं। यदि आप नौकरी के लिए तैयारी कर रहे हैं, तो [इंग्लिश इंटरव्यू की तैयारी](/hi/blog/job-interview-english-questions-hindi/) और आधिकारिक परीक्षा के लिए [IELTS Speaking Band 7 गाइड](/hi/blog/ielts-speaking-band-7-hindi/) का लाभ उठाएं। साथ ही कार्यस्थल पर लिखित संवाद के लिए [इंग्लिश में ईमेल कैसे लिखें](/hi/blog/professional-email-writing-in-hindi/) भी ज़रूर पढ़ें।
+अधिक संदर्भों और लिखित संवादों के लिए आप [स्पोकन इंग्लिश लाइब्रेरी](/en/speaking/) का अध्ययन कर सकते हैं। यदि आप नौकरी के लिए तैयारी कर रहे हैं, तो [इंग्लिश इंटरव्यू की तैयारी](/hi/blog/job-interview-english-questions-hindi/) और आधिकारिक परीक्षा के लिए [IELTS Speaking Band 7 गाइड](/hi/blog/ielts-speaking-band-7-hindi/) का लाभ उठाएं। साथ ही कार्यस्थल पर लिखित संवाद के लिए [इंग्लिश में ईमेल कैसे लिखें](/hi/blog/professional-email-writing-in-hindi/) भी ज़रूर पढ़ें।
 
 ## आत्म-मूल्यांकन अभ्यास (Self-Check Challenge)
 

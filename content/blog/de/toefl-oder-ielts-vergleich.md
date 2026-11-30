@@ -89,7 +89,7 @@ Testen Sie Ihre Fähigkeiten vorab unter Realbedingungen mit unseren vollständi
 
 Vertiefen Sie Ihr grammatikalisches Fundament mit unserer [Englische Zeiten Übersicht](/de/blog/englische-zeiten-uebersicht/) und verfeinern Sie Ihre Strategien mit [Englisch lernen Tipps](/de/blog/englisch-lernen-tipps/), [Cambridge C1 Advanced Tipps](/de/blog/cambridge-c1-advanced-tipps/) sowie den [IELTS Listening Tipps](/de/blog/ielts-listening-tipps/).
 
-Zusätzliche Beispieltexte beider Testformate finden Sie in unserer Sektion für [akademische Textmuster](/samples/).
+Zusätzliche Beispieltexte beider Testformate finden Sie in unserer Sektion für [akademische Textmuster](/en/samples/).
 
 {{youtube: | TOEFL vs IELTS: Der ultimative Vergleich für Studium und Visum}}
 

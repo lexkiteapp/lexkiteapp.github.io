@@ -156,7 +156,7 @@ Ne soyez plus désemparé face aux imprévus techniques de Zoom, Teams ou Google
 * *„Can everyone see my shared screen? Please let me know once the slides appear.“* (Voyez-vous mon écran partagé ?).
 * *„There seems to be a slight audio lag on the line.“* (Il y a un léger décalage audio).
 
-Pour approfondir votre aisance professionnelle, consultez nos guides complémentaires : valorisez votre profil avec [Faire un CV en anglais](/fr/blog/faire-un-cv-en-anglais/), peaufinez vos communications écrites grâce à [Rédiger un email professionnel en anglais](/fr/blog/rediger-email-professionnel-anglais/), préparez vos futurs entretiens dans [Entretien d embauche en anglais questions](/fr/blog/entretien-embauche-anglais-questions/) et débloquez votre spontanéité avec nos conseils pour [Comment penser en anglais sans traduire](/fr/blog/comment-penser-en-anglais-sans-traduire/). Vous pouvez aussi pratiquer vos intonations orales sur notre [Module de préparation Speaking](/speaking/).
+Pour approfondir votre aisance professionnelle, consultez nos guides complémentaires : valorisez votre profil avec [Faire un CV en anglais](/fr/blog/faire-un-cv-en-anglais/), peaufinez vos communications écrites grâce à [Rédiger un email professionnel en anglais](/fr/blog/rediger-email-professionnel-anglais/), préparez vos futurs entretiens dans [Entretien d embauche en anglais questions](/fr/blog/entretien-embauche-anglais-questions/) et débloquez votre spontanéité avec nos conseils pour [Comment penser en anglais sans traduire](/fr/blog/comment-penser-en-anglais-sans-traduire/). Vous pouvez aussi pratiquer vos intonations orales sur notre [Module de préparation Speaking](/en/speaking/).
 
 {{cta: /app/#/practice/speak | S entraîner aux expressions orales sur Lexkite}}
 

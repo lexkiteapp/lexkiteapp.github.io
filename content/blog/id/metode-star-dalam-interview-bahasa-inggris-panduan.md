@@ -109,7 +109,7 @@ Hindari kata kerja pasif atau samar seperti *"helped with"* atau *"was involved 
 | **pioneer** | Menjadi pelopor inovasi baru | *"I pioneered the adoption of automated model-based code generation tools."* |
 | **quantify** | Mengukur dampak secara berbasis data | *"I quantified system thermal risks and presented the cost-benefit model to the CTO."* |
 
-Untuk terus memperkaya kosa kata teknis dan bisnis Anda, telusuri koleksi lengkap pada [pustaka kosakata bahasa Inggris Lexkite](/id/tu-vung/).
+Untuk terus memperkaya kosa kata teknis dan bisnis Anda, telusuri koleksi lengkap pada [pustaka kosakata bahasa Inggris Lexkite](/en/vocabulary/).
 
 ---
 

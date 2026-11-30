@@ -16,7 +16,7 @@ status: ready
 qualityScore: 95
 ---
 
-Çok uluslu şirketlerde veya küresel uzaktan çalışma ortamlarında yalnızca teknik bilgiye sahip olmak kariyer basamaklarını tırmanmak için yeterli değildir. Toplantı başlamadan önceki o iki dakikalık bekleme süresinde ya da mutfakta kahve doldururken kurulan samimi diyaloglar, çalışma arkadaşlarınızla güven bağı oluşturmanın en kestirme yoludur. Pek çok profesyonel için **iş yerinde ingilizce small talk** yapmak, resmi bir sunum hazırlamaktan daha zorlayıcı gelebilir; çünkü spontane ve samimi olmayı gerektirir. Bu kapsamlı rehberde, soğuk sessizlikleri eriten kalıpları, güvenli sohbet konularını ve kibar konuşma kapatma tekniklerini bir araya getirdik. Farklı iş senaryoları için zengin materyalleri [örnekler ve kaynaklar](/samples/) bölümümüzde inceleyebilirsiniz.
+Çok uluslu şirketlerde veya küresel uzaktan çalışma ortamlarında yalnızca teknik bilgiye sahip olmak kariyer basamaklarını tırmanmak için yeterli değildir. Toplantı başlamadan önceki o iki dakikalık bekleme süresinde ya da mutfakta kahve doldururken kurulan samimi diyaloglar, çalışma arkadaşlarınızla güven bağı oluşturmanın en kestirme yoludur. Pek çok profesyonel için **iş yerinde ingilizce small talk** yapmak, resmi bir sunum hazırlamaktan daha zorlayıcı gelebilir; çünkü spontane ve samimi olmayı gerektirir. Bu kapsamlı rehberde, soğuk sessizlikleri eriten kalıpları, güvenli sohbet konularını ve kibar konuşma kapatma tekniklerini bir araya getirdik. Farklı iş senaryoları için zengin materyalleri [örnekler ve kaynaklar](/en/samples/) bölümümüzde inceleyebilirsiniz.
 
 ![resilient kelimesi ve telaffuz bilgilerini gösteren Lexkite sözlük ekranı](media:dict "Lexkite sözlük uygulamasında iş yerinde ingilizce small talk kalıplarını hızlıca arayın")
 

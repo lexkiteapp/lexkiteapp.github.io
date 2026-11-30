@@ -105,7 +105,7 @@ STAR संक्षिप्त रूप चार क्रमिक चर�
 | **pioneer** | अत्याधुनिक तकनीक को सबसे पहले लागू करना | *"I pioneered the adoption of automated hardware-in-the-loop stress-testing testbenches."* |
 | **quantify** | आंकड़ों द्वारा प्रमाणित करना | *"I quantified risk exposures and presented a probabilistic cost-benefit model to leadership."* |
 
-व्यावसायिक शब्दावली के निरंतर विकास हेतु [Lexkite वोकैबुलरी लाइब्रेरी](/hi/tu-vung/) का उपयोग करें।
+व्यावसायिक शब्दावली के निरंतर विकास हेतु [Lexkite वोकैबुलरी लाइब्रेरी](/en/vocabulary/) का उपयोग करें।
 
 ---
 

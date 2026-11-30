@@ -24,4 +24,5 @@
 "Xong": "Done",
 "Làm lại": "Try again",
 "Tải ảnh": "Save image",
+"Micro đang bị tắt cho Lexkite. Mở Cài đặt của máy (hoặc biểu tượng 🔒 trên thanh địa chỉ), bật Micro và Nhận dạng giọng nói, rồi bấm Làm lại.": "The microphone is off for Lexkite. Open your device Settings (or the 🔒 icon in the address bar), turn on Microphone and Speech Recognition, then tap Try again.",
 }); })(typeof self !== 'undefined' ? self : this);

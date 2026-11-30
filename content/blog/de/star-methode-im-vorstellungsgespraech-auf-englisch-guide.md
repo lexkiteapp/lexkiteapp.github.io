@@ -109,7 +109,7 @@ Ersetzen Sie schwache Verben wie *"helped"* oder *"was responsible for"* durch d
 | **pioneer** | Zukunftsweisende Methoden etablieren | *"I pioneered the adoption of automated infrastructure-as-code testing frameworks."* |
 | **quantify** | Ergebnisse messbar belegen | *"I quantified compliance operational risks and presented the business case to the CFO."* |
 
-Um Ihr berufsbezogenes Fachvokabular kontinuierlich zu erweitern, nutzen Sie den [Lexkite Wortschatzkatalog](/de/tu-vung/) mit nach CEFR gestaffelten Begriffen.
+Um Ihr berufsbezogenes Fachvokabular kontinuierlich zu erweitern, nutzen Sie den [Lexkite Wortschatzkatalog](/en/vocabulary/) mit nach CEFR gestaffelten Begriffen.
 
 ---
 

@@ -170,7 +170,7 @@ Para parafrasear qualquer tema em menos de 2 minutos durante o exame:
 - **Formulação de perguntas**: Domine regras estruturais em [Como fazer perguntas em inglês: regras 5W1H](/pt/blog/como-fazer-perguntas-em-ingles-regras/)
 - **Treino de audição e foco**: Desenvolva seu ouvido com [Ditado em inglês: Dictation no listening](/pt/blog/ditado-em-ingles-dictation-listening/)
 - **Uso de dicionário monolíngue**: Pense em inglês com [Como usar dicionário monolíngue em inglês](/pt/blog/como-usar-dicionario-monolingue-ingles/)
-- **Exemplos em contexto autêntico**: Descubra frases e expressões do dia a dia em nosso [banco de exemplos](/samples/)
+- **Exemplos em contexto autêntico**: Descubra frases e expressões do dia a dia em nosso [banco de exemplos](/en/samples/)
 
 {{youtube: | Como Parafrasear no IELTS 5 Técnicas para Band 8}}
 

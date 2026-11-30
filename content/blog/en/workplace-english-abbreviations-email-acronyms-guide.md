@@ -58,7 +58,7 @@ In modern international business, **workplace english abbreviations** have becom
 
 However, knowing when and how to deploy these abbreviations marks the difference between polished professionalism and casual recklessness. Using unfamiliar jargon with an external client can create confusion or appear discourteous, whereas failing to recognize standard acronyms sent by global colleagues can lead to costly operational delays.
 
-To build a well-rounded foundation in workplace correspondence, explore our guide on [how to write a formal email](/en/blog/how-to-write-a-formal-email/) and strengthen your day-to-day phrasing with [business English idioms](/en/blog/business-english-idioms-workplace-guide/). You can also reinforce key terminology using the [vocabulary catalog](/vocabulary/) on Lexkite.
+To build a well-rounded foundation in workplace correspondence, explore our guide on [how to write a formal email](/en/blog/how-to-write-a-formal-email/) and strengthen your day-to-day phrasing with [business English idioms](/en/blog/business-english-idioms-workplace-guide/). You can also reinforce key terminology using the [vocabulary catalog](/en/vocabulary/) on Lexkite.
 
 ![Looking up resilient in the Lexkite dictionary showing IPA phonetic transcriptions](media:dict "Reviewing the academic word resilient with IPA phonetics and practical examples in the Lexkite digital dictionary")
 
