@@ -152,7 +152,7 @@ $$\text{Accomplished [X], as measured by [Y], by doing [Z]}$$
 * **최적화 및 개선:** *Overhauled, Streamlined, Revamped, Restructured, Accelerated*
 * **분석 및 창출:** *Engineered, Formulated, Maximized, Negotiated, Yielded*
 
-레주메를 완성한 후에는 다음 단계인 [영어 면접 질문 대비법](/ko/blog/yeongeo-myeonjeop-jajunawonun-jilmun/)을 통해 STAR 기법을 숙지하시고, [비즈니스 영어 이메일 표현](/ko/blog/business-yeongeo-email-pyohyeon/)을 참고하여 프로페셔널한 커버레터(Cover Letter)를 작성해 보세요. 문법적 오류를 완벽히 제거하기 위해 [영어 기초 문법 총정리](/ko/blog/yeongeo-gicho-munbeop-chongjeongri/)를 점검하시고, 필수 비즈니스 어휘는 [영단어 암기법](/ko/blog/yeongdaneo-amgibeop/)을 통해 보강하실 수 있습니다. 다양한 직무별 영문 이력서 양식은 [자료실](/samples/)을 자유롭게 활용해 보세요.
+레주메를 완성한 후에는 다음 단계인 [영어 면접 질문 대비법](/ko/blog/yeongeo-myeonjeop-jajunawonun-jilmun/)을 통해 STAR 기법을 숙지하시고, [비즈니스 영어 이메일 표현](/ko/blog/business-yeongeo-email-pyohyeon/)을 참고하여 프로페셔널한 커버레터(Cover Letter)를 작성해 보세요. 문법적 오류를 완벽히 제거하기 위해 [영어 기초 문법 총정리](/ko/blog/yeongeo-gicho-munbeop-chongjeongri/)를 점검하시고, 필수 비즈니스 어휘는 [영단어 암기법](/ko/blog/yeongdaneo-amgibeop/)을 통해 보강하실 수 있습니다. 다양한 직무별 영문 이력서 양식은 [자료실](/en/samples/)을 자유롭게 활용해 보세요.
 
 {{cta: /app/#/library | Lexkite에서 비즈니스 영단어 및 액션 동사 정복하기}}
 

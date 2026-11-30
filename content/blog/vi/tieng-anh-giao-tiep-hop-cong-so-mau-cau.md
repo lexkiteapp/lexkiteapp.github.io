@@ -18,7 +18,7 @@ qualityScore: 95
 
 Trong môi trường làm việc tại các công ty đa quốc gia hoặc các doanh nghiệp có đối tác nước ngoài, tham gia các cuộc họp trực tuyến và trực tiếp bằng tiếng Anh là một phần tất yếu của công việc. Tuy nhiên, không ít nhân sự dù có chuyên môn rất giỏi nhưng lại thường xuyên rơi vào cảnh e ngại, ngồi im lặng từ đầu đến cuối buổi họp vì không biết cách chen lời, ngại ngùng khi phản biện hoặc lo sợ bị đánh giá là bất lịch sự.
 
-Nắm vững nghệ thuật **tiếng anh giao tiếp họp công sở** sẽ giúp bạn phá vỡ rào cản tâm lý này. Cuộc họp quốc tế không phải là nơi thi thố ngữ pháp cầu kỳ, mà là không gian để trao đổi thông tin mạch lạc, bảo vệ quan điểm với thái độ tôn trọng và thúc đẩy hiệu quả công việc chung. Để mở rộng thêm các từ vựng nghề nghiệp, bạn cũng có thể tham khảo [từ vựng tiếng Anh chuyên ngành](/vi/tu-vung/) của chúng tôi.
+Nắm vững nghệ thuật **tiếng anh giao tiếp họp công sở** sẽ giúp bạn phá vỡ rào cản tâm lý này. Cuộc họp quốc tế không phải là nơi thi thố ngữ pháp cầu kỳ, mà là không gian để trao đổi thông tin mạch lạc, bảo vệ quan điểm với thái độ tôn trọng và thúc đẩy hiệu quả công việc chung. Để mở rộng thêm các từ vựng nghề nghiệp, bạn cũng có thể tham khảo [từ vựng tiếng Anh chuyên ngành](/tu-vung/) của chúng tôi.
 
 ## Tại sao giao tiếp trong cuộc họp cần những mẫu câu chuyên dụng?
 

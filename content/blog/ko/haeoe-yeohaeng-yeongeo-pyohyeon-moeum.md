@@ -165,7 +165,7 @@ quiz: [
 * *„I have a severe pounding headache and a mild fever. Do you have over-the-counter painkillers like Tylenol or Ibuprofen?“* (머리가 깨질 듯이 아프고 미열이 있습니다. 타이레놀이나 이부프로펜 같은 진통제가 있나요?)
 * *„My friend is experiencing acute stomach pain and nausea. Please call an ambulance immediately!“* (친구가 극심한 복통과 구토를 겪고 있습니다. 즉시 구급차를 불러주세요!)
 
-자연스러운 억양과 발음을 가다듬기 위해 [영어 발음 교정 가이드](/ko/blog/yeongeo-balum-gyojeong/)를 참고하시고, 머릿속 번역 딜레이를 없애기 위해 [영어로 생각하기 훈련](/ko/blog/yeongeo-ro-saenggakhagi-beonyeok-eopsi/)을 병행해 보세요. 공간 전치사의 활용은 [영어 전치사 in on at 정리](/ko/blog/yeongeo-jeonchisa-in-on-at-chongjeongri/)에서 확인하실 수 있으며, 여행 필수 어휘는 [영단어 암기법](/ko/blog/yeongdaneo-amgibeop/)을 통해 탄탄히 다지실 수 있습니다. 더 많은 여행 회화 스크립트는 [회화 자료실](/speaking/)을 유용하게 확인해 보세요.
+자연스러운 억양과 발음을 가다듬기 위해 [영어 발음 교정 가이드](/ko/blog/yeongeo-balum-gyojeong/)를 참고하시고, 머릿속 번역 딜레이를 없애기 위해 [영어로 생각하기 훈련](/ko/blog/yeongeo-ro-saenggakhagi-beonyeok-eopsi/)을 병행해 보세요. 공간 전치사의 활용은 [영어 전치사 in on at 정리](/ko/blog/yeongeo-jeonchisa-in-on-at-chongjeongri/)에서 확인하실 수 있으며, 여행 필수 어휘는 [영단어 암기법](/ko/blog/yeongdaneo-amgibeop/)을 통해 탄탄히 다지실 수 있습니다. 더 많은 여행 회화 스크립트는 [회화 자료실](/en/speaking/)을 유용하게 확인해 보세요.
 
 {{cta: /app/#/library | Lexkite에서 해외여행 필수 어휘 학습하기}}
 

@@ -18,7 +18,7 @@ qualityScore: 94
 
 L'une des difficultés les plus déroutantes pour les apprenants francophones consiste à choisir entre la forme en *-ing* et l'infinitif précédé de *to*. Doit-on dire *I enjoy to read* ou *I enjoy reading* ? La réponse correcte est sans équivoque *I enjoy reading*. Savoir quand utiliser le **gérondif ou infinitif en anglais** donne souvent l'impression de devoir mémoriser par cœur de fastidieuses listes de verbes. Pourtant, derrière ces structures se cache une logique sémantique profonde qui permet de prédire le bon choix dans l'immense majorité des cas.
 
-Au lieu d'apprendre des colonnes de verbes de manière mécanique, il convient d'observer la perspective temporelle et psychologique de l'action : l'infinitif se tourne généralement vers le **futur, les objectifs et les actions potentielles**, tandis que le gérondif appréhende l'action comme une **expérience vécue, concrète ou en cours de réalisation**. Pour consolider vos bases, n'hésitez pas à explorer notre [guide de grammaire anglaise](/fr/ngu-phap/).
+Au lieu d'apprendre des colonnes de verbes de manière mécanique, il convient d'observer la perspective temporelle et psychologique de l'action : l'infinitif se tourne généralement vers le **futur, les objectifs et les actions potentielles**, tandis que le gérondif appréhende l'action comme une **expérience vécue, concrète ou en cours de réalisation**. Pour consolider vos bases, n'hésitez pas à explorer notre [guide de grammaire anglaise](/en/grammar/).
 
 ## Qu'est-ce que le gérondif ou infinitif en anglais ?
 

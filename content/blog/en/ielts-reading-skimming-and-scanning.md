@@ -118,7 +118,7 @@ Consistently recording your practice sessions and monitoring retention on your [
 
 ![Learning progress and badges dashboard on Lexkite showing level, XP, daily streak, reviewed cards, and six month heatmap](media:stats "Track your daily streak, XP and reviewed cards to keep your reading practice consistent")
 
-You can also explore full-length practice tests and model essays in our [sample library](/samples/) to benchmark your performance against official band descriptors.
+You can also explore full-length practice tests and model essays in our [sample library](/en/samples/) to benchmark your performance against official band descriptors.
 
 {{cta: /#/reading | Practice IELTS reading on Lexkite}}
 

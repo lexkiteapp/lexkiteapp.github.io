@@ -95,7 +95,7 @@ O maior inimigo na Task 2 é começar a escrever sem planejar. Gerencie seus 40 
 2. **Redação do texto (28 a 30 minutos):** Escreva focado na estrutura de 4 parágrafos, acompanhando a contagem visual para garantir entre 260 e 280 palavras.
 3. **Revisão obrigatória (3 a 5 minutos):** Releia com atenção exclusiva para caçar erros bobos de concordância verbal, plurais ausentes, preposições e ortografia. Essa conferência final pode salvar até 0.5 ponto na sua nota.
 
-Não se esqueça de treinar também a outra metade da prova acessando o [módulo de Task 1](/#/task1), e veja exemplos reais em nossa página de [modelos de texto](/samples/). Para quem avalia alternativas de exames internacionais, vale conferir também [como se preparar para o TOEFL iBT](/pt/blog/toefl-ibt-como-funciona-preparacao/) e as técnicas de comunicação no guia [como escrever um e-mail formal em inglês](/pt/blog/como-escrever-email-em-ingles-formal/) ou as nossas [dicas de IELTS Listening](/pt/blog/dicas-ielts-listening/).
+Não se esqueça de treinar também a outra metade da prova acessando o [módulo de Task 1](/#/task1), e veja exemplos reais em nossa página de [modelos de texto](/en/samples/). Para quem avalia alternativas de exames internacionais, vale conferir também [como se preparar para o TOEFL iBT](/pt/blog/toefl-ibt-como-funciona-preparacao/) e as técnicas de comunicação no guia [como escrever um e-mail formal em inglês](/pt/blog/como-escrever-email-em-ingles-formal/) ou as nossas [dicas de IELTS Listening](/pt/blog/dicas-ielts-listening/).
 
 {{youtube: | Estrutura de redação nota 7 ou mais no IELTS Writing Task 2}}
 

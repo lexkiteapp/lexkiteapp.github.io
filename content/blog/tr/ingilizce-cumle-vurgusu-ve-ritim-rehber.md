@@ -130,7 +130,7 @@ Düşünce öbekleri halinde konuşmak, teknik verileri ve metrikleri yabancı m
 
 Olumlu cümledeki yardımcı fiil *"can"* aşırı sert ve güçlü form /kæn/ ile söylenirse, karşı taraf bunu olumsuz *"can't"* /kænt/ olarak algılayabilir. Gevşek zayıf form /kən/ kullanımı operasyonel hataları engeller.
 
-Sektörel terim dağarcığınızı pekiştirmek için [İngilizce kelime dağarcığı listeleri](/tr/vocabulary/) içeriğimizi ziyaret edebilirsiniz.
+Sektörel terim dağarcığınızı pekiştirmek için [İngilizce kelime dağarcığı listeleri](/en/vocabulary/) içeriğimizi ziyaret edebilirsiniz.
 
 ---
 

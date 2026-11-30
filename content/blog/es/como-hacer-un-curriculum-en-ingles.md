@@ -148,7 +148,7 @@ Muchos hispanohablantes cometen descuidos que delatan una traducción automátic
 
 Una vez que tu currículum capte la atención del equipo de selección, el siguiente paso será la entrevista de trabajo. Prepárate a fondo con nuestra guía de [entrevista de trabajo en inglés preguntas](/es/blog/entrevista-de-trabajo-en-ingles-preguntas/) y aprende a redactar una carta de presentación impecable con [cómo escribir un email formal en inglés](/es/blog/como-escribir-un-email-formal-en-ingles/).
 
-Cuida no confundir términos como *resume* con "resumen" repasando [falsos amigos inglés español](/es/blog/falsos-amigos-ingles-espanol/) y pule tus colocaciones con [diferencia entre make y do en inglés](/es/blog/diferencia-entre-make-y-do-en-ingles/). Consulta también nuestros [modelos de texto](/samples/) corporativos.
+Cuida no confundir términos como *resume* con "resumen" repasando [falsos amigos inglés español](/es/blog/falsos-amigos-ingles-espanol/) y pule tus colocaciones con [diferencia entre make y do en inglés](/es/blog/diferencia-entre-make-y-do-en-ingles/). Consulta también nuestros [modelos de texto](/en/samples/) corporativos.
 
 {{cta: /app/#/library | Explorar vocabulario profesional en Lexkite}}
 

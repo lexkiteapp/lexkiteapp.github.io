@@ -173,7 +173,7 @@ Carlos Silva
 Customer Experience Lead | Lexkite Inc.
 ```
 
-Descubra mais referências em nossa página de [modelos de correspondência](/samples/).
+Descubra mais referências em nossa página de [modelos de correspondência](/en/samples/).
 
 Pedidos educados com *could* e *would* são explicados no guia de [verbos modais em inglês](/pt/blog/verbos-modais-em-ingles/).
 

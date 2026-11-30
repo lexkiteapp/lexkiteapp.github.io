@@ -18,7 +18,7 @@ qualityScore: 95
 
 Di lingkungan perusahaan multinasional dan tim kerja jarak jauh global, kemajuan karier tidak hanya ditentukan oleh keahlian teknis atau laporan presentasi yang kaku. Jauh sebelum kontrak bisnis disepakati atau strategi diputuskan di ruang rapat dewan direksi, jalinan rasa percaya sering kali terbangun pada menit-menit santai sebelum pertemuan dimulai atau saat berpapasan di pantry kantor. Namun, banyak profesional merasa cemas saat harus melakukan obrolan ringan karena takut kehabisan bahan pembicaraan atau terjebak dalam keheningan yang canggung.
 
-Menguasai **small talk bahasa inggris** membantu Anda mencairkan suasana secara natural, meruntuhkan batasan lintas budaya dengan rekan internasional, serta memancarkan kepemimpinan yang luwes dan ramah. Baik sebelum sesi rapat virtual maupun saat rehat makan siang di konferensi internasional, percakapan santai adalah perekat sosial penting dalam dunia kerja. Anda dapat menelusuri ragam templat percakapan lainnya di [koleksi sampel Lexkite](/samples/).
+Menguasai **small talk bahasa inggris** membantu Anda mencairkan suasana secara natural, meruntuhkan batasan lintas budaya dengan rekan internasional, serta memancarkan kepemimpinan yang luwes dan ramah. Baik sebelum sesi rapat virtual maupun saat rehat makan siang di konferensi internasional, percakapan santai adalah perekat sosial penting dalam dunia kerja. Anda dapat menelusuri ragam templat percakapan lainnya di [koleksi sampel Lexkite](/en/samples/).
 
 ![Tampilan kamus Lexkite menampilkan kata resilient lengkap dengan simbol fonetik IPA dan kolokasi](media:dict "Temukan frasa percakapan santai dan kolokasi praktis bahasa Inggris di kamus Lexkite")
 

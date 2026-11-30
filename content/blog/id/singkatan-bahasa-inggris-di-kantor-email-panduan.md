@@ -58,7 +58,7 @@ Dalam dinamika komunikasi bisnis global saat ini, penggunaan **singkatan bahasa 
 
 Kendati demikian, kecakapan dalam memilih waktu dan cara menggunakannya adalah penentu antara citra profesional yang matang dan kesan ceroboh. Memakai akronim rumit kepada klien baru dapat menimbulkan kebingungan atau terkesan tidak santun, sedangkan kegagalan memahami singkatan mendasar dari rekan kerja asing berpotensi memicu keterlambatan proyek yang fatal.
 
-Untuk melatih kemampuan menulis korespondensi formal, Anda dapat membaca panduan [cara menulis email bahasa Inggris bisnis](/id/blog/cara-menulis-email-bahasa-inggris-bisnis/) dan memperkaya kosakata harian melalui [idiom bahasa Inggris di tempat kerja](/id/blog/idiom-bahasa-inggris-di-tempat-kerja/). Selain itu, Anda juga dapat menelusuri ragam istilah akademis di [katalog kosakata](/vocabulary/) Lexkite.
+Untuk melatih kemampuan menulis korespondensi formal, Anda dapat membaca panduan [cara menulis email bahasa Inggris bisnis](/id/blog/cara-menulis-email-bahasa-inggris-bisnis/) dan memperkaya kosakata harian melalui [idiom bahasa Inggris di tempat kerja](/id/blog/idiom-bahasa-inggris-di-tempat-kerja/). Selain itu, Anda juga dapat menelusuri ragam istilah akademis di [katalog kosakata](/en/vocabulary/) Lexkite.
 
 ![Pencarian kata resilient di kamus Lexkite lengkap dengan transkripsi fonetik IPA](media:dict "Mencari kata akademis resilient lengkap dengan transkripsi fonetik IPA dan contoh kalimat kontekstual di kamus Lexkite")
 

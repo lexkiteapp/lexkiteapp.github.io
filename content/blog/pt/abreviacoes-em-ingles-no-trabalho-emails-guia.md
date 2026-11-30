@@ -58,7 +58,7 @@ No ecossistema corporativo internacional moderno, o emprego das **abreviações 
 
 Contudo, conhecer o momento oportuno e o tom adequado para usá-las define o limiar entre uma postura executiva refinada e uma impressão de descuido amador. Utilizar acrônimos obscuros com clientes externos pode gerar mal-entendidos embaraçosos, enquanto desconhecer as siglas fundamentais enviadas por colegas de equipes internacionais acarreta atrasos desnecessários em entregas essenciais.
 
-Para consolidar sua comunicação formal por escrito, consulte nosso guia sobre [como escrever email em inglês formal](/pt/blog/como-escrever-email-em-ingles-formal/) e enriqueça suas conversas diárias com as [expressões idiomáticas em inglês para o trabalho](/pt/blog/expressoes-idiomaticas-em-ingles-para-o-trabalho/). Além disso, você pode explorar vocabulários temáticos em nosso [catálogo de vocabulário](/vocabulary/) no Lexkite.
+Para consolidar sua comunicação formal por escrito, consulte nosso guia sobre [como escrever email em inglês formal](/pt/blog/como-escrever-email-em-ingles-formal/) e enriqueça suas conversas diárias com as [expressões idiomáticas em inglês para o trabalho](/pt/blog/expressoes-idiomaticas-em-ingles-para-o-trabalho/). Além disso, você pode explorar vocabulários temáticos em nosso [catálogo de vocabulário](/en/vocabulary/) no Lexkite.
 
 ![Consulta do vocabulário formal resilient no dicionário digital Lexkite](media:dict "Pesquisa do termo acadêmico resilient com símbolos fonéticos IPA e exemplos contextuais no dicionário Lexkite")
 

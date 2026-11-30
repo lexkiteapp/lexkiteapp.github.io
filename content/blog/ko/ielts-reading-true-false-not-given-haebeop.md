@@ -93,7 +93,7 @@ False와 Not Given의 차이를 체감하기 위해 다음 예시 텍스트를 �
 
 1. **난이도별 지문 훈련:** Lexkite의 [리딩 라이브러리](/#/reading)를 활용하여 지문과 문제가 나란히 배치된 환경에서 근거 문장에 줄을 그어가며 푸는 연습을 하세요.
 2. **오답 노트를 통한 약점 분석:** 틀린 문제는 자동으로 [Mistake Log](/#/mistakes)에 누적되므로, 자신이 어휘 패러프레이징에 취약한지 한정사 판별에 취약한지 주기적으로 점검하세요.
-3. **독해력의 유기적 확장:** [ielts reading skimming scanning gongbubeop](/ko/blog/ielts-reading-skimming-scanning-gongbubeop/)을 통해 빠른 정보 탐색력을 기르고, [ielts paraphrasing mandeulgi bibeop](/ko/blog/ielts-paraphrasing-mandeulgi-bibeop/)과 [ielts collocation yeongeo yeoneo chongjeongri](/ko/blog/ielts-collocation-yeongeo-yeoneo-chongjeongri/)를 연계 학습하세요. 어휘 기억 고착화에는 [gangeok banbok daneo amgi fsrs](/ko/blog/gangeok-banbok-daneo-amgi-fsrs/)를 활용하고, 문법 기초는 당사의 [/ngu-phap/](/ngu-phap/) 자료실을 이용하시면 됩니다.
+3. **독해력의 유기적 확장:** [ielts reading skimming scanning gongbubeop](/ko/blog/ielts-reading-skimming-scanning-gongbubeop/)을 통해 빠른 정보 탐색력을 기르고, [ielts paraphrasing mandeulgi bibeop](/ko/blog/ielts-paraphrasing-mandeulgi-bibeop/)과 [ielts collocation yeongeo yeoneo chongjeongri](/ko/blog/ielts-collocation-yeongeo-yeoneo-chongjeongri/)를 연계 학습하세요. 어휘 기억 고착화에는 [gangeok banbok daneo amgi fsrs](/ko/blog/gangeok-banbok-daneo-amgi-fsrs/)를 활용하고, 문법 기초는 당사의 [/ngu-phap/](/en/grammar/) 자료실을 이용하시면 됩니다.
 
 
 ## 고난도 동의어 치환과 문장 구조 변형에 대비하는 법

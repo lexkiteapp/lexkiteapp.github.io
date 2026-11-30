@@ -18,7 +18,7 @@ qualityScore: 95
 
 Dans les entreprises multinationales et les équipes réparties à l'international, la maîtrise du vocabulaire scolaire formel montre vite ses limites face au rythme des échanges quotidiens. Très naturellement, les collaborateurs et managers anglophones natifs parsèment leurs interventions d'**expressions idiomatiques anglais au travail** (business idioms) pour cadrer des projets, exprimer des réserves avec diplomatie ou dynamiser un échange. Traduire ces formules mot à mot mène inévitablement à des contresens déroutants.
 
-Comprendre ces figures de style vous permet d'interagir avec assurance lors des comités de direction, de décoder les attentes hiérarchiques implicites et de structurer des argumentations percutantes. Retrouvez d'autres modèles de communication utiles dans notre [répertoire d'exemples Lexkite](/samples/).
+Comprendre ces figures de style vous permet d'interagir avec assurance lors des comités de direction, de décoder les attentes hiérarchiques implicites et de structurer des argumentations percutantes. Retrouvez d'autres modèles de communication utiles dans notre [répertoire d'exemples Lexkite](/en/samples/).
 
 ![Écran du dictionnaire Lexkite affichant la fiche du mot resilient avec phonétique IPA et collocations](media:dict "Consultez les expressions professionnelles et termes corporate en anglais sur le dictionnaire Lexkite")
 

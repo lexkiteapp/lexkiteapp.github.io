@@ -18,7 +18,7 @@ qualityScore: 95
 
 Khi ứng tuyển vào các tập đoàn đa quốc gia, công ty công nghệ lớn hoặc nộp hồ sơ xin học bổng du học, hồ sơ của bạn thường không đến thẳng tay người quản lý tuyển dụng. Trước khi một chuyên viên nhân sự đọc hồ sơ, CV của bạn phải vượt qua hệ thống quét tự động có tên là **ATS (Applicant Tracking System)**. Nếu không biết **cách viết cv tiếng anh chuẩn ats**, nhiều hồ sơ ứng viên sẽ bị loại ngay từ vòng quét đầu tiên chỉ vì định dạng lỗi hoặc thiếu từ khóa cốt lõi, dù ứng viên có năng lực chuyên môn rất tốt.
 
-Một bản CV tiếng Anh chuyên nghiệp không đòi hỏi thiết kế đồ họa hoa mỹ hay màu sắc sặc sỡ. Ngược lại, điều các thuật toán ATS và nhà tuyển dụng quốc tế đánh giá cao nhất là cấu trúc rõ ràng, nội dung súc tích, định dạng tương thích và các động từ hành động (*Action Verbs*) thể hiện kết quả định lượng cụ thể. Để làm giàu thêm vốn từ chuyên môn cho hồ sơ, bạn có thể tham khảo [từ vựng tiếng Anh theo chủ đề](/vi/tu-vung/) của chúng tôi.
+Một bản CV tiếng Anh chuyên nghiệp không đòi hỏi thiết kế đồ họa hoa mỹ hay màu sắc sặc sỡ. Ngược lại, điều các thuật toán ATS và nhà tuyển dụng quốc tế đánh giá cao nhất là cấu trúc rõ ràng, nội dung súc tích, định dạng tương thích và các động từ hành động (*Action Verbs*) thể hiện kết quả định lượng cụ thể. Để làm giàu thêm vốn từ chuyên môn cho hồ sơ, bạn có thể tham khảo [từ vựng tiếng Anh theo chủ đề](/tu-vung/) của chúng tôi.
 
 ## Hệ thống ATS là gì và cơ chế quét CV hoạt động như thế nào?
 

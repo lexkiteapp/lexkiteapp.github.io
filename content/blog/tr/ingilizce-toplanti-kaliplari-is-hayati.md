@@ -143,7 +143,7 @@ Başarılı bir toplantı net görev paylaşımları ve sonraki adımlarla sonla
 - *"We are out of time for today. Thank you all for your valuable contributions."* (Bugünlük süremiz bitti. Değerli katkılarınız için hepinize teşekkürler.)
 - *"I will send out the meeting minutes by the end of the day."* (Toplantı tutanaklarını gün sonuna kadar ileteceğim.)
 
-Genel dil öğrenme sürecinizi hızlandırmak için [İngilizce konuşma ve speaking rehberimize](/speaking/) göz atabilir, çalışma disiplini için [İngilizce nasıl öğrenilir](/tr/blog/ingilizce-nasil-ogrenilir/) rehberimizi okuyabilirsiniz.
+Genel dil öğrenme sürecinizi hızlandırmak için [İngilizce konuşma ve speaking rehberimize](/en/speaking/) göz atabilir, çalışma disiplini için [İngilizce nasıl öğrenilir](/tr/blog/ingilizce-nasil-ogrenilir/) rehberimizi okuyabilirsiniz.
 
 {{cta: /speaking/ | İş İngilizcesi Konuşma Pratiklerine Başla}}
 

@@ -51,7 +51,7 @@ Nerves in a second language usually come from three places:
 - **Fear of sounding rude.** Many textbook phrases are grammatically correct but socially odd. *Give me a coffee* is understandable, yet it can sound blunt.
 - **No exit plan.** You worry about what happens if you do not understand the reply.
 
-All three shrink with the same fix, and you can see more model answers on the [speaking samples](/speaking/) page: a short, rehearsed toolkit for each situation, plus a few rescue phrases for when things go off-script. You do not need a big vocabulary for that. You need the right 6 to 8 phrases per situation, said aloud until they feel boring.
+All three shrink with the same fix, and you can see more model answers on the [speaking samples](/en/speaking/) page: a short, rehearsed toolkit for each situation, plus a few rescue phrases for when things go off-script. You do not need a big vocabulary for that. You need the right 6 to 8 phrases per situation, said aloud until they feel boring.
 
 ## Level 1: four situations for your first week
 

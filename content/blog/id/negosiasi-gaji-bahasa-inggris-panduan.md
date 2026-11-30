@@ -18,7 +18,7 @@ qualityScore: 95
 
 Mengikuti perundingan kompensasi kerja di perusahaan multinasional menuntut ketelitian diplomatis, argumentasi berbasis data pasar, dan ketenangan emosi yang kuat. Menguasai **negosiasi gaji bahasa inggris** membekali para insinyur, profesional data, dan manajer untuk mengartikulasikan pencapaian teknis secara berbobot, menyelaraskan angka penawaran dengan batas skala industri global, serta mengamankan paket imbalan yang memuaskan tanpa merusak hubungan kerja dengan manajemen.
 
-Baik ketika Anda sedang meninjau surat penawaran kerja (job offer letter) perdana maupun mempersiapkan sesi evaluasi kinerja tahunan, menerapkan pendekatan terstruktur akan mengubah momen negosiasi yang menegangkan menjadi kesepakatan bisnis yang saling menguntungkan. Untuk memperkaya perbendaharaan istilah korporat sebelum sesi penawaran tiba, kunjungi direktori [kosakata bahasa Inggris Lexkite](/id/vocabulary/).
+Baik ketika Anda sedang meninjau surat penawaran kerja (job offer letter) perdana maupun mempersiapkan sesi evaluasi kinerja tahunan, menerapkan pendekatan terstruktur akan mengubah momen negosiasi yang menegangkan menjadi kesepakatan bisnis yang saling menguntungkan. Untuk memperkaya perbendaharaan istilah korporat sebelum sesi penawaran tiba, kunjungi direktori [kosakata bahasa Inggris Lexkite](/en/vocabulary/).
 
 Dalam panduan mendalam ini, kami memaparkan kerangka kerja 4 tahap dalam bernegosiasi, mengulas frasa sanggahan (counter-offer) yang elegan, dan menganalisis dialog nyata antara seorang Big Data Stream Processing Architect dan Vice President of Talent.
 

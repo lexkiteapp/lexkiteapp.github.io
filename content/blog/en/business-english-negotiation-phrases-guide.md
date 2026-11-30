@@ -18,7 +18,7 @@ qualityScore: 95
 
 Stepping into a high-stakes commercial negotiation with international partners or enterprise vendors requires tactical foresight and linguistic finesse. Many capable sales leaders and procurement specialists possess unmatched market acumen, yet falter when trying to soften counteroffers, de-escalate budget impasses, or protect margins without sounding adversarial across cultural divides.
 
-Mastering targeted **business english negotiation phrases** provides the communicative leverage needed to lead commercial discussions with poise. International dealmaking is not a zero-sum debate; it is an exercise in strategic diplomacy designed to construct durable, win-win commercial frameworks. To expand your foundational business terminology, explore our curated [English vocabulary resources](/en/tu-vung/).
+Mastering targeted **business english negotiation phrases** provides the communicative leverage needed to lead commercial discussions with poise. International dealmaking is not a zero-sum debate; it is an exercise in strategic diplomacy designed to construct durable, win-win commercial frameworks. To expand your foundational business terminology, explore our curated [English vocabulary resources](/en/vocabulary/).
 
 ## The 4 Chronological Stages of Cross-Border Commercial Negotiations
 

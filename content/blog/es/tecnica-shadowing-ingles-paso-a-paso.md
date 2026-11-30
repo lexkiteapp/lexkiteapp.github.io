@@ -141,7 +141,7 @@ No necesitas dedicarle horas al día; la constancia vence a la intensidad espor�
 - **Pronunciación de terminaciones**: Domina las reglas fonéticas con [Pronunciación de -ed en inglés](/es/blog/pronunciacion-ed-en-ingles/)
 - **Alfabeto Fonético Internacional**: Aprende los símbolos clave en [Guía de pronunciación IPA en inglés](/es/blog/guia-pronunciacion-ipa-ingles/)
 - **Estructura para entrevistas orales**: Supera el examen con [IELTS Speaking Parte 2 y 3 estructura y frases](/es/blog/ielts-speaking-parte-2-y-3-estructura/)
-- **Ejemplos conversacionales auténticos**: Consulta frases reales en nuestro [banco de ejemplos contextuales](/samples/)
+- **Ejemplos conversacionales auténticos**: Consulta frases reales en nuestro [banco de ejemplos contextuales](/en/samples/)
 
 {{youtube: | Técnica Shadowing Inglés 5 Pasos para Hablar con Fluidez}}
 

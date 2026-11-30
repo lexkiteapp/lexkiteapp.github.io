@@ -10,6 +10,7 @@
 "Link thử thách không dùng được lúc này – thử lại sau.":"挑战链接暂时无法使用，请稍后再试。",
 "Làm lại":"再试一次",
 "Lưu loát":"流利度",
+"Micro đang bị tắt cho Lexkite. Mở Cài đặt của máy (hoặc biểu tượng 🔒 trên thanh địa chỉ), bật Micro và Nhận dạng giọng nói, rồi bấm Làm lại.":"Lexkite 的麦克风已关闭。请打开设备“设置”（或地址栏的 🔒 图标），开启“麦克风”和“语音识别”，然后点按“再试一次”。",
 "Mình nói tiếng Anh được {s}/100 ({c}) trên Lexkite. Bạn hơn được không? {url}":"我在 Lexkite 的英语口语得了 {s}/100（{c}）。你能超过我吗？{url}",
 "Nhận điểm nói, thách bạn bè":"拿到分数，挑战好友",
 "Phát âm":"发音",

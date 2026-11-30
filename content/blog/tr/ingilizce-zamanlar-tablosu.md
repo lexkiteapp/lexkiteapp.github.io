@@ -134,7 +134,7 @@ Geçmişte yaşanmış hikayeleri, raporları ve tamamlanmış süreçleri ifade
 
 Zaman kiplerini sağlam bir temele oturttuktan sonra, YDS ve YÖKDİL gibi sınavlarda bağlaç sorularını daha hızlı çözmek için [YDS Soru Çözme Teknikleri](/tr/blog/yds-soru-cozme-teknikleri/) rehberimizi inceleyebilirsiniz. Kelime dağarcığınızı zenginleştirmek için ise [İngilizce Kelime Ezberleme](/tr/blog/ingilizce-kelime-ezberleme/) taktiklerimize ve [İngilizce Nasıl Öğrenilir](/tr/blog/ingilizce-nasil-ogrenilir/) kılavuzumuza göz atabilirsiniz.
 
-Tüm temel kuralların ve kalıpların yer aldığı genel listelere [Gramer Kuralları Sayfamızdan](/ngu-phap/) ulaşabilirsiniz.
+Tüm temel kuralların ve kalıpların yer aldığı genel listelere [Gramer Kuralları Sayfamızdan](/en/grammar/) ulaşabilirsiniz.
 
 {{youtube: | İngilizce Zamanlar Tablosu: 12 Tense Mantığı ve Formüllerin Kolay Özeti}}
 

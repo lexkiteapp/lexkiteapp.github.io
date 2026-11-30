@@ -128,7 +128,7 @@ Aplicar la estructura AREA te garantiza entre 30 y 45 segundos de respuesta impe
 
 Para enriquecer tus respuestas orales con colocaciones naturales, revisa los [phrasal verbs más usados](/es/blog/phrasal-verbs-mas-usados/) y complementa tus técnicas de comprensión auditiva con nuestros [consejos para IELTS Listening](/es/blog/consejos-ielts-listening/).
 
-Si buscas inspiración para organizar argumentos complejos de forma lógica, estudia las estructuras de redacción en [consejos para IELTS Writing Task 2](/es/blog/consejos-ielts-writing-task-2/) y las estrategias de análisis rápido en [técnicas skimming scanning ielts reading](/es/blog/tecnicas-skimming-scanning-ielts-reading/). Puedes ver también transcripciones auténticas en nuestra sección de [conversación práctica](/speaking/).
+Si buscas inspiración para organizar argumentos complejos de forma lógica, estudia las estructuras de redacción en [consejos para IELTS Writing Task 2](/es/blog/consejos-ielts-writing-task-2/) y las estrategias de análisis rápido en [técnicas skimming scanning ielts reading](/es/blog/tecnicas-skimming-scanning-ielts-reading/). Puedes ver también transcripciones auténticas en nuestra sección de [conversación práctica](/en/speaking/).
 
 Si quieres profundizar solo en la discusión final, tenemos una guía completa de la [IELTS Speaking parte 3](/es/blog/ielts-speaking-parte-3-consejos/) con seis tipos de pregunta.
 
