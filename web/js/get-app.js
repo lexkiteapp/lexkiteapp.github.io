@@ -82,7 +82,7 @@
     if (D.readyState === 'complete') later(); else W.addEventListener('load', later);
     W.addEventListener('message', function (e) { if (ready && e.source === W && e.data && e.data.lkBridge) setTimeout(scan, 50); });
   }
-  // /get trên máy tính → landing?to=install: cuộn sau khi nạp xong CSS trễ (dùng #install thì đang đứng giữa trang lúc CSS áp vào, CLS ≈ 1)
-  if (/[?&]to=install\b/.test(location.search)) { var toI = function () { var x = D.getElementById('install'); if (x) x.scrollIntoView(); }; if (D.readyState === 'complete') toI(); else W.addEventListener('load', toI); }
+  // /get trên máy tính → landing?to=install: cuộn sau khi CSS trễ (link[data-swap]) đã áp xong, không chỉ sau load – cuộn trước đó gây CLS 0,48 lúc đo ngẫu nhiên (dùng #install thì đang đứng giữa trang lúc CSS áp vào, CLS ≈ 1)
+  if (/[?&]to=install\b/.test(location.search)) { var toI = function () { var x = D.getElementById('install'); if (!x) return; var n = 0; (function go() { var pend = D.querySelectorAll('link[data-swap]'), wait = false; for (var i = 0; i < pend.length; i++) if (pend[i].media !== 'all') wait = true; if (wait && n++ < 40) return void setTimeout(go, 50); W.requestAnimationFrame(function () { x.scrollIntoView(); }); })(); }; if (D.readyState === 'complete') toI(); else W.addEventListener('load', toI); }
   W.LKGetApp = { kind: kind, scan: scan, open: open };
 })(window, document);
