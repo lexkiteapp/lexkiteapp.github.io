@@ -1,5 +1,5 @@
 {
- "total": 78.6,
+ "total": 82.3,
  "areas": {
   "vocab": {
    "name": "Kho từ",
@@ -412,8 +412,8 @@
   },
   "quality": {
    "name": "Chất lượng đề",
-   "score": 63,
-   "coverage": 63,
+   "score": 96.1,
+   "coverage": 96.1,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -447,7 +447,7 @@
     },
     {
      "k": "qua giám khảo LLM (mẫu ≥ 1.500)",
-     "have": 0,
+     "have": 94.4,
      "std": 100,
      "w": 35,
      "future": true
