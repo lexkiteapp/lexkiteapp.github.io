@@ -6,29 +6,13 @@
   'use strict';
   const VER = 'v1.0-1939ad2'; // = commit Hugging Face onnx-community/Kokoro-82M-v1.0-ONNX được chép lên R2 (scripts/cdn/kokoro-model.mjs)
   const HOSTS = [`https://audio.lexkite.com/kokoro/${VER}/`];
-  const SHA = { 'onnx/model_quantized.onnx': 'fbae9257e1e05ffc727e951ef9b9c98418e6d79f1c9b6b13bd59f5c9028a1478', 'onnx/model_fp16.onnx': 'ba4527a874b42b21e35f468c10d326fdff3c7fc8cac1f85e9eb6c0dfc35c334a' };
+  const SHA = { 'onnx/model_quantized.onnx': 'fbae9257e1e05ffc727e951ef9b9c98418e6d79f1c9b6b13bd59f5c9028a1478' };
   const RTF_MAX = 0.6, FREE_MIN = 300 * 2 ** 20, MODEL_MB = 92, CACHES = ['transformers-cache', 'kokoro-voices', 'lk-kl-audio'], IDLE_MS = 10 * 60e3, GEN_TIMEOUT = 8000, WARM_TIMEOUT = 30000, LRU = 300, AUDIO_CACHE = 'lk-kl-audio', BG_RTF = 2.5, BG_MAX = 20, BG_TIMEOUT = 25000;
   const P = {
     // Cấp máy: 'wasm' | 'off'. e = { ios, mem, cores, probe, user, iosFlag }
-    tier(e) { return P.offWhy(e) ? 'off' : P.gpuTry(e) ? 'gpu' : 'wasm'; },
-    // WebGPU fp16 (30/11, đo thật Apple GPU: RTF 0,22 so với wasm q8 1,45; q8 trên WebGPU lỗi tiếng nên không dùng). e.gpu = adapter có shader-f16 và công tắc từ xa cho phép.
-    // Bị chặn tạm khi lần đo gần nhất hỏng/chậm/tiếng bất thường (gprobe). Máy thiếu RAM/iOS/người dùng tắt vẫn off như cũ; máy chậm wasm (probe/cores) được thử GPU.
-    gpuBlocked: e => !!(e.gprobe && e.gprobe.v === VER && e.gprobe.off && Date.now() - e.gprobe.at < P.gpuDays(e.gprobe) * 864e5),
-    gpuTry: e => !!e.gpu && !P.gpuBlocked(e) && e.user !== 'off' && !(e.ios && !e.iosFlag) && !(e.mem != null && e.mem < 4),
-    gpuDays: r => (r.rtf == null ? 3 : 7),
-    gpuRemote(c, b) { c = c || {}; if (c.klg === '0' || c.klg === false || c.klg === 'false') return false; if (c.klg_pct == null || c.klg_pct === '') return true; const p = +c.klg_pct; return p > 0 && b < p; },
-    // Tiếng sạch (không cần tai): mẫu hữu hạn, đỉnh/độ to hợp lý (không câm, không nổ), độ dài khớp số chữ (≈ 17 chữ/giây ở tốc độ 1; đo 22–30/11: 17,0 / 16,7 / 17,4). q8-WebGPU hỏng thường ra NaN/nhiễu/câm.
-    pcmOk(pcm, sr, text) {
-      let n = pcm.length, pk = 0, s2 = 0; if (!n || !sr) return false;
-      for (let i = 0; i < n; i++) { const v = pcm[i]; if (!isFinite(v)) return false; const a = Math.abs(v); if (a > pk) pk = a; s2 += v * v; }
-      const rms = Math.sqrt(s2 / n), est = String(text || '').length / 17, dur = n / sr;
-      return pk >= 0.05 && pk <= 1.5 && rms >= 0.01 && rms <= 0.3 && (est < 1 || (dur >= est * 0.6 && dur <= est * 1.5));
-    },
-    gpuRecord(rtf, bad, now) { return { v: VER, at: now, off: !!bad || rtf == null || !(rtf <= RTF_MAX), rtf: rtf == null ? null : +rtf.toFixed(2), why: bad ? 'bad' : rtf == null ? 'err' : '' }; },
-    gpuBucket: r => (r == null ? 'gto' : r <= 0.6 ? 'g06' : 'g10'),
+    tier(e) { return P.offWhy(e) ? 'off' : 'wasm'; },
     // Vì sao máy bị 'off' ('' = không off): user | probe | ios | mem | cores – để đo từng nhóm trong số đếm giọng máy (LX-1004)
-    offWhy(e) { const w = P.offWhyWasm(e); return (w === 'probe' || w === 'cores') && P.gpuTry(e) ? '' : w; }, // GPU được thử → wasm chậm/ít nhân không còn là lý do tắt
-    offWhyWasm(e) {
+    offWhy(e) {
       if (e.user === 'off') return 'user';
       if (e.probe && e.probe.v === VER && e.probe.off && Date.now() - e.probe.at < P.probeDays(e.probe) * 864e5) return 'probe';
       if (e.ios && !e.iosFlag) return 'ios';
@@ -53,7 +37,7 @@
     // navigator.storage.persist() trên Firefox bật hộp thoại xin quyền → không gọi (Chromium/WebKit cấp im lặng theo mức dùng)
     persistOk: ua => !/Firefox\//.test(ua || ''),
     // Lý do: 'idle' = nạp nền lúc rảnh (mọi phiên; phiên đầu chờ lâu hơn – idleDelay); 'dynamic' / 'listening' = người dùng vừa cần; 'user' = vừa bật trong Cài đặt
-    reasonOk(r, sessions) { return r === 'idle' ? sessions >= 1 : r === 'dynamic' || r === 'listening' || r === 'user' || r === 'retry'; },
+    reasonOk(r, sessions) { return r === 'idle' ? sessions >= 1 : r === 'dynamic' || r === 'listening' || r === 'user'; },
     // ms từ lúc nạp klocal.js tới khi xin nạp nền: phiên đầu 60 s (để màn chào/học thử trôi mượt, không tranh mạng), sau đó 20 s
     idleDelay: sessions => (sessions < 2 ? 60e3 : 20e3),
     rtfOk: (genMs, durMs) => durMs > 0 && genMs / durMs <= RTF_MAX,
@@ -94,14 +78,12 @@
 
   const ls = { get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch (e) { /* bỏ qua */ } } };
   const LA = () => g.LKAudio || null, note = (k, i) => { const a = LA(); if (a) a.note(k, i); };
-  const kp = (r, gpu) => { const a = LA(); if (a && a.src) a.src('p', gpu ? P.gpuBucket(r) : P.rtfBucket(r)); }; // phân bố RTF máy thật → beacon vo (audio.js)
+  const kp = r => { const a = LA(); if (a && a.src) a.src('p', P.rtfBucket(r)); }; // phân bố RTF máy thật → beacon vo (audio.js)
   const stat = (k, v) => { const a = LA(); if (!a) return; if (v == null) a.stats[k] = (a.stats[k] || 0) + 1; else a.stats[k] = v; };
   const bucket = () => { let b = ls.get('lk.kb'); if (b == null || isNaN(+b) || +b < 0 || +b > 99) { b = String(Math.floor(Math.random() * 100)); ls.set('lk.kb', b); } return +b; };
   const cfg = () => { try { return JSON.parse(ls.get('lk.cfg') || '{}').v || {}; } catch (e) { return {}; } };
-  // WebGPU có adapter + shader-f16 (fp16)? Đo một lần/phiên, không chặn ai (chưa biết → coi như không có)
-  let gpuCap = false; const gpuDetect = (g.navigator && navigator.gpu && navigator.gpu.requestAdapter ? navigator.gpu.requestAdapter().then(a => { gpuCap = !!(a && a.features && a.features.has('shader-f16')); }).catch(() => {}) : Promise.resolve());
-  const env = () => { const n = navigator, ua = n.userAgent || ''; let probe = null, gprobe = null; try { probe = JSON.parse(ls.get('lk.kl.probe') || 'null'); gprobe = JSON.parse(ls.get('lk.kl.gprobe') || 'null'); } catch (e) { /* bỏ qua */ }
-    return { ios: /iP(hone|ad|od)/.test(ua) || (/Macintosh/.test(ua) && n.maxTouchPoints > 1), mem: n.deviceMemory, cores: n.hardwareConcurrency, probe, gprobe, gpu: gpuCap && !EXT && P.gpuRemote(cfg(), bucket()), user: ls.get('lk.kl'), iosFlag: cfg().kl_ios === '1' }; };
+  const env = () => { const n = navigator, ua = n.userAgent || ''; let probe = null; try { probe = JSON.parse(ls.get('lk.kl.probe') || 'null'); } catch (e) { /* bỏ qua */ }
+    return { ios: /iP(hone|ad|od)/.test(ua) || (/Macintosh/.test(ua) && n.maxTouchPoints > 1), mem: n.deviceMemory, cores: n.hardwareConcurrency, probe, user: ls.get('lk.kl'), iosFlag: cfg().kl_ios === '1' }; };
   const sessions = () => { let s = +ls.get('lk.kl.s') || 0; if (!g.__klS) { g.__klS = 1; s++; ls.set('lk.kl.s', String(s)); } return s; };
   sessions();
 
@@ -123,7 +105,7 @@
     document.body.appendChild(f);
     return w;
   }
-  let worker = null, devNow = '', gerr = 0, state = 'idle', idleT = 0, seq = 0, cached = ls.get('lk.kl.ok') === VER;
+  let worker = null, state = 'idle', idleT = 0, seq = 0, cached = ls.get('lk.kl.ok') === VER;
   const waits = new Map();
   const allowed = () => P.remote(cfg(), bucket()) && P.tier(env()) !== 'off';
   const kill = why => { if (worker) { try { worker.terminate(); } catch (e) { /* bỏ qua */ } } worker = null; for (const [, w] of waits) w.rej(new Error(why)); waits.clear(); if (state !== 'off') state = 'idle'; };
@@ -142,47 +124,42 @@
   async function start(reason) {
     if (state !== 'idle' || !allowed()) return;
     if (!P.reasonOk(reason, sessions())) return;
-    await gpuDetect(); const dev = P.tier(env()) === 'gpu' ? 'webgpu' : 'wasm', isC = dev === 'webgpu' ? ls.get('lk.kl.okg') === VER : cached;
-    state = 'check'; const free = isC ? null : await freeBytes(); state = 'idle';
+    state = 'check'; const free = cached ? null : await freeBytes(); state = 'idle';
     const c = navigator.connection || {};
-    why = P.netWhy({ saveData: c.saveData, eff: c.effectiveType, type: c.type, metered: c.metered, mobile: isMobile(), cell: ls.get('lk.kl.cell') === '1', free, hidden: document.hidden, cached: isC });
+    why = P.netWhy({ saveData: c.saveData, eff: c.effectiveType, type: c.type, metered: c.metered, mobile: isMobile(), cell: ls.get('lk.kl.cell') === '1', free, hidden: document.hidden, cached });
     if (why) { emit(); return; }
     state = 'loading'; pct = 0; emit(); const t0 = Date.now();
     try { worker = EXT ? frameWorker() : new Worker('js/klocal-worker.js', { type: 'module' }); } catch (e) { state = 'off'; note('kl', 'worker ' + e.message); return; }
-    const gpu = dev === 'webgpu', gpuFall = rec => { ls.set('lk.kl.gprobe', JSON.stringify(rec)); kp(rec.rtf, true); stat('kl_tier', 'off'); kill('gpu'); state = 'idle'; emit(); start('retry'); }; // GPU hỏng/chậm/tiếng lạ → nhớ, thử wasm ngay (tier tự rơi về wasm)
-    worker.onerror = e => { note('kl', 'crash ' + (e && e.message)); stat('kl_fail'); if (gpu && state === 'loading') return gpuFall(P.gpuRecord(null, false, Date.now())); kill('crash'); };
+    worker.onerror = e => { note('kl', 'crash ' + (e && e.message)); stat('kl_fail'); kill('crash'); };
     worker.onmessage = ({ data: d }) => {
       if (d.type === 'audio' || d.type === 'err') { const w = waits.get(d.id); if (!w) return; waits.delete(d.id); if (d.type === 'audio') w.res(d); else w.rej(new Error(d.error)); return; }
       if (d.type === 'note') { note('kl', d.what + ' ' + (d.rel || '')); return; }
       if (d.type === 'progress') { pct = d.pct; emit(); return; }
-      if (d.type === 'fail') { note('kl', 'load ' + d.error); stat('kl_fail'); if (gpu) return gpuFall(P.gpuRecord(null, false, Date.now())); kill('load'); state = 'off'; emit(); return; }
+      if (d.type === 'fail') { note('kl', 'load ' + d.error); stat('kl_fail'); kill('load'); state = 'off'; emit(); return; }
       if (d.type === 'loaded') {
         if (navigator.storage && navigator.storage.persist && P.persistOk(navigator.userAgent)) navigator.storage.persist().catch(() => {});
         state = 'probe'; stat('kl_load_ms', Date.now() - t0);
         // Lần sinh đầu gồm khởi động phiên ONNX → làm nóng 1 câu ngắn (timeout rộng), rồi đo 3 câu lấy TRUNG VỊ RTF; vượt = máy quá chậm.
         // Chỉ đo khi tab hiện suốt lượt đo: tab ẩn (trình duyệt hãm CPU/timer) → bỏ kết quả, không ghi máy chậm, lần sau đo lại.
         let hid = document.hidden; const onVis = () => { if (document.hidden) hid = true; }; document.addEventListener('visibilitychange', onVis);
-        const rtfs = [], one = i => { const t1 = performance.now(); return gen(P.PROBE_TEXTS[i], 'af_heart', 1).then(a => { const pcm = new Float32Array(a.pcm); if (gpu && !P.pcmOk(pcm, a.sr, P.PROBE_TEXTS[i])) bad = true; rtfs.push((performance.now() - t1) / (1000 * pcm.length / a.sr)); }); };
-        let bad = false;
+        const rtfs = [], one = i => { const t1 = performance.now(); return gen(P.PROBE_TEXTS[i], 'af_heart', 1).then(a => { rtfs.push((performance.now() - t1) / (1000 * new Float32Array(a.pcm).length / a.sr)); }); };
         const end = () => document.removeEventListener('visibilitychange', onVis);
         gen('Hi.', 'af_heart', 1, WARM_TIMEOUT).then(() => one(0)).then(() => one(1)).then(() => one(2)).then(() => {
           end(); if (hid) { kill('hidden'); emit(); return; } // state về idle: phiên sau (tab hiện) đo lại
-          if (gpu) { const gr = P.gpuRecord(P.median(rtfs), bad, Date.now()); if (gr.off) return gpuFall(gr); ls.set('lk.kl.gprobe', JSON.stringify(gr)); stat('kl_rtf', gr.rtf); kp(gr.rtf, true); state = 'ready'; devNow = 'webgpu'; gerr = 0; ls.set('lk.kl.okg', VER); stat('kl_tier', 'gpu'); emit(); return; }
           const rec = P.probeRecord(P.median(rtfs), 1, Date.now()), ok = !rec.off;
           ls.set('lk.kl.probe', JSON.stringify(rec));
           stat('kl_rtf', rec.rtf); kp(rec.rtf);
-          if (ok) { state = 'ready'; devNow = 'wasm'; cached = true; ls.set('lk.kl.ok', VER); stat('kl_tier', 'wasm'); } else { kill('slow'); state = 'off'; stat('kl_tier', 'off'); }
+          if (ok) { state = 'ready'; cached = true; ls.set('lk.kl.ok', VER); stat('kl_tier', 'wasm'); } else { kill('slow'); state = 'off'; stat('kl_tier', 'off'); }
           emit();
         }).catch(e => {
           end(); if (hid) { kill('hidden'); emit(); return; }
-          if (gpu) return gpuFall(P.gpuRecord(null, false, Date.now()));
           const rec = P.probeFail(e, Date.now());
           if (rec) { ls.set('lk.kl.probe', JSON.stringify(rec)); stat('kl_tier', 'off'); kp(null); } else note('kl', 'probe ' + e.message);
           kill('probe'); state = 'off'; emit();
         });
       }
     };
-    worker.postMessage({ type: 'load', hosts: HOSTS, sha: SHA, device: dev });
+    worker.postMessage({ type: 'load', hosts: HOSTS, sha: SHA });
   }
   // Âm đã sinh: Cache Storage, khóa giả theo giọng + băm văn bản, LRU
   const ckey = (v, t) => `/__kl/${VER}/${v}/${P.fnv(t)}.wav`; // khóa giả cùng gốc (không bao giờ gọi mạng)
@@ -219,11 +196,10 @@
         const u = URL.createObjectURL(b); urls.push(u);
         if (o.onSentence) o.onSentence(i, parts[i]);
         curH = LA().play([u], { rate: o.rate || 1,
-          onStart: () => { if (i === 0) { gerr = 0; stat('kl_ok'); stat('kl_ttfa', Math.round(performance.now() - t0)); if (LA().src) LA().src('k'); } },
+          onStart: () => { if (i === 0) { stat('kl_ok'); stat('kl_ttfa', Math.round(performance.now() - t0)); if (LA().src) LA().src('k'); } },
           onEnd: () => (i + 1 < parts.length ? setTimeout(() => play(i + 1), o.gap || 0) : play(i + 1)),
           onFail: why => { if (my !== cur) return; note('kl', 'play ' + why); stat('kl_fail'); done(); if (o.onFail) o.onFail(parts.slice(i)); } });
-      }).catch(e => { if (my !== cur) return; note('kl', 'gen ' + e.message); stat('kl_fail'); done(); if (devNow === 'webgpu' && !/cancel/.test(e.message) && ++gerr >= 2) { ls.set('lk.kl.gprobe', JSON.stringify({ v: VER, at: Date.now(), off: true, rtf: null, why: 'lost' })); kill('gpu-lost'); } // GPU mất/lỗi 2 lần liền → thôi GPU 3 ngày, lần sau wasm
-       if (/timeout|crash/.test(e.message)) kill(e.message); if (o.onFail) o.onFail(parts.slice(i)); });
+      }).catch(e => { if (my !== cur) return; note('kl', 'gen ' + e.message); stat('kl_fail'); done(); if (/timeout|crash/.test(e.message)) kill(e.message); if (o.onFail) o.onFail(parts.slice(i)); });
     };
     play(0);
     return true;
@@ -280,7 +256,7 @@
     return n;
   }
   async function wipe() {
-    g.KLocal.stop(); kill('wipe'); bgStop = true; bgKill(); bgQ.length = 0; have.clear(); cached = false; pct = 0; ['lk.kl.ok', 'lk.kl.okg', 'lk.kl.probe', 'lk.kl.gprobe'].forEach(k => { try { localStorage.removeItem(k); } catch (e) { /* bỏ qua */ } });
+    g.KLocal.stop(); kill('wipe'); bgStop = true; bgKill(); bgQ.length = 0; have.clear(); cached = false; pct = 0; ['lk.kl.ok', 'lk.kl.probe'].forEach(k => { try { localStorage.removeItem(k); } catch (e) { /* bỏ qua */ } });
     if ('caches' in g) for (const name of P.CACHES) { try { await caches.delete(name); } catch (e) { /* bỏ qua */ } }
   }
   function settingsUI(box) {

@@ -252,8 +252,6 @@
   }
   // tts(text, accent, rate, opts) – opts/giọng/chuỗi dự phòng: docs/specs/kokoro-on-device.md §Chuỗi phát
   const SENT_GAP = 280;
-  // 30/11: 100/770 lượt giọng máy là 'load' (klocal.js chưa nạp lúc bấm nghe): nạp sẵn ở lần chạm đầu tiên (28 KB, lười, không đụng shell) thay vì đợi tới lúc rảnh
-  if (g.addEventListener && !g.__klPre) { g.__klPre = 1; g.addEventListener('pointerdown', () => { if (!g.KLocal && g.App && g.App.need) g.App.need('klocal').catch(() => {}); }, { once: true, passive: true }); }
   const kvOf = a => (g.Target ? g.Target.kokoroVoice(a) : a === 'en-US' ? 'af_heart' : 'bf_emma');
   function tts(text, accent = 'en-GB', rate, opts = {}) {
     text = ttsClean(text);
