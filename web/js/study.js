@@ -673,6 +673,7 @@
     const stage = new Map(items.map(w => [w.word, 0])); // 0: chọn nghĩa, 1: chọn từ, 2: gõ từ, 3: xong
     const STAGES = ['mcq-vi', 'type-listen', 'type-spell']; // nhận diện → nghe & viết lại → tự nhớ ra cách viết
     let queue = shuffle(items), mistakes = 0, answered = 0;
+    const missBy = new Map(); // từ → số lần sai trong phiên; sai lần 2 → đóng từ này (đã hiện đáp án đúng), không bắt lặp mãi
     const introduced = new Set(), knownSkip = new Set();
     const title = `🧠 ${t('Học thông minh')} · ${esc(srcName(src))}`;
     const next = () => {
@@ -736,7 +737,7 @@
       renderQuestion($('#qbox'), { type: STAGES[st], w, list }, (ok, el) => {
         answered++;
         if (ok) { stage.set(w.word, st + 1); App.reward({ xp: Game.xpFor('step') }, el); }
-        else { mistakes++; stage.set(w.word, Math.max(0, st - 1)); }
+        else { mistakes++; stage.set(w.word, Math.max(0, st - 1)); const m = (missBy.get(w.word) || 0) + 1; missBy.set(w.word, m); if (m >= 2) stage.set(w.word, 3); }
         if (stage.get(w.word) < 3) queue.splice(Math.min(queue.length, 2 + Math.floor(Math.random() * 2)), 0, w);
         next();
       });

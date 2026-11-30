@@ -44,9 +44,6 @@
  "dictation": [
   "skip"
  ],
- "grammar": [
-  "end"
- ],
  "pron": [
   "enter",
   "skip"
@@ -55,10 +52,5 @@
   "enter",
   "end",
   "skip"
- ],
- "_flaky": {
-  "practice": [
-   "end"
-  ]
- }
+ ]
 }

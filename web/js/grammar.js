@@ -258,7 +258,7 @@ ${dk(':root[data-theme="dark"]')}@media (prefers-color-scheme:dark){${dk(':root:
         const pct = Math.round(right / x.quiz.length * 100);
         await App.reward({ quizzes: 1, grammar: 1, perfect: pct === 100 ? 1 : 0, xp: Game.xpFor('set', { right, total: x.quiz.length, mode: 'type' }), src: 'gg:' + x.id }, $('#gRes'));
         state.game = await Game.mutate(gs => { gs.grammarDone = { ...(gs.grammarDone || {}), [x.id]: Math.max(pct, (gs.grammarDone || {})[x.id] || 0) }; });
-        $('#gRes').innerHTML = `<div class="feedback ${pct >= 80 ? 'ok' : 'no'}" style="position:static"><b>${t('{right}/{total} câu đúng ({pct}%)', { right, total: x.quiz.length, pct })}</b> · +${Game.xpFor('set', { right, total: x.quiz.length, mode: 'type' })} XP
+        $('#gRes').innerHTML = `<div class="feedback ${pct >= 80 ? 'ok' : 'no'}" style="position:static" data-lesson-done><b>${t('{right}/{total} câu đúng ({pct}%)', { right, total: x.quiz.length, pct })}</b> · +${Game.xpFor('set', { right, total: x.quiz.length, mode: 'type' })} XP
           ${pct < 80 ? `<div class="small">${t('Xem lại phần công thức và lỗi hay gặp rồi làm lại nhé. Câu sai đã vào Sổ lỗi sai.')}</div>` : ''}
           <div class="row" style="margin-top:.6rem"><button class="btn sm" id="gAgain">↺ ${t('Làm lại')}</button>${right < x.quiz.length ? `<a class="btn sm" href="#/mistakes">${UI.icon('notebook')} ${t('Sổ lỗi sai')}</a>` : ''}${next ? `<a class="btn sm primary" href="#/grammar/${next.id}">${t('Bài tiếp theo')} →</a>` : ''}</div></div>${recapHtml(x)}`;
         Sfx.finish({ pct, xp: Game.xpFor('set', { right, total: x.quiz.length, mode: 'type' }), el: $('#gRes') });
@@ -509,7 +509,7 @@ ${dk(':root[data-theme="dark"]')}@media (prefers-color-scheme:dark){${dk(':root:
       const n = $('#sNext'); if (n) n.onclick = () => { cur++; draw(); window.scrollTo({ top: 0, behavior: 'smooth' }); };
       const p = $('#sPrev'); if (p) p.onclick = () => { cur--; draw(); };
       $$('[data-step]').forEach(b => b.onclick = () => { const k = +b.dataset.step; if (k <= cur || !steps.slice(cur, k).some(s => s.gate)) { cur = k; draw(); } });
-      if (st.gate) { const skip = document.createElement('button'); skip.className = 'btn sm ghost'; skip.textContent = t('Bỏ qua'); skip.onclick = stepOk; const n2 = $('#sNext'); if (n2) n2.before(skip); }
+      if (st.gate) { const skip = document.createElement('button'); skip.className = 'btn sm ghost'; skip.setAttribute('data-lk-skip', ''); skip.textContent = t('Bỏ qua'); skip.onclick = stepOk; const n2 = $('#sNext'); if (n2) n2.before(skip); }
     };
     draw();
   }
