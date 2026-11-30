@@ -24544,8 +24544,8 @@
    "tries": 0
   },
   "t2s_flex": {
-   "run": "46522085911",
-   "at": "2026-11-30T22:54Z",
+   "run": "46535785554",
+   "at": "2026-11-30T23:55Z",
    "score": {},
    "sha": {},
    "why": [
@@ -24553,7 +24553,7 @@
     "wide: no render"
    ],
    "state": "failed",
-   "tries": 1
+   "tries": 2
   },
   "t2s_foodie": {
    "run": "46522085911",
@@ -24778,9 +24778,9 @@
    "state": "banked",
    "tries": 0
   },
-  "t2s_itsallgreektome": {
-   "run": "46522085911",
-   "at": "2026-11-30T22:54Z",
+  "t2s_imgood": {
+   "run": "46535785554",
+   "at": "2026-11-30T23:55Z",
    "score": {},
    "sha": {},
    "why": [
@@ -24788,6 +24788,36 @@
     "wide: no render"
    ],
    "state": "failed",
+   "tries": 1
+  },
+  "t2s_intheloop": {
+   "run": "46535785554",
+   "at": "2026-11-30T23:55Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "d05de19603279275",
+    "wide": "f2d924925ad0f76a"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2s_itsallgreektome": {
+   "run": "46535785554",
+   "at": "2026-11-30T23:55Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "c0d4c440b8d40887",
+    "wide": "9dfcfcbabee73810"
+   },
+   "why": [],
+   "state": "banked",
    "tries": 1
   },
   "t2s_itsgiving": {
@@ -24880,6 +24910,18 @@
    "state": "banked",
    "tries": 0
   },
+  "t2s_meh": {
+   "run": "46535785554",
+   "at": "2026-11-30T23:55Z",
+   "score": {},
+   "sha": {},
+   "why": [
+    "short: no render",
+    "wide: no render"
+   ],
+   "state": "failed",
+   "tries": 1
+  },
   "t2s_ngl": {
    "run": "46487390408",
    "at": "2026-11-30T19:39Z",
@@ -24906,6 +24948,18 @@
    "why": [],
    "state": "banked",
    "tries": 0
+  },
+  "t2s_petty": {
+   "run": "46535785554",
+   "at": "2026-11-30T23:55Z",
+   "score": {},
+   "sha": {},
+   "why": [
+    "short: no render",
+    "wide: no render"
+   ],
+   "state": "failed",
+   "tries": 1
   },
   "t2s_pigout": {
    "run": "46280020668",
@@ -24949,6 +25003,21 @@
    "state": "failed",
    "tries": 2
   },
+  "t2s_rockit": {
+   "run": "46535785554",
+   "at": "2026-11-30T23:55Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "fddf0c881d513e2b",
+    "wide": "4f51d3874ed933dc"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
   "t2s_salty": {
    "run": "46280020668",
    "at": "2026-11-29T16:25Z",
@@ -24966,6 +25035,18 @@
     "cefr"
    ],
    "tries": 0
+  },
+  "t2s_scorcher": {
+   "run": "46535785554",
+   "at": "2026-11-30T23:55Z",
+   "score": {},
+   "sha": {},
+   "why": [
+    "short: no render",
+    "wide: no render"
+   ],
+   "state": "failed",
+   "tries": 1
   }
  }
 }
