@@ -50,4 +50,28 @@ ok(T.ttKind('unaudited_client_can_only_post_to_private_accounts', 403) === 'perm
   e = null; try { await T.ttRefresh({ TIKTOK_CLIENT_KEY: 'ck', TIKTOK_CLIENT_SECRET: SEC }, RT, { fetcher: mk({ '/v2/oauth/token/': { status: 400, body: { error: 'invalid_grant', error_description: 'bad ' + SEC } } }) }); } catch (x) { e = x; }
   ok(e && e.kind === 'token' && !String(e.message + JSON.stringify(e)).includes(SEC), 'refresh lỗi: kind=token, secret không lọt');
 }
+
+// 6) kho token D1 (soc_tokens, mã hóa) – kênh gc-tiktok-… tách khỏi danh sách kênh Meta
+{
+  const { DatabaseSync } = await import('node:sqlite'); const sql = new DatabaseSync(':memory:');
+  sql.exec("CREATE TABLE soc_tokens (channel_id TEXT PRIMARY KEY, kind TEXT NOT NULL, target_id TEXT NOT NULL, name TEXT, enc TEXT NOT NULL, last4 TEXT, expires_at INTEGER, refreshed_at INTEGER, status TEXT, err TEXT, updated INTEGER); CREATE TABLE dist_ext (channel_id TEXT PRIMARY KEY, platform TEXT, title TEXT); INSERT INTO dist_ext VALUES ('gc-tiktok-9','tiktok','Lexkite'),('gc-instagram-3','instagram','IG');");
+  const DB = { prepare(q) { const st = { args: [], bind(...a) { return { ...st, args: a }; }, async run() { sql.prepare(q).run(...this.args); return { results: [] }; }, async all() { return { results: sql.prepare(q).all(...this.args) }; }, async first() { return sql.prepare(q).get(...this.args) || null; } }; return st; } };
+  const M = await import('../../functions/api/_meta_tokens.js'); const ENV = { KEYS_ENC_KEY: Buffer.alloc(32, 7).toString('base64'), TIKTOK_CLIENT_KEY: 'ck', TIKTOK_CLIENT_SECRET: SEC };
+  const hf = mk({ '/v2/post/publish/creator_info/query/': { body: { data: { privacy_level_options: ['PUBLIC_TO_EVERYONE'], creator_username: 'lexkite' }, error: okE } },
+    '/v2/oauth/token/': { body: { access_token: 'new.' + 'a'.repeat(40), refresh_token: 'nrf.' + 'b'.repeat(40), expires_in: 86400, refresh_expires_in: 31536000 } } });
+  const now = 1e12, r = await M.setTiktokToken(ENV, DB, { channel_id: 'gc-tiktok-9', access: TOK, refresh: RT }, { fetcher: hf, now });
+  ok(r.kind === 'tt' && r.name === 'lexkite' && r.last4 === TOK.slice(-4) && !JSON.stringify(r).includes(TOK), 'setTiktokToken: kiểm creator_info rồi lưu, không trả token');
+  const raw = sql.prepare('SELECT enc FROM soc_tokens').get().enc; ok(!raw.includes(TOK) && !raw.includes(RT), 'token mã hóa trong D1 (không còn bản rõ)');
+  const tt = await M.tiktokChannels(DB); ok(tt.length === 1 && tt[0].channel_id === 'gc-tiktok-9', 'tiktokChannels thấy kênh');
+  const mc = await M.metaChannels(ENV, DB, {}); ok(!mc.list.some(x => x.channel_id === 'gc-tiktok-9'), 'metaChannels KHÔNG lẫn kênh TikTok (không đổi đường FB/IG)');
+  const t = await M.tiktokTokenOf(ENV, DB, 'gc-tiktok-9'); ok(t && t.a === TOK && t.r === RT, 'giải mã lại đúng {a,r}');
+  const acc0 = await M.tiktokAccess(ENV, DB, { channel_id: 'gc-tiktok-9', expires_at: now + 20 * 36e5 }, { fetcher: hf, now }); ok(acc0 === TOK, 'còn hạn dài → không refresh');
+  const acc1 = await M.tiktokAccess(ENV, DB, { channel_id: 'gc-tiktok-9', expires_at: now + 36e5, target_id: 'lexkite', name: '@lexkite' }, { fetcher: hf, now });
+  const t2 = await M.tiktokTokenOf(ENV, DB, 'gc-tiktok-9'); ok(acc1.startsWith('new.') && t2.a === acc1 && t2.r.startsWith('nrf.'), 'sắp hết hạn → refresh + ghi lại D1 (refresh token mới)');
+  let e = []; for (const b of [{ channel_id: 'gc-tiktok-x y', access: TOK }, { channel_id: 'gc-instagram-3', access: TOK }, { channel_id: 'gc-tiktok-9', access: 'short' }]) { try { await M.setTiktokToken(ENV, DB, b, { fetcher: hf }); e.push(0); } catch (x) { e.push(x.status); } }
+  try { await M.setTiktokToken({ ...ENV, KEYS_ENC_KEY: '' }, DB, { channel_id: 'gc-tiktok-9', access: TOK }, { fetcher: hf }); e.push(0); } catch (x) { e.push(x.status); }
+  try { await M.setTiktokToken(ENV, DB, { channel_id: 'gc-tiktok-77', access: TOK }, { fetcher: hf }); e.push(0); } catch (x) { e.push(x.status); }
+  try { await M.setTiktokToken(ENV, DB, { channel_id: 'gc-tiktok-9', access: TOK }, { fetcher: mk({ '/v2/post/publish/creator_info/query/': { status: 401, body: { error: { code: 'access_token_invalid' } } } }) }); e.push(0); } catch (x) { e.push(x.status); }
+  ok(e.join() === '400,400,400,412,404,422', 'đầu vào sai 400 · thiếu khóa mã hóa 412 · kênh lạ 404 · token chết 422 (' + e.join() + ')');
+}
 console.log(fails ? `✗ social-tiktok: ${fails}/${n}` : `✓ social-tiktok: ${n} kiểm`); process.exit(fails ? 1 : 0);
