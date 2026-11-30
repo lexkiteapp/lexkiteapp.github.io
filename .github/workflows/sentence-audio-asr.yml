@@ -113,4 +113,4 @@ jobs:
           rm -f ~/.ssh/m2
           bash scripts/ci/commit-regen.sh "Cổng ASR audio câu: thêm lô đã kiểm (còn ${{ needs.plan.outputs.left }} câu trước lượt này) [CF-Pages-Skip] [skip ci]" \
             'node scripts/sentence-audio/merge.mjs .sa/res-*.json && node scripts/test/sentence-asr.mjs' \
-            web/audio/l/ web/js/listen/audio-index.js extension/app/js/listen/audio-index.js
+            web/audio/l/ web/js/listen/audio-index.js extension/app/js/listen/audio-index.js web/js/listen/audio-index-1.js extension/app/js/listen/audio-index-1.js web/js/listen/audio-index-2.js extension/app/js/listen/audio-index-2.js web/js/listen/audio-index-3.js extension/app/js/listen/audio-index-3.js
