@@ -152,7 +152,7 @@ quiz: [
 ### 陷阱 3：伪因果关系（Correlation vs. Causation）
 题目经常把原文并列发生的两个现象生硬拼接成因果关系。除非原文明确使用了 *due to, result from, lead to, trigger* 等因果逻辑词，否则不可判定为因果成立。
 
-为了在阅读长难句时精准把握时态限定与修饰关系，建议参阅我们的语法专项讲解[现在完成时和一般过去时的区别](/zh/blog/xian-zai-wan-cheng-shi-he-yi-ban-guo-qu-shi/)与[英语基础语法](/zh/blog/ying-yu-yu-fa-ji-chu-gui-ze/)。此外，多研读高质量的[学术文章范例](/samples/)也有助于快速适应学术英语的行文习惯。
+为了在阅读长难句时精准把握时态限定与修饰关系，建议参阅我们的语法专项讲解[现在完成时和一般过去时的区别](/zh/blog/xian-zai-wan-cheng-shi-he-yi-ban-guo-qu-shi/)与[英语基础语法](/zh/blog/ying-yu-yu-fa-ji-chu-gui-ze/)。此外，多研读高质量的[学术文章范例](/en/samples/)也有助于快速适应学术英语的行文习惯。
 
 {{cta: /app/#/reading | 在 Lexkite 开启雅思阅读提分训练}}
 

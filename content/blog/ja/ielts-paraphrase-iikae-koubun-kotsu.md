@@ -172,7 +172,7 @@ publishAt: 2026-12-20T12:01:00+09:00
 - **疑問文の基本ルール**: 構文の基礎を固める [英語疑問文の作り方と語順構造](/ja/blog/eigo-gimonbun-tsukurikata-kouzou/)
 - **ディクテーション学習法**: リスニングを強化する [英語ディクテーションのやり方とリスニング上達法](/ja/blog/eigo-dictation-yarikata-listening/)
 - **英英辞典の正しい使い方**: 語感を研ぎ澄ます [英英辞書の使い方完全ガイド](/ja/blog/eiei-jisho-tsukaikata-osusume/)
-- **ネイティブ自然例文集**: リアルな用例を学ぶ [実践日常英語例文ライブラリ](/samples/)
+- **ネイティブ自然例文集**: リアルな用例を学ぶ [実践日常英語例文ライブラリ](/en/samples/)
 
 {{youtube: | IELTS パラフレーズ 言い換え コツ Band 8突破の5原則}}
 

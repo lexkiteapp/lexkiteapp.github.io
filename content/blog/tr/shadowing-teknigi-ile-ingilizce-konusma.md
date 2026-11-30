@@ -144,7 +144,7 @@ Bireysel çalışırken ilerlemenizi objektif biçimde takip etmek ve motivasyon
 - **Telaffuz teknikleri**: Doğru artikülasyon için [İngilizce telaffuz geliştirme yolları](/tr/blog/ingilizce-telaffuz-gelistirme/) içeriğine göz atın
 - **Uluslararası fonetik alfabe**: Sembolleri tanımak için [IPA fonetik alfabe İngilizce telaffuz tablosu](/tr/blog/ipa-fonetik-alfabe-ingilizce-telaffuz-tablosu/) kılavuzunu kullanın
 - **IELTS mülakat taktikleri**: Konuşma sınavına hazırlanırken [IELTS Speaking Part 2 kalıpları](/tr/blog/ielts-speaking-part-2-kaliplari-template/) yazısından yararlanın
-- **Gerçek cümle örnekleri**: Günlük diyalogları keşfetmek için [örnek cümle kütüphanesini](/samples/) ziyaret edin
+- **Gerçek cümle örnekleri**: Günlük diyalogları keşfetmek için [örnek cümle kütüphanesini](/en/samples/) ziyaret edin
 
 {{youtube: | Shadowing Tekniği İngilizce Akıcı Konuşma İçin 5 Adım}}
 

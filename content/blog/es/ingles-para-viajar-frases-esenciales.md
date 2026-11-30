@@ -116,7 +116,7 @@ En la cultura anglosajona, la cortesía al pedir alimentos es innegociable. Evit
 
 Para moverte por la ciudad con total autonomía, consulta cómo utilizar preposiciones de ubicación en [preposiciones in on at en inglés](/es/blog/preposiciones-in-on-at-en-ingles/) y enriquece tu léxico con [cómo aprender vocabulario en inglés](/es/blog/como-aprender-vocabulario-en-ingles/).
 
-Evita confusiones al leer carteles con nuestra lista de [falsos amigos inglés español](/es/blog/falsos-amigos-ingles-espanol/) y aprende los verbos frasales esenciales para desplazarte con [phrasal verbs más usados](/es/blog/phrasal-verbs-mas-usados/). Puedes explorar también [diálogos turísticos auténticos](/speaking/) para afilar tu oído.
+Evita confusiones al leer carteles con nuestra lista de [falsos amigos inglés español](/es/blog/falsos-amigos-ingles-espanol/) y aprende los verbos frasales esenciales para desplazarte con [phrasal verbs más usados](/es/blog/phrasal-verbs-mas-usados/). Puedes explorar también [diálogos turísticos auténticos](/en/speaking/) para afilar tu oído.
 
 ## Transporte público, compras y emergencias imprevistas
 

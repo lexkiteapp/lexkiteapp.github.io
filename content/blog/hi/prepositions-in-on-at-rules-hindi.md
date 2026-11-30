@@ -151,7 +151,7 @@ quiz: [
 
 व्याकरण की समग्र नींव मजबूत करने के लिए हमारे अन्य लेख [English Grammar Rules in Hindi](/hi/blog/english-grammar-rules-in-hindi/) पढ़ें, कालों के सही उपयोग के लिए [Present Perfect Tense in Hindi](/hi/blog/present-perfect-tense-hindi/) देखें, धाराप्रवाह बातचीत के लिए [अंग्रेजी बोलना कैसे सीखें](/hi/blog/english-bolna-kaise-sikhe/) का अध्ययन करें, और स्मरण शक्ति बढ़ाने के लिए [अंग्रेजी शब्द याद करने का तरीका](/hi/blog/english-words-yaad-karne-ka-tarika/) से सीखें।
 
-व्याकरण के संपूर्ण नियमों और उदाहरणों के लिए हमारे [अंग्रेजी व्याकरण गाइड और नियम](/ngu-phap/) पेज पर जाएं।
+व्याकरण के संपूर्ण नियमों और उदाहरणों के लिए हमारे [अंग्रेजी व्याकरण गाइड और नियम](/en/grammar/) पेज पर जाएं।
 
 {{cta: /ngu-phap/ | प्रिपोजिशन और संपूर्ण अंग्रेजी व्याकरण का अभ्यास करें}}
 

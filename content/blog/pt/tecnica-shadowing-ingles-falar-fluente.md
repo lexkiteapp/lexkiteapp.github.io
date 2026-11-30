@@ -136,7 +136,7 @@ Ao aplicar o sombreado com respostas modelo de Band 8 ou 9, você assimila não 
 - **Dicas de articulação**: Aprimore sua dicção com [Pronúncia em inglês: dicas essenciais](/pt/blog/pronuncia-em-ingles-dicas/)
 - **Perguntas em conversas**: Domine o padrão interrogativo em [Como fazer perguntas em inglês: regras 5W1H](/pt/blog/como-fazer-perguntas-em-ingles-regras/)
 - **Vocabulário em contexto**: Enriqueça seu léxico com [Como aprender vocabulário em inglês](/pt/blog/como-aprender-vocabulario-em-ingles/)
-- **Exemplos em diálogos autênticos**: Descubra frases úteis em nosso [banco de exemplos práticos](/samples/)
+- **Exemplos em diálogos autênticos**: Descubra frases úteis em nosso [banco de exemplos práticos](/en/samples/)
 
 {{youtube: | Técnica Shadowing Inglês 5 Passos para Falar com Fluência}}
 

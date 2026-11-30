@@ -129,7 +129,7 @@ Choisissez l'option correcte entre le prétérit et le present perfect :
 
 ## Passer à la pratique avec Lexkite
 
-Entraînez-vous à manier les 12 temps de la langue anglaise dans notre [Module de grammaire](/#/grammar). Testez votre vitesse de réflexion grâce à notre [Mode d'entraînement](/#/practice/test) interactif et ancrez définitivement la liste des verbes irréguliers grâce au [Module de révision](/#/review). Vous trouverez des tableaux complémentaires dans notre [guide de grammaire](/ngu-phap/). Pour travailler votre compréhension auditive des formes contractées (*I've*, *didn't*), lisez aussi nos [Conseils IELTS Listening](/fr/blog/conseils-ielts-listening/).
+Entraînez-vous à manier les 12 temps de la langue anglaise dans notre [Module de grammaire](/#/grammar). Testez votre vitesse de réflexion grâce à notre [Mode d'entraînement](/#/practice/test) interactif et ancrez définitivement la liste des verbes irréguliers grâce au [Module de révision](/#/review). Vous trouverez des tableaux complémentaires dans notre [guide de grammaire](/en/grammar/). Pour travailler votre compréhension auditive des formes contractées (*I've*, *didn't*), lisez aussi nos [Conseils IELTS Listening](/fr/blog/conseils-ielts-listening/).
 
 {{youtube: | Present perfect ou prétérit : ne faites plus jamais l'erreur}}
 

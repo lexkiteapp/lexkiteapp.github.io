@@ -18,7 +18,7 @@ qualityScore: 94
 
 Uma das dúvidas mais frequentes de quem estuda a língua inglesa é saber quando usar a terminação *-ing* ou o infinitivo com *to*. Você já deve ter se perguntado: devo dizer *I enjoy to read* ou *I enjoy reading*? A resposta correta é *I enjoy reading*. Compreender o emprego correto de **gerúndio e infinitivo em inglês** costuma parecer um labirinto de memorização decorada, mas existe uma lógica linguística consistente por trás da maioria dos casos que torna esse aprendizado muito mais intuitivo e duradouro.
 
-Em vez de tentar memorizar listas intermináveis de verbos sem critério, a melhor abordagem é analisar a perspectiva temporal e psicológica da ação: o infinitivo tende a apontar para o **futuro, intenções e eventos potenciais**, enquanto o gerúndio trata a ação como uma **experiência concreta, atividade em andamento ou fato consumado**. Para complementar seus estudos, você também pode explorar nosso [guia de gramática em inglês](/pt/ngu-phap/).
+Em vez de tentar memorizar listas intermináveis de verbos sem critério, a melhor abordagem é analisar a perspectiva temporal e psicológica da ação: o infinitivo tende a apontar para o **futuro, intenções e eventos potenciais**, enquanto o gerúndio trata a ação como uma **experiência concreta, atividade em andamento ou fato consumado**. Para complementar seus estudos, você também pode explorar nosso [guia de gramática em inglês](/en/grammar/).
 
 ## O que são gerúndio e infinitivo em inglês na gramática?
 

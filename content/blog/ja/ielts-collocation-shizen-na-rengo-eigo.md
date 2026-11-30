@@ -115,7 +115,7 @@ IELTS Writing Task 2で頻出する主要テーマから、エッセイの説得
 1. **単語単体ではなく塊（チャンク）で覚える:** 単語帳を作る際は、目的語や修飾語を含めたフレーズ全体で記録します。英英辞典のニュアンス解説は [eiei jisho tsukaikata osusume](/ja/blog/eiei-jisho-tsukaikata-osusume/) を参考にしましょう。
 2. **辞書で前置詞の結合パターンを確認する:** 正確な結びつきを調べるには [Lexkiteスマート辞書](/#/dict) を活用し、前置詞の組み合わせを徹底確認します。
 3. **分散学習（FSRS）アルゴリズムを活用する:** Lexkiteの [Smart Learn](/#/practice/learn) を起動し、[bunsan gakushuu eitango anki fsrs](/ja/blog/bunsan-gakushuu-eitango-anki-fsrs/) に基づく最適な復習タイミングでテストを受けましょう。
-4. **英文作成とパラフレーズに組み込む:** ライティングの際は [eigo kuseigo phrasal verbs tsukaikata](/ja/blog/eigo-kuseigo-phrasal-verbs-tsukaikata/) や [business eigo mail kakikata](/ja/blog/business-eigo-mail-kakikata/) の表現と組み合わせ、実践的なアウトプットを繰り返します。文法事項の確認には当サイトの [/ngu-phap/](/ngu-phap/) ライブラリが便利です。
+4. **英文作成とパラフレーズに組み込む:** ライティングの際は [eigo kuseigo phrasal verbs tsukaikata](/ja/blog/eigo-kuseigo-phrasal-verbs-tsukaikata/) や [business eigo mail kakikata](/ja/blog/business-eigo-mail-kakikata/) の表現と組み合わせ、実践的なアウトプットを繰り返します。文法事項の確認には当サイトの [/ngu-phap/](/en/grammar/) ライブラリが便利です。
 
 学術語彙をリストで体系的に学びたい人は、[AWL（Academic Word List）の覚え方](/ja/blog/awl-academic-word-list-ielts-tango/)も合わせてどうぞ。
 

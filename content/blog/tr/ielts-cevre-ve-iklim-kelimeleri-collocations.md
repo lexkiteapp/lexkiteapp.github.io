@@ -155,7 +155,7 @@ Bu eşdizimlerin tutarlı bir argüman yapısında nasıl bir araya geldiğini g
 - **Dinleme ve dikte metodu**: Kulak aşinalığınızı geliştirecek [İngilizce dictation ile listening geliştirme](/tr/blog/ingilizce-dictation-dikte-listening-gelistirme/)
 - **Soru cümleleri kurma**: Temel kurallar için [İngilizce soru cümlesi kurma kuralları 5W1H](/tr/blog/ingilizce-soru-cumlesi-kurma-kurallari-5w1h/)
 - **Tek dilli sözlük kullanımı**: Anlam derinliği için [İngilizce-İngilizce sözlük nasıl kullanılır](/tr/blog/ingilizce-ingilizce-tek-dilli-sozluk-nasil-kullanilir/)
-- **Otantik konuşma diyalogları**: Gerçek konuşmalar için [İngilizce konuşma ve örnek diyaloglar](/samples/)
+- **Otantik konuşma diyalogları**: Gerçek konuşmalar için [İngilizce konuşma ve örnek diyaloglar](/en/samples/)
 
 {{youtube: | IELTS Çevre Kelimeleri ve Akademik Eşdizimler Band 8 Rehberi}}
 

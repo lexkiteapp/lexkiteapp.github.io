@@ -144,7 +144,7 @@ quiz: [
 ### 5. may / might have done：对过去模糊不确定的揣测
 * *The package hasn't arrived; the courier might have misplaced the shipping label.*（包裹还没到；快递员当时可能把运单贴纸弄丢了。）
 
-若想将这些精妙的虚拟与推测句式自然融入学术论述，建议深入研读我们的[雅思写作Task 2模板](/zh/blog/ya-si-xie-zuo-task-2-mo-ban/)，同时参考[英语语法基础规则](/zh/blog/ying-yu-yu-fa-ji-chu-gui-ze/)理清时态架构，结合[英语介词in on at用法](/zh/blog/ying-yu-jie-ci-in-on-at-yong-fa/)与[新版托福写作学术讨论](/zh/blog/tuo-fu-xie-zuo-academic-discussion/)建立全方位学术英文功底。你也可以随时查阅我们的[语法学习资源库](/ngu-phap/)获取更多精选例句。
+若想将这些精妙的虚拟与推测句式自然融入学术论述，建议深入研读我们的[雅思写作Task 2模板](/zh/blog/ya-si-xie-zuo-task-2-mo-ban/)，同时参考[英语语法基础规则](/zh/blog/ying-yu-yu-fa-ji-chu-gui-ze/)理清时态架构，结合[英语介词in on at用法](/zh/blog/ying-yu-jie-ci-in-on-at-yong-fa/)与[新版托福写作学术讨论](/zh/blog/tuo-fu-xie-zuo-academic-discussion/)建立全方位学术英文功底。你也可以随时查阅我们的[语法学习资源库](/en/grammar/)获取更多精选例句。
 
 {{cta: /app/#/grammar | 在 Lexkite 开启英语情态动词专题训练}}
 

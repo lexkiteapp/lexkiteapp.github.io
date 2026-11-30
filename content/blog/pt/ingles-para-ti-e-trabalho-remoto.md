@@ -109,7 +109,7 @@ Durante cerimônias ágeis como planejamento de sprint (*Sprint Planning*) ou re
 
 Para se comunicar com clareza em reuniões virtuais com seu gestor estrangeiro, estude nosso manual de [reuniões em inglês frases úteis](/pt/blog/reunioes-em-ingles-frases-uteis/) e prepare-se para processos seletivos globais lendo as dicas de [entrevista de emprego em inglês perguntas](/pt/blog/entrevista-de-emprego-em-ingles-perguntas/).
 
-Consulte também [modelos de texto](/samples/) formais e revise como mandar mensagens profissionais em [como escrever email em inglês formal](/pt/blog/como-escrever-email-em-ingles-formal/). Enriqueça seu vocabulário cotidiano com os [phrasal verbs mais usados](/pt/blog/phrasal-verbs-mais-usados/).
+Consulte também [modelos de texto](/en/samples/) formais e revise como mandar mensagens profissionais em [como escrever email em inglês formal](/pt/blog/como-escrever-email-em-ingles-formal/). Enriqueça seu vocabulário cotidiano com os [phrasal verbs mais usados](/pt/blog/phrasal-verbs-mais-usados/).
 
 ## Dicas para negociar salários e contratos internacionais
 

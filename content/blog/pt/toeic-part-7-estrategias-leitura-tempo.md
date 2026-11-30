@@ -110,7 +110,7 @@ Ao enfrentar passagens múltiplas (questões 176 a 200), siga este roteiro metó
 3. **Resolução de itens diretos**: Responda primeiro às questões relativas a um dado documento isolado para assimilar detalhes do contexto.
 4. **Mapeamento de âncoras compartilhadas**: Localize identificadores comuns (números de pedido, códigos de voo, nomes de palestrantes ou salas de convenção) que conectam os textos.
 
-Para enriquecer seu domínio de termos corporativos e técnicos, consulte o [diretório de vocabulário em inglês do Lexkite](/pt/vocabulary/).
+Para enriquecer seu domínio de termos corporativos e técnicos, consulte o [diretório de vocabulário em inglês do Lexkite](/en/vocabulary/).
 
 ---
 

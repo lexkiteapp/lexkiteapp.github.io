@@ -170,7 +170,7 @@ Sınav salonunda 2 dakikada hatasız paraphrase üretmek için şu adımları iz
 - **Task 2 Yazma Taktikleri**: Kompozisyon yapısını [IELTS Writing Task 2 örnekleri ve taktikleri](/tr/blog/ielts-writing-task-2-ornekleri/) ile pekiştirin
 - **Bağlaç Tablosu**: Fikirleri pürüzsüz bağlamak için [İngilizce bağlaçlar ve linking words tablosu](/tr/blog/ingilizce-baglaclar-ve-linking-words-tablosu/) sayfasını kullanın
 - **Hızlı Okuma Stratejileri**: Paraphrase'leri yakalamak için [IELTS Reading skimming scanning taktikleri](/tr/blog/ielts-reading-skimming-scanning-taktikleri/) kılavuzunu okuyun
-- **Özgün Cümle Örnekleri**: Doğal ifadeleri incelemek için [örnek cümle kütüphanesini](/samples/) ziyaret edin
+- **Özgün Cümle Örnekleri**: Doğal ifadeleri incelemek için [örnek cümle kütüphanesini](/en/samples/) ziyaret edin
 
 {{youtube: | IELTS Paraphrase Yapma Band 8 İçin 5 Temel Teknik}}
 

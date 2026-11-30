@@ -166,7 +166,7 @@ Sehen Sie hier, wie diese Kollokationen in einem akademischen Argumentationsgang
 - **Hörverständnis schärfen**: Diktattechniken erlernen mit [Dictation: Englisch Hörverstehen üben](/de/blog/dictation-englisch-hoerverstehen-ueben/)
 - **Fragetechniken beherrschen**: Grammatik vertiefen in [Englische Fragen bilden: Regeln & Fragewörter](/de/blog/englische-fragen-bilden-fragewoerter-regeln/)
 - **Einsprachige Wörterbücher**: Sprachgefühl schulen in [Einsprachiges Wörterbuch Englisch nutzen](/de/blog/einsprachiges-woerterbuch-englisch-nutzen/)
-- **Authentische Dialoge**: Echte Sprachmuster studieren in [Englische Konversationen und Beispieldialoge](/samples/)
+- **Authentische Dialoge**: Echte Sprachmuster studieren in [Englische Konversationen und Beispieldialoge](/en/samples/)
 
 {{youtube: | IELTS Vokabeln Umwelt und Akademische Kollokationen Band 8}}
 

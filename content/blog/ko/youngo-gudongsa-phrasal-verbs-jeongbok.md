@@ -154,7 +154,7 @@ IELTS 스피킹 시험에서는 *run into*, *come across*와 같은 자연스러
 1. **문맥과 함께 통문장으로 기록하기:** 단어만 따로 적지 말고 문장 전체를 흡수하세요. 비즈니스 이메일 작성을 연습할 때 [business yeongeo email pyohyeon](/ko/blog/business-yeongeo-email-pyohyeon/)을 참고하여 실무 문맥과 함께 구동사를 적용해 보세요.
 2. **간격 반복 알고리즘 활용하기:** Lexkite의 [Smart Learn](/#/practice/learn) 시스템을 활용하세요. [gangeok banbok daneo amgi fsrs](/ko/blog/gangeok-banbok-daneo-amgi-fsrs/) 과학적 복습 주기가 망각 곡선에 맞춰 퀴즈를 제시해 장기 기억으로 고착시켜 줍니다.
 3. **발음과 강세 패턴 체화하기:** [말하기 연습실](/#/practice/speak)에서 소리 내어 연습하세요. 구동사에서는 동사 자체보다 뒤따르는 파티클에 더 강한 강세가 실리는 특성이 있어, 이를 체득하면 리스닝과 스피킹이 동시에 향상됩니다. 정확한 발음 기호는 [ipa baleum giho yeongeo pyo](/ko/blog/ipa-baleum-giho-yeongeo-pyo/)를 참조할 수 있습니다.
-4. **업무 회화로의 확장:** 실무 감각을 더욱 끌어올리고 싶다면 [business yeongeo meeting pyohyeon](/ko/blog/business-yeongeo-meeting-pyohyeon/)을 함께 학습해 보세요. 체계적인 문법 정리가 필요할 때는 당사 사이트의 [/ngu-phap/](/ngu-phap/) 문법 자료실을 활용하실 수 있습니다.
+4. **업무 회화로의 확장:** 실무 감각을 더욱 끌어올리고 싶다면 [business yeongeo meeting pyohyeon](/ko/blog/business-yeongeo-meeting-pyohyeon/)을 함께 학습해 보세요. 체계적인 문법 정리가 필요할 때는 당사 사이트의 [/ngu-phap/](/en/grammar/) 문법 자료실을 활용하실 수 있습니다.
 
 {{youtube: | 영어 구동사 Phrasal Verbs를 전치사 원리로 쉽게 정복하는 비결}}
 

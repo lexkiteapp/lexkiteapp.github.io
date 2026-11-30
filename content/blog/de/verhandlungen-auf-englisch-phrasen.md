@@ -18,7 +18,7 @@ qualityScore: 95
 
 Geschäftsverhandlungen mit internationalen Kunden, globalen Lieferanten oder strategischen Investoren erfordern weit mehr als nur Fachkompetenz: Sie verlangen taktische Weitsicht und sprachliche Diplomatie. Viele erfahrene Vertriebs- und Einkaufsleiter beherrschen die Fakten ihres Angebots perfekt, zögern jedoch im direkten Gespräch, wirken sprachlich zu forsch oder wissen nicht, wie sie Gegenangebote formulieren können, ohne den Verhandlungspartner vor den Kopf zu stoßen.
 
-Das Beherrschen praxiserprobter **verhandlungen auf englisch phrasen** verleiht Ihnen die notwendige Souveränität, um geschäftliche Gespräche zielorientiert und wertschätzend zu leiten. Im internationalen Geschäftsleben ist eine Verhandlung kein Nullsummenspiel, bei dem eine Partei verliert, sondern ein strategischer Prozess zur Erzielung nachhaltiger Win-Win-Lösungen (*win-win outcomes*). Zur Festigung Ihres wirtschaftlichen Fachwortschatzes nutzen Sie auch unsere Ressourcen für [Englisch-Vokabeln](/de/tu-vung/).
+Das Beherrschen praxiserprobter **verhandlungen auf englisch phrasen** verleiht Ihnen die notwendige Souveränität, um geschäftliche Gespräche zielorientiert und wertschätzend zu leiten. Im internationalen Geschäftsleben ist eine Verhandlung kein Nullsummenspiel, bei dem eine Partei verliert, sondern ein strategischer Prozess zur Erzielung nachhaltiger Win-Win-Lösungen (*win-win outcomes*). Zur Festigung Ihres wirtschaftlichen Fachwortschatzes nutzen Sie auch unsere Ressourcen für [Englisch-Vokabeln](/en/vocabulary/).
 
 ## Die 4 Phasen einer internationalen Geschäftsverhandlung
 

@@ -166,7 +166,7 @@ Analicemos cómo integrar estas colocaciones en un párrafo argumentativo cohesi
 - **Estrategias para formular preguntas**: Revisa [Cómo hacer preguntas en inglés: estructura 5W1H](/es/blog/como-hacer-preguntas-en-ingles-estructura/)
 - **Uso de diccionarios monolingües**: Aprende con [Cómo usar un diccionario inglés-inglés](/es/blog/como-usar-un-diccionario-ingles-ingles/)
 - **Comprensión auditiva activa**: Desarrolla tu oído con la [Técnica de dictado en inglés para listening](/es/blog/tecnica-dictado-en-ingles-listening/)
-- **Muestras de conversación**: Descubre diálogos reales en [Conversaciones en inglés y diálogos de muestra](/samples/)
+- **Muestras de conversación**: Descubre diálogos reales en [Conversaciones en inglés y diálogos de muestra](/en/samples/)
 
 {{youtube: | Vocabulario IELTS Medio Ambiente y Collocations Académicas Band 8}}
 

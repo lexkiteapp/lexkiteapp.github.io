@@ -130,7 +130,7 @@ Para que as palavras tônicas se sobressaiam com clareza, os conectores vizinhos
 
 Se você falar o verbo *"can"* na afirmativa com a forma forte /kæn/, colegas estrangeiros podem ouvir a negativa *"can't"* /kænt/. Usar a forma reduzida /kən/ afasta ambiguidades.
 
-Para ampliar suas expressões idiomáticas e terminologia, visite o catálogo do [vocabulário em inglês do Lexkite](/pt/vocabulary/).
+Para ampliar suas expressões idiomáticas e terminologia, visite o catálogo do [vocabulário em inglês do Lexkite](/en/vocabulary/).
 
 ---
 

@@ -54,7 +54,7 @@ quiz: [
 
 Bu durumun temel sebebi sizin kelime bilginizin eksik olması değil, İngilizcenin fonetik doğasını oluşturan **ingilizce connected speech** (bağlantılı konuşma) kurallarına aşina olmamanızdır. Gerçek hayatta anadili İngilizce olanlar kelimeleri sözlükte tek tek okunduğu gibi (Citation Form) telaffuz etmezler. Konuşma aygıtının enerjisini korumak ve ritmi sağlamak için sesler birbirine bağlanır, kaynaşır, zayıflar ve bazı sesler tamamen yutulur.
 
-Dinleme ve konuşma bariyerinizi aşmak için [Lexkite telaffuz stüdyosu](/app/#/pron) üzerinden ses analizleri yapabilir ve farklı aksanları [dinleme odası](/app/#/listening) ile deneyimleyebilirsiniz. Genel konuşma alıştırmaları için [konuşma ve telaffuz](/speaking/) rehberimizden faydalanabilirsiniz.
+Dinleme ve konuşma bariyerinizi aşmak için [Lexkite telaffuz stüdyosu](/app/#/pron) üzerinden ses analizleri yapabilir ve farklı aksanları [dinleme odası](/app/#/listening) ile deneyimleyebilirsiniz. Genel konuşma alıştırmaları için [konuşma ve telaffuz](/en/speaking/) rehberimizden faydalanabilirsiniz.
 
 Bu yazıda, hızlı ve doğal İngilizceyi anlamanızı sağlayacak 5 temel Connected Speech kuralını, pratik örnekleri ve günlük dinleme egzersizlerini inceleyeceğiz.
 

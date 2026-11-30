@@ -10,6 +10,7 @@
 "Link thử thách không dùng được lúc này – thử lại sau.":"رابط التحدي غير متاح الآن – حاول لاحقًا.",
 "Làm lại":"حاول مجددًا",
 "Lưu loát":"الطلاقة",
+"Micro đang bị tắt cho Lexkite. Mở Cài đặt của máy (hoặc biểu tượng 🔒 trên thanh địa chỉ), bật Micro và Nhận dạng giọng nói, rồi bấm Làm lại.":"الميكروفون متوقف لتطبيق Lexkite. افتح إعدادات الجهاز (أو أيقونة 🔒 في شريط العنوان)، فعّل «الميكروفون» و«التعرف على الكلام»، ثم اضغط «حاول مجددًا».",
 "Mình nói tiếng Anh được {s}/100 ({c}) trên Lexkite. Bạn hơn được không? {url}":"حصلت على {s}/100 ({c}) في التحدث بالإنجليزية على Lexkite. هل تتفوق عليّ؟ {url}",
 "Nhận điểm nói, thách bạn bè":"احصل على درجتك وتحدَّ صديقًا",
 "Phát âm":"انطق",

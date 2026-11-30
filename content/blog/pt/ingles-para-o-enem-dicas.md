@@ -81,7 +81,7 @@ Se a prova do ENEM está se aproximando, organize sua preparação final com est
 - **Semana 1:** Resolva todas as questões de inglês dos últimos 5 anos do ENEM (provas regulares e PPL). Anote todo o vocabulário desconhecido em um caderno de erros.
 - **Semana 2:** Treine a interpretação específica de tirinhas, cartuns e anúncios publicitários, identificando metáforas visuais.
 - **Semana 3:** Faça simulados cronometrados de 5 questões em exatamente 15 minutos para condicionar o cérebro à velocidade exigida pelo exame.
-- **Semana 4:** Revise a lista de falsos cognatos, os conectivos de oposição e concessão e os [textos e amostras](/samples/) disponíveis para consolidar a autoconfiança.
+- **Semana 4:** Revise a lista de falsos cognatos, os conectivos de oposição e concessão e os [textos e amostras](/en/samples/) disponíveis para consolidar a autoconfiança.
 
 Se no futuro você planeja ingressar em processos seletivos acadêmicos ou corporativos mais exigentes, confira também como funcionam os testes internacionais nas [dicas de IELTS Listening](/pt/blog/dicas-ielts-listening/), [dicas de IELTS Writing Task 2](/pt/blog/dicas-ielts-writing-task-2/) e os padrões profissionais no guia [como escrever um e-mail formal em inglês](/pt/blog/como-escrever-email-em-ingles-formal/).
 

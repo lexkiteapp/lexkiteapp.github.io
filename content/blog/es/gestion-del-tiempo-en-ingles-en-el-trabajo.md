@@ -18,7 +18,7 @@ qualityScore: 95
 
 En entornos corporativos multinacionales y empresas tecnológicas ágiles, dominar la **gestión del tiempo en inglés en el trabajo** (workplace time management) va mucho más allá de llevar una simple lista de tareas pendientes. Representa la capacidad estratégica de negociar cronogramas, establecer límites profesionales saludables y alinear expectativas con partes interesadas internacionales con claridad y diplomacia.
 
-Cuando los profesionales no nativos carecen de las fórmulas lingüísticas adecuadas, suelen caer en dos trampas habituales: aceptar de forma sumisa cualquier petición hasta colapsar y comprometer las fechas de entrega, o negarse con tanta brusquedad que dañan sus relaciones laborales. Esta guía combina la contrastada matriz de priorización de Eisenhower con expresiones formales y asertivas en inglés de negocios para gestionar tu capacidad con total solvencia. Si deseas enriquecer tu vocabulario profesional básico, consulta nuestra sección de [vocabulario en inglés](/es/vocabulary/).
+Cuando los profesionales no nativos carecen de las fórmulas lingüísticas adecuadas, suelen caer en dos trampas habituales: aceptar de forma sumisa cualquier petición hasta colapsar y comprometer las fechas de entrega, o negarse con tanta brusquedad que dañan sus relaciones laborales. Esta guía combina la contrastada matriz de priorización de Eisenhower con expresiones formales y asertivas en inglés de negocios para gestionar tu capacidad con total solvencia. Si deseas enriquecer tu vocabulario profesional básico, consulta nuestra sección de [vocabulario en inglés](/en/vocabulary/).
 
 ## La matriz de Eisenhower aplicada a la empresa global
 
