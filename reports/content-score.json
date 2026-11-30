@@ -1,5 +1,5 @@
 {
- "total": 78.6,
+ "total": 78.9,
  "areas": {
   "vocab": {
    "name": "Kho từ",
@@ -284,8 +284,8 @@
   },
   "exam": {
    "name": "Đề thi",
-   "score": 66.6,
-   "coverage": 66.6,
+   "score": 69.2,
+   "coverage": 69.2,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -389,7 +389,7 @@
     },
     {
      "k": "Cambridge B2",
-     "have": 3,
+     "have": 5,
      "std": 6,
      "w": 8,
      "future": true
@@ -412,8 +412,8 @@
   },
   "quality": {
    "name": "Chất lượng đề",
-   "score": 63,
-   "coverage": 63,
+   "score": 63.1,
+   "coverage": 63.1,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -433,14 +433,14 @@
     },
     {
      "k": "lời giải riêng từng câu (rập khuôn ≤ 2 %)",
-     "have": 92.1,
+     "have": 92.3,
      "std": 100,
      "w": 15,
      "future": false
     },
     {
      "k": "không trùng câu / đáp án nhiễu trùng",
-     "have": 94.7,
+     "have": 94.8,
      "std": 100,
      "w": 15,
      "future": false

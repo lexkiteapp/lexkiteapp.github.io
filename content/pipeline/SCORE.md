@@ -2,7 +2,7 @@
 
 Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipeline/score.budget.json` · kế hoạch `docs/CONTENT-WORLD-PLAN.md` §3.5. Điểm = độ phủ so với chuẩn × tỉ lệ qua cổng.
 
-**Tổng: 78.6 / 100**
+**Tổng: 78.9 / 100**
 
 | Mảng | Điểm | Sàn | Độ phủ | Qua cổng | Lỗi |
 |---|---|---|---|---|---|
@@ -10,8 +10,8 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 | Ngữ pháp | **72.8** | 72.8 | 72.8% | 100% | 0 |
 | Giao tiếp | **89.7** | 89.7 | 89.7% | 100% | 0 |
 | 4 kỹ năng | **97.6** | 97.6 | 97.6% | 100% | 0 |
-| Đề thi | **66.6** | 66.6 | 66.6% | 100% | 0 |
-| Chất lượng đề | **63** | 63 | 63% | 100% | 0 |
+| Đề thi | **69.2** | 66.6 | 69.2% | 100% | 0 |
+| Chất lượng đề | **63.1** | 63 | 63.1% | 100% | 0 |
 | Khung Can-do | **82.6** | 82.6 | 82.6% | 100% | 0 |
 | Dễ học – dễ nhớ | **91.8** | 91.8 | 91.8% | 100% | 0 |
 | i18n | **83.1** | 83.1 | 83.1% | 100% | 0 |
@@ -89,7 +89,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 | TOEFL Speaking | 296 / 300 | 99% | 5 |
 | Cambridge A2 (chưa làm) | 3 / 6 | 50% | 8 |
 | Cambridge B1 (chưa làm) | 3 / 6 | 50% | 8 |
-| Cambridge B2 (chưa làm) | 3 / 6 | 50% | 8 |
+| Cambridge B2 (chưa làm) | 5 / 6 | 83% | 8 |
 | Cambridge C1 (chưa làm) | 2 / 6 | 33% | 8 |
 | Cambridge C2 (chưa làm) | 2 / 6 | 33% | 8 |
 
@@ -99,8 +99,8 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 |---|---|---|---|
 | đáp án cân bằng vị trí (lệch ≤ 3 %) | 100 / 100 | 100% | 15 |
 | đáp án đúng không lộ qua độ dài (≤ 10 %) | 100 / 100 | 100% | 20 |
-| lời giải riêng từng câu (rập khuôn ≤ 2 %) | 92.1 / 100 | 92% | 15 |
-| không trùng câu / đáp án nhiễu trùng | 94.7 / 100 | 95% | 15 |
+| lời giải riêng từng câu (rập khuôn ≤ 2 %) | 92.3 / 100 | 92% | 15 |
+| không trùng câu / đáp án nhiễu trùng | 94.8 / 100 | 95% | 15 |
 | qua giám khảo LLM (mẫu ≥ 1.500) (chưa làm) | 0 / 100 | 0% | 35 |
 
 ## Khung Can-do
