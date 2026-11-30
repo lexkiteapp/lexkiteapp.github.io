@@ -18,7 +18,7 @@ qualityScore: 95
 
 In international enterprises and global engineering firms, clear written communication is a cornerstone of professional leadership. Whether presenting quarterly performance metrics, benchmarking software alternatives, or proposing organizational restructuring, mastering **business report writing in english** ensures that your strategic insights capture executive attention and drive concrete decision-making. 
 
-Many professionals struggle with report writing because their language feels either overly academic or informal and conversational. A well-crafted business report requires a distinct voice: objective, evidence-driven, structured, and action-oriented. In this guide, we break down the universal five-part report blueprint, provide practical phrasing for data analysis, and present a complete real-world template. For additional corporate writing assets, explore our curated [samples and templates](/samples/) library.
+Many professionals struggle with report writing because their language feels either overly academic or informal and conversational. A well-crafted business report requires a distinct voice: objective, evidence-driven, structured, and action-oriented. In this guide, we break down the universal five-part report blueprint, provide practical phrasing for data analysis, and present a complete real-world template. For additional corporate writing assets, explore our curated [samples and templates](/en/samples/) library.
 
 ![resilient word definition with IPA transcription and collocations in Lexkite dictionary](media:dict "Look up business terminology and collocations rapidly using the Lexkite dictionary interface")
 

@@ -154,7 +154,7 @@ quiz: [
 * *on time*：准时、按预定时刻表不早不晚。例如：*The flight took off on time.*（航班准点起飞）。
 * *in time*：及时、在最后时限来临之前来得及。例如：*The ambulance arrived just in time to save the patient.*（救护车及时赶到）。
 
-若想在写作输出中彻底消除搭配硬伤，建议配合阅读我们的[英语语法基础规则](/zh/blog/ying-yu-yu-fa-ji-chu-gui-ze/)构建完整的语法知识骨架，同时参考[雅思写作Task 2模板](/zh/blog/ya-si-xie-zuo-task-2-mo-ban/)学习如何将精准介词融入学术论证，结合[雅思阅读定位技巧](/zh/blog/ya-si-yue-du-skimming-scanning/)和[新版托福写作学术讨论](/zh/blog/tuo-fu-xie-zuo-academic-discussion/)实现全面语言能力跃升。你也可以查阅我们的[语法学习指南](/ngu-phap/)专栏获取更多高阶辨析例句。
+若想在写作输出中彻底消除搭配硬伤，建议配合阅读我们的[英语语法基础规则](/zh/blog/ying-yu-yu-fa-ji-chu-gui-ze/)构建完整的语法知识骨架，同时参考[雅思写作Task 2模板](/zh/blog/ya-si-xie-zuo-task-2-mo-ban/)学习如何将精准介词融入学术论证，结合[雅思阅读定位技巧](/zh/blog/ya-si-yue-du-skimming-scanning/)和[新版托福写作学术讨论](/zh/blog/tuo-fu-xie-zuo-academic-discussion/)实现全面语言能力跃升。你也可以查阅我们的[语法学习指南](/en/grammar/)专栏获取更多高阶辨析例句。
 
 {{cta: /app/#/grammar | 在 Lexkite 开启系统语法练习}}
 

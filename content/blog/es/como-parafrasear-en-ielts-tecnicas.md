@@ -181,7 +181,7 @@ Para parafrasear con confianza cualquier premisa en 2 minutos durante la prueba:
 - **Preguntas en inglés**: Domina el orden gramatical en [Cómo hacer preguntas en inglés estructura](/es/blog/como-hacer-preguntas-en-ingles-estructura/)
 - **Estrategias para escuchar**: Agudiza tu comprensión con [Consejos para IELTS Listening](/es/blog/consejos-ielts-listening/)
 - **Uso de diccionario**: Piensa en inglés con [Cómo usar un diccionario inglés-inglés](/es/blog/como-usar-un-diccionario-ingles-ingles/)
-- **Ejemplos en contexto real**: Explora expresiones auténticas en nuestro [banco de ejemplos](/samples/)
+- **Ejemplos en contexto real**: Explora expresiones auténticas en nuestro [banco de ejemplos](/en/samples/)
 
 {{youtube: | Cómo Parafrasear en IELTS 5 Técnicas Clave para Band 8}}
 

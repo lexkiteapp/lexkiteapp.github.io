@@ -115,7 +115,7 @@ Ver seus números crescendo é o melhor antídoto contra a procrastinação. No 
 | **Cansaço mental** | Alto por sensação de tédio | Baixo com pequenos desafios dinâmicos |
 | **Aplicação na fala real** | Vocabulário passivo (entende mas não fala) | Vocabulário ativo e pronto para uso |
 
-Para quem está se preparando para provas acadêmicas internacionais ou entrevistas profissionais, fixar estruturas gramaticais com estabilidade evita hesitações ao falar. Revise a lógica dos tempos verbais no nosso guia de [tempos verbais em inglês](/pt/blog/tempos-verbais-em-ingles-resumo/) e consulte [exemplos de textos](/samples/) acadêmicos para ver o vocabulário em ação.
+Para quem está se preparando para provas acadêmicas internacionais ou entrevistas profissionais, fixar estruturas gramaticais com estabilidade evita hesitações ao falar. Revise a lógica dos tempos verbais no nosso guia de [tempos verbais em inglês](/pt/blog/tempos-verbais-em-ingles-resumo/) e consulte [exemplos de textos](/en/samples/) acadêmicos para ver o vocabulário em ação.
 
 {{cta: /app/#/review | Começar sessão de repetição espaçada no Lexkite}}
 

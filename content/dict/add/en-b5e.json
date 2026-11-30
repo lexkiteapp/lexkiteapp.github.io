@@ -1,0 +1,752 @@
+{
+  "nearby": {
+    "mis": [
+      {
+        "w": "There is a shop nearby the station.",
+        "r": "There is a shop near the station.",
+        "why": "Nearby is used alone; before a noun phrase with 'the', use the preposition 'near'."
+      },
+      {
+        "w": "I live in nearby city.",
+        "r": "I live in a nearby city.",
+        "why": "The adjective nearby still needs an article before a singular countable noun."
+      }
+    ],
+    "u": "Nearby works as an adjective before a noun (a nearby shop) and as an adverb after a verb (she lives nearby). It does not take an object, so write near the station, not nearby the station. It is less exact than numbers or distances, so it fits friendly directions and descriptions well. Compare neighbouring, which suggests places that share a border, such as neighbouring countries."
+  },
+  "neglect": {
+    "mis": [
+      {
+        "w": "He was very neglect by his parents.",
+        "r": "He was badly neglected by his parents.",
+        "why": "After 'was' you need the past participle neglected; an adverb like badly modifies it."
+      },
+      {
+        "w": "He neglects of his garden.",
+        "r": "He neglects his garden.",
+        "why": "Neglect is a transitive verb and takes no preposition before its object."
+      }
+    ],
+    "u": "Neglect means failing to give proper care or attention to a person, task or thing that needs it, so the result is often harm. It carries blame: a neglected garden, neglected children, neglect your duties. As a noun it describes the state of being uncared for (years of neglect). It is stronger than forget, because the failure is usually long-term. A formal pattern, neglect to do something, means not doing it, often by oversight."
+  },
+  "negotiate": {
+    "mis": [
+      {
+        "w": "They are negotiate a new contract.",
+        "r": "They are negotiating a new contract.",
+        "why": "After 'are' you need the -ing form negotiating, not the base verb."
+      },
+      {
+        "w": "They negotiated to the manager for a raise.",
+        "r": "They negotiated with the manager for a raise.",
+        "why": "The person you talk to is introduced by 'with', not 'to'."
+      }
+    ],
+    "u": "Negotiate means to talk with others in order to reach an agreement, especially about money, contracts or conditions. You negotiate something (a deal, a price) with someone. It can also mean to get past an obstacle, as in negotiating a sharp bend. Negotiate suggests give and take, while haggle is informal and used mostly for prices in markets. Both sides usually expect to compromise, so the word often appears in business, politics and employment."
+  },
+  "negotiation": {
+    "mis": [
+      {
+        "w": "The negotiation are still going on.",
+        "r": "The negotiations are still going on.",
+        "why": "In this sense the word is usually plural, so the verb must match."
+      },
+      {
+        "w": "We made a negotiation with the supplier.",
+        "r": "We held negotiations with the supplier.",
+        "why": "Negotiations are held or conducted, not made."
+      }
+    ],
+    "u": "A negotiation is a formal discussion aimed at reaching an agreement. The plural negotiations is far more common, especially for political or business talks: peace negotiations, enter into negotiations, negotiations break down. The singular can refer to one process or to the skill of negotiating. You negotiate with someone, and you hold negotiations with them or between two sides. The word sounds more official than talks, which is shorter and often used in news headlines."
+  },
+  "nerve": {
+    "mis": [
+      {
+        "w": "She has a lot of nerves to speak up.",
+        "r": "She has a lot of nerve to speak up.",
+        "why": "In the sense of courage or cheek, nerve is uncountable and has no plural -s."
+      },
+      {
+        "w": "That noise is getting on my nerve.",
+        "r": "That noise is getting on my nerves.",
+        "why": "The fixed phrase get on someone's nerves is always plural."
+      }
+    ],
+    "u": "Nerve has two main uses. In biology it is a fibre that carries signals between the brain and the body (a damaged nerve). In everyday speech it means courage, as in lose your nerve, or cheeky boldness, as in what a nerve! The plural nerves means nervousness (a bundle of nerves, pre-exam nerves), and get on someone's nerves means to annoy them. Check whether the sense is countable: courage is uncountable, a body part is countable."
+  },
+  "newly": {
+    "mis": [
+      {
+        "w": "She is newly in this city.",
+        "r": "She is new to this city.",
+        "why": "Newly goes before a participle (newly arrived); after 'be', the adjective new is needed."
+      },
+      {
+        "w": "The shop is new opened.",
+        "r": "The shop is newly opened.",
+        "why": "Use the adverb newly, not the adjective new, to modify a participle."
+      }
+    ],
+    "u": "Newly is an adverb that is almost always placed before a past participle to show that something has only just happened or been done: newly built, newly appointed, newly discovered. It rarely goes with other verbs. Writers usually leave out the hyphen in these compounds, because the -ly ending already shows what the word modifies. Recently is more flexible and fits ordinary sentences such as I recently moved house, where newly would sound odd."
+  },
+  "numerous": {
+    "mis": [
+      {
+        "w": "There are numerous of problems.",
+        "r": "There are numerous problems.",
+        "why": "Numerous is an adjective and is not followed by 'of' before a noun."
+      },
+      {
+        "w": "He gave a numerous explanation.",
+        "r": "He gave numerous explanations.",
+        "why": "Numerous only goes with plural nouns, never with a singular one."
+      }
+    ],
+    "u": "Numerous means very many and always modifies a plural countable noun: numerous studies, numerous occasions. It is a formal, slightly written word, common in reports and essays, while a lot of or many is more natural in speech. It is not used with uncountable nouns, so say a great deal of information, not numerous information. Do not confuse it with number or numeral; the adjective expresses a large quantity rather than a figure."
+  },
+  "observe": {
+    "mis": [
+      {
+        "w": "The scientist observed at the birds.",
+        "r": "The scientist observed the birds.",
+        "why": "Observe is transitive; do not add 'at' before the object."
+      },
+      {
+        "w": "We must observe to the rules.",
+        "r": "We must observe the rules.",
+        "why": "When it means obey, observe takes a direct object with no 'to'."
+      }
+    ],
+    "u": "Observe covers three ideas. It can mean to watch carefully over time (observe a patient), to notice or see something (observe a change in behaviour), and to follow a rule or custom (observe the speed limit, observe a holiday). A fourth, formal use is to remark, as in 'It is hard,' he observed. Observe is more careful than see and more formal than watch. Its noun forms are observation and observer."
+  },
+  "opponent": {
+    "mis": [
+      {
+        "w": "He is an opponent to the new law.",
+        "r": "He is an opponent of the new law.",
+        "why": "The noun opponent takes 'of' when you name what someone is against."
+      },
+      {
+        "w": "Our opponents was very strong.",
+        "r": "Our opponents were very strong.",
+        "why": "Opponents is plural, so use the plural verb 'were'."
+      }
+    ],
+    "u": "An opponent is a person or team you compete against in a game, election or argument. In sport it is simply the other side; in politics it is someone who disagrees with a policy or a person. The common pattern is an opponent of something (an opponent of nuclear power). Rival suggests a long competition for the same goal, while enemy is hostile and personal. Opponent is neutral and does not imply dislike, so players often praise a good opponent."
+  },
+  "oppose": {
+    "mis": [
+      {
+        "w": "They oppose to the new rule.",
+        "r": "They oppose the new rule.",
+        "why": "Oppose is transitive and takes no preposition; the 'to' belongs to 'be opposed to'."
+      },
+      {
+        "w": "I am oppose the idea.",
+        "r": "I oppose the idea. / I am opposed to the idea.",
+        "why": "Oppose cannot follow 'am'; use the verb alone or the adjective opposed to."
+      }
+    ],
+    "u": "Oppose means to disagree with a plan, person or idea and often to act against it. It is a transitive verb, so it takes an object directly: oppose the plan. The related adjective is opposed, used in be opposed to something, and here 'to' is required. Oppose is stronger than dislike and more formal than be against. A different, less common use means to compete with someone, as when a candidate opposes the current mayor."
+  },
+  "origin": {
+    "mis": [
+      {
+        "w": "The origin from this tradition is unclear.",
+        "r": "The origin of this tradition is unclear.",
+        "why": "Origin is followed by 'of' to show what began; 'from' is used with the verb originate."
+      },
+      {
+        "w": "She is Italian in origins.",
+        "r": "She is Italian in origin.",
+        "why": "In this phrase origin is singular; plural origins refers to someone's background."
+      }
+    ],
+    "u": "Origin is the point or source from which something begins, or the background of a person. The singular is used for things (the origin of the universe, a word of Latin origin) and for nationality on forms (country of origin). The plural often describes family background, as in humble origins. After origin we say of; the verb form originate takes from or in. Source is broader, whereas origin stresses the very first point in time or place."
+  },
+  "overcome": {
+    "mis": [
+      {
+        "w": "She overcomed her shyness.",
+        "r": "She overcame her shyness.",
+        "why": "Overcome is irregular: overcome, overcame, overcome."
+      },
+      {
+        "w": "He overcame from many difficulties.",
+        "r": "He overcame many difficulties.",
+        "why": "Overcome is transitive and takes no preposition before its object."
+      }
+    ],
+    "u": "Overcome means to succeed in dealing with a problem, fear or difficulty, so it fits struggles that take effort: overcome a challenge, overcome a language barrier. Its forms are overcome, overcame, overcome, following come. As a passive adjective, overcome describes being overwhelmed by a feeling or by fumes (overcome with grief, overcome by smoke). Overcome is general; conquer suggests a total victory, and surmount suggests getting over a physical or abstract barrier."
+  },
+  "owe": {
+    "mis": [
+      {
+        "w": "I owe to you ten dollars.",
+        "r": "I owe you ten dollars.",
+        "why": "Owe takes the person directly, then the amount; no 'to' is placed before the person."
+      },
+      {
+        "w": "He owes me since last year.",
+        "r": "He has owed me money since last year.",
+        "why": "Owe describes a continuing state, so use the present perfect with since, plus an object."
+      }
+    ],
+    "u": "Owe means to have to pay back money, or to have a duty or debt of gratitude. It has two patterns: owe someone something (I owe you ten dollars) and owe something to someone (I owe my success to my teacher). Owe an apology and owe someone a favour use the same idea. It is a state verb, so it is not normally used in the continuous form. The noun for the amount is debt, and the person who is owed is called a creditor."
+  },
+  "ownership": {
+    "mis": [
+      {
+        "w": "She has a ownership of this shop.",
+        "r": "She is the owner of this shop.",
+        "why": "Ownership is the right itself; the person is the owner."
+      },
+      {
+        "w": "The ownerships of land is changing.",
+        "r": "The ownership of land is changing.",
+        "why": "Ownership is uncountable and has no plural form here."
+      }
+    ],
+    "u": "Ownership is the legal right to own something, or the state of owning it: home ownership, public ownership of railways, under new ownership. It is usually uncountable. Businesses also use take ownership of to mean accept responsibility for a task or problem, which is a figurative sense common in workplaces. The person is the owner, and the verb is own. Possession is related but weaker, because you can hold something without having legal ownership of it."
+  },
+  "paragraph": {
+    "mis": [
+      {
+        "w": "The paragraph's are too long.",
+        "r": "The paragraphs are too long.",
+        "why": "Plural nouns take -s without an apostrophe."
+      },
+      {
+        "w": "Write a paragraph for describe your hometown.",
+        "r": "Write a paragraph to describe your hometown.",
+        "why": "Use 'to' plus a base verb to express purpose, not 'for'."
+      }
+    ],
+    "u": "A paragraph is a block of writing that starts on a new line and develops one main idea, usually with a topic sentence, supporting detail and sometimes a closing line. In essays you normally find an opening paragraph, several body paragraphs and a concluding paragraph. A new paragraph signals a change of topic or speaker. A paragraph is longer than a sentence and shorter than a chapter, while section is a looser word for any division of a text."
+  },
+  "partly": {
+    "mis": [
+      {
+        "w": "The road was part closed.",
+        "r": "The road was partly closed.",
+        "why": "Use the adverb partly, not the noun part, to modify an adjective."
+      },
+      {
+        "w": "I partly agree it.",
+        "r": "I partly agree with it.",
+        "why": "Agree needs 'with' before a person or opinion."
+      }
+    ],
+    "u": "Partly means not completely, to some degree. It often introduces a cause (The delay was partly due to bad weather) and is frequently followed by a second part with partly ... and partly. It is also found in weather forecasts (partly cloudy). Do not confuse it with partially, which is similar but focuses on incompleteness, as in partially blind; partly is more natural before because, due to and responsible. Both are adverbs, and neither is an adjective."
+  },
+  "partnership": {
+    "mis": [
+      {
+        "w": "We work in partnership together.",
+        "r": "We work in partnership.",
+        "why": "'Together' repeats the idea already inside the word partnership."
+      },
+      {
+        "w": "They formed a partnership to the school.",
+        "r": "They formed a partnership with the school.",
+        "why": "Use 'with' to name the other party."
+      }
+    ],
+    "u": "Partnership describes a relationship in which people, companies or organisations work together and share goals, risks or profits. It can be formal and legal (a law firm run as a partnership) or informal (a partnership between teachers and parents). The phrase in partnership with is very common in announcements. Partnership emphasises sharing and equal roles, so it sounds warmer than collaboration, which only means working together on a task, and less rigid than a contract."
+  },
+  "period": {
+    "mis": [
+      {
+        "w": "I lived there during a period of time long.",
+        "r": "I lived there for a long period of time.",
+        "why": "Adjectives come before the noun; put 'long' before period."
+      },
+      {
+        "w": "In that period of the history, life was hard.",
+        "r": "In that period of history, life was hard.",
+        "why": "History here is a general idea and takes no article."
+      }
+    ],
+    "u": "Period means a length of time with a start and an end, often marked by an event or a feature: a period of rapid growth, the Victorian period, a trial period. Typical patterns are over a period of five years and for a period of time. In other contexts it is a lesson at school, the end of a sentence in American English (British English prefers full stop), or a woman's menstruation. In writing, period alone is more precise than time and shorter than phase."
+  },
+  "permit": {
+    "mis": [
+      {
+        "w": "The school doesn't permit to use phones.",
+        "r": "The school doesn't permit the use of phones.",
+        "why": "Permit is followed by a noun, an -ing form or an object plus to; not by 'to' alone."
+      },
+      {
+        "w": "They permitted me for leave early.",
+        "r": "They permitted me to leave early.",
+        "why": "After permit someone, use 'to' plus the base verb."
+      }
+    ],
+    "u": "The verb permit (stress on the second syllable) means to allow something formally, as in The rules permit one guest. It is common in official signs and writing: Smoking is not permitted. Patterns are permit something, permit someone to do something and permit doing something. The noun permit (stress on the first syllable) is an official document, such as a parking permit or work permit. Weather permitting means if the weather is good. Permit is more formal than allow or let."
+  },
+  "poll": {
+    "mis": [
+      {
+        "w": "Poll show that most people agree.",
+        "r": "Polls show that most people agree.",
+        "why": "A general claim here needs the plural noun and a matching verb."
+      },
+      {
+        "w": "The poll was made among 1,000 voters.",
+        "r": "The poll was conducted among 1,000 voters.",
+        "why": "Polls are conducted or carried out, not made."
+      }
+    ],
+    "u": "A poll is a survey in which a sample of people is asked their opinion, especially about politics or products: an opinion poll, a poll of 1,000 voters. The same word also means an election or the voting itself, so the polls open at eight and go to the polls both refer to voting. As a verb, to poll people means to ask for their views. A poll is shorter and more informal than a survey, which can be a longer questionnaire."
+  },
+  "positive": {
+    "mis": [
+      {
+        "w": "I am positive for the future.",
+        "r": "I am positive about the future.",
+        "why": "Positive about is the usual pattern for an attitude toward something."
+      },
+      {
+        "w": "She tested positively for the virus.",
+        "r": "She tested positive for the virus.",
+        "why": "After test, use the adjective positive, not the adverb."
+      }
+    ],
+    "u": "Positive has several meanings. It can mean good or useful (a positive effect), hopeful (a positive attitude), or certain (I am positive he left). In science and medicine it means a test shows the thing looked for is present, and in mathematics it means greater than zero. A positive person focuses on good outcomes. It is used with about for attitudes and with for for tests: positive about the plan, positive for flu. Its opposite is negative."
+  },
+  "preparation": {
+    "mis": [
+      {
+        "w": "I am busy with the preparation of my trip.",
+        "r": "I am busy preparing for my trip.",
+        "why": "Preparation of is awkward for your own plans; use the verb prepare for."
+      },
+      {
+        "w": "She did many preparations for the test.",
+        "r": "She did a lot of preparation for the test.",
+        "why": "In the sense of getting ready, preparation is uncountable; the plural means specific arrangements."
+      }
+    ],
+    "u": "Preparation is the process of getting ready for something. Uncountable use is common: careful preparation, exam preparation, in preparation for a trip. The plural preparations means the specific arrangements people make, such as wedding preparations or make preparations to leave. In cooking, preparation can also mean the act of preparing food, or a mixture of ingredients. The verb is prepare, and the related adjective is preparatory, which is formal and rare."
+  },
+  "presidential": {
+    "mis": [
+      {
+        "w": "The president election is next month.",
+        "r": "The presidential election is next month.",
+        "why": "Use the adjective presidential before a noun, not the noun president."
+      },
+      {
+        "w": "He is a presidential of the company.",
+        "r": "He is the president of the company.",
+        "why": "Presidential is an adjective and cannot be used as a person."
+      }
+    ],
+    "u": "Presidential is an adjective meaning of or relating to a president or the office of president. It appears before a noun in set phrases: a presidential election, presidential candidate, presidential palace, presidential term. It is mostly about countries with a president, but also companies and universities. Say the president's speech when you mean what one person said, and presidential address for a formal speech given in that office. Never use it as a noun."
+  },
+  "presumably": {
+    "mis": [
+      {
+        "w": "Presumably, I am sure he will come.",
+        "r": "Presumably, he will come.",
+        "why": "Presumably expresses a guess, so it clashes with 'I am sure'."
+      },
+      {
+        "w": "He presumably to be late.",
+        "r": "He is presumably late.",
+        "why": "Presumably is an adverb and needs a normal verb such as 'is' after the subject."
+      }
+    ],
+    "u": "Presumably is an adverb that shows you think something is probably true, based on what you know but without proof: Presumably you have already eaten. It often starts a sentence or follows the subject, and the speaker expects the listener to agree. Compare probably, which only gives a likelihood, and supposedly, which suggests that what people say may be false. Do not use presumably for things you know for certain."
+  },
+  "primarily": {
+    "mis": [
+      {
+        "w": "The site is primary for students.",
+        "r": "The site is primarily for students.",
+        "why": "Use the adverb primarily, not the adjective primary, before 'for'."
+      },
+      {
+        "w": "The museum is primarily visited by tourists mainly.",
+        "r": "The museum is primarily visited by tourists.",
+        "why": "Primarily and mainly mean the same, so using both is redundant."
+      }
+    ],
+    "u": "Primarily means mainly or in the first place, and it usually points to the chief reason, purpose or group: a course primarily for beginners, primarily responsible. It sits before the word it modifies or at the start of a clause. It is more formal than mainly. Do not use it with a single exclusive cause, since it implies other, smaller factors also exist. The adjective is primary, and the related adverb firstly has a different meaning, listing the first item in a series."
+  },
+  "privilege": {
+    "mis": [
+      {
+        "w": "It was a privilege of me to meet her.",
+        "r": "It was a privilege to meet her.",
+        "why": "Use 'a privilege to' plus a verb; do not add 'of me'."
+      },
+      {
+        "w": "Children have a privilege to education.",
+        "r": "Children have a right to education.",
+        "why": "A basic entitlement everyone has is a right; a privilege belongs only to some."
+      }
+    ],
+    "u": "A privilege is a special advantage or right given to one person or group but not to everyone, such as a VIP lounge or voting rights for some members. It also means a rare chance that feels like an honour: It was a privilege to work with her. Privilege contrasts with right, which everyone should have. In social debate, privilege describes unearned advantages from background or status. Check the pattern: the privilege of doing something, or a privilege to do it."
+  },
+  "probability": {
+    "mis": [
+      {
+        "w": "There is a big probability of rain.",
+        "r": "There is a high probability of rain.",
+        "why": "Probability collocates with high or low, not big."
+      },
+      {
+        "w": "The probability to win is small.",
+        "r": "The probability of winning is small.",
+        "why": "After probability use 'of' plus an -ing form, not 'to'."
+      }
+    ],
+    "u": "Probability is how likely something is to happen, and it can be a number between 0 and 1 or an everyday idea of chance. Typical collocations are a high or low probability, the probability of rain, and in all probability, which means very likely. In maths and statistics it is a precise measure, while in daily English likelihood or chance is more common. The adjective is probable, the adverb is probably, and the pattern is probability of something."
+  },
+  "procedure": {
+    "mis": [
+      {
+        "w": "The procedure to get a visa is long.",
+        "r": "The procedure for getting a visa is long.",
+        "why": "Procedure is usually followed by 'for', not 'to'."
+      },
+      {
+        "w": "She explained the procedure me.",
+        "r": "She explained the procedure to me.",
+        "why": "Explain needs 'to' before the person who is told."
+      }
+    ],
+    "u": "A procedure is an official or established way of doing something, usually made of steps that are done in a fixed order: the booking procedure, safety procedures, a surgical procedure. It is more formal than way or method and suggests rules that people must follow. Use for after it (the procedure for applying), and follow, carry out or change with it. A process describes how something naturally develops, whereas a procedure is deliberately set by people or an organisation."
+  },
+  "profile": {
+    "mis": [
+      {
+        "w": "She has a high profile of music.",
+        "r": "She has a high profile in music.",
+        "why": "Use 'in' with a field when you say someone is well known there."
+      },
+      {
+        "w": "Please fill your profile.",
+        "r": "Please fill in your profile.",
+        "why": "The phrasal verb fill in means to complete a form or section."
+      }
+    ],
+    "u": "A profile is a short description of the main facts about a person, group or company, as on a social site or in a magazine: a profile page, a profile of the new director. It also means the side view of a face, and the degree of public attention someone gets. High profile and low profile mean much or little attention: keep a low profile. Profile is shorter than biography, and as a verb, to profile someone means to describe them in a short article."
+  },
+  "project": {
+    "mis": [
+      {
+        "w": "We are doing a project about make a website.",
+        "r": "We are working on a project to build a website.",
+        "why": "Use 'to' plus a verb to give the aim of a project, and work on a project."
+      },
+      {
+        "w": "She works in a project of the city.",
+        "r": "She works on a city project.",
+        "why": "The natural verb pattern is work on a project, with 'on' not 'in'."
+      }
+    ],
+    "u": "A project is a planned piece of work with a clear aim and often a deadline, such as a school research project, a building project or a pilot project. In companies, a project has a manager, a budget and a team. People work on a project, launch it, complete it or carry it out. As a noun the stress is on the first syllable; the verb project (to estimate or throw something forward) is stressed on the second. A task is smaller than a project."
+  },
+  "prompt": {
+    "mis": [
+      {
+        "w": "The accident prompted him for change jobs.",
+        "r": "The accident prompted him to change jobs.",
+        "why": "Prompt someone to do something uses 'to' plus a base verb."
+      },
+      {
+        "w": "She was prompt in answering for my email.",
+        "r": "She was prompt in answering my email.",
+        "why": "Answer is transitive; do not add 'for' before the thing answered."
+      }
+    ],
+    "u": "As a verb, prompt means to cause someone to act or something to happen: The report prompted an investigation. It also means to remind actors of their lines, or gently encourage someone to continue speaking. As an adjective it means done quickly and on time (a prompt reply). The noun is a reminder or an on-screen request in computing. Prompt is more neutral than trigger, which suggests a sudden strong reaction. Use prompt someone to do something."
+  },
+  "proposal": {
+    "mis": [
+      {
+        "w": "I will do a proposal to the board.",
+        "r": "I will make a proposal to the board.",
+        "why": "Proposals are made or submitted, not done."
+      },
+      {
+        "w": "The manager accepted my propose.",
+        "r": "The manager accepted my proposal.",
+        "why": "Propose is the verb; the noun for the plan you put forward is proposal."
+      }
+    ],
+    "u": "A proposal is a formal plan or suggestion put to a person or group for them to consider and decide on. You submit, present, accept or reject a proposal: a business proposal, a research proposal. It can also mean an offer of marriage. The verb is propose. A proposal is more formal and complete than a suggestion, and more specific than an idea. Do not confuse it with proposition, which is a statement or an offer of a deal."
+  },
+  "propose": {
+    "mis": [
+      {
+        "w": "He proposed me to go home.",
+        "r": "He proposed that I go home.",
+        "why": "Propose is not followed by an object plus 'to'; use a that-clause or -ing."
+      },
+      {
+        "w": "I propose to meeting on Friday.",
+        "r": "I propose meeting on Friday.",
+        "why": "Propose takes an -ing form, or 'to' plus a base verb when it means intend; not 'to' plus -ing."
+      }
+    ],
+    "u": "Propose means to put forward a plan or idea for others to consider: I propose a new schedule. It also means to ask someone to marry you (propose to her) and to intend to do something in formal English (I propose to leave early). Patterns include propose that someone do something, propose doing something and propose a toast. It is more formal than suggest. Note that the preposition to appears only in propose to someone for marriage."
+  },
+  "provision": {
+    "mis": [
+      {
+        "w": "The school made provision to disabled students.",
+        "r": "The school made provision for disabled students.",
+        "why": "Provision is followed by 'for' when it means preparation for something."
+      },
+      {
+        "w": "There are many provision in the contract.",
+        "r": "There are many provisions in the contract.",
+        "why": "In the sense of a legal condition, provision is countable, so use the plural."
+      }
+    ],
+    "u": "Provision has several uses. It means the act of supplying something (the provision of clean water), arrangements made in advance (make provision for the future), and a clause in a law or contract (the provisions of the agreement). The plural provisions also means supplies of food and drink for a journey. Most senses are formal. The verb is provide, and with provision of the object follows of, while for follows the person who benefits."
+  },
+  "psychological": {
+    "mis": [
+      {
+        "w": "He has a lot of psychology problems.",
+        "r": "He has a lot of psychological problems.",
+        "why": "Use the adjective psychological before a noun, not the noun psychology."
+      },
+      {
+        "w": "The disease is not physical, it is psychologic.",
+        "r": "The illness is not physical; it is psychological.",
+        "why": "The adjective is psychological; 'psychologic' is not standard."
+      }
+    ],
+    "u": "Psychological describes things connected with the mind and with mental or emotional states: psychological effects, psychological pressure, a psychological test. It is also used for the science of psychology, as in psychological research. Psychological is not the same as psychiatric, which relates to the medical treatment of mental illness. When something is mental it can mean anything of the mind, whereas psychological often points to feelings and behaviour. The adverb is psychologically, and the person is a psychologist."
+  },
+  "pulse": {
+    "mis": [
+      {
+        "w": "The nurse took my pulses.",
+        "r": "The nurse took my pulse.",
+        "why": "Pulse in this sense is a singular countable noun when talking about one person's heart rate."
+      },
+      {
+        "w": "The nurse checked my pulse in my wrist.",
+        "r": "The nurse checked my pulse on my wrist.",
+        "why": "Use 'on' for a spot on the surface of the body."
+      }
+    ],
+    "u": "Pulse is the regular beat of blood that you can feel in your wrist or neck, used as a measure of heart rate. A doctor takes your pulse; it can be strong, weak, fast or irregular. It also means a short regular burst of light, sound or electricity, and, as a verb, to move in strong regular beats. Informally, to keep your finger on the pulse means to stay informed about the latest changes. Pulses can also be beans and lentils, which is a different meaning."
+  },
+  "pupil": {
+    "mis": [
+      {
+        "w": "I am a pupil at university.",
+        "r": "I am a student at university.",
+        "why": "Pupil is used for children at school; university learners are students."
+      },
+      {
+        "w": "Every pupils must wear a uniform.",
+        "r": "Every pupil must wear a uniform.",
+        "why": "After every, the noun is singular."
+      }
+    ],
+    "u": "Pupil mostly means a child who goes to school, especially in British English, as in a primary school pupil. In American English, student is far more usual. Pupil can also mean someone taught by an expert, such as a pupil of a famous painter, and it is the dark circle in the centre of the eye that changes size with light. For adults at college or university, always use student, because pupil sounds childlike."
+  },
+  "pure": {
+    "mis": [
+      {
+        "w": "The ring is pure of gold.",
+        "r": "The ring is pure gold.",
+        "why": "Pure goes directly before the material; it does not take 'of'."
+      },
+      {
+        "w": "It was a pure accident, completely.",
+        "r": "It was a pure accident.",
+        "why": "Pure already means complete, so 'completely' is redundant."
+      }
+    ],
+    "u": "Pure describes something with nothing else mixed in: pure water, pure gold, pure cotton. It can also describe something complete or nothing but, as in pure joy or pure coincidence, and it can mean morally clean or innocent. It is a strong adjective, so people do not usually add very or completely. In science, a pure substance has only one kind of particle. The opposite is impure, while clean refers to dirt and pure refers to the absence of other elements."
+  },
+  "ram": {
+    "mis": [
+      {
+        "w": "My laptop has a small RAMs.",
+        "r": "My laptop has little RAM.",
+        "why": "RAM is uncountable; use little or small amount, and no plural."
+      },
+      {
+        "w": "I need to upgrade the RAM from my computer.",
+        "r": "I need to upgrade the RAM in my computer.",
+        "why": "The memory is inside the computer, so use 'in', not 'from'."
+      }
+    ],
+    "u": "RAM stands for random access memory, the short-term memory a computer uses to hold data and programs while it is working. Unlike storage on a hard drive, it is cleared when the power is switched off. More RAM lets a device run more programs smoothly. It is measured in gigabytes and is normally uncountable: 16 GB of RAM. People say add more RAM or free up RAM. The word is usually written in capitals and pronounced as a single word, like ram."
+  },
+  "rapid": {
+    "mis": [
+      {
+        "w": "He ran rapid to the station.",
+        "r": "He ran quickly to the station.",
+        "why": "Rapid is an adjective; after a verb use an adverb such as quickly or rapidly."
+      },
+      {
+        "w": "She is a rapid person.",
+        "r": "She is a quick person.",
+        "why": "Rapid describes changes and processes, not people."
+      }
+    ],
+    "u": "Rapid describes something that happens or moves very quickly, and it is common with change, growth, decline, response or progress: rapid economic growth, a rapid decline. It goes before a noun and sounds more formal than fast or quick. Rapid usually fits processes and developments, not people or objects, which is why a fast car is natural but a rapid car is not. The adverb is rapidly, and the noun rapids refers to a fast, rough part of a river."
+  },
+  "rapidly": {
+    "mis": [
+      {
+        "w": "The city is growing rapid.",
+        "r": "The city is growing rapidly.",
+        "why": "A verb is modified by an adverb, so add -ly."
+      },
+      {
+        "w": "He rapidly runs to his office every morning.",
+        "r": "He runs quickly to his office every morning.",
+        "why": "Rapidly suits change and growth; for physical speed use quickly or fast."
+      }
+    ],
+    "u": "Rapidly is an adverb meaning at great speed, and it mostly describes processes that change over time: rapidly growing, spread rapidly, change rapidly. It is used a lot in reports, news and science. It often precedes an adjective or participle (rapidly increasing prices) or follows a verb. Quickly is the all-purpose word for everyday actions. Fast works as both adjective and adverb, but rapidly cannot be shortened to rapid after a verb."
+  },
+  "raw": {
+    "mis": [
+      {
+        "w": "I do not like to eat raws fish.",
+        "r": "I do not like to eat raw fish.",
+        "why": "Adjectives do not take -s in English."
+      },
+      {
+        "w": "The materials raw are cheap.",
+        "r": "The raw materials are cheap.",
+        "why": "An adjective goes before the noun it describes."
+      }
+    ],
+    "u": "Raw has several meanings. For food it means uncooked: raw fish, raw vegetables. For materials and information it means in the natural state, before processing: raw materials, raw data. For skin it means red and sore, and for emotions it means strong and unhidden. A raw deal is unfair treatment. Raw is the opposite of cooked or processed; it is different from fresh, which only says that something is recent. Eat something raw is a common pattern."
+  },
+  "rear": {
+    "mis": [
+      {
+        "w": "Please use the entrance rear.",
+        "r": "Please use the rear entrance.",
+        "why": "An adjective comes before the noun it describes."
+      },
+      {
+        "w": "Please sit in the rears seats.",
+        "r": "Please sit in the rear seats.",
+        "why": "Adjectives are not made plural in English."
+      }
+    ],
+    "u": "Rear as an adjective means at or toward the back of something: the rear door, the rear window, rear seats. It is more formal than back and common in cars, buildings and instructions. It cannot be used after a verb, so you do not say that the door is rear. As a noun, the rear is the back part, as in at the rear of the building, and it can also mean the buttocks. As a verb, rear means to raise a child or animal."
+  },
+  "reasonable": {
+    "mis": [
+      {
+        "w": "The price is reasonably.",
+        "r": "The price is reasonable.",
+        "why": "After 'be' use the adjective reasonable, not the adverb."
+      },
+      {
+        "w": "It is not reasonable to complain him.",
+        "r": "It is not reasonable to complain about him.",
+        "why": "Complain takes 'about' before the thing complained of."
+      }
+    ],
+    "u": "Reasonable means fair, sensible and based on good judgment: a reasonable request, a reasonable explanation. For prices it means not too expensive, and for amounts it means fairly large or good enough. A reasonable person is someone who listens to arguments, and legal texts use reasonable doubt for a doubt based on logic. The opposite is unreasonable. Reasonable is not the same as reasoning or rational, which stress logical thinking rather than fairness."
+  },
+  "recognition": {
+    "mis": [
+      {
+        "w": "She got a recognition for her work.",
+        "r": "She received recognition for her work.",
+        "why": "In this sense recognition is uncountable and takes no 'a'."
+      },
+      {
+        "w": "In recognition for his help, we gave him a gift.",
+        "r": "In recognition of his help, we gave him a gift.",
+        "why": "The fixed phrase is in recognition of."
+      }
+    ],
+    "u": "Recognition has two main senses. One is knowing someone or something again by sight or sound, as in facial recognition or speech recognition. The other is public praise or formal acceptance that someone or something has value or exists: she gained recognition as a leading scientist, in recognition of his service. It is usually uncountable. Common verbs are gain, receive, win and deserve recognition. It is related to the verb recognise, and means more than simply noticing."
+  },
+  "recovery": {
+    "mis": [
+      {
+        "w": "He recovered of his illness quickly.",
+        "r": "He recovered from his illness quickly.",
+        "why": "Recover takes 'from' for the illness or problem; the noun is recovery from something."
+      },
+      {
+        "w": "The recovery of the economy are slow.",
+        "r": "The recovery of the economy is slow.",
+        "why": "The subject is singular recovery, so the verb is 'is'."
+      }
+    ],
+    "u": "Recovery is the process of getting better after illness, injury or a bad period: a full recovery, a speedy recovery, economic recovery. It can also mean getting back something that was lost or stolen, such as the recovery of data or of stolen goods. People make a recovery, and wishes like I wish you a speedy recovery are common on cards. It is usually singular and uncountable. The verb is recover, and rest, recuperation and healing are close synonyms for health."
+  },
+  "reduction": {
+    "mis": [
+      {
+        "w": "There was a reduction of crime.",
+        "r": "There was a reduction in crime.",
+        "why": "Use 'in' for the thing that goes down, and 'of' for the amount."
+      },
+      {
+        "w": "A reduce in prices is expected.",
+        "r": "A reduction in prices is expected.",
+        "why": "After 'a', you need the noun reduction, not the verb reduce."
+      }
+    ],
+    "u": "A reduction is a decrease in size, amount, price or level: a reduction in costs, a ten per cent reduction. We say a reduction in something and a reduction of an amount (a reduction of five per cent). In shops, reductions are lower prices. Reduction is more formal than cut and is common in reports and policy. It can also describe simplifying a recipe by boiling a sauce. The verb is reduce, and the opposite noun is increase."
+  },
+  "reflection": {
+    "mis": [
+      {
+        "w": "I looked at my reflect in the window.",
+        "r": "I looked at my reflection in the window.",
+        "why": "The noun is reflection; reflect is the verb."
+      },
+      {
+        "w": "After reflection about it, I changed my mind.",
+        "r": "After reflection on it, I changed my mind. / On reflection, I changed my mind.",
+        "why": "Reflection pairs with 'on', not 'about'."
+      }
+    ],
+    "u": "Reflection has three common senses. It is the image you see in a mirror, glass or water; it is careful thinking about something (quiet reflection); and it is a sign or result of something, as in The result is a reflection of their hard work. Say on reflection when a second thought changes your view. Reflection is followed by on for thinking and of for signs. It is related to the verb reflect, and the physical meaning also applies to light, heat and sound."
+  },
+  "refugee": {
+    "mis": [
+      {
+        "w": "The refugee is people who left Syria.",
+        "r": "Refugees are people who left Syria.",
+        "why": "A plural subject needs a plural verb; refugee alone is one person."
+      },
+      {
+        "w": "They are refugee from the war.",
+        "r": "They are refugees from the war.",
+        "why": "Plural subject 'they' needs the plural noun refugees."
+      }
+    ],
+    "u": "A refugee is a person forced to leave their country because of war, violence, persecution or disaster, and who seeks safety elsewhere. International law gives refugees certain protections, and they may live in refugee camps or be resettled. An asylum seeker has asked for protection but has not yet been recognised as a refugee. Do not confuse refugee with immigrant, who usually moves by choice for work or study. Both words are countable, so say a refugee or refugees, never refugee alone."
+  },
+  "regard": {
+    "mis": [
+      {
+        "w": "Many people regard him a hero.",
+        "r": "Many people regard him as a hero.",
+        "why": "Regard is followed by 'as' before the description."
+      },
+      {
+        "w": "I regard him to be honest.",
+        "r": "I regard him as honest.",
+        "why": "Regard does not take 'to be'; use 'as' (or consider him honest)."
+      }
+    ],
+    "u": "Regard as a verb means to think of someone or something in a particular way, and the usual pattern is regard X as Y: She is regarded as an expert. A person can be highly regarded, meaning respected. The noun has a formal use in with regard to, which means about, and in respect or concern for others (regard for safety). Regards at the end of a letter conveys good wishes. Regard is more formal than think of and is close to consider, but consider can omit as."
+  }
+}

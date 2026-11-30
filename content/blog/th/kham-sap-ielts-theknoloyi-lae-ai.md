@@ -140,7 +140,7 @@ publishAt: 2026-11-25T19:16:00+07:00
 - **การฝึกฟังข้อสอบจริง**: แกะเสียงคำศัพท์วิชาการใน [เทคนิค dictation ฝึกฟังภาษาอังกฤษ](/th/blog/thikhnik-dictation-luyen-fang-phasa-angkrit/)
 - **ระบบเสียงอ่านที่ถูกต้อง**: ดูการลงน้ำหนักเสียงใน [ตาราง IPA ภาษาอังกฤษ 44 เสียง](/th/blog/taran-thot-siang-ipa-phasa-angkrit/)
 - **การใช้พจนานุกรมอังกฤษ**: ค้นหา collocations ใน [วิธีใช้พจนานุกรมอังกฤษอังกฤษ](/th/blog/withi-chai-photchananukrom-angkrit-angkrit/)
-- **คลังบทสนทนา**: สำรวจตัวอย่างการใช้ภาษาใน [คลังตัวอย่างประโยคและบทสนทนาภาษาอังกฤษ](/samples/)
+- **คลังบทสนทนา**: สำรวจตัวอย่างการใช้ภาษาใน [คลังตัวอย่างประโยคและบทสนทนาภาษาอังกฤษ](/en/samples/)
 
 {{youtube: | รวมคำศัพท์ IELTS เทคโนโลยีและ AI 35 Collocations สำหรับ Writing และ Speaking}}
 

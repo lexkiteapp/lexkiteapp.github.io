@@ -142,7 +142,7 @@ Conclusión casi certera sobre un hecho ya ocurrido:
 
 Para enriquecer tu sintaxis con patrones formales, consulta nuestras guías de [gerundio o infinitivo en inglés](/es/blog/gerundio-o-infinitivo-en-ingles/) y aprende a redactar peticiones profesionales en [cómo escribir un email formal en inglés](/es/blog/como-escribir-un-email-formal-en-ingles/).
 
-Complementa tu preparación con el contraste de tiempos en [present perfect vs past simple](/es/blog/present-perfect-vs-past-simple/) y la guía de [preposiciones in on at en inglés](/es/blog/preposiciones-in-on-at-en-ingles/). Revisa también los temarios de [gramática formal](/ngu-phap/) del portal.
+Complementa tu preparación con el contraste de tiempos en [present perfect vs past simple](/es/blog/present-perfect-vs-past-simple/) y la guía de [preposiciones in on at en inglés](/es/blog/preposiciones-in-on-at-en-ingles/). Revisa también los temarios de [gramática formal](/en/grammar/) del portal.
 
 Explora miles de ejemplos contextuales en la [biblioteca de vocabulario](/app/#/library) del Lexkite.
 

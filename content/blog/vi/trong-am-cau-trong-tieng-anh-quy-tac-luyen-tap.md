@@ -132,7 +132,7 @@ Kỹ thuật ngắt cụm này giúp người nghe dễ dàng xử lý thông ti
 
 Nếu bạn phát âm từ *"can"* ở thể khẳng định là /kæn/ quá rõ ràng, người nghe bản ngữ đôi khi sẽ nghe nhầm thành từ phủ định *"can't"* /kænt/. Do đó, đọc đúng dạng yếu /kən/ là chìa khóa để đảm bảo sự chính xác tuyệt đối.
 
-Để củng cố thêm vốn từ vựng phong phú cho các bài nói, bạn có thể tham khảo [thư viện từ vựng tiếng Anh chuyên sâu của Lexkite](/vi/tu-vung/).
+Để củng cố thêm vốn từ vựng phong phú cho các bài nói, bạn có thể tham khảo [thư viện từ vựng tiếng Anh chuyên sâu của Lexkite](/tu-vung/).
 
 ---
 

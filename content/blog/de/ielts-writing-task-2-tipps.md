@@ -86,7 +86,7 @@ Selbst sprachlich versierte Kandidaten scheitern im Writing Test oft an mangelnd
 
 Ein solides Grammatikgerüst ist dabei die Grundvoraussetzung. Konsultieren Sie hierfür unsere umfassende [Englische Zeiten Übersicht](/de/blog/englische-zeiten-uebersicht/) sowie unsere [Englisch lernen Tipps](/de/blog/englisch-lernen-tipps/). Bereiten Sie sich auch auf die anderen Prüfungsteile vor mit unseren [IELTS Listening Tipps](/de/blog/ielts-listening-tipps/) und vergleichen Sie Prüfungsanforderungen mit [Cambridge C1 Advanced Tipps](/de/blog/cambridge-c1-advanced-tipps/). Zudem bietet unser Leitfaden [Business English E-Mail schreiben](/de/blog/business-english-email-schreiben/) wertvolle Impulse für präzisen formalen Ausdruck.
 
-Zusätzliche Beispieltexte und Textvorlagen finden Sie außerdem in unserer Sammlung akademischer [Text- und Aufsatzmuster](/samples/).
+Zusätzliche Beispieltexte und Textvorlagen finden Sie außerdem in unserer Sammlung akademischer [Text- und Aufsatzmuster](/en/samples/).
 
 Behalten Sie Ihre Lernfortschritte, Wortschatzerweiterung und Ihre tägliche Schreibroutine in Ihrem persönlichen [Fortschritts-Dashboard](/#/stats) im Blick.
 

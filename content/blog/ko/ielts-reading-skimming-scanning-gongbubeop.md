@@ -145,7 +145,7 @@ quiz: [
 2. **오답 노트의 키워드 매칭 장부 작성:** 틀린 문제는 단순히 해설지만 보고 넘어가지 말고, "문제 속 단어 ➔ 본문 속 패러프레이징 단어"를 나란히 정리하는 나만의 패러프레이징 사전을 만드세요.
 3. **학술 영단어의 다각적 암기:** 리딩 지문의 속도는 결국 어휘력에 정비례합니다. 기본기를 다지기 위해 [영단어 암기법](/ko/blog/yeongdaneo-amgibeop/) 가이드를 참고하여 어근과 접사를 통한 유기적 어휘 확장을 꾀하세요.
 
-아이엘츠 독해 능력을 기르는 과정에서 문장 구조 분석이 막힌다면 [영어 기초 문법 총정리](/ko/blog/yeongeo-gicho-munbeop-chongjeongri/)를 통해 복문과 관계대명사 구문을 점검하고, 토익 고득점 팁이 담긴 [토익 파트7 독해 비법](/ko/blog/toeic-part7-dokhae-bibeop/)과 [토플 라이팅 템플릿](/ko/blog/toefl-ibt-writing-template/)을 함께 비교 학습하면 아카데믹 영어에 대한 깊이 있는 통찰을 얻을 수 있습니다. 또한 기초 리딩 연습을 위해 유용한 [단어 및 리딩 자료실](/samples/)을 자유롭게 탐색해 보세요.
+아이엘츠 독해 능력을 기르는 과정에서 문장 구조 분석이 막힌다면 [영어 기초 문법 총정리](/ko/blog/yeongeo-gicho-munbeop-chongjeongri/)를 통해 복문과 관계대명사 구문을 점검하고, 토익 고득점 팁이 담긴 [토익 파트7 독해 비법](/ko/blog/toeic-part7-dokhae-bibeop/)과 [토플 라이팅 템플릿](/ko/blog/toefl-ibt-writing-template/)을 함께 비교 학습하면 아카데믹 영어에 대한 깊이 있는 통찰을 얻을 수 있습니다. 또한 기초 리딩 연습을 위해 유용한 [단어 및 리딩 자료실](/en/samples/)을 자유롭게 탐색해 보세요.
 
 스키밍을 가장 많이 쓰는 유형은 [아이엘츠 리딩 매칭 헤딩](/ko/blog/ielts-reading-matching-headings-gongryak/)이니 5단계 풀이법도 함께 익혀 두세요.
 

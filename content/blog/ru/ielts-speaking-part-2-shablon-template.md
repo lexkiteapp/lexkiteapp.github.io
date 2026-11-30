@@ -139,7 +139,7 @@ quiz: [
 | **Неожиданность** | Suddenly... | *Out of the blue / Much to my astonishment...* |
 | **Обобщение** | In the end... | *When all is said and done / Taking everything into consideration...* |
 
-Тренируйте параллельно навыки скорочтения в [IELTS Reading skimming scanning tehniki](/ru/blog/ielts-reading-skimming-scanning-tehniki/) и изучайте материалы в нашем специальном разделе [практика устной речи и Speaking](/speaking/).
+Тренируйте параллельно навыки скорочтения в [IELTS Reading skimming scanning tehniki](/ru/blog/ielts-reading-skimming-scanning-tehniki/) и изучайте материалы в нашем специальном разделе [практика устной речи и Speaking](/en/speaking/).
 
 {{cta: /speaking/ | Начать подготовку к IELTS Speaking}}
 

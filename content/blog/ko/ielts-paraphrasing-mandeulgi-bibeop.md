@@ -172,7 +172,7 @@ publishAt: 2026-12-10T21:28:00+09:00
 - **의문문 공식 정복**: 기초 문법을 다지는 [영어 의문문 만들기 공식 5W1H](/ko/blog/yeongeo-uimunmun-mandeulgi-gongsig/)
 - **딕테이션 청독 비법**: 듣기 취약점을 극복하는 [영어 딕테이션 공부법](/ko/blog/yeongeo-dictation-cheuksa-gongbubeop/)
 - **영영사전 활용 노하우**: 정확한 뉘앙스를 익히는 [영영사전 활용법 완전 가이드](/ko/blog/yeong-yeong-sajeon-hwalyongbeop/)
-- **원어민 실전 대화문**: 자연스러운 표현을 학습하는 [영어 회화 및 대화 샘플](/samples/)
+- **원어민 실전 대화문**: 자연스러운 표현을 학습하는 [영어 회화 및 대화 샘플](/en/samples/)
 
 {{youtube: | IELTS 패러프레이징 방법 5가지 문장 전환 공식 Band 8}}
 

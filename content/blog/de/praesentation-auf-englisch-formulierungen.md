@@ -169,7 +169,7 @@ Erweitern Sie Ihr geschäftliches Englisch mit unserem Leitfaden zu [Meeting-Phr
 
 Bereiten Sie sich zudem mit unserem Ratgeber für das [Vorstellungsgespräch auf Englisch](/de/blog/vorstellungsgespraech-englisch-tipps/) vor und lernen Sie lockere Gesprächsthemen für [Smalltalk auf Englisch](/de/blog/smalltalk-auf-englisch-themen/) kennen.
 
-Weitere Sprechübungen finden Sie in unserem Bereich für [Konversations- und Redetraining](/speaking/).
+Weitere Sprechübungen finden Sie in unserem Bereich für [Konversations- und Redetraining](/en/speaking/).
 
 
 

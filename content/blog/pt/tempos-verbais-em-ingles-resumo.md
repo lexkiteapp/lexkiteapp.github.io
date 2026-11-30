@@ -113,7 +113,7 @@ Para identificar rapidamente o tempo verbal em questões de interpretação ou p
 | Past Perfect | *before, after, by the time, already, prior to* | Estabelece qual evento ocorreu primeiro entre dois fatos passados |
 | Future Perfect | *by tomorrow, by next year, by the end of* | Foca no resultado pronto antes de um prazo limite |
 
-Aprofunde seus estudos teóricos no nosso [guia de gramática](/ngu-phap/) e utilize nossa [trilha de gramática](/#/grammar) no app para exercitar cada caso com exercícios de revisão.
+Aprofunde seus estudos teóricos no nosso [guia de gramática](/en/grammar/) e utilize nossa [trilha de gramática](/#/grammar) no app para exercitar cada caso com exercícios de revisão.
 
 ![Biblioteca de vocabulário do Lexkite com mais de 6.800 termos organizados por nível](media:library "Amplie o vocabulário com as listas NGSL, IELTS e TOEIC para montar frases mais ricas")
 

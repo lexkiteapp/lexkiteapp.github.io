@@ -156,7 +156,7 @@ Mari amati bagaimana kolokasi-kolokasi ini dipadukan dalam sebuah paragraf argum
 - **Kaidah menyusun pertanyaan**: Pahami rumus di [Rumus Kalimat Tanya Bahasa Inggris 5W1H](/id/blog/rumus-kalimat-tanya-bahasa-inggris-5w1h/)
 - **Kamus monolingual**: Tingkatkan kemampuan pemahaman via [Cara Menggunakan Kamus Bahasa Inggris Monolingual](/id/blog/cara-menggunakan-kamus-bahasa-inggris-monolingual/)
 - **Metode menyimak efektif**: Latih telinga dengan [Metode Dictation Meningkatkan Listening](/id/blog/metode-dictation-meningkatkan-listening-bahasa-inggris/)
-- **Koleksi dialog otentik**: Simak percakapan nyata di [Sampel Percakapan Bahasa Inggris](/samples/)
+- **Koleksi dialog otentik**: Simak percakapan nyata di [Sampel Percakapan Bahasa Inggris](/en/samples/)
 
 {{youtube: | Kosakata IELTS Lingkungan dan Collocations Akademik Band 8}}
 

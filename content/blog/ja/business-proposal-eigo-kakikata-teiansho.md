@@ -162,7 +162,7 @@ Financial Return Projections:
 | **turnkey** | 形容詞 | すぐに稼働できる、一括受託の | *"We provide a turnkey inspection solution encompassing hardware, software, and training."* |
 | **recoup** | 動詞 | （投資や費用を）回収する、取り戻す | *"The client is projected to recoup the initial capital layout within eight months."* |
 
-ビジネスで必要な語彙を網羅的に習得したい方は、[Lexkite語彙ライブラリ](/ja/tu-vung/)でレベル別の専門単語を効率的に学習することをおすすめします。
+ビジネスで必要な語彙を網羅的に習得したい方は、[Lexkite語彙ライブラリ](/en/vocabulary/)でレベル別の専門単語を効率的に学習することをおすすめします。
 
 ---
 

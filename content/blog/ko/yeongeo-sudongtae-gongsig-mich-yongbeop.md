@@ -183,7 +183,7 @@ give, send, teach, show 같은 4형식 동사는 두 목적어 모두 주어가 
 3. **행위보다 행위의 대상이나 결과가 훨씬 중요할 때:** *The historic monument was severely damaged by fire.*
 4. **학술 연구나 공식 보고서의 객관성을 유지할 때:** [IELTS writing task 1 도표](/ko/blog/ielts-writing-task-1-dopyo-bunseog-bibeop/) 분석 등에서 *The participants were divided into two groups*처럼 객관적 실험 절차를 기술할 때 사용합니다.
 
-수동태 문장을 말할 때 전치사구의 자연스러운 연음 처리는 [영어 연음 법칙](/ko/blog/yeongeo-yeoneum-connected-speech-gyuchig/) 가이드를 통해 완성할 수 있으며, 전반적인 학습 체계는 [문법 코스](/ngu-phap/)에서 점검하세요.
+수동태 문장을 말할 때 전치사구의 자연스러운 연음 처리는 [영어 연음 법칙](/ko/blog/yeongeo-yeoneum-connected-speech-gyuchig/) 가이드를 통해 완성할 수 있으며, 전반적인 학습 체계는 [문법 코스](/en/grammar/)에서 점검하세요.
 
 {{cta: /app/#/grammar | 영어 수동태 규칙 마스터하기}}
 

@@ -131,7 +131,7 @@ Die folgende Tabelle dient Ihnen als rasches Nachschlagewerk beim Schreiben und 
 | **Going-to-Future** | *plan, intention, evident sign* | Absichten, sichtbare Tendenzen |
 | **Future Perfect** | *by next year, by then* | Vollendung vor Termin in der Zukunft |
 
-Sie können unregelmäßige Formen und Kollokationen auch jederzeit in unserem integrierten [Online-Wörterbuch](/#/dict/resilient) nachschlagen oder die Grundlagen in unserer [Grammatiksektion](/ngu-phap/) vertiefen. Feste Wortverbindungen wie *make a mistake* oder *do homework* erklärt außerdem der Artikel [Make oder do: Unterschied](/de/blog/make-oder-do-unterschied/).
+Sie können unregelmäßige Formen und Kollokationen auch jederzeit in unserem integrierten [Online-Wörterbuch](/#/dict/resilient) nachschlagen oder die Grundlagen in unserer [Grammatiksektion](/en/grammar/) vertiefen. Feste Wortverbindungen wie *make a mistake* oder *do homework* erklärt außerdem der Artikel [Make oder do: Unterschied](/de/blog/make-oder-do-unterschied/).
 
 ![Wörterbuch und Kollokationen auf Lexkite](media:dict "Im integrierten Wörterbuch lassen sich unregelmäßige Verben und typische Signalwörter im Satzkontext nachschlagen")
 
