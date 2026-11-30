@@ -10,6 +10,7 @@
 "Link thử thách không dùng được lúc này – thử lại sau.":"Tautan tantangan belum bisa dipakai – coba lagi nanti.",
 "Làm lại":"Coba lagi",
 "Lưu loát":"Kelancaran",
+"Micro đang bị tắt cho Lexkite. Mở Cài đặt của máy (hoặc biểu tượng 🔒 trên thanh địa chỉ), bật Micro và Nhận dạng giọng nói, rồi bấm Làm lại.":"Mikrofon dimatikan untuk Lexkite. Buka Pengaturan perangkat (atau ikon 🔒 di bilah alamat), aktifkan Mikrofon dan Pengenalan Ucapan, lalu ketuk Coba lagi.",
 "Mình nói tiếng Anh được {s}/100 ({c}) trên Lexkite. Bạn hơn được không? {url}":"Skor bicara bahasa Inggrisku di Lexkite {s}/100 ({c}). Bisa mengalahkanku? {url}",
 "Nhận điểm nói, thách bạn bè":"Dapatkan skor, tantang teman",
 "Phát âm":"Lafalkan",
@@ -24,6 +25,5 @@
 "Đã chép link thử thách – dán gửi bạn nhé":"Tautan tantangan disalin – tempel dan kirim ke temanmu",
 "Đọc to đoạn văn này trong 30 giây":"Bacakan teks ini dengan lantang dalam 30 detik",
 "Ước lượng CEFR – chỉ mang tính tham khảo":"Perkiraan CEFR – hanya sebagai acuan",
-"Micro đang bị tắt cho Lexkite. Mở Cài đặt của máy (hoặc biểu tượng 🔒 trên thanh địa chỉ), bật Micro và Nhận dạng giọng nói, rồi bấm Làm lại.":"Mikrofon dimatikan untuk Lexkite. Buka Pengaturan perangkat (atau ikon 🔒 di bilah alamat), aktifkan Mikrofon dan Pengenalan Ucapan, lalu ketuk Coba lagi.",
 });
 })(typeof self !== 'undefined' ? self : this);

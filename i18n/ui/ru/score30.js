@@ -10,6 +10,7 @@
 "Link thử thách không dùng được lúc này – thử lại sau.":"Ссылка на челлендж сейчас недоступна — попробуйте позже.",
 "Làm lại":"Ещё раз",
 "Lưu loát":"Беглость",
+"Micro đang bị tắt cho Lexkite. Mở Cài đặt của máy (hoặc biểu tượng 🔒 trên thanh địa chỉ), bật Micro và Nhận dạng giọng nói, rồi bấm Làm lại.":"Микрофон для Lexkite отключён. Откройте «Настройки» устройства (или значок 🔒 в адресной строке), включите «Микрофон» и «Распознавание речи», затем нажмите «Ещё раз».",
 "Mình nói tiếng Anh được {s}/100 ({c}) trên Lexkite. Bạn hơn được không? {url}":"Мой результат в разговорном английском на Lexkite — {s}/100 ({c}). Сможешь лучше? {url}",
 "Nhận điểm nói, thách bạn bè":"Узнайте балл и бросьте вызов другу",
 "Phát âm":"Произнести",
@@ -24,6 +25,5 @@
 "Đã chép link thử thách – dán gửi bạn nhé":"Ссылка скопирована — вставьте и отправьте другу",
 "Đọc to đoạn văn này trong 30 giây":"Прочитайте этот текст вслух за 30 секунд",
 "Ước lượng CEFR – chỉ mang tính tham khảo":"Оценка CEFR — только для ориентира",
-"Micro đang bị tắt cho Lexkite. Mở Cài đặt của máy (hoặc biểu tượng 🔒 trên thanh địa chỉ), bật Micro và Nhận dạng giọng nói, rồi bấm Làm lại.":"Микрофон для Lexkite отключён. Откройте «Настройки» устройства (или значок 🔒 в адресной строке), включите «Микрофон» и «Распознавание речи», затем нажмите «Ещё раз».",
 });
 })(typeof self !== 'undefined' ? self : this);

@@ -10,6 +10,7 @@
 "Link thử thách không dùng được lúc này – thử lại sau.":"चुनौती लिंक अभी उपलब्ध नहीं है – बाद में फिर कोशिश करें।",
 "Làm lại":"फिर कोशिश करें",
 "Lưu loát":"प्रवाह",
+"Micro đang bị tắt cho Lexkite. Mở Cài đặt của máy (hoặc biểu tượng 🔒 trên thanh địa chỉ), bật Micro và Nhận dạng giọng nói, rồi bấm Làm lại.":"Lexkite के लिए माइक्रोफ़ोन बंद है। डिवाइस की सेटिंग (या पता बार का 🔒 आइकन) खोलकर माइक्रोफ़ोन और स्पीच रिकग्निशन चालू करें, फिर फिर कोशिश करें पर टैप करें।",
 "Mình nói tiếng Anh được {s}/100 ({c}) trên Lexkite. Bạn hơn được không? {url}":"Lexkite पर अंग्रेज़ी बोलने में मेरा स्कोर {s}/100 ({c}) रहा। क्या आप हरा सकते हैं? {url}",
 "Nhận điểm nói, thách bạn bè":"स्कोर पाएँ, दोस्त को चुनौती दें",
 "Phát âm":"उच्चारण करें",
@@ -24,6 +25,5 @@
 "Đã chép link thử thách – dán gửi bạn nhé":"चुनौती लिंक कॉपी हो गया – दोस्त को पेस्ट करके भेजें",
 "Đọc to đoạn văn này trong 30 giây":"इस अंश को 30 सेकंड में ज़ोर से पढ़ें",
 "Ước lượng CEFR – chỉ mang tính tham khảo":"CEFR अनुमान – केवल संदर्भ के लिए",
-"Micro đang bị tắt cho Lexkite. Mở Cài đặt của máy (hoặc biểu tượng 🔒 trên thanh địa chỉ), bật Micro và Nhận dạng giọng nói, rồi bấm Làm lại.":"Lexkite के लिए माइक्रोफ़ोन बंद है। डिवाइस की सेटिंग (या पता बार का 🔒 आइकन) खोलकर माइक्रोफ़ोन और स्पीच रिकग्निशन चालू करें, फिर फिर कोशिश करें पर टैप करें।",
 });
 })(typeof self !== 'undefined' ? self : this);

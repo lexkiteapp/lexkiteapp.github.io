@@ -10,6 +10,7 @@
 "Link thử thách không dùng được lúc này – thử lại sau.":"Meydan okuma bağlantısı şu an kullanılamıyor – daha sonra tekrar dene.",
 "Làm lại":"Tekrar dene",
 "Lưu loát":"Akıcılık",
+"Micro đang bị tắt cho Lexkite. Mở Cài đặt của máy (hoặc biểu tượng 🔒 trên thanh địa chỉ), bật Micro và Nhận dạng giọng nói, rồi bấm Làm lại.":"Lexkite için mikrofon kapalı. Cihaz Ayarları’nı (veya adres çubuğundaki 🔒 simgesini) açın, Mikrofon ve Konuşma Tanıma’yı etkinleştirin, sonra Tekrar dene’ye dokunun.",
 "Mình nói tiếng Anh được {s}/100 ({c}) trên Lexkite. Bạn hơn được không? {url}":"Lexkite'ta İngilizce konuşmada {s}/100 ({c}) aldım. Beni geçebilir misin? {url}",
 "Nhận điểm nói, thách bạn bè":"Puanını al, arkadaşına meydan oku",
 "Phát âm":"Telaffuz et",
@@ -24,6 +25,5 @@
 "Đã chép link thử thách – dán gửi bạn nhé":"Meydan okuma bağlantısı kopyalandı – arkadaşına yapıştırıp gönder",
 "Đọc to đoạn văn này trong 30 giây":"Bu metni 30 saniyede sesli oku",
 "Ước lượng CEFR – chỉ mang tính tham khảo":"CEFR tahmini – yalnızca bilgi amaçlı",
-"Micro đang bị tắt cho Lexkite. Mở Cài đặt của máy (hoặc biểu tượng 🔒 trên thanh địa chỉ), bật Micro và Nhận dạng giọng nói, rồi bấm Làm lại.":"Lexkite için mikrofon kapalı. Cihaz Ayarları’nı (veya adres çubuğundaki 🔒 simgesini) açın, Mikrofon ve Konuşma Tanıma’yı etkinleştirin, sonra Tekrar dene’ye dokunun.",
 });
 })(typeof self !== 'undefined' ? self : this);
