@@ -24222,6 +24222,21 @@
    "state": "banked",
    "tries": 0
   },
+  "t2s_crackingup": {
+   "run": "46522085911",
+   "at": "2026-11-30T22:54Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "5321e6090af0275e",
+    "wide": "102b305b6413cd5a"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
   "t2s_cram": {
    "run": "46477468129",
    "at": "2026-11-30T18:34Z",
@@ -24375,6 +24390,21 @@
    "state": "failed",
    "tries": 2
   },
+  "t2s_earlybird": {
+   "run": "46522085911",
+   "at": "2026-11-30T22:54Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "e9f22634fcbc0762",
+    "wide": "b53caf6b1a412710"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
   "t2s_epicfail": {
    "run": "46487390408",
    "at": "2026-11-30T19:39Z",
@@ -24498,9 +24528,24 @@
    "state": "banked",
    "tries": 1
   },
-  "t2s_foodie": {
-   "run": "46506324720",
-   "at": "2026-11-30T21:41Z",
+  "t2s_flatbroke": {
+   "run": "46522085911",
+   "at": "2026-11-30T22:54Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "7b62e8aaf6931c3a",
+    "wide": "7041c4da54f8c087"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2s_flex": {
+   "run": "46522085911",
+   "at": "2026-11-30T22:54Z",
    "score": {},
    "sha": {},
    "why": [
@@ -24509,6 +24554,18 @@
    ],
    "state": "failed",
    "tries": 1
+  },
+  "t2s_foodie": {
+   "run": "46522085911",
+   "at": "2026-11-30T22:54Z",
+   "score": {},
+   "sha": {},
+   "why": [
+    "short: no render",
+    "wide: no render"
+   ],
+   "state": "failed",
+   "tries": 2
   },
   "t2s_forsure": {
    "run": "46465445157",
@@ -24603,6 +24660,21 @@
    ],
    "tries": 0
   },
+  "t2s_glowup": {
+   "run": "46522085911",
+   "at": "2026-11-30T22:54Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "a3e846c30b9b7c3e",
+    "wide": "8cd02519acff12a4"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
   "t2s_goodasnew": {
    "run": "46465445157",
    "at": "2026-11-30T17:28Z",
@@ -24629,6 +24701,21 @@
    ],
    "state": "failed",
    "tries": 2
+  },
+  "t2s_hitmeup": {
+   "run": "46522085911",
+   "at": "2026-11-30T22:54Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "246c39b4767fd047",
+    "wide": "53d0bb9426e598b6"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
   },
   "t2s_hitthebooks": {
    "run": "46498695837",
@@ -24690,6 +24777,18 @@
    "why": [],
    "state": "banked",
    "tries": 0
+  },
+  "t2s_itsallgreektome": {
+   "run": "46522085911",
+   "at": "2026-11-30T22:54Z",
+   "score": {},
+   "sha": {},
+   "why": [
+    "short: no render",
+    "wide: no render"
+   ],
+   "state": "failed",
+   "tries": 1
   },
   "t2s_itsgiving": {
    "run": "46477468129",
