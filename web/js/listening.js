@@ -209,7 +209,7 @@
         <div class="lnow small muted" id="lNow"></div>
       </div>
       <div class="lgrid">
-        <div class="card" id="lQs">${isToeicP(p) && window.QT ? QT.box('p' + p.part, !exam) : ''}${questionsHtml({ ...p, tips: !exam && !isToeicP(p) })}<div class="row" style="margin-top:1rem"><button class="btn primary" id="lSubmit" data-lk-primary>${UI.icon('circle-check')} ${t('Nộp bài & xem đáp án')}</button></div><div id="lRes" style="margin-top:1rem"></div></div>
+        <div class="card" id="lQs">${isToeicP(p) && window.QT ? QT.box('p' + p.part, !exam) : ''}${questionsHtml({ ...p, tips: !exam && !isToeicP(p) })}<div class="row" style="margin-top:1rem"><button class="btn primary" data-lk-primary id="lSubmit">${UI.icon('circle-check')} ${t('Nộp bài & xem đáp án')}</button></div><div id="lRes" style="margin-top:1rem"></div></div>
         <div class="card ltrans" id="lTransWrap" ${exam ? 'hidden' : ''}><div class="row between"><h3 style="margin:0">📜 ${t('Lời thoại')}</h3><span class="tiny muted">${t('Bấm dòng để nghe từ đó · chạm từ để tra')}</span></div><div id="lTrans" class="ltr blur" data-own-lookup>${transcriptHtml(p, false)}</div></div>
       </div>`;
     App.bindCommon();

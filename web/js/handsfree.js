@@ -171,7 +171,7 @@
     // Bấm tay qua hết một lượt (ROUND từ / hết danh sách) → màn kết + bước tiếp; tự phát vẫn chạy liên tục (nghe khi khóa màn hình)
     const ROUND = 20;
     const finish = () => {
-      setPlay(false);
+      setPlay(false); $('#hfPos').textContent = `${i + 1}/${words.length}`;
       $('#hfCard').innerHTML = `<div data-lesson-done><div class="hf-word" aria-hidden="true">🎉</div><h2>${t('Tuyệt vời!')}</h2><div class="small muted">${i === 0 ? words.length : i}/${words.length}</div></div>`;
       App.lazy('nxs').then(() => NextStep.render($('#hfCard [data-lesson-done]'), 'listen', '')).catch(() => {});
     };

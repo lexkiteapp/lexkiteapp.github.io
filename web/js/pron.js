@@ -121,14 +121,14 @@
       state.game = await Game.mutate(g => { g.pronDone = { ...(g.pronDone || {}), [x.id]: Math.max(pct, (g.pronDone || {})[x.id] || 0) }; });
     };
     // Xong bài (Enter): lưu điểm đã nói, hiện màn kết + bước tiếp. "Bỏ qua" = không nói được lúc này → bài vào Sổ lỗi sai, chuyển sang phần nghe
-    $('#pFin').onclick = () => {
+    const pFin = $('#pFin'); if (pFin) pFin.onclick = () => {
       save(); $('#pFin').disabled = true;
       $('#pDone').innerHTML = `<div class="feedback ok" style="position:static" data-lesson-done><b>${t('Tuyệt vời!')}</b></div>`;
       App.lazy('nxs').then(() => NextStep.render($('#pDone .feedback'), 'speak', x.id)).catch(() => {});
       $('#pDone').scrollIntoView({ behavior: 'smooth', block: 'center' });
     };
-    $('#pNoS').onclick = () => {
-      App.skipReview && App.skipReview('speaking', x.ipa + ' · ' + x.title, 'pron/' + x.id);
+    const pNoS = $('#pNoS'); if (pNoS) pNoS.onclick = () => {
+      App.skipReview && App.skipReview('vocab', x.ipa + ' · ' + x.title, 'pron/' + x.id);
       const pg = $('#startPairs'); if (pg) { pg.scrollIntoView({ behavior: 'smooth', block: 'center' }); pg.focus(); }
     };
     const mic = (btn, target, out, onScore) => {

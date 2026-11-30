@@ -67,9 +67,9 @@
       <div class="grid" style="grid-template-columns:minmax(0,1fr) 300px;align-items:start" id="spGrid">
         <div class="stack">
           <div class="card">
-            <div class="row between"><span class="chip">${esc(t(P.desc))}</span><span class="tiny muted" id="qIdx"></span></div>
+            <div class="row between"><span class="chip">${esc(t(P.desc))}</span><span class="row nowrap" style="gap:.5rem"><span class="tiny muted" id="qIdx"></span><button class="btn sm primary" id="spFin" data-lk-primary>${t('Xong')}</button></span></div>
             <div id="qBox" style="margin-top:.8rem"></div>
-            <div class="row" style="margin-top:1rem"><button class="btn" id="hear">🔊 ${t('Nghe giám khảo hỏi')}</button><button class="btn ghost" id="nextQ" data-lk-primary>${qs.length > 1 ? t('Câu khác') + ' →' : t('Xong')}</button><button class="btn ghost" id="spSkip" data-lk-skip>${t('Bỏ qua')}</button></div>
+            <div class="row" style="margin-top:1rem"><button class="btn" id="hear">🔊 ${t('Nghe giám khảo hỏi')}</button>${qs.length > 1 ? `<button class="btn ghost" id="nextQ">${t('Câu khác')} →</button>` : ''}<button class="btn ghost" id="spSkip" data-lk-skip>${t('Bỏ qua')}</button></div>
           </div>
           <div class="card" style="text-align:center">
             <div class="timer" id="clock" style="font-size:2.2rem">00:00</div>
@@ -152,8 +152,9 @@
       $('#spDone').scrollIntoView({ behavior: 'smooth', block: 'center' });
     };
     const moveOn = () => { if (qi >= qs.length - 1) return finishPart(); qi++; showQ(); $('#result').innerHTML = ''; tts(askText(), state.settings.accent, 0.95); };
-    $('#nextQ').onclick = moveOn;
-    $('#spSkip').onclick = () => { App.skipReview && App.skipReview('speaking', part === 'p2' ? tp.p2.q : qs[qi], 'speaking/' + part + '/' + ti); moveOn(); };
+    $('#spFin').onclick = finishPart;
+    if ($('#nextQ')) $('#nextQ').onclick = () => { qi = (qi + 1) % qs.length; showQ(); $('#result').innerHTML = ''; tts(askText(), state.settings.accent, 0.95); };
+    $('#spSkip').onclick = () => { App.skipReview && App.skipReview('vocab', part === 'p2' ? tp.p2.q : qs[qi], 'speaking/' + part + '/' + ti); moveOn(); };
     setTimeout(() => tts(askText(), state.settings.accent, 0.95), 400);
 
     // Ghi âm + nhận dạng giọng nói

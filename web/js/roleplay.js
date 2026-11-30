@@ -214,7 +214,7 @@ Rules: stay in character; speak natural spoken English at ${lvOf(s)[L]} level ($
     // Bỏ qua lượt này (không nói/gõ được lúc này): lượt vào Sổ lỗi sai, AI sang lượt sau
     $('#rpSkip').onclick = () => {
       if (busy || !alive() || i >= s.turns.length) return;
-      const tr = s.turns[i]; App.skipReview && App.skipReview('speaking', tr.h[L], 'roleplay/' + s.id, tr.h[L]);
+      const tr = s.turns[i]; App.skipReview && App.skipReview('vocab', tr.h[L], 'roleplay/' + s.id, tr.h[L]);
       hintsUsed++; i++; $('#rpHintBox').innerHTML = ''; bubble('ai', i < s.turns.length ? s.turns[i].a[L] : s.end[L]); setN();
       if (i >= s.turns.length) setTimeout(() => alive() && finish(), 600);
     };
