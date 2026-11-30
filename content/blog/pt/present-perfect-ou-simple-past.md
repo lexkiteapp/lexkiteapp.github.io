@@ -31,7 +31,7 @@ Compare este par clássico de frases:
 - *I lost my keys.* (Simple past: "Perdi minhas chaves ontem ou há duas horas. É apenas um fato relatado no passado; posso já tê-las encontrado").
 - *I have lost my keys.* (Present perfect: "Perdi minhas chaves e continuo sem elas agora; não consigo entrar em casa neste exato instante").
 
-Se você está estruturando sua rotina de estudos, confira nosso método sobre [como aprender inglês sozinho](/pt/blog/como-aprender-ingles-sozinho/), onde explicamos a ordem correta para dominar esses tempos verbais. Você também pode consultar o [guia de regras gramaticais](/ngu-phap/) para aprofundar na lista de verbos irregulares.
+Se você está estruturando sua rotina de estudos, confira nosso método sobre [como aprender inglês sozinho](/pt/blog/como-aprender-ingles-sozinho/), onde explicamos a ordem correta para dominar esses tempos verbais. Você também pode consultar o [guia de regras gramaticais](/en/grammar/) para aprofundar na lista de verbos irregulares.
 
 ## Marcadores temporais decisivos para present perfect ou simple past
 

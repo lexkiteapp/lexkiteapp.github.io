@@ -148,7 +148,7 @@ Skimming adalah fondasi untuk tipe soal yang paling menyita waktu; pelajari stra
 
 {{cta: /samples/ | Coba Latihan Soal Reading}}
 
-Untuk menguji langsung penerapan skimming dan scanning di bawah tekanan waktu nyata, kerjakan simulasi teks lengkap melalui [contoh soal reading IELTS](/samples/) secara terjadwal.
+Untuk menguji langsung penerapan skimming dan scanning di bawah tekanan waktu nyata, kerjakan simulasi teks lengkap melalui [contoh soal reading IELTS](/en/samples/) secara terjadwal.
 
 {{youtube: | IELTS Reading Skimming & Scanning Mastery}}
 

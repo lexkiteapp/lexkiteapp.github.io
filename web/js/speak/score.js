@@ -1,6 +1,6 @@
 /* 🎙️ Play & Speak – Speak.score: MỘT chỗ chấm nói (docs/specs/play-and-speak.md §5). Bọc UI.recognize (Web Speech / Whisper trên máy),
  * không sửa file của #281/#286 (GOP: khi có window.Gop.score thì engine 'gop' cộng thêm điểm âm vị). Âm thanh không rời máy.
- *   Speak.score({target, mode:'drill'|'free'|'game', intents?, accent?, onStart?}) → Promise<{engine, text:0–1, gop?, words:[{w,ok}], fluency:{wpm,pauses}, intent?, conf, ms, heard, audio?, phones?:[{w:chỉ số từ, p, score 0–100}] (khi có Gop), unclear?, error?}>
+ *   Speak.score({target, mode:'drill'|'free'|'game', intents?, accent?, onStart?, long?, maxMs?}) → Promise<{engine, text:0–1, gop?, words:[{w,ok}], fluency:{wpm,pauses}, intent?, conf, ms, heard, audio?, phones?:[{w:chỉ số từ, p, score 0–100}] (khi có Gop), unclear?, error?}>
  *   Speak.align(target, heard) → words[{w,ok}] (thuần, test scripts/test/speak.mjs) · Speak.intentOf(heard, intents) · Speak.pass(r) · Speak.stop()
  * Ngưỡng đạt: CAL (hồi quy logistic trên tập hiệu chuẩn CI – §5). Chưa có số đo thì dùng mục tiêu tỉ lệ đạt 80% của LEARNING-PATH (calibrated:false). */
 (function (g) {
@@ -18,7 +18,7 @@
   // Ý định trên máy (không gọi LLM): intents = [{id, keywords:[…]}] → id đầu tiên có từ khóa trong câu nghe được
   const intentOf = (heard, intents) => { const h = ' ' + toks(heard).join(' ') + ' '; for (const it of intents || []) if ((it.keywords || []).some(k => h.includes(' ' + toks(k).join(' ') + ' '))) return it.id; return null; };
   const pass = r => !!r && !r.unclear && 1 / (1 + Math.exp(-(CAL.a * r.text + CAL.b))) >= 0.5;
-  let cur = null;
+  let cur = null, ctl = null;
   const stop = () => { if (cur) try { cur.stop(); } catch (e) { /* đã dừng */ } };
   function score(o) {
     o = o || {}; const target = String(o.target || ''), t0 = Date.now(); let tEnd = 0, began = 0;
@@ -33,7 +33,24 @@
         if (g.Gop && g.Gop.score && r.audio) try { const p = g.Gop.score(target, r.audio); if (p && p.gop != null) { r.engine = 'gop'; r.gop = p.gop; if (Array.isArray(p.phones)) r.phones = p.phones; } } catch (e) { /* GOP chưa sẵn (#286) */ }
         res(r);
       };
+      // Đọc dài (Thử thách 30 giây, nhật ký giọng nói): UI.recognize chỉ nghe MỘT câu (continuous=false, dừng ở lần ngắt đầu, ≤ 20 s) → trên iOS gần như luôn "không nghe rõ".
+      // o.long → phiên liên tục (continuous + interim + tự mở lại) tới khi stop()/hết giờ. Không có Web Speech (WKWebView) → rơi xuống Whisper trên máy với o.maxMs.
+      const SRX = g.SpeechRecognition || g.webkitSpeechRecognition;
+      if (o.long && SRX) {
+        let err = '', over = false, text = '', interim = '', sr = null;
+        const fin = () => { if (over) return; over = true; tEnd = Date.now(); try { sr.stop(); } catch (e) { /* đã dừng */ } const h = (text + ' ' + interim).replace(/\s+/g, ' ').trim(); done(h, h ? (UI.similarity ? UI.similarity(h, target) : 0.6) : 0, err || undefined); };
+        const FATAL = { 'not-allowed': 1, 'service-not-allowed': 1, 'audio-capture': 1, 'language-not-supported': 1, network: 1 };
+        try {
+          sr = new SRX(); sr.lang = g.Target ? g.Target.recLang(g.Target.tlOfAccent(o.accent || 'en-US'), o.accent || 'en-US') : o.accent || 'en-US'; sr.continuous = true; sr.interimResults = true;
+          sr.onresult = e => { interim = ''; for (let i = e.resultIndex; i < e.results.length; i++) { const r = e.results[i]; if (r.isFinal) text += r[0].transcript + ' '; else interim += r[0].transcript; } };
+          sr.onerror = e => { if (FATAL[e.error]) { err = e.error; fin(); } }; // no-speech/aborted: bỏ qua, onend mở lại
+          sr.onend = () => { if (!over) try { sr.start(); } catch (e) { /* đang chạy */ } }; // iOS/Chrome tự dừng sau 1 câu hoặc khi im lặng → nghe tiếp tới khi stop()/hết giờ
+          cur = { stop: fin }; sr.start(); began = Date.now(); o.onStart && o.onStart();
+        } catch (e) { err = 'busy'; fin(); }
+        return;
+      }
       ctl = UI.recognize(target, o.accent || 'en-US', {
+        maxMs: o.maxMs,
         start: () => { began = Date.now(); o.onStart && o.onStart(); },
         result: x => done(x && x.heard, x && x.score != null ? x.score / 100 : 0, undefined, x && x.audio),
         error: c => done('', 0, c || 'error'),

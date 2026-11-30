@@ -149,7 +149,7 @@ quiz: [
 ### 5. may / might have p.p. : 과거에 어쩌면 ~했을지도 모른다 (불확실한 추측)
 * *The client hasn't responded; they might have overlooked our message in their spam folder.* (고객의 답장이 없는 걸 보니, 스팸 메일함에서 우리 메시지를 미처 보지 못했을 수도 있다.)
 
-조동사의 체계를 탄탄히 다진 후에는 [영어 기초 문법 총정리](/ko/blog/yeongeo-gicho-munbeop-chongjeongri/)를 통해 영문법의 전체 뼈대를 점검하시고, [영어 전치사 in on at 정리](/ko/blog/yeongeo-jeonchisa-in-on-at-chongjeongri/)와 [현재완료와 과거 시제 차이](/ko/blog/hyeonjaewanryo-gwageo-chai/)를 함께 연계 학습하면 시제와 뉘앙스의 결합 감각을 비약적으로 끌어올릴 수 있습니다. 아카데믹 라이팅에 적용하는 방법은 [토플 라이팅 학술토론 템플릿](/ko/blog/toefl-ibt-academic-discussion-writing/)에서 확인하실 수 있으며, 다양한 실전 영작문 샘플은 [문법 및 독해 자료실](/samples/)을 자유롭게 참고하세요.
+조동사의 체계를 탄탄히 다진 후에는 [영어 기초 문법 총정리](/ko/blog/yeongeo-gicho-munbeop-chongjeongri/)를 통해 영문법의 전체 뼈대를 점검하시고, [영어 전치사 in on at 정리](/ko/blog/yeongeo-jeonchisa-in-on-at-chongjeongri/)와 [현재완료와 과거 시제 차이](/ko/blog/hyeonjaewanryo-gwageo-chai/)를 함께 연계 학습하면 시제와 뉘앙스의 결합 감각을 비약적으로 끌어올릴 수 있습니다. 아카데믹 라이팅에 적용하는 방법은 [토플 라이팅 학술토론 템플릿](/ko/blog/toefl-ibt-academic-discussion-writing/)에서 확인하실 수 있으며, 다양한 실전 영작문 샘플은 [문법 및 독해 자료실](/en/samples/)을 자유롭게 참고하세요.
 
 {{cta: /app/#/grammar | Lexkite에서 영어 조동사 및 필수 문법 정복하기}}
 

@@ -18,7 +18,7 @@ qualityScore: 95
 
 Trong môi trường làm việc chuyên nghiệp, tìm hiểu cách đưa feedback bằng tiếng anh để nhận xét hiệu suất của đồng nghiệp và cấp dưới luôn là bài toán đòi hỏi sự khéo léo cao. Đặc biệt khi phải giao tiếp hoàn toàn bằng ngoại ngữ, nhiều người quản lý hoặc nhân sự thường rơi vào hai thái cực: hoặc góp ý quá thẳng thừng khiến đồng nghiệp cảm thấy bị chỉ trích gay gắt và nảy sinh tâm lý phòng thủ, hoặc nói quá vòng vo né tránh khiến thông điệp cốt lõi bị mờ nhạt và vấn đề không được giải quyết triệt để.
 
-Nắm vững **cách đưa feedback bằng tiếng anh** sẽ giúp bạn duy trì một bầu không khí làm việc xây dựng, thúc đẩy tinh thần cải tiến liên tục mà vẫn giữ trọn vẹn sự tôn trọng lẫn nhau. Góp ý chuyên nghiệp trong kinh doanh không nhằm mục đích bới lông tìm vết hay đổ lỗi, mà tập trung vào hành vi cụ thể, tác động thực tế tới dự án và cùng nhau tìm kiếm giải pháp tối ưu cho tương lai. Để trau dồi thêm các thuật ngữ giao tiếp văn phòng, bạn có thể tham khảo [từ vựng tiếng Anh chuyên đề](/vi/tu-vung/) của chúng tôi.
+Nắm vững **cách đưa feedback bằng tiếng anh** sẽ giúp bạn duy trì một bầu không khí làm việc xây dựng, thúc đẩy tinh thần cải tiến liên tục mà vẫn giữ trọn vẹn sự tôn trọng lẫn nhau. Góp ý chuyên nghiệp trong kinh doanh không nhằm mục đích bới lông tìm vết hay đổ lỗi, mà tập trung vào hành vi cụ thể, tác động thực tế tới dự án và cùng nhau tìm kiếm giải pháp tối ưu cho tương lai. Để trau dồi thêm các thuật ngữ giao tiếp văn phòng, bạn có thể tham khảo [từ vựng tiếng Anh chuyên đề](/tu-vung/) của chúng tôi.
 
 ## Mô hình 4 bước cung cấp phản hồi xây dựng (SBI Model)
 

@@ -114,7 +114,7 @@ Face aux séries doubles (176 à 185) et triples (186 à 200), appliquez scrupul
 3. **Traitement prioritaire des questions directes** : Répondez d'abord aux questions relatives à un document isolé pour consolider votre compréhension de la situation.
 4. **Localisation des ancres partagées** : Repérez les numéros de commande, identifiants de vol, noms de conférenciers ou salles de réunion qui établissent la passerelle entre les supports.
 
-Pour enrichir votre lexique de spécialité, découvrez le répertoire du [vocabulaire anglais de Lexkite](/fr/vocabulary/).
+Pour enrichir votre lexique de spécialité, découvrez le répertoire du [vocabulaire anglais de Lexkite](/en/vocabulary/).
 
 ---
 

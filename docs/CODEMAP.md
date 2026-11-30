@@ -6,20 +6,20 @@
 Tra json: `node -e "const g=require('./docs/codemap.json');console.log(g.nodes['web/js/app.js'])"` · `g.routes` · `g.workflows` · `g.tests` · `g.god`. Mỗi node: exports, imports, importedBy.
 
 ## Khu vực
-- `web/` (3676 file): App (SPA) + landing: shell web/app/index.html nạp web/js/*.js bằng <script> (toàn cục App/UI/Chars, KHÔNG import); lazy: BUNDLES ở web/js/bundles.js; css web/css; trang tĩnh sinh bởi scripts/build-*.mjs → dist
-- `extension/` (2525 file): Add-on Chrome/Edge (background/content/popup/newtab). extension/app là BẢN SAO dựng từ web/ (scripts/build-extension.sh) – KHÔNG sửa tay, bị bỏ khỏi map
+- `web/` (3740 file): App (SPA) + landing: shell web/app/index.html nạp web/js/*.js bằng <script> (toàn cục App/UI/Chars, KHÔNG import); lazy: BUNDLES ở web/js/bundles.js; css web/css; trang tĩnh sinh bởi scripts/build-*.mjs → dist
+- `extension/` (2591 file): Add-on Chrome/Edge (background/content/popup/newtab). extension/app là BẢN SAO dựng từ web/ (scripts/build-extension.sh) – KHÔNG sửa tay, bị bỏ khỏi map
 - `functions/` (120 file): Cloudflare Pages Functions = backend /api/* (file _*.js là helper dùng chung)
 - `workers/` (19 file): Cloudflare Workers riêng: audio, dict, gemini (AI), mail, media; workers/lib dùng chung
 - `scripts/` (1775 file): Công cụ build/gen/ops (mjs); scripts/test = chuỗi `npm test`; thư mục con theo mảng (video, lexicon, dict, ops, jobs, ci, social, seo…)
 - `.github/workflows/` (271 file): CI/CD + việc nền theo lịch (xem mục Workflows)
 - `infra/` (15 file): Sổ hạ tầng JSON: resources, jobs (nguồn của docs/JOBS.md), media-repos, schema.lock
 - `brand/` (1886 file): tokens.json (màu), logo, stitch/ (ref + DTCG), library/ (kho cảnh/clip video)
-- `content/` (8669 file): Nội dung nguồn: blog, authority, dict, confidence, explain, brand (dữ liệu lớn – bỏ khỏi map)
+- `content/` (8670 file): Nội dung nguồn: blog, authority, dict, confidence, explain, brand (dữ liệu lớn – bỏ khỏi map)
 - `mobile/` (219 file): Capacitor iOS/Android (ios/ android/ bỏ khỏi map)
 - `store/` (47 file): Hồ sơ listing Chrome/Edge/Apple/Play
 - `docs/` (292 file): Luật + tài liệu chủ đề (README.md → INDEX.md); cũ: docs/archive
 - API `/api/*` (52): account,admin,admin-accounts,admin-clips,admin-prefs,admin-shared,admin-shorts,ads-report,ads-reward,ai,aiearn,backlinks,capacity,challenge…
-- Thư mục con (số file; js/=web/js, s/=scripts): js/i18n:818 s/test:780 s/video:135 s/stitch:98 s/lib:84 s/ci:65 js/vimg:64 s/cine:54 js/st:44 s/lexicon:42 s/native:34 s/vocab-img:33 s/target:32 js/notes:27 js/readtest:21 s/pron:20 s/content-qa:17 s/lesson:16 js/get-app:15 js/irv:15 s/ops:14 s/social:14 s/word-audio:14 js/call:14 s/lipsync:12 s/sentence-audio:12 s/teach:12
+- Thư mục con (số file; js/=web/js, s/=scripts): js/i18n:818 s/test:780 s/video:135 s/stitch:98 s/lib:84 s/ci:65 js/col:64 js/vimg:64 s/cine:54 js/st:44 s/lexicon:42 s/native:34 s/vocab-img:33 s/target:32 js/notes:27 js/readtest:21 s/pron:20 s/content-qa:17 s/lesson:16 js/get-app:15 js/irv:15 s/ops:14 s/social:14 s/word-audio:14 js/call:14 s/lipsync:12 s/sentence-audio:12 s/teach:12
 
 ## Sửa ở đâu (tác vụ → file)
 - **Chuỗi i18n (15 ngôn ngữ)**: Khóa = câu tiếng Việt trong t('…'). Bản dịch web/js/i18n/<lang>.js + web/js/i18n/en/*.js; add-on extension/_locales/<lang>/messages.json. Tool: scripts/i18n-missing.mjs, i18n-qa.mjs, gen-i18n.mjs, i18n-sync.sh. Luật: docs/I18N-PIPELINE.md
@@ -40,7 +40,7 @@ Tra json: `node -e "const g=require('./docs/codemap.json');console.log(g.nodes['
 2. `web/js/st/common.js` ←56 · ST
 3. `functions/api/_body.js` ←41 · BodyError,readBytes,readText,readJSON…
 4. `functions/api/sync.js` ←40 · SHRINK_MIN,cors,json,claims…
-5. `scripts/lexicon/lib.mjs` ←30 · ROOT,rd,wr,PRIORITY…
+5. `scripts/lexicon/lib.mjs` ←32 · ROOT,rd,wr,PRIORITY…
 6. `scripts/video/library.mjs` ←28 · ROOT,LIB,CAND,MANIFEST…
 7. `scripts/lib/is-main.mjs` ←25 · isMain
 8. `functions/api/_d1guard.js` ←21 · D1_LIMITS,GUARD_PCT,WARN_PCTS,GQL_TIMEOUT_MS…
@@ -123,7 +123,7 @@ Tra: `node -e "const g=require('./docs/codemap.json');console.log(g.tests.filter
 - `scripts/cdn/` hosts.mjs: ACCOUNT,YEAR,IMMUTABLE,LIBRARY_CC,TYPES… →media-repos.mjs ←5 (creds.mjs,cutover.mjs,kokoro-model.mjs)
 - `scripts/ci/` gh-api.mjs: FLOOR,REPO,isRateLimited,waitSeconds,ghApi →- ←10 (busy-gate.mjs,flake-tracker.mjs,prwatch.mjs) · zombie.mjs: ZOMBIE_MIN,t0,isZombie,MAX_PAGES,listRuns… →- ←5 (busy-gate.mjs,cron-watch.mjs,dispatch-once.mjs)
 - `scripts/content-qa/` lib.mjs: CE,VI,SCRIPT,norm,lvOk… →ai-pool.mjs ←6 (gate.mjs,build.mjs,grammar.mjs)
-- `scripts/dict/` build.mjs: QUALITY_MIN,POOL,loadSources,dictPool,enrich… →content.js,shards.mjs,syn-file.mjs ←4 (build-seo-pages.mjs,links.mjs,metrics.mjs)
+- `scripts/dict/` build.mjs: QUALITY_MIN,POOL,loadSources,dictPool,enrich… →content.js,lib.mjs,shards.mjs ←4 (build-seo-pages.mjs,links.mjs,metrics.mjs)
 - `scripts/factory/` lib.mjs: STATE,rd,wj,h8,words… →ai-pool.mjs ←7 (bank-rewrite.mjs,judge-bank.mjs,comm.mjs)
 - `scripts/footage/` lib.mjs: ROOT,DEFAULT_ROOT,MANIFEST_NAME,WANT,mimeOf… →library.mjs ←7 (archive.mjs,fetch.mjs,repo-size.mjs)
 - `scripts/lexicon/` ipa.mjs: ALLOWED,badChars,ukStyle,ukStyleBad,fixBroken… →- ←12 (build-lexicon.mjs,gate.mjs,gen-wordlist.mjs) · shards.mjs: loadBrowserIndex,mergeExpand,buildShards,writeShards →lib.mjs,lib.mjs,bundles.js ←10 (build-topic-depth.mjs,build.mjs,wordnet.mjs) · syn-file.mjs: SYN_FILE,synMap,hasBaseSyn,synFor →- ←5 (build-lexicon.mjs,build.mjs,lib.mjs)

@@ -116,7 +116,7 @@ Essas indagações mostram que você já está mentalmente posicionado como algu
 - **Treine em voz alta todos os dias:** Não leia apenas mentalmente. Falar em voz alta ativa a memória motora dos músculos da face e da boca. Use a ferramenta de [exercícios de fala](/#/practice/speak) do Lexkite para treinar a pronúncia de palavras e expressões e consulte nosso [laboratório de fonética](/#/pron).
 - **Simule entrevistas com gravação em vídeo:** Posicione a câmera do laptop na altura dos olhos, use fones de ouvido com microfone de boa captação e treine manter o contato visual olhando para a lente da câmera, e não para o centro da tela.
 - **Monte cartões-guia com palavras-chave:** Tenha à mão apenas tópicos curtos (números, nomes de projetos) em vez de textos completos, evitando parecer que você está lendo um roteiro decorado.
-- **Amplie seu vocabulário de negócios:** Estude com antecedência termos corporativos através do método de [como aprender vocabulário em inglês](/pt/blog/como-aprender-vocabulario-em-ingles/) e consulte nossos [textos modelo](/samples/). Para praticar a fala, acesse a [sala de Speaking](/#/speaking), com perguntas por tema e respostas modelo.
+- **Amplie seu vocabulário de negócios:** Estude com antecedência termos corporativos através do método de [como aprender vocabulário em inglês](/pt/blog/como-aprender-vocabulario-em-ingles/) e consulte nossos [textos modelo](/en/samples/). Para praticar a fala, acesse a [sala de Speaking](/#/speaking), com perguntas por tema e respostas modelo.
 
 {{youtube: | As 10 perguntas mais comuns em entrevista de emprego em inglês com método STAR}}
 

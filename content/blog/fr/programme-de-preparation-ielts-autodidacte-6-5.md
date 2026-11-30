@@ -20,7 +20,7 @@ Préparer l'IELTS sans professeur particulier peut sembler intimidant face à l'
 
 Vous visez l'immigration ? Notre guide [IELTS pour immigrer](/fr/blog/ielts-pour-immigrer-canada-australie-royaume-uni/) précise les scores exigés.
 
-Dans ce guide complet, nous détaillons une feuille de route en quatre phases distinctes, les principes de gestion du temps quotidien entre Listening, Reading, Writing et Speaking, ainsi que l'utilisation de la répétition espacée FSRS pour pérenniser votre vocabulaire académique. Si votre niveau de départ nécessite une remise à niveau générale, consultez d'abord notre guide pour [apprendre l'anglais seul](/fr/blog/apprendre-anglais-seul/). Vous pouvez également explorer nos listes de [vocabulaire anglais](/fr/vocabulary/) pour consolider vos bases lexicales.
+Dans ce guide complet, nous détaillons une feuille de route en quatre phases distinctes, les principes de gestion du temps quotidien entre Listening, Reading, Writing et Speaking, ainsi que l'utilisation de la répétition espacée FSRS pour pérenniser votre vocabulaire académique. Si votre niveau de départ nécessite une remise à niveau générale, consultez d'abord notre guide pour [apprendre l'anglais seul](/fr/blog/apprendre-anglais-seul/). Vous pouvez également explorer nos listes de [vocabulaire anglais](/en/vocabulary/) pour consolider vos bases lexicales.
 
 Si votre date d'examen est fixée, adaptez ce programme avec [notre planning de révision IELTS en 4, 8 ou 12 semaines](/fr/blog/planning-revision-ielts-4-8-12-semaines/).
 

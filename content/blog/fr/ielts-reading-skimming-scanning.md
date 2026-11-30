@@ -164,7 +164,7 @@ Les concepteurs d'épreuves testent avant tout votre étendue lexicale. Voici de
 | **Abundant** | *Copious, plentiful, ubiquitous* | Abondant, omniprésent |
 | **Controversial** | *Contentious, disputed, polarising* | Sujet à controverse |
 
-Pour élargir votre répertoire de synonymes académiques, explorez nos guides sur [Apprendre le vocabulaire anglais](/fr/blog/apprendre-vocabulaire-anglais/) et découvrez la préparation aux certifications européennes dans [Cambridge English B2 et C1](/fr/blog/cambridge-english-b2-c1/). Vous pouvez aussi étudier des [Exemples de textes académiques](/samples/) pour vous familiariser avec la syntaxe formelle.
+Pour élargir votre répertoire de synonymes académiques, explorez nos guides sur [Apprendre le vocabulaire anglais](/fr/blog/apprendre-vocabulaire-anglais/) et découvrez la préparation aux certifications européennes dans [Cambridge English B2 et C1](/fr/blog/cambridge-english-b2-c1/). Vous pouvez aussi étudier des [Exemples de textes académiques](/en/samples/) pour vous familiariser avec la syntaxe formelle.
 
 N'oubliez pas d'harmoniser vos révisions avec les autres sections de l'examen grâce à nos conseils sur [Conseils IELTS Listening](/fr/blog/conseils-ielts-listening/) et la méthodologie de dissertation dans [IELTS Writing Task 2 Plan](/fr/blog/ielts-writing-task-2-plan/).
 

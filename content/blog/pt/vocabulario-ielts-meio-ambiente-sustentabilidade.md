@@ -155,7 +155,7 @@ Observe a articulação natural dessas combinações lexicais em uma resposta di
 - **Pronúncia e fonética do inglês**: Ajuste seus sons com a [Tabela IPA: Alfabeto Fonético do Inglês](/pt/blog/tabela-ipa-alfabeto-fonetico-ingles/)
 - **Formulações de perguntas precisas**: Estude [Como fazer perguntas em inglês: regras 5W1H](/pt/blog/como-fazer-perguntas-em-ingles-regras/)
 - **Técnicas de escuta atenta**: Aumente seu foco auditivo com o [Ditado em inglês: Dictation no listening](/pt/blog/ditado-em-ingles-dictation-listening/)
-- **Diálogos práticos e reais**: Ouça conversas autênticas em [Amostras e diálogos em inglês](/samples/)
+- **Diálogos práticos e reais**: Ouça conversas autênticas em [Amostras e diálogos em inglês](/en/samples/)
 
 {{youtube: | Vocabulário IELTS Meio Ambiente e Collocations Acadêmicas Band 8}}
 

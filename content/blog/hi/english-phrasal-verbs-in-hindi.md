@@ -131,7 +131,7 @@ Phrasal verbs को स्थायी रूप से अपनी सक्�
 1. **पूरे वाक्य के संदर्भ में लिखें:** कभी भी शब्दों को अकेला न लिखें। उन्हें पूरे वाक्य में प्रयोग करें ताकि preposition का स्थान स्पष्ट रहे। इसके साथ ही [english grammar rules in hindi](/hi/blog/english-grammar-rules-in-hindi/) का अध्ययन करें ताकि वाक्य रचना शुद्ध रहे।
 2. **स्मार्ट लर्न में अभ्यास करें:** लेक्सकाइट के [Smart Learn](/#/practice/learn) का उपयोग करें। यह स्पेस्ड रिपीटिशन सिस्टम आपके भूलने से ठीक पहले अभ्यास करवाता है जिससे याददाश्त पक्की होती है।
 3. **उच्चारण और बोलने की लय साधें:** हमारे [बोलने के अभ्यास कक्ष](/#/practice/speak) में अभ्यास करें और [connected speech rules in english hindi](/hi/blog/connected-speech-rules-in-english-hindi/) को समझें ताकि आप स्वाभाविक रूप से बोल सकें।
-4. **व्यावसायिक भाषा का दायरा बढ़ाएं:** यदि आप नौकरी के साक्षात्कार की तैयारी कर रहे हैं, तो [business english meeting phrases in hindi](/hi/blog/business-english-meeting-phrases-in-hindi/) का भी अध्ययन करें। अतिरिक्त व्याकरण नियमों के लिए हमारी [/ngu-phap/](/ngu-phap/) निर्देशिका देखें।
+4. **व्यावसायिक भाषा का दायरा बढ़ाएं:** यदि आप नौकरी के साक्षात्कार की तैयारी कर रहे हैं, तो [business english meeting phrases in hindi](/hi/blog/business-english-meeting-phrases-in-hindi/) का भी अध्ययन करें। अतिरिक्त व्याकरण नियमों के लिए हमारी [/ngu-phap/](/en/grammar/) निर्देशिका देखें।
 
 {{youtube: | अंग्रेजी Phrasal Verbs को लॉजिक के साथ याद रखने का सबसे आसान तरीका}}
 

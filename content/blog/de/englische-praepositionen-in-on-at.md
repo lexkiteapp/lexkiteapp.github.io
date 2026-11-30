@@ -148,7 +148,7 @@ Schlage knifflige Fallbeispiele jederzeit im [Wörterbuch auf Lexkite](/app/#/di
 
 Um deine Grammatikfestigkeit zu vertiefen, lies unsere Zusammenfassung zu den [englischen Zeiten im Überblick](/de/blog/englische-zeiten-uebersicht/) und vergleiche die Vergangenheitstypen in [Present Perfect oder Simple Past](/de/blog/present-perfect-oder-simple-past/).
 
-Achte auch auf trügerische Wortpaare in [False Friends Englisch-Deutsch](/de/blog/false-friends-englisch-deutsch/) und formuliere souveräne Geschäftskorrespondenz mit [Business English E-Mails schreiben](/de/blog/business-english-email-schreiben/). Schaue dir auch unsere zertifizierten [Grammatik-Leitfäden](/ngu-phap/) an.
+Achte auch auf trügerische Wortpaare in [False Friends Englisch-Deutsch](/de/blog/false-friends-englisch-deutsch/) und formuliere souveräne Geschäftskorrespondenz mit [Business English E-Mails schreiben](/de/blog/business-english-email-schreiben/). Schaue dir auch unsere zertifizierten [Grammatik-Leitfäden](/en/grammar/) an.
 
 {{cta: /app/#/grammar | Englische Grammatik auf Lexkite üben}}
 

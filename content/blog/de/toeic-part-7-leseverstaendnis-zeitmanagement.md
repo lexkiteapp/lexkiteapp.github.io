@@ -114,7 +114,7 @@ Gehen Sie bei Mehrfachdokumenten (Aufgaben 176 bis 200) stets nach folgendem Sch
 3. **Direkte Detailfragen vorziehen**: Beantworten Sie zuerst Fragen zu Einzeldokumenten, um die Rahmenhandlung zu festigen.
 4. **Gemeinsame Bezugspunkte suchen**: Identifizieren Sie Bestellnummern, Flugnummern, Personennamen oder Raumangaben, die als logische Bruecke zwischen den Texten fungieren.
 
-Erweitern Sie Ihr Fachvokabular fuer den Beruf mit unserem Verzeichnis fuer [englisches Vokabular auf Lexkite](/de/vocabulary/).
+Erweitern Sie Ihr Fachvokabular fuer den Beruf mit unserem Verzeichnis fuer [englisches Vokabular auf Lexkite](/en/vocabulary/).
 
 ---
 

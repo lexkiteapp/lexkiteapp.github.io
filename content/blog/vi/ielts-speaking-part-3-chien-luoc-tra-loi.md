@@ -140,7 +140,7 @@ Therefore, in my assessment, modern technology has not extinguished the appetite
    - *"Well, looking at this issue from a sociological perspective, one might observe that..."*
 3. **Lặp lại từ ngữ của giám khảo:** Luôn tìm cách biến đổi từ loại hoặc dùng từ đồng nghĩa để thể hiện vốn từ phong phú.
 
-Để cải thiện phản xạ ngữ điệu khi nói câu dài, bạn nên kết hợp tham khảo thêm bài viết về [trọng âm câu trong tiếng Anh](/vi/blog/trong-am-cau-trong-tieng-anh-quy-tac-luyen-tap/) và phương pháp [shadowing luyện nói tiếng Anh](/vi/blog/shadowing-luyen-noi-tieng-anh/). Đừng quên làm giàu vốn từ qua [thư viện từ vựng tiếng Anh học thuật](/vi/tu-vung/) của Lexkite.
+Để cải thiện phản xạ ngữ điệu khi nói câu dài, bạn nên kết hợp tham khảo thêm bài viết về [trọng âm câu trong tiếng Anh](/vi/blog/trong-am-cau-trong-tieng-anh-quy-tac-luyen-tap/) và phương pháp [shadowing luyện nói tiếng Anh](/vi/blog/shadowing-luyen-noi-tieng-anh/). Đừng quên làm giàu vốn từ qua [thư viện từ vựng tiếng Anh học thuật](/tu-vung/) của Lexkite.
 
 {{youtube: | Hướng dẫn mở rộng câu trả lời và tư duy phản biện trong IELTS Speaking Part 3}}
 

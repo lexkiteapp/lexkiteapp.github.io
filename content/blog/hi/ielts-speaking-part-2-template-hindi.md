@@ -165,7 +165,7 @@ quiz: [
 
 स्पीकिंग कौशल को निखारने के लिए हमारी मुख्य गाइड [IELTS Speaking Band 7 गाइड](/hi/blog/ielts-speaking-band-7-hindi/) का अध्ययन करें, रीडिंग तकनीकों के लिए [IELTS Reading Skimming Scanning Tips](/hi/blog/ielts-reading-skimming-scanning-tips-hindi/) देखें, निबंध लेखन के लिए [IELTS Writing Task 2 Format](/hi/blog/ielts-writing-task-2-hindi/) पढ़ें, और समग्र रणनीति के लिए [IELTS की तैयारी कैसे करें](/hi/blog/ielts-ki-taiyari-kaise-kare/) से मार्गदर्शन लें।
 
-अकादमिक विषयों के और अधिक सैंपल्स के लिए हमारे [स्पीकिंग विषय और मॉडल उत्तर](/speaking/) पेज को देखें।
+अकादमिक विषयों के और अधिक सैंपल्स के लिए हमारे [स्पीकिंग विषय और मॉडल उत्तर](/en/speaking/) पेज को देखें।
 
 Part 2 के बाद आने वाली चर्चा के लिए [IELTS Speaking Part 3 tips in Hindi](/hi/blog/ielts-speaking-part-3-tips-hindi/) में PREP+ तरीका और मॉडल उत्तर देखें।
 

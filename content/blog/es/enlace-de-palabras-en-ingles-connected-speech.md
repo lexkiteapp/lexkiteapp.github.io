@@ -18,7 +18,7 @@ qualityScore: 95
 
 Seguramente conoces de memoria cada una de las palabras en la frase *"What do you want to do?"*. Sin embargo, cuando un angloparlante nativo la pronuncia a velocidad normal, lo que escuchas suena más bien como *"wha-dya-wanna-do?"*. Este fenómeno no es jerga callejera ni pereza al hablar: se trata de las leyes naturales del **connected speech en inglés**, la forma en que los vocablos se unen, se comprimen y se transforman en el flujo del habla real.
 
-Comprender los patrones de sonido del habla conectada es el verdadero secreto para desbloquear tu comprensión auditiva (*listening*) y lograr que tu propia pronunciación suene fluida y espontánea. Cuando dejas de procesar el inglés como una sucesión de palabras aisladas de diccionario, el discurso rápido deja de sonar como ruido indescifrable. Para consolidar tu base fonética, también puedes explorar nuestra biblioteca de [vocabulario en inglés](/es/tu-vung/).
+Comprender los patrones de sonido del habla conectada es el verdadero secreto para desbloquear tu comprensión auditiva (*listening*) y lograr que tu propia pronunciación suene fluida y espontánea. Cuando dejas de procesar el inglés como una sucesión de palabras aisladas de diccionario, el discurso rápido deja de sonar como ruido indescifrable. Para consolidar tu base fonética, también puedes explorar nuestra biblioteca de [vocabulario en inglés](/en/vocabulary/).
 
 ## ¿Por qué el inglés hablado suena tan distinto del inglés escrito?
 

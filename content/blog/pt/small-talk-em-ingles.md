@@ -124,7 +124,7 @@ Saber como encerrar uma conversa sem parecer ríspido é tão importante quanto 
 
 Depois de quebrar o gelo em conversas casuais, você estará muito mais preparado para situações estruturadas. Veja nosso guia de [reuniões em inglês frases úteis](/pt/blog/reunioes-em-ingles-frases-uteis/) e confira táticas de apresentação em [entrevista de emprego em inglês perguntas](/pt/blog/entrevista-de-emprego-em-ingles-perguntas/).
 
-Fique atento também à pronúncia clara dos fonemas com nosso guia de [sons difíceis do inglês para brasileiros](/pt/blog/sons-dificeis-do-ingles-para-brasileiros/) e consulte [exemplos de diálogo prático](/speaking/) para internalizar a musicalidade do idioma. Não se esqueça de revisar os [phrasal verbs mais usados](/pt/blog/phrasal-verbs-mais-usados/).
+Fique atento também à pronúncia clara dos fonemas com nosso guia de [sons difíceis do inglês para brasileiros](/pt/blog/sons-dificeis-do-ingles-para-brasileiros/) e consulte [exemplos de diálogo prático](/en/speaking/) para internalizar a musicalidade do idioma. Não se esqueça de revisar os [phrasal verbs mais usados](/pt/blog/phrasal-verbs-mais-usados/).
 
 {{cta: /app/#/practice/speak | Praticar diálogos e conversação no Lexkite}}
 

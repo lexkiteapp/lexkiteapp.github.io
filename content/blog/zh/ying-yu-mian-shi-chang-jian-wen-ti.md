@@ -119,7 +119,7 @@ R - Result (结果): 最终取得了哪些量化的商业回报、业务增长�
 
 在提升职场口语表达之余，如果需要书写求职跟进信，可参考[商务英语邮件格式与高频句型](/zh/blog/shang-wu-ying-yu-you-jian-ge-shi/)。若想从底层纠正口音与发音瑕疵，请参考[英语发音练习终极指南](/zh/blog/ying-yu-fa-yin-lian-xi/)。在口语中灵活融入[英语常用动词短语](/zh/blog/ying-yu-dong-ci-duan-yu-phrasal-verbs/)和严密的[英语基础语法体系](/zh/blog/ying-yu-yu-fa-ji-chu-gui-ze/)，将使你的英文沟通兼具流利度与说服力。雅思考生亦可参考[雅思口语提分技巧](/zh/blog/ya-si-kou-yu-ji-qiao/)中的流利度训练法。
 
-更多口语模拟与话题素材库，请查阅我们的[口语题库静态专题](/speaking/)。
+更多口语模拟与话题素材库，请查阅我们的[口语题库静态专题](/en/speaking/)。
 
 {{youtube: | 外企英文面试10大必考经典问题拆解：自我介绍与STAR高分答题范本}}
 

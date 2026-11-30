@@ -31,7 +31,7 @@ Türkçe konuşan bir öğrenci için İngilizce öğrenirken en çok kafa karı
 - *I lost my glasses.* (Simple Past: "Gözlüğümü dün veya sabah kaybettim. Geçmişte olmuş bitmiş bir olay; belki de az önce buldum").
 - *I have lost my glasses.* (Present Perfect: "Gözlüğümü kaybettim ve şu anda gözümde yok, önümü göremiyorum – sonucu tam şu anı etkiliyor").
 
-Genel çalışma düzeninizi oturtmak için hazırladığımız [İngilizce nasıl öğrenilir](/tr/blog/ingilizce-nasil-ogrenilir/) rehberimizi okuyarak dil öğrenme adımlarınızı netleştirebilirsiniz. Düzensiz fiil çekimlerini [İngilizce gramer kuralları rehberimizden](/ngu-phap/) de inceleyebilirsiniz.
+Genel çalışma düzeninizi oturtmak için hazırladığımız [İngilizce nasıl öğrenilir](/tr/blog/ingilizce-nasil-ogrenilir/) rehberimizi okuyarak dil öğrenme adımlarınızı netleştirebilirsiniz. Düzensiz fiil çekimlerini [İngilizce gramer kuralları rehberimizden](/en/grammar/) de inceleyebilirsiniz.
 
 ## Present perfect simple past farkı: Zaman sinyalleri ve ipuçları
 

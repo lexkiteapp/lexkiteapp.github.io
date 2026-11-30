@@ -52,7 +52,7 @@ quiz: [
 ---
 İngilizce öğreniminde B1 seviyesinden B2 ve C1 seviyelerine geçişin en belirleyici kilometre taşlarından biri **ingilizce passive voice** (edilgen çatı) konusunu kavramaktır. Günlük konuşma dilinde genellikle etken (Active Voice) cümleler tercih edilse de; bilimsel makalelerde, iş raporlarında, haber bültenlerinde ve resmi yazışmalarda edilgen çatı dili tarafsız ve profesyonel kılan vazgeçilmez bir araçtır.
 
-YDS, YÖKDİL, TOEFL ve IELTS sınavlarında adayların okuma parçalarındaki edilgen yapıları anında çözümleyebilmeleri ve yazma bölümlerinde doğru Passive Voice formüllerini kullanabilmeleri beklenir. Bu becerinizi pekiştirmek için [Lexkite gramer atölyesi](/app/#/grammar) modülünü kullanabilir ve fiillerin 3. hallerini [FSRS hafıza kartları](/app/#/review) ile kalıcı hale getirebilirsiniz. Ayrıca dilbilgisi temelini pekiştirmek için [İngilizce gramer kılavuzu](/ngu-phap/) sayfamızdaki modüllere başvurabilirsiniz.
+YDS, YÖKDİL, TOEFL ve IELTS sınavlarında adayların okuma parçalarındaki edilgen yapıları anında çözümleyebilmeleri ve yazma bölümlerinde doğru Passive Voice formüllerini kullanabilmeleri beklenir. Bu becerinizi pekiştirmek için [Lexkite gramer atölyesi](/app/#/grammar) modülünü kullanabilir ve fiillerin 3. hallerini [FSRS hafıza kartları](/app/#/review) ile kalıcı hale getirebilirsiniz. Ayrıca dilbilgisi temelini pekiştirmek için [İngilizce gramer kılavuzu](/en/grammar/) sayfamızdaki modüllere başvurabilirsiniz.
 
 Bu yazıda, edilgen çatının mantığını, 8 ana zaman için formül tablosunu, çift nesneli fiillerin çekimini ve sınavlarda puan kazandıran püf noktalarını derinlemesine inceleyeceğiz.
 

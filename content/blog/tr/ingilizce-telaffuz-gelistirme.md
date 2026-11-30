@@ -105,7 +105,7 @@ Kendi kendinize çalışırken telaffuz kaslarınızı dönüştürmek için şu
 3. **Fonetik Sözlük Alışkanlığı:** Yeni bir kelime öğrenirken yazılışına aldanmayın; sözlükteki IPA transkripsiyonunu inceleyin ve ses butonuna mutlaka 3 kez tıklayın. Kelimeleri bağlamıyla öğrenmek için [İngilizce kelime ezberleme](/tr/blog/ingilizce-kelime-ezberleme/) rehberimizdeki SRS yöntemlerinden yararlanın.
 4. **Bütünsel Çalışma:** Telaffuz, dinleme ve konuşma birbirinden ayrılamaz. İş görüşmelerinde kendinizi güvenle ifade etmek için [İngilizce iş mülakatı soruları](/tr/blog/ingilizce-is-mulakati-sorulari/) rehberimizi, yazılı kompozisyon becerileri için [IELTS Writing Task 2 şablon](/tr/blog/ielts-writing-task-2-ornekleri/) kılavuzumuzu, 90 günlük sistematik bir gelişim için [İngilizce nasıl öğrenilir](/tr/blog/ingilizce-nasil-ogrenilir/) yazımızı okuyabilir, dinleme becerisi için [IELTS Listening taktikleri](/tr/blog/ielts-listening-taktikleri/) rehberimizden faydalanabilirsiniz. Gramer zamanlarının telaffuzdaki etkilerini ise [Present Perfect ile Simple Past farkı](/tr/blog/present-perfect-simple-past-farki/) makalemizden inceleyebilirsiniz.
 
-Pratik yapmak için [sesli konuşma laboratuvarını](/#/practice/speak) ve [IPA kütüphanesini](/#/pron) kullanabilir, daha fazla konuşma konusu için [İngilizce konuşma kaynakları](/speaking/) sayfamıza göz atabilirsiniz.
+Pratik yapmak için [sesli konuşma laboratuvarını](/#/practice/speak) ve [IPA kütüphanesini](/#/pron) kullanabilir, daha fazla konuşma konusu için [İngilizce konuşma kaynakları](/en/speaking/) sayfamıza göz atabilirsiniz.
 
 {{youtube: | Türkler için İngilizce telaffuz ipuçları ve sık yapılan hataların çözümleri}}
 

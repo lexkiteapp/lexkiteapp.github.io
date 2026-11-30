@@ -52,7 +52,7 @@ quiz: [
 ---
 İster çok uluslu bir şirkette yönetim kuruluna hitap ediyor olun, ister üniversitede akademik bir tezi savunuyor olun; etkili bir sunum yapabilmek kariyer basamaklarını hızla tırmanmanın en güçlü anahtarlarından biridir. Ancak pek çok profesyonel, zengin teknik bilgisine rağmen doğru **ingilizce sunum kalıpları** ve yönlendirici ifadeleri (Signposting Language) bilmediği için sahneye çıktığında tutukluk yaşar.
 
-Uluslararası standartlarda başarılı bir sunumun sırrı, karmaşık edebi kelimeler kullanmakta değil; dinleyicinin zihnini bir harita gibi yönlendiren profesyonel geçiş kalıplarını ustalıkla yerleştirmektir. Konuşma becerilerinizi geliştirmek için [Lexkite konuşma stüdyosu](/app/#/speaking) üzerinden sesli pratik yapabilir ve iş terimlerini [profesyonel kelime kütüphanesi](/app/#/library) ile hafızanıza kazıyabilirsiniz. Ayrıca genel konuşma yetkinlikleri için [konuşma ve telaffuz](/speaking/) sayfamızı inceleyebilirsiniz.
+Uluslararası standartlarda başarılı bir sunumun sırrı, karmaşık edebi kelimeler kullanmakta değil; dinleyicinin zihnini bir harita gibi yönlendiren profesyonel geçiş kalıplarını ustalıkla yerleştirmektir. Konuşma becerilerinizi geliştirmek için [Lexkite konuşma stüdyosu](/app/#/speaking) üzerinden sesli pratik yapabilir ve iş terimlerini [profesyonel kelime kütüphanesi](/app/#/library) ile hafızanıza kazıyabilirsiniz. Ayrıca genel konuşma yetkinlikleri için [konuşma ve telaffuz](/en/speaking/) sayfamızı inceleyebilirsiniz.
 
 Bu rehberde, açılıştan kapanışa, slayt geçişlerinden kriz yönetimine kadar her aşamada kullanabileceğiniz hazır İngilizce sunum cümlelerini bulacaksınız.
 
