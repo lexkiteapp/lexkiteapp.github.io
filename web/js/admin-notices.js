@@ -200,7 +200,7 @@
             <span class="small muted" id="nListCount"></span>
           </div>
           <div class="tbl-wrap" id="nTableWrap">
-            <p class="small muted">${L('Đang tải danh sách…')}</p>
+            ${window.AdminSk ? AdminSk(2) : `<p class="small muted">${L('Đang tải danh sách…')}</p>`}
           </div>
         </div>
       </div>
@@ -229,7 +229,7 @@
             <h4 id="nPreviewTitle" style="margin:.3rem 0 .7rem;font-size:1.15rem;line-height:1.35;color:inherit"></h4>
             <div id="nPreviewBody" style="font-size:.95rem;line-height:1.6;margin-bottom:1rem;color:inherit"></div>
             <div id="nPreviewCtaBox" style="display:none;margin-top:1rem">
-              <a id="nPreviewCta" href="#" target="_blank" class="btn primary" style="background:#E5502F;border:0;color:#fff;font-weight:700;display:inline-block;padding:.6rem 1.2rem;border-radius:10px;text-decoration:none"></a>
+              <span id="nPreviewCta" class="btn primary" style="background:#E5502F;border:0;color:#fff;font-weight:700;display:inline-block;padding:.6rem 1.2rem;border-radius:10px;text-decoration:none"></span>
             </div>
           </div>
           <p class="small muted" style="text-align:center;margin-top:1rem;margin-bottom:0">${L('Người học sẽ thấy thông báo này trong ngăn chuông 🔔 và popup (nếu chọn Quan trọng).')}</p>

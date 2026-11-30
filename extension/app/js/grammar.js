@@ -242,7 +242,7 @@ ${dk(':root[data-theme="dark"]')}@media (prefers-color-scheme:dark){${dk(':root:
     let answered = 0, right = 0;
     $$('#gQuiz .q-item').forEach(item => $$('.opts button', item).forEach(btn => btn.onclick = async () => {
       if (item.dataset.locked) return;
-      item.dataset.locked = 1;
+      item.dataset.locked = 1; $$('.opts button', item).forEach(b2 => { b2.disabled = true; });
       const q = x.quiz[+item.dataset.q];
       const ok = +btn.dataset.v === q.answer;
       answered++; if (ok) right++;
@@ -258,7 +258,7 @@ ${dk(':root[data-theme="dark"]')}@media (prefers-color-scheme:dark){${dk(':root:
         const pct = Math.round(right / x.quiz.length * 100);
         await App.reward({ quizzes: 1, grammar: 1, perfect: pct === 100 ? 1 : 0, xp: Game.xpFor('set', { right, total: x.quiz.length, mode: 'type' }), src: 'gg:' + x.id }, $('#gRes'));
         state.game = await Game.mutate(gs => { gs.grammarDone = { ...(gs.grammarDone || {}), [x.id]: Math.max(pct, (gs.grammarDone || {})[x.id] || 0) }; });
-        $('#gRes').innerHTML = `<div class="feedback ${pct >= 80 ? 'ok' : 'no'}" style="position:static"><b>${t('{right}/{total} câu đúng ({pct}%)', { right, total: x.quiz.length, pct })}</b> · +${Game.xpFor('set', { right, total: x.quiz.length, mode: 'type' })} XP
+        $('#gRes').innerHTML = `<div class="feedback ${pct >= 80 ? 'ok' : 'no'}" style="position:static" data-lesson-done><b>${t('{right}/{total} câu đúng ({pct}%)', { right, total: x.quiz.length, pct })}</b> · +${Game.xpFor('set', { right, total: x.quiz.length, mode: 'type' })} XP
           ${pct < 80 ? `<div class="small">${t('Xem lại phần công thức và lỗi hay gặp rồi làm lại nhé. Câu sai đã vào Sổ lỗi sai.')}</div>` : ''}
           <div class="row" style="margin-top:.6rem"><button class="btn sm" id="gAgain">↺ ${t('Làm lại')}</button>${right < x.quiz.length ? `<a class="btn sm" href="#/mistakes">${UI.icon('notebook')} ${t('Sổ lỗi sai')}</a>` : ''}${next ? `<a class="btn sm primary" href="#/grammar/${next.id}">${t('Bài tiếp theo')} →</a>` : ''}</div></div>${recapHtml(x)}`;
         Sfx.finish({ pct, xp: Game.xpFor('set', { right, total: x.quiz.length, mode: 'type' }), el: $('#gRes') });
@@ -465,7 +465,7 @@ ${dk(':root[data-theme="dark"]')}@media (prefers-color-scheme:dark){${dk(':root:
           if (want === row.parts.length) { Sfx.correct(); $('#fDone').hidden = false; $('#fDone').innerHTML = formula(formulas[0]); App.bindCommon(); stepOk(); } }
         else { Sfx.wrong(); b.classList.add('shake'); setTimeout(() => b.classList.remove('shake'), 400); }
       });
-    }, gate: true });
+    } });
     if (uses.length) steps.push({ name: t('Cách dùng'), em: '🎯', html: () => `<div class="g-block"><h3>🎯 ${t('Khi nào dùng?')} <span class="muted small">${t('Bấm vào từng thẻ để xem ví dụ')}</span></h3><div class="uses">${uses[0].items.map((u, k) => `<button class="use use-card" data-k="${k}"><span class="unum">${k + 1}</span><div style="text-align:start"><b>${esc(u.title)}</b><div class="use-more" hidden><div class="uex" lang="en">${hx(u)}</div><div class="muted small">${esc(u.vi || '')}</div></div></div></button>`).join('')}</div></div>`,
       bind: () => $$('.use-card').forEach(b => b.onclick = () => { const m = $('.use-more', b); if (m.hidden) { m.hidden = false; Sfx.flip(); UI.speak(uses[0].items[+b.dataset.k].ex, state.settings.accent); } }) });
     if (extras.length) steps.push({ name: t('Mẹo & dấu hiệu'), em: '💡', html: () => `<div class="stack">${extras.map(b => R[b.type](b)).join('')}</div>` });
@@ -490,8 +490,8 @@ ${dk(':root[data-theme="dark"]')}@media (prefers-color-scheme:dark){${dk(':root:
         $(`[data-undo="${k}"]`).onclick = () => { built = []; done = false; slot.classList.remove('ok', 'no'); msg.textContent = ''; $(`[data-lc="${k}"]`).innerHTML = ''; arr.reset(); };
       }) });
     if (drillsOf(x).length) steps.push({ name: t('Tự luận'), em: '✍️', html: () => drillsHtml(x), bind: () => bindDrills(x) });
-    steps.push({ name: t('Luyện tập'), em: '✏️', html: () => quizHtml(x), bind: () => bindQuiz(x, next, () => lessonSteps(id)) });
     if ((window.GRAMMAR_CHECK || {})[x.id]) steps.push({ name: t('Tự đặt câu'), em: '✍️', html: () => challengeHtml(x), bind: () => bindChallenge(x) });
+    steps.push({ name: t('Luyện tập'), em: '✏️', html: () => quizHtml(x), bind: () => bindQuiz(x, next, () => lessonSteps(id)) });
 
     let cur = 0, gateOk = false;
     function stepOk() { gateOk = true; const n = $('#sNext'); if (n) n.disabled = false; }
@@ -500,7 +500,7 @@ ${dk(':root[data-theme="dark"]')}@media (prefers-color-scheme:dark){${dk(':root:
       view.innerHTML = `
         <div class="row between"><a href="#/grammar" class="small">← ${t('Ngữ pháp')}</a><a class="btn sm ghost" href="#/grammar/${x.id}?view=full">${UI.icon('book-open')} ${t('Xem toàn bài')}</a></div>
         ${cur === 0 ? heroHtml(x, unit) : `<div class="row nowrap" style="margin:.7rem 0"><span style="font-size:1.8rem" aria-hidden="true">${gi(x.emoji)}</span><div><b>${esc(TTL(x))}</b>${TTL(x) !== x.en ? `<div class="tiny muted" lang="en">${esc(x.en)}</div>` : ''}</div></div>`}
-        <div class="steps">${steps.map((s, k) => `<button class="stepdot ${k === cur ? 'on' : ''} ${k < cur ? 'done' : ''}" data-step="${k}" title="${esc(s.name)}" ${k === cur ? 'aria-current="step"' : ''}><span>${k < cur ? "✓" : gi(s.em)}</span><small>${esc(s.name)}</small></button>`).join('')}</div>
+        <nav class="steps" aria-label="${t('Tiến độ')}">${steps.map((s, k) => `<button class="stepdot ${k === cur ? 'on' : ''} ${k < cur ? 'done' : ''}" data-step="${k}" title="${esc(s.name)}" ${k === cur ? 'aria-current="step"' : ''}><span>${k < cur ? "✓" : gi(s.em)}</span><small>${esc(s.name)}</small></button>`).join('')}</nav>
         <div class="step-body">${st.html()}</div>
         ${cur < steps.length - 1 ? `<div class="row between" style="margin-top:1rem">${cur > 0 ? `<button class="btn" id="sPrev">← ${t('Quay lại')}</button>` : '<span></span>'}<button class="btn primary lg" id="sNext" ${gateOk ? '' : 'disabled'}>${t('Tiếp tục')} →</button></div>` : `<div class="row" style="margin-top:1rem"><button class="btn" id="sPrev">← ${t('Quay lại')}</button></div>`}`;
       App.bindCommon();
@@ -509,7 +509,7 @@ ${dk(':root[data-theme="dark"]')}@media (prefers-color-scheme:dark){${dk(':root:
       const n = $('#sNext'); if (n) n.onclick = () => { cur++; draw(); window.scrollTo({ top: 0, behavior: 'smooth' }); };
       const p = $('#sPrev'); if (p) p.onclick = () => { cur--; draw(); };
       $$('[data-step]').forEach(b => b.onclick = () => { const k = +b.dataset.step; if (k <= cur || !steps.slice(cur, k).some(s => s.gate)) { cur = k; draw(); } });
-      if (st.gate) { const skip = document.createElement('button'); skip.className = 'btn sm ghost'; skip.textContent = t('Bỏ qua'); skip.onclick = stepOk; const n2 = $('#sNext'); if (n2) n2.before(skip); }
+      if (st.gate) { const skip = document.createElement('button'); skip.className = 'btn sm ghost'; skip.setAttribute('data-lk-skip', ''); skip.textContent = t('Bỏ qua'); skip.onclick = stepOk; const n2 = $('#sNext'); if (n2) n2.before(skip); }
     };
     draw();
   }

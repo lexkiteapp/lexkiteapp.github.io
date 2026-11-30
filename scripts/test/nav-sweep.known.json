@@ -1,36 +1,11 @@
 {
- "quick": [
-  "enter"
- ],
- "reflex": [
-  "enter",
-  "end"
- ],
- "placement": [
-  "enter"
- ],
  "handsfree": [
   "end",
   "skip"
  ],
- "review": [
-  "enter",
-  "end"
- ],
- "rtype": [
-  "enter",
-  "end"
- ],
- "cbt": [
-  "enter",
-  "end"
- ],
  "speaking": [
   "end",
   "skip"
- ],
- "lesson": [
-  "end"
  ],
  "listen": [
   "enter",
@@ -44,23 +19,6 @@
  "dictation": [
   "skip"
  ],
- "grammar": [
-  "end"
- ],
- "toefl-p": [
-  "enter"
- ],
- "toeic-r": [
-  "enter",
-  "end"
- ],
- "toeic-test": [
-  "end"
- ],
- "toeic-sw": [
-  "enter",
-  "end"
- ],
  "pron": [
   "enter",
   "skip"
@@ -70,16 +28,7 @@
   "end",
   "skip"
  ],
- "mock": [
-  "progress",
-  "enter"
- ],
- "letters": [
+ "reflex": [
   "end"
- ],
- "_flaky": {
-  "practice": [
-   "end"
-  ]
- }
+ ]
 }

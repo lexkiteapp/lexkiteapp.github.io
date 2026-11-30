@@ -144,7 +144,7 @@
         return `<label class="cw-slot">${pre}<input class="gap cw" data-cw="${ans.length - 1}" style="--n:${miss.length}" maxlength="${pre.length + miss.length}" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="${esc(t('Ô trống {n}', { n: k }))}"></label>`; }); // ô inline: rộng theo số chữ thiếu, thẳng baseline, vùng chạm 44 px ở .cw-slot::after (style.css)
       return `<div class="card toeic-u" data-u="${ui}"><div><b>${esc(u.title)}</b><div class="lq-instr" style="margin-top:.5rem"><i>${esc(u.instr || '')}</i></div><div class="cw-text">${html}</div><div data-cwfb></div></div></div>`;
     }).join('')}
-      <div class="row" style="margin-top:1rem"><button class="btn primary" id="tSub">✅ ${t('Nộp bài & xem giải thích')}</button></div><div id="tRes" style="margin-top:1rem"></div>`;
+      <div class="row" style="margin-top:1rem"><button class="btn primary" id="tSub" data-lk-primary>✅ ${t('Nộp bài & xem giải thích')}</button></div><div id="tRes" style="margin-top:1rem"></div>`;
     const inputs = $$('input[data-cw]', body);
     inputs.forEach((inp, k) => inp.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); if (inputs[k + 1]) inputs[k + 1].focus(); } }));
     $('#tSub').onclick = async () => {
@@ -186,7 +186,7 @@
       <div class="tiny muted" data-now="${k}" style="margin-top:.3rem">${t('Bấm Nghe để phát bài (giọng đọc máy). Ở bài thi thật, bạn chỉ được nghe 1 lần.')}</div></div>`;
     body.innerHTML = `<div id="tq">${units.map((u, k) => `<div class="card toeic-u" data-u="${k}">${listening ? playerHtml(u, k) : passHtml(u)}<div class="toeic-q">${QE.questionsHtml({ groups: u.groups })}</div>
       ${listening ? `<details data-tr="${k}" hidden><summary class="small"><b>📜 ${t('Lời thoại (transcript)')}</b></summary><div style="margin-top:.4rem">${scriptHtml(u)}</div></details>` : ''}</div>`).join('')}</div>
-      <div class="row" style="margin-top:1rem"><button class="btn primary" id="tSub">✅ ${t('Nộp bài & xem giải thích')}</button></div><div id="tRes" style="margin-top:1rem"></div>`;
+      <div class="row" style="margin-top:1rem"><button class="btn primary" id="tSub" data-lk-primary>✅ ${t('Nộp bài & xem giải thích')}</button></div><div id="tRes" style="margin-top:1rem"></div>`;
     QE.bind($('#tq'));
     if (listening) {
       const canPlay = App.listening && App.listening.Player;
@@ -234,7 +234,7 @@
         <div class="row" style="align-items:center;gap:.3rem;margin:.4rem 0 .3rem 2.2rem"><div data-ans style="flex:1;min-height:2.5rem;border:2px dashed var(--line);border-radius:10px;padding:.3rem;display:flex;flex-wrap:wrap;gap:.3rem;align-items:center">${it.starter ? `<span class="muted">${esc(it.starter)}</span>` : ''}</div><b>${esc(it.end || '.')}</b></div>
         <div data-bank class="row" style="gap:.3rem;margin-left:2.2rem">${seeded(it.n, it.chunks.length).map(i => `<button type="button" class="btn sm ts-chunk" data-i="${i}">${esc(it.chunks[i])}</button>`).join('')}</div>
         <div class="lq-fb" hidden></div></div>`).join('')}</div>
-      <div class="row" style="margin-top:1rem"><button class="btn primary" id="tSub">✅ ${t('Nộp bài & xem giải thích')}</button><button class="btn ghost" id="tReset">↺ ${t('Làm lại')}</button></div><div id="tRes" style="margin-top:1rem"></div>`;
+      <div class="row" style="margin-top:1rem"><button class="btn primary" id="tSub" data-lk-primary>✅ ${t('Nộp bài & xem giải thích')}</button><button class="btn ghost" id="tReset">↺ ${t('Làm lại')}</button></div><div id="tRes" style="margin-top:1rem"></div>`;
     let sent = false;
     items.forEach(it => { // xếp cụm: component chung (word-arrange.js); nộp bài đọc thứ tự từ các nút trong [data-ans] như cũ
       const item = $(`[data-bs="${it.n}"]`, body), ans = $('[data-ans]', item), bank = $('[data-bank]', item); let order = [];

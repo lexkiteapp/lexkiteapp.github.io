@@ -51,6 +51,7 @@
         <div id="ltRes" style="margin-top:.8rem"></div>
       </div>`;
     const ta = $('#lt');
+    App.lazy('nxs').catch(() => {}); // tải sẵn: màn kết có bước tiếp ngay khi bấm Kiểm tra
     let saveT = null, timer = null;
     const count = () => { const n = wc(ta.value); $('#ltWc').textContent = t('{n} từ', { n }); $('#ltWc').className = 'chip ' + (n >= 150 ? 'ok' : ''); };
     ta.oninput = () => { count(); clearTimeout(saveT); saveT = setTimeout(async () => { const d = await Store.get('letterDrafts', {}); d[id] = ta.value; Store.set('letterDrafts', d); }, 600); };
@@ -72,6 +73,7 @@
       ];
       if (x.tone === 'formal') rows.push([contractions === 0, contractions ? t('Thư trang trọng nên tránh viết tắt (có {n} chỗ như I\'m, can\'t).', { n: contractions }) : t('Không dùng viết tắt – đúng văn phong trang trọng.')]);
       $('#ltRes').innerHTML = `<div class="stack">${rows.map(([ok, msg]) => `<div class="small">${ok ? '✅' : '⚠️'} ${msg}</div>`).join('')}</div><div id="ltAi" style="margin-top:.8rem"></div>`;
+      if (window.NextStep) NextStep.render($('#ltRes'), 'write');
       if (window.AI && n >= 50) AI.attach($('#ltAi'), () => ({ kind: 'task1', task: `IELTS General Training Task 1 letter (${x.tone}). ${x.situation} Bullet points: ${x.bullets.join('; ')}`, text: s }));
     };
   }

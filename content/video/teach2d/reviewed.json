@@ -37843,7 +37843,7 @@
   },
   "t2s_classact": {
    "template": "slang",
-   "hook": "He thanked everyone, even rivals!",
+   "hook": "He thanked even rivals!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths)",
@@ -37856,7 +37856,7 @@
    },
    "hash": "db8b6f21de1c",
    "script": {
-    "h": "He thanked everyone, even rivals!",
+    "h": "He thanked even rivals!",
     "k": "Class act!",
     "m": "A person with great manners.",
     "e": "Our coach is a real class act.",
@@ -38041,7 +38041,7 @@
   },
   "t2s_drama": {
    "template": "slang",
-   "hook": "Group chat exploded over nothing!",
+   "hook": "Chat exploded over nothing!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths)",
@@ -38054,16 +38054,16 @@
    },
    "hash": "3e8ac243b7a4",
    "script": {
-    "h": "Group chat exploded over nothing!",
+    "h": "Chat exploded over nothing!",
     "k": "Drama!",
-    "m": "Fuss and arguments about small things.",
+    "m": "Fuss over small things.",
     "e": "I don't want any drama this year.",
     "c": "lexkite.com"
    }
   },
   "t2s_fitcheck": {
    "template": "slang",
-   "hook": "Outfit ready. Thoughts before school?",
+   "hook": "Outfit ready. Thoughts?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths)",
@@ -38076,7 +38076,7 @@
    },
    "hash": "978ec1d973bf",
    "script": {
-    "h": "Outfit ready. Thoughts before school?",
+    "h": "Outfit ready. Thoughts?",
     "k": "Fit check!",
     "m": "Showing off your outfit.",
     "e": "Quick fit check before school!",
@@ -44531,7 +44531,7 @@
   },
   "t2s_vi_classact": {
    "template": "slang",
-   "hook": "He thanked everyone, even rivals!",
+   "hook": "He thanked even rivals!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -44544,7 +44544,7 @@
    },
    "hash": "f6c337242f22",
    "script": {
-    "h": "He thanked everyone, even rivals!",
+    "h": "He thanked even rivals!",
     "k": "Class act!",
     "m": "A person with great manners.",
     "e": "Our coach is a real class act.",
@@ -44729,7 +44729,7 @@
   },
   "t2s_vi_drama": {
    "template": "slang",
-   "hook": "Group chat exploded over nothing!",
+   "hook": "Chat exploded over nothing!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -44742,16 +44742,16 @@
    },
    "hash": "6f5f1906436e",
    "script": {
-    "h": "Group chat exploded over nothing!",
+    "h": "Chat exploded over nothing!",
     "k": "Drama!",
-    "m": "Fuss and arguments about small things.",
+    "m": "Fuss over small things.",
     "e": "I don't want any drama this year.",
     "c": "lexkite.com"
    }
   },
   "t2s_vi_fitcheck": {
    "template": "slang",
-   "hook": "Outfit ready. Thoughts before school?",
+   "hook": "Outfit ready. Thoughts?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -44764,7 +44764,7 @@
    },
    "hash": "251be0f3672f",
    "script": {
-    "h": "Outfit ready. Thoughts before school?",
+    "h": "Outfit ready. Thoughts?",
     "k": "Fit check!",
     "m": "Showing off your outfit.",
     "e": "Quick fit check before school!",
@@ -46731,7 +46731,7 @@
   },
   "t2s_ar_classact": {
    "template": "slang",
-   "hook": "He thanked everyone, even rivals!",
+   "hook": "He thanked even rivals!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -46744,7 +46744,7 @@
    },
    "hash": "5ac202a1e3a2",
    "script": {
-    "h": "He thanked everyone, even rivals!",
+    "h": "He thanked even rivals!",
     "k": "Class act!",
     "m": "A person with great manners.",
     "e": "Our coach is a real class act.",
@@ -46929,7 +46929,7 @@
   },
   "t2s_ar_drama": {
    "template": "slang",
-   "hook": "Group chat exploded over nothing!",
+   "hook": "Chat exploded over nothing!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -46942,16 +46942,16 @@
    },
    "hash": "56b297372d56",
    "script": {
-    "h": "Group chat exploded over nothing!",
+    "h": "Chat exploded over nothing!",
     "k": "Drama!",
-    "m": "Fuss and arguments about small things.",
+    "m": "Fuss over small things.",
     "e": "I don't want any drama this year.",
     "c": "lexkite.com"
    }
   },
   "t2s_ar_fitcheck": {
    "template": "slang",
-   "hook": "Outfit ready. Thoughts before school?",
+   "hook": "Outfit ready. Thoughts?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -46964,7 +46964,7 @@
    },
    "hash": "07ec9b46c0fe",
    "script": {
-    "h": "Outfit ready. Thoughts before school?",
+    "h": "Outfit ready. Thoughts?",
     "k": "Fit check!",
     "m": "Showing off your outfit.",
     "e": "Quick fit check before school!",
@@ -48931,7 +48931,7 @@
   },
   "t2s_de_classact": {
    "template": "slang",
-   "hook": "He thanked everyone, even rivals!",
+   "hook": "He thanked even rivals!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -48944,7 +48944,7 @@
    },
    "hash": "aabd85e0b4ca",
    "script": {
-    "h": "He thanked everyone, even rivals!",
+    "h": "He thanked even rivals!",
     "k": "Class act!",
     "m": "A person with great manners.",
     "e": "Our coach is a real class act.",
@@ -49129,7 +49129,7 @@
   },
   "t2s_de_drama": {
    "template": "slang",
-   "hook": "Group chat exploded over nothing!",
+   "hook": "Chat exploded over nothing!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -49142,16 +49142,16 @@
    },
    "hash": "6b3a17ff5af0",
    "script": {
-    "h": "Group chat exploded over nothing!",
+    "h": "Chat exploded over nothing!",
     "k": "Drama!",
-    "m": "Fuss and arguments about small things.",
+    "m": "Fuss over small things.",
     "e": "I don't want any drama this year.",
     "c": "lexkite.com"
    }
   },
   "t2s_de_fitcheck": {
    "template": "slang",
-   "hook": "Outfit ready. Thoughts before school?",
+   "hook": "Outfit ready. Thoughts?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -49164,7 +49164,7 @@
    },
    "hash": "6b67236885b9",
    "script": {
-    "h": "Outfit ready. Thoughts before school?",
+    "h": "Outfit ready. Thoughts?",
     "k": "Fit check!",
     "m": "Showing off your outfit.",
     "e": "Quick fit check before school!",
@@ -51087,7 +51087,7 @@
   },
   "t2s_es_classact": {
    "template": "slang",
-   "hook": "He thanked everyone, even rivals!",
+   "hook": "He thanked even rivals!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -51100,7 +51100,7 @@
    },
    "hash": "4efdfe071851",
    "script": {
-    "h": "He thanked everyone, even rivals!",
+    "h": "He thanked even rivals!",
     "k": "Class act!",
     "m": "A person with great manners.",
     "e": "Our coach is a real class act.",
@@ -51241,7 +51241,7 @@
   },
   "t2s_es_drama": {
    "template": "slang",
-   "hook": "Group chat exploded over nothing!",
+   "hook": "Chat exploded over nothing!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -51254,16 +51254,16 @@
    },
    "hash": "dc55c4237aee",
    "script": {
-    "h": "Group chat exploded over nothing!",
+    "h": "Chat exploded over nothing!",
     "k": "Drama!",
-    "m": "Fuss and arguments about small things.",
+    "m": "Fuss over small things.",
     "e": "I don't want any drama this year.",
     "c": "lexkite.com"
    }
   },
   "t2s_es_fitcheck": {
    "template": "slang",
-   "hook": "Outfit ready. Thoughts before school?",
+   "hook": "Outfit ready. Thoughts?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -51276,7 +51276,7 @@
    },
    "hash": "dcf8aae5f737",
    "script": {
-    "h": "Outfit ready. Thoughts before school?",
+    "h": "Outfit ready. Thoughts?",
     "k": "Fit check!",
     "m": "Showing off your outfit.",
     "e": "Quick fit check before school!",
@@ -53331,7 +53331,7 @@
   },
   "t2s_fr_classact": {
    "template": "slang",
-   "hook": "He thanked everyone, even rivals!",
+   "hook": "He thanked even rivals!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -53344,7 +53344,7 @@
    },
    "hash": "a2dc8c1c0a7a",
    "script": {
-    "h": "He thanked everyone, even rivals!",
+    "h": "He thanked even rivals!",
     "k": "Class act!",
     "m": "A person with great manners.",
     "e": "Our coach is a real class act.",
@@ -53529,7 +53529,7 @@
   },
   "t2s_fr_drama": {
    "template": "slang",
-   "hook": "Group chat exploded over nothing!",
+   "hook": "Chat exploded over nothing!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -53542,16 +53542,16 @@
    },
    "hash": "f829465f929b",
    "script": {
-    "h": "Group chat exploded over nothing!",
+    "h": "Chat exploded over nothing!",
     "k": "Drama!",
-    "m": "Fuss and arguments about small things.",
+    "m": "Fuss over small things.",
     "e": "I don't want any drama this year.",
     "c": "lexkite.com"
    }
   },
   "t2s_fr_fitcheck": {
    "template": "slang",
-   "hook": "Outfit ready. Thoughts before school?",
+   "hook": "Outfit ready. Thoughts?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -53564,7 +53564,7 @@
    },
    "hash": "aab135280235",
    "script": {
-    "h": "Outfit ready. Thoughts before school?",
+    "h": "Outfit ready. Thoughts?",
     "k": "Fit check!",
     "m": "Showing off your outfit.",
     "e": "Quick fit check before school!",
@@ -55531,7 +55531,7 @@
   },
   "t2s_hi_classact": {
    "template": "slang",
-   "hook": "He thanked everyone, even rivals!",
+   "hook": "He thanked even rivals!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -55544,7 +55544,7 @@
    },
    "hash": "8cdf9b339c3b",
    "script": {
-    "h": "He thanked everyone, even rivals!",
+    "h": "He thanked even rivals!",
     "k": "Class act!",
     "m": "A person with great manners.",
     "e": "Our coach is a real class act.",
@@ -55707,7 +55707,7 @@
   },
   "t2s_hi_drama": {
    "template": "slang",
-   "hook": "Group chat exploded over nothing!",
+   "hook": "Chat exploded over nothing!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -55720,16 +55720,16 @@
    },
    "hash": "da0ea98dbef8",
    "script": {
-    "h": "Group chat exploded over nothing!",
+    "h": "Chat exploded over nothing!",
     "k": "Drama!",
-    "m": "Fuss and arguments about small things.",
+    "m": "Fuss over small things.",
     "e": "I don't want any drama this year.",
     "c": "lexkite.com"
    }
   },
   "t2s_hi_fitcheck": {
    "template": "slang",
-   "hook": "Outfit ready. Thoughts before school?",
+   "hook": "Outfit ready. Thoughts?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -55742,7 +55742,7 @@
    },
    "hash": "fd10ee34a7b0",
    "script": {
-    "h": "Outfit ready. Thoughts before school?",
+    "h": "Outfit ready. Thoughts?",
     "k": "Fit check!",
     "m": "Showing off your outfit.",
     "e": "Quick fit check before school!",
@@ -57731,7 +57731,7 @@
   },
   "t2s_id_classact": {
    "template": "slang",
-   "hook": "He thanked everyone, even rivals!",
+   "hook": "He thanked even rivals!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -57744,7 +57744,7 @@
    },
    "hash": "2e65ba97d2ee",
    "script": {
-    "h": "He thanked everyone, even rivals!",
+    "h": "He thanked even rivals!",
     "k": "Class act!",
     "m": "A person with great manners.",
     "e": "Our coach is a real class act.",
@@ -57929,7 +57929,7 @@
   },
   "t2s_id_drama": {
    "template": "slang",
-   "hook": "Group chat exploded over nothing!",
+   "hook": "Chat exploded over nothing!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -57942,16 +57942,16 @@
    },
    "hash": "73081d22513c",
    "script": {
-    "h": "Group chat exploded over nothing!",
+    "h": "Chat exploded over nothing!",
     "k": "Drama!",
-    "m": "Fuss and arguments about small things.",
+    "m": "Fuss over small things.",
     "e": "I don't want any drama this year.",
     "c": "lexkite.com"
    }
   },
   "t2s_id_fitcheck": {
    "template": "slang",
-   "hook": "Outfit ready. Thoughts before school?",
+   "hook": "Outfit ready. Thoughts?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -57964,7 +57964,7 @@
    },
    "hash": "f7b837e5e823",
    "script": {
-    "h": "Outfit ready. Thoughts before school?",
+    "h": "Outfit ready. Thoughts?",
     "k": "Fit check!",
     "m": "Showing off your outfit.",
     "e": "Quick fit check before school!",
@@ -59931,7 +59931,7 @@
   },
   "t2s_ja_classact": {
    "template": "slang",
-   "hook": "He thanked everyone, even rivals!",
+   "hook": "He thanked even rivals!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -59944,7 +59944,7 @@
    },
    "hash": "1cb12654bcb9",
    "script": {
-    "h": "He thanked everyone, even rivals!",
+    "h": "He thanked even rivals!",
     "k": "Class act!",
     "m": "A person with great manners.",
     "e": "Our coach is a real class act.",
@@ -60129,7 +60129,7 @@
   },
   "t2s_ja_drama": {
    "template": "slang",
-   "hook": "Group chat exploded over nothing!",
+   "hook": "Chat exploded over nothing!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -60142,16 +60142,16 @@
    },
    "hash": "ef1fe3c4bd2a",
    "script": {
-    "h": "Group chat exploded over nothing!",
+    "h": "Chat exploded over nothing!",
     "k": "Drama!",
-    "m": "Fuss and arguments about small things.",
+    "m": "Fuss over small things.",
     "e": "I don't want any drama this year.",
     "c": "lexkite.com"
    }
   },
   "t2s_ja_fitcheck": {
    "template": "slang",
-   "hook": "Outfit ready. Thoughts before school?",
+   "hook": "Outfit ready. Thoughts?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -60164,7 +60164,7 @@
    },
    "hash": "30f017966f73",
    "script": {
-    "h": "Outfit ready. Thoughts before school?",
+    "h": "Outfit ready. Thoughts?",
     "k": "Fit check!",
     "m": "Showing off your outfit.",
     "e": "Quick fit check before school!",
@@ -62131,7 +62131,7 @@
   },
   "t2s_ko_classact": {
    "template": "slang",
-   "hook": "He thanked everyone, even rivals!",
+   "hook": "He thanked even rivals!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -62144,7 +62144,7 @@
    },
    "hash": "715f0fc6177b",
    "script": {
-    "h": "He thanked everyone, even rivals!",
+    "h": "He thanked even rivals!",
     "k": "Class act!",
     "m": "A person with great manners.",
     "e": "Our coach is a real class act.",
@@ -62329,7 +62329,7 @@
   },
   "t2s_ko_drama": {
    "template": "slang",
-   "hook": "Group chat exploded over nothing!",
+   "hook": "Chat exploded over nothing!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -62342,16 +62342,16 @@
    },
    "hash": "0170ebb19145",
    "script": {
-    "h": "Group chat exploded over nothing!",
+    "h": "Chat exploded over nothing!",
     "k": "Drama!",
-    "m": "Fuss and arguments about small things.",
+    "m": "Fuss over small things.",
     "e": "I don't want any drama this year.",
     "c": "lexkite.com"
    }
   },
   "t2s_ko_fitcheck": {
    "template": "slang",
-   "hook": "Outfit ready. Thoughts before school?",
+   "hook": "Outfit ready. Thoughts?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -62364,7 +62364,7 @@
    },
    "hash": "ad2ec776feb9",
    "script": {
-    "h": "Outfit ready. Thoughts before school?",
+    "h": "Outfit ready. Thoughts?",
     "k": "Fit check!",
     "m": "Showing off your outfit.",
     "e": "Quick fit check before school!",
@@ -64265,7 +64265,7 @@
   },
   "t2s_pt_classact": {
    "template": "slang",
-   "hook": "He thanked everyone, even rivals!",
+   "hook": "He thanked even rivals!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -64278,7 +64278,7 @@
    },
    "hash": "f9e68e365ea4",
    "script": {
-    "h": "He thanked everyone, even rivals!",
+    "h": "He thanked even rivals!",
     "k": "Class act!",
     "m": "A person with great manners.",
     "e": "Our coach is a real class act.",
@@ -64309,7 +64309,7 @@
   },
   "t2s_pt_drama": {
    "template": "slang",
-   "hook": "Group chat exploded over nothing!",
+   "hook": "Chat exploded over nothing!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -64322,9 +64322,9 @@
    },
    "hash": "e434040da6f8",
    "script": {
-    "h": "Group chat exploded over nothing!",
+    "h": "Chat exploded over nothing!",
     "k": "Drama!",
-    "m": "Fuss and arguments about small things.",
+    "m": "Fuss over small things.",
     "e": "I don't want any drama this year.",
     "c": "lexkite.com"
    }
@@ -66047,7 +66047,7 @@
   },
   "t2s_ru_classact": {
    "template": "slang",
-   "hook": "He thanked everyone, even rivals!",
+   "hook": "He thanked even rivals!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -66060,7 +66060,7 @@
    },
    "hash": "6ef084068d66",
    "script": {
-    "h": "He thanked everyone, even rivals!",
+    "h": "He thanked even rivals!",
     "k": "Class act!",
     "m": "A person with great manners.",
     "e": "Our coach is a real class act.",
@@ -66223,7 +66223,7 @@
   },
   "t2s_ru_drama": {
    "template": "slang",
-   "hook": "Group chat exploded over nothing!",
+   "hook": "Chat exploded over nothing!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -66236,16 +66236,16 @@
    },
    "hash": "edf1a49dba31",
    "script": {
-    "h": "Group chat exploded over nothing!",
+    "h": "Chat exploded over nothing!",
     "k": "Drama!",
-    "m": "Fuss and arguments about small things.",
+    "m": "Fuss over small things.",
     "e": "I don't want any drama this year.",
     "c": "lexkite.com"
    }
   },
   "t2s_ru_fitcheck": {
    "template": "slang",
-   "hook": "Outfit ready. Thoughts before school?",
+   "hook": "Outfit ready. Thoughts?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -66258,7 +66258,7 @@
    },
    "hash": "68fe2606220a",
    "script": {
-    "h": "Outfit ready. Thoughts before school?",
+    "h": "Outfit ready. Thoughts?",
     "k": "Fit check!",
     "m": "Showing off your outfit.",
     "e": "Quick fit check before school!",
@@ -68049,7 +68049,7 @@
   },
   "t2s_th_classact": {
    "template": "slang",
-   "hook": "He thanked everyone, even rivals!",
+   "hook": "He thanked even rivals!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -68062,7 +68062,7 @@
    },
    "hash": "481d6a6ccf6c",
    "script": {
-    "h": "He thanked everyone, even rivals!",
+    "h": "He thanked even rivals!",
     "k": "Class act!",
     "m": "A person with great manners.",
     "e": "Our coach is a real class act.",
@@ -68137,7 +68137,7 @@
   },
   "t2s_th_drama": {
    "template": "slang",
-   "hook": "Group chat exploded over nothing!",
+   "hook": "Chat exploded over nothing!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -68150,9 +68150,9 @@
    },
    "hash": "175c1500d2d4",
    "script": {
-    "h": "Group chat exploded over nothing!",
+    "h": "Chat exploded over nothing!",
     "k": "Drama!",
-    "m": "Fuss and arguments about small things.",
+    "m": "Fuss over small things.",
     "e": "I don't want any drama this year.",
     "c": "lexkite.com"
    }
@@ -70183,7 +70183,7 @@
   },
   "t2s_tr_classact": {
    "template": "slang",
-   "hook": "He thanked everyone, even rivals!",
+   "hook": "He thanked even rivals!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -70196,7 +70196,7 @@
    },
    "hash": "00f23e839579",
    "script": {
-    "h": "He thanked everyone, even rivals!",
+    "h": "He thanked even rivals!",
     "k": "Class act!",
     "m": "A person with great manners.",
     "e": "Our coach is a real class act.",
@@ -70293,7 +70293,7 @@
   },
   "t2s_tr_drama": {
    "template": "slang",
-   "hook": "Group chat exploded over nothing!",
+   "hook": "Chat exploded over nothing!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -70306,9 +70306,9 @@
    },
    "hash": "feddfd5fa9f4",
    "script": {
-    "h": "Group chat exploded over nothing!",
+    "h": "Chat exploded over nothing!",
     "k": "Drama!",
-    "m": "Fuss and arguments about small things.",
+    "m": "Fuss over small things.",
     "e": "I don't want any drama this year.",
     "c": "lexkite.com"
    }
@@ -72163,7 +72163,7 @@
   },
   "t2s_zh_classact": {
    "template": "slang",
-   "hook": "He thanked everyone, even rivals!",
+   "hook": "He thanked even rivals!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -72176,7 +72176,7 @@
    },
    "hash": "1260ab4c4e08",
    "script": {
-    "h": "He thanked everyone, even rivals!",
+    "h": "He thanked even rivals!",
     "k": "Class act!",
     "m": "A person with great manners.",
     "e": "Our coach is a real class act.",
@@ -72361,7 +72361,7 @@
   },
   "t2s_zh_drama": {
    "template": "slang",
-   "hook": "Group chat exploded over nothing!",
+   "hook": "Chat exploded over nothing!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -72374,16 +72374,16 @@
    },
    "hash": "1dd8fe346966",
    "script": {
-    "h": "Group chat exploded over nothing!",
+    "h": "Chat exploded over nothing!",
     "k": "Drama!",
-    "m": "Fuss and arguments about small things.",
+    "m": "Fuss over small things.",
     "e": "I don't want any drama this year.",
     "c": "lexkite.com"
    }
   },
   "t2s_zh_fitcheck": {
    "template": "slang",
-   "hook": "Outfit ready. Thoughts before school?",
+   "hook": "Outfit ready. Thoughts?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -72396,7 +72396,7 @@
    },
    "hash": "13ef4ac0cb8e",
    "script": {
-    "h": "Outfit ready. Thoughts before school?",
+    "h": "Outfit ready. Thoughts?",
     "k": "Fit check!",
     "m": "Showing off your outfit.",
     "e": "Quick fit check before school!",
