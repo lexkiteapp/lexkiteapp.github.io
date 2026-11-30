@@ -79,6 +79,9 @@ for (const e of all) {
   else { const u = usIpa(r[0], r[1]); if (u) { e.us = 1; const v = u === r[1] ? '' : u; if (v !== r[10]) { if (!r[10]) stats.usAdded++; r[10] = v; } } } // trùng IPA Anh → bỏ trống (giao diện tự dùng IPA Anh)
   if (r[10]) e.us = 1;
 }
+// IPA Mỹ TRÙNG IPA Anh (ô 11 để trống theo quy tắc) nhưng đã suy được từ CMUdict/quy tắc → ghi danh sách khoá cho content-score (tính là «có IPA Mỹ»)
+fs.mkdirSync(new URL('reports/', ROOT), { recursive: true });
+wr('reports/lexicon-us-same.json', JSON.stringify([...new Set(all.filter(e => e.us && !e.row[10]).map(e => key(e.row)))].sort()) + '\n');
 
 // ---- gộp nghĩa vi lệch theo từ#loại
 const split = s => s.split(/\s*[;,]\s*/).map(x => x.trim()).filter(Boolean);
