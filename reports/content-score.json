@@ -1,5 +1,5 @@
 {
- "total": 83.1,
+ "total": 83.2,
  "areas": {
   "vocab": {
    "name": "Kho từ",
@@ -493,14 +493,14 @@
   },
   "learn": {
    "name": "Dễ học – dễ nhớ",
-   "score": 91.8,
-   "coverage": 91.8,
+   "score": 91.9,
+   "coverage": 91.9,
    "pass": 100,
    "errors": 0,
    "parts": [
     {
      "k": "Ngữ pháp",
-     "have": 97.1,
+     "have": 97.4,
      "std": 100,
      "w": 25,
      "future": false
@@ -564,6 +564,304 @@
      "future": true
     }
    ]
+  },
+  "target:es": {
+   "name": "Đích es",
+   "score": 68.7,
+   "coverage": 68.7,
+   "pass": 100,
+   "errors": 0,
+   "parts": [
+    {
+     "k": "từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4)",
+     "have": 1575,
+     "std": 3000,
+     "w": 30,
+     "future": true
+    },
+    {
+     "k": "điểm ngữ pháp A1–B2",
+     "have": 165,
+     "std": 165,
+     "w": 10,
+     "future": true
+    },
+    {
+     "k": "câu điền từ (3/điểm)",
+     "have": 375,
+     "std": 495,
+     "w": 15,
+     "future": true
+    },
+    {
+     "k": "mục Can-do (15 ngôn ngữ)",
+     "have": 125,
+     "std": 150,
+     "w": 10,
+     "future": true
+    },
+    {
+     "k": "cuộc gọi AI A1→B2+",
+     "have": 24,
+     "std": 24,
+     "w": 10,
+     "future": true
+    },
+    {
+     "k": "chủ đề phát âm",
+     "have": 8,
+     "std": 8,
+     "w": 5,
+     "future": true
+    },
+    {
+     "k": "kiểm tra cấp độ trong khóa",
+     "have": 0,
+     "std": 40,
+     "w": 8,
+     "future": true
+    }
+   ]
+  },
+  "target:fr": {
+   "name": "Đích fr",
+   "score": 90.9,
+   "coverage": 90.9,
+   "pass": 100,
+   "errors": 0,
+   "parts": [
+    {
+     "k": "từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4)",
+     "have": 3063,
+     "std": 3000,
+     "w": 30,
+     "future": true
+    },
+    {
+     "k": "điểm ngữ pháp A1–B2",
+     "have": 168,
+     "std": 165,
+     "w": 10,
+     "future": true
+    },
+    {
+     "k": "câu điền từ (3/điểm)",
+     "have": 504,
+     "std": 495,
+     "w": 15,
+     "future": true
+    },
+    {
+     "k": "mục Can-do (15 ngôn ngữ)",
+     "have": 168,
+     "std": 150,
+     "w": 10,
+     "future": true
+    },
+    {
+     "k": "cuộc gọi AI A1→B2+",
+     "have": 37,
+     "std": 24,
+     "w": 10,
+     "future": true
+    },
+    {
+     "k": "chủ đề phát âm",
+     "have": 12,
+     "std": 8,
+     "w": 5,
+     "future": true
+    },
+    {
+     "k": "kiểm tra cấp độ trong khóa",
+     "have": 0,
+     "std": 40,
+     "w": 8,
+     "future": true
+    }
+   ]
+  },
+  "target:ja": {
+   "name": "Đích ja",
+   "score": 66.3,
+   "coverage": 66.3,
+   "pass": 100,
+   "errors": 0,
+   "parts": [
+    {
+     "k": "từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4)",
+     "have": 30,
+     "std": 3000,
+     "w": 30,
+     "future": true
+    },
+    {
+     "k": "điểm ngữ pháp A1–B2",
+     "have": 263,
+     "std": 165,
+     "w": 10,
+     "future": true
+    },
+    {
+     "k": "câu điền từ (3/điểm)",
+     "have": 561,
+     "std": 495,
+     "w": 15,
+     "future": true
+    },
+    {
+     "k": "mục Can-do (15 ngôn ngữ)",
+     "have": 187,
+     "std": 150,
+     "w": 10,
+     "future": true
+    },
+    {
+     "k": "cuộc gọi AI A1→B2+",
+     "have": 24,
+     "std": 24,
+     "w": 10,
+     "future": true
+    },
+    {
+     "k": "chủ đề phát âm",
+     "have": 8,
+     "std": 8,
+     "w": 5,
+     "future": true
+    },
+    {
+     "k": "kiểm tra cấp độ trong khóa",
+     "have": 40,
+     "std": 40,
+     "w": 8,
+     "future": true
+    }
+   ]
+  },
+  "target:ko": {
+   "name": "Đích ko",
+   "score": 0.3,
+   "coverage": 0.3,
+   "pass": 100,
+   "errors": 0,
+   "parts": [
+    {
+     "k": "từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4)",
+     "have": 30,
+     "std": 3000,
+     "w": 30,
+     "future": true
+    },
+    {
+     "k": "điểm ngữ pháp A1–B2",
+     "have": 0,
+     "std": 165,
+     "w": 10,
+     "future": true
+    },
+    {
+     "k": "câu điền từ (3/điểm)",
+     "have": 0,
+     "std": 495,
+     "w": 15,
+     "future": true
+    },
+    {
+     "k": "mục Can-do (15 ngôn ngữ)",
+     "have": 0,
+     "std": 150,
+     "w": 10,
+     "future": true
+    },
+    {
+     "k": "cuộc gọi AI A1→B2+",
+     "have": 0,
+     "std": 24,
+     "w": 10,
+     "future": true
+    },
+    {
+     "k": "chủ đề phát âm",
+     "have": 0,
+     "std": 8,
+     "w": 5,
+     "future": true
+    },
+    {
+     "k": "kiểm tra cấp độ trong khóa",
+     "have": 0,
+     "std": 40,
+     "w": 8,
+     "future": true
+    }
+   ]
+  },
+  "target:pt": {
+   "name": "Đích pt",
+   "score": 0.3,
+   "coverage": 0.3,
+   "pass": 100,
+   "errors": 0,
+   "parts": [
+    {
+     "k": "từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4)",
+     "have": 30,
+     "std": 3000,
+     "w": 30,
+     "future": true
+    },
+    {
+     "k": "điểm ngữ pháp A1–B2",
+     "have": 0,
+     "std": 165,
+     "w": 10,
+     "future": true
+    },
+    {
+     "k": "câu điền từ (3/điểm)",
+     "have": 0,
+     "std": 495,
+     "w": 15,
+     "future": true
+    },
+    {
+     "k": "mục Can-do (15 ngôn ngữ)",
+     "have": 0,
+     "std": 150,
+     "w": 10,
+     "future": true
+    },
+    {
+     "k": "cuộc gọi AI A1→B2+",
+     "have": 0,
+     "std": 24,
+     "w": 10,
+     "future": true
+    },
+    {
+     "k": "chủ đề phát âm",
+     "have": 0,
+     "std": 8,
+     "w": 5,
+     "future": true
+    },
+    {
+     "k": "kiểm tra cấp độ trong khóa",
+     "have": 0,
+     "std": 40,
+     "w": 8,
+     "future": true
+    }
+   ]
+  },
+  "target": {
+   "name": "Ngôn ngữ đích",
+   "score": 45.3,
+   "coverage": 0,
+   "pass": 100,
+   "errors": 0,
+   "parts": []
   }
  },
  "fails": []
