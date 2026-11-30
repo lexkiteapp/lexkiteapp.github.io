@@ -1,6 +1,6 @@
 # Rà soát Kho Drive CHỈ ĐỌC: dung lượng theo thư mục, trùng sha, bản sao dư, health pool → Job Summary. Không ghi/xóa.
 name: drive-audit
-on: { workflow_dispatch: {} }
+on: { workflow_dispatch: {}, push: { branches: [drive-audit-ci] } }
 permissions: { contents: read }
 jobs:
   audit:
