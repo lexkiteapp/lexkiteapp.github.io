@@ -1517,3 +1517,5 @@ html.ic-wait-o .material-symbols-outlined:not([data-ms]),html.ic-wait-r .materia
 .v2s-today button[class*="F59E0B"], .v2s-today-desk button[class*="F59E0B"], .v2s-path button[class*="F59E0B"] { background: var(--cta-grad) !important; color: var(--cta-ink) !important; box-shadow: var(--hi), var(--cta-shadow) !important; border: 0 !important; }
 .v2s-today button[class*="F59E0B"] *, .v2s-today-desk button[class*="F59E0B"] *, .v2s-path button[class*="F59E0B"] * { color: var(--cta-ink) !important; }
 /* /home-cta-one */
+/* path: màu chặng làm token (frame-consistency color.inline-literal – không hex lẻ trong style="") */
+:root { --stg-s1: #1E7A4C; --stg-s2: #B7472A; --stg-s3: #9A5B00; --stg-s4: #A8324F; }
