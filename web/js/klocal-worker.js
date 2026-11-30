@@ -37,12 +37,14 @@ const pump = async () => {
 self.onmessage = async ({ data: d }) => {
   if (d.type === 'load') {
     hosts = d.hosts || []; sha = d.sha || {};
+    // WebGPU (22/11 → 30/11): fp16 (163 MB) chạy RTF ≈ 0,22 trên Apple GPU; q8 trên WebGPU lỗi tiếng nên KHÔNG dùng. Không có WebGPU/lỗi → wasm q8 như cũ.
+    const gpu = d.device === 'webgpu';
     const t0 = performance.now();
     try {
       const { KokoroTTS } = await import(LIB);
-      tts = await KokoroTTS.from_pretrained('onnx-community/Kokoro-82M-v1.0-ONNX', { dtype: 'q8', device: 'wasm',
+      tts = await KokoroTTS.from_pretrained('onnx-community/Kokoro-82M-v1.0-ONNX', { dtype: gpu ? 'fp16' : 'q8', device: gpu ? 'webgpu' : 'wasm',
         progress_callback: p => { if (p && p.status === 'progress' && /onnx/.test(p.file || '')) self.postMessage({ type: 'progress', pct: Math.round(p.progress || 0) }); } });
-      self.postMessage({ type: 'loaded', ms: Math.round(performance.now() - t0) });
+      self.postMessage({ type: 'loaded', ms: Math.round(performance.now() - t0), device: gpu ? 'webgpu' : 'wasm' });
       pump();
     } catch (e) { self.postMessage({ type: 'fail', error: String((e && e.message) || e) }); }
   } else if (d.type === 'gen') { queue.push(d); pump(); }
