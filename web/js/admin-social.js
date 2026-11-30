@@ -13,6 +13,7 @@
 (function () {
   const GC = 'https://grabcast.click/scheduler.html', GC_ACC = GC + '#accounts', GC_KEY = 'https://grabcast.click/account.html#api', WS = '4';
   const EN = {
+    'Không tải được dữ liệu': 'Could not load data',
     'Autopilot & kênh': 'Autopilot & channels', 'Soạn bài': 'Compose', 'Duyệt bài': 'Approvals', 'Lịch': 'Calendar', 'Bài đăng': 'Posts', 'Sức khỏe kênh': 'Account health', 'Phân tích': 'Analytics', 'Kênh & Drive': 'Channels & Drives', 'Tải lại': 'Reload',
         'Kết nối kênh/Drive trên GrabCast ↗': 'Connect channels/Drive on GrabCast ↗', '🔄 Tải lại': '🔄 Reload', 'Đang tải…': 'Loading…',
     'Mục Video & Social': 'Video & Social sections',
