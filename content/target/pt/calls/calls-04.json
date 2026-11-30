@@ -1,0 +1,494 @@
+[
+ {
+  "id": "pt-atendimento",
+  "em": "📞",
+  "lv": "B2",
+  "kind": "role",
+  "who": "carlos",
+  "title": "Resolvendo um problema com o atendimento",
+  "tr": "Solving a problem with customer service",
+  "role": "a customer service agent",
+  "words": [
+   "pedido",
+   "entrega",
+   "reembolso",
+   "troca",
+   "defeito",
+   "protocolo",
+   "reclamação",
+   "prazo"
+  ],
+  "phrases": [
+   [
+    "Meu pedido ainda não chegou.",
+    "My order has not arrived yet."
+   ],
+   [
+    "Gostaria de pedir o reembolso.",
+    "I would like to request a refund."
+   ],
+   [
+    "Pode me passar o número do protocolo?",
+    "Can you give me the case number?"
+   ]
+  ],
+  "start": "n1",
+  "nodes": {
+   "n1": {
+    "m": "Central de atendimento, em que posso ajudar?",
+    "o": [
+     "Meu pedido ainda não chegou, e o prazo já venceu.",
+     "Recebi um produto com defeito e queria a troca.",
+     "Gostaria de acompanhar o meu pedido."
+    ],
+    "min": 3,
+    "kw": [
+     "pedido",
+     "prazo",
+     "defeito"
+    ],
+    "br": [
+     [
+      "ajudar",
+      "Entendo, vou verificar."
+     ]
+    ],
+    "re": "Entendo, vou verificar.",
+    "next": "n2"
+   },
+   "n2": {
+    "m": "Pode me informar o número do pedido?",
+    "o": [
+     "O número está no e-mail de confirmação.",
+     "Um momento, vou procurar o número.",
+     "Posso enviar a nota fiscal por mensagem?"
+    ],
+    "min": 3,
+    "kw": [
+     "número",
+     "nota"
+    ],
+    "br": [
+     [
+      "número",
+      "Obrigado."
+     ]
+    ],
+    "re": "Obrigado.",
+    "next": "n3"
+   },
+   "n3": {
+    "m": "Verifiquei: houve atraso na entrega. Peço desculpas.",
+    "o": [
+     "Gostaria de saber uma nova data de entrega.",
+     "Nesse caso, prefiro o reembolso.",
+     "Poderiam fazer a troca por outro produto?"
+    ],
+    "min": 3,
+    "kw": [
+     "reembolso",
+     "troca"
+    ],
+    "br": [
+     [
+      "desculpas",
+      "Vou encaminhar o seu caso."
+     ]
+    ],
+    "re": "Vou encaminhar o seu caso.",
+    "next": "n4"
+   },
+   "n4": {
+    "m": "O reembolso será feito em até cinco dias úteis. Está de acordo?",
+    "o": [
+     "Sim, está de acordo.",
+     "Pode me enviar o número do protocolo?",
+     "Por favor, avisem por e-mail quando for concluído."
+    ],
+    "min": 3,
+    "kw": [
+     "protocolo",
+     "e-mail"
+    ],
+    "br": [
+     [
+      "reembolso",
+      "Perfeito."
+     ]
+    ],
+    "re": "Perfeito.",
+    "next": "end"
+   }
+  },
+  "end": "Agradecemos o contato. Tenha um bom dia!"
+ },
+ {
+  "id": "pt-estudar-fora",
+  "em": "🎓",
+  "lv": "B2",
+  "kind": "chat",
+  "who": "ama",
+  "title": "Debatendo o intercâmbio",
+  "tr": "Debating studying abroad",
+  "role": "a debate partner",
+  "words": [
+   "intercâmbio",
+   "vantagem",
+   "custo",
+   "idioma",
+   "cultura",
+   "independência",
+   "saudade",
+   "oportunidade"
+  ],
+  "phrases": [
+   [
+    "Estudar fora amplia a visão de mundo.",
+    "Studying abroad broadens your worldview."
+   ],
+   [
+    "O custo pode pesar bastante.",
+    "The cost can be heavy."
+   ],
+   [
+    "Aprende-se o idioma mais rápido.",
+    "You learn the language faster."
+   ]
+  ],
+  "start": "n1",
+  "nodes": {
+   "n1": {
+    "m": "Você acha que vale a pena fazer um intercâmbio?",
+    "o": [
+     "Acho que sim, é uma grande oportunidade.",
+     "Depende do custo, que costuma ser alto.",
+     "Se houver bolsa, com certeza vale."
+    ],
+    "min": 3,
+    "kw": [
+     "vale",
+     "oportunidade"
+    ],
+    "br": [
+     [
+      "intercâmbio",
+      "Interessante."
+     ]
+    ],
+    "re": "Interessante.",
+    "next": "n2"
+   },
+   "n2": {
+    "m": "Qual é a maior vantagem, na sua opinião?",
+    "o": [
+     "Conhecer outra cultura de perto.",
+     "Aprender o idioma mais rapidamente.",
+     "Ganhar mais independência e maturidade."
+    ],
+    "min": 3,
+    "kw": [
+     "cultura",
+     "idioma"
+    ],
+    "br": [
+     [
+      "vantagem",
+      "Concordo."
+     ]
+    ],
+    "re": "Concordo.",
+    "next": "n3"
+   },
+   "n3": {
+    "m": "E quais são as desvantagens?",
+    "o": [
+     "A saudade da família pode pesar.",
+     "Os custos de moradia e estudo são altos.",
+     "A adaptação inicial costuma ser difícil."
+    ],
+    "min": 3,
+    "kw": [
+     "saudade",
+     "custos"
+    ],
+    "br": [
+     [
+      "desvantagem",
+      "É verdade."
+     ]
+    ],
+    "re": "É verdade.",
+    "next": "n4"
+   },
+   "n4": {
+    "m": "No fim das contas, você iria ou não?",
+    "o": [
+     "Se estivesse preparado, eu iria sem dúvida.",
+     "Talvez eu esperasse mais um pouco.",
+     "Depende da oportunidade que surgisse."
+    ],
+    "min": 3,
+    "kw": [
+     "iria",
+     "preparado"
+    ],
+    "br": [
+     [
+      "contas",
+      "Faz sentido."
+     ]
+    ],
+    "re": "Faz sentido.",
+    "next": "end"
+   }
+  },
+  "end": "Foi um debate muito bom!"
+ },
+ {
+  "id": "pt-apresentacao-projeto",
+  "em": "📊",
+  "lv": "C1",
+  "kind": "role",
+  "who": "carlos",
+  "title": "Apresentando um projeto",
+  "tr": "Presenting a project",
+  "role": "a department head",
+  "words": [
+   "projeto",
+   "objetivo",
+   "resultado",
+   "análise",
+   "proposta",
+   "impacto",
+   "cronograma",
+   "orçamento"
+  ],
+  "phrases": [
+   [
+    "O objetivo do projeto é aumentar a eficiência.",
+    "The goal of the project is to increase efficiency."
+   ],
+   [
+    "Os resultados foram expressivos.",
+    "The results were significant."
+   ],
+   [
+    "Fico à disposição para perguntas.",
+    "I'm available for questions."
+   ]
+  ],
+  "start": "n1",
+  "nodes": {
+   "n1": {
+    "m": "Pode começar a apresentação, por favor.",
+    "o": [
+     "Bom dia a todos. Hoje apresentarei os objetivos e os resultados do projeto.",
+     "Agradeço a presença de todos. Começarei contextualizando o cenário.",
+     "Antes de tudo, gostaria de explicar a motivação do projeto."
+    ],
+    "min": 3,
+    "kw": [
+     "objetivos",
+     "projeto"
+    ],
+    "br": [
+     [
+      "começar",
+      "Pois não, pode seguir."
+     ]
+    ],
+    "re": "Pois não, pode seguir.",
+    "next": "n2"
+   },
+   "n2": {
+    "m": "Qual foi o principal resultado alcançado?",
+    "o": [
+     "Reduzimos em trinta por cento o tempo de processamento.",
+     "Houve um aumento significativo na satisfação dos clientes.",
+     "Conseguimos diminuir os custos sem perder qualidade."
+    ],
+    "min": 3,
+    "kw": [
+     "reduzimos",
+     "satisfação"
+    ],
+    "br": [
+     [
+      "resultado",
+      "Muito expressivo."
+     ]
+    ],
+    "re": "Muito expressivo.",
+    "next": "n3"
+   },
+   "n3": {
+    "m": "Houve alguma dificuldade durante a execução?",
+    "o": [
+     "No início, a integração entre as áreas foi um obstáculo.",
+     "O cronograma precisou ser ajustado em algumas etapas.",
+     "Resolvemos tudo com reuniões periódicas de alinhamento."
+    ],
+    "min": 3,
+    "kw": [
+     "integração",
+     "cronograma"
+    ],
+    "br": [
+     [
+      "dificuldade",
+      "Compreendo."
+     ]
+    ],
+    "re": "Compreendo.",
+    "next": "n4"
+   },
+   "n4": {
+    "m": "Que recomendações o senhor faria daqui para a frente?",
+    "o": [
+     "Sugiro estender o modelo para as demais unidades.",
+     "Recomendo revisar os indicadores trimestralmente.",
+     "Fico à disposição para esclarecer qualquer dúvida."
+    ],
+    "min": 3,
+    "kw": [
+     "sugiro",
+     "indicadores"
+    ],
+    "br": [
+     [
+      "recomenda",
+      "Excelente proposta."
+     ]
+    ],
+    "re": "Excelente proposta.",
+    "next": "end"
+   }
+  },
+  "end": "Agradeço a atenção de todos. Foi uma ótima apresentação."
+ },
+ {
+  "id": "pt-problema-social",
+  "em": "🏙️",
+  "lv": "C1",
+  "kind": "chat",
+  "who": "ama",
+  "title": "Debatendo um problema social",
+  "tr": "Discussing a social issue",
+  "role": "a thoughtful friend",
+  "words": [
+   "desigualdade",
+   "educação",
+   "emprego",
+   "moradia",
+   "políticas públicas",
+   "juventude",
+   "saúde",
+   "futuro"
+  ],
+  "phrases": [
+   [
+    "A desigualdade é um desafio central.",
+    "Inequality is a central challenge."
+   ],
+   [
+    "Faltam políticas de longo prazo.",
+    "Long-term policies are lacking."
+   ],
+   [
+    "A educação é a base da mudança.",
+    "Education is the basis of change."
+   ]
+  ],
+  "start": "n1",
+  "nodes": {
+   "n1": {
+    "m": "A desigualdade social é, para muitos, o maior desafio do país. Como você enxerga isso?",
+    "o": [
+     "Acredito que ela afeta todas as áreas da sociedade.",
+     "Penso que o problema é estrutural e antigo.",
+     "É um tema que exige ações concretas e contínuas."
+    ],
+    "min": 3,
+    "kw": [
+     "desigualdade",
+     "estrutural"
+    ],
+    "br": [
+     [
+      "desigualdade",
+      "Também penso assim."
+     ]
+    ],
+    "re": "Também penso assim.",
+    "next": "n2"
+   },
+   "n2": {
+    "m": "Quais seriam as causas principais?",
+    "o": [
+     "A falta de acesso à educação de qualidade.",
+     "A concentração de renda e as oportunidades desiguais.",
+     "A ausência de políticas públicas eficazes."
+    ],
+    "min": 3,
+    "kw": [
+     "educação",
+     "renda",
+     "políticas"
+    ],
+    "br": [
+     [
+      "causas",
+      "Concordo."
+     ]
+    ],
+    "re": "Concordo.",
+    "next": "n3"
+   },
+   "n3": {
+    "m": "Que medidas o governo deveria adotar?",
+    "o": [
+     "Investir em educação e na formação profissional.",
+     "Ampliar programas de moradia e saúde.",
+     "Criar políticas de longo prazo, e não só medidas pontuais."
+    ],
+    "min": 3,
+    "kw": [
+     "educação",
+     "moradia",
+     "longo prazo"
+    ],
+    "br": [
+     [
+      "governo",
+      "Faz muito sentido."
+     ]
+    ],
+    "re": "Faz muito sentido.",
+    "next": "n4"
+   },
+   "n4": {
+    "m": "E o que cada pessoa pode fazer?",
+    "o": [
+     "Apoiar iniciativas locais e participar da vida comunitária.",
+     "Votar com consciência e cobrar resultados.",
+     "Buscar entender as realidades diferentes da nossa."
+    ],
+    "min": 3,
+    "kw": [
+     "votar",
+     "comunidade",
+     "entender"
+    ],
+    "br": [
+     [
+      "pessoa",
+      "Concordo plenamente."
+     ]
+    ],
+    "re": "Concordo plenamente.",
+    "next": "end"
+   }
+  },
+  "end": "Foi uma conversa de alto nível. Obrigada!"
+ }
+]

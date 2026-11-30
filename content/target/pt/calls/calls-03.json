@@ -1,0 +1,861 @@
+[
+ {
+  "id": "pt-conserto",
+  "em": "🔧",
+  "lv": "B1",
+  "kind": "role",
+  "who": "carlos",
+  "title": "Pedindo um conserto",
+  "tr": "Requesting a repair",
+  "role": "a landlord",
+  "words": [
+   "vazamento",
+   "chuveiro",
+   "conserto",
+   "quebrado",
+   "técnico",
+   "urgente",
+   "aluguel",
+   "apartamento"
+  ],
+  "phrases": [
+   [
+    "O chuveiro está quebrado.",
+    "The shower is broken."
+   ],
+   [
+    "Quando o técnico pode vir?",
+    "When can the technician come?"
+   ],
+   [
+    "É um problema urgente.",
+    "It's an urgent problem."
+   ]
+  ],
+  "start": "n1",
+  "nodes": {
+   "n1": {
+    "m": "Alô? Em que posso ajudar?",
+    "o": [
+     "O chuveiro do apartamento está quebrado.",
+     "Tem um vazamento na cozinha.",
+     "A luz da sala parou de funcionar."
+    ],
+    "min": 3,
+    "kw": [
+     "chuveiro",
+     "vazamento"
+    ],
+    "br": [
+     [
+      "ajudar",
+      "Poxa, que chato."
+     ]
+    ],
+    "re": "Poxa, que chato.",
+    "next": "n2"
+   },
+   "n2": {
+    "m": "Desde quando está assim?",
+    "o": [
+     "Desde ontem à noite.",
+     "Há três dias.",
+     "Percebi hoje de manhã."
+    ],
+    "min": 3,
+    "kw": [
+     "desde",
+     "dias"
+    ],
+    "br": [
+     [
+      "quando",
+      "Entendi."
+     ]
+    ],
+    "re": "Entendi.",
+    "next": "n3"
+   },
+   "n3": {
+    "m": "Posso mandar um técnico amanhã à tarde. Você estará em casa?",
+    "o": [
+     "Estarei, sim. Pode mandar.",
+     "Prefiro de manhã, se for possível.",
+     "É urgente, pode ser hoje?"
+    ],
+    "min": 3,
+    "kw": [
+     "amanhã",
+     "urgente"
+    ],
+    "br": [
+     [
+      "técnico",
+      "Vou ver o que consigo."
+     ]
+    ],
+    "re": "Vou ver o que consigo.",
+    "next": "n4"
+   },
+   "n4": {
+    "m": "Certo, o conserto será por minha conta.",
+    "o": [
+     "Muito obrigado pela atenção.",
+     "Perfeito, então eu aguardo.",
+     "Agradeço a ajuda."
+    ],
+    "min": 3,
+    "kw": [
+     "obrigado",
+     "aguardo"
+    ],
+    "br": [
+     [
+      "conserto",
+      "De nada!"
+     ]
+    ],
+    "re": "De nada!",
+    "next": "end"
+   }
+  },
+  "end": "Obrigado por avisar! Vamos resolver."
+ },
+ {
+  "id": "pt-redes-sociais",
+  "em": "📱",
+  "lv": "B1",
+  "kind": "chat",
+  "who": "ama",
+  "title": "Opiniões sobre redes sociais",
+  "tr": "Opinions about social media",
+  "role": "a debate partner",
+  "words": [
+   "redes sociais",
+   "tempo",
+   "vantagem",
+   "desvantagem",
+   "informação",
+   "vício",
+   "privacidade",
+   "amigos"
+  ],
+  "phrases": [
+   [
+    "Acho que as redes têm vantagens.",
+    "I think social media has advantages."
+   ],
+   [
+    "Passo muito tempo online.",
+    "I spend a lot of time online."
+   ],
+   [
+    "Preciso usar com moderação.",
+    "I need to use them in moderation."
+   ]
+  ],
+  "start": "n1",
+  "nodes": {
+   "n1": {
+    "m": "Você usa muito as redes sociais?",
+    "o": [
+     "Uso todos os dias, mais ou menos duas horas.",
+     "Uso pouco, só para falar com amigos.",
+     "Uso bastante para trabalho."
+    ],
+    "min": 3,
+    "kw": [
+     "uso",
+     "horas"
+    ],
+    "br": [
+     [
+      "usa",
+      "Entendo."
+     ]
+    ],
+    "re": "Entendo.",
+    "next": "n2"
+   },
+   "n2": {
+    "m": "Quais são as vantagens, na sua opinião?",
+    "o": [
+     "Acho que dá para falar com pessoas distantes.",
+     "É uma forma rápida de se informar.",
+     "Também ajuda a conhecer gente nova."
+    ],
+    "min": 3,
+    "kw": [
+     "acho",
+     "pessoas"
+    ],
+    "br": [
+     [
+      "vantagem",
+      "Concordo."
+     ]
+    ],
+    "re": "Concordo.",
+    "next": "n3"
+   },
+   "n3": {
+    "m": "E as desvantagens?",
+    "o": [
+     "Perde-se muito tempo sem perceber.",
+     "Há muita informação falsa.",
+     "A privacidade fica em risco."
+    ],
+    "min": 3,
+    "kw": [
+     "tempo",
+     "falsa",
+     "privacidade"
+    ],
+    "br": [
+     [
+      "desvantagem",
+      "É verdade."
+     ]
+    ],
+    "re": "É verdade.",
+    "next": "n4"
+   },
+   "n4": {
+    "m": "Como você tenta usar de forma equilibrada?",
+    "o": [
+     "Defino um limite de horas por dia.",
+     "Desativo as notificações à noite.",
+     "Só entro quando realmente preciso."
+    ],
+    "min": 3,
+    "kw": [
+     "limite",
+     "notificações"
+    ],
+    "br": [
+     [
+      "equilibr",
+      "Boa estratégia!"
+     ]
+    ],
+    "re": "Boa estratégia!",
+    "next": "end"
+   }
+  },
+  "end": "Gostei da nossa conversa!"
+ },
+ {
+  "id": "pt-recado",
+  "em": "💬",
+  "lv": "B1",
+  "kind": "chat",
+  "who": "carlos",
+  "title": "Passando um recado",
+  "tr": "Passing on a message",
+  "role": "a colleague",
+  "words": [
+   "recado",
+   "avisar",
+   "atrasar",
+   "reunião",
+   "cancelar",
+   "disse que",
+   "pediu",
+   "ligar"
+  ],
+  "phrases": [
+   [
+    "Ele disse que vai se atrasar.",
+    "He said he would be late."
+   ],
+   [
+    "Ela pediu para você ligar.",
+    "She asked you to call."
+   ],
+   [
+    "A reunião foi cancelada.",
+    "The meeting was cancelled."
+   ]
+  ],
+  "start": "n1",
+  "nodes": {
+   "n1": {
+    "m": "O João ligou agora há pouco. O que ele disse?",
+    "o": [
+     "Ele disse que vai se atrasar.",
+     "Ele disse que não vem hoje.",
+     "Ele falou que está muito ocupado."
+    ],
+    "min": 3,
+    "kw": [
+     "disse",
+     "falou"
+    ],
+    "br": [
+     [
+      "disse",
+      "Ah, entendi."
+     ]
+    ],
+    "re": "Ah, entendi.",
+    "next": "n2"
+   },
+   "n2": {
+    "m": "E sobre a reunião, ele falou alguma coisa?",
+    "o": [
+     "Ele sugeriu que a gente adie para amanhã.",
+     "Ele disse que vai cancelar a reunião.",
+     "Ele perguntou se podemos mudar o horário."
+    ],
+    "min": 3,
+    "kw": [
+     "reunião",
+     "adie"
+    ],
+    "br": [
+     [
+      "reunião",
+      "Certo."
+     ]
+    ],
+    "re": "Certo.",
+    "next": "n3"
+   },
+   "n3": {
+    "m": "Ele pediu mais alguma coisa para mim?",
+    "o": [
+     "Ele pediu que você ligue de volta.",
+     "Pediu para você conferir o e-mail.",
+     "Não, não pediu nada."
+    ],
+    "min": 3,
+    "kw": [
+     "pediu",
+     "ligue"
+    ],
+    "br": [
+     [
+      "pediu",
+      "Vou fazer isso."
+     ]
+    ],
+    "re": "Vou fazer isso.",
+    "next": "n4"
+   },
+   "n4": {
+    "m": "Onde ele disse que estava?",
+    "o": [
+     "Disse que estava no escritório.",
+     "Falou que estava em casa trabalhando.",
+     "Disse que estava a caminho."
+    ],
+    "min": 3,
+    "kw": [
+     "estava",
+     "disse"
+    ],
+    "br": [
+     [
+      "onde",
+      "Obrigado!"
+     ]
+    ],
+    "re": "Obrigado!",
+    "next": "end"
+   }
+  },
+  "end": "Obrigado por avisar!"
+ },
+ {
+  "id": "pt-planejar-viagem",
+  "em": "🗺️",
+  "lv": "B1",
+  "kind": "chat",
+  "who": "ama",
+  "title": "Planejando uma viagem",
+  "tr": "Planning a trip",
+  "role": "a travel partner",
+  "words": [
+   "roteiro",
+   "hotel",
+   "passagem",
+   "orçamento",
+   "diária",
+   "passeio",
+   "reservar",
+   "datas"
+  ],
+  "phrases": [
+   [
+    "Precisamos reservar o hotel.",
+    "We need to book the hotel."
+   ],
+   [
+    "O orçamento é de cinco mil reais.",
+    "The budget is five thousand reais."
+   ],
+   [
+    "Vamos montar o roteiro.",
+    "Let's build the itinerary."
+   ]
+  ],
+  "start": "n1",
+  "nodes": {
+   "n1": {
+    "m": "Para onde vamos viajar nas férias?",
+    "o": [
+     "Eu queria conhecer Salvador.",
+     "Gostaria de ir a Florianópolis.",
+     "Que tal o Rio de Janeiro?"
+    ],
+    "min": 3,
+    "kw": [
+     "conhecer",
+     "gostaria"
+    ],
+    "br": [
+     [
+      "onde",
+      "Boa ideia!"
+     ]
+    ],
+    "re": "Boa ideia!",
+    "next": "n2"
+   },
+   "n2": {
+    "m": "Quantos dias a gente fica por lá?",
+    "o": [
+     "Acho que uma semana é suficiente.",
+     "Cinco dias já seria ótimo.",
+     "Podemos ficar dez dias, se der."
+    ],
+    "min": 3,
+    "kw": [
+     "dias",
+     "semana"
+    ],
+    "br": [
+     [
+      "dias",
+      "Combinado."
+     ]
+    ],
+    "re": "Combinado.",
+    "next": "n3"
+   },
+   "n3": {
+    "m": "E o hotel, como a gente faz?",
+    "o": [
+     "Vamos reservar o quanto antes.",
+     "Prefiro um hotel perto da praia.",
+     "Podemos procurar um mais barato."
+    ],
+    "min": 3,
+    "kw": [
+     "reservar",
+     "hotel"
+    ],
+    "br": [
+     [
+      "hotel",
+      "Vou pesquisar."
+     ]
+    ],
+    "re": "Vou pesquisar.",
+    "next": "n4"
+   },
+   "n4": {
+    "m": "Qual é o nosso orçamento?",
+    "o": [
+     "Uns cinco mil reais no total.",
+     "Quero gastar o menos possível.",
+     "Se possível, não passar de quatro mil."
+    ],
+    "min": 3,
+    "kw": [
+     "orçamento",
+     "mil"
+    ],
+    "br": [
+     [
+      "orçamento",
+      "Dá para fazer."
+     ]
+    ],
+    "re": "Dá para fazer.",
+    "next": "end"
+   }
+  },
+  "end": "Vai ser uma viagem incrível!"
+ },
+ {
+  "id": "pt-aluguel",
+  "em": "🏠",
+  "lv": "B2",
+  "kind": "role",
+  "who": "carlos",
+  "title": "Negociando o aluguel",
+  "tr": "Negotiating the rent",
+  "role": "a landlord",
+  "words": [
+   "aluguel",
+   "caução",
+   "contrato",
+   "condomínio",
+   "reajuste",
+   "desconto",
+   "mudança",
+   "vistoria"
+  ],
+  "phrases": [
+   [
+    "O aluguel está um pouco alto.",
+    "The rent is a bit high."
+   ],
+   [
+    "O condomínio está incluso?",
+    "Is the condo fee included?"
+   ],
+   [
+    "Se eu assinar por dois anos, há desconto?",
+    "If I sign for two years, is there a discount?"
+   ]
+  ],
+  "start": "n1",
+  "nodes": {
+   "n1": {
+    "m": "O aluguel é de dois mil reais, e o condomínio é à parte.",
+    "o": [
+     "Esse valor está um pouco acima do que eu esperava.",
+     "O condomínio já está incluso no valor?",
+     "Gostaria de visitar o apartamento primeiro."
+    ],
+    "min": 3,
+    "kw": [
+     "aluguel",
+     "condomínio"
+    ],
+    "br": [
+     [
+      "aluguel",
+      "Entendo, mas o imóvel é muito bem localizado."
+     ]
+    ],
+    "re": "Entendo, mas o imóvel é muito bem localizado.",
+    "next": "n2"
+   },
+   "n2": {
+    "m": "O condomínio custa trezentos reais por mês.",
+    "o": [
+     "Se eu assinar por dois anos, é possível um desconto?",
+     "Poderíamos baixar a caução, então?",
+     "O que está incluso no condomínio?"
+    ],
+    "min": 3,
+    "kw": [
+     "desconto",
+     "caução"
+    ],
+    "br": [
+     [
+      "condomínio",
+      "Posso considerar isso."
+     ]
+    ],
+    "re": "Posso considerar isso.",
+    "next": "n3"
+   },
+   "n3": {
+    "m": "Posso reduzir o aluguel para mil e oitocentos se você ficar dois anos.",
+    "o": [
+     "Nessas condições, estou de acordo.",
+     "O senhor se responsabiliza pelos reparos?",
+     "Qual é o prazo do contrato?"
+    ],
+    "min": 3,
+    "kw": [
+     "condições",
+     "reparos",
+     "contrato"
+    ],
+    "br": [
+     [
+      "reduzir",
+      "Combinado."
+     ]
+    ],
+    "re": "Combinado.",
+    "next": "n4"
+   },
+   "n4": {
+    "m": "Quando você pode assinar o contrato?",
+    "o": [
+     "Posso assinar amanhã pela manhã.",
+     "Preferiria esta semana, se possível.",
+     "Assim que a vistoria estiver concluída."
+    ],
+    "min": 3,
+    "kw": [
+     "assinar",
+     "vistoria"
+    ],
+    "br": [
+     [
+      "contrato",
+      "Ótimo, até lá."
+     ]
+    ],
+    "re": "Ótimo, até lá.",
+    "next": "end"
+   }
+  },
+  "end": "Combinado. Fechamos o contrato amanhã."
+ },
+ {
+  "id": "pt-meio-ambiente",
+  "em": "🌏",
+  "lv": "B2",
+  "kind": "chat",
+  "who": "ama",
+  "title": "Conversando sobre o meio ambiente",
+  "tr": "Discussing the environment",
+  "role": "a discussion partner",
+  "words": [
+   "lixo",
+   "plástico",
+   "reciclagem",
+   "clima",
+   "energia",
+   "desmatamento",
+   "poluição",
+   "consumo"
+  ],
+  "phrases": [
+   [
+    "Procuro reduzir o uso de plástico.",
+    "I try to reduce plastic use."
+   ],
+   [
+    "A reciclagem é fundamental.",
+    "Recycling is essential."
+   ],
+   [
+    "O governo precisa agir.",
+    "The government must act."
+   ]
+  ],
+  "start": "n1",
+  "nodes": {
+   "n1": {
+    "m": "Você acha que o problema ambiental é realmente tão grave?",
+    "o": [
+     "Acho que sim, as mudanças climáticas já são visíveis.",
+     "Sem dúvida, e precisamos agir o quanto antes.",
+     "Penso que sim, mas falta informação para muita gente."
+    ],
+    "min": 3,
+    "kw": [
+     "grave",
+     "clima"
+    ],
+    "br": [
+     [
+      "ambiental",
+      "Concordo."
+     ]
+    ],
+    "re": "Concordo.",
+    "next": "n2"
+   },
+   "n2": {
+    "m": "O que você faz no dia a dia para ajudar?",
+    "o": [
+     "Levo uma sacola reutilizável ao mercado.",
+     "Separo o lixo para a reciclagem.",
+     "Evito usar o carro quando posso."
+    ],
+    "min": 3,
+    "kw": [
+     "sacola",
+     "reciclagem",
+     "carro"
+    ],
+    "br": [
+     [
+      "dia a dia",
+      "Ótima atitude."
+     ]
+    ],
+    "re": "Ótima atitude.",
+    "next": "n3"
+   },
+   "n3": {
+    "m": "E o papel do governo e das empresas?",
+    "o": [
+     "O governo deveria criar leis mais rígidas.",
+     "As empresas poderiam reduzir embalagens plásticas.",
+     "É preciso investir mais em energia renovável."
+    ],
+    "min": 3,
+    "kw": [
+     "governo",
+     "empresas",
+     "energia"
+    ],
+    "br": [
+     [
+      "governo",
+      "Faz sentido."
+     ]
+    ],
+    "re": "Faz sentido.",
+    "next": "n4"
+   },
+   "n4": {
+    "m": "O que você acha que mais ajudaria?",
+    "o": [
+     "Mudar os hábitos de consumo seria essencial.",
+     "A educação ambiental nas escolas ajudaria muito.",
+     "Se todos fizessem a sua parte, já seria um grande passo."
+    ],
+    "min": 3,
+    "kw": [
+     "hábitos",
+     "educação",
+     "parte"
+    ],
+    "br": [
+     [
+      "ajud",
+      "Concordo plenamente."
+     ]
+    ],
+    "re": "Concordo plenamente.",
+    "next": "end"
+   }
+  },
+  "end": "Gostei muito da nossa conversa!"
+ },
+ {
+  "id": "pt-feedback",
+  "em": "📋",
+  "lv": "B2",
+  "kind": "role",
+  "who": "ama",
+  "title": "Feedback no trabalho",
+  "tr": "Feedback at work",
+  "role": "a manager",
+  "words": [
+   "relatório",
+   "prazo",
+   "melhorar",
+   "elogio",
+   "equipe",
+   "meta",
+   "desafio",
+   "apoio"
+  ],
+  "phrases": [
+   [
+    "Agradeço pelo feedback.",
+    "I appreciate the feedback."
+   ],
+   [
+    "Vou melhorar esse ponto.",
+    "I'll improve that point."
+   ],
+   [
+    "Posso contar com seu apoio?",
+    "Can I count on your support?"
+   ]
+  ],
+  "start": "n1",
+  "nodes": {
+   "n1": {
+    "m": "De modo geral, o seu relatório está bom, mas há pontos a melhorar.",
+    "o": [
+     "Agradeço o feedback. Quais pontos o senhor sugere?",
+     "Pode me dar exemplos concretos, por favor?",
+     "Quero entender o que posso ajustar."
+    ],
+    "min": 3,
+    "kw": [
+     "feedback",
+     "pontos"
+    ],
+    "br": [
+     [
+      "relatório",
+      "Claro."
+     ]
+    ],
+    "re": "Claro.",
+    "next": "n2"
+   },
+   "n2": {
+    "m": "A análise dos dados foi superficial e a conclusão ficou pouco clara.",
+    "o": [
+     "Vou aprofundar a análise e revisar a conclusão.",
+     "Poderia indicar algum material de referência?",
+     "Entregarei a versão revisada até sexta-feira."
+    ],
+    "min": 3,
+    "kw": [
+     "análise",
+     "conclusão"
+    ],
+    "br": [
+     [
+      "análise",
+      "Perfeito."
+     ]
+    ],
+    "re": "Perfeito.",
+    "next": "n3"
+   },
+   "n3": {
+    "m": "Por que o prazo atrasou?",
+    "o": [
+     "A coleta de dados levou mais tempo do que eu previa.",
+     "Tive outras demandas simultâneas e não ajustei o cronograma.",
+     "No futuro, vou comunicar os riscos com antecedência."
+    ],
+    "min": 3,
+    "kw": [
+     "prazo",
+     "cronograma"
+    ],
+    "br": [
+     [
+      "prazo",
+      "Entendo."
+     ]
+    ],
+    "re": "Entendo.",
+    "next": "n4"
+   },
+   "n4": {
+    "m": "Quais são as suas metas daqui para a frente?",
+    "o": [
+     "Quero aprimorar a comunicação com a equipe.",
+     "Pretendo entregar os próximos projetos dentro do prazo.",
+     "Se precisar de apoio, vou pedir antecipadamente."
+    ],
+    "min": 3,
+    "kw": [
+     "metas",
+     "equipe"
+    ],
+    "br": [
+     [
+      "metas",
+      "Conto com isso."
+     ]
+    ],
+    "re": "Conto com isso.",
+    "next": "end"
+   }
+  },
+  "end": "Obrigada pela conversa. Conto com você."
+ }
+]

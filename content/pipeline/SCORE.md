@@ -6,7 +6,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 
 | Mảng | Điểm | Sàn | Độ phủ | Qua cổng | Lỗi |
 |---|---|---|---|---|---|
-| Kho từ | **60.1** | 59.9 | 60.1% | 100% | 0 |
+| Kho từ | **60.1** | 60.1 | 60.1% | 100% | 0 |
 | Ngữ pháp | **72.8** | 72.8 | 72.8% | 100% | 0 |
 | Giao tiếp | **89.7** | 89.7 | 89.7% | 100% | 0 |
 | 4 kỹ năng | **97.6** | 97.6 | 97.6% | 100% | 0 |
@@ -15,12 +15,12 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 | Khung Can-do | **82.6** | 82.6 | 82.6% | 100% | 0 |
 | Dễ học – dễ nhớ | **91.8** | 91.8 | 91.8% | 100% | 0 |
 | i18n | **83.1** | 83.1 | 83.1% | 100% | 0 |
-| Đích es | **68.7** | – | 68.7% | 100% | 0 |
-| Đích fr | **90.9** | – | 90.9% | 100% | 0 |
-| Đích ja | **28.8** | – | 28.8% | 100% | 0 |
-| Đích ko | **0.3** | – | 0.3% | 100% | 0 |
-| Đích pt | **0.3** | – | 0.3% | 100% | 0 |
-| Ngôn ngữ đích | **37.8** | – | 0% | 100% | 0 |
+| Đích es | **68.7** | 68.7 | 68.7% | 100% | 0 |
+| Đích fr | **90.9** | 90.9 | 90.9% | 100% | 0 |
+| Đích ja | **28.8** | 28.8 | 28.8% | 100% | 0 |
+| Đích ko | **66.3** | 0.3 | 66.3% | 100% | 0 |
+| Đích pt | **66.3** | 0.3 | 66.3% | 100% | 0 |
+| Ngôn ngữ đích | **64.2** | 37.8 | 0% | 100% | 0 |
 
 ## Kho từ
 
@@ -177,24 +177,24 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 | Thành phần | Có / chuẩn | % | Trọng số |
 |---|---|---|---|
 | từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4) (chưa làm) | 30 / 3000 | 1% | 30 |
-| điểm ngữ pháp A1–B2 (chưa làm) | 0 / 165 | 0% | 10 |
-| câu điền từ (3/điểm) (chưa làm) | 0 / 495 | 0% | 15 |
-| mục Can-do (15 ngôn ngữ) (chưa làm) | 0 / 150 | 0% | 10 |
-| cuộc gọi AI A1→B2+ (chưa làm) | 0 / 24 | 0% | 10 |
-| chủ đề phát âm (chưa làm) | 0 / 8 | 0% | 5 |
-| kiểm tra cấp độ trong khóa (chưa làm) | 0 / 40 | 0% | 8 |
+| điểm ngữ pháp A1–B2 (chưa làm) | 170 / 165 | 100% | 10 |
+| câu điền từ (3/điểm) (chưa làm) | 510 / 495 | 100% | 15 |
+| mục Can-do (15 ngôn ngữ) (chưa làm) | 170 / 150 | 100% | 10 |
+| cuộc gọi AI A1→B2+ (chưa làm) | 25 / 24 | 100% | 10 |
+| chủ đề phát âm (chưa làm) | 8 / 8 | 100% | 5 |
+| kiểm tra cấp độ trong khóa (chưa làm) | 40 / 40 | 100% | 8 |
 
 ## Đích pt
 
 | Thành phần | Có / chuẩn | % | Trọng số |
 |---|---|---|---|
 | từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4) (chưa làm) | 30 / 3000 | 1% | 30 |
-| điểm ngữ pháp A1–B2 (chưa làm) | 0 / 165 | 0% | 10 |
-| câu điền từ (3/điểm) (chưa làm) | 0 / 495 | 0% | 15 |
-| mục Can-do (15 ngôn ngữ) (chưa làm) | 0 / 150 | 0% | 10 |
-| cuộc gọi AI A1→B2+ (chưa làm) | 0 / 24 | 0% | 10 |
-| chủ đề phát âm (chưa làm) | 0 / 8 | 0% | 5 |
-| kiểm tra cấp độ trong khóa (chưa làm) | 0 / 40 | 0% | 8 |
+| điểm ngữ pháp A1–B2 (chưa làm) | 170 / 165 | 100% | 10 |
+| câu điền từ (3/điểm) (chưa làm) | 510 / 495 | 100% | 15 |
+| mục Can-do (15 ngôn ngữ) (chưa làm) | 170 / 150 | 100% | 10 |
+| cuộc gọi AI A1→B2+ (chưa làm) | 25 / 24 | 100% | 10 |
+| chủ đề phát âm (chưa làm) | 8 / 8 | 100% | 5 |
+| kiểm tra cấp độ trong khóa (chưa làm) | 40 / 40 | 100% | 8 |
 
 ## Ngôn ngữ đích
 
