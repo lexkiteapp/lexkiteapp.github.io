@@ -252,7 +252,7 @@ ${pwaBox('en', 'pron')}</article>`;
     cnt('pronunciation', idx);
   });
   const by = {}; for (const x of P) (by[x.group] ||= []).push(x);
-  outL('en/pronunciation/', 'phat-am/', page(`English Pronunciation: All 44 IPA Sounds with Audio & Minimal Pairs | Lexkite`, `Learn all 44 English IPA sounds plus word stress, -ed/-s endings and intonation: mouth position, example words with audio and minimal pairs. Free.`, 'en/pronunciation/', 'phat-am/',
+  outL('en/pronunciation/', 'phat-am/', page(`English Pronunciation: 44 IPA Sounds, Audio & Minimal Pairs | Lexkite`, `Learn all 44 English IPA sounds plus word stress, -ed/-s endings and intonation: mouth position, example words with audio and minimal pairs. Free.`, 'en/pronunciation/', 'phat-am/',
     `<div class="page smp">${hero2({ h1: esc(`English pronunciation (${P.length} lessons)`), lead: 'The 44 IPA sounds of English plus stress, endings and intonation – with example words, audio and minimal pairs.', mood: 'happy', statsHtml: stats([[P.length, L.lessons, '', 'notebook'], ['44', 'IPA', '', 'p-vowels']]) })}
 ${sectionNav('en', '/en/pronunciation/')}
 ${filterBox('en')}
@@ -292,7 +292,7 @@ ${extBox('en', 'samples')}</article>${smpTail('en')}`;
     cnt('ielts-writing', true);
   });
   const byT = Object.keys(TY).map(k => [k, made.filter(([x]) => x.type === k)]).filter(([, xs]) => xs.length);
-  outL('en/ielts-writing/task-1/', '-', page(`${made.length} IELTS Academic Writing Task 1 Band 8 Samples (Charts, Maps, Processes) | Lexkite`, `${made.length} band 8 IELTS Academic Writing Task 1 model answers: line graphs, bar charts, pie charts, tables, maps and processes, with data and key vocabulary.`, 'en/ielts-writing/task-1/', '-',
+  outL('en/ielts-writing/task-1/', '-', page(`${made.length} IELTS Academic Task 1 Band 8 Samples: Charts & Maps | Lexkite`, `${made.length} band 8 IELTS Academic Writing Task 1 model answers: line graphs, bar charts, pie charts, tables, maps and processes, with data and key vocabulary.`, 'en/ielts-writing/task-1/', '-',
     `<div class="page smp">${hero2({ h1: esc(`${made.length} IELTS Writing Task 1 samples`), lead: 'Original band 8 reports for every Academic Task 1 type, with the data and key phrases.', mood: 'think', statsHtml: stats([[made.length, U.statEss], [byT.length, U.statTypes], ['8.0', 'Band', 'band']]) })}
 ${sectionNav('en', '/en/ielts-writing/')}
 ${filterBox('en')}
@@ -320,7 +320,7 @@ ${extBox('en', 'letters')}</article>${smpTail('en')}`;
     cnt('ielts-writing', true);
   });
   const tones = Object.keys(TONE).map(k => [k, ml.filter(([x]) => x.tone === k)]).filter(([, xs]) => xs.length);
-  outL('en/ielts-writing/general-task-1/', 'viet-thu/', page(`${ml.length} IELTS General Writing Task 1 Sample Letters (Formal, Semi-formal, Informal) | Lexkite`, `${ml.length} band 8 IELTS General Training Task 1 letters in three tones, with useful phrases. Practise letter writing free.`, 'en/ielts-writing/general-task-1/', 'viet-thu/',
+  outL('en/ielts-writing/general-task-1/', 'viet-thu/', page(`${ml.length} IELTS General Task 1 Letters: Formal to Informal | Lexkite`, `${ml.length} band 8 IELTS General Training Task 1 letters in three tones, with useful phrases. Practise letter writing free.`, 'en/ielts-writing/general-task-1/', 'viet-thu/',
     `<div class="page smp">${hero2({ h1: esc(`${ml.length} IELTS General Task 1 letters`), lead: 'Formal, semi-formal and informal model letters with useful phrases highlighted.', mood: 'happy', statsHtml: stats([[ml.length, U.statLt], [tones.length, U.statTone], ['8.0', 'Band', 'band']]) })}
 ${sectionNav('en', '/en/ielts-writing/')}
 ${filterBox('en')}
