@@ -7,6 +7,7 @@ import { loadBrowserIndex } from '../lexicon/shards.mjs';
 import { seoPic } from '../lexicon/img.mjs';
 import { loadVocab } from './seo-data.mjs';
 import { hasBaseCol } from '../lexicon/lib.mjs';
+import { hasBaseSyn } from '../lexicon/syn-file.mjs';
 import { esc, appHref } from './site-layout.mjs';
 import { LANGS, S, POS, fill } from './seo-pages-i18n.mjs';
 import { QZ } from './seo-quiz-i18n.mjs';
@@ -54,7 +55,7 @@ const score = e => {
   const w = e.word, nw = w.split(/\s+/).length, tp = topicOf.get(e.topic);
   let s = LV[String(e.level || '').toUpperCase()] ?? 1.5;
   s += GROUP[tp && tp.group] || 0;
-  s += hasBaseCol(e) ? 1 : 0; s += (e.syn || []).length ? 1 : 0; s += e.ipaUS ? .3 : 0; s += audioKey(w) ? .5 : 0; s += notes[w.toLowerCase()] ? 1.5 : 0;
+  s += hasBaseCol(e) ? 1 : 0; s += hasBaseSyn(e) ? 1 : 0; s += e.ipaUS ? .3 : 0; s += audioKey(w) ? .5 : 0; s += notes[w.toLowerCase()] ? 1.5 : 0;
   if (nw >= 4) s -= 3; else if (nw > 1 && !/phr|idiom/.test(gpos(e.pos))) s -= 1;
   if (w.length <= 2) s -= 3;
   return s;
@@ -83,7 +84,7 @@ for (const l of LANGS) {
 // Trang mỏng → noindex: nghĩa bản địa là dịch máy thô (cờ 0) hoặc không có collocation/đồng nghĩa/cụm (chỉ 1 ví dụ)
 const byTok = new Map(); for (const e of Object.values(INDEX)) if (e && /\s/.test(e.word)) for (const t of e.word.toLowerCase().split(/\s+/)) { const a = byTok.get(t) || byTok.set(t, []).get(t); if (a.length < 6) a.push(e); }
 const phrasesOf = new Map(); for (const e of ranked) phrasesOf.set(e, (byTok.get(e.word.toLowerCase()) || []).filter(p => p.word !== e.word));
-const thin = (l, e) => (l !== 'en' && l !== 'vi' && (gloss(l, e) || [])[1] === 0) || (!hasBaseCol(e) && !(e.syn || []).length && !phrasesOf.get(e).length);
+const thin = (l, e) => (l !== 'en' && l !== 'vi' && (gloss(l, e) || [])[1] === 0) || (!hasBaseCol(e) && !hasBaseSyn(e) && !phrasesOf.get(e).length);
 const idxW = {}; for (const l of LANGS) idxW[l] = new Set(setOf[l].filter(e => !thin(l, e)));
 // Từ đã mở index ở trang từ điển (docs/SEO-DICT-PAGES.md §1, content/dict/stage.json): trang /words/ của từ đó → noindex, rời sitemap/hreflang;
 // Worker lexkite-dict trả 301 sang /vi/tu-dien/, /en/dictionary/ – không bao giờ 2 URL index được cho cùng 1 từ

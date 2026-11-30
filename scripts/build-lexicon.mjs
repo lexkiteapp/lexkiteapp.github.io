@@ -11,6 +11,7 @@
 //      đứng đầu, nghĩa khác gộp sau "; ", bỏ trùng.
 //   3. IPA Anh: sửa ký hiệu hỏng, r kiểu Mỹ, ˈ thừa ở từ 1 âm tiết. IPA Mỹ (ô 11): giữ bản tay, thiếu → CMUdict.
 import fs from 'fs';
+import { synFor } from './lexicon/syn-file.mjs';
 import { loadAll, saveAll, key, rd, wr, ROOT, SOURCES, colExtra } from './lexicon/lib.mjs';
 import { checkImg } from './lexicon/img.mjs';
 import { ukToUs, fixBroken, fixUKr, stripMonoStress, arpaToIpa, stressIndex, arpaStressIndex, arpaHasStressAt, usSpellings, badChars, normUK } from './lexicon/ipa.mjs';
@@ -76,6 +77,7 @@ for (const e of all) {
   for (const o of [OV[key(r)], OV[key(r) + '@' + e.set]]) if (o) { for (const [f, i] of Object.entries({ ipa: 1, vi: 3, def: 4, ex: 5, col: 6, syn: 7, level: 8, emoji: 9, ipaUS: 10 })) if (o[f] != null && r[i] !== o[f]) { r[i] = o[f]; stats.override++; } }
   // web/js/** = gói nền của người học, ngân sách byte gần cạn (size-budget: ngsl.js ≤ 159 KB gz) → col chỉ ghi vào web/cpack (tải lười) + mục mở rộng
   if (!r[6] && COLX[key(r)] && !e.file.startsWith('web/js/')) { r[6] = COLX[key(r)]; stats.colAdded = (stats.colAdded || 0) + 1; }
+  if (!r[7]) { const sy = synFor(key(r)); if (sy) { r[7] = sy; stats.override++; } } // đồng nghĩa WordNet theo nghĩa (content/lexicon/syn.json); overrides.json ở trên vẫn thắng
   r[1] = ipaUK(r[1], r[0]);
   const man = MANUAL_US[key(r)];
   if (man) r[10] = stripMonoStress(fixBroken(man));

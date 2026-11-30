@@ -11,6 +11,7 @@ import fs from 'node:fs'; import path from 'node:path'; import vm from 'node:vm'
 import { loadBrowserIndex } from '../lexicon/shards.mjs';
 import { loadVocab } from '../lib/seo-data.mjs';
 import { colExtra } from '../lexicon/lib.mjs';
+import { synMap } from '../lexicon/syn-file.mjs';
 import { CSS, SEO_CSS, UI_JS, siteHeader, siteFooter, appHref, landingHref } from '../lib/site-layout.mjs';
 import { toolPath, toolStrings } from '../lib/tools-links.mjs';
 import { adsOn } from '../lib/ads-static.mjs'; // 💰 ô quảng cáo trang từ, chỉ khi config bật + có mã ô 'dict' (docs/ADS.md §1)
@@ -58,10 +59,12 @@ export function loadSources(blogLangs = ENABLED) {
 const LV = { A1: 3, A2: 3, B1: 2, B2: 1 };
 // Cụm hay gặp viết tay (content/lexicon/col.json) cũng KHÔNG tính vào điểm chọn pilot → tập top-N ổn định khi col.json lớn dần
 const COL_AUTO = new Set(Object.entries(colExtra()).map(([k, v]) => k.split('#')[0] + '|' + v));
+// Đồng nghĩa điền tự động từ WordNet (content/lexicon/syn.json) KHÔNG tính vào điểm chọn pilot → tập top-N ổn định khi syn.json lớn dần
+const SYN_AUTO = new Set(Object.entries(synMap()).map(([k, v]) => k.split('#')[0] + '|' + v));
 function select(src, n) {
   const { INDEX, audioKey, notes, usage } = src;
   const ok = e => e && /^[a-z]{3,}$/.test(e.word) && e.def && e.ex && e.vi && e.ipa && audioKey(e.word) && LV[String(e.level).toUpperCase()];
-  const sc = e => LV[String(e.level).toUpperCase()] + (/^ngsl/.test(e.topic || '') ? 3 : 0) + (usage.has(e.word) ? 3 : 0) + (notes[e.word] ? 2 : 0) + ((e.col || []).length && !COL_AUTO.has(e.word + '|' + e.col.join('|')) ? 1 : 0) + ((e.syn || []).length ? 1 : 0);
+  const sc = e => LV[String(e.level).toUpperCase()] + (/^ngsl/.test(e.topic || '') ? 3 : 0) + (usage.has(e.word) ? 3 : 0) + (notes[e.word] ? 2 : 0) + ((e.col || []).length && !COL_AUTO.has(e.word + '|' + e.col.join('|')) ? 1 : 0) + ((e.syn || []).length && !SYN_AUTO.has(e.word + '|' + e.syn.join('|')) ? 1 : 0);
   return Object.values(INDEX).filter(ok).sort((a, b) => sc(b) - sc(a) || a.word.localeCompare(b.word)).slice(0, n).sort((a, b) => a.word.localeCompare(b.word));
 }
 // Từ có trang từ điển (pool, theo dữ liệu hiện tại) – cho hộp liên kết trong bài blog (scripts/dict/links.mjs)

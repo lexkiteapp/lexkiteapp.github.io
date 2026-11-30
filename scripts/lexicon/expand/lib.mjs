@@ -2,6 +2,7 @@
 // Mọi giao diện/việc hạ nguồn đọc mục mở rộng QUA ĐÂY (loadExpand / expandRows) – test scripts/test/lexicon-consumers.mjs chặn việc bỏ sót.
 import fs from 'fs';
 import { ROOT, rd, loadAll, colExtra } from '../lib.mjs';
+import { synFor } from '../syn-file.mjs';
 import { readQueue, writeQueue } from '../../lib/review-queue.mjs';
 import { badChars, ukStyleBad } from '../ipa.mjs';
 import { agree, trIssues, VI, CE, SCRIPT } from '../../content-qa/lib.mjs';
@@ -247,7 +248,7 @@ export function loadExpand() {
   for (const f of files('')) {
     const b = J(f), bf = `content/qa/batches/lx-${b.id}.json`;
     if (!ex(bf) || J(bf).status !== 'published') continue;
-    for (const [k, e] of Object.entries(b.items)) { if (accentDup(e.w)) continue; if (!(e.col || []).length && COL[k]) e.col = COL[k].split('|'); out.push({ k, e, batch: b.id, file: f }); }
+    for (const [k, e] of Object.entries(b.items)) { if (accentDup(e.w)) continue; if (!(e.col || []).length && COL[k]) e.col = COL[k].split('|'); if (!(e.syn || []).length) { const sy = synFor(k); if (sy) e.syn = sy.split('|'); } out.push({ k, e, batch: b.id, file: f }); }
   }
   return out;
 }
