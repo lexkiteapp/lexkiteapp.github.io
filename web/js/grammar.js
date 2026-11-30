@@ -242,7 +242,7 @@ ${dk(':root[data-theme="dark"]')}@media (prefers-color-scheme:dark){${dk(':root:
     let answered = 0, right = 0;
     $$('#gQuiz .q-item').forEach(item => $$('.opts button', item).forEach(btn => btn.onclick = async () => {
       if (item.dataset.locked) return;
-      item.dataset.locked = 1;
+      item.dataset.locked = 1; $$('.opts button', item).forEach(b2 => { b2.disabled = true; });
       const q = x.quiz[+item.dataset.q];
       const ok = +btn.dataset.v === q.answer;
       answered++; if (ok) right++;
@@ -490,8 +490,8 @@ ${dk(':root[data-theme="dark"]')}@media (prefers-color-scheme:dark){${dk(':root:
         $(`[data-undo="${k}"]`).onclick = () => { built = []; done = false; slot.classList.remove('ok', 'no'); msg.textContent = ''; $(`[data-lc="${k}"]`).innerHTML = ''; arr.reset(); };
       }) });
     if (drillsOf(x).length) steps.push({ name: t('Tự luận'), em: '✍️', html: () => drillsHtml(x), bind: () => bindDrills(x) });
-    steps.push({ name: t('Luyện tập'), em: '✏️', html: () => quizHtml(x), bind: () => bindQuiz(x, next, () => lessonSteps(id)) });
     if ((window.GRAMMAR_CHECK || {})[x.id]) steps.push({ name: t('Tự đặt câu'), em: '✍️', html: () => challengeHtml(x), bind: () => bindChallenge(x) });
+    steps.push({ name: t('Luyện tập'), em: '✏️', html: () => quizHtml(x), bind: () => bindQuiz(x, next, () => lessonSteps(id)) });
 
     let cur = 0, gateOk = false;
     function stepOk() { gateOk = true; const n = $('#sNext'); if (n) n.disabled = false; }
@@ -500,7 +500,7 @@ ${dk(':root[data-theme="dark"]')}@media (prefers-color-scheme:dark){${dk(':root:
       view.innerHTML = `
         <div class="row between"><a href="#/grammar" class="small">← ${t('Ngữ pháp')}</a><a class="btn sm ghost" href="#/grammar/${x.id}?view=full">${UI.icon('book-open')} ${t('Xem toàn bài')}</a></div>
         ${cur === 0 ? heroHtml(x, unit) : `<div class="row nowrap" style="margin:.7rem 0"><span style="font-size:1.8rem" aria-hidden="true">${gi(x.emoji)}</span><div><b>${esc(TTL(x))}</b>${TTL(x) !== x.en ? `<div class="tiny muted" lang="en">${esc(x.en)}</div>` : ''}</div></div>`}
-        <div class="steps">${steps.map((s, k) => `<button class="stepdot ${k === cur ? 'on' : ''} ${k < cur ? 'done' : ''}" data-step="${k}" title="${esc(s.name)}" ${k === cur ? 'aria-current="step"' : ''}><span>${k < cur ? "✓" : gi(s.em)}</span><small>${esc(s.name)}</small></button>`).join('')}</div>
+        <nav class="steps" aria-label="${t('Tiến độ')}">${steps.map((s, k) => `<button class="stepdot ${k === cur ? 'on' : ''} ${k < cur ? 'done' : ''}" data-step="${k}" title="${esc(s.name)}" ${k === cur ? 'aria-current="step"' : ''}><span>${k < cur ? "✓" : gi(s.em)}</span><small>${esc(s.name)}</small></button>`).join('')}</nav>
         <div class="step-body">${st.html()}</div>
         ${cur < steps.length - 1 ? `<div class="row between" style="margin-top:1rem">${cur > 0 ? `<button class="btn" id="sPrev">← ${t('Quay lại')}</button>` : '<span></span>'}<button class="btn primary lg" id="sNext" ${gateOk ? '' : 'disabled'}>${t('Tiếp tục')} →</button></div>` : `<div class="row" style="margin-top:1rem"><button class="btn" id="sPrev">← ${t('Quay lại')}</button></div>`}`;
       App.bindCommon();
