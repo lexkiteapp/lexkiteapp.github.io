@@ -102,6 +102,7 @@ for (const [r, hash] of samples) {
       // trả lời thử bằng bàn phím – leo thang tới khi có nút chính (hoặc màn tự sang bước sau):
       // ① phím của màn (phím số đặt thẻ/chọn, gõ "a" vào ô trống) ② Tab tới thẻ/phương án đầu + Space (màn chưa có phím số)
       const pre0 = s.sig;
+      if (/^(lesson|grammar|toeic-test)$/.test(r)) console.log('TRACE', r, k, JSON.stringify({ p: s.primary, bank: s.bank, un: s.unanswered, bl: s.blank, opt: s.opt, m: s.match, skip: s.skip, txt: await page.evaluate(() => (document.querySelector('#view').innerText || '').replace(/\s+/g, ' ').slice(0, 90)) }));
       if (!s.primary || s.bank || s.unanswered || s.blank || s.opt || s.match) {
         await blur(page);
         if (s.bank) for (let i = 0; i < Math.min(s.bank, 12); i++) await page.keyboard.press('1');
