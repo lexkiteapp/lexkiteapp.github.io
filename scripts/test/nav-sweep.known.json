@@ -1,29 +1,7 @@
 {
- "quick": [
-  "enter"
- ],
- "reflex": [
-  "enter",
-  "end"
- ],
- "placement": [
-  "enter"
- ],
  "handsfree": [
   "end",
   "skip"
- ],
- "review": [
-  "enter",
-  "end"
- ],
- "rtype": [
-  "enter",
-  "end"
- ],
- "cbt": [
-  "enter",
-  "end"
  ],
  "speaking": [
   "end",
@@ -49,5 +27,8 @@
   "enter",
   "end",
   "skip"
+ ],
+ "reflex": [
+  "end"
  ]
 }

@@ -36,10 +36,12 @@
     const all = units();
     if (!kind || !KIND()[kind]) {
       const st = stats();
+      const okK = k => { const s = st[k]; return !!(s && s.t && s.r / s.t >= 0.75); }; // đạt mục tiêu 75% chưa
+      const rec = ORDER.find(k => !okK(k) && all.some(u => u.kind === k)) || ORDER.find(k => all.some(u => u.kind === k)); // dạng khuyên luyện kế tiếp = nút chính (Enter)
       view.innerHTML = `
         <div class="page-head"><div><h1>🎯 ${t('Luyện Reading theo dạng câu hỏi')}</h1><p class="muted">${t('Tập trung 1 dạng câu hỏi tới khi tỉ lệ đúng đạt <b>70–80%</b> rồi mới chuyển dạng. Thứ tự khuyên dùng: Điền từ → TRUE/FALSE/NOT GIVEN → Trắc nghiệm → Nối.')}</p><a class="small" href="#/qstats">📊 ${t('Xem tiến bộ theo kỹ năng và dạng câu hỏi')} →</a></div></div>
         <div class="grid auto">${ORDER.map(k => { const n = all.filter(u => u.kind === k), s = st[k] || { r: 0, t: 0 }, pct = s.t ? Math.round(s.r / s.t * 100) : null;
-          return n.length ? `<a class="card hover" href="#/rtype/${k}" style="color:var(--text)"><div class="row between"><span style="font-size:1.6rem">${KIND()[k][0]}</span>${pct != null ? `<span class="chip ${pct >= 75 ? 'ok' : ''}">${t('{pct}% đúng', { pct })}</span>` : `<span class="chip">${t('Chưa làm')}</span>`}</div>
+          return n.length ? `<a class="card hover" href="#/rtype/${k}"${k === rec ? ' data-lk-primary' : ''} style="color:var(--text)"><div class="row between"><span style="font-size:1.6rem">${KIND()[k][0]}</span>${pct != null ? `<span class="chip ${pct >= 75 ? 'ok' : ''}">${t('{pct}% đúng', { pct })}</span>` : `<span class="chip">${t('Chưa làm')}</span>`}</div>
             <h3 style="margin:.5rem 0 .2rem">${KIND()[k][1]}</h3><div class="small muted">${t('{q} câu · {g} nhóm', { q: n.reduce((a, u) => a + QE.numsOf({ groups: [u.g] }).length, 0), g: n.length })}</div>
             <div class="progress" style="margin-top:.5rem"><i style="width:${pct || 0}%;${pct >= 75 ? 'background:var(--good)' : ''}"></i></div>
             <div class="tiny muted" style="margin-top:.4rem">${pct == null ? t('Bắt đầu luyện') : pct >= 75 ? '✅ ' + t('Đã đạt mục tiêu – chuyển dạng tiếp theo') : t('Mục tiêu 75%')}</div></a>` : ''; }).join('')}</div>`;
