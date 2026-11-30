@@ -2,16 +2,16 @@
 
 Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipeline/score.budget.json` · kế hoạch `docs/CONTENT-WORLD-PLAN.md` §3.5. Điểm = độ phủ so với chuẩn × tỉ lệ qua cổng.
 
-**Tổng: 78.6 / 100**
+**Tổng: 82.3 / 100**
 
 | Mảng | Điểm | Sàn | Độ phủ | Qua cổng | Lỗi |
 |---|---|---|---|---|---|
-| Kho từ | **60.5** | 59.9 | 60.5% | 100% | 0 |
+| Kho từ | **60.5** | 60.1 | 60.5% | 100% | 0 |
 | Ngữ pháp | **72.8** | 72.8 | 72.8% | 100% | 0 |
 | Giao tiếp | **89.7** | 89.7 | 89.7% | 100% | 0 |
 | 4 kỹ năng | **97.6** | 97.6 | 97.6% | 100% | 0 |
 | Đề thi | **66.6** | 66.6 | 66.6% | 100% | 0 |
-| Chất lượng đề | **63** | 63 | 63% | 100% | 0 |
+| Chất lượng đề | **96.1** | 96.1 | 96.1% | 100% | 0 |
 | Khung Can-do | **82.6** | 82.6 | 82.6% | 100% | 0 |
 | Dễ học – dễ nhớ | **91.9** | 91.8 | 91.9% | 100% | 0 |
 | i18n | **83.1** | 83.1 | 83.1% | 100% | 0 |
@@ -101,7 +101,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 | đáp án đúng không lộ qua độ dài (≤ 10 %) | 100 / 100 | 100% | 20 |
 | lời giải riêng từng câu (rập khuôn ≤ 2 %) | 92.1 / 100 | 92% | 15 |
 | không trùng câu / đáp án nhiễu trùng | 94.7 / 100 | 95% | 15 |
-| qua giám khảo LLM (mẫu ≥ 1.500) (chưa làm) | 0 / 100 | 0% | 35 |
+| qua giám khảo LLM (mẫu ≥ 1.500) (chưa làm) | 94.4 / 100 | 94% | 35 |
 
 ## Khung Can-do
 
