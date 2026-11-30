@@ -1,0 +1,752 @@
+{
+  "although": {
+    "mis": [
+      {
+        "w": "Although he was tired, but he kept working.",
+        "r": "Although he was tired, he kept working.",
+        "why": "Use either although or but in one sentence, never both."
+      },
+      {
+        "w": "Although it rains, we will go out yesterday.",
+        "r": "Although it rained, we went out yesterday.",
+        "why": "The tense must match the time: yesterday needs the past, in both clauses."
+      }
+    ],
+    "u": "Although opens a clause that stands against the main idea, and the clause needs its own subject and verb. It can come first, with a comma after it, or in the middle of a sentence. Though is more casual and can also end a sentence, which although cannot. Even though is stronger. Despite and in spite of take a noun or -ing form, not a full clause."
+  },
+  "altogether": {
+    "mis": [
+      {
+        "w": "I like all together this song.",
+        "r": "I like this song altogether.",
+        "why": "Altogether is one word meaning completely or in total; all together means everyone or everything in one group."
+      },
+      {
+        "w": "We were altogether in the same room.",
+        "r": "We were all together in the same room.",
+        "why": "Here the meaning is everyone in one place, so use two words."
+      }
+    ],
+    "u": "Altogether has two jobs. It means in total when you add numbers: five hundred dollars altogether. It also means completely, often with a negative, as in not altogether happy, which is a polite way to say somewhat unhappy. Do not mix it up with all together, which means as a group. A quick test: if you can put all in another place in the sentence, use two words."
+  },
+  "anger": {
+    "mis": [
+      {
+        "w": "He felt angry to his brother.",
+        "r": "He felt anger toward his brother.",
+        "why": "Angry is an adjective; after a feeling the noun anger with toward or at is needed here, or say angry with."
+      },
+      {
+        "w": "She is full with anger.",
+        "r": "She is full of anger.",
+        "why": "The fixed phrase is full of, not full with."
+      }
+    ],
+    "u": "Anger is the noun for the strong feeling of being very annoyed, while angry is the adjective. You feel anger at a situation or toward a person, and you are angry with someone or about something. It is usually uncountable, though a plural form sometimes appears in literary writing. Anger is milder than rage and fury, and common phrases include anger management and a fit of anger."
+  },
+  "apparently": {
+    "mis": [
+      {
+        "w": "Apparently, I saw him leave the room.",
+        "r": "I saw him leave the room.",
+        "why": "Apparently is for hearsay or appearances, not for what you saw yourself."
+      },
+      {
+        "w": "He is apparent tired today.",
+        "r": "He is apparently tired today.",
+        "why": "An adverb is needed to modify the adjective tired."
+      }
+    ],
+    "u": "Apparently signals that something is based on what you have heard or on how things look, and you cannot be fully sure. It may report news (Apparently, the shop is closing) or describe a surface appearance that could be false (an apparently simple task). It is weaker than obviously and clearly. Note that apparent as an adjective can mean clear, as in an apparent mistake, so context matters."
+  },
+  "area": {
+    "mis": [
+      {
+        "w": "I live in a quiet area of the Hanoi city.",
+        "r": "I live in a quiet area of Hanoi.",
+        "why": "Do not place city after the name of the city; just name the place."
+      },
+      {
+        "w": "This area of study are very important.",
+        "r": "This area of study is very important.",
+        "why": "The subject is the singular area, so the verb must be is."
+      }
+    ],
+    "u": "Area covers a part of a place (a residential area), a surface measure (the area of a room), and a field of activity (an area of research). Use region for large, official or geographic zones, and district for a named administrative part of a city. Idioms include grey area, meaning something unclear, and the local area. In academic writing, key area and area of focus are very common."
+  },
+  "associate": {
+    "mis": [
+      {
+        "w": "I associate to him on weekends.",
+        "r": "I spend time with him on weekends.",
+        "why": "Associate takes with and often means connect in the mind; for spending time use spend time with."
+      },
+      {
+        "w": "Many people associate summer to the beach.",
+        "r": "Many people associate summer with the beach.",
+        "why": "The correct preposition is with, in associate A with B."
+      }
+    ],
+    "u": "As a verb, associate links two things in the mind: people associate red with danger. It is usually followed by with, and the passive is very common: be associated with. It can also mean to spend time with someone, often with a negative sense about bad company. As a noun it means a colleague or partner. Pronunciation differs: the verb ends with a long ay sound, the noun with a weak syllable."
+  },
+  "assumption": {
+    "mis": [
+      {
+        "w": "She assumption that he was lying.",
+        "r": "She assumed that he was lying.",
+        "why": "Assumption is a noun; the verb that means to take something as true is assume."
+      },
+      {
+        "w": "We made an assumption that he will come.",
+        "r": "We assumed that he would come.",
+        "why": "Use the verb assume with a past tense, or the noun with on the assumption that."
+      }
+    ],
+    "u": "An assumption is something you accept as true without proof. You make an assumption, challenge it, or work on the assumption that something is the case. In research, assumptions are the starting points that must be stated clearly. A wrong one is called a false or unfounded assumption. Do not confuse it with assurance, which means a promise, or with presumption, which is also a rude boldness."
+  },
+  "awareness": {
+    "mis": [
+      {
+        "w": "We need to increase the awareness of people.",
+        "r": "We need to raise public awareness.",
+        "why": "The natural collocation is raise public awareness; 'the awareness of people' is vague and clumsy."
+      },
+      {
+        "w": "She has no awareness about the danger.",
+        "r": "She has no awareness of the danger.",
+        "why": "Awareness takes of, not about."
+      }
+    ],
+    "u": "Awareness is the noun for knowing that something exists or matters. It takes of: awareness of the risks. Campaigns raise or increase awareness, and a lack of awareness is a common explanation for problems in essays. Self-awareness means knowing your own feelings and character. It is uncountable, so write awareness, never awarenesses, and say that people become aware, not awareness."
+  },
+  "barely": {
+    "mis": [
+      {
+        "w": "I can barely not hear him.",
+        "r": "I can barely hear him.",
+        "why": "Barely already has a negative meaning, so do not add not."
+      },
+      {
+        "w": "She barely had arrived when it started to rain.",
+        "r": "She had barely arrived when it started to rain.",
+        "why": "The adverb goes between had and the participle."
+      }
+    ],
+    "u": "Barely means only just, or almost not. It stresses that something happened with great difficulty or in a very small amount: I barely passed. It already works as a negative, so avoid a second negative. With a time clause it often means hardly: barely had we sat down when the phone rang, which uses inverted word order. Hardly and scarcely are very close in meaning."
+  },
+  "barrier": {
+    "mis": [
+      {
+        "w": "Language is a barrier for communication.",
+        "r": "Language is a barrier to communication.",
+        "why": "Barrier takes to, not for."
+      },
+      {
+        "w": "There are many barrier to success.",
+        "r": "There are many barriers to success.",
+        "why": "Many needs a plural noun."
+      }
+    ],
+    "u": "Barrier means a physical object or an invisible obstacle that stops movement or progress. A safety barrier stands on the road; a language barrier or a barrier to trade is abstract. People overcome, remove or break down barriers. The common preposition is to: a barrier to progress. Obstacle and hurdle are similar, but a barrier often suggests something that was built or exists in the system."
+  },
+  "basically": {
+    "mis": [
+      {
+        "w": "The basic, we need more money.",
+        "r": "Basically, we need more money.",
+        "why": "An adverb is needed to introduce the summary."
+      },
+      {
+        "w": "In my essay, basically, I will basically discuss the causes.",
+        "r": "In my essay, I will discuss the main causes.",
+        "why": "Basically is informal filler and weakens formal writing; remove it or use essentially."
+      }
+    ],
+    "u": "Basically introduces the simplest version of an idea: basically, we need more money. It is very common in speech but overuse sounds vague, and in formal writing you should prefer essentially or fundamentally, or simply delete it. It can also soften a claim that is not completely true: the report is basically correct. Do not confuse it with the adjective basic."
+  },
+  "bear": {
+    "mis": [
+      {
+        "w": "I cannot bear with this noise.",
+        "r": "I cannot bear this noise.",
+        "why": "Bear takes a direct object; bear with means be patient with."
+      },
+      {
+        "w": "She was bore in 1990.",
+        "r": "She was born in 1990.",
+        "why": "Passive of give birth is was born; bore is the simple past of bear."
+      }
+    ],
+    "u": "Bear has several meanings. It can mean to accept something unpleasant (I cannot bear the noise), to carry or hold (bear the cost, bear weight), or to give birth. Forms are bear, bore, borne, and born is used only for birth in the passive. Bear in mind means remember. Bear out supports a claim, and bear with me means be patient."
+  },
+  "beyond": {
+    "mis": [
+      {
+        "w": "The shop is beyond from the bridge.",
+        "r": "The shop is beyond the bridge.",
+        "why": "Beyond is a preposition itself; do not add from."
+      },
+      {
+        "w": "It was beyond of my expectations.",
+        "r": "It was beyond my expectations.",
+        "why": "Do not add of after beyond."
+      }
+    ],
+    "u": "Beyond is a preposition that can mean on the far side (beyond the hills) or past a limit, whether of time, ability or understanding. Common fixed phrases include beyond doubt, beyond repair, beyond belief and go beyond. Do not add of or from after it. It can also stand alone as an adverb: and beyond, meaning further ahead."
+  },
+  "biological": {
+    "mis": [
+      {
+        "w": "The biology process of cells is slow.",
+        "r": "The biological process of cells is slow.",
+        "why": "Biology is a noun; the adjective before a noun is biological."
+      },
+      {
+        "w": "She studies biological at university.",
+        "r": "She studies biology at university.",
+        "why": "The school subject is the noun biology."
+      }
+    ],
+    "u": "Biological is the adjective for anything about living things and their processes, as in biological research or biological diversity. In family talk, biological parent means the person genetically related to a child, in contrast with an adoptive or step parent. Phrases include biological clock and biological weapon. Use biological before a noun, and biology for the subject itself."
+  },
+  "bleeding": {
+    "mis": [
+      {
+        "w": "He has a blood bleeding from his arm.",
+        "r": "His arm is bleeding.",
+        "why": "Bleed is a verb itself; do not combine it with blood as a noun."
+      },
+      {
+        "w": "The bleeding are serious.",
+        "r": "The bleeding is serious.",
+        "why": "Bleeding is uncountable and takes a singular verb."
+      }
+    ],
+    "u": "Bleeding is the noun for the loss of blood, whether from a cut or inside the body. It is uncountable: heavy bleeding, internal bleeding. First aid advice tells you to stop the bleeding by pressing firmly on the wound. The verb is bleed, with the irregular past bled. A nosebleed is the usual word for blood from the nose, and a bleeding nose also appears in speech."
+  },
+  "boundary": {
+    "mis": [
+      {
+        "w": "She set clear boundary with her boss.",
+        "r": "She set clear boundaries with her boss.",
+        "why": "The set phrase is the plural: set boundaries."
+      },
+      {
+        "w": "You should respect other people boundaries.",
+        "r": "You should respect other people's boundaries.",
+        "why": "Possession needs the apostrophe s."
+      }
+    ],
+    "u": "Boundary is a line that marks the edge of an area, such as property or a region, and also a limit of what is acceptable: set personal boundaries. Border is the normal word between countries, while boundary suits fields, counties and abstract limits. To push the boundaries means to go beyond what is normal. In cricket, a boundary is a hit to the edge of the field that scores runs."
+  },
+  "burden": {
+    "mis": [
+      {
+        "w": "I do not want to burden to you.",
+        "r": "I do not want to burden you.",
+        "why": "The verb burden takes a direct object, with no preposition."
+      },
+      {
+        "w": "It is a burden for the economy.",
+        "r": "It is a burden on the economy.",
+        "why": "Burden is usually followed by on when it means something carried by someone."
+      }
+    ],
+    "u": "A burden is something heavy to carry, either physically or in terms of worry, cost or duty. People bear a burden or ease it, and something can be a burden on someone. Financial burden and tax burden are common in economics. The burden of proof means the duty to show that a claim is true. As a verb, burden someone with a task means to load them with it."
+  },
+  "burst": {
+    "mis": [
+      {
+        "w": "The pipe bursted last night.",
+        "r": "The pipe burst last night.",
+        "why": "Burst is irregular: burst, burst, burst."
+      },
+      {
+        "w": "She burst crying when she heard it.",
+        "r": "She burst into tears when she heard it.",
+        "why": "Use burst into tears or burst out crying."
+      }
+    ],
+    "u": "Burst means to break open suddenly, and all three forms are the same: burst, burst, burst. It can describe a balloon or a pipe, or feelings that appear suddenly: burst into tears, burst out laughing. As a noun it means a short, sudden period, such as a burst of energy. Do not confuse it with bust, which is informal for broken."
+  },
+  "calculate": {
+    "mis": [
+      {
+        "w": "Calculate me the total.",
+        "r": "Calculate the total for me.",
+        "why": "Calculate does not take an indirect object right after it; put for me after."
+      },
+      {
+        "w": "He calculated that the trip will cost $200.",
+        "r": "He calculated that the trip would cost $200.",
+        "why": "Use backshift after a past reporting verb."
+      }
+    ],
+    "u": "Calculate means to find a number or amount by using mathematics, as in calculate the area or the cost. It can also mean to judge a result by thinking carefully, and a calculated risk is a risk taken after weighing the chances. A calculating person plans in a cold way to gain an advantage. The noun is calculation; a calculator is the device."
+  },
+  "capability": {
+    "mis": [
+      {
+        "w": "The company has a capability produce 1,000 cars.",
+        "r": "The company has the capability to produce 1,000 cars.",
+        "why": "The usual pattern is capability to plus verb."
+      },
+      {
+        "w": "Her capabilities is impressive.",
+        "r": "Her capabilities are impressive.",
+        "why": "The plural noun needs a plural verb."
+      }
+    ],
+    "u": "Capability means the power or ability to do something, especially for machines, organizations or countries: military capability, technical capabilities. It is often plural when talking about what a system can do. Ability is more personal and common. Capability suggests a measurable skill, while capacity is the amount something can hold or produce. Typical frames are capability to do and capability for."
+  },
+  "capture": {
+    "mis": [
+      {
+        "w": "The camera captured me a picture.",
+        "r": "The camera took a picture of me.",
+        "why": "Capture takes one object and cannot be followed by a person and a picture; use take a picture of."
+      },
+      {
+        "w": "The police captured to the thief.",
+        "r": "The police captured the thief.",
+        "why": "Capture is transitive; no preposition is needed."
+      }
+    ],
+    "u": "Capture can mean to catch a person or animal by force, or to record something in a photo, video or words: the photo captures the beauty of the town. It is also used in business and computing: capture market share, capture data. To capture attention or imagination suggests winning interest. It is transitive, so it needs an object. The noun capture means the act of seizing."
+  },
+  "carbon": {
+    "mis": [
+      {
+        "w": "Cars produce a lot of carbons.",
+        "r": "Cars produce a lot of carbon.",
+        "why": "As a substance, carbon is uncountable."
+      },
+      {
+        "w": "Reduce your carbon footprints.",
+        "r": "Reduce your carbon footprint.",
+        "why": "Footprint is singular in this set phrase for a person."
+      }
+    ],
+    "u": "Carbon is a chemical element found in all living things, in coal and in diamonds. In everyday news it often stands for carbon dioxide: carbon emissions, carbon footprint, low carbon economy. As a substance it is uncountable. Carbon neutral means adding no net carbon to the air. Do not confuse it with carbonate or with carbon copy, which is an exact duplicate."
+  },
+  "cast": {
+    "mis": [
+      {
+        "w": "The cast are very good in this film.",
+        "r": "The cast is very good in this film.",
+        "why": "In American English the group noun cast usually takes a singular verb."
+      },
+      {
+        "w": "She casted her vote yesterday.",
+        "r": "She cast her vote yesterday.",
+        "why": "Cast is irregular: cast, cast, cast."
+      }
+    ],
+    "u": "As a noun, cast is the group of actors in a show: the film has a strong cast. As a verb it has many meanings: to throw, to give a vote, to choose actors, or to shape metal. Idioms include cast doubt on something and cast a shadow. The verb is irregular, with the same form in the past and past participle. A cast can also be the hard cover on a broken arm."
+  },
+  "catalog": {
+    "mis": [
+      {
+        "w": "Please send me a catalog for your products.",
+        "r": "Please send me a catalog of your products.",
+        "why": "A catalog of items lists them, so use of."
+      },
+      {
+        "w": "The librarian cataloged all the book.",
+        "r": "The librarian cataloged all the books.",
+        "why": "After all, a countable noun is plural."
+      }
+    ],
+    "u": "A catalog is a list of things, such as products for sale, books in a library or items in a collection. Catalog is the common American spelling, and catalogue is preferred in British English, though both are correct. It can also be a verb: to catalog the files means to list them in an organized way. A catalog of mistakes is a long series of errors."
+  },
+  "cement": {
+    "mis": [
+      {
+        "w": "The wall is made of cements.",
+        "r": "The wall is made of cement.",
+        "why": "Cement is an uncountable substance."
+      },
+      {
+        "w": "Cement is same as concrete.",
+        "r": "Cement is not the same as concrete.",
+        "why": "Cement is only one ingredient; concrete is mixed from cement, sand and stones."
+      }
+    ],
+    "u": "Cement is the gray powder that hardens when mixed with water, and it is an ingredient of concrete and mortar. Many learners use it as a synonym for concrete, but concrete is the final mixture. It is uncountable: a bag of cement. As a verb, it also means to make a relationship or agreement stronger: the deal cemented their friendship."
+  },
+  "chairman": {
+    "mis": [
+      {
+        "w": "She is the chairman of the committee.",
+        "r": "She is the chair of the committee.",
+        "why": "Many writers now prefer chair or chairperson for any gender."
+      },
+      {
+        "w": "The chairmans opened the meeting.",
+        "r": "The chairman opened the meeting.",
+        "why": "The plural is chairmen, and here the singular is needed."
+      }
+    ],
+    "u": "A chairman leads a meeting, a committee or a company board. The word comes from chair, but many organizations now use chair or chairperson so the title does not suggest gender. Chairman is still common in company titles, such as chairman of the board. The plural is chairmen. As a verb, to chair a meeting means to lead it."
+  },
+  "chamber": {
+    "mis": [
+      {
+        "w": "I slept in a chamber at the hotel.",
+        "r": "I slept in a room at the hotel.",
+        "why": "Chamber is formal or special; ordinary rooms are called rooms."
+      },
+      {
+        "w": "The council meets in a chamber big.",
+        "r": "The council meets in a big chamber.",
+        "why": "An adjective goes before the noun in English."
+      }
+    ],
+    "u": "Chamber is a formal word for a room used for a special purpose, such as a council chamber, or an enclosed space inside something, like the chambers of the heart. In politics, the upper and lower chambers are the two parts of a parliament. A Chamber of Commerce is a business association. Chamber music is classical music for a small group."
+  },
+  "characteristic": {
+    "mis": [
+      {
+        "w": "Honesty is one of her characteristic.",
+        "r": "Honesty is one of her characteristics.",
+        "why": "After one of, use the plural noun."
+      },
+      {
+        "w": "This is a characteristic for the region.",
+        "r": "This is a characteristic of the region.",
+        "why": "Use of with characteristic."
+      }
+    ],
+    "u": "Characteristic is a noun for a typical feature of a person or thing: the main characteristics of the species. It is also an adjective meaning typical: with characteristic honesty, he told us. The adjective usually takes of: it is characteristic of him to help. Feature is more general, while trait is used for personality."
+  },
+  "characterize": {
+    "mis": [
+      {
+        "w": "The region characterizes by hot summers.",
+        "r": "The region is characterized by hot summers.",
+        "why": "The verb is passive with by."
+      },
+      {
+        "w": "She was characterize as shy.",
+        "r": "She was characterized as shy.",
+        "why": "A passive needs the past participle ending in -ed."
+      }
+    ],
+    "u": "Characterize means to describe the quality of someone or something, or to be a typical feature of it. It often appears in the passive: the period was characterized by rapid growth. Characterize as means to describe in a given way: critics characterized the plan as risky. British spelling is characterise. It is common in academic English."
+  },
+  "charm": {
+    "mis": [
+      {
+        "w": "The town has a great charm.",
+        "r": "The town has great charm.",
+        "why": "Charm is uncountable in this meaning, so no article."
+      },
+      {
+        "w": "He is very charm.",
+        "r": "He is very charming.",
+        "why": "Use the adjective charming for a person."
+      }
+    ],
+    "u": "Charm is the quality of being pleasant and attractive, and it is uncountable in this meaning: the old town has charm. It also means a small lucky object, and a magic spell. The adjective is charming, and the verb to charm means to please or win someone over. A charm offensive is an effort to win people with friendliness."
+  },
+  "chart": {
+    "mis": [
+      {
+        "w": "The chart say that sales rose.",
+        "r": "The chart says that sales rose.",
+        "why": "Singular subject needs third person verb."
+      },
+      {
+        "w": "The chart shows about the sales.",
+        "r": "The chart shows the sales.",
+        "why": "Show is transitive; no about."
+      }
+    ],
+    "u": "A chart is a diagram that presents information visually: a bar chart, a pie chart or a flow chart. In exam writing, describe it with shows, compares or illustrates. In music, the charts are lists of the best-selling songs. As a verb, to chart means to record or plan something carefully: chart a course. Chart and graph overlap, but graph usually involves lines and axes."
+  },
+  "civilian": {
+    "mis": [
+      {
+        "w": "He returned to the civilian clothes.",
+        "r": "He returned to civilian life.",
+        "why": "The usual phrase is civilian life."
+      },
+      {
+        "w": "The soldier and civilian was safe.",
+        "r": "The soldiers and civilians were safe.",
+        "why": "Two subjects need a plural verb."
+      }
+    ],
+    "u": "A civilian is a person who is not in the armed forces or the police. News stories talk about civilian casualties and protecting civilians in a war. As an adjective it means non-military: civilian life, civilian clothes. After service, soldiers return to civilian life. The word is neutral, not rude, and is not a synonym for citizen."
+  },
+  "clinical": {
+    "mis": [
+      {
+        "w": "He works in a clinic trial.",
+        "r": "He works in a clinical trial.",
+        "why": "The adjective clinical is needed, not clinic."
+      },
+      {
+        "w": "Clinical trials is needed before the drug is sold.",
+        "r": "Clinical trials are needed before the drug is sold.",
+        "why": "Trials is plural, so the verb is are."
+      }
+    ],
+    "u": "Clinical relates to the examination and treatment of patients, as in clinical trials and clinical practice. It can also describe a cold, unemotional style: a clinical approach. Clinical depression means a serious medical condition. The noun clinic is a place for treatment, and clinician is a doctor who treats patients. Clinical is mostly used in medical and research writing."
+  },
+  "closely": {
+    "mis": [
+      {
+        "w": "She was standing closely to the door.",
+        "r": "She was standing close to the door.",
+        "why": "Close, not closely, is used for distance."
+      },
+      {
+        "w": "Watch close and you will see.",
+        "r": "Watch closely and you will see.",
+        "why": "Closely, not close, means carefully."
+      }
+    ],
+    "u": "Closely means carefully or in a way that is near or tightly connected: listen closely, closely related. Do not mix it with close as an adverb of distance, as in stay close. Closely is common with monitor, examine, follow and linked. Pairs such as closely linked to and closely connected with are very natural in reports and academic writing."
+  },
+  "cluster": {
+    "mis": [
+      {
+        "w": "A cluster of people are waiting.",
+        "r": "A cluster of people is waiting.",
+        "why": "The head noun cluster is singular."
+      },
+      {
+        "w": "Many cluster of stars are visible.",
+        "r": "Many clusters of stars are visible.",
+        "why": "Many needs a plural noun."
+      }
+    ],
+    "u": "Cluster is a small group of similar things close together: a cluster of grapes, a cluster of villages. It can be a verb: people cluster around the fire. In science and data, a cluster is a set of similar items, and cluster analysis finds them. Business also uses it for firms of one industry in the same area. It is less dense than a crowd."
+  },
+  "combination": {
+    "mis": [
+      {
+        "w": "It is combination of fruit and nuts.",
+        "r": "It is a combination of fruit and nuts.",
+        "why": "Countable singular nouns need an article."
+      },
+      {
+        "w": "The combination between two colors is nice.",
+        "r": "The combination of two colors is nice.",
+        "why": "Use combination of, and between is wrong here."
+      }
+    ],
+    "u": "A combination is a mix of two or more things joined together: a combination of rice, beans and vegetables. The usual frame is combination of. In combination with means together with. It also names the numbers that open a lock. It is countable, with the plural combinations. The verb is combine, and combined with can follow."
+  },
+  "comfort": {
+    "mis": [
+      {
+        "w": "The room is very comfort.",
+        "r": "The room is very comfortable.",
+        "why": "Comfort is a noun; use the adjective comfortable."
+      },
+      {
+        "w": "I need a comfort.",
+        "r": "I need some comfort.",
+        "why": "Comfort as a feeling is uncountable."
+      }
+    ],
+    "u": "Comfort is a state of being relaxed and free from pain or worry. It is mostly uncountable, but comforts can mean small luxuries: the comforts of home. Phrases include comfort zone, comfort food and take comfort from. It can also be a person or thing that gives support in sorrow. The adjective is comfortable, and the verb comfort means to soothe someone."
+  },
+  "command": {
+    "mis": [
+      {
+        "w": "He is in the command of the army.",
+        "r": "He is in command of the army.",
+        "why": "The phrase in command takes no article."
+      },
+      {
+        "w": "She has a good command in English.",
+        "r": "She has a good command of English.",
+        "why": "Command takes of for knowledge."
+      }
+    ],
+    "u": "Command is an order given by someone in authority, as in a dog obeying a command. It also means control or authority: the officer is in command. A command of a language means strong skill in it: a good command of English. In computing, a command is an instruction typed to a program. As a verb, to command means to order, and to command respect means to earn it."
+  },
+  "compensation": {
+    "mis": [
+      {
+        "w": "They gave me a compensation.",
+        "r": "They gave me compensation.",
+        "why": "Compensation is uncountable."
+      },
+      {
+        "w": "I got compensation of the delay.",
+        "r": "I got compensation for the delay.",
+        "why": "Use for with the reason."
+      }
+    ],
+    "u": "Compensation is money or another benefit given to make up for loss, injury or trouble: compensation for the delay. It is uncountable. In business, a compensation package means salary and benefits. Workers compensation in the US pays injured employees. The verb is compensate, with for: compensate someone for a loss. It can also mean something that balances a weakness."
+  },
+  "complexity": {
+    "mis": [
+      {
+        "w": "The complexity of the problems surprise me.",
+        "r": "The complexity of the problems surprises me.",
+        "why": "The subject is complexity, which is singular."
+      },
+      {
+        "w": "It is a problem of high complexity level.",
+        "r": "It is a very complex problem.",
+        "why": "Complexity level is awkward; use the adjective."
+      }
+    ],
+    "u": "Complexity is the state of having many connected parts, so it is hard to understand. It is usually uncountable, and the plural complexities refers to individual difficulties: the complexities of the law. Common with increasing, reduce and level of. Complexity is not the same as difficulty; something may be complex yet easy. The adjective is complex."
+  },
+  "complicate": {
+    "mis": [
+      {
+        "w": "Do not complicate the thing.",
+        "r": "Do not complicate things.",
+        "why": "Use things as the general object."
+      },
+      {
+        "w": "The weather was complicate our plans.",
+        "r": "The weather complicated our plans.",
+        "why": "The verb must be conjugated, not left as base after was."
+      }
+    ],
+    "u": "Complicate means to make something harder or more confusing: heavy traffic complicated our plans. It usually takes things or matters, as in do not complicate matters. In the passive, complicated by names the extra problem: the case was complicated by new evidence. The adjective complicated and the noun complication are related. Complicate is a little more formal than make harder."
+  },
+  "compose": {
+    "mis": [
+      {
+        "w": "Water is composed with hydrogen and oxygen.",
+        "r": "Water is composed of hydrogen and oxygen.",
+        "why": "Use composed of."
+      },
+      {
+        "w": "The team composes by six people.",
+        "r": "The team is composed of six people.",
+        "why": "Be composed of needs passive form and of."
+      }
+    ],
+    "u": "Compose means to write music, a poem or a letter, or to form something from parts: be composed of. Mozart composed symphonies. Compose yourself means calm down. Comprise and consist of are similar, but be composed of is also very common. The noun composer is a person who writes music, and composition is the piece or the structure."
+  },
+  "compromise": {
+    "mis": [
+      {
+        "w": "Cutting costs compromised on safety.",
+        "r": "Cutting costs compromised safety.",
+        "why": "When compromise means to weaken, it takes a direct object; compromise on is for negotiating a deal."
+      },
+      {
+        "w": "We must compromise to each other.",
+        "r": "We must compromise with each other.",
+        "why": "Compromise takes with for the other party."
+      }
+    ],
+    "u": "A compromise is an agreement in which each side gives up something: after talks, they reached a compromise. As a verb, to compromise means to settle in this way. It also has a negative meaning: to compromise safety or compromise your principles means to weaken them. A compromised system is one that has been attacked or damaged."
+  },
+  "concrete": {
+    "mis": [
+      {
+        "w": "The bridge is made of concretes.",
+        "r": "The bridge is made of concrete.",
+        "why": "The material is uncountable."
+      },
+      {
+        "w": "We need concrete evidences.",
+        "r": "We need concrete evidence.",
+        "why": "Evidence is uncountable."
+      }
+    ],
+    "u": "Concrete is a hard building material made from cement, sand and small stones. It is uncountable: a wall of concrete. As an adjective it means real and specific rather than abstract: concrete evidence, a concrete plan. In grammar, a concrete noun names something you can touch. Do not confuse the material with cement, which is only one ingredient."
+  },
+  "confidence": {
+    "mis": [
+      {
+        "w": "I have confidence about my English.",
+        "r": "I have confidence in my English.",
+        "why": "Confidence takes in."
+      },
+      {
+        "w": "She is confidence.",
+        "r": "She is confident.",
+        "why": "Use the adjective confident."
+      }
+    ],
+    "u": "Confidence is the belief that you can do something well, or trust in a person or plan: confidence in the team. It is uncountable and takes in. Self-confidence is belief in yourself. In confidence means as a secret: I told you this in confidence. A vote of confidence shows support. The adjective is confident, and confident and confidential are different."
+  },
+  "conservative": {
+    "mis": [
+      {
+        "w": "My idea is conservation.",
+        "r": "My ideas are conservative.",
+        "why": "Conservation is protecting nature; conservative is traditional."
+      },
+      {
+        "w": "That is a conservative estimation.",
+        "r": "That is a conservative estimate.",
+        "why": "The noun after conservative is estimate."
+      }
+    ],
+    "u": "Conservative describes people who prefer traditional values and are slow to accept change. In politics, a conservative supports little change and often smaller government. A conservative estimate is a cautious guess that is probably lower than the real number. It can also be a noun: she is a conservative. Do not confuse it with conservation, which means protecting nature."
+  },
+  "consideration": {
+    "mis": [
+      {
+        "w": "After consideration careful, we agreed.",
+        "r": "After careful consideration, we agreed.",
+        "why": "The adjective goes before the noun."
+      },
+      {
+        "w": "We must take consideration the cost.",
+        "r": "We must take the cost into consideration.",
+        "why": "The set phrase is take something into consideration."
+      }
+    ],
+    "u": "Consideration means careful thought: after careful consideration, we accepted. It also means a factor to think about: cost is a key consideration. Under consideration means being discussed. A person who shows consideration is thoughtful toward others. Take into account and take into consideration are alike. It is formal."
+  },
+  "constantly": {
+    "mis": [
+      {
+        "w": "He constantly is late.",
+        "r": "He is constantly late.",
+        "why": "An adverb goes after be, before the adjective."
+      },
+      {
+        "w": "He is constant complaining.",
+        "r": "He is constantly complaining.",
+        "why": "An adverb is needed to modify complaining."
+      }
+    ],
+    "u": "Constantly means all the time or very often, usually with a continuous tense: she is constantly checking her phone. It often implies annoyance. Constantly changing and constantly evolving appear in reports. It differs from continuously, which means without a break. The adjective is constant, and constancy is the noun."
+  },
+  "contest": {
+    "mis": [
+      {
+        "w": "I joined to the contest.",
+        "r": "I entered the contest.",
+        "why": "Enter is the verb; join takes no to."
+      },
+      {
+        "w": "They contest on the result.",
+        "r": "They contested the result.",
+        "why": "Contest as a verb is transitive."
+      }
+    ],
+    "u": "Contest, as a noun, is an event where people compete: a cooking contest. The stress is on the first syllable. As a verb, stressed on the second syllable, it means to dispute: contest an election result. People win or enter a contest. A contest is often shorter and lighter than a tournament."
+  },
+  "cooperation": {
+    "mis": [
+      {
+        "w": "We need cooperations.",
+        "r": "We need more cooperation.",
+        "why": "Cooperation is uncountable."
+      },
+      {
+        "w": "Cooperation to the police is required.",
+        "r": "Cooperation with the police is required.",
+        "why": "Use with."
+      }
+    ],
+    "u": "Cooperation means working together toward a shared goal: cooperation between the two countries. It is uncountable and takes with or between. Thank you for your cooperation is a polite sign. In cooperation with means together with. The verb is cooperate, also spelled co-operate in British English. Collaboration is similar, often for creative work."
+  }
+}
