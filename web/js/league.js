@@ -61,7 +61,7 @@
         <span class="lg-hc-tx"><span class="lg-hc-t">${title}</span><span class="muted small">${sub}</span></span>
         ${cta}</${tag}>`;
     if (!window.Sync || !window.Sync.user) {
-      el.innerHTML = card('div', '', UI.icon('trophy'), 'rgba(245,158,11,.15)', '#f59e0b', `<b>${t('Giải đấu tuần')}</b>`, t('Thi đua XP cùng 30 người học, thăng hạng mỗi tuần'), `<a class="btn sm primary lg-hc-cta" href="#/league">${t('Khám phá')} →</a>`);
+      el.innerHTML = card('div', '', UI.icon('trophy'), 'color-mix(in srgb, var(--gold) 15%, transparent)', 'var(--gold)', `<b>${t('Giải đấu tuần')}</b>`, t('Thi đua XP cùng 30 người học, thăng hạng mỗi tuần'), `<a class="btn sm primary lg-hc-cta" href="#/league">${t('Khám phá')} →</a>`);
       return;
     }
     try {

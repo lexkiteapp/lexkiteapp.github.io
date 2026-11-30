@@ -9,7 +9,7 @@
   // Màu chặng: dẫn xuất từ bảng màu thương hiệu (docs/BRAND-RULES.md), chữ trắng đạt tương phản AA (≥ 5:1).
   // CEFR theo bảng quy đổi IELTS ↔ CEFR của Cambridge (B1 ≈ 4.0–5.0, B2 ≈ 5.5–6.5, C1 ≈ 7.0–8.0); "cando" = mục tiêu đầu ra của chặng.
   const STAGES = [
-    { id: 's0', get name() { return t('Chặng 0 · Từ cốt lõi'); }, band: 'Band 4.0 – 5.0', cefr: 'A1 – B1', color: '#17595A', get desc() { return t('Những từ thông dụng nhất tiếng Anh (NGSL) – nền móng cho người mới'); },
+    { id: 's0', get name() { return t('Chặng 0 · Từ cốt lõi'); }, band: 'Band 4.0 – 5.0', cefr: 'A1 – B1', color: 'var(--done-ink)', get desc() { return t('Những từ thông dụng nhất tiếng Anh (NGSL) – nền móng cho người mới'); },
       get cando() { return t('Hiểu và dùng các từ thông dụng nhất trong hội thoại và bài đọc hằng ngày'); }, get units() { return CORE.flatMap(subIds); } },
     { id: 's1', get name() { return t('Chặng 1 · Nền tảng'); }, band: 'Band 5.5 – 6.0', cefr: 'B1 – B2', color: '#1E7A4C', get desc() { return t('Từ vựng chủ đề quen thuộc trong Speaking Part 1–2'); },
       get cando() { return t('Nói và viết về chủ đề quen thuộc: học tập, công việc, sức khỏe, du lịch'); }, units: ['education', 'work', 'health', 'travel', 'society', 'technology', 'food', 'sport'] },
