@@ -13,6 +13,9 @@ export const SOURCES = PRIORITY.map(f => (f === 'data.js' ? 'web/js/data.js' : l
 
 // Cụm hay gặp (collocation) viết tay: content/lexicon/col.json { 'từ#loại': 'cụm 1|cụm 2|cụm 3' } – chỉ lấp ô col TRỐNG (không ghi đè nguồn/overrides)
 export const colExtra = () => { try { return JSON.parse(rd('content/lexicon/col.json')); } catch { return {}; } };
+// col có sẵn từ nguồn (không phải do col.json điền) – điểm xếp hạng/“trang mỏng” KHÔNG tính col.json để tập trang SEO ổn định khi col.json lớn dần
+let COL_AUTO = null;
+export const hasBaseCol = e => { if (!(e.col || []).length) return false; COL_AUTO ||= new Set(Object.entries(colExtra()).map(([k, v]) => k.split('#')[0] + '|' + v)); return !COL_AUTO.has(e.word + '|' + e.col.join('|')); };
 const ROW = /^(\s*)\[\s*'(.*)\](,?)\s*$/;
 export function parseRow(line) {
   const m = ROW.exec(line);
