@@ -1625,7 +1625,7 @@
 | t2s_cheerup | 100.0 | 100.0 | banked | 46323368007 |
 | t2s_cheesy | 100.0 | 100.0 | banked | 46305964174 |
 | t2s_chefskiss | 100.0 | 100.0 | banked | 46310739029 |
-| t2s_chinup | – | – | red ×2: short: no render; wide: no render | 46487390408 |
+| t2s_chinup | – | – | red ×3: short: no render; wide: no render | 46487390408 |
 | t2s_chipin | 100.0 | 100.0 | banked | 46487390408 |
 | t2s_circleback | 100.0 | 100.0 | banked | 46305964174 |
 | t2s_clapback | – | – | red ×2: short: no render; wide: no render | 46314557715 |
@@ -1649,7 +1649,7 @@
 | t2s_dressedtoimpress | – | – | red ×2: short: no render; wide: no render | 46301832162 |
 | t2s_drip | – | – | red ×2: short: no render; wide: no render | 46314557715 |
 | t2s_dropby | – | – | red ×2: short: no render; wide: no render | 46441770902 |
-| t2s_epicfail | – | – | red ×1: short: no render; wide: no render | 46487390408 |
+| t2s_epicfail | – | – | red ×2: short: no render; wide: no render | 46487390408 |
 | t2s_epicwin | 100.0 | 100.0 | banked | 46487390408 |
 | t2s_fairenough | 100.0 | 100.0 | banked | 46305964174 |
 | t2s_finebyme | 100.0 | 100.0 | banked | 46323368007 |
@@ -1667,7 +1667,7 @@
 | t2s_justkidding | 100.0 | 100.0 | banked | 46310739029 |
 | t2s_lame | – | – | red ×2: short: no render; wide: no render | 46477468129 |
 | t2s_legit | 100.0 | 100.0 | banked | 46441770902 |
-| t2s_ngl | – | – | red ×1: short: no render; wide: no render | 46487390408 |
+| t2s_ngl | – | – | red ×2: short: no render; wide: no render | 46487390408 |
 | t2s_nocap | 100.0 | 100.0 | banked | 46280020668 |
 | t2s_pigout | 100.0 | 100.0 | banked | 46280020668 |
 | t2s_salty | 100.0 | 100.0 | banked | 46280020668 |
