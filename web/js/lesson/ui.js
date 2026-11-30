@@ -515,7 +515,7 @@
   function submit(ans, heard, idk) {
     if (!L || L.checked) return; L.checked = true; L.fbAt = Date.now(); L.ans = ans;
     const it = L.sess.cur, ok = idk ? false : E.check(it, ans);
-    L.sess.maxRetry = (L.reQ || 0) >= Math.max(3, Math.ceil(L.sess.total / 3)) ? 0 : 2; // quỹ gặp lại cả bài: sai nhiều vẫn có đích, không lặp mãi
+    L.sess.maxRetry = (L.reQ || 0) >= Math.max(2, Math.ceil(L.sess.total / 5)) ? 0 : 2; // quỹ gặp lại cả bài: sai nhiều vẫn có đích, không lặp mãi
     const r = L.sess.answer(ok); if (r && r.requeued) L.reQ = (L.reQ || 0) + 1;
     document.querySelectorAll('#lsnBody button, #lsnIn').forEach(x => { x.disabled = true; }); // đã chấm: khóa đáp án (luật QA)
     bar(it);
