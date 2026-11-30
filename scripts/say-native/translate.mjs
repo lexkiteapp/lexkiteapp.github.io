@@ -27,25 +27,30 @@ const T0 = Date.now(), MAX_MS = +arg('--max-min', 32) * 60e3, late = () => Date.
 const sortOut = O => Object.fromEntries(Object.keys(O).sort().map(k => [k, Object.fromEntries(LANGS.filter(l => O[k][l]).map(l => [l, O[k][l]]))]));
 const saveM = () => fs.writeFileSync(F, JSON.stringify(sortOut(M), null, 1) + '\n');
 let kept = 0, empty = 0;
+const HINT = ' | Previous rendering REJECTED by native reviewers – do NOT repeat: %s. Give a different natural native-speaker rendering (a short natural paraphrase if there is no equivalent; in a sentence keep the English slang term in parentheses after the native equivalent, fully grammatical).';
+const withAvoid = (x, lang) => { const r = REJ[lang + '|' + x.k]; return r && r.length ? { ...x, def: (x.def || '').slice(0, 100) + HINT.replace('%s', r.slice(-2).join(' / ').slice(0, 70)), odef: x.def } : x; };   // gửi qua `def` (lexai đã triển khai bỏ trường lạ)
+const unAvoid = x => (x.odef !== undefined ? { ...x, def: x.odef, odef: undefined } : x);
+const REJ = {};   // 'lang|k' → bản dịch đã bị loại trong lượt này (gửi lại làm avoid)
 // --lines N: Slang Card L1 clips (gen.py --slang-l1) also show the hook + the example in the page language. The first N slang episodes of the batch
 // (auto.json t2s_* order) get both lines translated into all 14 languages (vi included – the card's vi is only the gloss), sense-locked by the card,
 // the English slang kept verbatim; same 2-judge rule. Stored apart from the word meanings: content/say-native/slang-lines.json.
 const NL = +arg('--lines', 0), LF = ROOT + 'content/say-native/slang-lines.json', LN = fs.existsSync(LF) ? JSON.parse(fs.readFileSync(LF, 'utf8')) : {};
 for (const lang of (process.argv.includes('--lines-only') ? [] : want)) {
   if (late()) { console.log(`meanings: time budget reached before ${lang} – the next run continues`); break; }
-  for (let round = 0; round < 2 && !late(); round++) {
+  for (let round = 0; round < 3 && !late(); round++) {   // 3 vòng: từ vòng 2 gửi kèm các bản đã bị giám khảo loại (avoid) để dịch cách khác
     const todo = items.filter(x => REDO && round === 0 || !(M[x.k] && M[x.k][lang]));
     if (!todo.length) break;
     for (let i = 0; i < todo.length; i += 12) {
       if (late()) break;
-      const part = todo.slice(i, i + 12), g = await AI.gen({ mode: 'translate', lang, items: part });
+      const part = todo.slice(i, i + 12).map(x => withAvoid(x, lang)), g = await AI.gen({ mode: 'translate', lang, items: part });
       if (!g || !g.out) continue;
-      const cand = part.filter(x => typeof g.out[x.k] === 'string' && g.out[x.k].trim()).map(x => ({ ...x, tr: g.out[x.k].trim() }));
+      const cand = part.filter(x => typeof g.out[x.k] === 'string' && g.out[x.k].trim()).map(x => ({ ...unAvoid(x), tr: g.out[x.k].trim() }));
       if (!cand.length) continue;
       const { a, b } = await AI.judgePair({ mode: 'judge', lang, items: cand });
       for (const x of cand) {
         const ok = score(a, x.k) >= 4 && score(b, x.k) >= 4;
         if (ok) { (M[x.k] = M[x.k] || {})[lang] = x.tr; kept++; }
+        if (!ok) (REJ[lang + '|' + x.k] = REJ[lang + '|' + x.k] || []).push(x.tr);
         console.log(`${lang} ${ok ? '✓' : '✗'} ${x.w} → ${x.tr}  [${a && a.model}:${score(a, x.k)} ${b && b.model}:${score(b, x.k)}]`);
       }
     }
@@ -69,17 +74,18 @@ async function runLines() {   // after the meanings (every L1 row needs its mean
             { k: `${k}|ex`, w: it.example.text, pos: 'sentence', def: `${d}. "${it.key}" means: ${it.mean}`, ex: it.example.ctx }]; });
   for (const lang of (arg('--langs', '') || LANGS.join(',')).split(',').filter(l => LANGS.includes(l) && l !== 'vi')) {   // vi lines are hand-written on the card (vi_hook / vi_ex)
     if (late()) { console.log(`lines: time budget reached before ${lang} – the next run continues`); break; }
-    for (let round = 0; round < 2 && !late(); round++) {
+    for (let round = 0; round < 3 && !late(); round++) {
       const todo = lines.filter(x => !(LN[x.k] && LN[x.k][lang])); if (!todo.length) break;
       for (let i = 0; i < todo.length; i += 10) {
         if (late()) break;
-        const part = todo.slice(i, i + 10), g = await AI.gen({ mode: 'translate', lang, items: part }); if (!g || !g.out) continue;
-        const cand = part.filter(x => typeof g.out[x.k] === 'string' && g.out[x.k].trim()).map(x => ({ ...x, tr: g.out[x.k].trim() })); if (!cand.length) continue;
+        const part = todo.slice(i, i + 10).map(x => withAvoid(x, lang)), g = await AI.gen({ mode: 'translate', lang, items: part }); if (!g || !g.out) continue;
+        const cand = part.filter(x => typeof g.out[x.k] === 'string' && g.out[x.k].trim()).map(x => ({ ...unAvoid(x), tr: g.out[x.k].trim() })); if (!cand.length) continue;
         const { a, b } = await AI.judgePair({ mode: 'judge', lang, items: cand });
         for (const x of cand) {
           const slangKept = x.tr.toLowerCase().includes(x.k.split('|')[0].split(' ')[0]) || x.k.endsWith('|hook');   // the example must keep the English slang
           const ok = score(a, x.k) >= 4 && score(b, x.k) >= 4 && slangKept;
           if (ok) { (LN[x.k] = LN[x.k] || {})[lang] = x.tr; kept++; }
+          if (!ok) (REJ[lang + '|' + x.k] = REJ[lang + '|' + x.k] || []).push(x.tr);
           console.log(`lines ${lang} ${ok ? '✓' : '✗'} ${x.w} → ${x.tr}  [${a && a.model}:${score(a, x.k)} ${b && b.model}:${score(b, x.k)}${slangKept ? '' : ' slang-lost'}]`);
         }
       }
