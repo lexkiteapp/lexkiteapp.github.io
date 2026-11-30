@@ -15,16 +15,26 @@ jobs:
   # luật 11 (làn nhanh trước làn nặng, scripts/test/ci-policy.mjs): trên PR việc nặng chỉ chạy khi `npm test` đã XANH cùng sha (hoặc PR có nhãn `ready`) – đỏ/chưa xong thì mọi job dưới là skipped
   # (không chiếm runner); npm-test.yml job `heavy` chạy lại lượt này ngay khi npm test xanh (scripts/ci/heavy-rerun.mjs). Lỗi API → mở cổng (không mất kiểm).
   gate:
+    # ci-policy: baseline-gate – PR sửa baseline ratchet của workflow này (bảng scripts/ci/baseline-gate.mjs) PHẢI chạy cổng nặng dù không nhãn (#2427 hạ baseline tay, cổng skipped). Gate chạy mọi PR (rẻ: step b); không nhãn + không đổi baseline → g/s bỏ qua → go rỗng → việc nặng skipped; đổi baseline hoặc lỗi API → mở cổng
     # luật 18 (CI làn nhanh, 16/11): PR chỉ chờ làn nhanh – việc nặng bỏ qua trên PR (skipped, không tốn máy), chạy SAU gộp trên push main; nhãn ready-heavy/ready = chạy nặng ngay trên PR
-    if: ${{ github.event_name != 'pull_request' || contains(github.event.pull_request.labels.*.name, 'ready-heavy') || contains(github.event.pull_request.labels.*.name, 'ready') }}
     runs-on: ubuntu-latest
     timeout-minutes: 3
     permissions: { contents: read, checks: read, pull-requests: read }
     outputs: { go: '${{ steps.g.outputs.go == ''true'' && steps.s.outputs.ok != ''false'' && ''true'' || ''false'' }}' }   # + phạm vi PR (scripts/ci/pr-scope.mjs, cần: ui)
     steps:
+      - id: b
+        env: { GH_TOKEN: '${{ github.token }}', EV: '${{ github.event_name }}', REPO: '${{ github.repository }}', PR: '${{ github.event.pull_request.number }}', HEAVY: '${{ contains(github.event.pull_request.labels.*.name, ''ready-heavy'') || contains(github.event.pull_request.labels.*.name, ''ready'') }}' }
+        run: |
+          run=true; bl=false
+          if [ "$EV" = pull_request ] && [ "$HEAVY" != true ]; then
+            run=false; mkdir -p scripts/ci
+            out=$(gh api -H 'Accept: application/vnd.github.raw' "repos/$REPO/contents/scripts/ci/baseline-gate.mjs?ref=$GITHUB_SHA" > scripts/ci/baseline-gate.mjs 2>/dev/null && node scripts/ci/baseline-gate.mjs --repo "$REPO" --pr "$PR" --workflow teacher-native.yml) || out=baseline=true
+            case "$out" in *baseline=false*) ;; *) run=true; bl=true; echo "baseline đổi (hoặc lỗi API → mở cổng): chạy cổng nặng không cần nhãn" ;; esac
+          fi
+          echo "run=$run" >> "$GITHUB_OUTPUT"; echo "baseline=$bl" >> "$GITHUB_OUTPUT"
       # phạm vi PR (docs/CI-RUNNERS.md › Phạm vi PR): PR chỉ đổi nội dung/chữ dịch/backend → job nặng skipped (required-gate tính đạt); lỗi API → vẫn chạy
       - id: s
-        if: github.event_name == 'pull_request'
+        if: github.event_name == 'pull_request' && steps.b.outputs.run == 'true' && steps.b.outputs.baseline != 'true'
         continue-on-error: true
         env: { GH_TOKEN: '${{ github.token }}', REPO: '${{ github.repository }}', PR: '${{ github.event.pull_request.number }}', LX_ACT: '${{ github.event.action }}', LX_BEF: '${{ github.event.before }}', LX_HEAD: '${{ github.event.pull_request.head.sha }}', LX_READY: '${{ contains(github.event.pull_request.labels.*.name, ''ready'') }}', FIX: '${{ contains(github.event.pull_request.labels.*.name, ''main-red-fix'') }}' }
         run: |
@@ -33,6 +43,7 @@ jobs:
           for f in scripts/ci/pr-scope.mjs .github/workflows/teacher-native.yml; do gh api -H 'Accept: application/vnd.github.raw' "repos/$REPO/contents/$f?ref=$GITHUB_SHA" > "$f"; done
           node scripts/ci/pr-scope.mjs --repo "$REPO" --pr "$PR" --workflow .github/workflows/teacher-native.yml --need ui --carry "$LX_ACT|$LX_BEF|$LX_HEAD|$LX_READY"
       - id: g
+        if: steps.b.outputs.run == 'true'
         env: { GH_TOKEN: '${{ github.token }}', EV: '${{ github.event_name }}', SHA: '${{ github.event.pull_request.head.sha }}', REPO: '${{ github.repository }}', READY: '${{ contains(github.event.pull_request.labels.*.name, ''ready'') }}', FIX: '${{ contains(github.event.pull_request.labels.*.name, ''main-red-fix'') }}' }
         run: |
           go=true
