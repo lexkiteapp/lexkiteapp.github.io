@@ -1627,7 +1627,7 @@
 | t2s_clapback | – | – | red ×2: short: no render; wide: no render | 46314557715 |
 | t2s_classact | – | – | red ×2: short: no render; wide: no render | 46323368007 |
 | t2s_clickbait | 100.0 | 100.0 | banked | 46318557364 |
-| t2s_clutch | – | 100.0 | red ×1: short: no render | 46441770902 |
+| t2s_clutch | – | 100.0 | red ×2: short: no render | 46441770902 |
 | t2s_comedownwith | 100.0 | 100.0 | banked | 46318557364 |
 | t2s_comfortfood | 100.0 | 100.0 | banked | 46323368007 |
 | t2s_cooked | 100.0 | 100.0 | banked | 46310739029 |
@@ -1640,7 +1640,7 @@
 | t2s_drama | 100.0 | 100.0 | banked | 46388040267 |
 | t2s_dressedtoimpress | – | – | red ×2: short: no render; wide: no render | 46301832162 |
 | t2s_drip | – | – | red ×2: short: no render; wide: no render | 46314557715 |
-| t2s_dropby | – | – | red ×1: short: no render; wide: no render | 46441770902 |
+| t2s_dropby | – | – | red ×2: short: no render; wide: no render | 46441770902 |
 | t2s_fairenough | 100.0 | 100.0 | banked | 46305964174 |
 | t2s_finebyme | 100.0 | 100.0 | banked | 46323368007 |
 | t2s_fitcheck | 100.0 | 100.0 | banked | 46388040267 |
