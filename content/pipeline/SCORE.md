@@ -6,7 +6,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 
 | Mảng | Điểm | Sàn | Độ phủ | Qua cổng | Lỗi |
 |---|---|---|---|---|---|
-| Kho từ | **61.1** | 61 | 61.1% | 100% | 0 |
+| Kho từ | **61.1** | 61.1 | 61.1% | 100% | 0 |
 | Ngữ pháp | **72.8** | 72.8 | 72.8% | 100% | 0 |
 | Giao tiếp | **89.7** | 89.7 | 89.7% | 100% | 0 |
 | 4 kỹ năng | **97.6** | 97.6 | 97.6% | 100% | 0 |
@@ -15,12 +15,12 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 | Khung Can-do | **82.6** | 82.6 | 82.6% | 100% | 0 |
 | Dễ học – dễ nhớ | **91.8** | 91.8 | 91.8% | 100% | 0 |
 | i18n | **83.1** | 83.1 | 83.1% | 100% | 0 |
-| Đích es | **68.7** | 68.7 | 68.7% | 100% | 0 |
-| Đích fr | **90.9** | 90.9 | 90.9% | 100% | 0 |
+| Đích es | **83.8** | 83.8 | 83.8% | 100% | 0 |
+| Đích fr | **100** | 100 | 100% | 100% | 0 |
 | Đích ja | **66.3** | 66.3 | 66.3% | 100% | 0 |
 | Đích ko | **66.3** | 66.3 | 66.3% | 100% | 0 |
 | Đích pt | **66.3** | 66.3 | 66.3% | 100% | 0 |
-| Ngôn ngữ đích | **71.7** | 71.7 | 0% | 100% | 0 |
+| Ngôn ngữ đích | **76.5** | 76.5 | 0% | 100% | 0 |
 
 ## Kho từ
 
@@ -142,11 +142,11 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 |---|---|---|---|
 | từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4) (chưa làm) | 1575 / 3000 | 53% | 30 |
 | điểm ngữ pháp A1–B2 (chưa làm) | 165 / 165 | 100% | 10 |
-| câu điền từ (3/điểm) (chưa làm) | 375 / 495 | 76% | 15 |
-| mục Can-do (15 ngôn ngữ) (chưa làm) | 125 / 150 | 83% | 10 |
+| câu điền từ (3/điểm) (chưa làm) | 495 / 495 | 100% | 15 |
+| mục Can-do (15 ngôn ngữ) (chưa làm) | 165 / 150 | 100% | 10 |
 | cuộc gọi AI A1→B2+ (chưa làm) | 24 / 24 | 100% | 10 |
 | chủ đề phát âm (chưa làm) | 8 / 8 | 100% | 5 |
-| kiểm tra cấp độ trong khóa (chưa làm) | 0 / 40 | 0% | 8 |
+| kiểm tra cấp độ trong khóa (chưa làm) | 40 / 40 | 100% | 8 |
 
 ## Đích fr
 
@@ -158,7 +158,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 | mục Can-do (15 ngôn ngữ) (chưa làm) | 168 / 150 | 100% | 10 |
 | cuộc gọi AI A1→B2+ (chưa làm) | 37 / 24 | 100% | 10 |
 | chủ đề phát âm (chưa làm) | 12 / 8 | 100% | 5 |
-| kiểm tra cấp độ trong khóa (chưa làm) | 0 / 40 | 0% | 8 |
+| kiểm tra cấp độ trong khóa (chưa làm) | 40 / 40 | 100% | 8 |
 
 ## Đích ja
 

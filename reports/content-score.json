@@ -567,8 +567,8 @@
   },
   "target:es": {
    "name": "Đích es",
-   "score": 68.7,
-   "coverage": 68.7,
+   "score": 83.8,
+   "coverage": 83.8,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -588,14 +588,14 @@
     },
     {
      "k": "câu điền từ (3/điểm)",
-     "have": 375,
+     "have": 495,
      "std": 495,
      "w": 15,
      "future": true
     },
     {
      "k": "mục Can-do (15 ngôn ngữ)",
-     "have": 125,
+     "have": 165,
      "std": 150,
      "w": 10,
      "future": true
@@ -616,7 +616,7 @@
     },
     {
      "k": "kiểm tra cấp độ trong khóa",
-     "have": 0,
+     "have": 40,
      "std": 40,
      "w": 8,
      "future": true
@@ -625,8 +625,8 @@
   },
   "target:fr": {
    "name": "Đích fr",
-   "score": 90.9,
-   "coverage": 90.9,
+   "score": 100,
+   "coverage": 100,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -674,7 +674,7 @@
     },
     {
      "k": "kiểm tra cấp độ trong khóa",
-     "have": 0,
+     "have": 40,
      "std": 40,
      "w": 8,
      "future": true
@@ -857,7 +857,7 @@
   },
   "target": {
    "name": "Ngôn ngữ đích",
-   "score": 71.7,
+   "score": 76.5,
    "coverage": 0,
    "pass": 100,
    "errors": 0,
