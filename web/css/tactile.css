@@ -1,5 +1,5 @@
 /* Tactile (lõi) – lớp dùng chung (app, add-on, web, nhúng). Màu từ brand/tokens.json; đổi phong cách = đổi biến :root. Phần mở rộng (lựa chọn A–D, tấm trượt, thẻ giáo viên): tactile-x.css. docs/DESIGN-SYSTEM.md §0 */
-:root{--r-card:16px;--r-pill2:24px;--r-tile:12px;--lip-h:4px;--press:3px;--lip:0 var(--lip-h) 0 var(--ledge);--hi:inset 0 1px 0 rgba(255,255,255,.08);--elev-card:0 6px 18px -8px rgba(15,61,62,.16);--elev-sheet:0 -8px 28px rgba(15,61,62,.14);--cta-grad:linear-gradient(180deg,var(--cta-1),var(--cta-2));--cta-shadow:0 5px 0 var(--cta-lip),0 12px 24px -6px color-mix(in srgb,var(--cta-2) 22%,transparent);--font-display:"Bricolage Grotesque",var(--font,system-ui,sans-serif);--track:.06em}
+:root{--title-fs:23px;--title-fs-d:28px;--r-card:16px;--r-pill2:24px;--r-tile:12px;--lip-h:4px;--press:3px;--lip:0 var(--lip-h) 0 var(--ledge);--hi:inset 0 1px 0 rgba(255,255,255,.08);--elev-card:0 6px 18px -8px rgba(15,61,62,.16);--elev-sheet:0 -8px 28px rgba(15,61,62,.14);--cta-grad:linear-gradient(180deg,var(--cta-1),var(--cta-2));--cta-shadow:0 5px 0 var(--cta-lip),0 12px 24px -6px color-mix(in srgb,var(--cta-2) 22%,transparent);--font-display:"Bricolage Grotesque",var(--font,system-ui,sans-serif);--track:.06em}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--elev-card:0 8px 24px -10px rgba(0,0,0,.4);--elev-sheet:0 -8px 32px rgba(0,0,0,.45);--hi:inset 0 1px 0 rgba(255,255,255,.06)}
 }
 :root[data-theme="dark"]{--elev-card:0 8px 24px -10px rgba(0,0,0,.4);--elev-sheet:0 -8px 32px rgba(0,0,0,.45);--hi:inset 0 1px 0 rgba(255,255,255,.06)}
@@ -17,7 +17,13 @@
 .tk-bar{display:block;height:10px;border-radius:999px;background:var(--surface-3);overflow:hidden}
 .tk-bar>i{display:block;height:100%;border-radius:999px;background:var(--done);transition:width .18s ease}
 .tk-bar[style*="--seg"]{-webkit-mask:repeating-linear-gradient(90deg,black 0 calc(100% / var(--seg) - 5px),transparent 0 calc(100% / var(--seg)));mask:repeating-linear-gradient(90deg,black 0 calc(100% / var(--seg) - 5px),transparent 0 calc(100% / var(--seg)))}
-.tk-display,.page-head h1{font-family:var(--font-display);letter-spacing:-.015em;color:var(--heading,var(--text))}
+.tk-display,.page-head h1,#view h1,.home-hero-t,.pl-h,.sty-q{font-family:var(--font-display);letter-spacing:-.015em;color:var(--heading,var(--text))}
+@media (max-width:900px){
+  .page-head h1,#view h1,.home-hero-t,.pl-h,.sty-q{font-size:var(--title-fs) !important;line-height:1.25}
+}
+@media (min-width:901px){
+  .page-head h1,#view h1,.home-hero-t,.pl-h,.sty-q{font-size:var(--title-fs-d) !important;line-height:1.25}
+}
 .tk-num{font-family:var(--font-display);font-variant-numeric:tabular-nums}
 @media (prefers-reduced-motion:reduce){.tk-bar>i{transition:none}
 }

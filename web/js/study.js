@@ -122,7 +122,7 @@
     if (query && query.get && query.get('hub') === '1' && window.Ux1 && Ux1.reviewHub && self.ST2 && ST2.review && App.ux1On && App.ux1On()) { Ux1.reviewHub(); return; }
     if (!Object.keys(state.cards).length) {
       document.body.classList.remove('focus'); // chưa có thẻ → không có phiên ôn: giữ thanh tab để người dùng đi tiếp (không kẹt)
-      view.innerHTML = `<div class="study-wrap"><div class="card empty"><div class="em">🃏</div><h2>${t('Chưa có flashcard nào')}</h2><p>${t('Thêm từ từ thư viện hoặc tra từ điển để bắt đầu.')}</p><div class="row center"><a class="btn primary" href="#/library">${t('Mở thư viện')}</a><a class="btn" href="#/dict">${t('Tra từ')}</a></div></div></div>`;
+      view.innerHTML = `<div class="study-wrap"><div class="card empty"><div class="em">🃏</div><h1>${t('Chưa có flashcard nào')}</h1><p>${t('Thêm từ từ thư viện hoặc tra từ điển để bắt đầu.')}</p><div class="row center"><a class="btn primary" href="#/library">${t('Mở thư viện')}</a><a class="btn" href="#/dict">${t('Tra từ')}</a></div></div></div>`;
       return;
     }
     session = {

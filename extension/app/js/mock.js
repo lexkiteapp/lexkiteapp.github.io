@@ -132,7 +132,7 @@
     const intro = (k, html, go) => {
       const s = SKILLS().find(x => x[0] === k);
       const left = window.ExamClock ? ExamClock.saved(CK(k)) : null;
-      view.innerHTML = `${bar(s[2])}<div class="study-wrap"><div class="card celebrate empty"><div class="em">${s[1]}</div><h2>${s[2]}</h2>${html}<button class="btn primary lg" id="mkStart">${left != null ? t('Tiếp tục {skill} · còn {t}', { skill: s[2], t: ExamClock.fmt(left) }) : t('Bắt đầu {skill}', { skill: s[2] })}</button></div></div>`;
+      view.innerHTML = `${bar(s[2])}<div class="study-wrap"><div class="card celebrate empty"><div class="em">${s[1]}</div><h1>${s[2]}</h1>${html}<button class="btn primary lg" id="mkStart">${left != null ? t('Tiếp tục {skill} · còn {t}', { skill: s[2], t: ExamClock.fmt(left) }) : t('Bắt đầu {skill}', { skill: s[2] })}</button></div></div>`;
       bindQuit(); $('#mkStart').onclick = () => { keep(); go(); }; // cú bấm thật: mở khóa âm thanh + lưu "đang làm kỹ năng này" để tải lại trang tiếp tục được
     };
 
