@@ -142,7 +142,7 @@
   async function start(reason) {
     if (state !== 'idle' || !allowed()) return;
     if (!P.reasonOk(reason, sessions())) return;
-    await gpuDetect(); const dev = P.tier(env()) === 'gpu' ? 'webgpu' : 'wasm', isC = dev === 'webgpu' ? ls.get('lk.kl.okg') === VER : cached;
+    await gpuDetect; const dev = P.tier(env()) === 'gpu' ? 'webgpu' : 'wasm', isC = dev === 'webgpu' ? ls.get('lk.kl.okg') === VER : cached;
     state = 'check'; const free = isC ? null : await freeBytes(); state = 'idle';
     const c = navigator.connection || {};
     why = P.netWhy({ saveData: c.saveData, eff: c.effectiveType, type: c.type, metered: c.metered, mobile: isMobile(), cell: ls.get('lk.kl.cell') === '1', free, hidden: document.hidden, cached: isC });
