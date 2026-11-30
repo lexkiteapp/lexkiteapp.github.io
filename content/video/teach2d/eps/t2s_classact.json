@@ -11,9 +11,8 @@
  "lines": [
   {
    "id": "h",
-   "text": "He thanked everyone, even rivals!",
-   "pause": 0.55,
-   "speed": 1.4
+   "text": "He thanked even rivals!",
+   "pause": 0.55
   },
   {
    "id": "k",
@@ -76,15 +75,15 @@
  },
  "hook": {
   "line": "h",
-  "text": "He thanked everyone, even rivals!"
+  "text": "He thanked even rivals!"
  },
  "src": {
   "slang": "class act"
  },
  "est": {
-  "words": 21,
-  "seconds": 11.2,
-  "wpm": 113
+  "words": 20,
+  "seconds": 10.8,
+  "wpm": 111
  },
  "publish": {
   "title": "What does \"class act\" mean?",
@@ -98,7 +97,7 @@
    "#englishtips"
   ],
   "link": "https://lexkite.com/app/#/phrases",
-  "script_words": 13,
+  "script_words": 12,
   "platforms": {
    "youtube": {
     "title": "What does \"class act\" mean?",

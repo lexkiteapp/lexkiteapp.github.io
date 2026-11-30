@@ -274,7 +274,7 @@
           </div>
         </div>
       </div>
-      <div id="actions" class="grade-bar"><button class="btn primary lg block" id="flipBtn">${t('Lật thẻ')}</button></div>
+      <div id="actions" class="grade-bar"><button class="btn primary lg block" id="flipBtn" data-lk-primary>${t('Lật thẻ')}</button></div>
       <p class="muted tiny center kbd-hint" style="margin-top:1rem">${t('Phím tắt: <span class="kbd">Space</span> lật · <span class="kbd">1</span>–<span class="kbd">4</span> chấm điểm · <span class="kbd">P</span> phát âm')} · <span class="kbd">Z</span> ${t('hoàn tác')}</p>
     </div>`;
     App.bindCommon();
@@ -295,7 +295,7 @@
       $('#flash').classList.add('flipped');
       updateKit('happy');
       const labels = [[t('Quên'), 'g-again'], [t('Khó'), 'g-hard'], [t('Nhớ'), 'g-good'], [t('Dễ'), 'g-easy']];
-      $('#actions').innerHTML = `<div class="grades" role="group" aria-label="${t('Chấm mức độ nhớ')}">${labels.map(([l, cls], i) => { const p = SRS.preview(c.srs, i); return `<button class="btn ${cls}" data-grade="${i}" aria-keyshortcuts="${i + 1}" aria-label="${esc(l)} · ${esc(p)} (${i + 1})"><b>${l}</b><small>${p}</small><kbd class="g-k" aria-hidden="true">${i + 1}</kbd></button>`; }).join('')}</div>`;
+      $('#actions').innerHTML = `<div class="grades" role="group" aria-label="${t('Chấm mức độ nhớ')}">${labels.map(([l, cls], i) => { const p = SRS.preview(c.srs, i); return `<button class="btn ${cls}" data-grade="${i}"${i === 2 ? ' data-lk-primary' : ''} aria-keyshortcuts="${i + 1}" aria-label="${esc(l)} · ${esc(p)} (${i + 1})"><b>${l}</b><small>${p}</small><kbd class="g-k" aria-hidden="true">${i + 1}</kbd></button>`; }).join('')}</div>`;
       $$('[data-grade]').forEach(b => b.onclick = () => grade(+b.dataset.grade, b));
       if (rev || state.settings.autoSpeak) say();
     };
@@ -673,6 +673,7 @@
     const stage = new Map(items.map(w => [w.word, 0])); // 0: chọn nghĩa, 1: chọn từ, 2: gõ từ, 3: xong
     const STAGES = ['mcq-vi', 'type-listen', 'type-spell']; // nhận diện → nghe & viết lại → tự nhớ ra cách viết
     let queue = shuffle(items), mistakes = 0, answered = 0;
+    const missBy = new Map(); // từ → số lần sai trong phiên; sai lần 2 → đóng từ này (đã hiện đáp án đúng), không bắt lặp mãi
     const introduced = new Set(), knownSkip = new Set();
     const title = `🧠 ${t('Học thông minh')} · ${esc(srcName(src))}`;
     const next = () => {
@@ -736,7 +737,7 @@
       renderQuestion($('#qbox'), { type: STAGES[st], w, list }, (ok, el) => {
         answered++;
         if (ok) { stage.set(w.word, st + 1); App.reward({ xp: Game.xpFor('step') }, el); }
-        else { mistakes++; stage.set(w.word, Math.max(0, st - 1)); }
+        else { mistakes++; stage.set(w.word, Math.max(0, st - 1)); const m = (missBy.get(w.word) || 0) + 1; missBy.set(w.word, m); if (m >= 2) stage.set(w.word, 3); }
         if (stage.get(w.word) < 3) queue.splice(Math.min(queue.length, 2 + Math.floor(Math.random() * 2)), 0, w);
         next();
       });

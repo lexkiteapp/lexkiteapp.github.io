@@ -95,7 +95,7 @@
     const [k, id] = p.split(':');
     return k === 'f' ? t('Khung {name}', { name: { teal: 'Teal', ice: t('Băng'), fire: t('Lửa'), gold: t('Vàng'), night: t('Đêm'), rainbow: t('Cầu vồng'), leaf: t('Lá thu'), snow: t('Tuyết'), bloom: t('Hoa xuân') }[id] || id }) : (STICKERS[id] || '') + ' ' + t('Nhãn dán');
   };
-  const prizeArt = p => { const [k, id] = p.split(':'); return k === 'f' ? `<span class="ret-frame" style="background:${FRAMES[id]}"><span>${esc((state.user && (state.user.displayName || '')[0]) || 'L')}</span></span>` : `<span class="ret-stk" data-noicon>${STICKERS[id] || '⭐'}</span>`; };
+  const prizeArt = p => { const [k, id] = p.split(':'); return k === 'f' ? `<span class="ret-frame rf-${id}"><span>${esc((state.user && (state.user.displayName || '')[0]) || 'L')}</span></span>` : `<span class="ret-stk" data-noicon>${STICKERS[id] || '⭐'}</span>`; };
 
   const CSS = `.ret-week{display:flex;align-items:center;gap:.7rem;padding:.75rem .9rem;margin:.8rem 0;text-decoration:none;color:var(--text)}
 .ret-days{display:grid;grid-template-columns:repeat(7,1fr);gap:.25rem;flex:1;min-width:0}
@@ -121,6 +121,7 @@
 .ret-tile.open{border-style:solid;border-color:var(--primary);animation:retPop .45s ease-out;cursor:default}
 .ret-next{min-height:52px;font-size:1.1rem;max-width:360px;margin:0 auto}
 body[data-ret-frame] .avatar{padding:2px;background:var(--ret-frame)}
+${Object.keys(FRAMES).map(k => `.rf-${k}{background:${FRAMES[k]}}`).join("")}
 @keyframes retPop{0%{transform:scale(.6);opacity:0}70%{transform:scale(1.08)}100%{transform:scale(1);opacity:1}}
 @media (prefers-reduced-motion: reduce){.ret-cel .ret-teach,.ret-chest.open,.ret-tile.open{animation:none}.ret-ice{transition:none}}`;
   function css() { if (document.getElementById('retCss')) return; const s = document.createElement('style'); s.id = 'retCss'; s.textContent = CSS; document.head.appendChild(s); }

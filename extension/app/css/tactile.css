@@ -40,3 +40,7 @@ html.native .bottom-nav{height:calc(64px + env(safe-area-inset-bottom,0px));min-
 #view select,#view details>summary{min-height:44px;box-sizing:border-box}
 #view details>summary{padding-block:var(--sp-2)}
 @media (max-width:820px){#view .btn.sm,#view button.chip,#view a.chip{min-height:44px}}
+/* qa-bot (ratchet): vùng chạm ≥ 44 px mọi cỡ màn cho nút phụ ở màn ôn thẻ + nút đầu trang; cụm giọng đọc không tách nút loa ra dòng riêng */
+:is(#rmGive,#rmHear,#rmLet,#toggleRev).btn{min-height:44px;min-width:44px;box-sizing:border-box}
+#view .page-head>.btn.sm{min-height:44px;box-sizing:border-box}
+.pron2 .pron-acc{white-space:nowrap}
