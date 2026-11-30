@@ -10,6 +10,8 @@
       out.push(a('#/listening', '🎧', t('Luyện nghe')), a('#/grammar', '📐', t('Ngữ pháp')));
     } else if (kind === 'speak') {
       out.push(a('#/speaking', '🗣️', t('Luyện nói'), 1), a('#/pron', '🔊', t('Thư viện phát âm')), a('#/listening', '🎧', t('Luyện nghe')));
+    } else if (kind === 'write') {
+      out.push(a('#/speaking', '🗣️', t('Luyện nói'), 1), a('#/reading', '📖', t('Đọc hiểu')), a('#/grammar', '📐', t('Ngữ pháp')));
     } else {
       const T = ((g.TOEIC || {}).listening) || [], A = g.LISTENING || [], L = A.some(p => p.id === id) ? A : T;
       const i = L.findIndex(p => p.id === id), nx = i >= 0 ? L[i + 1] : null;
