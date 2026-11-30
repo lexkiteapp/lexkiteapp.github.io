@@ -666,7 +666,7 @@
       </div>
 
       <!-- Skill Switcher Tabs -->
-      <div class="card" style="margin-bottom:1.2rem;padding:.7rem .9rem;box-shadow:var(--shadow-sm);border-radius:14px">
+      <div class="card" style="margin-bottom:1.2rem;padding:.7rem .9rem;">
         <div class="row between" style="flex-wrap:wrap;gap:.8rem;align-items:center">
           <div class="row" style="gap:.5rem" id="skillTabs">
             <button class="chip ${isW ? 'on' : ''}" aria-pressed="${isW}" data-skill="writing" style="cursor:pointer;font-weight:700;border-radius:10px;padding:.4rem .8rem">${UI.icon('pen-line')} ${t('IELTS Writing')}</button>
@@ -692,7 +692,7 @@
           ${d.criteria.map(c => {
             const cm = critMeta[c.id] || { color: 'var(--primary-text)', bg: 'var(--primary-soft)' };
             return `
-            <div class="card" style="display:flex;flex-direction:column;justify-content:space-between;border-top:4px solid ${cm.color};border-radius:14px;box-shadow:var(--shadow-sm)">
+            <div class="card" style="display:flex;flex-direction:column;justify-content:space-between;border-top:4px solid ${cm.color};">
               <div>
                 <div class="row between" style="margin-bottom:.5rem;align-items:center">
                   <span style="font-size:1.5rem">${c.icon}</span>
@@ -725,7 +725,7 @@
         </div>
 
         <!-- Multi-Band Model Comparison Section -->
-        <div class="card" style="margin-top:1rem;border:1px solid var(--line);border-radius:16px;padding:1.4rem;box-shadow:var(--shadow-sm)">
+        <div class="card" style="margin-top:1rem;border:1px solid var(--line);padding:1.4rem;">
           <div class="row between" style="flex-wrap:wrap;gap:.8rem;border-bottom:1px solid var(--line);padding-bottom:1rem;margin-bottom:1.2rem;align-items:center">
             <div>
               <div class="chip" style="background:var(--accent-soft);color:var(--accent);font-weight:800;margin-bottom:.4rem;border:1px solid var(--accent)">
@@ -772,7 +772,7 @@ ${esc(isW ? curModel.essay : curModel.transcript)}
 
             <!-- Detailed Feedback per Criteria -->
             <div class="stack" style="gap:.8rem">
-              <div class="card" style="padding:1.1rem;background:var(--surface);border-radius:14px;box-shadow:var(--shadow-sm);border:1px solid var(--line)">
+              <div class="card" style="padding:1.1rem;background:var(--surface);border:1px solid var(--line)">
                 <h3 style="font-size:1.05rem;margin:0 0 .7rem">${UI.icon('search')} ${t('Phân tích điểm số 4 tiêu chí')}</h3>
                 <div class="stack" style="gap:.6rem">
                   ${Object.entries(curModel.scores).map(([k, score]) => {
@@ -803,11 +803,11 @@ ${esc(isW ? curModel.essay : curModel.transcript)}
         </div>
 
         <!-- Roadmap: How to jump bands -->
-        <div class="card" style="padding:1.4rem;border-radius:16px;background:linear-gradient(135deg, var(--surface) 0%, var(--surface-2) 100%);box-shadow:var(--shadow-sm)">
+        <div class="card" style="padding:1.4rem;background:linear-gradient(135deg, var(--surface) 0%, var(--surface-2) 100%);">
           <h2 style="font-size:1.25rem;margin:0 0 1rem">🚀 ${t('Lộ trình bứt phá Band điểm')}</h2>
           <div class="grid" style="grid-template-columns:repeat(auto-fit, minmax(300px, 1fr));gap:1rem">
             ${d.jumpTips.map(j => `
-              <div class="card" style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:1.15rem;box-shadow:var(--shadow-sm)">
+              <div class="card" style="background:var(--surface);border:1px solid var(--line);padding:1.15rem;">
                 <div class="row between" style="margin-bottom:.65rem;align-items:center">
                   <span class="chip" style="background:var(--primary-soft);color:var(--primary-text);font-weight:800;border:1px solid var(--primary)">Band ${j.from} ➔ Band ${j.to}</span>
                   <span class="tiny muted" style="font-weight:600">${UI.icon('sparkles')} ${t('Bước nhảy vọt')}</span>
@@ -822,7 +822,7 @@ ${esc(isW ? curModel.essay : curModel.transcript)}
         </div>
 
         <!-- Action Call Buttons -->
-        <div class="card" style="text-align:center;padding:1.8rem 1rem;border-radius:16px">
+        <div class="card" style="text-align:center;padding:1.8rem 1rem;">
           <h3 style="font-size:1.2rem;margin:0 0 .5rem">${UI.icon('lightbulb')} ${t('Sẵn sàng áp dụng tiêu chí vào thực chiến?')}</h3>
           <p class="muted small" style="margin:0 0 1.2rem">${t('Áp dụng ngay: luyện viết Task 2 hoặc luyện nói với đồng hồ bấm giờ như khi thi.')}</p>
           <div class="row" style="justify-content:center;gap:.8rem;flex-wrap:wrap">
