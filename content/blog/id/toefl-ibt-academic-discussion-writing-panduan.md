@@ -155,7 +155,7 @@ Ketika jam terus berdetak dan pikiran Anda sempat buntu, menggunakan frasa trans
 
 {{cta: /samples/ | Baca Contoh Esai Akademik}}
 
-Untuk meninjau ragam contoh tulisan esai berstandar tinggi lainnya, jelajahi kumpulan [contoh esai TOEFL dan IELTS](/samples/) yang disediakan untuk memperluas referensi argumen Anda.
+Untuk meninjau ragam contoh tulisan esai berstandar tinggi lainnya, jelajahi kumpulan [contoh esai TOEFL dan IELTS](/en/samples/) yang disediakan untuk memperluas referensi argumen Anda.
 
 {{youtube: | TOEFL iBT Academic Discussion Writing Guide}}
 

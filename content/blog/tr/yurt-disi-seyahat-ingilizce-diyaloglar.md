@@ -141,7 +141,7 @@ Hiç kimse tatilde sağlık sorunu yaşamak istemez, ancak hazırlıklı olmak h
 - *"I have a terrible headache and fever. Do you have any pain relievers?"* (Şiddetli baş ağrım ve ateşim var. Ağrı kesiciniz var mı? - Eczanede)
 - *"Can you please call an ambulance? There has been an accident."* (Lütfen bir ambulans çağırabilir misiniz? Bir kaza meydana geldi.)
 
-Konuşma özgüveninizi artırmak için interaktif [konuşma modülü](/app/#/practice) sayfamızı ziyaret edebilir, kapsamlı [konuşma ve speaking hazırlık rehberimize](/speaking/) başvurabilirsiniz. Dil öğrenme serüveninizi planlamak için [İngilizce nasıl öğrenilir](/tr/blog/ingilizce-nasil-ogrenilir/) rehberimizi okuyabilirsiniz.
+Konuşma özgüveninizi artırmak için interaktif [konuşma modülü](/app/#/practice) sayfamızı ziyaret edebilir, kapsamlı [konuşma ve speaking hazırlık rehberimize](/en/speaking/) başvurabilirsiniz. Dil öğrenme serüveninizi planlamak için [İngilizce nasıl öğrenilir](/tr/blog/ingilizce-nasil-ogrenilir/) rehberimizi okuyabilirsiniz.
 
 {{cta: /speaking/ | Seyahat İngilizcesi Pratiklerine Başla}}
 

@@ -181,7 +181,7 @@ Pour acquérir une rapidité d'exécution sans stress, adoptez un réflexe en tr
 - **Techniques de lecture rapide** : Détectez les paraphrases grâce au [IELTS Reading skimming and scanning](/fr/blog/ielts-reading-skimming-scanning/)
 - **Préparation de l'entretien oral** : Perfectionnez vos réponses avec [IELTS Speaking Part 2 et Part 3](/fr/blog/ielts-speaking-part-2-et-3/)
 - **Écoute et pièges oraux** : Développez votre acuité auditive via les [conseils IELTS Listening](/fr/blog/conseils-ielts-listening/)
-- **Banque de phrases authentiques** : Retrouvez de nombreuses tournures naturelles dans notre [base d'exemples en contexte](/samples/)
+- **Banque de phrases authentiques** : Retrouvez de nombreuses tournures naturelles dans notre [base d'exemples en contexte](/en/samples/)
 
 {{youtube: | Comment Paraphraser à l'IELTS 5 Techniques Band 8.5}}
 

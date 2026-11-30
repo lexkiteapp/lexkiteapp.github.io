@@ -91,7 +91,7 @@ publishAt: 2026-10-22T20:34:00+09:00
 
 영어 말하기의 전반적인 학습 체계는 [토익 공부법](/ko/blog/toeic-gongbubeop/) 칼럼과 [영어단어 암기법](/ko/blog/yeongdaneo-amgibeop/)을 함께 참고하시기 바랍니다. 리스닝 점수를 비약적으로 올리고 싶다면 [토익 리스닝 Part 3-4 비법](/ko/blog/toeic-listening-part3-4-gongbubeop/)과 해외 취업을 위한 [영어 면접 빈출 질문](/ko/blog/yeongeo-myeonjeop-jajunawonun-jilmun/)도 큰 도움이 됩니다.
 
-더 많은 실전 대화 스크립트는 [영어 회화 코너](/speaking/)에서 확인하실 수 있습니다.
+더 많은 실전 대화 스크립트는 [영어 회화 코너](/en/speaking/)에서 확인하실 수 있습니다.
 
 발음이 걱정되는 이민 준비생은 [이민 IELTS 점수 총정리](/ko/blog/ielts-imin-jeomsu-kaenada-hoju-yeongguk/)에서 스피킹 기준도 함께 확인해 보세요.
 

@@ -139,7 +139,7 @@ Modal verbs juga bisa dipakai dalam kalimat pasif (*It must be signed*); lihat [
 
 {{cta: /ngu-phap/ | Pelajari Aturan Tata Bahasa}}
 
-Perdalam wawasan gramatikal Anda dengan membaca kumpulan materi lengkap di [panduan tata bahasa Inggris dasar](/ngu-phap/).
+Perdalam wawasan gramatikal Anda dengan membaca kumpulan materi lengkap di [panduan tata bahasa Inggris dasar](/en/grammar/).
 
 {{youtube: | English Modal Verbs CAN COULD SHOULD MUST}}
 

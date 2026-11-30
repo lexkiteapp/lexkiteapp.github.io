@@ -145,7 +145,7 @@ Aşağıdaki tablo, edatların iki temel boyutunu yan yana görmenizi sağlar:
 | **ON** | Orta (Gün, tarih, özel gün) | *on Monday, on October 29th* | Yüzey, cadde, toplu taşıma | *on the desk, on the bus* |
 | **AT** | Dar (Saat, kesin an) | *at 3:00 PM, at midnight* | Kesin adres, noktasal konum | *at 10 Park Ave, at the door* |
 
-Tüm dilbilgisi konularını interaktif alıştırmalarla pekiştirmek için [İngilizce dilbilgisi pratikleri](/ngu-phap/) sayfamızı ve [dilbilgisi ve kelime pratikleri](/app/#/practice) modülümüzü kullanabilirsiniz.
+Tüm dilbilgisi konularını interaktif alıştırmalarla pekiştirmek için [İngilizce dilbilgisi pratikleri](/en/grammar/) sayfamızı ve [dilbilgisi ve kelime pratikleri](/app/#/practice) modülümüzü kullanabilirsiniz.
 
 ## Türk Öğrencilerin En Çok Düştüğü 4 Tuzak
 

@@ -18,7 +18,7 @@ qualityScore: 95
 
 Participar en reuniones internacionales o colaborar con equipos de trabajo multiculturales exige una comunicación clara, asertiva y diplomática. Muchos profesionales con un alto nivel técnico experimentan dudas o inseguridad en videoconferencias globales: les preocupa sonar demasiado directos, no saben cómo interrumpir de manera cortés o temen que un desacuerdo profesional se interprete como una confrontación personal.
 
-Dominar un repertorio sólido de **frases en inglés para reuniones de trabajo** te permitirá desenvolverte con seguridad en cualquier entorno corporativo. En las reuniones de negocios internacionales, el objetivo principal no es exhibir estructuras gramaticales complejas, sino transmitir ideas con claridad, mantener el respeto mutuo y alinear al equipo hacia resultados concretos. Para ampliar tu vocabulario general, consulta nuestros recursos de [vocabulario en inglés](/es/tu-vung/).
+Dominar un repertorio sólido de **frases en inglés para reuniones de trabajo** te permitirá desenvolverte con seguridad en cualquier entorno corporativo. En las reuniones de negocios internacionales, el objetivo principal no es exhibir estructuras gramaticales complejas, sino transmitir ideas con claridad, mantener el respeto mutuo y alinear al equipo hacia resultados concretos. Para ampliar tu vocabulario general, consulta nuestros recursos de [vocabulario en inglés](/en/vocabulary/).
 
 ## ¿Por qué son indispensables las frases en inglés para reuniones de trabajo?
 

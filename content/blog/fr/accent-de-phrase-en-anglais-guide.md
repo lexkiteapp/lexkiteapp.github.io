@@ -130,7 +130,7 @@ Pour faire ressortir les mots majeurs avec netteté, les mots outils environnant
 
 Si vous prononcez l'auxiliaire modal affirmatif *"can"* sous sa forme pleine /kæn/, vos collègues risquent d'entendre la négation *"can't"* /kænt/. La forme faible /kən/ garantit la précision des consignes techniques.
 
-Pour élargir votre panel lexical, consultez le répertoire du [vocabulaire anglais de Lexkite](/fr/vocabulary/).
+Pour élargir votre panel lexical, consultez le répertoire du [vocabulaire anglais de Lexkite](/en/vocabulary/).
 
 ---
 

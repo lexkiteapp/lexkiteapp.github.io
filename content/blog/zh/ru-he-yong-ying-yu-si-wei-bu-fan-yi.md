@@ -141,7 +141,7 @@ quiz: [
 ### 每天需要花多长时间练习内心独白才见效？
 科学的习惯养成讲究“微习惯（Micro-habits）”。初期切忌强迫自己全天24小时用英文思考，那样会造成极大的认知疲劳并迅速放弃。建议每天设立三个固定的“5分钟英文微时间”：比如早上刷牙洗脸的5分钟、午餐后散步的5分钟、晚上睡前复盘全天日程的5分钟。坚持两到三周，大脑就会自然形成条件反射。
 
-想要全面夯实表达底气，建议同步研读我们的[雅思口语Part 2模板](/zh/blog/ya-si-kou-yu-part-2-hua-ti-ku/)掌握高分叙事结构，配合[英语发音练习](/zh/blog/ying-yu-fa-yin-lian-xi/)打磨清晰腔调，结合[间隔重复背单词科学指南](/zh/blog/jian-ge-chong-fu-bei-dan-ci-fsrs/)与[英语语法基础规则](/zh/blog/ying-yu-yu-fa-ji-chu-gui-ze/)构建全方位的语言直觉。你也可以随时查阅我们的[口语实操专栏](/speaking/)获取更多鲜活情景演练素材。
+想要全面夯实表达底气，建议同步研读我们的[雅思口语Part 2模板](/zh/blog/ya-si-kou-yu-part-2-hua-ti-ku/)掌握高分叙事结构，配合[英语发音练习](/zh/blog/ying-yu-fa-yin-lian-xi/)打磨清晰腔调，结合[间隔重复背单词科学指南](/zh/blog/jian-ge-chong-fu-bei-dan-ci-fsrs/)与[英语语法基础规则](/zh/blog/ying-yu-yu-fa-ji-chu-gui-ze/)构建全方位的语言直觉。你也可以随时查阅我们的[口语实操专栏](/en/speaking/)获取更多鲜活情景演练素材。
 
 > 延伸阅读: [出国旅游英语常用口语必备宝典：机场、酒店、点餐与紧急求助全场景](/zh/blog/chu-jing-lv-you-ying-yu-chang-yong-kou-yu/)
 

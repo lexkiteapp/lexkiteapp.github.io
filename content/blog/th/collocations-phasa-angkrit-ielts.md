@@ -114,7 +114,7 @@ Collocation คือการจับคู่กันของคำสอ�
 1. **จดจำคำศัพท์เป็นกลุ่มคำ (Chunks):** เมื่อเรียนรู้ [kham sap ielts singwaetlom environment](/th/blog/kham-sap-ielts-singwaetlom-environment/) หรือหัวข้ออื่นๆ อย่าจดเพียงคำเดี่ยวๆ ให้จดคำกริยาหรือคำคุณศัพท์ที่มักมาคู่กันเสมอ
 2. **ค้นหาความหมายจากบริบทจริง:** หมั่นตรวจสอบการจับคู่คำผ่าน [พจนานุกรม Lexkite](/#/dict) เพื่อดูตัวอย่างประโยคจริงและการใช้คำบุพบทที่แม่นยำ
 3. **ฝึกทำแบบฝึกหัดอย่างสม่ำเสมอ:** ใช้ระบบ [Smart Learn](/#/practice/learn) ในการทบทวนคำศัพท์ ระบบจะช่วยจัดตารางเวลาเตือนความจำก่อนที่คุณจะลืม
-4. **นำมาประยุกต์ใช้ในการเขียนจริง:** ฝึกนำคำเหล่านี้ไปแต่งประโยคใน [ielts writing task 2 khrongsang](/th/blog/ielts-writing-task-2-khrongsang/) และฝึกฝนการใช้ [kham chueam phasa angkrit linking words](/th/blog/kham-chueam-phasa-angkrit-linking-words/) ควบคู่กัน นอกจากนี้ยังสามารถศึกษาไวยากรณ์เพิ่มเติมได้ที่หน้า [/ngu-phap/](/ngu-phap/) หรือเรียนรู้ [kham sap phasa angkrit chai boi](/th/blog/kham-sap-phasa-angkrit-chai-boi/) เพื่อเสริมความมั่นใจ
+4. **นำมาประยุกต์ใช้ในการเขียนจริง:** ฝึกนำคำเหล่านี้ไปแต่งประโยคใน [ielts writing task 2 khrongsang](/th/blog/ielts-writing-task-2-khrongsang/) และฝึกฝนการใช้ [kham chueam phasa angkrit linking words](/th/blog/kham-chueam-phasa-angkrit-linking-words/) ควบคู่กัน นอกจากนี้ยังสามารถศึกษาไวยากรณ์เพิ่มเติมได้ที่หน้า [/ngu-phap/](/en/grammar/) หรือเรียนรู้ [kham sap phasa angkrit chai boi](/th/blog/kham-sap-phasa-angkrit-chai-boi/) เพื่อเสริมความมั่นใจ
 
 ถ้าอยากต่อยอดไปสู่คำศัพท์วิชาการ ลองเรียนรายการ AWL ใน [Academic Word List (AWL) คืออะไร: 570 กลุ่มคำสำหรับ IELTS](/th/blog/academic-word-list-khue-arai-570-kham/) และถ้าเตรียมสอบ Cambridge ให้ดู [Cambridge B2 First รูปแบบข้อสอบ](/th/blog/cambridge-b2-first-rupbaep-khosop/) ที่ใช้ collocation หนักในพาร์ต 1
 

@@ -18,7 +18,7 @@ qualityScore: 94
 
 Eine der frustrierendsten Erfahrungen beim Englischlernen ist die bekannte Diskrepanz: Im geschriebenen Text versteht man Zeitungsartikel oder Fachbücher beinahe mühelos, doch sobald englische Muttersprachler frei drauflosreden, scheint alles in einem ununterbrochenen Wortschwall unterzugehen. Wenn Sie dieses Problem kennen, liegt das keineswegs an mangelnder sprachlicher Begabung. Der wirksame Weg, wie Sie Ihr **englisches Hörverstehen verbessern**, besteht nicht darin, stundenlang englische Serien im Hintergrund laufen zu lassen, sondern in einem gezielten, aktiven 5-Schritte-Training.
 
-In diesem ausführlichen Leitfaden beleuchten wir die phonetischen und kognitiven Ursachen, warum das gesprochene Englisch für das deutsche Ohr oft so schwer greifbar ist, vergleichen Bottom-up- und Top-down-Hörstrategien und stellen eine praxiserprobte Diktat- und Wiederholungsmethode vor. Für Prüfungskandidaten bieten unsere [IELTS Listening Tipps](/de/blog/ielts-listening-tipps/) wertvolle Strategien. Werfen Sie zudem einen Blick auf unsere [englischen Vokabeln](/de/vocabulary/), um Ihr Fachvokabular zu vertiefen.
+In diesem ausführlichen Leitfaden beleuchten wir die phonetischen und kognitiven Ursachen, warum das gesprochene Englisch für das deutsche Ohr oft so schwer greifbar ist, vergleichen Bottom-up- und Top-down-Hörstrategien und stellen eine praxiserprobte Diktat- und Wiederholungsmethode vor. Für Prüfungskandidaten bieten unsere [IELTS Listening Tipps](/de/blog/ielts-listening-tipps/) wertvolle Strategien. Werfen Sie zudem einen Blick auf unsere [englischen Vokabeln](/en/vocabulary/), um Ihr Fachvokabular zu vertiefen.
 
 ## Warum fallen geschriebene Wörter leichter als gesprochene Laute?
 

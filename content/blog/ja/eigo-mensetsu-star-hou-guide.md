@@ -109,7 +109,7 @@ STAR法は、**Situation**（状況）、**Task**（課題・任務）、**Actio
 | **pioneer** | 新たな手法を先駆的に導入する | *"I pioneered the adoption of automated hardware-in-the-loop stress-testing benches."* |
 | **quantify** | 定量的なデータで裏付ける | *"I quantified risk exposures and presented a probabilistic cost-benefit model to leadership."* |
 
-ビジネスに必要な語彙力をさらに底上げしたい場合は、[Lexkite語彙ライブラリ](/ja/tu-vung/)を活用してCEFRレベル別の重要単語を網羅的に学習することをおすすめします。
+ビジネスに必要な語彙力をさらに底上げしたい場合は、[Lexkite語彙ライブラリ](/en/vocabulary/)を活用してCEFRレベル別の重要単語を網羅的に学習することをおすすめします。
 
 ---
 

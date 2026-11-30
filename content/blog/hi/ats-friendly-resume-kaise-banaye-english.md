@@ -101,7 +101,7 @@ ATS सॉफ्टवेयर को समझने का सबसे स�
 | *Managed a team of sales executives.* | *Led a cross-functional team of 8 sales professionals, achieving 115% of quarterly revenue targets ($250K) in Q3.* |
 | *Wrote customer support emails.* | *Handled 80+ customer queries daily, maintaining a 98% customer satisfaction (CSAT) score through prompt dispute resolution.* |
 
-अपने भाषा कौशल और लेखन शैली को तराशने के लिए आप हमारे [angrezi kaise seekhe](/hi/blog/angrezi-kaise-seekhe/) लेख को पढ़ सकते हैं, तथा विभिन्न प्रारूपों के अध्ययन के लिए हमारी वेबसाइट के [सैंपल रिपॉजिटरी](/samples/) का अवलोकन कर सकते हैं।
+अपने भाषा कौशल और लेखन शैली को तराशने के लिए आप हमारे [angrezi kaise seekhe](/hi/blog/angrezi-kaise-seekhe/) लेख को पढ़ सकते हैं, तथा विभिन्न प्रारूपों के अध्ययन के लिए हमारी वेबसाइट के [सैंपल रिपॉजिटरी](/en/samples/) का अवलोकन कर सकते हैं।
 
 ## 3. 20 पावरफुल एक्शन वर्ब्स (Action Verbs)
 

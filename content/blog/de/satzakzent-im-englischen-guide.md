@@ -148,7 +148,7 @@ Damit betonte Wörter hervortreten, müssen benachbarte Funktionswörter abgesch
 
 Wird das bejahte Hilfsverb *"can"* mit voller Kraft als /kæn/ ausgesprochen, verstehen englischsprachige Kollegen oft fälschlicherweise die Verneinung *"can't"* /kænt/. Die Schwachform /kən/ sorgt für eindeutige Anweisungen.
 
-Zur systematischen Festigung Ihres Fachwortschatzes empfiehlt sich unser Verzeichnis für [englisches Vokabular auf Lexkite](/de/vocabulary/).
+Zur systematischen Festigung Ihres Fachwortschatzes empfiehlt sich unser Verzeichnis für [englisches Vokabular auf Lexkite](/en/vocabulary/).
 
 ---
 

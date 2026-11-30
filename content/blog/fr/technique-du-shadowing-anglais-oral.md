@@ -155,7 +155,7 @@ Pour vous assurer que vos séances d'entraînement portent leurs fruits lorsque 
 - **Astuces de prononciation** : Corrigez vos accents avec [Prononciation anglaise : astuces incontournables](/fr/blog/prononciation-anglaise-astuces/)
 - **Penser directement en anglais** : Éliminez la traduction mentale avec [Comment penser en anglais sans traduire](/fr/blog/comment-penser-en-anglais-sans-traduire/)
 - **Stratégies de listening pour l'examen** : Préparez le test avec [Conseils pour réussir le listening de l'IELTS](/fr/blog/conseils-ielts-listening/)
-- **Exemples vivants en contexte** : Explorez des formulations du quotidien dans notre [banque de phrases en contexte](/samples/)
+- **Exemples vivants en contexte** : Explorez des formulations du quotidien dans notre [banque de phrases en contexte](/en/samples/)
 
 {{youtube: | Technique du Shadowing Anglais 5 Étapes pour Parler Fluide}}
 

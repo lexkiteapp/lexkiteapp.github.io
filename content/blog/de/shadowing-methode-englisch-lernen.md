@@ -155,7 +155,7 @@ Ein großes Hindernis beim autodidaktischen Sprachenlernen ist die Ungewissheit,
 - **Prüfungsstrategien für den Test**: Bereiten Sie sich vor mit [IELTS Listening Tipps](/de/blog/ielts-listening-tipps/)
 - **Mündliche Prüfungen meistern**: Strukturieren Sie Ihre Antworten mit [IELTS Speaking Part 2 Cue Card Leitfaden](/de/blog/ielts-speaking-part-2-cue-card/)
 - **Lautschrift sicher lesen**: Lernen Sie Symbole deuten mit [IPA Lautschrift Englisch Tabelle Aussprache](/de/blog/ipa-lautschrift-englisch-tabelle-aussprache/)
-- **Authentische Beispielsätze**: Entdecken Sie alltagsnahe Wendungen in unserer [Mustersatz-Datenbank](/samples/)
+- **Authentische Beispielsätze**: Entdecken Sie alltagsnahe Wendungen in unserer [Mustersatz-Datenbank](/en/samples/)
 
 {{youtube: | Shadowing Methode Englisch 5 Schritte zum Flüssigen Sprechen}}
 

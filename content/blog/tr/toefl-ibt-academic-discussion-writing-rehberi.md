@@ -73,7 +73,7 @@ Diğer sınav türlerindeki yazma stratejilerini karşılaştırmak için [IELTS
 ETS yanıtları hem yapay zeka (*e-rater*) hem de insan değerlendiriciler tarafından 0 ile 5 puan arasında değerlendirir. Yüksek puan almanın 3 ana şartı vardır:
 
 - **Anlamlı Katkı (Relevant and Well-Developed Contribution)**: Profesörün sorusuna doğrudan odaklanmalı ve tartışmaya yeni bir argüman veya somut bir örnek katmalısınız.
-- **Dilbilgisi Çeşitliliği ve Doğruluk (Syntactic Variety and Accuracy)**: Sadece basit cümleler kurmak yerine bileşik cümleler, sıfat/zarf yan tümceleri (*relative clauses*) ve devrik yapılar kullanmalısınız. İleri seviye kuralları pekiştirmek için [İngilizce dilbilgisi kaynakları](/ngu-phap/) sayfamızı ziyaret edebilirsiniz.
+- **Dilbilgisi Çeşitliliği ve Doğruluk (Syntactic Variety and Accuracy)**: Sadece basit cümleler kurmak yerine bileşik cümleler, sıfat/zarf yan tümceleri (*relative clauses*) ve devrik yapılar kullanmalısınız. İleri seviye kuralları pekiştirmek için [İngilizce dilbilgisi kaynakları](/en/grammar/) sayfamızı ziyaret edebilirsiniz.
 - **Akademik Kelime Haznesi (Lexical Sophistication)**: Konuyla ilgili teknik terimler, bağlaçlar ve akademik eş anlamlı kelimeler tercih edilmelidir.
 
 ![Lexkite çoktan seçmeli pratik modülü: 4 seçenek arasından run out of sorusu](media:practice-test "Arayüzde run out of kalıbını içeren 4 şıklı test sorusunu yanıtlama ekranı")

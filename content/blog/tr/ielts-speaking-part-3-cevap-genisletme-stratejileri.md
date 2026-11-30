@@ -140,7 +140,7 @@ So, all things considered, I would say the change is neither a triumph nor a dis
    - *"Well, if we look at this from the perspective of the media industry, it seems that..."*
 3. **Sorudaki kelimeleri papağan gibi aynen tekrarlamak:** Soruda geçen temel fiil ve sıfatları eş anlamlılarıyla değiştirerek veya farklı kelime türlerine dönüştürerek sözcük esnekliğinizi sergileyin.
 
-Doğal konuşma ritmini kavramak için [İngilizce cümle vurgusu ve ritim rehberi](/tr/blog/ingilizce-cumle-vurgusu-ve-ritim-rehber/) ile [shadowing tekniği ile İngilizce konuşma](/tr/blog/shadowing-teknigi-ile-ingilizce-konusma/) makalelerimizi mutlaka inceleyin. Ayrıca kelime haznenizi [İngilizce tematik kelime kütüphanemiz](/tr/tu-vung/) ile sürekli zenginleştirin.
+Doğal konuşma ritmini kavramak için [İngilizce cümle vurgusu ve ritim rehberi](/tr/blog/ingilizce-cumle-vurgusu-ve-ritim-rehber/) ile [shadowing tekniği ile İngilizce konuşma](/tr/blog/shadowing-teknigi-ile-ingilizce-konusma/) makalelerimizi mutlaka inceleyin. Ayrıca kelime haznenizi [İngilizce tematik kelime kütüphanemiz](/en/vocabulary/) ile sürekli zenginleştirin.
 
 {{youtube: | IELTS Speaking Part 3 için cevap genişletme taktikleri ve eleştirel düşünme rehberi}}
 

@@ -112,7 +112,7 @@ publishAt: 2026-10-23T09:09:00+09:00
 
 문법 기초를 바탕으로 시험을 준비 중이라면 [토익 파트 5 문법 비법](/ko/blog/toeic-part5-munbeop/)과 [비즈니스 영어 이메일 표현](/ko/blog/business-yeongeo-email-pyohyeon/)을 함께 학습해 보세요. 발음 교정을 병행하고 싶다면 [영어 발음 교정 가이드](/ko/blog/yeongeo-balum-gyojeong/)와 종합 로드맵인 [토익 공부법](/ko/blog/toeic-gongbubeop/)을 권장합니다.
 
-문법 기초 개념에 대한 전체적인 정리는 [영문법 공식 가이드](/ngu-phap/)에서도 제공됩니다.
+문법 기초 개념에 대한 전체적인 정리는 [영문법 공식 가이드](/en/grammar/)에서도 제공됩니다.
 
 실전 객관식 퀴즈를 풀며 배운 내용을 확인하려면 [실전 문제풀이 모드](/#/practice/test)를 이용해 보세요.
 

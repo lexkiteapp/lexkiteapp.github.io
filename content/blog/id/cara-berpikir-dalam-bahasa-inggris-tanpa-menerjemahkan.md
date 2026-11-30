@@ -139,7 +139,7 @@ Untuk mengulang definisi kosakata kontekstual ini secara permanen, manfaatkan fi
 
 {{cta: /speaking/ | Latih Percakapan Bahasa Inggris}}
 
-Jelajahi berbagai skenario percakapan nyata dan dialog interaktif dengan mengakses [contoh percakapan bahasa Inggris](/speaking/) untuk memperkaya variasi respons alami Anda.
+Jelajahi berbagai skenario percakapan nyata dan dialog interaktif dengan mengakses [contoh percakapan bahasa Inggris](/en/speaking/) untuk memperkaya variasi respons alami Anda.
 
 {{youtube: | Thinking in English Without Translating}}
 

@@ -68,7 +68,7 @@ O exame avalia quatro habilidades essenciais em um formato cronometrado estrito:
 | Writing | 60 min | Task 1 (carta de ≥ 150 palavras) e Task 2 (redação de ≥ 250 palavras) | Tom adequado na correspondência, estrutura textual lógica e variedade léxica |
 | Speaking | 11 a 14 min | Entrevista presencial ou por vídeo com 3 partes (introdução, fala de 2 min e debate) | Fluência natural, pronúncia clara, vocabulário ativo e consistência gramatical |
 
-Para entender como organizar seus horários de estudo antes de iniciar, confira também nosso método de [como aprender inglês sozinho](/pt/blog/como-aprender-ingles-sozinho/) e monte uma rotina sustentável. Consulte também nossos [modelos de redação e cartas](/samples/) para ver estruturas já validadas por examinadores internacionais.
+Para entender como organizar seus horários de estudo antes de iniciar, confira também nosso método de [como aprender inglês sozinho](/pt/blog/como-aprender-ingles-sozinho/) e monte uma rotina sustentável. Consulte também nossos [modelos de redação e cartas](/en/samples/) para ver estruturas já validadas por examinadores internacionais.
 
 ![Treino de pronúncia com avaliação de voz da expressão cut down on no Lexkite](media:practice-speak "Pratique a pronúncia da expressão cut down on com microfone e pontuação de voz para o IELTS Speaking")
 

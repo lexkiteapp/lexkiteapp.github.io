@@ -105,7 +105,7 @@ Mülakatlarda pasif veya zayıf ifadeler yerine proaktif liderliğinizi öne ç�
 | **pioneer** | Öncü yenilikleri sektöre kazandırmak | *"I pioneered the adoption of automated hardware-in-the-loop stress-testing testbenches."* |
 | **quantify** | Verilerle somutlaştırmak | *"I quantified risk exposures and presented a probabilistic cost-benefit model to leadership."* |
 
-Kelime dağarcığınızı zenginleştirmek için [Lexkite kelime kütüphanesini](/tr/tu-vung/) düzenli olarak ziyaret edebilirsiniz.
+Kelime dağarcığınızı zenginleştirmek için [Lexkite kelime kütüphanesini](/en/vocabulary/) düzenli olarak ziyaret edebilirsiniz.
 
 ---
 
