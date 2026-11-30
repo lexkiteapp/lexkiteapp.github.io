@@ -18,7 +18,7 @@ qualityScore: 95
 
 Menyampaikan pemaparan di hadapan jajaran pimpinan, mitra bisnis global, atau audiens seminar internasional merupakan momen penting dalam karier profesional. Banyak praktisi mampu merancang slide visual yang sangat menarik, namun saat berdiri di depan audiens, mereka merasa gugup, membaca teks slide kata demi kata, atau bingung menyambungkan gagasan antar topik.
 
-Menguasai teknik dan frasa **presentasi bahasa inggris** yang tepat akan meningkatkan rasa percaya diri Anda secara drastis. Di panggung bisnis internasional, audiens tidak menuntut kosakata sastra yang rumit; mereka mengutamakan kejelasan alur logika, transisi yang mengalir alami, serta ketenangan saat menjawab pertanyaan langsung. Untuk memperkaya perbendaharaan kata profesional Anda, kunjungi halaman [kosakata bahasa Inggris](/id/tu-vung/).
+Menguasai teknik dan frasa **presentasi bahasa inggris** yang tepat akan meningkatkan rasa percaya diri Anda secara drastis. Di panggung bisnis internasional, audiens tidak menuntut kosakata sastra yang rumit; mereka mengutamakan kejelasan alur logika, transisi yang mengalir alami, serta ketenangan saat menjawab pertanyaan langsung. Untuk memperkaya perbendaharaan kata profesional Anda, kunjungi halaman [kosakata bahasa Inggris](/en/vocabulary/).
 
 ## Struktur Klasik 3 Bagian dalam Presentasi Profesional
 

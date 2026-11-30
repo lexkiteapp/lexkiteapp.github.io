@@ -140,7 +140,7 @@ Für anstehende Sprachzertifikate und berufliche Herausforderungen ist die Aussp
 
 ## Direkt in Lexkite umsetzen
 
-Nutzen Sie unseren [Aussprachetrainer](/#/pron), um englische Minimalpaare mit interaktiver Audio-Analyse zu üben. Nehmen Sie Ihre eigene Stimme im [Sprechmodus](/#/practice/speak) auf und trainieren Sie natürliche Gesprächssituationen im [Konversationsbereich](/#/speaking). Weitere strukturierte Vokabel- und Aussprachehilfen finden Sie auch in unserer [Grammatikübersicht](/ngu-phap/).
+Nutzen Sie unseren [Aussprachetrainer](/#/pron), um englische Minimalpaare mit interaktiver Audio-Analyse zu üben. Nehmen Sie Ihre eigene Stimme im [Sprechmodus](/#/practice/speak) auf und trainieren Sie natürliche Gesprächssituationen im [Konversationsbereich](/#/speaking). Weitere strukturierte Vokabel- und Aussprachehilfen finden Sie auch in unserer [Grammatikübersicht](/en/grammar/).
 
 {{youtube: | Englische Aussprache verbessern: Übungen für den th-Laut und das englische W}}
 

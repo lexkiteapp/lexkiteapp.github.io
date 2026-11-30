@@ -160,7 +160,7 @@ Neben den Stufenübungen gibt es konkrete Techniken, mit denen du deine Sprachum
 | **Schattenlesen (Shadowing)** | Höre englische Podcasts und sprich die Sätze zeitgleich mit einer Sekunde Verzögerung laut nach. | Fördert die motorische Automatisierung und das Sprachgefühl. |
 | **Zusammenfassungs-Ritual** | Rekapituliere abends vor dem Einschlafen in 2 Minuten auf Englisch, was tagsüber passiert ist. | Schult den schnellen Abruf von Vergangenheitsformen. |
 
-Nutze auch unser praxisorientiertes [Speaking-Modul](/speaking/), um typische Konversationsmuster interaktiv zu trainieren und deine Reaktionszeit im Dialog messbar zu verkürzen.
+Nutze auch unser praxisorientiertes [Speaking-Modul](/en/speaking/), um typische Konversationsmuster interaktiv zu trainieren und deine Reaktionszeit im Dialog messbar zu verkürzen.
 
 ## Denken auf Englisch mit Prüfungs- und Berufsanforderungen verknüpfen
 

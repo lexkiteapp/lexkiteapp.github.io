@@ -140,7 +140,7 @@ Overall, I think the trend is positive provided that people remain curious enoug
    - *"Thinking about it from an economic standpoint, it seems that..."*
 3. **Mengulang kata-kata penguji secara mentah:** Selalu parafrasekan kata kerja dan kata sifat utama menggunakan sinonim yang sepadan.
 
-Untuk menyempurnakan ritme pengucapan kalimat Anda, pelajari ulasan kami tentang [ritme dan sentence stress bahasa Inggris](/id/blog/ritme-dan-sentence-stress-bahasa-inggris/) serta panduan [teknik shadowing bahasa Inggris](/id/blog/teknik-shadowing-bahasa-inggris-otodidak/). Perkaya juga perbendaharaan kata Anda melalui koleksi [kosakata bahasa Inggris tematik](/id/tu-vung/).
+Untuk menyempurnakan ritme pengucapan kalimat Anda, pelajari ulasan kami tentang [ritme dan sentence stress bahasa Inggris](/id/blog/ritme-dan-sentence-stress-bahasa-inggris/) serta panduan [teknik shadowing bahasa Inggris](/id/blog/teknik-shadowing-bahasa-inggris-otodidak/). Perkaya juga perbendaharaan kata Anda melalui koleksi [kosakata bahasa Inggris tematik](/en/vocabulary/).
 
 {{youtube: | Panduan memperluas jawaban dan argumen kritis dalam IELTS Speaking Part 3}}
 

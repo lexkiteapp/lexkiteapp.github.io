@@ -33,6 +33,10 @@ ok(same, 'overall/cefrOf client = máy chủ');
 ok(S.PROMPTS.length === CH.PROMPTS, 'số đoạn đọc client = máy chủ');
 ok(S.PROMPTS.every(p => p.split(/\s+/).length <= 30 && /^[\x20-\x7e]+$/.test(p)), 'mỗi đoạn ≤ 30 từ, tiếng Anh thuần (đọc xong trong 30 giây)');
 
+// 4b) Vì sao không chấm được → câu báo đúng nguyên nhân (không gộp mọi lỗi thành "không nghe rõ")
+ok(S.failKind({ error: 'unsupported' }) === 'unsupported' && S.failKind({ error: 'not-allowed' }) === 'perm' && S.failKind({ error: 'service-not-allowed' }) === 'perm' && S.failKind({ error: 'audio-capture' }) === 'perm', 'failKind: không hỗ trợ / thiếu quyền micro');
+ok(S.failKind({ error: 'network' }) === 'other' && S.failKind({ error: 'whisper' }) === 'other' && S.failKind({ error: 'no-speech' }) === 'quiet' && S.failKind({}) === 'quiet' && S.failKind(null) === 'quiet', 'failKind: lỗi khác / thật sự im lặng');
+
 // 3) Id + link
 const ids = new Set(Array.from({ length: 500 }, () => CH.newId()));
 ok(ids.size === 500 && [...ids].every(i => CH.ID_RE.test(i) && S.idOk(i)), 'id 10 ký tự ngẫu nhiên, không trùng');

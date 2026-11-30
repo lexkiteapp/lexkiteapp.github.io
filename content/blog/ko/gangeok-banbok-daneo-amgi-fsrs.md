@@ -147,7 +147,7 @@ FSRS 알고리즘을 도입하면, 이미 너무 잘 알고 있는 쉬운 단어
 ### 법칙 3: 마이크로 해빗(Micro-habits)으로 당일 복습 100% 청산
 간격 반복 시스템의 유일한 적은 '복습 카드의 누적(Backlog)'입니다. 하루를 거르면 다음 날 두 배의 카드가 쌓여 압도당하기 십상입니다. 출퇴근 지하철, 점심 식사 후, 잠들기 전 5분씩 자투리 시간을 활용하여 그날 배정된 복습 카드는 반드시 당일 자정 전에 제로(0)로 만드세요.
 
-기초 단어 암기 전략을 다각화하기 위해 [영단어 암기법](/ko/blog/yeongdaneo-amgibeop/) 가이드를 함께 정독하시고, 문장 속 단어의 역할을 파악하기 위해 [영어 기초 문법 총정리](/ko/blog/yeongeo-gicho-munbeop-chongjeongri/)와 [영어 전치사 in on at 정리](/ko/blog/yeongeo-jeonchisa-in-on-at-chongjeongri/)를 병행해 보세요. 실전 아카데믹 지문에서의 어휘 활용법은 [아이엘츠 리딩 시간 단축 비법](/ko/blog/ielts-reading-skimming-scanning-gongbubeop/)에서 확인하실 수 있으며, 풍부한 테마별 어휘 리스트는 [어휘 및 독해 자료실](/samples/)을 자유롭게 탐색해 보세요.
+기초 단어 암기 전략을 다각화하기 위해 [영단어 암기법](/ko/blog/yeongdaneo-amgibeop/) 가이드를 함께 정독하시고, 문장 속 단어의 역할을 파악하기 위해 [영어 기초 문법 총정리](/ko/blog/yeongeo-gicho-munbeop-chongjeongri/)와 [영어 전치사 in on at 정리](/ko/blog/yeongeo-jeonchisa-in-on-at-chongjeongri/)를 병행해 보세요. 실전 아카데믹 지문에서의 어휘 활용법은 [아이엘츠 리딩 시간 단축 비법](/ko/blog/ielts-reading-skimming-scanning-gongbubeop/)에서 확인하실 수 있으며, 풍부한 테마별 어휘 리스트는 [어휘 및 독해 자료실](/en/samples/)을 자유롭게 탐색해 보세요.
 
 {{cta: /app/#/review | Lexkite에서 FSRS 과학적 단어 복습 시작하기}}
 

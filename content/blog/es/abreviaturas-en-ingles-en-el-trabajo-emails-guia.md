@@ -58,7 +58,7 @@ En el entorno de los negocios internacionales contemporáneos, las **abreviatura
 
 Sin embargo, conocer el momento adecuado y el tono idóneo para emplearlos marca la diferencia entre una imagen profesional impecable y una percepción de informalidad descuidada. Utilizar jerga confusa con un cliente externo puede generar malentendidos o parecer irrespetuoso, mientras que no comprender las siglas habituales de un colega internacional puede causar retrasos operativos considerables.
 
-Para perfeccionar la estructura de tus mensajes formales, te recomendamos consultar [cómo escribir un email formal en inglés](/es/blog/como-escribir-un-email-formal-en-ingles/) y enriquecer tu vocabulario diario con [modismos en inglés para el trabajo](/es/blog/modismos-en-ingles-para-el-trabajo/). Asimismo, puedes explorar listas temáticas en nuestro [catálogo de vocabulario](/vocabulary/) en Lexkite.
+Para perfeccionar la estructura de tus mensajes formales, te recomendamos consultar [cómo escribir un email formal en inglés](/es/blog/como-escribir-un-email-formal-en-ingles/) y enriquecer tu vocabulario diario con [modismos en inglés para el trabajo](/es/blog/modismos-en-ingles-para-el-trabajo/). Asimismo, puedes explorar listas temáticas en nuestro [catálogo de vocabulario](/en/vocabulary/) en Lexkite.
 
 ![Búsqueda del término resilient en el diccionario digital Lexkite con transcripción fonética](media:dict "Consulta del vocabulario formal resilient con símbolos fonéticos IPA y ejemplos reales en el diccionario de Lexkite")
 

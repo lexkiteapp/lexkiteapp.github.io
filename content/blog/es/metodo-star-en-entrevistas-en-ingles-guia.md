@@ -109,7 +109,7 @@ Sustituye verbos débiles o imprecisos como *"helped"* o *"worked on"* por térm
 | **pioneer** | Introducir metodologías novedosas | *"I pioneered the adoption of automated infrastructure-as-code practices."* |
 | **quantify** | Medir con datos objetivos | *"I quantified compliance operational risks and presented the business case to the CFO."* |
 
-Para seguir ampliando tu vocabulario en el ámbito empresarial y tecnológico, explora nuestra selección en la [biblioteca de vocabulario en inglés de Lexkite](/es/tu-vung/).
+Para seguir ampliando tu vocabulario en el ámbito empresarial y tecnológico, explora nuestra selección en la [biblioteca de vocabulario en inglés de Lexkite](/en/vocabulary/).
 
 ---
 

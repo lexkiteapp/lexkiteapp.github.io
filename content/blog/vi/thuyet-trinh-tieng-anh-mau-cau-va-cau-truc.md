@@ -18,7 +18,7 @@ qualityScore: 95
 
 Đứng trước ban lãnh đạo, đối tác quốc tế hoặc hội đồng hội thảo khoa học để phát biểu bằng ngoại ngữ luôn là một thử thách tâm lý lớn. Nhiều người dù chuẩn bị nội dung slide rất công phu nhưng khi bước lên bục thuyết trình lại lúng túng, đọc nguyên văn từng dòng chữ trên màn hình hoặc không biết cách chuyển tiếp giữa các luận điểm khiến khán giả nhanh chóng mất tập trung.
 
-Làm chủ nghệ thuật **thuyết trình tiếng anh** sẽ giúp bạn biến bài phát biểu thành một câu chuyện truyền cảm hứng và mang lại giá trị thực tế. Trong môi trường doanh nghiệp toàn cầu, người nghe không đòi hỏi bạn phải dùng những từ ngữ hoa mỹ hay phức tạp; điều họ đánh giá cao là thông điệp khúc chiết, mạch dẫn dắt tự nhiên và sự điềm đạm khi đối thoại trực tiếp. Để củng cố kho từ vựng cốt lõi cho môi trường công việc, bạn có thể tham khảo [từ vựng tiếng Anh chuyên đề](/vi/tu-vung/) của chúng tôi.
+Làm chủ nghệ thuật **thuyết trình tiếng anh** sẽ giúp bạn biến bài phát biểu thành một câu chuyện truyền cảm hứng và mang lại giá trị thực tế. Trong môi trường doanh nghiệp toàn cầu, người nghe không đòi hỏi bạn phải dùng những từ ngữ hoa mỹ hay phức tạp; điều họ đánh giá cao là thông điệp khúc chiết, mạch dẫn dắt tự nhiên và sự điềm đạm khi đối thoại trực tiếp. Để củng cố kho từ vựng cốt lõi cho môi trường công việc, bạn có thể tham khảo [từ vựng tiếng Anh chuyên đề](/tu-vung/) của chúng tôi.
 
 ## Cấu trúc chuẩn 3 phần của một bài thuyết trình quốc tế
 

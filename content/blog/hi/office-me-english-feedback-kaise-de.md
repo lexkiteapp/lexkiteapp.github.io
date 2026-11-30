@@ -18,7 +18,7 @@ qualityScore: 95
 
 Multinational corporations (MNCs) aur global distributed teams me apne colleagues, juniors ya cross-functional partners ko sahi tarike se **office me english feedback kaise de** samajhna ek professional ke emotional intelligence (EQ) aur leadership skills ka sabse bada paimana hai. Jab hume kisi dusri bhasha me kisi ki performance ya mistakes par baat karni hoti hai, toh aksar log do extreme galtiyan karte hain: ya toh itne blunt aur harsh ho jate hain ki samne wala defensive ho jata hai, ya fir itne vague aur polite ban jate hain ki asal samasya solve hi nahi ho pati.
 
-Diplomatic hedging phrases aur internationally recognized communication frameworks ka istemal karke aap feedback sessions ko bina kisi friction ke ek productive collaboration me badal sakte hain. Modern corporate culture me constructive feedback kisi ko blame karne ke liye nahi, balki observable facts, business impact aur future-oriented solutions par focus karne ke liye diya jata hai. Apni corporate vocabulary ko aur behtar banane ke liye hamare [English Vocabulary section](/hi/vocabulary/) ko zaroor dekhein.
+Diplomatic hedging phrases aur internationally recognized communication frameworks ka istemal karke aap feedback sessions ko bina kisi friction ke ek productive collaboration me badal sakte hain. Modern corporate culture me constructive feedback kisi ko blame karne ke liye nahi, balki observable facts, business impact aur future-oriented solutions par focus karne ke liye diya jata hai. Apni corporate vocabulary ko aur behtar banane ke liye hamare [English Vocabulary section](/en/vocabulary/) ko zaroor dekhein.
 
 ## Global Standard: SBI Model se Feedback Dene Ka Tarika
 

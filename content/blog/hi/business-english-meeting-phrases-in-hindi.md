@@ -114,7 +114,7 @@ quiz: [
 - *"Before we move forward, I want to make sure I understand the scope correctly."* (आगे बढ़ने से पहले, मैं यह सुनिश्चित करना चाहता हूँ कि मैं कार्य के दायरे को सही ढंग से समझ रहा हूँ।)
 - *"Are you saying that the delivery date has been pushed to next Friday?"* (क्या आपका आशय यह है कि डिलीवरी की तारीख अगले शुक्रवार तक बढ़ा दी गई है?)
 
-बिना हिचकिचाहट के बोलने का अभ्यास करने के लिए हमारे ऐप के [स्पीकिंग मॉड्यूल](/app/#/speaking) और [शब्दावली लर्निंग सेक्शन](/app/#/practice/learn) का उपयोग करें। यदि आप अपने उच्चारण और बोलने की शैली में सुधार करना चाहते हैं, तो [english bolna kaise sikhe](/hi/blog/english-bolna-kaise-sikhe/) लेख पढ़ें और हमारे विशेष [speaking गाइड](/speaking/) को देखें।
+बिना हिचकिचाहट के बोलने का अभ्यास करने के लिए हमारे ऐप के [स्पीकिंग मॉड्यूल](/app/#/speaking) और [शब्दावली लर्निंग सेक्शन](/app/#/practice/learn) का उपयोग करें। यदि आप अपने उच्चारण और बोलने की शैली में सुधार करना चाहते हैं, तो [english bolna kaise sikhe](/hi/blog/english-bolna-kaise-sikhe/) लेख पढ़ें और हमारे विशेष [speaking गाइड](/en/speaking/) को देखें।
 
 ## 4. कूटनीतिक असहमति व्यक्त करने की कला
 

@@ -182,7 +182,7 @@ Vergleichen Sie diese Regeln auch mit unserem Leitfaden zu [englischen If-Sätze
 
 Für professionelle Korrespondenz empfehlen wir unseren Ratgeber zum [Verfassen englischer Business-E-Mails](/de/blog/business-english-email-schreiben/) sowie den Artikel zur Unterscheidung von [Present Perfect und Simple Past](/de/blog/present-perfect-oder-simple-past/).
 
-Weitere Übungen finden Sie im Bereich für [Grammatik-Lektionen](/ngu-phap/).
+Weitere Übungen finden Sie im Bereich für [Grammatik-Lektionen](/en/grammar/).
 
 
 

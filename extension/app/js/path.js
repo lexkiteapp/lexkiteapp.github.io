@@ -11,13 +11,13 @@
   const STAGES = [
     { id: 's0', get name() { return t('Chặng 0 · Từ cốt lõi'); }, band: 'Band 4.0 – 5.0', cefr: 'A1 – B1', color: 'var(--done-ink)', get desc() { return t('Những từ thông dụng nhất tiếng Anh (NGSL) – nền móng cho người mới'); },
       get cando() { return t('Hiểu và dùng các từ thông dụng nhất trong hội thoại và bài đọc hằng ngày'); }, get units() { return CORE.flatMap(subIds); } },
-    { id: 's1', get name() { return t('Chặng 1 · Nền tảng'); }, band: 'Band 5.5 – 6.0', cefr: 'B1 – B2', color: '#1E7A4C', get desc() { return t('Từ vựng chủ đề quen thuộc trong Speaking Part 1–2'); },
+    { id: 's1', get name() { return t('Chặng 1 · Nền tảng'); }, band: 'Band 5.5 – 6.0', cefr: 'B1 – B2', color: 'var(--stg-s1)', get desc() { return t('Từ vựng chủ đề quen thuộc trong Speaking Part 1–2'); },
       get cando() { return t('Nói và viết về chủ đề quen thuộc: học tập, công việc, sức khỏe, du lịch'); }, units: ['education', 'work', 'health', 'travel', 'society', 'technology', 'food', 'sport'] },
-    { id: 's2', get name() { return t('Chặng 2 · Mở rộng chủ đề'); }, band: 'Band 6.5', cefr: 'B2', color: '#B7472A', get desc() { return t('Chủ đề Writing Task 2 hay gặp và từ mô tả biểu đồ'); },
+    { id: 's2', get name() { return t('Chặng 2 · Mở rộng chủ đề'); }, band: 'Band 6.5', cefr: 'B2', color: 'var(--stg-s2)', get desc() { return t('Chủ đề Writing Task 2 hay gặp và từ mô tả biểu đồ'); },
       get cando() { return t('Bàn luận vấn đề xã hội và mô tả số liệu, biểu đồ bằng từ chính xác'); }, units: ['environment', 'media', 'urban', 'crime', 'culture', 'consumerism', 'task1', 'describe'] },
-    { id: 's3', get name() { return t('Chặng 3 · Học thuật'); }, band: 'Band 7.0', cefr: 'C1', color: '#9A5B00', get desc() { return t('Từ học thuật AWL, từ nối, cách nêu quan điểm'); },
+    { id: 's3', get name() { return t('Chặng 3 · Học thuật'); }, band: 'Band 7.0', cefr: 'C1', color: 'var(--stg-s3)', get desc() { return t('Từ học thuật AWL, từ nối, cách nêu quan điểm'); },
       get cando() { return t('Viết và nói theo phong cách học thuật: nêu quan điểm, nối ý mạch lạc'); }, units: ['awl1', 'awl2', 'linking', 'awl3', 'opinion', 'awl4', 'awl5', 'task2', 'phrasal'] },
-    { id: 's4', get name() { return t('Chặng 4 · Tinh hoa'); }, band: 'Band 7.5+', cefr: 'C1 – C2', color: '#A8324F', get desc() { return t('Collocation, thành ngữ và từ học thuật nâng cao'); },
+    { id: 's4', get name() { return t('Chặng 4 · Tinh hoa'); }, band: 'Band 7.5+', cefr: 'C1 – C2', color: 'var(--stg-s4)', get desc() { return t('Collocation, thành ngữ và từ học thuật nâng cao'); },
       get cando() { return t('Diễn đạt tự nhiên và chính xác với collocation, thành ngữ'); }, units: ['collocations', 'idioms', 'awl6', 'science', 'awl7', 'government', 'economy', 'awl8', 'energy', 'awl9', 'wildlife', 'awl10', 'architecture', 'space', 'language'] },
   ];
   // Chặng 0: 5 bộ NGSL × 281 từ chia thành bài con ~19 từ (id "ngsl1.3") – thắng sớm như các chặng sau (12–60 từ/bài).

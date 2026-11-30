@@ -109,7 +109,7 @@ STAR法则是**Situation**（情境）、**Task**（任务）、**Action**（行
 | **pioneer** | 开创性地率先采纳落地 | *"I pioneered the adoption of automated hardware-in-the-loop stress-testing testbenches."* |
 | **quantify** | 运用翔实数据加以定性定量 | *"I quantified risk exposures and presented a probabilistic cost-benefit model to executive leadership."* |
 
-如需系统充实工程与外企商务专业词汇量，推荐前往[Lexkite词汇库中心](/zh/tu-vung/)进行分级系统化进阶。
+如需系统充实工程与外企商务专业词汇量，推荐前往[Lexkite词汇库中心](/en/vocabulary/)进行分级系统化进阶。
 
 ---
 

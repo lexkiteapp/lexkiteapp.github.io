@@ -145,7 +145,7 @@ quiz: [
 * *„I think that covers everything on our plate for today. Thanks everyone for your fruitful input.“*（我想今天的所有议题都已经充分覆盖到了，非常感谢大家的富有建设性的贡献。）
 * *„Have a great rest of your day, and let's touch base again next Wednesday.“*（祝大家度过愉快的一天，我们下周三再碰头复盘。）
 
-若想全面提升跨国商务英语的读写听说能力，建议配合研读我们的[商务英语邮件格式指南](/zh/blog/shang-wu-ying-yu-you-jian-ge-shi/)做好会前沟通与会后总结，参考[英文简历模板制作攻略](/zh/blog/ying-wen-jian-li-cv-resume-mo-ban/)梳理职业成就，结合[外企英文面试技巧](/zh/blog/ying-yu-mian-shi-chang-jian-wen-ti/)打磨即兴应答能力，并参阅[英语情态动词用法全攻略](/zh/blog/ying-yu-qing-tai-dong-ci-can-could-should-must/)提升语气的委婉艺术。你也可以随时查阅我们的[口语表达库](/speaking/)获取更多职场会话素材。
+若想全面提升跨国商务英语的读写听说能力，建议配合研读我们的[商务英语邮件格式指南](/zh/blog/shang-wu-ying-yu-you-jian-ge-shi/)做好会前沟通与会后总结，参考[英文简历模板制作攻略](/zh/blog/ying-wen-jian-li-cv-resume-mo-ban/)梳理职业成就，结合[外企英文面试技巧](/zh/blog/ying-yu-mian-shi-chang-jian-wen-ti/)打磨即兴应答能力，并参阅[英语情态动词用法全攻略](/zh/blog/ying-yu-qing-tai-dong-ci-can-could-should-must/)提升语气的委婉艺术。你也可以随时查阅我们的[口语表达库](/en/speaking/)获取更多职场会话素材。
 
 {{cta: /app/#/library | 在 Lexkite 探索职场商务英语核心词库}}
 

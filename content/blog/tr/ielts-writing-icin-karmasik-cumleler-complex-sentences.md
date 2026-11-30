@@ -160,7 +160,7 @@ Aynı fikrin iki farklı dilbilgisi seviyesindeki sunumunu karşılaştırın:
 ### Band 8.0 Seviyesi (Zengin ve Doğal Karmaşık Cümleler)
 > While private automobiles undeniably provide unparalleled personal convenience, their rampant proliferation has inflicted catastrophic atmospheric pollution upon modern metropolises. Were municipal administrations to invest aggressively in electrified rapid transit, commuters would readily abandon private vehicles in favor of cost-effective alternatives. Consequently, not only would traffic congestion dissipate, but urban populations would also enjoy vastly improved respiratory health.
 
-Gramer kalıplarınızı ve resmi diyalog örneklerini [İngilizce örnek metin ve diyalog arşivinde](/samples/) inceleyin.
+Gramer kalıplarınızı ve resmi diyalog örneklerini [İngilizce örnek metin ve diyalog arşivinde](/en/samples/) inceleyin.
 
 ## İlgili Konularla Dil Becerinizi Geliştirin
 

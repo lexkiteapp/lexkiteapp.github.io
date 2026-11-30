@@ -150,7 +150,7 @@ quiz: [
 - **정확한 수치를 당장 모를 때:** *I don't have the exact figure with me right now, but I will gladly follow up with you by email this afternoon.*
 - **발표 범위를 벗어난 질문일 때:** *That raises an interesting point, though it slightly exceeds the scope of today's meeting. We can revisit it after the session.*
 
-발표 시 문장이 딱딱하게 끊기지 않고 부드럽게 흐르도록 하려면 [영어 연음 법칙](/ko/blog/yeongeo-yeoneum-connected-speech-gyuchig/)의 원리를 체득해 두어야 합니다. 꾸준한 회화 연습은 [영어 스피킹 강좌](/speaking/)에서 이어가세요.
+발표 시 문장이 딱딱하게 끊기지 않고 부드럽게 흐르도록 하려면 [영어 연음 법칙](/ko/blog/yeongeo-yeoneum-connected-speech-gyuchig/)의 원리를 체득해 두어야 합니다. 꾸준한 회화 연습은 [영어 스피킹 강좌](/en/speaking/)에서 이어가세요.
 
 {{cta: /app/#/speaking | 영어 발표 스피킹 훈련하기}}
 

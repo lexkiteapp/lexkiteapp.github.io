@@ -116,7 +116,7 @@ qualityScore: 93
 1. **以词块（Chunks）为单位输入:** 在学习 [ya-si-huan-bao-ci-hui-environment-collocations](/zh/blog/ya-si-huan-bao-ci-hui-environment-collocations/) 等专题词汇时，切忌孤立记忆单词，务必连同其前置动词和修饰形容词整句抄录。
 2. **善用权威英英词典验证搭配:** 遇到不确定的介词搭配时，及时查阅 [Lexkite智能词典](/#/dict)，观察例句中的介词习惯与修饰规律。
 3. **结合间隔重复算法强化记忆:** 打开 Lexkite 的 [Smart Learn](/#/practice/learn) 模块，依托 [jian-ge-chong-fu-bei-dan-ci-fsrs](/zh/blog/jian-ge-chong-fu-bei-dan-ci-fsrs/) 的科学遗忘曲线算法，在遗忘临界点反复重现测试，将短期记忆固化为长期肌肉记忆。
-4. **与写作范文与同义替换结合:** 学习 [ya-si-tong-yi-ti-huan-paraphrase-ji-qiao](/zh/blog/ya-si-tong-yi-ti-huan-paraphrase-ji-qiao/)，将搭配灵活运用于段落改写中，同时借鉴 [ru-he-yong-ying-yu-si-wei-bu-fan-yi](/zh/blog/ru-he-yong-ying-yu-si-wei-bu-fan-yi/) 的思维模式。需要系统夯实语法体系时，可随时访问我们丰富的 [/ngu-phap/](/ngu-phap/) 语法专题库。
+4. **与写作范文与同义替换结合:** 学习 [ya-si-tong-yi-ti-huan-paraphrase-ji-qiao](/zh/blog/ya-si-tong-yi-ti-huan-paraphrase-ji-qiao/)，将搭配灵活运用于段落改写中，同时借鉴 [ru-he-yong-ying-yu-si-wei-bu-fan-yi](/zh/blog/ru-he-yong-ying-yu-si-wei-bu-fan-yi/) 的思维模式。需要系统夯实语法体系时，可随时访问我们丰富的 [/ngu-phap/](/en/grammar/) 语法专题库。
 
 学会的搭配要靠提取才能记牢，方法见[主动回忆背单词](/zh/blog/zhu-dong-hui-yi-bei-dan-ci/)。
 

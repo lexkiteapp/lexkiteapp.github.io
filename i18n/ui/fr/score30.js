@@ -10,6 +10,7 @@
 "Link thử thách không dùng được lúc này – thử lại sau.":"Le lien du défi est indisponible – réessayez plus tard.",
 "Làm lại":"Réessayer",
 "Lưu loát":"Fluidité",
+"Micro đang bị tắt cho Lexkite. Mở Cài đặt của máy (hoặc biểu tượng 🔒 trên thanh địa chỉ), bật Micro và Nhận dạng giọng nói, rồi bấm Làm lại.":"Le micro est désactivé pour Lexkite. Ouvrez les Réglages de l’appareil (ou l’icône 🔒 de la barre d’adresse), activez Micro et Reconnaissance vocale, puis touchez Réessayer.",
 "Mình nói tiếng Anh được {s}/100 ({c}) trên Lexkite. Bạn hơn được không? {url}":"J'ai obtenu {s}/100 ({c}) en anglais oral sur Lexkite. Pouvez-vous faire mieux ? {url}",
 "Nhận điểm nói, thách bạn bè":"Obtenez votre score, défiez un ami",
 "Phát âm":"Prononcer",

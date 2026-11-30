@@ -18,7 +18,7 @@ qualityScore: 95
 
 Die Teilnahme an weltweiten Fachmessen, Branchenkongressen und technischen Symposien eröffnet beachtliche Karrierechancen, doch erst gezieltes **Networking auf Englisch auf Konferenzen** (international conference networking) entscheidet darüber, ob nachhaltige strategische Kooperationen entstehen oder man lediglich Visitenkarten ohne praktischen Folgewert sammelt.
 
-Viele deutschsprachige Ingenieure, Produktmanager und Forschungsleiter zögern während der Kaffeepausen (coffee breaks) oder Empfänge. Die Sorge vor kleinen Grammatikunsicherheiten, das Fehlen spontaner Umgangsformen oder die Furcht, aufdringlich zu wirken, führt oft dazu, dass man sich hinter das Smartphone zurückzieht. Ein strukturierter Gesprächsleitfaden verwandelt solche Pausen jedoch in bereichernde Fachaustausche auf Augenhöhe. Um Ihr branchenspezifisches Vokabular auszubauen, empfiehlt sich das [Lexkite Englisch-Vokabelverzeichnis](/de/vocabulary/).
+Viele deutschsprachige Ingenieure, Produktmanager und Forschungsleiter zögern während der Kaffeepausen (coffee breaks) oder Empfänge. Die Sorge vor kleinen Grammatikunsicherheiten, das Fehlen spontaner Umgangsformen oder die Furcht, aufdringlich zu wirken, führt oft dazu, dass man sich hinter das Smartphone zurückzieht. Ein strukturierter Gesprächsleitfaden verwandelt solche Pausen jedoch in bereichernde Fachaustausche auf Augenhöhe. Um Ihr branchenspezifisches Vokabular auszubauen, empfiehlt sich das [Lexkite Englisch-Vokabelverzeichnis](/en/vocabulary/).
 
 In diesem Praxisleitfaden analysieren wir das 3-Stufen-Modell für professionelles Konferenz-Networking, hochwirksame Eisbrecher-Formulierungen und eine realitätsnahe Gesprächssimulation zwischen zwei Embedded-Systems- und Automobilarchitekten.
 

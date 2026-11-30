@@ -140,7 +140,7 @@ All things considered, I think people eat more diversely than before, but the re
    - *"Well, if I think about it in terms of public health, I would say that..."*
 3. **Repetição mecânica dos termos do examinador:** Parafraseie os verbos e adjetivos principais da pergunta para evidenciar flexibilidade de vocabulário.
 
-Para aperfeiçoar seu ritmo e expressividade melódica, explore nossas lições sobre [ritmo e stress oracional em inglês](/pt/blog/ritmo-e-stress-oracional-em-ingles-guia/) e o treinamento de [técnica de shadowing em inglês](/pt/blog/tecnica-shadowing-ingles-falar-fluente/). Expanda também suas colocações formais em nosso repertório de [vocabulário temático em inglês](/pt/tu-vung/).
+Para aperfeiçoar seu ritmo e expressividade melódica, explore nossas lições sobre [ritmo e stress oracional em inglês](/pt/blog/ritmo-e-stress-oracional-em-ingles-guia/) e o treinamento de [técnica de shadowing em inglês](/pt/blog/tecnica-shadowing-ingles-falar-fluente/). Expanda também suas colocações formais em nosso repertório de [vocabulário temático em inglês](/en/vocabulary/).
 
 {{youtube: | Métodos para expandir respostas e articular argumentos no IELTS Speaking Part 3}}
 

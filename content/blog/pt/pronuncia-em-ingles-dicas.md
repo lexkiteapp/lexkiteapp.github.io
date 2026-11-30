@@ -82,7 +82,7 @@ Um dos pontos que mais melhora o sotaque é o final dos verbos no passado: confi
 
 Dedicar 15 minutos diários com foco na mecânica muscular traz resultados muito superiores a longas sessões teóricas esporádicas. Adote esta sequência de treino:
 
-1. **Grave a si mesmo lendo um pequeno parágrafo:** Escolha três frases de um dos nossos [textos modelo](/samples/). Grave sua voz no celular e escute atentamente, marcando as palavras em que você hesitou.
+1. **Grave a si mesmo lendo um pequeno parágrafo:** Escolha três frases de um dos nossos [textos modelo](/en/samples/). Grave sua voz no celular e escute atentamente, marcando as palavras em que você hesitou.
 2. **Técnica de Shadowing (Sombreamento):** Toque o áudio e fale em voz alta simultaneamente, imitando milimetricamente a entonação, o ritmo, as pausas e a respiração do locutor nativo.
 3. **Treino de pares mínimos (*Minimal Pairs*):** Pratique alternar rapidamente entre palavras quase idênticas (*ship / sheep*, *bat / bet*, *think / sink*, *pull / pool*).
 4. **Uso de reconhecimento de voz inteligente:** Utilize a ferramenta de [treino de fala](/#/practice/speak) do Lexkite para testar a pronúncia de palavras e expressões e ver a pontuação que sua fala recebe.

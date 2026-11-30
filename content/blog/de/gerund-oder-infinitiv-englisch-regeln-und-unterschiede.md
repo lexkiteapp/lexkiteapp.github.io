@@ -18,7 +18,7 @@ qualityScore: 94
 
 Eine der quälendsten Fragen für deutsche Muttersprachler beim Englischlernen lautet: Heißt es *I enjoy to read* oder *I enjoy reading*? Die einzig richtige Antwort ist *I enjoy reading*. Das Thema **gerund oder infinitiv englisch** wirkt auf den ersten Blick wie ein undurchdringlicher Dschungel aus endlosen Ausnahmelisten, die man rein mechanisch auswendig lernen müsste. Tatsächlich liegt den meisten Verbmustern jedoch eine klare semantische und zeitliche Logik zugrunde, die das Verständnis enorm erleichtert.
 
-Statt stumpf Tabellen zu pauken, hilft eine grundlegende Faustregel: Der Infinitiv mit *to* blickt in der Regel nach vorn auf **zukünftige Absichten, Ziele und noch nicht vollendete Handlungen**. Das Gerundium auf *-ing* hingegen betrachtet eine Handlung als **reale Erfahrung, gelebte Tatsache oder laufenden Prozess**. Um Ihre grammatikalischen Kenntnisse weiter zu vertiefen, lohnt sich auch ein Blick in unseren [Englisch Grammatik-Leitfaden](/de/ngu-phap/).
+Statt stumpf Tabellen zu pauken, hilft eine grundlegende Faustregel: Der Infinitiv mit *to* blickt in der Regel nach vorn auf **zukünftige Absichten, Ziele und noch nicht vollendete Handlungen**. Das Gerundium auf *-ing* hingegen betrachtet eine Handlung als **reale Erfahrung, gelebte Tatsache oder laufenden Prozess**. Um Ihre grammatikalischen Kenntnisse weiter zu vertiefen, lohnt sich auch ein Blick in unseren [Englisch Grammatik-Leitfaden](/en/grammar/).
 
 ## Die Grundlagen: Gerund oder Infinitiv Englisch verstehen
 
