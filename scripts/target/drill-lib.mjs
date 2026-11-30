@@ -3,6 +3,7 @@
 import { readJSON } from './lib.mjs';
 import * as ES from './conjugate.mjs';
 import * as FR from './conj-fr.mjs';
+import * as JA from './conj-ja.mjs';
 const { form, conjugate, TENSES } = ES;
 import { buildPx } from './px-lib.mjs';
 import { buildExam } from './exam-es-lib.mjs';
@@ -34,6 +35,8 @@ export const TLP = {
       A2: 'partir sortir dormir savoir mettre dire lire écrire boire choisir attendre appeler acheter commencer'.split(' '),
       B1: 'connaître recevoir devoir croire vivre suivre ouvrir conduire peindre envoyer préférer réussir'.split(' ') },
     TN: FR_TN, PRON: frPron, IMPP: [['tu', 'tu'], ['nous', 'nous'], ['vous', 'vous']], imp: true, exam: true },
+  // ja (japanese-course.md W2b-2/W4b): câu điền từ tự soạn (không sinh bài chia: VERBAL rỗng – đáp án chia nằm trong drills.json), gói ra web/packs/tl/ja (dr/gx/dy, ngoài cpack như px/cl) + web/packs/ja; không đề thi (W5)
+  ja: { tl: 'ja', path: true, D: 'content/target/ja/', OUT: 'web/packs/tl/ja/drill/', G: 'JAX', C: { ...JA, TENSES: JA.FORMS }, n: 1, px: true, VERBAL: new Set(), VERBS: {}, TN: {}, PRON: () => '', IMPP: [], noCl: true },
 };
 
 function conjItems(pts, T = TLP.es, lvs = LV) {
@@ -67,7 +70,7 @@ export function build(tl = 'es') {
     files[`gx-${l}.js`] = `self.${X}=self.${X}||{};(${X}.gx=${X}.gx||{})[${JSON.stringify(l)}]=${JSON.stringify(o)};\n`;
   }
   const px = T.px ? buildPx(tl) : null; // W3: gói phát âm của tl (px.js + px-<ngôn ngữ>.js), chủ đề dùng cho bước phát âm của lộ trình
-  if (px) Object.assign(files, px.files);
+  if (px && !T.noCl) Object.assign(files, px.files); // ja: px đã có ở web/packs/tl/ja (px-pack), không ghi trùng
   if (T.extra || T.exam) Object.assign(files, buildExam(tl).files); // W5: es DELE/SIELE · fr DELF/DALF (fr chỉ có gói khi nguồn Tatoeba đã dựng)
   if (T.path) Object.assign(files, buildPath(pts, px ? px.topics : [], T).files); // W4: lộ trình ngày (wd/dy/cl + bản dịch 15 ngôn ngữ) – cùng buildPath cho mọi tl
   return { files, dr, pts, cloze, lvs };

@@ -13,6 +13,7 @@
 (function () {
   const GC = 'https://grabcast.click/scheduler.html', GC_ACC = GC + '#accounts', GC_KEY = 'https://grabcast.click/account.html#api', WS = '4';
   const EN = {
+    'Không tải được dữ liệu': 'Could not load data',
     'Autopilot & kênh': 'Autopilot & channels', 'Soạn bài': 'Compose', 'Duyệt bài': 'Approvals', 'Lịch': 'Calendar', 'Bài đăng': 'Posts', 'Sức khỏe kênh': 'Account health', 'Phân tích': 'Analytics', 'Kênh & Drive': 'Channels & Drives', 'Tải lại': 'Reload',
         'Kết nối kênh/Drive trên GrabCast ↗': 'Connect channels/Drive on GrabCast ↗', '🔄 Tải lại': '🔄 Reload', 'Đang tải…': 'Loading…',
     'Mục Video & Social': 'Video & Social sections',
@@ -346,7 +347,7 @@
     const head = `<div class="soc-head"><p class="small muted" id="socTz"></p>
       <div class="acts"><a class="btn ghost sm" href="${GC_ACC}" target="_blank" rel="noopener">${S('Kết nối kênh/Drive trên GrabCast ↗')}</a><button type="button" class="btn sm" id="socReload">${S('Tải lại')}</button></div></div>`;
     const tabsHtml = () => `<div class="soc-tabs a-tabs" role="tablist" aria-label="${esc(S('Mục Video & Social'))}">${TABS.map(([k, t]) => `<button type="button" role="tab" id="socT-${k}" data-tab="${k}" aria-selected="${k === tab}" aria-controls="socBody" tabindex="${k === tab ? 0 : -1}">${S(t)}</button>`).join('')}</div>`;
-    put(head + `<p class="small muted">${S('Đang tải…')}</p>`);
+    put(head + `${window.AdminSk ? AdminSk() : `<p class="small muted">${S('Đang tải…')}</p>`}`);
     const $ = s => box.querySelector(s);
     const bindHead = () => { const b = $('#socReload'); if (b) b.onclick = () => render(box, sapi, L, h); tick(); };
     let iv = null;
@@ -358,6 +359,7 @@
     Promise.allSettled([sapi('GET', 'storage/stores'), sapi('GET', 'accounts'), sapi('GET', 'posts', null, { query: { limit: 200 } }), sapi('GET', 'storage/objects', null, { query: { limit: 200, type: 'video' } })]).then(res => {
       if (!alive()) return;
       if (res.some(r => r.status === 'rejected' && r.reason && r.reason.code === 'not-configured')) return setup();
+      if (res.every(r => r.status === 'rejected')) { put(head + `<div class="err-box" role="alert"><span>⚠️ ${S('Không tải được dữ liệu')}: ${errHtml(res[0].reason)}</span></div>`); return bindHead(); } // cả 4 nguồn lỗi → báo rõ (nút Tải lại ở đầu trang)
       ['stores', 'accounts', 'posts', 'objects'].forEach((k, i) => { D[k] = res[i].status === 'fulfilled' ? arr(res[i].value) : []; D.bad[k] = res[i].status === 'rejected' ? res[i].reason : null; });
       D.objects = D.objects.filter(isVideo); D.accounts = D.accounts.filter(a => platKey(accPlat(a)) !== 'google_drive');
       if (pre && pre.objectId) { const o = D.objects.find(x => String(x.id) === String(pre.objectId)); if (o) C.src = { type: 'obj', id: o.id, name: pick(o, 'name', 'filename') || o.id, ...objMeta(o) }; }
