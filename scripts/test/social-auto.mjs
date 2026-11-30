@@ -21,7 +21,9 @@ const MGR = await import(new URL('../../functions/api/_social_mgr.js', import.me
 const DATA = (await import(new URL('../../functions/api/_shorts_data.js', import.meta.url))).default;
 const [CA, CB, CC] = DATA.index.items.map(x => x.id);
 for (const it of DATA.index.items) it.point = it.point || 'look for: I am looking for a book'; // bản bundle cũ có clip thiếu metadata – trường hợp đó có test riêng (no-metadata)
-const H = 36e5, now = Math.floor(Date.now() / 864e5) * 864e5 + 12 * H;   // giữa trưa UTC hôm nay: chạy gần 00:00 UTC (Prod release 23:55) không vắt sang ngày khác giữa chừng làm ngân sách ngày đổi khoá
+// Chạy sát 00:00 UTC (suite ~1–2 s) có thể vắt sang ngày khác giữa chừng → ngân sách ngày đổi khoá (run 46325937113): chờ qua nửa đêm rồi mới bắt đầu. KHÔNG ghim `now` (code đọc cả Date.now() thật: ghim lệch làm sai sync/ledger).
+{ const left = 864e5 - (Date.now() % 864e5); if (left < 45e3) await new Promise(r => setTimeout(r, left + 1500)); }
+const H = 36e5, now = Date.now();
 // Sổ cái 1 bài/kênh/ngày có test riêng (social-ledger.mjs); ở đây nhiều clip dùng chung kênh trong vài giờ → xóa sổ trước mỗi lượt để từng kịch bản đứng riêng.
 const RUN = (env, o) => { try { sql.exec('DELETE FROM soc_ledger'); } catch (e) {} return A.runAuto(env, o); };
 
