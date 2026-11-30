@@ -87,7 +87,10 @@ for (const l of LANGS) {
 const byTok = new Map(); for (const e of Object.values(INDEX)) if (e && /\s/.test(e.word)) for (const t of e.word.toLowerCase().split(/\s+/)) { const a = byTok.get(t) || byTok.set(t, []).get(t); if (a.length < 6) a.push(e); }
 const phrasesOf = new Map(); for (const e of ranked) phrasesOf.set(e, (byTok.get(e.word.toLowerCase()) || []).filter(p => p.word !== e.word));
 const thin = (l, e) => (l !== 'en' && l !== 'vi' && (gloss(l, e) || [])[1] === 0) || (!hasBaseCol(e) && !hasBaseSyn(e) && !phrasesOf.get(e).length);
-const idxW = {}; for (const l of LANGS) idxW[l] = new Set(setOf[l].filter(e => !thin(l, e)));
+// 30/11 (AdSense từ chối lại 25/11 "content quality", docs/ADSENSE-READY.md §2): ngoài en/vi, trang chỉ index khi có ghi chú dùng từ + ví dụ do người/AI soạn riêng cho ngôn ngữ đó
+// (ENR[l]); trang chỉ có nghĩa dịch + dữ liệu chung (≈ 250 chữ) → noindex,follow, rời sitemap/hreflang nhưng vẫn mở được cho người dùng.
+const ownNote = (l, e) => l === 'en' || l === 'vi' || !!(ENR[l] && ENR[l][e.word.toLowerCase()]);
+const idxW = {}; for (const l of LANGS) idxW[l] = new Set(setOf[l].filter(e => !thin(l, e) && ownNote(l, e)));
 // Từ đã mở index ở trang từ điển (docs/SEO-DICT-PAGES.md §1, content/dict/stage.json): trang /words/ của từ đó → noindex, rời sitemap/hreflang;
 // Worker lexkite-dict trả 301 sang /vi/tu-dien/, /en/dictionary/ – không bao giờ 2 URL index được cho cùng 1 từ
 { const st = fs.existsSync('content/dict/stage.json') ? J('content/dict/stage.json') : null;
