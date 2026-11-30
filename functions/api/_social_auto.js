@@ -23,6 +23,7 @@ import { encReady } from './_keys.js';
 import { metaClient, tokenHealth, fbReel, fbCarousel, igCarouselContainer, fbStatus, igContainer, igStatus, igQuota, igPublish, fbComment, fbFindComment } from './_meta.js';
 import { firstComment, fcCaption, fcLeft, fcCount, cleanFc, clickStats, FC_DEFAULT } from './_first_comment.js';
 import { setupOAuth, appStatus, setAppSecret, startOAuth, pendingPages, pickPage, reconnectUrl } from './_meta_oauth.js';
+import { record as routeRecord, dueAlerts as routeAlerts } from './_social_routes.js';
 import { metaChannels, tokenOf, refreshIg, igNeedsRefresh, markToken, setToken, delToken, KIND } from './_meta_tokens.js';
 
 // ---------------- Hàm thuần (test: scripts/test/social-auto.mjs) ----------------
@@ -433,13 +434,14 @@ export async function runAuto(env, { src = 'cron', now = Date.now(), fetcher = f
     else if (st.breaker && st.breaker.until > now) rec.stop = 'breaker';
     else if (left < 3) rec.stop = 'budget';
     else {
-      try { await gcPass(); gcRan = true; st.gc_err_runs = 0; }
-      catch (e) { if (!e.stop) throw e; gcStop(e); const w = gcDownWhy(env, st, now); if (w) prov = decideProvider({ mode: cfg.provider, gcWhy: w, metaOk }); }
+      try { await gcPass(); gcRan = true; st.gc_err_runs = 0; st.routes = routeRecord(st.routes, 'grabcast', { ok: true }, now); }
+      catch (e) { if (!e.stop) throw e; gcStop(e); st.routes = routeRecord(st.routes, 'grabcast', { ok: false, code: e.code || e.status }, now); const w = gcDownWhy(env, st, now); if (w) prov = decideProvider({ mode: cfg.provider, gcWhy: w, metaOk }); }
     }
   } else if (cfg.provider !== 'meta' && gcUsable()) {
     // FB/IG đi qua Meta (GrabCast trễ) – GrabCast vẫn lo nền tảng khác + hủy bài treo
     try { await gcPass(META_PLATS); } catch (e) { if (!e.stop) throw e; gcStop(e); }
   }
+  { const d = routeAlerts(st.routes, now); st.routes = d.routes; for (const x of d.alerts) pushAlert(st, 'route-red:' + x.route + ':' + dayOf(now), `Lexkite autopilot: đường đăng ${x.route} đỏ ${x.minutes} phút (${x.code}).`, now); } // health thật từ lượt gọi thật – không thêm poll
   const prev = st.provider || { cur: 'grabcast' };
   if (prov.cur === 'meta' && prev.cur !== 'meta') {
     st.provider = { ...prov, since: now, prev: prev.cur };
