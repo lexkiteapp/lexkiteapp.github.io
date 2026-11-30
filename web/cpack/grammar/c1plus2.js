@@ -42,7 +42,7 @@ mk('abstract-articles-c1', 'academic', 19, 'C1', 'Mạo từ với danh từ tr�
 { label: 'Nghĩa chung: không mạo từ', parts: [ { t: 'N trừu tượng', c: 'subj' }, { t: 'V', c: 'verb' } ], ex: '[[Education]] shapes [[society]]. [[Nature]] has inspired artists for centuries.' },
 { label: 'The + N + of-phrase / mệnh đề: nghĩa đã giới hạn', parts: [ { t: 'the', c: 'adv' }, { t: 'N', c: 'subj' }, { t: 'of N / that…', c: 'obj' } ], ex: '[[The history of]] science is [[the story of]] curiosity.' },
 { label: 'Thể chế = hoạt động: không mạo từ', parts: [ { t: 'in / at / to', c: 'adv' }, { t: 'prison / hospital / university', c: 'obj' } ], ex: 'He spent three years [[in prison]] and now works [[at university]].' },
-{ label: 'Thể chế = toà nhà, nơi chốn: dùng the', parts: [ { t: 'the', c: 'adv' }, { t: 'prison / hospital / school', c: 'obj' } ], ex: 'I visited my aunt at [[the hospital]]. The bus stops outside [[the school]].' }
+{ label: 'Thể chế = tòa nhà, nơi chốn: dùng the', parts: [ { t: 'the', c: 'adv' }, { t: 'prison / hospital / school', c: 'obj' } ], ex: 'I visited my aunt at [[the hospital]]. The bus stops outside [[the school]].' }
 ] },
 { type: 'uses', items: [
 { title: 'Nói chung về một khái niệm: không mạo từ', ex: '[[Poverty]] limits access to [[education]].', vi: 'Nghèo đói hạn chế cơ hội tiếp cận giáo dục.' },
@@ -58,7 +58,7 @@ mk('abstract-articles-c1', 'academic', 19, 'C1', 'Mạo từ với danh từ tr�
 ] },
 { type: 'tip', text: 'Khi danh từ trừu tượng đi với tính từ chỉ loại, thường cần a / an: a deep sense of loyalty, a good understanding of the law. Cụm cố định: in society, in nature, in history (= trong lịch sử nói chung), at university, in hospital (Anh-Anh).' },
 { type: 'mistake', wrong: 'The society should protect the children.', right: 'Society should protect children.', why: 'Nói chung về xã hội và trẻ em nên không dùng the.' },
-{ type: 'mistake', wrong: 'He was sent to the prison for five years.', right: 'He was sent to prison for five years.', why: 'Nói về việc bị giam (hoạt động của thể chế), không phải toà nhà → không mạo từ.' },
+{ type: 'mistake', wrong: 'He was sent to the prison for five years.', right: 'He was sent to prison for five years.', why: 'Nói về việc bị giam (hoạt động của thể chế), không phải tòa nhà → không mạo từ.' },
 { type: 'ielts', text: 'Task 2: lỗi mạo từ ở danh từ trừu tượng rất phổ biến. Nói chung, dùng danh từ trần: Technology improves life. Khi giới hạn cụ thể, thêm the: The technology used in classrooms…', ex: '[[Education]] is one of [[the most important]] factors that determine [[the economic success]] of a country.' }
 ],
 [
