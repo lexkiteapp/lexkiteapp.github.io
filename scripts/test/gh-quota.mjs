@@ -23,5 +23,7 @@ ok(c === 30 && [...Array(COMPARE_EVERY).keys()].every(t => [...Array(30).keys()]
 // 4) quota-watch đã vào sổ việc + workflow + hook step summary
 ok(fs.readFileSync('infra/jobs.json', 'utf8').includes('"gh-quota-watch.yml"') && fs.existsSync('.github/workflows/gh-quota-watch.yml'), 'gh-quota-watch có workflow + sổ việc');
 ok(/GITHUB_STEP_SUMMARY/.test(fs.readFileSync('scripts/lib/retry5xx.mjs', 'utf8')), 'retry5xx ghi dòng gh-quota vào step summary');
+ok(!/console\.log\((?:quotaLine|`::warning::gh-quota)/.test(fs.readFileSync('scripts/lib/retry5xx.mjs', 'utf8')), 'retry5xx in dòng gh-quota ra stderr (không làm bẩn stdout bị bắt vào $GITHUB_OUTPUT)');
+ok(!/console\.log\((?:quotaLine|`::warning::gh-quota)/.test(fs.readFileSync('scripts/lib/retry5xx.mjs', 'utf8')), 'retry5xx in dòng gh-quota ra stderr (không làm bẩn stdout bị bắt vào $GITHUB_OUTPUT)');
 if (bad) { console.error(`gh-quota: ${bad}/${n} trượt`); process.exit(1); }
 console.log(`✓ gh-quota: ${n} kiểm tra đạt (đo, nhịp bộ canh, compare xoay vòng)`);
