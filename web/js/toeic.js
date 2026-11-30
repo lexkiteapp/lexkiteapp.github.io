@@ -138,6 +138,7 @@
       view.innerHTML = `${bar('Listening · Part ' + p.part)}<div class="card lplayer" style="margin-top:1rem"><b id="tState">⏳ ${t('Đang tải…')}</b><span class="lnow small muted" id="lNow"></span></div>
         <div class="card" id="lQs">${QE.questionsHtml(p)}<div class="row" style="margin-top:1rem"><button class="btn primary" id="tNext" disabled>${k < LP.length - 1 ? t('Phần tiếp') + ' →' : t('Sang Reading') + ' →'}</button></div></div>`;
       QE.bind($('#lQs'));
+      $('#lQs').addEventListener('change', () => { const b = $('#tNext'); if (b) b.disabled = false; }); // đã trả lời → được sang phần kế (không kẹt khi âm thanh không phát)
       player = App.listening.Player(p, { onSound: () => { const s = $('#tState'); if (s) s.textContent = '🔊 ' + t('Đang phát – chỉ nghe 1 lần'); },
         onBlocked: () => { const s = $('#tState'); if (!s) return; s.innerHTML = `<button class="btn primary" id="tTap" data-lk-primary>▶ ${t('Chạm ▶ để nghe')}</button> <span class="small muted">${t('Âm thanh chưa phát được – chạm để nghe (chưa tính lượt nghe)')}</span>`; $('#tTap').onclick = () => { s.textContent = '⏳ ' + t('Đang tải…'); player.play(); }; },
         onEnd: () => { const s = $('#tState'); if (s) s.textContent = '✓ ' + t('Hết phần nghe'); const b = $('#tNext'); if (b) b.disabled = false; } });
