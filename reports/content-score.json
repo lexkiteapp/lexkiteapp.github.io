@@ -3,8 +3,8 @@
  "areas": {
   "vocab": {
    "name": "Kho từ",
-   "score": 61.4,
-   "coverage": 61.4,
+   "score": 61.3,
+   "coverage": 61.3,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -31,7 +31,7 @@
     },
     {
      "k": "đồng nghĩa",
-     "have": 4073,
+     "have": 3943,
      "std": 20000,
      "w": 8,
      "future": false
@@ -514,7 +514,7 @@
     },
     {
      "k": "Bộ từ",
-     "have": 74.8,
+     "have": 74.7,
      "std": 100,
      "w": 25,
      "future": false

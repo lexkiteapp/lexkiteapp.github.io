@@ -74,7 +74,8 @@ const todo = [];
 const prevMap = synMap(); // lần chạy trước (đã áp vào kho) → vẫn tính lại để chạy lại ra cùng kết quả
 for (const e of rowsAll) if (!e.row[7] || prevMap[key(e.row)] === e.row[7]) todo.push({ k: key(e.row), w: e.row[0], p: normPos(e.row[2]), def: e.row[4], src: null });
 for (const { e } of exp) if (!(e.syn || []).length) todo.push({ k: e.w.toLowerCase().trim() + '#' + normPos(e.pos), w: e.w, p: normPos(e.pos), def: e.def, src: e.src && e.src.sense });
-const seen = new Set();
+const baseHas = new Set(rowsAll.filter(e => e.row[7] && prevMap[key(e.row)] !== e.row[7]).map(e => key(e.row))); // từ#loại đã có đồng nghĩa GỐC ở bộ nào đó → không điền (INDEX gộp các bộ, tập trang không đổi)
+const seen = new Set(baseHas);
 for (const t of todo) {
   if (seen.has(t.k)) continue; seen.add(t.k);
   if (!POSF[t.p]) continue;

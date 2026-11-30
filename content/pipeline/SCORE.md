@@ -6,7 +6,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 
 | Mảng | Điểm | Sàn | Độ phủ | Qua cổng | Lỗi |
 |---|---|---|---|---|---|
-| Kho từ | **61.4** | 60.1 | 61.4% | 100% | 0 |
+| Kho từ | **61.3** | 60.1 | 61.3% | 100% | 0 |
 | Ngữ pháp | **72.8** | 72.8 | 72.8% | 100% | 0 |
 | Giao tiếp | **89.7** | 89.7 | 89.7% | 100% | 0 |
 | 4 kỹ năng | **97.6** | 97.6 | 97.6% | 100% | 0 |
@@ -23,7 +23,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 | từ#loại duy nhất | 10631 / 20000 | 53% | 25 |
 | IPA·nghĩa·định nghĩa·ví dụ·CEFR | 10631 / 10631 | 100% | 20 |
 | collocation | 5065 / 20000 | 25% | 12 |
-| đồng nghĩa | 4073 / 20000 | 20% | 8 |
+| đồng nghĩa | 3943 / 20000 | 20% | 8 |
 | IPA Mỹ | 10618 / 20000 | 53% | 5 |
 | ảnh theo nghĩa | 8523 / 20000 | 43% | 15 |
 | C2 | 1335 / 1000 | 100% | 10 |
@@ -118,7 +118,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 |---|---|---|---|
 | Ngữ pháp | 96.9 / 100 | 97% | 25 |
 | Bài lộ trình | 100 / 100 | 100% | 25 |
-| Bộ từ | 74.8 / 100 | 75% | 25 |
+| Bộ từ | 74.7 / 100 | 75% | 25 |
 | Kỹ năng | 96.1 / 100 | 96% | 25 |
 
 ## i18n
