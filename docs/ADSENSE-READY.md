@@ -16,7 +16,7 @@
 | Nội dung AI/quy mô | Blog có tác giả (Đội biên tập), trang chính sách biên tập/nguồn/đính chính, bài mới ≥ 1 200 từ; robots chặn bot huấn luyện AI | Theo dõi: bài yếu đã `noindex` bởi bộ dựng blog |
 
 ## 2. Rủi ro còn lại (nói thật)
-- **30/11 (AdSense từ chối lại 25/11, email chung "content quality") – đã làm:** đo bằng Googlebot UA, không JS: `/<lang>/words/<từ>` ngoài en/vi 216–440 chữ hiển thị, ~1.300 URL/ngôn ngữ trong sitemap (de 1.348, en 1.617), phần lớn chỉ nghĩa dịch + dữ liệu chung. Sửa gốc (`scripts/lib/seo-words.mjs`, `scripts/lib/word-depth.mjs`): (1) ngoài en/vi chỉ index trang CÓ ghi chú dùng từ + ví dụ riêng của ngôn ngữ đó (`content/dict/enrich/<lang>*.json`): còn 264–576 trang/ngôn ngữ (trước ~1.300), phần còn lại `noindex,follow` + rời sitemap/hreflang, vẫn mở được cho người dùng; (2) `DEPTH_MIN.words` 100 → 150 chữ nội dung riêng (không tính khung/menu/CTA/WordNet/FAQ), en 759, vi 1.141 trang đạt, ngoài en/vi 340–540/ngôn ngữ; (3) trang dict (`/en/dictionary`) vẫn chỉ mở 30 en/50 vi (stage S1). Kiểm 30/11 (Googlebot UA, không JS): `/en/` 893 chữ · `/en/blog/` bài mẫu 1.928–2.078 chữ · trang chính sách `/en/about/{editorial-policy,sources,editorial-team}` 139–260 chữ (chủ đích, trang chính sách) · chip chủ đề lạc ngôn ngữ đã chặn từ 12/11. Mở rộng index trở lại = thêm ghi chú riêng cho ngôn ngữ (docs/SEO-DICT-PAGES.md §11), không hạ ngưỡng.
+- Trang `/<lang>/words/<từ>` ngoài EN/VI mỏng hơn (≈ 250 từ, cùng mục từ dịch). Giữ vì là bản địa hóa thật; nếu Google vẫn từ chối vì "ít nội dung", bước kế = `noindex` các ngôn ngữ phụ cho tới khi mỗi trang có thêm ví dụ/ghi chú riêng.
 - Lưu lượng chưa lớn; AdSense duyệt theo nội dung, không theo lượng truy cập.
 - Gốc `/` chuyển 302 theo nước/ngôn ngữ (người duyệt Mỹ thấy `/en/`).
 

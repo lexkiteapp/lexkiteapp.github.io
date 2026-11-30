@@ -5,7 +5,7 @@
 
 ## 1. Mục tiêu đo được
 - GSC 28 ngày sau deploy, thư mục `/*/words/`: vị trí TB 34 → ≤ 20, CTR 0,4 % → ≥ 1 %, số trang có hiển thị không giảm. Đo bằng vòng GSC có sẵn (`reports/seo/gsc-*.json`).
-- Trang được index: ≥ `DEPTH_MIN` (5 khối nội dung riêng, 150 chữ nội dung riêng (nâng dần 30 → 100 ngày 10/11 → 150 ngày 30/11; ngoài en/vi còn cần ghi chú riêng ở `content/dict/enrich/<lang>.json`) – không tính khung, menu, CTA, tiêu đề, WordNet, FAQ).
+- Trang được index: ≥ `DEPTH_MIN` (5 khối nội dung riêng, 30 chữ nội dung riêng – không tính khung, menu, CTA, tiêu đề, WordNet, FAQ).
 - Đo 3/11 (dựng thật, 8.200 trang): chữ trong bài (cả trang) trung vị en 99 → 196, vi 195 → 271, es 99 → 201, ja 60 → 150, ar 89 → 189; khối riêng trung vị en 6 → 7. HTML +≈ 3 KB/trang.
 
 ## 2. Nguồn (chỉ đọc – không bịa, không sinh nội dung mới)

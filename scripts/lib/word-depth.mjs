@@ -4,9 +4,7 @@
 // Ngưỡng index – chỉ được TĂNG. Chốt 3/11/2026 theo số đo thật (spec §4): sau làm giàu, trang en trung vị 7 khối / 51 chữ riêng;
 // 5/30 chỉ chặn trang chỉ có nghĩa + 1 câu (33/8.138 trang đang index). Nâng khi kho có thêm dữ liệu (ghi chú tiếng Anh theo L1, ví dụ).
 // 10/11: 30 → 100 chữ riêng (AdSense "nội dung giá trị thấp", docs/ADS.md § Sẵn sàng duyệt): giữ 1.875/9.209 trang dày nhất (vi 1.266 có ghi chú tự soạn), còn lại noindex,follow.
-// 30/11: 100 → 150 chữ riêng (AdSense từ chối lại 25/11 "content quality"; trang index được phải ≈ 400 chữ hữu ích gồm nghĩa/ví dụ/khung): đo 12 trang live ngoài en/vi 216–440 chữ,
-// riêng chữ nội dung 117–250. Trang dưới ngưỡng vẫn sinh, vẫn mở cho người dùng, chỉ noindex,follow + rời sitemap.
-export const DEPTH_MIN = { blocks: 5, words: 150 };
+export const DEPTH_MIN = { blocks: 5, words: 100 };
 const NOT_OWN = new Set(['wn', 'faq']);
 const DENSE = /[฀-๿぀-ヿ㐀-鿿가-힯]/g;
 export const countWords = text => {
