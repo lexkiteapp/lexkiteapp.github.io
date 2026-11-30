@@ -895,9 +895,9 @@ App.frPx = { en: 'cpack/fr/px-en.js', vi: 'cpack/fr/px-vi.js', es: 'cpack/fr/px-
     const k = todayKey(), gd = (state.game && state.game.days && state.game.days[k]) || {}, st = state.settings;
     const nw = state.stats.newToday && state.stats.newToday.day === k ? state.stats.newToday.n : 0;
     return [
-      { id: 'rev', v: state.stats.days[k] || 0, max: st.dailyGoal || 20, color: '#1F7A72', label: t('Ôn thẻ'), href: '#/review' },
-      { id: 'new', v: nw, max: st.dailyNew || 10, color: '#CC3F1C', label: t('Từ mới'), href: '#/practice/learn' },
-      { id: 'say', v: gd.spoken || 0, max: 5, color: '#8b6fd6', label: t('Luyện nói'), href: '#/speaking' },
+      { id: 'rev', v: state.stats.days[k] || 0, max: st.dailyGoal || 20, color: 'var(--accent)', label: t('Ôn thẻ'), href: '#/review' },
+      { id: 'new', v: nw, max: st.dailyNew || 10, color: 'var(--primary)', label: t('Từ mới'), href: '#/practice/learn' },
+      { id: 'say', v: gd.spoken || 0, max: 5, color: 'var(--gold)', label: t('Luyện nói'), href: '#/speaking' },
     ];
   }
   function ringsHtml() {

@@ -1,10 +1,10 @@
 {
- "total": 82.3,
+ "total": 82.4,
  "areas": {
   "vocab": {
    "name": "Kho từ",
-   "score": 60.1,
-   "coverage": 60.1,
+   "score": 61.4,
+   "coverage": 61.4,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -31,21 +31,21 @@
     },
     {
      "k": "đồng nghĩa",
-     "have": 3188,
+     "have": 3943,
      "std": 20000,
      "w": 8,
      "future": false
     },
     {
      "k": "IPA Mỹ",
-     "have": 7079,
+     "have": 10618,
      "std": 20000,
      "w": 5,
      "future": false
     },
     {
      "k": "ảnh theo nghĩa",
-     "have": 8523,
+     "have": 8608,
      "std": 20000,
      "w": 15,
      "future": false
@@ -493,8 +493,8 @@
   },
   "learn": {
    "name": "Dễ học – dễ nhớ",
-   "score": 91.8,
-   "coverage": 91.8,
+   "score": 91.9,
+   "coverage": 91.9,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -514,7 +514,7 @@
     },
     {
      "k": "Bộ từ",
-     "have": 74.1,
+     "have": 74.8,
      "std": 100,
      "w": 25,
      "future": false
@@ -683,8 +683,8 @@
   },
   "target:ja": {
    "name": "Đích ja",
-   "score": 28.8,
-   "coverage": 28.8,
+   "score": 66.3,
+   "coverage": 66.3,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -704,14 +704,14 @@
     },
     {
      "k": "câu điền từ (3/điểm)",
-     "have": 0,
+     "have": 561,
      "std": 495,
      "w": 15,
      "future": true
     },
     {
      "k": "mục Can-do (15 ngôn ngữ)",
-     "have": 0,
+     "have": 187,
      "std": 150,
      "w": 10,
      "future": true
@@ -732,7 +732,7 @@
     },
     {
      "k": "kiểm tra cấp độ trong khóa",
-     "have": 0,
+     "have": 40,
      "std": 40,
      "w": 8,
      "future": true
@@ -857,7 +857,7 @@
   },
   "target": {
    "name": "Ngôn ngữ đích",
-   "score": 64.2,
+   "score": 71.7,
    "coverage": 0,
    "pass": 100,
    "errors": 0,
