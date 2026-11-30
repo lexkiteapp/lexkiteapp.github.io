@@ -49,7 +49,6 @@ export const SEED_LEAGUE = () => {
 export const SCREENS = {
   call: 'call/coffee',
   complete: 'lesson/go?demo=1',
-  'lsn-levelup': 'lesson/go?demo=1&lvl=1',
   day: 'day/1',
   deck: 'deck',
   dict: 'dict',
@@ -60,6 +59,7 @@ export const SCREENS = {
   leagues: 'league',
   lesson: 'lesson/go?demo=1',
   library: 'library?g=all',
+  'lsn-levelup': 'lesson/go?demo=1&lvl=1',
   me: 'me',
   mistakes: 'mistakes',
   'onb-goal': 'welcome/setup',
@@ -89,7 +89,6 @@ export const SCREENS = {
 export const V2REF = {
   call: 'teacher-call',
   complete: 'lesson-complete',
-  'lsn-levelup': 'lsn-levelup',
   day: 'day',
   deck: 'deck',
   diary: 'say-front', // 🎙️ Nhật ký giọng nói (web/cpack/diary-app/diary.js): cùng khung Stitch say-front như màn score, thân riêng
@@ -101,6 +100,7 @@ export const V2REF = {
   leagues: 'leagues',
   lesson: 'ex-pick',
   library: 'library',
+  'lsn-levelup': 'lsn-levelup',
   me: 'me',
   mistakes: 'mistakes',
   'onb-goal': 'onb-goal',

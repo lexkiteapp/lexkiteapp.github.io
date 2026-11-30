@@ -46,7 +46,7 @@
   ":scope .teacher-slot > span"
  ],
  "html": {
-  ":scope .teacher-slot > div:nth-child(2)": "Chars.img('ama', { kind: 'still', pose: 'cheer', cls: 'w-full h-full object-contain object-bottom', alt: '', size: 192 })",
+  ":scope .teacher-slot > div:nth-child(2)": "Chars.slot('ama', { pose: 'cheer', size: 192 })",
   ":scope > main > div:nth-child(1) > span": "'auto_awesome'"
  },
  "setClass": {
