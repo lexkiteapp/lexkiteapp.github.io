@@ -24073,15 +24073,18 @@
    "tries": 0
   },
   "t2s_drama": {
-   "run": "46323368007",
-   "at": "2026-11-30T00:07Z",
-   "score": {},
-   "sha": {},
-   "why": [
-    "short: no render",
-    "wide: no render"
-   ],
-   "state": "failed",
+   "run": "46388040267",
+   "at": "2026-11-30T09:50Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "70696e91744e279b",
+    "wide": "b92d39247e117cb5"
+   },
+   "why": [],
+   "state": "banked",
    "tries": 1
   },
   "t2s_dressedtoimpress": {
@@ -24139,15 +24142,18 @@
    "tries": 0
   },
   "t2s_fitcheck": {
-   "run": "46323368007",
-   "at": "2026-11-30T00:07Z",
-   "score": {},
-   "sha": {},
-   "why": [
-    "short: no render",
-    "wide: no render"
-   ],
-   "state": "failed",
+   "run": "46388040267",
+   "at": "2026-11-30T09:50Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "b8f090449614d167",
+    "wide": "a96de36e4dfd592a"
+   },
+   "why": [],
+   "state": "banked",
    "tries": 1
   },
   "t2s_fyi": {
