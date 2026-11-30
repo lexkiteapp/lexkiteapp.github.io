@@ -84,7 +84,7 @@
       <div class="page-head" style="margin-top:.4rem"><div><div class="tiny muted">${esc(tst.title)} · Part ${part}</div><h1 style="margin:.2rem 0">${esc(pt.title)}</h1><p class="muted small">${esc(pt.instr || '')}</p></div></div>
       ${window.QT ? QT.box('p' + part, true) : ''}
       <div id="tq">${units.map(unitHtml).join('')}</div>
-      <div class="row mk-nav" style="margin-top:1rem"><button class="btn primary" id="tSub">✅ ${t('Nộp bài & xem giải thích')}</button><div class="row" style="margin-left:auto">${tst.parts.map(x => `<a class="chip ${x.part === part ? 'on' : ''}" href="#/toeic-r/${tst.id}?part=${x.part}" ${x.part === part ? 'aria-current="page"' : ''} style="min-height:44px;display:inline-flex;align-items:center">Part ${x.part}</a>`).join('')}</div></div>
+      <div class="row mk-nav" style="margin-top:1rem"><button class="btn primary" id="tSub" data-lk-primary>✅ ${t('Nộp bài & xem giải thích')}</button><div class="row" style="margin-left:auto">${tst.parts.map(x => `<a class="chip ${x.part === part ? 'on' : ''}" href="#/toeic-r/${tst.id}?part=${x.part}" ${x.part === part ? 'aria-current="page"' : ''} style="min-height:44px;display:inline-flex;align-items:center">Part ${x.part}</a>`).join('')}</div></div>
       <div id="tRes" style="margin-top:1rem"></div>`;
     QE.bind($('#tq'));
     $('#tSub').onclick = async () => {
@@ -149,7 +149,7 @@
       const units = RT.parts.flatMap(pt => unitsOf(pt).map(u => ({ ...u, part: pt.part })));
       const mins = Math.max(20, Math.round(units.reduce((a, u) => a + u.groups.reduce((b, g) => b + g.items.length, 0), 0) * 0.75));
       const nums = units.flatMap(u => QE.numsOf({ groups: u.groups }));
-      view.innerHTML = `${bar(t('Đọc hiểu'), `<span class="small muted" id="tCnt"></span><span ${window.ExamClock ? '' : 'class="mk-clock" '}id="tClock"></span>`)}<div class="tx-wrap"><div id="tq">${units.map(unitHtml).join('')}<div class="row" style="margin-top:1rem"><button class="btn primary" id="tSub">${t('Nộp bài')}</button></div></div>
+      view.innerHTML = `${bar(t('Đọc hiểu'), `<span class="small muted" id="tCnt"></span><span ${window.ExamClock ? '' : 'class="mk-clock" '}id="tClock"></span>`)}<div class="tx-wrap"><div id="tq">${units.map(unitHtml).join('')}<div class="row" style="margin-top:1rem"><button class="btn primary" id="tSub" data-lk-primary>${t('Nộp bài')}</button></div></div>
         <aside class="tx-nav card"><b class="small">${t('Bảng câu hỏi')}</b><div class="tx-grid">${nums.map(q => `<button data-go="${q}">${q}</button>`).join('')}</div><div class="tiny muted" style="margin-top:.5rem">${t('Ô tô màu = đã trả lời · bấm số để nhảy tới câu')}</div></aside></div>`;
       QE.bind($('#tq'));
       // Bảng câu hỏi: đánh dấu câu đã làm, bấm để nhảy tới
@@ -305,10 +305,11 @@
     body.innerHTML = `<div class="card"><div class="lq-instr"><i>Directions: In this part of the test, you will read aloud the text on the screen. You will have ${u.prep} seconds to prepare. Then you will have ${u.secs} seconds to read the text aloud.</i></div>
       <div class="toeic-pass" style="font-size:1.08rem;line-height:1.8">${esc(u.text)}</div>
       <div style="text-align:center;margin-top:.8rem"><div class="small muted" id="swPhase">${t('Chuẩn bị')}</div><div class="timer" id="swClock" style="font-size:2.2rem">${mmss(u.prep)}</div>
-        <div class="row center" style="margin-top:.6rem"><button class="btn" id="swPrepB">⏱ ${t('Bắt đầu chuẩn bị')}</button><button class="btn primary" id="swGo">🎙️ ${t('Nói ngay')}</button><button class="btn sm ghost" id="swHear" title="${esc(t('Nghe'))}">🔊</button></div></div>
+        <div class="row center" style="margin-top:.6rem"><button class="btn" id="swPrepB">⏱ ${t('Bắt đầu chuẩn bị')}</button><button class="btn primary" id="swGo" data-lk-primary>🎙️ ${t('Nói ngay')}</button><button class="btn sm ghost" id="swHear" title="${esc(t('Nghe'))}">🔊</button></div></div>
       <div id="swRes" style="margin-top:1rem"></div>
       <details style="margin-top:.8rem"><summary class="small"><b>💡 ${t('Câu trả lời mẫu & mẹo')}</b></summary><ul class="small" style="line-height:1.7;padding-left:1.2rem">${u.tips.map(x => `<li>${esc(x)}</li>`).join('')}</ul></details></div>`;
     const clock = $('#swClock'), phase = $('#swPhase'), go = $('#swGo');
+    App.lazy('nxs').catch(() => {});
     $('#swHear').onclick = () => UI.tts(u.text, accent, 0.95);
     const start = async () => {
       swStop(); UI.stopSpeak(); go.textContent = '⏹'; $('#swPrepB').disabled = true; phase.textContent = '🔴 ' + t('Đang ghi âm – bấm lần nữa để dừng');
@@ -331,7 +332,7 @@
           App.reward({ spoken: 1, xp: Game.xpFor('say', { score: s.pct }) });
         }, 700);
       });
-      if (!ok) { go.textContent = '🎙️ ' + t('Nói ngay'); $('#swPrepB').disabled = false; phase.textContent = t('Chuẩn bị'); try { if (sw.sr) sw.sr.stop(); } catch (e) { /* đã dừng */ } }
+      if (!ok) { go.textContent = '🎙️ ' + t('Nói ngay'); $('#swPrepB').disabled = false; phase.textContent = t('Chuẩn bị'); try { if (sw.sr) sw.sr.stop(); } catch (e) { /* đã dừng */ } $('#swRes').innerHTML = `<div class="card small">${t('Cần cho phép dùng micro để ghi âm.')}</div>`; if (window.NextStep) NextStep.render($('#swRes'), 'write'); }
     };
     go.onclick = () => { if (sw.media && sw.media.state === 'recording') { try { sw.media.stop(); } catch (e) { /* đã dừng */ } return; } start(); };
     $('#swPrepB').onclick = () => { swStop(); $('#swPrepB').disabled = true; swPrep(u.prep, left => { clock.textContent = mmss(left); }, start); };

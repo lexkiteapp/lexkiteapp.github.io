@@ -8,6 +8,8 @@
       const R = g.READINGS || [], i = R.findIndex(x => x.id === id), nx = i >= 0 ? R[i + 1] || R[0] : null;
       if (nx && nx.id !== id) out.push(a('#/read/' + encodeURIComponent(nx.id), '📖', t('Bài đọc tiếp theo: {name}', { name: nx.title }), 1));
       out.push(a('#/listening', '🎧', t('Luyện nghe')), a('#/grammar', '📐', t('Ngữ pháp')));
+    } else if (kind === 'write') {
+      out.push(a('#/speaking', '🗣️', t('Luyện nói'), 1), a('#/reading', '📖', t('Đọc hiểu')), a('#/grammar', '📐', t('Ngữ pháp')));
     } else {
       const T = ((g.TOEIC || {}).listening) || [], A = g.LISTENING || [], L = A.some(p => p.id === id) ? A : T;
       const i = L.findIndex(p => p.id === id), nx = i >= 0 ? L[i + 1] : null;

@@ -47,20 +47,6 @@
  "grammar": [
   "end"
  ],
- "toefl-p": [
-  "enter"
- ],
- "toeic-r": [
-  "enter",
-  "end"
- ],
- "toeic-test": [
-  "end"
- ],
- "toeic-sw": [
-  "enter",
-  "end"
- ],
  "pron": [
   "enter",
   "skip"
@@ -69,13 +55,6 @@
   "enter",
   "end",
   "skip"
- ],
- "mock": [
-  "progress",
-  "enter"
- ],
- "letters": [
-  "end"
  ],
  "_flaky": {
   "practice": [
