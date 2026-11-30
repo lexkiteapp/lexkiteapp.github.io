@@ -1,0 +1,13 @@
+{
+ "_doc": "Phát âm tiếng Bồ Đào Nha Brazil (target-language.md). 8 chủ đề. Cặp tối thiểu 'a/b' phải KHÁC âm (đúng từ thật); dict = từ/cụm nghe-chép; say = từ/cụm nói theo; ex = ví dụ minh hoạ luật. IPA SINH bằng espeak-ng pt-br ở CI (không gõ tay). Giải thích 15 ngôn ngữ: px/<lang>.json (sinh sau).",
+ "topics": [
+  {"id": "vowels-nasal", "level": "A1", "ex": ["lã", "mãe", "bom", "bem", "sim", "um"], "pairs": ["lá/lã", "mão/mau", "pau/pão"], "dict": ["lã", "mãe", "bom", "bem", "sim", "mão"], "say": ["mãe", "bom", "bem", "sim", "pão"]},
+  {"id": "open-closed", "level": "A1", "ex": ["avó", "avô", "pode", "pôde", "avó", "ele"], "pairs": ["avó/avô", "pode/pôde", "pó/pô"], "dict": ["avó", "avô", "pode", "pôde", "pó", "pôr"], "say": ["avó", "avô", "pó", "pôr", "ele"]},
+  {"id": "lh-nh", "level": "A1", "ex": ["alho", "minha", "filho", "banho", "ninho", "olho"], "pairs": ["ali/alho", "mina/minha", "pena/penha", "vela/velha"], "dict": ["alho", "minha", "filho", "banho", "ninho", "olho"], "say": ["alho", "minha", "filho", "banho", "olho"]},
+  {"id": "r-rr", "level": "A1", "ex": ["caro", "carro", "era", "erra", "coro", "corro"], "pairs": ["caro/carro", "era/erra", "coro/corro", "para/parra"], "dict": ["caro", "carro", "era", "erra", "coro", "corro"], "say": ["caro", "carro", "rato", "rua", "terra"]},
+  {"id": "ti-di", "level": "A2", "ex": ["tia", "dia", "tipo", "dica", "tudo", "cidade"], "pairs": ["tia/dia", "tá/dá"], "dict": ["tia", "dia", "tipo", "dica", "cidade", "tarde"], "say": ["tia", "dia", "tipo", "cidade", "tarde"]},
+  {"id": "final-l", "level": "A2", "ex": ["Brasil", "sol", "final", "anel", "papel", "azul"], "dict": ["Brasil", "sol", "final", "anel", "papel", "azul"], "say": ["Brasil", "sol", "final", "papel", "azul"]},
+  {"id": "stress", "level": "B1", "ex": ["sabia", "sábia", "para", "pará", "secretária", "médico"], "pairs": ["sabia/sábia", "para/pará", "dúvida/duvida", "público/publico"], "dict": ["sabia", "sábia", "para", "pará", "médico", "público"], "say": ["sabia", "sábia", "para", "pará", "médico"]},
+  {"id": "s-z-sound", "level": "B1", "ex": ["casa", "caça", "asa", "assa", "exame", "próximo"], "pairs": ["casa/caça", "asa/assa", "coser/cozer"], "dict": ["casa", "caça", "asa", "assa", "exame", "próximo"], "say": ["casa", "caça", "asa", "assa", "exame"]}
+ ]
+}

@@ -1,0 +1,861 @@
+[
+ {
+  "id": "pt-apresentacao",
+  "em": "👋",
+  "lv": "A1",
+  "kind": "chat",
+  "who": "ama",
+  "title": "Vamos nos apresentar?",
+  "tr": "Let's introduce ourselves",
+  "role": "a friendly new classmate",
+  "words": [
+   "nome",
+   "país",
+   "profissão",
+   "estudante",
+   "prazer",
+   "de onde",
+   "moro",
+   "sou"
+  ],
+  "phrases": [
+   [
+    "Meu nome é…",
+    "My name is…"
+   ],
+   [
+    "Eu sou de…",
+    "I am from…"
+   ],
+   [
+    "Muito prazer!",
+    "Nice to meet you!"
+   ]
+  ],
+  "start": "n1",
+  "nodes": {
+   "n1": {
+    "m": "Oi! Muito prazer. Qual é o seu nome?",
+    "o": [
+     "Meu nome é Carlos.",
+     "Eu me chamo Ana. Muito prazer!",
+     "Meu nome é Lucas."
+    ],
+    "min": 2,
+    "kw": [
+     "nome",
+     "chamo"
+    ],
+    "br": [
+     [
+      "nome",
+      "Que nome bonito!"
+     ]
+    ],
+    "re": "Que nome bonito!",
+    "next": "n2"
+   },
+   "n2": {
+    "m": "De onde você é?",
+    "o": [
+     "Eu sou do Vietnã.",
+     "Eu sou dos Estados Unidos.",
+     "Eu sou do Japão."
+    ],
+    "min": 2,
+    "kw": [
+     "sou",
+     "do"
+    ],
+    "br": [
+     [
+      "onde",
+      "Que legal!"
+     ]
+    ],
+    "re": "Que legal!",
+    "next": "n3"
+   },
+   "n3": {
+    "m": "E o que você faz? Você trabalha ou estuda?",
+    "o": [
+     "Eu sou estudante.",
+     "Eu trabalho num banco.",
+     "Eu sou professor."
+    ],
+    "min": 2,
+    "kw": [
+     "estudante",
+     "trabalho"
+    ],
+    "br": [
+     [
+      "faz",
+      "Interessante!"
+     ]
+    ],
+    "re": "Interessante!",
+    "next": "n4"
+   },
+   "n4": {
+    "m": "Você gosta de aprender português?",
+    "o": [
+     "Eu gosto muito de português.",
+     "Português é um pouco difícil.",
+     "Eu estudo português todo dia."
+    ],
+    "min": 2,
+    "kw": [
+     "gosto",
+     "estudo"
+    ],
+    "br": [
+     [
+      "português",
+      "Muito bem!"
+     ]
+    ],
+    "re": "Muito bem!",
+    "next": "end"
+   }
+  },
+  "end": "Foi um prazer conversar com você. Até a próxima!"
+ },
+ {
+  "id": "pt-cafe-pedido",
+  "em": "☕",
+  "lv": "A1",
+  "kind": "role",
+  "who": "carlos",
+  "title": "Pedindo um café",
+  "tr": "Ordering coffee",
+  "role": "a cafe attendant",
+  "words": [
+   "café",
+   "água",
+   "pão de queijo",
+   "quero",
+   "por favor",
+   "quanto",
+   "cartão",
+   "mesa"
+  ],
+  "phrases": [
+   [
+    "Eu queria um café, por favor.",
+    "I would like a coffee, please."
+   ],
+   [
+    "Quanto custa?",
+    "How much is it?"
+   ],
+   [
+    "Pode ser no cartão?",
+    "Can I pay by card?"
+   ]
+  ],
+  "start": "n1",
+  "nodes": {
+   "n1": {
+    "m": "Bom dia! O que você vai querer?",
+    "o": [
+     "Eu queria um café, por favor.",
+     "Eu quero um suco de laranja.",
+     "Um café com leite, por favor."
+    ],
+    "min": 2,
+    "kw": [
+     "café",
+     "suco"
+    ],
+    "br": [
+     [
+      "café",
+      "Pois não!"
+     ]
+    ],
+    "re": "Pois não!",
+    "next": "n2"
+   },
+   "n2": {
+    "m": "Quer comer alguma coisa também?",
+    "o": [
+     "Quero um pão de queijo.",
+     "Não, obrigado. Só o café.",
+     "Eu quero um bolo, por favor."
+    ],
+    "min": 2,
+    "kw": [
+     "pão",
+     "bolo",
+     "não"
+    ],
+    "br": [
+     [
+      "comer",
+      "Claro!"
+     ]
+    ],
+    "re": "Claro!",
+    "next": "n3"
+   },
+   "n3": {
+    "m": "Vai tomar aqui ou levar?",
+    "o": [
+     "Vou tomar aqui.",
+     "Eu vou levar, por favor.",
+     "Prefiro tomar aqui."
+    ],
+    "min": 2,
+    "kw": [
+     "aqui",
+     "levar"
+    ],
+    "br": [
+     [
+      "aqui",
+      "Certo!"
+     ]
+    ],
+    "re": "Certo!",
+    "next": "n4"
+   },
+   "n4": {
+    "m": "Fica doze reais. Como você vai pagar?",
+    "o": [
+     "Pode ser no cartão?",
+     "Eu pago em dinheiro.",
+     "Quanto fica no total?"
+    ],
+    "min": 2,
+    "kw": [
+     "cartão",
+     "dinheiro"
+    ],
+    "br": [
+     [
+      "pag",
+      "Perfeito!"
+     ]
+    ],
+    "re": "Perfeito!",
+    "next": "end"
+   }
+  },
+  "end": "Obrigado! Bom proveito!"
+ },
+ {
+  "id": "pt-feira-precos",
+  "em": "🍎",
+  "lv": "A1",
+  "kind": "chat",
+  "who": "carlos",
+  "title": "Na feira: quanto custa?",
+  "tr": "At the market: how much is it?",
+  "role": "a market vendor",
+  "words": [
+   "banana",
+   "maçã",
+   "quilo",
+   "real",
+   "barato",
+   "caro",
+   "quanto",
+   "desconto"
+  ],
+  "phrases": [
+   [
+    "Quanto custa o quilo?",
+    "How much is a kilo?"
+   ],
+   [
+    "Está caro!",
+    "That's expensive!"
+   ],
+   [
+    "Eu levo dois, por favor.",
+    "I'll take two, please."
+   ]
+  ],
+  "start": "n1",
+  "nodes": {
+   "n1": {
+    "m": "Bom dia! Vai querer o quê hoje?",
+    "o": [
+     "Eu queria um quilo de banana.",
+     "Tem maçã?",
+     "Eu quero três laranjas."
+    ],
+    "min": 2,
+    "kw": [
+     "banana",
+     "maçã",
+     "laranja"
+    ],
+    "br": [
+     [
+      "quer",
+      "Temos, sim!"
+     ]
+    ],
+    "re": "Temos, sim!",
+    "next": "n2"
+   },
+   "n2": {
+    "m": "A banana está cinco reais o quilo.",
+    "o": [
+     "Está um pouco caro.",
+     "Eu levo dois quilos.",
+     "Quanto custa a maçã?"
+    ],
+    "min": 2,
+    "kw": [
+     "caro",
+     "levo",
+     "quanto"
+    ],
+    "br": [
+     [
+      "quilo",
+      "Ótimo preço!"
+     ]
+    ],
+    "re": "Ótimo preço!",
+    "next": "n3"
+   },
+   "n3": {
+    "m": "Para você faço seis reais os dois quilos.",
+    "o": [
+     "Está bom, eu levo.",
+     "Muito obrigado!",
+     "Pode dar mais desconto?"
+    ],
+    "min": 2,
+    "kw": [
+     "bom",
+     "obrigado"
+    ],
+    "br": [
+     [
+      "desconto",
+      "Combinado!"
+     ]
+    ],
+    "re": "Combinado!",
+    "next": "n4"
+   },
+   "n4": {
+    "m": "Mais alguma coisa?",
+    "o": [
+     "Não, só isso. Obrigado.",
+     "Quanto fica tudo?",
+     "Só mais uma maçã."
+    ],
+    "min": 2,
+    "kw": [
+     "só",
+     "fica"
+    ],
+    "br": [
+     [
+      "mais",
+      "Certo!"
+     ]
+    ],
+    "re": "Certo!",
+    "next": "end"
+   }
+  },
+  "end": "Obrigado, volte sempre!"
+ },
+ {
+  "id": "pt-horas-dias",
+  "em": "🕒",
+  "lv": "A1",
+  "kind": "chat",
+  "who": "ama",
+  "title": "Que horas são?",
+  "tr": "What time is it?",
+  "role": "a classmate",
+  "words": [
+   "horas",
+   "hoje",
+   "amanhã",
+   "segunda-feira",
+   "cedo",
+   "tarde",
+   "acordar",
+   "almoço"
+  ],
+  "phrases": [
+   [
+    "Que horas são?",
+    "What time is it?"
+   ],
+   [
+    "Hoje é segunda-feira.",
+    "Today is Monday."
+   ],
+   [
+    "Eu acordo às sete.",
+    "I wake up at seven."
+   ]
+  ],
+  "start": "n1",
+  "nodes": {
+   "n1": {
+    "m": "Oi! Que horas são agora?",
+    "o": [
+     "São três horas.",
+     "É meio-dia e meia.",
+     "São dez e quinze."
+    ],
+    "min": 2,
+    "kw": [
+     "horas",
+     "são"
+    ],
+    "br": [
+     [
+      "horas",
+      "Obrigada!"
+     ]
+    ],
+    "re": "Obrigada!",
+    "next": "n2"
+   },
+   "n2": {
+    "m": "Que dia é hoje?",
+    "o": [
+     "Hoje é segunda-feira.",
+     "Hoje é sexta-feira.",
+     "Hoje é sábado."
+    ],
+    "min": 2,
+    "kw": [
+     "hoje",
+     "feira"
+    ],
+    "br": [
+     [
+      "dia",
+      "Isso mesmo!"
+     ]
+    ],
+    "re": "Isso mesmo!",
+    "next": "n3"
+   },
+   "n3": {
+    "m": "A que horas você acorda?",
+    "o": [
+     "Eu acordo às sete.",
+     "Eu acordo às seis e meia.",
+     "Eu acordo cedo, às cinco."
+    ],
+    "min": 2,
+    "kw": [
+     "acordo",
+     "às"
+    ],
+    "br": [
+     [
+      "acorda",
+      "Que cedo!"
+     ]
+    ],
+    "re": "Que cedo!",
+    "next": "n4"
+   },
+   "n4": {
+    "m": "E o que você faz amanhã?",
+    "o": [
+     "Amanhã eu vou trabalhar.",
+     "Amanhã eu encontro uns amigos.",
+     "Amanhã eu fico em casa."
+    ],
+    "min": 2,
+    "kw": [
+     "amanhã",
+     "vou"
+    ],
+    "br": [
+     [
+      "amanhã",
+      "Boa!"
+     ]
+    ],
+    "re": "Boa!",
+    "next": "end"
+   }
+  },
+  "end": "Tenha um ótimo dia!"
+ },
+ {
+  "id": "pt-familia",
+  "em": "👪",
+  "lv": "A1",
+  "kind": "chat",
+  "who": "ama",
+  "title": "Falando da família",
+  "tr": "Talking about family",
+  "role": "a neighbor",
+  "words": [
+   "família",
+   "pai",
+   "mãe",
+   "irmão",
+   "irmã",
+   "avó",
+   "tenho",
+   "mora"
+  ],
+  "phrases": [
+   [
+    "Eu tenho dois irmãos.",
+    "I have two brothers."
+   ],
+   [
+    "Meu pai é médico.",
+    "My father is a doctor."
+   ],
+   [
+    "Moro com meus pais.",
+    "I live with my parents."
+   ]
+  ],
+  "start": "n1",
+  "nodes": {
+   "n1": {
+    "m": "Quantas pessoas tem na sua família?",
+    "o": [
+     "Somos quatro pessoas.",
+     "Somos cinco na minha família.",
+     "Eu moro sozinho."
+    ],
+    "min": 2,
+    "kw": [
+     "somos",
+     "pessoas"
+    ],
+    "br": [
+     [
+      "família",
+      "Que legal!"
+     ]
+    ],
+    "re": "Que legal!",
+    "next": "n2"
+   },
+   "n2": {
+    "m": "Você tem irmãos?",
+    "o": [
+     "Tenho um irmão e uma irmã.",
+     "Eu tenho dois irmãos.",
+     "Não, eu sou filho único."
+    ],
+    "min": 2,
+    "kw": [
+     "tenho",
+     "irmão"
+    ],
+    "br": [
+     [
+      "irm",
+      "Que bom!"
+     ]
+    ],
+    "re": "Que bom!",
+    "next": "n3"
+   },
+   "n3": {
+    "m": "O que seus pais fazem?",
+    "o": [
+     "Meu pai é médico.",
+     "Minha mãe é professora.",
+     "Meus pais trabalham num banco."
+    ],
+    "min": 2,
+    "kw": [
+     "pai",
+     "mãe",
+     "pais"
+    ],
+    "br": [
+     [
+      "pais",
+      "Que profissão bonita!"
+     ]
+    ],
+    "re": "Que profissão bonita!",
+    "next": "n4"
+   },
+   "n4": {
+    "m": "Você mora com sua família?",
+    "o": [
+     "Moro com meus pais.",
+     "Não, moro sozinho.",
+     "Moro com minha irmã."
+    ],
+    "min": 2,
+    "kw": [
+     "moro",
+     "com"
+    ],
+    "br": [
+     [
+      "mora",
+      "Entendi!"
+     ]
+    ],
+    "re": "Entendi!",
+    "next": "end"
+   }
+  },
+  "end": "Adorei conhecer sua família!"
+ },
+ {
+  "id": "pt-onde-fica",
+  "em": "🧭",
+  "lv": "A1",
+  "kind": "role",
+  "who": "carlos",
+  "title": "Onde fica o banheiro?",
+  "tr": "Where is the restroom?",
+  "role": "a helpful passer-by",
+  "words": [
+   "onde",
+   "fica",
+   "banheiro",
+   "perto",
+   "longe",
+   "esquerda",
+   "direita",
+   "reto"
+  ],
+  "phrases": [
+   [
+    "Onde fica o banheiro?",
+    "Where is the restroom?"
+   ],
+   [
+    "É à direita.",
+    "It's on the right."
+   ],
+   [
+    "Fica longe daqui?",
+    "Is it far from here?"
+   ]
+  ],
+  "start": "n1",
+  "nodes": {
+   "n1": {
+    "m": "Oi, posso ajudar?",
+    "o": [
+     "Onde fica o banheiro?",
+     "Onde fica o metrô?",
+     "Tem um banco aqui perto?"
+    ],
+    "min": 2,
+    "kw": [
+     "onde",
+     "banco"
+    ],
+    "br": [
+     [
+      "ajudar",
+      "Claro!"
+     ]
+    ],
+    "re": "Claro!",
+    "next": "n2"
+   },
+   "n2": {
+    "m": "Siga reto e vire à direita.",
+    "o": [
+     "Fica longe daqui?",
+     "Obrigada! É perto?",
+     "Reto e à direita, certo?"
+    ],
+    "min": 2,
+    "kw": [
+     "longe",
+     "perto",
+     "direita"
+    ],
+    "br": [
+     [
+      "direita",
+      "Isso mesmo!"
+     ]
+    ],
+    "re": "Isso mesmo!",
+    "next": "n3"
+   },
+   "n3": {
+    "m": "Não, é bem perto. Uns cinco minutos a pé.",
+    "o": [
+     "Ah, entendi. Obrigada!",
+     "Muito obrigada pela ajuda.",
+     "Que bom! Eu vou a pé."
+    ],
+    "min": 2,
+    "kw": [
+     "obrigada",
+     "entendi"
+    ],
+    "br": [
+     [
+      "perto",
+      "De nada!"
+     ]
+    ],
+    "re": "De nada!",
+    "next": "n4"
+   },
+   "n4": {
+    "m": "Precisa de mais alguma coisa?",
+    "o": [
+     "Não, só isso. Obrigada!",
+     "Não, tudo certo.",
+     "Agora está tudo certo."
+    ],
+    "min": 2,
+    "kw": [
+     "não",
+     "tudo"
+    ],
+    "br": [
+     [
+      "mais",
+      "Tchau, boa sorte!"
+     ]
+    ],
+    "re": "Tchau, boa sorte!",
+    "next": "end"
+   }
+  },
+  "end": "Obrigada pela ajuda! Tchau!"
+ },
+ {
+  "id": "pt-fim-de-semana",
+  "em": "🏖️",
+  "lv": "A2",
+  "kind": "chat",
+  "who": "ama",
+  "title": "Planos para o fim de semana",
+  "tr": "Weekend plans",
+  "role": "a coworker",
+  "words": [
+   "fim de semana",
+   "planos",
+   "cinema",
+   "amigos",
+   "praia",
+   "viajar",
+   "descansar",
+   "juntos"
+  ],
+  "phrases": [
+   [
+    "O que você vai fazer?",
+    "What are you going to do?"
+   ],
+   [
+    "Eu vou ao cinema.",
+    "I'm going to the movies."
+   ],
+   [
+    "Quer ir comigo?",
+    "Do you want to come with me?"
+   ]
+  ],
+  "start": "n1",
+  "nodes": {
+   "n1": {
+    "m": "O que você vai fazer neste fim de semana?",
+    "o": [
+     "Vou encontrar uns amigos.",
+     "Vou ficar em casa descansando.",
+     "Vou ao cinema no sábado."
+    ],
+    "min": 2,
+    "kw": [
+     "vou",
+     "fim"
+    ],
+    "br": [
+     [
+      "fim de semana",
+      "Que legal!"
+     ]
+    ],
+    "re": "Que legal!",
+    "next": "n2"
+   },
+   "n2": {
+    "m": "Com quem você vai?",
+    "o": [
+     "Vou com meus amigos.",
+     "Vou sozinho mesmo.",
+     "Vou com a minha família."
+    ],
+    "min": 2,
+    "kw": [
+     "vou",
+     "com"
+    ],
+    "br": [
+     [
+      "quem",
+      "Entendi."
+     ]
+    ],
+    "re": "Entendi.",
+    "next": "n3"
+   },
+   "n3": {
+    "m": "Que filme você quer ver?",
+    "o": [
+     "Quero ver uma comédia.",
+     "Ainda não escolhi um filme.",
+     "Quero ver um filme brasileiro."
+    ],
+    "min": 2,
+    "kw": [
+     "filme",
+     "quero"
+    ],
+    "br": [
+     [
+      "filme",
+      "Eu também queria ver!"
+     ]
+    ],
+    "re": "Eu também queria ver!",
+    "next": "n4"
+   },
+   "n4": {
+    "m": "E depois do cinema, o que vocês vão fazer?",
+    "o": [
+     "Vamos jantar num restaurante.",
+     "Vamos tomar um sorvete.",
+     "Vamos voltar para casa."
+    ],
+    "min": 2,
+    "kw": [
+     "vamos",
+     "jantar"
+    ],
+    "br": [
+     [
+      "depois",
+      "Que ótimo plano!"
+     ]
+    ],
+    "re": "Que ótimo plano!",
+    "next": "end"
+   }
+  },
+  "end": "Bom fim de semana!"
+ }
+]

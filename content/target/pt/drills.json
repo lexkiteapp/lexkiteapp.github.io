@@ -1,0 +1,5950 @@
+{
+ "_doc": "Câu điền từ A1–B2 (3 câu/điểm) gắn id điểm ngữ pháp pt; dựng gói bởi scripts/target/drill-pack.mjs. s = câu có ___, a = đáp án, o = phương án (đáp án + 2–3 phương án sai về hình thức hoặc nghĩa), en = bản dịch tiếng Anh.",
+ "cloze": {
+  "ser-identity": [
+   {
+    "s": "Eu ___ estudante.",
+    "a": "sou",
+    "o": [
+     "é",
+     "sou",
+     "estou",
+     "somos"
+    ],
+    "en": "I am a student."
+   },
+   {
+    "s": "Ela ___ médica.",
+    "a": "é",
+    "o": [
+     "é",
+     "está",
+     "sou",
+     "são"
+    ],
+    "en": "She is a doctor."
+   },
+   {
+    "s": "Nós ___ amigos.",
+    "a": "somos",
+    "o": [
+     "é",
+     "são",
+     "estamos",
+     "somos"
+    ],
+    "en": "We are friends."
+   }
+  ],
+  "ser-origin": [
+   {
+    "s": "Eu sou ___ Brasil.",
+    "a": "do",
+    "o": [
+     "da",
+     "do",
+     "em",
+     "no"
+    ],
+    "en": "I am from Brazil."
+   },
+   {
+    "s": "Ela é ___ Lisboa.",
+    "a": "de",
+    "o": [
+     "de",
+     "do",
+     "em",
+     "no"
+    ],
+    "en": "She is from Lisbon."
+   },
+   {
+    "s": "Eles são ___ Argentina.",
+    "a": "da",
+    "o": [
+     "da",
+     "do",
+     "na",
+     "de o"
+    ],
+    "en": "They are from Argentina."
+   }
+  ],
+  "estar-location": [
+   {
+    "s": "O livro ___ na mesa.",
+    "a": "está",
+    "o": [
+     "está",
+     "sou",
+     "é",
+     "estão"
+    ],
+    "en": "The book is on the table."
+   },
+   {
+    "s": "Meus pais ___ em casa.",
+    "a": "estão",
+    "o": [
+     "está",
+     "são",
+     "estou",
+     "estão"
+    ],
+    "en": "My parents are at home."
+   },
+   {
+    "s": "Onde você ___?",
+    "a": "está",
+    "o": [
+     "está",
+     "é",
+     "estamos",
+     "estão"
+    ],
+    "en": "Where are you?"
+   }
+  ],
+  "estar-state": [
+   {
+    "s": "Eu ___ cansado hoje.",
+    "a": "estou",
+    "o": [
+     "estou",
+     "somos",
+     "está",
+     "sou"
+    ],
+    "en": "I am tired today."
+   },
+   {
+    "s": "Ela ___ feliz.",
+    "a": "está",
+    "o": [
+     "estou",
+     "estão",
+     "é",
+     "está"
+    ],
+    "en": "She is happy."
+   },
+   {
+    "s": "Nós ___ com fome.",
+    "a": "estamos",
+    "o": [
+     "estão",
+     "somos",
+     "estamos",
+     "está"
+    ],
+    "en": "We are hungry."
+   }
+  ],
+  "ter-have": [
+   {
+    "s": "Eu ___ dois irmãos.",
+    "a": "tenho",
+    "o": [
+     "temos",
+     "tenho",
+     "tem",
+     "têm"
+    ],
+    "en": "I have two brothers."
+   },
+   {
+    "s": "Ela ___ um carro novo.",
+    "a": "tem",
+    "o": [
+     "temos",
+     "tenho",
+     "tem",
+     "têm"
+    ],
+    "en": "She has a new car."
+   },
+   {
+    "s": "Nós ___ uma casa grande.",
+    "a": "temos",
+    "o": [
+     "temos",
+     "tenho",
+     "tem",
+     "têm"
+    ],
+    "en": "We have a big house."
+   }
+  ],
+  "ter-age": [
+   {
+    "s": "Meu irmão ___ dez anos.",
+    "a": "tem",
+    "o": [
+     "tem",
+     "têm",
+     "temos",
+     "tenho"
+    ],
+    "en": "My brother is ten years old."
+   },
+   {
+    "s": "Quantos anos você ___?",
+    "a": "tem",
+    "o": [
+     "tem",
+     "têm",
+     "temos",
+     "tenho"
+    ],
+    "en": "How old are you?"
+   },
+   {
+    "s": "Eu ___ vinte e cinco anos.",
+    "a": "tenho",
+    "o": [
+     "tem",
+     "têm",
+     "temos",
+     "tenho"
+    ],
+    "en": "I am twenty-five years old."
+   }
+  ],
+  "definite-articles": [
+   {
+    "s": "___ livro está aqui.",
+    "a": "O",
+    "o": [
+     "As",
+     "Os",
+     "A",
+     "O"
+    ],
+    "en": "The book is here."
+   },
+   {
+    "s": "___ casa é grande.",
+    "a": "A",
+    "o": [
+     "As",
+     "Os",
+     "A",
+     "O"
+    ],
+    "en": "The house is big."
+   },
+   {
+    "s": "___ meninas estão na escola.",
+    "a": "As",
+    "o": [
+     "As",
+     "Os",
+     "A",
+     "O"
+    ],
+    "en": "The girls are at school."
+   }
+  ],
+  "indefinite-articles": [
+   {
+    "s": "Eu tenho ___ cachorro.",
+    "a": "um",
+    "o": [
+     "umas",
+     "um",
+     "uma",
+     "uns"
+    ],
+    "en": "I have a dog."
+   },
+   {
+    "s": "Ela comprou ___ bolsa.",
+    "a": "uma",
+    "o": [
+     "os",
+     "um",
+     "uma",
+     "uns"
+    ],
+    "en": "She bought a bag."
+   },
+   {
+    "s": "Ele mora em ___ cidade pequena.",
+    "a": "uma",
+    "o": [
+     "umas",
+     "um",
+     "uma",
+     "uns"
+    ],
+    "en": "He lives in a small city."
+   }
+  ],
+  "gender-agreement": [
+   {
+    "s": "A casa é ___.",
+    "a": "bonita",
+    "o": [
+     "bonita",
+     "bonito",
+     "bonitas",
+     "bonitos"
+    ],
+    "en": "The house is pretty."
+   },
+   {
+    "s": "O carro é ___.",
+    "a": "novo",
+    "o": [
+     "nova",
+     "novo",
+     "novas",
+     "novos"
+    ],
+    "en": "The car is new."
+   },
+   {
+    "s": "A menina é muito ___.",
+    "a": "simpática",
+    "o": [
+     "simpáticas",
+     "simpáticos",
+     "simpática",
+     "simpático"
+    ],
+    "en": "The girl is very nice."
+   }
+  ],
+  "plural-s": [
+   {
+    "s": "Eu tenho dois ___.",
+    "a": "livros",
+    "o": [
+     "livrões",
+     "livras",
+     "livros",
+     "livro"
+    ],
+    "en": "I have two books."
+   },
+   {
+    "s": "Ela comprou três ___.",
+    "a": "flores",
+    "o": [
+     "flors",
+     "floras",
+     "flores",
+     "flor"
+    ],
+    "en": "She bought three flowers."
+   },
+   {
+    "s": "Há muitas ___ hoje.",
+    "a": "lições",
+    "o": [
+     "lição",
+     "liçãos",
+     "lições"
+    ],
+    "en": "There are many lessons today."
+   }
+  ],
+  "pres-ar": [
+   {
+    "s": "Eu ___ português.",
+    "a": "falo",
+    "o": [
+     "fala",
+     "falo",
+     "falamos",
+     "falam"
+    ],
+    "en": "I speak Portuguese."
+   },
+   {
+    "s": "Ela ___ num banco.",
+    "a": "trabalha",
+    "o": [
+     "trabalhamos",
+     "trabalham",
+     "trabalha",
+     "trabalho"
+    ],
+    "en": "She works at a bank."
+   },
+   {
+    "s": "Nós ___ à noite.",
+    "a": "estudamos",
+    "o": [
+     "estudam",
+     "estuda",
+     "estudo",
+     "estudamos"
+    ],
+    "en": "We study at night."
+   }
+  ],
+  "pres-er": [
+   {
+    "s": "Eu ___ arroz todo dia.",
+    "a": "como",
+    "o": [
+     "come",
+     "como",
+     "comem",
+     "comemos"
+    ],
+    "en": "I eat rice every day."
+   },
+   {
+    "s": "Ele ___ café de manhã.",
+    "a": "bebe",
+    "o": [
+     "bebemos",
+     "bebe",
+     "bebo",
+     "bebem"
+    ],
+    "en": "He drinks coffee in the morning."
+   },
+   {
+    "s": "Nós ___ português.",
+    "a": "aprendemos",
+    "o": [
+     "aprendem",
+     "aprende",
+     "aprendo",
+     "aprendemos"
+    ],
+    "en": "We learn Portuguese."
+   }
+  ],
+  "pres-ir": [
+   {
+    "s": "Eu ___ a janela.",
+    "a": "abro",
+    "o": [
+     "abrem",
+     "abrimos",
+     "abre",
+     "abro"
+    ],
+    "en": "I open the window."
+   },
+   {
+    "s": "Ela ___ uma carta.",
+    "a": "escreve",
+    "o": [
+     "escrevem",
+     "escreve",
+     "escrevo",
+     "escrevemos"
+    ],
+    "en": "She writes a letter."
+   },
+   {
+    "s": "Nós ___ amanhã.",
+    "a": "partimos",
+    "o": [
+     "parte",
+     "parto",
+     "partem",
+     "partimos"
+    ],
+    "en": "We leave tomorrow."
+   }
+  ],
+  "pres-ir-irregular": [
+   {
+    "s": "Eu ___ ao mercado.",
+    "a": "vou",
+    "o": [
+     "vai",
+     "vou",
+     "vão",
+     "vamos"
+    ],
+    "en": "I go to the market."
+   },
+   {
+    "s": "Ela ___ à escola de ônibus.",
+    "a": "vai",
+    "o": [
+     "vai",
+     "vou",
+     "vão",
+     "vamos"
+    ],
+    "en": "She goes to school by bus."
+   },
+   {
+    "s": "Nós ___ ao cinema hoje.",
+    "a": "vamos",
+    "o": [
+     "vai",
+     "vou",
+     "vão",
+     "vamos"
+    ],
+    "en": "We are going to the movies today."
+   }
+  ],
+  "pres-fazer": [
+   {
+    "s": "Eu ___ café todas as manhãs.",
+    "a": "faço",
+    "o": [
+     "fazemos",
+     "faço",
+     "faz",
+     "fazem"
+    ],
+    "en": "I make coffee every morning."
+   },
+   {
+    "s": "O que você ___ aos domingos?",
+    "a": "faz",
+    "o": [
+     "faço",
+     "fazemos",
+     "faz",
+     "fazem"
+    ],
+    "en": "What do you do on Sundays?"
+   },
+   {
+    "s": "Eles ___ o jantar juntos.",
+    "a": "fazem",
+    "o": [
+     "faço",
+     "faz",
+     "fazemos",
+     "fazem"
+    ],
+    "en": "They make dinner together."
+   }
+  ],
+  "pres-poder": [
+   {
+    "s": "Eu ___ ajudar você.",
+    "a": "posso",
+    "o": [
+     "pode",
+     "podemos",
+     "podem",
+     "posso"
+    ],
+    "en": "I can help you."
+   },
+   {
+    "s": "Você ___ sentar aqui.",
+    "a": "pode",
+    "o": [
+     "pode",
+     "podem",
+     "posso",
+     "podemos"
+    ],
+    "en": "You can sit here."
+   },
+   {
+    "s": "Nós ___ sair agora.",
+    "a": "podemos",
+    "o": [
+     "podemos",
+     "pode",
+     "podem",
+     "posso"
+    ],
+    "en": "We can leave now."
+   }
+  ],
+  "pres-querer": [
+   {
+    "s": "Eu ___ um copo de água.",
+    "a": "quero",
+    "o": [
+     "queremos",
+     "quer",
+     "querem",
+     "quero"
+    ],
+    "en": "I want a glass of water."
+   },
+   {
+    "s": "Ela ___ viajar no verão.",
+    "a": "quer",
+    "o": [
+     "quer",
+     "querem",
+     "quero",
+     "queremos"
+    ],
+    "en": "She wants to travel in the summer."
+   },
+   {
+    "s": "Nós ___ comer pizza.",
+    "a": "queremos",
+    "o": [
+     "quer",
+     "queremos",
+     "quero",
+     "querem"
+    ],
+    "en": "We want to eat pizza."
+   }
+  ],
+  "negation-nao": [
+   {
+    "s": "Eu ___ gosto de café.",
+    "a": "não",
+    "o": [
+     "nada",
+     "nunca é",
+     "não",
+     "sem"
+    ],
+    "en": "I don't like coffee."
+   },
+   {
+    "s": "Ela ___ trabalha hoje.",
+    "a": "não",
+    "o": [
+     "nada",
+     "jamais é",
+     "não",
+     "sem"
+    ],
+    "en": "She doesn't work today."
+   },
+   {
+    "s": "Nós ___ temos tempo.",
+    "a": "não",
+    "o": [
+     "nada",
+     "nunca é",
+     "não",
+     "sem"
+    ],
+    "en": "We don't have time."
+   }
+  ],
+  "yes-no-questions": [
+   {
+    "s": "___ fala inglês?",
+    "a": "Você",
+    "o": [
+     "Quando",
+     "Onde",
+     "Quem",
+     "Você"
+    ],
+    "en": "Do you speak English?"
+   },
+   {
+    "s": "___ mora em São Paulo?",
+    "a": "Você",
+    "o": [
+     "Quanto",
+     "Onde",
+     "Quem",
+     "Você"
+    ],
+    "en": "Do you live in São Paulo?"
+   },
+   {
+    "s": "___ gostam de música?",
+    "a": "Vocês",
+    "o": [
+     "Vocês",
+     "Quando",
+     "Onde",
+     "Quem"
+    ],
+    "en": "Do you like music?"
+   }
+  ],
+  "question-words": [
+   {
+    "s": "___ você mora?",
+    "a": "Onde",
+    "o": [
+     "Quando",
+     "Quanto",
+     "Onde",
+     "Quem"
+    ],
+    "en": "Where do you live?"
+   },
+   {
+    "s": "___ é aquele homem?",
+    "a": "Quem",
+    "o": [
+     "Quanto",
+     "Como",
+     "Onde",
+     "Quem"
+    ],
+    "en": "Who is that man?"
+   },
+   {
+    "s": "___ você quer comer?",
+    "a": "O que",
+    "o": [
+     "O que",
+     "Onde",
+     "Quem",
+     "Quanto"
+    ],
+    "en": "What do you want to eat?"
+   }
+  ],
+  "question-words-2": [
+   {
+    "s": "___ é a sua festa?",
+    "a": "Quando",
+    "o": [
+     "Quando",
+     "Quanto",
+     "Onde",
+     "Quem"
+    ],
+    "en": "When is your party?"
+   },
+   {
+    "s": "___ você se chama?",
+    "a": "Como",
+    "o": [
+     "Quando",
+     "Como",
+     "Onde",
+     "Quem"
+    ],
+    "en": "What is your name?"
+   },
+   {
+    "s": "___ custa este livro?",
+    "a": "Quanto",
+    "o": [
+     "Quando",
+     "Quanto",
+     "Onde",
+     "Quem"
+    ],
+    "en": "How much does this book cost?"
+   }
+  ],
+  "prep-em": [
+   {
+    "s": "Eu moro ___ São Paulo.",
+    "a": "em",
+    "o": [
+     "por",
+     "de",
+     "em",
+     "a"
+    ],
+    "en": "I live in São Paulo."
+   },
+   {
+    "s": "O gato está ___ jardim.",
+    "a": "no",
+    "o": [
+     "ao",
+     "do",
+     "na",
+     "no"
+    ],
+    "en": "The cat is in the garden."
+   },
+   {
+    "s": "Ela trabalha ___ escola.",
+    "a": "na",
+    "o": [
+     "ao",
+     "da",
+     "na",
+     "no"
+    ],
+    "en": "She works at the school."
+   }
+  ],
+  "prep-a-ao": [
+   {
+    "s": "Eu vou ___ banco.",
+    "a": "ao",
+    "o": [
+     "ao",
+     "do",
+     "em",
+     "no"
+    ],
+    "en": "I am going to the bank."
+   },
+   {
+    "s": "Ela vai ___ praia no sábado.",
+    "a": "à",
+    "o": [
+     "à",
+     "da",
+     "na",
+     "no"
+    ],
+    "en": "She is going to the beach on Saturday."
+   },
+   {
+    "s": "Nós vamos ___ São Paulo.",
+    "a": "a",
+    "o": [
+     "a",
+     "de",
+     "em",
+     "por"
+    ],
+    "en": "We are going to São Paulo."
+   }
+  ],
+  "prep-de-do": [
+   {
+    "s": "Este é o livro ___ João.",
+    "a": "do",
+    "o": [
+     "pelo",
+     "ao",
+     "do",
+     "no"
+    ],
+    "en": "This is João's book."
+   },
+   {
+    "s": "A casa ___ minha avó é grande.",
+    "a": "da",
+    "o": [
+     "à",
+     "pela",
+     "da",
+     "na"
+    ],
+    "en": "My grandmother's house is big."
+   },
+   {
+    "s": "O carro ___ Maria é azul.",
+    "a": "de",
+    "o": [
+     "a",
+     "de",
+     "em",
+     "por"
+    ],
+    "en": "Maria's car is blue."
+   }
+  ],
+  "possessives": [
+   {
+    "s": "___ irmão é alto.",
+    "a": "Meu",
+    "o": [
+     "Minha",
+     "Nosso",
+     "Meus",
+     "Meu"
+    ],
+    "en": "My brother is tall."
+   },
+   {
+    "s": "___ mãe é professora.",
+    "a": "Minha",
+    "o": [
+     "Minha",
+     "Nossa",
+     "Meus",
+     "Meu"
+    ],
+    "en": "My mother is a teacher."
+   },
+   {
+    "s": "___ amigos moram aqui.",
+    "a": "Nossos",
+    "o": [
+     "Nossa",
+     "Nosso",
+     "Nossos",
+     "Meu"
+    ],
+    "en": "Our friends live here."
+   }
+  ],
+  "demonstratives": [
+   {
+    "s": "___ livro é meu.",
+    "a": "Este",
+    "o": [
+     "Esta",
+     "Este",
+     "Estas",
+     "Estes"
+    ],
+    "en": "This book is mine."
+   },
+   {
+    "s": "___ bolsa é bonita.",
+    "a": "Essa",
+    "o": [
+     "Essa",
+     "Esse",
+     "Isso",
+     "Esses"
+    ],
+    "en": "That bag is pretty."
+   },
+   {
+    "s": "___ homem é meu pai.",
+    "a": "Aquele",
+    "o": [
+     "Aqueles",
+     "Aquela",
+     "Aquele",
+     "Aquilo"
+    ],
+    "en": "That man over there is my father."
+   }
+  ],
+  "numbers-1-20": [
+   {
+    "s": "Eu tenho ___ gatos.",
+    "a": "três",
+    "o": [
+     "tre",
+     "três gato",
+     "três",
+     "trêis"
+    ],
+    "en": "I have three cats."
+   },
+   {
+    "s": "São ___ horas.",
+    "a": "dez",
+    "o": [
+     "dez",
+     "dês",
+     "dese",
+     "dezi"
+    ],
+    "en": "It is ten o'clock."
+   },
+   {
+    "s": "Ela tem ___ anos.",
+    "a": "quinze",
+    "o": [
+     "quinze anos",
+     "quize",
+     "quinse",
+     "quinze"
+    ],
+    "en": "She is fifteen years old."
+   }
+  ],
+  "telling-time": [
+   {
+    "s": "São ___ horas.",
+    "a": "duas",
+    "o": [
+     "dois",
+     "duas",
+     "duos",
+     "dos"
+    ],
+    "en": "It is two o'clock."
+   },
+   {
+    "s": "É ___ hora.",
+    "a": "uma",
+    "o": [
+     "primeira",
+     "um",
+     "uma",
+     "uns"
+    ],
+    "en": "It is one o'clock."
+   },
+   {
+    "s": "Eu acordo ___ sete horas.",
+    "a": "às",
+    "o": [
+     "ao",
+     "as",
+     "na",
+     "às"
+    ],
+    "en": "I wake up at seven o'clock."
+   }
+  ],
+  "days-months": [
+   {
+    "s": "Hoje é ___.",
+    "a": "segunda-feira",
+    "o": [
+     "segundo feira",
+     "segunda feiro",
+     "segunda-feira",
+     "dois-feira"
+    ],
+    "en": "Today is Monday."
+   },
+   {
+    "s": "Meu aniversário é em ___.",
+    "a": "março",
+    "o": [
+     "marso",
+     "março",
+     "marcos",
+     "marçal"
+    ],
+    "en": "My birthday is in March."
+   },
+   {
+    "s": "O sábado vem ___ da sexta-feira.",
+    "a": "depois",
+    "o": [
+     "depois",
+     "antes",
+     "até",
+     "sem"
+    ],
+    "en": "Saturday comes after Friday."
+   }
+  ],
+  "prices": [
+   {
+    "s": "Quanto ___ este café?",
+    "a": "custa",
+    "o": [
+     "custam",
+     "custas",
+     "custa",
+     "custo"
+    ],
+    "en": "How much does this coffee cost?"
+   },
+   {
+    "s": "Estes sapatos ___ cem reais.",
+    "a": "custam",
+    "o": [
+     "custam",
+     "custar",
+     "custa",
+     "custo"
+    ],
+    "en": "These shoes cost one hundred reais."
+   },
+   {
+    "s": "Quanto ___ tudo?",
+    "a": "é",
+    "o": [
+     "fica as",
+     "são",
+     "é",
+     "estão"
+    ],
+    "en": "How much is it all?"
+   }
+  ],
+  "adverbs-muito": [
+   {
+    "s": "Eu gosto ___ de música.",
+    "a": "muito",
+    "o": [
+     "mucho",
+     "muita",
+     "muito",
+     "muitos"
+    ],
+    "en": "I like music a lot."
+   },
+   {
+    "s": "Ela fala ___ em aula.",
+    "a": "pouco",
+    "o": [
+     "pouca",
+     "pouco",
+     "poca",
+     "poucos"
+    ],
+    "en": "She speaks little in class."
+   },
+   {
+    "s": "Tem ___ gente aqui.",
+    "a": "muita",
+    "o": [
+     "muita",
+     "muito",
+     "muita gente",
+     "muitos"
+    ],
+    "en": "There are many people here."
+   }
+  ],
+  "gostar-de": [
+   {
+    "s": "Eu gosto ___ pizza.",
+    "a": "de",
+    "o": [
+     "de",
+     "em",
+     "por",
+     "a"
+    ],
+    "en": "I like pizza."
+   },
+   {
+    "s": "Ela gosta ___ filme.",
+    "a": "do",
+    "o": [
+     "ao",
+     "do",
+     "no",
+     "pelo"
+    ],
+    "en": "She likes the movie."
+   },
+   {
+    "s": "Nós gostamos ___ cidade.",
+    "a": "da",
+    "o": [
+     "da",
+     "na",
+     "à",
+     "pela"
+    ],
+    "en": "We like the city."
+   }
+  ],
+  "subject-pronouns": [
+   {
+    "s": "___ sou brasileiro.",
+    "a": "Eu",
+    "o": [
+     "Ele",
+     "Eles",
+     "Você",
+     "Eu"
+    ],
+    "en": "I am Brazilian."
+   },
+   {
+    "s": "___ moram aqui?",
+    "a": "Vocês",
+    "o": [
+     "Ele",
+     "Nós",
+     "Vocês",
+     "Eu"
+    ],
+    "en": "Do you all live here?"
+   },
+   {
+    "s": "___ gostamos de viajar.",
+    "a": "Nós",
+    "o": [
+     "Ela",
+     "Nós",
+     "Eles",
+     "Eu"
+    ],
+    "en": "We like to travel."
+   }
+  ],
+  "reflexive-routine": [
+   {
+    "s": "Eu ___ levanto às sete.",
+    "a": "me",
+    "o": [
+     "nos",
+     "me",
+     "se",
+     "te"
+    ],
+    "en": "I get up at seven."
+   },
+   {
+    "s": "Ela ___ chama Ana.",
+    "a": "se",
+    "o": [
+     "nos",
+     "me",
+     "se",
+     "te"
+    ],
+    "en": "Her name is Ana."
+   },
+   {
+    "s": "Nós ___ encontramos às oito.",
+    "a": "nos",
+    "o": [
+     "nos",
+     "me",
+     "se",
+     "te"
+    ],
+    "en": "We meet at eight."
+   }
+  ],
+  "imperative-affirmative": [
+   {
+    "s": "___ a porta, por favor.",
+    "a": "Abra",
+    "o": [
+     "Abrindo",
+     "Abrir",
+     "Abra",
+     "Abre"
+    ],
+    "en": "Open the door, please."
+   },
+   {
+    "s": "___ mais devagar.",
+    "a": "Fale",
+    "o": [
+     "Falar",
+     "Fala",
+     "Fale",
+     "Falando"
+    ],
+    "en": "Speak more slowly."
+   },
+   {
+    "s": "___ um momento.",
+    "a": "Espere",
+    "o": [
+     "Espera",
+     "Espere",
+     "Esperar",
+     "Esperando"
+    ],
+    "en": "Wait a moment."
+   }
+  ],
+  "polite-request": [
+   {
+    "s": "Eu ___ um café, por favor.",
+    "a": "queria",
+    "o": [
+     "querer",
+     "queria",
+     "quero",
+     "querendo"
+    ],
+    "en": "I would like a coffee, please."
+   },
+   {
+    "s": "Eu ___ de uma água.",
+    "a": "gostaria",
+    "o": [
+     "gostando",
+     "gostaria",
+     "gosto",
+     "gostar"
+    ],
+    "en": "I would like some water."
+   },
+   {
+    "s": "___ me dar um copo?",
+    "a": "Pode",
+    "o": [
+     "Podendo",
+     "Pode",
+     "Poder",
+     "Posso"
+    ],
+    "en": "Can you give me a glass?"
+   }
+  ],
+  "near-future-ir": [
+   {
+    "s": "Amanhã eu ___ estudar.",
+    "a": "vou",
+    "o": [
+     "ir",
+     "vou",
+     "vão",
+     "vamos"
+    ],
+    "en": "Tomorrow I am going to study."
+   },
+   {
+    "s": "Ela ___ viajar no sábado.",
+    "a": "vai",
+    "o": [
+     "vai",
+     "vou",
+     "vão",
+     "vamos"
+    ],
+    "en": "She is going to travel on Saturday."
+   },
+   {
+    "s": "Nós ___ jantar fora.",
+    "a": "vamos",
+    "o": [
+     "vai",
+     "vou",
+     "vão",
+     "vamos"
+    ],
+    "en": "We are going to have dinner out."
+   }
+  ],
+  "pret-ar": [
+   {
+    "s": "Ontem eu ___ com ela.",
+    "a": "falei",
+    "o": [
+     "falaram",
+     "falei",
+     "falou",
+     "falo"
+    ],
+    "en": "Yesterday I talked to her."
+   },
+   {
+    "s": "Ela ___ muito ontem.",
+    "a": "trabalhou",
+    "o": [
+     "trabalhamos",
+     "trabalharam",
+     "trabalhei",
+     "trabalhou"
+    ],
+    "en": "She worked a lot yesterday."
+   },
+   {
+    "s": "Nós ___ a lição.",
+    "a": "estudamos",
+    "o": [
+     "estudei",
+     "estudou",
+     "estudamos",
+     "estudaram"
+    ],
+    "en": "We studied the lesson."
+   }
+  ],
+  "gerund-progressive": [
+   {
+    "s": "Eu estou ___ com meu pai.",
+    "a": "falando",
+    "o": [
+     "falado",
+     "falando",
+     "fala",
+     "falar"
+    ],
+    "en": "I am talking to my father."
+   },
+   {
+    "s": "Ela está ___ agora.",
+    "a": "comendo",
+    "o": [
+     "comendo",
+     "come",
+     "comido",
+     "comer"
+    ],
+    "en": "She is eating now."
+   },
+   {
+    "s": "Nós estamos ___ português.",
+    "a": "estudando",
+    "o": [
+     "estudar",
+     "estudando",
+     "estuda",
+     "estudado"
+    ],
+    "en": "We are studying Portuguese."
+   }
+  ],
+  "tem-existence": [
+   {
+    "s": "___ um banco perto daqui.",
+    "a": "Tem",
+    "o": [
+     "Fica",
+     "É",
+     "Estão",
+     "Tem"
+    ],
+    "en": "There is a bank near here."
+   },
+   {
+    "s": "Aqui ___ muitas lojas.",
+    "a": "tem",
+    "o": [
+     "estão",
+     "tem",
+     "são",
+     "têm"
+    ],
+    "en": "There are many shops here."
+   },
+   {
+    "s": "Não ___ ninguém em casa.",
+    "a": "tem",
+    "o": [
+     "é",
+     "estão",
+     "tem",
+     "têm"
+    ],
+    "en": "There is nobody at home."
+   }
+  ],
+  "conj-e-mas-ou": [
+   {
+    "s": "Eu gosto de chá ___ de café.",
+    "a": "e",
+    "o": [
+     "e",
+     "porque",
+     "mas",
+     "ou"
+    ],
+    "en": "I like tea and coffee."
+   },
+   {
+    "s": "Eu quero ir, ___ não posso.",
+    "a": "mas",
+    "o": [
+     "e",
+     "mas",
+     "porque",
+     "ou"
+    ],
+    "en": "I want to go, but I can't."
+   },
+   {
+    "s": "Você quer café ___ chá?",
+    "a": "ou",
+    "o": [
+     "e",
+     "mas",
+     "ou",
+     "porque"
+    ],
+    "en": "Do you want coffee or tea?"
+   }
+  ],
+  "comparative-mais-que": [
+   {
+    "s": "Eu sou ___ alto do que meu irmão.",
+    "a": "mais",
+    "o": [
+     "mais",
+     "muito",
+     "pouco",
+     "tão"
+    ],
+    "en": "I am taller than my brother."
+   },
+   {
+    "s": "Este livro é ___ caro do que aquele.",
+    "a": "mais",
+    "o": [
+     "mais",
+     "menos",
+     "muito",
+     "tão"
+    ],
+    "en": "This book is more expensive than that one."
+   },
+   {
+    "s": "Ela é ___ velha do que eu.",
+    "a": "menos",
+    "o": [
+     "menos",
+     "muito",
+     "tão",
+     "mais velha"
+    ],
+    "en": "She is younger than me."
+   }
+  ],
+  "pret-er-ir": [
+   {
+    "s": "Ontem eu ___ arroz e feijão.",
+    "a": "comi",
+    "o": [
+     "comeu",
+     "comerei",
+     "comi",
+     "como"
+    ],
+    "en": "Yesterday I ate rice and beans."
+   },
+   {
+    "s": "Ela ___ cedo.",
+    "a": "partiu",
+    "o": [
+     "partiu",
+     "parto",
+     "partirá",
+     "partiram"
+    ],
+    "en": "She left early."
+   },
+   {
+    "s": "Nós ___ suco de laranja.",
+    "a": "bebemos",
+    "o": [
+     "bebemos",
+     "beberam",
+     "bebeu",
+     "bebo"
+    ],
+    "en": "We drank orange juice."
+   }
+  ],
+  "pret-ir-ser": [
+   {
+    "s": "Ontem eu ___ ao cinema.",
+    "a": "fui",
+    "o": [
+     "fomos",
+     "foi",
+     "fui",
+     "vou"
+    ],
+    "en": "Yesterday I went to the movies."
+   },
+   {
+    "s": "Ela ___ muito simpática.",
+    "a": "foi",
+    "o": [
+     "fomos",
+     "foi",
+     "fui",
+     "vai"
+    ],
+    "en": "She was very nice."
+   },
+   {
+    "s": "Nós ___ à praia no domingo.",
+    "a": "fomos",
+    "o": [
+     "fomos",
+     "vamos",
+     "foi",
+     "fui"
+    ],
+    "en": "We went to the beach on Sunday."
+   }
+  ],
+  "pret-fazer-ter": [
+   {
+    "s": "Ontem eu ___ o jantar.",
+    "a": "fiz",
+    "o": [
+     "faço",
+     "fez",
+     "fiz",
+     "fazia"
+    ],
+    "en": "Yesterday I made dinner."
+   },
+   {
+    "s": "Ela ___ muito trabalho.",
+    "a": "teve",
+    "o": [
+     "teve",
+     "tive",
+     "tem",
+     "tinha"
+    ],
+    "en": "She had a lot of work."
+   },
+   {
+    "s": "Nós ___ em Paris em maio.",
+    "a": "estivemos",
+    "o": [
+     "estava",
+     "estive",
+     "estamos",
+     "estivemos"
+    ],
+    "en": "We were in Paris in May."
+   }
+  ],
+  "imperfect": [
+   {
+    "s": "Quando eu era criança, eu ___ na rua.",
+    "a": "brincava",
+    "o": [
+     "brinco",
+     "brincarei",
+     "brincava",
+     "brinquei"
+    ],
+    "en": "When I was a child, I played in the street."
+   },
+   {
+    "s": "Meu avô ___ histórias todas as noites.",
+    "a": "contava",
+    "o": [
+     "conta",
+     "contou",
+     "contava",
+     "contará"
+    ],
+    "en": "My grandfather used to tell stories every night."
+   },
+   {
+    "s": "Nós ___ perto da praia.",
+    "a": "morávamos",
+    "o": [
+     "moramos",
+     "morávamos",
+     "moraremos",
+     "morava"
+    ],
+    "en": "We used to live near the beach."
+   }
+  ],
+  "imperfect-irregular": [
+   {
+    "s": "Eu ___ muito tímido.",
+    "a": "era",
+    "o": [
+     "serei",
+     "era",
+     "fui",
+     "sou"
+    ],
+    "en": "I used to be very shy."
+   },
+   {
+    "s": "Ela ___ um cachorro grande.",
+    "a": "tinha",
+    "o": [
+     "tinha",
+     "tem",
+     "teve",
+     "terá"
+    ],
+    "en": "She had a big dog."
+   },
+   {
+    "s": "Nós ___ à escola a pé.",
+    "a": "íamos",
+    "o": [
+     "iremos",
+     "fomos",
+     "vamos",
+     "íamos"
+    ],
+    "en": "We used to walk to school."
+   }
+  ],
+  "preterite-vs-imperfect": [
+   {
+    "s": "Eu ___ em casa quando você ligou.",
+    "a": "estava",
+    "o": [
+     "estou",
+     "estarei",
+     "estava",
+     "estive"
+    ],
+    "en": "I was at home when you called."
+   },
+   {
+    "s": "Enquanto ela ___, ele leu o jornal.",
+    "a": "cozinhava",
+    "o": [
+     "cozinha",
+     "cozinhava",
+     "cozinhará",
+     "cozinhou"
+    ],
+    "en": "While she was cooking, he read the paper."
+   },
+   {
+    "s": "Choveu muito, mas nós ___ mesmo assim.",
+    "a": "saímos",
+    "o": [
+     "saímos de",
+     "sairemos",
+     "saíamos",
+     "saímos"
+    ],
+    "en": "It rained a lot, but we went out anyway."
+   }
+  ],
+  "ter-que-precisar": [
+   {
+    "s": "Eu ___ que estudar hoje.",
+    "a": "tenho",
+    "o": [
+     "tem",
+     "vou",
+     "posso",
+     "tenho"
+    ],
+    "en": "I have to study today."
+   },
+   {
+    "s": "Você ___ de descansar.",
+    "a": "precisa",
+    "o": [
+     "precisam",
+     "precisamos",
+     "precisa",
+     "preciso"
+    ],
+    "en": "You need to rest."
+   },
+   {
+    "s": "Nós ___ que sair agora.",
+    "a": "temos",
+    "o": [
+     "tem",
+     "têm",
+     "temos",
+     "tenho"
+    ],
+    "en": "We have to leave now."
+   }
+  ],
+  "dever-poder": [
+   {
+    "s": "Você ___ beber mais água.",
+    "a": "deve",
+    "o": [
+     "devemos",
+     "devem",
+     "deve",
+     "devo"
+    ],
+    "en": "You should drink more water."
+   },
+   {
+    "s": "___ entrar?",
+    "a": "Posso",
+    "o": [
+     "Queremos",
+     "Podemos",
+     "Posso",
+     "Deve"
+    ],
+    "en": "May I come in?"
+   },
+   {
+    "s": "Eles ___ chegar às oito.",
+    "a": "devem",
+    "o": [
+     "devemos",
+     "devem",
+     "deve",
+     "devo"
+    ],
+    "en": "They should arrive at eight."
+   }
+  ],
+  "comparatives-irregular": [
+   {
+    "s": "Este restaurante é ___ do que aquele.",
+    "a": "melhor",
+    "o": [
+     "mais bom",
+     "melhor",
+     "bom",
+     "boníssimo"
+    ],
+    "en": "This restaurant is better than that one."
+   },
+   {
+    "s": "O tempo hoje está ___ do que ontem.",
+    "a": "pior",
+    "o": [
+     "mais ruim que",
+     "pior",
+     "mais mau",
+     "mal"
+    ],
+    "en": "The weather today is worse than yesterday."
+   },
+   {
+    "s": "Meu irmão é ___ do que eu.",
+    "a": "menor",
+    "o": [
+     "mais pequeno",
+     "menor",
+     "pequeninho",
+     "menores"
+    ],
+    "en": "My brother is smaller than me."
+   }
+  ],
+  "superlative": [
+   {
+    "s": "Ela é a ___ inteligente da turma.",
+    "a": "mais",
+    "o": [
+     "mais",
+     "tão",
+     "muito",
+     "menos mais"
+    ],
+    "en": "She is the smartest in the class."
+   },
+   {
+    "s": "Este é o ___ filme do ano.",
+    "a": "melhor",
+    "o": [
+     "pior",
+     "bom",
+     "mais bom",
+     "melhor"
+    ],
+    "en": "This is the best movie of the year."
+   },
+   {
+    "s": "Ele é o aluno ___ jovem da sala.",
+    "a": "mais",
+    "o": [
+     "mais",
+     "tão",
+     "muito",
+     "mais de"
+    ],
+    "en": "He is the youngest student in the room."
+   }
+  ],
+  "direct-object-pronouns": [
+   {
+    "s": "Eu ___ amo.",
+    "a": "te",
+    "o": [
+     "se",
+     "te",
+     "lhe",
+     "o"
+    ],
+    "en": "I love you."
+   },
+   {
+    "s": "Ela ___ viu no mercado.",
+    "a": "me",
+    "o": [
+     "me",
+     "se",
+     "te",
+     "nos"
+    ],
+    "en": "She saw me at the market."
+   },
+   {
+    "s": "Você ___ ajudou muito.",
+    "a": "nos",
+    "o": [
+     "me",
+     "se",
+     "lhes",
+     "nos"
+    ],
+    "en": "You helped us a lot."
+   }
+  ],
+  "indirect-object": [
+   {
+    "s": "Ela ___ deu um livro.",
+    "a": "me",
+    "o": [
+     "me",
+     "se",
+     "a",
+     "o"
+    ],
+    "en": "She gave me a book."
+   },
+   {
+    "s": "Eu vou escrever ___ ele.",
+    "a": "para",
+    "o": [
+     "com",
+     "de",
+     "em",
+     "para"
+    ],
+    "en": "I am going to write to him."
+   },
+   {
+    "s": "Você pode ___ emprestar a caneta?",
+    "a": "me",
+    "o": [
+     "me",
+     "se",
+     "a",
+     "o"
+    ],
+    "en": "Can you lend me the pen?"
+   }
+  ],
+  "possessive-dele": [
+   {
+    "s": "O carro ___ é azul.",
+    "a": "dele",
+    "o": [
+     "de ele",
+     "sua dele",
+     "dele",
+     "seu de ele"
+    ],
+    "en": "His car is blue."
+   },
+   {
+    "s": "Eu conheço a irmã ___.",
+    "a": "dela",
+    "o": [
+     "dela",
+     "delo",
+     "de ela",
+     "delas dele"
+    ],
+    "en": "I know her sister."
+   },
+   {
+    "s": "A casa ___ fica longe.",
+    "a": "deles",
+    "o": [
+     "dele",
+     "delas",
+     "deles",
+     "de eles"
+    ],
+    "en": "Their house is far away."
+   }
+  ],
+  "por-vs-para": [
+   {
+    "s": "Este presente é ___ você.",
+    "a": "para",
+    "o": [
+     "para",
+     "pelo",
+     "pra de",
+     "por"
+    ],
+    "en": "This gift is for you."
+   },
+   {
+    "s": "Obrigado ___ tudo.",
+    "a": "por",
+    "o": [
+     "para",
+     "pelo",
+     "de",
+     "por"
+    ],
+    "en": "Thank you for everything."
+   },
+   {
+    "s": "Nós viajamos ___ Portugal.",
+    "a": "por",
+    "o": [
+     "por o",
+     "para a",
+     "por",
+     "pelo de"
+    ],
+    "en": "We traveled through Portugal."
+   }
+  ],
+  "prep-com-sem": [
+   {
+    "s": "Eu bebo café ___ açúcar.",
+    "a": "sem",
+    "o": [
+     "sem",
+     "sim",
+     "som",
+     "sem o"
+    ],
+    "en": "I drink coffee without sugar."
+   },
+   {
+    "s": "Ela mora ___ os pais.",
+    "a": "com",
+    "o": [
+     "com",
+     "sem",
+     "sim",
+     "som"
+    ],
+    "en": "She lives with her parents."
+   },
+   {
+    "s": "Vamos ___ ele ao cinema.",
+    "a": "com",
+    "o": [
+     "com",
+     "sem",
+     "sim",
+     "ao"
+    ],
+    "en": "Let's go to the movies with him."
+   }
+  ],
+  "ha-tempo": [
+   {
+    "s": "Eu moro aqui ___ dois anos.",
+    "a": "há",
+    "o": [
+     "em",
+     "há",
+     "a",
+     "por"
+    ],
+    "en": "I have lived here for two years."
+   },
+   {
+    "s": "Ela estuda português ___ muito tempo.",
+    "a": "há",
+    "o": [
+     "em",
+     "há",
+     "à",
+     "aos"
+    ],
+    "en": "She has studied Portuguese for a long time."
+   },
+   {
+    "s": "___ três dias que não chove.",
+    "a": "Há",
+    "o": [
+     "Em",
+     "Há",
+     "À",
+     "Por"
+    ],
+    "en": "It hasn't rained for three days."
+   }
+  ],
+  "porque": [
+   {
+    "s": "Eu estou cansado ___ trabalhei muito.",
+    "a": "porque",
+    "o": [
+     "porquê de",
+     "por que",
+     "por quê",
+     "porque"
+    ],
+    "en": "I am tired because I worked a lot."
+   },
+   {
+    "s": "___ você está triste?",
+    "a": "Por que",
+    "o": [
+     "Por que",
+     "Por quê",
+     "Porque",
+     "Por"
+    ],
+    "en": "Why are you sad?"
+   },
+   {
+    "s": "Não vou, ___ estou doente.",
+    "a": "porque",
+    "o": [
+     "por que",
+     "por quê",
+     "porquês",
+     "porque"
+    ],
+    "en": "I am not going because I am sick."
+   }
+  ],
+  "if-clause-simple": [
+   {
+    "s": "___ chover, eu fico em casa.",
+    "a": "Se",
+    "o": [
+     "Mas",
+     "Se",
+     "Porque",
+     "Quando"
+    ],
+    "en": "If it rains, I stay home."
+   },
+   {
+    "s": "Se você ___, vai passar.",
+    "a": "estudar",
+    "o": [
+     "estuda",
+     "estudar",
+     "estudou",
+     "estudando"
+    ],
+    "en": "If you study, you will pass."
+   },
+   {
+    "s": "Se eu ___, eu ajudo.",
+    "a": "puder",
+    "o": [
+     "pude",
+     "podia",
+     "posso",
+     "puder"
+    ],
+    "en": "If I can, I will help."
+   }
+  ],
+  "imperative-negative": [
+   {
+    "s": "Não ___ alto aqui.",
+    "a": "fale",
+    "o": [
+     "falar",
+     "fala",
+     "fale",
+     "falando"
+    ],
+    "en": "Don't talk loudly here."
+   },
+   {
+    "s": "Não ___ tanto doce.",
+    "a": "coma",
+    "o": [
+     "comer",
+     "coma",
+     "come",
+     "comendo"
+    ],
+    "en": "Don't eat so much candy."
+   },
+   {
+    "s": "Não ___ a janela.",
+    "a": "abra",
+    "o": [
+     "abrir",
+     "abra",
+     "abre",
+     "abrindo"
+    ],
+    "en": "Don't open the window."
+   }
+  ],
+  "ficar": [
+   {
+    "s": "Ela ___ feliz com a notícia.",
+    "a": "ficou",
+    "o": [
+     "ficava",
+     "fica",
+     "ficou",
+     "ficarão"
+    ],
+    "en": "She was happy about the news."
+   },
+   {
+    "s": "Eu ___ em casa nos domingos.",
+    "a": "fico",
+    "o": [
+     "fico",
+     "ficarem",
+     "ficam",
+     "ficou"
+    ],
+    "en": "I stay at home on Sundays."
+   },
+   {
+    "s": "O supermercado ___ perto daqui.",
+    "a": "fica",
+    "o": [
+     "fica",
+     "ficam",
+     "ficou",
+     "ficamos"
+    ],
+    "en": "The supermarket is near here."
+   }
+  ],
+  "ja-ainda": [
+   {
+    "s": "Eu ___ terminei o trabalho.",
+    "a": "já",
+    "o": [
+     "já",
+     "sempre",
+     "ainda não",
+     "nunca"
+    ],
+    "en": "I have already finished the work."
+   },
+   {
+    "s": "Ela ___ não chegou.",
+    "a": "ainda",
+    "o": [
+     "sempre",
+     "já",
+     "mais",
+     "ainda"
+    ],
+    "en": "She has not arrived yet."
+   },
+   {
+    "s": "Você ___ comeu?",
+    "a": "já",
+    "o": [
+     "ainda",
+     "nunca",
+     "sempre",
+     "já"
+    ],
+    "en": "Have you eaten yet?"
+   }
+  ],
+  "degree-demais": [
+   {
+    "s": "Este café está quente ___.",
+    "a": "demais",
+    "o": [
+     "demaisado",
+     "demais",
+     "demasia",
+     "demaises"
+    ],
+    "en": "This coffee is too hot."
+   },
+   {
+    "s": "Ela canta ___ bem.",
+    "a": "muito",
+    "o": [
+     "muita",
+     "muito",
+     "muitas",
+     "muitos"
+    ],
+    "en": "She sings very well."
+   },
+   {
+    "s": "A prova foi ___ difícil.",
+    "a": "bastante",
+    "o": [
+     "bastando",
+     "bastante",
+     "bastantes",
+     "bastou"
+    ],
+    "en": "The test was quite difficult."
+   }
+  ],
+  "all-each": [
+   {
+    "s": "___ dia eu estudo.",
+    "a": "Todo",
+    "o": [
+     "Toda",
+     "Todo",
+     "Todos",
+     "Cada de"
+    ],
+    "en": "I study every day."
+   },
+   {
+    "s": "___ aluno tem um livro.",
+    "a": "Cada",
+    "o": [
+     "Cada",
+     "Toda",
+     "Todos",
+     "Todo os"
+    ],
+    "en": "Each student has a book."
+   },
+   {
+    "s": "___ os alunos chegaram.",
+    "a": "Todos",
+    "o": [
+     "Cada",
+     "Toda",
+     "Todo",
+     "Todos"
+    ],
+    "en": "All the students arrived."
+   }
+  ],
+  "indefinites": [
+   {
+    "s": "___ está na porta.",
+    "a": "Alguém",
+    "o": [
+     "Nada",
+     "Ninguém não",
+     "Algo de",
+     "Alguém"
+    ],
+    "en": "Someone is at the door."
+   },
+   {
+    "s": "Eu não vi ___ lá.",
+    "a": "ninguém",
+    "o": [
+     "algo",
+     "nada",
+     "alguém não",
+     "ninguém"
+    ],
+    "en": "I didn't see anyone there."
+   },
+   {
+    "s": "Não tem ___ na geladeira.",
+    "a": "nada",
+    "o": [
+     "algo",
+     "nada",
+     "alguém",
+     "ninguém"
+    ],
+    "en": "There is nothing in the fridge."
+   }
+  ],
+  "relative-que": [
+   {
+    "s": "O livro ___ eu li é bom.",
+    "a": "que",
+    "o": [
+     "cujo",
+     "onde",
+     "quem",
+     "que"
+    ],
+    "en": "The book that I read is good."
+   },
+   {
+    "s": "A casa ___ eles compraram é grande.",
+    "a": "que",
+    "o": [
+     "cuja",
+     "onde",
+     "quem",
+     "que"
+    ],
+    "en": "The house that they bought is big."
+   },
+   {
+    "s": "Eu conheço a moça ___ mora aqui.",
+    "a": "que",
+    "o": [
+     "cujo",
+     "onde",
+     "quem",
+     "que"
+    ],
+    "en": "I know the girl who lives here."
+   }
+  ],
+  "relative-onde": [
+   {
+    "s": "Esta é a cidade ___ eu nasci.",
+    "a": "onde",
+    "o": [
+     "cujo",
+     "onde",
+     "quem",
+     "que de"
+    ],
+    "en": "This is the city where I was born."
+   },
+   {
+    "s": "O restaurante ___ jantamos é caro.",
+    "a": "onde",
+    "o": [
+     "que de",
+     "cujo",
+     "onde",
+     "quem"
+    ],
+    "en": "The restaurant where we had dinner is expensive."
+   },
+   {
+    "s": "Conheço um lugar ___ vende bons pães.",
+    "a": "onde",
+    "o": [
+     "que de",
+     "cujo",
+     "onde",
+     "quem"
+    ],
+    "en": "I know a place where they sell good bread."
+   }
+  ],
+  "polite-poderia": [
+   {
+    "s": "___ me ajudar, por favor?",
+    "a": "Poderia",
+    "o": [
+     "Pode",
+     "Poderá",
+     "Podendo",
+     "Poderia"
+    ],
+    "en": "Could you help me, please?"
+   },
+   {
+    "s": "Eu ___ de reservar uma mesa.",
+    "a": "gostaria",
+    "o": [
+     "gostava",
+     "gosto",
+     "gostarei",
+     "gostaria"
+    ],
+    "en": "I would like to reserve a table."
+   },
+   {
+    "s": "___ repetir, por favor?",
+    "a": "Podia",
+    "o": [
+     "Podem",
+     "Podes",
+     "Podia",
+     "Posso"
+    ],
+    "en": "Could you repeat, please?"
+   }
+  ],
+  "doer-sentir": [
+   {
+    "s": "Minha cabeça ___.",
+    "a": "dói",
+    "o": [
+     "doo",
+     "dói",
+     "doem",
+     "doe a"
+    ],
+    "en": "My head hurts."
+   },
+   {
+    "s": "Meus pés ___ muito.",
+    "a": "doem",
+    "o": [
+     "doo",
+     "dói",
+     "doem",
+     "doemos"
+    ],
+    "en": "My feet hurt a lot."
+   },
+   {
+    "s": "Eu ___ dor nas costas.",
+    "a": "sinto",
+    "o": [
+     "sentem",
+     "sente",
+     "sinto",
+     "sentimos"
+    ],
+    "en": "I feel pain in my back."
+   }
+  ],
+  "weather": [
+   {
+    "s": "Hoje ___ chovendo.",
+    "a": "está",
+    "o": [
+     "faz",
+     "tem",
+     "é",
+     "está"
+    ],
+    "en": "It is raining today."
+   },
+   {
+    "s": "___ muito frio no inverno.",
+    "a": "Faz",
+    "o": [
+     "Faz",
+     "É",
+     "Está",
+     "Tem de"
+    ],
+    "en": "It is very cold in winter."
+   },
+   {
+    "s": "Amanhã vai ___ sol.",
+    "a": "fazer",
+    "o": [
+     "ser",
+     "estar",
+     "fazer",
+     "ficar de"
+    ],
+    "en": "It will be sunny tomorrow."
+   }
+  ],
+  "dates": [
+   {
+    "s": "Hoje é dia ___ de maio.",
+    "a": "cinco",
+    "o": [
+     "cinco",
+     "cincos",
+     "cinquo",
+     "quinto"
+    ],
+    "en": "Today is the fifth of May."
+   },
+   {
+    "s": "Eu nasci em mil ___ e noventa.",
+    "a": "novecentos",
+    "o": [
+     "novecento",
+     "novecentas",
+     "novecentos",
+     "novecentão"
+    ],
+    "en": "I was born in nineteen ninety."
+   },
+   {
+    "s": "O mês ___ foi difícil.",
+    "a": "passado",
+    "o": [
+     "passo",
+     "passando",
+     "passada",
+     "passado"
+    ],
+    "en": "Last month was hard."
+   }
+  ],
+  "too-also": [
+   {
+    "s": "Eu ___ gosto de música.",
+    "a": "também",
+    "o": [
+     "mas",
+     "nem",
+     "também",
+     "tampouco"
+    ],
+    "en": "I also like music."
+   },
+   {
+    "s": "Ela não come carne e eu ___ não.",
+    "a": "também",
+    "o": [
+     "nem não",
+     "mais",
+     "também",
+     "tampouco é"
+    ],
+    "en": "She doesn't eat meat and neither do I."
+   },
+   {
+    "s": "Eles ___ telefonaram.",
+    "a": "nem",
+    "o": [
+     "nem",
+     "tão",
+     "pouco",
+     "também"
+    ],
+    "en": "They didn't even call."
+   }
+  ],
+  "as-as": [
+   {
+    "s": "Ela é ___ alta quanto eu.",
+    "a": "tão",
+    "o": [
+     "mais",
+     "tão",
+     "muito",
+     "tanto"
+    ],
+    "en": "She is as tall as me."
+   },
+   {
+    "s": "Eu falo ___ quanto ela.",
+    "a": "tanto",
+    "o": [
+     "mais",
+     "tão",
+     "muito",
+     "tanto"
+    ],
+    "en": "I speak as much as she does."
+   },
+   {
+    "s": "Este livro é tão bom ___ o outro.",
+    "a": "quanto",
+    "o": [
+     "do que",
+     "quanto",
+     "que",
+     "como que"
+    ],
+    "en": "This book is as good as the other."
+   }
+  ],
+  "no-na-contractions": [
+   {
+    "s": "Ele mora ___ apartamento pequeno.",
+    "a": "num",
+    "o": [
+     "em um o",
+     "num",
+     "de um",
+     "por um"
+    ],
+    "en": "He lives in a small apartment."
+   },
+   {
+    "s": "A chave está ___ gaveta.",
+    "a": "nessa",
+    "o": [
+     "dessa",
+     "desta",
+     "nessa",
+     "em essa a"
+    ],
+    "en": "The key is in that drawer."
+   },
+   {
+    "s": "Eu nasci ___ cidade pequena.",
+    "a": "numa",
+    "o": [
+     "duma",
+     "numa",
+     "em uma a",
+     "numa de"
+    ],
+    "en": "I was born in a small city."
+   }
+  ],
+  "pelo-pela": [
+   {
+    "s": "Eu passo ___ parque todo dia.",
+    "a": "pelo",
+    "o": [
+     "ao",
+     "do",
+     "pelos a",
+     "pelo"
+    ],
+    "en": "I walk through the park every day."
+   },
+   {
+    "s": "Ela entrou ___ porta dos fundos.",
+    "a": "pela",
+    "o": [
+     "da",
+     "na",
+     "pela",
+     "pelo"
+    ],
+    "en": "She came in through the back door."
+   },
+   {
+    "s": "Obrigado ___ presente.",
+    "a": "pelo",
+    "o": [
+     "do",
+     "no",
+     "pela",
+     "pelo"
+    ],
+    "en": "Thank you for the gift."
+   }
+  ],
+  "vocabulary-family": [
+   {
+    "s": "Meu ___ é engenheiro.",
+    "a": "pai",
+    "o": [
+     "avó",
+     "pai",
+     "mãe",
+     "tio"
+    ],
+    "en": "My father is an engineer."
+   },
+   {
+    "s": "Minha ___ estuda medicina.",
+    "a": "irmã",
+    "o": [
+     "irmão",
+     "pai",
+     "tio",
+     "irmã"
+    ],
+    "en": "My sister studies medicine."
+   },
+   {
+    "s": "O irmão do meu pai é meu ___.",
+    "a": "tio",
+    "o": [
+     "primo de",
+     "avô",
+     "tia",
+     "tio"
+    ],
+    "en": "My father's brother is my uncle."
+   }
+  ],
+  "pret-com-ser-estar": [
+   {
+    "s": "O filme ___ muito bom.",
+    "a": "foi",
+    "o": [
+     "esteve a",
+     "era",
+     "foi",
+     "é"
+    ],
+    "en": "The movie was very good."
+   },
+   {
+    "s": "Ontem ___ muito frio.",
+    "a": "estava",
+    "o": [
+     "estava",
+     "foi um",
+     "esteve de",
+     "fez"
+    ],
+    "en": "It was very cold yesterday."
+   },
+   {
+    "s": "Eu ___ doente semana passada.",
+    "a": "estive",
+    "o": [
+     "estava de",
+     "estive",
+     "era",
+     "sou"
+    ],
+    "en": "I was sick last week."
+   }
+  ],
+  "stative-gostava": [
+   {
+    "s": "Eu ___ de jogar futebol.",
+    "a": "gostava",
+    "o": [
+     "gostarei",
+     "gostava",
+     "gostei",
+     "gosto"
+    ],
+    "en": "I used to like playing soccer."
+   },
+   {
+    "s": "Ela ___ ser médica.",
+    "a": "queria",
+    "o": [
+     "queria",
+     "quererá",
+     "quer",
+     "quis"
+    ],
+    "en": "She wanted to be a doctor."
+   },
+   {
+    "s": "Nós ___ o campo.",
+    "a": "preferíamos",
+    "o": [
+     "preferimos",
+     "preferimos o",
+     "preferiremos",
+     "preferíamos"
+    ],
+    "en": "We preferred the countryside."
+   }
+  ],
+  "pronoun-ele-ela-object": [
+   {
+    "s": "Eu vi ___ ontem.",
+    "a": "ela",
+    "o": [
+     "ela",
+     "lhe",
+     "se",
+     "te"
+    ],
+    "en": "I saw her yesterday."
+   },
+   {
+    "s": "Você conhece ___?",
+    "a": "ele",
+    "o": [
+     "ele",
+     "lhe",
+     "se",
+     "te"
+    ],
+    "en": "Do you know him?"
+   },
+   {
+    "s": "Ela chamou ___ para jantar.",
+    "a": "a gente",
+    "o": [
+     "nos de",
+     "a gente",
+     "nós o",
+     "se"
+    ],
+    "en": "She invited us to dinner."
+   }
+  ],
+  "a-gente": [
+   {
+    "s": "___ vai ao cinema hoje.",
+    "a": "A gente",
+    "o": [
+     "Vamos de",
+     "A gente",
+     "Nós vamos a",
+     "Eu e vai"
+    ],
+    "en": "We are going to the movies today."
+   },
+   {
+    "s": "___ se vê amanhã.",
+    "a": "A gente",
+    "o": [
+     "Nós se vemos",
+     "Eu se vê",
+     "A gente",
+     "Vocês nos vê"
+    ],
+    "en": "We'll see each other tomorrow."
+   },
+   {
+    "s": "A gente ___ perto da praia.",
+    "a": "mora",
+    "o": [
+     "moramos de",
+     "moram",
+     "morando",
+     "mora"
+    ],
+    "en": "We live near the beach."
+   }
+  ],
+  "future-simple": [
+   {
+    "s": "Amanhã eu ___ o relatório.",
+    "a": "farei",
+    "o": [
+     "farei",
+     "fazia",
+     "fiz",
+     "faço"
+    ],
+    "en": "Tomorrow I will do the report."
+   },
+   {
+    "s": "Eles ___ às oito.",
+    "a": "chegarão",
+    "o": [
+     "chegam",
+     "chegaram",
+     "chegavam",
+     "chegarão"
+    ],
+    "en": "They will arrive at eight."
+   },
+   {
+    "s": "Nós ___ em julho.",
+    "a": "viajaremos",
+    "o": [
+     "viajávamos",
+     "viajaremos",
+     "viajamos"
+    ],
+    "en": "We will travel in July."
+   }
+  ],
+  "conditional": [
+   {
+    "s": "Eu ___ uma casa se tivesse dinheiro.",
+    "a": "compraria",
+    "o": [
+     "comprei",
+     "compro",
+     "comprava",
+     "compraria"
+    ],
+    "en": "I would buy a house if I had money."
+   },
+   {
+    "s": "Ela disse que ___ amanhã.",
+    "a": "viria",
+    "o": [
+     "veio",
+     "viria",
+     "vem",
+     "vinha de"
+    ],
+    "en": "She said she would come tomorrow."
+   },
+   {
+    "s": "Nós ___ à praia se fizesse sol.",
+    "a": "iríamos",
+    "o": [
+     "íamos de",
+     "iríamos",
+     "fomos",
+     "vamos"
+    ],
+    "en": "We would go to the beach if it were sunny."
+   }
+  ],
+  "present-subjunctive": [
+   {
+    "s": "Espero que você ___ à festa.",
+    "a": "venha",
+    "o": [
+     "veio",
+     "vem",
+     "vir",
+     "venha"
+    ],
+    "en": "I hope you come to the party."
+   },
+   {
+    "s": "Eu quero que ela ___ comigo.",
+    "a": "fale",
+    "o": [
+     "fala",
+     "fale",
+     "falou",
+     "falará"
+    ],
+    "en": "I want her to talk to me."
+   },
+   {
+    "s": "É importante que nós ___ mais.",
+    "a": "estudemos",
+    "o": [
+     "estudamo",
+     "estudamos",
+     "estudemos",
+     "estudou"
+    ],
+    "en": "It is important that we study more."
+   }
+  ],
+  "subjunctive-talvez": [
+   {
+    "s": "Talvez ele ___ amanhã.",
+    "a": "venha",
+    "o": [
+     "vem",
+     "venha",
+     "virá de",
+     "veio"
+    ],
+    "en": "Maybe he will come tomorrow."
+   },
+   {
+    "s": "Talvez nós ___ mais cedo.",
+    "a": "saiamos",
+    "o": [
+     "sairá",
+     "saímos",
+     "saiamos",
+     "saiu"
+    ],
+    "en": "Maybe we will leave earlier."
+   },
+   {
+    "s": "Talvez ela ___ razão.",
+    "a": "tenha",
+    "o": [
+     "tem",
+     "tenha",
+     "terá de",
+     "teve"
+    ],
+    "en": "Maybe she is right."
+   }
+  ],
+  "subjunctive-quando": [
+   {
+    "s": "Quando eu ___ tempo, eu te ligo.",
+    "a": "tiver",
+    "o": [
+     "tive",
+     "tenho",
+     "tinha",
+     "tiver"
+    ],
+    "en": "When I have time, I will call you."
+   },
+   {
+    "s": "Assim que ele ___, começamos.",
+    "a": "chegar",
+    "o": [
+     "chegava",
+     "chegar",
+     "chegou",
+     "chega"
+    ],
+    "en": "As soon as he arrives, we start."
+   },
+   {
+    "s": "Quando vocês ___, vamos jantar.",
+    "a": "vierem",
+    "o": [
+     "vieram",
+     "vierem",
+     "vinham",
+     "vêm"
+    ],
+    "en": "When you come, we'll have dinner."
+   }
+  ],
+  "imperfect-subjunctive": [
+   {
+    "s": "Se eu ___ tempo, eu viajaria.",
+    "a": "tivesse",
+    "o": [
+     "tive",
+     "tenho",
+     "teria",
+     "tivesse"
+    ],
+    "en": "If I had time, I would travel."
+   },
+   {
+    "s": "Se ela ___, ela diria.",
+    "a": "soubesse",
+    "o": [
+     "saberia",
+     "sabe",
+     "soube",
+     "soubesse"
+    ],
+    "en": "If she knew, she would say so."
+   },
+   {
+    "s": "Se nós ___, iríamos.",
+    "a": "pudéssemos",
+    "o": [
+     "podemos",
+     "pudemos",
+     "pudéssemos",
+     "poderíamos"
+    ],
+    "en": "If we could, we would go."
+   }
+  ],
+  "present-perfect": [
+   {
+    "s": "Eu ___ estudado muito ultimamente.",
+    "a": "tenho",
+    "o": [
+     "fui",
+     "estou",
+     "tenho",
+     "tinha"
+    ],
+    "en": "I have been studying a lot lately."
+   },
+   {
+    "s": "Ela ___ trabalhado demais.",
+    "a": "tem",
+    "o": [
+     "teve",
+     "tem",
+     "têm",
+     "tinha"
+    ],
+    "en": "She has been working too much."
+   },
+   {
+    "s": "Nós ___ viajado bastante.",
+    "a": "temos",
+    "o": [
+     "teremos",
+     "tem",
+     "tínhamos",
+     "temos"
+    ],
+    "en": "We have been traveling quite a lot."
+   }
+  ],
+  "past-perfect": [
+   {
+    "s": "Eu já ___ saído quando ele ligou.",
+    "a": "tinha",
+    "o": [
+     "tenho",
+     "terei",
+     "tinha",
+     "tive"
+    ],
+    "en": "I had already left when he called."
+   },
+   {
+    "s": "Ela ___ terminado o trabalho.",
+    "a": "tinha",
+    "o": [
+     "tem",
+     "tinha",
+     "terá",
+     "teve"
+    ],
+    "en": "She had finished the work."
+   },
+   {
+    "s": "Nós já ___ comido.",
+    "a": "tínhamos",
+    "o": [
+     "teremos",
+     "tivemos",
+     "tínhamos",
+     "temos"
+    ],
+    "en": "We had already eaten."
+   }
+  ],
+  "passive-ser": [
+   {
+    "s": "O livro foi ___ por ela.",
+    "a": "escrito",
+    "o": [
+     "escrevendo",
+     "escrito",
+     "escrever",
+     "escrevido"
+    ],
+    "en": "The book was written by her."
+   },
+   {
+    "s": "A casa foi ___ ontem.",
+    "a": "vendida",
+    "o": [
+     "vendado",
+     "vendida",
+     "vender",
+     "vendendo"
+    ],
+    "en": "The house was sold yesterday."
+   },
+   {
+    "s": "Os alunos foram ___ ontem.",
+    "a": "avisados",
+    "o": [
+     "avisar",
+     "avisado",
+     "avisados",
+     "avisando"
+    ],
+    "en": "The students were warned yesterday."
+   }
+  ],
+  "passive-se": [
+   {
+    "s": "___ casa.",
+    "a": "Vende-se",
+    "o": [
+     "Vendem-se",
+     "Vende-se",
+     "Venda",
+     "Vendo"
+    ],
+    "en": "House for sale."
+   },
+   {
+    "s": "___ quartos.",
+    "a": "Alugam-se",
+    "o": [
+     "Alugar",
+     "Alugam-se",
+     "Alugo",
+     "Aluga-se"
+    ],
+    "en": "Rooms for rent."
+   },
+   {
+    "s": "Aqui ___ português.",
+    "a": "fala-se",
+    "o": [
+     "falam-se",
+     "falar",
+     "fala-se",
+     "falando"
+    ],
+    "en": "Portuguese is spoken here."
+   }
+  ],
+  "personal-infinitive": [
+   {
+    "s": "Para nós ___ cedo, vamos sair agora.",
+    "a": "chegarmos",
+    "o": [
+     "chegarmos",
+     "chegaremos",
+     "chegamos",
+     "chegar"
+    ],
+    "en": "To arrive early, we should leave now."
+   },
+   {
+    "s": "É melhor eles ___ logo.",
+    "a": "saírem",
+    "o": [
+     "saiam de",
+     "saem",
+     "sair",
+     "saírem"
+    ],
+    "en": "They had better leave soon."
+   },
+   {
+    "s": "Antes de ___, vamos pagar.",
+    "a": "irmos",
+    "o": [
+     "ir",
+     "fomos",
+     "irmos",
+     "vamos"
+    ],
+    "en": "Before we go, let's pay."
+   }
+  ],
+  "gerund-adverbial": [
+   {
+    "s": "Ela estudou ___ música.",
+    "a": "ouvindo",
+    "o": [
+     "ouve",
+     "ouvindo",
+     "ouvido",
+     "ouvir"
+    ],
+    "en": "She studied listening to music."
+   },
+   {
+    "s": "___ em casa, eu ligo.",
+    "a": "Chegando",
+    "o": [
+     "Chegado",
+     "Chegar",
+     "Chega",
+     "Chegando"
+    ],
+    "en": "Arriving home, I'll call."
+   },
+   {
+    "s": "Ele respondeu ___.",
+    "a": "sorrindo",
+    "o": [
+     "sorrir",
+     "sorrindo",
+     "sorrido",
+     "sorri"
+    ],
+    "en": "He answered smiling."
+   }
+  ],
+  "relatives-cujo": [
+   {
+    "s": "O autor ___ livro li ganhou um prêmio.",
+    "a": "cujo",
+    "o": [
+     "cujo",
+     "onde",
+     "qual",
+     "que seu"
+    ],
+    "en": "The author whose book I read won an award."
+   },
+   {
+    "s": "A casa ___ moro é antiga.",
+    "a": "em que",
+    "o": [
+     "em que",
+     "que em",
+     "cujo",
+     "quem"
+    ],
+    "en": "The house in which I live is old."
+   },
+   {
+    "s": "A moça ___ falei é médica.",
+    "a": "com quem",
+    "o": [
+     "com quem",
+     "com que",
+     "cujo",
+     "onde"
+    ],
+    "en": "The girl I spoke with is a doctor."
+   }
+  ],
+  "reported-speech": [
+   {
+    "s": "Ele disse que ___ cansado.",
+    "a": "estava",
+    "o": [
+     "estava",
+     "estará",
+     "estivesse a",
+     "está"
+    ],
+    "en": "He said that he was tired."
+   },
+   {
+    "s": "Ela falou que ___ amanhã.",
+    "a": "viria",
+    "o": [
+     "viria",
+     "vem",
+     "veio",
+     "virá"
+    ],
+    "en": "She said that she would come tomorrow."
+   },
+   {
+    "s": "Eu perguntei se ela ___ café.",
+    "a": "queria",
+    "o": [
+     "queira",
+     "queria",
+     "quer",
+     "quis"
+    ],
+    "en": "I asked if she wanted coffee."
+   }
+  ],
+  "clitic-placement": [
+   {
+    "s": "Eu ___ ligo amanhã.",
+    "a": "te",
+    "o": [
+     "te",
+     "ligo-lhe te",
+     "te ligo-te",
+     "ligo te"
+    ],
+    "en": "I will call you tomorrow."
+   },
+   {
+    "s": "Não ___ diga isso.",
+    "a": "me",
+    "o": [
+     "me não diga",
+     "me",
+     "diga me",
+     "dize-me"
+    ],
+    "en": "Don't tell me that."
+   },
+   {
+    "s": "Vou ___ mandar uma mensagem.",
+    "a": "te",
+    "o": [
+     "mando te",
+     "te",
+     "te vou mandar",
+     "mandar te"
+    ],
+    "en": "I am going to send you a message."
+   }
+  ],
+  "pronoun-o-a": [
+   {
+    "s": "Eu ___ vi no mercado.",
+    "a": "o",
+    "o": [
+     "o",
+     "lhe vi",
+     "vi o",
+     "lhes vi"
+    ],
+    "en": "I saw him at the market."
+   },
+   {
+    "s": "Vou comprá-___ amanhã.",
+    "a": "lo",
+    "o": [
+     "-o",
+     "lo",
+     "-no",
+     "-lhe"
+    ],
+    "en": "I am going to buy it tomorrow."
+   },
+   {
+    "s": "Ela ___ convidou para a festa.",
+    "a": "a",
+    "o": [
+     "lhe convidou",
+     "a",
+     "convidou a",
+     "lhes convidou"
+    ],
+    "en": "She invited her to the party."
+   }
+  ],
+  "contrast-embora": [
+   {
+    "s": "___ chova, vamos sair.",
+    "a": "Embora",
+    "o": [
+     "Embora",
+     "Porque",
+     "Quando",
+     "Portanto"
+    ],
+    "en": "Although it is raining, we will go out."
+   },
+   {
+    "s": "___ de estar cansado, ele trabalhou.",
+    "a": "Apesar",
+    "o": [
+     "Por causa",
+     "Embora de",
+     "Apesar",
+     "Porque"
+    ],
+    "en": "Despite being tired, he worked."
+   },
+   {
+    "s": "Ela saiu, ___ com chuva.",
+    "a": "mesmo",
+    "o": [
+     "logo",
+     "mesmo",
+     "portanto",
+     "porque"
+    ],
+    "en": "She went out, even in the rain."
+   }
+  ],
+  "cause-ja-que": [
+   {
+    "s": "___ você está aqui, vamos jantar.",
+    "a": "Já que",
+    "o": [
+     "Apesar",
+     "Embora",
+     "Já que",
+     "Para que"
+    ],
+    "en": "Since you're here, let's have dinner."
+   },
+   {
+    "s": "Ficamos em casa ___ da chuva.",
+    "a": "por causa",
+    "o": [
+     "para que",
+     "apesar de",
+     "embora",
+     "por causa"
+    ],
+    "en": "We stayed home because of the rain."
+   },
+   {
+    "s": "___ estava cansado, ele dormiu cedo.",
+    "a": "Como",
+    "o": [
+     "Como",
+     "Para que",
+     "Apesar",
+     "Embora"
+    ],
+    "en": "As he was tired, he went to bed early."
+   }
+  ],
+  "consequence-por-isso": [
+   {
+    "s": "Estava chovendo; ___ ficamos em casa.",
+    "a": "por isso",
+    "o": [
+     "apesar",
+     "embora",
+     "porque",
+     "por isso"
+    ],
+    "en": "It was raining; therefore we stayed home."
+   },
+   {
+    "s": "Penso, ___ existo.",
+    "a": "logo",
+    "o": [
+     "mas",
+     "apesar",
+     "embora",
+     "logo"
+    ],
+    "en": "I think, therefore I am."
+   },
+   {
+    "s": "Ele estudou muito, ___ passou.",
+    "a": "então",
+    "o": [
+     "embora",
+     "porque",
+     "apesar de",
+     "então"
+    ],
+    "en": "He studied a lot, so he passed."
+   }
+  ],
+  "time-enquanto": [
+   {
+    "s": "Ela lê ___ o café esfria.",
+    "a": "enquanto",
+    "o": [
+     "portanto",
+     "embora",
+     "porque",
+     "enquanto"
+    ],
+    "en": "She reads while the coffee cools."
+   },
+   {
+    "s": "Vou esperar ___ que você volte.",
+    "a": "até",
+    "o": [
+     "até",
+     "embora",
+     "porque",
+     "desde"
+    ],
+    "en": "I will wait until you come back."
+   },
+   {
+    "s": "Eu saio ___ que terminar.",
+    "a": "depois",
+    "o": [
+     "depois",
+     "embora",
+     "porque",
+     "antes"
+    ],
+    "en": "I'll leave after I finish."
+   }
+  ],
+  "purpose-para-que": [
+   {
+    "s": "Eu falo devagar ___ você entenda.",
+    "a": "para que",
+    "o": [
+     "embora",
+     "porque",
+     "para que",
+     "enquanto"
+    ],
+    "en": "I speak slowly so that you understand."
+   },
+   {
+    "s": "Ela estuda ___ passar na prova.",
+    "a": "para",
+    "o": [
+     "para",
+     "embora",
+     "se",
+     "que"
+    ],
+    "en": "She studies to pass the exam."
+   },
+   {
+    "s": "Deixei a luz acesa ___ ele me veja.",
+    "a": "a fim de que",
+    "o": [
+     "desde",
+     "embora",
+     "porque",
+     "a fim de que"
+    ],
+    "en": "I left the light on so that he can see me."
+   }
+  ],
+  "acabar-de": [
+   {
+    "s": "Eu ___ de chegar.",
+    "a": "acabei",
+    "o": [
+     "acabarei",
+     "acabava",
+     "acabo",
+     "acabei"
+    ],
+    "en": "I just arrived."
+   },
+   {
+    "s": "Ela ___ de sair.",
+    "a": "acabou",
+    "o": [
+     "acabou",
+     "acabará",
+     "acaba"
+    ],
+    "en": "She just left."
+   },
+   {
+    "s": "Nós ___ de almoçar.",
+    "a": "acabamos",
+    "o": [
+     "acabamos",
+     "acabam",
+     "acabaremos",
+     "acabo"
+    ],
+    "en": "We just had lunch."
+   }
+  ],
+  "continuar-voltar-a": [
+   {
+    "s": "Ela ___ a estudar de noite.",
+    "a": "continua",
+    "o": [
+     "continuamos",
+     "continuar",
+     "continua",
+     "continuo"
+    ],
+    "en": "She continues to study at night."
+   },
+   {
+    "s": "Ele ___ a trabalhar ontem.",
+    "a": "voltou",
+    "o": [
+     "voltou",
+     "voltando",
+     "volta",
+     "voltará"
+    ],
+    "en": "He went back to work yesterday."
+   },
+   {
+    "s": "Eu ___ de fumar.",
+    "a": "deixei",
+    "o": [
+     "deixei",
+     "deixo",
+     "deixarei",
+     "deixava"
+    ],
+    "en": "I stopped smoking."
+   }
+  ],
+  "ficar-participio": [
+   {
+    "s": "Ela ___ surpresa com o presente.",
+    "a": "ficou",
+    "o": [
+     "ficou",
+     "fica",
+     "ficava",
+     "ficará"
+    ],
+    "en": "She was surprised by the gift."
+   },
+   {
+    "s": "A loja ___ fechada o dia todo.",
+    "a": "ficou",
+    "o": [
+     "ficou",
+     "fica",
+     "ficava",
+     "ficará"
+    ],
+    "en": "The shop stayed closed all day."
+   },
+   {
+    "s": "Eu ___ preocupado com você.",
+    "a": "fiquei",
+    "o": [
+     "ficarei",
+     "fico",
+     "ficava",
+     "fiquei"
+    ],
+    "en": "I was worried about you."
+   }
+  ],
+  "impersonal-haver": [
+   {
+    "s": "___ muita gente na festa.",
+    "a": "Havia",
+    "o": [
+     "Eram",
+     "Havia",
+     "Haviam",
+     "Houveram"
+    ],
+    "en": "There were a lot of people at the party."
+   },
+   {
+    "s": "Ontem ___ um acidente.",
+    "a": "houve",
+    "o": [
+     "houve",
+     "tiveram",
+     "houveram",
+     "havemos"
+    ],
+    "en": "Yesterday there was an accident."
+   },
+   {
+    "s": "Vai ___ uma reunião amanhã.",
+    "a": "haver",
+    "o": [
+     "haver",
+     "haver de",
+     "ter",
+     "vão haver"
+    ],
+    "en": "There will be a meeting tomorrow."
+   }
+  ],
+  "pronominal-verbs": [
+   {
+    "s": "Eu ___ arrependi de ter ido.",
+    "a": "me",
+    "o": [
+     "me",
+     "se",
+     "te",
+     "lhe"
+    ],
+    "en": "I regretted going."
+   },
+   {
+    "s": "Ela ___ queixou do barulho.",
+    "a": "se",
+    "o": [
+     "me",
+     "se",
+     "te",
+     "nos"
+    ],
+    "en": "She complained about the noise."
+   },
+   {
+    "s": "Nós ___ esquecemos da hora.",
+    "a": "nos",
+    "o": [
+     "me",
+     "se",
+     "te",
+     "nos"
+    ],
+    "en": "We forgot the time."
+   }
+  ],
+  "imperative-subjunctive": [
+   {
+    "s": "___ cá, por favor.",
+    "a": "Venha",
+    "o": [
+     "Vem",
+     "Vir",
+     "Venha",
+     "Venhamos"
+    ],
+    "en": "Come here, please."
+   },
+   {
+    "s": "___ silêncio!",
+    "a": "Façam",
+    "o": [
+     "Fizeram",
+     "Fazem",
+     "Fazer",
+     "Façam"
+    ],
+    "en": "Be quiet!"
+   },
+   {
+    "s": "___ o que você pensa.",
+    "a": "Diga",
+    "o": [
+     "Dizendo",
+     "Fala dizer",
+     "Diga",
+     "Dizer"
+    ],
+    "en": "Say what you think."
+   }
+  ],
+  "the-more": [
+   {
+    "s": "___ mais eu estudo, mais eu aprendo.",
+    "a": "Quanto",
+    "o": [
+     "Muito",
+     "Tanto",
+     "Tão",
+     "Quanto"
+    ],
+    "en": "The more I study, the more I learn."
+   },
+   {
+    "s": "Quanto mais cedo, ___.",
+    "a": "melhor",
+    "o": [
+     "melhor",
+     "pior",
+     "mais bom",
+     "bom"
+    ],
+    "en": "The sooner, the better."
+   },
+   {
+    "s": "Quanto ___ tempo, mais pressa.",
+    "a": "menos",
+    "o": [
+     "mais",
+     "menos",
+     "tanto",
+     "tão"
+    ],
+    "en": "The less time, the more hurry."
+   }
+  ],
+  "superlative-absolute": [
+   {
+    "s": "Este bolo é ___.",
+    "a": "gostosíssimo",
+    "o": [
+     "gostosíssimos",
+     "gostosíssimo",
+     "gostosoíssimo",
+     "gostoso íssimo"
+    ],
+    "en": "This cake is extremely tasty."
+   },
+   {
+    "s": "A prova foi ___.",
+    "a": "dificílima",
+    "o": [
+     "dificílima",
+     "dificilísima",
+     "difícilima",
+     "dificílissima"
+    ],
+    "en": "The test was extremely difficult."
+   },
+   {
+    "s": "Ela é ___.",
+    "a": "simpatiquíssima",
+    "o": [
+     "simpáticissima",
+     "simpatissíssima",
+     "simpática íssima",
+     "simpatiquíssima"
+    ],
+    "en": "She is extremely nice."
+   }
+  ],
+  "diminutives": [
+   {
+    "s": "Eu tenho um cachorr___.",
+    "a": "inho",
+    "o": [
+     "ona",
+     "ão",
+     "zinha",
+     "inho"
+    ],
+    "en": "I have a little dog."
+   },
+   {
+    "s": "Nós moramos numa casa___.",
+    "a": "zinha",
+    "o": [
+     "ona",
+     "ão",
+     "zinha",
+     "zona"
+    ],
+    "en": "We live in a little house."
+   },
+   {
+    "s": "Ele comprou um carr___.",
+    "a": "ão",
+    "o": [
+     "ona",
+     "ão",
+     "zinha",
+     "inho"
+    ],
+    "en": "He bought a big car."
+   }
+  ],
+  "ir-vir-trazer-levar": [
+   {
+    "s": "Você pode ___ o livro amanhã?",
+    "a": "trazer",
+    "o": [
+     "vai",
+     "trazer",
+     "levar",
+     "ir"
+    ],
+    "en": "Can you bring the book tomorrow?"
+   },
+   {
+    "s": "Eu vou ___ minha mãe ao médico.",
+    "a": "levar",
+    "o": [
+     "vim",
+     "vir",
+     "levar",
+     "trazer"
+    ],
+    "en": "I am going to take my mother to the doctor."
+   },
+   {
+    "s": "Venha ___ cá, por favor.",
+    "a": "para",
+    "o": [
+     "para",
+     "por",
+     "de",
+     "em"
+    ],
+    "en": "Come here, please."
+   }
+  ],
+  "opinion-acho-que": [
+   {
+    "s": "Eu ___ que ele tem razão.",
+    "a": "acho",
+    "o": [
+     "acha",
+     "acho",
+     "acham",
+     "achar"
+    ],
+    "en": "I think he is right."
+   },
+   {
+    "s": "Na minha ___, o filme é bom.",
+    "a": "opinião",
+    "o": [
+     "opinando",
+     "opinar",
+     "opinião"
+    ],
+    "en": "In my opinion, the movie is good."
+   },
+   {
+    "s": "___ com você.",
+    "a": "Concordo",
+    "o": [
+     "Concorda",
+     "Concordo",
+     "Concordei",
+     "Concordamos"
+    ],
+    "en": "I agree with you."
+   }
+  ],
+  "apologies": [
+   {
+    "s": "___ o atraso.",
+    "a": "Desculpe",
+    "o": [
+     "Desculpar",
+     "Desculpa",
+     "Desculpe",
+     "Desculpando"
+    ],
+    "en": "Sorry for the delay."
+   },
+   {
+    "s": "Eu ___ muito pelo problema.",
+    "a": "sinto",
+    "o": [
+     "sentimos",
+     "sente",
+     "sento",
+     "sinto"
+    ],
+    "en": "I am very sorry about the problem."
+   },
+   {
+    "s": "Com ___, posso passar?",
+    "a": "licença",
+    "o": [
+     "permissa",
+     "licensa",
+     "licença",
+     "licencia"
+    ],
+    "en": "Excuse me, may I pass?"
+   }
+  ],
+  "future-subjunctive-se": [
+   {
+    "s": "Se você ___, eu ajudo.",
+    "a": "quiser",
+    "o": [
+     "queria",
+     "quiser",
+     "quer",
+     "quis"
+    ],
+    "en": "If you want, I will help."
+   },
+   {
+    "s": "Se ele ___, eu aviso.",
+    "a": "vier",
+    "o": [
+     "viria",
+     "veio",
+     "vier",
+     "vem"
+    ],
+    "en": "If he comes, I will let you know."
+   },
+   {
+    "s": "Se nós ___, vamos.",
+    "a": "pudermos",
+    "o": [
+     "podemos",
+     "pudemos",
+     "podíamos",
+     "pudermos"
+    ],
+    "en": "If we can, we will go."
+   }
+  ],
+  "preposition-regency": [
+   {
+    "s": "Isso ___ de você.",
+    "a": "depende",
+    "o": [
+     "depende",
+     "dependem em",
+     "depender por",
+     "depende a"
+    ],
+    "en": "That depends on you."
+   },
+   {
+    "s": "Eu penso ___ você.",
+    "a": "em",
+    "o": [
+     "a",
+     "por",
+     "de",
+     "em"
+    ],
+    "en": "I think about you."
+   },
+   {
+    "s": "Ela sonha ___ viajar.",
+    "a": "com",
+    "o": [
+     "com",
+     "por",
+     "de",
+     "em"
+    ],
+    "en": "She dreams of traveling."
+   }
+  ],
+  "ser-vs-estar-adjectives": [
+   {
+    "s": "Ele ___ muito chato.",
+    "a": "é",
+    "o": [
+     "está",
+     "estava",
+     "esteve",
+     "é"
+    ],
+    "en": "He is very annoying (a pain by nature)."
+   },
+   {
+    "s": "Ele ___ chato hoje.",
+    "a": "está",
+    "o": [
+     "está",
+     "é",
+     "era",
+     "foi"
+    ],
+    "en": "He is being annoying today."
+   },
+   {
+    "s": "A sopa ___ fria.",
+    "a": "está",
+    "o": [
+     "está",
+     "é",
+     "era",
+     "foi"
+    ],
+    "en": "The soup is cold."
+   }
+  ],
+  "expressions-time": [
+   {
+    "s": "___ dois anos que eu moro aqui.",
+    "a": "Faz",
+    "o": [
+     "Faz",
+     "Fez",
+     "Fará",
+     "Fazia"
+    ],
+    "en": "It has been two years that I live here."
+   },
+   {
+    "s": "Ela saiu ___ pouco tempo.",
+    "a": "há",
+    "o": [
+     "em",
+     "há",
+     "a",
+     "à"
+    ],
+    "en": "She left a short while ago."
+   },
+   {
+    "s": "Já ___ uma hora que espero.",
+    "a": "faz",
+    "o": [
+     "faz",
+     "fez",
+     "fará",
+     "fazia"
+    ],
+    "en": "I have already been waiting an hour."
+   }
+  ],
+  "obligation-it-is-necessary": [
+   {
+    "s": "É ___ que você estude.",
+    "a": "preciso",
+    "o": [
+     "precisa de",
+     "precisa",
+     "preciso",
+     "precisão"
+    ],
+    "en": "It is necessary that you study."
+   },
+   {
+    "s": "___ necessário chegar cedo.",
+    "a": "É",
+    "o": [
+     "Está",
+     "Foi",
+     "Ser",
+     "É"
+    ],
+    "en": "It is necessary to arrive early."
+   },
+   {
+    "s": "É preciso que nós ___ o endereço.",
+    "a": "saibamos",
+    "o": [
+     "sabemos",
+     "soubemos",
+     "saberemos",
+     "saibamos"
+    ],
+    "en": "We need to know the address."
+   }
+  ],
+  "imperfect-subj-wishes": [
+   {
+    "s": "Se eu ___ rico, viajaria o mundo.",
+    "a": "fosse",
+    "o": [
+     "fui",
+     "sou",
+     "fosse",
+     "seria"
+    ],
+    "en": "If I were rich, I would travel the world."
+   },
+   {
+    "s": "Eu queria que ele ___ aqui.",
+    "a": "estivesse",
+    "o": [
+     "está",
+     "estivesse",
+     "estará",
+     "esteja"
+    ],
+    "en": "I wish he were here."
+   },
+   {
+    "s": "Se ela ___ vindo, nós teríamos nos divertido.",
+    "a": "tivesse",
+    "o": [
+     "teve",
+     "tivesse",
+     "tem",
+     "teria"
+    ],
+    "en": "If she had come, we would have had fun."
+   }
+  ],
+  "future-subjunctive-quando": [
+   {
+    "s": "Quando eu ___ a Lisboa, visito você.",
+    "a": "for",
+    "o": [
+     "for",
+     "fui",
+     "vou",
+     "iria"
+    ],
+    "en": "When I go to Lisbon, I will visit you."
+   },
+   {
+    "s": "Se você ___ isso, vai se arrepender.",
+    "a": "fizer",
+    "o": [
+     "faz",
+     "fez",
+     "faria",
+     "fizer"
+    ],
+    "en": "If you do that, you will regret it."
+   },
+   {
+    "s": "Quem ___ pode sair.",
+    "a": "quiser",
+    "o": [
+     "queria",
+     "quiser",
+     "quer",
+     "quis"
+    ],
+    "en": "Whoever wants to can leave."
+   }
+  ],
+  "future-perfect": [
+   {
+    "s": "Amanhã a esta hora eu já ___ chegado.",
+    "a": "terei",
+    "o": [
+     "tive",
+     "tenho",
+     "terei",
+     "tinha"
+    ],
+    "en": "By this time tomorrow I will have arrived."
+   },
+   {
+    "s": "Quando você voltar, ela já ___ saído.",
+    "a": "terá",
+    "o": [
+     "terá",
+     "teve",
+     "tinha",
+     "tem"
+    ],
+    "en": "When you come back, she will have left."
+   },
+   {
+    "s": "Daqui a um ano nós ___ terminado o curso.",
+    "a": "teremos",
+    "o": [
+     "temos",
+     "teremos",
+     "tivemos",
+     "tínhamos"
+    ],
+    "en": "In a year we will have finished the course."
+   }
+  ],
+  "conditional-perfect": [
+   {
+    "s": "Se eu tivesse estudado, ___ passado.",
+    "a": "teria",
+    "o": [
+     "tive",
+     "tenho",
+     "terei",
+     "teria"
+    ],
+    "en": "If I had studied, I would have passed."
+   },
+   {
+    "s": "Ela ___ vindo se soubesse.",
+    "a": "teria",
+    "o": [
+     "teve",
+     "terá",
+     "teria",
+     "tinha"
+    ],
+    "en": "She would have come if she had known."
+   },
+   {
+    "s": "Nós ___ chegado cedo sem o trânsito.",
+    "a": "teríamos",
+    "o": [
+     "temos",
+     "teremos",
+     "teríamos",
+     "tínhamos"
+    ],
+    "en": "We would have arrived early without the traffic."
+   }
+  ],
+  "subjunctive-perfect": [
+   {
+    "s": "Espero que ele ___ chegado bem.",
+    "a": "tenha",
+    "o": [
+     "tem",
+     "teve",
+     "tenha",
+     "tinha"
+    ],
+    "en": "I hope he has arrived safely."
+   },
+   {
+    "s": "Duvido que ela ___ dito isso.",
+    "a": "tenha",
+    "o": [
+     "tem",
+     "teve",
+     "tenha",
+     "tinha"
+    ],
+    "en": "I doubt that she said that."
+   },
+   {
+    "s": "Talvez eles ___ esquecido.",
+    "a": "tenham",
+    "o": [
+     "tiveram",
+     "têm",
+     "tenham",
+     "tinham"
+    ],
+    "en": "Maybe they forgot."
+   }
+  ],
+  "concessive-ainda-que": [
+   {
+    "s": "___ chova, eu vou.",
+    "a": "Ainda que",
+    "o": [
+     "Já que",
+     "Porque",
+     "Pois",
+     "Ainda que"
+    ],
+    "en": "Even if it rains, I will go."
+   },
+   {
+    "s": "___ ele peça, eu não aceito.",
+    "a": "Mesmo que",
+    "o": [
+     "Mesmo que",
+     "Pois",
+     "Já que",
+     "Porque"
+    ],
+    "en": "Even if he asks, I won't accept."
+   },
+   {
+    "s": "___ tente, não consigo.",
+    "a": "Por mais que",
+    "o": [
+     "Por mais que",
+     "Pois",
+     "Já que",
+     "Porque"
+    ],
+    "en": "No matter how much I try, I can't."
+   }
+  ],
+  "conditional-desde-que": [
+   {
+    "s": "Eu vou, ___ você venha também.",
+    "a": "desde que",
+    "o": [
+     "embora",
+     "já que",
+     "porque",
+     "desde que"
+    ],
+    "en": "I'll go as long as you come too."
+   },
+   {
+    "s": "___ chova, o evento será cancelado.",
+    "a": "Caso",
+    "o": [
+     "Caso",
+     "Embora",
+     "Já que",
+     "Porque"
+    ],
+    "en": "In case it rains, the event will be cancelled."
+   },
+   {
+    "s": "Eu ajudo, ___ você me avise.",
+    "a": "contanto que",
+    "o": [
+     "contanto que",
+     "mas que",
+     "embora",
+     "porque"
+    ],
+    "en": "I'll help, provided you let me know."
+   }
+  ],
+  "temporal-subj": [
+   {
+    "s": "___ eu chegar, ligo para você.",
+    "a": "Assim que",
+    "o": [
+     "Assim que",
+     "Embora",
+     "Já que",
+     "Porque"
+    ],
+    "en": "As soon as I arrive, I will call you."
+   },
+   {
+    "s": "Ele sorri ___ me vê.",
+    "a": "sempre que",
+    "o": [
+     "porque",
+     "sempre que",
+     "embora",
+     "já que"
+    ],
+    "en": "He smiles whenever he sees me."
+   },
+   {
+    "s": "Eu aviso ___ souber de algo.",
+    "a": "logo que",
+    "o": [
+     "logo que",
+     "embora",
+     "já que",
+     "porque"
+    ],
+    "en": "I will tell you as soon as I know something."
+   }
+  ],
+  "consecutive-tao-que": [
+   {
+    "s": "Estava ___ cansado que dormiu em pé.",
+    "a": "tão",
+    "o": [
+     "muito",
+     "tanto",
+     "mais",
+     "tão"
+    ],
+    "en": "He was so tired that he fell asleep standing."
+   },
+   {
+    "s": "Falou ___ que todos entendessem.",
+    "a": "de modo",
+    "o": [
+     "de modo",
+     "embora",
+     "já que",
+     "porque"
+    ],
+    "en": "He spoke so that everyone could understand."
+   },
+   {
+    "s": "Choveu tanto ___ a rua alagou.",
+    "a": "que",
+    "o": [
+     "embora",
+     "porque",
+     "que",
+     "se"
+    ],
+    "en": "It rained so much that the street flooded."
+   }
+  ],
+  "reported-tenses": [
+   {
+    "s": "Ela afirmou que ___ terminado.",
+    "a": "tinha",
+    "o": [
+     "terminou",
+     "terá",
+     "tinha",
+     "terminava"
+    ],
+    "en": "She stated that she had finished."
+   },
+   {
+    "s": "Ele garantiu que ___ ajudar.",
+    "a": "iria",
+    "o": [
+     "vá",
+     "iria",
+     "iria de",
+     "vai"
+    ],
+    "en": "He assured that he would help."
+   },
+   {
+    "s": "Eu disse que ___ de um tempo.",
+    "a": "precisava",
+    "o": [
+     "precise",
+     "preciso",
+     "precisarei",
+     "precisava"
+    ],
+    "en": "I said that I needed some time."
+   }
+  ],
+  "relative-prepositions": [
+   {
+    "s": "A pessoa ___ falei chegou.",
+    "a": "de quem",
+    "o": [
+     "cujo",
+     "onde",
+     "de quem",
+     "que de"
+    ],
+    "en": "The person I spoke about has arrived."
+   },
+   {
+    "s": "Esta é a rua ___ passamos.",
+    "a": "por onde",
+    "o": [
+     "que por",
+     "por onde",
+     "cujo",
+     "quem"
+    ],
+    "en": "This is the street we went through."
+   },
+   {
+    "s": "O assunto ___ discutimos é sério.",
+    "a": "sobre o qual",
+    "o": [
+     "cujo",
+     "quem",
+     "que sobre",
+     "sobre o qual"
+    ],
+    "en": "The topic we discussed is serious."
+   }
+  ],
+  "clitics-formal": [
+   {
+    "s": "Dir-___-ei a verdade.",
+    "a": "lhe",
+    "o": [
+     "lhe",
+     "o",
+     "se",
+     "te"
+    ],
+    "en": "I will tell you the truth."
+   },
+   {
+    "s": "Entregaram-___ o convite.",
+    "a": "nos",
+    "o": [
+     "lhe",
+     "nos",
+     "eu",
+     "te"
+    ],
+    "en": "They handed us the invitation."
+   },
+   {
+    "s": "Fazê-___-emos amanhã.",
+    "a": "lo",
+    "o": [
+     "lhes",
+     "a",
+     "lo",
+     "no"
+    ],
+    "en": "We will do it tomorrow."
+   }
+  ],
+  "personal-infinitive-b2": [
+   {
+    "s": "Saímos sem eles ___.",
+    "a": "saberem",
+    "o": [
+     "sabendo",
+     "saberem",
+     "sabem",
+     "saber"
+    ],
+    "en": "We left without them knowing."
+   },
+   {
+    "s": "É possível ___ chegarmos antes.",
+    "a": "nós",
+    "o": [
+     "nós chegar",
+     "eu chegarmos",
+     "nos chegar",
+     "nós"
+    ],
+    "en": "It is possible for us to arrive earlier."
+   },
+   {
+    "s": "Depois de ___ terminado, saíram.",
+    "a": "terem",
+    "o": [
+     "terem",
+     "terão",
+     "ter",
+     "têm"
+    ],
+    "en": "After finishing, they left."
+   }
+  ],
+  "double-participles": [
+   {
+    "s": "O pedido foi ___ pela empresa.",
+    "a": "aceito",
+    "o": [
+     "aceitar",
+     "aceitido",
+     "aceito",
+     "aceitando"
+    ],
+    "en": "The request was accepted by the company."
+   },
+   {
+    "s": "Ele tinha ___ o relatório.",
+    "a": "entregado",
+    "o": [
+     "entregando",
+     "entregar",
+     "entregue de",
+     "entregado"
+    ],
+    "en": "He had delivered the report."
+   },
+   {
+    "s": "Elas foram ___ pela chuva.",
+    "a": "pegas",
+    "o": [
+     "pegadas pelo",
+     "pegar",
+     "pegas",
+     "pegando"
+    ],
+    "en": "They were caught by the rain."
+   }
+  ],
+  "crase": [
+   {
+    "s": "Vou ___ escola de ônibus.",
+    "a": "à",
+    "o": [
+     "a",
+     "à",
+     "á",
+     "as"
+    ],
+    "en": "I go to school by bus."
+   },
+   {
+    "s": "Ela chegou ___ oito horas.",
+    "a": "às",
+    "o": [
+     "a",
+     "à",
+     "as",
+     "às"
+    ],
+    "en": "She arrived at eight o'clock."
+   },
+   {
+    "s": "Refiro-me ___ reunião.",
+    "a": "àquela",
+    "o": [
+     "à quela",
+     "a aquela",
+     "àquela",
+     "aquela"
+    ],
+    "en": "I refer to that meeting."
+   }
+  ],
+  "verb-agreement": [
+   {
+    "s": "A maioria dos alunos ___ cedo.",
+    "a": "chegou",
+    "o": [
+     "chegou",
+     "chegaram de",
+     "chegava os",
+     "chegarão"
+    ],
+    "en": "Most of the students arrived early."
+   },
+   {
+    "s": "Fazem dois anos? Não: ___ dois anos.",
+    "a": "faz",
+    "o": [
+     "faz",
+     "fazem",
+     "fazendo",
+     "fizeram"
+    ],
+    "en": "It has been two years."
+   },
+   {
+    "s": "Os alunos ___ atrasados.",
+    "a": "chegaram",
+    "o": [
+     "chegaram",
+     "chegarão",
+     "chegou",
+     "chegavam de"
+    ],
+    "en": "The students arrived late."
+   }
+  ],
+  "noun-agreement": [
+   {
+    "s": "Ela está ___ cansada.",
+    "a": "meio",
+    "o": [
+     "meia",
+     "meio",
+     "meias",
+     "meios"
+    ],
+    "en": "She is a bit tired."
+   },
+   {
+    "s": "Há ___ pessoas aqui.",
+    "a": "bastantes",
+    "o": [
+     "bastantas",
+     "bastantes",
+     "muito",
+     "bastante-s"
+    ],
+    "en": "There are quite a few people here."
+   },
+   {
+    "s": "São duas e ___.",
+    "a": "meia",
+    "o": [
+     "meia",
+     "meio",
+     "meias",
+     "meios"
+    ],
+    "en": "It is half past two."
+   }
+  ],
+  "idioms": [
+   {
+    "s": "Ele estava ___ nas nuvens.",
+    "a": "com a cabeça",
+    "o": [
+     "de cabeça",
+     "sem cabeça",
+     "na cabeça",
+     "com a cabeça"
+    ],
+    "en": "He had his head in the clouds."
+   },
+   {
+    "s": "Foi ___ na roda.",
+    "a": "uma mão",
+    "o": [
+     "uma cabeça",
+     "um olho",
+     "uma mão",
+     "um pé"
+    ],
+    "en": "It was a big help."
+   },
+   {
+    "s": "Ela ___.",
+    "a": "pagou o pato",
+    "o": [
+     "pagou o gato",
+     "pagou o pato",
+     "pagou o rato",
+     "pagou o pão"
+    ],
+    "en": "She took the blame."
+   }
+  ],
+  "discourse-markers": [
+   {
+    "s": "___, você viu o jogo ontem?",
+    "a": "Aliás",
+    "o": [
+     "Para",
+     "Aliás",
+     "Embora",
+     "Porque"
+    ],
+    "en": "By the way, did you see the game yesterday?"
+   },
+   {
+    "s": "___, o que vamos fazer?",
+    "a": "Então",
+    "o": [
+     "Para",
+     "Então",
+     "Embora",
+     "Porque"
+    ],
+    "en": "So, what are we going to do?"
+   },
+   {
+    "s": "Foi difícil, ___ valeu a pena.",
+    "a": "mas",
+    "o": [
+     "mas",
+     "embora",
+     "já que",
+     "porque"
+    ],
+    "en": "It was hard, but it was worth it."
+   }
+  ],
+  "cleft-e-que": [
+   {
+    "s": "Foi ele ___ me avisou.",
+    "a": "que",
+    "o": [
+     "cujo",
+     "onde",
+     "que",
+     "quem de"
+    ],
+    "en": "It was he who warned me."
+   },
+   {
+    "s": "Eu não vou, é que ___ cansado.",
+    "a": "estou",
+    "o": [
+     "estar",
+     "estou",
+     "estão",
+     "estarei"
+    ],
+    "en": "I'm not going; it's that I'm tired."
+   },
+   {
+    "s": "É ___ que eu moro.",
+    "a": "aqui",
+    "o": [
+     "aqui",
+     "aí",
+     "cá",
+     "lá"
+    ],
+    "en": "It is here that I live."
+   }
+  ],
+  "se-apassivador": [
+   {
+    "s": "Aqui ___ muito de futebol.",
+    "a": "se fala",
+    "o": [
+     "se falam",
+     "fala-se de",
+     "se fala",
+     "falam-se"
+    ],
+    "en": "People talk a lot about football here."
+   },
+   {
+    "s": "___ de funcionários.",
+    "a": "Precisa-se",
+    "o": [
+     "Precisa-se",
+     "Precisam",
+     "Precisa",
+     "Precisam-se"
+    ],
+    "en": "Employees needed."
+   },
+   {
+    "s": "Vive-se ___ aqui.",
+    "a": "bem",
+    "o": [
+     "bem",
+     "boa",
+     "bom",
+     "boas"
+    ],
+    "en": "People live well here."
+   }
+  ],
+  "linking-verbs": [
+   {
+    "s": "Ela ___ médica.",
+    "a": "tornou-se",
+    "o": [
+     "tornando",
+     "tornou-se",
+     "tornou",
+     "torna"
+    ],
+    "en": "She became a doctor."
+   },
+   {
+    "s": "Ele ___ cansado.",
+    "a": "parece",
+    "o": [
+     "parecendo",
+     "parecem",
+     "parecer",
+     "parece"
+    ],
+    "en": "He seems tired."
+   },
+   {
+    "s": "Eles ___ calados.",
+    "a": "permaneceram",
+    "o": [
+     "permanecem",
+     "permaneceu",
+     "permanecendo",
+     "permaneceram"
+    ],
+    "en": "They remained silent."
+   }
+  ],
+  "aspectual-vir-gerund": [
+   {
+    "s": "A economia ___ crescendo.",
+    "a": "vem",
+    "o": [
+     "vindo",
+     "vinha",
+     "veio",
+     "vem"
+    ],
+    "en": "The economy has been growing."
+   },
+   {
+    "s": "Os preços ___ subindo.",
+    "a": "vão",
+    "o": [
+     "veio",
+     "foi",
+     "vem",
+     "vão"
+    ],
+    "en": "Prices keep rising."
+   },
+   {
+    "s": "Ela ___ estudando muito.",
+    "a": "anda",
+    "o": [
+     "andar",
+     "andou",
+     "andava",
+     "anda"
+    ],
+    "en": "She has been studying a lot."
+   }
+  ],
+  "formal-comparison": [
+   {
+    "s": "Este resultado é ___ ao anterior.",
+    "a": "superior",
+    "o": [
+     "superior",
+     "maior de",
+     "mais que",
+     "mais superior"
+    ],
+    "en": "This result is higher than the previous one."
+   },
+   {
+    "s": "O custo foi ___ ao previsto.",
+    "a": "inferior",
+    "o": [
+     "mais que",
+     "inferior",
+     "menos inferior",
+     "menor de"
+    ],
+    "en": "The cost was lower than expected."
+   },
+   {
+    "s": "Ele é ___ a mim na fila.",
+    "a": "anterior",
+    "o": [
+     "antecessor",
+     "primeiro de",
+     "antes de",
+     "anterior"
+    ],
+    "en": "He is ahead of me in line."
+   }
+  ],
+  "probability": [
+   {
+    "s": "Ele ___ estar em casa.",
+    "a": "deve",
+    "o": [
+     "deve",
+     "devem",
+     "devia",
+     "deveria"
+    ],
+    "en": "He must be at home."
+   },
+   {
+    "s": "___ ser que chova amanhã.",
+    "a": "Pode",
+    "o": [
+     "Pode",
+     "Poder",
+     "Podendo",
+     "Poderia"
+    ],
+    "en": "It may rain tomorrow."
+   },
+   {
+    "s": "___ que vai chover.",
+    "a": "Parece",
+    "o": [
+     "Parecem",
+     "Parecer",
+     "Parecendo",
+     "Parece"
+    ],
+    "en": "It seems like it will rain."
+   }
+  ],
+  "regret-lamento": [
+   {
+    "s": "___ que você não tenha vindo.",
+    "a": "Lamento",
+    "o": [
+     "Lamentando",
+     "Lamentar",
+     "Lamentou",
+     "Lamento"
+    ],
+    "en": "I am sorry that you didn't come."
+   },
+   {
+    "s": "___ que dê tudo certo.",
+    "a": "Tomara",
+    "o": [
+     "Tomara",
+     "Tomava",
+     "Tomar",
+     "Tomando"
+    ],
+    "en": "I hope everything goes well."
+   },
+   {
+    "s": "Eu ___ ter ido à festa.",
+    "a": "queria",
+    "o": [
+     "quero",
+     "quererei",
+     "quis",
+     "queria"
+    ],
+    "en": "I wish I had gone to the party."
+   }
+  ],
+  "correlation-tanto": [
+   {
+    "s": "___ ele quanto ela vieram.",
+    "a": "Tanto",
+    "o": [
+     "Muito",
+     "Tanto",
+     "Tão",
+     "Mais"
+    ],
+    "en": "Both he and she came."
+   },
+   {
+    "s": "Não ___ estuda, mas também trabalha.",
+    "a": "só",
+    "o": [
+     "tanto",
+     "apenas é",
+     "só",
+     "somente é"
+    ],
+    "en": "He not only studies but also works."
+   },
+   {
+    "s": "Ela fala ___ inglês quanto francês.",
+    "a": "tanto",
+    "o": [
+     "muito",
+     "tanto",
+     "tão",
+     "mais"
+    ],
+    "en": "She speaks both English and French."
+   }
+  ],
+  "contrast-enquanto": [
+   {
+    "s": "Ele gosta de praia, ___ ela prefere montanha.",
+    "a": "enquanto",
+    "o": [
+     "assim",
+     "embora de",
+     "porque",
+     "enquanto"
+    ],
+    "en": "He likes the beach, while she prefers the mountains."
+   },
+   {
+    "s": "Eu trabalho, ___ que ele descansa.",
+    "a": "ao passo",
+    "o": [
+     "ao pé",
+     "ao longo",
+     "ao passo",
+     "ao tempo"
+    ],
+    "en": "I work, whereas he rests."
+   },
+   {
+    "s": "Uns gostam, ___ não.",
+    "a": "outros",
+    "o": [
+     "outro",
+     "outras",
+     "outrem",
+     "outros"
+    ],
+    "en": "Some like it, others don't."
+   }
+  ],
+  "even-if-mesmo": [
+   {
+    "s": "Estava doente, mas ___ assim foi trabalhar.",
+    "a": "mesmo",
+    "o": [
+     "assim mesmo de",
+     "mesmo",
+     "porém",
+     "mas assim"
+    ],
+    "en": "He was sick, but still went to work."
+   },
+   {
+    "s": "___ cansado, ele continuou.",
+    "a": "Mesmo",
+    "o": [
+     "Embora cansado",
+     "Que cansado",
+     "Se cansado",
+     "Mesmo"
+    ],
+    "en": "Even tired, he continued."
+   },
+   {
+    "s": "Chovia, ___ saímos.",
+    "a": "porém",
+    "o": [
+     "portanto",
+     "logo",
+     "porque",
+     "porém"
+    ],
+    "en": "It was raining; however, we went out."
+   }
+  ],
+  "formal-register": [
+   {
+    "s": "___ senhor, escrevo para solicitar informações.",
+    "a": "Prezado",
+    "o": [
+     "E aí",
+     "Prezado",
+     "Amigão",
+     "Querido"
+    ],
+    "en": "Dear Sir, I am writing to request information."
+   },
+   {
+    "s": "Agradeço desde ___ a atenção.",
+    "a": "já",
+    "o": [
+     "logo",
+     "ainda",
+     "antes",
+     "já"
+    ],
+    "en": "I thank you in advance for your attention."
+   },
+   {
+    "s": "___, Maria Silva.",
+    "a": "Atenciosamente",
+    "o": [
+     "Beijinhos",
+     "Fui",
+     "Abraços",
+     "Atenciosamente"
+    ],
+    "en": "Sincerely, Maria Silva."
+   }
+  ],
+  "colloquial-informal": [
+   {
+    "s": "___ meu celular?",
+    "a": "Cadê",
+    "o": [
+     "Onde está de",
+     "Cada",
+     "Cadê",
+     "Quem"
+    ],
+    "en": "Where is my phone?"
+   },
+   {
+    "s": "Ele vai ___ casa agora.",
+    "a": "pra",
+    "o": [
+     "por a",
+     "pra",
+     "de",
+     "para o"
+    ],
+    "en": "He is going home now."
+   },
+   {
+    "s": "Tá ___, eu vou.",
+    "a": "bom",
+    "o": [
+     "bem de",
+     "boa",
+     "bom",
+     "bons"
+    ],
+    "en": "Okay, I will go."
+   }
+  ],
+  "verbs-of-saying": [
+   {
+    "s": "O ministro ___ que não haverá aumento.",
+    "a": "afirmou",
+    "o": [
+     "afirma de",
+     "afirmando",
+     "afirmar",
+     "afirmou"
+    ],
+    "en": "The minister stated that there will be no increase."
+   },
+   {
+    "s": "Ela ___ que fôssemos embora.",
+    "a": "sugeriu",
+    "o": [
+     "sugerir",
+     "sugeriu",
+     "sugere",
+     "sugerindo"
+    ],
+    "en": "She suggested that we leave."
+   },
+   {
+    "s": "Eles ___ ter dito isso.",
+    "a": "negaram",
+    "o": [
+     "negar",
+     "nega de",
+     "negando",
+     "negaram"
+    ],
+    "en": "They denied having said that."
+   }
+  ],
+  "cause-devido-a": [
+   {
+    "s": "O voo atrasou ___ à chuva.",
+    "a": "devido",
+    "o": [
+     "por que",
+     "devido",
+     "graças",
+     "de"
+    ],
+    "en": "The flight was delayed due to the rain."
+   },
+   {
+    "s": "___ a você, tudo deu certo.",
+    "a": "Graças",
+    "o": [
+     "Apesar",
+     "Devido",
+     "Embora",
+     "Graças"
+    ],
+    "en": "Thanks to you, everything went well."
+   },
+   {
+    "s": "Em ___ da crise, cortaram gastos.",
+    "a": "virtude",
+    "o": [
+     "visão",
+     "vírtude",
+     "virtude",
+     "vitória"
+    ],
+    "en": "Because of the crisis, they cut costs."
+   }
+  ],
+  "result-de-forma-que": [
+   {
+    "s": "Ele estudou, ___ que passou.",
+    "a": "de forma",
+    "o": [
+     "de forma",
+     "embora",
+     "porque",
+     "de porque"
+    ],
+    "en": "He studied, so that he passed."
+   },
+   {
+    "s": "Trabalhou duro; ___, conseguiu a vaga.",
+    "a": "assim",
+    "o": [
+     "apesar",
+     "embora",
+     "porque",
+     "assim"
+    ],
+    "en": "He worked hard; thus, he got the job."
+   },
+   {
+    "s": "Perdi o ônibus, ___ cheguei tarde.",
+    "a": "com isso",
+    "o": [
+     "com isso",
+     "apesar",
+     "embora",
+     "porque"
+    ],
+    "en": "I missed the bus, so I arrived late."
+   }
+  ],
+  "condition-salvo": [
+   {
+    "s": "Eu vou, ___ chova muito.",
+    "a": "a menos que",
+    "o": [
+     "já que",
+     "porque",
+     "a menos que",
+     "embora"
+    ],
+    "en": "I'll go unless it rains a lot."
+   },
+   {
+    "s": "Estarei lá, ___ imprevisto.",
+    "a": "salvo",
+    "o": [
+     "embora",
+     "já que",
+     "salvo",
+     "pois"
+    ],
+    "en": "I will be there, barring any issues."
+   },
+   {
+    "s": "Todos saíram, ___ ele.",
+    "a": "exceto",
+    "o": [
+     "embora",
+     "exceto",
+     "porque",
+     "tampouco"
+    ],
+    "en": "Everyone left except him."
+   }
+  ],
+  "adverbs-ly": [
+   {
+    "s": "Ela falou ___.",
+    "a": "claramente",
+    "o": [
+     "clara",
+     "claro",
+     "claramente",
+     "claramento"
+    ],
+    "en": "She spoke clearly."
+   },
+   {
+    "s": "Ele chegou ___.",
+    "a": "rapidamente",
+    "o": [
+     "rapidamente",
+     "rápido-mente",
+     "rápidamente",
+     "rápidomente"
+    ],
+    "en": "He arrived quickly."
+   },
+   {
+    "s": "___, não posso ir.",
+    "a": "Infelizmente",
+    "o": [
+     "Infelizmenta",
+     "Infelizmente",
+     "Infelizes",
+     "Infeliz"
+    ],
+    "en": "Unfortunately, I can't go."
+   }
+  ],
+  "pres-irregular-sair-ver": [
+   {
+    "s": "Eu ___ de casa às sete.",
+    "a": "saio",
+    "o": [
+     "saem",
+     "saio",
+     "sai",
+     "saímos"
+    ],
+    "en": "I leave home at seven."
+   },
+   {
+    "s": "Ela ___ televisão à noite.",
+    "a": "vê",
+    "o": [
+     "veem",
+     "vejo",
+     "vê",
+     "vemos"
+    ],
+    "en": "She watches TV at night."
+   },
+   {
+    "s": "Nós ___ aulas de inglês.",
+    "a": "damos",
+    "o": [
+     "dou",
+     "dão",
+     "dá",
+     "damos"
+    ],
+    "en": "We give English classes."
+   }
+  ],
+  "pres-irregular-dizer-pedir": [
+   {
+    "s": "Eu ___ a verdade.",
+    "a": "digo",
+    "o": [
+     "dizem",
+     "diz",
+     "digo",
+     "dizemos"
+    ],
+    "en": "I tell the truth."
+   },
+   {
+    "s": "Ela ___ um café.",
+    "a": "pede",
+    "o": [
+     "pedem",
+     "pede",
+     "peço",
+     "pedimos"
+    ],
+    "en": "She orders a coffee."
+   },
+   {
+    "s": "Eu não ___ a resposta.",
+    "a": "sei",
+    "o": [
+     "sabem",
+     "sei",
+     "sabe",
+     "sabemos"
+    ],
+    "en": "I don't know the answer."
+   }
+  ],
+  "adjective-position": [
+   {
+    "s": "Eu tenho um ___ vermelho.",
+    "a": "carro",
+    "o": [
+     "carro",
+     "cor",
+     "vermelha",
+     "vermelho"
+    ],
+    "en": "I have a red car."
+   },
+   {
+    "s": "Ela é uma ___ professora.",
+    "a": "boa",
+    "o": [
+     "boas",
+     "bons",
+     "boa",
+     "bom"
+    ],
+    "en": "She is a good teacher."
+   },
+   {
+    "s": "Moramos numa ___ cidade.",
+    "a": "grande",
+    "o": [
+     "grandes",
+     "grandão",
+     "grande"
+    ],
+    "en": "We live in a big city."
+   }
+  ],
+  "quantifiers-algum": [
+   {
+    "s": "Eu tenho ___ amigos no Brasil.",
+    "a": "alguns",
+    "o": [
+     "alguma",
+     "alguns",
+     "alguém",
+     "algum"
+    ],
+    "en": "I have some friends in Brazil."
+   },
+   {
+    "s": "Não tenho ___ problema.",
+    "a": "nenhum",
+    "o": [
+     "nenhum",
+     "nenhuma",
+     "ninguém",
+     "nada"
+    ],
+    "en": "I have no problem."
+   },
+   {
+    "s": "___ alunos chegaram atrasados.",
+    "a": "Vários",
+    "o": [
+     "Várias o",
+     "Vários",
+     "Varia",
+     "Vária"
+    ],
+    "en": "Several students arrived late."
+   }
+  ],
+  "indirect-lhe": [
+   {
+    "s": "Eu ___ dei o recado.",
+    "a": "lhe",
+    "o": [
+     "a",
+     "o",
+     "lhe",
+     "se"
+    ],
+    "en": "I gave him/her the message."
+   },
+   {
+    "s": "Nós vamos mandar uma carta ___ ela.",
+    "a": "para",
+    "o": [
+     "por",
+     "em",
+     "a de",
+     "para"
+    ],
+    "en": "We are going to send her a letter."
+   },
+   {
+    "s": "Ele ___ contou a verdade.",
+    "a": "nos",
+    "o": [
+     "lhe",
+     "nos",
+     "me",
+     "se"
+    ],
+    "en": "He told us the truth."
+   }
+  ],
+  "saber-conhecer": [
+   {
+    "s": "Eu ___ essa cidade.",
+    "a": "conheço",
+    "o": [
+     "conheço",
+     "sei",
+     "sabemos",
+     "sabe"
+    ],
+    "en": "I know this city."
+   },
+   {
+    "s": "Eu ___ nadar.",
+    "a": "sei",
+    "o": [
+     "conhece",
+     "conheço",
+     "conhecemos",
+     "sei"
+    ],
+    "en": "I know how to swim."
+   },
+   {
+    "s": "Você ___ a Ana?",
+    "a": "conhece",
+    "o": [
+     "conhece",
+     "sei",
+     "sabes",
+     "sabe"
+    ],
+    "en": "Do you know Ana?"
+   }
+  ],
+  "emotion-subjunctive": [
+   {
+    "s": "Fico feliz que você ___ aqui.",
+    "a": "esteja",
+    "o": [
+     "estava",
+     "estará",
+     "esteja",
+     "está"
+    ],
+    "en": "I am happy that you are here."
+   },
+   {
+    "s": "Tenho medo que ele ___ o voo.",
+    "a": "perca",
+    "o": [
+     "perdeu",
+     "perderá",
+     "perca",
+     "perde"
+    ],
+    "en": "I'm afraid he will miss the flight."
+   },
+   {
+    "s": "Duvido que ela ___ a resposta.",
+    "a": "saiba",
+    "o": [
+     "saberá",
+     "saiba",
+     "soube",
+     "sabe"
+    ],
+    "en": "I doubt she knows the answer."
+   }
+  ],
+  "if-i-were-you": [
+   {
+    "s": "Se eu ___ você, aceitaria.",
+    "a": "fosse",
+    "o": [
+     "fui",
+     "sou",
+     "fosse",
+     "serei"
+    ],
+    "en": "If I were you, I would accept."
+   },
+   {
+    "s": "Se eu ___ você, não iria.",
+    "a": "fosse",
+    "o": [
+     "fui",
+     "sou",
+     "fosse",
+     "serei"
+    ],
+    "en": "If I were you, I wouldn't go."
+   },
+   {
+    "s": "Eu, no seu lugar, ___ o mesmo.",
+    "a": "faria",
+    "o": [
+     "faço",
+     "fiz",
+     "faria",
+     "fazia"
+    ],
+    "en": "In your place, I would do the same."
+   }
+  ],
+  "perception-verbs": [
+   {
+    "s": "Eu vi ela ___.",
+    "a": "chegar",
+    "o": [
+     "chegando de",
+     "chegado",
+     "chegou a",
+     "chegar"
+    ],
+    "en": "I saw her arrive."
+   },
+   {
+    "s": "Ouvi eles ___.",
+    "a": "cantarem",
+    "o": [
+     "cantando de",
+     "cantar a",
+     "cantarem",
+     "cantado"
+    ],
+    "en": "I heard them singing."
+   },
+   {
+    "s": "Ele me viu ___.",
+    "a": "sair",
+    "o": [
+     "saído",
+     "sair",
+     "saiu",
+     "saindo de"
+    ],
+    "en": "He saw me leave."
+   }
+  ],
+  "impersonal-se": [
+   {
+    "s": "No Brasil, ___ feijão todo dia.",
+    "a": "come-se",
+    "o": [
+     "comem-se",
+     "comer-se",
+     "come-se",
+     "comendo"
+    ],
+    "en": "In Brazil, people eat beans every day."
+   },
+   {
+    "s": "Aqui ___ muito.",
+    "a": "trabalha-se",
+    "o": [
+     "trabalham-se",
+     "trabalhar",
+     "trabalha-se",
+     "trabalhando"
+    ],
+    "en": "People work a lot here."
+   },
+   {
+    "s": "Fala-se muito ___ futebol.",
+    "a": "de",
+    "o": [
+     "por",
+     "sobre de",
+     "de",
+     "em"
+    ],
+    "en": "People talk a lot about football."
+   }
+  ],
+  "adverb-frequency": [
+   {
+    "s": "Eu ___ tomo café de manhã.",
+    "a": "sempre",
+    "o": [
+     "quase não",
+     "sempre",
+     "jamais é",
+     "nunca é"
+    ],
+    "en": "I always have coffee in the morning."
+   },
+   {
+    "s": "Ela ___ chega atrasada.",
+    "a": "nunca",
+    "o": [
+     "quase não",
+     "nunca",
+     "sempre não",
+     "às vezes não"
+    ],
+    "en": "She never arrives late."
+   },
+   {
+    "s": "___ eu vou de bicicleta.",
+    "a": "Às vezes",
+    "o": [
+     "Nunca não",
+     "De vez",
+     "Sempre não",
+     "Às vezes"
+    ],
+    "en": "Sometimes I go by bike."
+   }
+  ],
+  "estar-participle": [
+   {
+    "s": "A porta ___ fechada.",
+    "a": "está",
+    "o": [
+     "foi",
+     "está",
+     "fica",
+     "é"
+    ],
+    "en": "The door is closed."
+   },
+   {
+    "s": "As contas já ___ pagas.",
+    "a": "estão",
+    "o": [
+     "são",
+     "estão",
+     "ficam",
+     "foram"
+    ],
+    "en": "The bills are already paid."
+   },
+   {
+    "s": "O trabalho ___ terminado.",
+    "a": "estava",
+    "o": [
+     "era",
+     "foi",
+     "seria",
+     "estava"
+    ],
+    "en": "The work was finished."
+   }
+  ],
+  "noun-clauses": [
+   {
+    "s": "É importante que você ___ cedo.",
+    "a": "chegue",
+    "o": [
+     "chegará",
+     "chega",
+     "chegou",
+     "chegue"
+    ],
+    "en": "It is important that you arrive early."
+   },
+   {
+    "s": "É possível que ela ___ doente.",
+    "a": "esteja",
+    "o": [
+     "estava",
+     "estará",
+     "esteja",
+     "está"
+    ],
+    "en": "It is possible that she is sick."
+   },
+   {
+    "s": "É provável que eles ___.",
+    "a": "venham",
+    "o": [
+     "venham",
+     "vieram",
+     "virão",
+     "vêm"
+    ],
+    "en": "It is likely that they will come."
+   }
+  ],
+  "reported-questions": [
+   {
+    "s": "Ele perguntou ___ eu queria ajuda.",
+    "a": "se",
+    "o": [
+     "que",
+     "porque",
+     "quando",
+     "se"
+    ],
+    "en": "He asked if I wanted help."
+   },
+   {
+    "s": "Ela quis saber ___ eu morava.",
+    "a": "onde",
+    "o": [
+     "onde",
+     "que",
+     "porque",
+     "como de"
+    ],
+    "en": "She wanted to know where I lived."
+   },
+   {
+    "s": "Eu não sei ___ ele chega.",
+    "a": "quando",
+    "o": [
+     "porque",
+     "quando",
+     "que se",
+     "quanto de"
+    ],
+    "en": "I don't know when he arrives."
+   }
+  ],
+  "ao-inves-de": [
+   {
+    "s": "Ele estudou ___ sair.",
+    "a": "em vez de",
+    "o": [
+     "porque",
+     "ao invés que",
+     "em vez de",
+     "em vez que"
+    ],
+    "en": "He studied instead of going out."
+   },
+   {
+    "s": "___ reclamar, ajude.",
+    "a": "Ao invés de",
+    "o": [
+     "Porque",
+     "Desde",
+     "Ao invés de",
+     "Embora"
+    ],
+    "en": "Instead of complaining, help."
+   },
+   {
+    "s": "Ela prefere café ___ chá.",
+    "a": "a",
+    "o": [
+     "de",
+     "do que",
+     "a",
+     "que"
+    ],
+    "en": "She prefers coffee to tea."
+   }
+  ]
+ }
+}
