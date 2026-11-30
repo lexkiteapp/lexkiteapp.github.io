@@ -67,7 +67,7 @@
         : c === 'grabcast-rate' ? S('Quá giới hạn GrabCast – đợi 1 phút') : c === 'gh-auth' ? S('Token GitHub sai/thiếu quyền') : c === 'gh-no-workflow' ? S('Chưa có workflow video.yml trên nhánh main') : String((d.message || (e && e.message)) || e).slice(0, 300); };
     if (!document.getElementById('admStudioCss')) { const st = document.createElement('style'); st.id = 'admStudioCss'; st.textContent = CSS; document.head.appendChild(st); }
     const reload = () => render(box, stapi, sapi, L, h);
-    box.innerHTML = `<p class="small muted">${S('Đang tải…')}</p>`;
+    box.innerHTML = `${window.AdminSk ? AdminSk() : `<p class="small muted">${S('Đang tải…')}</p>`}`;
 
     Promise.all([stapi('list'), sapi('GET', 'posts', null, { query: { status: 'scheduled', limit: 50 } }).catch(() => null), stapi('assets').catch(() => null)]).then(([d, posts, as]) => {
       if (my !== gen || !box.isConnected) return;

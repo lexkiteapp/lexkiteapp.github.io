@@ -48,7 +48,7 @@ export function buildPath(pts, px, T = ES) {
   // gói nhỏ gọn: bỏ kind/tr (không dùng ở màn gọi); tl gắn lúc nạp (call.js lọc theo tl)
   const wdv = createHash('sha1').update(Object.keys(files).filter(f => f.startsWith('@packs/')).sort().map(f => files[f]).join('')).digest('hex').slice(0, 10);
   files['dy.js'] = `self.${X}=self.${X}||{};${X}.dy=${JSON.stringify(plan)};${X}.dyp=${planDay.toString()};${X}.wdv=${JSON.stringify(wdv)};\n`;
-  files['cl.js'] = `self.CALLS=(self.CALLS||[]).concat(${JSON.stringify(calls.map(({ kind, tr, ...c }) => ({ ...c, tl: T.tl })))});\n`;
+  if (!T.noCl) files['cl.js'] = `self.CALLS=(self.CALLS||[]).concat(${JSON.stringify(calls.map(({ kind, tr, ...c }) => ({ ...c, tl: T.tl })))});\n`;
   return { files, days, words, calls, plan };
 }
 

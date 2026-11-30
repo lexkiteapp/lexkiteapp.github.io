@@ -1,26 +1,4 @@
 {
- "quick": [
-  "enter"
- ],
- "reflex": [
-  "enter",
-  "end"
- ],
- "placement": [
-  "enter"
- ],
- "review": [
-  "enter",
-  "end"
- ],
- "rtype": [
-  "enter",
-  "end"
- ],
- "cbt": [
-  "enter",
-  "end"
- ],
  "lesson": [
   "end"
  ],
@@ -52,5 +30,8 @@
   "practice": [
    "end"
   ]
- }
+ },
+ "reflex": [
+  "end"
+ ]
 }

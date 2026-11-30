@@ -179,7 +179,7 @@
       ${tabs}
       ${all.filter(n => n === cur).map(n => `<div class="card" style="margin-bottom:1rem">
         <div class="row between"><h2 style="margin:0">Test ${n}</h2><div class="row">${best[n] != null ? `<span class="chip ok">Band ${best[n]}</span>` : ''}<a class="btn primary" href="#/listen-test/${n}">${UI.icon('timer')} ${t('Thi thử 40 câu')}</a></div></div>
-        <div class="grid auto" style="margin-top:.8rem">${partsOf(n).map(p => `<div class="card hover" style="box-shadow:none;border:1px solid var(--line)">
+        <div class="grid auto" style="margin-top:.8rem">${partsOf(n).map(p => `<div class="card hover" >
           <div class="row between"><span class="chip">Part ${p.part} · ${PART()[p.part]}</span>${done[p.id] != null ? `<span class="chip ok">✓ ${done[p.id]}/10</span>` : ''}</div>
           <h3 style="margin:.5rem 0 .2rem">${esc(p.title)}</h3><div class="small muted">${p.titleVi && I18N.lang() === 'vi' ? esc(p.titleVi) + ' · ' : ''}${esc(p.topic || '')}</div>
           <div class="row" style="margin-top:.4rem">${speakersHtml(p)}</div>
@@ -265,7 +265,7 @@
       $('#lRes').innerHTML = `<div class="feedback ${right >= 7 ? 'ok' : 'no'}" style="position:static"><b>${t('{a}/{b} câu đúng', { a: right, b: nums.length })}</b> · +${Game.xpFor('set', { right, total: nums.length, mode: 'type' })} XP
         <div class="small">${right >= 9 ? t('Xuất sắc – mức band 8+ cho phần này.') : right >= 7 ? t('Tốt! Xem lại các câu sai trong lời thoại.') : t('Mở lời thoại bên cạnh, bấm “Nghe đoạn có đáp án” để nghe lại chỗ sai. Câu sai đã vào Sổ lỗi sai.')}</div>
         <div class="row" style="margin-top:.6rem"><a class="btn sm" href="#/dictation/${p.id}">${UI.icon('keyboard')} ${t('Chép chính tả phần này')}</a><button class="btn sm" id="lAgain">↺ ${t('Làm lại')}</button></div></div>
-        ${p.vocab && p.vocab.length ? `<div class="card" style="box-shadow:none;border:1px solid var(--line);margin-top:.8rem"><h3 style="margin-top:0">${UI.icon('library')} ${t('Từ vựng đáng học trong bài')}</h3><div class="lvocab">${p.vocab.map((v, k) => `<div class="row between nowrap"><span><b>${esc(v.w)}</b> <span class="muted small">${App.viHtml(v.vi)}</span></span><button class="btn sm ghost" data-v="${k}">${App.inDeck(v.w) ? '✓' : '+ ' + t('Lưu')}</button></div>`).join('')}</div></div>` : ''}`;
+        ${p.vocab && p.vocab.length ? `<div class="card" style="margin-top:.8rem"><h3 style="margin-top:0">${UI.icon('library')} ${t('Từ vựng đáng học trong bài')}</h3><div class="lvocab">${p.vocab.map((v, k) => `<div class="row between nowrap"><span><b>${esc(v.w)}</b> <span class="muted small">${App.viHtml(v.vi)}</span></span><button class="btn sm ghost" data-v="${k}">${App.inDeck(v.w) ? '✓' : '+ ' + t('Lưu')}</button></div>`).join('')}</div></div>` : ''}`;
       Sfx.finish({ pct: Math.round(right / nums.length * 100), xp: Game.xpFor('set', { right, total: nums.length, mode: 'type' }), el: $('#lRes') }); // âm thắng + pháo giấy ≥ 8/10 + thẻ số liệu
       $('#lAgain').onclick = () => routes.listen(id, query);
       App.lazy('nxs').then(() => NextStep.render($('#lRes .feedback'), 'listen', p.id)).catch(() => {});
@@ -348,7 +348,7 @@
       if (window.QT) QT.record('il', results);
       view.innerHTML = `<div class="study-wrap" style="max-width:820px">
         <div class="card celebrate"><div class="em">${UI.icon('headphones')}</div><h2>Band ${band} · ${t('{a}/{b} câu đúng', { a: raw, b: 40 })}</h2><p class="muted">${t('Quy đổi theo thang điểm Listening phổ biến của IELTS – chỉ mang tính tham khảo.')}</p>
-          <div class="grid g2" style="margin-top:.8rem">${byPart.map(({ p, r }) => `<a class="card hover" href="#/listen/${p.id}" style="box-shadow:none;border:1px solid var(--line);color:var(--text)"><b>Part ${p.part}</b> · ${r}/10<div class="progress" style="margin-top:.4rem"><i style="width:${r * 10}%"></i></div><div class="tiny muted">${t('Bấm để luyện lại có lời thoại')}</div></a>`).join('')}</div></div>
+          <div class="grid g2" style="margin-top:.8rem">${byPart.map(({ p, r }) => `<a class="card hover" href="#/listen/${p.id}" style="color:var(--text)"><b>Part ${p.part}</b> · ${r}/10<div class="progress" style="margin-top:.4rem"><i style="width:${r * 10}%"></i></div><div class="tiny muted">${t('Bấm để luyện lại có lời thoại')}</div></a>`).join('')}</div></div>
         ${window.QT ? QT.summary(results, 'Listening') : ''}<div class="card"><h3>${UI.icon('clipboard-list')} ${t('Bảng đáp án')}</h3><div class="lsheet">${nums.map(q => `<div class="${results[q].ok ? 'ok' : 'no'}"><b>${q}</b> ${results[q].ok ? '✓' : '✗'} <span>${esc(results[q].answer)}</span>${!results[q].ok && results[q].given ? `<span class="tiny muted">${t('(bạn: {a})', { a: esc(results[q].given) })}</span>` : ''}</div>`).join('')}</div>
           <div class="row" style="margin-top:1rem"><a class="btn primary" href="#/listening">${t('Về Luyện nghe')}</a><a class="btn" href="#/mistakes">${UI.icon('book-x')} ${t('Xem Sổ lỗi sai')}</a></div></div></div>`;
     }

@@ -16,7 +16,7 @@
   const D = document;
   const P = W.__qabPerf = W.__qabPerf || { cls: 0, clsSrc: [], long: [], ev: [] };
   try {
-    new PerformanceObserver(l => { for (const e of l.getEntries()) if (!e.hadRecentInput) { P.cls += e.value; const n = e.sources && e.sources[0] && e.sources[0].node; P.clsSrc.push((n && n.nodeType === 1 ? lab(n) : '?') + ' ' + e.value.toFixed(3)); } }).observe({ type: 'layout-shift', buffered: true });
+    new PerformanceObserver(l => { for (const e of l.getEntries()) if (!e.hadRecentInput) { P.cls += e.value; const n = e.sources && e.sources[0] && e.sources[0].node; const s0 = e.sources && e.sources[0], rr = r => r ? Math.round(r.x) + ',' + Math.round(r.y) + ' ' + Math.round(r.width) + '×' + Math.round(r.height) : ''; P.clsSrc.push((n && n.nodeType === 1 ? lab(n) : '?') + ' ' + e.value.toFixed(3) + (s0 ? ` [${rr(s0.previousRect)} → ${rr(s0.currentRect)}] @${Math.round(e.startTime)}ms` : '')); } }).observe({ type: 'layout-shift', buffered: true });
   } catch (e) { /* trình duyệt không hỗ trợ */ }
   try { new PerformanceObserver(l => { for (const e of l.getEntries()) P.long.push({ t: Math.round(e.startTime), d: Math.round(e.duration) }); }).observe({ type: 'longtask', buffered: true }); } catch (e) { /* */ }
   try { new PerformanceObserver(l => { for (const e of l.getEntries()) if (e.interactionId) P.ev.push({ n: e.name, d: Math.round(e.duration), t: Math.round(e.startTime) }); }).observe({ type: 'event', buffered: true, durationThreshold: 16 }); } catch (e) { /* */ }
