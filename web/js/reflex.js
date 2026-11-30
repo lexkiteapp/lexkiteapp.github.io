@@ -44,33 +44,31 @@
       <div class="row center" style="gap:.6rem;margin-top:1rem"><button class="btn primary lg" id="rxGo" data-lk-primary>▶ ${t('Bắt đầu')}</button><button class="btn" id="rxNext" data-lk-primary hidden>${t('Câu tiếp')} →</button></div>
       <p class="tiny muted center" style="margin-top:.8rem">${t('Mẹo: lưu câu trong video YouTube bằng add-on Lexkite (bấm vào từ trong phụ đề) để luyện đúng những gì bạn đang xem.')}</p>`;
     if (!items.length) { $('#rxStage').innerHTML = `<p class="muted center">${t('Chưa có câu để luyện – hãy lưu vài câu từ YouTube hoặc quay lại sau khi kho giọng đọc cập nhật.')}</p>`; $('#rxGo').hidden = true; return; }
-    let i = 0, left = 60, tick = 0, score = 0, done = 0, audio = null, rec = null, ytTimer = 0, dead = false, miss = 0, seq = 0;
-    const MAXS = 12; // một lượt tối đa 12 câu (60 giây thực tế chỉ kịp ~6–8 câu) → màn kết luôn tới được bằng phím
+    let i = 0, left = 60, tick = 0, score = 0, done = 0, audio = null, rec = null, ytTimer = 0, dead = false, miss = 0;
     const alive = () => !dead && document.body.contains($('#rxStage') || document.createElement('i')); // rời trang → bỏ mọi callback muộn (mic, âm thanh, hẹn giờ)
     const stopAll = () => { clearTimeout(ytTimer); if (audio) { audio.pause(); audio = null; } if (rec && rec.stop) try { rec.stop(); } catch (e) { /* bỏ qua */ } const f = $('#rxYT'); if (f) f.remove(); };
     const finish = () => {
-      if (!alive()) return; stopAll(); seq++; clearInterval(tick);
-      $('#rxStage').innerHTML = `<div class="center" data-lesson-done><div style="font-size:2.4rem">🏁</div><h2>${left <= 0 ? t('Hết giờ!') : t('Hoàn thành')}</h2><p>${t('{n} câu · trung bình {p}%', { n: done, p: done ? Math.round(score / done) : 0 })}</p><a class="btn" href="#/home">${t('Về trang chủ')}</a></div>`;
+      if (!alive()) return; stopAll(); clearInterval(tick);
+      $('#rxStage').innerHTML = `<div class="center" data-lesson-done><div style="font-size:2.4rem">🏁</div><h2>${t('Hết giờ!')}</h2><p>${t('{n} câu · trung bình {p}%', { n: done, p: done ? Math.round(score / done) : 0 })}</p></div>`;
       $('#rxNext').hidden = true; $('#rxGo').hidden = false; $('#rxGo').textContent = '↻ ' + t('Chơi lại');
       if (done) App.reward({ spoken: done, xp: Game.xpFor('talk', { right: done }) });
     };
     const listen = it => {
       if (!alive()) return;
-      const my = seq; // gọi lại muộn của câu đã bỏ qua → bỏ
       $('#rxStage').insertAdjacentHTML('beforeend', `<div class="rx-mic" id="rxMic">🎙️ ${t('Nhại lại câu vừa nghe…')}</div>`);
       rec = UI.recognize(it.text, state.settings.accent || 'en-GB', {
         result: ({ heard }) => {
-          if (!alive() || my !== seq) return;
+          if (!alive()) return;
           const c = colorize(it.text, heard); score += c.pct; done++;
           $('#rxStage').innerHTML = `<div class="rx-sent">${c.html}</div><div class="small muted" style="margin-top:.4rem">${t('Bạn nói')}: “${esc(heard || '…')}” · <b>${c.pct}%</b></div>`;
           Sfx.answer(c.pct >= 80);
           $('#rxNext').hidden = false;
         },
-        error: () => { if (!alive() || my !== seq) return; $('#rxStage').insertAdjacentHTML('beforeend', `<p class="small muted">${t('Không nghe rõ – thử lại hoặc bỏ qua.')}</p>`); $('#rxNext').hidden = false; },
+        error: () => { if (!alive()) return; $('#rxStage').insertAdjacentHTML('beforeend', `<p class="small muted">${t('Không nghe rõ – thử lại hoặc bỏ qua.')}</p>`); $('#rxNext').hidden = false; },
       });
     };
     const play = () => {
-      if (!alive()) return; stopAll(); seq++; $('#rxNext').hidden = false; // luôn có "Câu tiếp" (Enter) để bỏ qua câu đang nghe/nhại
+      if (!alive()) return; stopAll(); $('#rxNext').hidden = true;
       const it = items[i % items.length];
       $('#rxStage').innerHTML = `<div class="rx-sent muted">🎧 ${t('Nghe kỹ…')}</div>`;
       if (it.kind === 'yt') {
@@ -88,7 +86,7 @@
       clearInterval(tick); tick = setInterval(() => { if (!alive()) return clearInterval(tick); left--; $('#rxT').textContent = left; if (left <= 0) finish(); }, 1000);
       play();
     };
-    $('#rxNext').onclick = () => { i++; if (i >= MAXS) return finish(); play(); };
+    $('#rxNext').onclick = () => { i++; play(); };
     App.cleanup = () => { dead = true; stopAll(); clearInterval(tick); };
   };
 })();
