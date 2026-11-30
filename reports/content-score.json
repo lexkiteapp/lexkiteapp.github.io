@@ -3,8 +3,8 @@
  "areas": {
   "vocab": {
    "name": "Kho từ",
-   "score": 61.3,
-   "coverage": 61.3,
+   "score": 61.4,
+   "coverage": 61.4,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -45,7 +45,7 @@
     },
     {
      "k": "ảnh theo nghĩa",
-     "have": 8523,
+     "have": 8608,
      "std": 20000,
      "w": 15,
      "future": false
@@ -514,7 +514,7 @@
     },
     {
      "k": "Bộ từ",
-     "have": 74.7,
+     "have": 74.8,
      "std": 100,
      "w": 25,
      "future": false
@@ -741,8 +741,8 @@
   },
   "target:ko": {
    "name": "Đích ko",
-   "score": 0.3,
-   "coverage": 0.3,
+   "score": 66.3,
+   "coverage": 66.3,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -755,42 +755,42 @@
     },
     {
      "k": "điểm ngữ pháp A1–B2",
-     "have": 0,
+     "have": 170,
      "std": 165,
      "w": 10,
      "future": true
     },
     {
      "k": "câu điền từ (3/điểm)",
-     "have": 0,
+     "have": 510,
      "std": 495,
      "w": 15,
      "future": true
     },
     {
      "k": "mục Can-do (15 ngôn ngữ)",
-     "have": 0,
+     "have": 170,
      "std": 150,
      "w": 10,
      "future": true
     },
     {
      "k": "cuộc gọi AI A1→B2+",
-     "have": 0,
+     "have": 25,
      "std": 24,
      "w": 10,
      "future": true
     },
     {
      "k": "chủ đề phát âm",
-     "have": 0,
+     "have": 8,
      "std": 8,
      "w": 5,
      "future": true
     },
     {
      "k": "kiểm tra cấp độ trong khóa",
-     "have": 0,
+     "have": 40,
      "std": 40,
      "w": 8,
      "future": true
@@ -799,8 +799,8 @@
   },
   "target:pt": {
    "name": "Đích pt",
-   "score": 0.3,
-   "coverage": 0.3,
+   "score": 66.3,
+   "coverage": 66.3,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -813,42 +813,42 @@
     },
     {
      "k": "điểm ngữ pháp A1–B2",
-     "have": 0,
+     "have": 170,
      "std": 165,
      "w": 10,
      "future": true
     },
     {
      "k": "câu điền từ (3/điểm)",
-     "have": 0,
+     "have": 510,
      "std": 495,
      "w": 15,
      "future": true
     },
     {
      "k": "mục Can-do (15 ngôn ngữ)",
-     "have": 0,
+     "have": 170,
      "std": 150,
      "w": 10,
      "future": true
     },
     {
      "k": "cuộc gọi AI A1→B2+",
-     "have": 0,
+     "have": 25,
      "std": 24,
      "w": 10,
      "future": true
     },
     {
      "k": "chủ đề phát âm",
-     "have": 0,
+     "have": 8,
      "std": 8,
      "w": 5,
      "future": true
     },
     {
      "k": "kiểm tra cấp độ trong khóa",
-     "have": 0,
+     "have": 40,
      "std": 40,
      "w": 8,
      "future": true
@@ -857,7 +857,7 @@
   },
   "target": {
    "name": "Ngôn ngữ đích",
-   "score": 45.3,
+   "score": 71.7,
    "coverage": 0,
    "pass": 100,
    "errors": 0,
