@@ -140,7 +140,7 @@ Of course, no policy can succeed without personal commitment. Still, I would arg
    - *"Well, if we consider the public health angle, it seems fair to say that..."*
 3. **Répéter machinalement les mots de l'examinateur :** Reformulez les verbes et adjectifs de la question à l'aide de synonymes ou d'une dérivation grammaticale.
 
-Pour perfectionner votre expressivité et le placement de vos accents toniques, lisez nos conseils sur l'[accent de phrase en anglais](/fr/blog/accent-de-phrase-en-anglais-guide/) et le perfectionnement par la [technique du shadowing en anglais](/fr/blog/technique-du-shadowing-anglais-oral/). Enfin, enrichissez vos expressions académiques grâce à notre [collection de vocabulaire anglais](/fr/tu-vung/).
+Pour perfectionner votre expressivité et le placement de vos accents toniques, lisez nos conseils sur l'[accent de phrase en anglais](/fr/blog/accent-de-phrase-en-anglais-guide/) et le perfectionnement par la [technique du shadowing en anglais](/fr/blog/technique-du-shadowing-anglais-oral/). Enfin, enrichissez vos expressions académiques grâce à notre [collection de vocabulaire anglais](/en/vocabulary/).
 
 {{youtube: | Clés pour structurer ses réponses et argumenter avec aisance dans l IELTS Speaking Part 3}}
 

@@ -18,7 +18,7 @@ qualityScore: 95
 
 Participar de uma mesa de negociação com parceiros internacionais, fornecedores globais ou investidores estrangeiros exige muito mais do que conhecimento técnico: demanda precisão estratégica e tato diplomático na fala. Muitos profissionais de vendas e compras dominam profundamente as vantagens do seu produto, mas na hora de conversar ao vivo sentem insegurança, não sabem como suavizar contrapropostas ou usam termos excessivamente rígidos que criam um clima tenso na reunião.
 
-Dominar um repertório sólido de **negociação em inglês frases** confere a você a autoridade necessária para conduzir reuniões comerciais com elegância e firmeza. No mundo dos negócios internacionais, negociar não é uma disputa agressiva para aniquilar a outra parte, mas um processo colaborativo voltado para a construção de acordos mutuamente vantajosos (*win-win outcomes*). Para ampliar sua bagagem de termos essenciais, confira também nosso acervo de [vocabulário em inglês](/pt/tu-vung/).
+Dominar um repertório sólido de **negociação em inglês frases** confere a você a autoridade necessária para conduzir reuniões comerciais com elegância e firmeza. No mundo dos negócios internacionais, negociar não é uma disputa agressiva para aniquilar a outra parte, mas um processo colaborativo voltado para a construção de acordos mutuamente vantajosos (*win-win outcomes*). Para ampliar sua bagagem de termos essenciais, confira também nosso acervo de [vocabulário em inglês](/en/vocabulary/).
 
 ## As 4 etapas cruciais de uma negociação empresarial internacional
 

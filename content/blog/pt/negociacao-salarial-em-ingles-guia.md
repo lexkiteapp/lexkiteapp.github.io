@@ -18,7 +18,7 @@ qualityScore: 95
 
 Participar de reuniões sobre remuneração em multinacionais exige tato diplomático, embasamento técnico e serenidade emocional. Conduzir uma **negociação salarial em inglês** com sucesso capacita profissionais a evidenciarem suas contribuições analíticas, alinharem propostas às tabelas do mercado global e conquistarem pacotes atrativos sem gerar mal-estar corporativo.
 
-Seja ao receber uma carta de oferta inicial ou durante os ciclos anuais de avaliação de desempenho, adotar uma estrutura clara transforma uma conversa potencialmente desconfortável em um alinhamento profissional colaborativo. Para expandir seu vocabulário executivo antes de agendar reuniões com gestores internacionais, consulte a biblioteca de [vocabulário em inglês do Lexkite](/pt/vocabulary/).
+Seja ao receber uma carta de oferta inicial ou durante os ciclos anuais de avaliação de desempenho, adotar uma estrutura clara transforma uma conversa potencialmente desconfortável em um alinhamento profissional colaborativo. Para expandir seu vocabulário executivo antes de agendar reuniões com gestores internacionais, consulte a biblioteca de [vocabulário em inglês do Lexkite](/en/vocabulary/).
 
 Neste guia minucioso, apresentamos o método em quatro etapas para propor contrapropostas equilibradas, detalhamos a composição da remuneração total e analisamos um diálogo autêntico entre um líder de segurança criptográfica em fintech e uma vice-presidente de talentos.
 

@@ -144,7 +144,7 @@ $$\text{Accomplished [X] as measured by [Y], by doing [Z]}$$
 * **执行与优化：** *Overhauled, Streamlined, Revamped, Accelerated, Restructured*
 * **分析与产出：** *Formulated, Engineered, Synthesized, Quantified, Yielded*
 
-若想在简历投递后自信迎接全英文面试，建议配合研读我们的[英文面试常见问题攻略](/zh/blog/ying-yu-mian-shi-chang-jian-wen-ti/)掌握 STAR 原则表达法，同时参考[商务英语邮件格式指南](/zh/blog/shang-wu-ying-yu-you-jian-ge-shi/)写出优雅的求职信（Cover Letter），结合[英语语法基础规则](/zh/blog/ying-yu-yu-fa-ji-chu-gui-ze/)杜绝低级拼写语病，并利用[间隔重复背单词科学指南](/zh/blog/jian-ge-chong-fu-bei-dan-ci-fsrs/)快速积累职场高频商务表达。你也可以随时查阅我们的[词汇与实践资源](/samples/)获取更多灵感。
+若想在简历投递后自信迎接全英文面试，建议配合研读我们的[英文面试常见问题攻略](/zh/blog/ying-yu-mian-shi-chang-jian-wen-ti/)掌握 STAR 原则表达法，同时参考[商务英语邮件格式指南](/zh/blog/shang-wu-ying-yu-you-jian-ge-shi/)写出优雅的求职信（Cover Letter），结合[英语语法基础规则](/zh/blog/ying-yu-yu-fa-ji-chu-gui-ze/)杜绝低级拼写语病，并利用[间隔重复背单词科学指南](/zh/blog/jian-ge-chong-fu-bei-dan-ci-fsrs/)快速积累职场高频商务表达。你也可以随时查阅我们的[词汇与实践资源](/en/samples/)获取更多灵感。
 
 {{cta: /app/#/library | 在 Lexkite 探索职场商务英语核心词库}}
 

@@ -109,7 +109,7 @@ qualityScore: 95
 | **pioneer** | Внедрять передовые инновации первым | *"I pioneered the adoption of automated hardware-in-the-loop stress-testing testbenches."* |
 | **quantify** | Измерять и обосновывать цифрами | *"I quantified operational compliance risks and presented a probabilistic cost model to executive leadership."* |
 
-Систематически пополнять профессиональный словарный запас удобно в [каталоге лексики Lexkite](/ru/tu-vung/), где термины сгруппированы по международным уровням CEFR.
+Систематически пополнять профессиональный словарный запас удобно в [каталоге лексики Lexkite](/en/vocabulary/), где термины сгруппированы по международным уровням CEFR.
 
 ---
 

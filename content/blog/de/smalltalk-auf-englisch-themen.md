@@ -184,7 +184,7 @@ Ein gelungener Smalltalk ist das Tor zu erfolgreichen geschäftlichen Beziehunge
 * Bereite dich mit unserem Artikel zu [Meeting auf Englisch Phrasen](/de/blog/meeting-auf-englisch-phrasen/) optimal auf die nachfolgende Fachsitzung vor.
 * Schalte Denkblockaden aus mit den Übungen aus [Auf Englisch denken lernen](/de/blog/auf-englisch-denken-ohne-uebersetzen/).
 * Lerne lockere Redewendungen in [Phrasal Verbs Englisch Liste](/de/blog/phrasal-verbs-englisch-liste/) und sichere neue Konversationsphrasen dauerhaft mit [Spaced Repetition Englisch lernen](/de/blog/spaced-repetition-englisch-lernen/).
-* Vertiefe deine Aussprache und Dialogkompetenz in unserem interaktiven [Speaking-Modul](/speaking/).
+* Vertiefe deine Aussprache und Dialogkompetenz in unserem interaktiven [Speaking-Modul](/en/speaking/).
 
 {{cta: /app/#/practice/speak | Smalltalk-Phrasen im Aussprachetrainer üben}}
 

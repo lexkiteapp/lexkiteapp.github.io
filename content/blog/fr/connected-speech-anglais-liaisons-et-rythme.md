@@ -123,7 +123,7 @@ Pour intégrer ces réflexes phonologiques sans stress, appliquez cette routine 
 1. **La technique du Shadowing (l'imitation en écho) :** écoutez un extrait audio d'un locuteur natif à vitesse naturelle avec la transcription écrite sous les yeux. Répétez simultanément en calquant exactement votre voix sur son intonation, ses coupures de souffle et ses liaisons, sans essayer de sur-articuler chaque lettre.
 2. **Repérer les blocs de sens (Chunking) :** segmentez les phrases en petits blocs sonores indissociables au lieu de considérer les mots un à un. Par exemple, considérez *What are you doing?* non comme quatre mots, mais comme une unité rythmique fluide /wɒtʃə-duːɪŋ/.
 
-Pour aller plus loin dans la maîtrise des sons difficiles, parcourez également nos [prononciation anglaise astuces](/fr/blog/prononciation-anglaise-astuces/) incontournables et découvrez nos [leçons d expression orale](/speaking/) pour vous exprimer avec fluidité et assurance.
+Pour aller plus loin dans la maîtrise des sons difficiles, parcourez également nos [prononciation anglaise astuces](/fr/blog/prononciation-anglaise-astuces/) incontournables et découvrez nos [leçons d expression orale](/en/speaking/) pour vous exprimer avec fluidité et assurance.
 
 Le rythme de la phrase repose sur l'accent des mots : voyez les [règles d'accent tonique en anglais](/fr/blog/accent-tonique-anglais-regles-et-exemples/).
 

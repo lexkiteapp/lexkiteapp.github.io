@@ -141,7 +141,7 @@ Menangani kendala teknologi dengan tenang memperlihatkan kedewasaan dan profesio
 
 {{cta: /speaking/ | Kuasai Komunikasi Rapat Kerja}}
 
-Eksplorasi modul audio interaktif dan [materi latihan speaking](/speaking/) untuk melatih artikulasi vokal dan intonasi Anda agar terdengar meyakinkan di hadapan dewan direksi global. Anda juga dapat menyimak strategi pengucapan lebih mendalam di [cara lancar berbicara bahasa Inggris](/id/blog/cara-lancar-berbicara-bahasa-inggris/).
+Eksplorasi modul audio interaktif dan [materi latihan speaking](/en/speaking/) untuk melatih artikulasi vokal dan intonasi Anda agar terdengar meyakinkan di hadapan dewan direksi global. Anda juga dapat menyimak strategi pengucapan lebih mendalam di [cara lancar berbicara bahasa Inggris](/id/blog/cara-lancar-berbicara-bahasa-inggris/).
 
 {{youtube: | Business English Meeting Phrases Guide}}
 

@@ -31,7 +31,7 @@ Davranışsal (behavioral) mülakat sorularında adayların en sık yaptığı h
 
 ![Lexkite konuşma odası: konuya göre Part 1/2/3 soruları ve örnek cevaplar](media:speaking "Konuya göre örnek sorular, band 7.5–8 örnek cevaplar ve önerilen kelimeler")
 
-Mülakat öncesinde konuşma akıcılığınızı test etmek için [konuşma ve mülakat odası](/#/speaking) arayüzündeki örnek cevapları inceleyebilir ve [konuşma pratiği rehberi](/speaking/) sayfamızdaki sesli tekniklerden faydalanabilirsiniz.
+Mülakat öncesinde konuşma akıcılığınızı test etmek için [konuşma ve mülakat odası](/#/speaking) arayüzündeki örnek cevapları inceleyebilir ve [konuşma pratiği rehberi](/en/speaking/) sayfamızdaki sesli tekniklerden faydalanabilirsiniz.
 
 ## En Çok Karşılaşılan İngilizce İş Mülakatı Soruları ve Çözümleri
 

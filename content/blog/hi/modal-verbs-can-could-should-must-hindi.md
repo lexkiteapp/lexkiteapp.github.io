@@ -139,7 +139,7 @@ quiz: [
 
 व्याकरण की मजबूत समझ के लिए हमारे अन्य लेख [Prepositions in on at Rules in Hindi](/hi/blog/prepositions-in-on-at-rules-hindi/) देखें, समग्र नियमों के लिए [English Grammar Rules in Hindi](/hi/blog/english-grammar-rules-in-hindi/) पढ़ें, काल संरचनाओं के लिए [Present Perfect Tense in Hindi](/hi/blog/present-perfect-tense-hindi/) का अध्ययन करें, और मौखिक आत्मविश्वास के लिए [अंग्रेजी बोलना कैसे सीखें](/hi/blog/english-bolna-kaise-sikhe/) से मार्गदर्शन लें।
 
-व्याकरण के संपूर्ण नियमों और उदाहरणों के लिए हमारे [अंग्रेजी व्याकरण गाइड और नियम](/ngu-phap/) पेज पर जाएं।
+व्याकरण के संपूर्ण नियमों और उदाहरणों के लिए हमारे [अंग्रेजी व्याकरण गाइड और नियम](/en/grammar/) पेज पर जाएं।
 
 {{cta: /ngu-phap/ | मोडल वर्ब्स और अंग्रेजी व्याकरण का अभ्यास करें}}
 

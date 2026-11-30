@@ -110,7 +110,7 @@ Bu eş anlamlı kalıpları hızlıca fark etmek size sınavda dakikalar kazand�
 3. **Tek Belge Odaklı Soruları Önce Çözün**: Yalnızca tek bir dokümandan yanıtlanan detay sorularını ilk önce yanıtlayarak metnin kurgusuna ısının.
 4. **Ortak Bağlantı Noktalarını Yakalayın**: Sipariş numaraları, uçuş kodları veya konuşmacı isimleri gibi belgeleri birbirine bağlayan ortak değişkenleri tespit edin.
 
-İş dünyası terimlerinizi genişletmek için [İngilizce kelime listeleri kataloğu](/tr/vocabulary/) içeriğimize göz atabilirsiniz.
+İş dünyası terimlerinizi genişletmek için [İngilizce kelime listeleri kataloğu](/en/vocabulary/) içeriğimize göz atabilirsiniz.
 
 ---
 

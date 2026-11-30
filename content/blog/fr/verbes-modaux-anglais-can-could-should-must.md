@@ -154,7 +154,7 @@ Pour commenter un événement passé avec du recul, formuler un regret ou émett
 * **Erreur 3 : Confondre "can" et "may" pour demander poliment.**  
   Dans un restaurant chic ou un e-mail officiel, préférez *„May I have the bill, please?“* ou *„Could I have...“* plutôt que le direct *„Can I have...“*.
 
-Pour consolider vos acquis grammaticaux, nous vous conseillons de parcourir notre guide sur les [Prépositions en anglais in on at](/fr/blog/prepositions-anglais-in-on-at/), ainsi que notre analyse comparative entre [Présent perfect ou prétérit](/fr/blog/present-perfect-ou-preterit/). Découvrez également l'usage des verbes à particule dans [Phrasal verbs anglais essentiels](/fr/blog/phrasal-verbs-anglais-essentiels/) et développez votre bagage lexical avec notre guide [Apprendre le vocabulaire anglais](/fr/blog/apprendre-vocabulaire-anglais/). N'hésitez pas non plus à explorer nos fiches récapitulatives dans la section [Cours de grammaire anglaise](/ngu-phap/).
+Pour consolider vos acquis grammaticaux, nous vous conseillons de parcourir notre guide sur les [Prépositions en anglais in on at](/fr/blog/prepositions-anglais-in-on-at/), ainsi que notre analyse comparative entre [Présent perfect ou prétérit](/fr/blog/present-perfect-ou-preterit/). Découvrez également l'usage des verbes à particule dans [Phrasal verbs anglais essentiels](/fr/blog/phrasal-verbs-anglais-essentiels/) et développez votre bagage lexical avec notre guide [Apprendre le vocabulaire anglais](/fr/blog/apprendre-vocabulaire-anglais/). N'hésitez pas non plus à explorer nos fiches récapitulatives dans la section [Cours de grammaire anglaise](/en/grammar/).
 
 {{cta: /app/#/grammar | Apprendre les verbes modaux sur Lexkite}}
 

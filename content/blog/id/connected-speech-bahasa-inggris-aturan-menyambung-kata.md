@@ -18,7 +18,7 @@ qualityScore: 95
 
 Pernahkah Anda mengenali setiap kata dalam kalimat *"What do you want to do?"*, namun ketika diucapkan oleh penutur asli (*native speaker*) dengan tempo wajar, suara yang terdengar justru menyerupai *"wha-dya-wanna-do?"*? Perubahan bunyi tersebut bukanlah bahasa gaul yang ceroboh atau kesalahan pengucapan, melainkan hukum fonologis alami dari **connected speech bahasa inggris**—yaitu cara kata-kata saling menyambung, melebur, dan memendek dalam percakapan nyata.
 
-Memahami pola bunyi dalam *connected speech* merupakan kunci utama untuk membuka kemampuan mendengarkan (*listening comprehension*) dan menjadikan pelafalan Anda terdengar jauh lebih luwes serta alami. Begitu Anda tidak lagi menuntut setiap kata terdengar seperti di kamus, percakapan bahasa Inggris yang cepat tidak akan lagi terdengar membingungkan. Untuk memperkaya kosakata dasar Anda, silakan pelajari modul [kosakata bahasa Inggris](/id/tu-vung/).
+Memahami pola bunyi dalam *connected speech* merupakan kunci utama untuk membuka kemampuan mendengarkan (*listening comprehension*) dan menjadikan pelafalan Anda terdengar jauh lebih luwes serta alami. Begitu Anda tidak lagi menuntut setiap kata terdengar seperti di kamus, percakapan bahasa Inggris yang cepat tidak akan lagi terdengar membingungkan. Untuk memperkaya kosakata dasar Anda, silakan pelajari modul [kosakata bahasa Inggris](/en/vocabulary/).
 
 ## Mengapa Bahasa Inggris yang Diucapkan Sangat Berbeda dari Tulisan?
 

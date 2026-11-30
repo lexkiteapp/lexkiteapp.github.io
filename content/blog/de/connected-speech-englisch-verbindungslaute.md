@@ -179,7 +179,7 @@ Prägen Sie sich diese typischen Wortpaare als klangliche Einheiten ein, um sie 
 
 Das aktive Erkennen dieser Wendungen nimmt der englischen Sprache den Schrecken und verwandelt scheinbar unverständliche Lautkaskaden in glasklare Botschaften.
 
-Weitere Audiolektionen finden Sie im Bereich für [Sprech- und Hörtraining](/speaking/).
+Weitere Audiolektionen finden Sie im Bereich für [Sprech- und Hörtraining](/en/speaking/).
 
 
 

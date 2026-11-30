@@ -155,7 +155,7 @@ Band 7.5以上の高得点を獲得するためには、学術的で自然な英
 - **発音記号マスター**: 正しい発音を学ぶ [英語IPA発音記号一覧表](/ja/blog/ipa-hatsuon-kigou-hyou-eigo/)
 - **最新AIトピック**: テクノロジーの語彙なら [IELTS テクノロジーとAIの英単語](/ja/blog/ielts-technology-ai-eitango/)
 - **シャドーイング実践**: 流暢性を高める [英語シャドーイングのやり方](/ja/blog/shadowing-yarikata/)
-- **実践英会話**: ネイティブのリアルな表現集 [英語会話・ダイアログサンプル集](/samples/)
+- **実践英会話**: ネイティブのリアルな表現集 [英語会話・ダイアログサンプル集](/en/samples/)
 
 {{youtube: | IELTS 環境 単語と気候変動コロケーション35選 Band 8対策}}
 

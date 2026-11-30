@@ -152,7 +152,7 @@ Commercial Payment Schedule:
 | **turnkey** | विशेषण | टर्नकी, संपूर्ण व तैयार | *"We deliver a turnkey inspection solution encompassing hardware, firmware, and training."* |
 | **recoup** | क्रिया | वसूलना, वापस पाना | *"Clients typically recoup total capital outlays within eight operating months."* |
 
-अपनी अंग्रेजी शब्दावली को यूरोपीय मानक (CEFR) के अनुसार मजबूत करने के लिए [Lexkite वोकैबुलरी लाइब्रेरी](/hi/tu-vung/) का उपयोग करें।
+अपनी अंग्रेजी शब्दावली को यूरोपीय मानक (CEFR) के अनुसार मजबूत करने के लिए [Lexkite वोकैबुलरी लाइब्रेरी](/en/vocabulary/) का उपयोग करें।
 
 ---
 

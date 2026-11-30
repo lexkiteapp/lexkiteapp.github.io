@@ -18,7 +18,7 @@ qualityScore: 95
 
 Você já esteve no meio de uma conversa em inglês e sentiu uma pausa desconfortável de dois ou três segundos antes de conseguir responder? Naqueles instantes de silêncio, seu cérebro provavelmente estava ocupado ouvindo a frase em inglês, traduzindo mentalmente para o português, elaborando a resposta em português, traduzindo-a de volta para o inglês e, por fim, conferindo se a gramática estava correta. Esse processo de "pingue-pongue mental" é o maior obstáculo para a fluência real.
 
-Descobrir **como pensar em inglês** é a chave mestra para romper esse ciclo exaustivo. Pensar diretamente no idioma estrangeiro não é um dom reservado apenas a quem viveu no exterior desde criança; é uma habilidade cognitiva treinável que pode ser construída gradualmente com técnicas diárias de associação direta. Para fortalecer sua base de palavras sem recorrer à tradução, consulte nosso acervo de [vocabulário em inglês](/pt/tu-vung/).
+Descobrir **como pensar em inglês** é a chave mestra para romper esse ciclo exaustivo. Pensar diretamente no idioma estrangeiro não é um dom reservado apenas a quem viveu no exterior desde criança; é uma habilidade cognitiva treinável que pode ser construída gradualmente com técnicas diárias de associação direta. Para fortalecer sua base de palavras sem recorrer à tradução, consulte nosso acervo de [vocabulário em inglês](/en/vocabulary/).
 
 ## A armadilha da tradução mental simultânea
 

@@ -18,7 +18,7 @@ qualityScore: 94
 
 İngilizce öğrenenlerin en sık yaşadığı tereddütlerden biri, bir fiilden sonra *-ing* takısı mı yoksa *to* ile yalın halin mi geleceğidir: *I enjoy to read* mi demeliyiz, yoksa *I enjoy reading* mi? Doğru cevap kesinlikle *I enjoy reading* şeklindedir. Birçok okulda veya sınav hazırlık kitabında **gerund ve infinitive konu anlatımı** sadece ezberlenmesi gereken sonsuz fiil listeleri olarak sunulur. Oysa ana dili İngilizce olan kişilerin zihninde bu seçimleri son derece öngörülebilir kılan berrak bir mantık ve zaman algısı vardır.
 
-Yüzlerce fiili içeren listeleri mekanik bir şekilde ezberlemek yerine olayın psikolojik ve zamansal yönüne odaklanmak gerekir: *to* ile yapılan mastar (*to-infinitive*) geleceğe, **henüz gerçekleşmemiş hedeflere, niyetlere ve planlara** işaret ederken; *-ing* ile yapılan ulaç (*gerund*) eylemi **yaşanmış gerçek bir deneyim, süregelen bir süreç veya somut bir pratik** olarak algılar. Kelime hazinenizi zenginleştirmek için uygulamamızdaki [İngilizce kelime sözlüğü](/tr/tu-vung/) bölümünden de yararlanabilirsiniz.
+Yüzlerce fiili içeren listeleri mekanik bir şekilde ezberlemek yerine olayın psikolojik ve zamansal yönüne odaklanmak gerekir: *to* ile yapılan mastar (*to-infinitive*) geleceğe, **henüz gerçekleşmemiş hedeflere, niyetlere ve planlara** işaret ederken; *-ing* ile yapılan ulaç (*gerund*) eylemi **yaşanmış gerçek bir deneyim, süregelen bir süreç veya somut bir pratik** olarak algılar. Kelime hazinenizi zenginleştirmek için uygulamamızdaki [İngilizce kelime sözlüğü](/en/vocabulary/) bölümünden de yararlanabilirsiniz.
 
 ## Gerund ve infinitive konu anlatımı: Temel kavramlar ve zihinsel altyapı
 

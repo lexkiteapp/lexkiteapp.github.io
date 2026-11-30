@@ -79,7 +79,7 @@ qualityScore: 94
 - **बोलने की गति:** घबराहट में अक्सर लोग बहुत तेज बोलने लगते हैं। गहरी सांस लें और सामान्य से 10% धीमी गति से बोलें ताकि उच्चारण स्पष्ट रहे।
 - **सटीक शब्दावली का प्रयोग:** सामान्य शब्दों के स्थान पर सटीक पेशेवर शब्दावली का प्रयोग करें। नए शब्द सीखने की वैज्ञानिक विधि के लिए [english words yaad karne ka tarika](/hi/blog/english-words-yaad-karne-ka-tarika/) देखें।
 
-यदि आप विदेश में नौकरी या अध्ययन के लिए आईईएलटीएस की तैयारी कर रहे हैं, तो [ielts speaking me band 7 kaise laye](/hi/blog/ielts-speaking-band-7-hindi/) और [angrezi kaise seekhe](/hi/blog/angrezi-kaise-seekhe/) के सिद्ध सुझावों को भी अपनी दिनचर्या में जोड़ें। साक्षात्कार के बाद फॉलो-अप भेजने के लिए [इंग्लिश में ईमेल कैसे लिखें](/hi/blog/professional-email-writing-in-hindi/) की मार्गदर्शिका देखें। इसके अतिरिक्त अधिक अभ्यास के लिए [IELTS Speaking प्रश्न व संसाधन](/speaking/) का लाभ उठाएं।
+यदि आप विदेश में नौकरी या अध्ययन के लिए आईईएलटीएस की तैयारी कर रहे हैं, तो [ielts speaking me band 7 kaise laye](/hi/blog/ielts-speaking-band-7-hindi/) और [angrezi kaise seekhe](/hi/blog/angrezi-kaise-seekhe/) के सिद्ध सुझावों को भी अपनी दिनचर्या में जोड़ें। साक्षात्कार के बाद फॉलो-अप भेजने के लिए [इंग्लिश में ईमेल कैसे लिखें](/hi/blog/professional-email-writing-in-hindi/) की मार्गदर्शिका देखें। इसके अतिरिक्त अधिक अभ्यास के लिए [IELTS Speaking प्रश्न व संसाधन](/en/speaking/) का लाभ उठाएं।
 
 साथ ही अपने दैनिक अभ्यास में [Lexkite स्मार्ट लर्निंग रूम](/#/practice/learn) और [Lexkite स्पीकिंग अभ्यास कक्ष](/#/speaking) को शामिल करें।
 
