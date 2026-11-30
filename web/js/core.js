@@ -452,7 +452,7 @@
   // chỉ tải mảnh của từ sắp hiện. ColX.of(x) trả x.col nếu có, không thì cụm trong mảnh (rỗng khi mảnh chưa về; lần vẽ sau có).
   const ColX = (() => {
     const N = 64, got = new Map(), m = {}, ok = typeof fetch === 'function' && typeof document !== 'undefined';
-    const base = ok && document.currentScript && /\/js\//.test(document.currentScript.src) ? document.currentScript.src : '';
+    const cs = /** @type {any} */ (ok && document.currentScript), base = cs && /\/js\//.test(cs.src) ? cs.src : '';
     const sh = w => { let h = 0x811c9dc5; for (const ch of String(w).toLowerCase()) { h ^= ch.codePointAt(0); h = Math.imul(h, 0x01000193) >>> 0; } return h % N; };
     const pos = p => { p = String(p || '').toLowerCase().trim(); return /^(n|noun)\b/.test(p) ? 'n' : /^(phr ?v|phrasal)/.test(p) ? 'phrv' : /^(v|verb)\b/.test(p) ? 'v' : /^adj/.test(p) ? 'adj' : /^adv/.test(p) ? 'adv' : p || '?'; };
     const keyOf2 = (w, p) => String(w || '').toLowerCase().trim() + '#' + pos(p);
