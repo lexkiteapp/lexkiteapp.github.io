@@ -1,0 +1,20 @@
+# Đối soát đăng bài hằng giờ (owner 30/11: không lỗi lịch): lịch hẹn ↔ bài đã đăng. Trễ >30 phút → 1 lượt autopilot (tự thử lại / chuyển Meta) rồi đo lại; còn lệch → issue social-alert kèm mã lỗi.
+# Không dồn gọi khi GrabCast 503 db_budget_guard (Neon hồi 00:00Z). Cùng nhóm concurrency với social-auto → không chồng lượt. Đăng ký: infra/jobs.json id "social-reconcile".
+name: social-reconcile
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 * * * *'
+concurrency: { group: social-auto, cancel-in-progress: false }
+permissions: { contents: read, issues: write }
+jobs:
+  reconcile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env: { LEXKITE_DRIVE_CLI_KEY: '${{ secrets.LEXKITE_DRIVE_CLI_KEY }}', GITHUB_TOKEN: '${{ github.token }}' }
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: "scripts\nfunctions", sparse-checkout-cone-mode: true }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node scripts/social/reconcile.mjs
