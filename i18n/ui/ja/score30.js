@@ -24,5 +24,6 @@
 "Đã chép link thử thách – dán gửi bạn nhé":"チャレンジリンクをコピーしました。友だちに貼り付けて送ろう",
 "Đọc to đoạn văn này trong 30 giây":"この文を30秒以内に声に出して読もう",
 "Ước lượng CEFR – chỉ mang tính tham khảo":"CEFRの目安です（参考値）",
+"Micro đang bị tắt cho Lexkite. Mở Cài đặt của máy (hoặc biểu tượng 🔒 trên thanh địa chỉ), bật Micro và Nhận dạng giọng nói, rồi bấm Làm lại.":"Lexkite のマイクがオフです。端末の「設定」（またはアドレスバーの 🔒 アイコン）で「マイク」と「音声認識」をオンにしてから、「もう一度」をタップしてください。",
 });
 })(typeof self !== 'undefined' ? self : this);

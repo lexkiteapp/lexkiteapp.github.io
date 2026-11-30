@@ -24,5 +24,6 @@
 "Đã chép link thử thách – dán gửi bạn nhé":"تم نسخ رابط التحدي – ألصقه وأرسله لصديقك",
 "Đọc to đoạn văn này trong 30 giây":"اقرأ هذه الفقرة بصوت عالٍ خلال 30 ثانية",
 "Ước lượng CEFR – chỉ mang tính tham khảo":"تقدير CEFR – للاسترشاد فقط",
+"Micro đang bị tắt cho Lexkite. Mở Cài đặt của máy (hoặc biểu tượng 🔒 trên thanh địa chỉ), bật Micro và Nhận dạng giọng nói, rồi bấm Làm lại.":"الميكروفون متوقف لتطبيق Lexkite. افتح إعدادات الجهاز (أو أيقونة 🔒 في شريط العنوان)، فعّل «الميكروفون» و«التعرف على الكلام»، ثم اضغط «حاول مجددًا».",
 });
 })(typeof self !== 'undefined' ? self : this);

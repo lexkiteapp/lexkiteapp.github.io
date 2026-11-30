@@ -24,5 +24,6 @@
 "Đã chép link thử thách – dán gửi bạn nhé":"Tautan tantangan disalin – tempel dan kirim ke temanmu",
 "Đọc to đoạn văn này trong 30 giây":"Bacakan teks ini dengan lantang dalam 30 detik",
 "Ước lượng CEFR – chỉ mang tính tham khảo":"Perkiraan CEFR – hanya sebagai acuan",
+"Micro đang bị tắt cho Lexkite. Mở Cài đặt của máy (hoặc biểu tượng 🔒 trên thanh địa chỉ), bật Micro và Nhận dạng giọng nói, rồi bấm Làm lại.":"Mikrofon dimatikan untuk Lexkite. Buka Pengaturan perangkat (atau ikon 🔒 di bilah alamat), aktifkan Mikrofon dan Pengenalan Ucapan, lalu ketuk Coba lagi.",
 });
 })(typeof self !== 'undefined' ? self : this);

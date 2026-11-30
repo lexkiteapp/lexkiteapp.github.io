@@ -24,5 +24,6 @@
 "Đã chép link thử thách – dán gửi bạn nhé":"챌린지 링크를 복사했어요. 친구에게 붙여넣어 보내세요",
 "Đọc to đoạn văn này trong 30 giây":"이 글을 30초 안에 소리 내어 읽어 보세요",
 "Ước lượng CEFR – chỉ mang tính tham khảo":"CEFR 추정치 – 참고용입니다",
+"Micro đang bị tắt cho Lexkite. Mở Cài đặt của máy (hoặc biểu tượng 🔒 trên thanh địa chỉ), bật Micro và Nhận dạng giọng nói, rồi bấm Làm lại.":"Lexkite의 마이크가 꺼져 있어요. 기기 설정(또는 주소창의 🔒 아이콘)에서 마이크와 음성 인식을 켠 뒤 ‘다시 하기’를 눌러 주세요.",
 });
 })(typeof self !== 'undefined' ? self : this);

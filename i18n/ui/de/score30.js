@@ -24,5 +24,6 @@
 "Đã chép link thử thách – dán gửi bạn nhé":"Challenge-Link kopiert – fügen Sie ihn bei einem Freund ein",
 "Đọc to đoạn văn này trong 30 giây":"Lesen Sie diesen Text in 30 Sekunden laut vor",
 "Ước lượng CEFR – chỉ mang tính tham khảo":"GER-Einschätzung – nur zur Orientierung",
+"Micro đang bị tắt cho Lexkite. Mở Cài đặt của máy (hoặc biểu tượng 🔒 trên thanh địa chỉ), bật Micro và Nhận dạng giọng nói, rồi bấm Làm lại.":"Das Mikrofon ist für Lexkite ausgeschaltet. Öffnen Sie die Einstellungen des Geräts (oder das 🔒-Symbol in der Adressleiste), aktivieren Sie Mikrofon und Spracherkennung und tippen Sie auf Nochmal versuchen.",
 });
 })(typeof self !== 'undefined' ? self : this);

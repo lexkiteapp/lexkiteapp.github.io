@@ -27,11 +27,13 @@
     const score = overall(fl, pr);
     return { fl, pr, score, cefr: cefrOf(score), words: r.words.length, ok: r.words.filter(w => w.ok).length };
   }
+  /** Vì sao không chấm được → câu báo ĐÚNG nguyên nhân (không gộp mọi lỗi thành "không nghe rõ"). kind: unsupported | perm | other | quiet. */
+  function failKind(r) { const e = r && r.error; return e === 'unsupported' ? 'unsupported' : /^(not-allowed|service-not-allowed|audio-capture)$/.test(e || '') ? 'perm' : e && e !== 'no-speech' ? 'other' : 'quiet'; }
   const idOk = s => /^[a-hjkmnp-z2-9]{10}$/.test(s || '');
   /** Link thử thách: mã + ngôn ngữ + UTM (không dữ liệu cá nhân). */
   const linkOf = (id, lang, medium, camp) => `${SITE}/c/${id}?l=${lang || 'en'}&utm_source=share&utm_medium=${medium || 'link'}&utm_campaign=${camp || 'score30'}`; // camp: voicediary (nhật ký giọng nói, cpack/diary-app)
 
-  g.Score30 = { PROMPTS, grade, overall, cefrOf, idOk, linkOf };
+  g.Score30 = { PROMPTS, failKind, grade, overall, cefrOf, idOk, linkOf };
   if (typeof App === 'undefined' || !App.routes) return; // nạp trong test thuần (không có app)
 
   const { routes } = App, { $, esc, toast } = UI, d = document;
@@ -107,16 +109,18 @@
     box.innerHTML = `<p class="txt" lang="en">${esc(PROMPTS[pid])}</p><div id="s30t">${live(left)}</div><p class="muted" role="status" aria-live="polite" id="s30s">${esc(T('Đang nghe… còn {n} giây', { n: left }))}</p><button class="btn" id="s30done" type="button">${esc(T('Xong'))}</button>`;
     const stop = () => { if (!stopped) { stopped = true; clearInterval(tm); try { g.Speak.stop(); } catch (e) { /* đã dừng */ } } };
     $('#s30done', box).onclick = stop;
-    tm = setInterval(() => { left--; const t = $('#s30t', box); if (t) t.innerHTML = live(Math.max(0, left)); const s = $('#s30s', box); if (s && (left % 5 === 0 || left <= 3)) s.textContent = T('Đang nghe… còn {n} giây', { n: Math.max(0, left) }); if (left <= 0) stop(); }, 1000);
+    tm = setInterval(() => { left--; const t = $('#s30t', box); if (t) t.innerHTML = live(Math.max(0, left)); const s = $('#s30s', box); if (s) s.textContent = T('Đang nghe… còn {n} giây', { n: Math.max(0, left) }); if (left <= 0) stop(); }, 1000);
     ev(chal ? 'cstart' : 'start');
-    const r = await g.Speak.score({ target: PROMPTS[pid], mode: 'free' }).catch(() => null); clearInterval(tm); stopped = true;
+    const r = await g.Speak.score({ target: PROMPTS[pid], mode: 'free', long: true, maxMs: 30000 }).catch(() => null); clearInterval(tm); stopped = true;
     if (!d.getElementById('s30')) return; // đã rời trang
     const s = grade(r);
-    if (!s) { box.innerHTML = `<p class="txt">${esc(r && r.error === 'unsupported' ? T('Trình duyệt này chưa hỗ trợ nhận giọng nói. Hãy thử Chrome hoặc app Lexkite.') : T('Không nghe rõ – thử lại ở nơi yên tĩnh hơn nhé.'))}</p><button class="btn cta" id="s30re" type="button">${esc(T('Làm lại'))}</button>`; $('#s30re', box).onclick = () => intro(box, pid, chal, id); return; }
+    if (!s) { box.innerHTML = `<p class="txt">${esc(failText(r))}</p><button class="btn cta" id="s30re" type="button">${esc(T('Làm lại'))}</button>`; $('#s30re', box).onclick = () => intro(box, pid, chal, id); return; }
     ev(chal ? 'cdone' : 'done');
     if (g.App && App.reward && g.Game) App.reward({ spoken: 1, xp: g.Game.xpFor('talk', { right: Math.min(10, Math.round(s.words / 10)) }), src: 'score30' }); // nói 30 s = một lượt nói thật: XP + chuỗi ngày (luật chung, chống cày)
     result(box, s, pid, chal, id);
   }
+
+  const failText = r => { const k = failKind(r); return k === 'unsupported' ? T('Trình duyệt này chưa hỗ trợ nhận giọng nói. Hãy thử Chrome hoặc app Lexkite.') : k === 'perm' ? T('Micro đang bị tắt cho Lexkite. Mở Cài đặt của máy (hoặc biểu tượng 🔒 trên thanh địa chỉ), bật Micro và Nhận dạng giọng nói, rồi bấm Làm lại.') : k === 'other' && g.UI && UI.recErrorText ? UI.recErrorText(r.error) : T('Không nghe rõ – thử lại ở nơi yên tĩnh hơn nhé.'); };
 
   function result(box, s, pid, chal, id) {
     let cmp = '';

@@ -24,5 +24,6 @@
 "Đã chép link thử thách – dán gửi bạn nhé":"Meydan okuma bağlantısı kopyalandı – arkadaşına yapıştırıp gönder",
 "Đọc to đoạn văn này trong 30 giây":"Bu metni 30 saniyede sesli oku",
 "Ước lượng CEFR – chỉ mang tính tham khảo":"CEFR tahmini – yalnızca bilgi amaçlı",
+"Micro đang bị tắt cho Lexkite. Mở Cài đặt của máy (hoặc biểu tượng 🔒 trên thanh địa chỉ), bật Micro và Nhận dạng giọng nói, rồi bấm Làm lại.":"Lexkite için mikrofon kapalı. Cihaz Ayarları’nı (veya adres çubuğundaki 🔒 simgesini) açın, Mikrofon ve Konuşma Tanıma’yı etkinleştirin, sonra Tekrar dene’ye dokunun.",
 });
 })(typeof self !== 'undefined' ? self : this);
