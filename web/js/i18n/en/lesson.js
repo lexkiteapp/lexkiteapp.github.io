@@ -98,5 +98,8 @@ D.en = Object.assign(D.en || {}, {
   "Tuần này bạn đã nhớ {n} từ mới": "This week you remembered {n} new words",
   "Bạn đã đạt mục tiêu hôm nay!": "You hit today's goal!",
   "Mục tiêu hôm nay: {a}/{b} lượt ôn": "Today's goal: {a}/{b} reviews",
+  "Mình vừa lên chặng {n} trên Lexkite, +{x} XP": "I just reached unit {n} on Lexkite, +{x} XP",
+  "{n} từ mới của chặng này đang chờ bạn.": "{n} new words in this unit are waiting for you.",
+  "Chặng mới đã sẵn sàng.": "Your next unit is ready.",
 });
 })(typeof self !== 'undefined' ? self : this);

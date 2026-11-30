@@ -31,6 +31,7 @@ const V2DATA = {
   'feedback-correct': ['web/js/lesson/ui.js'],
   'feedback-wrong': ['web/js/lesson/ui.js'],
   'lesson-complete': ['web/js/lesson/ui.js'],
+  'lsn-levelup': ['web/js/lesson/ui.js'],
   'lesson-question': ['web/js/lesson/ui.js'],
   library: ['web/js/ux1-lib.js'],
   me: ['web/js/ux1-me.js'],
