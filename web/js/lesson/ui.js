@@ -685,13 +685,13 @@
   function levelUp(xp, go) {
     const v = L.lvl, a = v.kinds[0] || t('Bài học'), b = v.kinds[1] || t('Ôn lỗi');
     const d = { close: `#/lesson${Q(L.demo)}`, chip: v.exam + (v.from ? ' · ' + v.from : ''), mile: v.a + ' → ' + v.b, from: t('Chặng học {n}', { n: v.a }), to: t('Chặng học {n}', { n: v.b }), xp: '+' + xp + ' XP', unit: v.name || t('Chặng học {n}', { n: v.b }),
-      desc: v.words ? t('{n} từ mới của chặng này đang chờ bạn.', { n: v.words }) : t('Chặng mới đã sẵn sàng.'), c1: a, c2: b };
+      desc: v.words ? t('Từ mới') + ': ' + v.words : '', c1: a, c2: b };
     if (L.teachers && L.teachers.carlos) { try { L.teachers.carlos.destroy(); } catch (e) { /* bỏ qua */ } } L.teachers = null;
     if (L.teacher) { try { L.teacher.destroy(); } catch (e) { /* bỏ qua */ } L.teacher = null; }
     const root = ST2.mount(view, 'lsn-levelup', d, null); root.id = 'lsn'; root.classList.add('lsn-v2', 'lsn-end', 'st-end', 'lsn-lvl');
     try { window.scrollTo(0, 0); } catch (e) { /* bỏ qua */ }
     const c = $('#lsnLvGo'); if (c) { c.onclick = go; c.focus({ preventScroll: true }); }
-    const sh = $('#lsnLvShare'); if (sh) sh.onclick = async () => { const text = t('Mình vừa lên chặng {n} trên Lexkite, +{x} XP', { n: v.b, x: xp }); try { if (navigator.share) await navigator.share({ title: 'Lexkite', text, url: location.origin + '/' }); else if (navigator.clipboard) { await navigator.clipboard.writeText(text); UI.toast(t('Đã sao chép')); } } catch (e) { /* người dùng hủy */ } };
+    const sh = $('#lsnLvShare'); if (sh) sh.onclick = async () => { const text = t('Chặng học {n}', { n: v.b }) + ' · +' + xp + ' XP · Lexkite'; try { if (navigator.share) await navigator.share({ title: 'Lexkite', text, url: location.origin + '/' }); else if (navigator.clipboard) { await navigator.clipboard.writeText(text); UI.toast(t('Đã sao chép')); } } catch (e) { /* người dùng hủy */ } };
   }
 
   function finishV2(s, xp, weak, cheer) {
