@@ -34,6 +34,38 @@ assert.equal(P.tier({ ...pc, probe: { v: 'old', at: Date.now(), off: true } }), 
   assert.deepEqual([0.5, 0.6, 0.9, 1.45, 2, 3, null].map(P.rtfBucket), ['r06', 'r06', 'r10', 'r15', 'r25', 'rhi', 'to'], 'rtfBucket');
   assert.equal(P.PROBE_TEXTS.length, 3, 'đo 3 câu');
 }
+{ // 30/11: WebGPU fp16 (đo thật Apple GPU RTF 0,22 vs wasm 1,45) – tier 'gpu' cho máy có adapter shader-f16; hỏng/chậm/tiếng lạ → chặn tạm rồi về wasm
+  const now = Date.now(), g = { ...pc, gpu: true }, slow = { v: P.VER, at: now, off: true, rtf: 1.45 };
+  assert.equal(P.tier(g), 'gpu', 'có WebGPU f16 → gpu');
+  assert.equal(P.tier({ ...pc, gpu: false }), 'wasm', 'không WebGPU → wasm như cũ');
+  assert.equal(P.tier({ ...g, probe: slow }), 'gpu', 'máy bị đo chậm bằng wasm vẫn thử GPU (gốc off_probe)');
+  assert.equal(P.offWhy({ ...g, probe: slow }), '', 'GPU được thử → không còn off_probe');
+  assert.equal(P.tier({ ...g, cores: 2 }), 'gpu', 'ít nhân không cản GPU');
+  assert.deepEqual([{ ...g, user: 'off' }, { ...g, ios: true }, { ...g, mem: 2 }].map(e => P.tier(e)), ['off', 'off', 'off'], 'người dùng tắt / iOS / RAM thấp vẫn off dù có GPU');
+  const bad = { v: P.VER, at: now, off: true, rtf: null, why: 'err' };
+  assert.equal(P.tier({ ...g, gprobe: bad }), 'wasm', 'GPU vừa lỗi → wasm');
+  assert.equal(P.tier({ ...g, gprobe: { ...bad, at: now - 4 * 864e5 } }), 'gpu', 'lỗi không rõ: sau 3 ngày thử lại GPU');
+  assert.equal(P.tier({ ...g, gprobe: { ...bad, rtf: 0.9, at: now - 6 * 864e5 } }), 'wasm', 'GPU chậm: nhớ 7 ngày');
+  assert.equal(P.tier({ ...g, gprobe: { ...bad, rtf: 0.9, at: now - 8 * 864e5 } }), 'gpu', 'GPU chậm: sau 7 ngày đo lại');
+  assert.equal(P.tier({ ...g, probe: slow, gprobe: bad }), 'off', 'GPU hỏng + wasm chậm → giọng máy (sinh nền vẫn chạy)');
+  assert.equal(P.tier({ ...g, gprobe: { ...bad, v: 'old' } }), 'gpu', 'đổi phiên bản mô hình → đo lại GPU');
+  assert.deepEqual([P.gpuRemote({}, 0), P.gpuRemote({ klg: '0' }, 0), P.gpuRemote({ klg_pct: '10' }, 9), P.gpuRemote({ klg_pct: '10' }, 10)], [true, false, true, false], 'công tắc GPU: mặc định bật, klg=0 tắt khẩn, canary klg_pct');
+  assert.equal(P.gpuRecord(0.22, false, now).off, false, 'RTF 0,22 sạch → dùng');
+  assert.equal(P.gpuRecord(0.7, false, now).off, true, 'RTF > 0,6 → không dùng (ngưỡng không đổi)');
+  assert.equal(P.gpuRecord(0.2, true, now).off, true, 'tiếng lạ → không dùng dù nhanh');
+  assert.equal(P.gpuRecord(null, false, now).off, true, 'lỗi nạp → không dùng');
+  assert.deepEqual([0.22, 0.6, 0.9, null].map(P.gpuBucket), ['g06', 'g06', 'g10', 'gto'], 'gpuBucket');
+  // tiếng sạch: đo thật 30/11 (fp16): 2,95 s/51 chữ, đỉnh 0,47, RMS 0,058
+  const wave = (sec, amp) => Float32Array.from({ length: Math.round(24000 * sec) }, (_, i) => amp * Math.sin(i / 7));
+  const T = P.PROBE_TEXTS[0];
+  assert.equal(P.pcmOk(wave(T.length / 17, 0.2), 24000, T), true, 'giọng bình thường: ok');
+  assert.equal(P.pcmOk(wave(T.length / 17, 0), 24000, T), false, 'câm → hỏng');
+  const nan = wave(T.length / 17, 0.2); nan[100] = NaN; assert.equal(P.pcmOk(nan, 24000, T), false, 'NaN → hỏng');
+  assert.equal(P.pcmOk(wave(T.length / 17, 3), 24000, T), false, 'nổ (đỉnh > 1,5) → hỏng');
+  assert.equal(P.pcmOk(wave(0.5, 0.2), 24000, T), false, 'quá ngắn so với số chữ → hỏng (cắt cụt)');
+  assert.equal(P.pcmOk(wave(T.length / 17 * 2, 0.2), 24000, T), false, 'quá dài so với số chữ → hỏng (lặp/nhiễu)');
+  assert.equal(P.pcmOk(new Float32Array(0), 24000, T), false, 'rỗng → hỏng');
+}
 assert.deepEqual([P.remote({}, 0), P.remote(null, 99), P.remote({ kl_pct: '' }, 50)], [true, true, true], 'không có cấu hình → BẬT (chủ 5/11: một giọng Kokoro, không để chữ động ra giọng máy)');
 assert.equal(P.remote({ kl: '0', kl_pct: 100 }, 0), false, 'kl=0 tắt khẩn thắng canary');
 assert.equal(P.remote({ kl: '1' }, 99), true, 'kl=1 bật hết');
@@ -109,7 +141,9 @@ assert.ok(/live \|\| hasAll\(parts, v\)/.test(kl) && /fromCache\(v, t\)\.then\(b
 assert.ok(/bgStop = true; bgKill\(\); bgQ\.length = 0; have\.clear\(\)/.test(kl), 'Xóa khỏi máy: dừng sinh nền + quên cache');
 // Đo khi tab hiện: tab ẩn trong lúc đo → bỏ kết quả (không ghi máy chậm); số đo phân bố RTF qua LKAudio.src('p', nhóm)
 assert.ok(/document\.addEventListener\('visibilitychange', onVis\)/.test(kl) && /if \(hid\) \{ kill\('hidden'\)/.test(kl), 'probe: tab ẩn → bỏ kết quả, đo lại sau');
-assert.ok(/P\.median\(rtfs\)/.test(kl) && /a\.src\('p', P\.rtfBucket\(r\)\)/.test(kl), 'probe: trung vị + đếm nhóm RTF');
+assert.ok(/P\.median\(rtfs\)/.test(kl) && /a\.src\('p', gpu \? P\.gpuBucket\(r\) : P\.rtfBucket\(r\)\)/.test(kl), 'probe: trung vị + đếm nhóm RTF');
+assert.ok(/device: dev/.test(kl) && /dtype: gpu \? 'fp16' : 'q8'/.test(fs.readFileSync('web/js/klocal-worker.js', 'utf8')), 'GPU: worker dùng fp16 trên WebGPU, q8 trên wasm (q8 WebGPU lỗi tiếng)');
+assert.ok(/gpuFall/.test(kl) && /start\('retry'\)/.test(kl), 'GPU hỏng → nhớ rồi thử wasm ngay');
 console.log('✓ klocal: chính sách cấp máy/mạng/bật từ xa, WAV, LRU, khóa mô hình, chuỗi dự phòng + đếm nguồn giọng, 🐢 từ file');
 
 // Add-on (22/11: ~2.550 lượt/tuần giọng máy 'off' không nhãn vì add-on không có Kokoro): klocal chạy worker trong khung ẩn
