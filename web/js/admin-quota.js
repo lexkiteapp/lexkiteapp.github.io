@@ -58,7 +58,7 @@
     const till = t => (t ? when(t) : Q('Vô thời hạn'));
     const hm = t => new Date(t).toISOString().slice(11, 16);
     function jobsView(jt) {
-      const ran = new Map(); for (const r of jt.runs) ran.set(r.job, [...(ran.get(r.job) || []), r]);
+      const ran = new Map(); for (const r of jt.runs || []) ran.set(r.job, [...(ran.get(r.job) || []), r]);
       const bud = Object.entries(jt.budget || {}).map(([w, u]) => `${w === 'b' ? Q('D1 nội bộ') : Q('D1 chính')}: ${num(u.reads)} ${Q('dòng đọc')} (${Math.round(u.ratio * 100)}%)`).join(' · ');
       const rows = jt.jobs.map(j => { const rs = ran.get(j.id) || [], last = rs[rs.length - 1];
         const st = !last ? '<span class="muted">—</span>' : last.status === 'ok' ? '✓ ' + hm(last.started) : last.status === 'running' ? '⏳ ' + hm(last.started) : last.status === 'skipped' ? '⏭ ' + esc(last.reason || '') : last.status === 'expired' ? '⌛ ' + hm(last.started) : '✗ ' + hm(last.started) + (last.reason ? ' ' + esc(last.reason) : '');
@@ -68,9 +68,10 @@
     }
     async function act(op, body) { try { await qapi(op, body); await load(); } catch (e) { LXDialog.alert(Q('Lỗi: {e}', { e: e.message })); } }
     async function load() {
-      box.innerHTML = `<p class="small muted">${Q('Đang tải…')}</p>`;
-      let jt = null; try { jt = await qapi('jobs'); } catch (e) { jt = null; }
+      box.innerHTML = `${window.AdminSk ? AdminSk() : `<p class="small muted">${Q('Đang tải…')}</p>`}`;
+      const jp = qapi('jobs').catch(() => null); // song song với 'state' (không nối đuôi nhau)
       let s; try { s = await qapi('state'); } catch (e) { box.innerHTML = `<p class="bad-t">✗ ${Q('Không tải được')}: ${esc(e.message)}</p>`; return; }
+      s = { providers: [], features: [], top: {}, blocks: [], flags: [], allow: [], audit: [], ...s }; const jt = await jp; // API trả thiếu trường → bảng rỗng, không sập
       const blockBtn = id => `<button class="btn sm ghost danger" data-block="${esc(id)}">${Q('Khóa')}</button>`;
       const prov = s.providers.map(p => `<div class="meter ${p.pct >= 80 ? 'crit' : p.pct >= 60 ? 'warn' : ''}"><div class="row between small"><b>${esc(p.p)} <span class="muted">(${esc(p.unit)})</span></b><span>${num(p.used)} / ${num(p.cap)} · <b>${p.pct}%</b></span></div><div class="bar"><i style="width:${Math.min(100, p.pct)}%"></i></div></div>`).join('');
       const mixL = (m, l) => !m || !m.total ? `${l}: ${Q('chưa có lượt')}` : `${l} (${num(m.total)}): Gemini ${Math.round(m.gemini / m.total * 100)}% · Groq ${Math.round(m.groq / m.total * 100)}% · Llama 8B ${Math.round(m.wai / m.total * 100)}% · ${Q('bận')} ${Math.round(m.busy / m.total * 100)}%`;
@@ -85,8 +86,8 @@
       box.innerHTML = `<div class="row between"><h3 class="sec-t">${Q('Hạn mức')} · ${esc(s.day)}</h3><button class="btn sm ghost" id="qRe">↻ ${Q('Làm mới')}</button></div>
         <div class="card"><h3>${Q('🗄️ D1 hôm nay')}</h3>${s.d1 ? `<p class="small" style="margin:.3rem 0"><b>${Q('Dòng đọc')}</b>: ${num(s.d1.reads)} / ${num(s.d1.limitReads)} (${Math.round(s.d1.reads / s.d1.limitReads * 100)}%) ${s.d1.source === 'own' ? '<span class="tiny muted">' + esc(Q('(chỉ phần Kho Drive – thêm CF_ANALYTICS_TOKEN + CF_ACCOUNT_ID để thấy cả tài khoản)')) + '</span>' : ''}</p>${s.d1.writes != null ? `<p class="small" style="margin:.3rem 0"><b>${Q('Dòng ghi')}</b>: ${num(s.d1.writes)} / ${num(s.d1.limitWrites)} (${Math.round(s.d1.writes / s.d1.limitWrites * 100)}%)</p>` : ''}<div class="track" style="height:8px"><div class="fill" style="width:${Math.min(100, Math.round(s.d1.ratio * 100))}%;${s.d1.alert ? 'background:var(--danger,#c0392b)' : ''}"></div></div><p class="tiny muted">${Q('Cảnh báo (thư + chuông) ở 60%; việc nền (Kho Drive, archive, verify) tự dừng khi ≥ 50% hạn mức đọc – người học không bị ảnh hưởng.')}${s.d1.block ? ' ⛔ ' + esc(Q('đang chặn việc nền')) : ''}</p>` : '<p class="tiny muted">—</p>'}</div>
         <div class="card" style="margin:1rem 0"><h3>${Q('📈 Xu hướng 30 ngày (gói Free)')}</h3><div id="qCap"><p class="small muted">${Q('Đang tải…')}</p></div></div>
-        <div class="card"><h3>${Q('⚡ Nhà cung cấp hôm nay')}</h3>${prov}${mixBox}<p class="tiny muted">${Q('Cầu dao ở {p}% trần: gần trần → bỏ nhà cung cấp đó (Gemini → Groq; không còn model đạt chất lượng → báo bận, máy khách tự xử lý; thư: lưu tin chưa gửi).', { p: Math.round(s.breaker * 100) })}</p></div>
-        <div class="card" style="margin-top:1rem"><h3>${Q('🗓️ Lịch việc nền')}</h3>${jt ? jobsView(jt) : NODATA}</div>
+        <div class="card"><h3>${Q('⚡ Nhà cung cấp hôm nay')}</h3>${prov}${mixBox}<p class="tiny muted">${Q('Cầu dao ở {p}% trần: gần trần → bỏ nhà cung cấp đó (Gemini → Groq; không còn model đạt chất lượng → báo bận, máy khách tự xử lý; thư: lưu tin chưa gửi).', { p: Math.round((s.breaker || 0) * 100) })}</p></div>
+        <div class="card" style="margin-top:1rem"><h3>${Q('🗓️ Lịch việc nền')}</h3>${jt && jt.jobs ? jobsView(jt) : NODATA}</div>
         <div class="card" style="margin-top:1rem"><h3>${Q('🔥 Dùng nhiều nhất hôm nay')}</h3><p class="tiny muted">${Q('Chỉ tính năng đếm ở D1 (ai, chat, handoff, contact). Đồng bộ/thống kê/ảnh đếm ở biên – xem mục gắn cờ.')}</p>${tops}</div>
         <div class="card" style="margin-top:1rem"><h3>${Q('🚫 Đang khóa')}</h3><div class="tools" style="margin:.5rem 0"><input id="qbT" placeholder="${esc(Q('id (u:/d:/i:), email hoặc IP'))}" style="min-width:16rem"><input id="qbM" type="number" min="0" value="60" title="${esc(Q('Số phút (0 = vô thời hạn)'))}" style="width:6rem"><input id="qbR" placeholder="${esc(Q('Lý do'))}"><button class="btn sm primary" id="qbAdd">${Q('Khóa')}</button></div><p class="tiny muted">${Q('Số phút (0 = vô thời hạn)')}</p>${blocks}</div>
         <div class="card" style="margin-top:1rem"><h3>${Q('🤖 Gắn cờ tự động (7 ngày)')}</h3>${flags}</div>
