@@ -138,7 +138,7 @@ const syncJs = () => window.AdminSync ? Promise.resolve() : new Promise(y => { c
     // thông báo sau khi Google trả về (?drive=…), rồi xóa khỏi địa chỉ
     let note = '';
     try { const q = new URLSearchParams(location.search).get('drive'); if (q) { note = S(BACK[q] || 'Kết nối lỗi – thử lại'); history.replaceState(null, '', location.pathname + '#drive'); } } catch (e) { /* bỏ qua */ }
-    box.innerHTML = `<div class="card"><p class="small muted">${S('Đang tải…')}</p></div>`;
+    box.innerHTML = `<div class="card">${window.AdminSk ? AdminSk() : `<p class="small muted">${S('Đang tải…')}</p>`}</div>`;
     const errTxt = e => (e && e.code === 'timeout' ? S('Máy chủ phản hồi quá lâu – thử lại sau ít phút') : S('Lỗi: {e}', { e: e.code || e.message }));
     let toastT = 0;
     const toast = (msg, undo) => {
@@ -159,7 +159,7 @@ const syncJs = () => window.AdminSync ? Promise.resolve() : new Promise(y => { c
       addEventListener('keydown', key); document.body.appendChild(m); m.close = close; return m;
     };
     let D = null;
-    dapi('list').then(d => { if (my !== gen) return; D = d; draw(); }).catch(e => { if (my !== gen) return; box.innerHTML = `<div class="card"><p class="small">${esc(e.code === 'timeout' ? S('Máy chủ phản hồi quá lâu – thử lại sau ít phút') : e.code === 'network' ? S('Mất kết nối mạng – kiểm tra mạng rồi thử lại') : errTxt(e))}</p><button type="button" class="btn sm" data-retry>${S('Thử lại')}</button></div>`; box.querySelector('[data-retry]').onclick = reload; });
+    dapi('list').then(d => { if (my !== gen) return; D = { drives: [], ...d }; draw(); }).catch(e => { if (my !== gen) return; box.innerHTML = `<div class="card"><p class="small">${esc(e.code === 'timeout' ? S('Máy chủ phản hồi quá lâu – thử lại sau ít phút') : e.code === 'network' ? S('Mất kết nối mạng – kiểm tra mạng rồi thử lại') : errTxt(e))}</p><button type="button" class="btn sm" data-retry>${S('Thử lại')}</button></div>`; box.querySelector('[data-retry]').onclick = reload; });
     syncJs().then(() => { if (my === gen && window.AdminSync) AdminSync.watch(['drive'], () => dapi('list').then(d => { if (my === gen && D) { D = d; draw(); } }), { box, S }); }); // admin khác nối/ngắt/sửa Drive → thấy ngay
 
     function draw() {

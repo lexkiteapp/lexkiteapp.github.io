@@ -20,7 +20,7 @@
     const bar = (pct, lab) => { const p = Math.max(0, Math.min(100, +pct || 0)), c = { crit: 'var(--bad, #d64545)', warn: 'var(--warn, #e9a23b)' }[quotaLv(p)] || 'var(--ok, #2a9d6f)';
       return `<div role="meter" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${p}" aria-label="${esc(lab)}" style="position:relative;height:8px;border-radius:4px;background:var(--line, #ddd);min-width:90px"><i style="position:absolute;left:0;top:0;bottom:0;width:${p}%;background:${c};border-radius:4px"></i><span aria-hidden="true" style="position:absolute;left:70%;top:-2px;bottom:-2px;border-left:1px dashed var(--warn, #e9a23b)"></span></div>`; };
     async function load() {
-      box.innerHTML = `<section class="card"><h2>💾 ${esc(S('Lưu trữ'))}</h2><p class="small muted">${esc(S('Đang tải…'))}</p></section>`;
+      box.innerHTML = `<section class="card"><h2>💾 ${esc(S('Lưu trữ'))}</h2>${window.AdminSk ? AdminSk() : `<p class="small muted">${esc(S('Đang tải…'))}</p>`}</section>`;
       let f;
       try { const r = await fetch('/data/storage-forecast.json', { cache: 'no-cache' }); if (!r.ok) throw new Error('HTTP ' + r.status); f = await r.json(); }
       catch (e) { box.innerHTML = `<section class="card"><h2>💾 ${esc(S('Lưu trữ'))}</h2><p class="bad-t small">${esc(S('Không tải được'))}: ${esc(e.message)}</p></section>`; return; }

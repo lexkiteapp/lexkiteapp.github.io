@@ -41,7 +41,7 @@
     view.innerHTML = `
       <div class="page-head"><div><h1>⚡ ${t('Phản xạ 60 giây')}</h1><p class="muted">${t('Nghe một câu ngắn rồi nhại lại ngay – luyện phản xạ nghe nói như người bản xứ.')}</p></div><div class="rx-timer" id="rxT">60</div></div>
       <div class="card rx-stage" id="rxStage" aria-live="polite"></div>
-      <div class="row center" style="gap:.6rem;margin-top:1rem"><button class="btn primary lg" id="rxGo">▶ ${t('Bắt đầu')}</button><button class="btn" id="rxNext" hidden>${t('Câu tiếp')} →</button></div>
+      <div class="row center" style="gap:.6rem;margin-top:1rem"><button class="btn primary lg" id="rxGo" data-lk-primary>▶ ${t('Bắt đầu')}</button><button class="btn" id="rxNext" data-lk-primary hidden>${t('Câu tiếp')} →</button></div>
       <p class="tiny muted center" style="margin-top:.8rem">${t('Mẹo: lưu câu trong video YouTube bằng add-on Lexkite (bấm vào từ trong phụ đề) để luyện đúng những gì bạn đang xem.')}</p>`;
     if (!items.length) { $('#rxStage').innerHTML = `<p class="muted center">${t('Chưa có câu để luyện – hãy lưu vài câu từ YouTube hoặc quay lại sau khi kho giọng đọc cập nhật.')}</p>`; $('#rxGo').hidden = true; return; }
     let i = 0, left = 60, tick = 0, score = 0, done = 0, audio = null, rec = null, ytTimer = 0, dead = false, miss = 0;
@@ -49,7 +49,7 @@
     const stopAll = () => { clearTimeout(ytTimer); if (audio) { audio.pause(); audio = null; } if (rec && rec.stop) try { rec.stop(); } catch (e) { /* bỏ qua */ } const f = $('#rxYT'); if (f) f.remove(); };
     const finish = () => {
       if (!alive()) return; stopAll(); clearInterval(tick);
-      $('#rxStage').innerHTML = `<div class="center"><div style="font-size:2.4rem">🏁</div><h2>${t('Hết giờ!')}</h2><p>${t('{n} câu · trung bình {p}%', { n: done, p: done ? Math.round(score / done) : 0 })}</p></div>`;
+      $('#rxStage').innerHTML = `<div class="center" data-lesson-done><div style="font-size:2.4rem">🏁</div><h2>${t('Hết giờ!')}</h2><p>${t('{n} câu · trung bình {p}%', { n: done, p: done ? Math.round(score / done) : 0 })}</p></div>`;
       $('#rxNext').hidden = true; $('#rxGo').hidden = false; $('#rxGo').textContent = '↻ ' + t('Chơi lại');
       if (done) App.reward({ spoken: done, xp: Game.xpFor('talk', { right: done }) });
     };
