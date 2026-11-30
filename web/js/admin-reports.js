@@ -154,7 +154,7 @@
         <div class="rp-pop" id="rpMP" hidden><button type="button" class="btn ghost sm" id="rpCsv">${T('Xuất CSV')}</button><button type="button" class="btn ghost sm" id="rpRe">${T('Tải lại')}</button>
           <label>${T('Thư báo quản trị')} <select id="rpMode"><option value="instant">${T('Ngay khi có')}</option><option value="digest">${T('Tóm tắt hằng ngày')}</option><option value="off">${T('Tắt')}</option></select></label>
           <fieldset><legend>${T('Mốc xử lý dự kiến (giờ)')}</legend><label>${T('Nghiêm trọng')} <input type="number" id="rpE1" min="1" max="2160"></label><label>${T('Lỗi thường')} <input type="number" id="rpE2" min="1" max="2160"></label><label>${T('Nội dung/dịch')} <input type="number" id="rpE3" min="1" max="2160"></label><button type="button" class="btn ghost sm" id="rpEs">${T('Lưu mốc')}</button></fieldset></div></div>
-      <div class="rp-split"><div class="rp-col"><div class="rp-lh"><label class="rp-ck"><input type="checkbox" id="rpAllC" aria-label="${T('Chọn tất cả')}"></label><span id="rpLhN"></span><span class="rp-lh-s" id="rpLhS"></span></div><div class="rp-list" id="rpList" aria-live="polite"><p class="muted small">${T('Đang tải…')}</p></div><div id="rpMore"></div><p class="rp-hint-keys small muted">${T('j k di chuyển · f đã sửa · t cảm ơn · ? phím tắt')}</p></div><div class="rp-pane" id="rpPane" hidden></div></div>
+      <div class="rp-split"><div class="rp-col"><div class="rp-lh"><label class="rp-ck"><input type="checkbox" id="rpAllC" aria-label="${T('Chọn tất cả')}"></label><span id="rpLhN"></span><span class="rp-lh-s" id="rpLhS"></span></div><div class="rp-list" id="rpList" aria-live="polite">${window.AdminSk ? AdminSk(2) : `<p class="muted small">${T('Đang tải…')}</p>`}</div><div id="rpMore"></div><p class="rp-hint-keys small muted">${T('j k di chuyển · f đã sửa · t cảm ơn · ? phím tắt')}</p></div><div class="rp-pane" id="rpPane" hidden></div></div>
       <div id="rpBulk"></div></div>`;
     const $ = s => main.querySelector(s), root = $('.rp-wrap');
     const pops = [['#rpFB', '#rpFP'], ['#rpMB', '#rpMP']];
@@ -230,7 +230,7 @@
       const anyF = filterN() || F.q;
       $('#rpList').innerHTML = rows.length ? rows.map(rowHtml).join('') : `<div class="rp-empty"><p class="muted small">${T('Không có báo lỗi nào khớp bộ lọc.')}</p>${anyF ? `<button type="button" class="btn ghost sm" id="rpEmptyClr">${T('Xóa bộ lọc')}</button>` : ''}</div>`;
       const ec = $('#rpEmptyClr'); if (ec) ec.onclick = clearFilters;
-      const total = data ? data.total : rows.length;
+      const total = (data && data.total) || rows.length;
       $('#rpMore').innerHTML = rows.length < total ? `<button class="btn ghost sm" id="rpMoreB">${T('Xem thêm')} (${num(rows.length)}/${num(total)})</button>` : `<p class="small muted">${T('{n} báo lỗi', { n: num(total) })}</p>`;
       const mb = $('#rpMoreB'); if (mb) mb.onclick = () => { F.offset = rows.length; load(true); };
       $('#rpList').querySelectorAll('[data-sel]').forEach(c => { c.onchange = () => { c.checked ? sel.add(c.dataset.sel) : sel.delete(c.dataset.sel); c.closest('.rp-row').classList.toggle('sel', c.checked); bulk(); }; });
@@ -252,7 +252,7 @@
       const n = ++loadN;
       try {
         const j = await api('list', { ...F, status: F.spam ? '' : F.status, limit: keep ? Math.max(50, Math.min(200, rows.length || 50)) : 50 }); if (n !== loadN || !root.isConnected) return;
-        data = j; rows = more && !keep ? rows.concat(j.rows) : j.rows; chips();
+        data = j; rows = more && !keep ? rows.concat(j.rows || []) : (j.rows || []); chips();
         const at = curId ? rows.findIndex(r => r.tid === curId) : -1; cur = at >= 0 ? at : rows.length ? Math.min(Math.max(cur, 0), rows.length - 1) : -1; const prev = curId; curId = rows[cur] ? rows[cur].tid : '';
         paint(); if (holdPane) holdPane = false; else if (curId && curId !== prev) focusPane(); else if (!curId && dr && wide()) closeDr();
       } catch (e) { if (root.isConnected) $('#rpList').innerHTML = `<p class="small bad-t">${esc(T('Lỗi: {e}', { e: e.message }))}</p>`; }
@@ -394,7 +394,7 @@
   // ---------- Thẻ chất lượng ----------
   async function card(el, L, o) {
     style(); lang = o.lang || lang; const esc = o.esc, num = o.num || (n => n);
-    el.className = 'card rp-card'; el.innerHTML = `<p class="muted small">${T('Đang tải…')}</p>`;
+    el.className = 'card rp-card'; el.innerHTML = `${window.AdminSk ? AdminSk() : `<p class="muted small">${T('Đang tải…')}</p>`}`;
     let s; try { s = await api('stats'); } catch (e) { el.remove(); return; }
     const h = s.medianFixH, fix = h == null ? T('chưa có') : h < 48 ? T('{h} giờ', { h }) : T('{d} ngày', { d: Math.round(h / 24 * 10) / 10 });
     const m7 = Math.max(1, ...s.days7.map(d => d.n)), mA = Math.max(1, ...s.byArea.map(a => a.n)), mC = Math.max(1, ...(s.byCountry || []).map(a => a.n));
