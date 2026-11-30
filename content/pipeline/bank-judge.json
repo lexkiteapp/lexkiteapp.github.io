@@ -1,0 +1,754 @@
+{
+ "sampled": 1542,
+ "judged": 1542,
+ "pass": 1455,
+ "low": [
+  {
+   "k": "CAMBRIDGE#75",
+   "sa": 2,
+   "sb": 5,
+   "id": 19,
+   "q": "",
+   "why": "question text missing, item incomplete | Valid A2 Cambridge gap-fill item based on text cue."
+  },
+  {
+   "k": "READTESTS#69",
+   "sa": 3,
+   "sb": 3,
+   "id": 39,
+   "q": "According to paragraph C, why did bedtimes move later?",
+   "why": "Explanation points to wrong option (says B) while key is A | The explanation concludes with '→ B' even though option A is the correct answer key (key 0)."
+  },
+  {
+   "k": "READTESTS#71",
+   "sa": 5,
+   "sb": 3,
+   "id": 19,
+   "q": "According to paragraph B, urchin barrens develop when",
+   "why": "All options clear, only one correct and matches key | The explanation incorrectly maps key 3 (which is option D) to letter C in the explanation text ('→ C (“become fewer” = “decline”)'). Key 3 corresponds to option D."
+  },
+  {
+   "k": "GRAMMAR#984",
+   "sa": 5,
+   "sb": 3,
+   "id": "",
+   "q": "Hoàn thành bằng đảo ngữ: \"Into the hall ___.\"",
+   "why": "All criteria met; only one correct option and explanation accurate | The explanation contradicts itself by stating 'câu 4 sai cấu trúc' even though option 4 (index 3) is the intended correct answer."
+  },
+  {
+   "k": "GRAMMAR#340",
+   "sa": 3,
+   "sb": 5,
+   "id": "",
+   "q": "Everyone in these villages ___ access to clean water.",
+   "why": "Explanation contains incorrect grammatical claim about ‘need’"
+  },
+  {
+   "k": "TOEIC.listening#110",
+   "sa": 2,
+   "sb": 5,
+   "id": 11,
+   "q": "Mark your answer.",
+   "why": "Options list incomplete (only letters) does not match answer texts; key cannot be verified | Standard TOEIC Part 2 question; distractor analysis and key are fully accurate."
+  },
+  {
+   "k": "TOEIC.listening#604",
+   "sa": 2,
+   "sb": 4,
+   "id": 5,
+   "q": "",
+   "why": "Question text is missing, making the item invalid | Correct answer and detailed explanation. The question field is empty, which is a minor formatting issue for a standalone item, but the content is accurate."
+  },
+  {
+   "k": "GRAMMAR#1283",
+   "sa": 3,
+   "sb": 5,
+   "id": "",
+   "q": "The match was postponed ___ the heavy snow.",
+   "why": "Both “due to” and “despite” can correctly fill the gap | Grammatically correct, clear distractors, and accurate explanation."
+  },
+  {
+   "k": "TOEIC.listening#708",
+   "sa": 3,
+   "sb": 5,
+   "id": 9,
+   "q": "Mark your answer.",
+   "why": "Prompt “Mark your answer” is vague and does not state the actual question | Correct identification of the answer to a 'Who' question; distractors are clearly incorrect based on the question type and content."
+  },
+  {
+   "k": "READTESTS#74",
+   "sa": 5,
+   "sb": 3,
+   "id": 32,
+   "q": "What is the writer’s main purpose in paragraph B?",
+   "why": "correct purpose identified, explanation precise | Explanation contains a typo ('Đọan' instead of 'Đoạn') and a confusing reference to 'A' at the end which contradicts the key index 1 (Option B)."
+  },
+  {
+   "k": "TOEIC.listening#375",
+   "sa": 5,
+   "sb": 3,
+   "id": 76,
+   "q": "Why does the speaker say, \"The station is just across the street\"?",
+   "why": "correct key, plausible distractors, explanation matches context | The provided context is insufficient to verify the answer. The transcript snippet only shows the cue sentence, but the explanation relies on a preceding sentence ('Visitor parking there is very limited') that is not present in the con"
+  },
+  {
+   "k": "TOEIC.listening#561",
+   "sa": 5,
+   "sb": 3,
+   "id": 62,
+   "q": "Where does the conversation most likely take place?",
+   "why": "Correct answer, clear distractors, accurate explanation | The context provided is extremely sparse ('cue: I'm the tailor here'). While the explanation mentions details about sleeves and buttons, these are not present in the provided context field. A reviewer cannot verify the answer key against the "
+  },
+  {
+   "k": "READTESTS#63",
+   "sa": 3,
+   "sb": 2,
+   "id": 40,
+   "q": "According to paragraph G, what was one lasting effect of the natural ice trade?",
+   "why": "Explanation points to wrong option (says C) while key is A | The explanation contains a factual error: it states the correct answer is 'C' (→ C), but the key is 0 (Option A). Option A is the correct answer based on the context, but the explanation contradicts the key."
+  },
+  {
+   "k": "TOEIC.listening#102",
+   "sa": 3,
+   "sb": 5,
+   "id": 3,
+   "q": "",
+   "why": "Missing question stem makes item incomplete | Key matches the transcript cue. Explanation describes the visual scene accurately relative to the options."
+  },
+  {
+   "k": "CAMBRIDGE#14",
+   "sa": 2,
+   "sb": 3,
+   "id": 22,
+   "q": "",
+   "why": "Missing question text and options barely relate to the passage; item is poorly constructed. | The question field is empty (\"q\":\"\"), which is a structural error. The content itself is correct, but an empty question makes the item unusable as is."
+  },
+  {
+   "k": "CAMBRIDGE#266",
+   "sa": 3,
+   "sb": 3,
+   "id": 8,
+   "q": "",
+   "why": "Question text is missing, making the item unclear despite plausible options. | The question field is empty, which is a significant formatting error for a test item. While the answer key (fall) and explanation are correct for the cloze context, the missing question text makes the item incomplete and "
+  },
+  {
+   "k": "TOEIC.listening#209",
+   "sa": 1,
+   "sb": 5,
+   "id": 10,
+   "q": "Mark your answer.",
+   "why": "Question and options are nonsensical; lacks proper stem and answer content. | The item correctly identifies the answer to a 'Why' question. The explanation accurately distinguishes the correct reason from the incorrect responses (Yes/No and irrelevant fact)."
+  },
+  {
+   "k": "GRAMMAR#456",
+   "sa": 3,
+   "sb": 5,
+   "id": "",
+   "q": "Câu nào đúng?",
+   "why": "Question is in Vietnamese, not English, which is inappropriate for an English test item. | The grammar rule (double genitive) is correctly applied. The options are standard distractors for this specific structure, and the explanation is clear and accurate."
+  },
+  {
+   "k": "GRAMMAR#220",
+   "sa": 5,
+   "sb": 3,
+   "id": "",
+   "q": "___ you need any help, please contact the reception.",
+   "why": "Only one correct inversion, explanation precise | The CEFR level is incorrectly labeled as A2; 'Should you need...' is a formal inversion structure typically taught at B2/C1 level, not A2."
+  },
+  {
+   "k": "CAMBRIDGE#80",
+   "sa": 3,
+   "sb": 5,
+   "id": 24,
+   "q": "",
+   "why": "Question text is missing, making the item incomplete despite correct answer. | Correct answer is 'before' as per the context. Distractors are plausible but incorrect. Explanation is accurate."
+  },
+  {
+   "k": "CAMBRIDGE#204",
+   "sa": 3,
+   "sb": 3,
+   "id": 4,
+   "q": "",
+   "why": "Missing question text makes item incomplete | The question field is empty, making the item incomplete and untestable."
+  },
+  {
+   "k": "CAMBRIDGE#98",
+   "sa": 5,
+   "sb": 3,
+   "id": 3,
+   "q": "What does Leo want Jo to do?",
+   "why": "Only one defensible answer, key matches, explanation correct, suitable B1 | The context provided is only a cue phrase ('Could you tell Coach'), which is insufficient to definitively rule out other options without the full dialogue. The question relies on unseen context."
+  },
+  {
+   "k": "CAMBRIDGE#106",
+   "sa": 3,
+   "sb": 3,
+   "id": 21,
+   "q": "",
+   "why": "Missing question stem; otherwise options and key are fine | The question field is empty, making the item incomplete and unusable as a standalone test question."
+  },
+  {
+   "k": "CAMBRIDGE#231",
+   "sa": 2,
+   "sb": 5,
+   "id": 2,
+   "q": "",
+   "why": "Question prompt missing; item incomplete despite correct key | Correct phrasal verb identification. 'Take over' fits the context of nature assuming control. Other options do not form idiomatic phrasal verbs with 'over' in this sense. Explanation is concise and correct."
+  },
+  {
+   "k": "READTESTS#19",
+   "sa": 2,
+   "sb": 5,
+   "id": 27,
+   "q": "What is the writer's view of the term 'sleeping' in paragraph A?",
+   "why": "Explanation contradicts key; answer justification is wrong | The inference is logically sound based on the context cue, and the explanation correctly distinguishes the author's view from the distractors."
+  },
+  {
+   "k": "CAMBRIDGE#207",
+   "sa": 3,
+   "sb": 5,
+   "id": 7,
+   "q": "",
+   "why": "Question field empty; otherwise answer works but item incomplete | Standard Cambridge Use of English B2 collocations task item (worth the effort). Clear, natural, and accurate."
+  },
+  {
+   "k": "TOEIC.listening#903",
+   "sa": 2,
+   "sb": 5,
+   "id": 4,
+   "q": "",
+   "why": "Missing question text makes item incomplete despite correct key | Standard Part 1 photo description item with solid distractors and clear explanation."
+  },
+  {
+   "k": "READTESTS#50",
+   "sa": 5,
+   "sb": 3,
+   "id": 28,
+   "q": "According to paragraph B, most adults can walk and talk at the same time because",
+   "why": "explanation aligns with passage | Explanation contains a typo referencing option A ('→ A') instead of the correct answer C (key index 2)."
+  },
+  {
+   "k": "CAMBRIDGE#369",
+   "sa": 5,
+   "sb": 2,
+   "id": 17,
+   "q": "What does she say about disagreements among the team?",
+   "why": "Clear single correct answer, good distractors, accurate explanation | The provided context ('It was always something absurdly small') is insufficient to verify the specific details in the explanation (humming, milk) or the distractors (outside advisers, staff selection). Without the full transcript,"
+  },
+  {
+   "k": "CAMBRIDGE#143",
+   "sa": 2,
+   "sb": 4,
+   "id": 23,
+   "q": "",
+   "why": "Missing question text | Correct answer and explanation, but the question field is empty (should be 'Choose the correct word to complete the sentence: Customers often (23) in a line...')."
+  },
+  {
+   "k": "READTESTS#23",
+   "sa": 3,
+   "sb": 5,
+   "id": 11,
+   "q": "What was McLean's key idea, according to paragraph C?",
+   "why": "Explanation points to wrong option | Correct answer, clear distinction between detail and main idea, and accurate explanation."
+  },
+  {
+   "k": "CAMBRIDGE#354",
+   "sa": 2,
+   "sb": 5,
+   "id": 7,
+   "q": "",
+   "why": "Question text missing, making item incomplete despite correct key and explanation. | Correct answer key. The idiom 'would not have missed it for the world' means one would not have given it up, implying they are glad they did it. 'Missed' is the correct word to complete the idiom. The explanation co"
+  },
+  {
+   "k": "GRAMMAR#649",
+   "sa": 5,
+   "sb": 2,
+   "id": "",
+   "q": "Câu nào đúng?",
+   "why": "All options clear, only one correct and key matches; explanation accurate. | The key answer 'How much are these oranges?' is grammatically incorrect for countable nouns; it should be 'How many are these oranges?' or 'How much do these oranges cost?'. The item teaches a wrong rule."
+  },
+  {
+   "k": "TOEIC.listening#2",
+   "sa": 2,
+   "sb": 5,
+   "id": 3,
+   "q": "",
+   "why": "Question prompt is missing (empty string), making the item unusable despite correct answer. | Standard TOEIC listening item; explanation correctly identifies the visual cue and eliminates distractors."
+  },
+  {
+   "k": "TOEIC.listening#704",
+   "sa": 3,
+   "sb": 5,
+   "id": 5,
+   "q": "",
+   "why": "Question text missing, making item incomplete | Correct answer key. The explanation accurately describes the visual evidence (tools on workbench) and rules out other options based on the image description."
+  },
+  {
+   "k": "CAMBRIDGE#269",
+   "sa": 5,
+   "sb": 3,
+   "id": 33,
+   "q": "Why does the writer mention Kai in the third paragraph?",
+   "why": "All options clear, only C correct, explanation accurate | The context provided is a single sentence fragment ('cue: politely showed me exactly where I had gone wrong') which does not contain the name 'Kai' or the 'third paragraph' structure. The question asks about specific content (Kai, paragraph 3"
+  },
+  {
+   "k": "CAMBRIDGE#77",
+   "sa": 3,
+   "sb": 5,
+   "id": 21,
+   "q": "",
+   "why": "Missing question text makes item incomplete despite correct answer | Correct collocation check. 'Give energy' is the standard phrase; 'make energy' is incorrect. The explanation is accurate and the level is appropriate."
+  },
+  {
+   "k": "CAMBRIDGE#357",
+   "sa": 3,
+   "sb": 3,
+   "id": 32,
+   "q": "What does the second paragraph suggest distinguishes a skilled waller?",
+   "why": "Explanation contradicts key; does not correctly justify why B is correct | The context provided is extremely sparse ('cue: the hand goes to the stone that will fit'), making it impossible to verify the distractors or the full logic of the explanation (e.g., why 'principles' is wrong). The item relie"
+  },
+  {
+   "k": "GRAMMAR#393",
+   "sa": 2,
+   "sb": 5,
+   "id": "",
+   "q": "Phần nào sai? The government (A) has introduced a new tax, (B) it (C) aims (D) t",
+   "why": "Key points to wrong part of sentence; no option actually identifies the comma‑splice error | Correctly identifies the comma splice error. The explanation clearly explains the need for a relative pronoun."
+  },
+  {
+   "k": "TOEIC.listening#939",
+   "sa": 5,
+   "sb": 3,
+   "id": 40,
+   "q": "What will the woman do this afternoon?",
+   "why": "Accurate answer and explanation, plausible distractors | The context is just a cue phrase, not a full transcript. While the answer is likely correct based on the cue, the item cannot be fully validated without the surrounding dialogue to ensure no other option is also defensible or that the cue isn'"
+  },
+  {
+   "k": "LISTENING#149",
+   "sa": 5,
+   "sb": 2,
+   "id": 15,
+   "q": "Children can",
+   "why": "Clear single correct answer, plausible distractors, accurate explanation | The provided context only mentions a 'free trail sheet'. It does not contain information about costumes or craft workshops, making the explanation's claim that they require booking or are seasonal unsupported by the text. The"
+  },
+  {
+   "k": "CAMBRIDGE#178",
+   "sa": 3,
+   "sb": 5,
+   "id": 23,
+   "q": "",
+   "why": "Missing question prompt makes item incomplete despite correct answer | Correct grammar point (so...that); explanation is accurate and concise."
+  },
+  {
+   "k": "CAMBRIDGE#108",
+   "sa": 3,
+   "sb": 5,
+   "id": 23,
+   "q": "",
+   "why": "Question text missing, despite otherwise correct options | Correct grammar choice ('less' for uncountable 'tiredness' implied by adjective) and clear explanation."
+  },
+  {
+   "k": "TOEFL.listening#180",
+   "sa": 5,
+   "sb": 3,
+   "id": 21,
+   "q": "What is the talk mainly about?",
+   "why": "Only option 3 matches the main idea of colour change; key correct. | The context provided is extremely minimal ('cue: change its color'), making it impossible to verify if the other options are definitively wrong or if the main idea is truly about appearance vs. nervous system development. Without t"
+  },
+  {
+   "k": "CAMBRIDGE#323",
+   "sa": 2,
+   "sb": 5,
+   "id": 6,
+   "q": "",
+   "why": "Question text is missing, making the item unusable despite a plausible answer. | Correct collocation 'deplete fish stocks'. The context supports this usage. Explanation correctly identifies the collocation."
+  },
+  {
+   "k": "TOEIC.listening#974",
+   "sa": 5,
+   "sb": 3,
+   "id": 75,
+   "q": "What does the speaker suggest?",
+   "why": "clear single correct answer, good distractors, accurate explanation | The context provided is only a single cue sentence ('We can offer a roasted duck instead'). Without the surrounding transcript, it is impossible to verify if the speaker is actually *suggesting* this as a solution to a problem or "
+  },
+  {
+   "k": "CAMBRIDGE#316",
+   "sa": 5,
+   "sb": 3,
+   "id": 19,
+   "q": "What does Priya find hardest about running her workshop?",
+   "why": "key aligns with transcript, explanation specific | Similar to the first item, the context provided is only a fragment ('cue: the business side'). While the explanation mentions 'not answering emails for a month', this detail is not present in the provided context field. If the full transcript is not"
+  },
+  {
+   "k": "READTESTS#51",
+   "sa": 5,
+   "sb": 3,
+   "id": 29,
+   "q": "What did the laboratory experiments described in paragraph C show?",
+   "why": "Only one right answer, explanation precise | The explanation contains a factual error regarding the option letters. It states 'D không được nhắc đến' (D is not mentioned), but Option D is 'Responding to letters was always slower...', which is a specific claim that is likely false based on the text ("
+  },
+  {
+   "k": "READTESTS#27",
+   "sa": 5,
+   "sb": 3,
+   "id": 33,
+   "q": "In paragraph D, the writer is mainly concerned that nudges",
+   "why": "Only B fits the passage; others are clearly wrong | The explanation ends with '→ A' but the correct answer is Option B (key 1). This is a direct contradiction and a wrong answer key in the explanation."
+  },
+  {
+   "k": "LISTENING#81",
+   "sa": 5,
+   "sb": 3,
+   "id": 15,
+   "q": "What is the rule about photography?",
+   "why": "Correct answer, clear distractors, accurate explanation | The context provided ('switch off the flash') does not explicitly state that photographs are allowed; it only gives a condition. Without the preceding sentence confirming permission, the inference that 'Photographs may be taken' is not strict"
+  },
+  {
+   "k": "CAMBRIDGE#32",
+   "sa": 5,
+   "sb": 3,
+   "id": 1,
+   "q": "What does the notice say?",
+   "why": "Answer reflects notice, distractors clearly incorrect | The context provided only shows the weekend hours ('Saturday and Sunday: 8 a.m. to 4 p.m.'). It does not show the weekday hours. Therefore, the explanation's claim that 'On weekdays the gym closes at 9 p.m.' is not supported by the visible cont"
+  },
+  {
+   "k": "GRAMMAR#1094",
+   "sa": 5,
+   "sb": 3,
+   "id": "",
+   "q": "He ___ talk for hours if you let him.",
+   "why": "“will” is the appropriate modal for the conditional, other options unsuitable, explanation correct | The CEFR level is incorrectly labeled as C2. This is a basic use of 'will' for characteristic behavior, typically A2/B1. The grammar and answer are correct, but the level tag is wrong."
+  },
+  {
+   "k": "GRAMMAR#548",
+   "sa": 2,
+   "sb": 5,
+   "id": "",
+   "q": "We had ___ terrible weather that the game was canceled.",
+   "why": "Two plausible answers (such/so) and explanation is incorrect | Correct grammar rule application; 'such' is the only valid option for uncountable 'weather'."
+  },
+  {
+   "k": "TOEIC.listening#605",
+   "sa": 3,
+   "sb": 5,
+   "id": 6,
+   "q": "",
+   "why": "Missing question text | Correct answer for the described image; explanation correctly identifies why other options are wrong."
+  },
+  {
+   "k": "TOEFL.reading#119",
+   "sa": 2,
+   "sb": 5,
+   "id": 40,
+   "q": "What is the main purpose of paragraph 6?",
+   "why": "Paragraph 6 not present in context, making the answer ambiguous | Correctly identifies the rhetorical purpose of the final paragraph (broader importance/turning point). Distractors are plausible but clearly wrong based on the text."
+  },
+  {
+   "k": "CAMBRIDGE#144",
+   "sa": 2,
+   "sb": 3,
+   "id": 24,
+   "q": "",
+   "why": "Missing question text makes item unusable despite correct answer. | The question field is empty (\"q\":\"\"), which is a critical error for a test item. The key (1: 'work') is correct for the context 'a lot of hard work', and the explanation is correct. However, the missing question text makes the item "
+  },
+  {
+   "k": "READTESTS#35",
+   "sa": 3,
+   "sb": 5,
+   "id": 22,
+   "q": "What does the writer say about identifying particles by eye under a microscope?",
+   "why": "Explanation misidentifies the correct option (says A instead of C) | Correct answer matches the text; explanation accurately cites the evidence and refutes the other options."
+  },
+  {
+   "k": "TOEIC.listening#157",
+   "sa": 5,
+   "sb": 2,
+   "id": 58,
+   "q": "What does the man say about the card reader?",
+   "why": "Correct answer, clear distractors, explanation matches | The context provided ('The first six months are free') is insufficient to determine the answer. It does not specify what is free (the card reader, the service, or something else), nor does it mention the other options (store, online, account)."
+  },
+  {
+   "k": "LISTENING#102",
+   "sa": 5,
+   "sb": 2,
+   "id": 22,
+   "q": "What is the main difficulty the students have faced?",
+   "why": "Answer matches cue, distractors reasonable | The context provided is extremely sparse ('cue: Finding out what music was actually played.'). It does not contain enough information to determine the 'main difficulty' or to rule out the other options (getting a copy of the film, finding a theme). The ex"
+  },
+  {
+   "k": "READTESTS#30",
+   "sa": 2,
+   "sb": 3,
+   "id": 20,
+   "q": "What did each organisation in the Northbridge trial agree to do?",
+   "why": "Key wrong and explanation contradictory; correct answer should be option A but key points elsewhere | The explanation contains a factual error regarding the distractors. It states 'A sai vì lương được giữ nguyên' (A is wrong because salary is maintained), but Option A ('cut working time without lowe"
+  },
+  {
+   "k": "LISTENING#13",
+   "sa": 5,
+   "sb": 3,
+   "id": 12,
+   "q": "How many volunteers usually attend each clean-up?",
+   "why": "perfect | The context provided is only a fragment ('cue: ...'), making it impossible to verify the distractors (40, 300) or the specific details in the explanation (first year, mailing list). Without the full transcript, the item cannot be validated as having exactly one defensible answer based on t"
+  },
+  {
+   "k": "TOEIC.listening#985",
+   "sa": 5,
+   "sb": 3,
+   "id": 86,
+   "q": "What has happened in the Eastgate district?",
+   "why": "perfect | Similar to LISTENING#13, the context is a fragment. While the key answer matches the cue, the explanation claims the other options (power line, bridge, plant) are not mentioned. Without the full transcript, we cannot confirm if these were mentioned as false options or simply absent. The it"
+  },
+  {
+   "k": "CAMBRIDGE#289",
+   "sa": 1,
+   "sb": 3,
+   "id": 2,
+   "q": "",
+   "why": "No correct answer; key ‘managing’ does not fit the infinitive construction | The question field is empty, making the item incomplete and untestable as presented."
+  },
+  {
+   "k": "LISTENING#30",
+   "sa": 5,
+   "sb": 3,
+   "id": 15,
+   "q": "Who will run the café?",
+   "why": "Clear single correct answer, distractors plausible | The context field only contains a cue phrase, not the full transcript needed to verify the distractors or the correct answer."
+  },
+  {
+   "k": "TOEIC.listening#801",
+   "sa": 5,
+   "sb": 3,
+   "id": 2,
+   "q": "",
+   "why": "Correct answer, well‑explained distractors | The question field is empty, and the context is just the audio script, not the visual description required for a 'Look at the photograph' question."
+  },
+  {
+   "k": "GRAMMAR#836",
+   "sa": 5,
+   "sb": 3,
+   "id": "",
+   "q": "Men ___ to take more risks than women when driving, according to the study.",
+   "why": "Correct grammar, only one defensible option | The CEFR level is incorrectly labeled as C1; 'tend to' is a basic structure typically taught at A2/B1 level, not C1."
+  },
+  {
+   "k": "TOEIC.listening#200",
+   "sa": 2,
+   "sb": 5,
+   "id": 1,
+   "q": "",
+   "why": "Question text is missing, making the item unusable | Although the question field is empty, the context provides the full item text. The explanation correctly identifies the visual evidence for the correct answer and refutes the distractors."
+  },
+  {
+   "k": "TOEIC.listening#5",
+   "sa": 2,
+   "sb": 5,
+   "id": 6,
+   "q": "",
+   "why": "Question text is missing, making item incomplete | Standard TOEIC Part 1 format; explanation correctly identifies the visual cue and distractors."
+  },
+  {
+   "k": "TOEIC.listening#802",
+   "sa": 2,
+   "sb": 4,
+   "id": 3,
+   "q": "",
+   "why": "Missing question text makes item incomplete | Standard TOEIC Part 1 item. The explanation describes the image accurately relative to the options. No errors found."
+  },
+  {
+   "k": "GRAMMAR#1081",
+   "sa": 5,
+   "sb": 3,
+   "id": "",
+   "q": "The mine was closed; ___ the sharp rise in unemployment.",
+   "why": "correct | The explanation is too vague ('Các lựa chọn khác sai cấu trúc' - Other options have wrong structure) and does not explain *why* 'hence' is correct or why the others are wrong. 'Therefore it was' is grammatically awkward but 'so that' is clearly wrong for a result clause without a main verb"
+  },
+  {
+   "k": "CAMBRIDGE#333",
+   "sa": 5,
+   "sb": 3,
+   "id": 38,
+   "q": "How does writer B's attitude to the reported benefits differ from that of writer",
+   "why": "All options clear, key correct, explanation accurate | The context provided is only a single cue sentence ('I doubt that satisfaction is productivity'), which is insufficient to verify the specific details in the explanation (e.g., 'A cites output holding steady...'). Without the full passage, the c"
+  },
+  {
+   "k": "LISTENING#74",
+   "sa": 3,
+   "sb": 5,
+   "id": 22,
+   "q": "How often did most pairs meet?",
+   "why": "Explanation does not justify the correct option | The question asks about the frequency of meetings. The context cue states 'Most met every two weeks'. Option B is 'every two weeks'. The key is correct. The explanation is consistent with the cue."
+  },
+  {
+   "k": "TOEIC.listening#127",
+   "sa": 2,
+   "sb": 5,
+   "id": 28,
+   "q": "Mark your answer.",
+   "why": "Options are just letters, not answer texts; not a proper MCQ | Correct answer; explanation correctly identifies why distractors are wrong (Where vs Who, Yes/No vs Wh-)."
+  },
+  {
+   "k": "LISTENING#172",
+   "sa": 3,
+   "sb": 5,
+   "id": 21,
+   "q": "What did Daniel find most surprising in his reading?",
+   "why": "Explanation contradicts the answer | The cue 'It was definitely the recycling figure for me' directly supports option B ('how little clothing is recycled...'). The explanation correctly notes that the other option (throwing clothes away) was surprising to Leah, not Daniel, which is a standard listen"
+  },
+  {
+   "k": "TOEIC.listening#504",
+   "sa": 2,
+   "sb": 5,
+   "id": 5,
+   "q": "",
+   "why": "Question text missing | This is a standard TOEIC Part 1 item. The cue confirms the correct answer (B). The explanation correctly analyzes why the other options are wrong based on the visual description implied by the cue (containers in a row vs. scientist, garden, or sink). The English is natural an"
+  },
+  {
+   "k": "GRAMMAR#993",
+   "sa": 5,
+   "sb": 2,
+   "id": "",
+   "q": "Phần nào sai? \"Particularly worrying (A) are (B) the lack (C) of funds (D).\"",
+   "why": "Correct answer, clear distractors, accurate explanation | The sentence is grammatically correct as written. 'The lack' is singular, but the adjective 'worrying' is predicative and does not require number agreement with the subject in this inverted structure (e.g., 'Worrying is the lack of funds' is "
+  },
+  {
+   "k": "TOEIC.reading#173",
+   "sa": 2,
+   "sb": 5,
+   "id": 174,
+   "q": "What is NOT mentioned about the project?",
+   "why": "Key points to a detail that is actually mentioned in the passage | Correct reading comprehension item. The key correctly identifies the information NOT present in the text (the specific company name). The explanation accurately cites the text for the other options."
+  },
+  {
+   "k": "TOEIC.listening#35",
+   "sa": 5,
+   "sb": 3,
+   "id": 36,
+   "q": "Why is one of the women concerned about the schedule?",
+   "why": "Only option A matches the audit context; others unsupported | The context provided is a single sentence fragment ('The accounting team has the year-end audit...') which does not explicitly state that the woman is 'concerned' or that this is the reason for her concern in a dialogue. Without the full "
+  },
+  {
+   "k": "CAMBRIDGE#66",
+   "sa": 5,
+   "sb": 3,
+   "id": 3,
+   "q": "What can you buy at a lower price?",
+   "why": "Only boots fit the sale info, explanation correct | The context provided is extremely minimal ('cue: all boots half price until Saturday'). While the answer 'boots' is correct based on this cue, the explanation references a 'sign' and mentions 'trainers are not' in the sale, which is not present in "
+  },
+  {
+   "k": "TOEIC.listening#582",
+   "sa": 5,
+   "sb": 3,
+   "id": 83,
+   "q": "What kind of business is being advertised?",
+   "why": "perfect | The provided context ('cue: That's where Sparkhill Home Services comes in.') does not contain the evidence needed to answer the question (e.g., 'cleaning', 'insured', 'pet safe'). The explanation references details not present in the visible context, making the item unverifiable and potent"
+  },
+  {
+   "k": "TOEIC.listening#589",
+   "sa": 5,
+   "sb": 3,
+   "id": 90,
+   "q": "What does the speaker mean when she says, \"there wasn't a single empty bed in to",
+   "why": "perfect | The provided context is only the quoted phrase. The explanation references subsequent events ('a local family let her stay') that are not in the context. While the inference is logical, the item relies on missing context to be fully self-contained or verifiable against the provided excerpt"
+  },
+  {
+   "k": "TOEFL.listening#75",
+   "sa": 5,
+   "sb": 3,
+   "id": 13,
+   "q": "According to the professor, what does the computer chip do?",
+   "why": "perfect | The provided context is only the quoted phrase. The explanation describes the mechanism ('emitted through speakers to cancel noise') which is not explicitly in the context. The answer is defensible based on the phrase 'mirror image', but the explanation adds external information not suppor"
+  },
+  {
+   "k": "CAMBRIDGE#281",
+   "sa": 5,
+   "sb": 3,
+   "id": 24,
+   "q": "Why did Nadia first take photographs at a wedding?",
+   "why": "perfect | The provided context is only the quoted phrase. The explanation mentions 'Nadia left her job only later' which is not in the context. The answer is supported by the quote, but the explanation relies on missing context to rule out other options definitively."
+  },
+  {
+   "k": "TOEIC.listening#938",
+   "sa": 5,
+   "sb": 3,
+   "id": 39,
+   "q": "Why does the man say, \"They've already sent out invitations\"?",
+   "why": "perfect | The context provided is only a single cue sentence, lacking the surrounding dialogue needed to definitively rule out other interpretations or confirm the 'delay' context mentioned in the explanation. The item is incomplete for independent verification."
+  },
+  {
+   "k": "CAMBRIDGE#324",
+   "sa": 3,
+   "sb": 3,
+   "id": 7,
+   "q": "",
+   "why": "Missing question text; otherwise answer and explanation are correct | The question field is empty, making the item incomplete and unusable as a standalone test question."
+  },
+  {
+   "k": "TOEIC.reading#591",
+   "sa": 5,
+   "sb": 3,
+   "id": 192,
+   "q": "How much will Tarvik Outdoor Gear most likely be charged for its order?",
+   "why": "correct calculation, only one defensible answer | The explanation contains a factual error: it claims the email confirms the order does not come with a dedicated project manager, but the text states that orders of more than 10,000 words get a manager, and this order is 9,600 words. The email says 'B"
+  },
+  {
+   "k": "CAMBRIDGE#368",
+   "sa": 5,
+   "sb": 3,
+   "id": 16,
+   "q": "Why did Joanna take the job in Antarctica?",
+   "why": "Context shows she was exhausted, so option B is right – others unsupported | The provided context ('cue: I'd been exhausted...') is insufficient to verify the explanation's claim that she 'specifically denies that adventure was the reason'. Without the full transcript, the explanation relies on unse"
+  }
+ ],
+ "nojudge": 0,
+ "byGroup": {
+  "LISTENING": {
+   "sampled": 60,
+   "judged": 60,
+   "pass": 53
+  },
+  "GRAMMAR": {
+   "sampled": 394,
+   "judged": 394,
+   "pass": 382
+  },
+  "TOEFL.reading": {
+   "sampled": 90,
+   "judged": 90,
+   "pass": 89
+  },
+  "TOEIC.reading": {
+   "sampled": 299,
+   "judged": 299,
+   "pass": 297
+  },
+  "TOEIC.listening": {
+   "sampled": 299,
+   "judged": 299,
+   "pass": 274
+  },
+  "CAMBRIDGE": {
+   "sampled": 119,
+   "judged": 119,
+   "pass": 92
+  },
+  "TOEFL.listening": {
+   "sampled": 140,
+   "judged": 140,
+   "pass": 138
+  },
+  "READINGS": {
+   "sampled": 81,
+   "judged": 81,
+   "pass": 81
+  },
+  "READTESTS": {
+   "sampled": 60,
+   "judged": 60,
+   "pass": 49
+  }
+ },
+ "partial": false,
+ "passPct": 94.4,
+ "needAsr": 1
+}
