@@ -9,10 +9,6 @@
  "placement": [
   "enter"
  ],
- "handsfree": [
-  "end",
-  "skip"
- ],
  "review": [
   "enter",
   "end"
@@ -25,24 +21,8 @@
   "enter",
   "end"
  ],
- "speaking": [
-  "end",
-  "skip"
- ],
  "lesson": [
   "end"
- ],
- "listen": [
-  "enter",
-  "end",
-  "skip"
- ],
- "listen-test": [
-  "enter",
-  "skip"
- ],
- "dictation": [
-  "skip"
  ],
  "grammar": [
   "end"
@@ -60,15 +40,6 @@
  "toeic-sw": [
   "enter",
   "end"
- ],
- "pron": [
-  "enter",
-  "skip"
- ],
- "roleplay": [
-  "enter",
-  "end",
-  "skip"
  ],
  "mock": [
   "progress",

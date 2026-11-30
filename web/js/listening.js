@@ -205,11 +205,11 @@
       <div class="listen-head"><div><div class="tiny muted">Test ${p.test} · Part ${p.part} · ${partName(p)} · ${t('Câu {a}–{b}', { a: qNums(p)[0], b: qNums(p).slice(-1)[0] })}</div><h1 style="margin:.2rem 0">${esc(p.title)}</h1><p class="muted" style="margin:0">${esc(p.context || '')}</p><div class="row" style="margin-top:.4rem">${speakersHtml(p)}</div></div></div>
       <div class="card lplayer" id="lPlayer">
         <button class="btn primary lg" id="lPlay">▶ ${t('Nghe')}</button>
-        ${exam ? `<span class="small muted" id="lNote">${t('Chế độ thi thật: chỉ nghe được 1 lần, không tua lại.')}</span>` : `<button class="btn" id="lBack" title="${t('Nghe lại câu trước')}">⏪ ${t('Câu trước')}</button>${rateSel()}<label class="small row nowrap" style="gap:.3rem"><input type="checkbox" id="lLive"> ${t('Hiện lời thoại khi nghe')}</label>`}
+        ${exam ? `<span class="small muted" id="lNote">${t('Chế độ thi thật: chỉ nghe được 1 lần, không tua lại.')}</span>` : `<button class="btn" id="lBack" title="${t('Nghe lại câu trước')}">⏪ ${t('Câu trước')}</button><button class="btn ghost" id="lNoL" data-lk-skip>⏭ ${t('Bỏ qua')}</button>${rateSel()}<label class="small row nowrap" style="gap:.3rem"><input type="checkbox" id="lLive"> ${t('Hiện lời thoại khi nghe')}</label>`}
         <div class="lnow small muted" id="lNow"></div>
       </div>
       <div class="lgrid">
-        <div class="card" id="lQs">${isToeicP(p) && window.QT ? QT.box('p' + p.part, !exam) : ''}${questionsHtml({ ...p, tips: !exam && !isToeicP(p) })}<div class="row" style="margin-top:1rem"><button class="btn primary" id="lSubmit">${UI.icon('circle-check')} ${t('Nộp bài & xem đáp án')}</button></div><div id="lRes" style="margin-top:1rem"></div></div>
+        <div class="card" id="lQs">${isToeicP(p) && window.QT ? QT.box('p' + p.part, !exam) : ''}${questionsHtml({ ...p, tips: !exam && !isToeicP(p) })}<div class="row" style="margin-top:1rem"><button class="btn primary" id="lSubmit" data-lk-primary>${UI.icon('circle-check')} ${t('Nộp bài & xem đáp án')}</button></div><div id="lRes" style="margin-top:1rem"></div></div>
         <div class="card ltrans" id="lTransWrap" ${exam ? 'hidden' : ''}><div class="row between"><h3 style="margin:0">📜 ${t('Lời thoại')}</h3><span class="tiny muted">${t('Bấm dòng để nghe từ đó · chạm từ để tra')}</span></div><div id="lTrans" class="ltr blur" data-own-lookup>${transcriptHtml(p, false)}</div></div>
       </div>`;
     App.bindCommon();
@@ -234,6 +234,10 @@
     };
     if (!exam) {
       $('#lBack').onclick = () => player.back();
+      $('#lNoL').onclick = () => { // không nghe được lúc này: đọc lời thoại thay vì nghe, phần này vào Sổ lỗi sai để nghe lại sau
+        player.stop(); $('#lTransWrap').hidden = false; trans.classList.remove('blur'); $('#lLive').checked = true; $('#lNow').textContent = '';
+        App.skipReview && App.skipReview('listening', p.title, p.id); $('#lNoL').disabled = true;
+      };
       $('#lRate').onchange = e => { state.settings.listenRate = +e.target.value; App.saveSettings(); };
       $('#lLive').onchange = e => trans.classList.toggle('blur', !e.target.checked);
       trans.addEventListener('click', e => { if (e.target.closest('.tw') && !trans.classList.contains('blur')) return; const l = e.target.closest('.tl'); if (l && !trans.classList.contains('blur')) { plays++; player.play(+l.dataset.line); } });
@@ -293,7 +297,7 @@
     let cur = 0, results = {}, player = null;
     App.cleanup = () => player && player.stop();
     const intro = () => {
-      view.innerHTML = `<div class="study-wrap"><div class="card celebrate empty"><div class="em">${UI.icon('headphones')}</div><h2>IELTS Listening – Test ${n}</h2>
+      view.innerHTML = `<div class="study-wrap"><div class="card empty" style="text-align:center"><div class="em">${UI.icon('headphones')}</div><h2>IELTS Listening – Test ${n}</h2>
         <p class="muted">${t('4 phần · 40 câu · khoảng 30 phút. Mỗi phần chỉ nghe <b>một lần</b>. Trước mỗi phần có 30 giây đọc câu hỏi. Đeo tai nghe và chọn nơi yên tĩnh nhé.')}</p>
         <div class="row center"><button class="btn primary lg" id="tGo">${t('Bắt đầu thi')}</button><a class="btn" href="#/listening">${t('Để sau')}</a></div></div></div>`;
       $('#tGo').onclick = () => part(0);
@@ -303,7 +307,7 @@
       view.innerHTML = `
         <div class="row between"><span class="chip">Test ${n} · Part ${p.part}/4 · ${t('Câu {a}–{b}', { a: qNums(p)[0], b: qNums(p).slice(-1)[0] })}</span><span class="small muted" id="tState"></span></div>
         <div class="progress" style="margin:.6rem 0"><i style="width:${k / parts.length * 100}%"></i></div>
-        <div class="card lplayer"><b id="tCount">${UI.icon('hourglass')} ${t('{n} giây đọc câu hỏi', { n: 30 })}</b><button class="btn sm ghost" id="tSkip">${t('Bắt đầu nghe ngay')}</button><span class="lnow small muted" id="lNow"></span></div>
+        <div class="card lplayer"><b id="tCount">${UI.icon('hourglass')} ${t('{n} giây đọc câu hỏi', { n: 30 })}</b><button class="btn sm ghost" id="tSkip">${t('Bắt đầu nghe ngay')}</button><button class="btn sm ghost" id="tNoL" data-lk-skip>⏭ ${t('Bỏ qua')}</button><span class="lnow small muted" id="lNow"></span></div>
         <div class="card" id="lQs">${questionsHtml(p)}<div class="row" style="margin-top:1rem"><button class="btn primary" id="tNext" aria-describedby="tNextWhy" disabled>${k < parts.length - 1 ? t('Sang phần tiếp') + ' →' : UI.icon('circle-check') + ' ' + t('Nộp bài')}</button><p class="next-why" id="tNextWhy">${t('Nghe hết phần này để mở nút tiếp')}</p></div></div>`;
       let left = 30, started = false;
       const tick = setInterval(() => { if (started || !document.body.contains($('#tCount') || document.createElement('i'))) return clearInterval(tick); left--; $('#tCount').textContent = '⏳ ' + t('{n} giây đọc câu hỏi', { n: left }); if (left <= 0) start(); }, 1000);
@@ -321,6 +325,11 @@
         setTimeout(() => { const b = $('#tNext'); if (b) { b.disabled = false; $('#tNextWhy')?.remove(); } }, 20000); // cho phép đi tiếp nếu giọng đọc lỗi
       };
       $('#tSkip').onclick = start;
+      $('#tNoL').onclick = () => { // không nghe được lúc này: bỏ phần nghe, sang phần tiếp; phần này vào Sổ lỗi sai để nghe lại sau
+        started = true; clearInterval(tick); if (player) player.stop(); $('#tSkip')?.remove(); $('#tNoL').remove();
+        $('#tCount').textContent = '⏭ ' + t('Bỏ qua'); const b = $('#tNext'); b.disabled = false; $('#tNextWhy')?.remove();
+        App.skipReview && App.skipReview('listening', `Test ${n} · Part ${p.part}`, p.id);
+      };
       $('#tNext').onclick = async () => {
         if (player && player.playing && !await LXDialog.confirm(t('Phần nghe chưa phát xong. Vẫn chuyển tiếp?'))) return;
         if (player) player.stop();
@@ -395,7 +404,7 @@
           ${body}
           <div id="dFb" style="margin-top:.6rem"></div><div id="dLc" style="margin-top:.6rem"></div>
           <details class="dict-tr" id="dTr"><summary>📜 ${t('Transcript & bản dịch')}</summary><div id="dTrBody" class="small"></div></details>
-          <div class="row between" style="margin-top:.6rem"><div class="row"><button class="btn primary" id="dChk">${t('Kiểm tra')}</button><button class="btn ghost" id="dAns">${t('Đáp án')}</button><button class="btn ghost" id="dClr">${t('Xóa hết')}</button></div>
+          <div class="row between" style="margin-top:.6rem"><div class="row"><button class="btn primary" id="dChk">${t('Kiểm tra')}</button><button class="btn ghost" id="dAns">${t('Đáp án')}</button><button class="btn ghost" id="dClr">${t('Xóa hết')}</button><button class="btn ghost" id="dNoL" data-lk-skip>⏭ ${t('Bỏ qua')}</button></div>
             <label class="md-sw"><input type="checkbox" id="dAuto" ${auto ? 'checked' : ''}><span></span>${t('Tự động phát lại câu')}</label></div>
           <div class="tiny muted kbd-hint" style="margin-top:.6rem">${t('Phím tắt: <kbd>Space</kbd>/<kbd>Tab</kbd> sang ô sau · <kbd>Enter</kbd> kiểm tra / câu tiếp · <kbd>\\</kbd> nghe lại · <kbd>Shift</kbd>+<kbd>←</kbd>/<kbd>→</kbd> đổi câu · <kbd>Backspace</kbd> ở ô trống để về ô trước')}</div></div></div>`;
       const hs = $$('.dict-h');
@@ -410,6 +419,7 @@
       };
       $('#dPrev').onclick = () => { if (k > 0) { k--; draw(); } };
       $('#dNext').onclick = () => { k++; draw(); };
+      $('#dNoL').onclick = () => { App.skipReview && App.skipReview('listening', l.t, p.id, l.t); k++; draw(); }; // không nghe được câu này: sang câu sau, câu này vào Sổ lỗi sai
       $('#dMode').onchange = e => { mode = e.target.value; state.settings.dictMode = mode; App.saveSettings(); draw(); };
       $('#dAuto').onchange = e => { auto = e.target.checked; state.settings.dictAuto = auto; App.saveSettings(); if (auto) say(l); };
       $('#dClr').onclick = () => { hs.forEach(h => { h.value = ''; h.className = 'dict-h'; }); const t = $('#dIn'); if (t) t.value = ''; $('#dFb').innerHTML = ''; $('#dLc').innerHTML = ''; checked = false; (hs[0] || t).focus(); };
