@@ -102,8 +102,8 @@
     const F = { status: '', type: '', level: '', q: '' }; let D = null;
 
     async function load() {
-      box.innerHTML = `<p class="small muted">${esc(B('Đang tải…'))}</p>`;
-      try { D = await bapi('list'); } catch (e) { box.innerHTML = `<div class="card err-box"><p class="bad-t">✗ ${esc(B('Không tải được'))}: ${esc(e.message)}</p><button type="button" class="btn sm" id="bwRetry">${esc(B('Làm mới'))}</button></div>`; box.querySelector('#bwRetry').onclick = load; return; }
+      box.innerHTML = `${window.AdminSk ? AdminSk() : `<p class="small muted">${esc(B('Đang tải…'))}</p>`}`;
+      try { D = { placements: [], domains: [], handles: [], ...await bapi('list') }; } catch (e) { box.innerHTML = `<div class="card err-box"><p class="bad-t">✗ ${esc(B('Không tải được'))}: ${esc(e.message)}</p><button type="button" class="btn sm" id="bwRetry">${esc(B('Làm mới'))}</button></div>`; box.querySelector('#bwRetry').onclick = load; return; }
       paint();
     }
     function counts() { const c = { regression: 0, change: 0, manual: 0 }; for (const p of D.placements) if (p.last && c[p.last.level] != null) c[p.last.level]++; for (const d of D.domains) if (d.level === 'regression') c.regression++; for (const h of D.handles) if (h.last && h.last.level === 'regression') c.regression++; return c; }

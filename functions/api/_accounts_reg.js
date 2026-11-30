@@ -161,6 +161,20 @@ export const ROWS = [
   "note": ""
  },
  {
+  "id": "pages-tiktok",
+  "service": "TikTok (Content Posting API)",
+  "account": "TikTok for Developers · app Digidot",
+  "store": "pages",
+  "names": [
+   "TIKTOK_CLIENT_KEY",
+   "TIKTOK_CLIENT_SECRET"
+  ],
+  "scope": "Làm mới token đăng TikTok trực tiếp (functions/api/_tiktok.js); owner tự đặt, không nhập qua chat",
+  "manage": "https://developers.tiktok.com/apps/",
+  "expires": "",
+  "note": "TikTok xoay refresh token mỗi lần làm mới: chỉ một hệ thống (GrabCast hoặc LexKite) được giữ mỗi tài khoản"
+ },
+ {
   "id": "pages-mail-ai",
   "service": "Thư & AI (Resend, Brevo, Gemini, Turnstile)",
   "account": "Resend / Brevo / Google AI Studio / Cloudflare",

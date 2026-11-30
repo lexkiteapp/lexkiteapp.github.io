@@ -93,7 +93,13 @@ for (const [r, hash] of samples) {
   const page = await ctx.newPage(); page.on('dialog', d => d.accept()); await autoLXD(page);
   const m = { route: r, hash, exit: false, prog: false, enter: false, skip: false, end: false, next: false, steps: 0, dead: '' };
   try {
-    await page.goto(appUrl('/home'), { waitUntil: 'load', timeout: 45000 }); await ready(page); await go(page, hash);
+    await page.goto(appUrl('/home'), { waitUntil: 'load', timeout: 45000 }); await ready(page);
+    // Ôn flashcard: người ôn thì có bộ thẻ (sandbox trống chỉ ra màn "chưa có flashcard" – không có bước nào để đo) → thêm 3 thẻ mới rồi nạp lại
+    if (r === 'review') {
+      await page.evaluate(async () => { const cs = {}; for (const [w, vi] of [['apple', 'quả táo'], ['river', 'dòng sông'], ['window', 'cửa sổ']]) cs[w] = Core.Cards.make({ word: w, vi, def: vi, ex: `I see the ${w}.`, pos: 'noun', level: 'A1' }); await Core.Cards.save(cs); });
+      await page.reload({ waitUntil: 'load' }); await ready(page);
+    }
+    await go(page, hash);
     let s = await page.evaluate(probe), still = 0;
     m.exit = s.exit; m.prog = s.prog;
     for (let k = 0; k < STEPS && !s.end; k++) {

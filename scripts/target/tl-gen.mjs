@@ -24,7 +24,7 @@ export async function jlptCands(get = u => fetch(u).then(r => { if (!r.ok) throw
 }
 export const TL_GEN = {
   pt: {
-    variant: 'pt-BR', lang: 'Brazilian Portuguese', short: 'Portuguese', exLevel: 'A1', level: 'A1–A2', source: FW('pt_br', 'pt_br_50k'), kaikki: 'Portuguese', one: /^[aeéoà]$/,
+    variant: 'pt-BR', lang: 'Brazilian Portuguese', short: 'Portuguese', exLevel: 'A1–A2 (B1 only if the word itself is B1+)', level: 'A1–B2 (CAPLE)', source: FW('pt_br', 'pt_br_50k'), kaikki: 'Portuguese', one: /^[aeéoà]$/, lt: 'pt-BR',
     ipa: 'Brazilian Portuguese IPA without slashes (São Paulo/Rio neutral: final r = ʁ, ti/di = tʃi/dʒi)',
     extra: '',
     audit: 'IPA not Brazilian or wrong stress',

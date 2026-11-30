@@ -36,7 +36,8 @@ const ls = (d, re) => (ex(d) ? fs.readdirSync(d).filter(f => re.test(f)) : []);
 // ---------- Cổng 2: build-lexicon (kho từ một nguồn phải nhất quán) ----------
 const lex = spawnSync('node', ['scripts/build-lexicon.mjs'], { encoding: 'utf8' });
 const lexOk = lex.status === 0;
-const rows = new Map(); for (const e of await loadAllPlus()) { const k = key(e.row); if (!rows.has(k)) rows.set(k, e.row); }
+const rows = new Map(); const usSame = new Set(ex('reports/lexicon-us-same.json') ? JSON.parse(rd('reports/lexicon-us-same.json')) : []); // build-lexicon (cổng 2) ghi: IPA Mỹ suy được nhưng trùng IPA Anh nên ô để trống
+const usHas = new Set(); for (const e of await loadAllPlus()) { const k = key(e.row); if (!rows.has(k)) rows.set(k, e.row); if (String(e.row[10] || '').trim() || (String(e.row[1] || '').trim() && (e.x ? true : usSame.has(k)))) usHas.add(k); }
 const R = [...rows.values()], NV = R.length, has = i => R.filter(r => String(r[i] || '').trim()).length / (NV || 1);
 const img = JSON.parse(rd('content/lexicon/img.json')).items || {};
 const imgN = [...rows.keys()].filter(k => img[k]).length;
@@ -80,10 +81,27 @@ const BA = auditBank(C).out, BN = Object.values(BA).reduce((a, x) => a + x.items
 const bavg = f => Object.values(BA).reduce((a, x) => a + x[f] * x.items, 0) / BN; // trung bình theo số câu
 const BJ = ex('content/pipeline/bank-judge.json') ? JSON.parse(rd('content/pipeline/bank-judge.json')) : null;
 const pen = (v, free, k) => Math.max(0, 100 - Math.max(0, v - free) * k); // ≤ free % = 100 điểm, mỗi % vượt trừ k điểm
+// ---------- Ngôn ngữ đích (content/target/<tl>): chuẩn A1→B2 cố định, độ phủ × tỉ lệ từ qua cổng (đủ 15 nghĩa + IPA + ví dụ + điểm giám khảo ≥ 4) ----------
+// Trục này KHÔNG vào "Tổng" (tránh kéo sàn Tổng cũ); có sàn riêng "target" (+ "target:<tl>") chỉ tăng. Mọi ngôn ngữ cùng một chuẩn → ja/ko/pt thua es/fr là đo thật.
+const TLS = ['es', 'fr', 'ja', 'ko', 'pt'], TSTD = { words: 3000, grammar: 165, drills: 495, cando: 150, calls: 24, pron: 8, placement: 40 };
+const jr = p => { try { return JSON.parse(rd(p)); } catch { return null; } };
+const TLM = {};
+for (const tl of TLS) {
+  const d = `content/target/${tl}`, cores = ls(d, /^core-\d+\.json$/).map(f => jr(`${d}/${f}`)).filter(x => x && x.status === 'reviewed');
+  const W = [...(jr(`${d}/seed.json`)?.words || []), ...cores.flatMap(c => c.words || [])];
+  const good = W.filter(w => Object.values(w.gl || {}).filter(Boolean).length >= 15 && w.ipa && w.ex && !(w.qa?.scores || [5]).some(x => x < 4)).length;
+  const gi = jr(`${d}/grammar-inventory.json`)?.points || [], dr = jr(`${d}/drills.json`)?.cloze || {}, cd = Object.keys(jr(`${d}/cando.json`)?.en || {});
+  const calls = ls(`${d}/calls`, /\.json$/).reduce((a, f) => a + (jr(`${d}/calls/${f}`) || []).length, 0), pr = jr(`${d}/pron.json`)?.topics, pl = jr(`${d}/placement.json`);
+  TLM[tl] = { words: good, wordsAll: W.length, grammar: gi.filter(p => ['A1', 'A2', 'B1', 'B2'].includes(p.level)).length,
+    drills: Object.values(dr).reduce((a, x) => a + x.length, 0), cando: cd.length, calls, pron: pr ? (Array.isArray(pr) ? pr.length : Object.keys(pr).length) : 0, placement: (pl?.items || pl || []).length || 0 };
+}
+const tlParts = tl => [['từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4)', TLM[tl].words, TSTD.words, 30, 1], ['điểm ngữ pháp A1–B2', TLM[tl].grammar, TSTD.grammar, 10, 1],
+  ['câu điền từ (3/điểm)', TLM[tl].drills, TSTD.drills, 15, 1], ['mục Can-do (15 ngôn ngữ)', TLM[tl].cando, TSTD.cando, 10, 1], ['cuộc gọi AI A1→B2+', TLM[tl].calls, TSTD.calls, 10, 1],
+  ['chủ đề phát âm', TLM[tl].pron, TSTD.pron, 5, 1], ['kiểm tra cấp độ trong khóa', TLM[tl].placement, TSTD.placement, 8, 1]];
 const AREAS = {
   vocab: { name: 'Kho từ', err: ERR.vocab, items: n('Từ vựng (mục)'), gate: lexOk, parts: [
     ['từ#loại duy nhất', NV, VSTD, 25], ['IPA·nghĩa·định nghĩa·ví dụ·CEFR', (has(1) + has(3) + has(4) + has(5) + has(8)) / 5 * NV, NV, 20],
-    ['collocation', has(6) * NV, VSTD, 12], ['đồng nghĩa', has(7) * NV, VSTD, 8], ['IPA Mỹ', has(10) * NV, VSTD, 5],
+    ['collocation', has(6) * NV, VSTD, 12], ['đồng nghĩa', has(7) * NV, VSTD, 8], ['IPA Mỹ', usHas.size / (NV || 1) * NV, VSTD, 5],
     ['ảnh theo nghĩa', imgN, VSTD, 15], ['C2', lvN('C2'), 1000, 10], ['A1', lvN('A1'), 1000, 5]] },
   grammar: { name: 'Ngữ pháp', err: ERR.grammar + GI.errors, items: grammar.length, gate: giRun.status === 0, parts: [
     ...[['A1', 15], ['A2', 15], ['B1', 30], ['B2', 27], ['C1', 15], ['C2', 10]].map(([l, t]) => [`bài ${l}`, gLv(l), t, 8, l === 'C2']), // A1 có bài từ 2026-11 (web/js/grammar/starter.js) → về 0 là nguồn hỏng
@@ -121,6 +139,12 @@ const AREAS = {
     ['nhãn ngắn dịch tay', qaRows.reduce((a, q) => a + (1 - Math.min(1, q.short / NK)), 0), LANGS.length, 10],
     ['gói nghĩa từ theo ngôn ngữ', packs.reduce((a, k) => a + Math.min(1, k / VSTD), 0), LANGS.length, 20],
     ['điểm bản xứ (native-score/5)', nativeAvg, 5, 25, 1]] },
+
+  'target:es': { name: 'Đích es', err: 0, items: Math.max(1, TLM.es.wordsAll), parts: tlParts('es') },
+  'target:fr': { name: 'Đích fr', err: 0, items: Math.max(1, TLM.fr.wordsAll), parts: tlParts('fr') },
+  'target:ja': { name: 'Đích ja', err: 0, items: Math.max(1, TLM.ja.wordsAll), parts: tlParts('ja') },
+  'target:ko': { name: 'Đích ko', err: 0, items: Math.max(1, TLM.ko.wordsAll), parts: tlParts('ko') },
+  'target:pt': { name: 'Đích pt', err: 0, items: Math.max(1, TLM.pt.wordsAll), parts: tlParts('pt') },
 };
 
 // ---------- Tính điểm ----------
@@ -132,7 +156,9 @@ for (const [id, A] of Object.entries(AREAS)) {
   out[id] = { name: A.name, score: r1(cov * pass * 100), coverage: r1(cov * 100), pass: r1(pass * 100), errors: A.err, parts: A.parts.map(p => ({ k: p[0], have: r1(p[1]), std: p[2], w: p[3], future: !!p[4] })) };
   for (const p of A.parts) if (!p[4] && !(p[1] > 0)) fails.push(`${A.name}: "${p[0]}" đếm được 0 (nguồn hỏng hoặc bị xoá)`);
 }
-const total = r1(Object.values(out).reduce((a, x) => a + x.score, 0) / Object.keys(out).length);
+const core = Object.entries(out).filter(([k]) => !k.startsWith('target:')).map(([, v]) => v);
+const total = r1(core.reduce((a, x) => a + x.score, 0) / core.length);
+out.target = { name: 'Ngôn ngữ đích', score: r1(TLS.reduce((a, t) => a + out['target:' + t].score, 0) / TLS.length), coverage: 0, pass: 100, errors: 0, parts: [] }; // trung bình 5 ngôn ngữ; sàn riêng
 
 // ---------- Sàn (chỉ tăng) ----------
 const budget = ex(BUDGET) ? JSON.parse(rd(BUDGET)) : {};
