@@ -326,7 +326,7 @@ groups: [
 items: [
 { n: 32, q: 'What does the man ask about?', options: ['Storing his luggage', 'Extending his stay', 'Changing his flight', 'Upgrading his room'], a: 0, cue: 'Is there somewhere I can leave my suitcases?',
 explain: 'Anh trả phòng nhưng tối mới bay nên hỏi "Is there somewhere I can leave my suitcases?" (có chỗ nào để gửi vali không?) → gửi hành lý. Chuyến bay vẫn giữ nguyên lúc 9 giờ tối; anh không xin ở thêm hay nâng hạng phòng.' },
-{ n: 33, q: 'What problem does the man mention?', options: ['He was charged for something he did not use.', 'His room was not cleaned by the staff.', 'The minibar items were completely expired.', 'His luggage claim ticket was misplaced.'], a: 0, cue: "I noticed a charge on my bill for the minibar, but I didn't take anything from it",
+{ n: 33, q: 'What problem does the man mention?', options: ['His room was not cleaned by the staff.', 'He was charged for something he did not use.', 'The minibar items were completely expired.', 'His luggage claim ticket was misplaced.'], a: 1, cue: "I noticed a charge on my bill for the minibar, but I didn't take anything from it",
 explain: 'Người đàn ông phàn nàn bị tính tiền minibar dù "didn\'t take anything from it" (không dùng đồ), nghĩa là bị charged cho dịch vụ không sử dụng. Bài không đề cập đồ hết hạn hay phòng chưa dọn.' },
 { n: 34, q: 'What does the woman say about the airport shuttle?', options: ['The shuttle runs every 30 minutes.', 'Tickets can be bought at the front desk.', 'Payment is required at the airport kiosk.', 'The service operates only on weekdays.'], a: 1, cue: 'you can buy a ticket right here at the desk',
 explain: 'Cô nói rằng vé xe đưa đón có thể mua ngay tại quầy lễ tân, vì vậy việc trả tiền và mua vé diễn ra tại chỗ, không liên quan đến việc xe chạy miễn phí hay khởi hành từ bãi đỗ xe.' },
@@ -346,7 +346,7 @@ items: [
 explain: 'Các chi tiết "samples from machine three" (mẫu từ máy số ba), "bottle caps" (nắp chai), "mold" (khuôn), "maintenance team" → họ làm ở nhà máy sản xuất. Xe tải chỉ đến lấy đơn hàng – bẫy cho "delivery company".' },
 { n: 39, q: 'Why does the man say, "We\'ve got a truck coming at four o\'clock"?', options: ['To request additional help with unloading', 'To explain why he has to leave the office early', 'To point out that an order must be ready soon', 'To suggest hiring a different delivery company'], a: 2, cue: g.TQL[60],
 explain: 'Câu nói nhắc về chuyến xe lúc 4 giờ lấy hàng nhằm nhấn mạnh đơn hàng phải hoàn thành gấp. Không có chi tiết nào đề cập đến việc dỡ hàng hay đổi bên vận chuyển.' },
-{ n: 40, q: 'What will the man do next?', options: ['Check the production schedule', 'Call the maintenance team', 'Order new spare parts', 'Speak with a client'], a: 1, cue: "I'll call the maintenance team right now and ask them to bring a spare mold",
+{ n: 40, q: 'What will the man do next?', options: ['Call the maintenance team', 'Check the production schedule', 'Order new spare parts', 'Speak with a client'], a: 0, cue: "I'll call the maintenance team right now and ask them to bring a spare mold",
 explain: 'Người đàn ông nói "I\'ll call the maintenance team right now..." → hành động tiếp theo là gọi cho đội bảo trì.' },
 ] },
 { type: 'mcq', instr: g.TQL[19],
