@@ -132,7 +132,7 @@
     const intro = (k, html, go) => {
       const s = SKILLS().find(x => x[0] === k);
       const left = window.ExamClock ? ExamClock.saved(CK(k)) : null;
-      view.innerHTML = `${bar(s[2])}<div class="study-wrap"><div class="card celebrate empty"><div class="em">${s[1]}</div><h2>${s[2]}</h2>${html}<button class="btn primary lg" id="mkStart">${left != null ? t('Tiếp tục {skill} · còn {t}', { skill: s[2], t: ExamClock.fmt(left) }) : t('Bắt đầu {skill}', { skill: s[2] })}</button></div></div>`;
+      view.innerHTML = `${bar(s[2])}<div class="study-wrap"><div class="card mk-intro empty"><div class="em">${s[1]}</div><h2>${s[2]}</h2>${html}<button class="btn primary lg" id="mkStart" data-lk-primary>${left != null ? t('Tiếp tục {skill} · còn {t}', { skill: s[2], t: ExamClock.fmt(left) }) : t('Bắt đầu {skill}', { skill: s[2] })}</button></div></div>`;
       bindQuit(); $('#mkStart').onclick = () => { keep(); go(); }; // cú bấm thật: mở khóa âm thanh + lưu "đang làm kỹ năng này" để tải lại trang tiếp tục được
     };
 
@@ -179,7 +179,7 @@
             <div class="card mk-pass" id="mkPass"></div>
             <div class="card mk-qs" id="mkQs">${tst.passages.map((p, k) => `<div class="mk-qp" data-p="${k}" ${k ? 'hidden' : ''}><div class="tiny muted">Reading Passage ${p.n} · ${t('Câu {a}–{b}', { a: QE.numsOf(p)[0], b: QE.numsOf(p).slice(-1)[0] })}</div>${QE.questionsHtml(p)}</div>`).join('')}</div>
           </div>
-          <div class="mk-nav"><div class="row">${tst.passages.map((p, k) => `<button class="chip ${k ? '' : 'on'}" style="min-height:44px;cursor:pointer" data-go="${k}">Passage ${p.n}</button>`).join('')}<button class="btn sm" id="mkHl">🖍 ${t('Tô sáng')}</button></div><div class="mk-qmap" id="mkMap">${tst.passages.flatMap((p, k) => QE.numsOf(p).map(q => `<button data-q="${q}" data-pk="${k}" aria-label="${esc(t('Câu {n}', { n: q }))}" aria-pressed="false">${q}</button>`)).join('')}</div><button class="btn primary" id="mkSubmit">${t('Nộp bài Reading')}</button></div>`;
+          <div class="mk-nav"><div class="row">${tst.passages.map((p, k) => `<button class="chip ${k ? '' : 'on'}" style="min-height:44px;cursor:pointer" data-go="${k}">Passage ${p.n}</button>`).join('')}<button class="btn sm" id="mkHl">🖍 ${t('Tô sáng')}</button></div><div class="progress" id="mkProg" role="progressbar" aria-valuemin="0" aria-valuemax="${tst.passages.reduce((a, p) => a + QE.numsOf(p).length, 0)}" aria-valuenow="0" style="flex:1 1 100%;min-width:100%"><i style="width:0%"></i></div><div class="mk-qmap" id="mkMap">${tst.passages.flatMap((p, k) => QE.numsOf(p).map(q => `<button data-q="${q}" data-pk="${k}" aria-label="${esc(t('Câu {n}', { n: q }))}" aria-pressed="false">${q}</button>`)).join('')}</div><button class="btn primary" id="mkSubmit" data-lk-primary>${t('Nộp bài Reading')}</button></div>`;
         bindQuit(); QE.bind($('#mkQs'));
         const show = k => {
           cur = k; const p = tst.passages[k];
@@ -194,7 +194,7 @@
         $('#mkHl').onclick = () => { const s = getSelection(); if (!s.rangeCount || s.isCollapsed || !$('#mkPass').contains(s.anchorNode)) return toast(t('Bôi đen chữ trong bài đọc trước')); try { const m = document.createElement('mark'); s.getRangeAt(0).surroundContents(m); s.removeAllRanges(); } catch (e) { toast(t('Chỉ tô sáng trong một đoạn văn')); } };
         show(0);
         // Dãy số câu như máy thi thật: tô màu câu đã làm, bấm để chuyển bài & nhảy tới câu
-        const paintMap = () => $$('#mkMap [data-q]').forEach(b => { const on = QE.answered($('#mkQs'), b.dataset.q); b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); });
+        const paintMap = () => { let k = 0; $$('#mkMap [data-q]').forEach(b => { const on = QE.answered($('#mkQs'), b.dataset.q); if (on) k++; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); }); const pg = $('#mkProg'); if (pg) { const mx = +pg.getAttribute('aria-valuemax') || 1; pg.setAttribute('aria-valuenow', k); pg.setAttribute('aria-label', t('{a}/{b} câu đã làm', { a: k, b: mx })); pg.firstElementChild.style.width = Math.round(k / mx * 100) + '%'; } };
         $('#mkQs').addEventListener('change', paintMap); $('#mkQs').addEventListener('input', paintMap); paintMap();
         $$('#mkMap [data-q]').forEach(b => b.onclick = () => { const k = +b.dataset.pk; if (k !== cur) $(`[data-go="${k}"]`).click(); const el = QE.itemOf($('#mkQs'), b.dataset.q); if (el) { el.scrollIntoView({ behavior: 'smooth', block: 'center' }); el.classList.add('tx-flash'); setTimeout(() => el.classList.remove('tx-flash'), 1200); } });
         const submit = () => {
@@ -228,7 +228,7 @@
             <div class="card"><textarea class="input mk-ta" id="t1" placeholder="${t('Viết ít nhất 150 từ…')}" spellcheck="false"></textarea></div></div>
           <div class="mk-write" data-task="2" hidden><div class="card"><b>Writing Task 2</b><p>${esc(p.text)}</p><p class="small muted">Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.</p></div>
             <div class="card"><textarea class="input mk-ta" id="t2" placeholder="${t('Viết ít nhất 250 từ…')}" spellcheck="false"></textarea></div></div>
-          <div class="row" style="margin-top:1rem"><button class="btn primary" id="mkSubmit">${t('Nộp bài Writing')}</button></div>`;
+          <div class="row" style="margin-top:1rem"><button class="btn primary" id="mkSubmit" data-lk-primary>${t('Nộp bài Writing')}</button></div>`;
         bindQuit();
         const wc = t => (t.match(/[A-Za-z][A-Za-z'’-]*/g) || []).length;
         const draftKey = SK + '.w', saveDraft = () => { try { localStorage.setItem(draftKey, JSON.stringify([$('#t1').value, $('#t2').value])); } catch (e) { /* bỏ qua */ } };

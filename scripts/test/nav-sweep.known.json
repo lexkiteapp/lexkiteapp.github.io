@@ -7,9 +7,6 @@
   "end",
   "skip"
  ],
- "lesson": [
-  "end"
- ],
  "listen": [
   "enter",
   "end",
@@ -22,23 +19,6 @@
  "dictation": [
   "skip"
  ],
- "grammar": [
-  "end"
- ],
- "toefl-p": [
-  "enter"
- ],
- "toeic-r": [
-  "enter",
-  "end"
- ],
- "toeic-test": [
-  "end"
- ],
- "toeic-sw": [
-  "enter",
-  "end"
- ],
  "pron": [
   "enter",
   "skip"
@@ -48,18 +28,6 @@
   "end",
   "skip"
  ],
- "mock": [
-  "progress",
-  "enter"
- ],
- "letters": [
-  "end"
- ],
- "_flaky": {
-  "practice": [
-   "end"
-  ]
- },
  "reflex": [
   "end"
  ]
