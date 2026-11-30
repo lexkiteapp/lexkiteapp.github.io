@@ -39,6 +39,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
 import { classify, needed, prPaths, relevantFiles } from '../ci/pr-scope.mjs';
+import { BASELINES, baselineChanged } from '../ci/baseline-gate.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const WF = path.join(ROOT, '.github/workflows');
@@ -165,7 +166,9 @@ export function violations(file, src) {
     const js = jobs(src), g = js.find(j => j.id === 'gate');
     if (!g || !/check_name=npm%20test/.test(g.text) || !/outputs:\s*\{\s*go:/.test(g.text)) out.push(`${file}: heavy-gate cần job "gate" đọc check-run npm test và xuất output go`);
     // luật 18 (16/11, chủ OK): PR chỉ chờ làn nhanh; việc nặng bỏ qua trên PR (trừ nhãn ready-heavy/ready) và chạy SAU gộp trên push main
-    if (g && !/^    if:[^\n]*github\.event_name != 'pull_request'[^\n]*'ready-heavy'[^\n]*'ready'/m.test(g.text)) out.push(`${file}: job gate phải có if: github.event_name != 'pull_request' || … 'ready-heavy' … 'ready' (luật 18: PR không chạy việc nặng)`);
+    // baseline-gate (30/11): PR sửa baseline ratchet của CHÍNH workflow này (bảng scripts/ci/baseline-gate.mjs) phải chạy cổng nặng không cần nhãn (#2427 hạ baseline tay, cổng skipped) → gate chạy mọi PR + step `b` (gọi baseline-gate.mjs; đổi baseline hoặc lỗi API → mở cổng) thay cho `if:` job
+    const bg = g && /^    # ci-policy: baseline-gate\b/m.test(g.text) && /ready-heavy/.test(g.text) && /\$EV" = pull_request/.test(g.text) && g.text.includes('scripts/ci/baseline-gate.mjs --repo "$REPO" --pr "$PR" --workflow ' + path.basename(file)) && /\|\| out=baseline=true/.test(g.text) && /^        if: steps\.b\.outputs\.run == 'true'/m.test(g.text);
+    if (g && !bg && !/^    if:[^\n]*github\.event_name != 'pull_request'[^\n]*'ready-heavy'[^\n]*'ready'/m.test(g.text)) out.push(`${file}: job gate phải có if: github.event_name != 'pull_request' || … 'ready-heavy' … 'ready' (luật 18: PR không chạy việc nặng) – hoặc mẫu baseline-gate (frame-consistency.yml: step b gọi scripts/ci/baseline-gate.mjs, đổi baseline/lỗi API → mở cổng)`);
     if (g && /run_attempt/.test(g.text.replace(/^\s*#.*$/gm, ''))) out.push(`${file}: gate không được mở lại ở lượt 2 (luật 18: hết heavy-rerun, nặng chạy sau gộp)`);
     if (!t.events.has('push') || !/^  push:\s*\n(?:    .*\n)*?    branches:\s*\[?\s*main\b/m.test(String(src))) out.push(`${file}: workflow nặng phải có trigger push vào main cùng paths (luật 18: việc nặng chạy sau gộp)`);
     for (const j of js) if (j.id !== 'gate' && !/^    uses:/m.test(j.text) ? !(/^    needs:[^\n]*\bgate\b/m.test(j.text) && /^    if:[^\n]*needs\.gate\.outputs\.go == 'true'/m.test(j.text)) : false) out.push(`${file}: job "${j.id}" phải needs: gate và if: … needs.gate.outputs.go == 'true' (luật 11: việc nặng chờ npm test xanh)`);
@@ -318,6 +321,17 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
     ok(violations('h.yml', hv.replace('jobs:\n', 'jobs:\n' + gate)).some(v => /luật 11/.test(v)), 'luật 11: job không needs gate → lỗi');
     ok(violations('h.yml', hv).some(v => /gate/.test(v)), 'luật 11: thiếu job gate → lỗi');
     ok(violations('h.yml', good.replace("'ready-heavy') || contains(github.event.pull_request.labels.*.name, ", '')).some(v => /luật 18/.test(v)), 'luật 18: gate không bỏ qua việc nặng trên PR → lỗi');
+    { // baseline-gate (30/11): thay `if:` job bằng step b (gọi baseline-gate.mjs; đổi baseline/lỗi API → mở cổng); thiếu phần nào → lỗi luật 18
+      const bsteps = "    steps:\n      - id: b\n        run: |\n          if [ \"$EV\" = pull_request ] && [ \"$HEAVY\" != true ]; then\n            out=$(node scripts/ci/baseline-gate.mjs --repo \"$REPO\" --pr \"$PR\" --workflow h.yml) || out=baseline=true\n          fi\n      - id: g\n        if: steps.b.outputs.run == 'true'\n        run: gh api 'x?check_name=npm%20test' $READY\n";
+      const bgate = gate.replace(/^    if:.*\n/m, "    # ci-policy: baseline-gate – x\n    # ready-heavy\n").replace(/    steps:\n.*\n/, bsteps);
+      const gb = hv.replace('jobs:\n', 'jobs:\n' + bgate).replace('  a:\n', "  a:\n    needs: gate\n    if: needs.gate.outputs.go == 'true'\n");
+      ok(!violations('h.yml', gb).some(v => /luật 18/.test(v)), 'baseline-gate: gate không if nhưng có step b đủ → đạt luật 18');
+      ok(violations('h.yml', gb.replace(' || out=baseline=true', '')).some(v => /luật 18/.test(v)), 'baseline-gate: thiếu lỗi API → mở cổng → lỗi');
+      ok(violations('h.yml', gb.replace('baseline-gate.mjs --repo', 'x.mjs --repo')).some(v => /luật 18/.test(v)), 'baseline-gate: không gọi bảng dùng chung → lỗi');
+      ok(violations('h.yml', gb.replace('--workflow h.yml', '--workflow other.yml')).some(v => /luật 18/.test(v)), 'baseline-gate: tra bảng sai workflow → lỗi');
+      ok(violations('h.yml', gb.replace("        if: steps.b.outputs.run == 'true'\n", '')).some(v => /luật 18/.test(v)), 'baseline-gate: step g không phụ thuộc b → lỗi');
+      ok(violations('h.yml', gb.replace('# ci-policy: baseline-gate', '# x')).some(v => /luật 18/.test(v)), 'baseline-gate: thiếu dấu hiệu → lỗi');
+    }
     ok(violations('h.yml', good.replace("github.event_name != 'pull_request' ||", "github.event_name != 'pull_request' || github.run_attempt > 1 ||")).some(v => /luật 18/.test(v)), 'luật 18: gate mở lại ở lượt 2 → lỗi');
     ok(violations('h.yml', good.replace('  push:\n    branches: [main]\n    paths: [\'a/**\']\n', '')).some(v => /luật 18/.test(v)), 'luật 18: workflow nặng thiếu push main → lỗi');
     ok(violations('h.yml', good.replace(' $READY', '')).some(v => /luật 14/.test(v)), 'luật 14: gate thiếu nhãn ready → lỗi');
@@ -370,6 +384,20 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
     ok(/MAX_UPDATES = 6\b/.test(ap) && /isPriority\(pr, now\)/.test(ap) && /isRecent\(pr, now\)/.test(ap), 'luật 15: autopilot giữ trần 6 PR + chỉ đụng PR ưu tiên (isPriority/isRecent)');
     // luật 15b: hàng chờ > 30 → ngừng đẩy nhánh; mỗi PR tối đa 1 lần đẩy / 3 giờ (cả gỡ xung đột lẫn gộp main)
     ok(/QUEUE_MAX = 30\b/.test(ap) && /UPDATE_GAP_H = 3\b/.test(ap) && /budget\(m\.busy, m\.queued\)/.test(ap) && (ap.match(/!updatedRecently\(/g) || []).length >= 2, 'luật 15b: autopilot dừng khi hàng chờ > 30 và mỗi PR ≤ 1 lần đẩy/3 giờ (QUEUE_MAX, UPDATE_GAP_H, updatedRecently)'); }
+  { // bảng baseline-gate ↔ workflow thật: mỗi workflow trong bảng có marker + paths PR chứa baseline + tệp baseline tồn tại; mỗi marker có trong bảng
+    const wfSrc = n => (srcs.find(([f]) => f === n) || [])[1] || '';
+    for (const [w, files] of Object.entries(BASELINES)) {
+      const src = wfSrc(w);
+      ok(/^    # ci-policy: baseline-gate\b/m.test(src), `baseline-gate: ${w} trong bảng nhưng thiếu marker "# ci-policy: baseline-gate" ở job gate`);
+      for (const f of files) {
+        ok(fs.existsSync(path.join(ROOT, f)), `baseline-gate: ${f} (bảng ${w}) không tồn tại`);
+        ok(relevantFiles([f], prPaths(src)).length === 1, `baseline-gate: ${w} pull_request.paths không chứa ${f} (đổi baseline không kích workflow)`);
+      }
+    }
+    for (const [f, src] of srcs) if (/^    # ci-policy: baseline-gate\b/m.test(src)) ok(!!BASELINES[f], `baseline-gate: ${f} có marker nhưng không có trong bảng scripts/ci/baseline-gate.mjs`);
+    ok(baselineChanged('qa-bot.yml', ['a', 'scripts/test/nav-sweep.known.json']) && baselineChanged('frame-consistency.yml', ['scripts/test/frame-consistency.known.json']) && baselineChanged('web-sweep.yml', ['scripts/test/web-sweep.known.json']) && baselineChanged('teacher-native.yml', ['scripts/test/teacher-native.known.json']), 'baseline-gate: PR đổi baseline → true');
+    ok(!baselineChanged('qa-bot.yml', ['web/js/x.js', 'scripts/test/web-sweep.known.json']) && !baselineChanged('nope.yml', ['scripts/test/qa-bot-baseline.json']), 'baseline-gate: PR khác / workflow ngoài bảng → false (giữ tiết kiệm)');
+  }
   { // luật 16 (15/11 – hàng chờ 200–330: PR chỉ đổi nội dung/chữ dịch vẫn chạy ~19–32 job UI nặng): job nặng bỏ qua theo PHẠM VI PR ở mức JOB
     //  (scripts/ci/pr-scope.mjs trong job gate; KHÔNG dùng `paths:` mức workflow; skipped = đạt với required-gate). Mặc định coi là giao diện → chỉ bớt khi MỌI file đều là nội dung/chữ dịch/backend.
     const SCOPED = { 'stitch-diff': 'ui', 'frame-consistency': 'ui', 'journey-matrix': 'ui', 'qa-bot': 'ui', 'scroll-perf': 'ui', 'ux-cards': 'ui', 'teacher-native': 'ui', 'visual-qa': 'ui,text', 'mobile-qa': 'ui,text', 'journey-e2e': 'ui,text' };
@@ -378,7 +406,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
       ok(!!g, `luật 16: ${w}.yml thiếu job gate`); if (!g) continue;
       ok(g.text.includes(`node scripts/ci/pr-scope.mjs --repo "$REPO" --pr "$PR" --workflow .github/workflows/${w}.yml --need ${need} --carry "${'$'}LX_ACT|${'$'}LX_BEF|${'$'}LX_HEAD|${'$'}LX_READY"\n`) && g.text.includes("LX_ACT: '${{ github.event.action }}'") && g.text.includes("LX_BEF: '${{ github.event.before }}'") && g.text.includes("LX_HEAD: '${{ github.event.pull_request.head.sha }}'") && g.text.includes("LX_READY: '${{ contains(github.event.pull_request.labels.*.name, ''ready'') }}'") && g.text.includes(`scripts/ci/pr-scope.mjs .github/workflows/${w}.yml; do gh api`) && !/actions\/checkout@/.test(g.text), `luật 16: ${w}.yml gate phải chạy pr-scope.mjs --workflow … --need ${need} --carry …(carry-over: push không đổi file kích workflow + head cũ xanh thật → bỏ qua lượt nặng), lấy file qua API (không checkout: no-prod-hosts/luật 14)`);
       ok(/outputs:\s*\{\s*go:[^\n]*steps\.g\.outputs\.go == ''true''[^\n]*steps\.s\.outputs\.ok != ''false''/.test(g.text), `luật 16: ${w}.yml output go phải gộp steps.s.outputs.ok != 'false' (lỗi API → mở cổng, không mất kiểm)`);
-      ok(/id: s\n\s+if: github\.event_name == 'pull_request'\n\s+continue-on-error: true/.test(g.text), `luật 16: ${w}.yml bước scope chỉ chạy trên PR và continue-on-error (không làm đỏ gate)`);
+      ok(/id: s\n\s+if: github\.event_name == 'pull_request'[^\n]*\n\s+continue-on-error: true/.test(g.text), `luật 16: ${w}.yml bước scope chỉ chạy trên PR và continue-on-error (không làm đỏ gate)`);
       ok(/pull-requests: read/.test(g.text), `luật 16: ${w}.yml gate cần pull-requests: read để đọc danh sách file PR`);
     }
     for (const [f, src] of srcs) if (/pr-scope\.mjs/.test(src) && !SCOPED[f.replace(/\.yml$/, '')]) ok(false, `luật 16: ${f} dùng pr-scope.mjs nhưng chưa khai báo trong SCOPED (ci-policy.mjs) – thêm để có gác`);
