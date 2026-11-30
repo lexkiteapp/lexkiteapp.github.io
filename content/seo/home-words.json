@@ -11,64 +11,9 @@
    "sự hiểu biết sâu sắc"
   ],
   [
-   "abandon",
-   "abandon",
-   "từ bỏ"
-  ],
-  [
-   "accommodate",
-   "accommodate",
-   "cung cấp chỗ ở"
-  ],
-  [
-   "acknowledge",
-   "acknowledge",
-   "thừa nhận"
-  ],
-  [
-   "acquire",
-   "acquire",
-   "giành được"
-  ],
-  [
-   "adequate",
-   "adequate",
-   "đầy đủ"
-  ],
-  [
-   "adjacent",
-   "adjacent",
-   "liền kề"
-  ],
-  [
-   "albeit",
-   "albeit",
-   "mặc dù"
-  ],
-  [
-   "alter",
-   "alter",
-   "thay đổi"
-  ],
-  [
-   "anticipate",
-   "anticipate",
-   "dự đoán trước"
-  ],
-  [
-   "apparent",
-   "apparent",
-   "rõ ràng"
-  ],
-  [
    "appropriate",
    "appropriate",
    "phù hợp"
-  ],
-  [
-   "approximate",
-   "approximate",
-   "xấp xỉ"
   ],
   [
    "assume",
@@ -81,58 +26,103 @@
    "cam đoan"
   ],
   [
-   "behalf",
-   "behalf",
-   "thay mặt"
-  ],
-  [
    "bond",
    "bond",
    "mối liên kết"
   ],
   [
-   "circumstance",
-   "circumstance",
-   "hoàn cảnh"
+   "complement",
+   "complement",
+   "bổ sung"
   ],
   [
-   "clarify",
-   "clarify",
-   "làm rõ"
+   "concept",
+   "concept",
+   "khái niệm"
   ],
   [
-   "coherent",
-   "coherent",
-   "mạch lạc"
+   "conduct",
+   "conduct",
+   "tiến hành"
   ],
   [
-   "coincide",
-   "coincide",
-   "trùng hợp"
+   "conflict",
+   "conflict",
+   "xung đột"
   ],
   [
-   "commodity",
-   "commodity",
-   "hàng hóa"
+   "constant",
+   "constant",
+   "liên tục"
   ],
   [
-   "compensate",
-   "compensate",
-   "bồi thường"
+   "convert",
+   "convert",
+   "chuyển đổi"
+  ],
+  [
+   "corporate",
+   "corporate",
+   "thuộc doanh nghiệp"
+  ],
+  [
+   "dominate",
+   "dominate",
+   "chi phối"
+  ],
+  [
+   "draft",
+   "draft",
+   "bản nháp"
+  ],
+  [
+   "edit",
+   "edit",
+   "biên tập"
+  ],
+  [
+   "emerge",
+   "emerge",
+   "nổi lên"
+  ],
+  [
+   "emphasis",
+   "emphasis",
+   "sự nhấn mạnh"
+  ],
+  [
+   "enable",
+   "enable",
+   "cho phép"
+  ],
+  [
+   "encounter",
+   "encounter",
+   "bắt gặp"
+  ],
+  [
+   "ensure",
+   "ensure",
+   "đảm bảo"
+  ],
+  [
+   "estimate",
+   "estimate",
+   "ước tính"
+  ],
+  [
+   "expose",
+   "expose",
+   "phơi bày"
+  ],
+  [
+   "grant",
+   "grant",
+   "khoản trợ cấp"
   ]
  ],
  "en": [
   [
-   "campaign",
-   "campaign",
-   ""
-  ],
-  [
-   "campsite",
-   "campsite",
-   ""
-  ],
-  [
    "abandon",
    "abandon",
    ""
@@ -163,11 +153,6 @@
    ""
   ],
   [
-   "albeit",
-   "albeit",
-   ""
-  ],
-  [
    "alter",
    "alter",
    ""
@@ -175,16 +160,6 @@
   [
    "anticipate",
    "anticipate",
-   ""
-  ],
-  [
-   "apparent",
-   "apparent",
-   ""
-  ],
-  [
-   "appropriate",
-   "appropriate",
    ""
   ],
   [
@@ -198,18 +173,8 @@
    ""
   ],
   [
-   "assure",
-   "assure",
-   ""
-  ],
-  [
    "behalf",
    "behalf",
-   ""
-  ],
-  [
-   "bond",
-   "bond",
    ""
   ],
   [
@@ -223,23 +188,58 @@
    ""
   ],
   [
-   "coherent",
-   "coherent",
-   ""
-  ],
-  [
    "coincide",
    "coincide",
    ""
   ],
   [
-   "commodity",
-   "commodity",
+   "compensate",
+   "compensate",
    ""
   ],
   [
-   "compensate",
-   "compensate",
+   "component",
+   "component",
+   ""
+  ],
+  [
+   "compound",
+   "compound",
+   ""
+  ],
+  [
+   "concept",
+   "concept",
+   ""
+  ],
+  [
+   "conflict",
+   "conflict",
+   ""
+  ],
+  [
+   "conform",
+   "conform",
+   ""
+  ],
+  [
+   "consequent",
+   "consequent",
+   ""
+  ],
+  [
+   "constant",
+   "constant",
+   ""
+  ],
+  [
+   "constitute",
+   "constitute",
+   ""
+  ],
+  [
+   "contradict",
+   "contradict",
    ""
   ]
  ],
@@ -275,11 +275,6 @@
    "adyacente"
   ],
   [
-   "albeit",
-   "albeit",
-   "aunque"
-  ],
-  [
    "alter",
    "alter",
    "alterar"
@@ -295,11 +290,6 @@
    "aparente"
   ],
   [
-   "appropriate",
-   "appropriate",
-   "adecuado"
-  ],
-  [
    "approximate",
    "approximate",
    "aproximado"
@@ -310,19 +300,9 @@
    "asumir"
   ],
   [
-   "assure",
-   "assure",
-   "asegurar"
-  ],
-  [
    "behalf",
    "behalf",
    "favor"
-  ],
-  [
-   "bond",
-   "bond",
-   "enlace"
   ],
   [
    "circumstance",
@@ -347,7 +327,7 @@
   [
    "commodity",
    "commodity",
-   "producto"
+   "materia prima"
   ],
   [
    "compensate",
@@ -355,14 +335,34 @@
    "compensar"
   ],
   [
-   "complement",
-   "complement",
-   "complementar"
-  ],
-  [
    "component",
    "component",
    "componente"
+  ],
+  [
+   "compound",
+   "compound",
+   "compuesto"
+  ],
+  [
+   "comprehensive",
+   "comprehensive",
+   "exhaustivo"
+  ],
+  [
+   "concept",
+   "concept",
+   "concepto"
+  ],
+  [
+   "conduct",
+   "conduct",
+   "conducir"
+  ],
+  [
+   "conflict",
+   "conflict",
+   "conflicto"
   ]
  ],
  "pt": [
@@ -397,11 +397,6 @@
    "adjacente"
   ],
   [
-   "albeit",
-   "albeit",
-   "embora"
-  ],
-  [
    "alter",
    "alter",
    "alterar"
@@ -417,11 +412,6 @@
    "aparente"
   ],
   [
-   "appropriate",
-   "appropriate",
-   "apropriado"
-  ],
-  [
    "approximate",
    "approximate",
    "aproximado"
@@ -432,19 +422,9 @@
    "assumir"
   ],
   [
-   "assure",
-   "assure",
-   "assegurar"
-  ],
-  [
    "behalf",
    "behalf",
    "favor"
-  ],
-  [
-   "bond",
-   "bond",
-   "ligação"
   ],
   [
    "circumstance",
@@ -477,14 +457,34 @@
    "compensar"
   ],
   [
-   "complement",
-   "complement",
-   "complementar"
-  ],
-  [
    "component",
    "component",
    "componente"
+  ],
+  [
+   "compound",
+   "compound",
+   "composto"
+  ],
+  [
+   "comprehensive",
+   "comprehensive",
+   "compreensivo"
+  ],
+  [
+   "concept",
+   "concept",
+   "conceito"
+  ],
+  [
+   "conduct",
+   "conduct",
+   "conduzir"
+  ],
+  [
+   "conflict",
+   "conflict",
+   "conflito"
   ]
  ],
  "fr": [
@@ -514,11 +514,6 @@
    "adéquat"
   ],
   [
-   "albeit",
-   "albeit",
-   "quoique"
-  ],
-  [
    "alter",
    "alter",
    "modifier"
@@ -527,11 +522,6 @@
    "anticipate",
    "anticipate",
    "anticiper"
-  ],
-  [
-   "appropriate",
-   "appropriate",
-   "approprié"
   ],
   [
    "approximate",
@@ -544,19 +534,9 @@
    "supposer"
   ],
   [
-   "assure",
-   "assure",
-   "assurer"
-  ],
-  [
    "behalf",
    "behalf",
    "au nom de"
-  ],
-  [
-   "bond",
-   "bond",
-   "liaison"
   ],
   [
    "circumstance",
@@ -589,11 +569,6 @@
    "compenser"
   ],
   [
-   "complement",
-   "complement",
-   "compléter"
-  ],
-  [
    "component",
    "component",
    "composant"
@@ -607,6 +582,31 @@
    "comprehensive",
    "comprehensive",
    "complet"
+  ],
+  [
+   "conduct",
+   "conduct",
+   "conduire"
+  ],
+  [
+   "conflict",
+   "conflict",
+   "conflit"
+  ],
+  [
+   "conform",
+   "conform",
+   "se conformer"
+  ],
+  [
+   "consequent",
+   "consequent",
+   "conséquent"
+  ],
+  [
+   "constitute",
+   "constitute",
+   "constituer"
   ]
  ],
  "de": [
@@ -614,11 +614,6 @@
    "abandon",
    "abandon",
    "aufgeben"
-  ],
-  [
-   "accommodate",
-   "accommodate",
-   "unterbringen"
   ],
   [
    "acknowledge",
@@ -641,11 +636,6 @@
    "benachbart"
   ],
   [
-   "albeit",
-   "albeit",
-   "wenngleich"
-  ],
-  [
    "alter",
    "alter",
    "ändern"
@@ -656,29 +646,9 @@
    "erwarten"
   ],
   [
-   "apparent",
-   "apparent",
-   "ersichtlich"
-  ],
-  [
-   "appropriate",
-   "appropriate",
-   "geeignet"
-  ],
-  [
-   "approximate",
-   "approximate",
-   "ungefähr"
-  ],
-  [
    "assume",
    "assume",
    "annehmen"
-  ],
-  [
-   "assure",
-   "assure",
-   "versichern"
   ],
   [
    "behalf",
@@ -686,24 +656,9 @@
    "Namen"
   ],
   [
-   "bond",
-   "bond",
-   "Bindung"
-  ],
-  [
    "circumstance",
    "circumstance",
    "Umstand"
-  ],
-  [
-   "clarify",
-   "clarify",
-   "klären"
-  ],
-  [
-   "coherent",
-   "coherent",
-   "kohärent"
   ],
   [
    "coincide",
@@ -711,24 +666,69 @@
    "übereinstimmen"
   ],
   [
-   "commodity",
-   "commodity",
-   "Ware"
+   "concept",
+   "concept",
+   "Konzept"
   ],
   [
-   "compensate",
-   "compensate",
-   "kompensieren"
+   "conduct",
+   "conduct",
+   "führen"
   ],
   [
-   "complement",
-   "complement",
-   "ergänzen"
+   "conflict",
+   "conflict",
+   "Konflikt"
   ],
   [
-   "component",
-   "component",
-   "Komponente"
+   "conform",
+   "conform",
+   "sich anpassen"
+  ],
+  [
+   "consequent",
+   "consequent",
+   "daraus folgend"
+  ],
+  [
+   "constant",
+   "constant",
+   "konstant"
+  ],
+  [
+   "contrary",
+   "contrary",
+   "umgekehrt"
+  ],
+  [
+   "convert",
+   "convert",
+   "konvertieren"
+  ],
+  [
+   "core",
+   "core",
+   "Kern"
+  ],
+  [
+   "corporate",
+   "corporate",
+   "Firmen-"
+  ],
+  [
+   "debate",
+   "debate",
+   "Debatte"
+  ],
+  [
+   "derive",
+   "derive",
+   "ableiten"
+  ],
+  [
+   "devote",
+   "devote",
+   "widmen"
   ]
  ],
  "id": [
@@ -763,11 +763,6 @@
    "berdekatan"
   ],
   [
-   "albeit",
-   "albeit",
-   "walaupun"
-  ],
-  [
    "alter",
    "alter",
    "mengubah"
@@ -783,11 +778,6 @@
    "semu"
   ],
   [
-   "appropriate",
-   "appropriate",
-   "sesuai"
-  ],
-  [
    "approximate",
    "approximate",
    "kurang lebih"
@@ -798,24 +788,9 @@
    "menganggap"
   ],
   [
-   "assure",
-   "assure",
-   "memastikan"
-  ],
-  [
    "behalf",
    "behalf",
    "kepentingan"
-  ],
-  [
-   "bond",
-   "bond",
-   "obligasi"
-  ],
-  [
-   "circumstance",
-   "circumstance",
-   "persoalan"
   ],
   [
    "clarify",
@@ -833,24 +808,49 @@
    "bertepatan"
   ],
   [
-   "commodity",
-   "commodity",
-   "komoditi"
-  ],
-  [
    "compensate",
    "compensate",
    "mengimbangi"
   ],
   [
-   "complement",
-   "complement",
-   "melengkapi"
-  ],
-  [
    "component",
    "component",
    "komponen"
+  ],
+  [
+   "compound",
+   "compound",
+   "senyawa"
+  ],
+  [
+   "comprehensive",
+   "comprehensive",
+   "luas"
+  ],
+  [
+   "concept",
+   "concept",
+   "konsep"
+  ],
+  [
+   "conduct",
+   "conduct",
+   "mengadakan"
+  ],
+  [
+   "conflict",
+   "conflict",
+   "konflik"
+  ],
+  [
+   "conform",
+   "conform",
+   "sesuai"
+  ],
+  [
+   "consequent",
+   "consequent",
+   "yg adalah akibat"
   ]
  ],
  "th": [
@@ -905,11 +905,6 @@
    "ชัดเจน"
   ],
   [
-   "appropriate",
-   "appropriate",
-   "เหมาะสม"
-  ],
-  [
    "approximate",
    "approximate",
    "ประมาณ"
@@ -920,24 +915,9 @@
    "สมมติ"
   ],
   [
-   "assure",
-   "assure",
-   "รับรอง"
-  ],
-  [
    "behalf",
    "behalf",
    "ตัวแทน"
-  ],
-  [
-   "bond",
-   "bond",
-   "พันธบัตร"
-  ],
-  [
-   "circumstance",
-   "circumstance",
-   "กรณี"
   ],
   [
    "clarify",
@@ -965,14 +945,34 @@
    "ชดเชย"
   ],
   [
-   "complement",
-   "complement",
-   "เสริม"
-  ],
-  [
    "component",
    "component",
    "ส่วนประกอบ"
+  ],
+  [
+   "compound",
+   "compound",
+   "สารประกอบ"
+  ],
+  [
+   "comprehensive",
+   "comprehensive",
+   "ครอบคลุม"
+  ],
+  [
+   "concept",
+   "concept",
+   "แนวคิด"
+  ],
+  [
+   "consequent",
+   "consequent",
+   "เป็นผลเนื่องมาจาก"
+  ],
+  [
+   "constitute",
+   "constitute",
+   "เป็น"
   ]
  ],
  "zh": [
@@ -1007,11 +1007,6 @@
    "邻近的"
   ],
   [
-   "albeit",
-   "albeit",
-   "尽管"
-  ],
-  [
    "alter",
    "alter",
    "改变"
@@ -1022,39 +1017,14 @@
    "预料"
   ],
   [
-   "apparent",
-   "apparent",
-   "明显的"
-  ],
-  [
-   "appropriate",
-   "appropriate",
-   "适当"
-  ],
-  [
-   "approximate",
-   "approximate",
-   "大概"
-  ],
-  [
    "assume",
    "assume",
    "承担"
   ],
   [
-   "assure",
-   "assure",
-   "保证"
-  ],
-  [
    "behalf",
    "behalf",
    "代表"
-  ],
-  [
-   "bond",
-   "bond",
-   "券"
   ],
   [
    "circumstance",
@@ -1067,34 +1037,64 @@
    "阐明"
   ],
   [
-   "coherent",
-   "coherent",
-   "相干"
+   "concept",
+   "concept",
+   "概念"
   ],
   [
-   "coincide",
-   "coincide",
-   "重合"
+   "conduct",
+   "conduct",
+   "进行"
   ],
   [
-   "commodity",
-   "commodity",
-   "商品"
+   "conflict",
+   "conflict",
+   "冲突"
   ],
   [
-   "compensate",
-   "compensate",
-   "补偿"
+   "conform",
+   "conform",
+   "符合"
   ],
   [
-   "complement",
-   "complement",
-   "补充"
+   "consequent",
+   "consequent",
+   "连续的"
   ],
   [
-   "component",
-   "component",
-   "部件"
+   "constant",
+   "constant",
+   "常"
+  ],
+  [
+   "contrary",
+   "contrary",
+   "相反"
+  ],
+  [
+   "convert",
+   "convert",
+   "变换"
+  ],
+  [
+   "core",
+   "core",
+   "核心"
+  ],
+  [
+   "corporate",
+   "corporate",
+   "法人的"
+  ],
+  [
+   "debate",
+   "debate",
+   "争论"
+  ],
+  [
+   "derive",
+   "derive",
+   "派生"
   ]
  ],
  "ja": [
@@ -1129,11 +1129,6 @@
    "隣接"
   ],
   [
-   "albeit",
-   "albeit",
-   "とはいえ"
-  ],
-  [
    "alter",
    "alter",
    "変える"
@@ -1149,34 +1144,14 @@
    "自明"
   ],
   [
-   "appropriate",
-   "appropriate",
-   "適切な"
-  ],
-  [
-   "approximate",
-   "approximate",
-   "近似"
-  ],
-  [
    "assume",
    "assume",
    "決め込む"
   ],
   [
-   "assure",
-   "assure",
-   "請け合う"
-  ],
-  [
    "behalf",
    "behalf",
    "代理して"
-  ],
-  [
-   "bond",
-   "bond",
-   "ボンド"
   ],
   [
    "circumstance",
@@ -1199,24 +1174,49 @@
    "一致する"
   ],
   [
-   "commodity",
-   "commodity",
-   "商品"
-  ],
-  [
    "compensate",
    "compensate",
    "補う"
   ],
   [
-   "complement",
-   "complement",
-   "補体"
+   "concept",
+   "concept",
+   "コンセプト"
   ],
   [
-   "component",
-   "component",
-   "成分"
+   "conduct",
+   "conduct",
+   "行なう"
+  ],
+  [
+   "conflict",
+   "conflict",
+   "コンフリクト"
+  ],
+  [
+   "conform",
+   "conform",
+   "従う"
+  ],
+  [
+   "constant",
+   "constant",
+   "コンスタント"
+  ],
+  [
+   "constitute",
+   "constitute",
+   "構成する"
+  ],
+  [
+   "contrary",
+   "contrary",
+   "相反"
+  ],
+  [
+   "convert",
+   "convert",
+   "コンバート"
   ]
  ],
  "ko": [
@@ -1251,11 +1251,6 @@
    "인접한"
   ],
   [
-   "albeit",
-   "albeit",
-   "비록 ~이지만"
-  ],
-  [
    "alter",
    "alter",
    "변경하다"
@@ -1271,11 +1266,6 @@
    "분명한"
   ],
   [
-   "appropriate",
-   "appropriate",
-   "적절한"
-  ],
-  [
    "approximate",
    "approximate",
    "대략적인"
@@ -1286,19 +1276,9 @@
    "추정하다"
   ],
   [
-   "assure",
-   "assure",
-   "장담하다"
-  ],
-  [
    "behalf",
    "behalf",
    "위함"
-  ],
-  [
-   "bond",
-   "bond",
-   "결합"
   ],
   [
    "circumstance",
@@ -1313,7 +1293,7 @@
   [
    "coherent",
    "coherent",
-   "조리 있는"
+   "일관성 있는"
   ],
   [
    "coincide",
@@ -1331,14 +1311,34 @@
    "보상하다"
   ],
   [
-   "complement",
-   "complement",
-   "보완하다"
-  ],
-  [
    "component",
    "component",
    "부품"
+  ],
+  [
+   "compound",
+   "compound",
+   "합성물"
+  ],
+  [
+   "comprehensive",
+   "comprehensive",
+   "전체적"
+  ],
+  [
+   "concept",
+   "concept",
+   "개념"
+  ],
+  [
+   "conduct",
+   "conduct",
+   "수행하다"
+  ],
+  [
+   "conflict",
+   "conflict",
+   "갈등"
   ]
  ],
  "hi": [
@@ -1393,11 +1393,6 @@
    "प्रकट"
   ],
   [
-   "appropriate",
-   "appropriate",
-   "उपयुक्त"
-  ],
-  [
    "approximate",
    "approximate",
    "लग-भग"
@@ -1408,24 +1403,9 @@
    "मान लेना"
   ],
   [
-   "assure",
-   "assure",
-   "भरोसा दिलाना"
-  ],
-  [
    "behalf",
    "behalf",
    "पक्ष"
-  ],
-  [
-   "bond",
-   "bond",
-   "बंधन"
-  ],
-  [
-   "circumstance",
-   "circumstance",
-   "परिस्थिति"
   ],
   [
    "clarify",
@@ -1453,14 +1433,34 @@
    "मुआवज़ा देना"
   ],
   [
-   "complement",
-   "complement",
-   "इज़ाफ़ा करना"
-  ],
-  [
    "component",
    "component",
    "अवयव"
+  ],
+  [
+   "compound",
+   "compound",
+   "अहाता"
+  ],
+  [
+   "comprehensive",
+   "comprehensive",
+   "विस्तृत"
+  ],
+  [
+   "concept",
+   "concept",
+   "संकल्पना"
+  ],
+  [
+   "consequent",
+   "consequent",
+   "अनुगामी"
+  ],
+  [
+   "constitute",
+   "constitute",
+   "बनाना"
   ]
  ],
  "ar": [
@@ -1468,16 +1468,6 @@
    "abandon",
    "abandon",
    "تخلى"
-  ],
-  [
-   "accommodate",
-   "accommodate",
-   "كيف"
-  ],
-  [
-   "acknowledge",
-   "acknowledge",
-   "اعترف"
   ],
   [
    "acquire",
@@ -1495,11 +1485,6 @@
    "متاخم"
   ],
   [
-   "albeit",
-   "albeit",
-   "ولو"
-  ],
-  [
    "alter",
    "alter",
    "تغير"
@@ -1515,34 +1500,14 @@
    "واضح"
   ],
   [
-   "appropriate",
-   "appropriate",
-   "ملائم"
-  ],
-  [
-   "approximate",
-   "approximate",
-   "تقريبي"
-  ],
-  [
    "assume",
    "assume",
    "افترض"
   ],
   [
-   "assure",
-   "assure",
-   "أكد"
-  ],
-  [
    "behalf",
    "behalf",
    "لأجل مصلحة"
-  ],
-  [
-   "bond",
-   "bond",
-   "رباط"
   ],
   [
    "circumstance",
@@ -1555,56 +1520,76 @@
    "وضح"
   ],
   [
-   "coherent",
-   "coherent",
-   "متماسك"
-  ],
-  [
    "coincide",
    "coincide",
    "تزامن"
   ],
   [
-   "commodity",
-   "commodity",
-   "سلعة"
+   "concept",
+   "concept",
+   "مفهوم"
   ],
   [
-   "compensate",
-   "compensate",
-   "عوض على"
+   "conduct",
+   "conduct",
+   "تصرف"
   ],
   [
-   "complement",
-   "complement",
-   "تمم"
+   "conflict",
+   "conflict",
+   "صراع"
   ],
   [
-   "component",
-   "component",
-   "عنصر"
+   "conform",
+   "conform",
+   "تكيف"
+  ],
+  [
+   "constant",
+   "constant",
+   "ثابت"
+  ],
+  [
+   "contrary",
+   "contrary",
+   "مضاد"
+  ],
+  [
+   "convert",
+   "convert",
+   "تحول"
+  ],
+  [
+   "core",
+   "core",
+   "جوهر"
+  ],
+  [
+   "corporate",
+   "corporate",
+   "شركة كبرى"
+  ],
+  [
+   "debate",
+   "debate",
+   "مناظرة"
+  ],
+  [
+   "deduce",
+   "deduce",
+   "استنتج"
+  ],
+  [
+   "derive",
+   "derive",
+   "اشتق"
   ]
  ],
  "ru": [
   [
-   "relevant",
-   "relevant",
-   "релевантный"
-  ],
-  [
    "abandon",
    "abandon",
    "покидать"
-  ],
-  [
-   "accommodate",
-   "accommodate",
-   "вмещать"
-  ],
-  [
-   "acknowledge",
-   "acknowledge",
-   "сознавать"
   ],
   [
    "acquire",
@@ -1622,11 +1607,6 @@
    "соседний"
   ],
   [
-   "albeit",
-   "albeit",
-   "хотя"
-  ],
-  [
    "alter",
    "alter",
    "изменять"
@@ -1637,39 +1617,14 @@
    "предвидеть"
   ],
   [
-   "apparent",
-   "apparent",
-   "очевидный"
-  ],
-  [
-   "appropriate",
-   "appropriate",
-   "соответствующий"
-  ],
-  [
-   "approximate",
-   "approximate",
-   "приблизительный"
-  ],
-  [
    "assume",
    "assume",
    "предполагать"
   ],
   [
-   "assure",
-   "assure",
-   "гарантировать"
-  ],
-  [
    "behalf",
    "behalf",
    "от имени"
-  ],
-  [
-   "bond",
-   "bond",
-   "связь"
   ],
   [
    "circumstance",
@@ -1682,29 +1637,74 @@
    "прояснить"
   ],
   [
-   "coherent",
-   "coherent",
-   "последовательный"
+   "concept",
+   "concept",
+   "концепция"
   ],
   [
-   "coincide",
-   "coincide",
-   "совпадать"
+   "conduct",
+   "conduct",
+   "руководить"
   ],
   [
-   "commodity",
-   "commodity",
-   "товар"
+   "conflict",
+   "conflict",
+   "конфликт"
   ],
   [
-   "compensate",
-   "compensate",
-   "компенсировать"
+   "conform",
+   "conform",
+   "соответствовать"
   ],
   [
-   "complement",
-   "complement",
-   "дополнять"
+   "constant",
+   "constant",
+   "постоянный"
+  ],
+  [
+   "convert",
+   "convert",
+   "конвертировать"
+  ],
+  [
+   "core",
+   "core",
+   "ядро"
+  ],
+  [
+   "corporate",
+   "corporate",
+   "корпоративный"
+  ],
+  [
+   "debate",
+   "debate",
+   "дебаты"
+  ],
+  [
+   "derive",
+   "derive",
+   "получать"
+  ],
+  [
+   "devote",
+   "devote",
+   "посвящать"
+  ],
+  [
+   "differentiate",
+   "differentiate",
+   "дифференцировать"
+  ],
+  [
+   "diverse",
+   "diverse",
+   "разнообразный"
+  ],
+  [
+   "dominate",
+   "dominate",
+   "доминировать"
   ]
  ],
  "tr": [
@@ -1712,11 +1712,6 @@
    "abandon",
    "abandon",
    "vazgeçmek"
-  ],
-  [
-   "accommodate",
-   "accommodate",
-   "yerleştirmek"
   ],
   [
    "acknowledge",
@@ -1729,19 +1724,9 @@
    "elde etmek"
   ],
   [
-   "adequate",
-   "adequate",
-   "yeterli"
-  ],
-  [
    "adjacent",
    "adjacent",
    "bitişik"
-  ],
-  [
-   "albeit",
-   "albeit",
-   "gerçi"
   ],
   [
    "alter",
@@ -1754,29 +1739,9 @@
    "beklemek"
   ],
   [
-   "apparent",
-   "apparent",
-   "açık"
-  ],
-  [
-   "appropriate",
-   "appropriate",
-   "uygun"
-  ],
-  [
-   "approximate",
-   "approximate",
-   "yaklaşık"
-  ],
-  [
    "assume",
    "assume",
    "üstlenmek"
-  ],
-  [
-   "assure",
-   "assure",
-   "garanti etmek"
   ],
   [
    "behalf",
@@ -1784,49 +1749,84 @@
    "adına"
   ],
   [
-   "bond",
-   "bond",
-   "bağ"
-  ],
-  [
    "circumstance",
    "circumstance",
    "durum"
   ],
   [
-   "clarify",
-   "clarify",
-   "açıklamak"
+   "concept",
+   "concept",
+   "kavram"
   ],
   [
-   "coherent",
-   "coherent",
-   "tutarlı"
+   "conduct",
+   "conduct",
+   "yönetmek"
   ],
   [
-   "coincide",
-   "coincide",
-   "rastlamak"
+   "conflict",
+   "conflict",
+   "anlaşmazlık"
   ],
   [
-   "commodity",
-   "commodity",
-   "emtia"
+   "conform",
+   "conform",
+   "uymak"
   ],
   [
-   "compensate",
-   "compensate",
-   "karşılamak"
+   "constant",
+   "constant",
+   "sabit"
   ],
   [
-   "complement",
-   "complement",
-   "tamamlamak"
+   "convert",
+   "convert",
+   "dönüştürmek"
   ],
   [
-   "component",
-   "component",
-   "bileşen"
+   "core",
+   "core",
+   "çekirdek"
+  ],
+  [
+   "corporate",
+   "corporate",
+   "tüzel"
+  ],
+  [
+   "debate",
+   "debate",
+   "çekişme"
+  ],
+  [
+   "derive",
+   "derive",
+   "türetmek"
+  ],
+  [
+   "devote",
+   "devote",
+   "adamak"
+  ],
+  [
+   "dispose",
+   "dispose",
+   "düzenlemek"
+  ],
+  [
+   "diverse",
+   "diverse",
+   "çeşitli"
+  ],
+  [
+   "dominate",
+   "dominate",
+   "hakim olmak"
+  ],
+  [
+   "edit",
+   "edit",
+   "yayına hazırlamak"
   ]
  ]
 }
