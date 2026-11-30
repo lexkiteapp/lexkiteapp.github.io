@@ -145,7 +145,7 @@ FSRS 动态间隔调优闭环：
 ### 法则四：化整为零，利用碎片化时间消灭日常复习
 每天早起洗漱、地铁通勤、午休间隙，打开软件快速刷掉 20 到 30 张到期卡片。**永远不要让待复习卡片积压超过两天**，避免形成心理压力甚至导致复习债务崩溃。
 
-若想在扎实背词的同时系统强化读写实战，建议配合研读我们的[雅思阅读定位技巧](/zh/blog/ya-si-yue-du-skimming-scanning/)，同时参考[英语语法基础规则](/zh/blog/ying-yu-yu-fa-ji-chu-gui-ze/)理清句子骨架，结合[英语介词in on at用法](/zh/blog/ying-yu-jie-ci-in-on-at-yong-fa/)与[英语情态动词用法攻略](/zh/blog/ying-yu-qing-tai-dong-ci-can-could-should-must/)构建全方位的语言运用直觉。你也可以随时查阅我们的[词汇与学习方法库](/samples/)获取更多备考灵感。
+若想在扎实背词的同时系统强化读写实战，建议配合研读我们的[雅思阅读定位技巧](/zh/blog/ya-si-yue-du-skimming-scanning/)，同时参考[英语语法基础规则](/zh/blog/ying-yu-yu-fa-ji-chu-gui-ze/)理清句子骨架，结合[英语介词in on at用法](/zh/blog/ying-yu-jie-ci-in-on-at-yong-fa/)与[英语情态动词用法攻略](/zh/blog/ying-yu-qing-tai-dong-ci-can-could-should-must/)构建全方位的语言运用直觉。你也可以随时查阅我们的[词汇与学习方法库](/en/samples/)获取更多备考灵感。
 
 > 延伸阅读: [如何用英语思维思考全攻略：告别脑中中文翻译卡顿的四步阶梯沉浸训练法](/zh/blog/ru-he-yong-ying-yu-si-wei-bu-fan-yi/)
 

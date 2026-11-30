@@ -132,7 +132,7 @@ Este es el formato donde más puntos se pierden por sobreanálisis:
 
 Consolida tu preparación integral revisando nuestros [consejos para IELTS Listening](/es/blog/consejos-ielts-listening/) y aprende a estructurar ensayos con [consejos para IELTS Writing Task 2](/es/blog/consejos-ielts-writing-task-2/).
 
-Para ampliar el léxico académico necesario para detectar paráfrasis en el texto, consulta nuestra guía sobre [cómo aprender vocabulario en inglés](/es/blog/como-aprender-vocabulario-en-ingles/) y domina la distinción de tiempos verbales con [present perfect vs past simple](/es/blog/present-perfect-vs-past-simple/). Puedes revisar también [modelos de texto](/samples/) certificados para comparar estructuras.
+Para ampliar el léxico académico necesario para detectar paráfrasis en el texto, consulta nuestra guía sobre [cómo aprender vocabulario en inglés](/es/blog/como-aprender-vocabulario-en-ingles/) y domina la distinción de tiempos verbales con [present perfect vs past simple](/es/blog/present-perfect-vs-past-simple/). Puedes revisar también [modelos de texto](/en/samples/) certificados para comparar estructuras.
 
 Practica simulaciones completas con cronómetro en el [módulo de simulacro de examen](/app/#/mock) del Lexkite.
 

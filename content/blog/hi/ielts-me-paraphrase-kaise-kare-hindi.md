@@ -181,7 +181,7 @@ Task 2 के परिचयात्मक वाक्यों का अभ
 - **शर्त वाले वाक्य**: सटीक अर्थ संप्रेषण के लिए [अंग्रेजी Conditional Sentences के नियम](/hi/blog/conditional-sentences-in-english-rules-hindi/) समझें
 - **डिक्शनरी का सही उपयोग**: समृद्ध शब्दावली हेतु [English to English Dictionary का सही उपयोग](/hi/blog/english-to-english-dictionary-kaise-use-kare/) सीखें
 - **संयोजक शब्द**: विचारों को जोड़ने के लिए [अंग्रेजी Linking Words और Connectors गाइड](/hi/blog/linking-words-in-english-essay-writing-hindi/) का लाभ उठाएं
-- **प्रामाणिक वाक्य बैंक**: वास्तविक संदर्भों के लिए हमारे [प्रामाणिक उदाहरण वाक्य बैंक](/samples/) को देखें
+- **प्रामाणिक वाक्य बैंक**: वास्तविक संदर्भों के लिए हमारे [प्रामाणिक उदाहरण वाक्य बैंक](/en/samples/) को देखें
 
 {{youtube: | IELTS में Paraphrase कैसे करें 5 अचूक फॉर्मूले Band 8+}}
 

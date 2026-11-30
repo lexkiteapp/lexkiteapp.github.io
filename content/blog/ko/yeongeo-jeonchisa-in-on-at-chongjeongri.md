@@ -167,7 +167,7 @@ quiz: [
 * *on time:* 정각에, 시간표대로 늦지도 이르지도 않게 (*The train arrived on time.*)
 * *in time:* 늦지 않게 시간 맞춰, 아슬아슬하게 세이프하여 (*We arrived just in time for the opening ceremony.*)
 
-전치사의 쓰임새를 탄탄히 정리한 후에는 [영어 기초 문법 총정리](/ko/blog/yeongeo-gicho-munbeop-chongjeongri/)를 통해 전체 문장 구조를 복습하시고, [현재완료와 과거 시제 차이](/ko/blog/hyeonjaewanryo-gwageo-chai/)를 함께 공부하면 시제와 전치사의 결합 원리를 더욱 깊이 이해할 수 있습니다. 또한 [토플 라이팅 학술토론 템플릿](/ko/blog/toefl-ibt-academic-discussion-writing/)과 [아이엘츠 리딩 시간 단축 비법](/ko/blog/ielts-reading-skimming-scanning-gongbubeop/)을 통해 실전 독해와 영작에 전치사를 응용하는 법을 확인해 보세요. 유용한 예문은 [문법 자료실](/samples/)에서도 확인하실 수 있습니다.
+전치사의 쓰임새를 탄탄히 정리한 후에는 [영어 기초 문법 총정리](/ko/blog/yeongeo-gicho-munbeop-chongjeongri/)를 통해 전체 문장 구조를 복습하시고, [현재완료와 과거 시제 차이](/ko/blog/hyeonjaewanryo-gwageo-chai/)를 함께 공부하면 시제와 전치사의 결합 원리를 더욱 깊이 이해할 수 있습니다. 또한 [토플 라이팅 학술토론 템플릿](/ko/blog/toefl-ibt-academic-discussion-writing/)과 [아이엘츠 리딩 시간 단축 비법](/ko/blog/ielts-reading-skimming-scanning-gongbubeop/)을 통해 실전 독해와 영작에 전치사를 응용하는 법을 확인해 보세요. 유용한 예문은 [문법 자료실](/en/samples/)에서도 확인하실 수 있습니다.
 
 {{cta: /app/#/grammar | Lexkite에서 영어 전치사 및 문법 완성하기}}
 

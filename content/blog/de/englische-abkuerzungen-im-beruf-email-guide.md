@@ -58,7 +58,7 @@ In der modernen internationalen Geschäftswelt gehören **englische abkürzungen
 
 Doch die Entscheidung, wann und in welchem Ton diese Kürzel eingesetzt werden, unterscheidet professionelles Feingefühl von unbedachter Beiläufigkeit. Unverständlicher Jargon gegenüber externen Kunden kann irritieren oder unhöflich wirken, während das Missverstehen grundlegender Abkürzungen internationaler Kollegen zu kostspieligen Verzögerungen bei Fristen führen kann.
 
-Um Ihre schriftliche Kommunikation weiter zu professionalisieren, lesen Sie unsere Anleitung zum Thema [Business English E-Mail schreiben](/de/blog/business-english-email-schreiben/) und erweitern Sie Ihr Repertoire mit [englische Redewendungen im Beruf](/de/blog/englische-redewendungen-im-beruf/). Vertiefende Fachbegriffe finden Sie auch in unserem [Vokabelkatalog](/vocabulary/) auf Lexkite.
+Um Ihre schriftliche Kommunikation weiter zu professionalisieren, lesen Sie unsere Anleitung zum Thema [Business English E-Mail schreiben](/de/blog/business-english-email-schreiben/) und erweitern Sie Ihr Repertoire mit [englische Redewendungen im Beruf](/de/blog/englische-redewendungen-im-beruf/). Vertiefende Fachbegriffe finden Sie auch in unserem [Vokabelkatalog](/en/vocabulary/) auf Lexkite.
 
 ![Suche nach resilient im Lexkite-Wörterbuch mit IPA-Lautschrift](media:dict "Abfrage des akademischen Begriffs resilient mit IPA-Lautschrift und Praxisbeispielen im Lexkite Online-Wörterbuch")
 

@@ -154,7 +154,7 @@ Band 7.5 이상의 고득점을 달성하려면 자연스러운 학술 연어(Co
 - **기술 및 AI 어휘**: 최신 출제 트렌드 [IELTS 테크놀로지 및 AI 어휘 콜로케이션](/ko/blog/ielts-technology-ai-daneo-collocation/)
 - **리스닝 훈련법**: 취약 음성을 극복하는 [영어 딕테이션 청독 공부법](/ko/blog/yeongeo-dictation-cheuksa-gongbubeop/)
 - **어휘 암기 비법**: 단어 망각을 방지하는 [간격 반복 단어 암기 FSRS 알고리즘](/ko/blog/gangeok-banbok-daneo-amgi-fsrs/)
-- **실전 회화 자료**: 원어민의 자연스러운 표현 모음 [영어 회화 및 대화 샘플](/samples/)
+- **실전 회화 자료**: 원어민의 자연스러운 표현 모음 [영어 회화 및 대화 샘플](/en/samples/)
 
 {{youtube: | IELTS 환경 단어 및 기후변화 아카데믹 콜로케이션 35선}}
 

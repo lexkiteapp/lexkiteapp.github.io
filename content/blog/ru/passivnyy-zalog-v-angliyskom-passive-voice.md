@@ -166,7 +166,7 @@ quiz: [
 - *We must look into this discrepancy.* -> *This discrepancy must be looked into.*
 - *The committee approved of the initiative.* -> *The initiative was approved of.*
 
-Чтобы не допускать досадных промахов с выпавшими предлогами, фиксируйте сложные сочетания в [журнал повторения ошибок](/app/#/mistakes) и используйте материалы в [справочнике по грамматике](/ngu-phap/).
+Чтобы не допускать досадных промахов с выпавшими предлогами, фиксируйте сложные сочетания в [журнал повторения ошибок](/app/#/mistakes) и используйте материалы в [справочнике по грамматике](/en/grammar/).
 
 Безупречное владение пассивным залогом — непременное условие для получения высокого балла в [ielts writing task 1 графики](/ru/blog/ielts-writing-task-1-opisanie-grafikov-i-tablits/). А для плавного произнесения вспомогательных глаголов в устной речи обязательно изучите, как строится [связная речь в английском](/ru/blog/connected-speech-v-angliyskom-svyaznaya-rech/).
 

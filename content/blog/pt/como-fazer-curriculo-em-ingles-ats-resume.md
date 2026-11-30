@@ -18,7 +18,7 @@ qualityScore: 95
 
 Ao se candidatar para vagas remotas internacionais, multinacionais ou processos seletivos de imigração, seu documento de apresentação raramente vai direto para as mãos de um recrutador humano. Antes que qualquer profissional de recursos humanos leia sua trajetória, o arquivo passa por um software automatizado de triagem chamado **ATS (Applicant Tracking System)**. Se você não souber **como fazer currículo em inglês ats**, mais de 75% dos currículos qualificados são descartados logo na primeira triagem por causa de falhas de formatação ou falta de palavras-chave estratégicas.
 
-Elaborar um currículo em inglês de alto impacto não exige designs complexos feitos no Canva nem paletas de cores extravagantes. Pelo contrário: os robôs de leitura e os recrutadores globais valorizam fontes limpas, hierarquia lógica, cabeçalhos padronizados e verbos de ação dinâmicos (*Action Verbs*) acompanhados por resultados mensuráveis. Para construir o repertório linguístico indispensável para o mercado de trabalho, confira também nosso [vocabulário de inglês por tópicos](/pt/tu-vung/).
+Elaborar um currículo em inglês de alto impacto não exige designs complexos feitos no Canva nem paletas de cores extravagantes. Pelo contrário: os robôs de leitura e os recrutadores globais valorizam fontes limpas, hierarquia lógica, cabeçalhos padronizados e verbos de ação dinâmicos (*Action Verbs*) acompanhados por resultados mensuráveis. Para construir o repertório linguístico indispensável para o mercado de trabalho, confira também nosso [vocabulário de inglês por tópicos](/en/vocabulary/).
 
 ## O que é um sistema ATS e como funciona a triagem automática?
 

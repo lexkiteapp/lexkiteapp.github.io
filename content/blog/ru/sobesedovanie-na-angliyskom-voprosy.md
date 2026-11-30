@@ -84,7 +84,7 @@ qualityScore: 94
 - Говорите о стремлении к новым масштабам задач: *"I am immensely grateful for the opportunities at my previous company, where I built a solid foundation. However, I reached a ceiling in terms of architectural scope and am now seeking an environment with larger distributed challenges."*
 - При описании неудачи фокусируйтесь на том, какой урок вы извлекли и как перестроили рабочие процессы.
 
-Практикуйте монологи на [интерактивном тренажере устной речи](/#/practice/learn), развивайте беглость в [комнате разговорной практики](/#/speaking) и тестируйте свои речевые шаблоны на странице [материалы по разговорному английскому](/speaking/).
+Практикуйте монологи на [интерактивном тренажере устной речи](/#/practice/learn), развивайте беглость в [комнате разговорной практики](/#/speaking) и тестируйте свои речевые шаблоны на странице [материалы по разговорному английскому](/en/speaking/).
 
 {{youtube: | Как пройти собеседование на английском: топ-10 вопросов и техника STAR}}
 

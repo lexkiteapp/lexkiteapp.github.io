@@ -58,7 +58,7 @@ Dans le contexte des affaires internationales modernes, la maîtrise des **abré
 
 Néanmoins, connaître le moment opportun et le degré de formalisme adapté pour les utiliser marque la frontière entre un professionnalisme irréprochable et un manque de discernement. Utiliser des termes abscons avec un client externe risque de provoquer des confusions désagréables, tandis qu ignorer les abréviations courantes de ses collègues anglophones peut entraîner d importants retards dans le suivi des projets.
 
-Pour consolider vos compétences rédactionnelles, découvrez notre dossier sur la méthode pour [rédiger un e-mail professionnel en anglais](/fr/blog/rediger-email-professionnel-anglais/) et perfectionnez vos interactions orales grâce aux [expressions idiomatiques en anglais au travail](/fr/blog/expressions-idiomatiques-anglais-au-travail/). Vous pouvez également explorer nos listes thématiques sur le [catalogue de vocabulaire](/vocabulary/) de Lexkite.
+Pour consolider vos compétences rédactionnelles, découvrez notre dossier sur la méthode pour [rédiger un e-mail professionnel en anglais](/fr/blog/rediger-email-professionnel-anglais/) et perfectionnez vos interactions orales grâce aux [expressions idiomatiques en anglais au travail](/fr/blog/expressions-idiomatiques-anglais-au-travail/). Vous pouvez également explorer nos listes thématiques sur le [catalogue de vocabulaire](/en/vocabulary/) de Lexkite.
 
 ![Recherche du terme formel resilient dans le dictionnaire Lexkite avec phonétique IPA](media:dict "Consultation du mot académique resilient avec sa transcription phonétique IPA et des exemples pratiques dans le dictionnaire Lexkite")
 

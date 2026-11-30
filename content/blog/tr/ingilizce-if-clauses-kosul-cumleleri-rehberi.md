@@ -52,7 +52,7 @@ quiz: [
 ---
 İngilizce öğrenen Türk öğrencilerin ve sınav adaylarının en çok zorlandığı dilbilgisi konularının başında **ingilizce if clauses** ve koşul cümleleri gelmektedir. Türkçede şart kipi (-se / -sa) neredeyse her zaman diliminde aynı ek mantığıyla kullanılırken, İngilizcede olayın gerçekleşme olasılığına ve zaman boyutuna bağlı olarak katı formüller (Type 0, 1, 2, 3 ve Mixed Conditionals) bulunmaktadır.
 
-Koşul cümlelerine tam anlamıyla hakim olmak, yalnızca YDS, YÖKDİL, TOEFL ve IELTS gibi sınavlarda yüksek puan almanızı sağlamakla kalmaz; aynı zamanda iş hayatında, müzakerelerde ve akademik yazışmalarda kendinizi çok daha yetkin ifade etmenize olanak tanır. Bilgilerinizi pekiştirmek için Lexkite'ın [kapsamlı gramer kursu](/app/#/grammar) üzerinden pratik yapabilir ve [akıllı kelime tekrarı](/app/#/review) ile fiil çekimlerini otomatikleştirebilirsiniz. Ayrıca dilbilgisi haritanızı zenginleştirmek için [genel gramer rehberi](/ngu-phap/) sayfamıza göz atabilirsiniz.
+Koşul cümlelerine tam anlamıyla hakim olmak, yalnızca YDS, YÖKDİL, TOEFL ve IELTS gibi sınavlarda yüksek puan almanızı sağlamakla kalmaz; aynı zamanda iş hayatında, müzakerelerde ve akademik yazışmalarda kendinizi çok daha yetkin ifade etmenize olanak tanır. Bilgilerinizi pekiştirmek için Lexkite'ın [kapsamlı gramer kursu](/app/#/grammar) üzerinden pratik yapabilir ve [akıllı kelime tekrarı](/app/#/review) ile fiil çekimlerini otomatikleştirebilirsiniz. Ayrıca dilbilgisi haritanızı zenginleştirmek için [genel gramer rehberi](/en/grammar/) sayfamıza göz atabilirsiniz.
 
 Bu kapsamlı rehberde, tüm If Clause türlerini, zaman uyumlarını, devrik (inversion) yapıları ve sınavlarda puan kazandıran püf noktalarını adım adım inceleyeceğiz.
 

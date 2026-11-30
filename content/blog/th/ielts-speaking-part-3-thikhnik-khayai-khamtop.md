@@ -140,7 +140,7 @@ Having said that, loyalty can sometimes tip into aggression, as seen in occasion
    - *"Well, if we think about this from a social standpoint, it could be said that..."*
 3. **ทวนคำศัพท์จากคำถามของกรรมการเป๊ะๆ:** พยายามใช้คำไวพจน์ (Synonyms) หรือเปลี่ยนหน้าที่ของคำ (Part of Speech) เพื่อโชว์คลังคำศัพท์ที่ยืดหยุ่น
 
-เพื่อฝึกจังหวะการพูดภาษาอังกฤษให้เป็นธรรมชาติ แนะนำให้อ่านคู่มือ [Sentence Stress ภาษาอังกฤษ](/th/blog/sentence-stress-phasa-angkrit-thikhnik/) และเทคนิค [Shadowing ฝึกพูดภาษาอังกฤษ](/th/blog/thikhnik-shadowing-fuek-phut-phasa-angkrit/) ร่วมด้วย และเสริมคลังศัพท์ผ่าน [คลังคำศัพท์ภาษาอังกฤษวิชาการ](/th/tu-vung/) บนแพลตฟอร์ม Lexkite
+เพื่อฝึกจังหวะการพูดภาษาอังกฤษให้เป็นธรรมชาติ แนะนำให้อ่านคู่มือ [Sentence Stress ภาษาอังกฤษ](/th/blog/sentence-stress-phasa-angkrit-thikhnik/) และเทคนิค [Shadowing ฝึกพูดภาษาอังกฤษ](/th/blog/thikhnik-shadowing-fuek-phut-phasa-angkrit/) ร่วมด้วย และเสริมคลังศัพท์ผ่าน [คลังคำศัพท์ภาษาอังกฤษวิชาการ](/en/vocabulary/) บนแพลตฟอร์ม Lexkite
 
 {{youtube: | รวมเทคนิคการขยายคำตอบและคิดวิเคราะห์เชิงลึกใน IELTS Speaking Part 3}}
 

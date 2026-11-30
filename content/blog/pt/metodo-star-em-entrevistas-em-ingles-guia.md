@@ -109,7 +109,7 @@ Substitua verbos genéricos e passivos como *"helped"* ou *"worked with"* por te
 | **pioneer** | Introduzir inovação pioneira | *"I pioneered the adoption of automated infrastructure-as-code testing frameworks."* |
 | **quantify** | Mensurar com rigor métrico | *"I quantified operational risk exposures and presented a probabilistic cost model to the CFO."* |
 
-Se você deseja enriquecer seu repertório de termos corporativos e técnicos, consulte a [biblioteca de vocabulário do Lexkite](/pt/tu-vung/).
+Se você deseja enriquecer seu repertório de termos corporativos e técnicos, consulte a [biblioteca de vocabulário do Lexkite](/en/vocabulary/).
 
 ---
 

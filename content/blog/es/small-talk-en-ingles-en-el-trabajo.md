@@ -18,7 +18,7 @@ qualityScore: 95
 
 En el entorno de empresas multinacionales y equipos de trabajo remoto global, el éxito profesional depende tanto de las habilidades técnicas como de la capacidad para entablar relaciones interpersonales fluidas. Mucho antes de firmar acuerdos estratégicos o debatir métricas en comités de dirección, los vínculos de confianza se forjan en los minutos previos a una reunión o junto a la máquina de café. Sin embargo, muchos profesionales hispanohablantes sienten inseguridad al iniciar una charla casual en inglés por temor a no saber cómo mantenerla viva.
 
-Dominar el **small talk en inglés** te permite romper el hielo con soltura, conectar con colegas internacionales de diferentes culturas y proyectar cercanía ejecutiva sin caer en silencios incómodos. Ya sea antes de una videollamada de equipo o durante el almuerzo en una conferencia internacional, la conversación informal es la base del networking moderno. Puedes explorar más patrones de diálogo en el [directorio de recursos de Lexkite](/samples/).
+Dominar el **small talk en inglés** te permite romper el hielo con soltura, conectar con colegas internacionales de diferentes culturas y proyectar cercanía ejecutiva sin caer en silencios incómodos. Ya sea antes de una videollamada de equipo o durante el almuerzo en una conferencia internacional, la conversación informal es la base del networking moderno. Puedes explorar más patrones de diálogo en el [directorio de recursos de Lexkite](/en/samples/).
 
 ![Pantalla del diccionario Lexkite mostrando la palabra resilient con pronunciación IPA y colocaciones](media:dict "Consulta frases conversacionales y colocaciones útiles para entablar charlas informales en Lexkite")
 

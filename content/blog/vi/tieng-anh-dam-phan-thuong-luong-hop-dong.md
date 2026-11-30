@@ -18,7 +18,7 @@ qualityScore: 95
 
 Trong môi trường kinh doanh quốc tế, bước vào bàn thương lượng hợp đồng với đối tác nước ngoài luôn đòi hỏi sự chuẩn bị kỹ lưỡng về cả chiến lược lẫn ngôn từ. Nhiều chuyên viên kinh doanh dù nắm rất chắc ưu thế sản phẩm nhưng khi đối thoại trực tiếp lại lúng túng, không biết cách nói giảm nói tránh để bảo vệ lợi ích công ty hoặc dùng từ ngữ quá cứng nhắc khiến bầu không khí trở nên căng thẳng.
 
-Làm chủ vốn từ và cấu trúc **tiếng anh đàm phán** sẽ mang lại cho bạn sự tự tin vượt trội để làm chủ thế trận. Đàm phán thương mại không phải là một cuộc tranh cãi hơn thua, mà là nghệ thuật thuyết phục tinh tế nhằm đạt được giải pháp đôi bên cùng có lợi (*win-win solution*). Để mở rộng thêm vốn thuật ngữ kinh tế và công sở, bạn có thể tham khảo [từ vựng tiếng Anh chuyên đề](/vi/tu-vung/) của chúng tôi.
+Làm chủ vốn từ và cấu trúc **tiếng anh đàm phán** sẽ mang lại cho bạn sự tự tin vượt trội để làm chủ thế trận. Đàm phán thương mại không phải là một cuộc tranh cãi hơn thua, mà là nghệ thuật thuyết phục tinh tế nhằm đạt được giải pháp đôi bên cùng có lợi (*win-win solution*). Để mở rộng thêm vốn thuật ngữ kinh tế và công sở, bạn có thể tham khảo [từ vựng tiếng Anh chuyên đề](/tu-vung/) của chúng tôi.
 
 ## 4 giai đoạn cốt lõi của một phiên đàm phán thương mại quốc tế
 

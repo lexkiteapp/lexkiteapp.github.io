@@ -18,7 +18,7 @@ qualityScore: 95
 
 Uluslararası iş dünyasında başarılı bir anlaşmaya imza atmak, yalnızca teknik bilgiye değil, aynı zamanda diplomatik bir dille ifade edilen **İngilizce müzakere kalıpları** konusundaki yetkinliğinize bağlıdır. Yabancı müşteriler, tedarikçiler veya küresel ortaklarla masaya oturduğunuzda şirketin kâr marjını korurken uzun vadeli güven ilişkisi inşa etmek profesyonel bir iletişim dengesi gerektirir.
 
-Deneyimli bir müzakereci, doğrudan "hayır" diyerek kapıları kapatmak yerine koşullu taviz (Conditional Concession) ilkesini benimser. Yani verilen her taviz, karşı taraftan alınan somut bir kazanımla dengelenir. Bu kapsamlı rehberde, ilk tanışma ve gündem belirlemeden fiyat pazarlığına, kilitlenmeleri aşmaktan nihai sözleşme imzasına kadar tüm aşamaları inceleyeceğiz. Temel iş terminolojinizi geliştirmek için [örnek kaynaklarımıza](/samples/) da göz atabilirsiniz.
+Deneyimli bir müzakereci, doğrudan "hayır" diyerek kapıları kapatmak yerine koşullu taviz (Conditional Concession) ilkesini benimser. Yani verilen her taviz, karşı taraftan alınan somut bir kazanımla dengelenir. Bu kapsamlı rehberde, ilk tanışma ve gündem belirlemeden fiyat pazarlığına, kilitlenmeleri aşmaktan nihai sözleşme imzasına kadar tüm aşamaları inceleyeceğiz. Temel iş terminolojinizi geliştirmek için [örnek kaynaklarımıza](/en/samples/) da göz atabilirsiniz.
 
 ![Lexkite sözlük ekranında resilient kelimesi tanımı telaffuz simgeleri ve eşdizimler](media:dict "Müzakere sürecinde ikna gücünü artıran resilient gibi kritik kelimeleri ve eşdizimleri Lexkite sözlüğünde inceleme")
 

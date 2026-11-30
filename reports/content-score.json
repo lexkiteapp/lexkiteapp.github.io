@@ -1,10 +1,10 @@
 {
- "total": 82.6,
+ "total": 82.3,
  "areas": {
   "vocab": {
    "name": "Kho từ",
-   "score": 62.9,
-   "coverage": 62.9,
+   "score": 60.1,
+   "coverage": 60.1,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -24,7 +24,7 @@
     },
     {
      "k": "collocation",
-     "have": 8174,
+     "have": 5065,
      "std": 20000,
      "w": 12,
      "future": false
@@ -38,14 +38,14 @@
     },
     {
      "k": "IPA Mỹ",
-     "have": 10618,
+     "have": 7079,
      "std": 20000,
      "w": 5,
      "future": false
     },
     {
      "k": "ảnh theo nghĩa",
-     "have": 8608,
+     "have": 8523,
      "std": 20000,
      "w": 15,
      "future": false
@@ -493,8 +493,8 @@
   },
   "learn": {
    "name": "Dễ học – dễ nhớ",
-   "score": 92.3,
-   "coverage": 92.3,
+   "score": 91.8,
+   "coverage": 91.8,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -514,7 +514,7 @@
     },
     {
      "k": "Bộ từ",
-     "have": 76.2,
+     "have": 74.1,
      "std": 100,
      "w": 25,
      "future": false
@@ -567,8 +567,8 @@
   },
   "target:es": {
    "name": "Đích es",
-   "score": 83.8,
-   "coverage": 83.8,
+   "score": 68.7,
+   "coverage": 68.7,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -588,14 +588,14 @@
     },
     {
      "k": "câu điền từ (3/điểm)",
-     "have": 495,
+     "have": 375,
      "std": 495,
      "w": 15,
      "future": true
     },
     {
      "k": "mục Can-do (15 ngôn ngữ)",
-     "have": 165,
+     "have": 125,
      "std": 150,
      "w": 10,
      "future": true
@@ -616,7 +616,7 @@
     },
     {
      "k": "kiểm tra cấp độ trong khóa",
-     "have": 40,
+     "have": 0,
      "std": 40,
      "w": 8,
      "future": true
@@ -625,8 +625,8 @@
   },
   "target:fr": {
    "name": "Đích fr",
-   "score": 100,
-   "coverage": 100,
+   "score": 90.9,
+   "coverage": 90.9,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -674,7 +674,7 @@
     },
     {
      "k": "kiểm tra cấp độ trong khóa",
-     "have": 40,
+     "have": 0,
      "std": 40,
      "w": 8,
      "future": true
@@ -683,8 +683,8 @@
   },
   "target:ja": {
    "name": "Đích ja",
-   "score": 66.3,
-   "coverage": 66.3,
+   "score": 28.8,
+   "coverage": 28.8,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -704,14 +704,14 @@
     },
     {
      "k": "câu điền từ (3/điểm)",
-     "have": 561,
+     "have": 0,
      "std": 495,
      "w": 15,
      "future": true
     },
     {
      "k": "mục Can-do (15 ngôn ngữ)",
-     "have": 187,
+     "have": 0,
      "std": 150,
      "w": 10,
      "future": true
@@ -732,7 +732,7 @@
     },
     {
      "k": "kiểm tra cấp độ trong khóa",
-     "have": 40,
+     "have": 0,
      "std": 40,
      "w": 8,
      "future": true
@@ -857,7 +857,7 @@
   },
   "target": {
    "name": "Ngôn ngữ đích",
-   "score": 76.5,
+   "score": 64.2,
    "coverage": 0,
    "pass": 100,
    "errors": 0,

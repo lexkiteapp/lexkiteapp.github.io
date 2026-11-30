@@ -18,7 +18,7 @@ qualityScore: 94
 
 Preparar el examen IELTS por cuenta propia puede parecer un desafío abrumador cuando no se cuenta con un tutor privado. Sin embargo, miles de estudiantes obtienen cada año una calificación de 6.5 o 7.0 sin pisar una academia costosa. La clave del éxito no radica en resolver exámenes de simulación sin control, sino en estructurar un riguroso **plan de estudio ielts autodidacta** basado en objetivos claros, hábitos constantes y una progresión lógica por fases.
 
-En este artículo analizaremos cómo diseñar un calendario de trabajo realista de cuatro fases, cómo distribuir tu tiempo diario entre las cuatro habilidades lingüísticas (Listening, Reading, Writing y Speaking) y qué herramientas tecnológicas aceleran la retención de vocabulario académico. Si estás empezando desde una base muy básica, te sugerimos consultar primero nuestra guía sobre [cómo aprender inglés desde cero](/es/blog/como-aprender-ingles-desde-cero-guia/). También puedes explorar nuestras listas de [vocabulario académico en inglés](/es/vocabulary/) para reforzar tu base léxica formal.
+En este artículo analizaremos cómo diseñar un calendario de trabajo realista de cuatro fases, cómo distribuir tu tiempo diario entre las cuatro habilidades lingüísticas (Listening, Reading, Writing y Speaking) y qué herramientas tecnológicas aceleran la retención de vocabulario académico. Si estás empezando desde una base muy básica, te sugerimos consultar primero nuestra guía sobre [cómo aprender inglés desde cero](/es/blog/como-aprender-ingles-desde-cero-guia/). También puedes explorar nuestras listas de [vocabulario académico en inglés](/en/vocabulary/) para reforzar tu base léxica formal.
 
 ## Diagnóstico inicial: conocer tu nivel real de partida
 

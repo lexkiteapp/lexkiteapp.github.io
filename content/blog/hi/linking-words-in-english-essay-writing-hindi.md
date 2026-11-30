@@ -149,7 +149,7 @@ qualityScore: 94
 
 अपने लेखन कौशल को परिष्कृत करने के लिए हमारे [प्रोफेशनल ईमेल राइटिंग गाइड](/hi/blog/professional-email-writing-in-hindi/) और [आईईएलटीएस राइटिंग टास्क 2 गाइड](/hi/blog/ielts-writing-task-2-hindi/) का अध्ययन करें। इसके साथ ही [TOEFL राइटिंग अकादमिक चर्चा गाइड](/hi/blog/toefl-writing-academic-discussion-guide-hindi/) और [आईईएलटीएस संपूर्ण तैयारी रणनीति](/hi/blog/ielts-ki-taiyari-kaise-kare/) भी आपकी तैयारी को पूर्णता प्रदान करेंगे।
 
-अपने लेखन को व्यवस्थित करने के लिए [Lexkite IELTS राइटिंग कक्ष](/#/write) की सहायता लें और समृद्ध मुहावरों के लिए [वाक्यांश नोटबुक](/#/phrases) देखें। हमारे [अकादमिक नमूना निबंध संसाधन](/samples/) में आपको श्रेष्ठ उदाहरण मिलेंगे।
+अपने लेखन को व्यवस्थित करने के लिए [Lexkite IELTS राइटिंग कक्ष](/#/write) की सहायता लें और समृद्ध मुहावरों के लिए [वाक्यांश नोटबुक](/#/phrases) देखें। हमारे [अकादमिक नमूना निबंध संसाधन](/en/samples/) में आपको श्रेष्ठ उदाहरण मिलेंगे।
 
 {{youtube: | वीडियो सुझाव: Linking Words in English in Hindi - Essay, Email और IELTS Writing के लिए Connectors}}
 

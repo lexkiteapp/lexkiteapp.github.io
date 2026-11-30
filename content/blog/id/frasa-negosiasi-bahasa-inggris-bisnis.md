@@ -18,7 +18,7 @@ qualityScore: 95
 
 Memasuki meja perundingan kontrak dengan mitra kerja internasional, vendor luar negeri, atau calon investor menuntut keahlian strategi sekaligus diplomasi berbahasa yang matang. Banyak profesional bisnis memahami betul keunggulan produk mereka, namun ketika berhadapan langsung dalam rapat, mereka merasa ragu-ragu, tidak tahu cara melunakkan penawaran balasan, atau menggunakan kalimat yang terlalu kaku sehingga memicu ketegangan yang tidak perlu.
 
-Menguasai pilihan kata dan pola kalimat **negosiasi bahasa inggris** yang tepat akan memberi Anda rasa percaya diri penuh untuk memimpin jalannya diskusi kerja sama. Dalam lanskap korporasi global, negosiasi bukanlah arena adu argumen untuk menjatuhkan lawan, melainkan proses komunikasi kolaboratif guna mencapai kesepakatan yang saling menguntungkan (*win-win solution*). Untuk memperkaya perbendaharaan kata formal Anda, silakan kunjungi halaman [kosakata bahasa Inggris](/id/tu-vung/).
+Menguasai pilihan kata dan pola kalimat **negosiasi bahasa inggris** yang tepat akan memberi Anda rasa percaya diri penuh untuk memimpin jalannya diskusi kerja sama. Dalam lanskap korporasi global, negosiasi bukanlah arena adu argumen untuk menjatuhkan lawan, melainkan proses komunikasi kolaboratif guna mencapai kesepakatan yang saling menguntungkan (*win-win solution*). Untuk memperkaya perbendaharaan kata formal Anda, silakan kunjungi halaman [kosakata bahasa Inggris](/en/vocabulary/).
 
 ## 4 Tahapan Utama dalam Negosiasi Bisnis Internasional
 

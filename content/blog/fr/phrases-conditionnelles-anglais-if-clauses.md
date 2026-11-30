@@ -138,7 +138,7 @@ Considérez ces phrases exemplaires :
 - *If you had listened to the warning, you wouldn't have made that costly mistake.* (Si tu avais écouté la mise en garde, tu n'aurais pas commis cette erreur coûteuse).
 - *She might have passed the examination if she had revised more consistently.* (Elle aurait peut-être réussi l'examen si elle avait révisé plus régulièrement).
 
-Pour éviter les confusions de formes verbales complexes, enregistrez vos doutes dans votre [carnet d erreurs ciblées](/app/#/mistakes) afin de revoir régulièrement les participes passés irréguliers. Vous pouvez également consulter notre [guide complet de grammaire](/ngu-phap/) pour consolider l'ensemble de votre socle linguistique.
+Pour éviter les confusions de formes verbales complexes, enregistrez vos doutes dans votre [carnet d erreurs ciblées](/app/#/mistakes) afin de revoir régulièrement les participes passés irréguliers. Vous pouvez également consulter notre [guide complet de grammaire](/en/grammar/) pour consolider l'ensemble de votre socle linguistique.
 
 ## Les conditionnels mixtes (Mixed Conditionals)
 
