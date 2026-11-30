@@ -55,8 +55,8 @@ const syncJs = () => window.AdminSync ? Promise.resolve() : new Promise(y => { c
     style();
     const ERR = { 'not-configured': 'Chưa cấu hình KEYS_ENC_KEY', 'too-fast': 'Thao tác quá nhanh – thử lại sau 1 phút', 'secret-in-label': 'Không dán khóa vào nhãn/ghi chú', 'secret-in-notes': 'Không dán khóa vào nhãn/ghi chú' };
     const msgOf = e => S(ERR[e.code] || 'Lỗi: {e}', { e: e.code || e.message });
-    const load = () => { writeHash(f); return kapi('list', f).then(d => { if (my !== gen) return; D = d; draw(); }).catch(e => { if (my === gen) box.innerHTML = `<div class="card"><p class="small">${esc(msgOf(e))}</p></div>`; }); };
-    box.innerHTML = `<div class="card"><p class="small muted">${S('Đang tải…')}</p></div>`;
+    const load = () => { writeHash(f); return kapi('list', f).then(d => { if (my !== gen) return; D = { configured: {}, providers: [], rows: [], summary: [], ...d }; draw(); }).catch(e => { if (my === gen) box.innerHTML = `<div class="card"><p class="small">${esc(msgOf(e))}</p></div>`; }); };
+    box.innerHTML = `<div class="card">${window.AdminSk ? AdminSk() : `<p class="small muted">${S('Đang tải…')}</p>`}</div>`;
     load();
     syncJs().then(() => { if (my === gen && window.AdminSync) AdminSync.watch(['keys'], () => (my === gen ? load() : null), { box, S }); }); // admin khác thêm/sửa/xóa khóa → thấy ngay, không tải lại
 
@@ -68,7 +68,7 @@ const syncJs = () => window.AdminSync ? Promise.resolve() : new Promise(y => { c
       const job = J.lexiconWordsPerDay ? Math.max(W.lexicon.words / J.lexiconWordsPerDay, (W.explain.gen + W.explain.judgeA) / J.explainCallsPerDay, W.scriptBank.scripts / J.scriptsPerDay) : 0;
       const d = Math.max(api, job); return Number.isFinite(d) && d < 1e5 ? d : null; };
     function capCard() {
-      if (CAP === undefined) { CAP = null; fetch('/data/ai-capacity.json', { cache: 'no-cache' }).then(r => (r.ok ? r.json() : false)).catch(() => false).then(c => { CAP = c; const el = box.querySelector('#kkCap'); if (el && my === gen) el.innerHTML = capCard(); }); return ''; }
+      if (CAP === undefined) { CAP = null; fetch('/data/ai-capacity.json', { cache: 'no-cache' }).then(r => (r.ok ? r.json() : false)).catch(() => false).then(c => { CAP = c && c.measured && c.workload ? c : false; const el = box.querySelector('#kkCap'); if (el && my === gen) el.innerHTML = capCard(); }); return ''; }
       if (!CAP) return CAP === false ? `<div class="card" style="margin-top:1rem"><p class="small muted">${S('chưa có số liệu sức chứa (scripts/ai-capacity.mjs)')}</p></div>` : '';
       const c = CAP, M = c.measured, W = c.workload, g = ((D && D.summary) || []).find(x => x.provider === 'gemini') || {}, k = g.usable ?? g.live ?? 0, d = capDays(k, c);
       const gc = Math.max(0, M['gc-cf'].ciCallsPerDay * M['gc-cf'].keep - M['gc-cf'].vocabImgShare), cf2ok = !/^chờ/.test(M.cf2.status);
