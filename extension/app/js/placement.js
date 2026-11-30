@@ -166,7 +166,7 @@
     view.innerHTML = `<div class="study-wrap pl-wrap"><div class="card pl-result">${inv ? `<div class="pl-inv">${kit}<p class="pl-say" aria-live="polite">${t('Làm bài 5 phút để mình xếp bạn vào đúng chặng và chọn bộ từ vừa sức nhé!')}</p></div>` : '<div class="pl-em" aria-hidden="true">🧭</div>'}<h2 class="pl-h">${t('Kiểm tra đầu vào (5 phút)')}</h2>
       <p>${t('20 câu từ vựng và ngữ pháp từ A2 đến C1. Lexkite dùng kết quả để <b>ước tính band</b>, tìm <b>điểm yếu</b> và cá nhân hóa kế hoạch học mỗi ngày.')}</p>
       <p class="small muted">${t('Không biết thì chọn “Tôi không biết” – đừng đoán, kết quả sẽ chính xác hơn.')}</p>
-      <div class="pl-cta"><button class="btn primary lg block" id="go">${t('Bắt đầu →')}</button>${inv ? `<button type="button" class="btn block" id="plSkip">${t('Bỏ qua')}</button><p class="small muted">${t('Bỏ qua thì bạn học từ chặng đầu – làm bài sau ở Hôm nay cũng được.')}</p>` : ''}</div></div></div>`;
+      <div class="pl-cta"><button class="btn primary lg block" id="go" data-lk-primary>${t('Bắt đầu →')}</button>${inv ? `<button type="button" class="btn block" id="plSkip">${t('Bỏ qua')}</button><p class="small muted">${t('Bỏ qua thì bạn học từ chặng đầu – làm bài sau ở Hôm nay cũng được.')}</p>` : ''}</div></div></div>`;
     if (inv) $('#plSkip').onclick = () => { endInv(); App.replaceHash('#/home'); }; // bỏ qua → mặc định
     const warm = () => (App.need ? App.need('words', 'grammar') : Promise.resolve());
     (App.calm || (f => setTimeout(f, 600)))(() => warm().catch(() => {})); // nạp kho câu hỏi nền khi người dùng đọc phần giới thiệu

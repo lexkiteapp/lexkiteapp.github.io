@@ -225,7 +225,7 @@
         <div class="tools"><b>${G('Kỳ')}</b>${[7, 30, 90].map(d => `<button class="btn sm ${d === P ? 'primary' : ''}" data-gp="${d}">${G('{n} ngày', { n: d })}</button>`).join('')}<span class="small muted">${G('so với {n} ngày trước đó', { n: P })}</span></div>
         <div id="gBody"><p class="small muted">${G('Đang tải số liệu tăng trưởng…')}</p></div>`;
       box.querySelectorAll('[data-gp]').forEach(b => b.onclick = () => { P = +b.dataset.gp; try { sessionStorage.setItem('adm.gdays', P); } catch (e) { /* bỏ qua */ } load(); });
-      try { const [g, r] = await Promise.all([api('growth', { days: P }), api('retention', { days: P === 90 ? 90 : 30 }).catch(() => null)]); if (my !== gen || !box.isConnected) return; data = g; ret = r; paint(); }
+      try { const [g, r] = await Promise.all([api('growth', { days: P }), api('retention', { days: P === 90 ? 90 : 30 }).catch(() => null)]); if (my !== gen || !box.isConnected) return; if (!['users', 'addon', 'active', 'retention', 'cohorts', 'funnel', 'habit', 'newVisitors'].every(k => g && g[k])) { box.querySelector('#gBody').innerHTML = `<p class="small muted">${G('Chưa có dữ liệu')}</p>`; return; } data = g; ret = r; paint(); }
       catch (e) { if (my === gen && box.isConnected) box.querySelector('#gBody').innerHTML = `<p class="bad-t">✗ ${G('Không tải được số liệu tăng trưởng')}: ${esc(e.message)}</p>`; }
     };
     load();

@@ -43,6 +43,8 @@ ja: { noGender: true, sub: true, kana: true, derive: deriveJa, end: /(です|ま
 // ko (korean-course.md §2, §5, §8): không giống/số nhiều; từ đứng đầu 어절 (sub 'lead'); hangul: pron (표준 발음) + romaja (RR 2000) + IPA phải đúng bằng ko-hangul.mjs sinh từ chữ
 // (ngoại lệ theo từ khai ở pronX, không gõ tay lệch); topik 1…6; vị từ (v/adj) dạng từ điển …다 + lớp chia conj khớp hình thức gốc; hanja (tuỳ chọn) đủ số âm tiết;
 // câu ví dụ chính = 해요체 lịch sự (end …요. / …요?), chữ Hàn thuần (lint: không Latin, không Hán tự trong câu, không jamo rời/NFD)
+// pt-BR (target-language.md): chuẩn Brazil — câu chính không dùng từ/cấu trúc riêng Bồ Đào Nha (autocarro, telemóvel, casa de banho, "estou a + inf"…); danh từ có giống + số nhiều
+TL_RULES.pt = { lint: [/(?<!\p{L})(autocarros?|telem[óo]ve(l|is)|casa(s)? de banho|pequeno-almo[çc]os?|raparigas?|mi[úu]d[oa]s?|comboios?|ecr[ãa]s?|equipas?|frigor[íi]fic[oa]s?|estou a|estás a|est[aá] a|estamos a|estão a)(?!\p{L})/iu] };
 TL_RULES.ko = { noGender: true, sub: 'lead', hangul: true, end: /요[.?]$/u, lint: [/[A-Za-z]/u, /\p{Script=Han}/u, /[\u1100-\u11ff\u3131-\u318e]/u] };
 // gen.mjs (W1): cách đọc + cấp JLPT theo DANH SÁCH NGUỒN khi người soạn giữ đúng mục từ (hint = { kana, jlpt, en }); romaji + IPA SINH từ kana (không tin chữ AI gõ);
 // cao độ AI trả chỉ là chỗ giữ – bước CI tl_ja_fill.py ghi đè bằng OpenJTalk (khớp NHK 30/30 trên seed), ngoài 0…mora → 0 + qa.pitchAi để cổng không loại oan trước bước đó.

@@ -5,6 +5,7 @@
  * nền tảng (hoặc cfg.meta_map); lần refresh IG đầu tiên chép token mới vào D1 (secret không ghi lại được). Không bao giờ trả về/ghi log token. */
 import { encryptKey, decryptKey, encReady } from './_keys.js';
 import { metaClient, okId, igMe, fbPage, igRefresh } from './_meta.js';
+import { ttClient, ttHealth, ttRefresh } from './_tiktok.js';
 
 export const CH = /^gc-(facebook_page|instagram)-[A-Za-z0-9_-]{1,40}$/;
 export const KIND = { facebook_page: 'fb', instagram: 'ig' };
@@ -24,7 +25,7 @@ export function envChannel(p, chans, map = {}) {
 }
 /** Danh sách kênh Meta dùng được (không có token bản rõ): D1 trước, env lấp chỗ trống. */
 export async function metaChannels(env, db, cfg = {}) {
-  const rows = await all(db, 'SELECT channel_id, kind, target_id, name, last4, expires_at, refreshed_at, status, err, updated FROM soc_tokens LIMIT 20');
+  const rows = await all(db, "SELECT channel_id, kind, target_id, name, last4, expires_at, refreshed_at, status, err, updated FROM soc_tokens WHERE channel_id NOT LIKE 'gc-tiktok-%' LIMIT 20");
   const chans = await all(db, "SELECT channel_id, platform, title FROM dist_ext WHERE platform IN ('facebook_page', 'instagram') LIMIT 20");
   const out = rows.map(r => ({ ...r, platform: platOfCh(r.channel_id), src: 'd1', title: (chans.find(c => c.channel_id === r.channel_id) || {}).title || null }));
   const envs = [['facebook_page', env.META_PAGE_TOKEN, env.META_PAGE_ID], ['instagram', env.META_IG_TOKEN, env.META_IG_ID]];
@@ -67,7 +68,7 @@ export async function setToken(env, db, b, { fetcher = fetch, now = Date.now() }
 export async function delToken(db, b) { const ch = String(b.channel_id || ''); if (!CH.test(ch)) throw fail(400, 'bad-input'); await run(db, 'DELETE FROM soc_tokens WHERE channel_id = ?', ch); return { ok: true }; }
 export const markToken = (db, ch, status, err) => run(db, 'UPDATE soc_tokens SET status = ?, err = ?, updated = ? WHERE channel_id = ?', status, err ? String(err).slice(0, 120) : null, Date.now(), ch);
 /** IG cần refresh? (token D1 ≥ 24 giờ tuổi, còn ≤ 10 ngày; token env: refresh 1 lần để chép vào D1 khi có KEYS_ENC_KEY) */
-export const igNeedsRefresh = (m, env, now) => m.platform === 'instagram' && (m.src === 'env' ? encReady(env) : (+m.expires_at || 0) - now <= IG_REFRESH_BEFORE && now - (+m.refreshed_at || 0) >= 864e5);
+export const igNeedsRefresh = (m, env, now) => m.platform === 'instagram' && m.kind !== 'igfb' && (m.src === 'env' ? encReady(env) : (+m.expires_at || 0) - now <= IG_REFRESH_BEFORE && now - (+m.refreshed_at || 0) >= 864e5);
 /** Refresh token IG + ghi D1. → { ok, expires_at } | { ok: false, code, kind } */
 export async function refreshIg(env, db, m, tok, { fetcher = fetch, now = Date.now(), onCall = null } = {}) {
   const r = await igRefresh(metaClient(env, { token: tok, host: 'ig', fetcher, onCall }), now);
@@ -75,4 +76,35 @@ export async function refreshIg(env, db, m, tok, { fetcher = fetch, now = Date.n
   if (!encReady(env)) return { ok: false, code: 'no-enc-key' };
   await store(env, db, m.channel_id, 'ig', m.target_id, m.name || null, r.token, r.expires_at, now);
   return { ok: true, expires_at: r.expires_at };
+}
+
+/* ---- TikTok (đường đăng trực tiếp, _tiktok.js): cùng bảng soc_tokens, kênh gc-tiktok-…; token mã hóa là JSON {"a": access, "r": refresh}; KHÔNG lẫn vào danh sách kênh Meta ---- */
+export const CH_TT = /^gc-tiktok-[A-Za-z0-9_-]{1,40}$/;
+export const TT_REFRESH_BEFORE = 2 * 36e5; // access token sống 24 giờ → làm mới khi còn ≤ 2 giờ
+export async function tiktokChannels(db) {
+  return all(db, "SELECT channel_id, kind, target_id, name, last4, expires_at, refreshed_at, status, err, updated FROM soc_tokens WHERE channel_id LIKE 'gc-tiktok-%' LIMIT 20");
+}
+/** Token TikTok bản rõ → { a, r } hoặc null (chỉ dùng trong lượt chạy). */
+export async function tiktokTokenOf(env, db, ch) {
+  const r = await one(db, 'SELECT enc FROM soc_tokens WHERE channel_id = ?', ch); if (!r) return null;
+  try { const j = JSON.parse(await decryptKey(env, kid(ch), r.enc)); return j && j.a ? { a: String(j.a), r: String(j.r || '') } : null; } catch (e) { return null; }
+}
+const storeTT = (env, db, ch, tok, target, name, exp, now) => store(env, db, ch, 'tt', target, name, JSON.stringify({ a: tok.a, r: tok.r || '' }), exp, now);
+/** Lưu token TikTok cho 1 kênh (Quản trị hoặc bước migration phía máy chủ): kiểm bằng creator_info (đọc) rồi mới mã hóa + ghi. b = { channel_id, access, refresh?, expires_at? }. */
+export async function setTiktokToken(env, db, b, { fetcher = fetch, now = Date.now() } = {}) {
+  const ch = String(b.channel_id || ''), a = String(b.access || '').trim(), r = String(b.refresh || '').trim();
+  if (!CH_TT.test(ch) || a.length < 20 || a.length > 600 || /\s/.test(a) || r.length > 600 || /\s/.test(r)) throw fail(400, 'bad-input');
+  if (!encReady(env)) throw fail(412, 'no-enc-key');
+  if (!(await one(db, 'SELECT 1 AS x FROM dist_ext WHERE channel_id = ?', ch))) throw fail(404, 'no-channel');
+  const h = await ttHealth(ttClient({ token: a, fetcher }), now); if (!h.ok) throw fail(422, 'token-check:' + (h.code || 'error'));
+  await storeTT(env, db, ch, { a, r }, h.name || ch, h.name ? '@' + h.name : null, +b.expires_at || now + 24 * 36e5, now);
+  return { channel_id: ch, kind: 'tt', name: h.name, last4: last4(a) };
+}
+/** Làm mới nếu còn ≤ 2 giờ (cần refresh token + secret app); trả access dùng được hoặc ném lỗi { tiktok, kind }. */
+export async function tiktokAccess(env, db, m, { fetcher = fetch, now = Date.now() } = {}) {
+  const t = await tiktokTokenOf(env, db, m.channel_id); if (!t) throw Object.assign(new Error('tiktok'), { tiktok: true, kind: 'token', code: 'no-token', step: 'token' });
+  if ((+m.expires_at || 0) - now > TT_REFRESH_BEFORE || !t.r) return t.a;
+  const n = await ttRefresh(env, t.r, { fetcher, now });
+  await storeTT(env, db, m.channel_id, { a: n.access, r: n.refresh }, m.target_id, m.name, n.expires_at, now);
+  return n.access;
 }
