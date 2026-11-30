@@ -11,6 +11,8 @@ export const PRIORITY = ['ngsl.js', 'ngsl2.js', 'data.js', 'topics-more.js', 'sk
   'awl.js', 'nawl.js', 'tsl-a.js', 'tsl-b.js', 'office.js', 'bsl.js', 'domain-a.js', 'domain-b.js'];
 export const SOURCES = PRIORITY.map(f => (f === 'data.js' ? 'web/js/data.js' : lexPath(f))); // web/js/lib hoặc web/cpack/lib (tải lười) – một nguồn đường dẫn: scripts/lib/lex-files.mjs
 
+// Cụm hay gặp (collocation) viết tay: content/lexicon/col.json { 'từ#loại': 'cụm 1|cụm 2|cụm 3' } – chỉ lấp ô col TRỐNG (không ghi đè nguồn/overrides)
+export const colExtra = () => { try { return JSON.parse(rd('content/lexicon/col.json')); } catch { return {}; } };
 const ROW = /^(\s*)\[\s*'(.*)\](,?)\s*$/;
 export function parseRow(line) {
   const m = ROW.exec(line);

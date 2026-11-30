@@ -1,7 +1,7 @@
 // Mở rộng kho từ – cổng + nạp mục đã xuất (một nguồn: content/lexicon/expand/<lô>.json). docs/LEXICON.md §Mở rộng 20k.
 // Mọi giao diện/việc hạ nguồn đọc mục mở rộng QUA ĐÂY (loadExpand / expandRows) – test scripts/test/lexicon-consumers.mjs chặn việc bỏ sót.
 import fs from 'fs';
-import { ROOT, rd, loadAll } from '../lib.mjs';
+import { ROOT, rd, loadAll, colExtra } from '../lib.mjs';
 import { readQueue, writeQueue } from '../../lib/review-queue.mjs';
 import { badChars, ukStyleBad } from '../ipa.mjs';
 import { agree, trIssues, VI, CE, SCRIPT } from '../../content-qa/lib.mjs';
@@ -242,11 +242,12 @@ const foldW = w => String(w).normalize('NFD').replace(/[\u0300-\u036f]/g, '').no
 let accentedFolds;
 const accentDup = w => (accentedFolds ||= new Set(loadAll().map(r => String(r.row[0]).normalize('NFC').toLowerCase()).filter(w2 => foldW(w2) !== w2).map(foldW))).has(String(w).normalize('NFC').toLowerCase());
 export function loadExpand() {
+  const COL = colExtra(); // cụm hay gặp viết tay (content/lexicon/col.json) lấp ô col còn trống – không ghi đè cụm từ nguồn
   const out = [];
   for (const f of files('')) {
     const b = J(f), bf = `content/qa/batches/lx-${b.id}.json`;
     if (!ex(bf) || J(bf).status !== 'published') continue;
-    for (const [k, e] of Object.entries(b.items)) { if (accentDup(e.w)) continue; out.push({ k, e, batch: b.id, file: f }); }
+    for (const [k, e] of Object.entries(b.items)) { if (accentDup(e.w)) continue; if (!(e.col || []).length && COL[k]) e.col = COL[k].split('|'); out.push({ k, e, batch: b.id, file: f }); }
   }
   return out;
 }

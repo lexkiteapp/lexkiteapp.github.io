@@ -3,13 +3,15 @@
 //   node scripts/build-lexicon.mjs            kiểm (không ghi): lệch → exit 1  (npm test: dict-consistency)
 //   node scripts/build-lexicon.mjs --write    ghi chuẩn hoá vào nguồn + chép extension/app/js/{data.js,lib/*.js} + dist/lexicon.json
 //   node scripts/build-lexicon.mjs --cmu <cmudict.dict>   làm mới content/lexicon/cmudict-subset.txt (chỉ từ có trong kho)
+// Cụm hay gặp (col, ô 7): content/lexicon/col.json {"từ#loại": "cụm 1|cụm 2|cụm 3"} viết tay – chỉ lấp ô col TRỐNG (không ghi đè nguồn/overrides.json);
+//   áp cả cho mục mở rộng (expand/lib.mjs loadExpand). Cổng dưới: khoá có trong kho, 2–4 cụm khác nhau, mỗi cụm chứa gốc từ đầu mục, ≤ 6 từ. Không chắc → để trống.
 // Quy tắc chuẩn hoá (idempotent – chạy lại không đổi gì):
 //   1. overrides.json theo "từ#loại" (sửa tay: nghĩa 1, định nghĩa, ví dụ, CEFR) thắng mọi bộ.
 //   2. Cùng "từ#loại" ở nhiều bộ mà nghĩa vi khác → 1 chuỗi chung: nghĩa của nhiều bộ nhất (hoà → bộ tần suất chung NGSL trước chuyên ngành)
 //      đứng đầu, nghĩa khác gộp sau "; ", bỏ trùng.
 //   3. IPA Anh: sửa ký hiệu hỏng, r kiểu Mỹ, ˈ thừa ở từ 1 âm tiết. IPA Mỹ (ô 11): giữ bản tay, thiếu → CMUdict.
 import fs from 'fs';
-import { loadAll, saveAll, key, rd, wr, ROOT, SOURCES } from './lexicon/lib.mjs';
+import { loadAll, saveAll, key, rd, wr, ROOT, SOURCES, colExtra } from './lexicon/lib.mjs';
 import { checkImg } from './lexicon/img.mjs';
 import { ukToUs, fixBroken, fixUKr, stripMonoStress, arpaToIpa, stressIndex, arpaStressIndex, arpaHasStressAt, usSpellings, badChars, normUK } from './lexicon/ipa.mjs';
 
@@ -65,12 +67,14 @@ const OV = JSON.parse(rd('content/lexicon/overrides.json'));
 const MUS = 'content/lexicon/ipaus-manual.json';
 if (!fs.existsSync(new URL(MUS, ROOT))) wr(MUS, JSON.stringify(Object.fromEntries(all.filter(e => e.row[10]).map(e => [key(e.row), e.row[10]])), null, 1) + '\n');
 const MANUAL_US = JSON.parse(rd(MUS));
+const COLX = colExtra();
 const stats = { normUK: 0, broken: 0, ukR: 0, mono: 0, usAdded: 0, usRule: 0, viMerged: 0, override: 0 };
 const ipaUK = (s, w) => { if (!s) return s; let o = fixBroken(s); if (o !== s) stats.broken++; { const n = normUK(o, w); if (n !== o) { stats.normUK++; o = n; } } const r = fixUKr(o.replace(/oʊ/g, 'əʊ')); if (r !== o) stats.ukR++; const m = stripMonoStress(r); if (m !== r) stats.mono++; return m; };
 
 for (const e of all) {
   const r = e.row; while (r.length < 11) r.push('');
   for (const o of [OV[key(r)], OV[key(r) + '@' + e.set]]) if (o) { for (const [f, i] of Object.entries({ ipa: 1, vi: 3, def: 4, ex: 5, col: 6, syn: 7, level: 8, emoji: 9, ipaUS: 10 })) if (o[f] != null && r[i] !== o[f]) { r[i] = o[f]; stats.override++; } }
+  if (!r[6] && COLX[key(r)]) { r[6] = COLX[key(r)]; stats.colAdded = (stats.colAdded || 0) + 1; }
   r[1] = ipaUK(r[1], r[0]);
   const man = MANUAL_US[key(r)];
   if (man) r[10] = stripMonoStress(fixBroken(man));
@@ -106,6 +110,15 @@ for (const e of all) {
 for (const [k, list] of groups) if (new Set(list.map(e => e.row[3])).size > 1) errs.push(`${k}: nghĩa vi khác nhau giữa các bộ`);
 const usCov = single.filter(e => e.us).length / single.length;
 if (usCov < 0.97) errs.push(`ipaUS phủ ${(usCov * 100).toFixed(1)}% từ đơn (< 97%)`);
+
+// ---- cụm hay gặp viết tay (col.json): khoá phải có trong kho; 2–4 cụm, mỗi cụm chứa gốc từ đầu mục, không trùng, ≤ 6 từ
+{ const { loadExpand } = await import('./lexicon/expand/lib.mjs'); const have = new Set([...groups.keys(), ...loadExpand().map(x => x.k)]);
+  for (const [k, v] of Object.entries(COLX)) {
+    if (!have.has(k)) { errs.push(`col.json: ${k} không có trong kho`); continue; }
+    const parts = String(v).split('|'), w = k.split('#')[0].toLowerCase(), first = w.split(/\s+/)[0], st = first.slice(0, Math.max(2, Math.min(first.length - 2, 5)));
+    if (parts.length < 2 || parts.length > 4 || new Set(parts).size !== parts.length) errs.push(`col.json: ${k} cần 2–4 cụm khác nhau`);
+    for (const c of parts) if (!c.toLowerCase().includes(st) || c.split(/\s+/).length > 6 || c !== c.trim() || /[.!?]$/.test(c)) errs.push(`col.json: ${k} cụm lạ "${c}"`);
+  } }
 
 // ---- ảnh minh hoạ theo nghĩa (content/lexicon/img.json → web/js/lexicon-img.json, mọi bề mặt đọc từ đây – docs/LEXICON.md § Ảnh minh hoạ)
 const IMGF = 'content/lexicon/img.json';

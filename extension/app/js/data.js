@@ -170,7 +170,7 @@ T('task1', () => t('Writing Task 1 – Xu hướng'), '📈', () => t('Từ mô 
 ['overtake', '/ˌəʊvəˈteɪk/', 'v', 'vượt qua', 'to become greater in number or more important than something', 'In 2012, online sales overtook in-store sales for the first time.', 'overtake rivals', 'surpass|exceed', 'B2', '🏎️', '/ˌoʊvərˈteɪk/'],
 ]),
 T('task2', () => t('Writing Task 2 – Học thuật'), '📝', () => t('Từ học thuật & liên từ giúp tăng band Lexical Resource'), [
-['consequently', '/ˈkɒnsɪkwəntli/', 'adv', 'do đó; vì vậy', 'as a result', 'Fewer people are having children; consequently, the population is ageing.', '', 'therefore|as a result', 'B2', '➡️', '/ˈkɑːnsəkwəntli/'],
+['consequently', '/ˈkɒnsɪkwəntli/', 'adv', 'do đó; vì vậy', 'as a result', 'Fewer people are having children; consequently, the population is ageing.', 'and consequently|consequently the|consequently we', 'therefore|as a result', 'B2', '➡️', '/ˈkɑːnsəkwəntli/'],
 ['nevertheless', '/ˌnevəðəˈles/', 'adv', 'tuy nhiên; dù vậy', 'despite something that you have just mentioned', 'The plan is expensive. Nevertheless, it is worth the investment.', '', 'however|nonetheless', 'B2', '↩️', '/ˌnevərðəˈles/'],
 ['substantial', '/səbˈstænʃl/', 'adj', 'đáng kể; lớn', 'large in amount, value or importance', 'A substantial amount of money has been spent on space exploration.', 'substantial amount|substantial evidence', 'considerable|significant', 'C1', '🧱'],
 ['detrimental', '/ˌdetrɪˈmentl/', 'adj', 'có hại', 'harmful', 'Excessive screen time can be detrimental to children\'s development.', 'detrimental effect|detrimental to', 'harmful|damaging', 'C1', '⚠️', '/ˌdetrəˈmentl/'],
