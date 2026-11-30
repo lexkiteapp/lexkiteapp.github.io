@@ -29,7 +29,9 @@ export function prFilter(src = '') {
 }
 
 /** Luật 18: workflow nặng có job `gate` bỏ qua trên PR (trừ nhãn ready-heavy/ready) → với PR KHÔNG nhãn, đổi workflow đó không làm đổi kết quả PR (20/11: ~40 workflow vá luật 18 làm mọi PR UI "gộp lại main" 4 lần, #1626/#1547 đói CI). */
-export const skipsOnPr = (src = '') => /^    if:[^\n]*github\.event_name != 'pull_request'[^\n]*'ready-heavy'[^\n]*'ready'/m.test(src);
+/** Biến thể baseline-gate (30/11): gate chạy mọi PR, step b chặn việc nặng khi không nhãn + không đổi baseline. */
+const BASELINE_GATE = /^    # ci-policy: baseline-gate\b/m;
+export const skipsOnPr = (src = '') => BASELINE_GATE.test(src) || /^    if:[^\n]*github\.event_name != 'pull_request'[^\n]*'ready-heavy'[^\n]*'ready'/m.test(src);
 
 /** Workflow (bản main) sẽ chạy cho PR có các tệp prFiles không? */
 export function workflowMatches(src, prFiles) {
