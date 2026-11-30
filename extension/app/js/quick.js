@@ -169,7 +169,17 @@
           <div class="qk-opts" id="qkOpts">
             ${q.options.map((opt, i) => `<button type="button" class="qk-btn" data-idx="${i}"><span>${esc(opt)}</span><span class="qk-key" aria-hidden="true">${i + 1}</span></button>`).join('')}
           </div>
+          <div class="center" style="margin-top:.8rem"><button type="button" class="btn ghost" id="qkIdk" data-lk-primary>${t('Tôi không biết')}</button></div>
         </div>`;
+      const idk = $('#qkIdk'); // "Tôi không biết" = nút chính (Enter): lộ đáp án rồi sang câu kế, tính là sai (như placement)
+      if (idk) idk.onclick = () => {
+        if (busy || done) return;
+        busy = true;
+        const rb = $$('#qkOpts .qk-btn')[q.correctIdx]; if (rb) rb.classList.add('qk-reveal');
+        if (g.Sfx && g.Sfx.answer) g.Sfx.answer(false, { el: idk, answer: rb ? rb.textContent : '' });
+        paused += 900;
+        setTimeout(() => { qIdx++; busy = false; renderQuestion(); }, 900);
+      };
       $$('#qkOpts .qk-btn').forEach(btn => {
         btn.onclick = () => {
           if (busy || done) return;

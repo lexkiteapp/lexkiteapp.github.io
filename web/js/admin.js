@@ -312,6 +312,7 @@
     });
   }
   const skel = (n = 4) => `<div class="sk-tiles" aria-busy="true" aria-label="${esc(L('Đang tải…'))}">${'<span class="sk sk-tile"></span>'.repeat(n)}</div><span class="sk sk-block"></span>`;
+  window.AdminSk = skel; // khung xương dùng chung cho module tải lười (admin-*.js)
   const emptyState = (title, text = '', icon = '∅') => `<div class="empty"><span class="em-i" aria-hidden="true">${icon}</span><b>${esc(title)}</b>${text ? esc(text) : ''}</div>`;
   const errBox = e => `<div class="err-box" role="alert"><span>⚠️ ${esc(L('Không tải được dữ liệu'))}: ${esc(e && e.message || e)}</span><button type="button" class="btn sm" data-retry>${esc(L('Thử lại'))}</button></div>`;
   // Đường mini 14 điểm (SVG thuần, không thư viện)
@@ -1550,8 +1551,8 @@
       AdminSocial.render(main, sapi, L, { esc, num, when, lang: () => LANG, yapi }); // yapi: nút YouTube API dự phòng ở bảng Kênh // js/admin-social.js
     },
     async dist(main) { // Kênh & phân phối – js/admin-dist.js + js/lib/dist-rules.js (tải lười)
-      await lazy('DistRules', 'js/lib/dist-rules.js'); await lazy('AdminDist', 'js/admin-dist.js'); main.innerHTML = '';
-      AdminDist.render(main, distapi, L, { esc, lang: () => LANG, toast, yapi, sapi });
+      await lazy('AdminDist', 'js/admin-dist.js'); main.innerHTML = '';
+      AdminDist.render(main, distapi, L, { esc, lang: () => LANG, toast, yapi, sapi, rules: lazy('DistRules', 'js/lib/dist-rules.js') }); // mô-đun luật tải song song với dữ liệu
     },
     async studio(main) {
       await lazy('AdminStudio', 'js/admin-studio.js'); main.innerHTML = '';

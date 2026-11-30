@@ -45,7 +45,7 @@
   const PLAT = { youtube: '▶ YouTube', tiktok: '♪ TikTok', instagram: '◎ Instagram', facebook_page: 'ⓕ Facebook', threads: '@ Threads' };
 
   function render(main, dapi, L, ctx) {
-    const { esc, toast = () => {} } = ctx, lang = ctx.lang || (() => 'vi'), R = window.DistRules;
+    const { esc, toast = () => {} } = ctx, lang = ctx.lang || (() => 'vi'); let R = window.DistRules;
     const V = (vi, vars) => { const s = lang() === 'en' && Object.prototype.hasOwnProperty.call(EN, vi) ? EN[vi] : lang() === 'en' ? vi : L(vi, vars); return vars ? String(s).replace(/\{(\w+)\}/g, (m, k) => (vars[k] != null ? String(vars[k]) : m)) : s; };
     if (!document.getElementById('ds-css')) { const st = document.createElement('style'); st.id = 'ds-css'; st.textContent = CSS; document.head.appendChild(st); }
     let area = /[?&]area=social/.test(location.hash) ? 'social' : 'system', G = null, draft = [], saved = [], fallback = null, calCh = '';
@@ -60,10 +60,10 @@
       <div class="ds-seg" role="group"><button class="btn sm ghost" data-area="system" type="button">🌐 ${esc(V('Hệ thống (web/app)'))}</button><button class="btn sm ghost" data-area="social" type="button">📣 ${esc(V('Social'))}</button></div><div id="ds-body"></div></div>`;
     const body = main.querySelector('#ds-body');
     main.querySelectorAll('[data-area]').forEach(b => { b.onclick = () => { area = b.dataset.area; paint(); }; });
-    const load = async () => { G = await dapi('get'); saved = R.norm(G.rules); draft = saved.map(r => ({ ...r, cond: { ...r.cond } })); fallback = G.fallback; };
+    const load = async () => { G = await dapi('get'); if (!R && ctx.rules) { await ctx.rules; R = window.DistRules; } saved = R.norm(G.rules); draft = saved.map(r => ({ ...r, cond: { ...r.cond } })); fallback = G.fallback; };
     async function paint() {
       main.querySelectorAll('[data-area]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.area === area)));
-      body.innerHTML = `<p class="ds-muted">${esc(V('Đang tải…'))}</p>`;
+      body.innerHTML = window.AdminSk ? AdminSk() : `<p class="ds-muted">${esc(V('Đang tải…'))}</p>`;
       try { if (!G) await load(); area === 'system' ? await system() : await social(); } catch (e) { body.innerHTML = err(e); }
     }
 

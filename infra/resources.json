@@ -779,6 +779,20 @@
       ]
     },
     {
+      "key": "tiktok-api",
+      "name": "TikTok Content Posting API (đăng trực tiếp)",
+      "kind": "social",
+      "purpose": "Đường đăng TikTok trực tiếp cạnh GrabCast (functions/api/_tiktok.js, token D1 soc_tokens): creator_info (health) → video/init PULL_FROM_URL → status/fetch; làm mới token cần TIKTOK_CLIENT_KEY/SECRET (app Digidot). Chỉ bật sau khi GrabCast xác nhận ngừng refresh tài khoản (refresh token xoay mỗi lần).",
+      "console": "https://developers.tiktok.com/apps/",
+      "free": "Miễn phí · giới hạn theo người đăng/ngày (Lexkite 1 video/ngày/kênh)",
+      "upgrade": "Không có gói trả phí",
+      "status": "Chưa bật (chờ token chuyển từ GrabCast + env Pages)",
+      "match": [
+        "open.tiktokapis.com",
+        "developers.tiktok.com"
+      ]
+    },
+    {
       "key": "video-library",
       "name": "Kho dựng video brand/library (2 nguồn sao lưu)",
       "kind": "storage",
