@@ -38,10 +38,10 @@
     view.innerHTML = `
       <div class="page-head"><div><h1>💼 ${t('Luyện thi TOEIC')}</h1><p class="muted">${t('TOEIC Listening & Reading: từ vựng công sở – kinh doanh, luyện theo từng Part và thi thử có quy đổi điểm. Đề tự biên soạn theo đúng cấu trúc đề thi.')}</p></div></div>
       <div class="grid g2">
-        <div class="card hero-main" style="background:linear-gradient(135deg,#0ea5a4,#1e40af)">
-          <h2 style="color:#fff;margin:0">🏁 ${t('Thi thử Listening + Reading')}</h2>
-          <p style="color:#e0f2fe;margin:.4rem 0 .8rem">${t('Làm trọn bộ câu hỏi, chấm tự động và quy đổi điểm 10–990 (ước tính).')}</p>
-          <div class="row">${best.total ? `<span class="chip" style="background:rgba(255,255,255,.2);color:#fff">${t('Cao nhất: {n}/990', { n: best.total })}</span>` : ''}<a class="btn primary lg" href="#/toeic-test/${fullT}">${t('Thi thử Test {n}', { n: fullT })} →</a></div>
+        <div class="card hero-main">
+          <h2 style="margin:0">🏁 ${t('Thi thử Listening + Reading')}</h2>
+          <p style="margin:.4rem 0 .8rem">${t('Làm trọn bộ câu hỏi, chấm tự động và quy đổi điểm 10–990 (ước tính).')}</p>
+          <div class="row">${best.total ? `<span class="chip hero-chip">${t('Cao nhất: {n}/990', { n: best.total })}</span>` : ''}<a class="btn primary lg" href="#/toeic-test/${fullT}">${t('Thi thử Test {n}', { n: fullT })} →</a></div>
         </div>
         <div class="card">
           <h3 style="margin-top:0">📚 ${t('Từ vựng TOEIC (TSL)')}</h3>
