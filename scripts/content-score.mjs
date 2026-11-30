@@ -36,7 +36,8 @@ const ls = (d, re) => (ex(d) ? fs.readdirSync(d).filter(f => re.test(f)) : []);
 // ---------- Cổng 2: build-lexicon (kho từ một nguồn phải nhất quán) ----------
 const lex = spawnSync('node', ['scripts/build-lexicon.mjs'], { encoding: 'utf8' });
 const lexOk = lex.status === 0;
-const rows = new Map(); for (const e of await loadAllPlus()) { const k = key(e.row); if (!rows.has(k)) rows.set(k, e.row); }
+const rows = new Map(); const usSame = new Set(ex('reports/lexicon-us-same.json') ? JSON.parse(rd('reports/lexicon-us-same.json')) : []); // build-lexicon (cổng 2) ghi: IPA Mỹ suy được nhưng trùng IPA Anh nên ô để trống
+const usHas = new Set(); for (const e of await loadAllPlus()) { const k = key(e.row); if (!rows.has(k)) rows.set(k, e.row); if (String(e.row[10] || '').trim() || (String(e.row[1] || '').trim() && (e.x ? true : usSame.has(k)))) usHas.add(k); }
 const R = [...rows.values()], NV = R.length, has = i => R.filter(r => String(r[i] || '').trim()).length / (NV || 1);
 const img = JSON.parse(rd('content/lexicon/img.json')).items || {};
 const imgN = [...rows.keys()].filter(k => img[k]).length;
@@ -100,7 +101,7 @@ const tlParts = tl => [['từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điể
 const AREAS = {
   vocab: { name: 'Kho từ', err: ERR.vocab, items: n('Từ vựng (mục)'), gate: lexOk, parts: [
     ['từ#loại duy nhất', NV, VSTD, 25], ['IPA·nghĩa·định nghĩa·ví dụ·CEFR', (has(1) + has(3) + has(4) + has(5) + has(8)) / 5 * NV, NV, 20],
-    ['collocation', has(6) * NV, VSTD, 12], ['đồng nghĩa', has(7) * NV, VSTD, 8], ['IPA Mỹ', has(10) * NV, VSTD, 5],
+    ['collocation', has(6) * NV, VSTD, 12], ['đồng nghĩa', has(7) * NV, VSTD, 8], ['IPA Mỹ', usHas.size / (NV || 1) * NV, VSTD, 5],
     ['ảnh theo nghĩa', imgN, VSTD, 15], ['C2', lvN('C2'), 1000, 10], ['A1', lvN('A1'), 1000, 5]] },
   grammar: { name: 'Ngữ pháp', err: ERR.grammar + GI.errors, items: grammar.length, gate: giRun.status === 0, parts: [
     ...[['A1', 15], ['A2', 15], ['B1', 30], ['B2', 27], ['C1', 15], ['C2', 10]].map(([l, t]) => [`bài ${l}`, gLv(l), t, 8, l === 'C2']), // A1 có bài từ 2026-11 (web/js/grammar/starter.js) → về 0 là nguồn hỏng
