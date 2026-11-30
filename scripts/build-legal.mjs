@@ -35,7 +35,7 @@ const page = (lang, name, body, translated, draft) => {
   const twin = twinOr({ ...Object.fromEntries(Object.keys(LANGS).filter(l => !OK[name] || OK[name].has(l)).map(l => [l, `/${l}/${name}`])), [lang]: `/${lang}/${name}` }); // bản dịch đủ (= hreflang) → còn lại /<l>/blog/
   const alt = draft ? '' : Object.keys(LANGS).filter(l => !OK[name] || OK[name].has(l)).map(l => `<link rel="alternate" hreflang="${l}" href="${SITE}/${l}/${name}">`).join('\n  ');
   return themePage(`<!doctype html>
-<html lang="${draft ? 'en' : lang}"${lang === 'ar' && !draft ? ' dir="rtl"' : ''}>
+<html lang="${lang}"${lang === 'ar' ? ' dir="rtl"' : ''}>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -48,10 +48,10 @@ const page = (lang, name, body, translated, draft) => {
   <meta property="og:type" content="website"><meta property="og:site_name" content="Lexkite"><meta property="og:url" content="${SITE}/${lang}/${name}"><meta property="og:title" content="${h1.replace(/"/g, '&quot;')} – Lexkite"><meta property="og:description" content="${desc}"><meta property="og:image" content="${SITE}/og-default.png"><!-- OG cho mọi trang pháp lý 15 ngôn ngữ (web-sweep meta, 5/11) -->
   <link rel="icon" href="/icons/icon.svg?v=3" type="image/svg+xml">
   <link rel="stylesheet" href="/css/style.css">
-  <style>${FOOT_CSS}${TSW_CSS}.lg .tbx{display:flex;align-items:center;gap:8px}.doc{max-width:760px;margin:0 auto;padding:2.5rem 1.25rem 4rem}.doc h2{margin-top:2rem}.doc li{margin:.35rem 0}.doc a,footer .bar>p a{text-decoration:underline;text-underline-offset:2px}.doc table{width:100%;border-collapse:collapse;font-size:.92rem;display:block;overflow-x:auto}.doc td,.doc th{overflow-wrap:break-word}.doc td,.doc th{border:1px solid var(--line);padding:.5rem .6rem;text-align:left;vertical-align:top}.lg{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-bottom:1.5rem}.tnote{background:var(--line);border-radius:10px;padding:.6rem .8rem;font-size:.85rem}</style>
+  <style>${FOOT_CSS}${TSW_CSS}.lg .tbx{display:flex;align-items:center;gap:8px}.doc{max-width:760px;margin:0 auto;padding:2.5rem 1.25rem 4rem}.doc h2{margin-top:2rem}.doc li{margin:.35rem 0}.doc a,footer .bar>p a{text-decoration:underline;text-underline-offset:2px}.doc table{width:100%;border-collapse:collapse;font-size:.92rem;display:block;overflow-x:auto}.doc td,.doc th{overflow-wrap:break-word}.doc td,.doc th{border:1px solid var(--line);padding:.5rem .6rem;text-align:left;vertical-align:top}.lg{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-bottom:1.5rem}.lg .brand{display:inline-flex;align-items:center;min-height:44px}.tnote{background:var(--line);border-radius:10px;padding:.6rem .8rem;font-size:.85rem}</style>
 </head>
 <body>
-  <main class="doc">
+  <main class="doc"${draft && lang !== 'en' ? ' lang="en" dir="ltr"' : ''}>
     <div class="lg"><a class="brand" href="${landingHref(draft ? 'en' : lang)}" style="padding:0"><img class="logo" src="/icons/icon.svg?v=3" alt=""><span class="wordmark">lex<b>kite</b></span></a>
       <div class="tbx">${themeSwitch(draft ? 'en' : lang)}${langSwitch({ lang, langHref: twin, label: FOOT[draft ? 'en' : lang][16] })}</div></div>
 ${translated ? `    <p class="tnote">${translated}</p>\n` : ''}${body.replace(/<table>/g, '<table tabindex="0">').split('\n').filter(Boolean).map(l => '    ' + l).join('\n')}
