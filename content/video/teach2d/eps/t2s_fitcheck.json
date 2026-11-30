@@ -11,9 +11,8 @@
  "lines": [
   {
    "id": "h",
-   "text": "Outfit ready. Thoughts before school?",
-   "pause": 0.55,
-   "speed": 1.4
+   "text": "Outfit ready. Thoughts?",
+   "pause": 0.55
   },
   {
    "id": "k",
@@ -76,15 +75,15 @@
  },
  "hook": {
   "line": "h",
-  "text": "Outfit ready. Thoughts before school?"
+  "text": "Outfit ready. Thoughts?"
  },
  "src": {
   "slang": "fit check"
  },
  "est": {
-  "words": 18,
-  "seconds": 10.1,
-  "wpm": 107
+  "words": 16,
+  "seconds": 9.4,
+  "wpm": 102
  },
  "publish": {
   "title": "What does \"fit check\" mean?",
@@ -98,7 +97,7 @@
    "#englishtips"
   ],
   "link": "https://lexkite.com/app/#/phrases",
-  "script_words": 12,
+  "script_words": 10,
   "platforms": {
    "youtube": {
     "title": "What does \"fit check\" mean?",
