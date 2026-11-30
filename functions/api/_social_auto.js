@@ -619,7 +619,7 @@ export async function runAuto(env, { src = 'cron', now = Date.now(), fetcher = f
               } else if (m.expires_at && +m.expires_at - now < 3 * 864e5) pushAlert(st, 'meta-token:' + ch + ':expiring', `Lexkite autopilot: token Instagram ${ch} hết hạn ${new Date(+m.expires_at).toISOString().slice(0, 10)} mà chưa refresh được – Kết nối lại: ${reconnectUrl(ch)}`, now);
             }
           }
-          const raw = metaClient(env, { token: tok, host: KIND[m.platform], fetcher, onCall });
+          const raw = metaClient(env, { token: tok, host: m.kind === 'igfb' ? 'fb' : KIND[m.platform], fetcher, onCall }); // 'igfb' = IG qua Page token (migrate từ GrabCast): graph.facebook.com, không refresh
           const mc = async (...a) => { if (mleft <= 0) stopAll(); const r = await raw(...a); if (r.kind) await chStop(ch, r.kind, r.code); return r; };
           mc.ver = raw.ver; mc.tok = raw.tok;
           C = { m, mc, quota: null, err: async e => { if (e && e.meta && e.kind) await chStop(ch, e.kind, e.code); return e; } };

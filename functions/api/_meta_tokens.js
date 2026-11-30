@@ -68,7 +68,7 @@ export async function setToken(env, db, b, { fetcher = fetch, now = Date.now() }
 export async function delToken(db, b) { const ch = String(b.channel_id || ''); if (!CH.test(ch)) throw fail(400, 'bad-input'); await run(db, 'DELETE FROM soc_tokens WHERE channel_id = ?', ch); return { ok: true }; }
 export const markToken = (db, ch, status, err) => run(db, 'UPDATE soc_tokens SET status = ?, err = ?, updated = ? WHERE channel_id = ?', status, err ? String(err).slice(0, 120) : null, Date.now(), ch);
 /** IG cần refresh? (token D1 ≥ 24 giờ tuổi, còn ≤ 10 ngày; token env: refresh 1 lần để chép vào D1 khi có KEYS_ENC_KEY) */
-export const igNeedsRefresh = (m, env, now) => m.platform === 'instagram' && (m.src === 'env' ? encReady(env) : (+m.expires_at || 0) - now <= IG_REFRESH_BEFORE && now - (+m.refreshed_at || 0) >= 864e5);
+export const igNeedsRefresh = (m, env, now) => m.platform === 'instagram' && m.kind !== 'igfb' && (m.src === 'env' ? encReady(env) : (+m.expires_at || 0) - now <= IG_REFRESH_BEFORE && now - (+m.refreshed_at || 0) >= 864e5);
 /** Refresh token IG + ghi D1. → { ok, expires_at } | { ok: false, code, kind } */
 export async function refreshIg(env, db, m, tok, { fetcher = fetch, now = Date.now(), onCall = null } = {}) {
   const r = await igRefresh(metaClient(env, { token: tok, host: 'ig', fetcher, onCall }), now);
