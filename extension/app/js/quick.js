@@ -24,7 +24,7 @@
       .qk-progress-wrap { flex: 1; height: 10px; background: var(--surface-2, rgba(0,0,0,.08)); border-radius: 999px; overflow: hidden; position: relative; }
       .qk-progress-bar { height: 100%; background: linear-gradient(90deg, var(--primary, #E5502F), var(--accent, #17595A)); border-radius: 999px; transition: width .3s ease; }
       .qk-timer-pill { display: inline-flex; align-items: center; gap: .3rem; font-weight: 800; font-size: .95rem; color: var(--primary-text, #B03718); padding: .25rem .6rem; background: var(--surface-2, rgba(0,0,0,.06)); border-radius: 999px; white-space: nowrap; }
-      .qk-card { background: var(--surface, #fff); border: 1px solid var(--line, rgba(0,0,0,.08)); border-radius: 22px; padding: 1.6rem 1.25rem; text-align: center; box-shadow: var(--shadow, 0 4px 16px rgba(0,0,0,.06)); margin-bottom: 1.1rem; }
+      .qk-card { background: var(--surface, #fff); border: 1px solid var(--line, rgba(0,0,0,.08)); border-radius: var(--radius); padding: 1.6rem 1.25rem; text-align: center; box-shadow: var(--elev-1); margin-bottom: 1.1rem; }
       .qk-badge { display: inline-flex; align-items: center; gap: .35rem; padding: .25rem .75rem; border-radius: 999px; font-size: .78rem; font-weight: 800; text-transform: uppercase; letter-spacing: .05em; background: var(--surface-2, rgba(0,0,0,.06)); color: var(--muted, #666); margin-bottom: .6rem; }
       .qk-word { font-size: 1.9rem; font-weight: 800; color: var(--text, #111); margin-bottom: .35rem; line-height: 1.25; }
       .qk-prompt { font-size: .95rem; color: var(--muted, #666); margin: 0; }
@@ -46,7 +46,7 @@
       .qk-actions .btn { min-height: 46px; }
 
       /* Styles for English Style Quiz */
-      .sty-card { background: var(--surface, #fff); border: 1px solid var(--line, rgba(0,0,0,.08)); border-radius: 22px; padding: 1.6rem 1.25rem; box-shadow: var(--shadow, 0 4px 16px rgba(0,0,0,.06)); margin-bottom: 1.2rem; }
+      .sty-card { background: var(--surface, #fff); border: 1px solid var(--line, rgba(0,0,0,.08)); border-radius: var(--radius); padding: 1.6rem 1.25rem; box-shadow: var(--elev-1); margin-bottom: 1.2rem; }
       .sty-q { font-size: 1.15rem; font-weight: 800; color: var(--text, #111); line-height: 1.45; margin-bottom: 1.2rem; text-wrap: balance; }
       .sty-opts { display: grid; gap: .75rem; }
       .sty-opt { display: flex; align-items: center; gap: .85rem; padding: .95rem 1.15rem; min-height: 54px; border: 2px solid var(--line, rgba(0,0,0,.1)); border-radius: 16px; background: var(--surface, #fff); color: var(--text, #111); font-size: .98rem; font-weight: 600; text-align: start; cursor: pointer; transition: all .15s ease; box-shadow: 0 2px 0 var(--line, rgba(0,0,0,.08)); }
