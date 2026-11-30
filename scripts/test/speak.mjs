@@ -19,4 +19,18 @@ ctx.UI = { recognize: (t, acc, cb) => { setTimeout(() => cb.error('no-speech'), 
 const u = await S.score({ target: 'Hi there', mode: 'drill' });
 ok(u.unclear && u.error === 'no-speech' && u.text === 0 && !S.pass(u), 'không rõ → unclear, không đạt');
 ctx.UI = { recognize: () => null }; ok((await S.score({ target: 'Hi' })).error === 'unsupported', 'không có mic → unsupported');
+// Đọc dài (Thử thách 30 giây, iOS): Web Speech chỉ nghe 1 câu rồi tự dừng → phiên liên tục phải mở lại + gom mọi câu; lỗi quyền micro báo ĐÚNG mã
+let starts = 0; const mkSR = script => class { constructor() { this.lang = ''; } start() { starts++; const i = starts; setTimeout(() => script(this, i), 3); } stop() { setTimeout(() => this.onend && this.onend(), 1); } abort() { this.stop(); } };
+const fin = t => ({ resultIndex: 0, results: [Object.assign([{ transcript: t }], { isFinal: true })] });
+ctx.UI = { recognize: () => { throw new Error('đọc dài không được dùng recognize 1 câu'); }, similarity: () => 0.9 };
+ctx.SpeechRecognition = mkSR((r, i) => { if (i === 1) { r.onresult(fin('my favourite place in the city')); r.onend(); } else if (i === 2) { r.onresult(fin('is a quiet library near the river')); r.onend(); } });
+const LP = 'My favourite place in the city is a quiet library near the river.';
+const lp = S.score({ target: LP, mode: 'free', long: true, maxMs: 30000 }); setTimeout(S.stop, 80); const L = await lp;
+ok(starts >= 2 && !L.unclear && L.heard.includes('quiet library near the river') && L.heard.includes('favourite place') && L.text > 0.8 && L.engine === 'webspeech' && !L.error, 'đọc dài: mở lại sau mỗi câu + gom hết transcript: ' + JSON.stringify(L.heard));
+ctx.SpeechRecognition = mkSR(r => r.onerror({ error: 'not-allowed' }));
+const P = await S.score({ target: LP, mode: 'free', long: true }); ok(P.unclear && P.error === 'not-allowed', 'đọc dài: thiếu quyền micro → error not-allowed (không phải "không nghe rõ")');
+ctx.SpeechRecognition = mkSR((r, i) => { if (i < 3) r.onerror({ error: 'no-speech' }), r.onend(); });
+const q = S.score({ target: LP, mode: 'free', long: true }); setTimeout(S.stop, 60); const Q = await q; ok(Q.unclear && !Q.error, 'đọc dài: im lặng thật → unclear, không mã lỗi');
+delete ctx.SpeechRecognition; let mm = 0; ctx.UI = { recognize: (t, a, cb) => { mm = cb.maxMs; setTimeout(() => cb.result({ heard: 'x', score: 1 }), 1); return { stop() {} }; } };
+await S.score({ target: LP, mode: 'free', long: true, maxMs: 30000 }); ok(mm === 30000, 'không có Web Speech (WKWebView) → Whisper trên máy thu đủ 30 s (maxMs)');
 console.log(`speak: ${n} ok`);

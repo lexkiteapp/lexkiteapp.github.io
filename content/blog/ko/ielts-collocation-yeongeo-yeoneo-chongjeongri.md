@@ -122,7 +122,7 @@ IELTS Writing Task 2에서 가장 높은 출제 빈도를 자랑하는 핵심 �
 1. **문맥 속에서 덩어리(Chunk)로 익히기:** 새로운 단어를 접할 때 단어장 단독 기입을 피하고, [ielts hwangyeong daneo collocation](/ko/blog/ielts-hwangyeong-daneo-collocation/)처럼 연관된 동사나 형용사를 통문장으로 기록하세요.
 2. **영영사전으로 결합 전치사 확인하기:** 단어의 전치사 궁합을 확인할 때는 [Lexkite 스마트 사전](/#/dict)을 적극 활용하여 정확한 쓰임새를 점검하세요.
 3. **간격 반복 알고리즘으로 장기 기억화하기:** Lexkite의 [Smart Learn](/#/practice/learn) 모듈을 이용하면, [gangeok banbok daneo amgi fsrs](/ko/blog/gangeok-banbok-daneo-amgi-fsrs/) 주기에 맞춰 망각 직전에 퀴즈를 제시해 기억을 고착화시켜 줍니다.
-4. **실전 에세이 작성 및 패러프레이징 훈련:** [ielts writing bokhabmun complex sentences](/ko/blog/ielts-writing-bokhabmun-complex-sentences/) 구조와 [ielts paraphrasing mandeulgi bibeop](/ko/blog/ielts-paraphrasing-mandeulgi-bibeop/) 기술을 접목하여 자신만의 문장을 직접 만들어 보세요. 체계적인 문법 정리가 필요할 때는 당사 사이트의 [/ngu-phap/](/ngu-phap/) 문법 자료실을 활용하실 수 있습니다.
+4. **실전 에세이 작성 및 패러프레이징 훈련:** [ielts writing bokhabmun complex sentences](/ko/blog/ielts-writing-bokhabmun-complex-sentences/) 구조와 [ielts paraphrasing mandeulgi bibeop](/ko/blog/ielts-paraphrasing-mandeulgi-bibeop/) 기술을 접목하여 자신만의 문장을 직접 만들어 보세요. 체계적인 문법 정리가 필요할 때는 당사 사이트의 [/ngu-phap/](/en/grammar/) 문법 자료실을 활용하실 수 있습니다.
 
 have an effect on, be affected by 같은 짝은 [affect effect 차이](/ko/blog/affect-effect-chai-gubunbeop/) 글에서 예문과 함께 다시 정리했습니다.
 

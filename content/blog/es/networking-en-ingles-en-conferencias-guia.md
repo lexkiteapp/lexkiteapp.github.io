@@ -18,7 +18,7 @@ qualityScore: 95
 
 Asistir a congresos mundiales, foros de ingeniería y ferias comerciales multinacionales impulsa el desarrollo profesional, pero dominar el **networking en inglés en conferencias** (international conference networking) determina si consolidas alianzas técnicas estratégicas o acumulas contactos intrascendentes.
 
-Muchos ingenieros y directores técnicos de habla hispana se sienten cohibidos durante las pausas de café (coffee breaks) o los cócteles de bienvenida. El temor a cometer errores fonéticos, dudar en el vocabulario especializado o sonar demasiado agresivo en lo comercial lleva a aislarse en el teléfono móvil. No obstante, dominar estructuras de conversación comprobadas transforma estos eventos en colaboraciones de alto valor. Para reforzar tu vocabulario técnico corporativo, te sugerimos revisar el [repositorio de vocabulario en inglés de Lexkite](/es/vocabulary/).
+Muchos ingenieros y directores técnicos de habla hispana se sienten cohibidos durante las pausas de café (coffee breaks) o los cócteles de bienvenida. El temor a cometer errores fonéticos, dudar en el vocabulario especializado o sonar demasiado agresivo en lo comercial lleva a aislarse en el teléfono móvil. No obstante, dominar estructuras de conversación comprobadas transforma estos eventos en colaboraciones de alto valor. Para reforzar tu vocabulario técnico corporativo, te sugerimos revisar el [repositorio de vocabulario en inglés de Lexkite](/en/vocabulary/).
 
 En esta guía práctica, desglosamos la metodología de networking en 3 etapas, presentamos frases rompehielos de alto impacto y analizamos un diálogo simulado en una cumbre de logística y automatización de almacenes.
 

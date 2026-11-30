@@ -181,7 +181,7 @@ Um diese Umformulierungs-Methoden unter realem Zeitdruck routiniert abzurufen, e
 - **Grammatische Zeiten sicher anwenden**: Vertiefen Sie komplexe Zeitformen mit der [Englische Zeiten Übersicht](/de/blog/englische-zeiten-uebersicht/)
 - **Präzises Wörterbuch-Training**: Nutzen Sie das [einsprachige Wörterbuch Englisch richtig nutzen](/de/blog/einsprachiges-woerterbuch-englisch-nutzen/)
 - **Typische Fallen vermeiden**: Schützen Sie sich vor Bedeutungsfehlern mit [False Friends Englisch Deutsch](/de/blog/false-friends-englisch-deutsch/)
-- **Echte Redewendungen entdecken**: Erkunden Sie alltagsnahe Mustersätze in unserer [Mustersatz-Datenbank](/samples/)
+- **Echte Redewendungen entdecken**: Erkunden Sie alltagsnahe Mustersätze in unserer [Mustersatz-Datenbank](/en/samples/)
 
 {{youtube: | IELTS Paraphrasieren 5 Essenzielle Techniken für Band 8}}
 

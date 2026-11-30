@@ -131,7 +131,7 @@ IELTSスピーキングテストでは、*run into* や *come across* などの�
 1. **丸暗記ではなく例文ごとインプットする:** 単語単体ではなく、主語や目的語を含んだ自然な文脈の中で覚えます。辞書を活用する際は [eiei jisho tsukaikata osusume](/ja/blog/eiei-jisho-tsukaikata-osusume/) を参考に英英辞典のニュアンス解説を確認するのが効果的です。
 2. **分散学習とアクティブリコールを活用する:** Lexkiteの [Smart Learn](/#/practice/learn) を使えば、[bunsan gakushuu eitango anki fsrs](/ja/blog/bunsan-gakushuu-eitango-anki-fsrs/) に基づく科学的アルゴリズムが、忘れかけた絶妙なタイミングで句動詞のクイズを出題してくれます。
 3. **発音と音のつながりを意識する:** [発音練習ルーム](/#/practice/speak) で声に出して練習しましょう。句動詞では動詞よりも後ろのパーティクルに強勢が置かれることが多く、リズム感を掴むことでリスニング力も飛躍します。
-4. **ビジネス表現への応用:** 将来のキャリアを見据えて [business eigo mail kakikata](/ja/blog/business-eigo-mail-kakikata/) や [business eigo meeting phrases](/ja/blog/business-eigo-meeting-phrases/) を合わせて学び、より洗練された語彙力を身につけましょう。文法基礎の総復習には当サイトの [/ngu-phap/](/ngu-phap/) ライブラリも活用できます。
+4. **ビジネス表現への応用:** 将来のキャリアを見据えて [business eigo mail kakikata](/ja/blog/business-eigo-mail-kakikata/) や [business eigo meeting phrases](/ja/blog/business-eigo-meeting-phrases/) を合わせて学び、より洗練された語彙力を身につけましょう。文法基礎の総復習には当サイトの [/ngu-phap/](/en/grammar/) ライブラリも活用できます。
 
 {{youtube: | 英語の句動詞（Phrasal Verbs）を前置詞のイメージで完全マスターする講義}}
 

@@ -18,7 +18,7 @@ qualityScore: 95
 
 En el entorno laboral de empresas multinacionales y equipos remotos globales, dominar el vocabulario formal no siempre es suficiente. Con frecuencia, los profesionales angloparlantes nativos recurren a **modismos en inglés para el trabajo** (idioms corporativos) para transmitir ideas complejas con dinamismo, tacto y persuasión. Si traduces estas frases palabra por palabra, perderás el mensaje real y podrías sentir inseguridad en momentos estratégicos.
 
-Comprender estas metáforas de negocios te permite seguir sin esfuerzo reuniones ejecutivas rápidas, interpretar directivas gerenciales con precisión y redactar mensajes que proyecten liderazgo. Explora también nuestras plantillas y recursos complementarios en el [directorio de muestras de Lexkite](/samples/).
+Comprender estas metáforas de negocios te permite seguir sin esfuerzo reuniones ejecutivas rápidas, interpretar directivas gerenciales con precisión y redactar mensajes que proyecten liderazgo. Explora también nuestras plantillas y recursos complementarios en el [directorio de muestras de Lexkite](/en/samples/).
 
 ![Pantalla del diccionario Lexkite mostrando la palabra resilient con pronunciación IPA y colocaciones](media:dict "Consulta modismos corporativos y expresiones profesionales en el diccionario de Lexkite")
 

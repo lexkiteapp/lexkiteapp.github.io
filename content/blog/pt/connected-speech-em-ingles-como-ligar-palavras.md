@@ -18,7 +18,7 @@ qualityScore: 95
 
 Você certamente conhece o significado e a grafia de cada termo na frase *"What do you want to do?"*. Contudo, quando um falante nativo pronuncia essa mesma frase em velocidade normal de conversa, o que você ouve soa exatamente como *"wha-dya-wanna-do?"*. Esse fenômeno sonoro não é gíria descuidada nem preguiça de falar: trata-se das regras naturais do **connected speech em inglês**, a maneira como as palavras se conectam, se fundem e se reduzem no fluxo real da fala.
 
-Compreender os padrões sonoros da fala conectada é o passo definitivo para destravar sua compreensão auditiva (*listening*) e permitir que sua própria pronúncia soe espontânea e fluida. Quando seu cérebro para de esperar que os falantes pronunciem palavras isoladas de dicionário, o inglês falado rápido deixa de parecer um turbilhão incompreensível. Para reforçar seu vocabulário de base, visite também nossa seção de [vocabulário em inglês](/pt/tu-vung/).
+Compreender os padrões sonoros da fala conectada é o passo definitivo para destravar sua compreensão auditiva (*listening*) e permitir que sua própria pronúncia soe espontânea e fluida. Quando seu cérebro para de esperar que os falantes pronunciem palavras isoladas de dicionário, o inglês falado rápido deixa de parecer um turbilhão incompreensível. Para reforçar seu vocabulário de base, visite também nossa seção de [vocabulário em inglês](/en/vocabulary/).
 
 ## Por que o inglês falado parece tão diferente do inglês escrito?
 

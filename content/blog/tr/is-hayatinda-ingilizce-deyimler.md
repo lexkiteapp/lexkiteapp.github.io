@@ -18,7 +18,7 @@ qualityScore: 95
 
 Çok uluslu şirketlerde ve küresel ekiplerde, yalnızca ders kitaplarındaki resmi dilbilgisi kurallarına bağlı kalmak hızlı tempolu iş konuşmalarını takip etmek için yetersiz kalabilir. Anadili İngilizce olan yöneticiler ve meslektaşlar, karmaşık fikirleri özetlemek, diplomatik bir dille geri bildirim vermek ve iletişime canlılık katmak amacıyla **iş hayatında ingilizce deyimler** (Business Idioms) kalıplarını sıklıkla kullanır. Bu deyimleri kelimesi kelimesine Türkçe düşünerek çevirmeye çalışmak, toplantılarda yanlış anlaşılmalara yol açabilir.
 
-Popüler iş deyimlerine hakim olmak, üst düzey yönetim görüşmelerinde özgüvenle söz almanızı, yönergeleri eksiksiz kavramanızı ve profesyonel e-postalar kaleme almanızı sağlar. İş hayatında yararlanabileceğiniz hazır şablonları [Lexkite örnek materyaller sayfasında](/samples/) da inceleyebilirsiniz.
+Popüler iş deyimlerine hakim olmak, üst düzey yönetim görüşmelerinde özgüvenle söz almanızı, yönergeleri eksiksiz kavramanızı ve profesyonel e-postalar kaleme almanızı sağlar. İş hayatında yararlanabileceğiniz hazır şablonları [Lexkite örnek materyaller sayfasında](/en/samples/) da inceleyebilirsiniz.
 
 ![resilient kelimesinin IPA fonetik sembolleri ve eşdizimleri ile gösterildiği Lexkite sözlük ekranı](media:dict "Lexkite sözlüğünde iş hayatında İngilizce deyimler ve kurumsal kelime kalıplarını arayın")
 

@@ -122,7 +122,7 @@ Existem exatamente 3 regras mecânicas e infalíveis para pronunciar verbos regu
 
 Em outras palavras: você **só pronuncia o "ed" como uma nova sílaba** se o verbo já terminar originalmente com som de T ou D! Em todos os outros milhares de verbos em inglês, o "-ed" é condensado em uma consoante seca grudada na última letra.
 
-Para fixar essas regras gramaticais e automatizar sua lembrança sem hesitação, use a [repetição espaçada para aprender inglês](/pt/blog/repeticao-espacada-para-aprender-ingles/) e enriqueça suas frases com os [phrasal verbs mais usados](/pt/blog/phrasal-verbs-mais-usados/). Se você estuda por conta própria, explore também nossos guias de [estudo de inglês autodidata](/pt/blog/como-aprender-ingles-sozinho/) e consulte [amostras de conversação](/speaking/) para calibrar sua entonação.
+Para fixar essas regras gramaticais e automatizar sua lembrança sem hesitação, use a [repetição espaçada para aprender inglês](/pt/blog/repeticao-espacada-para-aprender-ingles/) e enriqueça suas frases com os [phrasal verbs mais usados](/pt/blog/phrasal-verbs-mais-usados/). Se você estuda por conta própria, explore também nossos guias de [estudo de inglês autodidata](/pt/blog/como-aprender-ingles-sozinho/) e consulte [amostras de conversação](/en/speaking/) para calibrar sua entonação.
 
 A mesma vogal extra aparece no passado dos verbos; veja as três regras em [pronúncia do ed em inglês](/pt/blog/pronuncia-do-ed-em-ingles/).
 

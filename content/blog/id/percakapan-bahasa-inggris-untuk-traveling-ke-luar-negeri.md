@@ -142,7 +142,7 @@ Jika lawan bicara berbicara terlalu cepat, jangan ragu untuk berkata: *"Could yo
 
 {{cta: /speaking/ | Jelajahi Dunia dengan Bahasa Inggris}}
 
-Kembangkan rasa percaya diri Anda melalui [materi latihan speaking](/speaking/) agar percakapan sehari-hari mengalir secara natural tanpa rasa grogi. Anda juga bisa menyimak rahasia melatih kefasihan di [cara lancar berbicara bahasa Inggris](/id/blog/cara-lancar-berbicara-bahasa-inggris/).
+Kembangkan rasa percaya diri Anda melalui [materi latihan speaking](/en/speaking/) agar percakapan sehari-hari mengalir secara natural tanpa rasa grogi. Anda juga bisa menyimak rahasia melatih kefasihan di [cara lancar berbicara bahasa Inggris](/id/blog/cara-lancar-berbicara-bahasa-inggris/).
 
 {{youtube: | English Travel Conversation Phrases Guide}}
 

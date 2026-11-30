@@ -128,7 +128,7 @@ quiz: [
 - *If he had followed the safety guidelines, the incident would not have occurred.* (안전 수칙을 따랐더라면 그 사고는 일어나지 않았을 텐데).
 - *She might have passed the audition if she had practiced more consistently.* (더 꾸준히 연습했더라면 오디션에 합격했을지도 모르는데).
 
-복잡한 시제 혼동을 방지하려면 나만의 [오답 노트](/app/#/mistakes)에 헷갈리는 불규칙 동사 p.p. 형태를 기록해 두고 반복 학습하시기 바랍니다. 종합적인 기초 문법은 [영문법 가이드](/ngu-phap/)를 참고하세요.
+복잡한 시제 혼동을 방지하려면 나만의 [오답 노트](/app/#/mistakes)에 헷갈리는 불규칙 동사 p.p. 형태를 기록해 두고 반복 학습하시기 바랍니다. 종합적인 기초 문법은 [영문법 가이드](/en/grammar/)를 참고하세요.
 
 ## 혼합 가정법 (Mixed Conditionals)
 

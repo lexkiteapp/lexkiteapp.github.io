@@ -131,7 +131,7 @@ Pense em *at* como um alfinete fincado no mapa (*GPS pin*) ou uma localização 
 | **ON** | Média (dias da semana, datas, feriados) | Superfície bidimensional / Vias | *on Monday / on the desk / on Main Street* |
 | **AT** | Pontual (horas do relógio, momentos exatos) | Ponto específico / Endereço com número | *at 9:00 PM / at 742 Evergreen Terrace* |
 
-Ao praticar redação, muitos candidatos a exames confundem essas estruturas básicas. Confira nosso guia de [present perfect ou simple past](/pt/blog/present-perfect-ou-simple-past/) para ver como estruturar o tempo verbal correto e explore as referências de [gramática prática](/ngu-phap/) para consolidar sua precisão.
+Ao praticar redação, muitos candidatos a exames confundem essas estruturas básicas. Confira nosso guia de [present perfect ou simple past](/pt/blog/present-perfect-ou-simple-past/) para ver como estruturar o tempo verbal correto e explore as referências de [gramática prática](/en/grammar/) para consolidar sua precisão.
 
 ## Erros clássicos cometidos por falantes de português
 

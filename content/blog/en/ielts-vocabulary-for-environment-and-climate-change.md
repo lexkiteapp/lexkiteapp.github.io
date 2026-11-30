@@ -165,7 +165,7 @@ Observe how multiple environmental collocations integrate naturally into an argu
 - **Technology & AI Lexicon**: Explore the modern digital era with [IELTS Vocabulary for Technology and AI](/en/blog/ielts-vocabulary-for-technology-and-ai/)
 - **Pronunciation & Connected Speech**: Refine your accent using [IPA Pronunciation Guide for English Learners](/en/blog/ipa-pronunciation-guide-for-english-learners/)
 - **Dictionary Strategies**: Master nuance with [How to Use an English-English Dictionary](/en/blog/how-to-use-an-english-english-dictionary/)
-- **Real-World Dialogues**: Explore authentic language with [English Conversations and Sample Dialogues](/samples/)
+- **Real-World Dialogues**: Explore authentic language with [English Conversations and Sample Dialogues](/en/samples/)
 
 {{youtube: | Essential IELTS Vocabulary for Environment and Climate Change Band 8 Preparation}}
 

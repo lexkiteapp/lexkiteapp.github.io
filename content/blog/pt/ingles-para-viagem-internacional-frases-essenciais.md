@@ -18,7 +18,7 @@ qualityScore: 95
 
 Viajar para o exterior é uma experiência transformadora, mas o receio de travar na hora de falar em inglês costuma gerar ansiedade desnecessária no aeroporto, no hotel ou ao pedir informações na rua. Para dominar o **inglês para viagem internacional**, você não precisa decorar regras gramaticais complexas nem conhecer termos literários raros. O segredo está em dominar um conjunto certeiro de frases situacionais, polidas e diretas, criadas sob medida para as interações mais frequentes do turismo.
 
-Com as estruturas certas na ponta da língua, você consegue passar pela imigração, fazer check-in sem estresse, pedir suas refeições favoritas e resolver imprevistos com total independência. Para expandir seu vocabulário cotidiano antes de embarcar, explore também nosso [guia de vocabulário em inglês](/pt/tu-vung/).
+Com as estruturas certas na ponta da língua, você consegue passar pela imigração, fazer check-in sem estresse, pedir suas refeições favoritas e resolver imprevistos com total independência. Para expandir seu vocabulário cotidiano antes de embarcar, explore também nosso [guia de vocabulário em inglês](/en/vocabulary/).
 
 ## Por que aprender inglês para viagem por situações reais é tão eficiente?
 

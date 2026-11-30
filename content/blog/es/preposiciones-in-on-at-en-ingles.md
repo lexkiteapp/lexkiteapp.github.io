@@ -158,7 +158,7 @@ Más allá del tiempo y el espacio físico, *in*, *on* y *at* se combinan con ad
 
 Verifica el uso de preposiciones en contexto y consulta dudas sintácticas en el [diccionario inteligente de Lexkite](/app/#/dict).
 
-Para enriquecer tu dominio de estructuras gramaticales avanzadas, revisa las diferencias entre [gerundio o infinitivo en inglés](/es/blog/gerundio-o-infinitivo-en-ingles/) y aprende a seleccionar colocaciones con [diferencia entre make y do en inglés](/es/blog/diferencia-entre-make-y-do-en-ingles/). Consulta también nuestra sección de [gramática formal](/ngu-phap/) y repasa los [phrasal verbs más usados](/es/blog/phrasal-verbs-mas-usados/).
+Para enriquecer tu dominio de estructuras gramaticales avanzadas, revisa las diferencias entre [gerundio o infinitivo en inglés](/es/blog/gerundio-o-infinitivo-en-ingles/) y aprende a seleccionar colocaciones con [diferencia entre make y do en inglés](/es/blog/diferencia-entre-make-y-do-en-ingles/). Consulta también nuestra sección de [gramática formal](/en/grammar/) y repasa los [phrasal verbs más usados](/es/blog/phrasal-verbs-mas-usados/).
 
 {{cta: /app/#/grammar | Aprender gramática y preposiciones en Lexkite}}
 

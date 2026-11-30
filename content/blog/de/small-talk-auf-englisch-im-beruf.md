@@ -18,7 +18,7 @@ qualityScore: 95
 
 In internationalen Großkonzernen und weltweit verteilten Remote-Teams entscheidet nicht allein die fachliche Exzellenz über den beruflichen Aufstieg. Noch bevor Verträge unterzeichnet oder strategische Kennzahlen in Vorstandssitzungen präsentiert werden, entsteht das Fundament geschäftlichen Vertrauens in den scheinbar beiläufigen Momenten vor dem eigentlichen Meeting oder beim Gang zur Kaffeemaschine. Viele Fachkräfte fühlen sich bei spontanen informellen Gesprächen unsicher, weil sie fürchten, nach einer kurzen Begrüßung in peinliches Schweigen zu verfallen.
 
-Ein souveräner **small talk auf englisch** hilft Ihnen, das Eis mühelos zu brechen, Barrieren zwischen internationalen Kollegen abzubauen und sympathische Führungsstärke auszustrahlen. Ob am Rande einer globalen Branchenkonferenz oder in den ersten Minuten einer virtuellen Teamsitzung – die lockere Unterhaltung bildet den sozialen Kitt der Geschäftswelt. Zusätzliche Phrasenmuster und Dialogstrukturen finden Sie auch in unserer [Lexkite-Beispielsammlung](/samples/).
+Ein souveräner **small talk auf englisch** hilft Ihnen, das Eis mühelos zu brechen, Barrieren zwischen internationalen Kollegen abzubauen und sympathische Führungsstärke auszustrahlen. Ob am Rande einer globalen Branchenkonferenz oder in den ersten Minuten einer virtuellen Teamsitzung – die lockere Unterhaltung bildet den sozialen Kitt der Geschäftswelt. Zusätzliche Phrasenmuster und Dialogstrukturen finden Sie auch in unserer [Lexkite-Beispielsammlung](/en/samples/).
 
 ![Lexkite Wörterbuchansicht mit dem Begriff resilient samt IPA-Lautschrift und Kollokationen](media:dict "Entdecken Sie nützliche Wendungen für Small Talk und gesprochene Kollokationen im Lexkite Wörterbuch")
 

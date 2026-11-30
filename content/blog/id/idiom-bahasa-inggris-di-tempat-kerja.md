@@ -18,7 +18,7 @@ qualityScore: 95
 
 Di lingkungan perusahaan multinasional dan tim kerja jarak jauh (remote), berkomunikasi hanya dengan kosakata baku buku teks terkadang terasa kaku dan lambat. Rekan kerja maupun atasan penutur asli sering kali menyisipkan **idiom bahasa inggris di tempat kerja** (business idioms) untuk menyederhanakan ide kompleks, menyampaikan tanggapan dengan diplomatis, serta menjaga dinamika percakapan. Jika Anda mengartikannya secara harfiah kata demi kata, Anda akan mudah merasa bingung saat rapat penting.
 
-Menguasai idiom bisnis yang lazim digunakan membantu Anda menyerap instruksi manajerial tanpa keraguan, merespons diskusi strategis dengan percaya diri, dan menulis korespondensi yang berwibawa. Anda juga dapat menelusuri berbagai templat percakapan lainnya di [koleksi sampel Lexkite](/samples/).
+Menguasai idiom bisnis yang lazim digunakan membantu Anda menyerap instruksi manajerial tanpa keraguan, merespons diskusi strategis dengan percaya diri, dan menulis korespondensi yang berwibawa. Anda juga dapat menelusuri berbagai templat percakapan lainnya di [koleksi sampel Lexkite](/en/samples/).
 
 ![Tampilan kamus Lexkite menampilkan kata resilient lengkap dengan simbol fonetik IPA dan kolokasi](media:dict "Cari idiom bisnis dan kolokasi korporat bahasa Inggris secara akurat di kamus Lexkite")
 

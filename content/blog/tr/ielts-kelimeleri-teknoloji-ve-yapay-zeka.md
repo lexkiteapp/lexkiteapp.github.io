@@ -151,7 +151,7 @@ Sözlü sınavda teknoloji soruları sorulduğunda akıcı ve doğal konuşabilm
 - **Dinleme Refleksi**: Listening bölümünde kaçırdığınız kelimeler için [İngilizce dictation ile listening geliştirme](/tr/blog/ingilizce-dictation-dikte-listening-gelistirme/) tekniklerini uygulayın.
 - **Sözlük Stratejisi**: [İngilizce İngilizce tek dilli sözlük kullanımı](/tr/blog/ingilizce-ingilizce-tek-dilli-sozluk-nasil-kullanilir/) ile kelime haznanızı genişletin.
 - **Sınav Taktikleri**: [YDS soru çözme teknikleri](/tr/blog/yds-soru-cozme-teknikleri/) yazımıza göz atın.
-- **Örnek Diyaloglar**: Doğal konuşma kalıplarını [İngilizce örnek metin ve diyalog arşivinde](/samples/) inceleyin.
+- **Örnek Diyaloglar**: Doğal konuşma kalıplarını [İngilizce örnek metin ve diyalog arşivinde](/en/samples/) inceleyin.
 
 {{youtube: | IELTS teknoloji kelimeleri ve Writing Task 2 collocation kullanımı videosu}}
 

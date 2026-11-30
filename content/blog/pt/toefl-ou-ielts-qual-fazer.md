@@ -94,7 +94,7 @@ Este é frequentemente o fator decisivo para a maioria dos candidatos:
 
 ### 4. Writing (Produção Escrita)
 - **No TOEFL iBT:** Exige velocidade de digitação em teclado. Todas as tarefas são no computador. Na tarefa integrada, você precisa sintetizar um texto de leitura com uma palestra que o contradiz. Para conhecer a nova tarefa dissertativa, leia nosso guia da [redação TOEFL iBT Academic Discussion](/pt/blog/redacao-toefl-ibt-academic-discussion/).
-- **No IELTS:** Você pode escolher fazer à mão com lápis ou no computador. A Task 2 exige uma dissertação clássica de pelo menos 250 palavras com seus próprios argumentos e vivências. Veja os critérios para nota máxima nas nossas [dicas de IELTS Writing Task 2](/pt/blog/dicas-ielts-writing-task-2/) e consulte [modelos de texto](/samples/) certificados.
+- **No IELTS:** Você pode escolher fazer à mão com lápis ou no computador. A Task 2 exige uma dissertação clássica de pelo menos 250 palavras com seus próprios argumentos e vivências. Veja os critérios para nota máxima nas nossas [dicas de IELTS Writing Task 2](/pt/blog/dicas-ielts-writing-task-2/) e consulte [modelos de texto](/en/samples/) certificados.
 
 ![Sessão de revisão com flashcard do termo pollution mostrando pronúncia e barra de progresso](media:review "Revise palavras acadêmicas com repetição espaçada para o exame escolhido")
 

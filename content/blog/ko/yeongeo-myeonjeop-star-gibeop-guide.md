@@ -109,7 +109,7 @@ STAR 기법은 **Situation**(상황), **Task**(과제), **Action**(행동), **Re
 | **pioneer** | 혁신적 방식을 선구적으로 도입하다 | *"I pioneered the adoption of automated hardware-in-the-loop stress-testing testbenches."* |
 | **quantify** | 객관적 데이터로 수치화하다 | *"I quantified risk exposures and presented a probabilistic cost-benefit model to leadership."* |
 
-비즈니스와 엔지니어링 전반에 걸친 어휘력을 체계적으로 확장하려면 [Lexkite 단어 라이브러리](/ko/tu-vung/)를 주기적으로 활용하는 것을 권장합니다.
+비즈니스와 엔지니어링 전반에 걸친 어휘력을 체계적으로 확장하려면 [Lexkite 단어 라이브러리](/en/vocabulary/)를 주기적으로 활용하는 것을 권장합니다.
 
 ---
 

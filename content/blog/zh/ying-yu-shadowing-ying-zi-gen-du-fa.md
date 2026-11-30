@@ -136,7 +136,7 @@ publishAt: 2026-12-08T07:38:00+08:00
 - **摆脱心译思维**: 培养直接用英语思考的 [如何用英语思维不翻译](/zh/blog/ru-he-yong-ying-yu-si-wei-bu-fan-yi/)
 - **雅思口语实战**: 攻克答题思路与词汇的 [雅思口语提分技巧](/zh/blog/ya-si-kou-yu-ji-qiao/)
 - **商务演讲表达**: 拓展职场沟通维度的 [商务英语演讲Presentation实用句型](/zh/blog/shang-wu-ying-yu-yan-jiang-presentation-ju-xing/)
-- **真实场景语料**: 学习地道母语交流句式 [英语对话与情景交际样本库](/samples/)
+- **真实场景语料**: 学习地道母语交流句式 [英语对话与情景交际样本库](/en/samples/)
 
 {{youtube: | 英语 影子跟读法 完整指南 5步练就地道口语与听力}}
 

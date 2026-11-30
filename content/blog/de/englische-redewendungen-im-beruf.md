@@ -18,7 +18,7 @@ qualityScore: 95
 
 In internationalen Konzernen und global agierenden Unternehmen reicht reines Schulenglisch oft nicht aus, um auf Augenhöhe mitzudiskutieren. Muttersprachliche Führungskräfte nutzen ganz selbstverständlich **englische redewendungen im beruf** (Business Idioms), um komplexe Sachverhalte bildhaft, prägnant und diplomatisch zu vermitteln. Wer diese Formulierungen wörtlich ins Deutsche übersetzt, gerät in Management-Runden schnell ins Stocken.
 
-Das Beherrschen gängiger Redewendungen verleiht Ihnen Souveränität in virtuellen Abstimmungen, schärft Ihr Gespür für feine Zwischentöne und hebt Ihre schriftliche Kommunikation auf Vorstandslevel. Hilfreiche Textbausteine finden Sie zudem in unserer [Lexkite-Beispielsammlung](/samples/).
+Das Beherrschen gängiger Redewendungen verleiht Ihnen Souveränität in virtuellen Abstimmungen, schärft Ihr Gespür für feine Zwischentöne und hebt Ihre schriftliche Kommunikation auf Vorstandslevel. Hilfreiche Textbausteine finden Sie zudem in unserer [Lexkite-Beispielsammlung](/en/samples/).
 
 ![Lexkite Wörterbuchansicht mit dem Begriff resilient samt IPA-Lautschrift und Kollokationen](media:dict "Englische Redewendungen und Business-Kollokationen im Lexkite Wörterbuch nachschlagen")
 
