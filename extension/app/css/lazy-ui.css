@@ -333,3 +333,5 @@ html.native .v2 .w-head { padding-top: env(safe-area-inset-top, 0px); height: au
 .ltrans { position: sticky; top: 140px; max-height: calc(100vh - 160px); overflow: auto; }
 .hero-main .hero-chip { background: var(--on-hero-bg); color: var(--on-hero); }
 .hero-avatar { width: 72px; height: 72px; font-size: var(--fs-xl); background: var(--on-hero-bg); }
+/* path: màu chặng s1–s4 = token trộn đen (đủ tương phản chữ trắng cả sáng/tối; frame color.inline-literal) */
+:root { --stg-s1: color-mix(in srgb, var(--good), black 40%); --stg-s2: color-mix(in srgb, var(--primary), black 40%); --stg-s3: color-mix(in srgb, var(--gold-text), black 35%); --stg-s4: color-mix(in srgb, var(--again-text), black 25%); }
