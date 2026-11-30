@@ -170,7 +170,7 @@ Pour vous prémunir contre les fautes récurrentes dues au calque du français, 
 | *Payer en liquide* | *Pay in cash / by card* | *Pay in cash / by credit card* | On dit *in cash* (liquide) mais *by card* (carte). |
 | *Être à l'heure* | *Be in the hour* | *Be on time / in time* | Voir la nuance entre ponctualité (*on*) et marge (*in*). |
 
-Pour consolider vos bases et éliminer les erreurs récurrentes, lisez notre article sur [Présent perfect ou prétérit](/fr/blog/present-perfect-ou-preterit/) et explorez les verbes à particule dans [Phrasal verbs anglais essentiels](/fr/blog/phrasal-verbs-anglais-essentiels/). Découvrez aussi les pièges lexicaux dans [Faux amis anglais français](/fr/blog/faux-amis-anglais-francais/) et enrichissez votre vocabulaire quotidien avec [Apprendre le vocabulaire anglais](/fr/blog/apprendre-vocabulaire-anglais/). Vous trouverez également des synthèses structurées sur notre page de [Cours de grammaire anglaise](/ngu-phap/).
+Pour consolider vos bases et éliminer les erreurs récurrentes, lisez notre article sur [Présent perfect ou prétérit](/fr/blog/present-perfect-ou-preterit/) et explorez les verbes à particule dans [Phrasal verbs anglais essentiels](/fr/blog/phrasal-verbs-anglais-essentiels/). Découvrez aussi les pièges lexicaux dans [Faux amis anglais français](/fr/blog/faux-amis-anglais-francais/) et enrichissez votre vocabulaire quotidien avec [Apprendre le vocabulaire anglais](/fr/blog/apprendre-vocabulaire-anglais/). Vous trouverez également des synthèses structurées sur notre page de [Cours de grammaire anglaise](/en/grammar/).
 
 {{cta: /app/#/grammar | Maîtriser la grammaire anglaise sur Lexkite}}
 

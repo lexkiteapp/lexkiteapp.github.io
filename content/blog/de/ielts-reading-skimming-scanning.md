@@ -144,7 +144,7 @@ Achte penibel auf Konjunktive und Zeitebenen (*could have*, *theoretically*, *pr
 
 Um dein Prüfungstraining optimal abzurunden, lies unsere Leitfäden zu [IELTS Listening Tipps](/de/blog/ielts-listening-tipps/) und [IELTS Writing Task 2 Tipps](/de/blog/ielts-writing-task-2-tipps/).
 
-Wenn du deine Fertigkeiten für europäische Hochschulen vertiefen möchtest, schau dir auch die Strategien für [Cambridge C1 Advanced Tipps](/de/blog/cambridge-c1-advanced-tipps/) an und lerne effektive Wortschatzmethoden in [Englisch Vokabeln lernen](/de/blog/englisch-vokabeln-lernen/). Du kannst auch zertifizierte [akademische Textbeispiele](/samples/) analysieren, um ein Gefühl für formale Textstrukturen zu bekommen.
+Wenn du deine Fertigkeiten für europäische Hochschulen vertiefen möchtest, schau dir auch die Strategien für [Cambridge C1 Advanced Tipps](/de/blog/cambridge-c1-advanced-tipps/) an und lerne effektive Wortschatzmethoden in [Englisch Vokabeln lernen](/de/blog/englisch-vokabeln-lernen/). Du kannst auch zertifizierte [akademische Textbeispiele](/en/samples/) analysieren, um ein Gefühl für formale Textstrukturen zu bekommen.
 
 Teste deine Performance unter Prüfungsbedingungen im [Prüfungssimulator auf Lexkite](/app/#/mock).
 

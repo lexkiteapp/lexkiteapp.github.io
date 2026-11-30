@@ -162,7 +162,7 @@ publishAt: 2026-12-07T12:30:00+08:00
 - **疑问句构造指南**: 梳理基本语序的 [英语疑问句构造基础](/zh/blog/ying-yu-yi-wen-ju-gou-zao-ji-chu/)
 - **听写能力训练**: 强化听辨细节的 [英语听写训练法](/zh/blog/ying-yu-ting-xie-dictation-xun-lian-fa/)
 - **英英词典用法**: 培养地道语感的 [英语词典高效使用方法](/zh/blog/ying-yu-yi-wen-ju-gou-zao-ji-chu/)
-- **场景交际素材**: 学习自然会话表达 [英语对话与情景交际样本库](/samples/)
+- **场景交际素材**: 学习自然会话表达 [英语对话与情景交际样本库](/en/samples/)
 
 {{youtube: | 雅思 同义替换 技巧 写作与阅读5大重塑公式 Band 8}}
 

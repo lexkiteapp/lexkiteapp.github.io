@@ -68,7 +68,7 @@ qualityScore: 94
 - **Образцовое введение (Band 8+):** *"It is frequently argued that mandatory voluntary service ought to be integrated into secondary education curriculums. While some critics argue that forcing pupils to volunteer contradicts the spirit of altruism, I firmly contend that compulsory community work equips adolescents with indispensable life competencies and fosters civic responsibility."*
 - **Первый аргумент (PEEL):** *"First and foremost, engaging in civic initiatives broadens students' emotional intelligence and practical awareness. When privileged youths actively participate in local food drives or elderly care, they encounter genuine societal disparities firsthand. For instance, recent sociological data from Scandinavian educational programmes revealed that adolescents engaged in social volunteering exhibited a 35% higher propensity towards community engagement in adulthood."*
 
-Ознакомиться с десятками разобранных эссе по всем типам тем вы можете в нашем специальном разделе [образцы академических эссе](/samples/).
+Ознакомиться с десятками разобранных эссе по всем типам тем вы можете в нашем специальном разделе [образцы академических эссе](/en/samples/).
 
 {{cta: /#/write | Начните тренировку эссе в комнате письма IELTS Task 2 с банком тем и подсказками}}
 

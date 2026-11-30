@@ -168,6 +168,6 @@ publishAt: 2026-12-16T12:40:00+09:00
 | *I like the apple.*（総称） | リンゴ全般を言うなら複数無冠詞にする | *I like apples.* |
 | *I play the soccer.* | スポーツ名には冠詞をつけない（楽器の演奏とは区別する） | *I play soccer.* |
 
-文法力を総合的に強化したい方は、過去形との使い分けを整理した[現在完了形と過去形の違い](/ja/blog/genzai-kanryou-kakokei-chigai/)、文章の論理性を高める[英語の繋ぎ言葉（linking words）一覧](/ja/blog/eigo-tsunagikotoba-linking-words-ichiran/)、仮定のニュアンスを掴む[英語の仮定法（if構文）の使い方](/ja/blog/eigo-kateihou-if-koubun-tsukaikata/)、さらに[英語の前置詞in on atの使い分け](/ja/blog/eigo-zenchishi-in-on-at-tsukaikake/)も合わせて確認してみてください。実践語彙のインプットには[英単語リスト](/ja/tu-vung/)も活用できます。
+文法力を総合的に強化したい方は、過去形との使い分けを整理した[現在完了形と過去形の違い](/ja/blog/genzai-kanryou-kakokei-chigai/)、文章の論理性を高める[英語の繋ぎ言葉（linking words）一覧](/ja/blog/eigo-tsunagikotoba-linking-words-ichiran/)、仮定のニュアンスを掴む[英語の仮定法（if構文）の使い方](/ja/blog/eigo-kateihou-if-koubun-tsukaikata/)、さらに[英語の前置詞in on atの使い分け](/ja/blog/eigo-zenchishi-in-on-at-tsukaikake/)も合わせて確認してみてください。実践語彙のインプットには[英単語リスト](/en/vocabulary/)も活用できます。
 
 「特定か不特定か」「輪郭があるかないか」の2大認知軸を習慣化すれば、冠詞のミスは激減し、ネイティブのような自然で洗練された英文が自信を持って書けるようになります。

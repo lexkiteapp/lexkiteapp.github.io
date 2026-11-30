@@ -132,7 +132,7 @@ Agar kata bermakna isi terdengar dominan, kata fungsi di sekitarnya wajib diucap
 
 Bila Anda melafalkan modal positif *"can"* dengan bentuk kuat /kæn/ yang terlalu keras, lawan bicara berbahasa Inggris dapat salah mendengarnya sebagai kata negatif *"can't"* /kænt/. Membiasakan bentuk lemah /kən/ menghindarkan instruksi operasional dari kekeliruan fatal.
 
-Untuk memperkaya kosakata kerja Anda, telusuri direktori [kosakata bahasa inggris di Lexkite](/id/vocabulary/).
+Untuk memperkaya kosakata kerja Anda, telusuri direktori [kosakata bahasa inggris di Lexkite](/en/vocabulary/).
 
 ---
 

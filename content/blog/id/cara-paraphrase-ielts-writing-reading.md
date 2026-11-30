@@ -181,7 +181,7 @@ Untuk memparafrasekan topik esai dalam kurun waktu 2 menit di ruang ujian:
 - **Rumus kalimat tanya**: Pahami kaidah penting di [Rumus Kalimat Tanya Bahasa Inggris 5W1H](/id/blog/rumus-kalimat-tanya-bahasa-inggris-5w1h/)
 - **Latihan menyimak terfokus**: Pertajam telinga lewat [Metode Dictation Meningkatkan Listening](/id/blog/metode-dictation-meningkatkan-listening-bahasa-inggris/)
 - **Kamus monolingual**: Biasakan berpikir dalam bahasa Inggris dengan [Cara Menggunakan Kamus Bahasa Inggris Monolingual](/id/blog/cara-menggunakan-kamus-bahasa-inggris-monolingual/)
-- **Bank contoh kalimat**: Pelajari ungkapan alami penutur asli di [koleksi contoh kalimat kontekstual](/samples/)
+- **Bank contoh kalimat**: Pelajari ungkapan alami penutur asli di [koleksi contoh kalimat kontekstual](/en/samples/)
 
 {{youtube: | Cara Paraphrase IELTS 5 Teknik Jitu Menuju Band 8.5}}
 

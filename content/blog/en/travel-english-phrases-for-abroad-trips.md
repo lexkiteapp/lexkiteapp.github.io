@@ -18,7 +18,7 @@ qualityScore: 95
 
 Traveling internationally is an enriching experience, yet language anxiety often causes unnecessary stress when navigating foreign airports, checking into hotels, or asking locals for directions. Mastering essential **travel english phrases for abroad trips** does not require complicated academic grammar or thousands of obscure vocabulary words. Instead, success comes from knowing clean, polite, and practical expressions tailored to high-frequency situations.
 
-By memorizing a functional set of realistic dialog prompts, you can comfortably navigate border control, order food at restaurants, resolve transit confusion, and handle unforeseen travel disruptions with ease. To broaden your general conversational range before your next overseas vacation, feel free to explore our [English vocabulary directory](/en/tu-vung/).
+By memorizing a functional set of realistic dialog prompts, you can comfortably navigate border control, order food at restaurants, resolve transit confusion, and handle unforeseen travel disruptions with ease. To broaden your general conversational range before your next overseas vacation, feel free to explore our [English vocabulary directory](/en/vocabulary/).
 
 ## Why learning travel phrases by scenario delivers the fastest results
 

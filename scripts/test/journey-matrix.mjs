@@ -310,6 +310,8 @@ async function jSlow(h) {
     await started; await h.ready(); await h.screen('hôm nay chậm', { tab: 'home' });
   });
   await h.step('route lười chậm', async () => {
+    // Gói lười của dist nằm ở /h/<tên>.<băm>.js (build-hash); regexp đầu jSlow chỉ khớp /js|css/ gốc nên gói lười không bị trễ → khung chờ (150 ms) phụ thuộc tốc độ máy chủ cục bộ. Trễ cả đường băm để khung chờ luôn hiện.
+    await h.ctx.route(new RegExp('^' + O.replace(/[.]/g, '\\.') + '/h/(js|css)/'), async r => { await sleep(350); return r.fallback().catch(() => {}); });
     for (const [r, tab] of [['/mock', 'tests'], ['/grammar', 'skills']]) {
       await h.page.evaluate(() => { LKJM.state.skel = 0; });
       await h.page.evaluate(x => { location.hash = x; }, r); await sleep(250);

@@ -18,7 +18,7 @@ qualityScore: 94
 
 IELTS sınavına bir kursa veya özel derslere bağımlı kalmadan kendi başınıza hazırlanmak başlangıçta göz korkutucu görünebilir. Ancak her yıl binlerce aday, pahalı dil merkezlerine ihtiyaç duymadan düzenli bir çalışma disipliniyle 6.5 veya 7.0 band puanına ulaşmayı başarmaktadır. Başarının temel sırrı, ne bulursa rastgele çözmek değil, net hedeflere dayalı, aşamalı ve sürdürülebilir bir **ielts çalışma planı** oluşturmaktan geçer.
 
-Bu kapsamlı rehberde, sıfırdan veya orta seviyeden 6.5+ bandına uzanan 4 aşamalı yol haritasını, Listening, Reading, Writing ve Speaking bölümleri arasındaki günlük zaman paylaşımını ve FSRS aralıklı tekrar algoritması ile akademik kelime dağarcığını nasıl kalıcı hale getireceğinizi ele alıyoruz. Genel dil seviyenizi güçlendirmek isterseniz [aralıklı tekrar kelime ezberleme](/tr/blog/aralikli-tekrar-kelime-ezberleme-fsrs/) yöntemimizi inceleyebilir ve temel [İngilizce kelime](/tr/vocabulary/) listelerimizden yararlanabilirsiniz.
+Bu kapsamlı rehberde, sıfırdan veya orta seviyeden 6.5+ bandına uzanan 4 aşamalı yol haritasını, Listening, Reading, Writing ve Speaking bölümleri arasındaki günlük zaman paylaşımını ve FSRS aralıklı tekrar algoritması ile akademik kelime dağarcığını nasıl kalıcı hale getireceğinizi ele alıyoruz. Genel dil seviyenizi güçlendirmek isterseniz [aralıklı tekrar kelime ezberleme](/tr/blog/aralikli-tekrar-kelime-ezberleme-fsrs/) yöntemimizi inceleyebilir ve temel [İngilizce kelime](/en/vocabulary/) listelerimizden yararlanabilirsiniz.
 
 ## Başlangıç Değerlendirmesi: Gerçek Dil Seviyenizi Belirleyin
 

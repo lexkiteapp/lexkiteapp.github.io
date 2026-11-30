@@ -144,7 +144,7 @@ ETSの公式ルーブリック（採点基準）によると、Academic Discussi
 
 {{cta: /samples/ | ライティング模範解答を見る}}
 
-実戦的なテーマで実際にタイピング練習を積むには、公式サンプルや[IELTS・TOEFLエッセイサンプル](/samples/)を活用して、制限時間を厳密に計りながら反復することが合格への確実なステップとなります。
+実戦的なテーマで実際にタイピング練習を積むには、公式サンプルや[IELTS・TOEFLエッセイサンプル](/en/samples/)を活用して、制限時間を厳密に計りながら反復することが合格への確実なステップとなります。
 
 {{youtube: | TOEFL iBT Academic Discussion Writing Strategy}}
 

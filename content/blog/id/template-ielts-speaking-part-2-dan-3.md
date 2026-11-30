@@ -161,7 +161,7 @@ Untuk merekam ungkapan transisi argumen ini ke dalam memori jangka panjang, manf
 
 {{cta: /speaking/ | Lihat Contoh Jawaban Speaking}}
 
-Perkaya wawasan topik ujian Anda dengan membaca beragam naskah dan [contoh jawaban speaking IELTS](/speaking/) berkualitas tinggi yang mencakup berbagai tema terkini.
+Perkaya wawasan topik ujian Anda dengan membaca beragam naskah dan [contoh jawaban speaking IELTS](/en/speaking/) berkualitas tinggi yang mencakup berbagai tema terkini.
 
 {{youtube: | IELTS Speaking Part 2 Template & Strategy}}
 

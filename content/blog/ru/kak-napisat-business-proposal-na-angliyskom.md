@@ -163,7 +163,7 @@ Commercial Payment Schedule:
 | **turnkey** | прил. | под ключ, готовый к эксплуатации | *"We deliver a complete turnkey solution covering hardware, software, and crew training."* |
 | **recoup** | глаг. | окупать, возмещать затраты | *"The customer is projected to recoup initial capital outlays within nine operational months."* |
 
-Для быстрого расширения словарного запаса в деловой сфере используйте [каталог лексики Lexkite](/ru/tu-vung/), где собраны актуальные подборки терминов по уровням CEFR.
+Для быстрого расширения словарного запаса в деловой сфере используйте [каталог лексики Lexkite](/en/vocabulary/), где собраны актуальные подборки терминов по уровням CEFR.
 
 ---
 

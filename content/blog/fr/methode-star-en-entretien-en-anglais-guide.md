@@ -109,7 +109,7 @@ Remplacez les formules impersonnelles telles que *"I was responsible for"* ou *"
 | **pioneer** | Introduire de nouvelles approches | *"I pioneered the adoption of automated infrastructure-as-code testing frameworks."* |
 | **quantify** | Évaluer par des mesures chiffrées | *"I quantified compliance operational risks and presented the business case to the CFO."* |
 
-Pour étoffer continuellement votre vocabulaire professionnel, explorez le répertoire thématique de la [bibliothèque de vocabulaire Lexkite](/fr/tu-vung/).
+Pour étoffer continuellement votre vocabulaire professionnel, explorez le répertoire thématique de la [bibliothèque de vocabulaire Lexkite](/en/vocabulary/).
 
 ---
 

@@ -154,7 +154,7 @@ Commercial Payment Schedule:
 | **turnkey** | 형용사 | 일괄 턴키 방식의, 즉시 가동 가능한 | *"We provide a turnkey inspection solution encompassing hardware, firmware, and operator certification."* |
 | **recoup** | 동사 | 투자금을 회수하다, 보전하다 | *"Clients typically recoup total capital outlay within seven to nine months of active operation."* |
 
-비즈니스 현장에서 통용되는 필수 어휘들을 수준별로 체계적으로 마스터하려면 [Lexkite 단어 라이브러리](/ko/tu-vung/)를 주기적으로 활용하는 것을 추천합니다.
+비즈니스 현장에서 통용되는 필수 어휘들을 수준별로 체계적으로 마스터하려면 [Lexkite 단어 라이브러리](/en/vocabulary/)를 주기적으로 활용하는 것을 추천합니다.
 
 ---
 

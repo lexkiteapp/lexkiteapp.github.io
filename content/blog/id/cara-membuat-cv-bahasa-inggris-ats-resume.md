@@ -148,7 +148,7 @@ Kalau lowongan meminta skor TOEIC, mulai dari bagian yang paling cepat naik nila
 
 {{cta: /samples/ | Akses Template Dokumen Kerja}}
 
-Tinjau format dokumen profesional dan [contoh dokumen dan esai bahasa Inggris](/samples/) untuk mendapatkan referensi tata letak yang memenuhi standar internasional.
+Tinjau format dokumen profesional dan [contoh dokumen dan esai bahasa Inggris](/en/samples/) untuk mendapatkan referensi tata letak yang memenuhi standar internasional.
 
 {{youtube: | English Resume CV ATS Writing Guide}}
 
