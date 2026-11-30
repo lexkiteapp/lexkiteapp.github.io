@@ -57,7 +57,7 @@
           try { await api('set', { id: f.dataset.f, ...v }); edit = ''; await load(); } catch (e) { er.hidden = false; er.textContent = S(ERR[e.code] || 'Lỗi: {e}', { e: e.code || e.message }); } };
       }
     }
-    const load = force => api('list', force ? { force: true } : {}).then(d => { if (my !== gen) return; D = d; draw(); }).catch(e => { if (my === gen) box.innerHTML = `<div class="card"><p class="small bad-t">${esc(S('Lỗi: {e}', { e: e.code || e.message }))}</p></div>`; });
+    const load = force => api('list', force ? { force: true } : {}).then(d => { if (my !== gen) return; D = { rows: [], due: [], extra: [], gh: {}, ...d }; draw(); }).catch(e => { if (my === gen) box.innerHTML = `<div class="card"><p class="small bad-t">${esc(S('Lỗi: {e}', { e: e.code || e.message }))}</p></div>`; });
     box.innerHTML = `<div class="card" aria-busy="true" aria-label="${esc(S('Đang tải…'))}"><span class="sk" style="height:1rem;width:60%"></span><span class="sk sk-block" style="height:220px"></span></div>`; // khung xương cao gần bằng bảng thật → không co/giãn
     load();
     syncJs().then(() => { if (my === gen && window.AdminSync) AdminSync.watch(['accounts'], () => (my === gen && !edit ? load() : null), { box, S }); });

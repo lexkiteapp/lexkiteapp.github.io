@@ -26,8 +26,8 @@
     const cell = (n, p) => `${num(n || 0)}${p != null ? ` <small>${fmtP(p)}</small>` : ''}`;
     const tile = (l, a, b, sub) => `<div class="kpi"><div class="l">${esc(l)}</div><div class="v">${num(a || 0)}${arrow(a, b)}</div><div class="s small muted">${esc(sub || G('so với hôm kia') + ': ' + num(b || 0))}</div></div>`;
     const body = d => {
-      const s = d.summary, t = d.total || {};
-      if (!d.rows.length) return `<p class="small muted">${G('Chưa có lượt nào gắn UTM. Link bài đăng dạng lexkite.com/go/en/?utm_source=tiktok&utm_campaign=reel&c=<mã bài>.')}</p>`;
+      const s = d.summary || {}, t = d.total || {};
+      if (!(d.rows || []).length) return `<p class="small muted">${G('Chưa có lượt nào gắn UTM. Link bài đăng dạng lexkite.com/go/en/?utm_source=tiktok&utm_campaign=reel&c=<mã bài>.')}</p>`;
       const rows = d.rows.map(r => `<tr><td>${esc(r.src || G('(trực tiếp)'))}</td><td>${esc(r.camp || '–')}</td><td>${esc(r.code || '–')}</td><td>${num(r.go_view)}</td><td>${cell(r.go_start, r.startPct)}</td><td>${cell(r.go_done, r.donePct)}</td><td>${cell(r.go_cta, r.ctaPct)}</td><td>${num(r.app)}</td><td>${cell(r.fl, r.flPct)}</td><td>${cell(r.d1, r.d1Pct)}</td><td>${cell(r.d7, r.d7Pct)}</td></tr>`).join('');
       const PN = { play: 'Google Play', ios: 'App Store', desk: G('Máy tính'), cws: 'Chrome Web Store', a2hs: G('Thêm vào màn hình chính'), dock: 'Dock', web: 'Web', ext: 'Add-on' };
       const inst = (d.install || []).length ? `<h4 class="sec-t">${G('Cài app theo nền tảng')}</h4><div class="card ch-wrap"><table class="ch-tbl"><thead><tr><th>${G('Nền tảng')}</th><th>${G('Lời mời hiện')}</th><th>${G('Bấm cài')}</th><th>${G('Để sau')}</th><th>${G('Nút Tải app')}</th></tr></thead><tbody>${d.install.map(r => `<tr><td>${esc(PN[r.plat] || r.plat)}</td><td>${num(r.seen)}</td><td>${cell(r.click, r.clickPct)}</td><td>${num(r.later)}</td><td>${num(r.btn)}</td></tr>`).join('')}</tbody></table></div><p class="small muted">${G('Lượt cài thật xem ở App Store Connect / Play Console (không đo được ở web).')}</p>` : '';
