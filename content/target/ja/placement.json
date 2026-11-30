@@ -1,0 +1,565 @@
+{
+ "_doc": "Kiểm tra cấp độ trong khóa Nhật: câu điền từ N5→N2 (A1→B2), dễ → khó",
+ "items": [
+  {
+   "id": "pl-01",
+   "jlpt": "N5",
+   "level": "A1",
+   "s": "私は毎日、学校___行きます。",
+   "a": "へ",
+   "o": [
+    "を",
+    "へ",
+    "が",
+    "の"
+   ],
+   "en": "I go to school every day."
+  },
+  {
+   "id": "pl-02",
+   "jlpt": "N5",
+   "level": "A1",
+   "s": "これは田中さん___かばんです。",
+   "a": "の",
+   "o": [
+    "の",
+    "を",
+    "で",
+    "に"
+   ],
+   "en": "This is Mr. Tanaka's bag."
+  },
+  {
+   "id": "pl-03",
+   "jlpt": "N5",
+   "level": "A1",
+   "s": "昨日、友達に会い___。",
+   "a": "ました",
+   "o": [
+    "ます",
+    "ません",
+    "ましょう",
+    "ました"
+   ],
+   "en": "Yesterday I met a friend."
+  },
+  {
+   "id": "pl-04",
+   "jlpt": "N5",
+   "level": "A1",
+   "s": "机の上に本が___。",
+   "a": "あります",
+   "o": [
+    "います",
+    "きます",
+    "あります",
+    "します"
+   ],
+   "en": "There is a book on the desk."
+  },
+  {
+   "id": "pl-05",
+   "jlpt": "N5",
+   "level": "A1",
+   "s": "この部屋は広___です。",
+   "a": "い",
+   "o": [
+    "な",
+    "い",
+    "く",
+    "だ"
+   ],
+   "en": "This room is spacious."
+  },
+  {
+   "id": "pl-06",
+   "jlpt": "N5",
+   "level": "A1",
+   "s": "「お名前は？」「私は山田___。」",
+   "a": "です",
+   "o": [
+    "です",
+    "ます",
+    "でした",
+    "ません"
+   ],
+   "en": "\"What is your name?\" \"I am Yamada.\""
+  },
+  {
+   "id": "pl-07",
+   "jlpt": "N5",
+   "level": "A1",
+   "s": "七時___起きます。",
+   "a": "に",
+   "o": [
+    "を",
+    "で",
+    "が",
+    "に"
+   ],
+   "en": "I get up at seven."
+  },
+  {
+   "id": "pl-08",
+   "jlpt": "N5",
+   "level": "A1",
+   "s": "ここに名前を書い___ください。",
+   "a": "て",
+   "o": [
+    "た",
+    "ない",
+    "て",
+    "ます"
+   ],
+   "en": "Please write your name here."
+  },
+  {
+   "id": "pl-09",
+   "jlpt": "N5",
+   "level": "A1",
+   "s": "私は肉を食べ___。",
+   "a": "ません",
+   "o": [
+    "ます",
+    "ません",
+    "ました",
+    "ましょう"
+   ],
+   "en": "I do not eat meat."
+  },
+  {
+   "id": "pl-10",
+   "jlpt": "N5",
+   "level": "A1",
+   "s": "りんごを三___ください。",
+   "a": "つ",
+   "o": [
+    "つ",
+    "人",
+    "本",
+    "枚"
+   ],
+   "en": "Please give me three apples."
+  },
+  {
+   "id": "pl-11",
+   "jlpt": "N4",
+   "level": "A2",
+   "s": "雨が降っ___、行きません。",
+   "a": "たら",
+   "o": [
+    "ても",
+    "ので",
+    "のに",
+    "たら"
+   ],
+   "en": "If it rains, I will not go."
+  },
+  {
+   "id": "pl-12",
+   "jlpt": "N4",
+   "level": "A2",
+   "s": "ここで写真を撮っ___いいですか。",
+   "a": "ても",
+   "o": [
+    "たら",
+    "ないと",
+    "ても",
+    "ては"
+   ],
+   "en": "May I take a photo here?"
+  },
+  {
+   "id": "pl-13",
+   "jlpt": "N4",
+   "level": "A2",
+   "s": "明日までに宿題を出さ___なりません。",
+   "a": "なければ",
+   "o": [
+    "なくても",
+    "なければ",
+    "ないで",
+    "なくて"
+   ],
+   "en": "I have to hand in my homework by tomorrow."
+  },
+  {
+   "id": "pl-14",
+   "jlpt": "N4",
+   "level": "A2",
+   "s": "寝る___、歯をみがきます。",
+   "a": "前に",
+   "o": [
+    "前に",
+    "後で",
+    "ながら",
+    "ために"
+   ],
+   "en": "I brush my teeth before bed."
+  },
+  {
+   "id": "pl-15",
+   "jlpt": "N4",
+   "level": "A2",
+   "s": "私は日本語が話せる___なりました。",
+   "a": "ように",
+   "o": [
+    "ことに",
+    "ために",
+    "ほど",
+    "ように"
+   ],
+   "en": "I have come to be able to speak Japanese."
+  },
+  {
+   "id": "pl-16",
+   "jlpt": "N4",
+   "level": "A2",
+   "s": "母が私に料理を作っ___。",
+   "a": "てくれました",
+   "o": [
+    "てあげました",
+    "てもらいました",
+    "てくれました",
+    "てください"
+   ],
+   "en": "My mother cooked for me."
+  },
+  {
+   "id": "pl-17",
+   "jlpt": "N4",
+   "level": "A2",
+   "s": "私は先生に漢字を書か___。",
+   "a": "されました",
+   "o": [
+    "れました",
+    "されました",
+    "せました",
+    "ました"
+   ],
+   "en": "I was made to write kanji by my teacher."
+  },
+  {
+   "id": "pl-18",
+   "jlpt": "N4",
+   "level": "A2",
+   "s": "熱がある___、休みます。",
+   "a": "ので",
+   "o": [
+    "ので",
+    "のに",
+    "けど",
+    "ても"
+   ],
+   "en": "Because I have a fever, I will rest."
+  },
+  {
+   "id": "pl-19",
+   "jlpt": "N4",
+   "level": "A2",
+   "s": "電車のほうがバス___速いです。",
+   "a": "より",
+   "o": [
+    "から",
+    "まで",
+    "ほど",
+    "より"
+   ],
+   "en": "The train is faster than the bus."
+  },
+  {
+   "id": "pl-20",
+   "jlpt": "N4",
+   "level": "A2",
+   "s": "富士山に登った___があります。",
+   "a": "こと",
+   "o": [
+    "もの",
+    "ところ",
+    "こと",
+    "ほど"
+   ],
+   "en": "I have climbed Mt. Fuji."
+  },
+  {
+   "id": "pl-21",
+   "jlpt": "N3",
+   "level": "B1",
+   "s": "勉強した___、試験に落ちました。",
+   "a": "のに",
+   "o": [
+    "ので",
+    "のに",
+    "から",
+    "ために"
+   ],
+   "en": "I studied, yet I failed the exam."
+  },
+  {
+   "id": "pl-22",
+   "jlpt": "N3",
+   "level": "B1",
+   "s": "彼はもう家にいる___です。",
+   "a": "はず",
+   "o": [
+    "はず",
+    "つもり",
+    "ところ",
+    "ため"
+   ],
+   "en": "He should already be at home."
+  },
+  {
+   "id": "pl-23",
+   "jlpt": "N3",
+   "level": "B1",
+   "s": "天気予報によると、明日は雪___。",
+   "a": "だそうです",
+   "o": [
+    "そうです",
+    "ようです",
+    "らしいです",
+    "だそうです"
+   ],
+   "en": "According to the forecast, it will snow tomorrow."
+  },
+  {
+   "id": "pl-24",
+   "jlpt": "N3",
+   "level": "B1",
+   "s": "今、ご飯を食べている___です。",
+   "a": "ところ",
+   "o": [
+    "ばかり",
+    "はず",
+    "ところ",
+    "つもり"
+   ],
+   "en": "I am in the middle of eating now."
+  },
+  {
+   "id": "pl-25",
+   "jlpt": "N3",
+   "level": "B1",
+   "s": "日本の歴史___調べています。",
+   "a": "について",
+   "o": [
+    "として",
+    "について",
+    "にとって",
+    "によって"
+   ],
+   "en": "I am researching Japanese history."
+  },
+  {
+   "id": "pl-26",
+   "jlpt": "N3",
+   "level": "B1",
+   "s": "弟はゲーム___しています。",
+   "a": "ばかり",
+   "o": [
+    "ばかり",
+    "しか",
+    "だけ",
+    "ほど"
+   ],
+   "en": "My brother does nothing but play games."
+  },
+  {
+   "id": "pl-27",
+   "jlpt": "N3",
+   "level": "B1",
+   "s": "もう帰ら___。",
+   "a": "なきゃ",
+   "o": [
+    "なくて",
+    "ないで",
+    "なけり",
+    "なきゃ"
+   ],
+   "en": "I've got to go home now."
+  },
+  {
+   "id": "pl-28",
+   "jlpt": "N3",
+   "level": "B1",
+   "s": "社長はもうお出かけ___ました。",
+   "a": "になり",
+   "o": [
+    "して",
+    "いたし",
+    "になり",
+    "申し"
+   ],
+   "en": "The president has already gone out."
+  },
+  {
+   "id": "pl-29",
+   "jlpt": "N3",
+   "level": "B1",
+   "s": "はじめまして。田中と___。",
+   "a": "申します",
+   "o": [
+    "おっしゃいます",
+    "申します",
+    "言われます",
+    "いらっしゃいます"
+   ],
+   "en": "Nice to meet you. My name is Tanaka."
+  },
+  {
+   "id": "pl-30",
+   "jlpt": "N3",
+   "level": "B1",
+   "s": "約束は守る___です。",
+   "a": "べき",
+   "o": [
+    "べき",
+    "はず",
+    "つもり",
+    "ところ"
+   ],
+   "en": "One should keep one's promises."
+  },
+  {
+   "id": "pl-31",
+   "jlpt": "N2",
+   "level": "B2",
+   "s": "彼女は日本語が上手なだけ___、英語も話せる。",
+   "a": "でなく",
+   "o": [
+    "なく",
+    "ないで",
+    "ずに",
+    "でなく"
+   ],
+   "en": "She is not only good at Japanese but also speaks English."
+  },
+  {
+   "id": "pl-32",
+   "jlpt": "N2",
+   "level": "B2",
+   "s": "忙しい___、手伝ってくれてありがとう。",
+   "a": "中",
+   "o": [
+    "間",
+    "内",
+    "中",
+    "最中"
+   ],
+   "en": "Thank you for helping even though you are busy."
+  },
+  {
+   "id": "pl-33",
+   "jlpt": "N2",
+   "level": "B2",
+   "s": "練習すれば___ほど、上手になる。",
+   "a": "する",
+   "o": [
+    "した",
+    "する",
+    "して",
+    "すれ"
+   ],
+   "en": "The more you practise, the better you get."
+  },
+  {
+   "id": "pl-34",
+   "jlpt": "N2",
+   "level": "B2",
+   "s": "彼が来る___かどうかは、まだ分かりません。",
+   "a": "か",
+   "o": [
+    "か",
+    "が",
+    "と",
+    "の"
+   ],
+   "en": "I still don't know whether he will come."
+  },
+  {
+   "id": "pl-35",
+   "jlpt": "N2",
+   "level": "B2",
+   "s": "この仕事は経験がなくても___。",
+   "a": "できないことはない",
+   "o": [
+    "できるはずがない",
+    "できるわけがない",
+    "できなくてもいい",
+    "できないことはない"
+   ],
+   "en": "Even without experience, this job is not impossible."
+  },
+  {
+   "id": "pl-36",
+   "jlpt": "N2",
+   "level": "B2",
+   "s": "会議に出席する___、事前に連絡してください。",
+   "a": "場合は",
+   "o": [
+    "ところは",
+    "ばかりは",
+    "場合は",
+    "ほどは"
+   ],
+   "en": "If you attend the meeting, please contact us in advance."
+  },
+  {
+   "id": "pl-37",
+   "jlpt": "N2",
+   "level": "B2",
+   "s": "先生の話を聞いて、私は自分の間違いに気づか___。",
+   "a": "された",
+   "o": [
+    "させた",
+    "された",
+    "せられた",
+    "れた"
+   ],
+   "en": "Hearing the teacher's words made me realise my mistake."
+  },
+  {
+   "id": "pl-38",
+   "jlpt": "N2",
+   "level": "B2",
+   "s": "小さい___、いつも元気な子です。",
+   "a": "ながらも",
+   "o": [
+    "ながらも",
+    "ばかりも",
+    "ほどに",
+    "ついでに"
+   ],
+   "en": "Although small, he is always a lively child."
+  },
+  {
+   "id": "pl-39",
+   "jlpt": "N2",
+   "level": "B2",
+   "s": "雨が降ろう___、試合は行われる。",
+   "a": "と",
+   "o": [
+    "て",
+    "に",
+    "を",
+    "と"
+   ],
+   "en": "Even if it rains, the match will be held."
+  },
+  {
+   "id": "pl-40",
+   "jlpt": "N2",
+   "level": "B2",
+   "s": "彼の説明は、分かりやすい___、面白くもあった。",
+   "a": "うえに",
+   "o": [
+    "うちに",
+    "ほどに",
+    "うえに",
+    "あまりに"
+   ],
+   "en": "His explanation was easy to understand and, on top of that, interesting."
+  }
+ ]
+}
