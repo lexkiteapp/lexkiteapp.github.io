@@ -498,5 +498,165 @@
 "years-dates-long": {
 "t": "Years and full dates",
 "x": "Say years in full: \"mil novecientos noventa\" or \"dos mil veinticinco\". Say dates as day, \"de\", month, \"de\", year. Example: \"el cinco de marzo de dos mil veinticinco\"."
+},
+"future-perfect": {
+"t": "Future perfect",
+"x": "Use \"habré\" (future of \"haber\") + a past participle to say what will have happened by a future point, or to guess about the past. Example: \"Para el viernes ya habré terminado el informe\"."
+},
+"conditional-perfect": {
+"t": "Conditional perfect",
+"x": "Use \"habría\" + a past participle to say what would have happened but did not. Example: \"Yo no habría aceptado esa oferta\"."
+},
+"subj-imperfect-forms": {
+"t": "Imperfect subjunctive forms",
+"x": "Take the \"ellos\" form of the preterite, remove -ron and add -ra, -ras, -ra, -ramos, -ran. Example: \"habló\" gives \"hablaran\"; \"quería que me ayudaras\"."
+},
+"subj-perfect": {
+"t": "Present perfect subjunctive",
+"x": "Use \"haya\" + a past participle after expressions of emotion, doubt or possibility about a finished action. Example: \"Me alegra que hayas llegado bien\"."
+},
+"subj-pluperfect": {
+"t": "Pluperfect subjunctive",
+"x": "Use \"hubiera\" + a past participle for wishes and conditions about the past that did not happen. Example: \"Ojalá hubiera estudiado más\"."
+},
+"si-past-unreal": {
+"t": "Unreal past conditions",
+"x": "For an unreal condition in the past use \"si\" + pluperfect subjunctive, and the conditional perfect in the result. Example: \"Si hubiera sabido la verdad, habría actuado distinto\"."
+},
+"si-mixed": {
+"t": "Mixed conditions",
+"x": "Mix a past unreal condition with a present result: \"si\" + pluperfect subjunctive, then the simple conditional. Example: \"Si hubiera estudiado medicina, ahora sería doctora\"."
+},
+"como-si": {
+"t": "\"Como si\" (as if)",
+"x": "\"Como si\" is always followed by the imperfect or pluperfect subjunctive. Example: \"Habla como si lo supiera todo\"."
+},
+"sequence-of-tenses-subj": {
+"t": "Sequence of tenses with the subjunctive",
+"x": "If the main verb is in the past, the subjunctive verb goes into the imperfect; if the main verb is in the present or future, use the present subjunctive. Example: \"Me pidió que le prestara dinero\"; \"Espero que me lo devuelva\"."
+},
+"aunque-subjunctive": {
+"t": "\"Aunque\" with the subjunctive",
+"x": "\"Aunque\" takes the indicative for a known fact and the subjunctive for something uncertain or hypothetical. Example: \"Aunque llueva, saldré a correr\"."
+},
+"relative-unknown-antecedent": {
+"t": "Relative clause with an unknown person or thing",
+"x": "When you are looking for someone or something that may not exist or is not specific, the relative clause takes the subjunctive. Example: \"Busco a alguien que hable japonés\"."
+},
+"relative-negative-antecedent": {
+"t": "Relative clause after a negative",
+"x": "After \"no hay\", \"nadie\", \"ninguno\" or \"nada\", the relative clause takes the subjunctive. Example: \"No hay nadie que sepa la respuesta\"."
+},
+"adverbial-time-subjunctive": {
+"t": "Subjunctive after time conjunctions",
+"x": "After \"cuando\", \"en cuanto\" and \"hasta que\" the subjunctive is used for future events; \"antes de que\" always takes the subjunctive. Example: \"En cuanto termine, te aviso\"."
+},
+"conjunctions-condition-purpose": {
+"t": "Conjunctions of condition and purpose",
+"x": "\"Con tal de que\", \"a menos que\", \"para que\" and \"sin que\" are always followed by the subjunctive. Example: \"Te lo presto con tal de que me lo devuelvas\"."
+},
+"quiza-tal-vez": {
+"t": "\"Quizás\", \"tal vez\", \"a lo mejor\"",
+"x": "\"Quizás\" and \"tal vez\" usually take the subjunctive; \"a lo mejor\" takes the indicative. Example: \"Quizás venga mañana\"; \"A lo mejor tiene razón\"."
+},
+"ojala-imperfect": {
+"t": "\"Ojalá\" with the imperfect subjunctive",
+"x": "\"Ojalá\" + imperfect subjunctive expresses an unlikely wish about the present or future. Example: \"Ojalá tuviera más tiempo libre\"."
+},
+"passive-ser-agent": {
+"t": "Passive with \"ser\" and an agent",
+"x": "Use \"ser\" + past participle (agreeing with the subject) + \"por\" + agent. Example: \"La novela fue escrita por un autor chileno\"."
+},
+"passive-se-vs-ser": {
+"t": "Passive \"se\" versus \"ser\"",
+"x": "With no agent, Spanish prefers the passive \"se\": the verb agrees with the noun. With an agent, use \"ser\". Example: \"Se aprobaron las leyes nuevas\"; \"Fueron aprobadas por el congreso\"."
+},
+"estar-participle": {
+"t": "\"Estar\" + participle (resulting state)",
+"x": "\"Estar\" + a participle describes the state that results from an action, and the participle agrees with the noun. Example: \"La puerta está cerrada\"."
+},
+"ser-estar-meaning-change": {
+"t": "\"Ser\" and \"estar\" change the meaning",
+"x": "Some adjectives change meaning: \"ser listo\" is to be clever, \"estar listo\" is to be ready; \"ser aburrido\" is to be boring, \"estar aburrido\" is to be bored. Example: \"Mi jefe es listo, pero no está listo para la reunión\"."
+},
+"reported-backshift": {
+"t": "Reported speech: tense shift",
+"x": "After a past reporting verb, the tenses move back: present to imperfect, preterite to pluperfect, future to conditional. Example: \"Dijo que había terminado y que vendría mañana\"."
+},
+"reported-commands-questions": {
+"t": "Reported commands and questions",
+"x": "Report a command with \"que\" + imperfect subjunctive, and a yes/no question with \"si\". Example: \"Me pidió que lo ayudara y preguntó si habíamos comido\"."
+},
+"reported-time-shifts": {
+"t": "Time and place words in reported speech",
+"x": "In reported speech, \"mañana\" becomes \"al día siguiente\", \"ayer\" becomes \"el día anterior\", and \"aquí\" becomes \"allí\". Example: \"Dijo que lo haría al día siguiente\"."
+},
+"relative-el-cual": {
+"t": "\"El cual\" and \"la cual\"",
+"x": "After a preposition you can use \"el cual\", \"la cual\", \"los cuales\" or \"las cuales\" instead of \"que\", agreeing with the noun. Example: \"La razón por la cual renuncié es personal\"."
+},
+"relative-cuyo": {
+"t": "\"Cuyo\" (whose)",
+"x": "\"Cuyo\" means \"whose\" and agrees with the thing possessed, not with the owner. Example: \"El autor cuyo libro leí vive en Bogotá\"."
+},
+"lo-que-lo-cual": {
+"t": "\"Lo que\" and \"lo cual\"",
+"x": "\"Lo que\" means \"what\" (the thing that). \"Lo cual\" refers back to a whole previous idea. Example: \"No vino, lo cual me sorprendió\"; \"Lo que dices es cierto\"."
+},
+"gerund-adverbial": {
+"t": "Gerund as an adverb",
+"x": "The gerund can say how, when or why something happens. Example: \"Saliendo temprano, llegarás a tiempo\"."
+},
+"al-plus-infinitive": {
+"t": "\"Al\" + infinitive; \"sin\" + infinitive",
+"x": "\"Al\" + infinitive means \"on doing\" or \"when\"; \"sin\" + infinitive means \"without doing\". Example: \"Al llegar a casa, me cambié\"; \"Sin decir nada, se fue\"."
+},
+"absolute-participle": {
+"t": "Absolute participle",
+"x": "A past participle can start a clause, agreeing with its noun, to say \"once something was done\". Example: \"Terminado el trabajo, volvimos a casa\"."
+},
+"clitic-climbing": {
+"t": "Pronoun placement with verb chains",
+"x": "With two verbs, object pronouns can go before the first verb or attach to the infinitive or gerund. Example: \"Te lo voy a decir\" or \"Voy a decírtelo\"."
+},
+"causative-hacer": {
+"t": "Causative \"hacer\"",
+"x": "\"Hacer\" + infinitive means to make someone do something or to have something done. Example: \"Hice reparar el carro\"; \"Me hizo reír\"."
+},
+"connectors-result": {
+"t": "Connectors of result",
+"x": "Use \"por lo tanto\", \"por eso\", \"así que\" and \"de modo que\" to introduce a result. Example: \"Llovía mucho; por lo tanto, cancelamos el paseo\"."
+},
+"connectors-concession": {
+"t": "Connectors of concession",
+"x": "Use \"a pesar de\", \"sin embargo\", \"no obstante\" and \"pese a\" to show contrast. Example: \"A pesar de la lluvia, fuimos al parque\"."
+},
+"conversation-markers": {
+"t": "Conversation markers",
+"x": "Words like \"bueno\", \"o sea\", \"la verdad es que\" and \"es decir\" organize speech, clarify or soften what you say. Example: \"Bueno, o sea, la verdad es que no lo sé\"."
+},
+"prep-verb-regime": {
+"t": "Verbs with fixed prepositions",
+"x": "Many verbs need a specific preposition that must be learned with them: \"enamorarse de\", \"insistir en\", \"casarse con\". Example: \"Se enamoró de ella\"; \"Insiste en ir\"."
+},
+"por-para-expressions": {
+"t": "Expressions with \"por\" and \"para\"",
+"x": "Learn fixed expressions: \"por si acaso\" (just in case), \"por lo menos\" (at least), \"para nada\" (not at all), \"por fin\" (finally). Example: \"Lo hice por si acaso\"."
+},
+"double-negation": {
+"t": "Double negation",
+"x": "In Spanish a negative word after the verb needs \"no\" before the verb; before the verb, \"no\" is dropped. Example: \"No dije nada a nadie\"; \"Nunca he visto nada así\"."
+},
+"prefixes-suffixes": {
+"t": "Prefixes and suffixes",
+"x": "Prefixes such as \"in-/im-\", \"re-\", \"des-\" and suffixes such as \"-ción\", \"-mente\" build new words from known ones. Example: \"Es imposible reinventar la rueda\"."
+},
+"augmentatives": {
+"t": "Augmentatives",
+"x": "Suffixes such as \"-ón\", \"-azo\" and \"-ote\" make things bigger or add a blow or strong feeling. Example: \"Vive en un casón enorme y siempre da un portazo al salir\"."
+},
+"fractions-percentages": {
+"t": "Fractions and percentages",
+"x": "Say fractions with the cardinal + ordinal-like word (\"un cuarto\", \"tres quintos\", \"la mitad\") and percentages with \"por ciento\". Example: \"El veinticinco por ciento es un cuarto del total\"."
 }
 }

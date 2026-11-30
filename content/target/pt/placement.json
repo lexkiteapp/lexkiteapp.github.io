@@ -1,0 +1,525 @@
+{
+ "_doc": "Kiểm tra cấp độ trong khóa Bồ Đào Nha (A1–B2, 40 câu điền từ: 10/cấp, tăng dần): s = câu có ___, a = đáp án, o = phương án, en = bản dịch; lv = cấp. Tự soạn; dùng cho bài kiểm tra xếp lớp trong khóa.",
+ "items": [
+  {
+   "id": "pl-a1-01",
+   "lv": "A1",
+   "s": "Eu ___ estudante.",
+   "a": "sou",
+   "o": [
+    "estou",
+    "somos",
+    "sou",
+    "é"
+   ],
+   "en": "I am a student."
+  },
+  {
+   "id": "pl-a1-02",
+   "lv": "A1",
+   "s": "Ela ___ em casa agora.",
+   "a": "está",
+   "o": [
+    "está",
+    "é",
+    "somos",
+    "sou"
+   ],
+   "en": "She is at home now."
+  },
+  {
+   "id": "pl-a1-03",
+   "lv": "A1",
+   "s": "Nós ___ dois filhos.",
+   "a": "temos",
+   "o": [
+    "tem",
+    "têm",
+    "temos",
+    "tenho"
+   ],
+   "en": "We have two children."
+  },
+  {
+   "id": "pl-a1-04",
+   "lv": "A1",
+   "s": "Eu moro ___ São Paulo.",
+   "a": "em",
+   "o": [
+    "de",
+    "em",
+    "a",
+    "por"
+   ],
+   "en": "I live in São Paulo."
+  },
+  {
+   "id": "pl-a1-05",
+   "lv": "A1",
+   "s": "Eu ___ gosto de café.",
+   "a": "não",
+   "o": [
+    "não",
+    "sem",
+    "nunca é",
+    "nada"
+   ],
+   "en": "I don't like coffee."
+  },
+  {
+   "id": "pl-a1-06",
+   "lv": "A1",
+   "s": "___ você mora?",
+   "a": "Onde",
+   "o": [
+    "Onde",
+    "Quem",
+    "Quando",
+    "Quanto"
+   ],
+   "en": "Where do you live?"
+  },
+  {
+   "id": "pl-a1-07",
+   "lv": "A1",
+   "s": "A casa é ___.",
+   "a": "bonita",
+   "o": [
+    "bonitas",
+    "bonitos",
+    "bonita",
+    "bonito"
+   ],
+   "en": "The house is pretty."
+  },
+  {
+   "id": "pl-a1-08",
+   "lv": "A1",
+   "s": "Eu ___ ao mercado.",
+   "a": "vou",
+   "o": [
+    "vamos",
+    "vai",
+    "vou",
+    "vão"
+   ],
+   "en": "I am going to the market."
+  },
+  {
+   "id": "pl-a1-09",
+   "lv": "A1",
+   "s": "Eu ___ português.",
+   "a": "falo",
+   "o": [
+    "falamos",
+    "falam",
+    "fala",
+    "falo"
+   ],
+   "en": "I speak Portuguese."
+  },
+  {
+   "id": "pl-a1-10",
+   "lv": "A1",
+   "s": "Meu irmão tem dez ___.",
+   "a": "anos",
+   "o": [
+    "ano",
+    "anas",
+    "anos",
+    "anões"
+   ],
+   "en": "My brother is ten years old."
+  },
+  {
+   "id": "pl-a2-01",
+   "lv": "A2",
+   "s": "Ontem eu ___ ao cinema.",
+   "a": "fui",
+   "o": [
+    "fomos",
+    "foi",
+    "fui",
+    "vou"
+   ],
+   "en": "Yesterday I went to the movies."
+  },
+  {
+   "id": "pl-a2-02",
+   "lv": "A2",
+   "s": "Quando eu era criança, eu ___ na rua.",
+   "a": "brincava",
+   "o": [
+    "brinco",
+    "brincava",
+    "brinquei",
+    "brincarei"
+   ],
+   "en": "When I was a child, I played in the street."
+  },
+  {
+   "id": "pl-a2-03",
+   "lv": "A2",
+   "s": "Eu ___ que estudar hoje.",
+   "a": "tenho",
+   "o": [
+    "posso",
+    "tenho",
+    "tem",
+    "vou"
+   ],
+   "en": "I have to study today."
+  },
+  {
+   "id": "pl-a2-04",
+   "lv": "A2",
+   "s": "Este restaurante é ___ do que aquele.",
+   "a": "melhor",
+   "o": [
+    "melhor",
+    "mais bom",
+    "boníssimo",
+    "bom"
+   ],
+   "en": "This restaurant is better than that one."
+  },
+  {
+   "id": "pl-a2-05",
+   "lv": "A2",
+   "s": "Eu ___ amo.",
+   "a": "te",
+   "o": [
+    "se",
+    "te",
+    "lhe",
+    "o"
+   ],
+   "en": "I love you."
+  },
+  {
+   "id": "pl-a2-06",
+   "lv": "A2",
+   "s": "___ chover, eu fico em casa.",
+   "a": "Se",
+   "o": [
+    "Se",
+    "Porque",
+    "Quando",
+    "Mas"
+   ],
+   "en": "If it rains, I stay home."
+  },
+  {
+   "id": "pl-a2-07",
+   "lv": "A2",
+   "s": "O livro ___ eu li é bom.",
+   "a": "que",
+   "o": [
+    "que",
+    "cujo",
+    "onde",
+    "quem"
+   ],
+   "en": "The book that I read is good."
+  },
+  {
+   "id": "pl-a2-08",
+   "lv": "A2",
+   "s": "Eu moro aqui ___ dois anos.",
+   "a": "há",
+   "o": [
+    "a",
+    "em",
+    "há",
+    "por"
+   ],
+   "en": "I have lived here for two years."
+  },
+  {
+   "id": "pl-a2-09",
+   "lv": "A2",
+   "s": "Não ___ alto aqui.",
+   "a": "fale",
+   "o": [
+    "falar",
+    "falando",
+    "fala",
+    "fale"
+   ],
+   "en": "Don't talk loudly here."
+  },
+  {
+   "id": "pl-a2-10",
+   "lv": "A2",
+   "s": "Eu ___ terminei o trabalho.",
+   "a": "já",
+   "o": [
+    "nunca",
+    "sempre",
+    "ainda não",
+    "já"
+   ],
+   "en": "I have already finished the work."
+  },
+  {
+   "id": "pl-b1-01",
+   "lv": "B1",
+   "s": "Amanhã eu ___ o relatório.",
+   "a": "farei",
+   "o": [
+    "faço",
+    "fiz",
+    "farei",
+    "fazia"
+   ],
+   "en": "Tomorrow I will do the report."
+  },
+  {
+   "id": "pl-b1-02",
+   "lv": "B1",
+   "s": "Espero que você ___ à festa.",
+   "a": "venha",
+   "o": [
+    "veio",
+    "venha",
+    "vem",
+    "vir"
+   ],
+   "en": "I hope you come to the party."
+  },
+  {
+   "id": "pl-b1-03",
+   "lv": "B1",
+   "s": "Se eu ___ tempo, eu viajaria.",
+   "a": "tivesse",
+   "o": [
+    "tivesse",
+    "tenho",
+    "teria",
+    "tive"
+   ],
+   "en": "If I had time, I would travel."
+  },
+  {
+   "id": "pl-b1-04",
+   "lv": "B1",
+   "s": "O livro foi ___ por ela.",
+   "a": "escrito",
+   "o": [
+    "escrevido",
+    "escrevendo",
+    "escrito",
+    "escrever"
+   ],
+   "en": "The book was written by her."
+  },
+  {
+   "id": "pl-b1-05",
+   "lv": "B1",
+   "s": "Ele disse que ___ cansado.",
+   "a": "estava",
+   "o": [
+    "estivesse a",
+    "estava",
+    "estará",
+    "está"
+   ],
+   "en": "He said that he was tired."
+  },
+  {
+   "id": "pl-b1-06",
+   "lv": "B1",
+   "s": "___ chova, vamos sair.",
+   "a": "Embora",
+   "o": [
+    "Porque",
+    "Quando",
+    "Portanto",
+    "Embora"
+   ],
+   "en": "Although it is raining, we will go out."
+  },
+  {
+   "id": "pl-b1-07",
+   "lv": "B1",
+   "s": "Eu falo devagar ___ você entenda.",
+   "a": "para que",
+   "o": [
+    "para que",
+    "embora",
+    "enquanto",
+    "porque"
+   ],
+   "en": "I speak slowly so that you understand."
+  },
+  {
+   "id": "pl-b1-08",
+   "lv": "B1",
+   "s": "Quando eu ___ tempo, eu te ligo.",
+   "a": "tiver",
+   "o": [
+    "tenho",
+    "tinha",
+    "tiver",
+    "tive"
+   ],
+   "en": "When I have time, I will call you."
+  },
+  {
+   "id": "pl-b1-09",
+   "lv": "B1",
+   "s": "Eu já ___ saído quando ele ligou.",
+   "a": "tinha",
+   "o": [
+    "tive",
+    "tenho",
+    "terei",
+    "tinha"
+   ],
+   "en": "I had already left when he called."
+  },
+  {
+   "id": "pl-b1-10",
+   "lv": "B1",
+   "s": "Isso ___ de você.",
+   "a": "depende",
+   "o": [
+    "dependem em",
+    "depende",
+    "depende a",
+    "depender por"
+   ],
+   "en": "That depends on you."
+  },
+  {
+   "id": "pl-b2-01",
+   "lv": "B2",
+   "s": "Se eu tivesse estudado, ___ passado.",
+   "a": "teria",
+   "o": [
+    "tive",
+    "tenho",
+    "terei",
+    "teria"
+   ],
+   "en": "If I had studied, I would have passed."
+  },
+  {
+   "id": "pl-b2-02",
+   "lv": "B2",
+   "s": "___ chova, eu vou.",
+   "a": "Ainda que",
+   "o": [
+    "Pois",
+    "Já que",
+    "Porque",
+    "Ainda que"
+   ],
+   "en": "Even if it rains, I will go."
+  },
+  {
+   "id": "pl-b2-03",
+   "lv": "B2",
+   "s": "Espero que ele ___ chegado bem.",
+   "a": "tenha",
+   "o": [
+    "tenha",
+    "tinha",
+    "teve",
+    "tem"
+   ],
+   "en": "I hope he has arrived safely."
+  },
+  {
+   "id": "pl-b2-04",
+   "lv": "B2",
+   "s": "A pessoa ___ falei chegou.",
+   "a": "de quem",
+   "o": [
+    "que de",
+    "de quem",
+    "cujo",
+    "onde"
+   ],
+   "en": "The person I spoke about has arrived."
+  },
+  {
+   "id": "pl-b2-05",
+   "lv": "B2",
+   "s": "Vou ___ escola de ônibus.",
+   "a": "à",
+   "o": [
+    "a",
+    "à",
+    "á",
+    "as"
+   ],
+   "en": "I go to school by bus."
+  },
+  {
+   "id": "pl-b2-06",
+   "lv": "B2",
+   "s": "Ela afirmou que ___ terminado.",
+   "a": "tinha",
+   "o": [
+    "tinha",
+    "terá",
+    "terminou",
+    "terminava"
+   ],
+   "en": "She stated that she had finished."
+  },
+  {
+   "id": "pl-b2-07",
+   "lv": "B2",
+   "s": "Estava ___ cansado que dormiu em pé.",
+   "a": "tão",
+   "o": [
+    "muito",
+    "tanto",
+    "tão",
+    "mais"
+   ],
+   "en": "He was so tired that he fell asleep standing."
+  },
+  {
+   "id": "pl-b2-08",
+   "lv": "B2",
+   "s": "___ chova, o evento será cancelado.",
+   "a": "Caso",
+   "o": [
+    "Caso",
+    "Embora",
+    "Já que",
+    "Porque"
+   ],
+   "en": "In case it rains, the event will be cancelled."
+  },
+  {
+   "id": "pl-b2-09",
+   "lv": "B2",
+   "s": "A economia ___ crescendo.",
+   "a": "vem",
+   "o": [
+    "veio",
+    "vem",
+    "vindo",
+    "vinha"
+   ],
+   "en": "The economy has been growing."
+  },
+  {
+   "id": "pl-b2-10",
+   "lv": "B2",
+   "s": "O voo atrasou ___ à chuva.",
+   "a": "devido",
+   "o": [
+    "por que",
+    "devido",
+    "de",
+    "graças"
+   ],
+   "en": "The flight was delayed due to the rain."
+  }
+ ]
+}

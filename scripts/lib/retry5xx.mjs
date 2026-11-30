@@ -25,8 +25,8 @@ let hooked = false;
 function hook() {
   if (hooked || !process.env.GITHUB_ACTIONS) return; hooked = true;
   process.on('exit', () => { if (!quota.calls) return; const label = process.env.GITHUB_WORKFLOW || require_basename(process.argv[1]), pct = quotaPct();
-    console.log(quotaLine(label)); try { if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, `\n\`${quotaLine(label)}\`\n`); } catch { /* không ghi được summary */ }
-    if (pct != null && pct < RL_WARN) console.log(`::warning::gh-quota ${label}: hạn mức API còn ${(pct * 100).toFixed(0)} % (${quota.remaining}/${quota.limit}) – giảm polling/gộp lời gọi`); });
+    console.error(quotaLine(label)); // stderr: stdout hay bị bắt qua $(…) >> $GITHUB_OUTPUT (audio.yml plan) try { if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, `\n\`${quotaLine(label)}\`\n`); } catch { /* không ghi được summary */ }
+    if (pct != null && pct < RL_WARN) console.error(`::warning::gh-quota ${label}: hạn mức API còn ${(pct * 100).toFixed(0)} % (${quota.remaining}/${quota.limit}) – giảm polling/gộp lời gọi`); });
 }
 const require_basename = p => String(p || '').split('/').pop();
 /** Số giây cần chờ nếu r là 403/429 do hạn mức (đọc thân qua clone, không tiêu thân của r); 0 = không phải. */
