@@ -2,25 +2,25 @@
 
 Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipeline/score.budget.json` · kế hoạch `docs/CONTENT-WORLD-PLAN.md` §3.5. Điểm = độ phủ so với chuẩn × tỉ lệ qua cổng.
 
-**Tổng: 82.7 / 100**
+**Tổng: 82.4 / 100**
 
 | Mảng | Điểm | Sàn | Độ phủ | Qua cổng | Lỗi |
 |---|---|---|---|---|---|
-| Kho từ | **61.1** | 61.1 | 61.1% | 100% | 0 |
+| Kho từ | **61.1** | 61 | 61.1% | 100% | 0 |
 | Ngữ pháp | **72.8** | 72.8 | 72.8% | 100% | 0 |
 | Giao tiếp | **89.7** | 89.7 | 89.7% | 100% | 0 |
 | 4 kỹ năng | **97.6** | 97.6 | 97.6% | 100% | 0 |
-| Đề thi | **69.5** | 66.6 | 69.5% | 100% | 0 |
+| Đề thi | **66.6** | 66.6 | 66.6% | 100% | 0 |
 | Chất lượng đề | **96.1** | 96.1 | 96.1% | 100% | 0 |
 | Khung Can-do | **82.6** | 82.6 | 82.6% | 100% | 0 |
 | Dễ học – dễ nhớ | **91.8** | 91.8 | 91.8% | 100% | 0 |
 | i18n | **83.1** | 83.1 | 83.1% | 100% | 0 |
-| Đích es | **83.8** | 83.8 | 83.8% | 100% | 0 |
-| Đích fr | **100** | 100 | 100% | 100% | 0 |
+| Đích es | **83.8** | 68.7 | 83.8% | 100% | 0 |
+| Đích fr | **100** | 90.9 | 100% | 100% | 0 |
 | Đích ja | **66.3** | 66.3 | 66.3% | 100% | 0 |
 | Đích ko | **66.3** | 66.3 | 66.3% | 100% | 0 |
 | Đích pt | **66.3** | 66.3 | 66.3% | 100% | 0 |
-| Ngôn ngữ đích | **76.5** | 76.5 | 0% | 100% | 0 |
+| Ngôn ngữ đích | **76.5** | 71.7 | 0% | 100% | 0 |
 
 ## Kho từ
 
@@ -88,7 +88,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 | IELTS Writing Task 1 Academic | 52 / 80 | 65% | 5 |
 | TOEIC Listening | 1000 / 1000 | 100% | 5 |
 | TOEIC Reading | 1000 / 1000 | 100% | 5 |
-| TOEIC Speaking & Writing | 190 / 190 | 100% | 5 |
+| TOEIC Speaking & Writing | 78 / 190 | 41% | 5 |
 | TOEFL Reading | 500 / 500 | 100% | 5 |
 | TOEFL Listening | 470 / 400 | 100% | 5 |
 | TOEFL Writing | 212 / 200 | 100% | 5 |
@@ -115,7 +115,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 |---|---|---|---|
 | mục tiêu LKF tự soạn | 585 / 600 | 98% | 25 |
 | ô kỹ năng × cấp đủ ≥ 15 | 36 / 36 | 100% | 15 |
-| nội dung có lo hợp lệ | 12123 / 12123 | 100% | 35 |
+| nội dung có lo hợp lệ | 12011 / 12011 | 100% | 35 |
 | mục tiêu đã có nội dung luyện | 197 / 600 | 33% | 25 |
 
 ## Dễ học – dễ nhớ
