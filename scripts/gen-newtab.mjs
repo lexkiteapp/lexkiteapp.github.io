@@ -13,7 +13,7 @@ new Function('self', rd('web/js/data.js'))(g);
 for (const p of lexFiles(f => f !== 'qr.js')) { try { new Function('self', 'window', rd(p))(g, g); } catch (e) { /* bỏ qua */ } }
 const kv = {};
 new Function('self', 'window', rd('web/js/listen/kvoice.js'))(kv, kv);
-for (const f of ['', '-1', '-2', '-3']) new Function('self', 'window', rd(`web/js/listen/audio-index${f}.js`))(kv, kv); // 4 lô – scripts/sentence-audio/lib.mjs
+new Function('self', 'window', rd('web/js/listen/audio-index.js'))(kv, kv);
 const WAUD = new Set((() => { try { return rd('web/audio/w/index.txt'); } catch (e) { return ''; } })().split('\n').filter(Boolean)); // từ có file giọng Anh + Mỹ (gen-word-audio.mjs)
 // Ghi chú tự soạn: nay ở web/js/notes/<chữ>.json (build-notes.mjs) – trước là WORD_NOTES trong lib/notes-*.js (thiếu → mất họ từ/trái nghĩa ở tab mới)
 const NOTES = Object.assign({}, g.WORD_NOTES || {}, ...fs.readdirSync(new URL('web/js/notes/', R)).filter(f => /\.json$/.test(f)).map(f => JSON.parse(rd('web/js/notes/' + f))));
