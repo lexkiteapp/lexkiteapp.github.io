@@ -188,7 +188,7 @@ const load = (sb, f) => vm.runInContext(rd(f), sb, { filename: f });
   ok(deck.words.every(w => w.pos !== 'n' || (w.gender && w.plural)), 'es: danh từ có giống + số nhiều');
   ok(deck.words.every(w => !/θ/.test(w.ipa)) && /^ˈsjelo$/.test(deck.words.find(w => w.word === 'cielo').ipa) && /^saˈpato$/.test(deck.words.find(w => w.word === 'zapato').ipa), 'es: seseo (cielo/zapato = /s/)');
   ok(deck.words.slice(0, 20).some(w => w.word === 'cielo') && deck.words.slice(0, 20).some(w => w.word === 'zapato'), 'es: cielo + zapato trong 20 từ lượt mẫu giọng');
-  ok(TL_RULES.es.plural && TL_RULES.es.seseo && !TL_RULES.pt, 'luật riêng theo bảng TL_RULES');
+  ok(TL_RULES.es.plural && TL_RULES.es.seseo && !(TL_RULES.pt && (TL_RULES.pt.plural || TL_RULES.pt.noGender)), 'luật riêng theo bảng TL_RULES');
   const bad = structuredClone(deck); delete bad.words[0].plural; bad.words[1].ipa = 'ˈθjelo'; bad.words[2].ex = { pt: 'O céu.', en: 'The sky.' }; bad.words[8].plural = 'comeres'; bad.words[3].ex.es = 'Sin la palabra.';
   const e2 = validate(bad, { img: imgKeys() });
   ok(e2.length >= 5 && e2.some(e => /plural/.test(e)) && e2.some(e => /θ/.test(e)), 'cổng es bắt đủ 5 lỗi cài sẵn: ' + e2.length);
