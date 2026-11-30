@@ -2,17 +2,17 @@
 
 Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipeline/score.budget.json` · kế hoạch `docs/CONTENT-WORLD-PLAN.md` §3.5. Điểm = độ phủ so với chuẩn × tỉ lệ qua cổng.
 
-**Tổng: 82.3 / 100**
+**Tổng: 83 / 100**
 
 | Mảng | Điểm | Sàn | Độ phủ | Qua cổng | Lỗi |
 |---|---|---|---|---|---|
-| Kho từ | **60.1** | 59.9 | 60.1% | 100% | 0 |
-| Ngữ pháp | **72.8** | 72.8 | 72.8% | 100% | 0 |
+| Kho từ | **60.1** | 60.1 | 60.1% | 100% | 0 |
+| Ngữ pháp | **79.5** | 72.8 | 79.5% | 100% | 0 |
 | Giao tiếp | **89.7** | 89.7 | 89.7% | 100% | 0 |
 | 4 kỹ năng | **97.6** | 97.6 | 97.6% | 100% | 0 |
 | Đề thi | **66.6** | 66.6 | 66.6% | 100% | 0 |
-| Chất lượng đề | **96.1** | 63 | 96.1% | 100% | 0 |
-| Khung Can-do | **82.6** | 82.6 | 82.6% | 100% | 0 |
+| Chất lượng đề | **96.1** | 96.1 | 96.1% | 100% | 0 |
+| Khung Can-do | **82.9** | 82.6 | 82.9% | 100% | 0 |
 | Dễ học – dễ nhớ | **91.8** | 91.8 | 91.8% | 100% | 0 |
 | i18n | **83.1** | 83.1 | 83.1% | 100% | 0 |
 
@@ -34,15 +34,15 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 | Thành phần | Có / chuẩn | % | Trọng số |
 |---|---|---|---|
 | bài A1 | 15 / 15 | 100% | 8 |
-| bài A2 | 14 / 15 | 93% | 8 |
+| bài A2 | 15 / 15 | 100% | 8 |
 | bài B1 | 30 / 30 | 100% | 8 |
 | bài B2 | 27 / 27 | 100% | 8 |
-| bài C1 | 6 / 15 | 40% | 8 |
+| bài C1 | 15 / 15 | 100% | 8 |
 | bài C2 (chưa làm) | 10 / 10 | 100% | 8 |
-| trắc nghiệm | 1320 / 3000 | 44% | 20 |
-| tự luận | 1461 / 3000 | 49% | 20 |
+| trắc nghiệm | 1454 / 3000 | 48% | 20 |
+| tự luận | 1571 / 3000 | 52% | 20 |
 | kho điểm ngữ pháp | 300 / 300 | 100% | 12 |
-| điểm đã có bài đúng cấp | 209 / 300 | 70% | 12 |
+| điểm đã có bài đúng cấp | 221 / 300 | 74% | 12 |
 
 ## Giao tiếp
 
@@ -99,8 +99,8 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 |---|---|---|---|
 | đáp án cân bằng vị trí (lệch ≤ 3 %) | 100 / 100 | 100% | 15 |
 | đáp án đúng không lộ qua độ dài (≤ 10 %) | 100 / 100 | 100% | 20 |
-| lời giải riêng từng câu (rập khuôn ≤ 2 %) | 92.1 / 100 | 92% | 15 |
-| không trùng câu / đáp án nhiễu trùng | 94.7 / 100 | 95% | 15 |
+| lời giải riêng từng câu (rập khuôn ≤ 2 %) | 92.5 / 100 | 93% | 15 |
+| không trùng câu / đáp án nhiễu trùng | 94.6 / 100 | 95% | 15 |
 | qua giám khảo LLM (mẫu ≥ 1.500) (chưa làm) | 94.4 / 100 | 94% | 35 |
 
 ## Khung Can-do
@@ -109,14 +109,14 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 |---|---|---|---|
 | mục tiêu LKF tự soạn | 585 / 600 | 98% | 25 |
 | ô kỹ năng × cấp đủ ≥ 15 | 36 / 36 | 100% | 15 |
-| nội dung có lo hợp lệ | 12011 / 12011 | 100% | 35 |
-| mục tiêu đã có nội dung luyện | 197 / 600 | 33% | 25 |
+| nội dung có lo hợp lệ | 12021 / 12021 | 100% | 35 |
+| mục tiêu đã có nội dung luyện | 205 / 600 | 34% | 25 |
 
 ## Dễ học – dễ nhớ
 
 | Thành phần | Có / chuẩn | % | Trọng số |
 |---|---|---|---|
-| Ngữ pháp | 96.9 / 100 | 97% | 25 |
+| Ngữ pháp | 97.1 / 100 | 97% | 25 |
 | Bài lộ trình | 100 / 100 | 100% | 25 |
 | Bộ từ | 74.1 / 100 | 74% | 25 |
 | Kỹ năng | 96.1 / 100 | 96% | 25 |

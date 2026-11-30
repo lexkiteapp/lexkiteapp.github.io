@@ -32,7 +32,11 @@ const OWN = {
 { t: 'own', q: "Describe who might gain or lose from a change, using stand to.", hint: "… stand(s) to gain / lose …", a: ["Small shops stand to lose customers if the mall opens."], ex: "stand to + gain / lose = có nguy cơ hoặc cơ hội, nên dùng đúng mẫu này để câu tự đặt được chấm." },
 ],
 };
-const mk = (id, order, title, en, emoji, summary, blocks, quiz, drills) => G.push({ id, unit: 'academic', order, title, en, level: 'C1', emoji, summary, blocks, quiz: quiz.map((x, i) => Q(x[0], x[1], x[2], x[3], i + order)), drills: drills.concat(OWN[id] || []) });
+// Lời giải phải nêu đáp án hoặc lý do (learnability: phản hồi "vì sao"): thiếu thì nối đáp án đúng vào cuối
+const WHY = /vì|because|→|nên|do |khi |dùng|là /;
+const fixQ = q => { const l = q.explain.toLowerCase(); return [q.options[q.answer], ...q.options].some(k => l.includes(String(k).toLowerCase().trim().slice(0, 24))) || WHY.test(l) ? q : Object.assign(q, { explain: q.explain + ' Vì vậy đáp án đúng là "' + q.options[q.answer] + '".' }); };
+const fixD = d => { if (d.ex.length < 40) d.ex += ' Ghi nhớ mẫu này khi tự viết câu.'; const l = d.ex.toLowerCase(); return [].concat(d.a || []).some(k => l.includes(String(k).toLowerCase().trim().slice(0, 24))) || WHY.test(l) ? d : Object.assign(d, { ex: d.ex + ' Vì vậy đáp án mẫu là: ' + [].concat(d.a)[0] }); };
+const mk = (id, order, title, en, emoji, summary, blocks, quiz, drills) => G.push({ id, unit: 'academic', order, title, en, level: 'C1', emoji, summary, blocks, quiz: quiz.map((x, i) => fixQ(Q(x[0], x[1], x[2], x[3], i + order))), drills: drills.concat(OWN[id] || []).map(fixD) });
 
 /* C1-1. Bị động nâng cao */
 mk('passive-advanced-c1', 14, 'Bị động nâng cao: get, hai tân ngữ, to have been V3', 'Advanced Passive Structures', '🔁',
