@@ -1,58 +1,58 @@
 {
- "total": 78.6,
+ "total": 82.3,
  "areas": {
   "vocab": {
    "name": "Kho từ",
-   "score": 59.9,
-   "coverage": 59.9,
+   "score": 60.1,
+   "coverage": 60.1,
    "pass": 100,
    "errors": 0,
    "parts": [
     {
      "k": "từ#loại duy nhất",
-     "have": 10597,
+     "have": 10631,
      "std": 20000,
      "w": 25,
      "future": false
     },
     {
      "k": "IPA·nghĩa·định nghĩa·ví dụ·CEFR",
-     "have": 10597,
-     "std": 10597,
+     "have": 10631,
+     "std": 10631,
      "w": 20,
      "future": false
     },
     {
      "k": "collocation",
-     "have": 5064,
+     "have": 5065,
      "std": 20000,
      "w": 12,
      "future": false
     },
     {
      "k": "đồng nghĩa",
-     "have": 3182,
+     "have": 3188,
      "std": 20000,
      "w": 8,
      "future": false
     },
     {
      "k": "IPA Mỹ",
-     "have": 7061,
+     "have": 7079,
      "std": 20000,
      "w": 5,
      "future": false
     },
     {
      "k": "ảnh theo nghĩa",
-     "have": 8357,
+     "have": 8523,
      "std": 20000,
      "w": 15,
      "future": false
     },
     {
      "k": "C2",
-     "have": 1302,
+     "have": 1335,
      "std": 1000,
      "w": 10,
      "future": false
@@ -412,8 +412,8 @@
   },
   "quality": {
    "name": "Chất lượng đề",
-   "score": 63,
-   "coverage": 63,
+   "score": 96.1,
+   "coverage": 96.1,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -433,7 +433,7 @@
     },
     {
      "k": "lời giải riêng từng câu (rập khuôn ≤ 2 %)",
-     "have": 91.7,
+     "have": 92.1,
      "std": 100,
      "w": 15,
      "future": false
@@ -447,7 +447,7 @@
     },
     {
      "k": "qua giám khảo LLM (mẫu ≥ 1.500)",
-     "have": 0,
+     "have": 94.4,
      "std": 100,
      "w": 35,
      "future": true
@@ -477,8 +477,8 @@
     },
     {
      "k": "nội dung có lo hợp lệ",
-     "have": 11977,
-     "std": 11977,
+     "have": 12011,
+     "std": 12011,
      "w": 35,
      "future": false
     },
@@ -514,7 +514,7 @@
     },
     {
      "k": "Bộ từ",
-     "have": 74,
+     "have": 74.1,
      "std": 100,
      "w": 25,
      "future": false
