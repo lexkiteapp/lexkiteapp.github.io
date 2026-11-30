@@ -6,6 +6,7 @@ import fs from 'node:fs'; import vm from 'node:vm';
 import { loadBrowserIndex } from '../lexicon/shards.mjs';
 import { seoPic } from '../lexicon/img.mjs';
 import { loadVocab } from './seo-data.mjs';
+import { hasBaseSyn } from '../lexicon/syn-file.mjs';
 import { esc, appHref } from './site-layout.mjs';
 import { LANGS, S, POS, fill } from './seo-pages-i18n.mjs';
 import { QZ } from './seo-quiz-i18n.mjs';
@@ -53,7 +54,7 @@ const score = e => {
   const w = e.word, nw = w.split(/\s+/).length, tp = topicOf.get(e.topic);
   let s = LV[String(e.level || '').toUpperCase()] ?? 1.5;
   s += GROUP[tp && tp.group] || 0;
-  s += (e.col || []).length ? 1 : 0; s += (e.syn || []).length ? 1 : 0; s += e.ipaUS ? .3 : 0; s += audioKey(w) ? .5 : 0; s += notes[w.toLowerCase()] ? 1.5 : 0;
+  s += (e.col || []).length ? 1 : 0; s += hasBaseSyn(e) ? 1 : 0; s += e.ipaUS ? .3 : 0; s += audioKey(w) ? .5 : 0; s += notes[w.toLowerCase()] ? 1.5 : 0;
   if (nw >= 4) s -= 3; else if (nw > 1 && !/phr|idiom/.test(gpos(e.pos))) s -= 1;
   if (w.length <= 2) s -= 3;
   return s;
@@ -82,7 +83,7 @@ for (const l of LANGS) {
 // Trang mỏng → noindex: nghĩa bản địa là dịch máy thô (cờ 0) hoặc không có collocation/đồng nghĩa/cụm (chỉ 1 ví dụ)
 const byTok = new Map(); for (const e of Object.values(INDEX)) if (e && /\s/.test(e.word)) for (const t of e.word.toLowerCase().split(/\s+/)) { const a = byTok.get(t) || byTok.set(t, []).get(t); if (a.length < 6) a.push(e); }
 const phrasesOf = new Map(); for (const e of ranked) phrasesOf.set(e, (byTok.get(e.word.toLowerCase()) || []).filter(p => p.word !== e.word));
-const thin = (l, e) => (l !== 'en' && l !== 'vi' && (gloss(l, e) || [])[1] === 0) || (!(e.col || []).length && !(e.syn || []).length && !phrasesOf.get(e).length);
+const thin = (l, e) => (l !== 'en' && l !== 'vi' && (gloss(l, e) || [])[1] === 0) || (!(e.col || []).length && !hasBaseSyn(e) && !phrasesOf.get(e).length);
 // 30/11 (AdSense từ chối lại 25/11 "content quality", docs/ADSENSE-READY.md §2): ngoài en/vi, trang chỉ index khi có ghi chú dùng từ + ví dụ do người/AI soạn riêng cho ngôn ngữ đó
 // (ENR[l]); trang chỉ có nghĩa dịch + dữ liệu chung (≈ 250 chữ) → noindex,follow, rời sitemap/hreflang nhưng vẫn mở được cho người dùng.
 const ownNote = (l, e) => l === 'en' || l === 'vi' || !!(ENR[l] && ENR[l][e.word.toLowerCase()]);
