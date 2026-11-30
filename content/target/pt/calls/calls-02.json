@@ -1,0 +1,859 @@
+[
+ {
+  "id": "pt-restaurante",
+  "em": "🍽️",
+  "lv": "A2",
+  "kind": "role",
+  "who": "carlos",
+  "title": "Pedindo no restaurante",
+  "tr": "Ordering at a restaurant",
+  "role": "a waiter",
+  "words": [
+   "cardápio",
+   "prato",
+   "bebida",
+   "sobremesa",
+   "conta",
+   "pedir",
+   "vegetariano",
+   "mesa"
+  ],
+  "phrases": [
+   [
+    "Eu queria o cardápio.",
+    "I would like the menu."
+   ],
+   [
+    "Eu sou vegetariano.",
+    "I am vegetarian."
+   ],
+   [
+    "A conta, por favor.",
+    "The check, please."
+   ]
+  ],
+  "start": "n1",
+  "nodes": {
+   "n1": {
+    "m": "Boa noite! Mesa para quantas pessoas?",
+    "o": [
+     "Mesa para dois, por favor.",
+     "Somos três pessoas.",
+     "Uma mesa para quatro, por favor."
+    ],
+    "min": 2,
+    "kw": [
+     "mesa",
+     "pessoas"
+    ],
+    "br": [
+     [
+      "mesa",
+      "Por aqui, por favor."
+     ]
+    ],
+    "re": "Por aqui, por favor.",
+    "next": "n2"
+   },
+   "n2": {
+    "m": "Já sabem o que vão pedir?",
+    "o": [
+     "Eu queria o prato do dia.",
+     "Eu sou vegetariano. O que vocês têm?",
+     "Pode me recomendar alguma coisa?"
+    ],
+    "min": 2,
+    "kw": [
+     "prato",
+     "vegetariano",
+     "recomendar"
+    ],
+    "br": [
+     [
+      "pedir",
+      "Claro!"
+     ]
+    ],
+    "re": "Claro!",
+    "next": "n3"
+   },
+   "n3": {
+    "m": "E para beber?",
+    "o": [
+     "Uma água sem gás, por favor.",
+     "Eu quero um suco de maracujá.",
+     "Uma cerveja gelada, por favor."
+    ],
+    "min": 2,
+    "kw": [
+     "água",
+     "suco",
+     "cerveja"
+    ],
+    "br": [
+     [
+      "beber",
+      "Já trago!"
+     ]
+    ],
+    "re": "Já trago!",
+    "next": "n4"
+   },
+   "n4": {
+    "m": "Vão querer sobremesa?",
+    "o": [
+     "Sim, queremos um pudim.",
+     "Não, obrigado. A conta, por favor.",
+     "Traga o cardápio de sobremesas."
+    ],
+    "min": 2,
+    "kw": [
+     "sobremesa",
+     "conta"
+    ],
+    "br": [
+     [
+      "sobremesa",
+      "Perfeito!"
+     ]
+    ],
+    "re": "Perfeito!",
+    "next": "end"
+   }
+  },
+  "end": "Bom apetite!"
+ },
+ {
+  "id": "pt-roupas",
+  "em": "👕",
+  "lv": "A2",
+  "kind": "role",
+  "who": "ama",
+  "title": "Comprando roupas",
+  "tr": "Buying clothes",
+  "role": "a shop assistant",
+  "words": [
+   "camisa",
+   "calça",
+   "tamanho",
+   "provador",
+   "cor",
+   "pequeno",
+   "grande",
+   "preço"
+  ],
+  "phrases": [
+   [
+    "Posso experimentar?",
+    "May I try it on?"
+   ],
+   [
+    "Tem um tamanho maior?",
+    "Do you have a bigger size?"
+   ],
+   [
+    "Vou levar esta.",
+    "I'll take this one."
+   ]
+  ],
+  "start": "n1",
+  "nodes": {
+   "n1": {
+    "m": "Bem-vindo! Em que posso ajudar?",
+    "o": [
+     "Estou procurando uma camisa.",
+     "Eu queria ver as calças.",
+     "Preciso de uma jaqueta."
+    ],
+    "min": 2,
+    "kw": [
+     "procurando",
+     "camisa"
+    ],
+    "br": [
+     [
+      "ajudar",
+      "Temos várias!"
+     ]
+    ],
+    "re": "Temos várias!",
+    "next": "n2"
+   },
+   "n2": {
+    "m": "Qual é o seu tamanho?",
+    "o": [
+     "Eu uso tamanho médio.",
+     "Eu uso tamanho grande.",
+     "Não sei, preciso experimentar."
+    ],
+    "min": 2,
+    "kw": [
+     "tamanho",
+     "médio"
+    ],
+    "br": [
+     [
+      "tamanho",
+      "Certo."
+     ]
+    ],
+    "re": "Certo.",
+    "next": "n3"
+   },
+   "n3": {
+    "m": "Gostou desta cor?",
+    "o": [
+     "Gostei, é muito bonita.",
+     "Tem em outra cor?",
+     "Acho um pouco escura."
+    ],
+    "min": 2,
+    "kw": [
+     "cor",
+     "gostei"
+    ],
+    "br": [
+     [
+      "cor",
+      "Temos azul também."
+     ]
+    ],
+    "re": "Temos azul também.",
+    "next": "n4"
+   },
+   "n4": {
+    "m": "Quer experimentar?",
+    "o": [
+     "Quero, onde fica o provador?",
+     "Ficou pequena, tem um tamanho maior?",
+     "Ficou ótima, vou levar."
+    ],
+    "min": 2,
+    "kw": [
+     "provador",
+     "maior",
+     "levar"
+    ],
+    "br": [
+     [
+      "experimentar",
+      "Que bom!"
+     ]
+    ],
+    "re": "Que bom!",
+    "next": "end"
+   }
+  },
+  "end": "Obrigada pela visita!"
+ },
+ {
+  "id": "pt-consulta",
+  "em": "🏥",
+  "lv": "A2",
+  "kind": "role",
+  "who": "carlos",
+  "title": "No médico",
+  "tr": "At the doctor's",
+  "role": "a doctor",
+  "words": [
+   "cabeça",
+   "garganta",
+   "febre",
+   "tosse",
+   "dor",
+   "remédio",
+   "descansar",
+   "dias"
+  ],
+  "phrases": [
+   [
+    "Estou com dor de cabeça.",
+    "I have a headache."
+   ],
+   [
+    "Estou com febre.",
+    "I have a fever."
+   ],
+   [
+    "Preciso tomar remédio?",
+    "Do I need to take medicine?"
+   ]
+  ],
+  "start": "n1",
+  "nodes": {
+   "n1": {
+    "m": "O que você está sentindo?",
+    "o": [
+     "Estou com dor de cabeça.",
+     "Estou com dor de garganta.",
+     "Estou com febre desde ontem."
+    ],
+    "min": 2,
+    "kw": [
+     "dor",
+     "febre"
+    ],
+    "br": [
+     [
+      "sentindo",
+      "Entendi."
+     ]
+    ],
+    "re": "Entendi.",
+    "next": "n2"
+   },
+   "n2": {
+    "m": "Há quanto tempo isso começou?",
+    "o": [
+     "Começou há dois dias.",
+     "Começou ontem à noite.",
+     "Começou hoje de manhã."
+    ],
+    "min": 2,
+    "kw": [
+     "dias",
+     "ontem"
+    ],
+    "br": [
+     [
+      "tempo",
+      "Certo."
+     ]
+    ],
+    "re": "Certo.",
+    "next": "n3"
+   },
+   "n3": {
+    "m": "Você está com tosse também?",
+    "o": [
+     "Sim, estou tossindo bastante.",
+     "Um pouco de tosse.",
+     "Não, só a febre."
+    ],
+    "min": 2,
+    "kw": [
+     "tosse",
+     "febre"
+    ],
+    "br": [
+     [
+      "tosse",
+      "Vou examinar você."
+     ]
+    ],
+    "re": "Vou examinar você.",
+    "next": "n4"
+   },
+   "n4": {
+    "m": "Vou receitar um remédio. Tome duas vezes por dia.",
+    "o": [
+     "Tudo bem. Por quantos dias?",
+     "Preciso ficar em repouso?",
+     "Posso trabalhar amanhã?"
+    ],
+    "min": 2,
+    "kw": [
+     "dias",
+     "repouso"
+    ],
+    "br": [
+     [
+      "remédio",
+      "Descanse por três dias."
+     ]
+    ],
+    "re": "Descanse por três dias.",
+    "next": "end"
+   }
+  },
+  "end": "Melhoras! Cuide-se bem."
+ },
+ {
+  "id": "pt-taxi",
+  "em": "🚕",
+  "lv": "A2",
+  "kind": "role",
+  "who": "carlos",
+  "title": "De táxi até o destino",
+  "tr": "Taking a taxi",
+  "role": "a taxi driver",
+  "words": [
+   "táxi",
+   "aeroporto",
+   "rodoviária",
+   "rápido",
+   "trânsito",
+   "aqui",
+   "parar",
+   "quanto"
+  ],
+  "phrases": [
+   [
+    "Para o aeroporto, por favor.",
+    "To the airport, please."
+   ],
+   [
+    "Quanto tempo leva?",
+    "How long does it take?"
+   ],
+   [
+    "Pode parar aqui?",
+    "Can you stop here?"
+   ]
+  ],
+  "start": "n1",
+  "nodes": {
+   "n1": {
+    "m": "Boa tarde! Para onde vamos?",
+    "o": [
+     "Para o aeroporto, por favor.",
+     "Para a rodoviária, por favor.",
+     "Para este endereço, por favor."
+    ],
+    "min": 2,
+    "kw": [
+     "aeroporto",
+     "rodoviária"
+    ],
+    "br": [
+     [
+      "onde",
+      "Certo!"
+     ]
+    ],
+    "re": "Certo!",
+    "next": "n2"
+   },
+   "n2": {
+    "m": "O trânsito está um pouco pesado hoje.",
+    "o": [
+     "Quanto tempo leva?",
+     "Tudo bem, não tenho pressa.",
+     "Tem um caminho mais rápido?"
+    ],
+    "min": 2,
+    "kw": [
+     "tempo",
+     "rápido"
+    ],
+    "br": [
+     [
+      "trânsito",
+      "Uns quarenta minutos."
+     ]
+    ],
+    "re": "Uns quarenta minutos.",
+    "next": "n3"
+   },
+   "n3": {
+    "m": "Chegamos! Onde você quer descer?",
+    "o": [
+     "Pode parar aqui, por favor.",
+     "Pode parar na frente do hotel.",
+     "Aqui está ótimo."
+    ],
+    "min": 2,
+    "kw": [
+     "parar",
+     "aqui"
+    ],
+    "br": [
+     [
+      "descer",
+      "Certo!"
+     ]
+    ],
+    "re": "Certo!",
+    "next": "n4"
+   },
+   "n4": {
+    "m": "Fica oitenta e cinco reais.",
+    "o": [
+     "Posso pagar no cartão?",
+     "Aqui está. Pode ficar com o troco.",
+     "Pode me dar o recibo?"
+    ],
+    "min": 2,
+    "kw": [
+     "cartão",
+     "recibo"
+    ],
+    "br": [
+     [
+      "reais",
+      "Obrigado!"
+     ]
+    ],
+    "re": "Obrigado!",
+    "next": "end"
+   }
+  },
+  "end": "Boa viagem! Tchau!"
+ },
+ {
+  "id": "pt-convite",
+  "em": "🎉",
+  "lv": "A2",
+  "kind": "chat",
+  "who": "ama",
+  "title": "Convidando um amigo",
+  "tr": "Inviting a friend",
+  "role": "a close friend",
+  "words": [
+   "convite",
+   "festa",
+   "aniversário",
+   "sábado",
+   "levar",
+   "chegar",
+   "hora",
+   "presente"
+  ],
+  "phrases": [
+   [
+    "Você pode vir?",
+    "Can you come?"
+   ],
+   [
+    "A festa começa às sete.",
+    "The party starts at seven."
+   ],
+   [
+    "Posso levar alguma coisa?",
+    "Can I bring something?"
+   ]
+  ],
+  "start": "n1",
+  "nodes": {
+   "n1": {
+    "m": "No sábado eu vou fazer uma festa de aniversário. Você pode vir?",
+    "o": [
+     "Posso, sim! Com certeza.",
+     "Infelizmente não posso, já tenho compromisso.",
+     "Claro, eu adoraria ir!"
+    ],
+    "min": 2,
+    "kw": [
+     "posso",
+     "festa"
+    ],
+    "br": [
+     [
+      "festa",
+      "Que ótimo!"
+     ]
+    ],
+    "re": "Que ótimo!",
+    "next": "n2"
+   },
+   "n2": {
+    "m": "A festa começa às sete da noite. Tudo bem para você?",
+    "o": [
+     "Tudo bem, eu chego às sete.",
+     "Posso chegar um pouco mais tarde?",
+     "Perfeito, eu estarei lá."
+    ],
+    "min": 2,
+    "kw": [
+     "sete",
+     "chego"
+    ],
+    "br": [
+     [
+      "hora",
+      "Combinado!"
+     ]
+    ],
+    "re": "Combinado!",
+    "next": "n3"
+   },
+   "n3": {
+    "m": "Quer levar alguma coisa?",
+    "o": [
+     "Posso levar um bolo.",
+     "Eu levo as bebidas.",
+     "Vou levar um presente."
+    ],
+    "min": 2,
+    "kw": [
+     "levo",
+     "bolo"
+    ],
+    "br": [
+     [
+      "levar",
+      "Obrigada!"
+     ]
+    ],
+    "re": "Obrigada!",
+    "next": "n4"
+   },
+   "n4": {
+    "m": "Vou te mandar o endereço por mensagem, tá?",
+    "o": [
+     "Tá bom, obrigado!",
+     "Combinado, eu fico esperando.",
+     "Manda, sim. Até sábado!"
+    ],
+    "min": 2,
+    "kw": [
+     "mensagem",
+     "endereço"
+    ],
+    "br": [
+     [
+      "endereço",
+      "Perfeito!"
+     ]
+    ],
+    "re": "Perfeito!",
+    "next": "end"
+   }
+  },
+  "end": "Então nos vemos lá!"
+ },
+ {
+  "id": "pt-entrevista",
+  "em": "💼",
+  "lv": "B1",
+  "kind": "role",
+  "who": "ama",
+  "title": "Entrevista de emprego",
+  "tr": "Job interview",
+  "role": "an interviewer",
+  "words": [
+   "experiência",
+   "empresa",
+   "equipe",
+   "função",
+   "desafio",
+   "habilidade",
+   "salário",
+   "carreira"
+  ],
+  "phrases": [
+   [
+    "Eu tenho três anos de experiência.",
+    "I have three years of experience."
+   ],
+   [
+    "Gosto de trabalhar em equipe.",
+    "I like working in a team."
+   ],
+   [
+    "Quero crescer na minha carreira.",
+    "I want to grow in my career."
+   ]
+  ],
+  "start": "n1",
+  "nodes": {
+   "n1": {
+    "m": "Fale um pouco sobre a sua experiência profissional.",
+    "o": [
+     "Trabalhei por três anos em uma empresa de marketing.",
+     "Sou recém-formado e estou procurando minha primeira oportunidade.",
+     "Tenho experiência em atendimento ao cliente."
+    ],
+    "min": 3,
+    "kw": [
+     "trabalhei",
+     "experiência"
+    ],
+    "br": [
+     [
+      "experi",
+      "Muito bem."
+     ]
+    ],
+    "re": "Muito bem.",
+    "next": "n2"
+   },
+   "n2": {
+    "m": "Qual foi o maior desafio que você enfrentou?",
+    "o": [
+     "Foi cumprir prazos apertados em projetos grandes.",
+     "Tive que aprender um novo sistema rapidamente.",
+     "Foi coordenar uma equipe com opiniões diferentes."
+    ],
+    "min": 3,
+    "kw": [
+     "desafio",
+     "prazos"
+    ],
+    "br": [
+     [
+      "desafio",
+      "Interessante."
+     ]
+    ],
+    "re": "Interessante.",
+    "next": "n3"
+   },
+   "n3": {
+    "m": "Como você lida com a pressão no trabalho?",
+    "o": [
+     "Eu procuro organizar bem as tarefas.",
+     "Mantenho a calma e peço ajuda quando preciso.",
+     "Faço pausas curtas para manter o foco."
+    ],
+    "min": 3,
+    "kw": [
+     "organizar",
+     "calma"
+    ],
+    "br": [
+     [
+      "pressão",
+      "Boa estratégia."
+     ]
+    ],
+    "re": "Boa estratégia.",
+    "next": "n4"
+   },
+   "n4": {
+    "m": "Por que você quer trabalhar na nossa empresa?",
+    "o": [
+     "Porque admiro os valores e a cultura da empresa.",
+     "Acho que posso aprender muito e também contribuir.",
+     "Quero crescer profissionalmente numa empresa inovadora."
+    ],
+    "min": 3,
+    "kw": [
+     "valores",
+     "crescer"
+    ],
+    "br": [
+     [
+      "empresa",
+      "Ótima resposta."
+     ]
+    ],
+    "re": "Ótima resposta.",
+    "next": "end"
+   }
+  },
+  "end": "Obrigada pela entrevista. Entraremos em contato."
+ },
+ {
+  "id": "pt-viagens",
+  "em": "✈️",
+  "lv": "B1",
+  "kind": "chat",
+  "who": "carlos",
+  "title": "Viagens e experiências",
+  "tr": "Trips and experiences",
+  "role": "a new friend",
+  "words": [
+   "viagem",
+   "conhecer",
+   "paisagem",
+   "experiência",
+   "hotel",
+   "comida",
+   "lembrança",
+   "passeio"
+  ],
+  "phrases": [
+   [
+    "Já viajei para o Nordeste.",
+    "I've already traveled to the Northeast."
+   ],
+   [
+    "A comida era deliciosa.",
+    "The food was delicious."
+   ],
+   [
+    "Quero voltar um dia.",
+    "I want to go back someday."
+   ]
+  ],
+  "start": "n1",
+  "nodes": {
+   "n1": {
+    "m": "Você já viajou para outro país?",
+    "o": [
+     "Já fui para a Argentina uma vez.",
+     "Ainda não, mas quero muito.",
+     "Já viajei para vários lugares."
+    ],
+    "min": 3,
+    "kw": [
+     "já",
+     "fui"
+    ],
+    "br": [
+     [
+      "viaj",
+      "Que legal!"
+     ]
+    ],
+    "re": "Que legal!",
+    "next": "n2"
+   },
+   "n2": {
+    "m": "Qual foi o lugar que você mais gostou?",
+    "o": [
+     "Gostei muito do Rio de Janeiro.",
+     "A praia era linda e a comida deliciosa.",
+     "Adorei as montanhas e a tranquilidade."
+    ],
+    "min": 3,
+    "kw": [
+     "gostei",
+     "linda"
+    ],
+    "br": [
+     [
+      "lugar",
+      "Deve ter sido lindo."
+     ]
+    ],
+    "re": "Deve ter sido lindo.",
+    "next": "n3"
+   },
+   "n3": {
+    "m": "O que você fez lá?",
+    "o": [
+     "Visitei os pontos turísticos e provei a comida local.",
+     "Passei os dias na praia e à noite saía para jantar.",
+     "Fiz muitas fotos e conheci gente nova."
+    ],
+    "min": 3,
+    "kw": [
+     "visitei",
+     "fotos"
+    ],
+    "br": [
+     [
+      "fez",
+      "Que experiência!"
+     ]
+    ],
+    "re": "Que experiência!",
+    "next": "n4"
+   },
+   "n4": {
+    "m": "Você pretende voltar?",
+    "o": [
+     "Pretendo voltar no ano que vem.",
+     "Se eu tiver dinheiro, volto com certeza.",
+     "Quero voltar com a minha família."
+    ],
+    "min": 3,
+    "kw": [
+     "voltar",
+     "pretendo"
+    ],
+    "br": [
+     [
+      "voltar",
+      "Espero que você consiga!"
+     ]
+    ],
+    "re": "Espero que você consiga!",
+    "next": "end"
+   }
+  },
+  "end": "Adorei ouvir suas histórias!"
+ }
+]
