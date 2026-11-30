@@ -67,4 +67,4 @@ export function normPos(p) {
 
 // Kho + mục mở rộng đã xuất (content/lexicon/expand – docs/LEXICON.md §Mở rộng 20k) cho việc Node HẠ NGUỒN chỉ đọc (âm thanh, kịch bản, dist/lexicon.json…).
 // KHÔNG dùng cho saveAll (mục mở rộng không có dòng trong web/js). Test scripts/test/lexicon-consumers.mjs chặn việc hạ nguồn bỏ sót.
-export async function loadAllPlus() { const { expandRows } = await import('./expand/lib.mjs'); const base = loadAll(), have = new Set(base.map(e => key(e.row))); return [...base, ...expandRows().filter(e => !have.has(key(e.row)))]; } // khoá từ#loại: duck#v mở rộng vẫn vào dù kho có duck#n
+export async function loadAllPlus() { const { expandRows } = await import('./expand/lib.mjs'); const base = loadAll(), have = new Set(base.map(e => key(e.row))); const all = [...base, ...expandRows().filter(e => !have.has(key(e.row)))], X = colExtra(); for (const e of all) if (!String(e.row[6] || '').trim() && X[key(e.row)]) e.row = e.row.slice(0, 6).concat(X[key(e.row)], e.row.slice(7)); return all; } // khoá từ#loại: duck#v mở rộng vẫn vào dù kho có duck#n

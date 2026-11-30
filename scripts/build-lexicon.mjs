@@ -138,8 +138,10 @@ const imgShards = Array.from({ length: IMG_N }, () => ({ m: {}, x: [], w: [], a:
 for (const k of imgKeys) { const it = IMG.items[k], o = imgShards[imgSh(k.split('#')[0])]; o.m[k] = it.h; if (it.x2 === true) o.x.push(k); if (!(it.fmt || []).includes('avif')) o.w.push(k); if (it.bg === 'alpha') o.a.push(k); if (it.kind === 'scene') o.s.push(k); }
 for (const k of phKeys) { const it = IMG.items[k], o = imgShards[imgSh(k.split('#')[0])]; o.p[k] = it.photo.h; if (!(it.photo.fmt || []).includes('avif')) o.pw.push(k); }
 const imgFiles = [['js/lexicon-img.json', imgHead], ...imgShards.map((o, i) => [`js/vimg/${String(i).padStart(2, '0')}.json`, JSON.stringify(o)])];
+// cụm hay gặp tải lười: js/col/NN.json {từ#loại: 'cụm|cụm'} theo fnv(từ) % 64 – cùng hàm với imgSh và ColX.shard (web/js/core.js); web/js không chứa col của từ phổ biến (ngân sách byte)
+{ const cs = Array.from({ length: IMG_N }, () => ({})); for (const k of Object.keys(COLX).sort()) cs[imgSh(k.split('#')[0])][k] = COLX[k]; cs.forEach((o, i) => imgFiles.push([`js/col/${String(i).padStart(2, '0')}.json`, JSON.stringify(o)])); }
 for (const root of ['web/', 'extension/app/']) {
-  if (WRITE) fs.mkdirSync(new URL(root + 'js/vimg/', ROOT), { recursive: true });
+  if (WRITE) { fs.mkdirSync(new URL(root + 'js/vimg/', ROOT), { recursive: true }); fs.mkdirSync(new URL(root + 'js/col/', ROOT), { recursive: true }); }
   for (const [rel, body] of imgFiles) {
     const f = root + rel, ex = fs.existsSync(new URL(f, ROOT));
     if (WRITE) { if (!ex || rd(f) !== body + '\n') wr(f, body + '\n'); } else if (!ex || rd(f) !== body + '\n') errs.push(`${f} lệch content/lexicon/img.json → chạy: node scripts/build-lexicon.mjs --write`);

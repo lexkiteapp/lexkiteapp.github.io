@@ -276,7 +276,7 @@
         vi: entry.vi || '',
         def: entry.def || '',
         ex: entry.ex || '',
-        col: entry.col || [],
+        col: (typeof ColX !== 'undefined' ? ColX.of(entry) : entry.col || []),
         syn: entry.syn || [],
         level: entry.level || '',
         topic: entry.topic || 'mine',
@@ -447,5 +447,26 @@
     freezeInfo(g) { g = g || {}; return { left: +g.freezes || 0, max: 2, used: Object.keys(g.frozen || {}).sort().slice(-7), lastSave: g.freezeSaved || '' }; },
   };
 
+  // ---------- Cụm hay gặp tải lười (col) ----------
+  // Kho gốc ở web/js KHÔNG chứa col cho từ phổ biến (ngân sách byte): js/col/NN.json {từ#loại: 'cụm 1|cụm 2'} theo fnv(từ) % 64 (scripts/build-lexicon.mjs colSh – PHẢI trùng sh ở đây),
+  // chỉ tải mảnh của từ sắp hiện. ColX.of(x) trả x.col nếu có, không thì cụm trong mảnh (rỗng khi mảnh chưa về; lần vẽ sau có).
+  const ColX = (() => {
+    const N = 64, got = new Map(), m = {}, ok = typeof fetch === 'function' && typeof document !== 'undefined';
+    const base = ok && document.currentScript && /\/js\//.test(document.currentScript.src) ? document.currentScript.src : '';
+    const sh = w => { let h = 0x811c9dc5; for (const ch of String(w).toLowerCase()) { h ^= ch.codePointAt(0); h = Math.imul(h, 0x01000193) >>> 0; } return h % N; };
+    const pos = p => { p = String(p || '').toLowerCase().trim(); return /^(n|noun)\b/.test(p) ? 'n' : /^(phr ?v|phrasal)/.test(p) ? 'phrv' : /^(v|verb)\b/.test(p) ? 'v' : /^adj/.test(p) ? 'adj' : /^adv/.test(p) ? 'adv' : p || '?'; };
+    const keyOf2 = (w, p) => String(w || '').toLowerCase().trim() + '#' + pos(p);
+    function need(word) {
+      if (!base || !word) return;
+      const i = sh(String(word).toLowerCase().trim());
+      if (got.has(i)) return;
+      got.set(i, fetch(new URL(`col/${String(i).padStart(2, '0')}.json`, base).href).then(r => (r.ok ? r.json() : null)).catch(() => null).then(j => { if (j) Object.assign(m, j); got.set(i, true); }));
+    }
+    const get = (w, p) => { const s = m[keyOf2(w, p)]; if (!s) need(w); return s ? s.split('|') : []; };
+    const of = x => (x && x.col && x.col.length ? x.col : x ? get(x.word, x.pos) : []);
+    return { get, of, need, shard: sh };
+  })();
+
+  g.ColX = ColX;
   g.Core = { keyOf, tlKey, cardKey, Golden, Store, SRS, Cards, Stats, DEFAULT_SETTINGS, todayKey, startOfToday, endOfToday, daysTo, DAY, ensurePersist };
 })(typeof self !== 'undefined' ? self : this);
