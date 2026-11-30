@@ -1,10 +1,10 @@
 {
- "total": 82.5,
+ "total": 82.3,
  "areas": {
   "vocab": {
    "name": "Kho từ",
-   "score": 61.8,
-   "coverage": 61.8,
+   "score": 60.5,
+   "coverage": 60.5,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -24,7 +24,7 @@
     },
     {
      "k": "collocation",
-     "have": 7894,
+     "have": 5675,
      "std": 20000,
      "w": 12,
      "future": false
@@ -493,8 +493,8 @@
   },
   "learn": {
    "name": "Dễ học – dễ nhớ",
-   "score": 92.2,
-   "coverage": 92.2,
+   "score": 92,
+   "coverage": 92,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -514,7 +514,7 @@
     },
     {
      "k": "Bộ từ",
-     "have": 75.9,
+     "have": 75,
      "std": 100,
      "w": 25,
      "future": false
