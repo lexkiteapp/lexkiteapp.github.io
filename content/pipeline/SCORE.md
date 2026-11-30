@@ -2,11 +2,11 @@
 
 Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipeline/score.budget.json` · kế hoạch `docs/CONTENT-WORLD-PLAN.md` §3.5. Điểm = độ phủ so với chuẩn × tỉ lệ qua cổng.
 
-**Tổng: 78.6 / 100**
+**Tổng: 78.7 / 100**
 
 | Mảng | Điểm | Sàn | Độ phủ | Qua cổng | Lỗi |
 |---|---|---|---|---|---|
-| Kho từ | **60.1** | 59.9 | 60.1% | 100% | 0 |
+| Kho từ | **61** | 59.9 | 61% | 100% | 0 |
 | Ngữ pháp | **72.8** | 72.8 | 72.8% | 100% | 0 |
 | Giao tiếp | **89.7** | 89.7 | 89.7% | 100% | 0 |
 | 4 kỹ năng | **97.6** | 97.6 | 97.6% | 100% | 0 |
@@ -24,7 +24,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 | IPA·nghĩa·định nghĩa·ví dụ·CEFR | 10631 / 10631 | 100% | 20 |
 | collocation | 5065 / 20000 | 25% | 12 |
 | đồng nghĩa | 3188 / 20000 | 16% | 8 |
-| IPA Mỹ | 7079 / 20000 | 35% | 5 |
+| IPA Mỹ | 10618 / 20000 | 53% | 5 |
 | ảnh theo nghĩa | 8523 / 20000 | 43% | 15 |
 | C2 | 1335 / 1000 | 100% | 10 |
 | A1 | 871 / 1000 | 87% | 5 |
