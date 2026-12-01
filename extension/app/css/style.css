@@ -1519,7 +1519,7 @@ html.ic-wait-o .material-symbols-outlined:not([data-ms]),html.ic-wait-r .materia
 /* /home-cta-one */
 /* frame-inset: màn Stitch dùng chung khung #view (frame.inset-left/max-width) */
 @media (min-width: 1024px) {
-  body.v2on:not(.bare) #view:not(:has(> :is(.v2s-today, .v2s-today-desk, .v2s-today-new, .v2s-welcome, .v2s-welcome-desk, .v2s-vocab-hub, .v2-today-desk, .v2-today-new, .v2s-lesson-question, .v2s-lesson-complete, .v2s-feedback-correct, .v2s-feedback-wrong))) { max-width: 1080px; padding-inline: var(--view-pad); }
+  body.v2on:not(.bare) #view:not(:has(> :is(.v2s-today, .v2s-today-desk, .v2s-today-new, .v2s-welcome, .v2s-welcome-desk, .v2s-vocab-hub, .v2-today-desk, .v2-today-new, .v2s-lesson-question, .v2s-lesson-complete, .v2s-feedback-correct, .v2s-feedback-wrong, .lk-exitbar, .lsn-soon))) { max-width: 1080px; padding-inline: var(--view-pad); }
   body.v2on:not(.bare) #view > .v2:not(.v2-today-desk, .v2-welcome-desk, .v2-today-new) { margin-inline: 0; }
 }
 /* Bài học: lề 16 px, tối đa 1080 px */
