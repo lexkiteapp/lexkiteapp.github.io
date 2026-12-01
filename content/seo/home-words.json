@@ -36,11 +36,6 @@
    "bổ sung"
   ],
   [
-   "concept",
-   "concept",
-   "khái niệm"
-  ],
-  [
    "conduct",
    "conduct",
    "tiến hành"
@@ -119,6 +114,11 @@
    "grant",
    "grant",
    "khoản trợ cấp"
+  ],
+  [
+   "guarantee",
+   "guarantee",
+   "đảm bảo"
   ]
  ],
  "en": [
@@ -158,11 +158,6 @@
    ""
   ],
   [
-   "anticipate",
-   "anticipate",
-   ""
-  ],
-  [
    "approximate",
    "approximate",
    ""
@@ -208,11 +203,6 @@
    ""
   ],
   [
-   "concept",
-   "concept",
-   ""
-  ],
-  [
    "conflict",
    "conflict",
    ""
@@ -240,6 +230,16 @@
   [
    "contradict",
    "contradict",
+   ""
+  ],
+  [
+   "contrary",
+   "contrary",
+   ""
+  ],
+  [
+   "convert",
+   "convert",
    ""
   ]
  ],
@@ -278,11 +278,6 @@
    "alter",
    "alter",
    "alterar"
-  ],
-  [
-   "anticipate",
-   "anticipate",
-   "prever"
   ],
   [
    "apparent",
@@ -350,11 +345,6 @@
    "exhaustivo"
   ],
   [
-   "concept",
-   "concept",
-   "concepto"
-  ],
-  [
    "conduct",
    "conduct",
    "conducir"
@@ -363,6 +353,16 @@
    "conflict",
    "conflict",
    "conflicto"
+  ],
+  [
+   "conform",
+   "conform",
+   "ajustarse"
+  ],
+  [
+   "consequent",
+   "consequent",
+   "consiguiente"
   ]
  ],
  "pt": [
@@ -400,11 +400,6 @@
    "alter",
    "alter",
    "alterar"
-  ],
-  [
-   "anticipate",
-   "anticipate",
-   "antecipar"
   ],
   [
    "apparent",
@@ -472,11 +467,6 @@
    "compreensivo"
   ],
   [
-   "concept",
-   "concept",
-   "conceito"
-  ],
-  [
    "conduct",
    "conduct",
    "conduzir"
@@ -485,6 +475,16 @@
    "conflict",
    "conflict",
    "conflito"
+  ],
+  [
+   "conform",
+   "conform",
+   "conformar-se"
+  ],
+  [
+   "consequent",
+   "consequent",
+   "consequente"
   ]
  ],
  "fr": [
@@ -517,11 +517,6 @@
    "alter",
    "alter",
    "modifier"
-  ],
-  [
-   "anticipate",
-   "anticipate",
-   "anticiper"
   ],
   [
    "approximate",
@@ -607,6 +602,11 @@
    "constitute",
    "constitute",
    "constituer"
+  ],
+  [
+   "contradict",
+   "contradict",
+   "contredire"
   ]
  ],
  "de": [
@@ -641,11 +641,6 @@
    "ändern"
   ],
   [
-   "anticipate",
-   "anticipate",
-   "erwarten"
-  ],
-  [
    "assume",
    "assume",
    "annehmen"
@@ -664,11 +659,6 @@
    "coincide",
    "coincide",
    "übereinstimmen"
-  ],
-  [
-   "concept",
-   "concept",
-   "Konzept"
   ],
   [
    "conduct",
@@ -716,11 +706,6 @@
    "Firmen-"
   ],
   [
-   "debate",
-   "debate",
-   "Debatte"
-  ],
-  [
    "derive",
    "derive",
    "ableiten"
@@ -729,6 +714,21 @@
    "devote",
    "devote",
    "widmen"
+  ],
+  [
+   "differentiate",
+   "differentiate",
+   "unterscheiden"
+  ],
+  [
+   "dispose",
+   "dispose",
+   "anordnen"
+  ],
+  [
+   "diverse",
+   "diverse",
+   "vielfältig"
   ]
  ],
  "id": [
@@ -766,11 +766,6 @@
    "alter",
    "alter",
    "mengubah"
-  ],
-  [
-   "anticipate",
-   "anticipate",
-   "mengharapkan"
   ],
   [
    "apparent",
@@ -828,11 +823,6 @@
    "luas"
   ],
   [
-   "concept",
-   "concept",
-   "konsep"
-  ],
-  [
    "conduct",
    "conduct",
    "mengadakan"
@@ -851,6 +841,16 @@
    "consequent",
    "consequent",
    "yg adalah akibat"
+  ],
+  [
+   "constant",
+   "constant",
+   "konstan"
+  ],
+  [
+   "constitute",
+   "constitute",
+   "merupakan"
   ]
  ],
  "th": [
@@ -893,11 +893,6 @@
    "alter",
    "alter",
    "เปลี่ยนแปลง"
-  ],
-  [
-   "anticipate",
-   "anticipate",
-   "คาดหวัง"
   ],
   [
    "apparent",
@@ -960,11 +955,6 @@
    "ครอบคลุม"
   ],
   [
-   "concept",
-   "concept",
-   "แนวคิด"
-  ],
-  [
    "consequent",
    "consequent",
    "เป็นผลเนื่องมาจาก"
@@ -973,6 +963,16 @@
    "constitute",
    "constitute",
    "เป็น"
+  ],
+  [
+   "contradict",
+   "contradict",
+   "เถียง"
+  ],
+  [
+   "contrary",
+   "contrary",
+   "ตรงกันข้าม"
   ]
  ],
  "zh": [
@@ -1012,11 +1012,6 @@
    "改变"
   ],
   [
-   "anticipate",
-   "anticipate",
-   "预料"
-  ],
-  [
    "assume",
    "assume",
    "承担"
@@ -1035,11 +1030,6 @@
    "clarify",
    "clarify",
    "阐明"
-  ],
-  [
-   "concept",
-   "concept",
-   "概念"
   ],
   [
    "conduct",
@@ -1087,14 +1077,24 @@
    "法人的"
   ],
   [
-   "debate",
-   "debate",
-   "争论"
-  ],
-  [
    "derive",
    "derive",
    "派生"
+  ],
+  [
+   "devote",
+   "devote",
+   "奉献"
+  ],
+  [
+   "differentiate",
+   "differentiate",
+   "区分"
+  ],
+  [
+   "dimension",
+   "dimension",
+   "尺寸"
   ]
  ],
  "ja": [
@@ -1132,11 +1132,6 @@
    "alter",
    "alter",
    "変える"
-  ],
-  [
-   "anticipate",
-   "anticipate",
-   "予想する"
   ],
   [
    "apparent",
@@ -1179,11 +1174,6 @@
    "補う"
   ],
   [
-   "concept",
-   "concept",
-   "コンセプト"
-  ],
-  [
    "conduct",
    "conduct",
    "行なう"
@@ -1217,6 +1207,16 @@
    "convert",
    "convert",
    "コンバート"
+  ],
+  [
+   "cooperate",
+   "cooperate",
+   "助け合う"
+  ],
+  [
+   "core",
+   "core",
+   "コア"
   ]
  ],
  "ko": [
@@ -1254,11 +1254,6 @@
    "alter",
    "alter",
    "변경하다"
-  ],
-  [
-   "anticipate",
-   "anticipate",
-   "예상하다"
   ],
   [
    "apparent",
@@ -1326,11 +1321,6 @@
    "전체적"
   ],
   [
-   "concept",
-   "concept",
-   "개념"
-  ],
-  [
    "conduct",
    "conduct",
    "수행하다"
@@ -1339,6 +1329,16 @@
    "conflict",
    "conflict",
    "갈등"
+  ],
+  [
+   "conform",
+   "conform",
+   "따르다"
+  ],
+  [
+   "consequent",
+   "consequent",
+   "그에 따른"
   ]
  ],
  "hi": [
@@ -1381,11 +1381,6 @@
    "alter",
    "alter",
    "बदलना"
-  ],
-  [
-   "anticipate",
-   "anticipate",
-   "पहले से सोच रखना"
   ],
   [
    "apparent",
@@ -1448,11 +1443,6 @@
    "विस्तृत"
   ],
   [
-   "concept",
-   "concept",
-   "संकल्पना"
-  ],
-  [
    "consequent",
    "consequent",
    "अनुगामी"
@@ -1461,6 +1451,16 @@
    "constitute",
    "constitute",
    "बनाना"
+  ],
+  [
+   "contradict",
+   "contradict",
+   "खंडन करना"
+  ],
+  [
+   "contrary",
+   "contrary",
+   "प्रतिकूल"
   ]
  ],
  "ar": [
@@ -1488,11 +1488,6 @@
    "alter",
    "alter",
    "تغير"
-  ],
-  [
-   "anticipate",
-   "anticipate",
-   "توقع"
   ],
   [
    "apparent",
@@ -1523,11 +1518,6 @@
    "coincide",
    "coincide",
    "تزامن"
-  ],
-  [
-   "concept",
-   "concept",
-   "مفهوم"
   ],
   [
    "conduct",
@@ -1570,11 +1560,6 @@
    "شركة كبرى"
   ],
   [
-   "debate",
-   "debate",
-   "مناظرة"
-  ],
-  [
    "deduce",
    "deduce",
    "استنتج"
@@ -1583,6 +1568,21 @@
    "derive",
    "derive",
    "اشتق"
+  ],
+  [
+   "devote",
+   "devote",
+   "كرس"
+  ],
+  [
+   "differentiate",
+   "differentiate",
+   "تميز"
+  ],
+  [
+   "dimension",
+   "dimension",
+   "بعد"
   ]
  ],
  "ru": [
@@ -1612,11 +1612,6 @@
    "изменять"
   ],
   [
-   "anticipate",
-   "anticipate",
-   "предвидеть"
-  ],
-  [
    "assume",
    "assume",
    "предполагать"
@@ -1635,11 +1630,6 @@
    "clarify",
    "clarify",
    "прояснить"
-  ],
-  [
-   "concept",
-   "concept",
-   "концепция"
   ],
   [
    "conduct",
@@ -1677,11 +1667,6 @@
    "корпоративный"
   ],
   [
-   "debate",
-   "debate",
-   "дебаты"
-  ],
-  [
    "derive",
    "derive",
    "получать"
@@ -1705,6 +1690,21 @@
    "dominate",
    "dominate",
    "доминировать"
+  ],
+  [
+   "edit",
+   "edit",
+   "редактировать"
+  ],
+  [
+   "eliminate",
+   "eliminate",
+   "устранять"
+  ],
+  [
+   "emerge",
+   "emerge",
+   "появляться"
   ]
  ],
  "tr": [
@@ -1734,11 +1734,6 @@
    "değiştirmek"
   ],
   [
-   "anticipate",
-   "anticipate",
-   "beklemek"
-  ],
-  [
    "assume",
    "assume",
    "üstlenmek"
@@ -1752,11 +1747,6 @@
    "circumstance",
    "circumstance",
    "durum"
-  ],
-  [
-   "concept",
-   "concept",
-   "kavram"
   ],
   [
    "conduct",
@@ -1794,11 +1784,6 @@
    "tüzel"
   ],
   [
-   "debate",
-   "debate",
-   "çekişme"
-  ],
-  [
    "derive",
    "derive",
    "türetmek"
@@ -1827,6 +1812,21 @@
    "edit",
    "edit",
    "yayına hazırlamak"
+  ],
+  [
+   "eliminate",
+   "eliminate",
+   "elemek"
+  ],
+  [
+   "emerge",
+   "emerge",
+   "çıkmak"
+  ],
+  [
+   "enable",
+   "enable",
+   "olanak vermek"
   ]
  ]
 }
