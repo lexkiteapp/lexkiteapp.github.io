@@ -117,6 +117,7 @@
 "TƯƠNG LAI":"미래",
 "Tốc độ {wpm} từ/phút hơi chậm – luyện nói liền mạch hơn, bớt ngắt quãng (mức tự nhiên ~110–160 từ/phút).":"{wpm} 단어/분은 약간 느립니다. 더 적은 일시 중지로 더 원활하게 말하는 연습을 하십시오(자연스러운 속도는 ~110-160 단어/분).",
 "Tốc độ {wpm} từ/phút khá nhanh – nói chậm lại để phát âm rõ và nhấn trọng âm đúng.":"{wpm} 단어/분은 매우 빠릅니다. 명확하게 발음하고 단어를 올바르게 강조하려면 속도를 늦추세요.",
+"Từ cho sẵn: {w} · giữ nguyên nghĩa, viết lại cả câu":"주어진 단어: {w} · 뜻은 그대로 두고 문장 전체를 다시 쓰세요",
 "Từ vựng nên dùng":"쓸 만한 어휘",
 "Từ đệm":"군말",
 "Từ/phút":"단어/분",
