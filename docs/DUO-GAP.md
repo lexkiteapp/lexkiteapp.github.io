@@ -20,7 +20,7 @@ Tác động giữ chân: C cao · V vừa · T thấp. Token: $ nhỏ (≤ 1 PR
 | Chia sẻ / mời bạn | `share-card.js` navigator.share + vòng giới thiệu (link `?c=`, cả hai nhận XP + 1 băng) | CÓ | V | – | `specs/referral.md` |
 | Bạn bè / xã hội (follow, streak bạn bè) | Không có | THIẾU | V–C | $$$ (D1 + spec) | – (spec trước, `METHODS` "tính năng lớn") |
 | Offline | `sw.js` cache khung + `audio-offline.js`, `lk-audio`, học offline | CÓ | V | – | `UX-PUBLIC.md` |
-| Tốc độ / mượt | Số đo: trang chủ di động LCP 2,6 s · CLS 0,014 · TBT 0; khung app 362,5/374 KB gz | YẾU (LCP 2,6 > 2,5; còn 3 %) | C | $ mỗi sửa | `UX-BENCHMARK.md` (bảng tự sinh), `UX-PUBLIC.md` §LCP |
+| Tốc độ / mượt | `reports/lighthouse.json` (30/11): `/en/` perf 99, LCP 1,8 s, CLS 0,014; mục "home" LCP 2,6 s là do `/` → 302 → `/en/` (Lighthouse trừ 760 ms "multiple redirects", `functions/index.js`) – không phải lỗi trang. Khung app 362,6/374 KB gz | CÓ (số "home" đang lẫn chuyển hướng) | C | $ | `UX-BENCHMARK.md`, `UX-PUBLIC.md` §LCP |
 
 ## Nâng cấp đã làm từ bảng này
 - Ngọn lửa chuỗi xám + đứng yên tới khi học hôm nay (1 dòng `app.js` + 1 dòng CSS lười; không thêm chuỗi i18n; test `scripts/test/streak-ui.mjs`).
