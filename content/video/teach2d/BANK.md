@@ -1633,7 +1633,7 @@
 | t2s_clapback | – | – | red ×2: short: no render; wide: no render | 46314557715 |
 | t2s_classact | – | – | red ×2: short: no render; wide: no render | 46323368007 |
 | t2s_clickbait | 100.0 | 100.0 | banked | 46318557364 |
-| t2s_clingy | – | – | red ×1: short: no render; wide: no render | 46565500662 |
+| t2s_clingy | – | – | red ×2: short: no render; wide: no render | 46565500662 |
 | t2s_clutch | – | 100.0 | red ×2: short: no render | 46441770902 |
 | t2s_comeagain | 100.0 | 100.0 | banked | 46487390408 |
 | t2s_comedownwith | 100.0 | 100.0 | banked | 46318557364 |
@@ -1656,7 +1656,7 @@
 | t2s_drama | 100.0 | 100.0 | banked | 46388040267 |
 | t2s_dressedtoimpress | – | – | red ×2: short: no render; wide: no render | 46301832162 |
 | t2s_drip | – | – | red ×2: short: no render; wide: no render | 46314557715 |
-| t2s_drivesmeupthewall | – | – | red ×1: short: no render; wide: no render | 46565500662 |
+| t2s_drivesmeupthewall | – | – | red ×2: short: no render; wide: no render | 46565500662 |
 | t2s_dropby | – | – | red ×2: short: no render; wide: no render | 46441770902 |
 | t2s_earlybird | 100.0 | 100.0 | banked | 46522085911 |
 | t2s_epicfail | – | – | red ×2: short: no render; wide: no render | 46487390408 |
@@ -1687,18 +1687,18 @@
 | t2s_hitthebooks | 100.0 | 100.0 | banked | 46498695837 |
 | t2s_hitthesack | 100.0 | 100.0 | banked | 46555003439 |
 | t2s_hottake | – | 100.0 | red ×2: short: no render; wide: duplicate video | 46301832162 |
-| t2s_hype | – | – | red ×2: short: no render; wide: no render | 46565500662 |
+| t2s_hype | – | – | red ×3: short: no render; wide: no render | 46565500662 |
 | t2s_imdead | 100.0 | 100.0 | banked | 46280020668 |
 | t2s_imdown | 100.0 | 100.0 | banked | 46498695837 |
 | t2s_imgood | – | – | red ×2: short: no render; wide: no render | 46542181541 |
-| t2s_imin | – | – | red ×2: short: no render; wide: no render | 46565500662 |
+| t2s_imin | – | – | red ×3: short: no render; wide: no render | 46565500662 |
 | t2s_intheloop | 100.0 | 100.0 | banked | 46535785554 |
 | t2s_itsallgreektome | 100.0 | 100.0 | banked | 46535785554 |
 | t2s_itsasteal | 100.0 | 100.0 | banked | 46548010011 |
 | t2s_itsgiving | 100.0 | 100.0 | banked | 46477468129 |
 | t2s_justkidding | 100.0 | 100.0 | banked | 46310739029 |
 | t2s_keepmeposted | 100.0 | 100.0 | banked | 46555003439 |
-| t2s_lag | – | – | red ×1: short: no render; wide: no render | 46565500662 |
+| t2s_lag | – | – | red ×2: short: no render; wide: no render | 46565500662 |
 | t2s_lame | – | – | red ×2: short: no render; wide: no render | 46477468129 |
 | t2s_lastminute | 100.0 | 100.0 | banked | 46548010011 |
 | t2s_legit | 100.0 | 100.0 | banked | 46441770902 |
@@ -1719,5 +1719,5 @@
 | t2s_rockit | 100.0 | 100.0 | banked | 46535785554 |
 | t2s_salty | 100.0 | 100.0 | banked | 46280020668 |
 | t2s_scorcher | – | – | red ×2: short: no render; wide: no render | 46542181541 |
-| t2s_sweatingbuckets | – | – | red ×2: short: no render; wide: no render | 46565500662 |
-| t2s_thrifting | – | – | red ×1: short: no render; wide: no render | 46565500662 |
+| t2s_sweatingbuckets | – | – | red ×3: short: no render; wide: no render | 46565500662 |
+| t2s_thrifting | – | – | red ×2: short: no render; wide: no render | 46565500662 |
