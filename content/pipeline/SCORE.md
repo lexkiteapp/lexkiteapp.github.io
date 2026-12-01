@@ -31,7 +31,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 | collocation | 10620 / 20000 | 53% | 12 |
 | đồng nghĩa | 8406 / 20000 | 42% | 8 |
 | IPA Mỹ | 10641 / 20000 | 53% | 5 |
-| ảnh theo nghĩa | 8608 / 20000 | 43% | 15 |
+| ảnh theo nghĩa | 8612 / 20000 | 43% | 15 |
 | C2 | 1337 / 1000 | 100% | 10 |
 | A1 | 871 / 1000 | 87% | 5 |
 

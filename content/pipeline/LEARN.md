@@ -21,7 +21,7 @@ a = Truy hồi chủ động · b = Lặp lại giãn cách · c = Tải nhận 
 | 2 | Bộ từ | office-meeting | B2 | 71.2 | mã hoá kép 56% (ảnh/audio từ/audio câu) · mẹo nhớ cho từ dễ nhầm (gold "why"): 0% · ví dụ: thiếu collocation/đồng nghĩa |
 | 3 | Bộ từ | office-interview | B1 | 74 | mã hoá kép 54% (ảnh/audio từ/audio câu) · ví dụ: thiếu collocation/đồng nghĩa |
 | 4 | Bộ từ | science | C2 | 75.5 | mã hoá kép 68% (ảnh/audio từ/audio câu) · mẹo nhớ cho từ dễ nhầm (gold "why"): 0% |
-| 5 | Bộ từ | health | C1 | 75.6 | mã hoá kép 68% (ảnh/audio từ/audio câu) · mẹo nhớ cho từ dễ nhầm (gold "why"): 0% |
+| 5 | Bộ từ | health | C1 | 75.7 | mã hoá kép 68% (ảnh/audio từ/audio câu) · mẹo nhớ cho từ dễ nhầm (gold "why"): 0% |
 | 6 | Bộ từ | wildlife | B2 | 75.8 | mẹo nhớ cho từ dễ nhầm (gold "why"): 0% |
 | 7 | Kỹ năng | read:cam-night-market | B2 | 75.8 | truy hồi: 4 câu hỏi (cần ≥ 8) · đầu ra: chưa có nhiệm vụ tóm tắt/nói lại |
 | 8 | Kỹ năng | read:cam-remote-teams | B2 | 75.8 | truy hồi: 4 câu hỏi (cần ≥ 8) · đầu ra: chưa có nhiệm vụ tóm tắt/nói lại |
