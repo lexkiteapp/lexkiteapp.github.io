@@ -117,6 +117,7 @@
 "TƯƠNG LAI":"ZUKUNFT",
 "Tốc độ {wpm} từ/phút hơi chậm – luyện nói liền mạch hơn, bớt ngắt quãng (mức tự nhiên ~110–160 từ/phút).":"{wpm} Wörter/Minute ist etwas langsam – üben Sie, flüssiger und mit weniger Pausen zu sprechen (das natürliche Tempo liegt bei ca. 110–160 Wörtern/Minute).",
 "Tốc độ {wpm} từ/phút khá nhanh – nói chậm lại để phát âm rõ và nhấn trọng âm đúng.":"{wpm} Wörter/Minute ist ziemlich schnell – machen Sie langsamer, um Wörter klar auszusprechen und die Wörter richtig zu betonen.",
+"Từ cho sẵn: {w} · giữ nguyên nghĩa, viết lại cả câu":"Schlüsselwort: {w} · Bedeutung beibehalten, den ganzen Satz umschreiben",
 "Từ vựng nên dùng":"Nützlicher Wortschatz",
 "Từ đệm":"Füllwörter",
 "Từ/phút":"Wörter/Min.",
