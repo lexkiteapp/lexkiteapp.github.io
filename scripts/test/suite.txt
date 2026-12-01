@@ -228,6 +228,7 @@ node scripts/test/motion.mjs
 node scripts/test/smoke.js web
 node scripts/test/i18n-leak.js web en,zh,ar --strict
 node scripts/test/i18n-leak.js web en --strict --gtx-down
+node scripts/test/i18n-leak.js web en --strict --gtx-down --deep=160
 node scripts/test/i18n-leak.js web en,pt --strict --gtx-down --slow-pre
 node scripts/test/ext-dict-i18n.mjs all
 node scripts/test/i18n-switch.mjs web --scan
