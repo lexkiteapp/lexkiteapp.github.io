@@ -1,5 +1,5 @@
 {
- "total": 94.1,
+ "total": 93.9,
  "areas": {
   "grammar": {
    "name": "Ngữ pháp",
@@ -42,13 +42,13 @@
   "vocab": {
    "name": "Bộ từ",
    "units": 120,
-   "score": 83.3,
+   "score": 82.6,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 96.7,
-    "e": 90,
+    "e": 87.2,
     "f": 81.3,
     "g": null,
     "h": null,
@@ -2925,13 +2925,13 @@
    "id": "ngsl1",
    "title": "ngsl1",
    "level": "A1",
-   "score": 83.1,
+   "score": 74.4,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.89,
-    "e": 0.89,
+    "e": 0.56,
     "f": 0.81,
     "g": null,
     "h": null,
@@ -2941,7 +2941,8 @@
     "l": null
    },
    "fix": [
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 33%"
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 33%",
+    "ví dụ: thiếu collocation/đồng nghĩa"
    ]
   },
   {
@@ -2949,13 +2950,13 @@
    "id": "ngsl2",
    "title": "ngsl2",
    "level": "A2",
-   "score": 86,
+   "score": 76.1,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.91,
-    "e": 0.95,
+    "e": 0.57,
     "f": 0.89,
     "g": null,
     "h": null,
@@ -2965,7 +2966,8 @@
     "l": null
    },
    "fix": [
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 27%"
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 27%",
+    "ví dụ: thiếu collocation/đồng nghĩa"
    ]
   },
   {
@@ -2973,13 +2975,13 @@
    "id": "ngsl3",
    "title": "ngsl3",
    "level": "A2",
-   "score": 85.6,
+   "score": 76.1,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.94,
-    "e": 0.94,
+    "e": 0.58,
     "f": 0.89,
     "g": null,
     "h": null,
@@ -2989,7 +2991,8 @@
     "l": null
    },
    "fix": [
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 18%"
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 18%",
+    "ví dụ: thiếu collocation/đồng nghĩa"
    ]
   },
   {
@@ -2997,13 +3000,13 @@
    "id": "ngsl4",
    "title": "ngsl4",
    "level": "A2",
-   "score": 86.3,
+   "score": 75.6,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.95,
-    "e": 0.95,
+    "e": 0.54,
     "f": 0.91,
     "g": null,
     "h": null,
@@ -3013,7 +3016,8 @@
     "l": null
    },
    "fix": [
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 17%"
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 17%",
+    "ví dụ: thiếu collocation/đồng nghĩa"
    ]
   },
   {
@@ -3021,13 +3025,13 @@
    "id": "ngsl5",
    "title": "ngsl5",
    "level": "B1",
-   "score": 86,
+   "score": 76,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.96,
-    "e": 0.95,
+    "e": 0.57,
     "f": 0.9,
     "g": null,
     "h": null,
@@ -3037,7 +3041,8 @@
     "l": null
    },
    "fix": [
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 11%"
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 11%",
+    "ví dụ: thiếu collocation/đồng nghĩa"
    ]
   },
   {
@@ -3045,13 +3050,13 @@
    "id": "ngsl6",
    "title": "ngsl6",
    "level": "B1",
-   "score": 86.5,
+   "score": 76.5,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.99,
-    "e": 0.95,
+    "e": 0.57,
     "f": 0.91,
     "g": null,
     "h": null,
@@ -3061,7 +3066,8 @@
     "l": null
    },
    "fix": [
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 7%"
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 7%",
+    "ví dụ: thiếu collocation/đồng nghĩa"
    ]
   },
   {
@@ -3069,13 +3075,13 @@
    "id": "ngsl7",
    "title": "ngsl7",
    "level": "B1",
-   "score": 86.4,
+   "score": 75.7,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.98,
-    "e": 0.96,
+    "e": 0.55,
     "f": 0.93,
     "g": null,
     "h": null,
@@ -3085,7 +3091,8 @@
     "l": null
    },
    "fix": [
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 3%"
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 3%",
+    "ví dụ: thiếu collocation/đồng nghĩa"
    ]
   },
   {
@@ -3093,13 +3100,13 @@
    "id": "ngsl8",
    "title": "ngsl8",
    "level": "B1",
-   "score": 85.6,
+   "score": 75.9,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.97,
-    "e": 0.93,
+    "e": 0.56,
     "f": 0.92,
     "g": null,
     "h": null,
@@ -3109,7 +3116,8 @@
     "l": null
    },
    "fix": [
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 6%"
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 6%",
+    "ví dụ: thiếu collocation/đồng nghĩa"
    ]
   },
   {
@@ -3117,13 +3125,13 @@
    "id": "ngsl9",
    "title": "ngsl9",
    "level": "B2",
-   "score": 86.1,
+   "score": 76.3,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 1,
-    "e": 0.93,
+    "e": 0.56,
     "f": 0.93,
     "g": null,
     "h": null,
@@ -3133,7 +3141,8 @@
     "l": null
    },
    "fix": [
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 3%"
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 3%",
+    "ví dụ: thiếu collocation/đồng nghĩa"
    ]
   },
   {
