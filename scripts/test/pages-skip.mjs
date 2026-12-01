@@ -7,7 +7,7 @@
 import fs from 'node:fs'; import path from 'node:path'; import { decide, isSite, pickLast } from '../pages/deploy.mjs';
 const TAG = '[CF-Pages-Skip]', WF = '.github/workflows';
 // commit vào repo KHÁC (không phải lexkiteapp.github.io) → không kích build Pages
-const EXTERNAL = new Set(['scripts/media/push.mjs', 'scripts/lib/media-store.mjs', 'scripts/blog-media.mjs', 'scripts/footage-backup.sh',
+const EXTERNAL = new Set(['scripts/media/push.mjs', 'scripts/native/pull-baselines.mjs' /* đẩy kho lexkite-native-snapshots */, 'scripts/lib/media-store.mjs', 'scripts/blog-media.mjs', 'scripts/footage-backup.sh',
   'scripts/video/library.mjs', 'scripts/mergecheck.sh' /* gộp nhánh cục bộ, người chạy */, 'scripts/deploy-github.sh' /* cũ, IELTS Lexi */]);
 let fail = 0; const bad = (m) => { console.error('✗ pages-skip: ' + m); fail = 1; };
 const COMMIT = /\bcommit\b[^\n]*?\s-[a-zA-Z]*m\b/;
