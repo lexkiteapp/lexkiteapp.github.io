@@ -1,7 +1,7 @@
 /* Từ vựng theo kỳ thi – phần 4: Cambridge English (B1 Preliminary · B2 First · C1 Advanced), tự biên soạn – Lexkite, CC BY-SA 4.0 */
 (function (g) {
   const add = g.IELTS_DATA.add;
-  add('ex-cam-b2-phrasal', 'Luyện thi B2 First – cụm động từ thường gặp', '🧩', 'Cụm động từ hay xuất hiện ở Use of English Part 1, 2, 4: đúng nghĩa, đúng giới từ, kèm ví dụ ngữ cảnh – dùng để viết lại câu với từ cho sẵn', [
+  add('ex-cam-b2-phrasal', 'Luyện thi B2 First – cụm động từ thường gặp', '🧩', 'Từ vựng luyện thi B2/C1: cụm động từ, collocation và từ nâng cao hay gặp ở Use of English, Reading và Writing – đúng nghĩa, kèm ví dụ', [
     ['come up with', '/kʌm ʌp wɪð/', 'phr v', 'nghĩ ra (ý tưởng, giải pháp); đề xuất (ý tưởng', 'to think of an idea, plan or answer and suggest it', 'The team came up with a clever way to cut costs.', 'come up with an idea|come up with a solution', 'think of|devise', 'B2', '💡'],
     ['put up with', '/pʊt ʌp wɪð/', 'phr v', 'chịu đựng; chấp nhận', 'to accept something annoying without complaining', 'I can put up with the noise, but not the smell.', 'put up with the delay|cannot put up with', 'tolerate|bear', 'B2', '😣'],
     ['get away with', '/ɡet əˈweɪ wɪð/', 'phr v', 'thoát tội, làm điều sai mà không bị phạt', 'to do something wrong and not be punished for it', 'He thought he could get away with copying the report.', 'get away with it|get away with murder', 'escape punishment', 'B2', '🏃'],
@@ -20,7 +20,7 @@
     ['get over', '/ɡet ˈəʊvə/', 'phr v', 'vượt qua, hồi phục', 'to recover from an illness or an unpleasant experience', 'It took her months to get over the shock.', 'get over an illness|get over a disappointment', 'recover from', 'B2', '🩹', '/ɡet ˈoʊvər/'],
   ], 'exam');
 
-  add('ex-cam-b2-collocations', 'Luyện thi B2 First – cụm từ cố định (collocation)', '🔗', 'Cặp động từ + danh từ, tính từ + danh từ mà người bản xứ luôn dùng – bẫy thường gặp ở Multiple-choice cloze (Part 1) và Word formation', [
+  add('ex-cam-b2-collocations', 'Luyện thi B2 First – cụm từ cố định (collocation)', '🔗', 'Từ vựng luyện thi B2/C1: cụm động từ, collocation và từ nâng cao hay gặp ở Use of English, Reading và Writing – đúng nghĩa, kèm ví dụ', [
     ['make progress', '/meɪk ˈprəʊɡres/', 'phr', 'tiến bộ', 'to improve or move forward in doing something', 'She is making good progress in her English course.', 'make good progress|make steady progress', 'advance|improve', 'B2', '📈', '/meɪk ˈprɑːɡres/'],
     ['reach a conclusion', '/riːtʃ ə kənˈkluːʒn/', 'phr', 'đi đến kết luận', 'to decide something after thinking about all the facts', 'After hours of discussion, the jury reached a conclusion.', 'reach a conclusion|reach an agreement', 'conclude|decide', 'B2', '🏁'],
     ['draw attention to', '/drɔː əˈtenʃn tə/', 'phr', 'thu hút sự chú ý tới', 'to make people notice something', 'The report draws attention to the lack of funding.', 'draw attention to a problem', 'highlight|point out', 'B2', '👀'],
@@ -39,7 +39,7 @@
     ['by no means', '/baɪ nəʊ miːnz/', 'phr', 'hoàn toàn không', 'not at all; certainly not', 'The task is by no means easy.', 'by no means|by all means', 'not at all', 'B2', '🚫', '/baɪ noʊ miːnz/'],
   ], 'exam');
 
-  add('ex-cam-c1-advanced', 'Luyện thi C1 Advanced – từ vựng nâng cao', '🎓', 'Từ và cụm từ trang trọng/trung tính ở trình độ C1 thường dùng ở Reading & Use of English và Writing: diễn đạt chính xác, tránh lặp từ', [
+  add('ex-cam-c1-advanced', 'Luyện thi C1 Advanced – từ vựng nâng cao', '🎓', 'Từ vựng luyện thi B2/C1: cụm động từ, collocation và từ nâng cao hay gặp ở Use of English, Reading và Writing – đúng nghĩa, kèm ví dụ', [
     ['meticulous', '/məˈtɪkjələs/', 'adj', 'tỉ mỉ, kỹ lưỡng', 'taking great care to do something correctly with attention to every detail', 'The restorer was meticulous about every brushstroke.', 'meticulous attention to detail|meticulous planning', 'thorough|painstaking', 'C1', '🔎'],
     ['inevitable', '/ɪnˈevɪtəbl/', 'adj', 'không thể tránh khỏi', 'certain to happen and impossible to avoid', 'With so many cars, traffic jams were inevitable.', 'an inevitable consequence|almost inevitable', 'unavoidable|certain', 'C1', '⏳', '/ɪnˈevɪtəbl/'],
     ['reluctant', '/rɪˈlʌktənt/', 'adj', 'miễn cưỡng, ngần ngại', 'not wanting to do something and therefore slow to do it', 'Many people are reluctant to change their habits.', 'reluctant to|a reluctant hero', 'unwilling|hesitant', 'C1', '😐'],
