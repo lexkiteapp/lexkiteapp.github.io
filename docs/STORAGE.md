@@ -33,6 +33,11 @@ Xoá gốc cuối `https://lexkiteapp.github.io` trong `workers/audio/index.js` 
 3. `infra/media-repos.json`: m2 `state: full`, m3 `state: open` · `infra/resources.json` mục media-3 → "Miễn phí" · thêm m3 vào **đầu** `ORIGINS` Worker + `wrangler deploy`.
 Tệp đã đặt không bao giờ dời; Worker dò mọi kho nên URL không đổi.
 
+## 2b. Ảnh chuẩn snapshot native (kho ngoài, 01/12/2026)
+- Cây repo chính chạm trần size-guard 600 MB (602,6 MB) → 1.095 PNG snapshot (iOS `__Snapshots__` 599 + Android `src/test/snapshots` 497, ~134 MB) dời sang `lexkiteapp/lexkite-native-snapshots` (public, bố cục `ios/…`, `android/…`). KHÔNG commit PNG này vào repo chính (gitignore).
+- `native/snapshots.lock.json` ghim repo + commit + số ảnh + sha256 danh sách. `node scripts/native/pull-baselines.mjs` tải về đường dẫn cũ (bỏ qua nếu đã khớp; `--check` kiểm cục bộ; `--push` đẩy ảnh mới lên kho + cập nhật lock). native-ios/android/visual gọi nó đầu job.
+- Lịch sử git không viết lại (§3): blob PNG cũ vẫn trong lịch sử.
+
 ## 3. Lịch sử git repo chính – KHÔNG viết lại
 - Lịch sử bắt đầu 15/10/2026 (gốc gộp), ~1.920 commit. API size 945 MB ≈ cây đầu nhánh cũ (~711 MB, mp3 không nén được) + các bản sửa JSON/JS lớn (`web/i18n/*` ~1.357 phiên bản blob, `extension/app` ~2.922, `content/blog` ~1.402). Nhị phân đã xoá trong lịch sử chỉ ~60 ảnh nhỏ (store/brand).
 - Xoá mp3 khỏi cây KHÔNG làm giảm API size (blob còn trong lịch sử) – nhưng dừng tăng: mp3 mới không vào repo chính (+~143 MB âm thanh từ 20k đi m2).

@@ -102,7 +102,7 @@ Vị trí mã: Android `core/…/MetaAttr.kt` + hook ở `feature-lesson` khi k�
 | `native-android.yml` | `ubuntu-latest` | gen `--check`; JUnit (vector chuẩn…); snapshot Roborazzi + Robolectric (không máy ảo) cùng ma trận; APK debug |
 | `npm-test` | Ubuntu | `gen.mjs --check`, `native-one-source.mjs`, `native-parity.mjs` |
 - Cả 2: `paths` (`native/**`, `scripts/native/**`), `concurrency` theo PR + cancel-in-progress, `timeout-minutes`, không workflow_run.
-- Snapshot: lần đầu (chưa có ảnh chuẩn) workflow tự ghi rồi chạy kiểm lại (chứng minh ổn định) và tải artifact `native-*-snapshots`; commit ảnh vào `Tests/LKSnapshotTests/__Snapshots__` / `app/src/test/snapshots` → từ đó mọi PR so ảnh. Đổi giao diện có chủ đích: dispatch với `record: true`.
+- Snapshot: ảnh chuẩn (1.095 PNG, ~134 MB) ở kho ngoài `lexkiteapp/lexkite-native-snapshots`, ghim sha ở `native/snapshots.lock.json`; mọi job tải bằng `node scripts/native/pull-baselines.mjs` TRƯỚC khi đọc ảnh (chạy được cả cục bộ). Thiếu ảnh (test mới) → workflow tự ghi rồi kiểm lại và tải artifact `native-*-snapshots`; đưa vào kho: chép artifact vào hai thư mục cũ (`Tests/LKSnapshotTests/__Snapshots__`, `app/src/test/snapshots`, đã gitignore) → `node scripts/native/pull-baselines.mjs --push` (cập nhật lock) → commit lock. Đổi giao diện có chủ đích: dispatch `record: true`, rồi làm như trên. KHÔNG commit PNG vào repo chính (size-guard).
 - Ký + phát hành (M6): mở rộng `ios-testflight.yml` / `android.yml` với target native (cùng secret ASC/Play), owner bấm submit.
 
 ## 7. Lộ trình (owner 05/11: nhanh nhờ song song, không giảm chất lượng)
