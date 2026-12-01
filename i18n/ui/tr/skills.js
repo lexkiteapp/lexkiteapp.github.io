@@ -117,6 +117,7 @@
 "TƯƠNG LAI":"GELECEK",
 "Tốc độ {wpm} từ/phút hơi chậm – luyện nói liền mạch hơn, bớt ngắt quãng (mức tự nhiên ~110–160 từ/phút).":"{wpm} kelime/dakika biraz yavaştır; daha az duraklamayla daha akıcı konuşma alıştırması yapın (doğal hız ~110-160 kelime/dakikadır).",
 "Tốc độ {wpm} từ/phút khá nhanh – nói chậm lại để phát âm rõ và nhấn trọng âm đúng.":"{wpm} kelime/dakika oldukça hızlıdır; anlaşılır bir şekilde telaffuz etmek ve kelimeleri doğru şekilde vurgulamak için yavaşlayın.",
+"Từ cho sẵn: {w} · giữ nguyên nghĩa, viết lại cả câu":"Verilen sözcük: {w} · anlamı koruyarak cümlenin tamamını yeniden yazın",
 "Từ vựng nên dùng":"Faydalı kelimeler",
 "Từ đệm":"Dolgu sözcükleri",
 "Từ/phút":"Kelime/dk",

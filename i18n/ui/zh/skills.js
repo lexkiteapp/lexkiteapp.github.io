@@ -117,6 +117,7 @@
 "TƯƠNG LAI":"未来",
 "Tốc độ {wpm} từ/phút hơi chậm – luyện nói liền mạch hơn, bớt ngắt quãng (mức tự nhiên ~110–160 từ/phút).":"{wpm} 单词/分钟有点慢 – 练习说话更流畅，停顿更少（自然速度约为 110–160 单词/分钟）。",
 "Tốc độ {wpm} từ/phút khá nhanh – nói chậm lại để phát âm rõ và nhấn trọng âm đúng.":"{wpm} 单词/分钟相当快 – 放慢速度以清晰发音并正确重读单词。",
+"Từ cho sẵn: {w} · giữ nguyên nghĩa, viết lại cả câu":"提示词:{w} · 保持原意,重写整个句子",
 "Từ vựng nên dùng":"推荐词汇",
 "Từ đệm":"填充词",
 "Từ/phút":"词/分钟",

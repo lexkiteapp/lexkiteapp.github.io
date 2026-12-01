@@ -10,14 +10,16 @@ const LANGS = (process.argv[3] || 'en,zh,ar').split(',');
 //   (bản dịch sẵn web/i18n/content/<lang>.json vẫn dùng như trên mạng thật) – nội dung học vẫn KHÔNG được hiện tiếng Việt (docs/I18N-PIPELINE.md §2 quy tắc 6): chờ dịch thì ẩn (.tr-wait), lỗi thì về tiếng Anh.
 const DOWN = process.argv.includes('--gtx-down');
 // --slow-pre (cùng --gtx-down): bản dịch sẵn về MUỘN (8 s, mạng điện thoại chậm) sau khi trang đã vẽ và lượt dịch máy đã hỏng → khi bản dịch sẵn về phải tự dịch lại (27/10: #/letters, #/pron lộ tiếng Việt trên mobile ở e2e)
+const DEEP = +((process.argv.find(a => /^--deep=\d+$/.test(a)) || '').slice(7)) || 0; // --deep=300
 const SLOW = process.argv.includes('--slow-pre'), PRE_MS = 8000; let preT0 = 0;
 const VI = /[ăđơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹ]/i;
-const ROUTES = ['#/irregular', '#/confidence', '#/confidence/cafe', '#/confidence/toolkit', '#/confidence/daily', '#/home', '#/vocab', '#/library', '#/review', '#/practice', '#/path', '#/stats', '#/settings', '#/me', '#/skills', '#/tests', '#/phrases', '#/models', '#/grammar', '#/pron', '#/listening', '#/reading', '#/speaking', '#/write', '#/task1', '#/letters', '#/toeic', '#/toefl', '#/contact', '#/placement', '#/dict/sustainable', '#/topic/ngsl1', '#/topic/office-email', '#/model/t1-travel', '#/handsfree', '#/reflex', '#/courses', '#/course/ielts-writing', '#/paraphrase', '#/verb', '#/verb/went', '#/verb/can', '#/fix', '#/usage', '#/usage/interested', '#/usage/stop', '#/usage?c=verb', '#/usage/hardly', '#/usage/affect-effect', '#/home'];
+const ROUTES = ['#/irregular', '#/confidence', '#/confidence/cafe', '#/confidence/toolkit', '#/confidence/daily', '#/home', '#/vocab', '#/library', '#/review', '#/practice', '#/path', '#/stats', '#/settings', '#/me', '#/skills', '#/tests', '#/phrases', '#/models', '#/grammar', '#/grammar/present-simple', '#/grammar/present-simple?view=full', '#/grammar/articles', '#/day/1', '#/day/2', '#/pron', '#/listening', '#/reading', '#/speaking', '#/write', '#/task1', '#/letters', '#/toeic', '#/toefl', '#/contact', '#/placement', '#/dict/sustainable', '#/topic/ngsl1', '#/topic/office-email', '#/model/t1-travel', '#/handsfree', '#/reflex', '#/courses', '#/course/ielts-writing', '#/paraphrase', '#/verb', '#/verb/went', '#/verb/can', '#/fix', '#/usage', '#/usage/interested', '#/usage/stop', '#/usage?c=verb', '#/usage/hardly', '#/usage/affect-effect', '#/home'];
 const INDEX = fs.existsSync(path.join(WEB, 'app', 'index.html')) ? path.join(WEB, 'app', 'index.html') : path.join(WEB, 'index.html'); // WEB=extension/app → index.html nằm ngay trong đó
 const html = fs.readFileSync(INDEX, 'utf8').replace(/<!--hero-->[\s\S]*?<!--\/hero-->/, '');
 const scripts = [...html.matchAll(/<script(?: defer)? src="([^"]+)"><\/script>/g)].map(m => m[1]);
 const tick = (ms = 40) => new Promise(r => setTimeout(r, ms));
 
+const FULL = {}; // LEAK_OUT=<tệp>: ghi NGUYÊN VĂN từng chuỗi lọt (khóa cho en-src) để dịch theo lô
 async function run(lang) {
   const dom = new JSDOM(html.replace(/<script(?: defer)? src="[^"]+"><\/script>/g, '').replace(/<link[^>]+>/g, ''), { url: 'http://localhost/app/?sandbox=1#/home', runScripts: 'outside-only', pretendToBeVisual: true });
   const w = dom.window, errors = [];
@@ -48,7 +50,7 @@ async function run(lang) {
       const s = n.nodeValue.replace(/\s+/g, ' ').trim(); if (!s || !VI.test(s)) continue;
       const el = n.parentElement; if (!el || el.closest('script,style,[translate="no"],[data-keep-vi],textarea,[hidden],.tr-wait,.wn-tr')) continue;
       const where = (el.closest('[id]') || el).id || el.className || el.tagName;
-      const k = s.slice(0, 80); if (!leaks.has(k)) leaks.set(k, `${route} · ${String(where).slice(0, 40)} · “${k}”`);
+      const k = s.slice(0, 80); if (!leaks.has(k)) leaks.set(k, `${route} · ${String(where).slice(0, 40)} · “${k}”`); if (process.env.LEAK_OUT) (FULL[lang] = FULL[lang] || new Map()).set(s, route);
     }
     w.document.querySelectorAll('[placeholder],[title],[aria-label]').forEach(el => ['placeholder', 'title', 'aria-label'].forEach(a => { const v = el.getAttribute(a); if (v && VI.test(v) && !el.closest('[translate="no"],[data-keep-vi]')) { const k = a + ':' + v.slice(0, 60); if (!leaks.has(k)) leaks.set(k, `${route} · [${a}] · “${v.slice(0, 60)}”`); } }));
   };
@@ -58,7 +60,12 @@ async function run(lang) {
     w.location.hash = '#/pron'; await tick(700); scan('#/pron');
     return { leaks: [...leaks.values()], errors };
   }
-  for (const r of (process.env.ROUTES ? process.env.ROUTES.split(',') : ROUTES)) { w.location.hash = r; await tick(DOWN ? 450 : 250); scan(r); w.document.body.classList.remove('bare'); }
+  // --deep N: sau các route cố định, đi theo mọi liên kết #/… (BFS, tối đa N trang, như harvest-content) → bài học/đề/bước nằm sâu cũng bị quét (1/12/2026: bài ngữ pháp + Day 1 lọt tiếng Việt vì chỉ quét trang mục lục)
+  const queue = [...(process.env.ROUTES ? process.env.ROUTES.split(',') : ROUTES)], seen = new Set(queue), SKIP = /^#\/(welcome|admin|logout|signin|auth|play|session|quiz\/|exam\/run)/; let visited = 0;
+  while (queue.length && visited < 1 + (DEEP || queue.length)) {
+    const r = queue.shift(); visited++; w.location.hash = r; await tick(DOWN ? 450 : 250); scan(r); w.document.body.classList.remove('bare');
+    if (DEEP) w.document.querySelectorAll('a[href^="#/"]').forEach(a => { const h = a.getAttribute('href'); if (!seen.has(h) && !SKIP.test(h) && !(process.env.DEEP_SKIP && new RegExp(process.env.DEEP_SKIP).test(h)) && !/\/(dict|usage)\//.test(h)) { seen.add(h); queue.push(h); } });
+  }
   return { leaks: [...leaks.values()], errors };
 }
 
@@ -70,6 +77,7 @@ async function run(lang) {
     console.log(`${leaks.length ? '✗' : '✓'} ${l}: ${leaks.length} chỗ lẫn tiếng Việt${errors.length ? ` · ${errors.length} lỗi nạp` : ''}`);
     const by = {}; leaks.forEach(x => { const [r, kind] = x.split(' · '); const k = r + ' ' + (kind.startsWith('[') ? kind : 'text'); by[k] = (by[k] || 0) + 1; }); console.log('   theo trang: ' + Object.entries(by).sort((a, b) => b[1] - a[1]).map(([k, v]) => k + '=' + v).join(', ')); leaks.filter(x => !/ · \[/.test(x)).slice(0, process.env.N ? +process.env.N : 40).forEach(x => console.log('   ' + x));
   }
+  if (process.env.LEAK_OUT) fs.writeFileSync(process.env.LEAK_OUT, JSON.stringify(Object.fromEntries(Object.entries(FULL).map(([l, m]) => [l, Object.fromEntries(m)])), null, 1));
   console.log(total ? `✗ i18n-leak: ${total} chỗ lẫn tiếng` : '✓ i18n-leak: không lẫn tiếng Việt');
   process.exit(total && process.argv.includes('--strict') ? 1 : 0);
 })();

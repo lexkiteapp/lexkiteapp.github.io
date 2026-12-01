@@ -117,6 +117,7 @@
 "TƯƠNG LAI":"MASA DEPAN",
 "Tốc độ {wpm} từ/phút hơi chậm – luyện nói liền mạch hơn, bớt ngắt quãng (mức tự nhiên ~110–160 từ/phút).":"{wpm} kata/menit agak lambat – berlatihlah berbicara lebih lancar dengan jeda yang lebih sedikit (kecepatan alami adalah ~110–160 kata/menit).",
 "Tốc độ {wpm} từ/phút khá nhanh – nói chậm lại để phát âm rõ và nhấn trọng âm đúng.":"{wpm} kata/menit cukup cepat – melambat untuk mengucapkan dengan jelas dan menekankan kata dengan benar.",
+"Từ cho sẵn: {w} · giữ nguyên nghĩa, viết lại cả câu":"Kata kunci: {w} · pertahankan maknanya, tulis ulang seluruh kalimat",
 "Từ vựng nên dùng":"Kosakata berguna",
 "Từ đệm":"Kata pengisi",
 "Từ/phút":"Kata/menit",

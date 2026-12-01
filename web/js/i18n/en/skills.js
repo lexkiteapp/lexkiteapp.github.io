@@ -15,6 +15,7 @@
 'TƯƠNG LAI': 'FUTURE',
 'Trợ động từ': 'Auxiliary',
 'Khi nào dùng?': 'When to use it',
+'Từ cho sẵn: {w} · giữ nguyên nghĩa, viết lại cả câu': 'Key word: {w} · keep the meaning, rewrite the whole sentence',
 'Dấu hiệu nhận biết': 'Signal words',
 '{right}/{total} câu đúng ({pct}%)': '{right}/{total} correct ({pct}%)',
 'Câu sai đã được ghi vào <a href="#/mistakes">Sổ lỗi sai</a>.': 'Wrong answers have been added to your <a href="#/mistakes">Mistake log</a>.',
