@@ -158,7 +158,7 @@ ETS का स्वचालित मूल्यांकन सॉफ्ट�
 
 अन्य परीक्षाओं के साथ तुलना और सम्पूर्ण रणनीति के लिए [TOEFL Exam Pattern in Hindi](/hi/blog/toefl-exam-pattern-hindi/) पढ़ें, आईईएलटीएस के निबंध लेखन के लिए [IELTS Writing Task 2 Format](/hi/blog/ielts-writing-task-2-hindi/) देखें, पठन तकनीकों के लिए [IELTS Reading Skimming Scanning Tips](/hi/blog/ielts-reading-skimming-scanning-tips-hindi/) का अध्ययन करें, और मौखिक विमर्श के लिए [IELTS Speaking Part 2 Template](/hi/blog/ielts-speaking-part-2-template-hindi/) को समझें।
 
-अकादमिक अध्ययन और राइटिंग सैंपल्स के निरंतर अभ्यास के लिए हमारे [अकादमिक अध्ययन और राइटिंग सैंपल्स](/samples/) पेज पर जाएं।
+अकादमिक अध्ययन और राइटिंग सैंपल्स के निरंतर अभ्यास के लिए हमारे [अकादमिक अध्ययन और राइटिंग सैंपल्स](/en/samples/) पेज पर जाएं।
 
 {{cta: /samples/ | नए टॉफेल राइटिंग मॉडल उत्तरों का अभ्यास करें}}
 

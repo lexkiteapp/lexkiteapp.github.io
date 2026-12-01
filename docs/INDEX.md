@@ -23,6 +23,7 @@
 - [CHARACTERS.md](CHARACTERS.md) — 1 bộ nhân vật duy nhất: 2 giáo viên 2D Ama/Carlos cho app, add-on, social, video; registry web/teach/characters.json + cổng; đọc khi: đụng bất cứ chỗ nào hiện giáo viên
 - [exam-sheet](specs/exam-sheet.md) — chọn ngôn ngữ rồi kỳ thi; đọc khi: sửa chip kỳ thi
 - [samples-visual](specs/samples-visual.md) — thư viện công khai lướt bằng mắt (huy hiệu, bento, thẻ, cổng SEO); đọc khi sửa /samples/ và các tab cùng họ
+- [toeic-learn-first](specs/toeic-learn-first.md) — spec "học cách làm trước, luyện sau" cho TOEIC; đọc khi làm bài giảng/UX luyện đề TOEIC
 - [specs/retention-1211.md](specs/retention-1211.md) — baseline giữ chân 12/11 (D1/D7, 5 điểm rơi) + cách đo ở Quản trị; đọc khi: làm vòng thói quen/nhắc/quay lại
 - [specs/backlog-1211.md](specs/backlog-1211.md) — đối chiếu spec ↔ main 12/11: hạng mục #1–#12 xong/dở/chưa; đọc khi: chọn việc tiếp theo trong backlog nâng cấp
 - [SYNC-NOTES.md](SYNC-NOTES.md) — ghi chú giải thích web/js/sync.js; đọc khi: sửa đồng bộ tài khoản
@@ -190,5 +191,5 @@
 - [INDEX-ARCHIVE.md](INDEX-ARCHIVE.md) — Con trỏ tài liệu đã chuyển, thư mục con (agents/audits/legal/research/specs…), kho docs/archive/ (tách nguyên văn từ INDEX.md khi INDEX chạm 45 KB); đọc khi: tìm dòng mục lục của doc trong thư mục con hoặc archive, hoặc thêm doc mới ở đó
 - [specs/chon-cta-khu-b.md](specs/chon-cta-khu-b.md) — Một kiểu chọn (.on) + một CTA chính/màn (khu B rà soát 23/11); đọc khi: sửa chip/tab/thẻ chọn hoặc nút chính
 - [LEARN-UX-GAP.md](LEARN-UX-GAP.md) — Bảng điểm học trên web so với chuẩn hấp dẫn + thực tế (27/11) và top PR nhỏ; đọc khi: chọn việc kế cho trải nghiệm học
-- [LEARN-UX-GAP.md](LEARN-UX-GAP.md) — Bảng điểm học trên web so với chuẩn hấp dẫn + thực tế (27/11) và top PR nhỏ; đọc khi: chọn việc kế cho trải nghiệm học
 - [research/vocab-top1-2311.md](research/vocab-top1-2311.md) — Kế hoạch kho từ vựng EN + ảnh theo nghĩa lên top-1 (23/11), số đo vocab-stats; đọc khi: làm kho từ/ảnh nghĩa
+- [Vượt Duolingo về giữ chân](research/beat-duolingo-retention.md) — nghiên cứu các đòn giữ chân người học (streak, mục tiêu ngày, thích ứng); đọc khi nâng UX học/giữ chân

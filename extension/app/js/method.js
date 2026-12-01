@@ -43,7 +43,7 @@
       <line x1="${x(mark)}" x2="${x(mark)}" y1="10" y2="${H - 26}" stroke="#f59e0b" stroke-width="2"/>
       <circle cx="${x(mark)}" cy="${y(f(mark))}" r="5" fill="#f59e0b"/>
     </svg>
-    <div class="row small" style="gap:1rem"><span><b style="color:var(--primary)">━</b> ${demo ? t('Ví dụ 1 từ mới học') : t('Từ của bạn nếu ngừng ôn')}</span><span><b style="color:#16a34a">┅</b> ${t('Ôn đúng “thời điểm vàng” (FSRS)')}</span></div>`;
+    <div class="row small" style="gap:1rem"><span><b style="color:var(--primary)">━</b> ${demo ? t('Ví dụ 1 từ mới học') : t('Từ của bạn nếu ngừng ôn')}</span><span><b style="color:var(--good)">┅</b> ${t('Ôn đúng “thời điểm vàng” (FSRS)')}</span></div>`;
   }
 
   routes.method = App.guard(async function () {
@@ -129,7 +129,7 @@
       <div class="page-head"><div><h1>${I('flask-conical')} ${t('Phương pháp học của Lexkite')}</h1><p class="muted">${t('Mỗi tính năng dựa trên một nguyên lý đã được nghiên cứu về trí nhớ và thụ đắc ngôn ngữ – kèm số liệu thật của chính bạn để biết nên làm gì tiếp theo.')}</p></div></div>
 
       <div class="card hero-main" style="margin-bottom:1rem">
-        <div class="row between"><h2 style="color:#fff;margin:0">${t('Vòng lặp học mỗi ngày (~30 phút)')}</h2><span class="chip" style="background:rgba(255,255,255,.2);color:#fff">${t('Hôm nay {done}/{total}', { done: loopDone, total: LOOP.length })}</span></div>
+        <div class="row between"><h2 style="margin:0">${t('Vòng lặp học mỗi ngày (~30 phút)')}</h2><span class="chip hero-chip">${t('Hôm nay {done}/{total}', { done: loopDone, total: LOOP.length })}</span></div>
         <div class="mloop">${LOOP.map((x, i) => `<a class="mstep ${x.done ? 'done' : ''}" href="${x.href}"><span class="mnum">${x.done ? '✓' : i + 1}</span><span class="mem">${I(x.ic)}</span><b>${x.t}</b><small>${esc(x.sub)}</small><i>${x.why}</i></a>`).join('')}</div>
       </div>
 

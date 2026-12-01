@@ -169,7 +169,7 @@ Erweitern Sie Ihr Grundwissen über englische Zeitformen in unserer [Übersicht 
 
 Achten Sie zudem auf die korrekte Verwendung von Präpositionen mit unserem Leitfaden zu [englischen Präpositionen in, on, at](/de/blog/englische-praepositionen-in-on-at/) und vermeiden Sie gängige Übersetzungsfallen mithilfe unserer Liste der [False Friends im Englischen](/de/blog/false-friends-englisch-deutsch/).
 
-Praktische Übungseinheiten finden Sie zudem in unserem Bereich für [Grammatik-Lektionen](/ngu-phap/).
+Praktische Übungseinheiten finden Sie zudem in unserem Bereich für [Grammatik-Lektionen](/en/grammar/).
 
 
 

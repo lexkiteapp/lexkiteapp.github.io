@@ -68,7 +68,7 @@ quiz: [
 - หากนำ **Main clause ขึ้นต้นประโยค** ไม่ต้องใส่ Comma คั่น เช่น:
   *We will cancel the meeting if it rains tomorrow.*
 
-คุณสามารถเริ่มต้นปูพื้นฐานไวยากรณ์อย่างเป็นระบบได้ที่ [ไวยากรณ์ภาษาอังกฤษพื้นฐาน](/th/blog/waiyakon-phasa-angkrit-phuenthan/) และหากต้องการฝึกแต่งประโยคให้ถูกต้องตามหลักโครงสร้าง อย่าลืมศึกษา [Passive Voice ภาษาอังกฤษ](/th/blog/passive-voice-phasa-angkrit-khrongsang-withi-chai/) ควบคู่กันไป รวมถึงสามารถตรวจดู [คู่มือไวยากรณ์ภาษาอังกฤษ](/ngu-phap/) สำหรับภาพรวมทั้งหมด
+คุณสามารถเริ่มต้นปูพื้นฐานไวยากรณ์อย่างเป็นระบบได้ที่ [ไวยากรณ์ภาษาอังกฤษพื้นฐาน](/th/blog/waiyakon-phasa-angkrit-phuenthan/) และหากต้องการฝึกแต่งประโยคให้ถูกต้องตามหลักโครงสร้าง อย่าลืมศึกษา [Passive Voice ภาษาอังกฤษ](/th/blog/passive-voice-phasa-angkrit-khrongsang-withi-chai/) ควบคู่กันไป รวมถึงสามารถตรวจดู [คู่มือไวยากรณ์ภาษาอังกฤษ](/en/grammar/) สำหรับภาพรวมทั้งหมด
 
 ![การ์ดเรียนรู้ smartLearn คำศัพท์และโครงสร้าง If-Clause](media:practice-learn "ทบทวนสูตรกาลเวลา If-Clause และคำศัพท์เงื่อนไขด้วยการ์ดเรียนรู้ smartLearn")
 

@@ -18,7 +18,7 @@ qualityScore: 95
 
 In multinationalen Unternehmen und agilen globalen Teams erfordert effektives **zeitmanagement auf englisch im beruf** (workplace time management) weit mehr als das bloße Führen einer Aufgabenliste. Es ist die strategische Fähigkeit, Projektzeitpläne souverän auszuhandeln, gesunde Arbeitsgrenzen zu setzen und Erwartungen internationaler Stakeholder transparent und diplomatisch zu steuern.
 
-Wenn Fachkräften im Geschäftsalltag die passenden diplomatischen Redewendungen und das präzise Vokabular fehlen, geraten sie häufig in zwei typische Fallen: Entweder nehmen sie jede Anfrage passiv an, bis kognitive Überlastung und Terminverzug drohen, oder sie lehnen Bitten so schroff ab, dass professionelle Kooperationen beschädigt werden. Dieser Leitfaden verknüpft die bewährte Eisenhower-Matrix mit praxiserprobten Formulierungen des Business English, damit Sie Ihre Arbeitskapazität souverän lenken. Zur Festigung Ihres geschäftlichen Grundwortschatzes empfehlen wir zudem unsere [Englisch-Vokabelübersichten](/de/vocabulary/).
+Wenn Fachkräften im Geschäftsalltag die passenden diplomatischen Redewendungen und das präzise Vokabular fehlen, geraten sie häufig in zwei typische Fallen: Entweder nehmen sie jede Anfrage passiv an, bis kognitive Überlastung und Terminverzug drohen, oder sie lehnen Bitten so schroff ab, dass professionelle Kooperationen beschädigt werden. Dieser Leitfaden verknüpft die bewährte Eisenhower-Matrix mit praxiserprobten Formulierungen des Business English, damit Sie Ihre Arbeitskapazität souverän lenken. Zur Festigung Ihres geschäftlichen Grundwortschatzes empfehlen wir zudem unsere [Englisch-Vokabelübersichten](/en/vocabulary/).
 
 ## Die Eisenhower-Matrix für strategische Priorisierung im Unternehmen
 

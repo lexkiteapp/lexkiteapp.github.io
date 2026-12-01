@@ -86,7 +86,7 @@ Pour simuler les conditions d'examen chronométrées, profitez de notre [simulat
 
 Pour bâtir un socle linguistique solide, parcourez notre feuille de route dans [Apprendre l'anglais seul](/fr/blog/apprendre-anglais-seul/), enrichissez votre expression avec les [Phrasal verbs anglais essentiels](/fr/blog/phrasal-verbs-anglais-essentiels/) et découvrez nos conseils pour le [TOEIC Listening et Reading](/fr/blog/toeic-listening-reading-astuces/).
 
-Des modèles complets d'essais et de rapports formels sont disponibles dans notre rubrique de [modèles d'écrits académiques](/samples/).
+Des modèles complets d'essais et de rapports formels sont disponibles dans notre rubrique de [modèles d'écrits académiques](/en/samples/).
 
 {{youtube: | Réussir le Cambridge B2 First et C1 Advanced : astuces pour le Use of English}}
 

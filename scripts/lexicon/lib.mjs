@@ -7,10 +7,15 @@ export const rd = p => fs.readFileSync(new URL(p, ROOT), 'utf8');
 export const wr = (p, s) => fs.writeFileSync(new URL(p, ROOT), s);
 
 // Thứ tự ưu tiên khi chọn nghĩa chung (nghĩa thông dụng nhất): danh sách tần suất chung trước, chuyên ngành sau
-export const PRIORITY = ['ngsl.js', 'ngsl2.js', 'data.js', 'topics-more.js', 'skills.js', 'exam-vocab.js', 'exam-vocab2.js', 'exam-vocab3.js',
+export const PRIORITY = ['ngsl.js', 'ngsl2.js', 'data.js', 'topics-more.js', 'skills.js', 'exam-vocab.js', 'exam-vocab2.js', 'exam-vocab3.js', 'exam-vocab4.js',
   'awl.js', 'nawl.js', 'tsl-a.js', 'tsl-b.js', 'office.js', 'bsl.js', 'domain-a.js', 'domain-b.js'];
 export const SOURCES = PRIORITY.map(f => (f === 'data.js' ? 'web/js/data.js' : lexPath(f))); // web/js/lib hoặc web/cpack/lib (tải lười) – một nguồn đường dẫn: scripts/lib/lex-files.mjs
 
+// Cụm hay gặp (collocation) viết tay: content/lexicon/col.json { 'từ#loại': 'cụm 1|cụm 2|cụm 3' } – chỉ lấp ô col TRỐNG (không ghi đè nguồn/overrides)
+export const colExtra = () => { try { return JSON.parse(rd('content/lexicon/col.json')); } catch { return {}; } };
+// col có sẵn từ nguồn (không phải do col.json điền) – điểm xếp hạng/“trang mỏng” KHÔNG tính col.json để tập trang SEO ổn định khi col.json lớn dần
+let COL_AUTO = null;
+export const hasBaseCol = e => { if (!(e.col || []).length) return false; COL_AUTO ||= new Set(Object.entries(colExtra()).map(([k, v]) => k.split('#')[0] + '|' + v)); return !COL_AUTO.has(e.word + '|' + e.col.join('|')); };
 const ROW = /^(\s*)\[\s*'(.*)\](,?)\s*$/;
 export function parseRow(line) {
   const m = ROW.exec(line);
@@ -65,4 +70,4 @@ export function normPos(p) {
 
 // Kho + mục mở rộng đã xuất (content/lexicon/expand – docs/LEXICON.md §Mở rộng 20k) cho việc Node HẠ NGUỒN chỉ đọc (âm thanh, kịch bản, dist/lexicon.json…).
 // KHÔNG dùng cho saveAll (mục mở rộng không có dòng trong web/js). Test scripts/test/lexicon-consumers.mjs chặn việc hạ nguồn bỏ sót.
-export async function loadAllPlus() { const { expandRows } = await import('./expand/lib.mjs'); const base = loadAll(), have = new Set(base.map(e => key(e.row))); return [...base, ...expandRows().filter(e => !have.has(key(e.row)))]; } // khoá từ#loại: duck#v mở rộng vẫn vào dù kho có duck#n
+export async function loadAllPlus() { const { expandRows } = await import('./expand/lib.mjs'); const base = loadAll(), have = new Set(base.map(e => key(e.row))); const all = [...base, ...expandRows().filter(e => !have.has(key(e.row)))], X = colExtra(); for (const e of all) if (!String(e.row[6] || '').trim() && X[key(e.row)]) e.row = e.row.slice(0, 6).concat(X[key(e.row)], e.row.slice(7)); return all; } // khoá từ#loại: duck#v mở rộng vẫn vào dù kho có duck#n

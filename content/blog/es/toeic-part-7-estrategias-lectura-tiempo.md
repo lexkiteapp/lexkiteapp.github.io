@@ -114,7 +114,7 @@ Al abordar pasajes múltiples (preguntas 176 a 200), aplique este orden de traba
 3. **Resolución de preguntas directas**: Conteste primero las preguntas que apuntan a un dato concreto de un único documento para familiarizarse con el contexto.
 4. **Localización de variables compartidas**: Busque códigos de pedido, números de vuelo, nombres de expositores o salas de reuniones que actúen como puente entre los documentos.
 
-Para afianzar su vocabulario comercial en diversas áreas de negocio, explore el [directorio de vocabulario en inglés de Lexkite](/es/vocabulary/).
+Para afianzar su vocabulario comercial en diversas áreas de negocio, explore el [directorio de vocabulario en inglés de Lexkite](/en/vocabulary/).
 
 ---
 

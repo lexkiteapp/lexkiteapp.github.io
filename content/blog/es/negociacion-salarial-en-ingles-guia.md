@@ -18,7 +18,7 @@ qualityScore: 95
 
 Participar en conversaciones sobre remuneración en un entorno corporativo internacional exige delicadeza diplomática, argumentos fundamentados y un control emocional absoluto. Dominar la **negociación salarial en inglés** permite a los profesionales exponer sus logros técnicos, situar sus expectativas dentro de las bandas retributivas del mercado y acordar paquetes de compensación atractivos sin generar fricciones con el equipo directivo.
 
-Ya sea al recibir una carta de oferta inicial o durante la revisión anual de desempeño, enfocar el diálogo de manera estructurada transforma un momento potencialmente incómodo en un ejercicio de alineación comercial beneficioso para ambas partes. Si deseas reforzar tu vocabulario ejecutivo antes de tus próximas reuniones, explora el catálogo de [vocabulario en inglés de Lexkite](/es/vocabulary/).
+Ya sea al recibir una carta de oferta inicial o durante la revisión anual de desempeño, enfocar el diálogo de manera estructurada transforma un momento potencialmente incómodo en un ejercicio de alineación comercial beneficioso para ambas partes. Si deseas reforzar tu vocabulario ejecutivo antes de tus próximas reuniones, explora el catálogo de [vocabulario en inglés de Lexkite](/en/vocabulary/).
 
 En este artículo examinamos el marco de negociación en cuatro fases, analizamos expresiones indispensables para presentar contraofertas diplomáticas y estudiamos una conversación completa entre un responsable de robótica autónoma y una directora de selección global.
 

@@ -18,7 +18,7 @@ qualityScore: 95
 
 Eine Reise ins Ausland ist eine wunderbare Bereicherung, doch Sprachbarrieren führen bei vielen Urlaubern zu unnötiger Verunsicherung am Flughafen, im Hotel oder im Restaurant. Um **englisch für den urlaub** souverän zu beherrschen, brauchen Sie weder fehlerfreie Literaturgrammatik noch Tausende exotische Vokabeln. Entscheidend ist vielmehr, die wichtigsten praktischen, höflichen und zielgerichteten Redewendungen für Alltagssituationen parat zu haben.
 
-Mit einem gut sortierten Sprachschatz aus praxiserprobten Dialogbausteinen meistern Sie Einreisekontrollen, Fahrkartenkäufe, Reklamationen und Notfallsituationen völlig gelassen und ohne ständige Angst vor Missverständnissen. Um Ihren Grundwortschatz vor dem nächsten Flug gezielt auszubauen, werfen Sie auch einen Blick in unser [englisches Vokabelverzeichnis](/de/tu-vung/).
+Mit einem gut sortierten Sprachschatz aus praxiserprobten Dialogbausteinen meistern Sie Einreisekontrollen, Fahrkartenkäufe, Reklamationen und Notfallsituationen völlig gelassen und ohne ständige Angst vor Missverständnissen. Um Ihren Grundwortschatz vor dem nächsten Flug gezielt auszubauen, werfen Sie auch einen Blick in unser [englisches Vokabelverzeichnis](/en/vocabulary/).
 
 ## Warum situationsbezogenes Lernen für die Urlaubsreise am schnellsten wirkt
 

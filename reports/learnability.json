@@ -1,23 +1,23 @@
 {
- "total": 91.8,
+ "total": 92.6,
  "areas": {
   "grammar": {
    "name": "Ngữ pháp",
-   "units": 102,
-   "score": 96.9,
+   "units": 112,
+   "score": 97.3,
    "crit": {
-    "a": 99.5,
-    "b": 96.1,
+    "a": 99.7,
+    "b": 99.1,
     "c": 99.8,
-    "d": 96.2,
+    "d": 96.6,
     "e": 100,
-    "f": 99.5,
-    "g": 91.3,
+    "f": 99.6,
+    "g": 92.1,
     "h": 100,
-    "i": 97.1,
+    "i": 97.4,
     "j": 100,
     "k": 100,
-    "l": 75.8
+    "l": 74.2
    }
   },
   "path": {
@@ -41,38 +41,38 @@
   },
   "vocab": {
    "name": "Bộ từ",
-   "units": 117,
-   "score": 74,
+   "units": 120,
+   "score": 77,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
-    "d": 96.6,
-    "e": 55.6,
-    "f": 80.6,
+    "d": 96.7,
+    "e": 66.1,
+    "f": 81.3,
     "g": null,
     "h": null,
-    "i": 99.3,
+    "i": 98.9,
     "j": null,
-    "k": 4.9,
+    "k": 4.8,
     "l": null
    }
   },
   "skills": {
    "name": "Kỹ năng",
-   "units": 451,
-   "score": 96.1,
+   "units": 455,
+   "score": 95.9,
    "crit": {
-    "a": 86.8,
+    "a": 86.2,
     "b": null,
     "c": 98.8,
     "d": 99.6,
     "e": 99.4,
-    "f": 96,
+    "f": 96.1,
     "g": 99,
     "h": null,
     "i": 100,
-    "j": 85.8,
+    "j": 84.9,
     "k": null,
     "l": 100
    }
@@ -133,7 +133,7 @@
    "id": "present-perfect",
    "title": "Thì hiện tại hoàn thành",
    "level": "B1",
-   "score": 98.9,
+   "score": 98.2,
    "crit": {
     "a": 1,
     "b": 1,
@@ -141,15 +141,15 @@
     "d": 1,
     "e": 1,
     "f": 1,
-    "g": 0.94,
+    "g": 0.93,
     "h": 1,
     "i": 1,
     "j": 1,
     "k": 1,
-    "l": 0.9
+    "l": 0.76
    },
    "fix": [
-    "thời lượng ≈ 16′ (khung 6–15′)"
+    "thời lượng ≈ 19′ (khung 6–15′)"
    ]
   },
   {
@@ -232,7 +232,7 @@
    "id": "past-perfect",
    "title": "Thì quá khứ hoàn thành",
    "level": "B1",
-   "score": 98.7,
+   "score": 98.6,
    "crit": {
     "a": 1,
     "b": 1,
@@ -245,10 +245,10 @@
     "i": 1,
     "j": 1,
     "k": 1,
-    "l": 0.93
+    "l": 0.88
    },
    "fix": [
-    "thời lượng ≈ 16′ (khung 6–15′)"
+    "thời lượng ≈ 17′ (khung 6–15′)"
    ]
   },
   {
@@ -256,10 +256,10 @@
    "id": "past-perfect-continuous",
    "title": "Thì quá khứ hoàn thành tiếp diễn",
    "level": "B2",
-   "score": 89.1,
+   "score": 99.1,
    "crit": {
     "a": 1,
-    "b": 0,
+    "b": 1,
     "c": 1,
     "d": 1,
     "e": 1,
@@ -272,7 +272,6 @@
     "l": 0.97
    },
    "fix": [
-    "lặp lại: cấu trúc chỉ quay lại ở 0 bài khác (cần ≥ 3)",
     "thời lượng ≈ 16′ (khung 6–15′)"
    ]
   },
@@ -378,9 +377,9 @@
    "id": "tenses-ielts",
    "title": "Chọn thì trong IELTS Writing Task 1 & Speaking",
    "level": "B2",
-   "score": 98.9,
+   "score": 99,
    "crit": {
-    "a": 0.98,
+    "a": 1,
     "b": 1,
     "c": 1,
     "d": 1,
@@ -391,10 +390,10 @@
     "i": 1,
     "j": 1,
     "k": 1,
-    "l": 0.85
+    "l": 0.82
    },
    "fix": [
-    "thời lượng ≈ 17′ (khung 6–15′)"
+    "thời lượng ≈ 18′ (khung 6–15′)"
    ]
   },
   {
@@ -426,7 +425,7 @@
    "id": "modals-obligation-advice",
    "title": "Động từ khuyết thiếu: bắt buộc & lời khuyên",
    "level": "B1",
-   "score": 98.7,
+   "score": 98.6,
    "crit": {
     "a": 1,
     "b": 1,
@@ -439,10 +438,10 @@
     "i": 1,
     "j": 1,
     "k": 1,
-    "l": 0.87
+    "l": 0.83
    },
    "fix": [
-    "thời lượng ≈ 17′ (khung 6–15′)"
+    "thời lượng ≈ 18′ (khung 6–15′)"
    ]
   },
   {
@@ -450,30 +449,6 @@
    "id": "modals-deduction",
    "title": "Động từ khuyết thiếu: khả năng xảy ra & suy đoán",
    "level": "B2",
-   "score": 97.8,
-   "crit": {
-    "a": 1,
-    "b": 1,
-    "c": 1,
-    "d": 1,
-    "e": 1,
-    "f": 1,
-    "g": 0.98,
-    "h": 1,
-    "i": 1,
-    "j": 1,
-    "k": 1,
-    "l": 0.5
-   },
-   "fix": [
-    "thời lượng ≈ 22′ (khung 6–15′)"
-   ]
-  },
-  {
-   "area": "grammar",
-   "id": "passive-voice",
-   "title": "Câu bị động",
-   "level": "B1",
    "score": 97.1,
    "crit": {
     "a": 1,
@@ -482,24 +457,23 @@
     "d": 1,
     "e": 1,
     "f": 1,
-    "g": 0.79,
+    "g": 0.96,
     "h": 1,
     "i": 1,
     "j": 1,
     "k": 1,
-    "l": 0.89
+    "l": 0.39
    },
    "fix": [
-    "phản hồi: 10/24 giải thích chưa cụ thể",
-    "thời lượng ≈ 17′ (khung 6–15′)"
+    "thời lượng ≈ 24′ (khung 6–15′)"
    ]
   },
   {
    "area": "grammar",
-   "id": "passive-reporting-causative",
-   "title": "Bị động tường thuật & thể sai khiến",
-   "level": "B2",
-   "score": 97,
+   "id": "passive-voice",
+   "title": "Câu bị động",
+   "level": "B1",
+   "score": 96,
    "crit": {
     "a": 1,
     "b": 1,
@@ -507,15 +481,40 @@
     "d": 1,
     "e": 1,
     "f": 1,
-    "g": 0.94,
+    "g": 0.78,
     "h": 1,
     "i": 1,
     "j": 1,
     "k": 1,
-    "l": 0.44
+    "l": 0.68
    },
    "fix": [
-    "thời lượng ≈ 23′ (khung 6–15′)"
+    "phản hồi: 13/29 giải thích chưa cụ thể",
+    "thời lượng ≈ 20′ (khung 6–15′)"
+   ]
+  },
+  {
+   "area": "grammar",
+   "id": "passive-reporting-causative",
+   "title": "Bị động tường thuật & thể sai khiến",
+   "level": "B2",
+   "score": 96.4,
+   "crit": {
+    "a": 1,
+    "b": 1,
+    "c": 1,
+    "d": 1,
+    "e": 1,
+    "f": 1,
+    "g": 0.91,
+    "h": 1,
+    "i": 1,
+    "j": 1,
+    "k": 1,
+    "l": 0.35
+   },
+   "fix": [
+    "thời lượng ≈ 25′ (khung 6–15′)"
    ]
   },
   {
@@ -547,7 +546,7 @@
    "id": "conditionals-2-3",
    "title": "Câu điều kiện loại 2 và loại 3",
    "level": "B1",
-   "score": 98.6,
+   "score": 97.5,
    "crit": {
     "a": 1,
     "b": 1,
@@ -555,15 +554,16 @@
     "d": 1,
     "e": 1,
     "f": 1,
-    "g": 0.92,
+    "g": 0.89,
     "h": 1,
     "i": 1,
     "j": 1,
     "k": 1,
-    "l": 0.89
+    "l": 0.7
    },
    "fix": [
-    "thời lượng ≈ 17′ (khung 6–15′)"
+    "phản hồi: 5/28 giải thích chưa cụ thể",
+    "thời lượng ≈ 19′ (khung 6–15′)"
    ]
   },
   {
@@ -571,7 +571,7 @@
    "id": "mixed-conditionals-wish",
    "title": "Điều kiện hỗn hợp, unless & wish",
    "level": "B2",
-   "score": 95.8,
+   "score": 95.6,
    "crit": {
     "a": 1,
     "b": 1,
@@ -579,16 +579,16 @@
     "d": 1,
     "e": 1,
     "f": 1,
-    "g": 0.83,
+    "g": 0.84,
     "h": 1,
     "i": 1,
     "j": 1,
     "k": 1,
-    "l": 0.46
+    "l": 0.36
    },
    "fix": [
-    "phản hồi: 11/33 giải thích chưa cụ thể",
-    "thời lượng ≈ 23′ (khung 6–15′)"
+    "phản hồi: 11/35 giải thích chưa cụ thể",
+    "thời lượng ≈ 25′ (khung 6–15′)"
    ]
   },
   {
@@ -596,7 +596,7 @@
    "id": "reported-speech",
    "title": "Câu tường thuật",
    "level": "B1",
-   "score": 98.3,
+   "score": 97.7,
    "crit": {
     "a": 1,
     "b": 1,
@@ -604,16 +604,16 @@
     "d": 1,
     "e": 1,
     "f": 1,
-    "g": 0.9,
+    "g": 0.89,
     "h": 1,
     "i": 1,
     "j": 1,
     "k": 1,
-    "l": 0.89
+    "l": 0.75
    },
    "fix": [
-    "phản hồi: 4/24 giải thích chưa cụ thể",
-    "thời lượng ≈ 17′ (khung 6–15′)"
+    "phản hồi: 5/27 giải thích chưa cụ thể",
+    "thời lượng ≈ 19′ (khung 6–15′)"
    ]
   },
   {
@@ -621,7 +621,7 @@
    "id": "gerund-infinitive",
    "title": "Danh động từ và động từ nguyên mẫu có to",
    "level": "B1",
-   "score": 98.3,
+   "score": 97.6,
    "crit": {
     "a": 1,
     "b": 1,
@@ -629,16 +629,15 @@
     "d": 1,
     "e": 1,
     "f": 1,
-    "g": 0.9,
+    "g": 0.91,
     "h": 1,
     "i": 1,
     "j": 1,
     "k": 1,
-    "l": 0.89
+    "l": 0.66
    },
    "fix": [
-    "phản hồi: 5/24 giải thích chưa cụ thể",
-    "thời lượng ≈ 17′ (khung 6–15′)"
+    "thời lượng ≈ 20′ (khung 6–15′)"
    ]
   },
   {
@@ -646,12 +645,12 @@
    "id": "articles",
    "title": "Mạo từ a/an/the và không mạo từ",
    "level": "A2",
-   "score": 97.5,
+   "score": 97.1,
    "crit": {
     "a": 1,
     "b": 1,
     "c": 1,
-    "d": 0.83,
+    "d": 0.84,
     "e": 1,
     "f": 1,
     "g": 0.96,
@@ -659,10 +658,10 @@
     "i": 1,
     "j": 1,
     "k": 1,
-    "l": 0.91
+    "l": 0.81
    },
    "fix": [
-    "thời lượng ≈ 16′ (khung 6–15′)"
+    "thời lượng ≈ 18′ (khung 6–15′)"
    ]
   },
   {
@@ -700,20 +699,20 @@
     "a": 1,
     "b": 1,
     "c": 1,
-    "d": 0.04,
+    "d": 0.06,
     "e": 1,
     "f": 1,
-    "g": 0.83,
+    "g": 0.85,
     "h": 1,
     "i": 0.5,
     "j": 1,
     "k": 1,
-    "l": 0.93
+    "l": 0.84
    },
    "fix": [
     "i+1: 10% từ vượt A2 > 1 bậc",
-    "phản hồi: 8/24 giải thích chưa cụ thể",
-    "thời lượng ≈ 16′ (khung 6–15′)"
+    "phản hồi: 8/26 giải thích chưa cụ thể",
+    "thời lượng ≈ 17′ (khung 6–15′)"
    ]
   },
   {
@@ -721,7 +720,32 @@
    "id": "comparatives-superlatives",
    "title": "So sánh hơn & so sánh nhất",
    "level": "B1",
-   "score": 97.8,
+   "score": 97,
+   "crit": {
+    "a": 1,
+    "b": 1,
+    "c": 1,
+    "d": 1,
+    "e": 1,
+    "f": 1,
+    "g": 0.86,
+    "h": 1,
+    "i": 1,
+    "j": 1,
+    "k": 1,
+    "l": 0.69
+   },
+   "fix": [
+    "phản hồi: 8/28 giải thích chưa cụ thể",
+    "thời lượng ≈ 20′ (khung 6–15′)"
+   ]
+  },
+  {
+   "area": "grammar",
+   "id": "prepositions",
+   "title": "Giới từ chỉ thời gian, nơi chốn & giới từ đi kèm",
+   "level": "B1",
+   "score": 96,
    "crit": {
     "a": 1,
     "b": 1,
@@ -731,39 +755,14 @@
     "f": 1,
     "g": 0.85,
     "h": 1,
-    "i": 1,
-    "j": 1,
-    "k": 1,
-    "l": 0.88
-   },
-   "fix": [
-    "phản hồi: 7/24 giải thích chưa cụ thể",
-    "thời lượng ≈ 17′ (khung 6–15′)"
-   ]
-  },
-  {
-   "area": "grammar",
-   "id": "prepositions",
-   "title": "Giới từ chỉ thời gian, nơi chốn & giới từ đi kèm",
-   "level": "B1",
-   "score": 96.8,
-   "crit": {
-    "a": 1,
-    "b": 1,
-    "c": 1,
-    "d": 1,
-    "e": 1,
-    "f": 1,
-    "g": 0.88,
-    "h": 1,
     "i": 0.78,
     "j": 1,
     "k": 1,
-    "l": 0.91
+    "l": 0.77
    },
    "fix": [
-    "phản hồi: 4/24 giải thích chưa cụ thể",
-    "thời lượng ≈ 16′ (khung 6–15′)"
+    "phản hồi: 5/27 giải thích chưa cụ thể",
+    "thời lượng ≈ 18′ (khung 6–15′)"
    ]
   },
   {
@@ -796,7 +795,7 @@
    "id": "relative-clauses",
    "title": "Mệnh đề quan hệ",
    "level": "B1",
-   "score": 98.3,
+   "score": 98,
    "crit": {
     "a": 1,
     "b": 1,
@@ -809,11 +808,10 @@
     "i": 1,
     "j": 1,
     "k": 1,
-    "l": 0.89
+    "l": 0.8
    },
    "fix": [
-    "phản hồi: 5/24 giải thích chưa cụ thể",
-    "thời lượng ≈ 17′ (khung 6–15′)"
+    "thời lượng ≈ 18′ (khung 6–15′)"
    ]
   },
   {
@@ -846,7 +844,7 @@
    "id": "adverbial-clauses",
    "title": "Mệnh đề trạng ngữ & từ nối",
    "level": "B1",
-   "score": 97.8,
+   "score": 97.6,
    "crit": {
     "a": 1,
     "b": 1,
@@ -854,16 +852,16 @@
     "d": 1,
     "e": 1,
     "f": 1,
-    "g": 0.85,
+    "g": 0.87,
     "h": 1,
     "i": 1,
     "j": 1,
     "k": 1,
-    "l": 0.89
+    "l": 0.8
    },
    "fix": [
-    "phản hồi: 6/24 giải thích chưa cụ thể",
-    "thời lượng ≈ 17′ (khung 6–15′)"
+    "phản hồi: 6/26 giải thích chưa cụ thể",
+    "thời lượng ≈ 18′ (khung 6–15′)"
    ]
   },
   {
@@ -896,7 +894,7 @@
    "id": "inversion-cleft",
    "title": "Đảo ngữ & câu chẻ để nhấn mạnh",
    "level": "C1",
-   "score": 95.8,
+   "score": 95.4,
    "crit": {
     "a": 1,
     "b": 1,
@@ -904,16 +902,16 @@
     "d": 1,
     "e": 1,
     "f": 1,
-    "g": 0.89,
+    "g": 0.88,
     "h": 1,
     "i": 1,
     "j": 1,
     "k": 1,
-    "l": 0.3
+    "l": 0.21
    },
    "fix": [
-    "phản hồi: 10/44 giải thích chưa cụ thể",
-    "thời lượng ≈ 25′ (khung 6–15′)"
+    "phản hồi: 11/46 giải thích chưa cụ thể",
+    "thời lượng ≈ 27′ (khung 6–15′)"
    ]
   },
   {
@@ -921,7 +919,7 @@
    "id": "parts-of-speech-patterns",
    "title": "Từ loại & 5 mẫu câu cơ bản",
    "level": "A2",
-   "score": 86.4,
+   "score": 86.2,
    "crit": {
     "a": 1,
     "b": 1,
@@ -929,17 +927,17 @@
     "d": 0,
     "e": 1,
     "f": 1,
-    "g": 0.83,
+    "g": 0.85,
     "h": 1,
     "i": 0.82,
     "j": 1,
     "k": 1,
-    "l": 0.87
+    "l": 0.77
    },
    "fix": [
     "i+1: 10% từ vượt A2 > 1 bậc",
-    "phản hồi: 8/24 giải thích chưa cụ thể",
-    "thời lượng ≈ 17′ (khung 6–15′)"
+    "phản hồi: 8/26 giải thích chưa cụ thể",
+    "thời lượng ≈ 18′ (khung 6–15′)"
    ]
   },
   {
@@ -947,7 +945,7 @@
    "id": "word-formation",
    "title": "Cấu tạo từ: hậu tố & tiền tố",
    "level": "B1",
-   "score": 94.2,
+   "score": 93.1,
    "crit": {
     "a": 1,
     "b": 1,
@@ -955,16 +953,16 @@
     "d": 1,
     "e": 1,
     "f": 1,
-    "g": 0.79,
+    "g": 0.83,
     "h": 1,
     "i": 0.55,
     "j": 1,
     "k": 1,
-    "l": 0.85
+    "l": 0.48
    },
    "fix": [
-    "phản hồi: 9/24 giải thích chưa cụ thể",
-    "thời lượng ≈ 17′ (khung 6–15′)"
+    "phản hồi: 10/32 giải thích chưa cụ thể",
+    "thời lượng ≈ 23′ (khung 6–15′)"
    ]
   },
   {
@@ -997,7 +995,7 @@
    "id": "determiners",
    "title": "Từ hạn định: this/that, some/any, each/every, both/either, other",
    "level": "B1",
-   "score": 96.1,
+   "score": 96,
    "crit": {
     "a": 1,
     "b": 1,
@@ -1005,16 +1003,16 @@
     "d": 1,
     "e": 1,
     "f": 1,
-    "g": 0.81,
+    "g": 0.83,
     "h": 1,
     "i": 0.82,
     "j": 1,
     "k": 1,
-    "l": 0.85
+    "l": 0.78
    },
    "fix": [
-    "phản hồi: 8/24 giải thích chưa cụ thể",
-    "thời lượng ≈ 17′ (khung 6–15′)"
+    "phản hồi: 8/26 giải thích chưa cụ thể",
+    "thời lượng ≈ 18′ (khung 6–15′)"
    ]
   },
   {
@@ -1073,10 +1071,10 @@
    "id": "question-tags-short-answers",
    "title": "Câu hỏi đuôi & câu trả lời ngắn",
    "level": "B1",
-   "score": 88.5,
+   "score": 98.5,
    "crit": {
     "a": 1,
-    "b": 0,
+    "b": 1,
     "c": 1,
     "d": 1,
     "e": 1,
@@ -1089,7 +1087,6 @@
     "l": 0.88
    },
    "fix": [
-    "lặp lại: cấu trúc chỉ quay lại ở 0 bài khác (cần ≥ 3)",
     "thời lượng ≈ 17′ (khung 6–15′)"
    ]
   },
@@ -1148,56 +1145,6 @@
    "id": "ing-ed-adjectives-prepositions",
    "title": "Tính từ -ing / -ed & tính từ + giới từ",
    "level": "B1",
-   "score": 97.2,
-   "crit": {
-    "a": 1,
-    "b": 1,
-    "c": 1,
-    "d": 1,
-    "e": 1,
-    "f": 1,
-    "g": 0.85,
-    "h": 1,
-    "i": 0.89,
-    "j": 1,
-    "k": 1,
-    "l": 0.89
-   },
-   "fix": [
-    "phản hồi: 5/24 giải thích chưa cụ thể",
-    "thời lượng ≈ 17′ (khung 6–15′)"
-   ]
-  },
-  {
-   "area": "grammar",
-   "id": "so-such-too-enough",
-   "title": "So, such, too, enough & so…that / such…that",
-   "level": "B1",
-   "score": 98.2,
-   "crit": {
-    "a": 1,
-    "b": 1,
-    "c": 1,
-    "d": 1,
-    "e": 1,
-    "f": 1,
-    "g": 0.9,
-    "h": 1,
-    "i": 1,
-    "j": 1,
-    "k": 1,
-    "l": 0.87
-   },
-   "fix": [
-    "phản hồi: 4/24 giải thích chưa cụ thể",
-    "thời lượng ≈ 17′ (khung 6–15′)"
-   ]
-  },
-  {
-   "area": "grammar",
-   "id": "adverbs-position",
-   "title": "Trạng từ tần suất, mức độ, trạng từ câu & vị trí",
-   "level": "B2",
    "score": 96.5,
    "crit": {
     "a": 1,
@@ -1206,16 +1153,66 @@
     "d": 1,
     "e": 1,
     "f": 1,
-    "g": 0.75,
+    "g": 0.83,
+    "h": 1,
+    "i": 0.89,
+    "j": 1,
+    "k": 1,
+    "l": 0.8
+   },
+   "fix": [
+    "phản hồi: 7/26 giải thích chưa cụ thể",
+    "thời lượng ≈ 18′ (khung 6–15′)"
+   ]
+  },
+  {
+   "area": "grammar",
+   "id": "so-such-too-enough",
+   "title": "So, such, too, enough & so…that / such…that",
+   "level": "B1",
+   "score": 97.5,
+   "crit": {
+    "a": 1,
+    "b": 1,
+    "c": 1,
+    "d": 1,
+    "e": 1,
+    "f": 1,
+    "g": 0.87,
     "h": 1,
     "i": 1,
     "j": 1,
     "k": 1,
-    "l": 0.87
+    "l": 0.78
    },
    "fix": [
-    "phản hồi: 12/24 giải thích chưa cụ thể",
-    "thời lượng ≈ 17′ (khung 6–15′)"
+    "phản hồi: 6/26 giải thích chưa cụ thể",
+    "thời lượng ≈ 18′ (khung 6–15′)"
+   ]
+  },
+  {
+   "area": "grammar",
+   "id": "adverbs-position",
+   "title": "Trạng từ tần suất, mức độ, trạng từ câu & vị trí",
+   "level": "B2",
+   "score": 96.4,
+   "crit": {
+    "a": 1,
+    "b": 1,
+    "c": 1,
+    "d": 1,
+    "e": 1,
+    "f": 1,
+    "g": 0.76,
+    "h": 1,
+    "i": 1,
+    "j": 1,
+    "k": 1,
+    "l": 0.82
+   },
+   "fix": [
+    "phản hồi: 12/25 giải thích chưa cụ thể",
+    "thời lượng ≈ 18′ (khung 6–15′)"
    ]
   },
   {
@@ -1665,16 +1662,16 @@
     "d": 1,
     "e": 1,
     "f": 1,
-    "g": 0.75,
+    "g": 0.78,
     "h": 1,
     "i": 1,
     "j": 1,
     "k": 1,
-    "l": 0.84
+    "l": 0.77
    },
    "fix": [
-    "phản hồi: 10/24 giải thích chưa cụ thể",
-    "thời lượng ≈ 17′ (khung 6–15′)"
+    "phản hồi: 10/27 giải thích chưa cụ thể",
+    "thời lượng ≈ 18′ (khung 6–15′)"
    ]
   },
   {
@@ -1682,7 +1679,7 @@
    "id": "dependent-prepositions",
    "title": "Giới từ đi kèm động từ, tính từ, danh từ",
    "level": "B2",
-   "score": 96.8,
+   "score": 96.2,
    "crit": {
     "a": 1,
     "b": 1,
@@ -1690,15 +1687,15 @@
     "d": 1,
     "e": 1,
     "f": 1,
-    "g": 0.92,
+    "g": 0.93,
     "h": 1,
     "i": 1,
     "j": 1,
     "k": 1,
-    "l": 0.43
+    "l": 0.25
    },
    "fix": [
-    "thời lượng ≈ 24′ (khung 6–15′)"
+    "thời lượng ≈ 26′ (khung 6–15′)"
    ]
   },
   {
@@ -1706,7 +1703,7 @@
    "id": "reference-substitution",
    "title": "Quy chiếu & thay thế để liên kết",
    "level": "B2",
-   "score": 97.6,
+   "score": 97.3,
    "crit": {
     "a": 1,
     "b": 1,
@@ -1714,16 +1711,16 @@
     "d": 1,
     "e": 1,
     "f": 1,
-    "g": 0.85,
+    "g": 0.87,
     "h": 1,
     "i": 1,
     "j": 1,
     "k": 1,
-    "l": 0.83
+    "l": 0.74
    },
    "fix": [
-    "phản hồi: 5/24 giải thích chưa cụ thể",
-    "thời lượng ≈ 18′ (khung 6–15′)"
+    "phản hồi: 5/26 giải thích chưa cụ thể",
+    "thời lượng ≈ 19′ (khung 6–15′)"
    ]
   },
   {
@@ -1771,7 +1768,7 @@
     "l": 0
    },
    "fix": [
-    "thời lượng ≈ 32′ (khung 6–15′)"
+    "thời lượng ≈ 34′ (khung 6–15′)"
    ]
   },
   {
@@ -2167,7 +2164,7 @@
    "id": "quantity-advanced",
    "title": "Diễn tả số lượng nâng cao",
    "level": "B2",
-   "score": 94.1,
+   "score": 93.9,
    "crit": {
     "a": 1,
     "b": 0.67,
@@ -2175,17 +2172,17 @@
     "d": 1,
     "e": 1,
     "f": 1,
-    "g": 0.83,
+    "g": 0.85,
     "h": 1,
     "i": 1,
     "j": 1,
     "k": 1,
-    "l": 0.86
+    "l": 0.75
    },
    "fix": [
     "lặp lại: cấu trúc chỉ quay lại ở 2 bài khác (cần ≥ 3)",
-    "phản hồi: 7/24 giải thích chưa cụ thể",
-    "thời lượng ≈ 17′ (khung 6–15′)"
+    "phản hồi: 7/27 giải thích chưa cụ thể",
+    "thời lượng ≈ 19′ (khung 6–15′)"
    ]
   },
   {
@@ -2290,7 +2287,7 @@
    "id": "conjunctions",
    "title": "Liên từ",
    "level": "B1",
-   "score": 98.9,
+   "score": 98.8,
    "crit": {
     "a": 1,
     "b": 1,
@@ -2303,10 +2300,10 @@
     "i": 1,
     "j": 1,
     "k": 1,
-    "l": 0.86
+    "l": 0.81
    },
    "fix": [
-    "thời lượng ≈ 17′ (khung 6–15′)"
+    "thời lượng ≈ 18′ (khung 6–15′)"
    ]
   },
   {
@@ -2362,9 +2359,9 @@
    "id": "noun-plurals",
    "title": "Số nhiều của danh từ",
    "level": "B1",
-   "score": 97.3,
+   "score": 97.4,
    "crit": {
-    "a": 0.95,
+    "a": 0.97,
     "b": 1,
     "c": 1,
     "d": 1,
@@ -2375,7 +2372,7 @@
     "i": 1,
     "j": 1,
     "k": 1,
-    "l": 0.68
+    "l": 0.64
    },
    "fix": [
     "thời lượng ≈ 20′ (khung 6–15′)"
@@ -2410,24 +2407,24 @@
    "id": "adjectives-special",
    "title": "Tính từ đặc biệt",
    "level": "B2",
-   "score": 97,
+   "score": 97.3,
    "crit": {
-    "a": 0.98,
+    "a": 0.99,
     "b": 1,
     "c": 1,
     "d": 1,
     "e": 1,
     "f": 1,
-    "g": 0.85,
+    "g": 0.86,
     "h": 1,
     "i": 1,
     "j": 1,
     "k": 1,
-    "l": 0.78
+    "l": 0.76
    },
    "fix": [
-    "phản hồi: 7/24 giải thích chưa cụ thể",
-    "thời lượng ≈ 18′ (khung 6–15′)"
+    "phản hồi: 7/25 giải thích chưa cụ thể",
+    "thời lượng ≈ 19′ (khung 6–15′)"
    ]
   },
   {
@@ -2435,24 +2432,24 @@
    "id": "comparison-special",
    "title": "So sánh đặc biệt",
    "level": "B2",
-   "score": 96.9,
+   "score": 97,
    "crit": {
-    "a": 0.98,
+    "a": 0.99,
     "b": 1,
     "c": 1,
     "d": 1,
     "e": 1,
     "f": 1,
-    "g": 0.83,
+    "g": 0.84,
     "h": 1,
     "i": 1,
     "j": 1,
     "k": 1,
-    "l": 0.8
+    "l": 0.76
    },
    "fix": [
-    "phản hồi: 7/24 giải thích chưa cụ thể",
-    "thời lượng ≈ 18′ (khung 6–15′)"
+    "phản hồi: 7/25 giải thích chưa cụ thể",
+    "thời lượng ≈ 19′ (khung 6–15′)"
    ]
   },
   {
@@ -2484,7 +2481,7 @@
    "id": "purpose-result",
    "title": "Cụm từ & mệnh đề chỉ mục đích và kết quả",
    "level": "B2",
-   "score": 98.1,
+   "score": 98,
    "crit": {
     "a": 1,
     "b": 1,
@@ -2497,10 +2494,10 @@
     "i": 1,
     "j": 1,
     "k": 1,
-    "l": 0.79
+    "l": 0.74
    },
    "fix": [
-    "thời lượng ≈ 18′ (khung 6–15′)"
+    "thời lượng ≈ 19′ (khung 6–15′)"
    ]
   },
   {
@@ -2508,9 +2505,9 @@
    "id": "reason-contrast",
    "title": "Cụm từ & mệnh đề chỉ nguyên nhân và tương phản",
    "level": "B2",
-   "score": 98.3,
+   "score": 98.5,
    "crit": {
-    "a": 0.98,
+    "a": 1,
     "b": 1,
     "c": 1,
     "d": 1,
@@ -2521,10 +2518,10 @@
     "i": 1,
     "j": 1,
     "k": 1,
-    "l": 0.77
+    "l": 0.73
    },
    "fix": [
-    "thời lượng ≈ 18′ (khung 6–15′)"
+    "thời lượng ≈ 19′ (khung 6–15′)"
    ]
   },
   {
@@ -2556,25 +2553,262 @@
    "id": "idioms-style",
    "title": "Thành ngữ & văn phong",
    "level": "B2",
-   "score": 83.9,
+   "score": 94.2,
    "crit": {
-    "a": 0.82,
-    "b": 0,
+    "a": 0.85,
+    "b": 1,
     "c": 0.79,
     "d": 1,
     "e": 1,
     "f": 1,
-    "g": 0.93,
+    "g": 0.94,
     "h": 1,
     "i": 1,
     "j": 1,
     "k": 1,
-    "l": 0.73
+    "l": 0.68
    },
    "fix": [
-    "lặp lại: cấu trúc chỉ quay lại ở 0 bài khác (cần ≥ 3)",
-    "thời lượng ≈ 19′ (khung 6–15′)"
+    "thời lượng ≈ 20′ (khung 6–15′)"
    ]
+  },
+  {
+   "area": "grammar",
+   "id": "passive-advanced-c1",
+   "title": "Bị động nâng cao: get, hai tân ngữ, to have been V3",
+   "level": "C1",
+   "score": 99.5,
+   "crit": {
+    "a": 1,
+    "b": 1,
+    "c": 1,
+    "d": 1,
+    "e": 1,
+    "f": 1,
+    "g": 1,
+    "h": 1,
+    "i": 1,
+    "j": 1,
+    "k": 1,
+    "l": 0.88
+   },
+   "fix": [
+    "thời lượng ≈ 17′ (khung 6–15′)"
+   ]
+  },
+  {
+   "area": "grammar",
+   "id": "reporting-stance-c1",
+   "title": "Động từ tường thuật thể hiện quan điểm",
+   "level": "C1",
+   "score": 99.6,
+   "crit": {
+    "a": 1,
+    "b": 1,
+    "c": 1,
+    "d": 1,
+    "e": 1,
+    "f": 1,
+    "g": 1,
+    "h": 1,
+    "i": 1,
+    "j": 1,
+    "k": 1,
+    "l": 0.89
+   },
+   "fix": [
+    "thời lượng ≈ 17′ (khung 6–15′)"
+   ]
+  },
+  {
+   "area": "grammar",
+   "id": "relative-quantifiers-c1",
+   "title": "Mệnh đề quan hệ với lượng từ và which chỉ cả mệnh đề",
+   "level": "C1",
+   "score": 99.7,
+   "crit": {
+    "a": 1,
+    "b": 1,
+    "c": 1,
+    "d": 1,
+    "e": 1,
+    "f": 1,
+    "g": 1,
+    "h": 1,
+    "i": 1,
+    "j": 1,
+    "k": 1,
+    "l": 0.93
+   },
+   "fix": [
+    "thời lượng ≈ 16′ (khung 6–15′)"
+   ]
+  },
+  {
+   "area": "grammar",
+   "id": "concessive-advanced-c1",
+   "title": "Nhượng bộ nâng cao: much as, adj + as, however + adj",
+   "level": "C1",
+   "score": 99.8,
+   "crit": {
+    "a": 1,
+    "b": 1,
+    "c": 1,
+    "d": 1,
+    "e": 1,
+    "f": 1,
+    "g": 1,
+    "h": 1,
+    "i": 1,
+    "j": 1,
+    "k": 1,
+    "l": 0.95
+   },
+   "fix": [
+    "thời lượng ≈ 16′ (khung 6–15′)"
+   ]
+  },
+  {
+   "area": "grammar",
+   "id": "modal-nuance-c1",
+   "title": "Tình thái tinh tế: be bound to, stand to, would chê trách",
+   "level": "C1",
+   "score": 99.9,
+   "crit": {
+    "a": 1,
+    "b": 1,
+    "c": 1,
+    "d": 1,
+    "e": 1,
+    "f": 1,
+    "g": 1,
+    "h": 1,
+    "i": 1,
+    "j": 1,
+    "k": 1,
+    "l": 0.97
+   },
+   "fix": [
+    "thời lượng ≈ 16′ (khung 6–15′)"
+   ]
+  },
+  {
+   "area": "grammar",
+   "id": "abstract-articles-c1",
+   "title": "Mạo từ với danh từ trừu tượng và thể chế",
+   "level": "C1",
+   "score": 99.8,
+   "crit": {
+    "a": 1,
+    "b": 1,
+    "c": 1,
+    "d": 1,
+    "e": 1,
+    "f": 1,
+    "g": 1,
+    "h": 1,
+    "i": 1,
+    "j": 1,
+    "k": 1,
+    "l": 0.95
+   },
+   "fix": [
+    "thời lượng ≈ 16′ (khung 6–15′)"
+   ]
+  },
+  {
+   "area": "grammar",
+   "id": "verb-complementation-c1",
+   "title": "Bổ ngữ động từ nâng cao: it làm tân ngữ, tân ngữ + V",
+   "level": "C1",
+   "score": 99.8,
+   "crit": {
+    "a": 1,
+    "b": 1,
+    "c": 1,
+    "d": 1,
+    "e": 1,
+    "f": 1,
+    "g": 1,
+    "h": 1,
+    "i": 1,
+    "j": 1,
+    "k": 1,
+    "l": 0.95
+   },
+   "fix": [
+    "thời lượng ≈ 16′ (khung 6–15′)"
+   ]
+  },
+  {
+   "area": "grammar",
+   "id": "participle-absolute-c1",
+   "title": "Phân từ hoàn thành, bị động và cấu trúc tuyệt đối",
+   "level": "C1",
+   "score": 99.9,
+   "crit": {
+    "a": 1,
+    "b": 1,
+    "c": 1,
+    "d": 1,
+    "e": 1,
+    "f": 1,
+    "g": 1,
+    "h": 1,
+    "i": 1,
+    "j": 1,
+    "k": 1,
+    "l": 0.98
+   },
+   "fix": [
+    "thời lượng ≈ 15′ (khung 6–15′)"
+   ]
+  },
+  {
+   "area": "grammar",
+   "id": "formal-linkers-c1",
+   "title": "Liên từ trang trọng: nonetheless, hence, thereby, whereby",
+   "level": "C1",
+   "score": 99.9,
+   "crit": {
+    "a": 1,
+    "b": 1,
+    "c": 1,
+    "d": 1,
+    "e": 1,
+    "f": 1,
+    "g": 1,
+    "h": 1,
+    "i": 1,
+    "j": 1,
+    "k": 1,
+    "l": 0.97
+   },
+   "fix": [
+    "thời lượng ≈ 15′ (khung 6–15′)"
+   ]
+  },
+  {
+   "area": "grammar",
+   "id": "may-might-possibility",
+   "title": "May và might: nói điều có thể xảy ra",
+   "level": "A2",
+   "score": 100,
+   "crit": {
+    "a": 1,
+    "b": 1,
+    "c": 1,
+    "d": 1,
+    "e": 1,
+    "f": 1,
+    "g": 1,
+    "h": 1,
+    "i": 1,
+    "j": 1,
+    "k": 1,
+    "l": 1
+   },
+   "fix": []
   },
   {
    "area": "path",
@@ -2691,13 +2925,13 @@
    "id": "ngsl1",
    "title": "ngsl1",
    "level": "A1",
-   "score": 59.6,
+   "score": 74.4,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.89,
-    "e": 0,
+    "e": 0.56,
     "f": 0.81,
     "g": null,
     "h": null,
@@ -2716,13 +2950,13 @@
    "id": "ngsl2",
    "title": "ngsl2",
    "level": "A2",
-   "score": 61,
+   "score": 76.1,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.91,
-    "e": 0,
+    "e": 0.57,
     "f": 0.89,
     "g": null,
     "h": null,
@@ -2741,13 +2975,13 @@
    "id": "ngsl3",
    "title": "ngsl3",
    "level": "A2",
-   "score": 60.8,
+   "score": 75.8,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.94,
-    "e": 0,
+    "e": 0.57,
     "f": 0.89,
     "g": null,
     "h": null,
@@ -2766,14 +3000,14 @@
    "id": "ngsl4",
    "title": "ngsl4",
    "level": "A2",
-   "score": 61.3,
+   "score": 75.2,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.95,
-    "e": 0,
-    "f": 0.9,
+    "e": 0.53,
+    "f": 0.91,
     "g": null,
     "h": null,
     "i": 0.98,
@@ -2791,13 +3025,13 @@
    "id": "ngsl5",
    "title": "ngsl5",
    "level": "B1",
-   "score": 60.8,
+   "score": 74.9,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.96,
-    "e": 0,
+    "e": 0.53,
     "f": 0.9,
     "g": null,
     "h": null,
@@ -2816,14 +3050,14 @@
    "id": "ngsl6",
    "title": "ngsl6",
    "level": "B1",
-   "score": 61.3,
+   "score": 74.6,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.99,
-    "e": 0,
-    "f": 0.9,
+    "e": 0.5,
+    "f": 0.91,
     "g": null,
     "h": null,
     "i": 0.99,
@@ -2841,14 +3075,14 @@
    "id": "ngsl7",
    "title": "ngsl7",
    "level": "B1",
-   "score": 61.1,
+   "score": 73,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.98,
-    "e": 0,
-    "f": 0.92,
+    "e": 0.45,
+    "f": 0.93,
     "g": null,
     "h": null,
     "i": 0.98,
@@ -2866,13 +3100,13 @@
    "id": "ngsl8",
    "title": "ngsl8",
    "level": "B1",
-   "score": 61.1,
+   "score": 72.1,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.97,
-    "e": 0,
+    "e": 0.41,
     "f": 0.92,
     "g": null,
     "h": null,
@@ -2891,14 +3125,14 @@
    "id": "ngsl9",
    "title": "ngsl9",
    "level": "B2",
-   "score": 61.3,
+   "score": 72.3,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 1,
-    "e": 0,
-    "f": 0.92,
+    "e": 0.41,
+    "f": 0.93,
     "g": null,
     "h": null,
     "i": 0.96,
@@ -2916,13 +3150,13 @@
    "id": "ngsl10",
    "title": "ngsl10",
    "level": "B2",
-   "score": 61.2,
+   "score": 71,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.99,
-    "e": 0,
+    "e": 0.37,
     "f": 0.91,
     "g": null,
     "h": null,
@@ -2941,14 +3175,14 @@
    "id": "education",
    "title": "education",
    "level": "C1",
-   "score": 65.9,
+   "score": 67.9,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.99,
-    "e": 0.4,
-    "f": 0.66,
+    "e": 0.45,
+    "f": 0.69,
     "g": null,
     "h": null,
     "i": 0.98,
@@ -2957,7 +3191,7 @@
     "l": null
    },
    "fix": [
-    "mã hoá kép 66% (ảnh/audio từ/audio câu)",
+    "mã hoá kép 69% (ảnh/audio từ/audio câu)",
     "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 0%",
     "ví dụ: thiếu collocation/đồng nghĩa"
    ]
@@ -2967,13 +3201,13 @@
    "id": "environment",
    "title": "environment",
    "level": "B2",
-   "score": 71.9,
+   "score": 73.2,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.97,
-    "e": 0.55,
+    "e": 0.6,
     "f": 0.72,
     "g": null,
     "h": null,
@@ -2992,14 +3226,14 @@
    "id": "technology",
    "title": "technology",
    "level": "C1",
-   "score": 67.9,
+   "score": 69.4,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.99,
-    "e": 0.45,
-    "f": 0.68,
+    "e": 0.5,
+    "f": 0.7,
     "g": null,
     "h": null,
     "i": 0.98,
@@ -3008,7 +3242,7 @@
     "l": null
    },
    "fix": [
-    "mã hoá kép 68% (ảnh/audio từ/audio câu)",
+    "mã hoá kép 70% (ảnh/audio từ/audio câu)",
     "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 0%",
     "ví dụ: thiếu collocation/đồng nghĩa"
    ]
@@ -3018,14 +3252,14 @@
    "id": "health",
    "title": "health",
    "level": "C1",
-   "score": 65,
+   "score": 65.6,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.99,
-    "e": 0.34,
-    "f": 0.67,
+    "e": 0.35,
+    "f": 0.68,
     "g": null,
     "h": null,
     "i": 1,
@@ -3034,7 +3268,7 @@
     "l": null
    },
    "fix": [
-    "mã hoá kép 67% (ảnh/audio từ/audio câu)",
+    "mã hoá kép 68% (ảnh/audio từ/audio câu)",
     "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 0%",
     "ví dụ: thiếu collocation/đồng nghĩa"
    ]
@@ -3044,14 +3278,14 @@
    "id": "work",
    "title": "work",
    "level": "C1",
-   "score": 68.9,
+   "score": 71.6,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.97,
-    "e": 0.47,
-    "f": 0.68,
+    "e": 0.54,
+    "f": 0.72,
     "g": null,
     "h": null,
     "i": 1,
@@ -3060,7 +3294,6 @@
     "l": null
    },
    "fix": [
-    "mã hoá kép 68% (ảnh/audio từ/audio câu)",
     "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 9%",
     "ví dụ: thiếu collocation/đồng nghĩa"
    ]
@@ -3070,14 +3303,14 @@
    "id": "society",
    "title": "society",
    "level": "C1",
-   "score": 66.9,
+   "score": 68.7,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 1,
-    "e": 0.4,
-    "f": 0.69,
+    "e": 0.46,
+    "f": 0.7,
     "g": null,
     "h": null,
     "i": 0.99,
@@ -3086,7 +3319,7 @@
     "l": null
    },
    "fix": [
-    "mã hoá kép 69% (ảnh/audio từ/audio câu)",
+    "mã hoá kép 70% (ảnh/audio từ/audio câu)",
     "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 0%",
     "ví dụ: thiếu collocation/đồng nghĩa"
    ]
@@ -3096,14 +3329,14 @@
    "id": "crime",
    "title": "crime",
    "level": "C1",
-   "score": 69.7,
+   "score": 71.5,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 1,
-    "e": 0.53,
-    "f": 0.65,
+    "e": 0.58,
+    "f": 0.68,
     "g": null,
     "h": null,
     "i": 1,
@@ -3112,7 +3345,7 @@
     "l": null
    },
    "fix": [
-    "mã hoá kép 65% (ảnh/audio từ/audio câu)",
+    "mã hoá kép 68% (ảnh/audio từ/audio câu)",
     "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 0%",
     "ví dụ: thiếu collocation/đồng nghĩa"
    ]
@@ -3122,14 +3355,14 @@
    "id": "media",
    "title": "media",
    "level": "C1",
-   "score": 73.3,
+   "score": 75.1,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 1,
-    "e": 0.6,
-    "f": 0.73,
+    "e": 0.65,
+    "f": 0.76,
     "g": null,
     "h": null,
     "i": 1,
@@ -3147,14 +3380,14 @@
    "id": "urban",
    "title": "urban",
    "level": "C1",
-   "score": 80.4,
+   "score": 80.2,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 1,
-    "e": 0.79,
-    "f": 0.83,
+    "e": 0.8,
+    "f": 0.81,
     "g": null,
     "h": null,
     "i": 1,
@@ -3171,14 +3404,14 @@
    "id": "travel",
    "title": "travel",
    "level": "C1",
-   "score": 74.3,
+   "score": 75.9,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 1,
-    "e": 0.66,
-    "f": 0.73,
+    "e": 0.68,
+    "f": 0.77,
     "g": null,
     "h": null,
     "i": 0.97,
@@ -3220,13 +3453,13 @@
    "id": "task2",
    "title": "task2",
    "level": "C1",
-   "score": 86.8,
+   "score": 88.9,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 1,
-    "e": 0.92,
+    "e": 1,
     "f": 0.98,
     "g": null,
     "h": null,
@@ -3244,14 +3477,14 @@
    "id": "culture",
    "title": "culture",
    "level": "C1",
-   "score": 69.2,
+   "score": 70.3,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.99,
-    "e": 0.48,
-    "f": 0.7,
+    "e": 0.51,
+    "f": 0.71,
     "g": null,
     "h": null,
     "i": 1,
@@ -3260,7 +3493,6 @@
     "l": null
    },
    "fix": [
-    "mã hoá kép 70% (ảnh/audio từ/audio câu)",
     "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 0%",
     "ví dụ: thiếu collocation/đồng nghĩa"
    ]
@@ -3270,14 +3502,14 @@
    "id": "sport",
    "title": "sport",
    "level": "B2",
-   "score": 74.2,
+   "score": 76.8,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.98,
-    "e": 0.63,
-    "f": 0.76,
+    "e": 0.72,
+    "f": 0.78,
     "g": null,
     "h": null,
     "i": 1,
@@ -3286,8 +3518,7 @@
     "l": null
    },
    "fix": [
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 0%",
-    "ví dụ: thiếu collocation/đồng nghĩa"
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 0%"
    ]
   },
   {
@@ -3295,14 +3526,14 @@
    "id": "science",
    "title": "science",
    "level": "C2",
-   "score": 63.9,
+   "score": 65,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 1,
-    "e": 0.3,
-    "f": 0.67,
+    "e": 0.33,
+    "f": 0.68,
     "g": null,
     "h": null,
     "i": 1,
@@ -3311,7 +3542,7 @@
     "l": null
    },
    "fix": [
-    "mã hoá kép 67% (ảnh/audio từ/audio câu)",
+    "mã hoá kép 68% (ảnh/audio từ/audio câu)",
     "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 0%",
     "ví dụ: thiếu collocation/đồng nghĩa"
    ]
@@ -3321,14 +3552,14 @@
    "id": "government",
    "title": "government",
    "level": "C1",
-   "score": 68.9,
+   "score": 69.6,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 1,
-    "e": 0.45,
-    "f": 0.71,
+    "e": 0.47,
+    "f": 0.72,
     "g": null,
     "h": null,
     "i": 1,
@@ -3346,14 +3577,14 @@
    "id": "economy",
    "title": "economy",
    "level": "C1",
-   "score": 71.9,
+   "score": 73.2,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 1,
-    "e": 0.51,
-    "f": 0.74,
+    "e": 0.55,
+    "f": 0.75,
     "g": null,
     "h": null,
     "i": 1,
@@ -3395,14 +3626,14 @@
    "id": "wildlife",
    "title": "wildlife",
    "level": "B2",
-   "score": 70.1,
+   "score": 71.2,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.99,
-    "e": 0.51,
-    "f": 0.7,
+    "e": 0.55,
+    "f": 0.71,
     "g": null,
     "h": null,
     "i": 1,
@@ -3420,13 +3651,13 @@
    "id": "architecture",
    "title": "architecture",
    "level": "C1",
-   "score": 77.2,
+   "score": 77.6,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 1,
-    "e": 0.67,
+    "e": 0.69,
     "f": 0.78,
     "g": null,
     "h": null,
@@ -3445,13 +3676,13 @@
    "id": "consumerism",
    "title": "consumerism",
    "level": "B2",
-   "score": 95.4,
+   "score": 96.5,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 1,
-    "e": 0.9,
+    "e": 0.94,
     "f": 0.93,
     "g": null,
     "h": null,
@@ -3467,14 +3698,14 @@
    "id": "space",
    "title": "space",
    "level": "C1",
-   "score": 83.7,
+   "score": 84.4,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 1,
-    "e": 0.79,
-    "f": 0.88,
+    "e": 0.81,
+    "f": 0.9,
     "g": null,
     "h": null,
     "i": 1,
@@ -3491,14 +3722,14 @@
    "id": "language",
    "title": "language",
    "level": "C1",
-   "score": 70.6,
+   "score": 71.9,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.99,
-    "e": 0.51,
-    "f": 0.66,
+    "e": 0.55,
+    "f": 0.67,
     "g": null,
     "h": null,
     "i": 1,
@@ -3507,7 +3738,7 @@
     "l": null
    },
    "fix": [
-    "mã hoá kép 66% (ảnh/audio từ/audio câu)",
+    "mã hoá kép 67% (ảnh/audio từ/audio câu)",
     "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 15%",
     "ví dụ: thiếu collocation/đồng nghĩa"
    ]
@@ -3517,14 +3748,14 @@
    "id": "food",
    "title": "food",
    "level": "B2",
-   "score": 74.4,
+   "score": 75.9,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 1,
-    "e": 0.62,
-    "f": 0.73,
+    "e": 0.67,
+    "f": 0.74,
     "g": null,
     "h": null,
     "i": 0.99,
@@ -3615,13 +3846,13 @@
    "id": "linking",
    "title": "linking",
    "level": "B2",
-   "score": 69.5,
+   "score": 72.1,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.89,
-    "e": 0.63,
+    "e": 0.73,
     "f": 0.65,
     "g": null,
     "h": null,
@@ -3632,8 +3863,7 @@
    },
    "fix": [
     "mã hoá kép 65% (ảnh/audio từ/audio câu)",
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 0%",
-    "ví dụ: thiếu collocation/đồng nghĩa"
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 0%"
    ]
   },
   {
@@ -3713,14 +3943,14 @@
    "id": "ex-ielts-read",
    "title": "ex-ielts-read",
    "level": "C1",
-   "score": 86.8,
+   "score": 87.2,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 1,
     "e": 1,
-    "f": 0.88,
+    "f": 0.9,
     "g": null,
     "h": null,
     "i": 0.99,
@@ -3786,14 +4016,14 @@
    "id": "ex-toefl",
    "title": "ex-toefl",
    "level": "C1",
-   "score": 87.6,
+   "score": 87.7,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.99,
     "e": 1,
-    "f": 0.92,
+    "f": 0.93,
     "g": null,
     "h": null,
     "i": 1,
@@ -3861,14 +4091,14 @@
    "id": "ex-toefl-campus",
    "title": "ex-toefl-campus",
    "level": "B2",
-   "score": 85.9,
+   "score": 86.4,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.96,
     "e": 1,
-    "f": 0.85,
+    "f": 0.87,
     "g": null,
     "h": null,
     "i": 0.99,
@@ -3909,7 +4139,7 @@
    "id": "ex-toeic-office",
    "title": "ex-toeic-office",
    "level": "B2",
-   "score": 88.4,
+   "score": 88.5,
    "crit": {
     "a": null,
     "b": null,
@@ -3933,14 +4163,14 @@
    "id": "ex-toeic-travel",
    "title": "ex-toeic-travel",
    "level": "B2",
-   "score": 87.5,
+   "score": 87.7,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.94,
     "e": 1,
-    "f": 0.93,
+    "f": 0.94,
     "g": null,
     "h": null,
     "i": 1,
@@ -3957,14 +4187,14 @@
    "id": "ex-ielts-gt-life",
    "title": "ex-ielts-gt-life",
    "level": "B2",
-   "score": 85.6,
+   "score": 85.9,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.96,
     "e": 1,
-    "f": 0.87,
+    "f": 0.88,
     "g": null,
     "h": null,
     "i": 1,
@@ -4005,14 +4235,88 @@
    "id": "ex-c2",
    "title": "ex-c2",
    "level": "C2",
-   "score": 88.6,
+   "score": 89,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 1,
     "e": 1,
-    "f": 0.96,
+    "f": 0.98,
+    "g": null,
+    "h": null,
+    "i": 1,
+    "j": null,
+    "k": 0,
+    "l": null
+   },
+   "fix": [
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 0%"
+   ]
+  },
+  {
+   "area": "vocab",
+   "id": "ex-cam-b2-phrasal",
+   "title": "ex-cam-b2-phrasal",
+   "level": "B2",
+   "score": 84.6,
+   "crit": {
+    "a": null,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": 1,
+    "f": 0.58,
+    "g": null,
+    "h": null,
+    "i": 0.69,
+    "j": null,
+    "k": null,
+    "l": null
+   },
+   "fix": [
+    "ngữ cảnh: 5/16 từ chưa có câu gốc ≥ 5 từ chứa từ",
+    "mã hoá kép 58% (ảnh/audio từ/audio câu)"
+   ]
+  },
+  {
+   "area": "vocab",
+   "id": "ex-cam-b2-collocations",
+   "title": "ex-cam-b2-collocations",
+   "level": "B2",
+   "score": 87.3,
+   "crit": {
+    "a": null,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": 1,
+    "f": 0.6,
+    "g": null,
+    "h": null,
+    "i": 0.81,
+    "j": null,
+    "k": null,
+    "l": null
+   },
+   "fix": [
+    "ngữ cảnh: 3/16 từ chưa có câu gốc ≥ 5 từ chứa từ",
+    "mã hoá kép 60% (ảnh/audio từ/audio câu)"
+   ]
+  },
+  {
+   "area": "vocab",
+   "id": "ex-cam-c1-advanced",
+   "title": "ex-cam-c1-advanced",
+   "level": "C1",
+   "score": 89.1,
+   "crit": {
+    "a": null,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": 1,
+    "f": 0.98,
     "g": null,
     "h": null,
     "i": 1,
@@ -4127,14 +4431,14 @@
    "id": "awl5",
    "title": "awl5",
    "level": "B2",
-   "score": 86.8,
+   "score": 87,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.92,
     "e": 1,
-    "f": 0.95,
+    "f": 0.96,
     "g": null,
     "h": null,
     "i": 1,
@@ -4151,14 +4455,14 @@
    "id": "awl6",
    "title": "awl6",
    "level": "B2",
-   "score": 86.1,
+   "score": 86.2,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.93,
     "e": 1,
-    "f": 0.92,
+    "f": 0.93,
     "g": null,
     "h": null,
     "i": 1,
@@ -4175,14 +4479,14 @@
    "id": "awl7",
    "title": "awl7",
    "level": "B2",
-   "score": 87.9,
+   "score": 88.2,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.98,
     "e": 1,
-    "f": 0.92,
+    "f": 0.93,
     "g": null,
     "h": null,
     "i": 1,
@@ -4199,14 +4503,14 @@
    "id": "awl8",
    "title": "awl8",
    "level": "B2",
-   "score": 87.1,
+   "score": 87.2,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.95,
     "e": 1,
-    "f": 0.95,
+    "f": 0.96,
     "g": null,
     "h": null,
     "i": 1,
@@ -4223,14 +4527,14 @@
    "id": "awl9",
    "title": "awl9",
    "level": "B2",
-   "score": 88.4,
+   "score": 88.5,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.97,
     "e": 1,
-    "f": 0.94,
+    "f": 0.95,
     "g": null,
     "h": null,
     "i": 1,
@@ -4271,14 +4575,14 @@
    "id": "nawl1",
    "title": "nawl1",
    "level": "C1",
-   "score": 62.2,
+   "score": 66.3,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.98,
-    "e": 0,
-    "f": 0.95,
+    "e": 0.16,
+    "f": 0.96,
     "g": null,
     "h": null,
     "i": 1,
@@ -4296,13 +4600,13 @@
    "id": "nawl2",
    "title": "nawl2",
    "level": "C1",
-   "score": 63.3,
+   "score": 67.2,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.99,
-    "e": 0,
+    "e": 0.15,
     "f": 0.97,
     "g": null,
     "h": null,
@@ -4321,14 +4625,14 @@
    "id": "nawl3",
    "title": "nawl3",
    "level": "C1",
-   "score": 62.3,
+   "score": 66.3,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.99,
-    "e": 0,
-    "f": 0.95,
+    "e": 0.14,
+    "f": 0.96,
     "g": null,
     "h": null,
     "i": 1,
@@ -4346,13 +4650,13 @@
    "id": "nawl4",
    "title": "nawl4",
    "level": "C1",
-   "score": 64.3,
+   "score": 65.7,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 1,
-    "e": 0,
+    "e": 0.05,
     "f": 0.96,
     "g": null,
     "h": null,
@@ -4371,13 +4675,13 @@
    "id": "nawl5",
    "title": "nawl5",
    "level": "C1",
-   "score": 61.7,
+   "score": 63.6,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.99,
-    "e": 0,
+    "e": 0.07,
     "f": 0.94,
     "g": null,
     "h": null,
@@ -4396,14 +4700,14 @@
    "id": "toeic1",
    "title": "toeic1",
    "level": "B1",
-   "score": 71.7,
+   "score": 73.8,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.88,
-    "e": 0.5,
-    "f": 0.92,
+    "e": 0.57,
+    "f": 0.93,
     "g": null,
     "h": null,
     "i": 1,
@@ -4421,13 +4725,13 @@
    "id": "toeic2",
    "title": "toeic2",
    "level": "B1",
-   "score": 73.1,
+   "score": 75.2,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.94,
-    "e": 0.5,
+    "e": 0.58,
     "f": 0.91,
     "g": null,
     "h": null,
@@ -4446,14 +4750,14 @@
    "id": "toeic3",
    "title": "toeic3",
    "level": "B2",
-   "score": 73.3,
+   "score": 74.7,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.95,
-    "e": 0.5,
-    "f": 0.89,
+    "e": 0.55,
+    "f": 0.9,
     "g": null,
     "h": null,
     "i": 1,
@@ -4471,13 +4775,13 @@
    "id": "toeic4",
    "title": "toeic4",
    "level": "B2",
-   "score": 75.1,
+   "score": 76.7,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.98,
-    "e": 0.5,
+    "e": 0.56,
     "f": 0.95,
     "g": null,
     "h": null,
@@ -4496,14 +4800,14 @@
    "id": "toeic5",
    "title": "toeic5",
    "level": "B2",
-   "score": 74.4,
+   "score": 76,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.96,
-    "e": 0.5,
-    "f": 0.93,
+    "e": 0.56,
+    "f": 0.94,
     "g": null,
     "h": null,
     "i": 1,
@@ -4521,14 +4825,14 @@
    "id": "toeic6",
    "title": "toeic6",
    "level": "B1",
-   "score": 72.8,
+   "score": 74.4,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.92,
-    "e": 0.5,
-    "f": 0.92,
+    "e": 0.56,
+    "f": 0.93,
     "g": null,
     "h": null,
     "i": 1,
@@ -4546,14 +4850,14 @@
    "id": "toeic7",
    "title": "toeic7",
    "level": "B2",
-   "score": 74.6,
+   "score": 76.8,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.98,
-    "e": 0.5,
-    "f": 0.92,
+    "e": 0.58,
+    "f": 0.93,
     "g": null,
     "h": null,
     "i": 1,
@@ -4571,14 +4875,14 @@
    "id": "toeic8",
    "title": "toeic8",
    "level": "B2",
-   "score": 73,
+   "score": 74.9,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.93,
-    "e": 0.5,
-    "f": 0.91,
+    "e": 0.57,
+    "f": 0.92,
     "g": null,
     "h": null,
     "i": 1,
@@ -4596,14 +4900,14 @@
    "id": "toeic9",
    "title": "toeic9",
    "level": "B2",
-   "score": 74.1,
+   "score": 76.1,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.98,
-    "e": 0.5,
-    "f": 0.92,
+    "e": 0.57,
+    "f": 0.93,
     "g": null,
     "h": null,
     "i": 1,
@@ -4621,13 +4925,13 @@
    "id": "toeic10",
    "title": "toeic10",
    "level": "B2",
-   "score": 73.7,
+   "score": 75.2,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.96,
-    "e": 0.5,
+    "e": 0.55,
     "f": 0.91,
     "g": null,
     "h": null,
@@ -4646,14 +4950,14 @@
    "id": "office-email",
    "title": "office-email",
    "level": "B1",
-   "score": 64.8,
+   "score": 65.5,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 1,
-    "e": 0.43,
-    "f": 0.54,
+    "e": 0.45,
+    "f": 0.55,
     "g": null,
     "h": null,
     "i": 1,
@@ -4662,7 +4966,7 @@
     "l": null
    },
    "fix": [
-    "mã hoá kép 54% (ảnh/audio từ/audio câu)",
+    "mã hoá kép 55% (ảnh/audio từ/audio câu)",
     "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 0%",
     "ví dụ: thiếu collocation/đồng nghĩa"
    ]
@@ -4672,13 +4976,13 @@
    "id": "office-meeting",
    "title": "office-meeting",
    "level": "B2",
-   "score": 62.2,
+   "score": 62.8,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 1,
-    "e": 0.32,
+    "e": 0.34,
     "f": 0.56,
     "g": null,
     "h": null,
@@ -4723,14 +5027,14 @@
    "id": "office-it",
    "title": "office-it",
    "level": "B1",
-   "score": 71.2,
+   "score": 73.1,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.92,
-    "e": 0.58,
-    "f": 0.76,
+    "e": 0.63,
+    "f": 0.77,
     "g": null,
     "h": null,
     "i": 1,
@@ -4748,14 +5052,14 @@
    "id": "office-hr",
    "title": "office-hr",
    "level": "B1",
-   "score": 93.1,
+   "score": 93.5,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.9,
     "e": 1,
-    "f": 0.83,
+    "f": 0.85,
     "g": null,
     "h": null,
     "i": 1,
@@ -4770,14 +5074,14 @@
    "id": "office-service",
    "title": "office-service",
    "level": "B1",
-   "score": 83.1,
+   "score": 83.5,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.9,
     "e": 1,
-    "f": 0.82,
+    "f": 0.84,
     "g": null,
     "h": null,
     "i": 1,
@@ -4794,14 +5098,14 @@
    "id": "us-housing",
    "title": "us-housing",
    "level": "B1",
-   "score": 77.2,
+   "score": 78.2,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.8,
-    "e": 0.89,
-    "f": 0.8,
+    "e": 0.91,
+    "f": 0.82,
     "g": null,
     "h": null,
     "i": 1,
@@ -4818,14 +5122,14 @@
    "id": "us-money",
    "title": "us-money",
    "level": "B1",
-   "score": 82.2,
+   "score": 83.2,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.85,
-    "e": 0.93,
-    "f": 0.8,
+    "e": 0.95,
+    "f": 0.82,
     "g": null,
     "h": null,
     "i": 1,
@@ -4842,14 +5146,14 @@
    "id": "us-health",
    "title": "us-health",
    "level": "B2",
-   "score": 92.5,
+   "score": 92.9,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.88,
     "e": 0.95,
-    "f": 0.9,
+    "f": 0.91,
     "g": null,
     "h": null,
     "i": 1,
@@ -4864,14 +5168,14 @@
    "id": "bsl1",
    "title": "bsl1",
    "level": "B2",
-   "score": 60.2,
+   "score": 69.2,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.97,
-    "e": 0,
-    "f": 0.9,
+    "e": 0.33,
+    "f": 0.91,
     "g": null,
     "h": null,
     "i": 1,
@@ -4889,14 +5193,14 @@
    "id": "bsl2",
    "title": "bsl2",
    "level": "B2",
-   "score": 60.6,
+   "score": 69.8,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.98,
-    "e": 0,
-    "f": 0.91,
+    "e": 0.34,
+    "f": 0.92,
     "g": null,
     "h": null,
     "i": 0.99,
@@ -4914,13 +5218,13 @@
    "id": "bsl3",
    "title": "bsl3",
    "level": "B2",
-   "score": 61.2,
+   "score": 70.4,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 1,
-    "e": 0,
+    "e": 0.35,
     "f": 0.91,
     "g": null,
     "h": null,
@@ -4939,13 +5243,13 @@
    "id": "bsl4",
    "title": "bsl4",
    "level": "B2",
-   "score": 61.9,
+   "score": 73.4,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.99,
-    "e": 0,
+    "e": 0.43,
     "f": 0.93,
     "g": null,
     "h": null,
@@ -4964,13 +5268,13 @@
    "id": "bsl5",
    "title": "bsl5",
    "level": "B2",
-   "score": 61.4,
+   "score": 72.7,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 1,
-    "e": 0,
+    "e": 0.43,
     "f": 0.92,
     "g": null,
     "h": null,
@@ -4989,14 +5293,14 @@
    "id": "bsl6",
    "title": "bsl6",
    "level": "B1",
-   "score": 59.9,
+   "score": 73.2,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.96,
-    "e": 0,
-    "f": 0.92,
+    "e": 0.49,
+    "f": 0.94,
     "g": null,
     "h": null,
     "i": 0.98,
@@ -5014,14 +5318,14 @@
    "id": "dom-it",
    "title": "dom-it",
    "level": "B2",
-   "score": 73.9,
+   "score": 74.4,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.97,
-    "e": 0.5,
-    "f": 0.87,
+    "e": 0.51,
+    "f": 0.88,
     "g": null,
     "h": null,
     "i": 1,
@@ -5039,14 +5343,14 @@
    "id": "dom-biz",
    "title": "dom-biz",
    "level": "B2",
-   "score": 73.5,
+   "score": 74.4,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.98,
-    "e": 0.5,
-    "f": 0.89,
+    "e": 0.52,
+    "f": 0.91,
     "g": null,
     "h": null,
     "i": 1,
@@ -5064,14 +5368,14 @@
    "id": "dom-med",
    "title": "dom-med",
    "level": "B2",
-   "score": 75,
+   "score": 76.1,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.98,
-    "e": 0.49,
-    "f": 0.95,
+    "e": 0.53,
+    "f": 0.96,
     "g": null,
     "h": null,
     "i": 1,
@@ -5089,13 +5393,13 @@
    "id": "dom-eng",
    "title": "dom-eng",
    "level": "B2",
-   "score": 75.5,
+   "score": 75.8,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.97,
-    "e": 0.5,
+    "e": 0.51,
     "f": 0.96,
     "g": null,
     "h": null,
@@ -5114,14 +5418,14 @@
    "id": "dom-law",
    "title": "dom-law",
    "level": "B2",
-   "score": 72.3,
+   "score": 74.3,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.97,
-    "e": 0.48,
-    "f": 0.87,
+    "e": 0.53,
+    "f": 0.9,
     "g": null,
     "h": null,
     "i": 1,
@@ -5139,14 +5443,14 @@
    "id": "dom-mkt",
    "title": "dom-mkt",
    "level": "B2",
-   "score": 73.5,
+   "score": 74.6,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.97,
-    "e": 0.5,
-    "f": 0.85,
+    "e": 0.53,
+    "f": 0.87,
     "g": null,
     "h": null,
     "i": 1,
@@ -5164,14 +5468,14 @@
    "id": "dom-env",
    "title": "dom-env",
    "level": "B2",
-   "score": 75.8,
+   "score": 76.1,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.95,
-    "e": 0.5,
-    "f": 0.96,
+    "e": 0.51,
+    "f": 0.97,
     "g": null,
     "h": null,
     "i": 1,
@@ -5189,14 +5493,14 @@
    "id": "dom-hosp",
    "title": "dom-hosp",
    "level": "B1",
-   "score": 72.5,
+   "score": 73.2,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.87,
-    "e": 0.5,
-    "f": 0.93,
+    "e": 0.51,
+    "f": 0.94,
     "g": null,
     "h": null,
     "i": 1,
@@ -5214,14 +5518,14 @@
    "id": "dom-edu",
    "title": "dom-edu",
    "level": "B2",
-   "score": 73,
+   "score": 73.6,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.95,
-    "e": 0.5,
-    "f": 0.91,
+    "e": 0.51,
+    "f": 0.93,
     "g": null,
     "h": null,
     "i": 1,
@@ -5239,14 +5543,14 @@
    "id": "dom-log",
    "title": "dom-log",
    "level": "B2",
-   "score": 74.3,
+   "score": 75,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.99,
-    "e": 0.5,
-    "f": 0.86,
+    "e": 0.51,
+    "f": 0.89,
     "g": null,
     "h": null,
     "i": 1,
@@ -5264,13 +5568,13 @@
    "id": "xw-religion-history",
    "title": "xw-religion-history",
    "level": "C1",
-   "score": 63.8,
+   "score": 64.6,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 1,
-    "e": 0.32,
+    "e": 0.35,
     "f": 0.63,
     "g": null,
     "h": null,
@@ -5290,14 +5594,14 @@
    "id": "xw-feelings",
    "title": "xw-feelings",
    "level": "B2",
-   "score": 67.7,
+   "score": 72.3,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 1,
-    "e": 0.41,
-    "f": 0.69,
+    "e": 0.58,
+    "f": 0.7,
     "g": null,
     "h": null,
     "i": 1,
@@ -5306,7 +5610,7 @@
     "l": null
    },
    "fix": [
-    "mã hoá kép 69% (ảnh/audio từ/audio câu)",
+    "mã hoá kép 70% (ảnh/audio từ/audio câu)",
     "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 3%",
     "ví dụ: thiếu collocation/đồng nghĩa"
    ]
@@ -5316,14 +5620,14 @@
    "id": "xw-objects",
    "title": "xw-objects",
    "level": "B2",
-   "score": 68.9,
+   "score": 71.2,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.98,
-    "e": 0.52,
-    "f": 0.67,
+    "e": 0.6,
+    "f": 0.68,
     "g": null,
     "h": null,
     "i": 0.97,
@@ -5332,7 +5636,7 @@
     "l": null
    },
    "fix": [
-    "mã hoá kép 67% (ảnh/audio từ/audio câu)",
+    "mã hoá kép 68% (ảnh/audio từ/audio câu)",
     "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 0%",
     "ví dụ: thiếu collocation/đồng nghĩa"
    ]
@@ -5342,95 +5646,17 @@
    "id": "xw-everyday",
    "title": "xw-everyday",
    "level": "B2",
-   "score": 64.5,
+   "score": 69,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.99,
-    "e": 0.36,
-    "f": 0.63,
-    "g": null,
-    "h": null,
-    "i": 1,
-    "j": null,
-    "k": 0,
-    "l": null
-   },
-   "fix": [
-    "mã hoá kép 63% (ảnh/audio từ/audio câu)",
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 0%",
-    "ví dụ: thiếu collocation/đồng nghĩa"
-   ]
-  },
-  {
-   "area": "vocab",
-   "id": "xw-qualities",
-   "title": "xw-qualities",
-   "level": "B2",
-   "score": 66.5,
-   "crit": {
-    "a": null,
-    "b": null,
-    "c": null,
-    "d": 0.99,
-    "e": 0.38,
-    "f": 0.67,
-    "g": null,
-    "h": null,
-    "i": 0.99,
-    "j": null,
-    "k": 0.06,
-    "l": null
-   },
-   "fix": [
-    "mã hoá kép 67% (ảnh/audio từ/audio câu)",
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 6%",
-    "ví dụ: thiếu collocation/đồng nghĩa"
-   ]
-  },
-  {
-   "area": "vocab",
-   "id": "xw-people",
-   "title": "xw-people",
-   "level": "B2",
-   "score": 64,
-   "crit": {
-    "a": null,
-    "b": null,
-    "c": null,
-    "d": 1,
-    "e": 0.36,
-    "f": 0.61,
-    "g": null,
-    "h": null,
-    "i": 0.98,
-    "j": null,
-    "k": 0,
-    "l": null
-   },
-   "fix": [
-    "mã hoá kép 61% (ảnh/audio từ/audio câu)",
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 0%",
-    "ví dụ: thiếu collocation/đồng nghĩa"
-   ]
-  },
-  {
-   "area": "vocab",
-   "id": "xw-body",
-   "title": "xw-body",
-   "level": "B2",
-   "score": 67.8,
-   "crit": {
-    "a": null,
-    "b": null,
-    "c": null,
-    "d": 0.98,
-    "e": 0.48,
+    "e": 0.51,
     "f": 0.65,
     "g": null,
     "h": null,
-    "i": 0.98,
+    "i": 1,
     "j": null,
     "k": 0,
     "l": null
@@ -5443,46 +5669,46 @@
   },
   {
    "area": "vocab",
-   "id": "xw-nature",
-   "title": "xw-nature",
+   "id": "xw-qualities",
+   "title": "xw-qualities",
    "level": "B2",
-   "score": 67.7,
+   "score": 70.1,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
-    "d": 1,
-    "e": 0.46,
-    "f": 0.64,
+    "d": 0.99,
+    "e": 0.51,
+    "f": 0.68,
     "g": null,
     "h": null,
-    "i": 1,
+    "i": 0.99,
     "j": null,
-    "k": 0,
+    "k": 0.06,
     "l": null
    },
    "fix": [
-    "mã hoá kép 64% (ảnh/audio từ/audio câu)",
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 0%",
+    "mã hoá kép 68% (ảnh/audio từ/audio câu)",
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 6%",
     "ví dụ: thiếu collocation/đồng nghĩa"
    ]
   },
   {
    "area": "vocab",
-   "id": "xw-actions",
-   "title": "xw-actions",
+   "id": "xw-people",
+   "title": "xw-people",
    "level": "B2",
-   "score": 64.5,
+   "score": 67.6,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
-    "d": 0.98,
-    "e": 0.39,
+    "d": 1,
+    "e": 0.48,
     "f": 0.63,
     "g": null,
     "h": null,
-    "i": 0.95,
+    "i": 0.98,
     "j": null,
     "k": 0,
     "l": null
@@ -5495,16 +5721,94 @@
   },
   {
    "area": "vocab",
-   "id": "xw-arts",
-   "title": "xw-arts",
-   "level": "C1",
+   "id": "xw-body",
+   "title": "xw-body",
+   "level": "B2",
    "score": 70.2,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
+    "d": 0.98,
+    "e": 0.57,
+    "f": 0.66,
+    "g": null,
+    "h": null,
+    "i": 0.98,
+    "j": null,
+    "k": 0,
+    "l": null
+   },
+   "fix": [
+    "mã hoá kép 66% (ảnh/audio từ/audio câu)",
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 0%",
+    "ví dụ: thiếu collocation/đồng nghĩa"
+   ]
+  },
+  {
+   "area": "vocab",
+   "id": "xw-nature",
+   "title": "xw-nature",
+   "level": "B2",
+   "score": 71.2,
+   "crit": {
+    "a": null,
+    "b": null,
+    "c": null,
     "d": 1,
-    "e": 0.53,
+    "e": 0.57,
+    "f": 0.67,
+    "g": null,
+    "h": null,
+    "i": 1,
+    "j": null,
+    "k": 0,
+    "l": null
+   },
+   "fix": [
+    "mã hoá kép 67% (ảnh/audio từ/audio câu)",
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 0%",
+    "ví dụ: thiếu collocation/đồng nghĩa"
+   ]
+  },
+  {
+   "area": "vocab",
+   "id": "xw-actions",
+   "title": "xw-actions",
+   "level": "B2",
+   "score": 69.7,
+   "crit": {
+    "a": null,
+    "b": null,
+    "c": null,
+    "d": 0.98,
+    "e": 0.58,
+    "f": 0.65,
+    "g": null,
+    "h": null,
+    "i": 0.95,
+    "j": null,
+    "k": 0,
+    "l": null
+   },
+   "fix": [
+    "mã hoá kép 65% (ảnh/audio từ/audio câu)",
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 0%",
+    "ví dụ: thiếu collocation/đồng nghĩa"
+   ]
+  },
+  {
+   "area": "vocab",
+   "id": "xw-arts",
+   "title": "xw-arts",
+   "level": "C1",
+   "score": 72.2,
+   "crit": {
+    "a": null,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": 0.6,
     "f": 0.68,
     "g": null,
     "h": null,
@@ -5524,14 +5828,14 @@
    "id": "xw-military",
    "title": "xw-military",
    "level": "C1",
-   "score": 63.4,
+   "score": 64.3,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 1,
-    "e": 0.36,
-    "f": 0.56,
+    "e": 0.38,
+    "f": 0.59,
     "g": null,
     "h": null,
     "i": 1,
@@ -5540,7 +5844,7 @@
     "l": null
    },
    "fix": [
-    "mã hoá kép 56% (ảnh/audio từ/audio câu)",
+    "mã hoá kép 59% (ảnh/audio từ/audio câu)",
     "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 0%",
     "ví dụ: thiếu collocation/đồng nghĩa"
    ]
@@ -5550,14 +5854,14 @@
    "id": "bộ lẻ (< 10 từ)",
    "title": "bộ lẻ (< 10 từ)",
    "level": "C1",
-   "score": 65.1,
+   "score": 70.2,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 1,
-    "e": 0.32,
-    "f": 0.62,
+    "e": 0.46,
+    "f": 0.69,
     "g": null,
     "h": null,
     "i": 0.96,
@@ -5566,7 +5870,7 @@
     "l": null
    },
    "fix": [
-    "mã hoá kép 62% (ảnh/audio từ/audio câu)",
+    "mã hoá kép 69% (ảnh/audio từ/audio câu)",
     "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 20%",
     "ví dụ: thiếu collocation/đồng nghĩa"
    ]
@@ -5576,13 +5880,13 @@
    "id": "xw-time-place",
    "title": "xw-time-place",
    "level": "B2",
-   "score": 68.6,
+   "score": 71.8,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.97,
-    "e": 0.55,
+    "e": 0.68,
     "f": 0.62,
     "g": null,
     "h": null,
@@ -9973,6 +10277,106 @@
    },
    "fix": [
     "truy hồi: 5 câu hỏi (cần ≥ 8)",
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:cam-night-market",
+   "title": "The Return of the Night Market",
+   "level": "B2",
+   "score": 75.8,
+   "crit": {
+    "a": 0.5,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "truy hồi: 4 câu hỏi (cần ≥ 8)",
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:cam-remote-teams",
+   "title": "Working Together from a Distance",
+   "level": "B2",
+   "score": 75.8,
+   "crit": {
+    "a": 0.5,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "truy hồi: 4 câu hỏi (cần ≥ 8)",
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:cam-quiet-cities",
+   "title": "Cities Learn to Be Quieter",
+   "level": "C1",
+   "score": 75.8,
+   "crit": {
+    "a": 0.5,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "truy hồi: 4 câu hỏi (cần ≥ 8)",
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:cam-museum-change",
+   "title": "Why Museums Are Changing",
+   "level": "B2",
+   "score": 75.8,
+   "crit": {
+    "a": 0.5,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "truy hồi: 4 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },

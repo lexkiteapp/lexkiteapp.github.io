@@ -72,6 +72,8 @@ globalThis.fetch = async (url, init = {}) => {
   if (u.hostname === 'api.github.com') return new Response('no', { status: 404 });
   const p = u.pathname.replace('/api/social/', ''); gcCalls.push({ m: init.method, p });
   if (GC.down) return J({ error: { code: 'db_budget_guard' } }, 503);
+  if (GC.err) return J({ error: { code: GC.err === 401 ? 'invalid_api_key' : 'internal_error' } }, GC.err); // mô phỏng GrabCast 500/401
+  if (GC.dead) throw new Error('ECONNRESET'); // mô phỏng GrabCast chết/chậm quá hạn (fetch ném lỗi → gcClient trả 504 timeout)
   if (p === 'accounts') return J({ accounts: [{ id: 2, platform: 'facebook_page', display_name: 'Lexkite', kinds: ['reel'] }, { id: 3, platform: 'instagram', display_name: 'lexkite.app', kinds: ['reel'] }] });
   if (p === 'posts' && init.method === 'GET') return J({ posts: Object.values(GC.posts) });
   let m = /^posts\/([^/]+)$/.exec(p); if (m) return GC.posts[m[1]] ? J({ post: GC.posts[m[1]] }) : J({ error: { code: 'not_found' } }, 404);
@@ -210,6 +212,25 @@ ok(r.provider.cur === 'grabcast' && !MG.calls.length, 'chế độ "Luôn GrabCa
 bad = 0; try { await A.autoOpFor('POST', 'lk/auto/provider')({ db: DB, b: { mode: 'x' } }); } catch (e) { bad = e.status; } ok(bad === 400, 'provider lạ → 400');
 const S = await A.autoStatus(ENV, now + 5.1 * H);
 ok(S.provider.mode === 'grabcast' && S.meta.configured && S.meta.tokens.some(t => t.src === 'env' && t.channel_id === 'gc-facebook_page-2') && S.meta.tokens.some(t => t.src === 'd1' && t.kind === 'ig' && t.last4 === TOKI2.slice(-4)) && !JSON.stringify(S).includes(TOKI2) && S.upcoming.some(u => u.provider === 'meta' && /facebook\.com\/reel/.test(u.permalink || '')) && !JSON.stringify(S).includes(TOK), 'trạng thái Quản trị: provider, Meta, kênh, permalink từng bài – không lộ token');
+
+// Kịch bản C (30/11, owner: "không để lỗi thêm lần nào, dự phòng chạy ngay không bắt chờ"): GrabCast 500 / 401 / chết-chậm ở LƯỢT ĐẦU → FB vẫn đăng qua Meta TRONG CÙNG lượt, không chờ lượt sau.
+{
+  await A.autoOpFor('POST', 'lk/auto/provider')({ db: DB, b: { mode: 'auto' } });
+  const stage = async (k) => { for (const t of ['dist_social', 'soc_board', 'soc_lock']) sql.prepare(`DELETE FROM ${t} WHERE clip = ?`).run(CC); sql.exec('DELETE FROM soc_ledger'); await A.autoOpFor('POST', 'lk/auto/reset')({ db: DB }); const s0 = stt(); delete s0.breaker; s0.gc_err_runs = 0; s0.provider = { cur: 'grabcast' }; sql.prepare("UPDATE soc_meta SET v = ? WHERE k = 'auto_state'").run(JSON.stringify(s0));
+    const t = now + (8 + k) * H; due(CC, 'gc-facebook_page-2', t - 0.1 * H); await board(CC, 'gc-facebook_page-2', 'approved', null); return t; };
+  for (const [name, set, why] of [['500', () => { GC.err = 500; }, 'down-500'], ['401', () => { GC.err = 401; }, 'auth-401'], ['chết/chậm (timeout)', () => { GC.dead = true; }, 'down-timeout']]) {
+    GC.down = false; const t = await stage(['500', '401'].indexOf(name) + 1); GC.err = 0; GC.dead = false; set(); MG.calls = []; gcCalls = [];
+    const rr = await RUN(ENV, { now: t, sleep }); GC.err = 0; GC.dead = false;
+    ok(rr.provider && rr.provider.cur === 'meta' && rr.provider.why === why, `GrabCast ${name} ở lượt ĐẦU → chuyển Meta NGAY trong lượt (${JSON.stringify(rr.provider)})`);
+    ok(reels(CC).length === 1 && lk(CC, 'gc-facebook_page-2') && lk(CC, 'gc-facebook_page-2').state === 'posted', `GrabCast ${name}: bài đến hạn ĐÃ đăng qua Meta trong cùng lượt (không chờ lượt 2 giờ sau)`);
+    const l = lk(CC, 'gc-facebook_page-2'); ok(l && l.meta_id && String(l.meta_id).length > 3, `GrabCast ${name}: lưu ID bài Meta (${l && l.meta_id})`);
+    const again = await RUN(ENV, { now: t + 60e3, sleep }); ok(reels(CC).length === 1, `GrabCast ${name}: chạy lại lượt → KHÔNG đăng đôi (khóa soc_lock)`);
+  }
+  ok(A.immediateDown(500) && A.immediateDown(502) && A.immediateDown(504) && !A.immediateDown(409) && !A.immediateDown(422) && !A.immediateDown(429), 'immediateDown: 500/502/504 chuyển ngay; lỗi nội dung 409/422 và 429 thì không');
+  const nf = A.noFallbackText(A.decideProvider({ gcWhy: 'down-500', metaOk: false }), { provider: 'auto' });
+  ok(/down-500/.test(nf) && /không có đường dự phòng/.test(nf) && !A.noFallbackText(A.decideProvider({ gcWhy: 'down-500', metaOk: true }), { provider: 'auto' }) && !A.noFallbackText(A.decideProvider({ gcWhy: '', metaOk: false }), { provider: 'auto' }) && !A.noFallbackText(A.decideProvider({ gcWhy: 'down-500', metaOk: false }), { provider: 'grabcast' }), 'cảnh báo "không có đường dự phòng" kèm mã lỗi chỉ khi GrabCast sập VÀ Meta chưa có token (chế độ auto)');
+  GC.err = 0; GC.dead = false;
+}
 
 // ---------- 3) D1 theo chỉ mục ----------
 {

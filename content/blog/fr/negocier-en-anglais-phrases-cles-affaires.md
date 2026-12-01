@@ -18,7 +18,7 @@ qualityScore: 95
 
 Prendre part à une négociation commerciale avec des partenaires internationaux, des fournisseurs étrangers ou des investisseurs exige bien plus qu'une simple expertise technique : cela requiert une tactique affûtée et une véritable diplomatie linguistique. Beaucoup de cadres commerciaux maîtrisent parfaitement les atouts de leur offre, mais au moment d'échanger en direct, ils hésitent, peinent à adoucir une contre-proposition ou emploient des formules trop directes qui risquent de froisser leurs interlocuteurs.
 
-Maîtriser un répertoire précis de **négociation en anglais phrases** vous confère l'assurance nécessaire pour mener les discussions d'affaires avec autorité et bienveillance. Dans le commerce mondial, négocier n'est pas un combat d'usure visant à écraser l'autre partie, mais un processus collaboratif destiné à bâtir des accords mutuellement profitables (*win-win solutions*). Pour enrichir votre socle lexical, découvrez également nos ressources de [vocabulaire en anglais](/fr/tu-vung/).
+Maîtriser un répertoire précis de **négociation en anglais phrases** vous confère l'assurance nécessaire pour mener les discussions d'affaires avec autorité et bienveillance. Dans le commerce mondial, négocier n'est pas un combat d'usure visant à écraser l'autre partie, mais un processus collaboratif destiné à bâtir des accords mutuellement profitables (*win-win solutions*). Pour enrichir votre socle lexical, découvrez également nos ressources de [vocabulaire en anglais](/en/vocabulary/).
 
 ## Les 4 étapes incontournables d'une négociation internationale
 

@@ -895,9 +895,9 @@ App.frPx = { en: 'cpack/fr/px-en.js', vi: 'cpack/fr/px-vi.js', es: 'cpack/fr/px-
     const k = todayKey(), gd = (state.game && state.game.days && state.game.days[k]) || {}, st = state.settings;
     const nw = state.stats.newToday && state.stats.newToday.day === k ? state.stats.newToday.n : 0;
     return [
-      { id: 'rev', v: state.stats.days[k] || 0, max: st.dailyGoal || 20, color: '#1F7A72', label: t('Ôn thẻ'), href: '#/review' },
-      { id: 'new', v: nw, max: st.dailyNew || 10, color: '#CC3F1C', label: t('Từ mới'), href: '#/practice/learn' },
-      { id: 'say', v: gd.spoken || 0, max: 5, color: '#8b6fd6', label: t('Luyện nói'), href: '#/speaking' },
+      { id: 'rev', v: state.stats.days[k] || 0, max: st.dailyGoal || 20, color: 'var(--done-ink)', label: t('Ôn thẻ'), href: '#/review' },
+      { id: 'new', v: nw, max: st.dailyNew || 10, color: 'var(--primary)', label: t('Từ mới'), href: '#/practice/learn' },
+      { id: 'say', v: gd.spoken || 0, max: 5, color: 'var(--gold-text)', label: t('Luyện nói'), href: '#/speaking' },
     ];
   }
   function ringsHtml() {
@@ -1125,7 +1125,7 @@ App.frPx = { en: 'cpack/fr/px-en.js', vi: 'cpack/fr/px-vi.js', es: 'cpack/fr/px-
               ${UI.ipaHtml(w, null, { cls: 'ipa small' })}<button class="icon-btn sm" data-speak="${esc(w.word)}" aria-label="${t('Phát âm')}">🔊</button></div>
             <div><b class="vi" style="font-size:1rem">${esc(App.meanOf(w))}</b>${w.def && App.meanOf(w) !== w.def ? ` <span class="muted small">— ${esc(w.def)}</span>` : ''}</div>
             ${w.ex ? `<div class="ex small">“${highlight(w.ex, w.word)}”</div>` : ''}
-            ${w.col.length ? `<div class="small" style="margin-top:.2rem">🔗 ${w.col.map(esc).join(' · ')}</div>` : ''}
+            ${(typeof ColX !== 'undefined' ? ColX.of(w) : w.col || []).length ? `<div class="small" style="margin-top:.2rem">🔗 ${(typeof ColX !== 'undefined' ? ColX.of(w) : w.col || []).map(esc).join(' · ')}</div>` : ''}
           </div>
           <div>${inDeck(w.word) ? `<span class="chip ok">✓ ${t('Đã thêm')}</span>` : `<button class="btn sm" data-add-seed="${esc(w.word)}" data-topic="${tp.id}">+ ${t('Thêm')}</button>`}</div>
         </div>`).join('');

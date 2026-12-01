@@ -126,6 +126,9 @@ node scripts/test/dist-channels.mjs
 node scripts/test/social-admin.mjs
 node scripts/test/social-meta.mjs
 node scripts/test/social-meta-oauth.mjs
+node scripts/test/social-tiktok.mjs
+node scripts/test/social-migrate-gc.mjs
+node scripts/test/social-routes.mjs
 node scripts/test/social-first-comment.mjs
 node scripts/test/social-carousel.mjs
 node scripts/test/studio.mjs
@@ -566,3 +569,5 @@ node scripts/test/size-guard-warn.mjs
 node scripts/test/gh-direct-fetch.mjs
 node scripts/test/gh-quota.mjs
 node scripts/test/seo-word-images.mjs
+node scripts/test/social-reliability.mjs
+node scripts/test/social-import-token.mjs

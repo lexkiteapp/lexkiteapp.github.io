@@ -18,7 +18,7 @@ qualityScore: 95
 
 No cenário corporativo global e em empresas multinacionais dinâmicas, o vocabulário puramente acadêmico nem sempre transmite a clareza e agilidade exigidas pelo dia a dia. Com grande naturalidade, profissionais e gestores nativos utilizam **expressões idiomáticas em inglês para o trabalho** (business idioms) para alinhar prioridades, gerenciar prazos e expressar opiniões com inteligência diplomática. Tentar decifrar cada termo ao pé da letra costuma gerar ruídos de comunicação desnecessários.
 
-Dominar esses modismos permite participar com autoridade de discussões executivas, interpretar nuances sutis em diretrizes de liderança e formular propostas convincentes. Você também encontra outros modelos de comunicação em nosso [diretório de amostras do Lexkite](/samples/).
+Dominar esses modismos permite participar com autoridade de discussões executivas, interpretar nuances sutis em diretrizes de liderança e formular propostas convincentes. Você também encontra outros modelos de comunicação em nosso [diretório de amostras do Lexkite](/en/samples/).
 
 ![Tela do dicionário Lexkite exibindo o verbete resilient com transcrição IPA e colocações](media:dict "Consulte expressões corporativas e termos profissionais em inglês no dicionário Lexkite")
 

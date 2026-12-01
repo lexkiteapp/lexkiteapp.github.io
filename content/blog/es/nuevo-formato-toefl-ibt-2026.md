@@ -112,7 +112,7 @@ Si dudas sobre la definición precisa de una palabra o sus colocaciones típicas
 
 ![Diccionario de inglés de Lexkite buscando resilient con pronunciación UK y US, ejemplos y botón de guardar](media:dict "Consultar colocaciones y familias léxicas refuerza la precisión en las tareas de completar palabras")
 
-También puedes explorar ejemplos de respuestas y criterios de evaluación en nuestra sección de [muestras y modelos de examen](/samples/) para calibrar el tono esperado en tus escritos.
+También puedes explorar ejemplos de respuestas y criterios de evaluación en nuestra sección de [muestras y modelos de examen](/en/samples/) para calibrar el tono esperado en tus escritos.
 
 Para la tarea final de Writing tienes una guía completa con ejemplo comentado: [TOEFL Academic Discussion paso a paso](/es/blog/toefl-academic-discussion-ejemplo/).
 

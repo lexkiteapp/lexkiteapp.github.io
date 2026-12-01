@@ -80,7 +80,7 @@ A inteligência avaliativa da ETS (combinando o software *e-rater* com examinado
 | Variedade Linguística | Emprego de estruturas frasais variadas (subordinadas, orações relativas) e vocabulário acadêmico natural | Escrever apenas frases curtas simples com vocabulário infantilizado |
 | Correção Gramatical | Alta densidade de frases livres de erros de concordância, preposição ou digitação mecânica | Deixar pontuação truncada ou errar a grafia de palavras básicas por pressa |
 
-Para garantir que suas frases não tenham falhas de estrutura, vale praticar modelos consolidados no [módulo de escrita](/app/#/write) e conferir nossa página de [modelos de texto](/samples/).
+Para garantir que suas frases não tenham falhas de estrutura, vale praticar modelos consolidados no [módulo de escrita](/app/#/write) e conferir nossa página de [modelos de texto](/en/samples/).
 
 ## Como estruturar a redação toefl ibt academic discussion em 4 passos
 

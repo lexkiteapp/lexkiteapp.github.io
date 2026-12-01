@@ -130,7 +130,7 @@ Para que las palabras acentuadas destaquen con nitidez, los conectores adyacente
 
 Si pronuncias el verbo modal afirmativo *"can"* como /kæn/ con excesiva fuerza, un interlocutor angloparlante podría confundirlo con la negación *"can't"* /kænt/. Emplear la forma débil /kən/ previene malentendidos en instrucciones críticas.
 
-Para ampliar tu vocabulario técnico y formal, explora el [directorio de vocabulario en inglés de Lexkite](/es/vocabulary/).
+Para ampliar tu vocabulario técnico y formal, explora el [directorio de vocabulario en inglés de Lexkite](/en/vocabulary/).
 
 ---
 

@@ -44,7 +44,7 @@ App.loadScript = async src => { w.eval(fs.readFileSync(path.join(WEB, src), 'utf
 UI.tts = () => {}; w.localStorage.clear(); w.sessionStorage.clear();
 await App.esday(); await tick(60);
 ok(fetched.some(u => /packs\/es\/wd\.json\?v=/.test(u)) && fetched.some(u => /wd-en\.json/.test(u)) && !Object.keys(P.files).some(f => /^wd/.test(f)), 'từ lộ trình tải từ packs/es/*.json kèm ?v=băm (ngoài web/cpack)');
-// Hub mới (owner 23/11: bỏ lưới 125 ô): hero vòng tiến độ + thẻ Hôm nay + tuần thu gọn, trạng thái rõ, thưởng tuần
+// Hub mới (owner 23/11: bỏ lưới ô ngày): hero vòng tiến độ + thẻ Hôm nay + tuần thu gọn, trạng thái rõ, thưởng tuần
 const WKS = Math.ceil(P.days.length / 7), DAYK = 'lk.es.day', WKK = 'lk.es.wk';
 ok($('.tp .tp-ring[role=progressbar]') && $('.tp-hero h1') && $('.tp-today a.tp-go[href="#/practice/esd?d=1"]') && $$('.tp-today li').length >= 2, 'hub: hero có vòng tiến độ, thẻ Hôm nay liệt kê các phần + nút Bắt đầu ngày 1');
 ok($$('details.tp-w').length === WKS && $$('details.tp-w[open]').length === 1 && $$('.tp-d').length === 7 && !$('a.chip[href*="esd?d="]') && !$$('details.tp-w:not([open]) .tp-d').length, `hub: ${WKS} tuần, chỉ tuần hiện tại mở (7 ngày), tuần sau chưa vẽ hàng, không còn lưới ô số`);
@@ -61,9 +61,9 @@ ok($('.tp-d.today[aria-current=step]') && $$('.tp-d.lock').length === 6 && $$('.
 { const cd = JSON.parse(fs.readFileSync('content/target/es/cando.json', 'utf8')), LG = Object.keys(JSON.parse(fs.readFileSync('content/target/es/path-ui.json', 'utf8')));
   ok(LG.length === 15 && LG.every(l => P.days.every((d, n) => (cd[l] || {})[pts[n].id] && cd[l][pts[n].id].length <= 160)), 'cando.json: mục tiêu mỗi ngày đủ 15 ngôn ngữ, ≤ 160 ký tự');
   ok(/^🎯 /.test($('.tp-today .tp-goal').textContent) && $$('.tp-stg a.tp-btn[href^="#/practice/esx?lv="]').length >= 3, 'hub: thẻ Hôm nay có mục tiêu 🎯; mỗi chặng có nút kiểm tra cấp (esx?lv=)'); }
-// Khung chặng CEFR (đợt 1 khung khóa đa ngôn ngữ): thẻ chặng A1/A2/B1 (+B2 sắp có) có tên + mục tiêu + tiến độ; lần đầu hỏi trình độ → điểm bắt đầu, không đánh dấu xong ngày nào
+// Khung chặng CEFR (đợt 1 khung khóa đa ngôn ngữ): thẻ 4 chặng A1/A2/B1/B2 (B2 mở khi đủ câu điền từ) có tên + mục tiêu + tiến độ; lần đầu hỏi trình độ → điểm bắt đầu, không đánh dấu xong ngày nào
 { const A1n = P.days.filter(d => d[3] === 'A1').length, A2at = P.days.findIndex(d => d[3] === 'A2');
-  ok($$('.tp-stg li').length === 4 && $$('.tp-stg li.on').length === 1 && $$('.tp-stg li.soon').length === 1 && /0\/\d+/.test($('.tp-stg li.on small').textContent) && /Español|Spanish/.test($('.tp-stg li.on .tp-sgc').textContent) && !/\{[a-zA-Z]\}/.test($('.tp-stg').textContent), 'hub: thẻ chặng A1/A2/B1 + B2 sắp có, có mục tiêu "làm được gì" (tên ngôn ngữ thay {L}) và tiến độ x/y ngày');
+  ok($$('.tp-stg li').length === 4 && $$('.tp-stg li.on').length === 1 && $$('.tp-stg li.soon').length === 0 && /0\/\d+/.test($('.tp-stg li.on small').textContent) && /Español|Spanish/.test($('.tp-stg li.on .tp-sgc').textContent) && !/\{[a-zA-Z]\}/.test($('.tp-stg').textContent), 'hub: thẻ 4 chặng A1/A2/B1/B2 (B2 mở theo dữ liệu, không .soon), có mục tiêu "làm được gì" (tên ngôn ngữ thay {L}) và tiến độ x/y ngày');
   ok($$('#tpAsk [data-start]').length === 3, 'hub: lần đầu hỏi trình độ (3 lựa chọn)');
   $$('#tpAsk [data-start]')[1].click(); await tick(20);
   ok(w.localStorage.getItem('lk.es.start') === String(A2at) && !$('#tpAsk') && $(`.tp-today a.tp-go[href="#/practice/esd?d=${A2at + 1}"]`) && !w.localStorage.getItem('lk.es.day'), `hub: chọn "biết cơ bản" → hôm nay nhảy tới ngày ${A2at + 1} (đầu A2, sau ${A1n} ngày A1), không đánh dấu xong ngày nào`);

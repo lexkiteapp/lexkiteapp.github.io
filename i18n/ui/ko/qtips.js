@@ -1,8 +1,10 @@
 /* UI ko – qtips (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["ko"] = Object.assign(D["ko"] || {}, {
+"Bẫy thường gặp":"자주 나오는 함정",
 "Bắt đầu ôn 10 phút":"10분 복습 시작",
 "Chưa có dữ liệu. Làm một bài luyện Listening/Reading (IELTS, TOEIC hoặc TOEFL) để bắt đầu theo dõi.":"아직 데이터가 없습니다. 추적을 시작하려면 듣기 또는 읽기 연습 시험(IELTS, TOEIC 또는 TOEFL)을 수행하십시오.",
 "Chọn đủ 2 đáp án (thứ tự không quan trọng, mỗi đáp án đúng được 1 điểm). Đọc kỹ cả 5 phương án; loại phương án được nhắc tới nhưng bị phủ định hoặc thuộc về người/đối tượng khác.":"정확히 2개의 답을 선택하십시오(순서는 중요하지 않습니다. 각 정답은 1점을 얻습니다). 5가지 옵션을 모두 주의 깊게 읽고 언급되었으나 거부된 옵션이나 다른 사람이나 사물에 속한 옵션을 제외하세요.",
+"Cách làm":"푸는 방법",
 "Câu hỏi về quan điểm của tác giả, không phải sự thật chung. YES: tác giả đồng ý; NO: tác giả phản đối; NOT GIVEN: tác giả không nêu ý kiến về điều đó. Để ý từ thể hiện thái độ (argue, claim, unfortunately…). Đáp án theo thứ tự trong bài.":"이러한 질문은 일반적인 사실이 아닌 작가의 견해에 대해 묻는 것입니다. 예: 작가도 동의합니다. 아니오: 작가는 동의하지 않습니다. NOT GIVEN: 작가는 이에 대해 아무런 의견도 제시하지 않습니다. 태도 단어(argue, claim, unfortunately…)를 찾으세요. 답변은 지문 순서를 따릅니다.",
 "Còn {n} phút":"{n}분 남음",
 "Dùng thời gian trước khi nghe để đọc câu hỏi và đoán loại thông tin cần điền (tên, số, ngày, giá…). Người nói hay tự sửa (“…no, sorry, it’s 15”) – ghi thông tin cuối cùng. Viết đúng chính tả và không vượt giới hạn số từ; đáp án theo thứ tự bài nghe.":"녹음 전 시간을 활용하여 질문을 읽고 필요한 정보 유형(이름, 번호, 날짜, 가격…)을 예측하세요. 화자는 종종 스스로 교정합니다(“…no, sorry, it’s 15”) – 최종 정보를 작성합니다. 철자를 정확하게 입력하고 단어 제한을 준수하세요. 답변은 녹음 순서를 따릅니다.",
@@ -11,6 +13,7 @@
 "Giống Part 5 nhưng phải đọc câu trước và sau chỗ trống, nhất là với từ nối, thì của động từ và đại từ. Câu điền cả câu: chọn câu nối mạch ý với cả câu đứng trước và câu đứng sau.":"Part 5와 같지만, 특히 연결 단어, 동사 시제, 대명사에 대해서는 간격 전후의 문장을 읽어야 합니다. 문장-삽입 공백의 경우 앞 문장과 뒤 문장 모두와 연결되는 문장을 선택하세요.",
 "Gạch chân từ khóa trong câu hỏi trước khi đọc/nghe. Phương án lặp đúng từ trong bài thường là bẫy; đáp án đúng thường được diễn đạt lại. Trong Listening, người nói hay nhắc nhiều phương án – chọn ý cuối cùng được khẳng định.":"읽거나 듣기 전에 질문의 핵심 단어에 밑줄을 긋습니다. 텍스트의 정확한 단어를 반복하는 옵션은 종종 함정입니다. 정답은 일반적으로 다른 말로 표현됩니다. 듣기에서 화자는 종종 여러 옵션을 언급합니다. 최종적으로 확인된 옵션을 선택하십시오.",
 "Hết 10 phút! Xem tiến bộ của bạn":"10분이 끝났어요! 내 진행 상황 보기",
+"Mẹo ghi nhớ":"기억 팁",
 "Mẹo làm bài":"풀이 전략",
 "Nghe thật kỹ từ để hỏi ở đầu câu (Who, When, Where, Why, How…). Loại câu trả lời lặp từ hoặc dùng từ phát âm giống câu hỏi. Câu trả lời gián tiếp (“Let me check”, “Ask Mr. Kim”) thường là đáp án đúng; câu hỏi Wh- không trả lời bằng Yes/No.":"시작 부분의 질문 단어(누가, 언제, 어디서, 왜, 어떻게…)를 주의 깊게 들어보세요. 단어를 반복하거나 질문과 비슷한 단어를 사용하는 답변은 제외하세요. 간접 답변(“Let me check”, “Ask Mr. Kim”)이 올바른 경우가 많습니다. Wh- 질문은 Yes/No로 답변되지 않습니다.",
 "Nghe trọn câu và nhớ theo cụm ý, không nhớ từng từ. Nhắc lại đúng thứ tự, giữ trọng âm và ngữ điệu; nói rõ ràng quan trọng hơn nói nhanh.":"전체 문장을 듣고 단어 단위가 아닌 의미 덩어리로 기억하세요. 강세와 억양을 유지하면서 같은 순서로 반복하세요. 빠르게 말하는 것보다 명확하게 말하는 것이 더 중요합니다.",

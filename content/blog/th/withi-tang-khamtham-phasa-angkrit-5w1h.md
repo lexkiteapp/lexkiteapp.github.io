@@ -170,7 +170,7 @@ $$\text{Wh-Word} + \text{กริยาช่วย (Auxiliary)} + \text{ปร
 - **การฝึกฟัง**: ฟังคำถามฝรั่งพูดเร็วให้ทันด้วย [เทคนิค dictation ฝึกฟังภาษาอังกฤษ](/th/blog/thikhnik-dictation-luyen-fang-phasa-angkrit/)
 - **การใช้พจนานุกรม**: ค้นหารูปกริยาถูกต้องใน [วิธีใช้พจนานุกรมอังกฤษอังกฤษ](/th/blog/withi-chai-photchananukrom-angkrit-angkrit/)
 - **โครงสร้างประโยคขั้นสูง**: สำหรับการสอบเขียนดูที่ [โครงสร้าง complex sentences ielts writing](/th/blog/khrongsang-prayok-complex-sentences-ielts-writing/)
-- **ตัวอย่างบทสนทนา**: ฝึกการสนทนาโต้ตอบผ่าน [คลังตัวอย่างประโยคและบทสนทนาภาษาอังกฤษ](/samples/)
+- **ตัวอย่างบทสนทนา**: ฝึกการสนทนาโต้ตอบผ่าน [คลังตัวอย่างประโยคและบทสนทนาภาษาอังกฤษ](/en/samples/)
 
 {{youtube: | วิธีตั้งคำถามภาษาอังกฤษ โครงสร้าง Yes/No และ 5W1H ฉบับเข้าใจง่าย}}
 

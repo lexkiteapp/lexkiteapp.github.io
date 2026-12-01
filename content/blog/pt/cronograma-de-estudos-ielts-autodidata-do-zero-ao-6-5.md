@@ -18,7 +18,7 @@ qualityScore: 94
 
 Preparar-se para o exame internacional IELTS de forma independente pode parecer desafiador para quem não deseja investir fortunas em cursos preparatórios fechados. No entanto, alcançar uma pontuação competitiva de 6.5 ou 7.0 é perfeitamente viável quando se estabelece um **cronograma de estudos ielts autodidata** bem delineado, sustentado por metas claras, constância semanal e divisão estratégica por fases.
 
-Neste guia detalhado, apresentamos uma rota progressiva dividida em quatro períodos fundamentais, orientações de distribuição de carga horária diária entre Listening, Reading, Writing e Speaking, e métodos comprovados de repetição espaçada para acelerar a aquisição de termos acadêmicos. Se você ainda está construindo sua base geral de inglês, recomendamos conferir antes nosso artigo sobre [como aprender inglês sozinho](/pt/blog/como-aprender-ingles-sozinho/). Você também pode explorar nossos módulos de [vocabulário em inglês](/pt/vocabulary/) para reforçar suas listas de estudo.
+Neste guia detalhado, apresentamos uma rota progressiva dividida em quatro períodos fundamentais, orientações de distribuição de carga horária diária entre Listening, Reading, Writing e Speaking, e métodos comprovados de repetição espaçada para acelerar a aquisição de termos acadêmicos. Se você ainda está construindo sua base geral de inglês, recomendamos conferir antes nosso artigo sobre [como aprender inglês sozinho](/pt/blog/como-aprender-ingles-sozinho/). Você também pode explorar nossos módulos de [vocabulário em inglês](/en/vocabulary/) para reforçar suas listas de estudo.
 
 ## Diagnóstico inicial: definindo o seu ponto de partida real
 

@@ -18,7 +18,7 @@ qualityScore: 95
 
 In modern multinational corporations, native speakers frequently deploy idiomatic expressions to convey nuanced thoughts with speed, tact, and precision. If you interpret corporate terminology word for word, you can quickly feel lost when colleagues propose to *"touch base"*, caution against *"cutting corners"*, or suggest *"getting the ball rolling"*.
 
-Mastering authentic **business english idioms** bridges the gap between mechanical English comprehension and senior executive communication. Whether you are leading a cross-functional alignment sync, defending financial targets in board meetings, or negotiating global vendor terms, using the right idiom at the right moment establishes immediate executive presence. You can explore additional workplace phrases in our [curated resource directory](/samples/).
+Mastering authentic **business english idioms** bridges the gap between mechanical English comprehension and senior executive communication. Whether you are leading a cross-functional alignment sync, defending financial targets in board meetings, or negotiating global vendor terms, using the right idiom at the right moment establishes immediate executive presence. You can explore additional workplace phrases in our [curated resource directory](/en/samples/).
 
 ![Lexkite dictionary screen showing the word resilient with pronunciation symbols and collocations](media:dict "Look up authentic corporate idioms and professional collocations in the Lexkite dictionary")
 

@@ -112,7 +112,7 @@ Saat menghadapi paket wacana jamak (soal 176 hingga 200), terapkan empat langkah
 3. **Dahulukan Pertanyaan Dokumen Tunggal**: Jawab terlebih dahulu pertanyaan yang berbasis satu dokumen untuk menyerap fakta dasar.
 4. **Cari Penghubung Antar-Teks**: Temukan variabel bersama (nomor pesanan, kode penerbangan, nama pembicara, atau ruang seminar) yang menjadi jembatan antar-dokumen.
 
-Untuk memperluas penguasaan kosakata perkantoran, manfaatkan direktori [kosakata bahasa inggris di Lexkite](/id/vocabulary/).
+Untuk memperluas penguasaan kosakata perkantoran, manfaatkan direktori [kosakata bahasa inggris di Lexkite](/en/vocabulary/).
 
 ---
 

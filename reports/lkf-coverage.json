@@ -3,17 +3,17 @@
  "cells": 36,
  "cellsOk": 36,
  "minCell": 16,
- "objectivesUsed": 197,
+ "objectivesUsed": 205,
  "coverage": {
   "grammar": {
-   "items": 102,
-   "tagged": 102,
+   "items": 112,
+   "tagged": 112,
    "pct": 100
   },
   "reading": {
-   "items": 105,
+   "items": 109,
    "tagged": 105,
-   "pct": 100
+   "pct": 96.3
   },
   "ielts-reading": {
    "items": 19,
@@ -36,8 +36,8 @@
    "pct": 100
   },
   "toeic-sw": {
-   "items": 78,
-   "tagged": 78,
+   "items": 190,
+   "tagged": 190,
    "pct": 100
   },
   "toefl": {
@@ -96,14 +96,14 @@
    "pct": 100
   },
   "vocab": {
-   "items": 10597,
-   "tagged": 10597,
+   "items": 10654,
+   "tagged": 10654,
    "pct": 100
   }
  },
  "total": {
-  "items": 11977,
-  "tagged": 11977,
+  "items": 12160,
+  "tagged": 12156,
   "pct": 100
  },
  "errors": 0

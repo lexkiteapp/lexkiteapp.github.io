@@ -18,7 +18,7 @@ qualityScore: 95
 
 Fazer uma apresentação profissional diante de líderes de equipe, parceiros internacionais ou potenciais clientes corporativos é um momento decisivo para qualquer profissional. Muitos especialistas preparam slides visuais impecáveis, mas na hora de falar em público sentem insegurança, leem o texto da tela palavra por palavra ou travam ao tentar mudar de assunto entre tópicos complexos.
 
-Dominar as principais **apresentações em inglês frases** transforma sua postura no palco ou na videoconferência. No ambiente de negócios global, o público não busca construções gramaticais rebuscadas ou vocabulário literário; os ouvintes valorizam a clareza da mensagem, transições bem encadeadas e firmeza ao responder dúvidas. Para expandir sua bagagem lexical, consulte nossos materiais de [vocabulário em inglês](/pt/tu-vung/).
+Dominar as principais **apresentações em inglês frases** transforma sua postura no palco ou na videoconferência. No ambiente de negócios global, o público não busca construções gramaticais rebuscadas ou vocabulário literário; os ouvintes valorizam a clareza da mensagem, transições bem encadeadas e firmeza ao responder dúvidas. Para expandir sua bagagem lexical, consulte nossos materiais de [vocabulário em inglês](/en/vocabulary/).
 
 ## A estrutura clássica em 3 partes de uma apresentação corporativa
 

@@ -145,7 +145,7 @@ Uma reunião de alto impacto sempre termina com direcionamentos claros (*next st
 
 Depois da reunião, o envio de uma ata concisa por mensagem ou correio eletrônico consolida os compromissos. Aprenda a redigir mensagens corporativas no nosso guia de [como escrever email em inglês formal](/pt/blog/como-escrever-email-em-ingles-formal/) e veja táticas de comunicação em [entrevista de emprego em inglês perguntas](/pt/blog/entrevista-de-emprego-em-ingles-perguntas/).
 
-Fique atento também para não cair em pegadinhas de tradução com o nosso artigo de [falsos cognatos em inglês](/pt/blog/falsos-cognatos-em-ingles/) e consulte [exemplos de conversação profissional](/speaking/) para aprimorar sua comunicação. Integre essas frases ao seu repertório diário revisando [phrasal verbs mais usados](/pt/blog/phrasal-verbs-mais-usados/).
+Fique atento também para não cair em pegadinhas de tradução com o nosso artigo de [falsos cognatos em inglês](/pt/blog/falsos-cognatos-em-ingles/) e consulte [exemplos de conversação profissional](/en/speaking/) para aprimorar sua comunicação. Integre essas frases ao seu repertório diário revisando [phrasal verbs mais usados](/pt/blog/phrasal-verbs-mais-usados/).
 
 {{cta: /app/#/practice/speak | Praticar expressões de reuniões no Lexkite}}
 

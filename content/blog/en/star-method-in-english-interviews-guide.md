@@ -109,7 +109,7 @@ Ditch weak, passive verbs like *"helped"* or *"was responsible for"*. Instead, d
 | **pioneer** | To introduce innovative techniques first | *"I pioneered the adoption of automated end-to-end chaos engineering tests."* |
 | **quantify** | To measure and substantiate financial impact | *"I quantified compliance liabilities, enabling leadership to allocate preventive capital."* |
 
-To continuously expand your operational lexicon across all career domains, browse our curated [Lexkite vocabulary repository](/en/tu-vung/) for CEFR-aligned terminology lists.
+To continuously expand your operational lexicon across all career domains, browse our curated [Lexkite vocabulary repository](/en/vocabulary/) for CEFR-aligned terminology lists.
 
 ---
 

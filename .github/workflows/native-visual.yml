@@ -3,10 +3,10 @@
 name: Native visual QC
 on:
   pull_request:
-    paths: ['native/**/__Snapshots__/**', 'native/android/app/src/test/snapshots/**', 'native/shared/gen/**', 'brand/stitch/tokens.dtcg.json', 'brand/stitch/v2/today-*.html', 'scripts/native/visual-*', 'scripts/test/native-visual.mjs', 'scripts/test/fixtures/native-visual/**', '.github/workflows/native-visual.yml']
+    paths: ['native/snapshots.lock.json', 'scripts/native/pull-baselines.mjs', 'native/shared/gen/**', 'brand/stitch/tokens.dtcg.json', 'brand/stitch/v2/today-*.html', 'scripts/native/visual-*', 'scripts/test/native-visual.mjs', 'scripts/test/fixtures/native-visual/**', '.github/workflows/native-visual.yml']
   push:
     branches: [main]
-    paths: ['native/**/__Snapshots__/**', 'native/android/app/src/test/snapshots/**', 'native/shared/gen/**', 'brand/stitch/tokens.dtcg.json', 'brand/stitch/v2/today-*.html', 'scripts/native/visual-*', 'scripts/test/native-visual.mjs', 'scripts/test/fixtures/native-visual/**', '.github/workflows/native-visual.yml']
+    paths: ['native/snapshots.lock.json', 'scripts/native/pull-baselines.mjs', 'native/shared/gen/**', 'brand/stitch/tokens.dtcg.json', 'brand/stitch/v2/today-*.html', 'scripts/native/visual-*', 'scripts/test/native-visual.mjs', 'scripts/test/fixtures/native-visual/**', '.github/workflows/native-visual.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -50,6 +50,8 @@ jobs:
       - uses: ./.github/actions/gen-if-needed
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
+      - name: Tải ảnh chuẩn snapshot từ kho ngoài (native/snapshots.lock.json – không nằm trong repo chính)
+        run: node scripts/native/pull-baselines.mjs
       - name: Tự kiểm (ảnh giả)
         run: node scripts/test/native-visual.mjs --self-test
       - uses: ./.github/actions/playwright-cache

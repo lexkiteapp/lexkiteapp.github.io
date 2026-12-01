@@ -154,7 +154,7 @@ Soal preposisi seperti *by* vs *until* sering muncul di TOEIC; lihat strateginya
 
 {{cta: /ngu-phap/ | Pelajari Aturan Tata Bahasa}}
 
-Untuk menguasai ratusan aturan tata bahasa penting lainnya secara sistematis, kunjungi panduan komprehensif kami di [panduan tata bahasa Inggris dasar](/ngu-phap/).
+Untuk menguasai ratusan aturan tata bahasa penting lainnya secara sistematis, kunjungi panduan komprehensif kami di [panduan tata bahasa Inggris dasar](/en/grammar/).
 
 {{youtube: | English Prepositions IN ON AT Mastery}}
 

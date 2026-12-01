@@ -155,7 +155,7 @@ publishAt: 2026-11-27T19:42:00+08:00
 - **国际音标速查**: 纠正发音与连读的 [IPA国际音标英语发音表](/zh/blog/ipa-guo-ji-yin-biao-ying-yu-fa-yin-biao/)
 - **听写提分技巧**: 强化听觉辨音的 [英语听写训练法](/zh/blog/ying-yu-ting-xie-dictation-xun-lian-fa/)
 - **疑问句构造公式**: 彻底掌握疑问句的 [英语疑问句构造基础](/zh/blog/ying-yu-yi-wen-ju-gou-zao-ji-chu/)
-- **地道口语素材**: 沉浸式学习地道日常对话 [英语对话与情景交际样本库](/samples/)
+- **地道口语素材**: 沉浸式学习地道日常对话 [英语对话与情景交际样本库](/en/samples/)
 
 {{youtube: | 雅思 环保 词汇与高分搭配35选 Band 8备考攻略}}
 

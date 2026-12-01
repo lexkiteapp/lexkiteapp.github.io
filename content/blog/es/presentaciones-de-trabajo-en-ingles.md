@@ -107,7 +107,7 @@ En reuniones de negocios, los datos cuantitativos son el núcleo del argumento. 
 
 Para estructurar documentos formales y propuestas de proyecto que complementen tu presentación, revisa las recomendaciones de [cómo escribir un email formal en inglés](/es/blog/como-escribir-un-email-formal-en-ingles/) y aprende a defender tus cualificaciones en [entrevista de trabajo en inglés preguntas](/es/blog/entrevista-de-trabajo-en-ingles-preguntas/).
 
-Asegúrate de preparar tu perfil para vacantes ejecutivas con [cómo hacer un currículum en inglés](/es/blog/como-hacer-un-curriculum-en-ingles/) y evita errores de traducción comunes leyendo [falsos amigos inglés español](/es/blog/falsos-amigos-ingles-espanol/). Consulta también [ejemplos de expresión oral corporativa](/speaking/) para ganar naturalidad.
+Asegúrate de preparar tu perfil para vacantes ejecutivas con [cómo hacer un currículum en inglés](/es/blog/como-hacer-un-curriculum-en-ingles/) y evita errores de traducción comunes leyendo [falsos amigos inglés español](/es/blog/falsos-amigos-ingles-espanol/). Consulta también [ejemplos de expresión oral corporativa](/en/speaking/) para ganar naturalidad.
 
 ## Dominando la ronda de preguntas y respuestas (Q&A)
 

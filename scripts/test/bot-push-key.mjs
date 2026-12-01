@@ -48,7 +48,7 @@ export function scanPrBranch(f, s) {
   return e;
 }
 // đẩy vào kho KHÁC (media/footage/shorts) hoặc chạy tay trên máy → không thuộc ruleset main
-const EXTERNAL = new Set(['scripts/media/push.mjs', 'scripts/lib/media-store.mjs', 'scripts/blog-media.mjs', 'scripts/video/library.mjs',
+const EXTERNAL = new Set(['scripts/media/push.mjs', 'scripts/native/pull-baselines.mjs' /* đẩy kho lexkite-native-snapshots */, 'scripts/lib/media-store.mjs', 'scripts/blog-media.mjs', 'scripts/video/library.mjs',
   'scripts/video/bank3d/upload.sh', 'scripts/cine/shorts_migrate.py', 'scripts/mergecheck.sh' /* người chạy, gộp nhánh cục bộ */, 'scripts/deploy-github.sh' /* cũ */]);
 
 const isComment = l => /^\s*#/.test(l);

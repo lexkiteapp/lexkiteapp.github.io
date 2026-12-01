@@ -5,10 +5,10 @@
 name: Native Android (Compose)
 on:
   pull_request:
-    paths: ['native/android/**', 'native/shared/**', 'scripts/native/**', 'mobile/android/app/google-services.json', '.github/workflows/native-android.yml']
+    paths: ['native/android/**', 'native/shared/**', 'native/snapshots.lock.json', 'scripts/native/**', 'mobile/android/app/google-services.json', '.github/workflows/native-android.yml']
   push:
     branches: [main]
-    paths: ['native/android/**', 'native/shared/**', 'scripts/native/**', 'mobile/android/app/google-services.json', '.github/workflows/native-android.yml']
+    paths: ['native/android/**', 'native/shared/**', 'native/snapshots.lock.json', 'scripts/native/**', 'mobile/android/app/google-services.json', '.github/workflows/native-android.yml']
   workflow_dispatch:
     inputs:
       record: { description: 'Ghi lại ảnh snapshot chuẩn (khi đổi giao diện có chủ đích)', type: boolean, default: false }
@@ -48,6 +48,8 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
+      - name: Tải ảnh chuẩn snapshot từ kho ngoài (native/snapshots.lock.json – không nằm trong repo chính)
+        run: node scripts/native/pull-baselines.mjs
       - name: Một nguồn – file sinh khớp nguồn web
         run: node scripts/native/gen.mjs --check
       - uses: actions/setup-java@v4
@@ -66,7 +68,7 @@ jobs:
           N=$(ls app/src/test/snapshots/*.png 2>/dev/null | wc -l)
           if [ "$LX_IN1" = "true" ] || [ "$N" -lt 631 ]; then
             # bấm tay record → ghi lại tất cả; thiếu ảnh (test mới / ảnh đổi có chủ đích đã xoá) → chỉ thêm ảnh còn thiếu, ảnh chuẩn đã commit vẫn được so
-            echo "::warning::Ảnh snapshot chuẩn $N/631 → ghi ảnh thiếu rồi kiểm lại; tải artifact native-android-snapshots và commit vào app/src/test/snapshots"
+            echo "::warning::Ảnh snapshot chuẩn $N/631 → ghi ảnh thiếu rồi kiểm lại; tải artifact native-android-snapshots, chạy node scripts/native/pull-baselines.mjs --push rồi commit native/snapshots.lock.json"
             KEEP="$RUNNER_TEMP/keep"; mkdir -p "$KEEP"
             [ "$LX_IN1" = "true" ] || cp app/src/test/snapshots/*.png "$KEEP/" 2>/dev/null || true
             gradle --no-daemon -q :app:recordRoborazziDebug

@@ -494,6 +494,7 @@
         "web/cpack/lib/exam-vocab.js",
         "web/cpack/lib/exam-vocab2.js",
         "web/cpack/lib/exam-vocab3.js",
+        "web/cpack/lib/exam-vocab4.js",
         "web/cpack/lib/nawl.js",
         "web/cpack/lib/bsl.js"
       ],
@@ -601,7 +602,11 @@
           "vi": "hệ số beta",
           "def": "a number showing how much a share price moves compared with the market",
           "ex": "Shares with a high beta usually rise and fall more sharply than the market.",
-          "col": [],
+          "col": [
+            "beta test",
+            "beta version",
+            "beta coefficient"
+          ],
           "syn": [],
           "level": "B1",
           "emoji": "",
@@ -630,7 +635,9 @@
           "def": "something left from the past, or money left after someone dies",
           "ex": "The factory is a legacy of the town's industrial past.",
           "col": [],
-          "syn": [],
+          "syn": [
+            "bequest"
+          ],
           "level": "C1",
           "emoji": "",
           "ipaUS": "",

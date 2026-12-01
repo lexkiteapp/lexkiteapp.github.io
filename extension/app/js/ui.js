@@ -252,6 +252,8 @@
   }
   // tts(text, accent, rate, opts) – opts/giọng/chuỗi dự phòng: docs/specs/kokoro-on-device.md §Chuỗi phát
   const SENT_GAP = 280;
+  // 30/11: 100/770 lượt giọng máy là 'load' (klocal.js chưa nạp lúc bấm nghe): nạp sẵn ở lần chạm đầu tiên (28 KB, lười, không đụng shell) thay vì đợi tới lúc rảnh
+  if (g.addEventListener && !g.__klPre) { g.__klPre = 1; g.addEventListener('pointerdown', () => { if (!g.KLocal && g.App && g.App.need) g.App.need('klocal').catch(() => {}); }, { once: true, passive: true }); }
   const kvOf = a => (g.Target ? g.Target.kokoroVoice(a) : a === 'en-US' ? 'af_heart' : 'bf_emma');
   function tts(text, accent = 'en-GB', rate, opts = {}) {
     text = ttsClean(text);
@@ -263,19 +265,21 @@
     if (g.KVoice && g.LISTEN_AUDIO && prefs().hqVoice !== false && !opts.noHq && LA()) {
       const v = kvoice, whole = g.KVoice.lineKey(v, text);
       const segs = g.LISTEN_AUDIO.has(whole) ? [[whole, text]] : splitSentences(text).map(p => [g.KVoice.lineKey(v, p), p]);
-      if (segs.length && segs.every(([k]) => g.LISTEN_AUDIO.has(k))) {
-        const my = ++speakSeq; if ('speechSynthesis' in g) speechSynthesis.cancel();
+      const lead = []; for (const sg of segs) { if (!g.LISTEN_AUDIO.has(sg[0])) break; lead.push(sg); }
+      const rest = segs.slice(lead.length).map(x => x[1]).join(' '); // phần sau câu đầu tiên chưa có file → giọng còn lại; câu đã có file vẫn đọc bằng Kokoro (part)
+      if (lead.length) {
+        const segs = lead, my = ++speakSeq; if ('speechSynthesis' in g) speechSynthesis.cancel();
         const pr = Math.min(1.3, Math.max(0.55, (rate || prefs().ttsRate || 0.92) / 0.95));
         const play = i => {
           if (my !== speakSeq) return;
-          if (i >= segs.length) { hqEl = null; if (opts.onEnd) opts.onEnd(); return; }
+          if (i >= segs.length) { hqEl = null; if (rest) tts(rest, accent, rate, { ...opts, noHq: true, gender }); else if (opts.onEnd) opts.onEnd(); return; }
           if (opts.onSentence) opts.onSentence(i, segs[i][1]);
           hqEl = LA().play(g.audioUrls(segs[i][0]), {
             rate: pr,
             onBase: () => g.audioFail(),
             onStart: () => { if (!i) LA().src('f'); if (segs[i + 1]) LA().preload(g.audioUrls(segs[i + 1][0])[0]); }, // tải trước câu kế tiếp
             onEnd: () => (i + 1 < segs.length ? setTimeout(() => play(i + 1), Math.round(SENT_GAP / pr)) : play(i + 1)), // nghỉ giữa câu như bài nghe; dừng/giọng mới → play() tự bỏ (speakSeq)
-            onFail: why => { if (my !== speakSeq) return; hqEl = null; LA().note('tts', why + ' ' + segs[i][0]); tts(segs.slice(i).map(x => x[1]).join(' '), accent, rate, { ...opts, noHq: true, gender }); },
+            onFail: why => { if (my !== speakSeq) return; hqEl = null; LA().note('tts', why + ' ' + segs[i][0]); tts(segs.slice(i).map(x => x[1]).concat(rest ? [rest] : []).join(' '), accent, rate, { ...opts, noHq: true, gender }); },
           });
         };
         play(0);
