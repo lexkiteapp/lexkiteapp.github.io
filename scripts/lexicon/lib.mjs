@@ -6,7 +6,7 @@ export const rd = p => fs.readFileSync(new URL(p, ROOT), 'utf8');
 export const wr = (p, s) => fs.writeFileSync(new URL(p, ROOT), s);
 
 // Thứ tự ưu tiên khi chọn nghĩa chung (nghĩa thông dụng nhất): danh sách tần suất chung trước, chuyên ngành sau
-export const PRIORITY = ['ngsl.js', 'ngsl2.js', 'data.js', 'topics-more.js', 'skills.js', 'exam-vocab.js', 'exam-vocab2.js', 'exam-vocab3.js',
+export const PRIORITY = ['ngsl.js', 'ngsl2.js', 'data.js', 'topics-more.js', 'skills.js', 'exam-vocab.js', 'exam-vocab2.js', 'exam-vocab3.js', 'exam-vocab4.js',
   'awl.js', 'nawl.js', 'tsl-a.js', 'tsl-b.js', 'office.js', 'bsl.js', 'domain-a.js', 'domain-b.js'];
 export const SOURCES = PRIORITY.map(f => (f === 'data.js' ? 'web/js/data.js' : 'web/js/lib/' + f));
 

@@ -116,7 +116,7 @@
   // opts: { rate, onSentence(i, text), onEnd() }
   // Giọng Kokoro tạo sẵn cho câu đọc đơn (câu hỏi giám khảo, TOEFL…): có file thì phát mp3, không thì giọng máy
   let hqEl = null;
-  const stopHq = () => { if (hqEl) { hqEl.onended = hqEl.onerror = null; hqEl.pause(); hqEl = null; } };
+  const stopHq = () => { if (hqEl) { hqEl.onended = hqEl.onerror = hqEl.ontimeupdate = null; hqEl.pause(); hqEl = null; } };
   // CDN âm thanh: audio.lexkite.com (Cloudflare Worker workers/audio, cache 1 năm, máy chủ gần người dùng) → dự phòng GitHub Pages
   // (nguồn gốc). Đăng ký trong infra/resources.json. Lỗi 2 lần liên tiếp với CDN chính → tự chuyển dự phòng cho cả phiên.
   let cdnFail = 0;
@@ -133,14 +133,23 @@
         const my = ++speakSeq; if ('speechSynthesis' in g) speechSynthesis.cancel();
         const pr = Math.min(1.3, Math.max(0.55, (rate || prefs().ttsRate || 0.92) / 0.95));
         const url = g.audioUrl;
+        // Mượt: dựng sẵn mọi phần tử Audio (tải trước 2 câu kế), dùng lại đúng phần tử đã tải thay vì tạo mới,
+        // và chuyển câu ngay trước khi hết file (~60 ms) để bỏ khoảng lặng/khựng giữa các câu.
+        const els = [], mk = i => {
+          if (i >= segs.length) return null;
+          if (!els[i]) { const e = new Audio(); e.preload = 'auto'; e.preservesPitch = true; e.playbackRate = pr; e.src = url(segs[i][0]); els[i] = e; }
+          return els[i];
+        };
         const play = i => {
           if (my !== speakSeq) return;
           if (i >= segs.length) { hqEl = null; if (opts.onEnd) opts.onEnd(); return; }
-          const el = hqEl = new Audio(url(segs[i][0])); el.preservesPitch = true; el.playbackRate = pr;
+          const el = hqEl = mk(i); let moved = false;
+          const next = () => { if (moved) return; moved = true; el.ontimeupdate = el.onended = null; play(i + 1); };
           if (opts.onSentence) opts.onSentence(i, segs[i][1]);
-          el.onended = () => play(i + 1);
+          el.onended = next;
+          el.ontimeupdate = () => { if (el.duration && el.duration - el.currentTime < 0.06 * pr && i + 1 < segs.length) next(); };
           el.onerror = () => { g.audioFail(); if (hqEl === el) { hqEl = null; tts(segs.slice(i).map(x => x[1]).join(' '), accent, rate, { ...opts, noHq: true }); } };
-          if (segs[i + 1]) { const n = new Audio(); n.preload = 'auto'; n.src = url(segs[i + 1][0]); }
+          mk(i + 1); mk(i + 2);
           try { const r = el.play(); if (r && r.catch) r.catch(() => el.onerror && el.onerror()); } catch (e) { el.onerror(); }
         };
         play(0);
