@@ -48,6 +48,15 @@ export async function store(env, db, ch, kind, target, name, tok, exp, now) {
     ON CONFLICT(channel_id) DO UPDATE SET kind = excluded.kind, target_id = excluded.target_id, name = COALESCE(excluded.name, soc_tokens.name), enc = excluded.enc, last4 = excluded.last4, expires_at = excluded.expires_at, refreshed_at = excluded.refreshed_at, status = 'ok', err = NULL, updated = excluded.updated`,
     ch, kind, String(target), name, enc, last4(tok), exp, now, now);
 }
+/** Nhập token đã GIẢI MÃ từ GrabCast (CI ký HMAC, scripts: tools migrate): máy chủ tự mã hóa bằng KEYS_ENC_KEY của chính nó nên người nhập không cần giữ khóa này.
+ *  kind: fb (Page token) | igfb (IG đăng qua Page token – graph.facebook.com, không refresh). TikTok KHÔNG qua đường này (refresh token xoay → chỉ một bên được giữ). */
+export async function importToken(env, db, b, { now = Date.now() } = {}) {
+  const ch = String(b.channel_id || ''), p = platOfCh(ch), tok = String(b.token || '').trim(), kind = p === 'facebook_page' ? 'fb' : p === 'instagram' ? 'igfb' : '';
+  if (!CH.test(ch) || !kind || tok.length < 20 || tok.length > 600 || /\s/.test(tok) || !okId(b.target_id)) throw fail(400, 'bad-input');
+  if (!encReady(env)) throw fail(412, 'no-enc-key');
+  await store(env, db, ch, kind, b.target_id, null, tok, 0, now);
+  return { channel_id: ch, kind, target_id: String(b.target_id), last4: last4(tok) };
+}
 /** Quản trị: lưu token cho 1 kênh – kiểm bằng 1 lượt Graph (FB: GET page · IG: GET me) rồi mới mã hóa + ghi. */
 export async function setToken(env, db, b, { fetcher = fetch, now = Date.now() } = {}) {
   const ch = String(b.channel_id || ''), p = platOfCh(ch), tok = String(b.token || '').trim();
