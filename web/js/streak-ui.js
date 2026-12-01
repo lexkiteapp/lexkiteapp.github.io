@@ -26,7 +26,6 @@
 .pill.fire.flaming,.streak-flame.on{display:inline-flex;align-items:center;gap:.25rem;position:relative}
 .pill.fire.flaming i.flame-icon,.streak-flame i.flame-icon{display:inline-block;font-style:normal;will-change:transform,filter;animation:streakFlameBurn 1.6s ease-in-out infinite alternate}
 @keyframes streakFlameBurn{0%{transform:scale(1) rotate(-1deg);filter:drop-shadow(0 0 2px rgba(249,115,22,.4))}50%{transform:scale(1.12) rotate(2deg);filter:drop-shadow(0 0 7px rgba(234,88,12,.7))}100%{transform:scale(.96) rotate(-2deg);filter:drop-shadow(0 0 3px rgba(245,158,11,.5))}}
-.pill.fire.idle i.flame-icon{animation:none;filter:grayscale(.85)}
 .shimmer-fx,.pill-shimmer{position:relative}
 .shimmer-fx::after,.pill-shimmer::after{content:'';position:absolute;inset:0;border-radius:inherit;background:linear-gradient(90deg,transparent 0%,rgba(255,255,255,.16) 50%,transparent 100%) -100% 0/50% 100% no-repeat;animation:shimmerSweep 3s infinite ease-in-out;pointer-events:none}
 @keyframes shimmerSweep{0%{background-position:-100% 0}35%,100%{background-position:200% 0}}
