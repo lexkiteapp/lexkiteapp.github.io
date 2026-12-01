@@ -826,6 +826,7 @@ App.frPx = { en: 'cpack/fr/px-en.js', vi: 'cpack/fr/px-vi.js', es: 'cpack/fr/px-
         // Ghi chú học từ (soạn tiếng Việt): chỉ hiện khi đã dịch hết sang ngôn ngữ người học – không lộ tiếng Việt khi dịch chậm/lỗi
         unwait(view);
         // dịch hỏng → tiếng Anh viết tay (data-en)
+        if (to !== 'en' && nodes.some(x => x.isConnected && VI.test(x.nodeValue))) App.need('cxfb').then(() => CXFB.run(nodes, view)).catch(() => {});
         if (failed) view.querySelectorAll('.tr-wait[data-en]').forEach(el => { el.textContent = el.dataset.en; el.lang = 'en'; el.classList.remove('tr-wait'); });
         view.querySelectorAll('.an-ch:not([data-gl])').forEach(ch => { const g = ch.querySelector('.an-gl'); if (g && !g.classList.contains('tr-wait')) ch.dataset.gl = g.textContent; });
       } finally { busy = false; if (again) { again = false; setTimeout(pass, 0); } }
