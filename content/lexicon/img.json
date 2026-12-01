@@ -14798,6 +14798,32 @@
    "b": "42005512750",
    "repo": "m4"
   },
+  "auction#n": {
+   "h": "6dc7e7ad65068d97",
+   "url": "https://media.lexkite.com/vimg/6dc7e7ad65068d97.webp",
+   "alt": "auction",
+   "sv": "s1",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "kind": "scene",
+   "src": {
+    "tier": "ai",
+    "lic": "own",
+    "by": "Lexkite"
+   },
+   "q": {
+    "score": 0.345,
+    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "conf": 100,
+    "tries": 4
+   },
+   "ph": "eee01b99666c918e",
+   "at": "2026-12-01",
+   "b": "46579803432",
+   "repo": "m4"
+  },
   "audacious#adj": {
    "h": "87cbfe91a3c431bf",
    "url": "https://media.lexkite.com/vimg/87cbfe91a3c431bf.webp",
@@ -125565,6 +125591,32 @@
    "b": "42816802274",
    "repo": "m4"
   },
+  "mesmerism#n": {
+   "h": "9cdee8cf1db1a142",
+   "url": "https://media.lexkite.com/vimg/9cdee8cf1db1a142.webp",
+   "alt": "mesmerism",
+   "sv": "s1",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "kind": "scene",
+   "src": {
+    "tier": "ai",
+    "lic": "own",
+    "by": "Lexkite"
+   },
+   "q": {
+    "score": 0.367,
+    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "conf": 90,
+    "tries": 3
+   },
+   "ph": "ec49c79c91b29387",
+   "at": "2026-12-01",
+   "b": "46579803432",
+   "repo": "m4"
+  },
   "mess#n": {
    "h": "3dc09d951060c5f7",
    "url": "https://media.lexkite.com/vimg/3dc09d951060c5f7.webp",
@@ -140284,6 +140336,32 @@
    "ph": "edc3279cb4909b31",
    "at": "2026-10-31",
    "b": "41205453283",
+   "repo": "m4"
+  },
+  "orthodontics#n": {
+   "h": "67975342cfcd6409",
+   "url": "https://media.lexkite.com/vimg/67975342cfcd6409.webp",
+   "alt": "orthodontics",
+   "sv": "s1",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "kind": "scene",
+   "src": {
+    "tier": "ai",
+    "lic": "own",
+    "by": "Lexkite"
+   },
+   "q": {
+    "score": 0.321,
+    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "conf": 90,
+    "tries": 4
+   },
+   "ph": "ace724e2538b9696",
+   "at": "2026-12-01",
+   "b": "46579803432",
    "repo": "m4"
   },
   "orthopedics#n": {
@@ -174230,6 +174308,32 @@
    "ph": "e634dec3199d3138",
    "at": "2026-11-05",
    "b": "42082474448",
+   "repo": "m4"
+  },
+  "retinitis#n": {
+   "h": "8d4392b786e45589",
+   "url": "https://media.lexkite.com/vimg/8d4392b786e45589.webp",
+   "alt": "retinitis",
+   "sv": "s1",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "kind": "scene",
+   "src": {
+    "tier": "ai",
+    "lic": "own",
+    "by": "Lexkite"
+   },
+   "q": {
+    "score": 0.386,
+    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "conf": 90,
+    "tries": 1
+   },
+   "ph": "f5bab510498b89d5",
+   "at": "2026-12-01",
+   "b": "46579803432",
    "repo": "m4"
   },
   "retinopathy#n": {
