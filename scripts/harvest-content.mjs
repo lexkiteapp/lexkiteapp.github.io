@@ -59,7 +59,7 @@ if (!truncated && prev.length && list.length < prev.length * 0.6) { process.stde
 // câu cũ không thấy lượt này nhưng VẪN còn trong mã nguồn (nguyên câu hoặc 40 ký tự đầu, bỏ thẻ HTML) → giữ lại; chỉ bỏ câu đã thật sự xoá khỏi app.
 if (!truncated && prev.length) {
   const files = [];
-  for (const d of ['web/js', 'web/content', 'content']) { try { for (const f of fs.readdirSync(d, { recursive: true })) if (/\.(js|json)$/.test(f) && !/(^|\/)i18n(\/|$)/.test(d + '/' + f)) files.push(path.join(d, f)); } catch (e) { /* thiếu thư mục */ } }
+  for (const d of ['web/js', 'web/content', 'web/cpack', 'web/data', 'content']) { try { for (const f of fs.readdirSync(d, { recursive: true })) if (/\.(js|json)$/.test(f) && !/(^|\/)i18n(\/|$)/.test(d + '/' + f)) files.push(path.join(d, f)); } catch (e) { /* thiếu thư mục */ } }
   const src = files.map(f => { try { return fs.readFileSync(f, 'utf8'); } catch (e) { return ''; } }).join('\n').replace(/\\(["'])/g, '$1').replace(/<[^>]*>/g, '').replace(/\s+/g, ' ');
   const have = new Set(list), back = prev.filter(x => !have.has(x) && src.includes(x.replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').slice(0, 40)));
   if (back.length) { process.stderr.write(`⚠ ${back.length} câu không thấy lượt này nhưng còn trong mã nguồn – giữ lại\n`); list = [...new Set([...list, ...back])].sort(); }
