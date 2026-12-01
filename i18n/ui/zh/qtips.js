@@ -1,10 +1,8 @@
 /* UI zh – qtips (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["zh"] = Object.assign(D["zh"] || {}, {
-"Bẫy thường gặp":"常见陷阱",
 "Bắt đầu ôn 10 phút":"开始 10 分钟复习",
 "Chưa có dữ liệu. Làm một bài luyện Listening/Reading (IELTS, TOEIC hoặc TOEFL) để bắt đầu theo dõi.":"还没有数据。进行听力或阅读练习测试（雅思、托业或托福）以开始跟踪。",
 "Chọn đủ 2 đáp án (thứ tự không quan trọng, mỗi đáp án đúng được 1 điểm). Đọc kỹ cả 5 phương án; loại phương án được nhắc tới nhưng bị phủ định hoặc thuộc về người/đối tượng khác.":"准确选择 2 个答案（顺序无关紧要；每个正确答案得 1 分）。仔细阅读所有 5 个选项，并排除任何提到但被否认的选项，或者属于不同的人或事物的选项。",
-"Cách làm":"解题方法",
 "Câu hỏi về quan điểm của tác giả, không phải sự thật chung. YES: tác giả đồng ý; NO: tác giả phản đối; NOT GIVEN: tác giả không nêu ý kiến về điều đó. Để ý từ thể hiện thái độ (argue, claim, unfortunately…). Đáp án theo thứ tự trong bài.":"这些问题询问的是作者的观点，而不是一般事实。是：作者同意； NO：作者不同意； NOT GIVEN：作者对此不发表任何意见。寻找态度词（argue, claim, unfortunately…）。答案按照文章的顺序进行。",
 "Còn {n} phút":"还剩 {n} 分钟",
 "Dùng thời gian trước khi nghe để đọc câu hỏi và đoán loại thông tin cần điền (tên, số, ngày, giá…). Người nói hay tự sửa (“…no, sorry, it’s 15”) – ghi thông tin cuối cùng. Viết đúng chính tả và không vượt giới hạn số từ; đáp án theo thứ tự bài nghe.":"利用录音前的时间阅读问题并预测所需信息的类型（名称、号码、日期、价格……）。演讲者经常自我纠正（“…no, sorry, it’s 15”）——写下最终信息。拼写正确并保持在字数限制内；答案按照录音顺序排列。",
@@ -13,7 +11,6 @@
 "Giống Part 5 nhưng phải đọc câu trước và sau chỗ trống, nhất là với từ nối, thì của động từ và đại từ. Câu điền cả câu: chọn câu nối mạch ý với cả câu đứng trước và câu đứng sau.":"和第五部分一样，但是你必须阅读间隙之前和之后的句子，尤其是连接单词、动词时态和代词。对于句子插入间隙，选择与之前的句子和之后的句子都连接的句子。",
 "Gạch chân từ khóa trong câu hỏi trước khi đọc/nghe. Phương án lặp đúng từ trong bài thường là bẫy; đáp án đúng thường được diễn đạt lại. Trong Listening, người nói hay nhắc nhiều phương án – chọn ý cuối cùng được khẳng định.":"在阅读或聆听之前，请在问题中的关键词下划线。重复文本中完全相同的单词的选项通常是一个陷阱；正确答案通常会被解释。在听力中，演讲者经常会提到几个选项——选择最终确定的一个。",
 "Hết 10 phút! Xem tiến bộ của bạn":"10分钟到了！查看您的进步",
-"Mẹo ghi nhớ":"记忆小窍门",
 "Mẹo làm bài":"答题技巧",
 "Nghe thật kỹ từ để hỏi ở đầu câu (Who, When, Where, Why, How…). Loại câu trả lời lặp từ hoặc dùng từ phát âm giống câu hỏi. Câu trả lời gián tiếp (“Let me check”, “Ask Mr. Kim”) thường là đáp án đúng; câu hỏi Wh- không trả lời bằng Yes/No.":"仔细听开头的疑问词（谁、何时、何地、为什么、如何……）。排除重复单词或使用听起来像问题的单词的答案。间接答案（“Let me check”、“Ask Mr. Kim”）通常是正确的； Wh- 问题没有用 Yes/No 来回答。",
 "Nghe trọn câu và nhớ theo cụm ý, không nhớ từng từ. Nhắc lại đúng thứ tự, giữ trọng âm và ngữ điệu; nói rõ ràng quan trọng hơn nói nhanh.":"听整个句子并记住它的意思块，而不是逐字逐句地记住。以相同的顺序重复，保持重音和语调；说得清楚比说得快更重要。",

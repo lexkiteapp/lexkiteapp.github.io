@@ -1,10 +1,8 @@
 /* UI ja – qtips (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["ja"] = Object.assign(D["ja"] || {}, {
-"Bẫy thường gặp":"よくある落とし穴",
 "Bắt đầu ôn 10 phút":"10 分間の復習を始める",
 "Chưa có dữ liệu. Làm một bài luyện Listening/Reading (IELTS, TOEIC hoặc TOEFL) để bắt đầu theo dõi.":"まだデータがありません。追跡を開始するには、リスニングまたはリーディングの練習テスト (IELTS、TOEIC、または TOEFL) を実施してください。",
 "Chọn đủ 2 đáp án (thứ tự không quan trọng, mỗi đáp án đúng được 1 điểm). Đọc kỹ cả 5 phương án; loại phương án được nhắc tới nhưng bị phủ định hoặc thuộc về người/đối tượng khác.":"正確に 2 つの答えを選択してください (順序は関係ありません。正解ごとに 1 マークが加算されます)。 5 つの選択肢すべてを注意深く読み、言及されているが拒否されている選択肢、または別の人や物に属する選択肢を除外してください。",
-"Cách làm":"解き方",
 "Câu hỏi về quan điểm của tác giả, không phải sự thật chung. YES: tác giả đồng ý; NO: tác giả phản đối; NOT GIVEN: tác giả không nêu ý kiến về điều đó. Để ý từ thể hiện thái độ (argue, claim, unfortunately…). Đáp án theo thứ tự trong bài.":"これらの質問は、一般的な事実ではなく、筆者の見解について尋ねています。はい: 筆者も同意します。いいえ: 筆者は同意しません。 NOT GIVEN: 筆者はそれについて何も意見を述べていません。態度に関する単語 (argue, claim, unfortunately…) を探します。答えは文章の順序に従います。",
 "Còn {n} phút":"残り {n} 分",
 "Dùng thời gian trước khi nghe để đọc câu hỏi và đoán loại thông tin cần điền (tên, số, ngày, giá…). Người nói hay tự sửa (“…no, sorry, it’s 15”) – ghi thông tin cuối cùng. Viết đúng chính tả và không vượt giới hạn số từ; đáp án theo thứ tự bài nghe.":"録音前の時間を利用して質問を読み、必要な情報の種類 (名前、番号、日付、価格など) を予測します。講演者はしばしば自分自身を修正します (「…no, sorry, it’s 15」) - 最終情報を書きます。スペルを正しく入力し、文字数制限内に収めてください。回答は録音の順序に従います。",
@@ -13,7 +11,6 @@
 "Giống Part 5 nhưng phải đọc câu trước và sau chỗ trống, nhất là với từ nối, thì của động từ và đại từ. Câu điền cả câu: chọn câu nối mạch ý với cả câu đứng trước và câu đứng sau.":"パート 5 と同様ですが、特に単語、動詞時制、代名詞の接続については、ギャップの前後の文を読む必要があります。文の挿入ギャップについては、前の文と後の文の両方につながる文を選択します。",
 "Gạch chân từ khóa trong câu hỏi trước khi đọc/nghe. Phương án lặp đúng từ trong bài thường là bẫy; đáp án đúng thường được diễn đạt lại. Trong Listening, người nói hay nhắc nhiều phương án – chọn ý cuối cùng được khẳng định.":"読んだり聞いたりする前に、質問内のキーワードに下線を引いてください。テキストの単語をそのまま繰り返すオプションは、多くの場合罠です。正解は通常、言い換えられます。リスニングでは、講演者がいくつかの選択肢について言及することがよくありますが、最終的に確認されたものを選択してください。",
 "Hết 10 phút! Xem tiến bộ của bạn":"10分が経過しました！進捗状況を確認する",
-"Mẹo ghi nhớ":"覚えるコツ",
 "Mẹo làm bài":"解き方のコツ",
 "Nghe thật kỹ từ để hỏi ở đầu câu (Who, When, Where, Why, How…). Loại câu trả lời lặp từ hoặc dùng từ phát âm giống câu hỏi. Câu trả lời gián tiếp (“Let me check”, “Ask Mr. Kim”) thường là đáp án đúng; câu hỏi Wh- không trả lời bằng Yes/No.":"冒頭の疑問詞 (誰が、いつ、どこで、なぜ、どのように…) を注意深く聞いてください。単語を繰り返したり、質問と同じように聞こえる単語を使用した回答を除外します。間接的な答え (「Let me check」、「Ask Mr. Kim」) は多くの場合正しいです。 Wh- 質問には Yes/No では答えられません。",
 "Nghe trọn câu và nhớ theo cụm ý, không nhớ từng từ. Nhắc lại đúng thứ tự, giữ trọng âm và ngữ điệu; nói rõ ràng quan trọng hơn nói nhanh.":"文全体を聞いて、単語ごとではなく意味の塊として覚えてください。強勢とイントネーションを保ちながら、同じ順序で繰り返します。速く話すことよりも、はっきりと話すことが重要です。",
