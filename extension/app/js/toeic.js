@@ -38,10 +38,10 @@
     view.innerHTML = `
       <div class="page-head"><div><h1>💼 ${t('Luyện thi TOEIC')}</h1><p class="muted">${t('TOEIC Listening & Reading: từ vựng công sở – kinh doanh, luyện theo từng Part và thi thử có quy đổi điểm. Đề tự biên soạn theo đúng cấu trúc đề thi.')}</p></div></div>
       <div class="grid g2">
-        <div class="card hero-main" style="background:linear-gradient(135deg,#0ea5a4,#1e40af)">
-          <h2 style="color:#fff;margin:0">🏁 ${t('Thi thử Listening + Reading')}</h2>
-          <p style="color:#e0f2fe;margin:.4rem 0 .8rem">${t('Làm trọn bộ câu hỏi, chấm tự động và quy đổi điểm 10–990 (ước tính).')}</p>
-          <div class="row">${best.total ? `<span class="chip" style="background:rgba(255,255,255,.2);color:#fff">${t('Cao nhất: {n}/990', { n: best.total })}</span>` : ''}<a class="btn primary lg" href="#/toeic-test/${fullT}">${t('Thi thử Test {n}', { n: fullT })} →</a></div>
+        <div class="card hero-main">
+          <h2 style="margin:0">🏁 ${t('Thi thử Listening + Reading')}</h2>
+          <p style="margin:.4rem 0 .8rem">${t('Làm trọn bộ câu hỏi, chấm tự động và quy đổi điểm 10–990 (ước tính).')}</p>
+          <div class="row">${best.total ? `<span class="chip hero-chip">${t('Cao nhất: {n}/990', { n: best.total })}</span>` : ''}<a class="btn primary lg" href="#/toeic-test/${fullT}">${t('Thi thử Test {n}', { n: fullT })} →</a></div>
         </div>
         <div class="card">
           <h3 style="margin-top:0">📚 ${t('Từ vựng TOEIC (TSL)')}</h3>
@@ -77,12 +77,13 @@
   routes['toeic-r'] = function (id, query) {
     const tst = T().reading.find(x => x.id === id);
     if (!tst) return routes.toeic();
+    const howto = p => { const H = (window.TOEIC_HOWTO || {})['p' + p]; if (!H) return ''; const x = v => esc(QE.exT(v)); return `<details class="qtip"><summary>📖 ${t('Cách làm')} · Part ${p}</summary>${H.map(k => `<div class="small" style="margin:.6rem 0"><span class="chip" translate="no">${esc(k.chip)}</span><p style="margin:.3rem 0"><b>${t('Cách làm')}:</b> ${x(k.how)}</p><p style="margin:.3rem 0"><b>${t('Bẫy thường gặp')}:</b> ${x(k.trap)}</p><p style="margin:.3rem 0"><b>${t('Mẹo ghi nhớ')}:</b> ${x(k.tip)}</p><p style="margin:.3rem 0" translate="no">❌ <s>${esc(k.ex.wrong)}</s><br>✅ ${esc(k.ex.right)}</p><p class="muted" style="margin:.3rem 0">${x(k.ex.why)}</p></div>`).join('')}</details>`; };
     const part = +(query.get('part') || 5), pt = tst.parts.find(x => x.part === part);
     if (!pt) return routes.toeic();
     const units = unitsOf(pt);
     view.innerHTML = `<a href="#/toeic" class="small">← TOEIC</a>
       <div class="page-head" style="margin-top:.4rem"><div><div class="tiny muted">${esc(tst.title)} · Part ${part}</div><h1 style="margin:.2rem 0">${esc(pt.title)}</h1><p class="muted small">${esc(pt.instr || '')}</p></div></div>
-      ${window.QT ? QT.box('p' + part, true) : ''}
+      ${window.QT ? QT.box('p' + part, true) : ''}${howto(part)}
       <div id="tq">${units.map(unitHtml).join('')}</div>
       <div class="row mk-nav" style="margin-top:1rem"><button class="btn primary" id="tSub" data-lk-primary>✅ ${t('Nộp bài & xem giải thích')}</button><div class="row" style="margin-left:auto">${tst.parts.map(x => `<a class="chip ${x.part === part ? 'on' : ''}" href="#/toeic-r/${tst.id}?part=${x.part}" ${x.part === part ? 'aria-current="page"' : ''} style="min-height:44px;display:inline-flex;align-items:center">Part ${x.part}</a>`).join('')}</div></div>
       <div id="tRes" style="margin-top:1rem"></div>`;

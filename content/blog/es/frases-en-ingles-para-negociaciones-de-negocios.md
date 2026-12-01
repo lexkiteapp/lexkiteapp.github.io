@@ -18,7 +18,7 @@ qualityScore: 95
 
 Participar en una negociación comercial con socios internacionales o proveedores extranjeros exige una sólida preparación táctica y una cuidada diplomacia lingüística. Muchos líderes comerciales y gestores de compras poseen un dominio técnico excepcional, pero al sentarse a la mesa de reuniones les cuesta suavizar una contraoferta, destrabar desacuerdos sobre precios o proteger los márgenes de su empresa sin generar fricciones culturales innecesarias.
 
-Dominar un conjunto estratégico de **negociación en inglés frases** te otorgará la seguridad y el aplomo necesarios para conducir cualquier conversación de negocios hacia un desenlace favorable. Negociar en el plano corporativo no es una batalla dialéctica donde una parte aplasta a la otra, sino un proceso colaborativo diseñado para alcanzar un acuerdo donde ambas partes salgan beneficiadas (*win-win agreement*). Para reforzar tu vocabulario general, consulta nuestros recursos de [vocabulario en inglés](/es/tu-vung/).
+Dominar un conjunto estratégico de **negociación en inglés frases** te otorgará la seguridad y el aplomo necesarios para conducir cualquier conversación de negocios hacia un desenlace favorable. Negociar en el plano corporativo no es una batalla dialéctica donde una parte aplasta a la otra, sino un proceso colaborativo diseñado para alcanzar un acuerdo donde ambas partes salgan beneficiadas (*win-win agreement*). Para reforzar tu vocabulario general, consulta nuestros recursos de [vocabulario en inglés](/en/vocabulary/).
 
 ## Las 4 etapas de una negociación comercial internacional
 

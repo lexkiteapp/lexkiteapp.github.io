@@ -18,7 +18,7 @@ qualityScore: 95
 
 Verhandlungen über Vergütungspakete in internationalen Konzernen erfordern diplomatisches Feingefühl, solide Sachargumente und ausgeprägte emotionale Selbstkontrolle. Eine gezielte **gehaltsverhandlung auf englisch** versetzt Fach- und Führungskräfte in die Lage, ihre technischen Errungenschaften überzeugend darzulegen, Gehaltserwartungen an globalen Marktstandards auszurichten und attraktive Vergütungsbestandteile zu vereinbaren, ohne das Vertrauensverhältnis zum Management zu belasten.
 
-Ganz gleich, ob Sie ein neues Vertragsangebot prüfen oder sich auf ein jährliches Leistungsgespräch vorbereiten: Ein methodisches Vorgehen verwandelt ein potenziell heikles Geldthema in einen sachlichen, beiderseits vorteilhaften Geschäftsdialog. Zur systematischen Festigung Ihres Führungs- und Verhandlungswortschatzes lohnt sich ein Blick in die [Englisch-Vokabelsammlung von Lexkite](/de/vocabulary/).
+Ganz gleich, ob Sie ein neues Vertragsangebot prüfen oder sich auf ein jährliches Leistungsgespräch vorbereiten: Ein methodisches Vorgehen verwandelt ein potenziell heikles Geldthema in einen sachlichen, beiderseits vorteilhaften Geschäftsdialog. Zur systematischen Festigung Ihres Führungs- und Verhandlungswortschatzes lohnt sich ein Blick in die [Englisch-Vokabelsammlung von Lexkite](/en/vocabulary/).
 
 In diesem fundierten Leitfaden stellen wir ein praxiserprobtes 4-Phasen-Modell vor, analysieren wirkungsvolle englische Formulierungen für Gegenangebote und betrachten ein realistisches Verhandlungsgespräch zwischen einem Lead Engineer für funktionale Sicherheit im Automobilsektor und einer Personalleiterin.
 

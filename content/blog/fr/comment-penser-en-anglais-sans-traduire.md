@@ -141,7 +141,7 @@ Pour habituer votre cerveau à rester dans l'espace mental de l'anglais, appliqu
 | **Appareils en anglais** | Passez votre smartphone, votre ordinateur, vos réseaux sociaux et vos logiciels en anglais. | Confrontation passive et répétée avec le vocabulaire opérationnel. |
 | **La technique du Shadowing** | Écoutez un podcast ou une vidéo et répétez les phrases à voix haute avec une seconde de décalage. | Automatisation des mouvements de la bouche et de la prosodie anglaise. |
 
-Pour perfectionner votre aisance dans des scénarios de dialogue réels, découvrez notre [Module de préparation Speaking](/speaking/).
+Pour perfectionner votre aisance dans des scénarios de dialogue réels, découvrez notre [Module de préparation Speaking](/en/speaking/).
 
 ## Tableau comparatif : Réflexe de traduction vs. Pensée directe
 

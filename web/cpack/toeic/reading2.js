@@ -8,9 +8,9 @@
       groups: [ { type: 'mcq', instr: '', items: [
         { n: 101, q: 'Dr. Alvarez reviewed the clinical data ------- before approving the final report.', options: ['cautious', 'cautiousness', 'to care', 'carefully'], a: 3, cue: 'reviewed the clinical data',
           explain: 'Cần trạng từ bổ nghĩa cho động từ "reviewed" → "carefully" (một cách cẩn thận). "careful" là tính từ, "care/carefulness" là danh từ.' },
-        { n: 102, q: 'Silverline Airways ------- three new routes to Southeast Asia last quarter.', options: ['launches', 'will launch', 'launched', 'is launching'], a: 2, cue: 'last quarter',
+        { n: 102, q: 'Silverline Airways ------- three new routes to Southeast Asia last quarter.', options: ['launched', 'will launch', 'launches', 'is launching'], a: 0, cue: 'last quarter',
           explain: '"last quarter" (quý trước) chỉ quá khứ → quá khứ đơn "launched".' },
-        { n: 103, q: 'Please forward any questions about the new travel policy ------- Ms. Delacroix in Human Resources.', options: ['to', 'at', 'from', 'with'], a: 0, cue: 'forward any questions',
+        { n: 103, q: 'Please forward any questions about the new travel policy ------- Ms. Delacroix in Human Resources.', options: ['at', 'to', 'from', 'with'], a: 1, cue: 'forward any questions',
           explain: 'Cụm "forward something TO somebody" = chuyển cái gì đến ai → "to".' },
         { n: 104, q: 'The conference organizers thanked ------- volunteers for their hard work during the three-day event.', options: ['they', 'them', 'themselves', 'their'], a: 3, cue: 'volunteers',
           explain: 'Trước danh từ "volunteers" cần tính từ sở hữu → "their". "they/them/themselves" không đứng trước danh từ.' },

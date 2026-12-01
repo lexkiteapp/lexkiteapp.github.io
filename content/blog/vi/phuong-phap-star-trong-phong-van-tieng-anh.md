@@ -111,7 +111,7 @@ Sử dụng những động từ hành động mạnh mẽ và chính xác sẽ 
 | **pioneer** | Tiên phong phát triển | *"I pioneered the adoption of automated end-to-end integration test suites."* |
 | **quantify** | Định lượng, đo lường bằng con số | *"I quantified risk exposures and presented a probabilistic cost model to the CFO."* |
 
-Để mở rộng thêm vốn từ vựng chuyên ngành trong phỏng vấn và công việc, bạn có thể tham khảo [kho từ vựng tiếng Anh chuyên sâu của Lexkite](/vi/tu-vung/) để tích lũy các thuật ngữ chuẩn quốc tế.
+Để mở rộng thêm vốn từ vựng chuyên ngành trong phỏng vấn và công việc, bạn có thể tham khảo [kho từ vựng tiếng Anh chuyên sâu của Lexkite](/tu-vung/) để tích lũy các thuật ngữ chuẩn quốc tế.
 
 ---
 

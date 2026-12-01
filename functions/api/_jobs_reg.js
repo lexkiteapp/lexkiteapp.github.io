@@ -1478,6 +1478,25 @@ export const REG = {
    "lease": false
   },
   {
+   "id": "social-reconcile",
+   "workflow": "social-reconcile.yml",
+   "cron": [
+    "17 * * * *"
+   ],
+   "priority": "publishing",
+   "resources": [
+    "grabcast_social",
+    "d1_main"
+   ],
+   "minutes": 2,
+   "est": {
+    "grabcast_social_calls": 10,
+    "d1_main_reads": 200,
+    "d1_main_writes": 20
+   },
+   "lease": false
+  },
+  {
    "id": "social-coverage",
    "workflow": "social-coverage.yml",
    "cron": [

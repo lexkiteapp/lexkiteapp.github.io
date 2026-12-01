@@ -91,7 +91,7 @@ Debes reescribir una oración usando entre 3 y 6 palabras obligatorias con una p
 - **Estructuras causativas y pasivas avanzadas:** *He is believed to have left the country.*
 - **Condicionales mixtos:** *If I had known, I would be working there now.*
 
-Practica estas estructuras complejas revisando las reglas de [gerundio o infinitivo en inglés](/es/blog/gerundio-o-infinitivo-en-ingles/) y consultando nuestras guías de [gramática formal](/ngu-phap/).
+Practica estas estructuras complejas revisando las reglas de [gerundio o infinitivo en inglés](/es/blog/gerundio-o-infinitivo-en-ingles/) y consultando nuestras guías de [gramática formal](/en/grammar/).
 
 ## Writing: El arte del ensayo formal y los textos profesionales
 
@@ -104,7 +104,7 @@ Debes redactar un ensayo argumentativo analizando dos de los tres puntos proporc
 - Utiliza conectores avanzados: *Moreover*, *Furthermore*, *Consequently*, *Notwithstanding*.
 - Emplea estructuras pasivas para evitar el uso excesivo del pronombre "I": *It is widely acknowledged that...* en vez de *I think that...*.
 
-Para ver ejemplos de ensayos con puntuaciones equivalentes de banda alta, revisa nuestros [consejos para IELTS Writing Task 2](/es/blog/consejos-ielts-writing-task-2/) y compara los criterios de evaluación en los [modelos de redacción](/samples/).
+Para ver ejemplos de ensayos con puntuaciones equivalentes de banda alta, revisa nuestros [consejos para IELTS Writing Task 2](/es/blog/consejos-ielts-writing-task-2/) y compara los criterios de evaluación en los [modelos de redacción](/en/samples/).
 
 ### Parte 2 (Elección): Report, Proposal, Review o Letter
 Puedes elegir qué formato redactar según tus fortalezas. Para perfiles corporativos y universitarios, el **Report** (informe objetivo con encabezados claros y recomendaciones) o la **Proposal** (propuesta persuasiva estructurada) suelen ser opciones que impresionan a los correctores si mantienes un formato visual profesional con subtítulos.

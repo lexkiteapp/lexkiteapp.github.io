@@ -125,7 +125,7 @@ La conclusion doit laisser une impression nette et durable dans l'esprit de vos 
 - **Si vous n'avez pas le chiffre exact :** *I don't have the exact figure at hand right now, but I will gladly follow up with you by email this afternoon.*
 - **Si la question est hors sujet :** *That raises a very interesting issue, though it slightly exceeds the scope of today's meeting. Perhaps we could discuss it offline.*
 
-Pour que votre élocution sonne de façon mélodieuse et naturelle sans saccades, travaillez également les liaisons de mots en suivant nos conseils sur le [connected speech anglais](/fr/blog/connected-speech-anglais-liaisons-et-rythme/). Consultez aussi notre espace dédié à la [pratique de l oral](/speaking/) pour affiner votre intonation.
+Pour que votre élocution sonne de façon mélodieuse et naturelle sans saccades, travaillez également les liaisons de mots en suivant nos conseils sur le [connected speech anglais](/fr/blog/connected-speech-anglais-liaisons-et-rythme/). Consultez aussi notre espace dédié à la [pratique de l oral](/en/speaking/) pour affiner votre intonation.
 
 {{cta: /app/#/speaking | Travailler ses présentations orales}}
 

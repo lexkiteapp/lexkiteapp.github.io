@@ -18,7 +18,7 @@ qualityScore: 95
 
 Participer à des discussions de rémunération au sein d'une multinationale exige un sens aigu de la diplomatie, des arguments factuels solides et une maîtrise émotionnelle sans faille. Réussir une **négociation salariale en anglais** permet aux ingénieurs et cadres dirigeants de valoriser leurs réalisations techniques, d'aligner leurs prétentions sur les grilles de rémunération internationales et d'obtenir des packages stimulants sans susciter de tensions relationnelles.
 
-Qu'il s'agisse d'évaluer une promesse d'embauche initiale ou de préparer l'entretien annuel d'évaluation, structurer vos échanges transforme une situation potentiellement délicate en un partenariat stratégique pérenne. Pour enrichir votre vocabulaire managérial avant vos rendez-vous cruciaux, consultez la plateforme de [vocabulaire en anglais sur Lexkite](/fr/vocabulary/).
+Qu'il s'agisse d'évaluer une promesse d'embauche initiale ou de préparer l'entretien annuel d'évaluation, structurer vos échanges transforme une situation potentiellement délicate en un partenariat stratégique pérenne. Pour enrichir votre vocabulaire managérial avant vos rendez-vous cruciaux, consultez la plateforme de [vocabulaire en anglais sur Lexkite](/en/vocabulary/).
 
 Dans ce guide approfondi, nous détaillons la méthodologie en quatre étapes pour formuler des contre-propositions équilibrées, analysons les composantes de la rémunération totale et étudions un dialogue authentique entre un architecte en sécurité cloud Zero-Trust et une directrice des ressources humaines.
 

@@ -18,7 +18,7 @@ qualityScore: 95
 
 Participating in multinational meetings or collaborating with cross-border project teams requires clear, diplomatic, and decisive communication. Many capable professionals feel hesitant during international conference calls—not because they lack technical expertise, but because they worry about choosing the right tone, cutting in without sounding rude, or articulating constructive disagreement under time pressure.
 
-Mastering targeted **business english meeting phrases** transforms your presence in both virtual and in-person discussions. High-stakes corporate meetings are rarely about showcasing overly intricate grammar. Instead, they reward participants who structure their interventions clearly, ask clarifying questions politely, and align teams around concrete outcomes. For broader career vocabulary, explore our comprehensive [English vocabulary resources](/en/tu-vung/) and our guide on [daily English conversation sentences](/en/blog/daily-english-conversation-sentences-guide/).
+Mastering targeted **business english meeting phrases** transforms your presence in both virtual and in-person discussions. High-stakes corporate meetings are rarely about showcasing overly intricate grammar. Instead, they reward participants who structure their interventions clearly, ask clarifying questions politely, and align teams around concrete outcomes. For broader career vocabulary, explore our comprehensive [English vocabulary resources](/en/vocabulary/) and our guide on [daily English conversation sentences](/en/blog/daily-english-conversation-sentences-guide/).
 
 ## Why Targeted Business English Meeting Phrases Matter
 

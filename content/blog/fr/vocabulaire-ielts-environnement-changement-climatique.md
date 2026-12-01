@@ -166,7 +166,7 @@ Examinons comment combiner harmonieusement ces collocations dans un paragraphe a
 - **Écoute active et dictée** : Développez votre oreille grâce à la [Dictée en anglais pour progresser en listening](/fr/blog/dictee-en-anglais-ameliorer-comprehension-orale/)
 - **Poser des questions** : Structurez vos formulations avec [Poser des questions en anglais : règles 5W1H](/fr/blog/poser-des-questions-en-anglais-regles/)
 - **Dictionnaires unilingues** : Gagnez en précision via [Utiliser un dictionnaire anglais unilingue](/fr/blog/utiliser-dictionnaire-anglais-unilingue/)
-- **Conversations authentiques** : Découvrez des dialogues réels dans [Échantillons de conversations en anglais](/samples/)
+- **Conversations authentiques** : Découvrez des dialogues réels dans [Échantillons de conversations en anglais](/en/samples/)
 
 {{youtube: | Vocabulaire IELTS Environnement et Collocations Académiques Band 8}}
 

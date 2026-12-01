@@ -154,7 +154,7 @@ Payment Milestones:
 | **turnkey** | 形容词 | 现成可用的，交钥匙工程 | *"We provide a complete turnkey solution encompassing equipment, algorithms, and training."* |
 | **recoup** | 动词 | 收回，挽回投资成本 | *"Clients typically recoup total capital outlays within seven to nine months of launch."* |
 
-若想系统夯实专业英语词汇量，推荐探索[Lexkite词汇库](/zh/tu-vung/)，按照欧洲语言共同参考框架（CEFR）分级高效记忆商务核心词。
+若想系统夯实专业英语词汇量，推荐探索[Lexkite词汇库](/en/vocabulary/)，按照欧洲语言共同参考框架（CEFR）分级高效记忆商务核心词。
 
 ---
 

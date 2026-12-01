@@ -144,7 +144,7 @@ Salah satu tantangan terbesar saat belajar otodidak adalah mengetahui apakah car
 - **Berpikir tanpa menerjemahkan**: Biasakan otak merespons spontan dengan [Cara berpikir dalam bahasa Inggris tanpa menerjemahkan](/id/blog/cara-berpikir-dalam-bahasa-inggris-tanpa-menerjemahkan/)
 - **Kamus monolingual**: Perdalam nuansa kata lewat [Cara menggunakan kamus bahasa Inggris monolingual](/id/blog/cara-menggunakan-kamus-bahasa-inggris-monolingual/)
 - **Variasi kalimat tingkat lanjut**: Tingkatkan tata bahasa dengan [Kalimat kompleks IELTS Writing Task 2](/id/blog/kalimat-kompleks-ielts-writing-task-2/)
-- **Bank contoh kalimat kontekstual**: Eksplorasi ungkapan percakapan di [koleksi kalimat kontekstual](/samples/)
+- **Bank contoh kalimat kontekstual**: Eksplorasi ungkapan percakapan di [koleksi kalimat kontekstual](/en/samples/)
 
 {{youtube: | Teknik Shadowing Bahasa Inggris 5 Langkah Lancar Bicara}}
 

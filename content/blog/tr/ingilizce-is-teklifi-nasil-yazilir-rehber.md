@@ -152,7 +152,7 @@ Sözleşme şartlarının müzakeresi ve olası uyuşmazlıkların çözümünde
 | **turnkey** | Sıfat | Anahtar teslim, çalışmaya hazır | *"We deliver a complete turnkey solution covering hardware, software, and training."* |
 | **recoup** | Fiil | Amorti etmek, geri kazanmak | *"Clients typically recoup their total capital outlays within eight operating months."* |
 
-Kelime haznenizi genişletmek ve iş İngilizcesine hakimiyetinizi pekiştirmek için [Lexkite kelime kütüphanesini](/tr/tu-vung/) düzenli olarak ziyaret edebilirsiniz.
+Kelime haznenizi genişletmek ve iş İngilizcesine hakimiyetinizi pekiştirmek için [Lexkite kelime kütüphanesini](/en/vocabulary/) düzenli olarak ziyaret edebilirsiniz.
 
 ---
 

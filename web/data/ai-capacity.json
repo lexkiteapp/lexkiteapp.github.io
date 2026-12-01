@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T08:30:17.628Z",
+ "updated": "2026-12-01T06:28:57.552Z",
  "measured": {
   "_at": "2026-10-24",
   "gemini": {
@@ -44,11 +44,11 @@
    "judgeB": 0
   },
   "explain": {
-   "gen": 3753,
-   "genGeminiOnly": 3753,
-   "judgeA": 3030,
-   "judgeB": 3030,
-   "items": 2005
+   "gen": 3998,
+   "genGeminiOnly": 3998,
+   "judgeA": 3210,
+   "judgeB": 3210,
+   "items": 2132
   },
   "scriptBank": {
    "scripts": 21323,
@@ -61,9 +61,9 @@
    "perDay": 400
   },
   "total": {
-   "gen": 4820,
-   "genGeminiOnly": 3753,
-   "judge": 7127
+   "gen": 5065,
+   "genGeminiOnly": 3998,
+   "judge": 7487
   }
  },
  "table": [

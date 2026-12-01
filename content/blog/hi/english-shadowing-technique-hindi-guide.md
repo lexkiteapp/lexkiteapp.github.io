@@ -155,7 +155,7 @@ Band 8 या 9 स्तर के मॉडल उत्तरों का �
 - **कनेक्टेड स्पीच के नियम**: शब्दों को जोड़ने के लिए [Connected Speech Rules in English](/hi/blog/connected-speech-rules-in-english-hindi/) समझें
 - **बिना अनुवाद के सोचना**: अंग्रेजी में सोचने के लिए [English me Kaise Soche Without Translation](/hi/blog/english-me-kaise-soche-without-translation/) का अभ्यास करें
 - **उच्चारण चार्ट**: ध्वनियों की सही पहचान के लिए [English IPA Chart Pronunciation Guide](/hi/blog/english-ipa-chart-pronunciation-guide-hindi/) का लाभ उठाएं
-- **प्रामाणिक वाक्य बैंक**: रोजमर्रा की बातचीत के उदाहरणों के लिए हमारे [प्रामाणिक उदाहरण वाक्य बैंक](/samples/) को देखें
+- **प्रामाणिक वाक्य बैंक**: रोजमर्रा की बातचीत के उदाहरणों के लिए हमारे [प्रामाणिक उदाहरण वाक्य बैंक](/en/samples/) को देखें
 
 {{youtube: | Shadowing Technique से English बोलना सीखें 5 आसान स्टेप्स}}
 

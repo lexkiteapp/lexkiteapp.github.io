@@ -58,7 +58,7 @@ quiz: [
 
 然而，缩写的恰当使用是一把双刃剑：在正确的语境下它代表着干练和高效，但若在不合时宜的场合乱用，轻则显得轻浮失礼，重则造成跨国业务协作脱节。向外部潜在客户发送大量内部黑话会让对方摸不着头脑，而未能准确读懂外方团队给出的截止时间代码更可能直接导致重大交付延期。
 
-为了系统提升商务信函撰写质量，建议结合阅读 [商务英语邮件格式与写作技巧](/zh/blog/shang-wu-ying-yu-you-jian-ge-shi/)，并积累地道的 [商务英语职场常用习语](/zh/blog/shang-wu-ying-yu-xi-yu-zhi-chang/)。更多核心行业专业术语也可以在Lexkite的 [词汇分类目录](/vocabulary/) 中按需复习。
+为了系统提升商务信函撰写质量，建议结合阅读 [商务英语邮件格式与写作技巧](/zh/blog/shang-wu-ying-yu-you-jian-ge-shi/)，并积累地道的 [商务英语职场常用习语](/zh/blog/shang-wu-ying-yu-xi-yu-zhi-chang/)。更多核心行业专业术语也可以在Lexkite的 [词汇分类目录](/en/vocabulary/) 中按需复习。
 
 ![在Lexkite词典中查询单词resilient并查看IPA音标和商务例句](media:dict "在Lexkite数字词典中查询学术与商业词汇resilient的IPA国际音标并查看真实商务语境例句")
 
