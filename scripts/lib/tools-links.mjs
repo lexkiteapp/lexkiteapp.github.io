@@ -33,4 +33,4 @@ export const blogToolBox = p => {
   if (!out.length) return '';
   return `<aside class="tool-links" aria-label="${esc(s.nav.tools)}"><p class="tl-h">${esc(s.nav.tools)}</p><ul>${out.map(([u, n, d]) => `<li><a href="${u}">${esc(n)}</a><br><small>${esc(d)}</small></li>`).join('')}</ul></aside>`;
 };
-export const TOOL_BOX_CSS = '.tool-links{margin:1.5rem 0;padding:.9rem 1.1rem;border:1px solid var(--line);border-radius:12px;background:var(--surface)}.tool-links .tl-h{margin:0 0 .4rem;font-weight:700}.tool-links ul{margin:0;padding-inline-start:1.1rem}.tool-links li{margin:.35rem 0}.tool-links a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}.tool-links small{color:var(--muted)}';
+export const TOOL_BOX_CSS = '.tool-links{margin:1.5rem 0;padding:.9rem 1.1rem;border:1px solid var(--line);border-radius:12px;background:var(--surface)}.tool-links .tl-h{margin:0 0 .4rem;font-weight:700}.tool-links ul{margin:0;padding-inline-start:1.1rem}.tool-links li{margin:.35rem 0}.tool-links a{display:inline-flex;align-items:center;min-height:44px;min-width:44px;font-weight:600}.tool-links small{color:var(--muted)}';
