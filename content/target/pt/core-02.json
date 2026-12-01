@@ -1,0 +1,4639 @@
+{
+ "v": 1,
+ "tl": "pt",
+ "variant": "pt-BR",
+ "status": "reviewed",
+ "source": {
+  "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 pt_br_50k",
+  "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/pt_br/pt_br_50k.txt",
+  "license": "CC BY-SA 4.0 (dữ liệu) – chỉ dùng thứ hạng để chọn từ; ghi công trong spec"
+ },
+ "words": [
+  {
+   "word": "não",
+   "pos": "adv",
+   "ipa": "nɐ̃w̃",
+   "gl": {
+    "vi": "không",
+    "en": "no/not",
+    "es": "no",
+    "pt": "não",
+    "fr": "non",
+    "de": "nein",
+    "id": "tidak",
+    "th": "ไม่",
+    "zh": "不",
+    "ja": "いいえ",
+    "ko": "아니오",
+    "hi": "नहीं",
+    "ar": "لا",
+    "ru": "нет",
+    "tr": "hayır"
+   },
+   "ex": {
+    "pt": "Eu não gosto de café.",
+    "en": "I don't like coffee."
+   },
+   "rank": 2,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "gemini-3.8-flash"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "spot": true
+   }
+  },
+  {
+   "word": "um",
+   "pos": "num",
+   "ipa": "ũ",
+   "gl": {
+    "vi": "một",
+    "en": "one/a",
+    "es": "uno/una",
+    "pt": "um",
+    "fr": "un",
+    "de": "ein",
+    "id": "satu",
+    "th": "หนึ่ง",
+    "zh": "一",
+    "ja": "一つ",
+    "ko": "하나",
+    "hi": "एक",
+    "ar": "واحد",
+    "ru": "один",
+    "tr": "bir"
+   },
+   "ex": {
+    "pt": "Eu tenho um livro.",
+    "en": "I have a book."
+   },
+   "rank": 10,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "gemini-3.8-flash"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "se",
+   "pos": "pron",
+   "ipa": "si",
+   "gl": {
+    "vi": "mình",
+    "en": "himself/herself/itself",
+    "es": "se",
+    "pt": "se",
+    "fr": "se",
+    "de": "sich",
+    "id": "diri",
+    "th": "ตัวเอง",
+    "zh": "自己",
+    "ja": "自分",
+    "ko": "자신",
+    "hi": "खुद",
+    "ar": "نفسه",
+    "ru": "себя",
+    "tr": "kendisi"
+   },
+   "ex": {
+    "pt": "Ele se chama João.",
+    "en": "He is called João."
+   },
+   "rank": 14,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "gemini-3.8-flash"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "mas",
+   "pos": "conj",
+   "ipa": "mas",
+   "gl": {
+    "vi": "nhưng",
+    "en": "but",
+    "es": "pero",
+    "pt": "mas",
+    "fr": "mais",
+    "de": "aber",
+    "id": "tapi",
+    "th": "แต่",
+    "zh": "但是",
+    "ja": "しかし",
+    "ko": "하지만",
+    "hi": "लेकिन",
+    "ar": "لكن",
+    "ru": "но",
+    "tr": "ama"
+   },
+   "ex": {
+    "pt": "Eu quero ir, mas estou cansado.",
+    "en": "I want to go, but I am tired."
+   },
+   "rank": 22,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "gemini-3.8-flash"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "no",
+   "pos": "prep",
+   "ipa": "no",
+   "gl": {
+    "vi": "trong",
+    "en": "in the/on the",
+    "es": "en el",
+    "pt": "no",
+    "fr": "dans le",
+    "de": "im",
+    "id": "di dalam",
+    "th": "ใน",
+    "zh": "在",
+    "ja": "で",
+    "ko": "에",
+    "hi": "में",
+    "ar": "في الـ",
+    "ru": "в",
+    "tr": "içinde"
+   },
+   "ex": {
+    "pt": "Ele está no carro.",
+    "en": "He is in the car."
+   },
+   "rank": 26,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "gemini-3.8-flash"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "wikt": "từ loại prep ↔ contraction/pron"
+   }
+  },
+  {
+   "word": "sim",
+   "pos": "adv",
+   "ipa": "sĩ",
+   "gl": {
+    "vi": "có",
+    "en": "yes",
+    "es": "sí",
+    "pt": "sim",
+    "fr": "oui",
+    "de": "ja",
+    "id": "ya",
+    "th": "ใช่",
+    "zh": "是",
+    "ja": "はい",
+    "ko": "예",
+    "hi": "हाँ",
+    "ar": "نعم",
+    "ru": "да",
+    "tr": "evet"
+   },
+   "ex": {
+    "pt": "Sim, eu entendo.",
+    "en": "Yes, I understand."
+   },
+   "rank": 30,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "gemini-3.8-flash"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "meu",
+   "pos": "det",
+   "ipa": "ˈmew",
+   "gl": {
+    "vi": "của tôi",
+    "en": "my",
+    "es": "mi",
+    "pt": "meu",
+    "fr": "mon/ma",
+    "de": "mein",
+    "id": "milik saya",
+    "th": "ของฉัน",
+    "zh": "我的",
+    "ja": "私の",
+    "ko": "내",
+    "hi": "मेरा",
+    "ar": "لي",
+    "ru": "мой",
+    "tr": "benim"
+   },
+   "ex": {
+    "pt": "Este é o meu livro.",
+    "en": "This is my book."
+   },
+   "rank": 34,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "então",
+   "pos": "adv",
+   "ipa": "ẽˈtɐ̃w̃",
+   "gl": {
+    "vi": "thì",
+    "en": "then",
+    "es": "entonces",
+    "pt": "então",
+    "fr": "alors",
+    "de": "dann",
+    "id": "kemudian",
+    "th": "แล้ว",
+    "zh": "然后",
+    "ja": "それから",
+    "ko": "그럼",
+    "hi": "तो",
+    "ar": "ثم",
+    "ru": "тогда",
+    "tr": "sonra"
+   },
+   "ex": {
+    "pt": "Então, vamos começar.",
+    "en": "Then, let's start."
+   },
+   "rank": 46,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "já",
+   "pos": "adv",
+   "ipa": "ʒa",
+   "gl": {
+    "vi": "đã",
+    "en": "already",
+    "es": "ya",
+    "pt": "já",
+    "fr": "déjà",
+    "de": "schon",
+    "id": "sudah",
+    "th": "แล้ว",
+    "zh": "已经",
+    "ja": "すでに",
+    "ko": "이미",
+    "hi": "पहले ही",
+    "ar": "سبق",
+    "ru": "уже",
+    "tr": "zaten"
+   },
+   "ex": {
+    "pt": "Eu já comi.",
+    "en": "I have already eaten."
+   },
+   "rank": 62,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "ou",
+   "pos": "conj",
+   "ipa": "ow",
+   "gl": {
+    "vi": "hoặc",
+    "en": "or",
+    "es": "o",
+    "pt": "ou",
+    "fr": "ou",
+    "de": "oder",
+    "id": "atau",
+    "th": "หรือ",
+    "zh": "或",
+    "ja": "または",
+    "ko": "또는",
+    "hi": "या",
+    "ar": "أو",
+    "ru": "или",
+    "tr": "veya"
+   },
+   "ex": {
+    "pt": "Você quer chá ou café?",
+    "en": "Do you want tea or coffee?"
+   },
+   "rank": 66,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "porque",
+   "pos": "conj",
+   "ipa": "poɾˈke",
+   "gl": {
+    "vi": "bởi vì",
+    "en": "because",
+    "es": "porque",
+    "pt": "porque",
+    "fr": "parce que",
+    "de": "weil",
+    "id": "karena",
+    "th": "เพราะ",
+    "zh": "因为",
+    "ja": "なぜなら",
+    "ko": "왜냐하면",
+    "hi": "क्योंकि",
+    "ar": "لأن",
+    "ru": "потому что",
+    "tr": "çünkü"
+   },
+   "ex": {
+    "pt": "Eu estudo porque gosto de aprender.",
+    "en": "I study because I like to learn."
+   },
+   "rank": 83,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "spot": true
+   }
+  },
+  {
+   "word": "eles",
+   "pos": "pron",
+   "ipa": "ˈɛlis",
+   "gl": {
+    "vi": "họ",
+    "en": "they",
+    "es": "ellos",
+    "pt": "eles",
+    "fr": "ils",
+    "de": "sie",
+    "id": "mereka",
+    "th": "พวกเขา",
+    "zh": "他们",
+    "ja": "彼ら",
+    "ko": "그들",
+    "hi": "वे",
+    "ar": "هم",
+    "ru": "они",
+    "tr": "onlar"
+   },
+   "ex": {
+    "pt": "Eles são meus amigos.",
+    "en": "They are my friends."
+   },
+   "rank": 54,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "ter",
+   "pos": "v",
+   "ipa": "teʁ",
+   "gl": {
+    "vi": "có",
+    "en": "to have",
+    "es": "tener",
+    "pt": "ter",
+    "fr": "avoir",
+    "de": "haben",
+    "id": "memiliki",
+    "th": "มี",
+    "zh": "有",
+    "ja": "持つ",
+    "ko": "가지다",
+    "hi": "होना",
+    "ar": "يمتلك",
+    "ru": "иметь",
+    "tr": "sahip olmak"
+   },
+   "ex": {
+    "pt": "Eu quero ter um carro.",
+    "en": "I want to have a car."
+   },
+   "rank": 75,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "assim",
+   "pos": "adv",
+   "ipa": "aˈsĩ",
+   "gl": {
+    "pt": "assim",
+    "en": "like that",
+    "es": "así",
+    "fr": "ainsi",
+    "de": "so",
+    "vi": "như vậy",
+    "id": "begitu",
+    "th": "เช่นนั้น",
+    "zh": "这样",
+    "ja": "そう",
+    "ko": "그렇게",
+    "hi": "ऐसे",
+    "ar": "هكذا",
+    "ru": "так",
+    "tr": "böyle"
+   },
+   "ex": {
+    "pt": "Ele fez assim.",
+    "en": "He did it like that."
+   },
+   "rank": 91,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "isto",
+   "pos": "pron",
+   "ipa": "ˈiʃtu",
+   "gl": {
+    "pt": "isto",
+    "en": "this",
+    "es": "esto",
+    "fr": "ceci",
+    "de": "dieses",
+    "vi": "điều này",
+    "id": "ini",
+    "th": "นี่",
+    "zh": "这个",
+    "ja": "これ",
+    "ko": "이것",
+    "hi": "यह",
+    "ar": "هذا",
+    "ru": "это",
+    "tr": "bu"
+   },
+   "ex": {
+    "pt": "Isto é fácil.",
+    "en": "This is easy."
+   },
+   "rank": 124,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "pouco",
+   "pos": "adv",
+   "ipa": "ˈpouku",
+   "gl": {
+    "pt": "pouco (adv)",
+    "en": "little",
+    "es": "poco",
+    "fr": "peu",
+    "de": "wenig",
+    "vi": "ít",
+    "id": "sedikit",
+    "th": "น้อย",
+    "zh": "少",
+    "ja": "少し",
+    "ko": "조금",
+    "hi": "कम",
+    "ar": "قليل",
+    "ru": "мало",
+    "tr": "az"
+   },
+   "ex": {
+    "pt": "Ele fala pouco.",
+    "en": "He speaks little."
+   },
+   "rank": 141,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "quê",
+   "pos": "pron",
+   "ipa": "ˈkɛ",
+   "gl": {
+    "pt": "quê",
+    "en": "what",
+    "es": "qué",
+    "fr": "quoi",
+    "de": "was",
+    "vi": "cái gì",
+    "id": "apa",
+    "th": "อะไร",
+    "zh": "什么",
+    "ja": "何",
+    "ko": "뭐",
+    "hi": "क्या",
+    "ar": "ماذا",
+    "ru": "что",
+    "tr": "ne"
+   },
+   "ex": {
+    "pt": "O quê?",
+    "en": "What?"
+   },
+   "rank": 96,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "dever",
+   "pos": "v",
+   "ipa": "deˈveʁ",
+   "gl": {
+    "vi": "phải",
+    "en": "must",
+    "es": "deber",
+    "pt": "dever",
+    "fr": "devoir",
+    "de": "müssen",
+    "id": "harus",
+    "th": "ต้อง",
+    "zh": "必须",
+    "ja": "しなければならない",
+    "ko": "해야 한다",
+    "hi": "करना चाहिए",
+    "ar": "يجب",
+    "ru": "должен",
+    "tr": "gerekmek"
+   },
+   "ex": {
+    "pt": "Eu devo estudar.",
+    "en": "I must study."
+   },
+   "exForm": "devo",
+   "rank": 146,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "sentir",
+   "pos": "v",
+   "ipa": "sẽˈtiʁ",
+   "gl": {
+    "vi": "cảm thấy",
+    "en": "to feel",
+    "es": "sentir",
+    "pt": "sentir",
+    "fr": "sentir",
+    "de": "fühlen",
+    "id": "merasakan",
+    "th": "รู้สึก",
+    "zh": "感觉",
+    "ja": "感じる",
+    "ko": "느끼다",
+    "hi": "महसूस करना",
+    "ar": "يشعر",
+    "ru": "чувствовать",
+    "tr": "hissetmek"
+   },
+   "ex": {
+    "pt": "Eu sinto frio.",
+    "en": "I feel cold."
+   },
+   "exForm": "sinto",
+   "rank": 176,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "quanto",
+   "pos": "pron",
+   "ipa": "ˈkwɐ̃tu",
+   "gl": {
+    "vi": "bao nhiêu",
+    "en": "how much",
+    "es": "cuánto",
+    "pt": "quanto",
+    "fr": "combien",
+    "de": "wie viel",
+    "id": "berapa",
+    "th": "เท่าไหร่",
+    "zh": "多少",
+    "ja": "いくら",
+    "ko": "얼마",
+    "hi": "कितना",
+    "ar": "كم",
+    "ru": "сколько",
+    "tr": "ne kadar"
+   },
+   "ex": {
+    "pt": "Quanto custa?",
+    "en": "How much does it cost?"
+   },
+   "rank": 184,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "oi",
+   "pos": "interj",
+   "ipa": "oj",
+   "gl": {
+    "vi": "chào",
+    "en": "hi",
+    "es": "hola",
+    "pt": "oi",
+    "fr": "salut",
+    "de": "hallo",
+    "id": "hai",
+    "th": "สวัสดี",
+    "zh": "嗨",
+    "ja": "こんにちは",
+    "ko": "안녕",
+    "hi": "नमस्ते",
+    "ar": "مرحبا",
+    "ru": "привет",
+    "tr": "merhaba"
+   },
+   "ex": {
+    "pt": "Oi, tudo bem?",
+    "en": "Hi, how are you?"
+   },
+   "rank": 192,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "outro",
+   "pos": "det",
+   "ipa": "ˈowtɾu",
+   "gl": {
+    "vi": "khác",
+    "en": "other",
+    "es": "otro",
+    "pt": "outro",
+    "fr": "autre",
+    "de": "ander",
+    "id": "lain",
+    "th": "อื่น",
+    "zh": "其他",
+    "ja": "他の",
+    "ko": "다른",
+    "hi": "अन्य",
+    "ar": "آخر",
+    "ru": "другой",
+    "tr": "başka"
+   },
+   "ex": {
+    "pt": "Eu quero outro.",
+    "en": "I want another."
+   },
+   "rank": 200,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "daqui",
+   "pos": "adv",
+   "ipa": "daˈki",
+   "gl": {
+    "vi": "từ đây",
+    "en": "from here",
+    "es": "de aquí",
+    "pt": "daqui",
+    "fr": "d'ici",
+    "de": "von hier",
+    "id": "dari sini",
+    "th": "จากที่นี่",
+    "zh": "从这里",
+    "ja": "ここから",
+    "ko": "여기서",
+    "hi": "यहाँ से",
+    "ar": "من هنا",
+    "ru": "отсюда",
+    "tr": "buradan"
+   },
+   "ex": {
+    "pt": "Vamos sair daqui.",
+    "en": "Let's leave from here."
+   },
+   "rank": 227,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "spot": true,
+    "wikt": "từ loại adv ↔ contraction"
+   }
+  },
+  {
+   "word": "às",
+   "pos": "prep",
+   "ipa": "aʃ",
+   "gl": {
+    "vi": "đến các",
+    "en": "to the (fem pl)",
+    "es": "a las",
+    "pt": "às",
+    "fr": "aux (féminin pluriel)",
+    "de": "zu den (fem. Pl.)",
+    "id": "ke (fem pl)",
+    "th": "ไปยัง (หญิงพหูพจน์)",
+    "zh": "到（阴性复数）",
+    "ja": "〜へ（女性複数）",
+    "ko": "〜에 (여성 복수)",
+    "hi": "को (स्त्री बहुवचन)",
+    "ar": "إلى الـ (مؤنث جمع)",
+    "ru": "к (жен. мн.)",
+    "tr": "‑e (dişi çoğul)"
+   },
+   "ex": {
+    "pt": "Vou às aulas.",
+    "en": "I go to the classes."
+   },
+   "rank": 235,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "wikt": "từ loại prep ↔ contraction"
+   }
+  },
+  {
+   "word": "podar",
+   "pos": "v",
+   "ipa": "poˈdaʁ",
+   "gl": {
+    "vi": "cắt tỉa",
+    "en": "to prune",
+    "es": "podar",
+    "pt": "podar",
+    "fr": "tailler",
+    "de": "beschneiden",
+    "id": "memangkas",
+    "th": "ตัดแต่ง",
+    "zh": "修剪",
+    "ja": "剪む",
+    "ko": "가지치다",
+    "hi": "छँटाई करना",
+    "ar": "يقص",
+    "ru": "обрезать",
+    "tr": "budamak"
+   },
+   "ex": {
+    "pt": "Ele vai podar a árvore.",
+    "en": "He will prune the tree."
+   },
+   "rank": 259,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "parar",
+   "pos": "v",
+   "ipa": "paˈɾaʁ",
+   "gl": {
+    "vi": "dừng lại",
+    "en": "to stop",
+    "es": "parar",
+    "pt": "parar",
+    "fr": "arrêter",
+    "de": "anhalten",
+    "id": "berhenti",
+    "th": "หยุด",
+    "zh": "停止",
+    "ja": "止まる",
+    "ko": "멈추다",
+    "hi": "रोकना",
+    "ar": "يتوقف",
+    "ru": "остановить",
+    "tr": "durmak"
+   },
+   "ex": {
+    "pt": "Eu vou parar o carro.",
+    "en": "I will stop the car."
+   },
+   "rank": 263,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "pegar",
+   "pos": "v",
+   "ipa": "peˈgaʁ",
+   "gl": {
+    "vi": "bắt lấy",
+    "en": "to catch",
+    "es": "coger",
+    "pt": "pegar",
+    "fr": "attraper",
+    "de": "fangen",
+    "id": "menangkap",
+    "th": "จับ",
+    "zh": "抓住",
+    "ja": "取る",
+    "ko": "잡다",
+    "hi": "पकड़ना",
+    "ar": "يمسك",
+    "ru": "поймать",
+    "tr": "yakalamak"
+   },
+   "ex": {
+    "pt": "Vou pegar o ônibus.",
+    "en": "I will catch the bus."
+   },
+   "rank": 272,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "quase",
+   "pos": "adv",
+   "ipa": "ˈkwazi",
+   "gl": {
+    "vi": "gần như",
+    "en": "almost",
+    "es": "casi",
+    "pt": "quase",
+    "fr": "presque",
+    "de": "fast",
+    "id": "hampir",
+    "th": "เกือบ",
+    "zh": "几乎",
+    "ja": "ほぼ",
+    "ko": "거의",
+    "hi": "लगभग",
+    "ar": "تقريبًا",
+    "ru": "почти",
+    "tr": "neredeyse"
+   },
+   "ex": {
+    "pt": "Ele chegou quase a tempo.",
+    "en": "He arrived almost on time."
+   },
+   "rank": 308,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "ali",
+   "pos": "adv",
+   "ipa": "aˈli",
+   "gl": {
+    "vi": "ở đó",
+    "en": "there",
+    "es": "allí",
+    "pt": "ali",
+    "fr": "là",
+    "de": "dort",
+    "id": "di sana",
+    "th": "ที่นั่น",
+    "zh": "那里",
+    "ja": "そこ",
+    "ko": "거기",
+    "hi": "वहां",
+    "ar": "هناك",
+    "ru": "там",
+    "tr": "orada"
+   },
+   "ex": {
+    "pt": "Ele está ali.",
+    "en": "He is there."
+   },
+   "rank": 348,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "junto",
+   "pos": "adj",
+   "ipa": "ˈʒũtu",
+   "gl": {
+    "vi": "cùng",
+    "en": "together",
+    "es": "junto",
+    "pt": "junto",
+    "fr": "ensemble",
+    "de": "zusammen",
+    "id": "bersama",
+    "th": "ด้วยกัน",
+    "zh": "一起",
+    "ja": "一緒に",
+    "ko": "함께",
+    "hi": "साथ",
+    "ar": "معًا",
+    "ru": "вместе",
+    "tr": "birlikte"
+   },
+   "ex": {
+    "pt": "Ele ficou junto ao amigo.",
+    "en": "He stayed together with his friend."
+   },
+   "rank": 332,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "cima",
+   "pos": "adv",
+   "ipa": "ˈsimɐ",
+   "gl": {
+    "vi": "trên",
+    "en": "up",
+    "es": "arriba",
+    "pt": "cima",
+    "fr": "en haut",
+    "de": "oben",
+    "id": "atas",
+    "th": "ขึ้น",
+    "zh": "上面",
+    "ja": "上",
+    "ko": "위",
+    "hi": "ऊपर",
+    "ar": "فوق",
+    "ru": "вверх",
+    "tr": "yukarı"
+   },
+   "ex": {
+    "pt": "Olhe para cima.",
+    "en": "Look up."
+   },
+   "rank": 361,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "wikt": "từ loại adv ↔ noun"
+   }
+  },
+  {
+   "word": "num",
+   "pos": "prep",
+   "ipa": "nũ",
+   "gl": {
+    "vi": "trong một",
+    "en": "in a",
+    "es": "en un",
+    "pt": "num",
+    "fr": "dans un",
+    "de": "in einem",
+    "id": "dalam satu",
+    "th": "ในหนึ่ง",
+    "zh": "在一个",
+    "ja": "一つの中で",
+    "ko": "하나에",
+    "hi": "एक में",
+    "ar": "في أحد",
+    "ru": "в одном",
+    "tr": "birinde"
+   },
+   "ex": {
+    "pt": "Ele chegou num dia quente.",
+    "en": "He arrived on a hot day."
+   },
+   "rank": 365,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "wikt": "từ loại prep ↔ contraction/adv"
+   }
+  },
+  {
+   "word": "última",
+   "pos": "adj",
+   "ipa": "ˈuwltʃɐ",
+   "gl": {
+    "vi": "cuối cùng",
+    "en": "last",
+    "es": "última",
+    "pt": "última",
+    "fr": "dernière",
+    "de": "letzte",
+    "id": "terakhir",
+    "th": "สุดท้าย",
+    "zh": "最后的",
+    "ja": "最後の",
+    "ko": "마지막",
+    "hi": "अंतिम",
+    "ar": "الأخيرة",
+    "ru": "последняя",
+    "tr": "son"
+   },
+   "ex": {
+    "pt": "Esta é a última página.",
+    "en": "This is the last page."
+   },
+   "rank": 382,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "significar",
+   "pos": "v",
+   "ipa": "siɲiˈfiˈkaʁ",
+   "gl": {
+    "vi": "có nghĩa",
+    "en": "to mean",
+    "es": "significar",
+    "pt": "significar",
+    "fr": "signifier",
+    "de": "bedeuten",
+    "id": "berarti",
+    "th": "หมายถึง",
+    "zh": "意思是",
+    "ja": "意味する",
+    "ko": "의미하다",
+    "hi": "का अर्थ है",
+    "ar": "يعني",
+    "ru": "значить",
+    "tr": "anlamına gelmek"
+   },
+   "ex": {
+    "pt": "Ele quer significar algo com essa frase.",
+    "en": "He wants to mean something with that sentence."
+   },
+   "rank": 370,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "único",
+   "pos": "adj",
+   "ipa": "ˈuniku",
+   "gl": {
+    "vi": "duy nhất",
+    "en": "only",
+    "es": "único",
+    "pt": "único",
+    "fr": "unique",
+    "de": "einzig",
+    "id": "satu-satunya",
+    "th": "เดียว",
+    "zh": "唯一的",
+    "ja": "唯一の",
+    "ko": "유일한",
+    "hi": "एकमात्र",
+    "ar": "فريد",
+    "ru": "единственный",
+    "tr": "tek"
+   },
+   "ex": {
+    "pt": "Ele é o único aqui.",
+    "en": "He is the only one here."
+   },
+   "rank": 420,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "tal",
+   "pos": "adj",
+   "ipa": "ˈtaw",
+   "gl": {
+    "vi": "như vậy",
+    "en": "such",
+    "es": "tal",
+    "pt": "tal",
+    "fr": "tel",
+    "de": "solcher",
+    "id": "seperti itu",
+    "th": "เช่นนั้น",
+    "zh": "这样的",
+    "ja": "そのような",
+    "ko": "그러한",
+    "hi": "ऐसा",
+    "ar": "مثل هذا",
+    "ru": "такой",
+    "tr": "böyle"
+   },
+   "ex": {
+    "pt": "Ele fez tal coisa.",
+    "en": "He did such a thing."
+   },
+   "rank": 429,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "nenhum",
+   "pos": "adj",
+   "ipa": "neˈɲũ",
+   "gl": {
+    "vi": "không có",
+    "en": "none",
+    "es": "ninguno",
+    "pt": "nenhum",
+    "fr": "aucun",
+    "de": "keiner",
+    "id": "tidak ada",
+    "th": "ไม่มี",
+    "zh": "没有",
+    "ja": "なし",
+    "ko": "없음",
+    "hi": "कोई नहीं",
+    "ar": "لا أحد",
+    "ru": "никакой",
+    "tr": "hiç"
+   },
+   "ex": {
+    "pt": "Não há nenhum livro aqui.",
+    "en": "There is no book here."
+   },
+   "rank": 437,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b",
+    "wikt": "từ loại adj ↔ det/pron"
+   }
+  },
+  {
+   "word": "suficiente",
+   "pos": "adj",
+   "ipa": "sufiˈsjẽtʃi",
+   "gl": {
+    "vi": "đủ",
+    "en": "enough",
+    "es": "suficiente",
+    "pt": "suficiente",
+    "fr": "suffisant",
+    "de": "ausreichend",
+    "id": "cukup",
+    "th": "เพียงพอ",
+    "zh": "足够的",
+    "ja": "十分な",
+    "ko": "충분한",
+    "hi": "पर्याप्त",
+    "ar": "كافٍ",
+    "ru": "достаточный",
+    "tr": "yeterli"
+   },
+   "ex": {
+    "pt": "Tem água suficiente para todos.",
+    "en": "There is enough water for everyone."
+   },
+   "rank": 466,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "maior",
+   "pos": "adj",
+   "ipa": "maˈjoʁ",
+   "gl": {
+    "vi": "lớn hơn",
+    "en": "greater",
+    "es": "mayor",
+    "pt": "maior",
+    "fr": "plus grand",
+    "de": "größer",
+    "id": "lebih besar",
+    "th": "ใหญ่กว่า",
+    "zh": "更大",
+    "ja": "より大きい",
+    "ko": "더 큰",
+    "hi": "अधिक बड़ा",
+    "ar": "أكبر",
+    "ru": "больший",
+    "tr": "daha büyük"
+   },
+   "ex": {
+    "pt": "Este livro é maior que o outro.",
+    "en": "This book is bigger than the other."
+   },
+   "rank": 441,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "além",
+   "pos": "prep",
+   "ipa": "aˈlẽj",
+   "gl": {
+    "vi": "bên kia",
+    "en": "beyond",
+    "es": "más allá",
+    "pt": "além",
+    "fr": "au‑delà",
+    "de": "jenseits",
+    "id": "di luar",
+    "th": "เกิน",
+    "zh": "在…之外",
+    "ja": "～の向こうに",
+    "ko": "~을 넘어서",
+    "hi": "के परे",
+    "ar": "ما وراء",
+    "ru": "за",
+    "tr": "ötesinde"
+   },
+   "ex": {
+    "pt": "Além da escola, há um parque.",
+    "en": "Beyond the school, there is a park."
+   },
+   "rank": 462,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b",
+    "wikt": "từ loại prep ↔ adv/noun"
+   }
+  },
+  {
+   "word": "muito",
+   "pos": "adv",
+   "ipa": "ˈmũjtu",
+   "gl": {
+    "vi": "rất",
+    "en": "very",
+    "es": "muy",
+    "pt": "muito",
+    "fr": "très",
+    "de": "sehr",
+    "id": "sangat",
+    "th": "มาก",
+    "zh": "非常",
+    "ja": "とても",
+    "ko": "매우",
+    "hi": "बहुत",
+    "ar": "جداً",
+    "ru": "очень",
+    "tr": "çok"
+   },
+   "ex": {
+    "pt": "Eu gosto muito de música.",
+    "en": "I like music a lot."
+   },
+   "rank": 470,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "certo",
+   "pos": "adj",
+   "ipa": "ˈseɾtu",
+   "gl": {
+    "vi": "certain",
+    "en": "certain/right",
+    "es": "cierto",
+    "pt": "certo",
+    "fr": "certain",
+    "de": "sicher",
+    "id": "pasti",
+    "th": "แน่นอน",
+    "zh": "确定的",
+    "ja": "確かな",
+    "ko": "확실한",
+    "hi": "सही",
+    "ar": "صحيح",
+    "ru": "верный",
+    "tr": "kesin"
+   },
+   "ex": {
+    "pt": "Ele está certo sobre o assunto.",
+    "en": "He is right about the subject."
+   },
+   "rank": 500,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "durante",
+   "pos": "prep",
+   "ipa": "duˈɾɐ̃tʃi",
+   "gl": {
+    "vi": "trong suốt",
+    "en": "during",
+    "es": "durante",
+    "pt": "durante",
+    "fr": "pendant",
+    "de": "während",
+    "id": "selama",
+    "th": "ระหว่าง",
+    "zh": "期间",
+    "ja": "間に",
+    "ko": "동안에",
+    "hi": "के दौरान",
+    "ar": "خلال",
+    "ru": "во время",
+    "tr": "süreçte"
+   },
+   "ex": {
+    "pt": "Durante a aula, o professor explicou a lição.",
+    "en": "During the class, the teacher explained the lesson."
+   },
+   "rank": 496,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "provavelmente",
+   "pos": "adv",
+   "ipa": "pɾovabeˈlmentʃi",
+   "gl": {
+    "vi": "có thể",
+    "en": "probably",
+    "es": "probablemente",
+    "pt": "provavelmente",
+    "fr": "probablement",
+    "de": "wahrscheinlich",
+    "id": "mungkin",
+    "th": "อาจจะ",
+    "zh": "可能",
+    "ja": "おそらく",
+    "ko": "아마도",
+    "hi": "संभवतः",
+    "ar": "ربما",
+    "ru": "вероятно",
+    "tr": "muhtemelen"
+   },
+   "ex": {
+    "pt": "Ele provavelmente chegará às oito horas.",
+    "en": "He will probably arrive at eight o'clock."
+   },
+   "rank": 512,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "mil",
+   "pos": "num",
+   "ipa": "miw",
+   "gl": {
+    "vi": "một nghìn",
+    "en": "one thousand",
+    "es": "mil",
+    "pt": "mil",
+    "fr": "mille",
+    "de": "tausend",
+    "id": "seribu",
+    "th": "พัน",
+    "zh": "千",
+    "ja": "千",
+    "ko": "천",
+    "hi": "हज़ार",
+    "ar": "ألف",
+    "ru": "тысяча",
+    "tr": "bin"
+   },
+   "ex": {
+    "pt": "Ele tem mil reais na conta.",
+    "en": "He has one thousand reais in the account."
+   },
+   "rank": 516,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b",
+    "spot": true,
+    "wikt": "từ loại num ↔ adj"
+   }
+  },
+  {
+   "word": "mudar",
+   "pos": "v",
+   "ipa": "muˈdaʁ",
+   "gl": {
+    "vi": "thay đổi",
+    "en": "to change",
+    "es": "cambiar",
+    "pt": "mudar",
+    "fr": "changer",
+    "de": "ändern",
+    "id": "mengubah",
+    "th": "เปลี่ยน",
+    "zh": "改变",
+    "ja": "変える",
+    "ko": "바꾸다",
+    "hi": "बदलना",
+    "ar": "يغيّر",
+    "ru": "изменять",
+    "tr": "değiştirmek"
+   },
+   "ex": {
+    "pt": "Eu quero mudar de carro.",
+    "en": "I want to change cars."
+   },
+   "rank": 545,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "baixo",
+   "pos": "adj",
+   "ipa": "ˈbajʃu",
+   "gl": {
+    "vi": "thấp",
+    "en": "low",
+    "es": "bajo",
+    "pt": "baixo",
+    "fr": "bas",
+    "de": "niedrig",
+    "id": "rendah",
+    "th": "ต่ำ",
+    "zh": "低",
+    "ja": "低い",
+    "ko": "낮은",
+    "hi": "निम्न",
+    "ar": "منخفض",
+    "ru": "низкий",
+    "tr": "düşük"
+   },
+   "ex": {
+    "pt": "O preço está baixo.",
+    "en": "The price is low."
+   },
+   "rank": 599,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "perguntar",
+   "pos": "v",
+   "ipa": "peʁɡũˈtaʁ",
+   "gl": {
+    "vi": "hỏi",
+    "en": "ask",
+    "es": "preguntar",
+    "pt": "perguntar",
+    "fr": "demander",
+    "de": "fragen",
+    "id": "bertanya",
+    "th": "ถาม",
+    "zh": "问",
+    "ja": "尋ねる",
+    "ko": "묻다",
+    "hi": "पूछना",
+    "ar": "سؤال",
+    "ru": "спросить",
+    "tr": "sormak"
+   },
+   "ex": {
+    "pt": "Eu quero perguntar algo.",
+    "en": "I want to ask something."
+   },
+   "rank": 612,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "cedo",
+   "pos": "adv",
+   "ipa": "ˈsedu",
+   "gl": {
+    "vi": "sớm",
+    "en": "early",
+    "es": "temprano",
+    "pt": "cedo",
+    "fr": "tôt",
+    "de": "früh",
+    "id": "awal",
+    "th": "เร็ว",
+    "zh": "早",
+    "ja": "早く",
+    "ko": "일찍",
+    "hi": "जल्दी",
+    "ar": "مبكر",
+    "ru": "рано",
+    "tr": "erken"
+   },
+   "ex": {
+    "pt": "Eu acordo cedo todos os dias.",
+    "en": "I wake up early every day."
+   },
+   "rank": 616,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "spot": true
+   }
+  },
+  {
+   "word": "ganhar",
+   "pos": "v",
+   "ipa": "ɡɐˈɲaʁ",
+   "gl": {
+    "vi": "chiến thắng",
+    "en": "win",
+    "es": "ganar",
+    "pt": "ganhar",
+    "fr": "gagner",
+    "de": "gewinnen",
+    "id": "menang",
+    "th": "ชนะ",
+    "zh": "赢",
+    "ja": "勝つ",
+    "ko": "이기다",
+    "hi": "जीतना",
+    "ar": "يفوز",
+    "ru": "выиграть",
+    "tr": "kazanmak"
+   },
+   "ex": {
+    "pt": "Ele quer ganhar o jogo.",
+    "en": "He wants to win the game."
+   },
+   "rank": 641,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "escutar",
+   "pos": "v",
+   "ipa": "eskuˈtaʁ",
+   "gl": {
+    "pt": "escutar",
+    "en": "to listen",
+    "es": "escuchar",
+    "fr": "écouter",
+    "de": "zuhören",
+    "vi": "nghe",
+    "id": "mendengarkan",
+    "th": "ฟัง",
+    "zh": "聆听",
+    "ja": "聞く",
+    "ko": "듣다",
+    "hi": "सुनना",
+    "ar": "الاستماع",
+    "ru": "слушать",
+    "tr": "dinlemek"
+   },
+   "ex": {
+    "pt": "Eu gosto de escutar música.",
+    "en": "I like to listen to music."
+   },
+   "rank": 661,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "cuidar",
+   "pos": "v",
+   "ipa": "kuiˈdaʁ",
+   "gl": {
+    "pt": "cuidar",
+    "en": "to take care",
+    "es": "cuidar",
+    "fr": "prendre soin",
+    "de": "sich kümmern",
+    "vi": "chăm sóc",
+    "id": "merawat",
+    "th": "ดูแล",
+    "zh": "照顾",
+    "ja": "世話をする",
+    "ko": "돌보다",
+    "hi": "देखभाल करना",
+    "ar": "العناية",
+    "ru": "заботиться",
+    "tr": "bakımını yapmak"
+   },
+   "ex": {
+    "pt": "Ela vai cuidar do bebê.",
+    "en": "She will take care of the baby."
+   },
+   "rank": 665,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "deste",
+   "pos": "pron",
+   "ipa": "ˈdeʃte",
+   "gl": {
+    "pt": "deste",
+    "en": "of this",
+    "es": "de este",
+    "fr": "de celui-ci",
+    "de": "von diesem",
+    "vi": "của cái này",
+    "id": "dari ini",
+    "th": "ของนี้",
+    "zh": "这个的",
+    "ja": "このの",
+    "ko": "이것의",
+    "hi": "इसका",
+    "ar": "من هذا",
+    "ru": "этого",
+    "tr": "bunun"
+   },
+   "ex": {
+    "pt": "Ele falou deste assunto.",
+    "en": "He talked about this subject."
+   },
+   "rank": 685,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "wikt": "từ loại pron ↔ contraction/verb"
+   }
+  },
+  {
+   "word": "ai",
+   "pos": "interj",
+   "ipa": "aˈi",
+   "gl": {
+    "pt": "ai",
+    "en": "ouch",
+    "es": "¡ay!",
+    "fr": "aïe",
+    "de": "aua",
+    "vi": "ái",
+    "id": "aduh",
+    "th": "อาย",
+    "zh": "哎呀",
+    "ja": "あっ",
+    "ko": "아이",
+    "hi": "अरे",
+    "ar": "آي",
+    "ru": "ай",
+    "tr": "ah"
+   },
+   "ex": {
+    "pt": "Ai! Isso dói.",
+    "en": "Ouch! That hurts."
+   },
+   "rank": 689,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "bonito",
+   "pos": "adj",
+   "ipa": "boˈnitu",
+   "gl": {
+    "vi": "đẹp",
+    "en": "beautiful",
+    "es": "bonito",
+    "pt": "bonito",
+    "fr": "beau",
+    "de": "schön",
+    "id": "cantik",
+    "th": "สวย",
+    "zh": "漂亮",
+    "ja": "きれい",
+    "ko": "예쁜",
+    "hi": "सुंदर",
+    "ar": "جميل",
+    "ru": "красивый",
+    "tr": "güzel"
+   },
+   "ex": {
+    "pt": "O carro é bonito.",
+    "en": "The car is beautiful."
+   },
+   "rank": 758,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "divertido",
+   "pos": "adj",
+   "ipa": "dʒiveʁˈtʃidu",
+   "gl": {
+    "vi": "vui vẻ",
+    "en": "fun",
+    "es": "divertido",
+    "pt": "divertido",
+    "fr": "amusant",
+    "de": "unterhaltsam",
+    "id": "menyenangkan",
+    "th": "สนุกสนาน",
+    "zh": "有趣的",
+    "ja": "面白い",
+    "ko": "재미있는",
+    "hi": "मज़ेदार",
+    "ar": "ممتع",
+    "ru": "забавный",
+    "tr": "eğlenceli"
+   },
+   "ex": {
+    "pt": "O filme foi divertido.",
+    "en": "The movie was fun."
+   },
+   "rank": 860,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "trabalhar",
+   "pos": "v",
+   "ipa": "tɾabaˈʎaʁ",
+   "gl": {
+    "vi": "làm việc",
+    "en": "to work",
+    "es": "trabajar",
+    "pt": "trabalhar",
+    "fr": "travailler",
+    "de": "arbeiten",
+    "id": "bekerja",
+    "th": "ทำงาน",
+    "zh": "工作",
+    "ja": "働く",
+    "ko": "일하다",
+    "hi": "काम करना",
+    "ar": "يعمل",
+    "ru": "работать",
+    "tr": "çalışmak"
+   },
+   "ex": {
+    "pt": "Eu preciso trabalhar amanhã.",
+    "en": "I need to work tomorrow."
+   },
+   "rank": 872,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "horrível",
+   "pos": "adj",
+   "ipa": "hoˈʁivew",
+   "gl": {
+    "vi": "khủng khiếp",
+    "en": "horrible",
+    "es": "horrible",
+    "pt": "horrível",
+    "fr": "horrible",
+    "de": "schrecklich",
+    "id": "mengerikan",
+    "th": "น่ากลัว",
+    "zh": "可怕的",
+    "ja": "恐ろしい",
+    "ko": "끔찍한",
+    "hi": "भयानक",
+    "ar": "فظيع",
+    "ru": "ужасный",
+    "tr": "korkunç"
+   },
+   "ex": {
+    "pt": "O filme foi horrível.",
+    "en": "The movie was horrible."
+   },
+   "rank": 896,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "funcionar",
+   "pos": "v",
+   "ipa": "fũŋkioˈnaʁ",
+   "gl": {
+    "vi": "hoạt động",
+    "en": "to work",
+    "es": "funcionar",
+    "pt": "funcionar",
+    "fr": "fonctionner",
+    "de": "funktionieren",
+    "id": "berfungsi",
+    "th": "ทำงาน",
+    "zh": "运作",
+    "ja": "機能する",
+    "ko": "작동하다",
+    "hi": "काम करना",
+    "ar": "يعمل",
+    "ru": "работать",
+    "tr": "çalışmak"
+   },
+   "ex": {
+    "pt": "O computador funciona.",
+    "en": "The computer works."
+   },
+   "exForm": "funciona",
+   "rank": 908,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "velha",
+   "pos": "adj",
+   "ipa": "ˈveʎa",
+   "gl": {
+    "vi": "cũ",
+    "en": "old",
+    "es": "vieja",
+    "pt": "velha",
+    "fr": "vieille",
+    "de": "alt",
+    "id": "tua",
+    "th": "เก่า",
+    "zh": "老的",
+    "ja": "古い",
+    "ko": "늙은",
+    "hi": "पुरानी",
+    "ar": "قديمة",
+    "ru": "старая",
+    "tr": "eski"
+   },
+   "ex": {
+    "pt": "Minha avó é velha.",
+    "en": "My grandmother is old."
+   },
+   "rank": 912,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "quantos",
+   "pos": "pron",
+   "ipa": "ˈkwɐ̃tus",
+   "gl": {
+    "vi": "bao nhiêu (nam)",
+    "en": "how many",
+    "es": "cuántos",
+    "pt": "quantos",
+    "fr": "combien (masc)",
+    "de": "wie viele",
+    "id": "berapa banyak",
+    "th": "กี่คน",
+    "zh": "多少（男性）",
+    "ja": "いくつ（男性）",
+    "ko": "몇 명",
+    "hi": "कितने",
+    "ar": "كم (مذكر)",
+    "ru": "сколько (муж.)",
+    "tr": "kaç"
+   },
+   "ex": {
+    "pt": "Quantos amigos você tem?",
+    "en": "How many friends do you have?"
+   },
+   "rank": 920,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "wikt": "từ loại pron ↔ det"
+   }
+  },
+  {
+   "word": "ler",
+   "pos": "v",
+   "ipa": "ˈleʁ",
+   "gl": {
+    "vi": "đọc",
+    "en": "to read",
+    "es": "leer",
+    "pt": "ler",
+    "fr": "lire",
+    "de": "lesen",
+    "id": "membaca",
+    "th": "อ่าน",
+    "zh": "阅读",
+    "ja": "読む",
+    "ko": "읽다",
+    "hi": "पढ़ना",
+    "ar": "قراءة",
+    "ru": "читать",
+    "tr": "okumak"
+   },
+   "ex": {
+    "pt": "Eu gosto de ler livros.",
+    "en": "I like to read books."
+   },
+   "rank": 932,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "spot": true
+   }
+  },
+  {
+   "word": "pronto",
+   "pos": "adj",
+   "ipa": "ˈpɾõtu",
+   "gl": {
+    "vi": "sẵn sàng",
+    "en": "ready",
+    "es": "listo",
+    "pt": "pronto",
+    "fr": "prêt",
+    "de": "bereit",
+    "id": "siap",
+    "th": "พร้อม",
+    "zh": "准备好",
+    "ja": "準備ができた",
+    "ko": "준비된",
+    "hi": "तैयार",
+    "ar": "جاهز",
+    "ru": "готовый",
+    "tr": "hazır"
+   },
+   "ex": {
+    "pt": "Ele está pronto para sair.",
+    "en": "He is ready to leave."
+   },
+   "rank": 936,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "imediatamente",
+   "pos": "adv",
+   "ipa": "imedjaˈtamẽtʃi",
+   "gl": {
+    "vi": "ngay lập tức",
+    "en": "immediately",
+    "es": "inmediatamente",
+    "pt": "imediatamente",
+    "fr": "immédiatement",
+    "de": "sofort",
+    "id": "segera",
+    "th": "ทันที",
+    "zh": "立即",
+    "ja": "すぐに",
+    "ko": "즉시",
+    "hi": "तुरंत",
+    "ar": "فورا",
+    "ru": "немедленно",
+    "tr": "hemen"
+   },
+   "ex": {
+    "pt": "Ele chegou imediatamente.",
+    "en": "He arrived immediately."
+   },
+   "rank": 968,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "tu",
+   "pos": "pron",
+   "ipa": "tu",
+   "gl": {
+    "vi": "bạn",
+    "en": "you (informal)",
+    "es": "tú",
+    "pt": "tu",
+    "fr": "tu",
+    "de": "du",
+    "id": "kamu",
+    "th": "คุณ",
+    "zh": "你",
+    "ja": "あなた",
+    "ko": "너",
+    "hi": "तुम",
+    "ar": "أنت",
+    "ru": "ты",
+    "tr": "sen"
+   },
+   "ex": {
+    "pt": "Tu és meu amigo.",
+    "en": "You are my friend."
+   },
+   "rank": 972,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "oficial",
+   "pos": "adj",
+   "ipa": "ofiˈsjal",
+   "gl": {
+    "vi": "chính thức",
+    "en": "official",
+    "es": "oficial",
+    "pt": "oficial",
+    "fr": "officiel",
+    "de": "offiziell",
+    "id": "resmi",
+    "th": "อย่างเป็นทางการ",
+    "zh": "官方的",
+    "ja": "公式の",
+    "ko": "공식적인",
+    "hi": "आधिकारिक",
+    "ar": "رسمي",
+    "ru": "официальный",
+    "tr": "resmi"
+   },
+   "ex": {
+    "pt": "Ele tem um documento oficial.",
+    "en": "He has an official document."
+   },
+   "rank": 996,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "esquecer",
+   "pos": "v",
+   "ipa": "iskeˈseʁ",
+   "gl": {
+    "vi": "quên",
+    "en": "to forget",
+    "es": "olvidar",
+    "pt": "esquecer",
+    "fr": "oublier",
+    "de": "vergessen",
+    "id": "lupa",
+    "th": "ลืม",
+    "zh": "忘记",
+    "ja": "忘れる",
+    "ko": "잊다",
+    "hi": "भूलना",
+    "ar": "ينسى",
+    "ru": "забывать",
+    "tr": "unutmak"
+   },
+   "ex": {
+    "pt": "Ele tende a esquecer as chaves.",
+    "en": "He tends to forget the keys."
+   },
+   "rank": 1000,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "buscar",
+   "pos": "v",
+   "ipa": "buˈskaʁ",
+   "gl": {
+    "vi": "tìm",
+    "en": "to look for",
+    "es": "buscar",
+    "pt": "buscar",
+    "fr": "chercher",
+    "de": "suchen",
+    "id": "mencari",
+    "th": "ค้นหา",
+    "zh": "寻找",
+    "ja": "探す",
+    "ko": "찾다",
+    "hi": "खोजना",
+    "ar": "يبحث عن",
+    "ru": "искать",
+    "tr": "aramak"
+   },
+   "ex": {
+    "pt": "Vou buscar o ônibus.",
+    "en": "I will go get the bus."
+   },
+   "rank": 1008,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "belo",
+   "pos": "adj",
+   "ipa": "ˈbelu",
+   "gl": {
+    "vi": "đẹp",
+    "en": "beautiful",
+    "es": "hermoso",
+    "pt": "belo",
+    "fr": "beau",
+    "de": "schön",
+    "id": "indah",
+    "th": "สวย",
+    "zh": "美丽",
+    "ja": "美しい",
+    "ko": "아름다운",
+    "hi": "सुंदर",
+    "ar": "جميل",
+    "ru": "красивый",
+    "tr": "güzel"
+   },
+   "ex": {
+    "pt": "O quadro é belo.",
+    "en": "The painting is beautiful."
+   },
+   "rank": 1032,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "segundo",
+   "pos": "adj",
+   "ipa": "seˈɡũdu",
+   "gl": {
+    "vi": "thứ hai",
+    "en": "second",
+    "es": "segundo",
+    "pt": "segundo",
+    "fr": "deuxième",
+    "de": "zweite",
+    "id": "kedua",
+    "th": "ที่สอง",
+    "zh": "第二",
+    "ja": "第二の",
+    "ko": "두 번째",
+    "hi": "दूसरा",
+    "ar": "ثاني",
+    "ru": "второй",
+    "tr": "ikinci"
+   },
+   "ex": {
+    "pt": "Ele chegou em segundo.",
+    "en": "He arrived second."
+   },
+   "rank": 1057,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b",
+    "spot": true
+   }
+  },
+  {
+   "word": "acreditar",
+   "pos": "v",
+   "ipa": "akɾediˈtaʁ",
+   "gl": {
+    "vi": "tin",
+    "en": "to believe",
+    "es": "creer",
+    "pt": "acreditar",
+    "fr": "croire",
+    "de": "glauben",
+    "id": "percaya",
+    "th": "เชื่อ",
+    "zh": "相信",
+    "ja": "信じる",
+    "ko": "믿다",
+    "hi": "विश्वास करना",
+    "ar": "يؤمن",
+    "ru": "верить",
+    "tr": "inanmak"
+   },
+   "ex": {
+    "pt": "Eu quero acreditar.",
+    "en": "I want to believe."
+   },
+   "rank": 1065,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "doce",
+   "pos": "adj",
+   "ipa": "ˈdose",
+   "gl": {
+    "vi": "ngọt",
+    "en": "sweet",
+    "es": "dulce",
+    "pt": "doce",
+    "fr": "doux",
+    "de": "süß",
+    "id": "manis",
+    "th": "หวาน",
+    "zh": "甜的",
+    "ja": "甘い",
+    "ko": "달콤한",
+    "hi": "मीठा",
+    "ar": "حلو",
+    "ru": "сладкий",
+    "tr": "tatlı"
+   },
+   "ex": {
+    "pt": "O bolo está doce.",
+    "en": "The cake is sweet."
+   },
+   "rank": 1077,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "honra",
+   "pos": "n",
+   "gender": "f",
+   "ipa": "ˈonɾa",
+   "gl": {
+    "vi": "danh dự",
+    "en": "honor",
+    "es": "honor",
+    "pt": "honra",
+    "fr": "honneur",
+    "de": "Ehre",
+    "id": "kehormatan",
+    "th": "เกียรติ",
+    "zh": "荣誉",
+    "ja": "名誉",
+    "ko": "명예",
+    "hi": "सम्मान",
+    "ar": "شرف",
+    "ru": "честь",
+    "tr": "onur"
+   },
+   "ex": {
+    "pt": "Ele recebeu a honra de ser presidente.",
+    "en": "He received the honor of being president."
+   },
+   "rank": 1121,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "existir",
+   "pos": "v",
+   "ipa": "eziˈstiʁ",
+   "gl": {
+    "vi": "to be, to exist",
+    "en": "to exist",
+    "es": "existir",
+    "pt": "existir",
+    "fr": "exister",
+    "de": "existieren",
+    "id": "ada",
+    "th": "มีอยู่",
+    "zh": "存在",
+    "ja": "存在する",
+    "ko": "존재하다",
+    "hi": "मौजूद होना",
+    "ar": "يوجد",
+    "ru": "существовать",
+    "tr": "var olmak"
+   },
+   "ex": {
+    "pt": "Os planetas existem no espaço.",
+    "en": "The planets exist in space."
+   },
+   "exForm": "existem",
+   "rank": 1133,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "quão",
+   "pos": "adv",
+   "ipa": "kwɐ̃w",
+   "gl": {
+    "vi": "how (to what degree)",
+    "en": "how",
+    "es": "qué tan",
+    "pt": "quão",
+    "fr": "à quel point",
+    "de": "wie",
+    "id": "seberapa",
+    "th": "มากแค่ไหน",
+    "zh": "多么",
+    "ja": "どれほど",
+    "ko": "얼마나",
+    "hi": "कितना",
+    "ar": "كم",
+    "ru": "насколько",
+    "tr": "ne kadar"
+   },
+   "ex": {
+    "pt": "Quão grande é a sua casa?",
+    "en": "How big is your house?"
+   },
+   "rank": 1157,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "justo",
+   "pos": "adj",
+   "ipa": "ˈʒustu",
+   "gl": {
+    "vi": "công bằng, công lý",
+    "en": "fair, just",
+    "es": "justo",
+    "pt": "justo",
+    "fr": "juste",
+    "de": "gerecht",
+    "id": "adil",
+    "th": "ยุติธรรม",
+    "zh": "公平的",
+    "ja": "公平な",
+    "ko": "공정한",
+    "hi": "न्यायसंगत",
+    "ar": "عادل",
+    "ru": "справедливый",
+    "tr": "adil"
+   },
+   "ex": {
+    "pt": "É justo dividir o trabalho igualmente.",
+    "en": "It is fair to divide the work equally."
+   },
+   "rank": 1145,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "cadê",
+   "pos": "adv",
+   "ipa": "kaˈde",
+   "gl": {
+    "vi": "ở đâu",
+    "en": "where is",
+    "es": "¿dónde está?",
+    "pt": "cadê",
+    "fr": "où est",
+    "de": "wo ist",
+    "id": "di mana",
+    "th": "อยู่ที่ไหน",
+    "zh": "在哪里",
+    "ja": "どこにある",
+    "ko": "어디에 있나요",
+    "hi": "कहाँ है",
+    "ar": "أين",
+    "ru": "где",
+    "tr": "nerede"
+   },
+   "ex": {
+    "pt": "Cadê meu celular?",
+    "en": "Where is my cell phone?"
+   },
+   "rank": 1205,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "azul",
+   "pos": "adj",
+   "ipa": "aˈzul",
+   "gl": {
+    "vi": "xanh",
+    "en": "blue",
+    "es": "azul",
+    "pt": "azul",
+    "fr": "bleu",
+    "de": "blau",
+    "id": "biru",
+    "th": "สีฟ้า",
+    "zh": "蓝色",
+    "ja": "青",
+    "ko": "파란",
+    "hi": "नीला",
+    "ar": "أزرق",
+    "ru": "синий",
+    "tr": "mavi"
+   },
+   "ex": {
+    "pt": "O céu está azul hoje.",
+    "en": "The sky is blue today."
+   },
+   "rank": 1213,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "devagar",
+   "pos": "adv",
+   "ipa": "devaˈgaʁ",
+   "gl": {
+    "vi": "chậm",
+    "en": "slowly",
+    "es": "despacio",
+    "pt": "devagar",
+    "fr": "lentement",
+    "de": "langsam",
+    "id": "pelan",
+    "th": "ช้า",
+    "zh": "慢慢地",
+    "ja": "ゆっくり",
+    "ko": "천천히",
+    "hi": "धीरे",
+    "ar": "ببطء",
+    "ru": "медленно",
+    "tr": "yavaşça"
+   },
+   "ex": {
+    "pt": "Ele fala devagar.",
+    "en": "He speaks slowly."
+   },
+   "rank": 1237,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "perdido",
+   "pos": "adj",
+   "ipa": "peɾˈdʒidu",
+   "gl": {
+    "vi": "mất",
+    "en": "lost",
+    "es": "perdido",
+    "pt": "perdido",
+    "fr": "perdu",
+    "de": "verloren",
+    "id": "hilang",
+    "th": "หาย",
+    "zh": "迷路的",
+    "ja": "迷った",
+    "ko": "잃어버린",
+    "hi": "खोया",
+    "ar": "ضائع",
+    "ru": "потерянный",
+    "tr": "kayıp"
+   },
+   "ex": {
+    "pt": "Estou perdido na cidade.",
+    "en": "I am lost in the city."
+   },
+   "rank": 1217,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "criar",
+   "pos": "v",
+   "ipa": "kɾiˈaʁ",
+   "gl": {
+    "vi": "tạo ra",
+    "en": "to create",
+    "es": "crear",
+    "pt": "criar",
+    "fr": "créer",
+    "de": "erschaffen",
+    "id": "menciptakan",
+    "th": "สร้าง",
+    "zh": "创造",
+    "ja": "作る",
+    "ko": "창조하다",
+    "hi": "बनाना",
+    "ar": "يخلق",
+    "ru": "создавать",
+    "tr": "yaratmak"
+   },
+   "ex": {
+    "pt": "Ela vai criar um desenho novo.",
+    "en": "She will create a new drawing."
+   },
+   "rank": 1306,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "roubar",
+   "pos": "v",
+   "ipa": "ʁouˈbaʁ",
+   "gl": {
+    "vi": "trộm cắp",
+    "en": "to steal",
+    "es": "robar",
+    "pt": "roubar",
+    "fr": "voler",
+    "de": "stehlen",
+    "id": "mencuri",
+    "th": "ขโมย",
+    "zh": "偷窃",
+    "ja": "盗む",
+    "ko": "훔치다",
+    "hi": "चुराना",
+    "ar": "يسرق",
+    "ru": "красть",
+    "tr": "çalmak"
+   },
+   "ex": {
+    "pt": "Alguém tentou roubar a carteira.",
+    "en": "Someone tried to steal the wallet."
+   },
+   "rank": 1314,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "acima",
+   "pos": "adv",
+   "ipa": "aˈsima",
+   "gl": {
+    "vi": "arriba",
+    "en": "above",
+    "es": "arriba",
+    "pt": "acima",
+    "fr": "au-dessus",
+    "de": "oben",
+    "id": "di atas",
+    "th": "เหนือ",
+    "zh": "上面",
+    "ja": "上に",
+    "ko": "위에",
+    "hi": "ऊपर",
+    "ar": "أعلى",
+    "ru": "выше",
+    "tr": "yukarıda"
+   },
+   "ex": {
+    "pt": "O livro está acima da mesa.",
+    "en": "The book is above the table."
+   },
+   "rank": 1400,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "aparecer",
+   "pos": "v",
+   "ipa": "apaɾeˈseʁ",
+   "gl": {
+    "vi": "xuất hiện",
+    "en": "to appear",
+    "es": "aparecer",
+    "pt": "aparecer",
+    "fr": "apparaître",
+    "de": "erscheinen",
+    "id": "muncul",
+    "th": "ปรากฏ",
+    "zh": "出现",
+    "ja": "現れる",
+    "ko": "나타나다",
+    "hi": "प्रकट होना",
+    "ar": "يظهر",
+    "ru": "появляться",
+    "tr": "görünmek"
+   },
+   "ex": {
+    "pt": "Ele vai aparecer na festa.",
+    "en": "He will appear at the party."
+   },
+   "rank": 1384,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "cortar",
+   "pos": "v",
+   "ipa": "koʁˈtaʁ",
+   "gl": {
+    "vi": "cắt",
+    "en": "to cut",
+    "es": "cortar",
+    "pt": "cortar",
+    "fr": "couper",
+    "de": "schneiden",
+    "id": "memotong",
+    "th": "ตัด",
+    "zh": "切",
+    "ja": "切る",
+    "ko": "자르다",
+    "hi": "कटना",
+    "ar": "قطع",
+    "ru": "резать",
+    "tr": "kesmek"
+   },
+   "ex": {
+    "pt": "Ele vai cortar o papel.",
+    "en": "He will cut the paper."
+   },
+   "rank": 1436,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "responder",
+   "pos": "v",
+   "ipa": "ʁeʃpõˈdeʁ",
+   "gl": {
+    "vi": "trả lời",
+    "en": "to answer",
+    "es": "responder",
+    "pt": "responder",
+    "fr": "répondre",
+    "de": "antworten",
+    "id": "menjawab",
+    "th": "ตอบ",
+    "zh": "回答",
+    "ja": "答える",
+    "ko": "대답하다",
+    "hi": "जवाब देना",
+    "ar": "يجيب",
+    "ru": "отвечать",
+    "tr": "cevap vermek"
+   },
+   "ex": {
+    "pt": "Ela vai responder ao e‑mail.",
+    "en": "She will answer the e‑mail."
+   },
+   "rank": 1456,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "bêbado",
+   "pos": "adj",
+   "ipa": "ˈbɛbadu",
+   "gl": {
+    "vi": "say rượu",
+    "en": "drunk",
+    "es": "borracho",
+    "pt": "bêbado",
+    "fr": "ivre",
+    "de": "betrunken",
+    "id": "mabuk",
+    "th": "เมา",
+    "zh": "醉",
+    "ja": "酔っ払った",
+    "ko": "취한",
+    "hi": "मदहोश",
+    "ar": "سكران",
+    "ru": "пьяный",
+    "tr": "sarhoş"
+   },
+   "ex": {
+    "pt": "Ele está bêbado.",
+    "en": "He is drunk."
+   },
+   "rank": 1464,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "escapar",
+   "pos": "v",
+   "ipa": "eskaˈpaʁ",
+   "gl": {
+    "vi": "trốn",
+    "en": "escape",
+    "es": "escapar",
+    "pt": "escapar",
+    "fr": "s'échapper",
+    "de": "fliehen",
+    "id": "melarikan diri",
+    "th": "หนี",
+    "zh": "逃跑",
+    "ja": "逃げる",
+    "ko": "탈출하다",
+    "hi": "बच निकलना",
+    "ar": "يهرب",
+    "ru": "спастись",
+    "tr": "kaçmak"
+   },
+   "ex": {
+    "pt": "Ele conseguiu escapar da prisão.",
+    "en": "He managed to escape from prison."
+   },
+   "rank": 1537,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "imaginar",
+   "pos": "v",
+   "ipa": "imaʒiˈnaʁ",
+   "gl": {
+    "vi": "tưởng tượng",
+    "en": "to imagine",
+    "es": "imaginar",
+    "pt": "imaginar",
+    "fr": "imaginer",
+    "de": "vorstellen",
+    "id": "membayangkan",
+    "th": "จินตนาการ",
+    "zh": "想象",
+    "ja": "想像する",
+    "ko": "상상하다",
+    "hi": "कल्पना करना",
+    "ar": "تخيل",
+    "ru": "представлять",
+    "tr": "hayal etmek"
+   },
+   "ex": {
+    "pt": "Eu consigo imaginar um futuro melhor.",
+    "en": "I can imagine a better future."
+   },
+   "rank": 1581,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "discutir",
+   "pos": "v",
+   "ipa": "diskuˈtʃiʁ",
+   "gl": {
+    "vi": "thảo luận",
+    "en": "to discuss",
+    "es": "discutir",
+    "pt": "discutir",
+    "fr": "discuter",
+    "de": "diskutieren",
+    "id": "membahas",
+    "th": "อภิปราย",
+    "zh": "讨论",
+    "ja": "議論する",
+    "ko": "토론하다",
+    "hi": "चर्चा करना",
+    "ar": "يناقش",
+    "ru": "обсуждать",
+    "tr": "tartışmak"
+   },
+   "ex": {
+    "pt": "Nós vamos discutir o assunto amanhã.",
+    "en": "We will discuss the topic tomorrow."
+   },
+   "rank": 1621,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "spot": true
+   }
+  },
+  {
+   "word": "livrar",
+   "pos": "v",
+   "ipa": "liˈvɾaʁ",
+   "gl": {
+    "vi": "giải thoát",
+    "en": "to free",
+    "es": "liberar",
+    "pt": "livrar",
+    "fr": "libérer",
+    "de": "befreien",
+    "id": "membebaskan",
+    "th": "ปลดปล่อย",
+    "zh": "解救",
+    "ja": "解放する",
+    "ko": "해방하다",
+    "hi": "मुक्त करना",
+    "ar": "يحرر",
+    "ru": "освобождать",
+    "tr": "kurtarmak"
+   },
+   "ex": {
+    "pt": "Precisamos livrar a casa de insetos.",
+    "en": "We need to get rid of insects in the house."
+   },
+   "rank": 1645,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "preocupado",
+   "pos": "adj",
+   "ipa": "pɾeokuˈpadu",
+   "gl": {
+    "vi": "lo lắng",
+    "en": "worried",
+    "es": "preocupado",
+    "pt": "preocupado",
+    "fr": "inquiet",
+    "de": "besorgt",
+    "id": "khawatir",
+    "th": "กังวล",
+    "zh": "担心的",
+    "ja": "心配した",
+    "ko": "걱정하는",
+    "hi": "चिंतित",
+    "ar": "قلق",
+    "ru": "обеспокоенный",
+    "tr": "endişeli"
+   },
+   "ex": {
+    "pt": "Ele está preocupado com o exame.",
+    "en": "He is worried about the exam."
+   },
+   "rank": 1649,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "levar",
+   "pos": "v",
+   "ipa": "leˈvaʁ",
+   "gl": {
+    "vi": "đưa",
+    "en": "to take",
+    "es": "llevar",
+    "pt": "levar",
+    "fr": "emmener",
+    "de": "nehmen",
+    "id": "membawa",
+    "th": "พา",
+    "zh": "带走",
+    "ja": "持って行く",
+    "ko": "가져가다",
+    "hi": "ले जाना",
+    "ar": "يحمل",
+    "ru": "брать",
+    "tr": "taşımak"
+   },
+   "ex": {
+    "pt": "Vou levar o livro para a escola.",
+    "en": "I will take the book to school."
+   },
+   "rank": 1665,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "portanto",
+   "pos": "adv",
+   "ipa": "poɾˈtɐ̃tu",
+   "gl": {
+    "vi": "do đó",
+    "en": "therefore",
+    "es": "por lo tanto",
+    "pt": "portanto",
+    "fr": "donc",
+    "de": "deshalb",
+    "id": "oleh karena itu",
+    "th": "ดังนั้น",
+    "zh": "因此",
+    "ja": "したがって",
+    "ko": "그러므로",
+    "hi": "इसलिए",
+    "ar": "لذلك",
+    "ru": "поэтому",
+    "tr": "bu yüzden"
+   },
+   "ex": {
+    "pt": "Está chovendo, portanto, vamos ficar em casa.",
+    "en": "It's raining, therefore we will stay at home."
+   },
+   "rank": 1657,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "trocar",
+   "pos": "v",
+   "ipa": "toˈkaʁ",
+   "gl": {
+    "vi": "đổi",
+    "en": "to exchange",
+    "es": "cambiar",
+    "pt": "trocar",
+    "fr": "échanger",
+    "de": "tauschen",
+    "id": "menukar",
+    "th": "แลกเปลี่ยน",
+    "zh": "交换",
+    "ja": "交換する",
+    "ko": "교환하다",
+    "hi": "बदलना",
+    "ar": "تبادل",
+    "ru": "обменять",
+    "tr": "değiştirmek"
+   },
+   "ex": {
+    "pt": "Eu troco moedas com meus amigos.",
+    "en": "I exchange coins with my friends."
+   },
+   "exForm": "troco",
+   "rank": 1697,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "comprar",
+   "pos": "v",
+   "ipa": "kõˈpɾaʁ",
+   "gl": {
+    "vi": "mua",
+    "en": "to buy",
+    "es": "comprar",
+    "pt": "comprar",
+    "fr": "acheter",
+    "de": "kaufen",
+    "id": "membeli",
+    "th": "ซื้อ",
+    "zh": "购买",
+    "ja": "買う",
+    "ko": "구매하다",
+    "hi": "खरीदना",
+    "ar": "شراء",
+    "ru": "покупать",
+    "tr": "satın almak"
+   },
+   "ex": {
+    "pt": "Eu compro pão todos os dias.",
+    "en": "I buy bread every day."
+   },
+   "exForm": "compro",
+   "rank": 1705,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "controlar",
+   "pos": "v",
+   "ipa": "kõtʁoˈlaʁ",
+   "gl": {
+    "vi": "kiểm soát",
+    "en": "to control",
+    "es": "controlar",
+    "pt": "controlar",
+    "fr": "contrôler",
+    "de": "kontrollieren",
+    "id": "mengontrol",
+    "th": "ควบคุม",
+    "zh": "控制",
+    "ja": "制御する",
+    "ko": "제어하다",
+    "hi": "नियंत्रण करना",
+    "ar": "تحكم",
+    "ru": "контролировать",
+    "tr": "kontrol etmek"
+   },
+   "ex": {
+    "pt": "Ela controla a temperatura do forno.",
+    "en": "She controls the oven temperature."
+   },
+   "exForm": "controla",
+   "rank": 1709,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "normalmente",
+   "pos": "adv",
+   "ipa": "noʁmaˈlẽtʃi",
+   "gl": {
+    "vi": "thường",
+    "en": "normally",
+    "es": "normalmente",
+    "pt": "normalmente",
+    "fr": "normalement",
+    "de": "normalerweise",
+    "id": "biasanya",
+    "th": "โดยปกติ",
+    "zh": "通常",
+    "ja": "普通に",
+    "ko": "보통",
+    "hi": "आमतौर पर",
+    "ar": "عادةً",
+    "ru": "обычно",
+    "tr": "normalde"
+   },
+   "ex": {
+    "pt": "Eu chego à escola normalmente às oito horas.",
+    "en": "I normally arrive at school at eight o'clock."
+   },
+   "rank": 1681,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "unido",
+   "pos": "adj",
+   "ipa": "uˈnidʊ",
+   "gl": {
+    "vi": "kết hợp",
+    "en": "united",
+    "es": "unido",
+    "pt": "unido",
+    "fr": "uni",
+    "de": "vereint",
+    "id": "bersatu",
+    "th": "รวมกัน",
+    "zh": "联合的",
+    "ja": "団結した",
+    "ko": "연합된",
+    "hi": "एकजुट",
+    "ar": "متحد",
+    "ru": "объединённый",
+    "tr": "birleşik"
+   },
+   "ex": {
+    "pt": "Eles ficaram unidos.",
+    "en": "They stayed united."
+   },
+   "exForm": "unidos",
+   "rank": 1701,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "acordar",
+   "pos": "v",
+   "ipa": "akoɾˈdaʁ",
+   "gl": {
+    "vi": "thức dậy",
+    "en": "wake up",
+    "es": "despertarse",
+    "pt": "acordar",
+    "fr": "se réveiller",
+    "de": "aufwachen",
+    "id": "bangun",
+    "th": "ตื่นนอน",
+    "zh": "醒来",
+    "ja": "起きる",
+    "ko": "일어나다",
+    "hi": "जागना",
+    "ar": "يستيقظ",
+    "ru": "просыпаться",
+    "tr": "uyanmak"
+   },
+   "ex": {
+    "pt": "Eu acordo às sete horas.",
+    "en": "I wake up at seven o'clock."
+   },
+   "exForm": "acordo",
+   "rank": 1717,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "futebol",
+   "pos": "n",
+   "gender": "m",
+   "ipa": "futʃiˈbɔw",
+   "gl": {
+    "vi": "bóng đá",
+    "en": "football (soccer)",
+    "es": "fútbol",
+    "pt": "futebol",
+    "fr": "football",
+    "de": "Fußball",
+    "id": "sepak bola",
+    "th": "ฟุตบอล",
+    "zh": "足球",
+    "ja": "サッカー",
+    "ko": "축구",
+    "hi": "फ़ुटबॉल",
+    "ar": "كرة القدم",
+    "ru": "футбол",
+    "tr": "futbol"
+   },
+   "ex": {
+    "pt": "Nós jogamos futebol no parque.",
+    "en": "We play soccer in the park."
+   },
+   "rank": 1745,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "nacional",
+   "pos": "adj",
+   "ipa": "nasjoˈnaw",
+   "gl": {
+    "vi": "quốc gia",
+    "en": "national",
+    "es": "nacional",
+    "pt": "nacional",
+    "fr": "national",
+    "de": "national",
+    "id": "nasional",
+    "th": "ระดับชาติ",
+    "zh": "国家的",
+    "ja": "国の",
+    "ko": "국가의",
+    "hi": "राष्ट्रीय",
+    "ar": "وطني",
+    "ru": "национальный",
+    "tr": "ulusal"
+   },
+   "ex": {
+    "pt": "Ele tem orgulho do time nacional.",
+    "en": "He is proud of the national team."
+   },
+   "rank": 1757,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "adorável",
+   "pos": "adj",
+   "ipa": "adoˈɾavel",
+   "gl": {
+    "vi": "đáng yêu",
+    "en": "adorable",
+    "es": "adorable",
+    "pt": "adorável",
+    "fr": "adorable",
+    "de": "liebenswert",
+    "id": "menggemaskan",
+    "th": "น่ารัก",
+    "zh": "可爱",
+    "ja": "かわいい",
+    "ko": "귀여운",
+    "hi": "प्यारा",
+    "ar": "محبوب",
+    "ru": "очаровательный",
+    "tr": "sevimli"
+   },
+   "ex": {
+    "pt": "O cachorro é adorável.",
+    "en": "The dog is adorable."
+   },
+   "rank": 1794,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "morar",
+   "pos": "v",
+   "ipa": "moˈɾaʁ",
+   "gl": {
+    "vi": "sống",
+    "en": "to live",
+    "es": "vivir",
+    "pt": "morar",
+    "fr": "habiter",
+    "de": "wohnen",
+    "id": "tinggal",
+    "th": "อาศัย",
+    "zh": "居住",
+    "ja": "住む",
+    "ko": "거주하다",
+    "hi": "रहना",
+    "ar": "يسكن",
+    "ru": "жить",
+    "tr": "yaşamak"
+   },
+   "ex": {
+    "pt": "Eu moro em São Paulo.",
+    "en": "I live in São Paulo."
+   },
+   "exForm": "moro",
+   "rank": 1798,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "senão",
+   "pos": "conj",
+   "ipa": "seˈnɐ̃w̃",
+   "gl": {
+    "vi": "nếu không",
+    "en": "otherwise",
+    "es": "si no",
+    "pt": "senão",
+    "fr": "sinon",
+    "de": "sonst",
+    "id": "jika tidak",
+    "th": "ถ้าไม่",
+    "zh": "否则",
+    "ja": "さもなければ",
+    "ko": "그렇지 않으면",
+    "hi": "अन्यथा",
+    "ar": "إلا",
+    "ru": "иначе",
+    "tr": "aksi takdirde"
+   },
+   "ex": {
+    "pt": "Estude, senão vai reprovar.",
+    "en": "Study, otherwise you'll fail."
+   },
+   "rank": 1802,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "decidir",
+   "pos": "v",
+   "ipa": "deˈsidʒiʁ",
+   "gl": {
+    "vi": "quyết định",
+    "en": "to decide",
+    "es": "decidir",
+    "pt": "decidir",
+    "fr": "décider",
+    "de": "entscheiden",
+    "id": "memutuskan",
+    "th": "ตัดสินใจ",
+    "zh": "决定",
+    "ja": "決める",
+    "ko": "결정하다",
+    "hi": "निर्णय लेना",
+    "ar": "يقرر",
+    "ru": "решать",
+    "tr": "karar vermek"
+   },
+   "ex": {
+    "pt": "Preciso decidir agora.",
+    "en": "I need to decide now."
+   },
+   "rank": 1810,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "escolher",
+   "pos": "v",
+   "ipa": "iskoˈʎeʁ",
+   "gl": {
+    "vi": "chọn",
+    "en": "to choose",
+    "es": "elegir",
+    "pt": "escolher",
+    "fr": "choisir",
+    "de": "auswählen",
+    "id": "memilih",
+    "th": "เลือก",
+    "zh": "选择",
+    "ja": "選ぶ",
+    "ko": "선택하다",
+    "hi": "चुनना",
+    "ar": "يختار",
+    "ru": "выбирать",
+    "tr": "seçmek"
+   },
+   "ex": {
+    "pt": "Ela vai escolher um presente.",
+    "en": "She will choose a gift."
+   },
+   "rank": 1818,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "terceiro",
+   "pos": "adj",
+   "ipa": "teɾˈsejɾu",
+   "gl": {
+    "vi": "thứ ba",
+    "en": "third",
+    "es": "tercero",
+    "pt": "terceiro",
+    "fr": "troisième",
+    "de": "dritte",
+    "id": "ketiga",
+    "th": "ที่สาม",
+    "zh": "第三",
+    "ja": "第3の",
+    "ko": "세 번째",
+    "hi": "तीसरा",
+    "ar": "ثالث",
+    "ru": "третий",
+    "tr": "üçüncü"
+   },
+   "ex": {
+    "pt": "Ele chegou em terceiro lugar.",
+    "en": "He arrived in third place."
+   },
+   "rank": 1822,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "firme",
+   "pos": "adj",
+   "ipa": "ˈfiʁmi",
+   "gl": {
+    "vi": "vững chắc",
+    "en": "firm",
+    "es": "firme",
+    "pt": "firme",
+    "fr": "solide",
+    "de": "fest",
+    "id": "kokoh",
+    "th": "มั่นคง",
+    "zh": "坚固的",
+    "ja": "しっかりした",
+    "ko": "단단한",
+    "hi": "स्थिर",
+    "ar": "ثابت",
+    "ru": "твердый",
+    "tr": "sağlam"
+   },
+   "ex": {
+    "pt": "O livro está em uma mesa firme.",
+    "en": "The book is on a sturdy table."
+   },
+   "rank": 1826,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "consertar",
+   "pos": "v",
+   "ipa": "kõseʁˈtaʁ",
+   "gl": {
+    "vi": "sửa chữa",
+    "en": "to repair",
+    "es": "reparar",
+    "pt": "consertar",
+    "fr": "réparer",
+    "de": "reparieren",
+    "id": "memperbaiki",
+    "th": "ซ่อมแซม",
+    "zh": "修理",
+    "ja": "修理する",
+    "ko": "수리하다",
+    "hi": "मरम्मत करना",
+    "ar": "يصلح",
+    "ru": "чинить",
+    "tr": "tamir etmek"
+   },
+   "ex": {
+    "pt": "Preciso consertar o relógio.",
+    "en": "I need to repair the watch."
+   },
+   "rank": 1834,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "servir",
+   "pos": "v",
+   "ipa": "seʁˈviʁ",
+   "gl": {
+    "vi": "phục vụ",
+    "en": "to serve",
+    "es": "servir",
+    "pt": "servir",
+    "fr": "servir",
+    "de": "dienen",
+    "id": "melayani",
+    "th": "ให้บริการ",
+    "zh": "服务",
+    "ja": "提供する",
+    "ko": "제공하다",
+    "hi": "सेवा करना",
+    "ar": "يخدم",
+    "ru": "служить",
+    "tr": "hizmet etmek"
+   },
+   "ex": {
+    "pt": "O garçom vai servir a comida.",
+    "en": "The waiter will serve the food."
+   },
+   "rank": 1838,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "quebrar",
+   "pos": "v",
+   "ipa": "keˈbɾaʁ",
+   "gl": {
+    "vi": "phá",
+    "en": "to break",
+    "es": "romper",
+    "pt": "quebrar",
+    "fr": "casser",
+    "de": "brechen",
+    "id": "memecahkan",
+    "th": "ทำลาย",
+    "zh": "打破",
+    "ja": "壊す",
+    "ko": "깨다",
+    "hi": "तोड़ना",
+    "ar": "يكسر",
+    "ru": "ломать",
+    "tr": "kırmak"
+   },
+   "ex": {
+    "pt": "Cuidado para não quebrar o copo.",
+    "en": "Be careful not to break the glass."
+   },
+   "rank": 1842,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "liso",
+   "pos": "adj",
+   "ipa": "ˈlizu",
+   "gl": {
+    "vi": "trơn",
+    "en": "smooth",
+    "es": "liso",
+    "pt": "liso",
+    "fr": "lisse",
+    "de": "glatt",
+    "id": "halus",
+    "th": "เรียบ",
+    "zh": "光滑",
+    "ja": "滑らか",
+    "ko": "부드러운",
+    "hi": "स्मूथ",
+    "ar": "ناعم",
+    "ru": "гладкий",
+    "tr": "pürüzsüz"
+   },
+   "ex": {
+    "pt": "O papel está liso.",
+    "en": "The paper is smooth."
+   },
+   "rank": 1858,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "portar",
+   "pos": "v",
+   "ipa": "poɾˈtaʁ",
+   "gl": {
+    "vi": "mang lại",
+    "en": "to carry",
+    "es": "portar",
+    "pt": "portar",
+    "fr": "porter",
+    "de": "tragen",
+    "id": "membawa",
+    "th": "พกพา",
+    "zh": "携带",
+    "ja": "携帯する",
+    "ko": "휴대하다",
+    "hi": "ले जाना",
+    "ar": "يحمل",
+    "ru": "нести",
+    "tr": "taşımak"
+   },
+   "ex": {
+    "pt": "Ele vai portar a mala.",
+    "en": "He will carry the suitcase."
+   },
+   "rank": 1874,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "grana",
+   "pos": "n",
+   "gender": "f",
+   "ipa": "ˈgɾɐnɐ",
+   "gl": {
+    "vi": "tiền",
+    "en": "money",
+    "es": "dinero",
+    "pt": "grana",
+    "fr": "argent",
+    "de": "Geld",
+    "id": "uang",
+    "th": "เงิน",
+    "zh": "钱",
+    "ja": "お金",
+    "ko": "돈",
+    "hi": "पैसा",
+    "ar": "مال",
+    "ru": "деньги",
+    "tr": "para"
+   },
+   "ex": {
+    "pt": "Preciso de grana para comprar o ingresso.",
+    "en": "I need money to buy the ticket."
+   },
+   "rank": 1919,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "enviar",
+   "pos": "v",
+   "ipa": "ẽ̃ˈviaʁ",
+   "gl": {
+    "vi": "gửi",
+    "en": "to send",
+    "es": "enviar",
+    "pt": "enviar",
+    "fr": "envoyer",
+    "de": "senden",
+    "id": "mengirim",
+    "th": "ส่ง",
+    "zh": "发送",
+    "ja": "送る",
+    "ko": "보내다",
+    "hi": "भेजना",
+    "ar": "يرسل",
+    "ru": "отправлять",
+    "tr": "göndermek"
+   },
+   "ex": {
+    "pt": "Ela enviou o e‑mail ontem.",
+    "en": "She sent the email yesterday."
+   },
+   "exForm": "enviou",
+   "rank": 1939,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "ferido",
+   "pos": "adj",
+   "ipa": "feˈɾidu",
+   "gl": {
+    "vi": "bị thương",
+    "en": "injured",
+    "es": "herido",
+    "pt": "ferido",
+    "fr": "blessé",
+    "de": "verletzt",
+    "id": "cedera",
+    "th": "บาดเจ็บ",
+    "zh": "受伤的",
+    "ja": "負傷した",
+    "ko": "부상당한",
+    "hi": "चोटिल",
+    "ar": "مصاب",
+    "ru": "раненый",
+    "tr": "yaralı"
+   },
+   "ex": {
+    "pt": "O jogador ficou ferido.",
+    "en": "The player got injured."
+   },
+   "rank": 1983,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   }
+  }
+ ]
+}

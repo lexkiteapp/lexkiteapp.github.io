@@ -5,9 +5,9 @@
  "day": "2026-12-01",
  "paused": [
   "ci-filler.yml",
-  "vocab-img-scene.yml",
   "i18n.yml",
-  "lighthouse.yml"
+  "lighthouse.yml",
+  "vocab-img-scene.yml"
  ],
  "doc": "docs/FREE-TIER.md §3"
 }
