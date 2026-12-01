@@ -40,6 +40,7 @@ node scripts/test/stray-files.mjs
 node scripts/test/lexicon-expand.mjs
 node scripts/test/sentence-asr.mjs
 node scripts/test/i18n-english.mjs
+node scripts/test/vi-in-en.mjs
 node scripts/test/tsc-check.mjs
 node scripts/test/unit.mjs
 node scripts/test/syntax-check.mjs

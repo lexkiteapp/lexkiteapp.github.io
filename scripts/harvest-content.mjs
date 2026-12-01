@@ -5,6 +5,7 @@
 import { createRequire } from 'module';
 import fs from 'fs';
 import path from 'path';
+import { staticViStrings } from './lib/content-vi.mjs';
 const require = createRequire(import.meta.url);
 const { JSDOM } = require('jsdom');
 const WEB = 'web', MAX = +process.argv[2] || 2500;
@@ -47,6 +48,8 @@ const VI = /[ăâđêôơưạảấầẩẫậắằẳẵặẹẻẽếề�
 // Hết lượt quét (MAX) mà hàng đợi còn trang → KHÔNG được xóa câu cũ (trang chưa tới vẫn còn trong app): gộp với danh sách trước
 const truncated = queue.length > 0;
 if (truncated) { try { for (const x of JSON.parse(fs.readFileSync('content/i18n/strings.json', 'utf8'))) strings.add(x); } catch (e) { /* chưa có danh sách cũ */ } process.stderr.write(`⚠ dừng ở ${n} trang (còn ${queue.length} trong hàng đợi) – giữ câu cũ\n`); }
+// Nội dung bài học tĩnh (bài ngữ pháp…) luôn vào danh sách dù trang chưa được duyệt tới (scripts/lib/content-vi.mjs)
+for (const s of staticViStrings()) strings.add(s);
 let list = [...strings].filter(s => VI.test(s)).sort();
 // Chặn co rút: lần quét lỗi (app không vẽ được nhiều trang) mà ghi đè sẽ xóa hết bản dịch sẵn → giao diện ≠ vi lộ tiếng Việt khi dịch máy lỗi
 // (27/10/2026: 3669 → 536 câu). Ít hơn 60% danh sách cũ → giữ cả câu cũ.

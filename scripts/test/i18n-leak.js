@@ -10,9 +10,10 @@ const LANGS = (process.argv[3] || 'en,zh,ar').split(',');
 //   (bản dịch sẵn web/i18n/content/<lang>.json vẫn dùng như trên mạng thật) – nội dung học vẫn KHÔNG được hiện tiếng Việt (docs/I18N-PIPELINE.md §2 quy tắc 6): chờ dịch thì ẩn (.tr-wait), lỗi thì về tiếng Anh.
 const DOWN = process.argv.includes('--gtx-down');
 // --slow-pre (cùng --gtx-down): bản dịch sẵn về MUỘN (8 s, mạng điện thoại chậm) sau khi trang đã vẽ và lượt dịch máy đã hỏng → khi bản dịch sẵn về phải tự dịch lại (27/10: #/letters, #/pron lộ tiếng Việt trên mobile ở e2e)
+const DEEP = +((process.argv.find(a => /^--deep=\d+$/.test(a)) || '').slice(7)) || 0; // --deep=300
 const SLOW = process.argv.includes('--slow-pre'), PRE_MS = 8000; let preT0 = 0;
 const VI = /[ăđơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹ]/i;
-const ROUTES = ['#/irregular', '#/confidence', '#/confidence/cafe', '#/confidence/toolkit', '#/confidence/daily', '#/home', '#/vocab', '#/library', '#/review', '#/practice', '#/path', '#/stats', '#/settings', '#/me', '#/skills', '#/tests', '#/phrases', '#/models', '#/grammar', '#/pron', '#/listening', '#/reading', '#/speaking', '#/write', '#/task1', '#/letters', '#/toeic', '#/toefl', '#/contact', '#/placement', '#/dict/sustainable', '#/topic/ngsl1', '#/topic/office-email', '#/model/t1-travel', '#/handsfree', '#/reflex', '#/courses', '#/course/ielts-writing', '#/paraphrase', '#/verb', '#/verb/went', '#/verb/can', '#/fix', '#/usage', '#/usage/interested', '#/usage/stop', '#/usage?c=verb', '#/usage/hardly', '#/usage/affect-effect', '#/home'];
+const ROUTES = ['#/irregular', '#/confidence', '#/confidence/cafe', '#/confidence/toolkit', '#/confidence/daily', '#/home', '#/vocab', '#/library', '#/review', '#/practice', '#/path', '#/stats', '#/settings', '#/me', '#/skills', '#/tests', '#/phrases', '#/models', '#/grammar', '#/grammar/present-simple', '#/grammar/present-simple?view=full', '#/grammar/articles', '#/day/1', '#/day/2', '#/pron', '#/listening', '#/reading', '#/speaking', '#/write', '#/task1', '#/letters', '#/toeic', '#/toefl', '#/contact', '#/placement', '#/dict/sustainable', '#/topic/ngsl1', '#/topic/office-email', '#/model/t1-travel', '#/handsfree', '#/reflex', '#/courses', '#/course/ielts-writing', '#/paraphrase', '#/verb', '#/verb/went', '#/verb/can', '#/fix', '#/usage', '#/usage/interested', '#/usage/stop', '#/usage?c=verb', '#/usage/hardly', '#/usage/affect-effect', '#/home'];
 const INDEX = fs.existsSync(path.join(WEB, 'app', 'index.html')) ? path.join(WEB, 'app', 'index.html') : path.join(WEB, 'index.html'); // WEB=extension/app → index.html nằm ngay trong đó
 const html = fs.readFileSync(INDEX, 'utf8').replace(/<!--hero-->[\s\S]*?<!--\/hero-->/, '');
 const scripts = [...html.matchAll(/<script(?: defer)? src="([^"]+)"><\/script>/g)].map(m => m[1]);
@@ -58,7 +59,12 @@ async function run(lang) {
     w.location.hash = '#/pron'; await tick(700); scan('#/pron');
     return { leaks: [...leaks.values()], errors };
   }
-  for (const r of (process.env.ROUTES ? process.env.ROUTES.split(',') : ROUTES)) { w.location.hash = r; await tick(DOWN ? 450 : 250); scan(r); w.document.body.classList.remove('bare'); }
+  // --deep N: sau các route cố định, đi theo mọi liên kết #/… (BFS, tối đa N trang, như harvest-content) → bài học/đề/bước nằm sâu cũng bị quét (1/12/2026: bài ngữ pháp + Day 1 lọt tiếng Việt vì chỉ quét trang mục lục)
+  const queue = [...(process.env.ROUTES ? process.env.ROUTES.split(',') : ROUTES)], seen = new Set(queue), SKIP = /^#\/(welcome|admin|logout|signin|auth|play|session|quiz\/|exam\/run)/; let visited = 0;
+  while (queue.length && visited < 1 + (DEEP || queue.length)) {
+    const r = queue.shift(); visited++; w.location.hash = r; await tick(DOWN ? 450 : 250); scan(r); w.document.body.classList.remove('bare');
+    if (DEEP) w.document.querySelectorAll('a[href^="#/"]').forEach(a => { const h = a.getAttribute('href'); if (!seen.has(h) && !SKIP.test(h) && !/\/(dict|usage)\//.test(h)) { seen.add(h); queue.push(h); } });
+  }
   return { leaks: [...leaks.values()], errors };
 }
 
