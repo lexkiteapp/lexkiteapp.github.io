@@ -20,16 +20,16 @@ body.adm {
 :root[data-theme="dark"] body.adm { --a-ok: var(--good-text); --a-bad: var(--again-text); --a-warn: var(--gold-text); --a-info: var(--accent-text); }
 .adm .num, .adm .tnum { font-variant-numeric: tabular-nums; }
 .adm :focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
-.adm-skip { position: absolute; left: 8px; top: -40px; z-index: 100; background: var(--surface); color: var(--text); padding: .4rem .8rem; border-radius: 8px; border: 1px solid var(--line); }
+.adm-skip { position: absolute; left: 8px; top: -60px; display: inline-flex; align-items: center; min-height: 44px; z-index: 100; background: var(--surface); color: var(--text); padding: .4rem .8rem; border-radius: 8px; border: 1px solid var(--line); }
 .adm-skip:focus { top: 8px; }
 
 /* ---------- Thanh trên ---------- */
 .adm-top { position: sticky; top: 0; z-index: 40; height: var(--a-top); display: flex; align-items: center; gap: .6rem; padding: 0 1.2rem; background: color-mix(in srgb, var(--surface) 92%, transparent); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); border-bottom: 1px solid var(--line); box-shadow: 0 1px 2px color-mix(in srgb, var(--line) 30%, transparent); }
-.adm-brand { padding: 0; text-decoration: none; color: inherit; gap: .55rem; display: inline-flex; align-items: center; }
+.adm-brand { min-height: 44px; padding: 0; text-decoration: none; color: inherit; gap: .55rem; display: inline-flex; align-items: center; }
 .adm-brand .logo { width: 30px; height: 30px; border-radius: 8px; box-shadow: none; transition: transform .15s ease; }
 .adm-brand:hover .logo { transform: rotate(-4deg) scale(1.04); }
 .adm-brand .wordmark { font-size: 1.15rem; letter-spacing: -.02em; }
-.adm-tag { font-size: .6875rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--primary); background: var(--primary-soft); border: 1px solid color-mix(in srgb, var(--primary) 22%, transparent); border-radius: 999px; padding: .14rem .5rem; line-height: 1; }
+.adm-tag { font-size: .6875rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--text); background: var(--primary-soft); border: 1px solid color-mix(in srgb, var(--primary) 22%, transparent); border-radius: 999px; padding: .14rem .5rem; line-height: 1; }
 .adm-ibtn { display: inline-grid; place-items: center; width: 36px; height: 36px; border-radius: 9px; border: 1px solid var(--line); background: var(--surface); color: var(--text); cursor: pointer; font-size: 1.05rem; flex: none; transition: background .15s ease, border-color .15s ease, transform .1s ease, box-shadow .15s ease; }
 .adm-ibtn:hover { background: var(--surface-2); border-color: color-mix(in srgb, var(--primary) 35%, var(--line)); box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04); }
 .adm-ibtn:active { transform: scale(0.96); }
