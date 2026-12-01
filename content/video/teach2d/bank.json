@@ -23998,8 +23998,8 @@
    "tries": 0
   },
   "t2s_chill": {
-   "run": "46542181541",
-   "at": "2026-12-01T00:41Z",
+   "run": "46548010011",
+   "at": "2026-12-01T01:28Z",
    "score": {},
    "sha": {},
    "why": [
@@ -24007,7 +24007,7 @@
     "wide: no render"
    ],
    "state": "failed",
-   "tries": 1
+   "tries": 2
   },
   "t2s_chinup": {
    "run": "46487390408",
@@ -24278,6 +24278,21 @@
     "cefr"
    ],
    "tries": 0
+  },
+  "t2s_cringe": {
+   "run": "46548010011",
+   "at": "2026-12-01T01:28Z",
+   "score": {
+    "wide": 100.0
+   },
+   "sha": {
+    "wide": "8bd94f4f820be092"
+   },
+   "why": [
+    "short: no render"
+   ],
+   "state": "failed",
+   "tries": 1
   },
   "t2s_crushingit": {
    "run": "46441770902",
@@ -24705,6 +24720,21 @@
    "state": "banked",
    "tries": 0
   },
+  "t2s_goat": {
+   "run": "46548010011",
+   "at": "2026-12-01T01:28Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "0a0cfc241ae43de0",
+    "wide": "1259e6b64d9ab339"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
   "t2s_goodasnew": {
    "run": "46465445157",
    "at": "2026-11-30T17:28Z",
@@ -24880,6 +24910,21 @@
    "state": "banked",
    "tries": 1
   },
+  "t2s_itsasteal": {
+   "run": "46548010011",
+   "at": "2026-12-01T01:28Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "3d7700001391b7e8",
+    "wide": "ab9097701af72f5f"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
   "t2s_itsgiving": {
    "run": "46477468129",
    "at": "2026-11-30T18:34Z",
@@ -24922,6 +24967,21 @@
    "state": "failed",
    "tries": 2
   },
+  "t2s_lastminute": {
+   "run": "46548010011",
+   "at": "2026-12-01T01:28Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "a4289a4d731426fd",
+    "wide": "c747ac79f5569b67"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
   "t2s_legit": {
    "run": "46441770902",
    "at": "2026-11-30T15:30Z",
@@ -24938,6 +24998,21 @@
    "publish_block": [
     "cefr"
    ],
+   "tries": 0
+  },
+  "t2s_lockedin": {
+   "run": "46548010011",
+   "at": "2026-12-01T01:28Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "c324094d25183bb0",
+    "wide": "585cfdf4238479d6"
+   },
+   "why": [],
+   "state": "banked",
    "tries": 0
   },
   "t2s_lowblow": {
@@ -24982,6 +25057,21 @@
    "state": "failed",
    "tries": 2
   },
+  "t2s_mybad": {
+   "run": "46548010011",
+   "at": "2026-12-01T01:28Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "626a52a89562a753",
+    "wide": "d99fdb48f7686f25"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
   "t2s_ngl": {
    "run": "46487390408",
    "at": "2026-11-30T19:39Z",
@@ -25004,6 +25094,21 @@
    "sha": {
     "short": "90b8737164f6fa5c",
     "wide": "ae997fd440ed7069"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2s_noclue": {
+   "run": "46548010011",
+   "at": "2026-12-01T01:28Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "cc0c97402874fdfe",
+    "wide": "64ced81f29e22589"
    },
    "why": [],
    "state": "banked",
