@@ -21,7 +21,7 @@ const list = s => s.trim().split(/\s+/);
 // Lớp đổi gốc (không suy được từ chính tả → bảng). Lớn = ngôi BOOT; nhỏ (-ir) = nosotros giả định, ngôi 3 quá khứ, danh động từ.
 const SC = {};
 const put = (k, s) => list(s).forEach(v => { SC[v] = k; });
-put('e>ie', `encerrar concernir pensar empezar comenzar cerrar despertar sentar entender perder querer preferir sentir mentir divertir convertir advertir sugerir hervir
+put('e>ie', `encerrar concernir cernir pensar empezar comenzar cerrar despertar sentar entender perder querer preferir sentir mentir divertir convertir advertir sugerir hervir
   defender encender recomendar negar nevar gobernar atravesar calentar confesar apretar fregar regar tropezar quebrar temblar sembrar manifestar merendar
   ascender descender extender tender atender consentir referir requerir herir invertir digerir interferir transferir inferir discernir verter
   arrepentir mentir desmentir presentir subarrendar acertar enterrar plegar desplegar renegar
