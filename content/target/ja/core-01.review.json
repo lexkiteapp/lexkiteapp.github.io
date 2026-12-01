@@ -1,0 +1,115 @@
+{
+ "qc": {
+  "by": "claude-sonnet-5-5 độc lập (không phải người soạn)",
+  "sample": 64,
+  "of": 1164,
+  "score": 94,
+  "issues": [
+   "拝見/出席 thiếu する ở word",
+   "nghĩa lặp 15 ô",
+   "手紙 pitch có thể 1 (đã cờ cho OpenJTalk CI)",
+   "ví dụ 意地悪 quá ngắn"
+  ],
+  "verdict": "≥90 đạt"
+ },
+ "fixed": [
+  {
+   "word": "意地悪",
+   "field": "gl.fr",
+   "from": "méchant, méchant",
+   "to": "méchant",
+   "why": "nghĩa lặp"
+  },
+  {
+   "word": "深い",
+   "field": "gl.es",
+   "from": "profundo, profundo",
+   "to": "profundo",
+   "why": "nghĩa lặp"
+  },
+  {
+   "word": "深い",
+   "field": "gl.pt",
+   "from": "profundo, profundo",
+   "to": "profundo",
+   "why": "nghĩa lặp"
+  },
+  {
+   "word": "深い",
+   "field": "gl.fr",
+   "from": "profond, profond",
+   "to": "profond",
+   "why": "nghĩa lặp"
+  },
+  {
+   "word": "深い",
+   "field": "gl.hi",
+   "from": "गहरा, गहरा",
+   "to": "गहरा",
+   "why": "nghĩa lặp"
+  },
+  {
+   "word": "深い",
+   "field": "gl.ru",
+   "from": "глубокий, глубокий",
+   "to": "глубокий",
+   "why": "nghĩa lặp"
+  },
+  {
+   "word": "深い",
+   "field": "gl.tr",
+   "from": "derin, derin",
+   "to": "derin",
+   "why": "nghĩa lặp"
+  },
+  {
+   "word": "できるだけ",
+   "field": "gl.tr",
+   "from": "mümkün olduğunca, mümkün olduğunca",
+   "to": "mümkün olduğunca",
+   "why": "nghĩa lặp"
+  },
+  {
+   "word": "出席",
+   "field": "word",
+   "from": "出席",
+   "to": "出席する",
+   "why": "kana có する, chữ phải khớp"
+  },
+  {
+   "word": "拝見",
+   "field": "word",
+   "from": "拝見",
+   "to": "拝見する",
+   "why": "kana có する, chữ phải khớp"
+  },
+  {
+   "word": "ない",
+   "field": "gl.hi",
+   "from": "नहीं है, नहीं है",
+   "to": "नहीं है",
+   "why": "nghĩa lặp"
+  },
+  {
+   "word": "男性",
+   "field": "gl.tr",
+   "from": "erkek; erkek",
+   "to": "erkek",
+   "why": "nghĩa lặp"
+  },
+  {
+   "word": "起きる",
+   "field": "gl.ko",
+   "from": "일어나다; 일어나다",
+   "to": "일어나다",
+   "why": "nghĩa lặp"
+  },
+  {
+   "word": "よく",
+   "field": "gl.id",
+   "from": "sering, sering; baik",
+   "to": "sering, baik",
+   "why": "nghĩa lặp"
+  }
+ ]
+}
