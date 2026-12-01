@@ -22,6 +22,15 @@ const { conjugate, KNOWN, PERSONS } = C;
 export const EXCEPT = {
   // ko: 주다 quá khứ – Wiktionary chỉ ghi dạng không rút 주었-; dạng rút 줬- cũng là chuẩn (표준어 규정 제35항: ㅜ + ㅓ → ㅝ được rút) và là dạng nói thường, bộ chia giữ dạng rút
   '주다:past': 'rút 주었 → 줬 (chuẩn)', '주다:plainPast': 'rút 주었 → 줬 (chuẩn)', '주다:pastFormal': 'rút 주었 → 줬 (chuẩn)',
+  // ko: 없다 (존재사) – plain chia như tính từ (없다), 없는데/없는 như động từ; bộ chia giữ cách động từ cho các ô còn lại
+  '없다:plain': 'hạng 존재사 (없다)',
+  // ko: cùng quy tắc ㅜ + ㅓ → ㅝ cho 도와주다 (…주다) và 멈추다 (…추다)
+  '도와주다:past': 'rút ㅜ+ㅓ → ㅝ (chuẩn)',
+  '도와주다:plainPast': 'rút ㅜ+ㅓ → ㅝ (chuẩn)',
+  '도와주다:pastFormal': 'rút ㅜ+ㅓ → ㅝ (chuẩn)',
+  '멈추다:past': 'rút ㅜ+ㅓ → ㅝ (chuẩn)',
+  '멈추다:plainPast': 'rút ㅜ+ㅓ → ㅝ (chuẩn)',
+  '멈추다:pastFormal': 'rút ㅜ+ㅓ → ㅝ (chuẩn)',
 };
 const P = [['first-person', 'singular'], ['second-person', 'singular'], ['third-person', 'singular'], ['first-person', 'plural'], ['third-person', 'plural']];
 const ROWS = { pres: ['indicative', 'present'], pret: ['indicative', 'preterite'], impf: ['indicative', 'imperfect'], fut: ['indicative', 'future'], cond: ['conditional'], subj: ['subjunctive', 'present'], subjImpf: ['subjunctive', 'imperfect'], subjFut: ['subjunctive', 'future'] };

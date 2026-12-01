@@ -311,7 +311,7 @@ ${Object.keys(FRAMES).map(k => `.rf-${k}{background:${FRAMES[k]}}`).join("")}
       goalLab: t('{a}/{b} {u} hôm nay', { a: now, b: goal, u: unit }), goal: { now: Math.min(now, goal), max: goal },
       goals: GOALS.map(([key, icon, v, min, nm]) => ({ k: v, v: goal === v ? 'on' : 'off', name: t(nm), sub: t('{n} phút/ngày', { n: min }), al: t(nm) + ': ' + t('{n} phút/ngày', { n: min }) + ', ' + v + ' ' + unit })),
       ev: ev ? { on: 1, icon: EV_IC[ev.id] || 'eco', title: EV_TXT[ev.id] ? t(EV_TXT[ev.id][0], { n: ev.need }) : t('Gom {n} mảnh', { n: ev.need }), sub: EV_TXT[ev.id] ? t(EV_TXT[ev.id][1]) : t('Học 1 ngày = 1 mảnh'), al: t('Đã gom {a}/{b} mảnh', { a: evGot, b: ev.need }), pcs: Array.from({ length: ev.need }, (_, i) => ({ v: i < evGot ? 'on' : 'off', icon: EV_IC[ev.id] || 'eco' })) }
-        : { on: 0, icon: 'eco', title: '', sub: '', al: '', pcs: [] } };
+        : { on: 0, icon: 'eco', title: '', sub: '', al: t('Đã gom {a}/{b} mảnh', { a: 0, b: 0 }), pcs: [] } };
   }
   async function setGoal(v) { state.settings = state.settings || {}; state.settings.dailyGoal = v; try { if (App.saveSettings) await App.saveSettings(); if (g.Sync && g.Sync.schedule) g.Sync.schedule(); } catch (e) { /* bỏ qua */ } }
   function bindGoals(root) { // chọn mục tiêu (radio): chạm / Enter / Space → lưu vào cài đặt thật (dailyGoal) rồi vẽ lại
