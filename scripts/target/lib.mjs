@@ -57,7 +57,7 @@ function deriveJa(e, hint) {
   }
   return o;
 }
-const VCLASS = { ichidan: /[いきしちにひみりぎじびぴえけせてねへめれげぜべぺ]る$/u, godan: /[うくぐすつぬぶむる]$/u, irregular: /^(する|くる)$|する$/u };
+const VCLASS = { ichidan: /[いきしちにひみりぎじびぴえけせてでねへめれげぜべぺ]る$/u, godan: /[うくぐすつぬぶむる]$/u, irregular: /^(する|くる)$|する$/u };
 
 // trường hợp lệ của một mục (mọi tl; trường riêng bị chặn theo bảng trong validate) – gen.mjs lấy đúng các trường này từ người soạn
 export const FIELDS = ['word', 'pos', 'gender', 'plural', 'h', 'kana', 'romaji', 'pitch', 'jlpt', 'vclass', 'aclass', 'pron', 'romaja', 'topik', 'conj', 'hanja', 'pronX', 'ipa', 'emoji', 'img', 'gl', 'ex', 'exForm', 'rank', 'qa'];

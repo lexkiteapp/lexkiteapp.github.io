@@ -1209,6 +1209,7 @@ body.focus .shell, .lk-fo .shell { grid-template-columns: 1fr; }
 @media (max-width: 1023px) { body.v2pre .topbar, body.v2pre #bnav { display: none !important; } }
 @media (max-width: 1023px) { body.hbpre .topbar { display: none !important; } } /* hbpre: Từ vựng/Thư viện/Thi thử có thanh hub riêng (ST2.hubbar) → ẩn thanh trên cũ từ đầu, hết nhảy bố cục */
 body.v2pre #view { padding: 0; max-width: none; }
+body.v2pre.focus #view { max-width: 1080px; } /* bài học v2pre = đúng khung cuối (1080 giữa): timer nhả v2pre sau 1,5 s không còn đổi bề rộng #view (CLS 0,07 lesson-s) */
 @media (max-width: 1023px) { body.ux1.v2on #view, body.ux1.v2pre #view { padding-bottom: env(safe-area-inset-bottom, 0px); } } /* màn Stitch (pb-20 = 80 px) + thanh tab h-16 + pb-safe: phần inset còn thiếu */
 @media (min-width: 1024px) {
   body.ux1 .shell { grid-template-columns: 232px minmax(0, 1fr) 340px; }
@@ -1524,6 +1525,7 @@ html.ic-wait-o .material-symbols-outlined:not([data-ms]),html.ic-wait-r .materia
 }
 /* Bài học: lề 16 px, tối đa 1080 px */
 @media (max-width: 1023px) {
-  body.v2on #view:has(> :is(.v2s-lesson-question, .v2s-lesson-complete, .v2s-feedback-correct, .v2s-feedback-wrong)) { max-width: 1080px; padding-inline: var(--sp-4); }
+  body.v2on #view:has(> :is(.v2s-lesson-question, .v2s-feedback-correct, .v2s-feedback-wrong)) { max-width: 1080px; padding-inline: var(--sp-4); }
+  body.v2on #view:has(> .v2s-lesson-complete) { max-width: 1080px; } /* màn kết bài tự có px-margin như mẫu Stitch: không thêm lề #view (viền kép làm lệch ssim header/top) */
 }
 /* /frame-inset */

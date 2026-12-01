@@ -38,6 +38,8 @@ const lex = spawnSync('node', ['scripts/build-lexicon.mjs'], { encoding: 'utf8' 
 const lexOk = lex.status === 0;
 const rows = new Map(); const usSame = new Set(ex('reports/lexicon-us-same.json') ? JSON.parse(rd('reports/lexicon-us-same.json')) : []); // build-lexicon (cổng 2) ghi: IPA Mỹ suy được nhưng trùng IPA Anh nên ô để trống
 const usHas = new Set(); for (const e of await loadAllPlus()) { const k = key(e.row); if (!rows.has(k)) rows.set(k, e.row); if (String(e.row[10] || '').trim() || (String(e.row[1] || '').trim() && (e.x ? true : usSame.has(k)))) usHas.add(k); }
+// đồng nghĩa của từ ở web/js/lib/ngsl.js (syn-lazy.json): KHÔNG ghi vào web/js (ngsl.js sát trần 159 KB gz) – tính vào điểm, chờ nạp lười như col
+const SYNL = ex('content/lexicon/syn-lazy.json') ? JSON.parse(rd('content/lexicon/syn-lazy.json')) : {}; for (const [k, r] of rows) if (!String(r[7] || '').trim() && SYNL[k]) rows.set(k, r.slice(0, 7).concat(SYNL[k], r.slice(8)));
 const R = [...rows.values()], NV = R.length, has = i => R.filter(r => String(r[i] || '').trim()).length / (NV || 1);
 const img = JSON.parse(rd('content/lexicon/img.json')).items || {};
 const imgN = [...rows.keys()].filter(k => img[k]).length;
