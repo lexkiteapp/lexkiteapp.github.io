@@ -164,6 +164,10 @@ export function gcDownWhy(env, st, now) {
   if ((s >= 500 || s === 504 || s === 0) && (+st.gc_err_runs || 0) >= 2) return 'down-' + (s || 'timeout');
   return '';
 }
+/** Lỗi GrabCast chuyển Meta NGAY trong cùng lượt (không chờ lượt sau 2 giờ): 500/502 (máy chủ báo lỗi, bài chưa tạo) và 504/timeout. Bài GrabCast đã giữ lịch vẫn được bảo vệ bởi metaStep (chỉ cứu sau slot + 30 phút) nên không đăng đôi. */
+export const immediateDown = s => s === 500 || s === 502 || s === 504;
+/** GrabCast sập mà Meta chưa có token (down-500:no-meta) → KHÔNG có đường dự phòng: nội dung cảnh báo (rỗng nếu không áp dụng). 24/11–30/11 chạy 'xanh' 9 ngày, 0 bài vì lý do này. */
+export const noFallbackText = (prov, cfg) => prov && /:no-meta$/.test(String(prov.why)) && cfg && cfg.provider === 'auto' ? `Lexkite autopilot: GrabCast lỗi (${String(prov.why).replace(/:no-meta$/, '')}) và Meta Graph CHƯA có token nên FB/IG không có đường dự phòng – bài đến hạn không đăng được. Chạy scripts/social/migrate-grabcast-tokens.mjs (server-side) hoặc nạp token kênh ở Quản trị.` : '';
 /** Chọn provider cho lượt này. mode: auto | grabcast | meta (nút chuyển tay ở Quản trị). */
 export function decideProvider({ mode = 'auto', gcWhy = '', metaOk = false }) {
   if (mode === 'meta') return metaOk ? { cur: 'meta', why: 'manual' } : { cur: 'grabcast', why: 'meta-not-configured' };
@@ -435,12 +439,13 @@ export async function runAuto(env, { src = 'cron', now = Date.now(), fetcher = f
     else if (left < 3) rec.stop = 'budget';
     else {
       try { await gcPass(); gcRan = true; st.gc_err_runs = 0; st.routes = routeRecord(st.routes, 'grabcast', { ok: true }, now); }
-      catch (e) { if (!e.stop) throw e; gcStop(e); st.routes = routeRecord(st.routes, 'grabcast', { ok: false, code: e.code || e.status }, now); const w = gcDownWhy(env, st, now); if (w) prov = decideProvider({ mode: cfg.provider, gcWhy: w, metaOk }); }
+      catch (e) { if (!e.stop) throw e; gcStop(e); st.routes = routeRecord(st.routes, 'grabcast', { ok: false, code: e.code || e.status }, now); const w = gcDownWhy(env, st, now) || (immediateDown(e.status) ? 'down-' + (e.status === 504 ? 'timeout' : e.status) : ''); if (w) prov = decideProvider({ mode: cfg.provider, gcWhy: w, metaOk }); }
     }
   } else if (cfg.provider !== 'meta' && gcUsable()) {
     // FB/IG đi qua Meta (GrabCast trễ) – GrabCast vẫn lo nền tảng khác + hủy bài treo
     try { await gcPass(META_PLATS); } catch (e) { if (!e.stop) throw e; gcStop(e); }
   }
+  { const nf = noFallbackText(prov, cfg); if (nf) pushAlert(st, 'no-fallback:' + dayOf(now), nf, now); }
   { const d = routeAlerts(st.routes, now); st.routes = d.routes; for (const x of d.alerts) pushAlert(st, 'route-red:' + x.route + ':' + dayOf(now), `Lexkite autopilot: đường đăng ${x.route} đỏ ${x.minutes} phút (${x.code}).`, now); } // health thật từ lượt gọi thật – không thêm poll
   const prev = st.provider || { cur: 'grabcast' };
   if (prov.cur === 'meta' && prev.cur !== 'meta') {

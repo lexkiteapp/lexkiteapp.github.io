@@ -42,4 +42,9 @@ const env = { GRABCAST_API_KEY: 'k', GRABCAST_WORKSPACE: '4' }, t = Date.now(), 
 ok(gcDownWhy(env, { ...br(503), breaker: { until: t + 36e5, status: 503, code: 'db_budget_guard' } }, t) === 'db_budget_guard', '503 db_budget_guard → failover ngay');
 ok(gcDownWhy(env, { ...br(500), gc_err_runs: 1 }, t) === '' && gcDownWhy(env, { ...br(500), gc_err_runs: 2 }, t) === 'down-500', '5xx: lượt 1 chưa chuyển, 2 lượt liền → down');
 ok(decideProvider({ gcWhy: 'down-500', metaOk: true }).cur === 'meta' && decideProvider({ gcWhy: 'down-500', metaOk: false }).cur === 'grabcast', '5xx kéo dài → Meta Graph nếu có token, không thì ở GrabCast (không đòi owner nạp token)');
+// 5) auto.mjs (CI): timeout 150 s + thử lại có lùi bước; workflow ĐỎ khi lượt dừng vì lỗi nhà cung cấp mà còn bài quá giờ (máy gác sản lượng)
+const au = fs.readFileSync(new URL('../social/auto.mjs', import.meta.url), 'utf8');
+ok(/AbortSignal\.timeout\(150e3\)/.test(au) && /a < 3/.test(au) && /classify\(r\.status, j\) !== 'retry'/.test(au) && /r\.status === 429/.test(au), 'auto.mjs: timeout 150 s, tối đa 3 lần, chỉ thử lại timeout/5xx (429 quota-guard bỏ qua lượt)');
+ok(/run-zero-output/.test(au) && /process\.exit\(1\)/.test(au) && /NO_HEALTH_CHECK/.test(au) && /lag\.n > 0/.test(au), 'auto.mjs: lượt dừng lỗi + còn bài trễ → issue + exit 1 (không còn xanh giả)');
+ok(/NO_HEALTH_CHECK: '1'/.test(fs.readFileSync(new URL('../social/reconcile.mjs', import.meta.url), 'utf8')), 'reconcile.mjs tắt máy gác lồng khi tự gọi auto.mjs run');
 console.log(fails ? `social-reliability: ${fails} lỗi` : 'social-reliability OK'); process.exit(fails ? 1 : 0);
