@@ -103,7 +103,7 @@ const IRR = {
   describir: { part: 'descrito' }, inscribir: { part: 'inscrito' }, suscribir: { part: 'suscrito' }, romper: { part: 'roto' }, imprimir: { part: 'impreso' },
   volver: { part: 'vuelto' }, devolver: { part: 'devuelto' }, envolver: { part: 'envuelto' }, revolver: { part: 'revuelto' }, resolver: { part: 'resuelto' },
   disolver: { part: 'disuelto' }, absolver: { part: 'absuelto' }, proveer: { part: 'provisto' },
-  discernir: { small: null }, // e>ie nhưng không đổi nhỏ: discernió, discerniendo
+  concernir: { small: null }, cernir: { small: null }, discernir: { small: null }, // e>ie nhưng không đổi nhỏ: discernió, discerniendo
   guiar: { mono: true }, fiar: { mono: true }, criar: { mono: true }, liar: { mono: true },
   bendecir: { yo: 'bendigo', ps: 'bendij', impTu: 'bendice', sc: 'e>i' }, maldecir: { yo: 'maldigo', ps: 'maldij', impTu: 'maldice', sc: 'e>i' },
 };
