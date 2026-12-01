@@ -18,7 +18,7 @@ if (process.argv[1] && process.argv[1].endsWith('reconcile.mjs')) {
   if (j.lag.n) {
     const st = (await post('status')).j, bud = budgetStop(st && st.state);
     if (bud) console.log('⏸ GrabCast db_budget_guard: không chạy lại lượt (hồi 00:00Z); autopilot tự chuyển Meta cho FB/IG');
-    else { const c = spawnSync(process.execPath, ['scripts/social/auto.mjs', 'run'], { stdio: 'inherit', encoding: 'utf8', timeout: 300e3, env: { ...process.env, NO_HEALTH_CHECK: '1' } }); if (c.status) console.log('⚠ lượt autopilot thoát mã', c.status); ({ j } = await post('reconcile')); console.log(`sau cứu: trễ ${j.lag.n} (${codes(j.lag.by_code)})`); }
+    else { const c = spawnSync(process.execPath, ['scripts/social/auto.mjs', 'run'], { stdio: 'inherit', encoding: 'utf8', timeout: 300e3, env: { ...process.env, NO_HEALTH_CHECK: '1' } }); if (c.status) console.log('⚠ lượt autopilot thoát mã', c.status); const r2 = await post('reconcile'); if (r2.j && r2.j.lag) { j = r2.j; console.log(`sau cứu: trễ ${j.lag.n} (${codes(j.lag.by_code)})`); } else console.log('⏭ không đo lại được sau cứu:', r2.status, r2.j.error || ''); }
   }
   if (j.lag.n) await alert({ k: 'reconcile-lag', text: `Lexkite đối soát: ${j.lag.n} bài quá giờ hẹn >30 phút chưa lên kênh. Mã lỗi: ${codes(j.lag.by_code)}.\n` + j.lag.items.slice(0, 8).map(i => `- ${i.clip} @ ${i.ch} (${i.platform}) trễ ${i.late_min}′ ${i.code || i.state}`).join('\n') });
   if (j.noid.n) await alert({ k: 'reconcile-noid', text: `Lexkite đối soát: ${j.noid.n} bài đánh dấu đã đăng nhưng KHÔNG có post_id (không chứng minh được):\n` + j.noid.items.slice(0, 8).map(i => `- ${i.clip} @ ${i.ch}`).join('\n') });

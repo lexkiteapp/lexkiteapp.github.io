@@ -22,10 +22,10 @@ a = Truy hồi chủ động · b = Lặp lại giãn cách · c = Tải nhận 
 | 3 | Bộ từ | office-interview | B1 | 74 | mã hoá kép 54% (ảnh/audio từ/audio câu) · ví dụ: thiếu collocation/đồng nghĩa |
 | 4 | Bộ từ | ngsl1 | A1 | 74.4 | mẹo nhớ cho từ dễ nhầm (gold "why"): 33% · ví dụ: thiếu collocation/đồng nghĩa |
 | 5 | Bộ từ | science | C2 | 75.5 | mã hoá kép 68% (ảnh/audio từ/audio câu) · mẹo nhớ cho từ dễ nhầm (gold "why"): 0% |
-| 6 | Bộ từ | ngsl4 | A2 | 75.6 | mẹo nhớ cho từ dễ nhầm (gold "why"): 17% · ví dụ: thiếu collocation/đồng nghĩa |
-| 7 | Bộ từ | ngsl7 | B1 | 75.7 | mẹo nhớ cho từ dễ nhầm (gold "why"): 3% · ví dụ: thiếu collocation/đồng nghĩa |
-| 8 | Bộ từ | health | C1 | 75.7 | mã hoá kép 68% (ảnh/audio từ/audio câu) · mẹo nhớ cho từ dễ nhầm (gold "why"): 0% |
-| 9 | Bộ từ | wildlife | B2 | 75.8 | mẹo nhớ cho từ dễ nhầm (gold "why"): 0% |
+| 6 | Bộ từ | wildlife | B2 | 75.5 | mẹo nhớ cho từ dễ nhầm (gold "why"): 0% |
+| 7 | Bộ từ | ngsl4 | A2 | 75.6 | mẹo nhớ cho từ dễ nhầm (gold "why"): 17% · ví dụ: thiếu collocation/đồng nghĩa |
+| 8 | Bộ từ | ngsl7 | B1 | 75.7 | mẹo nhớ cho từ dễ nhầm (gold "why"): 3% · ví dụ: thiếu collocation/đồng nghĩa |
+| 9 | Bộ từ | health | C1 | 75.7 | mã hoá kép 68% (ảnh/audio từ/audio câu) · mẹo nhớ cho từ dễ nhầm (gold "why"): 0% |
 | 10 | Kỹ năng | read:cam-night-market | B2 | 75.8 | truy hồi: 4 câu hỏi (cần ≥ 8) · đầu ra: chưa có nhiệm vụ tóm tắt/nói lại |
 | 11 | Kỹ năng | read:cam-remote-teams | B2 | 75.8 | truy hồi: 4 câu hỏi (cần ≥ 8) · đầu ra: chưa có nhiệm vụ tóm tắt/nói lại |
 | 12 | Kỹ năng | read:cam-quiet-cities | C1 | 75.8 | truy hồi: 4 câu hỏi (cần ≥ 8) · đầu ra: chưa có nhiệm vụ tóm tắt/nói lại |

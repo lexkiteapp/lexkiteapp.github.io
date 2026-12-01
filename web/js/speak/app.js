@@ -34,7 +34,7 @@
     const st = load(), p = prog(st, s.id), all = lines(s), mastered = all.filter(x => (p.lines[x.id] || {}).stars >= 2).length, wkN = (st.week || {})[wk()] || 0;
     const stageSt = s.stages.map(g => g.lines.every(id => (p.lines[id] || {}).stars >= 1)), cur = Math.max(0, stageSt.indexOf(false) === -1 ? s.stages.length - 1 : stageSt.indexOf(false));
     const starsOf = g => { const v = g.lines.map(id => (p.lines[id] || {}).stars || 0); return Math.min(...v); };
-    const nodes = s.stages.map((g, i) => ({ label: L(g.title), st: stageSt[i] ? 'done' : i === cur ? 'cur' : 'todo', stars: [1, 2, 3].map(n => ({ on: starsOf(g) >= n })), starsAria: t('{n}/3 sao', { n: starsOf(g) }), href: '#/speak/' + s.id + '/drill?stage=' + g.id }));
+    const nodes = s.stages.map((g, i) => ({ label: L(g.title), st: stageSt[i] ? 'done' : i === cur ? 'cur' : 'todo', stars: [1, 2, 3].map(n => ({ on: starsOf(g) >= n })), starsAria: t('{n}/3 sao', { n: starsOf(g) }) || (starsOf(g) + '/3'), href: '#/speak/' + s.id + '/drill?stage=' + g.id }));
     const tasks = s.mission.tasks.map(k => ({ title: L(k.title), ex: '“' + byId(s, k.intents[0]).en + '”', done: !!p.tasks[k.id] }));
     const ti = tasks.findIndex(k => !k.done); tasks.forEach((k, i) => { k.st = k.done ? 'done' : i === ti ? 'cur' : 'todo'; });
     const saved = Object.values((App.state || {}).cards || {}).map(c => c && (c.word || c.w)).filter(Boolean).map(w => String(w).toLowerCase());
@@ -71,7 +71,7 @@
         words: wl, tipIpa: pf ? pf.ipa || '' : '', tipHtml: pf ? (hi ? ST.esc(hi).replace('\u0001', '<strong class="underline decoration-2">' + ST.esc(pf.hi) + '</strong>') : ST.esc(L(pf.note))) : '',
         noMic: S.noMic, rec: S.rec, micAria: S.rec ? t('Đang nghe… chạm để dừng') : t('Chạm mic để nói'), micLabel: S.rec ? t('Cô đang nghe…') : r ? t('Chạm để nói lại') : t('Chạm mic để nói'),
         res: !!r, score: r ? String(r.score) : '0', off: r ? (113.1 * (1 - r.score / 100)).toFixed(1) : '113.1', verdict: r ? r.verdict : '', sub: r ? r.sub : '',
-        stars: [1, 2, 3].map(k => ({ on: stars >= k })), starsAria: t('{n}/3 sao', { n: stars }), canNext: !!(r && (r.pass || r.free)), alt: r ? t('Thử lại') : S.noMic ? t('Dùng mic') : t('Chưa nói được lúc này') };
+        stars: [1, 2, 3].map(k => ({ on: stars >= k })), starsAria: t('{n}/3 sao', { n: stars }) || (stars + '/3'), canNext: !!(r && (r.pass || r.free)), alt: r ? t('Thử lại') : S.noMic ? t('Dùng mic') : t('Chưa nói được lúc này') };
     }
     const draw = () => { ST2.mount(view, 'pas-drill', data(), null); };
     const record = (sc, extra) => { const id = order[S.i], cur = p.lines[id] || {}; p.lines[id] = { best: Math.max(cur.best || 0, sc.text || 0), stars: Math.max(cur.stars || 0, sc.stars || 0) };

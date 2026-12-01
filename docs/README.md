@@ -42,6 +42,6 @@
 | Hạ tầng: sổ tài nguyên · khóa API · bảo vệ admin/nội dung · giấy phép dữ liệu | `INFRA-RULES.md` · `API-KEYS.md` · `ADMIN-SECURITY.md` · `CONTENT-PROTECTION.md` · `CREDITS.md` |
 | Cuộn mượt, CLS khi cuộn | `PERF-SCROLL.md` |
 | Sao lưu & khôi phục | `ROLLBACK.md` |
-| Audit / nghiên cứu (tham khảo) | `AUDIT-2026-10.md` · `CONTENT-AUDIT-2026-10-25.md` · `audits/` · `research/` · `legal/DMCA-KIT.md` · `agents/DUO-GAP.md` |
+| Audit / nghiên cứu (tham khảo) | `AUDIT-2026-10.md` · `CONTENT-AUDIT-2026-10-25.md` · `audits/` · `research/` · `legal/DMCA-KIT.md` · `agents/DUO-GAP.md` · `DUO-GAP.md` (khoảng cách giữ chân so Duolingo, 1 trang) |
 | Lưu trữ (chỉ tra cứu) | `archive/` – METHODS-HISTORY, PLAYBOOK, STORE-READINESS-HISTORY, video cũ. Stub 1 dòng → `VIDEO.md`: VIDEO-PIPELINE, VIDEO-SYSTEM-PLAN, CINE-SCENE-STANDARD, KLING-PLAN, LISTENING-CHANNEL-PLAN, VIDEO-CONTENT-PLAN |
 | Soát hình màn mới (bài học, chuỗi, giáo viên, video) – CI + contact sheet | `NEW-UI-QA.md` |

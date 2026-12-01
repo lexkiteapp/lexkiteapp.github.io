@@ -22,4 +22,5 @@ assert.match(gen('streak.js'), /ST2\.flame\(d\.fl, \d+\)/, 'màn chuỗi: lửa 
 assert.match(gen('shell.js'), /ST2\.flame\(ST2\.flameState\(d\.hdr\.streak\)/, 'chip chuỗi đầu trang dùng lửa chung');
 assert.match(gen('lesson-complete.js'), /ST2\.flame\(ST2\.flameState\(\+d\.streak\)/, 'màn hoàn thành bài dùng lửa chung');
 assert.match(fs.readFileSync('web/js/retention.js', 'utf8'), /fl: g\.ST2\.flameState\(n, o\)/, 'retention truyền trạng thái lửa');
+assert.doesNotMatch(fs.readFileSync('web/js/retention.js', 'utf8'), /al: ''/, 'màn chuỗi: mọi nhãn role=img (ev.al) không rỗng, kể cả khi chưa có sự kiện (axe role-img-alt)');
 console.log('✓ streak-flame: path Stitch, 4 trạng thái màu (tokens), giảm chuyển động, 3 chỗ dùng');
