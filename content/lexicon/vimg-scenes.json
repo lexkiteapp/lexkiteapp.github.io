@@ -10016,8 +10016,8 @@
    "draw": 4,
    "v": "e4",
    "by": "@cf/openai/gpt-oss-120b",
-   "e4bad": 11,
-   "badAt": "2026-11-28T00:15:42.998Z"
+   "e4bad": 12,
+   "badAt": "2026-12-01T05:24:14.192Z"
   },
   "boolean#n": {
    "ex": "The flag is stored as a boolean in the settings table.",
@@ -25353,8 +25353,8 @@
    "by": "openai/gpt-oss-120b"
   },
   "desktop#n": {
-   "e4bad": 11,
-   "badAt": "2026-11-28T07:36:01.105Z"
+   "e4bad": 12,
+   "badAt": "2026-12-01T05:24:14.192Z"
   },
   "desolate#adj": {
    "ex": "Some of the routes go through more desolate landscapes.",
@@ -29359,8 +29359,8 @@
    "cap": "employees learning on computers in a meeting",
    "who": 2,
    "by": "openai/gpt-oss-120b",
-   "e4bad": 12,
-   "badAt": "2026-11-28T07:36:01.105Z"
+   "e4bad": 13,
+   "badAt": "2026-12-01T05:24:14.192Z"
   },
   "eager#adj": {
    "ex": "The new staff members are eager to learn about our products.",
@@ -46039,15 +46039,17 @@
   },
   "incidental charges#n": {
    "ex": "We hold a small amount on your card for incidental charges.",
-   "ps": "a man stands by an open mini fridge holding a small juice bottle, with one coin on a table beside him",
-   "sc": "a man stands by an open mini fridge holding a small juice bottle, with one coin on a table beside him",
-   "check": "Is a hotel guest using a small extra item that costs extra money?",
-   "cap": "a man with a small juice bottle beside an open mini fridge",
-   "key": "open mini fridge with a small juice bottle in his hand; coin on the table",
+   "ps": "a man in a hotel lobby holds a small soda bottle and a tiny laundry bag, looking concerned",
+   "sc": "a man in a hotel lobby holds a small soda bottle and a tiny laundry bag, looking concerned",
+   "check": "Are the extra items the guest is holding shown as additional costs in a hotel?",
+   "cap": "a man holding a soda bottle and a laundry bag in a hotel lobby",
+   "key": "a small soda bottle; a tiny laundry bag",
    "who": 1,
    "draw": 4,
    "v": "e6",
-   "by": "hand-written 2026-11-23"
+   "by": "openai/gpt-oss-120b",
+   "tries": 3,
+   "refix": 1
   },
   "incinerator#n": {
    "ex": "Does Algeria have garbage incinerators?",
@@ -56620,6 +56622,20 @@
    "by": "openai/gpt-oss-120b",
    "tries": 3
   },
+  "mesmerism#n": {
+   "ex": "Mesmerism and the end of the Enlightenment in France.",
+   "ps": "a man gently places his hand on a woman's forehead while she sits relaxed with eyes half‑closed",
+   "sc": "a man gently places his hand on a woman's forehead while she sits relaxed with eyes half‑closed",
+   "check": "Is one person calmly guiding another into a relaxed state?",
+   "cap": "a hypnotist calming a seated person with a gentle hand",
+   "key": "a hand placed on a forehead; the seated person with half‑closed eyes",
+   "who": 2,
+   "draw": 5,
+   "v": "e6",
+   "by": "openai/gpt-oss-120b",
+   "tries": 3,
+   "refix": 2
+  },
   "mess#n": {
    "ex": "Sorry about the mess in the kitchen.",
    "sc": "a kitchen scene showing a cluttered countertop with piled dishes, spilled sauce, crumbs on the floor, and an overturned trash bin, all visible in the foreground",
@@ -63684,6 +63700,20 @@
    "by": "openai/gpt-oss-120b",
    "tries": 2
   },
+  "outdistance#v": {
+   "ex": "My pupil was a much better swimmer than I, and soon outdistanced me.",
+   "ps": "a runner in bright gear passes a stationary bicycle on an empty track",
+   "sc": "a runner in bright gear passes a stationary bicycle on an empty track",
+   "check": "Is the runner moving ahead of the bicycle, leaving it far behind?",
+   "cap": "a runner overtaking a bicycle on a track",
+   "key": "a runner passing a stationary bicycle; the runner's forward stride showing distance",
+   "who": 1,
+   "draw": 4,
+   "v": "e6",
+   "by": "openai/gpt-oss-120b",
+   "tries": 3,
+   "refix": 2
+  },
   "outdoor#adj": {
    "ex": "The annual company picnic is an outdoor event held in the park.",
    "ps": "a woman and a man sit on a blanket eating sandwiches under a tree in a park",
@@ -67342,17 +67372,17 @@
   },
   "petition#n": {
    "ex": "Employees signed a petition asking management for longer lunch breaks.",
-   "ps": "a large blank sheet on a table covered with many colorful handprints from different people",
-   "sc": "a large blank sheet on a table covered with many colorful handprints from different people",
-   "check": "Are there many handprints on a blank sheet showing a request from many people?",
-   "cap": "a blank sheet covered with many colorful handprints",
-   "key": "many colorful handprints on a blank sheet; the sheet placed on a simple table",
-   "who": 0,
+   "ps": "a man and a woman sit at a table with a large blank sheet, each holding a pen",
+   "sc": "a man and a woman sit at a table with a large blank sheet, each holding a pen",
+   "check": "Are many people putting their marks on a blank sheet?",
+   "cap": "two people writing on a big empty paper",
+   "key": "a large blank sheet on a table; two pens held by two people",
+   "who": 2,
    "draw": 5,
    "v": "e6",
    "by": "openai/gpt-oss-120b",
    "tries": 3,
-   "refix": 1
+   "refix": 2
   },
   "petrified#adj": {
    "ex": "The desert contains a forest of petrified trees over 200 million years old.",
@@ -74827,8 +74857,8 @@
    "draw": 4,
    "v": "e4",
    "by": "@cf/openai/gpt-oss-120b",
-   "e4bad": 12,
-   "badAt": "2026-11-28T07:36:01.105Z"
+   "e4bad": 13,
+   "badAt": "2026-12-01T05:24:14.192Z"
   },
   "readjustment#n": {
    "ex": "A difficult period of economic readjustment started.",
@@ -77870,8 +77900,8 @@
    "refix": 1
   },
   "republish#v": {
-   "e4bad": 6,
-   "badAt": "2026-11-28T07:36:01.105Z"
+   "e4bad": 7,
+   "badAt": "2026-12-01T05:24:14.192Z"
   },
   "repurchase#n": {
    "ex": "The treaty also included the possibility of a repurchase of Luxembourg by Belgium.",
@@ -78846,6 +78876,19 @@
    "by": "@cf/openai/gpt-oss-120b",
    "tries": 3,
    "refix": 2
+  },
+  "retinitis#n": {
+   "ex": "Retinitis may be caused by a number of different infectious agents.",
+   "ps": "a doctor holds an ophthalmoscope to a patient's eye, the eye looks red and swollen, the patient frowns",
+   "sc": "a doctor holds an ophthalmoscope to a patient's eye, the eye looks red and swollen, the patient frowns",
+   "check": "Is the eye in the picture red and swollen as if its inner layer is irritated?",
+   "cap": "a doctor examining a red, swollen eye with a medical tool",
+   "key": "a red swollen eye; a doctor holding an ophthalmoscope to the eye",
+   "who": 2,
+   "draw": 4,
+   "v": "e6",
+   "by": "openai/gpt-oss-120b",
+   "tries": 3
   },
   "retinopathy#n": {
    "ex": "Diabetic retinopathy often has no early warning signs.",
