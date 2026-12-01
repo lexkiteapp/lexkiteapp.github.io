@@ -901,10 +901,12 @@ App.frPx = { en: 'cpack/fr/px-en.js', vi: 'cpack/fr/px-vi.js', es: 'cpack/fr/px-
       { id: 'say', v: gd.spoken || 0, max: 5, color: 'var(--gold-text)', label: t('Luyện nói'), href: '#/speaking' },
     ];
   }
+  const xpGoal = st => +st.xpGoal || { 10: 50, 20: 100, 40: 150 }[st.pace] || 100; // mục tiêu XP/ngày: 5/10/15 phút ≈ 50/100/150 XP; mặc định theo cường độ onboarding
+  App.xpGoal = xpGoal;
   function ringsHtml() {
-    const R = ringsData(), C = [44, 34, 24];
+    const R = ringsData(), C = [44, 34, 24], xv = (((state.game || {}).days || {})[todayKey()] || {}).xp || 0, xm = xpGoal(state.settings);
     const svg = `<svg class="rings" viewBox="0 0 100 100" role="img" aria-label="${esc(R.map(r => `${r.label} ${Math.min(r.v, r.max)}/${r.max}`).join(', '))}">${R.map((r, i) => { const L = 2 * Math.PI * C[i], f = Math.min(1, r.v / r.max); return `<circle cx="50" cy="50" r="${C[i]}" class="ring-bg" style="stroke:${r.color}"/><circle cx="50" cy="50" r="${C[i]}" class="ring-fg${f >= 1 ? ' full' : ''}" style="stroke:${r.color};stroke-dasharray:${L};stroke-dashoffset:${L * (1 - f)}"/>`; }).join('')}</svg>`;
-    return `<section class="card rings-card">${svg}<div class="rings-legend">${R.map(r => `<a href="${r.href}"><i style="background:${r.color}"></i><span>${r.label}</span><b>${Math.min(r.v, r.max)}/${r.max}${r.v >= r.max ? ' ✓' : ''}</b></a>`).join('')}</div></section>`;
+    return `<section class="card rings-card">${svg}<div class="rings-legend">${R.map(r => `<a href="${r.href}"><i style="background:${r.color}"></i><span>${r.label}</span><b>${Math.min(r.v, r.max)}/${r.max}${r.v >= r.max ? ' ✓' : ''}</b></a>`).join('')}<a href="#/stats"><i style="background:var(--gold-text)"></i><span>XP</span><b>${Math.min(xv, xm)}/${xm}${xv >= xm ? ' ✓' : ''}</b></a></div></section>`;
   }
   async function ringsReward() {
     const k = todayKey(), gd = (state.game.days || {})[k] || {};
