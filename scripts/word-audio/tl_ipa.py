@@ -12,6 +12,9 @@ def report(title, rows, cols):
     print(txt)
     if os.environ.get('GITHUB_STEP_SUMMARY'): open(os.environ['GITHUB_STEP_SUMMARY'], 'a').write(txt + '\n')
     return bad
+# ipaCheck = "judge" (pt-BR): espeak-ng pt-br ra æ/y/x/ɾə (không phải chuẩn São Paulo/Rio: ɐ, tʃi/dʒi, ʁ) → IPA seed/lô do người soạn + 2 giám khảo (gen.mjs) duyệt; ở đây CHỈ BÁO lệch, không đỏ
+if C.get('ipaCheck') == 'judge':
+    print(f'IPA {TL}: ipaCheck=judge – không đối chiếu espeak (xem tl-voices.json)'); sys.exit(0)
 # ipaCheck = "reading" (ja, japanese-course.md §5): IPA seed do ja-kana.mjs sinh từ kana (cổng node) → ở đây kiểm CÁCH ĐỌC kana ↔ OpenJTalk (bắt kana sai: 今日 こんにち…)
 # + báo cáo cao độ seed ↔ OpenJTalk (acc; chỉ báo – từ điển OpenJTalk có chỗ khác NHK, cổng cao độ chặt là W3 với Wiktionary)
 if C.get('ipaCheck') == 'reading':

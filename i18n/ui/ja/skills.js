@@ -117,6 +117,7 @@
 "TƯƠNG LAI":"未来",
 "Tốc độ {wpm} từ/phút hơi chậm – luyện nói liền mạch hơn, bớt ngắt quãng (mức tự nhiên ~110–160 từ/phút).":"{wpm} 語/分は少し遅い – 休憩を少なくして、よりスムーズに話す練習をします (自然なペースは約 110 ～ 160 語/分)。",
 "Tốc độ {wpm} từ/phút khá nhanh – nói chậm lại để phát âm rõ và nhấn trọng âm đúng.":"{wpm} 語/分は非常に高速です。はっきりと発音し、単語を正確に強調するには速度を落とします。",
+"Từ cho sẵn: {w} · giữ nguyên nghĩa, viết lại cả câu":"指定語:{w} · 意味を変えずに文全体を書き換えてください",
 "Từ vựng nên dùng":"使える語彙",
 "Từ đệm":"フィラー",
 "Từ/phút":"語/分",

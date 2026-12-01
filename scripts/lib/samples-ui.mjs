@@ -131,7 +131,7 @@ export const SMP_CSS = `.smp .prompt{position:relative;background:var(--surface)
 .legend ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:var(--muted)}
 @media (min-width:1000px){.legend ul{flex-direction:column}}
 .tools{display:none;flex-wrap:wrap;gap:6px;margin-top:10px}.js .tools{display:flex}
-.tools button{font:inherit;font-size:13px;font-weight:700;border:1px solid var(--line);background:var(--surface);color:var(--text);border-radius:999px;padding:4px 12px;cursor:pointer}
+.tools button{font:inherit;font-size:13px;font-weight:700;border:1px solid var(--line);background:var(--surface);color:var(--text);border-radius:999px;padding:4px 12px;min-height:44px;cursor:pointer}
 .tools button[aria-pressed=true]{background:var(--ac2);border-color:var(--ac2);color:var(--surface)}
 .tools button[aria-pressed]::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;border:1.5px solid currentColor;margin-right:6px;vertical-align:1px}.tools button[aria-pressed=true]::before{background:currentColor}
 @media (pointer:coarse){.outline a,.tools button{min-height:44px;box-sizing:border-box}.tools button{min-width:44px}} /* vùng chạm ≥ 44 px (quality-sweep, WCAG 2.5.8) */

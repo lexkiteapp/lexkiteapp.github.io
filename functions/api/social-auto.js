@@ -3,6 +3,7 @@
  *   { op: 'status' } → trạng thái (không gọi GrabCast)
  *   { op: 'autofill' } → duyệt thêm clip QC-pass (≤ 150) + xếp lịch + dồn ngày (chỉ D1; social-coverage.yml gọi khi có kênh-ngày trống)
  *   { op: 'audit', days? } → bài 14 ngày tới sai page/ngôn ngữ/giờ cao điểm/trùng (_social_audit.js, chỉ đọc)
+ *   { op: 'import-token', channel_id, target_id, token } → nhập token FB/IG (đã giải mã từ GrabCast) vào soc_tokens, mã hóa bằng KEYS_ENC_KEY của máy chủ (_meta_tokens.js importToken)
  *   { op: 'reconcile' } → lịch hẹn quá giờ mà chưa lên kênh (kèm mã lỗi) + 'published' thiếu post_id (_social_reconcile.js, chỉ đọc; CI social-reconcile.yml mỗi giờ)
  *   { op: 'coverage' } → kênh-ngày trống trong 30 ngày tới (_social_cover.js, chỉ đọc; CI social-coverage.yml mỗi ngày)
  *   { op: 'preview', clip? } → DRY-RUN: payload từng nền tảng cho 1 clip thật (mặc định clip QC-pass mới nhất) + kênh định tuyến theo ngôn ngữ.
@@ -11,7 +12,8 @@
 import { cliVerify } from './drive.js';
 import { limit } from './sync.js';
 import { guardBackground } from './_d1guard.js';
-import { runAuto, autoStatus, autoFill } from './_social_auto.js';
+import { runAuto, autoStatus, autoFill, setupLock } from './_social_auto.js';
+import { importToken } from './_meta_tokens.js';
 import { coverage } from './_social_cover.js';
 import { reconcile } from './_social_reconcile.js';
 import { auditDb, purgeWrongLang, healChanCfg, dedupePlan } from './_social_audit.js';
@@ -27,6 +29,12 @@ export async function onRequestPost({ request, env }) {
   let text; try { text = await readText(request, 2048); } catch (e) { const f = bodyFail(e); return json(f.status, { error: f.error }); }
   let b; try { b = JSON.parse(text || '{}'); } catch (e) { return json(400, { error: 'json' }); }
   if (!request.headers.get('X-Drive-Sig') || !(await cliVerify(env, request, text))) return json(403, { error: 'forbidden' });
+  if (b.op === 'import-token') { // nhập token FB/IG đã giải mã từ GrabCast; máy chủ mã hóa bằng KEYS_ENC_KEY của nó. 1 token/lượt (thân ≤ 2 KB), giới hạn riêng 60/10 phút/IP
+    if (await limit('socimp:' + (request.headers.get('CF-Connecting-IP') || '?'), 60, 600)) return json(429, { error: 'too-fast' });
+    if (!env.DB) return json(412, { error: 'not-configured' });
+    try { await setupLock(env.DB, env); return json(200, { ok: true, ...(await importToken(env, env.DB, b)) }); }
+    catch (e) { return json(+e.status || 500, { error: String(e.code || e.message || 'import-error').slice(0, 40) }); }
+  }
   if (await limit('socauto:' + (request.headers.get('CF-Connecting-IP') || '?'), 6, 600)) return json(429, { error: 'too-fast' }); // CI 1 lượt/2 giờ; chặn vòng lặp lỗi
   if (!env.DB) return json(412, { error: 'not-configured' });
   if (b.op === 'status') return json(200, await autoStatus(env));
