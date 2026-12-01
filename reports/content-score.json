@@ -683,14 +683,14 @@
   },
   "target:ja": {
    "name": "Đích ja",
-   "score": 66.3,
-   "coverage": 66.3,
+   "score": 84.2,
+   "coverage": 84.2,
    "pass": 100,
    "errors": 0,
    "parts": [
     {
      "k": "từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4)",
-     "have": 30,
+     "have": 1610,
      "std": 3000,
      "w": 30,
      "future": true
@@ -857,7 +857,7 @@
   },
   "target": {
    "name": "Ngôn ngữ đích",
-   "score": 77.3,
+   "score": 80.9,
    "coverage": 0,
    "pass": 100,
    "errors": 0,
