@@ -280,6 +280,10 @@
 'Thuê nhà, hóa đơn tiện ích, đổi trả & hoàn tiền, bảo hành, trung tâm thể thao, tin tuyển dụng, nội quy nơi làm việc, an toàn lao động – từ vựng Reading GT Section 1–2': 'Renting, utility bills, returns & refunds, guarantees, leisure centres, job adverts, workplace rules, health & safety – vocabulary for GT Reading Sections 1–2',
 'IELTS General – cụm từ viết thư': 'IELTS General – letter-writing phrases',
 'Mở đầu, nêu mục đích, phàn nàn, đề nghị, xin lỗi, cảm ơn, mời, khuyên, kết thư – theo giọng trang trọng, bán trang trọng và thân mật (Writing Task 1 GT)': 'Openings, stating your purpose, complaining, requesting, apologising, thanking, inviting, advising, closings – in formal, semi-formal and informal tone (GT Writing Task 1)',
+  'Luyện thi B2 First – cụm động từ thường gặp': 'B2 First prep – common phrasal verbs',
+  'Từ vựng luyện thi B2/C1: cụm động từ, collocation và từ nâng cao hay gặp ở Use of English, Reading và Writing – đúng nghĩa, kèm ví dụ': 'B2/C1 exam vocabulary: phrasal verbs, collocations and advanced words common in Use of English, Reading and Writing – accurate meanings with examples',
+  'Luyện thi B2 First – cụm từ cố định (collocation)': 'B2 First prep – fixed expressions (collocations)',
+  'Luyện thi C1 Advanced – từ vựng nâng cao': 'C1 Advanced prep – advanced vocabulary',
 }); })(typeof self !== 'undefined' ? self : this);
 
 /* English UI strings – phrases.js, write.js, task1.js, ideas.js, assist.js */
