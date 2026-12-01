@@ -86,3 +86,7 @@ reports/top1/
 *.orig
 *.rej
 reports/lexicon-us-same.json
+
+# Ảnh chuẩn snapshot native: ở kho ngoài lexkite-native-snapshots (native/snapshots.lock.json, scripts/native/pull-baselines.mjs), KHÔNG commit vào repo chính
+native/ios/LexkiteKit/Tests/LKSnapshotTests/__Snapshots__/
+native/android/app/src/test/snapshots/

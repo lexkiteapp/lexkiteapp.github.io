@@ -1,6 +1,6 @@
 # Yêu cầu CI – native visual QC (cho coordinator; file này chỉ là bản nháp, không phải workflow)
 
-Cổng: `node scripts/test/native-visual.mjs` (không phụ thuộc gói ngoài; PNG đọc bằng `node:zlib`). Đọc ảnh snapshot **đã commit** (`native/ios/.../__Snapshots__/**`, `native/android/app/src/test/snapshots/*.png`) nên **không cần artifact chéo workflow** (không `workflow_run`, không fan-out). Chưa có ảnh → qua kèm `::notice::`.
+Cổng: `node scripts/test/native-visual.mjs` (không phụ thuộc gói ngoài; PNG đọc bằng `node:zlib`). Đọc ảnh chuẩn snapshot tải từ kho ngoài bằng `node scripts/native/pull-baselines.mjs` (ghim ở `native/snapshots.lock.json`; không còn commit trong repo) (`native/ios/.../__Snapshots__/**`, `native/android/app/src/test/snapshots/*.png`) nên **không cần artifact chéo workflow** (không `workflow_run`, không fan-out). Chưa có ảnh → qua kèm `::notice::`.
 
 1. Thêm vào `scripts/test/suite.txt`: `node scripts/test/native-visual.mjs --self-test` (≈1.5 s, ảnh giả trong `scripts/test/fixtures/native-visual/`; làm lại fixture: `--self-test --write-fixtures`).
 2. Workflow mới `.github/workflows/native-visual.yml` (chạy trên ubuntu, ≈ 2–4 phút; cột web chỉ để so mắt, bước cổng mới chặn):
@@ -10,7 +10,7 @@ Cổng: `node scripts/test/native-visual.mjs` (không phụ thuộc gói ngoài;
 name: Native visual QC
 on:
   pull_request:
-    paths: ['native/**/__Snapshots__/**', 'native/android/app/src/test/snapshots/**', 'native/shared/gen/**', 'brand/stitch/tokens.dtcg.json', 'brand/stitch/v2/today-*.html', 'scripts/native/visual-*', 'scripts/test/native-visual.mjs', 'scripts/test/fixtures/native-visual/**', '.github/workflows/native-visual.yml']
+    paths: ['native/snapshots.lock.json', 'scripts/native/pull-baselines.mjs', 'native/shared/gen/**', 'brand/stitch/tokens.dtcg.json', 'brand/stitch/v2/today-*.html', 'scripts/native/visual-*', 'scripts/test/native-visual.mjs', 'scripts/test/fixtures/native-visual/**', '.github/workflows/native-visual.yml']
   workflow_dispatch:
 permissions:
   contents: read
