@@ -8,10 +8,10 @@ name: Native iOS (SwiftUI)
 # Theo dõi đúng phần job macOS dùng: ios-*.sh, pick-sim.py, xctest.sh, gen.mjs. Gác: scripts/test/native-ios-paths.mjs.
 on:
   pull_request:
-    paths: ['native/ios/**', 'native/shared/**', 'scripts/native/ios-*', 'scripts/native/pick-sim.py', 'scripts/native/xctest.sh', 'scripts/native/gen.mjs', '.github/workflows/native-ios.yml', 'mobile/ios/App/App/GoogleService-Info.plist', 'web/js/ota-key.js']
+    paths: ['native/ios/**', 'native/shared/**', 'native/snapshots.lock.json', 'scripts/native/pull-baselines.mjs', 'scripts/native/ios-*', 'scripts/native/pick-sim.py', 'scripts/native/xctest.sh', 'scripts/native/gen.mjs', '.github/workflows/native-ios.yml', 'mobile/ios/App/App/GoogleService-Info.plist', 'web/js/ota-key.js']
   push:
     branches: [main]
-    paths: ['native/ios/**', 'native/shared/**', 'scripts/native/ios-*', 'scripts/native/pick-sim.py', 'scripts/native/xctest.sh', 'scripts/native/gen.mjs', '.github/workflows/native-ios.yml', 'mobile/ios/App/App/GoogleService-Info.plist', 'web/js/ota-key.js']
+    paths: ['native/ios/**', 'native/shared/**', 'native/snapshots.lock.json', 'scripts/native/pull-baselines.mjs', 'scripts/native/ios-*', 'scripts/native/pick-sim.py', 'scripts/native/xctest.sh', 'scripts/native/gen.mjs', '.github/workflows/native-ios.yml', 'mobile/ios/App/App/GoogleService-Info.plist', 'web/js/ota-key.js']
   workflow_dispatch:
     inputs:
       record: { description: 'Ghi lại ảnh snapshot chuẩn (khi đổi giao diện có chủ đích)', type: boolean, default: false }
@@ -58,6 +58,8 @@ jobs:
           restore-keys: spm-native-ios-
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
+      - name: Tải ảnh chuẩn snapshot từ kho ngoài (native/snapshots.lock.json – không nằm trong repo chính)
+        run: node scripts/native/pull-baselines.mjs
       - name: Một nguồn – file sinh khớp nguồn web (tokens, chuỗi 15 ngôn ngữ, khung, vector chấm điểm)
         run: node scripts/native/gen.mjs --check
       - name: Test LexkiteKit (chuẩn + snapshot)
@@ -76,7 +78,7 @@ jobs:
           if [ "$LX_IN1" = "true" ] || [ "$N" -lt 700 ]; then   # đếm cả 8 ảnh khung 5 tab (bước "trong app chủ" ghi) cùng thư mục: thiếu bất kỳ ảnh nào → ghi ảnh thiếu (#721: so 54 bỏ sót ảnh Pace)
             # ghi lại TẤT CẢ khi bấm tay record; thiếu ảnh (test mới) → chỉ ghi ảnh còn thiếu, ảnh chuẩn đã commit vẫn được so
             MODE=$([ "$LX_IN1" = "true" ] && echo 1 || echo missing)
-            echo "::warning::Ảnh snapshot chuẩn $N/700 → ghi ($MODE), rồi chạy lại để kiểm ổn định; tải artifact native-ios-snapshots và commit vào Tests/LKSnapshotTests/__Snapshots__"
+            echo "::warning::Ảnh snapshot chuẩn $N/700 → ghi ($MODE), rồi chạy lại để kiểm ổn định; tải artifact native-ios-snapshots, chạy node scripts/native/pull-baselines.mjs --push rồi commit native/snapshots.lock.json"
             # xcodebuild only forwards TEST_RUNNER_-prefixed env to the simulator test process (prefix stripped → SNAPSHOT_RECORD)
             TEST_RUNNER_SNAPSHOT_RECORD=$MODE bash "$GITHUB_WORKSPACE/scripts/native/xctest.sh" "$RUNNER_TEMP/record.log" "${T[@]}" -only-testing:LKSnapshotTests || true
           fi
@@ -107,7 +109,7 @@ jobs:
           N=$(ls $S/AppShellSnapshotTests/testAppShell.*.png 2>/dev/null | wc -l)
           if [ "$LX_IN1" = "true" ] || [ "$N" -lt 8 ]; then
             MODE=$([ "$LX_IN1" = "true" ] && echo 1 || echo missing)
-            echo "::warning::Ảnh khung 5 tab $N/8 → ghi ($MODE); tải artifact native-ios-snapshots và commit"
+            echo "::warning::Ảnh khung 5 tab $N/8 → ghi ($MODE); tải artifact native-ios-snapshots, đẩy bằng pull-baselines.mjs --push + commit lock"
             TEST_RUNNER_SNAPSHOT_RECORD=$MODE bash "$GITHUB_WORKSPACE/scripts/native/xctest.sh" "$RUNNER_TEMP/record-app.log" "${T[@]}" || true
           fi
           bash "$GITHUB_WORKSPACE/scripts/native/xctest.sh" "$RUNNER_TEMP/test-app.log" "${T[@]}"

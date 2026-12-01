@@ -77,12 +77,13 @@
   routes['toeic-r'] = function (id, query) {
     const tst = T().reading.find(x => x.id === id);
     if (!tst) return routes.toeic();
+    const howto = p => { const H = (window.TOEIC_HOWTO || {})['p' + p]; if (!H) return ''; const x = v => esc(QE.exT(v)); return `<details class="qtip"><summary>📖 ${t('Cách làm')} · Part ${p}</summary>${H.map(k => `<div class="small" style="margin:.6rem 0"><span class="chip" translate="no">${esc(k.chip)}</span><p style="margin:.3rem 0"><b>${t('Cách làm')}:</b> ${x(k.how)}</p><p style="margin:.3rem 0"><b>${t('Bẫy thường gặp')}:</b> ${x(k.trap)}</p><p style="margin:.3rem 0"><b>${t('Mẹo ghi nhớ')}:</b> ${x(k.tip)}</p><p style="margin:.3rem 0" translate="no">❌ <s>${esc(k.ex.wrong)}</s><br>✅ ${esc(k.ex.right)}</p><p class="muted" style="margin:.3rem 0">${x(k.ex.why)}</p></div>`).join('')}</details>`; };
     const part = +(query.get('part') || 5), pt = tst.parts.find(x => x.part === part);
     if (!pt) return routes.toeic();
     const units = unitsOf(pt);
     view.innerHTML = `<a href="#/toeic" class="small">← TOEIC</a>
       <div class="page-head" style="margin-top:.4rem"><div><div class="tiny muted">${esc(tst.title)} · Part ${part}</div><h1 style="margin:.2rem 0">${esc(pt.title)}</h1><p class="muted small">${esc(pt.instr || '')}</p></div></div>
-      ${window.QT ? QT.box('p' + part, true) : ''}
+      ${window.QT ? QT.box('p' + part, true) : ''}${howto(part)}
       <div id="tq">${units.map(unitHtml).join('')}</div>
       <div class="row mk-nav" style="margin-top:1rem"><button class="btn primary" id="tSub" data-lk-primary>✅ ${t('Nộp bài & xem giải thích')}</button><div class="row" style="margin-left:auto">${tst.parts.map(x => `<a class="chip ${x.part === part ? 'on' : ''}" href="#/toeic-r/${tst.id}?part=${x.part}" ${x.part === part ? 'aria-current="page"' : ''} style="min-height:44px;display:inline-flex;align-items:center">Part ${x.part}</a>`).join('')}</div></div>
       <div id="tRes" style="margin-top:1rem"></div>`;
