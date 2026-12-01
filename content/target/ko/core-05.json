@@ -315,51 +315,6 @@
    }
   },
   {
-   "word": "아니다",
-   "pos": "v",
-   "pron": "아니다",
-   "romaja": "anida",
-   "topik": 2,
-   "conj": "reg",
-   "ipa": "anida",
-   "gl": {
-    "vi": "không phải",
-    "en": "to be not",
-    "es": "no ser",
-    "pt": "não ser",
-    "fr": "ne pas être",
-    "de": "nicht sein",
-    "id": "bukan",
-    "th": "ไม่ใช่",
-    "zh": "不是",
-    "ja": "ではない",
-    "ko": "아니다",
-    "hi": "नहीं होना",
-    "ar": "ليس",
-    "ru": "не быть",
-    "tr": "değil"
-   },
-   "ex": {
-    "ko": "그게 사실이 아니라고요?",
-    "en": "Isn't that true?"
-   },
-   "exForm": "아니라고",
-   "rank": 669,
-   "qa": {
-    "gen": "openai/gpt-oss-120b",
-    "judges": [
-     "qwen/qwen3.8-27b",
-     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
-    ],
-    "bt": "qwen/qwen3.8-27b",
-    "scores": [
-     5,
-     5
-    ],
-    "wikt": "từ loại v ↔ adj"
-   }
-  },
-  {
    "word": "얼른",
    "pos": "adv",
    "pron": "얼른",

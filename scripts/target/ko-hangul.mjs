@@ -222,6 +222,7 @@ function inf(w, cls) {
   }
 }
 function reg(st) {
+  if (st === '두') return '두어'; // 두다: không rút ㅜ+ㅓ → 뒀 (Wiktionary/chuẩn: 두었어요)
   const a = [...st], x = split(a[a.length - 1]), head = a.slice(0, -1).join('');
   const v = BRIGHT.has(x.v) ? 'ㅏ' : 'ㅓ';
   if (x.t) return add(st, v);
@@ -304,8 +305,9 @@ export function conjAll(w, cls, pos) {
   f.fut = st + '겠어요'; f.go = st + '고'; f.jiman = st + '지만'; f.gi = st + '기';
   f.seo = i + '서'; f.aya = i + '야';
   f.nikka = bForm(st, cls, '니까'); f.myeon = bForm(st, cls, '면'); f.eum = bForm(st, cls, 'ㅁ');
-  f.neunde = adj ? bForm(st, cls, 'ㄴ데') : cStem(st, cls, 'ㄴ') + '는데';
-  f.detPres = adj ? bForm(st, cls, 'ㄴ') : cStem(st, cls, 'ㄴ') + '는';
+  const isn = /[있없]다$/.test(w); // -있다/-없다 (맛있다, 쓸데없다): tính từ nhưng định ngữ/-는데 chia như động từ
+  f.neunde = adj && !isn ? bForm(st, cls, 'ㄴ데') : cStem(st, cls, 'ㄴ') + '는데';
+  f.detPres = adj && !isn ? bForm(st, cls, 'ㄴ') : cStem(st, cls, 'ㄴ') + '는';
   f.detFut = bForm(st, cls, 'ㄹ');
   if (!adj) { f.detPast = bForm(st, cls, 'ㄴ'); f.ryeogo = bForm(st, cls, '려고'); f.ja = st + '자'; f.ara = i + '라'; }
   f.seyo = HONOR[w] ? HONOR[w] + '세요' : bForm(st, cls, '세요'); // kính ngữ theo từ: 먹다/마시다 → 드세요, 자다 → 주무세요, 있다 → 계세요
