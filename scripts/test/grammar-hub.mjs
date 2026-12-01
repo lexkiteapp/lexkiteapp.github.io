@@ -54,7 +54,7 @@ assert.equal(app.slice(app.indexOf('const ROUTE_BUNDLE'), app.indexOf('};', app.
   const { routes, log } = mk({ done: every }); routes.grammar(); const d = log.mount[0]; assert.ok(!d.nx); assert.equal(d.pct, 100); assert.ok(d.ch.every(c => c.pct === 100)); }
 
 // 5. Tab trọng tâm IELTS/TOEIC: chỉ nhóm bài đó trong MỘT thẻ mở sẵn (không hàng Kiểm tra chương), nhớ trong sessionStorage, chọn tab → vẽ lại + trả tiêu điểm
-for (const [k, n] of [['ielts', 15], ['toeic', 12]]) {
+for (const [k, n] of [['ielts', 15], ['toeic', 21]]) {
   const { routes, log, root, c } = mk({ tab: k }); routes.grammar(); const d = log.mount[0];
   assert.deepEqual(d.chips.map(x => x.on), [k === 'all', k === 'ielts', k === 'toeic']); assert.equal(d.ch.length, 1); assert.equal(d.ch[0].id, 'gFocus'); assert.ok(d.ch[0].open);
   assert.ok(d.ch[0].rows.every(r => !r.test), 'tab trọng tâm không có hàng Kiểm tra chương'); assert.equal(d.ch[0].total, n, `${k}: đủ ${n} bài trọng tâm`); assert.ok(d.nx, 'vẫn có bài nên học tiếp');
