@@ -99,7 +99,7 @@ ${dk(':root[data-theme="dark"]')}@media (prefers-color-scheme:dark){${dk(':root:
   // Hub Ngữ pháp: dữ liệu d cho khung Stitch (brand/stitch/v2/grammar-*.html, bind/grammar.json) dựng từ bài thật
   const FOCUS = { // Tab trọng tâm theo kỳ thi (luyện cấp tốc): chỉ hiện bài & tiến độ của nhóm đã chọn
     ielts: 'participle-clauses passive-reporting-causative hedging nominalisation inversion-cleft comparison-special numbers-data-language purpose-result reason-contrast relative-clauses conditionals-2-3 parallel-structure punctuation sequence-of-tenses determiners'.split(' '),
-    toeic: 'parts-of-speech-patterns word-formation prepositions dependent-prepositions conjunctions subject-verb-agreement pronouns countable-uncountable adjectives-adverbs tenses-ielts modals-obligation-advice verb-types'.split(' '),
+    toeic: 'parts-of-speech-patterns word-formation prepositions dependent-prepositions conjunctions subject-verb-agreement pronouns countable-uncountable adjectives-adverbs tenses-ielts modals-obligation-advice verb-types passive-voice relative-clauses comparatives-superlatives conditionals-0-1 gerund-infinitive articles future-forms present-perfect participle-clauses'.split(' '),
   };
   const hubData = (d, gtab) => {
     const all = L();
