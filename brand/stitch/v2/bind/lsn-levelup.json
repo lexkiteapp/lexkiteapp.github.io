@@ -53,6 +53,8 @@
   ":scope .teacher-slot > div:nth-child(2)": "relative w-24 h-24 shrink-0"
  },
  "recolor": {
-  "lt:shadow-[0_2px_0_theme(colors.secondary)]": "lt:shadow-[0_2px_0_#895100]"
+  "lt:shadow-[0_2px_0_theme(colors.secondary)]": "lt:shadow-[0_2px_0_#895100]",
+  "text-[#fe9d19]": "text-[#00514d]",
+  "lt:text-[#bec9c7]": "lt:text-[#74817F]"
  }
 }
