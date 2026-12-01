@@ -125,6 +125,7 @@
     const fi = (window.Core && Core.Stats && Core.Stats.freezeInfo) ? Core.Stats.freezeInfo(state.game) : { left: +state.game.freezes || 0 };
     const freezeCount = fi.left;
     $('#streakPill').innerHTML = `<i class="flame-icon" aria-hidden="true">${UI.icon('flame')}</i><span>${st}</span>${freezeCount ? `<span class="pill-sub">${UI.icon('snowflake')}${freezeCount}</span>` : ''}`;
+    $('#streakPill').classList.toggle('idle', st > 0 && !activeDays().has(todayKey())); // ngọn lửa xám tới khi học hôm nay (gợi giữ chuỗi, không thêm chữ)
     $('#streakPill').setAttribute('aria-label', freezeCount ? t('Chuỗi {n} ngày, {f} lượt đóng băng', { n: st, f: freezeCount }) : t('Chuỗi {n} ngày', { n: st }));
     $('#xpPill').innerHTML = `${UI.icon('star')}<span>${fmtInt(state.game.xp)}</span>`;
     const { total } = Cards.dueCount(state.cards, state.settings, state.stats);
@@ -618,7 +619,7 @@ App.frPx = { en: 'cpack/fr/px-en.js', vi: 'cpack/fr/px-vi.js', es: 'cpack/fr/px-
       try { await fn(arg, query); } catch (e) { if (my !== routeSeq || (e && e.name === 'AbortError')) return; if (!view.querySelector(':scope > :not(.skel-page):not(.skel-study)')) errState(); throw e; } finally { mo.disconnect(); } // lượt cũ lỗi vì bị hủy → im lặng
       crumb(); // trang vẽ .page-head sau bước bất đồng bộ
       if (holdPre && my === routeSeq && view.firstElementChild !== first0) document.body.classList.remove('v2pre'); // nội dung mới đã thay → nhả v2pre (giữ nếu chỉ chuyển hướng)
-      setTimeout(() => { if (my === routeSeq) document.body.classList.remove('v2pre'); }, 1500);
+      if (!(name === 'lesson' && arg)) setTimeout(() => { if (my === routeSeq) document.body.classList.remove('v2pre'); }, 1500); // bài học: v2pre thuộc về route (lượt sau tự đặt lại); gỡ trễ co #view 1280→1080 (CLS 0,07)
       if (backY && my === routeSeq) Scroll.restore(backY, () => my === routeSeq);
       if (late.length) App.calm(() => App.need(...late).catch(() => {}), 2500); // sau lần vẽ đầu (kể cả khi đã sang trang khác: gói dùng chung)
       if (my === routeSeq) { drawn = { tok: my, hash: location.hash }; markActivity(name, arg); a11yRoute(name, preTitle, my); if (App.afterRoute) App.afterRoute(name); if (drawnRes) { const r = drawnRes; drawnRes = null; afterPaint(() => { r(); dispatchEvent(new Event('lk:drawn')); }); } }
@@ -900,10 +901,12 @@ App.frPx = { en: 'cpack/fr/px-en.js', vi: 'cpack/fr/px-vi.js', es: 'cpack/fr/px-
       { id: 'say', v: gd.spoken || 0, max: 5, color: 'var(--gold-text)', label: t('Luyện nói'), href: '#/speaking' },
     ];
   }
+  const xpGoal = st => +st.xpGoal || { 10: 50, 20: 100, 40: 150 }[st.pace] || 100; // mục tiêu XP/ngày: 5/10/15 phút ≈ 50/100/150 XP; mặc định theo cường độ onboarding
+  App.xpGoal = xpGoal;
   function ringsHtml() {
-    const R = ringsData(), C = [44, 34, 24];
+    const R = ringsData(), C = [44, 34, 24], xv = (((state.game || {}).days || {})[todayKey()] || {}).xp || 0, xm = xpGoal(state.settings);
     const svg = `<svg class="rings" viewBox="0 0 100 100" role="img" aria-label="${esc(R.map(r => `${r.label} ${Math.min(r.v, r.max)}/${r.max}`).join(', '))}">${R.map((r, i) => { const L = 2 * Math.PI * C[i], f = Math.min(1, r.v / r.max); return `<circle cx="50" cy="50" r="${C[i]}" class="ring-bg" style="stroke:${r.color}"/><circle cx="50" cy="50" r="${C[i]}" class="ring-fg${f >= 1 ? ' full' : ''}" style="stroke:${r.color};stroke-dasharray:${L};stroke-dashoffset:${L * (1 - f)}"/>`; }).join('')}</svg>`;
-    return `<section class="card rings-card">${svg}<div class="rings-legend">${R.map(r => `<a href="${r.href}"><i style="background:${r.color}"></i><span>${r.label}</span><b>${Math.min(r.v, r.max)}/${r.max}${r.v >= r.max ? ' ✓' : ''}</b></a>`).join('')}</div></section>`;
+    return `<section class="card rings-card">${svg}<div class="rings-legend">${R.map(r => `<a href="${r.href}"><i style="background:${r.color}"></i><span>${r.label}</span><b>${Math.min(r.v, r.max)}/${r.max}${r.v >= r.max ? ' ✓' : ''}</b></a>`).join('')}<a href="#/stats"><i style="background:var(--gold-text)"></i><span>XP</span><b>${Math.min(xv, xm)}/${xm}${xv >= xm ? ' ✓' : ''}</b></a></div></section>`;
   }
   async function ringsReward() {
     const k = todayKey(), gd = (state.game.days || {})[k] || {};

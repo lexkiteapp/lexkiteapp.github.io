@@ -352,6 +352,8 @@ Khóa khung app cần ngay → để ở nhóm gốc hoặc en/xcore.js; scripts
 '{n} từ mới/ngày': '{n} new words/day',
 'Từ mới mỗi ngày:': 'New words per day:',
 'Mục tiêu lượt ôn mỗi ngày:': 'Daily review goal:',
+'Thời lượng học mỗi ngày': 'Daily study time',
+'{n} phút (≈{xp} XP)': '{n} min (≈{xp} XP)',
 'Tối đa thẻ mỗi phiên ôn:': 'Max cards per session:',
 'Mục tiêu ghi nhớ (thuật toán FSRS):': 'Target retention (FSRS):',
 'Khả năng còn nhớ mỗi từ khi đến lượt ôn. 90% là cân bằng tốt nhất; 95% nhớ chắc hơn nhưng số lượt ôn gần gấp đôi; 85% ít ôn hơn, hợp khi bận.': 'How likely you are to still remember a word when it comes up. 90% is the best balance; 95% is more solid but nearly doubles your reviews; 85% means fewer reviews, good when you are busy.',
