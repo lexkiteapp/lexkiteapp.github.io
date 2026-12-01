@@ -107,9 +107,9 @@ ok(!Q.some(q => q.src === 'lexicon-expand' && hasGap({ ok: false, why: q.why || 
   ok(/bot-test-gate\.mjs --base origin\/main/.test(fs.readFileSync(path.join(ROOT, '.github/workflows/lexicon-expand.yml'), 'utf8')) && /node scripts\/test\/lex\.mjs/.test(fs.readFileSync(path.join(ROOT, 'infra/bot-push-tests.json'), 'utf8')) && /reconcileRetry\(/.test(fs.readFileSync(path.join(ROOT, 'scripts/lexicon/expand/save-merge.mjs'), 'utf8')), 'lexicon-expand.yml: test chạy trước khi bot đẩy [skip ci]'); }
 { const pr = fs.readFileSync(path.join(ROOT, 'scripts/lexicon/expand/promote.mjs'), 'utf8');
   ok(/scripts\/content-score\.mjs/.test(pr) && /baseOk && !scoreOk\(\)/.test(pr) && /process\.exit\(5\)/.test(pr), 'promote.mjs: cổng điểm – xanh trước mà đỏ sau khi xuất → hoàn tác, lô nằm chờ (sàn không hạ)'); }
-// chủ đề (content/lexicon/topics.json): cây đủ tên 15 ngôn ngữ + nối 107 bộ; bộ học 10–20, nút 10–60, ≤ 2 chủ đề/từ, không mồ côi
+// chủ đề (content/lexicon/topics.json): cây đủ tên 15 ngôn ngữ + nối 104 bộ; bộ học 10–20, nút 10–60, ≤ 2 chủ đề/từ, không mồ côi
 { const T = await import('../lexicon/expand/topics.mjs'), { TOPIC_CHOICES } = await import('../lexicon/expand/lib.mjs'), tax = T.TAX(), exs = T.existingSets();
-  ok(exs.size === 107, `107 bộ hiện có (thấy ${exs.size})`);
+  ok(exs.size === 104, `104 bộ hiện có (thấy ${exs.size})`);
   ok(TOPIC_CHOICES.every(t => tax.topics.some(x => x.id === t)) && tax.topics.length === TOPIC_CHOICES.length, 'cây chủ đề = TOPIC_CHOICES (lxgen)');
   const pos = ['n', 'v', 'adj', 'adv'], fx = [];
   for (let i = 0; i < 400; i++) { const t = i < 150 ? 'food' : i < 160 ? 'space' : i < 165 ? 'sport' : TOPIC_CHOICES[i % TOPIC_CHOICES.length]; fx.push({ k: 'w' + i + '#' + pos[i % 4], e: { w: 'w' + i, pos: pos[i % 4], level: ['A2', 'B1', 'B2', 'C1'][i % 4], z: 5 - (i % 37) / 10, def: 'thing ' + (i % 7), syn: [], col: [], topic: t, topic2: i % 9 === 0 ? 'travel' : '' } }); }

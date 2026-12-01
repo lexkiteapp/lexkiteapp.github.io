@@ -149,7 +149,7 @@
     ['domination', '/ˌdɒməˈneɪʃən/', 'n', 'sự thống trị', 'power or control over others', 'The company\'s domination of the market is ending.', '', '', 'C1', '', '/ˌdɑːməˈneɪʃn/'],
     ['drain', '/dreɪn/', 'n', 'cống thoát nước', 'a pipe or channel that carries away dirty water', 'The kitchen drain is blocked, so we need to call a plumber.', '', '', 'C1', ''],
     ['drift', '/drɪft/', 'v', 'trôi dạt', 'to move slowly, carried by water or air', 'Without a motor, the small boat drifted slowly down the river.', '', 'float|blow', 'C1', ''],
-    ['elaborate', '/ɪˈlæbəreɪt/', 'adj', 'phức tạp, công phu', 'made or done with great care and with a lot of detail', 'The company made elaborate plans for the launch of its new product.', '', '', 'C1', '', '/ɪˈlæbrət/'],
+    ['elaborate', '/ɪˈlæbəreɪt/', 'adj', 'phức tạp', 'made or done with great care and with a lot of detail', 'The company made elaborate plans for the launch of its new product.', '', '', 'C1', '', '/ɪˈlæbrət/'],
     ['elevation', '/ˌelɪˈveɪʃn/', 'n', 'độ cao', 'the height of a place above sea level', 'The village is at an elevation of 1,500 metres.', '', '', 'C1', '', '/ˌeləˈveɪʃn/'],
     ['elimination', '/ɪlɪmɪˈneɪʃ(ə)n/', 'n', 'loại bỏ', 'the complete removal of something', 'The elimination of waste is a key goal.', '', '', 'C1', '', '/ɪˌlɪməˈneɪʃn/'],
     ['elite', '/ɪˈliːt/', 'n', 'giới tinh hoa', 'a small group of people with the most power, money or skill', 'Top universities are often accused of educating only the elite.', '', '', 'C1', ''],

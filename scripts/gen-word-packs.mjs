@@ -22,7 +22,7 @@ globalThis.t = s => s;
 const g = {};
 new Function('self', fs.readFileSync(new URL('web/js/data.js', R), 'utf8'))(g);
 // Bộ cốt lõi (NGSL, TOEIC) nạp trước: từ loại ghi nhận cho từ đa nghĩa = nghĩa cốt lõi, và --refine tinh chỉnh từ thông dụng trước
-const CORE = ['ngsl.js', 'ngsl2.js', 'tsl-a.js', 'tsl-b.js', 'topics-more.js', 'exam-vocab.js', 'exam-vocab2.js', 'exam-vocab3.js', 'exam-vocab4.js'];
+const CORE = ['ngsl.js', 'ngsl2.js', 'tsl-a.js', 'tsl-b.js', 'topics-more.js', 'exam-vocab.js', 'exam-vocab2.js', 'exam-vocab3.js'];
 const rank = f => (CORE.indexOf(f) + 1) || 99;
 import { lexFiles } from './lib/lex-files.mjs';
 for (const p of lexFiles(f => !/^notes/.test(f)).sort((a, b) => rank(a.split('/').pop()) - rank(b.split('/').pop()) || a.split('/').pop().localeCompare(b.split('/').pop()))) { try { new Function('self', fs.readFileSync(new URL(p, R), 'utf8'))(g); } catch (e) { console.warn('bỏ qua', p, e.message); } }
