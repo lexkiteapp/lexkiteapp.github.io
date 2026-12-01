@@ -307,7 +307,7 @@
   },
   {
    "word": "미안하다",
-   "pos": "v",
+   "pos": "adj",
    "pron": "미안하다",
    "romaja": "mianhada",
    "topik": 1,
@@ -1558,7 +1558,7 @@
    "pron": "아니다",
    "romaja": "anida",
    "topik": 1,
-   "conj": "reg",
+   "conj": "이",
    "ipa": "anida",
    "gl": {
     "vi": "không phải",
@@ -2074,7 +2074,7 @@
    "pron": "걸다",
    "romaja": "geolda",
    "topik": 2,
-   "conj": "reg",
+   "conj": "ㄹ",
    "ipa": "kʌlda",
    "gl": {
     "vi": "treo",
@@ -2982,7 +2982,7 @@
    "pron": "쓰다",
    "romaja": "sseuda",
    "topik": 1,
-   "conj": "reg",
+   "conj": "으",
    "ipa": "s͈ɯda",
    "gl": {
     "vi": "viết; dùng",
@@ -6028,50 +6028,6 @@
     ]
    },
    "rank": 7050
-  },
-  {
-   "word": "그러다",
-   "pos": "v",
-   "pron": "그러다",
-   "romaja": "geureoda",
-   "topik": 2,
-   "conj": "reg",
-   "ipa": "kɯɾʌda",
-   "gl": {
-    "vi": "làm như vậy",
-    "en": "to do so",
-    "es": "hacer eso",
-    "pt": "fazer isso",
-    "fr": "faire cela",
-    "de": "so tun",
-    "id": "melakukan itu",
-    "th": "ทำอย่างนั้น",
-    "zh": "这么做",
-    "ja": "そうする",
-    "ko": "그러다",
-    "hi": "ऐसा करना",
-    "ar": "يفعل ذلك",
-    "ru": "делать так",
-    "tr": "böyle yapmak"
-   },
-   "ex": {
-    "ko": "그는 그러려고 해요.",
-    "en": "He intends to do so."
-   },
-   "exForm": "그러려고",
-   "rank": 7054,
-   "qa": {
-    "gen": "openai/gpt-oss-120b",
-    "judges": [
-     "qwen/qwen3.8-27b",
-     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
-    ],
-    "bt": "qwen/qwen3.8-27b",
-    "scores": [
-     5,
-     5
-    ]
-   }
   },
   {
    "word": "광고",
