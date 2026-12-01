@@ -13,6 +13,7 @@ import { restore } from './lib/quote-english.mjs'; // ví dụ Anh trong ngoặc
 const rdj = (f, d) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch (e) { return d; } };
 const EN = loadEnSrc().m, FROM = rdj('content/i18n/from-en.json', {}), mark = FROM[lang] = FROM[lang] || {}, FIX = rdj('content/i18n/native-fixed.json', {})[lang] || {};
 // en viết riêng cho người học quốc tế ở content/seo-en/grammar.json (khóa = chuỗi Việt; "" = câu chỉ đúng với người Việt) cũng là nguồn en của bài học (1/12/2026: thiếu → bài ngữ pháp lộ tiếng Việt)
+if (fs.existsSync('content/i18n/en-extra')) for (const f of fs.readdirSync('content/i18n/en-extra').filter(f => f.endsWith('.json'))) for (const [k, v] of Object.entries(rdj('content/i18n/en-extra/' + f, {}))) if (typeof v === 'string' && v.trim() && !EN[k]) EN[k] = v; // chuỗi ghép lúc chạy (ngoài en-src)
 for (const [k, v] of Object.entries(rdj('content/seo-en/grammar.json', {}))) if (typeof v === 'string' && v.trim() && !EN[k]) EN[k] = v;
 const src = [...new Set([...JSON.parse(fs.readFileSync('content/i18n/strings.json', 'utf8')), ...Object.keys(EN)])];
 const OUT = `web/i18n/content/${lang}.json`;

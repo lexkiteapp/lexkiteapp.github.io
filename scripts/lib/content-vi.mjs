@@ -36,6 +36,8 @@ export function enCovered(root = '.', { hand = false } = {}) {
   const have = new Set();
   const dir = path.join(root, 'content/i18n/en-src');
   for (const f of fs.readdirSync(dir).filter(f => f.endsWith('.json'))) for (const [k, v] of Object.entries(rd(path.join(dir, f), {}))) if (v) have.add(norm(k));
+  const ex = path.join(root, 'content/i18n/en-extra'); // chuỗi ghép/mảnh hiển thị lúc chạy (không nằm nguyên văn trong nguồn) – ngoài en-src để không dính cổng 'khóa có thật trong bài'
+  if (fs.existsSync(ex)) for (const f of fs.readdirSync(ex).filter(f => f.endsWith('.json'))) for (const [k, v] of Object.entries(rd(path.join(ex, f), {}))) if (v) have.add(norm(k));
   for (const [k, v] of Object.entries(rd(path.join(root, 'content/seo-en/grammar.json'), {}))) if (v) have.add(norm(k));
   if (!hand) for (const k of Object.keys(rd(path.join(root, 'web/i18n/content/en.json'), {}))) have.add(norm(k));
   return have;

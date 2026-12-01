@@ -166,7 +166,7 @@ ${dk(':root[data-theme="dark"]')}@media (prefers-color-scheme:dark){${dk(':root:
   // Dòng dịch của ví dụ (u.vi) soạn bằng tiếng Việt: người học en không cần (ví dụ đã là tiếng Anh) → ẩn, không bao giờ lộ tiếng Việt; ngôn ngữ khác: contentTranslate dịch
   // Gợi ý bài viết-lại (drills-d.js K()): khóa có biến → qua t() (15 ngôn ngữ), không để dòng Việt ghép sẵn
   const KW = /^Từ cho sẵn: (.+) · giữ nguyên nghĩa, viết lại cả câu$/, hintTx = h => { const m = KW.exec(h || ''); return m ? t('Từ cho sẵn: {w} · giữ nguyên nghĩa, viết lại cả câu', { w: m[1] }) : h; };
-  const useVi = u => (u.vi && I18N.learnLang() !== 'en' ? `<div class="muted small">${esc(u.vi)}</div>` : '');
+  const useVi = u => (u.vi && (I18N.learnLang ? I18N.learnLang() : I18N.lang()) !== 'en' ? `<div class="muted small">${esc(u.vi)}</div>` : '');
   const uses = b => `<div class="g-block"><h3>${UI.icon('target')} ${t('Khi nào dùng?')}</h3><div class="uses">${b.items.map((u, i) => `<div class="use"><span class="unum">${i + 1}</span><div><b>${esc(u.title)}</b>${sayLine(hx(u), u.ex, 'uex', ' lang="en"')}${useVi(u)}</div></div>`).join('')}</div></div>`;
   const signals = b => `<div class="g-block"><h3>🚦 ${t('Dấu hiệu nhận biết')}</h3><div class="row">${b.words.map(w => `<span class="chip lv">${esc(w)}</span>`).join('')}</div></div>`;
   let tblN = 0; // aria-labelledby = ô tiêu đề đầu (đã được dịch theo ngôn ngữ), không ghép chuỗi Việt vào aria-label
