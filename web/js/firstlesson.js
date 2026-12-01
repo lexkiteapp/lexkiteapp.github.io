@@ -62,7 +62,7 @@
   const canRepair = gs => { if (ls('noRepair') === '1') return false; const a = gs && gs.repairAt; return !a || Date.now() - Date.parse(a) > 6.5 * 864e5; };
   function repairBtn(box, c) {
     const row = box.querySelector('.row.center'); if (!row || !canRepair(c.gs)) return;
-    const b = d.createElement('button'); b.type = 'button'; b.className = 'btn ' + (c.noShield ? 'primary' : 'ghost'); b.textContent = '✏️ ' + T('Làm bài 5 câu để cứu chuỗi');
+    const b = d.createElement('button'); b.type = 'button'; b.className = 'btn'; if (c.noShield) b.classList.add('primary'); else b.classList.add('ghost'); b.textContent = '✏️ ' + T('Làm bài 5 câu để cứu chuỗi');
     row.insertBefore(b, row.firstChild);
     if (c.noShield) { const y = box.querySelector('#rsYes'); if (y) y.remove(); const p = box.querySelector('p.muted'); if (p) p.textContent = T('Làm bài 5 câu (khoảng 1 phút) để khôi phục chuỗi 🔥 {n} ngày!', { n: c.prev }); }
     b.onclick = () => { c.close(); run(g.App.view, () => { if (g.location.hash === '#/home') g.dispatchEvent(new Event('hashchange')); else g.location.hash = '#/home'; }, { repair: true, onWin: () => c.save() }); };
