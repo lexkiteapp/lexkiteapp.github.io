@@ -111,6 +111,11 @@ export const createKey = (clip, ch, body) => idemKey(clip, `${ch}|${body.title |
 /** targets của validate / problems của 422 → mã lỗi (bỏ warning), ví dụ "privacy_required,media_not_ready". */
 export const problemCodes = ts => [...new Set((Array.isArray(ts) ? ts : []).flatMap(t => (t && t.problems) || []).filter(x => x && x.level === 'error' && x.code).map(x => x.code))].join(',').slice(0, 150);
 export const AUTO_WHO = 'autopilot';
+/** Hoãn hợp lệ (KHÔNG phải lỗi bài): sổ cái ≥4 giờ/kênh, trần đăng của nền tảng (GrabCast 422 rate_cap: YouTube 10 video/24 giờ). 30/11–01/12: các bài này bị tính là lỗi → 'gave-up' sau 2 lượt, kẹt mãi. Hoãn thì giữ nguyên, thử lại lượt sau. */
+export const isDeferral = why => /^ledger-gap$|^rate-cap$|rate_cap/.test(String(why || ''));
+/** Bỏ cuộc (lỗi lặp) tự hết hạn sau 6 giờ nếu chỉ do bước lên lịch (có thể là trần/hạn mức đã hồi) – nút Mở lại vẫn xóa ngay. */
+export const GIVEUP_TTL_MS = 6 * 36e5;
+export const gaveUp = (f, now) => !!f && f.n >= MAX_TRIES && !(f.why === 'schedule' && now - (+f.at || 0) > GIVEUP_TTL_MS);
 export const MAX_TRIES = 2; // 1 clip × kênh lỗi (không phải lỗi dừng) quá 2 lượt → bỏ qua tới khi owner xem (nút Mở lại xóa đếm)
 
 // ---------------- D1 ----------------
@@ -519,13 +524,14 @@ export async function runAuto(env, { src = 'cron', now = Date.now(), fetcher = f
       const plat = platOf({ platform: p[0] || '' }), ch = `gc-${plat}-${a[0]}`;
       if (a.length !== 1 || skipPlats.includes(plat) || !cfg.plats[plat]) continue;
       if (b.state === 'approved' ? b.approved_by !== AUTO_WHO : !canAutoApprove(cfg, plat, b.fc ? manualFc : manual)) continue; // bài duyệt tay do board/approve lo; chưa đủ điều kiện thì chờ người (bài có bình luận đầu: đếm riêng)
-      const fk = 'r|' + b.clip + '|' + ch; if (((st.fails || {})[fk] || {}).n >= MAX_TRIES) { rec.skipped.push({ clip: b.clip, ch, why: 'gave-up' }); continue; }
+      const fk = 'r|' + b.clip + '|' + ch; if (gaveUp((st.fails || {})[fk], now)) { rec.skipped.push({ clip: b.clip, ch, why: 'gave-up' }); continue; }
+      if (((st.fails || {})[fk] || {}).n >= MAX_TRIES) delete st.fails[fk]; // hết hạn bỏ cuộc → thử lại
       const lk = await lockOf(db, b.clip, ch); if (lk && lk.provider === 'meta') continue;
       done++; const before = rec.scheduled;
       const giveUp = () => { const f = (st.fails = st.fails || {})[fk] || { n: 0 }; st.fails[fk] = { n: f.n + 1, at: now, why: 'schedule' }; if (f.n + 1 >= MAX_TRIES) pushAlert(st, `gave-up:${b.clip}|${ch}`, `Lexkite autopilot: bài ${b.clip} ở ${ch} lên lịch lỗi ${f.n + 1} lần, đã dừng thử – xem ở Quản trị › Hàng đợi.`, now); };
       try { await approveAndSchedule(db, call, b.id, b.post_id, { clip: b.clip, channel_id: ch, slot_ms: Math.max(+b.want_at || 0, now + cfg.lead_min * 60e3) }, rec); }
       catch (e) { if (e.stop && (e.status === 409 || e.status === 422)) giveUp(); throw e; }
-      if (rec.scheduled === before) giveUp();
+      if (rec.scheduled === before && !rec.skipped.some(x => x.clip === b.clip && x.ch === ch && isDeferral(x.why))) giveUp(); // hoãn (sổ cái / trần nền tảng) không phải lỗi
     }
     const clips = due.length ? await clipsFor(env, due.slice(0, cfg.max_per_run * 2).map(r => r.clip)) : new Map();
     for (const r of due) {
@@ -817,6 +823,7 @@ async function approveAndSchedule(db, call, bid, pid, r, rec) {
   let s; try { s = await call('POST', `posts/${pid}/schedule`, { scheduled_at: at, consent: true }); } // schedule không dùng Idempotency-Key: gọi lặp chỉ nhận 409 not_draft, không tạo bản thứ 2
   catch (e) { // 409 (not_draft, publishing_now…) hoặc hết giờ chờ (có thể đã lên lịch xong): không phải lỗi nội dung → đọc lại bài rồi mới kết luận
     if (e.status === 422) await run(db, 'UPDATE soc_board SET err = ?, updated = ? WHERE id = ?', (e.code + (problemCodes(e.problems) ? ':' + problemCodes(e.problems) : '')).slice(0, 200), Date.now(), bid);
+    if (e.status === 422 && /rate_cap/.test(problemCodes(e.problems))) { await run(db, "UPDATE soc_board SET state = 'review', err = 'rate_cap', updated = ? WHERE id = ?", Date.now(), bid).catch(() => {}); await releaseLedger(db, r.channel_id, r.clip); rec.skipped.push({ clip: r.clip, ch: r.channel_id, why: 'rate-cap' }); return; } // trần đăng của nền tảng (vd YouTube 10 video/24 giờ): hoãn tới khi cửa sổ trống, KHÔNG dừng cả lượt, KHÔNG cầu dao 3 giờ
     if (e.status !== 409 && e.status !== 504) throw e;
     const c = await call('GET', 'posts/' + pid), cs = String(((c.data && (c.data.post || c.data)) || {}).status || ''), next = c.status < 400 ? boardStateOf(cs, '') : '';
     if (next === 'scheduled' || next === 'published') { await run(db, 'UPDATE soc_board SET state = ?, err = NULL, updated = ? WHERE id = ?', next, Date.now(), bid); rec.scheduled++; return; }

@@ -3,7 +3,7 @@ import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path'
 import { classify, backoffMs, budgetResetAt, isBudgetStop, MAX_TRIES, CAP_MS } from '../video/gc-retry.mjs';
 import * as L from '../video/post-ledger.mjs';
 import { summarize } from '../../functions/api/_social_reconcile.js';
-import { gcDownWhy, decideProvider } from '../../functions/api/_social_auto.js';
+import { gcDownWhy, decideProvider, isDeferral, gaveUp, MAX_TRIES as AUTO_TRIES, GIVEUP_TTL_MS, problemCodes } from '../../functions/api/_social_auto.js';
 import { codes, budgetStop } from '../social/reconcile.mjs';
 let fails = 0; const ok = (c, m) => { if (!c) { fails++; console.log('✗', m); } };
 // 1) phân loại + backoff
@@ -47,4 +47,11 @@ const au = fs.readFileSync(new URL('../social/auto.mjs', import.meta.url), 'utf8
 ok(/AbortSignal\.timeout\(150e3\)/.test(au) && /a < 3/.test(au) && /classify\(r\.status, j\) !== 'retry'/.test(au) && /r\.status === 429/.test(au), 'auto.mjs: timeout 150 s, tối đa 3 lần, chỉ thử lại timeout/5xx (429 quota-guard bỏ qua lượt)');
 ok(/run-zero-output/.test(au) && /process\.exit\(1\)/.test(au) && /NO_HEALTH_CHECK/.test(au) && /lag\.n > 0/.test(au), 'auto.mjs: lượt dừng lỗi + còn bài trễ → issue + exit 1 (không còn xanh giả)');
 ok(/NO_HEALTH_CHECK: '1'/.test(fs.readFileSync(new URL('../social/reconcile.mjs', import.meta.url), 'utf8')), 'reconcile.mjs tắt máy gác lồng khi tự gọi auto.mjs run');
+// 6) Hoãn hợp lệ ≠ lỗi bài (01/12: 8 bài FB + 1 YouTube 'gave-up' vì ledger-gap / YouTube 422 rate_cap 10 video/24 giờ)
+ok(isDeferral('ledger-gap') && isDeferral('rate-cap') && isDeferral('validate:rate_cap') && !isDeferral('validate:media_missing') && !isDeferral('gave-up') && !isDeferral(''), 'isDeferral: ledger-gap / rate-cap / validate:rate_cap là hoãn; lỗi nội dung thì không');
+ok(problemCodes([{ problems: [{ level: 'error', code: 'rate_cap' }] }]) === 'rate_cap', 'problemCodes đọc rate_cap từ 422 validation_failed');
+const nowT = 1e12;
+ok(!gaveUp({ n: 1, why: 'schedule', at: nowT }, nowT) && gaveUp({ n: AUTO_TRIES, why: 'schedule', at: nowT - 3600e3 }, nowT) && !gaveUp({ n: AUTO_TRIES, why: 'schedule', at: nowT - GIVEUP_TTL_MS - 1 }, nowT) && gaveUp({ n: AUTO_TRIES, why: 'create', at: nowT - 99 * 3600e3 }, nowT), 'bỏ cuộc do bước lên lịch tự hết hạn sau 6 giờ; lỗi nội dung giữ đến khi Mở lại');
+const au2 = fs.readFileSync(new URL('../../functions/api/_social_auto.js', import.meta.url), 'utf8');
+ok(/rec\.scheduled === before && !rec\.skipped\.some\([^)]*isDeferral/.test(au2) && /why: 'rate-cap'/.test(au2) && /releaseLedger\(db, r\.channel_id, r\.clip\)/.test(au2), 'autopilot: rate_cap hoãn (không giveUp, không dừng cả lượt, nhả sổ cái)');
 console.log(fails ? `social-reliability: ${fails} lỗi` : 'social-reliability OK'); process.exit(fails ? 1 : 0);
