@@ -1525,7 +1525,6 @@ html.ic-wait-o .material-symbols-outlined:not([data-ms]),html.ic-wait-r .materia
 }
 /* Bài học: lề 16 px, tối đa 1080 px */
 @media (max-width: 1023px) {
-  body.v2on #view:has(> :is(.v2s-lesson-question, .v2s-feedback-correct, .v2s-feedback-wrong)) { max-width: 1080px; padding-inline: var(--sp-4); }
-  body.v2on #view:has(> .v2s-lesson-complete) { max-width: 1080px; } /* màn kết bài tự có px-margin như mẫu Stitch: không thêm lề #view (viền kép làm lệch ssim header/top) */
+  body.v2on #view:has(> :is(.v2s-lesson-question, .v2s-lesson-complete, .v2s-feedback-correct, .v2s-feedback-wrong)) { max-width: 1080px; padding-inline: var(--sp-4); }
 }
 /* /frame-inset */
