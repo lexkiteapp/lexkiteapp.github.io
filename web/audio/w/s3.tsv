@@ -4556,6 +4556,30 @@ tenacious	ok	ok
 unwarranted	ok	ok
 vindicate	ok	ok
 wane	cut_wordis: câu mang: "The word is Wayne." · dot100:"Wayne's" 0.96s · cut_wordis100: câu mang: "The word is Wayne." · cut_next: câu mang: "Next word, Wayne." · plain095:"Dwayne" 0.67s · dot090:"Wayne's" 0.77s	cut_wordis: câu mang: "The word is Wayne." · dot100:"Wayne" 0.62s · cut_wordis100: câu mang: "The word is Wayne." · cut_next:"Wayne." 0.70s · plain095:"Wayne" 0.65s · dot090:"Wayne" 0.70s
+get away with	ok	ok
+carry out	ok	ok
+give in	ok	ok
+break down	ok	ok
+make progress	ok	ok
+reach a conclusion	ok	ok
+draw attention to	ok	ok
+meet a deadline	ok	ok
+run a risk	ok	ok
+catch sight of	ok	ok
+pay a compliment	ok	ok
+make an effort	ok	ok
+take advantage of	ok	ok
+do harm	ok	ok
+heavy rain	ok	ok
+by no means	ok	ok
+reluctant	ok	ok
+inherent	ok	ok
+coincide	cut_wordis:"Co-inside" 1.13s · cut_wordis:"Co-inside" 1.13s · dot100:"Co-insider" 1.13s · cut_wordis100:"Co-inside" 1.01s · cut_wordis100:"Co-inside" 1.01s · cut_next:"and coincide." 1.25s · cut_next:"Co-inside" 1.13s · plain095:"Co-inside" 1.10s · dot090:"Co-Inside" 1.22s	cut_wordis:"to coincide." 1.13s · cut_wordis:"Co-inside." 0.96s · dot100:"Co-inside." 0.96s · cut_wordis100:"to coincide." 1.10s · cut_wordis100:"Co-inside." 0.96s · cut_next:"Co-inside" 0.98s · cut_next:"Inside." 0.72s · plain095:"Co-inside." 0.91s · dot090:"Co-inside." 1.01s
+ambiguous	ok	ok
+elaborate	ok	ok
+reinforce	ok	ok
+plausible	ok	ok
+contemplate	ok	ok
 evident	ok	ok
 labour	ok	cut_wordis: câu mang: "The word is labor." · dot100:"Labor." 0.70s · cut_wordis100: câu mang: "The word is labor." · cut_next: câu mang: "Next word, labor." · plain095:"Labor." 0.72s · dot090:"Labor" 0.77s
 legislate	ok	ok
@@ -4635,7 +4659,6 @@ successor	ok	ok
 transmit	ok	ok
 ultimate	ok	ok
 accumulate	ok	ok
-ambiguous	ok	ok
 append	ok	ok
 arbitrary	ok	ok
 clarify	ok	ok
@@ -4656,7 +4679,6 @@ minimise	cut_wordis: câu mang: "The word is minimize." · dot100:"Minimize" 0.9
 offset	ok	ok
 practitioner	ok	ok
 predominant	ok	ok
-reinforce	ok	ok
 terminate	ok	ok
 thereby	ok	ok
 virtual	ok	ok
@@ -4668,7 +4690,6 @@ behalf	ok	ok
 bulk	ok	ok
 cease	cut_wordis: câu mang: "The word is ceaser." · dot100:"See you, sir." 0.98s · cut_wordis100:"Deceased" 0.72s · cut_next: câu mang: "Next word see sir" · plain095:"A zest." 0.72s · dot090:"That's easy." 1.08s	ok
 coherent	ok	ok
-coincide	cut_wordis:"Co-inside" 1.13s · cut_wordis:"Co-inside" 1.13s · dot100:"Co-insider" 1.13s · cut_wordis100:"Co-inside" 1.01s · cut_wordis100:"Co-inside" 1.01s · cut_next:"and coincide." 1.25s · cut_next:"Co-inside" 1.13s · plain095:"Co-inside" 1.10s · dot090:"Co-Inside" 1.22s	cut_wordis:"to coincide." 1.13s · cut_wordis:"Co-inside." 0.96s · dot100:"Co-inside." 0.96s · cut_wordis100:"to coincide." 1.10s · cut_wordis100:"Co-inside." 0.96s · cut_next:"Co-inside" 0.98s · cut_next:"Inside." 0.72s · plain095:"Co-inside." 0.91s · dot090:"Co-inside." 1.01s
 commence	ok	ok
 compatible	ok	ok
 concurrent	ok	ok
@@ -4680,7 +4701,6 @@ distort	ok	ok
 duration	ok	ok
 erode	ok	ok
 ethic	ok	ok
-inherent	ok	ok
 integral	ok	ok
 intermediate	ok	ok
 manual	ok	ok
@@ -4859,7 +4879,6 @@ dominant	ok	ok
 domination	ok	ok
 drain	ok	ok
 drift	ok	ok
-elaborate	ok	ok
 elevation	ok	ok
 elimination	ok	ok
 elite	ok	ok
@@ -5654,7 +5673,6 @@ inappropriate	ok	ok
 internet	ok	ok
 lunchtime	ok	ok
 pharmaceutical	ok	ok
-plausible	ok	ok
 premium	ok	ok
 safely	ok	ok
 simplify	ok	ok
@@ -5959,7 +5977,6 @@ refinery	ok	ok
 refresh	ok	ok
 refundable	ok	ok
 reliability	ok	ok
-reluctant	ok	ok
 sewer	ok	ok
 skate	ok	ok
 skateboard	ok	ok
@@ -6640,7 +6657,6 @@ spy	ok	ok
 stall	cut_wordis:"It stole." 0.89s · cut_wordis:"Stole" 0.79s · dot100:"Stole" 0.67s · cut_wordis100:"Stool." 0.72s · cut_next:"A distal." 0.89s · cut_next:"Doll." 0.70s · plain095:"Stole" 0.70s · dot090:"I stole." 0.72s	ok
 lure	cut_wordis:"It's Lua." 0.74s · cut_wordis:"Lua." 0.72s · dot100:"Lua" 0.62s · cut_wordis100:"It's Lua." 0.72s · cut_wordis100:"Bluer" 0.62s · cut_next:"Lua." 0.65s · cut_next:"Ugh." 0.38s · plain095:"glua" 0.60s · dot090:"Lua" 0.70s	ok
 populist	ok	ok
-contemplate	ok	ok
 raid	ok	ok
 liquidate	ok	ok
 debenture	ok	ok
