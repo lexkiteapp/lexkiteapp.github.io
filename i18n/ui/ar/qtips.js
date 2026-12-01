@@ -1,8 +1,10 @@
 /* UI ar – qtips (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["ar"] = Object.assign(D["ar"] || {}, {
+"Bẫy thường gặp":"فخاخ شائعة",
 "Bắt đầu ôn 10 phút":"ابدأ بمراجعة مدتها 10 دقائق",
 "Chưa có dữ liệu. Làm một bài luyện Listening/Reading (IELTS, TOEIC hoặc TOEFL) để bắt đầu theo dõi.":"لا توجد بيانات حتى الآن. قم بإجراء اختبار تدريبي على الاستماع أو القراءة (IELTS أو TOEIC أو TOEFL) لبدء التتبع.",
 "Chọn đủ 2 đáp án (thứ tự không quan trọng, mỗi đáp án đúng được 1 điểm). Đọc kỹ cả 5 phương án; loại phương án được nhắc tới nhưng bị phủ định hoặc thuộc về người/đối tượng khác.":"اختر إجابتين بالضبط (لا يهم الترتيب؛ كل إجابة صحيحة تحصل على درجة واحدة). اقرأ جميع الخيارات الخمسة بعناية واستبعد أي خيار تم ذكره ولكن تم رفضه، أو خيار يخص شخصًا أو شيئًا مختلفًا.",
+"Cách làm":"طريقة الحل",
 "Câu hỏi về quan điểm của tác giả, không phải sự thật chung. YES: tác giả đồng ý; NO: tác giả phản đối; NOT GIVEN: tác giả không nêu ý kiến về điều đó. Để ý từ thể hiện thái độ (argue, claim, unfortunately…). Đáp án theo thứ tự trong bài.":"هذه الأسئلة تسأل عن آراء الكاتب، وليس حقائق عامة. نعم: الكاتب يوافق؛ لا: الكاتب لا يوافق؛ NOT GIVEN: لم يذكر الكاتب فيه رأيا. ابحث عن كلمات الموقف (argue, claim, unfortunately…). الإجابات تتبع ترتيب المقطع.",
 "Còn {n} phút":"{n} دقيقة متبقية",
 "Dùng thời gian trước khi nghe để đọc câu hỏi và đoán loại thông tin cần điền (tên, số, ngày, giá…). Người nói hay tự sửa (“…no, sorry, it’s 15”) – ghi thông tin cuối cùng. Viết đúng chính tả và không vượt giới hạn số từ; đáp án theo thứ tự bài nghe.":"استخدم الوقت الذي يسبق التسجيل لقراءة الأسئلة والتنبؤ بنوع المعلومات المطلوبة (الاسم، الرقم، التاريخ، السعر...). غالبًا ما يقوم المتحدثون بتصحيح أنفسهم (\"…no, sorry, it’s 15\") - كتابة المعلومات النهائية. التهجئة الصحيحة والبقاء ضمن الحد الأقصى للكلمات؛ الإجابات تتبع ترتيب التسجيل.",
@@ -11,6 +13,7 @@
 "Giống Part 5 nhưng phải đọc câu trước và sau chỗ trống, nhất là với từ nối, thì của động từ và đại từ. Câu điền cả câu: chọn câu nối mạch ý với cả câu đứng trước và câu đứng sau.":"مثل الجزء الخامس، لكن يجب عليك قراءة الجمل قبل وبعد الفجوة، خاصة لربط الكلمات وأزمنة الأفعال والضمائر. بالنسبة للفجوات في إدراج الجملة، اختر الجملة التي ترتبط بكل من الجملة السابقة والجملة التي تليها.",
 "Gạch chân từ khóa trong câu hỏi trước khi đọc/nghe. Phương án lặp đúng từ trong bài thường là bẫy; đáp án đúng thường được diễn đạt lại. Trong Listening, người nói hay nhắc nhiều phương án – chọn ý cuối cùng được khẳng định.":"ضع خطًا تحت الكلمات الرئيسية في السؤال قبل القراءة أو الاستماع. غالبًا ما يكون الخيار الذي يكرر الكلمات الدقيقة للنص بمثابة فخ؛ عادة ما يتم إعادة صياغة الإجابة الصحيحة. في عملية الاستماع، غالبًا ما يذكر المتحدثون عدة خيارات - اختر الخيار الذي تم تأكيده أخيرًا.",
 "Hết 10 phút! Xem tiến bộ của bạn":"انتهت الدقائق العشر! اطّلع على تقدّمك",
+"Mẹo ghi nhớ":"نصيحة للتذكّر",
 "Mẹo làm bài":"نصائح الحل",
 "Nghe thật kỹ từ để hỏi ở đầu câu (Who, When, Where, Why, How…). Loại câu trả lời lặp từ hoặc dùng từ phát âm giống câu hỏi. Câu trả lời gián tiếp (“Let me check”, “Ask Mr. Kim”) thường là đáp án đúng; câu hỏi Wh- không trả lời bằng Yes/No.":"استمع جيدًا لكلمة السؤال في البداية (من، متى، أين، لماذا، كيف…). استبعد الإجابات التي تكرر الكلمات أو تستخدم الكلمات التي تشبه السؤال. الإجابات غير المباشرة (\"Let me check\"، \"Ask Mr. Kim\") غالبًا ما تكون صحيحة؛ Wh- الأسئلة لا يتم الرد عليها بـ Yes/No.",
 "Nghe trọn câu và nhớ theo cụm ý, không nhớ từng từ. Nhắc lại đúng thứ tự, giữ trọng âm và ngữ điệu; nói rõ ràng quan trọng hơn nói nhanh.":"استمع للجملة كاملة واحفظها مقطعة المعنى، وليس كلمة كلمة. كررها بنفس الترتيب، مع الحفاظ على التشديد والتنغيم؛ التحدث بوضوح أكثر أهمية من التحدث بسرعة.",
