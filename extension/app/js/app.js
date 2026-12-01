@@ -125,6 +125,7 @@
     const fi = (window.Core && Core.Stats && Core.Stats.freezeInfo) ? Core.Stats.freezeInfo(state.game) : { left: +state.game.freezes || 0 };
     const freezeCount = fi.left;
     $('#streakPill').innerHTML = `<i class="flame-icon" aria-hidden="true">${UI.icon('flame')}</i><span>${st}</span>${freezeCount ? `<span class="pill-sub">${UI.icon('snowflake')}${freezeCount}</span>` : ''}`;
+    $('#streakPill').classList.toggle('idle', st > 0 && !activeDays().has(todayKey())); // ngọn lửa xám tới khi học hôm nay (gợi giữ chuỗi, không thêm chữ)
     $('#streakPill').setAttribute('aria-label', freezeCount ? t('Chuỗi {n} ngày, {f} lượt đóng băng', { n: st, f: freezeCount }) : t('Chuỗi {n} ngày', { n: st }));
     $('#xpPill').innerHTML = `${UI.icon('star')}<span>${fmtInt(state.game.xp)}</span>`;
     const { total } = Cards.dueCount(state.cards, state.settings, state.stats);

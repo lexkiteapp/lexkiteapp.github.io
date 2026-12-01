@@ -125,4 +125,11 @@ await new Promise(r => setTimeout(r, 900));
 assert.equal(lastModalHtml, '', 'Không hiện lại modal lần 2 trong cùng ngày');
 console.log('✓ checkSavedNotice: chỉ hiện 1 lần trong ngày và nhớ cờ qua Store');
 
+// Ngọn lửa xám khi chưa học hôm nay (gợi giữ chuỗi): app.js bật lớp .idle, CSS ở streak-ui.js
+const appSrc = fs.readFileSync(new URL('../../web/js/app.js', import.meta.url), 'utf8');
+assert.ok(/#streakPill'\)\.classList\.toggle\('idle', st > 0 && !activeDays\(\)\.has\(todayKey\(\)\)\)/.test(appSrc), 'updateChrome bật .idle khi chuỗi > 0 và chưa học hôm nay');
+const suSrc = fs.readFileSync(new URL('../../web/js/streak-ui.js', import.meta.url), 'utf8');
+assert.ok(/\.pill\.fire\.idle i\.flame-icon\{animation:none;filter:grayscale/.test(suSrc), 'CSS .idle: lửa xám, không nhảy');
+console.log('✓ Ngọn lửa xám tới khi học hôm nay');
+
 console.log('✓ Tất cả bài kiểm tra [S1] StreakUI đều PASS 100%!');
