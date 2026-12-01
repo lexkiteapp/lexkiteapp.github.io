@@ -1,58 +1,58 @@
 {
- "total": 82.7,
+ "total": 85.6,
  "areas": {
   "vocab": {
    "name": "Kho từ",
-   "score": 63.2,
-   "coverage": 63.2,
+   "score": 63.3,
+   "coverage": 63.3,
    "pass": 100,
    "errors": 0,
    "parts": [
     {
      "k": "từ#loại duy nhất",
-     "have": 10631,
+     "have": 10655,
      "std": 20000,
      "w": 25,
      "future": false
     },
     {
      "k": "IPA·nghĩa·định nghĩa·ví dụ·CEFR",
-     "have": 10631,
-     "std": 10631,
+     "have": 10655,
+     "std": 10655,
      "w": 20,
      "future": false
     },
     {
      "k": "collocation",
-     "have": 8174,
+     "have": 8196,
      "std": 20000,
      "w": 12,
      "future": false
     },
     {
      "k": "đồng nghĩa",
-     "have": 3943,
+     "have": 3969,
      "std": 20000,
      "w": 8,
      "future": false
     },
     {
      "k": "IPA Mỹ",
-     "have": 10618,
+     "have": 10642,
      "std": 20000,
      "w": 5,
      "future": false
     },
     {
      "k": "ảnh theo nghĩa",
-     "have": 8608,
+     "have": 8612,
      "std": 20000,
      "w": 15,
      "future": false
     },
     {
      "k": "C2",
-     "have": 1335,
+     "have": 1338,
      "std": 1000,
      "w": 10,
      "future": false
@@ -68,8 +68,8 @@
   },
   "grammar": {
    "name": "Ngữ pháp",
-   "score": 72.8,
-   "coverage": 72.8,
+   "score": 80,
+   "coverage": 80,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -82,7 +82,7 @@
     },
     {
      "k": "bài A2",
-     "have": 14,
+     "have": 15,
      "std": 15,
      "w": 8,
      "future": false
@@ -103,7 +103,7 @@
     },
     {
      "k": "bài C1",
-     "have": 6,
+     "have": 15,
      "std": 15,
      "w": 8,
      "future": false
@@ -117,14 +117,14 @@
     },
     {
      "k": "trắc nghiệm",
-     "have": 1320,
+     "have": 1471,
      "std": 3000,
      "w": 20,
      "future": false
     },
     {
      "k": "tự luận",
-     "have": 1461,
+     "have": 1643,
      "std": 3000,
      "w": 20,
      "future": false
@@ -138,7 +138,7 @@
     },
     {
      "k": "điểm đã có bài đúng cấp",
-     "have": 209,
+     "have": 221,
      "std": 300,
      "w": 12,
      "future": false
@@ -191,8 +191,8 @@
   },
   "skills": {
    "name": "4 kỹ năng",
-   "score": 97.6,
-   "coverage": 97.6,
+   "score": 97.7,
+   "coverage": 97.7,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -205,7 +205,7 @@
     },
     {
      "k": "Đọc: bài",
-     "have": 708,
+     "have": 728,
      "std": 600,
      "w": 15,
      "future": false
@@ -233,14 +233,14 @@
     },
     {
      "k": "Đọc ngắn B2",
-     "have": 75,
+     "have": 87,
      "std": 80,
      "w": 3,
      "future": false
     },
     {
      "k": "Đọc ngắn C1",
-     "have": 80,
+     "have": 84,
      "std": 80,
      "w": 3,
      "future": false
@@ -284,8 +284,8 @@
   },
   "exam": {
    "name": "Đề thi",
-   "score": 66.6,
-   "coverage": 66.6,
+   "score": 84.2,
+   "coverage": 84.2,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -340,7 +340,7 @@
     },
     {
      "k": "TOEIC Speaking & Writing",
-     "have": 78,
+     "have": 190,
      "std": 190,
      "w": 5,
      "future": false
@@ -375,28 +375,28 @@
     },
     {
      "k": "Cambridge A2",
-     "have": 3,
+     "have": 6,
      "std": 6,
      "w": 8,
      "future": true
     },
     {
      "k": "Cambridge B1",
-     "have": 3,
+     "have": 6,
      "std": 6,
      "w": 8,
      "future": true
     },
     {
      "k": "Cambridge B2",
-     "have": 3,
+     "have": 6,
      "std": 6,
      "w": 8,
      "future": true
     },
     {
      "k": "Cambridge C1",
-     "have": 2,
+     "have": 4,
      "std": 6,
      "w": 8,
      "future": true
@@ -412,8 +412,8 @@
   },
   "quality": {
    "name": "Chất lượng đề",
-   "score": 96.1,
-   "coverage": 96.1,
+   "score": 96.4,
+   "coverage": 96.4,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -433,14 +433,14 @@
     },
     {
      "k": "lời giải riêng từng câu (rập khuôn ≤ 2 %)",
-     "have": 92.1,
+     "have": 93.7,
      "std": 100,
      "w": 15,
      "future": false
     },
     {
      "k": "không trùng câu / đáp án nhiễu trùng",
-     "have": 94.7,
+     "have": 95.2,
      "std": 100,
      "w": 15,
      "future": false
@@ -456,8 +456,8 @@
   },
   "lkf": {
    "name": "Khung Can-do",
-   "score": 82.6,
-   "coverage": 82.6,
+   "score": 82.9,
+   "coverage": 82.9,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -477,14 +477,14 @@
     },
     {
      "k": "nội dung có lo hợp lệ",
-     "have": 12011,
-     "std": 12011,
+     "have": 12157,
+     "std": 12161,
      "w": 35,
      "future": false
     },
     {
      "k": "mục tiêu đã có nội dung luyện",
-     "have": 197,
+     "have": 205,
      "std": 600,
      "w": 25,
      "future": false
@@ -493,14 +493,14 @@
   },
   "learn": {
    "name": "Dễ học – dễ nhớ",
-   "score": 92.4,
-   "coverage": 92.4,
+   "score": 92.6,
+   "coverage": 92.6,
    "pass": 100,
    "errors": 0,
    "parts": [
     {
      "k": "Ngữ pháp",
-     "have": 96.9,
+     "have": 97.3,
      "std": 100,
      "w": 25,
      "future": false
@@ -514,14 +514,14 @@
     },
     {
      "k": "Bộ từ",
-     "have": 76.7,
+     "have": 77,
      "std": 100,
      "w": 25,
      "future": false
     },
     {
      "k": "Kỹ năng",
-     "have": 96.1,
+     "have": 95.9,
      "std": 100,
      "w": 25,
      "future": false
@@ -530,8 +530,8 @@
   },
   "i18n": {
    "name": "i18n",
-   "score": 83.1,
-   "coverage": 83.1,
+   "score": 83.2,
+   "coverage": 83.2,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -741,14 +741,14 @@
   },
   "target:ko": {
    "name": "Đích ko",
-   "score": 66.3,
-   "coverage": 66.3,
+   "score": 70.3,
+   "coverage": 70.3,
    "pass": 100,
    "errors": 0,
    "parts": [
     {
      "k": "từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4)",
-     "have": 30,
+     "have": 383,
      "std": 3000,
      "w": 30,
      "future": true
@@ -857,7 +857,7 @@
   },
   "target": {
    "name": "Ngôn ngữ đích",
-   "score": 76.5,
+   "score": 77.3,
    "coverage": 0,
    "pass": 100,
    "errors": 0,
