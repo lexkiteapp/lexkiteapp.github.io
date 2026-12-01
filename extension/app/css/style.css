@@ -7,7 +7,7 @@
   --font: "Be Vietnam Pro", "Be Vietnam Pro Fallback", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
   --ipa: "Segoe UI", "Charis SIL", "Doulos SIL", "Gentium Plus", "Lucida Sans Unicode", "Arial Unicode MS", "Noto Sans", "DejaVu Sans", Roboto, sans-serif; /* đủ ɪ ʊ ə ː ˈ ˌ trên Windows/macOS/Android/Linux, không tải file font */
   /* Design tokens (docs/DESIGN-SYSTEM.md):… CSS-NOTES §1 */
-  --sp-1: 4px; --sp-2: 8px; --sp-3: 12px; --sp-4: 16px; --sp-5: 24px; --sp-6: 32px;
+  --sp-1: 4px; --sp-2: 8px; --sp-3: 12px; --sp-4: 16px; --sp-5: 24px; --sp-6: 32px; --view-pad: 1.6rem;
   --r-xs: 8px; --r-sm: 12px; --r-md: 14px; --r-lg: 18px; --r-xl: 24px; --r-pill: 999px;
   --fs-xs: .75rem; --fs-sm: .875rem; --fs-base: 1rem; --fs-md: 1.0625rem; --fs-lg: 1.3125rem; --fs-xl: 1.75rem; --fs-2xl: 2.25rem;
   --elev-1: var(--shadow-sm); --elev-2: var(--shadow); --elev-3: var(--shadow-lg);
@@ -1517,3 +1517,13 @@ html.ic-wait-o .material-symbols-outlined:not([data-ms]),html.ic-wait-r .materia
 .v2s-today button[class*="F59E0B"], .v2s-today-desk button[class*="F59E0B"], .v2s-path button[class*="F59E0B"] { background: var(--cta-grad) !important; color: var(--cta-ink) !important; box-shadow: var(--hi), var(--cta-shadow) !important; border: 0 !important; }
 .v2s-today button[class*="F59E0B"] *, .v2s-today-desk button[class*="F59E0B"] *, .v2s-path button[class*="F59E0B"] * { color: var(--cta-ink) !important; }
 /* /home-cta-one */
+/* frame-inset: màn Stitch dùng chung khung #view (frame.inset-left/max-width) */
+@media (min-width: 1024px) {
+  body.v2on:not(.bare) #view:not(:has(> :is(.v2s-today, .v2s-today-desk, .v2s-today-new, .v2s-welcome, .v2s-welcome-desk, .v2s-vocab-hub, .v2-today-desk, .v2-today-new, .v2s-lesson-question, .v2s-lesson-complete, .v2s-feedback-correct, .v2s-feedback-wrong))) { max-width: 1080px; padding-inline: var(--view-pad); }
+  body.v2on:not(.bare) #view > .v2:not(.v2-today-desk, .v2-welcome-desk, .v2-today-new) { margin-inline: 0; }
+}
+/* Bài học: lề 16 px, tối đa 1080 px */
+@media (max-width: 1023px) {
+  body.v2on #view:has(> :is(.v2s-lesson-question, .v2s-lesson-complete, .v2s-feedback-correct, .v2s-feedback-wrong)) { max-width: 1080px; padding-inline: var(--sp-4); }
+}
+/* /frame-inset */
