@@ -4,6 +4,8 @@
 name: Words R2 sync
 on:
   workflow_dispatch:
+    inputs:
+      verify: { description: 'Ngôn ngữ cần đọc lại và vá (vd vi,ko)', required: false, default: '' }
   schedule:
     - cron: '35 4 * * *'
   push:
@@ -21,6 +23,7 @@ jobs:
     env:
       CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
       CI: 'true'
+      WORDS_R2_VERIFY: ${{ github.event.inputs.verify || 'vi' }}
     steps:
       - uses: actions/checkout@v4
         with: { fetch-depth: 300, filter: 'blob:none' }

@@ -27,6 +27,11 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   const save = () => r2Put(cfg, MANIFEST, Buffer.from(JSON.stringify(man)), 'application/json'); // điểm lưu sổ giữa chừng: lượt bị huỷ/hết giờ không mất tiến độ (lô lớn như bật ngôn ngữ mới)
   await Promise.all(Array.from({ length: 48 }, async () => { for (let x; (x = q.shift());) { try { await r2Put(cfg, x.key, x.b, 'text/html; charset=utf-8'); man[x.key] = x.h; } catch (e) { err++; console.error('✗', x.key, e.message); } if (++i % 500 === 0) { console.log(`… ${i}/${todo.length}`); try { await save(); } catch (e) { /* lần sau */ } } } }));
   await r2Put(cfg, MANIFEST, Buffer.from(JSON.stringify(man)), 'application/json'); // sổ ghi cả khi có lỗi lẻ → lượt sau chỉ đẩy lại phần thiếu
+  // Đọc lại để vá: WORDS_R2_VERIFY=vi,ko → đọc từng trang của ngôn ngữ đó, thiếu/lệch băm thì đẩy lại (R2 mất đối tượng dù sổ ghi đã đẩy → 404 thật, phát hiện 02/12/2026 với vi)
+  const vl = (process.env.WORDS_R2_VERIFY || '').split(',').filter(Boolean);
+  if (vl.length) { const chk = all.filter(x => vl.some(l => x.key.startsWith(l + '/words/'))); let fixed = 0; const qq = [...chk];
+    await Promise.all(Array.from({ length: 32 }, async () => { for (let x; (x = qq.shift());) { try { const g = await r2Get(cfg, x.key); if (!g || sha256hex(g) !== x.h) { await r2Put(cfg, x.key, x.b, 'text/html; charset=utf-8'); man[x.key] = x.h; fixed++; } } catch (e) { err++; console.error('✗ verify', x.key, e.message); } } }));
+    console.log(`verify ${vl.join(',')}: ${chk.length} trang, vá ${fixed}`); await save(); }
   const ks = all.map(x => x.key), probe = [ks[0], ks[ks.length >> 1], ks.at(-1)];
   for (const k of probe) { const g = await r2Get(cfg, k), h = all.find(x => x.key === k).h; if (!g || sha256hex(g) !== h) { console.error(`✗ mẫu đọc lại lệch: ${k}`); err++; } }
   console.log(`✓ words-r2-sync: đẩy ${todo.length - err}/${todo.length}, lỗi ${err}`); process.exit(err ? 1 : 0);
