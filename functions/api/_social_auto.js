@@ -896,7 +896,7 @@ const AUTO_OPS = {
   },
   'POST auto/run': async ({ env, request, b }) => ({ run: await runAuto(env, { src: 'admin', origin: request.url, force_sync: !!b.sync }) }),
   /** Nút chuyển tay provider: auto (failover tự động) | grabcast | meta. */
-  'POST auto/provider': async ({ db, b }) => { if (!PROVIDERS.includes(b.mode)) throw Object.assign(new Error('bad-input'), { status: 400, code: 'bad-input' }); const c = cleanAuto({ ...ownerPolicy(await getMeta(db, 'auto', AUTO_DEFAULT)), provider: b.mode }); await setMeta(db, 'auto', c); return { cfg: c }; },
+  'POST auto/provider': async ({ db, b }) => ({ cfg: await setProvider(db, b.mode) }),
   /** Token Meta theo kênh (đổi Page/IG ở Quản trị): kiểm bằng 1 lượt Graph rồi lưu mã hóa; xóa cầu dao + sức khỏe của kênh đó. */
   'POST auto/token': async ({ env, db, b }) => { await setupLock(db, env); const out = await setToken(env, db, b); await clearCh(db, out.channel_id); return out; },
   /** Kết nối một chạm (functions/api/_meta_oauth.js): start → { url } + cookie lk_meta; Page chờ chọn; App Secret dán 1 lần (mã hóa). */
@@ -915,3 +915,6 @@ const AUTO_OPS = {
   },
 };
 export function autoOpFor(method, path) { const k = method + ' ' + String(path).replace(/^lk\//, ''); return Object.hasOwn(AUTO_OPS, k) ? AUTO_OPS[k] : null; }
+
+/** Đổi đường đăng FB/IG (auto|grabcast|meta) – dùng chung op Quản trị lk/auto/provider và op CLI set-provider (HMAC). */
+export async function setProvider(db, mode) { if (!PROVIDERS.includes(mode)) throw Object.assign(new Error('bad-input'), { status: 400, code: 'bad-input' }); const c = cleanAuto({ ...ownerPolicy(await getMeta(db, 'auto', AUTO_DEFAULT)), provider: mode }); await setMeta(db, 'auto', c); return c; }
