@@ -53,7 +53,7 @@
  },
  "pres-ir-irregular": {
   "t": "Ir: presente",
-  "x": "\"ir\" é irregular: \"eu vou\", \"você vai\", \"nós vamos\", \"eles vão\". Use \"a\" para indicar direção: \"vou ao mercado\", \"vai à escola\". Evite \"ir em\" no padrão culto; diga \"ir a\" ou \"ir para\". Exemplos: \"Eu vou ao mercado.\", \"Ela vai à escola de ônibus.\""
+  "x": "\"ir\" é irregular: \"eu vou\", \"você vai\", \"nós vamos\", \"eles vão\". Use \"a\" para indicar direção: \"vou ao mercado\", \"vai à escola\". Evite \"ir\" + \"em\" no padrão culto; diga \"ir a\" ou \"ir para\". Exemplos: \"Eu vou ao mercado.\", \"Ela vai à escola de ônibus.\""
  },
  "pres-fazer": {
   "t": "Fazer: presente",
@@ -165,7 +165,7 @@
  },
  "comparative-mais-que": {
   "t": "Mais ... do que: comparação",
-  "x": "Compare com \"mais\" ou \"menos\" + adjetivo + \"do que\" (ou só \"que\"): \"mais alto do que meu irmão\". Antes de um número, use \"de\": \"mais de dez\". Exemplos: \"Este livro é mais caro do que aquele.\", \"Eu sou mais alto do que meu irmão.\""
+  "x": "Compare com \"mais\" ou \"menos\" + adjetivo + \"do que\" (ou só \"que\"): \"mais alto do que meu irmão\". Em português, \"mais ... do que\" corresponde ao inglês \"-er than\". Antes de um número, use \"de\": \"mais de dez\". Exemplos: \"Este livro é mais caro do que aquele.\", \"Eu sou mais alto do que meu irmão.\""
  },
  "pret-er-ir": {
   "t": "Pretérito perfeito: verbos em -er e -ir",
@@ -177,7 +177,7 @@
  },
  "pret-fazer-ter": {
   "t": "Pretérito perfeito: fazer, ter, estar",
-  "x": "Raízes irregulares: \"fazer\" dá \"fiz, fez, fizemos, fizeram\"; \"ter\" dá \"tive, teve, tivemos, tiveram\"; \"estar\" dá \"estive, esteve, estivemos\". Esses verbos têm raiz própria e a primeira pessoa termina em -e, sem acento. Exemplos: \"Ontem eu fiz o jantar.\", \"Ela teve muito trabalho.\""
+  "x": "Raízes irregulares: \"fazer\" dá \"fiz, fez, fizemos, fizeram\"; \"ter\" dá \"tive, teve, tivemos, tiveram\"; \"estar\" dá \"estive, esteve, estivemos\". Esses verbos têm raiz própria e a primeira pessoa não leva acento, e as demais seguem o padrão \"-e\". Exemplos: \"Ontem eu fiz o jantar.\", \"Ela teve muito trabalho.\""
  },
  "imperfect": {
   "t": "Pretérito imperfeito: hábitos no passado",
@@ -345,7 +345,7 @@
  },
  "imperfect-subjunctive": {
   "t": "Imperfeito do subjuntivo: se eu tivesse",
-  "x": "Forma-se a partir da terceira pessoa do plural do perfeito: tire -ram e acrescente -sse: \"tiveram\" dá \"tivesse\". Vem depois de \"se\" nas hipóteses e combina com o condicional: \"Se eu tivesse tempo, eu viajaria\". Exemplos: \"Se ela soubesse, ela diria.\", \"Se nós pudéssemos, iríamos.\""
+  "x": "Forma-se a partir da forma \"eles\" do perfeito: tire -ram e acrescente -sse: \"tiveram\" dá \"tivesse\". Vem depois de \"se\" nas hipóteses e combina com o condicional: \"Se eu tivesse tempo, eu viajaria\". Exemplos: \"Se ela soubesse, ela diria.\", \"Se nós pudéssemos, iríamos.\""
  },
  "present-perfect": {
   "t": "Pretérito perfeito composto: tenho feito",
@@ -433,7 +433,7 @@
  },
  "the-more": {
   "t": "Quanto mais ... mais",
-  "x": "\"quanto mais ... mais\" indica proporção crescente: \"Quanto mais eu estudo, mais eu aprendo\". \"Quanto menos\" é o oposto. Não se acrescenta artigo. Exemplos: \"Quanto mais cedo, melhor.\", \"Quanto menos tempo, mais pressa.\""
+  "x": "\"quanto mais ... mais\" indica proporção crescente: \"Quanto mais eu estudo, mais eu aprendo\". \"Quanto menos\" é o oposto. Não se acrescenta \"o\" como no inglês \"the\". Exemplos: \"Quanto mais cedo, melhor.\", \"Quanto menos tempo, mais pressa.\""
  },
  "superlative-absolute": {
   "t": "Superlativo absoluto: -íssimo",
@@ -449,7 +449,7 @@
  },
  "opinion-acho-que": {
   "t": "Opinião: acho que",
-  "x": "\"acho que\" + indicativo expressa opinião: \"Eu acho que ele tem razão\". \"Na minha opinião\" é outra forma. \"Concordar\" pede \"com\": \"Concordo com você\". Com a negativa \"não acho que\", use o subjuntivo. Exemplos: \"Na minha opinião, o filme é bom.\", \"Concordo com você.\""
+  "x": "\"acho que\" + indicativo expressa opinião: \"Eu acho que ele tem razão\". \"Na minha opinião\" é outra forma. \"Concordar com\" pede a preposição \"com\": \"Concordo com você\". Com a negativa \"não acho que\", use o subjuntivo. Exemplos: \"Na minha opinião, o filme é bom.\", \"Concordo com você.\""
  },
  "apologies": {
   "t": "Desculpas e cortesia",
@@ -469,7 +469,7 @@
  },
  "expressions-time": {
   "t": "Faz tempo, há muito, já faz",
-  "x": "\"faz\" ou \"há\" + tempo + \"que\" indica duração: \"Faz dois anos que eu moro aqui\". \"Já faz uma hora que espero\" dá ênfase. \"Há pouco tempo\" significa 'faz pouco tempo'. Na fala, \"faz\" é mais comum. Exemplos: \"Ela saiu há pouco tempo.\", \"Já faz uma hora que espero.\""
+  "x": "\"faz\" ou \"há\" + tempo + \"que\" indica duração: \"Faz dois anos que eu moro aqui\". \"Já faz uma hora que espero\" dá ênfase. \"Há pouco tempo\" significa 'faz pouco tempo'. Na fala, \"Faz\" é mais comum. Exemplos: \"Ela saiu há pouco tempo.\", \"Já faz uma hora que espero.\""
  },
  "obligation-it-is-necessary": {
   "t": "É preciso que / é necessário",
@@ -517,7 +517,7 @@
  },
  "relative-prepositions": {
   "t": "Preposições + relativo",
-  "x": "A preposição vem antes do relativo: \"de quem\", \"com quem\", \"em que\", \"por onde\", \"sobre o qual\". Para pessoas, \"que\" sozinho não basta depois de preposição. Exemplos: \"A pessoa de quem falei chegou.\", \"Esta é a rua por onde passamos.\""
+  "x": "A preposição vem antes do relativo: \"de quem\", \"com quem\", \"em que\", \"por onde\", \"sobre o qual\". Para pessoas, \"Que\" sozinho não basta depois de preposição. Exemplos: \"A pessoa de quem falei chegou.\", \"Esta é a rua por onde passamos.\""
  },
  "clitics-formal": {
   "t": "Clíticos formais: ênclise e mesóclise",
@@ -533,7 +533,7 @@
  },
  "crase": {
   "t": "Crase: à, às",
-  "x": "\"à\" é a contração da preposição \"a\" com o artigo \"a\". Use-a diante de substantivos femininos quando o verbo ou a expressão pede \"a\": \"Vou à escola\". Antes de horas: \"às oito\". Não se usa diante de substantivos masculinos nem de verbos. Teste: troque por um substantivo masculino e veja se aparece \"ao\". Exemplos: \"Ela chegou às oito horas.\", \"Refiro-me àquela reunião.\""
+  "x": "\"à\" é a contração da preposição \"a\" com o artigo \"a\". Use-a diante de substantivos femininos quando \"ir a\" ou expressão semelhante pede \"a\": \"Vou à escola\". Antes de horas: \"às oito\". Não se usa diante de substantivos masculinos nem de verbos. Teste: troque por um substantivo masculino e veja se aparece \"ao\". Exemplos: \"Ela chegou às oito horas.\", \"Refiro-me àquela reunião.\""
  },
  "verb-agreement": {
   "t": "Concordância verbal",
