@@ -1,0 +1,752 @@
+{
+ "unscientific": {
+  "mis": [
+   {
+    "w": "The experiment was unscientifically.",
+    "r": "The experiment was unscientific.",
+    "why": "After the verb be you need an adjective, not the adverb unscientifically."
+   },
+   {
+    "w": "She made an unscientific claims about diet.",
+    "r": "She made unscientific claims about diet.",
+    "why": "The article an goes with a singular noun, but claims is plural, so no article is needed."
+   }
+  ],
+  "u": "Unscientific is a fairly strong criticism. It says a claim, test or habit of thought ignores evidence, controls or sound reasoning, so it is stronger than careless and often implies the result cannot be trusted. It usually modifies things such as methods, claims or approaches rather than people. A nearby word, nonscientific, simply means outside science, with no criticism at all."
+ },
+ "unusual": {
+  "mis": [
+   {
+    "w": "It's unusual of him be late.",
+    "r": "It's unusual for him to be late.",
+    "why": "The pattern is unusual for + person + to-infinitive, not of him be."
+   },
+   {
+    "w": "She has a unusual name.",
+    "r": "She has an unusual name.",
+    "why": "Unusual starts with a vowel sound, so the article must be an."
+   }
+  ],
+  "u": "Unusual means something stands out because it is not the normal pattern, and it can be neutral, good or bad. It is gentler than strange or odd, which suggest something slightly uncomfortable, and more general than rare, which is about how seldom something happens. The double negative not unusual is a polite way to say fairly common, often used in careful or formal speech."
+ },
+ "upstairs": {
+  "mis": [
+   {
+    "w": "He went to upstairs to sleep.",
+    "r": "He went upstairs to sleep.",
+    "why": "Upstairs is an adverb of direction, so it needs no preposition such as to."
+   },
+   {
+    "w": "Please go up upstairs.",
+    "r": "Please go upstairs.",
+    "why": "Upstairs already contains the idea of up, so adding up repeats the meaning."
+   }
+  ],
+  "u": "Upstairs tells where something is or where you are heading, on a higher floor of the same building. As an adverb it follows verbs directly (walk upstairs), with no to or in. It also works as an adjective before a noun (the upstairs bathroom) and as a noun (the upstairs is cold). Its opposite is downstairs, and it is more casual than on the upper floor."
+ },
+ "urinalysis": {
+  "mis": [
+   {
+    "w": "Two urinalysises were done.",
+    "r": "Two urinalyses were done.",
+    "why": "Nouns ending in -sis form the plural with -ses, so the plural is urinalyses."
+   },
+   {
+    "w": "The doctor ordered an urinalysis.",
+    "r": "The doctor ordered a urinalysis.",
+    "why": "Urinalysis begins with a y sound, so the article is a, not an."
+   }
+  ],
+  "u": "Urinalysis is the clinical word for laboratory testing of a urine sample, covering colour, chemical content and microscopic checks. It belongs to medical writing and conversation with clinicians, while most patients simply say a urine test. It is a countable noun with an irregular plural, urinalyses, and it is often ordered as a routine screen for infection, diabetes or kidney problems."
+ },
+ "user": {
+  "mis": [
+   {
+    "w": "He is a user for this app.",
+    "r": "He is a user of this app.",
+    "why": "Use the preposition of after user to say what is being used."
+   },
+   {
+    "w": "Each users must log in.",
+    "r": "Each user must log in.",
+    "why": "Each is followed by a singular noun, so use user, not users."
+   }
+  ],
+  "u": "A user is anyone who uses a product or service, typically software, a website or a utility. It is broader than customer, because a user may not have paid anything, and the person who buys is not always the person who uses it. In tech writing it appears in compounds such as user guide, user name and end user, so check the context for which meaning applies."
+ },
+ "vacation": {
+  "mis": [
+   {
+    "w": "I will go to vacation next week.",
+    "r": "I will go on vacation next week.",
+    "why": "The fixed phrase is go on vacation, with the preposition on."
+   },
+   {
+    "w": "I want to make a vacation in Da Nang.",
+    "r": "I want to take a vacation in Da Nang.",
+    "why": "The usual collocation is take a vacation, not make a vacation."
+   }
+  ],
+  "u": "Vacation is the American word for a period of rest or travel away from work or school, where British English prefers holiday. It is commonly countable (two vacations a year) but uncountable in phrases like on vacation or vacation time. In American use it often refers to paid days off from a job, which is why people ask how many vacation days they get."
+ },
+ "valiant": {
+  "mis": [
+   {
+    "w": "He showed great valiant in battle.",
+    "r": "He showed great valor in battle.",
+    "why": "Valiant is an adjective; the noun for this quality is valor."
+   },
+   {
+    "w": "The team lost despite valiantly effort.",
+    "r": "The team lost despite valiant effort.",
+    "why": "Before a noun you need the adjective valiant, not the adverb valiantly."
+   }
+  ],
+  "u": "Valiant praises courage shown in a hard or even hopeless situation, with a slightly literary, old-fashioned tone. A valiant effort often means someone tried hard but did not succeed, so it can be a kind consolation after a defeat. Compared with brave, it stresses determination and noble struggle, and it fits stories, sports reports and speeches more than casual chat."
+ },
+ "variety": {
+  "mis": [
+   {
+    "w": "The shop sells many varietys of tea.",
+    "r": "The shop sells many varieties of tea.",
+    "why": "When a noun ends in consonant + y, change y to ies for the plural."
+   },
+   {
+    "w": "The market has a variety from fruit.",
+    "r": "The market has a variety of fruit.",
+    "why": "Use of after a variety to name the things that differ."
+   }
+  ],
+  "u": "Variety has two main uses. Uncountable, it means the quality of being varied (life needs variety). Countable, a variety of things means several different kinds, and it is followed by a plural or uncountable noun. Another countable use means a type within a species, such as a variety of apple. Range stresses how wide the spread is, while variety stresses how different the items are."
+ },
+ "vegetarianism": {
+  "mis": [
+   {
+    "w": "He is a vegetarianism.",
+    "r": "He is a vegetarian.",
+    "why": "Vegetarianism names the practice; the person who follows it is a vegetarian."
+   },
+   {
+    "w": "Vegetarianism are growing in my country.",
+    "r": "Vegetarianism is growing in my country.",
+    "why": "Vegetarianism is an uncountable noun, so it takes a singular verb."
+   }
+  ],
+  "u": "Vegetarianism refers to the practice or belief of not eating meat or fish, whether for health, ethical or religious reasons. As an abstract noun it takes no article and a singular verb. Do not confuse it with vegetarian, which names the person or describes food. It is broader than veganism, because most vegetarians still eat eggs or dairy products."
+ },
+ "verbatim": {
+  "mis": [
+   {
+    "w": "He repeated her words in verbatim.",
+    "r": "He repeated her words verbatim.",
+    "why": "Verbatim is an adverb here, so it takes no preposition."
+   },
+   {
+    "w": "She told the story verbatimly.",
+    "r": "She told the story verbatim.",
+    "why": "Verbatim already works as an adverb and has no -ly form."
+   }
+  ],
+  "u": "Verbatim means in exactly the same words as the original, with nothing changed or summarized. It suits quotations, transcripts, minutes and legal records, and it is more precise than literally, which can also mean actually. It follows the verb or object (quote her verbatim). It can also be an adjective (a verbatim report), but in this sense it describes how something is repeated."
+ },
+ "visually": {
+  "mis": [
+   {
+    "w": "The design looks visual attractive.",
+    "r": "The design looks visually attractive.",
+    "why": "An adverb, visually, is needed to modify the adjective attractive."
+   },
+   {
+    "w": "The poster is very visually.",
+    "r": "The poster is very visual.",
+    "why": "After be and very you need the adjective visual, not the adverb."
+   }
+  ],
+  "u": "Visually is an adverb meaning in a way that relates to sight or appearance. It usually modifies an adjective (visually striking, visually impaired) or a verb such as check or represent. It puts the focus on what the eye perceives, as opposed to sound or meaning. Visually impaired is the common polite term for people with limited vision."
+ },
+ "waiter": {
+  "mis": [
+   {
+    "w": "I asked to the waiter for water.",
+    "r": "I asked the waiter for water.",
+    "why": "Ask takes a direct object without to; use for to name what you want."
+   },
+   {
+    "w": "I called the waitor.",
+    "r": "I called the waiter.",
+    "why": "The word is spelled waiter, with -er at the end."
+   }
+  ],
+  "u": "A waiter serves food and drinks to customers at tables in a restaurant. Traditionally it refers to a man, with waitress for a woman, but many people now prefer the neutral word server, especially in American English. You can call a waiter by saying excuse me, rather than shouting. The verb wait on someone means to serve them at a table."
+ },
+ "waitress": {
+  "mis": [
+   {
+    "w": "She works like a waitress.",
+    "r": "She works as a waitress.",
+    "why": "Use as, not like, to state someone's job or role."
+   },
+   {
+    "w": "The waitress are very friendly.",
+    "r": "The waitress is very friendly.",
+    "why": "A singular subject takes a singular verb, so use is."
+   }
+  ],
+  "u": "A waitress is a woman who serves customers food and drinks at a restaurant or café. The word is clearly gendered, and in current English many restaurants use server for everyone, so waitress can sound dated in business writing. It is still common in everyday speech and in stories. The male equivalent is waiter; the plural is waitresses."
+ },
+ "war": {
+  "mis": [
+   {
+    "w": "Two countries went to the war.",
+    "r": "Two countries went to war.",
+    "why": "In the set phrase go to war there is no article."
+   },
+   {
+    "w": "He died in the war II.",
+    "r": "He died in World War II.",
+    "why": "This is a proper name, so write World War II without the."
+   }
+  ],
+  "u": "War is armed conflict between countries or groups, and it is both countable (the wars of the last century) and uncountable (war is costly). Fixed phrases drop the article: at war, go to war, make war. It is also used figuratively, as in a war on poverty. Conflict is broader and may be small, whereas war suggests large-scale, organized fighting."
+ },
+ "warrior": {
+  "mis": [
+   {
+    "w": "The ancient wariors were strong.",
+    "r": "The ancient warriors were strong.",
+    "why": "Warrior has a double r, in the plural too."
+   },
+   {
+    "w": "My mother is a warrior; she worries about everything.",
+    "r": "My mother is a worrier; she worries about everything.",
+    "why": "Warrior (fighter) is often confused with worrier (someone who worries)."
+   }
+  ],
+  "u": "A warrior is a person who fights in battle, especially in older times or in a tribal or heroic setting, so it feels more dramatic than soldier. It also appears as a figurative praise word for someone who struggles bravely, such as a weekend warrior or a cancer warrior. Say it with the stress on the first syllable, and keep it apart from worrier."
+ },
+ "waterfall": {
+  "mis": [
+   {
+    "w": "We saw a water fall in Sapa.",
+    "r": "We saw a waterfall in Sapa.",
+    "why": "Waterfall is written as one word."
+   },
+   {
+    "w": "There is a waterfalls near the village.",
+    "r": "There is a waterfall near the village.",
+    "why": "After a, the noun must be singular, so use waterfall."
+   }
+  ],
+  "u": "A waterfall is a place where a stream drops from a height. It is a countable noun, written as one word, and you visit or hike to one. Falls is a common shorter name in place names (Niagara Falls) and takes a plural verb form. A cascade is a series of small falls, and a cataract is a large, powerful one, both more literary."
+ },
+ "werewolf": {
+  "mis": [
+   {
+    "w": "The village was afraid of werewolfs.",
+    "r": "The village was afraid of werewolves.",
+    "why": "Nouns ending in -f often change to -ves, so the plural is werewolves."
+   },
+   {
+    "w": "He turned into werewolf at night.",
+    "r": "He turned into a werewolf at night.",
+    "why": "A singular countable noun needs the article a."
+   }
+  ],
+  "u": "A werewolf is a figure from folklore and horror stories, a human who turns into a wolf, traditionally under a full moon. It is a countable noun with the irregular plural werewolves. The term is used in fiction, games and jokes, and rarely in serious contexts. Lycanthrope is the learned synonym, used in older or scholarly writing."
+ },
+ "whole": {
+  "mis": [
+   {
+    "w": "I ate whole the cake.",
+    "r": "I ate the whole cake.",
+    "why": "Whole comes after the article and before the noun."
+   },
+   {
+    "w": "The whole students came.",
+    "r": "All the students came.",
+    "why": "Whole is used with singular nouns; with plural nouns use all."
+   }
+  ],
+  "u": "Whole means complete, with nothing missing. The usual pattern is the or a possessive, then whole, then a singular noun: the whole story, my whole life. With plural or uncountable nouns, use all instead. A whole new idea uses whole for emphasis. Entire is very close but slightly more formal, and whole also appears in whole number and whole grain."
+ },
+ "widen": {
+  "mis": [
+   {
+    "w": "Last year the gap widen.",
+    "r": "Last year the gap widened.",
+    "why": "Use the past tense widened for a finished past event."
+   },
+   {
+    "w": "Travel will widen your horizon.",
+    "r": "Travel will widen your horizons.",
+    "why": "The idiom is widen your horizons, with a plural noun."
+   }
+  ],
+  "u": "Widen means to become wider or to make something wider, so it works both with an object (widen the road) and without one (the gap is widening). It is mostly physical or measurable, such as roads, gaps, eyes and smiles. Broaden suits abstract things like knowledge and appeal. The idiom widen your horizons means gaining new experience."
+ },
+ "winner": {
+  "mis": [
+   {
+    "w": "He is the winner from the contest.",
+    "r": "He is the winner of the contest.",
+    "why": "Use of after winner to name what was won."
+   },
+   {
+    "w": "She is a winer of the prize.",
+    "r": "She is a winner of the prize.",
+    "why": "Winner is spelled with a double n."
+   }
+  ],
+  "u": "A winner is the person, team or animal that comes first or does best in a contest, but it can also describe something very successful, as in this idea is a winner. It is a countable noun and is usually followed by of the contest, race or prize. Champion implies a title held over time, while winner can refer to a single event."
+ },
+ "wither": {
+  "mis": [
+   {
+    "w": "The leaves withering yesterday.",
+    "r": "The leaves withered yesterday.",
+    "why": "A finished past event needs the simple past, withered."
+   },
+   {
+    "w": "The plant is wither in the sun.",
+    "r": "The plant is withering in the sun.",
+    "why": "After is you need an -ing form or a participle, not the base verb."
+   }
+  ],
+  "u": "Wither means to dry up, shrink and lose freshness, usually of plants that lack water or are old. It can also be used for hopes, power or industries that slowly fade (the economy withered). Wilt is milder and the plant may recover, while wither suggests a more permanent decline. Wither away emphasizes a slow ending."
+ },
+ "woodworker": {
+  "mis": [
+   {
+    "w": "She studies woodworker at school.",
+    "r": "She studies woodworking at school.",
+    "why": "The craft is called woodworking; woodworker is the person."
+   },
+   {
+    "w": "My uncle is a woodworker and he make chairs.",
+    "r": "My uncle is a woodworker and he makes chairs.",
+    "why": "A third-person singular verb in the present needs -s."
+   }
+  ],
+  "u": "A woodworker makes things from wood, from furniture to small crafts, by hand or with machines. It is a wider word than carpenter, which usually means someone who builds structures like frames and floors. It often appears with skilled or expert, and the craft itself is called woodworking. It is a countable noun written as one word."
+ },
+ "worry": {
+  "mis": [
+   {
+    "w": "Don't worry for me.",
+    "r": "Don't worry about me.",
+    "why": "Worry takes about to introduce the thing you are concerned with."
+   },
+   {
+    "w": "I am worry about the exam.",
+    "r": "I am worried about the exam.",
+    "why": "After be, use the adjective worried, not the verb worry."
+   }
+  ],
+  "u": "Worry is a verb meaning to feel anxious about something that might happen or has happened. The usual pattern is worry about; you can also worry that something is wrong. To describe your state use worried, and to describe a cause use worrying. Don't worry is a common comfort phrase."
+ },
+ "wrath": {
+  "mis": [
+   {
+    "w": "He was wrath when he saw the damage.",
+    "r": "He was wrathful when he saw the damage.",
+    "why": "Wrath is a noun; the adjective is wrathful (or angry)."
+   },
+   {
+    "w": "They fear the wraths of the king.",
+    "r": "They fear the wrath of the king.",
+    "why": "Wrath is uncountable here, so it has no plural."
+   }
+  ],
+  "u": "Wrath is intense, often righteous anger, especially from someone with power: a king, a god, a boss. It is formal and literary, so ordinary speakers say anger or fury. It is usually uncountable and followed by of (the wrath of the crowd), and it often appears in the phrase incur someone's wrath, meaning to make them angry."
+ },
+ "zoology": {
+  "mis": [
+   {
+    "w": "She studies zoologies.",
+    "r": "She studies zoology.",
+    "why": "Zoology is an uncountable subject name, so it has no plural."
+   },
+   {
+    "w": "He is a zoology.",
+    "r": "He is a zoologist.",
+    "why": "The subject is zoology; the person who studies it is a zoologist."
+   }
+  ],
+  "u": "Zoology is the scientific study of animals: their structure, behaviour, development and classification. As an academic subject name it is uncountable and takes a singular verb. The person is a zoologist, and the adjective is zoological. It is narrower than biology, which also covers plants and microbes, and it is pronounced with zoh-, not zoo-, at the start in careful speech."
+ },
+ "affiliate": {
+  "mis": [
+   {
+    "w": "The club affiliates with the league last year.",
+    "r": "The club affiliated with the league last year.",
+    "why": "A past time marker needs the past tense affiliated."
+   },
+   {
+    "w": "She is affiliate with the university.",
+    "r": "She is affiliated with the university.",
+    "why": "After be, use the participle affiliated, not the base verb."
+   }
+  ],
+  "u": "As a verb, affiliate means to join or connect a smaller body, such as a clinic, club or company, to a larger organization. It is usually passive (be affiliated with) or used with a reflexive sense (affiliate with a group). The result is a formal tie, but not necessarily full ownership. It is more formal than join, and the noun affiliate names the connected body."
+ },
+ "amortization": {
+  "mis": [
+   {
+    "w": "We record amortization on our delivery trucks.",
+    "r": "We record depreciation on our delivery trucks.",
+    "why": "Physical assets such as trucks are depreciated; amortization applies to loans and intangibles."
+   },
+   {
+    "w": "The bank approved the amortization the loan.",
+    "r": "The bank approved the amortization of the loan.",
+    "why": "Use of to link the noun amortization to what is being amortized."
+   }
+  ],
+  "u": "Amortization is the process of reducing a debt in regular instalments or of spreading the cost of an intangible asset, such as a patent, over its useful life. In a loan it splits each payment into interest and principal. It is easily confused with depreciation, which is for physical assets. An amortization schedule is the table showing each payment."
+ },
+ "amortize": {
+  "mis": [
+   {
+    "w": "We amortize the loan to 20 years.",
+    "r": "We amortize the loan over 20 years.",
+    "why": "The usual preposition for the repayment period is over."
+   },
+   {
+    "w": "The loan was amortize over five years.",
+    "r": "The loan was amortized over five years.",
+    "why": "The passive needs the participle amortized after was."
+   }
+  ],
+  "u": "Amortize means to pay off a debt in regular parts or to spread a cost over a period of time. The period is introduced with over (amortize it over five years), and the thing amortized is a loan, goodwill or another intangible cost. It is a technical finance and accounting verb, so use pay off in everyday contexts. It is often passive: the loan is fully amortized."
+ },
+ "analytical": {
+  "mis": [
+   {
+    "w": "She has strong analysis skills.",
+    "r": "She has strong analytical skills.",
+    "why": "Use the adjective analytical before skills, not the noun analysis."
+   },
+   {
+    "w": "He is very analytically.",
+    "r": "He is very analytical.",
+    "why": "After be and very, use the adjective analytical, not the adverb."
+   }
+  ],
+  "u": "Analytical describes a person or approach that breaks a problem into parts and examines them logically. It is a positive trait in job ads (strong analytical skills). It differs from logical, which stresses correct reasoning, and from critical, which stresses judging quality. Analytic is a near synonym but more technical, used in philosophy and science."
+ },
+ "annuity": {
+  "mis": [
+   {
+    "w": "She receives an annual of $12,000.",
+    "r": "She receives an annuity of $12,000.",
+    "why": "Annual is an adjective meaning yearly; the payment itself is an annuity."
+   },
+   {
+    "w": "He bought a annuity.",
+    "r": "He bought an annuity.",
+    "why": "Annuity begins with a vowel sound, so use an."
+   }
+  ],
+  "u": "An annuity is a fixed sum paid at regular intervals, usually yearly, often for the rest of a person's life. People buy one from an insurer, paying a lump sum in return for steady income in retirement. It is a finance term, more specific than pension, which can come from an employer or the state. It is countable, so you can have several annuities."
+ },
+ "arbiter": {
+  "mis": [
+   {
+    "w": "He is the arbiter for taste.",
+    "r": "He is the arbiter of taste.",
+    "why": "The fixed phrase is arbiter of, not arbiter for."
+   },
+   {
+    "w": "They asked the arbitor to decide.",
+    "r": "They asked the arbiter to decide.",
+    "why": "The correct spelling is arbiter; arbitrator is a different, longer word."
+   }
+  ],
+  "u": "An arbiter is a person who has the power to judge a dispute or decide what is acceptable. In the fixed phrase arbiter of taste, the person sets standards for others. Its tone is formal and often implies authority rather than a formal role. An arbitrator is a trained professional in legal disputes, while an arbiter may be anyone people trust."
+ },
+ "autonomous": {
+  "mis": [
+   {
+    "w": "The region wants more autonomous.",
+    "r": "The region wants more autonomy.",
+    "why": "Autonomous is an adjective; the noun is autonomy."
+   },
+   {
+    "w": "Students should be autonomy in learning.",
+    "r": "Students should be autonomous in learning.",
+    "why": "After be you need the adjective autonomous, not the noun."
+   }
+  ],
+  "u": "Autonomous means able to govern itself or act without outside control. It describes regions, institutions and people, and today most often machines, as in autonomous vehicles that drive with little human input. It is more formal than independent and focuses on self-rule. The noun is autonomy, and the adverb is autonomously."
+ },
+ "averse": {
+  "mis": [
+   {
+    "w": "I am not adverse to trying.",
+    "r": "I am not averse to trying.",
+    "why": "Adverse means harmful; averse means opposed to something."
+   },
+   {
+    "w": "She is averse of risk.",
+    "r": "She is averse to risk.",
+    "why": "Averse takes the preposition to."
+   }
+  ],
+  "u": "Averse means having a strong dislike or opposition to something, and it almost always appears with to: averse to risk, averse to change. It describes a person's attitude, not a thing. In the negative, not averse to means quite willing, a polite understatement. Do not confuse it with adverse, which means harmful and describes effects such as adverse weather."
+ },
+ "beta": {
+  "mis": [
+   {
+    "w": "The beta of this stock are 1.2.",
+    "r": "The beta of this stock is 1.2.",
+    "why": "The subject is the singular beta, so the verb is is."
+   },
+   {
+    "w": "The app is still on the beta.",
+    "r": "The app is still in beta.",
+    "why": "The set phrase is in beta, without an article."
+   }
+  ],
+  "u": "In finance, beta is a number showing how strongly a share price moves compared with the whole market. A beta above 1 means more volatile than the market, and below 1 means calmer. Investors use it to gauge risk. The same word also names the test stage of software, as in beta version, so the context tells you which meaning is meant."
+ },
+ "bidder": {
+  "mis": [
+   {
+    "w": "The item was sold to the most high bidder.",
+    "r": "The item was sold to the highest bidder.",
+    "why": "The standard phrase is the highest bidder, with a superlative."
+   },
+   {
+    "w": "The bider won the painting.",
+    "r": "The bidder won the painting.",
+    "why": "Bidder is spelled with a double d."
+   }
+  ],
+  "u": "A bidder is someone who offers a price in an auction or competes for a contract. It typically appears with a descriptor: the highest bidder, a successful bidder, rival bidders. In business, a bidder may be a company making an offer to take over another. The related verb is bid, and the noun for the offer is also bid."
+ },
+ "boast": {
+  "mis": [
+   {
+    "w": "She likes boast about her grades.",
+    "r": "She likes boasting about her grades.",
+    "why": "After like use an -ing form or to-infinitive; boast is the base noun or verb form."
+   },
+   {
+    "w": "He made an empty boasts.",
+    "r": "He made an empty boast.",
+    "why": "After an, the noun has to be singular."
+   }
+  ],
+  "u": "As a noun, boast has two senses. One is a statement in which someone brags about their achievements or possessions, often called an empty boast when it is untrue. The other, more formal, is something a person or place is proud to have: the town's boast is its medieval castle. It differs from pride in that it often sounds like showing off."
+ },
+ "borrower": {
+  "mis": [
+   {
+    "w": "The bank is the borrower who gives the loan.",
+    "r": "The bank is the lender who gives the loan.",
+    "why": "The person or bank that gives the money is the lender; the one who receives it is the borrower."
+   },
+   {
+    "w": "He is a regular borrow.",
+    "r": "He is a regular borrower.",
+    "why": "The person who borrows is a borrower, with -er."
+   }
+  ],
+  "u": "A borrower is a person or organization that receives money, usually a loan, and agrees to pay it back, normally with interest. It is the opposite of a lender. In banking you will see borrower paired with credit, risk or repayment. It also applies to library users who borrow books. A debtor is a wider, more legal term for anyone who owes something."
+ },
+ "boycott": {
+  "mis": [
+   {
+    "w": "They boycotted to buy the product.",
+    "r": "They boycotted the product.",
+    "why": "Boycott is followed directly by the thing refused, not by to + verb."
+   },
+   {
+    "w": "We should boycott against the company.",
+    "r": "We should boycott the company.",
+    "why": "Boycott is transitive, so it takes no preposition."
+   }
+  ],
+  "u": "Boycott means to refuse to buy, use or take part in something as a protest. It takes a direct object: boycott a brand, an election or a meeting. The act is collective and public, unlike simply avoiding something. It comes from the name of a land agent, Captain Boycott, who was shunned in Ireland. The same word is also the noun for the protest."
+ },
+ "builder": {
+  "mis": [
+   {
+    "w": "He works as builder.",
+    "r": "He works as a builder.",
+    "why": "A singular job title needs the article a."
+   },
+   {
+    "w": "The builder in the city has fifty floors.",
+    "r": "The building in the city has fifty floors.",
+    "why": "A builder is a person; the structure itself is a building."
+   }
+  ],
+  "u": "A builder is someone who constructs houses or other buildings, or a company that does so. In British English it often means the small local tradesperson you hire for repairs and extensions, while contractor suggests a bigger business. It can also appear in compounds with other nouns (shipbuilder, team builder) meaning someone who creates that thing."
+ },
+ "bureaucrat": {
+  "mis": [
+   {
+    "w": "The bureaucrat of this office is slow.",
+    "r": "The bureaucracy of this office is slow.",
+    "why": "Bureaucrat is a person; the system of rules is the bureaucracy."
+   },
+   {
+    "w": "My uncle is a burocrat.",
+    "r": "My uncle is a bureaucrat.",
+    "why": "Bureaucrat is often misspelled; remember the eau in the middle."
+   }
+  ],
+  "u": "A bureaucrat is an official who works in a government department or large administration. The word is often critical, suggesting someone who follows rules too strictly and cares more about procedure than people. Civil servant is neutral and official. The related noun bureaucracy names the system itself, and the adjective is bureaucratic."
+ },
+ "bureaucratic": {
+  "mis": [
+   {
+    "w": "The process is very bureaucracy.",
+    "r": "The process is very bureaucratic.",
+    "why": "After very, use the adjective bureaucratic, not the noun bureaucracy."
+   },
+   {
+    "w": "The forms were bureaucraticly complicated.",
+    "r": "The forms were bureaucratically complicated.",
+    "why": "The adverb is formed with -ically, so it is bureaucratically."
+   }
+  ],
+  "u": "Bureaucratic describes systems or organizations with many complicated rules, forms and levels of approval. It is normally a complaint: bureaucratic delays, bureaucratic red tape. Administrative is neutral and just refers to managing an organization. You can call a process bureaucratic, or a person, though the latter is more cutting. The noun is bureaucracy."
+ },
+ "capitalization": {
+  "mis": [
+   {
+    "w": "The firm's market capitalization is 2 billions dollars.",
+    "r": "The firm's market capitalization is 2 billion dollars.",
+    "why": "Billion stays singular after a number when used as a number word."
+   },
+   {
+    "w": "The capitalization of the company are very high.",
+    "r": "The capitalization of the company is very high.",
+    "why": "The subject is the singular capitalization, so use is."
+   }
+  ],
+  "u": "In finance, capitalization is the total value of a company's shares, found by multiplying share price by the number of shares. Market capitalization (or market cap) is the usual term, used to sort companies into small, mid and large caps. It can also mean the use of capital letters, or the conversion of costs to assets, so look at the context."
+ },
+ "capitalize": {
+  "mis": [
+   {
+    "w": "We should capitalize of this chance.",
+    "r": "We should capitalize on this chance.",
+    "why": "The verb takes on when it means to take advantage of something."
+   },
+   {
+    "w": "Capitalize in the first letter.",
+    "r": "Capitalize the first letter.",
+    "why": "Capitalize in the writing sense takes a direct object, no preposition."
+   }
+  ],
+  "u": "Capitalize has two common meanings. With on, it means to use a situation to your advantage (capitalize on the trend), and it implies speed or timing. As a writing term, it means to put a letter in capitals. In finance it also means to record a cost as an asset. Exploit can sound negative, while capitalize on is neutral."
+ },
+ "chancellor": {
+  "mis": [
+   {
+    "w": "She was elected the chancellor Germany.",
+    "r": "She was elected chancellor of Germany.",
+    "why": "Use of to link the title with the country."
+   },
+   {
+    "w": "The chancelor gave a speech.",
+    "r": "The chancellor gave a speech.",
+    "why": "Chancellor has two l's near the end."
+   }
+  ],
+  "u": "A chancellor is a senior official whose role depends on the country: in Germany and Austria, the head of government; in the United Kingdom, the finance minister (Chancellor of the Exchequer); in many universities, the ceremonial or executive head. Capitalize it when it comes before a name or as an official title (Chancellor Merz), but not as a general noun."
+ },
+ "communism": {
+  "mis": [
+   {
+    "w": "He lived in the communism.",
+    "r": "He lived under communism.",
+    "why": "Use under with a political system and no article."
+   },
+   {
+    "w": "He is a communism.",
+    "r": "He is a communist.",
+    "why": "The person who follows communism is a communist."
+   }
+  ],
+  "u": "Communism is a political and economic system in which property and the means of production are owned by the community or state, and class differences are meant to disappear. It is an uncountable noun, normally without an article, and with a capital letter only at the start of a sentence. The follower is a communist, and the Communist Party is capitalized as a name."
+ },
+ "competitiveness": {
+  "mis": [
+   {
+    "w": "Lower costs increase our competition.",
+    "r": "Lower costs increase our competitiveness.",
+    "why": "Competition means a contest; the ability to compete is competitiveness."
+   },
+   {
+    "w": "Our products have high competitiveness on the market.",
+    "r": "Our products have high competitiveness in the market.",
+    "why": "Use in the market for general presence in a market."
+   }
+  ],
+  "u": "Competitiveness is the ability of a company, product or country to compete successfully against others, often in price, quality or productivity. It is an uncountable noun and usually follows verbs like improve, boost or lose. Do not use competition for this meaning, as that word describes the contest itself. In personal use it can also mean a strong wish to win."
+ },
+ "conglomerate": {
+  "mis": [
+   {
+    "w": "The conglomerate own many hotels.",
+    "r": "The conglomerate owns many hotels.",
+    "why": "A singular subject takes a verb with -s in the present."
+   },
+   {
+    "w": "The company is a big conglomeration.",
+    "r": "The company is a big conglomerate.",
+    "why": "Conglomeration means a mass of things; a business group is a conglomerate."
+   }
+  ],
+  "u": "A conglomerate is a large corporation made up of many separate businesses, often in unrelated fields, such as a firm owning a bank, a shipyard and a television channel. It is a noun in business writing, and also a verb and adjective in science, meaning to gather into a mass. Group is the neutral everyday word; conglomerate stresses the diversity."
+ },
+ "constituent": {
+  "mis": [
+   {
+    "w": "The constituents parts of water are hydrogen and oxygen.",
+    "r": "The constituent parts of water are hydrogen and oxygen.",
+    "why": "As an adjective constituent is not pluralized; the noun parts carries the plural."
+   },
+   {
+    "w": "The constitution parts of the system were tested.",
+    "r": "The constituent parts of the system were tested.",
+    "why": "Constitution means a set of laws; constituent means forming part of a whole."
+   }
+  ],
+  "u": "As an adjective, constituent means forming part of a larger whole: constituent parts, constituent countries of the United Kingdom. It is formal and used in science, law and politics. As a noun, a constituent is a part or an elector in a district, so context matters. It is not interchangeable with constitution, which means a set of rules or a person's physical make-up."
+ },
+ "corn": {
+  "mis": [
+   {
+    "w": "I ate a ear of corn.",
+    "r": "I ate an ear of corn.",
+    "why": "Ear begins with a vowel sound, so the article is an."
+   },
+   {
+    "w": "He cooked three corns.",
+    "r": "He cooked three ears of corn.",
+    "why": "Corn is uncountable, so count it with units such as ears."
+   }
+  ],
+  "u": "Corn is the tall cereal plant grown for its yellow kernels, and the kernels themselves. In American English it means maize, while in Britain corn can refer to wheat or grain in general, so many British speakers say sweetcorn for the vegetable. It is uncountable: count it with units like an ear of corn, and use it with a singular verb."
+ },
+ "cotton": {
+  "mis": [
+   {
+    "w": "The shirt is make of cotton.",
+    "r": "The shirt is made of cotton.",
+    "why": "The passive description needs the participle made."
+   },
+   {
+    "w": "These cottons are soft.",
+    "r": "This cotton is soft.",
+    "why": "Cotton is uncountable in this sense, so use this and is."
+   }
+  ],
+  "u": "Cotton is a soft white fibre from the cotton plant, used to make cloth and thread, and also the plant itself. As a material it is uncountable (made of cotton), but the plural cottons can refer to different cotton fabrics in industry. It is breathable and comfortable in hot weather, which explains why labels list percentages, such as 100 percent cotton."
+ }
+}

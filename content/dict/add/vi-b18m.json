@@ -1,0 +1,752 @@
+{
+ "unscientific": {
+  "mis": [
+   {
+    "w": "The experiment was unscientifically.",
+    "r": "The experiment was unscientific.",
+    "why": "Sau động từ be cần một tính từ, không phải trạng từ unscientifically."
+   },
+   {
+    "w": "She made an unscientific claims about diet.",
+    "r": "She made unscientific claims about diet.",
+    "why": "Mạo từ an đi với danh từ số ít, nhưng claims là số nhiều nên không cần mạo từ."
+   }
+  ],
+  "u": "Unscientific là một lời chê khá nặng. Nó cho thấy một nhận định, thí nghiệm hay lối nghĩ bỏ qua bằng chứng, đối chứng hoặc lập luận chặt chẽ, nên mạnh hơn careless và thường ngụ ý kết quả không đáng tin. Từ này hay bổ nghĩa cho methods, claims hoặc approaches hơn là cho người. Từ gần nghĩa nonscientific chỉ có nghĩa là nằm ngoài khoa học, không hàm ý chê bai."
+ },
+ "unusual": {
+  "mis": [
+   {
+    "w": "It's unusual of him be late.",
+    "r": "It's unusual for him to be late.",
+    "why": "Cấu trúc đúng là unusual for + người + to-infinitive, không phải of him be."
+   },
+   {
+    "w": "She has a unusual name.",
+    "r": "She has an unusual name.",
+    "why": "Unusual bắt đầu bằng âm nguyên âm nên mạo từ phải là an."
+   }
+  ],
+  "u": "Unusual nghĩa là điều gì đó nổi bật vì không theo khuôn mẫu bình thường, và có thể trung tính, tốt hay xấu. Nó nhẹ hơn strange hoặc odd, vốn gợi chút khó chịu, và chung hơn rare, vốn chỉ việc hiếm khi xảy ra. Dạng phủ định kép not unusual là cách nói lịch sự cho khá phổ biến, hay dùng khi nói cẩn trọng hoặc trang trọng."
+ },
+ "upstairs": {
+  "mis": [
+   {
+    "w": "He went to upstairs to sleep.",
+    "r": "He went upstairs to sleep.",
+    "why": "Upstairs là trạng từ chỉ hướng nên không cần giới từ như to."
+   },
+   {
+    "w": "Please go up upstairs.",
+    "r": "Please go upstairs.",
+    "why": "Upstairs đã chứa ý up nên thêm up là lặp nghĩa."
+   }
+  ],
+  "u": "Upstairs cho biết vị trí hoặc hướng đi lên tầng cao hơn của cùng một toà nhà. Là trạng từ, nó theo ngay sau động từ (walk upstairs), không dùng to hay in. Nó cũng làm tính từ đứng trước danh từ (the upstairs bathroom) và làm danh từ (the upstairs is cold). Từ trái nghĩa là downstairs, và nó thân mật hơn cách nói on the upper floor."
+ },
+ "urinalysis": {
+  "mis": [
+   {
+    "w": "Two urinalysises were done.",
+    "r": "Two urinalyses were done.",
+    "why": "Danh từ tận cùng -sis có số nhiều là -ses nên số nhiều là urinalyses."
+   },
+   {
+    "w": "The doctor ordered an urinalysis.",
+    "r": "The doctor ordered a urinalysis.",
+    "why": "Urinalysis bắt đầu bằng âm y nên mạo từ là a, không phải an."
+   }
+  ],
+  "u": "Urinalysis là từ chuyên môn chỉ việc xét nghiệm mẫu nước tiểu trong phòng thí nghiệm, gồm kiểm tra màu sắc, thành phần hoá học và soi dưới kính hiển vi. Từ này dùng trong văn bản y khoa và khi nói chuyện với bác sĩ, còn bệnh nhân thường nói a urine test. Đây là danh từ đếm được có số nhiều bất quy tắc là urinalyses, và thường được chỉ định để sàng lọc nhiễm trùng, tiểu đường hoặc bệnh thận."
+ },
+ "user": {
+  "mis": [
+   {
+    "w": "He is a user for this app.",
+    "r": "He is a user of this app.",
+    "why": "Dùng giới từ of sau user để nói thứ được sử dụng."
+   },
+   {
+    "w": "Each users must log in.",
+    "r": "Each user must log in.",
+    "why": "Each đi với danh từ số ít nên phải dùng user, không phải users."
+   }
+  ],
+  "u": "User là bất kỳ ai sử dụng một sản phẩm hay dịch vụ, thường là phần mềm, trang web hoặc tiện ích. Nó rộng hơn customer, vì người dùng có thể chưa trả tiền, và người mua không phải lúc nào cũng là người dùng. Trong văn bản công nghệ, từ này xuất hiện trong các cụm như user guide, user name và end user, nên hãy xem ngữ cảnh để biết nghĩa nào đang được dùng."
+ },
+ "vacation": {
+  "mis": [
+   {
+    "w": "I will go to vacation next week.",
+    "r": "I will go on vacation next week.",
+    "why": "Cụm cố định là go on vacation, dùng giới từ on."
+   },
+   {
+    "w": "I want to make a vacation in Da Nang.",
+    "r": "I want to take a vacation in Da Nang.",
+    "why": "Kết hợp từ thông dụng là take a vacation, không phải make a vacation."
+   }
+  ],
+  "u": "Vacation là từ tiếng Anh Mỹ chỉ khoảng thời gian nghỉ ngơi hoặc đi chơi xa công việc hay trường học, trong khi tiếng Anh Anh thích dùng holiday hơn. Từ này thường đếm được (two vacations a year) nhưng không đếm được trong các cụm như on vacation hay vacation time. Trong tiếng Mỹ nó hay chỉ những ngày nghỉ có lương, vì vậy người ta hỏi how many vacation days bạn được hưởng."
+ },
+ "valiant": {
+  "mis": [
+   {
+    "w": "He showed great valiant in battle.",
+    "r": "He showed great valor in battle.",
+    "why": "Valiant là tính từ; danh từ chỉ phẩm chất này là valor."
+   },
+   {
+    "w": "The team lost despite valiantly effort.",
+    "r": "The team lost despite valiant effort.",
+    "why": "Trước danh từ cần tính từ valiant, không phải trạng từ valiantly."
+   }
+  ],
+  "u": "Valiant khen sự dũng cảm thể hiện trong tình huống khó khăn, thậm chí vô vọng, với sắc thái hơi văn chương và cổ điển. A valiant effort thường nghĩa là ai đó đã cố hết sức nhưng không thành công, nên có thể là lời an ủi sau thất bại. So với brave, nó nhấn mạnh quyết tâm và cuộc đấu tranh cao thượng, và hợp với truyện, bài tường thuật thể thao và diễn văn hơn là trò chuyện thường ngày."
+ },
+ "variety": {
+  "mis": [
+   {
+    "w": "The shop sells many varietys of tea.",
+    "r": "The shop sells many varieties of tea.",
+    "why": "Khi danh từ tận cùng phụ âm + y, đổi y thành ies để tạo số nhiều."
+   },
+   {
+    "w": "The market has a variety from fruit.",
+    "r": "The market has a variety of fruit.",
+    "why": "Dùng of sau a variety để nêu các thứ khác nhau."
+   }
+  ],
+  "u": "Variety có hai cách dùng chính. Không đếm được, nó chỉ tính đa dạng (life needs variety). Đếm được, a variety of things nghĩa là nhiều loại khác nhau, theo sau là danh từ số nhiều hoặc không đếm được. Còn một nghĩa đếm được khác là một giống trong cùng loài, ví dụ a variety of apple. Range nhấn mạnh độ rộng của phạm vi, còn variety nhấn mạnh các món khác nhau như thế nào."
+ },
+ "vegetarianism": {
+  "mis": [
+   {
+    "w": "He is a vegetarianism.",
+    "r": "He is a vegetarian.",
+    "why": "Vegetarianism chỉ lối sống; người theo nó là a vegetarian."
+   },
+   {
+    "w": "Vegetarianism are growing in my country.",
+    "r": "Vegetarianism is growing in my country.",
+    "why": "Vegetarianism là danh từ không đếm được nên đi với động từ số ít."
+   }
+  ],
+  "u": "Vegetarianism chỉ việc thực hành hoặc niềm tin không ăn thịt hay cá, vì sức khoẻ, đạo đức hoặc tôn giáo. Là danh từ trừu tượng, nó không dùng mạo từ và đi với động từ số ít. Đừng nhầm với vegetarian, vốn chỉ người hoặc mô tả món ăn. Nó rộng hơn veganism, vì đa số người ăn chay vẫn dùng trứng hoặc sữa."
+ },
+ "verbatim": {
+  "mis": [
+   {
+    "w": "He repeated her words in verbatim.",
+    "r": "He repeated her words verbatim.",
+    "why": "Ở đây verbatim là trạng từ nên không đi với giới từ."
+   },
+   {
+    "w": "She told the story verbatimly.",
+    "r": "She told the story verbatim.",
+    "why": "Verbatim đã là trạng từ và không có dạng -ly."
+   }
+  ],
+  "u": "Verbatim nghĩa là đúng từng chữ như bản gốc, không đổi hay tóm tắt gì. Từ này hợp với trích dẫn, bản ghi lời, biên bản và hồ sơ pháp lý, và chính xác hơn literally, vốn còn có nghĩa là thật sự. Nó đứng sau động từ hoặc tân ngữ (quote her verbatim). Nó cũng có thể là tính từ (a verbatim report), nhưng ở nghĩa này nó mô tả cách một điều được lặp lại."
+ },
+ "visually": {
+  "mis": [
+   {
+    "w": "The design looks visual attractive.",
+    "r": "The design looks visually attractive.",
+    "why": "Cần trạng từ visually để bổ nghĩa cho tính từ attractive."
+   },
+   {
+    "w": "The poster is very visually.",
+    "r": "The poster is very visual.",
+    "why": "Sau be và very cần tính từ visual, không phải trạng từ."
+   }
+  ],
+  "u": "Visually là trạng từ nghĩa là theo cách liên quan đến thị giác hoặc vẻ ngoài. Nó thường bổ nghĩa cho tính từ (visually striking, visually impaired) hoặc cho động từ như check hay represent. Nó đặt trọng tâm vào điều mắt nhìn thấy, khác với âm thanh hay ý nghĩa. Visually impaired là cách nói lịch sự thông dụng cho người bị hạn chế thị lực."
+ },
+ "waiter": {
+  "mis": [
+   {
+    "w": "I asked to the waiter for water.",
+    "r": "I asked the waiter for water.",
+    "why": "Ask nhận tân ngữ trực tiếp, không có to; dùng for để nêu thứ cần."
+   },
+   {
+    "w": "I called the waitor.",
+    "r": "I called the waiter.",
+    "why": "Từ này viết là waiter, kết thúc bằng -er."
+   }
+  ],
+  "u": "Waiter là người phục vụ đồ ăn và thức uống cho khách ngồi bàn trong nhà hàng. Theo truyền thống từ này chỉ nam, còn nữ là waitress, nhưng nay nhiều người thích từ trung tính server hơn, nhất là trong tiếng Anh Mỹ. Muốn gọi người phục vụ, hãy nói excuse me thay vì hét lên. Động từ wait on someone nghĩa là phục vụ ai tại bàn."
+ },
+ "waitress": {
+  "mis": [
+   {
+    "w": "She works like a waitress.",
+    "r": "She works as a waitress.",
+    "why": "Dùng as, không phải like, để nói nghề nghiệp hoặc vai trò."
+   },
+   {
+    "w": "The waitress are very friendly.",
+    "r": "The waitress is very friendly.",
+    "why": "Chủ ngữ số ít đi với động từ số ít nên dùng is."
+   }
+  ],
+  "u": "Waitress là người phụ nữ phục vụ đồ ăn và thức uống cho khách ở nhà hàng hoặc quán cà phê. Từ này mang giới tính rõ rệt, và trong tiếng Anh hiện nay nhiều nhà hàng dùng server cho mọi người, nên waitress có thể nghe cũ trong văn bản kinh doanh. Nó vẫn phổ biến trong lời nói hằng ngày và truyện. Từ tương ứng cho nam là waiter; số nhiều là waitresses."
+ },
+ "war": {
+  "mis": [
+   {
+    "w": "Two countries went to the war.",
+    "r": "Two countries went to war.",
+    "why": "Trong cụm cố định go to war không có mạo từ."
+   },
+   {
+    "w": "He died in the war II.",
+    "r": "He died in World War II.",
+    "why": "Đây là tên riêng nên viết World War II, không có the."
+   }
+  ],
+  "u": "War là xung đột vũ trang giữa các quốc gia hoặc nhóm, vừa đếm được (the wars of the last century) vừa không đếm được (war is costly). Các cụm cố định bỏ mạo từ: at war, go to war, make war. Nó còn dùng theo nghĩa bóng như a war on poverty. Conflict rộng hơn và có thể nhỏ, còn war gợi ra giao tranh có tổ chức, quy mô lớn."
+ },
+ "warrior": {
+  "mis": [
+   {
+    "w": "The ancient wariors were strong.",
+    "r": "The ancient warriors were strong.",
+    "why": "Warrior có hai chữ r, cả ở dạng số nhiều."
+   },
+   {
+    "w": "My mother is a warrior; she worries about everything.",
+    "r": "My mother is a worrier; she worries about everything.",
+    "why": "Warrior (chiến binh) hay bị nhầm với worrier (người hay lo lắng)."
+   }
+  ],
+  "u": "Warrior là người chiến đấu trong trận mạc, nhất là thời xưa hoặc trong bối cảnh bộ lạc, anh hùng, nên nghe kịch tính hơn soldier. Nó cũng được dùng theo nghĩa bóng để khen người đấu tranh dũng cảm, như weekend warrior hay cancer warrior. Hãy nhấn âm đầu khi đọc, và đừng nhầm với worrier."
+ },
+ "waterfall": {
+  "mis": [
+   {
+    "w": "We saw a water fall in Sapa.",
+    "r": "We saw a waterfall in Sapa.",
+    "why": "Waterfall được viết liền thành một từ."
+   },
+   {
+    "w": "There is a waterfalls near the village.",
+    "r": "There is a waterfall near the village.",
+    "why": "Sau a, danh từ phải số ít nên dùng waterfall."
+   }
+  ],
+  "u": "Waterfall là nơi dòng nước đổ xuống từ trên cao. Đây là danh từ đếm được, viết liền một từ, và người ta đến thăm hoặc đi bộ tới nó. Falls là tên ngắn thường gặp trong địa danh (Niagara Falls). Cascade là chuỗi thác nhỏ, còn cataract là thác lớn và mạnh, cả hai mang tính văn chương hơn."
+ },
+ "werewolf": {
+  "mis": [
+   {
+    "w": "The village was afraid of werewolfs.",
+    "r": "The village was afraid of werewolves.",
+    "why": "Danh từ tận cùng -f thường đổi thành -ves nên số nhiều là werewolves."
+   },
+   {
+    "w": "He turned into werewolf at night.",
+    "r": "He turned into a werewolf at night.",
+    "why": "Danh từ đếm được số ít cần mạo từ a."
+   }
+  ],
+  "u": "Werewolf là nhân vật trong dân gian và truyện kinh dị, một con người biến thành sói, theo truyền thống vào đêm trăng tròn. Đây là danh từ đếm được với số nhiều bất quy tắc werewolves. Từ này dùng trong truyện hư cấu, trò chơi và đùa vui, hiếm khi trong ngữ cảnh nghiêm túc. Lycanthrope là từ đồng nghĩa mang tính học thuật, dùng trong văn cổ hoặc nghiên cứu."
+ },
+ "whole": {
+  "mis": [
+   {
+    "w": "I ate whole the cake.",
+    "r": "I ate the whole cake.",
+    "why": "Whole đứng sau mạo từ và trước danh từ."
+   },
+   {
+    "w": "The whole students came.",
+    "r": "All the students came.",
+    "why": "Whole dùng với danh từ số ít; với danh từ số nhiều dùng all."
+   }
+  ],
+  "u": "Whole nghĩa là trọn vẹn, không thiếu gì. Mẫu thường gặp là the hoặc từ sở hữu, rồi whole, rồi danh từ số ít: the whole story, my whole life. Với danh từ số nhiều hoặc không đếm được, hãy dùng all. A whole new idea dùng whole để nhấn mạnh. Entire rất gần nghĩa nhưng hơi trang trọng hơn, và whole còn xuất hiện trong whole number và whole grain."
+ },
+ "widen": {
+  "mis": [
+   {
+    "w": "Last year the gap widen.",
+    "r": "Last year the gap widened.",
+    "why": "Dùng thì quá khứ widened cho sự việc đã xảy ra."
+   },
+   {
+    "w": "Travel will widen your horizon.",
+    "r": "Travel will widen your horizons.",
+    "why": "Thành ngữ là widen your horizons, với danh từ số nhiều."
+   }
+  ],
+  "u": "Widen nghĩa là trở nên rộng hơn hoặc làm cho thứ gì rộng hơn, nên dùng được cả có tân ngữ (widen the road) lẫn không (the gap is widening). Từ này chủ yếu dùng cho thứ vật lý hoặc đo được như đường, khoảng cách, đôi mắt và nụ cười. Broaden hợp với thứ trừu tượng như kiến thức và sức hấp dẫn. Thành ngữ widen your horizons nghĩa là có thêm trải nghiệm mới."
+ },
+ "winner": {
+  "mis": [
+   {
+    "w": "He is the winner from the contest.",
+    "r": "He is the winner of the contest.",
+    "why": "Dùng of sau winner để nêu cuộc thi đã thắng."
+   },
+   {
+    "w": "She is a winer of the prize.",
+    "r": "She is a winner of the prize.",
+    "why": "Winner viết với hai chữ n."
+   }
+  ],
+  "u": "Winner là người, đội hoặc con vật về nhất hoặc làm tốt nhất trong một cuộc thi, nhưng cũng có thể mô tả điều rất thành công, như this idea is a winner. Đây là danh từ đếm được và thường theo sau là of the contest, race hoặc prize. Champion hàm ý một danh hiệu giữ lâu dài, còn winner có thể chỉ một sự kiện đơn lẻ."
+ },
+ "wither": {
+  "mis": [
+   {
+    "w": "The leaves withering yesterday.",
+    "r": "The leaves withered yesterday.",
+    "why": "Sự việc đã xong trong quá khứ cần quá khứ đơn withered."
+   },
+   {
+    "w": "The plant is wither in the sun.",
+    "r": "The plant is withering in the sun.",
+    "why": "Sau is cần dạng -ing hoặc phân từ, không phải động từ nguyên mẫu."
+   }
+  ],
+  "u": "Wither nghĩa là khô héo, teo lại và mất độ tươi, thường nói về cây thiếu nước hoặc già cỗi. Nó cũng dùng cho hy vọng, quyền lực hay ngành nghề dần tàn lụi (the economy withered). Wilt nhẹ hơn và cây có thể hồi lại, còn wither gợi sự suy tàn lâu dài hơn. Wither away nhấn mạnh sự kết thúc chậm."
+ },
+ "woodworker": {
+  "mis": [
+   {
+    "w": "She studies woodworker at school.",
+    "r": "She studies woodworking at school.",
+    "why": "Nghề thủ công gọi là woodworking; woodworker là người làm."
+   },
+   {
+    "w": "My uncle is a woodworker and he make chairs.",
+    "r": "My uncle is a woodworker and he makes chairs.",
+    "why": "Động từ hiện tại ngôi thứ ba số ít cần có -s."
+   }
+  ],
+  "u": "Woodworker là người làm ra đồ vật từ gỗ, từ đồ nội thất đến đồ thủ công nhỏ, bằng tay hoặc bằng máy. Từ này rộng hơn carpenter, vốn thường chỉ người dựng các cấu trúc như khung và sàn. Nó hay đi với skilled hoặc expert, còn bản thân nghề gọi là woodworking. Đây là danh từ đếm được, viết liền một từ."
+ },
+ "worry": {
+  "mis": [
+   {
+    "w": "Don't worry for me.",
+    "r": "Don't worry about me.",
+    "why": "Worry dùng about để nêu điều bạn lo lắng."
+   },
+   {
+    "w": "I am worry about the exam.",
+    "r": "I am worried about the exam.",
+    "why": "Sau be dùng tính từ worried, không phải động từ worry."
+   }
+  ],
+  "u": "Worry là động từ nghĩa là cảm thấy lo lắng về điều có thể hoặc đã xảy ra. Mẫu thường dùng là worry about; bạn cũng có thể worry that something is wrong. Để mô tả trạng thái của mình dùng worried, còn để mô tả nguyên nhân dùng worrying. Don't worry là câu trấn an thông dụng."
+ },
+ "wrath": {
+  "mis": [
+   {
+    "w": "He was wrath when he saw the damage.",
+    "r": "He was wrathful when he saw the damage.",
+    "why": "Wrath là danh từ; tính từ là wrathful (hoặc angry)."
+   },
+   {
+    "w": "They fear the wraths of the king.",
+    "r": "They fear the wrath of the king.",
+    "why": "Ở đây wrath không đếm được nên không có số nhiều."
+   }
+  ],
+  "u": "Wrath là cơn giận dữ dội, thường mang tính chính nghĩa, nhất là từ người có quyền lực: vua, thần linh, sếp. Từ này trang trọng và văn chương, nên người bình thường nói anger hoặc fury. Nó thường không đếm được và đi với of (the wrath of the crowd), và hay có trong cụm incur someone's wrath, nghĩa là làm họ nổi giận."
+ },
+ "zoology": {
+  "mis": [
+   {
+    "w": "She studies zoologies.",
+    "r": "She studies zoology.",
+    "why": "Zoology là tên môn học không đếm được nên không có số nhiều."
+   },
+   {
+    "w": "He is a zoology.",
+    "r": "He is a zoologist.",
+    "why": "Môn học là zoology; người nghiên cứu nó là a zoologist."
+   }
+  ],
+  "u": "Zoology là ngành khoa học nghiên cứu động vật: cấu trúc, hành vi, sự phát triển và phân loại. Là tên môn học, nó không đếm được và đi với động từ số ít. Người nghiên cứu là a zoologist, còn tính từ là zoological. Nó hẹp hơn biology, vốn còn gồm thực vật và vi sinh vật, và khi nói cẩn thận âm đầu đọc là zoh-, không phải zoo-."
+ },
+ "affiliate": {
+  "mis": [
+   {
+    "w": "The club affiliates with the league last year.",
+    "r": "The club affiliated with the league last year.",
+    "why": "Mốc thời gian quá khứ cần thì quá khứ affiliated."
+   },
+   {
+    "w": "She is affiliate with the university.",
+    "r": "She is affiliated with the university.",
+    "why": "Sau be dùng phân từ affiliated, không phải động từ nguyên mẫu."
+   }
+  ],
+  "u": "Là động từ, affiliate nghĩa là gia nhập hoặc gắn một tổ chức nhỏ hơn, như phòng khám, câu lạc bộ hay công ty, vào tổ chức lớn hơn. Thường dùng ở thể bị động (be affiliated with) hoặc với nghĩa phản thân (affiliate with a group). Kết quả là mối liên kết chính thức, nhưng không nhất thiết là sở hữu hoàn toàn. Nó trang trọng hơn join, và danh từ affiliate chỉ thực thể được liên kết."
+ },
+ "amortization": {
+  "mis": [
+   {
+    "w": "We record amortization on our delivery trucks.",
+    "r": "We record depreciation on our delivery trucks.",
+    "why": "Tài sản hữu hình như xe tải được khấu hao (depreciation); amortization áp dụng cho khoản vay và tài sản vô hình."
+   },
+   {
+    "w": "The bank approved the amortization the loan.",
+    "r": "The bank approved the amortization of the loan.",
+    "why": "Dùng of để nối danh từ amortization với thứ được phân bổ."
+   }
+  ],
+  "u": "Amortization là quá trình giảm dần một khoản nợ bằng các kỳ trả đều hoặc phân bổ chi phí của tài sản vô hình, như bằng sáng chế, suốt thời gian sử dụng. Với khoản vay, mỗi kỳ trả được chia thành lãi và gốc. Dễ nhầm với depreciation, vốn dành cho tài sản hữu hình. Amortization schedule là bảng liệt kê từng kỳ trả."
+ },
+ "amortize": {
+  "mis": [
+   {
+    "w": "We amortize the loan to 20 years.",
+    "r": "We amortize the loan over 20 years.",
+    "why": "Giới từ thường dùng cho kỳ hạn trả nợ là over."
+   },
+   {
+    "w": "The loan was amortize over five years.",
+    "r": "The loan was amortized over five years.",
+    "why": "Thể bị động cần phân từ amortized sau was."
+   }
+  ],
+  "u": "Amortize nghĩa là trả dần một khoản nợ theo từng phần hoặc dàn trải một chi phí theo thời gian. Khoảng thời gian được nêu bằng over (amortize it over five years), và thứ được phân bổ là khoản vay, lợi thế thương mại hoặc chi phí vô hình khác. Đây là động từ chuyên ngành tài chính, kế toán, nên trong đời thường hãy dùng pay off. Nó thường ở thể bị động: the loan is fully amortized."
+ },
+ "analytical": {
+  "mis": [
+   {
+    "w": "She has strong analysis skills.",
+    "r": "She has strong analytical skills.",
+    "why": "Dùng tính từ analytical trước skills, không phải danh từ analysis."
+   },
+   {
+    "w": "He is very analytically.",
+    "r": "He is very analytical.",
+    "why": "Sau be và very dùng tính từ analytical, không phải trạng từ."
+   }
+  ],
+  "u": "Analytical mô tả người hoặc cách tiếp cận chia vấn đề thành các phần và xem xét chúng một cách logic. Đây là phẩm chất tích cực trong tin tuyển dụng (strong analytical skills). Nó khác logical, vốn nhấn mạnh lập luận đúng, và khác critical, vốn nhấn mạnh đánh giá chất lượng. Analytic là từ gần nghĩa nhưng mang tính kỹ thuật hơn, dùng trong triết học và khoa học."
+ },
+ "annuity": {
+  "mis": [
+   {
+    "w": "She receives an annual of $12,000.",
+    "r": "She receives an annuity of $12,000.",
+    "why": "Annual là tính từ nghĩa hằng năm; khoản chi trả là an annuity."
+   },
+   {
+    "w": "He bought a annuity.",
+    "r": "He bought an annuity.",
+    "why": "Annuity bắt đầu bằng âm nguyên âm nên dùng an."
+   }
+  ],
+  "u": "Annuity là một khoản tiền cố định được chi trả đều đặn, thường hằng năm, hay trong suốt phần đời còn lại của một người. Người ta mua nó từ công ty bảo hiểm, trả một lần để nhận thu nhập ổn định khi nghỉ hưu. Đây là thuật ngữ tài chính, cụ thể hơn pension, vốn có thể đến từ chủ lao động hoặc nhà nước. Nó đếm được nên có thể có nhiều annuities."
+ },
+ "arbiter": {
+  "mis": [
+   {
+    "w": "He is the arbiter for taste.",
+    "r": "He is the arbiter of taste.",
+    "why": "Cụm cố định là arbiter of, không phải arbiter for."
+   },
+   {
+    "w": "They asked the arbitor to decide.",
+    "r": "They asked the arbiter to decide.",
+    "why": "Cách viết đúng là arbiter; arbitrator là từ khác, dài hơn."
+   }
+  ],
+  "u": "Arbiter là người có quyền phân xử tranh chấp hoặc quyết định điều gì chấp nhận được. Trong cụm cố định arbiter of taste, người đó đặt ra chuẩn mực cho người khác. Sắc thái trang trọng và thường ngụ ý quyền uy hơn là một chức danh chính thức. Arbitrator là chuyên gia được đào tạo trong tranh chấp pháp lý, còn arbiter có thể là bất kỳ ai được tin cậy."
+ },
+ "autonomous": {
+  "mis": [
+   {
+    "w": "The region wants more autonomous.",
+    "r": "The region wants more autonomy.",
+    "why": "Autonomous là tính từ; danh từ là autonomy."
+   },
+   {
+    "w": "Students should be autonomy in learning.",
+    "r": "Students should be autonomous in learning.",
+    "why": "Sau be cần tính từ autonomous, không phải danh từ."
+   }
+  ],
+  "u": "Autonomous nghĩa là có thể tự quản hoặc hành động không chịu sự kiểm soát bên ngoài. Từ này mô tả khu vực, tổ chức, con người, và ngày nay thường nhất là máy móc, như autonomous vehicles chạy với rất ít tác động của con người. Nó trang trọng hơn independent và tập trung vào quyền tự quản. Danh từ là autonomy, và trạng từ là autonomously."
+ },
+ "averse": {
+  "mis": [
+   {
+    "w": "I am not adverse to trying.",
+    "r": "I am not averse to trying.",
+    "why": "Adverse nghĩa là có hại; averse nghĩa là phản đối điều gì."
+   },
+   {
+    "w": "She is averse of risk.",
+    "r": "She is averse to risk.",
+    "why": "Averse đi với giới từ to."
+   }
+  ],
+  "u": "Averse nghĩa là rất không thích hoặc phản đối điều gì, và gần như luôn đi với to: averse to risk, averse to change. Nó mô tả thái độ của con người, không phải vật. Ở dạng phủ định, not averse to nghĩa là khá sẵn lòng, một cách nói giảm lịch sự. Đừng nhầm với adverse, nghĩa là có hại và mô tả hệ quả như adverse weather."
+ },
+ "beta": {
+  "mis": [
+   {
+    "w": "The beta of this stock are 1.2.",
+    "r": "The beta of this stock is 1.2.",
+    "why": "Chủ ngữ là beta số ít nên động từ là is."
+   },
+   {
+    "w": "The app is still on the beta.",
+    "r": "The app is still in beta.",
+    "why": "Cụm cố định là in beta, không có mạo từ."
+   }
+  ],
+  "u": "Trong tài chính, beta là con số cho biết giá cổ phiếu dao động mạnh thế nào so với toàn thị trường. Beta trên 1 nghĩa là biến động hơn thị trường, dưới 1 nghĩa là êm hơn. Nhà đầu tư dùng nó để đo rủi ro. Cùng từ này còn chỉ giai đoạn thử nghiệm phần mềm, như beta version, nên ngữ cảnh cho biết nghĩa nào."
+ },
+ "bidder": {
+  "mis": [
+   {
+    "w": "The item was sold to the most high bidder.",
+    "r": "The item was sold to the highest bidder.",
+    "why": "Cụm chuẩn là the highest bidder, dùng dạng so sánh nhất."
+   },
+   {
+    "w": "The bider won the painting.",
+    "r": "The bidder won the painting.",
+    "why": "Bidder viết với hai chữ d."
+   }
+  ],
+  "u": "Bidder là người đưa ra mức giá trong một cuộc đấu giá hoặc cạnh tranh để giành hợp đồng. Từ này thường đi kèm một từ mô tả: the highest bidder, a successful bidder, rival bidders. Trong kinh doanh, bidder có thể là công ty đưa ra đề nghị thâu tóm công ty khác. Động từ liên quan là bid, và danh từ chỉ lời đề nghị cũng là bid."
+ },
+ "boast": {
+  "mis": [
+   {
+    "w": "She likes boast about her grades.",
+    "r": "She likes boasting about her grades.",
+    "why": "Sau like dùng dạng -ing hoặc to-infinitive; boast là dạng nguyên mẫu."
+   },
+   {
+    "w": "He made an empty boasts.",
+    "r": "He made an empty boast.",
+    "why": "Sau an, danh từ phải ở dạng số ít."
+   }
+  ],
+  "u": "Là danh từ, boast có hai nghĩa. Một là lời nói khoe khoang về thành tích hoặc tài sản, thường gọi là an empty boast khi không đúng sự thật. Nghĩa kia, trang trọng hơn, là điều mà một người hoặc nơi nào đó tự hào có: the town's boast is its medieval castle. Nó khác pride ở chỗ thường nghe như khoe khoang."
+ },
+ "borrower": {
+  "mis": [
+   {
+    "w": "The bank is the borrower who gives the loan.",
+    "r": "The bank is the lender who gives the loan.",
+    "why": "Người hoặc ngân hàng cho vay là lender; người nhận tiền là borrower."
+   },
+   {
+    "w": "He is a regular borrow.",
+    "r": "He is a regular borrower.",
+    "why": "Người đi vay là borrower, có đuôi -er."
+   }
+  ],
+  "u": "Borrower là cá nhân hoặc tổ chức nhận tiền, thường là một khoản vay, và đồng ý trả lại, thường kèm lãi. Đây là từ trái nghĩa của lender. Trong ngân hàng, borrower hay đi cùng credit, risk hoặc repayment. Nó cũng dùng cho người mượn sách ở thư viện. Debtor là thuật ngữ rộng và mang tính pháp lý hơn cho bất kỳ ai nợ thứ gì."
+ },
+ "boycott": {
+  "mis": [
+   {
+    "w": "They boycotted to buy the product.",
+    "r": "They boycotted the product.",
+    "why": "Boycott theo sau trực tiếp là thứ bị từ chối, không phải to + động từ."
+   },
+   {
+    "w": "We should boycott against the company.",
+    "r": "We should boycott the company.",
+    "why": "Boycott là ngoại động từ nên không cần giới từ."
+   }
+  ],
+  "u": "Boycott nghĩa là từ chối mua, dùng hoặc tham gia điều gì để phản đối. Nó nhận tân ngữ trực tiếp: boycott a brand, an election hay a meeting. Hành động này mang tính tập thể và công khai, khác với việc chỉ tránh né. Từ này bắt nguồn từ tên một người quản lý đất đai, Captain Boycott, người bị tẩy chay ở Ireland. Cùng từ này cũng là danh từ chỉ cuộc phản đối đó."
+ },
+ "builder": {
+  "mis": [
+   {
+    "w": "He works as builder.",
+    "r": "He works as a builder.",
+    "why": "Chức danh nghề nghiệp số ít cần mạo từ a."
+   },
+   {
+    "w": "The builder in the city has fifty floors.",
+    "r": "The building in the city has fifty floors.",
+    "why": "Builder là người; công trình là building."
+   }
+  ],
+  "u": "Builder là người xây nhà hoặc các toà nhà khác, hoặc công ty làm việc đó. Trong tiếng Anh Anh, nó thường chỉ thợ địa phương nhỏ mà bạn thuê sửa chữa và mở rộng nhà, còn contractor gợi doanh nghiệp lớn hơn. Nó còn xuất hiện trong từ ghép với danh từ khác (shipbuilder, team builder) nghĩa là người tạo ra thứ đó."
+ },
+ "bureaucrat": {
+  "mis": [
+   {
+    "w": "The bureaucrat of this office is slow.",
+    "r": "The bureaucracy of this office is slow.",
+    "why": "Bureaucrat là người; hệ thống thủ tục là bureaucracy."
+   },
+   {
+    "w": "My uncle is a burocrat.",
+    "r": "My uncle is a bureaucrat.",
+    "why": "Bureaucrat hay bị viết sai; hãy nhớ eau ở giữa từ."
+   }
+  ],
+  "u": "Bureaucrat là viên chức làm việc trong cơ quan chính phủ hoặc bộ máy hành chính lớn. Từ này thường mang ý chê, ám chỉ người tuân thủ quy tắc quá cứng nhắc và quan tâm thủ tục hơn con người. Civil servant trung tính và chính thức. Danh từ liên quan bureaucracy chỉ chính hệ thống, còn tính từ là bureaucratic."
+ },
+ "bureaucratic": {
+  "mis": [
+   {
+    "w": "The process is very bureaucracy.",
+    "r": "The process is very bureaucratic.",
+    "why": "Sau very dùng tính từ bureaucratic, không phải danh từ bureaucracy."
+   },
+   {
+    "w": "The forms were bureaucraticly complicated.",
+    "r": "The forms were bureaucratically complicated.",
+    "why": "Trạng từ được tạo bằng -ically nên là bureaucratically."
+   }
+  ],
+  "u": "Bureaucratic mô tả hệ thống hoặc tổ chức có nhiều quy tắc, biểu mẫu và tầng phê duyệt phức tạp. Từ này thường là lời phàn nàn: bureaucratic delays, bureaucratic red tape. Administrative trung tính và chỉ việc quản lý một tổ chức. Bạn có thể gọi một quy trình hoặc một người là bureaucratic, dù cách sau gay gắt hơn. Danh từ là bureaucracy."
+ },
+ "capitalization": {
+  "mis": [
+   {
+    "w": "The firm's market capitalization is 2 billions dollars.",
+    "r": "The firm's market capitalization is 2 billion dollars.",
+    "why": "Billion giữ nguyên dạng số ít sau một con số."
+   },
+   {
+    "w": "The capitalization of the company are very high.",
+    "r": "The capitalization of the company is very high.",
+    "why": "Chủ ngữ là capitalization số ít nên dùng is."
+   }
+  ],
+  "u": "Trong tài chính, capitalization là tổng giá trị cổ phiếu của một công ty, tính bằng giá cổ phiếu nhân số lượng cổ phiếu. Market capitalization (hay market cap) là thuật ngữ thông dụng, dùng để phân loại công ty thành vốn hoá nhỏ, vừa và lớn. Nó còn có thể chỉ việc viết hoa chữ cái, hoặc việc chuyển chi phí thành tài sản, nên hãy xem ngữ cảnh."
+ },
+ "capitalize": {
+  "mis": [
+   {
+    "w": "We should capitalize of this chance.",
+    "r": "We should capitalize on this chance.",
+    "why": "Động từ đi với on khi nghĩa là tận dụng điều gì."
+   },
+   {
+    "w": "Capitalize in the first letter.",
+    "r": "Capitalize the first letter.",
+    "why": "Capitalize nghĩa viết hoa nhận tân ngữ trực tiếp, không có giới từ."
+   }
+  ],
+  "u": "Capitalize có hai nghĩa thông dụng. Đi với on, nó nghĩa là tận dụng một tình huống có lợi (capitalize on the trend), và hàm ý nhanh nhạy hoặc đúng lúc. Trong viết lách, nó nghĩa là viết hoa một chữ cái. Trong tài chính, nó còn nghĩa là ghi nhận một chi phí thành tài sản. Exploit có thể nghe tiêu cực, còn capitalize on thì trung tính."
+ },
+ "chancellor": {
+  "mis": [
+   {
+    "w": "She was elected the chancellor Germany.",
+    "r": "She was elected chancellor of Germany.",
+    "why": "Dùng of để nối chức danh với tên nước."
+   },
+   {
+    "w": "The chancelor gave a speech.",
+    "r": "The chancellor gave a speech.",
+    "why": "Chancellor có hai chữ l gần cuối từ."
+   }
+  ],
+  "u": "Chancellor là một quan chức cấp cao có vai trò tuỳ theo từng nước: ở Đức và Áo là người đứng đầu chính phủ; ở Vương quốc Anh là bộ trưởng tài chính (Chancellor of the Exchequer); ở nhiều trường đại học là người đứng đầu mang tính nghi lễ hoặc điều hành. Viết hoa khi đứng trước tên hoặc làm chức danh chính thức (Chancellor Merz), nhưng không viết hoa khi là danh từ chung."
+ },
+ "communism": {
+  "mis": [
+   {
+    "w": "He lived in the communism.",
+    "r": "He lived under communism.",
+    "why": "Dùng under với một chế độ chính trị và không có mạo từ."
+   },
+   {
+    "w": "He is a communism.",
+    "r": "He is a communist.",
+    "why": "Người theo chủ nghĩa cộng sản là a communist."
+   }
+  ],
+  "u": "Communism là hệ thống chính trị và kinh tế trong đó tài sản và tư liệu sản xuất thuộc về cộng đồng hoặc nhà nước, và sự khác biệt giai cấp được cho là sẽ biến mất. Đây là danh từ không đếm được, thường không dùng mạo từ, và chỉ viết hoa ở đầu câu. Người theo là a communist, còn Communist Party được viết hoa vì là tên riêng."
+ },
+ "competitiveness": {
+  "mis": [
+   {
+    "w": "Lower costs increase our competition.",
+    "r": "Lower costs increase our competitiveness.",
+    "why": "Competition là cuộc cạnh tranh; khả năng cạnh tranh là competitiveness."
+   },
+   {
+    "w": "Our products have high competitiveness on the market.",
+    "r": "Our products have high competitiveness in the market.",
+    "why": "Dùng in the market để nói chung về sự hiện diện trên thị trường."
+   }
+  ],
+  "u": "Competitiveness là khả năng của một công ty, sản phẩm hoặc quốc gia cạnh tranh thành công với đối thủ, thường về giá, chất lượng hoặc năng suất. Đây là danh từ không đếm được và thường đi sau các động từ như improve, boost hay lose. Đừng dùng competition cho nghĩa này, vì từ đó chỉ chính cuộc cạnh tranh. Với cá nhân, nó còn có thể chỉ mong muốn mạnh mẽ được chiến thắng."
+ },
+ "conglomerate": {
+  "mis": [
+   {
+    "w": "The conglomerate own many hotels.",
+    "r": "The conglomerate owns many hotels.",
+    "why": "Chủ ngữ số ít đi với động từ có -s ở hiện tại."
+   },
+   {
+    "w": "The company is a big conglomeration.",
+    "r": "The company is a big conglomerate.",
+    "why": "Conglomeration chỉ một khối hỗn hợp; tập đoàn kinh doanh là conglomerate."
+   }
+  ],
+  "u": "Conglomerate là tập đoàn lớn gồm nhiều doanh nghiệp riêng biệt, thường ở các lĩnh vực không liên quan, như một công ty sở hữu ngân hàng, xưởng đóng tàu và kênh truyền hình. Trong văn bản kinh doanh nó là danh từ, và trong khoa học còn là động từ và tính từ, nghĩa là kết tụ thành khối. Group là từ trung tính hằng ngày; conglomerate nhấn mạnh sự đa dạng."
+ },
+ "constituent": {
+  "mis": [
+   {
+    "w": "The constituents parts of water are hydrogen and oxygen.",
+    "r": "The constituent parts of water are hydrogen and oxygen.",
+    "why": "Là tính từ, constituent không có số nhiều; danh từ parts mang số nhiều."
+   },
+   {
+    "w": "The constitution parts of the system were tested.",
+    "r": "The constituent parts of the system were tested.",
+    "why": "Constitution là bộ luật; constituent nghĩa là cấu thành một tổng thể."
+   }
+  ],
+  "u": "Là tính từ, constituent nghĩa là cấu thành một tổng thể lớn hơn: constituent parts, constituent countries của Vương quốc Anh. Từ này trang trọng và dùng trong khoa học, luật và chính trị. Là danh từ, a constituent là một thành phần hoặc một cử tri trong khu vực bầu cử, nên ngữ cảnh rất quan trọng. Không thể thay thế bằng constitution, vốn nghĩa là bộ quy tắc hoặc thể trạng của một người."
+ },
+ "corn": {
+  "mis": [
+   {
+    "w": "I ate a ear of corn.",
+    "r": "I ate an ear of corn.",
+    "why": "Ear bắt đầu bằng âm nguyên âm nên mạo từ là an."
+   },
+   {
+    "w": "He cooked three corns.",
+    "r": "He cooked three ears of corn.",
+    "why": "Corn không đếm được nên đếm bằng đơn vị như ears."
+   }
+  ],
+  "u": "Corn là cây ngũ cốc cao được trồng để lấy hạt vàng, và cũng là chính những hạt đó. Trong tiếng Anh Mỹ nó nghĩa là ngô, còn ở Anh corn có thể chỉ lúa mì hoặc ngũ cốc nói chung, nên nhiều người Anh nói sweetcorn cho loại rau này. Nó không đếm được: đếm bằng đơn vị như an ear of corn, và đi với động từ số ít."
+ },
+ "cotton": {
+  "mis": [
+   {
+    "w": "The shirt is make of cotton.",
+    "r": "The shirt is made of cotton.",
+    "why": "Câu mô tả bị động cần phân từ made."
+   },
+   {
+    "w": "These cottons are soft.",
+    "r": "This cotton is soft.",
+    "why": "Cotton ở nghĩa này không đếm được nên dùng this và is."
+   }
+  ],
+  "u": "Cotton là loại sợi trắng mềm từ cây bông, dùng để làm vải và chỉ, và cũng là chính cây đó. Là chất liệu, nó không đếm được (made of cotton), nhưng dạng số nhiều cottons có thể chỉ các loại vải cotton khác nhau trong ngành. Nó thoáng và dễ chịu khi trời nóng, nên nhãn mác thường ghi tỷ lệ phần trăm, như 100 percent cotton."
+ }
+}

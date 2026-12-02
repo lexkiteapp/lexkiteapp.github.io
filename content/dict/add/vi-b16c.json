@@ -1,0 +1,752 @@
+{
+ "cover": {
+  "mis": [
+   {
+    "w": "The snow was covered the roads.",
+    "r": "Snow covered the roads.",
+    "why": "Ở đây cover là động từ chủ động nên dùng covered, không thêm was; was covered là bị động và không đi với tân ngữ."
+   },
+   {
+    "w": "The book covers about the history of Rome.",
+    "r": "The book covers the history of Rome.",
+    "why": "Cover là ngoại động từ và nhận tân ngữ trực tiếp, không cần giới từ."
+   }
+  ],
+  "u": "Cover có nhiều nghĩa: phủ vật này lên vật kia (cover the pot), che hoặc bảo vệ (cover your face), bao gồm một chủ đề (khóa học covers grammar), đủ tiền chi trả (khoản vay covers the fees) và đi hết một quãng đường. Đây luôn là ngoại động từ nên tân ngữ theo ngay sau. Trong cover up, tiểu từ cho thấy việc che giấu có chủ ý, thường là điều sai trái."
+ },
+ "credible": {
+  "mis": [
+   {
+    "w": "The witness was very credibility.",
+    "r": "The witness was very credible.",
+    "why": "Credibility là danh từ; sau was cần tính từ credible."
+   },
+   {
+    "w": "She is a credible to the jury.",
+    "r": "She is credible to the jury.",
+    "why": "Credible là tính từ nên không thể đi với mạo từ như danh từ."
+   }
+  ],
+  "u": "Credible mô tả người, lời khẳng định hay nguồn tin mà người khác có lý do chính đáng để tin. Nó mạnh hơn possible: một câu chuyện có thể xảy ra nhưng vẫn không credible. Từ này hay đi với threat, evidence, alternative, nghĩa là đủ nghiêm túc để coi trọng. Đừng nhầm với credulous, chỉ người dễ tin. Danh từ là credibility."
+ },
+ "criminology": {
+  "mis": [
+   {
+    "w": "She is studying a criminology.",
+    "r": "She is studying criminology.",
+    "why": "Criminology là tên môn học không đếm được nên không dùng mạo từ."
+   },
+   {
+    "w": "He is a criminology.",
+    "r": "He is a criminologist.",
+    "why": "Người làm trong lĩnh vực này là criminologist, không phải criminology."
+   }
+  ],
+  "u": "Criminology là ngành học về tội phạm: vì sao người ta phạm tội, tội phạm lan rộng ra sao và xã hội phản ứng thế nào. Giống các tên môn có đuôi -ology, nó không đếm được và thường không dùng mạo từ. Chuyên gia là criminologist, tính từ là criminological. Nó chồng lấn với criminal justice, vốn thiên về tòa án và hoạt động cảnh sát hơn là lý thuyết."
+ },
+ "cross": {
+  "mis": [
+   {
+    "w": "We crossed over the river by bridge.",
+    "r": "We crossed the river by bridge.",
+    "why": "Cross là ngoại động từ, không cần thêm over; thêm vào là thừa."
+   },
+   {
+    "w": "Look both ways before you cross to the street.",
+    "r": "Look both ways before you cross the street.",
+    "why": "Cross nhận tân ngữ trực tiếp, không dùng giới từ như to."
+   }
+  ],
+  "u": "Là động từ, cross nghĩa là đi từ bên này sang bên kia của một nơi, và nhận tân ngữ trực tiếp: cross the road, cross a border. Đừng thêm over hay to. Nó còn xuất hiện trong cụm nghĩa bóng như cross your mind (chợt nghĩ tới) và cross a line (đi quá giới hạn). Traverse nghe trang trọng hoặc văn chương hơn."
+ },
+ "crusher": {
+  "mis": [
+   {
+    "w": "The crusher is crush the rocks.",
+    "r": "The crusher crushes the rocks.",
+    "why": "Câu chỉ cần một động từ chia; crusher là chủ ngữ nên dùng crushes."
+   },
+   {
+    "w": "They bought a crush for the quarry.",
+    "r": "They bought a crusher for the quarry.",
+    "why": "Cái máy là crusher, một danh từ; crush là động từ hoặc danh từ khác nghĩa (đám đông, cảm nắng)."
+   }
+  ],
+  "u": "Crusher là máy hoặc dụng cụ nghiền vật liệu cứng thành mảnh nhỏ. Từ này phổ biến nhất trong khai thác mỏ, đá và tái chế (jaw crusher, cone crusher), cũng như trong bếp với tỏi và đá. Trong lời nói thường ngày nó đôi khi chỉ một cú thất vọng nặng nề, nhưng nghĩa đó thân mật và hiếm. Grinder gợi ý nghiền mịn và chậm hơn crusher."
+ },
+ "crystallography": {
+  "mis": [
+   {
+    "w": "She works in a crystallography.",
+    "r": "She works in crystallography.",
+    "why": "Crystallography là tên lĩnh vực không đếm được nên không dùng mạo từ."
+   },
+   {
+    "w": "He is a crystallography at the university.",
+    "r": "He is a crystallographer at the university.",
+    "why": "Người làm nghề là crystallographer; crystallography là bản thân ngành khoa học."
+   }
+  ],
+  "u": "Crystallography là khoa học về cách các nguyên tử sắp xếp trong tinh thể và cách đo sự sắp xếp đó. Trên thực tế nó thường là X-ray crystallography: chiếu tia X qua tinh thể để biết hình dạng phân tử, như công trình xác định cấu trúc DNA. Từ này không đếm được, chuyên gia là crystallographer và tính từ là crystallographic."
+ },
+ "cumbersome": {
+  "mis": [
+   {
+    "w": "The box is too cumbersome for carry.",
+    "r": "The box is too cumbersome to carry.",
+    "why": "Sau cụm too + tính từ dùng to + động từ nguyên mẫu, không dùng for + động từ."
+   },
+   {
+    "w": "It was a cumbersome of work.",
+    "r": "It was cumbersome work.",
+    "why": "Cumbersome là tính từ nên không thể theo sau bởi of như danh từ."
+   }
+  ],
+  "u": "Cumbersome chỉ thứ khó xử lý vì kích thước, trọng lượng hoặc độ phức tạp: một chiếc vali cồng kềnh, hay một quy trình phê duyệt rườm rà. Cảm giác chậm chạp, mệt mỏi nằm trong nghĩa của nó, nên mang tính chê hơn là chỉ lớn hay phức tạp. Unwieldy nhấn vào hình dáng vật lý, còn burdensome nhấn vào gánh nặng nó đặt lên bạn."
+ },
+ "cyanobacteria": {
+  "mis": [
+   {
+    "w": "A cyanobacteria grew in the pond.",
+    "r": "Cyanobacteria grew in the pond.",
+    "why": "Cyanobacteria là dạng số nhiều nên không dùng a; số ít là cyanobacterium."
+   },
+   {
+    "w": "Cyanobacteria is found in many lakes.",
+    "r": "Cyanobacteria are found in many lakes.",
+    "why": "Trong văn viết chuẩn, cyanobacteria là số nhiều nên dùng are."
+   }
+  ],
+  "u": "Cyanobacteria là vi khuẩn quang hợp, tự tạo thức ăn từ ánh sáng và thường làm nước ngả màu xanh lam lục. Xưa kia chúng bị gọi là tảo lam lục dù không phải tảo thật. Từ này là số nhiều, số ít là cyanobacterium. Tin tức thường nhắc tới chúng khi một đợt bùng phát có hại khiến bãi biển phải đóng cửa hoặc nguồn nước bị nhiễm độc."
+ },
+ "debris": {
+  "mis": [
+   {
+    "w": "There were many debris on the road.",
+    "r": "There was a lot of debris on the road.",
+    "why": "Debris không đếm được nên dùng was và a lot of, không dùng many."
+   },
+   {
+    "w": "Three debris fell from the building.",
+    "r": "Three pieces of debris fell from the building.",
+    "why": "Debris không đi trực tiếp với số đếm; hãy đếm bằng pieces of."
+   }
+  ],
+  "u": "Debris là phần còn lại vương vãi của vật bị vỡ hay phá hủy, như mảnh vỡ sau bão, tai nạn hoặc sập nhà. Nó không đếm được và chữ s cuối không đọc. Dùng cho mảnh vụn vật chất; với cảnh đổ nát rộng hơn thì dùng ruins. Rubble gợi gạch đá vỡ, còn wreckage gợi xe cộ hoặc công trình bị hỏng."
+ },
+ "decapitate": {
+  "mis": [
+   {
+    "w": "The king was decapitated of his head.",
+    "r": "The king was decapitated.",
+    "why": "Decapitate đã có nghĩa chặt đầu nên thêm head là thừa."
+   },
+   {
+    "w": "The statue decapitated by vandals.",
+    "r": "The statue was decapitated by vandals.",
+    "why": "Câu bị động cần trợ động từ was trước quá khứ phân từ."
+   }
+  ],
+  "u": "Decapitate nghĩa là chặt đầu người, con vật hoặc cả một bức tượng. Đây là từ nặng nề, trang trọng, thường gặp trong sử học, tin tội phạm và văn kinh dị; behead là lựa chọn phổ biến hơn. Nghĩa bóng, decapitate một tổ chức là loại bỏ người đứng đầu khiến nó không vận hành được. Danh từ là decapitation."
+ },
+ "decent": {
+  "mis": [
+   {
+    "w": "He is a very decently man.",
+    "r": "He is a very decent man.",
+    "why": "Decent là tính từ; decently là trạng từ nên không bổ nghĩa cho danh từ."
+   },
+   {
+    "w": "The service was decency.",
+    "r": "The service was decent.",
+    "why": "Decency là danh từ chỉ cách cư xử đúng mực; sau was dùng tính từ."
+   }
+  ],
+  "u": "Decent nghĩa là đủ tốt chứ chưa xuất sắc: lương decent đủ trang trải, bữa ăn decent thì no bụng. Với con người, nó chỉ sự trung thực và đàng hoàng. Chú ý phát âm là DEE-sunt, và đừng nhầm với descent (đi xuống). A decent chance là cơ hội khá. Trạng từ decently và danh từ decency cùng gốc."
+ },
+ "decolonization": {
+  "mis": [
+   {
+    "w": "The decolonization happened in 1960s.",
+    "r": "Decolonization happened in the 1960s.",
+    "why": "Decolonization nói chung không dùng mạo từ, và thập niên cần the 1960s."
+   },
+   {
+    "w": "Many countries decolonization after the war.",
+    "r": "Many countries gained independence through decolonization after the war.",
+    "why": "Decolonization là danh từ, không phải động từ; dạng động từ là decolonize."
+   }
+  ],
+  "u": "Decolonization là quá trình một thuộc địa giành độc lập khỏi đế quốc cai trị. Từ này thường gắn với những thập niên sau Thế chiến II, khi nhiều nước châu Phi và châu Á độc lập. Ngày nay nó còn chỉ nỗ lực loại bỏ tư duy thực dân khỏi giáo dục, bảo tàng hay văn hóa. Động từ là decolonize, và danh từ không đếm được."
+ },
+ "decontamination": {
+  "mis": [
+   {
+    "w": "The decontamination of the lab were quick.",
+    "r": "The decontamination of the lab was quick.",
+    "why": "Chủ ngữ là decontamination, số ít, nên dùng was chứ không phải were."
+   },
+   {
+    "w": "They decontamination the area.",
+    "r": "They decontaminated the area.",
+    "why": "Cần động từ decontaminate; decontamination là danh từ."
+   }
+  ],
+  "u": "Decontamination là việc loại bỏ chất nguy hiểm như phóng xạ, hóa chất hay mầm bệnh khỏi người, thiết bị hoặc địa điểm. Đây là từ kỹ thuật trong y tế, công nghiệp và ứng phó khẩn cấp, hay gặp trong cụm như decontamination unit hay procedure. Cleanup là cách nói thường ngày và không hàm ý tiêu chuẩn an toàn. Động từ là decontaminate, danh từ không đếm được."
+ },
+ "deed": {
+  "mis": [
+   {
+    "w": "She did a good deeds for her neighbour.",
+    "r": "She did a good deed for her neighbour.",
+    "why": "Deed là số ít sau a, nên deeds là sai."
+   },
+   {
+    "w": "He signed the deeds of the house.",
+    "r": "He signed the deed to the house.",
+    "why": "Văn bản pháp lý dùng deed to a property; of không phải giới từ thông thường."
+   }
+  ],
+  "u": "Deed có hai cách dùng chính. Trong luật, đó là văn bản có chữ ký chứng minh hoặc chuyển quyền sở hữu, thường là tài sản (title deed). Trong tiếng Anh thông thường, nó nghĩa là hành động, nhất là hành động đáng chú ý: a good deed, brave deeds. Act là từ đồng nghĩa trung tính, còn deed hơi văn chương và thường nhấn vào giá trị đạo đức của việc làm."
+ },
+ "deem": {
+  "mis": [
+   {
+    "w": "The board deemed to be the plan too costly.",
+    "r": "The board deemed the plan too costly.",
+    "why": "Deem nhận tân ngữ và bổ ngữ trực tiếp, không cần to be trong mẫu này."
+   },
+   {
+    "w": "She deems that he is honest as a friend.",
+    "r": "She deems him honest.",
+    "why": "Mẫu thông thường là deem + tân ngữ + tính từ; mệnh đề that nghe không tự nhiên."
+   }
+  ],
+  "u": "Deem là động từ trang trọng, nghĩa là đánh giá hay coi điều gì theo một cách nhất định, thường gặp trong văn bản pháp lý, hành chính. Mẫu là deem + tân ngữ + tính từ hoặc danh từ (they deemed it unsafe). Ở dạng bị động, deemed to be rất phổ biến: tài liệu được coi là đã nhận. Trong lời nói thường người ta dùng think hay consider."
+ },
+ "defensive": {
+  "mis": [
+   {
+    "w": "He became defensively when I asked.",
+    "r": "He became defensive when I asked.",
+    "why": "Sau became cần tính từ, không phải trạng từ defensively."
+   },
+   {
+    "w": "She was defensive of the criticism.",
+    "r": "She was defensive about the criticism.",
+    "why": "Defensive thường đi với about, không phải of."
+   }
+  ],
+  "u": "Defensive có thể chỉ sự bảo vệ trước tấn công (defensive wall, defensive driving) hoặc người phản ứng với lời chê bằng cách biện hộ hay đáp trả. Nghĩa thứ hai hơi tiêu cực: ai đó trở nên defensive là vì thấy mình bị phán xét. Guarded kín đáo hơn, ngụ ý giữ lại thông tin, còn protective thường là quan tâm. Trạng từ là defensively, danh từ là defence."
+ },
+ "deferential": {
+  "mis": [
+   {
+    "w": "He was deferential for his boss.",
+    "r": "He was deferential to his boss.",
+    "why": "Deferential đi với to, không phải for, trước người được kính trọng."
+   },
+   {
+    "w": "She spoke in a deference way.",
+    "r": "She spoke in a deferential way.",
+    "why": "Deference là danh từ; trước way cần tính từ deferential."
+   }
+  ],
+  "u": "Deferential mô tả hành vi thể hiện sự tôn trọng lễ phép bằng cách nhường theo quyền hạn, tuổi tác hay ý kiến của người khác. Nó trang trọng hơn respectful và đôi khi gợi sự khúm núm quá mức. Đi với to: deferential to elders. Đừng nhầm với difference hay different. Danh từ là deference, hay thấy trong cụm in deference to."
+ },
+ "definitely": {
+  "mis": [
+   {
+    "w": "I will come definitely to your party.",
+    "r": "I will definitely come to your party.",
+    "why": "Đặt definitely trước động từ chính, sau will."
+   },
+   {
+    "w": "He is definately right.",
+    "r": "He is definitely right.",
+    "why": "Chính tả đúng là definitely, có i sau f và không có a."
+   }
+  ],
+  "u": "Definitely thêm sự chắc chắn mạnh vào câu: I definitely locked the door. Nó thường đứng trước động từ chính hoặc sau be, và cũng làm câu trả lời một từ (Bạn có đến không? Definitely!). Đừng viết definately, một lỗi chính tả phổ biến. Với phủ định, definitely not mạnh hơn no đơn thuần; so với probably vốn còn chừa chỗ cho nghi ngờ."
+ },
+ "defoliant": {
+  "mis": [
+   {
+    "w": "The defoliant is killed the leaves.",
+    "r": "The defoliant killed the leaves.",
+    "why": "Đừng ghép is với dạng quá khứ; chỉ chọn một thì."
+   },
+   {
+    "w": "They sprayed defoliate on the trees.",
+    "r": "They sprayed defoliant on the trees.",
+    "why": "Chất đó là defoliant (danh từ); defoliate là động từ."
+   }
+  ],
+  "u": "Defoliant là hóa chất phun lên cây để lá rụng, dùng để thu hoạch dễ hơn hoặc dọn thảm thực vật. Chất độc da cam dùng trong chiến tranh Việt Nam là ví dụ nổi tiếng nhất. Nó khác thuốc diệt cỏ nói chung, vốn giết cả cây. Động từ liên quan là defoliate, danh từ là defoliation; số nhiều là defoliants."
+ },
+ "deforest": {
+  "mis": [
+   {
+    "w": "The land was deforestation for farms.",
+    "r": "The land was deforested for farms.",
+    "why": "Sau was cần quá khứ phân từ deforested, không phải danh từ deforestation."
+   },
+   {
+    "w": "They deforest of the hills.",
+    "r": "They deforested the hills.",
+    "why": "Deforest là ngoại động từ không cần giới từ; cũng cần dùng thì quá khứ."
+   }
+  ],
+  "u": "Deforest nghĩa là phá sạch cây ở một khu vực, thường để canh tác, xây dựng hoặc lấy gỗ. Nó chủ yếu xuất hiện ở bị động (the region was deforested) và trong văn khoa học. Phần lớn người ta dùng danh từ deforestation hoặc cụm cut down forests. Đừng nhầm với defrost. Từ trái nghĩa là reforest hoặc afforest."
+ },
+ "defy": {
+  "mis": [
+   {
+    "w": "He defied to the rules.",
+    "r": "He defied the rules.",
+    "why": "Defy là ngoại động từ và nhận tân ngữ trực tiếp."
+   },
+   {
+    "w": "The result is defy explanation.",
+    "r": "The result defies explanation.",
+    "why": "Dùng động từ ngôi thứ ba defies; is defy không đúng ngữ pháp."
+   }
+  ],
+  "u": "Defy có hai nghĩa chính: công khai từ chối tuân theo một quy tắc hay người nào (defy the order), và không thể giải thích hay đánh bại (defy logic, defy gravity). Ở nghĩa sau, chủ ngữ thường là vật chứ không phải người. Nó công khai và táo bạo hơn disobey. Dạng liên quan là defiance và defiant."
+ },
+ "democratization": {
+  "mis": [
+   {
+    "w": "The democratization are happening in many countries.",
+    "r": "Democratization is happening in many countries.",
+    "why": "Democratization là danh từ số ít không đếm được nên dùng is."
+   },
+   {
+    "w": "They democratization the country.",
+    "r": "They democratized the country.",
+    "why": "Cần động từ democratize ở quá khứ; democratization là danh từ."
+   }
+  ],
+  "u": "Democratization là quá trình trở nên hoặc được làm cho dân chủ hơn. Nó có thể mang tính chính trị (quốc gia chuyển từ độc tài sang bầu cử) hoặc xã hội (đưa giáo dục, công nghệ, thông tin đến mọi người). Danh từ này không đếm được và động từ là democratize. Liberalization có liên quan nhưng hẹp hơn, thường là nới lỏng thị trường hay quy định thay vì xây dựng thể chế dân chủ."
+ },
+ "demographer": {
+  "mis": [
+   {
+    "w": "She is a demography.",
+    "r": "She is a demographer.",
+    "why": "Demography là lĩnh vực; người làm nghề là demographer."
+   },
+   {
+    "w": "Demographers is studying birth rates.",
+    "r": "Demographers are studying birth rates.",
+    "why": "Chủ ngữ số nhiều cần are, không phải is."
+   }
+  ],
+  "u": "Demographer là người nghiên cứu dân số: quy mô, cơ cấu tuổi, sinh, tử và di cư. Chính phủ, đại học và viện nghiên cứu thuê họ để dự báo các vấn đề như già hóa hay di cư. Lĩnh vực là demography, tính từ là demographic, như demographic change. Statistician rộng hơn; demographer tập trung riêng vào dân số loài người."
+ },
+ "department": {
+  "mis": [
+   {
+    "w": "I work at sales department.",
+    "r": "I work in the sales department.",
+    "why": "Dùng in the với department; mạo từ là bắt buộc."
+   },
+   {
+    "w": "She is the manager of department.",
+    "r": "She is the manager of the department.",
+    "why": "Danh từ cần the vì chỉ một bộ phận cụ thể."
+   }
+  ],
+  "u": "Department là một bộ phận của tổ chức lớn như công ty, trường đại học, cửa hàng hay chính phủ. Thường nói in the sales department hay the English department, có mạo từ. Division có thể lớn hơn department, section thì nhỏ hơn. Ở Mỹ, Department còn chỉ các bộ của chính phủ (the Department of Justice). Department store là cửa hàng lớn có nhiều khu."
+ },
+ "depolarization": {
+  "mis": [
+   {
+    "w": "The depolarization are fast.",
+    "r": "The depolarization is fast.",
+    "why": "Danh từ ở số ít nên dùng is."
+   },
+   {
+    "w": "The neuron depolarization.",
+    "r": "The neuron depolarizes.",
+    "why": "Cần động từ depolarizes; depolarization là danh từ."
+   }
+  ],
+  "u": "Depolarization là thuật ngữ sinh học và vật lý chỉ sự mất phân cực, nổi tiếng nhất là ở tế bào thần kinh và cơ. Khi điện tích qua màng bớt âm, tế bào bị khử cực và có thể phát xung. Sau đó là tái phân cực khi tế bào trở về trạng thái nghỉ. Nói chung không đếm được nhưng có thể đếm khi chỉ từng sự kiện."
+ },
+ "depolarize": {
+  "mis": [
+   {
+    "w": "The cell is depolarization quickly.",
+    "r": "The cell depolarizes quickly.",
+    "why": "Dùng dạng động từ depolarizes, không phải danh từ."
+   },
+   {
+    "w": "The signal depolarized to the neuron.",
+    "r": "The signal depolarized the neuron.",
+    "why": "Ở đây depolarize là ngoại động từ và không dùng giới từ."
+   }
+  ],
+  "u": "Depolarize nghĩa là làm giảm hoặc loại bỏ sự phân cực, nhất là sự chênh lệch điện qua màng tế bào. Nó có thể dùng ngoại động từ (the stimulus depolarizes the neuron) hoặc nội động từ (the membrane depolarizes). Từ này gần như hoàn toàn mang tính khoa học nên tránh dùng trong đời thường. Từ trái nghĩa là repolarize và danh từ liên quan là depolarization."
+ },
+ "depose": {
+  "mis": [
+   {
+    "w": "They deposed from power.",
+    "r": "They were deposed from power.",
+    "why": "Depose là ngoại động từ; người bị phế truất phải là chủ ngữ của câu bị động."
+   },
+   {
+    "w": "The army deposed against the king.",
+    "r": "The army deposed the king.",
+    "why": "Depose không đi với giới từ; nó nhận người lãnh đạo trực tiếp."
+   }
+  ],
+  "u": "Depose nghĩa là phế truất một người cai trị hoặc quan chức cấp cao khỏi quyền lực, thường bằng vũ lực hoặc quyết định chính thức. Từ trang trọng và phổ biến trong lịch sử, chính trị và tin tức. Trong luật, nó còn nghĩa là khai có tuyên thệ trong một deposition. Đừng nhầm với dispose hay deposit. Oust ngắn và mang tính báo chí hơn, còn overthrow gợi bạo lực."
+ },
+ "deprive": {
+  "mis": [
+   {
+    "w": "The noise deprived me sleep.",
+    "r": "The noise deprived me of sleep.",
+    "why": "Deprive cần of trước thứ bị lấy đi."
+   },
+   {
+    "w": "They deprived of him his rights.",
+    "r": "They deprived him of his rights.",
+    "why": "Người bị tước đứng ngay sau deprive, rồi mới đến of và thứ bị lấy."
+   }
+  ],
+  "u": "Deprive luôn cần mẫu deprive somebody of something: cơn bão làm thị trấn mất điện (deprived the town of power). Thứ bị lấy thường là cái cần thiết hay quý giá như thức ăn, giấc ngủ hay tự do. Nó mạnh hơn take away và hay gợi sự bất công. Tính từ deprived mô tả người thiếu nhu cầu cơ bản, và sleep-deprived là từ ghép thường gặp."
+ },
+ "deputy": {
+  "mis": [
+   {
+    "w": "He is a deputy of the director.",
+    "r": "He is the deputy director.",
+    "why": "Làm chức danh, deputy đứng trước từ chỉ chức vụ; deputy of ít dùng."
+   },
+   {
+    "w": "The deputy are in the office.",
+    "r": "The deputy is in the office.",
+    "why": "Deputy số ít đi với is; chỉ dùng are với số nhiều deputies."
+   }
+  ],
+  "u": "Deputy là người xếp ngay dưới quản lý hoặc lãnh đạo và có thể thay họ hành động. Nó là danh từ (the deputy) và cũng đứng trước chức vụ như một từ chức danh (deputy head). Ở Mỹ, nó còn chỉ cảnh sát viên làm dưới quyền cảnh sát trưởng. Assistant gợi sự trợ giúp hơn là thay thế, còn deputy có quyền hạn thực sự."
+ },
+ "deregulate": {
+  "mis": [
+   {
+    "w": "They deregulated of the banks.",
+    "r": "They deregulated the banks.",
+    "why": "Deregulate là ngoại động từ và không dùng giới từ."
+   },
+   {
+    "w": "The government will deregulation prices.",
+    "r": "The government will deregulate prices.",
+    "why": "Sau will cần động từ nguyên mẫu deregulate, không phải danh từ."
+   }
+  ],
+  "u": "Deregulate nghĩa là bỏ các quy định hay kiểm soát của nhà nước khỏi một ngành hoặc hoạt động, thường để khuyến khích cạnh tranh. Từ phổ biến trong kinh doanh và tranh luận chính trị, nhất là với hàng không, năng lượng và ngân hàng. Người ủng hộ thấy tự do và giá thấp hơn, người phản đối cảnh báo rủi ro. Danh từ là deregulation, trái nghĩa là regulate. Liberalize tương tự nhưng rộng hơn."
+ },
+ "desalinization": {
+  "mis": [
+   {
+    "w": "The desalinization are expensive.",
+    "r": "Desalinization is expensive.",
+    "why": "Đây là danh từ số ít không đếm được nên dùng is."
+   },
+   {
+    "w": "They desalinization seawater.",
+    "r": "They desalinate seawater.",
+    "why": "Cần một động từ; desalinate (hoặc desalinize) là loại bỏ muối."
+   }
+  ],
+  "u": "Desalinization là quá trình loại muối khỏi nước biển hoặc nước lợ để uống hoặc tưới tiêu. Từ phổ biến hơn trong tiếng Anh Mỹ, còn người Anh thích desalination. Cả hai đều đúng. Động từ là desalinize và desalinate. Quá trình này tốn nhiều năng lượng nên các nhà máy chủ yếu nằm ở vùng ven biển khô hạn."
+ },
+ "desert": {
+  "mis": [
+   {
+    "w": "We went to the dessert for a trip.",
+    "r": "We went to the desert for a trip.",
+    "why": "Dessert là món tráng miệng; vùng đất khô là desert với một chữ s."
+   },
+   {
+    "w": "The Sahara is a biggest desert.",
+    "r": "The Sahara is the biggest desert.",
+    "why": "Dạng so sánh nhất dùng the, không dùng a."
+   }
+  ],
+  "u": "Là danh từ, desert chỉ vùng rộng khô cằn ít mưa và ít cây, nóng như Sahara hay lạnh như Nam Cực. Trọng âm ở âm tiết đầu (DEZ-ert). Động từ desert (dih-ZURT) nghĩa là bỏ rơi, còn dessert (dih-ZURT) là món tráng miệng; chính tả là cái bẫy chính. Một nơi deserted chỉ đơn giản là vắng vẻ."
+ },
+ "deservedly": {
+  "mis": [
+   {
+    "w": "She deservedly is famous.",
+    "r": "She is deservedly famous.",
+    "why": "Trạng từ đứng sau be và trước tính từ mà nó bổ nghĩa."
+   },
+   {
+    "w": "He was a deservedly winner.",
+    "r": "He was a deserving winner.",
+    "why": "Trước danh từ dùng tính từ deserving; deservedly là trạng từ."
+   }
+  ],
+  "u": "Deservedly nghĩa là một cách xứng đáng với những gì ai đó đã làm hay đạt được, thường theo hướng tích cực: the team deservedly won. Nó hay đứng trước tính từ hoặc quá khứ phân từ (deservedly famous) hoặc kết một nhận xét (and deservedly so). Tính từ là deserved, động từ liên quan là deserve. Hơi trang trọng; khi nói người ta dùng rightly hay fairly."
+ },
+ "designer": {
+  "mis": [
+   {
+    "w": "She is a designer fashion.",
+    "r": "She is a fashion designer.",
+    "why": "Từ bổ nghĩa fashion đứng trước danh từ designer."
+   },
+   {
+    "w": "My brother is design for clothes.",
+    "r": "My brother is a designer of clothes.",
+    "why": "Người làm nghề là designer; design là hoạt động hoặc động từ."
+   }
+  ],
+  "u": "Designer là người lập kế hoạch về hình thức hay cách vận hành của thứ gì đó: quần áo, tòa nhà, trang web, sản phẩm hay trò chơi. Thường đặt lĩnh vực lên trước, như graphic designer hay interior designer. Làm tính từ trước danh từ, nó nghĩa là hàng cao cấp có thương hiệu: designer jeans. Architect chỉ giới hạn ở công trình, còn designer rộng hơn."
+ },
+ "despair": {
+  "mis": [
+   {
+    "w": "He felt despaired after the loss.",
+    "r": "He felt despair after the loss.",
+    "why": "Ở đây despair là danh từ; despaired là dạng động từ."
+   },
+   {
+    "w": "She was in the despair.",
+    "r": "She was in despair.",
+    "why": "In despair không dùng mạo từ."
+   }
+  ],
+  "u": "Despair là cảm giác mất hết hy vọng. Làm danh từ, nó không đếm được và hay xuất hiện trong in despair hoặc in the grip of despair. Làm động từ, nó đi với of: despair of ever finding a job. Mạnh hơn nỗi buồn và dứt khoát hơn vì người ta không thấy lối ra. Desperation thêm ý cố gắng điên cuồng để thoát khỏi."
+ },
+ "destabilize": {
+  "mis": [
+   {
+    "w": "The war destabilize the region.",
+    "r": "The war destabilizes the region.",
+    "why": "Chủ ngữ số ít cần dạng ngôi thứ ba destabilizes."
+   },
+   {
+    "w": "It will destabilization the economy.",
+    "r": "It will destabilize the economy.",
+    "why": "Sau will dùng động từ nguyên mẫu, không phải danh từ."
+   }
+  ],
+  "u": "Destabilize nghĩa là làm cho một hệ thống, quốc gia hay tình huống mất ổn định và dễ sụp đổ hơn. Dùng cho chính trị, kinh tế, thị trường và các mối quan hệ. Chủ ngữ điển hình là chiến tranh, tin đồn, giá tăng hay thế lực thù địch. Người Anh hay viết destabilise. Trái nghĩa là stabilize, danh từ là destabilization."
+ },
+ "detoxify": {
+  "mis": [
+   {
+    "w": "The liver detoxify the blood.",
+    "r": "The liver detoxifies the blood.",
+    "why": "Ngôi thứ ba số ít cần detoxifies."
+   },
+   {
+    "w": "He wants to detoxification his body.",
+    "r": "He wants to detoxify his body.",
+    "why": "Sau to dùng động từ detoxify; detoxification là danh từ."
+   }
+  ],
+  "u": "Detoxify nghĩa là loại bỏ chất độc hại khỏi một thứ, dù là cơ thể, nước, đất hay hóa chất. Nó xuất hiện nhiều trong văn sức khỏe, dù bằng chứng cho nhiều sản phẩm thải độc còn yếu. Nó cũng mô tả gan phân giải độc tố. Dạng ngắn detox thân mật hơn và có thể là danh từ (go on a detox) hoặc động từ."
+ },
+ "devise": {
+  "mis": [
+   {
+    "w": "We need a new device a plan.",
+    "r": "We need to devise a new plan.",
+    "why": "Động từ là devise với s; device là danh từ chỉ thiết bị."
+   },
+   {
+    "w": "She devised of a solution.",
+    "r": "She devised a solution.",
+    "why": "Devise là ngoại động từ và không dùng giới từ."
+   }
+  ],
+  "u": "Devise nghĩa là lên kế hoạch hay sáng chế một cách khéo léo, thường là phương pháp, kế hoạch, hệ thống hay mưu kế, bằng suy nghĩ chứ không phải vật chất. Chính tả là devise cho động từ và device cho danh từ, một cái bẫy kinh điển. Nó nghe cẩn trọng hơn think up và ít cứng nhắc hơn design. Concoct có thể ngụ ý một sự bịa đặt hơi thiếu trung thực."
+ },
+ "differently": {
+  "mis": [
+   {
+    "w": "She dresses different from me.",
+    "r": "She dresses differently from me.",
+    "why": "Động từ được bổ nghĩa bằng trạng từ nên dùng differently, không phải different."
+   },
+   {
+    "w": "He thinks differently with me.",
+    "r": "He thinks differently from me.",
+    "why": "Dùng from (hoặc than trong tiếng Mỹ), không dùng with."
+   }
+  ],
+  "u": "Differently là trạng từ của different, mô tả hành động được làm theo cách khác: she thinks differently. Nó thường đi với from (hoặc than trong tiếng Mỹ), như differently from before. Đừng dùng tính từ different với động từ. Otherwise hay thay nó trong văn trang trọng khi muốn nói trong hoàn cảnh khác."
+ },
+ "dinosaur": {
+  "mis": [
+   {
+    "w": "The dinosaurs is extinct.",
+    "r": "The dinosaurs are extinct.",
+    "why": "Dinosaurs số nhiều cần are."
+   },
+   {
+    "w": "I saw a dinosaur's fossils in a dinosaur's museum.",
+    "r": "I saw dinosaur fossils in a dinosaur museum.",
+    "why": "Dùng dinosaur làm danh từ bổ nghĩa thay vì dạng sở hữu."
+   }
+  ],
+  "u": "Dinosaur là một trong những loài bò sát tiền sử thống trị Trái Đất đến khoảng 66 triệu năm trước, như Tyrannosaurus hay Triceratops. Từ này mang nghĩa cụ thể, nhưng cũng chỉ thứ lỗi thời hết thời: that system is a dinosaur. Chim là hậu duệ còn sống ngày nay. Đừng gọi mọi bò sát tuyệt chủng là dinosaur; loài bay và loài biển thuộc nhóm khác."
+ },
+ "diplomatic": {
+  "mis": [
+   {
+    "w": "She answered very diplomatic.",
+    "r": "She answered very diplomatically.",
+    "why": "Động từ được bổ nghĩa bằng trạng từ nên dùng diplomatically."
+   },
+   {
+    "w": "He is a diplomatic at the embassy.",
+    "r": "He is a diplomat at the embassy.",
+    "why": "Người làm nghề là diplomat; diplomatic là tính từ."
+   }
+  ],
+  "u": "Diplomatic có hai nghĩa: liên quan đến ngoại giao giữa các nước (diplomatic relations, diplomatic immunity) và khéo léo khi đối xử với người khác (a diplomatic reply). Nghĩa thứ hai là tích cực và thường gợi việc tránh làm mất lòng một cách tài tình. Nó không chỉ người; diplomat làm việc cho chính phủ, còn người diplomatic chỉ cư xử tế nhị. Trạng từ là diplomatically."
+ },
+ "direction": {
+  "mis": [
+   {
+    "w": "He gave me a direction to the station.",
+    "r": "He gave me directions to the station.",
+    "why": "Chỉ dẫn đường đi dùng số nhiều directions."
+   },
+   {
+    "w": "Which direction the beach is?",
+    "r": "Which direction is the beach?",
+    "why": "Câu hỏi trực tiếp đặt động từ trước chủ ngữ."
+   }
+  ],
+  "u": "Direction nghĩa là hướng đi hay hướng quay mặt của vật: which direction is north? Nó đếm được và hay theo sau in: in the opposite direction. Số nhiều directions là chỉ dẫn để đến một nơi hoặc dùng một thứ. Nó còn chỉ mục tiêu hay sự điều hành (a sense of direction, new direction). Route chỉ cả tuyến đường, còn direction là hướng đi."
+ },
+ "disadvantageous": {
+  "mis": [
+   {
+    "w": "It is disadvantage for us.",
+    "r": "It is disadvantageous for us.",
+    "why": "Sau is cần tính từ disadvantageous."
+   },
+   {
+    "w": "The deal is disadvantageous of us.",
+    "r": "The deal is disadvantageous to us.",
+    "why": "Dùng to cho người bị thiệt, không dùng of."
+   }
+  ],
+  "u": "Disadvantageous mô tả tình huống, điều khoản hay vị trí gây bất lợi và đặt bạn ở thế yếu. Từ trang trọng, điển hình trong văn pháp lý, kinh doanh, chính trị: a disadvantageous contract. Trong lời nói thường, hãy dùng bad for hay unfavorable. Nó đi với to cho người bị thiệt: disadvantageous to small firms. Detrimental gợi sự thiệt hại, không chỉ là điều khoản bất lợi."
+ },
+ "disagree": {
+  "mis": [
+   {
+    "w": "I am disagree with you.",
+    "r": "I disagree with you.",
+    "why": "Disagree là động từ; đừng thêm am trước nó."
+   },
+   {
+    "w": "I disagree your idea.",
+    "r": "I disagree with your idea.",
+    "why": "Disagree cần with trước người hoặc ý kiến."
+   }
+  ],
+  "u": "Disagree nghĩa là có ý kiến khác. Nó là động từ nên đừng dùng be trước: I disagree, không phải I am disagree. Dùng with cho người hay ý kiến (disagree with her) và about hay on cho chủ đề (disagree about money). Những cụm lịch sự như I respectfully disagree làm nhẹ sự đối lập. Differ trung tính và ít mang tính cá nhân hơn."
+ },
+ "disappear": {
+  "mis": [
+   {
+    "w": "The magician disappeared the coin.",
+    "r": "The magician made the coin disappear.",
+    "why": "Disappear là nội động từ; muốn gây ra thì dùng make something disappear."
+   },
+   {
+    "w": "The cat was disappeared yesterday.",
+    "r": "The cat disappeared yesterday.",
+    "why": "Disappear không dùng ở bị động."
+   }
+  ],
+  "u": "Disappear nghĩa là không còn nhìn thấy hoặc ngừng tồn tại. Nó là nội động từ nên không có tân ngữ trực tiếp và không có bị động. Muốn khiến ai hay cái gì biến mất, dùng make X disappear hoặc động từ remove. Disappear có thể là nghĩa đen (mặt trời khuất sau mây) hoặc nghĩa bóng (hy vọng tan biến). Vanish kịch tính hơn disappear."
+ },
+ "disaster": {
+  "mis": [
+   {
+    "w": "It was a disasterous trip.",
+    "r": "It was a disastrous trip.",
+    "why": "Tính từ viết là disastrous, không có e trước ous."
+   },
+   {
+    "w": "The flood was a big disasters.",
+    "r": "The flood was a big disaster.",
+    "why": "Danh từ số ít sau a big không thêm s."
+   }
+  ],
+  "u": "Disaster nghĩa là sự kiện gây tổn hại hay mất mát lớn, như lụt, cháy hay tai nạn. Trong lời nói thân mật, nó còn chỉ một thất bại hoàn toàn: the party was a disaster. Tính từ được viết là disastrous. Natural disaster, disaster relief và disaster area rất phổ biến. Catastrophe mạnh hơn, còn fiasco gợi thất bại đáng xấu hổ."
+ },
+ "discontinuation": {
+  "mis": [
+   {
+    "w": "The discontinuation the drug caused problems.",
+    "r": "The discontinuation of the drug caused problems.",
+    "why": "Danh từ như discontinuation cần of trước tân ngữ."
+   },
+   {
+    "w": "They announced the discontinue of the product.",
+    "r": "They announced the discontinuation of the product.",
+    "why": "Discontinue là động từ; dạng danh từ là discontinuation."
+   }
+  ],
+  "u": "Discontinuation là việc ngừng thứ đang diễn ra, như thuốc, dịch vụ hay dòng sản phẩm. Từ trang trọng, phổ biến trong y tế và kinh doanh: ngừng thuốc đột ngột (sudden discontinuation of the drug) có thể gây hội chứng cai. Động từ là discontinue. Nó đi với of cho thứ bị ngừng. Cessation tương tự nhưng nghe dứt khoát và ít có kế hoạch hơn."
+ },
+ "discontinuity": {
+  "mis": [
+   {
+    "w": "There are many discontinuity in the data.",
+    "r": "There are many discontinuities in the data.",
+    "why": "Số nhiều là discontinuities sau many."
+   },
+   {
+    "w": "The discontinuity is among the two layers.",
+    "r": "The discontinuity is between the two layers.",
+    "why": "Between dùng cho hai thứ; among dùng cho ba thứ trở lên."
+   }
+  ],
+  "u": "Discontinuity là chỗ đứt hay khoảng trống ở nơi lẽ ra phải liên tục. Nó xuất hiện trong địa chất (giữa các lớp đá), toán học (điểm hàm nhảy), dựng phim (cảnh cắt không nhất quán) và cả trong lập luận thường ngày. Nó đếm được và tính từ là discontinuous. Gap chỉ khoảng trống thông thường, còn discontinuity gợi ý điều gì đó mang tính cấu trúc đã đứt."
+ },
+ "discover": {
+  "mis": [
+   {
+    "w": "I discovered to my friend a new cafe.",
+    "r": "I discovered a new cafe.",
+    "why": "Discover nhận tân ngữ trực tiếp và không dùng giới từ."
+   },
+   {
+    "w": "Columbus discovered America by him.",
+    "r": "Columbus discovered America.",
+    "why": "Bỏ by him; chủ ngữ đã là người thực hiện hành động."
+   }
+  ],
+  "u": "Discover nghĩa là tìm ra điều gì lần đầu hoặc biết được điều chưa từng biết: Fleming discovered penicillin; she discovered she was lost. Khác với invent là tạo ra thứ mới. Discover thường theo sau bởi mệnh đề that. Find là từ hàng ngày, còn discover gợi sự mới lạ hay bất ngờ."
+ },
+ "disenfranchise": {
+  "mis": [
+   {
+    "w": "The law disenfranchise many voters.",
+    "r": "The law disenfranchises many voters.",
+    "why": "Ngôi thứ ba số ít cần disenfranchises."
+   },
+   {
+    "w": "Many people disenfranchised their rights.",
+    "r": "Many people were disenfranchised.",
+    "why": "Người dân bị mất quyền nên dùng bị động: were disenfranchised."
+   }
+  ],
+  "u": "Disenfranchise nghĩa là tước quyền bầu cử của ai, hoặc rộng hơn là tước quyền lực hay tiếng nói của một nhóm. Từ trang trọng, mang tính chính trị, thường mô tả luật hay quy tắc gạt người ta ra ngoài. Nó hay ở dạng bị động (voters were disenfranchised) hoặc tính từ disenfranchised, nghĩa là cảm thấy bất lực. Danh từ là disenfranchisement."
+ }
+}

@@ -1,0 +1,752 @@
+{
+ "knowable": {
+  "mis": [
+   {
+    "w": "This fact is knowable for everyone.",
+    "r": "This fact is knowable to everyone.",
+    "why": "The person able to know something follows knowable with to, not for."
+   },
+   {
+    "w": "Nobody is knowable the future.",
+    "r": "Nobody can know the future; it is not knowable.",
+    "why": "Knowable is an adjective and cannot take a direct object; use the verb know for the action."
+   }
+  ],
+  "u": "A formal, slightly philosophical adjective for what can in principle be discovered or understood. It is often used in the negative (not knowable, never fully knowable) when discussing limits of science or religion. Do not confuse it with known, which says the fact is already known; knowable only says it could be. It is rare in everyday talk."
+ },
+ "knowledge": {
+  "mis": [
+   {
+    "w": "I have many knowledges about computers.",
+    "r": "I have a lot of knowledge about computers.",
+    "why": "Knowledge is uncountable, so it has no plural and takes much or a lot of."
+   },
+   {
+    "w": "She has a good knowledge in French history.",
+    "r": "She has a good knowledge of French history.",
+    "why": "The noun knowledge is followed by of, not in, before the subject known."
+   }
+  ],
+  "u": "Knowledge means facts and understanding that a person has gained through study or experience. It is uncountable, so say a piece of knowledge or some knowledge, never a knowledge of plural. It is broader than information, which is raw data; knowledge is what you have absorbed. Common fixed phrases are common knowledge and to my knowledge, which often softens a claim."
+ },
+ "laughter": {
+  "mis": [
+   {
+    "w": "There were many laughters in the room.",
+    "r": "There was a lot of laughter in the room.",
+    "why": "Laughter is uncountable, so it has no plural and takes a singular verb."
+   },
+   {
+    "w": "They burst into laugh when he fell.",
+    "r": "They burst into laughter when he fell.",
+    "why": "After the preposition into you need the noun laughter; laugh is mainly a verb or a countable single act."
+   }
+  ],
+  "u": "Laughter is the sound or act of laughing, seen as a general noise rather than a single event. It is uncountable: you hear laughter, not laughters. For one short sound, use a laugh instead. Typical verbs are burst into, roar with and erupt in laughter. It feels warmer and more social than giggle, which names a light, often nervous sound."
+ },
+ "lawyer": {
+  "mis": [
+   {
+    "w": "I need to talk with a lawyer about law.",
+    "r": "I need to talk to a lawyer about the contract.",
+    "why": "Lawyer is the person; avoid repeating law, and name the real matter. Also talk to is the usual pattern with a professional."
+   },
+   {
+    "w": "She is a lawyer in a big company law.",
+    "r": "She is a lawyer at a big law firm.",
+    "why": "A law firm is the fixed term for a company of lawyers, and at is used with the workplace."
+   }
+  ],
+  "u": "Lawyer is the general word for anyone qualified to give legal advice or represent people in court. British English splits this into solicitor, who advises, and barrister, who pleads in court, while American English often says attorney in formal contexts. Lawyer is the safest everyday choice. Note the spelling with -yer, not -ier, and the stress on the first syllable."
+ },
+ "laxative": {
+  "mis": [
+   {
+    "w": "I took a laxative for stop constipation.",
+    "r": "I took a laxative to relieve constipation.",
+    "why": "Purpose after a noun phrase uses to plus a base verb, not for plus a verb."
+   },
+   {
+    "w": "The doctor gave me a laxation.",
+    "r": "The doctor gave me a laxative.",
+    "why": "The medicine is a laxative; laxation is a different, technical word for bowel movement."
+   }
+  ],
+  "u": "A laxative is a food, drug or other substance taken to make the bowels move. It can be a noun, as in take a laxative, or an adjective, as in a laxative effect. Prune juice or fiber may be called natural laxatives. The word sounds medical but neutral; purgative is stronger and older, while softener is a gentler everyday option."
+ },
+ "lazy": {
+  "mis": [
+   {
+    "w": "He is lazy to do his homework.",
+    "r": "He is too lazy to do his homework.",
+    "why": "Lazy followed by an infinitive needs too before lazy to show the result."
+   },
+   {
+    "w": "I am lazy of cleaning the kitchen.",
+    "r": "I am too lazy to clean the kitchen.",
+    "why": "Lazy does not take of plus an -ing form; use too lazy to plus a verb."
+   }
+  ],
+  "u": "Lazy describes a person who dislikes effort, but it can also describe a relaxed, unhurried time, as in a lazy Sunday, where it is pleasant. Said about a person it is critical and a little rude, so idle or slow-moving can soften it. Note the common pattern too lazy to plus a verb. Indolent is a formal, literary synonym."
+ },
+ "lead": {
+  "mis": [
+   {
+    "w": "This road leads you to the station.",
+    "r": "This road leads to the station.",
+    "why": "With a road or path as subject, lead is intransitive and takes to, no object before it."
+   },
+   {
+    "w": "She leaded the team last year.",
+    "r": "She led the team last year.",
+    "why": "The past and past participle of lead is the irregular form led."
+   }
+  ],
+  "u": "As a verb, lead means to go in front, guide, or be in charge. It is irregular: lead, led, led, and the past form sounds like red, not the metal. It combines with to for results (lead to problems) and with a path as subject. Do not confuse it with the noun lead, the heavy metal pronounced like led. Direct is more formal; guide suggests helping someone."
+ },
+ "leader": {
+  "mis": [
+   {
+    "w": "She is the leader from our team.",
+    "r": "She is the leader of our team.",
+    "why": "A group someone leads follows leader with of, not from."
+   },
+   {
+    "w": "She became the leader on our class.",
+    "r": "She became the leader of our class.",
+    "why": "A group that someone leads follows leader with of, not on."
+   }
+  ],
+  "u": "A leader is the person who guides or is in charge of a group, country or project. It can describe a formal role (party leader) or an informal quality (a born leader). Leader focuses on direction and influence, while boss stresses authority over staff. Also watch the preposition: leader of a group, and a leader in a field means someone ahead of others."
+ },
+ "legacy": {
+  "mis": [
+   {
+    "w": "He left a big legacy for his reputation.",
+    "r": "He left a big legacy of good work.",
+    "why": "A legacy is something left of a kind, so use of to name what it consists of, not for."
+   },
+   {
+    "w": "The legacy of the war are still felt.",
+    "r": "The legacy of the war is still felt.",
+    "why": "The subject legacy is singular, so the verb must be is, not are."
+   }
+  ],
+  "u": "Legacy can mean money or property left in a will, but today it more often means a lasting effect, good or bad, from a person, event or period: the colonial legacy, a legacy of trust. In technology, a legacy system is an old one still in use. It is always countable and is usually followed by of. Heritage is closer to shared tradition."
+ },
+ "lemonade": {
+  "mis": [
+   {
+    "w": "I would like a lemonades, please.",
+    "r": "I would like a lemonade, please.",
+    "why": "When ordering a single glass, use the singular with a; the plural is wrong here."
+   },
+   {
+    "w": "The lemonade is made by lemon juice.",
+    "r": "The lemonade is made with lemon juice.",
+    "why": "Ingredients are introduced with with, not by, when describing what something is made from."
+   }
+  ],
+  "u": "Lemonade is a drink of lemon juice, water and sugar. In the US it is usually a still, cloudy drink, but in Britain it often means a clear fizzy soft drink, so the same word can order two different things. It can be uncountable (some lemonade) or countable when you mean a glass or bottle (two lemonades). Soda is the broader American term."
+ },
+ "leukocyte": {
+  "mis": [
+   {
+    "w": "The test showed a high leukocyte.",
+    "r": "The test showed a high leukocyte count.",
+    "why": "Leukocyte alone names a cell; the measured amount is the leukocyte count."
+   },
+   {
+    "w": "Leukocytes is part of the immune system.",
+    "r": "Leukocytes are part of the immune system.",
+    "why": "The plural leukocytes needs the plural verb are, not is."
+   }
+  ],
+  "u": "A leukocyte is a white blood cell, one of the cells that fight infection and disease. The term is scientific; a doctor may mention your leukocyte count, while a layperson would say white blood cells. It is usually plural in general statements. Types include neutrophils, lymphocytes and macrophages. In British spelling it is also written leucocyte."
+ },
+ "level": {
+  "mis": [
+   {
+    "w": "My English level is on intermediate.",
+    "r": "My English level is intermediate.",
+    "why": "After be, a level word is a complement and takes no preposition; or say at an intermediate level."
+   },
+   {
+    "w": "There is a high level of noises here.",
+    "r": "There is a high level of noise here.",
+    "why": "Noise is uncountable in this sense, so after level of it should not take a plural -s."
+   }
+  ],
+  "u": "As a noun, level means height, amount or stage on a scale: the level of the water, a level of skill, a high level of stress. It pairs with of and with at (at a high level). It differs from grade, which suggests a formal ranking, and from standard, which suggests a benchmark. Level is also a verb and an adjective meaning flat or equal."
+ },
+ "lexicographer": {
+  "mis": [
+   {
+    "w": "A lexicographer is a person who studies the lexicon.",
+    "r": "A lexicographer is a person who writes or edits dictionaries.",
+    "why": "Lexicography is about compiling dictionaries; the scientific study of words is lexicology."
+   },
+   {
+    "w": "She works as lexicographer.",
+    "r": "She works as a lexicographer.",
+    "why": "A singular job title after as needs the article a or an."
+   }
+  ],
+  "u": "A lexicographer writes, compiles or edits dictionaries, deciding which words to include and how to define them. The work is called lexicography. Do not confuse it with a linguist in general, or with a lexicologist, who studies vocabulary theory rather than making dictionary entries. Samuel Johnson is a famous example. It is a formal, rare word, mostly heard in language and publishing circles."
+ },
+ "liar": {
+  "mis": [
+   {
+    "w": "He is a lier.",
+    "r": "He is a liar.",
+    "why": "The person who lies is spelled liar, not lier."
+   },
+   {
+    "w": "You are lying, you are a lie!",
+    "r": "You are lying, you are a liar!",
+    "why": "A lie is the false statement; the person who tells it is a liar."
+   }
+  ],
+  "u": "A liar is someone who tells lies, either once or as a habit. It is a strong, accusing word: calling a person a liar is far harsher than saying that they told a lie or were mistaken. Use it carefully. Fibber is a mild, playful word for someone who tells small untruths. The related verb lie has the past form lied, and the noun lie is the statement."
+ },
+ "limnology": {
+  "mis": [
+   {
+    "w": "Limnology is the study about oceans.",
+    "r": "Limnology is the study of lakes and rivers, not oceans.",
+    "why": "Limnology covers inland fresh water, while the study of oceans is oceanography."
+   },
+   {
+    "w": "A limnology studies lakes.",
+    "r": "Limnology studies lakes.",
+    "why": "Names of sciences ending in -ology are uncountable and take no article here."
+   }
+  ],
+  "u": "Limnology is the scientific study of inland waters such as lakes, ponds, rivers and wetlands, including their chemistry, physics and living things. It is a branch of ecology and earth science and a specialist term, so most readers will meet it in textbooks or environmental reports. Do not confuse it with oceanography, which deals with the sea. A scientist in this field is a limnologist."
+ },
+ "lionfish": {
+  "mis": [
+   {
+    "w": "There are many lionfishes in the reef.",
+    "r": "There are many lionfish on the reef.",
+    "why": "Lionfish usually keeps the same form in the plural, as most fish names do."
+   },
+   {
+    "w": "The lionfish is poisonous because it stings.",
+    "r": "The lionfish is venomous because it stings.",
+    "why": "An animal that injects toxin by a sting or bite is venomous; poisonous is for toxins eaten or touched."
+   }
+  ],
+  "u": "A lionfish is a striped tropical fish with long, venomous spines that look like a mane. Native to the Indo-Pacific, it has become invasive in the Caribbean and western Atlantic, so news stories often mention lionfish hunting. Its plural is usually lionfish, though lionfishes can appear when species are meant. Use venomous, not poisonous, for its sting."
+ },
+ "liquefaction": {
+  "mis": [
+   {
+    "w": "The liquefaction of soils are dangerous.",
+    "r": "The liquefaction of soils is dangerous.",
+    "why": "The head noun is liquefaction, which is singular, so the verb is is."
+   },
+   {
+    "w": "Gas liquefy at very low temperatures.",
+    "r": "Gas liquefies at very low temperatures.",
+    "why": "A singular uncountable subject like gas needs the third-person -ies form of liquefy."
+   }
+  ],
+  "u": "Liquefaction is the process of becoming liquid, or of making something liquid. In engineering and geology it often refers to saturated soil losing strength during an earthquake and behaving like a thick fluid, which can topple buildings. In energy, natural gas liquefaction cools gas into LNG for shipping. The verb is liquefy, spelled with e, not liquify, although both appear."
+ },
+ "listener": {
+  "mis": [
+   {
+    "w": "She is a good hearer.",
+    "r": "She is a good listener.",
+    "why": "Hearer is rare and formal; a person who pays attention is a listener."
+   },
+   {
+    "w": "He is a good listener of his friends.",
+    "r": "He is a good listener to his friends.",
+    "why": "Use to, not of, to say whom a person listens to."
+   }
+  ],
+  "u": "A listener is someone who listens, either in conversation or to broadcasts and recordings. A good listener pays attention and responds kindly, which is a valued personal quality. Audiences of radio shows and podcasts are listeners; television has viewers. Be careful with spelling: the t is silent, as in listen. Hearer is a rare, technical word used in linguistics."
+ },
+ "lock": {
+  "mis": [
+   {
+    "w": "I locked my keys inside the car.",
+    "r": "I locked myself out of the car.",
+    "why": "Locked my keys inside is wrong; the key is left inside, so you are locked out."
+   },
+   {
+    "w": "She locks the door with the key opened.",
+    "r": "She locks the door with the key.",
+    "why": "Opened has no role here; the key is simply used with with."
+   }
+  ],
+  "u": "As a verb, lock means to fasten something so that it cannot be opened without a key, code or similar. It is used for doors, cars, phones and files, and also figuratively (lock in a price). Common phrasal verbs are lock up, lock out and lock in. Lock is more everyday than bolt or secure, which sound technical or more specific."
+ },
+ "low": {
+  "mis": [
+   {
+    "w": "The price is very low cost.",
+    "r": "The price is very low.",
+    "why": "Low alone describes the price; low cost is a compound modifier before a noun."
+   },
+   {
+    "w": "He has a low height.",
+    "r": "He is short.",
+    "why": "Low is not used for a person's height; short is natural."
+   }
+  ],
+  "u": "Low describes something near the ground or below the usual amount, level or quality: a low ceiling, low prices, a low voice. For people's height use short, and for quantities of countable things use few or small, not low. It can describe mood (feeling low) or sound (a low note). Its opposite is high, and it is also an adverb meaning at a low position."
+ },
+ "macromolecule": {
+  "mis": [
+   {
+    "w": "Proteins is a macromolecule.",
+    "r": "Proteins are macromolecules.",
+    "why": "Subject and complement should both be plural to agree with each other."
+   },
+   {
+    "w": "A macromolecule is made by amino acid.",
+    "r": "A macromolecule such as a protein is made of amino acids.",
+    "why": "Made of is used for the material, and amino acid should be plural here."
+   }
+  ],
+  "u": "A macromolecule is a very large molecule, usually made of thousands of atoms, such as a protein, nucleic acid, polysaccharide or lipid. The prefix macro- means large. It is a technical term in biology and chemistry, often used for the molecules that build living cells. Polymer is related but narrower: a chain of repeating units, which many macromolecules are."
+ },
+ "macrophage": {
+  "mis": [
+   {
+    "w": "A macrophage are a white blood cell.",
+    "r": "A macrophage is a white blood cell.",
+    "why": "A singular subject needs is, not are."
+   },
+   {
+    "w": "Macrophages eat to bacteria.",
+    "r": "Macrophages engulf bacteria.",
+    "why": "Engulf is a transitive verb and takes the object directly, with no to."
+   }
+  ],
+  "u": "A macrophage is a large white blood cell that swallows and digests bacteria, dead cells and other debris, and also signals other immune cells for help. The name comes from Greek for big eater. It is a specialist word, found in biology and medicine. Macrophages exist in most tissues. Phagocyte is the broader group that also includes neutrophils."
+ },
+ "mainland": {
+  "mis": [
+   {
+    "w": "The island is far from the mainlands.",
+    "r": "The island is far from the mainland.",
+    "why": "Mainland is normally singular with the when contrasted with islands."
+   },
+   {
+    "w": "We took a ferry to mainland.",
+    "r": "We took a ferry to the mainland.",
+    "why": "The mainland is used with the as a definite place."
+   }
+  ],
+  "u": "Mainland names the principal landmass of a country or continent, in contrast to nearby islands. It is usually used with the: the ferry goes to the mainland. It also appears before names, as in mainland China or mainland Europe, to separate that area from islands or territories like Taiwan or Britain. It is a neutral geographic term and is also used as an adjective."
+ },
+ "manage": {
+  "mis": [
+   {
+    "w": "I managed finding the key.",
+    "r": "I managed to find the key.",
+    "why": "Manage in the sense of succeeding takes to plus a base verb, not an -ing form."
+   },
+   {
+    "w": "He manages to run the shop every day.",
+    "r": "He manages the shop every day.",
+    "why": "Manage to means succeed in doing something difficult; for simply running a business, use manage plus an object."
+   }
+  ],
+  "u": "Manage has two main uses. With an object it means to run or control something: manage a team, manage your time. With to plus a verb it means to succeed in doing something difficult: I managed to finish. It can also stand alone: we can manage, meaning we can cope. Supervise stresses watching staff, while handle means dealing with a task."
+ },
+ "mandate": {
+  "mis": [
+   {
+    "w": "The government has a mandate for reform the economy.",
+    "r": "The government has a mandate to reform the economy.",
+    "why": "Mandate is followed by to plus a base verb to express the task it authorises."
+   },
+   {
+    "w": "The law mandates to wear a seat belt.",
+    "r": "The law mandates wearing a seat belt.",
+    "why": "As a verb, mandate takes a direct object or an -ing form, not to-infinitive."
+   }
+  ],
+  "u": "As a noun, a mandate is official authority to act, often given by voters after an election, or by an organisation to a group. As a verb it means to require by law, as in the law mandates masks. The noun usually pairs with to (a mandate to govern). It is stronger than permission: a mandate suggests a duty as well as the right."
+ },
+ "mangosteen": {
+  "mis": [
+   {
+    "w": "The mangosteen are sweet.",
+    "r": "The mangosteen is sweet.",
+    "why": "A single fruit takes a singular verb is."
+   },
+   {
+    "w": "I ate mangosteen's with my family.",
+    "r": "I ate mangosteens with my family.",
+    "why": "A plural is formed with -s and no apostrophe."
+   }
+  ],
+  "u": "A mangosteen is a round tropical fruit with a thick, dark purple rind and soft, sweet, slightly sour white segments inside. Native to Southeast Asia, it is sometimes called the queen of fruits. Do not confuse it with the mango; the names look alike but the fruits are unrelated. The countable form is a mangosteen, and mangosteen juice is a common product."
+ },
+ "manner": {
+  "mis": [
+   {
+    "w": "He behaved in a rude manners.",
+    "r": "He behaved in a rude manner.",
+    "why": "In the sense of way, manner is singular; manners means polite behavior."
+   },
+   {
+    "w": "Children must learn good manner.",
+    "r": "Children must learn good manners.",
+    "why": "Manners, plural, means polite social behavior and must have the -s."
+   }
+  ],
+  "u": "Manner has two senses. In the singular it means the way something is done or someone behaves: she spoke in a calm manner. In the plural, manners means polite social behavior: table manners, good manners. The singular phrase is formal; way is much more common. Do not mix them up, because bad manner is wrong and bad manners is right."
+ },
+ "manslaughter": {
+  "mis": [
+   {
+    "w": "He was accused of manslaughters.",
+    "r": "He was accused of manslaughter.",
+    "why": "Manslaughter is an uncountable legal term and has no plural -s."
+   },
+   {
+    "w": "The court found him guilty for manslaughter.",
+    "r": "The court found him guilty of manslaughter.",
+    "why": "Guilty takes of before the crime, not for."
+   }
+  ],
+  "u": "Manslaughter is the crime of killing a person without intending to, or in the heat of the moment, which makes it less serious than murder. Courts often split it into voluntary and involuntary manslaughter. It is uncountable and usually follows charged with, convicted of or guilty of. In everyday speech, people sometimes say homicide, which is broader and covers murder too."
+ },
+ "mariner": {
+  "mis": [
+   {
+    "w": "The mariner worked in the sea of ten years.",
+    "r": "The mariner worked at sea for ten years.",
+    "why": "The fixed phrase is at sea, and a period of time takes for."
+   },
+   {
+    "w": "He was a mariners.",
+    "r": "He was a mariner.",
+    "why": "A singular noun after a takes no final -s."
+   }
+  ],
+  "u": "Mariner is an old-fashioned or literary word for a sailor, especially one who has spent a long time at sea. You will meet it in poetry (The Rime of the Ancient Mariner), in names of ships or teams, and in titles such as Master Mariner. In normal conversation, sailor is far more common. A tar is slang for the same person."
+ },
+ "mark": {
+  "mis": [
+   {
+    "w": "I got a high mark of the exam.",
+    "r": "I got a high mark on the exam.",
+    "why": "A grade on a test is described with on, not of."
+   },
+   {
+    "w": "There is a mark in my shirt.",
+    "r": "There is a mark on my shirt.",
+    "why": "A mark on a surface needs on, not in."
+   }
+  ],
+  "u": "As a noun, mark can be a stain or spot on a surface, a symbol (a question mark), or, in British English, a score on schoolwork. The latter is called a grade in American English. It is countable and often follows high, full or pass. As a verb it means to put a mark on or to grade. Make your mark means to leave a lasting impression."
+ },
+ "marry": {
+  "mis": [
+   {
+    "w": "She married with a doctor.",
+    "r": "She married a doctor.",
+    "why": "Marry takes a direct object and no preposition."
+   },
+   {
+    "w": "They are marry since 2010.",
+    "r": "They have been married since 2010.",
+    "why": "Married is the adjective for a state; marry is a verb, so use be married."
+   }
+  ],
+  "u": "Marry is a verb meaning to take someone as husband or wife, and it takes the person directly: she married a teacher. Use get married for the event (we got married in June) and be married for the state. Do not say marry with someone. It is also used of priests who perform the ceremony. Wed is a formal or literary alternative, common in headlines."
+ },
+ "matter": {
+  "mis": [
+   {
+    "w": "What is the problem matter with you?",
+    "r": "What is the matter with you?",
+    "why": "The matter is a complete fixed phrase meaning the problem; do not add problem."
+   },
+   {
+    "w": "It does not matter to me for the weather.",
+    "r": "It does not matter to me what the weather is.",
+    "why": "Matter takes a clause, not for plus a noun, to say what does not matter."
+   }
+  ],
+  "u": "Matter is both a noun and a verb. As a noun it means a subject or situation that needs attention: a serious matter. In what is the matter? it asks what is wrong. As a verb it means to be important: it does not matter. In science, matter is what physical things are made of. Issue is similar but suggests a problem; matter is more neutral."
+ },
+ "medicine": {
+  "mis": [
+   {
+    "w": "I eat medicine when I am sick.",
+    "r": "I take medicine when I am sick.",
+    "why": "The verb with medicine is take (or have), not eat or drink."
+   },
+   {
+    "w": "The doctor gave me many medicines for my cough.",
+    "r": "The doctor gave me some medicine for my cough.",
+    "why": "Medicine is usually uncountable when it means the substance, so use some or a bottle of."
+   }
+  ],
+  "u": "Medicine has two meanings. It is the drug or treatment you take to cure illness: take your medicine. It is also the science and practice of treating disease: she studies medicine. In the first sense it is mostly uncountable, so use some medicine or a dose of medicine. Medication is more formal and clinical, while drug can suggest illegal substances."
+ },
+ "menopause": {
+  "mis": [
+   {
+    "w": "She is menopause now.",
+    "r": "She is going through menopause now.",
+    "why": "Menopause is a noun, not an adjective; the adjective is menopausal."
+   },
+   {
+    "w": "Menopause happens to women in around fifty.",
+    "r": "Menopause usually happens to women around the age of fifty.",
+    "why": "Use around the age of for approximate age; in around is wrong here."
+   }
+  ],
+  "u": "Menopause is the time in a woman's life, usually in her late forties or early fifties, when menstruation stops permanently. The years before it are called perimenopause. The word is a noun, used uncountably with go through or reach, and its adjective is menopausal. It is a neutral medical term, and change of life is an older, more indirect phrase."
+ },
+ "merciless": {
+  "mis": [
+   {
+    "w": "He was merciless with the poor animal of cruelty.",
+    "r": "He was merciless toward the poor animal.",
+    "why": "Merciless takes to, toward or with before the victim, not extra phrases."
+   },
+   {
+    "w": "The merciless of the king shocked us.",
+    "r": "The mercilessness of the king shocked us.",
+    "why": "Merciless is an adjective; the noun is mercilessness (or lack of mercy)."
+   }
+  ],
+  "u": "Merciless describes someone or something that shows no pity or compassion: a merciless dictator, merciless criticism. It can also describe harsh conditions, like the merciless sun. It is stronger and more dramatic than strict or harsh, and typical of news and fiction. Ruthless focuses on being willing to hurt others to get a goal, while merciless stresses the lack of pity."
+ },
+ "meritorious": {
+  "mis": [
+   {
+    "w": "She received an award for her meritorious.",
+    "r": "She received an award for her meritorious service.",
+    "why": "Meritorious is an adjective and needs a noun after it."
+   },
+   {
+    "w": "It was a meritorious of her to help.",
+    "r": "It was meritorious of her to help.",
+    "why": "Meritorious is an adjective, so no article a; it is followed by of her to."
+   }
+  ],
+  "u": "Meritorious is a formal adjective meaning deserving praise, reward or recognition: meritorious service, a meritorious record. It is typical of military, government and legal writing and of award citations. It is stronger than good but quieter than heroic. It is not related to the word meretricious, which means showy but without worth and is easy to confuse."
+ },
+ "metaphorical": {
+  "mis": [
+   {
+    "w": "He is a metaphorical person.",
+    "r": "He often uses metaphorical language.",
+    "why": "Metaphorical describes language or meaning, not a person's character."
+   },
+   {
+    "w": "She spoke metaphorical.",
+    "r": "She spoke metaphorically.",
+    "why": "Use the adverb metaphorically to modify a verb, not the adjective."
+   }
+  ],
+  "u": "Metaphorical describes language or ideas that treat one thing as another to express a meaning, not meant literally: a metaphorical journey. It is the adjective of metaphor, and its adverb is metaphorically. It contrasts with literal. Figurative is the near synonym, but metaphorical points specifically to metaphors, while figurative also includes similes and other figures of speech."
+ },
+ "metaphysical": {
+  "mis": [
+   {
+    "w": "Metaphysical is a branch of philosophy.",
+    "r": "Metaphysics is a branch of philosophy.",
+    "why": "The branch is the noun metaphysics; metaphysical is only the adjective."
+   },
+   {
+    "w": "He studies metaphysic.",
+    "r": "He studies metaphysics.",
+    "why": "The discipline is metaphysics, with a final -s, and takes a singular verb."
+   }
+  ],
+  "u": "Metaphysical is the adjective of metaphysics, the branch of philosophy that asks about being, existence, time and reality beyond what we can observe. It can describe abstract ideas (metaphysical questions) or, in literature, 17th-century poets such as John Donne. It is a formal, intellectual word, and in everyday use it can sound vague or mystical. It is not a synonym of physical."
+ },
+ "meteorology": {
+  "mis": [
+   {
+    "w": "Meteorology is the study about weather.",
+    "r": "Meteorology is the study of weather.",
+    "why": "The noun study is followed by of, not about."
+   },
+   {
+    "w": "He is a meteorology.",
+    "r": "He is a meteorologist.",
+    "why": "The person who works in the field is a meteorologist; meteorology is the science."
+   }
+  ],
+  "u": "Meteorology is the science that studies the atmosphere, especially weather and forecasting. Do not confuse it with meteoritics, the study of meteorites; the Greek word meteoron once meant anything in the sky. A professional is a meteorologist, and on television people may say weatherman or forecaster. Meteorology is an uncountable noun and takes a singular verb."
+ },
+ "metrology": {
+  "mis": [
+   {
+    "w": "Metrology is the study of weather.",
+    "r": "Metrology is the science of measurement.",
+    "why": "Weather is meteorology; metrology is a different word, about measurement."
+   },
+   {
+    "w": "The metrology are important in factories.",
+    "r": "Metrology is important in factories.",
+    "why": "Metrology is singular, so it takes is, not are."
+   }
+  ],
+  "u": "Metrology is the science of measurement, covering units, standards, instruments and how accurate measurements are. It is used in industry, in laboratories and in official standards bodies. Do not confuse it with meteorology, the science of weather, because the spellings look very similar. A specialist is a metrologist. The word is technical and uncountable, so it takes no article before it in general statements."
+ },
+ "microeconomics": {
+  "mis": [
+   {
+    "w": "Microeconomics are difficult.",
+    "r": "Microeconomics is difficult.",
+    "why": "Names of fields ending in -ics are singular and take is."
+   },
+   {
+    "w": "I study a microeconomics.",
+    "r": "I study microeconomics.",
+    "why": "The field name is uncountable and takes no article."
+   }
+  ],
+  "u": "Microeconomics is the branch of economics that looks at the choices of individuals, households and firms, and at how prices are set in particular markets. It contrasts with macroeconomics, which studies whole economies. Like physics, it ends in -s but takes a singular verb. The adjective is microeconomic, as in a microeconomic model. It is a standard university subject."
+ },
+ "microtubule": {
+  "mis": [
+   {
+    "w": "A microtubules is a tiny tube.",
+    "r": "A microtubule is a tiny tube.",
+    "why": "Singular a needs the singular noun microtubule, not microtubules."
+   },
+   {
+    "w": "Microtubule are made from tubulin.",
+    "r": "Microtubules are made of tubulin.",
+    "why": "The plural needs -s and are, and the material takes of or from."
+   }
+  ],
+  "u": "A microtubule is a very thin hollow tube made of tubulin protein, found in the cytoplasm of cells. Microtubules give cells shape, move chromosomes during division and act as tracks for transport inside the cell. The word is a biology term, usually plural when speaking generally. Together with actin filaments they form the cytoskeleton. Do not confuse it with a microtube, a general engineering term."
+ },
+ "midnight": {
+  "mis": [
+   {
+    "w": "I sleep in midnight.",
+    "r": "I go to bed at midnight.",
+    "why": "Midnight as a clock time takes at, not in."
+   },
+   {
+    "w": "He came at the midnight.",
+    "r": "He came at midnight.",
+    "why": "Midnight as a time takes no article after at."
+   }
+  ],
+  "u": "Midnight is twelve o'clock at night, the moment when one day ends and the next begins. It takes at (at midnight), and no article is used in that phrase. It can also describe the middle of the night more loosely: a midnight walk, a midnight snack. Do not use in midnight. It is also a color word, as in midnight blue, a very dark navy."
+ },
+ "migrant": {
+  "mis": [
+   {
+    "w": "He is a migrant to leave his country.",
+    "r": "He is a migrant who left his country.",
+    "why": "A noun like migrant cannot be followed by to plus a verb in this way; use who."
+   },
+   {
+    "w": "Many migrant come here each year.",
+    "r": "Many migrants come here each year.",
+    "why": "Plural subjects with many need the -s plural."
+   }
+  ],
+  "u": "A migrant is a person who moves from one place to another, often to find work or a better life. The word does not say whether someone has settled for good; immigrant stresses arrival in a new country, and emigrant stresses leaving one. Migrant is also used for people who move within a country for seasonal work. It can be an adjective, as in migrant workers."
+ },
+ "militarism": {
+  "mis": [
+   {
+    "w": "The militarism are dangerous.",
+    "r": "Militarism is dangerous.",
+    "why": "Militarism is singular and uncountable, so it takes is."
+   },
+   {
+    "w": "He believes in the militarist.",
+    "r": "He believes in militarism.",
+    "why": "The belief is militarism; a militarist is the person who holds it."
+   }
+  ],
+  "u": "Militarism is the belief that a country should maintain a strong army and use it as the main way to pursue national goals, with military values spreading into politics and daily life. It is usually critical: historians discuss Prussian or Japanese militarism before the world wars. A person who supports it is a militarist. It should not be confused with military, an adjective."
+ },
+ "mineralogist": {
+  "mis": [
+   {
+    "w": "He is a mineralogy.",
+    "r": "He is a mineralogist.",
+    "why": "The person is a mineralogist; mineralogy is the field."
+   },
+   {
+    "w": "A mineralogist studies about rocks.",
+    "r": "A mineralogist studies rocks and minerals.",
+    "why": "Study is transitive, so it takes the object directly without about."
+   }
+  ],
+  "u": "A mineralogist is a scientist who studies minerals: their chemistry, crystal structure, formation and uses. The field is mineralogy, a part of geology. The job differs from a gemologist, who focuses on gemstones, and a petrologist, who studies whole rocks. A mineralogist may work in mining, museums, universities or in research on the Earth's crust."
+ },
+ "mirror": {
+  "mis": [
+   {
+    "w": "I look at me in the mirror.",
+    "r": "I look at myself in the mirror.",
+    "why": "When subject and object are the same, use a reflexive pronoun."
+   },
+   {
+    "w": "She looked at the mirror in her face.",
+    "r": "She looked at her face in the mirror.",
+    "why": "The mirror is the place where the face is seen, so in the mirror comes last."
+   }
+  ],
+  "u": "A mirror is a smooth surface, usually glass, that reflects what is in front of it. People look in or into a mirror, not at it, when checking themselves. A car has a rear-view mirror and wing mirrors. As a verb, mirror means to reflect or copy: the results mirror those of last year. It is used figuratively too, for something that shows a situation exactly."
+ },
+ "misstatement": {
+  "mis": [
+   {
+    "w": "He made a misstatement lie on purpose.",
+    "r": "He made a misstatement by mistake.",
+    "why": "A misstatement is an incorrect statement, not necessarily a lie on purpose."
+   },
+   {
+    "w": "It was a misstate.",
+    "r": "It was a misstatement.",
+    "why": "The noun is misstatement; misstate is the verb."
+   }
+  ],
+  "u": "A misstatement is a statement that is wrong or misleading, whether made by mistake or deliberately. It is common in law, accounting and politics: a material misstatement in a financial report can have serious results. It is more formal than mistake and neutral about intent, unlike lie, which means a deliberate falsehood. The verb is misstate."
+ },
+ "mister": {
+  "mis": [
+   {
+    "w": "Mister Anna Lee is my teacher.",
+    "r": "Ms Anna Lee is my teacher.",
+    "why": "Mister is only for men; a woman is addressed as Ms, Mrs or Miss."
+   },
+   {
+    "w": "Please call me mister.",
+    "r": "Please call me Mr Smith.",
+    "why": "Mister needs a surname after it; used alone it is rude or childish."
+   }
+  ],
+  "u": "Mister is the spoken form of the title Mr, placed before a man's name: Mister Smith. It is more common in writing as the short Mr, with or without a period. Used alone, as in hey, mister, it sounds rude or childlike. In British English it is sometimes used as a nickname. For women, English uses Ms, Mrs or Miss."
+ },
+ "modicum": {
+  "mis": [
+   {
+    "w": "He has a modicum of the money.",
+    "r": "He has a modicum of money.",
+    "why": "A modicum of is followed by an uncountable noun, without the."
+   },
+   {
+    "w": "There were few modicums of hope.",
+    "r": "There was a modicum of hope.",
+    "why": "A modicum is a singular uncountable amount, not a countable plural."
+   }
+  ],
+  "u": "A modicum is a small but acceptable amount of something, usually something good: a modicum of success, a modicum of respect. It is almost always found in the pattern a modicum of followed by an uncountable noun. It is formal and slightly literary, and often used in negative or hopeful sentences, as in without even a modicum of decency. Bit is the plain everyday word."
+ }
+}

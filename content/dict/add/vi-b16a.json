@@ -1,0 +1,752 @@
+{
+ "avoidable": {
+  "mis": [
+   {
+    "w": "The delay was avoidible if we had planned better.",
+    "r": "The delay was avoidable if we had planned better.",
+    "why": "Tính từ này tận cùng bằng -able chứ không phải -ible: avoid + able."
+   },
+   {
+    "w": "These deaths were unavoidable, so the hospital should have acted earlier.",
+    "r": "These deaths were avoidable, so the hospital should have acted earlier.",
+    "why": "Unavoidable nghĩa là không thể tránh được, trái ngược với ý câu cần diễn đạt."
+   }
+  ],
+  "u": "Avoidable chỉ điều xấu lẽ ra có thể ngăn được nếu cẩn thận hơn hoặc chọn khác đi, nên thường hàm ý trách nhiệm: avoidable error, avoidable costs. Từ này hay gặp trong báo cáo về tai nạn, y tế và kinh doanh. Từ trái nghĩa là unavoidable, dùng cho điều không ai ngăn được. Preventable gần nghĩa, nhưng avoidable còn gồm cả những thứ bạn đơn giản có thể tránh xa."
+ },
+ "award": {
+  "mis": [
+   {
+    "w": "She received a award for her research.",
+    "r": "She received an award for her research.",
+    "why": "Award bắt đầu bằng âm nguyên âm nên mạo từ phải là an."
+   },
+   {
+    "w": "He won the award of best actor.",
+    "r": "He won the award for best actor.",
+    "why": "Dùng for để nêu điều mà giải thưởng ghi nhận."
+   }
+  ],
+  "u": "Award là thứ được trao để ghi nhận thành tích, thường trong một buổi lễ, có thể là cúp, giấy chứng nhận hoặc tiền. Bạn win, receive hoặc get một giải, còn điều được tôn vinh đi sau for: an award for bravery. Nghĩa rộng hơn prize, vốn gợi một cuộc thi có người thắng, và ít mang tính vật chất hơn trophy. Award-winning dùng làm tính từ trước danh từ."
+ },
+ "awful": {
+  "mis": [
+   {
+    "w": "I feel awfully today, so I will stay home.",
+    "r": "I feel awful today, so I will stay home.",
+    "why": "Sau feel (động từ nối) phải dùng tính từ awful chứ không dùng trạng từ."
+   },
+   {
+    "w": "The view from the top was awful, so we took many photos.",
+    "r": "The view from the top was amazing, so we took many photos.",
+    "why": "Awful nghĩa là rất tệ, không phải đầy kinh ngạc thán phục."
+   }
+  ],
+  "u": "Awful nghĩa là rất tệ hoặc khó chịu, người bản xứ dùng thoải mái cho thời tiết, đồ ăn, tin tức hay cảm giác của mình. Xưa kia nó từng mang nghĩa gợi sự kính sợ, nhưng nghĩa đó nay hiếm, nên đừng dùng để khen. An awful lot of là cách nói thân mật cho rất nhiều. Terrible tương tự, còn awful nghe nhẹ hơn và đời thường hơn một chút."
+ },
+ "bacteriology": {
+  "mis": [
+   {
+    "w": "She studies bacteriologies at university.",
+    "r": "She studies bacteriology at university.",
+    "why": "Tên các ngành khoa học là danh từ không đếm được nên ở đây bacteriology không có số nhiều."
+   },
+   {
+    "w": "Bacteriology is the study about bacteria.",
+    "r": "Bacteriology is the study of bacteria.",
+    "why": "Study đi với of trước đối tượng được nghiên cứu."
+   }
+  ],
+  "u": "Bacteriology là ngành khoa học nghiên cứu vi khuẩn, nhất là loại gây bệnh. Đây là danh từ không đếm được, thường thấy trong bối cảnh học thuật hoặc y khoa: a bacteriology lab, a course in bacteriology. Người làm nghề này là bacteriologist, còn tính từ là bacteriological. Phạm vi hẹp hơn microbiology, ngành này còn gồm cả virus và nấm."
+ },
+ "bail": {
+  "mis": [
+   {
+    "w": "He paid a bail to leave jail.",
+    "r": "He paid bail to leave jail.",
+    "why": "Theo nghĩa pháp lý này bail là danh từ không đếm được nên không dùng mạo từ."
+   },
+   {
+    "w": "She was released with bail until the trial.",
+    "r": "She was released on bail until the trial.",
+    "why": "Cụm cố định là on bail chứ không phải with bail."
+   }
+  ],
+  "u": "Bail là khoản tiền, hoặc lời hứa nộp tiền, cho phép người bị buộc tội được tự do cho đến khi xét xử. Đây là danh từ không đếm được và đi với những động từ cố định: thẩm phán grant hoặc deny bail, bị cáo post bail. Người ta được out on bail, còn kẻ trốn phiên tòa là jump bail. Trong cụm bail out, từ này còn nghĩa là cứu một công ty đang thất bại."
+ },
+ "ballot": {
+  "mis": [
+   {
+    "w": "Many people casted a ballot early this year.",
+    "r": "Many people cast a ballot early this year.",
+    "why": "Cast là động từ bất quy tắc: dạng quá khứ cũng là cast."
+   },
+   {
+    "w": "The union voted for secret ballot on the pay offer.",
+    "r": "The union voted by secret ballot on the pay offer.",
+    "why": "Dùng by secret ballot để nói về cách thức bỏ phiếu."
+   }
+  ],
+  "u": "Ballot là tờ phiếu, hoặc cả hệ thống, dùng để bầu cử, thường kín. Bạn cast a ballot, bỏ vào ballot box, rồi nhân viên kiểm các ballots. Spoiled ballot là phiếu điền sai. Ballot nhấn vào hành động và tờ phiếu, còn vote có thể là một lựa chọn hoặc kết quả, và poll nhấn vào sự kiện bầu cử."
+ },
+ "bark": {
+  "mis": [
+   {
+    "w": "The dog barked me when I came in.",
+    "r": "The dog barked at me when I came in.",
+    "why": "Bark cần giới từ at trước người hoặc vật mà tiếng sủa nhắm tới."
+   },
+   {
+    "w": "The dog is barking since this morning.",
+    "r": "The dog has been barking since this morning.",
+    "why": "Since với hành động còn tiếp diễn cần thì hiện tại hoàn thành tiếp diễn, không phải hiện tại tiếp diễn."
+   }
+  ],
+  "u": "Bark là tiếng ngắn, to, gắt mà chó phát ra, và khi là động từ nó đi với at chỉ đối tượng: the dog barked at the postman. Người cũng có thể bark, nghĩa là nói bằng giọng cộc cằn, ngắn gọn, thường để ra lệnh: the sergeant barked commands. Bark nghe hung hăng hơn yap, vốn là tiếng the thé gây khó chịu của chó nhỏ."
+ },
+ "bathroom": {
+  "mis": [
+   {
+    "w": "Can I go to bathroom, please?",
+    "r": "Can I go to the bathroom, please?",
+    "why": "Bathroom là danh từ đếm được và ở đây cần mạo từ the."
+   },
+   {
+    "w": "There are two bathroom in my house.",
+    "r": "There are two bathrooms in my house.",
+    "why": "Sau two, danh từ đếm được phải ở dạng số nhiều."
+   }
+  ],
+  "u": "Bathroom là phòng có bồn tắm hoặc vòi sen, bồn rửa và thường cả toilet, nhưng trong tiếng Anh Mỹ nó còn là cách nói lịch sự cho nhà vệ sinh ở bất cứ đâu: Where is the bathroom? Tiếng Anh Anh thường nói toilet, còn nhà vệ sinh công cộng ở Mỹ là restroom. Go to the bathroom là cách nói tế nhị cho việc đi vệ sinh."
+ },
+ "belong": {
+  "mis": [
+   {
+    "w": "This book is belong to me.",
+    "r": "This book belongs to me.",
+    "why": "Belong đã là động từ nên không thêm be; với chủ ngữ số ít dùng belongs."
+   },
+   {
+    "w": "This house is belonged to my family.",
+    "r": "This house belongs to my family.",
+    "why": "Belong không bao giờ dùng ở thể bị động."
+   }
+  ],
+  "u": "Belong có hai cách dùng chính. Với to, nó chỉ quyền sở hữu (the bag belongs to me) hoặc tư cách thành viên (she belongs to the choir). Với trạng từ hay nơi chốn, nó nói vật nên để ở đâu hoặc hợp với đâu: the books belong on that shelf. Nó còn diễn tả cảm giác được chấp nhận, như feel that you belong. Đây là động từ chỉ trạng thái nên tránh dạng tiếp diễn và bị động."
+ },
+ "bicycle": {
+  "mis": [
+   {
+    "w": "I go to school by a bicycle.",
+    "r": "I go to school by bicycle.",
+    "why": "Với by chỉ phương tiện, dùng danh từ trơn, không có mạo từ."
+   },
+   {
+    "w": "He drove his bicycle to work.",
+    "r": "He rode his bicycle to work.",
+    "why": "Với xe đạp dùng ride; drive dành cho ô tô và các phương tiện tương tự."
+   }
+  ],
+  "u": "Bicycle là phương tiện hai bánh bạn đạp bằng chân. Khi nói chuyện hầu hết mọi người dùng bike, còn bicycle để dành cho văn viết trang trọng, biển báo và cửa hàng: bicycle lane, bicycle helmet. Bạn ride nó, để vào rack, và khóa vào cột. Cycle cũng là động từ nghĩa là đi bằng xe đạp, như she cycles to work."
+ },
+ "biochemist": {
+  "mis": [
+   {
+    "w": "She is biochemist at the lab.",
+    "r": "She is a biochemist at the lab.",
+    "why": "Chức danh nghề nghiệp ở số ít cần mạo từ a."
+   },
+   {
+    "w": "My brother wants to be a biochemistry.",
+    "r": "My brother wants to be a biochemist.",
+    "why": "Biochemistry là môn học; người làm nghề là biochemist."
+   }
+  ],
+  "u": "Biochemist là nhà khoa học nghiên cứu các quá trình hóa học bên trong sinh vật, ví dụ tế bào tạo năng lượng ra sao hay thuốc tác động lên cơ thể thế nào. Môn học là biochemistry, còn tính từ là biochemical. Biochemist làm việc ở đại học, bệnh viện và ngành dược. Khi nêu nghề nghiệp hãy dùng a phía trước: she is a biochemist."
+ },
+ "biologically": {
+  "mis": [
+   {
+    "w": "Biological, men and women are different.",
+    "r": "Biologically, men and women are different.",
+    "why": "Cần trạng từ để bổ nghĩa cả câu; biological là tính từ."
+   },
+   {
+    "w": "She is biologically mother of the child.",
+    "r": "She is the biological mother of the child.",
+    "why": "Trước danh từ phải dùng tính từ biological, không dùng trạng từ."
+   }
+  ],
+  "u": "Biologically là trạng từ nghĩa là xét về mặt sinh học hay các quá trình sống. Nó thường mở đầu câu để giới hạn nhận định trong phạm vi cơ thể, như biologically, humans need sleep. Nó cũng bổ nghĩa cho tính từ: biologically related, biologically active. Muốn miêu tả danh từ thì đổi sang tính từ, như a biological parent. Đây là từ trang trọng, mang tính khoa học."
+ },
+ "biosphere": {
+  "mis": [
+   {
+    "w": "The biospheres are very fragile.",
+    "r": "The biosphere is very fragile.",
+    "why": "Khi chỉ toàn bộ vùng sự sống của Trái Đất, biosphere ở số ít."
+   },
+   {
+    "w": "Biosphere is the science of living things.",
+    "r": "Biology is the science of living things.",
+    "why": "Biosphere là vùng nơi sự sống tồn tại, không phải một ngành khoa học."
+   }
+  ],
+  "u": "Biosphere là lớp mỏng của Trái Đất, gồm đất, nước và không khí, nơi có sự sống. Đây là từ chỉ bức tranh toàn cục, chủ yếu ở số ít và đi sau the: pollution threatens the biosphere. Biosphere reserve là khu bảo tồn được chọn để cân bằng giữa thiên nhiên và hoạt động con người. Đừng nhầm với biology, ngành khoa học nghiên cứu sự sống, hay ecosystem, vốn là một cộng đồng nhỏ hơn nhiều."
+ },
+ "biosynthesis": {
+  "mis": [
+   {
+    "w": "The biosynthesis of a protein happen in the cell.",
+    "r": "The biosynthesis of a protein happens in the cell.",
+    "why": "Chủ ngữ biosynthesis ở số ít nên động từ cần thêm -s."
+   },
+   {
+    "w": "Biosynthesis is the breaking down of molecules.",
+    "r": "Biosynthesis is the building of molecules.",
+    "why": "Biosynthesis là quá trình tạo hợp chất; phân hủy chúng gọi là catabolism."
+   }
+  ],
+  "u": "Biosynthesis là quá trình tế bào sống tạo ra phân tử phức tạp từ phân tử đơn giản hơn nhờ enzyme. Đây là thuật ngữ khoa học không đếm được, thường theo sau là of cộng sản phẩm: the biosynthesis of proteins. Người viết cũng đặt sản phẩm lên trước, như cholesterol biosynthesis. Đó là mặt xây dựng của chuyển hóa, ngược với sự phân hủy gọi là catabolism."
+ },
+ "bioterrorism": {
+  "mis": [
+   {
+    "w": "Many bioterrorisms happened last decade.",
+    "r": "Several acts of bioterrorism happened last decade.",
+    "why": "Bioterrorism là danh từ không đếm được; muốn đếm hãy dùng acts of."
+   },
+   {
+    "w": "The bioterrorism was arrested at the airport.",
+    "r": "The bioterrorist was arrested at the airport.",
+    "why": "Người thực hiện là bioterrorist; bioterrorism là hoạt động đó."
+   }
+  ],
+  "u": "Bioterrorism là việc cố ý phát tán vi trùng, độc tố hay virus có hại để làm người ta hoảng sợ hoặc bị thương. Đây là danh từ không đếm được nên muốn đếm hãy dùng acts of hoặc threats of, còn người gây ra là bioterrorist. Từ này chủ yếu xuất hiện trong tin tức, an ninh và y tế công cộng. Nghĩa hẹp hơn terrorism nói chung, và liên quan đến chiến tranh sinh học do các quốc gia tiến hành."
+ },
+ "birth": {
+  "mis": [
+   {
+    "w": "She was given birth to a boy last night.",
+    "r": "She gave birth to a boy last night.",
+    "why": "Give birth to dùng ở thể chủ động: người mẹ là người thực hiện hành động."
+   },
+   {
+    "w": "My birth is on the fifth of June.",
+    "r": "My birthday is on the fifth of June.",
+    "why": "Birth là sự kiện được sinh ra; ngày kỷ niệm hằng năm là birthday."
+   }
+  ],
+  "u": "Birth là sự kiện một em bé chào đời, và xuất hiện trong các cụm cố định: give birth to a child, date of birth, at birth, since birth. Người mẹ give birth, chứ không bị động. Từ này còn dùng cho sự khởi đầu, như the birth of a nation. Đừng dùng cho ngày kỷ niệm hằng năm, đó là birthday."
+ },
+ "birthday": {
+  "mis": [
+   {
+    "w": "My birthday is in 5 May.",
+    "r": "My birthday is on 5 May.",
+    "why": "Dùng on với ngày cụ thể và in chỉ dùng với tháng."
+   },
+   {
+    "w": "We will make a birthday party for him.",
+    "r": "We will have a birthday party for him.",
+    "why": "Động từ tự nhiên cho một bữa tiệc là have, throw hoặc hold, không phải make."
+   }
+  ],
+  "u": "Birthday là ngày kỷ niệm hằng năm của ngày một người ra đời. Bạn nói happy birthday để chúc mừng, còn người đó tổ chức tiệc, nhận quà và thổi nến trên bánh. Dùng on với ngày cụ thể (on 5 May) và in chỉ với tháng. Birthday là chính ngày đó, còn birth là sự kiện được sinh ra."
+ },
+ "blend": {
+  "mis": [
+   {
+    "w": "Blend the flour to the butter slowly.",
+    "r": "Blend the flour with the butter slowly.",
+    "why": "Blend đi với with (hoặc into) cho thành phần thứ hai, không dùng to."
+   },
+   {
+    "w": "She easily blended in the crowd.",
+    "r": "She easily blended into the crowd.",
+    "why": "Phải nói blend into hoặc blend in with; blend in đứng một mình thì không có tân ngữ."
+   }
+  ],
+  "u": "Blend nghĩa là trộn các thứ kỹ đến mức thành một khối đồng nhất, trong nấu ăn, màu sắc, âm thanh hay ý tưởng: blend the eggs with the sugar. Khi không có tân ngữ, nó có thể nghĩa là trông hoặc nghe giống môi trường xung quanh đến mức không ai để ý: blend in with the crowd. Blend kỹ hơn mix, và thường gợi kết quả hài hòa."
+ },
+ "blow": {
+  "mis": [
+   {
+    "w": "The wind blowed the leaves away.",
+    "r": "The wind blew the leaves away.",
+    "why": "Blow là động từ bất quy tắc: quá khứ là blew, phân từ là blown."
+   },
+   {
+    "w": "She blew the candles off and made a wish.",
+    "r": "She blew the candles out and made a wish.",
+    "why": "Dùng blow out để thổi tắt ngọn lửa."
+   }
+  ],
+  "u": "Blow nghĩa là làm cho không khí chuyển động, do gió hoặc do hơi thở của bạn. Gió blows, bạn blow vào món súp nóng cho nguội, và trẻ con blow up bóng bay. Các dạng quá khứ là bất quy tắc: blew và blown. Nhiều cụm động từ làm nghĩa đổi hẳn: blow out a candle, blow up a bridge, blow over khi rắc rối qua đi."
+ },
+ "board": {
+  "mis": [
+   {
+    "w": "The teacher wrote the answer in the board.",
+    "r": "The teacher wrote the answer on the board.",
+    "why": "Bề mặt đi với on, không dùng in."
+   },
+   {
+    "w": "The teacher is writing on the board with a chalk.",
+    "r": "The teacher is writing on the board with chalk.",
+    "why": "Ở đây chalk là danh từ không đếm được nên không có mạo từ."
+   }
+  ],
+  "u": "Theo nghĩa này, board là một bề mặt phẳng để viết hoặc ghim thông tin, như bảng trong lớp học hay bảng ghim thông báo ở văn phòng. Bạn viết lên nó, dùng on chứ không phải in. Whiteboard dùng bút lông còn blackboard dùng phấn. Board còn nhiều nghĩa khác, như ban lãnh đạo hay tấm gỗ, nên cần dựa vào ngữ cảnh."
+ },
+ "boardinghouse": {
+  "mis": [
+   {
+    "w": "We booked a luxury boardinghouse with a spa.",
+    "r": "We booked a luxury hotel with a spa.",
+    "why": "Boardinghouse là nhà riêng giản dị cho thuê phòng, không phải khách sạn sang trọng."
+   },
+   {
+    "w": "He lives at boardinghouse since 2010.",
+    "r": "He has lived in a boardinghouse since 2010.",
+    "why": "Dùng thì hiện tại hoàn thành với since và thêm mạo từ a."
+   }
+  ],
+  "u": "Boardinghouse là nhà riêng nơi khách trả tiền thuê phòng và thường cả bữa ăn, thường ở nhiều tuần hay nhiều tháng. Từ này gợi cảm giác thuộc về quá khứ, gắn với công nhân và sinh viên thời xưa. Nó rẻ và thân mật hơn khách sạn, và khác guesthouse, vốn thường dành cho kỳ nghỉ ngắn ngày. Người phụ nữ điều hành nơi đó gọi là landlady."
+ },
+ "bodywork": {
+  "mis": [
+   {
+    "w": "My car needs two bodyworks.",
+    "r": "My car needs a lot of bodywork.",
+    "why": "Bodywork là danh từ không đếm được nên không có số nhiều hay số đếm."
+   },
+   {
+    "w": "The mechanic repaired the bodywork of the engine.",
+    "r": "The mechanic repaired the engine.",
+    "why": "Bodywork là lớp vỏ ngoài của xe, không phải động cơ."
+   }
+  ],
+  "u": "Bodywork là lớp vỏ kim loại hoặc nhựa bên ngoài của xe, không phải động cơ hay nội thất. Đây là danh từ không đếm được: the bodywork was scratched, a garage that does bodywork. Sửa chữa và sơn lớp vỏ đó là công việc bodywork. Từ này chủ yếu dùng trong tiếng Anh Anh. Tiếng Anh Mỹ thường nói the body of the car hoặc auto body."
+ },
+ "bone": {
+  "mis": [
+   {
+    "w": "He broke his arm's bone in the fall.",
+    "r": "He broke a bone in his arm in the fall.",
+    "why": "Mô tả vị trí bằng in his arm, không dùng sở hữu cách."
+   },
+   {
+    "w": "I have a fish bone stuck on my throat.",
+    "r": "I have a fish bone stuck in my throat.",
+    "why": "Vật mắc bên trong cổ họng dùng giới từ in."
+   }
+  ],
+  "u": "Bone là một trong những mảnh cứng tạo nên bộ xương. Nó đếm được (she has a broken bone) nhưng cũng dùng cho chất liệu nói chung: bone is mostly calcium. Người ta break, fracture hoặc set a bone. Meat on the bone và fish bones là các cụm hay gặp trong ăn uống. A bone to pick with someone là thành ngữ chỉ điều muốn phàn nàn."
+ },
+ "borrow": {
+  "mis": [
+   {
+    "w": "Can you borrow me your pen?",
+    "r": "Can you lend me your pen?",
+    "why": "Người cho mượn dùng lend; người mượn dùng borrow."
+   },
+   {
+    "w": "I borrowed my friend twenty dollars.",
+    "r": "I borrowed twenty dollars from my friend.",
+    "why": "Borrow đi với from trước người cho mượn."
+   }
+  ],
+  "u": "Borrow nghĩa là lấy một thứ của ai đó với lời hứa sẽ trả lại. Bạn borrow from người cho mượn: she borrowed a book from the library. Nó trái nghĩa với lend, mô tả người cho: please lend me your pen. Người học hay nhầm hai từ này. Tiền borrowed có thể phải trả lãi, còn ý tưởng borrowed gợi rằng nó không nguyên bản."
+ },
+ "boss": {
+  "mis": [
+   {
+    "w": "The boss asked me do overtime.",
+    "r": "The boss asked me to do overtime.",
+    "why": "Ask someone đi với to cộng động từ nguyên mẫu."
+   },
+   {
+    "w": "I will tell about it to my boss.",
+    "r": "I will tell my boss about it.",
+    "why": "Tell nhận người nghe trực tiếp, không có to."
+   }
+  ],
+  "u": "Boss là người chỉ đạo công việc của bạn và có quyền hơn bạn. Từ này thân mật và phổ biến trong lời nói, còn manager hay supervisor nghe trang trọng hơn. Nhân viên nói my boss mà không cần nêu tên, và người bossy là người ra lệnh quá nhiều. Boss cũng có thể là động từ: boss someone around nghĩa là cứ bảo người ta phải làm gì."
+ },
+ "botanist": {
+  "mis": [
+   {
+    "w": "She is a botanic who studies tropical flowers.",
+    "r": "She is a botanist who studies tropical flowers.",
+    "why": "Botanic là tính từ; người làm nghề là botanist."
+   },
+   {
+    "w": "My uncle is a botany at the museum.",
+    "r": "My uncle is a botanist at the museum.",
+    "why": "Botany là môn học, còn người thì cần đuôi -ist."
+   }
+  ],
+  "u": "Botanist là nhà khoa học nghiên cứu thực vật, gồm cách chúng lớn lên, sinh sản và liên hệ với môi trường. Lĩnh vực là botany và tính từ là botanical, như botanical gardens. Botanist làm việc ở đại học, bảo tàng và các tổ chức bảo tồn, còn amateur botanist nghiên cứu cây cỏ như một thú vui. Người làm vườn chăm sóc cây, nhưng botanist thì nghiên cứu chúng."
+ },
+ "bottom": {
+  "mis": [
+   {
+    "w": "The answer is in the bottom of the page.",
+    "r": "The answer is at the bottom of the page.",
+    "why": "Dùng at cho vị trí ở cuối trang và giữ mạo từ the."
+   },
+   {
+    "w": "The key fell to bottom of the lake.",
+    "r": "The key fell to the bottom of the lake.",
+    "why": "Bottom cần mạo từ the trước of the lake."
+   }
+  ],
+  "u": "Bottom là phần thấp nhất của một vật, hoặc bề mặt mà vật đó tựa lên: the bottom of the page, the bottom of a glass. Dùng at với vị trí và to khi vật di chuyển đến đó. Nó còn nghĩa là cuối bảng xếp hạng (bottom of the class) và có trong thành ngữ như rock bottom, mức rất thấp, và the bottom line, điều cốt lõi."
+ },
+ "bounce": {
+  "mis": [
+   {
+    "w": "She bounced back after to lose her job.",
+    "r": "She bounced back after losing her job.",
+    "why": "Sau after dùng dạng -ing, không dùng to cộng động từ."
+   },
+   {
+    "w": "The light bounced of the mirror.",
+    "r": "The light bounced off the mirror.",
+    "why": "Dùng off cho bề mặt đẩy vật trở lại."
+   }
+  ],
+  "u": "Bounce diễn tả việc nảy ngược lên sau khi chạm một bề mặt, như quả bóng. Trong đời thường nó còn chỉ sự hồi phục: thị trường bounce back, và con người bounce back sau bệnh tật hay thất bại. Bounce ideas off someone nghĩa là thử ý tưởng qua trò chuyện. Với bề mặt dùng off: the sound bounced off the walls. Bounce gợi sự phục hồi nhanh và dẻo dai hơn recover."
+ },
+ "bowl": {
+  "mis": [
+   {
+    "w": "I ate a bowl rice for lunch.",
+    "r": "I ate a bowl of rice for lunch.",
+    "why": "Nêu thứ chứa bên trong bằng of sau vật đựng."
+   },
+   {
+    "w": "She poured the soup into a plate.",
+    "r": "She poured the soup into a bowl.",
+    "why": "Đĩa phẳng không đựng được chất lỏng; súp để trong bowl."
+   }
+  ],
+  "u": "Bowl là vật đựng tròn, mở miệng, dùng cho thức ăn hoặc chất lỏng, sâu hơn cái đĩa. Nó cũng dùng để đo lượng bên trong: a bowl of rice, two bowls of soup. Mỗi loại bowl có việc riêng, như mixing bowl để làm bánh hay fruit bowl đặt trên bàn. Ngũ cốc và súp để trong bowls, còn bít tết đặt trên plates."
+ },
+ "breach": {
+  "mis": [
+   {
+    "w": "There was a breach on the contract.",
+    "r": "There was a breach of the contract.",
+    "why": "Danh từ breach đi với of trước quy tắc hay thỏa thuận bị vi phạm."
+   },
+   {
+    "w": "The company did a breach of the law.",
+    "r": "The company committed a breach of the law.",
+    "why": "Động từ thường đi với breach là commit, không phải do."
+   }
+  ],
+  "u": "Breach là việc không tuân thủ một đạo luật, quy tắc hay thỏa thuận, như breach of contract hay security breach. Nó luôn cần of trước điều bị vi phạm. Từ này nghe trang trọng và hay gặp trong luật, kinh doanh và CNTT: a data breach làm lộ thông tin riêng tư. Người ta commit hoặc be in breach of điều gì đó. Mức độ mạnh hơn một lỗi thông thường."
+ },
+ "brick": {
+  "mis": [
+   {
+    "w": "The wall was built by bricks.",
+    "r": "The wall was built of bricks.",
+    "why": "Dùng of hoặc from cho vật liệu, không dùng by."
+   },
+   {
+    "w": "We need three brick for the path.",
+    "r": "We need three bricks for the path.",
+    "why": "Sau số đếm, danh từ đếm được phải ở số nhiều."
+   }
+  ],
+  "u": "Brick là khối đất sét nung cứng dùng để xây tường và nhà. Nó đếm được khi bạn đếm từng viên (we need fifty bricks) và thường không đếm được khi chỉ vật liệu: a house made of brick. Nó cũng đóng vai tính từ trong brick wall và brick house. Brick by brick nghĩa là làm việc gì đó chậm rãi, từng bước nhỏ một."
+ },
+ "brimstone": {
+  "mis": [
+   {
+    "w": "The brimstones smelled terrible.",
+    "r": "The brimstone smelled terrible.",
+    "why": "Brimstone là chất không đếm được nên không có số nhiều."
+   },
+   {
+    "w": "Brimstone is the normal word in a modern chemistry lab.",
+    "r": "Sulfur is the normal word in a modern chemistry lab.",
+    "why": "Brimstone là từ cổ, mang sắc thái Kinh Thánh; khoa học dùng sulfur."
+   }
+  ],
+  "u": "Brimstone là từ cổ chỉ lưu huỳnh, chất màu vàng cháy với mùi hắc. Ngày nay nó chủ yếu xuất hiện trong cụm fire and brimstone, bắt nguồn từ Kinh Thánh và nói về địa ngục hay sự trừng phạt của thần linh. Một fire-and-brimstone sermon là bài giảng dữ dội về tội lỗi. Trong khoa học và đời sống hãy dùng sulfur."
+ },
+ "broadband": {
+  "mis": [
+   {
+    "w": "We have a broadband in our house.",
+    "r": "We have broadband in our house.",
+    "why": "Broadband là danh từ không đếm được và không dùng mạo từ."
+   },
+   {
+    "w": "The broadband here is very slowly.",
+    "r": "The broadband here is very slow.",
+    "why": "Sau be dùng tính từ slow, không dùng trạng từ."
+   }
+  ],
+  "u": "Broadband là kết nối internet nhanh, luôn bật, thường qua cáp, cáp quang hoặc đường dây điện thoại, khác với dial-up cũ. Đây là danh từ không đếm được: do you have broadband at home? Bạn cũng miêu tả nó theo tốc độ hoặc nhà cung cấp: fast broadband, a broadband package. Từ này có thể đóng vai tính từ, như broadband connection. Người ta so sánh các gói broadband theo tốc độ và giá."
+ },
+ "bronchus": {
+  "mis": [
+   {
+    "w": "The doctor checked both bronchus.",
+    "r": "The doctor checked both bronchi.",
+    "why": "Số nhiều của bronchus là bronchi."
+   },
+   {
+    "w": "She has a bronchus infection.",
+    "r": "She has a bronchial infection.",
+    "why": "Dùng tính từ bronchial trước một danh từ khác."
+   }
+  ],
+  "u": "Bronchus là một trong hai ống dẫn khí chính tách ra từ khí quản và dẫn vào phổi. Số nhiều là bronchi, còn tính từ là bronchial, như bronchial tubes. Mỗi bronchus chia thành các nhánh nhỏ hơn gọi là bronchioles. Từ này thuộc giải phẫu và hiếm gặp ngoài y khoa. Bronchitis là chứng viêm các ống này."
+ },
+ "burn": {
+  "mis": [
+   {
+    "w": "The toast smells burn.",
+    "r": "The toast smells burnt.",
+    "why": "Sau smells cần tính từ: burnt hoặc burned."
+   },
+   {
+    "w": "She burned her tongue by hot tea.",
+    "r": "She burned her tongue on hot tea.",
+    "why": "Dùng on khi chạm vào vật nóng."
+   }
+  ],
+  "u": "Burn nghĩa là làm hỏng hoặc phá hủy bằng lửa hay nhiệt. Nó có thể có tân ngữ (he burned the letter) hoặc không (the wood burned for hours). Quá khứ là burned trong tiếng Anh Mỹ và burnt trong tiếng Anh Anh, và burnt rất hay làm tính từ. Burn down là cháy rụi hoàn toàn, burn out là kiệt sức, và burn còn là vết bỏng."
+ },
+ "button": {
+  "mis": [
+   {
+    "w": "Please push the button of start.",
+    "r": "Please push the start button.",
+    "why": "Trong tiếng Anh từ bổ nghĩa đứng trước danh từ, không dùng of sau nó."
+   },
+   {
+    "w": "I sewed the button in my shirt.",
+    "r": "I sewed the button on my shirt.",
+    "why": "Cúc áo được gắn lên áo nên dùng on, không dùng in."
+   }
+  ],
+  "u": "Button là chiếc cúc nhỏ khâu trên quần áo để cài, hoặc bộ phận của máy móc hay màn hình mà bạn bấm để khởi động điều gì đó. Bạn press hoặc push a button, còn button up nghĩa là cài áo khoác hay sơ mi. Nó còn có trong belly button, rốn. Switch thì gạt, knob thì xoay, còn button thì bấm."
+ },
+ "cardiomyopathy": {
+  "mis": [
+   {
+    "w": "He suffers cardiomyopathy and takes pills.",
+    "r": "He suffers from cardiomyopathy and takes pills.",
+    "why": "Suffer cần from trước tên bệnh."
+   },
+   {
+    "w": "Cardiomyopathy is a heart attack caused by a blocked artery.",
+    "r": "Cardiomyopathy is a disease of the heart muscle.",
+    "why": "Nhồi máu cơ tim do động mạch tắc; cardiomyopathy làm yếu chính cơ tim."
+   }
+  ],
+  "u": "Cardiomyopathy là bệnh khiến cơ tim yếu đi, dày lên hoặc cứng lại và bơm máu kém. Nó có nhiều loại đặt tên theo cách cơ tim thay đổi, như dilated hoặc hypertrophic cardiomyopathy. Bệnh có thể di truyền hoặc do nhiễm trùng và các nguyên nhân khác. Từ này mang tính y khoa và thường không đếm được, tuy cardiomyopathies xuất hiện khi liệt kê các loại."
+ },
+ "care": {
+  "mis": [
+   {
+    "w": "She takes care about her mother.",
+    "r": "She takes care of her mother.",
+    "why": "Cụm cố định là take care of."
+   },
+   {
+    "w": "She gave her plants many cares.",
+    "r": "She gave her plants a lot of care.",
+    "why": "Theo nghĩa này care không đếm được nên dùng much hoặc a lot of."
+   }
+  ],
+  "u": "Care ở đây là công việc chăm sóc người, vật nuôi hay đồ vật để chúng khỏe mạnh hoặc ở tình trạng tốt: child care, medical care, plant care. Nó không đếm được. Take care of nghĩa là trông nom, còn handle with care nghĩa là cẩn thận nhẹ tay. Là động từ, care for someone có thể là chăm sóc hoặc quý mến họ. Care còn chỉ nỗi lo, nhưng nghĩa này ít gặp hơn."
+ },
+ "careful": {
+  "mis": [
+   {
+    "w": "Be careful for the hot water.",
+    "r": "Be careful with the hot water.",
+    "why": "Careful đi với with hoặc of, không dùng for."
+   },
+   {
+    "w": "She is a carefull driver.",
+    "r": "She is a careful driver.",
+    "why": "Tính từ này chỉ có một chữ l ở cuối."
+   }
+  ],
+  "u": "Careful miêu tả người suy nghĩ về việc mình đang làm để tránh sai sót hay tổn hại, hoặc công việc được làm như vậy. Sau nó là with (vật), about (quyết định), of (mối nguy) hoặc to cộng động từ: be careful not to spill it. Nó khác cautious, vốn nhấn mạnh việc tránh rủi ro. Careful driver, careful planning và careful consideration là những cặp từ hay gặp."
+ },
+ "carefully": {
+  "mis": [
+   {
+    "w": "Please drive careful in the rain.",
+    "r": "Please drive carefully in the rain.",
+    "why": "Động từ được bổ nghĩa bằng trạng từ nên dùng carefully."
+   },
+   {
+    "w": "Be carefully with the glass.",
+    "r": "Be careful with the glass.",
+    "why": "Sau be cần dùng tính từ careful."
+   }
+  ],
+  "u": "Carefully là trạng từ của careful. Nó miêu tả cách một hành động được làm, với sự chú ý và tập trung: read the instructions carefully, drive carefully. Nó thường đứng sau động từ, hoặc trước phân từ quá khứ: a carefully planned trip. Đừng dùng sau be; ở đó cần careful. Closely và attentively có phần chồng nghĩa, nhưng carefully là từ chung nhất."
+ },
+ "carpet": {
+  "mis": [
+   {
+    "w": "We bought a new carpets for the room.",
+    "r": "We bought a new carpet for the room.",
+    "why": "A đi với danh từ số ít nên giữ carpet ở số ít."
+   },
+   {
+    "w": "The children are sitting on carpet.",
+    "r": "The children are sitting on the carpet.",
+    "why": "Tấm thảm cụ thể đã biết cần mạo từ the."
+   }
+  ],
+  "u": "Carpet là lớp phủ dày làm từ sợi dệt hoặc chần, trải kín cả sàn, hoặc một tấm thảm lớn. Nó đếm được khi là một tấm riêng và không đếm được khi chỉ vật liệu: we need new carpet. Rug nhỏ hơn và để rời. The red carpet dùng cho sự đón tiếp đặc biệt, còn sweep something under the carpet nghĩa là che giấu vấn đề."
+ },
+ "cartography": {
+  "mis": [
+   {
+    "w": "She works as a cartography.",
+    "r": "She works as a cartographer.",
+    "why": "Người làm nghề là cartographer; cartography là lĩnh vực."
+   },
+   {
+    "w": "Cartographies is a difficult subject.",
+    "r": "Cartography is a difficult subject.",
+    "why": "Tên lĩnh vực không đếm được và đi với động từ số ít."
+   }
+  ],
+  "u": "Cartography là nghệ thuật và khoa học làm bản đồ và hải đồ. Nó bao gồm khảo sát, thiết kế và ngày nay là các công cụ số như GIS. Người làm nghề là cartographer, còn tính từ là cartographic. Đây là danh từ không đếm được nên không cần số nhiều. Từ này dùng trong bối cảnh chuyên môn, còn mapmaking là từ đồng nghĩa giản dị hằng ngày."
+ },
+ "castle": {
+  "mis": [
+   {
+    "w": "We visited a castle in the hill.",
+    "r": "We visited a castle on the hill.",
+    "why": "Công trình trên đỉnh đồi dùng on."
+   },
+   {
+    "w": "The knights lived in a castel.",
+    "r": "The knights lived in a castle.",
+    "why": "Chú ý chính tả: castle kết thúc bằng -tle, chữ t câm."
+   }
+  ],
+  "u": "Castle là công trình lớn thời trung cổ, xây kiên cố với tường dày và tháp, để bảo vệ lãnh chúa và người dân trước cuộc tấn công. Nó đồng thời là nhà của gia đình quý tộc. Người ta miêu tả castle qua tường, tháp và hào nước. Fortress thuần quân sự hơn, còn palace là dinh thự nguy nga không có mục đích phòng thủ."
+ },
+ "causality": {
+  "mis": [
+   {
+    "w": "Hundreds of causalities were reported after the flood.",
+    "r": "Hundreds of casualties were reported after the flood.",
+    "why": "Casualties là người bị thương hoặc thiệt mạng; causality nói về nhân quả."
+   },
+   {
+    "w": "There is a causality of the disease.",
+    "r": "There is a cause of the disease.",
+    "why": "Causality là mối quan hệ; thứ gây ra hậu quả là cause."
+   }
+  ],
+  "u": "Causality là mối quan hệ giữa nguyên nhân và kết quả, ý tưởng then chốt trong khoa học, luật và triết học. Nó không đếm được và hay đi cùng correlation, vì hai thứ cùng biến đổi chưa chứng minh thứ này gây ra thứ kia. Bạn establish hoặc prove causality. Đừng nhầm với casualty, người bị thương trong tai nạn hay chiến tranh."
+ },
+ "cause": {
+  "mis": [
+   {
+    "w": "The storm caused me be late.",
+    "r": "The storm caused me to be late.",
+    "why": "Cause someone đi với to cộng động từ, không dùng động từ trần."
+   },
+   {
+    "w": "The delay was caused of heavy rain.",
+    "r": "The delay was caused by heavy rain.",
+    "why": "Thể bị động dùng by cho tác nhân hoặc lý do."
+   }
+  ],
+  "u": "Cause nghĩa là làm cho điều gì đó xảy ra, thường là điều không mong muốn. Nó có tân ngữ trực tiếp: smoking causes cancer, the rain caused delays. Với người, thêm to: it caused her to leave. Thể bị động dùng by: the fire was caused by a spark. Khác make, nó nêu một kết quả, không phải sự ép buộc. Cause cũng là danh từ, chỉ lý do khiến điều gì xảy ra."
+ },
+ "celebrate": {
+  "mis": [
+   {
+    "w": "We celebrated for her birthday at a restaurant.",
+    "r": "We celebrated her birthday at a restaurant.",
+    "why": "Celebrate nhận trực tiếp sự kiện, không có for."
+   },
+   {
+    "w": "We will celebrate a party on Saturday.",
+    "r": "We will have a party on Saturday.",
+    "why": "Bạn celebrate một dịp, còn bữa tiệc thì hold hoặc have."
+   }
+  ],
+  "u": "Celebrate nghĩa là làm điều gì đó vui vẻ để mừng một dịp đặc biệt, như sinh nhật, chiến thắng hay ngày lễ. Tân ngữ là dịp đó, không phải bữa tiệc: celebrate her promotion. Tiệc là thứ bạn have, và việc ăn mừng cũng có thể lặng lẽ, như một bữa tối. Với các sự kiện trang nghiêm, người ta dùng commemorate, nghĩa là tưởng nhớ quá khứ."
+ },
+ "cerebellum": {
+  "mis": [
+   {
+    "w": "The cerebellum control balance.",
+    "r": "The cerebellum controls balance.",
+    "why": "Chủ ngữ the cerebellum ở số ít nên động từ có đuôi -s."
+   },
+   {
+    "w": "We use the cerebellum to think and speak.",
+    "r": "We use the cerebrum to think and speak.",
+    "why": "Suy nghĩ và lời nói đến từ cerebrum; cerebellum lo thăng bằng và phối hợp."
+   }
+  ],
+  "u": "Cerebellum là phần não ở phía sau, dưới hai bán cầu chính, phối hợp thăng bằng, tư thế và các động tác trơn tru. Tên Latin của nó nghĩa là não nhỏ. Tổn thương ở đây có thể gây run tay chân và khó đi thẳng. Số nhiều là cerebella hoặc cerebellums. Đừng nhầm với cerebrum, phần lớn phía trước dùng để suy nghĩ."
+ },
+ "certainly": {
+  "mis": [
+   {
+    "w": "I am certainly that he will come.",
+    "r": "I am certain that he will come.",
+    "why": "Sau be cần tính từ certain; certainly là trạng từ."
+   },
+   {
+    "w": "He is certainly to win the race.",
+    "r": "He is certain to win the race.",
+    "why": "Trong be certain to phải dùng certain, không dùng certainly."
+   }
+  ],
+  "u": "Certainly là trạng từ nghĩa là chắc chắn hoặc tất nhiên. Nó thêm sự tự tin mạnh: I will certainly come. Nó cũng là câu đáp lịch sự khi được nhờ: Could you help? Certainly. Certainly not là lời từ chối dứt khoát. Nó đứng trước động từ chính nhưng sau be: she is certainly right. Surely thường tìm sự đồng tình, còn certainly nêu một sự thật."
+ },
+ "chapel": {
+  "mis": [
+   {
+    "w": "We went to the chapel for pray.",
+    "r": "We went to the chapel to pray.",
+    "why": "Mục đích sau danh từ dùng to cộng động từ, không dùng for cộng động từ."
+   },
+   {
+    "w": "They got married at chapel.",
+    "r": "They got married in the chapel.",
+    "why": "Công trình cụ thể cần mạo từ, và in hợp với tòa nhà."
+   }
+  ],
+  "u": "Chapel là nơi thờ phụng nhỏ, thường nằm trong một tòa nhà lớn hơn như bệnh viện, trường học, nhà tù hoặc nhà thờ lớn. Nó cũng có thể là một nhà thờ nhỏ riêng biệt. Người ta tổ chức đám cưới, tang lễ và buổi lễ yên tĩnh ở đó. Chapel nhỏ và gần gũi hơn church hay cathedral, và nhiều nơi phục vụ một cộng đồng hay mục đích riêng."
+ },
+ "character": {
+  "mis": [
+   {
+    "w": "She is a funny character on this film.",
+    "r": "She is a funny character in this film.",
+    "why": "Dùng in cho vai trong phim hoặc sách."
+   },
+   {
+    "w": "He has a very strong characters.",
+    "r": "He has a very strong character.",
+    "why": "Theo nghĩa này character ở số ít sau a strong."
+   }
+  ],
+  "u": "Character có hai nghĩa chính. Đó là nhân vật trong sách, phim hay vở kịch: the main character. Đó cũng là tập hợp phẩm chất làm một người khác người khác: she has a kind, strong character. Ở nghĩa thứ nhất nó đếm được, còn ở nghĩa thứ hai thường ở số ít. In character và out of character nghĩa là đúng hoặc không đúng tính cách của ai đó."
+ }
+}
