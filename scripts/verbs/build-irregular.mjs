@@ -18,7 +18,7 @@ const fromCmu = s => dip(s.split(' ').map(p => AR[p.replace(/\d/, '')]).join('')
 const norm = s => dip(s.replace(/[\/ˈˌː.()]/g, '').replace(/ɛ/g, 'e').replace(/g/g, 'ɡ')).replace(/[ʌɜɪ]/g, 'ə').replace(/[ɝɚ]/g, 'ər').replace(/ɔ/g, 'ɑ').replace(/ʤ/g, 'dʒ').replace(/ʧ/g, 'tʃ');
 const norm2 = s => norm(s).replace(/ur/g, 'ʊr');
 const wordCount = (s, w) => (s.match(new RegExp(`(^|[^A-Za-z'’-])${w}(?=$|[^A-Za-z'’-])`, 'gi')) || []).length;
-const rank = new Map(); for (const f of ['web/js/lib/ngsl.js', 'web/js/lib/ngsl2.js']) for (const m of fs.readFileSync(f, 'utf8').matchAll(/^\s*\['([^']+)'/gm)) { const w = m[1].toLowerCase(); if (!rank.has(w)) rank.set(w, rank.size + 1); } // hạng tần suất NGSL 1.2 (thứ tự trong ngsl*.js)
+const rank = new Map(); for (const f of ['web/cpack/lib/ngsl.js', 'web/cpack/lib/ngsl2.js']) for (const m of fs.readFileSync(f, 'utf8').matchAll(/^\s*\['([^']+)'/gm)) { const w = m[1].toLowerCase(); if (!rank.has(w)) rank.set(w, rank.size + 1); } // hạng tần suất NGSL 1.2 (thứ tự trong ngsl*.js)
 const FREQ = r => (!r ? 3 : r <= 500 ? 0 : r <= 1500 ? 1 : 2); // 0 cốt lõi · 1 thông dụng · 2 ít gặp hơn · 3 hiếm
 const core = [];
 for (const v of list) {
