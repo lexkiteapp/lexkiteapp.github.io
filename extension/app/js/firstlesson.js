@@ -23,11 +23,12 @@
 .fl-ch button.right{border-color:#1F7A72;background:#E3F4EF}.fl-ch button.wrong{border-color:#D9534F;background:#FBE9E8}.fl-ch button:disabled{cursor:default}
 @media (prefers-reduced-motion: reduce){.fl-bar i{transition:none}}`;
   /** run(view, done) – vẽ vào view; done() khi xong/bỏ qua (gọi đúng 1 lần). */
-  function run(view, done) {
+  function run(view, done, o) {
+    o = o || {}; // o.repair: bài cứu chuỗi – không đụng cờ bài đầu/phễu onb; o.onWin() chạy khi làm xong 5 câu
     let i = 0, hits = 0, finished = false;
     const t0 = Date.now();
     const qs = shuffle(ITEMS).slice(0, N).map((it, k) => ({ it, listen: k >= 3, opts: shuffle([it].concat(shuffle(ITEMS.filter(x => x !== it)).slice(0, CHOICES - 1))) }));
-    const end = (how) => { if (finished) return; finished = true; ls('firstLessonDone', '1'); if (how === 'skip') ev('fl_skip'); done(); };
+    const end = (how) => { if (finished) return; finished = true; if (!o.repair) { ls('firstLessonDone', '1'); if (how === 'skip') ev('fl_skip'); } done(how); };
     const head = () => `<style>${css}</style><div class="row between"><div class="fl-bar" style="flex:1;margin-right:.8rem" role="progressbar" aria-valuemin="0" aria-valuemax="${N}" aria-valuenow="${i}"><i style="width:${i / N * 100}%"></i></div><button type="button" class="btn ghost sm" id="flSkip">${T('Bỏ qua')}</button></div>`;
     const say = w => { try { g.UI && g.UI.speak && g.UI.speak(w, 'en'); } catch (e) { /* bỏ qua */ } };
     const draw = () => {
@@ -51,10 +52,20 @@
         <div class="kit-say">${T('Tuyệt vời! Đó chính là cách Lexkite giúp bạn nhớ lâu.')}</div>
         <div class="small muted">${hits}/${N} ✓</div>
         <button type="button" class="btn primary lg block" id="flGo">${T('Tiếp tục học lộ trình của bạn →')}</button></div>`;
-      g.Sfx && g.Sfx.win && g.Sfx.win(); ev('fl_done');
+      g.Sfx && g.Sfx.win && g.Sfx.win(); if (o.repair) { if (o.onWin) o.onWin(); } else ev('fl_done');
       d.getElementById('flGo').onclick = () => end('done');
     };
     ev('fl_start'); draw();
   }
-  g.FirstLesson = { run, enabled };
+  /** Cứu chuỗi bằng bài 5 câu (≤ 1 lần/7 ngày, không phạt): canRepair(game) → có hiện nút; repairBtn(box, c) thêm nút vào hộp cứu chuỗi của app.js.
+   * c = { y: ngày cần cứu, gs: game, noShield: hết khiên/video, close, save(gs) → ghi băng ngày y }. Tắt: localStorage vb.noRepair = '1'. */
+  const canRepair = gs => { if (ls('noRepair') === '1') return false; const a = gs && gs.repairAt; return !a || Date.now() - Date.parse(a) > 6.5 * 864e5; };
+  function repairBtn(box, c) {
+    const row = box.querySelector('.row.center'); if (!row || !canRepair(c.gs)) return;
+    const b = d.createElement('button'); b.type = 'button'; b.className = 'btn'; if (c.noShield) b.classList.add('primary'); else b.classList.add('ghost'); b.textContent = '✏️ ' + T('Làm bài 5 câu để cứu chuỗi');
+    row.insertBefore(b, row.firstChild);
+    if (c.noShield) { const y = box.querySelector('#rsYes'); if (y) y.remove(); const p = box.querySelector('p.muted'); if (p) p.textContent = T('Làm bài 5 câu (khoảng 1 phút) để khôi phục chuỗi 🔥 {n} ngày!', { n: c.prev }); }
+    b.onclick = () => { c.close(); run(g.App.view, () => { if (g.location.hash === '#/home') g.dispatchEvent(new Event('hashchange')); else g.location.hash = '#/home'; }, { repair: true, onWin: () => c.save() }); };
+  }
+  g.FirstLesson = { run, enabled, canRepair, repairBtn };
 })(window);

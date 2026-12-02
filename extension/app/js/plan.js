@@ -33,6 +33,8 @@
     else list.unshift({ ...m, key, n: 1, at: Date.now(), fixed: false });
     await Store.set('mistakes', list.slice(0, 300));
   }));
+  // Bỏ qua nghe/nói (không có loa/micro): đưa mục đó vào Sổ lỗi sai để ôn lại sau – docs/specs/learn-flow-nav.md
+  App.skipReview = (kind, q, ref, answer) => App.logMistake({ kind, q, answer: answer || '', given: I18N.tk('(bỏ trống)'), ref: ref || '' });
   const KIND = () => ({ vocab: [UI.icon('a-large-small'), t('Từ vựng')], grammar: [UI.icon('ruler'), t('Ngữ pháp')], reading: [UI.icon('book-open'), t('Đọc hiểu')], listening: [UI.icon('headphones'), t('Nghe')] });
 
   // Thẻ lỗi sai (owner 28/10): MỖI từ chỉ 1 IPA + 1 loa · hàng "Câu trả lời của bạn ✗" (không đọc to) / "Đáp án ✓" · giải thích chỉ hiện phần CHƯA có trên thẻ.
