@@ -1,6 +1,6 @@
 # Phủ Stitch – màn nào đã port, màn nào còn viết tay
 
-> TL;DR: 28 bề mặt đã port từ Stitch (id + cổng SSIM); còn 43 chia 17 lô ≤5 màn. Nguồn: `docs/stitch-coverage.json` (sinh bằng `node scripts/test/stitch-coverage.mjs --write`); CI cảnh báo route/màn thiếu id (chưa fail).
+> TL;DR: 29 bề mặt đã port từ Stitch (id + cổng SSIM); còn 42 chia 17 lô ≤5 màn. Nguồn: `docs/stitch-coverage.json` (sinh bằng `node scripts/test/stitch-coverage.mjs --write`); CI cảnh báo route/màn thiếu id (chưa fail).
 > Đọc khi: chọn lô port Stitch kế tiếp, thêm route/màn mới (phải thêm vào JSON), hoặc kiểm cổng.
 
 Chuẩn: Lexkite Kit (assets/1b7a8a3d3d52404bb332d9ba3f783547), cách port [STITCH-V2-PORT.md](STITCH-V2-PORT.md), trang web [WEB-PAGES.md](WEB-PAGES.md). Cổng `diff:k` = khóa trong `scripts/test/stitch-screens.mjs` (SSIM + tương phản + a11y).
@@ -31,6 +31,7 @@ Chuẩn: Lexkite Kit (assets/1b7a8a3d3d52404bb332d9ba3f783547), cách port [STIT
 | Thư viện + chủ đề | #/library #/topic | 912dd5e3 / 8a6bfda4… | diff:library |
 | Bộ thẻ của tôi (+Anki) | #/deck | fb36db6b / b70c4134… | diff:deck |
 | Từ điển: đầu trang + ô tìm + Gần đây + Khám phá nhanh (thẻ mục từ/lưu ngữ cảnh còn khung cũ) | #/dict | dict-light / dict-dark… | diff:dict |
+| Cụm từ / mẫu câu | #/phrases #/model #/models | 34796f81 / 095cb931… | diff:phrases |
 | Sổ lỗi sai | #/mistakes | d48687a5 / d1ed2a48… | diff:mistakes |
 | Phát âm: thư viện (bài #/pron/<id> còn khung cũ) | #/pron | pron-hub-light / pron-hub-dark… | diff:pron-hub |
 | Thống kê + huy hiệu | #/stats #/qstats | b1331523 / fced5908… | diff:stats |
@@ -41,7 +42,7 @@ Chuẩn: Lexkite Kit (assets/1b7a8a3d3d52404bb332d9ba3f783547), cách port [STIT
 | Lô | Màn | Trạng thái |
 |---|---|---|
 | A1 Học: biến thể + vào học | Học: dạng nối/gõ/nói/nghe/đúng-sai · Thoát giữa chừng · gợi ý · hết giờ · lên cấp · Kiểm tra trình độ · Lộ trình từ vựng / phần thưởng | có screen Kit, chưa port, đang làm |
-| A3 Từ điển & tra | Cụm từ / mẫu câu · Động từ + bảng chữ · Cách dùng / kết hợp từ | có screen Kit, chưa port |
+| A3 Từ điển & tra | Động từ + bảng chữ · Cách dùng / kết hợp từ | có screen Kit, chưa port |
 | A4 Luyện kỹ năng | Nghe (hub, chép chính tả, rảnh tay) · Đọc · Viết (editor, task1, sửa văn) · Nói + nhập vai | có screen Kit, chưa port |
 | A5 Game · thống kê · ngữ pháp · lớp | Trò chơi từ vựng · Độ tự tin · Khóa học + lớp | có screen Kit, chưa port |
 | A6 Thi + trang thông tin | Thi thử IELTS / quick · TOEIC · TOEFL · Thi trên máy (CBT) · Tài nguyên · phương pháp · liên hệ · ý tưởng | có screen Kit, chưa port |
