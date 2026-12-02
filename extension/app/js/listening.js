@@ -297,7 +297,7 @@
     let cur = 0, results = {}, player = null;
     App.cleanup = () => player && player.stop();
     const intro = () => {
-      view.innerHTML = `<div class="study-wrap"><div class="card empty" style="text-align:center"><div class="em">${UI.icon('headphones')}</div><h2>IELTS Listening – Test ${n}</h2>
+      view.innerHTML = `<div class="page-head"><div><h1>${UI.icon('headphones')} IELTS Listening – Test ${n}</h1></div></div><div class="study-wrap"><div class="card empty" style="text-align:center"><div class="em">${UI.icon('headphones')}</div><h2>IELTS Listening – Test ${n}</h2>
         <p class="muted">${t('4 phần · 40 câu · khoảng 30 phút. Mỗi phần chỉ nghe <b>một lần</b>. Trước mỗi phần có 30 giây đọc câu hỏi. Đeo tai nghe và chọn nơi yên tĩnh nhé.')}</p>
         <div class="row center"><button class="btn primary lg" id="tGo">${t('Bắt đầu thi')}</button><a class="btn" href="#/listening">${t('Để sau')}</a></div></div></div>`;
       $('#tGo').onclick = () => part(0);
