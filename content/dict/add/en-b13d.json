@@ -1,0 +1,752 @@
+{
+ "utilize": {
+  "mis": [
+   {
+    "w": "I utilize my phone to wake up every morning.",
+    "r": "I use my phone to wake up every morning.",
+    "why": "Utilize sounds stiff in everyday talk; plain use is more natural for simple actions."
+   },
+   {
+    "w": "The company utilized to the new software.",
+    "r": "The company utilized the new software.",
+    "why": "Utilize is a transitive verb and takes a direct object without a preposition."
+   }
+  ],
+  "u": "Utilize is a formal synonym of use, but it usually suggests making practical or efficient use of something that might otherwise be wasted, such as resources, space, or skills. In everyday speech, use sounds more natural. The verb is transitive and takes a direct object. British English also accepts the spelling utilise, and the noun is utilization."
+ },
+ "variability": {
+  "mis": [
+   {
+    "w": "There is a big variability between the two groups.",
+    "r": "There is a big variability in the results of the two groups.",
+    "why": "Variability is usually followed by in (what varies); between is better with variation or difference."
+   },
+   {
+    "w": "The variabilities of the weather surprised us.",
+    "r": "The variability of the weather surprised us.",
+    "why": "Variability is mostly uncountable, so it is rarely used in the plural."
+   }
+  ],
+  "u": "Variability is an uncountable noun for how much something tends to change from one time, place, or case to another. It is common in science, statistics, and weather reports, often in the pattern variability in something. Unlike variation, which can name a single change, variability describes the general tendency or range of change. It is not the same as variety."
+ },
+ "vector": {
+  "mis": [
+   {
+    "w": "Mosquitoes are vector of malaria.",
+    "r": "Mosquitoes are a vector of malaria.",
+    "why": "Vector is a countable noun and needs an article or a plural form."
+   },
+   {
+    "w": "The vector has only size, no direction.",
+    "r": "A vector has both size and direction.",
+    "why": "A vector always has direction as well as size; a quantity with size only is a scalar."
+   }
+  ],
+  "u": "Vector has two main uses. In maths and physics it is a quantity with both size and direction, unlike a scalar, which has size only. In biology and public health it means an organism, such as a mosquito or tick, that carries a disease from one host to another without necessarily falling ill. It is countable, and the second sense is usually a vector of or for a disease."
+ },
+ "verbose": {
+  "mis": [
+   {
+    "w": "His speech was very verbosity.",
+    "r": "His speech was very verbose.",
+    "why": "Verbose is an adjective; verbosity is the noun, so it cannot follow very as a description."
+   },
+   {
+    "w": "She is a verbose person because she talks little.",
+    "r": "She is a laconic person because she talks little.",
+    "why": "Verbose means using too many words, so it is the opposite of someone who talks little."
+   }
+  ],
+  "u": "Verbose describes speech or writing that uses more words than needed, so it is mildly critical. It is typically applied to reports, emails, code, and explanations, and sometimes to a person who talks too much. The noun is verbosity. Wordy is the plain everyday equivalent, while long-winded is common for speakers. The opposite is concise, or laconic for people who say little."
+ },
+ "vertebra": {
+  "mis": [
+   {
+    "w": "He broke two vertebras in the fall.",
+    "r": "He broke two vertebrae in the fall.",
+    "why": "Vertebra has a Latin plural, vertebrae, not vertebras."
+   },
+   {
+    "w": "I hurt a vertebrae in my back.",
+    "r": "I hurt a vertebra in my back.",
+    "why": "Vertebrae is the plural; for one bone use vertebra."
+   }
+  ],
+  "u": "A vertebra is one of the small bones that make up the spine, and the plural is vertebrae. Doctors name them by region, such as cervical in the neck, thoracic in the chest, and lumbar in the lower back. The adjective is vertebral, and animals with a backbone are called vertebrates. It is a technical word, so everyday English often says spine or backbone."
+ },
+ "vertex": {
+  "mis": [
+   {
+    "w": "A triangle has three vertexes.",
+    "r": "A triangle has three vertices.",
+    "why": "The usual plural of vertex in maths is vertices (vertexes is rare)."
+   },
+   {
+    "w": "The vertex of the angle is the line between its arms.",
+    "r": "The vertex of the angle is the point where its arms meet.",
+    "why": "A vertex is a point, not a line."
+   }
+  ],
+  "u": "In geometry, a vertex is the corner point where two lines or edges meet, as in a triangle, a cube, or an angle. The plural is vertices. It is also used for the top point of a cone or a parabola. Outside maths it can mean the highest point of something, but this is formal and rare, and peak or top is the usual choice."
+ },
+ "vibrational": {
+  "mis": [
+   {
+    "w": "The machine has a strong vibration noise.",
+    "r": "The machine makes a strong vibrational noise.",
+    "why": "Use the adjective vibrational, not the noun vibration, before a noun in this kind of description."
+   },
+   {
+    "w": "The vibrational of the string is fast.",
+    "r": "The vibration of the string is fast.",
+    "why": "Vibrational is an adjective and cannot replace the noun vibration."
+   }
+  ],
+  "u": "Vibrational is a technical adjective meaning relating to vibration, especially the back-and-forth motion of atoms, molecules, or mechanical parts. It appears mostly in physics, chemistry, and engineering, in phrases like vibrational modes or vibrational energy. It is rarely used in general conversation. In casual talk people say vibrating or simply use the noun vibration."
+ },
+ "vineyard": {
+  "mis": [
+   {
+    "w": "We drank wine at the vineyard factory.",
+    "r": "We drank wine at the winery.",
+    "why": "A vineyard grows grapes; the place where wine is made is a winery."
+   },
+   {
+    "w": "He works in a vine yard.",
+    "r": "He works in a vineyard.",
+    "why": "Vineyard is written as one word."
+   }
+  ],
+  "u": "A vineyard is a field or farm where grapevines are grown, usually to make wine, though some grapes are grown for eating. People often confuse it with a winery, which is the building or business where the wine is actually produced. Many places combine both, and tourists go on vineyard tours and tastings. The related adjective is viticultural, and growing grapes is called viticulture."
+ },
+ "virtue": {
+  "mis": [
+   {
+    "w": "He got the job in virtue of his experience.",
+    "r": "He got the job by virtue of his experience.",
+    "why": "The fixed phrase is by virtue of, meaning because of."
+   },
+   {
+    "w": "Patience is a virtuous.",
+    "r": "Patience is a virtue.",
+    "why": "Virtue is a noun; virtuous is the adjective, so it cannot follow a."
+   }
+  ],
+  "u": "Virtue is a good moral quality, such as honesty, courage, or patience, and it is countable when you name particular qualities. It can also mean an advantage or benefit, as in the virtue of simplicity. The phrase by virtue of is formal and means because of, while make a virtue of means to present a necessity as something good. The adjective is virtuous."
+ },
+ "viscosity": {
+  "mis": [
+   {
+    "w": "Honey has a high viscous.",
+    "r": "Honey has a high viscosity.",
+    "why": "Viscosity is the noun; viscous is the adjective."
+   },
+   {
+    "w": "The viscosity of water is more than oil.",
+    "r": "The viscosity of water is lower than that of oil.",
+    "why": "Say lower or less than; the comparison must be to the viscosity of oil, not oil itself."
+   }
+  ],
+  "u": "Viscosity is a measure of how much a fluid resists flowing. Honey and engine oil have high viscosity, while water and alcohol have low viscosity. It is an uncountable noun in most uses, and the matching adjective is viscous. In everyday talk people simply say thick or runny, but viscosity is the precise term in science, cooking, and engineering."
+ },
+ "volition": {
+  "mis": [
+   {
+    "w": "She left of her volition.",
+    "r": "She left of her own volition.",
+    "why": "The fixed phrase is of your own volition."
+   },
+   {
+    "w": "He did it by volition of his boss.",
+    "r": "He did it at the request of his boss.",
+    "why": "Volition is your own will, so it cannot be used for someone else's wish."
+   }
+  ],
+  "u": "Volition is the power to decide and act by your own will. It is formal and appears mostly in the phrase of your own volition, meaning voluntarily and without being forced. It is also a technical term in psychology and philosophy for the act of making a conscious choice. It is uncountable and not used for ordinary wishes; for those, say want or choice."
+ },
+ "warfare": {
+  "mis": [
+   {
+    "w": "There were many warfares in that century.",
+    "r": "There were many wars in that century.",
+    "why": "Warfare is uncountable; use wars for separate conflicts."
+   },
+   {
+    "w": "The warfare started in 1914.",
+    "r": "The war started in 1914.",
+    "why": "Warfare means the methods of fighting, not a specific war with a start date."
+   }
+  ],
+  "u": "Warfare refers to the activity or methods of fighting a war, not a particular war. It is uncountable and usually appears with a type, as in guerrilla warfare, naval warfare, or cyber warfare. For a specific conflict use war. It can also be used figuratively, as in trade warfare, for any bitter struggle between competing sides."
+ },
+ "waterproof": {
+  "mis": [
+   {
+    "w": "This jacket is water proof.",
+    "r": "This jacket is waterproof.",
+    "why": "Waterproof is one word."
+   },
+   {
+    "w": "The bag is waterproof, so water can come in slowly.",
+    "r": "The bag is water-resistant, so a little water can get in.",
+    "why": "Waterproof means no water gets through; water-resistant means it only resists it."
+   }
+  ],
+  "u": "Waterproof means that water cannot pass through, as with a jacket, watch, or phone case. Water-resistant is weaker and means it can withstand some water, such as light rain or splashes, but not full immersion. Waterproof can also be a verb, to waterproof a tent, and a noun in British English for a rain coat. Watertight is used for containers, joints, and arguments."
+ },
+ "weary": {
+  "mis": [
+   {
+    "w": "I am weary for this noise.",
+    "r": "I am weary of this noise.",
+    "why": "Weary takes of when it means tired of something annoying."
+   },
+   {
+    "w": "Be weary of strangers online.",
+    "r": "Be wary of strangers online.",
+    "why": "Weary means tired; wary means cautious, and the two are often confused."
+   }
+  ],
+  "u": "Weary describes being tired, especially after long effort or from dealing with something for too long. It is more literary than tired and often suggests emotional as well as physical tiredness. With of it means fed up, as in weary of waiting. Be weary of can also mean wary, which is a different word, so watch the spelling. The noun is weariness."
+ },
+ "weaver": {
+  "mis": [
+   {
+    "w": "The weaver weave beautiful cloth.",
+    "r": "The weaver weaves beautiful cloth.",
+    "why": "A singular noun takes a verb with -s in the present simple."
+   },
+   {
+    "w": "The weaver weaved the cloth yesterday.",
+    "r": "The weaver wove the cloth yesterday.",
+    "why": "Weave is irregular: weave, wove, woven."
+   }
+  ],
+  "u": "A weaver is a person who makes cloth or other items by weaving threads together, either by hand or on a loom. The word is also the name of a bird, the weaverbird, and of a type of spider, the orb weaver. Figuratively, a weaver of tales is a skilled storyteller. The verb is irregular: weave, wove, woven."
+ },
+ "worthless": {
+  "mis": [
+   {
+    "w": "This old coin is worthy.",
+    "r": "This old coin is worthless.",
+    "why": "Worthy means deserving respect, while worthless means having no value."
+   },
+   {
+    "w": "This is a worthless advice.",
+    "r": "This is worthless advice.",
+    "why": "Advice is uncountable, so it cannot take a."
+   }
+  ],
+  "u": "Worthless means having no value or no use, and it can describe objects, advice, promises, or a person's feelings. When applied to people, as in I feel worthless, it is strong and emotional and may suggest low self-esteem. The antonym is valuable, not worthy. It is stronger than useless and gradable only informally."
+ },
+ "advertising": {
+  "mis": [
+   {
+    "w": "There were many advertisings on TV.",
+    "r": "There were many advertisements on TV.",
+    "why": "Advertising is uncountable; use advertisements or ads for individual items."
+   },
+   {
+    "w": "She works in the advertise industry.",
+    "r": "She works in the advertising industry.",
+    "why": "Use the noun advertising, not the verb advertise, before a noun."
+   }
+  ],
+  "u": "Advertising is the business and activity of promoting products or services through paid messages, such as ads on TV, websites, or billboards. As a mass noun, it is uncountable, so for single items you say an advertisement or an ad. It is part of marketing but narrower, since marketing also covers research and pricing. The verb is advertise, and an advertiser is the person or company paying."
+ },
+ "courtroom": {
+  "mis": [
+   {
+    "w": "The lawyer went to courtroom.",
+    "r": "The lawyer went to the courtroom.",
+    "why": "Courtroom is a countable noun and needs an article."
+   },
+   {
+    "w": "The judge made a decision in the court house.",
+    "r": "The judge made a decision in the courtroom.",
+    "why": "A courtroom is the room; the courthouse is the whole building."
+   }
+  ],
+  "u": "A courtroom is the room inside a courthouse where a judge hears cases and trials take place. It is countable, so you need an article. Compare court, which can mean the institution or the legal process itself, as in take someone to court, and courthouse, the whole building. Courtroom is also used before a noun to describe trial settings, such as courtroom drama."
+ },
+ "fever": {
+  "mis": [
+   {
+    "w": "I have a fever since yesterday.",
+    "r": "I have had a fever since yesterday.",
+    "why": "With since, use the present perfect: have had."
+   },
+   {
+    "w": "She feels fever.",
+    "r": "She has a fever.",
+    "why": "Use have a fever; feel feverish is the adjective form."
+   }
+  ],
+  "u": "A fever is a body temperature higher than normal, usually above about 38 degrees Celsius, often a sign that the body is fighting infection. It is countable, and you say have or run a fever, while a fever breaks when it comes down. The adjective is feverish. Outside medicine, fever can mean excited intensity, as in football fever."
+ },
+ "follower": {
+  "mis": [
+   {
+    "w": "He has many follow on Instagram.",
+    "r": "He has many followers on Instagram.",
+    "why": "The noun is follower; follow is a verb."
+   },
+   {
+    "w": "She is a follower to this teacher.",
+    "r": "She is a follower of this teacher.",
+    "why": "The preposition after follower is of."
+   }
+  ],
+  "u": "A follower is someone who supports or admires a person, group, or idea, or, in social media, someone who subscribes to an account. It is countable, and the usual preposition is of, as in a follower of Buddhism. The word can sound negative when it contrasts with a leader, suggesting someone who copies rather than decides. Supporter and fan are close but more about enthusiasm."
+ },
+ "hostel": {
+  "mis": [
+   {
+    "w": "She works in a hostile near the station.",
+    "r": "She works in a hostel near the station.",
+    "why": "Hostile (unfriendly) and hostel (cheap lodging) are confused because they look similar."
+   },
+   {
+    "w": "I booked a hostel for five stars.",
+    "r": "I booked a hotel for five stars.",
+    "why": "Do not confuse hostel with hotel; star ratings usually refer to hotels."
+   }
+  ],
+  "u": "A hostel is cheap, simple accommodation for travellers, usually with shared dormitory rooms, shared bathrooms, and a common kitchen. Many are aimed at young backpackers and are known for being social. Do not confuse it with a hotel, which has private rooms and more services. In some contexts hostel also means a residence for people who need support, such as a homeless hostel."
+ },
+ "magistrate": {
+  "mis": [
+   {
+    "w": "The magistrate court sentenced him.",
+    "r": "The magistrates' court sentenced him.",
+    "why": "The phrase is magistrates' court, with a possessive."
+   },
+   {
+    "w": "A magistrate is the highest judge in the country.",
+    "r": "A magistrate is a judge who handles minor cases.",
+    "why": "A magistrate has limited power and deals with lesser cases."
+   }
+  ],
+  "u": "A magistrate is a judicial officer who has limited power and deals with less serious crimes and preliminary hearings, often in a magistrates' court. In England, many magistrates are unpaid volunteers who sit in groups of three. In the United States, the title varies by state and federal system. A magistrate is lower than a judge in higher courts."
+ },
+ "nullification": {
+  "mis": [
+   {
+    "w": "They nullificated the contract.",
+    "r": "They nullified the contract.",
+    "why": "The verb from nullification is nullify, past form nullified."
+   },
+   {
+    "w": "They nullification the agreement.",
+    "r": "They nullified the agreement.",
+    "why": "Nullification is a noun; the verb is nullify."
+   }
+  ],
+  "u": "Nullification is the act of making something legally void, so it has no effect. It is a formal noun used in law and politics, as in the nullification of a contract, a marriage, or a law. Jury nullification is when jurors acquit despite evidence, because they disagree with the law. The verb is nullify, and annulment is a close but more specific word."
+ },
+ "sightseeing": {
+  "mis": [
+   {
+    "w": "We did a lot of sightseeings.",
+    "r": "We did a lot of sightseeing.",
+    "why": "Sightseeing is uncountable and has no plural."
+   },
+   {
+    "w": "They went to sightseeing in Rome.",
+    "r": "They went sightseeing in Rome.",
+    "why": "Say go sightseeing without to."
+   }
+  ],
+  "u": "Sightseeing is the activity of visiting famous or interesting places as a tourist. It is uncountable and usually used with go or do, as in go sightseeing or do some sightseeing, and you do not need to before it. It can also work as an adjective, as in a sightseeing bus. The related noun is sightseer, a person who does it."
+ },
+ "upload": {
+  "mis": [
+   {
+    "w": "I uploaded the file from the server to my computer.",
+    "r": "I downloaded the file from the server to my computer.",
+    "why": "Upload is sending to a server; getting a file from a server is download."
+   },
+   {
+    "w": "Please upload me the document.",
+    "r": "Please upload the document.",
+    "why": "Upload takes the file as its object; you do not usually add a person without to or for."
+   }
+  ],
+  "u": "To upload is to send a file from your own device to another computer, such as a server, website, or cloud service. It is the opposite of download. The past form is uploaded, and the same word is also a noun, as in the upload took ten minutes. People upload to a place, as in upload to the cloud. On social media, post can replace it."
+ },
+ "waiver": {
+  "mis": [
+   {
+    "w": "Please sign this waive.",
+    "r": "Please sign this waiver.",
+    "why": "The noun is waiver; waive is the verb."
+   },
+   {
+    "w": "The company waivered the fee.",
+    "r": "The company waived the fee.",
+    "why": "The verb is waive, not waiver."
+   }
+  ],
+  "u": "A waiver is a document or statement by which a person gives up a right, claim, or requirement, often in sports clubs, hospitals, and travel activities, where you sign a liability waiver. It can also mean an official decision to not apply a rule, such as a fee waiver. The verb is waive. Do not confuse waive with wave or waiver with waver."
+ },
+ "ache": {
+  "mis": [
+   {
+    "w": "I have a head ache.",
+    "r": "I have a headache.",
+    "why": "Headache is written as one word; stomachache can be one word or two."
+   },
+   {
+    "w": "My back is aching me.",
+    "r": "My back aches.",
+    "why": "Ache is intransitive and does not take me as an object."
+   }
+  ],
+  "u": "An ache is a continuous, dull pain, less sharp than a stab or sting. It is usually in a body part or after effort, as in muscle ache. The same word is a verb, so my legs ache, and it is intransitive. It can also be used figuratively for strong longing, as in ache for home. Compounds like headache and toothache are written as one word."
+ },
+ "acidic": {
+  "mis": [
+   {
+    "w": "Lemon is very acid.",
+    "r": "Lemon is very acidic.",
+    "why": "Acid is a noun (and a limited adjective); acidic is the normal adjective."
+   },
+   {
+    "w": "The acidity soil damages the plants.",
+    "r": "The acidic soil damages the plants.",
+    "why": "Use the adjective acidic before a noun; acidity is the noun."
+   }
+  ],
+  "u": "Acidic describes something that contains acid or has a pH below 7, such as vinegar, lemon juice, or some soils. It can also describe a sharp, sour taste. Figuratively, acidic remarks are bitter and cutting, similar to acerbic. The noun is acidity, and the opposite is alkaline or basic. Do not use acid as the usual adjective for taste."
+ },
+ "acoustic": {
+  "mis": [
+   {
+    "w": "The hall has good acoustic.",
+    "r": "The hall has good acoustics.",
+    "why": "In this sense the noun is plural: acoustics."
+   },
+   {
+    "w": "He plays an electric acoustic guitar.",
+    "r": "He plays an acoustic guitar.",
+    "why": "Acoustic describes instruments without electric amplification, so it is not used with electric."
+   }
+  ],
+  "u": "Acoustic is an adjective relating to sound or hearing. It is also used for instruments that make sound without electronic amplification, as in an acoustic guitar, and for music played that way. The noun acoustics, plural in form, means the qualities of a room that affect sound, as in the hall has excellent acoustics, but it is singular when it names the science of sound."
+ },
+ "actualization": {
+  "mis": [
+   {
+    "w": "They actualization their dream.",
+    "r": "They actualized their dream.",
+    "why": "The verb is actualize; actualization is the noun."
+   },
+   {
+    "w": "The actualization of these plans need more money.",
+    "r": "The actualization of these plans needs more money.",
+    "why": "The subject is the singular noun actualization, so the verb takes -s."
+   }
+  ],
+  "u": "Actualization is the process of making something real or putting a potential into action. It is a formal word common in psychology, especially self-actualization, a term from Maslow for becoming the best version of yourself. It is usually uncountable. In everyday English people say realization or fulfillment. British spelling is actualisation, and the verb is actualize."
+ },
+ "adaptive": {
+  "mis": [
+   {
+    "w": "He is very adaptive to the new job.",
+    "r": "He is very adaptable to the new job.",
+    "why": "Adaptable describes a person's ability to adjust; adaptive describes things that change by design or function."
+   },
+   {
+    "w": "This software adaptive itself to the user.",
+    "r": "This software adapts itself to the user.",
+    "why": "Adaptive is an adjective; the verb is adapt."
+   }
+  ],
+  "u": "Adaptive describes something that can change or is designed to change to suit new conditions, as in adaptive learning software or adaptive behaviour in animals. It is more technical than adaptable, which is the natural word for people who adjust easily. In biology it means helping an organism survive. The verb is adapt, and the noun is adaptation."
+ },
+ "alien": {
+  "mis": [
+   {
+    "w": "The customs are alien for me.",
+    "r": "The customs are alien to me.",
+    "why": "Alien takes the preposition to."
+   },
+   {
+    "w": "The film is about aliens from other planet.",
+    "r": "The film is about aliens from another planet.",
+    "why": "Use another with a singular countable noun, not other."
+   }
+  ],
+  "u": "As an adjective, alien means strange, unfamiliar, or foreign, and it is usually followed by to, as in a concept alien to our culture. As a noun it has two senses: a creature from another planet, and, in legal language, a foreigner. Calling a person an alien can sound cold, so avoid it in ordinary speech. Alienate is a related verb."
+ },
+ "amongst": {
+  "mis": [
+   {
+    "w": "He sat amongst of his friends.",
+    "r": "He sat amongst his friends.",
+    "why": "Amongst already includes the meaning of; do not add of."
+   },
+   {
+    "w": "The ball is amongst two players.",
+    "r": "The ball is between two players.",
+    "why": "Among is for three or more; use between for two."
+   }
+  ],
+  "u": "Amongst is a variant of among and means the same. It is more common in British English and can sound slightly formal or old-fashioned, while American English prefers among. Both are used when talking about three or more things or within a group. Between is used for two, and amid is a related formal word meaning in the middle of."
+ },
+ "annihilate": {
+  "mis": [
+   {
+    "w": "The storm annihilate the village.",
+    "r": "The storm annihilated the village.",
+    "why": "Use the past tense annihilated for an event that already happened."
+   },
+   {
+    "w": "The earthquake anihilated the village.",
+    "r": "The earthquake annihilated the village.",
+    "why": "Annihilate is spelled with a double n and a single l."
+   }
+  ],
+  "u": "To annihilate is to destroy something completely so that almost nothing remains. It is stronger than destroy and often used for armies, species, or cities, and casually for beating an opponent badly, as in we annihilated them 6-0. Because the meaning is total, it is odd to say partly annihilated. The noun is annihilation. The stress is on the second syllable."
+ },
+ "applause": {
+  "mis": [
+   {
+    "w": "The audience gave me many applauses.",
+    "r": "The audience gave me a lot of applause.",
+    "why": "Applause is uncountable and has no plural."
+   },
+   {
+    "w": "They applause the singer.",
+    "r": "They applauded the singer.",
+    "why": "Applause is a noun; the verb is applaud."
+   }
+  ],
+  "u": "Applause is the sound of people clapping their hands to show approval or enjoyment. It is uncountable, so use a round of applause or a burst of applause instead of the plural. The verb is applaud, and a standing ovation is a stronger form in which the audience stands while clapping. Applause can also be figurative praise."
+ },
+ "axiomatic": {
+  "mis": [
+   {
+    "w": "It is axiomatic to say that he is wrong.",
+    "r": "It is axiomatic that water is wet.",
+    "why": "Axiomatic means self-evidently true; it cannot support a debatable claim."
+   },
+   {
+    "w": "The axiomatic of the theory is simple.",
+    "r": "The axioms of the theory are simple.",
+    "why": "Axiomatic is an adjective; the noun is axiom."
+   }
+  ],
+  "u": "Axiomatic means self-evident, true so obviously that it needs no proof. It comes from axiom, a basic statement accepted without proof in mathematics and logic. In general English it often appears in the pattern it is axiomatic that, to say something is taken for granted. It is formal and slightly intellectual in tone, so avoid it when obvious would be clearer."
+ },
+ "bang": {
+  "mis": [
+   {
+    "w": "He banged to the door.",
+    "r": "He banged on the door.",
+    "why": "Use bang on for hitting a surface noisily."
+   },
+   {
+    "w": "I banged my head in the table.",
+    "r": "I banged my head on the table.",
+    "why": "The correct preposition is on or against, not in."
+   }
+  ],
+  "u": "As a verb, bang means to hit something hard and noisily, as in bang on the door, or to knock part of your body by accident, as in bang your knee. It is informal and suggests noise and force. As a noun it is a sudden loud sound or a hard blow. It differs from knock, which is lighter and more deliberate, and from slam, which is for doors closing violently."
+ },
+ "barometric": {
+  "mis": [
+   {
+    "w": "The barometer pressure is falling.",
+    "r": "The barometric pressure is falling.",
+    "why": "Use the adjective barometric, not the noun barometer, in this pattern."
+   },
+   {
+    "w": "The barometric measures wind speed.",
+    "r": "The anemometer measures wind speed.",
+    "why": "A barometer measures air pressure; wind speed uses an anemometer."
+   }
+  ],
+  "u": "Barometric is an adjective that relates to a barometer or to atmospheric pressure. It is mostly used in the fixed phrase barometric pressure, the weight of air above a point, which weather forecasters track because falling pressure often means storms. It is a technical term used in meteorology and aviation. People rarely use it in casual conversation."
+ },
+ "bat": {
+  "mis": [
+   {
+    "w": "A bat is a bird that flies at night.",
+    "r": "A bat is a mammal that flies at night.",
+    "why": "Bats are mammals, not birds."
+   },
+   {
+    "w": "He hit the ball with a bat of tennis.",
+    "r": "He hit the ball with a tennis racket.",
+    "why": "Tennis uses a racket, while baseball and cricket use a bat."
+   }
+  ],
+  "u": "Bat is a countable noun with two unrelated meanings. It is a small flying mammal that is active at night and navigates by echolocation, and also a wooden or metal stick used to hit a ball in baseball or cricket. Context shows which one is meant. Blind as a bat is a common idiom, though bats can see. The verb to bat means to hit or take a turn hitting."
+ },
+ "beloved": {
+  "mis": [
+   {
+    "w": "He is beloved to his students.",
+    "r": "He is beloved by his students.",
+    "why": "Use by after beloved to show who loves him."
+   },
+   {
+    "w": "She is my most beloved of all.",
+    "r": "She is the dearest to me.",
+    "why": "Beloved is already strong and absolute, so most beloved is unusual."
+   }
+  ],
+  "u": "Beloved is an adjective meaning very much loved, as in a beloved teacher. It is warm and slightly formal or literary, and it is often used in memorials and speeches. Before a noun it is usually pronounced with an extra syllable, /bɪˈlʌvɪd/, while after a verb, as in he was beloved by all, it can be /bɪˈlʌvd/. It is also a noun for a dearly loved person."
+ },
+ "beltway": {
+  "mis": [
+   {
+    "w": "The beltway is a road across the city center.",
+    "r": "The beltway is a road that circles the city.",
+    "why": "A beltway goes around a city, not through the center."
+   },
+   {
+    "w": "The M25 is London's beltway.",
+    "r": "The M25 is London's orbital motorway.",
+    "why": "Beltway is American; British English says ring road or orbital motorway."
+   }
+  ],
+  "u": "A beltway is a highway that circles a city, used mainly in American English, with British English preferring ring road. In the United States, the Beltway usually means the highway around Washington, D.C., and inside the beltway is a phrase for the political and media establishment there. It is normally a countable noun, and capitalized when it is the name of a specific road."
+ },
+ "blank": {
+  "mis": [
+   {
+    "w": "My mind went blanked.",
+    "r": "My mind went blank.",
+    "why": "Go blank is an adjective use after go, so no past form is needed."
+   },
+   {
+    "w": "Please fill the blank in the form with your name.",
+    "r": "Please fill in the blank on the form with your name.",
+    "why": "The phrasal verb is fill in, and the blank is on the form."
+   }
+  ],
+  "u": "Blank describes a surface with nothing written, printed, or recorded on it, such as a blank page or a blank DVD. It also describes a face without feeling, as in a blank stare, and a mind that cannot remember, as in my mind went blank. It can be a noun, as in fill in the blanks. A blank cheque is signed but has no amount."
+ },
+ "bleed": {
+  "mis": [
+   {
+    "w": "His nose bleeded for ten minutes.",
+    "r": "His nose bled for ten minutes.",
+    "why": "Bleed is irregular: bleed, bled, bled."
+   },
+   {
+    "w": "My finger is bleeding blood.",
+    "r": "My finger is bleeding.",
+    "why": "Bleed already means to lose blood, so adding blood is redundant."
+   }
+  ],
+  "u": "To bleed is to lose blood from the body. It is irregular: bleed, bled, bled. It is intransitive, so you say my finger is bleeding, not bleeding blood. Figuratively, colours bleed when they run into each other, and bleed money means to lose it steadily. The noun is blood, and bleeding can also be a noun, as in internal bleeding."
+ },
+ "boundless": {
+  "mis": [
+   {
+    "w": "Her energy is very boundless.",
+    "r": "Her energy is boundless.",
+    "why": "Boundless is already absolute, so it does not take very."
+   },
+   {
+    "w": "The boundlessness opportunities are great.",
+    "r": "The boundless opportunities are great.",
+    "why": "Use the adjective boundless before a noun; boundlessness is the noun."
+   }
+  ],
+  "u": "Boundless means without limits, so large or great that it seems to have no end. It is used with abstract nouns, like energy, enthusiasm, or generosity, and sometimes with large spaces such as boundless oceans. It sounds positive and a bit literary. As an absolute adjective, it is not normally used with very. The noun is boundlessness."
+ },
+ "bracket": {
+  "mis": [
+   {
+    "w": "Write the answer in the bracket.",
+    "r": "Write the answer in brackets.",
+    "why": "Brackets come as a pair, so the usual phrase is in brackets."
+   },
+   {
+    "w": "He is in the high income bracket class.",
+    "r": "He is in the high income bracket.",
+    "why": "Bracket here already means a group, so class is redundant."
+   }
+  ],
+  "u": "Bracket has several meanings. It is a punctuation mark used in pairs, such as ( ) or [ ], and British English calls round ones brackets while American English prefers parentheses. It also means a group within a range, as in income bracket or tax bracket. It can also be a support fixed to a wall, as in shelf bracket. As a verb, it means to group together."
+ },
+ "brewery": {
+  "mis": [
+   {
+    "w": "We visited a brewery to see how wine is made.",
+    "r": "We visited a winery to see how wine is made.",
+    "why": "A brewery makes beer; wine is made in a winery."
+   },
+   {
+    "w": "The breweries is famous.",
+    "r": "The brewery is famous.",
+    "why": "Match the noun and verb: one brewery takes is, plural breweries takes are."
+   }
+  ],
+  "u": "A brewery is a building or company that makes beer. The plural is breweries. Many small breweries, called craft or microbreweries, also have a taproom where visitors can taste beer. The related verb is brew, which is also used for tea and coffee, and a person who makes beer is a brewer. A distillery makes spirits and a winery makes wine."
+ },
+ "broadly": {
+  "mis": [
+   {
+    "w": "Broad speaking, it is true.",
+    "r": "Broadly speaking, it is true.",
+    "why": "The adverb broadly is used in this fixed phrase, not broad."
+   },
+   {
+    "w": "He smiled broad.",
+    "r": "He smiled broadly.",
+    "why": "A verb is modified by an adverb, broadly, not the adjective broad."
+   }
+  ],
+  "u": "Broadly is an adverb meaning in a general way, without going into detail. It is most common in the opener broadly speaking and with words like similar, consistent, or in line with, as in the results are broadly similar. It can also mean widely or fully, as in smile broadly. It is less precise than exactly and signals a rough summary."
+ },
+ "buddy": {
+  "mis": [
+   {
+    "w": "My buddy are coming over.",
+    "r": "My buddy is coming over.",
+    "why": "One buddy is singular and takes is."
+   },
+   {
+    "w": "Dear Mr. Smith, my buddy, I write to you.",
+    "r": "Dear Mr. Smith, I am writing to you.",
+    "why": "Buddy is very informal and unsuitable in formal writing."
+   }
+  ],
+  "u": "Buddy is an informal word for a close friend, used mostly in American English, with mate as the British equivalent. It can also mean a partner who works with you, as in the buddy system in diving or school, where people look after each other. Men sometimes address each other as buddy, and it can sound friendly or, with a certain tone, annoyed. Avoid it in formal writing."
+ },
+ "bundle": {
+  "mis": [
+   {
+    "w": "She carried a bundle of wood on shoulder.",
+    "r": "She carried a bundle of wood on her shoulder.",
+    "why": "Use a possessive determiner (her) with body parts."
+   },
+   {
+    "w": "It was cold, so I bundle up yesterday.",
+    "r": "It was cold, so I bundled up yesterday.",
+    "why": "Use the past tense bundled up for a finished action."
+   }
+  ],
+  "u": "Bundle is a number of things tied or wrapped together, such as a bundle of letters. It is also a package of goods or services sold together at one price, as in a phone and internet bundle. Informally, a bundle of nerves means a very anxious person, and a bundle of joy is a baby. As a verb, bundle up means to dress warmly, and bundle someone into a car means to push them in quickly."
+ },
+ "buyout": {
+  "mis": [
+   {
+    "w": "The company did a buy out of its rival.",
+    "r": "The company completed a buyout of its rival.",
+    "why": "As a noun it is written buyout (one word); the verb is buy out (two words)."
+   },
+   {
+    "w": "They buyout the shares last year.",
+    "r": "They bought out the shares last year.",
+    "why": "The verb phrase is buy out, with the past form bought out."
+   }
+  ],
+  "u": "A buyout is the purchase of a company, or of a controlling share in it. In a management buyout, the managers of a firm buy it from its owners, and in a leveraged buyout the purchase is paid for mostly with borrowed money. Written as one word it is a noun, while the verb is two words, buy out. It is a business term and used more precisely than takeover, which may be hostile."
+ }
+}
