@@ -1,0 +1,752 @@
+{
+ "chip": {
+  "mis": [
+   {
+    "w": "She chiped her favorite cup yesterday.",
+    "r": "She chipped her favorite cup yesterday.",
+    "why": "The verb chip doubles the final p before -ed."
+   },
+   {
+    "w": "Do you want some chip with your burger?",
+    "r": "Do you want some chips with your burger?",
+    "why": "In the sense of fried potato, chip is normally used in the plural."
+   }
+  ],
+  "u": "Chip has several unrelated meanings. A chip can be a small broken piece, a tiny electronic component, or in British English a fried potato strip. In American English the food is called a french fry, while chips means thin crisps. The context usually tells you which sense is meant, so check it before translating."
+ },
+ "choice": {
+  "mis": [
+   {
+    "w": "I have no choose but to leave.",
+    "r": "I have no choice but to leave.",
+    "why": "Choose is a verb; after no you need the noun choice."
+   },
+   {
+    "w": "She did a good choice.",
+    "r": "She made a good choice.",
+    "why": "Choice collocates with make, not do."
+   }
+  ],
+  "u": "Choice is the act of selecting or the thing that is selected, and it often implies that several options exist. You make a choice, never do one. A choice can also mean the range available, as in a wide choice of menus. Option is close, but choice stresses your own decision."
+ },
+ "cloud": {
+  "mis": [
+   {
+    "w": "The sky is full of cloud today.",
+    "r": "The sky is full of clouds today.",
+    "why": "When you mean many separate clouds in the sky, use the plural clouds."
+   },
+   {
+    "w": "It is a cloud day.",
+    "r": "It is a cloudy day.",
+    "why": "Use the adjective cloudy before a noun, not the noun cloud."
+   }
+  ],
+  "u": "A cloud is a visible mass of water droplets in the sky, and it is countable. For general weather you can say there is cloud cover, which is uncountable. Figuratively a cloud is a threat or sadness, and in computing the cloud means internet-based servers. The adjective is cloudy."
+ },
+ "cocoon": {
+  "mis": [
+   {
+    "w": "The butterfly came out from the cocoon's.",
+    "r": "The butterfly came out of the cocoon.",
+    "why": "Do not add a possessive 's after the noun when it is just the object of the preposition."
+   },
+   {
+    "w": "The caterpillar made a cocoon and became a butterfly inside the chrysalis cocoons.",
+    "r": "The caterpillar made a cocoon and became a butterfly inside it.",
+    "why": "Avoid repeating the noun in the plural; use a pronoun and keep singular."
+   }
+  ],
+  "u": "A cocoon is the silky case that moth larvae spin to protect themselves while they change into adults. Butterflies form a chrysalis instead, though learners often mix them up. Figuratively, a cocoon is a safe, warm, sheltered place, and the verb cocoon means to wrap or protect completely."
+ },
+ "collect": {
+  "mis": [
+   {
+    "w": "I will collect to you at the airport.",
+    "r": "I will collect you at the airport.",
+    "why": "Collect is transitive here and takes a direct object without to."
+   },
+   {
+    "w": "He collects stamp as a hobby.",
+    "r": "He collects stamps as a hobby.",
+    "why": "A hobby of collecting many items needs a plural object."
+   }
+  ],
+  "u": "Collect means to bring things together, either as a hobby, as in collecting coins, or as a task, like collecting data. In British English it also means to pick someone or something up. It is more neutral than amass, which suggests large quantities. Remember that collect needs an object."
+ },
+ "compete": {
+  "mis": [
+   {
+    "w": "Many teams compete the trophy.",
+    "r": "Many teams compete for the trophy.",
+    "why": "Compete is intransitive and needs a preposition such as for."
+   },
+   {
+    "w": "She competes in the other runners.",
+    "r": "She competes against the other runners.",
+    "why": "Use against or with before the opponent, and in before the event."
+   }
+  ],
+  "u": "Compete is intransitive, so it needs a preposition. You compete for a prize, against or with a rival, and in an event. It is used for sport, business and even attention. The noun is competition and the adjective is competitive. Vie is a more formal near synonym."
+ },
+ "complain": {
+  "mis": [
+   {
+    "w": "He complained the noise to the manager.",
+    "r": "He complained about the noise to the manager.",
+    "why": "Complain needs about before the thing you are unhappy with."
+   },
+   {
+    "w": "They complain that the food is cold yesterday.",
+    "r": "They complained that the food was cold yesterday.",
+    "why": "Match the verb tense with the past time expression."
+   }
+  ],
+  "u": "Complain means to say you are unhappy about something. You complain about a problem to a person, and you complain of an illness or pain. The noun complaint is countable. Complaining often sounds negative, while grumble suggests quiet, low-level dissatisfaction."
+ },
+ "completely": {
+  "mis": [
+   {
+    "w": "I am completely agree with you.",
+    "r": "I completely agree with you.",
+    "why": "Completely modifies the verb agree; do not add am before it."
+   },
+   {
+    "w": "The room was complete empty.",
+    "r": "The room was completely empty.",
+    "why": "Use the adverb completely to modify the adjective empty."
+   }
+  ],
+  "u": "Completely is an adverb meaning in every way. It strengthens verbs and adjectives, such as completely forgot or completely different. It works best with absolute ideas, so completely perfect is natural while very completely is not. Entirely and totally are close, and utterly is stronger."
+ },
+ "conciseness": {
+  "mis": [
+   {
+    "w": "I admire the concise of your report.",
+    "r": "I admire the conciseness of your report.",
+    "why": "After the you need the noun conciseness, not the adjective concise."
+   },
+   {
+    "w": "Her writing has a conciseness style.",
+    "r": "Her writing has a concise style.",
+    "why": "Use the adjective concise to describe a noun, not the abstract noun."
+   }
+  ],
+  "u": "Conciseness is the quality of saying a lot in few words. It is praised in writing, speeches and code, and it is uncountable. It is positive, unlike terseness, which can sound curt or rude. You can also write for conciseness when you trim a text."
+ },
+ "connect": {
+  "mis": [
+   {
+    "w": "Please connect with the printer to your laptop.",
+    "r": "Please connect the printer to your laptop.",
+    "why": "Connect something to something; connect with means to relate to a person."
+   },
+   {
+    "w": "The train connects between London and Paris.",
+    "r": "The train connects London and Paris.",
+    "why": "Connect takes two direct objects joined by and, with no between."
+   }
+  ],
+  "u": "Connect means to join things so they work or communicate together. You connect a device to a network, and a road connects two towns. Connect with a person means to feel an emotional bond. The opposite is disconnect. Link is similar but often more abstract."
+ },
+ "contain": {
+  "mis": [
+   {
+    "w": "The box is containing five books.",
+    "r": "The box contains five books.",
+    "why": "Contain is a stative verb and is rarely used in continuous tenses."
+   },
+   {
+    "w": "The report contain many errors.",
+    "r": "The report contains many errors.",
+    "why": "Add -s to the verb after a singular third-person subject."
+   }
+  ],
+  "u": "Contain means to have something inside, as in a bottle that contains water. It can also mean to keep something under control, as in contain a fire or contain your anger. It is a stative verb, so it avoids the continuous form. Include suggests part of a whole, while contain suggests holding."
+ },
+ "continue": {
+  "mis": [
+   {
+    "w": "They continued to talked all night.",
+    "r": "They continued to talk all night.",
+    "why": "After to, use the base form of the verb."
+   },
+   {
+    "w": "Let's continue with to read the text.",
+    "r": "Let's continue reading the text.",
+    "why": "Continue takes either an -ing form or to plus verb, or with plus a noun, not a mix."
+   }
+  ],
+  "u": "Continue means to keep doing something or to start again after a pause. It can be followed by an -ing form or an infinitive with almost no change in meaning, as in continue working or continue to work. With a noun, use continue with. Resume stresses restarting after a break."
+ },
+ "cookie": {
+  "mis": [
+   {
+    "w": "I ate two cookie after lunch.",
+    "r": "I ate two cookies after lunch.",
+    "why": "After two, the noun needs the plural form cookies."
+   },
+   {
+    "w": "In England we eat cookies with tea.",
+    "r": "In England we eat biscuits with tea.",
+    "why": "British English usually says biscuit where American English says cookie."
+   }
+  ],
+  "u": "A cookie is a small, flat, sweet baked treat, mainly in American English. British speakers say biscuit for the same thing, while an American biscuit is a soft bread roll. In computing, a cookie is a small file a website stores in your browser, and the word is countable."
+ },
+ "count": {
+  "mis": [
+   {
+    "w": "You can count to me.",
+    "r": "You can count on me.",
+    "why": "Count on means to rely on someone; count to means to say numbers up to."
+   },
+   {
+    "w": "She counted how much people were there.",
+    "r": "She counted how many people were there.",
+    "why": "Use many with countable plural nouns such as people."
+   }
+  ],
+  "u": "Count means to say numbers in order or to find a total, as in count the chairs. It also means to matter, as in every vote counts. Count on someone means to rely on them. As a noun it is a total, and the verb takes the passive rarely."
+ },
+ "courageous": {
+  "mis": [
+   {
+    "w": "She is very courage.",
+    "r": "She is very courageous.",
+    "why": "Courage is a noun; use the adjective courageous after be."
+   },
+   {
+    "w": "It was courageous of he to speak up.",
+    "r": "It was courageous of him to speak up.",
+    "why": "After of, use the object pronoun him."
+   }
+  ],
+  "u": "Courageous describes someone who faces danger or difficulty despite fear. It is a bit more formal than brave and is often used about moral choices, such as a courageous decision. The noun is courage, and the structure it was courageous of you to do something is common for praise."
+ },
+ "crazy": {
+  "mis": [
+   {
+    "w": "I am crazy for football.",
+    "r": "I am crazy about football.",
+    "why": "Use about, not for, after crazy when you mean love something."
+   },
+   {
+    "w": "My neighbor is a crazy, so I avoid him.",
+    "r": "My neighbor is crazy, so I avoid him.",
+    "why": "Crazy is an adjective, so it should not take the article a after be."
+   }
+  ],
+  "u": "Crazy is an informal adjective for something foolish, extreme or wildly exciting. People say crazy about to show strong liking and drive me crazy for annoyance. Be careful: calling a person crazy can offend people with mental illness, so use it for ideas and situations."
+ },
+ "creative": {
+  "mis": [
+   {
+    "w": "She is a very creativity person.",
+    "r": "She is a very creative person.",
+    "why": "Use the adjective creative before a noun, not the noun creativity."
+   },
+   {
+    "w": "He is creative in make furniture.",
+    "r": "He is creative at making furniture.",
+    "why": "After a preposition use an -ing form; creative takes at or in."
+   }
+  ],
+  "u": "Creative describes people or work that produce new, original ideas. It is a positive word used for art, writing, design and problem solving. The noun is creativity and the verb is create. Imaginative stresses vivid ideas, while innovative suggests new methods in business."
+ },
+ "crowd": {
+  "mis": [
+   {
+    "w": "A crowd of people were waiting outside.",
+    "r": "A crowd of people was waiting outside.",
+    "why": "Crowd is a singular collective noun and usually takes a singular verb in American English."
+   },
+   {
+    "w": "There were many crowd at the concert.",
+    "r": "There was a large crowd at the concert.",
+    "why": "Crowd is singular; describe size with a large or big, not many."
+   }
+  ],
+  "u": "A crowd is a large group of people gathered in one place. It is a collective noun, so it can take a singular or plural verb, though the singular is safer. People say a large or huge crowd, not many crowds. A throng is more literary, and a mob suggests disorder."
+ },
+ "cry": {
+  "mis": [
+   {
+    "w": "The baby cryed all night.",
+    "r": "The baby cried all night.",
+    "why": "When a verb ends in consonant plus y, change y to i before -ed."
+   },
+   {
+    "w": "She cried for the bad news.",
+    "r": "She cried at the bad news.",
+    "why": "Use at or over for the cause of crying; for means to ask for something."
+   }
+  ],
+  "u": "Cry has two main meanings: to produce tears and to shout aloud. You cry at or over bad news, and you cry out in surprise. Cry for help means to call for rescue. Weep is more literary, and sob describes crying with loud breathing."
+ },
+ "cybernetics": {
+  "mis": [
+   {
+    "w": "Cybernetics are the study of control systems.",
+    "r": "Cybernetics is the study of control systems.",
+    "why": "Names of academic fields ending in -ics take a singular verb."
+   },
+   {
+    "w": "He is a cybernetic and works at a lab.",
+    "r": "He is a cyberneticist and works at a lab.",
+    "why": "The person who studies the field is a cyberneticist; cybernetic is an adjective."
+   }
+  ],
+  "u": "Cybernetics is the scientific study of how systems, living or mechanical, control and communicate through feedback. The word is uncountable and takes a singular verb, like physics. The adjective is cybernetic, and the expert is a cyberneticist. It is technical and appears mostly in academic texts."
+ },
+ "daily": {
+  "mis": [
+   {
+    "w": "I go jogging daily basis.",
+    "r": "I go jogging on a daily basis.",
+    "why": "The phrase needs on a before daily basis."
+   },
+   {
+    "w": "She reads a dailly newspaper.",
+    "r": "She reads a daily newspaper.",
+    "why": "The spelling of daily has a single l and ends with -ily."
+   }
+  ],
+  "u": "Daily means happening or done every day, and it works as an adjective or an adverb, as in daily meetings or a pill taken daily. The noun daily can mean a newspaper. Everyday, written as one word, instead means ordinary, so do not swap the two."
+ },
+ "daylight": {
+  "mis": [
+   {
+    "w": "I woke up before the daylights.",
+    "r": "I woke up before daylight.",
+    "why": "Daylight is uncountable here, so do not use the plural or the."
+   },
+   {
+    "w": "The thief stole it in the bright of day.",
+    "r": "The thief stole it in broad daylight.",
+    "why": "The fixed phrase is in broad daylight for doing something openly."
+   }
+  ],
+  "u": "Daylight is the natural light of the day, and it is usually uncountable. In broad daylight means openly, in full view, often with a crime. Daylight hours are the time between dawn and dusk. Sunlight stresses the light from the sun itself, which can be present even indoors."
+ },
+ "dead": {
+  "mis": [
+   {
+    "w": "My grandfather is dead since 2010.",
+    "r": "My grandfather has been dead since 2010.",
+    "why": "Use the present perfect with since for a state that continues."
+   },
+   {
+    "w": "The dead ones are buried here.",
+    "r": "The dead are buried here.",
+    "why": "The dead is used as a plural noun without ones."
+   }
+  ],
+  "u": "Dead means no longer alive, but it also describes a machine without power, as in a dead battery, and it can be an intensifier in informal speech, such as dead tired. The verb is die, which becomes died, and the noun is death. Do not confuse dead with died."
+ },
+ "death": {
+  "mis": [
+   {
+    "w": "He was death in a car accident.",
+    "r": "He died in a car accident.",
+    "why": "Death is a noun; the verb is die in the past tense died."
+   },
+   {
+    "w": "My grandfather's dead made us sad.",
+    "r": "My grandfather's death made us sad.",
+    "why": "After a possessive you need the noun death, not the adjective dead."
+   }
+  ],
+  "u": "Death is the end of life. It is usually uncountable, but countable in the plural when describing deaths in an accident. Common structures include the death of someone and death from a disease. Passing is a gentler euphemism, while demise is formal."
+ },
+ "decision": {
+  "mis": [
+   {
+    "w": "I have to do a decision soon.",
+    "r": "I have to make a decision soon.",
+    "why": "Decision collocates with make, not do or take in this sense."
+   },
+   {
+    "w": "She decided about moving abroad.",
+    "r": "She made a decision about moving abroad.",
+    "why": "Decide is followed directly by to or that, not about plus an -ing form."
+   }
+  ],
+  "u": "A decision is a choice reached after thinking. You make or take a decision, and in business it can be taken in a group. The related verb is decide, and the adjective is decisive, which describes a person who decides quickly. Conclusion is the end result of reasoning."
+ },
+ "deep": {
+  "mis": [
+   {
+    "w": "The lake is deep five meters.",
+    "r": "The lake is five meters deep.",
+    "why": "With measurements the adjective comes after the number and unit."
+   },
+   {
+    "w": "He fell deeply asleep and breathed deep.",
+    "r": "He fell into a deep sleep.",
+    "why": "Use the adjective deep before the noun sleep, not the adverb form."
+   }
+  ],
+  "u": "Deep describes something that goes far down or far in, such as a deep lake, or that is intense, like deep sleep or a deep voice. The noun is depth and the adverb is deep or deeply, with deeply used mainly for feelings. Profound is a more formal, abstract synonym."
+ },
+ "degree": {
+  "mis": [
+   {
+    "w": "She has a degree of economics.",
+    "r": "She has a degree in economics.",
+    "why": "Use in with a subject after degree, not of."
+   },
+   {
+    "w": "It is thirty degree today.",
+    "r": "It is thirty degrees today.",
+    "why": "After a number greater than one, use the plural degrees."
+   }
+  ],
+  "u": "Degree has two common uses: a university qualification and a unit of measurement. You earn a degree in a subject, and temperature is measured in degrees. It also means level, as in a degree of risk or to some degree. The noun is countable."
+ },
+ "delicious": {
+  "mis": [
+   {
+    "w": "The soup is very delicious.",
+    "r": "The soup is absolutely delicious.",
+    "why": "Delicious is already strong, so use absolutely or really rather than very."
+   },
+   {
+    "w": "This cake tastes deliciously.",
+    "r": "This cake tastes delicious.",
+    "why": "After taste as a linking verb use an adjective, not an adverb."
+   }
+  ],
+  "u": "Delicious describes food or drink with a very pleasant taste or smell. It is a strong adjective, so it pairs naturally with absolutely rather than very. With taste, smell and look use the adjective, not an adverb. Tasty is milder and more everyday."
+ },
+ "demon": {
+  "mis": [
+   {
+    "w": "A demon is a beautiful angel.",
+    "r": "A demon is an evil spirit.",
+    "why": "A demon is an evil being, not an angel; do not mix the two."
+   },
+   {
+    "w": "He fought with his demon every night.",
+    "r": "He fought his demons every night.",
+    "why": "Fight takes a direct object, and demons is normally plural in this idiom."
+   }
+  ],
+  "u": "A demon is an evil supernatural being in religion and folklore. Figuratively, demons are fears or bad memories that trouble a person, as in fight your inner demons. Informally, a demon can also mean someone very skilled or energetic, as in a demon on the field."
+ },
+ "depend": {
+  "mis": [
+   {
+    "w": "It depends of the weather.",
+    "r": "It depends on the weather.",
+    "why": "Depend is always followed by on or upon."
+   },
+   {
+    "w": "I depend on I will get the job.",
+    "r": "I depend on getting the job.",
+    "why": "After a preposition use a noun or an -ing form, not a clause."
+   }
+  ],
+  "u": "Depend means to need or be determined by something. It is always followed by on or upon, and it is never used in the continuous form. People often answer a question with it depends. The adjective is dependent, with an e-n-t ending, and dependable means reliable."
+ },
+ "destroy": {
+  "mis": [
+   {
+    "w": "The storm destroyed completely the house.",
+    "r": "The storm completely destroyed the house.",
+    "why": "Place the adverb before the verb, not between the verb and its object."
+   },
+   {
+    "w": "The fire was destroying the building yesterday morning and destroyed it.",
+    "r": "The fire destroyed the building yesterday morning.",
+    "why": "Use the simple past for a finished event."
+   }
+  ],
+  "u": "Destroy means to damage something so badly that it cannot exist or work anymore. It is stronger than damage and fits buildings, evidence, relationships and hopes. The noun is destruction and the adjective is destructive. Ruin often means spoil rather than fully wipe out."
+ },
+ "detract": {
+  "mis": [
+   {
+    "w": "The noise detracted the movie.",
+    "r": "The noise detracted from the movie.",
+    "why": "Detract is always followed by from."
+   },
+   {
+    "w": "This does not detract to her talent.",
+    "r": "This does not detract from her talent.",
+    "why": "Use from, not to, after detract."
+   }
+  ],
+  "u": "Detract is a formal verb meaning to reduce the value or quality of something. It is almost always followed by from and often appears in negative sentences, such as that does not detract from your achievement. The noun is detractor, meaning someone who criticizes."
+ },
+ "develop": {
+  "mis": [
+   {
+    "w": "The country is develop quickly.",
+    "r": "The country is developing quickly.",
+    "why": "After be use the -ing form for a continuing action."
+   },
+   {
+    "w": "The company developped a new app.",
+    "r": "The company developed a new app.",
+    "why": "Develop has only one p and is spelled -oped in the past."
+   }
+  ],
+  "u": "Develop means to grow or to make something grow, and it is used for skills, businesses, plans, products and illnesses. Develop a disease means to start having it. The noun is development and developing countries is a common phrase. It can be transitive or intransitive."
+ },
+ "disastrously": {
+  "mis": [
+   {
+    "w": "The plan ended disastrous.",
+    "r": "The plan ended disastrously.",
+    "why": "Use the adverb disastrously to modify the verb ended."
+   },
+   {
+    "w": "The trip went disastrouly wrong.",
+    "r": "The trip went disastrously wrong.",
+    "why": "The adverb is spelled disastrously, with a full -ously ending."
+   }
+  ],
+  "u": "Disastrously means in a way that leads to terrible failure or harm. It is often placed before wrong, bad or low, as in disastrously wrong. Go disastrously and end disastrously are also typical. It is stronger than badly, and it suits serious or dramatic situations."
+ },
+ "disease": {
+  "mis": [
+   {
+    "w": "He suffers from a disease heart.",
+    "r": "He suffers from heart disease.",
+    "why": "Noun modifiers come before disease in English."
+   },
+   {
+    "w": "Washing hands prevents from disease.",
+    "r": "Washing hands prevents disease.",
+    "why": "Prevent is transitive and takes no preposition."
+   }
+  ],
+  "u": "Disease is a specific medical condition that affects the body, such as heart disease or a skin disease. It can be countable or uncountable. Illness is broader and describes the state of being unwell, while sickness is informal. Learners should not confuse disease with the verb disease, which is rare."
+ },
+ "dream": {
+  "mis": [
+   {
+    "w": "I made a strange dream last night.",
+    "r": "I had a strange dream last night.",
+    "why": "Use have, not make, with dream."
+   },
+   {
+    "w": "She dreamed about to become a pilot.",
+    "r": "She dreamed of becoming a pilot.",
+    "why": "Dream of takes an -ing form, not an infinitive."
+   }
+  ],
+  "u": "Dream is the images you see in sleep, or a strong hope for the future. You have a dream, and dreams come true or are fulfilled. As an adjective in front of a noun, it means ideal, as in a dream job. The verb is regular, with dreamed or dreamt."
+ },
+ "dredge": {
+  "mis": [
+   {
+    "w": "They dredged the up old stories.",
+    "r": "They dredged up the old stories.",
+    "why": "The phrasal verb dredge up keeps up right after the verb."
+   },
+   {
+    "w": "The workers dredge the canal last week.",
+    "r": "The workers dredged the canal last week.",
+    "why": "Use the past tense with last week."
+   }
+  ],
+  "u": "Dredge means to clear mud and sand from the bottom of a river, harbor or canal using a machine. Dredge up is figurative and means to bring something unpleasant from the past back into view. In cooking, dredge also means to coat food lightly in flour. It is rare and technical."
+ },
+ "drug": {
+  "mis": [
+   {
+    "w": "He drugs three times a day for his headache.",
+    "r": "He takes drugs three times a day for his headache.",
+    "why": "The noun drug needs a verb like take; as a verb, drug means to sedate someone."
+   },
+   {
+    "w": "My doctor gave me a drug for medicines.",
+    "r": "My doctor gave me a drug for my cough.",
+    "why": "The sentence should name the illness, not repeat the idea of medicine."
+   }
+  ],
+  "u": "Drug can mean a medicine, as in a new drug for cancer, or an illegal substance, as in take drugs. Context shows which meaning applies. In American English a drugstore sells medicine, while in British English it is a chemist. Medication is the formal word for medicine taken."
+ },
+ "dry": {
+  "mis": [
+   {
+    "w": "The towel is dryed now.",
+    "r": "The towel is dry now.",
+    "why": "Dry is already an adjective; dried is the verb form."
+   },
+   {
+    "w": "I need to dry my hairs.",
+    "r": "I need to dry my hair.",
+    "why": "Hair is uncountable when it means all the hair on your head."
+   }
+  ],
+  "u": "Dry is the opposite of wet and describes things without moisture, like dry skin or a dry climate. It is also a verb, as in dry your hands. Dry humor means subtle, deadpan jokes. Arid is stronger and used for land, while parched suggests extreme thirst."
+ },
+ "dustbin": {
+  "mis": [
+   {
+    "w": "Throw the paper in the dustbin box.",
+    "r": "Throw the paper in the dustbin.",
+    "why": "Dustbin already means the container, so do not add box."
+   },
+   {
+    "w": "In America we empty the dustbin on Fridays.",
+    "r": "In America we empty the trash can on Fridays.",
+    "why": "Dustbin is British English; Americans say trash can or garbage can."
+   }
+  ],
+  "u": "Dustbin is a mainly British word for a large outdoor container where household rubbish is kept until collected. Americans say trash can or garbage can. The dustbin men are the workers who empty it. Bin is the everyday short form."
+ },
+ "dyspnea": {
+  "mis": [
+   {
+    "w": "The patient has a dyspnea.",
+    "r": "The patient has dyspnea.",
+    "why": "Dyspnea is an uncountable medical symptom in this use."
+   },
+   {
+    "w": "He complained dyspnea after the stairs.",
+    "r": "He complained of dyspnea after the stairs.",
+    "why": "Complain of is used for a symptom or illness."
+   }
+  ],
+  "u": "Dyspnea is the medical term for difficult or labored breathing, often called shortness of breath. It is uncountable and is a symptom, not a disease. Doctors write dyspnea on exertion or dyspnea at rest. British spelling uses dyspnoea. The adjective is dyspneic."
+ },
+ "educationalist": {
+  "mis": [
+   {
+    "w": "She is an educationalist teacher at school.",
+    "r": "She is an educationalist who studies teaching theory.",
+    "why": "An educationalist studies education theory; a teacher is someone who teaches."
+   },
+   {
+    "w": "He is an educational.",
+    "r": "He is an educationalist.",
+    "why": "Educational is an adjective; the person is an educationalist."
+   }
+  ],
+  "u": "An educationalist is an expert in the theory and practice of education, usually someone who writes, researches or advises on schools rather than teaching daily. The word is common in British English, while American English prefers educator or education specialist. It is a countable noun."
+ },
+ "effect": {
+  "mis": [
+   {
+    "w": "The weather affected has an effect.",
+    "r": "The weather has an effect.",
+    "why": "Do not mix the verb affect and the noun effect."
+   },
+   {
+    "w": "Smoking has a bad affect on health.",
+    "r": "Smoking has a bad effect on health.",
+    "why": "The noun is effect with e; affect with a is a verb."
+   }
+  ],
+  "u": "Effect is a noun meaning the result of an action. You have an effect on something, and rules take effect on a date. Affect, spelled with a, is the verb meaning to influence. Remember: affect is an action, effect is a result."
+ },
+ "electric": {
+  "mis": [
+   {
+    "w": "I bought an electrical car.",
+    "r": "I bought an electric car.",
+    "why": "Electric is used for powered devices; electrical for fields or general theory."
+   },
+   {
+    "w": "He is an electric engineer.",
+    "r": "He is an electrical engineer.",
+    "why": "The job title uses electrical, not electric."
+   }
+  ],
+  "u": "Electric describes something that works by or carries electricity, such as an electric car or an electric shock. It also means exciting, as in an electric atmosphere. Electrical relates to the general field of electricity, as in an electrical engineer. The noun is electricity."
+ },
+ "emirate": {
+  "mis": [
+   {
+    "w": "Dubai is a emirate.",
+    "r": "Dubai is an emirate.",
+    "why": "Emirate begins with a vowel sound, so use an."
+   },
+   {
+    "w": "The Emirate lives in a palace.",
+    "r": "The emir lives in a palace.",
+    "why": "The ruler is an emir; an emirate is the territory."
+   }
+  ],
+  "u": "An emirate is a country or region ruled by an emir, a Muslim leader. The United Arab Emirates consists of seven emirates, including Dubai and Abu Dhabi. The word is countable. Do not confuse it with Emirates as an airline name."
+ },
+ "employ": {
+  "mis": [
+   {
+    "w": "He is employed in a bank for ten years.",
+    "r": "He has been employed by a bank for ten years.",
+    "why": "Use the present perfect and by when naming the employer."
+   },
+   {
+    "w": "They employed him for a manager.",
+    "r": "They employed him as a manager.",
+    "why": "Use as before the job title."
+   }
+  ],
+  "u": "Employ means to give someone paid work, as in the company employs 200 people. It can also mean to use, as in employ a technique, which is formal. You are employed by a company and as a job title. The noun forms are employer, employee and employment."
+ },
+ "empty": {
+  "mis": [
+   {
+    "w": "The bottle is emptied.",
+    "r": "The bottle is empty.",
+    "why": "Empty is the adjective; emptied is the verb in the past."
+   },
+   {
+    "w": "She emptied the glass out the water.",
+    "r": "She emptied the water out of the glass.",
+    "why": "The pattern is empty something out of something."
+   }
+  ],
+  "u": "Empty describes a container or place with nothing inside. It also works as a verb, as in empty the trash. Figuratively, an empty promise means words without real meaning. Compare with vacant, which describes a seat or room that is not occupied."
+ },
+ "equipment": {
+  "mis": [
+   {
+    "w": "We bought three new equipments.",
+    "r": "We bought three new pieces of equipment.",
+    "why": "Equipment is uncountable and has no plural form."
+   },
+   {
+    "w": "The equipment are expensive.",
+    "r": "The equipment is expensive.",
+    "why": "An uncountable noun takes a singular verb."
+   }
+  ],
+  "u": "Equipment is an uncountable noun for the tools or machines needed for a job or activity. Never write equipments; say a piece of equipment or some equipment. It is general, whereas apparatus suggests scientific tools and gear is informal."
+ },
+ "erythrocyte": {
+  "mis": [
+   {
+    "w": "Erythrocyte are red.",
+    "r": "Erythrocytes are red.",
+    "why": "A plural subject needs the plural noun erythrocytes."
+   },
+   {
+    "w": "Erythrocytes carries oxygen.",
+    "r": "Erythrocytes carry oxygen.",
+    "why": "Use the plural verb carry with a plural subject."
+   }
+  ],
+  "u": "An erythrocyte is a red blood cell, the cell that carries oxygen around the body. It is a technical word in biology and medicine, usually plural when speaking generally. Mature human erythrocytes have no nucleus. Everyday English prefers red blood cell."
+ },
+ "everyday": {
+  "mis": [
+   {
+    "w": "I exercise everyday.",
+    "r": "I exercise every day.",
+    "why": "As an adverb of time, write every day as two words."
+   },
+   {
+    "w": "This is an every day problem.",
+    "r": "This is an everyday problem.",
+    "why": "Before a noun, the adjective is written as one word."
+   }
+  ],
+  "u": "Everyday is an adjective written as one word, meaning ordinary or used daily, as in everyday life. As an adverb, write every day separately. It is often neutral, but can suggest unremarkable. Daily has a similar sense but stresses frequency."
+ }
+}

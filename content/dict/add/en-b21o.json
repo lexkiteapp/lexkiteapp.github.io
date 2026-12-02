@@ -1,0 +1,752 @@
+{
+ "retrospect": {
+  "mis": [
+   {
+    "w": "In the retrospect, I should have left earlier.",
+    "r": "In retrospect, I should have left earlier.",
+    "why": "This phrase is fixed and takes no article: say in retrospect."
+   },
+   {
+    "w": "I often retrospect my mistakes.",
+    "r": "I often reflect on my mistakes.",
+    "why": "Retrospect is a noun, not a verb, so it cannot take an object."
+   }
+  ],
+  "u": "Retrospect almost always appears in the fixed phrase in retrospect, placed at the start or end of a sentence to admit that a past choice looks different now. It carries the same idea as with hindsight but sounds a little more formal. Do not add the or a before it, and do not use it as a verb."
+ },
+ "rob": {
+  "mis": [
+   {
+    "w": "Someone robbed my phone on the bus.",
+    "r": "Someone stole my phone on the bus.",
+    "why": "Rob takes the victim or place as its object, while steal takes the stolen item."
+   },
+   {
+    "w": "He robbed her money last night.",
+    "r": "He robbed her of her money last night.",
+    "why": "When the object is a person, rob needs of before the thing taken."
+   }
+  ],
+  "u": "Rob is followed by the person or place that is attacked: rob a bank, rob an old man. The goods come after of, as in robbed of his wallet. Steal works the other way round, because its object is the thing taken. Rob suggests threat or force, while burgle means breaking into a building."
+ },
+ "rower": {
+  "mis": [
+   {
+    "w": "He is a good rowing.",
+    "r": "He is a good rower.",
+    "why": "Rowing is the sport; the person who does it is a rower."
+   },
+   {
+    "w": "She is a rower of the school team.",
+    "r": "She is a rower on the school team.",
+    "why": "Use on, not of, to say someone belongs to a team or crew."
+   }
+  ],
+  "u": "A rower is a person who moves a boat with oars, usually in a team called a crew. The activity is rowing, and the verb is row. Do not confuse it with paddler, who uses a paddle held in the hands and faces forward, as in a canoe. Oarsman is a more traditional, gender-marked word."
+ },
+ "sandal": {
+  "mis": [
+   {
+    "w": "I bought a sandals yesterday.",
+    "r": "I bought a pair of sandals yesterday.",
+    "why": "Sandals come as a pair, so use a pair of or the plural, not a before a plural noun."
+   },
+   {
+    "w": "My sandals is too small.",
+    "r": "My sandals are too small.",
+    "why": "The plural noun sandals needs the plural verb are."
+   }
+  ],
+  "u": "Sandals are light open shoes held on the foot by straps. People usually talk about them in the plural or as a pair of sandals, though one sandal is possible when you mean a single shoe. They suit warm weather and are less casual than flip-flops, which have only a thong between the toes."
+ },
+ "satirize": {
+  "mis": [
+   {
+    "w": "The show satirizes about the government.",
+    "r": "The show satirizes the government.",
+    "why": "Satirize is a transitive verb and takes a direct object with no preposition."
+   },
+   {
+    "w": "The novel is satirizing for corruption.",
+    "r": "The novel satirizes corruption.",
+    "why": "Satirize directly takes the thing being mocked; no for is needed."
+   }
+  ],
+  "u": "Satirize means to criticize something through humor, exaggeration or irony, and the target is its direct object: a film that satirizes politicians. The British spelling is satirise. Unlike a plain mock, it implies a point about society or behavior. Lampoon is sharper and more personal, while parody copies a style."
+ },
+ "sundial": {
+  "mis": [
+   {
+    "w": "The sundial shows the time with the sun’s light.",
+    "r": "The sundial shows the time by the shadow it casts.",
+    "why": "A sundial works from the shadow of its pointer, not from the light itself."
+   },
+   {
+    "w": "I looked at the sundial for know the hour.",
+    "r": "I looked at the sundial to know the hour.",
+    "why": "Use to plus a verb to express purpose, not for plus a verb."
+   }
+  ],
+  "u": "A sundial is a flat plate with a raised pointer whose shadow falls on marked hours, so it only works in sunshine. You usually see one as a garden decoration or an old monument. The pointer itself is called the gnomon. Compare it with clock or watch, which are mechanical or digital."
+ },
+ "teetotaler": {
+  "mis": [
+   {
+    "w": "He is teetotaler.",
+    "r": "He is a teetotaler.",
+    "why": "Teetotaler is a countable noun, so it needs the article a."
+   },
+   {
+    "w": "She is a teetotal of alcohol.",
+    "r": "She is a teetotaler.",
+    "why": "Teetotal is an adjective; the person is a teetotaler, and no of phrase is needed."
+   }
+  ],
+  "u": "A teetotaler is someone who never drinks alcohol, often by choice or conviction rather than because of health. The adjective is teetotal, as in she is teetotal. British writers spell the noun teetotaller. The word is a little old-fashioned and slightly humorous; non-drinker is the neutral alternative."
+ },
+ "undo": {
+  "mis": [
+   {
+    "w": "She undid her seatbelt and get out.",
+    "r": "She undid her seatbelt and got out.",
+    "why": "Keep both verbs in the same past tense."
+   },
+   {
+    "w": "She has undoed the button.",
+    "r": "She has undone the button.",
+    "why": "Undo is irregular: undo, undid, undone."
+   }
+  ],
+  "u": "Undo is irregular (undo, undid, undone) and covers both physical and abstract reversal: undo a knot, undo years of progress. In software, Undo is the command that reverses your last action. It focuses on cancelling the effect, whereas untie or unfasten only suit knots, laces and buckles."
+ },
+ "uninteresting": {
+  "mis": [
+   {
+    "w": "The film was uninterested.",
+    "r": "The film was uninteresting.",
+    "why": "Uninteresting describes the thing; uninterested describes the person who lacks interest."
+   },
+   {
+    "w": "I am very uninteresting in history.",
+    "r": "I am not interested in history.",
+    "why": "Use interested for a person's feeling, followed by in."
+   }
+  ],
+  "u": "Uninteresting describes something that fails to hold attention: an uninteresting lecture. It is milder than boring and sounds more factual. Do not mix it with uninterested, which describes a person who has no curiosity. Both words are opposites of interesting and interested, which follow the same split."
+ },
+ "vividly": {
+  "mis": [
+   {
+    "w": "I remember it vivid.",
+    "r": "I remember it vividly.",
+    "why": "Use the adverb vividly to modify the verb remember."
+   },
+   {
+    "w": "She vividly was describing the scene.",
+    "r": "She was vividly describing the scene.",
+    "why": "Place -ly manner adverbs between the auxiliary and the main verb, not before be."
+   }
+  ],
+  "u": "Vividly is the adverb of vivid and describes how clearly an image, memory or description appears. The most common partners are remember, recall, describe and illustrate. It suggests colorful, sharp detail, more so than just clearly. People often use it for the past: I vividly remember the day we met."
+ },
+ "yoghurt": {
+  "mis": [
+   {
+    "w": "I eat two yoghurts every morning.",
+    "r": "I eat two pots of yoghurt every morning.",
+    "why": "As a food, yoghurt is usually uncountable; use a pot of for units."
+   },
+   {
+    "w": "She likes yoghurt with strawberry.",
+    "r": "She likes yoghurt with strawberries.",
+    "why": "Use the plural strawberries for fruit pieces served with it."
+   }
+  ],
+  "u": "Yoghurt is a thick, slightly sour food made from fermented milk. It is mainly uncountable, so say some yoghurt or a pot of yoghurt. In everyday speech a yoghurt can mean one individual serving. British English prefers yoghurt, while American usually writes yogurt. People eat it plain or with fruit."
+ },
+ "antitoxin": {
+  "mis": [
+   {
+    "w": "The doctor gave him an antitoxic.",
+    "r": "The doctor gave him an antitoxin.",
+    "why": "Antitoxin is the noun; antitoxic is the rarely used adjective."
+   },
+   {
+    "w": "The body produces antitoxin for fight the poison.",
+    "r": "The body produces antitoxin to fight the poison.",
+    "why": "Use to plus a verb for purpose, not for plus a verb."
+   }
+  ],
+  "u": "An antitoxin is an antibody that neutralizes a specific toxin produced by bacteria or found in venom. It can be made by the body or injected as a treatment, as with diphtheria antitoxin. It is more specific than antidote, which is any substance that counteracts poison, and it is not the same as an antibiotic."
+ },
+ "erythropoiesis": {
+  "mis": [
+   {
+    "w": "Erythropoiesis is happen in the bone marrow.",
+    "r": "Erythropoiesis happens in the bone marrow.",
+    "why": "Do not put is before a main verb such as happen."
+   },
+   {
+    "w": "The erythropoiesis are controlled by a hormone.",
+    "r": "Erythropoiesis is controlled by a hormone.",
+    "why": "Erythropoiesis is a singular uncountable noun, so it takes is."
+   }
+  ],
+  "u": "Erythropoiesis is the biological process by which the body produces red blood cells, mainly in the bone marrow of adults. It is a technical medical term, usually found in physiology and hematology texts, and it is uncountable. The kidney hormone erythropoietin stimulates it. In general speech, say production of red blood cells."
+ },
+ "juridical": {
+  "mis": [
+   {
+    "w": "It is a juridical problem.",
+    "r": "It is a legal problem.",
+    "why": "For ordinary problems use legal; juridical is formal and rare."
+   },
+   {
+    "w": "She studied the judicial forms of the old law.",
+    "r": "She studied the juridical forms of the old law.",
+    "why": "Juridical means relating to law, while judicial means relating to judges and courts."
+   }
+  ],
+  "u": "Juridical is a formal adjective for things relating to law or the administration of justice: a juridical person, juridical acts. It is mostly found in academic and civil-law contexts. In ordinary writing, legal is the normal choice, and judicial focuses on judges and courts. It is rare in everyday conversation."
+ },
+ "juristic": {
+  "mis": [
+   {
+    "w": "The company is a juristic.",
+    "r": "The company is a juristic person.",
+    "why": "Juristic is an adjective and needs a noun like person or act."
+   },
+   {
+    "w": "He studies the juristic of Roman law.",
+    "r": "He studies the juristic literature of Roman law.",
+    "why": "Do not use a pure adjective as a noun; add a noun like literature."
+   }
+  ],
+  "u": "Juristic is a formal adjective meaning relating to the law or to jurists. Its best-known use is juristic person, a company or organization treated as having legal rights and duties. It is close to juridical, but juristic often points to law as a science or to lawyers' thinking. Most speakers choose legal."
+ },
+ "legalization": {
+  "mis": [
+   {
+    "w": "They support the legalization marijuana.",
+    "r": "They support the legalization of marijuana.",
+    "why": "The noun legalization needs of before the thing being made legal."
+   },
+   {
+    "w": "They legalization the drug.",
+    "r": "They legalized the drug.",
+    "why": "Legalization is a noun; use the verb legalized after a subject."
+   }
+  ],
+  "u": "Legalization is the process of making something legal, usually followed by of: the legalization of cannabis. It is uncountable and the British spelling is legalisation. Distinguish it from decriminalization, which only removes criminal penalties without making the activity fully legal. The verb is legalize."
+ },
+ "crown": {
+  "mis": [
+   {
+    "w": "The king wore a crown of his head.",
+    "r": "The king wore a crown on his head.",
+    "why": "Use on, not of, for position on the head."
+   },
+   {
+    "w": "The queen put a crown on a head.",
+    "r": "The queen put a crown on her head.",
+    "why": "Use the possessive her with body parts, not the article a."
+   }
+  ],
+  "u": "A crown is the ornamental headpiece worn by a king or queen, often made of gold and jewels. Beyond the object, the Crown with a capital letter means the monarchy as an institution, as in the Crown Estate. A tiara is smaller and worn by women at formal events, and a coronet is lower, worn by lesser nobles."
+ },
+ "extensively": {
+  "mis": [
+   {
+    "w": "She is extensive travelled.",
+    "r": "She has travelled extensively.",
+    "why": "Use the adverb extensively to modify a verb; extensive is the adjective."
+   },
+   {
+    "w": "He extensively is studied the subject.",
+    "r": "He has studied the subject extensively.",
+    "why": "Keep the adverb after the verb phrase or before the main verb; do not insert it before be."
+   }
+  ],
+  "u": "Extensively means over a wide area or in great detail. It often modifies verbs like travel, write, research and use, and it also appears before a participle: extensively revised. It differs from intensively, which means with great concentration rather than wide coverage. It is fairly formal."
+ },
+ "honey": {
+  "mis": [
+   {
+    "w": "I bought two honeys at the market.",
+    "r": "I bought two jars of honey at the market.",
+    "why": "Honey is uncountable, so count it with a unit like jar."
+   },
+   {
+    "w": "This honey are very sweet.",
+    "r": "This honey is very sweet.",
+    "why": "Honey is singular and uncountable, so it takes is."
+   }
+  ],
+  "u": "Honey is the sweet, sticky liquid that bees make from nectar. As a food it is uncountable: some honey, a spoonful of honey. It is also a term of affection in American English, as in Hi, honey. Do not confuse it with nectar, the flower liquid bees collect, or syrup, which is made from sugar."
+ },
+ "humorous": {
+  "mis": [
+   {
+    "w": "He is a very humor person.",
+    "r": "He is a very humorous person.",
+    "why": "Use the adjective humorous before a noun; humor is the noun."
+   },
+   {
+    "w": "The speech was humorous for me.",
+    "r": "I found the speech humorous.",
+    "why": "Use find + object + adjective to give a personal reaction."
+   }
+  ],
+  "u": "Humorous describes things that are intended to be funny or that show humor, such as a humorous speech or a humorous writer. It sounds slightly more careful than funny and often suggests gentle, clever amusement rather than loud laughter. In British spelling the noun is humour but the adjective keeps one o."
+ },
+ "incise": {
+  "mis": [
+   {
+    "w": "The artist incised on the stone.",
+    "r": "The artist incised a pattern into the stone.",
+    "why": "Incise is transitive: name what is cut, then use into or in."
+   },
+   {
+    "w": "The scribe incised the wood with a letter.",
+    "r": "The scribe incised a letter into the wood.",
+    "why": "The thing being cut is the object; the surface follows into."
+   }
+  ],
+  "u": "Incise means to cut into a surface, usually deliberately and with precision. It is formal and typical of descriptions of art, archaeology and surgery: incised lines, an incised cross. It is more exact than cut, and unlike engrave it can apply to skin or stone. The noun is incision."
+ },
+ "insect": {
+  "mis": [
+   {
+    "w": "Spiders are insects.",
+    "r": "Spiders are arachnids, not insects.",
+    "why": "Spiders have eight legs, while insects have six."
+   },
+   {
+    "w": "There is many insects in the garden.",
+    "r": "There are many insects in the garden.",
+    "why": "Use are with plural insects."
+   }
+  ],
+  "u": "An insect is a small creature with six legs and usually wings, such as an ant, a fly or a bee. In everyday talk people say bug for any tiny crawling creature, even spiders, but scientists keep insect for the six-legged group. The adjective is insect, as in insect bite, not insects bite."
+ },
+ "kindness": {
+  "mis": [
+   {
+    "w": "Thank you for your kind.",
+    "r": "Thank you for your kindness.",
+    "why": "Kind is an adjective; the noun after your is kindness."
+   },
+   {
+    "w": "She did me a kindness of lending money.",
+    "r": "She did me a kindness by lending me money.",
+    "why": "Use by plus -ing to say how the act was done."
+   }
+  ],
+  "u": "Kindness is the quality of being friendly, generous and considerate. It is usually uncountable (show kindness), but a kindness means one kind act: she did me a kindness. It is warmer than politeness because it comes from real concern for others. Pair it with of, as in the kindness of strangers."
+ },
+ "monkey": {
+  "mis": [
+   {
+    "w": "Gorillas are monkeys.",
+    "r": "Gorillas are apes, not monkeys.",
+    "why": "Gorillas have no tail and belong to apes, a different group from monkeys."
+   },
+   {
+    "w": "I saw three monkey in the zoo.",
+    "r": "I saw three monkeys at the zoo.",
+    "why": "Add -s for the plural; also say at the zoo."
+   }
+  ],
+  "u": "A monkey is a tree-living animal with a long tail, intelligent and often playful. In everyday talk monkey is used affectionately for a naughty child: you little monkey. Do not call a gorilla or chimpanzee a monkey, because those are apes and have no tail. The phrase monkey business means silly or dishonest behaviour."
+ },
+ "nephew": {
+  "mis": [
+   {
+    "w": "My nephew is my sister’s daughter.",
+    "r": "My niece is my sister's daughter.",
+    "why": "A nephew is male; a niece is female."
+   },
+   {
+    "w": "I have two nephews and one nieces.",
+    "r": "I have two nephews and one niece.",
+    "why": "Use the singular niece after one."
+   }
+  ],
+  "u": "A nephew is the son of your brother or sister, or of your spouse's siblings. The female equivalent is niece, and together they are nieces and nephews. Nephew is relative: you are an uncle or aunt to him. Do not use it for a cousin's son, who is a first cousin once removed."
+ },
+ "pal": {
+  "mis": [
+   {
+    "w": "He is my pal of school.",
+    "r": "He is my school pal.",
+    "why": "Use school as a noun adjunct before pal rather than of."
+   },
+   {
+    "w": "We are pal since childhood.",
+    "r": "We have been pals since childhood.",
+    "why": "Use the plural pals and the present perfect for a situation lasting up to now."
+   }
+  ],
+  "u": "Pal is an informal word for a close friend, popular in casual speech and in the compound pen pal. It sounds warm and a bit old-fashioned, close to buddy in American English and mate in British English. In some contexts it can also be said sarcastically: Listen, pal. Avoid it in formal writing."
+ },
+ "pronounce": {
+  "mis": [
+   {
+    "w": "How do you pronounciate this word?",
+    "r": "How do you pronounce this word?",
+    "why": "The verb is pronounce; pronounciate is not standard."
+   },
+   {
+    "w": "How is pronounced this word?",
+    "r": "How is this word pronounced?",
+    "why": "Keep the subject before the participle in the passive question."
+   }
+  ],
+  "u": "Pronounce means to say a word or sound in a particular way: pronounce a name correctly. The noun is pronunciation, which drops the o from pronounce. Learners often ask how to pronounce a word, and the answer shows stress and sounds. The verb can also mean to declare officially, as in the judge pronounced sentence."
+ },
+ "tasteless": {
+  "mis": [
+   {
+    "w": "The soup is tasteless of salt.",
+    "r": "The soup is tasteless without salt.",
+    "why": "Do not use of after tasteless; say without salt or lacking salt."
+   },
+   {
+    "w": "His joke was tasteless for the audience.",
+    "r": "His joke was tasteless and offended the audience.",
+    "why": "Use a clause to say what the joke did; for is not suitable here."
+   }
+  ],
+  "u": "Tasteless has two senses. Literally it means without flavour, as in tasteless boiled vegetables. Figuratively it means in bad taste, offensive or vulgar: a tasteless joke. Context shows which meaning applies. For food, bland is gentler, while insipid suggests an unpleasantly weak flavor."
+ },
+ "across": {
+  "mis": [
+   {
+    "w": "We walked across to the park through the street.",
+    "r": "We walked across the street to the park.",
+    "why": "Across takes its object directly; do not add through to say the same thing."
+   },
+   {
+    "w": "The bank is across of the school.",
+    "r": "The bank is across from the school.",
+    "why": "Use across from, not across of, for the opposite side."
+   }
+  ],
+  "u": "Across means from one side to the other, or on the opposite side of something: swim across a river, the shop across the street. It suggests passing over the surface or width. Across from means opposite, and across the world means all over it. Do not confuse it with through, which goes inside something."
+ },
+ "activity": {
+  "mis": [
+   {
+    "w": "I do many activity after school.",
+    "r": "I do many activities after school.",
+    "why": "Use the plural activities after many."
+   },
+   {
+    "w": "Swimming is a good activity to do exercise.",
+    "r": "Swimming is a good activity for exercise.",
+    "why": "Say activity for exercise; do not combine to do with exercise this way."
+   }
+  ],
+  "u": "Activity is usually a countable noun for something people do for fun or learning: a group activity, outdoor activities. It can also be uncountable in the sense of movement or busyness, such as physical activity or a lot of activity in the market. Unlike hobby, an activity need not be regular."
+ },
+ "adornment": {
+  "mis": [
+   {
+    "w": "The room has many adornment.",
+    "r": "The room has many adornments.",
+    "why": "Adornment is countable when it means separate decorations."
+   },
+   {
+    "w": "She wore no adornment at all but a ring.",
+    "r": "She wore no adornment except a ring.",
+    "why": "Use except for exclusion, not but at all."
+   }
+  ],
+  "u": "Adornment is a formal noun for something added to make a person or object look more attractive, or for the act of decorating. It can be countable (gold adornments) or uncountable (without adornment). It sounds literary and older than decoration. Adorn is the verb."
+ },
+ "advice": {
+  "mis": [
+   {
+    "w": "He gave me many advices.",
+    "r": "He gave me a lot of advice.",
+    "why": "Advice is uncountable and has no plural form."
+   },
+   {
+    "w": "I advice you to study more.",
+    "r": "I advise you to study more.",
+    "why": "The noun is advice with c; the verb is advise with s."
+   }
+  ],
+  "u": "Advice is uncountable, so say some advice, a lot of advice or a piece of advice, never advices. You give or take advice about something. The verb is advise, spelled with s and pronounced differently. Advice is a suggestion; instruction is a command."
+ },
+ "aeroplane": {
+  "mis": [
+   {
+    "w": "I travelled by the aeroplane.",
+    "r": "I travelled by aeroplane.",
+    "why": "After by, a means of transport takes no article."
+   },
+   {
+    "w": "We went in an aeroplane to Hanoi yesterday.",
+    "r": "We flew to Hanoi yesterday.",
+    "why": "Use fly instead of go in an aeroplane for a flight."
+   }
+  ],
+  "u": "Aeroplane is the British spelling for a powered aircraft with fixed wings; American English writes airplane. In speech people more often say plane. After by, use no article: travel by aeroplane. Aircraft is wider, covering helicopters and gliders too."
+ },
+ "after": {
+  "mis": [
+   {
+    "w": "After I will arrive, I will call you.",
+    "r": "After I arrive, I will call you.",
+    "why": "Use the present tense after a time word like after for the future."
+   },
+   {
+    "w": "I went home after to finish work.",
+    "r": "I went home after finishing work.",
+    "why": "After needs a noun or an -ing form, not to."
+   }
+  ],
+  "u": "After is a preposition of time or position meaning later than, or behind. It takes a noun or -ing form (after lunch, after finishing) and as a conjunction takes a clause with present tense for future time. It is the opposite of before. Look after means care for, and after all means in spite of what was expected."
+ },
+ "afternoon": {
+  "mis": [
+   {
+    "w": "I will meet you on the afternoon.",
+    "r": "I will meet you in the afternoon.",
+    "why": "Use in the afternoon; on is only for specific days."
+   },
+   {
+    "w": "We have class at Monday afternoon.",
+    "r": "We have class on Monday afternoon.",
+    "why": "Use on with a day plus afternoon."
+   }
+  ],
+  "u": "Afternoon is the period from noon until evening. Use in the afternoon in general, on Monday afternoon with a day, and this afternoon without a preposition. Good afternoon is a greeting used after midday. In American English, afternoon is often used for the whole period until around five or six."
+ },
+ "ago": {
+  "mis": [
+   {
+    "w": "I met her since two years ago.",
+    "r": "I met her two years ago.",
+    "why": "Ago is used with the simple past and no other time word."
+   },
+   {
+    "w": "I have lived here five years ago.",
+    "r": "I moved here five years ago.",
+    "why": "Do not use ago with the present perfect."
+   }
+  ],
+  "u": "Ago is an adverb that goes after a time expression to say how long before now something happened: three days ago. It normally needs the simple past, not the present perfect. It counts back from the present, while before counts back from another past point. It does not take for, since, or from in front."
+ },
+ "alchemist": {
+  "mis": [
+   {
+    "w": "He is a alchemist.",
+    "r": "He is an alchemist.",
+    "why": "Use an before a vowel sound."
+   },
+   {
+    "w": "The alchemist made a chemistry.",
+    "r": "The alchemist practiced alchemy.",
+    "why": "Alchemist practices alchemy, not chemistry, which is modern science."
+   }
+  ],
+  "u": "An alchemist is a person who practised alchemy, the old art that tried to turn base metals like lead into gold and to find a potion for eternal life. The word belongs to history and fiction, not modern science. Alchemy later developed into chemistry. In stories, the word may imply mysterious skill."
+ },
+ "also": {
+  "mis": [
+   {
+    "w": "I also like it too.",
+    "r": "I also like it.",
+    "why": "Also and too mean the same, so use only one."
+   },
+   {
+    "w": "I like also tea.",
+    "r": "I also like tea.",
+    "why": "Place also before the main verb, not after it."
+   }
+  ],
+  "u": "Also adds information and normally goes before the main verb, but after be and after the first auxiliary: she also plays tennis, she is also a doctor. It is rarely at the end; use too or as well there. At the beginning of a sentence it is more formal, and not only the speaker, but also the teacher pairs it with a contrast."
+ },
+ "and": {
+  "mis": [
+   {
+    "w": "I like apples, oranges, and, bananas.",
+    "r": "I like apples, oranges and bananas.",
+    "why": "Use and only between the last two items; do not put commas around it."
+   },
+   {
+    "w": "He is tall and he is handsome and he is smart.",
+    "r": "He is tall, handsome and smart.",
+    "why": "Join adjectives in a list rather than repeating and."
+   }
+  ],
+  "u": "And joins words, phrases or clauses of equal rank: tea and coffee, I stayed and she left. In a list, use commas and put and before the last item. It can also mean plus in arithmetic, or then in sequences. Avoid starting every sentence with it in writing. But shows contrast, and or shows choice."
+ },
+ "angel": {
+  "mis": [
+   {
+    "w": "She is an angle.",
+    "r": "She is an angel.",
+    "why": "Angel and angle look similar but have different meanings and pronunciations."
+   },
+   {
+    "w": "He is a angel to me.",
+    "r": "He is an angel to me.",
+    "why": "Use an before a vowel sound."
+   }
+  ],
+  "u": "An angel is a spiritual being that serves God, often shown with wings and white clothes. In everyday English it also describes a very kind person: you are an angel. A guardian angel protects a person, and an angel investor is a rich person who funds a start-up. Do not confuse it with angle."
+ },
+ "ankle": {
+  "mis": [
+   {
+    "w": "I hurt my ankle foot.",
+    "r": "I hurt my ankle.",
+    "why": "Ankle already names the joint; do not add foot."
+   },
+   {
+    "w": "I twisted my ankles.",
+    "r": "I twisted my ankle.",
+    "why": "Use the singular when only one ankle is hurt."
+   }
+  ],
+  "u": "The ankle is the joint between the foot and the leg, often injured in sports: twist an ankle, sprain your ankle. It is countable, so use the singular for one and the plural for both. Distinguish it from the heel at the back of the foot. Ankle socks and ankle boots stop just at this joint."
+ },
+ "another": {
+  "mis": [
+   {
+    "w": "I want another two apples.",
+    "r": "I want two more apples.",
+    "why": "Another is singular; with a number use other or more."
+   },
+   {
+    "w": "Please give me another books.",
+    "r": "Please give me other books.",
+    "why": "Another cannot precede a plural noun; use other."
+   }
+  ],
+  "u": "Another means one more or a different one, and is made from an plus other. It therefore takes a singular countable noun: another cup, another day. With a plural noun use other or some more. As a pronoun it stands alone: Can I have another? Phrases like one another and another time are very common."
+ },
+ "answer": {
+  "mis": [
+   {
+    "w": "I answered to the question.",
+    "r": "I answered the question.",
+    "why": "Answer takes a direct object, with no to."
+   },
+   {
+    "w": "The answer of this question is simple.",
+    "r": "The answer to this question is simple.",
+    "why": "Use answer to a question, not of."
+   }
+  ],
+  "u": "Answer is a noun for what you say or write to a question, or the solution to a test or problem. The preposition is to: the answer to the question. As a verb it takes no preposition for a question or phone, but answer to someone means being responsible to them. A reply is the more general word, a response more formal."
+ },
+ "anticonvulsant": {
+  "mis": [
+   {
+    "w": "He takes anticonvulsant every day.",
+    "r": "He takes an anticonvulsant every day.",
+    "why": "Anticonvulsant as a noun is countable and needs a or the plural."
+   },
+   {
+    "w": "An anticonvulsant cure seizures.",
+    "r": "An anticonvulsant helps control seizures.",
+    "why": "Anticonvulsants control seizures rather than cure them; also check subject-verb agreement."
+   }
+  ],
+  "u": "An anticonvulsant is a drug that prevents or reduces seizures, used mostly for epilepsy but also for nerve pain and mood disorders. It is usually named in medical settings and is also an adjective as in anticonvulsant therapy. Doctors say anticonvulsant or antiepileptic drug. Do not use it for sleeping pills."
+ },
+ "antisubmarine": {
+  "mis": [
+   {
+    "w": "The ship is antisubmarine of enemy.",
+    "r": "The ship is an antisubmarine vessel.",
+    "why": "Antisubmarine is an adjective that comes before a noun."
+   },
+   {
+    "w": "They developed an antisubmarines weapon.",
+    "r": "They developed an antisubmarine weapon.",
+    "why": "Adjectives do not take plural -s."
+   }
+  ],
+  "u": "Antisubmarine is a military adjective meaning designed for use against enemy submarines: antisubmarine warfare, antisubmarine aircraft. It is usually written as one word or with a hyphen as anti-submarine and appears before a noun. It describes weapons, ships, aircraft or tactics, not people."
+ },
+ "anything": {
+  "mis": [
+   {
+    "w": "I don't have nothing.",
+    "r": "I don't have anything.",
+    "why": "Avoid double negatives; use anything after not."
+   },
+   {
+    "w": "Anything are possible.",
+    "r": "Anything is possible.",
+    "why": "Anything is singular and takes is."
+   }
+  ],
+  "u": "Anything means a thing of any kind and is common in questions and negatives: Is there anything I can do? I didn't hear anything. In positive sentences it means whatever: you can choose anything. It takes a singular verb. Use something in positive statements about a particular unknown thing, and anything else for more."
+ },
+ "apartment": {
+  "mis": [
+   {
+    "w": "I live in an apartment of the third floor.",
+    "r": "I live in an apartment on the third floor.",
+    "why": "Use on for a floor of a building."
+   },
+   {
+    "w": "I stay at an apartment with my friend.",
+    "r": "I live in an apartment with my friend.",
+    "why": "Use live in for a permanent home; stay is for a short visit."
+   }
+  ],
+  "u": "An apartment is a set of rooms for living in on one floor of a larger building. It is the American word; British English prefers flat. People rent or buy an apartment and live in an apartment building. A studio apartment has just one main room. It is different from a house, which is a separate building."
+ },
+ "around": {
+  "mis": [
+   {
+    "w": "I arrived around to ten o'clock.",
+    "r": "I arrived around ten o'clock.",
+    "why": "Around needs no to before a time."
+   },
+   {
+    "w": "We walked around of the park.",
+    "r": "We walked around the park.",
+    "why": "Around takes its object directly, with no of."
+   }
+  ],
+  "u": "Around is flexible: it can mean on every side (a wall around the garden), in a circle (run around the track), or approximately (around ten people). In British English round is also common, and in American English around is more frequent. For time use around ten o'clock; it is less precise than at ten."
+ },
+ "arrive": {
+  "mis": [
+   {
+    "w": "We arrived to the station at six.",
+    "r": "We arrived at the station at six.",
+    "why": "Arrive takes at for a small place and in for a city or country, not to."
+   },
+   {
+    "w": "She arrived at home early.",
+    "r": "She arrived home early.",
+    "why": "Home is an adverb here and takes no preposition after arrive."
+   }
+  ],
+  "u": "Arrive means to reach a place at the end of a journey and is an intransitive verb, so it needs at or in before the place: arrive at the airport, arrive in Paris. Say arrive home with no preposition. Reach takes a direct object, and get to is the casual form. The noun is arrival."
+ },
+ "artist": {
+  "mis": [
+   {
+    "w": "He is a artist.",
+    "r": "He is an artist.",
+    "why": "Use an before a vowel sound."
+   },
+   {
+    "w": "She is an art.",
+    "r": "She is an artist.",
+    "why": "Art is the activity or work; the person is an artist."
+   }
+  ],
+  "u": "An artist is a person who creates art, especially paintings or drawings, or who is skilled and creative in another field: a make-up artist, a con artist. It is broader than painter, which only covers the person who paints. Artists may also be musicians or performers in general speech. The related noun artistry means skill."
+ }
+}

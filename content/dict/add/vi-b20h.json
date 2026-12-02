@@ -1,0 +1,752 @@
+{
+ "state": {
+  "mis": [
+   {
+    "w": "The state of my room are terrible.",
+    "r": "The state of my room is terrible.",
+    "why": "Chủ ngữ là danh từ số ít state nên động từ phải là is, không dùng are số nhiều."
+   },
+   {
+    "w": "He lives in the state of Vietnam.",
+    "r": "He lives in the country of Vietnam.",
+    "why": "State thường chỉ một bang hay vùng nằm trong một nước (như Texas); cả quốc gia thì gọi là country."
+   }
+  ],
+  "u": "State có ba nghĩa thường gặp: chính quyền của một quốc gia (the state pays for schools), một bang hay vùng có chính quyền riêng (the state of Texas) và một tình trạng (in a poor state of health). Khi chỉ chính quyền, văn bản trang trọng đôi khi viết hoa. Với nghĩa tình trạng, state chung hơn situation và hay nằm trong cụm cố định như state of mind hoặc in a state of shock."
+ },
+ "steal": {
+  "mis": [
+   {
+    "w": "A man stealed my wallet on the bus.",
+    "r": "A man stole my wallet on the bus.",
+    "why": "Steal là động từ bất quy tắc: quá khứ là stole, không phải stealed."
+   },
+   {
+    "w": "Someone stole me my phone.",
+    "r": "Someone stole my phone.",
+    "why": "Ta steal món đồ, còn người bị mất đồ nằm ở sở hữu cách hoặc sau from; người đó không phải tân ngữ của steal."
+   }
+  ],
+  "u": "Steal nhận món đồ bị lấy làm tân ngữ: he stole a bicycle. Người bị mất xuất hiện ở dạng sở hữu hoặc sau from, như steal from the shop. Ba dạng là steal, stole, stolen, nên nói the car was stolen chứ không phải stealed. Đừng nhầm với rob, tân ngữ của rob là người hoặc nơi bị cướp: rob a bank, nhưng steal money."
+ },
+ "step": {
+  "mis": [
+   {
+    "w": "This is a important step in the process.",
+    "r": "This is an important step in the process.",
+    "why": "Dùng an, không dùng a, trước từ bắt đầu bằng nguyên âm như important."
+   },
+   {
+    "w": "We made a progress step by step.",
+    "r": "We made progress step by step.",
+    "why": "Progress là danh từ không đếm được nên không đi với a; step mới là danh từ đếm được."
+   }
+  ],
+  "u": "Là danh từ, step vừa chỉ một động tác đi (take two steps back) vừa chỉ một bước trong kế hoạch (the first step is to make a list). Nó đếm được nên nói a step hoặc several steps. Step nhỏ và cụ thể hơn stage: một quy trình có nhiều steps nhưng thường chỉ vài stages. Cụm cố định step by step nghĩa là từng bước, dần dần và cẩn thận."
+ },
+ "stomach": {
+  "mis": [
+   {
+    "w": "I have a pain in my stomach ache.",
+    "r": "I have a stomach ache.",
+    "why": "Stomach ache đã có nghĩa là đau dạ dày nên không cần thêm pain nữa."
+   },
+   {
+    "w": "I felt sick in my stomachs.",
+    "r": "I felt sick in my stomach.",
+    "why": "Mỗi người chỉ có một dạ dày nên danh từ ở đây giữ số ít."
+   }
+  ],
+  "u": "Stomach là cơ quan tiêu hóa thức ăn, nhưng trong lời nói hằng ngày còn chỉ vùng bụng (she lay on her stomach). Tiếng Anh y khoa thích dùng abdomen cho vùng bụng; stomach thân thiện và phổ biến hơn. Các mẫu quen thuộc là stomach ache, upset stomach và on an empty stomach, nghĩa là khi chưa ăn. Nó cũng là động từ trong câu phủ định: I can't stomach that, nghĩa là không chịu nổi."
+ },
+ "straight": {
+  "mis": [
+   {
+    "w": "The shop is straightly ahead.",
+    "r": "The shop is straight ahead.",
+    "why": "Trong nghĩa này straight đã là trạng từ, không có dạng straightly."
+   },
+   {
+    "w": "She has a straight hairs.",
+    "r": "She has straight hair.",
+    "why": "Hair ở nghĩa này là danh từ không đếm được nên không thêm s số nhiều."
+   }
+  ],
+  "u": "Straight vừa là tính từ vừa là trạng từ với cùng một dạng: a straight line và go straight home. Là tính từ, nó mô tả đường kẻ, con đường, mái tóc, tư thế; là trạng từ, nó nghĩa là thẳng, không đi vòng. Khi chỉ đường, go straight on hoặc straight ahead rất tự nhiên. A straight answer là câu trả lời thẳng thắn, trung thực, khác với một câu trả lời đơn giản."
+ },
+ "strange": {
+  "mis": [
+   {
+    "w": "He is strange to me.",
+    "r": "He is a stranger to me.",
+    "why": "Strange là tính từ; người mình không quen biết thì gọi là a stranger."
+   },
+   {
+    "w": "It is strange that he doesn't came.",
+    "r": "It is strange that he didn't come.",
+    "why": "Sau does not hoặc did not, động từ chính ở dạng nguyên mẫu, và quá khứ phải dùng didn't."
+   }
+  ],
+  "u": "Strange mô tả điều gì lạ lẫm hoặc khó giải thích, thường kèm chút bất an: a strange noise, a strange feeling. Đừng dùng nó cho người chưa quen; danh từ cho trường hợp đó là stranger. Nó trung tính hơn weird, vốn thân mật và mạnh hơn, và ít nhẹ nhàng hơn unusual, từ có thể mang nghĩa tích cực. Mẫu hay gặp là it is strange that kèm một mệnh đề."
+ },
+ "straw": {
+  "mis": [
+   {
+    "w": "I drank the juice with a straws.",
+    "r": "I drank the juice with a straw.",
+    "why": "A đi với danh từ số ít; muốn số nhiều thì nói with straws."
+   },
+   {
+    "w": "This house roof is made of a straw.",
+    "r": "The roof of this house is made of straw.",
+    "why": "Ở nghĩa này straw không đếm được nên không đặt a trước nó."
+   }
+  ],
+  "u": "Straw là thân khô còn lại sau khi thu hoạch ngũ cốc, dùng làm ổ lót cho vật nuôi, mũ và mái nhà; ở nghĩa này nó không đếm được, nên nói a bundle of straw. Nó cũng là danh từ đếm được chỉ ống hút: a straw in my juice. Đừng nhầm với hay, là cỏ khô cho gia súc ăn. Thành ngữ the last straw chỉ chuyện cuối cùng khiến tình huống không thể chịu nổi."
+ },
+ "subclavian": {
+  "mis": [
+   {
+    "w": "The subclavian is the large vessel under the collarbone.",
+    "r": "The subclavian artery is the large vessel under the collarbone.",
+    "why": "Subclavian là tính từ nên cần có danh từ như artery hoặc vein đứng sau."
+   },
+   {
+    "w": "A doctor checked my subclavians arteries.",
+    "r": "A doctor checked my subclavian arteries.",
+    "why": "Tính từ trong tiếng Anh không thêm s số nhiều; chỉ danh từ arteries mới ở số nhiều."
+   }
+  ],
+  "u": "Subclavian là tính từ y khoa, nghĩa là nằm dưới xương đòn. Nó hầu như luôn bổ nghĩa cho một bộ phận cơ thể, như subclavian artery hay subclavian vein, và bạn sẽ gặp nó trong sách giải phẫu và báo cáo lâm sàng hơn là trong hội thoại. Có thể là bên trái hoặc phải: the right subclavian artery. Đây là từ chuyên ngành nên tránh dùng trong văn thường ngày trừ khi nói về hệ tuần hoàn."
+ },
+ "succeed": {
+  "mis": [
+   {
+    "w": "She succeeded to pass the exam.",
+    "r": "She succeeded in passing the exam.",
+    "why": "Succeed đi với in cộng dạng -ing, không dùng to cộng động từ nguyên mẫu."
+   },
+   {
+    "w": "I hope you succeeding in your new job.",
+    "r": "I hope you succeed in your new job.",
+    "why": "Sau chủ ngữ you cần một động từ đầy đủ; succeeding đứng một mình không phải là động từ."
+   }
+  ],
+  "u": "Succeed nghĩa là đạt được điều mình nhắm tới và đi với in cộng động từ -ing: she succeeded in finding a job. Đừng nói succeed to do. Danh từ là success và tính từ là successful, nên không dùng succeed như tính từ. Còn một nghĩa trang trọng là kế nhiệm ai đó: Anna succeeded him as manager. Với nghĩa đầu tiên, từ trái nghĩa tự nhiên là fail."
+ },
+ "succinctly": {
+  "mis": [
+   {
+    "w": "He explained the rules succinct.",
+    "r": "He explained the rules succinctly.",
+    "why": "Succinct là tính từ; để bổ nghĩa cho động từ explained cần trạng từ succinctly."
+   },
+   {
+    "w": "To put it succinctly, the plan is a long and complicated one.",
+    "r": "To put it succinctly, the plan failed.",
+    "why": "Câu hứa sẽ ngắn gọn nên nội dung phải ngắn; không nên nói rằng kế hoạch dài dòng."
+   }
+  ],
+  "u": "Succinctly nghĩa là diễn đạt nhiều ý bằng ít lời, không thừa chữ nào. Từ này tích cực và hơi trang trọng: the report states the findings succinctly. Nó khác briefly, vốn chỉ nói ngắn, vì succinct còn gợi sự rõ ràng. Put it succinctly là câu mở quen thuộc trước một tóm tắt một dòng. Cẩn thận với tersely, có thể nghe cộc lốc hoặc bất lịch sự, còn succinctly thì không."
+ },
+ "such": {
+  "mis": [
+   {
+    "w": "It was such nice day.",
+    "r": "It was such a nice day.",
+    "why": "Such đứng trước a khi theo sau là cụm danh từ đếm được số ít như nice day."
+   },
+   {
+    "w": "She is such beautiful.",
+    "r": "She is so beautiful.",
+    "why": "Such đi trước cụm danh từ; chỉ có tính từ thì phải dùng so."
+   }
+  ],
+  "u": "Such là từ hạn định dùng để nhấn mức độ hoặc chỉ một loại: such a lovely view, no such place. Dùng such a hoặc such an trước danh từ đếm được số ít, còn trước danh từ số nhiều hoặc không đếm được thì chỉ cần such: such problems, such patience. Nếu không có danh từ, hãy chọn so: she is so kind. Such as dùng để đưa ví dụ, nên fruits such as apples nghĩa là các loại quả như táo."
+ },
+ "suddenly": {
+  "mis": [
+   {
+    "w": "Sudden, the lights went out.",
+    "r": "Suddenly, the lights went out.",
+    "why": "Từ mở đầu bổ nghĩa cho cả câu phải là trạng từ suddenly, không phải tính từ sudden."
+   },
+   {
+    "w": "I am suddenly agree with you.",
+    "r": "I suddenly agree with you.",
+    "why": "Đừng thêm am trước động từ thường; suddenly chỉ cần đứng trước agree."
+   }
+  ],
+  "u": "Suddenly là trạng từ cho biết việc xảy ra nhanh và không báo trước. Nó thường mở đầu câu kèm dấu phẩy (Suddenly, it began to rain) hoặc đứng trước động từ chính (she suddenly stopped). Đừng dùng với một quá trình diễn ra từ từ. Tính từ sudden đứng trước danh từ, như a sudden noise. All of a sudden có nghĩa như vậy nhưng mang tính hội thoại hơn."
+ },
+ "suggest": {
+  "mis": [
+   {
+    "w": "He suggested me to take a break.",
+    "r": "He suggested that I take a break.",
+    "why": "Suggest không đi với người cộng to; dùng mệnh đề that hoặc dạng -ing."
+   },
+   {
+    "w": "I suggest to go home now.",
+    "r": "I suggest going home now.",
+    "why": "Sau suggest dùng dạng -ing hoặc mệnh đề that, không dùng to cộng nguyên mẫu."
+   }
+  ],
+  "u": "Suggest nghĩa là đưa ra một ý để người khác cân nhắc; nhẹ nhàng hơn tell hay advise. Cấu trúc đúng là suggest doing something hoặc suggest that someone do hay should do something, không bao giờ là suggest someone to do. Nó cũng có thể nghĩa là gợi ý, ngụ ý: the results suggest a link. Propose mạnh và trang trọng hơn, còn recommend còn thêm ý bạn thấy lựa chọn đó tốt."
+ },
+ "suit": {
+  "mis": [
+   {
+    "w": "He wore a suit new to the party.",
+    "r": "He wore a new suit to the party.",
+    "why": "Tính từ như new đứng trước danh từ mà nó mô tả, không đứng sau."
+   },
+   {
+    "w": "She bought two suit for work.",
+    "r": "She bought two suits for work.",
+    "why": "Với số hai danh từ phải ở số nhiều nên cần thêm s."
+   }
+  ],
+  "u": "Là danh từ, suit là bộ đồ gồm áo khoác và quần hoặc váy cùng chất liệu, thường mặc trang trọng hoặc đi làm: a dark suit, a suit and tie. Nó đếm được, và xuất hiện trong từ ghép như swimsuit hay spacesuit cho trang phục có mục đích riêng. Suit trang trọng hơn outfit, vốn là bất kỳ bộ phối đồ nào. Đừng nhầm danh từ này với động từ suit, nghĩa là hợp với ai đó."
+ },
+ "summarization": {
+  "mis": [
+   {
+    "w": "The summarization of the article are useful.",
+    "r": "The summarization of the article is useful.",
+    "why": "Chủ ngữ là summarization số ít, không phải article, nên động từ là is."
+   },
+   {
+    "w": "Please make a summarization for me.",
+    "r": "Please summarize it for me.",
+    "why": "Trong lời nói thường ngày hãy dùng động từ summarize; summarization nghe kỹ thuật và hiếm khi đi với make."
+   }
+  ],
+  "u": "Summarization là quá trình hoặc hành động cô đọng một văn bản, bài nói hay dữ liệu thành những ý chính. Nó mang tính kỹ thuật hơn summary, tức bản tóm tắt đã hoàn thành, và thường gặp trong ngành máy tính như automatic summarization hay text summarization. Trong văn bản thông thường nên dùng động từ summarize hoặc danh từ summary. Summarization thường không đếm được và đi với động từ số ít."
+ },
+ "sunny": {
+  "mis": [
+   {
+    "w": "It is sun today.",
+    "r": "It is sunny today.",
+    "why": "Sun là danh từ; để mô tả thời tiết cần tính từ sunny."
+   },
+   {
+    "w": "It was a very sunny weathers.",
+    "r": "It was very sunny weather.",
+    "why": "Weather không đếm được nên không thêm s số nhiều và không đứng sau a."
+   }
+  ],
+  "u": "Sunny mô tả thời tiết hay nơi chốn có nhiều nắng: a sunny day, a sunny room. Nó cũng có thể mô tả người vui vẻ: a sunny nature. Mẫu đúng là it is sunny, không phải it is sun. Từ này cụ thể hơn bright, vốn có thể chỉ mọi ánh sáng mạnh. Trứng ốp la chiên một mặt gọi là sunny side up vì lòng đỏ hướng lên như một mặt trời nhỏ."
+ },
+ "supersymmetry": {
+  "mis": [
+   {
+    "w": "A supersymmetry are a theory in physics.",
+    "r": "Supersymmetry is a theory in physics.",
+    "why": "Supersymmetry là danh từ số ít nên đi với is, không phải are."
+   },
+   {
+    "w": "Supersymmetry is an proposed idea.",
+    "r": "Supersymmetry is a proposed idea.",
+    "why": "Dùng a, không dùng an, trước proposed vì nó bắt đầu bằng phụ âm."
+   }
+  ],
+  "u": "Supersymmetry là một ý tưởng lý thuyết trong vật lý hạt cho rằng mỗi hạt đã biết có một hạt đối tác nặng hơn. Nó không đếm được và ở số ít, nên nói supersymmetry is, và không thêm a trước nó. Các nhà vật lý thường rút gọn thành SUSY. Bạn sẽ gặp nó trong bài viết khoa học và bài giảng, không phải trong hội thoại thường ngày, và nó vẫn chưa được thí nghiệm kiểm chứng."
+ },
+ "sweat": {
+  "mis": [
+   {
+    "w": "I have many sweats on my forehead.",
+    "r": "I have a lot of sweat on my forehead.",
+    "why": "Sweat không đếm được nên dùng a lot of thay vì many và không có số nhiều."
+   },
+   {
+    "w": "He was sweating of fear.",
+    "r": "He was sweating with fear.",
+    "why": "Giới từ chỉ nguyên nhân cho phản ứng này là with, không phải of."
+   }
+  ],
+  "u": "Sweat là chất lỏng mặn do da tiết ra để làm mát cơ thể. Là danh từ nó thường không đếm được: sweat ran down his back. Động từ cũng là cùng một chữ: I sweat when I run. Perspiration là từ lịch sự hoặc chuyên ngành, còn sweat thì thẳng và đời thường. A cold sweat gợi nỗi sợ hoặc bệnh, còn in a sweat nghĩa là lo lắng hoặc rất nóng."
+ },
+ "sweet": {
+  "mis": [
+   {
+    "w": "I like sweet very much.",
+    "r": "I like sweet food very much.",
+    "why": "Sweet ở đây là tính từ và cần danh từ; nếu muốn nói kẹo thì dùng sweets."
+   },
+   {
+    "w": "The soup is too sweetly.",
+    "r": "The soup is too sweet.",
+    "why": "Sau động từ nối is dùng tính từ sweet, không dùng trạng từ sweetly."
+   }
+  ],
+  "u": "Sweet mô tả vị như đường, nhưng cũng có nghĩa tử tế hoặc dễ thương khi nói về người hay hành động: a sweet child, that was sweet of you. Sau động từ nối như taste hay smell, dùng tính từ chứ không dùng trạng từ. Trong tiếng Anh Anh, danh từ sweet hoặc sweets nghĩa là kẹo. Đừng nhầm với sugary, nghe mạnh hơn và thường mang ý chê."
+ },
+ "syndicalism": {
+  "mis": [
+   {
+    "w": "He is a syndicalism.",
+    "r": "He is a syndicalist.",
+    "why": "Syndicalism là hệ tư tưởng; người theo nó gọi là syndicalist."
+   },
+   {
+    "w": "Syndicalism have influenced many workers.",
+    "r": "Syndicalism has influenced many workers.",
+    "why": "Syndicalism là số ít nên trợ động từ là has, không phải have."
+   }
+  ],
+  "u": "Syndicalism là một phong trào chính trị trong đó công đoàn của người lao động sẽ điều hành công nghiệp và cuối cùng thay thế chính phủ. Tên gọi bắt nguồn từ chữ tiếng Pháp chỉ công đoàn. Đây là danh từ không đếm được, và người theo nó gọi là syndicalist. Nó hay đứng cạnh anarchism, như anarcho-syndicalism. Hãy dùng trong lịch sử, chính trị hoặc nghiên cứu lao động, không phải khi nói chung về công đoàn."
+ },
+ "systematization": {
+  "mis": [
+   {
+    "w": "The systematization of the data are needed.",
+    "r": "The systematization of the data is needed.",
+    "why": "Chủ ngữ là danh từ số ít systematization nên dùng is."
+   },
+   {
+    "w": "We need a systematization on the rules.",
+    "r": "We need a systematization of the rules.",
+    "why": "Danh từ này đi với of trước thứ được hệ thống hóa, không dùng on."
+   }
+  ],
+  "u": "Systematization là hành động sắp xếp mọi thứ thành một hệ thống rõ ràng, có trật tự, như tri thức, dữ liệu hay quy tắc. Đây là danh từ trừu tượng, trang trọng, thường theo sau bằng of: the systematization of the law. Trong văn thường, organization hoặc động từ organize đơn giản hơn. Systematization gợi logic và phân loại, còn organization có thể chỉ là dọn gọn. Nó thường không đếm được."
+ },
+ "systematize": {
+  "mis": [
+   {
+    "w": "She systematized of the data.",
+    "r": "She systematized the data.",
+    "why": "Systematize là ngoại động từ, nhận tân ngữ trực tiếp, không cần of."
+   },
+   {
+    "w": "He systematic the files.",
+    "r": "He systematized the files.",
+    "why": "Ở đây cần động từ; systematic là tính từ, còn systematize mới là động từ."
+   }
+  ],
+  "u": "Systematize nghĩa là sắp xếp điều gì thành một hệ thống có tổ chức với quy tắc hoặc nhóm rõ ràng: she systematized the data. Đây là ngoại động từ trang trọng nên luôn cần tân ngữ. Cách viết Anh là systematise. Nó mạnh hơn organize vì gợi việc xây dựng một phương pháp hoàn chỉnh, không chỉ dọn gọn. Danh từ là systematization và tính từ là systematic."
+ },
+ "tacit": {
+  "mis": [
+   {
+    "w": "She tacit agreed to the plan.",
+    "r": "She tacitly agreed to the plan.",
+    "why": "Để bổ nghĩa cho động từ agreed cần trạng từ tacitly, không phải tính từ tacit."
+   },
+   {
+    "w": "It was a tacitly agreement.",
+    "r": "It was a tacit agreement.",
+    "why": "Trước danh từ agreement cần tính từ tacit, không phải trạng từ tacitly."
+   }
+  ],
+  "u": "Tacit mô tả điều được hiểu hoặc ngụ ý mà không nói ra hay viết ra: tacit agreement, tacit approval. Từ này trang trọng và chỉ đứng trước danh từ, như tính từ. Tacit knowledge là kỹ năng bạn có nhưng khó giải thích, như đi xe đạp. Đừng nhầm với silent, chỉ nghĩa không phát ra tiếng, hay implicit, rộng hơn và phổ biến hơn."
+ },
+ "taste": {
+  "mis": [
+   {
+    "w": "She has a good taste in clothes.",
+    "r": "She has good taste in clothes.",
+    "why": "Taste nghĩa là gu cá nhân ở đây không đếm được nên không đi với a."
+   },
+   {
+    "w": "This cake tastes sweetly.",
+    "r": "This cake tastes sweet.",
+    "why": "Sau taste là động từ nối, dùng tính từ chứ không dùng trạng từ."
+   }
+  ],
+  "u": "Là danh từ, taste là hương vị của món ăn (a strong taste of ginger) và giác quan cảm nhận nó. Nó cũng nghĩa là gu, khả năng đánh giá của một người: good taste in music. Sau động từ taste dùng tính từ: it tastes sweet. Taste chung hơn flavor, và an acquired taste là thứ bạn chỉ thích dần sau vài lần thử."
+ },
+ "themselves": {
+  "mis": [
+   {
+    "w": "They enjoyed theirselves at the party.",
+    "r": "They enjoyed themselves at the party.",
+    "why": "Dạng phản thân là themselves; theirselves không chuẩn."
+   },
+   {
+    "w": "The children can dress them.",
+    "r": "The children can dress themselves.",
+    "why": "Khi tân ngữ trùng với chủ ngữ, dùng đại từ phản thân chứ không dùng them."
+   }
+  ],
+  "u": "Themselves là đại từ phản thân của they: nó quay lại chủ ngữ khi họ làm gì đó cho chính mình, như they blamed themselves. Nó cũng nhấn mạnh, như the children made the decorations themselves. By themselves nghĩa là một mình hoặc không ai giúp. Đừng dùng thay cho each other: they love each other nghĩa là người này yêu người kia. Với they số ít có thể dùng themself, nhưng themselves phổ biến hơn."
+ },
+ "thermosphere": {
+  "mis": [
+   {
+    "w": "The thermosphere is under the mesosphere.",
+    "r": "The thermosphere is above the mesosphere.",
+    "why": "Trong khí quyển Trái Đất, thermosphere nằm trên mesosphere, không phải dưới."
+   },
+   {
+    "w": "Satellites orbit in thermosphere.",
+    "r": "Satellites orbit in the thermosphere.",
+    "why": "Tầng khí quyển cụ thể này cần the đứng trước."
+   }
+  ],
+  "u": "Thermosphere là tầng khí quyển của Trái Đất nằm trên mesosphere và dưới exosphere, nơi không khí rất loãng nhưng cực nóng. Nó thường đi với the: in the thermosphere. Tên gọi bắt nguồn từ chữ Hy Lạp chỉ nhiệt. Đừng nhầm với toàn bộ khí quyển. Đây là từ khoa học, gặp trong địa lý và nghiên cứu vũ trụ."
+ },
+ "thick": {
+  "mis": [
+   {
+    "w": "The book is thick 5 centimeter.",
+    "r": "The book is 5 centimeters thick.",
+    "why": "Khi đo kích thước, số và đơn vị đứng trước tính từ thick."
+   },
+   {
+    "w": "The soup is very thickly.",
+    "r": "The soup is very thick.",
+    "why": "Sau động từ nối is dùng tính từ thick, không phải trạng từ thickly."
+   }
+  ],
+  "u": "Thick mô tả vật có khoảng cách lớn giữa hai bề mặt: a thick wall, a thick book. Nó cũng có thể nghĩa là đặc, dày đặc (thick fog) hoặc nhiều tóc (thick hair), và theo cách nói thân mật là chậm hiểu, dễ bị coi là bất lịch sự. Trái nghĩa là thin. Khi đo, đơn vị đứng trước: two meters thick. Thick skin là người khó bị tổn thương."
+ },
+ "thief": {
+  "mis": [
+   {
+    "w": "Two thiefs stole my bag.",
+    "r": "Two thieves stole my bag.",
+    "why": "Số nhiều của thief là thieves, f đổi thành v."
+   },
+   {
+    "w": "The thief robbed my phone.",
+    "r": "The thief stole my phone.",
+    "why": "Rob nhận người hoặc nơi làm tân ngữ; steal nhận món đồ, nên dùng stole."
+   }
+  ],
+  "u": "Thief là người lấy trộm đồ, thường lén lút và không dùng bạo lực. Số nhiều là thieves, và động từ là steal, không phải rob. Nó chung hơn burglar, kẻ đột nhập vào nhà, và pickpocket, kẻ móc túi. Robber gợi sự đe dọa hoặc dùng sức. Cụm cố định gồm thieves' honor và as thick as thieves, nghĩa là bạn thân thiết."
+ },
+ "thin": {
+  "mis": [
+   {
+    "w": "The man is very thinly.",
+    "r": "The man is very thin.",
+    "why": "Sau be dùng tính từ thin, không dùng trạng từ thinly."
+   },
+   {
+    "w": "She cut the bread thick.",
+    "r": "She cut the bread thin.",
+    "why": "Trái nghĩa của thin là thick; dùng thin hoặc thinly cho lát mỏng."
+   }
+  ],
+  "u": "Thin nghĩa là khoảng cách giữa hai bề mặt nhỏ (a thin slice) hoặc, với người, là không có nhiều cân nặng. Với người, từ này trung tính; slim và slender nghe tích cực hơn, còn skinny có thể chê. Nó cũng mô tả chất lỏng loãng, như thin soup. Dạng so sánh là thinner với chữ n gấp đôi. Walking on thin ice nghĩa là ở trong tình huống nguy hiểm."
+ },
+ "tie": {
+  "mis": [
+   {
+    "w": "She tie her shoes every morning.",
+    "r": "She ties her shoes every morning.",
+    "why": "Với chủ ngữ ngôi thứ ba số ít như she, động từ hiện tại cần thêm -s."
+   },
+   {
+    "w": "He tyed the boat to the pier.",
+    "r": "He tied the boat to the pier.",
+    "why": "Tie tận cùng -ie nên quá khứ viết là tied; tyed là lỗi chính tả."
+   }
+  ],
+  "u": "Là động từ, tie nghĩa là buộc hoặc thắt bằng dây, thừng hoặc ruy băng: tie your shoelaces. Dạng quá khứ là tied và dạng -ing là tying. Nó nhận vật được buộc làm tân ngữ, thường đi với to hoặc together. Tie up nghĩa là trói hoặc hoàn tất. Fasten rộng hơn; tie dùng cho vật bằng dây hoặc vải, và cũng dùng khi hai đội hòa nhau."
+ },
+ "tightly": {
+  "mis": [
+   {
+    "w": "He held my hand tight.",
+    "r": "He held my hand tightly.",
+    "why": "Khi bổ nghĩa cho động từ theo cách này, dùng trạng từ tightly."
+   },
+   {
+    "w": "The jeans are tightly.",
+    "r": "The jeans are tight.",
+    "why": "Sau be cần tính từ nên dùng tight, không dùng tightly."
+   }
+  ],
+  "u": "Tightly là trạng từ nghĩa là chặt hoặc sát. Nó thường đứng sau động từ hoặc trước phân từ quá khứ: hold on tightly, tightly packed, tightly closed. Tính từ tight dùng cho quần áo hoặc lịch trình sít sao, nên không nói the clothes are tightly. Trong vài cụm, tight cũng là trạng từ: hold tight, sleep tight. Firmly là từ đồng nghĩa gần."
+ },
+ "tip": {
+  "mis": [
+   {
+    "w": "He gave me many advices and tips.",
+    "r": "He gave me a lot of advice and tips.",
+    "why": "Advice không đếm được nên không thêm s, còn tips thì đếm được."
+   },
+   {
+    "w": "I leave a tips for the waiter.",
+    "r": "I leave a tip for the waiter.",
+    "why": "Sau a dùng tip số ít; tips thì không cần mạo từ hoặc cần số lượng."
+   }
+  ],
+  "u": "Tip có nhiều nghĩa là danh từ: lời khuyên thực tế ngắn (a study tip), đầu nhọn của vật gì (the tip of a pen) và tiền boa cho dịch vụ tốt. Tất cả đều đếm được. Tips for travelers dùng for, không dùng of. Tip có thể ngắn và thân mật hơn advice, vốn không đếm được. Thành ngữ on the tip of my tongue nghĩa là gần nhớ ra một từ."
+ },
+ "tool": {
+  "mis": [
+   {
+    "w": "I need a tool for open the box.",
+    "r": "I need a tool for opening the box.",
+    "why": "Sau giới từ for dùng dạng -ing, không dùng động từ nguyên mẫu."
+   },
+   {
+    "w": "The craftsman bought new tool.",
+    "r": "The craftsman bought new tools.",
+    "why": "Khi không có mạo từ hay số lượng, danh từ đếm được như tool cần s số nhiều."
+   }
+  ],
+  "u": "Tool là thứ bạn cầm để làm việc, như búa hay tua vít, và cũng nghĩa là bất cứ thứ gì hữu ích cho một mục đích: a dictionary is a learning tool. Nó đếm được. Nó chung hơn instrument, vốn chính xác hơn, như musical instrument. Mẫu thường dùng là tool for cộng dạng -ing, hoặc a tool to cộng động từ. Gọi một người là tool là tiếng lóng thô lỗ."
+ },
+ "touch": {
+  "mis": [
+   {
+    "w": "Please don't touch to the painting.",
+    "r": "Please don't touch the painting.",
+    "why": "Touch là ngoại động từ, nhận tân ngữ trực tiếp, không cần to."
+   },
+   {
+    "w": "She touchs my arm.",
+    "r": "She touches my arm.",
+    "why": "Động từ tận cùng -ch thêm -es ở ngôi thứ ba số ít, nên là touches."
+   }
+  ],
+  "u": "Là động từ, touch nghĩa là đặt tay hoặc một phần cơ thể lên vật gì. Nó nhận tân ngữ trực tiếp: touch the screen. Nó cũng nghĩa là làm xúc động: the story touched me. Feel tập trung vào cảm giác, còn touch là hành động. Keep in touch nghĩa là giữ liên lạc. Touches là dạng ngôi thứ ba, và touching có thể là tính từ nghĩa là cảm động."
+ },
+ "toy": {
+  "mis": [
+   {
+    "w": "The child plays with a toys.",
+    "r": "The child plays with a toy.",
+    "why": "Sau a dùng toy số ít; với toys không dùng mạo từ."
+   },
+   {
+    "w": "I bought a toy for play.",
+    "r": "I bought a toy to play with.",
+    "why": "Sau danh từ dùng to cộng động từ, và giữ giới từ with ở cuối."
+   }
+  ],
+  "u": "Toy là thứ trẻ em chơi, như búp bê hay xe. Nó đếm được nên nói a toy hoặc two toys. Nó cũng được dùng như tính từ cho phiên bản nhỏ của vật: a toy car, a toy dog breed. Plaything mang tính văn chương hơn. Games là hoạt động có luật, còn toys là đồ vật. Toy with something nghĩa là cân nhắc nửa nghiêm túc."
+ },
+ "track": {
+  "mis": [
+   {
+    "w": "The athletes ran around the tracks.",
+    "r": "The athletes ran around the track.",
+    "why": "Một đường chạy vòng là một track nên dùng số ít."
+   },
+   {
+    "w": "I lost the track of time.",
+    "r": "I lost track of time.",
+    "why": "Lose track of là cụm cố định và không có the."
+   }
+  ],
+  "u": "Là danh từ, track là đường hoặc lối đi: a running track, a railway track, a dirt track. Nó cũng là dấu vết do người hay con vật để lại, thường ở số nhiều: tracks in the snow. Trong thành ngữ, keep track of nghĩa là nắm thông tin và lose track of nghĩa ngược lại, đều không có mạo từ. Off the beaten track nghĩa là nơi yên tĩnh, xa khách du lịch."
+ },
+ "traditionalism": {
+  "mis": [
+   {
+    "w": "He follows the traditionalism.",
+    "r": "He is a traditionalist.",
+    "why": "Người theo quan điểm truyền thống là traditionalist, không phải traditionalism."
+   },
+   {
+    "w": "Traditionalism are strong here.",
+    "r": "Traditionalism is strong here.",
+    "why": "Traditionalism là số ít và không đếm được nên động từ là is."
+   }
+  ],
+  "u": "Traditionalism nghĩa là sự gắn bó mạnh với phong tục, niềm tin và cách làm cũ, nhất là trong tôn giáo, văn hóa hoặc chính trị. Nó không đếm được và có thể trung tính hoặc hơi chê tùy người viết: rigid traditionalism nghe tiêu cực. Người theo nó là traditionalist. Conservatism rộng hơn và chủ yếu mang tính chính trị, còn traditionalism nhấn mạnh tập quán được thừa kế."
+ },
+ "tragic": {
+  "mis": [
+   {
+    "w": "It was a tragedy story.",
+    "r": "It was a tragic story.",
+    "why": "Tragedy là danh từ; tính từ cần trước story là tragic."
+   },
+   {
+    "w": "The movie ended tragically sad.",
+    "r": "The movie ended tragically.",
+    "why": "Tragically đã mang nghĩa đó nên thêm sad là lặp."
+   }
+  ],
+  "u": "Tragic mô tả các sự kiện gây đau khổ lớn, cái chết hoặc mất mát: a tragic accident. Nó mạnh hơn sad, dùng cho bất hạnh nghiêm trọng, không dùng cho thất vọng nhỏ. Nó cũng liên quan đến bi kịch trong sân khấu. Trạng từ là tragically (tragically, he died young) và danh từ là tragedy. Đừng nói tragedy accident; hãy dùng tragic accident."
+ },
+ "transliterate": {
+  "mis": [
+   {
+    "w": "Please transliterate this sentence to English.",
+    "r": "Please translate this sentence into English.",
+    "why": "Transliterate đổi chữ cái, không đổi nghĩa; muốn đổi nghĩa dùng translate."
+   },
+   {
+    "w": "They transliterated the name in Latin letters.",
+    "r": "They transliterated the name into Latin letters.",
+    "why": "Hệ chữ đích được đưa vào bằng into, không phải in."
+   }
+  ],
+  "u": "Transliterate nghĩa là viết các từ bằng chữ cái của hệ chữ khác, giữ âm chứ không giữ nghĩa: transliterate a Russian name into Latin letters. Nó khác translate, vốn chuyển nghĩa sang ngôn ngữ khác. Mẫu là transliterate X into Y. Danh từ là transliteration. Bạn gặp nó trong từ điển, danh mục thư viện và hộ chiếu."
+ },
+ "treeless": {
+  "mis": [
+   {
+    "w": "The hill is treeless of.",
+    "r": "The hill is treeless.",
+    "why": "Treeless tự nó đã đủ nghĩa và không cần giới từ."
+   },
+   {
+    "w": "It is a no tree landscape.",
+    "r": "It is a treeless landscape.",
+    "why": "Dùng một tính từ treeless; no tree không thể đứng trước danh từ theo cách này."
+   }
+  ],
+  "u": "Treeless mô tả vùng đất không có cây: a treeless plain hay a treeless island. Hậu tố -less nghĩa là không có. Đây là từ miêu tả trung tính, thường dùng trong địa lý. Nó có thể gợi cảnh hoang vu, gió lộng, nhưng bản thân từ không nói vì sao cây vắng. Bare hay open nghe giống, nhưng treeless chỉ riêng về cây."
+ },
+ "trouble": {
+  "mis": [
+   {
+    "w": "I have a trouble with my car.",
+    "r": "I have trouble with my car.",
+    "why": "Ở nghĩa này trouble không đếm được nên không đi với a."
+   },
+   {
+    "w": "She had trouble to find the house.",
+    "r": "She had trouble finding the house.",
+    "why": "Sau have trouble dùng dạng -ing, không dùng to cộng nguyên mẫu."
+   }
+  ],
+  "u": "Trouble nghĩa là khó khăn hoặc lo lắng và thường không đếm được: I had trouble sleeping. Have trouble theo sau là dạng -ing. In trouble nghĩa là đang đối mặt hình phạt hoặc nguy hiểm. Troubles số nhiều dùng cho những nỗi lo kéo dài. Trouble thân mật và mơ hồ hơn problem, vốn có thể đếm được (a big problem). Là động từ, nó có thể nghĩa là làm phiền."
+ },
+ "truck": {
+  "mis": [
+   {
+    "w": "He drives a lorry in America.",
+    "r": "He drives a truck in America.",
+    "why": "Trong tiếng Anh Mỹ, xe tải lớn là truck; lorry là từ Anh."
+   },
+   {
+    "w": "They sent the goods with truck.",
+    "r": "They sent the goods by truck.",
+    "why": "Phương tiện vận chuyển được chỉ bằng by và không có mạo từ."
+   }
+  ],
+  "u": "Truck là phương tiện lớn trên đường dùng chở hàng. Đây là từ phổ biến trong tiếng Anh Mỹ, còn tiếng Anh Anh thích lorry. Nó đếm được và hay nằm trong từ ghép: truck driver, fire truck, pickup truck. Dùng by truck cho phương tiện vận chuyển, không có mạo từ. Van nhỏ hơn và thường kín. Truck cũng có thể là xe thùng hở."
+ },
+ "twin": {
+  "mis": [
+   {
+    "w": "They are twin.",
+    "r": "They are twins.",
+    "why": "Twin là danh từ chỉ một trong hai, nên hai người cùng nhau là twins."
+   },
+   {
+    "w": "She has a twins sister.",
+    "r": "She has a twin sister.",
+    "why": "Với danh từ số ít dùng a và twin số ít, không dùng twins."
+   }
+  ],
+  "u": "Twin là một trong hai đứa trẻ sinh cùng lúc từ một người mẹ. Nó có thể là danh từ (she is my twin) hoặc tính từ trước danh từ khác: twin brother, twin beds. Identical twins sinh từ một trứng, fraternal twins từ hai trứng. Twin còn nghĩa là một trong một cặp, như twin city. Nói they are twins khi nhắc đến cả hai."
+ },
+ "ungentlemanly": {
+  "mis": [
+   {
+    "w": "He behaved ungentlemanlily.",
+    "r": "He behaved in an ungentlemanly way.",
+    "why": "Ungentlemanly tuy có -ly nhưng là tính từ, nên dùng way, không thêm -ly nữa."
+   },
+   {
+    "w": "It was ungentleman of him.",
+    "r": "It was ungentlemanly of him.",
+    "why": "Dùng tính từ ungentlemanly sau was; ungentleman không phải từ."
+   }
+  ],
+  "u": "Ungentlemanly mô tả hành vi không lịch sự hoặc không công bằng, nhất là từ đàn ông: ungentlemanly conduct. Từ này trang trọng và hơi cổ, thường dùng trong bối cảnh lịch sử hoặc quân đội. Nó là tính từ nên nói behave in an ungentlemanly way. Rude chung hơn; ungentlemanly chỉ việc phá vỡ chuẩn mực danh dự."
+ },
+ "untranslatable": {
+  "mis": [
+   {
+    "w": "This word is no translatable.",
+    "r": "This word is untranslatable.",
+    "why": "Dùng tiền tố un- để tạo tính từ phủ định, không dùng no."
+   },
+   {
+    "w": "This word is untranslatable to English.",
+    "r": "This word is untranslatable into English.",
+    "why": "Dịch sang một ngôn ngữ khác dùng into, không dùng to."
+   }
+  ],
+  "u": "Untranslatable mô tả từ, cụm từ hay văn bản không thể diễn đạt chính xác bằng ngôn ngữ khác: an untranslatable pun. Đây là tính từ, thường đứng trước danh từ như idiom hay concept. Nghĩa của nó tuyệt đối, nên nhiều người viết làm mềm bằng almost hoặc virtually. Danh từ liên quan là untranslatability. Hard to translate là cách nói thường ngày nhẹ hơn."
+ },
+ "useless": {
+  "mis": [
+   {
+    "w": "This tool is no use.",
+    "r": "This tool is useless.",
+    "why": "No use là dạng khác; để dùng tính từ hãy nói useless."
+   },
+   {
+    "w": "It is useless to waiting for him.",
+    "r": "It is useless to wait for him.",
+    "why": "Sau to dùng động từ nguyên mẫu, không dùng dạng -ing."
+   }
+  ],
+  "u": "Useless mô tả đồ vật hoặc người không có mục đích thực tế hoặc không thể hoạt động tốt: a useless gadget. Với người, nó có thể phũ phàng và xúc phạm: you are useless. Mẫu it is useless to do something rất phổ biến. Pointless nhấn vào việc thiếu mục đích, còn worthless nhấn vào thiếu giá trị. Trái nghĩa là useful."
+ },
+ "uselessly": {
+  "mis": [
+   {
+    "w": "The tool was uselessly.",
+    "r": "The tool was useless.",
+    "why": "Sau was cần tính từ; uselessly là trạng từ."
+   },
+   {
+    "w": "He uselessly tried it to open.",
+    "r": "He tried uselessly to open it.",
+    "why": "Trạng từ đứng cạnh động từ mà nó bổ nghĩa, nên để tried và uselessly gần nhau."
+   }
+  ],
+  "u": "Uselessly là trạng từ nghĩa là theo cách không mang lại ích lợi hoặc kết quả: he struggled uselessly. Nó thường đứng sau động từ hoặc trước để nhấn mạnh. Nó mô tả hành động, không phải con người; tính từ useless mô tả vật. Vainly và futilely gần nghĩa và trang trọng hơn. Từ này không phổ biến trong lời nói."
+ },
+ "valley": {
+  "mis": [
+   {
+    "w": "The village is in the mountain valley.",
+    "r": "The village is in a mountain valley.",
+    "why": "Một thung lũng chung chung cần a trước cụm danh từ, không dùng the."
+   },
+   {
+    "w": "There are two valleies here.",
+    "r": "There are two valleys here.",
+    "why": "Danh từ tận cùng nguyên âm cộng y chỉ thêm s, nên là valleys."
+   }
+  ],
+  "u": "Valley là vùng thấp dài giữa các ngọn đồi hoặc núi, thường có sông. Nó đếm được, số nhiều là valleys, không phải valleies. Nói in the valley với giới từ in. Dale và glen là từ thơ ca hoặc vùng miền, còn canyon hay gorge mô tả thung lũng hẹp và dốc hơn. Valley cũng có thể là tên địa danh như Silicon Valley."
+ },
+ "viceroy": {
+  "mis": [
+   {
+    "w": "The viceroy of the king ruled the colony.",
+    "r": "The viceroy ruled the colony for the king.",
+    "why": "Viceroy đã mang nghĩa người cai trị thay vua nên dùng for the king."
+   },
+   {
+    "w": "He was a viceroys.",
+    "r": "He was a viceroy.",
+    "why": "Sau a dùng viceroy số ít."
+   }
+  ],
+  "u": "Viceroy là người cai trị một nước hoặc thuộc địa với tư cách đại diện của quốc vương. Từ này bắt nguồn từ tiếng Pháp, nghĩa là phó vương. Đây là chức danh lịch sử, dùng cho Ấn Độ dưới thời Anh hoặc các thuộc địa Tây Ban Nha. Nó đếm được, và vợ của viceroy gọi là vicereine. Nó cụ thể hơn governor."
+ },
+ "view": {
+  "mis": [
+   {
+    "w": "The room has a view on the sea.",
+    "r": "The room has a view of the sea.",
+    "why": "View đi với of cho thứ bạn nhìn thấy."
+   },
+   {
+    "w": "In my point view, it is wrong.",
+    "r": "In my point of view, it is wrong.",
+    "why": "Cụm cố định cần of: point of view."
+   }
+  ],
+  "u": "Là danh từ, view nghĩa là những gì bạn thấy từ một nơi: a view of the mountains. Nó cũng nghĩa là quan điểm: in my view. Nó đếm được nên a good view rất tự nhiên. Dùng of cho cảnh và from cho vị trí: a view from the window. Sight thiên về hành động nhìn, còn scenery chỉ nói chung các nét thiên nhiên."
+ }
+}
