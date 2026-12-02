@@ -1,0 +1,227 @@
+{
+  "v": 1,
+  "tl": "ko",
+  "variant": "ko-KR",
+  "status": "reviewed",
+  "source": {
+    "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 ko_full",
+    "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/ko/ko_full.txt",
+    "license": "CC BY-SA 4.0 (dữ liệu) – chỉ dùng thứ hạng để chọn từ; ghi công trong spec"
+  },
+  "words": [
+    {
+      "word": "결정",
+      "pos": "n",
+      "pron": "결정",
+      "romaja": "gyeoljeong",
+      "topik": 2,
+      "hanja": "決定",
+      "ipa": "kjʌldʑʌŋ",
+      "gl": {
+        "vi": "quyết định",
+        "en": "decision",
+        "es": "decisión",
+        "pt": "decisão",
+        "fr": "décision",
+        "de": "Entscheidung",
+        "id": "keputusan",
+        "th": "การตัดสินใจ",
+        "zh": "决定",
+        "ja": "決定",
+        "ko": "결정",
+        "hi": "निर्णय",
+        "ar": "قرار",
+        "ru": "решение",
+        "tr": "karar"
+      },
+      "ex": {
+        "ko": "그는 결정을 내렸어요.",
+        "en": "He made a decision."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "spot": true
+      },
+      "rank": 4959
+    },
+    {
+      "word": "실컷",
+      "pos": "adv",
+      "pron": "실컫",
+      "romaja": "silkeot",
+      "topik": 4,
+      "ipa": "ɕilkʰʌt̚",
+      "gl": {
+        "vi": "thỏa thích",
+        "en": "as much as one wants",
+        "es": "a gusto",
+        "pt": "à vontade",
+        "fr": "à volonté",
+        "de": "nach Belieben",
+        "id": "sebebasnya",
+        "th": "ตามใจ",
+        "zh": "尽情",
+        "ja": "思う存分",
+        "ko": "실컷",
+        "hi": "जितनी चाहें",
+        "ar": "بقدر ما تريد",
+        "ru": "сколько захотите",
+        "tr": "istediğin kadar"
+      },
+      "ex": {
+        "ko": "음식을 실컷 먹었어요.",
+        "en": "I ate the food to my heart's content."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 5567
+    },
+    {
+      "word": "이빨",
+      "pos": "n",
+      "pron": "이빨",
+      "romaja": "ippal",
+      "topik": 1,
+      "ipa": "ip͈al",
+      "gl": {
+        "vi": "răng",
+        "en": "tooth",
+        "es": "diente",
+        "pt": "dente",
+        "fr": "dent",
+        "de": "Zahn",
+        "id": "gigi",
+        "th": "ฟัน",
+        "zh": "牙齒",
+        "ja": "歯",
+        "ko": "이빨",
+        "hi": "दांत",
+        "ar": "سن",
+        "ru": "зуб",
+        "tr": "diş"
+      },
+      "ex": {
+        "ko": "이빨이 아파요.",
+        "en": "My tooth hurts."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 7232
+    },
+    {
+      "word": "상사",
+      "pos": "n",
+      "pron": "상사",
+      "romaja": "sangsa",
+      "topik": 2,
+      "hanja": "上司",
+      "ipa": "saŋsa",
+      "gl": {
+        "vi": "cấp trên",
+        "en": "superior, boss",
+        "es": "jefe",
+        "pt": "chefe",
+        "fr": "supérieur",
+        "de": "Vorgesetzter",
+        "id": "atasan",
+        "th": "หัวหน้า",
+        "zh": "上司",
+        "ja": "上司",
+        "ko": "상사",
+        "hi": "बॉस",
+        "ar": "الرئيس",
+        "ru": "начальник",
+        "tr": "üst"
+      },
+      "ex": {
+        "ko": "저는 상사에게 보고했어요.",
+        "en": "I reported to my boss."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 8546
+    },
+    {
+      "word": "사형",
+      "pos": "n",
+      "pron": "사형",
+      "romaja": "sahyeong",
+      "topik": 4,
+      "hanja": "死刑",
+      "ipa": "sahjʌŋ",
+      "gl": {
+        "vi": "tử hình",
+        "en": "death penalty",
+        "es": "pena de muerte",
+        "pt": "pena de morte",
+        "fr": "peine de mort",
+        "de": "Todesstrafe",
+        "id": "hukuman mati",
+        "th": "โทษประหารชีวิต",
+        "zh": "死刑",
+        "ja": "死刑",
+        "ko": "사형",
+        "hi": "फ़ांसी की सज़ा",
+        "ar": "الإعدام",
+        "ru": "смертная казнь",
+        "tr": "ölüm cezası"
+      },
+      "ex": {
+        "ko": "그 나라는 사형을 폐지했어요.",
+        "en": "That country abolished the death penalty."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 8702
+    }
+  ]
+}

@@ -1,0 +1,313 @@
+{
+  "v": 1,
+  "tl": "ko",
+  "variant": "ko-KR",
+  "status": "reviewed",
+  "source": {
+    "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 ko_full",
+    "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/ko/ko_full.txt",
+    "license": "CC BY-SA 4.0 (dữ liệu) – chỉ dùng thứ hạng để chọn từ; ghi công trong spec"
+  },
+  "words": [
+    {
+      "word": "한동안",
+      "pos": "adv",
+      "pron": "한동안",
+      "romaja": "handongan",
+      "topik": 2,
+      "ipa": "handoŋan",
+      "gl": {
+        "vi": "trong một thời gian",
+        "en": "for a while",
+        "es": "por un tiempo",
+        "pt": "por um tempo",
+        "fr": "pendant un moment",
+        "de": "eine Weile",
+        "id": "untuk sementara",
+        "th": "เป็นระยะเวลาหนึ่ง",
+        "zh": "一段时间",
+        "ja": "しばらく",
+        "ko": "한동안",
+        "hi": "कुछ समय के लिए",
+        "ar": "لفترة من الوقت",
+        "ru": "н некоторое время",
+        "tr": "bir süre"
+      },
+      "ex": {
+        "ko": "한동안 못 봤어요.",
+        "en": "I haven't seen (you) for a while."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 3886
+    },
+    {
+      "word": "고급",
+      "pos": "n",
+      "pron": "고급",
+      "romaja": "gogeup",
+      "topik": 2,
+      "hanja": "高級",
+      "ipa": "koɡɯp̚",
+      "gl": {
+        "vi": "cao cấp",
+        "en": "high class; advanced",
+        "es": "alto nivel",
+        "pt": "alto nível",
+        "fr": "haut de gamme",
+        "de": "hochwertig",
+        "id": "kelas atas",
+        "th": "ระดับสูง",
+        "zh": "高級",
+        "ja": "高級",
+        "ko": "고급",
+        "hi": "उच्च श्रेणी",
+        "ar": "متقدم",
+        "ru": "высококлассный",
+        "tr": "yüksek sınıf"
+      },
+      "ex": {
+        "ko": "이 제품은 고급이에요.",
+        "en": "This product is high‑quality."
+      },
+      "exForm": "고급이에요",
+      "qa": {
+        "gen": "@cf/openai/gpt-oss-120b",
+        "judges": [
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+          "qwen/qwen3.8-27b"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 6095
+    },
+    {
+      "word": "위스키",
+      "pos": "n",
+      "pron": "위스키",
+      "romaja": "wiseuki",
+      "topik": 4,
+      "ipa": "ɥisɯkʰi",
+      "gl": {
+        "vi": "rượu whisky",
+        "en": "whisky",
+        "es": "whisky",
+        "pt": "uísque",
+        "fr": "whisky",
+        "de": "Whisky",
+        "id": "whisky",
+        "th": "วิสกี้",
+        "zh": "威士忌",
+        "ja": "ウイスキー",
+        "ko": "위스키",
+        "hi": "व्हिस्की",
+        "ar": "ويسكي",
+        "ru": "виски",
+        "tr": "viski"
+      },
+      "ex": {
+        "ko": "위스키 한 잔 주세요.",
+        "en": "Please give me a glass of whisky."
+      },
+      "qa": {
+        "gen": "@cf/openai/gpt-oss-120b",
+        "judges": [
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+          "qwen/qwen3.8-27b"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "spot": true
+      },
+      "rank": 6392
+    },
+    {
+      "word": "천사",
+      "pos": "n",
+      "pron": "천사",
+      "romaja": "cheonsa",
+      "topik": 2,
+      "hanja": "天使",
+      "ipa": "tɕʰʌnsa",
+      "gl": {
+        "vi": "thiên thần",
+        "en": "angel",
+        "es": "ángel",
+        "pt": "anjo",
+        "fr": "ange",
+        "de": "Engel",
+        "id": "malaikat",
+        "th": "เทวดา",
+        "zh": "天使",
+        "ja": "天使",
+        "ko": "천사",
+        "hi": "फ़रिश्ता",
+        "ar": "ملاك",
+        "ru": "ангел",
+        "tr": "melek"
+      },
+      "ex": {
+        "ko": "그는 천사처럼 친절해요.",
+        "en": "He is kind like an angel."
+      },
+      "qa": {
+        "gen": "@cf/openai/gpt-oss-120b",
+        "judges": [
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+          "qwen/qwen3.8-27b"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 6460
+    },
+    {
+      "word": "갈색",
+      "pos": "n",
+      "pron": "갈색",
+      "romaja": "galsaek",
+      "topik": 2,
+      "ipa": "kalsɛk̚",
+      "gl": {
+        "vi": "màu nâu",
+        "en": "brown (color)",
+        "es": "marrón",
+        "pt": "marrom",
+        "fr": "marron",
+        "de": "braun",
+        "id": "coklat",
+        "th": "สีน้ำตาล",
+        "zh": "棕色",
+        "ja": "茶色",
+        "ko": "갈색",
+        "hi": "भूरा",
+        "ar": "بني",
+        "ru": "коричневый",
+        "tr": "kahverengi"
+      },
+      "ex": {
+        "ko": "그녀는 갈색 머리를 가지고 있어요.",
+        "en": "She has brown hair."
+      },
+      "qa": {
+        "gen": "@cf/openai/gpt-oss-120b",
+        "judges": [
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+          "qwen/qwen3.8-27b"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 6701
+    },
+    {
+      "word": "기쁨",
+      "pos": "n",
+      "pron": "기쁨",
+      "romaja": "gippeum",
+      "topik": 2,
+      "hanja": "喜悅",
+      "ipa": "kip͈ɯm",
+      "gl": {
+        "vi": "niềm vui",
+        "en": "joy",
+        "es": "alegría",
+        "pt": "alegria",
+        "fr": "joie",
+        "de": "Freude",
+        "id": "kebahagiaan",
+        "th": "ความสุข",
+        "zh": "喜悦",
+        "ja": "喜び",
+        "ko": "기쁨",
+        "hi": "आनंद",
+        "ar": "فرح",
+        "ru": "радость",
+        "tr": "sevinç"
+      },
+      "ex": {
+        "ko": "그녀는 큰 기쁨을 느꼈어요.",
+        "en": "She felt great joy."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 9845
+    },
+    {
+      "word": "주식",
+      "pos": "n",
+      "pron": "주식",
+      "romaja": "jusik",
+      "topik": 2,
+      "hanja": "株式",
+      "ipa": "tɕuɕik̚",
+      "gl": {
+        "vi": "cổ phiếu",
+        "en": "stock",
+        "es": "acción",
+        "pt": "ação",
+        "fr": "action",
+        "de": "Aktie",
+        "id": "saham",
+        "th": "หุ้น",
+        "zh": "股票",
+        "ja": "株式",
+        "ko": "주식",
+        "hi": "शेयर",
+        "ar": "سهم",
+        "ru": "акция",
+        "tr": "hisse"
+      },
+      "ex": {
+        "ko": "나는 주식을 사고 싶어요.",
+        "en": "I want to buy stocks."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 12249
+    }
+  ]
+}

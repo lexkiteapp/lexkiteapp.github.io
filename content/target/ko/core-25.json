@@ -1,0 +1,528 @@
+{
+  "v": 1,
+  "tl": "ko",
+  "variant": "ko-KR",
+  "status": "reviewed",
+  "source": {
+    "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 ko_full",
+    "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/ko/ko_full.txt",
+    "license": "CC BY-SA 4.0 (dữ liệu) – chỉ dùng thứ hạng để chọn từ; ghi công trong spec"
+  },
+  "words": [
+    {
+      "word": "그러다",
+      "pos": "v",
+      "pron": "그러다",
+      "romaja": "geureoda",
+      "topik": 3,
+      "conj": "reg",
+      "ipa": "kɯɾʌda",
+      "gl": {
+        "vi": "làm như vậy",
+        "en": "doing so",
+        "es": "haciendo eso",
+        "pt": "fazendo isso",
+        "fr": "en faisant cela",
+        "de": "so tun",
+        "id": "melakukan itu",
+        "th": "ทำแบบนั้น",
+        "zh": "这么做",
+        "ja": "そうする",
+        "ko": "그러는",
+        "hi": "ऐसा करना",
+        "ar": "يفعل ذلك",
+        "ru": "делая так",
+        "tr": "böyle yapmak"
+      },
+      "ex": {
+        "ko": "그는 그러는 걸 좋아해요.",
+        "en": "He likes doing that."
+      },
+      "exForm": "그러는",
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 1432
+    },
+    {
+      "word": "이따",
+      "pos": "adv",
+      "pron": "이따",
+      "romaja": "itta",
+      "topik": 2,
+      "ipa": "it͈a",
+      "gl": {
+        "vi": "lát nữa",
+        "en": "later",
+        "es": "más tarde",
+        "pt": "mais tarde",
+        "fr": "plus tard",
+        "de": "später",
+        "id": "nanti",
+        "th": "ต่อไป",
+        "zh": "稍后",
+        "ja": "あとで",
+        "ko": "이따",
+        "hi": "बाद में",
+        "ar": "لاحقًا",
+        "ru": "позже",
+        "tr": "sonra"
+      },
+      "ex": {
+        "ko": "이따 다시 전화해요.",
+        "en": "Call me again later."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 2082
+    },
+    {
+      "word": "무척",
+      "pos": "adv",
+      "pron": "무척",
+      "romaja": "mucheok",
+      "topik": 2,
+      "ipa": "mutɕʰʌk̚",
+      "gl": {
+        "vi": "rất",
+        "en": "very",
+        "es": "mucho",
+        "pt": "muito",
+        "fr": "très",
+        "de": "sehr",
+        "id": "sangat",
+        "th": "มาก",
+        "zh": "非常",
+        "ja": "とても",
+        "ko": "무척",
+        "hi": "बहुत",
+        "ar": "جداً",
+        "ru": "очень",
+        "tr": "çok"
+      },
+      "ex": {
+        "ko": "무척 맛있어요.",
+        "en": "It's very delicious."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 2168
+    },
+    {
+      "word": "너무나",
+      "pos": "adv",
+      "pron": "너무나",
+      "romaja": "neomuna",
+      "topik": 2,
+      "ipa": "nʌmuna",
+      "gl": {
+        "vi": "rất",
+        "en": "extremely",
+        "es": "demasiado",
+        "pt": "extremamente",
+        "fr": "extrêmement",
+        "de": "äußerst",
+        "id": "sangat",
+        "th": "อย่างมาก",
+        "zh": "非常",
+        "ja": "とても",
+        "ko": "너무나",
+        "hi": "बहुत",
+        "ar": "شديدًا",
+        "ru": "чрезвычайно",
+        "tr": "son derece"
+      },
+      "ex": {
+        "ko": "너무나 감사해요.",
+        "en": "I am extremely grateful."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "spot": true
+      },
+      "rank": 2781
+    },
+    {
+      "word": "차고",
+      "pos": "n",
+      "pron": "차고",
+      "romaja": "chago",
+      "topik": 2,
+      "hanja": "車庫",
+      "ipa": "tɕʰaɡo",
+      "gl": {
+        "vi": "ga ra",
+        "en": "garage",
+        "es": "garaje",
+        "pt": "garagem",
+        "fr": "garage",
+        "de": "Garage",
+        "id": "garasi",
+        "th": "โรงรถ",
+        "zh": "车库",
+        "ja": "ガレージ",
+        "ko": "차고",
+        "hi": "गेराज",
+        "ar": "كراج",
+        "ru": "гараж",
+        "tr": "garaj"
+      },
+      "ex": {
+        "ko": "우리 차고에 차를 넣어요.",
+        "en": "We put the car in the garage."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 3551
+    },
+    {
+      "word": "밴드",
+      "pos": "n",
+      "pron": "밴드",
+      "romaja": "baendeu",
+      "topik": 2,
+      "ipa": "pɛndɯ",
+      "gl": {
+        "vi": "ban nhạc",
+        "en": "band (musical group)",
+        "es": "banda",
+        "pt": "banda",
+        "fr": "groupe",
+        "de": "Band",
+        "id": "band",
+        "th": "วงดนตรี",
+        "zh": "乐队",
+        "ja": "バンド",
+        "ko": "밴드",
+        "hi": "बैंड",
+        "ar": "فرقة",
+        "ru": "группа",
+        "tr": "bando"
+      },
+      "ex": {
+        "ko": "우리 밴드가 다음 달에 공연해요.",
+        "en": "Our band will perform next month."
+      },
+      "qa": {
+        "gen": "@cf/openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 4422
+    },
+    {
+      "word": "인사",
+      "pos": "n",
+      "pron": "인사",
+      "romaja": "insa",
+      "topik": 1,
+      "hanja": "挨拶",
+      "ipa": "insa",
+      "gl": {
+        "vi": "lời chào",
+        "en": "greeting, salute",
+        "es": "saludo",
+        "pt": "cumprimento",
+        "fr": "salutation",
+        "de": "Gruß",
+        "id": "salam",
+        "th": "การทักทาย",
+        "zh": "问候",
+        "ja": "挨拶",
+        "ko": "인사",
+        "hi": "अभिवादन",
+        "ar": "تحية",
+        "ru": "приветствие",
+        "tr": "selam"
+      },
+      "ex": {
+        "ko": "아침에 인사를 해요.",
+        "en": "I greet (someone) in the morning."
+      },
+      "qa": {
+        "gen": "@cf/openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 4520
+    },
+    {
+      "word": "돌아가시다",
+      "pos": "v",
+      "pron": "도라가시다",
+      "romaja": "doragasida",
+      "topik": 4,
+      "conj": "reg",
+      "ipa": "toɾaɡaɕida",
+      "gl": {
+        "vi": "qua đời",
+        "en": "to pass away (honorific)",
+        "es": "fallecer",
+        "pt": "falecer",
+        "fr": "décéder",
+        "de": "versterben",
+        "id": "meninggal",
+        "th": "จากไป",
+        "zh": "去世",
+        "ja": "亡くなる",
+        "ko": "돌아가시다",
+        "hi": "मरना",
+        "ar": "توفي",
+        "ru": "умереть",
+        "tr": "vefat etmek"
+      },
+      "ex": {
+        "ko": "돌아가신 할아버지를 그리워해요.",
+        "en": "I miss my late grandfather."
+      },
+      "exForm": "돌아가신",
+      "qa": {
+        "gen": "@cf/openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 4656
+    },
+    {
+      "word": "무조건",
+      "pos": "adv",
+      "pron": "무조건",
+      "romaja": "mujogeon",
+      "topik": 2,
+      "hanja": "無條件",
+      "ipa": "mudʑoɡʌn",
+      "gl": {
+        "vi": "không điều kiện",
+        "en": "unconditionally",
+        "es": "incondicionalmente",
+        "pt": "incondicionalmente",
+        "fr": "sans condition",
+        "de": "unbedingt",
+        "id": "tanpa syarat",
+        "th": "โดยไม่มีเงื่อนไข",
+        "zh": "无条件",
+        "ja": "無条件に",
+        "ko": "무조건",
+        "hi": "बिना शर्त",
+        "ar": "دون شرط",
+        "ru": "безусловно",
+        "tr": "koşulsuz"
+      },
+      "ex": {
+        "ko": "무조건 가야 해요.",
+        "en": "I have to go no matter what."
+      },
+      "qa": {
+        "gen": "@cf/openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "fixed": "openai/gpt-oss-120b"
+      },
+      "rank": 4375
+    },
+    {
+      "word": "국제",
+      "pos": "n",
+      "pron": "국쩨",
+      "romaja": "gukje",
+      "topik": 2,
+      "hanja": "國際",
+      "ipa": "kuk̚t͈ɕe",
+      "gl": {
+        "ko": "국제",
+        "en": "international",
+        "es": "internacional",
+        "pt": "internacional",
+        "fr": "international",
+        "de": "international",
+        "id": "internasional",
+        "th": "ระหว่างประเทศ",
+        "zh": "国际",
+        "ja": "国際",
+        "vi": "quốc tế",
+        "hi": "अंतरराष्ट्रीय",
+        "ar": "دولي",
+        "ru": "международный",
+        "tr": "uluslararası"
+      },
+      "ex": {
+        "ko": "국제 회의가 열렸어요.",
+        "en": "An international conference was held."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 6055
+    },
+    {
+      "word": "임시",
+      "pos": "n",
+      "pron": "임시",
+      "romaja": "imsi",
+      "topik": 2,
+      "ipa": "imɕi",
+      "gl": {
+        "vi": "tạm thời",
+        "en": "temporary",
+        "es": "temporal",
+        "pt": "temporário",
+        "fr": "temporaire",
+        "de": "vorübergehend",
+        "id": "sementara",
+        "th": "ชั่วคราว",
+        "zh": "临时",
+        "ja": "臨時",
+        "ko": "임시",
+        "hi": "अस्थायी",
+        "ar": "مؤقت",
+        "ru": "временный",
+        "tr": "geçici"
+      },
+      "ex": {
+        "ko": "임시 회의를 열었어요.",
+        "en": "We held a temporary meeting."
+      },
+      "qa": {
+        "gen": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+        "judges": [
+          "@cf/openai/gpt-oss-120b",
+          "qwen/qwen3.8-27b"
+        ],
+        "bt": "openai/gpt-oss-120b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 7088
+    },
+    {
+      "word": "상담",
+      "pos": "n",
+      "pron": "상담",
+      "romaja": "sangdam",
+      "topik": 2,
+      "hanja": "相談",
+      "ipa": "saŋdam",
+      "gl": {
+        "vi": "tư vấn",
+        "en": "counseling",
+        "es": "asesoría",
+        "pt": "consultoria",
+        "fr": "consultation",
+        "de": "Beratung",
+        "id": "konseling",
+        "th": "ให้คำปรึกษา",
+        "zh": "咨询",
+        "ja": "相談",
+        "ko": "상담",
+        "hi": "परामर्श",
+        "ar": "استشارة",
+        "ru": "консультация",
+        "tr": "danışma"
+      },
+      "ex": {
+        "ko": "상담을 받았어요.",
+        "en": "I received counseling."
+      },
+      "qa": {
+        "gen": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+        "judges": [
+          "@cf/openai/gpt-oss-120b",
+          "qwen/qwen3.8-27b"
+        ],
+        "bt": "openai/gpt-oss-120b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 7239
+    }
+  ]
+}

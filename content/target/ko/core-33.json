@@ -1,0 +1,140 @@
+{
+  "v": 1,
+  "tl": "ko",
+  "variant": "ko-KR",
+  "status": "reviewed",
+  "source": {
+    "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 ko_full",
+    "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/ko/ko_full.txt",
+    "license": "CC BY-SA 4.0 (dữ liệu) – chỉ dùng thứ hạng để chọn từ; ghi công trong spec"
+  },
+  "words": [
+    {
+      "word": "공포",
+      "pos": "n",
+      "pron": "공포",
+      "romaja": "gongpo",
+      "topik": 3,
+      "ipa": "koŋpʰo",
+      "gl": {
+        "vi": "sợ hãi",
+        "en": "fear",
+        "es": "miedo",
+        "pt": "medo",
+        "fr": "peur",
+        "de": "Angst",
+        "id": "ketakutan",
+        "th": "ความกลัว",
+        "zh": "恐惧",
+        "ja": "恐怖",
+        "ko": "공포",
+        "hi": "भय",
+        "ar": "خوف",
+        "ru": "страх",
+        "tr": "korku"
+      },
+      "ex": {
+        "ko": "그 영화는 공포가 가득했어요.",
+        "en": "The movie was full of fear."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "spot": true
+      },
+      "rank": 7657
+    },
+    {
+      "word": "고래",
+      "pos": "n",
+      "pron": "고래",
+      "romaja": "gorae",
+      "topik": 2,
+      "ipa": "koɾɛ",
+      "gl": {
+        "en": "whale",
+        "vi": "cá voi",
+        "es": "ballena",
+        "pt": "baleia",
+        "fr": "baleine",
+        "de": "Wal",
+        "id": "ikan paus",
+        "th": "วาฬ",
+        "zh": "鲸鱼",
+        "ja": "クジラ",
+        "ko": "고래",
+        "hi": "व्हेल",
+        "ar": "حوت",
+        "ru": "кит",
+        "tr": "balina"
+      },
+      "ex": {
+        "ko": "바다에 고래가 있어요.",
+        "en": "There is a whale in the sea."
+      },
+      "rank": 8286,
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+        "scores": [
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "word": "구름",
+      "pos": "n",
+      "pron": "구름",
+      "romaja": "gureum",
+      "topik": 2,
+      "ipa": "kuɾɯm",
+      "gl": {
+        "en": "cloud",
+        "vi": "đám mây",
+        "es": "nube",
+        "pt": "nuvem",
+        "fr": "nuage",
+        "de": "Wolke",
+        "id": "awan",
+        "th": "เมฆ",
+        "zh": "云",
+        "ja": "雲",
+        "ko": "구름",
+        "hi": "बादल",
+        "ar": "سحابة",
+        "ru": "облако",
+        "tr": "bulut"
+      },
+      "ex": {
+        "ko": "하늘에 구름이 있어요.",
+        "en": "There are clouds in the sky."
+      },
+      "rank": 8416,
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+        "scores": [
+          5,
+          5
+        ]
+      }
+    }
+  ]
+}
