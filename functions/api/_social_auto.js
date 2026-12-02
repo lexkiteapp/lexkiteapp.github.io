@@ -222,6 +222,8 @@ export async function claimLedger(db, channel_id, clip, at_ms, now = Date.now(),
   await run(db, 'INSERT INTO soc_ledger (channel_id, clip, at_ms, day, created) SELECT ?, ?, ?, ?, ? WHERE NOT EXISTS (SELECT 1 FROM soc_ledger WHERE channel_id = ? AND clip != ? AND at_ms > ? AND at_ms < ?) AND (SELECT COUNT(*) FROM soc_ledger WHERE channel_id = ? AND clip != ? AND day = ?) < ? ON CONFLICT(channel_id, clip) DO NOTHING', channel_id, clip, at_ms, day, now, channel_id, clip, at_ms - r.gap, at_ms + r.gap, channel_id, clip, day, r.cap);
   return !!(await one(db, 'SELECT 1 AS x FROM soc_ledger WHERE channel_id = ? AND clip = ?', channel_id, clip));
 }
+/** Dòng sổ cái đang chặn (cùng kênh, khác clip, trong khoảng gap) → 'clip@ISO' để log biết bài nào/giờ nào chặn. */
+export const ledgerBlocker = async (db, channel_id, clip, at_ms) => { const b = await one(db, 'SELECT clip, at_ms FROM soc_ledger WHERE channel_id = ? AND clip != ? AND at_ms > ? AND at_ms < ? ORDER BY at_ms DESC LIMIT 1', channel_id, clip, at_ms - LEDGER_GAP_MS, at_ms + LEDGER_GAP_MS).catch(() => null); return b ? `${b.clip}@${new Date(+b.at_ms).toISOString().slice(0, 16)}` : ''; };
 export const releaseLedger = (db, channel_id, clip) => run(db, 'DELETE FROM soc_ledger WHERE channel_id = ? AND clip = ?', channel_id, clip).catch(() => {});
 /** Máy gác (pure): rows [{channel_id, at_ms}] → kênh có 2 bài cách nhau < gapMs (và, nếu perDay, > perDay bài/ngày theo tz). Dùng cho health + test CI. */
 export function postingViolations(rows, { gapMs = LEDGER_GAP_MS, perDay = 0, dayOf = ledgerDay } = {}) {
@@ -711,7 +713,7 @@ export async function runAuto(env, { src = 'cron', now = Date.now(), fetcher = f
       const step = metaStep({ platform: r.platform, slot_ms: r.slot_ms, lock, state: r.state, gcScheduledUnreachable: gcSchedUnreach }, now);
       if (step === 'done' || step === 'wait') { rec.skipped.push({ clip: r.clip, ch: r.channel_id, why: step === 'wait' ? 'meta-wait' : 'meta-done:' + ((lock && lock.state) || '') }); continue; }
       if (step === 'too-late') { await setLock(db, r.clip, r.channel_id, { state: 'skipped', err: 'too-late' }); rec.skipped.push({ clip: r.clip, ch: r.channel_id, why: 'too-late' }); continue; }
-      if (['fb', 'ig-container'].includes(step) && !(await claimLedger(db, r.channel_id, r.clip, Math.max(r.slot_ms, now), now, await ledgerRule(db, r.channel_id)))) { rec.skipped.push({ clip: r.clip, ch: r.channel_id, why: 'ledger-gap' }); continue; } // bài trễ không dồn một lúc
+      if (['fb', 'ig-container'].includes(step) && !(await claimLedger(db, r.channel_id, r.clip, Math.max(r.slot_ms, now), now, await ledgerRule(db, r.channel_id)))) { rec.skipped.push({ clip: r.clip, ch: r.channel_id, why: 'ledger-gap', by: await ledgerBlocker(db, r.channel_id, r.clip, Math.max(r.slot_ms, now)) }); continue; } // bài trễ không dồn một lúc
       const C = await chan(r.channel_id).catch(e => { if (e.metaStop && e.ch) { dead.add(e.ch); return null; } throw e; });
       if (!C) { rec.skipped.push({ clip: r.clip, ch: r.channel_id, why: 'meta-channel-paused' }); continue; }
       const mc = C.mc, mErr = C.err, tgt = C.m.target_id;
