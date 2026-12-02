@@ -5,6 +5,7 @@ import fs from 'node:fs';
 // Mỗi tài khoản: 10.000 neuron/ngày (về 0 lúc 00:00 UTC), chừa VIMG_CF_RESERVE (10 %) → trần ảnh = floor(phần dùng / neuron mỗi ảnh của mô hình).
 // 4006 / 429 hết hạn mức / 401 / 403 → bỏ tài khoản đó tới hết lượt; 3040 (quá tải tạm) → người gọi thử lại.
 import { poolAccounts, poolHold } from '../lib/cf-pool.mjs';
+import { assertFreeAccount } from '../lib/cf-paid-deny.mjs';
 
 /** neuron ƯỚC TÍNH mỗi ảnh (bảng giá Workers AI 10/2026; schnell ra cố định 1024² × 4 bước, các mô hình khác 512²). Đo lại bằng analytics rồi sửa; ghi đè VIMG_NPI_<tên>. */
 export const NPI = {
@@ -49,7 +50,7 @@ const quotaish = s => /4006|daily free allocation|neurons?\b.*(limit|exceed)|quo
 /** một ảnh trên một tài khoản → Buffer (JPEG/PNG/WebP) có .meta */
 export async function cfImage(a, model, prompt, size, F = fetch, seed) {
   const inp = cfInput(model, prompt, size, seed);
-  const r = await F(`https://api.cloudflare.com/client/v4/accounts/${a.acct}/ai/run/${model}`, {
+  const r = await F(`https://api.cloudflare.com/client/v4/accounts/${assertFreeAccount(a.acct)}/ai/run/${model}`, {
     method: 'POST', headers: { Authorization: 'Bearer ' + a.tok, ...(inp.json ? { 'Content-Type': 'application/json' } : {}) },
     body: inp.json ? JSON.stringify(inp.json) : inp.form,
   });

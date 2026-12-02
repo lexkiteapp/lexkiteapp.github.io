@@ -2,6 +2,7 @@
 // Bỏ VIMG_POOL_SKIP (5) tài khoản đầu (GrabCast còn dùng); thêm tài khoản 2 (CF_ACCOUNT_2) cuối; KHÔNG BAO GIỜ tài khoản chính (CF_ACCOUNT_1).
 /** đọc CF_POOL → [[account, token]] – chỉ dòng Cloudflare (account = 32 hex), bỏ mọi dòng khác (tiêu đề, khoá Gemini/Groq…).
  *  Nhận "cf:<acct>:<token>" (tệp xuất kho khoá GrabCast), "<acct>:<token>", "<acct> <token>", hoặc JSON [{account, token}]. */
+import { isPaidAccount } from './cf-paid-deny.mjs';
 export function parsePool(raw) {
   raw = String(raw || '').trim();
   if (raw.startsWith('[')) { try { return JSON.parse(raw).map(o => [o.account || o.account_id || o.acct, o.token || o.api_token || o.tok]).filter(([a, t]) => a && t); } catch { return []; } }
@@ -25,7 +26,7 @@ export function poolAccounts(env = process.env) {
   [...by].slice(skip).forEach(([a, toks], i) => out.push({ id: 'pool' + (i + skip), acct: a, tok: toks[0], toks }));
   if (env.CF_ACCOUNT_2 && env.CF_AI_TOKEN_2 && env.VIMG_CF_USE_CF2 !== '0') out.push({ id: 'cf2', acct: env.CF_ACCOUNT_2, tok: env.CF_AI_TOKEN_2, toks: [env.CF_AI_TOKEN_2] });
   const main = String(env.CF_ACCOUNT_1 || '').toLowerCase(), seen = new Set();
-  const all = out.filter(x => x.acct.toLowerCase() !== main && !seen.has(x.acct) && seen.add(x.acct)), hold = env.CF_POOL_ROLE === 'pilot' ? 0 : poolHold(env);
+  const all = out.filter(x => x.acct.toLowerCase() !== main && !isPaidAccount(x.acct) && !seen.has(x.acct) && seen.add(x.acct)), hold = env.CF_POOL_ROLE === 'pilot' ? 0 : poolHold(env);
   return hold ? all.slice(0, Math.max(0, all.length - hold)) : all;   // giữ chỗ pilot: việc khác (fill, lexicon-expand, giám khảo fill) không thấy n tài khoản cuối
 }
 

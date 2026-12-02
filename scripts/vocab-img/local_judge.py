@@ -129,7 +129,7 @@ def _cf_accts():
         items = [(a.lower(), t) for a, t in items if a and t and not (a.lower() in seen or seen.add(a.lower()))]   # cùng tài khoản: giữ token đầu (cùng thứ tự với cf-direct.mjs)
         out = items[int(os.environ.get('VIMG_POOL_SKIP', '5')):]
         if os.environ.get('CF_ACCOUNT_2') and os.environ.get('CF_AI_TOKEN_2') and os.environ.get('VIMG_CF_USE_CF2') != '0': out.append((os.environ['CF_ACCOUNT_2'], os.environ['CF_AI_TOKEN_2']))
-        main = os.environ.get('CF_ACCOUNT_1'); acc = [a for a in dict(out).items() if a[0] != main]
+        main = os.environ.get('CF_ACCOUNT_1'); acc = [a for a in dict(out).items() if a[0] != main and a[0].lower() not in {'e34e14b7ab35eaf2b3d9d84fcce011f7'}]   # 02/12: tài khoản trả phí – KHÔNG gọi Workers AI (scripts/lib/cf-paid-deny.mjs)
         hold = 0 if os.environ.get('CF_POOL_ROLE') == 'pilot' else pool_hold()   # 02/11 giữ chỗ pilot (cf-pool.mjs poolHold): giám khảo fill không dùng n tài khoản cuối
         _CFV['accts'] = (acc[:max(0, len(acc) - hold)] if hold else acc)[::-1]   # từ ĐUÔI kho (vẽ dùng phần đầu – VIMG_DRAW_SHARE)
     return _CFV['accts']
