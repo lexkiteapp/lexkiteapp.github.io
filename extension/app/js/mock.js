@@ -132,7 +132,7 @@
     const intro = (k, html, go) => {
       const s = SKILLS().find(x => x[0] === k);
       const left = window.ExamClock ? ExamClock.saved(CK(k)) : null;
-      view.innerHTML = `${bar(s[2])}<div class="study-wrap"><div class="card mk-intro empty"><div class="em">${s[1]}</div><h1>${s[2]}</h1>${html}<button class="btn primary lg" id="mkStart" data-lk-primary>${left != null ? t('Tiếp tục {skill} · còn {t}', { skill: s[2], t: ExamClock.fmt(left) }) : t('Bắt đầu {skill}', { skill: s[2] })}</button></div></div>`;
+      view.innerHTML = `${bar(s[2])}<div class="study-wrap"><div class="card mk-intro empty"><div class="em">${s[1]}</div><h2>${s[2]}</h2>${html}<button class="btn primary lg" id="mkStart" data-lk-primary>${left != null ? t('Tiếp tục {skill} · còn {t}', { skill: s[2], t: ExamClock.fmt(left) }) : t('Bắt đầu {skill}', { skill: s[2] })}</button></div></div>`;
       bindQuit(); $('#mkStart').onclick = () => { keep(); go(); }; // cú bấm thật: mở khóa âm thanh + lưu "đang làm kỹ năng này" để tải lại trang tiếp tục được
     };
 
@@ -342,7 +342,7 @@
     const saved = (() => { try { const x = JSON.parse(localStorage.getItem(SK) || 'null'); return x && x.i >= 0 && x.i < order.length && Date.now() - x.at < 864e5 ? x : null; } catch (e) { return null; } })();
     if (!saved) { dropRun(); SECTION[M.order[0]](); return; }
     const s0 = SKILLS().find(x => x[0] === order[saved.i]);
-    view.innerHTML = `${bar(s0[2])}<div class="study-wrap"><div class="card celebrate empty"><div class="em">⏯</div><h1>${t('Bạn có bài thi đang làm dở')}</h1><p class="muted">${t('Đã xong {n}/{m} kỹ năng. Tiếp tục từ {skill}?', { n: saved.i, m: order.length, skill: s0[2] })}</p>
+    view.innerHTML = `${bar(s0[2])}<div class="study-wrap"><div class="card celebrate empty"><div class="em">⏯</div><h2>${t('Bạn có bài thi đang làm dở')}</h2><p class="muted">${t('Đã xong {n}/{m} kỹ năng. Tiếp tục từ {skill}?', { n: saved.i, m: order.length, skill: s0[2] })}</p>
       <button class="btn primary lg" id="mkCont">${t('Tiếp tục bài thi')} →</button> <button class="btn" id="mkNew">${t('Làm lại từ đầu')}</button></div></div>`;
     bindQuit();
     $('#mkCont').onclick = () => { Object.assign(M, { i: saved.i, bands: saved.bands || {}, detail: saved.detail || {} }); SECTION[M.order[M.i]](); };

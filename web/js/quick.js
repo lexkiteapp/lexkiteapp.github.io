@@ -21,7 +21,6 @@
     st.textContent = `
       .qk-wrap { max-width: 540px; margin: 0 auto; padding: 1rem .85rem 2.5rem; }
       .qk-top { display: flex; align-items: center; justify-content: space-between; gap: .75rem; margin-bottom: 1.1rem; }
-      .qk-top .icon-btn { min-width: 44px; min-height: 44px; width: 44px; height: 44px; display: inline-grid; place-items: center; }
       .qk-progress-wrap { flex: 1; height: 10px; background: var(--surface-2, rgba(0,0,0,.08)); border-radius: 999px; overflow: hidden; position: relative; }
       .qk-progress-bar { height: 100%; background: linear-gradient(90deg, var(--primary, #E5502F), var(--accent, #17595A)); border-radius: 999px; transition: width .3s ease; }
       .qk-timer-pill { display: inline-flex; align-items: center; gap: .3rem; font-weight: 800; font-size: .95rem; color: var(--primary-text, #B03718); padding: .25rem .6rem; background: var(--surface-2, rgba(0,0,0,.06)); border-radius: 999px; white-space: nowrap; }

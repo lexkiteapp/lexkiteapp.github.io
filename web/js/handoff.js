@@ -18,8 +18,8 @@
 
   async function send() {
     const cards = await Core.Cards.all(), n = Object.keys(cards).length;
-    if (!n) { view.innerHTML = `<div class="page-head"><div><h1>📲 ${t('Chuyển sang thiết bị khác')}</h1><p class="muted">${t('Chưa có thẻ nào để chuyển – hãy lưu vài từ trước nhé.')}</p></div></div>`; return; }
-    view.innerHTML = `<div class="page-head"><div><h1>📲 ${t('Chuyển sang thiết bị khác')}</h1><p class="muted">⏳ ${t('Đang mã hóa dữ liệu trên máy của bạn…')}</p></div></div>`;
+    if (!n) { view.innerHTML = `<div class="card center"><h1>📲 ${t('Chuyển sang thiết bị khác')}</h1><p class="muted">${t('Chưa có thẻ nào để chuyển – hãy lưu vài từ trước nhé.')}</p></div>`; return; }
+    view.innerHTML = `<div class="card center"><h1>📲 ${t('Chuyển sang thiết bị khác')}</h1><p class="muted">⏳ ${t('Đang mã hóa dữ liệu trên máy của bạn…')}</p></div>`;
     try {
       const raw = new TextEncoder().encode(JSON.stringify({ v: 1, cards })), packed = await pipe(raw, CompressionStream);
       const key = await crypto.subtle.generateKey({ name: 'AES-GCM', length: 256 }, true, ['encrypt']), iv = crypto.getRandomValues(new Uint8Array(12));
@@ -28,22 +28,23 @@
       const r = await post({ op: 'put', blob: b64(blob) });
       if (!r.ok) throw new Error(r.j.error || r.status);
       const k = b64url(new Uint8Array(await crypto.subtle.exportKey('raw', key))), link = `https://lexkite.com/app/#/handoff/${r.j.code}.${k}`;
-      view.innerHTML = `<div class="page-head"><div><h1>📲 ${t('Chuyển sang thiết bị khác')}</h1><p class="muted">${t('Quét mã bằng camera điện thoại (hoặc mở link trên máy kia) để nạp {n} thẻ – không cần đăng nhập.', { n })}</p></div></div>
-        <div class="card center ho-card">
+      view.innerHTML = `<div class="card center ho-card">
+        <h1>📲 ${t('Chuyển sang thiết bị khác')}</h1>
+        <p>${t('Quét mã bằng camera điện thoại (hoặc mở link trên máy kia) để nạp {n} thẻ – không cần đăng nhập.', { n })}</p>
         <div class="ho-qr" aria-label="QR">${window.LKQR ? LKQR.svg(link) : ''}</div>
         <p class="small muted">${t('Mã dùng 1 lần, hết hạn sau')} <b id="hoLeft">10:00</b> · ${t('dữ liệu được mã hóa – máy chủ không đọc được.')}</p>
         <div class="row center" style="gap:.5rem"><button class="btn" id="hoCopy">🔗 ${t('Sao chép link')}</button><a class="btn ghost" href="#/settings">${t('Xong')}</a></div></div>`;
       $('#hoCopy').onclick = () => navigator.clipboard.writeText(link).then(() => toast(t('Đã sao chép link'))).catch(() => LXDialog.prompt(t('Sao chép link'), link));
       clearInterval(timer); timer = setInterval(() => { const s = Math.max(0, Math.round((r.j.exp - Date.now()) / 1000)), el = $('#hoLeft'); if (!el) return clearInterval(timer); el.textContent = `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; if (!s) { clearInterval(timer); el.textContent = t('đã hết hạn'); } }, 1000);
     } catch (e) {
-      view.innerHTML = `<div class="page-head"><div><h1>📲 ${t('Chuyển sang thiết bị khác')}</h1><p class="muted">⚠️ ${t('Chưa tạo được mã – kiểm tra kết nối mạng rồi thử lại.')}</p></div></div><div class="card center"><button class="btn primary" id="hoRetry">${t('Thử lại')}</button></div>`;
+      view.innerHTML = `<div class="card center"><h1>📲 ${t('Chuyển sang thiết bị khác')}</h1><p>⚠️ ${t('Chưa tạo được mã – kiểm tra kết nối mạng rồi thử lại.')}</p><button class="btn primary" id="hoRetry">${t('Thử lại')}</button></div>`;
       $('#hoRetry').onclick = send;
     }
   }
 
   async function receive(arg) {
     const [code, k] = String(arg).split('.');
-    view.innerHTML = `<div class="page-head"><div><h1>📥 ${t('Nhận dữ liệu')}</h1><p class="muted">⏳ ${t('Đang tải và giải mã…')}</p></div></div>`;
+    view.innerHTML = `<div class="card center"><h1>📥 ${t('Nhận dữ liệu')}</h1><p class="muted">⏳ ${t('Đang tải và giải mã…')}</p></div>`;
     try {
       const r = await post({ op: 'get', code });
       if (!r.ok) throw new Error(r.status === 404 ? 'expired' : 'net');

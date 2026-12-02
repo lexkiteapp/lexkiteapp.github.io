@@ -33,11 +33,11 @@ for (const [W, H] of [[390, 844], [768, 1024]]) {
       const view = document.getElementById('view'), leaves = view ? [...view.querySelectorAll('*')].filter(e => ![...e.childNodes].some(n => n.nodeType === 3 && n.textContent.trim().length > 1) ? false : vis(e) && !e.closest('[aria-hidden=true],.hidden') && !fixed.some(f => f.contains(e))) : [];
       const last = leaves.map(e => e.getBoundingClientRect()).filter(q => q.bottom > 0).sort((a, b) => b.bottom - a.bottom)[0];
       scrollTo(0, 0);
-      const prEls = [...document.querySelectorAll('#view .btn.primary, #view button.primary')].filter(e => vis(e) && e.getBoundingClientRect().top < vh && !e.closest('[hidden],.hidden,[aria-hidden=true]')), pr = prEls.length, prSel = prEls.map(e => sel(e) + '@' + Math.round(e.getBoundingClientRect().top)).join(' ');
+      const pr = [...document.querySelectorAll('#view .btn.primary, #view button.primary')].filter(e => vis(e) && e.getBoundingClientRect().top < vh && !e.closest('[hidden],.hidden,[aria-hidden=true]')).length;
       const rg = [...document.querySelectorAll('[role=radiogroup]')].flatMap(g => { const it = [...g.querySelectorAll('[role=radio]')], on = it.filter(x => x.getAttribute('aria-checked') === 'true'); const mism = it.some(x => x.classList.contains('on')) ? it.filter(x => x.classList.contains('on') !== (x.getAttribute('aria-checked') === 'true')) : []; return [...(on.length > 1 ? ['nhiều hơn 1 mục chọn'] : []), ...(mism.length ? ['.on lệch aria-checked'] : [])]; });
-      return { pr, prSel, rg, bad, covered: !!(last && last.bottom > top + 2), over: last ? Math.round(last.bottom - top) : 0 };
+      return { pr, rg, bad, covered: !!(last && last.bottom > top + 2), over: last ? Math.round(last.bottom - top) : 0 };
     }).catch(e => ({ bad: [], covered: false, err: String(e.message).slice(0, 60) }));
-    r.bad.forEach(b => hard.push(`${h}@${W}: ${b}`)); (r.rg || []).forEach(b => hard.push(`${h}@${W}: radiogroup ${b}`)); if (r.covered) cover.push(`${h}@${W}`); if (r.pr > 1) { prim.push(`${h}@${W}`); console.log(`  · nút chính ${h}@${W}: ${r.prSel}`); }
+    r.bad.forEach(b => hard.push(`${h}@${W}: ${b}`)); (r.rg || []).forEach(b => hard.push(`${h}@${W}: radiogroup ${b}`)); if (r.covered) cover.push(`${h}@${W}`); if (r.pr > 1) prim.push(`${h}@${W}`);
   }
   await ctx.close();
 }
