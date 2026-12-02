@@ -376,7 +376,7 @@
       again();
     }; };
   routes.phrases = function () {
-    if (App.ux1On && App.ux1On() && App.phrasesV2 && self.ST2 && ST2.phrases) return App.phrasesV2({ models: window.MODELS || [] });
+    if (App.ux1On && App.ux1On()) { if (App.phrasesV2 && self.ST2 && ST2.phrases) return App.phrasesV2({ models: window.MODELS || [] }); if (!App.phrasesTry) { App.phrasesTry = 1; return App.need('phrasesv2').catch(() => 0).then(() => routes.phrases()); } } // Stitch v2: gói lười 'phrasesv2' nạp theo App.need (route vẫn chỉ nạp 'writing'); lỗi tải → trang cũ
     const list = Object.values(state.cards).filter(isPhrase).sort((a, b) => b.added - a.added);
     const models = window.MODELS || [];
     view.innerHTML = `
