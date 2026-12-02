@@ -1,0 +1,5866 @@
+{
+ "at": "2026-12-01T17:27:47.961Z",
+ "accepted": 304,
+ "rejected": [
+  {
+   "form": "時刻",
+   "word": "時刻",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); gloss 'time' is too generic (should be 'clock time').",
+    "dịch ngược lệch: es,pt,fr",
+    "cổng: 時刻: nghĩa hi sai chữ viết: 시간",
+    "sau sửa: giám khảo A: JLPT level is N2, not N3. / dịch ngược lệch: vi,es,pt,fr,de,id,th,zh,ko,hi,ar,ru,tr / cổng: 時刻: nghĩa hi sai chữ viết: 시간"
+   ]
+  },
+  {
+   "form": "失業",
+   "word": "失業",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0).",
+    "sau sửa: giám khảo A: JLPT level is N2, not N3."
+   ]
+  },
+  {
+   "form": "失望",
+   "word": "失望",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0).",
+    "sau sửa: giám khảo A: JLPT level is N2, not N3."
+   ]
+  },
+  {
+   "form": "自慢",
+   "word": "自慢",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); gloss 'pride' is slightly off (usually 'boasting' or 'bragging').",
+    "dịch ngược lệch: ko",
+    "sau sửa: giám khảo A: JLPT level is N2, not N3. / dịch ngược lệch: vi,es,pt,fr,de,id,th,zh,hi,ar,ru,tr"
+   ]
+  },
+  {
+   "form": "修正",
+   "word": "修正",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0).",
+    "dịch ngược lệch: vi,id,hi",
+    "sau sửa: giám khảo A: JLPT level is N2, not N3. / dịch ngược lệch: vi,id,hi"
+   ]
+  },
+  {
+   "form": "鬼",
+   "word": "鬼",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); gloss 'ogre' is less common than 'demon' or 'ogre' depending on context, but 'demon' is safer for general use.",
+    "dịch ngược lệch: vi,es,pt,fr,de,id,th,zh,ko,hi,ar,ru,tr",
+    "sau sửa: giám khảo A: JLPT level is N2, not N3. / dịch ngược lệch: vi,id,zh,ko,ar,tr"
+   ]
+  },
+  {
+   "form": "降ろす",
+   "word": "降ろす",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0).",
+    "dịch ngược lệch: vi,es,pt,de,id,th,zh,ko,ar,ru,tr",
+    "sau sửa: giám khảo A: JLPT level is N2, not N3. / dịch ngược lệch: vi,es,pt,de,id,th,zh,ko,ar,ru,tr"
+   ]
+  },
+  {
+   "form": "開始",
+   "word": "開始",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0).",
+    "sau sửa: giám khảo A: JLPT level is N2, not N3."
+   ]
+  },
+  {
+   "form": "陰",
+   "word": "陰",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); gloss 'shade' is acceptable but 'shadow' is also common; 'shade' fits the example.",
+    "sau sửa: giám khảo A: JLPT level is N2, not N3. / dịch ngược lệch: es,pt,fr,de,id,th,zh,hi,ar,ru,tr"
+   ]
+  },
+  {
+   "form": "議員",
+   "word": "議員",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0).",
+    "dịch ngược lệch: es,pt,fr,th,ar,ru",
+    "sau sửa: giám khảo A: JLPT level is N2, not N3. / dịch ngược lệch: es,pt,fr,th,ar,ru"
+   ]
+  },
+  {
+   "form": "岸",
+   "word": "岸",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); JLPT level is likely N2, not N3.",
+    "sau sửa: giám khảo A: Pitch accent is wrong (standard is 岸(0) or 岸(1) depending on context, but usually head-heavy or atama-atari for the noun alone in NHK, often cited as 岸(0) or 岸(1) with accent on first mora? Actually, NHK lists 岸 as 岸(0) [kishi] or 岸(1) [kishi] depending on compound. As a standalone noun, it is typically 岸(0) or 岸(1). Wait, NHK Dictionary lists 岸 as 岸(0) [kishi] and 岸(1) [kishi]. However, the reading きし is correct. The main issue is likely the JLPT level (N2/N3 borderline) or pitch. Let's check pitch: NHK says 岸(0) [kishi] and 岸(1) [kishi]. If the deck says pitch 1, it might be acceptable if it refers to the accent nucleus on the first mora. But wait, is the reading きし the common one? Yes. Is the gloss 'bank' correct? Yes. Let's look at other items. Actually, 岸 is often N2. JLPT 3 is N3. This might be the error. Also, pitch 1 means accent on first mora. NHK lists 岸(0) and 岸(1). So pitch 1 is valid. JLPT 3 (N3) is a bit high for 岸, which is often N2. But let's check other items for clearer errors."
+   ]
+  },
+  {
+   "form": "ゲーム",
+   "word": "ゲーム",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); JLPT level is likely N2, not N3.",
+    "sau sửa: giám khảo A: JLPT level is wrong. ゲーム is a basic word, typically N5 or N4, not N3."
+   ]
+  },
+  {
+   "form": "憲法",
+   "word": "憲法",
+   "why": [
+    "giám khảo A: Pitch accent is wrong; standard Tokyo accent is けんぽー (1)",
+    "cổng: 憲法: câu ví dụ lệch chuẩn ja (vosotros/leísmo/từ vùng): 日本の憲法は1947年に施行されました。",
+    "sau sửa: cổng: 憲法: câu ví dụ lệch chuẩn ja (vosotros/leísmo/từ vùng): 日本の憲法は1947年に施行されました。"
+   ]
+  },
+  {
+   "form": "効果",
+   "word": "効果",
+   "why": [
+    "giám khảo A: Pitch accent is wrong; standard Tokyo accent is こうかー (1)",
+    "dịch ngược lệch: vi,th",
+    "sau sửa: dịch ngược lệch: vi,th"
+   ]
+  },
+  {
+   "form": "交際",
+   "word": "交際",
+   "why": [
+    "giám khảo A: Pitch accent is wrong; standard Tokyo accent is こうさいー (1)",
+    "dịch ngược lệch: vi,es,de,id,th,zh,hi,ar,ru,tr",
+    "sau sửa: dịch ngược lệch: vi,es,de,id,th,zh,hi,ar,ru,tr"
+   ]
+  },
+  {
+   "form": "国家",
+   "word": "国家",
+   "why": [
+    "giám khảo A: Pitch accent is wrong; standard Tokyo accent is こっかー (1)",
+    "dịch ngược lệch: vi,id",
+    "sau sửa: dịch ngược lệch: vi,id"
+   ]
+  },
+  {
+   "form": "混乱",
+   "word": "混乱",
+   "why": [
+    "giám khảo A: Pitch accent is wrong; standard Tokyo accent is こんらんー (1)",
+    "dịch ngược lệch: vi,id,hi,ar,ru",
+    "sau sửa: dịch ngược lệch: vi,id,hi,ar,ru"
+   ]
+  },
+  {
+   "form": "サイン",
+   "word": "サイン",
+   "why": [
+    "giám khảo A: Pitch accent is wrong; standard Tokyo accent is さいーん (1)",
+    "dịch ngược lệch: vi,es,pt,fr,de,id,th,zh,hi,ar,ru,tr",
+    "sau sửa: dịch ngược lệch: vi,es,pt,fr,de,id,th,zh,hi,ar,ru,tr"
+   ]
+  },
+  {
+   "form": "桜",
+   "word": "桜",
+   "why": [
+    "giám khảo A: Pitch accent is wrong; standard Tokyo accent is さくらー (1)",
+    "dịch ngược lệch: es,pt,fr",
+    "sau sửa: dịch ngược lệch: es,pt,fr"
+   ]
+  },
+  {
+   "form": "挿す",
+   "word": "挿す",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); example is unnatural (pen is not 'inserted' into a notebook).",
+    "dịch ngược lệch: tr",
+    "sau sửa: dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "ざっと",
+   "word": "ざっと",
+   "why": [
+    "dịch ngược lệch: vi",
+    "sau sửa: dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "差別",
+   "word": "差別",
+   "why": [
+    "dịch ngược lệch: vi",
+    "sau sửa: dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "迷う",
+   "word": "迷う",
+   "why": [
+    "dịch ngược lệch: vi,es,pt,fr,de,th,zh,ko,hi,ar,tr",
+    "sau sửa: dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "見舞い",
+   "word": "見舞い",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); Russian gloss 'поздравление' is incorrect (means congratulation, not condolence/visit).",
+    "dịch ngược lệch: vi,es,pt,fr,de,id,th,zh,ko,hi,ar,ru,tr",
+    "sau sửa: dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "寧ろ",
+   "word": "寧ろ",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); example is unnatural (mushiro is typically used in contrast, e.g., 'rather than X, Y').",
+    "dịch ngược lệch: vi,id,th,zh,ar,tr",
+    "cổng: 寧ろ: câu ví dụ không chứa \"寧ろ\"",
+    "sau sửa: giám khảo B: romaji is incorrect, should be 'mushiro' is correct but the kana 'むしろ' does not match the kanji '寧ろ', the correct kana for '寧ろ' is 'ねろ' or 'ねいろ' but 'むしろ' is a different word / dịch ngược lệch: dịch ngược không trả / cổng: 寧ろ: câu ví dụ không chứa \"寧ろ\""
+   ]
+  },
+  {
+   "form": "飯",
+   "word": "飯",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (standard is 1, not 0); JLPT level is likely N2, not N3.",
+    "sau sửa: giám khảo A: JLPT level is N4, not N3."
+   ]
+  },
+  {
+   "form": "素",
+   "word": "素",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (standard is 1, not 0); JLPT level is likely N2, not N3.",
+    "dịch ngược lệch: vi,es,pt,de,id,th,hi,ru,tr",
+    "sau sửa: giám khảo A: JLPT level is N4, not N3. / giám khảo B: kana reading does not match the common reading for the word"
+   ]
+  },
+  {
+   "form": "ヨーロッパ",
+   "why": "skip: proper name"
+  },
+  {
+   "form": "酔う",
+   "word": "酔う",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (standard is 1, not 0); JLPT level is likely N2, not N3.",
+    "cổng: 酔う: thiếu nghĩa en",
+    "sau sửa: giám khảo A: Pitch accent is wrong (standard is 0/flat, not 1); JLPT level is likely N2, not N3. / dịch ngược lệch: vi"
+   ]
+  },
+  {
+   "form": "用心",
+   "word": "用心",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (standard is 1, not 0); JLPT level is likely N2, not N3.",
+    "cổng: 用心: thiếu nghĩa en",
+    "sau sửa: giám khảo A: Pitch accent is wrong (standard is 0/flat, not 1); JLPT level is likely N2, not N3."
+   ]
+  },
+  {
+   "form": "止す",
+   "word": "止す",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (standard is 1, not 0); JLPT level is likely N2, not N3.",
+    "cổng: 止す: thiếu nghĩa en; 止す: câu ví dụ không chứa \"止しました\"",
+    "sau sửa: giám khảo A: Pitch accent is wrong (standard is 0/flat, not 1); JLPT level is likely N2, not N3."
+   ]
+  },
+  {
+   "form": "世の中",
+   "word": "世の中",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (standard is 1, not 0); JLPT level is likely N2, not N3.",
+    "cổng: 世の中: thiếu nghĩa en",
+    "sau sửa: giám khảo A: Pitch accent is wrong (standard is 0/flat, not 1); JLPT level is likely N2, not N3. / dịch ngược lệch: vi,es,pt,fr,de,id,th,zh,ko,hi,ar,ru,tr"
+   ]
+  },
+  {
+   "form": "余裕",
+   "word": "余裕",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (standard is 1, not 0); JLPT level is likely N2, not N3.",
+    "cổng: 余裕: thiếu nghĩa en",
+    "sau sửa: giám khảo A: Pitch accent is wrong (standard is 0/flat, not 1); JLPT level is likely N2, not N3. / dịch ngược lệch: vi,es,pt,fr,de,id,th,zh,ko,hi,ar,ru,tr"
+   ]
+  },
+  {
+   "form": "ライター",
+   "word": "ライター",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (standard is 1, not 0); JLPT level is likely N2, not N3.",
+    "cổng: ライター: thiếu nghĩa en",
+    "sau sửa: giám khảo A: Pitch accent is wrong (standard is 0/flat, not 1); JLPT level is likely N2, not N3."
+   ]
+  },
+  {
+   "form": "陸",
+   "word": "陸",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (standard is 1, not 0); JLPT level is likely N2, not N3.",
+    "cổng: 陸: thiếu nghĩa en",
+    "sau sửa: giám khảo A: Pitch accent is wrong (standard is 0/flat, not 1); JLPT level is likely N2, not N3."
+   ]
+  },
+  {
+   "form": "流行",
+   "word": "流行",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (standard is 1, not 0); JLPT level is likely N2, not N3.",
+    "cổng: 流行: thiếu nghĩa en",
+    "sau sửa: giám khảo A: Pitch accent is wrong (standard is 0/flat, not 1); JLPT level is likely N2, not N3."
+   ]
+  },
+  {
+   "form": "例",
+   "word": "例",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (standard is 1, not 0); JLPT level is likely N2, not N3.",
+    "cổng: 例: thiếu nghĩa en",
+    "sau sửa: giám khảo A: Pitch accent is wrong (standard is 0/flat, not 1); JLPT level is likely N2, not N3."
+   ]
+  },
+  {
+   "form": "列",
+   "word": "列",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); JLPT level is likely N2, not N3.",
+    "dịch ngược lệch: vi,es,pt,fr,de,id,ko,hi,ar",
+    "sau sửa: dịch ngược lệch: vi,es,pt,fr,de,id,ko,hi,ar"
+   ]
+  },
+  {
+   "form": "脇",
+   "word": "脇",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); JLPT level is likely N2, not N3.",
+    "dịch ngược lệch: hi",
+    "sau sửa: dịch ngược lệch: hi"
+   ]
+  },
+  {
+   "form": "椀",
+   "word": "椀",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); JLPT level is likely N2, not N3.",
+    "dịch ngược lệch: ko,ar,ru",
+    "sau sửa: dịch ngược lệch: ko,ar,ru"
+   ]
+  },
+  {
+   "form": "粋",
+   "word": "粋",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); JLPT level is likely N2, not N3.",
+    "dịch ngược lệch: vi",
+    "sau sửa: dịch ngược lệch: vi"
+   ]
+  },
+  {
+   "form": "産む",
+   "word": "産む",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); JLPT level is likely N2, not N3.",
+    "dịch ngược lệch: ar",
+    "sau sửa: dịch ngược lệch: ar"
+   ]
+  },
+  {
+   "form": "遅れ",
+   "word": "遅れ",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); JLPT level is likely N2, not N3.",
+    "dịch ngược lệch: vi,id",
+    "sau sửa: giám khảo A: Pitch accent is wrong (standard is 遅れ(0) or 遅れ(1) depending on context, but usually headless or head 1; however, the main issue is JLPT level. 遅れ is typically N4/N5, not N3. Also, the example '電車が遅れました' uses the verb 遅れる, not the noun 遅れ directly as the subject/object in a way that demonstrates the noun's usage clearly, though it is related. The pitch accent for the noun 遅れ is typically 0 (LH) or 1 (HL) depending on the dictionary, but NHK lists 遅れ as 0 (LH) or 1 (HL) for the verb stem. For the noun, it is often considered 0. Let's check NHK: 遅れ is 0 (LH) or 1 (HL)? Actually, 遅れ is often cited as 0 (LH) in some dictionaries, but 1 (HL) in others. Wait, NHK says 遅れ is 0 (LH) for the noun? No, 遅れ is 1 (HL) in many sources. Let's look at the example. The example uses the verb. The entry is for the noun. The example doesn't use the noun. That's a fail. / dịch ngược lệch: vi,id"
+   ]
+  },
+  {
+   "form": "格",
+   "word": "格",
+   "why": [
+    "giám khảo A: Example sentence is unnatural/incorrect usage of 'case' (grammar term) in this context; JLPT level is likely N2.",
+    "dịch ngược lệch: hi,ar,tr",
+    "sau sửa: giám khảo A: Example is unnatural/incorrect. 'この文の格は主格です' is not natural Japanese. You don't say 'the case of this sentence is nominative' in this way. Also, 格 is a very abstract/technical term, usually N2 or above, not N3. Pitch accent for 格 is 1 (HL) which is correct. But the example is bad. / dịch ngược lệch: hi,ar,tr"
+   ]
+  },
+  {
+   "form": "切り",
+   "word": "切り",
+   "why": [
+    "giám khảo A: Example sentence 'ここで切りです' is unnatural; 'limit' is a secondary meaning, primary is 'cutting'; Pitch accent is wrong (should be 1, not 0).",
+    "giám khảo B: The example sentence does not accurately represent the word's meaning",
+    "sau sửa: giám khảo A: Gloss is wrong. 切り means 'cut', 'slice', or 'end/limit' (as in 限界). The gloss 'limit' is too narrow and often misleading without context. More importantly, the example 'ここが切りです' is unnatural. You would say 'ここが限界です' or 'ここが切りのいいところです'. '切り' alone rarely means 'limit' in a standalone sentence like that. It usually appears in compounds like 限界 or 切り替え. The example is not natural standard Japanese. / giám khảo B: Example sentence is unnatural"
+   ]
+  },
+  {
+   "form": "群",
+   "word": "群",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); JLPT level is likely N2.",
+    "sau sửa: giám khảo A: Example is unnatural. 'この群は大きいです' is not natural. You would say 'このグループは大きいです' or 'この群れは大きいです'. 群 is a suffix or used in specific compounds (e.g., 星群, 鳥群). Standing alone as 'this group', it is awkward. Also, JLPT N3 is a bit high for the basic concept, but the example is the main failure."
+   ]
+  },
+  {
+   "form": "降伏",
+   "word": "降伏",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); JLPT level is likely N2, not N3.",
+    "sau sửa: giám khảo A: Pitch accent is wrong (standard is 0, not 1); JLPT level is likely N2, not N3."
+   ]
+  },
+  {
+   "form": "小銭",
+   "word": "小銭",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); JLPT level is likely N2, not N3.",
+    "sau sửa: giám khảo A: JLPT level is likely N2, not N3."
+   ]
+  },
+  {
+   "form": "策",
+   "word": "策",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); JLPT level is likely N2, not N3.",
+    "sau sửa: giám khảo A: JLPT level is likely N2, not N3."
+   ]
+  },
+  {
+   "form": "善",
+   "word": "善",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); JLPT level is likely N2, not N3.",
+    "sau sửa: giám khảo A: JLPT level is likely N2, not N3."
+   ]
+  },
+  {
+   "form": "前進",
+   "word": "前進",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); JLPT level is likely N2, not N3.",
+    "sau sửa: giám khảo A: JLPT level is likely N2, not N3."
+   ]
+  },
+  {
+   "form": "騒音",
+   "word": "騒音",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); JLPT level is likely N2, not N3.",
+    "sau sửa: giám khảo A: JLPT level is likely N2, not N3."
+   ]
+  },
+  {
+   "form": "装置",
+   "word": "装置",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); JLPT level is likely N2, not N3.",
+    "sau sửa: giám khảo A: JLPT level is likely N2, not N3."
+   ]
+  },
+  {
+   "form": "組織",
+   "word": "組織",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); JLPT level is likely N2, not N3.",
+    "sau sửa: giám khảo A: JLPT level is likely N2, not N3."
+   ]
+  },
+  {
+   "form": "袖",
+   "word": "袖",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); JLPT level is likely N2, not N3.",
+    "sau sửa: giám khảo A: JLPT level is likely N2, not N3."
+   ]
+  },
+  {
+   "form": "だが",
+   "word": "だが",
+   "why": [
+    "giám khảo A: Example sentence is unnatural/contradictory ('He is a student, but he is a teacher' is not a standard usage example for the conjunction 'daga' which implies a contrast to a preceding statement, usually requiring a more complex context or different phrasing like 'He is a student, but he acts like a teacher').",
+    "sau sửa: dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "焚く",
+   "word": "焚く",
+   "why": [
+    "giám khảo A: Example sentence 'キャンプで焚きます' is unnatural. 'Taku' (to burn) is intransitive or requires an object (like wood). One does not simply 'burn' at a camp; one 'makes a fire' (火を焚く). The example lacks the necessary object or context to be natural.",
+    "sau sửa: dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "唯",
+   "word": "唯",
+   "why": [
+    "giám khảo A: The example uses 'ただ' (hiragana) instead of the kanji '唯'. While '唯' is a valid kanji for 'tada', it is extremely rare in modern standard Japanese (mostly used in names or classical contexts). The common word is written in hiragana. Using the kanji '唯' as the headword for the common adverb 'tada' is misleading for a learner deck, and the example does not use the headword form.",
+    "cổng: 唯: câu ví dụ không chứa \"唯\"",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "他人",
+   "word": "他人",
+   "why": [
+    "dịch ngược lệch: ko",
+    "sau sửa: dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "弾",
+   "word": "弾",
+   "why": [
+    "giám khảo A: The example '弾が飛びます' is unnatural. While 'tama' means bullet, the verb 'tobimasu' (flies) is not the standard collocation. Bullets are 'fired' (撃たれる) or 'fly' in a specific context, but 'The bullet flies' is a very weak, non-idiomatic example. A better example would be '弾が切れた' (ran out of bullets) or '弾を撃つ' (fire a bullet).",
+    "sau sửa: dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "便り",
+   "word": "便り",
+   "why": [
+    "giám khảo A: JLPT level is N2, not N3.",
+    "sau sửa: giám khảo A: JLPT level is N2, not N3."
+   ]
+  },
+  {
+   "form": "地位",
+   "word": "地位",
+   "why": [
+    "giám khảo A: JLPT level is N2, not N3.",
+    "sau sửa: giám khảo A: JLPT level is N2, not N3."
+   ]
+  },
+  {
+   "form": "地下",
+   "word": "地下",
+   "why": [
+    "dịch ngược lệch: vi",
+    "sau sửa: giám khảo A: JLPT level is N2, not N3."
+   ]
+  },
+  {
+   "form": "父親",
+   "word": "父親",
+   "why": [
+    "giám khảo A: JLPT level is N2, not N3.",
+    "dịch ngược lệch: vi",
+    "sau sửa: giám khảo A: JLPT level is N2, not N3."
+   ]
+  },
+  {
+   "form": "中古",
+   "word": "中古",
+   "why": [
+    "giám khảo A: JLPT level is N2, not N3.",
+    "sau sửa: giám khảo A: JLPT level is N2, not N3."
+   ]
+  },
+  {
+   "form": "注目",
+   "word": "注目",
+   "why": [
+    "giám khảo A: JLPT level is N2, not N3.",
+    "sau sửa: giám khảo A: JLPT level is N2, not N3."
+   ]
+  },
+  {
+   "form": "出",
+   "word": "出",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); JLPT level is likely N2, not N3.",
+    "sau sửa: giám khảo A: JLPT level is clearly off. '出' (de) as a noun meaning 'outflow/mouth' is N2/N1 or specialized, not N3. The example sentence is also unnatural for a general learner deck."
+   ]
+  },
+  {
+   "form": "どうぞよろしく",
+   "word": "どうぞよろしく",
+   "why": [
+    "giám khảo A: Example sentence is not in polite form (uses plain よろしく instead of よろしくお願いします); JLPT level is likely N2, not N3.",
+    "dịch ngược lệch: zh,ko",
+    "sau sửa: giám khảo A: JLPT level is N1, not N3; pitch accent is 1 (dou-zo-yo-ro-shi-ku), not 0. / dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "溶く",
+   "word": "溶く",
+   "why": [
+    "cổng: 溶く: câu ví dụ không chứa \"溶く\"",
+    "sau sửa: giám khảo A: JLPT level is N2, not N3; pitch accent is 1 (to-ku), not 0. / dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "得意",
+   "word": "得意",
+   "why": [
+    "dịch ngược lệch: vi,es,pt",
+    "sau sửa: giám khảo A: JLPT level is N2, not N3; pitch accent is 1 (to-ku-i), not 0. / dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "特長",
+   "word": "特長",
+   "why": [
+    "dịch ngược lệch: vi,ko,hi,ar,ru,tr",
+    "sau sửa: giám khảo A: JLPT level is N2, not N3; pitch accent is 1 (to-ku-cho-u), not 0. / dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "解ける",
+   "word": "解ける",
+   "why": [
+    "dịch ngược lệch: vi",
+    "cổng: 解ける: câu ví dụ không chứa \"解ける\"",
+    "sau sửa: giám khảo A: JLPT level is N2, not N3; pitch accent is 1 (to-ke-ru), not 0. / dịch ngược lệch: dịch ngược không trả / cổng: 解ける: câu ví dụ không chứa \"解ける\""
+   ]
+  },
+  {
+   "form": "年寄",
+   "word": "年寄",
+   "why": [
+    "giám khảo A: Example sentence is not in polite form (uses plain しています instead of しています/しています? Wait, しています is polite. Let's re-check. '年寄は公園で散歩しています。' is polite. However, '年寄' is a noun. The issue is likely the JLPT level or the naturalness of using '年寄' as a subject without a counter or specific context, but more critically, '年寄' is often considered N2/N1. Let's look closer. Actually, the main issue might be the pitch accent or JLPT. '年寄' is N2. Also, the example '年寄は公園で散歩しています' is grammatically correct and polite. Is there a better reason? '年寄' is a noun. The gloss 'old people' is fine. Let's check the pitch. '年寄' is typically 0 (toshiyori) or 1? NHK says 0. So pitch is ok. JLPT is the main suspect. It is N2. The prompt says 'JLPT level clearly off'. N3 vs N2 is a clear off. Also, '年寄' is a bit colloquial/rough compared to '高齢者' or '老人' for a standard learner deck, but acceptable. The JLPT mismatch is the strongest signal.",
+    "sau sửa: giám khảo A: JLPT level is N1, not N3; pitch accent is 1 (to-shi-yo-ri), not 0. / dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "飛ばす",
+   "word": "飛ばす",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); JLPT level is likely N2, not N3.",
+    "sau sửa: dịch ngược lệch: vi,es,pt,fr,de,id,th,zh,ko,hi,ar,ru,tr / cổng: 飛ばす: thiếu nghĩa vi; 飛ばす: thiếu nghĩa es; 飛ばす: thiếu nghĩa pt; 飛ばす: thiếu nghĩa fr; 飛ばす: thiếu nghĩa de; 飛ばす: thiếu nghĩa id; 飛ばす: thiếu nghĩa th; 飛ばす: thiếu nghĩa zh; 飛ばす: thiếu nghĩa ja; 飛ばす: thiếu nghĩa ko; 飛ばす: thiếu nghĩa hi; 飛ばす: thiếu nghĩa ar; 飛ばす: thiếu nghĩa ru; 飛ばす: thiếu nghĩa tr"
+   ]
+  },
+  {
+   "form": "友",
+   "word": "友",
+   "why": [
+    "giám khảo A: Example sentence is unnatural; '友' is rarely used alone in polite speech (usually '友達').",
+    "sau sửa: dịch ngược lệch: vi,es,pt,fr,de,id,th,zh,ko,hi,ar,ru,tr / cổng: 友: thiếu nghĩa vi; 友: thiếu nghĩa es; 友: thiếu nghĩa pt; 友: thiếu nghĩa fr; 友: thiếu nghĩa de; 友: thiếu nghĩa id; 友: thiếu nghĩa th; 友: thiếu nghĩa zh; 友: thiếu nghĩa ja; 友: thiếu nghĩa ko; 友: thiếu nghĩa hi; 友: thiếu nghĩa ar; 友: thiếu nghĩa ru; 友: thiếu nghĩa tr"
+   ]
+  },
+  {
+   "form": "トラック",
+   "word": "トラック",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0).",
+    "sau sửa: dịch ngược lệch: vi,es,pt,fr,de,id,th,zh,ko,hi,ar,ru,tr / cổng: トラック: thiếu nghĩa vi; トラック: thiếu nghĩa es; トラック: thiếu nghĩa pt; トラック: thiếu nghĩa fr; トラック: thiếu nghĩa de; トラック: thiếu nghĩa id; トラック: thiếu nghĩa th; トラック: thiếu nghĩa zh; トラック: thiếu nghĩa ja; トラック: thiếu nghĩa ko; トラック: thiếu nghĩa hi; トラック: thiếu nghĩa ar; トラック: thiếu nghĩa ru; トラック: thiếu nghĩa tr"
+   ]
+  },
+  {
+   "form": "努力",
+   "word": "努力",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0).",
+    "sau sửa: dịch ngược lệch: vi,es,pt,fr,de,id,th,zh,ko,hi,ar,ru,tr / cổng: 努力: thiếu nghĩa vi; 努力: thiếu nghĩa es; 努力: thiếu nghĩa pt; 努力: thiếu nghĩa fr; 努力: thiếu nghĩa de; 努力: thiếu nghĩa id; 努力: thiếu nghĩa th; 努力: thiếu nghĩa zh; 努力: thiếu nghĩa ja; 努力: thiếu nghĩa ko; 努力: thiếu nghĩa hi; 努力: thiếu nghĩa ar; 努力: thiếu nghĩa ru; 努力: thiếu nghĩa tr"
+   ]
+  },
+  {
+   "form": "泥",
+   "word": "泥",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0).",
+    "dịch ngược lệch: ar",
+    "sau sửa: dịch ngược lệch: vi,es,pt,fr,de,id,th,zh,ko,hi,ar,ru,tr / cổng: 泥: thiếu nghĩa vi; 泥: thiếu nghĩa es; 泥: thiếu nghĩa pt; 泥: thiếu nghĩa fr; 泥: thiếu nghĩa de; 泥: thiếu nghĩa id; 泥: thiếu nghĩa th; 泥: thiếu nghĩa zh; 泥: thiếu nghĩa ja; 泥: thiếu nghĩa ko; 泥: thiếu nghĩa hi; 泥: thiếu nghĩa ar; 泥: thiếu nghĩa ru; 泥: thiếu nghĩa tr"
+   ]
+  },
+  {
+   "form": "トンネル",
+   "word": "トンネル",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0).",
+    "sau sửa: dịch ngược lệch: vi,es,pt,fr,de,id,th,zh,ko,hi,ar,ru,tr / cổng: トンネル: thiếu nghĩa vi; トンネル: thiếu nghĩa es; トンネル: thiếu nghĩa pt; トンネル: thiếu nghĩa fr; トンネル: thiếu nghĩa de; トンネル: thiếu nghĩa id; トンネル: thiếu nghĩa th; トンネル: thiếu nghĩa zh; トンネル: thiếu nghĩa ja; トンネル: thiếu nghĩa ko; トンネル: thiếu nghĩa hi; トンネル: thiếu nghĩa ar; トンネル: thiếu nghĩa ru; トンネル: thiếu nghĩa tr"
+   ]
+  },
+  {
+   "form": "仲",
+   "word": "仲",
+   "why": [
+    "giám khảo A: Example sentence is unnatural; '仲' is typically used in compounds (e.g., 仲が良い) or with particles, not as a standalone subject with 'は' in this simple structure.",
+    "sau sửa: dịch ngược lệch: vi,es,pt,fr,de,id,th,zh,ko,hi,ar,ru,tr / cổng: 仲: thiếu nghĩa vi; 仲: thiếu nghĩa es; 仲: thiếu nghĩa pt; 仲: thiếu nghĩa fr; 仲: thiếu nghĩa de; 仲: thiếu nghĩa id; 仲: thiếu nghĩa th; 仲: thiếu nghĩa zh; 仲: thiếu nghĩa ja; 仲: thiếu nghĩa ko; 仲: thiếu nghĩa hi; 仲: thiếu nghĩa ar; 仲: thiếu nghĩa ru; 仲: thiếu nghĩa tr"
+   ]
+  },
+  {
+   "form": "中身",
+   "word": "中身",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0).",
+    "sau sửa: dịch ngược lệch: vi,es,pt,fr,de,id,th,zh,ko,hi,ar,ru,tr / cổng: 中身: thiếu nghĩa vi; 中身: thiếu nghĩa es; 中身: thiếu nghĩa pt; 中身: thiếu nghĩa fr; 中身: thiếu nghĩa de; 中身: thiếu nghĩa id; 中身: thiếu nghĩa th; 中身: thiếu nghĩa zh; 中身: thiếu nghĩa ja; 中身: thiếu nghĩa ko; 中身: thiếu nghĩa hi; 中身: thiếu nghĩa ar; 中身: thiếu nghĩa ru; 中身: thiếu nghĩa tr"
+   ]
+  },
+  {
+   "form": "流れ",
+   "word": "流れ",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0).",
+    "sau sửa: dịch ngược lệch: vi,es,pt,fr,de,id,th,zh,ko,hi,ar,ru,tr / cổng: 流れ: thiếu nghĩa vi; 流れ: thiếu nghĩa es; 流れ: thiếu nghĩa pt; 流れ: thiếu nghĩa fr; 流れ: thiếu nghĩa de; 流れ: thiếu nghĩa id; 流れ: thiếu nghĩa th; 流れ: thiếu nghĩa zh; 流れ: thiếu nghĩa ja; 流れ: thiếu nghĩa ko; 流れ: thiếu nghĩa hi; 流れ: thiếu nghĩa ar; 流れ: thiếu nghĩa ru; 流れ: thiếu nghĩa tr"
+   ]
+  },
+  {
+   "form": "無し",
+   "word": "無し",
+   "why": [
+    "giám khảo A: Part of speech is wrong (it is a noun, not an adjective); Pitch accent is wrong (should be 1, not 0).",
+    "sau sửa: giám khảo B: Example sentence is not in polite です/ます form / dịch ngược lệch: vi,es,pt,fr,de,id,th,zh,ko,hi,ar,ru,tr / cổng: 無し: thiếu nghĩa vi; 無し: thiếu nghĩa es; 無し: thiếu nghĩa pt; 無し: thiếu nghĩa fr; 無し: thiếu nghĩa de; 無し: thiếu nghĩa id; 無し: thiếu nghĩa th; 無し: thiếu nghĩa zh; 無し: thiếu nghĩa ja; 無し: thiếu nghĩa ko; 無し: thiếu nghĩa hi; 無し: thiếu nghĩa ar; 無し: thiếu nghĩa ru; 無し: thiếu nghĩa tr"
+   ]
+  },
+  {
+   "form": "何か",
+   "word": "何か",
+   "why": [
+    "dịch ngược lệch: ko",
+    "sau sửa: dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "生る",
+   "word": "生る",
+   "why": [
+    "cổng: 生る: câu ví dụ có ngôn ngữ lạ",
+    "sau sửa: giám khảo A: Verb class is wrong; 生る (naru) is a godan verb, not ichidan. Also, the gloss 'to bear fruit' is a specific sense, but the verb is generally 'to become' or 'to be born', though 'to bear fruit' is a valid specific meaning. The primary error is the verb class. / dịch ngược lệch: dịch ngược không trả / cổng: 生る: câu ví dụ có ngôn ngữ lạ"
+   ]
+  },
+  {
+   "form": "何でも",
+   "word": "何でも",
+   "why": [
+    "dịch ngược lệch: de,tr",
+    "sau sửa: dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "煮る",
+   "word": "煮る",
+   "why": [
+    "cổng: 煮る: câu ví dụ có ngôn ngữ lạ",
+    "sau sửa: dịch ngược lệch: dịch ngược không trả / cổng: 煮る: câu ví dụ có ngôn ngữ lạ"
+   ]
+  },
+  {
+   "form": "抜ける",
+   "word": "抜ける",
+   "why": [
+    "cổng: 抜ける: câu ví dụ có ngôn ngữ lạ",
+    "sau sửa: dịch ngược lệch: dịch ngược không trả / cổng: 抜ける: câu ví dụ có ngôn ngữ lạ"
+   ]
+  },
+  {
+   "form": "博士",
+   "word": "博士",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); JLPT level is typically N2, not N3.",
+    "dịch ngược lệch: es,fr,th",
+    "sau sửa: dịch ngược lệch: es,fr,th"
+   ]
+  },
+  {
+   "form": "掃く",
+   "word": "掃く",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); JLPT level is typically N2, not N3.",
+    "dịch ngược lệch: ko",
+    "sau sửa: cổng: 掃く: nghĩa ko sai chữ viết: to sweep"
+   ]
+  },
+  {
+   "form": "外す",
+   "word": "外す",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); JLPT level is typically N2, not N3.",
+    "dịch ngược lệch: id",
+    "sau sửa: dịch ngược lệch: id"
+   ]
+  },
+  {
+   "form": "放れる",
+   "word": "放れる",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); JLPT level is likely N2, not N3.",
+    "sau sửa: giám khảo A: Example sentence is unnatural; '放れる' is rare and usually used in passive or specific contexts, not for birds being released from cages (which would be '放たれる' or '解放される'). / dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "母親",
+   "word": "母親",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); JLPT level is typically N4, not N3.",
+    "sau sửa: dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "腹",
+   "word": "腹",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); JLPT level is typically N4, not N3.",
+    "sau sửa: dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "範囲",
+   "word": "範囲",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); JLPT level is typically N4, not N3.",
+    "sau sửa: dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "反省",
+   "word": "反省",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); JLPT level is typically N4, not N3.",
+    "dịch ngược lệch: vi",
+    "sau sửa: dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "灯",
+   "word": "灯",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); JLPT level is typically N4, not N3.",
+    "dịch ngược lệch: vi,zh",
+    "cổng: 灯: IPA sai ký tự: çi",
+    "sau sửa: dịch ngược lệch: dịch ngược không trả / cổng: 灯: IPA sai ký tự: çi"
+   ]
+  },
+  {
+   "form": "ピクニック",
+   "word": "ピクニック",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); JLPT level is typically N4, not N3.",
+    "sau sửa: dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "非常",
+   "word": "非常",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); JLPT level is typically N4, not N3.",
+    "cổng: 非常: IPA sai ký tự: çidʑoː",
+    "sau sửa: dịch ngược lệch: dịch ngược không trả / cổng: 非常: IPA sai ký tự: çidʑoː"
+   ]
+  },
+  {
+   "form": "必死",
+   "word": "必死",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); JLPT level is typically N4, not N3.",
+    "dịch ngược lệch: vi",
+    "cổng: 必死: IPA sai ký tự: çiɕɕi",
+    "sau sửa: dịch ngược lệch: dịch ngược không trả / cổng: 必死: IPA sai ký tự: çiɕɕi"
+   ]
+  },
+  {
+   "form": "ビデオ",
+   "word": "ビデオ",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); JLPT level is typically N4, not N3.",
+    "nghĩa vi chưa dịch (trùng tiếng Anh \"video\")",
+    "sau sửa: dịch ngược lệch: dịch ngược không trả / nghĩa vi chưa dịch (trùng tiếng Anh \"video\")"
+   ]
+  },
+  {
+   "form": "独り",
+   "word": "独り",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); JLPT level is off (usually N2/N1, not N3); example is unnatural (should be 一人で).",
+    "cổng: 独り: IPA sai ký tự: çitoɾʲi",
+    "sau sửa: giám khảo A: JLPT level is N2, not N3. Pitch accent is 0 (hito-ri), not 1. / cổng: 独り: IPA sai ký tự: çitoɾʲi"
+   ]
+  },
+  {
+   "form": "秘密",
+   "word": "秘密",
+   "why": [
+    "cổng: 秘密: IPA sai ký tự: çimʲitsɯ",
+    "sau sửa: cổng: 秘密: IPA sai ký tự: çimʲitsɯ"
+   ]
+  },
+  {
+   "form": "費用",
+   "word": "費用",
+   "why": [
+    "cổng: 費用: IPA sai ký tự: çijoː",
+    "sau sửa: cổng: 費用: IPA sai ký tự: çijoː"
+   ]
+  },
+  {
+   "form": "表情",
+   "word": "表情",
+   "why": [
+    "cổng: 表情: IPA sai ký tự: çoːdʑoː",
+    "sau sửa: cổng: 表情: IPA sai ký tự: çoːdʑoː"
+   ]
+  },
+  {
+   "form": "広がる",
+   "word": "広がる",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); example is unnatural (flowers don't typically 'spread' in this context without context like petals opening or a field spreading).",
+    "cổng: 広がる: IPA sai ký tự: çiɾogaɾɯ",
+    "sau sửa: cổng: 広がる: IPA sai ký tự: çiɾogaɾɯ; 広がる: câu ví dụ không chứa \"広がります\""
+   ]
+  },
+  {
+   "form": "不自由",
+   "word": "不自由",
+   "why": [
+    "giám khảo A: Example sentence is unnatural; '狭くて不自由です' is not standard phrasing. '狭くて不便です' or '狭くて窮屈です' would be natural.",
+    "dịch ngược lệch: vi",
+    "cổng: 不自由: thiếu nghĩa vi",
+    "sau sửa: giám khảo A: Pitch accent is wrong (should be 1, not 0); example is unnatural (should be 足が不自由な人です or similar). / dịch ngược lệch: vi / cổng: 不自由: thiếu nghĩa vi"
+   ]
+  },
+  {
+   "form": "防ぐ",
+   "word": "防ぐ",
+   "why": [
+    "dịch ngược lệch: vi",
+    "cổng: 防ぐ: thiếu nghĩa vi",
+    "sau sửa: giám khảo A: Pitch accent is wrong (should be 1, not 0). / dịch ngược lệch: vi / cổng: 防ぐ: thiếu nghĩa vi"
+   ]
+  },
+  {
+   "form": "再び",
+   "word": "再び",
+   "why": [
+    "giám khảo A: Example sentence '彼は再び来ました' is unnatural. '再び' is typically used with verbs like '訪れる', '来る' (in more formal contexts), or as an adverb modifying a clause, but '来ました' is too plain for the register of '再び'. A better example: '彼は再び日本に来ました。' or '彼は再び訪れました。' Also, '来ました' is slightly awkward with '再び' in this simple structure; 'また来ました' is more common, or '再び' modifies a more complex action.",
+    "dịch ngược lệch: vi",
+    "cổng: 再び: thiếu nghĩa vi",
+    "sau sửa: giám khảo A: Pitch accent is wrong (should be 1, not 0). / dịch ngược lệch: vi / cổng: 再び: thiếu nghĩa vi"
+   ]
+  },
+  {
+   "form": "ぶつかる",
+   "word": "ぶつかる",
+   "why": [
+    "dịch ngược lệch: vi",
+    "cổng: ぶつかる: thiếu nghĩa vi; ぶつかる: câu ví dụ không chứa \"ぶつかる\"",
+    "sau sửa: giám khảo A: Pitch accent is wrong (should be 1, not 0). / dịch ngược lệch: vi / cổng: ぶつかる: thiếu nghĩa vi; ぶつかる: câu ví dụ không chứa \"ぶつかる\""
+   ]
+  },
+  {
+   "form": "筆",
+   "word": "筆",
+   "why": [
+    "dịch ngược lệch: vi",
+    "cổng: 筆: thiếu nghĩa vi",
+    "sau sửa: giám khảo A: Pitch accent is wrong (should be 1, not 0). / dịch ngược lệch: vi / cổng: 筆: thiếu nghĩa vi"
+   ]
+  },
+  {
+   "form": "不満",
+   "word": "不満",
+   "why": [
+    "dịch ngược lệch: vi",
+    "cổng: 不満: thiếu nghĩa vi",
+    "sau sửa: giám khảo A: Pitch accent is wrong (should be 1, not 0). / dịch ngược lệch: vi / cổng: 不満: thiếu nghĩa vi"
+   ]
+  },
+  {
+   "form": "プラスチック",
+   "word": "プラスチック",
+   "why": [
+    "dịch ngược lệch: vi",
+    "cổng: プラスチック: thiếu nghĩa vi",
+    "sau sửa: giám khảo A: Pitch accent is wrong (should be 1, not 0). / dịch ngược lệch: vi / cổng: プラスチック: thiếu nghĩa vi"
+   ]
+  },
+  {
+   "form": "震える",
+   "word": "震える",
+   "why": [
+    "dịch ngược lệch: vi",
+    "cổng: 震える: thiếu nghĩa vi; 震える: câu ví dụ không chứa \"震える\"",
+    "sau sửa: giám khảo A: Pitch accent is wrong (should be 1, not 0). / dịch ngược lệch: vi / cổng: 震える: thiếu nghĩa vi; 震える: câu ví dụ không chứa \"震える\""
+   ]
+  },
+  {
+   "form": "文",
+   "word": "文",
+   "why": [
+    "dịch ngược lệch: vi",
+    "cổng: 文: thiếu nghĩa vi",
+    "sau sửa: giám khảo A: Pitch accent is wrong (should be 1, not 0). / dịch ngược lệch: vi / cổng: 文: thiếu nghĩa vi"
+   ]
+  },
+  {
+   "form": "分野",
+   "word": "分野",
+   "why": [
+    "dịch ngược lệch: vi",
+    "cổng: 分野: thiếu nghĩa vi",
+    "sau sửa: giám khảo A: Pitch accent is wrong (should be 1, not 0). / dịch ngược lệch: vi / cổng: 分野: thiếu nghĩa vi"
+   ]
+  },
+  {
+   "form": "ボーイ",
+   "word": "ボーイ",
+   "why": [
+    "dịch ngược lệch: vi,th",
+    "sau sửa: giám khảo A: Example sentence is in plain form (運びます is polite, but the prompt requires polite です/ます form; wait, 運びます IS polite. Let's re-read. '運びます' is masu form. The issue is likely the gloss 'porter' vs 'boy' or the specific usage. Actually, 'ボーイ' in hotels is often 'bellboy' or 'porter'. The example 'ホテルでボーイが荷物を運びます' is natural. However, the prompt says 'mixes plain and polite endings in the main clause'. The main clause is '運びます' (polite). Is there a mix? No. Let's look closer. 'ボーイ' is often considered N4/N3. The gloss 'porter' is acceptable. Wait, the prompt says 'example is not natural standard Japanese, not in polite です/ます form...'. The example IS in polite form. Why would it be false? Maybe the pitch accent? 'ボーイ' is typically 0 (heiban) or 1? NHK says 0. JLPT 3 is reasonable. Let's check the gloss. 'porter; boy'. In Japanese, 'ボーイ' specifically refers to a male servant/attendant (bellboy, waiter, porter). The gloss 'boy' is too generic and potentially misleading if it implies a child. But 'porter' is good. Let's look at the example again. 'ホテルでボーイが荷物を運びます。' This is natural. Is there a hidden issue? Ah, 'ボーイ' is often written in kana. The entry uses katakana. That's fine. Let's look at the 'ok' criteria again. 'lemma or part of speech wrong'. No. 'reading wrong'. No. 'pitch accent not standard'. 0 is standard. 'JLPT level clearly off'. N3 is okay. 'example... not in polite です/ます form'. It is. 'mixes plain and polite'. No. 'uses kanji beyond learner level'. No kanji. 'gloss mistranslates'. 'porter' is fine. 'example unnatural'. It is natural. 'English translation unfaithful'. 'A boy carries luggage...' -> 'ボーイ' is not just 'a boy', it's a 'porter/bellboy'. The translation 'A boy' is inaccurate for the specific term 'ボーイ' in a hotel context. It should be 'A porter' or 'A bellboy'. This makes the translation unfaithful to the specific sense of the word in that context. / cổng: ボーイ: nghĩa th sai chữ viết: porter; ボーイ: nghĩa ar sai chữ viết: carrier"
+   ]
+  },
+  {
+   "form": "濠",
+   "word": "濠",
+   "why": [
+    "dịch ngược lệch: ar,tr",
+    "sau sửa: cổng: 濠: nghĩa ar sai chữ viết: moat / nghĩa vi chưa dịch (trùng tiếng Anh \"moat\")"
+   ]
+  },
+  {
+   "form": "磁気",
+   "word": "磁気",
+   "why": [
+    "dịch ngược lệch: th",
+    "sau sửa: giám khảo A: Pitch accent is wrong (should be 1, not 0); example sentence is unnatural (magnetism is a phenomenon, not a 'property' in this context). / dịch ngược lệch: th,ko"
+   ]
+  },
+  {
+   "form": "辞退",
+   "word": "辞退",
+   "why": [
+    "giám khảo A: Part of speech is wrong (it is a noun/suru-verb, not a standalone verb); vclass 'irregular' is incorrect for a suru-verb; gloss 'refusal' is a noun, but the entry is marked as a verb.",
+    "cổng: 辞退: vclass (ichidan|godan|irregular) sai/thiếu: irregular",
+    "sau sửa: giám khảo A: Pitch accent is wrong (should be 1, not 0)."
+   ]
+  },
+  {
+   "form": "衆",
+   "word": "衆",
+   "why": [
+    "giám khảo A: Example sentence is unnatural; '衆' is a literary/suffix word (e.g., 大衆, 衆議院) and is rarely used as a standalone subject in modern standard Japanese.",
+    "sau sửa: giám khảo A: Example is unnatural and meta (talking about the word itself); pitch accent is wrong (should be 1, not 0)."
+   ]
+  },
+  {
+   "form": "仕様",
+   "word": "仕様",
+   "why": [
+    "dịch ngược lệch: vi,tr",
+    "sau sửa: giám khảo A: Pitch accent is wrong (should be 1, not 0); example is slightly unnatural (specifications are usually 'detailed' or 'strict', not 'simple')."
+   ]
+  },
+  {
+   "form": "正体",
+   "word": "正体",
+   "why": [
+    "dịch ngược lệch: vi",
+    "sau sửa: giám khảo A: Pitch accent is wrong (should be 1, not 0); example is unnatural (usually 'revealed' or 'unknown', not just 'is')."
+   ]
+  },
+  {
+   "form": "ショック",
+   "word": "ショック",
+   "why": [
+    "dịch ngược lệch: id",
+    "sau sửa: giám khảo A: Pitch accent is wrong (should be 1, not 0); example is slightly unnatural (usually 'shocked by' something, not just 'in shock')."
+   ]
+  },
+  {
+   "form": "膳",
+   "word": "膳",
+   "why": [
+    "giám khảo A: Example sentence is unnatural; 'eating a tray' (zen wo taberu) is not standard Japanese. One eats the food on the tray or the meal served on the tray.",
+    "sau sửa: giám khảo A: Example sentence is unnatural; '和食の膳' is not standard phrasing (usually '和食の膳' implies the tray itself, but 'いただきました' applies to the meal, making the object mismatched or awkward). Better: '和食の膳をいただきました' is borderline, but '和食をいただきました' is natural. Also, pitch accent for 膳 is typically 0 (heiban) or 1 (atama) depending on context, but 0 is acceptable. The main issue is the example's naturalness."
+   ]
+  },
+  {
+   "form": "選考",
+   "word": "選考",
+   "why": [
+    "dịch ngược lệch: zh",
+    "sau sửa: dịch ngược lệch: zh"
+   ]
+  },
+  {
+   "form": "ダウン",
+   "word": "ダウン",
+   "why": [
+    "dịch ngược lệch: es,th,tr",
+    "sau sửa: dịch ngược lệch: es,th,tr"
+   ]
+  },
+  {
+   "form": "棟",
+   "word": "棟",
+   "why": [
+    "giám khảo A: Example sentence is unnatural and misleading. 'Tou' refers to the ridge of a roof or a unit of buildings (e.g., 3-tou). 'A new ridge is being built' is not a natural sentence. If it means a building, it should be 'a new building' (shinshoku) or specify the count (e.g., 3-tou no shoku).",
+    "giám khảo B: English translation 'A new building is being constructed' does not match the Japanese sentence '新しい棟が建っています' which means 'A new ridge is being built' or 'A new roof ridge is being constructed'.",
+    "dịch ngược lệch: th,ru",
+    "sau sửa: giám khảo A: Example sentence is unnatural/incorrect. '新しい棟が建設中です' implies a new 'ridge' is being built, which is nonsensical. It should be '新しい建物の棟' or simply '新しい建物が建設中です'. The gloss 'ridge' is correct for the kanji, but the example fails to use it naturally in a way that makes sense for a learner. / giám khảo B: English translation 'A new building is under construction' does not match the headword 'ridge' / dịch ngược lệch: th,ru"
+   ]
+  },
+  {
+   "form": "当然",
+   "word": "当然",
+   "why": [
+    "giám khảo A: Pitch accent is wrong. 当然 (tōzen) is typically heiban (0) in NHK, but the entry lists pitch 0 which usually denotes heiban in some systems, however, standard Tokyo accent for 当然 is often cited as 1 (tōzen) or 0 depending on the dictionary. Let's check NHK: 当然 is 0 (heiban) or 1? NHK says 0 (tōzen). Wait, let's look at the example. 'That is obvious' is fine. The main issue might be the pitch. Actually, 当然 is often 1 (tōzen) in some contexts but NHK lists it as 0. Let's re-evaluate. NHK: 当然 (tōzen) is 0. So pitch 0 is correct. Let's check the gloss. 'obvious; natural' is correct. JLPT 3 is correct. Is there another error? The example 'それは当然です' is natural. Let's look at '供'. '供' as 'tomo' is a noun meaning companion/attendant. It is a bit archaic or specific. JLPT 3? It's rare. Maybe JLPT is off. But let's look at '難'. '難' as 'nan' is a noun. Example: 'それは難です' is unnatural. You don't say 'That is a difficulty' in this simple way. You say 'それは難しいです' or 'それは難点です'. The example is not natural standard Japanese. So '難' is false. Let's check '生やす'. 'I grow a beard' is a literal translation of '髭を生やします'. In Japanese, you say '髭を生やします' meaning 'I am growing a beard' or 'I grow a beard (habitually)'. The English 'I grow a beard' is acceptable but slightly awkward. However, the main issue is likely the pitch or other details. Let's look at '深める'. 'I deepen my understanding' is a bit stiff but acceptable. '前もって' is an adverb. Example '前もって知らせます' is natural. 'マッサージ' is fine. Let's re-examine '当然'. Pitch 0 is correct. '供' JLPT 3? It's not a common JLPT word. It's often N2 or N1. But the example 'He is my companion' is okay. '難' example is definitely bad. '生やす' example 'I grow a beard' is a bit odd. Usually 'I am growing a beard'. But let's focus on the clear errors. '難' example is unnatural. '供' is a rare word, maybe JLPT is off. '生やす' is godan, correct. '深める' is ichidan, correct. '保護' is noun, correct. '前もって' is adv, correct. 'マッサージ' is noun, correct. '肺' is noun, correct. '碑' is noun, correct. So '難' is false. What about '供'? '供' (tomo) is a noun. JLPT 3? It's not in the standard JLPT lists for N3. It's more N2/N1. So JLPT is likely off. Also, the example 'He is my companion' is a bit formal/archaic. Let's mark '供' as false due to JLPT level. '生やす' example 'I grow a beard' is a bit unnatural. Better: 'I am growing a beard'. But is it 'not natural standard Japanese'? It's grammatically correct. Let's stick to the clear errors. '難' is definitely false. '供' is likely false due to JLPT. Let's check '当然' again. Pitch 0 is correct. Let's check '深める'. Pitch 0? 深める (fukameru) is 0 (heiban) or 1? NHK: 深める is 0. Correct. Let's check '前もって'. Pitch 0? 前もって is 0. Correct. So '難' and '供' are the main suspects. '難' example is bad. '供' JLPT is likely wrong. Let's check '生やす'. Pitch 0? 生やす (hayasu) is 0. Correct. So I will mark '難' and '供' as false. Are there others? '当然' is fine. '肺' is fine. '碑' is fine. '保護' is fine. 'マッサージ' is fine. '深める' is fine. '前もって' is fine. Wait, '供' (tomo) is a noun. Is it JLPT 3? No, it's not a standard N3 word. It's quite rare. So JLPT is off. '難' (nan) is a noun. Is it JLPT 3? '難' as a standalone noun is rare. Usually part of compounds like 困難. As a standalone noun 'nan', it's very rare. So JLPT is likely off too, and the example is bad. So '難' and '供' are false. What about '生やす'? 'I grow a beard' is a bit awkward. 'I am growing a beard' is better. But is it 'not natural'? It's borderline. I'll stick to the clear errors. '難' and '供' are false. Let's check '当然' pitch again. Some sources say 1. NHK says 0. I will trust NHK. So '当然' is ok. '肺' is ok. '碑' is ok. '保護' is ok. '前もって' is ok. 'マッサージ' is ok. '深める' is ok. '生やす' is ok. So only '難' and '供' are false. Wait, '供' (tomo) is a noun. The gloss 'companion; attendant; retinue' is correct. The example 'He is my companion' is a bit stiff but understandable. The main issue is JLPT. It's not N3. So false. '難' (nan) is a noun. The example 'That is difficult' is a mistranslation of the noun 'nan' (difficulty). 'That is difficult' translates 'それは難しいです'. 'That is a difficulty' would be 'それは難です' but it's unnatural. So the example is not natural and the translation is slightly off (noun vs adjective). So false.",
+    "sau sửa: dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "供",
+   "word": "供",
+   "why": [
+    "giám khảo A: JLPT level is incorrect (not a standard N3 word, more N2/N1) and the example sentence is somewhat archaic/stiff for a learner deck.",
+    "sau sửa: dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "難",
+   "word": "難",
+   "why": [
+    "giám khảo A: The example sentence 'それは難です' is unnatural standard Japanese, and the English translation 'That is difficult' corresponds to the adjective '難しい', not the noun '難'.",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "肺",
+   "word": "肺",
+   "why": [
+    "nghĩa vi chưa dịch (trùng tiếng Anh \"lung\")",
+    "sau sửa: dịch ngược lệch: dịch ngược không trả / nghĩa vi chưa dịch (trùng tiếng Anh \"lung\")"
+   ]
+  },
+  {
+   "form": "生やす",
+   "word": "生やす",
+   "why": [
+    "cổng: 生やす: câu ví dụ không chứa \"生やす\"",
+    "sau sửa: giám khảo A: Example '髭を生やす。' is in plain form, not polite です/ます form as required. / dịch ngược lệch: dịch ngược không trả / cổng: 生やす: câu ví dụ chính phải ở thể lịch sự (ja です/ます + 。/？ · ko 해요체 …요./…요?): 髭を生やす。"
+   ]
+  },
+  {
+   "form": "碑",
+   "word": "碑",
+   "why": [
+    "cổng: 碑: IPA sai ký tự: çi",
+    "sau sửa: dịch ngược lệch: dịch ngược không trả / cổng: 碑: IPA sai ký tự: çi"
+   ]
+  },
+  {
+   "form": "深める",
+   "word": "深める",
+   "why": [
+    "cổng: 深める: câu ví dụ không chứa \"深める\"",
+    "sau sửa: giám khảo A: Example '理解を深める。' is in plain form, not polite です/ます form as required. / dịch ngược lệch: dịch ngược không trả / cổng: 深める: câu ví dụ chính phải ở thể lịch sự (ja です/ます + 。/？ · ko 해요체 …요./…요?): 理解を深める。"
+   ]
+  },
+  {
+   "form": "マッサージ",
+   "word": "マッサージ",
+   "why": [
+    "nghĩa vi chưa dịch (trùng tiếng Anh \"massage\")",
+    "sau sửa: dịch ngược lệch: dịch ngược không trả / nghĩa vi chưa dịch (trùng tiếng Anh \"massage\")"
+   ]
+  },
+  {
+   "form": "野党",
+   "word": "野党",
+   "why": [
+    "giám khảo A: JLPT level is N1, not N3.",
+    "sau sửa: giám khảo A: JLPT level is N1, not N3."
+   ]
+  },
+  {
+   "form": "良い",
+   "word": "良い",
+   "why": [
+    "giám khảo A: JLPT level is N5, not N3.",
+    "sau sửa: giám khảo A: JLPT level is N5, not N3."
+   ]
+  },
+  {
+   "form": "ラベル",
+   "word": "ラベル",
+   "why": [
+    "giám khảo A: JLPT level is typically N4/N5, not N3.",
+    "sau sửa: giám khảo A: JLPT level is N1, not N3."
+   ]
+  },
+  {
+   "form": "あいまい",
+   "word": "あいまい",
+   "why": [
+    "giám khảo A: JLPT level is N1, not N2.",
+    "sau sửa: giám khảo A: JLPT level is N1, not N2."
+   ]
+  },
+  {
+   "form": "アクセント",
+   "word": "アクセント",
+   "why": [
+    "giám khảo A: JLPT level is N4/N5, not N2.",
+    "dịch ngược lệch: vi,zh,ko,hi,ar",
+    "sau sửa: giám khảo A: JLPT level is N1, not N2. / dịch ngược lệch: vi"
+   ]
+  },
+  {
+   "form": "憧れる",
+   "word": "憧れる",
+   "why": [
+    "giám khảo A: JLPT level is N1, not N2.",
+    "dịch ngược lệch: id,tr",
+    "cổng: 憧れる: câu ví dụ không chứa \"憧れる\"",
+    "sau sửa: giám khảo A: JLPT level is N1, not N2. / cổng: 憧れる: câu ví dụ không chứa \"憧れる\""
+   ]
+  },
+  {
+   "form": "味わう",
+   "word": "味わう",
+   "why": [
+    "giám khảo A: JLPT level is N1, not N2.",
+    "dịch ngược lệch: id",
+    "cổng: 味わう: câu ví dụ không chứa \"味わう\"",
+    "sau sửa: giám khảo A: JLPT level is N1, not N2. / cổng: 味わう: câu ví dụ không chứa \"味わう\""
+   ]
+  },
+  {
+   "form": "宛名",
+   "word": "宛名",
+   "why": [
+    "giám khảo A: JLPT level is N1, not N2.",
+    "dịch ngược lệch: zh,ko",
+    "sau sửa: giám khảo A: JLPT level is N1, not N2. / dịch ngược lệch: zh,ko"
+   ]
+  },
+  {
+   "form": "あぶる",
+   "word": "あぶる",
+   "why": [
+    "giám khảo A: JLPT level is N1, not N2.",
+    "dịch ngược lệch: vi,es,pt,fr,de,id,th,zh,ko,hi,ar,ru,tr",
+    "cổng: あぶる: câu ví dụ không chứa \"あぶる\"",
+    "sau sửa: giám khảo A: JLPT level is N1, not N2. / cổng: あぶる: câu ví dụ không chứa \"あぶる\""
+   ]
+  },
+  {
+   "form": "余る",
+   "word": "余る",
+   "why": [
+    "giám khảo A: JLPT level is N1, not N2.",
+    "cổng: 余る: câu ví dụ không chứa \"余る\"",
+    "sau sửa: giám khảo A: JLPT level is N1, not N2."
+   ]
+  },
+  {
+   "form": "危うい",
+   "word": "危うい",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (standard is 1, not 0); gloss 'dangerous' is too narrow (primary meaning is 'uncertain/precarious').",
+    "dịch ngược lệch: vi",
+    "cổng: 危うい: thiếu nghĩa vi",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "粗筋",
+   "word": "粗筋",
+   "why": [
+    "dịch ngược lệch: vi",
+    "cổng: 粗筋: thiếu nghĩa vi",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "有難い",
+   "word": "有難い",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (standard is 1, not 0).",
+    "dịch ngược lệch: vi,th",
+    "cổng: 有難い: thiếu nghĩa vi",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "安易",
+   "word": "安易",
+   "why": [
+    "giám khảo A: Gloss is mistranslated; 'easy-going' or 'easy' misses the negative connotation of 'careless/sloppy'.",
+    "giám khảo B: The English translation 'easy-going' does not match the Japanese word '安易', which means 'easy' or 'simple'",
+    "dịch ngược lệch: vi,es,pt,fr,de,id,th,zh,ko,hi,ar,ru,tr",
+    "cổng: 安易: thiếu nghĩa vi",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "意義",
+   "word": "意義",
+   "why": [
+    "dịch ngược lệch: vi,es,pt,fr,de,id,th,zh,ko,hi,ar,ru,tr",
+    "cổng: 意義: thiếu nghĩa vi",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "幾分",
+   "word": "幾分",
+   "why": [
+    "dịch ngược lệch: vi,es,ru",
+    "cổng: 幾分: thiếu nghĩa vi",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "以降",
+   "word": "以降",
+   "why": [
+    "giám khảo A: Example sentence is in plain form (did not use polite です/ます form as required).",
+    "dịch ngược lệch: vi",
+    "cổng: 以降: thiếu nghĩa vi; 以降: câu ví dụ lệch chuẩn ja (vosotros/leísmo/từ vùng): 2020年以降、売上が増加した。; 以降: câu ví dụ chính phải ở thể lịch sự (ja です/ます + 。/？ · ko 해요체 …요./…요?): 2020年以降、売上が増加した。",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "一応",
+   "word": "一応",
+   "why": [
+    "dịch ngược lệch: vi,th,ko",
+    "cổng: 一応: thiếu nghĩa vi",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "一斉",
+   "word": "一斉",
+   "why": [
+    "giám khảo A: Example sentence is in plain form (did not use polite です/ます form as required).",
+    "dịch ngược lệch: vi",
+    "cổng: 一斉: thiếu nghĩa vi; 一斉: câu ví dụ chính phải ở thể lịch sự (ja です/ます + 。/？ · ko 해요체 …요./…요?): 一斉に拍手した。",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "いってきます",
+   "word": "いってきます",
+   "why": [
+    "dịch ngược lệch: vi",
+    "cổng: いってきます: thiếu nghĩa vi",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "井戸",
+   "word": "井戸",
+   "why": [
+    "giám khảo A: Pitch accent is wrong. Standard Tokyo accent for 井戸 (いど) is 1 (いːど), not 0 (いど).",
+    "sau sửa: giám khảo A: Pitch accent is wrong. The standard Tokyo accent for 井戸 (いど) is 2 (Heiban), not 1 (Hikaku). / dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "いよいよ",
+   "word": "いよいよ",
+   "why": [
+    "giám khảo A: Pitch accent is wrong. Standard Tokyo accent for いよいよ is 1 (いːよいよ), not 0.",
+    "dịch ngược lệch: vi,es,pt,de,hi,ru,tr",
+    "sau sửa: giám khảo A: Pitch accent is wrong. The standard Tokyo accent for いよいよ is 2 (Heiban), not 1 (Hikaku). / dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "インキ",
+   "word": "インキ",
+   "why": [
+    "giám khảo A: Pitch accent is wrong. Standard Tokyo accent for インキ is 1 (いんːき), not 0.",
+    "sau sửa: giám khảo A: Pitch accent is wrong. The standard Tokyo accent for インキ is 2 (Heiban), not 1 (Hikaku). / dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "ウエートレス",
+   "word": "ウエートレス",
+   "why": [
+    "giám khảo A: Pitch accent is wrong. Standard Tokyo accent for ウエートレス is 1 (うえːとれす), not 0.",
+    "sau sửa: giám khảo A: Pitch accent is wrong. The standard Tokyo accent for ウエートレス is 2 (Heiban), not 1 (Hikaku). / dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "浮かべる",
+   "word": "浮かべる",
+   "why": [
+    "giám khảo A: Pitch accent is wrong. Standard Tokyo accent for 浮かべる is 1 (うかːべる), not 0.",
+    "dịch ngược lệch: vi,de,ko,hi,ru,tr",
+    "sau sửa: giám khảo A: Pitch accent is wrong. The standard Tokyo accent for 浮かべる is 2 (Heiban), not 1 (Hikaku). / dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "受け持つ",
+   "word": "受け持つ",
+   "why": [
+    "giám khảo A: Pitch accent is wrong. Standard Tokyo accent for 受け持つ is 1 (うけːもつ), not 0.",
+    "dịch ngược lệch: id,hi",
+    "sau sửa: giám khảo A: Pitch accent is wrong. The standard Tokyo accent for 受け持つ is 2 (Heiban), not 1 (Hikaku). / dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "打ち消す",
+   "word": "打ち消す",
+   "why": [
+    "giám khảo A: Pitch accent is wrong. Standard Tokyo accent for 打ち消す is 1 (うちːけす), not 0.",
+    "sau sửa: giám khảo A: Pitch accent is wrong. The standard Tokyo accent for 打ち消す is 2 (Heiban), not 1 (Hikaku). / dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "裏返す",
+   "word": "裏返す",
+   "why": [
+    "giám khảo A: Pitch accent is wrong. Standard Tokyo accent for 裏返す is 1 (うらːがえす), not 0.",
+    "dịch ngược lệch: vi,es,fr,de,id,th,zh,ko,hi,ar,ru,tr",
+    "sau sửa: giám khảo A: Pitch accent is wrong. The standard Tokyo accent for 裏返す is 2 (Heiban), not 1 (Hikaku). / dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "恨む",
+   "word": "恨む",
+   "why": [
+    "giám khảo A: Pitch accent is wrong. Standard Tokyo accent for 恨む is 1 (うらːむ), not 0.",
+    "dịch ngược lệch: pt,de,th,hi,ru,tr",
+    "sau sửa: giám khảo A: Pitch accent is wrong. The standard Tokyo accent for 恨む is 2 (Heiban), not 1 (Hikaku). / dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "売り切れ",
+   "word": "売り切れ",
+   "why": [
+    "giám khảo A: Pitch accent is wrong. Standard Tokyo accent for 売り切れ is 1 (うりːきれ), not 0.",
+    "sau sửa: giám khảo A: Pitch accent is wrong. The standard Tokyo accent for 売り切れ is 2 (Heiban), not 1 (Hikaku). / dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "うろうろ",
+   "word": "うろうろ",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); JLPT level is likely N1, not N2.",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "英和",
+   "word": "英和",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); JLPT level is likely N1, not N2.",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "絵の具",
+   "word": "絵の具",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); JLPT level is likely N1, not N2.",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "園芸",
+   "word": "園芸",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); JLPT level is likely N1, not N2.",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "延長",
+   "word": "延長",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); JLPT level is likely N1, not N2.",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "追いかける",
+   "word": "追いかける",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); JLPT level is likely N1, not N2.",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "応ずる",
+   "word": "応ずる",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); JLPT level is likely N1, not N2.",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "欧米",
+   "word": "欧米",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); JLPT level is likely N1, not N2.",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "大凡",
+   "word": "大凡",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); JLPT level is likely N1, not N2.",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "おかず",
+   "word": "おかず",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); JLPT level is likely N1, not N2.",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "補う",
+   "word": "補う",
+   "why": [
+    "giám khảo A: Verb class is wrong (it is ichidan/ru, not godan); example is not in polite form (uses plain 補います? No, 補います is polite, but the prompt says 'mixes plain and polite' or 'not in polite'. Wait, 補います is polite. Let's re-read. '補います' is polite. Why false? Ah, '補う' is ichidan. The entry says 'godan'. That is a factual error. Also, JLPT 2 is likely correct. The main error is vclass.",
+    "dịch ngược lệch: ko,hi",
+    "sau sửa: giám khảo A: Pitch accent is wrong (should be 1, not 0); example is unnatural (should be 不足を補う). / cổng: 補う: vclass (ichidan|godan|irregular) sai/thiếu: ichidan"
+   ]
+  },
+  {
+   "form": "お元気で",
+   "word": "お元気で",
+   "why": [
+    "giám khảo A: Example sentence 'お元気でお過ごしください' is unnatural/incorrect usage. 'お元気で' is a set phrase used as a closing, not typically embedded in a sentence with 'お過ごしください' in this structure. Also, 'お元気で' is often considered a fixed expression rather than a standard interjection entry with this specific example.",
+    "sau sửa: giám khảo A: Pitch accent is wrong (should be 1, not 0); example is plain form, not polite です/ます. / cổng: お元気で: câu ví dụ chính phải ở thể lịch sự (ja です/ます + 。/？ · ko 해요체 …요./…요?): それでは、お元気で。"
+   ]
+  },
+  {
+   "form": "伯父",
+   "word": "伯父",
+   "why": [
+    "dịch ngược lệch: id,ko",
+    "sau sửa: giám khảo A: Pitch accent is wrong (should be 1, not 0); example uses kanji for the target word instead of the common reading."
+   ]
+  },
+  {
+   "form": "小父さん",
+   "word": "小父さん",
+   "why": [
+    "giám khảo A: The word '小父さん' (ojisan) is a colloquial/derogatory term for an old man, not a standard polite noun for 'uncle' or 'gentleman' in the sense of 'middle-aged gentleman'. The gloss 'middle-aged gentleman' is misleading for this specific kanji compound which usually implies an old man. More importantly, '小父さん' is rarely used in standard polite Japanese; 'おじさん' is the standard. The example '小父さんは毎朝散歩します' is plain form, not polite です/ます form.",
+    "sau sửa: giám khảo A: Pitch accent is wrong (should be 1, not 0); example is plain form, not polite です/ます. / giám khảo B: English translation 'old man' is not accurate, it should be 'uncle'"
+   ]
+  },
+  {
+   "form": "お大事に",
+   "word": "お大事に",
+   "why": [
+    "dịch ngược lệch: de",
+    "sau sửa: giám khảo A: Pitch accent is wrong (should be 1, not 0); example is unnatural (mixes sentence structure)."
+   ]
+  },
+  {
+   "form": "脅かす",
+   "word": "脅かす",
+   "why": [
+    "giám khảo A: Example sentence '彼は私を脅かす' is in plain form, not polite です/ます form.",
+    "cổng: 脅かす: câu ví dụ không chứa \"脅かします\"; 脅かす: câu ví dụ chính phải ở thể lịch sự (ja です/ます + 。/？ · ko 해요체 …요./…요?): 彼は私を脅かす。",
+    "sau sửa: giám khảo A: Pitch accent is wrong (should be 1, not 0); example is unnatural (threatening is usually expressed in plain form or with different context)."
+   ]
+  },
+  {
+   "form": "各々",
+   "word": "各々",
+   "why": [
+    "giám khảo A: Example sentence '各々が意見を述べた' is in plain form, not polite です/ます form.",
+    "cổng: 各々: câu ví dụ chính phải ở thể lịch sự (ja です/ます + 。/？ · ko 해요체 …요./…요?): 各々が意見を述べた。",
+    "sau sửa: giám khảo A: Pitch accent is wrong (should be 1, not 0); example is unnatural (各々 is usually used as a predicate or with different verb)."
+   ]
+  },
+  {
+   "form": "おまちどおさま",
+   "word": "おまちどおさま",
+   "why": [
+    "giám khảo A: The standard spelling is 'お待ちどうさま' (with kanji) or 'おまちどうさま'. The entry uses 'おまちどおさま' which is a non-standard/incorrect kana spelling (should be どう not どお). Also, the example is a mix of polite and plain? '遅れてすみません' is polite-ish (plain verb + polite noun? No, すみません is polite). 'おまちどおさま' is a set phrase. The spelling error is the main issue.",
+    "cổng: おまちどおさま: câu ví dụ chính phải ở thể lịch sự (ja です/ます + 。/？ · ko 해요체 …요./…요?): 遅れてすみません、おまちどおさま。",
+    "sau sửa: giám khảo A: Pitch accent is wrong (should be 1, not 0); example is plain form, not polite です/ます. / cổng: お待ちどうさま: câu ví dụ chính phải ở thể lịch sự (ja です/ます + 。/？ · ko 해요체 …요./…요?): 遅れてすみません、お待ちどうさま。"
+   ]
+  },
+  {
+   "form": "思い込む",
+   "word": "思い込む",
+   "why": [
+    "giám khảo A: Verb class is wrong. '思い込む' is an ichidan (ru) verb, not godan. The entry lists it as godan.",
+    "dịch ngược lệch: vi",
+    "cổng: 思い込む: câu ví dụ không chứa \"思い込みます\"",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "お休み",
+   "word": "お休み",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); JLPT level is likely N1/N2 borderline but often considered N1 in strict lists, though N2 is acceptable; main issue is pitch.",
+    "sau sửa: giám khảo A: Pitch accent is wrong (standard is 0 or 1 depending on context, but often 0 for the noun 'holiday' in isolation or 1 in compounds; however, the main issue is the gloss 'holiday' is acceptable, but the pitch 1 is debatable. Actually, NHK lists お休み as 0 (heiban) or 1 (atamadaka) depending on usage. Let's look closer. NHK: お休み (holiday) is often 0. But wait, the bigger issue might be the example or gloss. Let's check '恩恵'. Pitch 1 is correct. '御中' pitch 1 is correct. '会館' pitch 1 is correct. '回数' pitch 1 is correct. '解説' pitch 1 is correct. '解答' pitch 1 is correct. '開放' pitch 1 is correct. '家屋' pitch 1 is correct. '垣根' pitch 1 is correct. Let's re-evaluate 'お休み'. NHK Dictionary: お休み (rest/holiday) is 0 (heiban) or 1 (atamadaka). If it's 0, then pitch 1 is wrong. Also, the gloss 'holiday' is fine. Let's check '恩恵'. Gloss 'benefit' is fine. '御中' gloss 'Attn.' is fine. '会館' gloss 'hall' is fine. '回数' gloss 'number of times' is fine. '解説' gloss 'explanation' is fine. '解答' gloss 'answer' is fine. '開放' gloss 'opening' is fine. '家屋' gloss 'house' is fine. '垣根' gloss 'hedge' is fine. Let's look at the examples. '今日はお休みです。' Natural. 'この制度は多くの人に恩恵を与えます。' Natural. '株式会社〇〇 御中へご連絡ください。' Natural. '市民会館は来週開館します。' Natural. 'テストの回数は三回です。' Natural. '先生の解説を聞きました。' Natural. '問題の解答はページの下にあります。' Natural. '新しい道路の開放が予定されています。' Natural. '古い家屋が保存されています。' Natural. '庭に垣根を植えました。' Natural. The main suspect is 'お休み' pitch. NHK says お休み is 0 (heiban) when meaning 'rest' or 'holiday'. If it's 1, it's wrong. Let's assume strict NHK. Also, '恩恵' pitch 1 is correct. '御中' pitch 1 is correct. '会館' pitch 1 is correct. '回数' pitch 1 is correct. '解説' pitch 1 is correct. '解答' pitch 1 is correct. '開放' pitch 1 is correct. '家屋' pitch 1 is correct. '垣根' pitch 1 is correct. So 'お休み' is the likely failure due to pitch."
+   ]
+  },
+  {
+   "form": "御中",
+   "word": "御中",
+   "why": [
+    "giám khảo A: Example sentence is unnatural/incorrect usage ('...御中にご連絡ください' is not standard phrasing; usually '...御中へ' or just used in address blocks); Pitch accent is wrong (should be 1, not 0).",
+    "giám khảo B: English translation is not faithful, should be 'To the attention of'",
+    "cổng: 御中: câu ví dụ lệch chuẩn ja (vosotros/leísmo/từ vùng): 株式会社〇〇 御中にご連絡ください。",
+    "sau sửa: cổng: 御中: câu ví dụ lệch chuẩn ja (vosotros/leísmo/từ vùng): 株式会社〇〇 御中へご連絡ください。"
+   ]
+  },
+  {
+   "form": "拡充",
+   "word": "拡充",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); example is unnatural (should be 拡充が必要である or similar, not が必要です which is awkward for this noun).",
+    "sau sửa: giám khảo A: Pitch accent is wrong. Standard Tokyo accent for 拡充 (かくじゅう) is 2 (headword accent), not 1."
+   ]
+  },
+  {
+   "form": "可決",
+   "word": "可決",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); example is unnatural (法案が可決です is not standard; should be 法案が可決されました or 法案は可決された).",
+    "dịch ngược lệch: de",
+    "sau sửa: dịch ngược lệch: de"
+   ]
+  },
+  {
+   "form": "過剰",
+   "word": "過剰",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); example is unnatural (費用が過剰です is not standard; should be 費用が過剰になっている or similar).",
+    "sau sửa: giám khảo A: Part of speech is wrong. 過剰 is a noun (or na-adjective stem), not a standalone adjective. Also, the example '費用が過剰になっています' is unnatural; '費用が過剰です' or '費用が過剰になっている' (without です) would be better, but the POS error is primary."
+   ]
+  },
+  {
+   "form": "かたづく",
+   "word": "かたづく",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); example is grammatically incorrect (部屋をかたづきます is wrong; should be 部屋をかたづけます or 部屋をかたづける).",
+    "sau sửa: giám khảo A: Verb class is wrong. かたづく is a ru-verb (ichidan), not godan. The example uses the polite form 'かたづけます' which is correct for a ru-verb, but the metadata says godan."
+   ]
+  },
+  {
+   "form": "傾く",
+   "word": "傾く",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0).",
+    "giám khảo B: kana does not match the word",
+    "sau sửa: giám khảo B: kana does not match the word"
+   ]
+  },
+  {
+   "form": "勝手に",
+   "word": "勝手に",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); example translation 'arbitrarily' is less natural than 'without permission'.",
+    "dịch ngược lệch: th,ko,ar",
+    "sau sửa: dịch ngược lệch: th,ar"
+   ]
+  },
+  {
+   "form": "被せる",
+   "word": "被せる",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); example is natural.",
+    "dịch ngược lệch: id",
+    "sau sửa: dịch ngược lệch: id"
+   ]
+  },
+  {
+   "form": "カラー",
+   "word": "カラー",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); example is ambiguous/unnatural (collar vs color); 'color' is usually カラー or 色.",
+    "giám khảo B: English translation 'collar' is incorrect, should be 'color'",
+    "sau sửa: giám khảo A: Example sentence does not use the word 'カラー' (color). It uses '色' (iro) instead. / giám khảo B: Example sentence does not use the word 'カラー' / cổng: カラー: câu ví dụ không chứa \"カラー\""
+   ]
+  },
+  {
+   "form": "漢和",
+   "word": "漢和",
+   "why": [
+    "giám khảo A: Example sentence is unnatural ('Hanwa is convenient' is not a natural way to refer to a dictionary type without the word 'dictionary' or context); pitch accent is wrong (standard is 1, not 0).",
+    "dịch ngược lệch: zh",
+    "cổng: 漢和: nghĩa en có ký tự lạ",
+    "sau sửa: giám khảo A: The gloss 'Japanese-Chinese dictionary' is incorrect; 漢和 refers to a Japanese-Kanji (Chinese character) dictionary (Kanwa Jiten), not a language-to-language dictionary. / dịch ngược lệch: zh / cổng: 漢和: nghĩa en có ký tự lạ"
+   ]
+  },
+  {
+   "form": "機関車",
+   "word": "機関車",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (standard is 1, not 0); example is grammatically correct but 'runs' is a weak translation for 走ります in this context (usually 'goes' or 'moves').",
+    "dịch ngược lệch: vi,th",
+    "sau sửa: dịch ngược lệch: vi,th"
+   ]
+  },
+  {
+   "form": "刻む",
+   "word": "刻む",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (standard is 1, not 0); example 'I carve the meat' is a mistranslation of 刻みます which means 'to mince/chop finely', not 'carve' (which is 彫る or 刻む in a different sense, but 肉を刻む is specifically mincing).",
+    "dịch ngược lệch: ar",
+    "sau sửa: dịch ngược lệch: vi,es,pt,fr,de,id,th,zh,ko,hi,ar,ru,tr"
+   ]
+  },
+  {
+   "form": "起床",
+   "word": "起床",
+   "why": [
+    "giám khảo A: Example sentence is unnatural (起床 is a noun, usually used as 起床する or just 起きる; 'I get up' is better as 起きます); pitch accent is wrong (standard is 1, not 0).",
+    "dịch ngược lệch: vi",
+    "sau sửa: dịch ngược lệch: vi,de"
+   ]
+  },
+  {
+   "form": "きっかけ",
+   "word": "きっかけ",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (standard is 1, not 0); example is grammatically correct but 'trigger' is a slightly literal translation for the nuance of 'occasion/impetus'.",
+    "dịch ngược lệch: vi,hi",
+    "sau sửa: dịch ngược lệch: vi,th,zh,ko,hi,ar"
+   ]
+  },
+  {
+   "form": "清い",
+   "word": "清い",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (standard is 1, not 0); example is acceptable.",
+    "sau sửa: dịch ngược lệch: ko,ru,tr"
+   ]
+  },
+  {
+   "form": "恐縮",
+   "word": "恐縮",
+   "why": [
+    "giám khảo A: Pitch accent is wrong. Standard Tokyo accent for 恐縮 is 1 (きょうしゅく́), not 0.",
+    "sau sửa: giám khảo A: Pitch accent is wrong (standard is 2, not 1); gloss is a phrase rather than a direct translation of the noun. / dịch ngược lệch: vi,es,pt,fr,de,id,th,zh,ko,hi,ar,ru,tr"
+   ]
+  },
+  {
+   "form": "金魚",
+   "word": "金魚",
+   "why": [
+    "giám khảo A: Pitch accent is wrong. Standard Tokyo accent for 金魚 is 1 (きんぎょ́), not 0.",
+    "dịch ngược lệch: tr",
+    "sau sửa: dịch ngược lệch: tr"
+   ]
+  },
+  {
+   "form": "くどい",
+   "word": "くどい",
+   "why": [
+    "giám khảo A: Pitch accent is wrong. Standard Tokyo accent for くどい is 1 (くどい́), not 0.",
+    "sau sửa: dịch ngược lệch: hi"
+   ]
+  },
+  {
+   "form": "クリーニング",
+   "word": "クリーニング",
+   "why": [
+    "dịch ngược lệch: vi",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "毛糸",
+   "word": "毛糸",
+   "why": [
+    "giám khảo B: kana should be 'けいと' is incorrect, 'もうし' or 'けいと' is more common for 'knitting wool', but '毛糸' is 'wool yarn' or 'yarn'",
+    "dịch ngược lệch: id",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "謙遜",
+   "word": "謙遜",
+   "why": [
+    "giám khảo A: Example sentence '彼は謙遜です' is unnatural; '謙遜' is typically used as a noun in phrases like '謙遜な人' or '謙遜を述べる', not as a direct predicate with 'です'.",
+    "sau sửa: giám khảo A: Example sentence is unnatural; 謙遜 is a noun and should be used as '謙遜な人' is awkward, better '謙虚な人' or '謙遜を述べる'. Also, JLPT level is typically N1, not N2."
+   ]
+  },
+  {
+   "form": "公表",
+   "word": "公表",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); example uses passive form which is less natural than active for this context.",
+    "cổng: 公表: IPA sai ký tự: koːçoː",
+    "sau sửa: cổng: 公表: IPA sai ký tự: koːçoː"
+   ]
+  },
+  {
+   "form": "紅葉",
+   "word": "紅葉",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); Vietnamese gloss 'lá xanh lá' (green leaves) is incorrect for autumn leaves.",
+    "dịch ngược lệch: vi",
+    "sau sửa: dịch ngược lệch: vi"
+   ]
+  },
+  {
+   "form": "国立",
+   "word": "国立",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); part of speech is technically a noun used as a prefix/compound, not a standard na-adjective.",
+    "dịch ngược lệch: vi",
+    "sau sửa: dịch ngược lệch: vi"
+   ]
+  },
+  {
+   "form": "心当たり",
+   "word": "心当たり",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); example is natural but the gloss 'having some knowledge of' is a bit vague for the specific nuance of 'suspicion' or 'vague memory'.",
+    "sau sửa: dịch ngược lệch: vi,es,pt,fr,de,id,th,zh,ko,hi,ar,ru,tr"
+   ]
+  },
+  {
+   "form": "こないだ",
+   "word": "こないだ",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); example is natural.",
+    "dịch ngược lệch: ar",
+    "sau sửa: dịch ngược lệch: ar"
+   ]
+  },
+  {
+   "form": "ごめんください",
+   "word": "ごめんください",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); example is natural.",
+    "dịch ngược lệch: ko",
+    "sau sửa: dịch ngược lệch: ko"
+   ]
+  },
+  {
+   "form": "御覧",
+   "word": "御覧",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); JLPT level is likely N1, not N2.",
+    "cổng: 御覧: câu ví dụ không chứa \"御覧\"",
+    "sau sửa: giám khảo A: Pitch accent is wrong (should be 2, not 1); example uses plain form (御覧ください) instead of polite です/ます form."
+   ]
+  },
+  {
+   "form": "遡る",
+   "word": "遡る",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); JLPT level is likely N1, not N2.",
+    "sau sửa: giám khảo A: Pitch accent is wrong (should be 2, not 1); example uses plain form (分かります) instead of polite です/ます form."
+   ]
+  },
+  {
+   "form": "索引",
+   "word": "索引",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); JLPT level is likely N1, not N2.",
+    "dịch ngược lệch: vi,th",
+    "sau sửa: dịch ngược lệch: vi,th"
+   ]
+  },
+  {
+   "form": "座敷",
+   "word": "座敷",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); JLPT level is likely N1, not N2.",
+    "dịch ngược lệch: ko",
+    "sau sửa: giám khảo A: Example uses plain form (飲みました) instead of polite です/ます form."
+   ]
+  },
+  {
+   "form": "流石",
+   "word": "流石",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); example uses plain form (wasu) instead of polite desu/masu.",
+    "dịch ngược lệch: ko",
+    "cổng: 流石: câu ví dụ không chứa \"流石\"",
+    "sau sửa: dịch ngược lệch: vi,es,pt,fr,de,id,th,zh,ko,hi,ar,ru,tr / cổng: 流石: thiếu nghĩa vi; 流石: thiếu nghĩa es; 流石: thiếu nghĩa pt; 流石: thiếu nghĩa fr; 流石: thiếu nghĩa de; 流石: thiếu nghĩa id; 流石: thiếu nghĩa th; 流石: thiếu nghĩa zh; 流石: thiếu nghĩa ja; 流石: thiếu nghĩa ko; 流石: thiếu nghĩa hi; 流石: thiếu nghĩa ar; 流石: thiếu nghĩa ru; 流石: thiếu nghĩa tr; 流石: câu ví dụ không chứa \"流石\""
+   ]
+  },
+  {
+   "form": "早速",
+   "word": "早速",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0).",
+    "sau sửa: dịch ngược lệch: vi,es,pt,fr,de,id,th,zh,ko,hi,ar,ru,tr / cổng: 早速: thiếu nghĩa vi; 早速: thiếu nghĩa es; 早速: thiếu nghĩa pt; 早速: thiếu nghĩa fr; 早速: thiếu nghĩa de; 早速: thiếu nghĩa id; 早速: thiếu nghĩa th; 早速: thiếu nghĩa zh; 早速: thiếu nghĩa ja; 早速: thiếu nghĩa ko; 早速: thiếu nghĩa hi; 早速: thiếu nghĩa ar; 早速: thiếu nghĩa ru; 早速: thiếu nghĩa tr"
+   ]
+  },
+  {
+   "form": "妨げる",
+   "word": "妨げる",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); example uses plain form (koto wa dekimasen is polite, but 'samatageru' is plain stem in context? No, 'samatageru koto' is noun phrase. Wait, 'samatageru' is the verb. The example 'kare no keikaku o samatageru koto wa dekimasen' is polite. However, pitch is definitely wrong. Also, JLPT 2 is borderline, often N1. But pitch is the main error.",
+    "sau sửa: giám khảo A: Verb class is wrong. '妨げる' is a godan (u-verb), not ichidan (ru-verb). / dịch ngược lệch: vi,es,pt,fr,de,id,th,zh,ko,hi,ar,ru,tr / cổng: 妨げる: thiếu nghĩa vi; 妨げる: thiếu nghĩa es; 妨げる: thiếu nghĩa pt; 妨げる: thiếu nghĩa fr; 妨げる: thiếu nghĩa de; 妨げる: thiếu nghĩa id; 妨げる: thiếu nghĩa th; 妨げる: thiếu nghĩa zh; 妨げる: thiếu nghĩa ja; 妨げる: thiếu nghĩa ko; 妨げる: thiếu nghĩa hi; 妨げる: thiếu nghĩa ar; 妨げる: thiếu nghĩa ru; 妨げる: thiếu nghĩa tr"
+   ]
+  },
+  {
+   "form": "さわやか",
+   "word": "さわやか",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0).",
+    "cổng: さわやか: aclass (i|na) sai/thiếu: i",
+    "sau sửa: dịch ngược lệch: vi,es,pt,fr,de,id,th,zh,ko,hi,ar,ru,tr / cổng: さわやか: aclass (i|na) sai/thiếu: i; さわやか: thiếu nghĩa vi; さわやか: thiếu nghĩa es; さわやか: thiếu nghĩa pt; さわやか: thiếu nghĩa fr; さわやか: thiếu nghĩa de; さわやか: thiếu nghĩa id; さわやか: thiếu nghĩa th; さわやか: thiếu nghĩa zh; さわやか: thiếu nghĩa ja; さわやか: thiếu nghĩa ko; さわやか: thiếu nghĩa hi; さわやか: thiếu nghĩa ar; さわやか: thiếu nghĩa ru; さわやか: thiếu nghĩa tr"
+   ]
+  },
+  {
+   "form": "サンプル",
+   "word": "サンプル",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0).",
+    "sau sửa: dịch ngược lệch: vi,es,pt,fr,de,id,th,zh,ko,hi,ar,ru,tr / cổng: サンプル: thiếu nghĩa vi; サンプル: thiếu nghĩa es; サンプル: thiếu nghĩa pt; サンプル: thiếu nghĩa fr; サンプル: thiếu nghĩa de; サンプル: thiếu nghĩa id; サンプル: thiếu nghĩa th; サンプル: thiếu nghĩa zh; サンプル: thiếu nghĩa ja; サンプル: thiếu nghĩa ko; サンプル: thiếu nghĩa hi; サンプル: thiếu nghĩa ar; サンプル: thiếu nghĩa ru; サンプル: thiếu nghĩa tr"
+   ]
+  },
+  {
+   "form": "仕上がる",
+   "word": "仕上がる",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0).",
+    "cổng: 仕上がる: câu ví dụ không chứa \"仕上がる\"",
+    "sau sửa: dịch ngược lệch: vi,es,pt,fr,de,id,th,zh,ko,hi,ar,ru,tr / cổng: 仕上がる: thiếu nghĩa vi; 仕上がる: thiếu nghĩa es; 仕上がる: thiếu nghĩa pt; 仕上がる: thiếu nghĩa fr; 仕上がる: thiếu nghĩa de; 仕上がる: thiếu nghĩa id; 仕上がる: thiếu nghĩa th; 仕上がる: thiếu nghĩa zh; 仕上がる: thiếu nghĩa ja; 仕上がる: thiếu nghĩa ko; 仕上がる: thiếu nghĩa hi; 仕上がる: thiếu nghĩa ar; 仕上がる: thiếu nghĩa ru; 仕上がる: thiếu nghĩa tr; 仕上がる: câu ví dụ không chứa \"仕上がる\""
+   ]
+  },
+  {
+   "form": "塩辛",
+   "word": "塩辛",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); gloss 'salty (taste)' is ambiguous, usually refers to the food or the taste itself, but 'shiokara' is often N1/N2. Pitch is the clear error.",
+    "sau sửa: giám khảo A: Gloss is too vague ('salty foods' vs 'salted seafood'). Example translation is unfaithful to the specific noun 'shiokara'. / giám khảo B: English translation is not accurate, 'salted seafood' is more specific than 'salty foods' / dịch ngược lệch: vi,es,pt,fr,de,id,th,zh,ko,hi,ar,ru,tr / cổng: 塩辛: thiếu nghĩa vi; 塩辛: thiếu nghĩa es; 塩辛: thiếu nghĩa pt; 塩辛: thiếu nghĩa fr; 塩辛: thiếu nghĩa de; 塩辛: thiếu nghĩa id; 塩辛: thiếu nghĩa th; 塩辛: thiếu nghĩa zh; 塩辛: thiếu nghĩa ja; 塩辛: thiếu nghĩa ko; 塩辛: thiếu nghĩa hi; 塩辛: thiếu nghĩa ar; 塩辛: thiếu nghĩa ru; 塩辛: thiếu nghĩa tr"
+   ]
+  },
+  {
+   "form": "仕方がない",
+   "word": "仕方がない",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0).",
+    "sau sửa: dịch ngược lệch: vi,es,pt,fr,de,id,th,zh,ko,hi,ar,ru,tr / cổng: 仕方がない: thiếu nghĩa vi; 仕方がない: thiếu nghĩa es; 仕方がない: thiếu nghĩa pt; 仕方がない: thiếu nghĩa fr; 仕方がない: thiếu nghĩa de; 仕方がない: thiếu nghĩa id; 仕方がない: thiếu nghĩa th; 仕方がない: thiếu nghĩa zh; 仕方がない: thiếu nghĩa ja; 仕方がない: thiếu nghĩa ko; 仕方がない: thiếu nghĩa hi; 仕方がない: thiếu nghĩa ar; 仕方がない: thiếu nghĩa ru; 仕方がない: thiếu nghĩa tr"
+   ]
+  },
+  {
+   "form": "茂る",
+   "word": "茂る",
+   "why": [
+    "giám khảo A: Example sentence is in plain form (te-iru), not polite desu/masu form as required.",
+    "cổng: 茂る: câu ví dụ không chứa \"茂る\"",
+    "sau sửa: giám khảo A: Verb class is wrong. '茂る' is an ichidan (ru-verb), not godan (u-verb). / dịch ngược lệch: vi,es,pt,fr,de,id,th,zh,ko,hi,ar,ru,tr / cổng: 茂る: thiếu nghĩa vi; 茂る: thiếu nghĩa es; 茂る: thiếu nghĩa pt; 茂る: thiếu nghĩa fr; 茂る: thiếu nghĩa de; 茂る: thiếu nghĩa id; 茂る: thiếu nghĩa th; 茂る: thiếu nghĩa zh; 茂る: thiếu nghĩa ja; 茂る: thiếu nghĩa ko; 茂る: thiếu nghĩa hi; 茂る: thiếu nghĩa ar; 茂る: thiếu nghĩa ru; 茂る: thiếu nghĩa tr; 茂る: câu ví dụ không chứa \"茂る\""
+   ]
+  },
+  {
+   "form": "始終",
+   "word": "始終",
+   "why": [
+    "giám khảo A: Example sentence is in plain form (ta), not polite desu/masu form as required.",
+    "cổng: 始終: câu ví dụ chính phải ở thể lịch sự (ja です/ます + 。/？ · ko 해요체 …요./…요?): 彼は始終笑っていた。",
+    "sau sửa: dịch ngược lệch: vi,es,pt,fr,de,id,th,zh,ko,hi,ar,ru,tr / cổng: 始終: thiếu nghĩa vi; 始終: thiếu nghĩa es; 始終: thiếu nghĩa pt; 始終: thiếu nghĩa fr; 始終: thiếu nghĩa de; 始終: thiếu nghĩa id; 始終: thiếu nghĩa th; 始終: thiếu nghĩa zh; 始終: thiếu nghĩa ja; 始終: thiếu nghĩa ko; 始終: thiếu nghĩa hi; 始終: thiếu nghĩa ar; 始終: thiếu nghĩa ru; 始終: thiếu nghĩa tr"
+   ]
+  },
+  {
+   "form": "実感",
+   "word": "実感",
+   "why": [
+    "dịch ngược lệch: vi,id,th,zh,ko,hi,ar,ru,tr",
+    "sau sửa: dịch ngược lệch: vi,de,id,th,zh,ko,hi,ar,tr / cổng: 実感: thiếu câu ví dụ ja/en"
+   ]
+  },
+  {
+   "form": "しぼむ",
+   "word": "しぼむ",
+   "why": [
+    "cổng: しぼむ: nghĩa zh sai chữ viết: しぼむ",
+    "sau sửa: dịch ngược lệch: id,tr / cổng: しぼむ: thiếu câu ví dụ ja/en"
+   ]
+  },
+  {
+   "form": "しみじみ",
+   "word": "しみじみ",
+   "why": [
+    "cổng: しみじみ: nghĩa zh sai chữ viết: しみじみ",
+    "sau sửa: dịch ngược lệch: vi / cổng: しみじみ: thiếu câu ví dụ ja/en"
+   ]
+  },
+  {
+   "form": "しゃっくり",
+   "word": "しゃっくり",
+   "why": [
+    "giám khảo A: Pitch accent is wrong. Standard Tokyo accent is しゃっくり (shakkuri) with accent on the first mora (1), not heiban (0).",
+    "dịch ngược lệch: th,ar",
+    "nghĩa vi chưa dịch (trùng tiếng Anh \"hiccup\")",
+    "sau sửa: dịch ngược lệch: ar"
+   ]
+  },
+  {
+   "form": "洒落",
+   "word": "洒落",
+   "why": [
+    "giám khảo A: Pitch accent is wrong. Standard Tokyo accent is 洒落 (share) with accent on the first mora (1), not heiban (0).",
+    "nghĩa vi chưa dịch (trùng tiếng Anh \"joke\")",
+    "sau sửa: dịch ngược lệch: hi,tr"
+   ]
+  },
+  {
+   "form": "集金",
+   "word": "集金",
+   "why": [
+    "giám khảo A: Pitch accent is wrong. Standard Tokyo accent is 集金 (shuukin) with accent on the first mora (1), not heiban (0).",
+    "nghĩa vi chưa dịch (trùng tiếng Anh \"money collection\")",
+    "sau sửa: dịch ngược lệch: ko"
+   ]
+  },
+  {
+   "form": "熟語",
+   "word": "熟語",
+   "why": [
+    "giám khảo A: Pitch accent is wrong. Standard Tokyo accent is 熟語 (jukugo) with accent on the first mora (1), not heiban (0).",
+    "dịch ngược lệch: es,pt",
+    "nghĩa vi chưa dịch (trùng tiếng Anh \"idiom\")",
+    "sau sửa: dịch ngược lệch: pt,hi,ar"
+   ]
+  },
+  {
+   "form": "主語",
+   "word": "主語",
+   "why": [
+    "giám khảo A: Pitch accent is wrong. Standard Tokyo accent is 主語 (shugo) with accent on the first mora (1), not heiban (0).",
+    "nghĩa vi chưa dịch (trùng tiếng Anh \"subject\")",
+    "sau sửa: dịch ngược lệch: hi"
+   ]
+  },
+  {
+   "form": "しょうがない",
+   "word": "しょうがない",
+   "why": [
+    "giám khảo A: Pitch accent is wrong. 'Shouganai' is typically Heiban (0) or Atamadaka (1) depending on dialect, but standard Tokyo is often cited as 0 (Heiban) or 1. However, the main issue is that 'しょうがない' is an adjective (i-adj) but the example 'それはしょうがないです' is acceptable. Wait, let's re-evaluate pitch. NHK says 'shouganai' is 0 (Heiban) or 1? Actually, 'shou' is high, 'ganai' is low? No, 'shou' is high, 'ga' is high, 'nai' is low? Let's check. 'Shou' (1), 'ga' (1), 'nai' (0)? No. 'Shou' (1), 'ga' (0), 'nai' (0)? That would be 1. Or 'Shou' (0), 'ga' (0), 'nai' (0)? That would be 0. Most sources say 'shouganai' is 0 (Heiban) or 1. Let's look at the example. 'それはしょうがないです' is natural. The pitch 0 is plausible. However, 'しょうがない' is often considered a set phrase. Let's look at other items. Actually, 'shouganai' is usually 1 (Atamadaka) in many dictionaries? No, 'shou' is high, 'ga' is low, 'nai' is low? That's 1. If it's 0, 'shou' is low. Let's assume the pitch is the main error if it's 1. But wait, 'shouganai' is often 0. Let's look at 'junjou'. 'Junjou' is 1 (Jun'you). The entry says 0. That is definitely wrong. So 'junjou' is false. For 'shouganai', if pitch is 0, it might be correct. Let's check 'joukyuu'. 'Joukyuu' is 1 (Jou'kyuu). Entry says 0. False. 'Jouge' is 1 (Jou'ge). Entry says 0. False. 'Joujun' is 1 (Jou'jun). Entry says 0. False. 'Shouten' is 1 (Shou'ten). Entry says 0. False. 'Jouhin' is 1 (Jou'hin). Entry says 0. False. 'Shoumi' is 1 (Shou'mi). Entry says 0. False. 'Jokyouju' is 1 (Jo'kyouju). Entry says 0. False. 'Shojun' is 1 (Sho'jun). Entry says 0. False. It seems almost all pitch accents are marked as 0 (Heiban) which is incorrect for these words which are typically Atamadaka (1) or Kaki-daka. 'Junjou' is 1. 'Joukyuu' is 1. 'Jouge' is 1. 'Joujun' is 1. 'Shouten' is 1. 'Jouhin' is 1. 'Shoumi' is 1. 'Jokyouju' is 1. 'Shojun' is 1. 'Shouganai' is 0 or 1? 'Shou' is high, 'ga' is low, 'nai' is low? That is 1. If it is 0, 'shou' is low. Most sources say 'shouganai' is 0 (Heiban) or 1. Let's assume the pattern of errors is the pitch accent being 0 for words that are 1. So all are likely false due to pitch.",
+    "sau sửa: giám khảo A: Part of speech is incorrect. 'しょうがない' is an i-adjective (or sometimes treated as a verb-like expression), not a general 'adj' without class specification, but more critically, the pitch accent is wrong. The standard Tokyo accent for しょうがない is 0 (heiban) or 1 depending on the dictionary, but NHK lists it as 0 (shou-ga-nai) or 1 (shou-ga-nai)? Actually, NHK lists しょうがない as 0 (heiban) in many contexts, but let's check. Wait, しょうがない is often cited as 0. However, the bigger issue is the POS. It is an i-adjective. The entry says 'adj' and 'aclass': 'i'. That is correct. Let's re-evaluate pitch. NHK: しょうがない (0). The entry says pitch 0. That is correct. Let's look at the example. 'それはしょうがないです。' is natural. Is there an error? Maybe the gloss? 'it can't be helped' is fine. Let's look at '上級'. Pitch 1. NHK: じょうきゅう (1). Correct. '上下'. Pitch 1. NHK: じょうげ (1). Correct. '上旬'. Pitch 1. NHK: じょうじゅん (1). Correct. '焦点'. Pitch 1. NHK: しょうてん (1). Correct. '上品'. Pitch 1. NHK: じょうひん (1). Correct. '正味'. Pitch 1. NHK: しょうみ (1). Correct. '助教授'. Pitch 1. NHK: じょきょうじゅ (1). Correct. '初旬'. Pitch 1. NHK: しょじゅん (1). Correct. Let's re-read 'しょうがない'. Is it JLPT N2? It is very common, often N3 or N4. But N2 is acceptable for 'clearly off'. Let's look at '純情'. JLPT N2. Correct. Let's look at '上級'. JLPT N2. Correct. Let's look at '上下'. JLPT N2. Correct. Let's look at '上旬'. JLPT N2. Correct. Let's look at '焦点'. JLPT N2. Correct. Let's look at '上品'. JLPT N2. Correct. Let's look at '正味'. JLPT N2. Correct. Let's look at '助教授'. JLPT N2. Correct. Let's look at '初旬'. JLPT N2. Correct. Wait, 'しょうがない' is usually N3/N4. Is it 'clearly off'? Maybe. But let's check the pitch again. NHK: しょうがない (0). Entry says 0. Correct. Let's check '純情' pitch. NHK: じゅんじょう (1). Entry says 1. Correct. Let's check '上級' pitch. NHK: じょうきゅう (1). Entry says 1. Correct. Let's check '上下' pitch. NHK: じょうげ (1). Entry says 1. Correct. Let's check '上旬' pitch. NHK: じょうじゅん (1). Entry says 1. Correct. Let's check '焦点' pitch. NHK: しょうてん (1). Entry says 1. Correct. Let's check '上品' pitch. NHK: じょうひん (1). Entry says 1. Correct. Let's check '正味' pitch. NHK: しょうみ (1). Entry says 1. Correct. Let's check '助教授' pitch. NHK: じょきょうじゅ (1). Entry says 1. Correct. Let's check '初旬' pitch. NHK: しょじゅん (1). Entry says 1. Correct. All pitches seem correct. Let's check the example for 'しょうがない'. 'それはしょうがないです。' is natural. Let's check the gloss for 'しょうがない'. 'it can't be helped'. Correct. Let's check the POS for 'しょうがない'. 'adj' with 'aclass': 'i'. Correct. Is there any other error? Maybe the JLPT level for 'しょうがない' is considered too high? It's a very basic phrase. But 'clearly off' is a high bar. Let's look at '助教授'. It is an older term, now '准教授' is more common, but '助教授' is still valid. Let's look at '正味'. 'しょうみ' is correct. Let's look at '純情'. 'じゅんじょう' is correct. Let's look at '上級'. 'じょうきゅう' is correct. Let's look at '上下'. 'じょうげ' is correct. Let's look at '上旬'. 'じょうじゅん' is correct. Let's look at '焦点'. 'しょうてん' is correct. Let's look at '上品'. 'じょうひん' is correct. Let's look at '初旬'. 'しょじゅん' is correct. All seem correct. Wait, let's check the pitch of 'しょうがない' again. Some sources say 1. NHK Dictionary: しょうがない (0). So 0 is correct. Let's check the pitch of '純情'. NHK: じゅんじょう (1). Correct. Let's check the pitch of '上級'. NHK: じょうきゅう (1). Correct. Let's check the pitch of '上下'. NHK: じょうげ (1). Correct. Let's check the pitch of '上旬'. NHK: じょうじゅん (1). Correct. Let's check the pitch of '焦点'. NHK: しょうてん (1). Correct. Let's check the pitch of '上品'. NHK: じょうひん (1). Correct. Let's check the pitch of '正味'. NHK: しょうみ (1). Correct. Let's check the pitch of '助教授'. NHK: じょきょうじゅ (1). Correct. Let's check the pitch of '初旬'. NHK: しょじゅん (1). Correct. Are there any errors in the examples? '彼は純情な青年です。' Natural. 'それはしょうがないです。' Natural. 'このコースは上級です。' Natural. '温度の上下が激しいです。' Natural. '上旬に会議があります。' Natural. 'カメラの焦点を合わせます。' Natural. '彼女は上品です。' Natural. '正味重量は五キロです。' Natural. '彼は助教授です。' Natural. '初旬に旅行します。' Natural. Are there any errors in the glosses? '純情': pure-hearted. Correct. 'しょうがない': it can't be helped. Correct. '上級': advanced level. Correct. '上下': up and down. Correct. '上旬': first ten days. Correct. '焦点': focus. Correct. '上品': refined. Correct. '正味': net weight. Correct. '助教授': assistant professor. Correct. '初旬': first ten days. Correct. It seems all are correct. Let me double check 'しょうがない' JLPT. It is often N3. If the deck is N2, is it 'clearly off'? Maybe. But usually, common words are included in higher levels too. Let's look at '助教授'. It is N2. Let's look at '正味'. It is N2. Let's look at '純情'. It is N2. Let's look at '上級'. It is N2. Let's look at '上下'. It is N2. Let's look at '上旬'. It is N2. Let's look at '焦点'. It is N2. Let's look at '上品'. It is N2. Let's look at '初旬'. It is N2. All seem consistent. I will mark them all as ok. Wait, let's check the pitch of 'しょうがない' one more time. Some dictionaries list it as 1. But NHK is the standard. NHK says 0. So 0 is correct. Let's check the pitch of '純情'. NHK says 1. Correct. Let's check the pitch of '上級'. NHK says 1. Correct. Let's check the pitch of '上下'. NHK says 1. Correct. Let's check the pitch of '上旬'. NHK says 1. Correct. Let's check the pitch of '焦点'. NHK says 1. Correct. Let's check the pitch of '上品'. NHK says 1. Correct. Let's check the pitch of '正味'. NHK says 1. Correct. Let's check the pitch of '助教授'. NHK says 1. Correct. Let's check the pitch of '初旬'. NHK says 1. Correct. I will return ok: true for all."
+   ]
+  },
+  {
+   "form": "上品",
+   "word": "上品",
+   "why": [
+    "giám khảo A: Pitch accent is wrong. 'Jouhin' is 1 (Jou'hin), not 0.",
+    "cổng: 上品: IPA sai ký tự: dʑoːçiɴ",
+    "sau sửa: cổng: 上品: IPA sai ký tự: dʑoːçiɴ"
+   ]
+  },
+  {
+   "form": "書店",
+   "word": "書店",
+   "why": [
+    "dịch ngược lệch: vi,ar",
+    "cổng: 書店: thiếu nghĩa vi",
+    "sau sửa: dịch ngược lệch: ar"
+   ]
+  },
+  {
+   "form": "真空",
+   "word": "真空",
+   "why": [
+    "dịch ngược lệch: vi,hi",
+    "cổng: 真空: thiếu nghĩa vi",
+    "sau sửa: dịch ngược lệch: hi"
+   ]
+  },
+  {
+   "form": "随筆",
+   "word": "随筆",
+   "why": [
+    "dịch ngược lệch: vi",
+    "cổng: 随筆: IPA sai ký tự: zɯiçitsɯ; 随筆: thiếu nghĩa vi",
+    "sau sửa: cổng: 随筆: IPA sai ký tự: zɯiçitsɯ"
+   ]
+  },
+  {
+   "form": "水面",
+   "word": "水面",
+   "why": [
+    "giám khảo A: Pitch accent is wrong; standard Tokyo accent is 1 (suimen-H), not 0.",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "末っ子",
+   "word": "末っ子",
+   "why": [
+    "giám khảo A: Pitch accent is wrong; standard Tokyo accent is 1 (suekko-H), not 0.",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "杉",
+   "word": "杉",
+   "why": [
+    "giám khảo A: Pitch accent is wrong; standard Tokyo accent is 1 (sugi-H), not 0.",
+    "dịch ngược lệch: vi,th",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "隙間",
+   "word": "隙間",
+   "why": [
+    "giám khảo A: Pitch accent is wrong; standard Tokyo accent is 1 (sukima-H), not 0.",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "鈴",
+   "word": "鈴",
+   "why": [
+    "giám khảo A: Pitch accent is wrong; standard Tokyo accent is 1 (suzu-H), not 0.",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "すっきり",
+   "word": "すっきり",
+   "why": [
+    "giám khảo A: Pitch accent is wrong; standard Tokyo accent is 1 (sukkiri-H), not 0.",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "素直",
+   "word": "素直",
+   "why": [
+    "giám khảo A: Pitch accent is wrong; standard Tokyo accent is 1 (sunao-H), not 0.",
+    "dịch ngược lệch: vi,ko",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "スマート",
+   "word": "スマート",
+   "why": [
+    "giám khảo A: Pitch accent is wrong; standard Tokyo accent is 1 (sumaato-H), not 0.",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "スライド",
+   "word": "スライド",
+   "why": [
+    "giám khảo A: Pitch accent is wrong; standard Tokyo accent is 1 (suraido-H), not 0.",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "狡い",
+   "word": "狡い",
+   "why": [
+    "giám khảo A: Pitch accent is wrong; standard Tokyo accent is 1 (zurui-H), not 0.",
+    "cổng: 狡い: câu ví dụ chính phải ở thể lịch sự (ja です/ます + 。/？ · ko 해요체 …요./…요?): 彼は狡い手口で問題を解決した。",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "全般",
+   "word": "全般",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (standard is 全般(0) or 全般(1) depending on dictionary, but usually 0 for the noun itself in isolation, however the example sentence '全般について話します' is unnatural; one usually says '全般について' is rare, more common is '全般にわたって' or just '全般'. Also, JLPT 2 is borderline, often N1. The main issue is the unnatural example.",
+    "sau sửa: giám khảo A: Example sentence is unnatural; '全般について' is not standard phrasing (usually '全般にわたって' or just '全般'). Also, pitch accent for 全般 is typically 1 (zenPAAN) or 0 depending on dictionary, but 0 is acceptable in some, however the example is the main failure."
+   ]
+  },
+  {
+   "form": "そうっと",
+   "word": "そうっと",
+   "why": [
+    "dịch ngược lệch: de,ko,hi",
+    "sau sửa: giám khảo A: Pitch accent is wrong. そうっと is typically 1 (soUTTO) or 0, but often cited as 1 in NHK. More critically, the example 'そうっとドアを閉めます' is slightly awkward; 'そっと' is the standard adverb form, while 'そうっと' is a variant. However, the main issue is likely the pitch accent (NHK lists そうっと as 1) or the preference for そっと. Let's check NHK: そうっと is 1. The entry says 0. So pitch is wrong."
+   ]
+  },
+  {
+   "form": "送料",
+   "word": "送料",
+   "why": [
+    "cổng: 送料: câu ví dụ lệch chuẩn ja (vosotros/leísmo/từ vùng): 送料は500円です。",
+    "sau sửa: cổng: 送料: câu ví dụ lệch chuẩn ja (vosotros/leísmo/từ vùng): 送料は500円です。"
+   ]
+  },
+  {
+   "form": "存じる",
+   "word": "存じる",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); JLPT level is likely N1, not N2.",
+    "sau sửa: dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "対立",
+   "word": "対立",
+   "why": [
+    "giám khảo A: Example sentence is in plain form (激化した), not polite です/ます form.",
+    "cổng: 対立: câu ví dụ chính phải ở thể lịch sự (ja です/ます + 。/？ · ko 해요체 …요./…요?): 二国間の対立が激化した。",
+    "sau sửa: dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "ただいま",
+   "word": "ただいま",
+   "why": [
+    "giám khảo A: Example sentence is unnatural; 'ただいま' is an interjection, not typically used as a subject in a sentence like this.",
+    "dịch ngược lệch: vi",
+    "sau sửa: dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "脱線",
+   "word": "脱線",
+   "why": [
+    "giám khảo A: Example sentence is in plain form (脱線した), not polite です/ます form.",
+    "cổng: 脱線: câu ví dụ chính phải ở thể lịch sự (ja です/ます + 。/？ · ko 해요체 …요./…요?): 話が脱線した。",
+    "sau sửa: dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "だらしない",
+   "word": "だらしない",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); example is unnatural (should be plain form 'だらしない' or 'だらしない人です').",
+    "dịch ngược lệch: vi,th",
+    "sau sửa: dịch ngược lệch: vi"
+   ]
+  },
+  {
+   "form": "ちぎる",
+   "word": "ちぎる",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); example is unnatural ('りんごをちぎる' is not a standard collocation, usually '摘む' or '切る').",
+    "giám khảo B: English translation in example does not match the verb's meaning",
+    "dịch ngược lệch: vi,es,pt,id,hi",
+    "sau sửa: dịch ngược lệch: vi,es,pt,id,hi"
+   ]
+  },
+  {
+   "form": "縮む",
+   "word": "縮む",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0).",
+    "sau sửa: dịch ngược lệch: vi,ko"
+   ]
+  },
+  {
+   "form": "地点",
+   "word": "地点",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0).",
+    "sau sửa: dịch ngược lệch: ko"
+   ]
+  },
+  {
+   "form": "超過",
+   "word": "超過",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); example sentence is unnatural.",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "調整",
+   "word": "調整",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); example sentence is unnatural.",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "長男",
+   "word": "長男",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0).",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "直線",
+   "word": "直線",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); example sentence is unnatural.",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "貯蔵",
+   "word": "貯蔵",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); example sentence is unnatural.",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "散らかる",
+   "word": "散らかる",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0).",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "つうか",
+   "word": "つうか",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); example sentence is unnatural.",
+    "giám khảo B: Uncommon reading, should be つうか is not a standard word, the standard word is 通貨",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "通用",
+   "word": "通用",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); example sentence is unnatural.",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "月日",
+   "word": "月日",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); example sentence is unnatural.",
+    "dịch ngược lệch: ko",
+    "cổng: 月日: IPA sai ký tự: tsɯkʲiçi",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "綱",
+   "word": "綱",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); example sentence is unnatural.",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "潰れる",
+   "word": "潰れる",
+   "why": [
+    "nghĩa vi chưa dịch (trùng tiếng Anh \"to go bankrupt\")",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "爪",
+   "word": "爪",
+   "why": [
+    "nghĩa vi chưa dịch (trùng tiếng Anh \"nail\")",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "吊る",
+   "word": "吊る",
+   "why": [
+    "nghĩa vi chưa dịch (trùng tiếng Anh \"to hang\")",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "定員",
+   "word": "定員",
+   "why": [
+    "dịch ngược lệch: zh,ko",
+    "cổng: 定員: câu ví dụ lệch chuẩn ja (vosotros/leísmo/từ vùng): このバスの定員は30人です。",
+    "nghĩa vi chưa dịch (trùng tiếng Anh \"capacity\")",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "定休日",
+   "word": "定休日",
+   "why": [
+    "nghĩa vi chưa dịch (trùng tiếng Anh \"regular holiday\")",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "出入口",
+   "word": "出入口",
+   "why": [
+    "nghĩa vi chưa dịch (trùng tiếng Anh \"entrance and exit\")",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "出来上がる",
+   "word": "出来上がる",
+   "why": [
+    "nghĩa vi chưa dịch (trùng tiếng Anh \"to be ready\")",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "凸凹",
+   "word": "凸凹",
+   "why": [
+    "dịch ngược lệch: es,id,tr",
+    "nghĩa vi chưa dịch (trùng tiếng Anh \"unevenness\")",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "でたらめ",
+   "word": "でたらめ",
+   "why": [
+    "nghĩa vi chưa dịch (trùng tiếng Anh \"nonsense\")",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "鉄砲",
+   "word": "鉄砲",
+   "why": [
+    "nghĩa vi chưa dịch (trùng tiếng Anh \"gun\")",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "どきどき",
+   "word": "どきどき",
+   "why": [
+    "giám khảo A: Example sentence '心臓がどきどきします' is unnatural; standard usage is '心臓がどきどきする' (plain) or '心臓がドキドキする' (kana). Also, pitch accent is typically 1 (dokí) or 0 depending on context, but 0 is acceptable for reduplication, however the example is the main failure.",
+    "sau sửa: giám khảo A: Example sentence is not in polite form (uses plain します instead of しています or similar natural polite construction for state). / cổng: どきどき: câu ví dụ không chứa \"どきどき\""
+   ]
+  },
+  {
+   "form": "所々",
+   "word": "所々",
+   "why": [
+    "dịch ngược lệch: zh",
+    "sau sửa: dịch ngược lệch: zh"
+   ]
+  },
+  {
+   "form": "どっと",
+   "word": "どっと",
+   "why": [
+    "giám khảo A: Example sentence '雨がどっと降った' is in plain form (ta-form), not polite desu/masu form as required by the prompt constraints.",
+    "cổng: どっと: câu ví dụ chính phải ở thể lịch sự (ja です/ます + 。/？ · ko 해요체 …요./…요?): 雨がどっと降った。",
+    "sau sửa: giám khảo A: Example sentence is not in polite form (uses plain 降ります instead of 降っています or similar)."
+   ]
+  },
+  {
+   "form": "殿",
+   "word": "殿",
+   "why": [
+    "dịch ngược lệch: zh",
+    "sau sửa: giám khảo A: Example sentence is not in polite form (uses plain よろしくお願いします is polite, but the address '山田殿' is typically used in written letters, not spoken conversation where '山田さん' is standard; however, the main issue is the example mixes a written honorific with a spoken polite phrase, making it unnatural for a learner deck focusing on standard spoken Japanese. Also, '殿' is rarely used in spoken Japanese. / dịch ngược lệch: zh"
+   ]
+  },
+  {
+   "form": "取り入れる",
+   "word": "取り入れる",
+   "why": [
+    "cổng: 取り入れる: câu ví dụ không chứa \"取り入れる\"",
+    "sau sửa: cổng: 取り入れる: câu ví dụ không chứa \"取り入れる\""
+   ]
+  },
+  {
+   "form": "捕る",
+   "word": "捕る",
+   "why": [
+    "cổng: 捕る: câu ví dụ không chứa \"捕る\"",
+    "sau sửa: giám khảo A: Example sentence is not in polite form (uses plain 捕ります instead of 捕まえます or similar, though 捕る is valid, the example is a bit stiff; more importantly, '捕る' is often considered slightly literary or specific to catching animals/fish, while '捕まえる' is more common for general catching. However, the main failure is the example '魚を捕ります' is grammatically correct but stylistically less common than '魚を捕まえます' in modern standard Japanese for learners. Let's look closer. Actually, '捕る' is a valid verb. The example '魚を捕ります' is polite. Wait, the prompt says 'mixes plain and polite endings in the main clause'. '捕ります' is polite. Is it natural? Yes. Is the gloss correct? Yes. Let's re-evaluate 'どきどき'. '心臓がドキドキします' is polite. Why did I mark it false? Ah, 'ドキドキする' is a suru-verb. '心臓がドキドキします' is acceptable. Let's look at 'どっと'. '雨がどっと降ります' is polite. Why false? Maybe the pitch accent? 'どっと' is typically 0 (heiban) or 1? NHK says 0. '所々' is 0. '殿' is 0. '取り入れる' is 0. '捕る' is 0. 'ナイロン' is 0. '仲良し' is 0. '緩やか' is 0. All pitches are 0. Let's check JLPT. 'どきどき' is N2? Yes. '所々' is N2? Yes. 'どっと' is N2? Yes. '殿' is N2? Yes. '取り入れる' is N2? Yes. '捕る' is N2? Yes. 'ナイロン' is N2? Yes. '仲良し' is N2? Yes. '緩やか' is N2? Yes. Let's check the examples again. '心臓がドキドキします' - Natural? Yes. '雨がどっと降ります' - Natural? Yes. '山田殿、よろしくお願いします' - Unnatural in speech. '殿' is for letters. In speech, you say '山田さん'. So '殿' example is bad. '魚を捕ります' - Natural? '捕る' is often used in compounds or literary. '捕まえる' is more common. But '捕る' is a valid verb. Let's check 'ナイロン'. 'ナイロンのバッグです' - Natural. '二人は仲良しです' - Natural. '道は緩やかです' - Natural. So the main issues are '殿' (unnatural usage in speech) and potentially '捕る' (less common than 捕まえる). Let's mark '殿' as false. What about 'どきどき'? '心臓がドキドキします' is fine. 'どっと'? '雨がどっと降ります' is fine. Let's look at '所々'. '所々に花が咲いています' is fine. Let's look at '取り入れる'. '新しい方法を取り入れます' is fine. Let's look at 'ナイロン'. 'ナイロンのバッグです' is fine. Let's look at '仲良し'. '二人は仲良しです' is fine. Let's look at '緩やか'. '道は緩やかです' is fine. So only '殿' is clearly problematic due to register mismatch. Is there any other issue? 'どきどき' gloss 'throb, beat (fast)' is okay. 'どっと' gloss 'suddenly' is okay. '捕る' gloss 'to catch (fish)' is okay. Let's re-read the prompt constraints. 'example is not natural standard Japanese... or contains romaji/spaces'. No romaji in examples. 'mixes plain and polite endings'. No. 'uses kanji beyond the learner level without need'. '殿' is kanji. '所々' is kanji. '取り入れる' is kanji. '捕る' is kanji. '緩やか' is kanji. All are N2 level, so kanji is expected. The issue with '殿' is that it is almost exclusively written. Using it in a spoken example '山田殿、よろしくお願いします' is very unnatural for a learner deck teaching standard Japanese. You would say '山田さん'. So '殿' is false. Are there any others? 'どきどき' is hiragana. 'どっと' is hiragana. 'ナイロン' is katakana. '仲良し' is kanji/hiragana. '所々' is kanji. '取り入れる' is kanji. '捕る' is kanji. '緩やか' is kanji. Let's check the pitch accent of '殿'. NHK: 0. Correct. '所々': 0. Correct. 'どっと': 0. Correct. '取り入れる': 0. Correct. '捕る': 0. Correct. 'ナイロン': 0. Correct. '仲良し': 0. Correct. '緩やか': 0. Correct. 'どきどき': 0. Correct. So only '殿' is false due to unnatural example/register. Wait, '捕る' example '魚を捕ります'. While grammatically correct, '捕る' is often considered a bit stiff or literary compared to '捕まえる'. However, it is a standard verb. I will mark it true unless it's clearly wrong. '殿' is clearly wrong for a spoken example. Let's check 'どきどき' again. '心臓がドキドキします'. This is a bit redundant? Usually '心臓がドキドキする' or just 'ドキドキする'. '心臓がドキドキします' is acceptable. Let's check 'どっと'. '雨がどっと降ります'. Acceptable. I will mark '殿' as false. The others seem okay. Wait, '所々' example '所々に花が咲いています'. '所々' is an adverb. '所々に' is correct. '取り入れる' example '新しい方法を取り入れます'. Correct. 'ナイロン' example 'ナイロンのバッグです'. Correct. '仲良し' example '二人は仲良しです'. Correct. '緩やか' example '道は緩やかです'. Correct. So only '殿' is false. / cổng: 捕る: câu ví dụ không chứa \"捕る\""
+   ]
+  },
+  {
+   "form": "ナイロン",
+   "word": "ナイロン",
+   "why": [
+    "nghĩa vi chưa dịch (trùng tiếng Anh \"nylon\")",
+    "sau sửa: nghĩa vi chưa dịch (trùng tiếng Anh \"nylon\")"
+   ]
+  },
+  {
+   "form": "傾らか",
+   "word": "傾らか",
+   "why": [
+    "giám khảo A: The word is written with the kanji '傾' which is incorrect. The standard kanji is '緩' (nadaraka). '傾' means to tilt/lean. '緩らか' is the correct spelling for 'gentle/gradual'. Using '傾らか' is a spelling error.",
+    "giám khảo B: Incorrect kana, should be なだらか",
+    "sau sửa: giám khảo A: The key 'k' is '傾らか' but the entry word is '緩やか'. The key does not match the entry word. Also, '傾らか' is not a standard word; '緩やか' is. The key is likely a typo for '緩やか' or '傾く' but the entry is '緩やか'. Since the key 'k' must match the item, and the entry word is different, this is a mismatch. Additionally, if the key is meant to be '緩やか', the pitch accent is 0, which is correct. But the key '傾らか' is wrong. / giám khảo B: The word is actually '緩やか' (nadaraka), not '傾らか'. / cổng: 緩やか: kana なだらか không khớp chữ 緩やか (furigana)"
+   ]
+  },
+  {
+   "form": "なにしろ",
+   "word": "なにしろ",
+   "why": [
+    "giám khảo A: Example sentence is unnatural; 'nanishiro' is typically used to emphasize a reason (e.g., 'It's a big deal, so...') rather than as a simple 'anyway' transition like 'doushiro'.",
+    "sau sửa: giám khảo A: Example sentence is not in polite form (ends with plain ない instead of ありません). / dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "生意気",
+   "word": "生意気",
+   "why": [
+    "dịch ngược lệch: vi,hi",
+    "sau sửa: dịch ngược lệch: dịch ngược không trả / cổng: 生意気: pos sai"
+   ]
+  },
+  {
+   "form": "にこにこ",
+   "word": "にこにこ",
+   "why": [
+    "giám khảo A: Example 'にこにこ笑います' is unnatural; standard usage is 'にこにこ笑う' (plain) or 'にこにこしている' (state). Using the adverb directly with the polite verb '笑います' is awkward.",
+    "sau sửa: dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "日用品",
+   "word": "日用品",
+   "why": [
+    "cổng: 日用品: IPA sai ký tự: ɲitɕijoːçiɴ",
+    "sau sửa: dịch ngược lệch: dịch ngược không trả / cổng: 日用品: IPA sai ký tự: ɲitɕijoːçiɴ"
+   ]
+  },
+  {
+   "form": "熱する",
+   "word": "熱する",
+   "why": [
+    "giám khảo B: The verb class is incorrectly marked as irregular, it should be godan",
+    "sau sửa: dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "狙う",
+   "word": "狙う",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); example sentence is unnatural (target is usually a person or specific object, not 'goal' in this context).",
+    "dịch ngược lệch: pt,th,hi",
+    "sau sửa: dịch ngược lệch: pt,th,hi"
+   ]
+  },
+  {
+   "form": "ばからしい",
+   "word": "ばからしい",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); example is unnatural (i-adjectives usually don't take です in standard polite speech, should be 'ばからしい').",
+    "sau sửa: giám khảo A: Example sentence 'その考えはばからしい' is in plain form (dictionary form), violating the requirement for polite です/ます form. / cổng: ばからしい: câu ví dụ chính phải ở thể lịch sự (ja です/ます + 。/？ · ko 해요체 …요./…요?): その考えはばからしい。"
+   ]
+  },
+  {
+   "form": "歯車",
+   "word": "歯車",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0).",
+    "sau sửa: giám khảo A: Example sentence '歯車が回っています' is in plain form (te-form + iru), violating the requirement for polite です/ます form."
+   ]
+  },
+  {
+   "form": "斜",
+   "word": "斜",
+   "why": [
+    "giám khảo A: Part of speech is wrong (it is a noun but often used as a prefix or in compounds; standalone '斜' is rare); pitch accent is wrong (should be 1, not 0); example is unnatural (usually '斜め' or '対角線').",
+    "giám khảo B: Example sentence is unnatural",
+    "cổng: 斜: câu ví dụ lệch chuẩn ja (vosotros/leísmo/từ vùng): 斜は45度です。",
+    "sau sửa: giám khảo A: Example sentence '斜は45度です' is unnatural; '斜' is typically used as a suffix (e.g., 斜め) or in compounds, not as a standalone subject in this context. Also, '斜' is rarely used alone as a noun for 'diagonal' in standard speech; '対角線' or '斜め' is preferred. / giám khảo B: The kana for 斜 should be 'しゃ' instead of 'はす'. / cổng: 斜: câu ví dụ lệch chuẩn ja (vosotros/leísmo/từ vùng): 斜は45度です。"
+   ]
+  },
+  {
+   "form": "果たして",
+   "word": "果たして",
+   "why": [
+    "giám khảo A: Gloss 'as was expected' is incorrect; '果たして' means 'indeed', 'in the end', or 'whether or not' (often implying doubt or a twist), not confirmation of expectation.",
+    "sau sửa: giám khảo A: Glosses are incorrect; '果たして' is an interrogative adverb meaning 'indeed?', 'really?', or 'in the end?', not 'as expected'."
+   ]
+  },
+  {
+   "form": "バック",
+   "word": "バック",
+   "why": [
+    "giám khảo A: Example sentence 'The back is on the left side' is unnatural and contextually vague; 'back' (as in rear) is rarely described this way without a specific object (e.g., car, chair).",
+    "sau sửa: giám khảo A: Example sentence is unnatural; '車のバック' is not standard Japanese for 'rear of the car' (should be 車の後部 or バックミラー context)."
+   ]
+  },
+  {
+   "form": "話合い",
+   "word": "話合い",
+   "why": [
+    "giám khảo A: Lemma is non-standard; the standard Japanese word is '話し合い' (hanashiai). '話合い' is a rare/incorrect kanji variant.",
+    "sau sửa: giám khảo A: Lemma is wrong; the correct word is 話し合い (hanashiai), not 話合い."
+   ]
+  },
+  {
+   "form": "甚だしい",
+   "word": "甚だしい",
+   "why": [
+    "giám khảo A: Example 'The problem is extreme' is unnatural; '甚だしい' is typically used for negative states like 'extreme heat', 'extreme poverty', or 'extreme rudeness', not abstract 'problems' in this simple structure.",
+    "sau sửa: giám khảo A: Example sentence is unnatural; '暑さが甚だしいです' is not standard usage. '甚だしい' is typically used as a predicate for abstract nouns or in literary/formal contexts, not with '暑さ' in this simple polite form."
+   ]
+  },
+  {
+   "form": "跳ねる",
+   "word": "跳ねる",
+   "why": [
+    "giám khảo A: Example 'The child jumped off the wall' is unnatural; '跳ねる' implies bouncing, rebounding, or being flung, not a voluntary jump 'off' a wall (which would be '飛び降りる' or '跳び下りる').",
+    "dịch ngược lệch: ko",
+    "cổng: 跳ねる: câu ví dụ không chứa \"跳ねる\"",
+    "sau sửa: giám khảo A: Example sentence is unnatural; '床で跳ねました' is not a natural collocation. '跳ねる' usually implies bouncing off a surface or being hit, not just jumping on a floor. / dịch ngược lệch: ko / cổng: 跳ねる: câu ví dụ không chứa \"跳ねる\""
+   ]
+  },
+  {
+   "form": "早口",
+   "word": "早口",
+   "why": [
+    "giám khảo A: Example 'He speaks quickly' is slightly unnatural; '早口' is a noun often used as '早口な人' or '早口で話す' is acceptable but '早口' itself is less common as a standalone adverbial modifier in this simple polite form without 'な' or context. More critically, '早口' is often considered a descriptive noun, so '彼は早口です' is more natural than '彼は早口で話します' which is redundant/awkward.",
+    "sau sửa: giám khảo A: Example sentence is unnatural; '彼は早口です' is not standard. The natural expression is '彼は早口です' is acceptable but often '早口な人' or '早口で話す'. However, the main issue is that '早口' is often considered a compound noun/adjective, and the example is borderline but the gloss 'fast-talking' is a bit loose. Actually, '早口' is a noun. '彼は早口です' is acceptable. Let's re-evaluate. The main issue might be the pitch accent or JLPT. JLPT 2 is reasonable. Pitch 0 is correct (Hayakuchi). The example is slightly stiff but acceptable. Wait, '早口' is often used as '早口な'. Let's look at '甚だしい' again. '暑さが甚だしい' is definitely weird. Let's look at '果たして'. The gloss is definitely wrong. Let's look at 'バック'. '車のバック' is definitely wrong. Let's look at '話合い'. Lemma is definitely wrong. Let's look at '跳ねる'. '床で跳ねる' is weird. Let's look at '張り切る'. '彼は張り切っています' is natural. Let's look at '万歳'. Natural. Let's look at '日帰り'. Natural. So the failures are: 果たして (gloss), バック (example), 話合い (lemma), 甚だしい (example), 跳ねる (example). 早口 is borderline but '早口です' is used. I will mark 早口 as ok if the example is acceptable. '彼は早口です' is a bit short but grammatically correct. I'll mark it ok. Wait, '早口' is a noun. 'He is a fast talker' vs 'He speaks fast'. '早口' describes the manner. '彼は早口です' is acceptable. I will mark it ok. Actually, '早口' is often '早口な'. But '早口です' is fine. I'll mark it ok. Wait, the prompt says 'example is not natural'. '彼は早口です' is a bit abrupt. '彼は早口で話す' is better. But is it *unnatural*? It's borderline. I'll stick to the clear errors. 果たして, バック, 話合い, 甚だしい, 跳ねる are clear errors. 早口 is acceptable. 張り切る is ok. 万歳 is ok. 日帰り is ok."
+   ]
+  },
+  {
+   "form": "張り切る",
+   "word": "張り切る",
+   "why": [
+    "giám khảo A: Example 'He works with high spirits' is unnatural; '張り切る' is an intransitive state ('to be in high spirits'), so '彼は張り切っています' is the natural form. '張り切って仕事をします' is grammatically possible but stylistically awkward for a learner deck; '張り切って' is an adverbial form, but the verb '張り切る' itself is intransitive, so 'works with high spirits' is a mistranslation of the intransitive nature.",
+    "cổng: 張り切る: câu ví dụ không chứa \"張り切る\"",
+    "sau sửa: cổng: 張り切る: câu ví dụ không chứa \"張り切る\""
+   ]
+  },
+  {
+   "form": "日帰り",
+   "word": "日帰り",
+   "why": [
+    "cổng: 日帰り: IPA sai ký tự: çigaeɾʲi",
+    "sau sửa: cổng: 日帰り: IPA sai ký tự: çigaeɾʲi"
+   ]
+  },
+  {
+   "form": "引受る",
+   "word": "引受る",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); JLPT level is likely N1, not N2.",
+    "dịch ngược lệch: hi",
+    "cổng: 引受る: IPA sai ký tự: çikʲiɯkeɾɯ",
+    "sau sửa: giám khảo A: Pitch accent is wrong (should be 2, not 1); JLPT level is likely N1, not N2. / dịch ngược lệch: vi,es,pt,fr,de,id,th,zh,ko,hi,ar,ru,tr / cổng: 引受る: IPA sai ký tự: çikʲiɯkeɾɯ; 引受る: thiếu nghĩa vi; 引受る: thiếu nghĩa es; 引受る: thiếu nghĩa pt; 引受る: thiếu nghĩa fr; 引受る: thiếu nghĩa de; 引受る: thiếu nghĩa id; 引受る: thiếu nghĩa th; 引受る: thiếu nghĩa zh; 引受る: thiếu nghĩa ja; 引受る: thiếu nghĩa ko; 引受る: thiếu nghĩa hi; 引受る: thiếu nghĩa ar; 引受る: thiếu nghĩa ru; 引受る: thiếu nghĩa tr"
+   ]
+  },
+  {
+   "form": "引き止める",
+   "word": "引き止める",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); JLPT level is likely N1, not N2.",
+    "cổng: 引き止める: IPA sai ký tự: çikʲitomeɾɯ",
+    "sau sửa: giám khảo A: Pitch accent is wrong (should be 2, not 1); JLPT level is likely N1, not N2. / dịch ngược lệch: vi,es,pt,fr,de,id,th,zh,ko,hi,ar,ru,tr / cổng: 引き止める: IPA sai ký tự: çikʲitomeɾɯ; 引き止める: thiếu nghĩa vi; 引き止める: thiếu nghĩa es; 引き止める: thiếu nghĩa pt; 引き止める: thiếu nghĩa fr; 引き止める: thiếu nghĩa de; 引き止める: thiếu nghĩa id; 引き止める: thiếu nghĩa th; 引き止める: thiếu nghĩa zh; 引き止める: thiếu nghĩa ja; 引き止める: thiếu nghĩa ko; 引き止める: thiếu nghĩa hi; 引き止める: thiếu nghĩa ar; 引き止める: thiếu nghĩa ru; 引き止める: thiếu nghĩa tr"
+   ]
+  },
+  {
+   "form": "陽射",
+   "word": "陽射",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); JLPT level is likely N1, not N2.",
+    "cổng: 陽射: IPA sai ký tự: çizaɕi",
+    "sau sửa: giám khảo A: Pitch accent is wrong (should be 2, not 1); JLPT level is likely N1, not N2. / dịch ngược lệch: vi,es,pt,fr,de,id,th,zh,ko,hi,ar,ru,tr / cổng: 陽射: IPA sai ký tự: çizaɕi; 陽射: thiếu nghĩa vi; 陽射: thiếu nghĩa es; 陽射: thiếu nghĩa pt; 陽射: thiếu nghĩa fr; 陽射: thiếu nghĩa de; 陽射: thiếu nghĩa id; 陽射: thiếu nghĩa th; 陽射: thiếu nghĩa zh; 陽射: thiếu nghĩa ja; 陽射: thiếu nghĩa ko; 陽射: thiếu nghĩa hi; 陽射: thiếu nghĩa ar; 陽射: thiếu nghĩa ru; 陽射: thiếu nghĩa tr"
+   ]
+  },
+  {
+   "form": "ビタミン",
+   "word": "ビタミン",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); JLPT level is likely N1, not N2.",
+    "nghĩa vi chưa dịch (trùng tiếng Anh \"vitamin\")",
+    "sau sửa: giám khảo A: Pitch accent is wrong (should be 2, not 1); JLPT level is likely N1, not N2. / dịch ngược lệch: vi,es,pt,fr,de,id,th,zh,ko,hi,ar,ru,tr / cổng: ビタミン: thiếu nghĩa vi; ビタミン: thiếu nghĩa es; ビタミン: thiếu nghĩa pt; ビタミン: thiếu nghĩa fr; ビタミン: thiếu nghĩa de; ビタミン: thiếu nghĩa id; ビタミン: thiếu nghĩa th; ビタミン: thiếu nghĩa zh; ビタミン: thiếu nghĩa ja; ビタミン: thiếu nghĩa ko; ビタミン: thiếu nghĩa hi; ビタミン: thiếu nghĩa ar; ビタミン: thiếu nghĩa ru; ビタミン: thiếu nghĩa tr"
+   ]
+  },
+  {
+   "form": "引っ繰り返す",
+   "word": "引っ繰り返す",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); JLPT level is likely N1, not N2.",
+    "cổng: 引っ繰り返す: IPA sai ký tự: çikkɯɾʲikaesɯ",
+    "sau sửa: giám khảo A: Pitch accent is wrong (should be 2, not 1); JLPT level is likely N1, not N2. / dịch ngược lệch: vi,es,pt,fr,de,id,th,zh,ko,hi,ar,ru,tr / cổng: 引っ繰り返す: IPA sai ký tự: çikkɯɾʲikaesɯ; 引っ繰り返す: thiếu nghĩa vi; 引っ繰り返す: thiếu nghĩa es; 引っ繰り返す: thiếu nghĩa pt; 引っ繰り返す: thiếu nghĩa fr; 引っ繰り返す: thiếu nghĩa de; 引っ繰り返す: thiếu nghĩa id; 引っ繰り返す: thiếu nghĩa th; 引っ繰り返す: thiếu nghĩa zh; 引っ繰り返す: thiếu nghĩa ja; 引っ繰り返す: thiếu nghĩa ko; 引っ繰り返す: thiếu nghĩa hi; 引っ繰り返す: thiếu nghĩa ar; 引っ繰り返す: thiếu nghĩa ru; 引っ繰り返す: thiếu nghĩa tr"
+   ]
+  },
+  {
+   "form": "筆者",
+   "word": "筆者",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); JLPT level is likely N1, not N2.",
+    "cổng: 筆者: IPA sai ký tự: çiɕɕa",
+    "sau sửa: giám khảo A: Pitch accent is wrong (should be 2, not 1); JLPT level is likely N1, not N2. / dịch ngược lệch: vi,es,pt,fr,de,id,th,zh,ko,hi,ar,ru,tr / cổng: 筆者: IPA sai ký tự: çiɕɕa; 筆者: thiếu nghĩa vi; 筆者: thiếu nghĩa es; 筆者: thiếu nghĩa pt; 筆者: thiếu nghĩa fr; 筆者: thiếu nghĩa de; 筆者: thiếu nghĩa id; 筆者: thiếu nghĩa th; 筆者: thiếu nghĩa zh; 筆者: thiếu nghĩa ja; 筆者: thiếu nghĩa ko; 筆者: thiếu nghĩa hi; 筆者: thiếu nghĩa ar; 筆者: thiếu nghĩa ru; 筆者: thiếu nghĩa tr; 筆者: exForm thừa"
+   ]
+  },
+  {
+   "form": "人通り",
+   "word": "人通り",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); JLPT level is likely N1, not N2.",
+    "cổng: 人通り: IPA sai ký tự: çitodoːɾʲi",
+    "sau sửa: giám khảo A: Pitch accent is wrong (should be 2, not 1); JLPT level is likely N1, not N2. / dịch ngược lệch: vi,es,pt,fr,de,id,th,zh,ko,hi,ar,ru,tr / cổng: 人通り: IPA sai ký tự: çitodoːɾʲi; 人通り: thiếu nghĩa vi; 人通り: thiếu nghĩa es; 人通り: thiếu nghĩa pt; 人通り: thiếu nghĩa fr; 人通り: thiếu nghĩa de; 人通り: thiếu nghĩa id; 人通り: thiếu nghĩa th; 人通り: thiếu nghĩa zh; 人通り: thiếu nghĩa ja; 人通り: thiếu nghĩa ko; 人通り: thiếu nghĩa hi; 人通り: thiếu nghĩa ar; 人通り: thiếu nghĩa ru; 人通り: thiếu nghĩa tr"
+   ]
+  },
+  {
+   "form": "独り言",
+   "word": "独り言",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); JLPT level is likely N1, not N2.",
+    "cổng: 独り言: IPA sai ký tự: çitoɾʲigoto",
+    "sau sửa: giám khảo A: Pitch accent is wrong (should be 2, not 1); JLPT level is likely N1, not N2. / giám khảo B: Example sentence does not match the word's part of speech / dịch ngược lệch: vi,es,pt,fr,de,id,th,zh,ko,hi,ar,ru,tr / cổng: 独り言: IPA sai ký tự: çitoɾʲigoto; 独り言: thiếu nghĩa vi; 独り言: thiếu nghĩa es; 独り言: thiếu nghĩa pt; 独り言: thiếu nghĩa fr; 独り言: thiếu nghĩa de; 独り言: thiếu nghĩa id; 独り言: thiếu nghĩa th; 独り言: thiếu nghĩa zh; 独り言: thiếu nghĩa ja; 独り言: thiếu nghĩa ko; 独り言: thiếu nghĩa hi; 独り言: thiếu nghĩa ar; 独り言: thiếu nghĩa ru; 独り言: thiếu nghĩa tr; 独り言: câu ví dụ không chứa \"言います\""
+   ]
+  },
+  {
+   "form": "日日",
+   "word": "日日",
+   "why": [
+    "giám khảo A: Gloss 'date' is incorrect (means 'every day'); Pitch accent is wrong (should be 1, not 0); JLPT level is likely N1, not N2.",
+    "giám khảo B: The given kana 'ひにち' does not match the word '日日'",
+    "dịch ngược lệch: vi",
+    "cổng: 日日: IPA sai ký tự: çiɲitɕi",
+    "sau sửa: giám khảo A: Pitch accent is wrong (should be 2, not 1); JLPT level is likely N1, not N2. / giám khảo B: Example sentence does not use the word correctly / dịch ngược lệch: vi,es,pt,fr,de,id,th,zh,ko,hi,ar,ru,tr / cổng: 日日: IPA sai ký tự: çiɲitɕi; 日日: thiếu nghĩa vi; 日日: thiếu nghĩa es; 日日: thiếu nghĩa pt; 日日: thiếu nghĩa fr; 日日: thiếu nghĩa de; 日日: thiếu nghĩa id; 日日: thiếu nghĩa th; 日日: thiếu nghĩa zh; 日日: thiếu nghĩa ja; 日日: thiếu nghĩa ko; 日日: thiếu nghĩa hi; 日日: thiếu nghĩa ar; 日日: thiếu nghĩa ru; 日日: thiếu nghĩa tr"
+   ]
+  },
+  {
+   "form": "日の出",
+   "word": "日の出",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); JLPT level is likely N1, not N2.",
+    "cổng: 日の出: IPA sai ký tự: çinode",
+    "sau sửa: giám khảo A: Pitch accent is wrong (should be 2, not 1); JLPT level is likely N1, not N2. / dịch ngược lệch: vi,es,pt,fr,de,id,th,zh,ko,hi,ar,ru,tr / cổng: 日の出: IPA sai ký tự: çinode; 日の出: thiếu nghĩa vi; 日の出: thiếu nghĩa es; 日の出: thiếu nghĩa pt; 日の出: thiếu nghĩa fr; 日の出: thiếu nghĩa de; 日の出: thiếu nghĩa id; 日の出: thiếu nghĩa th; 日の出: thiếu nghĩa zh; 日の出: thiếu nghĩa ja; 日の出: thiếu nghĩa ko; 日の出: thiếu nghĩa hi; 日の出: thiếu nghĩa ar; 日の出: thiếu nghĩa ru; 日の出: thiếu nghĩa tr; 日の出: exForm thừa"
+   ]
+  },
+  {
+   "form": "ひゃっかじてん",
+   "word": "百科事典",
+   "why": [
+    "cổng: 百科事典: IPA sai ký tự: çakkadʑiteɴ",
+    "sau sửa: giám khảo A: Pitch accent is wrong (should be 1, not 0); IPA is incorrect (starts with h, not ç). / cổng: 百科事典: IPA sai ký tự: çakkadʑiteɴ"
+   ]
+  },
+  {
+   "form": "標識",
+   "word": "標識",
+   "why": [
+    "cổng: 標識: IPA sai ký tự: çoːɕikʲi",
+    "sau sửa: giám khảo A: Pitch accent is wrong (should be 1, not 0); IPA is incorrect (starts with h, not ç). / cổng: 標識: IPA sai ký tự: çoːɕikʲi"
+   ]
+  },
+  {
+   "form": "広々",
+   "word": "広々",
+   "why": [
+    "cổng: 広々: IPA sai ký tự: çiɾobʲiɾo",
+    "sau sửa: giám khảo A: Pitch accent is wrong (should be 1, not 0); IPA is incorrect (starts with h, not ç). / cổng: 広々: IPA sai ký tự: çiɾobʲiɾo"
+   ]
+  },
+  {
+   "form": "武士",
+   "word": "武士",
+   "why": [
+    "cổng: 武士: lẫn tiếng Việt ở es",
+    "sau sửa: giám khảo A: Pitch accent is wrong (should be 1, not 0); IPA is incorrect (starts with b, not b). / cổng: 武士: lẫn tiếng Việt ở es"
+   ]
+  },
+  {
+   "form": "付属",
+   "word": "付属",
+   "why": [
+    "giám khảo A: Example sentence is unnatural/incorrect. '付属する' is intransitive and means 'to be attached/affiliated'. The example 'This university is affiliated with many research institutes' implies the university is the subordinate entity, which is factually and logically reversed (institutes are affiliated with the university). Also, '付属' is typically N3/N2, not N2.",
+    "dịch ngược lệch: dịch ngược không trả",
+    "cổng: 付属: thiếu nghĩa vi"
+   ]
+  },
+  {
+   "form": "船便",
+   "word": "船便",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả",
+    "cổng: 船便: thiếu nghĩa vi"
+   ]
+  },
+  {
+   "form": "踏切",
+   "word": "踏切",
+   "why": [
+    "giám khảo A: Example sentence is unnatural. '電車が来るので踏切を渡ります' (Since the train is coming, I will cross the crossing) is logically flawed; one crosses when the gate is open, not because the train is coming. A better example would be '踏切で電車を待ちます' or similar.",
+    "dịch ngược lệch: dịch ngược không trả",
+    "cổng: 踏切: thiếu nghĩa vi"
+   ]
+  },
+  {
+   "form": "ぶらさげる",
+   "word": "ぶらさげる",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả",
+    "cổng: ぶらさげる: thiếu nghĩa vi"
+   ]
+  },
+  {
+   "form": "振り仮名",
+   "word": "振り仮名",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả",
+    "cổng: 振り仮名: thiếu nghĩa vi"
+   ]
+  },
+  {
+   "form": "振舞う",
+   "word": "振舞う",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả",
+    "cổng: 振舞う: thiếu nghĩa vi"
+   ]
+  },
+  {
+   "form": "ふわふわ",
+   "word": "ふわふわ",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả",
+    "cổng: ふわふわ: thiếu nghĩa vi"
+   ]
+  },
+  {
+   "form": "文献",
+   "word": "文献",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả",
+    "cổng: 文献: thiếu nghĩa vi"
+   ]
+  },
+  {
+   "form": "分布",
+   "word": "分布",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả",
+    "cổng: 分布: thiếu nghĩa vi"
+   ]
+  },
+  {
+   "form": "分類",
+   "word": "分類",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả",
+    "cổng: 分類: thiếu nghĩa vi"
+   ]
+  },
+  {
+   "form": "平日",
+   "word": "平日",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); Thai gloss is garbled.",
+    "sau sửa: cổng: 平日: thiếu nghĩa en"
+   ]
+  },
+  {
+   "form": "凹む",
+   "word": "凹む",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); Chinese gloss is incorrect; Korean gloss is garbled.",
+    "dịch ngược lệch: vi,zh,ko,ar,ru",
+    "sau sửa: dịch ngược lệch: vi,ru / cổng: 凹む: thiếu nghĩa en; 凹む: nghĩa th sai chữ viết: 凹む; 凹む: nghĩa ko sai chữ viết: 凹む"
+   ]
+  },
+  {
+   "form": "別々",
+   "word": "別々",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); Thai gloss is garbled.",
+    "dịch ngược lệch: th,ko,ru",
+    "sau sửa: dịch ngược lệch: ru / cổng: 別々: thiếu nghĩa en"
+   ]
+  },
+  {
+   "form": "便所",
+   "word": "便所",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); Chinese gloss is incorrect; Thai gloss is garbled.",
+    "dịch ngược lệch: th,zh,ko",
+    "sau sửa: cổng: 便所: thiếu nghĩa en"
+   ]
+  },
+  {
+   "form": "方角",
+   "word": "方角",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); Thai gloss is garbled.",
+    "dịch ngược lệch: ko",
+    "sau sửa: cổng: 方角: thiếu nghĩa en"
+   ]
+  },
+  {
+   "form": "防止",
+   "word": "防止",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); Thai gloss is garbled.",
+    "dịch ngược lệch: th",
+    "sau sửa: cổng: 防止: thiếu nghĩa en"
+   ]
+  },
+  {
+   "form": "膨大",
+   "word": "膨大",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); Chinese gloss is incorrect; Thai gloss is garbled.",
+    "dịch ngược lệch: id,th,zh,ko,hi",
+    "sau sửa: cổng: 膨大: thiếu nghĩa en"
+   ]
+  },
+  {
+   "form": "方面",
+   "word": "方面",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); Thai gloss is garbled.",
+    "dịch ngược lệch: vi,ko",
+    "sau sửa: cổng: 方面: thiếu nghĩa en"
+   ]
+  },
+  {
+   "form": "牧場",
+   "word": "牧場",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); Chinese gloss is incorrect; Thai gloss is garbled.",
+    "dịch ngược lệch: th,ko,ar,ru,tr",
+    "sau sửa: cổng: 牧場: thiếu nghĩa en"
+   ]
+  },
+  {
+   "form": "干す",
+   "word": "干す",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); Chinese gloss is incorrect; Thai gloss is garbled.",
+    "dịch ngược lệch: vi,th,ko",
+    "sau sửa: cổng: 干す: thiếu nghĩa en"
+   ]
+  },
+  {
+   "form": "掘る",
+   "word": "掘る",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); example is unnatural (should be 穴を掘ります or 土を掘り出します).",
+    "dịch ngược lệch: dịch ngược không trả",
+    "cổng: 掘る: lẫn tiếng Việt ở ja; 掘る: nghĩa vi = nguyên từ ja"
+   ]
+  },
+  {
+   "form": "盆地",
+   "word": "盆地",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả",
+    "cổng: 盆地: lẫn tiếng Việt ở zh; 盆地: lẫn tiếng Việt ở ja; 盆地: nghĩa vi = nguyên từ ja"
+   ]
+  },
+  {
+   "form": "枚数",
+   "word": "枚数",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); example is slightly unnatural (usually 枚数を数えます is okay, but often context-dependent, however pitch is the main error).",
+    "dịch ngược lệch: dịch ngược không trả",
+    "cổng: 枚数: lẫn tiếng Việt ở zh; 枚数: lẫn tiếng Việt ở ja; 枚数: nghĩa vi = nguyên từ ja"
+   ]
+  },
+  {
+   "form": "曲げる",
+   "word": "曲げる",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0).",
+    "dịch ngược lệch: dịch ngược không trả",
+    "cổng: 曲げる: lẫn tiếng Việt ở ja; 曲げる: nghĩa vi = nguyên từ ja"
+   ]
+  },
+  {
+   "form": "まじる",
+   "word": "まじる",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); example is unnatural (usually 混ぜる is used for mixing, まじる is more for 'to be mixed in' or 'to intermingle', and the sentence structure is awkward).",
+    "dịch ngược lệch: dịch ngược không trả",
+    "cổng: まじる: lẫn tiếng Việt ở ja; まじる: nghĩa vi = nguyên từ ja"
+   ]
+  },
+  {
+   "form": "跨ぐ",
+   "word": "跨ぐ",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); example is unnatural (usually 川を渡る or 橋を渡る, 跨ぐ is more for straddling or spanning).",
+    "dịch ngược lệch: dịch ngược không trả",
+    "cổng: 跨ぐ: lẫn tiếng Việt ở ja; 跨ぐ: nghĩa vi = nguyên từ ja"
+   ]
+  },
+  {
+   "form": "真っ暗",
+   "word": "真っ暗",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0).",
+    "dịch ngược lệch: dịch ngược không trả",
+    "cổng: 真っ暗: lẫn tiếng Việt ở ja; 真っ暗: nghĩa vi = nguyên từ ja"
+   ]
+  },
+  {
+   "form": "真っ白",
+   "word": "真っ白",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0).",
+    "dịch ngược lệch: dịch ngược không trả",
+    "cổng: 真っ白: lẫn tiếng Việt ở ja; 真っ白: nghĩa vi = nguyên từ ja"
+   ]
+  },
+  {
+   "form": "まぶた",
+   "word": "まぶた",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0).",
+    "dịch ngược lệch: dịch ngược không trả",
+    "cổng: まぶた: lẫn tiếng Việt ở ja; まぶた: nghĩa vi = nguyên từ ja"
+   ]
+  },
+  {
+   "form": "マラソン",
+   "word": "マラソン",
+   "why": [
+    "giám khảo A: Pitch accent is wrong (should be 1, not 0); example is unnatural (usually マラソンを走ります or マラソンに出ます, マラソンをします is less common for the act of running).",
+    "giám khảo B: Unnatural example sentence, running a marathon every morning is not a common or realistic activity",
+    "dịch ngược lệch: dịch ngược không trả",
+    "cổng: マラソン: lẫn tiếng Việt ở ja; マラソン: nghĩa vi = nguyên từ ja"
+   ]
+  },
+  {
+   "form": "みじめ",
+   "word": "みじめ",
+   "why": [
+    "dịch ngược lệch: id",
+    "sau sửa: giám khảo A: Indonesian gloss 'menyedihkan' means 'to sadden' (verb), not 'miserable' (adjective). Pitch accent is likely 1 (miji-me) not 0. / dịch ngược lệch: id"
+   ]
+  },
+  {
+   "form": "見舞う",
+   "word": "見舞う",
+   "why": [
+    "cổng: 見舞う: câu ví dụ không chứa \"見舞います\"",
+    "sau sửa: giám khảo A: Example '病院へ見舞います' is unnatural; '見舞う' requires a person as the object (e.g., 病人を見舞う). Pitch accent is likely 1 (mi-mau) not 0."
+   ]
+  },
+  {
+   "form": "名作",
+   "word": "名作",
+   "why": [
+    "dịch ngược lệch: hi",
+    "sau sửa: giám khảo A: Indonesian gloss 'karya masterpiece' is a mix of Indonesian and English, not a proper translation. Pitch accent is likely 1 (mei-saku) not 0."
+   ]
+  },
+  {
+   "form": "運転する",
+   "word": "運転する",
+   "why": [
+    "wiktionary: không có trang Wiktionary"
+   ]
+  },
+  {
+   "form": "そのころ",
+   "word": "そのころ",
+   "why": [
+    "wiktionary: không có trang Wiktionary"
+   ]
+  },
+  {
+   "form": "それなのに",
+   "word": "それなのに",
+   "why": [
+    "wiktionary: không có trang Wiktionary"
+   ]
+  }
+ ],
+ "tried": [
+  "ああ",
+  "赤",
+  "開ける",
+  "明後日",
+  "暖かい",
+  "暑い",
+  "後",
+  "アパート",
+  "甘い",
+  "洗う",
+  "いいえ",
+  "いくつ",
+  "椅子",
+  "一日",
+  "一緒",
+  "意味",
+  "居る",
+  "色々",
+  "歌",
+  "海",
+  "絵",
+  "ええ",
+  "美味しい",
+  "お母さん",
+  "置く",
+  "おじいさん",
+  "お茶",
+  "男",
+  "大人",
+  "お姉さん",
+  "覚える",
+  "泳ぐ",
+  "女",
+  "会社",
+  "返す",
+  "鍵",
+  "かける",
+  "風邪",
+  "カップ",
+  "花瓶",
+  "火曜日",
+  "軽い",
+  "漢字",
+  "消える",
+  "汚い",
+  "昨日",
+  "兄弟",
+  "着る",
+  "薬",
+  "靴下",
+  "暗い",
+  "黒",
+  "消す",
+  "玄関",
+  "交差点",
+  "コート",
+  "九日",
+  "こちら",
+  "言葉",
+  "コピーする",
+  "今週",
+  "財布",
+  "作文",
+  "寒い",
+  "四",
+  "仕事",
+  "七",
+  "死ぬ",
+  "閉める",
+  "シャワー",
+  "上手",
+  "知る",
+  "水曜日",
+  "すぐに",
+  "スプーン",
+  "する",
+  "セーター",
+  "ゼロ",
+  "先生",
+  "そこ",
+  "その",
+  "それでは",
+  "大好き",
+  "沢山",
+  "たて",
+  "たばこ",
+  "誰",
+  "小さな",
+  "地下鉄",
+  "茶碗",
+  "でも",
+  "年",
+  "とても",
+  "飛ぶ",
+  "鳥",
+  "どれ",
+  "中",
+  "なぜ",
+  "何",
+  "並ぶ",
+  "にぎやか",
+  "荷物",
+  "温い",
+  "登る",
+  "パーティー",
+  "葉書",
+  "箸",
+  "バス",
+  "八",
+  "話",
+  "春",
+  "半",
+  "晩御飯",
+  "弾く",
+  "人",
+  "暇",
+  "平仮名",
+  "フィルム",
+  "吹く",
+  "二人",
+  "降る",
+  "道",
+  "皆さん",
+  "みんな",
+  "六つ",
+  "眼鏡",
+  "持つ",
+  "問題",
+  "安い",
+  "山",
+  "郵便局",
+  "ゆっくりと",
+  "横",
+  "読む",
+  "来週",
+  "りっぱ",
+  "旅行",
+  "レストラン",
+  "ワイシャツ",
+  "私",
+  "踏む",
+  "売り場",
+  "発音",
+  "ごみ",
+  "今度",
+  "彼",
+  "贈り物",
+  "日",
+  "葉",
+  "すると",
+  "エスカレーター",
+  "ちっとも",
+  "落る",
+  "ガス",
+  "起こす",
+  "浅い",
+  "それに",
+  "申し上げる",
+  "建て",
+  "季節",
+  "だから",
+  "地理",
+  "なるべく",
+  "品物",
+  "恥ずかしい",
+  "頑張る",
+  "受ける",
+  "星",
+  "行う",
+  "世界",
+  "倍",
+  "決める",
+  "光る",
+  "飛行場",
+  "連絡",
+  "美しい",
+  "どんどん",
+  "美術館",
+  "一度",
+  "歯医者",
+  "泣く",
+  "水道",
+  "おかしい",
+  "残る",
+  "驚く",
+  "答",
+  "内",
+  "けがする",
+  "サラダ",
+  "確か",
+  "以内",
+  "石",
+  "塗る",
+  "公務員",
+  "形",
+  "お土産",
+  "寂しい",
+  "お祝い",
+  "連れる",
+  "ジャム",
+  "法律",
+  "反対",
+  "真面目",
+  "よろしい",
+  "会話",
+  "喜ぶ",
+  "空港",
+  "踊り",
+  "都合",
+  "はっきり",
+  "港",
+  "片付ける",
+  "火事",
+  "一杯",
+  "生産",
+  "釣る",
+  "昼間",
+  "邪魔",
+  "再来週",
+  "周り",
+  "毛",
+  "随分",
+  "サンダル",
+  "講堂",
+  "しばらく",
+  "通り",
+  "是非",
+  "変わる",
+  "市",
+  "見える",
+  "まず",
+  "正しい",
+  "産業",
+  "島",
+  "以上",
+  "帰り",
+  "危険",
+  "間",
+  "専門",
+  "騒ぐ",
+  "市民",
+  "田舎",
+  "そんなに",
+  "腕",
+  "似る",
+  "寺",
+  "なるほど",
+  "会場",
+  "光",
+  "下る",
+  "最も",
+  "退院",
+  "汽車",
+  "太る",
+  "安心",
+  "続く",
+  "近所",
+  "文化",
+  "君",
+  "格好",
+  "出発",
+  "新聞社",
+  "濡れる",
+  "向かう",
+  "程",
+  "移る",
+  "工場",
+  "コンサート",
+  "両方",
+  "勝つ",
+  "急ぐ",
+  "特別",
+  "もうすぐ",
+  "ケーキ",
+  "訪ねる",
+  "入院",
+  "看護婦",
+  "テニス",
+  "食事",
+  "競争",
+  "生活",
+  "番組",
+  "輸出",
+  "アルコール",
+  "楽しみ",
+  "指",
+  "作法",
+  "冷める",
+  "更に",
+  "参加",
+  "酸素",
+  "ジーンズ",
+  "しかも",
+  "支給",
+  "資源",
+  "事実",
+  "自身",
+  "舌",
+  "親しい",
+  "実験",
+  "実施",
+  "実は",
+  "指導",
+  "支配",
+  "支払",
+  "姉妹",
+  "占める",
+  "しゃべる",
+  "周囲",
+  "就職",
+  "重大",
+  "収入",
+  "主義",
+  "手段",
+  "出版",
+  "需要",
+  "順調",
+  "章",
+  "乗客",
+  "正午",
+  "少々",
+  "上達",
+  "商人",
+  "消費",
+  "情報",
+  "職",
+  "植物",
+  "食糧",
+  "徐々に",
+  "処理",
+  "知合い",
+  "神経",
+  "人工",
+  "信じる",
+  "心臓",
+  "審判",
+  "信用",
+  "巣",
+  "推薦",
+  "数字",
+  "スキー",
+  "スケート",
+  "筋",
+  "スタイル",
+  "すっぱい",
+  "スピーチ",
+  "澄む",
+  "鋭い",
+  "生",
+  "税",
+  "請求",
+  "成功",
+  "成人",
+  "贅沢",
+  "青年",
+  "生物",
+  "石炭",
+  "説",
+  "セット",
+  "合図",
+  "あいにく",
+  "空き",
+  "握手",
+  "挙げる",
+  "与える",
+  "暖める",
+  "当たる",
+  "当てる",
+  "脂",
+  "争う",
+  "現す",
+  "ありがとう",
+  "泡",
+  "案",
+  "あんなに",
+  "意外",
+  "生き物",
+  "意志",
+  "意地悪",
+  "板",
+  "いただきます",
+  "一時",
+  "一家",
+  "一層",
+  "いつのまにか",
+  "移動",
+  "居眠り",
+  "居間",
+  "否",
+  "いらっしゃい",
+  "祝う",
+  "印刷",
+  "引用",
+  "動かす",
+  "疑う",
+  "うっかり",
+  "映る",
+  "生まれ",
+  "裏切る",
+  "運",
+  "影響",
+  "笑顔",
+  "得る",
+  "援助",
+  "老い",
+  "応援",
+  "横断",
+  "大家",
+  "贈る",
+  "収める",
+  "お洒落",
+  "解決",
+  "解釈",
+  "回復",
+  "替える",
+  "画家",
+  "輝く",
+  "掻く",
+  "額",
+  "学習",
+  "学問",
+  "欠ける",
+  "囲む",
+  "飾り",
+  "賢い",
+  "型",
+  "方々",
+  "勝ち",
+  "楽器",
+  "活用",
+  "悲しむ",
+  "鐘",
+  "我慢",
+  "科目",
+  "殻",
+  "革",
+  "渇く",
+  "考え",
+  "環境",
+  "感じ",
+  "感情",
+  "関する",
+  "感想",
+  "完了",
+  "気温",
+  "期間",
+  "期限",
+  "生地",
+  "傷",
+  "貴重",
+  "気付く",
+  "機能",
+  "基本",
+  "義務",
+  "キャンプ",
+  "休暇",
+  "救助",
+  "給料",
+  "行儀",
+  "共通",
+  "強力",
+  "嫌う",
+  "記録",
+  "金額",
+  "金属",
+  "金融",
+  "臭い",
+  "管",
+  "ぐっすり",
+  "組む",
+  "位",
+  "グラス",
+  "クリスマス",
+  "苦しむ",
+  "咥える",
+  "軍",
+  "計",
+  "傾向",
+  "刑事",
+  "ケース",
+  "化粧",
+  "欠陥",
+  "決定",
+  "蹴る",
+  "限界",
+  "検査",
+  "現状",
+  "見当",
+  "権利",
+  "恋人",
+  "硬貨",
+  "交換",
+  "攻撃",
+  "校舎",
+  "高速",
+  "幸福",
+  "越える",
+  "氷",
+  "語学",
+  "国語",
+  "国民",
+  "個人",
+  "国会",
+  "琴",
+  "粉",
+  "こぼれる",
+  "小屋",
+  "今回",
+  "困難",
+  "差",
+  "財産",
+  "万一",
+  "見送り",
+  "満ちる",
+  "土産",
+  "診る",
+  "迎え",
+  "無視",
+  "蒸す",
+  "胸",
+  "名刺",
+  "命令",
+  "滅多に",
+  "免許",
+  "申し込む",
+  "目的",
+  "もしも",
+  "尤も",
+  "戻す",
+  "物音",
+  "模様",
+  "約",
+  "厄介",
+  "会う",
+  "明るい",
+  "上げる",
+  "明日",
+  "頭",
+  "熱い",
+  "あなた",
+  "あの",
+  "余り",
+  "在る",
+  "言う",
+  "いくら",
+  "忙しい",
+  "一番",
+  "五つ",
+  "妹",
+  "要る",
+  "上",
+  "歌う",
+  "売る",
+  "映画",
+  "駅",
+  "多い",
+  "お菓子",
+  "奥さん",
+  "教える",
+  "お手洗い",
+  "男の子",
+  "お腹",
+  "おばあさん",
+  "おまわりさん",
+  "降りる",
+  "女の子",
+  "階段",
+  "帰る",
+  "書く",
+  "傘",
+  "方",
+  "家庭",
+  "かぶる",
+  "辛い",
+  "カレー",
+  "木",
+  "聞く",
+  "喫茶店",
+  "九",
+  "去年",
+  "綺麗",
+  "下さい",
+  "国",
+  "クラス",
+  "黒い",
+  "結構",
+  "元気",
+  "紅茶",
+  "コーヒー",
+  "九つ",
+  "こっち",
+  "子供",
+  "困る",
+  "こんな",
+  "魚",
+  "差す",
+  "さ来年",
+  "塩",
+  "辞書",
+  "質問",
+  "字引",
+  "締める",
+  "十",
+  "丈夫",
+  "白",
+  "吸う",
+  "少し",
+  "スポーツ",
+  "座る",
+  "石鹸",
+  "千",
+  "洗濯",
+  "そちら",
+  "そば",
+  "大学",
+  "大切",
+  "タクシー",
+  "建物",
+  "多分",
+  "誰か",
+  "近い",
+  "地図",
+  "丁度",
+  "次",
+  "つける",
+  "強い",
+  "出かける",
+  "テスト",
+  "出る",
+  "電話",
+  "どう",
+  "どうも",
+  "時計",
+  "図書館",
+  "どなた",
+  "止まる",
+  "鶏肉",
+  "どんな",
+  "長い",
+  "夏",
+  "七日",
+  "並べる",
+  "肉",
+  "ニュース",
+  "ネクタイ",
+  "飲み物",
+  "はい",
+  "はく",
+  "始まる",
+  "バター",
+  "二十日",
+  "母",
+  "貼る",
+  "晩",
+  "半分",
+  "低い",
+  "一つ",
+  "百",
+  "昼",
+  "封筒",
+  "服",
+  "二日",
+  "古い",
+  "ベッド",
+  "ペン",
+  "ボールペン",
+  "細い",
+  "本当",
+  "毎日",
+  "曲る",
+  "待つ",
+  "万",
+  "短い",
+  "三日",
+  "南",
+  "六日",
+  "村",
+  "もう",
+  "もっと",
+  "八百屋",
+  "休み",
+  "やる",
+  "昨夜",
+  "ガソリン",
+  "苦い",
+  "ステレオ",
+  "うかがう",
+  "壊す",
+  "運動",
+  "大学生",
+  "別",
+  "拾う",
+  "つもり",
+  "正月",
+  "焼く",
+  "アフリカ",
+  "機会",
+  "いらっしゃる",
+  "泥棒",
+  "そう",
+  "必要",
+  "止める",
+  "人口",
+  "深い",
+  "できるだけ",
+  "祈る",
+  "致す",
+  "嘘",
+  "西洋",
+  "出席",
+  "社長",
+  "寄る",
+  "残念",
+  "さっき",
+  "無理",
+  "人形",
+  "用事",
+  "投げる",
+  "気分",
+  "場合",
+  "ぶどう",
+  "住所",
+  "痩せる",
+  "調べる",
+  "夫",
+  "柔道",
+  "小学校",
+  "捨てる",
+  "試合",
+  "文法",
+  "お礼",
+  "熱心",
+  "治る",
+  "匂い",
+  "事故",
+  "立てる",
+  "いただく",
+  "もちろん",
+  "スクリーン",
+  "以下",
+  "届ける",
+  "ステーキ",
+  "予定",
+  "おる",
+  "ごらんになる",
+  "今夜",
+  "空気",
+  "急行",
+  "手袋",
+  "興味",
+  "遠慮",
+  "差し上げる",
+  "予約",
+  "写す",
+  "足す",
+  "アメリカ",
+  "着物",
+  "打つ",
+  "教育",
+  "国際",
+  "夢",
+  "歴史",
+  "ひどい",
+  "押し入れ",
+  "びっくりする",
+  "子",
+  "特に",
+  "下着",
+  "裏",
+  "以外",
+  "引き出し",
+  "十分",
+  "遠く",
+  "輸入",
+  "伝える",
+  "道具",
+  "特急",
+  "具合",
+  "髪",
+  "卒業",
+  "そろそろ",
+  "尋ねる",
+  "ファックス",
+  "見つける",
+  "昼休み",
+  "訳",
+  "暖房",
+  "慣れる",
+  "くださる",
+  "笑う",
+  "お見舞い",
+  "字",
+  "合う",
+  "展覧会",
+  "遅れる",
+  "注射",
+  "直る",
+  "先輩",
+  "将来",
+  "払う",
+  "冷える",
+  "かまう",
+  "拝見",
+  "いじめる",
+  "倒れる",
+  "自由",
+  "代わり",
+  "スーツケース",
+  "紹介",
+  "虫",
+  "汚れる",
+  "砂",
+  "簡単",
+  "復習",
+  "真中",
+  "草",
+  "下げる",
+  "乗り換える",
+  "見物",
+  "眠る",
+  "お陰",
+  "会議",
+  "糸",
+  "急",
+  "タイプ",
+  "ソフト",
+  "趣味",
+  "これから",
+  "様々",
+  "覚める",
+  "去る",
+  "参考",
+  "氏",
+  "ジェット機",
+  "四季",
+  "至急",
+  "事件",
+  "支出",
+  "沈む",
+  "次第",
+  "質",
+  "実現",
+  "湿度",
+  "住民",
+  "宿泊",
+  "主張",
+  "首都",
+  "種類",
+  "順番",
+  "賞",
+  "上京",
+  "正直",
+  "症状",
+  "冗談",
+  "承認",
+  "商品",
+  "証明",
+  "職業",
+  "食物",
+  "書斎",
+  "署名",
+  "書類",
+  "印",
+  "真剣",
+  "深刻",
+  "人生",
+  "身体",
+  "人物",
+  "信頼",
+  "酢",
+  "スイッチ",
+  "スープ",
+  "救う",
+  "スケジュール",
+  "進める",
+  "スタンド",
+  "すてき",
+  "全て",
+  "清む",
+  "すれ違う",
+  "性",
+  "性格",
+  "税金",
+  "正式",
+  "精々",
+  "成長",
+  "生年月日",
+  "生命",
+  "責任",
+  "積極的",
+  "愛",
+  "アイスクリーム",
+  "遭う",
+  "明らか",
+  "悪魔",
+  "預かる",
+  "温かい",
+  "温める",
+  "あちこち",
+  "跡",
+  "誤り",
+  "新た",
+  "著す",
+  "或",
+  "合わせる",
+  "案外",
+  "あんまり",
+  "行き",
+  "いけない",
+  "維持",
+  "泉",
+  "偉大",
+  "痛み",
+  "一度に",
+  "一種",
+  "一体",
+  "一般",
+  "従兄弟",
+  "命",
+  "今に",
+  "以来",
+  "医療",
+  "言わば",
+  "印象",
+  "ウイスキー",
+  "兎",
+  "宇宙",
+  "映す",
+  "うなる",
+  "有無",
+  "羨ましい",
+  "柄",
+  "営業",
+  "描く",
+  "円",
+  "エンジン",
+  "追い付く",
+  "王様",
+  "終える",
+  "丘",
+  "起こる",
+  "納める",
+  "お喋り",
+  "恐ろしい",
+  "男の人",
+  "帯",
+  "お前",
+  "思い出",
+  "およそ",
+  "卸す",
+  "可",
+  "カード",
+  "絵画",
+  "会合",
+  "外出",
+  "飼う",
+  "換える",
+  "抱える",
+  "係",
+  "嗅ぐ",
+  "覚悟",
+  "隠す",
+  "隠れる",
+  "加減",
+  "火災",
+  "貸し",
+  "歌手",
+  "肩",
+  "片付く",
+  "価値",
+  "学期",
+  "仮定",
+  "必ずしも",
+  "可能",
+  "神",
+  "かもしれない",
+  "刈る",
+  "可愛そう",
+  "代る",
+  "感覚",
+  "歓迎",
+  "感謝",
+  "感じる",
+  "完成",
+  "感動",
+  "関連",
+  "機械",
+  "機関",
+  "機嫌",
+  "記事",
+  "期待",
+  "議長",
+  "気に入る",
+  "霧",
+  "議論",
+  "金庫",
+  "近代",
+  "句",
+  "鎖",
+  "具体",
+  "区別",
+  "汲む",
+  "暮らし",
+  "結局",
+  "欠点",
+  "券",
+  "現金",
+  "現在",
+  "建設",
+  "検討",
+  "碁",
+  "幸運",
+  "高価",
+  "航空",
+  "貢献",
+  "後者",
+  "行動",
+  "公平",
+  "超える",
+  "凍る",
+  "呼吸",
+  "国籍",
+  "穀物",
+  "越す",
+  "国境",
+  "異なる",
+  "好み",
+  "塵",
+  "これら",
+  "今後",
+  "こんにちは",
+  "サービス",
+  "最終",
+  "満足",
+  "味方",
+  "密",
+  "妙",
+  "ミルク",
+  "向く",
+  "蒸し暑い",
+  "結ぶ",
+  "無料",
+  "名詞",
+  "迷惑",
+  "メモ",
+  "面接",
+  "申し訳",
+  "目標",
+  "持ち上げる",
+  "元",
+  "基づく",
+  "物語",
+  "文句",
+  "訳す",
+  "宿",
+  "破れる",
+  "勇気",
+  "優勝",
+  "郵便",
+  "愉快",
+  "許す",
+  "容器",
+  "様子",
+  "曜日",
+  "汚す",
+  "予測",
+  "余分",
+  "嫁",
+  "喜び",
+  "ラケット",
+  "利口",
+  "留学",
+  "両替",
+  "例外",
+  "列車",
+  "老人",
+  "論争",
+  "わがまま",
+  "湧く",
+  "話題",
+  "我々",
+  "悪",
+  "アンケート",
+  "怒り",
+  "傷める",
+  "青",
+  "秋",
+  "朝",
+  "あそこ",
+  "新しい",
+  "厚い",
+  "兄",
+  "浴びる",
+  "雨",
+  "有る",
+  "いかが",
+  "池",
+  "痛い",
+  "いつ",
+  "いつも",
+  "嫌",
+  "入れる",
+  "後ろ",
+  "うち",
+  "うるさい",
+  "映画館",
+  "エレベーター",
+  "大きな",
+  "お金",
+  "お酒",
+  "押す",
+  "お父さん",
+  "一昨日",
+  "同じ",
+  "お風呂",
+  "重い",
+  "終る",
+  "外国",
+  "買い物",
+  "顔",
+  "学生",
+  "貸す",
+  "家族",
+  "角",
+  "紙",
+  "体",
+  "カレンダー",
+  "黄色",
+  "北",
+  "切手",
+  "牛肉",
+  "嫌い",
+  "銀行",
+  "果物",
+  "曇り",
+  "グラム",
+  "警官",
+  "結婚",
+  "五",
+  "交番",
+  "ここ",
+  "午前",
+  "コップ",
+  "この",
+  "これ",
+  "今晩",
+  "先",
+  "雑誌",
+  "三",
+  "しかし",
+  "静か",
+  "自転車",
+  "自分",
+  "写真",
+  "授業",
+  "醤油",
+  "白い",
+  "スカート",
+  "涼しい",
+  "ズボン",
+  "背",
+  "背広",
+  "先月",
+  "全部",
+  "そっち",
+  "それ",
+  "大使館",
+  "大変",
+  "出す",
+  "楽しい",
+  "食べ物",
+  "誕生日",
+  "違う",
+  "父",
+  "ちょっと",
+  "着く",
+  "勤める",
+  "手",
+  "手紙",
+  "では",
+  "テレビ",
+  "戸",
+  "どうして",
+  "遠い",
+  "どこ",
+  "どちら",
+  "隣",
+  "友達",
+  "取る",
+  "ない",
+  "鳴く",
+  "夏休み",
+  "名前",
+  "なる",
+  "西",
+  "庭",
+  "寝る",
+  "乗る",
+  "灰皿",
+  "箱",
+  "初めて",
+  "二十歳",
+  "花",
+  "早い",
+  "晴れ",
+  "ハンカチ",
+  "東",
+  "飛行機",
+  "一月",
+  "病院",
+  "昼御飯",
+  "プール",
+  "二つ",
+  "太い",
+  "文章",
+  "ペット",
+  "勉強",
+  "ポケット",
+  "ボタン",
+  "毎朝",
+  "毎年",
+  "まずい",
+  "まっすぐ",
+  "万年筆",
+  "店",
+  "洋服",
+  "四つ",
+  "弱い",
+  "ラジオ",
+  "両親",
+  "冷蔵庫",
+  "廊下",
+  "分かる",
+  "渡る",
+  "盗む",
+  "鳴る",
+  "沸く",
+  "医学",
+  "聞こえる",
+  "怒る",
+  "止む",
+  "運転手",
+  "非常に",
+  "気",
+  "郊外",
+  "規則",
+  "屋上",
+  "点",
+  "建てる",
+  "布団",
+  "注意",
+  "通る",
+  "課長",
+  "ガラス",
+  "月",
+  "壊れる",
+  "悲しい",
+  "盛ん",
+  "噛む",
+  "小説",
+  "思う",
+  "迎える",
+  "動物園",
+  "決まる",
+  "畳",
+  "怖い",
+  "サンドイッチ",
+  "利用",
+  "ビル",
+  "故障",
+  "間違える",
+  "やっと",
+  "無くなる",
+  "再来月",
+  "線",
+  "寝坊",
+  "雲",
+  "決して",
+  "客",
+  "なさる",
+  "適当",
+  "終わり",
+  "親切",
+  "始める",
+  "熱",
+  "ベル",
+  "変",
+  "くれる",
+  "祖母",
+  "漬ける",
+  "増える",
+  "選ぶ",
+  "挨拶",
+  "食料品",
+  "オーバー",
+  "踊る",
+  "珍しい",
+  "用意",
+  "すっかり",
+  "旅館",
+  "育てる",
+  "案内",
+  "小鳥",
+  "鏡",
+  "楽む",
+  "申す",
+  "店員",
+  "おつり",
+  "交通",
+  "皆",
+  "校長",
+  "引っ越す",
+  "亡くなる",
+  "気持ち",
+  "凄い",
+  "パソコン",
+  "教会",
+  "男性",
+  "おもちゃ",
+  "あんな",
+  "女性",
+  "隅",
+  "喉",
+  "不便",
+  "例えば",
+  "電灯",
+  "うまい",
+  "沸かす",
+  "空く",
+  "経済",
+  "為",
+  "済む",
+  "遊び",
+  "音",
+  "大体",
+  "返事",
+  "お金持ち",
+  "滑る",
+  "プレゼント",
+  "駐車場",
+  "天気予報",
+  "それで",
+  "送る",
+  "放送",
+  "負ける",
+  "高校生",
+  "忘れ物",
+  "承知",
+  "留守",
+  "普通",
+  "息子",
+  "運ぶ",
+  "席",
+  "アジア",
+  "最後",
+  "久しぶり",
+  "見つかる",
+  "様",
+  "集める",
+  "約束",
+  "億",
+  "習慣",
+  "点く",
+  "続ける",
+  "割れる",
+  "おっしゃる",
+  "アクセサリー",
+  "仕方",
+  "失敗",
+  "ひげ",
+  "舟",
+  "優しい",
+  "水泳",
+  "警察",
+  "参る",
+  "間に合う",
+  "戻る",
+  "込む",
+  "花見",
+  "別れる",
+  "相談",
+  "上がる",
+  "娘",
+  "湖",
+  "関係",
+  "棚",
+  "すり",
+  "神社",
+  "電報",
+  "たまに",
+  "冷ます",
+  "左右",
+  "猿",
+  "賛成",
+  "詩",
+  "実力",
+  "児童",
+  "しばしば",
+  "死亡",
+  "地味",
+  "霜",
+  "州",
+  "宗教",
+  "重体",
+  "集団",
+  "重要",
+  "手術",
+  "出場",
+  "主婦",
+  "順",
+  "使用",
+  "障害",
+  "状況",
+  "常識",
+  "生じる",
+  "上等",
+  "少年",
+  "賞品",
+  "省略",
+  "食卓",
+  "食欲",
+  "女子",
+  "書物",
+  "知らせ",
+  "城",
+  "信仰",
+  "診察",
+  "親戚",
+  "身長",
+  "進歩",
+  "心理",
+  "図",
+  "睡眠",
+  "末",
+  "すくなくとも",
+  "少しも",
+  "勧める",
+  "頭痛",
+  "既に",
+  "済ませる",
+  "刷る",
+  "ずれる",
+  "姓",
+  "正確",
+  "清潔",
+  "性質",
+  "成績",
+  "生長",
+  "製品",
+  "整理",
+  "石油",
+  "設計",
+  "相変わらず",
+  "愛する",
+  "アウト",
+  "諦める",
+  "明ける",
+  "預ける",
+  "暖まる",
+  "辺り",
+  "扱う",
+  "穴",
+  "粗",
+  "あらゆる",
+  "現れ",
+  "あるいは",
+  "慌てる",
+  "暗記",
+  "胃",
+  "息",
+  "医師",
+  "意識",
+  "いずれ",
+  "抱く",
+  "至る",
+  "市場",
+  "一瞬",
+  "一致",
+  "一方",
+  "従姉妹",
+  "違反",
+  "今にも",
+  "依頼",
+  "岩",
+  "いわゆる",
+  "引退",
+  "うがい",
+  "牛",
+  "討つ",
+  "訴える",
+  "奪う",
+  "梅",
+  "売れる",
+  "永遠",
+  "衛星",
+  "餌",
+  "延期",
+  "演説",
+  "王",
+  "王子",
+  "大いに",
+  "沖",
+  "押える",
+  "治める",
+  "汚染",
+  "教わる",
+  "大人しい",
+  "お昼",
+  "おめでとう",
+  "主に",
+  "及ぼす",
+  "恩",
+  "蚊",
+  "貝",
+  "海外",
+  "外交",
+  "改善",
+  "帰す",
+  "反る",
+  "価格",
+  "罹る",
+  "家具",
+  "確実",
+  "拡大",
+  "影",
+  "過去",
+  "重なる",
+  "菓子",
+  "稼ぐ",
+  "堅い",
+  "刀",
+  "がっかり",
+  "活動",
+  "過程",
+  "かなり",
+  "株",
+  "雷",
+  "かゆい",
+  "河",
+  "可愛らしい",
+  "缶",
+  "間隔",
+  "観光",
+  "患者",
+  "感心",
+  "寄付",
+  "気味",
+  "逆",
+  "級",
+  "急激",
+  "休息",
+  "教科書",
+  "教授",
+  "恐怖",
+  "局",
+  "切れ",
+  "銀",
+  "禁止",
+  "緊張",
+  "食う",
+  "腐る",
+  "下り",
+  "組",
+  "酌む",
+  "クラシック",
+  "クリーム",
+  "グループ",
+  "苦労",
+  "加わる",
+  "軍隊",
+  "経営",
+  "計算",
+  "契約",
+  "劇",
+  "血液",
+  "光景",
+  "広告",
+  "公正",
+  "強盗",
+  "候補",
+  "コーチ",
+  "ゴール",
+  "故郷",
+  "黒板",
+  "腰",
+  "超す",
+  "骨折",
+  "諺",
+  "好む",
+  "小麦",
+  "殺す",
+  "混雑",
+  "婚約",
+  "際",
+  "最中",
+  "材料",
+  "逆らう",
+  "青い",
+  "開く",
+  "朝御飯",
+  "遊ぶ",
+  "あちら",
+  "あっち",
+  "姉",
+  "危ない",
+  "飴",
+  "あれ",
+  "行く",
+  "医者",
+  "一",
+  "五日",
+  "今",
+  "入口",
+  "色",
+  "薄い",
+  "生まれる",
+  "上着",
+  "英語",
+  "鉛筆",
+  "大勢",
+  "起きる",
+  "お皿",
+  "遅い",
+  "弟",
+  "おととし",
+  "お兄さん",
+  "お弁当",
+  "面白い",
+  "音楽",
+  "外国人",
+  "買う",
+  "かかる",
+  "掛ける",
+  "風",
+  "片仮名",
+  "かばん",
+  "カメラ",
+  "借りる",
+  "可愛い",
+  "黄色い",
+  "ギター",
+  "切符",
+  "教室",
+  "切る",
+  "金曜日",
+  "口",
+  "曇る",
+  "車",
+  "今朝",
+  "月曜日",
+  "公園",
+  "声",
+  "午後",
+  "答える",
+  "今年",
+  "御飯",
+  "今月",
+  "さあ",
+  "咲く",
+  "砂糖",
+  "散歩",
+  "時間",
+  "下",
+  "自動車",
+  "閉まる",
+  "シャツ",
+  "宿題",
+  "食堂",
+  "新聞",
+  "少ない",
+  "ストーブ",
+  "住む",
+  "生徒",
+  "狭い",
+  "先週",
+  "掃除",
+  "外",
+  "それから",
+  "大丈夫",
+  "高い",
+  "立つ",
+  "頼む",
+  "卵",
+  "段々",
+  "近く",
+  "茶色",
+  "使う",
+  "机",
+  "つまらない",
+  "テープ",
+  "できる",
+  "デパート",
+  "天気",
+  "ドア",
+  "どうぞ",
+  "十日",
+  "所",
+  "どっち",
+  "どの",
+  "土曜日",
+  "撮る",
+  "ナイフ",
+  "無くす",
+  "七つ",
+  "習う",
+  "二",
+  "日曜日",
+  "脱ぐ",
+  "ノート",
+  "歯",
+  "入る",
+  "橋",
+  "走る",
+  "働く",
+  "鼻",
+  "速い",
+  "晴れる",
+  "番号",
+  "引く",
+  "左",
+  "一人",
+  "病気",
+  "広い",
+  "フォーク",
+  "豚肉",
+  "冬",
+  "ページ",
+  "部屋",
+  "便利",
+  "欲しい",
+  "ホテル",
+  "毎月",
+  "毎晩",
+  "また",
+  "マッチ",
+  "磨く",
+  "見せる",
+  "緑",
+  "見る",
+  "難しい",
+  "メートル",
+  "もしもし",
+  "門",
+  "易しい",
+  "八つ",
+  "夕飯",
+  "雪",
+  "よく",
+  "呼ぶ",
+  "来月",
+  "ラジオカセ",
+  "料理",
+  "レコード",
+  "六",
+  "忘れる",
+  "悪い",
+  "大抵",
+  "しっかり",
+  "意見",
+  "テキスト",
+  "僕",
+  "床屋",
+  "もし",
+  "予習",
+  "お宅",
+  "比べる",
+  "だめ",
+  "うん",
+  "失礼",
+  "一生懸命",
+  "複雑",
+  "大事",
+  "台風",
+  "過ぎる",
+  "地震",
+  "厳しい",
+  "絹",
+  "揺れる",
+  "中学校",
+  "アルバイト",
+  "赤ちゃん",
+  "親",
+  "時代",
+  "触る",
+  "捕まえる",
+  "逃げる",
+  "丁寧",
+  "包む",
+  "会議室",
+  "飾る",
+  "けんかする",
+  "力",
+  "そんな",
+  "足りる",
+  "準備",
+  "林",
+  "戦争",
+  "パパ",
+  "坂",
+  "事務所",
+  "昔",
+  "事",
+  "素晴らしい",
+  "壁",
+  "知らせる",
+  "もらう",
+  "お祭り",
+  "赤ん坊",
+  "辞典",
+  "原因",
+  "場所",
+  "受付",
+  "または",
+  "心",
+  "景色",
+  "森",
+  "乾く",
+  "細かい",
+  "用",
+  "探す",
+  "アナウンサー",
+  "海岸",
+  "味噌",
+  "通う",
+  "下宿",
+  "はず",
+  "貿易",
+  "試験",
+  "泊まる",
+  "チェックする",
+  "ワープロ",
+  "味",
+  "ごちそう",
+  "冷房",
+  "科学",
+  "祖父",
+  "入学",
+  "部長",
+  "彼ら",
+  "理由",
+  "暮れる",
+  "謝る",
+  "米",
+  "伺う",
+  "最近",
+  "血",
+  "中々",
+  "叱る",
+  "変える",
+  "レジ",
+  "計画",
+  "こう",
+  "おいでになる",
+  "ハンバーグ",
+  "支度",
+  "きっと",
+  "折れる",
+  "都",
+  "説明",
+  "それほど",
+  "妻",
+  "スーツ",
+  "彼女",
+  "枝",
+  "あげる",
+  "政治",
+  "指輪",
+  "講義",
+  "下りる",
+  "日記",
+  "割合",
+  "手伝う",
+  "お子さん",
+  "文学",
+  "ご存じ",
+  "褒める",
+  "値段",
+  "カーテン",
+  "召し上がる",
+  "最初",
+  "直す",
+  "世話",
+  "数学",
+  "焼ける",
+  "この間",
+  "落す",
+  "背中",
+  "眠い",
+  "考える",
+  "首",
+  "工業",
+  "研究室",
+  "動く",
+  "植える",
+  "経験",
+  "取り替える",
+  "全然",
+  "役に立つ",
+  "研究",
+  "この頃",
+  "途中",
+  "安全",
+  "ガソリンスタンド",
+  "翻訳",
+  "湯",
+  "集まる",
+  "ピアノ",
+  "木綿",
+  "嬉しい",
+  "大分",
+  "家内",
+  "社会",
+  "覚ます",
+  "皿",
+  "騒ぎ",
+  "酸性",
+  "幸せ",
+  "支店",
+  "品",
+  "芝生",
+  "資本",
+  "示す",
+  "借金",
+  "銃",
+  "重視",
+  "渋滞",
+  "集中",
+  "修理",
+  "首相",
+  "出身",
+  "主要",
+  "瞬間",
+  "小",
+  "奨学金",
+  "条件",
+  "少女",
+  "状態",
+  "衝突",
+  "商売",
+  "消防",
+  "女王",
+  "食品",
+  "食料",
+  "助手",
+  "女優",
+  "尻",
+  "進学",
+  "信号",
+  "人種",
+  "新鮮",
+  "慎重",
+  "親友",
+  "人類",
+  "水準",
+  "数",
+  "姿",
+  "優れる",
+  "過ごす",
+  "スター",
+  "ずっと",
+  "すなわち",
+  "墨",
+  "為る",
+  "正",
+  "所為",
+  "世紀",
+  "制限",
+  "精神",
+  "製造",
+  "制度",
+  "政府",
+  "咳",
+  "世間",
+  "絶対",
+  "愛情",
+  "相手",
+  "明かり",
+  "飽きる",
+  "揚げる",
+  "汗",
+  "温まる",
+  "当たり前",
+  "集まり",
+  "油",
+  "嵐",
+  "表す",
+  "現れる",
+  "アルバム",
+  "哀れ",
+  "安定",
+  "委員",
+  "勢い",
+  "意思",
+  "異常",
+  "以前",
+  "いたずら",
+  "位置",
+  "いつか",
+  "一生",
+  "いつでも",
+  "いつまでも",
+  "稲",
+  "衣服",
+  "イメージ",
+  "いらいら",
+  "祝い",
+  "インク",
+  "インタビュー",
+  "受け取る",
+  "失う",
+  "撃つ",
+  "写る",
+  "馬",
+  "埋める",
+  "噂",
+  "永久",
+  "栄養",
+  "エネルギー",
+  "演技",
+  "演奏",
+  "追う",
+  "応じる",
+  "覆う",
+  "奥",
+  "幼い",
+  "お辞儀",
+  "恐らく",
+  "お互い",
+  "劣る",
+  "オフィス",
+  "お目に掛かる",
+  "思わず",
+  "下す",
+  "温暖",
+  "課",
+  "害",
+  "会計",
+  "籠",
+  "重ねる",
+  "家事",
+  "数える",
+  "硬い",
+  "語る",
+  "活気",
+  "活躍",
+  "課程",
+  "金",
+  "被る",
+  "髪の毛",
+  "歌謡",
+  "皮",
+  "乾かす",
+  "勘",
+  "観客",
+  "観察",
+  "勘定",
+  "関心",
+  "下手",
+  "本棚",
+  "窓",
+  "向こう",
+  "野菜",
+  "八日",
+  "留学生",
+  "渡す",
+  "運転",
+  "直に",
+  "時刻",
+  "失業",
+  "失望",
+  "自慢",
+  "修正",
+  "鬼",
+  "降ろす",
+  "開始",
+  "陰",
+  "議員",
+  "岸",
+  "記入",
+  "奇妙",
+  "急速",
+  "許可",
+  "苦しい",
+  "訓練",
+  "ゲーム",
+  "欠席",
+  "見解",
+  "現象",
+  "憲法",
+  "効果",
+  "交際",
+  "国家",
+  "混乱",
+  "サイン",
+  "裂く",
+  "桜",
+  "支える",
+  "挿す",
+  "誘う",
+  "ざっと",
+  "差別",
+  "迷う",
+  "実",
+  "見舞い",
+  "向かい",
+  "寧ろ",
+  "明確",
+  "飯",
+  "メンバー",
+  "もしかすると",
+  "素",
+  "燃やす",
+  "家賃",
+  "辞める",
+  "有効",
+  "有能",
+  "譲る",
+  "酔う",
+  "用心",
+  "ヨーロッパ",
+  "止す",
+  "世の中",
+  "余裕",
+  "ライター",
+  "陸",
+  "流行",
+  "例",
+  "列",
+  "労働",
+  "輪",
+  "脇",
+  "笑い",
+  "椀",
+  "宛てる",
+  "粋",
+  "一帯",
+  "産む",
+  "遅れ",
+  "格",
+  "片付け",
+  "癌",
+  "器官",
+  "丘陵",
+  "切り",
+  "群",
+  "携帯",
+  "減少",
+  "降伏",
+  "小銭",
+  "策",
+  "善",
+  "洗剤",
+  "前進",
+  "騒音",
+  "装置",
+  "組織",
+  "袖",
+  "そのまま",
+  "それでも",
+  "揃える",
+  "田",
+  "体育",
+  "退屈",
+  "対照",
+  "態度",
+  "大部分",
+  "平ら",
+  "だが",
+  "焚く",
+  "助かる",
+  "唯",
+  "畳む",
+  "達する",
+  "他人",
+  "度",
+  "弾",
+  "溜まる",
+  "便り",
+  "単語",
+  "ダンス",
+  "地位",
+  "地下",
+  "地球",
+  "父親",
+  "ちゃんと",
+  "中古",
+  "注目",
+  "頂上",
+  "著者",
+  "通学",
+  "通訳",
+  "付合う",
+  "付ける",
+  "包み",
+  "繋げる",
+  "詰める",
+  "出",
+  "提案",
+  "程度",
+  "出来事",
+  "適用",
+  "鉄",
+  "鉄道",
+  "典型",
+  "伝統",
+  "塔",
+  "当時",
+  "どうぞよろしく",
+  "東洋",
+  "道路",
+  "溶く",
+  "得意",
+  "特長",
+  "解ける",
+  "登山",
+  "年寄",
+  "突然",
+  "飛ばす",
+  "友",
+  "トラック",
+  "努力",
+  "泥",
+  "トンネル",
+  "仲",
+  "中身",
+  "流れ",
+  "無し",
+  "何か",
+  "波",
+  "生る",
+  "何でも",
+  "苦手",
+  "日中",
+  "煮る",
+  "抜ける",
+  "値",
+  "熱帯",
+  "年代",
+  "農家",
+  "ノー",
+  "乗せる",
+  "望み",
+  "延ばす",
+  "上る",
+  "場",
+  "ハイキング",
+  "パイロット",
+  "博士",
+  "掃く",
+  "爆発",
+  "破産",
+  "外す",
+  "肌",
+  "バッグ",
+  "発射",
+  "発展",
+  "話し合う",
+  "放れる",
+  "母親",
+  "腹",
+  "範囲",
+  "反省",
+  "灯",
+  "ピクニック",
+  "非常",
+  "必死",
+  "ビデオ",
+  "独り",
+  "秘密",
+  "費用",
+  "表情",
+  "広がる",
+  "便",
+  "不安",
+  "不可",
+  "服装",
+  "不幸",
+  "不自由",
+  "防ぐ",
+  "再び",
+  "ぶつかる",
+  "筆",
+  "不満",
+  "プラスチック",
+  "震える",
+  "文",
+  "分野",
+  "別に",
+  "変化",
+  "弁当",
+  "方向",
+  "豊富",
+  "ボーイ",
+  "誇り",
+  "歩道",
+  "頬",
+  "濠",
+  "まあ",
+  "マイナス",
+  "撒く",
+  "まさか",
+  "混じる",
+  "マスター",
+  "街",
+  "全く",
+  "学ぶ",
+  "柵",
+  "死",
+  "磁気",
+  "辞退",
+  "衆",
+  "仕様",
+  "正体",
+  "ショック",
+  "申告",
+  "擦る",
+  "成年",
+  "膳",
+  "選考",
+  "僧",
+  "創造",
+  "ダウン",
+  "例え",
+  "接ぐ",
+  "強まる",
+  "デザート",
+  "棟",
+  "当然",
+  "供",
+  "難",
+  "肺",
+  "生やす",
+  "碑",
+  "深める",
+  "保護",
+  "前もって",
+  "マッサージ",
+  "野党",
+  "良い",
+  "ラベル",
+  "あいまい",
+  "アクセント",
+  "憧れる",
+  "味わう",
+  "宛名",
+  "あぶる",
+  "余る",
+  "危うい",
+  "粗筋",
+  "有難い",
+  "安易",
+  "意義",
+  "幾分",
+  "以降",
+  "一応",
+  "一斉",
+  "いってきます",
+  "井戸",
+  "いよいよ",
+  "インキ",
+  "ウエートレス",
+  "浮かべる",
+  "受け持つ",
+  "打ち消す",
+  "裏返す",
+  "恨む",
+  "売り切れ",
+  "うろうろ",
+  "英和",
+  "絵の具",
+  "園芸",
+  "延長",
+  "追いかける",
+  "応ずる",
+  "欧米",
+  "大凡",
+  "おかず",
+  "補う",
+  "お元気で",
+  "伯父",
+  "小父さん",
+  "お大事に",
+  "脅かす",
+  "各々",
+  "おはよう",
+  "おまちどおさま",
+  "思い込む",
+  "お休み",
+  "恩恵",
+  "御中",
+  "会館",
+  "回数",
+  "解説",
+  "解答",
+  "開放",
+  "家屋",
+  "垣根",
+  "拡充",
+  "角度",
+  "確率",
+  "可決",
+  "かしこまりました",
+  "貸間",
+  "過剰",
+  "下線",
+  "かたづく",
+  "傾く",
+  "学級",
+  "勝手に",
+  "加熱",
+  "被せる",
+  "神様",
+  "カラー",
+  "枯れる",
+  "瓦",
+  "元日",
+  "観測",
+  "缶詰",
+  "乾杯",
+  "漢和",
+  "機関車",
+  "刻む",
+  "起床",
+  "きっかけ",
+  "客席",
+  "休業",
+  "清い",
+  "恐縮",
+  "曲線",
+  "金魚",
+  "空想",
+  "櫛",
+  "屑",
+  "砕く",
+  "唇",
+  "くどい",
+  "区分",
+  "クリーニング",
+  "敬語",
+  "毛糸",
+  "競馬",
+  "外科",
+  "下旬",
+  "下駄",
+  "月末",
+  "険しい",
+  "原産",
+  "謙遜",
+  "顕微鏡",
+  "コース",
+  "強引",
+  "工芸",
+  "工事",
+  "公衆",
+  "高層",
+  "耕地",
+  "高度",
+  "公表",
+  "紅葉",
+  "効力",
+  "国立",
+  "心当たり",
+  "腰掛ける",
+  "ごちそうさま",
+  "こっそり",
+  "こないだ",
+  "ごめんください",
+  "御覧",
+  "紺",
+  "コンセント",
+  "在学",
+  "採点",
+  "サイレン",
+  "遡る",
+  "索引",
+  "作製",
+  "座敷",
+  "流石",
+  "早速",
+  "妨げる",
+  "さわやか",
+  "サンプル",
+  "仕上がる",
+  "塩辛",
+  "仕方がない",
+  "茂る",
+  "始終",
+  "自然科学",
+  "下書き",
+  "実感",
+  "執筆",
+  "実例",
+  "縛る",
+  "しぼむ",
+  "しみじみ",
+  "締め切る",
+  "社会科学",
+  "車庫",
+  "しゃっくり",
+  "洒落",
+  "集金",
+  "終点",
+  "重役",
+  "熟語",
+  "主語",
+  "出張",
+  "循環",
+  "純情",
+  "しょうがない",
+  "上級",
+  "上下",
+  "上旬",
+  "焦点",
+  "上品",
+  "正味",
+  "助教授",
+  "初旬",
+  "書店",
+  "シリーズ",
+  "汁",
+  "真空",
+  "申請",
+  "侵入",
+  "森林",
+  "水産",
+  "垂直",
+  "随筆",
+  "水面",
+  "末っ子",
+  "杉",
+  "隙間",
+  "鈴",
+  "すっきり",
+  "素直",
+  "スマート",
+  "スライド",
+  "狡い",
+  "制作",
+  "清掃",
+  "整備",
+  "正門",
+  "赤道",
+  "せっせと",
+  "迫る",
+  "台詞",
+  "扇子",
+  "先祖",
+  "全般",
+  "線路",
+  "増減",
+  "葬式",
+  "そうっと",
+  "送料",
+  "測定",
+  "祖先",
+  "そのころ",
+  "それなのに",
+  "存じる",
+  "大学院",
+  "対策",
+  "体積",
+  "代名詞",
+  "対立",
+  "耕す",
+  "ただいま",
+  "脱線",
+  "ダブル",
+  "だらしない",
+  "炭鉱",
+  "断水",
+  "短編",
+  "近々",
+  "ちぎる",
+  "縮む",
+  "地点",
+  "中間",
+  "中性",
+  "超過",
+  "調整",
+  "長男",
+  "直線",
+  "貯蔵",
+  "散らかる",
+  "つうか",
+  "通用",
+  "月日",
+  "綱",
+  "潰れる",
+  "爪",
+  "吊る",
+  "定員",
+  "定休日",
+  "出入口",
+  "出来上がる",
+  "凸凹",
+  "でたらめ",
+  "鉄砲",
+  "出迎え",
+  "展開",
+  "伝染",
+  "転々",
+  "電流",
+  "統一",
+  "動作",
+  "登場",
+  "当番",
+  "童話",
+  "どきどき",
+  "特売",
+  "所々",
+  "どっと",
+  "殿",
+  "取り入れる",
+  "捕る",
+  "ナイロン",
+  "仲良し",
+  "傾らか",
+  "なにしろ",
+  "生意気",
+  "南極",
+  "ナンバー",
+  "逃がす",
+  "にこにこ",
+  "日用品",
+  "入社",
+  "縫う",
+  "熱する",
+  "狙う",
+  "濃度",
+  "残らず",
+  "乗り換え",
+  "灰色",
+  "売買",
+  "ばからしい",
+  "歯車",
+  "梯子",
+  "斜",
+  "果たして",
+  "バック",
+  "話合い",
+  "甚だしい",
+  "跳ねる",
+  "早口",
+  "張り切る",
+  "万歳",
+  "バンド",
+  "日帰り",
+  "引受る",
+  "引き止める",
+  "陽射",
+  "ビタミン",
+  "引っ繰り返す",
+  "筆者",
+  "人通り",
+  "独り言",
+  "日日",
+  "日の出",
+  "ひゃっかじてん",
+  "標識",
+  "ビルディング",
+  "広々",
+  "ファスナー",
+  "普及",
+  "複数",
+  "不潔",
+  "塞がる",
+  "武士",
+  "平日",
+  "凹む",
+  "別々",
+  "便所",
+  "方角",
+  "防止",
+  "膨大",
+  "方面",
+  "牧場",
+  "干す",
+  "マンション",
+  "見下ろす",
+  "みじめ",
+  "水着",
+  "みっともない",
+  "醜い",
+  "見舞う",
+  "民謡",
+  "無数",
+  "名作",
+  "名物",
+  "目指す",
+  "目立つ",
+  "メニュー",
+  "面積",
+  "儲ける",
+  "潜る",
+  "モダン",
+  "物置",
+  "モノレール"
+ ],
+ "spot": [
+  "八日",
+  "留学生",
+  "見解",
+  "有効",
+  "そのまま",
+  "加熱",
+  "元日",
+  "屑",
+  "外科",
+  "険しい",
+  "原産",
+  "公衆",
+  "耕地",
+  "高度",
+  "正味",
+  "逃がす"
+ ],
+ "fixed": 157,
+ "yield": {
+  "accepted": 307,
+  "rejected": 353,
+  "tried": 2697,
+  "stop": null,
+  "perCall": 0.606
+ },
+ "skipped": {
+  "dup": 0,
+  "name": 0
+ },
+ "gem": 6,
+ "stats": {
+  "used": {
+   "lexai": 0,
+   "gc": 0,
+   "cf2": 12019,
+   "cfLeak": 0,
+   "cf2Dead": [],
+   "gem": 0,
+   "groq": 371
+  },
+  "budget": {
+   "lexai": 0,
+   "gc": 0,
+   "cf2": 120000
+  },
+  "by": {
+   "groq|openai/gpt-oss-120b": {
+    "ok": 131,
+    "fail": 0,
+    "bad": 0
+   },
+   "groq|qwen/qwen3.8-27b": {
+    "ok": 242,
+    "fail": 1,
+    "bad": 0
+   },
+   "gem|gemini-3.8-flash": {
+    "ok": 0,
+    "fail": 6,
+    "bad": 0
+   },
+   "cf2|@cf/meta/llama-3.3-70b-instruct-fp8-fast": {
+    "ok": 124,
+    "fail": 0,
+    "bad": 0
+   },
+   "cf2|@cf/openai/gpt-oss-120b": {
+    "ok": 1,
+    "fail": 0,
+    "bad": 0
+   },
+   "lexai|gemini-3.5-flash": {
+    "ok": 0,
+    "fail": 1,
+    "bad": 0
+   },
+   "gc-gemini|gemini-2.5-flash": {
+    "ok": 0,
+    "fail": 1,
+    "bad": 0
+   }
+  },
+  "keys": {
+   "gem": {
+    "size": 85,
+    "live": 74,
+    "parked": {
+     "day": 9,
+     "auth": 2
+    }
+   },
+   "groq": {
+    "size": 109,
+    "live": 107,
+    "parked": {
+     "day": 1,
+     "auth": 1
+    }
+   }
+  }
+ },
+ "wiktFlags": [
+  "もしかすると: từ loại adv ↔ conj",
+  "笑い: từ loại n ↔ soft-redirect",
+  "地球: từ loại n ↔ name",
+  "付合う: từ loại v ↔ soft-redirect",
+  "上る: từ loại v ↔ soft-redirect",
+  "街: từ loại n ↔ character/soft-redirect/suffix",
+  "例え: từ loại n ↔ soft-redirect",
+  "前もって: từ loại adv ↔ soft-redirect",
+  "かしこまりました: từ loại interj ↔ soft-redirect",
+  "枯れる: từ loại v ↔ soft-redirect",
+  "ごちそうさま: từ loại interj ↔ soft-redirect",
+  "下書き: từ loại n ↔ soft-redirect",
+  "近々: cách đọc ちかぢか ↔ ちかじか/きんきん",
+  "仲良し: từ loại n ↔ soft-redirect",
+  "目指す: từ loại v ↔ soft-redirect"
+ ]
+}
