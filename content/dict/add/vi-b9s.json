@@ -1,0 +1,752 @@
+{
+ "elevator": {
+  "mis": [
+   {
+    "w": "I went to the fifth floor by the elevator.",
+    "r": "I went to the fifth floor in the elevator.",
+    "why": "Với thang máy ta dùng 'in' hoặc 'take', không dùng 'by', vì đó là một chiếc thang cụ thể mà ta bước vào."
+   },
+   {
+    "w": "Press the button for call the elevator.",
+    "r": "Press the button to call the elevator.",
+    "why": "Để nêu mục đích, dùng to cộng động từ nguyên mẫu, không dùng for cộng động từ."
+   }
+  ],
+  "u": "Elevator là từ Mỹ thông dụng chỉ thang máy trong tòa nhà, hay gặp trong các cụm như take the elevator, press the button hay elevator music. Người ta nói in the elevator chứ không nói by the elevator. Người Anh thường dùng lift. Đừng nhầm với escalator là thang cuốn, hay với tời nâng hàng. Khi tả cảnh trong thang máy, dùng giới từ in hoặc on tùy ngữ cảnh."
+ },
+ "embarrass": {
+  "mis": [
+   {
+    "w": "I am very embarrass when I speak English in public.",
+    "r": "I am very embarrassed when I speak English in public.",
+    "why": "'Embarrass' là động từ; muốn tả cảm giác phải dùng tính từ 'embarrassed'."
+   },
+   {
+    "w": "The story was embarrassed, so everyone laughed.",
+    "r": "The story was embarrassing, so everyone laughed.",
+    "why": "Dùng -ing cho thứ gây ra cảm giác và -ed cho người cảm thấy."
+   }
+  ],
+  "u": "Embarrass là động từ và cần tân ngữ chỉ người: She embarrassed me by singing loudly. Cảm xúc có hai dạng tính từ: embarrassed mô tả người cảm thấy ngượng, còn embarrassing mô tả sự việc gây ngượng. Chú ý chính tả có hai chữ r và hai chữ s. Từ này nhẹ hơn humiliate, vốn chỉ việc bị hạ nhục nặng nề."
+ },
+ "emcee": {
+  "mis": [
+   {
+    "w": "He emceed on the awards night.",
+    "r": "He emceed the awards night.",
+    "why": "Khi là động từ, emcee nhận trực tiếp sự kiện làm tân ngữ, không cần giới từ."
+   },
+   {
+    "w": "The emcee is the person who plays the music at a party.",
+    "r": "The DJ is the person who plays the music at a party.",
+    "why": "Emcee là người nói chuyện với khán giả và giới thiệu tiết mục; người chơi nhạc là DJ."
+   }
+  ],
+  "u": "Emcee là cách đọc của hai chữ cái M và C, viết tắt của master of ceremonies. Từ này chỉ người chào khán giả, giới thiệu diễn giả hoặc tiết mục và giữ chương trình đúng giờ, ở đám cưới, lễ trao giải hay chương trình hài. Nó cũng dùng làm động từ: She will emcee the gala. Host là từ trung tính, thông dụng hơn."
+ },
+ "emergency": {
+  "mis": [
+   {
+    "w": "There was an emergency situation, so we called to the ambulance in a hurry.",
+    "r": "There was an emergency, so we called an ambulance right away.",
+    "why": "'Call' đi thẳng với tân ngữ, không có 'to'; và 'emergency' đã có nghĩa là tình huống nên thêm 'situation' là thừa."
+   },
+   {
+    "w": "Please use the emergency door only in urgent.",
+    "r": "Please use the emergency exit only in an emergency.",
+    "why": "'Urgent' là tính từ; sau 'in' cần danh từ 'an emergency'."
+   }
+  ],
+  "u": "Emergency là tình huống nguy hiểm xảy ra bất ngờ, cần hành động ngay, nên ta nói in an emergency hoặc in case of emergency. Đây là danh từ đếm được: three emergencies in one night. Nó thường bổ nghĩa cho danh từ khác, như emergency exit, emergency room hay emergency contact. Crisis rộng hơn và có thể kéo dài nhiều tháng, còn emergency thường ngắn."
+ },
+ "encourage": {
+  "mis": [
+   {
+    "w": "My teacher encouraged me studying harder.",
+    "r": "My teacher encouraged me to study harder.",
+    "why": "Động từ 'encourage' đi với tân ngữ rồi to-V, không đi với V-ing."
+   },
+   {
+    "w": "The coach encouraged to the team before the match.",
+    "r": "The coach encouraged the team before the match.",
+    "why": "'Encourage' là ngoại động từ nên đi thẳng với tân ngữ, không cần 'to'."
+   }
+  ],
+  "u": "Encourage theo mẫu encourage somebody to do something: Her parents encouraged her to apply. Từ này cũng đi với danh từ, như encourage debate. Trái nghĩa là discourage. Encourage nhẹ nhàng hơn urge hay push, hàm ý ủng hộ và tạo sự tự tin chứ không ép buộc. Tính từ encouraging mô tả tin tốt hoặc lời nói động viên."
+ },
+ "entertain": {
+  "mis": [
+   {
+    "w": "The magician entertained very well to the children.",
+    "r": "The magician entertained the children very well.",
+    "why": "'Entertain' đi thẳng với tân ngữ, không cần 'to'."
+   },
+   {
+    "w": "We entertained for our relatives at home last Sunday.",
+    "r": "We entertained our relatives at home last Sunday.",
+    "why": "Khi 'entertain' nghĩa là tiếp đãi khách, khách là tân ngữ trực tiếp, không dùng 'for'."
+   }
+  ],
+  "u": "Entertain có ba cách dùng: làm khán giả vui, tiếp đãi khách bằng đồ ăn và trò chuyện, và trong văn phong trang trọng là cân nhắc một ý nghĩ hay mối nghi ngờ, như entertain the thought. Từ này cần tân ngữ, nhưng entertaining có thể đứng một mình như danh từ: She does a lot of entertaining. Các danh từ liên quan là entertainer và entertainment."
+ },
+ "entertainment": {
+  "mis": [
+   {
+    "w": "There are many entertainments in this city.",
+    "r": "There is plenty of entertainment in this city.",
+    "why": "Với nghĩa này 'entertainment' là danh từ không đếm được, không thêm 's' và đi với 'is'."
+   },
+   {
+    "w": "I like watching movies because it is a good entertainment.",
+    "r": "I like watching movies because it is good entertainment.",
+    "why": "Không đặt 'a' trước danh từ không đếm được; dùng không mạo từ hoặc 'some'."
+   }
+  ],
+  "u": "Entertainment phần lớn là danh từ không đếm được, gồm các chương trình, phim, nhạc và trò chơi mà người ta thích: We need some entertainment tonight. Muốn đếm, ta nói a form of entertainment hoặc a source of entertainment. Từ này hay xuất hiện trong the entertainment industry và entertainment news. Đừng nhầm với động từ entertain hay người làm nghề giải trí gọi là entertainer."
+ },
+ "environmental": {
+  "mis": [
+   {
+    "w": "Pollution is an environment problem in big cities.",
+    "r": "Pollution is an environmental problem in big cities.",
+    "why": "Trước danh từ cần tính từ 'environmental', không dùng danh từ 'environment'."
+   },
+   {
+    "w": "We should protect the environmental to save wildlife.",
+    "r": "We should protect the environment to save wildlife.",
+    "why": "'Protect' cần tân ngữ là danh từ nên dùng 'environment', không dùng tính từ."
+   }
+  ],
+  "u": "Environmental là tính từ, luôn đứng trước danh từ hoặc sau be: environmental damage, The effects are environmental. Nó liên quan đến thế giới tự nhiên chứ không phải hoàn cảnh xung quanh nói chung. Danh từ là environment, người làm việc về chủ đề này là environmentalist. Trạng từ là environmentally, như trong environmentally friendly packaging."
+ },
+ "equal": {
+  "mis": [
+   {
+    "w": "Two plus two is equal with four.",
+    "r": "Two plus two is equal to four.",
+    "why": "Tính từ 'equal' đi với giới từ 'to' ở nghĩa này, không phải 'with'."
+   },
+   {
+    "w": "All the people are equal in front the law.",
+    "r": "Everyone is equal before the law.",
+    "why": "Dùng 'before' hoặc 'under' the law; 'in front of' chỉ dùng cho vị trí vật lý."
+   }
+  ],
+  "u": "Equal nghĩa là bằng nhau về số lượng, giá trị hoặc địa vị. Các mẫu thường gặp là equal to, equal in size và equal rights. Thường không dùng very với từ này, hãy nói exactly equal. Làm động từ, nó nghĩa là bằng với, như Three plus two equals five. Equality là danh từ và equally là trạng từ."
+ },
+ "eternally": {
+  "mis": [
+   {
+    "w": "I am eternal grateful for your help.",
+    "r": "I am eternally grateful for your help.",
+    "why": "Tính từ 'grateful' được bổ nghĩa bằng trạng từ, nên dùng 'eternally' chứ không phải 'eternal'."
+   },
+   {
+    "w": "The rules eternally were changing, so I felt tired.",
+    "r": "The rules were eternally changing, so I felt tired.",
+    "why": "Trạng từ này thường đứng sau 'were' và trước động từ chính."
+   }
+  ],
+  "u": "Eternally là trạng từ trang trọng, giàu cảm xúc, chỉ điều không có hồi kết. Cụm hay gặp nhất là eternally grateful, dùng khi cảm ơn. Nó cũng hợp với câu thơ về tình yêu hay tuổi trẻ. Trong giao tiếp thường ngày, forever hoặc always nghe tự nhiên hơn. Vì mạnh hơn very nên không cần thêm từ nhấn mạnh khác. Tính từ là eternal và danh từ là eternity."
+ },
+ "eventually": {
+  "mis": [
+   {
+    "w": "Eventually I think that this plan is good.",
+    "r": "In my opinion, this plan is good.",
+    "why": "'Eventually' nghĩa là sau một thời gian dài, không phải 'có thể' hay 'theo tôi'; đây là từ dễ nhầm với từ nghĩa 'có lẽ'."
+   },
+   {
+    "w": "We will eventually meet tomorrow at nine.",
+    "r": "We will meet tomorrow at nine.",
+    "why": "'Eventually' gợi một khoảng chờ lâu nên không hợp với kế hoạch cố định cho ngày mai."
+   }
+  ],
+  "u": "Eventually nghĩa là cuối cùng, sau một khoảng chờ hoặc khó khăn: After three tries, she eventually passed. Từ này thường đứng trước động từ chính hoặc ở đầu câu. Nó không có nghĩa là có lẽ hay có thể, một lỗi phổ biến của người nói tiếng Pháp hoặc Tây Ban Nha. Finally cũng có thể diễn tả sự nhẹ nhõm, còn eventually nhấn mạnh quãng chờ lâu."
+ },
+ "explore": {
+  "mis": [
+   {
+    "w": "We explored about the new market for our product.",
+    "r": "We explored the new market for our product.",
+    "why": "'Explore' là ngoại động từ, không có giới từ trước tân ngữ."
+   },
+   {
+    "w": "The students explore the science by doing experiments.",
+    "r": "The students explore science by doing experiments.",
+    "why": "Với môn học nói chung không dùng 'the'; không mạo từ mới tự nhiên."
+   }
+  ],
+  "u": "Explore bao gồm cả việc đi khám phá nơi chốn, như explore the old town, lẫn nghiên cứu về mặt ý tưởng, như explore a theory hay explore options. Tân ngữ đi liền sau động từ. Nó mang sắc thái tò mò, cởi mở hơn investigate, vốn hàm ý kiểm tra sự việc về một vấn đề. Các từ liên quan là explorer, exploration và tính từ exploratory, như exploratory surgery."
+ },
+ "fairly": {
+  "mis": [
+   {
+    "w": "The movie was fairly excellent.",
+    "r": "The movie was really excellent.",
+    "why": "'Fairly' làm giảm mức độ nên nghe lạ với tính từ cực mạnh như excellent; hãy dùng 'really' hoặc 'absolutely'."
+   },
+   {
+    "w": "Everyone should be treated fair at work.",
+    "r": "Everyone should be treated fairly at work.",
+    "why": "Cần trạng từ để bổ nghĩa cho động từ 'treated' nên dùng 'fairly'."
+   }
+  ],
+  "u": "Fairly có hai nghĩa. Khi làm từ giảm nhẹ, nó nghĩa là ở mức vừa phải: a fairly large room, fairly well, yếu hơn very và quite. Nghĩa thứ hai là một cách công bằng, như judge fairly. Tránh dùng với tính từ cực đoan như brilliant. Với kết quả tiêu cực hoặc bất ngờ, người nói thường chọn pretty hoặc rather."
+ },
+ "fascinate": {
+  "mis": [
+   {
+    "w": "I am fascinating by ancient history.",
+    "r": "I am fascinated by ancient history.",
+    "why": "Dùng tính từ -ed cho người cảm thấy hứng thú, đi với 'by'."
+   },
+   {
+    "w": "The documentary was very fascinated.",
+    "r": "The documentary was very fascinating.",
+    "why": "Thứ gây ra sự hứng thú dùng dạng -ing."
+   }
+  ],
+  "u": "Fascinate mạnh hơn interest, vì hàm ý khó rời mắt hay rời trí khỏi điều đó: Space fascinates her. Chủ ngữ là sự vật còn tân ngữ là người. Tính từ có fascinated, chỉ cảm giác của người và thường đi với by hoặc with, và fascinating, chỉ thứ gây ra cảm giác. Danh từ là fascination, như a fascination with insects."
+ },
+ "fictional": {
+  "mis": [
+   {
+    "w": "This film is based on a fiction story.",
+    "r": "This film is based on a fictional story.",
+    "why": "Trước danh từ cần tính từ 'fictional', không dùng danh từ 'fiction'."
+   },
+   {
+    "w": "He gave the police a fictional name.",
+    "r": "He gave the police a fictitious name.",
+    "why": "Tên bịa ra để lừa là fictitious; fictional dùng cho nhân vật và sự kiện trong truyện."
+   }
+  ],
+  "u": "Fictional mô tả người, nơi chốn hay sự kiện chỉ tồn tại trong truyện, phim hoặc trò chơi: a fictional detective. Nó không hàm ý lừa dối. Trái lại, fictitious thường là bịa ra để đánh lừa, như tên giả trên một mẫu đơn. Danh từ là fiction, trái nghĩa là nonfiction hoặc factual. Fictional thường đứng trước danh từ."
+ },
+ "financial": {
+  "mis": [
+   {
+    "w": "He is having a financial problems this month.",
+    "r": "He is having financial problems this month.",
+    "why": "Không dùng 'a' với danh từ số nhiều; bỏ nó hoặc dùng số ít 'a financial problem'."
+   },
+   {
+    "w": "The bank gave us a finance support for our new shop.",
+    "r": "The bank gave us financial support for our new shop.",
+    "why": "Trước danh từ cần tính từ 'financial', không dùng danh từ 'finance'."
+   }
+  ],
+  "u": "Financial là tính từ chỉ các vấn đề tiền bạc của cá nhân, công ty và ngân hàng: financial planning, financial results. Nó đứng trước danh từ. Danh từ là finance, nghĩa là quản lý tiền, còn người làm nghề là financier hoặc financial adviser. Fiscal hẹp hơn, chỉ ngân sách và thuế của chính phủ, như fiscal policy. Trạng từ là financially."
+ },
+ "fireplace": {
+  "mis": [
+   {
+    "w": "We sat on the fireplace and drank hot tea.",
+    "r": "We sat by the fireplace and drank hot tea.",
+    "why": "'On' nghĩa là ngồi lên trên nó; dùng 'by' hoặc 'in front of' để chỉ sự ở gần."
+   },
+   {
+    "w": "There is a fire place in our living room.",
+    "r": "There is a fireplace in our living room.",
+    "why": "'Fireplace' được viết thành một từ, không tách hai."
+   }
+  ],
+  "u": "Fireplace là chỗ lõm trong tường để đốt lửa, thường có ống khói phía trên và một cái mantel hoặc kệ ở bên trên. Người ta ngồi by hoặc in front of nó, và nhóm lửa hay khơi lửa ở đó. Ngọn lửa không phải là fireplace. Hearth là phần nền phía trước lò, còn stove là loại bếp lò kín."
+ },
+ "firm": {
+  "mis": [
+   {
+    "w": "My brother works at a big firm of computer, in Hanoi.",
+    "r": "My brother works for a big computer firm in Hanoi.",
+    "why": "Dùng 'work for' một công ty, và đặt từ bổ nghĩa 'computer' trước danh từ."
+   },
+   {
+    "w": "I work in a firm of IT, a big company.",
+    "r": "I work for an IT firm, a big company.",
+    "why": "Từ bổ nghĩa 'IT' đứng trước 'firm'; 'work in a firm of IT' là dịch từng chữ."
+   }
+  ],
+  "u": "Là danh từ, firm nghĩa là công ty, thường là công ty nhỏ hoặc vừa cung cấp dịch vụ, như a law firm hay an engineering firm. Người ta work for hoặc work at a firm, và join hoặc leave nó. Từ này nghe chuyên nghiệp hơn shop và nhỏ hơn corporation. Đừng nhầm với tính từ firm nghĩa là cứng hay kiên quyết."
+ },
+ "flow": {
+  "mis": [
+   {
+    "w": "The flow of the people to the city is increasing.",
+    "r": "The flow of people into the city is increasing.",
+    "why": "Với 'flow' dùng 'of people' không có 'the', và 'into' để chỉ hướng vào một nơi."
+   },
+   {
+    "w": "The traffic flows is very slow today.",
+    "r": "The traffic flow is very slow today.",
+    "why": "Là danh từ, 'flow' không có đuôi động từ; 'flows' biến nó thành động từ và làm câu sai."
+   }
+  ],
+  "u": "Là danh từ, flow chỉ sự chuyển động liên tục, trôi chảy của nước, giao thông, tiền hay ý tưởng: the flow of traffic, cash flow. Thường dùng ở số ít và không đếm được. Nhịp làm việc hay lời nói dễ dàng, trôi chảy cũng gọi là flow. Cùng từ này còn là động từ, như The river flows to the sea, và cụm go with the flow nghĩa là thuận theo hoàn cảnh."
+ },
+ "fog": {
+  "mis": [
+   {
+    "w": "There are many fogs in the morning in winter.",
+    "r": "There is a lot of fog in the morning in winter.",
+    "why": "'Fog' chủ yếu là danh từ không đếm được nên không có số nhiều ở nghĩa này và đi với 'is'."
+   },
+   {
+    "w": "The weather is fog today, so flights are late.",
+    "r": "The weather is foggy today, so flights are late.",
+    "why": "Sau 'be' dùng tính từ 'foggy' để mô tả thời tiết."
+   }
+  ],
+  "u": "Fog là lớp mây dày sát mặt đất làm giảm tầm nhìn. Thường không đếm được: dense fog, a bank of fog, fog patches. Bản tin thời tiết nói Fog is expected, và tính từ là foggy. Mist mỏng và nhẹ hơn fog, còn haze là không khí khô hoặc có khói bụi. Fog còn có thể chỉ trạng thái đầu óc mơ hồ: in a fog."
+ },
+ "fold": {
+  "mis": [
+   {
+    "w": "Please fold the paper to half.",
+    "r": "Please fold the paper in half.",
+    "why": "Cụm cố định là 'in half' khi chia thành hai phần bằng nhau."
+   },
+   {
+    "w": "She folded her clothes and put them on the cupboard.",
+    "r": "She folded her clothes and put them in the cupboard.",
+    "why": "Tủ là không gian kín nên quần áo để 'in' chứ không phải 'on'."
+   }
+  ],
+  "u": "Fold nghĩa là gập vật gì đó sao cho một phần nằm đè lên phần khác: fold the shirt, fold a map, fold your arms. Các mẫu quen thuộc là fold in half, fold in two và fold up. Trái nghĩa là unfold. Trong kinh doanh, một công ty có thể fold, tức là thất bại và đóng cửa. Trong chơi bài, fold là bỏ bài."
+ },
+ "folder": {
+  "mis": [
+   {
+    "w": "Please put the document in the folder of the computer.",
+    "r": "Please save the document in the folder on the computer.",
+    "why": "Thư mục nằm 'on' máy tính, còn tập tin nằm 'in' thư mục nên hai giới từ phải đổi."
+   },
+   {
+    "w": "I need two folder for my documents.",
+    "r": "I need two folders for my documents.",
+    "why": "Sau số lớn hơn một, danh từ đếm được phải ở dạng số nhiều."
+   }
+  ],
+  "u": "Folder là bìa cứng hoặc bìa nhựa để kẹp giấy rời, và trên máy tính là nơi chứa các tập tin. Ta create, open, move hoặc rename một folder, còn tập tin nằm trong nó. Directory là từ cũ, mang tính kỹ thuật, chỉ cùng khái niệm trên máy tính. Đừng nhầm với brochure, là tờ quảng cáo được in sẵn."
+ },
+ "folk": {
+  "mis": [
+   {
+    "w": "A lot of folk in my village is farmers.",
+    "r": "A lot of folk in my village are farmers.",
+    "why": "'Folk' chỉ người bình thường được coi là số nhiều nên động từ là 'are'."
+   },
+   {
+    "w": "I like folks music from Vietnam.",
+    "r": "I like folk music from Vietnam.",
+    "why": "Khi làm từ bổ nghĩa với nghĩa truyền thống, 'folk' giữ số ít, không thêm 's'."
+   }
+  ],
+  "u": "Folk có hai cách dùng chính. Là danh từ, nó chỉ những người bình thường, thường ở dạng số nhiều folks và mang sắc thái thân mật: Hi, folks. Older folk are respected here. Làm từ bổ nghĩa, nó mô tả văn hóa truyền thống do dân thường lưu truyền, như folk music, folk songs và folk tales. Trước danh từ khác nó giữ nguyên số ít."
+ },
+ "forever": {
+  "mis": [
+   {
+    "w": "I will remember you for forever.",
+    "r": "I will remember you forever.",
+    "why": "'Forever' là trạng từ nên không cần giới từ đứng trước."
+   },
+   {
+    "w": "They have a forever friendship.",
+    "r": "They have a lifelong friendship.",
+    "why": "Forever là trạng từ nên không bổ nghĩa cho danh từ; dùng tính từ như lifelong hoặc everlasting."
+   }
+  ],
+  "u": "Forever nghĩa là mãi mãi hoặc, theo cách nói thân mật, là rất lâu: The ferry took forever. Đi với take, nó dùng để phàn nàn về sự chậm chạp. Nó có thể đứng cuối mệnh đề, như gone forever, hoặc trước động từ trong văn thơ. Cách viết hai từ for ever chủ yếu là kiểu Anh và hiếm hơn. Từ này không thay được always khi nói về thói quen."
+ },
+ "forewing": {
+  "mis": [
+   {
+    "w": "The butterfly has two forewing and two hindwing.",
+    "r": "The butterfly has two forewings and two hindwings.",
+    "why": "Số hai đòi hỏi danh từ số nhiều nên cả hai từ đều cần -s."
+   },
+   {
+    "w": "The butterfly has a forewings on each side.",
+    "r": "The butterfly has a forewing on each side.",
+    "why": "'A' cần danh từ số ít nên dùng 'forewing'."
+   }
+  ],
+  "u": "Forewing là cánh trước của loài côn trùng có bốn cánh, như bướm, ong hay chuồn chuồn. Nó đi cặp với hindwing là cánh sau nằm phía sau. Các nhà khoa học mô tả màu sắc, hình dạng và chiều dài của forewing để phân loại loài. Ở bọ cánh cứng, forewing cứng lại thành lớp vỏ che. Dạng số nhiều forewings thường gặp hơn dạng số ít."
+ },
+ "fork": {
+  "mis": [
+   {
+    "w": "We came to a fork on the road.",
+    "r": "We came to a fork in the road.",
+    "why": "Cụm cố định là a fork in the road, dùng in."
+   },
+   {
+    "w": "Please give me a forks.",
+    "r": "Please give me a fork.",
+    "why": "'A' đi với danh từ số ít nên 'forks' sai ở sau nó."
+   }
+  ],
+  "u": "Fork là dụng cụ ăn có các răng nhọn, dùng để đưa thức ăn lên miệng. Cặp quen thuộc là knife and fork, theo thứ tự đó. Bạn eat with a fork, và dùng fork để lấy mì ống. Nó cũng có thể là chỗ rẽ nhánh của đường hay sông, như the fork in the road, và động từ fork out nghĩa là miễn cưỡng chi tiền."
+ },
+ "former": {
+  "mis": [
+   {
+    "w": "The former of the two options, the second one, is cheaper.",
+    "r": "The latter of the two options, the second one, is cheaper.",
+    "why": "'Former' chỉ mục thứ nhất trong hai mục, còn 'latter' chỉ mục thứ hai."
+   },
+   {
+    "w": "My former teacher is still teaching me English every day.",
+    "r": "My current teacher is teaching me English every day.",
+    "why": "'Former' nghĩa là không còn giữ vai đó, nên mâu thuẫn với 'still teaching me'."
+   }
+  ],
+  "u": "Former có hai vai trò. Đứng trước danh từ, nó nghĩa là trước đây: a former teacher, the former capital. Với nghĩa này không dùng sau động từ như be. Làm đại từ, đi với the, nó chỉ mục thứ nhất trong hai mục vừa nêu, đối lập với the latter. Ex- thân mật hơn và thường nối bằng dấu gạch, như ex-husband."
+ },
+ "forthright": {
+  "mis": [
+   {
+    "w": "He gave a forthright to the reporter.",
+    "r": "He gave a forthright answer to the reporter.",
+    "why": "'Forthright' là tính từ nên cần một danh từ theo sau."
+   },
+   {
+    "w": "She is very forthrightly about her opinions.",
+    "r": "She is very forthright about her opinions.",
+    "why": "Sau động từ nối is cần tính từ forthright, không dùng trạng từ."
+   }
+  ],
+  "u": "Forthright mô tả người hoặc lời nói thẳng thắn, trung thực và không ngại nói sự thật: a forthright reply, forthright views. Từ này thường mang nghĩa tích cực hoặc trung tính, trang trọng hơn frank. Nó đứng trước danh từ hoặc sau be. Blunt thêm sắc thái thô lỗ, còn forthright thì vẫn lịch sự. Trạng từ là forthrightly."
+ },
+ "fortunately": {
+  "mis": [
+   {
+    "w": "Fortunately, I missed the bus, so I was late.",
+    "r": "Unfortunately, I missed the bus, so I was late.",
+    "why": "'Fortunately' mở đầu cho tin tốt, nhưng lỡ xe buýt là chuyện xấu."
+   },
+   {
+    "w": "Fortunate, nobody was hurt in the crash.",
+    "r": "Fortunately, nobody was hurt in the crash.",
+    "why": "Đầu câu cần trạng từ nên dùng 'fortunately', không dùng tính từ."
+   }
+  ],
+  "u": "Fortunately là trạng từ đứng ngoài câu, cho thấy người nói coi sự việc là may mắn. Thường mở đầu câu và có dấu phẩy: Fortunately, nobody was hurt. Nó cũng có thể đi cùng for và đại từ, như Fortunately for us. Trái nghĩa là unfortunately. Luckily thân mật hơn, còn thankfully thêm sắc thái nhẹ nhõm."
+ },
+ "frighten": {
+  "mis": [
+   {
+    "w": "I was frightening when I saw the snake.",
+    "r": "I was frightened when I saw the snake.",
+    "why": "Người cảm thấy sợ dùng -ed; -ing mô tả thứ gây ra nỗi sợ."
+   },
+   {
+    "w": "The dog frightened of the fireworks.",
+    "r": "The dog was frightened of the fireworks.",
+    "why": "Là tính từ, 'frightened' cần 'was' và đi với 'of'."
+   }
+  ],
+  "u": "Frighten nghĩa là làm ai sợ, thường là đột ngột: The noise frightened the baby. Tân ngữ là người hoặc con vật. Be frightened of hoặc by diễn tả cảm giác của người, còn frightening mô tả thứ đáng sợ. Frighten away hoặc off nghĩa là làm cho cái gì bỏ đi vì sợ. Từ này nhẹ hơn terrify, nghĩa là làm cực kỳ sợ hãi."
+ },
+ "furious": {
+  "mis": [
+   {
+    "w": "She was furiously when she saw the mess.",
+    "r": "She was furious when she saw the mess.",
+    "why": "Sau was cần tính từ furious; furiously là trạng từ."
+   },
+   {
+    "w": "She was furious on her brother for breaking the phone.",
+    "r": "She was furious with her brother for breaking the phone.",
+    "why": "Với người, 'furious' đi với 'with' (hoặc 'at'), không đi với 'on'."
+   }
+  ],
+  "u": "Furious nghĩa là cực kỳ giận dữ, mạnh hơn angry hay mad. Đây là tính từ mạnh nên dùng absolutely hoặc utterly, không dùng very. Người mà ta giận đi sau with hoặc at, còn nguyên nhân đi sau about hoặc at. Furious cũng có thể tả thời tiết hay cường độ: a furious storm, at a furious pace. Trạng từ là furiously."
+ },
+ "further": {
+  "mis": [
+   {
+    "w": "The village is more far from here than the town.",
+    "r": "The village is further from here than the town.",
+    "why": "Dạng so sánh của 'far' là 'further' hoặc 'farther', không phải 'more far'."
+   },
+   {
+    "w": "Please contact us for further informations.",
+    "r": "Please contact us for further information.",
+    "why": "'Information' là danh từ không đếm được, không bao giờ thêm -s."
+   }
+  ],
+  "u": "Further là trạng từ nghĩa là thêm hoặc ở mức sâu hơn, như We must discuss this further, và cũng dùng cho khoảng cách, như a mile further. Là tính từ nó nghĩa là bổ sung: further questions. Farther chủ yếu chỉ dùng cho khoảng cách vật lý. Trong thư trang trọng, For further information, please call là câu kết rất phổ biến."
+ },
+ "garbage": {
+  "mis": [
+   {
+    "w": "There are many garbages on the street.",
+    "r": "There is a lot of garbage on the street.",
+    "why": "'Garbage' là danh từ không đếm được nên không có số nhiều và dùng 'a lot of'."
+   },
+   {
+    "w": "Please put the garbage to the garbage can.",
+    "r": "Please put the garbage in the garbage can.",
+    "why": "Sau 'put' thì vật chứa đi với 'in', không phải 'to'."
+   }
+  ],
+  "u": "Trong tiếng Anh Mỹ, garbage là rác từ nhà và bếp: Take out the garbage. Đây là danh từ không đếm được, nên dùng a piece of garbage hoặc some garbage và đi với động từ số ít. Người Anh nói rubbish. Trash thường là rác khô như giấy, còn garbage là rác ướt từ thức ăn. Thân mật, garbage còn có nghĩa là vớ vẩn: That idea is garbage."
+ },
+ "gardener": {
+  "mis": [
+   {
+    "w": "My father is a garden who works all day.",
+    "r": "My father is a gardener who works all day.",
+    "why": "Từ chỉ người là 'gardener'; 'garden' chỉ nơi."
+   },
+   {
+    "w": "He is gardener at the hotel.",
+    "r": "He is a gardener at the hotel.",
+    "why": "Danh từ chỉ nghề ở số ít cần 'a' sau be."
+   }
+  ],
+  "u": "Gardener là người chăm sóc vườn, như một sở thích hoặc công việc được trả lương. Keen gardener chỉ người nghiệp dư nhiệt tình, còn head gardener quản lý khuôn viên của một cơ ngơi lớn. Động từ liên quan là garden, như I garden on weekends, và danh từ gardening chỉ hoạt động này. Landscaper là người thiết kế không gian ngoài trời."
+ },
+ "gather": {
+  "mis": [
+   {
+    "w": "The students gathered around of the teacher.",
+    "r": "The students gathered around the teacher.",
+    "why": "'Around' đã là giới từ nên 'of' là thừa."
+   },
+   {
+    "w": "We gathered the family together at the table and sat us down.",
+    "r": "We gathered the family at the table and sat down.",
+    "why": "'Sit down' không dùng dạng phản thân trong tiếng Anh nên 'sat us down' sai ở đây."
+   }
+  ],
+  "u": "Gather có thể là ngoại động từ hoặc nội động từ. Người ta gather khi tụ lại với nhau: Neighbors gathered outside. Bạn gather đồ vật khi thu thập chúng, như gather evidence, gather wood. Nó cũng có trong các thành ngữ như gather speed, gather strength và I gather that, nghĩa là tôi hiểu rằng. Assemble trang trọng hơn, còn collect dùng cho đồ vật."
+ },
+ "generally": {
+  "mis": [
+   {
+    "w": "In generally, Vietnamese people are friendly.",
+    "r": "In general, Vietnamese people are friendly.",
+    "why": "Cụm cố định là in general; generally là trạng từ và không đứng sau in."
+   },
+   {
+    "w": "The rule is generally accepted by every single person.",
+    "r": "The rule is generally accepted by most people.",
+    "why": "Generally nghĩa là trong hầu hết trường hợp nên không hợp với mọi người không trừ ai."
+   }
+  ],
+  "u": "Generally có hai nghĩa chính. Nó nghĩa là thường thường, như I generally walk to work, và nghĩa là đa số mọi người hoặc trong hầu hết trường hợp, như a generally accepted rule. Generally speaking mở đầu một nhận xét về xu hướng chung. Nó đứng trước động từ chính hoặc đầu câu. In general là cách nói thay thế và hợp với cuối mệnh đề."
+ },
+ "genocide": {
+  "mis": [
+   {
+    "w": "Genocides are killing of many people in a war.",
+    "r": "Genocide is the deliberate killing of a whole group of people.",
+    "why": "Genocide là tội ác nhắm vào cả một nhóm người, không phải mọi vụ giết hại trong chiến tranh."
+   },
+   {
+    "w": "The country committed a genocide of many soldiers.",
+    "r": "The regime committed genocide against a minority.",
+    "why": "Genocide nhắm vào nhóm dân thường vì thân phận của họ, nên nạn nhân không chỉ là lính trong trận đánh."
+   }
+  ],
+  "u": "Genocide chỉ việc cố ý hủy diệt một nhóm quốc gia, dân tộc, chủng tộc hay tôn giáo. Đây là thuật ngữ pháp lý và đạo đức, cần dùng thận trọng. Thường là danh từ không đếm được: commit genocide, accuse someone of genocide. Tính từ là genocidal, như genocidal violence. Nó không đồng nghĩa với massacre, vốn là một cuộc tấn công đơn lẻ có nhiều nạn nhân."
+ },
+ "geological": {
+  "mis": [
+   {
+    "w": "The geology survey showed many rocks.",
+    "r": "The geological survey showed many rocks.",
+    "why": "Trước danh từ dùng tính từ 'geological', không dùng danh từ 'geology'."
+   },
+   {
+    "w": "He is a geological who studies rocks.",
+    "r": "He is a geologist who studies rocks.",
+    "why": "Người làm nghề là 'geologist'; 'geological' chỉ là tính từ."
+   }
+  ],
+  "u": "Geological là tính từ cho mọi thứ liên quan đến địa chất học, ngành khoa học về cấu trúc và lịch sử của Trái Đất. Nó thường đứng trước danh từ: a geological map, geological time. Trong tiếng Anh Mỹ, geologic là biến thể ngắn hơn có cùng nghĩa. Người làm nghề là geologist, ngành là geology, và geologically là trạng từ."
+ },
+ "geology": {
+  "mis": [
+   {
+    "w": "I study the geology and the geography at university.",
+    "r": "I study geology and geography at university.",
+    "why": "Tên môn học được dùng không có 'the' trong câu nói chung."
+   },
+   {
+    "w": "The geology of Italy are interesting.",
+    "r": "The geology of Italy is interesting.",
+    "why": "'Geology' là danh từ số ít nên đi với 'is'."
+   }
+  ],
+  "u": "Geology là ngành khoa học về đá, khoáng vật, các tầng của Trái Đất và những thay đổi chúng trải qua. Là môn học, nó không có mạo từ: She studies geology. Nó cũng có thể chỉ cấu trúc đá thực tế của một nơi, như the geology of the island. Chuyên gia là geologist và tính từ là geological. Geography nói về các địa điểm chứ không phải đá."
+ },
+ "ginger": {
+  "mis": [
+   {
+    "w": "I put three gingers in the soup.",
+    "r": "I put some ginger in the soup.",
+    "why": "'Ginger' là gia vị không đếm được; dùng 'some' hoặc 'a piece of'."
+   },
+   {
+    "w": "I drank a cup of gingar tea.",
+    "r": "I drank a cup of ginger tea.",
+    "why": "Tên gia vị viết là ginger, có i và e trước chữ r."
+   }
+  ],
+  "u": "Ginger là củ gừng cay, thơm, dùng tươi, khô hoặc xay trong nấu ăn, đồ uống và bài thuốc. Với nghĩa này nó không đếm được: a piece of ginger, a spoonful of ground ginger. Nó xuất hiện trong ginger tea, ginger ale và gingerbread. Trong tiếng Anh Anh, ginger còn tả tóc đỏ cam, và cách dùng này có thể bị coi là thiếu tế nhị."
+ },
+ "glint": {
+  "mis": [
+   {
+    "w": "The knife glinted at the sun.",
+    "r": "The knife glinted in the sun.",
+    "why": "Ánh sáng trên bề mặt được nói là in the sun, không dùng at the sun."
+   },
+   {
+    "w": "His eyes glinted of excitement.",
+    "r": "His eyes glinted with excitement.",
+    "why": "Cảm xúc hiện qua đôi mắt được dẫn bằng 'with'."
+   }
+  ],
+  "u": "Glint là động từ nghĩa là phát ra những tia sáng nhỏ, nhanh, như kim loại, kính hay mặt nước dưới nắng: The coin glinted. Ánh sáng ngắn và sắc, khác với glow. Nó cũng tả đôi mắt ánh lên cảm xúc, như her eyes glinted with mischief. Danh từ là a glint, dùng trong a glint of light hay a glint in his eye."
+ },
+ "goalkeeper": {
+  "mis": [
+   {
+    "w": "The goalkeeper kicked the ball with the hand.",
+    "r": "The goalkeeper caught the ball with his hands.",
+    "why": "'Kick' dùng chân; thủ môn bắt hoặc ném bóng bằng tay."
+   },
+   {
+    "w": "He plays at goalkeeper in our team.",
+    "r": "He plays as goalkeeper in our team.",
+    "why": "Dùng 'as' cho vai trò, hoặc 'in goal' cho vị trí."
+   }
+  ],
+  "u": "Goalkeeper là cầu thủ có nhiệm vụ ngăn đội kia ghi bàn, chủ yếu trong bóng đá, khúc côn cầu và bóng ném. Dạng rút gọn thân mật là goalie, và keeper phổ biến trong bóng đá Anh. Trong khúc côn cầu trên băng ở Bắc Mỹ, từ thường dùng là goaltender. Bạn play as goalkeeper hoặc in goal, và save chứ không phải block một cú sút."
+ },
+ "goblin": {
+  "mis": [
+   {
+    "w": "Goblin is a kind person who gives gifts.",
+    "r": "A goblin is a small, mean creature in fairy tales.",
+    "why": "Goblin trong truyện dân gian là sinh vật tinh nghịch, không phải người tốt; danh từ số ít cũng cần 'a'."
+   },
+   {
+    "w": "The goblin were hiding behind the tree.",
+    "r": "The goblins were hiding behind the tree.",
+    "why": "Nếu động từ là 'were' số nhiều thì danh từ cũng phải số nhiều."
+   }
+  ],
+  "u": "Goblin là sinh vật nhỏ, xấu xí và thường độc ác trong truyện dân gian châu Âu và truyện giả tưởng. Goblin thường tinh ranh, tham lam hoặc láu cá và sống dưới lòng đất hay trong rừng tối. Trong truyện và trò chơi giả tưởng hiện đại, chúng hay là kẻ thù. Từ này chỉ dùng cho sinh vật tưởng tượng chứ không dùng để chửi người thật."
+ },
+ "graduate": {
+  "mis": [
+   {
+    "w": "She graduated university last year.",
+    "r": "She graduated from university last year.",
+    "why": "Động từ này cần 'from' trước tên trường."
+   },
+   {
+    "w": "I will graduate the university next summer.",
+    "r": "I will graduate from university next summer.",
+    "why": "'Graduate' là nội động từ và cần 'from', đồng thời 'university' không cần 'the' ở đây."
+   }
+  ],
+  "u": "Là động từ, graduate nghĩa là hoàn thành một chương trình học hay lấy bằng ở trường học hoặc đại học. Mẫu là graduate from một nơi, và in hoặc with cho ngành hoặc kết quả: graduate in law, graduate with honors. Trong tiếng Anh Mỹ, từ này còn áp dụng cho trung học. Danh từ là a graduate, còn graduation là lễ hoặc hành động tốt nghiệp."
+ },
+ "grateful": {
+  "mis": [
+   {
+    "w": "I am very grateful you for your help.",
+    "r": "I am very grateful to you for your help.",
+    "why": "'Grateful' đi với 'to' cho người và 'for' cho việc."
+   },
+   {
+    "w": "We are grateful of your kind words.",
+    "r": "We are grateful for your kind words.",
+    "why": "Điều bạn biết ơn đi sau 'for', không phải 'of'."
+   }
+  ],
+  "u": "Grateful nghĩa là cảm thấy biết ơn. Mẫu thông dụng là grateful to somebody for something và grateful that cộng mệnh đề. Nó ấm áp hơn việc chỉ nói thanks và thường nghe chân thành. Thankful gần nghĩa nhưng hay gắn với sự nhẹ nhõm: thankful that nobody was hurt. Trong thư từ, I would be grateful if you could là cách nhờ vả lịch sự."
+ },
+ "growth": {
+  "mis": [
+   {
+    "w": "There is a growth on the number of students.",
+    "r": "There is a growth in the number of students.",
+    "why": "Dùng 'in' sau 'growth' để nêu thứ tăng."
+   },
+   {
+    "w": "The economy has growth fast this year.",
+    "r": "The economy has grown fast this year.",
+    "why": "'Growth' là danh từ; dạng động từ là 'grown'."
+   }
+  ],
+  "u": "Growth là danh từ chỉ sự tăng về kích thước, số lượng hoặc sức mạnh, từ cây cối và trẻ em đến công ty và nền kinh tế. Thường không đếm được: rapid growth, signs of growth. A growth in something nêu thứ đã tăng, còn growth of a place nêu nơi chốn. Trong y học, a growth còn là khối u, và khi đó nó đếm được."
+ },
+ "guard": {
+  "mis": [
+   {
+    "w": "The thief caught the guard on guard.",
+    "r": "The thief caught the guard off guard.",
+    "why": "'Off guard' nghĩa là không đề phòng; 'on guard' nghĩa là cảnh giác, ngược lại."
+   },
+   {
+    "w": "He works as guard in the bank.",
+    "r": "He works as a guard in the bank.",
+    "why": "Danh từ chỉ nghề ở số ít cần 'a' sau 'as'."
+   }
+  ],
+  "u": "Là danh từ, guard chỉ người làm nhiệm vụ bảo vệ một nơi, người hoặc tù nhân: a security guard, a prison guard. Nó còn có trong các cụm như stand guard, be on guard và be caught off guard. Cùng từ này là động từ, như guard the door. Guard cũng chỉ vật che chắn bảo vệ, như a mouth guard."
+ },
+ "hairdresser": {
+  "mis": [
+   {
+    "w": "I will cut my hair at the hairdresser tomorrow.",
+    "r": "I'm going to have my hair cut at the hairdresser's tomorrow.",
+    "why": "Bạn không tự cắt tóc ở đó; cấu trúc 'have your hair cut' cho thấy người khác làm."
+   },
+   {
+    "w": "She works in a hairdresser as a hairdress.",
+    "r": "She works in a hair salon as a hairdresser.",
+    "why": "Người làm nghề là hairdresser; 'hairdress' không phải danh từ."
+   }
+  ],
+  "u": "Hairdresser là người cắt, nhuộm và tạo kiểu tóc, thường cho cả nữ và nam. Người ta go to the hairdresser hoặc the hairdresser's, dạng sở hữu chỉ tiệm. Barber là người chủ yếu cắt tóc nam, còn stylist là cách gọi thân thiện thông dụng. Trong lời nói hằng ngày, ta nói have your hair cut thay vì tự cắt tóc mình."
+ },
+ "happiness": {
+  "mis": [
+   {
+    "w": "I wish you many happinesses in the new year.",
+    "r": "I wish you happiness in the new year.",
+    "why": "'Happiness' thường không đếm được và không có số nhiều ở cách dùng này."
+   },
+   {
+    "w": "Money can't buy the happy.",
+    "r": "Money can't buy happiness.",
+    "why": "'Happy' là tính từ; danh từ chỉ cảm giác là 'happiness'."
+   }
+  ],
+  "u": "Happiness là danh từ không đếm được chỉ trạng thái vui vẻ, hài lòng: money and happiness, find happiness. Nó mô tả tâm trạng sâu và lâu bền hơn joy, vốn là một cơn vui ngắn. Ta nói happiness in something hoặc happiness with someone. Tính từ là happy, trạng từ là happily, và trái nghĩa là unhappiness."
+ },
+ "hardly": {
+  "mis": [
+   {
+    "w": "I don't hardly know him.",
+    "r": "I hardly know him.",
+    "why": "'Hardly' đã mang nghĩa phủ định nên thêm 'don't' là phủ định kép."
+   },
+   {
+    "w": "She works very hardly every day.",
+    "r": "She works very hard every day.",
+    "why": "'Hardly' không có nghĩa là chăm chỉ; trạng từ cho nghĩa đó là 'hard'."
+   }
+  ],
+  "u": "Hardly nghĩa là hầu như không, diễn đạt mức độ hay số lượng rất nhỏ: I could hardly breathe, hardly any money. Đừng dùng với động từ phủ định, và đừng nhầm với trạng từ hard là nỗ lực nhiều. Hardly ever nghĩa là hầu như không bao giờ. Ở đầu mệnh đề, nó gây đảo ngữ: Hardly had we left when it rained."
+ }
+}

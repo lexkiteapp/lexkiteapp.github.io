@@ -1,0 +1,752 @@
+{
+ "hound": {
+  "mis": [
+   {
+    "w": "Hounds follow the fox by their strong smell sense.",
+    "r": "Hounds follow the fox by their keen sense of smell.",
+    "why": "The natural phrase is 'sense of smell'; 'smell sense' is not used in English."
+   },
+   {
+    "w": "Reporters hound to the actress wherever she goes.",
+    "r": "Reporters hound the actress wherever she goes.",
+    "why": "As a verb, hound is transitive and takes its object directly, without to."
+   }
+  ],
+  "u": "Hound refers to a dog bred to hunt by scent or speed, such as a foxhound or a greyhound, so it is narrower than the everyday word dog. It usually appears in hunting contexts, in compounds like bloodhound and hound dog, or in the phrase a pack of hounds. As a verb, hound means to chase or pester someone relentlessly, which is common in news writing about reporters."
+ },
+ "housewife": {
+  "mis": [
+   {
+    "w": "My mother is housewife and she cooks for us every day.",
+    "r": "My mother is a housewife and she cooks for us every day.",
+    "why": "Housewife is a singular countable noun, so it needs the article a after is."
+   },
+   {
+    "w": "Many housewifes in my village sell vegetables at the market.",
+    "r": "Many housewives in my village sell vegetables at the market.",
+    "why": "The plural of housewife is housewives, because the f changes to v."
+   }
+  ],
+  "u": "Housewife names a person, traditionally a woman, who runs the home full time without a paid job. Today many speakers choose homemaker or stay-at-home mum or dad, since housewife can sound old-fashioned and leaves men out. Remember the plural housewives. You would say, She was a housewife for ten years before she went back to work."
+ },
+ "hymn": {
+  "mis": [
+   {
+    "w": "The congregation prayed a hymn together before the sermon.",
+    "r": "The congregation sang a hymn together before the sermon.",
+    "why": "You sing a hymn; you pray a prayer, so the verb must be sang."
+   },
+   {
+    "w": "The choir is practising hymn for the Christmas service.",
+    "r": "The choir is practising hymns for the Christmas service.",
+    "why": "Hymn is countable, so a general reference needs the plural hymns or an article."
+   }
+  ],
+  "u": "A hymn is a song of praise, most often a religious one sung in church by the whole congregation. The final n is silent, so say /hɪm/. People sing hymns, open a service with a hymn, or consult a hymn book. Hymn can also mean a national song, as in a national hymn, and it is close to anthem but warmer and more devotional."
+ },
+ "hyphen": {
+  "mis": [
+   {
+    "w": "She is a well known author in our country.",
+    "r": "She is a well-known author in our country.",
+    "why": "A compound adjective before a noun is normally joined by a hyphen."
+   },
+   {
+    "w": "A long word can be split with a hyphen in the end of a line.",
+    "r": "A long word can be split with a hyphen at the end of a line.",
+    "why": "The fixed phrase is at the end of a line, not in the end."
+   }
+  ],
+  "u": "A hyphen is the short mark (-) that joins parts of a compound, as in mother-in-law, or shows that a word continues on the next line. Do not confuse it with a dash, which is longer and separates parts of a sentence. Use a hyphen in modifiers before nouns, such as a part-time job, but usually not after the verb: The job is part time."
+ },
+ "imbalance": {
+  "mis": [
+   {
+    "w": "There is a big imbalance of men and women in this profession.",
+    "r": "There is a big imbalance between men and women in this profession.",
+    "why": "Use imbalance between two groups, not imbalance of them."
+   },
+   {
+    "w": "Eating only rice can cause an unbalance in your diet.",
+    "r": "Eating only rice can cause an imbalance in your diet.",
+    "why": "The noun is imbalance; unbalance is mainly a verb, and the adjective is unbalanced."
+   }
+  ],
+  "u": "Imbalance means a situation in which things that should be equal or in proportion are not. It often appears with a modifier: a hormonal imbalance, a trade imbalance, a gender imbalance. Use between for the two sides and in for the area, as in an imbalance in the budget. Typical verbs are correct, redress and cause, and it is more formal than the phrase not equal."
+ },
+ "immensely": {
+  "mis": [
+   {
+    "w": "Thank you immensely much for your help yesterday.",
+    "r": "Thank you very much for your help yesterday.",
+    "why": "Do not combine immensely with much; say very much, or simply thank you immensely."
+   },
+   {
+    "w": "The company has grown immense in the last ten years.",
+    "r": "The company has grown immensely in the last ten years.",
+    "why": "A verb is modified by the adverb immensely, not the adjective immense."
+   }
+  ],
+  "u": "Immensely is a strong adverb meaning to a very great degree. It goes before adjectives such as popular, grateful or talented, and after verbs such as enjoy, benefit or appreciate: She enjoyed the concert immensely. It sounds stronger and a little more formal than very. Do not put it before a noun, and do not combine it with much, since immensely already carries the idea of a large amount."
+ },
+ "impress": {
+  "mis": [
+   {
+    "w": "I was very impressive by her speech last night.",
+    "r": "I was very impressed by her speech last night.",
+    "why": "Impressed describes the person who feels admiration; impressive describes the thing."
+   },
+   {
+    "w": "He wants to impress to his new boss.",
+    "r": "He wants to impress his new boss.",
+    "why": "Impress is a transitive verb and takes its object directly without to."
+   }
+  ],
+  "u": "Impress is a transitive verb: you impress someone with something, and people are impressed by or with it. Keep the three forms apart: impress is the verb, impressed describes how someone feels, and impressive describes what causes the feeling. The structure impress something on someone, as in impress the need for care on the staff, means to make them understand it."
+ },
+ "inch": {
+  "mis": [
+   {
+    "w": "She bought a six-inches ruler at the shop.",
+    "r": "She bought a six-inch ruler at the shop.",
+    "why": "In a hyphenated modifier before a noun, the unit stays singular."
+   },
+   {
+    "w": "He is about seventy inch tall.",
+    "r": "He is about seventy inches tall.",
+    "why": "After a number greater than one, inch takes the plural inches."
+   }
+  ],
+  "u": "An inch is a unit of length equal to about 2.54 centimetres, used in the US and, informally, in the UK. Use the plural after numbers (ten inches) but the singular in a hyphenated modifier: a ten-inch screen. The idioms give an inch and every inch of mean, respectively, to yield a little and the whole of something. Inch can also be a verb meaning to move very slowly."
+ },
+ "independence": {
+  "mis": [
+   {
+    "w": "She wants independence of her parents and plans to move out.",
+    "r": "She wants independence from her parents and plans to move out.",
+    "why": "Independence takes from for the person or thing you are free of."
+   },
+   {
+    "w": "Many countries won their independency after the war.",
+    "r": "Many countries won their independence after the war.",
+    "why": "The noun is independence; independency is rare and not used in this sense."
+   }
+  ],
+  "u": "Independence is the state of not depending on someone else, whether a nation free from foreign rule or a person who makes their own decisions. Pair it with from: independence from Britain. The related adjective independent takes of or from, but the noun mostly takes from. Common phrases are financial independence, gain independence and declare independence."
+ },
+ "infamous": {
+  "mis": [
+   {
+    "w": "She is infamous for her kindness to every neighbour.",
+    "r": "She is famous for her kindness to every neighbour.",
+    "why": "Infamous always means famous for something bad, so it cannot describe kindness."
+   },
+   {
+    "w": "He is an unfamous singer, so almost nobody knows his songs.",
+    "r": "He is an unknown singer, so almost nobody knows his songs.",
+    "why": "Infamous means famous for something bad; to say not famous, use unknown or little-known."
+   }
+  ],
+  "u": "Infamous describes a person, place or event that is well known for something bad, such as a crime, a scandal or cruelty. It is not the opposite of famous in the sense of unknown: an infamous person is widely known, but for the wrong reasons. Say an infamous dictator or an infamous trial, and use for to give the reason: infamous for his cruelty. Notorious is a close synonym. Stress the first syllable, IN-fuh-mus, and note that the noun is infamy."
+ },
+ "infant": {
+  "mis": [
+   {
+    "w": "My infant brother is twelve years old and loves football.",
+    "r": "My younger brother is twelve years old and loves football.",
+    "why": "Infant means a very young baby, not simply a younger sibling."
+   },
+   {
+    "w": "The infant mortality is falling in many countries.",
+    "r": "Infant mortality is falling in many countries.",
+    "why": "Infant mortality is a general, uncountable idea and takes no article here."
+   }
+  ],
+  "u": "An infant is a baby or a very young child, usually under about a year or two, and the word is more formal and clinical than baby. It is common in medical and legal writing and in set phrases such as infant mortality, infant formula and infant school in Britain. As an adjective it means early or just beginning, as in an infant industry."
+ },
+ "initially": {
+  "mis": [
+   {
+    "w": "At the initially, I could not understand my teacher.",
+    "r": "At first, I could not understand my teacher.",
+    "why": "Initially is an adverb on its own; 'at the initially' is not grammatical."
+   },
+   {
+    "w": "I initial thought the job would be easy.",
+    "r": "I initially thought the job would be easy.",
+    "why": "An adverb is needed to modify the verb, so use initially, not initial."
+   }
+  ],
+  "u": "Initially means at the beginning of a process or situation, and it usually hints that things later changed: Initially, I was nervous, but I soon relaxed. It is more formal than at first. It often sits before the verb, as in I initially thought, or opens a sentence before however or but. It can also look ahead: Initially, the system will serve only students. Do not write at the initially."
+ },
+ "insist": {
+  "mis": [
+   {
+    "w": "She insisted me to stay for dinner.",
+    "r": "She insisted that I stay for dinner.",
+    "why": "Insist cannot take an object plus to; use a that-clause or insist on."
+   },
+   {
+    "w": "He insists to pay the bill every time.",
+    "r": "He insists on paying the bill every time.",
+    "why": "After insist, the preposition on is followed by a gerund, not to plus infinitive."
+   }
+  ],
+  "u": "Insist has two main patterns. With on, it takes a noun or -ing form: He insists on paying. With a that-clause, it takes the base verb or should: She insisted that he stay. It means to demand firmly, but it also means to keep claiming something is true, as in He insists he is innocent. It is stronger than ask or suggest."
+ },
+ "install": {
+  "mis": [
+   {
+    "w": "I need to install the application to my laptop first.",
+    "r": "I need to install the application on my laptop first.",
+    "why": "Software is installed on a device, so the preposition is on, not to."
+   },
+   {
+    "w": "The technician installation the new boiler yesterday.",
+    "r": "The technician installed the new boiler yesterday.",
+    "why": "Installation is the noun; the verb is install, and it needs -ed for the past."
+   }
+  ],
+  "u": "Install means to put equipment or software in place so that it is ready to use: install a heating system, install an app. Say install on a computer or phone and in a building or room. The noun is installation, and the person who does the work is an installer. In formal writing it can also mean to place someone officially in a post, as in install a new president. Do not use installation as a verb."
+ },
+ "insult": {
+  "mis": [
+   {
+    "w": "He insulted to me in front of everyone.",
+    "r": "He insulted me in front of everyone.",
+    "why": "Insult is a transitive verb, so the object follows it directly."
+   },
+   {
+    "w": "I felt insulting when she laughed at my accent.",
+    "r": "I felt insulted when she laughed at my accent.",
+    "why": "Insulted describes the person hurt; insulting describes the remark or action."
+   }
+  ],
+  "u": "As a verb, insult means to say or do something rude that hurts someone's pride, and it is stressed on the second syllable: /ɪnˈsʌlt/. The noun is stressed on the first: an INsult. People are insulted by a remark, and a remark is insulting. The idiom add insult to injury means to make a bad situation worse."
+ },
+ "jail": {
+  "mis": [
+   {
+    "w": "He was sent to the jail for five years.",
+    "r": "He was sent to jail for five years.",
+    "why": "Use no article when jail means the punishment, as with go to school."
+   },
+   {
+    "w": "The thief was jailed to three years.",
+    "r": "The thief was jailed for three years.",
+    "why": "The length of a sentence is introduced by for."
+   }
+  ],
+  "u": "Jail is a place where people are held for a crime or while waiting for trial; in American English it is often used loosely for any prison. Drop the article in set phrases: go to jail, be in jail, get out of jail. Use the article when you mean the building: He walked past the jail. As a verb it takes for: jailed for fraud."
+ },
+ "joint": {
+  "mis": [
+   {
+    "w": "The success was a join effort by the whole team.",
+    "r": "The success was a joint effort by the whole team.",
+    "why": "The adjective is joint, ending in t; join is only a verb."
+   },
+   {
+    "w": "I share a joint bank account to my wife.",
+    "r": "I share a joint bank account with my wife.",
+    "why": "You have something jointly with someone, so use with."
+   }
+  ],
+  "u": "Joint, as an adjective, describes something shared or done by two or more people or groups: a joint statement, a joint venture, a joint account. It always comes before the noun. The word together is usually unnecessary after it, because the meaning is already included. A joint is also a noun, for instance a knee joint."
+ },
+ "joy": {
+  "mis": [
+   {
+    "w": "She was crying of joy when she saw her son.",
+    "r": "She was crying with joy when she saw her son.",
+    "why": "Strong emotions that cause an action take with or for, not of."
+   },
+   {
+    "w": "It was a joy to meeting you at last.",
+    "r": "It was a joy to meet you at last.",
+    "why": "The pattern is a joy to plus the base verb."
+   }
+  ],
+  "u": "Joy is a deep, bright feeling of happiness, stronger than pleasure. It is usually uncountable (great joy), but a joy can mean a lovely person or experience, and joys means the pleasures of something: the joys of travel. Typical combinations are jump for joy, cry with joy, tears of joy and It was a joy to see you."
+ },
+ "judgment": {
+  "mis": [
+   {
+    "w": "He has good judgment on people and rarely trusts the wrong person.",
+    "r": "He has good judgment about people and rarely trusts the wrong person.",
+    "why": "Judgment is followed by about or of when it names the subject, not on."
+   },
+   {
+    "w": "Please do not judgment others by their clothes.",
+    "r": "Please do not judge others by their clothes.",
+    "why": "Judgment is a noun; the verb you need is judge."
+   }
+  ],
+  "u": "Judgment is the ability to form a sensible opinion, or the opinion itself: use your judgment, poor judgment, in my judgment. It can also mean an official decision in court. British English often adds an e, judgement, while judgment is standard in American usage and in legal writing. Pass judgment on someone means to criticise them, often unfairly."
+ },
+ "kangaroo": {
+  "mis": [
+   {
+    "w": "Kangaroos live in Australia, so we saw many kangaroo there.",
+    "r": "Kangaroos live in Australia, so we saw many kangaroos there.",
+    "why": "Many needs a plural noun, so the word must be kangaroos."
+   },
+   {
+    "w": "A kangaroo carries its baby in a bag on its stomach.",
+    "r": "A kangaroo carries its baby in a pouch on its stomach.",
+    "why": "The marsupial's baby is carried in a pouch, not a bag."
+   }
+  ],
+  "u": "A kangaroo is a large Australian marsupial that hops on strong hind legs. The female carries her young, called a joey, in a pouch on her belly. The plural is kangaroos, and in casual speech people say roo. The phrase kangaroo court means an unofficial group that judges people unfairly, ignoring proper legal rules."
+ },
+ "landscape": {
+  "mis": [
+   {
+    "w": "The hotel has a beautiful landscape from the room.",
+    "r": "The hotel has a beautiful view from the room.",
+    "why": "A room has a view; landscape names the land itself, not what you see from a place."
+   },
+   {
+    "w": "The whole landscape were white with snow.",
+    "r": "The whole landscape was white with snow.",
+    "why": "Landscape is singular here, so the verb must be was."
+   }
+  ],
+  "u": "Landscape is a large area of land seen as a whole, with its hills, fields and buildings: a rural landscape. It also works figuratively, as in the political landscape or the media landscape. A landscape is what the land looks like, while a view is what you see from a spot. In art, landscape also describes a picture format that is wider than it is tall."
+ },
+ "league": {
+  "mis": [
+   {
+    "w": "My team plays at the Premier League in London.",
+    "r": "My team plays in the Premier League in London.",
+    "why": "A team plays in a league, not at it."
+   },
+   {
+    "w": "Liverpool is on the top of the league this season.",
+    "r": "Liverpool is at the top of the league this season.",
+    "why": "The fixed phrase is at the top of, not on the top of."
+   }
+  ],
+  "u": "A league is a group of sports teams that play against one another over a season, and the final ranking is shown in the league table. Teams play in a league, win the league or are top of the league. The phrase in the same league as means equal in ability, while out of your league means too good for you."
+ },
+ "lean": {
+  "mis": [
+   {
+    "w": "He leaned his back to the wall and waited.",
+    "r": "He leaned his back against the wall and waited.",
+    "why": "Lean takes against for the surface that supports you."
+   },
+   {
+    "w": "She leaned to the table and whispered to him.",
+    "r": "She leaned over the table and whispered to him.",
+    "why": "To bend above something, use lean over; lean to is not used here."
+   }
+  ],
+  "u": "Lean as a verb means to bend your body, or to rest it against something. The preposition changes the meaning: lean against a wall, lean on a stick, lean over a table, lean forward, lean out of a window. It is irregular in some forms: leaned or leant. Lean on someone also means to depend on them for support."
+ },
+ "leap": {
+  "mis": [
+   {
+    "w": "She leaped to the chance to join the team.",
+    "r": "She leaped at the chance to join the team.",
+    "why": "The idiom is leap at a chance, meaning to accept eagerly."
+   },
+   {
+    "w": "He leapt up on his feet when the door opened.",
+    "r": "He leapt to his feet when the door opened.",
+    "why": "The fixed phrase is leap to your feet, not up on."
+   }
+  ],
+  "u": "Leap means to jump high or far, or to move suddenly: The cat leapt onto the shelf. Its past form can be leapt or leaped. Many idioms use it: leap at the chance, leap to your feet, leap into action. The noun is also leap, as in a leap forward or a leap of faith, and a leap year has an extra day."
+ },
+ "lipstick": {
+  "mis": [
+   {
+    "w": "She drew lipstick on her mouth before the party.",
+    "r": "She put lipstick on before the party.",
+    "why": "Lipstick is put on or applied, not drawn."
+   },
+   {
+    "w": "She bought a new lip stick for the wedding.",
+    "r": "She bought a new lipstick for the wedding.",
+    "why": "Lipstick is written as one word."
+   }
+  ],
+  "u": "Lipstick is colour for the lips sold in a small tube. You put on, apply or wear lipstick, and you take it off or wipe it off. As a general substance it is uncountable (She wore red lipstick), but a lipstick means one tube. Do not write lip stick as two words, and do not say draw lipstick."
+ },
+ "literally": {
+  "mis": [
+   {
+    "w": "The word 'breakfast' literal means breaking a fast.",
+    "r": "The word 'breakfast' literally means breaking a fast.",
+    "why": "A verb is modified by the adverb literally, not the adjective literal."
+   },
+   {
+    "w": "Literally speak, this plan will cost nothing.",
+    "r": "Literally speaking, this plan will cost nothing.",
+    "why": "The fixed participial phrase needs -ing: literally speaking."
+   }
+  ],
+  "u": "Literally means in the exact, basic sense of the words: The word breakfast literally means breaking a fast. People also use it as an intensifier (I literally died laughing) but many teachers count that as loose use, so keep it for real meaning. Take something literally means to understand the exact words, not the hidden meaning."
+ },
+ "livelihood": {
+  "mis": [
+   {
+    "w": "Many families depend of fishing for their livelihood.",
+    "r": "Many families depend on fishing for their livelihood.",
+    "why": "The verb depend takes on, not of."
+   },
+   {
+    "w": "He earns his live by selling fruit in the market.",
+    "r": "He earns his livelihood by selling fruit in the market.",
+    "why": "Live is a verb; the noun for a way of earning money is livelihood or living."
+   }
+  ],
+  "u": "Livelihood is the work or means by which you earn the money you need to live: Fishing is their livelihood. It is more formal than living and appears often in news about farming, fishing and development. You earn, make, lose or threaten a livelihood, and depend on something for it. The plural livelihoods is common in aid and policy writing."
+ },
+ "loose": {
+  "mis": [
+   {
+    "w": "I will loose five kilos before the summer.",
+    "r": "I will lose five kilos before the summer.",
+    "why": "Loose is an adjective; the verb meaning not to keep is lose."
+   },
+   {
+    "w": "These trousers are too lose for me now.",
+    "r": "These trousers are too loose for me now.",
+    "why": "The adjective meaning not tight is spelled with two o's: loose."
+   }
+  ],
+  "u": "Loose is an adjective meaning not tight or not firmly attached: a loose tooth, loose clothing, a loose screw. It is pronounced /lus/ with a final s sound, unlike lose, the verb, which ends in z. Loose is also used in set phrases such as loose change and at a loose end. The verb loosen means to make something less tight."
+ },
+ "maintenance": {
+  "mis": [
+   {
+    "w": "The maintainance of this road costs a lot of money.",
+    "r": "The maintenance of this road costs a lot of money.",
+    "why": "The correct spelling is maintenance, with -tenance, not -tainance."
+   },
+   {
+    "w": "The escalator is under maintenances this week.",
+    "r": "The escalator is under maintenance this week.",
+    "why": "Maintenance is uncountable, so it has no plural s here."
+   }
+  ],
+  "u": "Maintenance is the work of keeping something in good condition by checking and repairing it, such as machines, buildings or roads. It is uncountable: The lift is closed for maintenance. Typical partners are regular maintenance, maintenance work and maintenance costs. The verb is maintain, but the noun is spelled -tenance, not -tainance, which is a common slip."
+ },
+ "malady": {
+  "mis": [
+   {
+    "w": "She is suffering of a rare malady and needs rest.",
+    "r": "She is suffering from a rare malady and needs rest.",
+    "why": "Suffer takes from before the illness."
+   },
+   {
+    "w": "Many malady spread quickly in crowded camps.",
+    "r": "Many maladies spread quickly in crowded camps.",
+    "why": "The plural of malady is maladies, with y changing to ies."
+   }
+  ],
+  "u": "Malady is a formal or literary word for an illness or disease, and it can also describe a deep problem in society: a social malady. In everyday speech people say illness or sickness. You suffer from a malady, cure it or diagnose it. The plural is maladies. It sounds old-fashioned in casual conversation, so avoid it when speaking to a doctor."
+ },
+ "maltreatment": {
+  "mis": [
+   {
+    "w": "The maltreatment against animals is a crime here.",
+    "r": "The maltreatment of animals is a crime here.",
+    "why": "Maltreatment takes of before the victim, not against."
+   },
+   {
+    "w": "Many prisoners suffered a maltreatment in that camp.",
+    "r": "Many prisoners suffered maltreatment in that camp.",
+    "why": "Maltreatment is uncountable, so it takes no article."
+   }
+  ],
+  "u": "Maltreatment means cruel or harmful treatment of a person or animal, and it is a formal word often used in reports, law and social work. It is uncountable and followed by of: the maltreatment of prisoners. Child maltreatment covers both abuse and neglect. Everyday alternatives are mistreatment and ill-treatment."
+ },
+ "mass": {
+  "mis": [
+   {
+    "w": "A mass people gathered in front of the station.",
+    "r": "A mass of people gathered in front of the station.",
+    "why": "Mass needs of before the noun it measures."
+   },
+   {
+    "w": "I have a mass of homeworks to finish tonight.",
+    "r": "I have a mass of homework to finish tonight.",
+    "why": "Homework is uncountable, so it has no plural s."
+   }
+  ],
+  "u": "Mass is a large amount or number of something, often without a clear shape: a mass of clouds, a mass of people. Use of after it. It is also a physics term for the quantity of matter in an object. In mass media, mass production and mass appeal, it works as a modifier meaning for or affecting very many people. The masses means ordinary people."
+ },
+ "massive": {
+  "mis": [
+   {
+    "w": "He was massive upset about the result.",
+    "r": "He was hugely upset about the result.",
+    "why": "An adjective cannot modify another adjective; use an adverb such as hugely or massively."
+   },
+   {
+    "w": "The storm caused a massive damages to the city.",
+    "r": "The storm caused massive damage to the city.",
+    "why": "Damage is uncountable here, so it takes neither a nor a plural s."
+   }
+  ],
+  "u": "Massive describes something very large, heavy or serious, in size or in effect: a massive building, a massive increase, a massive success. Because it is strong, it pairs well with nouns like impact, loss and change. It is an adjective, so it comes before the noun, and the adverb massively can add emphasis. Do not use it for a small amount."
+ },
+ "mate": {
+  "mis": [
+   {
+    "w": "I live with three flat mates near the university.",
+    "r": "I live with three flatmates near the university.",
+    "why": "Flatmate is normally written as one word."
+   },
+   {
+    "w": "Dear Professor, thank you, mate, for your advice.",
+    "r": "Dear Professor, thank you for your advice.",
+    "why": "Mate is informal British slang and is not suitable for a professor."
+   }
+  ],
+  "u": "In British, Australian and Irish English, mate is an informal word for a friend, and people also use it to address a man: Cheers, mate. It forms compounds such as flatmate, classmate and teammate for someone you share a place or activity with. In formal writing or with a teacher or manager, avoid it. It is rare in American English."
+ },
+ "monthly": {
+  "mis": [
+   {
+    "w": "I pay the rent in monthly to my landlord.",
+    "r": "I pay the rent monthly to my landlord.",
+    "why": "Monthly can be an adverb on its own; in monthly is not used."
+   },
+   {
+    "w": "He receives a month salary of three thousand dollars.",
+    "r": "He receives a monthly salary of three thousand dollars.",
+    "why": "Use the adjective monthly, not the noun month, before salary."
+   }
+  ],
+  "u": "Monthly means happening, paid or produced once a month: a monthly meeting, monthly rent. It is both an adjective and an adverb, so you can say a monthly bill or We meet monthly. As a noun it can mean a magazine published each month. The phrase on a monthly basis is common in formal English."
+ },
+ "moonlight": {
+  "mis": [
+   {
+    "w": "We walked on the moonlight along the river.",
+    "r": "We walked in the moonlight along the river.",
+    "why": "Use in the moonlight for being lit by the moon."
+   },
+   {
+    "w": "The room was filled with moonlights.",
+    "r": "The room was filled with moonlight.",
+    "why": "Moonlight is an uncountable noun and has no plural."
+   }
+  ],
+  "u": "Moonlight is the light that comes from the moon. It is uncountable, and it follows the pattern in the moonlight or by moonlight: We walked home by moonlight. It often appears in romantic or descriptive writing, with verbs such as shine, bathe and glitter. As a verb, moonlight also means to work a second job, usually at night."
+ },
+ "mount": {
+  "mis": [
+   {
+    "w": "The tension is mounted in the office these days.",
+    "r": "The tension is mounting in the office these days.",
+    "why": "Mount in this sense is intransitive; use the continuous, not the passive."
+   },
+   {
+    "w": "They will mount the picture in the wall.",
+    "r": "They will mount the picture on the wall.",
+    "why": "Something fixed to a surface is on it, so the preposition is on."
+   }
+  ],
+  "u": "Mount has three common meanings. To increase gradually: Pressure is mounting. To organise and begin something: mount a campaign, mount a rescue. And to attach something to a support: mount a TV on the wall. It can also mean to climb onto a horse or a bicycle. For the first meaning it is used in the active, often continuous form."
+ },
+ "needless": {
+  "mis": [
+   {
+    "w": "Needless saying, I love my parents very much.",
+    "r": "Needless to say, I love my parents very much.",
+    "why": "The fixed phrase is needless to say, with a to-infinitive."
+   },
+   {
+    "w": "I told her she was needless to worry about the exam.",
+    "r": "I told her there was no need for her to worry about the exam.",
+    "why": "Needless describes things like risks or worries, not a person."
+   }
+  ],
+  "u": "Needless means not necessary, and it usually describes a thing, such as needless risk, needless expense or needless suffering. It often carries a feeling that something could have been avoided. Do not use it for people; say there is no need for someone to. The phrase needless to say introduces something obvious."
+ },
+ "nightclub": {
+  "mis": [
+   {
+    "w": "We went to nightclub last Saturday night.",
+    "r": "We went to a nightclub last Saturday night.",
+    "why": "Nightclub is a singular countable noun and needs an article."
+   },
+   {
+    "w": "We went to the nightclub for dance with our friends.",
+    "r": "We went to the nightclub to dance with our friends.",
+    "why": "Purpose is expressed with to plus a verb, not for plus a verb."
+   }
+  ],
+  "u": "A nightclub is a place that stays open late at night, with music, dancing, drinks and sometimes a show. People go to a nightclub or go clubbing, and a bouncer checks who may enter. Many speakers write it as one word, though night club also appears. Use club for short in casual speech: We went to a club."
+ },
+ "ninth": {
+  "mis": [
+   {
+    "w": "She lives on the nineth floor of that tower.",
+    "r": "She lives on the ninth floor of that tower.",
+    "why": "Ninth drops the e of nine in its spelling."
+   },
+   {
+    "w": "My birthday is on nine of June.",
+    "r": "My birthday is on the ninth of June.",
+    "why": "Dates use the ordinal number with the, not the cardinal number."
+   }
+  ],
+  "u": "Ninth is the ordinal number after eighth and before tenth, written 9th. Note the spelling: nine becomes ninth, with no e. Use it for order, dates and fractions: on the ninth floor, the ninth of June, a ninth of the cake. In US schools ninth grade is the first year of high school. Pronounce the final th clearly."
+ },
+ "nowadays": {
+  "mis": [
+   {
+    "w": "Nowadays, people lived longer than before.",
+    "r": "Nowadays, people live longer than before.",
+    "why": "Nowadays refers to the present, so use the present simple."
+   },
+   {
+    "w": "The nowadays technology changes very fast.",
+    "r": "Today's technology changes very fast.",
+    "why": "Nowadays is an adverb, not an adjective, so it cannot sit before a noun."
+   }
+  ],
+  "u": "Nowadays is an adverb meaning at the present time, usually in contrast with the past: Nowadays, most people pay by card. It normally goes at the start or end of a clause and takes present tenses. It cannot be placed before a noun, so say today's technology, not nowadays technology. It is written as one word."
+ },
+ "numb": {
+  "mis": [
+   {
+    "w": "My leg became numbed after sitting on the floor.",
+    "r": "My leg went numb after sitting on the floor.",
+    "why": "Numb is already an adjective, so it needs no -ed after go or become."
+   },
+   {
+    "w": "My fingers were numb of cold after the walk.",
+    "r": "My fingers were numb with cold after the walk.",
+    "why": "The cause of numbness is introduced by with."
+   }
+  ],
+  "u": "Numb describes a part of the body that cannot feel anything, often because of cold, pressure or medicine: My fingers went numb. It also describes feelings, as in numb with shock, or someone who feels nothing after bad news. The b is silent in the word, and the spelling of the verb is numb too, to numb the pain. Go numb is more natural than become numb."
+ },
+ "occasionally": {
+  "mis": [
+   {
+    "w": "I go to the cinema occasional with my sister.",
+    "r": "I go to the cinema occasionally with my sister.",
+    "why": "Frequency here needs the adverb occasionally, not the adjective."
+   },
+   {
+    "w": "I occassionally eat out with my friends.",
+    "r": "I occasionally eat out with my friends.",
+    "why": "Occasionally has two c's and one s."
+   }
+  ],
+  "u": "Occasionally means sometimes but not often, a little less frequent than sometimes. It usually goes before the main verb or at the start or end of a sentence: I occasionally eat out. Watch the spelling: two c's, one s, two l's. Do not combine it with negatives like never. Other near-equals are now and then and from time to time."
+ },
+ "offense": {
+  "mis": [
+   {
+    "w": "He committed a offense and had to pay a fine.",
+    "r": "He committed an offense and had to pay a fine.",
+    "why": "Offense begins with a vowel sound, so the article must be an."
+   },
+   {
+    "w": "Don't make offense, I was only joking.",
+    "r": "Don't take offense, I was only joking.",
+    "why": "The collocation is take offense, meaning to feel insulted."
+   }
+  ],
+  "u": "Offense (British offence) has two main senses: an act that breaks a law or rule, and the feeling of being hurt or insulted. For the first, say commit an offense or a minor offense. For the second, you give offense or take offense, and no offense is a polite phrase before a frank remark. In American sport, /ˈɔfɛns/ means the attacking team."
+ },
+ "outdistance": {
+  "mis": [
+   {
+    "w": "She outdistanced to all the other runners in the final.",
+    "r": "She outdistanced all the other runners in the final.",
+    "why": "Outdistance is transitive and takes its object without to."
+   },
+   {
+    "w": "He outdistance the others by a long way last year.",
+    "r": "He outdistanced the others by a long way last year.",
+    "why": "The action is in the past, so the verb needs -ed."
+   }
+  ],
+  "u": "Outdistance is a formal transitive verb meaning to get far ahead of others in speed or distance, or to do much better than them. It is common in sport and business: outdistance rivals, outdistance the competition. The object comes right after it. Closer, more everyday words are outrun, outpace and leave behind."
+ },
+ "outline": {
+  "mis": [
+   {
+    "w": "He gave me an outline about the project yesterday.",
+    "r": "He gave me an outline of the project yesterday.",
+    "why": "Outline is followed by of, not about."
+   },
+   {
+    "w": "I write the outline before I writing the essay.",
+    "r": "I write the outline before writing the essay.",
+    "why": "After the conjunction before, use an -ing form or a full clause, not I writing."
+   }
+  ],
+  "u": "An outline is a short summary of the main points without the details, or the line that shows the shape of something. Writers make an outline before drafting an essay: first the headings, then supporting points. Use of for the topic: an outline of the plan. It can also be a verb meaning to explain the main points briefly."
+ },
+ "pace": {
+  "mis": [
+   {
+    "w": "Wages are not keeping pace to rising prices.",
+    "r": "Wages are not keeping pace with rising prices.",
+    "why": "The collocation is keep pace with."
+   },
+   {
+    "w": "I like to learn in my pace without any pressure.",
+    "r": "I like to learn at my own pace without any pressure.",
+    "why": "The fixed phrase is at your own pace."
+   }
+  ],
+  "u": "Pace is the speed at which someone moves or something happens. It appears in fixed phrases: at your own pace, keep pace with, set the pace, at a steady pace, the pace of change. It is used for rate of progress and work as well as walking or running, and a fast pace of life is a common phrase. Pace can also be a verb, to walk back and forth."
+ },
+ "panic": {
+  "mis": [
+   {
+    "w": "She got a panic when the fire alarm rang.",
+    "r": "She fell into a panic when the fire alarm rang.",
+    "why": "Panic as a noun goes with in or into a panic, not get a panic."
+   },
+   {
+    "w": "Don't be panic, we still have time.",
+    "r": "Don't panic, we still have time.",
+    "why": "Panic is a noun and a verb; the adjective is panicky, so be panic is wrong."
+   }
+  ],
+  "u": "Panic is sudden, overwhelming fear that makes people act without thinking. As a noun it appears in in a panic and a panic attack. As a verb it is panic, panicked, panicking: Don't panic! The adjective is panicky, and panic-stricken means gripped by panic. Remember the k in panicked and panicking."
+ },
+ "pile": {
+  "mis": [
+   {
+    "w": "A pile books is on my desk right now.",
+    "r": "A pile of books is on my desk right now.",
+    "why": "Pile needs of before the noun it counts."
+   },
+   {
+    "w": "There are a pile of dirty dishes in the sink.",
+    "r": "There is a pile of dirty dishes in the sink.",
+    "why": "The head noun pile is singular, so the verb is is."
+   }
+  ],
+  "u": "A pile is a number of things lying one on top of another, often untidily: a pile of books, a pile of clothes. Use of with the thing, and treat pile as singular: There is a pile of washing. A stack is neater, a heap is messier. Informally, piles of means a lot of. As a verb, pile up means to accumulate."
+ },
+ "pitch": {
+  "mis": [
+   {
+    "w": "The players ran into the pitch after the whistle.",
+    "r": "The players ran onto the pitch after the whistle.",
+    "why": "Use onto for moving to the surface of a pitch."
+   },
+   {
+    "w": "In America, kids play baseball on the pitch.",
+    "r": "In America, kids play baseball on the field.",
+    "why": "Baseball is played on a field; pitch is the British word for football or rugby grounds."
+   }
+  ],
+  "u": "Pitch has several meanings. In British English, it is a marked field for football, rugby or cricket. It is also how high or low a sound or voice is: a high pitch. A sales pitch is a persuasive presentation, and to pitch means to throw, or to set up a tent. Pick the meaning from the nouns around it, and in the US say field."
+ }
+}

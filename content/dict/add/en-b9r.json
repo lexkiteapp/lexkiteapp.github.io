@@ -1,0 +1,752 @@
+{
+ "celebrity": {
+  "mis": [
+   {
+    "w": "He became celebrity after the TV show.",
+    "r": "He became a celebrity after the TV show.",
+    "why": "Celebrity is a countable noun for a person, so it needs an article such as a or the."
+   },
+   {
+    "w": "She is very celebrity in Korea.",
+    "r": "She is very famous in Korea.",
+    "why": "Celebrity is a noun, so it cannot follow very; use the adjective famous instead."
+   }
+  ],
+  "u": "A celebrity is a person, not a quality, so you say a celebrity or celebrities and describe someone as famous, not celebrity. The word often works like an adjective in compounds: celebrity chef, celebrity wedding, celebrity gossip. It suggests media attention and public glamour, so it fits actors, singers and influencers better than scientists or politicians, who are usually called well-known figures. The related uncountable noun celebrity can also mean fame itself."
+ },
+ "cellphone": {
+  "mis": [
+   {
+    "w": "I talked to him in my cellphone.",
+    "r": "I talked to him on my cellphone.",
+    "why": "We talk on a phone, so the preposition is on, not in."
+   },
+   {
+    "w": "I use cellphones of Samsung.",
+    "r": "I use a Samsung cellphone.",
+    "why": "Put the brand before the noun as a modifier instead of using of."
+   }
+  ],
+  "u": "Cellphone is the usual word in American English, while British speakers prefer mobile or mobile phone. It is written as one word or two, and in casual speech people shorten it to cell. You talk on a cellphone, put it on silent, charge it, or check your cellphone signal. In meetings and classrooms the standard polite request is to turn off or silence it. Brand names go before it: an Android cellphone."
+ },
+ "centimeter": {
+  "mis": [
+   {
+    "w": "The table is 80 centimeter long.",
+    "r": "The table is 80 centimeters long.",
+    "why": "A unit noun takes the plural -s after any number greater than one."
+   },
+   {
+    "w": "The table is long 80 centimeters.",
+    "r": "The table is 80 centimeters long.",
+    "why": "In English the measurement comes before the adjective long."
+   }
+  ],
+  "u": "Measurements follow a fixed pattern: number, unit, adjective, as in 30 centimeters wide or five centimeters thick. The unit takes a plural s, but becomes singular and hyphenated before a noun: a ten-centimeter ruler. Americans spell it centimeter and British writers centimetre. In writing, the abbreviation cm has no full stop and no plural s. A hundred of them make one meter."
+ },
+ "ceremony": {
+  "mis": [
+   {
+    "w": "We made a wedding ceremony last June.",
+    "r": "We held a wedding ceremony last June.",
+    "why": "The verb that goes with ceremony is hold, not make."
+   },
+   {
+    "w": "She attended to the graduation ceremony.",
+    "r": "She attended the graduation ceremony.",
+    "why": "Attend takes a direct object and needs no preposition when it means be present at."
+   }
+  ],
+  "u": "Ceremony names a formal event with set actions and often special clothes, such as a wedding, funeral, graduation or prize-giving. Events are held, performed or attended, and people take part in them. The plural form is ceremonies, and the adjective is ceremonial. Do not confuse it with party, which is informal. The phrase without ceremony means abruptly, and stand on ceremony means to insist on formal behavior."
+ },
+ "charge": {
+  "mis": [
+   {
+    "w": "The charge of the room is $80 per night.",
+    "r": "The charge for the room is $80 per night.",
+    "why": "A charge is paid for a service or item, so the preposition is for."
+   },
+   {
+    "w": "The hotel charged me 20 dollars to the parking.",
+    "r": "The hotel charged me 20 dollars for the parking.",
+    "why": "With charge, the thing paid for is introduced by for, not to."
+   }
+  ],
+  "u": "As a noun, charge means the money asked for a service, as in a delivery charge or an entry charge. The thing paid for follows for, and the person charged is the object of the verb: they charged me ten dollars for the repair. Free of charge means costing nothing, and be in charge of means to be responsible for. It is close to fee, but fee suits professionals and institutions, while charge fits everyday services."
+ },
+ "chemistry": {
+  "mis": [
+   {
+    "w": "She studies chemistries at university.",
+    "r": "She studies chemistry at university.",
+    "why": "Chemistry as a school subject is uncountable and has no plural."
+   },
+   {
+    "w": "The two actors have a good chemistry.",
+    "r": "The two actors have good chemistry.",
+    "why": "In the sense of a natural bond between people, chemistry is uncountable, so it takes no article."
+   }
+  ],
+  "u": "Besides the science of substances, chemistry also describes the natural connection between people, often in work or romance: the new team has real chemistry. In both senses it is uncountable, so avoid a chemistry and chemistries. Common partners include organic chemistry, a chemistry lab and chemistry teacher. When you mean ease and understanding between colleagues, rapport is a near synonym, but chemistry sounds more instinctive and less professional."
+ },
+ "circus": {
+  "mis": [
+   {
+    "w": "We went to circus on Sunday.",
+    "r": "We went to the circus on Sunday.",
+    "why": "Circus is a countable noun naming a particular show, so it needs the."
+   },
+   {
+    "w": "He works as a circus.",
+    "r": "He works in a circus.",
+    "why": "A circus is a show or company, not a person, so use in a circus or as a circus performer."
+   }
+  ],
+  "u": "You go to the circus the way you go to the cinema, with the article. The word means a traveling show with acrobats, clowns and trained animals, usually in a large tent called the big top. Describe the people with circus performer, circus clown or ringmaster, not circus alone. In informal speech, a circus can also mean a noisy, chaotic scene, as in the media circus around the trial."
+ },
+ "cleaner": {
+  "mis": [
+   {
+    "w": "She works as a cleaning in the hotel.",
+    "r": "She works as a cleaner in the hotel.",
+    "why": "The person who cleans is a cleaner; cleaning is the activity."
+   },
+   {
+    "w": "I bought a cleaner machine for my carpet.",
+    "r": "I bought a vacuum cleaner for my carpet.",
+    "why": "The standard name for the machine is vacuum cleaner, not cleaner machine."
+   }
+  ],
+  "u": "Cleaner covers two meanings: a person paid to clean offices or homes, and a product or machine that cleans. For the product, the type comes first: glass cleaner, floor cleaner, window cleaner. Machines have fixed names too, such as vacuum cleaner. Dry cleaners is a shop that cleans clothes without water and is usually plural. American English uses janitor for a building cleaner, while British English prefers caretaker or cleaner."
+ },
+ "coal": {
+  "mis": [
+   {
+    "w": "We burned many coals for heating.",
+    "r": "We burned a lot of coal for heating.",
+    "why": "Coal is uncountable as a fuel, so use a lot of, not many, and no plural."
+   },
+   {
+    "w": "Coal are black and hard.",
+    "r": "Coal is black and hard.",
+    "why": "An uncountable noun takes a singular verb."
+   }
+  ],
+  "u": "Think of coal as a mass, like water or sand: it takes a singular verb and no plural s, and you count it with units such as a ton of coal or a lump of coal. The countable form coals appears only in old-fashioned phrases like hot coals, meaning glowing pieces. People burn coal, mine it and import it. The compounds coal mine, coal miner and coal-fired power station are common in energy news."
+ },
+ "collection": {
+  "mis": [
+   {
+    "w": "He has a collection of stamp.",
+    "r": "He has a collection of stamps.",
+    "why": "After a collection of, the noun is plural because it names the separate items."
+   },
+   {
+    "w": "I collection old coins.",
+    "r": "I collect old coins.",
+    "why": "Collection is a noun; the verb is collect."
+   }
+  ],
+  "u": "A collection is a group of things gathered on purpose, such as stamps, paintings or songs. The pattern is a collection of plus plural nouns, and the verb comes from collect. It also appears in other settings: garbage collection means taking waste away, and a fashion brand releases a spring collection. For personal hobbies you may say my collection of vinyl records or, for a large public one, a museum collection."
+ },
+ "colorful": {
+  "mis": [
+   {
+    "w": "The picture is full of colorful.",
+    "r": "The picture is full of color.",
+    "why": "After full of you need a noun; colorful is an adjective."
+   },
+   {
+    "w": "The painting is very color.",
+    "r": "The painting is very colorful.",
+    "why": "Color is a noun; to describe something with many colors, use the adjective colorful."
+   }
+  ],
+  "u": "Colorful describes things with many bright colors: a colorful market, scarf or poster. It can also describe a person or story that is lively and interesting, as in a colorful career. Do not use it just because something has a color; it implies variety and vividness. In British spelling it is colourful. Alternatives include vibrant, which feels energetic, and vivid, which stresses intensity of a single hue."
+ },
+ "comb": {
+  "mis": [
+   {
+    "w": "I combed my hair by a comb.",
+    "r": "I combed my hair with a comb.",
+    "why": "Use with to name the tool you use."
+   },
+   {
+    "w": "She is combing her hairs.",
+    "r": "She is combing her hair.",
+    "why": "Hair on the head is usually uncountable, so it has no plural s."
+   }
+  ],
+  "u": "The b in comb is silent, so it sounds like home with a k. As a noun it is the flat tool with teeth; as a verb it means to tidy hair or search carefully: police combed the area. You comb your hair, not comb at your hair. A comb differs from a brush, which has bristles. The phrase with a fine-toothed comb means very thoroughly, for example when checking documents."
+ },
+ "comparison": {
+  "mis": [
+   {
+    "w": "In comparison of last year, sales dropped.",
+    "r": "In comparison with last year, sales dropped.",
+    "why": "The fixed phrase is in comparison with or to, not of."
+   },
+   {
+    "w": "We did a comparison between the two phones.",
+    "r": "We made a comparison between the two phones.",
+    "why": "The natural collocation is make a comparison."
+   }
+  ],
+  "u": "Comparison means examining how things are alike or different. Use make or draw a comparison, and link the items with between or of: a comparison between two models. In comparison with or compared to introduces the item you measure against. Beyond this, there is no comparison and beyond comparison both mean something is clearly better. Price comparison websites are common, and by comparison works as a sentence adverb meaning relatively."
+ },
+ "competitor": {
+  "mis": [
+   {
+    "w": "We must compete our competitors.",
+    "r": "We must compete with our competitors.",
+    "why": "Compete is intransitive and needs with or against before the rival."
+   },
+   {
+    "w": "The competitor in this market is high.",
+    "r": "Competition in this market is high.",
+    "why": "A competitor is one rival; the general situation is competition."
+   }
+  ],
+  "u": "A competitor is one person or company trying to win against others, in sport or business. It is not the same as competition, which is the contest or the group of rivals as a whole. A company analyzes its competitors, lowers prices to beat them and watches its main competitor. The verb is compete with or against, and the adjective is competitive. Rival is close but sounds more personal, and opponent is mainly for games."
+ },
+ "concern": {
+  "mis": [
+   {
+    "w": "I am concern about the exam.",
+    "r": "I am concerned about the exam.",
+    "why": "The adjective meaning worried is concerned, not concern."
+   },
+   {
+    "w": "I have a concern on my health.",
+    "r": "I have a concern about my health.",
+    "why": "The preposition after concern is about or for, not on."
+   }
+  ],
+  "u": "Concern is both a noun for worry and a verb, but the adjective is concerned. People express, raise or share concern, and a worrying situation is a cause for concern. The usual prepositions are about and for: concern about safety, concern for the patients. It can also mean something that matters to someone: that is not my concern. In business, a going concern is a company that is still operating."
+ },
+ "confident": {
+  "mis": [
+   {
+    "w": "I am confident in pass the exam.",
+    "r": "I am confident of passing the exam.",
+    "why": "After a preposition use a gerund; you can also say confident that I will pass."
+   },
+   {
+    "w": "She is very confidence.",
+    "r": "She is very confident.",
+    "why": "Confidence is the noun; the adjective is confident."
+   }
+  ],
+  "u": "Confident is an adjective, and its noun is confidence. It takes about, of, in or that: confident about the interview, confident of success, confident that we will win. It can describe a feeling about yourself or a belief about a result. Be careful with the spelling of the ending, -ent for the adjective and -ence for the noun. Self-assured sounds more formal, and cocky is a negative word for too much confidence."
+ },
+ "congratulation": {
+  "mis": [
+   {
+    "w": "Congratulation on your new job!",
+    "r": "Congratulations on your new job!",
+    "why": "When used as a greeting, the word is always plural."
+   },
+   {
+    "w": "I congratulate you for your promotion.",
+    "r": "I congratulate you on your promotion.",
+    "why": "The verb congratulate takes on, not for, before the achievement."
+   }
+  ],
+  "u": "As a greeting, use the plural: Congratulations! The singular appears mainly in formal phrases such as a letter of congratulation or a word of congratulation. The achievement follows on, as in congratulations on your wedding. The verb is congratulate, and you congratulate someone on something. Do not use it for sad news, and add a warm adverb when you want to sound sincere: warmest congratulations."
+ },
+ "connection": {
+  "mis": [
+   {
+    "w": "There is a close connection among smoking and cancer.",
+    "r": "There is a close connection between smoking and cancer.",
+    "why": "Between links two things; among is for three or more."
+   },
+   {
+    "w": "I can't connection to Wi-Fi.",
+    "r": "I can't connect to Wi-Fi.",
+    "why": "Connection is a noun; use the verb connect after can't."
+   }
+  ],
+  "u": "Connection is the noun for a link between things, people or ideas. Pattern: a connection between A and B, or a connection with someone. Technology users meet it daily: a slow internet connection, a lost connection. Travelers use it for a linked bus or flight, such as missing a connection. The spelling can be connexion in older British texts. In connection with is a formal phrase meaning related to."
+ },
+ "consequence": {
+  "mis": [
+   {
+    "w": "Smoking has bad consequence on health.",
+    "r": "Smoking has bad consequences for health.",
+    "why": "Consequence is countable here, and the preposition is for."
+   },
+   {
+    "w": "As consequence of the rain, the game was cancelled.",
+    "r": "As a consequence of the rain, the game was cancelled.",
+    "why": "The phrase needs an article: as a consequence of."
+   }
+  ],
+  "u": "Consequence means a result, usually an unwelcome one that follows an action. You face, suffer or accept the consequences, and a decision has consequences for people. The plural is the normal form. As a consequence and in consequence introduce a result in formal writing. Of no consequence means unimportant. It is stronger and more serious than result, which can be neutral, and suggests that someone is responsible."
+ },
+ "content": {
+  "mis": [
+   {
+    "w": "He creates contents for YouTube.",
+    "r": "He creates content for YouTube.",
+    "why": "Content meaning videos, text or information online is uncountable."
+   },
+   {
+    "w": "Please see the content table on page 2.",
+    "r": "Please see the table of contents on page 2.",
+    "why": "The fixed phrase is table of contents, with contents plural."
+   }
+  ],
+  "u": "Content has two nouns that look identical but sound different. Stress the first syllable for the noun meaning what something holds or presents: the content of a speech, web content. In the online sense it is uncountable, so write a lot of content, not many contents. The plural contents refers to things inside a container or the list at the start of a book. The adjective with stress on the second syllable means satisfied."
+ },
+ "continuous": {
+  "mis": [
+   {
+    "w": "The machine works continuous all night.",
+    "r": "The machine works continuously all night.",
+    "why": "Use the adverb continuously to modify a verb."
+   },
+   {
+    "w": "There was a continuous knocking on and off all night.",
+    "r": "There was a continual knocking on and off all night.",
+    "why": "Continuous means without any break; for repeated action with pauses, use continual."
+   }
+  ],
+  "u": "Continuous describes something that goes on without any gap, like a continuous line or a continuous supply of water. Continual is different, because it refers to events that repeat with pauses, such as continual complaints. The adverb is continuously. In grammar, continuous tenses, also called progressive tenses, use be plus an ing verb. Noun forms are continuity and continuation, and the opposite is intermittent."
+ },
+ "cookbook": {
+  "mis": [
+   {
+    "w": "I bought a book cooking at the store.",
+    "r": "I bought a cookbook at the store.",
+    "why": "The usual single word for a book of recipes is cookbook."
+   },
+   {
+    "w": "I read the recipe from the cookbook of vegetarian.",
+    "r": "I read the recipe from the vegetarian cookbook.",
+    "why": "English puts the descriptive word before the noun, not after with of."
+   }
+  ],
+  "u": "A cookbook is a book of recipes, written as one word in American English, while British writers often say cookery book. Put the type or cuisine before it: a vegetarian cookbook, an Italian cookbook, a dessert cookbook. You write, publish, flip through or follow one. A recipe is a single set of instructions, and a cookbook contains many. Chefs and hotels often publish a bestselling cookbook to promote their name."
+ },
+ "cough": {
+  "mis": [
+   {
+    "w": "I have been coughing since three days.",
+    "r": "I have been coughing for three days.",
+    "why": "Use for with a length of time and since with a starting point."
+   },
+   {
+    "w": "I cough a lot, so I need to eat cough medicine.",
+    "r": "I cough a lot, so I need to take cough medicine.",
+    "why": "The verb for medicine is take, not eat."
+   }
+  ],
+  "u": "Cough rhymes with off in American English and is a verb as well as a noun. People cough, have a cough, or cough up something, and the phrasal verb also means to pay money unwillingly. A dry cough has no phlegm, and a wet cough does. Medicine for it is cough medicine, and sweets are cough drops. The sound is hard to spell: the gh is pronounced f."
+ },
+ "counteroffer": {
+  "mis": [
+   {
+    "w": "We counteroffer them 8% off.",
+    "r": "We made them a counteroffer of 8% off.",
+    "why": "Counteroffer is a noun; pair it with make, or use the verb counter."
+   },
+   {
+    "w": "They did a counteroffer after my first price.",
+    "r": "They made a counteroffer after my first price.",
+    "why": "The usual verb with counteroffer is make."
+   }
+  ],
+  "u": "In negotiations a counteroffer is the reply you make when you refuse an offer and propose different terms, such as a lower price or a later date. You make, receive, consider, accept or reject one. The verb form is to counter with or to make a counteroffer, and you can also write counter-offer. It is more specific than proposal, because it always responds to an earlier offer. Salary talks are a typical setting."
+ },
+ "court": {
+  "mis": [
+   {
+    "w": "The case went to the court.",
+    "r": "The case went to court.",
+    "why": "In the fixed phrase go to court, no article is used."
+   },
+   {
+    "w": "We play tennis on a court of tennis.",
+    "r": "We play tennis on a tennis court.",
+    "why": "The sport goes before court as a compound noun."
+   }
+  ],
+  "u": "Court has two common meanings: a legal institution and a marked area for sport. For the first, go to court and in court have no article, but you can say the court when you mean a particular one, as in the court ruled. For sport, say tennis court, basketball court. The verb court means to try to win someone, and a courtroom is the room where trials happen. Also note the sounds: court rhymes with sport."
+ },
+ "crow": {
+  "mis": [
+   {
+    "w": "Crow is a black bird.",
+    "r": "A crow is a black bird.",
+    "why": "A singular countable noun needs a, the or a plural form."
+   },
+   {
+    "w": "A flock of crow flew over the field.",
+    "r": "A flock of crows flew over the field.",
+    "why": "After a flock of, the noun is plural."
+   }
+  ],
+  "u": "The noun crow names a large black bird, but the word is also a verb for the sound a rooster makes at dawn, and for boasting loudly. Crows caw rather than sing. Idioms include as the crow flies, meaning in a straight line, and eat crow, meaning to admit being wrong. A group of them is a flock, and a murder is the poetic collective. It rhymes with go. A raven is bigger."
+ },
+ "current": {
+  "mis": [
+   {
+    "w": "What is your actual address?",
+    "r": "What is your current address?",
+    "why": "Actual means real, not present; current means at this time."
+   },
+   {
+    "w": "Current, I live in Hanoi.",
+    "r": "Currently, I live in Hanoi.",
+    "why": "The adverb currently is needed to modify the sentence; current is an adjective."
+   }
+  ],
+  "u": "Current usually comes before a noun to mean existing now: the current manager, current prices. It cannot stand alone as an adverb, so use currently for that. Spanish and French speakers often wrongly use actual, because the word looks like their word for present. As a noun, a current is a flow of water, air or electricity. In a bank, a current account is an everyday account, called checking in the US."
+ },
+ "currently": {
+  "mis": [
+   {
+    "w": "Currently I worked at a bank.",
+    "r": "I currently work at a bank.",
+    "why": "Currently refers to the present, so the verb must be present tense."
+   },
+   {
+    "w": "She was currently very busy last week.",
+    "r": "She was very busy last week.",
+    "why": "Currently cannot describe a past time; drop it or use at that time."
+   }
+  ],
+  "u": "Currently means at this moment or during this period, and fits present simple or continuous: she is currently in Paris. It does not combine with past time words like yesterday or last year. Position it before the main verb or after be. Typical uses include the automatic message the number is currently unavailable. Presently can mean soon in older English, so currently is safer when you mean now."
+ },
+ "curtain": {
+  "mis": [
+   {
+    "w": "We need to buy new curtain for the windows.",
+    "r": "We need to buy new curtains for the windows.",
+    "why": "Curtains for several windows are normally plural."
+   },
+   {
+    "w": "The curtain of this window is too thin.",
+    "r": "The curtains on this window are too thin.",
+    "why": "Curtains hang on a window, and the plural is the normal form."
+   }
+  ],
+  "u": "In homes, curtains is usually plural because a window has a pair that you draw open or closed. Drapes is the American alternative for heavy ones. In theaters, the single curtain rises at the start and falls at the end, giving curtain call. A shower curtain keeps water in the bath. The verb is draw, pull or close the curtains, and the curtains hang on a rod or rail. Iron curtain is a historical metaphor."
+ },
+ "damage": {
+  "mis": [
+   {
+    "w": "The storm caused many damages.",
+    "r": "The storm caused a lot of damage.",
+    "why": "In the sense of harm, damage is uncountable and has no plural."
+   },
+   {
+    "w": "The flood damaged to the bridge.",
+    "r": "The flood damaged the bridge.",
+    "why": "As a verb, damage takes a direct object with no preposition."
+   }
+  ],
+  "u": "Damage is uncountable when it means harm, so avoid a damage and damages. The preposition is to: damage to the roof. The verb damage takes a direct object and no preposition. The plural damages exists only in law, meaning money awarded as compensation. Compare it with injury, which is for living things; damage is for objects, buildings and reputations. Typical collocations: cause, suffer, repair, water damage."
+ },
+ "deliver": {
+  "mis": [
+   {
+    "w": "They delivered me a package.",
+    "r": "They delivered a package to me.",
+    "why": "Deliver takes the thing as its object and the recipient after to."
+   },
+   {
+    "w": "The company delivers the goods in time.",
+    "r": "The company delivers the goods on time.",
+    "why": "On time means at the scheduled time; in time means early enough."
+   }
+  ],
+  "u": "Deliver means to take something to the right person or place: a parcel, a message or a baby. The pattern is deliver something to someone. Business English uses it for results, as in deliver on a promise, and the speech sense is deliver a speech or presentation. On time means as scheduled, while in time means soon enough to do something. The noun is delivery, and the person is a courier or delivery driver."
+ },
+ "demand": {
+  "mis": [
+   {
+    "w": "There is a high demand of electric cars.",
+    "r": "There is a high demand for electric cars.",
+    "why": "The thing people want follows demand with for."
+   },
+   {
+    "w": "She demanded me to apologize.",
+    "r": "She demanded that I apologize.",
+    "why": "Demand cannot take a person plus to-infinitive; use that plus a base verb."
+   }
+  ],
+  "u": "As an economics term, demand is the willingness of buyers to purchase, usually uncountable: demand for housing is rising. Supply and demand is a fixed pair, and a product that is in demand is popular. The noun may also mean a strong request, as in demands for higher pay. As a verb it means ask forcefully and can be followed by that and a base form: they demanded that he resign. It is stronger than ask."
+ },
+ "dentist": {
+  "mis": [
+   {
+    "w": "I have an appointment with dentist.",
+    "r": "I have an appointment with the dentist.",
+    "why": "A particular dentist needs the article the."
+   },
+   {
+    "w": "My brother is a dentistry in Hue.",
+    "r": "My brother is a dentist in Hue.",
+    "why": "Dentistry is the field of work; the person who treats teeth is a dentist."
+   }
+  ],
+  "u": "A dentist treats teeth and gums. People say see the dentist, go to the dentist or go to the dentist's, with the shop-style possessive for the clinic. A routine check is a check-up, and treatments include a filling, a cleaning or an extraction. For a service done by someone else, use have: I had a tooth pulled out. Do not confuse dentist with dental, the adjective, as in dental floss."
+ },
+ "detention": {
+  "mis": [
+   {
+    "w": "We paid detention because the full container stayed in the port for ten days.",
+    "r": "We paid demurrage because the full container stayed in the port for ten days.",
+    "why": "Demurrage is charged for time inside the terminal; detention is for time outside it."
+   },
+   {
+    "w": "The detention charges is high this month.",
+    "r": "The detention charges are high this month.",
+    "why": "The plural noun charges needs the plural verb are."
+   }
+  ],
+  "u": "In shipping, detention is a fee a carrier charges when a container stays outside the terminal beyond the free days, typically at the importer's warehouse or yard. It differs from demurrage, which is charged for time inside the port. Contracts list free detention days, and the daily rate rises afterward. To avoid it, return empty containers fast. Outside logistics, detention means being kept in custody or kept after school as a punishment."
+ },
+ "determine": {
+  "mis": [
+   {
+    "w": "The test will determine to see if it is safe.",
+    "r": "The test will determine whether it is safe.",
+    "why": "Determine takes a direct object or a whether clause, not to plus a verb."
+   },
+   {
+    "w": "The results will determine for the cause.",
+    "r": "The results will determine the cause.",
+    "why": "Determine takes a direct object, so no preposition follows."
+   }
+  ],
+  "u": "Determine is a fairly formal verb with two main meanings: to discover facts by checking, and to be the factor that decides something. Tests determine the cause; experience determines the salary. It takes a direct object or a clause: determine whether it is safe. The adjective determined means firmly decided. Noun forms are determination and, rarely, determinant. In everyday speech, find out and decide are more natural, so reserve determine for reports."
+ },
+ "difficulty": {
+  "mis": [
+   {
+    "w": "I have difficulty to understand him.",
+    "r": "I have difficulty understanding him.",
+    "why": "After have difficulty, use a gerund, not to plus verb."
+   },
+   {
+    "w": "She has many difficulty at work.",
+    "r": "She has many difficulties at work.",
+    "why": "Many needs a plural noun, so difficulties."
+   }
+  ],
+  "u": "Difficulty is the noun for the quality of being hard, and also a particular problem. In the first sense it is uncountable: have difficulty (in) doing something. In the second sense it is countable: face financial difficulties. With difficulty and without difficulty work as adverbial phrases. For a minor obstacle, use problem or issue; difficulty fits effort or struggle. The adjective difficult is different: it is hard to understand him, but have difficulty understanding him."
+ },
+ "directly": {
+  "mis": [
+   {
+    "w": "The shop is directly in front the bank.",
+    "r": "The shop is directly in front of the bank.",
+    "why": "In front is always followed by of before a noun."
+   },
+   {
+    "w": "He directly said me the answer.",
+    "r": "He told me the answer directly.",
+    "why": "Say does not take an indirect object; use tell, and place directly after the object."
+   }
+  ],
+  "u": "Directly means in a straight line or without anyone in between, as in book directly with the hotel or report directly to the manager. It also stresses exactness: directly opposite the station. Place it before the verb for emphasis or at the end for manner. In British English it can mean immediately or soon, so context matters. The related adjective is direct, and the opposite is indirectly, as when you hear news through someone else."
+ },
+ "dishwasher": {
+  "mis": [
+   {
+    "w": "I put the cups in the dish washer.",
+    "r": "I put the cups in the dishwasher.",
+    "why": "The machine is written as one word, dishwasher."
+   },
+   {
+    "w": "Please put the dishes into dishwasher.",
+    "r": "Please put the dishes into the dishwasher.",
+    "why": "A specific appliance needs the article the."
+   }
+  ],
+  "u": "A dishwasher is a machine that cleans plates and cups, but the word also means a person whose job is washing dishes in a restaurant. For the machine, you load it, unload it, run it or empty it. Items that can be cleaned this way are dishwasher safe, and you use dishwasher tablets or detergent. Americans call the appliance by this name, and so do the British, so there is no regional difference."
+ },
+ "dolphin": {
+  "mis": [
+   {
+    "w": "The dolphins is very intelligent.",
+    "r": "The dolphins are very intelligent.",
+    "why": "A plural subject needs the plural verb are."
+   },
+   {
+    "w": "We saw dolphin from the boat.",
+    "r": "We saw dolphins from the boat.",
+    "why": "Use a plural or an article with a countable noun; here dolphins fits several animals."
+   }
+  ],
+  "u": "Dolphin is a countable noun for a small, intelligent sea mammal. It is not a fish, since it breathes air and feeds its young with milk. Groups are called a pod, though school also appears. People watch, swim with or feed dolphins, and in tours the boat takes you dolphin watching. A porpoise is a smaller relative with a blunter nose. Dolphin is also a fish name in some places, meaning mahi-mahi."
+ },
+ "download": {
+  "mis": [
+   {
+    "w": "I downloaded the file from internet.",
+    "r": "I downloaded the file from the internet.",
+    "why": "Internet normally takes the in speech and writing: the internet."
+   },
+   {
+    "w": "Please download in the link below.",
+    "r": "Please download it from the link below.",
+    "why": "You download something from a source, so the preposition is from."
+   }
+  ],
+  "u": "As a verb, download means to copy data from the internet to your device, and the pattern is download something from a site or onto a device. The noun is a download, with stress on the first syllable, and it can mean the file itself or the act. The opposite is upload. Related words: download speed, download link, free download. In the past tense it is regular: downloaded. Do not say download in a link."
+ },
+ "drawer": {
+  "mis": [
+   {
+    "w": "I took the pen at the drawer.",
+    "r": "I took the pen from the drawer.",
+    "why": "You take something from a place where it was kept."
+   },
+   {
+    "w": "My pen is in the draw.",
+    "r": "My pen is in the drawer.",
+    "why": "The furniture word is drawer, with an r at the end and two syllables in most speech."
+   }
+  ],
+  "u": "A drawer is the sliding box part of a desk, cabinet or dresser. You open, close, pull out or rummage through one, and things are kept in the top drawer or the bottom drawer. The spelling is a common trap: draw is the verb, and drawer is the object. Drawers also means underwear in old-fashioned use. The idiom top drawer describes the best quality or highest social class."
+ },
+ "drinkable": {
+  "mis": [
+   {
+    "w": "This lake water is undrinking.",
+    "r": "This lake water is undrinkable.",
+    "why": "The adjective for water you cannot drink is undrinkable."
+   },
+   {
+    "w": "The villagers drink the river because they have no clean water.",
+    "r": "The villagers drink from the river because they have no clean water.",
+    "why": "Drink takes from when the source of the liquid is a river, tap or well."
+   }
+  ],
+  "u": "Drinkable means safe or pleasant enough to drink. Unlike potable, which is technical and used for officially safe water, drinkable is everyday English: is the tap water drinkable here? The negative is undrinkable, and a weak drink may be barely drinkable. It can also describe liquids you consume rather than eat, such as drinkable yogurt. Drinking water is a separate fixed phrase for water meant to be drunk."
+ },
+ "due": {
+  "mis": [
+   {
+    "w": "The report is due at Friday.",
+    "r": "The report is due on Friday.",
+    "why": "Use on with a day or date."
+   },
+   {
+    "w": "Due of the heavy rain, the match was cancelled.",
+    "r": "Due to the heavy rain, the match was cancelled.",
+    "why": "The fixed phrase is due to, not due of."
+   }
+  ],
+  "u": "Due has several uses. For deadlines, the pattern is due plus a day or time: the essay is due on Monday, with on for a date. It can also mean owed, as in the rent is due, and expected, as in the train is due at six. Due to means because of and is often a pattern after be: the delay was due to fog. A baby is due in May, with in plus a month."
+ },
+ "duty": {
+  "mis": [
+   {
+    "w": "I'm on a duty today.",
+    "r": "I'm on duty today.",
+    "why": "The phrase on duty has no article."
+   },
+   {
+    "w": "It is my duty helping you.",
+    "r": "It is my duty to help you.",
+    "why": "The noun duty is followed by to plus an infinitive."
+   }
+  ],
+  "u": "Duty covers moral obligation and job tasks. You do your duty, perform duties, or carry out your duties; the plural usually means tasks in a job. On duty means working at the moment and off duty is the opposite. Duty can also be a tax: customs duty, duty-free goods. It is often followed by to: a duty to protect. Compared with responsibility, duty is stronger and suggests something expected by law, rules or conscience."
+ },
+ "eastern": {
+  "mis": [
+   {
+    "w": "The eastern of the country is rainy.",
+    "r": "The eastern part of the country is rainy.",
+    "why": "Eastern is an adjective and needs a noun such as part."
+   },
+   {
+    "w": "I live in the east part of the city.",
+    "r": "I live in the eastern part of the city.",
+    "why": "Use the adjective eastern, not the noun east, before part."
+   }
+  ],
+  "u": "Eastern is an adjective meaning in or from the east, as in the eastern coast. Regions are written with capitals when they name a cultural area: Eastern Europe, Eastern religions. East is the noun and adverb: we drove east. Easterly refers to direction, especially of wind: an easterly wind blows from the east. Use eastern before nouns like side, half and border, and avoid using it alone."
+ },
+ "eccentric": {
+  "mis": [
+   {
+    "w": "She is an eccentricity.",
+    "r": "She is an eccentric.",
+    "why": "Eccentricity is odd behavior; the person is an eccentric."
+   },
+   {
+    "w": "They are eccentrics persons.",
+    "r": "They are eccentrics.",
+    "why": "Eccentric already names the person, so drop persons; or say eccentric people."
+   }
+  ],
+  "u": "Most people know eccentric as an adjective for odd, unconventional behavior, but it is also a noun for the person: my uncle is a lovable eccentric. The noun behaves like any countable noun, so you need a, an or the, and the plural is eccentrics. The abstract noun is eccentricity. In British culture eccentric is often a positive or fond word, whereas weirdo is rude. The stress falls on the second syllable."
+ },
+ "economic": {
+  "mis": [
+   {
+    "w": "The economic of Vietnam is growing.",
+    "r": "The economy of Vietnam is growing.",
+    "why": "Economic is an adjective; the noun for a country's system is economy."
+   },
+   {
+    "w": "This car is very economic.",
+    "r": "This car is very economical.",
+    "why": "Economical means saving money; economic relates to the economy."
+   }
+  ],
+  "u": "Economic is an adjective that relates to the economy, trade and money: economic growth, economic crisis. Economical is different, meaning cheap to use or careful with money: an economical car. Economics is the subject, treated as singular. An economist studies it, and the economy is the system. The verb is economize. It is often paired with social or political in phrases such as the social and economic effects of the policy."
+ },
+ "educate": {
+  "mis": [
+   {
+    "w": "She educated in London.",
+    "r": "She was educated in London.",
+    "why": "Educate is transitive, so the passive was educated is needed for this meaning."
+   },
+   {
+    "w": "The campaign educates people for recycling.",
+    "r": "The campaign educates people about recycling.",
+    "why": "The topic after educate is introduced by about."
+   }
+  ],
+  "u": "Educate means to give someone knowledge or training, usually over a long period or through a program. It is transitive: a school educates children, and the passive be educated tells where or how someone studied. The topic follows about: educate the public about safety. It is broader than teach, which focuses on a lesson or subject. The noun is education, and a well-educated person has had good schooling."
+ },
+ "educational": {
+  "mis": [
+   {
+    "w": "He has a high educational.",
+    "r": "He has a high level of education.",
+    "why": "Educational is an adjective; the noun is education."
+   },
+   {
+    "w": "She is very educational.",
+    "r": "She is very educated.",
+    "why": "Educational describes things that teach; educated describes people with schooling."
+   }
+  ],
+  "u": "Educational describes things connected with education or that teach something: educational toys, an educational visit, the educational system. For people, use educated, as in a well-educated woman. An educational background means a person's schooling history. The word is not the same as informative, which suggests giving facts, whereas educational suggests learning and development. Documentaries, games and trips are often described this way, and a good one is both fun and educational."
+ },
+ "electrical": {
+  "mis": [
+   {
+    "w": "He is an electrical.",
+    "r": "He is an electrician.",
+    "why": "Electrical is an adjective; the person who fixes wiring is an electrician."
+   },
+   {
+    "w": "This is an electrical car.",
+    "r": "This is an electric car.",
+    "why": "Electric is the normal word for something powered by electricity, as in an electric car."
+   }
+  ],
+  "u": "Electrical describes things relating to electricity in general: electrical wiring, an electrical fault, electrical equipment. Electric is used for items powered by it or that produce it: an electric car, an electric guitar. The pair is not interchangeable in fixed phrases. Learners often say an electrical car, which sounds odd. The person who works with it is an electrician, and a technical expert is an electrical engineer."
+ }
+}
