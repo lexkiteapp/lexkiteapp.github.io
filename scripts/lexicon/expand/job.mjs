@@ -21,6 +21,7 @@ import { loadRefs, checkEntry } from '../ipa-check.mjs';
 // nguồn câu NGƯỜI VIẾT theo tiền tố id TSV (tatoeba-native/simplewiki.py --prefix/commonvoice.py) – 08/11 thêm Wikivoyage/Wikinews/Wikibooks
 const EX_SRC = [[/^\d+$/, 'tatoeba'], [/^cv/, 'commonvoice'], [/^wv\d/, 'wikivoyage'], [/^wnw\d/, 'wikinews'], [/^wb\d/, 'wikibooks'], [/^wvs\d/, 'wikiversity'], [/^ew\d/, 'wikipedia'], [/^sw\d/, 'simplewiki']];
 const exSrc = id => (EX_SRC.find(([r]) => r.test(String(id))) || [0, 'simplewiki'])[1];
+const VI_AI3 = process.env.LX_VI_AI3 === '1';   // làn vi-AI3 (xem HUM bên dưới)
 const arg = (n, d) => { const i = process.argv.indexOf(n); return i > 0 ? process.argv[i + 1] : d; };
 const N = +arg('--n', 400), CALLS = +arg('--calls', 400), PILOT = process.argv.includes('--pilot'), DRY = process.argv.includes('--dry'), NORETRY = process.argv.includes('--no-retry'); // --no-retry: lượt kiểm nhỏ, không đụng danh sách làm lại
 const API = process.env.LEXAI_URL || 'https://lexkite.com/api/lexai';
@@ -93,7 +94,7 @@ if (PRE) { stat.pre = { scanned: 0, noVi: 0, noEx: 0 };
     while (keep.length < need && i < list.length && i < need * PRE_SCAN) { const ch = list.slice(i, i + Math.max(2 * (need - keep.length), 100)); i += ch.length;
       await pmap(ch, 10, kaikkiC); runExamples(ch.filter(e => !EXT[kk(e)]));
       for (const e of ch) { const h = humanSrc(e, KC.get(kk(e)) || {}, WV[kk(e)], EXT[kk(e)]); stat.pre.scanned++;
-        if (!h.vi) stat.pre.noVi++; else if (h.ex < 2) stat.pre.noEx++; else keep.push(e); } }
+        if (!h.vi && !VI_AI3) stat.pre.noVi++; else if (h.ex < 2) stat.pre.noEx++; else keep.push(e); } }
     return keep.slice(0, need); };
   const share = +arg('--retry-share', process.env.LX_RETRY_SHARE || RETRY_SHARE), cap = NORETRY ? 0 : Math.ceil(N * share);
   let rtK = await scan(RT_ALL, cap); const frK = await scan(FRESH_ALL, N - rtK.length);
@@ -273,10 +274,12 @@ for (const x of okDef) { const X1 = X[x.k], v = W1[x.k], L = lockIdx(x._c); if (
   // vi PHẢI có nguồn người viết (Wiktionary) + ≥ 1 AI (soát pilot 2 29/10: vi chỉ AI đồng thuận – expel "trục xuất", congregate "tập trung" – sai nghĩa)
   const viAI = { a: VA[x.k] || '', b: VB[x.k] || '', c: VC[x.k] || '' }; X1.dbg.viAI = viAI;
   // AI họ khác phản bác (peel#v "gọt" 31/10 – wk + lxtr đồng ý, llama/mistral "bóc vỏ") → không nhận: ủng hộ phải NHIỀU HƠN phản bác (lib.mjs viContested)
-  const HUM = c => c.src.includes('wk') || c.src.includes('wv'); // nguồn người viết: Wiktionary tiếng Anh (bảng dịch/vi) hoặc Wiktionary tiếng Việt
+  // 02/12 làn vi-AI3 (LX_VI_AI3=1, chủ duyệt: nghĩa vi thiếu nguồn người viết vào làn bổ sung bằng AI, KHÔNG hạ chuẩn): chỉ nhận khi CẢ 3 họ AI (a lxtr · b · c) trùng nhau + trắc nghiệm nghĩa 3/3 (viOk) + có trong từ điển tiếng Việt (VIOK) + không bị phản bác (viContested) – chặt hơn bản «≥ 2 họ trùng» từng sai (expel «trục xuất»)
+  const AI3 = c => VI_AI3 && ['a', 'b', 'c'].every(s => c.src.includes(s)) && VIOK.has(viNorm(c.v)[0] || c.v.toLowerCase().normalize('NFC'));
+  const HUM = c => c.src.includes('wk') || c.src.includes('wv') || AI3(c); // nguồn người viết: Wiktionary tiếng Anh (bảng dịch/vi) hoặc Wiktionary tiếng Việt
   const viKeep = viOk.filter(c => HUM(c) && !viContested(c, viAI)).sort((p, q) => q.src.length - p.src.length); // nhiều nguồn trùng nhất đứng đầu (soát pilot 3: cassette "hộp băng" trước "băng cát-sét")
   X1.m = {}; X1.trSrc = {}; X1.wsdTr = {};
-  if (viKeep.length) { X1.m.vi = viKeep.map(c => c.v).join('; '); X1.trSrc.vi = viKeep[0].src.includes('wk') ? 'wiktionary' : 'wiktionary-vi'; X1.viSrc = viKeep[0].src; }
+  if (viKeep.length) { X1.m.vi = viKeep.map(c => c.v).join('; '); X1.trSrc.vi = viKeep[0].src.includes('wk') ? 'wiktionary' : viKeep[0].src.includes('wv') ? 'wiktionary-vi' : 'ai3'; X1.viSrc = viKeep[0].src; }
   else X1.viFail = viOk.some(HUM) ? 'dịch vi: phương án Wiktionary bị AI họ khác phản bác (ủng hộ ≤ phản bác)' : X1.viC.length ? 'dịch vi: không phương án nào qua trắc nghiệm nghĩa 3 giám khảo' : 'dịch vi: không có ≥ 2 nguồn độc lập trùng (Wiktionary / AI họ A / AI họ B)';
   for (const l of LANGS) if (X1.trC[l] && ok('tr_' + l)) { X1.m[l] = X1.trC[l].t; X1.trSrc[l] = X1.trC[l].src; X1.wsdTr[l] = true; stat.tr[X1.trC[l].src]++; } }
 // ví dụ CHỈ từ nguồn người viết (Tatoeba / Wiktionary / WordNet) – soát pilot 4 (29/10): ví dụ AI chiếm 12/69 mục đạt nhưng gây 3/5 lỗi LÕI

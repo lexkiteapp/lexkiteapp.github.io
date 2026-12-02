@@ -187,7 +187,7 @@ export function gateEntry(e, { keep } = {}) {
   const W = e.qa.wsd;
   if (W) { if (!Array.isArray(W.ex) || W.ex.length !== 2 || !W.ex.every(Boolean)) why.push('nghĩa: ví dụ chưa qua trắc nghiệm nghĩa 3 giám khảo');
     if (W.vi !== true) why.push('dịch vi: chưa qua trắc nghiệm nghĩa 3 giám khảo');
-    if (!Array.isArray(e.qa.viSrc) || e.qa.viSrc.length < 2 || !(e.qa.viSrc.includes('wk') || e.qa.viSrc.includes('wv'))) why.push('dịch vi: cần Wiktionary (en/vi) + ≥ 1 nguồn khác trùng (2 nguồn độc lập)'); }
+    if (!Array.isArray(e.qa.viSrc) || e.qa.viSrc.length < 2 || !(e.qa.viSrc.includes('wk') || e.qa.viSrc.includes('wv') || ['a', 'b', 'c'].every(x => e.qa.viSrc.includes(x)))) why.push('dịch vi: cần Wiktionary (en/vi) + ≥ 1 nguồn khác trùng (2 nguồn độc lập), hoặc CẢ 3 họ AI (làn vi-AI3 02/12, kèm dịch ngược + từ điển Việt)'); }
   if (e.ipaPos === false) why.push('ipa-pos: không có IPA Anh khớp từ loại (cặp đổi trọng âm danh–động)');
   // CEFR: nguồn kiểu EVP (CEFR-J/Octanove) thắng; chỉ dải tần suất → giám khảo kiểm, lệch ≥ 2 bậc → trượt (pilot 7: assault A2)
   if (CE.includes(e.level) && (e.cefrSrc || 'freq') === 'freq' && Array.isArray(e.qa.cefrJ)) { const off = e.qa.cefrJ.filter(x => CE.includes(x)).map(x => Math.abs(CE.indexOf(x) - CE.indexOf(e.level))); if (off.some(d => d >= 2)) why.push('cefr: giám khảo lệch ≥ 2 bậc (' + e.qa.cefrJ.join('/') + ' ≠ ' + e.level + ')'); }
