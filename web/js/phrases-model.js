@@ -361,7 +361,22 @@
     draw();
   };
 
+  // Thêm nhanh 20 cụm hay từ bài mẫu (dùng chung trang cũ + Stitch v2: st = nút, again = vẽ lại trang)
+  App.phrasesStarter = (st, again) => { if (st) st.onclick = async () => {
+      st.disabled = true;
+      const seen = new Map(), models = window.MODELS || [];
+      for (const m of models) for (const x of m.text.matchAll(/\[\[([^|\]]+)\|([^\]]+)\]\]/g)) {
+        const en = x[1].trim(), k = en.toLowerCase(); if (en.split(' ').length < 2 || en.length > 48) continue;
+        const sent = (m.text.replace(/<<[^>]+>>/g, '').replace(/\{\{([^}]+)\}\}/g, '$1').split(/(?<=[.!?])\s+/).find(z => z.includes('[[' + x[1])) || '').replace(/\[\[([^|\]]+)\|[^\]]+\]\]/g, '$1');
+        const e = seen.get(k) || { en, vi: x[2].trim(), n: 0, sent, task: m.task }; e.n++; seen.set(k, e);
+      }
+      const top = [...seen.values()].filter(e => !App.inDeck(e.en)).sort((a, b) => b.n - a.n).slice(0, 20);
+      for (const e of top) await App.addWord({ word: e.en, vi: e.vi, pos: 'phrase', ex: e.sent.trim(), emoji: '🧩', topic: 'phrases' }, e.sent ? { text: e.sent.trim(), title: 'Bài mẫu Task ' + e.task } : null, { silent: true });
+      toast('🧩 ' + t('Đã thêm {n} cụm vào sổ', { n: top.length }));
+      again();
+    }; };
   routes.phrases = function () {
+    if (App.ux1On && App.ux1On() && App.phrasesV2 && self.ST2 && ST2.phrases) return App.phrasesV2({ models: window.MODELS || [] });
     const list = Object.values(state.cards).filter(isPhrase).sort((a, b) => b.added - a.added);
     const models = window.MODELS || [];
     view.innerHTML = `
@@ -379,18 +394,6 @@
     // Sổ mẫu câu theo chức năng: dữ liệu + mã vẽ ở gói lười 'pbook', chỉ nạp khi mở mục lần đầu
     $('#pbook').addEventListener('toggle', async e => { const d = e.target; if (!d.open || d.dataset.ready) return; d.dataset.ready = '1'; await App.need('pbook'); if (!(await App.phraseBook($('#pbHost')))) delete d.dataset.ready; });
     // Gói khởi đầu: 20 cụm học thuật hay gặp nhất trong các bài mẫu (kèm câu gốc làm ngữ cảnh) → sổ không bao giờ trống
-    const st = $('#starter'); if (st) st.onclick = async () => {
-      st.disabled = true;
-      const seen = new Map();
-      for (const m of models) for (const x of m.text.matchAll(/\[\[([^|\]]+)\|([^\]]+)\]\]/g)) {
-        const en = x[1].trim(), k = en.toLowerCase(); if (en.split(' ').length < 2 || en.length > 48) continue;
-        const sent = (m.text.replace(/<<[^>]+>>/g, '').replace(/\{\{([^}]+)\}\}/g, '$1').split(/(?<=[.!?])\s+/).find(z => z.includes('[[' + x[1])) || '').replace(/\[\[([^|\]]+)\|[^\]]+\]\]/g, '$1');
-        const e = seen.get(k) || { en, vi: x[2].trim(), n: 0, sent, task: m.task }; e.n++; seen.set(k, e);
-      }
-      const top = [...seen.values()].filter(e => !App.inDeck(e.en)).sort((a, b) => b.n - a.n).slice(0, 20);
-      for (const e of top) await App.addWord({ word: e.en, vi: e.vi, pos: 'phrase', ex: e.sent.trim(), emoji: '🧩', topic: 'phrases' }, e.sent ? { text: e.sent.trim(), title: 'Bài mẫu Task ' + e.task } : null, { silent: true });
-      toast('🧩 ' + t('Đã thêm {n} cụm vào sổ', { n: top.length }));
-      routes.phrases();
-    };
+    App.phrasesStarter($('#starter'), routes.phrases);
   };
 })();

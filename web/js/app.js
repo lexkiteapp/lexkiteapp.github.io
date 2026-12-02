@@ -330,7 +330,7 @@ App.frPx = { en: 'cpack/fr/px-en.js', vi: 'cpack/fr/px-vi.js', es: 'cpack/fr/px-
     outcome: 'outcome',
     paraphrase: 'paraphrase',
     path: ['words', 'pathx'],
-    phrases: 'writing',
+    phrases: ['writing', 'phrasesv2'],
     placement: ['placement'], // màn giới thiệu vẽ ngay; words + grammar nạp nền / khi bấm Bắt đầu (placement.js warm)
     practice: ['words', 'tsl', 'lfx'],
     pron: 'pron',
