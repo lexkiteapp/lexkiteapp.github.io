@@ -1675,7 +1675,7 @@
 | t2s_fitcheck | 100.0 | 100.0 | banked | 46388040267 |
 | t2s_flatbroke | 100.0 | 100.0 | banked | 46522085911 |
 | t2s_flex | – | – | red ×2: short: no render; wide: no render | 46535785554 |
-| t2s_fomo | – | – | red ×1: short: no render; wide: no render | 46882152201 |
+| t2s_fomo | – | – | red ×2: short: no render; wide: no render | 46882152201 |
 | t2s_foodie | – | – | red ×2: short: no render; wide: no render | 46522085911 |
 | t2s_forreal | 100.0 | 100.0 | banked | 46873636249 |
 | t2s_forsure | 100.0 | 100.0 | banked | 46465445157 |
@@ -1724,7 +1724,7 @@
 | t2s_levelup | 100.0 | 100.0 | banked | 46838984422 |
 | t2s_lockedin | 100.0 | 100.0 | banked | 46548010011 |
 | t2s_lowblow | 100.0 | 100.0 | banked | 46498695837 |
-| t2s_maincharacterenergy | – | – | red ×2: short: no render; wide: no render | 46882152201 |
+| t2s_maincharacterenergy | – | – | red ×3: short: no render; wide: no render | 46882152201 |
 | t2s_makesnosense | 100.0 | 100.0 | banked | 46498695837 |
 | t2s_meh | – | – | red ×2: short: no render; wide: no render | 46542181541 |
 | t2s_mid | 100.0 | 100.0 | banked | 46555003439 |
@@ -1748,7 +1748,7 @@
 | t2s_onthesamepage | 100.0 | 100.0 | banked | 46854615792 |
 | t2s_overmyhead | 100.0 | 100.0 | banked | 46810590831 |
 | t2s_overrated | – | – | red ×2: short: no render; wide: no render | 46816745209 |
-| t2s_pennypincher | – | 100.0 | red ×2: short: no render | 46882152201 |
+| t2s_pennypincher | – | 100.0 | red ×3: short: no render | 46882152201 |
 | t2s_periodt | 100.0 | 100.0 | banked | 46882152201 |
 | t2s_petty | – | – | red ×2: short: no render; wide: no render | 46542181541 |
 | t2s_pieceofcake | 100.0 | 100.0 | banked | 46838984422 |
@@ -1766,7 +1766,7 @@
 | t2s_thrifting | – | – | red ×2: short: no render; wide: no render | 46565500662 |
 | t2s_throwshade | – | – | red ×2: short: no render; wide: no render | 46865066774 |
 | t2s_touchbase | 100.0 | 100.0 | banked | 46854615792 |
-| t2s_toxic | – | – | red ×1: short: no render; wide: no render | 46882152201 |
+| t2s_toxic | – | – | red ×2: short: no render; wide: no render | 46882152201 |
 | t2s_tryhard | 100.0 | 100.0 | banked | 46882152201 |
 | t2s_undertheweather | – | – | red ×2: short: no render; wide: no render | 46816745209 |
 | t2s_wrapup | 100.0 | 100.0 | banked | 46882152201 |
