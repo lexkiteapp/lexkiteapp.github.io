@@ -155,7 +155,7 @@ async function clipsFor(env, ids) {
 export const META_PLATS = ['facebook_page', 'instagram'];
 export const MAYBE_LIVE = ['partial', 'needs_check', 'cancel_failed']; // GrabCast: bài có thể đã lên kênh – không làm lại, không đăng thay (tránh trùng)
 export const LATE_MS = 30 * 60e3;      // GrabCast chưa đăng sau giờ hẹn + 30 phút → coi như trễ
-export const MAX_LATE_MS = 12 * 36e5;  // quá 12 giờ sau slot → không cứu nữa (bài cũ)
+export const MAX_LATE_MS = 36 * 36e5;  // quá 36 giờ sau slot → không cứu nữa (bài cũ). Trước là 12h: bài kẹt ở GrabCast qua đêm bị bỏ rơi vĩnh viễn
 export const IG_PREP_MS = 3 * 36e5;    // tạo container IG ≤ 3 giờ trước slot (container sống 24 giờ)
 export const IG_EARLY_MS = 60 * 60e3;  // đăng IG khi now ≥ slot − 60 phút (cron 2 giờ ⇒ lệch ≤ ±1 giờ)
 export const META_AHEAD_H = 6;         // Meta chỉ nhận bài có slot ≤ 6 giờ tới – GrabCast hồi phục kịp thì giữ các bài xa hơn
@@ -425,7 +425,7 @@ export async function runAuto(env, { src = 'cron', now = Date.now(), fetcher = f
   if (cfg.provider === 'auto' && metaUp && gcUsable()) {
     try {
       const cand = (await all(db, "SELECT clip, channel_id, platform, slot_ms, post_id FROM dist_social WHERE slot_ms BETWEEN ? AND ? AND state = 'pushed' LIMIT 20", now - MAX_LATE_MS, now - LATE_MS))
-        .filter(r => META_PLATS.includes(r.platform) && cfg.plats[r.platform] && r.post_id && !/^meta_/.test(r.post_id) && mch.some(m => m.channel_id === r.channel_id && !brOpen(m.channel_id))).slice(0, 3);
+        .filter(r => META_PLATS.includes(r.platform) && cfg.plats[r.platform] && r.post_id && !/^meta_/.test(r.post_id) && mch.some(m => m.channel_id === r.channel_id && !brOpen(m.channel_id))).slice(0, 6);
       for (const r of cand) {
         const b = await one(db, 'SELECT id, state FROM soc_board WHERE id = ?', await boardId(r.clip, r.channel_id)); if (!b || b.state !== 'scheduled') continue; // nháp chờ duyệt không phải "trễ"
         const g = await call('GET', 'posts/' + r.post_id); const s = String(((g.data && (g.data.post || g.data)) || {}).status || '');
