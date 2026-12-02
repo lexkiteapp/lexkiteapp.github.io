@@ -24,6 +24,7 @@ import crypto from 'crypto';
 import os from 'os';
 import { execFileSync, spawnSync } from 'child_process';
 import { fileURLToPath } from 'url';
+import { assertFreeAccount } from '../lib/cf-paid-deny.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 export const ROOT = path.resolve(HERE, '../..');
@@ -268,7 +269,7 @@ export const cfVisionProvider = model => ({
     const body = model === CF_VISION.llama32
       ? { prompt, image: b64, max_tokens: 700, temperature: 0 }
       : { messages: [{ role: 'user', content: [{ type: 'text', text: prompt }, { type: 'image_url', image_url: { url: 'data:image/jpeg;base64,' + b64 } }] }], max_tokens: 700, temperature: 0, response_format: { type: 'json_object' } };
-    const r = await deps.fetch(`https://api.cloudflare.com/client/v4/accounts/${deps.cfAccount || CF_ACCOUNT}/ai/run/${model}`, { method: 'POST', headers: { Authorization: 'Bearer ' + token, 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+    const r = await deps.fetch(`https://api.cloudflare.com/client/v4/accounts/${assertFreeAccount(deps.cfAccount || CF_ACCOUNT)}/ai/run/${model}`, { method: 'POST', headers: { Authorization: 'Bearer ' + token, 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
     const j = await r.json().catch(() => ({}));
     if (!r.ok || j.success === false) { const e0 = (j.errors || [])[0] || {}; throw visionErr(this.name, r.status, e0.message || 'lỗi', e0.code); }
     const res = j.result || {};
