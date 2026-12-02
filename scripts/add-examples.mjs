@@ -1,8 +1,8 @@
 // Chèn câu ví dụ TỰ BIÊN SOẠN vào kho từ (ô ví dụ đang trống) và kiểm tra trước khi ghi.
-//   node scripts/add-examples.mjs <file.txt> [web/js/lib/ngsl.js | content/wordlists/<id>.edit.json]   – mỗi dòng: từ|câu ví dụ
+//   node scripts/add-examples.mjs <file.txt> [web/cpack/lib/ngsl.js | content/wordlists/<id>.edit.json]   – mỗi dòng: từ|câu ví dụ
 // Kiểm: câu chứa đúng từ (hoặc dạng chia/biến thể bất quy tắc), 4–18 từ, viết hoa đầu câu, kết thúc . ! ?, không lẫn tiếng Việt.
 import fs from 'node:fs';
-const [src, target = 'web/js/lib/ngsl.js'] = process.argv.slice(2);
+const [src, target = 'web/cpack/lib/ngsl.js'] = process.argv.slice(2);
 import { has } from './lib/irregular.mjs';
 const VI = /[ăđơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹ]/i;
 const q = s => "'" + String(s).replace(/\\/g, '\\\\').replace(/'/g, "\\'") + "'";
