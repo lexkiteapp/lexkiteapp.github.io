@@ -114,7 +114,7 @@ Rules: stay in character; speak natural spoken English at ${lvOf(s)[L]} level ($
       <h2 class="set-h">${UI.icon('library')} ${t('Từ vựng chủ đề')}</h2><div class="rp-chips">${s.vocab.map(([w, d], i) => `<button class="btn sm" data-v="${i}" title="${esc(d)}" lang="en">+ ${esc(w)}</button>`).join('')}</div>
       <p class="tiny muted">${t('Bấm để lưu từ vào flashcard.')}</p>
       <div class="row" style="gap:.6rem;align-items:center;flex-wrap:wrap;margin-top:1rem"><div class="rp-seg" role="group" aria-label="${t('Trình độ')}">${lvOf(s).map((x, i) => `<button type="button" data-lv="${i}" aria-pressed="${i === L}">${x}</button>`).join('')}</div>
-      <button class="btn primary lg" id="rpGo">▶ ${t('Bắt đầu hội thoại')}</button><a class="btn" href="#/roleplay">${t('Chọn tình huống khác')}</a></div></div>`;
+      <button class="btn primary lg" id="rpGo" data-lk-primary>▶ ${t('Bắt đầu hội thoại')}</button><a class="btn" href="#/roleplay">${t('Chọn tình huống khác')}</a></div></div>`;
     $$('[data-lv]', view).forEach(b => b.onclick = () => { store('level', +b.dataset.lv); $$('[data-lv]', view).forEach(x => x.setAttribute('aria-pressed', String(x === b))); });
     $$('[data-v]', view).forEach(b => b.onclick = async () => {
       const [w, d] = s.vocab[+b.dataset.v];
@@ -140,7 +140,7 @@ Rules: stay in character; speak natural spoken English at ${lvOf(s)[L]} level ($
       <div class="card"><div class="rp-chat" id="rpChat" aria-live="polite"></div>
       <div id="rpHintBox"></div>
       <div class="rp-bar"><button class="btn primary rp-mic" id="rpMic" aria-label="${t('Nói')}">🎙️</button><input id="rpIn" type="text" autocomplete="off" lang="en" placeholder="${t('Nói hoặc gõ câu trả lời…')}" aria-label="${t('Câu trả lời của bạn')}"><button class="btn" id="rpSend">${t('Gửi')}</button></div>
-      <div class="rp-bar"><button class="btn sm" id="rpHint">${UI.icon('lightbulb')} ${t('Gợi ý')}</button>${opts.help ? `<button class="btn sm" id="rpHelp">🆘 ${t('Giúp tôi nói')}</button>` : ''}<button class="btn sm" id="rpEnd">${UI.icon('flag')} ${t('Kết thúc & chấm điểm')}</button></div></div>`;
+      <div class="rp-bar"><button class="btn sm" id="rpHint">${UI.icon('lightbulb')} ${t('Gợi ý')}</button>${opts.help ? `<button class="btn sm" id="rpHelp">🆘 ${t('Giúp tôi nói')}</button>` : ''}<button class="btn sm ghost" id="rpSkip" data-lk-skip>${t('Bỏ qua')}</button><button class="btn sm" id="rpEnd">${UI.icon('flag')} ${t('Kết thúc & chấm điểm')}</button></div></div>`;
     const alive = () => !dead && document.body.contains($('#rpChat'));
     const setN = () => { const n = $('#rpN'); if (n) n.textContent = t('Lượt {i}/{n}', { i: Math.min(i + 1, s.turns.length), n: s.turns.length }); };
     const bubble = (who, text) => {
@@ -211,6 +211,13 @@ Rules: stay in character; speak natural spoken English at ${lvOf(s)[L]} level ($
       });
       if (rec) mic.classList.add('on');
     };
+    // Bỏ qua lượt này (không nói/gõ được lúc này): lượt vào Sổ lỗi sai, AI sang lượt sau
+    $('#rpSkip').onclick = () => {
+      if (busy || !alive() || i >= s.turns.length) return;
+      const tr = s.turns[i]; App.skipReview && App.skipReview('vocab', tr.h[L], 'roleplay/' + s.id, tr.h[L]);
+      hintsUsed++; i++; $('#rpHintBox').innerHTML = ''; bubble('ai', i < s.turns.length ? s.turns[i].a[L] : s.end[L]); setN();
+      if (i >= s.turns.length) setTimeout(() => alive() && finish(), 600);
+    };
     $('#rpEnd').onclick = () => { if (!busy) finish(); };
 
     function finish() {
@@ -271,7 +278,7 @@ Assess ONLY the learner's lines. Return JSON: {"natural": 0-100, "polite": 0-100
   async function report(s, L, hist, mode, hintsUsed, opts = {}) {
     const spoken = hist.filter(m => m.who === 'me').length;
     view.innerHTML = `<div class="page-head"><div><h1>${UI.icon('flag')} ${t('Kết quả hội thoại')}</h1><p class="muted">${s.em} ${esc(nm(s))} · ${lvOf(s)[L]}</p></div></div><div class="card" id="rpRep" aria-busy="true"><p class="muted">${UI.icon('hourglass')} ${t('Đang chấm…')}</p></div>`;
-    if (!spoken) { $('#rpRep').innerHTML = `<p>${t('Bạn chưa trả lời câu nào – hãy thử lại nhé.')}</p>${opts.done ? `<button class="btn primary" id="rpDone">${t('Tiếp tục')} →</button>` : `<a class="btn primary" href="#/roleplay/${s.id}">↻ ${t('Thử lại')}</a>`}`; if (opts.done) $('#rpDone').onclick = () => opts.done({ avg: null }); return; }
+    if (!spoken) { $('#rpRep').innerHTML = `<p>${t('Bạn chưa trả lời câu nào – hãy thử lại nhé.')}</p>${opts.done ? `<button class="btn primary" id="rpDone">${t('Tiếp tục')} →</button>` : `<a class="btn primary" href="#/roleplay/${s.id}">↻ ${t('Thử lại')}</a>`}`; if (opts.done) $('#rpDone').onclick = () => opts.done({ avg: null }); else App.lazy('nxs').then(() => NextStep.render($('#rpRep'), 'speak', s.id)).catch(() => {}); return; }
     const loc = localScore(s, L, hist);
     let r = null;
     if (mode !== 'script' || signedIn()) r = await aiScore(s, L, hist, mode).catch(() => null);
@@ -292,6 +299,7 @@ Assess ONLY the learner's lines. Return JSON: {"natural": 0-100, "polite": 0-100
       <div class="row" style="gap:.6rem;flex-wrap:wrap;margin-top:1rem">${opts.done ? `<button class="btn primary" id="rpDone">${t('Tiếp tục')} →</button>` : `<a class="btn primary" href="#/roleplay/${s.id}">↻ ${t('Luyện lại')}</a><a class="btn" href="#/roleplay">${t('Chọn tình huống khác')}</a>`}</div>
       ${opts.done ? '' : `<a class="card hover hub-card" style="margin-top:1rem" href="#/confidence${CONF[s.id] ? '/' + CONF[s.id] : ''}"><span class="hub-ic" aria-hidden="true">${UI.icon('message-circle')}</span><span class="hub-tx"><b>${t('Giao tiếp tự tin')}</b><small>${CONF[s.id] ? t('Học các cụm câu tự nhiên cho đúng tình huống này') : t('Lộ trình nói theo tình huống thật, từ A1 đến B2')}</small></span><span class="chev" aria-hidden="true">›</span></a>`}`;
     if (opts.done) $('#rpDone').onclick = () => opts.done({ avg });
+    else App.lazy('nxs').then(() => NextStep.render($('#rpRep'), 'speak', s.id)).catch(() => {});
     $$('[data-say]', view).forEach(b => b.onclick = () => UI.tts(rws[+b.dataset.say].better, state.settings.accent || 'en-GB', RATE[L]));
     $$('[data-save]', view).forEach(b => b.onclick = async () => {
       const x = rws[+b.dataset.save];

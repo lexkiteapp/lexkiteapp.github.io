@@ -87,7 +87,7 @@
         <div class="g-tip">💡 ${esc(x.tip)}</div>
       </div>
 
-      <div class="card" style="margin-top:1rem"><div class="row between"><h3 style="margin:0">🗣️ ${t('Luyện từ ({n})', { n: x.words.length })}</h3><span class="small muted">${t('Bấm 🔊 nghe mẫu → 🎙️ nói → xem điểm')}</span></div>
+      <div class="card" style="margin-top:1rem"><div class="row between"><h3 style="margin:0">🗣️ ${t('Luyện từ ({n})', { n: x.words.length })}</h3><span class="small muted">${t('Bấm 🔊 nghe mẫu → 🎙️ nói → xem điểm')}</span><button class="btn sm ghost" id="pNoS" data-lk-skip>${t('Bỏ qua')}</button></div>
         <div id="wList">${x.words.map((w, k) => `<div class="prow" data-k="${k}">
           <div class="grow"><b style="font-size:1.1rem">${esc(w.w)}</b> <span class="ipa">${esc(w.ipa)}</span>${w.note ? ` <span class="chip">${esc(w.note)}</span>` : ''}</div>
           <button class="icon-btn sm" data-speak="${esc(w.w)}">🔊</button><button class="icon-btn sm" data-slow="${esc(w.w)}">🐢</button>
@@ -106,6 +106,8 @@
 
       ${(x.quiz || []).length ? `<div class="card" style="margin-top:1rem"><h3>✏️ ${t('Kiểm tra nhanh')}</h3>${x.quiz.map((q, k) => `<div class="q-item" data-q="${k}"><b>${k + 1}. ${esc(q.q)}</b><div class="opts">${q.options.map((o, j) => `<button data-v="${j}">${esc(o)}</button>`).join('')}</div><div class="small" data-explain hidden></div></div>`).join('')}</div>` : ''}
 
+      <div id="pDone" style="margin-top:1rem"></div>
+      <div class="row center" style="margin-top:1rem"><button class="btn primary" id="pFin" data-lk-primary>${t('Xong')}</button></div>
       <div class="row between" style="margin-top:1rem">${prev ? `<a class="btn" href="#/pron/${encodeURIComponent(prev.id)}">← ${esc(prev.ipa)}</a>` : '<span></span>'}${next ? `<a class="btn primary" href="#/pron/${encodeURIComponent(next.id)}">${esc(next.ipa)} →</a>` : `<a class="btn primary" href="#/pron">${t('Về thư viện')}</a>`}</div>`;
     if (innerWidth < 700) $('#pHead').style.gridTemplateColumns = '1fr';
     App.bindCommon();
@@ -117,6 +119,17 @@
       if (vals.length < Math.min(5, x.words.length)) return;
       const pct = Math.round(vals.reduce((a, b) => a + b, 0) / vals.length);
       state.game = await Game.mutate(g => { g.pronDone = { ...(g.pronDone || {}), [x.id]: Math.max(pct, (g.pronDone || {})[x.id] || 0) }; });
+    };
+    // Xong bài (Enter): lưu điểm đã nói, hiện màn kết + bước tiếp. "Bỏ qua" = không nói được lúc này → bài vào Sổ lỗi sai, chuyển sang phần nghe
+    const pFin = $('#pFin'); if (pFin) pFin.onclick = () => {
+      save(); $('#pFin').disabled = true;
+      $('#pDone').innerHTML = `<div class="feedback ok" style="position:static" data-lesson-done><b>${t('Tuyệt vời!')}</b></div>`;
+      App.lazy('nxs').then(() => NextStep.render($('#pDone .feedback'), 'speak', x.id)).catch(() => {});
+      $('#pDone').scrollIntoView({ behavior: 'smooth', block: 'center' });
+    };
+    const pNoS = $('#pNoS'); if (pNoS) pNoS.onclick = () => {
+      App.skipReview && App.skipReview('vocab', x.ipa + ' · ' + x.title, 'pron/' + x.id);
+      const pg = $('#startPairs'); if (pg) { pg.scrollIntoView({ behavior: 'smooth', block: 'center' }); pg.focus(); }
     };
     const mic = (btn, target, out, onScore) => {
       btn.onclick = () => {

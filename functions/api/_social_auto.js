@@ -155,7 +155,8 @@ async function clipsFor(env, ids) {
 export const META_PLATS = ['facebook_page', 'instagram'];
 export const MAYBE_LIVE = ['partial', 'needs_check', 'cancel_failed']; // GrabCast: bài có thể đã lên kênh – không làm lại, không đăng thay (tránh trùng)
 export const LATE_MS = 30 * 60e3;      // GrabCast chưa đăng sau giờ hẹn + 30 phút → coi như trễ
-export const MAX_LATE_MS = 12 * 36e5;  // quá 12 giờ sau slot → không cứu nữa (bài cũ)
+export const MAX_LATE_MS = 12 * 36e5;  // quá 12 giờ sau slot → không cứu nữa (bài cũ); bài planned lỡ quá hạn được xếp lại
+export const RESCUE_MAX_MS = 36 * 36e5; // riêng bài ĐÃ GỬI GrabCast (pushed) mà kẹt: cứu tới 36 giờ (trước 12h → kẹt qua đêm bị bỏ rơi vĩnh viễn)
 export const IG_PREP_MS = 3 * 36e5;    // tạo container IG ≤ 3 giờ trước slot (container sống 24 giờ)
 export const IG_EARLY_MS = 60 * 60e3;  // đăng IG khi now ≥ slot − 60 phút (cron 2 giờ ⇒ lệch ≤ ±1 giờ)
 export const META_AHEAD_H = 6;         // Meta chỉ nhận bài có slot ≤ 6 giờ tới – GrabCast hồi phục kịp thì giữ các bài xa hơn
@@ -181,9 +182,9 @@ export function decideProvider({ mode = 'auto', gcWhy = '', metaOk = false }) {
   return metaOk ? { cur: 'meta', why: gcWhy } : { cur: 'grabcast', why: gcWhy + ':no-meta' };
 }
 /** Bước tiếp theo cho 1 bài qua Meta (thuần – test): wait | fb | ig-container | ig-check | done | too-late. */
-export function metaStep({ platform, slot_ms, lock, gcScheduledUnreachable = false }, now) {
+export function metaStep({ platform, slot_ms, lock, state = '', gcScheduledUnreachable = false }, now) {
   if (lock && ['posted', 'scheduled'].includes(lock.state)) return lock.state === 'scheduled' && slot_ms + LATE_MS < now ? 'fb-check' : 'done';
-  if (slot_ms < now - MAX_LATE_MS) return 'too-late';
+  if (slot_ms < now - (state === 'pushed' ? RESCUE_MAX_MS : MAX_LATE_MS)) return 'too-late';
   if (gcScheduledUnreachable && now < slot_ms + LATE_MS) return 'wait'; // GrabCast còn giữ lịch mà không gọi hủy được → chỉ cứu khi nó đã trễ
   if (platform === 'facebook_page') return 'fb';
   if (lock && lock.container) return now >= slot_ms - IG_EARLY_MS ? 'ig-check' : 'wait';
@@ -424,8 +425,8 @@ export async function runAuto(env, { src = 'cron', now = Date.now(), fetcher = f
   let late = 0;
   if (cfg.provider === 'auto' && metaUp && gcUsable()) {
     try {
-      const cand = (await all(db, "SELECT clip, channel_id, platform, slot_ms, post_id FROM dist_social WHERE slot_ms BETWEEN ? AND ? AND state = 'pushed' LIMIT 20", now - MAX_LATE_MS, now - LATE_MS))
-        .filter(r => META_PLATS.includes(r.platform) && cfg.plats[r.platform] && r.post_id && !/^meta_/.test(r.post_id) && mch.some(m => m.channel_id === r.channel_id && !brOpen(m.channel_id))).slice(0, 3);
+      const cand = (await all(db, "SELECT clip, channel_id, platform, slot_ms, post_id FROM dist_social WHERE slot_ms BETWEEN ? AND ? AND state = 'pushed' LIMIT 20", now - RESCUE_MAX_MS, now - LATE_MS))
+        .filter(r => META_PLATS.includes(r.platform) && cfg.plats[r.platform] && r.post_id && !/^meta_/.test(r.post_id) && mch.some(m => m.channel_id === r.channel_id && !brOpen(m.channel_id))).slice(0, 6);
       for (const r of cand) {
         const b = await one(db, 'SELECT id, state FROM soc_board WHERE id = ?', await boardId(r.clip, r.channel_id)); if (!b || b.state !== 'scheduled') continue; // nháp chờ duyệt không phải "trễ"
         const g = await call('GET', 'posts/' + r.post_id); const s = String(((g.data && (g.data.post || g.data)) || {}).status || '');
@@ -642,8 +643,8 @@ export async function runAuto(env, { src = 'cron', now = Date.now(), fetcher = f
     };
     for (const m of mlist) await chan(m.channel_id).catch(e => { if (e.metaStop && e.ch) dead.add(e.ch); else throw e; }); // sức khỏe/refresh token mỗi kênh (≤ 1 lần/ngày) – kể cả khi chưa có bài
     const served = new Set(mlist.map(m => m.channel_id));
-    const rows = (await all(db, 'SELECT clip, channel_id, platform, slot_ms, state, post_id FROM dist_social WHERE slot_ms BETWEEN ? AND ? ORDER BY slot_ms LIMIT 60', now - MAX_LATE_MS, now + Math.min(cfg.lookahead_h, META_AHEAD_H) * 36e5))
-      .filter(r => META_PLATS.includes(r.platform) && cfg.plats[r.platform] && ['planned', 'failed', 'pushed'].includes(r.state) && (cardsOnly ? isCardClip(r.clip) : !isCardClip(r.clip) || cfg.carousel));
+    const rows = (await all(db, 'SELECT clip, channel_id, platform, slot_ms, state, post_id FROM dist_social WHERE slot_ms BETWEEN ? AND ? ORDER BY slot_ms LIMIT 60', now - RESCUE_MAX_MS, now + Math.min(cfg.lookahead_h, META_AHEAD_H) * 36e5))
+      .filter(r => META_PLATS.includes(r.platform) && cfg.plats[r.platform] && ['planned', 'failed', 'pushed'].includes(r.state) && (r.state === 'pushed' || r.slot_ms >= now - MAX_LATE_MS) && (cardsOnly ? isCardClip(r.clip) : !isCardClip(r.clip) || cfg.carousel));
     for (const r of rows) if (!served.has(r.channel_id)) rec.skipped.push({ clip: r.clip, ch: r.channel_id, why: 'meta-no-token' });
     const mine = rows.filter(r => served.has(r.channel_id));
     const manual = cfg.auto_approve ? await manualCounts(db) : {}, manualFc = cfg.auto_approve ? await manualCounts(db, { fc: true }) : {};
@@ -705,7 +706,7 @@ export async function runAuto(env, { src = 'cron', now = Date.now(), fetcher = f
         if (!handled) { await setLock(db, r.clip, r.channel_id, { gc_cancel: 'pending' }); gcSchedUnreach = b.state === 'scheduled'; }
         lock = await lockOf(db, r.clip, r.channel_id);
       } else if (lock.gc_cancel === 'pending') gcSchedUnreach = b.state === 'scheduled';
-      const step = metaStep({ platform: r.platform, slot_ms: r.slot_ms, lock, gcScheduledUnreachable: gcSchedUnreach }, now);
+      const step = metaStep({ platform: r.platform, slot_ms: r.slot_ms, lock, state: r.state, gcScheduledUnreachable: gcSchedUnreach }, now);
       if (step === 'done' || step === 'wait') { if (step === 'wait') rec.skipped.push({ clip: r.clip, ch: r.channel_id, why: 'meta-wait' }); continue; }
       if (step === 'too-late') { await setLock(db, r.clip, r.channel_id, { state: 'skipped', err: 'too-late' }); rec.skipped.push({ clip: r.clip, ch: r.channel_id, why: 'too-late' }); continue; }
       if (['fb', 'ig-container'].includes(step) && !(await claimLedger(db, r.channel_id, r.clip, Math.max(r.slot_ms, now), now, await ledgerRule(db, r.channel_id)))) { rec.skipped.push({ clip: r.clip, ch: r.channel_id, why: 'ledger-gap' }); continue; } // bài trễ không dồn một lúc

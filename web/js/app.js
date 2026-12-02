@@ -89,15 +89,17 @@
     state.game = await Game.mutate(gs => { gs.rescueAsked = today; });
     const month = today.slice(0, 7), native = !!(window.Capacitor && Capacitor.isNativePlatform && Capacitor.isNativePlatform());
     const freeLeft = state.game.rescueMonth !== month;
-    // Có video có thưởng (cờ quảng cáo bật, còn lượt hôm nay) → mời xem video; không → khiên miễn phí như trước (web 1 lần/tháng, app không giới hạn)
+    // video thưởng (nếu có) → khiên miễn phí (web 1 lần/tháng) → bài 5 câu (firstlesson.js)
     const viaAd = window.Ads ? await Ads.rewarded('streak', 1).catch(() => false) : false;
-    if (!viaAd && !native && !freeLeft) return;
+    const rp = await App.need('firstlesson').then(() => window.FirstLesson && FirstLesson.canRepair(state.game), () => 0), noShield = !viaAd && !native && !freeLeft;
+    if (noShield && !rp) return;
     const box = modal(`<div class="center">${window.Kit ? Kit.svg('sad', 84, true) : '🥺'}
       <h2 style="margin:.4rem 0">${t('Bạn lỡ quên 1 ngày?')}</h2>
       <p class="muted">${viaAd ? t('Xem 1 video ngắn để khôi phục chuỗi 🔥 {n} ngày!', { n: prev }) : t('Dùng khiên miễn phí (1 lần mỗi tháng) để khôi phục chuỗi 🔥 {n} ngày!', { n: prev })}</p>
       <div class="row center" style="gap:.6rem;margin-top:1rem;flex-wrap:wrap"><button class="btn primary" id="rsYes">${viaAd ? '▶ ' + t('Xem video để cứu chuỗi') : '🛟 ' + t('Dùng khiên cứu chuỗi')}</button><button class="btn ghost" id="rsNo">${t('Chấp nhận bắt đầu lại')}</button></div></div>`);
     $('#rsNo', box).onclick = () => closeModal();
-    $('#rsYes', box).onclick = async () => {
+    if (rp) FirstLesson.repairBtn(box, { y, prev, gs: state.game, noShield, close: closeModal, save: async () => { state.game = await Game.mutate(gs => { gs.frozen = { ...(gs.frozen || {}), [y]: 1 }; gs.repairAt = new Date().toISOString(); }); App.updateChrome(); toast(`🎉 ${t('Chuỗi ngày học đã được giải cứu thành công!')}`, 4000); } });
+    ($('#rsYes', box) || {}).onclick = async () => {
       const ok = viaAd ? await Ads.rewarded('streak').catch(() => false) : true;
       if (!ok) { toast(t('Chưa xem hết video – chuỗi chưa được khôi phục')); return; }
       state.game = await Game.mutate(gs => { gs.frozen = { ...(gs.frozen || {}), [y]: 1 }; if (!viaAd && !native) gs.rescueMonth = month; });
@@ -721,8 +723,8 @@ App.frPx = { en: 'cpack/fr/px-en.js', vi: 'cpack/fr/px-vi.js', es: 'cpack/fr/px-
   const vimgOn = () => { try { const f = localStorage.getItem('lk.vimg'); if (f === '1' || f === '0') return f === '1'; const c = JSON.parse(localStorage.getItem('lk.cfg') || 'null'), v = c && c.v && c.v.vocab_img; if (v === false || v === '0' || v === 'false') return false; if (localStorage.getItem('lk.vimg.adm') === '1' || v === '1' || v === true) return true; const p = c && c.v && c.v.vocab_img_pct, pct = p != null && p !== '' && !isNaN(+p) ? +p : 10, b = localStorage.getItem('lk.vb'); return b == null || +b < pct; } catch (e) { return false; } };   // bật dần: nhóm lk.vb < vocab_img_pct (mặc định 10 %) – module tự quyết lần đầu (tạo lk.vb)   // chưa đặt = tự động: module + chỉ mục nhỏ tự quyết (on ≥ 150 ảnh)
   App.vimgReady = list => (vimgOn() ? App.need('vimg').then(() => window.VImg && VImg.ready(list)).catch(() => null) : Promise.resolve(null));
   App.vimg = (word, pos, gloss, w, ex) => (window.VImg ? VImg.slot(word, pos, gloss, w, ex) : ''); // w = vai (card|back|quiz|dict|words) hoặc px; ex = câu ví dụ (ảnh cảnh)
-  // Màn đầu (chào/trang chủ, lần tải lạnh): hoãn nạp module+chỉ mục ảnh tới lúc rảnh – chạy lúc khởi động nó chặn luồng chính ~100 ms (TBT mobile). Màn khác (học/ôn/tra từ): nạp ngay như cũ để thẻ đầu đã có ảnh.
-  /^#?\/?(welcome|home)?\/?(\?|$)/.test(location.hash) ? idle(() => App.vimgReady()) : App.vimgReady();
+  // Màn đầu (chào/trang chủ, lần tải lạnh): hoãn nạp module+chỉ mục ảnh tới SAU lần vẽ đầu + 2,5 s rảnh (later; idle thôi vẫn rơi vào cửa sổ TBT của Lighthouse ~98 ms) – chạy lúc khởi động nó chặn luồng chính ~100 ms (TBT mobile). Màn khác (học/ôn/tra từ): nạp ngay như cũ để thẻ đầu đã có ảnh.
+  /^#?\/?(welcome|home)?\/?(\?|$)/.test(location.hash) ? later(() => App.vimgReady()) : App.vimgReady();
   if (window.Target && Target.LANGS.length > 1) later(() => App.need('tlpick').then(() => window.TLPick && TLPick.boot()).catch(() => {}));
   // thẻ ngôn ngữ đích khác: chỉ ảnh có khóa tiếng Anh từ#loại khớp ĐÚNG nghĩa (trường img, content/target/<tl>/) – không có → không ảnh
   App.imgKey = c => (c.tl ? String(c.img || '').split('#') : [c.word, c.pos]); // [từ, loại] để gọi App.vimg; thẻ tl không có img → người gọi bỏ ảnh

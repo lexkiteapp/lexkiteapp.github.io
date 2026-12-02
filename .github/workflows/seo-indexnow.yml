@@ -6,7 +6,7 @@ name: SEO IndexNow
 on:
   push:
     branches: [main]
-    paths: ['web/js/data.js', 'web/js/lib/**', 'web/cpack/lib/**', 'web/packs/**', 'web/js/notes/**', 'content/confidence/**', 'scripts/build-seo-pages.mjs', 'scripts/lib/seo-pages-i18n.mjs', 'scripts/lib/seo-words.mjs', 'web/js/usage/**', 'content/dict/**', 'content/seo/serp-overrides.json', 'web/cpack/write/models.js', 'web/cpack/speak/samples.js', 'scripts/lib/word-depth.mjs', 'scripts/dict/build.mjs']
+    paths: ['web/js/data.js', 'web/js/lib/**', 'web/cpack/lib/**', 'web/packs/**', 'web/js/notes/**', 'content/confidence/**', 'scripts/build-seo-pages.mjs', 'scripts/build-samples-en.mjs', 'content/seo-en/**', 'web/js/grammar/**', 'web/js/pron/**', 'web/cpack/pron/**', 'scripts/lib/seo-pages-i18n.mjs', 'scripts/lib/seo-words.mjs', 'web/js/usage/**', 'content/dict/**', 'content/seo/serp-overrides.json', 'web/cpack/write/models.js', 'web/cpack/speak/samples.js', 'scripts/lib/word-depth.mjs', 'scripts/dict/build.mjs']
   schedule:
     - cron: '50 */3 * * *'   # 27 phút sau pages-deploy (cron '23 */3') – báo URL mà lượt push chưa báo được vì bản mới chưa lên site
   workflow_dispatch:
@@ -25,6 +25,8 @@ jobs:
         with: { node-version: 22 }
       - name: Danh sách URL + băm
         run: SEO_DIST="$RUNNER_TEMP/seo" LASTMOD_WRITE=1 node scripts/build-seo-pages.mjs && mv .seo-urls.txt "$RUNNER_TEMP/now.txt"
+      - name: Sổ lastmod trang bài học tĩnh (ngữ pháp, phát âm, IELTS Writing – build-samples-en.mjs; sitemap-index chỉ đọc sổ này)
+        run: mkdir -p dist && cp web/sitemap.xml dist/ && node scripts/build-samples.mjs && LASTMOD_WRITE=1 node scripts/build-samples-en.mjs
       - name: Ghi sổ lastmod (ngày sửa nội dung thật theo URL – scripts/lib/lastmod.mjs)
         run: |
           git diff --quiet -- content/seo/lastmod.json 2>/dev/null && [ -z "$(git status --porcelain content/seo)" ] && { echo "sổ lastmod không đổi"; exit 0; }

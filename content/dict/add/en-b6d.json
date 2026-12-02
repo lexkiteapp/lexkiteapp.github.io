@@ -1,0 +1,752 @@
+{
+ "barn": {
+  "mis": [
+   {
+    "w": "The farmer keeps his tractor in the barn house.",
+    "r": "The farmer keeps his tractor in the barn.",
+    "why": "Barn is already the whole building, so adding house is wrong; farmhouse is a separate word for the home."
+   },
+   {
+    "w": "My grandparents live in a barn near the river.",
+    "r": "My grandparents live in a farmhouse near the river.",
+    "why": "A barn stores hay, grain or animals and is not a home, so use farmhouse for a farm dwelling."
+   }
+  ],
+  "u": "A barn is a large farm building where hay, grain, machinery or animals are kept. The noun is countable and takes in: the cows are in the barn. People do not live in a barn, and it is bigger and more general than a cowshed or a stable. In American English a red barn is a classic image of the countryside."
+ },
+ "boar": {
+  "mis": [
+   {
+    "w": "We saw a boar pig in the forest.",
+    "r": "We saw a wild boar in the forest.",
+    "why": "Boar already means a kind of pig, so pig is redundant; the natural phrase for the forest animal is wild boar."
+   },
+   {
+    "w": "The boar gave birth to six piglets.",
+    "r": "The sow gave birth to six piglets.",
+    "why": "A boar is a male pig, so the female that gives birth is called a sow."
+   }
+  ],
+  "u": "Wild boars are tusked pigs that roam forests and are the ancestors of farm pigs. The noun is countable and its plural can be boars or boar. You will meet it in hunting, cooking and wildlife reports. In farming, boar can also mean an adult male pig kept for breeding, never a female."
+ },
+ "borough": {
+  "mis": [
+   {
+    "w": "I live in a borough of Hanoi city center.",
+    "r": "I live in a district of Hanoi.",
+    "why": "Borough is the name of units in places like London or New York; Hanoi's divisions are called districts."
+   },
+   {
+    "w": "She is the mayor of the borough of the country.",
+    "r": "She is the mayor of the borough.",
+    "why": "A borough is a part of a city, not of a country, so of the country makes no sense here."
+   }
+  ],
+  "u": "A borough is an administrative unit inside a large city, such as Brooklyn in New York or Camden in London. It is a countable noun and often appears with council, president or boundary. It is smaller than the city itself but bigger than a neighbourhood, and the exact powers differ between the UK and the US."
+ },
+ "candid": {
+  "mis": [
+   {
+    "w": "She was candid to me about her mistakes.",
+    "r": "She was candid with me about her mistakes.",
+    "why": "Candid takes with before the listener, not to."
+   },
+   {
+    "w": "He gave a candidate answer about the price.",
+    "r": "He gave a candid answer about the price.",
+    "why": "Candid (honest) and candidate (a person applying for a job) look alike but are different words."
+   }
+  ],
+  "u": "Candid describes a person or statement that is honest and direct, even when the truth is uncomfortable. It is usually positive or neutral and is gentler than blunt. Pattern: be candid with someone about something. A candid photo is one taken when people are not posing, so the second meaning is natural and unposed."
+ },
+ "catering": {
+  "mis": [
+   {
+    "w": "They hired a catering for the party.",
+    "r": "They hired a catering company for the party.",
+    "why": "Catering is an uncountable noun for the service, so it cannot take a; name the provider with catering company."
+   },
+   {
+    "w": "The hotel has many caterings for weddings.",
+    "r": "The hotel has catering services for weddings.",
+    "why": "Catering is uncountable; for several things use catering services or companies, not a plural."
+   }
+  ],
+  "u": "Catering means providing food and drink for an event such as a wedding, conference or party. It is usually uncountable, so say the hotel does catering, not caterings. The person or firm doing it is a caterer, and the verb is cater, which takes for or to: cater for 200 guests. Do not confuse it with cooking at home."
+ },
+ "chord": {
+  "mis": [
+   {
+    "w": "She played a beautiful cord on the piano.",
+    "r": "She played a beautiful chord on the piano.",
+    "why": "Chord (music) and cord (rope) sound similar but are spelled differently and have different meanings."
+   },
+   {
+    "w": "I know three chords of guitar.",
+    "r": "I know three guitar chords.",
+    "why": "Use guitar as a noun modifier before chords; of guitar is not natural here."
+   }
+  ],
+  "u": "A chord is a group of three or more notes played at the same time, such as C major. It is countable and usually appears with major, minor or progression. Learners often mix it up with cord (rope) and chorus. The idiom strike a chord means to sound familiar or touch someone emotionally: that story struck a chord with me."
+ },
+ "citizenship": {
+  "mis": [
+   {
+    "w": "He wants to take a Vietnamese citizenship.",
+    "r": "He wants to get Vietnamese citizenship.",
+    "why": "Citizenship is uncountable so no a; verbs are get, gain or apply for."
+   },
+   {
+    "w": "She has American citizen.",
+    "r": "She has American citizenship.",
+    "why": "Citizen is a person; citizenship is the legal status, which is what you have."
+   }
+  ],
+  "u": "Citizenship is the legal status of belonging to a country, with rights such as voting and duties such as paying tax. The noun is uncountable: dual citizenship, not a citizenship. Common verbs are apply for, gain, hold and renounce. A citizen is the person; citizenship is what they have. It also means good behaviour in a community, as in school citizenship lessons."
+ },
+ "cogent": {
+  "mis": [
+   {
+    "w": "He is a cogent person.",
+    "r": "He made a cogent argument.",
+    "why": "Cogent describes arguments or reasons, not a person."
+   },
+   {
+    "w": "She gave a cogency argument for reform.",
+    "r": "She gave a cogent argument for reform.",
+    "why": "Cogent is the adjective; cogency is the noun, so it cannot go before argument."
+   }
+  ],
+  "u": "Cogent describes reasoning that is clear, logical and strong enough to convince people. It is formal and mostly used with argument, case, reason or explanation, not with people. Unlike convincing, it stresses clarity and logic rather than emotion. The noun is cogency and the adverb is cogently, which you will see in essays and legal writing."
+ },
+ "conducive": {
+  "mis": [
+   {
+    "w": "A quiet room is conducive for studying.",
+    "r": "A quiet room is conducive to studying.",
+    "why": "Conducive is always followed by to, not for."
+   },
+   {
+    "w": "Noise is conducive to sleep badly.",
+    "r": "Noise is not conducive to sleep.",
+    "why": "Conducive means helping something happen, so noise needs a negative or a different word, and to takes a noun."
+   }
+  ],
+  "u": "Conducive means making a good result likely. It is almost always followed by to plus a noun or gerund: conducive to sleep, conducive to learning. It is formal and usually describes an environment, atmosphere or conditions, not a person. A frequent negative form is not conducive to, used for polite complaints about noise or stress."
+ },
+ "convoluted": {
+  "mis": [
+   {
+    "w": "The plot was convoluted and I was very convoluted.",
+    "r": "The plot was convoluted and I was very confused.",
+    "why": "Convoluted describes the thing that is complicated; the person who cannot follow it is confused."
+   },
+   {
+    "w": "The road has convoluting curves.",
+    "r": "The road has convoluted curves.",
+    "why": "Convoluted is already an adjective; the -ing form convoluting does not exist as an adjective."
+   }
+  ],
+  "u": "Convoluted describes something unnecessarily complicated and hard to follow, such as a plot, a legal sentence or a set of rules. It is critical in tone: it suggests the thing could have been simpler. It describes the thing, not the person who is lost, who would be confused. Compare intricate, which is neutral or admiring."
+ },
+ "debilitate": {
+  "mis": [
+   {
+    "w": "The disease debilitates him weak.",
+    "r": "The disease debilitates him.",
+    "why": "Debilitate already means to make weak, so adding weak repeats the meaning."
+   },
+   {
+    "w": "He suffers from a debilitate illness.",
+    "r": "He suffers from a debilitating illness.",
+    "why": "Use the -ing adjective debilitating before a noun; debilitate is the verb."
+   }
+  ],
+  "u": "To debilitate someone is to make them seriously weak, usually through illness or injury; it can also describe damage to a system, as in debilitate the economy. It is a transitive verb needing an object. Most speakers meet it as the adjective debilitating, as in a debilitating disease. It is formal and stronger than tire or weaken slightly."
+ },
+ "deer": {
+  "mis": [
+   {
+    "w": "I saw three deers in the park.",
+    "r": "I saw three deer in the park.",
+    "why": "Deer has the same form in singular and plural, so it never takes -s."
+   },
+   {
+    "w": "A deer are eating grass near the road.",
+    "r": "A deer is eating grass near the road.",
+    "why": "With a singular a deer the verb must be singular is, even though the plural looks the same."
+   }
+  ],
+  "u": "A deer is a hoofed, grass-eating animal, and males usually have antlers. The word is countable but unusual: the plural is also deer, so three deer, never deers. Males are stags or bucks, females are does or hinds, and babies are fawns. The meat is called venison. It is the animal you may see on road warning signs."
+ },
+ "delineate": {
+  "mis": [
+   {
+    "w": "The report delineate the main problems.",
+    "r": "The report delineates the main problems.",
+    "why": "In the present simple, a singular subject needs -s on the verb."
+   },
+   {
+    "w": "He delineated about the rules.",
+    "r": "He delineated the rules.",
+    "why": "Delineate takes a direct object and no preposition."
+   }
+  ],
+  "u": "To delineate something is to describe or mark it precisely, whether a physical border or an abstract idea such as roles. It is a formal, transitive verb: delineate responsibilities, delineate the border. It often appears in contracts, reports and academic writing. The adjective is delineated, and the noun is delineation. Use it when outline would feel too casual."
+ },
+ "demographics": {
+  "mis": [
+   {
+    "w": "The demographic of our city is changing.",
+    "r": "The demographics of our city are changing.",
+    "why": "Demographics is plural in form, so it takes a plural verb like are."
+   },
+   {
+    "w": "We target the young demographics.",
+    "r": "We target the young demographic.",
+    "why": "For one group, use the singular demographic; demographics is for the whole set of statistics."
+   }
+  ],
+  "u": "Demographics are statistics that describe a population by age, gender, income and similar traits. The word is plural and takes are: the demographics are changing. In marketing, a demographic (singular) is one group of people, such as the 18 to 24 demographic. Do not confuse it with demography, the science that studies populations."
+ },
+ "diaper": {
+  "mis": [
+   {
+    "w": "My baby needs a new diaper, so I bought a diaper.",
+    "r": "My baby needs a new diaper, so I bought a pack of diapers.",
+    "why": "Diaper is countable and is usually bought in packs, so use the plural form for a pack."
+   },
+   {
+    "w": "Please do the baby's diaper.",
+    "r": "Please change the baby's diaper.",
+    "why": "The natural verb with diaper is change, not do or make."
+   }
+  ],
+  "u": "A diaper is an absorbent garment fastened around a baby's waist to catch waste. It is the American word; British English says nappy. The noun is countable: buy a pack of diapers. Typical verb is change: change the diaper. Some parents choose cloth diapers rather than disposable ones. The phrase diaper bag means the bag carrying baby supplies."
+ },
+ "dichotomy": {
+  "mis": [
+   {
+    "w": "There is a dichotomy of work and leisure.",
+    "r": "There is a dichotomy between work and leisure.",
+    "why": "Dichotomy is followed by between, linking the two opposite things."
+   },
+   {
+    "w": "The dichotomy among three options is clear.",
+    "r": "The distinction among three options is clear.",
+    "why": "A dichotomy has exactly two parts, so it cannot describe three options."
+   }
+  ],
+  "u": "A dichotomy is a sharp division of something into two opposite or very different parts, such as theory and practice. It is formal and countable, and the pattern is dichotomy between A and B. A false dichotomy is a common phrase in debates: it means presenting only two options when more exist. It always involves exactly two sides."
+ },
+ "dirt": {
+  "mis": [
+   {
+    "w": "There are many dirts on the floor.",
+    "r": "There is a lot of dirt on the floor.",
+    "why": "Dirt is uncountable, so it has no plural and takes a lot of, not many."
+   },
+   {
+    "w": "Wash your hands to remove the dirties.",
+    "r": "Wash your hands to remove the dirt.",
+    "why": "Dirt is uncountable and has no plural."
+   }
+  ],
+  "u": "Dirt is loose soil on the ground or any substance that makes things unclean. It is uncountable and a little informal: a dirt road is an unpaved road, and dirt cheap means extremely inexpensive. In American English dirt is the everyday word for soil in the garden. The adjective is dirty, not dirt."
+ },
+ "discern": {
+  "mis": [
+   {
+    "w": "I cannot discern the difference from these two words.",
+    "r": "I cannot discern the difference between these two words.",
+    "why": "Difference is followed by between, not from, when comparing two things."
+   },
+   {
+    "w": "It is hard to discern about the cause.",
+    "r": "It is hard to discern the cause.",
+    "why": "Discern is transitive and takes its object directly without about."
+   }
+  ],
+  "u": "To discern is to notice or recognise something that is not obvious, such as a pattern, a trend or a faint shape in the dark. It is a formal transitive verb and often follows can or hard to. The related adjective discerning describes a person with good judgement. It is stronger than see because it implies effort or subtle clues."
+ },
+ "disparity": {
+  "mis": [
+   {
+    "w": "There is a disparity of rich and poor.",
+    "r": "There is a disparity between rich and poor.",
+    "why": "Disparity takes between (or in) to show the two sides being compared."
+   },
+   {
+    "w": "The disparity is very small, almost the same.",
+    "r": "The difference is very small.",
+    "why": "Disparity implies an unfair or large gap, so it does not fit a tiny difference."
+   }
+  ],
+  "u": "A disparity is a noticeable and often unfair difference between two things, especially in wealth, pay or opportunity. It is a countable, formal noun: disparity between men and women, a disparity in pay. Because it suggests a gap that should not exist, it is not used for a tiny difference. Close words are inequality and gap."
+ },
+ "disseminate": {
+  "mis": [
+   {
+    "w": "The agency disseminated to the public the report.",
+    "r": "The agency disseminated the report to the public.",
+    "why": "Put the direct object right after the verb, then the to phrase."
+   },
+   {
+    "w": "The virus was disseminated through the air.",
+    "r": "The virus spread through the air.",
+    "why": "Disseminate is for information and ideas; a disease or virus spreads."
+   }
+  ],
+  "u": "To disseminate is to spread information, knowledge or ideas widely so that many people receive them. It is a formal transitive verb: disseminate findings, disseminate research. It fits journalism, science and official communication. It is rarely used for physical things like germs, where spread is natural. The noun is dissemination."
+ },
+ "elective": {
+  "mis": [
+   {
+    "w": "Math is elective for all students.",
+    "r": "Math is compulsory for all students.",
+    "why": "An elective is chosen by the student; a subject everyone must take is compulsory."
+   },
+   {
+    "w": "I chose music as an electives.",
+    "r": "I chose music as an elective.",
+    "why": "Use the singular elective after an; the plural is electives."
+   }
+  ],
+  "u": "An elective is a course that students choose rather than one they must take. As a noun it is countable: take art as an elective. In US schools electives sit beside required courses. As an adjective it describes optional things, such as elective surgery, which is planned rather than emergency. It is the opposite of compulsory."
+ },
+ "elusive": {
+  "mis": [
+   {
+    "w": "The cure is still elusion.",
+    "r": "The cure is still elusive.",
+    "why": "Elusive is the adjective; elusion is not a word learners need."
+   },
+   {
+    "w": "The thief was elusion for months.",
+    "r": "The thief was elusive for months.",
+    "why": "Elusive is the adjective; elusion is a rare noun that does not fit here."
+   }
+  ],
+  "u": "Elusive describes something hard to find, catch, achieve or remember, such as an elusive goal or an elusive suspect. It often follows remain, prove or seem: a cure has remained elusive. It suggests the thing keeps slipping away. The verb is elude, and you can say a name eludes me when you cannot recall it."
+ },
+ "emulate": {
+  "mis": [
+   {
+    "w": "He wants to emulate with his father.",
+    "r": "He wants to emulate his father.",
+    "why": "Emulate takes a direct object, so no with is needed."
+   },
+   {
+    "w": "He emulated his teacher's signature to cheat.",
+    "r": "He forged his teacher's signature.",
+    "why": "Emulate means copying to equal someone admired; copying to deceive is forge."
+   }
+  ],
+  "u": "To emulate is to copy someone or something admirable in the hope of equalling or beating them: emulate a role model, emulate a country's success. It is formal, positive and transitive. Do not use it for imitating to mock or deceive, where mimic or copy fits better. The noun is emulation, and in computing it also means making one system behave like another."
+ },
+ "ephemeral": {
+  "mis": [
+   {
+    "w": "The ephemeral meeting lasted three hours.",
+    "r": "The brief meeting lasted three hours.",
+    "why": "Ephemeral is for things that vanish quickly or are naturally short-lived, not just ordinary meetings."
+   },
+   {
+    "w": "Fame is ephemeral for a long time.",
+    "r": "Fame is ephemeral.",
+    "why": "Ephemeral already means lasting a very short time, so adding for a long time contradicts it."
+   }
+  ],
+  "u": "Ephemeral describes things that last only a very short time, such as a trend, a flower, a feeling or digital content that disappears. It is formal, slightly literary and often carries a wistful tone. It fits fame, beauty or pleasure better than a plain event. The noun is ephemerality, and ephemera means short-lived printed items like tickets."
+ },
+ "equitable": {
+  "mis": [
+   {
+    "w": "The rule is equitable because everyone gets exactly the same.",
+    "r": "The rule is equal because everyone gets exactly the same.",
+    "why": "Equal means the same for all; equitable means fair, which may differ by need."
+   },
+   {
+    "w": "The teacher is equitable of his students.",
+    "r": "The teacher is fair to his students.",
+    "why": "Equitable usually describes systems or outcomes, and a person is described as fair with to."
+   }
+  ],
+  "u": "Equitable describes something fair and reasonable that takes different needs into account, such as an equitable distribution of resources. It is formal and common in law, education and policy. It differs from equal: equal means the same for everyone, while equitable means just. The noun is equity, and the opposite is inequitable."
+ },
+ "erroneous": {
+  "mis": [
+   {
+    "w": "He made an erroneous.",
+    "r": "He made an erroneous assumption.",
+    "why": "Erroneous is an adjective and needs a noun to describe."
+   },
+   {
+    "w": "She is erroneous about the date.",
+    "r": "She is mistaken about the date.",
+    "why": "Erroneous describes facts, beliefs or data, while people are mistaken."
+   }
+  ],
+  "u": "Erroneous means wrong or based on a mistake, and it fits information, beliefs and conclusions rather than people. It is formal: an erroneous assumption, erroneous data. Say a person is mistaken, not erroneous. The adverb is erroneously, as in the report was erroneously published. It is stronger and more formal than incorrect."
+ },
+ "exemplify": {
+  "mis": [
+   {
+    "w": "This case exemplifies of the problem.",
+    "r": "This case exemplifies the problem.",
+    "why": "Exemplify takes a direct object with no of."
+   },
+   {
+    "w": "She exemplified an example of kindness.",
+    "r": "She exemplified kindness.",
+    "why": "Exemplify already means to be an example of, so example is repeated."
+   }
+  ],
+  "u": "To exemplify something is to be a typical example of it, or to give an example that illustrates it. The subject is the example and the object is the quality: this building exemplifies sustainable design. It is formal and often used in the passive with by: the trend is exemplified by recent sales. The noun is exemplification."
+ },
+ "extrinsic": {
+  "mis": [
+   {
+    "w": "Money is an intrinsic motivation.",
+    "r": "Money is an extrinsic motivation.",
+    "why": "Intrinsic comes from inside a person and extrinsic from outside, like money; they are opposites."
+   },
+   {
+    "w": "The cause is extrinsic from the system.",
+    "r": "The cause is extrinsic to the system.",
+    "why": "Extrinsic takes to, not from."
+   }
+  ],
+  "u": "Extrinsic describes something that comes from outside rather than from within a thing or person. It is common in psychology, where extrinsic motivation means being driven by rewards such as grades or money. The opposite is intrinsic. A pattern to remember: a factor extrinsic to the system. It is a formal, academic adjective."
+ },
+ "follow-up": {
+  "mis": [
+   {
+    "w": "I will follow-up with you tomorrow.",
+    "r": "I will follow up with you tomorrow.",
+    "why": "As a verb, the phrasal verb is written follow up with no hyphen; the hyphen form is the noun or adjective."
+   },
+   {
+    "w": "I will make a follow up email tomorrow.",
+    "r": "I will send a follow-up email tomorrow.",
+    "why": "As a noun or adjective the word is hyphenated, and the natural verb with email is send."
+   }
+  ],
+  "u": "A follow-up is something done after an earlier action to continue or check it, such as a follow-up email, question or appointment. As a noun or adjective it is hyphenated; the verb is two words, follow up, usually with on or with: follow up on the request. Business English uses it constantly. In medicine it means a later check-up."
+ },
+ "formidable": {
+  "mis": [
+   {
+    "w": "The exam was formidable to my friends.",
+    "r": "The exam was a formidable challenge for my friends.",
+    "why": "Formidable needs a noun like challenge or opponent, and uses for, not to, before the people."
+   },
+   {
+    "w": "I am formidable of the tall boxer.",
+    "r": "I am intimidated by the tall boxer.",
+    "why": "Formidable describes the boxer who causes fear, not the person who feels it."
+   }
+  ],
+  "u": "Formidable describes someone or something that inspires respect or fear because it is powerful, impressive or hard to deal with: a formidable opponent, a formidable task. It does not mean pleasant or terrible by itself; the tone is awe. Stress falls on the second syllable in American English. The adverb is formidably."
+ },
+ "fortuitous": {
+  "mis": [
+   {
+    "w": "It was fortuitous, so we planned it carefully.",
+    "r": "It was fortuitous, so we could not have planned it.",
+    "why": "Fortuitous means by chance, which contradicts careful planning."
+   },
+   {
+    "w": "She is a fortuitous girl.",
+    "r": "She is a fortunate girl.",
+    "why": "Fortuitous describes events that happen by chance; for a lucky person use fortunate."
+   }
+  ],
+  "u": "Fortuitous describes something that happens by chance, often with a lucky result: a fortuitous meeting, fortuitous timing. Strictly it means accidental, not lucky, though many speakers now use it to mean lucky. It is formal and describes events, not people; for a lucky person say fortunate. Do not confuse it with fortunate."
+ },
+ "guardian": {
+  "mis": [
+   {
+    "w": "He is my guardian, so he is my real father.",
+    "r": "He is my guardian, not my father.",
+    "why": "A guardian is a person legally responsible for you, who is not necessarily your parent."
+   },
+   {
+    "w": "She is a guardian from the children.",
+    "r": "She is the guardian of the children.",
+    "why": "Guardian takes of for the people or things protected."
+   }
+  ],
+  "u": "A guardian is someone who protects or is legally responsible for another person, often a child. Forms ask for a parent or guardian. It also means the protector of something valuable, as in a guardian of tradition. The related noun guardianship is the legal arrangement. In stories, a guardian angel is a spirit watching over a person."
+ },
+ "heads-up": {
+  "mis": [
+   {
+    "w": "Thanks for the heads up me.",
+    "r": "Thanks for the heads-up.",
+    "why": "Heads-up is a noun phrase and cannot take a direct object like me after it."
+   },
+   {
+    "w": "He gave me a heads-up about the meeting yesterday after it ended.",
+    "r": "He gave me a heads-up about the meeting before it started.",
+    "why": "A heads-up must come in advance, so it cannot be given after the event."
+   }
+  ],
+  "u": "A heads-up is a quick, informal warning or piece of information given before something happens. The usual pattern is give someone a heads-up or a heads-up about something. It is countable and common in work chat and messages: just a heads-up that the system will be down. It is informal and not for formal reports."
+ },
+ "hegemony": {
+  "mis": [
+   {
+    "w": "The country has hegemony on the region.",
+    "r": "The country has hegemony over the region.",
+    "why": "Hegemony takes over for what is dominated."
+   },
+   {
+    "w": "The small shop has hegemony in its street.",
+    "r": "The small shop is popular on its street.",
+    "why": "Hegemony means large-scale political or cultural control, not local popularity."
+   }
+  ],
+  "u": "Hegemony is the dominance of one state, group or culture over others, whether by force, money or influence. It is a formal, mostly uncountable noun used in politics and academic writing: cultural hegemony, US hegemony. The pattern is hegemony over. The adjective is hegemonic. Stress is on the second syllable: heh-JEM-uh-nee."
+ },
+ "heterogeneous": {
+  "mis": [
+   {
+    "w": "The class is heterogeneous with all the same level.",
+    "r": "The class is heterogeneous, with levels from beginner to advanced.",
+    "why": "Heterogeneous means made of different kinds, which contradicts all the same level."
+   },
+   {
+    "w": "The class is heterogeneous in the same level.",
+    "r": "The class is heterogeneous in level.",
+    "why": "Use in plus the feature that varies; same contradicts the meaning."
+   }
+  ],
+  "u": "Heterogeneous describes a group or mixture made of many different kinds of parts, such as a heterogeneous population or a heterogeneous sample. It is formal and used in science, statistics and education. You can add in plus the feature that varies: heterogeneous in age. The opposite is homogeneous, and the noun is heterogeneity."
+ },
+ "homogeneous": {
+  "mis": [
+   {
+    "w": "The class is homogeneous with different levels.",
+    "r": "The class is homogeneous, with all learners at the same level.",
+    "why": "Homogeneous means all alike, so it contradicts different levels."
+   },
+   {
+    "w": "Milk is homogenous after treatment.",
+    "r": "Milk is homogenised after treatment.",
+    "why": "Homogeneous is the adjective for being uniform; the process is homogenise, which fits the treatment of milk."
+   }
+  ],
+  "u": "Homogeneous describes a group or substance in which all the parts are the same or very similar. It is formal and used in science, statistics and sociology: a homogeneous mixture, a culturally homogeneous society. The opposite is heterogeneous. The noun is homogeneity, and the verb homogenise is the process of making something uniform."
+ },
+ "idiosyncratic": {
+  "mis": [
+   {
+    "w": "He has many idiosyncratic of habits.",
+    "r": "He has many idiosyncratic habits.",
+    "why": "Idiosyncratic is an adjective before a noun, so no of."
+   },
+   {
+    "w": "The weather is idiosyncratic every year.",
+    "r": "His writing is idiosyncratic.",
+    "why": "Idiosyncratic describes a personal quirk, not general conditions."
+   }
+  ],
+  "u": "Idiosyncratic describes something peculiar to one person, group or thing, such as a writing style, a habit or a way of cooking. It is formal and usually neutral or fond, not insulting. The related noun is idiosyncrasy, a quirk. It suggests the trait is unique to that individual rather than just strange or random."
+ },
+ "intricate": {
+  "mis": [
+   {
+    "w": "The puzzle is intricate for me to complicate.",
+    "r": "The puzzle is intricate.",
+    "why": "Complicate is a verb and cannot follow an adjective like this."
+   },
+   {
+    "w": "I am intricate about the design.",
+    "r": "I am impressed by the intricate design.",
+    "why": "Intricate describes the design, not the person feeling admiration."
+   }
+  ],
+  "u": "Intricate describes something with many small, carefully arranged parts, such as an intricate pattern, carving or plan. The tone is usually admiring and shows skill, unlike convoluted, which sounds critical. It is formal and can describe objects, systems and arguments. The noun is intricacy and the adverb is intricately."
+ },
+ "juxtapose": {
+  "mis": [
+   {
+    "w": "The artist juxtaposes old photos to modern ones.",
+    "r": "The artist juxtaposes old photos with modern ones.",
+    "why": "Juxtapose is followed by with, not to."
+   },
+   {
+    "w": "They juxtapose the pictures to each other.",
+    "r": "They juxtapose the pictures with each other.",
+    "why": "Juxtapose takes with before the second item."
+   }
+  ],
+  "u": "To juxtapose is to place two things close together so that their differences or contrast become clear. It is a formal transitive verb: juxtapose A with B. It is common in art, writing and film, for example a film that juxtaposes wealth with poverty. The noun is juxtaposition. It is not the same as simply comparing in the mind."
+ },
+ "landslide": {
+  "mis": [
+   {
+    "w": "A landslide happened by a heavy rain and killed people.",
+    "r": "A landslide triggered by heavy rain killed people.",
+    "why": "Say triggered by or caused by heavy rain; happened by is not natural."
+   },
+   {
+    "w": "She won by a landslide victory of the vote.",
+    "r": "She won the election in a landslide.",
+    "why": "A landslide win is described with in a landslide or by a landslide."
+   }
+  ],
+  "u": "A landslide is a mass of earth or rock sliding down a slope, often after heavy rain or an earthquake. The noun is countable: a landslide blocked the road. Figuratively, a landslide victory is an election won by a very large margin. A mudslide is mostly wet earth, and an avalanche is snow, so do not mix them up."
+ },
+ "marginalise": {
+  "mis": [
+   {
+    "w": "Poor people are marginalised from society.",
+    "r": "Poor people are marginalised in society.",
+    "why": "Marginalise means pushing aside, so people are marginalised in or by society, not from it."
+   },
+   {
+    "w": "The policy marginalises to elderly people.",
+    "r": "The policy marginalises elderly people.",
+    "why": "Marginalise is transitive and takes a direct object."
+   }
+  ],
+  "u": "To marginalise someone is to treat them as unimportant and keep them on the edge of society, a group or a decision. It is a transitive verb: marginalise minorities. The passive is common: feel marginalised. It is spelled marginalize in American English. The noun is marginalisation. Related words are exclude and sideline."
+ },
+ "metric": {
+  "mis": [
+   {
+    "w": "The metric system of this project is good.",
+    "r": "The success metrics of this project are good.",
+    "why": "The metric system means kilometres and kilograms; a measure of performance is a metric."
+   },
+   {
+    "w": "We use many metrics, one metrics is enough.",
+    "r": "One metric is enough.",
+    "why": "Metric is the singular and metrics the plural, so one needs the singular."
+   }
+  ],
+  "u": "A metric is a number or standard used to measure progress or performance, such as conversion rate or page views. It is countable and common in business, software and marketing: track a metric. As an adjective, metric relates to the system of metres and kilograms. Pick metrics that match your goals, not just ones that are easy to count."
+ },
+ "mice": {
+  "mis": [
+   {
+    "w": "The hotel wants more MICEs.",
+    "r": "The hotel wants more MICE groups.",
+    "why": "MICE is an acronym and takes no -s; add a noun like groups."
+   },
+   {
+    "w": "The MICEs bring money to the hotel.",
+    "r": "MICE groups bring money to the hotel.",
+    "why": "MICE is an acronym, so it takes no -s; use it as a noun modifier."
+   }
+  ],
+  "u": "MICE is a tourism and business acronym for meetings, incentives, conferences and exhibitions. It names a sector of group travel that hotels and venues market to companies, usually with high spending in the low season. Write it in capitals and use it as a modifier: MICE tourism, a MICE event. It sounds the same as the plural of mouse."
+ },
+ "nonsense": {
+  "mis": [
+   {
+    "w": "He told me a nonsense.",
+    "r": "He told me nonsense.",
+    "why": "Nonsense is uncountable and does not take a."
+   },
+   {
+    "w": "These are all nonsenses.",
+    "r": "This is all nonsense.",
+    "why": "Nonsense has no plural form."
+   }
+  ],
+  "u": "Nonsense means words or ideas that have no meaning or are clearly untrue, and it can also mean silly behaviour. It is uncountable: that is nonsense, you talk nonsense, not a nonsense. As an exclamation it rejects a claim bluntly. The compound adjective no-nonsense describes a direct, practical person, as in a no-nonsense manager."
+ },
+ "onerous": {
+  "mis": [
+   {
+    "w": "I felt onerous after the long shift.",
+    "r": "I felt exhausted after the long shift.",
+    "why": "Onerous describes tasks or duties that are heavy, not how a person feels."
+   },
+   {
+    "w": "The onerous prize was easy to win.",
+    "r": "The task was onerous.",
+    "why": "Onerous means causing difficulty; it describes tasks or duties, not prizes."
+   }
+  ],
+  "u": "Onerous describes work, duties or conditions that need a lot of effort and cause hardship: an onerous task, onerous rules. It is formal, common in law and business, and often describes demands imposed by someone else. It does not describe how a person feels; for that use exhausted. The opposite idea is light or undemanding."
+ },
+ "paramount": {
+  "mis": [
+   {
+    "w": "Safety is very paramount.",
+    "r": "Safety is paramount.",
+    "why": "Paramount already means more important than anything, so very is unnecessary."
+   },
+   {
+    "w": "This issue is more paramount than that one.",
+    "r": "This issue is paramount.",
+    "why": "Paramount is an absolute adjective and has no comparative form."
+   }
+  ],
+  "u": "Paramount means more important than anything else: safety is paramount, a matter of paramount importance. It is formal and works as an absolute adjective, so avoid very or more before it. It can sit before a noun (paramount concern) or after be. It is stronger than important and close in meaning to supreme or overriding."
+ },
+ "perpetuate": {
+  "mis": [
+   {
+    "w": "The article perpetuates to a stereotype.",
+    "r": "The article perpetuates a stereotype.",
+    "why": "Perpetuate is transitive and takes its object directly."
+   },
+   {
+    "w": "He perpetuated the cure for the disease.",
+    "r": "He perpetuated the myth about the disease.",
+    "why": "Perpetuate means making something, usually negative, continue; a cure is found, not perpetuated."
+   }
+  ],
+  "u": "To perpetuate something is to keep it going or make it last, especially a bad situation, belief or system: perpetuate stereotypes, perpetuate the cycle of poverty. It is a formal transitive verb. The adjective perpetual means never ending and the noun perpetuation names the process. It is rarely used for good things; for those preserve is more natural."
+ },
+ "pervasive": {
+  "mis": [
+   {
+    "w": "Pollution is pervasive at this one street.",
+    "r": "Pollution is pervasive throughout the city.",
+    "why": "Pervasive means spreading through all parts, so it needs a wide area, not one spot."
+   },
+   {
+    "w": "The pervasive of social media is clear.",
+    "r": "The pervasiveness of social media is clear.",
+    "why": "Pervasive is an adjective; the noun is pervasiveness."
+   }
+  ],
+  "u": "Pervasive describes something that spreads through every part of a place, group or area of life, often something unwelcome: a pervasive smell, pervasive corruption. It is formal and fits ideas, atmospheres and influences. The noun is pervasiveness. It is close to widespread but stresses that the thing is present everywhere and hard to avoid."
+ },
+ "plagiarism": {
+  "mis": [
+   {
+    "w": "He wrote a plagiarism in his essay.",
+    "r": "He committed plagiarism in his essay.",
+    "why": "Plagiarism is usually uncountable and the verb is commit, not write."
+   },
+   {
+    "w": "The student plagiarism the article.",
+    "r": "The student plagiarised the article.",
+    "why": "The act is expressed with the verb plagiarise; plagiarism is the noun."
+   }
+  ],
+  "u": "Plagiarism is using another person's words or ideas as if they were your own, without giving credit. It is uncountable: commit plagiarism, a plagiarism check. The verb is plagiarise and the person is a plagiarist. It is a serious offence in schools and publishing. Cite sources and use quotation marks to avoid it."
+ },
+ "porch": {
+  "mis": [
+   {
+    "w": "She sat in the porch and drank tea.",
+    "r": "She sat on the porch and drank tea.",
+    "why": "Use on the porch for an open covered area at the front of a house."
+   },
+   {
+    "w": "The balcony at the front door is called a porch of the second floor.",
+    "r": "The covered area at the front door is called a porch.",
+    "why": "A porch is at the entrance, usually on the ground floor, unlike a balcony."
+   }
+  ],
+  "u": "A porch is a covered area attached to the entrance of a house, often with a roof and sometimes a swing or chairs. In American English you sit on the porch on warm evenings. In British English it is more often a small enclosed entry. It is countable. Do not confuse it with a balcony, which is upstairs."
+ }
+}
