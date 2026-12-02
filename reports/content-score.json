@@ -1,5 +1,5 @@
 {
- "total": 86.1,
+ "total": 86.2,
  "areas": {
   "vocab": {
    "name": "Kho từ",
@@ -68,8 +68,8 @@
   },
   "grammar": {
    "name": "Ngữ pháp",
-   "score": 80.4,
-   "coverage": 80.4,
+   "score": 80.9,
+   "coverage": 80.9,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -117,7 +117,7 @@
     },
     {
      "k": "trắc nghiệm",
-     "have": 1543,
+     "have": 1615,
      "std": 3000,
      "w": 20,
      "future": false
@@ -433,14 +433,14 @@
     },
     {
      "k": "lời giải riêng từng câu (rập khuôn ≤ 2 %)",
-     "have": 94,
+     "have": 94.2,
      "std": 100,
      "w": 15,
      "future": false
     },
     {
      "k": "không trùng câu / đáp án nhiễu trùng",
-     "have": 95.3,
+     "have": 95.2,
      "std": 100,
      "w": 15,
      "future": false
@@ -493,14 +493,14 @@
   },
   "learn": {
    "name": "Dễ học – dễ nhớ",
-   "score": 93.9,
-   "coverage": 93.9,
+   "score": 94,
+   "coverage": 94,
    "pass": 100,
    "errors": 0,
    "parts": [
     {
      "k": "Ngữ pháp",
-     "have": 97.3,
+     "have": 97.4,
      "std": 100,
      "w": 25,
      "future": false
@@ -683,14 +683,14 @@
   },
   "target:ja": {
    "name": "Đích ja",
-   "score": 84.2,
-   "coverage": 84.2,
+   "score": 97.8,
+   "coverage": 97.8,
    "pass": 100,
    "errors": 0,
    "parts": [
     {
      "k": "từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4)",
-     "have": 1610,
+     "have": 2805,
      "std": 3000,
      "w": 30,
      "future": true
@@ -741,14 +741,14 @@
   },
   "target:ko": {
    "name": "Đích ko",
-   "score": 75.1,
-   "coverage": 75.1,
+   "score": 80.2,
+   "coverage": 80.2,
    "pass": 100,
    "errors": 0,
    "parts": [
     {
      "k": "từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4)",
-     "have": 813,
+     "have": 1261,
      "std": 3000,
      "w": 30,
      "future": true
@@ -799,14 +799,14 @@
   },
   "target:pt": {
    "name": "Đích pt",
-   "score": 71.5,
-   "coverage": 71.5,
+   "score": 76.1,
+   "coverage": 76.1,
    "pass": 100,
    "errors": 0,
    "parts": [
     {
      "k": "từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4)",
-     "have": 492,
+     "have": 898,
      "std": 3000,
      "w": 30,
      "future": true
@@ -857,7 +857,7 @@
   },
   "target": {
    "name": "Ngôn ngữ đích",
-   "score": 86.2,
+   "score": 90.8,
    "coverage": 0,
    "pass": 100,
    "errors": 0,

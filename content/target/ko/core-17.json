@@ -1,0 +1,99 @@
+{
+  "v": 1,
+  "tl": "ko",
+  "variant": "ko-KR",
+  "status": "reviewed",
+  "source": {
+    "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 ko_full",
+    "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/ko/ko_full.txt",
+    "license": "CC BY-SA 4.0 (dữ liệu) – chỉ dùng thứ hạng để chọn từ; ghi công trong spec"
+  },
+  "words": [
+    {
+      "word": "천천히",
+      "pos": "adv",
+      "pron": "천천히",
+      "romaja": "cheoncheonhi",
+      "topik": 1,
+      "ipa": "tɕʰʌntɕʰʌnhi",
+      "gl": {
+        "ko": "천천히",
+        "en": "slowly",
+        "es": "lentamente",
+        "pt": "devagar",
+        "fr": "lentement",
+        "de": "langsam",
+        "id": "perlahan",
+        "th": "อย่างช้า",
+        "zh": "慢慢地",
+        "ja": "ゆっくりと",
+        "hi": "धीरे‑धीरे",
+        "ar": "ببطء",
+        "ru": "медленно",
+        "tr": "yavaşça",
+        "vi": "chậm rãi"
+      },
+      "ex": {
+        "ko": "천천히 말해 주세요.",
+        "en": "Please speak slowly."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 709
+    },
+    {
+      "word": "위기",
+      "pos": "n",
+      "pron": "위기",
+      "romaja": "wigi",
+      "topik": 3,
+      "hanja": "危機",
+      "ipa": "ɥiɡi",
+      "gl": {
+        "vi": "khủng hoảng",
+        "en": "crisis",
+        "es": "crisis",
+        "pt": "crise",
+        "fr": "crise",
+        "de": "Krise",
+        "id": "krisis",
+        "th": "วิกฤต",
+        "zh": "危机",
+        "ja": "危機",
+        "ko": "위기",
+        "hi": "संकट",
+        "ar": "أزمة",
+        "ru": "кризис",
+        "tr": "kriz"
+      },
+      "ex": {
+        "ko": "위기가 찾아왔어요.",
+        "en": "A crisis has arrived."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+        "scores": [
+          5,
+          5
+        ],
+        "spot": true
+      },
+      "rank": 20296
+    }
+  ]
+}
