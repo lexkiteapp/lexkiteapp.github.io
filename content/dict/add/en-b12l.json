@@ -1,0 +1,752 @@
+{
+ "disability": {
+  "mis": [
+   {
+    "w": "He is a disability man.",
+    "r": "He is a man with a disability.",
+    "why": "Disability is a noun, so it cannot describe a person directly; use with a disability or disabled."
+   },
+   {
+    "w": "She has a disability of walking.",
+    "r": "She has a walking disability.",
+    "why": "Name the kind of disability before the noun, or say a disability that affects her walking, not disability of."
+   }
+  ],
+  "u": "Disability is the neutral, official word for a long-term condition that limits daily activities, and it is countable: a disability, several disabilities. Many writers prefer person-first wording such as people with disabilities, though some communities favour disabled people. Handicap now sounds outdated or offensive, and impairment is the medical term for the body part or function affected."
+ },
+ "dishonesty": {
+  "mis": [
+   {
+    "w": "There were many dishonesties in his story.",
+    "r": "There was a lot of dishonesty in his story.",
+    "why": "Dishonesty is uncountable, so it has no plural and takes a lot of or much."
+   },
+   {
+    "w": "She was fired for dishonest in her reports.",
+    "r": "She was fired for dishonesty in her reports.",
+    "why": "After the preposition for you need the noun dishonesty, not the adjective dishonest."
+   }
+  ],
+  "u": "Dishonesty names the habit or act of not telling the truth, and it covers lying, cheating and hiding facts. It is uncountable, so describe single cases with an act of dishonesty. It is milder than fraud, which is a crime, and broader than lying, which is only about words. Schools often use academic dishonesty for cheating and plagiarism."
+ },
+ "disparage": {
+  "mis": [
+   {
+    "w": "He disparaged about my cooking.",
+    "r": "He disparaged my cooking.",
+    "why": "Disparage is a transitive verb and takes its object directly, with no about."
+   },
+   {
+    "w": "The critics disparate the film.",
+    "r": "The critics disparaged the film.",
+    "why": "Disparate is an adjective meaning very different; the verb is disparage, past form disparaged."
+   }
+  ],
+  "u": "Disparage is a formal verb for speaking about someone or something as if it had little value, usually in public. The object is a person, work or effort: critics disparaged the film. It is stronger than criticize because it implies scorn, not just disagreement. Belittle is the everyday synonym, and the noun disparagement and the adjective disparaging are common in news writing."
+ },
+ "dispersal": {
+  "mis": [
+   {
+    "w": "The police ordered the dispersal the crowd.",
+    "r": "The police ordered the dispersal of the crowd.",
+    "why": "Dispersal is a noun and needs of before the thing being scattered."
+   },
+   {
+    "w": "The dispersal of seeds is occurs by wind.",
+    "r": "The dispersal of seeds occurs by wind.",
+    "why": "Occurs is already the main verb, so is must be removed."
+   }
+  ],
+  "u": "Dispersal is the process of things spreading out from one place, and you meet it mostly in biology, geography and policing. Seed dispersal and the dispersal of a crowd are fixed pairings. It is usually uncountable. Dispersion is the closest synonym but is common in physics and statistics, while dissemination is used for spreading information, not physical objects."
+ },
+ "displacement": {
+  "mis": [
+   {
+    "w": "The war caused many displacements people.",
+    "r": "The war caused the displacement of many people.",
+    "why": "Use displacement of plus the people affected; the noun does not take the people directly."
+   },
+   {
+    "w": "Thousands were displacement by the flood.",
+    "r": "Thousands were displaced by the flood.",
+    "why": "The passive needs the verb displaced; displacement is a noun."
+   }
+  ],
+  "u": "Displacement is the noun for forcing people or things out of their usual place. In news it nearly always concerns refugees and disasters, as in forced displacement. It also has technical uses, such as the volume of water a ship pushes aside, and in psychology it describes redirecting emotions. The verb is displace, and relocation sounds planned and voluntary, unlike displacement."
+ },
+ "disrespect": {
+  "mis": [
+   {
+    "w": "He showed disrespect at me.",
+    "r": "He showed disrespect to me.",
+    "why": "The usual preposition after disrespect is to or for, not at."
+   },
+   {
+    "w": "Don't disrespect of your teacher.",
+    "r": "Don't disrespect your teacher.",
+    "why": "When disrespect is a verb it takes a direct object, with no of."
+   }
+  ],
+  "u": "As a noun, disrespect is the lack of polite regard for someone, and it is uncountable: show disrespect, treat someone with disrespect. The phrase no disrespect introduces a criticism politely. In casual American speech it is also used as a verb, to disrespect someone, and diss is the slang form. Contempt is much stronger and suggests real scorn."
+ },
+ "dissolve": {
+  "mis": [
+   {
+    "w": "The sugar dissolved the tea.",
+    "r": "The sugar dissolved in the tea.",
+    "why": "Dissolve here is intransitive for the solid, and the liquid follows in."
+   },
+   {
+    "w": "Ice dissolves when it gets warm.",
+    "r": "Ice melts when it gets warm.",
+    "why": "Dissolve is for mixing into a liquid; ice turning to water is melt."
+   }
+  ],
+  "u": "Dissolve describes a solid mixing into a liquid until it disappears, as salt does in water. You can use it both ways: the salt dissolves, or you dissolve the salt. Do not confuse it with melt, which is a change caused by heat. The word also has formal senses: a company, a marriage or parliament can be dissolved, meaning officially ended."
+ },
+ "disturbance": {
+  "mis": [
+   {
+    "w": "There was a disturbance of noise outside.",
+    "r": "There was a disturbance outside.",
+    "why": "Disturbance does not need of noise; either say a noisy disturbance or just disturbance."
+   },
+   {
+    "w": "Sorry for the disturb.",
+    "r": "Sorry for the disturbance.",
+    "why": "Disturb is a verb; after the, you need the noun disturbance."
+   }
+  ],
+  "u": "Disturbance means anything that breaks the calm or normal order, from a noisy argument to a medical problem such as a sleep disturbance. It can be countable (a disturbance in the street) or uncountable (to avoid disturbance). Police reports use it for minor public disorder. Disruption stresses stopping an activity, while commotion stresses noisy excitement."
+ },
+ "donkey": {
+  "mis": [
+   {
+    "w": "Donkey are strong animals.",
+    "r": "Donkeys are strong animals.",
+    "why": "A plural subject needs the plural noun donkeys, which then agrees with are."
+   },
+   {
+    "w": "Three donkies stood in the field.",
+    "r": "Three donkeys stood in the field.",
+    "why": "Nouns ending in a vowel plus y just add s, so the plural is donkeys."
+   }
+  ],
+  "u": "A donkey is the small, long-eared working animal related to the horse, famous for carrying loads and for being stubborn. The plural is donkeys. Calling a person a donkey is mildly insulting and means foolish. Ass is the older, more technical word but now often avoided because it doubles as a rude term, and burro is mainly used in the American Southwest."
+ },
+ "downstream": {
+  "mis": [
+   {
+    "w": "The boat went to downstream.",
+    "r": "The boat went downstream.",
+    "why": "Downstream is an adverb of direction, so it takes no to."
+   },
+   {
+    "w": "The village is downstream the bridge.",
+    "r": "The village is downstream of the bridge.",
+    "why": "As a position word it needs of (or from) before the landmark."
+   }
+  ],
+  "u": "Downstream tells you to look in the direction a river flows, and it works as an adverb (swim downstream), an adjective (downstream towns) or a prepositional phrase with of. Its opposite is upstream. It is also common in business and science for later stages of a process, so downstream effects means consequences that appear further along."
+ },
+ "dropper": {
+  "mis": [
+   {
+    "w": "Use a dropper for drop the liquid.",
+    "r": "Use a dropper to drop the liquid.",
+    "why": "Purpose uses to plus the base verb, not for plus a verb."
+   },
+   {
+    "w": "Add two droppers of oil.",
+    "r": "Add two drops of oil.",
+    "why": "The liquid itself is counted in drops; the dropper is the tool."
+   }
+  ],
+  "u": "A dropper is a small tube with a rubber bulb that releases liquid one drop at a time, used for eye medicine, essential oils and science experiments. The compound eye dropper is common. In laboratories the same tool is more often called a pipette. Count the liquid in drops and the tool as a dropper."
+ },
+ "drugstore": {
+  "mis": [
+   {
+    "w": "I bought medicine in a drugstore's.",
+    "r": "I bought medicine at a drugstore.",
+    "why": "Drugstore is an ordinary noun, so do not add a possessive s as you would with chemist's."
+   },
+   {
+    "w": "In the UK I went to the drugstore.",
+    "r": "In the UK I went to the chemist's.",
+    "why": "Drugstore is American English; British speakers say chemist's or pharmacy."
+   }
+  ],
+  "u": "Drugstore is the American word for a shop that sells medicine plus cosmetics, snacks and household items, which is wider than a pharmacy that only dispenses prescriptions. In Britain the shop is a chemist's or pharmacy. You also see it in compounds like drugstore makeup, meaning affordable brands. Pick the form that suits your audience."
+ },
+ "ecological": {
+  "mis": [
+   {
+    "w": "It is an ecological food.",
+    "r": "It is an organic food.",
+    "why": "Ecological describes relationships in nature, not food grown without chemicals."
+   },
+   {
+    "w": "The ecologic balance was destroyed.",
+    "r": "The ecological balance was destroyed.",
+    "why": "The standard adjective is ecological; ecologic is rare."
+   }
+  ],
+  "u": "Ecological relates to how living things interact with their surroundings, as in ecological balance or an ecological disaster. It is more scientific than environmental, which can also cover pollution and policy in general. It does not mean eco-friendly or organic, which are marketing terms. The adverb is ecologically, and the related noun ecology names the science itself."
+ },
+ "ecologist": {
+  "mis": [
+   {
+    "w": "He is an ecologist of fish.",
+    "r": "He is a fish ecologist.",
+    "why": "Put the field before ecologist as a modifier instead of using of."
+   },
+   {
+    "w": "He is an ecology who studies rivers.",
+    "r": "He is an ecologist who studies rivers.",
+    "why": "Ecology is the science; the person who practises it is an ecologist."
+   }
+  ],
+  "u": "An ecologist is a scientist who studies how plants, animals and their surroundings affect each other. The role is research, so it is not the same as an environmentalist, who campaigns for protection, or a conservationist, who manages nature reserves. People often add a field: a marine ecologist, a wetland ecologist. Pronounce it with stress on the second syllable."
+ },
+ "ecology": {
+  "mis": [
+   {
+    "w": "The ecology is polluted.",
+    "r": "The environment is polluted.",
+    "why": "Ecology is the study or system of relationships, not a word for surroundings in general."
+   },
+   {
+    "w": "He studies ecologies of the lake.",
+    "r": "He studies the ecology of the lake.",
+    "why": "Use the singular with the for one system; ecologies is for comparing several."
+   }
+  ],
+  "u": "Ecology is both the scientific study of how organisms relate to each other and their surroundings and the pattern of those relationships in a place, such as the ecology of a coral reef. Many learners wrongly use it to mean environment or pollution. It is mostly uncountable, though ecologies appears in academic writing when comparing several systems."
+ },
+ "effortless": {
+  "mis": [
+   {
+    "w": "She won the race effortless.",
+    "r": "She won the race effortlessly.",
+    "why": "Effortless is an adjective; modifying the verb requires the adverb effortlessly."
+   },
+   {
+    "w": "She danced with effortless.",
+    "r": "She danced with effortless grace.",
+    "why": "Effortless is an adjective, so it needs a noun such as grace after it."
+   }
+  ],
+  "u": "Effortless describes something that looks or feels easy, with no visible strain, such as effortless grace or an effortless win. It often praises skill: the performer made it look effortless. It differs from easy because it suggests natural talent rather than a simple task. The adverb is effortlessly, and you rarely use it for jobs that truly take no work."
+ },
+ "elasticity": {
+  "mis": [
+   {
+    "w": "The elasticity of this shirt are good.",
+    "r": "The elasticity of this shirt is good.",
+    "why": "The subject is elasticity, singular, so the verb is is."
+   },
+   {
+    "w": "The elastic of the economy is high.",
+    "r": "The elasticity of the economy is high.",
+    "why": "Elastic is the adjective; the noun needed after the is elasticity."
+   }
+  ],
+  "u": "Elasticity is the ability of a material to stretch and then return to its original shape, and it appears in physics, beauty and economics. In economics, price elasticity measures how demand changes when price changes. Skin elasticity falls with age. Flexibility only means bending easily and does not include springing back."
+ },
+ "electrochemical": {
+  "mis": [
+   {
+    "w": "It is an electro chemical reaction.",
+    "r": "It is an electrochemical reaction.",
+    "why": "The word is written as one word with no space."
+   },
+   {
+    "w": "Electrochemical is the study of electricity and chemicals.",
+    "r": "Electrochemistry is the study of electricity and chemicals.",
+    "why": "Electrochemical is an adjective; the field is electrochemistry."
+   }
+  ],
+  "u": "Electrochemical is a technical adjective for processes where chemical change and electric current are linked, as in a battery or in electroplating. It almost always comes before a noun: an electrochemical cell, reaction or sensor. The related noun for the subject is electrochemistry. You will not need it in everyday speech, but it is standard in chemistry and engineering texts."
+ },
+ "electrolytic": {
+  "mis": [
+   {
+    "w": "The electrolytic of water makes hydrogen.",
+    "r": "The electrolysis of water makes hydrogen.",
+    "why": "Electrolytic is an adjective; the process name is the noun electrolysis."
+   },
+   {
+    "w": "An electrolyte cell is used here.",
+    "r": "An electrolytic cell is used here.",
+    "why": "Electrolyte is a noun for the liquid; the describing adjective is electrolytic."
+   }
+  ],
+  "u": "Electrolytic is an adjective linked to electrolysis, the use of electric current to drive a chemical change, and it is used in electrolytic cells, refining of metals and electrolytic capacitors in electronics. Do not mix it up with electrolyte, the conducting liquid or the minerals in sports drinks. It is a specialist word and mostly appears in science writing."
+ },
+ "electromechanical": {
+  "mis": [
+   {
+    "w": "It is an electro mechanical device.",
+    "r": "It is an electromechanical device.",
+    "why": "The prefix is joined to the word, so write it as one word."
+   },
+   {
+    "w": "Electromechanical is a person who repairs machines.",
+    "r": "An electromechanical technician repairs machines.",
+    "why": "It is an adjective, so it needs a noun such as technician for the person."
+   }
+  ],
+  "u": "Electromechanical describes equipment that combines electrical and mechanical parts, such as a relay, an elevator motor or a washing machine timer. It is an adjective that sits before a noun, as in electromechanical systems. In modern engineering the broader term mechatronics adds software and control. The word is technical and seldom used in daily conversation."
+ },
+ "electron": {
+  "mis": [
+   {
+    "w": "The electron has positive charge.",
+    "r": "The electron has a negative charge.",
+    "why": "An electron carries negative charge; the article a is also needed before charge here."
+   },
+   {
+    "w": "The electrons orbit around of the nucleus.",
+    "r": "The electrons orbit the nucleus.",
+    "why": "Orbit is transitive, so use no around or of."
+   }
+  ],
+  "u": "An electron is a tiny particle with a negative charge that moves around the nucleus of an atom, and its flow makes electric current. It is countable: one electron, many electrons. Do not confuse it with proton, which is positive, or with neutron, which has no charge. The adjective is electronic, and electron beam appears in microscopes and old televisions."
+ },
+ "elementary": {
+  "mis": [
+   {
+    "w": "She goes to the elementary university.",
+    "r": "She goes to elementary school.",
+    "why": "Elementary school is a fixed phrase without an article, and it is not a university."
+   },
+   {
+    "w": "He is elementary in English.",
+    "r": "He is at an elementary level in English.",
+    "why": "Level is described with at an elementary level, not with elementary alone as a person trait."
+   }
+  ],
+  "u": "Elementary means basic or at the first stage, so it describes school levels (elementary school in American English), subject knowledge and simple ideas. It is neutral when about learning but can sound critical when it labels a mistake, as in an elementary error. Basic is the everyday synonym, whereas elementary suggests the foundation that comes before intermediate."
+ },
+ "elimination": {
+  "mis": [
+   {
+    "w": "The elimination from the disease took years.",
+    "r": "The elimination of the disease took years.",
+    "why": "The thing removed follows of, not from."
+   },
+   {
+    "w": "We found the answer by process of eliminating.",
+    "r": "We found the answer by a process of elimination.",
+    "why": "The fixed phrase uses the noun elimination, not eliminating."
+   }
+  ],
+  "u": "Elimination is the act of removing something completely, such as waste, errors or a team from a contest. The noun is uncountable in general use: the elimination of poverty. A process of elimination means finding an answer by ruling out wrong ones. In sport, an elimination round decides who leaves. Eradication is stronger and is used for diseases."
+ },
+ "embolism": {
+  "mis": [
+   {
+    "w": "He had an embolism in his heart muscle.",
+    "r": "He had an embolism in a blood vessel.",
+    "why": "An embolism is a blockage of a vessel; it is not a damaged muscle."
+   },
+   {
+    "w": "The doctor said I have a embolism.",
+    "r": "The doctor said I have an embolism.",
+    "why": "Embolism starts with a vowel sound, so the article must be an."
+   }
+  ],
+  "u": "An embolism is a medical emergency in which a blood vessel is blocked by a clot, an air bubble or another particle that travelled through the blood. It is countable (an embolism) and usually named by the place: a pulmonary embolism affects the lungs. It differs from a thrombosis, which is a clot forming where it stays. The word is formal and medical."
+ },
+ "emit": {
+  "mis": [
+   {
+    "w": "The factory emits to the air smoke.",
+    "r": "The factory emits smoke into the air.",
+    "why": "Emit is transitive: the substance comes first and the place takes into."
+   },
+   {
+    "w": "The machine emitted a loud noise sounding.",
+    "r": "The machine emitted a loud noise.",
+    "why": "Noise is already the object; sounding is extra."
+   }
+  ],
+  "u": "Emit is a formal verb meaning to send out something such as light, heat, gas, radiation or sound from a source. The source is the subject: factories emit pollutants, the sun emits light. It often appears in climate news. Use release or give off in plainer speech. The noun is emission, which is usually plural when talking about gases: carbon emissions."
+ },
+ "emperor": {
+  "mis": [
+   {
+    "w": "The emperor's queen was very kind.",
+    "r": "The empress was very kind.",
+    "why": "The female ruler of an empire is an empress, not an emperor's queen."
+   },
+   {
+    "w": "He is the emperor from Japan.",
+    "r": "He is the Emperor of Japan.",
+    "why": "The title takes of before the country, and it is capitalised."
+   }
+  ],
+  "u": "An emperor is the male ruler of an empire, usually with more territory and prestige than a king. A female ruler is an empress, and the wife of an emperor is also an empress. The title is capitalised with a name or country: Emperor Hirohito, the Emperor of Japan. The emperor penguin, the largest penguin species, takes the word in a looser sense."
+ },
+ "empiricism": {
+  "mis": [
+   {
+    "w": "Empiricism says we learn only by thinking.",
+    "r": "Empiricism says we learn mainly by experience.",
+    "why": "Empiricism stresses experience and senses, while thinking alone is rationalism."
+   },
+   {
+    "w": "He is an empiricism.",
+    "r": "He is an empiricist.",
+    "why": "The person who holds the view is an empiricist; empiricism is the belief."
+   }
+  ],
+  "u": "Empiricism is the philosophical view that knowledge comes mainly from sensory experience and observation rather than pure reason. It is uncountable and usually contrasted with rationalism. Locke, Berkeley and Hume belong to British empiricism. A person holding the view is an empiricist, and the adjective empirical means based on evidence from observation or experiment, widely used in science."
+ },
+ "encephalitis": {
+  "mis": [
+   {
+    "w": "He has the encephalitis of the brain.",
+    "r": "He has encephalitis.",
+    "why": "The word already means brain inflammation, so of the brain is redundant."
+   },
+   {
+    "w": "Encephalitis and meningitis are the same disease.",
+    "r": "Encephalitis affects the brain, while meningitis affects its membranes.",
+    "why": "The two are different illnesses: encephalitis is inflammation of the brain, meningitis of the membranes around it."
+   }
+  ],
+  "u": "Encephalitis is inflammation of the brain, most often caused by a virus, and it can bring fever, confusion and seizures. It is an uncountable medical term, so say she has encephalitis. Types are named by cause or place, such as Japanese encephalitis. It should not be confused with meningitis, which affects the membranes covering the brain."
+ },
+ "encode": {
+  "mis": [
+   {
+    "w": "The message was encoded to a secret code.",
+    "r": "The message was encoded in a secret code.",
+    "why": "Encode takes in for the form used, or into when stressing the change."
+   },
+   {
+    "w": "Decode the file before sending it, so it is secret.",
+    "r": "Encode the file before sending it, so it is secret.",
+    "why": "To hide information you encode or encrypt it; decode reverses the process."
+   }
+  ],
+  "u": "Encode means to turn information into a code or a different format, whether for secrecy, storage or transmission, as in encoding video or a genetic sequence. Its opposite is decode. In computing it is not always secret: text can be encoded in UTF-8. Encrypt is narrower and always about protecting content. In biology, a gene encodes a protein."
+ },
+ "endeavor": {
+  "mis": [
+   {
+    "w": "We endeavor improving our service.",
+    "r": "We endeavor to improve our service.",
+    "why": "Endeavor as a verb is followed by to plus the base verb."
+   },
+   {
+    "w": "She endeavored for the prize.",
+    "r": "She endeavored to win the prize.",
+    "why": "The verb does not take for; the goal is an infinitive."
+   }
+  ],
+  "u": "As a verb, endeavor is a formal word meaning to try hard to do something, and it is followed by an infinitive: we endeavor to reply within a day. It appears in official letters, mission statements and legal text. British spelling is endeavour. Try is the normal everyday choice; endeavor adds effort and seriousness. The noun endeavor means a serious attempt or an activity."
+ },
+ "enormously": {
+  "mis": [
+   {
+    "w": "The company grew enormous last year.",
+    "r": "The company grew enormously last year.",
+    "why": "Modifying the verb grew requires the adverb enormously, not the adjective enormous."
+   },
+   {
+    "w": "He enormously likes the idea.",
+    "r": "He likes the idea enormously.",
+    "why": "Enormously goes after the verb and object, not before the verb in this sense."
+   }
+  ],
+  "u": "Enormously is an adverb of degree meaning very much or to a great extent, and it modifies adjectives (enormously popular), comparatives and some verbs (it varies enormously). It sounds a little more emphatic and formal than very. Hugely and immensely are close alternatives. Keep the pronunciation clear: the stress is on the second syllable."
+ },
+ "enrichment": {
+  "mis": [
+   {
+    "w": "The course gave me many enrichments.",
+    "r": "The course gave me a lot of enrichment.",
+    "why": "Enrichment in this sense is uncountable, so use a lot of rather than many."
+   },
+   {
+    "w": "They are doing a uranium enrich.",
+    "r": "They are doing uranium enrichment.",
+    "why": "Enrich is a verb; the noun for the process is enrichment."
+   }
+  ],
+  "u": "Enrichment means making something richer, whether in quality, content or value. In education, enrichment activities add extra learning beyond the syllabus. In science, uranium enrichment raises the share of a useful isotope. It is mostly uncountable and carries a positive tone, unlike enhancement, which stresses simply making something better."
+ },
+ "entomologist": {
+  "mis": [
+   {
+    "w": "He is an entomologist because he studies birds.",
+    "r": "He is an ornithologist because he studies birds.",
+    "why": "An entomologist studies insects; the scientist who studies birds is an ornithologist."
+   },
+   {
+    "w": "She is an etymologist of bees.",
+    "r": "She is an entomologist who studies bees.",
+    "why": "Etymologist studies word origins; a bee scientist is an entomologist."
+   }
+  ],
+  "u": "An entomologist is a scientist who studies insects, from their behaviour to their role in farming or disease. A forensic entomologist uses insects on remains to help estimate time of death. Spell it carefully, since etymologist, a person who studies word origins, sounds close. The field is entomology. Most entomologists work in universities, pest control or public health."
+ },
+ "epoch": {
+  "mis": [
+   {
+    "w": "It was an epoch of ten minutes.",
+    "r": "It was a period of ten minutes.",
+    "why": "Epoch means a long, notable stretch of history, not a short time."
+   },
+   {
+    "w": "Several epoches of history passed.",
+    "r": "Several epochs of history passed.",
+    "why": "The plural of epoch is epochs, formed by adding only s."
+   }
+  ],
+  "u": "An epoch is a long period of history marked by important events or changes, such as the epoch of exploration. In geology it is a precise unit of time shorter than a period: we live in the Holocene epoch. It is larger than a moment and more formal than an era in ordinary speech. The adjective epoch-making describes something that opens a new time."
+ },
+ "equality": {
+  "mis": [
+   {
+    "w": "We want the equality between men and women.",
+    "r": "We want equality between men and women.",
+    "why": "Equality as a general idea takes no article before it."
+   },
+   {
+    "w": "They are equality in rights.",
+    "r": "They are equal in rights.",
+    "why": "Equal is the adjective; equality is the noun."
+   }
+  ],
+  "u": "Equality is the state in which people have the same rights, status or opportunities, and it is uncountable: gender equality, equality before the law. It is not always the same as fairness, since equal treatment may not suit different needs. The adjective is equal, the verb is equalize, and the opposite is inequality. In maths, the equals sign shows equality between values."
+ },
+ "equilibrium": {
+  "mis": [
+   {
+    "w": "The system has reached an equilibria.",
+    "r": "The system has reached an equilibrium.",
+    "why": "Equilibria is the plural; after an you need the singular equilibrium."
+   },
+   {
+    "w": "The two forces are on equilibrium.",
+    "r": "The two forces are in equilibrium.",
+    "why": "The set phrase uses in equilibrium."
+   }
+  ],
+  "u": "Equilibrium is a state in which opposing forces or influences cancel out so nothing changes, as in chemical equilibrium or a market at equilibrium. It also describes emotional or physical balance. The usual plural is equilibria. Say in equilibrium or reach equilibrium. It is more technical than balance, which also covers daily life such as work-life balance."
+ },
+ "eternal": {
+  "mis": [
+   {
+    "w": "Their love is eternally.",
+    "r": "Their love is eternal.",
+    "why": "After be you need an adjective, eternal, not the adverb eternally."
+   },
+   {
+    "w": "It was an eternal of waiting.",
+    "r": "It felt like an eternity of waiting.",
+    "why": "Eternal is an adjective; the noun for the long time is eternity."
+   }
+  ],
+  "u": "Eternal describes something that has no beginning or end, and it appears in religion, poetry and love language: eternal life, eternal love. Informally it can exaggerate, as in an eternal wait. Everlasting stresses lasting without end, while eternal stresses lying outside time. The noun is eternity, and the adverb is eternally. Rome is nicknamed the Eternal City."
+ },
+ "ethnicity": {
+  "mis": [
+   {
+    "w": "What is your ethnic?",
+    "r": "What is your ethnicity?",
+    "why": "Ethnic is an adjective; the noun for the group identity is ethnicity."
+   },
+   {
+    "w": "My ethnicity is Vietnam.",
+    "r": "My ethnicity is Vietnamese.",
+    "why": "The ethnicity is described with the adjective Vietnamese, not the country name."
+   }
+  ],
+  "u": "Ethnicity refers to a person's cultural or ancestral group, including language, traditions and shared history, and it is separate from nationality, which is about citizenship, and from race, an older and disputed idea based on physical traits. Forms often ask for ethnicity. It is uncountable, though you can speak of different ethnicities, and the adjective is ethnic."
+ },
+ "evolutionary": {
+  "mis": [
+   {
+    "w": "It was an evolution change.",
+    "r": "It was an evolutionary change.",
+    "why": "Before a noun you need the adjective evolutionary, not the noun evolution."
+   },
+   {
+    "w": "The evolutionary of humans is slow.",
+    "r": "The evolution of humans is slow.",
+    "why": "Evolutionary is an adjective; the thing that happens is evolution."
+   }
+  ],
+  "u": "Evolutionary relates to evolution, the gradual change of species over generations, as in evolutionary biology or an evolutionary advantage. It also describes any slow, step-by-step change, in contrast with revolutionary. A business can have an evolutionary approach to design. It is rarely used for sudden change. The adverb is evolutionarily."
+ },
+ "execute": {
+  "mis": [
+   {
+    "w": "We executioned the plan.",
+    "r": "We executed the plan.",
+    "why": "Executioned is not a word; the verb is execute and its past form is executed."
+   },
+   {
+    "w": "The program executes to run.",
+    "r": "The program executes the command.",
+    "why": "Execute is transitive and takes the thing directly, with no to run."
+   }
+  ],
+  "u": "Execute has two quite different meanings. It can mean to carry out a plan, order or command: the computer executes the code. It can also mean to put someone to death as a legal punishment. Context makes the sense clear, but headlines can be ambiguous. The noun is execution. A person who carries out a will is an executor, and the adjective is executive."
+ },
+ "execution": {
+  "mis": [
+   {
+    "w": "The execution to the plan was perfect.",
+    "r": "The execution of the plan was perfect.",
+    "why": "Use of after execution to name what is carried out."
+   },
+   {
+    "w": "The prisoner's executions was yesterday.",
+    "r": "The prisoner's execution was yesterday.",
+    "why": "One event takes the singular, and was agrees with it."
+   }
+  ],
+  "u": "Execution has two main meanings. In business and technology it means carrying out a plan, task or command, so good execution matters more than the idea. In law it means putting a convicted person to death. The two meanings have the same spelling, so rely on context. Stay of execution is a legal delay, and in computing it is the running of code."
+ },
+ "exponential": {
+  "mis": [
+   {
+    "w": "The growth is exponential increase.",
+    "r": "The growth is exponential.",
+    "why": "Exponential already carries the idea of growth, so another increase is redundant."
+   },
+   {
+    "w": "Prices rose exponential last year.",
+    "r": "Prices rose exponentially last year.",
+    "why": "Modifying the verb rose requires the adverb exponentially."
+   }
+  ],
+  "u": "Exponential, in mathematics, describes growth where each step multiplies the last, so a quantity doubles at a steady rate, as in exponential growth or decay. In everyday talk people use it loosely to mean very fast. Strictly, exponential growth starts slowly and then explodes, unlike steady linear increase. Use the adverb exponentially to modify verbs."
+ },
+ "extortion": {
+  "mis": [
+   {
+    "w": "He was arrested for extorsion.",
+    "r": "He was arrested for extortion.",
+    "why": "The correct spelling has a t before ion."
+   },
+   {
+    "w": "Police arrested him for the extort of money.",
+    "r": "Police arrested him for the extortion of money.",
+    "why": "Extort is a verb; the noun after the is extortion."
+   }
+  ],
+  "u": "Extortion is the crime of getting money or something valuable by threats, force or abuse of power, as when a gang demands protection money. The verb is extort, and the person is an extortionist. It overlaps with blackmail, but blackmail usually threatens to reveal secrets. Extortion is uncountable. The adjective extortionate describes a price that is far too high."
+ },
+ "extracellular": {
+  "mis": [
+   {
+    "w": "The enzyme works in extracellular.",
+    "r": "The enzyme works in the extracellular space.",
+    "why": "Extracellular is an adjective and needs a noun such as space or fluid."
+   },
+   {
+    "w": "Extracellular means inside a cell.",
+    "r": "Extracellular means outside a cell.",
+    "why": "The prefix extra- means outside, the opposite of intra-."
+   }
+  ],
+  "u": "Extracellular is a biological adjective meaning located or happening outside a cell, as in extracellular fluid or the extracellular matrix that supports tissue. Its opposite is intracellular. It is almost always followed by a noun. Take care with the prefix: extra- means outside, intra- means inside. It is written as a single word without a hyphen."
+ },
+ "eyewitness": {
+  "mis": [
+   {
+    "w": "He was a eyewitness of the accident.",
+    "r": "He was an eyewitness to the accident.",
+    "why": "An is needed before a vowel sound, and the preposition is to."
+   },
+   {
+    "w": "The eyewitnesses was calm.",
+    "r": "The eyewitnesses were calm.",
+    "why": "Plural eyewitnesses needs the plural verb were."
+   }
+  ],
+  "u": "An eyewitness is a person who saw an event with their own eyes and can describe it, especially a crime or accident. You usually say an eyewitness to something, and eyewitness account for the story they tell. Witness alone is broader, since someone can witness a signature or a marriage. Eyewitness testimony in court can be unreliable because memory fades."
+ },
+ "facet": {
+  "mis": [
+   {
+    "w": "This is the one facet only.",
+    "r": "This is only one facet of the story.",
+    "why": "Facet is countable and is normally followed by of plus the whole."
+   },
+   {
+    "w": "A diamond has many facet.",
+    "r": "A diamond has many facets.",
+    "why": "After many you need the plural facets."
+   }
+  ],
+  "u": "A facet is one side or aspect of something complex, such as a person's character, a problem or a business. It comes from the flat polished faces of a cut gem, which is its literal meaning. It is countable, so you can speak of every facet or a hidden facet. Aspect is the plainer word, while facet suggests that the whole has many surfaces."
+ },
+ "fanatical": {
+  "mis": [
+   {
+    "w": "He is fanatical of football.",
+    "r": "He is fanatical about football.",
+    "why": "Fanatical takes about, not of."
+   },
+   {
+    "w": "She is a fanatical for fitness.",
+    "r": "She is fanatical about fitness.",
+    "why": "Fanatical is an adjective, so remove the article; the noun is fanatic."
+   }
+  ],
+  "u": "Fanatical describes beliefs or enthusiasm that are extreme and uncompromising, such as fanatical support for a team or a cause. The tone is usually negative, though in light talk about hobbies it can be affectionate. The noun is fanatic and the shortened fan is a friendlier word. Compare it with keen or enthusiastic, which are far milder."
+ },
+ "fealty": {
+  "mis": [
+   {
+    "w": "He swore fealty of the king.",
+    "r": "He swore fealty to the king.",
+    "why": "Fealty is owed to a person, so use to."
+   },
+   {
+    "w": "She showed fealty to her friends.",
+    "r": "She showed loyalty to her friends.",
+    "why": "Fealty is feudal and formal; friends call for loyalty."
+   }
+  ],
+  "u": "Fealty is a historical word for the loyalty a vassal swore to his lord in medieval times, often in a formal oath. Today it appears in history, fantasy and ironic writing: politicians may be said to swear fealty to a leader. It is uncountable and typically follows swear or pledge. In ordinary speech use loyalty or allegiance."
+ },
+ "feather": {
+  "mis": [
+   {
+    "w": "A feathers fell from the bird.",
+    "r": "A feather fell from the bird.",
+    "why": "After a you need the singular feather; feathers is plural."
+   },
+   {
+    "w": "The pillow is filled with feather.",
+    "r": "The pillow is filled with feathers.",
+    "why": "This material is normally plural in this kind of phrase."
+   }
+  ],
+  "u": "A feather is one of the light, soft structures covering a bird's body, and it is countable: a feather, many feathers. It appears in idioms such as a feather in your cap, meaning a proud success, and to ruffle someone's feathers, meaning to annoy them. Birds of a feather means people with similar interests. The adjective is feathery."
+ },
+ "ferromagnetic": {
+  "mis": [
+   {
+    "w": "Wood is ferromagnetic because it is natural.",
+    "r": "Iron is ferromagnetic.",
+    "why": "Ferromagnetic materials are metals such as iron, nickel and cobalt, not wood."
+   },
+   {
+    "w": "The ferromagnetism material attracts a magnet.",
+    "r": "The ferromagnetic material attracts a magnet.",
+    "why": "Before a noun use the adjective ferromagnetic; ferromagnetism is the noun."
+   }
+  ],
+  "u": "Ferromagnetic describes materials such as iron, nickel and cobalt that are strongly attracted to magnets and can become magnets themselves. It comes from Latin ferrum, meaning iron. The property is called ferromagnetism and disappears above a temperature called the Curie point. It is a specialised physics term, stronger than the general word magnetic."
+ }
+}
