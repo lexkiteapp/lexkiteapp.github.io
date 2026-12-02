@@ -1,0 +1,185 @@
+{
+  "v": 1,
+  "tl": "ko",
+  "variant": "ko-KR",
+  "status": "reviewed",
+  "source": {
+    "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 ko_full",
+    "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/ko/ko_full.txt",
+    "license": "CC BY-SA 4.0 (dữ liệu) – chỉ dùng thứ hạng để chọn từ; ghi công trong spec"
+  },
+  "words": [
+    {
+      "word": "토끼",
+      "pos": "n",
+      "pron": "토끼",
+      "romaja": "tokki",
+      "topik": 1,
+      "ipa": "tʰok͈i",
+      "gl": {
+        "vi": "thỏ",
+        "en": "rabbit",
+        "es": "conejo",
+        "pt": "coelho",
+        "fr": "lapin",
+        "de": "Kaninchen",
+        "id": "kelinci",
+        "th": "กระต่าย",
+        "zh": "兔子",
+        "ja": "ウサギ",
+        "ko": "토끼",
+        "hi": "खरगोश",
+        "ar": "أرنب",
+        "ru": "кролик",
+        "tr": "tavşan"
+      },
+      "ex": {
+        "ko": "토끼가 귀여워요.",
+        "en": "The rabbit is cute."
+      },
+      "rank": 5558,
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "fixed": "@cf/openai/gpt-oss-120b"
+      }
+    },
+    {
+      "word": "각각",
+      "pos": "adv",
+      "pron": "각깍",
+      "romaja": "gakgak",
+      "topik": 1,
+      "ipa": "kak̚k͈ak̚",
+      "gl": {
+        "vi": "mỗi",
+        "en": "each",
+        "es": "cada",
+        "pt": "cada",
+        "fr": "chacun",
+        "de": "jeder",
+        "id": "setiap",
+        "th": "แต่ละ",
+        "zh": "每个",
+        "ja": "それぞれ",
+        "ko": "각각",
+        "hi": "प्रत्येक",
+        "ar": "كل",
+        "ru": "каждый",
+        "tr": "her"
+      },
+      "ex": {
+        "ko": "그들은 각각 다른 의견을 가졌어요.",
+        "en": "They each had a different opinion."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "fixed": "@cf/openai/gpt-oss-120b"
+      },
+      "rank": 6673
+    },
+    {
+      "word": "마누라",
+      "pos": "n",
+      "pron": "마누라",
+      "romaja": "manura",
+      "topik": 3,
+      "ipa": "manuɾa",
+      "gl": {
+        "vi": "vợ (thân mật)",
+        "en": "wife",
+        "es": "esposa",
+        "pt": "esposa",
+        "fr": "épouse",
+        "de": "Ehefrau",
+        "id": "istri",
+        "th": "ภรรยา",
+        "zh": "妻子",
+        "ja": "妻",
+        "ko": "마누라",
+        "hi": "पत्नी",
+        "ar": "زوجة",
+        "ru": "жена",
+        "tr": "eş"
+      },
+      "ex": {
+        "ko": "마누라가 요리를 잘해요.",
+        "en": "My wife cooks well."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 8260
+    },
+    {
+      "word": "착륙",
+      "pos": "n",
+      "pron": "창뉵",
+      "romaja": "changnyuk",
+      "topik": 4,
+      "hanja": "着陸",
+      "ipa": "tɕʰaŋnjuk̚",
+      "gl": {
+        "vi": "hạ cánh",
+        "en": "landing",
+        "es": "aterrizaje",
+        "pt": "pouso",
+        "fr": "atterrissage",
+        "de": "Landung",
+        "id": "pendaratan",
+        "th": "การลงจอด",
+        "zh": "着陆",
+        "ja": "着陸",
+        "ko": "착륙",
+        "hi": "उतरना",
+        "ar": "هبوط",
+        "ru": "посадка",
+        "tr": "iniş"
+      },
+      "ex": {
+        "ko": "비행기가 안전하게 착륙했어요.",
+        "en": "The plane landed safely."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "fixed": "openai/gpt-oss-120b"
+      },
+      "rank": 8407
+    }
+  ]
+}
