@@ -1,0 +1,253 @@
+{
+ "v": 1,
+ "tl": "pt",
+ "variant": "pt-BR",
+ "status": "reviewed",
+ "source": {
+  "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 pt_br_50k",
+  "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/pt_br/pt_br_50k.txt",
+  "license": "CC BY-SA 4.0 (dữ liệu) – chỉ dùng thứ hạng để chọn từ; ghi công trong spec"
+ },
+ "words": [
+  {
+   "word": "forçar",
+   "pos": "v",
+   "ipa": "foɾˈsaʁ",
+   "gl": {
+    "vi": "ép buộc",
+    "en": "to force",
+    "es": "forzar",
+    "pt": "forçar",
+    "fr": "forcer",
+    "de": "zwingen",
+    "id": "memaksa",
+    "th": "บังคับ",
+    "zh": "强迫",
+    "ja": "強制する",
+    "ko": "강제하다",
+    "hi": "जबरदस्ती करना",
+    "ar": "إجبار",
+    "ru": "принуждать",
+    "tr": "zorlamak"
+   },
+   "ex": {
+    "pt": "Ele vai forçar a porta.",
+    "en": "He will force the door."
+   },
+   "rank": 4847,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "desenvolvimento",
+   "pos": "n",
+   "gender": "m",
+   "ipa": "dezevoʎiˈmentu",
+   "gl": {
+    "vi": "phát triển",
+    "en": "development",
+    "es": "desarrollo",
+    "pt": "desenvolvimento",
+    "fr": "développement",
+    "de": "Entwicklung",
+    "id": "pengembangan",
+    "th": "การพัฒนา",
+    "zh": "发展",
+    "ja": "開発",
+    "ko": "발전",
+    "hi": "विकास",
+    "ar": "تطوير",
+    "ru": "развитие",
+    "tr": "gelişme"
+   },
+   "ex": {
+    "pt": "O desenvolvimento da cidade é rápido.",
+    "en": "The city's development is fast."
+   },
+   "rank": 4977,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "spot": true
+   }
+  },
+  {
+   "word": "outono",
+   "pos": "n",
+   "gender": "m",
+   "ipa": "owˈtonu",
+   "gl": {
+    "vi": "mùa thu",
+    "en": "autumn",
+    "es": "otoño",
+    "pt": "outono",
+    "fr": "automne",
+    "de": "Herbst",
+    "id": "musim gugur",
+    "th": "ฤดูใบไม้ร่วง",
+    "zh": "秋天",
+    "ja": "秋",
+    "ko": "가을",
+    "hi": "शरद ऋतु",
+    "ar": "الخريف",
+    "ru": "осень",
+    "tr": "sonbahar"
+   },
+   "ex": {
+    "pt": "O outono começa em março no Brasil.",
+    "en": "Autumn starts in March in Brazil."
+   },
+   "rank": 5000,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "ministério",
+   "pos": "n",
+   "gender": "m",
+   "ipa": "minisˈteɾiu",
+   "gl": {
+    "vi": "bộ",
+    "en": "ministry",
+    "es": "ministerio",
+    "pt": "ministério",
+    "fr": "ministère",
+    "de": "Ministerium",
+    "id": "kementerian",
+    "th": "กระทรวง",
+    "zh": "部",
+    "ja": "省",
+    "ko": "부처",
+    "hi": "मंत्रालय",
+    "ar": "وزارة",
+    "ru": "министерство",
+    "tr": "bakanlık"
+   },
+   "ex": {
+    "pt": "O ministério da saúde anunciou novas medidas.",
+    "en": "The health ministry announced new measures."
+   },
+   "rank": 5053,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "mansão",
+   "pos": "n",
+   "gender": "f",
+   "ipa": "mɐ̃ˈsɐ̃w",
+   "gl": {
+    "vi": "biệt thự",
+    "en": "mansion",
+    "es": "mansión",
+    "pt": "mansão",
+    "fr": "manoir",
+    "de": "Villa",
+    "id": "rumah mewah",
+    "th": "คฤหาสน์",
+    "zh": "豪宅",
+    "ja": "大邸宅",
+    "ko": "대저택",
+    "hi": "महल",
+    "ar": "قصر",
+    "ru": "особняк",
+    "tr": "köşk"
+   },
+   "ex": {
+    "pt": "A mansão fica na colina.",
+    "en": "The mansion is on the hill."
+   },
+   "rank": 5095,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "blusa",
+   "pos": "n",
+   "gender": "f",
+   "ipa": "ˈbluza",
+   "gl": {
+    "vi": "áo blouse",
+    "en": "blouse",
+    "es": "blusa",
+    "pt": "blusa",
+    "fr": "blouse",
+    "de": "Bluse",
+    "id": "blus",
+    "th": "เสื้อบลาวส์",
+    "zh": "女衬衫",
+    "ja": "ブラウス",
+    "ko": "블라우스",
+    "hi": "ब्लाउज़",
+    "ar": "بلوزة",
+    "ru": "блузка",
+    "tr": "bluz"
+   },
+   "ex": {
+    "pt": "Ela comprou uma blusa nova.",
+    "en": "She bought a new blouse."
+   },
+   "rank": 5120,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  }
+ ]
+}
