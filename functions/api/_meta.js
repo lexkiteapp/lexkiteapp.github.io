@@ -63,7 +63,7 @@ export async function tokenHealth(mc, pageId, now = Date.now()) {
 }
 
 /** Chi tiết lỗi Graph/rupload để chẩn đoán (≤ 60 ký tự, không chứa token): debug_info.type/message của rupload hoặc error.error_subcode/message. */
-export const metaDetail = r => { const d = (r && r.data) || {}, e = d.error || {}, di = d.debug_info || {}; return String([di.type, di.message, e.error_subcode, e.type, e.message].filter(Boolean).join(' ').replace(/(access_token|EAA\w+)[^\s]*/g, '[x]')).replace(/\s+/g, ' ').slice(0, 60); };
+export const metaDetail = r => { const d = (r && r.data) || {}, e = d.error || {}, di = d.debug_info || {}; return String([di.type, di.message, e.error_subcode, e.type, e.message].filter(Boolean).join(' ').replace(/(access_token|EAA\w+)[^\s]*/g, '[x]')).replace(/\s+/g, ' ').slice(0, 160); };
 
 /** Reel Facebook Page qua Reels API (3 lượt): start → rupload (Meta tự tải file_url) → finish (PUBLISHED, hoặc SCHEDULED nếu at ≥ now + 15 phút).
  * Trả { video_id, scheduled, permalink } hoặc ném lỗi { meta: true, kind, code, step }. onStart(video_id) lưu id NGAY sau bước 1 (chống trùng khi lượt chết giữa chừng). */
