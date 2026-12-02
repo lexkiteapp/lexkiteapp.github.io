@@ -140,7 +140,7 @@ const { signV4, sha256hex, r2Config } = await import('../lib/media-store.mjs');
 t('R2: ký SigV4 đúng vector mẫu AWS, không có secret → không dùng R2', () => {
   const h = signV4({ method: 'GET', host: 'examplebucket.s3.amazonaws.com', path: '/test.txt', headers: { Range: 'bytes=0-9' }, payloadHash: sha256hex(''), keyId: 'AKIAIOSFODNN7EXAMPLE', secret: 'wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY', region: 'us-east-1', date: new Date('2013-05-24T00:00:00Z') });
   assert.match(h.authorization, /Signature=f0e8bdb87c964420e857bd35b5d6ed310bd44f0170aba48dd91039c6036bdb41$/);
-  assert.equal(r2Config({}), null); assert.equal(r2Config({ R2_ACCESS_KEY_ID: 'a', R2_SECRET_ACCESS_KEY: 'b' }, { stateFile: 'no-such-state.json' }).bucket, 'lexkite-blog-media');
+  assert.equal(r2Config({}), null); assert.equal(r2Config({ R2_ACCESS_KEY_ID: 'a', R2_SECRET_ACCESS_KEY: 'b' }, { stateFile: '/nonexistent/free-tier-state.json' }).bucket, 'lexkite-blog-media');
 });
 
 // ——— blog-check: luật ảnh riêng trên kho tạm (bật enforce) ———

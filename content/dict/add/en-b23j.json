@@ -1,0 +1,752 @@
+{
+ "find": {
+  "mis": [
+   {
+    "w": "I finded my keys under the sofa.",
+    "r": "I found my keys under the sofa.",
+    "why": "Find is irregular; its past form is found, not finded."
+   },
+   {
+    "w": "I found out the station on the map.",
+    "r": "I found the station on the map.",
+    "why": "Find out means to learn a fact; to locate a place you simply find it."
+   }
+  ],
+  "u": "Find usually means you come across something after searching, or by luck. It is followed directly by an object, never by to. With find out you learn a fact, while find alone names a thing or person. You can also use find it + adjective + to-verb to give an opinion, as in I find it hard to sleep. The past is found."
+ },
+ "fine": {
+  "mis": [
+   {
+    "w": "The weather is finely today.",
+    "r": "The weather is fine today.",
+    "why": "Finely means in small pieces or delicately; for pleasant weather use the adjective fine."
+   },
+   {
+    "w": "How are you? I'm fine, thank.",
+    "r": "How are you? I'm fine, thanks.",
+    "why": "The polite reply needs thanks with an -s, not thank."
+   }
+  ],
+  "u": "As an adjective, fine often means only acceptable or all right, so a tone of voice can turn I'm fine into a hidden complaint. It also describes high quality, as in a fine meal, which sounds formal. Fine is not the same as nice, which feels warmer. Do not confuse it with the noun fine, a payment for breaking a rule."
+ },
+ "finish": {
+  "mis": [
+   {
+    "w": "I finished to read the book.",
+    "r": "I finished reading the book.",
+    "why": "Finish is followed by a gerund (-ing form), not by to + verb."
+   },
+   {
+    "w": "The film finishes at nine o'clock last night.",
+    "r": "The film finished at nine o'clock last night.",
+    "why": "With a past time expression you need the past tense, not the present simple."
+   }
+  ],
+  "u": "Finish works both with an object (finish homework) and without one (the film finishes at nine). After it, use an -ing form: finish eating, never finish to eat. It stresses reaching the end, while stop only means ceasing. Be careful with finish off, which suggests completing the last part, and finish with someone, which can mean ending a relationship."
+ },
+ "fish": {
+  "mis": [
+   {
+    "w": "I saw three fishes in the pond.",
+    "r": "I saw three fish in the pond.",
+    "why": "The plural of fish is usually fish, not fishes."
+   },
+   {
+    "w": "I eat many fish every week.",
+    "r": "I eat a lot of fish every week.",
+    "why": "As food, fish is uncountable, so use a lot of or much, not many."
+   }
+  ],
+  "u": "Fish is the animal or its meat. For the animal, the plural is usually fish (two fish); fishes appears mainly in scientific writing about different species. As food, it is uncountable, so say some fish, not a fish. It is also a verb, as in fish for trout. Do not use meat for fish in English menus."
+ },
+ "flight": {
+  "mis": [
+   {
+    "w": "I will go to Paris by flight.",
+    "r": "I will go to Paris by plane.",
+    "why": "By takes a means of transport such as plane; a flight is a journey, not a vehicle."
+   },
+   {
+    "w": "The flight is departed at ten.",
+    "r": "The flight departs at ten.",
+    "why": "Depart is an active verb here; the passive is departed is wrong."
+   }
+  ],
+  "u": "A flight is one journey by plane, or the plane service on a route, such as flight BA117. Use take, catch or book with it, and a flight is delayed or cancelled rather than broken. Do not mix it with trip, which can use any transport. Flight can also mean a set of stairs, though that is much rarer."
+ },
+ "fly": {
+  "mis": [
+   {
+    "w": "Yesterday we flied to Rome.",
+    "r": "Yesterday we flew to Rome.",
+    "why": "Fly is irregular: the past is flew, not flied."
+   },
+   {
+    "w": "We will fly by a plane to Bangkok.",
+    "r": "We will fly to Bangkok.",
+    "why": "Fly already means travel by air, so by a plane is redundant and wrong."
+   }
+  ],
+  "u": "Fly covers birds, insects, planes and also people who travel by air: we fly to Bangkok. It is irregular (fly, flew, flown). The same word is a noun for the insect, so spelling alone will not tell you which. Time flies is a fixed saying meaning time passes quickly. Pilots fly a plane, whereas passengers just fly."
+ },
+ "food": {
+  "mis": [
+   {
+    "w": "I like Vietnamese foods very much.",
+    "r": "I like Vietnamese food very much.",
+    "why": "Food is normally uncountable, so it has no plural -s here."
+   },
+   {
+    "w": "There are many food on the table.",
+    "r": "There is a lot of food on the table.",
+    "why": "Use a lot of or much with uncountable food, not many with are."
+   }
+  ],
+  "u": "Food is what you eat, and in general use it is uncountable: good food, not a food. Use a plural foods only for types, as in frozen foods and organic foods. Meal names a single occasion of eating, while dish names a prepared item. Say food for people and feed for animals when you want a verb."
+ },
+ "foot": {
+  "mis": [
+   {
+    "w": "My foots hurt after the walk.",
+    "r": "My feet hurt after the walk.",
+    "why": "Foot has an irregular plural: feet, not foots."
+   },
+   {
+    "w": "I go to school by foot.",
+    "r": "I go to school on foot.",
+    "why": "The fixed phrase is on foot, not by foot."
+   }
+  ],
+  "u": "Foot is the body part below the ankle, and its plural is feet. It also names a unit of length of about 30 centimetres, where one foot is correct but five feet is the plural, as in a five-foot wall. On foot means walking. The foot of something, such as a hill or bed, is its lowest part."
+ },
+ "frank": {
+  "mis": [
+   {
+    "w": "He gave me a frankly answer.",
+    "r": "He gave me a frank answer.",
+    "why": "Frankly is an adverb; before a noun you need the adjective frank."
+   },
+   {
+    "w": "To be frankly, I disagree.",
+    "r": "To be frank, I disagree.",
+    "why": "The fixed phrase uses the adjective frank, not the adverb frankly."
+   }
+  ],
+  "u": "Frank describes someone who says what they really think, even when it is unwelcome. It sounds more positive than blunt, which suggests a lack of tact. It often introduces an honest remark: to be frank, I am not impressed. It is not a name here but an adjective, and the adverb is frankly. Frank can also describe a plain admission."
+ },
+ "free": {
+  "mis": [
+   {
+    "w": "This book is free of pay.",
+    "r": "This book is free of charge.",
+    "why": "The fixed phrase is free of charge, not free of pay."
+   },
+   {
+    "w": "I am not free in Sunday.",
+    "r": "I am not free on Sunday.",
+    "why": "Use on with days of the week."
+   }
+  ],
+  "u": "Free has two main meanings: costing nothing, and not busy or not controlled. Say free of charge when you need to be formal, or free from for something unpleasant: free from pain. After free, of and from often differ in feel. It is not the same as cheap, which still costs money. As an adverb it also means without payment."
+ },
+ "friend": {
+  "mis": [
+   {
+    "w": "She is friend with me.",
+    "r": "She is friends with me.",
+    "why": "The phrase needs the plural friends for the relationship between two people."
+   },
+   {
+    "w": "I have many friend in Hanoi.",
+    "r": "I have many friends in Hanoi.",
+    "why": "After many, a countable noun must be plural."
+   }
+  ],
+  "u": "A friend is someone you like and trust. English often uses the plural for the relationship: we are friends, make friends with. Pal and mate are casual, and companion is more formal. A friend of mine, not a friend of me, is the normal way to link ownership. Do not translate every acquaintance as a friend."
+ },
+ "friendly": {
+  "mis": [
+   {
+    "w": "He spoke very friendly to me.",
+    "r": "He spoke very kindly to me.",
+    "why": "Friendly ends in -ly but is an adjective, so it cannot modify a verb; use an adverb like kindly."
+   },
+   {
+    "w": "She is friendly for everyone.",
+    "r": "She is friendly to everyone.",
+    "why": "After friendly use to or with, not for."
+   }
+  ],
+  "u": "Friendly describes people, places or behaviour that is kind and welcoming. It ends in -ly but is an adjective, so say in a friendly way, not friendlily. Friendly to people, friendly with someone close. Used in compounds, it means easy or harmless: eco-friendly. A friendly match is a game that does not count in a competition."
+ },
+ "front": {
+  "mis": [
+   {
+    "w": "The car is in the front of the house.",
+    "r": "The car is in front of the house.",
+    "why": "In the front of means inside the forward part; for outside and before something, use in front of."
+   },
+   {
+    "w": "I sat in front the teacher.",
+    "r": "I sat in front of the teacher.",
+    "why": "Always complete the preposition with of."
+   }
+  ],
+  "u": "Front is the forward part of something, the opposite of back. Be careful with in front of (outside, before something) versus in the front of (inside the forward part): he sat in the front of the car. It can also be an adjective, as in a front tooth, or a battle line, as in the front. Say at the front."
+ },
+ "full": {
+  "mis": [
+   {
+    "w": "The glass is full with water.",
+    "r": "The glass is full of water.",
+    "why": "Full takes of, not with, before what fills it."
+   },
+   {
+    "w": "I am fulled after lunch.",
+    "r": "I am full after lunch.",
+    "why": "Full is already an adjective and takes no -ed ending."
+   }
+  ],
+  "u": "Full means no more space or capacity: a full bus, a full stomach. After it, use of for contents: full of ideas. When you say I'm full, you politely refuse more food. A full day is a busy one, and full-time describes work for standard hours. It differs from complete, which implies nothing is missing."
+ },
+ "fun": {
+  "mis": [
+   {
+    "w": "The party was very fun.",
+    "r": "The party was great fun.",
+    "why": "Fun is mainly a noun, so careful English says great fun or a lot of fun rather than very fun."
+   },
+   {
+    "w": "We played funny at the park.",
+    "r": "We had fun at the park.",
+    "why": "Funny means causing laughter; for enjoyment use fun."
+   }
+  ],
+  "u": "Fun is uncountable: have fun, a lot of fun, not a fun or funs. It describes enjoyment, not laughter, so do not swap it with funny. Informally it works as an adjective, like a fun game. For fun means without any serious reason. Make fun of someone is unkind, since it means to laugh at them."
+ },
+ "funny": {
+  "mis": [
+   {
+    "w": "We had a funny time at the park.",
+    "r": "We had a fun time at the park.",
+    "why": "Funny means causing laughter; for enjoyment use fun."
+   },
+   {
+    "w": "It was a funny weather today.",
+    "r": "The weather felt strange today.",
+    "why": "Funny can mean odd, and weather is uncountable, so no a."
+   }
+  ],
+  "u": "Funny usually means it makes you laugh. It can also mean odd or suspicious: the milk smells funny. Add the context to avoid confusion. It differs from fun, which means enjoyable, and from humorous, which sounds more formal. Funny stories do not have to be pleasant, only amusing. Do not use it for someone you find a bit crazy."
+ },
+ "game": {
+  "mis": [
+   {
+    "w": "We played a game football.",
+    "r": "We played football.",
+    "why": "Name the sport directly after play; do not add game before it."
+   },
+   {
+    "w": "I did a game of chess.",
+    "r": "I played a game of chess.",
+    "why": "Games are played, not done."
+   }
+  ],
+  "u": "A game is an activity with rules for fun or competition: a card game, a video game. In sports, a game is one contest, while a match is common in tennis and football in British English. Play a game, win or lose a game, not do a game. Games in the plural can also mean a big sports event, such as the Olympic Games."
+ },
+ "genealogist": {
+  "mis": [
+   {
+    "w": "She is a genealogy who traces families.",
+    "r": "She is a genealogist who traces families.",
+    "why": "Genealogy is the study; genealogist is the person."
+   },
+   {
+    "w": "A genealogist study family history.",
+    "r": "A genealogist studies family history.",
+    "why": "A singular subject needs a verb ending in -s."
+   }
+  ],
+  "u": "A genealogist researches family history, tracing how people are related through records such as birth certificates and censuses. The word is formal and mostly used in professional or academic contexts. Genealogy is the subject, and a genealogist is the practitioner. Do not mix it with historian, who studies wider events, or geneticist, who studies genes."
+ },
+ "get": {
+  "mis": [
+   {
+    "w": "I getted a letter yesterday.",
+    "r": "I got a letter yesterday.",
+    "why": "Get is irregular; the past is got, not getted."
+   },
+   {
+    "w": "She gets to home at six.",
+    "r": "She gets home at six.",
+    "why": "Home is an adverb here, so no preposition is needed after get."
+   }
+  ],
+  "u": "Get is extremely common and its meaning shifts with what follows: get a letter (receive), get home (arrive), get tired (become), get a coffee (fetch). In writing, a more precise verb often sounds better. American English often uses gotten as the past participle, while British English uses got."
+ },
+ "give": {
+  "mis": [
+   {
+    "w": "She gived me a gift.",
+    "r": "She gave me a gift.",
+    "why": "Give is irregular: gave in the past, not gived."
+   },
+   {
+    "w": "Give to me the book.",
+    "r": "Give me the book.",
+    "why": "With an indirect object right after give, drop to; use to only when the object follows: give the book to me."
+   }
+  ],
+  "u": "Give transfers something to someone: give a gift, give advice. It has two patterns: give someone something, or give something to someone. Many fixed phrases use give: give a speech, give up, give way. It differs from lend, which expects a return, and donate, which is formal."
+ },
+ "good": {
+  "mis": [
+   {
+    "w": "She plays piano very good.",
+    "r": "She plays piano very well.",
+    "why": "Good is an adjective; the adverb for how you do something is well."
+   },
+   {
+    "w": "I am good in English.",
+    "r": "I am good at English.",
+    "why": "Use at after good for a skill."
+   }
+  ],
+  "u": "Good is a general positive word for quality, skill, kindness or health. Use good at for skill, good for for benefit, and good to for kind treatment. It is an adjective; the adverb is well. For good means permanently. In a stronger context choose great or excellent, since good alone can sound only adequate."
+ },
+ "grandson": {
+  "mis": [
+   {
+    "w": "She is my grandson.",
+    "r": "She is my granddaughter.",
+    "why": "Grandson is male; for a girl use granddaughter."
+   },
+   {
+    "w": "My grandson's are at school.",
+    "r": "My grandsons are at school.",
+    "why": "A plural noun needs no apostrophe; 's marks possession."
+   }
+  ],
+  "u": "A grandson is your child's son. Use grandchild when you do not need to say the gender, and granddaughter for a girl. It is one word, with no hyphen or space, unlike great-grandson. In English you rarely distinguish a grandson on the mother's or father's side; Vietnamese does, but English does not."
+ },
+ "granny": {
+  "mis": [
+   {
+    "w": "I visit granny every week.",
+    "r": "I visit my granny every week.",
+    "why": "Granny used as a relationship word needs a possessive such as my, unless it works as her name."
+   },
+   {
+    "w": "Hello, granny is here.",
+    "r": "Hello, Granny, I am here.",
+    "why": "When speaking to her, capitalise Granny and use a comma."
+   }
+  ],
+  "u": "Granny is an informal, affectionate word for a grandmother, mainly British. As a name you write it with a capital letter: Hello, Granny. It is not suitable for a formal letter, where grandmother is better. Gran is shorter, and nana varies by region. A granny flat is a small home attached to a house."
+ },
+ "gray": {
+  "mis": [
+   {
+    "w": "My hairs are gray.",
+    "r": "My hair is gray.",
+    "why": "Hair is uncountable, so it takes a singular verb."
+   },
+   {
+    "w": "She has a gray eyes.",
+    "r": "She has gray eyes.",
+    "why": "Eyes is plural, so no article a."
+   }
+  ],
+  "u": "Gray is the colour between black and white, the usual American spelling; British English prefers grey. Both are correct, but stay consistent. It also suggests dull weather, older age (gray hair) or uncertainty (a gray area). The two spellings differ in Google dictionaries by region only."
+ },
+ "great": {
+  "mis": [
+   {
+    "w": "It was a great fun.",
+    "r": "It was great fun.",
+    "why": "Fun is uncountable, so it takes no article a after great."
+   },
+   {
+    "w": "It was grate.",
+    "r": "It was great.",
+    "why": "Grate is a different word, to rub on a grater; spell the adjective great."
+   }
+  ],
+  "u": "Great expresses strong approval: a great idea, great news. In speech it is also an enthusiastic reply. It can also mean large: a great number, or famous: Alexander the Great. Do not confuse the spelling with grate. For a stronger tone, wonderful or fantastic may suit better. A great deal means a lot."
+ },
+ "green": {
+  "mis": [
+   {
+    "w": "The green is my favorite color.",
+    "r": "Green is my favorite color.",
+    "why": "Names of colours used as a general idea take no article."
+   },
+   {
+    "w": "The leaves are greens.",
+    "r": "The leaves are green.",
+    "why": "Adjectives do not take a plural -s in English."
+   }
+  ],
+  "u": "Green is the colour of grass and leaves. It also means eco-friendly (green energy), inexperienced (a green worker), or jealous (green with envy). Use it before a noun: green tea, a green light. A traffic light shows a green light, not a green sign. In politics, the Greens are a party."
+ },
+ "group": {
+  "mis": [
+   {
+    "w": "A group of student are here.",
+    "r": "A group of students is here.",
+    "why": "Students takes the plural -s, and the verb agrees with group, so it is singular."
+   },
+   {
+    "w": "We work in the group of four.",
+    "r": "We work in groups of four.",
+    "why": "Use the plural groups with of four, no article."
+   }
+  ],
+  "u": "A group is several people or things together: a group of friends. It is a collective noun, so it can take a singular or plural verb in British English, while American English prefers singular. In class, group work means tasks done together. Age group and blood group are common set phrases."
+ },
+ "guess": {
+  "mis": [
+   {
+    "w": "I guess to be tall.",
+    "r": "I guess she is tall.",
+    "why": "Guess is followed by a clause, not to-verb."
+   },
+   {
+    "w": "Guess me how old I am.",
+    "r": "Guess how old I am.",
+    "why": "Guess does not take me as an indirect object here."
+   }
+  ],
+  "u": "Guess means to answer without knowing for sure. As a noun, it is a guess, and take a guess is common. In American English, I guess often replaces I think, and I guess so is a mild yes. Do not use it for strong certainty. Guess what introduces surprising news."
+ },
+ "happen": {
+  "mis": [
+   {
+    "w": "The accident was happened yesterday.",
+    "r": "The accident happened yesterday.",
+    "why": "Happen is intransitive and has no passive form."
+   },
+   {
+    "w": "What is happen?",
+    "r": "What is happening?",
+    "why": "Use the -ing form after is to make the continuous tense."
+   }
+  ],
+  "u": "Happen describes events that occur, often unplanned. It is intransitive: things happen, you do not happen something. Use happen to for people affected: what happened to him? It differs from take place, which suggests an arranged event, like a wedding. Happen to + verb means by chance."
+ },
+ "happy": {
+  "mis": [
+   {
+    "w": "I am happy for the exam result.",
+    "r": "I am happy with the exam result.",
+    "why": "With is used for being satisfied; for means pleased on someone's behalf."
+   },
+   {
+    "w": "She is happiness today.",
+    "r": "She is happy today.",
+    "why": "Happiness is a noun; the adjective after be is happy."
+   }
+  ],
+  "u": "Happy describes pleasure, satisfaction or willingness. Use happy with when satisfied with something, happy for when glad for someone, and happy to when willing: I'm happy to help. It is milder than delighted. Happy ending and Happy Birthday are common fixed phrases."
+ },
+ "hat": {
+  "mis": [
+   {
+    "w": "I put a hat every day.",
+    "r": "I wear a hat every day.",
+    "why": "Put on is the action of dressing; for a habit use wear."
+   },
+   {
+    "w": "I bought two hat.",
+    "r": "I bought two hats.",
+    "why": "After two a countable noun must be plural."
+   }
+  ],
+  "u": "A hat covers the head, with a brim or shape of its own, unlike a cap, which has a peak. Wear a hat describes a state, while put on a hat is the action. To take your hat off to someone means to show respect. A hard hat is a helmet for workers."
+ },
+ "hate": {
+  "mis": [
+   {
+    "w": "I hate to waking up early.",
+    "r": "I hate waking up early.",
+    "why": "After hate use -ing or to + infinitive, not both."
+   },
+   {
+    "w": "I am hate him.",
+    "r": "I hate him.",
+    "why": "Hate is a verb, so it does not need am."
+   }
+  ],
+  "u": "Hate is a strong feeling of dislike. In daily speech people use it lightly: I hate Mondays. Both hate doing and hate to do are correct. It is stronger than dislike. Hatred is the noun. Avoid it if you wish to sound polite; prefer I would rather not."
+ },
+ "have": {
+  "mis": [
+   {
+    "w": "She has a car yesterday.",
+    "r": "She had a car yesterday.",
+    "why": "Use had for the past."
+   },
+   {
+    "w": "I am having a car.",
+    "r": "I have a car.",
+    "why": "Have as possession is a state verb and is not used in the continuous."
+   }
+  ],
+  "u": "Have can mean own (have a car), experience (have a cold), or do (have a shower). It also works as an auxiliary: I have eaten. Meaning possession it avoids the continuous form, but the activity meanings allow it: I am having lunch. Have to expresses obligation."
+ },
+ "head": {
+  "mis": [
+   {
+    "w": "I have a pain on my head.",
+    "r": "I have a pain in my head.",
+    "why": "Use in for pain inside the body part."
+   },
+   {
+    "w": "She heads to the school by bus.",
+    "r": "She is heading to school by bus.",
+    "why": "Heading continuous describes a present action; school takes no article."
+   }
+  ],
+  "u": "Head is the top of the body, and also a leader (head of department) or the front of something (the head of the table). As a verb it means to go toward: head home. It differs from skull, the bone itself. Head teacher is British for school principal."
+ },
+ "health": {
+  "mis": [
+   {
+    "w": "Smoking is bad to health.",
+    "r": "Smoking is bad for your health.",
+    "why": "Use for after bad."
+   },
+   {
+    "w": "My healths are good.",
+    "r": "My health is good.",
+    "why": "Health is uncountable, so it has no plural."
+   }
+  ],
+  "u": "Health means the condition of body or mind. It is uncountable: good health, not a health. Say to your health only in toasts. The adjective is healthy, not health. Health care covers medical services. Mental health is also common in modern usage."
+ },
+ "healthy": {
+  "mis": [
+   {
+    "w": "This food is health.",
+    "r": "This food is healthy.",
+    "why": "The adjective is healthy."
+   },
+   {
+    "w": "She is healthful.",
+    "r": "She is healthy.",
+    "why": "Healthful describes things that give health, such as food; a person is healthy."
+   }
+  ],
+  "u": "Healthy describes people who are well and things that support health: a healthy diet. It can also mean sound, as in a healthy economy. It is different from healthful, a formal word for things that promote health. The opposite is unhealthy."
+ },
+ "help": {
+  "mis": [
+   {
+    "w": "She helped me to carrying the box.",
+    "r": "She helped me carry the box.",
+    "why": "Help takes a bare or to infinitive, not -ing."
+   },
+   {
+    "w": "Can you help to me?",
+    "r": "Can you help me?",
+    "why": "Help takes a direct object and no to."
+   }
+  ],
+  "u": "Help means to make something easier for someone. Pattern: help someone (to) do, help with something. I cannot help laughing means I cannot stop. As a noun it is uncountable: some help. Help is more general than assist, which sounds more formal."
+ },
+ "high": {
+  "mis": [
+   {
+    "w": "The mountain is very high 3,000 meters.",
+    "r": "The mountain is 3,000 meters high.",
+    "why": "Put the measurement before high."
+   },
+   {
+    "w": "My brother is very high.",
+    "r": "My brother is very tall.",
+    "why": "Use tall for people; high describes things or levels."
+   }
+  ],
+  "u": "High describes things measured from base to top or above the ground: a high wall. For people and trees, use tall. High also describes level or value: a high price, high speed. In slang, he is high can mean drugs. The adverb is high too: fly high."
+ },
+ "history": {
+  "mis": [
+   {
+    "w": "I like study history of Vietnam.",
+    "r": "I like studying the history of Vietnam.",
+    "why": "Use -ing and the article the with history of."
+   },
+   {
+    "w": "I like the history.",
+    "r": "I like history.",
+    "why": "The school subject is uncountable and usually takes no article."
+   }
+  ],
+  "u": "History is the study of the past or the past itself. It is uncountable in the general sense: she studies history. A history of can describe a record, as in medical history. Story is a tale; the two words are related but differ in meaning."
+ },
+ "house": {
+  "mis": [
+   {
+    "w": "I go to home.",
+    "r": "I go home.",
+    "why": "Home is an adverb here."
+   },
+   {
+    "w": "I am at house now.",
+    "r": "I am at home now.",
+    "why": "In this sense the fixed phrase is at home, not at house."
+   }
+  ],
+  "u": "A house is a building where people live. It differs from home, which also means the feelings of belonging. Say at my house, but go home, with no to. The verb house /haʊz/ means to provide space. A full house also means every seat is taken."
+ },
+ "how": {
+  "mis": [
+   {
+    "w": "How you are?",
+    "r": "How are you?",
+    "why": "Questions with how invert the auxiliary and subject."
+   },
+   {
+    "w": "I know how do it.",
+    "r": "I know how to do it.",
+    "why": "After how use to-infinitive or a normal clause."
+   }
+  ],
+  "u": "How asks about method, degree or condition: how do you cook rice? how tall is she? In questions it needs inversion. In reported speech it keeps normal order: I know how it works. How about suggests an idea, and how come is informal for why."
+ },
+ "husband": {
+  "mis": [
+   {
+    "w": "My husband and me went home.",
+    "r": "My husband and I went home.",
+    "why": "Use the subject form I when it is part of the subject."
+   },
+   {
+    "w": "My husband are tall.",
+    "r": "My husband is tall.",
+    "why": "Singular noun needs is."
+   }
+  ],
+  "u": "A husband is the man someone is married to. The plural is husbands. Spouse is a neutral, formal word. The form hubby is informal. Do not write husbund. The opposite word is wife. Husband can also be a verb meaning to use carefully, as in husband your resources."
+ },
+ "ice": {
+  "mis": [
+   {
+    "w": "I want an ice.",
+    "r": "I want some ice.",
+    "why": "Ice is uncountable as frozen water."
+   },
+   {
+    "w": "The ice is melted.",
+    "r": "The ice has melted.",
+    "why": "Melt is intransitive and does not use the passive."
+   }
+  ],
+  "u": "Ice is frozen water. It is uncountable: some ice, a piece of ice. Ice cream is a sweet frozen food. Break the ice means to start a conversation, and thin ice means a risky situation. An ice cube is a small block for drinks."
+ },
+ "improve": {
+  "mis": [
+   {
+    "w": "I want to improve my English better.",
+    "r": "I want to improve my English.",
+    "why": "Improve already means make better, so better is redundant."
+   },
+   {
+    "w": "The service improved to last year.",
+    "r": "The service has improved since last year.",
+    "why": "Use since, with the present perfect, for a change from a past time."
+   }
+  ],
+  "u": "Improve means to become or make better. It works with or without an object: your skills improve, I want to improve my skills. Improve on means to do better than a previous result. The noun is improvement. Do not add better after it."
+ },
+ "include": {
+  "mis": [
+   {
+    "w": "The price includes of breakfast.",
+    "r": "The price includes breakfast.",
+    "why": "Include is transitive and takes no preposition."
+   },
+   {
+    "w": "The list is included me.",
+    "r": "The list includes me.",
+    "why": "The subject performs the action; use active include."
+   }
+  ],
+  "u": "Include means to have something as part of a whole: the room includes breakfast. It is transitive, so no of is needed. Including is often used as a preposition: including tax. It differs from contain, which suggests physical holding. The opposite is exclude."
+ },
+ "inconsistently": {
+  "mis": [
+   {
+    "w": "He is inconsistently in his work.",
+    "r": "He works inconsistently.",
+    "why": "Inconsistently is an adverb and modifies a verb, not follows be."
+   },
+   {
+    "w": "The rules are inconsistent applied.",
+    "r": "The rules are applied inconsistently.",
+    "why": "Use the adverb to describe how an action is done."
+   }
+  ],
+  "u": "Inconsistently describes actions done in a way that changes or does not follow a pattern: the rule was inconsistently applied. It is the adverb of inconsistent. It sounds formal and negative. It differs from randomly, which implies no pattern at all."
+ },
+ "into": {
+  "mis": [
+   {
+    "w": "He went in the house.",
+    "r": "He went into the house.",
+    "why": "Into shows movement toward the inside."
+   },
+   {
+    "w": "She is into the room.",
+    "r": "She is in the room.",
+    "why": "Into shows movement; for position use in."
+   }
+  ],
+  "u": "Into shows movement to the inside of something: walk into the room. It also shows change: turn into, translate into. For position, use in. I am into music means I like it a lot, in informal speech. Do not write in to for into."
+ },
+ "island": {
+  "mis": [
+   {
+    "w": "We live in the island.",
+    "r": "We live on an island.",
+    "why": "Use on with islands."
+   },
+   {
+    "w": "The Iceland is an island.",
+    "r": "Iceland is an island.",
+    "why": "Country names like Iceland take no the."
+   }
+  ],
+  "u": "An island is land surrounded by water. Use on an island, not in. Pronounce the s as silent: /ˈaɪlənd/. Isle is poetic or part of names, like the Isle of Wight. An island nation is a country entirely on islands."
+ },
+ "join": {
+  "mis": [
+   {
+    "w": "I joined to the team.",
+    "r": "I joined the team.",
+    "why": "Join is transitive and takes no to."
+   },
+   {
+    "w": "Join with us for lunch.",
+    "r": "Join us for lunch.",
+    "why": "Join takes a direct object."
+   }
+  ],
+  "u": "Join means to become part of a group or to connect things. It takes a direct object: join a club. Join in means to take part. Join forces means to cooperate. It differs from enter, which is for places. Say join us, not join to us."
+ },
+ "just": {
+  "mis": [
+   {
+    "w": "I just finished yesterday.",
+    "r": "I finished yesterday.",
+    "why": "Just with a finished time marker is awkward; use the simple past alone."
+   },
+   {
+    "w": "I have just seen him yesterday.",
+    "r": "I saw him yesterday.",
+    "why": "Present perfect cannot be used with yesterday."
+   }
+  ],
+  "u": "Just has several meanings: only (just a minute), a short time ago (I have just arrived), exactly (just what I need). With a recent action, it often takes the present perfect in British English and the past simple in American English. It differs from only in being softer."
+ }
+}

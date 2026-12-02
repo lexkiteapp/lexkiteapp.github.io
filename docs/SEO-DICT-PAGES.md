@@ -215,3 +215,6 @@ Trước: en 148/200, vi 180/200 đạt ngưỡng (điểm ≥ 70 và ≥ 150 ch
 
 ## 20. Lô b19–b21 (+750 từ, 3/12/2026)
 `ext-queue.mjs 750` → `words/en/vi-b{19,20,21}[a-o].json` (15 phần × 50, agent soạn + tự rà, `check.py` OK 15/15). Đo lại trên main thật (build-web.sh, sau #2788): words index 9.631 (en 2.817, vi 2.864), dist 14.733 file. **Sau lô (build thật):** words index 9.631 → 10.098 (en 2.817 → 3.029, vi 2.864 → 3.119); dist 14.733 → 15.483 file (trần 18.000, còn 2.517). Test `dict-pages` sửa: chọn trang đầu KHÔNG thuộc pool (trang pool có rank 1e9, 'ability' vào pool làm test lệch).
+
+## 21. Lô b22–b24 (+719 từ, 3/12/2026)
+`ext-queue.mjs 750` chỉ còn 721 từ chưa dùng (bỏ make, see: đã có trang top-N, thêm đồng nghĩa làm trang vi vượt 16 KB gzip trên Node 22) (kho xếp hạng cạn) → `words/en/vi-b{22,23,24}[a-o].json` (15 phần: 14×50 + 21, agent soạn + tự rà, `check.py` OK 15/15). **Số đo (build-web.sh thật):** sitemap words en 3.029 → 3.370, vi 3.119 → 3.464; pool-ext 5.250 → 5.969 từ; dist 15.483 → 16.209 file (trần 18.000, còn 1.791). Kho từ đã hết: lô kế tiếp cần nguồn từ mới (mở rộng lexicon) trước khi soạn.
