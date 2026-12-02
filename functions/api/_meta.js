@@ -62,10 +62,13 @@ export async function tokenHealth(mc, pageId, now = Date.now()) {
   return { ok: !soon(exp) && !soon(dax) && !miss.length, why: miss.length ? 'missing-scope' : soon(exp) ? 'expiring' : soon(dax) ? 'data-access-expiring' : '', expires_at: exp * 1000 || 0, data_access_expires_at: dax * 1000 || 0, missing: miss, at: now };
 }
 
+/** Chi tiết lỗi Graph/rupload để chẩn đoán (≤ 60 ký tự, không chứa token): debug_info.type/message của rupload hoặc error.error_subcode/message. */
+export const metaDetail = r => { const d = (r && r.data) || {}, e = d.error || {}, di = d.debug_info || {}; return String([di.type, di.message, e.error_subcode, e.type, e.message].filter(Boolean).join(' ').replace(/(access_token|EAA\w+)[^\s]*/g, '[x]')).replace(/\s+/g, ' ').slice(0, 60); };
+
 /** Reel Facebook Page qua Reels API (3 lượt): start → rupload (Meta tự tải file_url) → finish (PUBLISHED, hoặc SCHEDULED nếu at ≥ now + 15 phút).
  * Trả { video_id, scheduled, permalink } hoặc ném lỗi { meta: true, kind, code, step }. onStart(video_id) lưu id NGAY sau bước 1 (chống trùng khi lượt chết giữa chừng). */
 export async function fbReel(mc, pageId, { file_url, description, title, at = 0, now = Date.now(), video_id = '', onStart = null }) {
-  const page = String(pageId), err = (r, step) => Object.assign(new Error('meta'), { meta: true, kind: r.kind, code: r.code || String(r.status), step });
+  const page = String(pageId), err = (r, step) => Object.assign(new Error('meta'), { meta: true, kind: r.kind, code: r.code || String(r.status), step, detail: metaDetail(r) });
   if (!video_id) {
     const s = await mc('POST', `${page}/video_reels`, { upload_phase: 'start' }); const vid = String((s.data && s.data.video_id) || '');
     if (s.status >= 400 || !ID.test(vid)) throw err(s, 'start');
@@ -98,7 +101,7 @@ export async function fbFindCarousel(mc, pageId, photoIds) {
  *  Chống trùng (như onStart của fbReel): onPhoto(ids) lưu id ảnh NGAY sau mỗi lần tải; photo_ids = ảnh đã tải ở lượt trước (dùng lại, không tải lại);
  *  onFeed() lưu dấu "sắp gọi feed" TRƯỚC lệnh feed; recheck = lượt trước đã đặt dấu đó → tra bài có sẵn (fbFindCarousel) trước khi gọi feed (có rồi → found, không đăng lần 2). */
 export async function fbCarousel(mc, pageId, { image_urls, message, at = 0, now = Date.now(), photo_ids = [], onPhoto = null, onFeed = null, recheck = false }) {
-  const page = String(pageId), urls = imgUrls(image_urls), err = (r, step) => Object.assign(new Error('meta'), { meta: true, kind: r.kind, code: r.code || String(r.status), step });
+  const page = String(pageId), urls = imgUrls(image_urls), err = (r, step) => Object.assign(new Error('meta'), { meta: true, kind: r.kind, code: r.code || String(r.status), step, detail: metaDetail(r) });
   const ids = photo_ids.filter(id => ID.test(String(id))).slice(0, urls.length).map(String);
   for (const url of urls.slice(ids.length)) {
     const r = await mc('POST', `${page}/photos`, { url, published: 'false' }); const id = String((r.data && r.data.id) || '');
@@ -120,7 +123,7 @@ export async function fbCarousel(mc, pageId, { image_urls, message, at = 0, now 
  *  kids = container con đã tạo ở lượt trước (dùng lại); onChild(kids) lưu NGAY sau mỗi container con. Container cha chưa công khai nên lượt chết trước khi lưu chỉ để lại container mồ côi vô hại;
  *  đăng trùng không thể xảy ra vì media_publish chỉ chạy trên container cha đã lưu (igStatus PUBLISHED → coi như đã đăng). */
 export async function igCarouselContainer(mc, igId, { image_urls, caption, kids = [], onChild = null }) {
-  const urls = imgUrls(image_urls), err = (r, step) => Object.assign(new Error('meta'), { meta: true, kind: r.kind, code: r.code || String(r.status), step });
+  const urls = imgUrls(image_urls), err = (r, step) => Object.assign(new Error('meta'), { meta: true, kind: r.kind, code: r.code || String(r.status), step, detail: metaDetail(r) });
   kids = kids.filter(id => ID.test(String(id))).slice(0, urls.length).map(String);
   for (const image_url of urls.slice(kids.length)) {
     const r = await mc('POST', `${igId}/media`, { image_url, is_carousel_item: 'true' }); const id = String((r.data && r.data.id) || '');

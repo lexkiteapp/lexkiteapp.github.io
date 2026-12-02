@@ -770,7 +770,7 @@ export async function runAuto(env, { src = 'cron', now = Date.now(), fetcher = f
         await done(r, bid, pub.media_id, 'ig', pub.permalink, true); M.posted++;
       } catch (e) {
         if (e.metaStop) { if (e.ch) { dead.add(e.ch); continue; } throw e; }
-        await mfail(e.step || 'error', e.code || 'error');
+        await mfail(e.step || 'error', (e.code || 'error') + (e.detail ? ' ' + e.detail : ''));
       }
     }
   }
