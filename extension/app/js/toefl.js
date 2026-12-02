@@ -47,7 +47,9 @@
   }
 
   // ================= TRANG TỔNG QUAN =================
-  routes.toefl = function () {
+  routes.toefl = function (arg, query) {
+    if (arg === 'mock') return mockPicker();
+    const mm = /^mock-(\d+)$/.exec(arg || ''); if (mm) return mockRun(+mm[1]);
     const b = best();
     view.innerHTML = `
       <div class="page-head"><div><h1>🎓 ${t('Luyện thi TOEFL iBT')}</h1><p class="muted">${t('Luyện 12 dạng bài của đề TOEFL iBT định dạng mới: Reading, Listening, Writing, Speaking. Đề tự biên soạn, có giải thích tiếng Việt cho từng câu.')}</p></div></div>
@@ -60,6 +62,7 @@
             <li>${t('Trong 2 năm đầu (tới tháng 1/2028), phiếu điểm ghi thêm điểm tương đương <b>thang 0–120</b>.')}</li>
           </ul>
           <a class="btn primary lg block" style="margin-top:1rem" href="#/toefl-p/${SECTIONS[0].tasks[0]}">🎯 ${t('Luyện tập')}</a><!-- CTA chính duy nhất ở màn đầu -->
+          <a class="btn lg block" style="margin-top:.5rem" href="#/toefl/mock">⏱️ ${t('Thi thử TOEFL iBT đầy đủ 4 kỹ năng')}</a>
         </div>
         <div class="card">
           <h3 style="margin-top:0">🗂️ ${t('Cấu trúc đề')}</h3>
@@ -166,6 +169,7 @@
   let pageT0 = 0; // mốc mở trang luyện → giây/câu (ước tính)
   async function finish(task, right, total, stat) {
     if (window.QT) { const sk = { reading: 'fr', listening: 'fl', writing: 'fw' }[secOf(task).key]; if (sk) await QT.recordRaw(sk, task === 'sentence' ? 'sentenceB' : task, right, total, pageT0 ? Math.min(10800, Math.round((Date.now() - pageT0) / 1000)) : 0); }
+    if (mock) mock.fin = { right, total };
     await App.reward({ quizzes: 1, [stat]: 1, xp: Game.xpFor('set', { right, total }) });
     await saveBest(task, total ? right / total : 0);
     const r = $('#tRes'); if (!r) return;
@@ -305,7 +309,7 @@
           ${u.midNote ? `<div class="tip small" style="margin-top:.6rem">🔍 <b>${t('Vì sao kém hơn bài mẫu')}:</b> ${esc(u.midNote)}</div>` : ''}</div>` : ''}${u.outline ? `
         <div class="card" style="margin:1rem 0 0"><h3 style="margin-top:0">🧭 ${t('Dàn ý')}</h3><ol class="small" style="margin:.2rem 0 0;padding-left:1.3rem;line-height:1.7">${u.outline.map(o => `<li>${esc(o)}</li>`).join('')}</ol></div>` : ''}${u.vocab ? `
         <div class="card" style="margin:1rem 0 0"><h3 style="margin-top:0">🔤 ${t('Từ nên dùng')}</h3><div>${u.vocab.map(v => `<span class="chip" style="white-space:normal;max-width:100%;color:inherit">${esc(v)}</span>`).join('')}</div></div>` : ''}`;
-      const upd = () => { const a = $$('[data-ck]:checked').length, b = u.checklist.length; $('#ckRes').innerHTML = `<b>${t('Đạt {a}/{b} tiêu chí', { a, b })}</b>`; };
+      const upd = () => { const a = $$('[data-ck]:checked').length, b = u.checklist.length; if (mock) mock.part = a / b; $('#ckRes').innerHTML = `<b>${t('Đạt {a}/{b} tiêu chí', { a, b })}</b>`; };
       $$('[data-ck]').forEach(x => x.onchange = upd); upd();
       if (!rewarded && wc(ta.value) >= minW) { rewarded = true; App.reward({ xp: Game.xpFor('essay') }); }
       $('#wOut').scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -356,7 +360,7 @@ Return ONLY JSON: {"score": number (holistic task score on a 0-5 scale, may use 
         fb.hidden = false; fb.textContent = '🔴 ' + t('Đang nghe…');
         UI.recognize(s.t, accent, {
           result: ({ heard, score, audio }) => {
-            scores[k] = score; txt.style.filter = '';
+            scores[k] = score; txt.style.filter = ''; if (mock) mock.part = Object.values(scores).reduce((a, b) => a + b, 0) / u.sentences.length / 100;
             row.classList.remove('ok', 'no', 'half'); row.classList.add(score >= 85 ? 'ok' : score >= 60 ? 'half' : 'no');
             fb.innerHTML = `<b style="color:${score >= 85 ? 'var(--good)' : score >= 60 ? 'var(--hard)' : 'var(--again)'}">${t('{score}% giống mẫu', { score })}</b> · ${t('máy nghe: “{heard}”', { heard: esc(heard) })} ${audio ? `<audio controls src="${audio}" style="height:30px;vertical-align:middle"></audio>` : ''}<div class="tiny muted" style="margin-top:.2rem">💡 ${esc(s.tip)}</div>`;
             App.reward({ spoken: 1, xp: Game.xpFor('say', { score }) });
@@ -396,6 +400,7 @@ Return ONLY JSON: {"score": number (holistic task score on a 0-5 scale, may use 
         const ok = await record(secs, left => { const c = $('#ivClock'); if (c) { c.textContent = mmss(left); c.classList.toggle('warn', left <= 10); } }, url => {
           btn.classList.remove('rec'); const h = $('#ivHint'); if (h) h.textContent = t('Đã ghi âm – nghe lại và so với câu trả lời mẫu.');
           const a = $('#ivAudio'); if (a && url) a.innerHTML = `<audio controls src="${url}"></audio>`;
+          if (mock) mock.part = Math.min(1, ((mock.cnt = (mock.cnt || 0) + 1)) / u.questions.length);
           App.reward({ spoken: 1, xp: Game.xpFor('say') });
         });
         if (ok) { btn.classList.add('rec'); $('#ivHint').textContent = '🔴 ' + t('Đang ghi âm – bấm lần nữa để dừng'); }
@@ -404,5 +409,111 @@ Return ONLY JSON: {"score": number (holistic task score on a 0-5 scale, may use 
       const n = $('#ivNext'); if (n) n.onclick = () => { qi++; show(); };
     };
     show();
+  }
+
+  // ================= THI THỬ ĐẦY ĐỦ 4 KỸ NĂNG =================
+  // Mỗi bộ đề (set) = 1 bài thi: Reading 30′ → Listening 29′ → Writing 23′ → Speaking 8′, đồng hồ ExamClock theo từng phần (hết giờ tự nộp & sang phần kế).
+  // Tái dùng các hàm luyện tập ở trên; chấm: trắc nghiệm/điền từ/sắp câu tự động, Listen&Repeat theo độ giống mẫu, email/discussion/interview tự đối chiếu (checklist/ghi âm).
+  let mock = null; // { fin:{right,total} | part:0..1 } của màn đang làm
+  const STAGES = SECTIONS.flatMap(s => s.tasks.map(k => ({ sec: s.key, task: k })));
+  const SINGLE = ['email', 'discussion', 'repeat', 'interview']; // đề thật chỉ 1 bài mỗi dạng
+  const mockSets = () => [...new Set(D().reading.map(u => u.set || 1))].sort((a, b) => a - b).filter(n => STAGES.every(st => unitsOf(st.task).some(u => (u.set || 1) === n)));
+  const mockUnits = (n, task) => { const u = unitsOf(task).filter(x => (x.set || 1) === n); return SINGLE.includes(task) ? u.slice(0, 1) : u; };
+  const B120 = { 6: 120, 5.5: 114, 5: 105, 4.5: 95, 4: 80, 3.5: 65, 3: 50, 2.5: 40, 2: 30, 1.5: 20, 1: 0 };
+  const halfUp = x => Math.round(x * 2) / 2;
+  const mockHist = () => (state.game && state.game.toeflMock) || [];
+  const runKey = n => 'run' + n;
+  const loadRun = n => { try { const x = JSON.parse(store.get(runKey(n)) || 'null'); return x && Date.now() - x.at < 864e5 ? x : null; } catch (e) { return null; } };
+
+  function mockPicker() {
+    const sets = mockSets(), hist = mockHist();
+    view.innerHTML = `<a href="#/toefl" class="small">← TOEFL iBT</a>
+      <div class="page-head" style="margin-top:.4rem"><div><h1>⏱️ ${t('Thi thử TOEFL iBT')}</h1><p class="muted">${t('Một bài thi đầy đủ 4 kỹ năng theo thứ tự và thời gian của đề thật: Reading 30 phút, Listening 29 phút, Writing 23 phút, Speaking 8 phút. Có band ước tính từng phần và giải thích sau mỗi dạng bài.')}</p></div></div>
+      <div class="grid auto">${sets.map(n => { const h = hist.filter(x => x.set === n), last = h[h.length - 1], run = loadRun(n); return `<div class="card"><span class="chip">${t('Đề {n}', { n })}</span>${last ? ` <span class="chip ok">🏆 ${t('Gần nhất: band {b}', { b: last.total })}</span>` : ''}
+        <div class="small muted" style="margin:.5rem 0">${t('4 phần · {n} dạng bài · khoảng 90 phút', { n: STAGES.length })}</div>
+        <a class="btn primary" href="#/toefl/mock-${n}">${run ? '▶ ' + t('Làm tiếp') : '⏱️ ' + t('Bắt đầu thi')}</a></div>`; }).join('')}</div>
+      ${hist.length ? `<h2 style="margin-top:1.4rem">📈 ${t('Lịch sử thi thử')}</h2><table class="tx-table"><thead><tr><th>${t('Ngày')}</th><th>${t('Đề')}</th>${SECTIONS.map(x => `<th>${x.ic}</th>`).join('')}<th>${t('Tổng')}</th></tr></thead><tbody>${hist.slice(-10).reverse().map(h => `<tr><td>${esc(h.date)}</td><td>${h.set}</td>${SECTIONS.map(x => `<td>${h.bands[x.key]}</td>`).join('')}<td><b>${h.total}</b></td></tr>`).join('')}</tbody></table>` : ''}
+      <div class="card" style="margin-top:1rem"><div class="small muted">${t('Điểm chỉ để tham khảo, không phải điểm chính thức của ETS. Listening chỉ nghe được một lần; hết giờ mỗi phần, bài sẽ tự nộp.')}</div></div>`;
+  }
+
+  function mockRun(n) {
+    if (!mockSets().includes(n)) return routes.toefl();
+    const saved = loadRun(n), res = saved ? saved.res : {};
+    let si = STAGES.findIndex(st => !(st.task in res)); // màn kế chưa làm
+    if (si < 0) si = STAGES.length;
+    const players = [], timers = []; let clk = null, ob = null, curSec = null;
+    document.body.classList.add('bare');
+    window.onbeforeunload = () => t('Bạn đang làm bài thi – rời trang sẽ mất kết quả.');
+    App.cleanup = () => { players.forEach(p => p && p.stop()); timers.forEach(clearInterval); if (clk) clk.stop(); if (ob) ob.disconnect(); stopRec(); UI.stopSpeak(); if (UI.stopRecognize) UI.stopRecognize(); document.body.classList.remove('bare'); window.onbeforeunload = null; mock = null; };
+    const persist = () => store.set(runKey(n), JSON.stringify({ at: Date.now(), res }));
+    const bar = (right) => `<div class="mk-bar"><div class="row nowrap"><b>🎓 TOEFL Mock · ${t('Đề {n}', { n })}</b></div><div class="row nowrap">${right || ''}<a class="btn sm ghost" href="#/toefl/mock" data-confirm="${esc(t('Thoát bài thi?'))}">${t('Thoát')}</a></div></div>`;
+    const secIdx = key => SECTIONS.findIndex(x => x.key === key);
+    const stagePct = r => (r && r.pct) || 0;
+    const startSection = () => {
+      const st = STAGES[si], sec = SECTIONS[secIdx(st.sec)];
+      view.innerHTML = `${bar()}<div class="card" style="margin-top:1rem"><h2 style="margin-top:0">${sec.ic} <span lang="en" translate="no">${sec.name}</span></h2>
+        <p>${t('Thời gian: {m} phút · {k} dạng bài', { m: sec.mins, k: sec.tasks.length })}</p>
+        <ul class="small" style="line-height:1.8">${sec.tasks.map(k => `<li>${TASKS[k].ic} <b>${esc(TASKS[k].name)}</b> – ${TASKS[k].desc}</li>`).join('')}</ul>
+        ${sec.key === 'listening' ? `<p class="small muted">${t('Mỗi bài nghe chỉ được nghe một lần.')}</p>` : ''}${sec.key === 'speaking' ? `<p class="small muted">${t('Cần cho phép micro. Có thể bấm bỏ qua dạng bài nếu thiết bị không ghi âm được.')}</p>` : ''}
+        <button class="btn primary lg" id="mkGo" data-lk-primary>▶ ${t('Bắt đầu phần này')}</button></div>`;
+      $('#mkGo').onclick = () => { curSec = st.sec; showStage(true); };
+    };
+    const advance = () => {
+      si++;
+      if (si >= STAGES.length || STAGES[si].sec !== curSec) { if (clk) { clk.done(); clk = null; } players.forEach(p => p && p.stop()); curSec = null; return si >= STAGES.length ? resultView() : startSection(); }
+      showStage(false);
+    };
+    const gradeStage = async () => {
+      const st = STAGES[si], sub = $('#tSub');
+      if (sub && !sub.disabled && sub.onclick) { try { await sub.onclick(); } catch (e) { /* bỏ qua */ } }
+      const m = mock || {};
+      const ta = $('#wTxt'), nw = ta ? wc(ta.value) : 0, minW = st.task === 'email' ? 80 : 100; // viết bài nhưng chưa tự chấm: tính theo độ dài (tối đa 50%)
+      res[st.task] = { pct: m.fin ? (m.fin.total ? m.fin.right / m.fin.total : 0) : m.part != null ? m.part : ta ? Math.min(0.5, nw / minW / 2) : 0, auto: !!m.fin, right: m.fin ? m.fin.right : null, total: m.fin ? m.fin.total : null };
+      persist();
+    };
+    const showStage = async fresh => {
+      const st = STAGES[si], sec = SECTIONS[secIdx(st.sec)], T = TASKS[st.task], units = mockUnits(n, st.task);
+      mock = { fin: null, part: null };
+      players.forEach(p => p && p.stop()); players.length = 0; stopRec(); UI.stopSpeak();
+      const inSec = STAGES.filter(x => x.sec === st.sec), k = inSec.findIndex(x => x.task === st.task);
+      view.innerHTML = `${bar(`<span id="mkClk"></span>`)}<div class="row between" style="margin:.8rem 0 .2rem"><span class="chip">${sec.ic} <span lang="en" translate="no">${sec.name}</span> · ${k + 1}/${inSec.length}</span></div>
+        <h2 style="margin:.2rem 0">${T.ic} ${esc(T.name)}</h2><p class="muted small" style="margin:0 0 .8rem">${T.desc}</p><div id="tfBody"></div>
+        <div class="row" style="margin:1.2rem 0"><button class="btn primary" id="mkNext" data-lk-primary>${k + 1 < inSec.length ? t('Nộp & sang dạng bài kế') : si + 1 >= STAGES.length ? t('Nộp & xem kết quả') : t('Nộp & kết thúc phần')} →</button></div>`;
+      const body = $('#tfBody');
+      ob = ob || new MutationObserver(() => $$('a[href^="#/toefl"]', body).forEach(a => a.remove())); ob.disconnect(); ob.observe(body, { childList: true, subtree: true });
+      const fn = { cw: practiceCW, sentence: practiceSentence, email: practiceWriting, discussion: practiceWriting, repeat: practiceRepeat, interview: practiceInterview }[st.task] || practiceQE;
+      fn({ task: st.task, units, body, players, timers, query: null });
+      $$('a[href^="#/toefl"]', body).forEach(a => a.remove());
+      if (st.sec === 'listening') body.addEventListener('click', e => { const b = e.target.closest && e.target.closest('[data-play]'); if (b && /^↻/.test(b.textContent.trim())) { e.stopPropagation(); e.preventDefault(); toast(t('Trong bài thi, mỗi bài nghe chỉ được nghe một lần.')); } }, true);
+      if (window.ExamClock) {
+        if (clk) clk.stop();
+        clk = ExamClock.mount($('#mkClk'), { key: `toefl.${n}.${st.sec}`, secs: sec.mins * 60, fresh: fresh && !saved, name: 'TOEFL ' + sec.name, onEnd: async () => {
+          toast(t('Hết giờ phần này – bài được tự nộp'));
+          await gradeStage();
+          for (let j = si + 1; j < STAGES.length && STAGES[j].sec === st.sec; j++) res[STAGES[j].task] = { pct: 0, auto: true, right: 0, total: 0, skipped: true };
+          persist();
+          while (si + 1 < STAGES.length && STAGES[si + 1].sec === st.sec) si++;
+          clk = null; advance();
+        } });
+      }
+      $('#mkNext').onclick = async function () { this.disabled = true; await gradeStage(); advance(); };
+    };
+    const resultView = () => {
+      const bands = {}, pcts = {};
+      SECTIONS.forEach(sec => { const ps = sec.tasks.map(k => stagePct(res[k])); pcts[sec.key] = ps.reduce((a, b) => a + b, 0) / ps.length; bands[sec.key] = bandEst(pcts[sec.key]); });
+      const total = halfUp(SECTIONS.reduce((a, x) => a + bands[x.key], 0) / SECTIONS.length);
+      store.set(runKey(n), '');
+      const rec = { set: n, at: Date.now(), date: new Date().toISOString().slice(0, 10), bands, total, scale: B120[total] };
+      if (window.Game && Game.mutate) Game.mutate(gs => { gs.toeflMock = [...(gs.toeflMock || []), rec].slice(-30); }).then(g2 => { state.game = g2; }).catch(() => { /* bỏ qua */ });
+      App.reward({ quizzes: 1, xp: Game.xpFor('set', { right: Math.round(total * 10), total: 60 }) });
+      const weak = [...SECTIONS].sort((a, b) => pcts[a.key] - pcts[b.key])[0];
+      view.innerHTML = `${bar()}<div class="card" style="margin-top:1rem;text-align:center"><div class="tiny muted">${t('Band ước tính tổng')}</div><div style="font-size:3rem;font-weight:800">${total}</div><div class="small muted">${t('≈ {s}/120 (thang cũ, ước tính)', { s: B120[total] })}</div></div>
+        <table class="tx-table"><thead><tr><th>${t('Phần')}</th><th>${t('Band')}</th><th>${t('Chi tiết')}</th></tr></thead><tbody>${SECTIONS.map(sec => `<tr><td>${sec.ic} <span lang="en" translate="no">${sec.name}</span></td><td><b>${bands[sec.key]}</b></td><td class="small muted">${sec.tasks.map(k => { const r = res[k] || {}; return `${esc(TASKS[k].name)}: ${r.skipped ? t('hết giờ') : r.auto && r.total ? `${r.right}/${r.total}` : `${Math.round(stagePct(r) * 100)}% ${t('(tự đánh giá)')}`}`; }).join(' · ')}</td></tr>`).join('')}</tbody></table>
+        <div class="card"><b>🎯 ${t('Nên luyện thêm: {s}', { s: weak.name })}</b><div class="row" style="margin-top:.6rem">${weak.tasks.map(k => `<a class="btn sm" href="#/toefl-p/${k}">${TASKS[k].ic} ${esc(TASKS[k].name)}</a>`).join('')}</div>
+        <div class="tiny muted" style="margin-top:.6rem">${t('Band quy đổi tuyến tính từ tỉ lệ đúng trên đề tự biên soạn; Writing và Speaking có phần tự đối chiếu. Không phải điểm chính thức của ETS. Câu sai đã vào Sổ lỗi sai.')}</div></div>
+        <div class="row" style="margin:1rem 0"><a class="btn primary" href="#/toefl/mock">${t('Thi đề khác')}</a><a class="btn" href="#/toefl">${t('Về TOEFL iBT')}</a></div>`;
+    };
+    if (si >= STAGES.length) return resultView();
+    startSection();
   }
 })();
