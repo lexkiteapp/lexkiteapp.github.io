@@ -2,7 +2,7 @@
  * (docs/specs/words-off-pages.md). URL KHÔNG đổi. Luật sống còn: MỌI thứ lạ (ngôn ngữ lạ, đường dẫn lạ, thiếu binding, thiếu đối tượng,
  * R2 lỗi/chậm, cầu dao WORDS_R2=0) → context.next() = Pages phục vụ file tĩnh/404 như cũ; không bao giờ trả 5xx.
  * Chỉ ngôn ngữ có trong web/_routes.json mới đi qua đây (PR bật từng ngôn ngữ); danh sách dưới là trần an toàn. */
-export const R2_LANGS = ['es', 'ja', 'id', 'pt', 'fr', 'de', 'tr', 'ru', 'ar', 'hi', 'ko', 'zh', 'th', 'vi'];
+export const R2_LANGS = ['es', 'ja', 'id', 'pt', 'fr', 'de', 'tr', 'ru', 'ar', 'hi', 'ko', 'zh', 'th'];
 export const R2_TIMEOUT_MS = 1500;
 export const CACHE_CONTROL = 'public, max-age=0, s-maxage=3600, stale-while-revalidate=86400';
 // Function trả Response riêng nên KHÔNG qua web/_headers của Pages → lặp lại bộ tiêu đề bảo mật của khối /* (docs/SEO-AUDIT-1511.md #3). CSP report-only không lặp (dài, chỉ báo cáo).

@@ -17,7 +17,7 @@ ok(Object.entries(SECURITY_HEADERS).every(([k, v]) => r.headers.get(k) === v) &&
 r = await call({ env, url: 'https://lexkite.com/ko/words/' }); ok((await r.text()) === '<html>hub</html>', '/ko/words/ → index.html');
 r = await call({ env, method: 'HEAD' }); ok(r.status === 200 && (await r.text()) === '', 'HEAD → không có thân');
 ok(await call({ env, url: 'https://lexkite.com/ko/words/missing' }) === NEXT, 'thiếu đối tượng → next()');
-ok(await call({ env, url: 'https://lexkite.com/xx/words/hello' }) === NEXT && await call({ env, url: 'https://lexkite.com/en/words/hello' }) === NEXT && await call({ env, url: 'https://lexkite.com/pl/words/hello' }) === NEXT, 'ngôn ngữ lạ / en / vi → next()');
+ok(await call({ env, url: 'https://lexkite.com/xx/words/hello' }) === NEXT && await call({ env, url: 'https://lexkite.com/en/words/hello' }) === NEXT && await call({ env, url: 'https://lexkite.com/vi/words/hello' }) === NEXT, 'ngôn ngữ lạ / en / vi → next()');
 for (const u of ['https://lexkite.com/ko/words/a/b', 'https://lexkite.com/ko/words/..%2Fetc', 'https://lexkite.com/ko/words/Hello', 'https://lexkite.com/ko/words/hello.html'])
   ok(await call({ env, url: u }) === NEXT, `đường dẫn lạ → next(): ${u.slice(20)}`);
 { const rr = await call({ env, url: 'https://lexkite.com/ko/words/hello/' }); ok(rr !== NEXT && rr.status === 308 && rr.headers.get('location') === '/ko/words/hello', '/ko/words/slug/ → 308 /ko/words/slug (như các ngôn ngữ còn trong dist)'); }
@@ -28,7 +28,7 @@ ok(await call({ env: { WORDS: { get: async () => { throw new Error('R2 down'); }
 ok(await call({ env: { WORDS: { get: async () => ({ arrayBuffer: async () => { throw new Error('body'); } }) } } }) === NEXT, 'đọc thân lỗi → next()');
 { const t0 = Date.now(); const s = await call({ env: { WORDS: { get: () => new Promise(() => {}) } } }); ok(s === NEXT && Date.now() - t0 < 4000, 'R2 treo → hết giờ → next()'); }
 ok(keyOf('ko', ['x']) === 'ko/words/x.html' && keyOf('ko', []) === 'ko/words/index.html' && keyOf('en', ['x']) === null, 'keyOf');
-ok(R2_LANGS.length === 14 && !R2_LANGS.includes('en') && R2_LANGS.includes('vi'), '14 ngôn ngữ (có vi), không en');
+ok(R2_LANGS.length === 13 && !R2_LANGS.includes('en') && !R2_LANGS.includes('vi'), '13 ngôn ngữ, không en/vi');
 const routes = JSON.parse(fs.readFileSync('web/_routes.json', 'utf8')).include.filter(x => /\/words\/\*$/.test(x)).map(x => x.split('/')[1]);
 ok(routes.every(l => R2_LANGS.includes(l)), `_routes.json chỉ bật ngôn ngữ trong danh sách (${routes.join(',') || 'chưa bật'})`);
 const cfgL = JSON.parse(fs.readFileSync('content/seo/words-r2.json', 'utf8')).langs;
