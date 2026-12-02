@@ -35,7 +35,7 @@
   {"id":"phrases","area":"app","name":"Cụm từ / mẫu câu","routes":["phrases","model","models"],"status":"ref","batch":"A3","refs":{"phrases":["34796f81","095cb931"]}},
   {"id":"verbs","area":"app","name":"Động từ + bảng chữ","routes":["verb","letters"],"status":"ref","batch":"A3","refs":{"verbs":["d6a466e8","0f824cc7"]}},
   {"id":"usage","area":"app","name":"Cách dùng / kết hợp từ","routes":["usage"],"status":"ref","batch":"A3","refs":{"usage":["2001a781","3e0fab84"]}},
-  {"id":"mistakes","area":"app","name":"Sổ lỗi sai","routes":["mistakes"],"status":"ref","batch":"A3","stitch":["78159447","711d6351"],"ref":"brand/stitch/v3/app/mistakes"},
+  {"id":"mistakes","area":"app","name":"Sổ lỗi sai","routes":["mistakes"],"status":"stitch","batch":"-","stitch":["d48687a5","d1ed2a48"],"gate":"diff:mistakes","note":"đã port: bind/mistakes.json + web/js/mistakes.js (khung lười web/cpack/st2); audit A3"},
 
   {"id":"listening","area":"app","name":"Nghe (hub, chép chính tả, rảnh tay)","routes":["listening","listen","listen-test","dictation","handsfree"],"status":"ref","batch":"A4","refs":{"handsfree":["f46d5e91","541e577b"]}},
   {"id":"reading","area":"app","name":"Đọc","routes":["reading","read"],"status":"ref","batch":"A4","stitch":["eab4c092","8d816d50"],"ref":"brand/stitch/v3/app/reading"},
@@ -44,7 +44,7 @@
   {"id":"pron","area":"app","name":"Phát âm: thư viện (bài #/pron/<id> còn khung cũ)","routes":["pron"],"status":"stitch","stitch":["pron-hub-light","pron-hub-dark"],"gate":"diff:pron-hub","batch":"-","note":"hub đã port; bài từng âm (pron-sound/pairs/rhythm/result) chưa port"},
 
   {"id":"games","area":"app","name":"Trò chơi từ vựng","routes":["reflex","rtype"],"status":"ref","batch":"A5","stitch":["7444e407","a4a0f014"],"ref":"brand/stitch/v3/app/games"},
-  {"id":"stats","area":"app","name":"Thống kê + huy hiệu","routes":["stats","qstats"],"status":"ref","batch":"A5","stitch":["3a35d2a5","9afe9189"],"ref":"brand/stitch/v3/app/stats"},
+  {"id":"stats","area":"app","name":"Thống kê + huy hiệu","routes":["stats","qstats"],"status":"stitch","batch":"-","stitch":["b1331523","fced5908"],"gate":"diff:stats","note":"đã port: bind/stats.json + web/js/stats.js (khung lười web/cpack/st2); audit A3"},
   {"id":"confidence","area":"app","name":"Độ tự tin","routes":["confidence"],"status":"ref","batch":"A5","refs":{"confidence":["9f9e1b57","1d808baa"]}},
   {"id":"grammar","area":"app","name":"Hub Ngữ pháp","routes":["grammar"],"status":"stitch","stitch":["9e62a2e8","e5fec5b8"],"gate":"diff:grammar","batch":"-"},
   {"id":"courses","area":"app","name":"Khóa học + lớp","routes":["courses","course","class"],"status":"ref","batch":"A5","refs":{"courses":["d38a9685","7e887c16"]}},
