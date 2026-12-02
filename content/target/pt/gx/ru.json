@@ -1,0 +1,682 @@
+{
+ "ser-identity": {
+  "t": "Ser: личность и профессия",
+  "x": "\"ser\" значит «быть» для личности, профессии, национальности и постоянных свойств: \"eu sou\", \"você é\", \"nós somos\", \"eles são\". Перед профессией артикля нет: \"Ela é médica\", а не \"uma médica\". Здесь не используйте \"estar\". Примеры: \"Eu sou estudante.\", \"Ela é médica.\""
+ },
+ "ser-origin": {
+  "t": "Ser + de: происхождение",
+  "x": "Чтобы сказать, откуда человек, используйте \"ser\" + \"de\": \"Eu sou do Brasil\", \"Ela é de Lisboa\". \"de\" сливается с артиклем страны: \"do Brasil\", \"da Argentina\", \"dos Estados Unidos\". Перед городами артикля обычно нет. Вопрос: \"De onde você é?\". Примеры: \"Eu sou do Brasil.\", \"Eles são da Argentina.\""
+ },
+ "estar-location": {
+  "t": "Estar: местонахождение",
+  "x": "\"estar\" говорит, где кто-то или что-то находится в данный момент: \"eu estou\", \"você está\", \"nós estamos\", \"eles estão\". Для места его используют, даже если положение постоянно. Он сочетается с \"em\": \"na mesa\", \"em casa\". Вопрос: \"Onde você está?\". Примеры: \"O livro está na mesa.\", \"Meus pais estão em casa.\""
+ },
+ "estar-state": {
+  "t": "Estar: состояния и чувства",
+  "x": "\"estar\" описывает временные состояния и чувства: \"Eu estou cansado\", \"Ela está feliz\". Для устойчивых черт, наоборот, служит \"ser\". Голод, жажда, холод и страх выражаются через \"estar com\": \"Nós estamos com fome\". Прилагательные согласуются с подлежащим. Примеры: \"Eu estou cansado hoje.\", \"Nós estamos com fome.\""
+ },
+ "ter-have": {
+  "t": "Ter: обладание",
+  "x": "\"ter\" значит «иметь»: \"eu tenho\", \"você tem\", \"nós temos\", \"eles têm\" (во мн. ч. есть циркумфлекс, в ед. ч. его нет). Он выражает обладание и семью. Отрицание: \"Eu não tenho carro\". Примеры: \"Eu tenho dois irmãos.\", \"Ela tem um carro novo.\""
+ },
+ "ter-age": {
+  "t": "Ter: возраст",
+  "x": "По-португальски возраст выражают через \"ter\" («иметь»), а не через \"ser\": \"Meu irmão tem dez anos\". Вопрос: \"Quantos anos você tem?\". Слово \"anos\" остаётся в предложении, в отличие от русского «мне 25». Русское «мне 25 лет» передаётся как «я имею 25 лет». Примеры: \"Eu tenho vinte e cinco anos.\", \"Quantos anos você tem?\""
+ },
+ "definite-articles": {
+  "t": "Определённые артикли: o, a, os, as",
+  "x": "\"o\" (муж. р.), \"a\" (жен. р.), \"os\" и \"as\" (мн. ч.) передают определённость и согласуются с существительным; по-русски артиклей нет. По-португальски их ставят и перед притяжательными местоимениями и для общих понятий: \"O meu irmão\", \"Eu gosto da música\". Не опускайте их, как в русском. Примеры: \"O livro está aqui.\", \"As meninas estão na escola.\""
+ },
+ "indefinite-articles": {
+  "t": "Неопределённые артикли: um, uma",
+  "x": "\"um\" (муж. р.) и \"uma\" (жен. р.) значат «какой-то, один». Формы мн. ч. \"uns\" и \"umas\" значат «несколько». Они вводят нечто новое: \"Eu tenho um cachorro\". После \"em\" они сливаются: \"num\", \"numa\". Примеры: \"Ela comprou uma bolsa.\", \"Ele mora em uma cidade pequena.\""
+ },
+ "gender-agreement": {
+  "t": "Согласование по роду",
+  "x": "Каждое существительное мужского или женского рода, и артикли с прилагательными должны согласоваться с ним. Большинство слов на -o мужские, на -a женские: \"o carro novo\", \"a casa bonita\". Прилагательные на -o меняются на -a; на -e или -l имеют одну форму: \"grande\", \"azul\". Помните об исключениях, например \"o mapa\", \"a mão\". Примеры: \"A casa é bonita.\", \"O carro é novo.\""
+ },
+ "plural-s": {
+  "t": "Множественное число: -s, -es, -ões",
+  "x": "После гласной добавляйте -s: \"livro, livros\". После r, z или s добавляйте -es: \"flor, flores\"; \"lugar, lugares\". Слова на -ão ведут себя по-разному: \"mão, mãos\", \"pão, pães\", \"lição, lições\". Слова на -l меняются: \"animal, animais\". Артикль и прилагательное тоже ставятся во мн. ч. Примеры: \"Eu tenho dois livros.\", \"Ela comprou três flores.\""
+ },
+ "pres-ar": {
+  "t": "Настоящее время: глаголы на -ar",
+  "x": "Отбросьте -ar и добавьте -o, -a, -amos, -am: из \"falar\" получаем \"eu falo\", \"você fala\", \"nós falamos\", \"eles falam\". Форма служит для привычек и фактов. Также выражает ближайшее настоящее: \"Ela trabalha num banco\". Примеры: \"Eu falo português.\", \"Nós estudamos à noite.\""
+ },
+ "pres-er": {
+  "t": "Настоящее время: глаголы на -er",
+  "x": "Отбросьте -er и добавьте -o, -e, -emos, -em: из \"comer\" получаем \"eu como\", \"você come\", \"nós comemos\", \"eles comem\". Так же спрягаются \"beber\", \"aprender\", \"vender\". Не путайте \"-emos\" с окончанием глаголов на -ar \"-amos\". Примеры: \"Eu como arroz todo dia.\", \"Nós aprendemos português.\""
+ },
+ "pres-ir": {
+  "t": "Настоящее время: глаголы на -ir",
+  "x": "Отбросьте -ir и добавьте -o, -e, -imos, -em: из \"abrir\" получаем \"eu abro\", \"você abre\", \"nós abrimos\", \"eles abrem\". От глаголов на -er отличается только форма \"nós\" (\"-imos\"). У некоторых глаголов меняется корень: \"eu durmo\". Примеры: \"Eu abro a janela.\", \"Ela parte cedo.\""
+ },
+ "pres-ir-irregular": {
+  "t": "Ir: настоящее время",
+  "x": "\"ir\" значит «идти, ехать» и неправильный: \"eu vou\", \"você vai\", \"nós vamos\", \"eles vão\". Для направления используйте \"a\": \"vou ao mercado\", \"vai à escola\". В речи \"ir\" + \"em\" неверно; говорите \"ir a\" или \"ir para\". Примеры: \"Eu vou ao mercado.\", \"Ela vai à escola de ônibus.\""
+ },
+ "pres-fazer": {
+  "t": "Fazer: настоящее время",
+  "x": "\"fazer\" значит «делать»: \"eu faço\" (с седилью), \"você faz\", \"nós fazemos\", \"eles fazem\". Он встречается и в выражениях о погоде и времени: \"faz frio\", \"faz dois anos\". Примеры: \"Eu faço café todas as manhãs.\", \"O que você faz aos domingos?\""
+ },
+ "pres-poder": {
+  "t": "Poder: настоящее время",
+  "x": "\"poder\" значит «мочь, иметь право»: \"eu posso\", \"você pode\", \"nós podemos\", \"eles podem\". Следующий глагол стоит в инфинитиве: \"Posso entrar?\". Он выражает возможность, разрешение и вежливые просьбы. Примеры: \"Eu posso ajudar você.\", \"Nós podemos sair agora.\""
+ },
+ "pres-querer": {
+  "t": "Querer: настоящее время",
+  "x": "\"querer\" значит «хотеть»: \"eu quero\", \"você quer\", \"nós queremos\", \"eles querem\". Употребляйте его с существительным или инфинитивом: \"Eu quero um copo de água\", \"Ela quer viajar\". Для вежливости используйте \"queria\" (см. вежливые просьбы). Примеры: \"Eu quero um copo de água.\", \"Nós queremos comer pizza.\""
+ },
+ "negation-nao": {
+  "t": "Отрицание: não",
+  "x": "Ставьте \"não\" перед глаголом: \"Eu não gosto de café\". Вспомогательного глагола вроде английского «do» нет. Двойное отрицание нормально: \"Eu não vi ninguém\", \"Não tem nada\". Краткий ответ: \"Não, obrigado\". Примеры: \"Ela não trabalha hoje.\", \"Nós não temos tempo.\""
+ },
+ "yes-no-questions": {
+  "t": "Вопросы «да/нет»",
+  "x": "Сохраняйте порядок слов утверждения и повышайте голос или добавьте \"?\": \"Você fala inglês?\". Инверсия и вспомогательный глагол не нужны. В речи можно добавить \"né?\". Отвечайте глаголом: \"Falo, sim\" или \"Não falo\". Примеры: \"Você mora em São Paulo?\", \"Vocês gostam de música?\""
+ },
+ "question-words": {
+  "t": "Вопросительные слова: o que, onde, quem",
+  "x": "\"o que\" значит «что», \"onde\" «где», \"quem\" «кто». Они стоят в начале: \"Onde você mora?\", \"O que você quer comer?\". В конце вопроса \"o que\" превращается в \"o quê\". \"Quem\" не меняется во мн. ч. Примеры: \"Quem é aquele homem?\", \"Onde você está?\""
+ },
+ "question-words-2": {
+  "t": "Вопросительные слова: quando, como, por que, quanto",
+  "x": "\"quando\" «когда», \"como\" «как», \"por que\" «почему», \"quanto\" «сколько». \"Quanto\" согласуется с существительным: \"quantas horas\". В вопросах \"por que\" пишется в два слова: \"Por que você chora?\". Отвечают словом \"porque\". Примеры: \"Quando é a sua festa?\", \"Como você se chama?\""
+ },
+ "prep-em": {
+  "t": "Em, no, na: место",
+  "x": "\"em\" значит «в», «на», «у». Он сливается с артиклями: \"no\" (em + o), \"na\" (em + a), \"nos\", \"nas\". В \"Eu moro em São Paulo\" артикля перед городом нет. Для большинства стран и мест используйте \"no\" или \"na\": \"no Brasil\". Примеры: \"O gato está no jardim.\", \"Ela trabalha na escola.\""
+ },
+ "prep-a-ao": {
+  "t": "A, ao, à: направление",
+  "x": "С глаголом \"ir\" для пункта назначения используйте \"a\": \"vou a São Paulo\". Перед артиклями он сливается: \"ao\" (a + o), \"à\" (a + a, с краза), \"aos\", \"às\". В Бразилии часто говорят и \"ir para\": \"vou para casa\". Примеры: \"Eu vou ao banco.\", \"Ela vai à praia no sábado.\""
+ },
+ "prep-de-do": {
+  "t": "De, do, da: принадлежность и происхождение",
+  "x": "\"de\" выражает принадлежность и происхождение и сливается с артиклями: \"do\", \"da\", \"dos\", \"das\". Окончания 's нет: \"o livro do João\", \"a casa da minha avó\". Перед именем без артикля \"de\" остаётся один: \"o carro de Maria\". Примеры: \"Este é o livro do João.\", \"O carro de Maria é azul.\""
+ },
+ "possessives": {
+  "t": "Притяжательные: meu, minha, seu",
+  "x": "\"meu\", \"minha\", \"meus\", \"minhas\" согласуются с предметом обладания, а не с владельцем. Бразильцы часто ставят артикль: \"o meu livro\". \"Seu\" может значить «ваш», «его» или «её», поэтому для ясности говорят \"dele\" или \"dela\". Примеры: \"Meu irmão é alto.\", \"Nossos amigos moram aqui.\""
+ },
+ "demonstratives": {
+  "t": "Указательные: este, esse, aquele",
+  "x": "\"este\" означает близко к говорящему, \"esse\" близко к собеседнику, \"aquele\" далеко от обоих. Они согласуются в роде и числе: \"esta\", \"essa\", \"aquela\". В речи бразильцы часто используют \"esse\" для обоих близких случаев. Примеры: \"Este livro é meu.\", \"Aquele homem é meu pai.\""
+ },
+ "numbers-1-20": {
+  "t": "Числа от 1 до 20",
+  "x": "\"um/uma, dois/duas, três, quatro, cinco, seis, sete, oito, nove, dez, onze, doze, treze, catorze, quinze, dezesseis, dezessete, dezoito, dezenove\". По роду меняются только 1 и 2: \"uma casa\", \"duas casas\". Сотни тоже согласуются. Примеры: \"Eu tenho três gatos.\", \"Ela tem quinze anos.\""
+ },
+ "telling-time": {
+  "t": "Который час",
+  "x": "Спрашивают \"Que horas são?\". Отвечают с \"ser\": \"É uma hora\" (ед. ч.), но \"São duas horas\" (мн. ч.). Добавьте \"e meia\" для половины и \"e quinze\" для четверти. Для времени действия используйте \"às\": \"às sete horas\", но \"à uma\". Примеры: \"São duas horas.\", \"Eu acordo às sete horas.\""
+ },
+ "days-months": {
+  "t": "Дни недели и месяцы",
+  "x": "По-португальски дни и месяцы пишутся со строчной: \"segunda-feira\", \"março\". Для месяцев употребляйте \"em\": \"em março\". \"Hoje é segunda-feira\" строится с \"ser\". Дни недели для привычек идут с артиклем: \"no sábado\", \"aos sábados\". Примеры: \"Hoje é segunda-feira.\", \"Meu aniversário é em março.\""
+ },
+ "prices": {
+  "t": "Цены: quanto custa?",
+  "x": "Спрашивайте \"Quanto custa?\" об одной вещи и \"Quanto custam?\" о нескольких; \"Quanto é?\" спрашивает общую сумму. Валюта \"real\", мн. ч. \"reais\": \"cem reais\". Говорите \"custa\" с существительным в ед. ч. и \"custam\" со мн. ч. Примеры: \"Quanto custa este café?\", \"Estes sapatos custam cem reais.\""
+ },
+ "adverbs-muito": {
+  "t": "Muito, pouco, bastante",
+  "x": "Перед глаголом или прилагательным \"muito\" неизменяемое наречие: \"Eu gosto muito\", \"muito bom\". Перед существительным это прилагательное, и оно согласуется: \"muita gente\", \"muitos livros\". \"Pouco\" и \"bastante\" ведут себя так же. Примеры: \"Ela fala pouco em aula.\", \"Tem muita gente aqui.\""
+ },
+ "gostar-de": {
+  "t": "Gostar de: нравиться",
+  "x": "\"gostar\" всегда требует \"de\": \"Eu gosto de pizza\". Сливается с артиклями: \"do filme\", \"da cidade\". Никогда не говорите \"gosto pizza\". Добавляйте \"muito\" после глагола: \"gosto muito de\". Примеры: \"Ela gosta do filme.\", \"Nós gostamos da cidade.\""
+ },
+ "subject-pronouns": {
+  "t": "Личные местоимения-подлежащие",
+  "x": "\"eu\", \"você\", \"nós\", \"vocês\", \"ele/ela\", \"eles/elas\". В Бразилии \"você\" обычное «ты/вы» и принимает форму глагола как у \"ele\": \"você fala\". \"Tu\" региональное. Местоимения можно опускать, так как подлежащее видно по окончанию. Примеры: \"Eu sou brasileiro.\", \"Vocês moram aqui?\""
+ },
+ "reflexive-routine": {
+  "t": "Возвратные глаголы: me levanto",
+  "x": "Возвратные глаголы используют \"me, te, se, nos, se\": \"Eu me levanto\", \"Ela se chama Ana\". В Бразилии местоимение обычно стоит перед глаголом. Многие действия распорядка дня возвратные: \"se deitar\", \"se vestir\". Примеры: \"Eu me levanto às sete.\", \"Nós nos encontramos às oito.\""
+ },
+ "imperative-affirmative": {
+  "t": "Утвердительное повелительное наклонение",
+  "x": "В Бразилии повелительное для \"você\" берёт форму сослагательного: из \"falar\" получаем \"fale\", из \"abrir\" \"abra\". Для \"vocês\" добавьте -m: \"falem\". Для вежливости добавьте \"por favor\". Местоимения ставьте после глагола: \"Diga-me\". Примеры: \"Abra a porta, por favor.\", \"Fale mais devagar.\""
+ },
+ "polite-request": {
+  "t": "Queria / gostaria: вежливые просьбы",
+  "x": "Чтобы вежливо попросить, используйте имперфект \"queria\" или условное \"gostaria de\": \"Eu queria um café\". \"Pode me dar um copo?\" тоже вежливо. С незнакомыми избегайте резкого \"Eu quero\". Примеры: \"Eu queria um café, por favor.\", \"Eu gostaria de uma água.\""
+ },
+ "near-future-ir": {
+  "t": "Ir + инфинитив: ближайшее будущее",
+  "x": "О том, что произойдёт, говорят с \"ir\" в настоящем + инфинитив: \"Eu vou estudar\", \"Ela vai viajar\". В речи это обычное будущее. Не вставляйте \"para\" между двумя глаголами. Примеры: \"Amanhã eu vou estudar.\", \"Nós vamos jantar fora.\""
+ },
+ "pret-ar": {
+  "t": "Pretérito perfeito: глаголы на -ar",
+  "x": "Простое прошедшее для завершённых действий. Окончания для -ar: -ei, -ou, -amos, -aram: \"falei\", \"falou\", \"falamos\", \"falaram\". Форма \"nós\" выглядит как настоящее, но употребляется с маркерами прошлого вроде \"ontem\". Примеры: \"Ontem eu falei com ela.\", \"Ela trabalhou muito ontem.\""
+ },
+ "gerund-progressive": {
+  "t": "Estar + герундий",
+  "x": "Бразильский португальский образует продолженное время с \"estar\" + герундий (-ndo): \"Eu estou falando\". Не используйте европейское \"estar a falar\". Окончания герундия: \"-ando\", \"-endo\", \"-indo\". Примеры: \"Ela está comendo agora.\", \"Nós estamos estudando português.\""
+ },
+ "tem-existence": {
+  "t": "Tem / há: наличие",
+  "x": "В Бразилии \"tem\" это обычный способ сказать «есть, имеется»: \"Tem um banco perto daqui\". Во мн. ч. не меняется. \"Há\" более формально. Отрицание: \"Não tem ninguém\". Примеры: \"Aqui tem muitas lojas.\", \"Não tem ninguém em casa.\""
+ },
+ "conj-e-mas-ou": {
+  "t": "E, mas, ou",
+  "x": "\"e\" значит «и», \"mas\" «но», \"ou\" «или». Не путайте \"mas\" с \"mais\" (больше). У \"ou\" нет ударения. Перед \"mas\" ставьте запятую: \"Quero ir, mas não posso\". Примеры: \"Eu gosto de chá e de café.\", \"Você quer café ou chá?\""
+ },
+ "comparative-mais-que": {
+  "t": "Mais ... do que: сравнение",
+  "x": "Сравнивайте с \"mais\" или \"menos\" + прилагательное + \"do que\" (или просто \"que\"): \"mais alto do que meu irmão\". Русское «выше, чем» передаётся как \"mais ... do que\". Перед числом употребляйте \"de\": \"mais de dez\". Примеры: \"Este livro é mais caro do que aquele.\", \"Eu sou mais alto do que meu irmão.\""
+ },
+ "pret-er-ir": {
+  "t": "Pretérito perfeito: глаголы на -er и -ir",
+  "x": "Окончания глаголов на -er и -ir: -i, -eu/-iu, -emos/-imos, -eram/-iram: \"comi\", \"comeu\", \"comemos\", \"comeram\"; \"parti\", \"partiu\", \"partimos\". Различаются только \"-eu\" и \"-iu\". Примеры: \"Ontem eu comi arroz e feijão.\", \"Ela partiu cedo.\""
+ },
+ "pret-ir-ser": {
+  "t": "Pretérito perfeito: ir и ser",
+  "x": "У \"ir\" и \"ser\" одна общая форма прошедшего: \"fui\", \"foi\", \"fomos\", \"foram\". Значение определяет контекст: \"Eu fui ao cinema\" (ходил) и \"Ele foi simpático\" (был). У \"foi\" нет ударения. Примеры: \"Ontem eu fui ao cinema.\", \"Nós fomos à praia no domingo.\""
+ },
+ "pret-fazer-ter": {
+  "t": "Pretérito perfeito: fazer, ter, estar",
+  "x": "Неправильные основы: \"fazer\" даёт \"fiz, fez, fizemos, fizeram\"; \"ter\" даёт \"tive, teve, tivemos, tiveram\"; \"estar\" даёт \"estive, esteve, estivemos\". Они следуют образцу на \"-e\" без ударений в 1-м лице. Примеры: \"Ontem eu fiz o jantar.\", \"Ela teve muito trabalho.\""
+ },
+ "imperfect": {
+  "t": "Pretérito imperfeito: прошлые привычки",
+  "x": "Имперфект описывает привычки, длящиеся ситуации в прошлом и описания. Окончания: -ar: -ava, -ava, -ávamos, -avam; -er/-ir: -ia, -ia, -íamos, -iam. Соответствует русскому «бывало, раньше делал» или «делал (в процессе)». Примеры: \"Meu avô contava histórias todas as noites.\", \"Nós morávamos perto da praia.\""
+ },
+ "imperfect-irregular": {
+  "t": "Имперфект: ser, ter, ir, vir, pôr",
+  "x": "В имперфекте неправильны только четыре глагола: \"ser\" (era, éramos), \"ter\" (tinha), \"vir\" (vinha) и \"pôr\" (punha). \"ir\" правильный: \"ia, íamos\". Обратите внимание на ударение в \"íamos\" и \"éramos\". Примеры: \"Eu era muito tímido.\", \"Ela tinha um cachorro grande.\""
+ },
+ "preterite-vs-imperfect": {
+  "t": "Perfeito и imperfeito в одном предложении",
+  "x": "Имперфект используйте для фона или длящегося действия, а перфект для завершённого события, которое его прерывает: \"Eu estava em casa quando você ligou\". Перфект также перечисляет завершённые шаги. Эти времена часто путают. Примеры: \"Enquanto ela cozinhava, ele leu o jornal.\", \"Choveu muito, mas nós saímos.\""
+ },
+ "ter-que-precisar": {
+  "t": "Ter que / precisar de",
+  "x": "\"ter que\" + инфинитив выражает обязанность: \"Eu tenho que estudar\". \"Precisar de\" + инфинитив или существительное значит «нуждаться». В Бразилии \"ter de\" более формально. Не опускайте \"que\". Примеры: \"Nós temos que sair agora.\", \"Você precisa descansar.\""
+ },
+ "dever-poder": {
+  "t": "Dever и poder",
+  "x": "\"dever\" + инфинитив даёт совет или сильное предположение: \"Você deve beber mais água\", \"Eles devem chegar às oito\". \"Poder\" даёт разрешение или возможность: \"Posso entrar?\". Не путайте \"dever\" с «быть должным», которое тоже существует с существительным. Примеры: \"Você deve beber mais água.\", \"Posso entrar?\""
+ },
+ "comparatives-irregular": {
+  "t": "Melhor, pior, maior, menor",
+  "x": "Четыре прилагательных неправильны: \"bom\" становится \"melhor\", \"mau\" становится \"pior\", \"grande\" становится \"maior\", \"pequeno\" становится \"menor\". Не говорите \"mais bom\" или \"mais grande\". Для второго члена сравнения используйте \"do que\". Примеры: \"Este restaurante é melhor do que aquele.\", \"Meu irmão é menor do que eu.\""
+ },
+ "superlative": {
+  "t": "Самый / наименее",
+  "x": "Используйте артикль + \"mais/menos\" + прилагательное: \"a mais inteligente\". \"De\" вводит группу: \"da turma\". С неправильными формами сохраняйте \"o melhor\", \"o pior\". Не повторяйте \"mais\" после артикля. Примеры: \"Ela é a mais inteligente da turma.\", \"Este é o melhor filme do ano.\""
+ },
+ "direct-object-pronouns": {
+  "t": "Местоимения-дополнения: me, te, nos",
+  "x": "\"me\", \"te\" и \"nos\" заменяют прямое дополнение «меня», «тебя» и «нас» и в Бразилии обычно стоят перед глаголом: \"Eu te amo\". С \"você\" многие бразильцы используют \"te\", а в более формальной речи говорят \"o/a\". Примеры: \"Ela me viu no mercado.\", \"Você nos ajudou muito.\""
+ },
+ "indirect-object": {
+  "t": "Косвенное дополнение: me, te, lhe, para ele",
+  "x": "\"me\" и \"te\" служат и косвенными дополнениями: \"Ela me deu um livro\". Для «ему/ей» бразильцы предпочитают \"para ele/ela\" вместо \"lhe\". Местоимение стоит перед глаголом или между \"ir\" и инфинитивом. Примеры: \"Eu vou escrever para ele.\", \"Você pode me emprestar a caneta?\""
+ },
+ "possessive-dele": {
+  "t": "Dele, dela, deles: принадлежность",
+  "x": "Чтобы избежать двусмысленности \"seu\", используйте \"de\" + местоимение: \"dele\", \"dela\", \"deles\", \"delas\". Оно стоит после существительного и согласуется с владельцем, а не с предметом: \"a casa dela\". Примеры: \"O carro dele é azul.\", \"A casa deles fica longe.\""
+ },
+ "por-vs-para": {
+  "t": "Por и para",
+  "x": "\"para\" указывает получателя, цель или направление: \"Este presente é para você\". \"Por\" указывает причину, обмен и движение через что-то: \"Obrigado por tudo\", \"passamos por Portugal\". Русское «за, для» может быть и тем и другим. Примеры: \"Este presente é para você.\", \"Nós viajamos por Portugal.\""
+ },
+ "prep-com-sem": {
+  "t": "Com и sem",
+  "x": "\"com\" значит «с», \"sem\" «без». Они употребляются с существительными или инфинитивом: \"sem fazer barulho\". \"Comigo\", \"contigo\", \"conosco\" особые формы с \"com\". Не ставьте артикль после \"sem\", если существительное общее. Примеры: \"Eu bebo café sem açúcar.\", \"Ela mora com os pais.\""
+ },
+ "ha-tempo": {
+  "t": "Há + время: длительность",
+  "x": "\"há\" + выражение времени значит «назад» или «уже (столько)»: \"há dois anos\". С настоящим выражает длительность: \"Eu moro aqui há dois anos\" (я живу здесь уже два года). С прошедшим значит «назад»: \"Cheguei há dois anos\". Примеры: \"Ela estuda português há muito tempo.\", \"Há três dias que não chove.\""
+ },
+ "porque": {
+  "t": "Porque / por que / por quê",
+  "x": "\"por que\" (два слова) начинает вопрос: \"Por que você está triste?\". \"Porque\" (одно слово) служит ответом: \"Porque estou cansado\". \"Por quê\" с ударением ставится в конце вопроса: \"Você saiu, por quê?\". \"Porquê\" существительное. Примеры: \"Eu estou cansado porque trabalhei muito.\", \"Por que você está triste?\""
+ },
+ "if-clause-simple": {
+  "t": "Se + настоящее время",
+  "x": "\"se\" + настоящее выражает реальное условие, а результат стоит в настоящем или ближайшем будущем: \"Se chover, eu fico em casa\". В Бразилии в придаточном с \"se\" используется будущее сослагательное. Для привычек подходит и настоящее время. Примеры: \"Se você estudar, vai passar.\", \"Se eu puder, eu ajudo.\""
+ },
+ "imperative-negative": {
+  "t": "Отрицательное повелительное наклонение",
+  "x": "Поставьте \"não\" перед формой сослагательного: \"Não fale alto\", \"Não coma tanto doce\". Для \"você\" отрицательная форма совпадает с утвердительной: это просто \"não\" + та же форма. Для \"vocês\": \"Não falem\". Примеры: \"Não abra a janela.\", \"Não fale alto aqui.\""
+ },
+ "ficar": {
+  "t": "Ficar: состояние, изменение и место",
+  "x": "У \"ficar\" много значений: «оставаться» (\"Eu fico em casa\"), «становиться» (\"Ela ficou feliz\") и «находиться» (\"O supermercado fica perto daqui\"). Для положения его часто употребляют вместо \"ser/estar\". Примеры: \"Ela ficou feliz com a notícia.\", \"O supermercado fica perto daqui.\""
+ },
+ "ja-ainda": {
+  "t": "Já, ainda, ainda não",
+  "x": "\"já\" значит «уже», а в вопросах «когда-либо, уже»: \"Você já comeu?\". \"Ainda\" значит «ещё», а \"ainda não\" «ещё не»: \"Ela ainda não chegou\". Они стоят перед глаголом. Примеры: \"Eu já terminei o trabalho.\", \"Ela ainda não chegou.\""
+ },
+ "degree-demais": {
+  "t": "Muito, demais, bem, bastante",
+  "x": "\"demais\" стоит после прилагательного или глагола и значит «слишком»: \"quente demais\". \"Muito\" ставится перед ним: \"muito quente\". \"Bem\" может значить «очень» (\"bem pequeno\"), а \"bastante\" «довольно». Не говорите \"muito demais\". Примеры: \"Este café está quente demais.\", \"Ela canta muito bem.\""
+ },
+ "all-each": {
+  "t": "Todo, toda, cada, todos",
+  "x": "\"todo dia\" значит «каждый день» (без артикля). \"Todo o dia\" значит «весь день». \"Cada\" неизменяемо и употребляется с ед. ч.: \"cada aluno\". \"Todos os alunos\" значит «все ученики». Примеры: \"Todo dia eu estudo.\", \"Todos os alunos chegaram.\""
+ },
+ "indefinites": {
+  "t": "Alguém, ninguém, algo, nada",
+  "x": "\"alguém\" значит «кто-то», \"ninguém\" «никто». \"algo\" значит «что-то», \"nada\" «ничто». После глагола используйте двойное отрицание: \"Não vi ninguém\", \"Não tem nada\". Перед глаголом \"não\" не нужно. Примеры: \"Alguém está na porta.\", \"Não tem nada na geladeira.\""
+ },
+ "relative-que": {
+  "t": "Относительное местоимение: que",
+  "x": "\"que\" связывает существительное с придаточным и заменяет людей или предметы, подлежащее или дополнение: \"o livro que eu li\". Не повторяйте местоимение-дополнение (\"o livro que eu li ele\" неверно). Никогда не опускайте \"que\", как иногда делают в английском. Примеры: \"A casa que eles compraram é grande.\", \"Eu conheço a moça que mora aqui.\""
+ },
+ "relative-onde": {
+  "t": "Onde / em que: место",
+  "x": "\"onde\" значит «где, в котором» и связывает с местом: \"a cidade onde eu nasci\". Альтернатива \"em que\" работает так же: \"a casa em que moro\". \"Onde\" не используется для времени. Примеры: \"O restaurante onde jantamos é caro.\", \"Esta é a cidade onde eu nasci.\""
+ },
+ "polite-poderia": {
+  "t": "Poderia, gostaria: вежливость",
+  "x": "Условные \"poderia\" и \"gostaria\" смягчают просьбу: \"Poderia me ajudar, por favor?\". Имперфект \"podia\" тоже часто звучит в речи. Эти формы звучат уважительнее, чем \"pode\". Примеры: \"Eu gostaria de reservar uma mesa.\", \"Podia repetir, por favor?\""
+ },
+ "doer-sentir": {
+  "t": "Doer и sentir",
+  "x": "\"doer\" значит «болеть» и согласуется с тем, что болит: \"Minha cabeça dói\", \"Meus pés doem\". Человек не является подлежащим. \"Sentir\" значит «чувствовать»: \"Eu sinto dor nas costas\". Обратите внимание: \"eu sinto\". Примеры: \"Minha cabeça dói.\", \"Meus pés doem muito.\""
+ },
+ "weather": {
+  "t": "Погода: está, faz",
+  "x": "\"está\" используйте для состояния: \"Está chovendo\", \"Está nublado\". Для температуры и солнца используйте \"faz\": \"Faz frio\", \"Faz calor\", \"Faz sol\". Глагол остаётся в ед. ч. Для будущего используйте \"vai fazer\". Примеры: \"Hoje está chovendo.\", \"Faz muito frio no inverno.\""
+ },
+ "dates": {
+  "t": "Даты: день, месяц и год",
+  "x": "Говорите \"dia\" + количественное числительное + \"de\" + месяц: \"dia cinco de maio\". Первое число выражается через \"primeiro\": \"dia primeiro de maio\". Годы называют одним числом: \"mil novecentos e noventa\". Для года употребляйте \"em\". Примеры: \"Hoje é dia cinco de maio.\", \"Eu nasci em mil novecentos e noventa.\""
+ },
+ "too-also": {
+  "t": "Também, tampouco, nem",
+  "x": "\"também\" значит «тоже, также»: \"Eu também gosto\". \"Também não\" значит «тоже нет»: \"Eu também não\". \"Nem\" значит «даже не» или «ни»: \"Eles nem telefonaram\". Не используйте одно \"também\" для отрицательного согласия. Примеры: \"Eu também gosto de música.\", \"Ela não come carne e eu também não.\""
+ },
+ "as-as": {
+  "t": "Tão ... quanto: равенство",
+  "x": "Равных сравнивайте с \"tão\" + прилагательное + \"quanto\" (или \"como\"): \"tão alta quanto eu\". С глаголами или существительными используйте \"tanto ... quanto\": \"Eu falo tanto quanto ela\". \"Tanto\" согласуется с существительным. Примеры: \"Ela é tão alta quanto eu.\", \"Este livro é tão bom quanto o outro.\""
+ },
+ "no-na-contractions": {
+  "t": "Num, numa, nesse, naquele",
+  "x": "\"em\" сливается с артиклями и указательными: \"num\" (em + um), \"numa\", \"nesse\" (em + esse), \"naquele\" (em + aquele), \"neste\". Эти слияния обязательны в обычном письме. Примеры: \"Ele mora num apartamento pequeno.\", \"A chave está nessa gaveta.\""
+ },
+ "pelo-pela": {
+  "t": "Pelo, pela (por + o/a)",
+  "x": "\"por\" + \"o/a/os/as\" сливается в \"pelo\", \"pela\", \"pelos\", \"pelas\". Значит «через», «по» или «ради»: \"pelo parque\". Пишется одним словом, без апострофа. Примеры: \"Eu passo pelo parque todo dia.\", \"Obrigado pelo presente.\""
+ },
+ "vocabulary-family": {
+  "t": "Семья и профессии",
+  "x": "Основные слова: \"pai, mãe, irmão, irmã, avô, avó, tio, tia, primo, prima\". После \"ser\" перед профессией артикля нет: \"Meu pai é engenheiro\". Многие профессии меняются по роду: \"professor, professora\". Примеры: \"Minha irmã estuda medicina.\", \"O irmão do meu pai é meu tio.\""
+ },
+ "pret-com-ser-estar": {
+  "t": "Foi / era / esteve",
+  "x": "В прошедшем \"ser\" и \"estar\" сохраняют то же различие: \"O filme foi muito bom\" (завершённое событие), \"Estava muito frio\" (длящееся состояние), \"Eu estive doente\" (завершённый период). Для фоновых описаний используйте имперфект. Примеры: \"Ontem estava muito frio.\", \"Eu estive doente semana passada.\""
+ },
+ "stative-gostava": {
+  "t": "Gostava / queria: состояния в прошлом",
+  "x": "Для чувств, желаний и предпочтений в прошлом по-португальски используют имперфект: \"Eu gostava de futebol\", \"Ela queria ser médica\". Это длящиеся состояния, а не события. Сравните с перфектом \"quis\" («захотел и попытался»), у которого другой смысл. Примеры: \"Eu gostava de jogar futebol.\", \"Nós preferíamos o campo.\""
+ },
+ "pronoun-ele-ela-object": {
+  "t": "Ele / ela после глагола",
+  "x": "В повседневной бразильской речи \"ele\" и \"ela\" заменяют \"o/a\" в роли дополнения: \"Eu vi ela\". На письме предпочитают \"Eu a vi\". \"A gente\" тоже встречается как дополнение: \"chamou a gente\". Это разговорный стиль. Примеры: \"Você conhece ele?\", \"Ela chamou a gente para jantar.\""
+ },
+ "a-gente": {
+  "t": "A gente: мы",
+  "x": "В речи \"a gente\" значит «мы» и берёт глагол в 3-м лице ед. ч.: \"A gente vai\". Это менее формально, чем \"nós\". Форма дополнения \"a gente\", возвратная \"se\": \"A gente se vê\". Примеры: \"A gente vai ao cinema hoje.\", \"A gente mora perto da praia.\""
+ },
+ "future-simple": {
+  "t": "Простое будущее время",
+  "x": "Простое будущее добавляет окончания ко всему инфинитиву: \"farei\", \"chegarão\", \"viajaremos\". Оно встречается на письме и в формальной речи; в повседневной речи чаще \"ir\" + инфинитив. Окончания: -ei, -á, -emos, -ão. Примеры: \"Amanhã eu farei o relatório.\", \"Nós viajaremos em julho.\""
+ },
+ "conditional": {
+  "t": "Условное наклонение: futuro do pretérito",
+  "x": "Добавьте -ia, -ia, -íamos, -iam к инфинитиву: \"compraria\". Используется для вежливых желаний, гипотез и будущего в прошедшем: \"Ela disse que viria\". Неправильные основы: \"faria\", \"diria\", \"traria\". Примеры: \"Eu compraria uma casa se tivesse dinheiro.\", \"Nós iríamos à praia se fizesse sol.\""
+ },
+ "present-subjunctive": {
+  "t": "Presente do subjuntivo",
+  "x": "Сослагательное наклонение стоит после глаголов желания, сомнения, эмоции и необходимости с \"que\": \"Espero que você venha\". Образуется от основы формы \"eu\": глаголы на -ar берут -e, остальные -a. Неправильные: \"seja\", \"tenha\", \"vá\". Примеры: \"Eu quero que ela fale comigo.\", \"É importante que nós estudemos mais.\""
+ },
+ "subjunctive-talvez": {
+  "t": "Talvez + сослагательное",
+  "x": "\"talvez\" («может быть») требует сослагательного, когда стоит перед глаголом: \"Talvez ele venha\". После глагола возможен изъявительный, но реже. То же верно для \"quem sabe\". Примеры: \"Talvez nós saiamos mais cedo.\", \"Talvez ela tenha razão.\""
+ },
+ "subjunctive-quando": {
+  "t": "Quando / assim que + будущее сослагательное",
+  "x": "После \"quando\" или \"assim que\" для будущего события используйте будущее сослагательное: \"Quando eu tiver tempo\". Изъявительное только для прошлых или привычных событий. Примеры: \"Assim que ele chegar, começamos.\", \"Quando vocês vierem, vamos jantar.\""
+ },
+ "imperfect-subjunctive": {
+  "t": "Imperfeito do subjuntivo: se eu tivesse",
+  "x": "Образуйте его от формы \"eles\" перфекта: отбросьте -ram и добавьте -sse: \"tiveram\" даёт \"tivesse\". Стоит после \"se\" в гипотезах и сочетается с условным: \"Se eu tivesse tempo, eu viajaria\". Примеры: \"Se ela soubesse, ela diria.\", \"Se nós pudéssemos, iríamos.\""
+ },
+ "present-perfect": {
+  "t": "Pretérito perfeito composto: tenho feito",
+  "x": "\"ter\" в настоящем + причастие выражает действия, повторяющиеся или длящиеся до настоящего момента: \"Eu tenho estudado muito\". Для единичных завершённых событий не используется: говорите \"Eu estudei ontem\". Примеры: \"Ela tem trabalhado demais.\", \"Nós temos viajado bastante.\""
+ },
+ "past-perfect": {
+  "t": "Mais-que-perfeito composto",
+  "x": "\"ter\" в имперфекте + причастие: \"tinha saído\". Помещает действие раньше другого прошлого события: \"Eu já tinha saído quando ele ligou\". Заменяет формальное \"saíra\". Примеры: \"Ela tinha terminado o trabalho.\", \"Nós já tínhamos comido.\""
+ },
+ "passive-ser": {
+  "t": "Страдательный залог с ser",
+  "x": "Форма: \"ser\" + причастие, согласующееся с подлежащим: \"O livro foi escrito por ela\". Деятель вводится через \"por\". Время задаёт время \"ser\". Причастия согласуются: \"A casa foi vendida\". Примеры: \"A casa foi vendida ontem.\", \"Os alunos foram avisados ontem.\""
+ },
+ "passive-se": {
+  "t": "Страдательный залог с se",
+  "x": "\"se\" + глагол в 3-м лице даёт страдательный залог без деятеля: \"Vende-se casa\", \"Alugam-se quartos\". Глагол согласуется со следующим за ним существительным. Часто встречается на вывесках и в объявлениях. Примеры: \"Vende-se casa.\", \"Aqui fala-se português.\""
+ },
+ "personal-infinitive": {
+  "t": "Личный инфинитив",
+  "x": "Инфинитив может получать окончания, показывающие собственное подлежащее: \"para nós chegarmos\". Окончания: -, -es, -, -mos, -des, -em. Используется после предлогов и безличных выражений, когда подлежащее другое. Примеры: \"É melhor eles saírem logo.\", \"Antes de irmos, vamos pagar.\""
+ },
+ "gerund-adverbial": {
+  "t": "Герундий: способ и одновременность",
+  "x": "Герундий (-ndo) показывает, как или во время чего происходит действие: \"Ela estudou ouvindo música\". Используется и для последовательности: \"Chegando em casa, eu ligo\". Подлежащее то же, что у главного глагола. Примеры: \"Ele respondeu sorrindo.\", \"Ela estudou ouvindo música.\""
+ },
+ "relatives-cujo": {
+  "t": "Cujo, em que, o qual",
+  "x": "\"cujo\" значит «чей, которого» и согласуется со следующим существительным, а не с владельцем: \"o autor cujo livro li\". После \"cujo\" никогда не ставьте артикль. \"Em que\" и \"com quem\" требуют предлогов. Примеры: \"A casa em que moro é antiga.\", \"A moça com quem falei é médica.\""
+ },
+ "reported-speech": {
+  "t": "Косвенная речь",
+  "x": "Времена сдвигаются назад: \"Ele disse que estava cansado\" (из \"Estou cansado\"). Настоящее становится имперфектом, перфект становится плюсквамперфектом, будущее становится условным. Косвенные вопросы вводятся через \"se\": \"Eu perguntei se ela queria café\". Примеры: \"Ela falou que viria amanhã.\", \"Eu perguntei se ela queria café.\""
+ },
+ "clitic-placement": {
+  "t": "Место клитиков",
+  "x": "В Бразилии в речи местоимение обычно стоит перед глаголом: \"Eu te ligo\". После \"não\" оно тоже стоит перед глаголом: \"Não me diga isso\". С \"ir\" + инфинитив оно стоит перед инфинитивом: \"Vou te mandar\". Примеры: \"Eu te ligo amanhã.\", \"Vou te mandar uma mensagem.\""
+ },
+ "pronoun-o-a": {
+  "t": "Местоимения o, a, lo, la, no, na",
+  "x": "\"o\" и \"a\" заменяют прямое дополнение: \"Eu o vi\". После инфинитива на -r буква \"r\" отбрасывается и добавляется \"lo/la\": \"comprá-lo\". После окончаний на -m используется \"no/na\": \"viram-no\". Это формальный стиль. Примеры: \"Vou comprá-lo amanhã.\", \"Ela a convidou para a festa.\""
+ },
+ "contrast-embora": {
+  "t": "Embora, apesar de",
+  "x": "\"embora\" требует сослагательного: \"Embora chova, vamos sair\". \"Apesar de\" требует существительного или инфинитива: \"Apesar de estar cansado\". Оба значат «хотя» или «несмотря на». Примеры: \"Ela saiu, mesmo com chuva.\", \"Apesar de estar cansado, ele trabalhou.\""
+ },
+ "cause-ja-que": {
+  "t": "Já que, como, por causa de",
+  "x": "\"já que\" и \"como\" (в начале) вводят известную причину: \"Já que você está aqui\". \"Por causa de\" требует существительного: \"por causa da chuva\". \"Como\" перед глаголом значит «так как». Примеры: \"Ficamos em casa por causa da chuva.\", \"Como estava cansado, ele dormiu cedo.\""
+ },
+ "consequence-por-isso": {
+  "t": "Por isso, portanto, então",
+  "x": "Эти слова связывают результат с причиной: \"por isso\" («поэтому»), \"portanto\" («следовательно»), \"então\" («так что»). \"Logo\" тоже значит «следовательно»: \"Penso, logo existo\". Ставьте их после точки с запятой или запятой. Примеры: \"Estava chovendo; por isso ficamos em casa.\", \"Ele estudou muito, então passou.\""
+ },
+ "time-enquanto": {
+  "t": "Enquanto, até que, depois que",
+  "x": "\"enquanto\" значит «пока»: \"Ela lê enquanto o café esfria\". \"Até que\" и \"depois que\" требуют будущего сослагательного для будущих событий: \"até que você volte\", \"depois que terminar\". Примеры: \"Vou esperar até que você volte.\", \"Eu saio depois que terminar.\""
+ },
+ "purpose-para-que": {
+  "t": "Para que + сослагательное",
+  "x": "\"para que\" выражает цель при другом подлежащем и требует сослагательного: \"Eu falo devagar para que você entenda\". Если подлежащее то же, используйте \"para\" + инфинитив. \"A fim de que\" формально. Примеры: \"Ela estuda para passar na prova.\", \"Eu falo devagar para que você entenda.\""
+ },
+ "acabar-de": {
+  "t": "Acabar de + инфинитив",
+  "x": "\"acabar de\" + инфинитив значит «только что сделать»: \"Eu acabei de chegar\". Употребляется в настоящем или перфекте, без аналога английского «have just». Не опускайте \"de\". Примеры: \"Ela acabou de sair.\", \"Nós acabamos de almoçar.\""
+ },
+ "continuar-voltar-a": {
+  "t": "Continuar a, voltar a, deixar de",
+  "x": "\"continuar a\" значит «продолжать», \"voltar a\" «снова делать», \"deixar de\" «перестать»: \"Eu deixei de fumar\". Каждый требует инфинитива и предлога. В Бразилии \"continuar\" часто опускает и \"a\". Примеры: \"Ele voltou a trabalhar ontem.\", \"Ela continua a estudar de noite.\""
+ },
+ "ficar-participio": {
+  "t": "Ficar + причастие / прилагательное",
+  "x": "\"ficar\" + прилагательное или причастие показывает изменение состояния: \"Ela ficou surpresa\". Причастие согласуется с подлежащим. Значит «становиться», «оказаться». Примеры: \"A loja ficou fechada o dia todo.\", \"Eu fiquei preocupado com você.\""
+ },
+ "impersonal-haver": {
+  "t": "Безличный haver: havia, houve",
+  "x": "\"haver\" значит «есть, было» и остаётся в ед. ч.: \"Havia muita gente\", \"Houve um acidente\". Он не согласуется с существительным. Для фона используйте \"havia\", для событий \"houve\". В речи вместо них говорят \"tem\" и \"tinha\". Примеры: \"Ontem houve um acidente.\", \"Vai haver uma reunião amanhã.\""
+ },
+ "pronominal-verbs": {
+  "t": "Местоименные глаголы",
+  "x": "Некоторые глаголы всегда употребляются с местоимением: \"arrepender-se\", \"queixar-se\", \"esquecer-se de\". Местоимение согласуется с подлежащим: \"Eu me arrependi\". Эти глаголы часто требуют предлога. Примеры: \"Ela se queixou do barulho.\", \"Nós nos esquecemos da hora.\""
+ },
+ "imperative-subjunctive": {
+  "t": "Повелительное наклонение с você / vocês",
+  "x": "Повелительное для \"você\" и \"vocês\" берётся из настоящего сослагательного: \"venha\", \"façam\", \"diga\". Добавьте \"por favor\" для смягчения. В Бразилии форму \"tu\" не используют. Примеры: \"Venha cá, por favor.\", \"Façam silêncio!\""
+ },
+ "the-more": {
+  "t": "Quanto mais ... mais",
+  "x": "\"quanto mais ... mais\" значит «чем больше ... тем больше»: \"Quanto mais eu estudo, mais eu aprendo\". \"Quanto menos\" наоборот. Не добавляйте \"o\", как в английском «the». Примеры: \"Quanto mais cedo, melhor.\", \"Quanto menos tempo, mais pressa.\""
+ },
+ "superlative-absolute": {
+  "t": "Абсолютная превосходная степень: -íssimo",
+  "x": "Добавьте -íssimo к прилагательному для значения «очень»: \"gostoso\" даёт \"gostosíssimo\", \"difícil\" даёт \"dificílimo\". Оно согласуется: \"-íssima\", \"-íssimos\". У многих неправильные корни: \"simpático\" даёт \"simpaticíssimo\". Примеры: \"Este bolo é gostosíssimo.\", \"A prova foi dificílima.\""
+ },
+ "diminutives": {
+  "t": "Уменьшительные и увеличительные",
+  "x": "\"-inho/-inha\" делают предмет маленьким или милым: \"cachorrinho\", \"casinha\". \"-ão\" делает большим: \"carrão\". Мн. ч. от \"-zinho\" это \"-zinhos\". Они же выражают привязанность. Примеры: \"Eu tenho um cachorrinho.\", \"Ele comprou um carrão.\""
+ },
+ "ir-vir-trazer-levar": {
+  "t": "Ir, vir, trazer, levar",
+  "x": "\"ir\" значит идти прочь, \"vir\" идти к говорящему. \"levar\" значит унести, \"trazer\" принести сюда: \"Pode trazer o livro?\". \"Vir\" неправильный: \"eu venho\", \"você vem\". Примеры: \"Eu vou levar minha mãe ao médico.\", \"Venha para cá, por favor.\""
+ },
+ "opinion-acho-que": {
+  "t": "Мнение: acho que",
+  "x": "\"acho que\" + изъявительное выражает мнение: \"Eu acho que ele tem razão\". \"Na minha opinião\" ещё один способ. Выражение \"Concordar com\" требует \"com\": \"Concordo com você\". При отрицании \"não acho que\" используйте сослагательное. Примеры: \"Na minha opinião, o filme é bom.\", \"Concordo com você.\""
+ },
+ "apologies": {
+  "t": "Извинения и вежливость",
+  "x": "\"Desculpe\" (или \"desculpa\") извиняет, \"com licença\" значит «разрешите», а \"sinto muito\" выражает сожаление. \"Obrigado\" согласуется с говорящим: женщина говорит \"obrigada\". Для просьб используйте \"por favor\". Примеры: \"Desculpe o atraso.\", \"Com licença, posso passar?\""
+ },
+ "future-subjunctive-se": {
+  "t": "Se + будущее сослагательное",
+  "x": "\"se\" + будущее сослагательное даёт открытое условие в будущем: \"Se você quiser, eu ajudo\". Форма образуется от основы перфекта \"eles\": \"quiseram\" даёт \"quiser\". Примеры: \"Se ele vier, eu aviso.\", \"Se nós pudermos, vamos.\""
+ },
+ "preposition-regency": {
+  "t": "Глагол + предлог",
+  "x": "У глаголов закреплённые предлоги: \"depender de\", \"pensar em\", \"sonhar com\", \"gostar de\", \"precisar de\". Они отличаются от русских: «думать о» это \"pensar em\". Предлог сливается с артиклями. Примеры: \"Isso depende de você.\", \"Eu penso em você.\""
+ },
+ "ser-vs-estar-adjectives": {
+  "t": "Ser и estar с прилагательными",
+  "x": "Одно и то же прилагательное меняет значение: \"Ele é chato\" (он по природе скучный), \"Ele está chato hoje\" (сегодня он надоедает). \"A sopa está fria\" (сейчас). Для текущего состояния используйте \"estar\". Примеры: \"Ele é muito chato.\", \"A sopa está fria.\""
+ },
+ "expressions-time": {
+  "t": "Faz tempo, há muito, já faz",
+  "x": "\"faz\" или \"há\" + время + \"que\" показывает длительность: \"Faz dois anos que eu moro aqui\". \"Já faz uma hora que espero\" подчёркивает её. \"Há pouco tempo\" значит «недавно». В речи чаще используется \"Faz\". Примеры: \"Ela saiu há pouco tempo.\", \"Já faz uma hora que espero.\""
+ },
+ "obligation-it-is-necessary": {
+  "t": "É preciso que / é necessário",
+  "x": "\"É preciso\" и \"é necessário\" + инфинитив выражают общую необходимость: \"É necessário chegar cedo\". С \"que\" используйте сослагательное: \"É preciso que você estude\". Оба выражения безличные. Примеры: \"É preciso que você estude.\", \"É preciso que nós saibamos o endereço.\""
+ },
+ "imperfect-subj-wishes": {
+  "t": "Se eu fosse; желания",
+  "x": "Имперфект сослагательного выражает нереальные желания и условия: \"Se eu fosse rico\". \"Eu queria que ele estivesse aqui\". \"Quem me dera\" значит «если бы». Сочетается с условным. Примеры: \"Se eu fosse rico, viajaria o mundo.\", \"Eu queria que ele estivesse aqui.\""
+ },
+ "future-subjunctive-quando": {
+  "t": "Будущее сослагательное",
+  "x": "Используется после \"quando\", \"se\", \"quem\", \"assim que\" для открытых будущих событий: \"Quando eu for a Lisboa\". Образуется от основы перфекта \"eles\" + -r: \"fizeram\" даёт \"fizer\". Примеры: \"Se você fizer isso, vai se arrepender.\", \"Quem quiser pode sair.\""
+ },
+ "future-perfect": {
+  "t": "Будущее совершенное: terei feito",
+  "x": "\"ter\" в будущем + причастие показывает действие, завершённое до некоторого момента в будущем: \"terei chegado\". В речи говорят \"vou ter feito\" или используют простое будущее. Примеры: \"Quando você voltar, ela já terá saído.\", \"Daqui a um ano nós teremos terminado o curso.\""
+ },
+ "conditional-perfect": {
+  "t": "Условное совершенное: teria feito",
+  "x": "\"ter\" в условном + причастие выражает нереальные результаты в прошлом: \"teria passado\". Сочетается с \"se\" + плюсквамперфектом сослагательного: \"Se eu tivesse estudado, teria passado\". Примеры: \"Ela teria vindo se soubesse.\", \"Nós teríamos chegado cedo sem o trânsito.\""
+ },
+ "subjunctive-perfect": {
+  "t": "Перфект сослагательного: tenha feito",
+  "x": "\"ter\" в настоящем сослагательном + причастие: \"tenha feito\". Стоит после глаголов надежды, сомнения или эмоции о завершённом событии: \"Espero que ele tenha chegado\". Примеры: \"Duvido que ela tenha dito isso.\", \"Talvez eles tenham esquecido.\""
+ },
+ "concessive-ainda-que": {
+  "t": "Ainda que, mesmo que",
+  "x": "\"ainda que\" и \"mesmo que\" требуют сослагательного и значат «даже если» или «хотя»: \"Ainda que chova, eu vou\". \"Por mais que\" значит «как бы ни». Примеры: \"Mesmo que ele peça, eu não aceito.\", \"Por mais que tente, não consigo.\""
+ },
+ "conditional-desde-que": {
+  "t": "Desde que, caso, contanto que",
+  "x": "Эти условия требуют сослагательного: \"desde que\" («при условии, что»), \"caso\" («на случай, если»), \"contanto que\" («при условии, что»). \"Caso\" всегда с сослагательным: \"Caso chova\". Примеры: \"Eu vou, desde que você venha também.\", \"Eu ajudo, contanto que você me avise.\""
+ },
+ "temporal-subj": {
+  "t": "Assim que, logo que, sempre que",
+  "x": "\"assim que\", \"logo que\", \"sempre que\" связывают события во времени. При значении будущего используйте сослагательное: \"Assim que eu chegar\". Для привычек используйте настоящее: \"sempre que me vê\". Примеры: \"Ele sorri sempre que me vê.\", \"Eu aviso logo que souber de algo.\""
+ },
+ "consecutive-tao-que": {
+  "t": "Tão ... que, de modo que",
+  "x": "\"tão\" + прилагательное + \"que\" выражает следствие: \"tão cansado que dormiu\". \"Tanto\" + существительное или глагол работает так же: \"tanto que\". \"De modo que\" может требовать сослагательного для цели. Примеры: \"Estava tão cansado que dormiu em pé.\", \"Choveu tanto que a rua alagou.\""
+ },
+ "reported-tenses": {
+  "t": "Времена в косвенной речи",
+  "x": "Если вводящий глагол в прошедшем, сдвигайте время: настоящее в имперфект, перфект в плюсквамперфект, будущее в условное. \"Ela afirmou que tinha terminado\". Глаголы вроде \"afirmar\" и \"garantir\" вводят утверждение. Примеры: \"Ele garantiu que iria ajudar.\", \"Eu disse que precisava de um tempo.\""
+ },
+ "relative-prepositions": {
+  "t": "Предлоги + относительное местоимение",
+  "x": "Предлог стоит перед относительным словом: \"de quem\", \"com quem\", \"em que\", \"por onde\", \"sobre o qual\". Для людей после предлога одного \"Que\" недостаточно. Примеры: \"A pessoa de quem falei chegou.\", \"Esta é a rua por onde passamos.\""
+ },
+ "clitics-formal": {
+  "t": "Формальные клитики: ênclise и mesóclise",
+  "x": "В формальном письме местоимение стоит после глагола через дефис (\"ênclise\"): \"Entregaram-nos\". В будущем и условном оно ставится внутрь глагола (\"mesóclise\"): \"Dir-lhe-ei\". В речи это редкость. Примеры: \"Dir-lhe-ei a verdade.\", \"Fazê-lo-emos amanhã.\""
+ },
+ "personal-infinitive-b2": {
+  "t": "Личный инфинитив подробнее",
+  "x": "Используйте спрягаемый инфинитив, когда подлежащее отличается от подлежащего главного глагола, или для ясности: \"sem eles saberem\". Он берёт -mos, -em и т. д. Часто стоит после предлогов: \"depois de terem terminado\". Примеры: \"Saímos sem eles saberem.\", \"É possível nós chegarmos antes.\""
+ },
+ "double-participles": {
+  "t": "Двойные причастия",
+  "x": "У некоторых глаголов два причастия: правильное (\"aceitado\") с \"ter/haver\" и краткое (\"aceito\") с \"ser/estar\": \"O pedido foi aceito\". Другие: \"entregue\", \"pego\", \"ganho\". Примеры: \"O pedido foi aceito pela empresa.\", \"Elas foram pegas pela chuva.\""
+ },
+ "crase": {
+  "t": "Crase: à, às",
+  "x": "\"à\" это слияние \"a\" (предлог) + \"a\" (артикль). Ставьте его перед существительными женского рода, когда уместно \"ir a\" или подобное: \"Vou à escola\". Перед часами: \"às oito\". Не перед существительными мужского рода и не перед глаголами. Проверка: замените мужским существительным и посмотрите, появится ли \"ao\". Примеры: \"Ela chegou às oito horas.\", \"Refiro-me àquela reunião.\""
+ },
+ "verb-agreement": {
+  "t": "Согласование глагола",
+  "x": "Глагол согласуется с подлежащим в лице и числе. \"A maioria dos alunos\" допускает глагол в ед. или мн. ч. \"Fazer\" и \"haver\" стоят в ед. ч., когда речь о времени: \"Faz dois anos\". С \"a gente\" используйте ед. ч. Примеры: \"A maioria dos alunos chegou cedo.\", \"Os alunos chegaram atrasados.\""
+ },
+ "noun-agreement": {
+  "t": "Согласование: meio, bastante, só",
+  "x": "\"meio\" как наречие неизменяемо: \"Ela está meio cansada\". Как прилагательное \"meia\" согласуется: \"duas e meia\". \"Bastante\" как прилагательное согласуется: \"bastantes pessoas\". \"Só\" значит «только». Примеры: \"Há bastantes pessoas aqui.\", \"São duas e meia.\""
+ },
+ "idioms": {
+  "t": "Идиомы",
+  "x": "Идиомы устойчивы и не переводятся слово в слово: \"estar com a cabeça nas nuvens\" (витать в облаках), \"uma mão na roda\" (большая помощь), \"pagar o pato\" (отвечать за других). Учите их целиком. Примеры: \"Ele estava com a cabeça nas nuvens.\", \"Foi uma mão na roda.\""
+ },
+ "discourse-markers": {
+  "t": "Дискурсивные маркеры",
+  "x": "\"aliás\" добавляет мысль «кстати», \"então\" возобновляет или завершает, \"né\" просит согласия (разговорное), \"mas\" противопоставляет. Они организуют речь. \"Valeu a pena\" значит «оно того стоило». Примеры: \"Aliás, você viu o jogo ontem?\", \"Foi difícil, mas valeu a pena.\""
+ },
+ "cleft-e-que": {
+  "t": "Выделение: é que, foi ... que",
+  "x": "\"é que\" добавляет акцент или объяснение: \"Eu não vou, é que estou cansado\". \"Foi ... que\" выделяет один элемент: \"Foi ele que me avisou\". Глагол \"ser\" может менять время. Примеры: \"Foi ele que me avisou.\", \"É aqui que eu moro.\""
+ },
+ "se-apassivador": {
+  "t": "Se: страдательное и неопределённо-личное",
+  "x": "\"se\" + глагол может быть страдательным (глагол согласуется с существительным: \"Vendem-se casas\") или неопределённо-личным с предложными глаголами (глагол остаётся в ед. ч.: \"Precisa-se de funcionários\"). Примеры: \"Precisa-se de funcionários.\", \"Vive-se bem aqui.\""
+ },
+ "linking-verbs": {
+  "t": "Глаголы-связки",
+  "x": "\"tornar-se\", \"parecer\", \"permanecer\", \"ficar\" связывают подлежащее с дополнением и берут прилагательные или существительные. Дополнение согласуется с подлежащим: \"Elas permaneceram caladas\". Примеры: \"Ela tornou-se médica.\", \"Ele parece cansado.\""
+ },
+ "aspectual-vir-gerund": {
+  "t": "Vir / ir / andar + герундий",
+  "x": "\"vir\" + герундий показывает действие, идущее до настоящего момента: \"vem crescendo\". \"ir\" + герундий показывает постепенное изменение: \"vão subindo\". \"andar\" + герундий показывает повторяющееся или привычное состояние: \"anda estudando\". Примеры: \"A economia vem crescendo.\", \"Ela anda estudando muito.\""
+ },
+ "formal-comparison": {
+  "t": "Формальное сравнение",
+  "x": "Латинские сравнительные берут \"a\", а не \"que\" или \"do que\": \"superior a\", \"inferior a\", \"anterior a\", \"posterior a\". С артиклем получается \"ao\", \"à\". Примеры: \"Este resultado é superior ao anterior.\", \"O custo foi inferior ao previsto.\""
+ },
+ "probability": {
+  "t": "Вероятность",
+  "x": "\"deve estar\" выражает вероятное предположение: \"Ele deve estar em casa\". \"Pode ser que\" требует сослагательного: \"Pode ser que chova\". \"Parece que\" требует изъявительного. Примеры: \"Ele deve estar em casa.\", \"Parece que vai chover.\""
+ },
+ "regret-lamento": {
+  "t": "Lamento que, tomara que",
+  "x": "\"lamento que\" и \"tomara que\" требуют сослагательного: \"Lamento que você não tenha vindo\". \"Tomara que dê tudo certo\" выражает надежду. \"Queria ter\" + причастие выражает сожаление. Примеры: \"Tomara que dê tudo certo.\", \"Eu queria ter ido à festa.\""
+ },
+ "correlation-tanto": {
+  "t": "Tanto ... quanto; não só ... mas também",
+  "x": "\"tanto ... quanto\" значит «и ... и»: \"Tanto ele quanto ela vieram\". \"Não só ... mas também\" значит «не только ... но и». С \"tanto ... quanto\" глагол стоит во мн. ч. Примеры: \"Não só estuda, mas também trabalha.\", \"Ela fala tanto inglês quanto francês.\""
+ },
+ "contrast-enquanto": {
+  "t": "Enquanto (противопоставление), ao passo que",
+  "x": "\"enquanto\" может противопоставлять два факта: \"Ele gosta de praia, enquanto ela prefere montanha\". \"Ao passo que\" более формально. \"Uns ... outros\" значит «одни ... другие». Примеры: \"Eu trabalho, ao passo que ele descansa.\", \"Uns gostam, outros não.\""
+ },
+ "even-if-mesmo": {
+  "t": "Mesmo + герундий / mesmo assim",
+  "x": "\"mesmo assim\" значит «всё равно, тем не менее»: \"Estava doente, mas mesmo assim foi trabalhar\". \"Mesmo\" + прилагательное или герундий значит «даже будучи»: \"Mesmo cansado\". \"Porém\" формальное «однако». Примеры: \"Mesmo cansado, ele continuou.\", \"Chovia, porém saímos.\""
+ },
+ "formal-register": {
+  "t": "Формальный регистр",
+  "x": "Официальные письма начинаются с \"Prezado senhor\" или \"Prezada senhora\" и заканчиваются \"Atenciosamente\". Используйте \"agradeço desde já\". Избегайте сокращений вроде \"pra\" и \"né\". Примеры: \"Prezado senhor, escrevo para solicitar informações.\", \"Atenciosamente, Maria Silva.\""
+ },
+ "colloquial-informal": {
+  "t": "Разговорная речь",
+  "x": "В речи \"para\" превращается в \"pra\", \"está\" в \"tá\", а \"cadê\" значит «где». \"Né\" это разговорная частица. Избегайте их в формальном письме и на экзаменах, где \"para\" и \"está\" пишутся полностью. \"Cadê\" чисто бразильское слово. Примеры: \"Cadê meu celular?\", \"Ele vai pra casa agora.\""
+ },
+ "verbs-of-saying": {
+  "t": "Глаголы речи",
+  "x": "\"afirmar\", \"declarar\", \"sugerir\", \"negar\" передают речь с \"que\" или инфинитивом. \"Sugerir que\" требует сослагательного: \"sugeriu que fôssemos\". \"Negar\" + инфинитив: \"negaram ter dito\". Примеры: \"O ministro afirmou que não haverá aumento.\", \"Ela sugeriu que fôssemos embora.\""
+ },
+ "cause-devido-a": {
+  "t": "Devido a, graças a, em virtude de",
+  "x": "\"devido a\" и \"em virtude de\" дают формальные причины, \"graças a\" даёт положительную причину. Они берут именную группу, где \"a/de\" сливаются: \"devido à chuva\". Примеры: \"O voo atrasou devido à chuva.\", \"Graças a você, tudo deu certo.\""
+ },
+ "result-de-forma-que": {
+  "t": "De forma que, com isso, assim",
+  "x": "\"de forma que\" вводит результат (изъявительное) или цель (сослагательное). \"Com isso\" и \"assim\" связывают следствия: \"Trabalhou duro; assim, conseguiu a vaga\". Примеры: \"Ele estudou, de forma que passou.\", \"Perdi o ônibus, com isso cheguei tarde.\""
+ },
+ "condition-salvo": {
+  "t": "A menos que, salvo se, exceto",
+  "x": "\"a menos que\" требует сослагательного: \"a menos que chova\". \"Salvo\" (с \"se\" или существительным) и \"exceto\" значат «кроме» и берут существительные или \"se\". Сравните \"exceto\", которое никогда не требует сослагательного. Примеры: \"Eu vou, a menos que chova muito.\", \"Todos saíram, exceto ele.\""
+ },
+ "adverbs-ly": {
+  "t": "Наречия на -mente",
+  "x": "Добавьте \"-mente\" к женской форме прилагательного: \"claro\" даёт \"claramente\", \"rápido\" даёт \"rapidamente\". В ряду только последнее наречие получает \"-mente\". Примеры: \"Ela falou claramente.\", \"Infelizmente, não posso ir.\""
+ },
+ "pres-irregular-sair-ver": {
+  "t": "Неправильные глаголы в настоящем: sair, ver, vir, dar",
+  "x": "Частые неправильные: \"sair\" (saio, sai), \"ver\" (vejo, vê, vemos), \"vir\" (venho, vem), \"dar\" (dou, dá, damos). Следите за ударением в \"vê\" и \"dá\". Примеры: \"Eu saio de casa às sete.\", \"Nós damos aulas de inglês.\""
+ },
+ "pres-irregular-dizer-pedir": {
+  "t": "Неправильные глаголы в настоящем: dizer, pedir, saber, pôr",
+  "x": "\"dizer\" (digo, diz), \"pedir\" (peço, pede), \"saber\" (sei, sabe), \"pôr\" (ponho, põe). Обратите внимание на седиль в \"peço\" и тильду в \"põe\". Формы \"nós\" правильные: \"dizemos\", \"pedimos\". Примеры: \"Eu digo a verdade.\", \"Eu não sei a resposta.\""
+ },
+ "adjective-position": {
+  "t": "Место прилагательного",
+  "x": "Большинство прилагательных стоят после существительного: \"carro vermelho\". Некоторые могут стоять перед ним с изменением оттенка или значения: \"uma boa professora\", \"uma grande cidade\". \"Bom\" и \"grande\" часто стоят впереди. Примеры: \"Eu tenho um carro vermelho.\", \"Ela é uma boa professora.\""
+ },
+ "quantifiers-algum": {
+  "t": "Algum, nenhum, vários, muitos",
+  "x": "\"algum\" значит «некоторый» и согласуется: \"alguns amigos\". \"Nenhum\" значит «никакой, ни один» и употребляется с \"não\" после глагола: \"Não tenho nenhum problema\". \"Vários\" и \"muitos\" стоят во мн. ч. Примеры: \"Eu tenho alguns amigos no Brasil.\", \"Vários alunos chegaram atrasados.\""
+ },
+ "indirect-lhe": {
+  "t": "Lhe и para + лицо",
+  "x": "\"lhe\" формальное косвенное местоимение «ему/ей/вам»: \"Eu lhe dei o recado\". В Бразилии чаще \"para ele/ela\". \"Nos\" и \"me\" тоже подходят. Примеры: \"Nós vamos mandar uma carta para ela.\", \"Ele nos contou a verdade.\""
+ },
+ "saber-conhecer": {
+  "t": "Saber и conhecer",
+  "x": "\"saber\" значит знать факты или уметь что-то делать: \"Eu sei nadar\". \"Conhecer\" значит быть знакомым с человеком или местом: \"Eu conheço essa cidade\", \"Você conhece a Ana?\". Не используйте \"saber\" для людей. Примеры: \"Eu conheço essa cidade.\", \"Eu sei nadar.\""
+ },
+ "emotion-subjunctive": {
+  "t": "Эмоции + сослагательное",
+  "x": "После глаголов чувства и сомнения при другом подлежащем используйте сослагательное: \"Fico feliz que você esteja aqui\", \"Tenho medo que ele perca o voo\". \"Duvidar que\" работает так же. Примеры: \"Fico feliz que você esteja aqui.\", \"Duvido que ela saiba a resposta.\""
+ },
+ "if-i-were-you": {
+  "t": "Se eu fosse você...",
+  "x": "Давайте совет с \"se eu fosse você\" + условное: \"Se eu fosse você, aceitaria\". \"No seu lugar\" значит «на вашем месте». Придаточное с \"se\" берёт имперфект сослагательного. Примеры: \"Se eu fosse você, não iria.\", \"Eu, no seu lugar, faria o mesmo.\""
+ },
+ "perception-verbs": {
+  "t": "Ver / ouvir + инфинитив",
+  "x": "После \"ver\", \"ouvir\" и \"sentir\" используется местоимение-дополнение + инфинитив: \"Eu vi ela chegar\". Инфинитив неизменяемый или личный: \"Ouvi eles cantarem\". Примеры: \"Ele me viu sair.\", \"Ouvi eles cantarem.\""
+ },
+ "impersonal-se": {
+  "t": "Безличное se",
+  "x": "\"se\" + глагол в 3-м лице ед. ч. выражает обобщённое подлежащее: \"Vive-se bem aqui\", \"Come-se bem aqui\". Глагол остаётся в ед. ч. Не используйте с прямым дополнением: это уже страдательный залог. Примеры: \"Aqui trabalha-se muito.\", \"Fala-se muito de futebol.\""
+ },
+ "adverb-frequency": {
+  "t": "Sempre, nunca, às vezes, quase",
+  "x": "\"sempre\" значит всегда, \"nunca\" никогда, \"às vezes\" иногда, \"quase\" почти. \"Nunca\" перед глаголом не требует \"não\": \"Ela nunca chega atrasada\". После глагола используйте \"não ... nunca\". Примеры: \"Eu sempre tomo café de manhã.\", \"Às vezes eu vou de bicicleta.\""
+ },
+ "estar-participle": {
+  "t": "Estar + причастие",
+  "x": "\"estar\" + причастие показывает результат действия и согласуется с подлежащим: \"A porta está fechada\". Сравните \"ser\" + причастие для самого действия. Примеры: \"As contas já estão pagas.\", \"O trabalho estava terminado.\""
+ },
+ "noun-clauses": {
+  "t": "Придаточные подлежащные: é importante que",
+  "x": "Безличные выражения необходимости, возможности и вероятности требуют \"que\" + сослагательное: \"É importante que você chegue cedo\". \"É provável que\" и \"é possível que\" тоже требуют сослагательного. Примеры: \"É possível que ela esteja doente.\", \"É provável que eles venham.\""
+ },
+ "reported-questions": {
+  "t": "Косвенные вопросы",
+  "x": "Косвенные вопросы «да/нет» вводятся через \"se\": \"Ele perguntou se eu queria ajuda\". Вопросы с вопросительным словом сохраняют его: \"Ela quis saber onde eu morava\". Порядок слов как в утверждении. Примеры: \"Ela quis saber onde eu morava.\", \"Eu não sei quando ele chega.\""
+ },
+ "ao-inves-de": {
+  "t": "Em vez de, ao invés de",
+  "x": "\"em vez de\" значит «вместо»: \"em vez de sair\". \"Ao invés de\" значит «наоборот, в противоположность» и более формально, хотя многие используют его как «вместо». Оба берут инфинитив. \"Preferir ... a ...\" сравнивает. Примеры: \"Ele estudou em vez de sair.\", \"Ela prefere café a chá.\""
+ }
+}

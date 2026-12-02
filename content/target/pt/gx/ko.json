@@ -1,0 +1,682 @@
+{
+ "ser-identity": {
+  "t": "Ser: 신분과 직업",
+  "x": "\"ser\"는 신분, 직업, 국적, 변하지 않는 특징을 말할 때 쓰는 '~이다'예요: \"eu sou\", \"você é\", \"nós somos\", \"eles são\". 직업 앞에는 관사를 쓰지 않아요: \"Ela é médica\"이고 \"uma médica\"가 아니에요. 이 경우에 \"estar\"를 쓰면 안 돼요. 예: \"Eu sou estudante.\", \"Ela é médica.\""
+ },
+ "ser-origin": {
+  "t": "Ser + de: 출신",
+  "x": "어디 출신인지 말할 때는 \"ser\" + \"de\"를 써요: \"Eu sou do Brasil\", \"Ela é de Lisboa\". 나라 이름은 \"de\"가 관사와 합쳐져요: \"do Brasil\", \"da Argentina\", \"dos Estados Unidos\". 도시 이름에는 보통 관사가 없어요. 물을 때는 \"De onde você é?\"라고 해요. 예: \"Eu sou do Brasil.\", \"Eles são da Argentina.\""
+ },
+ "estar-location": {
+  "t": "Estar: 위치",
+  "x": "\"estar\"는 사물이나 사람이 지금 어디에 있는지 말해요: \"eu estou\", \"você está\", \"nós estamos\", \"eles estão\". 고정된 위치라도 위치는 이 동사로 말해요. \"em\"과 함께 쓰여요: \"na mesa\", \"em casa\". 질문은 \"Onde você está?\"예요. 예: \"O livro está na mesa.\", \"Meus pais estão em casa.\""
+ },
+ "estar-state": {
+  "t": "Estar: 상태와 감정",
+  "x": "\"estar\"는 일시적인 상태와 감정을 나타내요: \"Eu estou cansado\", \"Ela está feliz\". 변하지 않는 특징은 \"ser\"와 비교해 보세요. 배고픔, 갈증, 추위, 두려움은 \"estar com\"을 써요: \"Nós estamos com fome\". 형용사는 주어에 맞춰 변해요. 예: \"Eu estou cansado hoje.\", \"Nós estamos com fome.\""
+ },
+ "ter-have": {
+  "t": "Ter: 소유",
+  "x": "\"ter\"는 '가지다'라는 뜻이에요: \"eu tenho\", \"você tem\", \"nós temos\", \"eles têm\" (복수에는 곡절 악센트가 있고 단수에는 없어요). 소유와 가족을 나타내요. 부정은 \"Eu não tenho carro\"예요. 예: \"Eu tenho dois irmãos.\", \"Ela tem um carro novo.\""
+ },
+ "ter-age": {
+  "t": "Ter: 나이",
+  "x": "포르투갈어는 나이를 \"ser\"가 아니라 \"ter\"(가지다)로 말해요: \"Meu irmão tem dez anos\". 물을 때는 \"Quantos anos você tem?\"라고 해요. 영어와 달리 \"anos\"라는 단어를 꼭 넣어요. 영어의 'I am 25'는 '나는 25년을 가지고 있다'가 되는 셈이에요. 예: \"Eu tenho vinte e cinco anos.\", \"Quantos anos você tem?\""
+ },
+ "definite-articles": {
+  "t": "정관사: o, a, os, as",
+  "x": "\"o\"(남성), \"a\"(여성), \"os\"와 \"as\"(복수)는 '그'라는 뜻이고 명사에 맞춰 변해요. 포르투갈어는 소유사와 일반적인 개념 앞에도 정관사를 써요: \"O meu irmão\", \"Eu gosto da música\". 영어처럼 빼지 마세요. 예: \"O livro está aqui.\", \"As meninas estão na escola.\""
+ },
+ "indefinite-articles": {
+  "t": "부정관사: um, uma",
+  "x": "\"um\"(남성)과 \"uma\"(여성)는 '하나의'라는 뜻이에요. 복수 \"uns\"와 \"umas\"는 '몇몇의'라는 뜻이에요. 새로운 대상을 소개할 때 쓰죠: \"Eu tenho um cachorro\". \"em\" 뒤에서는 합쳐져요: \"num\", \"numa\". 예: \"Ela comprou uma bolsa.\", \"Ele mora em uma cidade pequena.\""
+ },
+ "gender-agreement": {
+  "t": "성 일치",
+  "x": "모든 명사는 남성 아니면 여성이고, 관사와 형용사가 여기에 맞아야 해요. -o로 끝나는 명사는 대부분 남성, -a로 끝나는 명사는 대부분 여성이에요: \"o carro novo\", \"a casa bonita\". -o로 끝나는 형용사는 -a로 바뀌고, -e나 -l로 끝나는 형용사는 형태가 하나예요: \"grande\", \"azul\". \"o mapa\", \"a mão\" 같은 예외에 주의하세요. 예: \"A casa é bonita.\", \"O carro é novo.\""
+ },
+ "plural-s": {
+  "t": "복수형: -s, -es, -ões",
+  "x": "모음 뒤에는 -s를 붙여요: \"livro, livros\". r, z, s 뒤에는 -es를 붙여요: \"flor, flores\"; \"lugar, lugares\". -ão로 끝나는 단어는 제각각이에요: \"mão, mãos\", \"pão, pães\", \"lição, lições\". -l로 끝나는 단어는 모양이 바뀌어요: \"animal, animais\". 관사와 형용사도 복수가 돼요. 예: \"Eu tenho dois livros.\", \"Ela comprou três flores.\""
+ },
+ "pres-ar": {
+  "t": "현재형: -ar 동사",
+  "x": "-ar를 떼고 -o, -a, -amos, -am을 붙여요: \"falar\"는 \"eu falo\", \"você fala\", \"nós falamos\", \"eles falam\"이 돼요. 습관과 사실을 말할 때 쓰고, 가까운 현재에도 써요: \"Ela trabalha num banco\". 예: \"Eu falo português.\", \"Nós estudamos à noite.\""
+ },
+ "pres-er": {
+  "t": "현재형: -er 동사",
+  "x": "-er를 떼고 -o, -e, -emos, -em을 붙여요: \"comer\"는 \"eu como\", \"você come\", \"nós comemos\", \"eles comem\"이 돼요. \"beber\", \"aprender\", \"vender\"도 같은 패턴이에요. \"-emos\"를 -ar 동사의 \"-amos\"와 헷갈리지 마세요. 예: \"Eu como arroz todo dia.\", \"Nós aprendemos português.\""
+ },
+ "pres-ir": {
+  "t": "현재형: -ir 동사",
+  "x": "-ir를 떼고 -o, -e, -imos, -em을 붙여요: \"abrir\"는 \"eu abro\", \"você abre\", \"nós abrimos\", \"eles abrem\"이 돼요. -er 동사와 다른 건 \"nós\" 형태(\"-imos\")뿐이에요. 어간이 바뀌는 동사도 있어요: \"eu durmo\". 예: \"Eu abro a janela.\", \"Ela parte cedo.\""
+ },
+ "pres-ir-irregular": {
+  "t": "Ir: 현재형",
+  "x": "\"ir\"는 '가다'라는 뜻의 불규칙 동사예요: \"eu vou\", \"você vai\", \"nós vamos\", \"eles vão\". 방향에는 \"a\"를 써요: \"vou ao mercado\", \"vai à escola\". 말할 때 \"ir\" + \"em\"은 틀린 표현이에요. \"ir a\"나 \"ir para\"라고 하세요. 예: \"Eu vou ao mercado.\", \"Ela vai à escola de ônibus.\""
+ },
+ "pres-fazer": {
+  "t": "Fazer: 현재형",
+  "x": "\"fazer\"는 '하다', '만들다'라는 뜻이에요: \"eu faço\"(세디유가 있어요), \"você faz\", \"nós fazemos\", \"eles fazem\". 날씨와 시간 표현에도 나와요: \"faz frio\", \"faz dois anos\". 예: \"Eu faço café todas as manhãs.\", \"O que você faz aos domingos?\""
+ },
+ "pres-poder": {
+  "t": "Poder: 현재형",
+  "x": "\"poder\"는 '~할 수 있다', '~해도 된다'라는 뜻이에요: \"eu posso\", \"você pode\", \"nós podemos\", \"eles podem\". 뒤에 오는 동사는 원형 그대로 써요: \"Posso entrar?\". 능력, 허락, 정중한 부탁을 나타내요. 예: \"Eu posso ajudar você.\", \"Nós podemos sair agora.\""
+ },
+ "pres-querer": {
+  "t": "Querer: 현재형",
+  "x": "\"querer\"는 '원하다'라는 뜻이에요: \"eu quero\", \"você quer\", \"nós queremos\", \"eles querem\". 명사나 동사 원형과 함께 써요: \"Eu quero um copo de água\", \"Ela quer viajar\". 공손하게 말할 때는 \"queria\"를 쓰세요(정중한 부탁 참고). 예: \"Eu quero um copo de água.\", \"Nós queremos comer pizza.\""
+ },
+ "negation-nao": {
+  "t": "부정: não",
+  "x": "\"não\"를 동사 앞에 놓아요: \"Eu não gosto de café\". 영어의 'do' 같은 조동사는 없어요. 이중 부정이 자연스러워요: \"Eu não vi ninguém\", \"Não tem nada\". 짧은 대답은 \"Não, obrigado\"예요. 예: \"Ela não trabalha hoje.\", \"Nós não temos tempo.\""
+ },
+ "yes-no-questions": {
+  "t": "예/아니요 의문문",
+  "x": "평서문의 어순을 유지하고 억양을 올리거나 \"?\"를 붙여요: \"Você fala inglês?\". 도치도 조동사도 필요 없어요. 말할 때 \"né?\"를 덧붙여도 돼요. 대답은 동사로 해요: \"Falo, sim\" 또는 \"Não falo\". 예: \"Você mora em São Paulo?\", \"Vocês gostam de música?\""
+ },
+ "question-words": {
+  "t": "의문사: o que, onde, quem",
+  "x": "\"o que\"는 '무엇', \"onde\"는 '어디', \"quem\"은 '누구'예요. 문장 맨 앞에 와요: \"Onde você mora?\", \"O que você quer comer?\". 질문 끝에서는 \"o que\"가 \"o quê\"가 돼요. \"Quem\"은 복수에서도 변하지 않아요. 예: \"Quem é aquele homem?\", \"Onde você está?\""
+ },
+ "question-words-2": {
+  "t": "의문사: quando, como, por que, quanto",
+  "x": "\"quando\"는 '언제', \"como\"는 '어떻게', \"por que\"는 '왜', \"quanto\"는 '얼마'예요. \"Quanto\"는 명사에 맞춰 변해요: \"quantas horas\". 질문에서 \"por que\"는 두 단어로 써요: \"Por que você chora?\". 대답은 \"porque\"로 해요. 예: \"Quando é a sua festa?\", \"Como você se chama?\""
+ },
+ "prep-em": {
+  "t": "Em, no, na: 장소",
+  "x": "\"em\"은 '~에', '~에서'라는 뜻이에요. 관사와 합쳐져요: \"no\"(em + o), \"na\"(em + a), \"nos\", \"nas\". \"Eu moro em São Paulo\"처럼 도시 이름 앞에는 관사가 없어요. 대부분의 나라와 장소에는 \"no\"나 \"na\"를 써요: \"no Brasil\". 예: \"O gato está no jardim.\", \"Ela trabalha na escola.\""
+ },
+ "prep-a-ao": {
+  "t": "A, ao, à: 방향",
+  "x": "\"ir\"와 함께 목적지에는 \"a\"를 써요: \"vou a São Paulo\". 관사 앞에서는 합쳐져요: \"ao\"(a + o), \"à\"(a + a, 크라제), \"aos\", \"às\". 브라질에서는 \"ir para\"도 흔해요: \"vou para casa\". 예: \"Eu vou ao banco.\", \"Ela vai à praia no sábado.\""
+ },
+ "prep-de-do": {
+  "t": "De, do, da: 소유와 출신",
+  "x": "\"de\"는 소유와 출신을 나타내고 관사와 합쳐져요: \"do\", \"da\", \"dos\", \"das\". 's는 없어요: \"o livro do João\", \"a casa da minha avó\". 관사 없는 이름 앞에서는 \"de\"가 그대로 남아요: \"o carro de Maria\". 예: \"Este é o livro do João.\", \"O carro de Maria é azul.\""
+ },
+ "possessives": {
+  "t": "소유사: meu, minha, seu",
+  "x": "\"meu\", \"minha\", \"meus\", \"minhas\"는 소유하는 사람이 아니라 소유되는 물건에 맞춰 변해요. 브라질 사람들은 관사를 자주 붙여요: \"o meu livro\". \"Seu\"는 '당신의', '그의', '그녀의'가 모두 될 수 있어서, 분명하게 하려고 \"dele\"나 \"dela\"를 써요. 예: \"Meu irmão é alto.\", \"Nossos amigos moram aqui.\""
+ },
+ "demonstratives": {
+  "t": "지시사: este, esse, aquele",
+  "x": "\"este\"는 말하는 사람 가까이, \"esse\"는 듣는 사람 가까이, \"aquele\"는 둘 다에게서 먼 것을 가리켜요. 성과 수에 맞춰 변해요: \"esta\", \"essa\", \"aquela\". 브라질에서는 말할 때 가까운 두 경우 모두 \"esse\"를 쓰는 일이 많아요. 예: \"Este livro é meu.\", \"Aquele homem é meu pai.\""
+ },
+ "numbers-1-20": {
+  "t": "숫자 1~20",
+  "x": "\"um/uma, dois/duas, três, quatro, cinco, seis, sete, oito, nove, dez, onze, doze, treze, catorze, quinze, dezesseis, dezessete, dezoito, dezenove\". 1과 2만 성에 따라 변해요: \"uma casa\", \"duas casas\". 백 단위도 성에 맞춰요. 예: \"Eu tenho três gatos.\", \"Ela tem quinze anos.\""
+ },
+ "telling-time": {
+  "t": "시간 말하기",
+  "x": "\"Que horas são?\"라고 물어요. \"ser\"로 대답해요: \"É uma hora\"(단수), 하지만 \"São duas horas\"(복수). 30분은 \"e meia\", 15분은 \"e quinze\"를 붙여요. 특정 시각에는 \"às\"를 써요: \"às sete horas\", 단 \"à uma\"예요. 예: \"São duas horas.\", \"Eu acordo às sete horas.\""
+ },
+ "days-months": {
+  "t": "요일과 달",
+  "x": "포르투갈어에서 요일과 달 이름은 소문자예요: \"segunda-feira\", \"março\". 달에는 \"em\"을 써요: \"em março\". \"Hoje é segunda-feira\"에는 \"ser\"를 써요. 습관을 말할 때 요일에는 관사가 붙어요: \"no sábado\", \"aos sábados\". 예: \"Hoje é segunda-feira.\", \"Meu aniversário é em março.\""
+ },
+ "prices": {
+  "t": "가격: quanto custa?",
+  "x": "물건 하나는 \"Quanto custa?\", 여러 개는 \"Quanto custam?\"이라고 물어요. 총액은 \"Quanto é?\"로 물어요. 화폐는 \"real\", 복수는 \"reais\"예요: \"cem reais\". 단수 명사에는 \"custa\", 복수 명사에는 \"custam\"을 써요. 예: \"Quanto custa este café?\", \"Estes sapatos custam cem reais.\""
+ },
+ "adverbs-muito": {
+  "t": "Muito, pouco, bastante",
+  "x": "동사나 형용사 앞의 \"muito\"는 변하지 않는 부사예요: \"Eu gosto muito\", \"muito bom\". 명사 앞에서는 형용사라서 일치해요: \"muita gente\", \"muitos livros\". \"Pouco\"와 \"bastante\"도 같은 방식으로 써요. 예: \"Ela fala pouco em aula.\", \"Tem muita gente aqui.\""
+ },
+ "gostar-de": {
+  "t": "Gostar de: 좋아함",
+  "x": "\"gostar\"는 항상 \"de\"와 함께 써요: \"Eu gosto de pizza\". 관사와 합쳐져요: \"do filme\", \"da cidade\". \"gosto pizza\"라고 하면 안 돼요. 동사 뒤에 \"muito\"를 붙여요: \"gosto muito de\". 예: \"Ela gosta do filme.\", \"Nós gostamos da cidade.\""
+ },
+ "subject-pronouns": {
+  "t": "주격 대명사",
+  "x": "\"eu\", \"você\", \"nós\", \"vocês\", \"ele/ela\", \"eles/elas\". 브라질에서는 \"você\"가 일반적인 '당신/너'이고 동사는 \"ele\" 형태를 써요: \"você fala\". \"Tu\"는 일부 지역에서만 써요. 어미로 주어를 알 수 있어서 대명사는 생략할 수 있어요. 예: \"Eu sou brasileiro.\", \"Vocês moram aqui?\""
+ },
+ "reflexive-routine": {
+  "t": "재귀동사: me levanto",
+  "x": "재귀동사는 \"me, te, se, nos, se\"를 써요: \"Eu me levanto\", \"Ela se chama Ana\". 브라질에서는 대명사가 보통 동사 앞에 와요. 일상 행동 중에는 재귀동사가 많아요: \"se deitar\", \"se vestir\". 예: \"Eu me levanto às sete.\", \"Nós nos encontramos às oito.\""
+ },
+ "imperative-affirmative": {
+  "t": "긍정 명령문",
+  "x": "브라질에서 \"você\"에 대한 명령문은 접속법 형태를 써요: \"falar\"는 \"fale\", \"abrir\"는 \"abra\"가 돼요. \"vocês\"에는 -m을 붙여요: \"falem\". 공손하게 \"por favor\"를 덧붙여요. 브라질에서는 대명사를 보통 동사 앞에 놓아요: \"Diga-me\". 예: \"Abra a porta, por favor.\", \"Fale mais devagar.\""
+ },
+ "polite-request": {
+  "t": "Queria / gostaria: 정중한 부탁",
+  "x": "정중하게 부탁할 때는 불완료과거 \"queria\"나 조건법 \"gostaria de\"를 써요: \"Eu queria um café\". \"Pode me dar um copo?\"도 정중해요. 낯선 사람에게 퉁명스러운 \"Eu quero\"는 피하세요. 예: \"Eu queria um café, por favor.\", \"Eu gostaria de uma água.\""
+ },
+ "near-future-ir": {
+  "t": "Ir + 동사 원형: 가까운 미래",
+  "x": "앞으로 일어날 일은 현재형 \"ir\" + 동사 원형으로 말해요: \"Eu vou estudar\", \"Ela vai viajar\". 말할 때 가장 흔한 미래 표현이에요. 두 동사 사이에 \"para\"를 넣지 마세요. 예: \"Amanhã eu vou estudar.\", \"Nós vamos jantar fora.\""
+ },
+ "pret-ar": {
+  "t": "Pretérito perfeito: -ar 동사",
+  "x": "끝난 행동을 말하는 단순 과거예요. -ar 동사의 어미는 -ei, -ou, -amos, -aram이에요: \"falei\", \"falou\", \"falamos\", \"falaram\". \"nós\" 형태는 현재형과 같아 보이지만 \"ontem\" 같은 과거 표지와 함께 써요. 예: \"Ontem eu falei com ela.\", \"Ela trabalhou muito ontem.\""
+ },
+ "gerund-progressive": {
+  "t": "Estar + 제룬디오",
+  "x": "브라질 포르투갈어는 \"estar\" + 제룬디오(-ndo)로 진행형을 만들어요: \"Eu estou falando\". 유럽식 \"estar a falar\"는 쓰지 마세요. 제룬디오 어미는 \"-ando\", \"-endo\", \"-indo\"예요. 예: \"Ela está comendo agora.\", \"Nós estamos estudando português.\""
+ },
+ "tem-existence": {
+  "t": "Tem / há: 존재",
+  "x": "브라질에서는 '~이 있다'를 말할 때 일상적으로 \"tem\"을 써요: \"Tem um banco perto daqui\". 복수여도 변하지 않아요. \"Há\"는 더 격식 있는 표현이에요. 부정은 \"Não tem ninguém\"이에요. 예: \"Aqui tem muitas lojas.\", \"Não tem ninguém em casa.\""
+ },
+ "conj-e-mas-ou": {
+  "t": "E, mas, ou",
+  "x": "\"e\"는 '그리고', \"mas\"는 '그러나', \"ou\"는 '또는'이에요. \"mas\"를 \"mais\"(더)와 헷갈리지 마세요. \"ou\"에는 악센트가 없어요. \"mas\" 앞에는 쉼표를 써요: \"Quero ir, mas não posso\". 예: \"Eu gosto de chá e de café.\", \"Você quer café ou chá?\""
+ },
+ "comparative-mais-que": {
+  "t": "Mais ... do que: 비교",
+  "x": "\"mais\"나 \"menos\" + 형용사 + \"do que\"(또는 그냥 \"que\")로 비교해요: \"mais alto do que meu irmão\". 영어의 '-er than'은 \"mais ... do que\"가 돼요. 숫자 앞에서는 \"de\"를 써요: \"mais de dez\". 예: \"Este livro é mais caro do que aquele.\", \"Eu sou mais alto do que meu irmão.\""
+ },
+ "pret-er-ir": {
+  "t": "Pretérito perfeito: -er, -ir 동사",
+  "x": "-er, -ir 동사의 어미는 -i, -eu/-iu, -emos/-imos, -eram/-iram이에요: \"comi\", \"comeu\", \"comemos\", \"comeram\"; \"parti\", \"partiu\", \"partimos\". \"-eu\"와 \"-iu\"만 달라요. 예: \"Ontem eu comi arroz e feijão.\", \"Ela partiu cedo.\""
+ },
+ "pret-ir-ser": {
+  "t": "Pretérito perfeito: ir와 ser",
+  "x": "\"ir\"와 \"ser\"는 과거형이 같아요: \"fui\", \"foi\", \"fomos\", \"foram\". 문맥으로 구분해요: \"Eu fui ao cinema\"(갔다)와 \"Ele foi simpático\"(~였다). \"foi\"에는 악센트가 없어요. 예: \"Ontem eu fui ao cinema.\", \"Nós fomos à praia no domingo.\""
+ },
+ "pret-fazer-ter": {
+  "t": "Pretérito perfeito: fazer, ter, estar",
+  "x": "어간이 불규칙해요: \"fazer\"는 \"fiz, fez, fizemos, fizeram\", \"ter\"는 \"tive, teve, tivemos, tiveram\", \"estar\"는 \"estive, esteve, estivemos\"가 돼요. 1인칭에 악센트가 없는 \"-e\" 패턴을 따라요. 예: \"Ontem eu fiz o jantar.\", \"Ela teve muito trabalho.\""
+ },
+ "imperfect": {
+  "t": "Pretérito imperfeito: 과거의 습관",
+  "x": "불완료과거는 습관, 과거에 계속되던 상황, 묘사를 나타내요. 어미는 -ar: -ava, -ava, -ávamos, -avam; -er/-ir: -ia, -ia, -íamos, -iam이에요. 영어의 'used to'나 'was ...ing'에 해당해요. 예: \"Meu avô contava histórias todas as noites.\", \"Nós morávamos perto da praia.\""
+ },
+ "imperfect-irregular": {
+  "t": "불완료과거: ser, ter, ir, vir, pôr",
+  "x": "불완료과거에서 불규칙한 동사는 네 개뿐이에요: \"ser\"(era, éramos), \"ter\"(tinha), \"vir\"(vinha), \"pôr\"(punha). \"ir\"는 규칙적이에요: \"ia, íamos\". \"íamos\"와 \"éramos\"의 악센트에 주의하세요. 예: \"Eu era muito tímido.\", \"Ela tinha um cachorro grande.\""
+ },
+ "preterite-vs-imperfect": {
+  "t": "한 문장 안의 완료과거와 불완료과거",
+  "x": "배경이나 진행 중인 행동에는 불완료과거를, 그것을 끊고 들어오는 끝난 사건에는 완료과거를 써요: \"Eu estava em casa quando você ligou\". 완료과거는 끝난 단계를 나열할 때도 써요. 영어 화자는 둘을 자주 섞어 써요. 예: \"Enquanto ela cozinhava, ele leu o jornal.\", \"Choveu muito, mas nós saímos.\""
+ },
+ "ter-que-precisar": {
+  "t": "Ter que / precisar de",
+  "x": "\"ter que\" + 동사 원형은 의무를 나타내요: \"Eu tenho que estudar\". \"Precisar de\" + 동사 원형 또는 명사는 '필요하다'라는 뜻이에요. 브라질에서 \"ter de\"는 더 격식 있는 표현이에요. \"que\"를 빼먹지 마세요. 예: \"Nós temos que sair agora.\", \"Você precisa descansar.\""
+ },
+ "dever-poder": {
+  "t": "Dever와 poder",
+  "x": "\"dever\" + 동사 원형은 충고나 강한 추측을 나타내요: \"Você deve beber mais água\", \"Eles devem chegar às oito\". \"Poder\"는 허락이나 능력을 나타내요: \"Posso entrar?\". \"dever\"는 명사와 함께 '빚지다'라는 뜻도 있으니 헷갈리지 마세요. 예: \"Você deve beber mais água.\", \"Posso entrar?\""
+ },
+ "comparatives-irregular": {
+  "t": "Melhor, pior, maior, menor",
+  "x": "불규칙한 형용사가 네 개 있어요: \"bom\"은 \"melhor\", \"mau\"는 \"pior\", \"grande\"는 \"maior\", \"pequeno\"는 \"menor\"가 돼요. \"mais bom\"이나 \"mais grande\"라고 하면 안 돼요. 비교 대상 앞에는 \"do que\"를 써요. 예: \"Este restaurante é melhor do que aquele.\", \"Meu irmão é menor do que eu.\""
+ },
+ "superlative": {
+  "t": "가장 ~한 / 가장 덜 ~한",
+  "x": "관사 + \"mais/menos\" + 형용사를 써요: \"a mais inteligente\". \"De\"가 집단을 이끌어요: \"da turma\". 불규칙형은 \"o melhor\", \"o pior\"를 그대로 써요. 관사 뒤에 \"mais\"를 또 쓰지 마세요. 예: \"Ela é a mais inteligente da turma.\", \"Este é o melhor filme do ano.\""
+ },
+ "direct-object-pronouns": {
+  "t": "목적격 대명사: me, te, nos",
+  "x": "\"me\", \"te\", \"nos\"는 '나', '너', '우리'를 나타내는 직접 목적어를 대신하고, 브라질에서는 보통 동사 앞에 와요: \"Eu te amo\". \"você\"에 대해서는 많은 브라질 사람이 \"te\"를 쓰고, 더 격식 있게는 \"o/a\"를 써요. 예: \"Ela me viu no mercado.\", \"Você nos ajudou muito.\""
+ },
+ "indirect-object": {
+  "t": "간접 목적어: me, te, lhe, para ele",
+  "x": "\"me\"와 \"te\"는 간접 목적어로도 쓰여요: \"Ela me deu um livro\". '그에게/그녀에게'는 브라질 사람들이 \"lhe\"보다 \"para ele/ela\"를 더 좋아해요. 대명사는 동사 앞에 오거나 \"ir\"와 동사 원형 사이에 와요. 예: \"Eu vou escrever para ele.\", \"Você pode me emprestar a caneta?\""
+ },
+ "possessive-dele": {
+  "t": "Dele, dela, deles: 소유",
+  "x": "\"seu\"의 애매함을 피하려면 \"de\" + 대명사를 써요: \"dele\", \"dela\", \"deles\", \"delas\". 명사 뒤에 오고, 소유되는 물건이 아니라 소유자에 맞춰 변해요: \"a casa dela\". 예: \"O carro dele é azul.\", \"A casa deles fica longe.\""
+ },
+ "por-vs-para": {
+  "t": "Por와 para",
+  "x": "\"para\"는 받는 사람, 목적, 목적지를 나타내요: \"Este presente é para você\". \"Por\"는 원인, 교환, 통과를 나타내요: \"Obrigado por tudo\", \"passamos por Portugal\". 영어의 'for'는 둘 다 될 수 있어요. 예: \"Este presente é para você.\", \"Nós viajamos por Portugal.\""
+ },
+ "prep-com-sem": {
+  "t": "Com과 sem",
+  "x": "\"com\"은 '~와 함께', \"sem\"은 '~없이'예요. 명사나 동사 원형과 함께 써요: \"sem fazer barulho\". \"Comigo\", \"contigo\", \"conosco\"는 \"com\"이 들어간 특별한 형태예요. 일반적인 명사 앞의 \"sem\" 뒤에는 관사를 붙이지 않아요. 예: \"Eu bebo café sem açúcar.\", \"Ela mora com os pais.\""
+ },
+ "ha-tempo": {
+  "t": "Há + 시간: 기간",
+  "x": "\"há\" + 시간 표현은 '~ 전에' 또는 '~ 동안'이라는 뜻이에요: \"há dois anos\". 현재형과 쓰면 기간을 나타내요: \"Eu moro aqui há dois anos\"(2년째 여기 살고 있어요). 과거형과 쓰면 '~ 전에'라는 뜻이에요: \"Cheguei há dois anos\". 예: \"Ela estuda português há muito tempo.\", \"Há três dias que não chove.\""
+ },
+ "porque": {
+  "t": "Porque / por que / por quê",
+  "x": "\"por que\"(두 단어)는 질문을 시작해요: \"Por que você está triste?\". \"Porque\"(한 단어)는 대답이에요: \"Porque estou cansado\". 악센트가 있는 \"Por quê\"는 질문 끝에 써요: \"Você saiu, por quê?\". \"Porquê\"는 명사예요. 예: \"Eu estou cansado porque trabalhei muito.\", \"Por que você está triste?\""
+ },
+ "if-clause-simple": {
+  "t": "Se + 현재형",
+  "x": "\"se\" + 현재형은 실제 가능한 조건을 나타내고, 결과는 현재형이나 가까운 미래형이에요: \"Se chover, eu fico em casa\". 브라질에서 \"se\" 절은 미래 접속법을 써요. 습관에는 현재형도 괜찮아요. 예: \"Se você estudar, vai passar.\", \"Se eu puder, eu ajudo.\""
+ },
+ "imperative-negative": {
+  "t": "부정 명령문",
+  "x": "\"não\"를 접속법 형태 앞에 놓아요: \"Não fale alto\", \"Não coma tanto doce\". \"você\"의 부정 형태는 긍정과 같아요. 그냥 \"não\" + 그 형태예요. \"vocês\"는 \"Não falem\"이에요. 예: \"Não abra a janela.\", \"Não fale alto aqui.\""
+ },
+ "ficar": {
+  "t": "Ficar: 상태, 변화, 위치",
+  "x": "\"ficar\"는 뜻이 많아요: '머물다'(\"Eu fico em casa\"), '~이 되다'(\"Ela ficou feliz\"), '~에 위치하다'(\"O supermercado fica perto daqui\"). 위치를 말할 때 \"ser/estar\" 대신 자주 써요. 예: \"Ela ficou feliz com a notícia.\", \"O supermercado fica perto daqui.\""
+ },
+ "ja-ainda": {
+  "t": "Já, ainda, ainda não",
+  "x": "\"já\"는 '이미'이고, 질문에서는 '벌써'라는 뜻이에요: \"Você já comeu?\". \"Ainda\"는 '아직'이고, \"ainda não\"은 '아직 ~하지 않았다'예요: \"Ela ainda não chegou\". 동사 앞에 와요. 예: \"Eu já terminei o trabalho.\", \"Ela ainda não chegou.\""
+ },
+ "degree-demais": {
+  "t": "Muito, demais, bem, bastante",
+  "x": "\"demais\"는 형용사나 동사 뒤에 와서 '너무 많이'라는 뜻이에요: \"quente demais\". \"Muito\"는 앞에 와요: \"muito quente\". \"Bem\"은 '아주'라는 뜻도 되고(\"bem pequeno\"), \"bastante\"는 '꽤'라는 뜻이에요. \"muito demais\"라고 하면 안 돼요. 예: \"Este café está quente demais.\", \"Ela canta muito bem.\""
+ },
+ "all-each": {
+  "t": "Todo, toda, cada, todos",
+  "x": "\"todo dia\"는 '매일'이에요(관사 없음). \"Todo o dia\"는 '하루 종일'이에요. \"Cada\"는 변하지 않고 단수와 함께 써요: \"cada aluno\". \"Todos os alunos\"는 '모든 학생'이에요. 예: \"Todo dia eu estudo.\", \"Todos os alunos chegaram.\""
+ },
+ "indefinites": {
+  "t": "Alguém, ninguém, algo, nada",
+  "x": "\"alguém\"은 '누군가', \"ninguém\"은 '아무도'예요. \"algo\"는 '무언가', \"nada\"는 '아무것도'예요. 동사 뒤에서는 이중 부정을 써요: \"Não vi ninguém\", \"Não tem nada\". 동사 앞에서는 \"não\"가 필요 없어요. 예: \"Alguém está na porta.\", \"Não tem nada na geladeira.\""
+ },
+ "relative-que": {
+  "t": "관계대명사: que",
+  "x": "\"que\"는 명사를 절과 이어 주고, 사람이든 사물이든, 주어든 목적어든 다 가리켜요: \"o livro que eu li\". 목적어 대명사를 반복하지 마세요(\"o livro que eu li ele\"는 틀려요). 영어처럼 \"que\"를 생략하면 안 돼요. 예: \"A casa que eles compraram é grande.\", \"Eu conheço a moça que mora aqui.\""
+ },
+ "relative-onde": {
+  "t": "Onde / em que: 장소",
+  "x": "\"onde\"는 '어디'이고 장소와 이어줘요: \"a cidade onde eu nasci\". 대안인 \"em que\"도 똑같이 써요: \"a casa em que moro\". \"Onde\"는 시간에는 쓰지 않아요. 예: \"O restaurante onde jantamos é caro.\", \"Esta é a cidade onde eu nasci.\""
+ },
+ "polite-poderia": {
+  "t": "Poderia, gostaria: 공손함",
+  "x": "조건법 \"poderia\"와 \"gostaria\"는 부탁을 부드럽게 해요: \"Poderia me ajudar, por favor?\". 불완료과거 \"podia\"도 말할 때 자주 써요. 이 형태들은 \"pode\"보다 더 공손하게 들려요. 예: \"Eu gostaria de reservar uma mesa.\", \"Podia repetir, por favor?\""
+ },
+ "doer-sentir": {
+  "t": "Doer와 sentir",
+  "x": "\"doer\"는 '아프다'라는 뜻이고 아픈 부위에 맞춰 변해요: \"Minha cabeça dói\", \"Meus pés doem\". 사람이 주어가 아니에요. \"Sentir\"는 '느끼다'예요: \"Eu sinto dor nas costas\". \"eu sinto\"에 주의하세요. 예: \"Minha cabeça dói.\", \"Meus pés doem muito.\""
+ },
+ "weather": {
+  "t": "날씨: está, faz",
+  "x": "상태에는 \"está\"를 써요: \"Está chovendo\", \"Está nublado\". 기온과 햇빛에는 \"faz\"를 써요: \"Faz frio\", \"Faz calor\", \"Faz sol\". 동사는 단수로 써요. 미래에는 \"vai fazer\"를 써요. 예: \"Hoje está chovendo.\", \"Faz muito frio no inverno.\""
+ },
+ "dates": {
+  "t": "날짜: 일, 월, 연",
+  "x": "\"dia\" + 기수 + \"de\" + 월 순서로 말해요: \"dia cinco de maio\". 1일은 \"primeiro\"를 써요: \"dia primeiro de maio\". 연도는 하나의 숫자로 읽어요: \"mil novecentos e noventa\". 연도에는 \"em\"을 써요. 예: \"Hoje é dia cinco de maio.\", \"Eu nasci em mil novecentos e noventa.\""
+ },
+ "too-also": {
+  "t": "Também, tampouco, nem",
+  "x": "\"também\"은 '~도', '또한'이에요: \"Eu também gosto\". \"Também não\"은 '~도 아니다'예요: \"Eu também não\". \"Nem\"은 '~조차 ~않다' 또는 '~도 ~않다'예요: \"Eles nem telefonaram\". 부정에 동의할 때 \"também\"만 쓰면 안 돼요. 예: \"Eu também gosto de música.\", \"Ela não come carne e eu também não.\""
+ },
+ "as-as": {
+  "t": "Tão ... quanto: 동등 비교",
+  "x": "동등한 비교는 \"tão\" + 형용사 + \"quanto\"(또는 \"como\")로 해요: \"tão alta quanto eu\". 동사나 명사에는 \"tanto ... quanto\"를 써요: \"Eu falo tanto quanto ela\". \"Tanto\"는 명사에 맞춰 변해요. 예: \"Ela é tão alta quanto eu.\", \"Este livro é tão bom quanto o outro.\""
+ },
+ "no-na-contractions": {
+  "t": "Num, numa, nesse, naquele",
+  "x": "\"em\"은 관사와 지시사와 합쳐져요: \"num\"(em + um), \"numa\", \"nesse\"(em + esse), \"naquele\"(em + aquele), \"neste\". 일반적인 글에서는 이 축약이 필수예요. 예: \"Ele mora num apartamento pequeno.\", \"A chave está nessa gaveta.\""
+ },
+ "pelo-pela": {
+  "t": "Pelo, pela (por + o/a)",
+  "x": "\"por\" + \"o/a/os/as\"는 \"pelo\", \"pela\", \"pelos\", \"pelas\"로 합쳐져요. '~을 통해', '~로', '~을 위해'라는 뜻이에요: \"pelo parque\". 아포스트로피 없이 한 단어로 써요. 예: \"Eu passo pelo parque todo dia.\", \"Obrigado pelo presente.\""
+ },
+ "vocabulary-family": {
+  "t": "가족과 직업",
+  "x": "기본 단어: \"pai, mãe, irmão, irmã, avô, avó, tio, tia, primo, prima\". \"ser\" 뒤의 직업에는 관사가 없어요: \"Meu pai é engenheiro\". 직업은 성에 따라 바뀌는 경우가 많아요: \"professor, professora\". 예: \"Minha irmã estuda medicina.\", \"O irmão do meu pai é meu tio.\""
+ },
+ "pret-com-ser-estar": {
+  "t": "Foi / era / esteve",
+  "x": "과거에서도 \"ser\"와 \"estar\"의 구별은 그대로예요: \"O filme foi muito bom\"(끝난 사건), \"Estava muito frio\"(계속되던 상태), \"Eu estive doente\"(끝난 기간). 배경 묘사에는 불완료과거를 써요. 예: \"Ontem estava muito frio.\", \"Eu estive doente semana passada.\""
+ },
+ "stative-gostava": {
+  "t": "Gostava / queria: 과거의 상태",
+  "x": "과거의 감정, 바람, 취향은 포르투갈어에서 불완료과거로 말해요: \"Eu gostava de futebol\", \"Ela queria ser médica\". 사건이 아니라 계속되던 상태예요. 의미가 다른 완료과거 \"quis\"(해 보려 했고 원했다)와 비교해 보세요. 예: \"Eu gostava de jogar futebol.\", \"Nós preferíamos o campo.\""
+ },
+ "pronoun-ele-ela-object": {
+  "t": "동사 뒤의 ele / ela",
+  "x": "브라질의 일상 대화에서는 \"ele\"와 \"ela\"가 목적어로서 \"o/a\"를 대신해요: \"Eu vi ela\". 글에서는 \"Eu a vi\"를 선호해요. \"A gente\"도 목적어로 나와요: \"chamou a gente\". 이건 비격식 표현이에요. 예: \"Você conhece ele?\", \"Ela chamou a gente para jantar.\""
+ },
+ "a-gente": {
+  "t": "A gente: 우리",
+  "x": "말할 때 \"a gente\"는 '우리'라는 뜻이고 동사는 3인칭 단수를 써요: \"A gente vai\". \"nós\"보다 더 비격식이에요. 목적어 형태는 \"a gente\", 재귀 형태는 \"se\"예요: \"A gente se vê\". 예: \"A gente vai ao cinema hoje.\", \"A gente mora perto da praia.\""
+ },
+ "future-simple": {
+  "t": "단순 미래",
+  "x": "단순 미래는 동사 원형 전체에 어미를 붙여요: \"farei\", \"chegarão\", \"viajaremos\". 글과 격식 있는 말에 나오고, 일상 대화에서는 \"ir\" + 동사 원형이 더 흔해요. 어미는 -ei, -á, -emos, -ão예요. 예: \"Amanhã eu farei o relatório.\", \"Nós viajaremos em julho.\""
+ },
+ "conditional": {
+  "t": "조건법: futuro do pretérito",
+  "x": "동사 원형에 -ia, -ia, -íamos, -iam을 붙여요: \"compraria\". 공손한 바람, 가정, 과거에서 본 미래에 써요: \"Ela disse que viria\". 불규칙 어간: \"faria\", \"diria\", \"traria\". 예: \"Eu compraria uma casa se tivesse dinheiro.\", \"Nós iríamos à praia se fizesse sol.\""
+ },
+ "present-subjunctive": {
+  "t": "현재 접속법",
+  "x": "접속법은 바람, 의심, 감정, 필요를 나타내는 동사 뒤에 \"que\"와 함께 나와요: \"Espero que você venha\". \"eu\" 형태의 어간에서 만들어요: -ar 동사는 -e, 나머지는 -a를 붙여요. 불규칙: \"seja\", \"tenha\", \"vá\". 예: \"Eu quero que ela fale comigo.\", \"É importante que nós estudemos mais.\""
+ },
+ "subjunctive-talvez": {
+  "t": "Talvez + 접속법",
+  "x": "\"talvez\"(아마도)가 동사 앞에 오면 접속법을 써요: \"Talvez ele venha\". 동사 뒤에서는 직설법도 가능하지만 덜 흔해요. \"quem sabe\"도 마찬가지예요. 예: \"Talvez nós saiamos mais cedo.\", \"Talvez ela tenha razão.\""
+ },
+ "subjunctive-quando": {
+  "t": "Quando / assim que + 미래 접속법",
+  "x": "미래의 일을 말하는 \"quando\"나 \"assim que\" 뒤에는 미래 접속법을 써요: \"Quando eu tiver tempo\". 직설법은 과거나 습관적인 일에만 써요. 예: \"Assim que ele chegar, começamos.\", \"Quando vocês vierem, vamos jantar.\""
+ },
+ "imperfect-subjunctive": {
+  "t": "불완료 접속법: se eu tivesse",
+  "x": "완료과거 \"eles\" 형태에서 -ram을 떼고 -sse를 붙여 만들어요: \"tiveram\"은 \"tivesse\"가 돼요. 가정에서 \"se\" 뒤에 오고 조건법과 짝을 이뤄요: \"Se eu tivesse tempo, eu viajaria\". 예: \"Se ela soubesse, ela diria.\", \"Se nós pudéssemos, iríamos.\""
+ },
+ "present-perfect": {
+  "t": "Pretérito perfeito composto: tenho feito",
+  "x": "현재형 \"ter\" + 과거분사는 지금까지 반복되거나 계속되는 행동을 나타내요: \"Eu tenho estudado muito\". 한 번 끝난 사건에는 쓰지 않아요. \"Eu estudei ontem\"이라고 하세요. 예: \"Ela tem trabalhado demais.\", \"Nós temos viajado bastante.\""
+ },
+ "past-perfect": {
+  "t": "Mais-que-perfeito composto",
+  "x": "불완료과거 \"ter\" + 과거분사예요: \"tinha saído\". 다른 과거 사건보다 앞선 행동을 나타내요: \"Eu já tinha saído quando ele ligou\". 격식 있는 \"saíra\"를 대신해요. 예: \"Ela tinha terminado o trabalho.\", \"Nós já tínhamos comido.\""
+ },
+ "passive-ser": {
+  "t": "Ser를 쓴 수동태",
+  "x": "형태: \"ser\" + 주어에 일치하는 과거분사예요: \"O livro foi escrito por ela\". 행위자는 \"por\" 뒤에 와요. \"ser\"의 시제가 전체 시제를 정해요. 과거분사는 일치해요: \"A casa foi vendida\". 예: \"A casa foi vendida ontem.\", \"Os alunos foram avisados ontem.\""
+ },
+ "passive-se": {
+  "t": "Se를 쓴 수동태",
+  "x": "\"se\" + 3인칭 동사는 행위자 없는 수동태가 돼요: \"Vende-se casa\", \"Alugam-se quartos\". 동사는 뒤따르는 명사에 일치해요. 표지판과 광고에 흔해요. 예: \"Vende-se casa.\", \"Aqui fala-se português.\""
+ },
+ "personal-infinitive": {
+  "t": "인칭 부정사",
+  "x": "부정사에 어미를 붙여 자신의 주어를 나타낼 수 있어요: \"para nós chegarmos\". 어미: -, -es, -, -mos, -des, -em. 주어가 다를 때 전치사와 비인칭 표현 뒤에 써요. 예: \"É melhor eles saírem logo.\", \"Antes de irmos, vamos pagar.\""
+ },
+ "gerund-adverbial": {
+  "t": "제룬디오: 방식과 동시성",
+  "x": "제룬디오(-ndo)는 어떻게 또는 ~하면서 일이 일어나는지를 말해요: \"Ela estudou ouvindo música\". 순서를 나타내기도 해요: \"Chegando em casa, eu ligo\". 주어는 주동사와 같아요. 예: \"Ele respondeu sorrindo.\", \"Ela estudou ouvindo música.\""
+ },
+ "relatives-cujo": {
+  "t": "Cujo, em que, o qual",
+  "x": "\"cujo\"는 '그 ~의'라는 뜻이고 소유자가 아니라 뒤따르는 명사에 일치해요: \"o autor cujo livro li\". \"cujo\" 뒤에 관사를 쓰지 마세요. \"Em que\"와 \"com quem\"은 전치사를 취해요. 예: \"A casa em que moro é antiga.\", \"A moça com quem falei é médica.\""
+ },
+ "reported-speech": {
+  "t": "간접 화법",
+  "x": "시제가 한 단계 뒤로 가요: \"Ele disse que estava cansado\"(\"Estou cansado\"에서). 현재는 불완료과거, 완료과거는 대과거, 미래는 조건법이 돼요. 간접 의문문은 \"se\"를 써요: \"Eu perguntei se ela queria café\". 예: \"Ela falou que viria amanhã.\", \"Eu perguntei se ela queria café.\""
+ },
+ "clitic-placement": {
+  "t": "접어 대명사의 위치",
+  "x": "브라질에서는 말할 때 대명사가 보통 동사 앞에 와요: \"Eu te ligo\". \"não\" 뒤에서도 앞에 와요: \"Não me diga isso\". \"ir\" + 동사 원형에서는 부정사 앞에 와요: \"Vou te mandar\". 예: \"Eu te ligo amanhã.\", \"Vou te mandar uma mensagem.\""
+ },
+ "pronoun-o-a": {
+  "t": "대명사 o, a, lo, la, no, na",
+  "x": "\"o\"와 \"a\"는 직접 목적어를 대신해요: \"Eu o vi\". -r로 끝나는 부정사 뒤에서는 \"r\"을 떼고 \"lo/la\"를 붙여요: \"comprá-lo\". -m으로 끝나는 어미 뒤에서는 \"no/na\"를 써요: \"viram-no\". 이 형태는 격식 있는 표현이에요. 예: \"Vou comprá-lo amanhã.\", \"Ela a convidou para a festa.\""
+ },
+ "contrast-embora": {
+  "t": "Embora, apesar de",
+  "x": "\"embora\"는 접속법을 취해요: \"Embora chova, vamos sair\". \"Apesar de\"는 명사나 동사 원형을 취해요: \"Apesar de estar cansado\". 둘 다 '비록 ~이지만', '~에도 불구하고'라는 뜻이에요. 예: \"Ela saiu, mesmo com chuva.\", \"Apesar de estar cansado, ele trabalhou.\""
+ },
+ "cause-ja-que": {
+  "t": "Já que, como, por causa de",
+  "x": "\"já que\"와 문장 앞의 \"como\"는 이미 알려진 원인을 이끌어요: \"Já que você está aqui\". \"Por causa de\"는 명사를 취해요: \"por causa da chuva\". 동사 앞의 \"Como\"는 '~이니까'라는 뜻이에요. 예: \"Ficamos em casa por causa da chuva.\", \"Como estava cansado, ele dormiu cedo.\""
+ },
+ "consequence-por-isso": {
+  "t": "Por isso, portanto, então",
+  "x": "이 표현들은 원인에 결과를 이어 줘요: \"por isso\"(그래서), \"portanto\"(따라서), \"então\"(그러니까). \"Logo\"도 '따라서'라는 뜻이에요: \"Penso, logo existo\". 세미콜론이나 쉼표 뒤에 놓아요. 예: \"Estava chovendo; por isso ficamos em casa.\", \"Ele estudou muito, então passou.\""
+ },
+ "time-enquanto": {
+  "t": "Enquanto, até que, depois que",
+  "x": "\"enquanto\"는 '~하는 동안'이에요: \"Ela lê enquanto o café esfria\". \"Até que\"와 \"depois que\"는 미래의 일에 미래 접속법을 취해요: \"até que você volte\", \"depois que terminar\". 예: \"Vou esperar até que você volte.\", \"Eu saio depois que terminar.\""
+ },
+ "purpose-para-que": {
+  "t": "Para que + 접속법",
+  "x": "\"para que\"는 주어가 다른 목적을 나타내고 접속법을 취해요: \"Eu falo devagar para que você entenda\". 주어가 같으면 \"para\" + 동사 원형을 써요. \"A fim de que\"는 격식 있는 표현이에요. 예: \"Ela estuda para passar na prova.\", \"Eu falo devagar para que você entenda.\""
+ },
+ "acabar-de": {
+  "t": "Acabar de + 동사 원형",
+  "x": "\"acabar de\" + 동사 원형은 '방금 ~했다'라는 뜻이에요: \"Eu acabei de chegar\". 현재형이나 완료과거를 쓰고, 영어의 'have just'는 쓰지 않아요. \"de\"를 빼지 마세요. 예: \"Ela acabou de sair.\", \"Nós acabamos de almoçar.\""
+ },
+ "continuar-voltar-a": {
+  "t": "Continuar a, voltar a, deixar de",
+  "x": "\"continuar a\"는 '계속 ~하다', \"voltar a\"는 '다시 ~하다', \"deixar de\"는 '~하기를 그만두다'예요: \"Eu deixei de fumar\". 각각 동사 원형과 전치사를 취해요. 브라질에서는 \"continuar\"의 \"a\"도 자주 생략해요. 예: \"Ele voltou a trabalhar ontem.\", \"Ela continua a estudar de noite.\""
+ },
+ "ficar-participio": {
+  "t": "Ficar + 과거분사 / 형용사",
+  "x": "\"ficar\" + 형용사나 과거분사는 상태의 변화를 나타내요: \"Ela ficou surpresa\". 과거분사는 주어에 일치해요. '~이 되다', '~인 채로 남다'를 나타내요. 예: \"A loja ficou fechada o dia todo.\", \"Eu fiquei preocupado com você.\""
+ },
+ "impersonal-haver": {
+  "t": "비인칭 haver: havia, houve",
+  "x": "\"haver\"는 '~이 있다/있었다'라는 뜻이고 단수로 유지돼요: \"Havia muita gente\", \"Houve um acidente\". 명사에 일치하지 않아요. 배경에는 \"havia\", 사건에는 \"houve\"를 써요. 말할 때는 \"tem\"과 \"tinha\"를 대신 써요. 예: \"Ontem houve um acidente.\", \"Vai haver uma reunião amanhã.\""
+ },
+ "pronominal-verbs": {
+  "t": "대명동사",
+  "x": "항상 대명사를 취하는 동사가 있어요: \"arrepender-se\", \"queixar-se\", \"esquecer-se de\". 대명사는 주어에 일치해요: \"Eu me arrependi\". 이런 동사는 전치사를 취하는 경우가 많아요. 예: \"Ela se queixou do barulho.\", \"Nós nos esquecemos da hora.\""
+ },
+ "imperative-subjunctive": {
+  "t": "\"você / vocês\"의 명령문",
+  "x": "\"você\"와 \"vocês\"의 명령문은 현재 접속법에서 가져와요: \"venha\", \"façam\", \"diga\". 부드럽게 하려면 \"por favor\"를 붙여요. 브라질에서는 \"tu\" 형태를 쓰지 않아요. 예: \"Venha cá, por favor.\", \"Façam silêncio!\""
+ },
+ "the-more": {
+  "t": "Quanto mais ... mais",
+  "x": "\"quanto mais ... mais\"는 '~할수록 더 ~하다'라는 뜻이에요: \"Quanto mais eu estudo, mais eu aprendo\". \"Quanto menos\"는 그 반대예요. 영어의 'the'처럼 \"o\"를 붙이지 마세요. 예: \"Quanto mais cedo, melhor.\", \"Quanto menos tempo, mais pressa.\""
+ },
+ "superlative-absolute": {
+  "t": "절대 최상급: -íssimo",
+  "x": "형용사에 -íssimo를 붙이면 '매우'라는 뜻이 돼요: \"gostoso\"는 \"gostosíssimo\", \"difícil\"은 \"dificílimo\"가 돼요. 일치해요: \"-íssima\", \"-íssimos\". 어근이 불규칙한 것이 많아요: \"simpático\"는 \"simpaticíssimo\"가 돼요. 예: \"Este bolo é gostosíssimo.\", \"A prova foi dificílima.\""
+ },
+ "diminutives": {
+  "t": "지소사와 확대사",
+  "x": "\"-inho/-inha\"는 작거나 사랑스러운 것을 나타내요: \"cachorrinho\", \"casinha\". \"-ão\"는 큰 것을 나타내요: \"carrão\". \"-zinho\"의 복수는 \"-zinhos\"예요. 애정을 나타내기도 해요. 예: \"Eu tenho um cachorrinho.\", \"Ele comprou um carrão.\""
+ },
+ "ir-vir-trazer-levar": {
+  "t": "Ir, vir, trazer, levar",
+  "x": "\"ir\"는 멀어져 가는 것, \"vir\"는 말하는 사람 쪽으로 오는 것이에요. \"levar\"는 가져가는 것, \"trazer\"는 여기로 가져오는 것이에요: \"Pode trazer o livro?\". \"Vir\"는 불규칙이에요: \"eu venho\", \"você vem\". 예: \"Eu vou levar minha mãe ao médico.\", \"Venha para cá, por favor.\""
+ },
+ "opinion-acho-que": {
+  "t": "의견: acho que",
+  "x": "\"acho que\" + 직설법은 의견을 나타내요: \"Eu acho que ele tem razão\". \"Na minha opinião\"도 같은 표현이에요. \"Concordar com\"은 \"com\"을 취해요: \"Concordo com você\". 부정형 \"não acho que\" 뒤에는 접속법을 써요. 예: \"Na minha opinião, o filme é bom.\", \"Concordo com você.\""
+ },
+ "apologies": {
+  "t": "사과와 예의",
+  "x": "\"Desculpe\"(또는 \"desculpa\")는 사과, \"com licença\"는 양해를 구할 때, \"sinto muito\"는 유감을 나타내요. \"Obrigado\"는 말하는 사람의 성에 맞춰요: 여자는 \"obrigada\"라고 해요. 부탁에는 \"por favor\"를 써요. 예: \"Desculpe o atraso.\", \"Com licença, posso passar?\""
+ },
+ "future-subjunctive-se": {
+  "t": "Se + 미래 접속법",
+  "x": "\"se\" + 미래 접속법은 열려 있는 미래의 조건을 나타내요: \"Se você quiser, eu ajudo\". 형태는 완료과거 \"eles\" 어간에서 나와요: \"quiseram\"은 \"quiser\"가 돼요. 예: \"Se ele vier, eu aviso.\", \"Se nós pudermos, vamos.\""
+ },
+ "preposition-regency": {
+  "t": "동사 + 전치사",
+  "x": "동사마다 정해진 전치사가 있어요: \"depender de\", \"pensar em\", \"sonhar com\", \"gostar de\", \"precisar de\". 영어와 달라요: 'think about'은 \"pensar em\"이에요. 전치사는 관사와 합쳐져요. 예: \"Isso depende de você.\", \"Eu penso em você.\""
+ },
+ "ser-vs-estar-adjectives": {
+  "t": "형용사와 함께 쓰는 ser와 estar",
+  "x": "같은 형용사도 뜻이 바뀌어요: \"Ele é chato\"(원래 지루한 사람), \"Ele está chato hoje\"(오늘따라 짜증스럽게 굴어요). \"A sopa está fria\"(지금). 현재 상태에는 \"estar\"를 써요. 예: \"Ele é muito chato.\", \"A sopa está fria.\""
+ },
+ "expressions-time": {
+  "t": "Faz tempo, há muito, já faz",
+  "x": "\"faz\"나 \"há\" + 시간 + \"que\"는 기간을 나타내요: \"Faz dois anos que eu moro aqui\". \"Já faz uma hora que espero\"는 이를 강조해요. \"Há pouco tempo\"는 '얼마 전'이라는 뜻이에요. 말할 때는 \"Faz\"가 더 흔해요. 예: \"Ela saiu há pouco tempo.\", \"Já faz uma hora que espero.\""
+ },
+ "obligation-it-is-necessary": {
+  "t": "É preciso que / é necessário",
+  "x": "\"É preciso\"와 \"é necessário\" + 동사 원형은 일반적인 필요를 나타내요: \"É necessário chegar cedo\". \"que\"와 함께 쓰면 접속법을 써요: \"É preciso que você estude\". 둘 다 비인칭이에요. 예: \"É preciso que você estude.\", \"É preciso que nós saibamos o endereço.\""
+ },
+ "imperfect-subj-wishes": {
+  "t": "Se eu fosse; 바람",
+  "x": "불완료 접속법은 비현실적인 바람과 조건을 나타내요: \"Se eu fosse rico\". \"Eu queria que ele estivesse aqui\". \"Quem me dera\"는 '~이면 좋겠다'라는 뜻이에요. 조건법과 짝을 이뤄요. 예: \"Se eu fosse rico, viajaria o mundo.\", \"Eu queria que ele estivesse aqui.\""
+ },
+ "future-subjunctive-quando": {
+  "t": "미래 접속법",
+  "x": "\"quando\", \"se\", \"quem\", \"assim que\" 뒤에서 열려 있는 미래의 일에 써요: \"Quando eu for a Lisboa\". 완료과거 \"eles\" 어간 + -r로 만들어요: \"fizeram\"은 \"fizer\"가 돼요. 예: \"Se você fizer isso, vai se arrepender.\", \"Quem quiser pode sair.\""
+ },
+ "future-perfect": {
+  "t": "미래완료: terei feito",
+  "x": "미래형 \"ter\" + 과거분사는 미래의 어느 시점 이전에 끝난 행동을 나타내요: \"terei chegado\". 말할 때는 \"vou ter feito\"나 단순 미래를 써요. 예: \"Quando você voltar, ela já terá saído.\", \"Daqui a um ano nós teremos terminado o curso.\""
+ },
+ "conditional-perfect": {
+  "t": "조건법 완료: teria feito",
+  "x": "조건법 \"ter\" + 과거분사는 비현실적인 과거의 결과를 나타내요: \"teria passado\". \"se\" + 대과거 접속법과 짝을 이뤄요: \"Se eu tivesse estudado, teria passado\". 예: \"Ela teria vindo se soubesse.\", \"Nós teríamos chegado cedo sem o trânsito.\""
+ },
+ "subjunctive-perfect": {
+  "t": "완료 접속법: tenha feito",
+  "x": "현재 접속법 \"ter\" + 과거분사예요: \"tenha feito\". 끝난 일에 대한 희망, 의심, 감정을 나타내는 동사 뒤에 와요: \"Espero que ele tenha chegado\". 예: \"Duvido que ela tenha dito isso.\", \"Talvez eles tenham esquecido.\""
+ },
+ "concessive-ainda-que": {
+  "t": "Ainda que, mesmo que",
+  "x": "\"ainda que\"와 \"mesmo que\"는 접속법을 취하고 '설령 ~일지라도' 또는 '비록 ~이지만'이라는 뜻이에요: \"Ainda que chova, eu vou\". \"Por mais que\"는 '아무리 ~해도'라는 뜻이에요. 예: \"Mesmo que ele peça, eu não aceito.\", \"Por mais que tente, não consigo.\""
+ },
+ "conditional-desde-que": {
+  "t": "Desde que, caso, contanto que",
+  "x": "이 조건 표현들은 접속법을 취해요: \"desde que\"(~하는 한), \"caso\"(~할 경우), \"contanto que\"(~라는 조건으로). \"Caso\"는 항상 접속법을 써요: \"Caso chova\". 예: \"Eu vou, desde que você venha também.\", \"Eu ajudo, contanto que você me avise.\""
+ },
+ "temporal-subj": {
+  "t": "Assim que, logo que, sempre que",
+  "x": "\"assim que\", \"logo que\", \"sempre que\"는 시간 사건을 이어 줘요. 미래의 뜻이면 접속법을 써요: \"Assim que eu chegar\". 습관에는 현재형을 써요: \"sempre que me vê\". 예: \"Ele sorri sempre que me vê.\", \"Eu aviso logo que souber de algo.\""
+ },
+ "consecutive-tao-que": {
+  "t": "Tão ... que, de modo que",
+  "x": "\"tão\" + 형용사 + \"que\"는 결과를 나타내요: \"tão cansado que dormiu\". \"Tanto\" + 명사나 동사도 똑같아요: \"tanto que\". \"De modo que\"는 목적을 나타낼 때 접속법을 취할 수 있어요. 예: \"Estava tão cansado que dormiu em pé.\", \"Choveu tanto que a rua alagou.\""
+ },
+ "reported-tenses": {
+  "t": "간접 화법의 시제",
+  "x": "전달 동사가 과거이면 시제를 옮겨요: 현재는 불완료과거, 완료과거는 대과거, 미래는 조건법이 돼요. \"Ela afirmou que tinha terminado\". \"afirmar\", \"garantir\" 같은 동사가 진술을 이끌어요. 예: \"Ele garantiu que iria ajudar.\", \"Eu disse que precisava de um tempo.\""
+ },
+ "relative-prepositions": {
+  "t": "전치사 + 관계사",
+  "x": "전치사는 관계사 앞에 와요: \"de quem\", \"com quem\", \"em que\", \"por onde\", \"sobre o qual\". 사람의 경우 전치사 뒤에 \"Que\"만으로는 충분하지 않아요. 예: \"A pessoa de quem falei chegou.\", \"Esta é a rua por onde passamos.\""
+ },
+ "clitics-formal": {
+  "t": "격식 있는 접어 대명사: ênclise와 mesóclise",
+  "x": "격식 있는 글에서는 대명사가 하이픈과 함께 동사 뒤에 와요(\"ênclise\"): \"Entregaram-nos\". 미래형과 조건법에서는 동사 안에 들어가요(\"mesóclise\"): \"Dir-lhe-ei\". 말할 때는 드물어요. 예: \"Dir-lhe-ei a verdade.\", \"Fazê-lo-emos amanhã.\""
+ },
+ "personal-infinitive-b2": {
+  "t": "인칭 부정사 자세히",
+  "x": "주어가 주동사와 다를 때나 명확하게 하려고 굴절 부정사를 써요: \"sem eles saberem\". -mos, -em 등을 취해요. 전치사 뒤에 흔해요: \"depois de terem terminado\". 예: \"Saímos sem eles saberem.\", \"É possível nós chegarmos antes.\""
+ },
+ "double-participles": {
+  "t": "이중 과거분사",
+  "x": "과거분사가 둘인 동사가 있어요. 규칙형(\"aceitado\")은 \"ter/haver\"와, 짧은 형태(\"aceito\")는 \"ser/estar\"와 써요: \"O pedido foi aceito\". 다른 예: \"entregue\", \"pego\", \"ganho\". 예: \"O pedido foi aceito pela empresa.\", \"Elas foram pegas pela chuva.\""
+ },
+ "crase": {
+  "t": "크라제: à, às",
+  "x": "\"à\"는 \"a\"(전치사)와 \"a\"(관사)가 합쳐진 거예요. \"ir a\" 등이 적용되는 여성 명사 앞에 써요: \"Vou à escola\". 시각 앞에서는 \"às oito\"예요. 남성 명사나 동사 앞에서는 쓰지 않아요. 확인법: 남성 명사로 바꿨을 때 \"ao\"가 나오면 돼요. 예: \"Ela chegou às oito horas.\", \"Refiro-me àquela reunião.\""
+ },
+ "verb-agreement": {
+  "t": "동사 일치",
+  "x": "동사는 주어의 인칭과 수에 일치해요. \"A maioria dos alunos\"는 단수 또는 복수 동사를 취해요. 시간에 관한 \"Fazer\"와 \"haver\"는 단수예요: \"Faz dois anos\". \"a gente\"와는 단수를 써요. 예: \"A maioria dos alunos chegou cedo.\", \"Os alunos chegaram atrasados.\""
+ },
+ "noun-agreement": {
+  "t": "일치: meio, bastante, só",
+  "x": "부사로서 \"meio\"는 변하지 않아요: \"Ela está meio cansada\". 형용사로서 \"meia\"는 일치해요: \"duas e meia\". \"Bastante\"는 형용사로서 일치해요: \"bastantes pessoas\". \"Só\"는 '오직'이라는 뜻이에요. 예: \"Há bastantes pessoas aqui.\", \"São duas e meia.\""
+ },
+ "idioms": {
+  "t": "관용구",
+  "x": "관용구는 정해진 표현이라 단어별로 번역할 수 없어요: \"estar com a cabeça nas nuvens\"(공상에 잠기다), \"uma mão na roda\"(큰 도움), \"pagar o pato\"(책임을 뒤집어쓰다). 한 덩어리로 외우세요. 예: \"Ele estava com a cabeça nas nuvens.\", \"Foi uma mão na roda.\""
+ },
+ "discourse-markers": {
+  "t": "담화 표지",
+  "x": "\"aliás\"는 덧붙이는 말, \"então\"은 이어 가거나 결론을 짓는 말, \"né\"는 동의를 구하는 말(비격식), \"mas\"는 대조예요. 말을 정리해 줘요. \"Valeu a pena\"는 '그럴 만한 가치가 있었다'라는 뜻이에요. 예: \"Aliás, você viu o jogo ontem?\", \"Foi difícil, mas valeu a pena.\""
+ },
+ "cleft-e-que": {
+  "t": "강조: é que, foi ... que",
+  "x": "\"é que\"는 강조나 설명을 덧붙여요: \"Eu não vou, é que estou cansado\". \"Foi ... que\"는 한 요소에 초점을 맞춰요: \"Foi ele que me avisou\". \"ser\" 동사는 시제가 바뀔 수 있어요. 예: \"Foi ele que me avisou.\", \"É aqui que eu moro.\""
+ },
+ "se-apassivador": {
+  "t": "Se: 수동과 부정(不定)",
+  "x": "\"se\" + 동사는 수동일 수 있고(동사가 명사에 일치해요: \"Vendem-se casas\"), 전치사를 취하는 동사에서는 부정(不定) 주어일 수 있어요(동사는 단수 유지: \"Precisa-se de funcionários\"). 예: \"Precisa-se de funcionários.\", \"Vive-se bem aqui.\""
+ },
+ "linking-verbs": {
+  "t": "연결동사",
+  "x": "\"tornar-se\", \"parecer\", \"permanecer\", \"ficar\"는 주어를 보어와 이어 주고 형용사나 명사를 취해요. 보어는 주어에 일치해요: \"Elas permaneceram caladas\". 예: \"Ela tornou-se médica.\", \"Ele parece cansado.\""
+ },
+ "aspectual-vir-gerund": {
+  "t": "Vir / ir / andar + 제룬디오",
+  "x": "\"vir\" + 제룬디오는 지금까지 진행 중인 행동을 나타내요: \"vem crescendo\". \"ir\" + 제룬디오는 점진적인 변화를 나타내요: \"vão subindo\". \"andar\" + 제룬디오는 반복되거나 습관적인 상태를 나타내요: \"anda estudando\". 예: \"A economia vem crescendo.\", \"Ela anda estudando muito.\""
+ },
+ "formal-comparison": {
+  "t": "격식 있는 비교",
+  "x": "라틴어계 비교급은 \"que\"나 \"do que\"가 아니라 \"a\"를 취해요: \"superior a\", \"inferior a\", \"anterior a\", \"posterior a\". 관사와 함께하면 \"ao\", \"à\"가 돼요. 예: \"Este resultado é superior ao anterior.\", \"O custo foi inferior ao previsto.\""
+ },
+ "probability": {
+  "t": "가능성",
+  "x": "\"deve estar\"는 그럴듯한 추측을 나타내요: \"Ele deve estar em casa\". \"Pode ser que\"는 접속법을 취해요: \"Pode ser que chova\". \"Parece que\"는 직설법을 취해요. 예: \"Ele deve estar em casa.\", \"Parece que vai chover.\""
+ },
+ "regret-lamento": {
+  "t": "Lamento que, tomara que",
+  "x": "\"lamento que\"와 \"tomara que\"는 접속법을 취해요: \"Lamento que você não tenha vindo\". \"Tomara que dê tudo certo\"는 희망을 나타내요. \"Queria ter\" + 과거분사는 후회를 나타내요. 예: \"Tomara que dê tudo certo.\", \"Eu queria ter ido à festa.\""
+ },
+ "correlation-tanto": {
+  "t": "Tanto ... quanto; não só ... mas também",
+  "x": "\"tanto ... quanto\"는 '~도 ~도'라는 뜻이에요: \"Tanto ele quanto ela vieram\". \"Não só ... mas também\"은 '~뿐만 아니라 ~도'라는 뜻이에요. \"tanto ... quanto\"에서는 동사가 복수예요. 예: \"Não só estuda, mas também trabalha.\", \"Ela fala tanto inglês quanto francês.\""
+ },
+ "contrast-enquanto": {
+  "t": "Enquanto(대조), ao passo que",
+  "x": "\"enquanto\"는 두 사실을 대조할 수 있어요: \"Ele gosta de praia, enquanto ela prefere montanha\". \"Ao passo que\"는 더 격식 있는 표현이에요. \"Uns ... outros\"는 '어떤 사람들은 ... 다른 사람들은'이라는 뜻이에요. 예: \"Eu trabalho, ao passo que ele descansa.\", \"Uns gostam, outros não.\""
+ },
+ "even-if-mesmo": {
+  "t": "Mesmo + 제룬디오 / mesmo assim",
+  "x": "\"mesmo assim\"은 '그래도'라는 뜻이에요: \"Estava doente, mas mesmo assim foi trabalhar\". \"Mesmo\" + 형용사나 제룬디오는 '~인데도'라는 뜻이에요: \"Mesmo cansado\". \"Porém\"은 격식 있는 '그러나'예요. 예: \"Mesmo cansado, ele continuou.\", \"Chovia, porém saímos.\""
+ },
+ "formal-register": {
+  "t": "격식체",
+  "x": "격식 있는 편지는 \"Prezado senhor\"나 \"Prezada senhora\"로 시작하고 \"Atenciosamente\"로 끝내요. \"agradeço desde já\"를 써요. \"pra\", \"né\" 같은 축약은 피하세요. 예: \"Prezado senhor, escrevo para solicitar informações.\", \"Atenciosamente, Maria Silva.\""
+ },
+ "colloquial-informal": {
+  "t": "비격식 말투",
+  "x": "말할 때 \"para\"는 \"pra\", \"está\"는 \"tá\"가 되고, \"cadê\"는 '어디 있어?'라는 뜻이에요. \"Né\"는 확인 표현이에요. 격식 있는 글과 시험에서는 \"para\"와 \"está\"를 온전히 쓰고 이런 표현은 피하세요. \"Cadê\"는 순전히 브라질식이에요. 예: \"Cadê meu celular?\", \"Ele vai pra casa agora.\""
+ },
+ "verbs-of-saying": {
+  "t": "말하기 동사",
+  "x": "\"afirmar\", \"declarar\", \"sugerir\", \"negar\"는 \"que\"나 동사 원형으로 말을 전달해요. \"Sugerir que\"는 접속법을 취해요: \"sugeriu que fôssemos\". \"Negar\" + 동사 원형: \"negaram ter dito\". 예: \"O ministro afirmou que não haverá aumento.\", \"Ela sugeriu que fôssemos embora.\""
+ },
+ "cause-devido-a": {
+  "t": "Devido a, graças a, em virtude de",
+  "x": "\"devido a\"와 \"em virtude de\"는 격식 있는 원인을, \"graças a\"는 긍정적인 원인을 나타내요. 명사구를 취하고 \"a/de\"가 합쳐져요: \"devido à chuva\". 예: \"O voo atrasou devido à chuva.\", \"Graças a você, tudo deu certo.\""
+ },
+ "result-de-forma-que": {
+  "t": "De forma que, com isso, assim",
+  "x": "\"de forma que\"는 결과(직설법)나 목적(접속법)을 이끌어요. \"Com isso\"와 \"assim\"은 결과를 이어 줘요: \"Trabalhou duro; assim, conseguiu a vaga\". 예: \"Ele estudou, de forma que passou.\", \"Perdi o ônibus, com isso cheguei tarde.\""
+ },
+ "condition-salvo": {
+  "t": "A menos que, salvo se, exceto",
+  "x": "\"a menos que\"는 접속법을 취해요: \"a menos que chova\". \"Salvo\"(\"se\"나 명사와 함께)와 \"exceto\"는 '~을 제외하고'라는 뜻이고 명사나 \"se\"를 취해요. \"exceto\"는 접속법을 절대 취하지 않는다는 점이 달라요. 예: \"Eu vou, a menos que chova muito.\", \"Todos saíram, exceto ele.\""
+ },
+ "adverbs-ly": {
+  "t": "-mente 부사",
+  "x": "형용사의 여성형에 \"-mente\"를 붙여요: \"claro\"는 \"claramente\", \"rápido\"는 \"rapidamente\"가 돼요. 여러 개를 나열할 때는 마지막에만 \"-mente\"를 붙여요. 예: \"Ela falou claramente.\", \"Infelizmente, não posso ir.\""
+ },
+ "pres-irregular-sair-ver": {
+  "t": "불규칙 현재형: sair, ver, vir, dar",
+  "x": "자주 나오는 불규칙 동사: \"sair\"(saio, sai), \"ver\"(vejo, vê, vemos), \"vir\"(venho, vem), \"dar\"(dou, dá, damos). \"vê\"와 \"dá\"의 악센트에 주의하세요. 예: \"Eu saio de casa às sete.\", \"Nós damos aulas de inglês.\""
+ },
+ "pres-irregular-dizer-pedir": {
+  "t": "불규칙 현재형: dizer, pedir, saber, pôr",
+  "x": "\"dizer\"(digo, diz), \"pedir\"(peço, pede), \"saber\"(sei, sabe), \"pôr\"(ponho, põe). \"peço\"의 세디유와 \"põe\"의 틸데에 주의하세요. \"nós\" 형태는 규칙적이에요: \"dizemos\", \"pedimos\". 예: \"Eu digo a verdade.\", \"Eu não sei a resposta.\""
+ },
+ "adjective-position": {
+  "t": "형용사의 위치",
+  "x": "대부분의 형용사는 명사 뒤에 와요: \"carro vermelho\". 어조나 뜻이 바뀌면서 명사 앞에 올 수 있는 형용사도 있어요: \"uma boa professora\", \"uma grande cidade\". \"Bom\"과 \"grande\"는 앞에 오는 경우가 많아요. 예: \"Eu tenho um carro vermelho.\", \"Ela é uma boa professora.\""
+ },
+ "quantifiers-algum": {
+  "t": "Algum, nenhum, vários, muitos",
+  "x": "\"algum\"은 '어떤', '일부'라는 뜻이고 일치해요: \"alguns amigos\". \"Nenhum\"은 '아무 ~도 없는'이라는 뜻이고, 동사 뒤에서 \"não\"와 함께 써요: \"Não tenho nenhum problema\". \"Vários\"와 \"muitos\"는 복수예요. 예: \"Eu tenho alguns amigos no Brasil.\", \"Vários alunos chegaram atrasados.\""
+ },
+ "indirect-lhe": {
+  "t": "Lhe와 para + 사람",
+  "x": "\"lhe\"는 '그에게/그녀에게/당신에게'를 뜻하는 격식 있는 간접 대명사예요: \"Eu lhe dei o recado\". 브라질에서는 \"para ele/ela\"가 더 흔해요. \"Nos\"와 \"me\"도 쓸 수 있어요. 예: \"Nós vamos mandar uma carta para ela.\", \"Ele nos contou a verdade.\""
+ },
+ "saber-conhecer": {
+  "t": "Saber와 conhecer",
+  "x": "\"saber\"는 사실을 알거나 어떤 일을 할 줄 안다는 뜻이에요: \"Eu sei nadar\". \"Conhecer\"는 사람이나 장소와 안면이 있다는 뜻이에요: \"Eu conheço essa cidade\", \"Você conhece a Ana?\". 사람에게는 \"saber\"를 쓰지 마세요. 예: \"Eu conheço essa cidade.\", \"Eu sei nadar.\""
+ },
+ "emotion-subjunctive": {
+  "t": "감정 + 접속법",
+  "x": "주어가 다른 감정과 의심의 동사 뒤에는 접속법을 써요: \"Fico feliz que você esteja aqui\", \"Tenho medo que ele perca o voo\". \"Duvidar que\"도 마찬가지예요. 예: \"Fico feliz que você esteja aqui.\", \"Duvido que ela saiba a resposta.\""
+ },
+ "if-i-were-you": {
+  "t": "Se eu fosse você...",
+  "x": "\"se eu fosse você\" + 조건법으로 조언해요: \"Se eu fosse você, aceitaria\". \"No seu lugar\"는 '당신 입장에서'라는 뜻이에요. \"se\" 절은 불완료 접속법을 취해요. 예: \"Se eu fosse você, não iria.\", \"Eu, no seu lugar, faria o mesmo.\""
+ },
+ "perception-verbs": {
+  "t": "Ver / ouvir + 동사 원형",
+  "x": "\"ver\", \"ouvir\", \"sentir\" 뒤에는 대명사 목적어 + 동사 원형을 써요: \"Eu vi ela chegar\". 동사 원형은 변하지 않거나 인칭 부정사로 써요: \"Ouvi eles cantarem\". 예: \"Ele me viu sair.\", \"Ouvi eles cantarem.\""
+ },
+ "impersonal-se": {
+  "t": "비인칭 se",
+  "x": "\"se\" + 3인칭 단수 동사는 일반적인 주어를 나타내요: \"Vive-se bem aqui\", \"Come-se bem aqui\". 동사는 단수로 유지돼요. 직접 목적어와는 쓰지 마세요. 그건 수동태예요. 예: \"Aqui trabalha-se muito.\", \"Fala-se muito de futebol.\""
+ },
+ "adverb-frequency": {
+  "t": "Sempre, nunca, às vezes, quase",
+  "x": "\"sempre\"는 항상, \"nunca\"는 결코, \"às vezes\"는 가끔, \"quase\"는 거의라는 뜻이에요. 동사 앞의 \"Nunca\"에는 \"não\"가 필요 없어요: \"Ela nunca chega atrasada\". 동사 뒤에서는 \"não ... nunca\"를 써요. 예: \"Eu sempre tomo café de manhã.\", \"Às vezes eu vou de bicicleta.\""
+ },
+ "estar-participle": {
+  "t": "Estar + 과거분사",
+  "x": "\"estar\" + 과거분사는 행동의 결과를 나타내고 주어에 일치해요: \"A porta está fechada\". 행동 자체를 나타내는 \"ser\" + 과거분사와 비교해 보세요. 예: \"As contas já estão pagas.\", \"O trabalho estava terminado.\""
+ },
+ "noun-clauses": {
+  "t": "명사절: é importante que",
+  "x": "필요, 가능성, 개연성을 나타내는 비인칭 표현은 \"que\" + 접속법을 취해요: \"É importante que você chegue cedo\". \"É provável que\"와 \"é possível que\"도 접속법을 취해요. 예: \"É possível que ela esteja doente.\", \"É provável que eles venham.\""
+ },
+ "reported-questions": {
+  "t": "간접 의문문",
+  "x": "간접 예/아니요 의문문은 \"se\"를 써요: \"Ele perguntou se eu queria ajuda\". 의문사 의문문은 의문사를 그대로 유지해요: \"Ela quis saber onde eu morava\". 어순은 평서문과 같아요. 예: \"Ela quis saber onde eu morava.\", \"Eu não sei quando ele chega.\""
+ },
+ "ao-inves-de": {
+  "t": "Em vez de, ao invés de",
+  "x": "\"em vez de\"는 '~대신에'라는 뜻이에요: \"em vez de sair\". \"Ao invés de\"는 '~와 반대로'라는 뜻이고 더 격식 있지만, 많은 사람이 '~대신에'로도 써요. 둘 다 동사 원형을 취해요. \"Preferir ... a ...\"는 비교를 나타내요. 예: \"Ele estudou em vez de sair.\", \"Ela prefere café a chá.\""
+ }
+}

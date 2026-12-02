@@ -1,0 +1,682 @@
+{
+ "ser-identity": {
+  "t": "Ser:身分・職業",
+  "x": "\"ser\"は身分・職業・国籍・恒常的な特徴を表す「〜である」です。\"eu sou\"、\"você é\"、\"nós somos\"、\"eles são\"。職業の前には冠詞を付けません。\"Ela é médica\"であり、\"uma médica\"とは言いません。ここで\"estar\"は使いません。例:\"Eu sou estudante.\"、\"Ela é médica.\""
+ },
+ "ser-origin": {
+  "t": "Ser + de:出身",
+  "x": "誰かの出身を言うときは\"ser\" + \"de\"を使います。\"Eu sou do Brasil\"、\"Ela é de Lisboa\"。国名の冠詞と\"de\"は一つになります。\"do Brasil\"、\"da Argentina\"、\"dos Estados Unidos\"。都市名にはふつう冠詞を付けません。質問は\"De onde você é?\"です。例:\"Eu sou do Brasil.\"、\"Eles são da Argentina.\""
+ },
+ "estar-location": {
+  "t": "Estar:場所",
+  "x": "\"estar\"は物や人が今どこにあるか・いるかを表します。\"eu estou\"、\"você está\"、\"nós estamos\"、\"eles estão\"。固定された場所にも使います。\"em\"と結びつきます。\"na mesa\"、\"em casa\"。質問は\"Onde você está?\"です。例:\"O livro está na mesa.\"、\"Meus pais estão em casa.\""
+ },
+ "estar-state": {
+  "t": "Estar:状態と気持ち",
+  "x": "\"estar\"は一時的な状態や気持ちを表します。\"Eu estou cansado\"、\"Ela está feliz\"。長く続く特徴を表す\"ser\"と比べましょう。空腹・のどの渇き・寒さ・恐怖は\"estar com\"を使います。\"Nós estamos com fome\"。形容詞は主語に一致させます。例:\"Eu estou cansado hoje.\"、\"Nós estamos com fome.\""
+ },
+ "ter-have": {
+  "t": "Ter:所有",
+  "x": "\"ter\"は「持つ」という意味です。\"eu tenho\"、\"você tem\"、\"nós temos\"、\"eles têm\"(複数形にはアクサン・シルコンフレックスが付き、単数形には付きません)。所有や家族を表します。否定は\"Eu não tenho carro\"です。例:\"Eu tenho dois irmãos.\"、\"Ela tem um carro novo.\""
+ },
+ "ter-age": {
+  "t": "Ter:年齢",
+  "x": "ポルトガル語では年齢を\"ser\"ではなく\"ter\"(持つ)で言います。\"Meu irmão tem dez anos\"。質問は\"Quantos anos você tem?\"です。\"anos\"は文に残します。英語の「I am 25」は「25歳を持つ」という言い方になります。例:\"Eu tenho vinte e cinco anos.\"、\"Quantos anos você tem?\""
+ },
+ "definite-articles": {
+  "t": "定冠詞:o, a, os, as",
+  "x": "\"o\"(男性)、\"a\"(女性)、\"os\"と\"as\"(複数)は「その」にあたり、名詞に一致します。ポルトガル語では所有詞の前や一般的なことにも使います。\"O meu irmão\"、\"Eu gosto da música\"。英語のように省かないでください。例:\"O livro está aqui.\"、\"As meninas estão na escola.\""
+ },
+ "indefinite-articles": {
+  "t": "不定冠詞:um, uma",
+  "x": "\"um\"(男性)と\"uma\"(女性)は「ある」「一つの」にあたります。複数形の\"uns\"と\"umas\"は「いくつかの」です。新しいものを出すときに使います。\"Eu tenho um cachorro\"。\"em\"の後ろでは縮約します。\"num\"、\"numa\"。例:\"Ela comprou uma bolsa.\"、\"Ele mora em uma cidade pequena.\""
+ },
+ "gender-agreement": {
+  "t": "性の一致",
+  "x": "名詞はすべて男性か女性で、冠詞と形容詞はそれに一致させます。-oで終わる名詞はたいてい男性、-aで終わる名詞はたいてい女性です。\"o carro novo\"、\"a casa bonita\"。-oで終わる形容詞は-aに変わり、-eや-lで終わるものは形が一つです。\"grande\"、\"azul\"。\"o mapa\"、\"a mão\"のような例外に注意しましょう。例:\"A casa é bonita.\"、\"O carro é novo.\""
+ },
+ "plural-s": {
+  "t": "複数形:-s, -es, -ões",
+  "x": "母音のあとは-sを付けます。\"livro, livros\"。r、z、sのあとは-esを付けます。\"flor, flores\"、\"lugar, lugares\"。-ãoで終わる語は変わり方がさまざまです。\"mão, mãos\"、\"pão, pães\"、\"lição, lições\"。-lで終わる語は形が変わります。\"animal, animais\"。冠詞と形容詞も複数形になります。例:\"Eu tenho dois livros.\"、\"Ela comprou três flores.\""
+ },
+ "pres-ar": {
+  "t": "現在形:-ar動詞",
+  "x": "-arを取り、-o、-a、-amos、-amを付けます。\"falar\"は\"eu falo\"、\"você fala\"、\"nós falamos\"、\"eles falam\"になります。習慣や事実を表します。近い現在にも使います。\"Ela trabalha num banco\"。例:\"Eu falo português.\"、\"Nós estudamos à noite.\""
+ },
+ "pres-er": {
+  "t": "現在形:-er動詞",
+  "x": "-erを取り、-o、-e、-emos、-emを付けます。\"comer\"は\"eu como\"、\"você come\"、\"nós comemos\"、\"eles comem\"になります。\"beber\"、\"aprender\"、\"vender\"も同じ型です。\"-emos\"を-ar動詞の\"-amos\"と混同しないでください。例:\"Eu como arroz todo dia.\"、\"Nós aprendemos português.\""
+ },
+ "pres-ir": {
+  "t": "現在形:-ir動詞",
+  "x": "-irを取り、-o、-e、-imos、-emを付けます。\"abrir\"は\"eu abro\"、\"você abre\"、\"nós abrimos\"、\"eles abrem\"になります。-er動詞と違うのは\"nós\"の形(\"-imos\")だけです。語幹が変わる動詞もあります。\"eu durmo\"。例:\"Eu abro a janela.\"、\"Ela parte cedo.\""
+ },
+ "pres-ir-irregular": {
+  "t": "Ir:現在形",
+  "x": "\"ir\"は「行く」という意味の不規則動詞です。\"eu vou\"、\"você vai\"、\"nós vamos\"、\"eles vão\"。方向には\"a\"を使います。\"vou ao mercado\"、\"vai à escola\"。話し言葉でも\"ir\" + \"em\"は誤りで、\"ir a\"か\"ir para\"と言います。例:\"Eu vou ao mercado.\"、\"Ela vai à escola de ônibus.\""
+ },
+ "pres-fazer": {
+  "t": "Fazer:現在形",
+  "x": "\"fazer\"は「する」「作る」という意味です。\"eu faço\"(セディーユ付き)、\"você faz\"、\"nós fazemos\"、\"eles fazem\"。天気や時間の表現にも出てきます。\"faz frio\"、\"faz dois anos\"。例:\"Eu faço café todas as manhãs.\"、\"O que você faz aos domingos?\""
+ },
+ "pres-poder": {
+  "t": "Poder:現在形",
+  "x": "\"poder\"は「できる」「してもよい」という意味です。\"eu posso\"、\"você pode\"、\"nós podemos\"、\"eles podem\"。次の動詞は不定詞のままです。\"Posso entrar?\"。能力・許可・丁寧な依頼を表します。例:\"Eu posso ajudar você.\"、\"Nós podemos sair agora.\""
+ },
+ "pres-querer": {
+  "t": "Querer:現在形",
+  "x": "\"querer\"は「欲しい」「〜したい」という意味です。\"eu quero\"、\"você quer\"、\"nós queremos\"、\"eles querem\"。名詞や不定詞と一緒に使います。\"Eu quero um copo de água\"、\"Ela quer viajar\"。丁寧に言うときは\"queria\"を使います(丁寧な依頼を参照)。例:\"Eu quero um copo de água.\"、\"Nós queremos comer pizza.\""
+ },
+ "negation-nao": {
+  "t": "否定:não",
+  "x": "\"não\"を動詞の前に置きます。\"Eu não gosto de café\"。英語の'do'のような助動詞はありません。二重否定は普通のことです。\"Eu não vi ninguém\"、\"Não tem nada\"。短い返事は\"Não, obrigado\"です。例:\"Ela não trabalha hoje.\"、\"Nós não temos tempo.\""
+ },
+ "yes-no-questions": {
+  "t": "はい・いいえ疑問文",
+  "x": "平叙文の語順のまま声を上げるか、\"?\"を付けます。\"Você fala inglês?\"。倒置も助動詞も要りません。話し言葉では\"né?\"を付けてもかまいません。動詞で答えます。\"Falo, sim\"、\"Não falo\"。例:\"Você mora em São Paulo?\"、\"Vocês gostam de música?\""
+ },
+ "question-words": {
+  "t": "疑問詞:o que, onde, quem",
+  "x": "\"o que\"は「何」、\"onde\"は「どこ」、\"quem\"は「誰」です。文頭に置きます。\"Onde você mora?\"、\"O que você quer comer?\"。疑問文の文末では\"o que\"が\"o quê\"になります。\"Quem\"は複数でも変わりません。例:\"Quem é aquele homem?\"、\"Onde você está?\""
+ },
+ "question-words-2": {
+  "t": "疑問詞:quando, como, por que, quanto",
+  "x": "\"quando\"は「いつ」、\"como\"は「どう」、\"por que\"は「なぜ」、\"quanto\"は「いくら・どれくらい」です。\"Quanto\"は名詞に一致します。\"quantas horas\"。疑問文では\"por que\"と二語に分けて書きます。\"Por que você chora?\"。答えには\"porque\"を使います。例:\"Quando é a sua festa?\"、\"Como você se chama?\""
+ },
+ "prep-em": {
+  "t": "Em, no, na:場所",
+  "x": "\"em\"は「〜に」「〜で」「〜の上に」という意味です。冠詞と縮約して\"no\"(em + o)、\"na\"(em + a)、\"nos\"、\"nas\"になります。\"Eu moro em São Paulo\"のように都市名に冠詞は付けません。ほとんどの国や場所には\"no\"か\"na\"を使います。\"no Brasil\"。例:\"O gato está no jardim.\"、\"Ela trabalha na escola.\""
+ },
+ "prep-a-ao": {
+  "t": "A, ao, à:方向",
+  "x": "\"ir\"と一緒に、目的地には\"a\"を使います。\"vou a São Paulo\"。冠詞の前では縮約します。\"ao\"(a + o)、\"à\"(a + a、クラーゼ)、\"aos\"、\"às\"。ブラジルでは\"ir para\"もよく使います。\"vou para casa\"。例:\"Eu vou ao banco.\"、\"Ela vai à praia no sábado.\""
+ },
+ "prep-de-do": {
+  "t": "De, do, da:所有と出身",
+  "x": "\"de\"は所有と出身を表し、冠詞と縮約して\"do\"、\"da\"、\"dos\"、\"das\"になります。's はありません。\"o livro do João\"、\"a casa da minha avó\"。冠詞のない名前の前では\"de\"のままです。\"o carro de Maria\"。例:\"Este é o livro do João.\"、\"O carro de Maria é azul.\""
+ },
+ "possessives": {
+  "t": "所有詞:meu, minha, seu",
+  "x": "\"meu\"、\"minha\"、\"meus\"、\"minhas\"は持ち主ではなく、持たれている物に一致します。ブラジル人はよく冠詞を付けます。\"o meu livro\"。\"Seu\"は「あなたの」「彼の」「彼女の」のどれにもなるので、はっきりさせるために\"dele\"や\"dela\"を使います。例:\"Meu irmão é alto.\"、\"Nossos amigos moram aqui.\""
+ },
+ "demonstratives": {
+  "t": "指示詞:este, esse, aquele",
+  "x": "\"este\"は話し手に近いもの、\"esse\"は聞き手に近いもの、\"aquele\"はどちらからも遠いものを指します。性と数に一致します。\"esta\"、\"essa\"、\"aquela\"。ブラジルの話し言葉では、近い二つの場合にどちらも\"esse\"を使うことがよくあります。例:\"Este livro é meu.\"、\"Aquele homem é meu pai.\""
+ },
+ "numbers-1-20": {
+  "t": "数字の1から20",
+  "x": "\"um/uma, dois/duas, três, quatro, cinco, seis, sete, oito, nove, dez, onze, doze, treze, catorze, quinze, dezesseis, dezessete, dezoito, dezenove\"。性で変わるのは1と2だけです。\"uma casa\"、\"duas casas\"。百の位も一致します。例:\"Eu tenho três gatos.\"、\"Ela tem quinze anos.\""
+ },
+ "telling-time": {
+  "t": "時刻の言い方",
+  "x": "\"Que horas são?\"と尋ねます。答えは\"ser\"を使います。\"É uma hora\"(単数)ですが\"São duas horas\"(複数)です。「半」は\"e meia\"、「15分」は\"e quinze\"を足します。時刻に「〜に」と言うときは\"às\"を使います。\"às sete horas\"ですが\"à uma\"です。例:\"São duas horas.\"、\"Eu acordo às sete horas.\""
+ },
+ "days-months": {
+  "t": "曜日と月",
+  "x": "ポルトガル語では曜日と月の名前は小文字で書きます。\"segunda-feira\"、\"março\"。月には\"em\"を使います。\"em março\"。\"Hoje é segunda-feira\"では\"ser\"を使います。習慣を言うときは曜日に冠詞を付けます。\"no sábado\"、\"aos sábados\"。例:\"Hoje é segunda-feira.\"、\"Meu aniversário é em março.\""
+ },
+ "prices": {
+  "t": "値段:quanto custa?",
+  "x": "一つの物には\"Quanto custa?\"、複数の物には\"Quanto custam?\"と尋ね、合計は\"Quanto é?\"で尋ねます。通貨は\"real\"で、複数形は\"reais\"です。\"cem reais\"。単数名詞には\"custa\"、複数名詞には\"custam\"を使います。例:\"Quanto custa este café?\"、\"Estes sapatos custam cem reais.\""
+ },
+ "adverbs-muito": {
+  "t": "Muito, pouco, bastante",
+  "x": "動詞や形容詞の前では、\"muito\"は不変の副詞です。\"Eu gosto muito\"、\"muito bom\"。名詞の前では形容詞になり、一致します。\"muita gente\"、\"muitos livros\"。\"Pouco\"と\"bastante\"も同じ働きをします。例:\"Ela fala pouco em aula.\"、\"Tem muita gente aqui.\""
+ },
+ "gostar-de": {
+  "t": "Gostar de:好き",
+  "x": "\"gostar\"には必ず\"de\"が付きます。\"Eu gosto de pizza\"。冠詞と縮約します。\"do filme\"、\"da cidade\"。\"gosto pizza\"とは言いません。「とても好き」は動詞の後ろに\"muito\"を足して\"gosto muito de\"と言います。例:\"Ela gosta do filme.\"、\"Nós gostamos da cidade.\""
+ },
+ "subject-pronouns": {
+  "t": "主語代名詞",
+  "x": "\"eu\"、\"você\"、\"nós\"、\"vocês\"、\"ele/ela\"、\"eles/elas\"。ブラジルでは\"você\"が普通の「あなた」で、動詞は\"ele\"の形になります。\"você fala\"。\"Tu\"は一部の地域のものです。語尾で主語が分かるので、代名詞は省けます。例:\"Eu sou brasileiro.\"、\"Vocês moram aqui?\""
+ },
+ "reflexive-routine": {
+  "t": "再帰動詞:me levanto",
+  "x": "再帰動詞は\"me, te, se, nos, se\"を使います。\"Eu me levanto\"、\"Ela se chama Ana\"。ブラジルでは代名詞をふつう動詞の前に置きます。日常の動作の多くは再帰動詞です。\"se deitar\"、\"se vestir\"。例:\"Eu me levanto às sete.\"、\"Nós nos encontramos às oito.\""
+ },
+ "imperative-affirmative": {
+  "t": "肯定命令形",
+  "x": "ブラジルでは\"você\"への命令形は接続法の形を使います。\"falar\"は\"fale\"、\"abrir\"は\"abra\"になります。\"vocês\"には-mを足します。\"falem\"。丁寧にするには\"por favor\"を付けます。代名詞は動詞の後ろに置きます。\"Diga-me\"。例:\"Abra a porta, por favor.\"、\"Fale mais devagar.\""
+ },
+ "polite-request": {
+  "t": "Queria / gostaria:丁寧な依頼",
+  "x": "丁寧に頼むには、不完全過去の\"queria\"か条件法の\"gostaria de\"を使います。\"Eu queria um café\"。\"Pode me dar um copo?\"も丁寧です。知らない人に直接的な\"Eu quero\"は避けましょう。例:\"Eu queria um café, por favor.\"、\"Eu gostaria de uma água.\""
+ },
+ "near-future-ir": {
+  "t": "Ir + 不定詞:近い未来",
+  "x": "これから起こることは、現在形の\"ir\" + 不定詞で言います。\"Eu vou estudar\"、\"Ela vai viajar\"。話し言葉で普通の未来の言い方です。二つの動詞の間に\"para\"は入れません。例:\"Amanhã eu vou estudar.\"、\"Nós vamos jantar fora.\""
+ },
+ "pret-ar": {
+  "t": "完全過去:-ar動詞",
+  "x": "終わった動作を表す単純過去です。-ar動詞の語尾は-ei、-ou、-amos、-aramです。\"falei\"、\"falou\"、\"falamos\"、\"falaram\"。\"nós\"の形は現在形と同じですが、\"ontem\"などの過去を表す語と一緒に使います。例:\"Ontem eu falei com ela.\"、\"Ela trabalhou muito ontem.\""
+ },
+ "gerund-progressive": {
+  "t": "Estar + ジェルンディオ",
+  "x": "ブラジルのポルトガル語では、進行形を\"estar\" + ジェルンディオ(-ndo)で作ります。\"Eu estou falando\"。ヨーロッパ式の\"estar a falar\"は使いません。ジェルンディオの語尾は\"-ando\"、\"-endo\"、\"-indo\"です。例:\"Ela está comendo agora.\"、\"Nós estamos estudando português.\""
+ },
+ "tem-existence": {
+  "t": "Tem / há:存在",
+  "x": "ブラジルでは\"tem\"が「〜がある・いる」の日常的な言い方です。\"Tem um banco perto daqui\"。複数でも形は変わりません。\"Há\"はもっと改まった言い方です。否定は\"Não tem ninguém\"です。例:\"Aqui tem muitas lojas.\"、\"Não tem ninguém em casa.\""
+ },
+ "conj-e-mas-ou": {
+  "t": "E, mas, ou",
+  "x": "\"e\"は「そして」、\"mas\"は「しかし」、\"ou\"は「または」です。\"mas\"を\"mais\"(もっと)と混同しないでください。\"ou\"にアクセントはありません。\"mas\"の前にはコンマを打ちます。\"Quero ir, mas não posso\"。例:\"Eu gosto de chá e de café.\"、\"Você quer café ou chá?\""
+ },
+ "comparative-mais-que": {
+  "t": "Mais ... do que:比較",
+  "x": "\"mais\"か\"menos\" + 形容詞 + \"do que\"(または\"que\"だけ)で比べます。\"mais alto do que meu irmão\"。英語の「-er than」は\"mais ... do que\"になります。数字の前では\"de\"を使います。\"mais de dez\"。例:\"Este livro é mais caro do que aquele.\"、\"Eu sou mais alto do que meu irmão.\""
+ },
+ "pret-er-ir": {
+  "t": "完全過去:-er動詞と-ir動詞",
+  "x": "-er動詞と-ir動詞の語尾は-i、-eu/-iu、-emos/-imos、-eram/-iramです。\"comi\"、\"comeu\"、\"comemos\"、\"comeram\"、\"parti\"、\"partiu\"、\"partimos\"。\"-eu\"と\"-iu\"だけが違います。例:\"Ontem eu comi arroz e feijão.\"、\"Ela partiu cedo.\""
+ },
+ "pret-ir-ser": {
+  "t": "完全過去:irとser",
+  "x": "\"ir\"と\"ser\"は過去形が同じです。\"fui\"、\"foi\"、\"fomos\"、\"foram\"。意味は文脈で決まります。\"Eu fui ao cinema\"(行った)と\"Ele foi simpático\"(〜だった)。\"foi\"にアクセントはありません。例:\"Ontem eu fui ao cinema.\"、\"Nós fomos à praia no domingo.\""
+ },
+ "pret-fazer-ter": {
+  "t": "完全過去:fazer, ter, estar",
+  "x": "語幹が不規則です。\"fazer\"は\"fiz, fez, fizemos, fizeram\"、\"ter\"は\"tive, teve, tivemos, tiveram\"、\"estar\"は\"estive, esteve, estivemos\"になります。一人称にアクセントのない\"-e\"型に従います。例:\"Ontem eu fiz o jantar.\"、\"Ela teve muito trabalho.\""
+ },
+ "imperfect": {
+  "t": "不完全過去:過去の習慣",
+  "x": "不完全過去は、習慣・過去に続いていた状況・描写を表します。語尾は-arが-ava、-ava、-ávamos、-avam、-er/-irが-ia、-ia、-íamos、-iamです。英語の'used to'や'was ...ing'にあたります。例:\"Meu avô contava histórias todas as noites.\"、\"Nós morávamos perto da praia.\""
+ },
+ "imperfect-irregular": {
+  "t": "不完全過去:ser, ter, ir, vir, pôr",
+  "x": "不完全過去で不規則なのは四つの動詞だけです。\"ser\"(era, éramos)、\"ter\"(tinha)、\"vir\"(vinha)、\"pôr\"(punha)。\"ir\"は規則的です。\"ia, íamos\"。\"íamos\"と\"éramos\"のアクセントに注意しましょう。例:\"Eu era muito tímido.\"、\"Ela tinha um cachorro grande.\""
+ },
+ "preterite-vs-imperfect": {
+  "t": "一つの文での完全過去と不完全過去",
+  "x": "背景や続いていた動作には不完全過去を、それを中断する終わった出来事には完全過去を使います。\"Eu estava em casa quando você ligou\"。完全過去は完了した動作を並べるときにも使います。英語話者はよく混同します。例:\"Enquanto ela cozinhava, ele leu o jornal.\"、\"Choveu muito, mas nós saímos.\""
+ },
+ "ter-que-precisar": {
+  "t": "Ter que / precisar de",
+  "x": "\"ter que\" + 不定詞は義務を表します。\"Eu tenho que estudar\"。\"Precisar de\" + 不定詞または名詞は「必要とする」という意味です。ブラジルでは\"ter de\"の方が改まった言い方です。\"que\"を抜かさないでください。例:\"Nós temos que sair agora.\"、\"Você precisa descansar.\""
+ },
+ "dever-poder": {
+  "t": "Deverとpoder",
+  "x": "\"dever\" + 不定詞は助言や強い推量を表します。\"Você deve beber mais água\"、\"Eles devem chegar às oito\"。\"Poder\"は許可や能力を表します。\"Posso entrar?\"。\"dever\"は名詞と一緒に使う「借りがある」の意味もあるので、混同しないでください。例:\"Você deve beber mais água.\"、\"Posso entrar?\""
+ },
+ "comparatives-irregular": {
+  "t": "Melhor, pior, maior, menor",
+  "x": "不規則な形容詞が四つあります。\"bom\"は\"melhor\"、\"mau\"は\"pior\"、\"grande\"は\"maior\"、\"pequeno\"は\"menor\"になります。\"mais bom\"や\"mais grande\"とは言いません。比べる相手には\"do que\"を使います。例:\"Este restaurante é melhor do que aquele.\"、\"Meu irmão é menor do que eu.\""
+ },
+ "superlative": {
+  "t": "最上級",
+  "x": "冠詞 + \"mais/menos\" + 形容詞で作ります。\"a mais inteligente\"。\"De\"で範囲を示します。\"da turma\"。不規則な形では\"o melhor\"、\"o pior\"のままです。冠詞のあとに\"mais\"を重ねないでください。例:\"Ela é a mais inteligente da turma.\"、\"Este é o melhor filme do ano.\""
+ },
+ "direct-object-pronouns": {
+  "t": "目的語代名詞:me, te, nos",
+  "x": "\"me\"、\"te\"、\"nos\"は「私を」「あなたを」「私たちを」の直接目的語を置き換え、ブラジルではふつう動詞の前に置きます。\"Eu te amo\"。\"você\"に対しては、\"te\"を使う人が多く、改まった場面では\"o/a\"も使います。例:\"Ela me viu no mercado.\"、\"Você nos ajudou muito.\""
+ },
+ "indirect-object": {
+  "t": "間接目的語:me, te, lhe, para ele",
+  "x": "\"me\"と\"te\"は間接目的語としても使えます。\"Ela me deu um livro\"。「彼に・彼女に」はブラジル人は\"lhe\"より\"para ele/ela\"を好みます。代名詞は動詞の前か、\"ir\"と不定詞の間に置きます。例:\"Eu vou escrever para ele.\"、\"Você pode me emprestar a caneta?\""
+ },
+ "possessive-dele": {
+  "t": "Dele, dela, deles:所有",
+  "x": "\"seu\"のあいまいさを避けるには、\"de\" + 代名詞を使います。\"dele\"、\"dela\"、\"deles\"、\"delas\"。名詞の後ろに置き、持たれている物ではなく持ち主に一致します。\"a casa dela\"。例:\"O carro dele é azul.\"、\"A casa deles fica longe.\""
+ },
+ "por-vs-para": {
+  "t": "Porとpara",
+  "x": "\"para\"は受取人・目的・目的地を表します。\"Este presente é para você\"。\"Por\"は原因・交換・通過を表します。\"Obrigado por tudo\"、\"passamos por Portugal\"。英語の'for'はどちらにもなります。例:\"Este presente é para você.\"、\"Nós viajamos por Portugal.\""
+ },
+ "prep-com-sem": {
+  "t": "ComとSem",
+  "x": "\"com\"は「〜と一緒に」、\"sem\"は「〜なしで」です。名詞か不定詞を取ります。\"sem fazer barulho\"。\"Comigo\"、\"contigo\"、\"conosco\"は\"com\"との特別な形です。一般的な名詞の場合、\"sem\"のあとに冠詞は付けません。例:\"Eu bebo café sem açúcar.\"、\"Ela mora com os pais.\""
+ },
+ "ha-tempo": {
+  "t": "Há + 時間:期間",
+  "x": "\"há\" + 時間表現は「〜前」や「〜の間」を表します。\"há dois anos\"。現在形と使うと期間を表します。\"Eu moro aqui há dois anos\"(二年前から住んでいる)。過去形と使うと「〜前」です。\"Cheguei há dois anos\"。例:\"Ela estuda português há muito tempo.\"、\"Há três dias que não chove.\""
+ },
+ "porque": {
+  "t": "Porque / por que / por quê",
+  "x": "\"por que\"(二語)は疑問文の始めに使います。\"Por que você está triste?\"。\"Porque\"(一語)は答えです。\"Porque estou cansado\"。アクセント付きの\"Por quê\"は疑問文の文末で使います。\"Você saiu, por quê?\"。\"Porquê\"は名詞です。例:\"Eu estou cansado porque trabalhei muito.\"、\"Por que você está triste?\""
+ },
+ "if-clause-simple": {
+  "t": "Se + 現在形",
+  "x": "\"se\" + 現在形は現実的な条件を表し、結果は現在形か近い未来です。\"Se chover, eu fico em casa\"。ブラジルでは\"se\"の節に未来接続法を使います。習慣を言うなら現在形でもかまいません。例:\"Se você estudar, vai passar.\"、\"Se eu puder, eu ajudo.\""
+ },
+ "imperative-negative": {
+  "t": "否定命令形",
+  "x": "接続法の形の前に\"não\"を置きます。\"Não fale alto\"、\"Não coma tanto doce\"。\"você\"の否定形は肯定形と同じで、\"não\" + その形です。\"vocês\"には\"Não falem\"と言います。例:\"Não abra a janela.\"、\"Não fale alto aqui.\""
+ },
+ "ficar": {
+  "t": "Ficar:状態・変化・場所",
+  "x": "\"ficar\"にはいろいろな意味があります。「とどまる」(\"Eu fico em casa\")、「〜になる」(\"Ela ficou feliz\")、「〜にある」(\"O supermercado fica perto daqui\")。位置を言うときは\"ser/estar\"の代わりによく使われます。例:\"Ela ficou feliz com a notícia.\"、\"O supermercado fica perto daqui.\""
+ },
+ "ja-ainda": {
+  "t": "Já, ainda, ainda não",
+  "x": "\"já\"は「すでに」の意味で、疑問文では「もう」にもなります。\"Você já comeu?\"。\"Ainda\"は「まだ」、\"ainda não\"は「まだ〜ない」です。\"Ela ainda não chegou\"。動詞の前に置きます。例:\"Eu já terminei o trabalho.\"、\"Ela ainda não chegou.\""
+ },
+ "degree-demais": {
+  "t": "Muito, demais, bem, bastante",
+  "x": "\"demais\"は形容詞や動詞の後ろに置き、「〜すぎる」の意味です。\"quente demais\"。\"Muito\"は前に置きます。\"muito quente\"。\"Bem\"は「とても」の意味にもなります(\"bem pequeno\")。\"bastante\"は「かなり」です。\"muito demais\"とは言いません。例:\"Este café está quente demais.\"、\"Ela canta muito bem.\""
+ },
+ "all-each": {
+  "t": "Todo, toda, cada, todos",
+  "x": "\"todo dia\"は冠詞なしで「毎日」の意味です。\"Todo o dia\"は「一日中」の意味です。\"Cada\"は不変で、単数名詞と使います。\"cada aluno\"。\"Todos os alunos\"は「生徒全員」です。例:\"Todo dia eu estudo.\"、\"Todos os alunos chegaram.\""
+ },
+ "indefinites": {
+  "t": "Alguém, ninguém, algo, nada",
+  "x": "\"alguém\"は「誰か」、\"ninguém\"は「誰も〜ない」です。\"algo\"は「何か」、\"nada\"は「何も〜ない」です。動詞の後ろでは二重否定にします。\"Não vi ninguém\"、\"Não tem nada\"。動詞の前では\"não\"は要りません。例:\"Alguém está na porta.\"、\"Não tem nada na geladeira.\""
+ },
+ "relative-que": {
+  "t": "関係代名詞:que",
+  "x": "\"que\"は名詞を節に結び、人にも物にも、主語にも目的語にも使います。\"o livro que eu li\"。目的語の代名詞を重ねないでください(\"o livro que eu li ele\"は誤りです)。英語のように\"que\"を省くこともしません。例:\"A casa que eles compraram é grande.\"、\"Eu conheço a moça que mora aqui.\""
+ },
+ "relative-onde": {
+  "t": "Onde / em que:場所",
+  "x": "\"onde\"は「どこ」の意味で、場所に結びつきます。\"a cidade onde eu nasci\"。\"em que\"も同じように使えます。\"a casa em que moro\"。\"Onde\"は時間には使いません。例:\"O restaurante onde jantamos é caro.\"、\"Esta é a cidade onde eu nasci.\""
+ },
+ "polite-poderia": {
+  "t": "Poderia, gostaria:丁寧さ",
+  "x": "条件法の\"poderia\"と\"gostaria\"は依頼をやわらげます。\"Poderia me ajudar, por favor?\"。不完全過去の\"podia\"も話し言葉ではよく使います。これらの形は\"pode\"より敬意が感じられます。例:\"Eu gostaria de reservar uma mesa.\"、\"Podia repetir, por favor?\""
+ },
+ "doer-sentir": {
+  "t": "DoerとSentir",
+  "x": "\"doer\"は「痛む」の意味で、痛む部分に一致します。\"Minha cabeça dói\"、\"Meus pés doem\"。人は主語ではありません。\"Sentir\"は「感じる」の意味です。\"Eu sinto dor nas costas\"。\"eu sinto\"に注意しましょう。例:\"Minha cabeça dói.\"、\"Meus pés doem muito.\""
+ },
+ "weather": {
+  "t": "天気:está, faz",
+  "x": "状態には\"está\"を使います。\"Está chovendo\"、\"Está nublado\"。気温や日差しには\"faz\"を使います。\"Faz frio\"、\"Faz calor\"、\"Faz sol\"。動詞は単数のままです。未来には\"vai fazer\"を使います。例:\"Hoje está chovendo.\"、\"Faz muito frio no inverno.\""
+ },
+ "dates": {
+  "t": "日付:日・月・年",
+  "x": "\"dia\" + 基数 + \"de\" + 月で言います。\"dia cinco de maio\"。一日だけは\"primeiro\"を使います。\"dia primeiro de maio\"。年は一つの数として読みます。\"mil novecentos e noventa\"。年には\"em\"を使います。例:\"Hoje é dia cinco de maio.\"、\"Eu nasci em mil novecentos e noventa.\""
+ },
+ "too-also": {
+  "t": "Também, tampouco, nem",
+  "x": "\"também\"は「も」「また」の意味です。\"Eu também gosto\"。\"Também não\"は「〜もない」の意味です。\"Eu também não\"。\"Nem\"は「〜さえ〜ない」「〜も〜ない」の意味です。\"Eles nem telefonaram\"。否定に同意するときに\"também\"だけを使うことはしません。例:\"Eu também gosto de música.\"、\"Ela não come carne e eu também não.\""
+ },
+ "as-as": {
+  "t": "Tão ... quanto:同等比較",
+  "x": "同じ程度のものは\"tão\" + 形容詞 + \"quanto\"(または\"como\")で比べます。\"tão alta quanto eu\"。動詞や名詞には\"tanto ... quanto\"を使います。\"Eu falo tanto quanto ela\"。\"Tanto\"は名詞に一致します。例:\"Ela é tão alta quanto eu.\"、\"Este livro é tão bom quanto o outro.\""
+ },
+ "no-na-contractions": {
+  "t": "Num, numa, nesse, naquele",
+  "x": "\"em\"は冠詞や指示詞と一つになります。\"num\"(em + um)、\"numa\"、\"nesse\"(em + esse)、\"naquele\"(em + aquele)、\"neste\"。普通の書き言葉ではこの縮約が必須です。例:\"Ele mora num apartamento pequeno.\"、\"A chave está nessa gaveta.\""
+ },
+ "pelo-pela": {
+  "t": "Pelo, pela(por + o/a)",
+  "x": "\"por\" + \"o/a/os/as\"は\"pelo\"、\"pela\"、\"pelos\"、\"pelas\"に縮約します。「〜を通って」「〜によって」「〜のために」の意味です。\"pelo parque\"。アポストロフィなしで一語で書きます。例:\"Eu passo pelo parque todo dia.\"、\"Obrigado pelo presente.\""
+ },
+ "vocabulary-family": {
+  "t": "家族と職業",
+  "x": "基本の語:\"pai, mãe, irmão, irmã, avô, avó, tio, tia, primo, prima\"。\"ser\"のあとの職業には冠詞を付けません。\"Meu pai é engenheiro\"。多くの職業は性で形が変わります。\"professor, professora\"。例:\"Minha irmã estuda medicina.\"、\"O irmão do meu pai é meu tio.\""
+ },
+ "pret-com-ser-estar": {
+  "t": "Foi / era / esteve",
+  "x": "過去でも\"ser\"と\"estar\"の区別は変わりません。\"O filme foi muito bom\"(終わった出来事)、\"Estava muito frio\"(続いていた状態)、\"Eu estive doente\"(終わった期間)。背景の描写には不完全過去を使います。例:\"Ontem estava muito frio.\"、\"Eu estive doente semana passada.\""
+ },
+ "stative-gostava": {
+  "t": "Gostava / queria:過去の状態",
+  "x": "過去の気持ち・望み・好みは、ポルトガル語では不完全過去で表します。\"Eu gostava de futebol\"、\"Ela queria ser médica\"。これらは出来事ではなく続いていた状態です。完全過去の\"quis\"(やってみて、したかった)は意味が違うので比べてみましょう。例:\"Eu gostava de jogar futebol.\"、\"Nós preferíamos o campo.\""
+ },
+ "pronoun-ele-ela-object": {
+  "t": "動詞の後ろの ele / ela",
+  "x": "ブラジルの日常の話し言葉では、\"ele\"と\"ela\"が目的語の\"o/a\"の代わりになります。\"Eu vi ela\"。書くときは\"Eu a vi\"が好まれます。\"A gente\"も目的語になります。\"chamou a gente\"。これはくだけた言い方です。例:\"Você conhece ele?\"、\"Ela chamou a gente para jantar.\""
+ },
+ "a-gente": {
+  "t": "A gente:私たち",
+  "x": "話し言葉の\"a gente\"は「私たち」の意味で、動詞は三人称単数になります。\"A gente vai\"。\"nós\"よりくだけた言い方です。目的語の形も\"a gente\"で、再帰は\"se\"です。\"A gente se vê\"。例:\"A gente vai ao cinema hoje.\"、\"A gente mora perto da praia.\""
+ },
+ "future-simple": {
+  "t": "単純未来",
+  "x": "不定詞全体に語尾を付けます。\"farei\"、\"chegarão\"、\"viajaremos\"。書き言葉や改まった話し言葉で使われ、日常会話では\"ir\" + 不定詞の方が普通です。語尾は-ei、-á、-emos、-ãoです。例:\"Amanhã eu farei o relatório.\"、\"Nós viajaremos em julho.\""
+ },
+ "conditional": {
+  "t": "条件法:futuro do pretérito",
+  "x": "不定詞に-ia、-ia、-íamos、-iamを付けます。\"compraria\"。丁寧な願い・仮定・過去から見た未来に使います。\"Ela disse que viria\"。不規則な語幹は\"faria\"、\"diria\"、\"traria\"です。例:\"Eu compraria uma casa se tivesse dinheiro.\"、\"Nós iríamos à praia se fizesse sol.\""
+ },
+ "present-subjunctive": {
+  "t": "現在接続法",
+  "x": "願望・疑い・感情・必要を表す動詞のあとに\"que\"と一緒に使います。\"Espero que você venha\"。\"eu\"の形の語幹から作り、-ar動詞は-e、それ以外は-aを付けます。不規則なものは\"seja\"、\"tenha\"、\"vá\"です。例:\"Eu quero que ela fale comigo.\"、\"É importante que nós estudemos mais.\""
+ },
+ "subjunctive-talvez": {
+  "t": "Talvez + 接続法",
+  "x": "\"talvez\"(たぶん)は動詞の前に来るとき接続法を取ります。\"Talvez ele venha\"。動詞の後ろなら直説法も可能ですが、あまり使いません。\"quem sabe\"も同じです。例:\"Talvez nós saiamos mais cedo.\"、\"Talvez ela tenha razão.\""
+ },
+ "subjunctive-quando": {
+  "t": "Quando / assim que + 未来接続法",
+  "x": "未来の出来事を表す\"quando\"や\"assim que\"のあとには未来接続法を使います。\"Quando eu tiver tempo\"。直説法は過去や習慣の出来事だけに使います。例:\"Assim que ele chegar, começamos.\"、\"Quando vocês vierem, vamos jantar.\""
+ },
+ "imperfect-subjunctive": {
+  "t": "不完全過去接続法:se eu tivesse",
+  "x": "完全過去の\"eles\"の形から-ramを取り、-sseを付けて作ります。\"tiveram\"は\"tivesse\"になります。仮定の\"se\"のあとに使い、条件法と組み合わせます。\"Se eu tivesse tempo, eu viajaria\"。例:\"Se ela soubesse, ela diria.\"、\"Se nós pudéssemos, iríamos.\""
+ },
+ "present-perfect": {
+  "t": "複合完全過去:tenho feito",
+  "x": "現在形の\"ter\" + 過去分詞は、今まで繰り返されている、または続いている動作を表します。\"Eu tenho estudado muito\"。一回きりの完了した出来事には使いません。\"Eu estudei ontem\"と言います。例:\"Ela tem trabalhado demais.\"、\"Nós temos viajado bastante.\""
+ },
+ "past-perfect": {
+  "t": "複合大過去",
+  "x": "不完全過去の\"ter\" + 過去分詞です。\"tinha saído\"。別の過去の出来事より前の動作を表します。\"Eu já tinha saído quando ele ligou\"。改まった\"saíra\"の代わりになります。例:\"Ela tinha terminado o trabalho.\"、\"Nós já tínhamos comido.\""
+ },
+ "passive-ser": {
+  "t": "ser による受動態",
+  "x": "\"ser\" + 主語に一致する過去分詞で作ります。\"O livro foi escrito por ela\"。行為者は\"por\"のあとに置きます。時制は\"ser\"の時制で決まります。過去分詞は一致します。\"A casa foi vendida\"。例:\"A casa foi vendida ontem.\"、\"Os alunos foram avisados ontem.\""
+ },
+ "passive-se": {
+  "t": "se による受動態",
+  "x": "\"se\" + 三人称の動詞で、行為者のない受動態になります。\"Vende-se casa\"、\"Alugam-se quartos\"。動詞はあとに続く名詞に一致します。看板や広告によく見られます。例:\"Vende-se casa.\"、\"Aqui fala-se português.\""
+ },
+ "personal-infinitive": {
+  "t": "人称不定詞",
+  "x": "不定詞に語尾を付けて、その不定詞自身の主語を示せます。\"para nós chegarmos\"。語尾は-、-es、-、-mos、-des、-emです。主語が異なるとき、前置詞や非人称表現のあとに使います。例:\"É melhor eles saírem logo.\"、\"Antes de irmos, vamos pagar.\""
+ },
+ "gerund-adverbial": {
+  "t": "ジェルンディオ:様態と同時進行",
+  "x": "ジェルンディオ(-ndo)は、どのようにして、またはしながら何かが起こるかを表します。\"Ela estudou ouvindo música\"。順序を表すのにも使います。\"Chegando em casa, eu ligo\"。主語は主動詞と同じです。例:\"Ele respondeu sorrindo.\"、\"Ela estudou ouvindo música.\""
+ },
+ "relatives-cujo": {
+  "t": "Cujo, em que, o qual",
+  "x": "\"cujo\"は「その〜が」の意味で、持ち主ではなく、あとに続く名詞に一致します。\"o autor cujo livro li\"。\"cujo\"のあとに冠詞は付けません。\"Em que\"と\"com quem\"は前置詞を取ります。例:\"A casa em que moro é antiga.\"、\"A moça com quem falei é médica.\""
+ },
+ "reported-speech": {
+  "t": "話法(間接話法)",
+  "x": "時制が一つ後ろにずれます。\"Ele disse que estava cansado\"(\"Estou cansado\"から)。現在は不完全過去に、完全過去は大過去に、未来は条件法になります。間接疑問文は\"se\"を使います。\"Eu perguntei se ela queria café\"。例:\"Ela falou que viria amanhã.\"、\"Eu perguntei se ela queria café.\""
+ },
+ "clitic-placement": {
+  "t": "代名詞の位置",
+  "x": "ブラジルの話し言葉では、代名詞をふつう動詞の前に置きます。\"Eu te ligo\"。\"não\"の後ろでも前に置きます。\"Não me diga isso\"。\"ir\" + 不定詞では不定詞の前に置きます。\"Vou te mandar\"。例:\"Eu te ligo amanhã.\"、\"Vou te mandar uma mensagem.\""
+ },
+ "pronoun-o-a": {
+  "t": "代名詞 o, a, lo, la, no, na",
+  "x": "\"o\"と\"a\"は直接目的語の代わりになります。\"Eu o vi\"。-rで終わる不定詞のあとでは、\"r\"を取って\"lo/la\"を付けます。\"comprá-lo\"。-mで終わる形のあとでは\"no/na\"を使います。\"viram-no\"。これらは改まった形です。例:\"Vou comprá-lo amanhã.\"、\"Ela a convidou para a festa.\""
+ },
+ "contrast-embora": {
+  "t": "Embora, apesar de",
+  "x": "\"embora\"は接続法を取ります。\"Embora chova, vamos sair\"。\"Apesar de\"は名詞か不定詞を取ります。\"Apesar de estar cansado\"。どちらも「〜けれども」「〜にもかかわらず」の意味です。例:\"Ela saiu, mesmo com chuva.\"、\"Apesar de estar cansado, ele trabalhou.\""
+ },
+ "cause-ja-que": {
+  "t": "Já que, como, por causa de",
+  "x": "\"já que\"と文頭の\"Como\"は、すでに分かっている原因を表します。\"Já que você está aqui\"。\"Por causa de\"は名詞を取ります。\"por causa da chuva\"。動詞の前の\"como\"は「〜なので」の意味です。例:\"Ficamos em casa por causa da chuva.\"、\"Como estava cansado, ele dormiu cedo.\""
+ },
+ "consequence-por-isso": {
+  "t": "Por isso, portanto, então",
+  "x": "これらは結果を原因に結びつけます。\"por isso\"(だから)、\"portanto\"(したがって)、\"então\"(それで)。\"Logo\"も「したがって」の意味です。\"Penso, logo existo\"。セミコロンかコンマの後ろに置きます。例:\"Estava chovendo; por isso ficamos em casa.\"、\"Ele estudou muito, então passou.\""
+ },
+ "time-enquanto": {
+  "t": "Enquanto, até que, depois que",
+  "x": "\"enquanto\"は「〜している間」の意味です。\"Ela lê enquanto o café esfria\"。\"Até que\"と\"depois que\"は、未来の出来事には未来接続法を取ります。\"até que você volte\"、\"depois que terminar\"。例:\"Vou esperar até que você volte.\"、\"Eu saio depois que terminar.\""
+ },
+ "purpose-para-que": {
+  "t": "Para que + 接続法",
+  "x": "\"para que\"は主語が違うときの目的を表し、接続法を取ります。\"Eu falo devagar para que você entenda\"。主語が同じなら\"para\" + 不定詞を使います。\"A fim de que\"は改まった形です。例:\"Ela estuda para passar na prova.\"、\"Eu falo devagar para que você entenda.\""
+ },
+ "acabar-de": {
+  "t": "Acabar de + 不定詞",
+  "x": "\"acabar de\" + 不定詞は「〜したばかり」の意味です。\"Eu acabei de chegar\"。現在形か完全過去を使い、英語の'have just'のような形は使いません。\"de\"を落とさないでください。例:\"Ela acabou de sair.\"、\"Nós acabamos de almoçar.\""
+ },
+ "continuar-voltar-a": {
+  "t": "Continuar a, voltar a, deixar de",
+  "x": "\"continuar a\"は「〜し続ける」、\"voltar a\"は「また〜する」、\"deixar de\"は「〜をやめる」の意味です。\"Eu deixei de fumar\"。いずれも不定詞と前置詞を取ります。ブラジルでは\"continuar\"も\"a\"を省くことがよくあります。例:\"Ele voltou a trabalhar ontem.\"、\"Ela continua a estudar de noite.\""
+ },
+ "ficar-participio": {
+  "t": "Ficar + 過去分詞 / 形容詞",
+  "x": "\"ficar\" + 形容詞または過去分詞は状態の変化を表します。\"Ela ficou surpresa\"。過去分詞は主語に一致します。「〜になる」「〜のままになる」の意味です。例:\"A loja ficou fechada o dia todo.\"、\"Eu fiquei preocupado com você.\""
+ },
+ "impersonal-haver": {
+  "t": "非人称の haver:havia, houve",
+  "x": "\"haver\"は「〜があった・いた」の意味で、単数のままです。\"Havia muita gente\"、\"Houve um acidente\"。名詞に一致しません。背景には\"havia\"、出来事には\"houve\"を使います。話し言葉では代わりに\"tem\"と\"tinha\"を使います。例:\"Ontem houve um acidente.\"、\"Vai haver uma reunião amanhã.\""
+ },
+ "pronominal-verbs": {
+  "t": "代名動詞",
+  "x": "いつも代名詞を伴う動詞があります。\"arrepender-se\"、\"queixar-se\"、\"esquecer-se de\"。代名詞は主語に一致します。\"Eu me arrependi\"。これらの動詞はよく前置詞を取ります。例:\"Ela se queixou do barulho.\"、\"Nós nos esquecemos da hora.\""
+ },
+ "imperative-subjunctive": {
+  "t": "você / vocês の命令形",
+  "x": "\"você\"と\"vocês\"の命令形は現在接続法から取ります。\"venha\"、\"façam\"、\"diga\"。\"por favor\"を付けるとやわらぎます。ブラジルでは\"tu\"の形は使いません。例:\"Venha cá, por favor.\"、\"Façam silêncio!\""
+ },
+ "the-more": {
+  "t": "Quanto mais ... mais",
+  "x": "\"quanto mais ... mais\"は「〜すればするほど〜」の意味です。\"Quanto mais eu estudo, mais eu aprendo\"。\"Quanto menos\"はその反対です。英語の'the'のように\"o\"を足さないでください。例:\"Quanto mais cedo, melhor.\"、\"Quanto menos tempo, mais pressa.\""
+ },
+ "superlative-absolute": {
+  "t": "絶対最上級:-íssimo",
+  "x": "形容詞に-íssimoを付けて「とても」の意味にします。\"gostoso\"は\"gostosíssimo\"、\"difícil\"は\"dificílimo\"になります。\"-íssima\"、\"-íssimos\"のように一致します。語根が不規則なものも多くあります。\"simpático\"は\"simpaticíssimo\"になります。例:\"Este bolo é gostosíssimo.\"、\"A prova foi dificílima.\""
+ },
+ "diminutives": {
+  "t": "指小辞と増大辞",
+  "x": "\"-inho/-inha\"は小さいものや愛着のあるものを表します。\"cachorrinho\"、\"casinha\"。\"-ão\"は大きいものを表します。\"carrão\"。\"-zinho\"の複数形は\"-zinhos\"です。愛情を表すこともあります。例:\"Eu tenho um cachorrinho.\"、\"Ele comprou um carrão.\""
+ },
+ "ir-vir-trazer-levar": {
+  "t": "Ir, vir, trazer, levar",
+  "x": "\"ir\"は離れて行くこと、\"vir\"は話し手の方へ来ることです。\"levar\"は持って行く、\"trazer\"は持って来るです。\"Pode trazer o livro?\"。\"Vir\"は不規則です。\"eu venho\"、\"você vem\"。例:\"Eu vou levar minha mãe ao médico.\"、\"Venha para cá, por favor.\""
+ },
+ "opinion-acho-que": {
+  "t": "意見:acho que",
+  "x": "\"acho que\" + 直説法で意見を述べます。\"Eu acho que ele tem razão\"。\"Na minha opinião\"も同じ働きをします。\"Concordar com\"は\"com\"を取ります。\"Concordo com você\"。否定の\"não acho que\"では接続法を使います。例:\"Na minha opinião, o filme é bom.\"、\"Concordo com você.\""
+ },
+ "apologies": {
+  "t": "謝罪と礼儀",
+  "x": "\"Desculpe\"(または\"desculpa\")は謝るとき、\"com licença\"は失礼しますというとき、\"sinto muito\"は残念な気持ちを表すときに使います。\"Obrigado\"は話し手に一致し、女性は\"obrigada\"と言います。頼むときは\"por favor\"を使います。例:\"Desculpe o atraso.\"、\"Com licença, posso passar?\""
+ },
+ "future-subjunctive-se": {
+  "t": "Se + 未来接続法",
+  "x": "\"se\" + 未来接続法は、まだ決まっていない未来の条件を表します。\"Se você quiser, eu ajudo\"。形は完全過去の\"eles\"の語幹から作ります。\"quiseram\"は\"quiser\"になります。例:\"Se ele vier, eu aviso.\"、\"Se nós pudermos, vamos.\""
+ },
+ "preposition-regency": {
+  "t": "動詞 + 前置詞",
+  "x": "動詞には決まった前置詞があります。\"depender de\"、\"pensar em\"、\"sonhar com\"、\"gostar de\"、\"precisar de\"。英語とは違います。'think about'は\"pensar em\"です。前置詞は冠詞と縮約します。例:\"Isso depende de você.\"、\"Eu penso em você.\""
+ },
+ "ser-vs-estar-adjectives": {
+  "t": "形容詞での ser と estar",
+  "x": "同じ形容詞でも意味が変わります。\"Ele é chato\"(生まれつき退屈な人)、\"Ele está chato hoje\"(今日は嫌な態度をとっている)。\"A sopa está fria\"(今の状態)。今の状態には\"estar\"を使います。例:\"Ele é muito chato.\"、\"A sopa está fria.\""
+ },
+ "expressions-time": {
+  "t": "Faz tempo, há muito, já faz",
+  "x": "\"faz\"または\"há\" + 時間 + \"que\"は期間を表します。\"Faz dois anos que eu moro aqui\"。\"Já faz uma hora que espero\"は強調した言い方です。\"Há pouco tempo\"は「少し前」の意味です。話し言葉では\"Faz\"の方がよく使われます。例:\"Ela saiu há pouco tempo.\"、\"Já faz uma hora que espero.\""
+ },
+ "obligation-it-is-necessary": {
+  "t": "É preciso que / é necessário",
+  "x": "\"É preciso\"と\"é necessário\" + 不定詞は一般的な必要を表します。\"É necessário chegar cedo\"。\"que\"を付けるときは接続法を使います。\"É preciso que você estude\"。どちらも非人称です。例:\"É preciso que você estude.\"、\"É preciso que nós saibamos o endereço.\""
+ },
+ "imperfect-subj-wishes": {
+  "t": "Se eu fosse:願望",
+  "x": "不完全過去接続法は、非現実の願望や条件を表します。\"Se eu fosse rico\"。\"Eu queria que ele estivesse aqui\"。\"Quem me dera\"は「〜だったらなあ」の意味です。条件法と組み合わせます。例:\"Se eu fosse rico, viajaria o mundo.\"、\"Eu queria que ele estivesse aqui.\""
+ },
+ "future-subjunctive-quando": {
+  "t": "未来接続法",
+  "x": "まだ決まっていない未来の出来事を表す\"quando\"、\"se\"、\"quem\"、\"assim que\"のあとに使います。\"Quando eu for a Lisboa\"。完全過去の\"eles\"の語幹 + -rで作ります。\"fizeram\"は\"fizer\"になります。例:\"Se você fizer isso, vai se arrepender.\"、\"Quem quiser pode sair.\""
+ },
+ "future-perfect": {
+  "t": "未来完了:terei feito",
+  "x": "未来形の\"ter\" + 過去分詞は、未来のある時点までに終わっている動作を表します。\"terei chegado\"。話し言葉では\"vou ter feito\"か単純未来を使います。例:\"Quando você voltar, ela já terá saído.\"、\"Daqui a um ano nós teremos terminado o curso.\""
+ },
+ "conditional-perfect": {
+  "t": "条件法完了:teria feito",
+  "x": "条件法の\"ter\" + 過去分詞は、実現しなかった過去の結果を表します。\"teria passado\"。\"se\" + 大過去接続法と組み合わせます。\"Se eu tivesse estudado, teria passado\"。例:\"Ela teria vindo se soubesse.\"、\"Nós teríamos chegado cedo sem o trânsito.\""
+ },
+ "subjunctive-perfect": {
+  "t": "完了接続法:tenha feito",
+  "x": "現在接続法の\"ter\" + 過去分詞です。\"tenha feito\"。完了した出来事についての希望・疑い・感情を表す動詞のあとに使います。\"Espero que ele tenha chegado\"。例:\"Duvido que ela tenha dito isso.\"、\"Talvez eles tenham esquecido.\""
+ },
+ "concessive-ainda-que": {
+  "t": "Ainda que, mesmo que",
+  "x": "\"ainda que\"と\"mesmo que\"は接続法を取り、「たとえ〜でも」「〜けれども」の意味です。\"Ainda que chova, eu vou\"。\"Por mais que\"は「どんなに〜でも」の意味です。例:\"Mesmo que ele peça, eu não aceito.\"、\"Por mais que tente, não consigo.\""
+ },
+ "conditional-desde-que": {
+  "t": "Desde que, caso, contanto que",
+  "x": "これらの条件は接続法を取ります。\"desde que\"(〜である限り)、\"caso\"(〜の場合に備えて)、\"contanto que\"(〜という条件で)。\"Caso\"は常に接続法を使います。\"Caso chova\"。例:\"Eu vou, desde que você venha também.\"、\"Eu ajudo, contanto que você me avise.\""
+ },
+ "temporal-subj": {
+  "t": "Assim que, logo que, sempre que",
+  "x": "\"assim que\"、\"logo que\"、\"sempre que\"は時間的な出来事を結びます。未来の意味では接続法を使います。\"Assim que eu chegar\"。習慣には現在形を使います。\"sempre que me vê\"。例:\"Ele sorri sempre que me vê.\"、\"Eu aviso logo que souber de algo.\""
+ },
+ "consecutive-tao-que": {
+  "t": "Tão ... que, de modo que",
+  "x": "\"tão\" + 形容詞 + \"que\"は結果を表します。\"tão cansado que dormiu\"。\"Tanto\" + 名詞または動詞も同じです。\"tanto que\"。\"De modo que\"は目的を表すとき接続法を取ることがあります。例:\"Estava tão cansado que dormiu em pé.\"、\"Choveu tanto que a rua alagou.\""
+ },
+ "reported-tenses": {
+  "t": "間接話法での時制",
+  "x": "伝える動詞が過去のときは時制をずらします。現在は不完全過去に、完全過去は大過去に、未来は条件法になります。\"Ela afirmou que tinha terminado\"。\"afirmar\"や\"garantir\"のような動詞が発言を導きます。例:\"Ele garantiu que iria ajudar.\"、\"Eu disse que precisava de um tempo.\""
+ },
+ "relative-prepositions": {
+  "t": "前置詞 + 関係詞",
+  "x": "前置詞は関係詞の前に置きます。\"de quem\"、\"com quem\"、\"em que\"、\"por onde\"、\"sobre o qual\"。人については、前置詞のあとに\"Que\"だけでは足りません。例:\"A pessoa de quem falei chegou.\"、\"Esta é a rua por onde passamos.\""
+ },
+ "clitics-formal": {
+  "t": "改まった代名詞:ênclise と mesóclise",
+  "x": "改まった書き言葉では、代名詞をハイフンで動詞のあとに付けます(\"ênclise\")。\"Entregaram-nos\"。未来形と条件法では動詞の中に入ります(\"mesóclise\")。\"Dir-lhe-ei\"。話し言葉ではまれです。例:\"Dir-lhe-ei a verdade.\"、\"Fazê-lo-emos amanhã.\""
+ },
+ "personal-infinitive-b2": {
+  "t": "人称不定詞の詳細",
+  "x": "主語が主動詞と違うとき、またははっきりさせるために、活用した不定詞を使います。\"sem eles saberem\"。-mos、-emなどの語尾を取ります。前置詞のあとによく使います。\"depois de terem terminado\"。例:\"Saímos sem eles saberem.\"、\"É possível nós chegarmos antes.\""
+ },
+ "double-participles": {
+  "t": "二重過去分詞",
+  "x": "二つの過去分詞を持つ動詞があります。規則形(\"aceitado\")は\"ter/haver\"と、短い形(\"aceito\")は\"ser/estar\"と使います。\"O pedido foi aceito\"。ほかに\"entregue\"、\"pego\"、\"ganho\"などがあります。例:\"O pedido foi aceito pela empresa.\"、\"Elas foram pegas pela chuva.\""
+ },
+ "crase": {
+  "t": "クラーゼ:à, às",
+  "x": "\"à\"は\"a\"(前置詞)と\"a\"(冠詞)の縮約です。\"ir a\"などが当てはまる女性名詞の前で使います。\"Vou à escola\"。時刻の前では\"às oito\"です。男性名詞や動詞の前では使いません。確認法:男性名詞に置き換えて\"ao\"になるか見ます。例:\"Ela chegou às oito horas.\"、\"Refiro-me àquela reunião.\""
+ },
+ "verb-agreement": {
+  "t": "動詞の一致",
+  "x": "動詞は主語の人称と数に一致します。\"A maioria dos alunos\"は単数か複数の動詞を取ります。時間を表すとき、\"Fazer\"と\"haver\"は単数です。\"Faz dois anos\"。\"a gente\"には単数を使います。例:\"A maioria dos alunos chegou cedo.\"、\"Os alunos chegaram atrasados.\""
+ },
+ "noun-agreement": {
+  "t": "一致:meio, bastante, só",
+  "x": "副詞の\"meio\"は不変です。\"Ela está meio cansada\"。形容詞のときは\"meia\"が一致します。\"duas e meia\"。形容詞の\"Bastante\"は一致します。\"bastantes pessoas\"。\"Só\"は「だけ」の意味です。例:\"Há bastantes pessoas aqui.\"、\"São duas e meia.\""
+ },
+ "idioms": {
+  "t": "慣用句",
+  "x": "慣用句は決まった形で、一語ずつ訳せません。\"estar com a cabeça nas nuvens\"(空想にふける)、\"uma mão na roda\"(大助かり)、\"pagar o pato\"(責任を負う)。まとまりとして覚えましょう。例:\"Ele estava com a cabeça nas nuvens.\"、\"Foi uma mão na roda.\""
+ },
+ "discourse-markers": {
+  "t": "談話標識",
+  "x": "\"aliás\"は付け足しを、\"então\"は話を再開したりまとめたりするのを、\"né\"は同意を求めるのを(くだけた言い方)、\"mas\"は対比を表します。話の流れを整えます。\"Valeu a pena\"は「それだけの価値があった」の意味です。例:\"Aliás, você viu o jogo ontem?\"、\"Foi difícil, mas valeu a pena.\""
+ },
+ "cleft-e-que": {
+  "t": "強調:é que, foi ... que",
+  "x": "\"é que\"は強調や説明を加えます。\"Eu não vou, é que estou cansado\"。\"Foi ... que\"は一つの要素に焦点を当てます。\"Foi ele que me avisou\"。\"ser\"の時制は変えられます。例:\"Foi ele que me avisou.\"、\"É aqui que eu moro.\""
+ },
+ "se-apassivador": {
+  "t": "Se:受動と不確定主語",
+  "x": "\"se\" + 動詞は、受動(動詞は名詞に一致する:\"Vendem-se casas\")にも、前置詞を取る動詞での不確定主語(動詞は単数のまま:\"Precisa-se de funcionários\")にもなります。例:\"Precisa-se de funcionários.\"、\"Vive-se bem aqui.\""
+ },
+ "linking-verbs": {
+  "t": "連結動詞",
+  "x": "\"tornar-se\"、\"parecer\"、\"permanecer\"、\"ficar\"は主語と補語を結び、形容詞や名詞を取ります。補語は主語に一致します。\"Elas permaneceram caladas\"。例:\"Ela tornou-se médica.\"、\"Ele parece cansado.\""
+ },
+ "aspectual-vir-gerund": {
+  "t": "Vir / ir / andar + ジェルンディオ",
+  "x": "\"vir\" + ジェルンディオは今まで続いている動作を表します。\"vem crescendo\"。\"ir\" + ジェルンディオは徐々に進む変化を表します。\"vão subindo\"。\"andar\" + ジェルンディオは繰り返しや習慣的な状態を表します。\"anda estudando\"。例:\"A economia vem crescendo.\"、\"Ela anda estudando muito.\""
+ },
+ "formal-comparison": {
+  "t": "改まった比較",
+  "x": "ラテン語由来の比較級は\"que\"や\"do que\"ではなく\"a\"を取ります。\"superior a\"、\"inferior a\"、\"anterior a\"、\"posterior a\"。冠詞が付くと\"ao\"、\"à\"になります。例:\"Este resultado é superior ao anterior.\"、\"O custo foi inferior ao previsto.\""
+ },
+ "probability": {
+  "t": "推量",
+  "x": "\"deve estar\"はありそうな推測を表します。\"Ele deve estar em casa\"。\"Pode ser que\"は接続法を取ります。\"Pode ser que chova\"。\"Parece que\"は直説法を取ります。例:\"Ele deve estar em casa.\"、\"Parece que vai chover.\""
+ },
+ "regret-lamento": {
+  "t": "Lamento que, tomara que",
+  "x": "\"lamento que\"と\"tomara que\"は接続法を取ります。\"Lamento que você não tenha vindo\"。\"Tomara que dê tudo certo\"は希望を表します。\"Queria ter\" + 過去分詞は後悔を表します。例:\"Tomara que dê tudo certo.\"、\"Eu queria ter ido à festa.\""
+ },
+ "correlation-tanto": {
+  "t": "Tanto ... quanto; não só ... mas também",
+  "x": "\"tanto ... quanto\"は「〜も〜も」の意味です。\"Tanto ele quanto ela vieram\"。\"Não só ... mas também\"は「〜だけでなく〜も」の意味です。\"tanto ... quanto\"では動詞は複数になります。例:\"Não só estuda, mas também trabalha.\"、\"Ela fala tanto inglês quanto francês.\""
+ },
+ "contrast-enquanto": {
+  "t": "Enquanto(対比)、ao passo que",
+  "x": "\"enquanto\"は二つの事実を対比できます。\"Ele gosta de praia, enquanto ela prefere montanha\"。\"Ao passo que\"はもっと改まった言い方です。\"Uns ... outros\"は「ある人は〜、他の人は〜」の意味です。例:\"Eu trabalho, ao passo que ele descansa.\"、\"Uns gostam, outros não.\""
+ },
+ "even-if-mesmo": {
+  "t": "Mesmo + ジェルンディオ / mesmo assim",
+  "x": "\"mesmo assim\"は「それでも」の意味です。\"Estava doente, mas mesmo assim foi trabalhar\"。\"Mesmo\" + 形容詞またはジェルンディオは「〜なのに」の意味です。\"Mesmo cansado\"。\"Porém\"は改まった「しかし」です。例:\"Mesmo cansado, ele continuou.\"、\"Chovia, porém saímos.\""
+ },
+ "formal-register": {
+  "t": "改まった文体",
+  "x": "改まった手紙は\"Prezado senhor\"か\"Prezada senhora\"で始まり、\"Atenciosamente\"で終わります。\"agradeço desde já\"を使います。\"pra\"や\"né\"のような縮約は避けます。例:\"Prezado senhor, escrevo para solicitar informações.\"、\"Atenciosamente, Maria Silva.\""
+ },
+ "colloquial-informal": {
+  "t": "くだけた話し言葉",
+  "x": "話し言葉では\"para\"が\"pra\"に、\"está\"が\"tá\"になり、\"cadê\"は「どこ」の意味になります。\"Né\"は付加疑問です。改まった書き言葉や試験では避け、\"para\"と\"está\"はそのまま書きます。\"Cadê\"はブラジル特有です。例:\"Cadê meu celular?\"、\"Ele vai pra casa agora.\""
+ },
+ "verbs-of-saying": {
+  "t": "発言を表す動詞",
+  "x": "\"afirmar\"、\"declarar\"、\"sugerir\"、\"negar\"は\"que\"か不定詞で発言を伝えます。\"Sugerir que\"は接続法を取ります。\"sugeriu que fôssemos\"。\"Negar\" + 不定詞は\"negaram ter dito\"です。例:\"O ministro afirmou que não haverá aumento.\"、\"Ela sugeriu que fôssemos embora.\""
+ },
+ "cause-devido-a": {
+  "t": "Devido a, graças a, em virtude de",
+  "x": "\"devido a\"と\"em virtude de\"は改まった原因を、\"graças a\"は良い原因を表します。名詞句を取り、\"a/de\"が縮約します。\"devido à chuva\"。例:\"O voo atrasou devido à chuva.\"、\"Graças a você, tudo deu certo.\""
+ },
+ "result-de-forma-que": {
+  "t": "De forma que, com isso, assim",
+  "x": "\"de forma que\"は結果(直説法)または目的(接続法)を導きます。\"Com isso\"と\"assim\"は結果をつなぎます。\"Trabalhou duro; assim, conseguiu a vaga\"。例:\"Ele estudou, de forma que passou.\"、\"Perdi o ônibus, com isso cheguei tarde.\""
+ },
+ "condition-salvo": {
+  "t": "A menos que, salvo se, exceto",
+  "x": "\"a menos que\"は接続法を取ります。\"a menos que chova\"。\"Salvo\"(\"se\"か名詞と)と\"exceto\"は「〜を除いて」の意味で、名詞か\"se\"を取ります。\"exceto\"は決して接続法を取りません。例:\"Eu vou, a menos que chova muito.\"、\"Todos saíram, exceto ele.\""
+ },
+ "adverbs-ly": {
+  "t": "-mente の副詞",
+  "x": "形容詞の女性形に\"-mente\"を付けます。\"claro\"は\"claramente\"、\"rápido\"は\"rapidamente\"になります。並べるときは最後の語だけに\"-mente\"を付けます。例:\"Ela falou claramente.\"、\"Infelizmente, não posso ir.\""
+ },
+ "pres-irregular-sair-ver": {
+  "t": "現在形の不規則動詞:sair, ver, vir, dar",
+  "x": "よく使う不規則動詞です。\"sair\"(saio, sai)、\"ver\"(vejo, vê, vemos)、\"vir\"(venho, vem)、\"dar\"(dou, dá, damos)。\"vê\"と\"dá\"のアクセントに注意しましょう。例:\"Eu saio de casa às sete.\"、\"Nós damos aulas de inglês.\""
+ },
+ "pres-irregular-dizer-pedir": {
+  "t": "現在形の不規則動詞:dizer, pedir, saber, pôr",
+  "x": "\"dizer\"(digo, diz)、\"pedir\"(peço, pede)、\"saber\"(sei, sabe)、\"pôr\"(ponho, põe)。\"peço\"のセディーユと\"põe\"のチルダに注意しましょう。\"nós\"の形は規則的です。\"dizemos\"、\"pedimos\"。例:\"Eu digo a verdade.\"、\"Eu não sei a resposta.\""
+ },
+ "adjective-position": {
+  "t": "形容詞の位置",
+  "x": "ほとんどの形容詞は名詞の後ろに置きます。\"carro vermelho\"。語調や意味が変わって前に置けるものもあります。\"uma boa professora\"、\"uma grande cidade\"。\"Bom\"と\"grande\"はよく前に来ます。例:\"Eu tenho um carro vermelho.\"、\"Ela é uma boa professora.\""
+ },
+ "quantifiers-algum": {
+  "t": "Algum, nenhum, vários, muitos",
+  "x": "\"algum\"は「いくつかの」の意味で一致します。\"alguns amigos\"。\"Nenhum\"は「一つも〜ない」の意味で、動詞のあとでは\"não\"と使います。\"Não tenho nenhum problema\"。\"Vários\"と\"muitos\"は複数形です。例:\"Eu tenho alguns amigos no Brasil.\"、\"Vários alunos chegaram atrasados.\""
+ },
+ "indirect-lhe": {
+  "t": "Lhe と para + 人",
+  "x": "\"lhe\"は「彼に・彼女に・あなたに」の改まった間接目的語の代名詞です。\"Eu lhe dei o recado\"。ブラジルでは\"para ele/ela\"の方がよく使われます。\"Nos\"と\"me\"も使えます。例:\"Nós vamos mandar uma carta para ela.\"、\"Ele nos contou a verdade.\""
+ },
+ "saber-conhecer": {
+  "t": "SaberとConhecer",
+  "x": "\"saber\"は事実を知っていること、またはやり方を知っていることを表します。\"Eu sei nadar\"。\"Conhecer\"は人や場所をよく知っていることを表します。\"Eu conheço essa cidade\"、\"Você conhece a Ana?\"。人に\"saber\"は使いません。例:\"Eu conheço essa cidade.\"、\"Eu sei nadar.\""
+ },
+ "emotion-subjunctive": {
+  "t": "感情 + 接続法",
+  "x": "主語が異なるとき、感情や疑いを表す動詞のあとには接続法を使います。\"Fico feliz que você esteja aqui\"、\"Tenho medo que ele perca o voo\"。\"Duvidar que\"も同じです。例:\"Fico feliz que você esteja aqui.\"、\"Duvido que ela saiba a resposta.\""
+ },
+ "if-i-were-you": {
+  "t": "Se eu fosse você...",
+  "x": "助言は\"se eu fosse você\" + 条件法で言います。\"Se eu fosse você, aceitaria\"。\"No seu lugar\"は「あなたの立場なら」の意味です。\"se\"の節は不完全過去接続法を取ります。例:\"Se eu fosse você, não iria.\"、\"Eu, no seu lugar, faria o mesmo.\""
+ },
+ "perception-verbs": {
+  "t": "Ver / ouvir + 不定詞",
+  "x": "\"ver\"、\"ouvir\"、\"sentir\"のあとには、目的語の代名詞 + 不定詞を使います。\"Eu vi ela chegar\"。不定詞は不変か人称不定詞です。\"Ouvi eles cantarem\"。例:\"Ele me viu sair.\"、\"Ouvi eles cantarem.\""
+ },
+ "impersonal-se": {
+  "t": "非人称の se",
+  "x": "\"se\" + 三人称単数の動詞は一般的な主語を表します。\"Vive-se bem aqui\"、\"Come-se bem aqui\"。動詞は単数のままです。直接目的語とは使いません。それは受動態です。例:\"Aqui trabalha-se muito.\"、\"Fala-se muito de futebol.\""
+ },
+ "adverb-frequency": {
+  "t": "Sempre, nunca, às vezes, quase",
+  "x": "\"sempre\"は「いつも」、\"nunca\"は「決して〜ない」、\"às vezes\"は「ときどき」、\"quase\"は「ほとんど」です。動詞の前の\"Nunca\"に\"não\"は要りません。\"Ela nunca chega atrasada\"。動詞の後ろでは\"não ... nunca\"を使います。例:\"Eu sempre tomo café de manhã.\"、\"Às vezes eu vou de bicicleta.\""
+ },
+ "estar-participle": {
+  "t": "Estar + 過去分詞",
+  "x": "\"estar\" + 過去分詞は動作の結果を表し、主語に一致します。\"A porta está fechada\"。動作そのものを表す\"ser\" + 過去分詞と比べましょう。例:\"As contas já estão pagas.\"、\"O trabalho estava terminado.\""
+ },
+ "noun-clauses": {
+  "t": "名詞節:é importante que",
+  "x": "必要・可能性・推量を表す非人称表現は、\"que\" + 接続法を取ります。\"É importante que você chegue cedo\"。\"É provável que\"と\"é possível que\"も接続法を取ります。例:\"É possível que ela esteja doente.\"、\"É provável que eles venham.\""
+ },
+ "reported-questions": {
+  "t": "間接疑問文",
+  "x": "はい・いいえの間接疑問文は\"se\"を使います。\"Ele perguntou se eu queria ajuda\"。疑問詞のある疑問文は疑問詞をそのまま残します。\"Ela quis saber onde eu morava\"。語順は平叙文と同じです。例:\"Ela quis saber onde eu morava.\"、\"Eu não sei quando ele chega.\""
+ },
+ "ao-inves-de": {
+  "t": "Em vez de, ao invés de",
+  "x": "\"em vez de\"は「〜の代わりに」の意味です。\"em vez de sair\"。\"Ao invés de\"は「〜とは反対に」の意味で、もっと改まった言い方ですが、「〜の代わりに」の意味で使う人も多くいます。どちらも不定詞を取ります。\"Preferir ... a ...\"は比較を表します。例:\"Ele estudou em vez de sair.\"、\"Ela prefere café a chá.\""
+ }
+}
