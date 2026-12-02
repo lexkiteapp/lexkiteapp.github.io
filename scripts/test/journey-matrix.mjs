@@ -227,7 +227,7 @@ async function jTrain(h) {
 // Thi thử: #/tests → #/mock mở đề + thoát có hỏi
 async function jMock(h) {
   await h.step('tab Thi', async () => { await h.boot('/home'); await h.tab('tests'); h.ok(/^#\/tests/.test(await h.hash()), 'tab Thi → #/tests'); await h.screen('thi', { tab: 'tests' }); });
-  await h.step('#/mock', async () => { await h.click('#view a[href="#/mock"]'); h.ok(await h.wait('#mkGo', 25000), '#/mock có nút Bắt đầu'); await h.screen('thi thử', { tab: 'tests' }); });
+  await h.step('#/mock', async () => { await h.click('#view a[href="#/mock"], #view [data-href="#/mock"]'); h.ok(await h.wait('#mkGo', 25000), '#/mock có nút Bắt đầu'); await h.screen('thi thử', { tab: 'tests' }); });
   await h.step('mở đề', async () => { await h.click('#mkGo', { wait: 500 }); h.ok(/^#\/mock\/run/.test(await h.hash()), 'mở đề → #/mock/run'); h.ok(await h.wait('#mkQuit, #mkStart', 20000), 'đề thi phải có nút thoát hoặc bắt đầu'); if (await h.has('#mkStart')) await h.click('#mkStart', { wait: 400 }); h.ok(await h.wait('#mkQuit', 15000), 'đề thi đang làm phải có nút thoát #mkQuit'); await h.screen('đề thi', { tab: 'tests', focus: true }); });
   await h.step('thoát có hỏi', async () => {
     const d0 = h.dialogs.length; await h.click('#mkQuit', { wait: 300 });

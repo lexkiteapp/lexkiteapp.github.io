@@ -225,16 +225,16 @@
     const newBtn = `<button type="button" class="btn primary" id="lkrNew"><span aria-hidden="true">⚑</span> ${esc(t('Báo cáo sự cố'))}</button>`;
     const wire = () => { const b = d.getElementById('lkrNew'); if (b) b.onclick = () => open({}); };
     if (!tok) {
-      view.innerHTML = `<div class="lkr-page"><h1>${esc(t('Báo lỗi của tôi'))}</h1>${list() || `<p class="muted">${esc(t('Bạn chưa gửi báo lỗi nào.'))}</p>`}<div>${newBtn}</div></div>`;
+      view.innerHTML = `<div class="page-head"><div><h1>${esc(t('Báo lỗi của tôi'))}</h1></div></div><div class="lkr-page">${list() || `<p class="muted">${esc(t('Bạn chưa gửi báo lỗi nào.'))}</p>`}<div>${newBtn}</div></div>`;
       wire();
       if (arg === 'new') { const dom = String((q && q.get && q.get('d')) || '').toLowerCase(); open({ dom: /^[a-z0-9.-]{1,100}$/.test(dom) && dom.includes('.') ? dom : '', route: 'popup' }); }
       return;
     }
-    view.innerHTML = `<div class="lkr-page" aria-busy="true"><h1>${esc(t('Trạng thái báo lỗi'))}</h1><p class="muted">${esc(t('Đang tải…'))}</p></div>`;
+    view.innerHTML = `<div class="page-head"><div><h1>${esc(t('Trạng thái báo lỗi'))}</h1><p class="muted">${esc(t('Đang tải…'))}</p></div></div><div class="lkr-page" aria-busy="true"></div>`;
     let r; try { r = await post({ op: 'status', t: tok }); } catch (e) { r = { _s: 0 }; }
-    if (!r.id) { view.innerHTML = `<div class="lkr-page"><h1>${esc(t('Trạng thái báo lỗi'))}</h1><p>${esc(r._s === 404 ? t('Không tìm thấy báo lỗi này.') : t('Không gửi được. Kiểm tra kết nối rồi thử lại.'))}</p><div>${newBtn}</div></div>`; wire(); return; }
+    if (!r.id) { view.innerHTML = `<div class="page-head"><div><h1>${esc(t('Trạng thái báo lỗi'))}</h1><p>${esc(r._s === 404 ? t('Không tìm thấy báo lỗi này.') : t('Không gửi được. Kiểm tra kết nối rồi thử lại.'))}</p></div></div><div class="lkr-page"><div>${newBtn}</div></div>`; wire(); return; }
     const a = mine(), me = a.find(x => x.t === tok); if (me) { me.st = r.status; me.upd = r.upd; me.seen = r.upd; ls.set(KEY, a); post({ op: 'seen', t: tok }).catch(() => {}); }
-    view.innerHTML = `<div class="lkr-page"><h1>${esc(t('Trạng thái báo lỗi'))}</h1>
+    view.innerHTML = `<div class="page-head"><div><h1>${esc(t('Trạng thái báo lỗi'))}</h1></div></div><div class="lkr-page">
       <div class="card"><div class="lkr-row" style="justify-content:space-between"><div class="lkr-tid">${esc(r.id)}</div>${chip(r.status)}</div>
         <p class="muted small">${esc(catName(r.cat))} · ${esc(t('Gửi lúc {d}', { d: when(r.at) }))}${r.upd > r.at ? ' · ' + esc(t('Cập nhật {d}', { d: when(r.upd) })) : ''}</p>
         ${timeline(r)}
