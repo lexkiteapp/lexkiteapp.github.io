@@ -1,0 +1,752 @@
+{
+ "state": {
+  "mis": [
+   {
+    "w": "The state of my room are terrible.",
+    "r": "The state of my room is terrible.",
+    "why": "The subject is the singular noun state, so the verb must be is, not the plural are."
+   },
+   {
+    "w": "He lives in the state of Vietnam.",
+    "r": "He lives in the country of Vietnam.",
+    "why": "State usually means a region inside a country (like Texas); a whole country is called a country."
+   }
+  ],
+  "u": "State has three common senses: the government of a country (the state pays for schools), a region with its own government (the state of Texas), and a condition (in a poor state of health). When it means the government, many writers capitalise it in formal texts. For a condition, state is more general than situation and often appears in fixed phrases such as state of mind or in a state of shock."
+ },
+ "steal": {
+  "mis": [
+   {
+    "w": "A man stealed my wallet on the bus.",
+    "r": "A man stole my wallet on the bus.",
+    "why": "Steal is irregular: the past tense is stole, not stealed."
+   },
+   {
+    "w": "Someone stole me my phone.",
+    "r": "Someone stole my phone.",
+    "why": "You steal the thing and the owner appears in a possessive or after from; the person is not the object of steal."
+   }
+  ],
+  "u": "Steal takes the stolen thing as its object: he stole a bicycle. The victim appears as a possessive or after from, as in steal from the shop. The forms are steal, stole, stolen, so the car was stolen, not stealed. Do not confuse it with rob, whose object is the person or place robbed: rob a bank, but steal money."
+ },
+ "step": {
+  "mis": [
+   {
+    "w": "This is a important step in the process.",
+    "r": "This is an important step in the process.",
+    "why": "Use an, not a, before a word that starts with a vowel sound such as important."
+   },
+   {
+    "w": "We made a progress step by step.",
+    "r": "We made progress step by step.",
+    "why": "Progress is uncountable, so it takes no a; use step as the countable word instead."
+   }
+  ],
+  "u": "As a noun, step covers both a physical movement (take two steps back) and a stage in a plan (the first step is to make a list). It is countable, so say a step or several steps. Step is smaller and more concrete than stage: a process has many steps but usually only a few stages. The fixed phrase step by step means gradually and carefully."
+ },
+ "stomach": {
+  "mis": [
+   {
+    "w": "I have a pain in my stomach ache.",
+    "r": "I have a stomach ache.",
+    "why": "Stomach ache already means pain in the stomach, so do not add pain as well."
+   },
+   {
+    "w": "I felt sick in my stomachs.",
+    "r": "I felt sick in my stomach.",
+    "why": "A person has one stomach, so the noun stays singular here."
+   }
+  ],
+  "u": "Stomach names the organ that digests food, but in everyday speech it also means the belly area (she lay on her stomach). Medical English prefers abdomen for the area; stomach is friendlier and more common. Common patterns are stomach ache, upset stomach and on an empty stomach, which means before eating. It can also be a verb in negatives: I can't stomach that, meaning I cannot tolerate it."
+ },
+ "straight": {
+  "mis": [
+   {
+    "w": "The shop is straightly ahead.",
+    "r": "The shop is straight ahead.",
+    "why": "Straight is already an adverb in this sense; there is no form straightly here."
+   },
+   {
+    "w": "She has a straight hairs.",
+    "r": "She has straight hair.",
+    "why": "Hair is uncountable in this sense, so it has no plural s."
+   }
+  ],
+  "u": "Straight is both an adjective and an adverb with the same form: a straight line, and go straight home. As an adjective it describes lines, roads, hair and posture; as an adverb it means directly or without a detour. In directions, go straight on or straight ahead is natural. A straight answer means an honest, direct one, which is different from a simple answer."
+ },
+ "strange": {
+  "mis": [
+   {
+    "w": "He is strange to me.",
+    "r": "He is a stranger to me.",
+    "why": "Strange is an adjective, so a person who is unknown is a stranger."
+   },
+   {
+    "w": "It is strange that he doesn't came.",
+    "r": "It is strange that he didn't come.",
+    "why": "After does not or did not, the main verb takes the base form, and the past needs didn't."
+   }
+  ],
+  "u": "Strange describes something that is unfamiliar or hard to explain, often with a hint of unease: a strange noise, a strange feeling. Do not use it for a person you have not met; the noun for that is stranger. It is more neutral than weird, which sounds informal and stronger, and less gentle than unusual, which can even be positive. A common pattern is it is strange that, followed by a clause."
+ },
+ "straw": {
+  "mis": [
+   {
+    "w": "I drank the juice with a straws.",
+    "r": "I drank the juice with a straw.",
+    "why": "A is used with a singular noun; for plural say with straws."
+   },
+   {
+    "w": "This house roof is made of a straw.",
+    "r": "The roof of this house is made of straw.",
+    "why": "In this meaning straw is uncountable, so do not put a before it."
+   }
+  ],
+  "u": "Straw means the dry stalks left after grain is harvested, used for animal bedding, hats and roofs; in this sense it is uncountable, so say a bundle of straw. It is also a countable word for a drinking straw: a straw in my juice. Do not mix it up with hay, which is dried grass that animals eat. The idiom the last straw means the final problem that makes a situation unbearable."
+ },
+ "subclavian": {
+  "mis": [
+   {
+    "w": "The subclavian is the large vessel under the collarbone.",
+    "r": "The subclavian artery is the large vessel under the collarbone.",
+    "why": "Subclavian is an adjective, so it needs a noun such as artery or vein after it."
+   },
+   {
+    "w": "A doctor checked my subclavians arteries.",
+    "r": "A doctor checked my subclavian arteries.",
+    "why": "Adjectives in English do not take a plural s; only the noun arteries is plural."
+   }
+  ],
+  "u": "Subclavian is a medical adjective meaning lying under the clavicle, or collarbone. It almost always modifies a body part, as in subclavian artery or subclavian vein, and you will see it in anatomy texts and clinical reports rather than in conversation. It can be left or right: the right subclavian artery. It is a technical word, so avoid it in everyday writing unless the topic is the circulatory system."
+ },
+ "succeed": {
+  "mis": [
+   {
+    "w": "She succeeded to pass the exam.",
+    "r": "She succeeded in passing the exam.",
+    "why": "Succeed takes in plus an -ing form, not to plus an infinitive."
+   },
+   {
+    "w": "I hope you succeeding in your new job.",
+    "r": "I hope you succeed in your new job.",
+    "why": "After the subject you, a full verb is needed; succeeding alone is not a verb."
+   }
+  ],
+  "u": "Succeed means to achieve what you aimed for, and it is followed by in plus an -ing verb: she succeeded in finding a job. Do not say succeed to do. The noun is success and the adjective is successful, so you cannot use succeed as an adjective. Another sense, to follow someone into a role, is formal: Anna succeeded him as manager. Fail is the natural opposite for the first sense."
+ },
+ "succinctly": {
+  "mis": [
+   {
+    "w": "He explained the rules succinct.",
+    "r": "He explained the rules succinctly.",
+    "why": "Succinct is an adjective; to modify the verb explained you need the adverb succinctly."
+   },
+   {
+    "w": "To put it succinctly, the plan is a long and complicated one.",
+    "r": "To put it succinctly, the plan failed.",
+    "why": "The sentence promises brevity, so the content must be short too; it should not say the plan is long."
+   }
+  ],
+  "u": "Succinctly means expressing a lot in few words, with nothing wasted. It is positive and slightly formal: the report states the findings succinctly. It differs from briefly, which only says short, because succinct also suggests clarity. Put it succinctly is a common opener before a one-line summary. Be careful with tersely, which can sound rude or abrupt, whereas succinctly never does."
+ },
+ "such": {
+  "mis": [
+   {
+    "w": "It was such nice day.",
+    "r": "It was such a nice day.",
+    "why": "Such is followed by a before a singular countable noun phrase like nice day."
+   },
+   {
+    "w": "She is such beautiful.",
+    "r": "She is so beautiful.",
+    "why": "Such goes before a noun phrase; with only an adjective you need so."
+   }
+  ],
+  "u": "Such is a determiner used to stress degree or to point to a type: such a lovely view, no such place. Use such a or such an before a singular countable noun, but just such before a plural or uncountable one: such problems, such patience. If there is no noun, choose so instead: she is so kind. Such as introduces examples, so fruits such as apples means fruits like apples."
+ },
+ "suddenly": {
+  "mis": [
+   {
+    "w": "Sudden, the lights went out.",
+    "r": "Suddenly, the lights went out.",
+    "why": "An opening word that modifies the whole sentence must be the adverb suddenly, not the adjective sudden."
+   },
+   {
+    "w": "I am suddenly agree with you.",
+    "r": "I suddenly agree with you.",
+    "why": "Do not add am before a normal verb; suddenly simply goes before agree."
+   }
+  ],
+  "u": "Suddenly is an adverb that shows something happens quickly and without warning. It often opens a sentence with a comma (Suddenly, it began to rain) or sits before the main verb (she suddenly stopped). Do not use it with a long gradual process. The adjective sudden is used before nouns, as in a sudden noise. All of a sudden means the same thing but is more conversational."
+ },
+ "suggest": {
+  "mis": [
+   {
+    "w": "He suggested me to take a break.",
+    "r": "He suggested that I take a break.",
+    "why": "Suggest cannot take a person plus to; use a that clause or an -ing form."
+   },
+   {
+    "w": "I suggest to go home now.",
+    "r": "I suggest going home now.",
+    "why": "After suggest use an -ing form or a that clause, not to plus infinitive."
+   }
+  ],
+  "u": "Suggest means to offer an idea for others to consider; it is gentler than tell or advise. The structures are suggest doing something or suggest that someone do or should do something, never suggest someone to do. It can also mean to hint at something: the results suggest a link. Propose is stronger and more formal, while recommend adds a sense that you think the choice is good."
+ },
+ "suit": {
+  "mis": [
+   {
+    "w": "He wore a suit new to the party.",
+    "r": "He wore a new suit to the party.",
+    "why": "An adjective such as new goes before the noun it describes, not after it."
+   },
+   {
+    "w": "She bought two suit for work.",
+    "r": "She bought two suits for work.",
+    "why": "With the number two the noun must be plural, so add s."
+   }
+  ],
+  "u": "As a noun, suit is a matching jacket and trousers or skirt, usually for formal or business wear: a dark suit, a suit and tie. It is countable, and it is used in combinations such as swimsuit or spacesuit for clothing with one specific purpose. A suit is more formal than an outfit, which can be any combination of clothes. Do not confuse the noun with the verb suit, meaning to look good on someone."
+ },
+ "summarization": {
+  "mis": [
+   {
+    "w": "The summarization of the article are useful.",
+    "r": "The summarization of the article is useful.",
+    "why": "The subject is the singular summarization, not article, so the verb is is."
+   },
+   {
+    "w": "Please make a summarization for me.",
+    "r": "Please summarize it for me.",
+    "why": "In everyday speech use the verb summarize; summarization sounds technical and is rarely made."
+   }
+  ],
+  "u": "Summarization is the process or act of condensing a text, talk or data into its main points. It is more technical than summary, which is the finished short version, and it often appears in computing, as in automatic summarization or text summarization. In ordinary writing, prefer the verb summarize or the noun summary. Summarization is normally uncountable and takes a singular verb."
+ },
+ "sunny": {
+  "mis": [
+   {
+    "w": "It is sun today.",
+    "r": "It is sunny today.",
+    "why": "Sun is a noun; to describe the weather you need the adjective sunny."
+   },
+   {
+    "w": "It was a very sunny weathers.",
+    "r": "It was very sunny weather.",
+    "why": "Weather is uncountable and never takes plural s or a before it."
+   }
+  ],
+  "u": "Sunny describes weather or places with a lot of sunshine: a sunny day, a sunny room. It can also describe a cheerful person: a sunny nature. The pattern is it is sunny, never it is sun. It is more specific than bright, which can refer to any strong light. Fried eggs are called sunny side up, because the yolk faces up like a little sun."
+ },
+ "supersymmetry": {
+  "mis": [
+   {
+    "w": "A supersymmetry are a theory in physics.",
+    "r": "Supersymmetry is a theory in physics.",
+    "why": "Supersymmetry is a singular noun, so it takes is, not are."
+   },
+   {
+    "w": "Supersymmetry is an proposed idea.",
+    "r": "Supersymmetry is a proposed idea.",
+    "why": "Use a, not an, before proposed because it begins with a consonant sound."
+   }
+  ],
+  "u": "Supersymmetry is a theoretical idea in particle physics which says every known particle has a heavier partner particle. It is uncountable and singular, so you say supersymmetry is, and you do not add a before it. It is usually shortened to SUSY by physicists. You will meet it in science writing and lectures, not in daily talk, and it is still unproven by experiment."
+ },
+ "sweat": {
+  "mis": [
+   {
+    "w": "I have many sweats on my forehead.",
+    "r": "I have a lot of sweat on my forehead.",
+    "why": "Sweat is uncountable, so use a lot of rather than many and no plural."
+   },
+   {
+    "w": "He was sweating of fear.",
+    "r": "He was sweating with fear.",
+    "why": "The preposition for the cause of such a reaction is with, not of."
+   }
+  ],
+  "u": "Sweat is the salty liquid the skin releases to cool the body. As a noun it is usually uncountable: sweat ran down his back. The verb is the same word: I sweat when I run. Perspiration is the polite or technical word; sweat is plain and direct. A cold sweat suggests fear or illness, and in a sweat means worried or very hot."
+ },
+ "sweet": {
+  "mis": [
+   {
+    "w": "I like sweet very much.",
+    "r": "I like sweet food very much.",
+    "why": "Sweet is an adjective here and needs a noun; if you mean sweets, say sweets."
+   },
+   {
+    "w": "The soup is too sweetly.",
+    "r": "The soup is too sweet.",
+    "why": "After the linking verb is, use the adjective sweet, not the adverb sweetly."
+   }
+  ],
+  "u": "Sweet describes a taste like sugar, but it also means kind or charming when used about people or actions: a sweet child, that was sweet of you. After linking verbs such as taste or smell, use the adjective, not the adverb. In British English the noun sweet or sweets means candy. It can be confused with sugary, which sounds stronger and often negative."
+ },
+ "syndicalism": {
+  "mis": [
+   {
+    "w": "He is a syndicalism.",
+    "r": "He is a syndicalist.",
+    "why": "Syndicalism is the system or idea; a person who believes in it is a syndicalist."
+   },
+   {
+    "w": "Syndicalism have influenced many workers.",
+    "r": "Syndicalism has influenced many workers.",
+    "why": "Syndicalism is singular, so the auxiliary is has, not have."
+   }
+  ],
+  "u": "Syndicalism is a political movement in which workers' unions would run industry and eventually replace the government. The name comes from the French word for a trade union. It is an uncountable noun, and the follower is called a syndicalist. It is often placed next to anarchism, as in anarcho-syndicalism. Use it in history, politics or labour studies rather than in general talk about unions."
+ },
+ "systematization": {
+  "mis": [
+   {
+    "w": "The systematization of the data are needed.",
+    "r": "The systematization of the data is needed.",
+    "why": "The subject is the singular noun systematization, so use is."
+   },
+   {
+    "w": "We need a systematization on the rules.",
+    "r": "We need a systematization of the rules.",
+    "why": "This noun takes of before the thing being organised, not on."
+   }
+  ],
+  "u": "Systematization is the act of arranging things into a clear, ordered system, such as knowledge, data or rules. It is a formal, abstract noun, usually followed by of: the systematization of the law. In casual writing, organization or the verb organize is simpler. Systematization suggests logic and categories, while organization can simply mean tidying. It is normally uncountable."
+ },
+ "systematize": {
+  "mis": [
+   {
+    "w": "She systematized of the data.",
+    "r": "She systematized the data.",
+    "why": "Systematize is a transitive verb and takes its object directly, with no of."
+   },
+   {
+    "w": "He systematic the files.",
+    "r": "He systematized the files.",
+    "why": "A verb is needed here; systematic is an adjective, while systematize is the verb."
+   }
+  ],
+  "u": "Systematize means to arrange something into an organized system with clear rules or categories: she systematized the data. It is a formal transitive verb, so it always needs an object. The British spelling is systematise. It is stronger than organize because it suggests building a complete method, not just tidying. The noun is systematization and the adjective is systematic."
+ },
+ "tacit": {
+  "mis": [
+   {
+    "w": "She tacit agreed to the plan.",
+    "r": "She tacitly agreed to the plan.",
+    "why": "To modify the verb agreed you need the adverb tacitly, not the adjective tacit."
+   },
+   {
+    "w": "It was a tacitly agreement.",
+    "r": "It was a tacit agreement.",
+    "why": "Before the noun agreement you need the adjective tacit, not the adverb tacitly."
+   }
+  ],
+  "u": "Tacit describes something understood or meant without being said or written: tacit agreement, tacit approval. It is formal, and it is used before nouns only, as an adjective. Tacit knowledge means skills you have but cannot easily explain, like riding a bike. Do not mix it up with silent, which refers only to making no sound, or with implicit, which is wider and more common."
+ },
+ "taste": {
+  "mis": [
+   {
+    "w": "She has a good taste in clothes.",
+    "r": "She has good taste in clothes.",
+    "why": "Taste meaning personal judgment is uncountable here, so it takes no a."
+   },
+   {
+    "w": "This cake tastes sweetly.",
+    "r": "This cake tastes sweet.",
+    "why": "After taste as a linking verb, use an adjective, not an adverb."
+   }
+  ],
+  "u": "As a noun, taste is the flavor a food has (a strong taste of ginger) and the sense that detects it. It also means a person's judgment or preferences: good taste in music. After the verb taste, use an adjective: it tastes sweet. Taste is more general than flavor, and an acquired taste is something you grow to like only after several tries."
+ },
+ "themselves": {
+  "mis": [
+   {
+    "w": "They enjoyed theirselves at the party.",
+    "r": "They enjoyed themselves at the party.",
+    "why": "The reflexive form is themselves; theirselves is not standard."
+   },
+   {
+    "w": "The children can dress them.",
+    "r": "The children can dress themselves.",
+    "why": "When the object is the same as the subject, use a reflexive pronoun, not them."
+   }
+  ],
+  "u": "Themselves is the reflexive pronoun for they: it refers back to the subject when they do something to or for themselves, as in they blamed themselves. It also adds emphasis, as in the children made the decorations themselves. By themselves means alone or without help. Do not use it for each other: they love each other means each loves the other. Singular they can take themself, but themselves is more common."
+ },
+ "thermosphere": {
+  "mis": [
+   {
+    "w": "The thermosphere is under the mesosphere.",
+    "r": "The thermosphere is above the mesosphere.",
+    "why": "In Earth's atmosphere the thermosphere lies above the mesosphere, not below."
+   },
+   {
+    "w": "Satellites orbit in thermosphere.",
+    "r": "Satellites orbit in the thermosphere.",
+    "why": "This named layer is specific and needs the before it."
+   }
+  ],
+  "u": "The thermosphere is the layer of Earth's atmosphere above the mesosphere and below the exosphere, where the air is extremely thin but very hot. It usually takes the: in the thermosphere. The name comes from the Greek word for heat. Do not confuse it with the whole atmosphere. It is a science word, found in geography and space studies."
+ },
+ "thick": {
+  "mis": [
+   {
+    "w": "The book is thick 5 centimeter.",
+    "r": "The book is 5 centimeters thick.",
+    "why": "In measurements the number and unit come before the adjective thick."
+   },
+   {
+    "w": "The soup is very thickly.",
+    "r": "The soup is very thick.",
+    "why": "After the linking verb is use the adjective thick, not the adverb thickly."
+   }
+  ],
+  "u": "Thick describes something with a large distance between its two surfaces: a thick wall, a thick book. It can also mean dense (thick fog) or full of hair (thick hair), and casually it means not very bright, which can be rude. The opposite is thin. In measurements, the unit goes before it: two meters thick. Thick skin is a person who is not easily hurt."
+ },
+ "thief": {
+  "mis": [
+   {
+    "w": "Two thiefs stole my bag.",
+    "r": "Two thieves stole my bag.",
+    "why": "The plural of thief is thieves, with the f changing to v."
+   },
+   {
+    "w": "The thief robbed my phone.",
+    "r": "The thief stole my phone.",
+    "why": "Rob takes the person or place as object; steal takes the thing, so use stole."
+   }
+  ],
+  "u": "A thief is a person who steals things, usually secretly and without violence. The plural is thieves, and the verb is steal, not rob. It is more general than burglar, who breaks into buildings, and pickpocket, who steals from people's pockets. Robber suggests threats or force. Set phrases include thieves' honor and as thick as thieves, meaning very close friends."
+ },
+ "thin": {
+  "mis": [
+   {
+    "w": "The man is very thinly.",
+    "r": "The man is very thin.",
+    "why": "After be use the adjective thin, not the adverb thinly."
+   },
+   {
+    "w": "She cut the bread thick.",
+    "r": "She cut the bread thin.",
+    "why": "The opposite of thin is thick; use thin or thinly for slices."
+   }
+  ],
+  "u": "Thin means having little distance between two surfaces (a thin slice) or, for a person, not carrying much weight. For people, it is neutral; slim and slender sound more positive, while skinny can be negative. It also describes liquids with little body, like thin soup. The comparative is thinner with the n doubled. Walking on thin ice means being in a risky situation."
+ },
+ "tie": {
+  "mis": [
+   {
+    "w": "She tie her shoes every morning.",
+    "r": "She ties her shoes every morning.",
+    "why": "With a third person singular subject like she, the present tense verb needs -s."
+   },
+   {
+    "w": "He tyed the boat to the pier.",
+    "r": "He tied the boat to the pier.",
+    "why": "Tie ends in -ie, so the past tense is spelled tied; tyed is a spelling mistake."
+   }
+  ],
+  "u": "As a verb, tie means to join or fasten with string, rope or a ribbon: tie your shoelaces. The past form is tied and the -ing form is tying. It takes the thing being fastened as object, often with to or together. Tie up means to bind or to finish. Fasten is wider; tie is for things made of cord or fabric, and also applies to tying a game."
+ },
+ "tightly": {
+  "mis": [
+   {
+    "w": "He held my hand tight.",
+    "r": "He held my hand tightly.",
+    "why": "When it modifies a verb in this way, use the adverb tightly."
+   },
+   {
+    "w": "The jeans are tightly.",
+    "r": "The jeans are tight.",
+    "why": "After be an adjective is needed, so use tight, not tightly."
+   }
+  ],
+  "u": "Tightly is an adverb meaning in a firm or close way. It usually follows a verb or comes before a past participle: hold on tightly, tightly packed, tightly closed. The adjective tight is used for clothes or tight schedules, so do not say the clothes are tightly. In some phrases tight is also an adverb: hold tight, sleep tight. Firmly is a close synonym."
+ },
+ "tip": {
+  "mis": [
+   {
+    "w": "He gave me many advices and tips.",
+    "r": "He gave me a lot of advice and tips.",
+    "why": "Advice is uncountable and takes no plural s, though tips is countable."
+   },
+   {
+    "w": "I leave a tips for the waiter.",
+    "r": "I leave a tip for the waiter.",
+    "why": "After a use the singular tip; tips would need no article or a number."
+   }
+  ],
+  "u": "Tip has several meanings as a noun: a small piece of practical advice (a study tip), the narrow end of something (the tip of a pen), and money given for good service. All are countable. Tips for travelers uses for, not of. A tip can be shorter and more informal than advice, which is uncountable. The idiom on the tip of my tongue means you almost remember a word."
+ },
+ "tool": {
+  "mis": [
+   {
+    "w": "I need a tool for open the box.",
+    "r": "I need a tool for opening the box.",
+    "why": "After the preposition for use an -ing form, not the base verb."
+   },
+   {
+    "w": "The craftsman bought new tool.",
+    "r": "The craftsman bought new tools.",
+    "why": "With no article or number, a countable noun like tool needs a plural s."
+   }
+  ],
+  "u": "A tool is something you hold to do a job, such as a hammer or screwdriver, and it also means anything useful for a purpose: a dictionary is a learning tool. It is countable. It is more general than instrument, which is more precise, as in a musical instrument. Tool for plus an -ing form, or a tool to plus a verb, are the usual patterns. Calling a person a tool is rude slang."
+ },
+ "touch": {
+  "mis": [
+   {
+    "w": "Please don't touch to the painting.",
+    "r": "Please don't touch the painting.",
+    "why": "Touch is a transitive verb and takes its object directly, with no to."
+   },
+   {
+    "w": "She touchs my arm.",
+    "r": "She touches my arm.",
+    "why": "Verbs ending in -ch add -es in the third person singular, so touches."
+   }
+  ],
+  "u": "As a verb, touch means to put your hand or another part of the body on something. It takes a direct object: touch the screen. It also means to affect emotionally: the story touched me. Feel focuses on sensation, while touch is the action. Keep in touch means stay in contact. Touches is the third person form, and touching can be an adjective meaning moving."
+ },
+ "toy": {
+  "mis": [
+   {
+    "w": "The child plays with a toys.",
+    "r": "The child plays with a toy.",
+    "why": "After a use the singular toy; with toys no article is used."
+   },
+   {
+    "w": "I bought a toy for play.",
+    "r": "I bought a toy to play with.",
+    "why": "After the noun, use to plus a verb, and keep the preposition with at the end."
+   }
+  ],
+  "u": "A toy is a thing that children play with, such as a doll or a car. It is countable, so say a toy or two toys. It is also used as an adjective for small versions of things: a toy car, a toy dog breed. Plaything is more literary. Games are activities with rules, whereas toys are objects. Toy with something means consider it half-seriously."
+ },
+ "track": {
+  "mis": [
+   {
+    "w": "The athletes ran around the tracks.",
+    "r": "The athletes ran around the track.",
+    "why": "One running circuit is a single track, so use the singular."
+   },
+   {
+    "w": "I lost the track of time.",
+    "r": "I lost track of time.",
+    "why": "Lose track of is a fixed phrase and does not take the."
+   }
+  ],
+  "u": "As a noun, track is a path or course: a running track, a railway track, a dirt track. It also means a mark left by a person or animal, usually plural: tracks in the snow. In idioms, keep track of means to stay informed, and lose track of the opposite, both with no article. Off the beaten track means in a quiet place away from tourists."
+ },
+ "traditionalism": {
+  "mis": [
+   {
+    "w": "He follows the traditionalism.",
+    "r": "He is a traditionalist.",
+    "why": "The person who follows traditional views is a traditionalist, not traditionalism."
+   },
+   {
+    "w": "Traditionalism are strong here.",
+    "r": "Traditionalism is strong here.",
+    "why": "Traditionalism is singular and uncountable, so the verb is is."
+   }
+  ],
+  "u": "Traditionalism means strong attachment to old customs, beliefs and ways of doing things, especially in religion, culture or politics. It is uncountable and can be neutral or slightly critical, depending on the writer: rigid traditionalism sounds negative. A follower is a traditionalist. Conservatism is broader and mostly political, while traditionalism stresses inherited practices."
+ },
+ "tragic": {
+  "mis": [
+   {
+    "w": "It was a tragedy story.",
+    "r": "It was a tragic story.",
+    "why": "Tragedy is a noun; the adjective needed before story is tragic."
+   },
+   {
+    "w": "The movie ended tragically sad.",
+    "r": "The movie ended tragically.",
+    "why": "Tragically already carries the meaning, so adding sad repeats it."
+   }
+  ],
+  "u": "Tragic describes events involving great suffering, death or loss: a tragic accident. It is stronger than sad, and used for serious misfortune, not for small disappointments. It also relates to tragedy in drama. The adverb is tragically (tragically, he died young), and the noun is tragedy. Do not say tragedy accident; use tragic accident."
+ },
+ "transliterate": {
+  "mis": [
+   {
+    "w": "Please transliterate this sentence to English.",
+    "r": "Please translate this sentence into English.",
+    "why": "Transliterate changes letters, not meaning; to change meaning use translate."
+   },
+   {
+    "w": "They transliterated the name in Latin letters.",
+    "r": "They transliterated the name into Latin letters.",
+    "why": "The target script is introduced by into, not in."
+   }
+  ],
+  "u": "Transliterate means to write words using the letters of another alphabet, keeping the sound and not the meaning: transliterate a Russian name into Latin letters. It differs from translate, which changes the meaning into another language. The pattern is transliterate X into Y. The noun is transliteration. You see it in dictionaries, library catalogs and passports."
+ },
+ "treeless": {
+  "mis": [
+   {
+    "w": "The hill is treeless of.",
+    "r": "The hill is treeless.",
+    "why": "Treeless is complete by itself and takes no preposition."
+   },
+   {
+    "w": "It is a no tree landscape.",
+    "r": "It is a treeless landscape.",
+    "why": "Use the single adjective treeless; no tree cannot stand before a noun like this."
+   }
+  ],
+  "u": "Treeless describes land with no trees: a treeless plain or a treeless island. The suffix -less means without. It is a neutral descriptive word, often used in geography. It may suggest barren or windswept scenery, but the word itself does not say why the trees are missing. Bare or open can sound similar, but treeless is specific to trees."
+ },
+ "trouble": {
+  "mis": [
+   {
+    "w": "I have a trouble with my car.",
+    "r": "I have trouble with my car.",
+    "why": "In this sense trouble is uncountable, so it takes no a."
+   },
+   {
+    "w": "She had trouble to find the house.",
+    "r": "She had trouble finding the house.",
+    "why": "After have trouble, use an -ing form, not to plus infinitive."
+   }
+  ],
+  "u": "Trouble means difficulty or worry and is usually uncountable: I had trouble sleeping. Have trouble is followed by an -ing form. In trouble means facing punishment or danger. Troubles in the plural is used for ongoing worries. Trouble is a bit more informal and vague than problem, which can be countable (a big problem). As a verb it can mean to bother."
+ },
+ "truck": {
+  "mis": [
+   {
+    "w": "He drives a lorry in America.",
+    "r": "He drives a truck in America.",
+    "why": "In American English a large road vehicle is a truck; lorry is British."
+   },
+   {
+    "w": "They sent the goods with truck.",
+    "r": "They sent the goods by truck.",
+    "why": "Transport by a vehicle is shown with by and no article."
+   }
+  ],
+  "u": "A truck is a large road vehicle for carrying goods. It is the common word in American English, while British English prefers lorry. It is countable and often part of compounds: truck driver, fire truck, pickup truck. Use by truck for the means of transport, with no article. Van is smaller and usually enclosed. A truck can also be an open-backed vehicle."
+ },
+ "twin": {
+  "mis": [
+   {
+    "w": "They are twin.",
+    "r": "They are twins.",
+    "why": "Twin as a noun refers to one of two, so two people together are twins."
+   },
+   {
+    "w": "She has a twins sister.",
+    "r": "She has a twin sister.",
+    "why": "With a singular noun use a and the singular twin, not twins."
+   }
+  ],
+  "u": "A twin is one of two children born to the same mother at the same time. It can be a noun (she is my twin) or an adjective before another noun: twin brother, twin beds. Identical twins come from one egg, fraternal twins from two. Twin also means one of a pair, as in a twin city. Say they are twins when talking about both."
+ },
+ "ungentlemanly": {
+  "mis": [
+   {
+    "w": "He behaved ungentlemanlily.",
+    "r": "He behaved in an ungentlemanly way.",
+    "why": "Ungentlemanly already ends in -ly but is an adjective, so use way, not another -ly."
+   },
+   {
+    "w": "It was ungentleman of him.",
+    "r": "It was ungentlemanly of him.",
+    "why": "Use the adjective ungentlemanly after was; ungentleman is not a word."
+   }
+  ],
+  "u": "Ungentlemanly describes behavior that is not polite or fair, especially from a man: ungentlemanly conduct. It is formal and slightly old-fashioned, often used in historical or military contexts. It is an adjective, so say behave in an ungentlemanly way. Rude is more general; ungentlemanly points to broken standards of honor."
+ },
+ "untranslatable": {
+  "mis": [
+   {
+    "w": "This word is no translatable.",
+    "r": "This word is untranslatable.",
+    "why": "Use the prefix un- to form the negative adjective, not no."
+   },
+   {
+    "w": "This word is untranslatable to English.",
+    "r": "This word is untranslatable into English.",
+    "why": "Translation into another language takes into, not to."
+   }
+  ],
+  "u": "Untranslatable describes a word, phrase or text that cannot be expressed exactly in another language: an untranslatable pun. It is an adjective, often used before nouns like idiom or concept. It is absolute, so many writers soften it with almost or virtually. The related noun is untranslatability. Hard to translate is a gentler everyday alternative."
+ },
+ "useless": {
+  "mis": [
+   {
+    "w": "This tool is no use.",
+    "r": "This tool is useless.",
+    "why": "No use is possible but different in form; for an adjective use useless."
+   },
+   {
+    "w": "It is useless to waiting for him.",
+    "r": "It is useless to wait for him.",
+    "why": "After to use the base verb, not an -ing form."
+   }
+  ],
+  "u": "Useless describes things or people that serve no practical purpose or cannot work well: a useless gadget. For people it can be harsh and insulting: you are useless. The pattern it is useless to do something is common. Pointless stresses lack of purpose, while worthless stresses lack of value. The opposite is useful."
+ },
+ "uselessly": {
+  "mis": [
+   {
+    "w": "The tool was uselessly.",
+    "r": "The tool was useless.",
+    "why": "After was an adjective is needed; uselessly is an adverb."
+   },
+   {
+    "w": "He uselessly tried it to open.",
+    "r": "He tried uselessly to open it.",
+    "why": "Adverbs sit next to the verb they modify, so keep tried and uselessly together."
+   }
+  ],
+  "u": "Uselessly is an adverb meaning in a way that brings no benefit or result: he struggled uselessly. It usually sits after a verb or before it for emphasis. It describes action, not the person; the adjective useless describes the thing. Vainly and futilely are close in meaning and more formal. It is not very common in speech."
+ },
+ "valley": {
+  "mis": [
+   {
+    "w": "The village is in the mountain valley.",
+    "r": "The village is in a mountain valley.",
+    "why": "A general valley needs a before the noun phrase, not the."
+   },
+   {
+    "w": "There are two valleies here.",
+    "r": "There are two valleys here.",
+    "why": "Nouns ending in vowel plus y add only s, so valleys."
+   }
+  ],
+  "u": "A valley is a long, low area between hills or mountains, often with a river. It is countable, and the plural is valleys, not valleies. You say in the valley with the preposition in. Dale and glen are poetic or regional words, and canyon or gorge describe narrower, steeper ones. Valley can also name places such as Silicon Valley."
+ },
+ "viceroy": {
+  "mis": [
+   {
+    "w": "The viceroy of the king ruled the colony.",
+    "r": "The viceroy ruled the colony for the king.",
+    "why": "A viceroy already means a ruler on behalf of a king, so use for the king."
+   },
+   {
+    "w": "He was a viceroys.",
+    "r": "He was a viceroy.",
+    "why": "After a use the singular viceroy."
+   }
+  ],
+  "u": "A viceroy is a person who governs a country or colony as the representative of a monarch. The word comes from French and means vice king. It is a historical title, used for India under Britain or for the Spanish colonies. It is countable, and the wife is called a vicereine. It is more specific than governor."
+ },
+ "view": {
+  "mis": [
+   {
+    "w": "The room has a view on the sea.",
+    "r": "The room has a view of the sea.",
+    "why": "View takes of for the thing you can see."
+   },
+   {
+    "w": "In my point view, it is wrong.",
+    "r": "In my point of view, it is wrong.",
+    "why": "The fixed phrase needs of: point of view."
+   }
+  ],
+  "u": "As a noun, view means what you can see from a place: a view of the mountains. It also means an opinion: in my view. It is countable, so a good view is natural. Use of for the scene and from for the position: a view from the window. Sight is more about the act of seeing, while scenery refers to natural features overall."
+ }
+}
