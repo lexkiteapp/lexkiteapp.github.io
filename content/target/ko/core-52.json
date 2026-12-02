@@ -1,0 +1,143 @@
+{
+  "v": 1,
+  "tl": "ko",
+  "variant": "ko-KR",
+  "status": "reviewed",
+  "source": {
+    "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 ko_full",
+    "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/ko/ko_full.txt",
+    "license": "CC BY-SA 4.0 (dữ liệu) – chỉ dùng thứ hạng để chọn từ; ghi công trong spec"
+  },
+  "words": [
+    {
+      "word": "서약",
+      "pos": "n",
+      "pron": "서약",
+      "romaja": "seoyak",
+      "topik": 2,
+      "hanja": "誓約",
+      "ipa": "sʌjak̚",
+      "gl": {
+        "vi": "lời thề",
+        "en": "pledge",
+        "es": "juramento",
+        "pt": "juramento",
+        "fr": "serment",
+        "de": "Eid",
+        "id": "sumpah",
+        "th": "คำสาบาน",
+        "zh": "誓约",
+        "ja": "誓約",
+        "ko": "서약",
+        "hi": "शपथ",
+        "ar": "عهد",
+        "ru": "клятва",
+        "tr": "yemin"
+      },
+      "ex": {
+        "ko": "우리의 서약을 지켜요.",
+        "en": "We keep our pledge."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+        "scores": [
+          5,
+          5
+        ],
+        "spot": true
+      },
+      "rank": 9869
+    },
+    {
+      "word": "자랑스럽다",
+      "pos": "adj",
+      "pron": "자랑스럽따",
+      "romaja": "jarangseureopda",
+      "topik": 3,
+      "conj": "ㅂ",
+      "ipa": "tɕaɾaŋsɯɾʌp̚t͈a",
+      "gl": {
+        "vi": "tự hào",
+        "en": "proud",
+        "es": "orgulloso",
+        "pt": "orgulhoso",
+        "fr": "fier",
+        "de": "stolz",
+        "id": "bangga",
+        "th": "ภูมิใจ",
+        "zh": "自豪的",
+        "ja": "誇り高い",
+        "ko": "자랑스럽다",
+        "hi": "गर्वित",
+        "ar": "فخور",
+        "ru": "гордый",
+        "tr": "gururlu"
+      },
+      "ex": {
+        "ko": "그는 자랑스럽게 웃어요.",
+        "en": "He smiles proudly."
+      },
+      "exForm": "자랑스럽게",
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 9996
+    },
+    {
+      "word": "양말",
+      "pos": "n",
+      "pron": "양말",
+      "romaja": "yangmal",
+      "topik": 1,
+      "ipa": "jaŋmal",
+      "gl": {
+        "vi": "tất",
+        "en": "sock",
+        "es": "calcetín",
+        "pt": "meia",
+        "fr": "chaussette",
+        "de": "Socke",
+        "id": "kaus kaki",
+        "th": "ถุงเท้า",
+        "zh": "袜子",
+        "ja": "靴下",
+        "ko": "양말",
+        "hi": "मोज़ा",
+        "ar": "جورب",
+        "ru": "носки",
+        "tr": "çorap"
+      },
+      "ex": {
+        "ko": "양말을 신어요.",
+        "en": "I wear socks."
+      },
+      "rank": 10169,
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+        "scores": [
+          5,
+          5
+        ]
+      }
+    }
+  ]
+}

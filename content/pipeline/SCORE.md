@@ -11,16 +11,16 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 | Giao tiếp | **89.7** | 89.7 | 89.7% | 100% | 0 |
 | 4 kỹ năng | **97.7** | 97.7 | 97.7% | 100% | 0 |
 | Đề thi | **84.2** | 84.2 | 84.2% | 100% | 0 |
-| Chất lượng đề | **96.4** | 96.4 | 96.4% | 100% | 0 |
+| Chất lượng đề | **96.5** | 96.5 | 96.5% | 100% | 0 |
 | Khung Can-do | **82.9** | 82.9 | 82.9% | 100% | 0 |
 | Dễ học – dễ nhớ | **94** | 94 | 94% | 100% | 0 |
 | i18n | **83.2** | 83.2 | 83.2% | 100% | 0 |
 | Đích es | **100** | 100 | 100% | 100% | 0 |
 | Đích fr | **100** | 100 | 100% | 100% | 0 |
 | Đích ja | **100** | 100 | 100% | 100% | 0 |
-| Đích ko | **82.4** | 81.6 | 82.4% | 100% | 0 |
-| Đích pt | **96.5** | 76.1 | 96.5% | 100% | 0 |
-| Ngôn ngữ đích | **95.8** | 91.5 | 0% | 100% | 0 |
+| Đích ko | **83.9** | 83.9 | 83.9% | 100% | 0 |
+| Đích pt | **100** | 100 | 100% | 100% | 0 |
+| Ngôn ngữ đích | **96.8** | 96.8 | 0% | 100% | 0 |
 
 ## Kho từ
 
@@ -105,8 +105,8 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 |---|---|---|---|
 | đáp án cân bằng vị trí (lệch ≤ 3 %) | 100 / 100 | 100% | 15 |
 | đáp án đúng không lộ qua độ dài (≤ 10 %) | 100 / 100 | 100% | 20 |
-| lời giải riêng từng câu (rập khuôn ≤ 2 %) | 94.2 / 100 | 94% | 15 |
-| không trùng câu / đáp án nhiễu trùng | 95.2 / 100 | 95% | 15 |
+| lời giải riêng từng câu (rập khuôn ≤ 2 %) | 94.5 / 100 | 95% | 15 |
+| không trùng câu / đáp án nhiễu trùng | 95.3 / 100 | 95% | 15 |
 | qua giám khảo LLM (mẫu ≥ 1.500) (chưa làm) | 94.4 / 100 | 94% | 35 |
 
 ## Khung Can-do
@@ -164,7 +164,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 
 | Thành phần | Có / chuẩn | % | Trọng số |
 |---|---|---|---|
-| từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4) (chưa làm) | 3477 / 3000 | 100% | 30 |
+| từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4) (chưa làm) | 3649 / 3000 | 100% | 30 |
 | điểm ngữ pháp A1–B2 (chưa làm) | 263 / 165 | 100% | 10 |
 | câu điền từ (3/điểm) (chưa làm) | 561 / 495 | 100% | 15 |
 | mục Can-do (15 ngôn ngữ) (chưa làm) | 187 / 150 | 100% | 10 |
@@ -176,7 +176,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 
 | Thành phần | Có / chuẩn | % | Trọng số |
 |---|---|---|---|
-| từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4) (chưa làm) | 1454 / 3000 | 48% | 30 |
+| từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4) (chưa làm) | 1583 / 3000 | 53% | 30 |
 | điểm ngữ pháp A1–B2 (chưa làm) | 170 / 165 | 100% | 10 |
 | câu điền từ (3/điểm) (chưa làm) | 510 / 495 | 100% | 15 |
 | mục Can-do (15 ngôn ngữ) (chưa làm) | 170 / 150 | 100% | 10 |
@@ -188,7 +188,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 
 | Thành phần | Có / chuẩn | % | Trọng số |
 |---|---|---|---|
-| từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4) (chưa làm) | 2689 / 3000 | 90% | 30 |
+| từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4) (chưa làm) | 3995 / 3000 | 100% | 30 |
 | điểm ngữ pháp A1–B2 (chưa làm) | 170 / 165 | 100% | 10 |
 | câu điền từ (3/điểm) (chưa làm) | 510 / 495 | 100% | 15 |
 | mục Can-do (15 ngôn ngữ) (chưa làm) | 170 / 150 | 100% | 10 |

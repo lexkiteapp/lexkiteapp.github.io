@@ -412,8 +412,8 @@
   },
   "quality": {
    "name": "Chất lượng đề",
-   "score": 96.4,
-   "coverage": 96.4,
+   "score": 96.5,
+   "coverage": 96.5,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -433,14 +433,14 @@
     },
     {
      "k": "lời giải riêng từng câu (rập khuôn ≤ 2 %)",
-     "have": 94.2,
+     "have": 94.5,
      "std": 100,
      "w": 15,
      "future": false
     },
     {
      "k": "không trùng câu / đáp án nhiễu trùng",
-     "have": 95.2,
+     "have": 95.3,
      "std": 100,
      "w": 15,
      "future": false
@@ -690,7 +690,7 @@
    "parts": [
     {
      "k": "từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4)",
-     "have": 3477,
+     "have": 3649,
      "std": 3000,
      "w": 30,
      "future": true
@@ -741,14 +741,14 @@
   },
   "target:ko": {
    "name": "Đích ko",
-   "score": 82.4,
-   "coverage": 82.4,
+   "score": 83.9,
+   "coverage": 83.9,
    "pass": 100,
    "errors": 0,
    "parts": [
     {
      "k": "từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4)",
-     "have": 1454,
+     "have": 1583,
      "std": 3000,
      "w": 30,
      "future": true
@@ -799,14 +799,14 @@
   },
   "target:pt": {
    "name": "Đích pt",
-   "score": 96.5,
-   "coverage": 96.5,
+   "score": 100,
+   "coverage": 100,
    "pass": 100,
    "errors": 0,
    "parts": [
     {
      "k": "từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4)",
-     "have": 2689,
+     "have": 3995,
      "std": 3000,
      "w": 30,
      "future": true
@@ -857,7 +857,7 @@
   },
   "target": {
    "name": "Ngôn ngữ đích",
-   "score": 95.8,
+   "score": 96.8,
    "coverage": 0,
    "pass": 100,
    "errors": 0,
