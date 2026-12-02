@@ -133,7 +133,7 @@
     adoffer: ['js/i18n/en/adoffer.js', 'js/ad-offers.js'], // 🎁 Cơ hội 2 · x2 XP ở thẻ kết quả (docs/ADS.md §1c)
     i18nx: ['structs', 'toefl', 'league', 'call', 'handoff'].map(n => `js/i18n/en/${n}.js`), // chuỗi giao diện trang tải lười (xem App.need)
     i18nl: ['verbs', 'exams', 'skills', 'lazyui'].map(n => `js/i18n/en/${n}.js`), // chuỗi Chia động từ/Sửa ngữ pháp, đề thi, Ngữ pháp/Speaking/Phát âm (ra khỏi en.js 27/10; add-on không cần nên tách khỏi i18nx)
-    testsv2: ['js/st/v2/tests.js', 'js/tests-hub.js'], // 🏁 tab Thi thử (Stitch v2), ngoài khung app
+    testsv2: ['js/i18n/en/qtips.js', 'js/i18n/en/usage.js', 'js/st/v2/tests.js', 'js/tests-hub.js'], // 🏁 tab Thi thử (Stitch v2), ngoài khung app
     skillsv2: ['js/st/v2/skills.js', 'js/skills-hub.js'], // 🎯 tab Kỹ năng (Stitch v2), ngoài khung app
     // 🧩 Bài học trộn bài tập nhỏ (cờ lesson_mix, docs/LESSON-ENGINE.md) · gold bank cho "Giải thích"
     // 🧩 Stitch nhóm B (cờ ux1, ROUTE_UX1 ở app.js)
