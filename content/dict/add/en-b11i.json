@@ -1,0 +1,752 @@
+{
+ "tasty": {
+  "mis": [
+   {
+    "w": "The soup tastes very tasty.",
+    "r": "The soup tastes very good.",
+    "why": "Taste is already in the verb, so use good or delicious after tastes; tasty is an adjective that describes the food itself."
+   },
+   {
+    "w": "This dish is more tastier than that one.",
+    "r": "This dish is tastier than that one.",
+    "why": "Tasty already has the comparative tastier, so more must not be added."
+   }
+  ],
+  "u": "Tasty is an everyday word for food that has a pleasant, strong flavor, and it is warmer and more casual than delicious. It describes the food, not the eater: a tasty sandwich. After the verb taste, speakers usually choose good or great, as in it tastes good. The comparative and superlative are tastier and tastiest. Informally it can also describe something appealing, such as a tasty offer."
+ },
+ "tax": {
+  "mis": [
+   {
+    "w": "I pay many tax from my salary every month.",
+    "r": "I pay a lot of tax on my salary every month.",
+    "why": "In general, tax is uncountable, so use a lot of rather than many; tax on income takes on."
+   },
+   {
+    "w": "The government raised the taxes for fuel.",
+    "r": "The government raised the tax on fuel.",
+    "why": "A tax on a product takes on, not for, and the general idea is usually singular."
+   }
+  ],
+  "u": "Tax is money you must pay to the government, and in general talk it is uncountable: pay tax, before tax, a lot of tax. It becomes countable when you name kinds, such as income tax and sales tax. Taxes in the plural often means the whole system or all your payments. Duty and tariff are narrower, as they usually apply to imports."
+ },
+ "teen": {
+  "mis": [
+   {
+    "w": "My sister is teen.",
+    "r": "My sister is a teen.",
+    "why": "Teen is a countable noun here, so it needs the article a after be."
+   },
+   {
+    "w": "She is in her teen.",
+    "r": "She is in her teens.",
+    "why": "The age range is always plural: in her teens."
+   }
+  ],
+  "u": "Teen is a short, informal noun for a teenager and also works before another noun: teen movies, teen fashion. For a person, the plural teens is common in marketing and news. The age range is in your teens, always plural. Teen sounds more casual than adolescent, which is a medical or scientific word, and it is not used for someone younger than thirteen."
+ },
+ "tend": {
+  "mis": [
+   {
+    "w": "People tend to spending more.",
+    "r": "People tend to spend more.",
+    "why": "Tend is followed by to plus a base verb."
+   },
+   {
+    "w": "He is tending to be late.",
+    "r": "He tends to be late.",
+    "why": "Tend is rarely used in the continuous form when it describes habits."
+   }
+  ],
+  "u": "Tend to describes a regular habit or general pattern, but not a rule: children tend to learn faster when they play. It is followed by to and a base verb. It is softer than always and more cautious in tone, which is why it is common in reports and opinions. As a different verb, tend can mean to care for, as in tend a garden."
+ },
+ "tent": {
+  "mis": [
+   {
+    "w": "We slept at a tent.",
+    "r": "We slept in a tent.",
+    "why": "Inside a tent is described with in."
+   },
+   {
+    "w": "We made a tent near the lake.",
+    "r": "We pitched a tent near the lake.",
+    "why": "The verb for setting up a tent is pitch or put up, not make."
+   }
+  ],
+  "u": "A tent is a portable shelter of cloth supported by poles, used in camping or at events. The usual verbs are pitch, put up, take down and pack. You sleep in a tent, but at a campsite. A marquee is a large tent for parties, and a canopy is just a cover. Set up a tent is also fine and common in everyday speech."
+ },
+ "tidy": {
+  "mis": [
+   {
+    "w": "Please tidy up it before dinner.",
+    "r": "Please tidy it up before dinner.",
+    "why": "With the phrasal verb tidy up, a pronoun object goes between the verb and up."
+   },
+   {
+    "w": "My room is very tidily.",
+    "r": "My room is very tidy.",
+    "why": "After be, use the adjective tidy; tidily is an adverb."
+   }
+  ],
+  "u": "As an adjective, tidy describes a place or person that is neat and in order, and it is warmer than organized. As a verb, tidy up means to put things back in their places: tidy up your room. The result is described with keep tidy or leave tidy. Neat is close, but tidy stresses that nothing is lying about. The opposite is messy or untidy."
+ },
+ "tight": {
+  "mis": [
+   {
+    "w": "The jeans are too tightly.",
+    "r": "The jeans are too tight.",
+    "why": "After be, an adjective is needed; tightly is an adverb."
+   },
+   {
+    "w": "The door was tight closed.",
+    "r": "The door was tightly closed.",
+    "why": "Before a participle such as closed, use the adverb tightly, not tight."
+   }
+  ],
+  "u": "Tight describes something fastened firmly or leaving little space: tight shoes, a tight lid. It also means limited, as in a tight budget or a tight schedule. Used as an adverb after a verb it is informal, as in hold tight and sleep tight, while tightly is normal before a participle: tightly packed. Snug is similar but pleasant, whereas tight can be uncomfortable."
+ },
+ "till": {
+  "mis": [
+   {
+    "w": "I worked till to midnight.",
+    "r": "I worked till midnight.",
+    "why": "Till is followed directly by a time, with no extra to."
+   },
+   {
+    "w": "She will not come till he will leave.",
+    "r": "She will not come till he leaves.",
+    "why": "After till, a future time is expressed with the present tense."
+   }
+  ],
+  "u": "Till means until and is common in speech and casual writing: open till nine, wait till tomorrow. Both words are followed by a time or a clause, and the clause uses the present tense for the future: stay here till I come back. Until is a little more formal and is preferred at the start of a sentence. Do not confuse it with the noun till, a cash register."
+ },
+ "timetable": {
+  "mis": [
+   {
+    "w": "The train did not arrive on the timetable.",
+    "r": "The train did not arrive according to the timetable.",
+    "why": "Say according to the timetable or run to the timetable; on the timetable is not natural here."
+   },
+   {
+    "w": "I looked at the time table.",
+    "r": "I looked at the timetable.",
+    "why": "The word is written as one word in modern English."
+   }
+  ],
+  "u": "A timetable is a list of times when trains, buses or classes happen. It is the usual British word, while Americans say schedule, especially for transport. You check, print or follow a timetable. It can also mean a plan for when things will be done, as in a project timetable. Schedule is wider and may be a plan for a single person."
+ },
+ "tiny": {
+  "mis": [
+   {
+    "w": "Her flat is more tiny than mine.",
+    "r": "Her flat is tinier than mine.",
+    "why": "Tiny is a short adjective, so its comparative is tinier."
+   },
+   {
+    "w": "She has a tiny of money.",
+    "r": "She has a tiny amount of money.",
+    "why": "Tiny is an adjective and needs a noun such as amount."
+   }
+  ],
+  "u": "Tiny is an adjective meaning very small, often with a hint of charm or sympathy: a tiny kitten, a tiny flat. Because it is already strong, very tiny is less common; really tiny or absolutely tiny sounds more natural for emphasis. A tiny bit is a common informal way of saying slightly. Minuscule and minute are more formal, and the second is pronounced differently from the time word."
+ },
+ "tongue": {
+  "mis": [
+   {
+    "w": "I speak three tongues.",
+    "r": "I speak three languages.",
+    "why": "In everyday English, languages is normal; tongue is poetic."
+   },
+   {
+    "w": "The word is on my tongue's tip.",
+    "r": "The word is on the tip of my tongue.",
+    "why": "The fixed idiom is on the tip of my tongue."
+   }
+  ],
+  "u": "Tongue is the muscle in your mouth used for tasting and speaking. It also means a language in a formal or poetic way, as in mother tongue. Common idioms include on the tip of my tongue, bite your tongue and a slip of the tongue. A tongue twister is a phrase hard to say fast. Stick out your tongue is a gesture, sometimes rude."
+ },
+ "towel": {
+  "mis": [
+   {
+    "w": "I dried my hands by the towel.",
+    "r": "I dried my hands with a towel.",
+    "why": "The tool takes with, not by."
+   },
+   {
+    "w": "I dried myself with towel.",
+    "r": "I dried myself with a towel.",
+    "why": "A singular countable noun such as towel needs an article."
+   }
+  ],
+  "u": "A towel is a piece of thick cloth used to dry yourself or things. The type is shown before it: bath towel, beach towel, hand towel, paper towel. You dry something with a towel, and you can towel off or towel dry your hair. Throw in the towel is an idiom meaning to give up, taken from boxing, where a trainer throws it to stop a fight."
+ },
+ "trade": {
+  "mis": [
+   {
+    "w": "Trade of the two countries has grown.",
+    "r": "Trade between the two countries has grown.",
+    "why": "Between is used for two parties in trade."
+   },
+   {
+    "w": "The two countries trade each other.",
+    "r": "The two countries trade with each other.",
+    "why": "Trade is intransitive here and needs with before the partner."
+   }
+  ],
+  "u": "Trade is the buying and selling of goods, especially between countries, and is uncountable in this sense: free trade, international trade. People trade with others, and you trade in a type of goods or trade for something you want. It is wider than business, and a trade is also a skilled job such as a plumber. Trade can mean a swap in sports."
+ },
+ "trash": {
+  "mis": [
+   {
+    "w": "There are many trashes on the street.",
+    "r": "There is a lot of trash on the street.",
+    "why": "Trash is uncountable, so it has no plural."
+   },
+   {
+    "w": "Please throw the trash on the can.",
+    "r": "Please throw the trash in the can.",
+    "why": "Things go into a container with in."
+   }
+  ],
+  "u": "Trash is American English for waste, the same as British rubbish. It is uncountable: some trash, a lot of trash, never a trash. For the container, Americans say trash can, and for the act, take out the trash. It can also mean something of very low quality, and as a verb it means to destroy or criticize harshly. Garbage is common for kitchen waste."
+ },
+ "treat": {
+  "mis": [
+   {
+    "w": "She treated me very kind.",
+    "r": "She treated me very kindly.",
+    "why": "After treat, the way of acting is an adverb, so use kindly, not kind."
+   },
+   {
+    "w": "The doctor treated for my illness.",
+    "r": "The doctor treated my illness.",
+    "why": "Treat is transitive and needs no preposition before the object."
+   }
+  ],
+  "u": "Treat has three main uses: to behave toward someone (treat people fairly), to give medical care (treat an infection), and to handle or process something (treat the wood with oil). It usually takes an object plus an adverb or like. As a noun, a treat is a special pleasure, and treat yourself means to enjoy something nice as a reward."
+ },
+ "treatment": {
+  "mis": [
+   {
+    "w": "He needs a treatment for a cold.",
+    "r": "He needs treatment for a cold.",
+    "why": "In general medical use treatment is uncountable."
+   },
+   {
+    "w": "He received a good treat from the hospital staff.",
+    "r": "He received good treatment from the hospital staff.",
+    "why": "Treat is a verb or a small pleasure; the noun for care is treatment."
+   }
+  ],
+  "u": "Treatment means medical care for an illness (treatment for cancer) or the way someone is treated (fair treatment, special treatment). Treatment for an illness and treatment of an illness are both used, while treatment of is the pattern for people or things handled: treatment of prisoners. It is often uncountable, but a treatment can be a particular method. Therapy is similar but often means long-term care."
+ },
+ "truth": {
+  "mis": [
+   {
+    "w": "Please say me the truth.",
+    "r": "Please tell me the truth.",
+    "why": "The verb with truth is tell, not say."
+   },
+   {
+    "w": "The true of the story is sad.",
+    "r": "The truth of the story is sad.",
+    "why": "True is an adjective; the noun truth is needed after the."
+   }
+  ],
+  "u": "Truth is what is real and correct. The usual verb is tell the truth, and the phrase to tell you the truth introduces an honest comment. The adjective is true and the adverb is truly. Truth is uncountable in most uses, but plural truths appears in philosophy or literature. It is wider than fact, which is a single provable statement."
+ },
+ "typically": {
+  "mis": [
+   {
+    "w": "Typically, he is arriving at nine.",
+    "r": "Typically, he arrives at nine.",
+    "why": "A habit uses the simple present, not the continuous."
+   },
+   {
+    "w": "It is typical used here.",
+    "r": "It is typically used here.",
+    "why": "An adverb is needed to modify the participle used."
+   }
+  ],
+  "u": "Typically is an adverb saying what usually happens or is true in most cases: students typically need three years. It is a little more formal than usually, and it often introduces a general description, not a fixed rule. It can stand at the start of a sentence or before the main verb. Do not confuse it with the adjective typical, which needs a noun."
+ },
+ "ugly": {
+  "mis": [
+   {
+    "w": "This is the most ugliest building in town.",
+    "r": "This is the ugliest building in town.",
+    "why": "Ugliest is already a superlative, so most must not be added."
+   },
+   {
+    "w": "It is a very ugliness building.",
+    "r": "It is a very ugly building.",
+    "why": "An adjective is needed before building; ugliness is a noun."
+   }
+  ],
+  "u": "Ugly is the plain word for not attractive to look at, and it is blunt, so it can hurt when said about a person. Unattractive is milder and hideous is much stronger. It is also used for unpleasant situations: an ugly fight, an ugly truth. The comparative is uglier and the superlative is ugliest. The noun is ugliness."
+ },
+ "value": {
+  "mis": [
+   {
+    "w": "The value of the house is increase.",
+    "r": "The value of the house is increasing.",
+    "why": "After be, use the -ing form to describe the change."
+   },
+   {
+    "w": "It is very valuable for money.",
+    "r": "It offers good value for money.",
+    "why": "The noun value is used in the fixed phrase value for money."
+   }
+  ],
+  "u": "Value can mean the money something is worth (the value of a car), usefulness or importance (the value of exercise), or the principles you live by (family values, usually plural). Good value for money means a fair price. As a verb it means to think something is important or to estimate its price. The adjective is valuable."
+ },
+ "vanilla": {
+  "mis": [
+   {
+    "w": "I want a vanillas ice cream.",
+    "r": "I want vanilla ice cream.",
+    "why": "Vanilla is uncountable here, so no a and no plural."
+   },
+   {
+    "w": "I love vanila ice cream.",
+    "r": "I love vanilla ice cream.",
+    "why": "Vanilla is spelled with a double l."
+   }
+  ],
+  "u": "Vanilla is a flavoring from a tropical orchid and is used in ice cream, cakes and perfume. As a noun it is uncountable, and as a modifier it comes before another noun: vanilla extract, vanilla ice cream. Informally, vanilla also means plain or ordinary, as in a vanilla design with no extra features, and it can sound slightly dismissive."
+ },
+ "waste": {
+  "mis": [
+   {
+    "w": "Don't waste your time to worry.",
+    "r": "Don't waste your time worrying.",
+    "why": "Waste time is followed by an -ing form."
+   },
+   {
+    "w": "It is a waste to time.",
+    "r": "It is a waste of time.",
+    "why": "A waste is followed by of, not to."
+   }
+  ],
+  "u": "As a verb, waste means to use something valuable carelessly or without good result: waste time, waste food. The pattern waste time doing something takes an -ing form. As a noun, a waste of time or money is a useless use, while waste is also rubbish, as in industrial waste. Squander is stronger and more formal."
+ },
+ "weapon": {
+  "mis": [
+   {
+    "w": "He used a weapon for to attack.",
+    "r": "He used a weapon to attack.",
+    "why": "Purpose uses to plus a verb, with no extra for."
+   },
+   {
+    "w": "Weapon are banned here.",
+    "r": "Weapons are banned here.",
+    "why": "The general ban refers to plural weapons."
+   }
+  ],
+  "u": "A weapon is anything used to fight or attack, such as a gun, knife or bomb. It is countable: carry a weapon, ban weapons. Figuratively, a secret weapon is a hidden advantage, and humor can be a weapon. Arm and arms are formal or military, and arms often means weapons as a group. Do not confuse it with the body part."
+ },
+ "weekday": {
+  "mis": [
+   {
+    "w": "I go to school at weekdays.",
+    "r": "I go to school on weekdays.",
+    "why": "Days take on, not at."
+   },
+   {
+    "w": "Saturday is a weekday.",
+    "r": "Monday is a weekday.",
+    "why": "A weekday is Monday to Friday only; Saturday is a weekend day."
+   }
+  ],
+  "u": "A weekday is any day from Monday to Friday, in contrast to the weekend. It is often used with on: the shop is open on weekdays. It also works before a noun: weekday traffic, a weekday morning. The adverb is weekdays, as in we work weekdays in American English. A workday can include other days when someone works."
+ },
+ "weigh": {
+  "mis": [
+   {
+    "w": "How much do you weight?",
+    "r": "How much do you weigh?",
+    "why": "The verb is weigh; weight is a noun."
+   },
+   {
+    "w": "The baby is weighing three kilos.",
+    "r": "The baby weighs three kilos.",
+    "why": "Weigh meaning to have a weight is a stative verb and is not used in the continuous."
+   }
+  ],
+  "u": "Weigh means to have a certain weight (the baby weighs three kilos) or to measure how heavy something is (weigh the flour). The noun is weight and the adjective is heavy, so do not say how much do you weight. Figuratively, weigh the options means to consider them carefully, and weigh up the pros and cons is common in decisions."
+ },
+ "whale": {
+  "mis": [
+   {
+    "w": "A whale is a fish.",
+    "r": "A whale is a mammal.",
+    "why": "Whales are mammals that breathe air, not fish."
+   },
+   {
+    "w": "We saw whale in the sea.",
+    "r": "We saw a whale in the sea.",
+    "why": "A singular countable animal needs an article."
+   }
+  ],
+  "u": "A whale is a very large sea mammal that breathes air through a hole on its head. It is countable: a blue whale, two whales. Whale watching is a popular tourist activity, and a killer whale is another name for orca. A whale of a time is an informal idiom meaning a very enjoyable time. Whale is also a verb used for hitting, though rare."
+ },
+ "wile": {
+  "mis": [
+   {
+    "w": "She used her while to get the job.",
+    "r": "She used her wiles to get the job.",
+    "why": "Wile is easy to confuse with while; the trick meaning is spelled wile, usually plural."
+   },
+   {
+    "w": "She is a woman of wile.",
+    "r": "She is a woman of many wiles.",
+    "why": "A plural noun fits the idea of several tricks."
+   }
+  ],
+  "u": "Wile, usually plural wiles, means a clever trick or charm used to get what you want. It sounds literary or old-fashioned and often has a slightly negative tone: she used her wiles to persuade him. It appears in stories and in the phrase wiles of fate. The related adjective is wily, meaning cunning. Do not confuse it with while."
+ },
+ "wing": {
+  "mis": [
+   {
+    "w": "The bird has two wing.",
+    "r": "The bird has two wings.",
+    "why": "Two needs a plural noun."
+   },
+   {
+    "w": "He works at the east wing of the building.",
+    "r": "He works in the east wing of the building.",
+    "why": "Parts of a building use in, not at."
+   }
+  ],
+  "u": "Wing is the part of a bird, insect or aircraft used for flying. It also names a section of a building (the east wing), a political group (left wing, right wing) and a side player in sports. Take someone under your wing means to protect them. Wing it is informal and means to do something without preparation."
+ },
+ "wreck": {
+  "mis": [
+   {
+    "w": "The storm wrecked to the boat.",
+    "r": "The storm wrecked the boat.",
+    "why": "Wreck is transitive and has no preposition."
+   },
+   {
+    "w": "My car is wrecking.",
+    "r": "My car is wrecked.",
+    "why": "The result of the damage is shown with the past participle wrecked."
+   }
+  ],
+  "u": "Wreck means to destroy something so badly that it cannot work, as in wreck a car, wreck a plan or wreck a marriage. It is stronger than damage and more violent than ruin. Passive wrecked is common. As a noun, a wreck is the remains of a ship or car, and a nervous wreck is a person who is extremely anxious."
+ },
+ "youth": {
+  "mis": [
+   {
+    "w": "The youths of today is lazy.",
+    "r": "The youth of today are lazy.",
+    "why": "As a group, the youth is treated as plural."
+   },
+   {
+    "w": "In my youth time I played football.",
+    "r": "In my youth I played football.",
+    "why": "No time is needed after youth in this phrase."
+   }
+  ],
+  "u": "Youth can mean the period when you are young (in his youth) or young people as a group (the youth of the nation). As a person, a youth is a young man or teenager, usually in news reports and often with a slightly negative tone. Youth culture, youth club and youth unemployment are fixed compounds. Young people is the neutral everyday phrase."
+ },
+ "abdicate": {
+  "mis": [
+   {
+    "w": "The king abdicated from the throne.",
+    "r": "The king abdicated the throne.",
+    "why": "When the object is the throne, abdicate is transitive and needs no from."
+   },
+   {
+    "w": "Parents must not abdicate of their responsibility.",
+    "r": "Parents must not abdicate their responsibility.",
+    "why": "Abdicate takes its object directly, with no preposition."
+   }
+  ],
+  "u": "Abdicate means to give up a high position, especially the throne, or to refuse a duty you should carry out. It is formal. A king abdicates the throne, or abdicates in favor of his son; and a manager who avoids a duty abdicates responsibility. Resign is the normal word for ordinary jobs, while abdicate suggests rank and deeper obligation."
+ },
+ "abolishment": {
+  "mis": [
+   {
+    "w": "The abolish of slavery was long.",
+    "r": "The abolishment of slavery was long.",
+    "why": "The noun abolishment is needed after the; abolish is a verb."
+   },
+   {
+    "w": "They called for the abolishment the law.",
+    "r": "They called for the abolishment of the law.",
+    "why": "After this noun, the thing ended is introduced with of."
+   }
+  ],
+  "u": "Abolishment is the act of formally ending a law, system or practice. It is correct but much less common than abolition, which is the usual word in history and politics: the abolition of slavery. You will still see abolishment in legal or administrative writing. Both nouns take of for the thing ended, and the verb is abolish."
+ },
+ "accelerate": {
+  "mis": [
+   {
+    "w": "The car accelerated fastly.",
+    "r": "The car accelerated quickly.",
+    "why": "Fast has no form ending in -ly; use quickly or rapidly as the adverb."
+   },
+   {
+    "w": "The government wants to accelerate up the process.",
+    "r": "The government wants to accelerate the process.",
+    "why": "Accelerate already means speed up, so up is not needed."
+   }
+  ],
+  "u": "Accelerate can describe something that moves faster by itself (the car accelerated) or something that is made faster (accelerate the process). In the second use it takes a direct object, with no preposition. It is more formal than speed up and common in business and science. The noun is acceleration, and the opposite is decelerate."
+ },
+ "acceleration": {
+  "mis": [
+   {
+    "w": "The car has a good accelerate.",
+    "r": "The car has good acceleration.",
+    "why": "Use the noun acceleration, not the verb accelerate, after good."
+   },
+   {
+    "w": "There was a sharp acceleration on growth.",
+    "r": "There was a sharp acceleration in growth.",
+    "why": "An acceleration in something takes in before the thing that speeds up."
+   }
+  ],
+  "u": "Acceleration is an increase in speed or rate. In physics it is a technical term for how quickly velocity changes, measured in meters per second squared. In general English it appears in acceleration of growth or of change, and in car reviews, where it means how fast a vehicle gains speed. The verb is accelerate and the opposite is deceleration."
+ },
+ "accomplice": {
+  "mis": [
+   {
+    "w": "He was an accomplice of the murder.",
+    "r": "He was an accomplice to the murder.",
+    "why": "Accomplice takes to or in with the crime."
+   },
+   {
+    "w": "The police arrested his accomplice's.",
+    "r": "The police arrested his accomplices.",
+    "why": "The plural form is accomplices, with no apostrophe."
+   }
+  ],
+  "u": "An accomplice is someone who helps another person commit a crime, even without doing the main act. It takes to or in: an accomplice to the robbery. It sounds legal or journalistic. Partner in crime is a playful, informal phrase, often used between friends. An unwitting accomplice is someone who helped without knowing it."
+ },
+ "acid": {
+  "mis": [
+   {
+    "w": "The acid is danger to the skin.",
+    "r": "Acid is dangerous to the skin.",
+    "why": "After be, an adjective is needed, not the noun danger."
+   },
+   {
+    "w": "Lemon is full of acids.",
+    "r": "Lemon juice is full of acid.",
+    "why": "As a substance in general, acid is uncountable."
+   }
+  ],
+  "u": "Acid is a chemical substance that tastes sour and can burn or damage things. For a particular type it is countable (a strong acid), while in general use it is uncountable (acid in the lake). Acid rain and stomach acid are common phrases. As an adjective it means sour or biting, as in an acid remark. An acid test is a decisive trial."
+ },
+ "acumen": {
+  "mis": [
+   {
+    "w": "He has a good acumen.",
+    "r": "He has good business acumen.",
+    "why": "Acumen is uncountable, so no article."
+   },
+   {
+    "w": "She shows acumen at business.",
+    "r": "She shows acumen in business.",
+    "why": "A field of skill takes in or the adjective before acumen."
+   }
+  ],
+  "u": "Acumen is the ability to judge quickly and wisely, especially in business or politics. It is uncountable and almost always has a modifier: business acumen, financial acumen. It is a formal and positive word used in praise, for example in references or articles about leaders. It is not used for ordinary skills such as cooking."
+ },
+ "adverse": {
+  "mis": [
+   {
+    "w": "The drug had adverse to my health.",
+    "r": "The drug had an adverse effect on my health.",
+    "why": "Adverse is an adjective and needs a noun such as effect."
+   },
+   {
+    "w": "I am adverse to the plan.",
+    "r": "I am averse to the plan.",
+    "why": "Averse means opposed; adverse describes things that cause harm."
+   }
+  ],
+  "u": "Adverse describes something harmful or unfavorable, and it normally goes before a noun: adverse effects, adverse weather, adverse conditions. It describes the thing that causes problems, not a person who dislikes something; for that, use averse, as in not averse to a challenge. Adverse is formal, common in medicine, law and news."
+ },
+ "aerodrome": {
+  "mis": [
+   {
+    "w": "We visited an old aerodrom.",
+    "r": "We visited an old aerodrome.",
+    "why": "Aerodrome ends in -drome with a final e."
+   },
+   {
+    "w": "They landed in the aerodrome.",
+    "r": "They landed at the aerodrome.",
+    "why": "A place where planes land takes at."
+   }
+  ],
+  "u": "An aerodrome is a small airfield, usually with simple facilities, used by light aircraft, clubs or the military. It is mainly British and slightly old-fashioned; airport is the normal word for places with passenger terminals. Airfield and airstrip are close alternatives. You land or wait at an aerodrome, and you can see old ones in history books."
+ },
+ "affirm": {
+  "mis": [
+   {
+    "w": "He affirmed to me that he was innocent.",
+    "r": "He affirmed that he was innocent.",
+    "why": "Affirm takes that directly, without a person after to."
+   },
+   {
+    "w": "The report affirm the plan.",
+    "r": "The report affirms the plan.",
+    "why": "A singular subject needs a verb with -s."
+   }
+  ],
+  "u": "Affirm means to state firmly that something is true or to show strong support for it: affirm a commitment, affirm your belief. It is formal and often public. It differs from confirm, which proves something already said, while affirm expresses the speaker's position. The noun is affirmation. Courts may accept an affirmation in place of an oath."
+ },
+ "algebraic": {
+  "mis": [
+   {
+    "w": "He solved an algebra equation.",
+    "r": "He solved an algebraic equation.",
+    "why": "The adjective algebraic is needed before equation."
+   },
+   {
+    "w": "The proof is algebra.",
+    "r": "The proof is algebraic.",
+    "why": "After be, an adjective is needed, not the noun algebra."
+   }
+  ],
+  "u": "Algebraic is the adjective for algebra, the branch of mathematics that uses letters for numbers. It usually goes before a noun: an algebraic expression, algebraic geometry. It also describes methods that use symbols instead of drawings. You can say algebraically as the adverb. It is a technical word used in school and university maths."
+ },
+ "allocation": {
+  "mis": [
+   {
+    "w": "The allocation for funds was fair.",
+    "r": "The allocation of funds was fair.",
+    "why": "The thing being shared follows of."
+   },
+   {
+    "w": "Each class received a allocation.",
+    "r": "Each class received an allocation.",
+    "why": "An is used before a vowel sound."
+   }
+  ],
+  "u": "Allocation is the act of sharing out money, time or resources for a purpose, or the amount given. In the first sense it is uncountable (resource allocation); in the second, countable (a yearly allocation). The thing shared follows of and the receiver follows to or for. It is more formal than sharing and common in budgets and planning."
+ },
+ "aluminum": {
+  "mis": [
+   {
+    "w": "He bought an aluminum.",
+    "r": "He bought an aluminum can.",
+    "why": "Aluminum is uncountable, so name the object made from it."
+   },
+   {
+    "w": "The pan is made from an aluminum.",
+    "r": "The pan is made of aluminum.",
+    "why": "The material takes no article and usually goes with of."
+   }
+  ],
+  "u": "Aluminum is a light silver metal used in cans, foil and aircraft. It is uncountable: made of aluminum, not an aluminum. This is the American spelling; British English uses aluminium, with an extra i, and both are correct. The compound aluminum foil is a common phrase. Use it before another noun to say what an object is made of."
+ },
+ "amalgamate": {
+  "mis": [
+   {
+    "w": "The two firms amalgamated together.",
+    "r": "The two firms amalgamated.",
+    "why": "The idea of together is already included in amalgamate."
+   },
+   {
+    "w": "The club amalgamated to the society.",
+    "r": "The club amalgamated with the society.",
+    "why": "Amalgamate takes with when joining another body."
+   }
+  ],
+  "u": "Amalgamate means to combine into one whole, usually organizations such as companies, schools or clubs. It works with or without an object: the schools amalgamated, they amalgamated the schools. When joining, use with. It is formal and often British. Merge is the common everyday word, and amalgamate also suggests the parts mix in one body."
+ },
+ "amalgamation": {
+  "mis": [
+   {
+    "w": "The company is an amalgamation from three firms.",
+    "r": "The company is an amalgamation of three firms.",
+    "why": "Use of after amalgamation to name its parts."
+   },
+   {
+    "w": "The amalgamation of the firm to the bank was approved.",
+    "r": "The amalgamation of the firm with the bank was approved.",
+    "why": "Joining another body takes with, not to."
+   }
+  ],
+  "u": "Amalgamation is the process or result of merging, mainly of companies, but also of styles or ideas: the music is an amalgamation of jazz and folk. As a result it is countable (an amalgamation of); as a process it is uncountable. It is formal. Merger is the usual business word, while blend is simpler and more everyday."
+ },
+ "anthropology": {
+  "mis": [
+   {
+    "w": "She studies the anthropology.",
+    "r": "She studies anthropology.",
+    "why": "School subjects are uncountable and take no article."
+   },
+   {
+    "w": "He is an anthropology.",
+    "r": "He is an anthropologist.",
+    "why": "The person who studies it is an anthropologist."
+   }
+  ],
+  "u": "Anthropology is the study of human beings, their societies, cultures and development. It has branches such as cultural, social and physical anthropology. It is uncountable and takes no article: study anthropology. A specialist is an anthropologist, and the adjective is anthropological. It differs from sociology by looking at many cultures, often through long fieldwork."
+ },
+ "antidepressant": {
+  "mis": [
+   {
+    "w": "He takes antidepressant every day.",
+    "r": "He takes an antidepressant every day.",
+    "why": "A singular countable noun needs an article."
+   },
+   {
+    "w": "She takes an antidepressent every morning.",
+    "r": "She takes an antidepressant every morning.",
+    "why": "The word ends in -ant, not -ent."
+   }
+  ],
+  "u": "An antidepressant is a medicine used to treat depression and sometimes anxiety. It is countable: take an antidepressant, take antidepressants. The adjective use appears in antidepressant medication. Doctors prescribe it, and patients should not stop suddenly without advice. It is a medical term, and mood stabilizer is a different drug type, not a synonym."
+ },
+ "antiquity": {
+  "mis": [
+   {
+    "w": "In the antiquity people built temples.",
+    "r": "In antiquity people built temples.",
+    "why": "The phrase in antiquity has no article."
+   },
+   {
+    "w": "He collects antiquity from Rome.",
+    "r": "He collects antiquities from Rome.",
+    "why": "Objects from the past are antiquities in the plural, not uncountable antiquity."
+   }
+  ],
+  "u": "Antiquity means the ancient past, especially ancient Greece and Rome: in antiquity, classical antiquity. It is uncountable and used without an article in that sense. Antiquities, in the plural, are objects from that time, such as statues and coins, so an antiquity is one such object. It sounds formal and appears in history and museums. Do not confuse it with antique."
+ },
+ "apothecary": {
+  "mis": [
+   {
+    "w": "He works as an apothecary in a modern hospital.",
+    "r": "He works as a pharmacist in a modern hospital.",
+    "why": "Apothecary is a historical word; modern pharmacists use pharmacist."
+   },
+   {
+    "w": "The apothecary sold medicines in an old apothecery.",
+    "r": "The apothecary sold medicines in an old shop.",
+    "why": "Apothecary is spelled -ary, not -ery."
+   }
+  ],
+  "u": "An apothecary was a person who prepared and sold medicines before modern pharmacies, and the word survives in history, fiction and shop names. It also names the shop itself, in older usage. Pharmacist is the modern term, and chemist is common in British English. An apothecary jar is a decorative container with a lid, often used for storage."
+ },
+ "archaeology": {
+  "mis": [
+   {
+    "w": "She studies the archaeology.",
+    "r": "She studies archaeology.",
+    "why": "Subjects of study are uncountable and take no article."
+   },
+   {
+    "w": "He is an archaeology.",
+    "r": "He is an archaeologist.",
+    "why": "The person is an archaeologist, not the subject name."
+   }
+  ],
+  "u": "Archaeology is the study of the past through objects, buildings and remains found in the ground. It is uncountable: study archaeology, a degree in archaeology. The expert is an archaeologist and the adjective is archaeological. American writing also uses archeology, and both spellings are correct. It differs from history, which works mostly with written records."
+ }
+}

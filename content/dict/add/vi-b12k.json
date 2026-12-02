@@ -1,0 +1,752 @@
+{
+ "comparative": {
+  "mis": [
+   {
+    "w": "This phone is more cheaper than that one.",
+    "r": "This phone is cheaper than that one.",
+    "why": "Cheap đã có dạng so sánh hơn nên không thêm more."
+   },
+   {
+    "w": "She did a comparative of the two schools.",
+    "r": "She did a comparative study of the two schools.",
+    "why": "Comparative là tính từ và cần danh từ đi sau như study hoặc analysis."
+   }
+  ],
+  "u": "Comparative mô tả điều liên quan đến việc so sánh, như comparative literature hay comparative study, hoặc điều được đánh giá tương đối so với cái khác: comparative calm. Trong ngữ pháp, dạng comparative là dạng đuôi -er hoặc dùng more, như taller. Là danh từ, nó gọi tên dạng đó. Từ mang tính học thuật hơn relative, và trạng từ là comparatively."
+ },
+ "competence": {
+  "mis": [
+   {
+    "w": "He showed a high competence of English.",
+    "r": "He showed a high level of competence in English.",
+    "why": "Competence đi với in cho lĩnh vực, còn of thuộc về level."
+   },
+   {
+    "w": "Her competent impressed the boss.",
+    "r": "Her competence impressed the boss.",
+    "why": "Sau her cần danh từ competence, không phải tính từ competent."
+   }
+  ],
+  "u": "Competence là khả năng làm tốt một việc ở mức đủ, thường trong công việc hay kỹ năng: competence in teaching. Phần lớn không đếm được, dù competences có thể chỉ các kỹ năng riêng trong giáo dục và nhân sự. Nghe như đủ dùng hơn là xuất sắc, nên yếu hơn expertise. Trong luật, nó còn là thẩm quyền của tòa án. Tính từ là competent."
+ },
+ "competent": {
+  "mis": [
+   {
+    "w": "She is very competent on mathematics.",
+    "r": "She is very competent in mathematics.",
+    "why": "Competent đi với in cho lĩnh vực hoặc at cho một việc cụ thể, không đi với on."
+   },
+   {
+    "w": "He is a very competence teacher.",
+    "r": "He is a very competent teacher.",
+    "why": "Trước danh từ cần tính từ competent."
+   }
+  ],
+  "u": "Competent nghĩa là có đủ kỹ năng hay kiến thức để làm tốt một công việc. Đây là lời khen ở mức vừa phải: một kỹ sư competent làm việc tốt nhưng chưa chắc gây ấn tượng. Dùng competent at a task hoặc competent in a field. Trong luật, nó có thể nghĩa là đủ năng lực pháp lý, như competent witness. Trái nghĩa là incompetent, danh từ là competence."
+ },
+ "computation": {
+  "mis": [
+   {
+    "w": "The computer does many computation.",
+    "r": "The computer does many computations.",
+    "why": "Computation đếm được khi nói từng phép tính, nên dùng số nhiều sau many."
+   },
+   {
+    "w": "Computers can computation very fast.",
+    "r": "Computers can compute very fast.",
+    "why": "Động từ là compute; computation là danh từ."
+   }
+  ],
+  "u": "Computation là hành động hoặc quá trình tính toán, nhất là bằng máy tính hay trong toán học. Từ có thể không đếm được (the cost of computation) hoặc đếm được khi chỉ từng phép tính (a long computation). Nó mang tính kỹ thuật hơn calculation và hay xuất hiện trong khoa học, máy tính: computation time, quantum computation. Động từ là compute."
+ },
+ "comradeship": {
+  "mis": [
+   {
+    "w": "They share a strong comradeships.",
+    "r": "They share a strong comradeship.",
+    "why": "Comradeship không đếm được và không có số nhiều."
+   },
+   {
+    "w": "She is my comradeship from the war.",
+    "r": "She is my comrade from the war.",
+    "why": "Một người là comrade; comradeship là tình cảm giữa các đồng chí."
+   }
+  ],
+  "u": "Comradeship là tình bạn thân thiết và sự tin cậy giữa những người cùng làm việc, chịu nguy hiểm hay theo đuổi một lý tưởng, như binh lính hoặc thành viên công đoàn. Từ không đếm được và hơi cổ, giọng ấm áp và nghiêm túc hơn friendship. Camaraderie là từ hiện đại tương đương, thường nhẹ nhàng và mang tính xã giao hơn. Comrade là danh từ liên quan."
+ },
+ "conditional": {
+  "mis": [
+   {
+    "w": "The offer is conditional of passing the exam.",
+    "r": "The offer is conditional on passing the exam.",
+    "why": "Conditional theo sau là on cho điều kiện cần."
+   },
+   {
+    "w": "If it will rain, we stay home.",
+    "r": "If it rains, we will stay home.",
+    "why": "Trong câu điều kiện thật, mệnh đề if dùng thì hiện tại, không dùng will."
+   }
+  ],
+  "u": "Conditional nghĩa là phụ thuộc vào việc khác xảy ra trước: a conditional offer, a conditional release. Cấu trúc là conditional on cộng danh từ hoặc dạng -ing. Trong ngữ pháp, câu conditional có mệnh đề if, và the conditional là dạng dùng would. Là danh từ, nó gọi tên dạng đó. Trái nghĩa là unconditional."
+ },
+ "confound": {
+  "mis": [
+   {
+    "w": "The results were confounded the experts.",
+    "r": "The results confounded the experts.",
+    "why": "Ở đây confound dùng chủ động; không thêm was hoặc were trước nó."
+   },
+   {
+    "w": "He confounded fact to opinion.",
+    "r": "He confounded fact with opinion.",
+    "why": "Muốn nói nhầm lẫn hai thứ, dùng confound X with Y."
+   }
+  ],
+  "u": "Confound nghĩa là làm người ta ngạc nhiên hoặc bối rối vì kết quả khác điều họ mong đợi: the results confounded the experts. Nghĩa thứ hai là nhầm lẫn thứ này với thứ kia, như confounding variables trong nghiên cứu. Từ mạnh và trang trọng hơn confuse, và có cách dùng cổ như lời rủa nhẹ: confound it!"
+ },
+ "congruent": {
+  "mis": [
+   {
+    "w": "His actions are congruent to his words.",
+    "r": "His actions are congruent with his words.",
+    "why": "Congruent thường đi với with, không phải to, khi nói sự phù hợp."
+   },
+   {
+    "w": "The two angles are congruence.",
+    "r": "The two angles are congruent.",
+    "why": "Sau be cần tính từ congruent, không phải danh từ congruence."
+   }
+  ],
+  "u": "Congruent có nghĩa toán học và nghĩa chung. Trong hình học, các hình congruent có cùng kích thước và hình dạng. Nghĩa chung hơn là phù hợp, hài hòa: behavior congruent with your values. Cấu trúc thường dùng là congruent with. Danh từ là congruence hoặc congruity. Từ trang trọng hơn matching."
+ },
+ "conjecture": {
+  "mis": [
+   {
+    "w": "We conjecture about the answer is five.",
+    "r": "We conjecture that the answer is five.",
+    "why": "Dùng conjecture that với mệnh đề, hoặc about với danh từ."
+   },
+   {
+    "w": "He conjectured me that the plan would fail.",
+    "r": "He conjectured that the plan would fail.",
+    "why": "Conjecture không đi với người làm tân ngữ gián tiếp; muốn vậy dùng tell hoặc suggest."
+   }
+  ],
+  "u": "Conjecture là từ trang trọng. Là động từ, nó nghĩa là hình thành ý kiến từ bằng chứng chưa đủ: scientists conjectured that the star was dying. Danh từ phổ biến hơn, nghĩa là ý tưởng chưa được chứng minh, và trong toán học, conjecture là mệnh đề được tin là đúng nhưng chưa được chứng minh. Nó mạnh hơn guess, và thận trọng hơn assert."
+ },
+ "connector": {
+  "mis": [
+   {
+    "w": "Plug the connection into the laptop.",
+    "r": "Plug the connector into the laptop.",
+    "why": "Bộ phận vật lý là connector; connection là mối liên kết trừu tượng."
+   },
+   {
+    "w": "The connector of the cable are broken.",
+    "r": "The connector on the cable is broken.",
+    "why": "Connector ở số ít nên dùng is, và on cho bộ phận trên dây cáp."
+   }
+  ],
+  "u": "Connector là bộ phận nối hai thứ với nhau, như đầu cắm trên dây cáp. Trong ngữ pháp và viết văn, connectors hay còn gọi là từ nối như however và therefore, nối các ý. Trong phần mềm, nó có thể là mô-đun kết nối hai hệ thống. Nói connector cho vật thể và connection cho mối liên kết nó tạo ra."
+ },
+ "conscious": {
+  "mis": [
+   {
+    "w": "She is conscious about her health.",
+    "r": "She is conscious of her health.",
+    "why": "Conscious đi với of cho điều bạn nhận thức được."
+   },
+   {
+    "w": "He made a consciously decision.",
+    "r": "He made a conscious decision.",
+    "why": "Trước danh từ cần tính từ conscious, không phải trạng từ."
+   }
+  ],
+  "u": "Conscious nghĩa là tỉnh táo và có thể suy nghĩ, hoặc nhận thức được điều gì: conscious of the noise. Nó còn nghĩa là có chủ ý: a conscious choice. Trái nghĩa là unconscious, có thể là bất tỉnh, hoặc không nhận ra. Cost-conscious hay health-conscious nghĩa là chú ý đến vấn đề đó. Conscious không phải conscience, vốn là ý thức đúng sai."
+ },
+ "consciousness": {
+  "mis": [
+   {
+    "w": "He lost the consciousness after the fall.",
+    "r": "He lost consciousness after the fall.",
+    "why": "Trong lose consciousness, danh từ không có mạo từ."
+   },
+   {
+    "w": "She has a consciousness of the problem.",
+    "r": "She is conscious of the problem.",
+    "why": "Để nói ai đó nhận thức được, tính từ conscious tự nhiên hơn."
+   }
+  ],
+  "u": "Consciousness là trạng thái tỉnh táo và nhận biết bản thân cùng môi trường xung quanh. Trong y học, bạn lose hoặc regain consciousness. Trong triết học, nó bao quát bí ẩn của trải nghiệm chủ quan. Phần lớn không đếm được: raise consciousness nghĩa là nâng cao nhận thức về một vấn đề xã hội. Nó rộng hơn awareness, và tính từ là conscious."
+ },
+ "conservatism": {
+  "mis": [
+   {
+    "w": "He is a conservatism voter.",
+    "r": "He is a conservative voter.",
+    "why": "Người hay tính từ là conservative; conservatism là niềm tin."
+   },
+   {
+    "w": "She supports the conservatisms.",
+    "r": "She supports conservatism.",
+    "why": "Là niềm tin chính trị, conservatism không đếm được."
+   }
+  ],
+  "u": "Conservatism là quan điểm chính trị hay xã hội coi trọng truyền thống và thích thay đổi từng bước hơn cải cách triệt để. Từ không đếm được và cũng chỉ sự thận trọng trong phong cách hay gu: the conservatism of the bank. Tính từ là conservative, và một người là a conservative. Conservatism viết hoa C thường chỉ một đảng cụ thể, như ở Anh."
+ },
+ "conserve": {
+  "mis": [
+   {
+    "w": "Let us conservation water.",
+    "r": "Let us conserve water.",
+    "why": "Động từ là conserve; conservation là danh từ."
+   },
+   {
+    "w": "The government conserves the old castle to be demolished.",
+    "r": "The government preserves the old castle from being demolished.",
+    "why": "Conserve hợp với tài nguyên; để bảo vệ tòa nhà dùng preserve."
+   }
+  ],
+  "u": "Conserve nghĩa là dùng cẩn thận để thứ gì kéo dài, nhất là năng lượng, nước và tài nguyên khác: conserve water in summer. Nó cũng có thể nghĩa là bảo vệ thiên nhiên. Conserve là tiết kiệm và bảo vệ khỏi lãng phí, còn preserve là giữ nguyên không đổi. Là danh từ, conserve còn là một loại mứt, đọc nhấn âm đầu."
+ },
+ "consonant": {
+  "mis": [
+   {
+    "w": "The word hour begins with a consonant sound.",
+    "r": "The word hour begins with a vowel sound.",
+    "why": "Chữ h trong hour là âm câm nên âm đầu là nguyên âm."
+   },
+   {
+    "w": "He saw an university.",
+    "r": "He saw a university.",
+    "why": "University bắt đầu bằng phụ âm /j/ nên dùng a."
+   }
+  ],
+  "u": "Consonant là âm phát ra bằng cách chặn hoặc thu hẹp luồng hơi, hoặc chữ cái biểu thị âm đó, như b, d hay k. Nguyên âm là nhóm còn lại. Người học thường nhầm chữ cái với âm: từ hour bắt đầu bằng chữ phụ âm h nhưng âm nguyên âm. Consonant cluster là cụm như str trong street."
+ },
+ "conspire": {
+  "mis": [
+   {
+    "w": "They conspired for kill him.",
+    "r": "They conspired to kill him.",
+    "why": "Conspire đi với to cộng động từ cho mục đích."
+   },
+   {
+    "w": "He conspired to his boss.",
+    "r": "He conspired against his boss.",
+    "why": "Đối tượng của âm mưu theo sau against, không phải to."
+   }
+  ],
+  "u": "Conspire nghĩa là bí mật lên kế hoạch cùng người khác, thường là việc phạm pháp hay có hại: conspire to commit fraud. Cấu trúc là conspire with someone và conspire against someone. Từ cũng có cách dùng văn chương: circumstances conspired to make us late. Nó mạnh và trang trọng hơn plot, và danh từ là conspiracy."
+ },
+ "continuity": {
+  "mis": [
+   {
+    "w": "We need a continuity in the plan.",
+    "r": "We need continuity in the plan.",
+    "why": "Continuity ở đây không đếm được, nên không có mạo từ."
+   },
+   {
+    "w": "The continuation of a company is important.",
+    "r": "The continuity of a company is important.",
+    "why": "Continuation là tiếp tục lại; continuity là không bị đứt quãng."
+   }
+  ],
+  "u": "Continuity là trạng thái tiếp diễn không đứt đoạn hay thay đổi đột ngột: the continuity of service. Từ không đếm được và dùng trong kinh doanh (business continuity), y học (continuity of care) và điện ảnh, nơi continuity error là lỗi không khớp giữa các cảnh. Nó khác continuation là hành động tiếp tục hoặc nối lại."
+ },
+ "contradictory": {
+  "mis": [
+   {
+    "w": "The two stories are contradiction.",
+    "r": "The two stories are contradictory.",
+    "why": "Sau be cần tính từ contradictory."
+   },
+   {
+    "w": "His words are contradictory with his actions.",
+    "r": "His words are contradictory to his actions.",
+    "why": "Contradictory đi với to, không phải with, cho thứ nó xung đột."
+   }
+  ],
+  "u": "Contradictory mô tả các phát biểu hay sự việc không thể cùng đúng: contradictory reports. Nó cũng có thể mô tả người có quan điểm hoặc hành vi đối lập nhau. Từ mạnh hơn different và thiên về logic hơn conflicting. Động từ liên quan là contradict, danh từ là contradiction. Tính từ liên quan là self-contradictory."
+ },
+ "converge": {
+  "mis": [
+   {
+    "w": "The roads converge to the town.",
+    "r": "The roads converge on the town.",
+    "why": "Converge đi với on cho điểm gặp nhau."
+   },
+   {
+    "w": "The two lines are converging each other.",
+    "r": "The two lines are converging.",
+    "why": "Converge là nội động từ và không có tân ngữ trực tiếp."
+   }
+  ],
+  "u": "Converge nghĩa là di chuyển về cùng một điểm và gặp nhau ở đó: roads converge at the station, hay fans converge on a stadium. Từ cũng dùng cho ý tưởng, lợi ích và công nghệ trở nên giống nhau. Trong toán học, một chuỗi converges khi tiến đến một giới hạn. Đây là nội động từ, danh từ là convergence. Trái nghĩa là diverge."
+ },
+ "coronary": {
+  "mis": [
+   {
+    "w": "He has coronary arteries disease.",
+    "r": "He has coronary artery disease.",
+    "why": "Danh từ bổ nghĩa giữ số ít: artery, không phải arteries."
+   },
+   {
+    "w": "He died of a coronal heart disease.",
+    "r": "He died of coronary heart disease.",
+    "why": "Coronal và coronary là hai từ khác nhau; bệnh tim dùng coronary."
+   }
+  ],
+  "u": "Coronary chủ yếu là tính từ y khoa chỉ các động mạch nuôi tim: coronary artery, coronary bypass. Trong lời nói hằng ngày, a coronary có thể là danh từ nghĩa là cơn đau tim. Từ hẹp hơn cardiac vốn bao gồm mọi thứ về tim. Từ có gốc Latin nghĩa là vương miện, vì các động mạch bao quanh tim."
+ },
+ "coronation": {
+  "mis": [
+   {
+    "w": "They watched the coronation of the king in the television.",
+    "r": "They watched the coronation of the king on television.",
+    "why": "Dùng on television, không có the."
+   },
+   {
+    "w": "They celebrated her coronate.",
+    "r": "They celebrated her coronation.",
+    "why": "Coronate là động từ hiếm; ở đây cần danh từ coronation."
+   }
+  ],
+  "u": "Coronation là nghi lễ trong đó vua, nữ hoàng hay hoàng đế được đội vương miện. Đây là danh từ đếm được: the coronation took place in Westminster Abbey. Nó đánh dấu sự khởi đầu chính thức của triều đại, vốn có thể đã bắt đầu từ trước. Động từ là crown, và bạn cũng có thể dùng coronation theo nghĩa bóng cho chiến thắng dường như chắc chắn."
+ },
+ "correlate": {
+  "mis": [
+   {
+    "w": "Sleep correlates to exam scores.",
+    "r": "Sleep correlates with exam scores.",
+    "why": "Correlate thường đi với with, không phải to."
+   },
+   {
+    "w": "The two variables are correlation.",
+    "r": "The two variables are correlated.",
+    "why": "Sau be cần phân từ correlated."
+   }
+  ],
+  "u": "Correlate nghĩa là hai thứ thay đổi cùng nhau theo một cách liên quan: height correlates with weight. Từ phổ biến trong thống kê và khoa học, với tương quan dương hoặc âm. Tương quan không có nghĩa là nhân quả; correlate chỉ cho thấy mối liên hệ. Nó có thể là nội động từ hoặc ngoại động từ, như researchers correlated the data. Danh từ là correlation."
+ },
+ "corrode": {
+  "mis": [
+   {
+    "w": "The pipe is corroding by the water.",
+    "r": "The pipe is being corroded by the water.",
+    "why": "Bị động cần be cộng corroded; thì tiếp diễn là being corroded."
+   },
+   {
+    "w": "Salt corrosion the metal.",
+    "r": "Salt corrodes the metal.",
+    "why": "Corrosion là danh từ; động từ là corrode."
+   }
+  ],
+  "u": "Corrode nghĩa là phá hủy dần bằng phản ứng hóa học, nhất là kim loại bị nước, muối hay axit làm hỏng. Dùng được cả hai hướng: acid corrodes pipes, và iron corrodes in damp air. Theo nghĩa bóng, nó mô tả sự hư hại chậm của lòng tin hay tinh thần. Từ rộng hơn rust vốn chỉ áp dụng cho sắt. Danh từ là corrosion."
+ },
+ "cosmonaut": {
+  "mis": [
+   {
+    "w": "He is a cosmonauts.",
+    "r": "He is a cosmonaut.",
+    "why": "Dùng danh từ số ít sau a."
+   },
+   {
+    "w": "An American cosmonaut walked in space.",
+    "r": "An American astronaut walked in space.",
+    "why": "Cosmonaut thường chỉ phi hành gia Nga hoặc Liên Xô."
+   }
+  ],
+  "u": "Cosmonaut là người được huấn luyện để du hành vào vũ trụ, dùng nhất là cho phi hành gia Nga hoặc Liên Xô, như Yuri Gagarin, cosmonaut đầu tiên. Với người Mỹ và nhiều nước khác, từ dùng là astronaut, và với phi hành gia Trung Quốc đôi khi dùng taikonaut. Từ có gốc Hy Lạp nghĩa là thủy thủ vũ trụ. Đây là danh từ đếm được và trung tính."
+ },
+ "countable": {
+  "mis": [
+   {
+    "w": "Water is a countable noun.",
+    "r": "Water is an uncountable noun.",
+    "why": "Water chỉ chất liệu nên không đếm được."
+   },
+   {
+    "w": "Advices is countable.",
+    "r": "Advice is uncountable.",
+    "why": "Advice không bao giờ thêm s số nhiều."
+   }
+  ],
+  "u": "Countable có hai cách dùng chính. Trong ngữ pháp, danh từ countable có số nhiều và có thể đi sau một con số: two books. Trong toán học, tập countable có thể ghép với các số tự nhiên, kể cả khi vô hạn. Người học hay xem danh từ không đếm được như information, advice và furniture là đếm được. Hãy dùng nhãn từ điển như C hoặc U để kiểm tra."
+ },
+ "credibility": {
+  "mis": [
+   {
+    "w": "The article has no credible.",
+    "r": "The article has no credibility.",
+    "why": "Sau no cần danh từ credibility, không phải tính từ."
+   },
+   {
+    "w": "He lost his credibilities.",
+    "r": "He lost his credibility.",
+    "why": "Credibility không đếm được và không có số nhiều."
+   }
+  ],
+  "u": "Credibility là phẩm chất được tin tưởng hay tin cậy: a witness with no credibility. Từ không đếm được và thường được gain, lose hoặc damage. Credibility gap là khoảng cách giữa điều người lãnh đạo nói và điều họ làm. Đừng nhầm với credit. Credible là tính từ, còn incredible nghĩa là khó tin hoặc tuyệt vời."
+ },
+ "crystal": {
+  "mis": [
+   {
+    "w": "The water is crystal clearly.",
+    "r": "The water is crystal clear.",
+    "why": "Crystal clear là cụm tính từ nên không có -ly."
+   },
+   {
+    "w": "Snowflakes are made of crystal.",
+    "r": "Snowflakes are made of crystals.",
+    "why": "Khi chỉ từng mảnh, crystals đếm được và ở số nhiều."
+   }
+  ],
+  "u": "Crystal là chất rắn có nguyên tử sắp xếp theo mẫu đều, như đá hay muối, hoặc khoáng chất trong cứng như thạch anh. Nó cũng có thể là thủy tinh chất lượng cao: a crystal vase. Từ đếm được khi chỉ từng mảnh và không đếm được khi chỉ loại thủy tinh. Crystal clear nghĩa là cực kỳ rõ ràng, và crystal ball là quả cầu của thầy bói."
+ },
+ "cure": {
+  "mis": [
+   {
+    "w": "There is no cure of cancer yet.",
+    "r": "There is no cure for cancer yet.",
+    "why": "Cure đi với for cho bệnh."
+   },
+   {
+    "w": "The medicine cured to him.",
+    "r": "The medicine cured him.",
+    "why": "Cure là ngoại động từ và nhận trực tiếp bệnh nhân."
+   }
+  ],
+  "u": "Cure là phương pháp điều trị chấm dứt bệnh, hoặc giải pháp cho một vấn đề: a cure for cancer. Là động từ, nó nhận bệnh nhân hoặc bệnh làm tân ngữ: the drug cured him, cure the disease. Cure mạnh hơn treat vốn chỉ làm giảm triệu chứng. Remedy nhẹ hơn và thường là cách tự chế. Cure còn nghĩa là bảo quản thịt hay cá."
+ },
+ "curiosity": {
+  "mis": [
+   {
+    "w": "I asked out of curious.",
+    "r": "I asked out of curiosity.",
+    "why": "Sau of cần danh từ curiosity."
+   },
+   {
+    "w": "She has a curiosity for science.",
+    "r": "She has a curiosity about science.",
+    "why": "Curiosity đi với about, không phải for."
+   }
+  ],
+  "u": "Curiosity là mong muốn mạnh mẽ được biết hay học điều gì: out of curiosity. Từ không đếm được khi chỉ đặc điểm tính cách, và đếm được khi nghĩa là vật lạ: the shop is full of curiosities. Thường mang nghĩa tích cực, nhưng có thể gợi sự tò mò xen vào chuyện riêng tư. Tính từ là curious, và tục ngữ nói curiosity killed the cat."
+ },
+ "cylinder": {
+  "mis": [
+   {
+    "w": "The cylinder is round shape.",
+    "r": "The cylinder has a round shape.",
+    "why": "Dùng has a round shape hoặc is round; cụm danh từ cần động từ như has."
+   },
+   {
+    "w": "I need a four cylinders engine.",
+    "r": "I need a four-cylinder engine.",
+    "why": "Trong từ ghép bổ nghĩa, danh từ giữ số ít và có gạch nối."
+   }
+  ],
+  "u": "Cylinder là khối có thành thẳng và hai đáy tròn bằng nhau, hoặc vật có hình dạng đó, như bình khí. Trong động cơ, cylinder là buồng nơi piston chuyển động; xe được mô tả theo số xi-lanh: a six-cylinder engine. Tính từ là cylindrical. Tube thì rỗng và mảnh hơn."
+ },
+ "deceiver": {
+  "mis": [
+   {
+    "w": "He is a decieveer.",
+    "r": "He is a deceiver.",
+    "why": "Chính tả: sau c viết ei, như deceive và receive."
+   },
+   {
+    "w": "She deceived with her friend.",
+    "r": "She deceived her friend.",
+    "why": "Deceive là ngoại động từ và nhận người trực tiếp."
+   }
+  ],
+  "u": "Deceiver là người lừa gạt người khác bằng cách che giấu sự thật hoặc nói dối. Từ mạnh, hơi văn chương, gặp trong tôn giáo, tiểu thuyết và văn đạo đức, như the great deceiver. Tiếng Anh hằng ngày thích liar hoặc cheat hơn. Động từ là deceive, danh từ là deception. Chú ý chính tả: e trước i sau c."
+ },
+ "deflection": {
+  "mis": [
+   {
+    "w": "The deflection of the ball make a goal.",
+    "r": "The deflection of the ball led to a goal.",
+    "why": "Deflection ở số ít, và led to hợp với kết quả quá khứ."
+   },
+   {
+    "w": "The shot had a deflect.",
+    "r": "The shot had a deflection.",
+    "why": "Deflect là động từ; danh từ sau a là deflection."
+   }
+  ],
+  "u": "Deflection là sự đổi hướng của vật va vào hoặc đi qua một vật khác: the deflection of a ball, of light by gravity. Trong kỹ thuật, đó là mức độ dầm bị uốn dưới tải. Theo nghĩa bóng, deflection có thể mô tả việc né tránh câu hỏi hay trách nhiệm: his joke was a deflection. Động từ là deflect."
+ },
+ "dehumanize": {
+  "mis": [
+   {
+    "w": "They dehumanized to the prisoners.",
+    "r": "They dehumanized the prisoners.",
+    "why": "Dehumanize là ngoại động từ và nhận tân ngữ trực tiếp."
+   },
+   {
+    "w": "The work is very dehumanization.",
+    "r": "The work is very dehumanizing.",
+    "why": "Dùng dehumanizing như tính từ; dehumanization là danh từ."
+   }
+  ],
+  "u": "Dehumanize nghĩa là tước bỏ phẩm chất con người của ai đó, khiến họ bị đối xử như thấp hơn con người. Từ xuất hiện khi bàn về chiến tranh, tuyên truyền, nhà tù và nơi làm việc lạnh lùng: dehumanize the enemy. Chính tả Anh là dehumanise. Tính từ là dehumanizing, danh từ là dehumanization. Từ mạnh hơn treat badly."
+ },
+ "deliberately": {
+  "mis": [
+   {
+    "w": "He did it deliberate.",
+    "r": "He did it deliberately.",
+    "why": "Để bổ nghĩa cho động từ cần trạng từ deliberately."
+   },
+   {
+    "w": "He deliberatly broke the rule.",
+    "r": "He deliberately broke the rule.",
+    "why": "Chính tả: deliberately giữ chữ e trước ly."
+   }
+  ],
+  "u": "Deliberately nghĩa là cố ý, không phải tình cờ: he deliberately broke the rule. Nó cũng có thể mô tả hành động chậm rãi, cẩn trọng: she spoke deliberately. Intentionally tương tự và trung tính, còn deliberately thường hàm ý quyết định có ý thức, đôi khi với động cơ xấu. Tính từ là deliberate, đọc khác với động từ deliberate."
+ },
+ "deliberation": {
+  "mis": [
+   {
+    "w": "After much deliberate, they agreed.",
+    "r": "After much deliberation, they agreed.",
+    "why": "Sau much cần danh từ deliberation."
+   },
+   {
+    "w": "The jury's deliberations was long.",
+    "r": "The jury's deliberations were long.",
+    "why": "Danh từ số nhiều cần động từ số nhiều were."
+   }
+  ],
+  "u": "Deliberation là sự suy nghĩ cẩn thận về một quyết định, hoặc thảo luận chính thức trước khi đưa ra quyết định: the committee's deliberations. Từ không đếm được cho quá trình (after much deliberation) và thường ở số nhiều cho bồi thẩm đoàn hay nhóm. Nó cũng có thể chỉ sự chậm rãi, cẩn trọng trong cử động. Từ trang trọng hơn thought, và động từ là deliberate."
+ },
+ "demography": {
+  "mis": [
+   {
+    "w": "The demography of the city are changing.",
+    "r": "The demography of the city is changing.",
+    "why": "Demography ở đây là số ít và không đếm được."
+   },
+   {
+    "w": "She works as a demography.",
+    "r": "She works as a demographer.",
+    "why": "Người nghiên cứu ngành này là demographer."
+   }
+  ],
+  "u": "Demography là ngành nghiên cứu dân số loài người: quy mô, độ tuổi, sinh, tử và di cư. Tính từ là demographic, và danh từ chỉ các số liệu đó, demographics, hay dùng trong marketing. Demography là ngành, demographics là dữ liệu. Từ phần lớn không đếm được, và chuyên gia gọi là demographer."
+ },
+ "demonstrator": {
+  "mis": [
+   {
+    "w": "Many demonstrator marched.",
+    "r": "Many demonstrators marched.",
+    "why": "Many cần danh từ số nhiều."
+   },
+   {
+    "w": "The demonstrators was arrested.",
+    "r": "The demonstrators were arrested.",
+    "why": "Chủ ngữ số nhiều cần động từ số nhiều were."
+   }
+  ],
+  "u": "Demonstrator chủ yếu là người tham gia biểu tình công khai: police and demonstrators clashed. Nghĩa thứ hai là người trình diễn cách sản phẩm hay thí nghiệm hoạt động, như lab demonstrator. Động từ là demonstrate, và trong tiếng Anh Anh demo là dạng rút gọn. Protester phổ biến hơn trong tin tức."
+ },
+ "denominator": {
+  "mis": [
+   {
+    "w": "Four is the numerator in three quarters.",
+    "r": "Four is the denominator in three quarters.",
+    "why": "Số dưới là denominator; số trên là numerator."
+   },
+   {
+    "w": "The denominators of the fraction is four.",
+    "r": "The denominator of the fraction is four.",
+    "why": "Phân số chỉ có một denominator nên dùng số ít."
+   }
+  ],
+  "u": "Denominator là số nằm dưới vạch trong một phân số. Nó cho biết có bao nhiêu phần bằng nhau tạo nên cả khối, còn numerator đếm số phần được lấy. Ngoài toán học, common denominator nghĩa là điều chung giữa những người hay vật khác nhau, và lowest common denominator thường chê nội dung nhắm đến khán giả ít đòi hỏi nhất."
+ },
+ "deportment": {
+  "mis": [
+   {
+    "w": "She has many deportments.",
+    "r": "She has good deportment.",
+    "why": "Deportment không đếm được."
+   },
+   {
+    "w": "They will deportment him tomorrow.",
+    "r": "They will deport him tomorrow.",
+    "why": "Động từ nghĩa là trục xuất là deport; deportment là danh từ chỉ cách cư xử."
+   }
+  ],
+  "u": "Deportment là cách một người đứng, đi và cư xử, nhất là theo kiểu trang trọng hoặc lịch sự: lessons in deportment. Từ hơi cổ và hay gắn với trường học, phép lịch sự hoặc quân đội. Từ không đếm được và không có nghĩa là deportation, tức buộc ai rời khỏi một quốc gia. Posture chỉ nói về dáng người."
+ },
+ "derisive": {
+  "mis": [
+   {
+    "w": "He gave a derision laugh.",
+    "r": "He gave a derisive laugh.",
+    "why": "Trước danh từ dùng tính từ derisive."
+   },
+   {
+    "w": "The crowd gave a derisive to the speaker.",
+    "r": "The crowd gave a derisive cheer to the speaker.",
+    "why": "Derisive là tính từ và không thể đứng một mình như danh từ."
+   }
+  ],
+  "u": "Derisive mô tả hành vi thể hiện sự khinh thường bằng cách chế nhạo: a derisive laugh, a derisive comment. Nó mạnh hơn amused và mang giọng mỉa mai, thiếu tử tế. Trọng âm rơi vào âm tiết thứ hai. Các từ liên quan là derision và động từ deride. So với mocking, derisive gợi rằng người nói coi thường đối tượng."
+ },
+ "derivative": {
+  "mis": [
+   {
+    "w": "The film is derivative from older movies.",
+    "r": "The film is derivative of older movies.",
+    "why": "Derivative đi với of cho nguồn nó sao chép."
+   },
+   {
+    "w": "The idea is derivated from an older story.",
+    "r": "The idea is derived from an older story.",
+    "why": "Động từ derive có quá khứ phân từ là derived, không phải derivated."
+   }
+  ],
+  "u": "Là tính từ, derivative mang ý chê: nó mô tả tác phẩm sao chép tác phẩm khác và thiếu ý tưởng mới. Cấu trúc: derivative of something. Từ cũng có nghĩa trung tính trong khoa học, như chất derivative. Là danh từ, nó nghĩa là thứ được phái sinh, hợp đồng tài chính dựa trên tài sản khác, hoặc thuật ngữ vi phân. Ngữ cảnh cho biết nghĩa nào."
+ },
+ "descriptor": {
+  "mis": [
+   {
+    "w": "The descriptor explains what is the level.",
+    "r": "The descriptor explains what the level means.",
+    "why": "Trong mệnh đề lồng, giữ trật tự câu khẳng định: the level means."
+   },
+   {
+    "w": "It is a descriptive for the job.",
+    "r": "It is a descriptor for the job.",
+    "why": "Danh từ là descriptor; descriptive là tính từ."
+   }
+  ],
+  "u": "Descriptor là từ, cụm từ hay nhãn mô tả đặc điểm của một thứ. Từ phổ biến trong giáo dục, nơi band descriptor nêu điều người học làm được, và trong CNTT, nơi metadata descriptors gắn nhãn cho tệp. Nó kỹ thuật hơn description, số nhiều là descriptors. Đừng nhầm với descriptive là tính từ."
+ },
+ "detection": {
+  "mis": [
+   {
+    "w": "The detect of the fire was fast.",
+    "r": "The detection of the fire was fast.",
+    "why": "Detect là động từ; danh từ sau the là detection."
+   },
+   {
+    "w": "Early detection of the disease help treatment.",
+    "r": "Early detection of the disease helps treatment.",
+    "why": "Chủ ngữ số ít detection cần động từ có -s."
+   }
+  ],
+  "u": "Detection là hành động nhận ra hoặc phát hiện thứ bị che giấu, như bệnh, tội phạm hay tín hiệu: early detection of cancer. Từ không đếm được và hay dùng trong cụm như smoke detection. Avoid detection nghĩa là không bị phát hiện. Động từ là detect, người là detective, và thiết bị là detector."
+ },
+ "detonation": {
+  "mis": [
+   {
+    "w": "The detonation of the bomb were loud.",
+    "r": "The detonation of the bomb was loud.",
+    "why": "Chủ ngữ detonation số ít nên dùng was."
+   },
+   {
+    "w": "They detonation the bomb safely.",
+    "r": "They detonated the bomb safely.",
+    "why": "Detonate là động từ; detonation là danh từ."
+   }
+  ],
+  "u": "Detonation là lúc một chất nổ phát nổ, thường là có chủ ý: the controlled detonation of an old bomb. Nó kỹ thuật hơn explosion vì nhấn mạnh sự kích hoạt và sự giải phóng đột ngột năng lượng hóa học hoặc hạt nhân. Trong động cơ, detonation có thể nghĩa là kích nổ. Động từ là detonate và thiết bị là detonator."
+ },
+ "deviation": {
+  "mis": [
+   {
+    "w": "There was a deviation to the plan.",
+    "r": "There was a deviation from the plan.",
+    "why": "Deviation đi với from vì nghĩa là rời khỏi."
+   },
+   {
+    "w": "The deviate was small.",
+    "r": "The deviation was small.",
+    "why": "Deviate là động từ; danh từ là deviation."
+   }
+  ],
+  "u": "Deviation là sự khác với điều bình thường, mong đợi hoặc dự kiến: a deviation from the rules. Trong thống kê, standard deviation đo mức phân tán của dữ liệu. Cấu trúc là deviation from. Từ có thể trung tính hoặc tiêu cực, và trang trọng hơn difference. Động từ là deviate, và hành vi deviant là bất thường."
+ },
+ "dialectical": {
+  "mis": [
+   {
+    "w": "He studied dialectical at university.",
+    "r": "He studied dialectic at university.",
+    "why": "Dialectical là tính từ; danh từ chỉ phương pháp là dialectic."
+   },
+   {
+    "w": "They are in dialectical to each other.",
+    "r": "They are in dialectical tension with each other.",
+    "why": "Dialectical là tính từ và cần danh từ như tension."
+   }
+  ],
+  "u": "Dialectical mô tả lối lập luận tiến lên bằng cách so sánh các ý tưởng đối lập để đạt chân lý sâu hơn, từ Socrates đến Hegel và Marx. Mối quan hệ dialectical là khi hai bên tác động và định hình nhau. Đây là từ trang trọng, học thuật, chủ yếu trong triết học và khoa học xã hội. Danh từ là dialectic, thường không đếm được."
+ },
+ "dictate": {
+  "mis": [
+   {
+    "w": "The weather dictates to what we wear.",
+    "r": "The weather dictates what we wear.",
+    "why": "Với nghĩa này, dictate nhận tân ngữ trực tiếp."
+   },
+   {
+    "w": "She dictated me a letter.",
+    "r": "She dictated a letter to me.",
+    "why": "Dictate dùng to với người, không dùng như tân ngữ gián tiếp."
+   }
+  ],
+  "u": "Dictate có hai nghĩa chính. Bạn đọc to các từ để người khác viết hoặc phần mềm gõ: dictate a letter. Nó cũng nghĩa là kiểm soát hoặc quyết định: your budget will dictate where you stay. Người ta dictate terms cho người khác, nghe có vẻ hách dịch. Là danh từ, dictates là mệnh lệnh, như the dictates of conscience."
+ },
+ "dielectric": {
+  "mis": [
+   {
+    "w": "Copper is a good dielectric.",
+    "r": "Rubber is a good dielectric.",
+    "why": "Dielectric không dẫn điện; đồng thì có."
+   },
+   {
+    "w": "The dielectrics is a poor conductor.",
+    "r": "A dielectric is a poor conductor.",
+    "why": "Dielectric ở đây là danh từ đếm được số ít, nên dùng a và is."
+   }
+  ],
+  "u": "Dielectric là vật liệu dẫn điện kém nhưng có thể bị phân cực bởi điện trường, như thủy tinh hay nhựa. Nó nằm giữa các bản của tụ điện. Là tính từ, dielectric mô tả tính chất này: dielectric constant. Đây là từ kỹ thuật dùng trong vật lý và kỹ thuật."
+ },
+ "dilute": {
+  "mis": [
+   {
+    "w": "Dilute the juice by water.",
+    "r": "Dilute the juice with water.",
+    "why": "Dilute đi với with cho thứ bạn thêm."
+   },
+   {
+    "w": "Please delute the syrup.",
+    "r": "Please dilute the syrup.",
+    "why": "Chính tả: dilute viết với i, không phải e."
+   }
+  ],
+  "u": "Dilute nghĩa là làm loãng chất lỏng bằng cách thêm nước hay chất lỏng khác: dilute the paint with water. Theo nghĩa bóng, nó là làm giảm sức mạnh của ý tưởng, hiệu ứng hay cổ phần: diluted ownership. Là tính từ, nó mô tả kết quả, và trọng âm khác: dilute solution. Trái nghĩa là concentrate."
+ },
+ "directive": {
+  "mis": [
+   {
+    "w": "The government made a directive.",
+    "r": "The government issued a directive.",
+    "why": "Directive được ban hành (issue), không dùng make."
+   },
+   {
+    "w": "The directive were sent to all staff.",
+    "r": "The directive was sent to all staff.",
+    "why": "Directive là số ít nên dùng was."
+   }
+  ],
+  "u": "Directive là chỉ thị hay mệnh lệnh chính thức từ cơ quan có thẩm quyền: the company issued a directive on remote work. Trong Liên minh châu Âu, đó là luật đặt ra các mục tiêu mà mỗi nước thành viên phải đạt. Nó mạnh hơn guideline và yếu hơn statute. Là tính từ, directive nghĩa là mang tính chỉ dẫn."
+ }
+}

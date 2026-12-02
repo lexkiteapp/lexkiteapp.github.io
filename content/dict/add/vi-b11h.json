@@ -1,0 +1,752 @@
+{
+ "quake": {
+  "mis": [
+   {
+    "w": "The quake was happened at night.",
+    "r": "The quake happened at night.",
+    "why": "Happen là nội động từ ở dạng chủ động, không bao giờ dùng bị động."
+   },
+   {
+    "w": "A quake damage many houses.",
+    "r": "The quake damaged many houses.",
+    "why": "Quake ở đây là danh từ; sau nó cần động từ quá khứ damaged."
+   }
+  ],
+  "u": "Quake là dạng ngắn gọn của earthquake, thường thấy trong tiêu đề và bản tin (a strong quake rocked the coast). Từ này đôi khi chỉ sự rung lắc dữ dội nói chung. Khi nói chuyện người ta hay dùng earthquake, còn tremor gợi cú rung nhẹ hơn. Làm động từ, quake nghĩa là run rẩy, như quake with fear."
+ },
+ "quicklime": {
+  "mis": [
+   {
+    "w": "Quicklimes is used to make cement.",
+    "r": "Quicklime is used to make cement.",
+    "why": "Quicklime là danh từ không đếm được nên không thêm -s."
+   },
+   {
+    "w": "The worker spread a quicklime on the field.",
+    "r": "The worker spread quicklime on the field.",
+    "why": "Quicklime là chất không đếm được nên không dùng mạo từ a."
+   }
+  ],
+  "u": "Quicklime là thuật ngữ chỉ chất bột trắng thu được khi nung đá vôi; nhà hóa học gọi là calcium oxide. Đây là danh từ không đếm được, nên nói some quicklime chứ không nói a quicklime. Khi gặp nước nó thành vôi tôi và tỏa rất nhiều nhiệt, vì thế gây bỏng da. Bạn sẽ gặp từ này trong văn bản xây dựng, nông nghiệp và lịch sử hơn là trong đời thường."
+ },
+ "ramp": {
+  "mis": [
+   {
+    "w": "There is a ramp for wheelchair in the lobby.",
+    "r": "There is a ramp for wheelchairs in the lobby.",
+    "why": "Nhóm người dùng chung cần danh từ số nhiều wheelchairs sau for."
+   },
+   {
+    "w": "There is a wheelchair ramps at the entrance.",
+    "r": "There is a wheelchair ramp at the entrance.",
+    "why": "Sau a, danh từ ghép phải ở dạng số ít: a wheelchair ramp."
+   }
+  ],
+  "u": "Ramp là mặt dốc nối hai độ cao khác nhau để bánh xe lăn qua được, như trong a wheelchair ramp hay a loading ramp. Trong tiếng Anh Mỹ, on-ramp hoặc off-ramp là đoạn đường ngắn nối vào hoặc ra khỏi đường cao tốc. Ramp thuận tiện hơn cầu thang cho người đi xe lăn hoặc đẩy xe nôi. Cụm động từ ramp up nghĩa là tăng nhanh, như trong ramp up production."
+ },
+ "reception": {
+  "mis": [
+   {
+    "w": "I will wait you at the reception.",
+    "r": "I will wait for you at reception.",
+    "why": "Wait cần for trước người được chờ, và at reception thường không có mạo từ."
+   },
+   {
+    "w": "The reception of my phone is bad here.",
+    "r": "The reception on my phone is bad here.",
+    "why": "Chất lượng tín hiệu là reception on a device, không phải of."
+   }
+  ],
+  "u": "Reception có nhiều nghĩa. Ở nơi làm việc, đó là quầy lễ tân nơi khách đăng ký (ask at reception). Nó cũng là buổi tiệc trang trọng như wedding reception, và là cách người ta đón nhận điều gì (the film got a warm reception). Với điện thoại hay radio, nó chỉ chất lượng sóng. Người làm ở quầy là receptionist, không phải reception."
+ },
+ "receptionist": {
+  "mis": [
+   {
+    "w": "She is working as receptionist.",
+    "r": "She is working as a receptionist.",
+    "why": "Chức danh số ít sau as cần mạo từ a."
+   },
+   {
+    "w": "The receptionist, he told me to wait.",
+    "r": "The receptionist told me to wait.",
+    "why": "Không lặp lại chủ ngữ bằng đại từ trong cùng một mệnh đề."
+   }
+  ],
+  "u": "Receptionist là người đón khách, trả lời điện thoại và đặt lịch hẹn tại quầy lễ tân của văn phòng, phòng khám hay khách sạn. Vì là danh từ đếm được số ít nên cần mạo từ: she works as a receptionist. Bản thân từ không mang giới tính, nên đừng mặc định. Front-desk agent là cách gọi hay dùng ở khách sạn, còn secretary gợi nhiều nhiệm vụ văn phòng hơn."
+ },
+ "reference": {
+  "mis": [
+   {
+    "w": "I wrote to you in reference of your letter.",
+    "r": "I wrote to you with reference to your letter.",
+    "why": "Cụm cố định là with reference to hoặc in reference to, không dùng of."
+   },
+   {
+    "w": "The employer asked me for a reference letters.",
+    "r": "The employer asked me for a reference letter.",
+    "why": "Trong danh từ ghép, danh từ đứng trước giữ dạng số ít."
+   }
+  ],
+  "u": "Reference có hai nghĩa chính. Đó có thể là nguồn để tra cứu như reference book hay danh sách tài liệu tham khảo cuối bài, hoặc là sự nhắc đến điều gì (she made no reference to the accident). Trong hồ sơ xin việc, reference là người hay thư xác nhận năng lực của bạn. With reference to dùng mở đầu thư trang trọng. Đừng nhầm với preference, nghĩa là sự ưa thích."
+ },
+ "reflect": {
+  "mis": [
+   {
+    "w": "The price reflects to the demand.",
+    "r": "The price reflects the demand.",
+    "why": "Với nghĩa phản ánh, reflect là ngoại động từ, không dùng giới từ."
+   },
+   {
+    "w": "I need to reflect about my mistakes.",
+    "r": "I need to reflect on my mistakes.",
+    "why": "Reflect đi với on, không phải about, khi mang nghĩa suy ngẫm."
+   }
+  ],
+  "u": "Reflect dùng ở hai lĩnh vực. Về vật lý, một bề mặt phản lại ánh sáng, nhiệt hoặc âm thanh (the lake reflects the sky). Về tinh thần, bạn reflect on một trải nghiệm, nghĩa là nghĩ về nó cẩn thận, và giới từ luôn là on. Nó còn có nghĩa là thể hiện hay là dấu hiệu của điều gì, như prices reflect demand. Reflect badly on someone là gây ấn tượng xấu về ai."
+ },
+ "rein": {
+  "mis": [
+   {
+    "w": "He pulled the rein and the horse stopped.",
+    "r": "He pulled the reins and the horse stopped.",
+    "why": "Reins thường ở dạng số nhiều vì ngựa được điều khiển bằng hai dây."
+   },
+   {
+    "w": "The manager gave her a free reign.",
+    "r": "The manager gave her free rein.",
+    "why": "Thành ngữ đúng là free rein, xuất phát từ cưỡi ngựa, không phải reign."
+   }
+  ],
+  "u": "Rein thường xuất hiện ở dạng số nhiều reins vì ngựa được điều khiển bằng hai sợi dây. Từ này có nhiều cách nói bóng bẩy: take the reins là nắm quyền kiểm soát, còn give someone free rein là để ai hành động không giới hạn. Cụm động từ rein in nghĩa là kiềm chế, như rein in spending. Đừng nhầm cách viết với reign, tức thời gian trị vì của một vị vua."
+ },
+ "relate": {
+  "mis": [
+   {
+    "w": "I can relate with your problem.",
+    "r": "I can relate to your problem.",
+    "why": "Relate đi với to, không phải with, khi nghĩa là thấu hiểu cảm xúc ai."
+   },
+   {
+    "w": "The accident related to the weather.",
+    "r": "The accident was related to the weather.",
+    "why": "Với nghĩa có liên quan, thường dùng bị động: be related to."
+   }
+  ],
+  "u": "Relate có ba cách dùng phổ biến. Relate to something nghĩa là liên quan đến nó (this rule relates to taxes), và bị động be related to chỉ mối liên hệ, kể cả họ hàng. Relate to a person nghĩa là hiểu và thấy gần gũi với họ, cách dùng rất hay gặp khi nói (I can relate). Ở văn phong trang trọng, relate còn nghĩa là kể lại một câu chuyện. Giới từ gần như luôn là to."
+ },
+ "relative": {
+  "mis": [
+   {
+    "w": "My relatives is coming tonight.",
+    "r": "My relatives are coming tonight.",
+    "why": "Danh từ số nhiều relatives đi với động từ số nhiều are."
+   },
+   {
+    "w": "She is a relative to me.",
+    "r": "She is a relative of mine.",
+    "why": "Dùng of mine, không dùng to me, để nói là họ hàng."
+   }
+  ],
+  "u": "Là danh từ, relative chỉ thành viên trong họ hàng: chú bác, anh chị em họ và v.v. Relation có nghĩa tương tự và phổ biến trong tiếng Anh Anh, còn family có thể chỉ cả nhóm, gồm cả cha mẹ. Người ta thường nói a relative of mine hoặc close relatives. Tính từ relative nghĩa là tương đối, so với cái khác, như relative cost. Kin thì cổ hoặc văn chương."
+ },
+ "religious": {
+  "mis": [
+   {
+    "w": "He is very religion.",
+    "r": "He is very religious.",
+    "why": "Religion là danh từ; sau be và very cần tính từ religious."
+   },
+   {
+    "w": "She prays religious every morning.",
+    "r": "She prays religiously every morning.",
+    "why": "Cần trạng từ để bổ nghĩa cho động từ prays, nên dùng religiously."
+   }
+  ],
+  "u": "Religious mô tả người theo một đức tin hoặc những thứ liên quan đến tôn giáo (religious holidays, religious art). Khi nói về người, từ này thường gợi niềm tin mạnh và đều đặn. Devout mạnh và trang trọng hơn, còn spiritual có thể chỉ đời sống nội tâm mà không thuộc tôn giáo có tổ chức. Religious còn có thể nghĩa là làm cực kỳ chu đáo, như religiously brushing your teeth."
+ },
+ "remain": {
+  "mis": [
+   {
+    "w": "Only two seats are remained.",
+    "r": "Only two seats remain.",
+    "why": "Remain là nội động từ và không có dạng bị động."
+   },
+   {
+    "w": "She remained her calm.",
+    "r": "She remained calm.",
+    "why": "Sau remain dùng trực tiếp tính từ, không cần sở hữu cách."
+   }
+  ],
+  "u": "Remain là cách nói khá trang trọng thay cho stay. Nó nối chủ ngữ với tính từ hoặc nơi chốn (remain calm, remain in the room) và diễn tả phần còn lại (only two tickets remain). Đây là nội động từ nên không có bị động. Cụm it remains to be seen nghĩa là chưa ai biết. Danh từ remains chỉ phần còn sót, và trong remains of a meal luôn ở số nhiều."
+ },
+ "rent": {
+  "mis": [
+   {
+    "w": "The house is for renting.",
+    "r": "The house is for rent.",
+    "why": "Cụm cố định trên biển báo là for rent, dùng danh từ chứ không dùng dạng -ing."
+   },
+   {
+    "w": "I need to pay the rents.",
+    "r": "I need to pay the rent.",
+    "why": "Rent không thường dùng số nhiều cho tiền thuê của một nhà."
+   }
+  ],
+  "u": "Là danh từ, rent là tiền bạn trả định kỳ để ở một nơi hay dùng thứ thuộc về người khác (the rent is due on the first). Nó chủ yếu không đếm được. So với lease là hợp đồng, và mortgage là khoản vay của chủ nhà. Trong tiếng Anh Anh, hire phổ biến cho việc mượn ngắn hạn xe hay dụng cụ, còn người Mỹ nói rent. Động từ rent cũng nghĩa là cho thuê."
+ },
+ "represent": {
+  "mis": [
+   {
+    "w": "He represents for our school.",
+    "r": "He represents our school.",
+    "why": "Represent là ngoại động từ, có tân ngữ trực tiếp, không dùng for."
+   },
+   {
+    "w": "The red color is represent danger.",
+    "r": "The red color represents danger.",
+    "why": "Represent là động từ chính nên cần -s và không dùng be."
+   }
+  ],
+  "u": "Represent có hai nghĩa chính. Khi người ta represent người khác, họ hành động hoặc phát biểu chính thức thay cho họ: luật sư represent thân chủ, đại biểu represent một quốc gia. Khi một vật represent một ý niệm, nó tượng trưng cho ý đó (the dove represents peace). Đây là ngoại động từ và không đi với for. Bị động rất phổ biến: the town is represented by two councillors. Đừng nhầm với present, nghĩa là trình bày hoặc trao tặng."
+ },
+ "ring": {
+  "mis": [
+   {
+    "w": "The phone ringed twice.",
+    "r": "The phone rang twice.",
+    "why": "Ring là động từ bất quy tắc: ring, rang, rung."
+   },
+   {
+    "w": "I will ring to you tomorrow.",
+    "r": "I will ring you tomorrow.",
+    "why": "Trong tiếng Anh Anh, ring có tân ngữ trực tiếp là người, không dùng to."
+   }
+  ],
+  "u": "Ring vừa là danh từ vừa là động từ với các nghĩa không liên quan nhau. Là danh từ, nó là nhẫn đeo tay, một vòng tròn (a ring of people) hoặc sàn đấu (a boxing ring). Là động từ, nó bất quy tắc: ring, rang, rung, nghĩa là làm chuông hoặc điện thoại reo. Tiếng Anh Anh còn dùng ring để gọi điện (ring me later), nơi người Mỹ nói call. Ring road là đường vành đai quanh thành phố."
+ },
+ "rough": {
+  "mis": [
+   {
+    "w": "The sea was roughly yesterday.",
+    "r": "The sea was rough yesterday.",
+    "why": "Sau be dùng tính từ rough; roughly là trạng từ."
+   },
+   {
+    "w": "The sea is rough than yesterday.",
+    "r": "The sea is rougher than yesterday.",
+    "why": "So sánh hơn của rough là rougher; than cần dạng này."
+   }
+  ],
+  "u": "Rough là tính từ rất linh hoạt. Nó mô tả bề mặt không mịn (rough skin), thời tiết hay biển động, và hành vi thô bạo hoặc cẩu thả (a rough game). Nó còn nghĩa là xấp xỉ, như a rough estimate. Have a rough day hay feel rough là cách nói thân mật chỉ ngày khó khăn hoặc cảm giác không khỏe. Trạng từ là roughly, cũng nghĩa là khoảng; rough làm trạng từ chỉ có trong sleep rough."
+ },
+ "safety": {
+  "mis": [
+   {
+    "w": "Wear a helmet for your safe.",
+    "r": "Wear a helmet for your safety.",
+    "why": "Safe là tính từ; sau your cần danh từ safety."
+   },
+   {
+    "w": "There are many safeties on this road.",
+    "r": "There are many safety measures on this road.",
+    "why": "Safety không đếm được; dùng danh từ đếm kèm như measures."
+   }
+  ],
+  "u": "Safety là danh từ chỉ trạng thái không bị nguy hiểm hay tổn hại, và chủ yếu không đếm được (child safety, safety first). Nó thường làm bổ nghĩa trong từ ghép: safety belt, safety rules, safety check. Safe là tính từ, còn security có liên quan nhưng gợi sự bảo vệ trước tội phạm hay đe dọa, trong khi safety bao gồm cả tai nạn. Trong thể thao, safety còn là một cầu thủ phòng ngự."
+ },
+ "sap": {
+  "mis": [
+   {
+    "w": "The saps were running up the tree.",
+    "r": "The sap was running up the tree.",
+    "why": "Nhựa cây thường không đếm được và đi với động từ số ít."
+   },
+   {
+    "w": "The heat sapped of her strength.",
+    "r": "The heat sapped her strength.",
+    "why": "Sap là ngoại động từ, tân ngữ đi liền sau, không có of."
+   }
+  ],
+  "u": "Sap là chất lỏng chứa đường và dưỡng chất chảy trong cây, như siro cây phong được nấu từ sap. Theo nghĩa này nó không đếm được. Làm động từ, sap nghĩa là làm hao mòn dần, thường là sức lực (the heat sapped her strength), và hay có tân ngữ trực tiếp. Trong tiếng lóng, a sap là người cả tin, khờ dại. Resin đặc và dính hơn, không phải cùng một thứ."
+ },
+ "satiric": {
+  "mis": [
+   {
+    "w": "The film is a satiric of politics.",
+    "r": "The film is a satire of politics.",
+    "why": "Satiric là tính từ; danh từ chỉ tác phẩm là satire."
+   },
+   {
+    "w": "My boss gave me a satiric reply and I felt hurt.",
+    "r": "My boss gave me a sarcastic reply and I felt hurt.",
+    "why": "Satiric dùng cho tác phẩm châm biếm xã hội; lời nói mỉa mai nhằm vào một người thì dùng sarcastic."
+   }
+  ],
+  "u": "Satiric là tính từ trang trọng chỉ tác phẩm dùng sự hài hước, mỉa mai hay phóng đại để phê phán con người hoặc xã hội. Satirical phổ biến hơn nhiều trong tiếng Anh hiện đại và nghĩa y hệt, nên satiric chủ yếu dùng trong văn chương hay học thuật. Danh từ là satire, người viết là satirist. Satiric không đồng nghĩa với funny; nó luôn nhắm vào một đối tượng để chỉ trích."
+ },
+ "scan": {
+  "mis": [
+   {
+    "w": "I scanned the file to my computer.",
+    "r": "I scanned the file onto my computer.",
+    "why": "Scan tài liệu vào thiết bị là into hoặc onto, không phải to."
+   },
+   {
+    "w": "I scanned the page for to find my name.",
+    "r": "I scanned the page for my name.",
+    "why": "Sau for dùng cụm danh từ, không dùng to + động từ nguyên mẫu."
+   }
+  ],
+  "u": "Scan có những nghĩa gần như trái nhau. Scan có thể là kiểm tra kỹ, như bác sĩ chụp cắt lớp hoặc phần mềm diệt virus quét tệp. Nó cũng có thể là liếc nhanh tìm một chi tiết (scan the page for your name), gần với skim. Dùng scan for để nêu mục tiêu, còn scan đứng ngay trước thứ được xem. Quá khứ gấp đôi n: scanned. Một scan còn là hình ảnh thu được."
+ },
+ "scientific": {
+  "mis": [
+   {
+    "w": "He is a scientific.",
+    "r": "He is a scientist.",
+    "why": "Scientific là tính từ; danh từ chỉ người là scientist."
+   },
+   {
+    "w": "The scientifical method is important.",
+    "r": "The scientific method is important.",
+    "why": "Tính từ đúng là scientific, không thêm -al."
+   }
+  ],
+  "u": "Scientific mô tả mọi thứ liên quan đến khoa học hoặc làm theo cách cẩn thận của khoa học (a scientific experiment, scientific evidence). Nó cũng có thể khen một phương pháp là có hệ thống, như a scientific approach to training. Người là scientist, lĩnh vực là science. Scientific chỉ là tính từ, không phải danh từ. Nó mạnh hơn technical, vốn chỉ gợi kiến thức chuyên môn, vì scientific hàm ý có kiểm chứng."
+ },
+ "seafood": {
+  "mis": [
+   {
+    "w": "I like seafoods very much.",
+    "r": "I like seafood very much.",
+    "why": "Seafood không đếm được và không có dạng số nhiều."
+   },
+   {
+    "w": "The seafood are fresh today.",
+    "r": "The seafood is fresh today.",
+    "why": "Là danh từ không đếm được, seafood đi với động từ số ít."
+   }
+  ],
+  "u": "Seafood nghĩa là cá và hải sản có vỏ dùng làm thức ăn, và không đếm được, nên không thêm -s và đi với động từ số ít (the seafood is fresh). Muốn gọi từng món, dùng danh từ đếm được: a prawn, two oysters. Trong lời nói chung, fish chỉ con vật hay thịt cá, còn seafood gồm cả tôm cua mực. Seafood restaurant và seafood platter là những cụm thường gặp."
+ },
+ "seed": {
+  "mis": [
+   {
+    "w": "Each seeds needs water.",
+    "r": "Each seed needs water.",
+    "why": "Each đi với danh từ và động từ số ít."
+   },
+   {
+    "w": "I eat sunflower seed every day.",
+    "r": "I eat sunflower seeds every day.",
+    "why": "Khi nói nhiều hạt nhỏ, seed cần dạng số nhiều seeds."
+   }
+  ],
+  "u": "Seed là vật nhỏ từ đó cây mọc lên, như apple seed hay sunflower seeds. Từ này đếm được, dù nông dân cũng dùng seed như danh từ khối (a bag of seed). Nghĩa bóng là khởi đầu của điều gì (the seeds of change), thường ở số nhiều. Trong quần vợt, a seed là tay vợt hạt giống. Làm động từ, seed nghĩa là gieo hạt hoặc xếp hạt giống."
+ },
+ "shall": {
+  "mis": [
+   {
+    "w": "He shall go to school yesterday.",
+    "r": "He went to school yesterday.",
+    "why": "Shall diễn tả tương lai hoặc nghĩa vụ, không dùng với thời gian quá khứ."
+   },
+   {
+    "w": "Shall you open the window?",
+    "r": "Shall I open the window?",
+    "why": "Trong lời đề nghị, shall đi với I hoặc we, không đi với you."
+   }
+  ],
+  "u": "Shall là động từ khuyết thiếu, chủ yếu dùng với I và we. Nó dùng để đề nghị và gợi ý (shall I help you? shall we go?) và, trong tiếng Anh Anh trang trọng, để nói tương lai đơn (I shall arrive at six). Trong hợp đồng và quy định, shall mang nghĩa bắt buộc (the tenant shall pay rent). Tiếng Anh Mỹ dùng will cho phần lớn trường hợp này. Phủ định là shall not hoặc shan't. Như mọi động từ khuyết thiếu, theo sau là động từ nguyên mẫu không to."
+ },
+ "shelf": {
+  "mis": [
+   {
+    "w": "There are many shelfs in the store.",
+    "r": "There are many shelves in the store.",
+    "why": "Số nhiều của shelf là shelves, f đổi thành ves."
+   },
+   {
+    "w": "The book is in the shelf.",
+    "r": "The book is on the shelf.",
+    "why": "Shelf là một bề mặt nên dùng on."
+   }
+  ],
+  "u": "Shelf là tấm ván phẳng gắn vào tường hoặc trong đồ nội thất để để đồ. Số nhiều bất quy tắc là shelves, và động từ shelve nghĩa là xếp lên kệ hoặc hoãn một kế hoạch. Dùng on đi cùng (on the top shelf). Shelf life là thời gian sản phẩm còn tươi, còn off the shelf nghĩa là làm sẵn, không đặt riêng. Rack thường hở và làm bằng thanh."
+ },
+ "shell": {
+  "mis": [
+   {
+    "w": "I found many shell on the beach.",
+    "r": "I found many shells on the beach.",
+    "why": "Many cần danh từ số nhiều nên dùng shells."
+   },
+   {
+    "w": "The turtle hid inside it's shell.",
+    "r": "The turtle hid inside its shell.",
+    "why": "Its không có dấu nháy là sở hữu cách; it's nghĩa là it is."
+   }
+  ],
+  "u": "Shell là lớp vỏ cứng bên ngoài của trứng, hạt, động vật biển hoặc hạt giống. Seashell là loại người ta hay nhặt, và từ này đếm được (collect shells). Thành ngữ come out of your shell mô tả người nhút nhát trở nên tự tin. Làm động từ, shell là bóc vỏ (shell peas) và, trong quân sự, là pháo kích. Shell company là công ty không có hoạt động kinh doanh thật."
+ },
+ "shine": {
+  "mis": [
+   {
+    "w": "The sun shined brightly yesterday.",
+    "r": "The sun shone brightly yesterday.",
+    "why": "Shine có quá khứ bất quy tắc shone khi không có tân ngữ."
+   },
+   {
+    "w": "He shone his shoes with a cloth.",
+    "r": "He shined his shoes with a cloth.",
+    "why": "Khi có tân ngữ và nghĩa là đánh bóng thì dùng dạng có quy tắc shined."
+   }
+  ],
+  "u": "Shine nghĩa là phát ra hoặc phản chiếu ánh sáng (the sun shines, her eyes shone). Quá khứ bất quy tắc là shone khi không có tân ngữ, nhưng là shined khi động từ có tân ngữ và nghĩa là đánh bóng (he shined his shoes). Nó cũng chỉ việc nổi bật về một kỹ năng, như she really shines at maths. Glow nhẹ hơn, còn sparkle gợi những tia lấp lánh nhỏ. Shine through nghĩa là hiện rõ ra."
+ },
+ "shoot": {
+  "mis": [
+   {
+    "w": "The hunter shooted a deer.",
+    "r": "The hunter shot a deer.",
+    "why": "Shoot bất quy tắc: shoot, shot, shot."
+   },
+   {
+    "w": "The police shot to the thief.",
+    "r": "The police shot at the thief.",
+    "why": "Dùng shoot at khi nhắm bắn mà có thể trượt; shoot someone nghĩa là đã trúng."
+   }
+  ],
+  "u": "Shoot có nhiều nghĩa không liên quan nhau. Với vũ khí, nó là bắn (shoot at the target) hoặc bắn trúng làm ai bị thương (he was shot in the leg). Trong phim và nhiếp ảnh, nó là quay hoặc chụp (shoot a scene). Trong thể thao, nó là sút ghi bàn (shoot the ball). Nó bất quy tắc: shoot, shot, shot. Shoot at gợi là có nhắm nhưng có thể trượt, còn shoot someone nghĩa là đã trúng người đó."
+ },
+ "sight": {
+  "mis": [
+   {
+    "w": "I fell in love at the first sight.",
+    "r": "I fell in love at first sight.",
+    "why": "Thành ngữ at first sight không có mạo từ."
+   },
+   {
+    "w": "I lost the sight of the bird.",
+    "r": "I lost sight of the bird.",
+    "why": "Cụm lose sight of không có mạo từ trước sight."
+   }
+  ],
+  "u": "Sight có thể nghĩa là khả năng nhìn (her sight is poor), dù eyesight tự nhiên hơn cho nghĩa này. Nó còn nghĩa là cảnh nhìn thấy, thường là đẹp hay gây ấn tượng (a beautiful sight), và the sights là những nơi nổi tiếng khách du lịch đến xem. Các cụm gồm catch sight of, lose sight of và out of sight, out of mind. Sight là danh từ; động từ nghĩa là phát hiện thì hiếm và trang trọng."
+ },
+ "silent": {
+  "mis": [
+   {
+    "w": "The room was silently.",
+    "r": "The room was silent.",
+    "why": "Sau be dùng tính từ silent; silently là trạng từ."
+   },
+   {
+    "w": "Be silence in the library.",
+    "r": "Be silent in the library.",
+    "why": "Silence là danh từ; sau be dùng tính từ silent."
+   }
+  ],
+  "u": "Silent mô tả người không nói hoặc nơi không có âm thanh. Khác với quiet là ít ồn, silent gợi hoàn toàn không tiếng, và có thể hàm ý chọn không lên tiếng (remain silent). Từ này dùng trong điện ảnh (a silent film) và chính tả (silent letter như k trong knee). Danh từ là silence, trạng từ là silently. Người ta fall silent khi bỗng ngừng nói."
+ },
+ "silly": {
+  "mis": [
+   {
+    "w": "He is more sillier than his brother.",
+    "r": "He is sillier than his brother.",
+    "why": "Không kết hợp more với đuôi -ier."
+   },
+   {
+    "w": "She asked me a silly.",
+    "r": "She asked me a silly question.",
+    "why": "Silly là tính từ nên phải có danh từ đi sau."
+   }
+  ],
+  "u": "Silly mô tả hành vi hay ý tưởng ngốc nghếch hoặc thiếu nghiêm túc. Từ này nhẹ và thường mang tính thân mật, nhất là với trẻ em hoặc bạn bè (don't be silly, a silly joke). Nó không giống stupid vốn nặng nề và xúc phạm; a silly mistake chỉ là lỗi bất cẩn. So sánh hơn là sillier, không phải more silly. Silly me là cách nói thân mật để tự cười lỗi của mình."
+ },
+ "simply": {
+  "mis": [
+   {
+    "w": "She dressed simple but beautifully.",
+    "r": "She dressed simply but beautifully.",
+    "why": "Cần trạng từ để bổ nghĩa cho động từ dressed."
+   },
+   {
+    "w": "I do not simply know the answer.",
+    "r": "I simply do not know the answer.",
+    "why": "Với nghĩa chỉ hoặc thực sự, simply đứng trước động từ, không đặt sau do not."
+   }
+  ],
+  "u": "Simply có hai cách dùng chính. Nó nghĩa là một cách giản dị, không phức tạp (she dressed simply, explain it simply) và còn là từ nhấn mạnh nghĩa là chỉ hoặc hoàn toàn (it is simply wonderful, I simply cannot go). Simply put mở đầu một tóm tắt ngắn. Ở nghĩa thứ hai, nó đứng trước động từ hay tính từ. Merely trang trọng hơn và hay nghe coi thường, còn simply nghe tự nhiên."
+ },
+ "sink": {
+  "mis": [
+   {
+    "w": "The boat sinked in the storm.",
+    "r": "The boat sank in the storm.",
+    "why": "Sink bất quy tắc: sink, sank, sunk."
+   },
+   {
+    "w": "Two children sank in the lake yesterday.",
+    "r": "Two children drowned in the lake yesterday.",
+    "why": "Sink dùng cho vật chìm xuống; khi người chết vì ngập nước thì dùng drown."
+   }
+  ],
+  "u": "Sink nghĩa là chìm xuống dưới mặt nước hoặc đất mềm. Nó bất quy tắc: sink, sank, sunk. Sink nội động từ nói vật chìm (the boat sank); sink ngoại động từ nghĩa là làm chìm, và ở bị động là the ship was sunk. Nghĩa bóng, tâm trạng có thể sink, và a sinking feeling là cảm giác lo sợ. Từ này còn là chậu rửa trong bếp. Sink in nghĩa là được thấm hiểu hoàn toàn."
+ },
+ "skate": {
+  "mis": [
+   {
+    "w": "We skated in the lake last winter.",
+    "r": "We skated on the lake last winter.",
+    "why": "Dùng on khi di chuyển trên bề mặt như băng hay hồ."
+   },
+   {
+    "w": "She goes to skate every weekend.",
+    "r": "She goes skating every weekend.",
+    "why": "Go đi với dạng -ing cho hoạt động, không dùng to + động từ nguyên mẫu."
+   }
+  ],
+  "u": "Skate nghĩa là di chuyển bằng giày trượt băng hoặc giày trượt patin. Để nói hoạt động, dùng go skating (we went skating). Giới từ là on cho bề mặt, nên skate on the lake. A skate còn là chính chiếc giày, và cũng là tên một loài cá. Trong văn nói thân mật, skate through something nghĩa là vượt qua dễ dàng. Skateboarding là môn khác, chơi trên ván."
+ },
+ "sleepy": {
+  "mis": [
+   {
+    "w": "I am sleep after lunch.",
+    "r": "I am sleepy after lunch.",
+    "why": "Sleep là động từ hoặc danh từ; sau be dùng tính từ sleepy."
+   },
+   {
+    "w": "I felt sleepily in class.",
+    "r": "I felt sleepy in class.",
+    "why": "Sau feel dùng tính từ, không dùng trạng từ sleepily."
+   }
+  ],
+  "u": "Sleepy mô tả cảm giác muốn ngủ (I feel sleepy after dinner) và cả những nơi yên tĩnh, ít hoạt động (a sleepy village). Nó dịu và nhẹ hơn tired, vốn có thể do làm việc nặng chứ không nhất thiết do thiếu ngủ. Drowsy trang trọng hơn và còn chỉ tác dụng của thuốc. So sánh hơn là sleepier. Asleep nghĩa là đang ngủ rồi, nên đừng dùng cho cảm giác muốn ngủ."
+ },
+ "slice": {
+  "mis": [
+   {
+    "w": "I ate two slice of pizza.",
+    "r": "I ate two slices of pizza.",
+    "why": "Sau two danh từ phải ở số nhiều: slices."
+   },
+   {
+    "w": "Please give me a slice cake.",
+    "r": "Please give me a slice of cake.",
+    "why": "Giữa slice và tên món ăn cần có of."
+   }
+  ],
+  "u": "Slice là miếng mỏng, phẳng cắt từ món ăn lớn hơn, như a slice of bread, ham hay cake. Dùng of trước món ăn: a slice of pizza. Slice cũng là động từ, nghĩa là cắt thành lát mỏng. Nghĩa bóng là một phần chia (a slice of the profits), và a slice of life mô tả câu chuyện chân thực về đời thường. Wedge dày và hình tam giác, còn chunk là một khối."
+ },
+ "slightly": {
+  "mis": [
+   {
+    "w": "It is slightly very cold today.",
+    "r": "It is slightly cold today.",
+    "why": "Slightly không đi với very; chọn một từ chỉ mức độ."
+   },
+   {
+    "w": "I slight dislike the idea.",
+    "r": "I slightly dislike the idea.",
+    "why": "Cần trạng từ trước động từ; slight là tính từ."
+   }
+  ],
+  "u": "Slightly là trạng từ chỉ mức độ, nghĩa là một chút. Nó đứng trước tính từ, trạng từ hay so sánh hơn (slightly better, slightly more expensive), và với vài động từ (I slightly disagree). Nó không đi với very. Tính từ là slight. So với a bit, slightly trung tính hơn và hay dùng trong văn viết; a little thiên về văn nói. Marginally trang trọng, hợp với thống kê và báo cáo."
+ },
+ "smooth": {
+  "mis": [
+   {
+    "w": "The meeting went smooth.",
+    "r": "The meeting went smoothly.",
+    "why": "Sau went cần trạng từ smoothly trong tiếng Anh chuẩn."
+   },
+   {
+    "w": "The skin feels smoothly.",
+    "r": "The skin feels smooth.",
+    "why": "Sau động từ nối như feel, dùng tính từ smooth."
+   }
+  ],
+  "u": "Smooth là tính từ chỉ bề mặt không gồ ghề (smooth skin, a smooth road), chuyển động không đột ngột (a smooth landing) và những thứ trôi chảy, dễ chịu (a smooth voice). Nó cũng có thể mô tả người khéo léo, đôi khi kèm sự nghi ngờ. Trạng từ là smoothly. Làm động từ, smooth over a problem nghĩa là làm vấn đề có vẻ nhẹ hơn. Trái nghĩa cho bề mặt là rough."
+ },
+ "soil": {
+  "mis": [
+   {
+    "w": "Soil are rich in this valley.",
+    "r": "Soil is rich in this valley.",
+    "why": "Soil không đếm được nên đi với động từ số ít."
+   },
+   {
+    "w": "We need a good soil to grow tomatoes.",
+    "r": "We need good soil to grow tomatoes.",
+    "why": "Soil không đếm được nên không dùng mạo từ a."
+   }
+  ],
+  "u": "Soil là lớp đất trên cùng nơi cây mọc, và phần lớn là danh từ không đếm được (good soil, sandy soil). Chất lượng của nó được mô tả bằng fertile, rich hoặc poor. Dirt là từ đời thường chỉ thứ bẩn làm bẩn tay và quần áo, còn ground là bề mặt ta đi trên đó. Soil cũng có thể chỉ lãnh thổ một nước (on British soil). Làm động từ, nó nghĩa là làm bẩn và mang sắc thái trang trọng."
+ },
+ "spread": {
+  "mis": [
+   {
+    "w": "The news spreaded quickly.",
+    "r": "The news spread quickly.",
+    "why": "Spread có cùng dạng ở mọi thì: spread, spread, spread."
+   },
+   {
+    "w": "She spread the butter at the bread.",
+    "r": "She spread the butter on the bread.",
+    "why": "Dùng on hoặc over với bề mặt khi spread, không dùng at."
+   }
+  ],
+  "u": "Spread bất quy tắc nhưng không bao giờ đổi dạng: spread, spread, spread. Nó nghĩa là phết lên bề mặt (spread butter on toast), mở phẳng ra (spread a map) hoặc lan đến nhiều nơi hay nhiều người (a rumor spreads, spread the news). Spread out nghĩa là tản ra. Là danh từ, spread là món phết lên bánh mì hoặc sự lan rộng của điều gì (the spread of disease)."
+ },
+ "stick": {
+  "mis": [
+   {
+    "w": "The glue sticked the paper.",
+    "r": "The glue stuck the paper.",
+    "why": "Stick bất quy tắc: stick, stuck, stuck."
+   },
+   {
+    "w": "He stuck at his plan.",
+    "r": "He stuck to his plan.",
+    "why": "Stick đi với to khi giữ đúng kế hoạch, quy tắc hay quyết định."
+   }
+  ],
+  "u": "Stick có hai nghĩa động từ chính. Quá khứ bất quy tắc: stick, stuck, stuck. Nó nghĩa là dán thứ gì bằng keo hoặc băng dính (stick a poster on the wall) và đâm một vật nhọn vào thứ khác (stick a pin in). Các cụm thường gặp: stick to a plan (giữ kế hoạch), stick out (lộ ra) và stick around (ở gần đó). Làm danh từ, a stick là mẩu gỗ mảnh."
+ },
+ "string": {
+  "mis": [
+   {
+    "w": "She bought two strings to tie the parcels.",
+    "r": "She bought two pieces of string to tie the parcels.",
+    "why": "Theo nghĩa này string không đếm được, nên đếm bằng pieces of."
+   },
+   {
+    "w": "He tied the box by a string.",
+    "r": "He tied the box with string.",
+    "why": "Dùng with để nêu vật liệu dùng để buộc."
+   }
+  ],
+  "u": "String là sợi dây mảnh để buộc hay treo đồ, và ở nghĩa này không đếm được (a piece of string, a ball of string). Nó đếm được khi chỉ dây đàn (guitar strings) hoặc một chuỗi (a string of hits). Pull strings nghĩa là dùng ảnh hưởng, còn no strings attached nghĩa là không điều kiện ẩn. String mảnh và nhẹ hơn rope. Trong tin học, string là chuỗi văn bản."
+ },
+ "stuff": {
+  "mis": [
+   {
+    "w": "I bought many stuffs yesterday.",
+    "r": "I bought a lot of stuff yesterday.",
+    "why": "Stuff không đếm được và không thêm -s."
+   },
+   {
+    "w": "She stuffed the bag by clothes.",
+    "r": "She stuffed the bag with clothes.",
+    "why": "Stuff đi với with để chỉ vật dùng để nhồi đầy."
+   }
+  ],
+  "u": "Stuff là từ thân mật chỉ đồ vật, đồ đạc hoặc chất liệu khi không cần nói chính xác (put your stuff in the car, I like spicy stuff). Nó không đếm được, nên không có số nhiều và đi với động từ số ít: this stuff is great. Dùng a lot of stuff, không dùng many stuffs. Trong văn viết nên chọn danh từ cụ thể. Làm động từ, stuff nghĩa là nhồi chặt."
+ },
+ "successfully": {
+  "mis": [
+   {
+    "w": "The team successful completed the project.",
+    "r": "The team successfully completed the project.",
+    "why": "Cần trạng từ, không phải tính từ, để bổ nghĩa cho completed."
+   },
+   {
+    "w": "He was success in the test.",
+    "r": "He was successful in the test.",
+    "why": "Sau be dùng tính từ successful, không dùng danh từ success."
+   }
+  ],
+  "u": "Successfully là trạng từ nói một hành động đạt mục tiêu (the surgeon successfully removed the tumor). Nó đứng trước động từ chính hoặc sau tân ngữ, và hay đi với động từ chỉ sự hoàn thành như complete, pass hay launch. Tính từ là successful và danh từ là success. Đừng dùng với try khi chưa biết kết quả. Effectively gần nghĩa nhưng còn nghĩa là trên thực tế."
+ },
+ "sulcus": {
+  "mis": [
+   {
+    "w": "The brain has many sulcuses.",
+    "r": "The brain has many sulci.",
+    "why": "Sulcus là từ Latin; số nhiều là sulci."
+   },
+   {
+    "w": "The sulcus are a groove.",
+    "r": "A sulcus is a groove.",
+    "why": "Sulcus là số ít nên dùng is và a."
+   }
+  ],
+  "u": "Sulcus là thuật ngữ giải phẫu chỉ rãnh nông trên bề mặt cơ quan, thường là nếp trên não nằm giữa các gờ gọi là gyri. Số nhiều là sulci, từ tiếng Latin. Từ này dùng trong y học, sinh học và khoa học thần kinh; trong lời nói thường người ta nói groove hay furrow. Một sulcus sâu có thể gọi là fissure. Các tính từ đi cùng gồm central, lateral và gingival."
+ },
+ "sunbathe": {
+  "mis": [
+   {
+    "w": "She likes to sunbath by the pool.",
+    "r": "She likes to sunbathe by the pool.",
+    "why": "Động từ kết thúc bằng -the; sunbath không phải là một từ."
+   },
+   {
+    "w": "She sunbathes herself every day.",
+    "r": "She sunbathes every day.",
+    "why": "Sunbathe là nội động từ, không có tân ngữ phản thân."
+   }
+  ],
+  "u": "Sunbathe là nằm dưới nắng để thư giãn hoặc rám nắng, thường ở bãi biển hay cạnh hồ bơi. Đây là nội động từ nên không có tân ngữ: she sunbathes by the pool. Hoạt động là sunbathing (go sunbathing) và người làm là sunbather. Vì từ đã chứa sun, in the sun là thừa. Bask gợi việc tận hưởng hơi ấm theo nghĩa rộng hơn."
+ },
+ "sunshine": {
+  "mis": [
+   {
+    "w": "There are many sunshines today.",
+    "r": "There is a lot of sunshine today.",
+    "why": "Sunshine không đếm được và không có số nhiều."
+   },
+   {
+    "w": "We sat on the sunshine.",
+    "r": "We sat in the sunshine.",
+    "why": "Dùng in với sunshine vì ta ngồi trong ánh sáng của nó."
+   }
+  ],
+  "u": "Sunshine là ánh sáng và hơi ấm của mặt trời, và không đếm được: hours of sunshine, a lot of sunshine. Dùng in the sunshine, không dùng on. Nó cũng mô tả người vui vẻ (you are my sunshine, a ray of sunshine). Sunlight nhấn vào chính ánh sáng, còn sunshine gợi một ngày ấm áp dễ chịu. Tính từ là sunny; thời tiết ngược lại là cloud hoặc rain."
+ },
+ "supply": {
+  "mis": [
+   {
+    "w": "They supply us a laptop.",
+    "r": "They supply us with a laptop.",
+    "why": "Supply someone cần with, hoặc nói supply a laptop to us."
+   },
+   {
+    "w": "The shop has a small supply of waters.",
+    "r": "The shop has a small supply of water.",
+    "why": "Sau supply of, danh từ không đếm được như water giữ số ít."
+   }
+  ],
+  "u": "Là danh từ, supply là lượng thứ gì sẵn có để dùng (a supply of fresh water). Nó xuất hiện trong cụm cố định: supply and demand, in short supply, supply chain. Số nhiều supplies chỉ đồ cần thiết như office supplies. Làm động từ, theo sau là with hoặc to: supply us with food, supply food to us. Danh từ liên quan supplier là công ty bán hàng hóa."
+ },
+ "switch": {
+  "mis": [
+   {
+    "w": "He switched to drink coffee.",
+    "r": "He switched to drinking coffee.",
+    "why": "Sau switch to dùng danh từ hoặc dạng -ing."
+   },
+   {
+    "w": "I switched from tea at coffee.",
+    "r": "I switched from tea to coffee.",
+    "why": "Đích đến sau switch được đánh dấu bằng to."
+   }
+  ],
+  "u": "Switch nghĩa là chuyển từ cái này sang cái khác (switch jobs, switch to a new bank) hoặc đổi chỗ hai thứ (switch seats). Nó cũng là vận hành thiết bị: switch on và switch off the light, dù turn on phổ biến hơn trong lời nói. Switch to đi với danh từ hoặc dạng -ing. Là danh từ, switch là công tắc, sự thay đổi hoặc sự hoán đổi. A switch of plan là thay đổi nhanh và hoàn toàn."
+ },
+ "tail": {
+  "mis": [
+   {
+    "w": "The dog moves his tail happy.",
+    "r": "The dog wags its tail happily.",
+    "why": "Dùng động từ wag và trạng từ happily."
+   },
+   {
+    "w": "The police were on tail of the thief.",
+    "r": "The police were on the thief's tail.",
+    "why": "Thành ngữ là on someone's tail, có sở hữu cách."
+   }
+  ],
+  "u": "Tail là phần đuôi của động vật nhô ra sau (the dog wagged its tail), và phần phía sau của vật như máy bay hay sao chổi. Nó có trong trò tung đồng xu heads or tails và các từ ghép như taillight, tailgate. Làm động từ, tail nghĩa là bám theo ai một cách bí mật (the detective tailed him), còn tail off nghĩa là giảm dần. Phần cuối của hàng người xếp gọi là tail end."
+ }
+}
