@@ -4,6 +4,7 @@
  *   { op: 'autofill' } → duyệt thêm clip QC-pass (≤ 150) + xếp lịch + dồn ngày (chỉ D1; social-coverage.yml gọi khi có kênh-ngày trống)
  *   { op: 'audit', days? } → bài 14 ngày tới sai page/ngôn ngữ/giờ cao điểm/trùng (_social_audit.js, chỉ đọc)
  *   { op: 'import-token', channel_id, target_id, token } → nhập token FB/IG (đã giải mã từ GrabCast) vào soc_tokens, mã hóa bằng KEYS_ENC_KEY của máy chủ (_meta_tokens.js importToken)
+ *   { op: 'set-provider', mode: 'auto'|'grabcast'|'meta' } → đổi đường đăng FB/IG (meta = đăng thẳng Graph API, GrabCast chỉ dự phòng/nền tảng khác)
  *   { op: 'reconcile' } → lịch hẹn quá giờ mà chưa lên kênh (kèm mã lỗi) + 'published' thiếu post_id (_social_reconcile.js, chỉ đọc; CI social-reconcile.yml mỗi giờ)
  *   { op: 'coverage' } → kênh-ngày trống trong 30 ngày tới (_social_cover.js, chỉ đọc; CI social-coverage.yml mỗi ngày)
  *   { op: 'preview', clip? } → DRY-RUN: payload từng nền tảng cho 1 clip thật (mặc định clip QC-pass mới nhất) + kênh định tuyến theo ngôn ngữ.
@@ -12,7 +13,7 @@
 import { cliVerify } from './drive.js';
 import { limit } from './sync.js';
 import { guardBackground } from './_d1guard.js';
-import { runAuto, autoStatus, autoFill, setupLock } from './_social_auto.js';
+import { runAuto, autoStatus, autoFill, setupLock, setProvider } from './_social_auto.js';
 import { importToken } from './_meta_tokens.js';
 import { coverage } from './_social_cover.js';
 import { reconcile } from './_social_reconcile.js';
@@ -37,6 +38,7 @@ export async function onRequestPost({ request, env }) {
   }
   if (await limit('socauto:' + (request.headers.get('CF-Connecting-IP') || '?'), 6, 600)) return json(429, { error: 'too-fast' }); // CI 1 lượt/2 giờ; chặn vòng lặp lỗi
   if (!env.DB) return json(412, { error: 'not-configured' });
+  if (b.op === 'set-provider') { try { await setupLock(env.DB, env); return json(200, { ok: true, mode: (await setProvider(env.DB, b.mode)).provider }); } catch (e) { return json(+e.status || 500, { error: String(e.code || e.message || 'error').slice(0, 40) }); } }
   if (b.op === 'status') return json(200, await autoStatus(env));
   if (b.op === 'autofill') { try { await healChanCfg(env.DB, true).catch(() => {}); await dedupePlan(env.DB, Date.now(), true).catch(() => {}); const r = await autoFill(env); const dd = await dedupePlan(env.DB, Date.now(), true).catch(() => null); return json(200, dd ? { ...r, deduped: dd.removed } : r); } catch (e) { return json(500, { error: 'autofill-error', cause: String((e && e.message) || e).slice(0, 80) }); } } // máy gác tự lấp (social-coverage): duyệt thêm + xếp lịch, 0 lượt GrabCast
   if (b.op === 'audit') { await setupDist(env.DB).catch(() => {}); try { return json(200, await auditDb(env.DB, ((await manifest(env)).items || []), Date.now(), Math.min(30, Math.max(1, +b.days || 14)), Math.min(14, Math.max(0, +b.back || 0)))); } catch (e) { return json(500, { error: 'audit-error', cause: String((e && e.message) || e).slice(0, 80) }); } } // máy gác đúng page/ngôn ngữ/giờ (_social_audit.js), chỉ đọc D1

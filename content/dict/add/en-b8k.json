@@ -1,0 +1,752 @@
+{
+ "denunciation": {
+  "mis": [
+   {
+    "w": "He made a denunciation to the police about his neighbour's noise.",
+    "r": "He made a complaint to the police about his neighbour's noise.",
+    "why": "A denunciation is a serious report of a crime or wrongdoing, so it is too strong for an ordinary noise complaint."
+   },
+   {
+    "w": "The minister gave a denunciation against the contractor.",
+    "r": "The minister gave a denunciation of the contractor.",
+    "why": "Denunciation takes the preposition of, not against, before the person or act being condemned."
+   }
+  ],
+  "u": "Expect this word in formal writing about law, politics or human rights. It has two related senses: a public statement strongly condemning someone or something, and a report that accuses a person of a crime to the authorities. The usual frame is denunciation of + target, and the verb form is denounce. Unlike an ordinary complaint, it carries moral weight and sometimes hints at betrayal."
+ },
+ "epidemiology": {
+  "mis": [
+   {
+    "w": "She is an epidemiology at the ministry.",
+    "r": "She is an epidemiologist at the ministry.",
+    "why": "Epidemiology is the subject; the person who works in it is an epidemiologist."
+   },
+   {
+    "w": "Epidemiologies of this virus are still unclear.",
+    "r": "The epidemiology of this virus is still unclear.",
+    "why": "Epidemiology is normally uncountable and singular when it names the study of a disease, so it takes the and a singular verb."
+   }
+  ],
+  "u": "People use this word for the scientific study of how often diseases appear, why they spread and who is affected. It is uncountable, so say the epidemiology of malaria rather than the epidemiologies. The professional is an epidemiologist and the adjective is epidemiological. It is broader than medicine alone, because it also covers injuries, smoking habits and other health patterns across populations."
+ },
+ "psychographics": {
+  "mis": [
+   {
+    "w": "A psychographics shows what our customers value.",
+    "r": "Psychographics show what our customers value.",
+    "why": "Psychographics is a plural-form noun used without a, and in marketing it usually takes a plural verb."
+   },
+   {
+    "w": "Psychographics only tells us age and income.",
+    "r": "Demographics only tell us age and income.",
+    "why": "Age and income are demographics; psychographics describe values, interests and attitudes."
+   }
+  ],
+  "u": "This marketing term refers to data about what people believe, enjoy and aspire to, as opposed to demographics, which describe measurable facts such as age, job and income. It appears mainly in the plural, often as consumer psychographics, and sentences usually take a plural verb. Teams combine the two kinds of data to build a rounder picture of an audience before planning a campaign."
+ },
+ "repeal": {
+  "mis": [
+   {
+    "w": "The parliament cancelled the old tax law yesterday.",
+    "r": "The parliament repealed the old tax law yesterday.",
+    "why": "When a legislature formally ends a law, the precise verb is repeal; cancel sounds like an event or booking."
+   },
+   {
+    "w": "The council repealed to the rule.",
+    "r": "The council repealed the rule.",
+    "why": "Repeal is a transitive verb and takes a direct object without any preposition."
+   }
+  ],
+  "u": "Repeal is the formal verb for ending a law through an official act of the body that made it, and it is also a noun: a repeal of the ban. It nearly always has a law, tax, act or rule as its object. It is narrower than abolish, which can describe any system or practice, and different from amend, which only changes the wording of a law."
+ },
+ "statute": {
+  "mis": [
+   {
+    "w": "In my village the old statute is to remove shoes before entering a house.",
+    "r": "In my village the old custom is to remove shoes before entering a house.",
+    "why": "A statute is a written law passed by a legislature, not a custom or habit."
+   },
+   {
+    "w": "The new statue bans smoking in public parks.",
+    "r": "The new statute bans smoking in public parks.",
+    "why": "Statue is a sculpture; the written law is a statute, spelled with a t before ute."
+   }
+  ],
+  "u": "A statute is a written law formally passed by a legislature such as a parliament or congress. You will meet it in legal and news writing: under the statute, a statute of limitations, the statute book. It differs from case law, which comes from judges' decisions, and from regulations, which are made by government agencies. Do not use it for a school rule or custom."
+ },
+ "tenure": {
+  "mis": [
+   {
+    "w": "She got a tenure at the university.",
+    "r": "She got tenure at the university.",
+    "why": "In the academic sense, tenure is uncountable, so it does not take a or an."
+   },
+   {
+    "w": "He gained a tenure after five years as a teacher in a high school.",
+    "r": "He gained tenure after five years as a professor at the university.",
+    "why": "Tenure in this sense mostly refers to permanent posts at universities, and it is rarely used for ordinary school teaching jobs."
+   }
+  ],
+  "u": "In academic life, tenure means a permanent post that a university cannot end without serious cause, and it is uncountable: get tenure, be denied tenure, a tenured professor. The word has a second, wider sense: the length of time someone holds a job or office, as in during his tenure as mayor. Context tells you which sense is meant."
+ },
+ "thermodynamics": {
+  "mis": [
+   {
+    "w": "Thermodynamics are very difficult for me.",
+    "r": "Thermodynamics is very difficult for me.",
+    "why": "Names of subjects ending in -ics, such as thermodynamics, take a singular verb."
+   },
+   {
+    "w": "The thermodynamic of this engine is simple.",
+    "r": "The thermodynamics of this engine is simple.",
+    "why": "Use the noun thermodynamics for the subject; thermodynamic is an adjective and cannot be the subject here."
+   }
+  ],
+  "u": "This is the branch of physics that deals with heat, work, temperature and energy. Although it ends in -s, it is an uncountable subject name and takes a singular verb: thermodynamics is hard. Learners often cite the laws of thermodynamics, especially the second law, which concerns entropy. The adjective is thermodynamic, as in a thermodynamic cycle."
+ },
+ "absentee": {
+  "mis": [
+   {
+    "w": "The absentee of the student worried the teacher.",
+    "r": "The student's absence worried the teacher.",
+    "why": "Absentee names the person who is missing; the state of being missing is absence."
+   },
+   {
+    "w": "Three students were absentee today.",
+    "r": "Three students were absent today.",
+    "why": "Absentee is a noun, so it cannot be used after were; the adjective absent is needed."
+   }
+  ],
+  "u": "Absentee is a noun for a person who is not where they should be, such as at work or school: there were five absentees today. It also works as a modifier in fixed phrases like absentee ballot, a vote cast by mail, and absentee landlord, an owner who does not live near the property. When describing how someone is, choose the adjective absent instead."
+ },
+ "absolute": {
+  "mis": [
+   {
+    "w": "The room was absolute silent.",
+    "r": "The room was absolutely silent.",
+    "why": "To modify an adjective such as silent you need the adverb absolutely, not the adjective absolute."
+   },
+   {
+    "w": "It was a absolute disaster.",
+    "r": "It was an absolute disaster.",
+    "why": "Absolute starts with a vowel sound, so the article must be an."
+   }
+  ],
+  "u": "Use absolute to stress that something is complete, with no limit or exception: an absolute disaster, absolute silence, absolute power. It usually comes before a noun and is not normally used with very or more. It also has technical senses, such as absolute zero in physics or an absolute value in maths. For emphasis before an adjective, use the adverb absolutely."
+ },
+ "abuse": {
+  "mis": [
+   {
+    "w": "He suffered many abuses when he was a child.",
+    "r": "He suffered a lot of abuse when he was a child.",
+    "why": "In the sense of cruel treatment, abuse is uncountable and does not take a plural."
+   },
+   {
+    "w": "Some leaders abuse of their power.",
+    "r": "Some leaders abuse their power.",
+    "why": "The verb abuse takes a direct object and no preposition, although the noun uses of, as in abuse of power."
+   }
+  ],
+  "u": "As a noun, abuse covers two main ideas: harmful or improper use of something, as in drug abuse, and cruel treatment of a person, as in child abuse. In both senses it is mostly uncountable, though abuses can mean wrong acts such as human rights abuses. The noun is pronounced with an s sound and the verb with a z sound."
+ },
+ "accuse": {
+  "mis": [
+   {
+    "w": "They accused him for stealing.",
+    "r": "They accused him of stealing.",
+    "why": "The verb accuse takes of before the wrongdoing, not for."
+   },
+   {
+    "w": "She accused that he took her pen.",
+    "r": "She accused him of taking her pen.",
+    "why": "Accuse needs a person as its object, followed by of plus a noun or an -ing form; it does not take a that clause."
+   }
+  ],
+  "u": "The pattern is accuse + person + of + noun or -ing: she accused him of lying. The person comes straight after the verb, and the wrongdoing follows of. The passive is common in news reports: he was accused of fraud. Accuse is stronger than blame, because it often means making a formal or public claim that someone broke a rule or law."
+ },
+ "adept": {
+  "mis": [
+   {
+    "w": "She is adept in speaking English.",
+    "r": "She is adept at speaking English.",
+    "why": "Adept usually takes at before an -ing form; in is for a field, such as adept in diplomacy."
+   },
+   {
+    "w": "He adepts at fixing laptops.",
+    "r": "He is adept at fixing laptops.",
+    "why": "Adept is an adjective, so it needs the verb be before it."
+   }
+  ],
+  "u": "Adept describes someone who is very good at something that takes practice, especially a skill rather than natural talent. The common frame is adept at + noun or -ing, as in adept at handling complaints. It can also come before a noun: an adept negotiator. It sounds more formal than good and suggests easy, confident control of the task."
+ },
+ "adjustment": {
+  "mis": [
+   {
+    "w": "I made some adjusts to the design.",
+    "r": "I made some adjustments to the design.",
+    "why": "The noun is adjustment; adjust is the verb."
+   },
+   {
+    "w": "It took her a month to make the adjustment on the new city.",
+    "r": "It took her a month to make the adjustment to the new city.",
+    "why": "Adjustment takes to for the thing you get used to, not on."
+   }
+  ],
+  "u": "An adjustment is a small change made to improve something or to fit a new situation. You make an adjustment to a plan, and you can also talk about adjustment to a new life, meaning the process of getting used to it. It is countable in the first sense and often uncountable in the second. It is milder than a revision or overhaul."
+ },
+ "agency": {
+  "mis": [
+   {
+    "w": "He works in a government agent.",
+    "r": "He works for a government agency.",
+    "why": "An agency is the organisation; an agent is a person who works for it."
+   },
+   {
+    "w": "I booked it by a travel agency.",
+    "r": "I booked it through a travel agency.",
+    "why": "Use through, not by, for the organisation that arranges something."
+   }
+  ],
+  "u": "An agency is a business or organisation that arranges services for other people, such as a travel agency, an employment agency or an advertising agency. It can also be a government body, like an environmental agency. The employee is an agent, and the usual preposition is for: she works for an agency. Do not confuse it with agent, the person."
+ },
+ "aggressive": {
+  "mis": [
+   {
+    "w": "He is very aggressive person.",
+    "r": "He is a very aggressive person.",
+    "why": "A singular countable noun needs the article a before the adjective phrase."
+   },
+   {
+    "w": "The driver was aggressive to me and I felt scared.",
+    "r": "The driver was aggressive toward me and I felt scared.",
+    "why": "Aggressive usually takes toward or towards for the target of hostility."
+   }
+  ],
+  "u": "Aggressive can be negative or positive depending on context. For people and animals it means ready to attack or threaten: an aggressive dog. In business or sport it can be a compliment, meaning energetic and determined, as in an aggressive sales strategy. Choose assertive when you want a more positive and polite tone about speaking up."
+ },
+ "allege": {
+  "mis": [
+   {
+    "w": "He alleged to me that the cash was gone.",
+    "r": "He alleged that the cash was gone.",
+    "why": "Allege is followed directly by a that clause, without a person as indirect object."
+   },
+   {
+    "w": "The police alleged him to be a thief.",
+    "r": "The police alleged that he was a thief.",
+    "why": "Allege does not take an object plus infinitive; it needs a that clause or a direct noun object."
+   }
+  ],
+  "u": "Allege means to say that something wrong has happened without having proved it. It is cautious language, used in news and legal reports: the report alleges that fraud took place. The adverb allegedly marks an unproven claim, and the adjective alleged does the same before a noun, as in the alleged thief. Do not use it for ordinary statements of fact."
+ },
+ "ally": {
+  "mis": [
+   {
+    "w": "They are allies with each other.",
+    "r": "They are allies of each other.",
+    "why": "As a noun, ally goes with of, while the verb ally takes with."
+   },
+   {
+    "w": "They allied to each other against the enemy.",
+    "r": "They allied with each other against the enemy.",
+    "why": "As a verb, ally takes with, not to, for the partner you join."
+   }
+  ],
+  "u": "An ally is a person, group or country that supports you, especially in a conflict, debate or difficult situation. The plural is allies. Use of for the one supported: an ally of the president. Countries can also ally themselves with each other, and the noun has a capital form, the Allies, in history. It is stronger than friend and suggests shared goals."
+ },
+ "amazingly": {
+  "mis": [
+   {
+    "w": "The food was amazing delicious.",
+    "r": "The food was amazingly delicious.",
+    "why": "An adverb is needed to modify the adjective delicious."
+   },
+   {
+    "w": "Amazingly that he won the race.",
+    "r": "Amazingly, he won the race.",
+    "why": "Amazingly is an adverb at the start of a full sentence, followed by a comma and a clause."
+   }
+  ],
+  "u": "Amazingly works as an intensifier before an adjective or adverb, as in amazingly calm, and as a sentence adverb that shows your surprise, as in amazingly, nobody was hurt. The set phrase amazingly enough also introduces something unexpected. It is a little stronger than surprisingly and usually suggests admiration."
+ },
+ "ambush": {
+  "mis": [
+   {
+    "w": "The soldiers were ambush by the enemy.",
+    "r": "The soldiers were ambushed by the enemy.",
+    "why": "The passive needs the past participle ambushed."
+   },
+   {
+    "w": "The thief made an ambush in the bank.",
+    "r": "The thief lay in ambush outside the bank.",
+    "why": "The natural expression is lie in ambush, or set an ambush; make an ambush is not used."
+   }
+  ],
+  "u": "An ambush is a surprise attack from a hidden position. It is both a noun and a verb: the convoy was ambushed. Typical phrases are lie in ambush, set an ambush and fall into an ambush. It suggests careful planning and waiting, so it is different from a simple attack. You may also see it used figuratively, such as an ambush interview."
+ },
+ "amendment": {
+  "mis": [
+   {
+    "w": "They made an amendment on the contract.",
+    "r": "They made an amendment to the contract.",
+    "why": "Amendment takes the preposition to for the document being changed."
+   },
+   {
+    "w": "The teacher gave me many amendments for my essay.",
+    "r": "The teacher made many corrections to my essay.",
+    "why": "Amendment is used for official texts such as laws and contracts, while corrections is the word for marking mistakes in schoolwork."
+   }
+  ],
+  "u": "An amendment is a formal change or addition to a law, contract or other official text. It often appears in political and legal contexts, such as an amendment to the constitution or an amendment to the bill. The verb is amend. It is more official than a change and is not used for casual edits or correcting a student's mistakes."
+ },
+ "analyst": {
+  "mis": [
+   {
+    "w": "She is a good analysis at the bank.",
+    "r": "She is a good analyst at the bank.",
+    "why": "The person is an analyst; analysis is the process or result."
+   },
+   {
+    "w": "The analysts of the market said prices will fall.",
+    "r": "Market analysts said prices will fall.",
+    "why": "Analyst is normally modified by a noun in front, as in market analyst, and the news style is more compact."
+   }
+  ],
+  "u": "An analyst studies information in detail to explain it or give advice, usually in a specific field: a data analyst, a financial analyst, a political analyst. The noun is regularly modified by the field in front. The verb is analyse in British English and analyze in American English, and the process is analysis. News stories often quote analysts for expert predictions."
+ },
+ "anxiety": {
+  "mis": [
+   {
+    "w": "I have many anxieties for my exam.",
+    "r": "I have a lot of anxiety about my exam.",
+    "why": "Anxiety takes about, and in this general sense it is uncountable."
+   },
+   {
+    "w": "I am anxiety about tomorrow.",
+    "r": "I am anxious about tomorrow.",
+    "why": "Anxiety is a noun; the adjective anxious is needed after am."
+   }
+  ],
+  "u": "Anxiety is a strong feeling of worry or fear, often without a clear immediate danger. In everyday use it is uncountable, and the preposition is about or over: anxiety about the future. It can also be a medical condition, as in an anxiety disorder. The adjective is anxious. It is more intense and lasts longer than ordinary nervousness before an event."
+ },
+ "anxious": {
+  "mis": [
+   {
+    "w": "I am anxious of the result.",
+    "r": "I am anxious about the result.",
+    "why": "Anxious takes about for the thing that worries you, not of."
+   },
+   {
+    "w": "She is anxious to see him tomorrow and she is afraid.",
+    "r": "She is anxious to see him tomorrow because she misses him.",
+    "why": "Anxious to + verb means eager, not afraid, so the second clause contradicts it."
+   }
+  ],
+  "u": "Anxious has two uses. With about, it means worried and nervous: anxious about the exam. With to or for, it means eager and a little impatient: anxious to start, anxious for news. Check the preposition to know which sense is intended. The noun is anxiety, and anxious is gradable, so you can say very anxious."
+ },
+ "appeal": {
+  "mis": [
+   {
+    "w": "The charity made an appeal to donations.",
+    "r": "The charity made an appeal for donations.",
+    "why": "The noun appeal takes for before the thing requested, not to."
+   },
+   {
+    "w": "The song appeals me a lot.",
+    "r": "The song appeals to me a lot.",
+    "why": "As a verb, appeal needs to before the person who is attracted."
+   }
+  ],
+  "u": "Appeal has two main noun meanings. One is attractiveness: the film has wide appeal. The other is a serious request, often for help or money, as in an appeal for donations. As a verb for attractiveness it takes to: the idea appeals to me. In law, to appeal is also to ask a higher court to change a decision."
+ },
+ "appoint": {
+  "mis": [
+   {
+    "w": "She was appointment as head of the department.",
+    "r": "She was appointed head of the department.",
+    "why": "Appointment is the noun; the passive verb needs the participle appointed."
+   },
+   {
+    "w": "The board appointed her for director.",
+    "r": "The board appointed her as director.",
+    "why": "Use as, or no preposition, before the position; for is wrong."
+   }
+  ],
+  "u": "Appoint means to officially choose someone for a job or role, usually by a person or body with authority: the board appointed a new director. The post can follow the person directly (appointed her manager) or after as. Appoint is also used with to when naming the body, such as appointed to the committee. It differs from elect, which involves a vote."
+ },
+ "approval": {
+  "mis": [
+   {
+    "w": "I need your approve to start.",
+    "r": "I need your approval to start.",
+    "why": "The noun is approval; approve is the verb."
+   },
+   {
+    "w": "We got an approval from the manager.",
+    "r": "We got approval from the manager.",
+    "why": "In the sense of permission, approval is uncountable and does not take an article."
+   }
+  ],
+  "u": "Approval can mean official permission or a positive opinion. In the first sense it is uncountable: the plan needs approval from the council. In the second, it describes a good opinion, as in a nod of approval. The common partners are seek, win, receive and give approval. The verb is approve, and it is the opposite of disapproval."
+ },
+ "approve": {
+  "mis": [
+   {
+    "w": "My parents don't approve my choice.",
+    "r": "My parents don't approve of my choice.",
+    "why": "Approve takes of when it means having a good opinion of someone or something."
+   },
+   {
+    "w": "The council approved to the plan.",
+    "r": "The council approved the plan.",
+    "why": "When approve means to officially accept something, it takes a direct object with no preposition."
+   }
+  ],
+  "u": "Approve has two patterns. Without a preposition, it means to give official agreement: the committee approved the plan. With of, it means to have a good opinion: she doesn't approve of his behaviour. Learners often drop or add of, which changes the meaning. The noun is approval, and the opposite verb is disapprove, which is followed by of."
+ },
+ "arise": {
+  "mis": [
+   {
+    "w": "A problem was arised yesterday.",
+    "r": "A problem arose yesterday.",
+    "why": "Arise is irregular (arose, arisen) and is not used in the passive."
+   },
+   {
+    "w": "The accident arose by the bad weather.",
+    "r": "The accident arose from the bad weather.",
+    "why": "Arise takes from or out of for the cause, not by."
+   }
+  ],
+  "u": "Arise means to begin to exist or become noticeable, and it has no passive. The forms are arise, arose, arisen. It is typical in formal or written English: if any problems arise, call me. Use from to name the cause, as in difficulties arising from poor planning. Do not confuse it with rise, which means to go up, or raise."
+ },
+ "ashamed": {
+  "mis": [
+   {
+    "w": "I am ashamed about my behaviour.",
+    "r": "I am ashamed of my behaviour.",
+    "why": "Ashamed goes with of for the thing that causes shame."
+   },
+   {
+    "w": "I am shame to tell you this.",
+    "r": "I am ashamed to tell you this.",
+    "why": "Shame is a noun; the adjective ashamed is needed here."
+   }
+  ],
+  "u": "Ashamed describes the painful feeling of guilt or embarrassment about something you did or are. It usually goes after the verb be or feel and takes of: she felt ashamed of her lie. It can also be followed by to + verb, as in ashamed to admit. It is stronger than embarrassed, because it involves a moral judgement of yourself."
+ },
+ "aside": {
+  "mis": [
+   {
+    "w": "He put the book beside.",
+    "r": "He put the book aside.",
+    "why": "Aside is the adverb meaning to one side; beside is a preposition and needs an object."
+   },
+   {
+    "w": "Aside the cost, the plan is good.",
+    "r": "Aside from the cost, the plan is good.",
+    "why": "The correct phrase is aside from (or apart from), not aside alone, before a noun."
+   }
+  ],
+  "u": "Aside is an adverb meaning to one side or away from the main point. It often combines with verbs: put aside, set aside, step aside, take someone aside. With from, it means except for or in addition to: aside from the cost, everything is fine. In American English aside from is common, while British English also uses apart from."
+ },
+ "asset": {
+  "mis": [
+   {
+    "w": "She is a great asset of our team.",
+    "r": "She is a great asset to our team.",
+    "why": "Asset takes to for the person or group that benefits."
+   },
+   {
+    "w": "The company sold all its asset.",
+    "r": "The company sold all its assets.",
+    "why": "In business, assets is the usual plural for property and money owned."
+   }
+  ],
+  "u": "An asset is something valuable that belongs to a person or company, such as property, cash or equipment, and in this sense it is usually plural: the firm's assets. It also describes a useful quality or person: good communication skills are a real asset. The common frame is an asset to + group. Liabilities are the opposite in accounting."
+ },
+ "assistance": {
+  "mis": [
+   {
+    "w": "I need an assistance with this form.",
+    "r": "I need some assistance with this form.",
+    "why": "Assistance is uncountable, so it cannot take an or a plural form."
+   },
+   {
+    "w": "Thank you for your assistances.",
+    "r": "Thank you for your assistance.",
+    "why": "Never add s to assistance; it stays singular."
+   }
+  ],
+  "u": "Assistance is a more formal word for help, and it is uncountable. You provide, offer or request assistance, and you do something with the assistance of a person or tool. It is common in official notices: financial assistance, roadside assistance, ask for assistance at the front desk. The person who gives it is an assistant, and the verb is assist."
+ },
+ "astray": {
+  "mis": [
+   {
+    "w": "My parcel got astray in the post.",
+    "r": "My parcel went astray in the post.",
+    "why": "Astray is used with go or lead; get astray is not natural."
+   },
+   {
+    "w": "My letter went astrayed.",
+    "r": "My letter went astray.",
+    "why": "Astray is an adverb and never takes an ending."
+   }
+  ],
+  "u": "Astray is an adverb that usually follows go or lead. If something goes astray, it gets lost or leaves the right path: the parcel went astray. To lead someone astray means to make them behave badly or to mislead them, often used about bad influences. It is somewhat literary, and it is not used before a noun."
+ },
+ "asymmetric": {
+  "mis": [
+   {
+    "w": "The two halves of the logo are unsymmetric.",
+    "r": "The two halves of the logo are asymmetric.",
+    "why": "The opposite of symmetric is asymmetric; unsymmetric is not the normal form."
+   },
+   {
+    "w": "The asymmetry shape of the building is striking.",
+    "r": "The asymmetric shape of the building is striking.",
+    "why": "Before a noun you need the adjective asymmetric; asymmetry is a noun."
+   }
+  ],
+  "u": "Asymmetric describes something with parts that do not match in size, shape or position. It is used in design, maths and science, and also in technical fields: asymmetric encryption uses two different keys, and asymmetric warfare describes a conflict between very unequal sides. Asymmetrical means the same and is more common in general writing. The noun is asymmetry."
+ },
+ "attachment": {
+  "mis": [
+   {
+    "w": "I attached the report in this email.",
+    "r": "I attached the report to this email.",
+    "why": "Attach takes to for the message the file is joined to, not in."
+   },
+   {
+    "w": "She has a strong attachment with her grandmother.",
+    "r": "She has a strong attachment to her grandmother.",
+    "why": "Attachment takes to, not with, for the person or thing you feel close to."
+   }
+  ],
+  "u": "Attachment has two everyday meanings. In email, it is a file sent with a message: please open the attachment. In relationships, it means a feeling of affection for someone or something, and takes to: a strong attachment to her hometown. In technical contexts, it is also a part that you fix onto a machine. The verb is attach."
+ },
+ "attainment": {
+  "mis": [
+   {
+    "w": "The attainment the goal took ten years.",
+    "r": "The attainment of the goal took ten years.",
+    "why": "Attainment needs of before the goal that is reached."
+   },
+   {
+    "w": "The attainment about English is high.",
+    "r": "Attainment in English is high.",
+    "why": "In education, attainment is followed by in for the subject."
+   }
+  ],
+  "u": "Attainment is the act of reaching a goal or the level you reach, especially through effort. It is common in formal and educational writing: educational attainment, the attainment of independence, attainment targets in schools. It is mostly uncountable. The verb is attain. Compared with achievement, it stresses the final reaching of a standard."
+ },
+ "attendance": {
+  "mis": [
+   {
+    "w": "The attendance of the meeting was low.",
+    "r": "Attendance at the meeting was low.",
+    "why": "Attendance takes at, not of, for the event."
+   },
+   {
+    "w": "My attendance to the class is perfect.",
+    "r": "My attendance at the class is perfect.",
+    "why": "Use at, not to, after attendance."
+   }
+  ],
+  "u": "Attendance means being present at an event or place, or the number of people who are present. It is normally uncountable and takes at: attendance at school is required. The phrase in attendance, formal, means present. Do not confuse it with attention. The person who attends is an attendee, and the verb is attend, which takes no preposition."
+ },
+ "automatically": {
+  "mis": [
+   {
+    "w": "The door opens automatic.",
+    "r": "The door opens automatically.",
+    "why": "A verb needs an adverb, so use automatically, not the adjective."
+   },
+   {
+    "w": "The bill is automatic paid every month.",
+    "r": "The bill is paid automatically every month.",
+    "why": "Automatic is an adjective; to describe how the verb happens you need the adverb automatically."
+   }
+  ],
+  "u": "Automatically describes something done by a machine or system without a person controlling it: the app updates automatically. It can also describe actions done without thinking, like automatically reaching for the phone, or results that follow without extra conditions: you are not automatically entitled to a refund. The adjective is automatic, and the verb is automate."
+ },
+ "axe": {
+  "mis": [
+   {
+    "w": "The woodcutter split the log with a axe.",
+    "r": "The woodcutter split the log with an axe.",
+    "why": "Axe begins with a vowel sound, so the article is an."
+   },
+   {
+    "w": "The company axed to cut 100 jobs.",
+    "r": "The company axed 100 jobs.",
+    "why": "As a verb, axe means to remove or end something and takes a direct object."
+   }
+  ],
+  "u": "An axe is a tool with a heavy blade on a handle, used to chop wood. British English spells it axe, while American English often uses ax, and both are correct. As a verb, it means to cancel or remove, especially in news: the programme was axed. The phrase an axe to grind means a selfish reason for being involved."
+ },
+ "beneath": {
+  "mis": [
+   {
+    "w": "The cat is beneath of the table.",
+    "r": "The cat is beneath the table.",
+    "why": "Beneath is a preposition and does not take of."
+   },
+   {
+    "w": "This job is beneath to me.",
+    "r": "This job is beneath me.",
+    "why": "Beneath means not worthy of; it takes a direct object without to."
+   }
+  ],
+  "u": "Beneath is a formal or literary preposition meaning under or lower than: the village lay beneath the hills. It is common in written English and also has figurative uses: beneath the calm surface, beneath his dignity, meaning too low for someone's standards. In everyday speech, under and below are more usual. It can also function as an adverb in poetic writing."
+ },
+ "berry": {
+  "mis": [
+   {
+    "w": "The berrys are sweet.",
+    "r": "The berries are sweet.",
+    "why": "Nouns ending in consonant plus y change y to ies in the plural."
+   },
+   {
+    "w": "I ate a berries.",
+    "r": "I ate a berry.",
+    "why": "A singular noun takes a, while berries is plural."
+   }
+  ],
+  "u": "A berry is a small, soft fruit without a stone, such as a strawberry or blueberry. Everyday English calls many of these berries, though botanists include tomatoes and bananas too. The plural is berries, spelled with ies. In cooking you will meet mixed berries, a berry smoothie and wild berries. Do not confuse it with bury."
+ },
+ "beside": {
+  "mis": [
+   {
+    "w": "Beside English, she speaks French.",
+    "r": "Besides English, she speaks French.",
+    "why": "Beside means next to; for in addition to, use besides."
+   },
+   {
+    "w": "He was very angry beside himself.",
+    "r": "He was beside himself with anger.",
+    "why": "The idiom beside himself is followed by with plus the emotion."
+   }
+  ],
+  "u": "Beside means at the side of someone or something: sit beside me. It also appears in idioms: beside the point means irrelevant, and beside oneself means extremely upset or excited. Learners often mix beside with besides, which means in addition to or apart from. The extra s changes the meaning completely."
+ },
+ "besides": {
+  "mis": [
+   {
+    "w": "I sat besides my friend.",
+    "r": "I sat beside my friend.",
+    "why": "For physical position, use beside; besides means in addition to."
+   },
+   {
+    "w": "Besides of the cost, it is slow.",
+    "r": "Besides the cost, it is slow.",
+    "why": "Besides is a preposition and takes a direct object, without of."
+   }
+  ],
+  "u": "Besides has two roles. As a preposition it means in addition to or other than: besides English, she speaks Thai. As an adverb, it adds another reason, often at the start of a sentence: I don't want to go; besides, it's raining. The second use sounds informal and conversational. Do not mix it up with beside, which is about position."
+ },
+ "bet": {
+  "mis": [
+   {
+    "w": "I betted five dollars on the horse.",
+    "r": "I bet five dollars on the horse.",
+    "why": "Bet is irregular: bet, bet, bet, so betted is wrong."
+   },
+   {
+    "w": "She bet to win the game.",
+    "r": "She bet on winning the game.",
+    "why": "Bet takes on before what you gamble on, not to."
+   }
+  ],
+  "u": "Bet is both a verb and a noun, and the past form is also bet. You bet money on something or on someone: he bet ten dollars on the team. In casual talk, I bet means I am sure: I bet she forgot. It can also describe a risk: a safe bet. Do not add ed."
+ },
+ "betrayal": {
+  "mis": [
+   {
+    "w": "He felt betrayal by his friend.",
+    "r": "He felt betrayed by his friend.",
+    "why": "Use the participle betrayed to say how he felt; betrayal is a noun."
+   },
+   {
+    "w": "The betrayal to the country was terrible.",
+    "r": "The betrayal of the country was terrible.",
+    "why": "Betrayal takes of for the person or thing that is betrayed."
+   }
+  ],
+  "u": "Betrayal is the act of being disloyal to someone who trusts you, such as breaking a promise or revealing a secret. It is uncountable when general (a sense of betrayal) and countable when it names a single act: a shocking betrayal. Use of for the victim: betrayal of trust. The verb is betray, and the adjective is betrayed."
+ },
+ "bid": {
+  "mis": [
+   {
+    "w": "He made a bid to the house of 200,000 dollars.",
+    "r": "He made a bid of 200,000 dollars for the house.",
+    "why": "A bid takes of for the amount and for for the thing you want to buy."
+   },
+   {
+    "w": "The firm bidded for the contract.",
+    "r": "The firm bid for the contract.",
+    "why": "Bid is irregular: bid, bid, bid."
+   }
+  ],
+  "u": "A bid is an offer to pay a certain price, especially at an auction or for a contract: the winning bid. It can also mean an attempt to get something: a bid for power, a bid to win. The verb is bid, with the same past form. Choose bid for money and competition, and tender for formal contract offers in business."
+ },
+ "bind": {
+  "mis": [
+   {
+    "w": "The rope binded his hands.",
+    "r": "The rope bound his hands.",
+    "why": "Bind is irregular: bind, bound, bound."
+   },
+   {
+    "w": "The contract is bind for all members.",
+    "r": "The contract is binding on all members.",
+    "why": "The adjective binding is needed, and it takes on for those who must obey."
+   }
+  ],
+  "u": "Bind has a physical sense, to tie things together firmly, and a figurative one, to force someone to obey: the rules bind all members. The forms are bind, bound, bound. The adjective binding means legally required: a binding agreement. The noun a bind means an annoying situation. Be careful with bound, since it also has other meanings."
+ },
+ "blame": {
+  "mis": [
+   {
+    "w": "They blamed him of the mistake.",
+    "r": "They blamed him for the mistake.",
+    "why": "Blame takes for before the thing that went wrong."
+   },
+   {
+    "w": "He blamed the accident to the weather.",
+    "r": "He blamed the weather for the accident.",
+    "why": "Use blame + person/thing + for, or blame something on someone; to is wrong."
+   }
+  ],
+  "u": "Blame means to say that someone or something is responsible for something bad. It has two patterns: blame someone for something, or blame something on someone: she blamed the delay on traffic. As a noun it is uncountable: take the blame. The phrase to blame is used after be: who is to blame? It is milder than accuse."
+ },
+ "blaze": {
+  "mis": [
+   {
+    "w": "The blaze were big.",
+    "r": "The blaze was big.",
+    "why": "Blaze is singular here, so it takes was."
+   },
+   {
+    "w": "The firemen fought the blaze of the small candle.",
+    "r": "The firefighters fought the blaze in the warehouse.",
+    "why": "Blaze means a large, fierce fire, not a small candle flame."
+   }
+  ],
+  "u": "A blaze is a large, fast-burning fire that gives off bright light: firefighters tackled the blaze. It is a noun and a verb, as in the fire blazed. Common patterns are a blaze broke out and a raging blaze. Figuratively, in a blaze of glory means with great success or attention. Compared with fire, blaze stresses intensity and size."
+ },
+ "bless": {
+  "mis": [
+   {
+    "w": "When he sneezed, I said him bless you.",
+    "r": "When he sneezed, I said bless you.",
+    "why": "Bless you is a fixed phrase said directly, and it is not used with said him."
+   },
+   {
+    "w": "I was blessed to have a good family.",
+    "r": "I was blessed with a good family.",
+    "why": "Be blessed takes with before the good thing you have."
+   }
+  ],
+  "u": "Bless means to ask a god to protect someone, or to make something holy. It is also used in everyday talk: bless you! is said after a sneeze, and God bless you is a kind wish. The adjective blessed is usually pronounced with two syllables when it means holy. The phrase be blessed with means to be lucky to have something good."
+ }
+}

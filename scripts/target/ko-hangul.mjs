@@ -198,7 +198,8 @@ const stemOf = w => { const s = String(w || '').normalize('NFC'); if (!/다$/.te
 export function conjShape(w, cls) {
   let st; try { st = stemOf(w); } catch { return false; }
   const x = split([...st].pop()); if (!x) return false;
-  return ({ reg: true, '하': /하$/.test(st), 'ㅂ': x.t === 'ㅂ', 'ㄷ': x.t === 'ㄷ', 'ㅅ': x.t === 'ㅅ', 'ㅎ': x.t === 'ㅎ' && st !== '좋', '르': /.르$/.test(st), '러': /르$/.test(st), '으': x.v === 'ㅡ' && !x.t && !/르$/.test(st), 'ㄹ': x.t === 'ㄹ', '우': st === '푸', '이': st === '이' || st === '아니' })[cls] === true;
+  return ({ reg: !(x.t === 'ㄹ' || (x.v === 'ㅡ' && !x.t && !/르$/.test(st))), // ㄹ-cuối (밀다, 팔다) và ㅡ-lược (끄다, 아프다) KHÔNG bao giờ reg – cổng bắt lớp AI gán sai
+     '하': /하$/.test(st), 'ㅂ': x.t === 'ㅂ', 'ㄷ': x.t === 'ㄷ', 'ㅅ': x.t === 'ㅅ', 'ㅎ': x.t === 'ㅎ' && st !== '좋', '르': /.르$/.test(st), '러': /르$/.test(st), '으': x.v === 'ㅡ' && !x.t && !/르$/.test(st), 'ㄹ': x.t === 'ㄹ', '우': st === '푸', '이': st === '이' || st === '아니' })[cls] === true;
 }
 const BRIGHT = new Set(['ㅏ', 'ㅗ', 'ㅑ']); // ㅏ ㅗ (và ㅑ: 얇아) → 아; còn lại → 어
 const CONTR = { 'ㅏ': 'ㅏ', 'ㅓ': 'ㅓ', 'ㅕ': 'ㅕ', 'ㅐ': 'ㅐ', 'ㅔ': 'ㅔ', 'ㅗ': 'ㅘ', 'ㅜ': 'ㅝ', 'ㅣ': 'ㅕ', 'ㅚ': 'ㅙ' };
@@ -222,7 +223,7 @@ function inf(w, cls) {
   }
 }
 function reg(st) {
-  if (st === '두') return '두어'; // 두다: không rút ㅜ+ㅓ → 뒀 (Wiktionary/chuẩn: 두었어요)
+  if (st === '두' || st === '바꾸') return st + '어'; // 두다: không rút ㅜ+ㅓ → 뒀 (Wiktionary/chuẩn: 두었어요)
   const a = [...st], x = split(a[a.length - 1]), head = a.slice(0, -1).join('');
   const v = BRIGHT.has(x.v) ? 'ㅏ' : 'ㅓ';
   if (x.t) return add(st, v);

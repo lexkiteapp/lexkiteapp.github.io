@@ -7,17 +7,17 @@
    "score": 97.3,
    "crit": {
     "a": 99.7,
-    "b": 99.1,
+    "b": 99.4,
     "c": 99.8,
-    "d": 96.6,
+    "d": 96.5,
     "e": 100,
     "f": 99.6,
-    "g": 92.1,
+    "g": 92.3,
     "h": 100,
     "i": 97.4,
     "j": 100,
     "k": 100,
-    "l": 74.2
+    "l": 72.7
    }
   },
   "path": {
@@ -133,7 +133,7 @@
    "id": "present-perfect",
    "title": "Thì hiện tại hoàn thành",
    "level": "B1",
-   "score": 98.2,
+   "score": 97.6,
    "crit": {
     "a": 1,
     "b": 1,
@@ -141,15 +141,15 @@
     "d": 1,
     "e": 1,
     "f": 1,
-    "g": 0.93,
+    "g": 0.94,
     "h": 1,
     "i": 1,
     "j": 1,
     "k": 1,
-    "l": 0.76
+    "l": 0.57
    },
    "fix": [
-    "thời lượng ≈ 19′ (khung 6–15′)"
+    "thời lượng ≈ 21′ (khung 6–15′)"
    ]
   },
   {
@@ -280,7 +280,31 @@
    "id": "future-forms",
    "title": "Diễn đạt tương lai: will, be going to, hiện tại tiếp diễn",
    "level": "B1",
-   "score": 98.7,
+   "score": 98.2,
+   "crit": {
+    "a": 1,
+    "b": 1,
+    "c": 1,
+    "d": 1,
+    "e": 1,
+    "f": 1,
+    "g": 0.95,
+    "h": 1,
+    "i": 1,
+    "j": 1,
+    "k": 1,
+    "l": 0.69
+   },
+   "fix": [
+    "thời lượng ≈ 20′ (khung 6–15′)"
+   ]
+  },
+  {
+   "area": "grammar",
+   "id": "future-continuous-perfect",
+   "title": "Tương lai tiếp diễn & tương lai hoàn thành",
+   "level": "B2",
+   "score": 98.9,
    "crit": {
     "a": 1,
     "b": 1,
@@ -293,34 +317,9 @@
     "i": 1,
     "j": 1,
     "k": 1,
-    "l": 0.87
-   },
-   "fix": [
-    "thời lượng ≈ 17′ (khung 6–15′)"
-   ]
-  },
-  {
-   "area": "grammar",
-   "id": "future-continuous-perfect",
-   "title": "Tương lai tiếp diễn & tương lai hoàn thành",
-   "level": "B2",
-   "score": 95.6,
-   "crit": {
-    "a": 1,
-    "b": 0.67,
-    "c": 1,
-    "d": 1,
-    "e": 1,
-    "f": 1,
-    "g": 0.94,
-    "h": 1,
-    "i": 1,
-    "j": 1,
-    "k": 1,
     "l": 0.91
    },
    "fix": [
-    "lặp lại: cấu trúc chỉ quay lại ở 2 bài khác (cần ≥ 3)",
     "thời lượng ≈ 16′ (khung 6–15′)"
    ]
   },
@@ -473,7 +472,7 @@
    "id": "passive-voice",
    "title": "Câu bị động",
    "level": "B1",
-   "score": 96,
+   "score": 95.9,
    "crit": {
     "a": 1,
     "b": 1,
@@ -481,16 +480,16 @@
     "d": 1,
     "e": 1,
     "f": 1,
-    "g": 0.78,
+    "g": 0.82,
     "h": 1,
     "i": 1,
     "j": 1,
     "k": 1,
-    "l": 0.68
+    "l": 0.49
    },
    "fix": [
-    "phản hồi: 13/29 giải thích chưa cụ thể",
-    "thời lượng ≈ 20′ (khung 6–15′)"
+    "phản hồi: 13/37 giải thích chưa cụ thể",
+    "thời lượng ≈ 23′ (khung 6–15′)"
    ]
   },
   {
@@ -522,23 +521,23 @@
    "id": "conditionals-0-1",
    "title": "Câu điều kiện loại 0 và loại 1",
    "level": "A2",
-   "score": 99.2,
+   "score": 97.5,
    "crit": {
     "a": 1,
     "b": 1,
     "c": 1,
-    "d": 1,
+    "d": 0.89,
     "e": 1,
     "f": 1,
-    "g": 0.96,
+    "g": 0.97,
     "h": 1,
     "i": 1,
     "j": 1,
     "k": 1,
-    "l": 0.93
+    "l": 0.74
    },
    "fix": [
-    "thời lượng ≈ 16′ (khung 6–15′)"
+    "thời lượng ≈ 19′ (khung 6–15′)"
    ]
   },
   {
@@ -621,7 +620,7 @@
    "id": "gerund-infinitive",
    "title": "Danh động từ và động từ nguyên mẫu có to",
    "level": "B1",
-   "score": 97.6,
+   "score": 97.1,
    "crit": {
     "a": 1,
     "b": 1,
@@ -629,15 +628,15 @@
     "d": 1,
     "e": 1,
     "f": 1,
-    "g": 0.91,
+    "g": 0.93,
     "h": 1,
     "i": 1,
     "j": 1,
     "k": 1,
-    "l": 0.66
+    "l": 0.47
    },
    "fix": [
-    "thời lượng ≈ 20′ (khung 6–15′)"
+    "thời lượng ≈ 23′ (khung 6–15′)"
    ]
   },
   {
@@ -645,23 +644,23 @@
    "id": "articles",
    "title": "Mạo từ a/an/the và không mạo từ",
    "level": "A2",
-   "score": 97.1,
+   "score": 96.5,
    "crit": {
     "a": 1,
     "b": 1,
     "c": 1,
-    "d": 0.84,
+    "d": 0.83,
     "e": 1,
     "f": 1,
-    "g": 0.96,
+    "g": 0.97,
     "h": 1,
     "i": 1,
     "j": 1,
     "k": 1,
-    "l": 0.81
+    "l": 0.63
    },
    "fix": [
-    "thời lượng ≈ 18′ (khung 6–15′)"
+    "thời lượng ≈ 21′ (khung 6–15′)"
    ]
   },
   {
@@ -720,7 +719,7 @@
    "id": "comparatives-superlatives",
    "title": "So sánh hơn & so sánh nhất",
    "level": "B1",
-   "score": 97,
+   "score": 96.7,
    "crit": {
     "a": 1,
     "b": 1,
@@ -728,16 +727,16 @@
     "d": 1,
     "e": 1,
     "f": 1,
-    "g": 0.86,
+    "g": 0.89,
     "h": 1,
     "i": 1,
     "j": 1,
     "k": 1,
-    "l": 0.69
+    "l": 0.5
    },
    "fix": [
-    "phản hồi: 8/28 giải thích chưa cụ thể",
-    "thời lượng ≈ 20′ (khung 6–15′)"
+    "phản hồi: 8/36 giải thích chưa cụ thể",
+    "thời lượng ≈ 22′ (khung 6–15′)"
    ]
   },
   {
@@ -795,7 +794,7 @@
    "id": "relative-clauses",
    "title": "Mệnh đề quan hệ",
    "level": "B1",
-   "score": 98,
+   "score": 97.6,
    "crit": {
     "a": 1,
     "b": 1,
@@ -803,15 +802,15 @@
     "d": 1,
     "e": 1,
     "f": 1,
-    "g": 0.9,
+    "g": 0.93,
     "h": 1,
     "i": 1,
     "j": 1,
     "k": 1,
-    "l": 0.8
+    "l": 0.61
    },
    "fix": [
-    "thời lượng ≈ 18′ (khung 6–15′)"
+    "thời lượng ≈ 21′ (khung 6–15′)"
    ]
   },
   {
@@ -1581,7 +1580,7 @@
    "id": "participle-clauses",
    "title": "Mệnh đề phân từ",
    "level": "B2",
-   "score": 97.1,
+   "score": 96.5,
    "crit": {
     "a": 1,
     "b": 1,
@@ -1589,15 +1588,15 @@
     "d": 1,
     "e": 1,
     "f": 1,
-    "g": 0.95,
+    "g": 0.96,
     "h": 1,
     "i": 1,
     "j": 1,
     "k": 1,
-    "l": 0.42
+    "l": 0.23
    },
    "fix": [
-    "thời lượng ≈ 24′ (khung 6–15′)"
+    "thời lượng ≈ 26′ (khung 6–15′)"
    ]
   },
   {

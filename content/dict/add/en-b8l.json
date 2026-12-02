@@ -1,0 +1,752 @@
+{
+ "bloody": {
+  "mis": [
+   {
+    "w": "He had a blood nose after the fight.",
+    "r": "He had a bloody nose after the fight.",
+    "why": "Blood is a noun; before another noun the adjective bloody is needed."
+   },
+   {
+    "w": "Her hands were bloody by blood.",
+    "r": "Her hands were covered in blood.",
+    "why": "Bloody already means covered with blood, so adding by blood is wrong; use covered in blood instead."
+   }
+  ],
+  "u": "In the literal sense, bloody describes something stained or streaked with blood: a bloody nose, bloody bandages, a bloody fight. It also describes violent events such as a bloody war. Be careful in British English, where bloody is also a mild swear word used for emphasis, as in 'bloody awful'. Avoid that use in formal writing or with strangers."
+ },
+ "boost": {
+  "mis": [
+   {
+    "w": "The new ad boosted up our sales.",
+    "r": "The new ad boosted our sales.",
+    "why": "Boost is a transitive verb and does not take the particle up."
+   },
+   {
+    "w": "Eating well can boost to your energy.",
+    "r": "Eating well can boost your energy.",
+    "why": "Boost takes a direct object with no preposition after it."
+   }
+  ],
+  "u": "Use boost when something helps a thing grow stronger or rise faster: boost sales, boost morale, boost your energy. It takes a direct object without any preposition. It is also a noun, as in a boost in confidence or a boost to the economy, where the noun pairs with in or to. Compared with increase, boost suggests an active push that gives extra power."
+ },
+ "breast": {
+  "mis": [
+   {
+    "w": "I ordered a chicken breasts with rice.",
+    "r": "I ordered a chicken breast with rice.",
+    "why": "Chicken breast as a cut of meat is singular when you mean one piece."
+   },
+   {
+    "w": "She put her wallet in her breast of the jacket.",
+    "r": "She put her wallet in the breast pocket of her jacket.",
+    "why": "The correct compound is breast pocket; breast alone cannot replace it."
+   }
+  ],
+  "u": "Breast refers to the front of the chest, especially one of the two milk-producing organs of a woman. In medical contexts it appears in breast cancer, breast milk and breastfeeding. In cooking it means the chest meat of a bird: chicken breast, turkey breast. For the general chest area of a person, chest is the usual word; breast sounds clinical or literary there. The compound breast pocket is common in fashion."
+ },
+ "breath": {
+  "mis": [
+   {
+    "w": "Take a deep breathe before you start.",
+    "r": "Take a deep breath before you start.",
+    "why": "Breath is the noun; breathe with a final e is the verb."
+   },
+   {
+    "w": "I ran so fast that I was out of the breath.",
+    "r": "I ran so fast that I was out of breath.",
+    "why": "The fixed phrase out of breath has no article."
+   }
+  ],
+  "u": "A breath is a single intake or release of air: take a deep breath, hold your breath, a short breath. It is pronounced with a short vowel and a voiceless th, while the verb breathe has a long vowel and a voiced th. Common fixed phrases include out of breath, catch your breath, bad breath and under your breath, meaning in a very quiet voice."
+ },
+ "briefly": {
+  "mis": [
+   {
+    "w": "Can you explain me briefly the plan?",
+    "r": "Can you briefly explain the plan to me?",
+    "why": "Explain needs its object first and takes to for the person, so the adverb goes before the verb."
+   },
+   {
+    "w": "He stayed there brief and then left.",
+    "r": "He stayed there briefly and then left.",
+    "why": "Briefly is an adverb and must modify the verb stayed; brief is an adjective."
+   }
+  ],
+  "u": "Briefly has two senses: for a short time (she paused briefly) and in few words (briefly, the plan failed). In the second sense it often opens a sentence as a discourse marker, similar to in short. It commonly sits before the verb it modifies: briefly explain, briefly mention. Do not confuse it with shortly, which usually means soon."
+ },
+ "broad": {
+  "mis": [
+   {
+    "w": "The river is very broad of ten meters.",
+    "r": "The river is ten meters wide.",
+    "why": "When you give an exact measurement, wide is used, not broad, and no of is needed."
+   },
+   {
+    "w": "We sell a broad of products.",
+    "r": "We sell a broad range of products.",
+    "why": "Broad is an adjective and must be followed by a noun such as range."
+   }
+  ],
+  "u": "Broad means wide in a general or impressive way, and also covering many things. It collocates with range, spectrum, agreement, support, outline and smile: a broad range of options, in broad terms. For exact measurements use wide: a road ten meters wide. Broad also carries the idea of not being detailed, as in a broad outline or broad daylight, meaning fully visible."
+ },
+ "bunch": {
+  "mis": [
+   {
+    "w": "I bought two bunch of bananas.",
+    "r": "I bought two bunches of bananas.",
+    "why": "Bunch is a countable noun, so the plural is bunches."
+   },
+   {
+    "w": "A bunch of kids was playing outside.",
+    "r": "A bunch of kids were playing outside.",
+    "why": "After a bunch of plus a plural noun, the verb usually agrees with the plural noun."
+   }
+  ],
+  "u": "A bunch is a set of things growing or tied together, such as flowers, grapes or keys. In casual speech, a bunch of means quite a lot of, and a bunch of people simply means a group. Informally, thanks a bunch can be friendly or sarcastic depending on tone. As a verb, bunch up means to gather tightly together."
+ },
+ "cancel": {
+  "mis": [
+   {
+    "w": "The concert was cancelled to next Friday.",
+    "r": "The concert was postponed to next Friday.",
+    "why": "Cancel means it will not happen at all; to move an event to a later date you postpone it."
+   },
+   {
+    "w": "I want to cancel to my booking.",
+    "r": "I want to cancel my booking.",
+    "why": "Cancel is transitive and takes its object directly without to."
+   }
+  ],
+  "u": "Cancel means to decide that a planned event, order or service will not happen or continue: cancel a flight, cancel a subscription, cancel an appointment. It takes a direct object and no preposition. Do not use it for delaying; that is postpone. The noun is cancellation, spelled with a double l. American English also writes canceled and canceling, with one l."
+ },
+ "chase": {
+  "mis": [
+   {
+    "w": "The dog chased to the cat.",
+    "r": "The dog chased the cat.",
+    "why": "Chase is transitive and does not take to."
+   },
+   {
+    "w": "The police chased after to the robber.",
+    "r": "The police chased the robber.",
+    "why": "Say chase someone or chase after someone, never add to."
+   }
+  ],
+  "u": "Chase means to run after someone or something in order to catch them: the police chased the car. You can say chase someone or chase after someone with almost the same meaning. Figuratively, you chase a dream, chase a deadline or chase money. As a noun, it appears in car chase and in the idiom cut to the chase, meaning to get to the main point."
+ },
+ "cheek": {
+  "mis": [
+   {
+    "w": "She kissed him on his cheeks.",
+    "r": "She kissed him on the cheek.",
+    "why": "For a single kiss on one side of the face, use the singular the cheek."
+   },
+   {
+    "w": "The baby has chubby cheek.",
+    "r": "The baby has chubby cheeks.",
+    "why": "A person has two cheeks, so the general description uses the plural cheeks."
+   }
+  ],
+  "u": "Cheek is the soft part of the face on either side of the nose and mouth. People kiss someone on the cheek, and cheeks turn red from cold or embarrassment. In British English, cheek is also uncountable and means rude boldness: what a cheek! Learners should not confuse this with the body part when a sentence is about manners."
+ },
+ "cherry": {
+  "mis": [
+   {
+    "w": "I ate five cherries and it were sweet.",
+    "r": "I ate five cherries and they were sweet.",
+    "why": "Cherries is plural, so the pronoun must be they and the verb were."
+   },
+   {
+    "w": "Japan is famous for its cherries flowers.",
+    "r": "Japan is famous for its cherry blossoms.",
+    "why": "A noun used as a modifier stays singular: cherry blossom, and the tree flowers are called blossoms."
+   }
+  ],
+  "u": "A cherry is a small round fruit, usually red, with a single hard stone. The plural changes y to ies: cherries. As a modifier it stays singular: cherry pie, cherry tomato, cherry blossom. The cherry on top is the final pleasing extra. Cherry-picking means choosing only the best items, often in an unfair way, such as using only data that supports your argument."
+ },
+ "chief": {
+  "mis": [
+   {
+    "w": "The chiefest reason is the cost.",
+    "r": "The chief reason is the cost.",
+    "why": "Chief already means most important, so it has no comparative or superlative form."
+   },
+   {
+    "w": "Money is the most chief problem.",
+    "r": "Money is the chief problem.",
+    "why": "Do not add most before chief because the meaning of most is already inside it."
+   }
+  ],
+  "u": "As an adjective, chief means most important or highest in rank, and it normally comes before a noun: the chief reason, chief executive, chief engineer. It cannot be modified by very or most. As a noun it means a leader, as in a police chief or tribal chief. The adverb chiefly means mainly. In job titles it often forms a C-suite role, such as chief financial officer."
+ },
+ "chimney": {
+  "mis": [
+   {
+    "w": "Smoke came out of the chimney of the fire.",
+    "r": "Smoke came out of the chimney.",
+    "why": "The chimney is the pipe itself, so of the fire is unnatural."
+   },
+   {
+    "w": "Santa came into the house by the chimney.",
+    "r": "Santa came into the house down the chimney.",
+    "why": "Use down the chimney for movement along the flue, not by."
+   }
+  ],
+  "u": "A chimney is the vertical structure that carries smoke or gas from a fireplace, stove or furnace up and out of a building. The plural is chimneys, not chimnies. Common phrases include chimney sweep, the person who cleans it, and chimney pot, the clay pipe on top. Factory chimneys are often called smokestacks, especially in American English."
+ },
+ "clam": {
+  "mis": [
+   {
+    "w": "We ate a clams chowder at the pier.",
+    "r": "We ate clam chowder at the pier.",
+    "why": "A noun used as a modifier stays singular, and chowder is uncountable here so it takes no a."
+   },
+   {
+    "w": "She is as happy as a clamp.",
+    "r": "She is as happy as a clam.",
+    "why": "The idiom uses clam; clamp is a different word for a holding tool."
+   }
+  ],
+  "u": "A clam is a shellfish with two hinged shells that lives buried in sand or mud and is eaten as seafood. People dig for clams on beaches and make clam chowder, a creamy soup. The idiom happy as a clam means very content. The verb clam up means suddenly stop talking, especially when asked something uncomfortable."
+ },
+ "commitment": {
+  "mis": [
+   {
+    "w": "She has a strong commitment for her work.",
+    "r": "She has a strong commitment to her work.",
+    "why": "Commitment takes the preposition to, not for."
+   },
+   {
+    "w": "I cannot join because I have many commitment this week.",
+    "r": "I cannot join because I have many commitments this week.",
+    "why": "In the sense of duties and obligations, commitment is countable and needs the plural."
+   }
+  ],
+  "u": "Commitment can mean dedication to a cause, relationship or job, or a duty that takes your time. It is followed by to: commitment to quality, a commitment to do something. In the second sense it is countable and usually plural: family commitments, work commitments. Make a commitment and honor a commitment are natural collocations."
+ },
+ "committee": {
+  "mis": [
+   {
+    "w": "He is member of the committee in our school.",
+    "r": "He is a member of the committee at our school.",
+    "why": "A singular noun like member needs an article, and a school is a place so at is natural."
+   },
+   {
+    "w": "The committee did a decision yesterday.",
+    "r": "The committee made a decision yesterday.",
+    "why": "The natural collocation is make a decision, not do a decision."
+   }
+  ],
+  "u": "A committee is a group chosen to study, plan or decide something for a larger organization. Prepositions: serve on a committee, a member of the committee, chair a committee. The spelling has double m, double t and double e: committee. In American English it usually takes a singular verb; British English may use a plural verb when members act individually."
+ },
+ "concise": {
+  "mis": [
+   {
+    "w": "Please be concisely in your answer.",
+    "r": "Please be concise in your answer.",
+    "why": "After be you need an adjective, concise, not the adverb concisely."
+   },
+   {
+    "w": "This essay is too concise and long.",
+    "r": "This essay is too long and wordy.",
+    "why": "Concise means short and clear, so it cannot describe something long."
+   }
+  ],
+  "u": "Concise describes writing or speech that gives all the needed information in few words. It is a positive word: a concise report, concise instructions. Be concise, keep it concise and clear and concise are common. Brief says that something is short, while concise also says that nothing important is missing. The opposite is wordy or verbose."
+ },
+ "consistent": {
+  "mis": [
+   {
+    "w": "His story is not consistent to the facts.",
+    "r": "His story is not consistent with the facts.",
+    "why": "The correct preposition after consistent is with."
+   },
+   {
+    "w": "She is a consist student.",
+    "r": "She is a consistent student.",
+    "why": "Consist is a verb; the adjective form is consistent."
+   }
+  ],
+  "u": "Consistent means staying the same over time or agreeing with something else. For the second sense use with: consistent with the evidence, behavior consistent with the rules. For the first, think of results, quality, or performance: consistent growth. The noun is consistency, and the opposite is inconsistent. Do not confuse it with persistent, which means refusing to give up."
+ },
+ "constraint": {
+  "mis": [
+   {
+    "w": "We have a time constraint of finish this.",
+    "r": "We have a time constraint on finishing this.",
+    "why": "After constraint use on plus an -ing form, not of plus a bare verb."
+   },
+   {
+    "w": "Budget constraint make it hard.",
+    "r": "Budget constraints make it hard.",
+    "why": "Constraints in this sense is countable and plural, so the verb make agrees."
+   }
+  ],
+  "u": "A constraint is something that limits what you can do, such as money, time or rules. It is usually countable: budget constraints, time constraints, legal constraints. Typical patterns are a constraint on something, work under constraints, and impose or remove constraints. It is more formal than limit and more neutral than restraint, which often suggests self-control."
+ },
+ "convention": {
+  "mis": [
+   {
+    "w": "I will participate to the convention next week.",
+    "r": "I will attend the convention next week.",
+    "why": "Attend takes a direct object, and participate would need in."
+   },
+   {
+    "w": "Social convention is different in every country.",
+    "r": "Social conventions are different in every country.",
+    "why": "When it means customs, convention is countable and plural here."
+   }
+  ],
+  "u": "Convention has two main senses. One is a large formal gathering: a political party convention, a fan convention, attend a convention. The other is an accepted custom or rule: social conventions, break with convention. A convention center is the venue for such events. In writing, conventions also means usual rules of style. Do not confuse it with convenience."
+ },
+ "conventional": {
+  "mis": [
+   {
+    "w": "This is a very conventionally idea.",
+    "r": "This is a very conventional idea.",
+    "why": "A noun needs an adjective before it, not the adverb conventionally."
+   },
+   {
+    "w": "It is a convention way of cooking rice.",
+    "r": "It is a conventional way of cooking rice.",
+    "why": "Before a noun you need the adjective conventional; convention is a noun."
+   }
+  ],
+  "u": "Conventional means following the usual, accepted way of doing things: conventional wisdom, conventional medicine, a conventional wedding. It can be neutral or slightly negative, implying a lack of imagination. In war and energy it contrasts with nuclear: conventional weapons, conventional power. The opposite is unconventional. The adverb is conventionally."
+ },
+ "county": {
+  "mis": [
+   {
+    "w": "I live in a county in Ho Chi Minh City.",
+    "r": "I live in a district of Ho Chi Minh City.",
+    "why": "County is an administrative area in countries such as the US and UK, not a division of a Vietnamese city."
+   },
+   {
+    "w": "She lives in Orange county, California.",
+    "r": "She lives in Orange County, California.",
+    "why": "In a proper name such as Orange County, the word County is capitalised."
+   }
+  ],
+  "u": "A county is an administrative region within a state or country, with its own local government. In the United States it is the division below a state, and in Britain and Ireland it is a traditional region like Kent. Typical phrases: county fair, county council, county line, county seat, which is the town where the government sits. In Vietnam, the closest equivalent to county is a district."
+ },
+ "crack": {
+  "mis": [
+   {
+    "w": "There is a crack on the wall.",
+    "r": "There is a crack in the wall.",
+    "why": "A crack that goes into the material is described with in, not on."
+   },
+   {
+    "w": "The cup has a crack, so it is broken into pieces.",
+    "r": "The cup has a crack, but it is still in one piece.",
+    "why": "A crack is a line where something has started to break, so it is not yet in pieces."
+   }
+  ],
+  "u": "As a noun, a crack is a thin line where something has begun to break, as in a crack in the wall or a hairline crack. The preposition is in: a crack in the glass. It can also mean a narrow gap, such as a crack in the door, and a sharp sound, such as the crack of a whip. The crack of dawn means the first light of the day."
+ },
+ "crash": {
+  "mis": [
+   {
+    "w": "I was in a car crash and the car was crashed.",
+    "r": "I was in a car crash, and the car was wrecked.",
+    "why": "Do not repeat crash in two forms; use wrecked for the damage."
+   },
+   {
+    "w": "There was a crash between two cars.",
+    "r": "There was a collision between two cars.",
+    "why": "Crash is common, but between two moving things collision is the more natural word."
+   }
+  ],
+  "u": "As a noun, a crash is an accident in which a vehicle hits something, or a sudden loud noise. It is the usual word for car, plane and train accidents: a plane crash, a fatal crash. The prepositions are in a crash and a crash into. In computing and finance a crash is a sudden failure or fall: a system crash, a stock market crash."
+ },
+ "create": {
+  "mis": [
+   {
+    "w": "She created a new company of her own idea.",
+    "r": "She created a new company from her own idea.",
+    "why": "Create from an idea uses from, not of."
+   },
+   {
+    "w": "The app allows you to create a account easily.",
+    "r": "The app allows you to create an account easily.",
+    "why": "Account starts with a vowel sound, so the article must be an."
+   }
+  ],
+  "u": "Create means to make something new exist, whether physical, digital or abstract: create jobs, create a profile, create a problem, create a sense of urgency. It is transitive and takes a direct object. It is more formal and more deliberate than make. Related forms: creative is the adjective, creation is the noun, and creator is the person."
+ },
+ "creation": {
+  "mis": [
+   {
+    "w": "The creation of a new jobs is important.",
+    "r": "The creation of new jobs is important.",
+    "why": "Jobs is plural, so it cannot follow the singular article a."
+   },
+   {
+    "w": "Creation the website took me two weeks.",
+    "r": "Creating the website took me two weeks.",
+    "why": "A subject needs a gerund or a noun with an article; a bare noun with a direct object does not work."
+   }
+  ],
+  "u": "Creation is the act or process of making something new: the creation of jobs, the creation of a company. It can also be the thing created, as in her latest creation. In religious contexts it means the beginning of the world, and a creation story explains how it began. The noun usually takes the preposition of to name what is created."
+ },
+ "critic": {
+  "mis": [
+   {
+    "w": "Critic of the film wrote that it was boring.",
+    "r": "A critic of the film wrote that it was boring.",
+    "why": "A singular countable noun needs an article."
+   },
+   {
+    "w": "He is a famous critique in the city.",
+    "r": "He is a famous critic in the city.",
+    "why": "Critique is a piece of writing; the person is a critic."
+   }
+  ],
+  "u": "A critic is someone who gives professional opinions about books, films, music or other art, as in a film critic. It can also mean a person who finds fault: critics of the plan. Pronounce it with stress on the first syllable. Do not confuse critic with critique, which is the written assessment itself, or with criticism, the act of pointing out faults."
+ },
+ "criticism": {
+  "mis": [
+   {
+    "w": "He received many criticisms about his work.",
+    "r": "He received a lot of criticism for his work.",
+    "why": "Criticism is usually uncountable here, and the reason takes for."
+   },
+   {
+    "w": "I don't mind your criticism to me.",
+    "r": "I don't mind your criticism of me.",
+    "why": "Criticism is followed by of the target."
+   }
+  ],
+  "u": "Criticism is the act of saying what you think is wrong: harsh criticism, fair criticism, constructive criticism. It is normally uncountable, so avoid a plural. Take a pattern criticism of someone or something, and criticism for doing something. It can also mean the professional study of arts, as in literary criticism, where it is neutral."
+ },
+ "criticize": {
+  "mis": [
+   {
+    "w": "They criticized him about being late.",
+    "r": "They criticized him for being late.",
+    "why": "Criticize takes for before the reason."
+   },
+   {
+    "w": "Don't criticize to others.",
+    "r": "Don't criticize others.",
+    "why": "Criticize is transitive and takes the person directly."
+   }
+  ],
+  "u": "To criticize is to say what is bad or wrong about someone or something. The standard pattern is criticize someone for something: she criticized him for his attitude. It can also be used without a reason: critics criticized the plan. British English also spells it criticise. Use evaluate if you mean to give balanced judgment."
+ },
+ "damn": {
+  "mis": [
+   {
+    "w": "Damn! I forgot my keys and I am sad.",
+    "r": "Damn! I forgot my keys.",
+    "why": "Damn expresses anger or annoyance, and sad does not match that tone."
+   },
+   {
+    "w": "Dear Sir, damn, the delivery will be late.",
+    "r": "Dear Sir, unfortunately the delivery will be late.",
+    "why": "Damn is impolite and out of place in a formal email."
+   }
+  ],
+  "u": "Damn is an interjection used when you are angry or frustrated, as in Damn, I missed the bus. It is impolite and is best avoided in formal settings or with children. It also works as an intensifier, such as a damn good idea, and as a verb meaning to condemn. Milder replacements are darn and dang."
+ },
+ "database": {
+  "mis": [
+   {
+    "w": "Please save it into the database data.",
+    "r": "Please save it in the database.",
+    "why": "Database already means a store of data, so adding data repeats the idea."
+   },
+   {
+    "w": "The databases is very large.",
+    "r": "The database is very large.",
+    "why": "The sentence mixes a plural noun with a singular verb."
+   }
+  ],
+  "u": "A database is an organized collection of information stored on a computer so it can be searched and updated quickly. Use in or on: store customers in a database, a database of names. The verb often pairs with query, search, update and back up. Common types are relational and cloud databases. It is one word, not data base."
+ },
+ "decrease": {
+  "mis": [
+   {
+    "w": "Sales decreased to 10 percent.",
+    "r": "Sales decreased by 10 percent.",
+    "why": "By shows the amount of change, while to shows the final figure."
+   },
+   {
+    "w": "The number of tourists was decreased last year.",
+    "r": "The number of tourists decreased last year.",
+    "why": "Decrease can be used without an object and does not need the passive here."
+   }
+  ],
+  "u": "As a verb, decrease can have an object (decrease the risk) or none (prices decreased). Use by for the amount and to for the new level: decreased by 5 percent, decreased to 80. The related pattern is a decrease in sales. The verb is stressed on the second syllable and the noun on the first. The opposite is increase."
+ },
+ "decryption": {
+  "mis": [
+   {
+    "w": "You need the decryption for open the file.",
+    "r": "You need the decryption key to open the file.",
+    "why": "Decryption needs a noun like key, and to introduces the purpose."
+   },
+   {
+    "w": "The decryptions of data is slow.",
+    "r": "The decryption of data is slow.",
+    "why": "Decryption here is a process and uncountable, so it has no plural."
+   }
+  ],
+  "u": "Decryption is the process of turning encrypted data back into readable form, using a decryption key or algorithm. It is mainly uncountable: file decryption, data decryption. The opposite is encryption. In sentences, use of for the data and with for the tool: decryption of files with a private key. Do not confuse it with decoding, a broader word for any code."
+ },
+ "deeply": {
+  "mis": [
+   {
+    "w": "He dived deeply into the water.",
+    "r": "He dived deep into the water.",
+    "why": "With physical depth after a verb of movement, deep is the adverb, not deeply."
+   },
+   {
+    "w": "I deeply am sorry.",
+    "r": "I am deeply sorry.",
+    "why": "The adverb goes after am and before the adjective."
+   }
+  ],
+  "u": "Deeply has an emotional or intense sense: deeply moved, deeply worried, deeply rooted. It modifies adjectives and verbs, and goes after be: I am deeply sorry. It also works for breathing and sleeping: breathe deeply, sleep deeply. For physical depth after a movement verb use deep, as in dig deep. It never means shallow and intensifies feelings."
+ },
+ "defeat": {
+  "mis": [
+   {
+    "w": "Our team defeated to the other team.",
+    "r": "Our team defeated the other team.",
+    "why": "Defeat takes its object directly with no to."
+   },
+   {
+    "w": "We were defeated them 3-0.",
+    "r": "We defeated them 3-0.",
+    "why": "Use the active voice with an object, or the passive with by, but not both together."
+   }
+  ],
+  "u": "As a verb, defeat means to win against someone in a fight or game: defeat the champion. It is followed directly by the opponent, and the passive uses by: be defeated by a rival. As a noun it means a loss: suffer a defeat, admit defeat. The phrase defeat the purpose means to make an action pointless. Defeat is more formal than beat."
+ },
+ "defend": {
+  "mis": [
+   {
+    "w": "They defended themselves from the attack by guns.",
+    "r": "They defended themselves against the attack with guns.",
+    "why": "Defend uses against for the threat, and with for the tool."
+   },
+   {
+    "w": "He defended to his friend in the meeting.",
+    "r": "He defended his friend in the meeting.",
+    "why": "Defend is transitive and needs no to."
+   }
+  ],
+  "u": "Defend means to protect someone or something from attack or criticism: defend a city, defend yourself, defend a decision. Natural prepositions are against or from the threat: defend against attacks. In sport, a team defends its goal and a champion defends a title. In court, a lawyer defends a client. The noun is defense or defence."
+ },
+ "defense": {
+  "mis": [
+   {
+    "w": "He said it in defense him.",
+    "r": "He said it in his defense.",
+    "why": "The phrase is in someone's defense or in defense of someone."
+   },
+   {
+    "w": "The team has a good defenses.",
+    "r": "The team has a good defense.",
+    "why": "In this sense defense is singular and the article requires a singular noun."
+   }
+  ],
+  "u": "Defense is the act or system of protecting against attack: national defense, self-defense, a strong defense. In law, the defense is the side that argues for the accused. In sport, it is the team or players that stop the opponent from scoring. American English spells it defense, British English defence. The verb is defend. The common patterns are in defense of and a defense against."
+ },
+ "delay": {
+  "mis": [
+   {
+    "w": "She was delay by the heavy traffic.",
+    "r": "She was delayed by the heavy traffic.",
+    "why": "Delay as a noun cannot be used in the passive; the verb form delayed is needed."
+   },
+   {
+    "w": "Sorry for the delay to reply.",
+    "r": "Sorry for the delay in replying.",
+    "why": "Delay in is followed by an -ing form."
+   }
+  ],
+  "u": "As a noun, a delay is a period when you wait longer than planned: a long delay, flight delays. Common prepositions: delay in doing something and a delay to a train or project. It is countable: a two-hour delay, several delays. Without delay means immediately. The verb delay means to make something happen later or to slow it."
+ },
+ "delight": {
+  "mis": [
+   {
+    "w": "To my delighted, she accepted.",
+    "r": "To my delight, she accepted.",
+    "why": "The phrase to my delight takes the noun, not the adjective delighted."
+   },
+   {
+    "w": "She takes delight on helping others.",
+    "r": "She takes delight in helping others.",
+    "why": "The preposition after take delight is in."
+   }
+  ],
+  "u": "Delight is a strong feeling of joy: squeal with delight, to my delight. It is mostly uncountable, but can be countable for things that give pleasure: the delights of the city. Patterns: take delight in something, and the adjective delighted with or to. The adjective delightful describes the thing that causes the feeling."
+ },
+ "delivery": {
+  "mis": [
+   {
+    "w": "The deliver will arrive tomorrow.",
+    "r": "The delivery will arrive tomorrow.",
+    "why": "Deliver is a verb; the noun is delivery."
+   },
+   {
+    "w": "I paid for delivery of 5 dollars.",
+    "r": "I paid 5 dollars for delivery.",
+    "why": "The natural pattern is pay an amount for delivery."
+   }
+  ],
+  "u": "Delivery is the act of taking goods to a person or place: home delivery, free delivery, delivery time. It can be countable when talking about a particular package: the morning delivery. The related verb is deliver. In health, it also means giving birth. Combine it with on: the delivery is due on Friday."
+ },
+ "democratic": {
+  "mis": [
+   {
+    "w": "It is a democracy country.",
+    "r": "It is a democratic country.",
+    "why": "Democracy is a noun; before another noun use the adjective democratic."
+   },
+   {
+    "w": "He democratically leader.",
+    "r": "He is a democratic leader.",
+    "why": "A noun phrase needs the adjective form, not the adverb."
+   }
+  ],
+  "u": "Democratic describes something based on democracy, where people have power through voting: democratic elections, democratic values. It can also mean fair and equal in how decisions are made, such as a democratic style of management. With a capital D, it refers to a political party in the US: the Democratic Party. The adverb is democratically. The noun for the system is democracy."
+ },
+ "dependent": {
+  "mis": [
+   {
+    "w": "She is dependent of her parents.",
+    "r": "She is dependent on her parents.",
+    "why": "Dependent takes on, not of."
+   },
+   {
+    "w": "The children are dependant on their parents.",
+    "r": "The children are dependent on their parents.",
+    "why": "The adjective is spelled dependent; dependant, with ant, is only the noun in British English."
+   }
+  ],
+  "u": "Dependent describes someone or something that needs another for help, money or support: dependent on, financially dependent. The adjective always takes on: dependent on oil imports. In math, a dependent variable relies on another value. Dependent children are those supported by their parents. As a noun, British English spells it dependant; American English uses dependent. The opposite is independent."
+ },
+ "depth": {
+  "mis": [
+   {
+    "w": "The depth of the river is 3 meters deep.",
+    "r": "The river is 3 meters deep.",
+    "why": "Depth is a noun; do not combine it with deep in a repeated phrase."
+   },
+   {
+    "w": "We studied it in depths.",
+    "r": "We studied it in depth.",
+    "why": "The fixed phrase in depth is singular."
+   }
+  ],
+  "u": "Depth is the distance from the surface downward or from front to back: the depth of the lake. It also means how thorough something is: analyze in depth, depth of knowledge. The adjective is deep and the verb is deepen. Common phrases include in depth, out of your depth, meaning in a situation too difficult for you, and depth of field in photography."
+ },
+ "dig": {
+  "mis": [
+   {
+    "w": "Yesterday I digged a hole.",
+    "r": "Yesterday I dug a hole.",
+    "why": "Dig is irregular: dig, dug, dug."
+   },
+   {
+    "w": "He dug for the hole in the garden.",
+    "r": "He dug a hole in the garden.",
+    "why": "Dig takes the hole directly as its object; dig for means to search for something."
+   }
+  ],
+  "u": "Dig means to move earth or material to make a hole: dig a hole, dig a tunnel. It is irregular: dig, dug, dug, and the -ing form is digging. Phrasal verbs include dig up, to uncover or discover, and dig into, to start eating or to investigate deeply. Dig for means to search by digging: dig for gold. Dig deep means to try hard or use all your energy."
+ },
+ "digestive": {
+  "mis": [
+   {
+    "w": "I have a digestion problem in my stomach.",
+    "r": "I have a digestive problem.",
+    "why": "Before a noun use the adjective digestive, not the noun digestion."
+   },
+   {
+    "w": "Fiber is good for the digested system.",
+    "r": "Fiber is good for the digestive system.",
+    "why": "Digested is a past participle for food already processed, not the system."
+   }
+  ],
+  "u": "Digestive is an adjective for anything related to digestion, the process in which the body breaks down food. It appears before nouns: digestive system, digestive tract, digestive enzymes, digestive health. In British English, a digestive is also a type of sweet wholemeal biscuit. The noun is digestion and the verb is digest."
+ },
+ "disappoint": {
+  "mis": [
+   {
+    "w": "I was disappoint with the result.",
+    "r": "I was disappointed with the result.",
+    "why": "Feelings use the -ed participle adjective, disappointed."
+   },
+   {
+    "w": "The result disappointed to me.",
+    "r": "The result disappointed me.",
+    "why": "Disappoint is transitive and takes the person directly."
+   }
+  ],
+  "u": "Disappoint means to fail to meet someone's hopes: I don't want to disappoint you. It takes a direct object, usually a person. The person feels disappointed with or in something, and the thing is disappointing. The noun is disappointment. The -ed adjective describes the person and -ing the cause: disappointed fans, a disappointing result."
+ },
+ "dispute": {
+  "mis": [
+   {
+    "w": "They had a dispute about to the price.",
+    "r": "They had a dispute over the price.",
+    "why": "After dispute use over or about plus a noun, without to."
+   },
+   {
+    "w": "The dispute between the two company.",
+    "r": "The dispute between the two companies.",
+    "why": "Between two things needs a plural noun."
+   }
+  ],
+  "u": "A dispute is a serious argument or disagreement, often about money, land or rules: a legal dispute, a pay dispute. Prepositions: a dispute over or about the issue, a dispute between two sides, and a dispute with someone. Typical verbs are settle, resolve and be in dispute. As a verb, dispute means to say something is not true, with stress on the second syllable."
+ },
+ "distant": {
+  "mis": [
+   {
+    "w": "The village is distant from here 5 km.",
+    "r": "The village is 5 km from here.",
+    "why": "With an exact distance, give the number and from; distant is not used."
+   },
+   {
+    "w": "We live in a distance country.",
+    "r": "We live in a distant country.",
+    "why": "Distance is a noun; the adjective is distant."
+   }
+  ],
+  "u": "Distant means far away in space or time: a distant planet, the distant past. It also describes someone cool or emotionally cold: a distant father, and a distant relative is only related by a remote family link. For nearby distance, use close. The noun is distance, so say in the distance, not in the distant, when referring to a faraway place."
+ },
+ "distinguish": {
+  "mis": [
+   {
+    "w": "I cannot distinguish him with his brother.",
+    "r": "I cannot distinguish him from his brother.",
+    "why": "Distinguish A from B uses from."
+   },
+   {
+    "w": "It is hard to distinguish among two things.",
+    "r": "It is hard to distinguish between two things.",
+    "why": "With two things, between is the correct preposition."
+   }
+  ],
+  "u": "Distinguish means to notice or recognize the difference. Patterns: distinguish A from B, distinguish between A and B. It can also mean to be a feature that makes something different: this feature distinguishes the model. Be distinguished by means to be characterized by it. The adjective distinguished describes someone respected, as in a distinguished career."
+ },
+ "district": {
+  "mis": [
+   {
+    "w": "I live in District 1 of the Ho Chi Minh City.",
+    "r": "I live in District 1 of Ho Chi Minh City.",
+    "why": "City names do not take the article the."
+   },
+   {
+    "w": "It is a famous district for shopping at the city.",
+    "r": "It is a famous shopping district in the city.",
+    "why": "Shopping district is a compound noun, and in the city is natural."
+   }
+  ],
+  "u": "A district is an area of a town, city or country, often defined for a purpose such as government, shopping or schools: the business district, a school district. In the US, a congressional district elects one representative. In Vietnam, an urban or rural administrative division is often translated as district. Use in a district, not at."
+ }
+}
