@@ -20,6 +20,9 @@ export const SEED_MISTAKES = async () => { const now = Date.now(), D = 864e5;
     { kind: 'grammar', q: 'I like ___ to music on my daily commute.', answer: 'listening', given: 'listen', explain: 'Preference verbs (like, love, enjoy, avoid) almost always take the -ing form.', ref: 'tenses', key: 'sg1', n: 3, at: now - D, fixed: false },
     { kind: 'vocab', q: 'The budget cut will severely ___ laboratory research.', answer: 'affect', given: 'effect', explain: 'Affect is a verb, effect is a noun.', ref: 'affect', key: 'sv1', n: 2, at: now - 6 * D, fixed: false },
     { kind: 'reading', q: 'I am confident that she is good ___ data analysis.', answer: 'at', given: 'in', explain: "Say 'good at' for subjects, skills and sports.", ref: '', key: 'sr1', n: 2, at: now - 8 * D, fixed: false }]); };
+// Sổ cụm từ mẫu giống Stitch (4 cụm có ngữ cảnh bài mẫu) – chỉ nạp khi vào màn này
+export const SEED_PHRASES = async () => { const P = [['it goes without saying', 'hiển nhiên, không cần phải nói cũng hiểu', 'It goes without saying that environmental education must begin in primary school.'], ['on the other hand', 'mặt khác, trái lại', 'Remote work fosters flexibility; on the other hand, it may weaken spontaneous team synergy.'], ['bear in mind', 'ghi nhớ, lưu ý rằng', 'Learners should bear in mind that lexical variety needs context.'], ['in the long run', 'về lâu về dài', 'Investing in rail transit saves public healthcare expenditure in the long run.']];
+  for (const [w, vi, ex] of P) await App.addWord({ word: w, vi, pos: 'phrase', ex, emoji: '🧩', topic: 'phrases' }, { text: ex, title: 'Bài mẫu Task 2' }, { silent: true }); };
 // Tiến độ mẫu (#/stats, như mẫu Stitch: cấp ~7, 1.420 lượt ôn, lịch 4 tháng có hoạt động, 30 từ ở đủ 5 cấp nhớ, 6 huy hiệu đã mở) – chỉ nạp khi vào màn này
 export const SEED_STATS = async () => { const D = 864e5, now = Date.now(), k = d => Core.todayKey(new Date(now - d * D)), g = App.state.game, st = App.state.stats;
   g.xp = Math.max(g.xp || 0, 2340); g.total = Object.assign(g.total || {}, { reviews: 1420, quizzes: 94, spoken: 386, readings: 42 });
@@ -40,7 +43,7 @@ export const SEED_SETTINGS = () => { const S = App.state.settings; S.theme = 'au
 // Từ điển: lịch sử tra như mẫu (8 từ ở "Recent searches")
 export const SEED_DICT = async () => { await Core.Store.set('recent', ['ambiguous', 'feasible', 'mitigate', 'diligent', 'concur', 'went', 'coherent', 'pinnacle']); };
 export const SEED_DAY = async () => { await App.need('pathx'); const d = (await DayPath.days())[0]; if (d) await Core.Store.set('pathDays', { [d.key]: { s: ['learn', 'match'] } }); }; // Ngày 1: đã xong 2 bước (xong / tiếp theo / chưa làm cùng lúc)
-export const SEED_SCREEN = async (page, k) => { if (k === 'settings') { await page.evaluate(SEED_SETTINGS); await page.evaluate(() => App.route()); await page.waitForTimeout(600); return; } if (k === 'day') { await page.evaluate(SEED_DAY); await page.reload({ waitUntil: 'load' }); await page.waitForTimeout(1500); return; } if (k === 'dict') { await page.evaluate(SEED_DICT); await page.evaluate(() => App.route()); await page.waitForTimeout(600); return; } if (k === 'mistakes' || k === 'stats') { await page.evaluate(k === 'stats' ? SEED_STATS : SEED_MISTAKES); await page.evaluate(() => App.route()); await page.waitForTimeout(900); return; } if (k === 'grammar') { await page.evaluate(SEED_GRAMMAR); await page.evaluate(() => App.route()); await page.waitForTimeout(600); return; } if (k === 'pron-hub') { await page.evaluate(SEED_PRON); await page.evaluate(() => App.route()); await page.waitForTimeout(600); return; } if (k !== 'streak') return; await page.clock.setFixedTime(new Date(STREAK_V5_NOW)); await page.evaluate(SEED_STREAK_V5); await page.evaluate(() => App.route()); await page.waitForTimeout(600); };
+export const SEED_SCREEN = async (page, k) => { if (k === 'settings') { await page.evaluate(SEED_SETTINGS); await page.evaluate(() => App.route()); await page.waitForTimeout(600); return; } if (k === 'day') { await page.evaluate(SEED_DAY); await page.reload({ waitUntil: 'load' }); await page.waitForTimeout(1500); return; } if (k === 'dict') { await page.evaluate(SEED_DICT); await page.evaluate(() => App.route()); await page.waitForTimeout(600); return; } if (k === 'mistakes' || k === 'stats') { await page.evaluate(k === 'stats' ? SEED_STATS : SEED_MISTAKES); await page.evaluate(() => App.route()); await page.waitForTimeout(900); return; } if (k === 'phrases') { await page.evaluate(SEED_PHRASES); await page.evaluate(() => App.route()); await page.waitForTimeout(900); return; } if (k === 'grammar') { await page.evaluate(SEED_GRAMMAR); await page.evaluate(() => App.route()); await page.waitForTimeout(600); return; } if (k === 'pron-hub') { await page.evaluate(SEED_PRON); await page.evaluate(() => App.route()); await page.waitForTimeout(600); return; } if (k !== 'streak') return; await page.clock.setFixedTime(new Date(STREAK_V5_NOW)); await page.evaluate(SEED_STREAK_V5); await page.evaluate(() => App.route()); await page.waitForTimeout(600); };
 export const SEED_LEAGUE = () => {
   const names = ['An Nguyen', 'Linh Khanh', 'Marcus Roy', 'Tariq Chen', 'You Lexkite', 'Sara Hansen', 'Daiki Kato'], xps = [1420, 1280, 1150, 980, 820, 760, 690]; // bảng giải đấu mẫu giống Stitch (hạng 5 = mình)
   window.Sync = window.Sync || {}; Sync.user = { uid: 'u1', displayName: 'You Lexkite' }; Sync.authed = async () => Sync.user;
@@ -67,6 +70,7 @@ export const SCREENS = {
   'onb-pace': 'welcome/setup?s=pace',
   'onb-ready': 'welcome/setup?s=ready',
   'onb-target': 'welcome/setup?s=target',
+  phrases: 'phrases',
   practice: 'train',
   'pron-hub': 'pron',
   readiness: 'goal',
@@ -109,6 +113,7 @@ export const V2REF = {
   'onb-pace': 'onb-pace',
   'onb-ready': 'onb-ready',
   'onb-target': 'onb-target',
+  phrases: 'phrases',
   practice: 'practice',
   'pron-hub': 'pron-hub',
   readiness: 'exam-readiness',

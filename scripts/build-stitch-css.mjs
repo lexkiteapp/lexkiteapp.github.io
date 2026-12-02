@@ -45,6 +45,7 @@ const V2DATA = {
   'pas-drill': ['web/js/speak/app.js'],
   'pas-sit': ['web/js/speak/app.js'],
   path: ['web/js/ux1.js'],
+  phrases: ['web/js/phrases-hub.js'],
   practice: ['web/js/ux1.js'],
   'pron-hub': ['web/js/pron.js'],
   review: ['web/js/ux1.js'],

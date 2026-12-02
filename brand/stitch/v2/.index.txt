@@ -69,3 +69,5 @@ today-light/dark: nút cờ 🇬🇧 (Target Language) ghép từ Stitch edit 20
 me-light/dark: nút cờ 🇬🇧 trong hàng Language = HTML nút do Stitch vẽ ở today (ea97dccc/9d7e5e26, 20/11), ghép vào bản me đã duyệt (Stitch edit me trên key1 không áp dụng được; key2–5 không chứa màn me)
 tests-light 39a612e2018d4bb5b2963715e8d3ae20 (Lexkite v3 Light — Tests Hub; từ brand/stitch/v3/app/hub-tests, hex ngoài token → token)
 tests-dark d6518e5ff0ec465aa051d11792c96137 (Lexkite v3 Dark — Tests Hub; từ brand/stitch/v3/app/hub-tests, hex ngoài token → token)
+phrases-light 34796f818d234eec8b518acfe9ae1513 (Lexkite v2 Light — Phrasebook; font/màu ngoài token → token, A3)
+phrases-dark 095cb93177da454e9b99379f62bbbf7c (Lexkite v2 Dark — Phrasebook; font/màu ngoài token → token, A3)

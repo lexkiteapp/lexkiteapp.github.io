@@ -1,0 +1,183 @@
+{
+ "_doc": "Sổ cụm từ (#/phrases, cờ ux1) – d do web/js/phrases-hub.js dựng từ state.cards (App.isPhrase) + window.MODELS. Giữ đủ ý trang cũ: Thêm cụm/cấu trúc, Học các cụm (≥4 cụm), bài mẫu band 8 (#/models, đếm bài chứa cụm), Thêm nhanh 20 cụm (starter), Sổ mẫu câu theo chức năng (pbook, gói lười), danh sách + loa + chấm thuộc. Đầu trang + thanh tab = shell chung; nút tìm/lọc + dòng đồng bộ của mẫu (chưa có tính năng) bỏ; thanh ôn dưới = nối tiếp trang (không cố định, tránh đè thanh tab).",
+ "remove": [
+  ":scope > main > header",
+  ":scope > main > section:nth-child(2) > div:last-child"
+ ],
+ "swap": {
+  "max-w-[390px]": "",
+  "min-h-screen": "min-h-0",
+  "pb-28": "pb-24",
+  "fixed": "relative",
+  "bottom-0": "",
+  "left-0": "",
+  "right-0": "",
+  "border-dashed": "border-transparent"
+ },
+ "cls": {
+  ":scope": {
+   "justify-center": "'flex-col'"
+  }
+ },
+ "text": {
+  "Phrasebook": "d.title",
+  "5 saved": "d.saved",
+  "High-impact collocations and linking phrases collected for your IELTS & formal writing.": "d.sub",
+  "Learn phrases": "d.learnL",
+  "Add phrase": "d.addL",
+  "Sorted:": "d.sortL",
+  "✨ Quick add 20 phrases": "d.qaTitle",
+  "Curated": "d.qaPill",
+  "Collects the most frequent phrases from Band 7.5+ model essays, automatically skipping ones you've already saved.": "d.qaDesc",
+  "Import top essay expressions": "d.qaCta",
+  "Ready for a 2-min review?": "d.drillT",
+  "Test recall with 3-beat rhythm": "d.drillS",
+  "Start drill": "d.drillCta",
+  "5": "d.n",
+  "Nghĩa:": "d.meanL",
+  "Ví dụ:": "d.exL"
+ },
+ "attr": {
+  ":scope > main > section:nth-child(2) > div:nth-child(3) > button:nth-child(1)": {
+   "data-href": "'#/practice/learn?src=phrases'",
+   "style": "d.n >= 4 ? '' : 'display:none'"
+  },
+  ":scope > main > section:nth-child(2) > div:nth-child(3) > button:nth-child(2)": {
+   "id": "'addP'",
+   "type": "'button'"
+  },
+  ":scope > main > section:nth-child(3) > aside > div > div:nth-child(2) > button": {
+   "id": "'starter'",
+   "type": "'button'"
+  },
+  ":scope > main > section:nth-child(3) > aside": {
+   "style": "d.models ? '' : 'display:none'"
+  },
+  ":scope > main > div:last-child": {
+   "style": "d.n >= 4 ? '' : 'display:none'"
+  },
+  ":scope > main > div:last-child > div > button": {
+   "data-href": "'#/practice/learn?src=phrases'"
+  }
+ },
+ "repeat": [
+  {
+   "list": "d.cards",
+   "as": "r",
+   "variants": {
+    "c1": ":scope > main > section:nth-child(3) > article:nth-child(1)",
+    "c2": ":scope > main > section:nth-child(3) > article:nth-child(2)"
+   },
+   "samples": ":scope > main > section:nth-child(3) > article",
+   "pick": "r.coral ? 'c1' : 'c2'",
+   "bind": {
+    "c1": {
+     "text": {
+      "“": "r.pre",
+      "that environmental education must begin in primary school.”": "r.post",
+      "Nghĩa:": "d.meanL",
+      "Ví dụ:": "d.exL"
+     },
+     "html": {
+      ":scope > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > span:nth-child(1)": "e(r.badge)",
+      ":scope > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > span:nth-child(2)": "e(r.when)",
+      ":scope > div:nth-child(1) > div:nth-child(1) > h2": "e(r.word)",
+      ":scope > div:nth-child(2)": "'<span>'+e(d.meanL)+'</span> '+e(r.mean)",
+      ":scope > div:nth-child(3) > strong": "e(r.hit)",
+      ":scope > div:nth-child(4) > div:nth-child(1) > span:nth-child(2)": "e(r.note)",
+      ":scope > div:nth-child(4) > a > span:nth-child(2)": "e(r.essays)"
+     },
+     "attr": {
+      ":scope > div:nth-child(1) > button": {
+       "data-speak": "r.word",
+       "aria-label": "r.listen",
+       "type": "'button'"
+      },
+      ":scope > div:nth-child(4) > a": {
+       "href": "'#/models'"
+      },
+      ":scope > div:nth-child(4) > div:nth-child(1) > span:nth-child(1)": {
+       "aria-label": "d.puzzleL"
+      }
+     },
+     "after": {
+      ":scope > div:nth-child(4) > div:nth-child(1)": "r.dots"
+     }
+    },
+    "c2": {
+     "text": {
+      "“Remote work fosters flexibility;": "r.pre",
+      ", it may weaken spontaneous team synergy.”": "r.post",
+      "Nghĩa:": "d.meanL",
+      "Ví dụ:": "d.exL"
+     },
+     "html": {
+      ":scope > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > span:nth-child(1)": "e(r.badge)",
+      ":scope > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > span:nth-child(2)": "e(r.when)",
+      ":scope > div:nth-child(1) > div:nth-child(1) > h2": "e(r.word)",
+      ":scope > div:nth-child(2)": "'<span>'+e(d.meanL)+'</span> '+e(r.mean)",
+      ":scope > div:nth-child(3) > strong": "e(r.hit)",
+      ":scope > div:nth-child(4) > div:nth-child(1) > span:nth-child(2)": "e(r.note)",
+      ":scope > div:nth-child(4) > a > span:nth-child(2)": "e(r.essays)"
+     },
+     "attr": {
+      ":scope > div:nth-child(1) > button": {
+       "data-speak": "r.word",
+       "aria-label": "r.listen",
+       "type": "'button'"
+      },
+      ":scope > div:nth-child(4) > a": {
+       "href": "'#/models'"
+      },
+      ":scope > div:nth-child(4) > div:nth-child(1) > span:nth-child(1)": {
+       "aria-label": "d.puzzleL"
+      }
+     },
+     "after": {
+      ":scope > div:nth-child(4) > div:nth-child(1)": "r.dots"
+     }
+    }
+   }
+  },
+  {
+   "list": "d.sorts",
+   "as": "s",
+   "variants": {
+    "on": ":scope > main > section:nth-child(2) > div:nth-child(4) > button:nth-child(2)",
+    "off": ":scope > main > section:nth-child(2) > div:nth-child(4) > button:nth-child(3)"
+   },
+   "samples": ":scope > main > section:nth-child(2) > div:nth-child(4) > button",
+   "pick": "s.on ? 'on' : 'off'",
+   "bind": {
+    "on": {
+     "html": {
+      ":scope": "e(s.name)"
+     },
+     "attr": {
+      ":scope": {
+       "data-sort": "s.k",
+       "type": "'button'",
+       "aria-pressed": "'true'"
+      }
+     }
+    },
+    "off": {
+     "html": {
+      ":scope": "e(s.name)"
+     },
+     "attr": {
+      ":scope": {
+       "data-sort": "s.k",
+       "type": "'button'",
+       "aria-pressed": "'false'"
+      }
+     }
+    }
+   }
+  }
+ ],
+ "after": {
+  ":scope > main > section:nth-child(2) > div:nth-child(4)": "d.empty",
+  ":scope > main > section:nth-child(3) > aside": "d.extra"
+ }
+}
