@@ -1,0 +1,752 @@
+{
+ "cigar": {
+  "mis": [
+   {
+    "w": "My grandfather likes to eat a cigar after dinner.",
+    "r": "My grandfather likes to smoke a cigar after dinner.",
+    "why": "A cigar is smoked, not eaten, so the verb must be smoke."
+   },
+   {
+    "w": "He bought a pack of cigars at the kiosk.",
+    "r": "He bought a box of cigars at the kiosk.",
+    "why": "Cigars are sold in boxes, while pack is used for cigarettes."
+   }
+  ],
+  "u": "Picture a cigar as the large, slow relative of the cigarette: tobacco rolled in leaf rather than paper, usually puffed without inhaling. Typical verbs are smoke, light and puff on, and what remains is a butt or stub. It often suggests celebration or status, as in handing out cigars when a baby is born. It is an ordinary countable noun."
+ },
+ "cloak": {
+  "mis": [
+   {
+    "w": "He escaped under the cloak of the dark.",
+    "r": "He escaped under the cloak of darkness.",
+    "why": "In this phrase cloak of needs the noun darkness, not the adjective dark."
+   },
+   {
+    "w": "The mountains were cloak in mist.",
+    "r": "The mountains were cloaked in mist.",
+    "why": "In a passive sentence the verb must be the past participle cloaked."
+   }
+  ],
+  "u": "As a noun, cloak means a loose sleeveless outer garment, often hooded, of the kind seen in historical stories. It also works figuratively for something that hides: under the cloak of secrecy, a cloak of fog. The verb is cloak, usually passive: cloaked in mystery. Cloak-and-dagger describes secret, spy-like activity. A cape is shorter than a cloak."
+ },
+ "coastline": {
+  "mis": [
+   {
+    "w": "The coastline of the lake is beautiful.",
+    "r": "The shoreline of the lake is beautiful.",
+    "why": "Coastline is used where land meets the sea; a lake has a shoreline."
+   },
+   {
+    "w": "We walked on the coastline all afternoon.",
+    "r": "We walked along the coastline all afternoon.",
+    "why": "A coastline is a line you travel along, so use along rather than on."
+   }
+  ],
+  "u": "Use coastline for the shape or length of the edge where land meets the sea, usually measured or described: a rugged coastline, 3,000 km of coastline. Coast is the broader area near the sea, while shoreline also fits lakes and rivers. It is uncountable when you speak of length but can be countable for different countries' edges."
+ },
+ "coconut": {
+  "mis": [
+   {
+    "w": "The curry tastes coconuts.",
+    "r": "The curry tastes of coconut.",
+    "why": "After taste, use of with an uncountable noun; coconuts is not an adjective."
+   },
+   {
+    "w": "She cut the coconut open and ate the water inside.",
+    "r": "She cut the coconut open and drank the water inside.",
+    "why": "A liquid is drunk, not eaten."
+   }
+  ],
+  "u": "Coconut can be the whole fruit, a countable item you crack open, or the white flesh used in cooking, where it is uncountable: add some coconut. Other products have set names: coconut milk is pressed from the flesh, coconut water is the clear liquid inside, and desiccated coconut is the dried shreds. Use it before a noun without an s."
+ },
+ "col": {
+  "mis": [
+   {
+    "w": "The col is the highest point between two peaks.",
+    "r": "The col is the lowest point between two peaks.",
+    "why": "A col is a dip, the lowest point on a ridge between two summits."
+   },
+   {
+    "w": "We climbed the col to reach the top of the mountain.",
+    "r": "We climbed to the col and then followed the ridge to the summit.",
+    "why": "A col is a pass between peaks, not the summit."
+   }
+  ],
+  "u": "A col is a mountaineering and geography term for the lowest point on a ridge connecting two higher peaks, often crossed by climbers or walkers. It is similar to a pass, but col stresses the dip itself on the ridgeline. Typical verbs are cross, reach and descend to. It is a countable noun and rare outside mountain contexts."
+ },
+ "collaborator": {
+  "mis": [
+   {
+    "w": "She is my collaborator at the office; our desks are next to each other.",
+    "r": "She is my colleague at the office; our desks are next to each other.",
+    "why": "A collaborator works with you on a shared project; someone you sit near is a colleague."
+   },
+   {
+    "w": "He was my collaborator to the book.",
+    "r": "He was my collaborator on the book.",
+    "why": "A collaborator is on a project and with a person."
+   }
+  ],
+  "u": "A collaborator is someone who works with you on a specific piece of work, often creative or scientific: a research collaborator, a frequent collaborator of the director. The preposition is on for the project and with for the person. Be careful: in wartime contexts it can mean someone who helps an enemy, which sounds negative. For ordinary coworkers, colleague is safer."
+ },
+ "collusion": {
+  "mis": [
+   {
+    "w": "The two firms made a collusion to fix prices.",
+    "r": "The two firms were in collusion to fix prices.",
+    "why": "Collusion is usually uncountable, so avoid a; say in collusion or colluded."
+   },
+   {
+    "w": "He acted in collusion to the police.",
+    "r": "He acted in collusion with the police.",
+    "why": "The fixed phrase is in collusion with."
+   }
+  ],
+  "u": "Collusion is a secret agreement, usually to cheat or break rules, especially between parties who ought to be competing or independent. It sounds formal and negative, and appears in business, politics and sports. Patterns: collusion between A and B, in collusion with someone, evidence of collusion. It is normally uncountable. The related verb is collude, and the adjective is collusive."
+ },
+ "congenital": {
+  "mis": [
+   {
+    "w": "She has a congenital smile and is easy to talk to.",
+    "r": "She has a congenial smile and is easy to talk to.",
+    "why": "Congenital means present from birth, while congenial means pleasant and friendly."
+   },
+   {
+    "w": "He is congenital shy.",
+    "r": "He is congenitally shy.",
+    "why": "To modify an adjective you need the adverb congenitally."
+   }
+  ],
+  "u": "Congenital describes a condition that exists from birth, usually a medical one: a congenital heart defect, congenital deafness. It does not mean inherited; a baby can be born with a problem caused by something in pregnancy. It is used for physical conditions. For personality or talent, innate or inborn sounds more natural, and the adverb is congenitally."
+ },
+ "conical": {
+  "mis": [
+   {
+    "w": "They live in houses with conically roofs.",
+    "r": "They live in houses with conical roofs.",
+    "why": "Before a noun use the adjective conical, not an adverb."
+   },
+   {
+    "w": "The hat is a conical.",
+    "r": "The hat is conical.",
+    "why": "Conical is an adjective, so it takes no article here."
+   }
+  ],
+  "u": "Conical is the adjective for anything shaped like a cone: wide at the base and narrowing to a point. You find it in descriptions of hats, roofs, flasks and hills. It sounds a bit technical; in everyday speech people often say cone-shaped. The noun is cone, and conic is used mainly in mathematics, as in conic section."
+ },
+ "consultative": {
+  "mis": [
+   {
+    "w": "She works as a consultative for a bank.",
+    "r": "She works as a consultant for a bank.",
+    "why": "Consultative is an adjective; the person who gives expert advice is a consultant."
+   },
+   {
+    "w": "He gave me a consultative about my project.",
+    "r": "He gave me a consultation about my project.",
+    "why": "Consultative is an adjective; the noun you need is consultation."
+   }
+  ],
+  "u": "Consultative has two common uses. First, it describes a group that advises but cannot decide: a consultative committee. Second, it describes a style where you ask people for views before acting: a consultative approach to management. It is formal and mostly appears before a noun. The related nouns are consultation and consultant."
+ },
+ "corridor": {
+  "mis": [
+   {
+    "w": "Please walk along the corridor between the seats on the plane.",
+    "r": "Please walk along the aisle between the seats on the plane.",
+    "why": "The passage between rows of seats is an aisle; a corridor is inside a building or train."
+   },
+   {
+    "w": "The classrooms are on the both sides of the corridor.",
+    "r": "The classrooms are on both sides of the corridor.",
+    "why": "Do not use the before both after on."
+   }
+  ],
+  "u": "A corridor is a long narrow passage inside a building, with rooms opening off it, and the same word fits trains. People walk down or along it. Hallway is more common in homes, especially the area by the front door. The word also has wider senses: a green corridor for wildlife or a transport corridor between cities."
+ },
+ "courthouse": {
+  "mis": [
+   {
+    "w": "He was waiting at courthouse.",
+    "r": "He was waiting at the courthouse.",
+    "why": "A singular countable noun needs an article."
+   },
+   {
+    "w": "The courthouse decided that he was guilty.",
+    "r": "The court decided that he was guilty.",
+    "why": "A courthouse is the building; the court is the body that decides."
+   }
+  ],
+  "u": "A courthouse is the building where legal cases are heard, and it is common in American English, often a landmark in a town centre. It names the place, not the institution: you go to or wait outside the courthouse, but the court makes rulings. British English more often says the law courts or the court. Reporters like the phrase on the courthouse steps."
+ },
+ "courtyard": {
+  "mis": [
+   {
+    "w": "The children are playing at the courtyard.",
+    "r": "The children are playing in the courtyard.",
+    "why": "An enclosed space takes in, not at."
+   },
+   {
+    "w": "We have a courtyard in front of our house, outside the gate.",
+    "r": "We have a front yard in front of our house, outside the gate.",
+    "why": "A courtyard is enclosed by walls or buildings; an open space in front is a front yard."
+   }
+  ],
+  "u": "A courtyard is an open area with walls or buildings around it, found in castles, schools, hotels and traditional houses. Because it is enclosed, people stay in it or cross it: in the courtyard, across the courtyard. A garden or yard attached to a house is usually open on at least one side. In Britain a school's courtyard may be called a quad."
+ },
+ "criterion": {
+  "mis": [
+   {
+    "w": "The main criteria is price.",
+    "r": "The main criterion is price.",
+    "why": "Criteria is plural; the singular is criterion."
+   },
+   {
+    "w": "These criterions are important.",
+    "r": "These criteria are important.",
+    "why": "The plural of criterion is the irregular form criteria."
+   }
+  ],
+  "u": "Criterion is a standard you use to judge or choose something, and the plural is criteria, with its Greek-style ending. Mixing the two is a classic slip: one criterion is, several criteria are. Typical patterns include meet the criteria, criteria for admission and the key criterion. It sounds formal, so in casual talk many people simply say requirement or standard."
+ },
+ "curfew": {
+  "mis": [
+   {
+    "w": "My parents put me a curfew.",
+    "r": "My parents put a curfew on me.",
+    "why": "Put needs on me; or say they gave me a curfew."
+   },
+   {
+    "w": "The city is under the curfew since Monday.",
+    "r": "The city has been under curfew since Monday.",
+    "why": "Use present perfect with since, and no article after under curfew."
+   }
+  ],
+  "u": "A curfew is a rule that says people must be indoors, or off the streets, after a certain hour. It can be set by authorities during unrest or a pandemic, or by parents for teenagers. Common verbs are impose, enforce, lift and break. We say under curfew with no article. It is a countable noun: a ten o'clock curfew."
+ },
+ "cyclist": {
+  "mis": [
+   {
+    "w": "My brother is a cycler.",
+    "r": "My brother is a cyclist.",
+    "why": "The standard noun for a person who cycles is cyclist."
+   },
+   {
+    "w": "The cyclist drove too fast down the hill.",
+    "r": "The cyclist rode too fast down the hill.",
+    "why": "Cyclists ride a bicycle; drive is for cars."
+   }
+  ],
+  "u": "A cyclist is a person who rides a bicycle, whether for sport, travel or fun. It is the neutral word in news and road-safety texts: cyclists and pedestrians. Use ride, not drive. Biker can be confusing because it often means a motorcyclist, so choose cyclist unless the context is clear. The related verb is cycle, and the hobby is cycling."
+ },
+ "dashboard": {
+  "mis": [
+   {
+    "w": "Open the dashboard in your laptop to see the numbers.",
+    "r": "Open the dashboard on your laptop to see the numbers.",
+    "why": "Devices take on, not in."
+   },
+   {
+    "w": "Our dashboard has many informations about sales.",
+    "r": "Our dashboard has a lot of information about sales.",
+    "why": "Information is uncountable and has no plural."
+   }
+  ],
+  "u": "Dashboard has two main senses. In a car it is the panel behind the steering wheel, with the speedometer and controls. In software and business it is a screen that gathers key figures at a glance, such as sales or traffic. You open, check or build a dashboard, and it shows or displays data. Use on a screen, but in the dashboard of a car."
+ },
+ "decidedly": {
+  "mis": [
+   {
+    "w": "The film was decidedly enjoy.",
+    "r": "The film was decidedly enjoyable.",
+    "why": "Decidedly modifies an adjective, so enjoy must be enjoyable."
+   },
+   {
+    "w": "The new menu is decidedly good than the old one.",
+    "r": "The new menu is decidedly better than the old one.",
+    "why": "With than you need the comparative better."
+   }
+  ],
+  "u": "Decidedly is an adverb of degree meaning clearly or without doubt, and it usually sits before an adjective or comparative: decidedly different, decidedly better. It sounds slightly formal, and often adds a dry or understated tone to a negative judgement: decidedly unimpressed. Do not confuse it with decisively, which describes acting in a firm, quick way."
+ },
+ "denture": {
+  "mis": [
+   {
+    "w": "My grandmother puts her denture every morning.",
+    "r": "My grandmother puts in her dentures every morning.",
+    "why": "The phrasal verb is put in, and dentures is normally plural for a set."
+   },
+   {
+    "w": "He works as a denture and makes false teeth.",
+    "r": "He works as a denturist and makes false teeth.",
+    "why": "A denture is the object; the person who makes it is a denturist."
+   }
+  ],
+  "u": "Dentures are false teeth worn to replace missing natural ones, and the plural is the normal form when talking about a whole set: she wears dentures. Singular denture appears in technical talk, such as a partial denture for a few teeth. You put in, take out, clean and fit dentures. Plate is an older informal term."
+ },
+ "detriment": {
+  "mis": [
+   {
+    "w": "Smoking is detriment to your health.",
+    "r": "Smoking is detrimental to your health.",
+    "why": "The adjective is detrimental; detriment is a noun."
+   },
+   {
+    "w": "He studied hard in the detriment of his health.",
+    "r": "He studied hard to the detriment of his health.",
+    "why": "The fixed phrase is to the detriment of."
+   }
+  ],
+  "u": "Detriment is a formal noun for harm or disadvantage, used mostly in fixed phrases. To the detriment of means with a bad effect on something: he worked late, to the detriment of his health. Without detriment to is a legal or official way to say without harming. The adjective is detrimental, and in everyday speech people often say harm or damage."
+ },
+ "eagle": {
+  "mis": [
+   {
+    "w": "Eagle is a symbol of freedom in the USA.",
+    "r": "The eagle is a symbol of freedom in the USA.",
+    "why": "A singular countable noun needs an article, here the for the species."
+   },
+   {
+    "w": "He has an eagle's eyes.",
+    "r": "He has eagle eyes.",
+    "why": "The idiom is eagle eyes, with eagle as a modifier."
+   }
+  ],
+  "u": "An eagle is a large bird of prey with powerful wings, sharp eyesight and a hooked beak. Besides the animal, it appears in national symbols, such as the bald eagle of the United States. Idioms use it for keen sight: have eagle eyes, watch like an eagle. In golf, an eagle means two strokes under par on a hole."
+ },
+ "earnings": {
+  "mis": [
+   {
+    "w": "My earning is not enough to live in this city.",
+    "r": "My earnings are not enough to live in this city.",
+    "why": "Earnings is a plural noun, so the verb is are."
+   },
+   {
+    "w": "She spends all her earnings for food.",
+    "r": "She spends all her earnings on food.",
+    "why": "The verb spend takes the preposition on."
+   }
+  ],
+  "u": "Earnings means the money a person or company makes, and it is almost always plural: her earnings, company earnings. In finance it refers to profit, as in an earnings report. Compared with salary, which is a fixed payment from an employer, earnings is broader and includes bonuses and freelance income. Use a plural verb: my earnings have fallen."
+ },
+ "electromagnetic": {
+  "mis": [
+   {
+    "w": "Light is an electromagnetic.",
+    "r": "Light is an electromagnetic wave.",
+    "why": "Electromagnetic is an adjective and needs a noun after it."
+   },
+   {
+    "w": "Radio signals are electro-magnetics waves.",
+    "r": "Radio signals are electromagnetic waves.",
+    "why": "Write it as one word, and adjectives do not take a plural s."
+   }
+  ],
+  "u": "Electromagnetic describes things that involve both electricity and magnetism, and it is a standard science adjective. Most uses come in fixed pairs: electromagnetic wave, radiation, field, spectrum, force. Light, radio and X-rays are all forms of electromagnetic radiation. It is written as one word, and the shortened form EM appears in technical writing."
+ },
+ "electrostatic": {
+  "mis": [
+   {
+    "w": "Rubbing a balloon creates an electrostatic.",
+    "r": "Rubbing a balloon creates an electrostatic charge.",
+    "why": "Electrostatic is an adjective and needs a noun after it."
+   },
+   {
+    "w": "Electrostatic is caused by electrons moving through a wire.",
+    "r": "Electric current is caused by electrons moving through a wire.",
+    "why": "Electrostatic describes charges at rest, not moving current."
+   }
+  ],
+  "u": "Electrostatic is a physics adjective for effects of electric charges that stay in place, such as the shock from a door handle or hair standing up near a balloon. It pairs with charge, field, force and discharge. Do not use it for current flowing in a wire, which is simply electric. Everyday speech shortens it to static."
+ },
+ "epilepsy": {
+  "mis": [
+   {
+    "w": "He has an epilepsy.",
+    "r": "He has epilepsy.",
+    "why": "Epilepsy is an uncountable noun and takes no article."
+   },
+   {
+    "w": "She is epilepsy.",
+    "r": "She has epilepsy.",
+    "why": "Epilepsy is a noun for the condition; use has or is epileptic."
+   }
+  ],
+  "u": "Epilepsy is a long-term brain condition that causes repeated seizures. Use have, suffer from or be diagnosed with epilepsy, with no article. The adjective is epileptic, and in careful modern writing people say a person with epilepsy rather than an epileptic. A single attack is a seizure or a fit, and the treatment is often anticonvulsant medication."
+ },
+ "eruption": {
+  "mis": [
+   {
+    "w": "There was an erupt of the volcano.",
+    "r": "There was an eruption of the volcano.",
+    "why": "Eruption is the noun; erupt is the verb."
+   },
+   {
+    "w": "The eruption of Mount Etna was happened in 2001.",
+    "r": "The eruption of Mount Etna happened in 2001.",
+    "why": "Happen is intransitive and cannot be passive."
+   }
+  ],
+  "u": "Eruption is the noun for a sudden release, most often of lava, ash and gas from a volcano. It also describes sudden outbursts of feeling or violence: an eruption of anger, an eruption of laughter. In medicine it means a rash breaking out on the skin. The verb is erupt, and the noun is countable: three eruptions in a decade."
+ },
+ "espionage": {
+  "mis": [
+   {
+    "w": "He was arrested for an espionage.",
+    "r": "He was arrested for espionage.",
+    "why": "Espionage is uncountable and takes no article."
+   },
+   {
+    "w": "The company hired an espionage to steal our designs.",
+    "r": "The company hired a spy to steal our designs.",
+    "why": "Espionage is the activity; the person is a spy."
+   }
+  ],
+  "u": "Espionage is the activity of secretly collecting confidential information, usually for a government or a rival company. It is formal and uncountable: commit, engage in or be charged with espionage. You often meet it in compounds such as industrial espionage and cyber espionage. The person doing it is a spy or an agent, never an espionage."
+ },
+ "evidently": {
+  "mis": [
+   {
+    "w": "It was evidently for everyone that he was lying.",
+    "r": "It was evident to everyone that he was lying.",
+    "why": "After was, use the adjective evident with to, not the adverb."
+   },
+   {
+    "w": "Evidently, I think the plan will fail, but I am not sure.",
+    "r": "Perhaps the plan will fail, but I am not sure.",
+    "why": "Evidently means clear from evidence, so it cannot express an uncertain personal guess."
+   }
+  ],
+  "u": "Evidently means in a way that can be seen from the facts, so it states a conclusion that the evidence makes clear: she had evidently been crying. It usually sits at the start of a clause or before an adjective. Compared with apparently, which can hint at doubt, evidently feels firmer. The adjective is evident, as in it is evident that."
+ },
+ "financially": {
+  "mis": [
+   {
+    "w": "The company is in a bad financially situation.",
+    "r": "The company is in a bad financial situation.",
+    "why": "Before a noun use the adjective financial, not the adverb."
+   },
+   {
+    "w": "My parents support me in financial.",
+    "r": "My parents support me financially.",
+    "why": "The adverb financially follows the verb; financial is an adjective."
+   }
+  ],
+  "u": "Financially is an adverb meaning in terms of money. It modifies adjectives or verbs: financially secure, to support someone financially, financially viable. It can also begin a sentence: financially, the project makes sense. Do not use it before a noun, where financial is needed. Fiscally is narrower and tied to government budgets and taxes."
+ },
+ "fingerprint": {
+  "mis": [
+   {
+    "w": "The police found his fingerprints in the knife.",
+    "r": "The police found his fingerprints on the knife.",
+    "why": "Marks on a surface take on, not in."
+   },
+   {
+    "w": "The fingerprint of every person is different with others.",
+    "r": "Every person's fingerprint is different from everyone else's.",
+    "why": "Different takes from, not with."
+   }
+  ],
+  "u": "A fingerprint is the pattern of ridges on a fingertip, unique to each person, so it identifies people in police work and on phones. Typical verbs are leave, take, dust for and match. Fingerprints are left on objects. The word is also used figuratively for any unique pattern, such as a digital fingerprint, and as a verb: they fingerprinted the suspect."
+ },
+ "fluidity": {
+  "mis": [
+   {
+    "w": "Cash fluidity is important for a company.",
+    "r": "Cash liquidity is important for a company.",
+    "why": "Ready money is called liquidity; fluidity is about flowing or changing easily."
+   },
+   {
+    "w": "The dancer moved with great fluidness.",
+    "r": "The dancer moved with great fluidity.",
+    "why": "The noun is fluidity; fluidness is not standard."
+   }
+  ],
+  "u": "Fluidity is the quality of flowing easily, whether of a liquid, a movement or an idea. It has a physical use in science, such as membrane fluidity, and an abstract one: the fluidity of identity or language. The adjective is fluid. For money that can be turned into cash quickly, use liquidity instead."
+ },
+ "foreseeable": {
+  "mis": [
+   {
+    "w": "I will stay here in foreseeable future.",
+    "r": "I will stay here for the foreseeable future.",
+    "why": "The fixed phrase is for the foreseeable future."
+   },
+   {
+    "w": "The accident was not foreseeing.",
+    "r": "The accident was not foreseeable.",
+    "why": "The ending -able means can be foreseen; -ing would mean doing the foreseeing."
+   }
+  ],
+  "u": "Foreseeable describes something that can be predicted as likely to happen. By far its most common use is the set phrase for the foreseeable future, meaning for as long as we can reasonably plan. In law it appears in foreseeable harm: a reasonable person should have expected it. The opposite is unforeseeable, and the verb is foresee."
+ },
+ "fortress": {
+  "mis": [
+   {
+    "w": "The fortress was built for protected the city.",
+    "r": "The fortress was built to protect the city.",
+    "why": "Purpose takes a to-infinitive, not for plus a verb form."
+   },
+   {
+    "w": "He built a sand fortress in the beach.",
+    "r": "He built a sand fortress on the beach.",
+    "why": "The preposition with beach is on."
+   }
+  ],
+  "u": "A fortress is a large, strongly built military place designed to resist attack, often a whole walled complex. Fort is smaller or more basic. It is common in history texts: a medieval fortress, to besiege or capture a fortress. Figuratively it means a very secure place: my home is my fortress, or a fortress of tradition."
+ },
+ "fox": {
+  "mis": [
+   {
+    "w": "The foxs were hiding behind the tree.",
+    "r": "The foxes were hiding behind the tree.",
+    "why": "Nouns ending in x take -es in the plural."
+   },
+   {
+    "w": "She is as sly as fox.",
+    "r": "She is as sly as a fox.",
+    "why": "A singular countable noun needs the article a."
+   }
+  ],
+  "u": "A fox is a small wild mammal with a bushy tail and pointed muzzle. In stories and idioms it stands for cleverness and trickery: as cunning as a fox, to outfox someone. A female is a vixen and a young one is a cub. In British culture, fox hunting is controversial. Informally, calling someone a fox can mean attractive."
+ },
+ "genesis": {
+  "mis": [
+   {
+    "w": "She explained the genesis from the project.",
+    "r": "She explained the genesis of the project.",
+    "why": "The noun genesis is followed by of."
+   },
+   {
+    "w": "They compared the two genesises of the movement.",
+    "r": "They compared the two geneses of the movement.",
+    "why": "The plural of genesis is geneses."
+   }
+  ],
+  "u": "Genesis means the origin or the way something began, and it is more formal and thoughtful than start. The usual pattern is the genesis of an idea, a project or a movement. Capitalised, Genesis is the first book of the Bible. The plural is geneses. It often appears with trace or explain, as in tracing the genesis of a theory."
+ },
+ "genome": {
+  "mis": [
+   {
+    "w": "Genome is the study of genes.",
+    "r": "Genomics is the study of genes.",
+    "why": "The field of study is genomics; a genome is the genetic material itself."
+   },
+   {
+    "w": "Each gene has a whole genome.",
+    "r": "Each genome contains many genes.",
+    "why": "A genome is the complete set of genes, so a single gene cannot contain it."
+   }
+  ],
+  "u": "A genome is the full set of genetic material in an organism, including all its genes. Scientists sequence, map or edit a genome, and the Human Genome Project mapped ours. Genes are parts of a genome, and the field that studies it is genomics. A virus or bacterium has a genome too. It is a countable noun: the genomes of two species."
+ },
+ "geometry": {
+  "mis": [
+   {
+    "w": "Geometries are my favorite subject.",
+    "r": "Geometry is my favorite subject.",
+    "why": "Geometry is a singular uncountable noun for the subject."
+   },
+   {
+    "w": "She is good at the geometry.",
+    "r": "She is good at geometry.",
+    "why": "A school subject used generally takes no article."
+   }
+  ],
+  "u": "Geometry is the branch of mathematics about shapes, angles, lines and space. As a school subject it is uncountable and takes a singular verb, even though it ends in s: geometry is hard. Typical types are plane, solid and Euclidean geometry. Figuratively it can mean the layout of something, as in the geometry of a building."
+ },
+ "glare": {
+  "mis": [
+   {
+    "w": "The sun glare is too strong, so I wore anti-glares glasses.",
+    "r": "The sun glare is too strong, so I wore anti-glare glasses.",
+    "why": "A noun used as a modifier stays singular."
+   },
+   {
+    "w": "He gave me an angry glare at me.",
+    "r": "He gave me an angry glare.",
+    "why": "With the noun glare you use gave me; at me belongs to the verb glared."
+   }
+  ],
+  "u": "Glare has two senses. As a noun it is harsh, uncomfortable bright light, such as the glare of the sun on water, and a driver may be dazzled by glare. It is also an angry, long look: she gave him a glare. The verb glare takes at: she glared at him. In the glare of publicity means under intense public attention."
+ },
+ "grading": {
+  "mis": [
+   {
+    "w": "The gradings of this teacher is strict.",
+    "r": "This teacher's grading is strict.",
+    "why": "Grading is uncountable and does not take a plural s here."
+   },
+   {
+    "w": "Grading papers takes much times.",
+    "r": "Grading papers takes a lot of time.",
+    "why": "Time is uncountable, so it cannot be plural."
+   }
+  ],
+  "u": "Grading is the process of giving marks or letter grades to students' work: grading essays, a grading scale. The word is common in American English, while British schools often say marking. It can also mean sorting things by quality, as in the grading of eggs. Grading is uncountable, and the grade itself is the result."
+ },
+ "gravel": {
+  "mis": [
+   {
+    "w": "There are many gravels on the road.",
+    "r": "There is a lot of gravel on the road.",
+    "why": "Gravel is uncountable and has no plural here."
+   },
+   {
+    "w": "The driveway is covered by gravel.",
+    "r": "The driveway is covered with gravel.",
+    "why": "Cover takes with for the material."
+   }
+  ],
+  "u": "Gravel is a loose mix of small stones used for paths, driveways and road surfaces. It is uncountable: some gravel, a load of gravel, a tonne of gravel, and you need a measure word for amounts. It also works as a modifier: a gravel path. Gravel is bigger than sand but smaller than rocks, and the sound is a crunch underfoot."
+ },
+ "heartbreaking": {
+  "mis": [
+   {
+    "w": "I was heartbreaking when I heard the news.",
+    "r": "I was heartbroken when I heard the news.",
+    "why": "-ing describes what causes the feeling; heartbroken describes the person feeling it."
+   },
+   {
+    "w": "It is heart break to see her cry.",
+    "r": "It is heartbreaking to see her cry.",
+    "why": "An adjective is needed after is; heartbreaking is the adjective."
+   }
+  ],
+  "u": "Heartbreaking describes something that causes deep sadness, such as news, a story, a scene or a decision. It describes the cause, while heartbroken describes the person who feels the sadness. Use it with intensifiers like absolutely or truly. Because it is strong, save it for serious situations, and use sad for minor ones."
+ },
+ "heatwave": {
+  "mis": [
+   {
+    "w": "The heatwave lasts since Monday.",
+    "r": "The heatwave has lasted since Monday.",
+    "why": "Since needs the present perfect, not the present simple."
+   },
+   {
+    "w": "There was a hot wave in July.",
+    "r": "There was a heatwave in July.",
+    "why": "The standard word is heatwave, not hot wave."
+   }
+  ],
+  "u": "A heatwave is a long spell of unusually hot weather, usually several days or more, and often comes with official warnings. Typical verbs are hit, sweep across and last. We say during a heatwave or in the middle of a heatwave. Both heatwave and heat wave are seen, but the one-word form is more common in British English."
+ },
+ "helper": {
+  "mis": [
+   {
+    "w": "He is very helper.",
+    "r": "He is very helpful.",
+    "why": "After very, use the adjective helpful; helper is a person noun."
+   },
+   {
+    "w": "The helper in the shop asked what I wanted.",
+    "r": "The shop assistant asked what I wanted.",
+    "why": "A person serving customers is called a shop assistant, not a helper."
+   }
+  ],
+  "u": "A helper is a person who helps with a task, often informally or without much authority: a kitchen helper, a little helper. It is warm and plain, and often used for children or volunteers. For official or skilled roles, assistant or aide sounds more professional. The adjective is helpful, and mixing up the two is a common slip."
+ },
+ "herd": {
+  "mis": [
+   {
+    "w": "A herd of birds flew over the lake.",
+    "r": "A flock of birds flew over the lake.",
+    "why": "Birds gather in flocks; herd is for cattle, elephants and similar animals."
+   },
+   {
+    "w": "A herd of cow ran across the field.",
+    "r": "A herd of cows ran across the field.",
+    "why": "After a herd of, use a plural noun."
+   }
+  ],
+  "u": "A herd is a large group of animals of one kind that live or move together, especially cattle, elephants, deer and horses. Use flock for birds and sheep, and pack for dogs or wolves. The verb herd means to drive people or animals together. Figuratively, herd mentality means following the crowd without thinking."
+ },
+ "imaginative": {
+  "mis": [
+   {
+    "w": "She has a very imaginary mind and writes wonderful stories.",
+    "r": "She has a very imaginative mind and writes wonderful stories.",
+    "why": "Imaginary means not real; imaginative means good at creating ideas."
+   },
+   {
+    "w": "The teacher praised the imaginative of my story.",
+    "r": "The teacher praised the imagination in my story.",
+    "why": "After the, a noun is needed: imagination, not the adjective."
+   }
+  ],
+  "u": "Imaginative describes a person or work that shows original, creative thinking: an imaginative child, an imaginative solution. Be careful not to confuse it with imaginary, which means existing only in the mind, like an imaginary friend. Imagined also differs, meaning not real. The noun is imagination, and the adverb is imaginatively."
+ },
+ "infirmary": {
+  "mis": [
+   {
+    "w": "He was sent to infirmary at school.",
+    "r": "He was sent to the infirmary at school.",
+    "why": "A singular countable noun needs an article."
+   },
+   {
+    "w": "Old age brings infirmary and weakness.",
+    "r": "Old age brings infirmity and weakness.",
+    "why": "Infirmary is a place for the sick; infirmity is the state of being physically weak."
+   }
+  ],
+  "u": "An infirmary is a place for treating minor illness or injury inside an institution such as a school, prison, monastery or military base. It is smaller and simpler than a hospital. In Britain, some older hospitals keep the word in their names, such as the Royal Infirmary. The word is a bit old-fashioned, and sickbay is a common alternative in schools and ships."
+ },
+ "inflow": {
+  "mis": [
+   {
+    "w": "There is a big inflow to foreign money into the economy.",
+    "r": "There is a big inflow of foreign money into the economy.",
+    "why": "Inflow takes of for the thing flowing in."
+   },
+   {
+    "w": "Cash inflow means money that the company spends.",
+    "r": "Cash inflow means money that the company receives.",
+    "why": "Inflow is money coming in; money going out is outflow."
+   }
+  ],
+  "u": "Inflow is the movement of something into a place, such as water into a tank or money into a business. It appears in finance as cash inflow or capital inflow, usually paired with outflow. Use inflow of for the thing and into for the destination: an inflow of funds into the bank. Influx often suggests a large rush of people."
+ },
+ "jasmine": {
+  "mis": [
+   {
+    "w": "I like jasmines tea.",
+    "r": "I like jasmine tea.",
+    "why": "A noun used as a modifier stays singular."
+   },
+   {
+    "w": "The jasmine smells sweetly.",
+    "r": "The jasmine smells sweet.",
+    "why": "After smell, use an adjective, not an adverb."
+   }
+  ],
+  "u": "Jasmine is a climbing shrub with small, fragrant white or yellow flowers, and also the scent or tea made from them. As the plant it is countable, but as flavour or perfume it is uncountable: the smell of jasmine. It is a modifier in jasmine tea and jasmine rice, a fragrant long-grain rice. Jasmine is also a girl's name."
+ },
+ "larceny": {
+  "mis": [
+   {
+    "w": "The larceny took my wallet on the bus.",
+    "r": "The thief took my wallet on the bus.",
+    "why": "Larceny is the crime; the person is a thief."
+   },
+   {
+    "w": "He did a larceny in the shop.",
+    "r": "He committed larceny in the shop.",
+    "why": "Crimes are committed, so use commit rather than do."
+   }
+  ],
+  "u": "Larceny is the legal term for taking someone's property without permission and intending to keep it. It is used in American and some British-law contexts, and is formal. Types include petty or grand larceny, depending on value. People normally say theft or stealing in daily speech. We say commit larceny or be charged with larceny."
+ },
+ "lastly": {
+  "mis": [
+   {
+    "w": "At lastly, I want to thank everyone.",
+    "r": "Lastly, I want to thank everyone.",
+    "why": "Do not add at before lastly; at last is a different phrase."
+   },
+   {
+    "w": "Lastly I arrived home after a long journey.",
+    "r": "At last I arrived home after a long journey.",
+    "why": "Lastly marks the final item in a list; at last means after a long wait."
+   }
+  ],
+  "u": "Lastly is a linking adverb that introduces the final point in a speech, essay or list, usually after firstly or secondly: and lastly, I would like to thank you. It stays at the start of a sentence with a comma. It is not used to mean after a long wait, for which at last is correct. Finally and last of all are close alternatives."
+ }
+}
