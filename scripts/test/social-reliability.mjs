@@ -67,4 +67,5 @@ ok(/rec\.scheduled === before && !rec\.skipped\.some\([^)]*isDeferral/.test(au2)
   const up2 = calls.find(c => c.url.includes('rupload')); ok(up2 && up2.h.file_url === 'https://x/y.mp4' && up2.h.Authorization === 'Bearer PAGETOK', 'fbReel không byte → như cũ (Meta kéo file_url)');
 }
 
+ok(/ledgerBlocker\(db, r\.channel_id, r\.clip/.test(fs.readFileSync(new URL('../../functions/api/_social_auto.js', import.meta.url), 'utf8')) && /releaseLedger\(db, r\.channel_id, r\.clip\); \};/.test(fs.readFileSync(new URL('../../functions/api/_social_auto.js', import.meta.url), 'utf8')), 'ledger-gap ghi bài chặn (by); lỗi Meta trả chỗ sổ cái');
 console.log(fails ? `social-reliability: ${fails} lỗi` : 'social-reliability OK'); process.exit(fails ? 1 : 0);
