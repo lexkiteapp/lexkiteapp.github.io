@@ -1,0 +1,756 @@
+{
+  "v": 1,
+  "tl": "ko",
+  "variant": "ko-KR",
+  "status": "reviewed",
+  "source": {
+    "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 ko_full",
+    "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/ko/ko_full.txt",
+    "license": "CC BY-SA 4.0 (dữ liệu) – chỉ dùng thứ hạng để chọn từ; ghi công trong spec"
+  },
+  "words": [
+    {
+      "word": "이동",
+      "pos": "n",
+      "pron": "이동",
+      "romaja": "idong",
+      "topik": 2,
+      "hanja": "移動",
+      "ipa": "idoŋ",
+      "gl": {
+        "en": "movement, transfer",
+        "es": "movimiento",
+        "pt": "movimento",
+        "fr": "mouvement",
+        "de": "Bewegung",
+        "vi": "di chuyển",
+        "id": "pergerakan",
+        "th": "การเคลื่อนที่",
+        "zh": "移动",
+        "ja": "移動",
+        "ko": "이동",
+        "hi": "गतिशीलता",
+        "ar": "تحرك",
+        "ru": "перемещение",
+        "tr": "hareket"
+      },
+      "ex": {
+        "ko": "이동 시간이 길어요.",
+        "en": "The travel time is long."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "spot": true
+      },
+      "rank": 2135
+    },
+    {
+      "word": "변호사",
+      "pos": "n",
+      "pron": "변호사",
+      "romaja": "byeonhosa",
+      "topik": 2,
+      "hanja": "辯護士",
+      "ipa": "pjʌnhosa",
+      "gl": {
+        "en": "lawyer",
+        "es": "abogado",
+        "pt": "advogado",
+        "fr": "avocat",
+        "de": "Rechtsanwalt",
+        "vi": "luật sư",
+        "id": "pengacara",
+        "th": "ทนายความ",
+        "zh": "律师",
+        "ja": "弁護士",
+        "ko": "변호사",
+        "hi": "वकील",
+        "ar": "محامٍ",
+        "ru": "адвокат",
+        "tr": "avukat"
+      },
+      "ex": {
+        "ko": "변호사는 법을 공부해요.",
+        "en": "Lawyers study law."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 2830
+    },
+    {
+      "word": "새벽",
+      "pos": "n",
+      "pron": "새벽",
+      "romaja": "saebyeok",
+      "topik": 2,
+      "ipa": "sɛbjʌk̚",
+      "gl": {
+        "vi": "rạng sáng",
+        "en": "dawn",
+        "es": "amanecer",
+        "pt": "amanhecer",
+        "fr": "aube",
+        "de": "Morgendämmerung",
+        "id": "fajar",
+        "th": "รุ่งเช้า",
+        "zh": "黎明",
+        "ja": "夜明け",
+        "ko": "새벽",
+        "hi": "भोर",
+        "ar": "الفجر",
+        "ru": "рассвет",
+        "tr": "şafak"
+      },
+      "ex": {
+        "ko": "새벽에 일어나서 조깅을 했어요.",
+        "en": "I got up at dawn and went jogging."
+      },
+      "qa": {
+        "gen": "@cf/openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 3030
+    },
+    {
+      "word": "잡다",
+      "pos": "v",
+      "pron": "잡따",
+      "romaja": "japda",
+      "topik": 2,
+      "conj": "reg",
+      "ipa": "tɕap̚t͈a",
+      "gl": {
+        "vi": "bắt",
+        "en": "to catch; to hold",
+        "es": "atrapar",
+        "pt": "agarrar",
+        "fr": "attraper",
+        "de": "fangen",
+        "id": "menangkap",
+        "th": "จับ",
+        "zh": "抓",
+        "ja": "捕まえる",
+        "ko": "잡다",
+        "hi": "पकड़ना",
+        "ar": "يمسك",
+        "ru": "поймать",
+        "tr": "yakalamak"
+      },
+      "ex": {
+        "ko": "그는 공을 잡아요.",
+        "en": "He catches the ball."
+      },
+      "exForm": "잡아요",
+      "qa": {
+        "gen": "@cf/openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 3814
+    },
+    {
+      "word": "휴대폰",
+      "pos": "n",
+      "pron": "휴대폰",
+      "romaja": "hyudaepon",
+      "topik": 1,
+      "ipa": "hjudɛpʰon",
+      "gl": {
+        "vi": "điện thoại di động",
+        "en": "cell phone",
+        "es": "teléfono móvil",
+        "pt": "celular",
+        "fr": "portable",
+        "de": "Handy",
+        "id": "ponsel",
+        "th": "โทรศัพท์มือถือ",
+        "zh": "手机",
+        "ja": "携帯電話",
+        "ko": "휴대폰",
+        "hi": "सेल फ़ोन",
+        "ar": "هاتف محمول",
+        "ru": "мобильный телефон",
+        "tr": "cep telefonu"
+      },
+      "ex": {
+        "ko": "새 휴대폰을 샀어요.",
+        "en": "I bought a new cell phone."
+      },
+      "exForm": "샀어요",
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 4448
+    },
+    {
+      "word": "넘기다",
+      "pos": "v",
+      "pron": "넘기다",
+      "romaja": "neomgida",
+      "topik": 2,
+      "conj": "reg",
+      "ipa": "nʌmɡida",
+      "gl": {
+        "en": "to hand over; to pass",
+        "vi": "chuyển giao; vượt qua",
+        "es": "pasar",
+        "pt": "passar",
+        "fr": "passer",
+        "de": "weitergeben",
+        "id": "menyerahkan",
+        "th": "ส่งต่อ",
+        "zh": "转交",
+        "ja": "渡す",
+        "ko": "넘기다",
+        "hi": "हस्तांतरित करना",
+        "ar": "نقل",
+        "ru": "передавать",
+        "tr": "iletmek"
+      },
+      "ex": {
+        "ko": "그 물건을 친구에게 넘겨요.",
+        "en": "I pass the item to a friend."
+      },
+      "exForm": "넘겨요",
+      "rank": 4938,
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "word": "둘째",
+      "pos": "n",
+      "pron": "둘째",
+      "romaja": "duljjae",
+      "topik": 1,
+      "ipa": "tult͈ɕɛ",
+      "gl": {
+        "en": "second",
+        "vi": "thứ hai",
+        "es": "segundo",
+        "pt": "segundo",
+        "fr": "deuxième",
+        "de": "zweite",
+        "id": "kedua",
+        "th": "ที่สอง",
+        "zh": "第二",
+        "ja": "二番目",
+        "ko": "둘째",
+        "hi": "दूसरा",
+        "ar": "الثاني",
+        "ru": "второй",
+        "tr": "ikinci"
+      },
+      "ex": {
+        "ko": "그는 둘째 아이예요.",
+        "en": "He is the second child."
+      },
+      "exForm": "둘째 아이예요",
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "wikt": "từ loại n ↔ num"
+      },
+      "rank": 5559
+    },
+    {
+      "word": "숨기다",
+      "pos": "v",
+      "pron": "숨기다",
+      "romaja": "sumgida",
+      "topik": 2,
+      "conj": "reg",
+      "ipa": "sumɡida",
+      "gl": {
+        "en": "to hide",
+        "vi": "giấu",
+        "es": "ocultar",
+        "pt": "esconder",
+        "fr": "cacher",
+        "de": "verstecken",
+        "id": "menyembunyikan",
+        "th": "ซ่อน",
+        "zh": "隐藏",
+        "ja": "隠す",
+        "ko": "숨기다",
+        "hi": "छिपाना",
+        "ar": "إخفاء",
+        "ru": "прятать",
+        "tr": "gizlemek"
+      },
+      "ex": {
+        "ko": "그는 비밀을 숨기는 사람이에요.",
+        "en": "He is a person who hides secrets."
+      },
+      "exForm": "숨기는",
+      "rank": 5809,
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "word": "신체",
+      "pos": "n",
+      "pron": "신체",
+      "romaja": "sinche",
+      "topik": 2,
+      "hanja": "身體",
+      "ipa": "ɕintɕʰe",
+      "gl": {
+        "vi": "cơ thể",
+        "en": "body",
+        "es": "cuerpo",
+        "pt": "corpo",
+        "fr": "corps",
+        "de": "Körper",
+        "id": "tubuh",
+        "th": "ร่างกาย",
+        "zh": "身体",
+        "ja": "体",
+        "ko": "신체",
+        "hi": "शरीर",
+        "ar": "جسم",
+        "ru": "тело",
+        "tr": "vücut"
+      },
+      "ex": {
+        "ko": "신체가 건강해요.",
+        "en": "The body is healthy."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "spot": true
+      },
+      "rank": 8574
+    },
+    {
+      "word": "구두",
+      "pos": "n",
+      "pron": "구두",
+      "romaja": "gudu",
+      "topik": 1,
+      "ipa": "kudu",
+      "gl": {
+        "vi": "giày da",
+        "en": "shoes",
+        "es": "zapatos",
+        "pt": "sapatos",
+        "fr": "chaussures",
+        "de": "Schuhe",
+        "id": "sepatu",
+        "th": "รองเท้า",
+        "zh": "鞋子",
+        "ja": "靴",
+        "ko": "구두",
+        "hi": "जूते",
+        "ar": "أحذية",
+        "ru": "обувь",
+        "tr": "ayakkabı"
+      },
+      "ex": {
+        "ko": "새 구두를 샀어요.",
+        "en": "I bought new shoes."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 8803
+    },
+    {
+      "word": "짜다",
+      "pos": "v",
+      "pron": "짜다",
+      "romaja": "jjada",
+      "topik": 3,
+      "conj": "reg",
+      "ipa": "t͈ɕada",
+      "gl": {
+        "ko": "짜다",
+        "en": "to make (a plan); to knit; to squeeze",
+        "es": "hacer/planear",
+        "pt": "fazer/planejar",
+        "fr": "préparer",
+        "de": "machen/planen",
+        "id": "membuat/merencanakan",
+        "th": "ทำ/วางแผน",
+        "zh": "制定",
+        "ja": "作る",
+        "hi": "बनाना/योजना बनाना",
+        "ar": "يصنع/يخطط",
+        "ru": "делать/планировать",
+        "tr": "yapmak/planlamak",
+        "vi": "lên (kế hoạch); đan; vắt"
+      },
+      "ex": {
+        "ko": "계획을 짜고 있어요.",
+        "en": "I am making a plan."
+      },
+      "exForm": "짜고",
+      "rank": 12963,
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "fixed": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "word": "연주",
+      "pos": "n",
+      "pron": "연주",
+      "romaja": "yeonju",
+      "topik": 2,
+      "hanja": "演奏",
+      "ipa": "jʌndʑu",
+      "gl": {
+        "en": "performance",
+        "es": "interpretación",
+        "pt": "performance",
+        "fr": "performance",
+        "de": "Aufführung",
+        "id": "penampilan",
+        "th": "การแสดง",
+        "zh": "演奏",
+        "ja": "演奏",
+        "ko": "연주",
+        "hi": "प्रदर्शन",
+        "ar": "أداء",
+        "ru": "исполнение",
+        "tr": "performans",
+        "vi": "biểu diễn"
+      },
+      "ex": {
+        "ko": "그는 피아노 연주를 잘해요.",
+        "en": "He plays piano well."
+      },
+      "rank": 13648,
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "fixed": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "word": "투자",
+      "pos": "n",
+      "pron": "투자",
+      "romaja": "tuja",
+      "topik": 2,
+      "hanja": "投資",
+      "ipa": "tʰudʑa",
+      "gl": {
+        "en": "investment",
+        "es": "inversión",
+        "pt": "investimento",
+        "fr": "investissement",
+        "de": "Investition",
+        "id": "investasi",
+        "th": "การลงทุน",
+        "zh": "投资",
+        "ja": "投資",
+        "ko": "투자",
+        "hi": "निवेश",
+        "ar": "استثمار",
+        "ru": "инвестиция",
+        "tr": "yatırım",
+        "vi": "đầu tư"
+      },
+      "ex": {
+        "ko": "그는 주식에 투자해요.",
+        "en": "He invests in stocks."
+      },
+      "rank": 13711,
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "fixed": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "word": "매다",
+      "pos": "v",
+      "pron": "매다",
+      "romaja": "maeda",
+      "topik": 3,
+      "conj": "reg",
+      "ipa": "mɛda",
+      "gl": {
+        "en": "to tie",
+        "es": "atar",
+        "pt": "amarrar",
+        "fr": "lier",
+        "de": "binden",
+        "id": "mengikat",
+        "th": "ผูก",
+        "zh": "系",
+        "ja": "結ぶ",
+        "ko": "매다",
+        "hi": "बाँधना",
+        "ar": "ربط",
+        "ru": "привязывать",
+        "tr": "bağlamak",
+        "vi": "buộc"
+      },
+      "ex": {
+        "ko": "그는 밧줄을 매고 있어요.",
+        "en": "He is tying the rope."
+      },
+      "exForm": "매고",
+      "rank": 13723,
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "fixed": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "word": "바싹",
+      "pos": "adv",
+      "pron": "바싹",
+      "romaja": "bassak",
+      "topik": 2,
+      "ipa": "pas͈ak̚",
+      "gl": {
+        "vi": "khô queo; sát",
+        "en": "thoroughly dry; closely",
+        "es": "seco, firmemente",
+        "pt": "secamente, firmemente",
+        "fr": "à sec, fermement",
+        "de": "trocken, fest",
+        "id": "kering, erat",
+        "th": "แห้ง, อย่างแน่น",
+        "zh": "干燥地, 紧紧地",
+        "ja": "乾いた, しっかりと",
+        "ko": "바싹",
+        "hi": "सूखा, कसकर",
+        "ar": "جافًا, بإحكام",
+        "ru": "сухо, плотно",
+        "tr": "kurumuş, sıkı"
+      },
+      "ex": {
+        "ko": "바싹 말려요.",
+        "en": "Dry it thoroughly."
+      },
+      "rank": 15618,
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "fixed": "openai/gpt-oss-120b",
+        "wikt": "từ loại adv ↔ noun"
+      }
+    },
+    {
+      "word": "끼우다",
+      "pos": "v",
+      "pron": "끼우다",
+      "romaja": "kkiuda",
+      "topik": 2,
+      "conj": "reg",
+      "ipa": "k͈iuda",
+      "gl": {
+        "en": "to insert, to plug",
+        "es": "insertar, conectar",
+        "pt": "inserir, conectar",
+        "fr": "insérer, brancher",
+        "de": "einstecken, anschließen",
+        "id": "menyisipkan, menancapkan",
+        "th": "เสียบ, ต่อ",
+        "zh": "插入，插上",
+        "ja": "差し込む、プラグを差す",
+        "ko": "끼우다",
+        "hi": "लगाना, प्लग करना",
+        "ar": "يُدخل، يوصل",
+        "ru": "вставить, подключить",
+        "tr": "takmak, bağlamak",
+        "vi": "cắm, gắn"
+      },
+      "ex": {
+        "ko": "전구를 소켓에 끼워 주세요.",
+        "en": "Please plug the bulb into the socket."
+      },
+      "exForm": "끼워",
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 16874
+    },
+    {
+      "word": "부두",
+      "pos": "n",
+      "pron": "부두",
+      "romaja": "budu",
+      "topik": 3,
+      "hanja": "埠頭",
+      "ipa": "pudu",
+      "gl": {
+        "ko": "부두",
+        "en": "pier, dock",
+        "es": "muelle",
+        "pt": "cais",
+        "fr": "quai",
+        "de": "Kai",
+        "id": "dermaga",
+        "th": "ท่าเรือ",
+        "zh": "码头",
+        "ja": "埠頭",
+        "hi": "डॉक",
+        "ar": "رصيف",
+        "ru": "пристань",
+        "tr": "iskele",
+        "vi": "bến cảng"
+      },
+      "ex": {
+        "ko": "배는 부두에 정박했어요.",
+        "en": "The ship docked at the pier."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 17936
+    }
+  ]
+}

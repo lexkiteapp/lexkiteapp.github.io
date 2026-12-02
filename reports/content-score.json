@@ -10,15 +10,15 @@
    "parts": [
     {
      "k": "từ#loại duy nhất",
-     "have": 10655,
+     "have": 10656,
      "std": 20000,
      "w": 25,
      "future": false
     },
     {
      "k": "IPA·nghĩa·định nghĩa·ví dụ·CEFR",
-     "have": 10655,
-     "std": 10655,
+     "have": 10656,
+     "std": 10656,
      "w": 20,
      "future": false
     },
@@ -38,21 +38,21 @@
     },
     {
      "k": "IPA Mỹ",
-     "have": 10642,
+     "have": 10643,
      "std": 20000,
      "w": 5,
      "future": false
     },
     {
      "k": "ảnh theo nghĩa",
-     "have": 8612,
+     "have": 8620,
      "std": 20000,
      "w": 15,
      "future": false
     },
     {
      "k": "C2",
-     "have": 1338,
+     "have": 1339,
      "std": 1000,
      "w": 10,
      "future": false
@@ -477,8 +477,8 @@
     },
     {
      "k": "nội dung có lo hợp lệ",
-     "have": 12157,
-     "std": 12161,
+     "have": 12158,
+     "std": 12162,
      "w": 35,
      "future": false
     },
@@ -683,14 +683,14 @@
   },
   "target:ja": {
    "name": "Đích ja",
-   "score": 97.8,
-   "coverage": 97.8,
+   "score": 100,
+   "coverage": 100,
    "pass": 100,
    "errors": 0,
    "parts": [
     {
      "k": "từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4)",
-     "have": 2805,
+     "have": 3205,
      "std": 3000,
      "w": 30,
      "future": true
@@ -741,14 +741,14 @@
   },
   "target:ko": {
    "name": "Đích ko",
-   "score": 80.2,
-   "coverage": 80.2,
+   "score": 81.6,
+   "coverage": 81.6,
    "pass": 100,
    "errors": 0,
    "parts": [
     {
      "k": "từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4)",
-     "have": 1261,
+     "have": 1382,
      "std": 3000,
      "w": 30,
      "future": true
@@ -857,7 +857,7 @@
   },
   "target": {
    "name": "Ngôn ngữ đích",
-   "score": 90.8,
+   "score": 91.5,
    "coverage": 0,
    "pass": 100,
    "errors": 0,
