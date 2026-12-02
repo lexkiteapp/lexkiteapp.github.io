@@ -184,7 +184,7 @@ export function decideProvider({ mode = 'auto', gcWhy = '', metaOk = false }) {
 /** Bước tiếp theo cho 1 bài qua Meta (thuần – test): wait | fb | ig-container | ig-check | done | too-late. */
 export function metaStep({ platform, slot_ms, lock, state = '', gcScheduledUnreachable = false }, now) {
   if (lock && ['posted', 'scheduled'].includes(lock.state)) return lock.state === 'scheduled' && slot_ms + LATE_MS < now ? 'fb-check' : 'done';
-  if (slot_ms < now - (state === 'pushed' ? RESCUE_MAX_MS : MAX_LATE_MS)) return 'too-late';
+  if (slot_ms < now - (state === 'pushed' || state === 'failed' ? RESCUE_MAX_MS : MAX_LATE_MS)) return 'too-late';
   if (gcScheduledUnreachable && now < slot_ms + LATE_MS) return 'wait'; // GrabCast còn giữ lịch mà không gọi hủy được → chỉ cứu khi nó đã trễ
   if (platform === 'facebook_page') return 'fb';
   if (lock && lock.container) return now >= slot_ms - IG_EARLY_MS ? 'ig-check' : 'wait';
@@ -643,8 +643,8 @@ export async function runAuto(env, { src = 'cron', now = Date.now(), fetcher = f
     };
     for (const m of mlist) await chan(m.channel_id).catch(e => { if (e.metaStop && e.ch) dead.add(e.ch); else throw e; }); // sức khỏe/refresh token mỗi kênh (≤ 1 lần/ngày) – kể cả khi chưa có bài
     const served = new Set(mlist.map(m => m.channel_id));
-    const rows = (await all(db, 'SELECT clip, channel_id, platform, slot_ms, state, post_id FROM dist_social WHERE slot_ms BETWEEN ? AND ? ORDER BY slot_ms LIMIT 60', now - RESCUE_MAX_MS, now + Math.min(cfg.lookahead_h, META_AHEAD_H) * 36e5))
-      .filter(r => META_PLATS.includes(r.platform) && cfg.plats[r.platform] && ['planned', 'failed', 'pushed'].includes(r.state) && (r.state === 'pushed' || r.slot_ms >= now - MAX_LATE_MS) && (cardsOnly ? isCardClip(r.clip) : !isCardClip(r.clip) || cfg.carousel));
+    const rows = (await all(db, "SELECT clip, channel_id, platform, slot_ms, state, post_id FROM dist_social WHERE slot_ms BETWEEN ? AND ? AND state IN ('planned', 'failed', 'pushed') AND platform IN ('facebook_page', 'instagram') ORDER BY slot_ms LIMIT 60", now - RESCUE_MAX_MS, now + Math.min(cfg.lookahead_h, META_AHEAD_H) * 36e5))
+      .filter(r => META_PLATS.includes(r.platform) && cfg.plats[r.platform] && ['planned', 'failed', 'pushed'].includes(r.state) && (r.state !== 'planned' || r.slot_ms >= now - MAX_LATE_MS) && (cardsOnly ? isCardClip(r.clip) : !isCardClip(r.clip) || cfg.carousel));
     for (const r of rows) if (!served.has(r.channel_id)) rec.skipped.push({ clip: r.clip, ch: r.channel_id, why: 'meta-no-token' });
     const mine = rows.filter(r => served.has(r.channel_id));
     const manual = cfg.auto_approve ? await manualCounts(db) : {}, manualFc = cfg.auto_approve ? await manualCounts(db, { fc: true }) : {};
@@ -770,7 +770,7 @@ export async function runAuto(env, { src = 'cron', now = Date.now(), fetcher = f
         await done(r, bid, pub.media_id, 'ig', pub.permalink, true); M.posted++;
       } catch (e) {
         if (e.metaStop) { if (e.ch) { dead.add(e.ch); continue; } throw e; }
-        await mfail(e.step || 'error', e.code || 'error');
+        await mfail(e.step || 'error', (e.code || 'error') + (e.detail ? ' ' + e.detail : ''));
       }
     }
   }

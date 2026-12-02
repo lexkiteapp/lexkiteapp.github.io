@@ -1,0 +1,61 @@
+{
+ "_doc": "Màn Lên cấp (lsn-levelup): hiện sau bài cuối của một chặng (Ux1.unitAt) TRƯỚC màn Hoàn thành bài. d do web/js/lesson/ui.js levelUp() dựng từ dữ liệu thật: số chặng vừa xong → chặng mới, XP bài vừa học, tên chặng kế + số từ + 2 dạng bài đầu. Ama (Chars, 2D) thay ô giữ chỗ giáo viên; chip CEFR/'A2 → B1' mẫu bịa bỏ → chip kỳ thi + 'Chặng a → b'. Nút Tiếp tục = sang màn Hoàn thành bài; Chia sẻ = Web Share/chép.",
+ "i18n": {
+  "Close": "Thoát bài học",
+  "Level up!": "Lên cấp!",
+  "Your English active vocabulary is climbing higher.": "Vốn từ của bạn đang tăng lên.",
+  "You earned this! 🌟": "Bạn xứng đáng nhận!",
+  "MILESTONE": "Mốc",
+  "NEW UNIT UNLOCKED": "Mở khóa chặng mới",
+  "Continue": "Tiếp tục",
+  "Share achievement": "Chia sẻ thành tích"
+ },
+ "text": {
+  "CEFR B1 · VOCABULARY": "d.chip",
+  "✨ LESSON COMPLETE": "t('Hoàn thành bài học!')",
+  "A2 → B1": "d.mile",
+  "LEVEL 4": "d.from",
+  "LEVEL 5": "d.to",
+  "+120 XP earned": "d.xp",
+  "Unit 5: Travel & directions": "d.unit",
+  "Master 16 authentic phrases for navigating airports, trains, and asking locals for help.": "d.desc",
+  "Airport role-play": "d.c1",
+  "Native 3-beat audio": "d.c2"
+ },
+ "tag": {
+  ":scope > main > header > button": {
+   "to": "a"
+  }
+ },
+ "attr": {
+  ":scope > main > header > button": {
+   "id": "'lsnLvX'",
+   "href": "d.close",
+   "aria-label": "t('Thoát bài học')"
+  },
+  ":scope > main > footer > button:nth-child(1)": {
+   "id": "'lsnLvGo'",
+   "type": "'button'"
+  },
+  ":scope > main > footer > button:nth-child(2)": {
+   "id": "'lsnLvShare'",
+   "type": "'button'"
+  }
+ },
+ "remove": [
+  ":scope .teacher-slot > span"
+ ],
+ "html": {
+  ":scope .teacher-slot > div:nth-child(2)": "Chars.slot('ama', { pose: 'cheer', size: 192 })",
+  ":scope > main > div:nth-child(1) > span": "'auto_awesome'"
+ },
+ "setClass": {
+  ":scope .teacher-slot > div:nth-child(2)": "relative w-24 h-24 shrink-0"
+ },
+ "recolor": {
+  "lt:shadow-[0_2px_0_theme(colors.secondary)]": "lt:shadow-[0_2px_0_#895100]",
+  "text-[#fe9d19]": "lt:text-[#00514d] dk:text-[#5FD0C4]",
+  "opacity-50": "opacity-70",
+  "lt:text-[#bec9c7]": "lt:text-[#74817F]"
+ }
+}
