@@ -1,0 +1,313 @@
+{
+  "v": 1,
+  "tl": "ko",
+  "variant": "ko-KR",
+  "status": "reviewed",
+  "source": {
+    "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 ko_full",
+    "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/ko/ko_full.txt",
+    "license": "CC BY-SA 4.0 (dữ liệu) – chỉ dùng thứ hạng để chọn từ; ghi công trong spec"
+  },
+  "words": [
+    {
+      "word": "대량",
+      "pos": "n",
+      "pron": "대량",
+      "romaja": "daeryang",
+      "topik": 3,
+      "hanja": "大量",
+      "ipa": "tɛɾjaŋ",
+      "gl": {
+        "vi": "lượng lớn",
+        "en": "large amount",
+        "es": "gran cantidad",
+        "pt": "grande quantidade",
+        "fr": "grande quantité",
+        "de": "große Menge",
+        "id": "jumlah besar",
+        "th": "จำนวนมาก",
+        "zh": "大量",
+        "ja": "大量",
+        "ko": "대량",
+        "hi": "बड़ी मात्रा",
+        "ar": "كمية كبيرة",
+        "ru": "большое количество",
+        "tr": "büyük miktar"
+      },
+      "ex": {
+        "ko": "대량 생산이 가능해요.",
+        "en": "Mass production is possible."
+      },
+      "qa": {
+        "gen": "@cf/openai/gpt-oss-120b",
+        "judges": [
+          "gemini-3.6-flash",
+          "qwen/qwen3.8-27b"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "spot": true
+      },
+      "rank": 10771
+    },
+    {
+      "word": "심호흡",
+      "pos": "n",
+      "pron": "심호흡",
+      "romaja": "simhoheup",
+      "topik": 2,
+      "hanja": "心呼吸",
+      "ipa": "ɕimhohɯp̚",
+      "gl": {
+        "en": "deep breath",
+        "ko": "심호흡",
+        "es": "respiración profunda",
+        "fr": "respiration profonde",
+        "de": "tiefes Atmen",
+        "vi": "hít thở sâu",
+        "th": "การหายใจลึก",
+        "zh": "深呼吸",
+        "ja": "深呼吸",
+        "hi": "गहरी साँस लेना",
+        "ar": "تنفس عميق",
+        "ru": "глубокое дыхание",
+        "pt": "respiração profunda",
+        "id": "pernapasan dalam",
+        "tr": "derin nefes alma"
+      },
+      "ex": {
+        "ko": "운동 전에 심호흡을 해요.",
+        "en": "I do deep breathing before exercise."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 13200
+    },
+    {
+      "word": "예산",
+      "pos": "n",
+      "pron": "예산",
+      "romaja": "yesan",
+      "topik": 2,
+      "hanja": "預算",
+      "ipa": "jesan",
+      "gl": {
+        "en": "budget",
+        "ko": "예산",
+        "es": "presupuesto",
+        "fr": "budget",
+        "de": "Haushalt",
+        "vi": "ngân sách",
+        "th": "งบประมาณ",
+        "zh": "预算",
+        "ja": "予算",
+        "hi": "बजट",
+        "ar": "ميزانية",
+        "ru": "бюджет",
+        "pt": "orçamento",
+        "id": "anggaran",
+        "tr": "bütçe"
+      },
+      "ex": {
+        "ko": "정부는 새로운 예산을 발표했어요.",
+        "en": "The government announced a new budget."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 13367
+    },
+    {
+      "word": "소리",
+      "pos": "n",
+      "pron": "소리",
+      "romaja": "sori",
+      "topik": 1,
+      "ipa": "soɾi",
+      "gl": {
+        "vi": "âm thanh; tiếng",
+        "en": "sound",
+        "es": "sonido",
+        "pt": "som",
+        "fr": "son",
+        "de": "Klang",
+        "id": "suara",
+        "th": "เสียง",
+        "zh": "声音",
+        "ja": "音",
+        "ko": "소리",
+        "hi": "ध्वनि",
+        "ar": "صوت",
+        "ru": "звук",
+        "tr": "ses"
+      },
+      "ex": {
+        "ko": "밖에서 이상한 소리가 나요.",
+        "en": "A strange sound is coming from outside."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 21417
+    },
+    {
+      "word": "필수",
+      "pos": "n",
+      "pron": "필수",
+      "romaja": "pilsu",
+      "topik": 2,
+      "hanja": "必須",
+      "ipa": "pʰilsu",
+      "gl": {
+        "vi": "cần thiết",
+        "en": "essential",
+        "es": "esencial",
+        "pt": "essencial",
+        "fr": "essentiel",
+        "de": "unverzichtbar",
+        "id": "penting",
+        "th": "จำเป็น",
+        "zh": "必需",
+        "ja": "必須",
+        "ko": "필수",
+        "hi": "आवश्यक",
+        "ar": "ضروري",
+        "ru": "необходимый",
+        "tr": "gerekli"
+      },
+      "ex": {
+        "ko": "이것은 필수예요.",
+        "en": "This is essential."
+      },
+      "rank": 21578,
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "fixed": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "word": "러시아어",
+      "pos": "n",
+      "pron": "러시아어",
+      "romaja": "reosiaeo",
+      "topik": 4,
+      "ipa": "ɾʌɕiaʌ",
+      "gl": {
+        "vi": "tiếng Nga",
+        "en": "Russian language",
+        "es": "idioma ruso",
+        "pt": "língua russa",
+        "fr": "langue russe",
+        "de": "Russisch",
+        "id": "bahasa Rusia",
+        "th": "ภาษารัสเซีย",
+        "zh": "俄语",
+        "ja": "ロシア語",
+        "ko": "러시아어",
+        "hi": "रूसी भाषा",
+        "ar": "اللغة الروسية",
+        "ru": "русский язык",
+        "tr": "Rusça"
+      },
+      "ex": {
+        "ko": "저는 러시아어를 공부해요.",
+        "en": "I study Russian."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 22260
+    },
+    {
+      "word": "피드백",
+      "pos": "n",
+      "pron": "피드백",
+      "romaja": "pideubaek",
+      "topik": 4,
+      "ipa": "pʰidɯbɛk̚",
+      "gl": {
+        "vi": "phản hồi",
+        "en": "feedback",
+        "es": "retroalimentación",
+        "pt": "feedback",
+        "fr": "retour d'information",
+        "de": "Rückmeldung",
+        "id": "umpan balik",
+        "th": "ข้อเสนอแนะ",
+        "zh": "反馈",
+        "ja": "フィードバック",
+        "ko": "피드백",
+        "hi": "प्रतिक्रिया",
+        "ar": "ملاحظات",
+        "ru": "обратная связь",
+        "tr": "geri bildirim"
+      },
+      "ex": {
+        "ko": "피드백을 주세요.",
+        "en": "Please give me feedback."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 22616
+    }
+  ]
+}

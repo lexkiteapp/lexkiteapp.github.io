@@ -1,0 +1,396 @@
+{
+  "v": 1,
+  "tl": "ko",
+  "variant": "ko-KR",
+  "status": "reviewed",
+  "source": {
+    "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 ko_full",
+    "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/ko/ko_full.txt",
+    "license": "CC BY-SA 4.0 (dữ liệu) – chỉ dùng thứ hạng để chọn từ; ghi công trong spec"
+  },
+  "words": [
+    {
+      "word": "금방",
+      "pos": "adv",
+      "pron": "금방",
+      "romaja": "geumbang",
+      "topik": 1,
+      "ipa": "kɯmbaŋ",
+      "gl": {
+        "vi": "ngay lập tức",
+        "en": "right away",
+        "es": "inmediatamente",
+        "pt": "imediatamente",
+        "fr": "immédiatement",
+        "de": "sofort",
+        "id": "segera",
+        "th": "ทันที",
+        "zh": "马上",
+        "ja": "すぐに",
+        "ko": "금방",
+        "hi": "तुरंत",
+        "ar": "فورا",
+        "ru": "сразу",
+        "tr": "hemen"
+      },
+      "ex": {
+        "ko": "금방 돌아올게요.",
+        "en": "I'll be back right away."
+      },
+      "rank": 572,
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "word": "요즘",
+      "pos": "n",
+      "pron": "요즘",
+      "romaja": "yojeum",
+      "topik": 1,
+      "ipa": "jodʑɯm",
+      "gl": {
+        "vi": "gần đây",
+        "en": "these days",
+        "es": "hoy en día",
+        "pt": "nos dias de hoje",
+        "fr": "ces jours-ci",
+        "de": "heutzutage",
+        "id": "akhir-akhir ini",
+        "th": "ช่วงนี้",
+        "zh": "最近",
+        "ja": "最近",
+        "ko": "요즘",
+        "hi": "इन दिनों",
+        "ar": "في هذه الأيام",
+        "ru": "в последнее время",
+        "tr": "son zamanlarda"
+      },
+      "ex": {
+        "ko": "요즘 날씨가 추워요.",
+        "en": "The weather is cold these days."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 810
+    },
+    {
+      "word": "괜히",
+      "pos": "adv",
+      "pron": "괜히",
+      "romaja": "gwaenhi",
+      "topik": 2,
+      "ipa": "kwɛnhi",
+      "gl": {
+        "vi": "vô cớ; thừa thãi",
+        "en": "for no reason; needlessly",
+        "es": "innecesariamente",
+        "pt": "desnecessariamente",
+        "fr": "inutilement",
+        "de": "unnötigerweise",
+        "id": "tanpa alasan",
+        "th": "โดยไม่จำเป็น",
+        "zh": "无缘无故",
+        "ja": "むやみに",
+        "ko": "괜히",
+        "hi": "बिना कारण",
+        "ar": "بدون سبب",
+        "ru": "без причины",
+        "tr": "gereksiz yere"
+      },
+      "ex": {
+        "ko": "괜히 걱정하지 마세요.",
+        "en": "Don't worry needlessly."
+      },
+      "rank": 2331,
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "word": "따라서",
+      "pos": "conj",
+      "pron": "따라서",
+      "romaja": "ttaraseo",
+      "topik": 2,
+      "ipa": "t͈aɾasʌ",
+      "gl": {
+        "vi": "vì vậy",
+        "en": "therefore",
+        "es": "por lo tanto",
+        "pt": "portanto",
+        "fr": "donc",
+        "de": "deshalb",
+        "id": "oleh karena itu",
+        "th": "ดังนั้น",
+        "zh": "因此",
+        "ja": "したがって",
+        "ko": "따라서",
+        "hi": "इसलिए",
+        "ar": "لذلك",
+        "ru": "поэтому",
+        "tr": "bu yüzden"
+      },
+      "ex": {
+        "ko": "비가 많이 왔어요. 따라서 우리는 집에 있었어요.",
+        "en": "It rained a lot. Therefore, we stayed at home."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "wikt": "từ loại conj ↔ adv"
+      },
+      "rank": 2694
+    },
+    {
+      "word": "화상",
+      "pos": "n",
+      "pron": "화상",
+      "romaja": "hwasang",
+      "topik": 3,
+      "hanja": "火傷",
+      "ipa": "hwasaŋ",
+      "gl": {
+        "en": "burn (injury)",
+        "es": "quemadura",
+        "pt": "queimadura",
+        "fr": "brûlure",
+        "de": "Verbrennung",
+        "vi": "bỏng",
+        "id": "luka bakar",
+        "th": "แผลไหม้",
+        "zh": "烧伤",
+        "ja": "やけど",
+        "ko": "화상",
+        "hi": "जलन",
+        "ar": "حروق",
+        "ru": "ожог",
+        "tr": "yanık"
+      },
+      "ex": {
+        "ko": "그는 화상을 입었어요.",
+        "en": "He got a burn."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 9521
+    },
+    {
+      "word": "소개",
+      "pos": "n",
+      "pron": "소개",
+      "romaja": "sogae",
+      "topik": 1,
+      "hanja": "介紹",
+      "ipa": "soɡɛ",
+      "gl": {
+        "en": "introduction",
+        "vi": "giới thiệu",
+        "es": "presentación",
+        "pt": "apresentação",
+        "fr": "introduction",
+        "de": "Einführung",
+        "id": "perkenalan",
+        "th": "การแนะนำ",
+        "zh": "介绍",
+        "ja": "紹介",
+        "ko": "소개",
+        "hi": "परिचय",
+        "ar": "مقدمة",
+        "ru": "введение",
+        "tr": "tanıtım"
+      },
+      "ex": {
+        "ko": "저는 친구에게 제 동생을 소개했어요.",
+        "en": "I introduced my younger sibling to a friend."
+      },
+      "exForm": "소개했어요",
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 10977
+    },
+    {
+      "word": "싱글",
+      "pos": "n",
+      "pron": "싱글",
+      "romaja": "singgeul",
+      "topik": 2,
+      "ipa": "ɕiŋɡɯl",
+      "gl": {
+        "ko": "싱글",
+        "en": "single (song)",
+        "es": "sencillo",
+        "pt": "single",
+        "fr": "single",
+        "de": "Single",
+        "id": "single",
+        "th": "ซิงเกิ้ล",
+        "zh": "单曲",
+        "ja": "シングル",
+        "hi": "सिंगल",
+        "ar": "سنجِل",
+        "ru": "сингл",
+        "tr": "single",
+        "vi": "single"
+      },
+      "ex": {
+        "ko": "이 노래는 싱글이에요.",
+        "en": "This song is a single."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 13188
+    },
+    {
+      "word": "외출",
+      "pos": "n",
+      "pron": "외출",
+      "romaja": "oechul",
+      "topik": 2,
+      "ipa": "wetɕʰul",
+      "gl": {
+        "ko": "외출",
+        "en": "going out",
+        "es": "salida",
+        "pt": "saída",
+        "fr": "sortie",
+        "de": "Ausgehen",
+        "id": "keluar",
+        "th": "ออกนอกบ้าน",
+        "zh": "外出",
+        "ja": "外出",
+        "hi": "बाहर जाना",
+        "ar": "الخروج",
+        "ru": "выход",
+        "tr": "dışarı çıkma",
+        "vi": "ra ngoài"
+      },
+      "ex": {
+        "ko": "오늘은 외출을 할 거예요.",
+        "en": "I will go out today."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 13400
+    },
+    {
+      "word": "날마다",
+      "pos": "adv",
+      "pron": "날마다",
+      "romaja": "nalmada",
+      "topik": 2,
+      "ipa": "nalmada",
+      "gl": {
+        "vi": "mỗi ngày",
+        "en": "every day",
+        "es": "cada día",
+        "pt": "todos os dias",
+        "fr": "tous les jours",
+        "de": "jeden Tag",
+        "id": "setiap hari",
+        "th": "ทุกวัน",
+        "zh": "每天",
+        "ja": "毎日",
+        "ko": "날마다",
+        "hi": "हर दिन",
+        "ar": "كل يوم",
+        "ru": "каждый день",
+        "tr": "her gün"
+      },
+      "ex": {
+        "ko": "날마다 아침에 커피를 마셔요.",
+        "en": "I drink coffee every morning."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "spot": true
+      },
+      "rank": 15693
+    }
+  ]
+}

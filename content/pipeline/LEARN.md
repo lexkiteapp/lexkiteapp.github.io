@@ -44,8 +44,8 @@ a = Truy hồi chủ động · b = Lặp lại giãn cách · c = Tải nhận 
 | 25 | Bộ từ | xw-time-place | B2 | 77.5 | mã hoá kép 62% (ảnh/audio từ/audio câu) · mẹo nhớ cho từ dễ nhầm (gold "why"): 0% |
 | 26 | Bộ từ | ex-toeic-l | B1 | 77.7 | ngữ cảnh: 18/108 từ chưa có câu gốc ≥ 5 từ chứa từ · mã hoá kép 67% (ảnh/audio từ/audio câu) · mẹo nhớ cho từ dễ nhầm (gold "why"): 0% |
 | 27 | Bộ từ | dom-mkt | B2 | 77.8 | mẹo nhớ cho từ dễ nhầm (gold "why"): 11% · ví dụ: thiếu collocation/đồng nghĩa |
-| 28 | Bộ từ | office-it | B1 | 78.1 | mẹo nhớ cho từ dễ nhầm (gold "why"): 0% |
-| 29 | Bộ từ | technology | C1 | 78.2 | mã hoá kép 70% (ảnh/audio từ/audio câu) · mẹo nhớ cho từ dễ nhầm (gold "why"): 0% |
+| 28 | Bộ từ | technology | C1 | 77.9 | mã hoá kép 70% (ảnh/audio từ/audio câu) · mẹo nhớ cho từ dễ nhầm (gold "why"): 0% |
+| 29 | Bộ từ | office-it | B1 | 78.1 | mẹo nhớ cho từ dễ nhầm (gold "why"): 0% |
 | 30 | Bộ từ | xw-religion-history | C1 | 78.3 | mã hoá kép 63% (ảnh/audio từ/audio câu) · mẹo nhớ cho từ dễ nhầm (gold "why"): 0% |
 
 ## Lỗi theo tiêu chí (số đơn vị < 60 điểm ở tiêu chí đó)

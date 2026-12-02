@@ -1,0 +1,962 @@
+{
+  "v": 1,
+  "tl": "ko",
+  "variant": "ko-KR",
+  "status": "reviewed",
+  "source": {
+    "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 ko_full",
+    "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/ko/ko_full.txt",
+    "license": "CC BY-SA 4.0 (dữ liệu) – chỉ dùng thứ hạng để chọn từ; ghi công trong spec"
+  },
+  "words": [
+    {
+      "word": "유감",
+      "pos": "n",
+      "pron": "유감",
+      "romaja": "yugam",
+      "topik": 2,
+      "hanja": "遺憾",
+      "ipa": "juɡam",
+      "gl": {
+        "vi": "tiếc",
+        "en": "regret",
+        "es": "lamento",
+        "pt": "lamento",
+        "fr": "regret",
+        "de": "Bedauern",
+        "id": "penyesalan",
+        "th": "เสียใจ",
+        "zh": "遗憾",
+        "ja": "遺憾",
+        "ko": "유감",
+        "hi": "अफ़सोस",
+        "ar": "أسف",
+        "ru": "сожаление",
+        "tr": "üzü"
+      },
+      "ex": {
+        "ko": "유감이지만, 저는 못 가요.",
+        "en": "I'm sorry, but I can't go."
+      },
+      "exForm": "유감이지만",
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "spot": true
+      },
+      "rank": 8817
+    },
+    {
+      "word": "도망치다",
+      "pos": "v",
+      "pron": "도망치다",
+      "romaja": "domangchida",
+      "topik": 3,
+      "conj": "reg",
+      "ipa": "tomaŋtɕʰida",
+      "gl": {
+        "vi": "trốn chạy",
+        "en": "to escape",
+        "es": "escapar",
+        "pt": "escapar",
+        "fr": "s'échapper",
+        "de": "fliehen",
+        "id": "melarikan diri",
+        "th": "หนี",
+        "zh": "逃跑",
+        "ja": "逃げる",
+        "ko": "도망치다",
+        "hi": "भागना",
+        "ar": "يهرب",
+        "ru": "убегать",
+        "tr": "kaçmak"
+      },
+      "ex": {
+        "ko": "그는 도망친 뒤에 잡혔어요.",
+        "en": "He was caught after escaping."
+      },
+      "exForm": "도망친",
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "spot": true
+      },
+      "rank": 9384
+    },
+    {
+      "word": "한편",
+      "pos": "adv",
+      "pron": "한편",
+      "romaja": "hanpyeon",
+      "topik": 2,
+      "ipa": "hanpʰjʌn",
+      "gl": {
+        "vi": "mặt khác",
+        "en": "on the other hand",
+        "es": "por otro lado",
+        "pt": "por outro lado",
+        "fr": "d'autre part",
+        "de": "andererseits",
+        "id": "di sisi lain",
+        "th": "ในอีกด้านหนึ่ง",
+        "zh": "另一方面",
+        "ja": "一方で",
+        "ko": "한편",
+        "hi": "दूसरी ओर",
+        "ar": "من ناحية أخرى",
+        "ru": "с другой стороны",
+        "tr": "diğer yandan"
+      },
+      "ex": {
+        "ko": "한편, 그는 늦게 도착했어요.",
+        "en": "On the other hand, he arrived late."
+      },
+      "rank": 13345,
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "word": "뒤지다",
+      "pos": "v",
+      "pron": "뒤지다",
+      "romaja": "dwijida",
+      "topik": 3,
+      "conj": "reg",
+      "ipa": "tɥidʑida",
+      "gl": {
+        "vi": "lục lọi; bới tìm",
+        "en": "to rummage through; to search",
+        "es": "buscar; cavar",
+        "pt": "procurar; cavar",
+        "fr": "chercher; creuser",
+        "de": "suchen; graben",
+        "id": "mencari; menggali",
+        "th": "ค้นหา; ขุด",
+        "zh": "搜索; 挖掘",
+        "ja": "探す; 掘る",
+        "ko": "뒤지다",
+        "hi": "खोजना; खोदना",
+        "ar": "يبحث; يحفر",
+        "ru": "искать; копать",
+        "tr": "aramak; kazmak"
+      },
+      "ex": {
+        "ko": "그는 서류를 뒤지고 있어요.",
+        "en": "He is searching the documents."
+      },
+      "exForm": "뒤지고",
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 13442
+    },
+    {
+      "word": "푸딩",
+      "pos": "n",
+      "pron": "푸딩",
+      "romaja": "puding",
+      "topik": 2,
+      "ipa": "pʰudiŋ",
+      "gl": {
+        "vi": "bánh pudding",
+        "en": "pudding",
+        "es": "pudin",
+        "pt": "pudim",
+        "fr": "pudding",
+        "de": "Pudding",
+        "id": "puding",
+        "th": "พุดดิ้ง",
+        "zh": "布丁",
+        "ja": "プリン",
+        "ko": "푸딩",
+        "hi": "पुडिंग",
+        "ar": "بودينغ",
+        "ru": "пудинг",
+        "tr": "puding"
+      },
+      "ex": {
+        "ko": "디저트로 푸딩을 먹었어요.",
+        "en": "I ate pudding for dessert."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 13465
+    },
+    {
+      "word": "트라우마",
+      "pos": "n",
+      "pron": "트라우마",
+      "romaja": "teurauma",
+      "topik": 4,
+      "ipa": "tʰɯɾauma",
+      "gl": {
+        "vi": "chấn thương tâm lý",
+        "en": "trauma",
+        "es": "trauma",
+        "pt": "trauma",
+        "fr": "traumatisme",
+        "de": "Trauma",
+        "id": "trauma",
+        "th": "บาดแผลจิตใจ",
+        "zh": "创伤",
+        "ja": "トラウマ",
+        "ko": "트라우마",
+        "hi": "आघात",
+        "ar": "صدمة",
+        "ru": "травма",
+        "tr": "travma"
+      },
+      "ex": {
+        "ko": "그는 트라우마 때문에 못 잤어요.",
+        "en": "He couldn't sleep because of trauma."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 13522
+    },
+    {
+      "word": "남동생",
+      "pos": "n",
+      "pron": "남동생",
+      "romaja": "namdongsaeng",
+      "topik": 1,
+      "ipa": "namdoŋsɛŋ",
+      "gl": {
+        "vi": "em trai",
+        "en": "younger brother",
+        "es": "hermano menor",
+        "pt": "irmão mais novo",
+        "fr": "frère cadet",
+        "de": "jüngerer Bruder",
+        "id": "adik laki‑laki",
+        "th": "น้องชาย",
+        "zh": "弟弟",
+        "ja": "弟",
+        "ko": "남동생",
+        "hi": "छोटा भाई",
+        "ar": "الأخ الأصغر",
+        "ru": "младший брат",
+        "tr": "küçük erkek kardeş"
+      },
+      "ex": {
+        "ko": "제 남동생은 대학생이에요.",
+        "en": "My younger brother is a university student."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 18216
+    },
+    {
+      "word": "항해",
+      "pos": "n",
+      "pron": "항해",
+      "romaja": "hanghae",
+      "topik": 5,
+      "ipa": "haŋhɛ",
+      "gl": {
+        "vi": "chuyến đi biển; hàng hải",
+        "en": "voyage; sailing",
+        "es": "navegación",
+        "pt": "navegação",
+        "fr": "navigation",
+        "de": "Navigation",
+        "id": "navigasi",
+        "th": "การเดินเรือ",
+        "zh": "航海",
+        "ja": "航海",
+        "ko": "항해",
+        "hi": "समुद्र यात्रा",
+        "ar": "إبحار",
+        "ru": "плавание",
+        "tr": "seyir"
+      },
+      "ex": {
+        "ko": "우리는 항해를 시작했어요.",
+        "en": "We began the voyage."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 18275
+    },
+    {
+      "word": "스토커",
+      "pos": "n",
+      "pron": "스토커",
+      "romaja": "seutokeo",
+      "topik": 5,
+      "ipa": "sɯtʰokʰʌ",
+      "gl": {
+        "vi": "kẻ theo dõi",
+        "en": "stalker",
+        "es": "acosador",
+        "pt": "perseguidor",
+        "fr": "harceleur",
+        "de": "Stalker",
+        "id": "penguntit",
+        "th": "ผู้ตาม",
+        "zh": "跟踪者",
+        "ja": "ストーカー",
+        "ko": "스토커",
+        "hi": "स्टॉकर",
+        "ar": "متعقب",
+        "ru": "преследователь",
+        "tr": "takipçi"
+      },
+      "ex": {
+        "ko": "그는 스토커 같아요.",
+        "en": "He seems like a stalker."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 20021
+    },
+    {
+      "word": "맡다",
+      "pos": "v",
+      "pron": "맏따",
+      "romaja": "matda",
+      "topik": 3,
+      "conj": "reg",
+      "ipa": "mat̚t͈a",
+      "gl": {
+        "vi": "đảm nhận",
+        "en": "to take charge of",
+        "es": "encargarse",
+        "pt": "assumir",
+        "fr": "assumer",
+        "de": "übernehmen",
+        "id": "mengambil alih",
+        "th": "รับผิดชอบ",
+        "zh": "承担",
+        "ja": "任せる",
+        "ko": "맡다",
+        "hi": "सौंपना",
+        "ar": "يتولى",
+        "ru": "взять на себя",
+        "tr": "üstlenmek"
+      },
+      "ex": {
+        "ko": "그 일은 제가 맡을게요.",
+        "en": "I'll take charge of that job."
+      },
+      "exForm": "맡을게요",
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 20059
+    },
+    {
+      "word": "만족",
+      "pos": "n",
+      "pron": "만족",
+      "romaja": "manjok",
+      "topik": 2,
+      "hanja": "滿足",
+      "ipa": "mandʑok̚",
+      "gl": {
+        "en": "satisfaction",
+        "es": "satisfacción",
+        "pt": "satisfação",
+        "fr": "satisfaction",
+        "de": "Zufriedenheit",
+        "vi": "sự hài lòng",
+        "id": "kepuasan",
+        "th": "ความพึงพอใจ",
+        "zh": "满足",
+        "ja": "満足",
+        "ko": "만족",
+        "hi": "संतुष्टि",
+        "ar": "رضا",
+        "ru": "удовлетворение",
+        "tr": "memnuniyet"
+      },
+      "ex": {
+        "ko": "그는 만족해요.",
+        "en": "He is satisfied."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 21832
+    },
+    {
+      "word": "지르다",
+      "pos": "v",
+      "pron": "지르다",
+      "romaja": "jireuda",
+      "topik": 3,
+      "conj": "르",
+      "ipa": "tɕiɾɯda",
+      "gl": {
+        "vi": "la hét",
+        "en": "to shout",
+        "es": "gritar",
+        "pt": "gritar",
+        "fr": "crier",
+        "de": "schreien",
+        "id": "berteriak",
+        "th": "ตะโกน",
+        "zh": "喊叫",
+        "ja": "叫ぶ",
+        "ko": "지르다",
+        "hi": "चिल्लाना",
+        "ar": "يصرخ",
+        "ru": "кричать",
+        "tr": "bağırmak"
+      },
+      "ex": {
+        "ko": "그는 소리를 지르지 않았어요.",
+        "en": "He didn't shout."
+      },
+      "exForm": "지르지",
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 23567
+    },
+    {
+      "word": "발진",
+      "pos": "n",
+      "pron": "발진",
+      "romaja": "baljin",
+      "topik": 3,
+      "hanja": "發疹",
+      "ipa": "paldʑin",
+      "gl": {
+        "vi": "phát ban",
+        "en": "rash",
+        "es": "erupción",
+        "pt": "erupção",
+        "fr": "éruption",
+        "de": "Ausschlag",
+        "id": "ruam kulit",
+        "th": "ผื่น",
+        "zh": "皮疹",
+        "ja": "発疹",
+        "ko": "발진",
+        "hi": "दाद",
+        "ar": "طفح جلدي",
+        "ru": "сыпь",
+        "tr": "döküntü"
+      },
+      "ex": {
+        "ko": "그는 발진 때문에 병원에 갔어요.",
+        "en": "He went to the hospital because of a rash."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 23666
+    },
+    {
+      "word": "곰팡이",
+      "pos": "n",
+      "pron": "곰팡이",
+      "romaja": "gompangi",
+      "topik": 2,
+      "ipa": "kompʰaŋi",
+      "gl": {
+        "vi": "nấm mốc",
+        "en": "mold",
+        "es": "moho",
+        "pt": "mofo",
+        "fr": "moisissure",
+        "de": "Schimmel",
+        "id": "jamur",
+        "th": "เชื้อรา",
+        "zh": "霉菌",
+        "ja": "カビ",
+        "ko": "곰팡이",
+        "hi": "फफूँद",
+        "ar": "عفن",
+        "ru": "плесень",
+        "tr": "küf"
+      },
+      "ex": {
+        "ko": "빵에 곰팡이가 피었어요.",
+        "en": "Mold grew on the bread."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 23942
+    },
+    {
+      "word": "골수",
+      "pos": "n",
+      "pron": "골수",
+      "romaja": "golsu",
+      "topik": 4,
+      "hanja": "骨髓",
+      "ipa": "kolsu",
+      "gl": {
+        "vi": "tủy xương",
+        "en": "bone marrow",
+        "es": "médula ósea",
+        "pt": "medula óssea",
+        "fr": "moelle osseuse",
+        "de": "Knochenmark",
+        "id": "sumsum tulang",
+        "th": "ไขกระดูก",
+        "zh": "骨髓",
+        "ja": "骨髄",
+        "ko": "골수",
+        "hi": "अस्थिमज्जा",
+        "ar": "نخاع العظام",
+        "ru": "костный мозг",
+        "tr": "kemik iliği"
+      },
+      "ex": {
+        "ko": "골수 이식은 어려워요.",
+        "en": "Bone marrow transplantation is difficult."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 24018
+    },
+    {
+      "word": "모레",
+      "pos": "n",
+      "pron": "모레",
+      "romaja": "more",
+      "topik": 1,
+      "ipa": "moɾe",
+      "gl": {
+        "vi": "ngày kia",
+        "en": "the day after tomorrow",
+        "es": "pasado mañana",
+        "pt": "depois de amanhã",
+        "fr": "après-demain",
+        "de": "übermorgen",
+        "id": "lusa",
+        "th": "พรุ่งนี้หลังจากพรุ่งนี้",
+        "zh": "后天",
+        "ja": "明後日",
+        "ko": "모레",
+        "hi": "परसों",
+        "ar": "بعد غد",
+        "ru": "послезавтра",
+        "tr": "yarından sonraki gün"
+      },
+      "ex": {
+        "ko": "모레는 시험이 있어요.",
+        "en": "I have an exam the day after tomorrow."
+      },
+      "rank": 24766,
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "word": "막히다",
+      "pos": "v",
+      "pron": "마키다",
+      "romaja": "makida",
+      "topik": 2,
+      "conj": "reg",
+      "ipa": "makʰida",
+      "gl": {
+        "vi": "bị chặn",
+        "en": "to be blocked",
+        "es": "estar bloqueado",
+        "pt": "estar bloqueado",
+        "fr": "être bloqué",
+        "de": "blockiert sein",
+        "id": "terhalang",
+        "th": "ติดขัด",
+        "zh": "被堵住",
+        "ja": "詰まる",
+        "ko": "막히다",
+        "hi": "रोक दिया गया",
+        "ar": "يُحَجَب",
+        "ru": "быть заблокированным",
+        "tr": "tıkanmak"
+      },
+      "ex": {
+        "ko": "길이 막혔어요.",
+        "en": "The road is blocked."
+      },
+      "exForm": "막혔어요",
+      "rank": 24647,
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "fixed": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "word": "놓아두다",
+      "pos": "v",
+      "pron": "노아두다",
+      "romaja": "noaduda",
+      "topik": 3,
+      "conj": "reg",
+      "ipa": "noaduda",
+      "gl": {
+        "vi": "để lại",
+        "en": "to leave (something)",
+        "es": "dejar",
+        "pt": "deixar",
+        "fr": "laisser",
+        "de": "lassen",
+        "id": "meninggalkan",
+        "th": "ทิ้งไว้",
+        "zh": "留下",
+        "ja": "置いておく",
+        "ko": "놓아두다",
+        "hi": "छोड़ देना",
+        "ar": "ترك",
+        "ru": "оставить",
+        "tr": "bırakmak"
+      },
+      "ex": {
+        "ko": "문을 열어 놔뒀어요.",
+        "en": "I left the door open."
+      },
+      "exForm": "놔뒀어요",
+      "rank": 24681,
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "fixed": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "word": "뚜껑",
+      "pos": "n",
+      "pron": "뚜껑",
+      "romaja": "ttukkeong",
+      "topik": 1,
+      "ipa": "t͈uk͈ʌŋ",
+      "gl": {
+        "vi": "nắp",
+        "en": "lid",
+        "es": "tapa",
+        "pt": "tampa",
+        "fr": "couvercle",
+        "de": "Deckel",
+        "id": "tutup",
+        "th": "ฝา",
+        "zh": "盖子",
+        "ja": "蓋",
+        "ko": "뚜껑",
+        "hi": "ढक्कन",
+        "ar": "غطاء",
+        "ru": "крышка",
+        "tr": "kapak"
+      },
+      "ex": {
+        "ko": "뚜껑을 닫아 주세요.",
+        "en": "Please close the lid."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 24900
+    },
+    {
+      "word": "가상",
+      "pos": "n",
+      "pron": "가상",
+      "romaja": "gasang",
+      "topik": 4,
+      "hanja": "假想",
+      "ipa": "kasaŋ",
+      "gl": {
+        "vi": "ảo",
+        "en": "virtual",
+        "es": "virtual",
+        "pt": "virtual",
+        "fr": "virtuel",
+        "de": "virtuell",
+        "id": "virtual",
+        "th": "เสมือน",
+        "zh": "虚拟的",
+        "ja": "仮想の",
+        "ko": "가상",
+        "hi": "आभासी",
+        "ar": "افتراضي",
+        "ru": "виртуальный",
+        "tr": "sanal"
+      },
+      "ex": {
+        "ko": "가상 현실을 체험해요.",
+        "en": "I experience virtual reality."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 25151
+    },
+    {
+      "word": "풀리다",
+      "pos": "v",
+      "pron": "풀리다",
+      "romaja": "pullida",
+      "topik": 3,
+      "conj": "reg",
+      "ipa": "pʰullida",
+      "gl": {
+        "en": "to be solved; to come undone",
+        "es": "si se resuelve",
+        "pt": "se for resolvido",
+        "fr": "si c'est résolu",
+        "de": "wenn es gelöst wird",
+        "vi": "được giải; được tháo; (căng thẳng) tan",
+        "id": "jika terpecahkan",
+        "th": "ถ้าแก้ได้",
+        "zh": "如果解决",
+        "ja": "解決すれば",
+        "ko": "풀리면",
+        "hi": "यदि हल हो जाए",
+        "ar": "إذا تم حله",
+        "ru": "если решено",
+        "tr": "eğer çözülürse"
+      },
+      "ex": {
+        "ko": "문제가 풀리면 기뻐요.",
+        "en": "I'm happy if the problem gets solved."
+      },
+      "exForm": "풀리면",
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 26479
+    },
+    {
+      "word": "원자",
+      "pos": "n",
+      "pron": "원자",
+      "romaja": "wonja",
+      "topik": 3,
+      "hanja": "原子",
+      "ipa": "wʌndʑa",
+      "gl": {
+        "ko": "원자",
+        "en": "atom",
+        "vi": "nguyên tử",
+        "es": "átomo",
+        "pt": "átomo",
+        "fr": "atome",
+        "de": "Atom",
+        "id": "atom",
+        "th": "อะตอม",
+        "zh": "原子",
+        "ja": "原子",
+        "hi": "परमाणु",
+        "ar": "ذرة",
+        "ru": "атом",
+        "tr": "atom"
+      },
+      "ex": {
+        "ko": "원자는 물질의 가장 작은 입자예요.",
+        "en": "An atom is the smallest particle of matter."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 26678
+    }
+  ]
+}

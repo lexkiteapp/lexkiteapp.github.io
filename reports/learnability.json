@@ -3220,7 +3220,7 @@
    "id": "technology",
    "title": "technology",
    "level": "C1",
-   "score": 78.2,
+   "score": 77.9,
    "crit": {
     "a": null,
     "b": null,
@@ -3294,13 +3294,13 @@
    "id": "society",
    "title": "society",
    "level": "C1",
-   "score": 81.4,
+   "score": 81.2,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 1,
-    "e": 0.94,
+    "e": 0.93,
     "f": 0.7,
     "g": null,
     "h": null,
@@ -3310,6 +3310,7 @@
     "l": null
    },
    "fix": [
+    "mã hoá kép 70% (ảnh/audio từ/audio câu)",
     "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 0%"
    ]
   },
@@ -3463,14 +3464,14 @@
    "id": "culture",
    "title": "culture",
    "level": "C1",
-   "score": 80.9,
+   "score": 80.6,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.99,
-    "e": 0.92,
-    "f": 0.71,
+    "e": 0.91,
+    "f": 0.7,
     "g": null,
     "h": null,
     "i": 1,
@@ -3479,6 +3480,7 @@
     "l": null
    },
    "fix": [
+    "mã hoá kép 70% (ảnh/audio từ/audio câu)",
     "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 0%"
    ]
   },
