@@ -77,7 +77,22 @@
   routes['toeic-r'] = function (id, query) {
     const tst = T().reading.find(x => x.id === id);
     if (!tst) return routes.toeic();
-    const howto = p => { const H = (window.TOEIC_HOWTO || {})['p' + p]; if (!H) return ''; const x = v => esc(QE.exT(v)); return `<details class="qtip"><summary>📖 ${t('Cách làm')} · Part ${p}</summary>${H.map(k => `<div class="small" style="margin:.6rem 0"><span class="chip" translate="no">${esc(k.chip)}</span><p style="margin:.3rem 0"><b>${t('Cách làm')}:</b> ${x(k.how)}</p><p style="margin:.3rem 0"><b>${t('Bẫy thường gặp')}:</b> ${x(k.trap)}</p><p style="margin:.3rem 0"><b>${t('Mẹo ghi nhớ')}:</b> ${x(k.tip)}</p><p style="margin:.3rem 0" translate="no">❌ <s>${esc(k.ex.wrong)}</s><br>✅ ${esc(k.ex.right)}</p><p class="muted" style="margin:.3rem 0">${x(k.ex.why)}</p></div>`).join('')}</details>`; };
+    const howto = p => { const H = (window.TOEIC_HOWTO || {})['p' + p]; if (!H) return ''; const x = v => esc(QE.exT(v)); return `<details class="qtip"><summary>📖 ${t('Cách làm')} · Part ${p}</summary>${H.map((k, i) => `<div class="small" style="margin:.6rem 0"><span class="chip" translate="no">${esc(k.chip)}</span><p style="margin:.3rem 0"><b>${t('Cách làm')}:</b> ${x(k.how)}</p><p style="margin:.3rem 0"><b>${t('Bẫy thường gặp')}:</b> ${x(k.trap)}</p><p style="margin:.3rem 0"><b>${t('Mẹo ghi nhớ')}:</b> ${x(k.tip)}</p><p style="margin:.3rem 0" translate="no">❌ <s>${esc(k.ex.wrong)}</s><br>✅ ${esc(k.ex.right)}</p><p class="muted" style="margin:.3rem 0">${x(k.ex.why)}</p>${(k.practice || []).length ? `<details class="tpr" data-i="${i}" data-p="${p}"><summary>🎯 ${t('Luyện dạng này')} · ${k.practice.length}</summary><div class="tpr-b"></div></details>` : ''}</div>`).join('')}</details>`; };
+    const bindPractice = root => $$('details.tpr', root).forEach(d => d.addEventListener('toggle', () => {
+      if (!d.open || d.dataset.on) return; d.dataset.on = '1';
+      const items = ((window.TOEIC_HOWTO || {})['p' + d.dataset.p] || [])[+d.dataset.i].practice.slice().sort(() => Math.random() - .5), box = d.querySelector('.tpr-b'); let n = 0, ok = 0, got = false;
+      const L = 'ABCD', draw = () => {
+        const q = items[n % items.length]; got = false;
+        box.innerHTML = `<p class="small" style="margin:.4rem 0" translate="no"><b>${esc(q.q)}</b></p><div class="row" style="flex-wrap:wrap;gap:.4rem">${q.options.map((o, j) => `<button class="btn sm" data-j="${j}" translate="no">${L[j]}. ${esc(o)}</button>`).join('')}</div><div class="tpr-r small" aria-live="polite"></div>`;
+        box.querySelectorAll('[data-j]').forEach(b => b.onclick = () => {
+          if (got) return; got = true; const right = +b.dataset.j === q.a; if (right) ok++;
+          if (!right) b.style.textDecoration = 'line-through'; box.querySelector(`[data-j="${q.a}"]`).classList.add('primary');
+          box.querySelector('.tpr-r').innerHTML = `<p style="margin:.4rem 0">${right ? '✅ ' + t('Đúng rồi') : '❌ ' + t('Chưa đúng')} · ${t('Đúng {a}/{b}', { a: ok, b: n + 1 })}</p><p class="muted" style="margin:.3rem 0">${esc(QE.exT(q.explain))}</p><button class="btn sm primary" data-nx>${t('Câu hỏi tiếp')}</button>`;
+          box.querySelector('[data-nx]').onclick = () => { n++; draw(); };
+        });
+      };
+      draw();
+    }));
     const part = +(query.get('part') || 5), pt = tst.parts.find(x => x.part === part);
     if (!pt) return routes.toeic();
     const units = unitsOf(pt);
@@ -87,7 +102,7 @@
       <div id="tq">${units.map(unitHtml).join('')}</div>
       <div class="row mk-nav" style="margin-top:1rem"><button class="btn primary" id="tSub" data-lk-primary>✅ ${t('Nộp bài & xem giải thích')}</button><div class="row" style="margin-left:auto">${tst.parts.map(x => `<a class="chip ${x.part === part ? 'on' : ''}" href="#/toeic-r/${tst.id}?part=${x.part}" ${x.part === part ? 'aria-current="page"' : ''} style="min-height:44px;display:inline-flex;align-items:center">Part ${x.part}</a>`).join('')}</div></div>
       <div id="tRes" style="margin-top:1rem"></div>`;
-    QE.bind($('#tq'));
+    QE.bind($('#tq')); bindPractice(view);
     $('#tSub').onclick = async () => {
       let right = 0, total = 0;
       units.forEach((u, k) => {
