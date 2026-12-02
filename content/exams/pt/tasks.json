@@ -1,0 +1,345 @@
+{
+"_note": "Consigne + rubric TỰ VIẾT (không chép tiêu chí hay đề Celpe-Bras; chỉ tham chiếu định dạng). g = ý khóa (regex không dấu, chữ thường, khớp bản chữ đã bỏ dấu), con = từ nối cần dùng (không dấu), min = số từ tối thiểu (mục tiêu luyện tập, KHÔNG phải giới hạn chính thức). pt-BR, một cách xưng: você.",
+"A1": {
+ "con": [
+  "e",
+  "mas",
+  "porque",
+  "tambem",
+  "depois",
+  "entao"
+ ],
+ "w": [
+  {
+   "t": "Escreva uma mensagem para um novo amigo. Diga como você se chama, de onde você é e o que você gosta de fazer.",
+   "min": 30,
+   "g": [
+    "chamo|nome|sou",
+    "moro|sou de|venho|pais|cidade",
+    "gosto|adoro|curto"
+   ]
+  },
+  {
+   "t": "Descreva sua família: quantas pessoas há, como elas se chamam e o que elas fazem.",
+   "min": 30,
+   "g": [
+    "somos|tenho|minha (mae|irma|avo)|meu (pai|irmao|avo)|pessoas",
+    "chama",
+    "trabalha|estuda|faz|e (medico|professor|estudante)"
+   ]
+  }
+ ],
+ "s": [
+  {
+   "t": "Fale sobre sua moradia: onde ela fica e como ela é.",
+   "min": 15,
+   "g": [
+    "moro|casa|apartamento",
+    "grande|pequen[ao]|bonit[ao]|quarto|cozinha|sala|banheiro",
+    "perto|fica|cidade|rua|bairro"
+   ]
+  },
+  {
+   "t": "Fale sobre o seu dia: a que horas você acorda e o que você faz à tarde.",
+   "min": 15,
+   "g": [
+    "acordo|levanto|cafe da manha",
+    "trabalho|estudo|vou|aula",
+    "tarde|noite|janto|como|durmo"
+   ]
+  }
+ ]
+},
+"A2": {
+ "con": [
+  "mas",
+  "porque",
+  "entao",
+  "por isso",
+  "primeiro",
+  "depois",
+  "tambem",
+  "quando",
+  "e"
+ ],
+ "w": [
+  {
+   "t": "Conte a um amigo o que você fez no fim de semana passado.",
+   "min": 60,
+   "g": [
+    "fui|fiquei|sai|visitei|joguei|comi|vi|fiz|assisti",
+    "com |amig|familia|meu (irmao|pai|marido)|minha (mae|irma|esposa)",
+    "ontem|sabado|domingo|depois|entao|no fim de semana"
+   ]
+  },
+  {
+   "t": "Escreva uma mensagem convidando um amigo para a sua festa: diga quando e onde ela vai ser e o que vocês vão fazer.",
+   "min": 60,
+   "g": [
+    "festa|aniversario|convid|comemora",
+    "no (sabado|domingo|sexta)|as [0-9]+|hora|proxim",
+    "minha casa|casa|restaurante|parque|local",
+    "vamos|podemos|danc|comer|jogar"
+   ]
+  }
+ ],
+ "s": [
+  {
+   "t": "Fale sobre as suas férias ideais.",
+   "min": 30,
+   "g": [
+    "viaj|ferias|praia|cidade|montanha|pais",
+    "queria|gostaria|quero|vou|iria",
+    "porque|com |fazer|visitar|conhecer"
+   ]
+  },
+  {
+   "t": "Descreva uma pessoa importante para você.",
+   "min": 30,
+   "g": [
+    "meu |minha |meus |se chama",
+    "alt[ao]|baix[ao]|simpatic|legal|engracad|trabalhador|cabelo|olhos",
+    "porque|sempre|gosto|me ajuda"
+   ]
+  }
+ ]
+},
+"B1": {
+ "con": [
+  "porem",
+  "no entanto",
+  "por isso",
+  "embora",
+  "alem disso",
+  "porque",
+  "entao",
+  "ja que",
+  "por fim",
+  "alias",
+  "em compensacao",
+  "portanto"
+ ],
+ "w": [
+  {
+   "t": "Escreva um e-mail para uma escola de idiomas: explique por que você quer estudar lá, apresente sua experiência com o português e peça informações sobre os horários e os preços.",
+   "min": 100,
+   "g": [
+    "gostaria|quero|pretendo|desejo",
+    "estudo|aprendo|experiencia|desde|anos|meses|nivel",
+    "horario|preco|valor|quanto|curso|matricula|inscricao",
+    "atenciosamente|cordialmente|obrigad|prezad|bom dia|boa tarde"
+   ]
+  },
+  {
+   "t": "Dê sua opinião: é melhor viver na cidade ou no campo? Explique seus motivos e dê um exemplo.",
+   "min": 100,
+   "g": [
+    "cidade",
+    "campo|interior|rural|vila",
+    "acho|penso|creio|na minha opiniao|para mim|me parece",
+    "porque|pois|motivo|vantagem|desvantagem|por exemplo"
+   ]
+  }
+ ],
+ "s": [
+  {
+   "t": "Fale sobre uma experiência que ensinou algo importante a você.",
+   "min": 50,
+   "g": [
+    "experiencia|aconteceu|uma vez|quando",
+    "aprendi|ensinou|licao|descobri",
+    "hoje|agora|desde entao|mudou|importante"
+   ]
+  },
+  {
+   "t": "Fale sobre um problema da sua cidade e proponha uma solução.",
+   "min": 50,
+   "g": [
+    "problema|transito|lixo|violencia|poluicao|falta",
+    "cidade|bairro|rua|moro",
+    "solucao|proponho|poderia|deveria|seria melhor|precisa"
+   ]
+  }
+ ]
+},
+"B2": {
+ "con": [
+  "porem",
+  "no entanto",
+  "contudo",
+  "portanto",
+  "embora",
+  "por um lado",
+  "por outro lado",
+  "em conclusao",
+  "alem disso",
+  "em contrapartida",
+  "apesar de",
+  "visto que",
+  "de fato"
+ ],
+ "w": [
+  {
+   "t": "Escreva uma carta a um jornal dando sua opinião sobre o trabalho remoto. Apresente as vantagens e as desvantagens e conclua com uma recomendação.",
+   "min": 160,
+   "g": [
+    "trabalho remoto|home office|teletrabalho|trabalhar em casa",
+    "vantagem|beneficio|flexibilidade|economia",
+    "desvantagem|risco|isolamento|problema",
+    "recomendo|conclusao|em suma|por isso|portanto"
+   ]
+  },
+  {
+   "t": "Redija um relatório breve para a sua universidade: descreva um problema da biblioteca (barulho, horário ou falta de livros) e sugira duas melhorias.",
+   "min": 160,
+   "g": [
+    "biblioteca",
+    "barulho|horario|livros|falta|computador|espaco",
+    "sugiro|proponho|recomendo|melhoria|poderia",
+    "primeiro|segundo|alem disso|por fim"
+   ]
+  }
+ ],
+ "s": [
+  {
+   "t": "Fale sobre uma mudança importante na sua vida e explique suas consequências.",
+   "min": 80,
+   "g": [
+    "mudanca|mudei|comecou|deixei",
+    "consequencia|resultado|por isso|como resultado|gracas|afetou",
+    "hoje|agora|antes|depois"
+   ]
+  },
+  {
+   "t": "Defenda sua opinião: as cidades deveriam limitar o uso de carros no centro? Apresente argumentos e considere uma objeção.",
+   "min": 80,
+   "g": [
+    "carro|automovel|veiculo|transito",
+    "centro|cidade",
+    "deveria|acho|defendo|penso",
+    "argumento|porque|no entanto|porem|contudo|objecao|alguns dizem"
+   ]
+  }
+ ]
+},
+"C1": {
+ "con": [
+  "contudo",
+  "entretanto",
+  "por conseguinte",
+  "embora",
+  "na medida em que",
+  "vale ressaltar",
+  "de fato",
+  "em contrapartida",
+  "em suma",
+  "ou seja",
+  "portanto",
+  "e preciso reconhecer"
+ ],
+ "w": [
+  {
+   "t": "Redija um ensaio argumentativo: em que medida a tecnologia melhora a educação? Considere argumentos a favor e contra e apresente uma conclusão fundamentada.",
+   "min": 240,
+   "g": [
+    "tecnologia|digital|internet|inteligencia artificial",
+    "educacao|ensino|escola|aprendizagem|aluno",
+    "por um lado|por outro|contudo|entretanto|embora",
+    "conclus|em suma|portanto"
+   ]
+  },
+  {
+   "t": "Redija uma resenha crítica de um livro, de um filme ou de uma série que você conhece: resuma o enredo, analise os pontos fortes e fracos e diga a quem você recomendaria a obra.",
+   "min": 240,
+   "g": [
+    "livro|filme|serie|obra",
+    "enredo|historia|trama|personagem|resum",
+    "ponto forte|pontos fortes|ponto fraco|pontos fracos|qualidade|falha|limitacao|critic",
+    "recomend|indic|publico"
+   ]
+  }
+ ],
+ "s": [
+  {
+   "t": "Apresente uma proposta para melhorar a vida do seu bairro e responda a possíveis críticas.",
+   "min": 100,
+   "g": [
+    "bairro|comunidade|moradores",
+    "proposta|proponho|sugiro|projeto",
+    "critica|objecao|alguns (diriam|podem)|poderiam (dizer|alegar)|custo",
+    "resposta|no entanto|contudo|entretanto|na verdade"
+   ]
+  },
+  {
+   "t": "Analise as vantagens e os riscos de ir trabalhar em outro país.",
+   "min": 100,
+   "g": [
+    "vantagem|oportunidade|experiencia|salario",
+    "risco|desafio|dificuldade|saudade|idioma|adaptacao",
+    "pais|exterior|estrangeiro",
+    "por um lado|por outro|contudo|entretanto|em suma"
+   ]
+  }
+ ]
+},
+"C2": {
+ "con": [
+  "contudo",
+  "ainda assim",
+  "apesar de",
+  "em face de",
+  "convem notar",
+  "com efeito",
+  "no fundo",
+  "alias",
+  "longe de",
+  "na medida em que",
+  "em suma",
+  "nao obstante"
+ ],
+ "w": [
+  {
+   "t": "Redija um artigo de opinião sobre o equilíbrio entre a liberdade individual e o interesse coletivo na sociedade atual. Argumente com nuance e dê exemplos concretos.",
+   "min": 300,
+   "g": [
+    "liberdade",
+    "interesse coletivo|bem comum|coletiv|sociedade|comunidade",
+    "exemplo|por exemplo|caso|pandemia|lei",
+    "nuance|contudo|ainda assim|no entanto|em contrapartida|equilibrio"
+   ]
+  },
+  {
+   "t": "Redija uma breve comunicação para um congresso: defenda a ideia de que aprender idiomas transforma a maneira de pensar. Use argumentos e exemplos e antecipe uma objeção.",
+   "min": 300,
+   "g": [
+    "idioma|lingua|linguagem",
+    "pensar|pensamento|cognit|mentalidade|visao de mundo",
+    "exemplo|por exemplo|estudo|pesquisa",
+    "objecao|poderiam|alguns (diriam|argumentam)|contudo|ainda assim"
+   ]
+  }
+ ],
+ "s": [
+  {
+   "t": "Exposição breve: que papel a arte deveria desempenhar na vida pública? Argumente com nuance.",
+   "min": 120,
+   "g": [
+    "arte|artista|cultura",
+    "vida publica|espaco publico|sociedade|cidad",
+    "deveria|papel|funcao|importante",
+    "contudo|ainda assim|no entanto|por outro lado|nuance"
+   ]
+  },
+  {
+   "t": "Explique e avalie criticamente uma mudança social recente que você considera importante.",
+   "min": 120,
+   "g": [
+    "mudanca|transformacao|tendencia|fenomeno",
+    "social|sociedade|comportamento|tecnologia|trabalho",
+    "avalio|considero|critic|impacto|consequencia",
+    "contudo|ainda assim|no entanto|em contrapartida|por um lado"
+   ]
+  }
+ ]
+}
+}
