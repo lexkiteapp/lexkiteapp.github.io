@@ -1,0 +1,842 @@
+{
+ "now": {
+  "ipaUS": "/naʊ/",
+  "col": [
+   "right now",
+   "just now",
+   "from now on",
+   "until now",
+   "by now",
+   "for now"
+  ],
+  "syn": [
+   "currently",
+   "at present",
+   "presently",
+   "nowadays"
+  ]
+ },
+ "once": {
+  "ipaUS": "/wʌns/",
+  "col": [
+   "once a week",
+   "once upon a time",
+   "once again",
+   "at once",
+   "once and for all",
+   "just once"
+  ],
+  "syn": [
+   "one time",
+   "a single time",
+   "formerly"
+  ]
+ },
+ "one": {
+  "ipaUS": "/wʌn/",
+  "col": [
+   "one of the",
+   "one by one",
+   "one another",
+   "number one",
+   "one day",
+   "one hundred"
+  ],
+  "syn": [
+   "single",
+   "sole",
+   "unit"
+  ]
+ },
+ "opinion": {
+  "ipaUS": "/əˈpɪnjən/",
+  "col": [
+   "in my opinion",
+   "a strong opinion",
+   "public opinion",
+   "ask for an opinion",
+   "hold an opinion",
+   "a second opinion"
+  ],
+  "syn": [
+   "view",
+   "belief",
+   "viewpoint",
+   "judgment"
+  ]
+ },
+ "out": {
+  "ipaUS": "/aʊt/",
+  "col": [
+   "go out",
+   "come out",
+   "find out",
+   "out loud",
+   "out of order",
+   "look out"
+  ],
+  "syn": [
+   "outside",
+   "away",
+   "outdoors"
+  ]
+ },
+ "outside": {
+  "ipaUS": "/ˌaʊtˈsaɪd/",
+  "col": [
+   "go outside",
+   "play outside",
+   "step outside",
+   "wait outside",
+   "outside the house",
+   "just outside"
+  ],
+  "syn": [
+   "outdoors",
+   "out of doors",
+   "outwards"
+  ]
+ },
+ "paint": {
+  "ipaUS": "/peɪnt/",
+  "col": [
+   "paint a picture",
+   "paint the wall",
+   "paint over",
+   "paint a portrait",
+   "freshly painted",
+   "paint your nails"
+  ],
+  "syn": [
+   "coat",
+   "daub",
+   "portray",
+   "depict"
+  ]
+ },
+ "palpably": {
+  "ipaUS": "/ˈpælpəbli/",
+  "col": [
+   "palpably tense",
+   "palpably nervous",
+   "palpably relieved",
+   "palpably false",
+   "palpably absent",
+   "palpably obvious"
+  ],
+  "syn": [
+   "noticeably",
+   "tangibly",
+   "obviously",
+   "visibly"
+  ]
+ },
+ "pay": {
+  "ipaUS": "/peɪ/",
+  "col": [
+   "pay a bill",
+   "pay by card",
+   "pay in cash",
+   "pay attention",
+   "pay a visit",
+   "pay back"
+  ],
+  "syn": [
+   "settle",
+   "remit",
+   "disburse"
+  ]
+ },
+ "pen": {
+  "ipaUS": "/pen/",
+  "col": [
+   "a ballpoint pen",
+   "a pen and paper",
+   "fountain pen",
+   "felt-tip pen",
+   "pick up a pen",
+   "write with a pen"
+  ],
+  "syn": [
+   "ballpoint",
+   "biro",
+   "fountain pen"
+  ]
+ },
+ "phrase": {
+  "ipaUS": "/freɪz/",
+  "col": [
+   "a useful phrase",
+   "a key phrase",
+   "the phrase means",
+   "to coin a phrase",
+   "a common phrase",
+   "in other words"
+  ],
+  "syn": [
+   "expression",
+   "idiom",
+   "saying",
+   "term"
+  ]
+ },
+ "piece": {
+  "ipaUS": "/piːs/",
+  "col": [
+   "a piece of cake",
+   "a piece of advice",
+   "a piece of paper",
+   "a piece of furniture",
+   "in one piece",
+   "piece together"
+  ],
+  "syn": [
+   "part",
+   "portion",
+   "bit",
+   "fragment"
+  ]
+ },
+ "pig": {
+  "ipaUS": "/pɪɡ/",
+  "col": [
+   "a pet pig",
+   "feed the pigs",
+   "roast pig",
+   "pig farm",
+   "a wild pig",
+   "pig out"
+  ],
+  "syn": [
+   "hog",
+   "swine",
+   "boar",
+   "sow"
+  ]
+ },
+ "pink": {
+  "ipaUS": "/pɪŋk/",
+  "col": [
+   "bright pink",
+   "pale pink",
+   "hot pink",
+   "pink dress",
+   "turn pink",
+   "pink cheeks"
+  ],
+  "syn": [
+   "rosy",
+   "rose",
+   "salmon",
+   "blush"
+  ]
+ },
+ "pious": {
+  "ipaUS": "/ˈpaɪəs/",
+  "col": [
+   "a pious woman",
+   "pious devotion",
+   "pious hope",
+   "deeply pious",
+   "a pious family",
+   "pious words"
+  ],
+  "syn": [
+   "devout",
+   "religious",
+   "godly",
+   "reverent"
+  ]
+ },
+ "place": {
+  "ipaUS": "/pleɪs/",
+  "col": [
+   "a quiet place",
+   "take place",
+   "in the first place",
+   "a place to stay",
+   "place of birth",
+   "in place of"
+  ],
+  "syn": [
+   "location",
+   "spot",
+   "site",
+   "position"
+  ]
+ },
+ "plane": {
+  "ipaUS": "/pleɪn/",
+  "col": [
+   "catch a plane",
+   "board a plane",
+   "a plane ticket",
+   "by plane",
+   "the plane lands",
+   "a plane crash"
+  ],
+  "syn": [
+   "airplane",
+   "aircraft",
+   "jet",
+   "airliner"
+  ]
+ },
+ "play": {
+  "ipaUS": "/pleɪ/",
+  "col": [
+   "play football",
+   "play the guitar",
+   "play a game",
+   "play a role",
+   "play with",
+   "play a trick"
+  ],
+  "syn": [
+   "frolic",
+   "romp",
+   "compete",
+   "perform"
+  ]
+ },
+ "playground": {
+  "ipaUS": "/ˈpleɪɡraʊnd/",
+  "col": [
+   "a school playground",
+   "playground equipment",
+   "a playground slide",
+   "in the playground",
+   "a children's playground",
+   "playground games"
+  ],
+  "syn": [
+   "play area",
+   "playpark",
+   "schoolyard",
+   "recreation ground"
+  ]
+ },
+ "please": {
+  "ipaUS": "/pliːz/",
+  "col": [
+   "yes, please",
+   "please sit down",
+   "please help me",
+   "please note",
+   "if you please",
+   "please call"
+  ],
+  "syn": [
+   "kindly",
+   "if you would",
+   "if you please",
+   "pray"
+  ]
+ },
+ "point": {
+  "ipaUS": "/pɔɪnt/",
+  "col": [
+   "a good point",
+   "the main point",
+   "point of view",
+   "make a point",
+   "miss the point",
+   "there is no point"
+  ],
+  "syn": [
+   "argument",
+   "remark",
+   "detail",
+   "spot"
+  ]
+ },
+ "pointlessness": {
+  "ipaUS": "/ˈpɔɪntləsnəs/",
+  "col": [
+   "sheer pointlessness",
+   "sense of pointlessness",
+   "the pointlessness of war",
+   "feel pointlessness",
+   "utter pointlessness",
+   "pointlessness of it all"
+  ],
+  "syn": [
+   "futility",
+   "senselessness",
+   "meaninglessness",
+   "uselessness"
+  ]
+ },
+ "pretty": {
+  "ipaUS": "/ˈprɪti/",
+  "col": [
+   "pretty good",
+   "pretty much",
+   "pretty well",
+   "pretty sure",
+   "pretty bad",
+   "pretty soon"
+  ],
+  "syn": [
+   "fairly",
+   "rather",
+   "quite",
+   "somewhat"
+  ]
+ },
+ "price": {
+  "ipaUS": "/praɪs/",
+  "col": [
+   "a high price",
+   "a low price",
+   "the price of",
+   "price tag",
+   "at any price",
+   "price rise"
+  ],
+  "syn": [
+   "cost",
+   "fee",
+   "charge",
+   "rate"
+  ]
+ },
+ "princess": {
+  "ipaUS": "/ˈprɪnses/",
+  "col": [
+   "a young princess",
+   "a fairy-tale princess",
+   "crown princess",
+   "princess royal",
+   "marry a princess",
+   "a Disney princess"
+  ],
+  "syn": [
+   "noblewoman",
+   "royal",
+   "highness"
+  ]
+ },
+ "put": {
+  "ipaUS": "/pʊt/",
+  "col": [
+   "put on",
+   "put off",
+   "put down",
+   "put away",
+   "put up with",
+   "put in"
+  ],
+  "syn": [
+   "place",
+   "set",
+   "lay",
+   "position",
+   "deposit"
+  ]
+ },
+ "quick": {
+  "ipaUS": "/kwɪk/",
+  "col": [
+   "a quick look",
+   "a quick question",
+   "quick to react",
+   "a quick fix",
+   "quick thinking",
+   "a quick reply"
+  ],
+  "syn": [
+   "fast",
+   "rapid",
+   "swift",
+   "brief"
+  ]
+ },
+ "quickly": {
+  "ipaUS": "/ˈkwɪkli/",
+  "col": [
+   "quickly enough",
+   "move quickly",
+   "learn quickly",
+   "respond quickly",
+   "as quickly as possible",
+   "quickly became"
+  ],
+  "syn": [
+   "fast",
+   "rapidly",
+   "swiftly",
+   "promptly"
+  ]
+ },
+ "quiet": {
+  "ipaUS": "/ˈkwaɪət/",
+  "col": [
+   "a quiet street",
+   "keep quiet",
+   "quiet down",
+   "peace and quiet",
+   "a quiet voice",
+   "quiet time"
+  ],
+  "syn": [
+   "silent",
+   "hushed",
+   "still",
+   "peaceful"
+  ]
+ },
+ "quite": {
+  "ipaUS": "/kwaɪt/",
+  "col": [
+   "quite a lot",
+   "quite good",
+   "not quite",
+   "quite right",
+   "quite a few",
+   "quite often"
+  ],
+  "syn": [
+   "fairly",
+   "rather",
+   "pretty",
+   "fully"
+  ]
+ },
+ "rain": {
+  "ipaUS": "/reɪn/",
+  "col": [
+   "heavy rain",
+   "light rain",
+   "it is raining",
+   "rain or shine",
+   "in the rain",
+   "pouring rain"
+  ],
+  "syn": [
+   "rainfall",
+   "shower",
+   "drizzle",
+   "downpour"
+  ]
+ },
+ "ready": {
+  "ipaUS": "/ˈredi/",
+  "col": [
+   "get ready",
+   "ready to go",
+   "ready for",
+   "ready-made",
+   "be ready to",
+   "ready and waiting"
+  ],
+  "syn": [
+   "prepared",
+   "set",
+   "primed",
+   "equipped"
+  ]
+ },
+ "red": {
+  "ipaUS": "/red/",
+  "col": [
+   "bright red",
+   "dark red",
+   "red wine",
+   "red light",
+   "turn red",
+   "red carpet"
+  ],
+  "syn": [
+   "crimson",
+   "scarlet",
+   "ruby",
+   "vermilion"
+  ]
+ },
+ "repeat": {
+  "ipaUS": "/rɪˈpiːt/",
+  "col": [
+   "repeat the question",
+   "repeat after me",
+   "repeat a year",
+   "history repeats itself",
+   "repeat the process",
+   "repeat yourself"
+  ],
+  "syn": [
+   "say again",
+   "reiterate",
+   "restate",
+   "echo"
+  ]
+ },
+ "result": {
+  "ipaUS": "/rɪˈzʌlt/",
+  "col": [
+   "test results",
+   "as a result",
+   "the final result",
+   "a good result",
+   "results show",
+   "exam result"
+  ],
+  "syn": [
+   "outcome",
+   "consequence",
+   "effect",
+   "upshot"
+  ]
+ },
+ "rice": {
+  "ipaUS": "/raɪs/",
+  "col": [
+   "a bowl of rice",
+   "cooked rice",
+   "brown rice",
+   "rice field",
+   "steamed rice",
+   "fried rice"
+  ],
+  "syn": [
+   "grain",
+   "paddy"
+  ]
+ },
+ "rich": {
+  "ipaUS": "/rɪtʃ/",
+  "col": [
+   "rich and famous",
+   "a rich man",
+   "rich in",
+   "rich soil",
+   "rich food",
+   "get rich"
+  ],
+  "syn": [
+   "wealthy",
+   "affluent",
+   "well-off",
+   "prosperous"
+  ]
+ },
+ "ride": {
+  "ipaUS": "/raɪd/",
+  "col": [
+   "ride a bike",
+   "ride a horse",
+   "go for a ride",
+   "ride the bus",
+   "a bus ride",
+   "ride on"
+  ],
+  "syn": [
+   "mount",
+   "drive",
+   "cycle"
+  ]
+ },
+ "right": {
+  "ipaUS": "/raɪt/",
+  "col": [
+   "the right answer",
+   "turn right",
+   "right now",
+   "right side",
+   "all right",
+   "the right to"
+  ],
+  "syn": [
+   "correct",
+   "accurate",
+   "proper",
+   "true"
+  ]
+ },
+ "rule": {
+  "ipaUS": "/ruːl/",
+  "col": [
+   "break the rules",
+   "follow the rules",
+   "a golden rule",
+   "as a rule",
+   "rule of thumb",
+   "school rules"
+  ],
+  "syn": [
+   "regulation",
+   "law",
+   "principle",
+   "guideline",
+   "directive"
+  ]
+ },
+ "run": {
+  "ipaUS": "/rʌn/",
+  "col": [
+   "run fast",
+   "run a marathon",
+   "run out of",
+   "run a business",
+   "run away",
+   "a long run"
+  ],
+  "syn": [
+   "sprint",
+   "jog",
+   "dash",
+   "race"
+  ]
+ },
+ "sad": {
+  "ipaUS": "/sæd/",
+  "col": [
+   "feel sad",
+   "sad news",
+   "a sad story",
+   "look sad",
+   "sad to say",
+   "deeply sad"
+  ],
+  "syn": [
+   "unhappy",
+   "sorrowful",
+   "down",
+   "miserable",
+   "gloomy"
+  ]
+ },
+ "same": {
+  "ipaUS": "/seɪm/",
+  "col": [
+   "the same as",
+   "at the same time",
+   "the same thing",
+   "same here",
+   "all the same",
+   "exactly the same"
+  ],
+  "syn": [
+   "identical",
+   "equal",
+   "alike",
+   "matching"
+  ]
+ },
+ "sandy": {
+  "ipaUS": "/ˈsændi/",
+  "col": [
+   "sandy beach",
+   "sandy soil",
+   "sandy hair",
+   "a sandy path",
+   "sandy colour",
+   "sandy shore"
+  ],
+  "syn": [
+   "gritty",
+   "grainy",
+   "sand-like"
+  ]
+ },
+ "say": {
+  "ipaUS": "/seɪ/",
+  "col": [
+   "say hello",
+   "say something",
+   "say sorry",
+   "say goodbye",
+   "say a word",
+   "it is said that"
+  ],
+  "syn": [
+   "state",
+   "tell",
+   "declare",
+   "remark",
+   "utter"
+  ]
+ },
+ "school": {
+  "ipaUS": "/skuːl/",
+  "col": [
+   "go to school",
+   "primary school",
+   "school bus",
+   "school year",
+   "after school",
+   "at school"
+  ],
+  "syn": [
+   "academy",
+   "institute",
+   "college",
+   "schoolhouse"
+  ]
+ },
+ "scientist": {
+  "ipaUS": "/ˈsaɪəntɪst/",
+  "col": [
+   "a research scientist",
+   "a leading scientist",
+   "a computer scientist",
+   "a social scientist",
+   "a famous scientist",
+   "a young scientist"
+  ],
+  "syn": [
+   "researcher",
+   "investigator",
+   "scholar"
+  ]
+ },
+ "sea": {
+  "ipaUS": "/siː/",
+  "col": [
+   "by the sea",
+   "sea level",
+   "at sea",
+   "across the sea",
+   "the open sea",
+   "a calm sea"
+  ],
+  "syn": [
+   "ocean",
+   "deep",
+   "briny"
+  ]
+ },
+ "second": {
+  "ipaUS": "/ˈsekənd/",
+  "col": [
+   "the second floor",
+   "second place",
+   "second language",
+   "second half",
+   "second best",
+   "second time"
+  ],
+  "syn": [
+   "next",
+   "following",
+   "subsequent"
+  ]
+ },
+ "see": {
+  "ipaUS": "/siː/",
+  "col": [
+   "see you later",
+   "see a doctor",
+   "see the point",
+   "let me see",
+   "see the sights",
+   "I see"
+  ],
+  "syn": [
+   "notice",
+   "spot",
+   "observe",
+   "glimpse"
+  ]
+ }
+}

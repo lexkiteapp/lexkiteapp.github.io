@@ -1,0 +1,813 @@
+{
+ "song": {
+  "ipaUS": "/sɔːŋ/",
+  "col": [
+   "sing a song",
+   "a love song",
+   "a pop song",
+   "write a song",
+   "a folk song",
+   "a song about"
+  ],
+  "syn": [
+   "tune",
+   "track",
+   "number"
+  ]
+ },
+ "sorry": {
+  "ipaUS": "/ˈsɑːri/",
+  "col": [
+   "feel sorry for",
+   "I'm sorry about",
+   "sorry to hear",
+   "say sorry",
+   "deeply sorry",
+   "sorry for the delay"
+  ],
+  "syn": [
+   "apologetic",
+   "regretful",
+   "remorseful"
+  ]
+ },
+ "special": {
+  "ipaUS": "/ˈspeʃl/",
+  "col": [
+   "a special occasion",
+   "special treatment",
+   "nothing special",
+   "a special guest",
+   "especially for",
+   "special effects"
+  ],
+  "syn": [
+   "particular",
+   "exceptional",
+   "distinctive",
+   "notable"
+  ]
+ },
+ "spontaneity": {
+  "ipaUS": "/ˌspɑːntəˈniːəti/",
+  "col": [
+   "pure spontaneity",
+   "a lack of spontaneity",
+   "with spontaneity",
+   "spontaneity and joy",
+   "encourage spontaneity",
+   "creative spontaneity"
+  ],
+  "syn": [
+   "impulsiveness",
+   "naturalness"
+  ]
+ },
+ "star": {
+  "ipaUS": "/stɑːr/",
+  "col": [
+   "a bright star",
+   "a film star",
+   "star in a movie",
+   "the North Star",
+   "a rising star",
+   "a five-star hotel"
+  ],
+  "syn": [
+   "celebrity",
+   "luminary"
+  ]
+ },
+ "start": {
+  "ipaUS": "/stɑːrt/",
+  "col": [
+   "start a business",
+   "start to",
+   "start with",
+   "start again",
+   "start the car",
+   "get started"
+  ],
+  "syn": [
+   "begin",
+   "commence",
+   "launch",
+   "kick off"
+  ]
+ },
+ "station": {
+  "ipaUS": "/ˈsteɪʃn/",
+  "col": [
+   "a train station",
+   "a bus station",
+   "a radio station",
+   "a petrol station",
+   "get off at the station",
+   "a police station"
+  ],
+  "syn": [
+   "terminal",
+   "depot"
+  ]
+ },
+ "stop": {
+  "ipaUS": "/stɑːp/",
+  "col": [
+   "stop doing",
+   "stop at",
+   "bus stop",
+   "stop talking",
+   "stop and think",
+   "stop by"
+  ],
+  "syn": [
+   "halt",
+   "cease",
+   "quit",
+   "end"
+  ]
+ },
+ "strong": {
+  "ipaUS": "/strɔːŋ/",
+  "col": [
+   "a strong wind",
+   "strong coffee",
+   "a strong feeling",
+   "strong evidence",
+   "strong enough",
+   "a strong argument"
+  ],
+  "syn": [
+   "powerful",
+   "sturdy",
+   "robust",
+   "tough"
+  ]
+ },
+ "student": {
+  "ipaUS": "/ˈstuːdənt/",
+  "col": [
+   "a university student",
+   "a student at",
+   "an exchange student",
+   "a first-year student",
+   "student loan",
+   "a good student"
+  ],
+  "syn": [
+   "pupil",
+   "learner",
+   "scholar"
+  ]
+ },
+ "subjectivity": {
+  "ipaUS": "/səbdʒekˈtɪvɪti/",
+  "col": [
+   "avoid subjectivity",
+   "the subjectivity of art",
+   "personal subjectivity",
+   "a degree of subjectivity",
+   "subjectivity in judging",
+   "objectivity and subjectivity"
+  ],
+  "syn": [
+   "subjectiveness",
+   "bias"
+  ]
+ },
+ "sugar": {
+  "ipaUS": "/ˈʃʊɡər/",
+  "col": [
+   "a spoonful of sugar",
+   "add sugar",
+   "brown sugar",
+   "sugar-free",
+   "refined sugar",
+   "a sugar cube"
+  ],
+  "syn": [
+   "sweetener",
+   "sucrose"
+  ]
+ },
+ "summer": {
+  "ipaUS": "/ˈsʌmər/",
+  "col": [
+   "last summer",
+   "in the summer",
+   "a hot summer",
+   "summer holiday",
+   "summer camp",
+   "early summer"
+  ],
+  "syn": [
+   "summertime",
+   "midsummer"
+  ]
+ },
+ "sunflower": {
+  "ipaUS": "/ˈsʌnflaʊər/",
+  "col": [
+   "a field of sunflowers",
+   "sunflower seeds",
+   "sunflower oil",
+   "a tall sunflower",
+   "plant sunflowers",
+   "a sunflower head"
+  ],
+  "syn": [
+   "helianthus",
+   "Helianthus annuus"
+  ]
+ },
+ "superimpose": {
+  "ipaUS": "/ˌsuːpərəmˈpoʊz/",
+  "col": [
+   "superimpose an image",
+   "superimpose text",
+   "superimpose one on another",
+   "superimposed on",
+   "superimpose a grid",
+   "superimposed over"
+  ],
+  "syn": [
+   "overlay",
+   "overprint",
+   "lay over"
+  ]
+ },
+ "sure": {
+  "ipaUS": "/ʃʊr/",
+  "col": [
+   "make sure",
+   "be sure to",
+   "sure of",
+   "for sure",
+   "not sure",
+   "pretty sure"
+  ],
+  "syn": [
+   "certain",
+   "confident",
+   "positive",
+   "convinced"
+  ]
+ },
+ "surreptitiously": {
+  "ipaUS": "/ˌsɜːrəpˈtɪʃəsli/",
+  "col": [
+   "glance surreptitiously",
+   "act surreptitiously",
+   "slip surreptitiously",
+   "surreptitiously record",
+   "surreptitiously check",
+   "surreptitiously remove"
+  ],
+  "syn": [
+   "secretly",
+   "stealthily",
+   "furtively",
+   "covertly"
+  ]
+ },
+ "teacher": {
+  "ipaUS": "/ˈtiːtʃər/",
+  "col": [
+   "a primary school teacher",
+   "a maths teacher",
+   "teacher training",
+   "a good teacher",
+   "a teacher of English",
+   "ask the teacher"
+  ],
+  "syn": [
+   "instructor",
+   "tutor",
+   "educator",
+   "schoolteacher"
+  ]
+ },
+ "telephone": {
+  "ipaUS": "/ˈteləfoʊn/",
+  "col": [
+   "a telephone call",
+   "answer the telephone",
+   "on the telephone",
+   "a telephone number",
+   "telephone banking",
+   "a public telephone"
+  ],
+  "syn": [
+   "phone",
+   "landline"
+  ]
+ },
+ "teleport": {
+  "ipaUS": "/ˌteləˈpɔːrt/",
+  "col": [
+   "teleport to",
+   "teleport away",
+   "teleport across",
+   "teleport instantly",
+   "teleport from one place to another",
+   "teleport back"
+  ],
+  "syn": [
+   "beam",
+   "transport"
+  ]
+ },
+ "television": {
+  "ipaUS": "/ˈteləvɪʒn/",
+  "col": [
+   "watch television",
+   "on television",
+   "a television programme",
+   "turn on the television",
+   "a television set",
+   "television news"
+  ],
+  "syn": [
+   "TV",
+   "telly",
+   "television set"
+  ]
+ },
+ "there": {
+  "ipaUS": "/ðer/",
+  "col": [
+   "over there",
+   "there is",
+   "there are",
+   "out there",
+   "there you go",
+   "is there any"
+  ],
+  "syn": [
+   "yonder",
+   "thither"
+  ]
+ },
+ "ticket": {
+  "ipaUS": "/ˈtɪkət/",
+  "col": [
+   "buy a ticket",
+   "a train ticket",
+   "a one-way ticket",
+   "a return ticket",
+   "book tickets",
+   "a parking ticket"
+  ],
+  "syn": [
+   "pass",
+   "admission"
+  ]
+ },
+ "title": {
+  "ipaUS": "/ˈtaɪtl/",
+  "col": [
+   "the title of",
+   "a book title",
+   "the title role",
+   "a job title",
+   "win the title",
+   "the title page"
+  ],
+  "syn": [
+   "name",
+   "heading",
+   "caption",
+   "headline"
+  ]
+ },
+ "toe": {
+  "ipaUS": "/toʊ/",
+  "col": [
+   "the big toe",
+   "a broken toe",
+   "stub your toe",
+   "on your toes",
+   "tiptoe",
+   "toe nail"
+  ],
+  "syn": [
+   "digit",
+   "hallux"
+  ]
+ },
+ "together": {
+  "ipaUS": "/təˈɡeðər/",
+  "col": [
+   "work together",
+   "come together",
+   "together with",
+   "get together",
+   "all together",
+   "stay together"
+  ],
+  "syn": [
+   "jointly",
+   "collectively",
+   "in unison",
+   "side by side"
+  ]
+ },
+ "tomorrow": {
+  "ipaUS": "/təˈmɑːroʊ/",
+  "col": [
+   "see you tomorrow",
+   "tomorrow morning",
+   "tomorrow night",
+   "by tomorrow",
+   "until tomorrow",
+   "as of tomorrow"
+  ],
+  "syn": [
+   "the next day",
+   "the following day"
+  ]
+ },
+ "travel": {
+  "ipaUS": "/ˈtrævl/",
+  "col": [
+   "travel abroad",
+   "travel by train",
+   "travel around",
+   "travel light",
+   "travel insurance",
+   "travel to work"
+  ],
+  "syn": [
+   "journey",
+   "tour",
+   "commute",
+   "voyage"
+  ]
+ },
+ "treasure": {
+  "ipaUS": "/ˈtreʒər/",
+  "col": [
+   "buried treasure",
+   "a treasure chest",
+   "a national treasure",
+   "treasure hunt",
+   "treasure a memory",
+   "a hidden treasure"
+  ],
+  "syn": [
+   "riches",
+   "fortune",
+   "wealth",
+   "valuables",
+   "hoard"
+  ]
+ },
+ "turn": {
+  "ipaUS": "/tɜːrn/",
+  "col": [
+   "turn left",
+   "turn on",
+   "turn off",
+   "turn around",
+   "turn into",
+   "turn the page"
+  ],
+  "syn": [
+   "rotate",
+   "spin",
+   "revolve",
+   "swivel"
+  ]
+ },
+ "unaccountably": {
+  "ipaUS": "/ˌʌnəˈkaʊntəbli/",
+  "col": [
+   "unaccountably nervous",
+   "unaccountably sad",
+   "unaccountably absent",
+   "unaccountably angry",
+   "feel unaccountably",
+   "unaccountably delayed"
+  ],
+  "syn": [
+   "inexplicably",
+   "mysteriously",
+   "strangely",
+   "puzzlingly"
+  ]
+ },
+ "unaccustomed": {
+  "ipaUS": "/ˌʌnəˈkʌstəmd/",
+  "col": [
+   "unaccustomed to",
+   "unaccustomed luxury",
+   "unaccustomed to the heat",
+   "unaccustomed to such treatment",
+   "feel unaccustomed",
+   "an unaccustomed role"
+  ],
+  "syn": [
+   "unused",
+   "unfamiliar",
+   "inexperienced"
+  ]
+ },
+ "unattainable": {
+  "ipaUS": "/ˌʌnəˈteɪnəbl/",
+  "col": [
+   "an unattainable goal",
+   "seem unattainable",
+   "unattainable dream",
+   "remain unattainable",
+   "virtually unattainable",
+   "an unattainable standard"
+  ],
+  "syn": [
+   "unachievable",
+   "unreachable",
+   "impossible"
+  ]
+ },
+ "under": {
+  "ipaUS": "/ˈʌndər/",
+  "col": [
+   "under the table",
+   "under pressure",
+   "under control",
+   "under the age of",
+   "under construction",
+   "under way"
+  ],
+  "syn": [
+   "beneath",
+   "below",
+   "underneath"
+  ]
+ },
+ "undercarriage": {
+  "ipaUS": "/ˈʌndərkærɪdʒ/",
+  "col": [
+   "retract the undercarriage",
+   "lower the undercarriage",
+   "aircraft undercarriage",
+   "a damaged undercarriage",
+   "undercarriage failure",
+   "undercarriage of a car"
+  ],
+  "syn": [
+   "landing gear",
+   "chassis",
+   "underframe"
+  ]
+ },
+ "understand": {
+  "ipaUS": "/ˌʌndərˈstænd/",
+  "col": [
+   "fully understand",
+   "understand why",
+   "hard to understand",
+   "understand each other",
+   "I understand that",
+   "make yourself understood"
+  ],
+  "syn": [
+   "comprehend",
+   "grasp",
+   "follow",
+   "fathom",
+   "realize"
+  ]
+ },
+ "unhindered": {
+  "ipaUS": "/ənˈhɪndərd/",
+  "col": [
+   "unhindered access",
+   "unhindered movement",
+   "move unhindered",
+   "unhindered by",
+   "proceed unhindered",
+   "unhindered progress"
+  ],
+  "syn": [
+   "unimpeded",
+   "unobstructed",
+   "unrestricted"
+  ]
+ },
+ "university": {
+  "ipaUS": "/ˌjuːnəˈvɜːrsəti/",
+  "col": [
+   "go to university",
+   "a university degree",
+   "university students",
+   "at university",
+   "a leading university",
+   "university tuition"
+  ],
+  "syn": [
+   "college",
+   "academy",
+   "varsity"
+  ]
+ },
+ "unknowable": {
+  "ipaUS": "/ənˈnoʊəbl/",
+  "col": [
+   "ultimately unknowable",
+   "an unknowable future",
+   "fundamentally unknowable",
+   "unknowable and unseen",
+   "seem unknowable",
+   "the unknowable"
+  ],
+  "syn": [
+   "unfathomable",
+   "inscrutable",
+   "incomprehensible"
+  ]
+ },
+ "unpromising": {
+  "ipaUS": "/ənˈprɔːmɪsɪŋ/",
+  "col": [
+   "an unpromising start",
+   "look unpromising",
+   "unpromising candidate",
+   "unpromising conditions",
+   "an unpromising beginning",
+   "seem unpromising"
+  ],
+  "syn": [
+   "discouraging",
+   "inauspicious",
+   "unfavourable",
+   "bleak"
+  ]
+ },
+ "until": {
+  "ipaUS": "/ənˈtɪl/",
+  "col": [
+   "until now",
+   "until tomorrow",
+   "wait until",
+   "until further notice",
+   "not until",
+   "until the end"
+  ],
+  "syn": [
+   "till",
+   "up to",
+   "through"
+  ]
+ },
+ "urethra": {
+  "ipaUS": "/jəˈriːθrə/",
+  "col": [
+   "the male urethra",
+   "the female urethra",
+   "urethra and bladder",
+   "a narrow urethra",
+   "urethra infection",
+   "the opening of the urethra"
+  ],
+  "syn": [
+   "urinary canal",
+   "urethral tube"
+  ]
+ },
+ "use": {
+  "ipaUS": "/juːz/",
+  "col": [
+   "use a tool",
+   "use it up",
+   "make use of",
+   "use to",
+   "how to use",
+   "used for"
+  ],
+  "syn": [
+   "employ",
+   "utilize",
+   "apply",
+   "exploit"
+  ]
+ },
+ "useful": {
+  "ipaUS": "/ˈjuːsfl/",
+  "col": [
+   "a useful tool",
+   "useful information",
+   "useful for",
+   "extremely useful",
+   "useful skills",
+   "find it useful"
+  ],
+  "syn": [
+   "helpful",
+   "handy",
+   "practical",
+   "beneficial",
+   "valuable"
+  ]
+ },
+ "usually": {
+  "ipaUS": "/ˈjuːʒuəli/",
+  "col": [
+   "usually go",
+   "as usual",
+   "usually early",
+   "usually the case",
+   "what usually happens",
+   "usually quiet"
+  ],
+  "syn": [
+   "normally",
+   "generally",
+   "typically",
+   "ordinarily",
+   "commonly"
+  ]
+ },
+ "vegetable": {
+  "ipaUS": "/ˈvedʒtəbl/",
+  "col": [
+   "fresh vegetables",
+   "a vegetable garden",
+   "raw vegetables",
+   "vegetable soup",
+   "green vegetables",
+   "chopped vegetables"
+  ],
+  "syn": [
+   "veggie",
+   "greens",
+   "veg"
+  ]
+ },
+ "virtuous": {
+  "ipaUS": "/ˈvɜːrtʃuəs/",
+  "col": [
+   "a virtuous life",
+   "a virtuous circle",
+   "a virtuous woman",
+   "morally virtuous",
+   "virtuous behaviour",
+   "feel virtuous"
+  ],
+  "syn": [
+   "righteous",
+   "moral",
+   "upright",
+   "honourable",
+   "principled"
+  ]
+ },
+ "visitor": {
+  "ipaUS": "/ˈvɪzɪtər/",
+  "col": [
+   "a regular visitor",
+   "visitor centre",
+   "a visitor to",
+   "welcome visitors",
+   "visitor numbers",
+   "a first-time visitor"
+  ],
+  "syn": [
+   "guest",
+   "caller",
+   "visitant"
+  ]
+ },
+ "want": {
+  "ipaUS": "/wɑːnt/",
+  "col": [
+   "want to",
+   "want a drink",
+   "want someone to",
+   "I want you to",
+   "what do you want",
+   "badly want"
+  ],
+  "syn": [
+   "desire",
+   "wish for",
+   "crave",
+   "fancy"
+  ]
+ },
+ "warlord": {
+  "ipaUS": "/ˈwɔːrlɔːrd/",
+  "col": [
+   "a local warlord",
+   "rival warlords",
+   "a powerful warlord",
+   "a warlord's army",
+   "overthrow a warlord",
+   "warlord rule"
+  ],
+  "syn": [
+   "strongman",
+   "chieftain",
+   "commander"
+  ]
+ }
+}

@@ -1,0 +1,752 @@
+{
+ "song": {
+  "mis": [
+   {
+    "w": "I listened a song on the bus.",
+    "r": "I listened to a song on the bus.",
+    "why": "Listen needs the preposition to before what you hear."
+   },
+   {
+    "w": "Her songs are very beautiful musics.",
+    "r": "Her songs are beautiful music.",
+    "why": "Music is uncountable, so it has no plural form and no a/an."
+   }
+  ],
+  "u": "A song is a piece of music with words, so an instrumental piece is a tune or a track, not a song. You sing, write, play or download a song. Song is countable (three songs), while the general word music is not. In casual talk people also call any recorded track a song, even when nobody is singing on it."
+ },
+ "sorry": {
+  "mis": [
+   {
+    "w": "I'm sorry to be late yesterday.",
+    "r": "I'm sorry I was late yesterday.",
+    "why": "For a finished past event, use a that-clause or for being late; the to-infinitive suggests the lateness is happening now."
+   },
+   {
+    "w": "I feel sorry with the homeless man.",
+    "r": "I feel sorry for the homeless man.",
+    "why": "Feel sorry takes the preposition for before the person you pity."
+   }
+  ],
+  "u": "Sorry has two main uses: an apology (I'm sorry I broke it) and sympathy (I'm sorry to hear that). The person you pity follows for, while the thing you regret follows about. It is a quick, neutral word, whereas apologise is more formal and always needs a reason. Sorry as a reply also means please repeat that."
+ },
+ "special": {
+  "mis": [
+   {
+    "w": "This is a very special for me.",
+    "r": "This is very special to me.",
+    "why": "Special is an adjective, so it cannot follow a/very as if it were a noun; use special to someone."
+   },
+   {
+    "w": "The soup is specially good today.",
+    "r": "The soup is especially good today.",
+    "why": "Specially means for a particular purpose; to mean very, use especially."
+   }
+  ],
+  "u": "Special describes something different from the ordinary, whether better, rarer or made for one purpose. Say special to someone for personal value and special about it to describe a quality. Anything special is usually used in questions and negatives: nothing special. Do not confuse it with especial, which is rare, or with particular, which only points to one item."
+ },
+ "spontaneity": {
+  "mis": [
+   {
+    "w": "She admired his spontaneous.",
+    "r": "She admired his spontaneity.",
+    "why": "After his you need a noun; spontaneous is the adjective and spontaneity the noun."
+   },
+   {
+    "w": "The trip had many spontaneities.",
+    "r": "The trip had a lot of spontaneity.",
+    "why": "Spontaneity is normally uncountable, so it is not used in the plural."
+   }
+  ],
+  "u": "Spontaneity is the quality of acting naturally and without planning. It is uncountable and usually positive, linked to fun, creativity and honesty, as in the spontaneity of children. It is milder than impulsiveness, which suggests acting without thinking of the result. You can add spontaneity to a routine, or lose it when everything is scheduled."
+ },
+ "star": {
+  "mis": [
+   {
+    "w": "She is a star in that film.",
+    "r": "She stars in that film.",
+    "why": "When star means to play the lead, it is a verb, so you say she stars in, not is a star in."
+   },
+   {
+    "w": "We saw many star last night.",
+    "r": "We saw many stars last night.",
+    "why": "Many needs a plural countable noun, so star must take -s."
+   }
+  ],
+  "u": "Star can mean a distant sun, a shape with points, or a famous performer. It also works as a verb: an actor stars in a film, while a film stars an actor. For ratings, a five-star hotel is the top level. A celebrity is simply famous, whereas a star usually has real talent in acting, music or sport."
+ },
+ "start": {
+  "mis": [
+   {
+    "w": "I started learn English last year.",
+    "r": "I started learning English last year.",
+    "why": "Start can take to + verb or verb-ing, but not the bare verb."
+   },
+   {
+    "w": "The concert will start from 7 p.m.",
+    "r": "The concert will start at 7 p.m.",
+    "why": "For a clock time, use at; from marks a range such as from 7 to 9."
+   }
+  ],
+  "u": "Start is the everyday word for beginning an action or for something happening for the first time. It is used with machines (start the engine), plans (start a business) and events (the match starts). It is less formal than commence and more neutral than launch. Start working and start to work mean much the same."
+ },
+ "station": {
+  "mis": [
+   {
+    "w": "I'll wait for you in front the station.",
+    "r": "I'll wait for you in front of the station.",
+    "why": "In front must be followed by of before a noun."
+   },
+   {
+    "w": "We went to the station by feet.",
+    "r": "We went to the station on foot.",
+    "why": "The fixed phrase for walking is on foot, not by feet."
+   }
+  ],
+  "u": "Station mainly means a place where trains or buses stop, but it also names buildings with a special job: a police station, a fire station, a petrol station. A radio station is a broadcasting company. In British English the vehicle stop is a bus station for the big building and a bus stop for the small roadside one."
+ },
+ "stop": {
+  "mis": [
+   {
+    "w": "She stopped to smoke last year.",
+    "r": "She stopped smoking last year.",
+    "why": "Stop + -ing means quit the habit; stop + to-infinitive means pause in order to do something."
+   },
+   {
+    "w": "Stop to make noise!",
+    "r": "Stop making noise!",
+    "why": "To end an action in progress, use stop with -ing, not with to."
+   }
+  ],
+  "u": "Stop means to end movement or an action, and the verb after it matters: stop smoking means you quit, while stop to smoke means you pause in order to smoke. Stop by is an informal way to visit briefly. It is stronger than pause, which suggests you will continue, and more general than halt, which sounds official."
+ },
+ "strong": {
+  "mis": [
+   {
+    "w": "He is enough strong to lift it.",
+    "r": "He is strong enough to lift it.",
+    "why": "Enough comes after an adjective, not before it."
+   },
+   {
+    "w": "I strong believe he is innocent.",
+    "r": "I strongly believe he is innocent.",
+    "why": "A word that modifies a verb must be the adverb strongly, not the adjective strong."
+   }
+  ],
+  "u": "Strong describes physical power, but it also fits flavours (strong coffee), feelings (a strong desire), evidence and opinions. Its adverb is strongly, used with verbs like believe, recommend or disagree. It sits between solid and powerful: a strong bridge resists force, a powerful engine creates it. Strong enough to is the usual pattern for ability."
+ },
+ "student": {
+  "mis": [
+   {
+    "w": "He is a student of Hanoi University.",
+    "r": "He is a student at Hanoi University.",
+    "why": "Use at (or of for a subject) with student; at names the school you attend."
+   },
+   {
+    "w": "My sister is student at a high school.",
+    "r": "My sister is a student at a high school.",
+    "why": "Student is a singular countable noun, so it needs a/an here."
+   }
+  ],
+  "u": "Student is the general word for someone who studies at a school, college or university. In American English it covers all ages, while British English often uses pupil for children at school. A student of something studies a subject, as in a student of history. Learner stresses the process of learning rather than enrolment in a school."
+ },
+ "subjectivity": {
+  "mis": [
+   {
+    "w": "The judge was criticised for his subjective.",
+    "r": "The judge was criticised for his subjectivity.",
+    "why": "After his you need the noun subjectivity, not the adjective subjective."
+   },
+   {
+    "w": "There are many subjectivities in his report.",
+    "r": "There is a lot of subjectivity in his report.",
+    "why": "The abstract sense is uncountable, so use a lot of rather than many and a plural."
+   }
+  ],
+  "u": "Subjectivity means that something is shaped by personal feelings, tastes or experience instead of fixed facts. It is the opposite of objectivity and is often named as a problem in grading, journalism or science, though in art or philosophy it can be a quality to value. It is usually uncountable, and you talk about the subjectivity of an opinion or a process."
+ },
+ "sugar": {
+  "mis": [
+   {
+    "w": "Would you like a sugar in your coffee?",
+    "r": "Would you like sugar in your coffee?",
+    "why": "In this sense sugar is uncountable, so it takes no article before it."
+   },
+   {
+    "w": "I don't take many sugar in my tea.",
+    "r": "I don't take much sugar in my tea.",
+    "why": "Use much, not many, with an uncountable noun."
+   }
+  ],
+  "u": "Sugar is uncountable when it means the sweet substance, so you add sugar, buy some sugar or measure a spoonful of sugar. For individual portions you say a sugar cube or two sugars, as in ordering coffee. Sugar is the natural or refined product; sweetener is a broader word that includes artificial substitutes. Medical writing prefers the word sucrose."
+ },
+ "summer": {
+  "mis": [
+   {
+    "w": "I went to Da Nang on the summer.",
+    "r": "I went to Da Nang in the summer.",
+    "why": "Seasons take in, not on."
+   },
+   {
+    "w": "Summer are very hot here.",
+    "r": "Summer is very hot here.",
+    "why": "Summer is a singular noun, so it takes the singular verb is."
+   }
+  ],
+  "u": "Summer is one of the four seasons and usually refers to the warmest months. Use in summer, in the summer or last summer; with a year you say in the summer of 2020. It also works as a modifier: summer clothes, a summer job. Summertime stresses the feel of the season, while midsummer points to its middle, around late June in the north."
+ },
+ "sunflower": {
+  "mis": [
+   {
+    "w": "We bought a bottle of sunflowers oil.",
+    "r": "We bought a bottle of sunflower oil.",
+    "why": "A noun used as a modifier stays singular, so say sunflower oil."
+   },
+   {
+    "w": "The sunflower turns it face toward the sun.",
+    "r": "The sunflower turns its face toward the sun.",
+    "why": "It's means it is; the possessive form is its with no apostrophe or extra letter."
+   }
+  ],
+  "u": "A sunflower is a tall plant with a big yellow flower head and edible seeds. Its name comes from the way young heads seem to follow the sun. The seeds are eaten as a snack and pressed into oil, so the compounds sunflower seeds and sunflower oil are very common. Only the plant and flower are countable; the seeds are plural, the oil is not."
+ },
+ "superimpose": {
+  "mis": [
+   {
+    "w": "They superimpose the text to the photo.",
+    "r": "They superimpose the text on the photo.",
+    "why": "Superimpose takes on or over, not to, for the surface it covers."
+   },
+   {
+    "w": "The map was superimpose with a grid.",
+    "r": "The map was superimposed with a grid.",
+    "why": "After be, use the past participle superimposed."
+   }
+  ],
+  "u": "Superimpose means to put one thing on top of another so that both stay visible, as when a title appears over a video or a diagram is laid on a map. It also describes ideas or patterns placed over existing ones, often with some difficulty. It is usually followed by on or onto, and most often appears in the passive: a grid was superimposed on the image."
+ },
+ "sure": {
+  "mis": [
+   {
+    "w": "I'm sure to he will come.",
+    "r": "I'm sure he will come.",
+    "why": "Use sure directly before a that-clause; no preposition is needed."
+   },
+   {
+    "w": "Be sure for lock the door.",
+    "r": "Be sure to lock the door.",
+    "why": "Be sure takes to + base verb."
+   }
+  ],
+  "u": "Sure means having no doubt, and it is more casual than certain. You can be sure of something, sure about something or sure that it is true. Make sure means check or ensure. As a reply, sure means yes or of course, and for sure adds emphasis. Certain is formal and also describes facts, but sure usually describes a person's feeling."
+ },
+ "surreptitiously": {
+  "mis": [
+   {
+    "w": "He looked at his phone surreptitious.",
+    "r": "He looked at his phone surreptitiously.",
+    "why": "An adverb of manner needs the -ly form surreptitiously."
+   },
+   {
+    "w": "She surreptitiously to enter the room.",
+    "r": "She entered the room surreptitiously.",
+    "why": "Surreptitiously is an adverb and cannot replace the main verb."
+   }
+  ],
+  "u": "Surreptitiously means doing something quietly so that others will not notice, usually because it is not allowed or would cause embarrassment. It often modifies glance, check, slip or record. Secretly is the plain word, while furtively adds nervousness and stealthily suggests careful movement. Surreptitiously is rather formal and carries a slightly negative tone."
+ },
+ "teacher": {
+  "mis": [
+   {
+    "w": "She is teacher at my school.",
+    "r": "She is a teacher at my school.",
+    "why": "Teacher is singular and countable, so it needs a/an."
+   },
+   {
+    "w": "I asked to teacher about homework.",
+    "r": "I asked the teacher about homework.",
+    "why": "Ask is followed directly by the person; no preposition is needed."
+   }
+  ],
+  "u": "A teacher is a person whose job is to teach, mostly in a school. Specify the subject with an English teacher, or say a teacher of English when you stress the field. It is not a title in English, so you do not say Teacher! when speaking to one; use Miss, Mr or the name. Instructor and tutor are narrower: one gives short courses, the other helps individuals."
+ },
+ "telephone": {
+  "mis": [
+   {
+    "w": "I talked to him in the telephone.",
+    "r": "I talked to him on the telephone.",
+    "why": "Use on, not in, for communication by telephone."
+   },
+   {
+    "w": "She picked the telephone.",
+    "r": "She picked up the telephone.",
+    "why": "Pick up is a phrasal verb and needs the particle up."
+   }
+  ],
+  "u": "Telephone is the full, slightly formal word for the device, and phone is what most people say. It appears in set phrases such as a telephone number, telephone banking and on the telephone. As a verb it is old-fashioned; you would normally call or phone someone. Landline means a fixed telephone connected by cable, as opposed to a mobile."
+ },
+ "teleport": {
+  "mis": [
+   {
+    "w": "He teleported to home.",
+    "r": "He teleported home.",
+    "why": "Home is an adverb of place here, so no to is used."
+   },
+   {
+    "w": "They teleport yesterday.",
+    "r": "They teleported yesterday.",
+    "why": "A past time word needs the past tense teleported."
+   }
+  ],
+  "u": "Teleport means to move instantly from one place to another without crossing the space between, as in science fiction and games. It is used with a destination (teleport to the ship) or with the thing moved (teleport the crew). Real teleportation is only a lab idea for particles. Beam is the informal word used in Star Trek-style talk; transport is more general."
+ },
+ "television": {
+  "mis": [
+   {
+    "w": "I watch the television every evening.",
+    "r": "I watch television every evening.",
+    "why": "As a medium, television takes no article; the television means the set."
+   },
+   {
+    "w": "I saw it in the television.",
+    "r": "I saw it on television.",
+    "why": "Use on, not in, for what is shown by a broadcast."
+   }
+  ],
+  "u": "Television is both the medium and the machine. For the medium use no article: I watch television, a show on television. For the machine you say the television or a television. TV is the usual short form, and telly is informal British. A television programme is the British phrase; Americans say a TV show."
+ },
+ "there": {
+  "mis": [
+   {
+    "w": "There are a lot of people there are waiting.",
+    "r": "There are a lot of people waiting there.",
+    "why": "The adverb there marks place and should not repeat the verb are."
+   },
+   {
+    "w": "There have a book on the table.",
+    "r": "There is a book on the table.",
+    "why": "The existential pattern is there is/are, not there have."
+   }
+  ],
+  "u": "There has two jobs: an adverb of place (put it there) and a dummy subject that introduces something existing (there is a problem). The verb after the dummy there agrees with what follows, so there is one but there are two. Do not confuse it with their, which shows possession, or they're, the contraction of they are."
+ },
+ "ticket": {
+  "mis": [
+   {
+    "w": "I bought two ticket for the film.",
+    "r": "I bought two tickets for the film.",
+    "why": "After two, a countable noun needs the plural -s."
+   },
+   {
+    "w": "I lost my ticket of train.",
+    "r": "I lost my train ticket.",
+    "why": "A noun that tells the type of ticket goes before it; of cannot be used this way."
+   }
+  ],
+  "u": "A ticket is a piece of paper or an electronic code that lets you travel, enter an event or prove payment. You buy, book or check a ticket. In British English a return ticket goes there and back, while Americans say round-trip. A parking ticket is something different: an official fine. Pass is usually valid for many uses, but a ticket serves one trip or event."
+ },
+ "title": {
+  "mis": [
+   {
+    "w": "The title of the book is called Hamlet.",
+    "r": "The title of the book is Hamlet.",
+    "why": "Is and called repeat each other; use one only."
+   },
+   {
+    "w": "What is the title name of this song?",
+    "r": "What is the title of this song?",
+    "why": "Title already means the name of a work, and you need of before the work."
+   }
+  ],
+  "u": "Title is the name of a book, film or song, as in the title of the book. It also means a job rank (job title), a word before a name (Dr is a title), or a championship you win (the world title). A heading is the name at the top of a section, and a headline belongs to news. You give a work a title but you give a person a name."
+ },
+ "toe": {
+  "mis": [
+   {
+    "w": "I stubbed my toe in the table.",
+    "r": "I stubbed my toe on the table.",
+    "why": "Stub your toe takes on for the thing you hit."
+   },
+   {
+    "w": "He stepped on my toe by accident, and now my toe hurt.",
+    "r": "He stepped on my toe by accident, and now my toe hurts.",
+    "why": "A singular subject takes the present form with -s."
+   }
+  ],
+  "u": "A toe is one of the five digits at the end of a foot, as opposed to a finger on the hand. You stub or break your toe, and the first toe is the big toe. Keep someone on their toes means to keep them alert. The expression toe the line means to obey the rules and has nothing to do with feet in the literal sense."
+ },
+ "together": {
+  "mis": [
+   {
+    "w": "They went together with.",
+    "r": "They went together.",
+    "why": "Together with needs an object; without one, use together alone."
+   },
+   {
+    "w": "We live together to my parents.",
+    "r": "We live together with my parents.",
+    "why": "Use with after together to name the person you share something with."
+   }
+  ],
+  "u": "Together means with each other or at the same time. It can sit after a verb (work together), and together with introduces extra people or things. Get together is a casual way to meet. In all together, the two words mean as a group, while altogether means in total. Jointly is formal, often for owning or running something, and collectively describes a group acting as one."
+ },
+ "tomorrow": {
+  "mis": [
+   {
+    "w": "I will see you in tomorrow.",
+    "r": "I will see you tomorrow.",
+    "why": "Tomorrow is itself the time adverb, so no preposition is used."
+   },
+   {
+    "w": "The meeting is on tomorrow morning.",
+    "r": "The meeting is tomorrow morning.",
+    "why": "Do not use on before tomorrow; the adverb stands alone."
+   }
+  ],
+  "u": "Tomorrow means the day after today and is used without a preposition: see you tomorrow, tomorrow morning. It is also a noun, as in tomorrow's weather or the world of tomorrow. When telling a past story, use the next day or the following day instead, because tomorrow is relative to the present. Say tomorrow at six, not on tomorrow."
+ },
+ "travel": {
+  "mis": [
+   {
+    "w": "I travelled to abroad last year.",
+    "r": "I travelled abroad last year.",
+    "why": "Abroad is an adverb, so it takes no preposition."
+   },
+   {
+    "w": "She likes to travel by a bus.",
+    "r": "She likes to travel by bus.",
+    "why": "In by + transport, the noun has no article."
+   }
+  ],
+  "u": "As a verb, travel means to go from one place to another, often far, and it is regular: travelled in British English, traveled in American. Travel is also an uncountable noun for the activity, so say a lot of travel, not a travel; for one trip use journey or trip. Commute names a regular trip between home and work, and tour is a planned visit to several places."
+ },
+ "treasure": {
+  "mis": [
+   {
+    "w": "The pirates found many treasures in gold.",
+    "r": "The pirates found a lot of treasure in gold.",
+    "why": "In the sense of valuable things collectively, treasure is uncountable."
+   },
+   {
+    "w": "I treasure to remember that day.",
+    "r": "I treasure the memory of that day.",
+    "why": "As a verb, treasure takes a noun object, not a to-infinitive."
+   }
+  ],
+  "u": "Treasure is a collection of gold, jewels or other valuable things, often hidden, and it is usually uncountable in that sense. It also means one very precious object (a national treasure) and can be a verb, as in treasure a memory. Wealth is general riches, while treasure suggests something stored or found. A treasure hunt means searching for hidden things, even in a game."
+ },
+ "turn": {
+  "mis": [
+   {
+    "w": "Turn on the lights off.",
+    "r": "Turn off the lights.",
+    "why": "Turn on and turn off have opposite meanings; use turn off to stop the lights."
+   },
+   {
+    "w": "The water turned to ice after the cold night, and I turned to angry.",
+    "r": "The water turned to ice after the cold night, and I turned angry.",
+    "why": "After turn, use an adjective for the new state, without to."
+   }
+  ],
+  "u": "Turn means to rotate or change direction, and it is also a linking verb for changes of state: the weather turned cold, leaves turn red. Phrasal verbs change the meaning: turn on and turn off control machines, turn down refuses or lowers, turn up arrives or increases volume. Turn into is followed by a noun, while turn plus an adjective shows a colour or mood change."
+ },
+ "unaccountably": {
+  "mis": [
+   {
+    "w": "He felt unaccountable sad all day.",
+    "r": "He felt unaccountably sad all day.",
+    "why": "To modify the adjective sad you need the adverb unaccountably."
+   },
+   {
+    "w": "Unaccountably he was very nervous, because the exam was difficult.",
+    "r": "He was very nervous because the exam was difficult.",
+    "why": "Unaccountably means for no reason anyone can explain, so it clashes with a clear reason in the same sentence."
+   }
+  ],
+  "u": "Unaccountably means in a way that cannot be explained by reason. It often sits before an adjective (unaccountably nervous) or opens a sentence to show surprise at an odd event. It is a literary word that describes feelings or events whose cause you cannot find. Inexplicably is nearly identical, while mysteriously suggests something secret or strange."
+ },
+ "unaccustomed": {
+  "mis": [
+   {
+    "w": "She is unaccustomed with city life.",
+    "r": "She is unaccustomed to city life.",
+    "why": "Unaccustomed is followed by to, never with."
+   },
+   {
+    "w": "He was unaccustomed to wake early.",
+    "r": "He was unaccustomed to waking early.",
+    "why": "In unaccustomed to, the to is a preposition, so a verb after it takes -ing."
+   }
+  ],
+  "u": "Unaccustomed has two uses. Followed by to, it means not used to something (unaccustomed to the cold). Before a noun it means unusual, as in an unaccustomed silence. It is formal and rather literary. The to is a preposition, so a verb after it needs -ing. Unused to carries the same sense but is plainer and more common in speech."
+ },
+ "unattainable": {
+  "mis": [
+   {
+    "w": "It is unattainable to learn all English words in a week.",
+    "r": "It is impossible to learn all English words in a week.",
+    "why": "Unattainable describes a goal or thing; with an it-is plus to-infinitive pattern, use impossible."
+   },
+   {
+    "w": "Her dreams were unattainables.",
+    "r": "Her dreams were unattainable.",
+    "why": "Adjectives do not take plural endings in English."
+   }
+  ],
+  "u": "Unattainable describes goals, standards or things you cannot reach however hard you try. It is stronger than difficult: something difficult may still be done, but an unattainable target cannot. It usually follows seem, remain or prove, or comes before a noun like goal, ideal or standard. Unachievable focuses on results; unattainable also covers things beyond reach, such as luxury."
+ },
+ "under": {
+  "mis": [
+   {
+    "w": "The cat is in under the bed.",
+    "r": "The cat is under the bed.",
+    "why": "Under is already a preposition, so do not add in before it."
+   },
+   {
+    "w": "Children under of 12 go free.",
+    "r": "Children under 12 go free.",
+    "why": "Under takes the number directly, with no of."
+   }
+  ],
+  "u": "Under means lower than something, often with contact or covering: under the bed, under a blanket. It also describes conditions (under pressure, under construction), age limits (children under 12) and authority (under the law). Below is only lower in position and does not need covering. Underneath stresses that something is fully hidden by what is above it."
+ },
+ "undercarriage": {
+  "mis": [
+   {
+    "w": "The undercarriages was damaged.",
+    "r": "The undercarriage was damaged.",
+    "why": "Keep the singular form for one aircraft, which matches was."
+   },
+   {
+    "w": "The pilot lifted the undercarriage up after landing.",
+    "r": "The pilot lowered the undercarriage before landing.",
+    "why": "A pilot lowers it to land and retracts it after take-off, not after landing."
+   }
+  ],
+  "u": "Undercarriage is the structure under an aircraft that includes the wheels, which are lowered for landing and retracted after take-off. It can also mean the frame under a vehicle, which engineers often call the chassis. In American English, landing gear is much more common for aircraft. The word is usually uncountable or singular: the undercarriage is down."
+ },
+ "understand": {
+  "mis": [
+   {
+    "w": "I am not understanding this lesson.",
+    "r": "I don't understand this lesson.",
+    "why": "Understand is a stative verb and is normally not used in the continuous form."
+   },
+   {
+    "w": "She understood me wrong.",
+    "r": "She misunderstood me.",
+    "why": "Understand wrong is not idiomatic; use misunderstand for taking meaning incorrectly."
+   }
+  ],
+  "u": "Understand means to know the meaning or reason of something. It is a stative verb, so say I understand rather than I am understanding. The past form is understood, and make yourself understood means to be clear to others. I see is a quick reply for sudden understanding. Grasp suggests catching a difficult idea; follow means keeping up with an explanation as it unfolds."
+ },
+ "unhindered": {
+  "mis": [
+   {
+    "w": "They enjoyed an unhindered to the beach.",
+    "r": "They enjoyed unhindered access to the beach.",
+    "why": "Unhindered is an adjective, so it needs a noun such as access after it."
+   },
+   {
+    "w": "The road is unhindered of traffic.",
+    "r": "The road is unhindered by traffic.",
+    "why": "Unhindered takes the preposition by, not of."
+   }
+  ],
+  "u": "Unhindered means free from anything that blocks or slows progress. It describes movement, access, growth or trade, and is usually followed by by (unhindered by rules) or used alone after a verb (they moved unhindered). It is a fairly formal word. Unimpeded is almost the same, while unobstructed fits physical views and paths."
+ },
+ "university": {
+  "mis": [
+   {
+    "w": "I study in university of Hanoi.",
+    "r": "I study at the University of Hanoi.",
+    "why": "Use at for the institution and the before University of."
+   },
+   {
+    "w": "He graduated the university last year.",
+    "r": "He graduated from the university last year.",
+    "why": "Graduate needs from before the institution."
+   }
+  ],
+  "u": "University is a place of higher education where students earn degrees. In British English you go to university with no article, and you are at university; with the, you mean the building. American English prefers college for the same idea. Use the University of Leeds or Leeds University for names. A university gives a degree, whereas college may offer shorter programmes."
+ },
+ "unknowable": {
+  "mis": [
+   {
+    "w": "The future is unknowable of us.",
+    "r": "The future is unknowable to us.",
+    "why": "Use to for the person who cannot know it."
+   },
+   {
+    "w": "God is the unknowables.",
+    "r": "God is the unknowable.",
+    "why": "The unknowable is used as a singular abstract noun, with no plural -s."
+   }
+  ],
+  "u": "Unknowable describes something that cannot be known or understood at all, not just something that is currently unknown. It appears in philosophy, religion and science, as in the unknowable future or an unknowable god. With the, it becomes a noun for things beyond human knowledge. It is stronger than unknown: a secret is unknown, but infinity can be unknowable."
+ },
+ "unpromising": {
+  "mis": [
+   {
+    "w": "It was a unpromising start.",
+    "r": "It was an unpromising start.",
+    "why": "Unpromising begins with a vowel sound, so use an."
+   },
+   {
+    "w": "The results look unpromised.",
+    "r": "The results look unpromising.",
+    "why": "The adjective is unpromising, formed from the -ing participle, not -ed."
+   }
+  ],
+  "u": "Unpromising describes something that looks unlikely to succeed or turn out well, often at the start: an unpromising beginning, an unpromising candidate. It is mildly negative and often hints at later surprise, as in an unpromising start that ended well. Discouraging describes how it makes you feel, while inauspicious is a formal word for bad signs."
+ },
+ "until": {
+  "mis": [
+   {
+    "w": "I will wait here until you will come.",
+    "r": "I will wait here until you come.",
+    "why": "After until, a future meaning is expressed in the present tense."
+   },
+   {
+    "w": "I can't wait until see you.",
+    "r": "I can't wait to see you.",
+    "why": "Until introduces a time or a clause; for eagerness use can't wait to plus a verb."
+   }
+  ],
+  "u": "Until means up to the time that something happens or stops, and it is followed by a time or a clause: until Friday, until she arrives. After until the verb stays in the present for the future. Not until adds emphasis and leads to inversion: Not until midnight did he leave. Till is the casual spoken version, while through can include the final day."
+ },
+ "urethra": {
+  "mis": [
+   {
+    "w": "The urethras carry urine out of the body.",
+    "r": "The urethra carries urine out of the body.",
+    "why": "There is one urethra per person, so the singular noun goes with carries."
+   },
+   {
+    "w": "Urine passes from the bladder through urethra.",
+    "r": "Urine passes from the bladder through the urethra.",
+    "why": "Anatomical parts take the definite article the."
+   }
+  ],
+  "u": "The urethra is the tube that carries urine from the bladder out of the body. It is a medical word, longer in males than in females, and it is not the same as the ureter, which links each kidney to the bladder. You say the urethra with the article, and the adjective form is urethral, as in a urethral infection."
+ },
+ "use": {
+  "mis": [
+   {
+    "w": "I use to walk to school.",
+    "r": "I used to walk to school.",
+    "why": "For a past habit the form is used to, with the -d."
+   },
+   {
+    "w": "She used her phone for calling me.",
+    "r": "She used her phone to call me.",
+    "why": "To state a purpose after use, say to + verb rather than for + -ing."
+   }
+  ],
+  "u": "Use as a verb is pronounced with a z sound (/juːz/) and as a noun with an s sound, which changes the meaning from the act of using to the benefit of something. Used to for past habits is a different structure, so do not mix it up with be used to doing. Use is plainer than utilize, which sounds formal and technical."
+ },
+ "useful": {
+  "mis": [
+   {
+    "w": "This book is very useful to learn English.",
+    "r": "This book is very useful for learning English.",
+    "why": "After useful, the purpose is shown with for + -ing, or useful to + person."
+   },
+   {
+    "w": "The advice was usefull.",
+    "r": "The advice was useful.",
+    "why": "Useful has one l at the end."
+   }
+  ],
+  "u": "Useful describes something that helps you reach a purpose, such as a useful tool or useful advice. The usual patterns are useful for plus -ing and useful to someone. It is more practical than helpful, which can also describe a kind person, and plainer than valuable. Information is uncountable, so say useful information or a useful piece of information."
+ },
+ "usually": {
+  "mis": [
+   {
+    "w": "She goes usually to work by bus.",
+    "r": "She usually goes to work by bus.",
+    "why": "Frequency adverbs like usually normally come before the main verb."
+   },
+   {
+    "w": "I am usually go to bed at 11.",
+    "r": "I usually go to bed at 11.",
+    "why": "Do not add am before a normal present-tense verb."
+   }
+  ],
+  "u": "Usually means most of the time, without exceptions being rare. It sits before the main verb (she usually walks), after be (he is usually late), or at the start for emphasis. It is more frequent than sometimes and less than always. Do not confuse it with used to, which refers to a past habit that has now stopped."
+ },
+ "vegetable": {
+  "mis": [
+   {
+    "w": "I eat a lot of vegetable every day.",
+    "r": "I eat a lot of vegetables every day.",
+    "why": "A lot of with a countable noun needs the plural form."
+   },
+   {
+    "w": "She is a vegetable person.",
+    "r": "She is a vegetarian.",
+    "why": "A vegetable is a plant food, not a person who eats no meat."
+   }
+  ],
+  "u": "A vegetable is a plant or part of a plant eaten as food, such as carrots, beans or spinach. It is countable, so you say a lot of vegetables or a vegetable garden. People who avoid meat are vegetarians, not vegetables. Veggie is informal in both noun and adjective uses, and veg is short British English. Fruit means sweet plant products, though tomatoes can confuse learners."
+ },
+ "virtuous": {
+  "mis": [
+   {
+    "w": "He is a virtue man who helps everyone.",
+    "r": "He is a virtuous man who helps everyone.",
+    "why": "Before a noun you need the adjective virtuous, not the noun virtue."
+   },
+   {
+    "w": "Honesty is one of the virtuous of a good leader.",
+    "r": "Honesty is one of the virtues of a good leader.",
+    "why": "The noun naming a good quality is virtue, plural virtues."
+   }
+  ],
+  "u": "Virtuous describes a person or action that shows high moral standards. It can sound formal, old-fashioned or slightly ironic, as when someone feels virtuous after skipping dessert. A virtuous circle is a good situation that keeps improving itself, the opposite of a vicious circle. The noun is virtue, so a virtue is one good quality and virtuous is the adjective."
+ },
+ "visitor": {
+  "mis": [
+   {
+    "w": "We have many visitors to come tomorrow.",
+    "r": "Many visitors are coming tomorrow.",
+    "why": "A visitor is a person, so the verb is are coming, not to come after many visitors."
+   },
+   {
+    "w": "He is a visitor of the museum.",
+    "r": "He is a visitor to the museum.",
+    "why": "Visitor takes to for the place visited."
+   }
+  ],
+  "u": "A visitor is someone who goes to see a person or place, often for a short time. For a place use visitor to (a visitor to Hue); for a person you can say visitor from or have visitors. Guest is invited and stays longer, while tourist travels for pleasure. Visitor numbers describes how many people come, as in attractions and websites."
+ },
+ "want": {
+  "mis": [
+   {
+    "w": "I want that you help me.",
+    "r": "I want you to help me.",
+    "why": "Want does not take a that-clause; use want + object + to-infinitive."
+   },
+   {
+    "w": "She wants going home.",
+    "r": "She wants to go home.",
+    "why": "Want is followed by a to-infinitive, not -ing."
+   }
+  ],
+  "u": "Want expresses what you desire or need and is a stative verb, so avoid the continuous form in everyday speech. The patterns are want something, want to do and want someone to do. Would like is more polite in requests. As a noun, want means lack, as in for want of money, which is formal. Fancy is British casual, while crave means a strong need."
+ },
+ "warlord": {
+  "mis": [
+   {
+    "w": "He is a warlord of the army.",
+    "r": "He is a warlord who controls the region.",
+    "why": "A warlord is not a rank within an official army; the word describes someone who rules an area by force."
+   },
+   {
+    "w": "The warlord's ruled the village.",
+    "r": "The warlord ruled the village.",
+    "why": "A subject does not take a possessive 's; use the plain noun."
+   }
+  ],
+  "u": "A warlord is a military leader who controls an area through his own armed force, often when the national government is weak. The word is negative and usually refers to civil wars or past history in places such as medieval Japan or early 20th-century China. Commander is a neutral military rank, while strongman describes any leader who rules by force."
+ }
+}

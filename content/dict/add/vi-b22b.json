@@ -1,0 +1,752 @@
+{
+ "customer": {
+  "mis": [
+   {
+    "w": "The customer service of this shop are very good.",
+    "r": "The customer service of this shop is very good.",
+    "why": "Customer service là cụm danh từ không đếm được nên đi với động từ số ít."
+   },
+   {
+    "w": "She is a customer in that bank for ten years.",
+    "r": "She has been a customer of that bank for ten years.",
+    "why": "Quan hệ kéo dài đến hiện tại cần thì hiện tại hoàn thành, và ta nói a customer of một doanh nghiệp, không phải in."
+   }
+  ],
+  "u": "Customer là từ thông dụng chỉ người trả tiền cho cửa hàng, nhà hàng hay dịch vụ trực tuyến. Client gợi mối quan hệ chuyên nghiệp, như với luật sư hay tư vấn viên, còn shopper chỉ người đang xem hàng. Đây là danh từ đếm được, nên dùng a customer hoặc customers, và hay nằm trong các cụm như customer service, customer base, customer review. Regular customer nhấn mạnh việc mua lặp lại."
+ },
+ "dance": {
+  "mis": [
+   {
+    "w": "We danced together to the party last night.",
+    "r": "We danced together at the party last night.",
+    "why": "Nơi bạn nhảy đi với at hoặc in, không dùng to."
+   },
+   {
+    "w": "She dances very good.",
+    "r": "She dances very well.",
+    "why": "Dances là động từ nên cần trạng từ well thay vì tính từ good."
+   }
+  ],
+  "u": "Là động từ, dance có thể đứng một mình (They danced) hoặc đi với bạn nhảy bằng with (dance with me). Ta dance to một bài hát, at một bữa tiệc, và in một câu lạc bộ, còn dance floor là sàn nhảy. Muốn nói đi chơi nhảy nhót vào buổi tối, cách tự nhiên là go dancing chứ không phải go to dance. Với lớp học, dùng take a dance class."
+ },
+ "dark": {
+  "mis": [
+   {
+    "w": "It becomes dark early in winter.",
+    "r": "It gets dark early in winter.",
+    "why": "Khi trời tối dần, động từ tự nhiên là get, và get dark là cụm cố định."
+   },
+   {
+    "w": "I painted the wall with dark red color.",
+    "r": "I painted the wall dark red.",
+    "why": "Dark bổ nghĩa cho từ chỉ màu, nên dark red không cần thêm danh từ color."
+   }
+  ],
+  "u": "Dark chỉ sự thiếu ánh sáng, như a dark street, hoặc màu đậm hơn, như dark green, trong đó nó đứng ngay trước từ chỉ màu. Nó trái nghĩa với light và bright. Khi nói về thời gian, dùng it is getting dark chứ không phải it is becoming dark. Dim gợi ánh sáng yếu, còn gloomy thêm cảm giác buồn bã."
+ },
+ "daughter": {
+  "mis": [
+   {
+    "w": "My daughters is ten years old.",
+    "r": "My daughter is ten years old.",
+    "why": "Một đứa con thì danh từ và động từ đều ở số ít."
+   },
+   {
+    "w": "He has two daughter.",
+    "r": "He has two daughters.",
+    "why": "Sau số hai danh từ phải có -s số nhiều."
+   }
+  ],
+  "u": "Daughter là con gái nhìn từ phía cha mẹ nên thường đi với sở hữu cách như my daughter hay her daughter. Tiếng Anh không dùng daughter để gọi một cô gái như một số ngôn ngữ khác. Số nhiều là daughters, còn con dâu là daughter-in-law, số nhiều daughters-in-law. Khi không muốn nói đến quan hệ gia đình, dùng girl hoặc child."
+ },
+ "dear": {
+  "mis": [
+   {
+    "w": "Dear Mr. Brown, I am writing for asking about the course.",
+    "r": "Dear Mr. Brown, I am writing to ask about the course.",
+    "why": "Mục đích sau writing diễn đạt bằng to cộng động từ nguyên mẫu, không dùng for."
+   },
+   {
+    "w": "This watch is very dear for me.",
+    "r": "This watch is very dear to me.",
+    "why": "Dear đi với giới từ to khi nói ai yêu quý nó."
+   }
+  ],
+  "u": "Trong thư và email, Dear mở đầu lời chào, theo sau là tên hoặc chức danh và dấu phẩy, và vẫn lịch sự với người lạ. Giữa bạn bè, my dear friend nghe ấm áp. Khi mang nghĩa được yêu quý, nó đi với to, như a place dear to me. Nghĩa đắt tiền ít gặp hơn trong tiếng Anh Anh, nên người mới học dùng thận trọng."
+ },
+ "demystify": {
+  "mis": [
+   {
+    "w": "The guide demystifies about the rules.",
+    "r": "The guide demystifies the rules.",
+    "why": "Demystify là ngoại động từ nên cần tân ngữ trực tiếp, không dùng giới từ."
+   },
+   {
+    "w": "The teacher demystified to the students the topic.",
+    "r": "The teacher demystified the topic for the students.",
+    "why": "Tân ngữ đứng ngay sau động từ, người được lợi theo sau bằng for."
+   }
+  ],
+  "u": "Demystify nghĩa là làm cho điều gì đó có vẻ khó hoặc bí ẩn trở nên dễ hiểu. Tân ngữ thường là một quy trình, một môn học hoặc một lĩnh vực, như demystify the tax system. Nó trang trọng hơn explain và hàm ý sự bối rối hay nỗi sợ đang được gỡ bỏ. Từ này hợp với sách, khóa học và bài viết cho độc giả phổ thông hơn là chuyên gia."
+ },
+ "denizen": {
+  "mis": [
+   {
+    "w": "He is a denizen in the city.",
+    "r": "He is a denizen of the city.",
+    "why": "Denizen dùng of để nối với nơi nó thuộc về."
+   },
+   {
+    "w": "The denizen lives in the forest are rare.",
+    "r": "The denizens that live in the forest are rare.",
+    "why": "Mệnh đề quan hệ cần that hoặc who, và danh từ số nhiều cần động từ số nhiều."
+   }
+  ],
+  "u": "Denizen là từ văn chương chỉ người, con vật hay cây sống ở hoặc thường lui tới một nơi nào đó. Nó nghe khá kịch tính nên hay xuất hiện trong tạp chí và truyện, như denizens of the deep để chỉ sinh vật biển. Theo sau là of, và trong lời nói hằng ngày resident hoặc inhabitant an toàn và đơn giản hơn."
+ },
+ "difficult": {
+  "mis": [
+   {
+    "w": "It is difficult for understand English.",
+    "r": "It is difficult to understand English.",
+    "why": "Sau difficult dùng to cộng động từ nguyên mẫu, không dùng for."
+   },
+   {
+    "w": "The test was too much difficult.",
+    "r": "The test was very difficult.",
+    "why": "Too much không bổ nghĩa trực tiếp cho tính từ; dùng very hoặc chỉ too."
+   }
+  ],
+  "u": "Difficult mô tả công việc, vấn đề và cả con người cần nhiều nỗ lực hoặc gây rắc rối: a difficult exam, a difficult child. Mẫu thường gặp là it is difficult to do something, hoặc find it difficult to do it. Hard thân mật hơn và còn có nghĩa rắn. Difficult không dùng cho người chỉ đơn giản là làm việc nhiều, và không đi với tân ngữ trực tiếp."
+ },
+ "dinner": {
+  "mis": [
+   {
+    "w": "I ate the dinner at seven.",
+    "r": "I had dinner at seven.",
+    "why": "Tên bữa ăn thường không có mạo từ khi nói chung chung và have là động từ phổ biến."
+   },
+   {
+    "w": "Come to my house for eat dinner.",
+    "r": "Come to my house for dinner.",
+    "why": "Sau giới từ for cần một danh từ, không dùng động từ nguyên mẫu trần."
+   }
+  ],
+  "u": "Dinner thường là bữa chính trong ngày, ăn vào buổi tối, dù vài gia đình ăn vào buổi trưa ngày Chủ nhật. Sau have, cook hay make nó không có mạo từ, như have dinner. Nó có mạo từ khi chỉ một sự kiện cụ thể: a dinner in honor of the guests. Supper nhẹ hơn hoặc nghe cổ hơn."
+ },
+ "dirty": {
+  "mis": [
+   {
+    "w": "My shoes are dirty from the mud with.",
+    "r": "My shoes are dirty from the mud.",
+    "why": "Dirty from chỉ nguyên nhân, và không còn giới từ thừa ở cuối."
+   },
+   {
+    "w": "Don't make dirty the floor.",
+    "r": "Don't make the floor dirty.",
+    "why": "Trong cấu trúc make + tân ngữ + tính từ, tân ngữ đứng trước tính từ."
+   }
+  ],
+  "u": "Dirty mô tả vật dính bụi, vết bẩn hay bùn, và trái nghĩa với clean. Với con người nó còn có thể nghĩa là gian lận hoặc thô tục: a dirty trick, a dirty joke. Filthy mạnh hơn nhiều. Các cụm phổ biến gồm get dirty, make something dirty và keep it clean. Dirty words nghĩa là lời lẽ thô tục."
+ },
+ "dishwater": {
+  "mis": [
+   {
+    "w": "The dishwater are cold now.",
+    "r": "The dishwater is cold now.",
+    "why": "Dishwater là danh từ không đếm được nên đi với động từ số ít."
+   },
+   {
+    "w": "She threw away two dishwaters.",
+    "r": "She threw away the dishwater.",
+    "why": "Dishwater không đếm được nên không thể đi với số đếm."
+   }
+  ],
+  "u": "Dishwater là thứ nước xám có xà phòng còn lại trong bồn sau khi rửa bát đĩa. Đây là danh từ không đếm được, nên đừng nói a dishwater hay two dishwaters. Thành ngữ dull as dishwater dùng để chỉ thứ gì cực kỳ nhàm chán, và cà phê hay trà quá loãng cũng có thể bị chê là dishwater."
+ },
+ "distinguishable": {
+  "mis": [
+   {
+    "w": "The twins are not distinguishable of each other.",
+    "r": "The twins are not distinguishable from each other.",
+    "why": "Distinguishable dùng from khi nói về thứ cần phân biệt."
+   },
+   {
+    "w": "It is hard to distinguishable them.",
+    "r": "It is hard to distinguish them.",
+    "why": "Sau to cần động từ nguyên mẫu distinguish, không phải tính từ."
+   }
+  ],
+  "u": "Distinguishable nghĩa là có thể phân biệt được, với một vật khác hoặc với nền xung quanh. Nó đi với from, như distinguishable from the original, và thường được bổ nghĩa bởi clearly, easily hoặc barely. Nó trang trọng hơn different và cũng dùng cho âm thanh, mùi. Động từ chỉ chính hành động phân biệt là distinguish."
+ },
+ "doctor": {
+  "mis": [
+   {
+    "w": "I have a headache, so I will go to doctor.",
+    "r": "I have a headache, so I will go to the doctor.",
+    "why": "Doctor là danh từ đếm được và cần the khi chỉ vai trò đã biết."
+   },
+   {
+    "w": "The doctor told me take the medicine.",
+    "r": "The doctor told me to take the medicine.",
+    "why": "Sau tell + tân ngữ dùng to cộng động từ nguyên mẫu."
+   }
+  ],
+  "u": "Doctor là người được đào tạo y khoa để chữa bệnh. Trong lời nói ta see a doctor hoặc go to the doctor, không nói go to doctor. Làm danh xưng nó đứng trước tên, như Doctor Lee, và thường viết tắt Dr. Trong tiếng Anh Anh, GP chỉ bác sĩ gia đình, còn physician mang tính trang trọng. Doctor cũng chỉ người có bằng tiến sĩ."
+ },
+ "dog": {
+  "mis": [
+   {
+    "w": "My dog is eat bones.",
+    "r": "My dog eats bones.",
+    "why": "Với một sự thật đơn giản, hãy chia động từ; không đặt is trước nó."
+   },
+   {
+    "w": "I have two dog at home.",
+    "r": "I have two dogs at home.",
+    "why": "Danh từ số nhiều sau số đếm cần -s."
+   }
+  ],
+  "u": "Dog là từ cơ bản chỉ con vật nuôi hay sủa. Với thú cưng bạn biết rõ, he hoặc she là tự nhiên, còn it hợp với con vật lạ. Các động từ thường gặp là walk, feed và train a dog. Dùng puppy cho chó con và hound cho chó săn. Những thành ngữ như it's a dog's life hay let sleeping dogs lie rất phổ biến trong lời nói."
+ },
+ "doll": {
+  "mis": [
+   {
+    "w": "The girl plays with doll.",
+    "r": "The girl plays with her doll.",
+    "why": "Doll là danh từ đếm được nên cần từ xác định như her hoặc the."
+   },
+   {
+    "w": "She has many doll in her room.",
+    "r": "She has many dolls in her room.",
+    "why": "Many theo sau bởi danh từ số nhiều."
+   }
+  ],
+  "u": "Doll là món đồ chơi có hình người nhỏ, thường là em bé hoặc bé gái. Danh từ ghép dollhouse viết liền trong tiếng Anh Mỹ, còn doll's house là kiểu Anh. Khi khen, pretty as a doll nghe hơi cổ, và gọi một phụ nữ là doll có thể bất lịch sự. Doll khác puppet, thứ được điều khiển bằng tay hoặc dây."
+ },
+ "door": {
+  "mis": [
+   {
+    "w": "She opened the door to the key.",
+    "r": "She opened the door with the key.",
+    "why": "With chỉ dụng cụ bạn dùng; to thì không."
+   },
+   {
+    "w": "The shop is in front the door.",
+    "r": "The shop is in front of the door.",
+    "why": "In front phải theo sau bằng of."
+   }
+  ],
+  "u": "Door là tấm cửa di động ở khung cửa. Ta knock on the door, open, shut hoặc lock nó. Cụm answer the door nghĩa là ra xem ai đến. Next door nghĩa là nhà hay phòng bên cạnh. Door là tấm cửa, còn doorway là khung lối ra vào, và entrance gợi khu vực người ta đi vào."
+ },
+ "driver": {
+  "mis": [
+   {
+    "w": "He is a good driver car.",
+    "r": "He is a good driver.",
+    "why": "Driver đã nghĩa là người lái xe."
+   },
+   {
+    "w": "My father is driver of the bus.",
+    "r": "My father is a bus driver.",
+    "why": "Nghề ở số ít cần a, và tên phương tiện đứng trước driver."
+   }
+  ],
+  "u": "Driver là bất kỳ ai lái phương tiện, chuyên nghiệp hay không, và loại xe đứng trước nó: bus driver, truck driver, taxi driver. Với nghề lái xe riêng, chauffeur trang trọng hơn. Driver không dùng cho thuyền trưởng hay phi công. Driver's license là cách viết kiểu Mỹ cho giấy phép lái xe. Motorist hay gặp trong tin tức và biển báo."
+ },
+ "during": {
+  "mis": [
+   {
+    "w": "I lived there during three years.",
+    "r": "I lived there for three years.",
+    "why": "During chỉ khoảng thời gian xảy ra việc, không chỉ độ dài; dùng for."
+   },
+   {
+    "w": "Please do not talk during you are driving.",
+    "r": "Please do not talk while you are driving.",
+    "why": "During là giới từ cần danh từ, còn while nối một mệnh đề."
+   }
+  ],
+  "u": "During là giới từ chỉ việc xảy ra trong một khoảng thời gian: during the lesson, during the night. Nó trả lời cho when, không phải how long, nên dùng for với độ dài thời gian. Sau nó phải là cụm danh từ, không phải mệnh đề, nên trước chủ ngữ và động từ hãy chọn while. Throughout mạnh hơn và chỉ cả khoảng thời gian."
+ },
+ "ear": {
+  "mis": [
+   {
+    "w": "I have a pain at my ear.",
+    "r": "I have a pain in my ear.",
+    "why": "Cơn đau bên trong một bộ phận cơ thể dùng in, không dùng at."
+   },
+   {
+    "w": "She whispered me something in the ear.",
+    "r": "She whispered something in my ear.",
+    "why": "Whisper không có tân ngữ gián tiếp, và bộ phận cơ thể cần my chứ không phải the."
+   }
+  ],
+  "u": "Ear là bộ phận trên đầu dùng để nghe, và bạn có hai, nên số nhiều ears rất thường: pierced ears, an ear infection. Ear còn tượng trưng cho việc lắng nghe, như a good ear for music, và những cách nói như lend an ear. Các từ ghép như earache và earring viết liền thành một từ."
+ },
+ "early": {
+  "mis": [
+   {
+    "w": "I woke up earlily this morning.",
+    "r": "I woke up early this morning.",
+    "why": "Early vừa là tính từ vừa là trạng từ, và earlily không phải từ."
+   },
+   {
+    "w": "The train arrived more early than usual.",
+    "r": "The train arrived earlier than usual.",
+    "why": "Dạng so sánh hơn của early là earlier, không phải more early."
+   }
+  ],
+  "u": "Early nghĩa là sớm hơn thời gian dự kiến hoặc thường lệ, và vừa là tính từ (an early train) vừa là trạng từ (we left early). Nó không có dạng đuôi -ly. So sánh hơn là earlier, và trái nghĩa là late. Early in the morning và in the early morning đều tự nhiên. An early bird là người dậy sớm."
+ },
+ "eccentricity": {
+  "mis": [
+   {
+    "w": "He is famous for his eccentricity behaviors.",
+    "r": "He is famous for his eccentric behavior.",
+    "why": "Tính từ eccentric bổ nghĩa cho danh từ; eccentricity là chính danh từ."
+   },
+   {
+    "w": "Her eccentricity is very eccentricity.",
+    "r": "Her eccentricity is very obvious.",
+    "why": "Eccentricity là danh từ và không thể thay cho tính từ."
+   }
+  ],
+  "u": "Eccentricity là tính khác thường, hoặc một thói quen kỳ lạ cụ thể; với nghĩa thứ hai nó đếm được và hay ở dạng số nhiều. Nó thường nhẹ nhàng và có thể nói với sự mến thương, như a charming eccentricity. Nó trung tính hơn weirdness và nhẹ nhàng hơn madness. Tính từ là eccentric và người đó là an eccentric."
+ },
+ "email": {
+  "mis": [
+   {
+    "w": "I will send you an email to your address.",
+    "r": "I will send an email to your address.",
+    "why": "Send chỉ cần một đối tượng nhận, hoặc you hoặc to your address, không dùng cả hai."
+   },
+   {
+    "w": "I received many emails informations.",
+    "r": "I received many emails.",
+    "why": "Information không đếm được và không nên đi kèm emails."
+   }
+  ],
+  "u": "Email chỉ cả hệ thống lẫn một thư điện tử. Là một thư thì đếm được (an email, three emails), là hệ thống thì không đếm được (send it by email). Cách viết hiện đại là một từ, không gạch nối. Email cũng có thể là động từ: I emailed her yesterday. Mail đứng một mình gợi thư giấy hơn là thư điện tử."
+ },
+ "even": {
+  "mis": [
+   {
+    "w": "I can't even to swim.",
+    "r": "I can't even swim.",
+    "why": "Sau even là động từ nguyên mẫu, không có to."
+   },
+   {
+    "w": "Even I was tired, I kept working.",
+    "r": "Even though I was tired, I kept working.",
+    "why": "Even đứng một mình không mở được mệnh đề; dùng even though hoặc even if."
+   }
+  ],
+  "u": "Even thêm sự ngạc nhiên hoặc nhấn mạnh, thường đứng ngay trước từ được nhấn: even the teacher was late. Với so sánh hơn nó nghĩa là còn, như even better. Nó không tự mở mệnh đề, nên dùng even though cho sự thật và even if cho khả năng. Đặt not even trước thứ muốn nhấn mạnh là thiếu."
+ },
+ "ever": {
+  "mis": [
+   {
+    "w": "I have ever been to Paris.",
+    "r": "I have been to Paris.",
+    "why": "Ever dùng cho câu hỏi và phủ định, không dùng trong câu khẳng định thường."
+   },
+   {
+    "w": "I ever have seen it.",
+    "r": "I have never seen it.",
+    "why": "Trạng từ đứng giữa have và quá khứ phân từ, và phủ định cần never."
+   }
+  ],
+  "u": "Ever nghĩa là vào bất kỳ lúc nào và chủ yếu dùng trong câu hỏi (Have you ever tried it?), câu phủ định và với if. Nó chỉ xuất hiện trong câu khẳng định sau dạng so sánh nhất, như the best film I have ever seen. Ever since nghĩa là từ đó đến nay. Ever không giống always. Hardly ever nghĩa là gần như không bao giờ."
+ },
+ "everybody": {
+  "mis": [
+   {
+    "w": "Everybody are happy.",
+    "r": "Everybody is happy.",
+    "why": "Everybody đi với động từ số ít."
+   },
+   {
+    "w": "Everybody have their book.",
+    "r": "Everybody has their book.",
+    "why": "Dù dùng their, động từ sau everybody vẫn là số ít: has."
+   }
+  ],
+  "u": "Everybody nghĩa là mọi người và giống hệt everyone, chỉ thân mật hơn một chút. Nó đi với động từ số ít: everybody is here, dù người ta hay dùng they hoặc their sau đó. Đừng thêm of ngay sau; hãy nói every one of them. Everybody else nghĩa là tất cả những người khác. Not everybody nghĩa là một số nhưng không phải tất cả."
+ },
+ "everything": {
+  "mis": [
+   {
+    "w": "Everything are ready.",
+    "r": "Everything is ready.",
+    "why": "Everything đi với động từ số ít."
+   },
+   {
+    "w": "I want to know everything things.",
+    "r": "I want to know everything.",
+    "why": "Everything đã là cụm danh từ, không cần danh từ theo sau."
+   }
+  ],
+  "u": "Everything chỉ tất cả mọi thứ trong một tình huống, đã biết hay đã liệt kê. Nó đi với động từ số ít, và tính từ đứng sau nó, như everything good. Dùng everything else cho phần còn lại. Không dùng với of, nên nói all of them. Everything is fine là câu thường dùng để trấn an ai đó."
+ },
+ "example": {
+  "mis": [
+   {
+    "w": "For example like apples and oranges.",
+    "r": "For example, apples and oranges.",
+    "why": "For example và like nói cùng một ý, nên chỉ dùng một."
+   },
+   {
+    "w": "He is a good example for the students to follow it.",
+    "r": "He is a good example for the students to follow.",
+    "why": "Tân ngữ của follow đã là example, nên thêm it là sai."
+   }
+  ],
+  "u": "Example là một mục cho thấy cả nhóm như thế nào: take this poem as an example. Give an example, set an example và for example là các mẫu cố định. Set an example nghĩa là cư xử theo cách người khác bắt chước. For example cần dấu phẩy khi viết. Instance trang trọng hơn, còn case gợi một tình huống cụ thể."
+ },
+ "exercise": {
+  "mis": [
+   {
+    "w": "I do many exercises every morning for health.",
+    "r": "I do exercise every morning for my health.",
+    "why": "Exercise nghĩa hoạt động thể chất là không đếm được, không dùng many."
+   },
+   {
+    "w": "I made some exercise at the gym.",
+    "r": "I did some exercise at the gym.",
+    "why": "Exercise kết hợp với do hoặc take, không dùng make."
+   }
+  ],
+  "u": "Exercise không đếm được khi chỉ hoạt động thể chất (get more exercise) và đếm được khi chỉ bài tập luyện (do the exercises on page ten). Nó kết hợp với do, take hoặc get, không bao giờ make. Là động từ nó nghĩa là rèn luyện cơ thể, hoặc vận dụng điều gì, như exercise caution. Workout thân mật hơn và thường chỉ một buổi tập."
+ },
+ "expressionism": {
+  "mis": [
+   {
+    "w": "He loves the expressionisms.",
+    "r": "He loves expressionism.",
+    "why": "Expressionism chỉ một trào lưu và là danh từ không đếm được."
+   },
+   {
+    "w": "Munch is an expressionism painter.",
+    "r": "Munch is an expressionist painter.",
+    "why": "Tính từ hoặc danh từ chỉ người là expressionist, không phải expressionism."
+   }
+  ],
+  "u": "Expressionism là trào lưu nghệ thuật đầu thế kỷ XX thể hiện cảm xúc bên trong bằng màu sắc đậm và biến dạng thay cho chi tiết thực tế. Nó khởi đầu ở Đức và còn bao gồm điện ảnh, sân khấu, âm nhạc. Đây là danh từ không đếm được, thường chỉ viết hoa trong German Expressionism. Người theo trào lưu là an expressionist, và tính từ cũng là expressionist."
+ },
+ "family": {
+  "mis": [
+   {
+    "w": "In my family has five people.",
+    "r": "My family has five people.",
+    "why": "Family là chủ ngữ nên không đặt in trước nó."
+   },
+   {
+    "w": "I come from a family of five peoples.",
+    "r": "I come from a family of five people.",
+    "why": "People đã là số nhiều và không thêm -s."
+   }
+  ],
+  "u": "Family là nhóm người có quan hệ họ hàng, thường là cha mẹ và con cái. Nó đếm được (two families) và có thể đi với động từ số ít hoặc số nhiều trong tiếng Anh Anh, còn tiếng Anh Mỹ ưu tiên số ít. Immediate family là cha mẹ, anh chị em và con. Start a family nghĩa là có đứa con đầu tiên. Relatives rộng hơn, còn household là những người sống chung."
+ },
+ "far": {
+  "mis": [
+   {
+    "w": "My house is far to the school.",
+    "r": "My house is far from the school.",
+    "why": "Far dùng from để chỉ điểm bắt đầu của khoảng cách."
+   },
+   {
+    "w": "Is it far? Yes, it is far two kilometers.",
+    "r": "Is it far? Yes, it is two kilometers away.",
+    "why": "Khoảng cách kèm con số dùng away, không dùng far."
+   }
+  ],
+  "u": "Far chỉ khoảng cách và chủ yếu dùng trong câu hỏi và phủ định: Is it far? It isn't far. Trong câu khẳng định người ta thích a long way hơn, như it is a long way from here. Far trước dạng so sánh hơn nghĩa là nhiều, như far better. So far nghĩa là cho đến nay. Far away dùng tốt khi bạn không nêu con số."
+ },
+ "farm": {
+  "mis": [
+   {
+    "w": "He works in a farm.",
+    "r": "He works on a farm.",
+    "why": "Farm dùng on khi nói làm việc ở đó, không dùng in."
+   },
+   {
+    "w": "They have a farm of cows.",
+    "r": "They have a cow farm.",
+    "why": "Trang trại được mô tả bằng danh từ đứng trước, không dùng of."
+   }
+  ],
+  "u": "Farm là vùng đất có nhà cửa dùng để trồng trọt hoặc chăn nuôi. Bạn live on a farm và work on a farm, không dùng in. Dùng farm như bổ ngữ danh từ, như farm animals hay farm work. Là động từ nó nghĩa là canh tác, nhưng tân ngữ là cây trồng hoặc đất, như farm rice. Ranch là trang trại chăn nuôi gia súc quy mô lớn."
+ },
+ "farmer": {
+  "mis": [
+   {
+    "w": "My uncle is farmer.",
+    "r": "My uncle is a farmer.",
+    "why": "Danh từ nghề nghiệp số ít cần mạo từ a."
+   },
+   {
+    "w": "The farmers works hard.",
+    "r": "The farmers work hard.",
+    "why": "Chủ ngữ số nhiều cần động từ số nhiều."
+   }
+  ],
+  "u": "Farmer là người sở hữu hoặc quản lý trang trại, trồng trọt hay chăn nuôi. Loại trang trại hoặc cây trồng thường đứng trước: rice farmer, dairy farmer. Farmer chỉ người điều hành, còn farmhand và farm worker là người làm thuê. Peasant dùng trong ngữ cảnh lịch sử. Farmers' market là cách viết thông dụng cho chợ của người bán địa phương."
+ },
+ "fast": {
+  "mis": [
+   {
+    "w": "He runs very fastly.",
+    "r": "He runs very fast.",
+    "why": "Fast vừa là tính từ vừa là trạng từ, và fastly không phải từ."
+   },
+   {
+    "w": "My watch is fast five minutes.",
+    "r": "My watch is five minutes fast.",
+    "why": "Số đo đứng trước fast khi nói bao nhiêu."
+   }
+  ],
+  "u": "Fast mô tả tốc độ và có cùng dạng khi làm trạng từ: a fast car, drive fast. Trạng từ fastly không tồn tại; nếu thích dạng -ly hãy dùng quickly. Đồng hồ fast hiển thị giờ muộn hơn giờ thật. Fast cũng nghĩa là chắc chắn, như stuck fast. Quick hợp với hành động ngắn, còn fast hợp với tốc độ duy trì."
+ },
+ "father": {
+  "mis": [
+   {
+    "w": "My father he is a doctor.",
+    "r": "My father is a doctor.",
+    "why": "Đừng lặp chủ ngữ bằng đại từ."
+   },
+   {
+    "w": "I love my father very.",
+    "r": "I love my father very much.",
+    "why": "Very không đứng cuối câu sau động từ; dùng very much."
+   }
+  ],
+  "u": "Father là từ trang trọng chỉ cha, còn dad là từ hằng ngày khi nói với hoặc về cha của mình. Viết hoa khi nó dùng như tên riêng: I asked Father. Father cũng là danh xưng của linh mục. Động từ nghĩa là trở thành cha của một đứa trẻ. Dùng fatherhood cho trạng thái làm cha."
+ },
+ "favorite": {
+  "mis": [
+   {
+    "w": "This is the most favorite song.",
+    "r": "This is my favorite song.",
+    "why": "Favorite đã mang nghĩa nhất, nên most là sai."
+   },
+   {
+    "w": "What is your favorite of song?",
+    "r": "What is your favorite song?",
+    "why": "Không cần giới từ giữa favorite và danh từ."
+   }
+  ],
+  "u": "Favorite nghĩa là được thích hơn tất cả những thứ khác, nên nó đã như dạng so sánh nhất và không đi với most hay more. Cách viết Anh là favourite. Làm danh từ nó còn là đối thủ có khả năng thắng cao nhất. Trước danh từ dùng my favorite song, hoặc sau be dùng riêng như it is my favorite."
+ },
+ "fire": {
+  "mis": [
+   {
+    "w": "The house was in fire.",
+    "r": "The house was on fire.",
+    "why": "Đang cháy dùng on fire, không dùng in."
+   },
+   {
+    "w": "The firefighters turned off the fire.",
+    "r": "The firefighters put out the fire.",
+    "why": "Đám cháy được put out, không phải turned off."
+   }
+  ],
+  "u": "Fire không đếm được khi chỉ sự cháy và đếm được khi chỉ một đám cháy cụ thể: a house fire, three fires. Ngọn lửa ấm cúng trong lò sưởi là thứ bạn nhóm lên rồi ngồi quanh. Catch fire nghĩa là bắt đầu cháy, set fire to nghĩa là gây cháy, và put out nghĩa là dập tắt. Fire còn nghĩa là bắn vũ khí hoặc sa thải ai đó."
+ },
+ "first": {
+  "mis": [
+   {
+    "w": "At the first, I did not like it.",
+    "r": "At first, I did not like it.",
+    "why": "At first là cụm cố định không có the."
+   },
+   {
+    "w": "I visited Paris in the first time last year.",
+    "r": "I visited Paris for the first time last year.",
+    "why": "For the first time là cụm cố định."
+   }
+  ],
+  "u": "First nghĩa là đứng trước tất cả, vừa là tính từ (the first lesson) vừa là trạng từ (first, mix the flour). At first nghĩa là lúc đầu và gợi sự thay đổi về sau, còn first of all mở đầu một danh sách. For the first time là mẫu cố định, không có in. First dùng với the, và the first of March là ngày mồng một tháng Ba."
+ },
+ "floor": {
+  "mis": [
+   {
+    "w": "I live in the ten floor.",
+    "r": "I live on the tenth floor.",
+    "why": "Vị trí trong tòa nhà dùng on và số thứ tự."
+   },
+   {
+    "w": "The cat sat in the floor.",
+    "r": "The cat sat on the floor.",
+    "why": "Bề mặt bạn ngồi lên dùng on, không dùng in."
+   }
+  ],
+  "u": "Floor là mặt sàn bạn đi trên trong phòng, và cũng là một tầng của tòa nhà. Với tầng, tiếng Anh Mỹ tính ground floor là first floor, còn tiếng Anh Anh bắt đầu từ ground floor. Nói on the second floor. Là động từ nó nghĩa là đánh ngã ai đó hoặc làm sốc, như the news floored me."
+ },
+ "flower": {
+  "mis": [
+   {
+    "w": "She gave me a flower bunch.",
+    "r": "She gave me a bunch of flowers.",
+    "why": "A bunch theo sau bởi of và danh từ số nhiều."
+   },
+   {
+    "w": "The flowers is beautiful.",
+    "r": "The flowers are beautiful.",
+    "why": "Chủ ngữ số nhiều cần are."
+   }
+  ],
+  "u": "Flower là phần có màu của cây, và cũng là cả cây trồng để lấy hoa. Số nhiều flowers còn nghĩa là bó hoa, như she bought flowers. Với cây ăn quả, blossom dùng như danh từ không đếm được, nhưng a single blossom cũng đúng. Flower còn là động từ nghĩa là ra hoa. Bloom gợi hoa đang nở đẹp nhất."
+ },
+ "follow": {
+  "mis": [
+   {
+    "w": "She followed to me.",
+    "r": "She followed me.",
+    "why": "Follow là ngoại động từ và không đi với giới từ."
+   },
+   {
+    "w": "Please follow me up.",
+    "r": "Please follow me.",
+    "why": "Up không thêm nghĩa; follow đã nghĩa là đi theo."
+   }
+  ],
+  "u": "Follow nghĩa là đi theo sau ai hoặc cái gì, tuân theo, hoặc hiểu. Nó là ngoại động từ nên follow me, follow the rules và follow the argument không cần giới từ. Trong tin tức, follow còn nghĩa là theo dõi. Mạng xã hội thêm nghĩa follow someone để xem bài đăng. Khi mở đầu danh sách phải nói as follows có s, không nói as follow."
+ },
+ "for": {
+  "mis": [
+   {
+    "w": "I am waiting you for two hours.",
+    "r": "I have been waiting for you for two hours.",
+    "why": "Wait cần for trước tân ngữ và thì hiện tại hoàn thành tiếp diễn cho việc còn kéo dài."
+   },
+   {
+    "w": "I live here since two years.",
+    "r": "I have lived here for two years.",
+    "why": "For chỉ độ dài thời gian; since chỉ mốc bắt đầu."
+   }
+  ],
+  "u": "For chỉ mục đích, người hưởng lợi hoặc độ dài. This is a gift for you, it is time for lunch, we waited for an hour. Với khoảng thời gian dùng for, với mốc bắt đầu dùng since. Trước động từ theo nghĩa mục đích nó dùng dạng -ing, như a knife for cutting. Với động từ chỉ mục đích hành động, dùng to, như I came to see you."
+ },
+ "forget": {
+  "mis": [
+   {
+    "w": "I forgot closing the door.",
+    "r": "I forgot to close the door.",
+    "why": "Forget cộng -ing dùng cho ký ức; việc bỏ sót cần to cộng động từ nguyên mẫu."
+   },
+   {
+    "w": "Don't forget to call to me.",
+    "r": "Don't forget to call me.",
+    "why": "Call có tân ngữ trực tiếp và không đi với to."
+   }
+  ],
+  "u": "Forget nghĩa là không nhớ. Theo sau là to và động từ, nó chỉ việc bỏ sót nghĩa vụ: don't forget to call me. Theo sau là dạng -ing, nó chỉ ký ức quá khứ: I will never forget meeting her. Forget about nghĩa là thôi nghĩ đến. Quá khứ phân từ là forgotten hoặc forgot, forgotten phổ biến hơn, và forget it có thể nghĩa là bỏ qua đi."
+ },
+ "form": {
+  "mis": [
+   {
+    "w": "Please fill the form.",
+    "r": "Please fill in the form.",
+    "why": "Fill in là cụm động từ dùng cho việc điền biểu mẫu."
+   },
+   {
+    "w": "This form is for apply for a visa.",
+    "r": "This form is for applying for a visa.",
+    "why": "Sau giới từ dùng dạng -ing."
+   }
+  ],
+  "u": "Form có hai nghĩa chính: biểu mẫu có chỗ trống (an application form) và một loại hay dạng của thứ gì (a form of art). Trong tiếng Anh Anh bạn fill in hoặc fill out một form, còn tiếng Anh Mỹ thường dùng fill out. Nó cũng là động từ nghĩa là tạo thành, như form a group. Ở trường học, form là một lớp."
+ },
+ "from": {
+  "mis": [
+   {
+    "w": "I am come from Vietnam.",
+    "r": "I come from Vietnam.",
+    "why": "Dùng thì hiện tại đơn, không có be."
+   },
+   {
+    "w": "This gift is from to my friend.",
+    "r": "This gift is from my friend.",
+    "why": "Đừng chồng hai giới từ ở đây."
+   }
+  ],
+  "u": "From chỉ điểm bắt đầu của nơi chốn, thời gian hay nguồn: from London, from nine o'clock, a gift from my aunt. Nó kết cặp với to hoặc until cho khoảng. Different from là chuẩn ở mọi nơi, còn different than phổ biến trong tiếng Anh Mỹ. Nói where you come from hoặc where you are from, không có be trước come."
+ },
+ "future": {
+  "mis": [
+   {
+    "w": "I will go there in the future time.",
+    "r": "I will go there in the future.",
+    "why": "Future đã là từ chỉ thời gian nên time là thừa."
+   },
+   {
+    "w": "In the future, I will to study abroad.",
+    "r": "In the future, I will study abroad.",
+    "why": "Will theo sau bởi động từ nguyên mẫu không có to."
+   }
+  ],
+  "u": "The future là thời gian sau hiện tại, và thường đi với the: in the future, in the near future. Nó cũng có thể chỉ triển vọng: she has a bright future. Là tính từ nó đứng trước danh từ, như a future event. Khi mang nghĩa này future không có số nhiều. Thì tương lai được tạo bằng will hoặc going to."
+ },
+ "fyi": {
+  "mis": [
+   {
+    "w": "I wrote FYI that the room changed.",
+    "r": "FYI, the room has changed.",
+    "why": "FYI mở đầu câu và theo sau là dấu phẩy, không phải động từ."
+   },
+   {
+    "w": "Please FYI this to the team.",
+    "r": "Please forward this to the team for their information.",
+    "why": "FYI là nhãn đặt ở đầu tin nhắn, không phải động từ."
+   }
+  ],
+  "u": "FYI là viết tắt của for your information và được gõ chữ hoa trong email và chat. Nó mở đầu điều hữu ích nhưng không gấp: FYI, the office closes early on Friday. Nó nghe trung tính ở nơi làm việc, dù trong thư trang trọng nên viết đủ từ. Nó cũng có thể dùng để sửa lời ai đó một cách gắt, và khi đó là thô lỗ."
+ },
+ "garden": {
+  "mis": [
+   {
+    "w": "I planted flowers at the garden.",
+    "r": "I planted flowers in the garden.",
+    "why": "Bên trong khu vườn dùng in."
+   },
+   {
+    "w": "We have a big garden in front our house.",
+    "r": "We have a big garden in front of our house.",
+    "why": "In front phải theo sau bằng of."
+   }
+  ],
+  "u": "Trong tiếng Anh Anh, garden là khu cỏ và cây cạnh nhà, còn tiếng Anh Mỹ gọi là yard và chỉ dùng garden cho phần trồng cây. Garden công cộng thường là công viên. Là động từ, bạn garden khi làm việc trong vườn. Garden cũng mô tả đồ dùng cho vườn: garden chairs, garden tools."
+ },
+ "girl": {
+  "mis": [
+   {
+    "w": "She is a girl of ten years old.",
+    "r": "She is a ten-year-old girl.",
+    "why": "Tính từ ghép chỉ tuổi không có số nhiều và dùng gạch nối."
+   },
+   {
+    "w": "The girls is playing.",
+    "r": "The girls are playing.",
+    "why": "Chủ ngữ số nhiều cần are."
+   }
+  ],
+  "u": "Girl là bé gái hoặc người trẻ. Trong lời nói hằng ngày, từ này cũng dùng cho phụ nữ mọi tuổi, nhưng ở nơi làm việc có thể nghe thiếu tôn trọng. Số nhiều là girls. Từ ghép girlfriend viết liền một từ. Dùng young woman cho thiếu nữ lớn hơn nếu muốn tỏ ra tôn trọng."
+ },
+ "glass": {
+  "mis": [
+   {
+    "w": "I want a water glass of.",
+    "r": "I want a glass of water.",
+    "why": "Vật chứa đứng trước, rồi of cộng chất bên trong."
+   },
+   {
+    "w": "She wears glass.",
+    "r": "She wears glasses.",
+    "why": "Kính đeo mắt luôn dùng số nhiều."
+   }
+  ],
+  "u": "Glass không đếm được khi chỉ vật liệu và đếm được khi chỉ cốc uống: two glasses of milk. Glasses số nhiều còn nghĩa là mắt kính, và đi với động từ số nhiều: my glasses are on the table. Nói a pair of glasses cho một cặp. Glass cũng có thể là gương hoặc tấm kính. Broken glass rất nguy hiểm."
+ }
+}
