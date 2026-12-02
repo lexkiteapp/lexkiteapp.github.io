@@ -59,6 +59,7 @@ export const SCREENS = {
   leagues: 'league',
   lesson: 'lesson/go?demo=1',
   library: 'library?g=all',
+  'lsn-levelup': 'lesson/go?demo=1&lvl=1',
   me: 'me',
   mistakes: 'mistakes',
   'onb-goal': 'welcome/setup',
@@ -100,6 +101,7 @@ export const V2REF = {
   leagues: 'leagues',
   lesson: 'ex-pick',
   library: 'library',
+  'lsn-levelup': 'lsn-levelup',
   me: 'me',
   mistakes: 'mistakes',
   'onb-goal': 'onb-goal',
@@ -128,9 +130,9 @@ export const V2REF = {
 };
 // Bài thử: trả lời ĐÚNG (App._lsn) tới câu trắc nghiệm đầu tiên – giống bối cảnh mẫu Stitch (câu 3/5, đã chọn đáp án đúng); feedback = bấm Kiểm tra
 // màn cần lái tới trạng thái (bài học/phản hồi/kết quả/truyện/cuộc gọi) – stitch-diff và final-qc dùng CHUNG (từng chỉ lái lesson/feedback → chụp nhầm câu đầu)
-export const DRIVEN = /^(lesson|feedback|complete|story|call|today-new|onb-|welcome)/;
+export const DRIVEN = /^(lesson|lsn-levelup|feedback|complete|story|call|today-new|onb-|welcome)/;
 export const DRIVE = async k => { const nz = v => String(v).trim().replace(/[.,!?;:]+$/, '').toLowerCase(), q = s => document.querySelector(s), qa = s => [...document.querySelectorAll(s)], w = ms => new Promise(r => setTimeout(r, ms));
-  if (/^(lesson|feedback|complete)/.test(k) && window.PathTrail) { PathTrail.wordsOf = () => null; await App.routes.lesson('go'); await w(1200); } // ĐỀ QC như story bên dưới: giữ bộ từ thử mà mẫu Stitch vẽ để so như-với-như (nút Lộ trình có từ riêng; bố cục câu dài do ux1-guard + 360 px canh)
+  if (/^(lesson|lsn-levelup|feedback|complete)/.test(k) && window.PathTrail) { PathTrail.wordsOf = () => null; await App.routes.lesson('go'); await w(1200); } // ĐỀ QC như story bên dưới: giữ bộ từ thử mà mẫu Stitch vẽ để so như-với-như (nút Lộ trình có từ riêng; bố cục câu dài do ux1-guard + 360 px canh)
   if (/^(onb-|welcome)/.test(k)) { const S = App.state, sel = k === 'welcome' || k === 'welcome-desk' ? ':is(.v2s-welcome, .v2s-welcome-desk)' : '.v2s-' + k; S.settings.onboarded = false; S.cards = {}; S.game.xp = 0; location.hash = /^welcome/.test(k) ? '#/welcome' : '#/welcome/setup?s=' + k.slice(4); for (let i = 0; i < 60 && !q(sel); i++) await w(100); return; } // người có dữ liệu bị chuyển về Hôm nay (docs/specs/welcome.md) → người mới, chỉ trong bộ nhớ
   if (k === 'today-new') { // người mới như mẫu: chưa chọn mục tiêu, 0 XP, chưa học ngày nào (chỉ trong bộ nhớ – lượt tải lại sau đọc lại dữ liệu mẫu) → khung today-new
     localStorage.setItem('lk.lsn.path', '0'); localStorage.removeItem('lk.ux1.pk'); const g = App.state.game || {}; g.xp = 0; g.days = {}; g.frozen = {}; App.state.stats.days = {}; ['examTarget', 'goalPick', 'goal'].forEach(x => delete App.state.settings[x]);
@@ -147,7 +149,7 @@ export const DRIVE = async k => { const nz = v => String(v).trim().replace(/[.,!
       else if (q('.lsn-match')) { for (const a of qa('.lsn-match [data-s="w"]')) { a.click(); const b = q(`.lsn-match [data-s="m"][data-m="${a.dataset.m}"]`); if (b) b.click(); await w(60); } }
       await w(150); if (q('#lsnCheck') && !q('#lsnCheck').disabled) q('#lsnCheck').click(); await w(500); if (q('#lsnNext')) q('#lsnNext').click(); await w(500); }
     const sc = App._lsn && App._lsn.sess.cur, bx = qa('#lsnBody .lsn-opt').find(b => sc && b.dataset.o === String(sc.answer)) || qa('#lsnBody .lsn-opt')[0]; if (bx) bx.click(); await w(200); if (document.activeElement) document.activeElement.blur(); scrollTo(0, 0); return; }
-  if (k === 'complete') { // bài thử: trả lời ĐÚNG mọi câu (chọn / xếp / gõ / ghép) tới khi hiện màn kết quả
+  if (k === 'complete' || k === 'lsn-levelup') { // bài thử: trả lời ĐÚNG mọi câu (chọn / xếp / gõ / ghép) tới khi hiện màn kết quả
     for (let n = 0; n < 40 && !q('.lsn-end'); n++) { const it = App._lsn && App._lsn.sess.cur; if (!it) break;
       if (q('#lsnGo')) { q('#lsnGo').click(); await w(300); continue; }
       if (q('.lsn-opts .lsn-opt')) pick(it);

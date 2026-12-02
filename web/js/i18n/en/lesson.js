@@ -98,5 +98,10 @@ D.en = Object.assign(D.en || {}, {
   "Tuần này bạn đã nhớ {n} từ mới": "This week you remembered {n} new words",
   "Bạn đã đạt mục tiêu hôm nay!": "You hit today's goal!",
   "Mục tiêu hôm nay: {a}/{b} lượt ôn": "Today's goal: {a}/{b} reviews",
+  "Bạn xứng đáng nhận!": "You earned this! 🌟",
+  "Chia sẻ thành tích": "Share achievement",
+  "Lên cấp!": "Level up!",
+  "Mở khóa chặng mới": "NEW UNIT UNLOCKED",
+  "Vốn từ của bạn đang tăng lên.": "Your English active vocabulary is climbing higher.",
 });
 })(typeof self !== 'undefined' ? self : this);

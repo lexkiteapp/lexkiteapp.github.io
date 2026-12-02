@@ -153,6 +153,8 @@
     L.title = sh.title; L.chip = sh.chip; // màn kết (lesson-complete) dùng lại
     { const u = ux && window.Ux1 && Ux1.unitAt && !story ? Ux1.unitAt(wn, plan.length) : null; L.endChip = u ? u.name + ' · ' + t('Bài {a}/{b}', { a: wn % plan.length + 1, b: plan.length }) : sh.title; } // chip màn kết = chặng + số bài thật
     L.sh = sh;
+    const LVD = demo && /[?&]lvl=1\b/.test(location.hash); /* ?demo=1&lvl=1: bài thử ép màn Lên cấp (cổng stitch-screens) */
+    if (ux && window.Ux1 && Ux1.unitAt && !story && !L.xs && (!demo || LVD) && ((wn + 1) % plan.length === 0 || LVD)) { const u0 = Ux1.unitAt(wn, plan.length), u1 = Ux1.unitAt(wn + 1, plan.length); L.lvl = { a: u0.no, b: u1.no, from: u0.name || '', name: u1.name || '', words: (u1.words || []).length, kinds: plan.slice(0, 2).map(p => KNAME(p.kind)).filter(Boolean), exam: X ? X.short : 'IELTS' }; } // bài cuối của chặng → màn Lên cấp (Stitch lsn-levelup) trước màn Hoàn thành
     if (V2) v2shell(sh);
     else if (DUO) { /* khung truyện dựng ở frame() theo từng bước */ }
     else view.innerHTML = ST.lsnShell(Object.assign(sh, { story: story ? ST.lsnStory(story.kind === 'radio' ? '● ON AIR' : '') : '' })); // 🎨 mẫu Stitch "Speaking Micro-Drill" (web/js/st/lesson.js) – dự phòng khi chưa bật cờ ux1
@@ -679,7 +681,21 @@
   // Số + đơn vị theo ngôn ngữ giao diện
   const unitFmt = (n, unit) => { try { return new Intl.NumberFormat((window.I18N && I18N.lang && I18N.lang()) || undefined, { style: 'unit', unit, unitDisplay: 'long' }).format(n).replace(/^(?!.*\p{Nd})(.*)$/u, m => n + ' ' + m); } catch (e) { return n + ' ' + unit; } };
   let kbd = false; addEventListener('keydown', () => { kbd = true; }, true); addEventListener('pointerdown', () => { kbd = false; }, true); // thiết bị nhập gần nhất: bàn phím mới hiện vòng focus
+  // 🧩 Stitch lsn-levelup: bài cuối chặng → chặng vừa xong → chặng mới (số + tên + số từ thật), XP bài vừa học; Tiếp tục = màn Hoàn thành bài
+  function levelUp(xp, go) {
+    const v = L.lvl, a = v.kinds[0] || t('Bài học'), b = v.kinds[1] || t('Ôn lỗi');
+    const d = { close: `#/lesson${Q(L.demo)}`, chip: v.exam + (v.from ? ' · ' + v.from : ''), mile: v.a + ' → ' + v.b, from: t('Chặng học {n}', { n: v.a }), to: t('Chặng học {n}', { n: v.b }), xp: '+' + xp + ' XP', unit: v.name || t('Chặng học {n}', { n: v.b }),
+      desc: v.words ? t('Từ mới') + ': ' + v.words : '', c1: a, c2: b };
+    if (L.teachers && L.teachers.carlos) { try { L.teachers.carlos.destroy(); } catch (e) { /* bỏ qua */ } } L.teachers = null;
+    if (L.teacher) { try { L.teacher.destroy(); } catch (e) { /* bỏ qua */ } L.teacher = null; }
+    const root = ST2.mount(view, 'lsn-levelup', d, null); root.id = 'lsn'; root.classList.add('lsn-v2', 'lsn-end', 'st-end', 'lsn-lvl');
+    try { window.scrollTo(0, 0); } catch (e) { /* bỏ qua */ }
+    const c = $('#lsnLvGo'); if (c) { c.onclick = go; c.focus({ preventScroll: true }); }
+    const sh = $('#lsnLvShare'); if (sh) sh.onclick = async () => { const text = t('Chặng học {n}', { n: v.b }) + ' · +' + xp + ' XP · Lexkite'; try { if (navigator.share) await navigator.share({ title: 'Lexkite', text, url: location.origin + '/' }); else if (navigator.clipboard) { await navigator.clipboard.writeText(text); UI.toast(t('Đã sao chép')); } } catch (e) { /* người dùng hủy */ } };
+  }
+
   function finishV2(s, xp, weak, cheer) {
+    if (L.lvl && !L.lvlDone && window.ST2 && ST2['lsn-levelup']) { L.lvlDone = true; return levelUp(xp, () => finishV2(s, xp, weak, cheer)); }
     const mins = Math.max(1, Math.round((Date.now() - L.t0) / 60000)), streak = App.streak ? App.streak() : 0, w = L.picks || [], q = Q(L.demo);
     const ic = n => `<span class="material-symbols-outlined text-[16px]" aria-hidden="true">${n}</span>`, ROW = 'flex flex-wrap items-center gap-x-3 gap-y-0.5 mt-1 text-[15px] leading-5 font-bold lt:text-[#0F3D3E] dk:text-[#EEF6F7]';
     const bad = new Set(weak.map(x => E.norm(x))), got = w.filter(p => !bad.has(E.norm(p.card.word))).length; // từ nhớ ngay: không sai lần nào trong cả bài
