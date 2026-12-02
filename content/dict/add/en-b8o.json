@@ -1,0 +1,752 @@
+{
+ "plain": {
+  "mis": [
+   {
+    "w": "The rules are written in plainly English so everyone can follow them.",
+    "r": "The rules are written in plain English so everyone can follow them.",
+    "why": "Before a noun you need the adjective plain, not the adverb plainly."
+   },
+   {
+    "w": "I saved the notes as a plane text file.",
+    "r": "I saved the notes as a plain text file.",
+    "why": "Plane (aircraft or flat surface) sounds the same but plain is the word meaning simple or unformatted."
+   }
+  ],
+  "u": "Plain works in several ways. Before a noun it means simple or undecorated, as in a plain shirt or plain yoghurt. In the phrase plain English it means language anyone can follow. After a verb such as be or make, it means obvious: He made his opinion plain. Do not confuse it with plane, which sounds identical but refers to aircraft or flat surfaces."
+ },
+ "playwright": {
+  "mis": [
+   {
+    "w": "Shakespeare is a famous playwriter.",
+    "r": "Shakespeare is a famous playwright.",
+    "why": "The word is playwright; the ending is spelled -wright, an old word for a maker."
+   },
+   {
+    "w": "My uncle is playwright in London.",
+    "r": "My uncle is a playwright in London.",
+    "why": "A singular job noun needs the article a after be."
+   }
+  ],
+  "u": "A playwright writes plays for the stage, so the word is narrower than writer or author. Note the odd spelling: a wright is a maker, as in shipwright, which is why it is not playwriter. People usually say a playwright wrote a play, not a book. You often meet it with adjectives such as award-winning or celebrated, and with nouns like novelist or director in lists of someone's careers."
+ },
+ "possess": {
+  "mis": [
+   {
+    "w": "She is possessing a rare talent for music.",
+    "r": "She possesses a rare talent for music.",
+    "why": "Possess describes a state, so it is normally used in the simple present, not the continuous."
+   },
+   {
+    "w": "The company possesses with three factories.",
+    "r": "The company possesses three factories.",
+    "why": "Possess is a transitive verb and takes a direct object with no preposition."
+   }
+  ],
+  "u": "Possess is a formal alternative to have or own, and it fits skills, qualities and valuable things more than everyday objects: She possesses real courage. You would say I have a pen, not I possess a pen. In law it appears in possess drugs, meaning to have them illegally. Like most stative verbs it avoids the continuous form, and the noun is possession, usually in the plural for belongings."
+ },
+ "potentially": {
+  "mis": [
+   {
+    "w": "This is a potentially chance to grow our business.",
+    "r": "This is a potential chance to grow our business.",
+    "why": "Potentially is an adverb; before a noun use the adjective potential."
+   },
+   {
+    "w": "Potential, the virus could spread very quickly.",
+    "r": "Potentially, the virus could spread very quickly.",
+    "why": "A sentence adverb must have the -ly form: potentially."
+   }
+  ],
+  "u": "Potentially marks something that is not true yet but could become true, so it often modifies an adjective of risk or benefit: a potentially dangerous drug, a potentially huge market. Unlike possibly, which comments on chance, it points to what something is capable of becoming. It can also open a sentence, followed by a comma. Remember the adjective is potential, and the noun potential means unused ability."
+ },
+ "praise": {
+  "mis": [
+   {
+    "w": "The teacher praised me about my essay.",
+    "r": "The teacher praised me for my essay.",
+    "why": "We praise someone for something; about is the wrong preposition."
+   },
+   {
+    "w": "She praised me to be a good student.",
+    "r": "She praised me for being a good student.",
+    "why": "After the preposition for, use a gerund, not an infinitive."
+   }
+  ],
+  "u": "Praise is approval you express about a person or their work. The pattern is praise somebody for something, with for followed by a noun or an -ing form. It is stronger and more public than compliment, which is often small and personal. Praise is uncountable as a noun: He received a lot of praise. The related phrase praise be is old-fashioned and religious."
+ },
+ "preference": {
+  "mis": [
+   {
+    "w": "I have a preference of tea over coffee.",
+    "r": "I have a preference for tea over coffee.",
+    "why": "Preference is followed by for, and over introduces the thing you like less."
+   },
+   {
+    "w": "Given a choice, I have preference for quiet places.",
+    "r": "Given a choice, I have a preference for quiet places.",
+    "why": "Here preference is countable and needs an article, as in a preference."
+   }
+  ],
+  "u": "Preference names the act or fact of liking one option more than another. Use it with for: a preference for window seats. To compare, add over or to: a preference for tea over coffee. It is countable when you mean a particular choice (My preferences are simple) and uncountable in give preference to, meaning treat someone as more important. The verb is prefer, not prefere."
+ },
+ "pregnancy": {
+  "mis": [
+   {
+    "w": "She got pregnancy last year.",
+    "r": "She became pregnant last year.",
+    "why": "Pregnancy is a noun; to describe the state, use the adjective pregnant with become or get."
+   },
+   {
+    "w": "She is in pregnancy now.",
+    "r": "She is pregnant now.",
+    "why": "Say that a woman is pregnant, or that she is in the third month of pregnancy."
+   }
+  ],
+  "u": "Pregnancy is the period from conception to birth, so it names the state or time, not the woman. For a person, switch to the adjective: She is pregnant, never She is pregnancy. Common frames are during pregnancy, a pregnancy test and an unplanned pregnancy. It is countable when you count separate occasions: She had two difficult pregnancies. Medical writing often says gestation for the same process."
+ },
+ "pregnant": {
+  "mis": [
+   {
+    "w": "She is pregnant of twins.",
+    "r": "She is pregnant with twins.",
+    "why": "The preposition after pregnant is with, not of."
+   },
+   {
+    "w": "She has pregnant since March.",
+    "r": "She has been pregnant since March.",
+    "why": "The present perfect of be needs been before an adjective."
+   }
+  ],
+  "u": "Pregnant is an adjective, so it follows be, become or get: She got pregnant in spring. Name the baby with with: pregnant with her second child. Give the stage with a number plus months: four months pregnant. Note that you cannot be a little pregnant in the literal sense, so very pregnant sounds odd; people say heavily pregnant for late stages. Many speakers say expecting as a gentler choice."
+ },
+ "premise": {
+  "mis": [
+   {
+    "w": "The film is based on the premise of that time travel is real.",
+    "r": "The film is based on the premise that time travel is real.",
+    "why": "A premise that is followed by a full clause; do not add of."
+   },
+   {
+    "w": "The shop moved to a bigger premise last month.",
+    "r": "The shop moved to bigger premises last month.",
+    "why": "For a building and its land, the word is always plural: premises."
+   }
+  ],
+  "u": "A premise is an idea you accept as true so you can build an argument or plan on it. It is followed by a that clause: on the premise that prices will fall. In logic a premise leads to a conclusion. Do not mix it with premises, plural, which means a building and its grounds: Smoking is banned on the premises. The two forms look related but are not interchangeable."
+ },
+ "presence": {
+  "mis": [
+   {
+    "w": "She was presence at the meeting.",
+    "r": "She was present at the meeting.",
+    "why": "Presence is a noun; after be use the adjective present."
+   },
+   {
+    "w": "Presence of the teacher, the students stayed quiet.",
+    "r": "In the presence of the teacher, the students stayed quiet.",
+    "why": "You need the phrase in the presence of before the person."
+   }
+  ],
+  "u": "Presence is the fact of being somewhere, and the fixed phrase in the presence of means with someone there: He signed it in the presence of two witnesses. It can also mean a noticeable personality, as in a strong stage presence, or a military or police force in an area. Its opposite is absence. For the adjective, say present, and notice the stress shift: PRES-ent but pre-SENT as a verb."
+ },
+ "pride": {
+  "mis": [
+   {
+    "w": "She is very pride of her son.",
+    "r": "She is very proud of her son.",
+    "why": "Pride is a noun; the adjective that goes with be is proud."
+   },
+   {
+    "w": "He takes pride about his work.",
+    "r": "He takes pride in his work.",
+    "why": "The fixed phrase is take pride in, not about."
+   }
+  ],
+  "u": "Pride is the good feeling you get from your own or someone's achievement: She felt pride when her son graduated. Use take pride in or pride of place for honour. The word can also be negative, meaning too high an opinion of yourself, as in Pride comes before a fall. The adjective is proud, and the verb is pride yourself on. Swallow your pride means to accept something humbling."
+ },
+ "proof": {
+  "mis": [
+   {
+    "w": "He gave me many proofs that he was right.",
+    "r": "He gave me a lot of proof that he was right.",
+    "why": "In this meaning proof is uncountable, so it has no plural; use a lot of proof."
+   },
+   {
+    "w": "Please bring proof for your address.",
+    "r": "Please bring proof of your address.",
+    "why": "The noun proof goes with of, not for."
+   }
+  ],
+  "u": "Proof is evidence that makes a fact certain, and in everyday English it is uncountable: Do you have any proof? The standard pattern is proof of something, such as proof of age or proof of purchase. It is stronger than evidence: evidence points toward something, proof settles it. The verb is prove, and in maths a proof is a countable chain of reasoning. Do not use proofs for clues."
+ },
+ "pump": {
+  "mis": [
+   {
+    "w": "I need a pump for fill the bicycle tyre.",
+    "r": "I need a pump to fill the bicycle tyre.",
+    "why": "Use to plus a verb to state the purpose of something."
+   },
+   {
+    "w": "Please give me the pump of the bicycle.",
+    "r": "Please give me the bicycle pump.",
+    "why": "Use a noun modifier before the noun instead of of; say bicycle pump."
+   }
+  ],
+  "u": "A pump moves liquid or air by pressure, and the word often forms compounds: bicycle pump, water pump, heat pump, fuel pump. In the United States a gas pump is the machine at a filling station. It is also a verb: pump air into a tyre, pump water out of a cellar. Learners often use of where English prefers a first noun as a modifier, so say bicycle pump, not pump of bicycle."
+ },
+ "racist": {
+  "mis": [
+   {
+    "w": "He is a racism and refuses to work with foreigners.",
+    "r": "He is a racist and refuses to work with foreigners.",
+    "why": "Racism is the belief or system; the person is a racist."
+   },
+   {
+    "w": "He said many racism things at the party.",
+    "r": "He said many racist things at the party.",
+    "why": "Before a noun you need the adjective racist, not the noun racism."
+   }
+  ],
+  "u": "Racist works as a noun and an adjective. As a noun it names a person who believes some races are better than others; as an adjective it describes remarks, laws or behaviour: a racist joke. The abstract idea is racism. Because the accusation is serious, native speakers use it carefully and often prefer saying that a comment was racist rather than calling a person a racist."
+ },
+ "rank": {
+  "mis": [
+   {
+    "w": "He has a high rank of the army.",
+    "r": "He has a high rank in the army.",
+    "why": "Use in for the organisation where you hold a rank."
+   },
+   {
+    "w": "She was ranked as the third in her class.",
+    "r": "She was ranked third in her class.",
+    "why": "With rank as a verb, put the number straight after it with no article or as."
+   }
+  ],
+  "u": "Rank is your level in a hierarchy: a captain's rank, a high rank in the army. The preposition is in for the group: rank in the navy. It is also a verb meaning to place in an order, and then the position follows directly: She ranks third, ranked among the top ten. Pull rank means to use a higher position to get your way. The rank and file are ordinary members."
+ },
+ "reasonably": {
+  "mis": [
+   {
+    "w": "The price is reasonable high for students.",
+    "r": "The price is reasonably high for students.",
+    "why": "To modify an adjective you need the adverb reasonably."
+   },
+   {
+    "w": "He behaved reasonable during the argument.",
+    "r": "He behaved reasonably during the argument.",
+    "why": "A verb is modified by an adverb, so use reasonably."
+   }
+  ],
+  "u": "Reasonably has two uses. It can mean in a sensible, fair way: He behaved reasonably. More often it softens an adjective to mean fairly or moderately: a reasonably good hotel, reasonably priced. It sits below very and above not very, so reasonably good is a modest compliment. It sounds odd with extreme adjectives: say absolutely terrible, not reasonably terrible."
+ },
+ "reboot": {
+  "mis": [
+   {
+    "w": "The laptop froze, so I rebooted to it.",
+    "r": "The laptop froze, so I rebooted it.",
+    "why": "Reboot is transitive when you restart a device; put the object right after it."
+   },
+   {
+    "w": "The update made my phone to reboot.",
+    "r": "The update made my phone reboot.",
+    "why": "After make, use a bare infinitive without to."
+   }
+  ],
+  "u": "Reboot means to switch a computer or device off and start it again. It works both ways: Reboot the router, or The server rebooted overnight. In a casual style, people say restart. A hard reboot means cutting the power, while a soft reboot uses the system menu. In media and games it also means to relaunch a series with a fresh start, as in a film reboot."
+ },
+ "recall": {
+  "mis": [
+   {
+    "w": "I can't recall about his name.",
+    "r": "I can't recall his name.",
+    "why": "Recall is transitive and takes a direct object without about."
+   },
+   {
+    "w": "I recall to meet her last year.",
+    "r": "I recall meeting her last year.",
+    "why": "Use an -ing form for a memory of a past event, not the infinitive."
+   }
+  ],
+  "u": "Recall is a slightly formal verb for remembering something on purpose, often a fact or a scene. It takes an object, an -ing phrase or a clause: I recall that he left early. It is common in negatives and questions, such as Can you recall her address? As a noun it also means an official order to return a faulty product, such as a car recall."
+ },
+ "reckon": {
+  "mis": [
+   {
+    "w": "I'm reckoning it will rain this afternoon.",
+    "r": "I reckon it will rain this afternoon.",
+    "why": "Reckon in the sense of opinion is a stative verb and is rarely continuous."
+   },
+   {
+    "w": "I reckon on the weather will be nice.",
+    "r": "I reckon the weather will be nice.",
+    "why": "Reckon on means rely on; for an opinion, follow reckon with a clause directly."
+   }
+  ],
+  "u": "Reckon is a casual, mostly British word meaning to think or suppose: I reckon we should leave now. The clause follows directly, with no preposition. It also means to calculate, as in reckon the cost. Phrasal forms differ: reckon on means depend on, and reckon with means to deal with or take into account. Avoid it in formal essays, where believe or consider is safer."
+ },
+ "reflective": {
+  "mis": [
+   {
+    "w": "You must wear a reflection jacket at night.",
+    "r": "You must wear a reflective jacket at night.",
+    "why": "The adjective describing an object that reflects light is reflective; reflection is a noun."
+   },
+   {
+    "w": "The reflective of the lake was beautiful.",
+    "r": "The reflection of the lake was beautiful.",
+    "why": "Use the noun reflection for the image you see on a surface."
+   }
+  ],
+  "u": "Reflective has two main meanings. For objects it means able to bounce back light, as in reflective tape on a cyclist's jacket. For people it means thoughtful and inclined to think deeply about experiences, as in a reflective essay or a reflective mood. Keep the forms apart: reflect is the verb, reflection the noun, and reflective the adjective. A reflective person is not the same as a reflexive action."
+ },
+ "registration": {
+  "mis": [
+   {
+    "w": "Please do your registration to the course.",
+    "r": "Please complete your registration for the course.",
+    "why": "The usual verb is complete or fill in, and registration is followed by for."
+   },
+   {
+    "w": "The registrations is open until Friday.",
+    "r": "Registration is open until Friday.",
+    "why": "In this sense registration is uncountable and takes a singular verb."
+   }
+  ],
+  "u": "Registration is the process of putting your name or details on an official list. It is normally uncountable: Registration closes on Friday. Typical pairings are registration form, registration fee and car registration number. The related verb is register, and you register for a course but register with an authority: register with a doctor. Enrollment is its close cousin for schools, while sign-up is more informal."
+ },
+ "relatively": {
+  "mis": [
+   {
+    "w": "The exam was relative easy.",
+    "r": "The exam was relatively easy.",
+    "why": "Use the adverb relatively to modify the adjective easy."
+   },
+   {
+    "w": "Relatively to my brother, I am short.",
+    "r": "Compared to my brother, I am short.",
+    "why": "Relatively does not take to; use compared with or compared to."
+   }
+  ],
+  "u": "Relatively tells the listener that a quality is true when you compare it with a normal standard or with other things: a relatively cheap flat means cheap for that city. It usually softens an adjective and often stays vague about the thing compared. Use compared to if you name the comparison. It also appears in relatively few and relatively little, but not with very."
+ },
+ "relax": {
+  "mis": [
+   {
+    "w": "I relaxed myself after a long day at work.",
+    "r": "I relaxed after a long day at work.",
+    "why": "Relax meaning rest is intransitive; do not add a reflexive pronoun."
+   },
+   {
+    "w": "The school relaxed on the dress code.",
+    "r": "The school relaxed the dress code.",
+    "why": "When relax means to make rules less strict, it takes a direct object."
+   }
+  ],
+  "u": "Relax can be intransitive, meaning to rest and stop worrying: Just relax. It can also be transitive, meaning to make something less tight or strict: relax the rules, relax your shoulders. When you use it for resting, you do not add myself or yourself. The adjective forms are relaxed and relaxing: a relaxed person feels calm, a relaxing evening makes you calm."
+ },
+ "relief": {
+  "mis": [
+   {
+    "w": "It was a big relieve to hear the news.",
+    "r": "It was a big relief to hear the news.",
+    "why": "Relief is the noun; relieve is the verb."
+   },
+   {
+    "w": "I felt reliefed when the test was over.",
+    "r": "I felt relieved when the test was over.",
+    "why": "The adjective for the feeling is relieved."
+   }
+  ],
+  "u": "Relief is the calm feeling after worry or pain ends: It was a relief to find my keys. It is uncountable in general (relief from pain) but takes a when you mean one particular feeling. Pair it with sigh of relief, much to my relief, or tax relief for money support. Keep the family apart: relief is the noun, relieve the verb, and relieved describes the person who feels it."
+ },
+ "reproductive": {
+  "mis": [
+   {
+    "w": "The reproduction system of women is complex.",
+    "r": "The reproductive system of women is complex.",
+    "why": "The adjective that goes with system is reproductive, not the noun reproduction."
+   },
+   {
+    "w": "Reproductive in fish usually happens in spring.",
+    "r": "Reproduction in fish usually happens in spring.",
+    "why": "Use the noun reproduction as the subject; reproductive is an adjective."
+   }
+  ],
+  "u": "Reproductive is an adjective linked to producing offspring, and it nearly always sits before a noun: reproductive system, reproductive health, reproductive rights. The noun is reproduction and the verb is reproduce. Be careful because reproduction also means a copy of a painting, but reproductive does not carry that meaning. It is common in biology and medical writing."
+ },
+ "rescue": {
+  "mis": [
+   {
+    "w": "Firefighters rescued the cat out of the roof.",
+    "r": "Firefighters rescued the cat from the roof.",
+    "why": "Use from for the danger or place someone is saved from."
+   },
+   {
+    "w": "The lifeguard rescued to the drowning boy.",
+    "r": "The lifeguard rescued the drowning boy.",
+    "why": "Rescue takes a direct object, with no preposition after it."
+   }
+  ],
+  "u": "Rescue is to save someone or something from danger, harm or loss: rescue climbers from a mountain. The pattern is rescue somebody from something with a direct object. It is stronger than help and usually involves an emergency. It is also a noun: a rescue team, to the rescue. Use a rescue dog for an animal trained to find people."
+ },
+ "resident": {
+  "mis": [
+   {
+    "w": "I am a residence of this city.",
+    "r": "I am a resident of this city.",
+    "why": "A resident is a person; a residence is a house."
+   },
+   {
+    "w": "She is a resident at Canada.",
+    "r": "She is a resident of Canada.",
+    "why": "Use of after resident to show the place."
+   }
+  ],
+  "u": "A resident is someone who lives in a place, and the place follows of: a resident of Texas. As an adjective it means living or based somewhere, as in the resident doctor. In hospitals in America, a resident is a doctor in training. Do not mix up resident and residence, the building, or residential, which describes areas where people live."
+ },
+ "resign": {
+  "mis": [
+   {
+    "w": "He resigned the company last month.",
+    "r": "He resigned from the company last month.",
+    "why": "Resign takes from when you name the organisation; without it the object is the post."
+   },
+   {
+    "w": "She was resigned by her boss.",
+    "r": "She was fired by her boss.",
+    "why": "You cannot be resigned by someone; the passive meaning is fired or dismissed."
+   }
+  ],
+  "u": "Resign means to give up a job or position of your own free will. Say resign from a company or resign as manager, and the thing you leave can also be the direct object: resign your post. It is formal, so everyday speech prefers quit. Being forced out is expressed with fired or dismissed. Resign yourself to means to accept something unpleasant, which is a separate meaning."
+ },
+ "resist": {
+  "mis": [
+   {
+    "w": "I couldn't resist to eat another piece of cake.",
+    "r": "I couldn't resist eating another piece of cake.",
+    "why": "Resist is followed by a gerund, not an infinitive."
+   },
+   {
+    "w": "The workers resisted against the new rules.",
+    "r": "The workers resisted the new rules.",
+    "why": "Resist is transitive and needs no against."
+   }
+  ],
+  "u": "Resist means to stop yourself from doing something tempting or to fight against something. The object follows directly: resist temptation, resist an attack. After it, use an -ing form: I couldn't resist laughing. The noun is resistance, and a common phrase is can't resist, as in I can't resist chocolate. Do not add against, because the idea of opposition is already in the verb."
+ },
+ "resistance": {
+  "mis": [
+   {
+    "w": "The staff showed resistance against the change.",
+    "r": "The staff showed resistance to the change.",
+    "why": "Resistance is followed by to, not against."
+   },
+   {
+    "w": "He has no resistant to cold.",
+    "r": "He has no resistance to cold.",
+    "why": "Resistant is the adjective; the noun is resistance."
+   }
+  ],
+  "u": "Resistance is the refusal to accept something, or the ability not to be harmed by it. The preposition is to: resistance to change, resistance to infection. It is usually uncountable, and it also names a force that slows movement, as in air resistance. In history the Resistance meant groups who opposed an occupying power. The adjective is resistant, as in drug-resistant bacteria."
+ },
+ "resolution": {
+  "mis": [
+   {
+    "w": "I made a resolution to doing more exercise.",
+    "r": "I made a resolution to do more exercise.",
+    "why": "After resolution use an infinitive with to, not an -ing form."
+   },
+   {
+    "w": "She did a New Year's resolution to read more.",
+    "r": "She made a New Year's resolution to read more.",
+    "why": "The verb that goes with resolution is make."
+   }
+  ],
+  "u": "Resolution has three common senses. First, a firm decision, as in a New Year's resolution, with make as the usual verb. Second, a formal decision by a committee: the council passed a resolution. Third, the sharpness of an image or screen, as in high resolution. It also means solving a problem, as in conflict resolution. The verb is resolve."
+ },
+ "retail": {
+  "mis": [
+   {
+    "w": "He owns a big retail in the city centre.",
+    "r": "He owns a big retail shop in the city centre.",
+    "why": "Retail is mainly an adjective or an uncountable noun; for the business itself say a retail shop or a retailer."
+   },
+   {
+    "w": "They sell the shirts by retail price only.",
+    "r": "They sell the shirts at retail prices only.",
+    "why": "Goods are sold at a price, not by a price."
+   }
+  ],
+  "u": "Retail is selling goods directly to the public, as opposed to wholesale, which supplies businesses. As a noun it is uncountable: She works in retail. It forms fixed compounds such as retail price, retail park and retail therapy, meaning shopping to feel better. It can also be a verb: The jacket retails at fifty pounds, meaning that is its shop price."
+ },
+ "rhyme": {
+  "mis": [
+   {
+    "w": "'Cat' is rhyme with 'hat'.",
+    "r": "'Cat' rhymes with 'hat'.",
+    "why": "Use the verb rhymes with the preposition with."
+   },
+   {
+    "w": "The song has a good rhyme, so I want to dance.",
+    "r": "The song has a good rhythm, so I want to dance.",
+    "why": "Rhyme is matching sounds; rhythm is the beat."
+   }
+  ],
+  "u": "A rhyme is a matching of final sounds, such as cat and hat. As a verb it takes with: Moon rhymes with spoon. Rhyme also names a short poem, especially a nursery rhyme. The idiom rhyme or reason means a logical explanation: There is no rhyme or reason to it. Do not confuse it with rhythm, which is the pattern of beats. Rhyme is the usual spelling and rime is old."
+ },
+ "rib": {
+  "mis": [
+   {
+    "w": "He broke two ribs bones when he fell.",
+    "r": "He broke two ribs when he fell.",
+    "why": "Rib already means a bone, so do not add the word bone."
+   },
+   {
+    "w": "She has pain in her rib's cage.",
+    "r": "She has pain in her rib cage.",
+    "why": "The compound is rib cage, with rib used as a noun modifier and no apostrophe."
+   }
+  ],
+  "u": "A rib is one of the curved bones around your chest. People have twelve pairs, and together they form the rib cage. In health talk you hear broken ribs, bruised ribs and cracked ribs. In cooking, ribs are meat with these bones, like spare ribs. The verb to rib someone is informal and means to tease them gently."
+ },
+ "rid": {
+  "mis": [
+   {
+    "w": "I want to get rid the old boxes.",
+    "r": "I want to get rid of the old boxes.",
+    "why": "The fixed phrase needs of: get rid of."
+   },
+   {
+    "w": "We got ridded of the old sofa.",
+    "r": "We got rid of the old sofa.",
+    "why": "The past form is rid, not ridded, in this phrase."
+   }
+  ],
+  "u": "Rid is almost always used in get rid of something, meaning to throw it away or remove it. The pattern is fixed: get rid of, be rid of. The past form stays rid, so We got rid of it. A more formal use is rid a place of pests, meaning to clear it. Good riddance is a rude way to say you are glad someone or something has gone."
+ },
+ "root": {
+  "mis": [
+   {
+    "w": "The root of the tree are very deep.",
+    "r": "The roots of the tree are very deep.",
+    "why": "Trees have many roots, and the plural noun needs are."
+   },
+   {
+    "w": "Money is the root from many problems.",
+    "r": "Money is the root of many problems.",
+    "why": "The noun root takes of for the thing it causes."
+   }
+  ],
+  "u": "Root is the part of a plant below ground, usually used in the plural: deep roots. It also means the origin of something: the root of the problem, root cause. Put down roots means to settle in a place. Roots can mean family origins: She traces her roots to Ireland. In maths a square root is a number that gives another when multiplied by itself."
+ },
+ "roughly": {
+  "mis": [
+   {
+    "w": "The surface of the wall feels roughly.",
+    "r": "The surface of the wall feels rough.",
+    "why": "After a linking verb like feel, use the adjective rough."
+   },
+   {
+    "w": "The trip costs roughly about five hundred dollars.",
+    "r": "The trip costs roughly five hundred dollars.",
+    "why": "Roughly and about mean the same, so using both is redundant."
+   }
+  ],
+  "u": "Roughly has two meanings. With numbers it means approximately: roughly ten minutes. It can also mean in a rough, forceful way: He pushed her roughly. Do not add about or around next to it. It often introduces a summary, as in roughly speaking or roughly translated, to show the idea is close but not exact. After feel or look, use the adjective rough."
+ },
+ "rush": {
+  "mis": [
+   {
+    "w": "I rushed to the station for catch the train.",
+    "r": "I rushed to the station to catch the train.",
+    "why": "Use to plus a verb for purpose."
+   },
+   {
+    "w": "The traffic rush hour is terrible at five.",
+    "r": "The rush-hour traffic is terrible at five.",
+    "why": "The compound adjective is rush-hour, placed before traffic."
+   }
+  ],
+  "u": "Rush means to move or act with great speed, often too fast: There's no need to rush. Pair it with to for the destination: rush to the hospital. It can also mean to push someone to hurry: Don't rush me. A rush is a sudden movement, and the rush hour is the busy time of day. Rush into something means to act without thinking."
+ },
+ "scale": {
+  "mis": [
+   {
+    "w": "The company is growing in a large scale.",
+    "r": "The company is growing on a large scale.",
+    "why": "The fixed phrase is on a large scale."
+   },
+   {
+    "w": "I stepped on the scale to know how much I weight.",
+    "r": "I stepped on the scale to know how much I weigh.",
+    "why": "The verb is weigh; weight is the noun."
+   }
+  ],
+  "u": "Scale has several noun meanings. It is the size or level of something: the scale of the damage. It is also a set of marks for measuring: on a scale of one to ten. In American English a scale is a device for weighing, while British speakers often say scales. Use on a large scale, not in a large scale. As a verb it means to climb, or scale up to increase."
+ },
+ "scream": {
+  "mis": [
+   {
+    "w": "He screamed me to stop making noise.",
+    "r": "He screamed at me to stop making noise.",
+    "why": "Scream at someone, then give the order with an infinitive."
+   },
+   {
+    "w": "The girl screamed to fear when she saw the spider.",
+    "r": "The girl screamed in fear when she saw the spider.",
+    "why": "Use in or with to show the emotion behind a scream."
+   }
+  ],
+  "u": "Scream means to make a long, loud, high cry, from fear, pain or excitement. The emotion follows in or with: scream in terror, scream with joy. To direct the sound at someone, use scream at: She screamed at him. It is stronger than shout and more emotional. As a noun, you say a scream, and phrases include scream for help and scream blue murder."
+ },
+ "seal": {
+  "mis": [
+   {
+    "w": "Seal well the bottle before you put it in the bag.",
+    "r": "Seal the bottle well before you put it in the bag.",
+    "why": "Do not put an adverb between a verb and its direct object."
+   },
+   {
+    "w": "The pipes were sealed for preventing leaks.",
+    "r": "The pipes were sealed to prevent leaks.",
+    "why": "Use to plus a verb to express purpose."
+   }
+  ],
+  "u": "Seal means to close something tightly so air or liquid cannot pass: seal an envelope, seal a jar. It is also used for deals: seal the deal means to finish it. Seal off means to block access to an area. The noun seal is the closure, but it is also an animal, so context matters. Keep any adverb after the object."
+ },
+ "section": {
+  "mis": [
+   {
+    "w": "Please read the section 3 of the report.",
+    "r": "Please read section 3 of the report.",
+    "why": "A numbered section name does not take the article."
+   },
+   {
+    "w": "The book is divided in three sections.",
+    "r": "The book is divided into three sections.",
+    "why": "Use into after divided."
+   }
+  ],
+  "u": "A section is one of the parts something is divided into: the sports section of a newspaper. When it carries a number, drop the article: see section 4. The verb phrase is be divided into sections. In reports it appears as in the next section or the final section. Cross section is a cut through something, and a section of society means a group of people."
+ },
+ "self": {
+  "mis": [
+   {
+    "w": "Everyone has their own selfs.",
+    "r": "Everyone has their own selves.",
+    "why": "The plural of self is selves."
+   },
+   {
+    "w": "After the holiday she was back to her old selves.",
+    "r": "After the holiday she was back to her old self.",
+    "why": "Use the singular self for one person."
+   }
+  ],
+  "u": "Self refers to the type of person you are. It appears in phrases such as your old self and your true self: She isn't herself today. Its plural is selves, as in our past selves. It also forms compounds like self-esteem. In psychology, sense of self describes how you see yourself. The pronouns myself and yourself are different words."
+ },
+ "septic": {
+  "mis": [
+   {
+    "w": "The wound became sceptic and painful.",
+    "r": "The wound became septic and painful.",
+    "why": "Septic means infected; sceptic means a person who doubts."
+   },
+   {
+    "w": "The septic of the wound spread through his blood.",
+    "r": "The sepsis of the wound spread through his blood.",
+    "why": "The noun for blood poisoning is sepsis, not septic."
+   }
+  ],
+  "u": "Septic describes a wound or body part that is infected with bacteria: the cut went septic. In medicine, septic shock is a dangerous drop in blood pressure caused by infection. The noun is sepsis. A septic tank is a different use, an underground tank that treats waste water on properties without sewers. Do not confuse septic with sceptic, which means doubting."
+ },
+ "shade": {
+  "mis": [
+   {
+    "w": "We sat in the shadow of the tree to escape the sun.",
+    "r": "We sat in the shade of the tree to escape the sun.",
+    "why": "Shade is the cool area out of sunlight; a shadow is the dark shape of an object."
+   },
+   {
+    "w": "I prefer a darker shadow of green.",
+    "r": "I prefer a darker shade of green.",
+    "why": "For variations of a colour, the word is shade."
+   }
+  ],
+  "u": "Shade is the area protected from direct sunlight, as in sitting in the shade of a tree. It also names a variation of a colour: a darker shade of blue. It is different from shadow, the dark shape that an object casts. A shade can be a cover for a lamp. As a verb, shade means to protect from light: shade your eyes with your hand. Shades is informal for sunglasses."
+ },
+ "shale": {
+  "mis": [
+   {
+    "w": "Shale is a type of rocks.",
+    "r": "Shale is a type of rock.",
+    "why": "After a type of, the noun rock stays singular."
+   },
+   {
+    "w": "Oil can be taken out of shell rock.",
+    "r": "Oil can be taken out of shale rock.",
+    "why": "Shale is the rock; shell is the hard cover of an egg or sea animal."
+   }
+  ],
+  "u": "Shale is a soft, fine-grained rock formed from compressed mud and clay, and it splits into thin layers. It is important in energy talk because shale oil and shale gas are trapped in it and released by fracking. In geography you may read about a layer of shale. It is uncountable in this sense, and it is not the same as slate, which is harder."
+ },
+ "sigh": {
+  "mis": [
+   {
+    "w": "She sighed a deep breath when she heard the news.",
+    "r": "She let out a deep sigh when she heard the news.",
+    "why": "Sigh is the sound; the usual combination is let out a sigh or sigh deeply."
+   },
+   {
+    "w": "I sighed of relief after the exam.",
+    "r": "I sighed with relief after the exam.",
+    "why": "Use with before the feeling that causes a sigh."
+   }
+  ],
+  "u": "Sigh means to let out a long audible breath, to show tiredness, sadness, relief or boredom. The cause usually follows with: sigh with relief. As a noun, a sigh is the sound, often used in let out a sigh or a sigh of relief. In writing it often introduces dialogue: She sighed, I give up. The word is pronounced to rhyme with eye."
+ },
+ "significantly": {
+  "mis": [
+   {
+    "w": "Prices rose significant this year.",
+    "r": "Prices rose significantly this year.",
+    "why": "A verb is modified by an adverb, so use significantly."
+   },
+   {
+    "w": "This year's results are significantly different with last year's.",
+    "r": "This year's results are significantly different from last year's.",
+    "why": "Different is followed by from, not with."
+   }
+  ],
+  "u": "Significantly means to an important or noticeable degree: significantly higher, improve significantly. In statistics it means in a way that is unlikely to be chance. It can also open a sentence to introduce a key fact: Significantly, nobody objected. Pair it with differ from, not with. Substantially and considerably are close choices; significantly sounds a bit more analytical."
+ },
+ "situate": {
+  "mis": [
+   {
+    "w": "The hotel situates on a quiet hill.",
+    "r": "The hotel is situated on a quiet hill.",
+    "why": "Situate is nearly always passive: be situated."
+   },
+   {
+    "w": "The school is situated nearly the station.",
+    "r": "The school is situated near the station.",
+    "why": "The adverb nearly means almost; near is the preposition of place."
+   }
+  ],
+  "u": "Situate means to put something in a particular place, and in practice it almost always appears in the passive: The villa is situated on a hill. Add a preposition or adverb of place after it: situated near the river, conveniently situated. It is formal and used in property writing. In academic English, situate something in a context means to explain it with background."
+ },
+ "slave": {
+  "mis": [
+   {
+    "w": "He was born as a slavery.",
+    "r": "He was born a slave.",
+    "why": "A person is a slave; slavery is the system."
+   },
+   {
+    "w": "Thousands of people were slaved and sold.",
+    "r": "Thousands of people were enslaved and sold.",
+    "why": "The verb meaning to make someone a slave is enslave."
+   }
+  ],
+  "u": "A slave is a person legally owned by another, forced to work without pay. The system is slavery, and the verb is enslave: they were enslaved. As a noun it can be used figuratively: slave to fashion means someone who cannot stop following fashion. As a verb, slave away means to work extremely hard. Because the topic is sensitive, history texts often prefer enslaved person."
+ }
+}

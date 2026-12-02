@@ -1,0 +1,752 @@
+{
+ "elevator": {
+  "mis": [
+   {
+    "w": "I went to the fifth floor by the elevator.",
+    "r": "I went to the fifth floor in the elevator.",
+    "why": "With the elevator you use 'in' or 'take', not 'by', because it is a particular lift you step into."
+   },
+   {
+    "w": "Press the button for call the elevator.",
+    "r": "Press the button to call the elevator.",
+    "why": "To state a purpose, use to plus a base verb, not for plus a verb."
+   }
+  ],
+  "u": "Elevator is the everyday American word for a lift in a building, and it appears in set phrases such as take the elevator, press the button and elevator music. People say in the elevator, never by the elevator. British speakers prefer lift. Do not confuse it with an escalator, which is a moving staircase, or with a freight hoist."
+ },
+ "embarrass": {
+  "mis": [
+   {
+    "w": "I am very embarrass when I speak English in public.",
+    "r": "I am very embarrassed when I speak English in public.",
+    "why": "'Embarrass' is a verb; to describe a feeling use the adjective 'embarrassed'."
+   },
+   {
+    "w": "The story was embarrassed, so everyone laughed.",
+    "r": "The story was embarrassing, so everyone laughed.",
+    "why": "Use -ing for the thing that causes the feeling and -ed for the person who feels it."
+   }
+  ],
+  "u": "As a verb, embarrass takes a person as its object: She embarrassed me by singing loudly. The feelings come in two adjective forms. Embarrassed describes the person, and embarrassing describes the thing or situation. Watch the spelling, which has a double r and a double s. It is milder than humiliate, which suggests losing dignity badly."
+ },
+ "emcee": {
+  "mis": [
+   {
+    "w": "He emceed on the awards night.",
+    "r": "He emceed the awards night.",
+    "why": "As a verb, emcee takes the event directly as its object, with no preposition."
+   },
+   {
+    "w": "The emcee is the person who plays the music at a party.",
+    "r": "The DJ is the person who plays the music at a party.",
+    "why": "An emcee speaks to the audience and introduces acts; the person who plays music is a DJ."
+   }
+  ],
+  "u": "Emcee is a spoken form of the letters M and C, short for master of ceremonies. It names the person who welcomes the audience, introduces speakers or acts and keeps a program on time, at weddings, award nights or comedy shows. It also works as a verb: She will emcee the gala. Host is the neutral everyday alternative."
+ },
+ "emergency": {
+  "mis": [
+   {
+    "w": "There was an emergency situation, so we called to the ambulance in a hurry.",
+    "r": "There was an emergency, so we called an ambulance right away.",
+    "why": "'Call' takes a direct object without 'to', and 'emergency' already means the situation, so 'situation' is redundant."
+   },
+   {
+    "w": "Please use the emergency door only in urgent.",
+    "r": "Please use the emergency exit only in an emergency.",
+    "why": "'Urgent' is an adjective; after 'in' you need the noun 'an emergency'."
+   }
+  ],
+  "u": "An emergency is a sudden, dangerous event that needs action at once, so we say in an emergency or in case of emergency. It is countable: three emergencies in one night. It often modifies another noun, as in emergency exit, emergency room and emergency contact. Crisis is broader and can last for months, while an emergency is usually short."
+ },
+ "encourage": {
+  "mis": [
+   {
+    "w": "My teacher encouraged me studying harder.",
+    "r": "My teacher encouraged me to study harder.",
+    "why": "The verb 'encourage' is followed by an object and a to-infinitive, not an -ing form."
+   },
+   {
+    "w": "The coach encouraged to the team before the match.",
+    "r": "The coach encouraged the team before the match.",
+    "why": "'Encourage' is transitive, so it takes its object directly without 'to'."
+   }
+  ],
+  "u": "Encourage follows the pattern encourage somebody to do something: Her parents encouraged her to apply. It also takes a plain noun, as in encourage debate. The opposite is discourage. Encourage is gentler than urge or push, and it implies support and confidence rather than pressure. The adjective encouraging describes good news or kind words."
+ },
+ "entertain": {
+  "mis": [
+   {
+    "w": "The magician entertained very well to the children.",
+    "r": "The magician entertained the children very well.",
+    "why": "'Entertain' takes its object directly; no 'to' is needed."
+   },
+   {
+    "w": "We entertained for our relatives at home last Sunday.",
+    "r": "We entertained our relatives at home last Sunday.",
+    "why": "When 'entertain' means to host guests, the guests are its direct object and no 'for' is used."
+   }
+  ],
+  "u": "Entertain has three uses. It means to amuse an audience, to look after guests with food and conversation, and, in formal writing, to consider an idea or doubt, as in entertain the thought. It needs an object, though entertaining can stand alone as a noun: She does a lot of entertaining. Nouns are entertainer and entertainment."
+ },
+ "entertainment": {
+  "mis": [
+   {
+    "w": "There are many entertainments in this city.",
+    "r": "There is plenty of entertainment in this city.",
+    "why": "In this meaning 'entertainment' is uncountable, so it has no plural 's' and takes 'is'."
+   },
+   {
+    "w": "I like watching movies because it is a good entertainment.",
+    "r": "I like watching movies because it is good entertainment.",
+    "why": "Do not put 'a' before an uncountable noun; use no article or a word like 'some'."
+   }
+  ],
+  "u": "Entertainment is mostly uncountable and covers shows, films, music and games that people enjoy: We need some entertainment tonight. To count it, say a form of entertainment or a source of entertainment. It often appears in the entertainment industry and entertainment news. Do not mix it up with the verb entertain, nor with the person called an entertainer."
+ },
+ "environmental": {
+  "mis": [
+   {
+    "w": "Pollution is an environment problem in big cities.",
+    "r": "Pollution is an environmental problem in big cities.",
+    "why": "Before a noun you need the adjective 'environmental', not the noun 'environment'."
+   },
+   {
+    "w": "We should protect the environmental to save wildlife.",
+    "r": "We should protect the environment to save wildlife.",
+    "why": "'Protect' needs a noun object, so use 'environment', not the adjective."
+   }
+  ],
+  "u": "Environmental is an adjective that always sits before a noun or after be: environmental damage, The effects are environmental. It relates to the natural world, not to a person's surroundings in general. The noun is environment, and the person who works on this topic is an environmentalist. Environmentally is the adverb, as in environmentally friendly packaging."
+ },
+ "equal": {
+  "mis": [
+   {
+    "w": "Two plus two is equal with four.",
+    "r": "Two plus two is equal to four.",
+    "why": "The adjective 'equal' takes the preposition 'to' in this meaning, not 'with'."
+   },
+   {
+    "w": "All the people are equal in front the law.",
+    "r": "Everyone is equal before the law.",
+    "why": "Use 'before' or 'under' the law, and 'in front of' is only for physical position."
+   }
+  ],
+  "u": "Equal means the same in amount, value or status. Common patterns are equal to, equal in size and equal rights. It is not usually used with very, so say exactly equal. As a verb it means to be the same as, as in Three plus two equals five. Equality is the noun, and equally is the adverb."
+ },
+ "eternally": {
+  "mis": [
+   {
+    "w": "I am eternal grateful for your help.",
+    "r": "I am eternally grateful for your help.",
+    "why": "An adjective such as 'grateful' is modified by an adverb, so use 'eternally', not 'eternal'."
+   },
+   {
+    "w": "The rules eternally were changing, so I felt tired.",
+    "r": "The rules were eternally changing, so I felt tired.",
+    "why": "This adverb normally goes after 'were' and before the main verb."
+   }
+  ],
+  "u": "Eternally is a formal, emotional adverb for something without end. Its most common partner is eternally grateful, used in thanks. It also fits poetic lines about love or youth. In casual talk, forever or always sounds more natural. Because it is stronger than very, do not add another intensifier. The adjective is eternal, and the noun is eternity."
+ },
+ "eventually": {
+  "mis": [
+   {
+    "w": "Eventually I think that this plan is good.",
+    "r": "In my opinion, this plan is good.",
+    "why": "'Eventually' means after a long time, not 'possibly' or 'in my opinion'; it is a false friend of words meaning 'maybe'."
+   },
+   {
+    "w": "We will eventually meet tomorrow at nine.",
+    "r": "We will meet tomorrow at nine.",
+    "why": "'Eventually' suggests a long delay, so it does not fit a fixed plan for tomorrow."
+   }
+  ],
+  "u": "Eventually means in the end, after a delay or difficulty: After three tries, she eventually passed. It often sits before the main verb or at the start of a sentence. It is not a word for maybe or possibly, which is a common error for speakers of French or Spanish. Finally can also show relief, whereas eventually stresses the long wait."
+ },
+ "explore": {
+  "mis": [
+   {
+    "w": "We explored about the new market for our product.",
+    "r": "We explored the new market for our product.",
+    "why": "'Explore' is transitive and takes no preposition before its object."
+   },
+   {
+    "w": "The students explore the science by doing experiments.",
+    "r": "The students explore science by doing experiments.",
+    "why": "For a general subject, do not use 'the'; zero article is natural."
+   }
+  ],
+  "u": "Explore covers physical travel, as in explore the old town, and mental study, as in explore a theory or explore options. The object follows it directly. It sounds more curious and open than investigate, which suggests checking facts about a problem. Related words are explorer, exploration and the adjective exploratory, as in exploratory surgery."
+ },
+ "fairly": {
+  "mis": [
+   {
+    "w": "The movie was fairly excellent.",
+    "r": "The movie was really excellent.",
+    "why": "'Fairly' weakens an adjective and sounds odd with extreme ones like excellent; use 'really' or 'absolutely'."
+   },
+   {
+    "w": "Everyone should be treated fair at work.",
+    "r": "Everyone should be treated fairly at work.",
+    "why": "An adverb is needed to modify the verb 'treated', so use 'fairly'."
+   }
+  ],
+  "u": "Fairly has two meanings. As a softener, it means to a moderate degree: a fairly large room, fairly well. It is weaker than very and quite. It also means in a just way, as in judge fairly. Avoid it with extreme words such as brilliant. For negative or surprising results, speakers often prefer pretty or rather."
+ },
+ "fascinate": {
+  "mis": [
+   {
+    "w": "I am fascinating by ancient history.",
+    "r": "I am fascinated by ancient history.",
+    "why": "Use the -ed adjective for the person who feels the interest, with 'by'."
+   },
+   {
+    "w": "The documentary was very fascinated.",
+    "r": "The documentary was very fascinating.",
+    "why": "The thing that causes the interest takes the -ing form."
+   }
+  ],
+  "u": "Fascinate is stronger than interest, since it suggests the mind cannot look away: Space fascinates her. The subject is the thing and the object is the person. The adjectives are fascinated, for how someone feels and usually followed by by or with, and fascinating, for what causes it. The noun is fascination, as in a fascination with insects."
+ },
+ "fictional": {
+  "mis": [
+   {
+    "w": "This film is based on a fiction story.",
+    "r": "This film is based on a fictional story.",
+    "why": "Before a noun use the adjective 'fictional', not the noun 'fiction'."
+   },
+   {
+    "w": "He gave the police a fictional name.",
+    "r": "He gave the police a fictitious name.",
+    "why": "A name made up to deceive is fictitious; fictional describes characters and events in stories."
+   }
+  ],
+  "u": "Fictional describes people, places or events that exist only in a story, film or game: a fictional detective. It does not suggest deceit. Fictitious, by contrast, often means made up to mislead, as with a fictitious name on a form. The noun is fiction, and the opposite is nonfiction or factual. Fictional is usually placed before a noun."
+ },
+ "financial": {
+  "mis": [
+   {
+    "w": "He is having a financial problems this month.",
+    "r": "He is having financial problems this month.",
+    "why": "Do not use 'a' with a plural noun; drop it or use the singular 'a financial problem'."
+   },
+   {
+    "w": "The bank gave us a finance support for our new shop.",
+    "r": "The bank gave us financial support for our new shop.",
+    "why": "The adjective 'financial' is needed before a noun, not the noun 'finance'."
+   }
+  ],
+  "u": "Financial is the adjective for money matters of people, firms and banks: financial planning, financial results. It goes before a noun. The noun is finance, which means managing money, while the person is a financier or financial adviser. Fiscal is narrower and refers to government budgets and taxes, as in fiscal policy. Financially is the adverb."
+ },
+ "fireplace": {
+  "mis": [
+   {
+    "w": "We sat on the fireplace and drank hot tea.",
+    "r": "We sat by the fireplace and drank hot tea.",
+    "why": "'On' would mean sitting physically on top of it; use 'by' or 'in front of' for nearness."
+   },
+   {
+    "w": "There is a fire place in our living room.",
+    "r": "There is a fireplace in our living room.",
+    "why": "'Fireplace' is written as one word, not two."
+   }
+  ],
+  "u": "A fireplace is the opening in a wall where a fire burns, usually with a chimney above and a mantel or shelf over it. People sit by or in front of it, and they light or stoke the fire there. The fire itself is not the fireplace. A hearth is the floor part in front of it, and a stove is a closed unit."
+ },
+ "firm": {
+  "mis": [
+   {
+    "w": "My brother works at a big firm of computer, in Hanoi.",
+    "r": "My brother works for a big computer firm in Hanoi.",
+    "why": "Use 'work for' a firm, and put the modifier 'computer' before the noun."
+   },
+   {
+    "w": "I work in a firm of IT, a big company.",
+    "r": "I work for an IT firm, a big company.",
+    "why": "The modifier 'IT' goes before 'firm'; 'work in a firm of IT' is a direct translation."
+   }
+  ],
+  "u": "As a noun, firm means a business, most often a small or midsize one that offers services, as in a law firm or an engineering firm. People work for or at a firm and join or leave it. It sounds more professional than shop and smaller than corporation. Do not confuse it with the adjective firm, meaning hard or strict."
+ },
+ "flow": {
+  "mis": [
+   {
+    "w": "The flow of the people to the city is increasing.",
+    "r": "The flow of people into the city is increasing.",
+    "why": "With 'flow' use 'of people' without 'the', and 'into' for direction toward a place."
+   },
+   {
+    "w": "The traffic flows is very slow today.",
+    "r": "The traffic flow is very slow today.",
+    "why": "As a noun, 'flow' needs no verb ending; 'flows' makes it a verb and breaks the sentence."
+   }
+  ],
+  "u": "As a noun, flow describes a smooth continuous movement of water, traffic, money or ideas: the flow of traffic, cash flow. It is normally singular and uncountable. People call a good, easy rhythm in work or speech flow too. The same word is a verb, as in The river flows to the sea, and the phrase go with the flow means accept things easily."
+ },
+ "fog": {
+  "mis": [
+   {
+    "w": "There are many fogs in the morning in winter.",
+    "r": "There is a lot of fog in the morning in winter.",
+    "why": "'Fog' is mostly uncountable, so it does not take a plural in this meaning and takes 'is'."
+   },
+   {
+    "w": "The weather is fog today, so flights are late.",
+    "r": "The weather is foggy today, so flights are late.",
+    "why": "After 'be' use the adjective 'foggy' to describe the weather."
+   }
+  ],
+  "u": "Fog is thick cloud at ground level that cuts how far you can see. It is usually uncountable: dense fog, a bank of fog, fog patches. Weather reports say Fog is expected, and the adjective is foggy. Mist is thinner and lighter than fog, and haze is dry or smoky air. Fog can also mean a confused mental state: in a fog."
+ },
+ "fold": {
+  "mis": [
+   {
+    "w": "Please fold the paper to half.",
+    "r": "Please fold the paper in half.",
+    "why": "The set phrase is 'in half' when something is divided into two equal parts."
+   },
+   {
+    "w": "She folded her clothes and put them on the cupboard.",
+    "r": "She folded her clothes and put them in the cupboard.",
+    "why": "A cupboard is an enclosed space, so the clothes go 'in' it, not 'on' it."
+   }
+  ],
+  "u": "Fold means to bend something so that one part lies over another: fold the shirt, fold a map, fold your arms. The common patterns are fold in half, fold in two and fold up. The opposite is unfold. In business, a company can fold, meaning it fails and closes. In card games, to fold is to give up your hand."
+ },
+ "folder": {
+  "mis": [
+   {
+    "w": "Please put the document in the folder of the computer.",
+    "r": "Please save the document in the folder on the computer.",
+    "why": "A folder is 'on' a computer, and a file goes 'in' a folder, which is why the prepositions are swapped."
+   },
+   {
+    "w": "I need two folder for my documents.",
+    "r": "I need two folders for my documents.",
+    "why": "After a number greater than one the countable noun must be plural."
+   }
+  ],
+  "u": "A folder is a cardboard or plastic cover for loose papers, and on a computer it is a place where files are stored. You create, open, move or rename a folder, and a file sits in it. Directory is an older, technical word for the same computer idea. Do not confuse it with a brochure, which is printed advertising."
+ },
+ "folk": {
+  "mis": [
+   {
+    "w": "A lot of folk in my village is farmers.",
+    "r": "A lot of folk in my village are farmers.",
+    "why": "'Folk' as ordinary people is treated as plural, so the verb is 'are'."
+   },
+   {
+    "w": "I like folks music from Vietnam.",
+    "r": "I like folk music from Vietnam.",
+    "why": "As a modifier meaning traditional, 'folk' stays singular, with no 's'."
+   }
+  ],
+  "u": "Folk has two main uses. As a noun, it means ordinary people, usually in the plural folks and in a friendly tone: Hi, folks. Older folk are respected here. As a modifier, it describes traditional culture handed down by ordinary people, as in folk music, folk songs and folk tales. Before another noun it stays singular."
+ },
+ "forever": {
+  "mis": [
+   {
+    "w": "I will remember you for forever.",
+    "r": "I will remember you forever.",
+    "why": "'Forever' is an adverb, so it needs no preposition before it."
+   },
+   {
+    "w": "They have a forever friendship.",
+    "r": "They have a lifelong friendship.",
+    "why": "Forever is an adverb and cannot modify a noun; use an adjective such as lifelong or everlasting."
+   }
+  ],
+  "u": "Forever means for all time or, informally, for a very long time: The ferry took forever. Used with take, it complains about slowness. It can stand at the end of a clause, as in gone forever, or before a verb in poetic style. The spelling for ever as two words is mainly British and is rarer. It is not a replacement for always in habits."
+ },
+ "forewing": {
+  "mis": [
+   {
+    "w": "The butterfly has two forewing and two hindwing.",
+    "r": "The butterfly has two forewings and two hindwings.",
+    "why": "The count of two requires plural nouns, so both words need -s."
+   },
+   {
+    "w": "The butterfly has a forewings on each side.",
+    "r": "The butterfly has a forewing on each side.",
+    "why": "'A' needs a singular noun, so use 'forewing'."
+   }
+  ],
+  "u": "A forewing is the front wing of an insect that has four wings, such as a butterfly, bee or dragonfly. It is paired with the hindwing, which sits behind it. Scientists describe colour, shape and length of the forewing to identify species. In beetles the forewings are hardened into covers. The plural forewings is more common than the singular."
+ },
+ "fork": {
+  "mis": [
+   {
+    "w": "We came to a fork on the road.",
+    "r": "We came to a fork in the road.",
+    "why": "The fixed phrase is a fork in the road, using in."
+   },
+   {
+    "w": "Please give me a forks.",
+    "r": "Please give me a fork.",
+    "why": "'A' goes with a singular noun, so 'forks' is wrong after it."
+   }
+  ],
+  "u": "A fork is an eating tool with points, used to lift food to the mouth. The usual pair is knife and fork, in that order. You eat with a fork, and you use a fork to pick up pasta. It can also mean a split in a road or river, as in the fork in the road, and the verb fork out means to pay money unwillingly."
+ },
+ "former": {
+  "mis": [
+   {
+    "w": "The former of the two options, the second one, is cheaper.",
+    "r": "The latter of the two options, the second one, is cheaper.",
+    "why": "'Former' points to the first of two items and 'latter' to the second."
+   },
+   {
+    "w": "My former teacher is still teaching me English every day.",
+    "r": "My current teacher is teaching me English every day.",
+    "why": "'Former' means no longer in that role, so it clashes with 'still teaching me'."
+   }
+  ],
+  "u": "Former has two roles. Before a noun, it means previous: a former teacher, the former capital. It can never be used after a verb like be in this meaning. As a pronoun, with the, it means the first of two things just named, opposite of the latter. Ex- is more informal and often joined with a hyphen, as in ex-husband."
+ },
+ "forthright": {
+  "mis": [
+   {
+    "w": "He gave a forthright to the reporter.",
+    "r": "He gave a forthright answer to the reporter.",
+    "why": "'Forthright' is an adjective and needs a noun after it."
+   },
+   {
+    "w": "She is very forthrightly about her opinions.",
+    "r": "She is very forthright about her opinions.",
+    "why": "After the linking verb is you need the adjective forthright, not the adverb."
+   }
+  ],
+  "u": "Forthright describes a person or statement that is direct, honest and not afraid to say what is true: a forthright reply, forthright views. It is generally positive or neutral, and it is more formal than frank. It goes before a noun or after be. Blunt adds rudeness, whereas forthright is respectful. Forthrightly is the adverb."
+ },
+ "fortunately": {
+  "mis": [
+   {
+    "w": "Fortunately, I missed the bus, so I was late.",
+    "r": "Unfortunately, I missed the bus, so I was late.",
+    "why": "'Fortunately' introduces good news, but missing a bus is bad."
+   },
+   {
+    "w": "Fortunate, nobody was hurt in the crash.",
+    "r": "Fortunately, nobody was hurt in the crash.",
+    "why": "A sentence adverb is needed at the start, so use 'fortunately', not the adjective."
+   }
+  ],
+  "u": "Fortunately is a sentence adverb that signals the speaker sees an event as lucky. It usually opens a sentence and is followed by a comma: Fortunately, nobody was hurt. It can also come after for plus a pronoun, as in Fortunately for us. The opposite is unfortunately. Luckily is more casual, and thankfully adds relief."
+ },
+ "frighten": {
+  "mis": [
+   {
+    "w": "I was frightening when I saw the snake.",
+    "r": "I was frightened when I saw the snake.",
+    "why": "The person who feels fear takes -ed; -ing describes the thing that causes it."
+   },
+   {
+    "w": "The dog frightened of the fireworks.",
+    "r": "The dog was frightened of the fireworks.",
+    "why": "As an adjective, 'frightened' needs 'was', and a passive or be-form with 'of'."
+   }
+  ],
+  "u": "Frighten means to make someone afraid, usually suddenly: The noise frightened the baby. The object is a person or animal. Be frightened of or by describes how someone feels, and frightening describes a scary thing. Frighten away or off means to drive something off by fear. It is milder than terrify, which means to cause extreme fear."
+ },
+ "furious": {
+  "mis": [
+   {
+    "w": "She was furiously when she saw the mess.",
+    "r": "She was furious when she saw the mess.",
+    "why": "After was you need the adjective furious; furiously is an adverb."
+   },
+   {
+    "w": "She was furious on her brother for breaking the phone.",
+    "r": "She was furious with her brother for breaking the phone.",
+    "why": "With a person, 'furious' takes 'with' (or 'at'), not 'on'."
+   }
+  ],
+  "u": "Furious means extremely angry, stronger than angry or mad. It is a strong adjective, so use absolutely or utterly, not very. The person you are angry with follows with or at, and the cause follows about or at. Furious can describe weather or effort, too: a furious storm, at a furious pace. The adverb is furiously."
+ },
+ "further": {
+  "mis": [
+   {
+    "w": "The village is more far from here than the town.",
+    "r": "The village is further from here than the town.",
+    "why": "The comparative of 'far' is 'further' or 'farther', not 'more far'."
+   },
+   {
+    "w": "Please contact us for further informations.",
+    "r": "Please contact us for further information.",
+    "why": "'Information' is uncountable and never takes -s."
+   }
+  ],
+  "u": "Further works as an adverb meaning more or to a greater degree, as in We must discuss this further, and also for distance, as in a mile further. As an adjective it means additional: further questions. Farther is mostly for physical distance only. In formal letters, For further information, please call is an extremely common closing line."
+ },
+ "garbage": {
+  "mis": [
+   {
+    "w": "There are many garbages on the street.",
+    "r": "There is a lot of garbage on the street.",
+    "why": "'Garbage' is uncountable, so it takes no plural and uses 'a lot of'."
+   },
+   {
+    "w": "Please put the garbage to the garbage can.",
+    "r": "Please put the garbage in the garbage can.",
+    "why": "After 'put' the container takes 'in', not 'to'."
+   }
+  ],
+  "u": "In American English garbage means waste from homes and kitchens: Take out the garbage. It is uncountable, so use a piece of garbage or some garbage, and it takes a singular verb. Britons say rubbish. Trash often means dry waste such as paper, while garbage is wet food waste. Informally, garbage can also mean nonsense: That idea is garbage."
+ },
+ "gardener": {
+  "mis": [
+   {
+    "w": "My father is a garden who works all day.",
+    "r": "My father is a gardener who works all day.",
+    "why": "The word for the person is 'gardener'; 'garden' names the place."
+   },
+   {
+    "w": "He is gardener at the hotel.",
+    "r": "He is a gardener at the hotel.",
+    "why": "A singular job noun needs 'a' after be."
+   }
+  ],
+  "u": "A gardener is a person who looks after a garden, either as a hobby or as paid work. Keen gardener describes an enthusiastic amateur, while head gardener manages the grounds of a large property. The related verb is garden, as in I garden on weekends, and the noun gardening names the activity. A landscaper designs outdoor spaces."
+ },
+ "gather": {
+  "mis": [
+   {
+    "w": "The students gathered around of the teacher.",
+    "r": "The students gathered around the teacher.",
+    "why": "'Around' is already a preposition, so 'of' is extra."
+   },
+   {
+    "w": "We gathered the family together at the table and sat us down.",
+    "r": "We gathered the family at the table and sat down.",
+    "why": "'Sit down' is not reflexive in English, so 'sat us down' is wrong here."
+   }
+  ],
+  "u": "Gather can be transitive or intransitive. People gather when they come together: Neighbors gathered outside. You gather things when you collect them, as in gather evidence, gather wood. It also appears in idioms such as gather speed, gather strength and I gather that, meaning I understand. Assemble is more formal, and collect is for objects."
+ },
+ "generally": {
+  "mis": [
+   {
+    "w": "In generally, Vietnamese people are friendly.",
+    "r": "In general, Vietnamese people are friendly.",
+    "why": "The fixed phrase is in general; generally is an adverb and does not follow in."
+   },
+   {
+    "w": "The rule is generally accepted by every single person.",
+    "r": "The rule is generally accepted by most people.",
+    "why": "Generally means in most cases, so it does not fit every single person."
+   }
+  ],
+  "u": "Generally has two main meanings. It means usually, as in I generally walk to work, and it means by most people or in most cases, as in a generally accepted rule. Generally speaking opens a comment about a broad pattern. It goes before the main verb or opens a sentence. In general is the noun-phrase alternative and fits the end of a clause."
+ },
+ "genocide": {
+  "mis": [
+   {
+    "w": "Genocides are killing of many people in a war.",
+    "r": "Genocide is the deliberate killing of a whole group of people.",
+    "why": "Genocide is a specific crime against a group, not just any killing in a war."
+   },
+   {
+    "w": "The country committed a genocide of many soldiers.",
+    "r": "The regime committed genocide against a minority.",
+    "why": "Genocide targets civilian groups for who they are, so the victims are not just soldiers in a battle."
+   }
+  ],
+  "u": "Genocide names the deliberate destruction of a national, ethnic, racial or religious group. It is a legal and moral term and should be used carefully. It is normally uncountable: commit genocide, accuse someone of genocide. The adjective is genocidal, as in genocidal violence. It is not a synonym for massacre, which is a single attack with many victims."
+ },
+ "geological": {
+  "mis": [
+   {
+    "w": "The geology survey showed many rocks.",
+    "r": "The geological survey showed many rocks.",
+    "why": "Before a noun use the adjective 'geological', not the noun 'geology'."
+   },
+   {
+    "w": "He is a geological who studies rocks.",
+    "r": "He is a geologist who studies rocks.",
+    "why": "The person is a 'geologist'; 'geological' is only an adjective."
+   }
+  ],
+  "u": "Geological is the adjective for anything related to geology, the science of the Earth's structure and history. It usually comes before a noun: a geological map, geological time. In American English, geologic is a shorter variant with the same meaning. The person is a geologist, the field is geology, and geologically is the adverb."
+ },
+ "geology": {
+  "mis": [
+   {
+    "w": "I study the geology and the geography at university.",
+    "r": "I study geology and geography at university.",
+    "why": "School subjects are used without 'the' in general statements."
+   },
+   {
+    "w": "The geology of Italy are interesting.",
+    "r": "The geology of Italy is interesting.",
+    "why": "'Geology' is a singular noun and takes 'is'."
+   }
+  ],
+  "u": "Geology is the science of the Earth's rocks, minerals, layers and the changes they have undergone. As a school subject it takes no article: She studies geology. It can also mean the actual rock structure of a place, as in the geology of the island. The specialist is a geologist, and the adjective is geological. Geography deals with places, not rocks."
+ },
+ "ginger": {
+  "mis": [
+   {
+    "w": "I put three gingers in the soup.",
+    "r": "I put some ginger in the soup.",
+    "why": "'Ginger' as a spice is uncountable; use 'some' or 'a piece of'."
+   },
+   {
+    "w": "I drank a cup of gingar tea.",
+    "r": "I drank a cup of ginger tea.",
+    "why": "The spice is spelled ginger, with an i and an e before the r."
+   }
+  ],
+  "u": "Ginger is a spicy, aromatic root used fresh, dried or ground in cooking, drinks and remedies. In this sense it is uncountable: a piece of ginger, a spoonful of ground ginger. It appears in ginger tea, ginger ale and gingerbread. In British English, ginger can also describe orange-red hair, and this use may sound rude to some people."
+ },
+ "glint": {
+  "mis": [
+   {
+    "w": "The knife glinted at the sun.",
+    "r": "The knife glinted in the sun.",
+    "why": "Light on a surface is described with in the sun, not at the sun."
+   },
+   {
+    "w": "His eyes glinted of excitement.",
+    "r": "His eyes glinted with excitement.",
+    "why": "The feeling shown by the eyes is introduced by 'with'."
+   }
+  ],
+  "u": "Glint is a verb meaning to give off small, quick flashes of light, as metal, glass or water does in the sun: The coin glinted. It is brief and sharp, unlike glow. It also describes eyes showing a feeling, as in her eyes glinted with mischief. The noun is a glint, used in a glint of light or a glint in his eye."
+ },
+ "goalkeeper": {
+  "mis": [
+   {
+    "w": "The goalkeeper kicked the ball with the hand.",
+    "r": "The goalkeeper caught the ball with his hands.",
+    "why": "'Kick' uses the foot; the goalkeeper catches or throws with the hands."
+   },
+   {
+    "w": "He plays at goalkeeper in our team.",
+    "r": "He plays as goalkeeper in our team.",
+    "why": "Use 'as' for a role, or 'in goal' for the position."
+   }
+  ],
+  "u": "A goalkeeper is the player whose job is to stop the other team from scoring, mainly in football, hockey and handball. The informal shortening is goalie, and keeper is common in British football. In North American ice hockey the usual word is goaltender. You play as goalkeeper or in goal, and you save, not block, a shot."
+ },
+ "goblin": {
+  "mis": [
+   {
+    "w": "Goblin is a kind person who gives gifts.",
+    "r": "A goblin is a small, mean creature in fairy tales.",
+    "why": "Goblins in folklore are tricksters, so the word does not mean a kind person; also the singular noun needs 'a'."
+   },
+   {
+    "w": "The goblin were hiding behind the tree.",
+    "r": "The goblins were hiding behind the tree.",
+    "why": "If the verb is plural 'were', the noun must be plural too."
+   }
+  ],
+  "u": "A goblin is a small, ugly and often wicked creature in European folktales and fantasy stories. Goblins are usually clever, greedy or mischievous and live underground or in dark woods. In modern fantasy games and novels they often appear as enemies. The word is used for imaginary beings only and is not an insult for real people."
+ },
+ "graduate": {
+  "mis": [
+   {
+    "w": "She graduated university last year.",
+    "r": "She graduated from university last year.",
+    "why": "This verb takes 'from' before the school."
+   },
+   {
+    "w": "I will graduate the university next summer.",
+    "r": "I will graduate from university next summer.",
+    "why": "'Graduate' is intransitive and needs 'from', and 'university' needs no 'the' here."
+   }
+  ],
+  "u": "As a verb, graduate means to complete a degree or course at a school or university. The pattern is graduate from a place, with in or with for the subject or result: graduate in law, graduate with honors. In American English, it also applies to high school. The noun is a graduate, and graduation is the ceremony or the act."
+ },
+ "grateful": {
+  "mis": [
+   {
+    "w": "I am very grateful you for your help.",
+    "r": "I am very grateful to you for your help.",
+    "why": "'Grateful' takes 'to' for the person and 'for' for the thing."
+   },
+   {
+    "w": "We are grateful of your kind words.",
+    "r": "We are grateful for your kind words.",
+    "why": "The thing you are thankful for follows 'for', not 'of'."
+   }
+  ],
+  "u": "Grateful means feeling thanks. The usual patterns are grateful to somebody for something and grateful that plus a clause. It is warmer than just saying thanks and usually sounds sincere. Thankful is close but often relates to relief: thankful that nobody was hurt. In letters, I would be grateful if you could is a polite request."
+ },
+ "growth": {
+  "mis": [
+   {
+    "w": "There is a growth on the number of students.",
+    "r": "There is a growth in the number of students.",
+    "why": "Use 'in' after 'growth' to name what increases."
+   },
+   {
+    "w": "The economy has growth fast this year.",
+    "r": "The economy has grown fast this year.",
+    "why": "'Growth' is a noun; the verb form is 'grown'."
+   }
+  ],
+  "u": "Growth is the noun for increasing in size, number or strength, from plants and children to companies and economies. It is usually uncountable: rapid growth, signs of growth. A growth in something names the thing that increased, and growth of a place names the place. In medicine, a growth can also mean a lump, and then it is countable."
+ },
+ "guard": {
+  "mis": [
+   {
+    "w": "The thief caught the guard on guard.",
+    "r": "The thief caught the guard off guard.",
+    "why": "'Off guard' means unprepared; 'on guard' means watchful, the opposite."
+   },
+   {
+    "w": "He works as guard in the bank.",
+    "r": "He works as a guard in the bank.",
+    "why": "A singular job noun needs 'a' after 'as'."
+   }
+  ],
+  "u": "As a noun, guard names a person whose job is to protect a place, people or prisoners: a security guard, a prison guard. It also appears in phrases such as stand guard, be on guard and be caught off guard. The same word is a verb, as in guard the door. Guard also means a protective cover, as in a mouth guard."
+ },
+ "hairdresser": {
+  "mis": [
+   {
+    "w": "I will cut my hair at the hairdresser tomorrow.",
+    "r": "I'm going to have my hair cut at the hairdresser's tomorrow.",
+    "why": "You do not cut your own hair there; the structure 'have your hair cut' shows someone else does it."
+   },
+   {
+    "w": "She works in a hairdresser as a hairdress.",
+    "r": "She works in a hair salon as a hairdresser.",
+    "why": "The person is a hairdresser, and 'hairdress' is not a noun."
+   }
+  ],
+  "u": "A hairdresser cuts, colors and styles hair, usually for both women and men. People go to the hairdresser or the hairdresser's, with the possessive form meaning the shop. Barber is a person who mainly cuts men's hair, and stylist is a common friendly word. In everyday speech, you have your hair cut rather than cut your own."
+ },
+ "happiness": {
+  "mis": [
+   {
+    "w": "I wish you many happinesses in the new year.",
+    "r": "I wish you happiness in the new year.",
+    "why": "'Happiness' is normally uncountable and has no plural in this use."
+   },
+   {
+    "w": "Money can't buy the happy.",
+    "r": "Money can't buy happiness.",
+    "why": "'Happy' is an adjective; the noun for the feeling is 'happiness'."
+   }
+  ],
+  "u": "Happiness is the uncountable noun for the state of feeling pleased and satisfied: money and happiness, find happiness. It describes a deeper, lasting mood more than joy, which is a brief burst. We say happiness in something or happiness with someone. The adjective is happy, the adverb is happily, and the opposite is unhappiness."
+ },
+ "hardly": {
+  "mis": [
+   {
+    "w": "I don't hardly know him.",
+    "r": "I hardly know him.",
+    "why": "'Hardly' is already negative, so a second negative with 'don't' is a double negative."
+   },
+   {
+    "w": "She works very hardly every day.",
+    "r": "She works very hard every day.",
+    "why": "'Hardly' does not mean 'with effort'; the adverb for that is 'hard'."
+   }
+  ],
+  "u": "Hardly means almost not, so it expresses a very small amount or degree: I could hardly breathe, hardly any money. Do not use it with a negative verb, and do not mix it up with the adverb hard, which means with great effort. Hardly ever means almost never. At the start of a clause, it triggers inversion: Hardly had we left when it rained."
+ }
+}

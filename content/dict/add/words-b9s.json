@@ -1,0 +1,806 @@
+{
+ "elevator": {
+  "ipaUS": "/ˈeləveɪtər/",
+  "col": [
+   "take the elevator",
+   "call the elevator",
+   "elevator out of order",
+   "a crowded elevator",
+   "elevator button",
+   "ride the elevator"
+  ],
+  "syn": [
+   "lift",
+   "passenger lift"
+  ]
+ },
+ "embarrass": {
+  "ipaUS": "/ɪmˈberəs/",
+  "col": [
+   "embarrass someone in front of",
+   "deeply embarrass",
+   "embarrass yourself",
+   "embarrass the company",
+   "does not want to embarrass",
+   "risk embarrassing"
+  ],
+  "syn": [
+   "humiliate",
+   "shame",
+   "fluster"
+  ]
+ },
+ "emcee": {
+  "ipaUS": "/ˌemˈsiː/",
+  "col": [
+   "act as emcee",
+   "serve as the emcee",
+   "the wedding emcee",
+   "hire an emcee",
+   "emcee of the evening",
+   "a charming emcee"
+  ],
+  "syn": [
+   "host",
+   "master of ceremonies",
+   "presenter"
+  ]
+ },
+ "emergency": {
+  "ipaUS": "/ɪˈmɜːrdʒənsi/",
+  "col": [
+   "in case of emergency",
+   "emergency exit",
+   "an emergency landing",
+   "state of emergency",
+   "emergency services",
+   "a medical emergency"
+  ],
+  "syn": [
+   "crisis",
+   "urgent situation",
+   "exigency"
+  ]
+ },
+ "encourage": {
+  "ipaUS": "/ɪnˈkɜːrɪdʒ/",
+  "col": [
+   "encourage someone to do",
+   "encourage creativity",
+   "strongly encourage",
+   "encourage participation",
+   "be encouraged by",
+   "encourage growth"
+  ],
+  "syn": [
+   "motivate",
+   "inspire",
+   "urge",
+   "support"
+  ]
+ },
+ "entertain": {
+  "ipaUS": "/ˌentərˈteɪn/",
+  "col": [
+   "entertain guests",
+   "entertain the crowd",
+   "entertain an idea",
+   "entertain the children",
+   "entertain doubts",
+   "entertain clients"
+  ],
+  "syn": [
+   "amuse",
+   "divert",
+   "host"
+  ]
+ },
+ "entertainment": {
+  "ipaUS": "/ˌentərˈteɪnmənt/",
+  "col": [
+   "live entertainment",
+   "form of entertainment",
+   "the entertainment industry",
+   "entertainment value",
+   "provide entertainment",
+   "home entertainment"
+  ],
+  "syn": [
+   "amusement",
+   "fun",
+   "recreation"
+  ]
+ },
+ "environmental": {
+  "ipaUS": "/ɪnˌvaɪrənˈmentl/",
+  "col": [
+   "environmental protection",
+   "environmental impact",
+   "environmental damage",
+   "environmental issues",
+   "environmental policy",
+   "environmental science"
+  ],
+  "syn": [
+   "ecological",
+   "green"
+  ]
+ },
+ "equal": {
+  "ipaUS": "/ˈiːkwəl/",
+  "col": [
+   "equal rights",
+   "equal opportunity",
+   "equal pay",
+   "all things being equal",
+   "equal in size",
+   "an equal share"
+  ],
+  "syn": [
+   "identical",
+   "equivalent",
+   "even"
+  ]
+ },
+ "eternally": {
+  "ipaUS": "/ɪˈtɜːrnəli/",
+  "col": [
+   "eternally grateful",
+   "eternally young",
+   "eternally optimistic",
+   "eternally damned",
+   "eternally yours",
+   "eternally linked"
+  ],
+  "syn": [
+   "forever",
+   "endlessly",
+   "perpetually"
+  ]
+ },
+ "eventually": {
+  "ipaUS": "/ɪˈventʃuəli/",
+  "col": [
+   "eventually succeed",
+   "eventually realize",
+   "eventually decide",
+   "eventually led to",
+   "will eventually",
+   "eventually came to"
+  ],
+  "syn": [
+   "finally",
+   "ultimately",
+   "in the end"
+  ]
+ },
+ "explore": {
+  "ipaUS": "/ɪkˈsplɔːr/",
+  "col": [
+   "explore the city",
+   "explore options",
+   "explore the possibility",
+   "explore a cave",
+   "explore new ideas",
+   "explore further"
+  ],
+  "syn": [
+   "investigate",
+   "examine",
+   "discover"
+  ]
+ },
+ "fairly": {
+  "ipaUS": "/ˈferli/",
+  "col": [
+   "fairly easy",
+   "fairly well",
+   "fairly common",
+   "fairly quickly",
+   "fairly priced",
+   "treated fairly"
+  ],
+  "syn": [
+   "quite",
+   "reasonably",
+   "rather"
+  ]
+ },
+ "fascinate": {
+  "ipaUS": "/ˈfæsəneɪt/",
+  "col": [
+   "fascinate children",
+   "fascinate scientists",
+   "long fascinated",
+   "utterly fascinate",
+   "never fail to fascinate",
+   "continue to fascinate"
+  ],
+  "syn": [
+   "captivate",
+   "intrigue",
+   "enthrall"
+  ]
+ },
+ "fictional": {
+  "ipaUS": "/ˈfɪkʃənl/",
+  "col": [
+   "fictional character",
+   "a fictional story",
+   "entirely fictional",
+   "fictional account",
+   "fictional world",
+   "purely fictional"
+  ],
+  "syn": [
+   "imaginary",
+   "invented",
+   "made-up",
+   "fictitious"
+  ]
+ },
+ "financial": {
+  "ipaUS": "/faɪˈnænʃl/",
+  "col": [
+   "financial crisis",
+   "financial support",
+   "financial advice",
+   "financial year",
+   "financial difficulties",
+   "financial independence"
+  ],
+  "syn": [
+   "monetary",
+   "fiscal",
+   "economic"
+  ]
+ },
+ "fireplace": {
+  "ipaUS": "/ˈfaɪərpleɪs/",
+  "col": [
+   "sit by the fireplace",
+   "an open fireplace",
+   "light the fireplace",
+   "fireplace mantel",
+   "a stone fireplace",
+   "gather around the fireplace"
+  ],
+  "syn": [
+   "hearth",
+   "fire grate",
+   "chimney corner"
+  ]
+ },
+ "firm": {
+  "ipaUS": "/fɜːrm/",
+  "col": [
+   "a law firm",
+   "an accounting firm",
+   "a family firm",
+   "a leading firm",
+   "join a firm",
+   "firm of architects"
+  ],
+  "syn": [
+   "company",
+   "business",
+   "enterprise",
+   "corporation"
+  ]
+ },
+ "flow": {
+  "ipaUS": "/floʊ/",
+  "col": [
+   "a steady flow",
+   "the flow of traffic",
+   "cash flow",
+   "go with the flow",
+   "flow of information",
+   "the flow of the river"
+  ],
+  "syn": [
+   "stream",
+   "current",
+   "movement"
+  ]
+ },
+ "fog": {
+  "ipaUS": "/fɑːɡ/",
+  "col": [
+   "thick fog",
+   "dense fog",
+   "patchy fog",
+   "fog lifts",
+   "fog warning",
+   "lost in the fog"
+  ],
+  "syn": [
+   "mist",
+   "haze",
+   "smog"
+  ]
+ },
+ "fold": {
+  "ipaUS": "/foʊld/",
+  "col": [
+   "fold the paper",
+   "fold in half",
+   "fold your arms",
+   "fold up",
+   "fold the laundry",
+   "fold the napkin"
+  ],
+  "syn": [
+   "bend",
+   "crease",
+   "double over"
+  ]
+ },
+ "folder": {
+  "ipaUS": "/ˈfoʊldər/",
+  "col": [
+   "a shared folder",
+   "create a new folder",
+   "file folder",
+   "open the folder",
+   "folder name",
+   "a folder of documents"
+  ],
+  "syn": [
+   "binder",
+   "file",
+   "portfolio"
+  ]
+ },
+ "folk": {
+  "ipaUS": "/foʊk/",
+  "col": [
+   "folk music",
+   "folk tale",
+   "country folk",
+   "folk art",
+   "old folks",
+   "folk dance"
+  ],
+  "syn": [
+   "people",
+   "persons"
+  ]
+ },
+ "forever": {
+  "ipaUS": "/fəˈrevər/",
+  "col": [
+   "last forever",
+   "forever young",
+   "gone forever",
+   "forever and ever",
+   "take forever",
+   "change forever"
+  ],
+  "syn": [
+   "always",
+   "eternally",
+   "permanently"
+  ]
+ },
+ "forewing": {
+  "ipaUS": "/ˈfɔːrwɪŋ/",
+  "col": [
+   "the forewing of a moth",
+   "beetle forewing",
+   "pair of forewings",
+   "spotted forewing",
+   "forewing and hindwing",
+   "forewing length"
+  ],
+  "syn": [
+   "front wing",
+   "anterior wing"
+  ]
+ },
+ "fork": {
+  "ipaUS": "/fɔːrk/",
+  "col": [
+   "knife and fork",
+   "a plastic fork",
+   "fork in the road",
+   "dinner fork",
+   "pick up a fork",
+   "eat with a fork"
+  ],
+  "syn": [
+   "utensil",
+   "cutlery"
+  ]
+ },
+ "former": {
+  "ipaUS": "/ˈfɔːrmər/",
+  "col": [
+   "former president",
+   "former employee",
+   "former colleague",
+   "the former Soviet Union",
+   "her former self",
+   "a former student"
+  ],
+  "syn": [
+   "previous",
+   "ex-",
+   "one-time",
+   "past"
+  ]
+ },
+ "forthright": {
+  "ipaUS": "/ˈfɔːrθraɪt/",
+  "col": [
+   "forthright answer",
+   "forthright manner",
+   "remarkably forthright",
+   "forthright opinion",
+   "forthright and honest",
+   "a forthright critic"
+  ],
+  "syn": [
+   "frank",
+   "candid",
+   "direct",
+   "blunt"
+  ]
+ },
+ "fortunately": {
+  "ipaUS": "/ˈfɔːrtʃənətli/",
+  "col": [
+   "fortunately for us",
+   "fortunately for him",
+   "fortunately enough",
+   "but fortunately",
+   "fortunately no one was hurt",
+   "fortunately it worked"
+  ],
+  "syn": [
+   "luckily",
+   "happily",
+   "thankfully"
+  ]
+ },
+ "frighten": {
+  "ipaUS": "/ˈfraɪtn/",
+  "col": [
+   "frighten the children",
+   "frighten away",
+   "frighten someone to death",
+   "easily frightened",
+   "don't frighten me",
+   "frighten off"
+  ],
+  "syn": [
+   "scare",
+   "terrify",
+   "alarm"
+  ]
+ },
+ "furious": {
+  "ipaUS": "/ˈfjʊriəs/",
+  "col": [
+   "furious with someone",
+   "furious about",
+   "absolutely furious",
+   "furious at",
+   "a furious argument",
+   "get furious"
+  ],
+  "syn": [
+   "enraged",
+   "livid",
+   "incensed",
+   "irate"
+  ]
+ },
+ "further": {
+  "ipaUS": "/ˈfɜːrðər/",
+  "col": [
+   "further information",
+   "further notice",
+   "go further",
+   "further away",
+   "further details",
+   "without further delay"
+  ],
+  "syn": [
+   "additional",
+   "more",
+   "extra"
+  ]
+ },
+ "garbage": {
+  "ipaUS": "/ˈɡɑːrbɪdʒ/",
+  "col": [
+   "take out the garbage",
+   "garbage can",
+   "garbage truck",
+   "garbage collection",
+   "a pile of garbage",
+   "garbage bag"
+  ],
+  "syn": [
+   "trash",
+   "rubbish",
+   "waste",
+   "refuse"
+  ]
+ },
+ "gardener": {
+  "ipaUS": "/ˈɡɑːrdnər/",
+  "col": [
+   "hire a gardener",
+   "a professional gardener",
+   "a keen gardener",
+   "head gardener",
+   "landscape gardener",
+   "a good gardener"
+  ],
+  "syn": [
+   "horticulturist",
+   "groundskeeper",
+   "landscaper"
+  ]
+ },
+ "gather": {
+  "ipaUS": "/ˈɡæðər/",
+  "col": [
+   "gather around",
+   "gather together",
+   "gather information",
+   "gather courage",
+   "gather speed",
+   "gather the family"
+  ],
+  "syn": [
+   "assemble",
+   "collect",
+   "congregate",
+   "convene"
+  ]
+ },
+ "generally": {
+  "ipaUS": "/ˈdʒenrəli/",
+  "col": [
+   "generally speaking",
+   "generally accepted",
+   "generally agree",
+   "generally available",
+   "generally believed",
+   "is generally considered"
+  ],
+  "syn": [
+   "usually",
+   "typically",
+   "commonly",
+   "in general"
+  ]
+ },
+ "genocide": {
+  "ipaUS": "/ˈdʒenəsaɪd/",
+  "col": [
+   "commit genocide",
+   "an act of genocide",
+   "prevent genocide",
+   "victims of genocide",
+   "accused of genocide",
+   "genocide convention"
+  ],
+  "syn": [
+   "mass murder",
+   "extermination",
+   "ethnic cleansing"
+  ]
+ },
+ "geological": {
+  "ipaUS": "/ˌdʒiːəˈlɑːdʒɪkl/",
+  "col": [
+   "geological survey",
+   "geological time",
+   "geological formation",
+   "geological period",
+   "geological features",
+   "geological evidence"
+  ],
+  "syn": [
+   "geologic",
+   "earth-science"
+  ]
+ },
+ "geology": {
+  "ipaUS": "/dʒiˈɑːlədʒi/",
+  "col": [
+   "study geology",
+   "marine geology",
+   "field geology",
+   "geology of the area",
+   "a geology professor",
+   "geology and geography"
+  ],
+  "syn": [
+   "earth science",
+   "geoscience"
+  ]
+ },
+ "ginger": {
+  "ipaUS": "/ˈdʒɪndʒər/",
+  "col": [
+   "fresh ginger",
+   "ginger tea",
+   "ginger ale",
+   "grated ginger",
+   "ginger root",
+   "ground ginger"
+  ],
+  "syn": [
+   "gingerroot",
+   "root ginger"
+  ]
+ },
+ "glint": {
+  "ipaUS": "/ɡlɪnt/",
+  "col": [
+   "glint in the sun",
+   "a glint in his eye",
+   "glint of metal",
+   "glint of steel",
+   "a cold glint",
+   "glint of amusement"
+  ],
+  "syn": [
+   "gleam",
+   "glitter",
+   "flash",
+   "sparkle"
+  ]
+ },
+ "goalkeeper": {
+  "ipaUS": "/ˈɡoʊlkiːpər/",
+  "col": [
+   "the goalkeeper saves",
+   "a goalkeeper's gloves",
+   "an agile goalkeeper",
+   "goalkeeper coach",
+   "first-choice goalkeeper",
+   "beat the goalkeeper"
+  ],
+  "syn": [
+   "goalie",
+   "goaltender",
+   "keeper"
+  ]
+ },
+ "goblin": {
+  "ipaUS": "/ˈɡɑːblɪn/",
+  "col": [
+   "an evil goblin",
+   "goblin king",
+   "goblin cave",
+   "a mischievous goblin",
+   "goblin market",
+   "goblin treasure"
+  ],
+  "syn": [
+   "imp",
+   "gremlin",
+   "hobgoblin"
+  ]
+ },
+ "graduate": {
+  "ipaUS": "/ˈɡrædʒueɪt/",
+  "col": [
+   "graduate from university",
+   "graduate with honors",
+   "graduate in law",
+   "graduate top of the class",
+   "graduate high school",
+   "fresh graduate"
+  ],
+  "syn": [
+   "finish school",
+   "qualify",
+   "get a degree"
+  ]
+ },
+ "grateful": {
+  "ipaUS": "/ˈɡreɪtfl/",
+  "col": [
+   "deeply grateful",
+   "grateful for",
+   "grateful to",
+   "eternally grateful",
+   "be grateful that",
+   "extremely grateful"
+  ],
+  "syn": [
+   "thankful",
+   "appreciative",
+   "indebted"
+  ]
+ },
+ "growth": {
+  "ipaUS": "/ɡroʊθ/",
+  "col": [
+   "economic growth",
+   "rapid growth",
+   "population growth",
+   "growth rate",
+   "growth in sales",
+   "personal growth"
+  ],
+  "syn": [
+   "expansion",
+   "increase",
+   "development"
+  ]
+ },
+ "guard": {
+  "ipaUS": "/ɡɑːrd/",
+  "col": [
+   "security guard",
+   "stand guard",
+   "a prison guard",
+   "guard dog",
+   "off guard",
+   "the changing of the guard"
+  ],
+  "syn": [
+   "sentry",
+   "watchman",
+   "protector",
+   "warden"
+  ]
+ },
+ "hairdresser": {
+  "ipaUS": "/ˈherdresər/",
+  "col": [
+   "go to the hairdresser",
+   "a good hairdresser",
+   "hairdresser's salon",
+   "book a hairdresser",
+   "a mobile hairdresser",
+   "visit the hairdresser"
+  ],
+  "syn": [
+   "stylist",
+   "barber",
+   "hair stylist"
+  ]
+ },
+ "happiness": {
+  "ipaUS": "/ˈhæpinəs/",
+  "col": [
+   "find happiness",
+   "bring happiness",
+   "true happiness",
+   "happiness and success",
+   "pure happiness",
+   "a state of happiness"
+  ],
+  "syn": [
+   "joy",
+   "contentment",
+   "delight",
+   "bliss"
+  ]
+ },
+ "hardly": {
+  "ipaUS": "/ˈhɑːrdli/",
+  "col": [
+   "hardly ever",
+   "can hardly wait",
+   "hardly any",
+   "hardly noticeable",
+   "hardly surprising",
+   "hardly anyone"
+  ],
+  "syn": [
+   "barely",
+   "scarcely",
+   "almost not"
+  ]
+ }
+}
