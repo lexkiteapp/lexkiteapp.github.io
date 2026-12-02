@@ -647,6 +647,7 @@ export async function runAuto(env, { src = 'cron', now = Date.now(), fetcher = f
       .filter(r => META_PLATS.includes(r.platform) && cfg.plats[r.platform] && ['planned', 'failed', 'pushed'].includes(r.state) && (r.state !== 'planned' || r.slot_ms >= now - MAX_LATE_MS) && (cardsOnly ? isCardClip(r.clip) : !isCardClip(r.clip) || cfg.carousel));
     for (const r of rows) if (!served.has(r.channel_id)) rec.skipped.push({ clip: r.clip, ch: r.channel_id, why: 'meta-no-token' });
     const mine = rows.filter(r => served.has(r.channel_id));
+    rec.meta.rows = rows.length; rec.meta.mine = mine.length; // chẩn đoán: vì sao lượt Meta 0 lượt gọi (bao nhiêu dòng được chọn / có token)
     const manual = cfg.auto_approve ? await manualCounts(db) : {}, manualFc = cfg.auto_approve ? await manualCounts(db, { fc: true }) : {};
     const clips = mine.length ? await clipsFor(env, mine.slice(0, 20).map(r => r.clip)) : new Map();
     let acts = 0;
@@ -656,7 +657,7 @@ export async function runAuto(env, { src = 'cron', now = Date.now(), fetcher = f
       const fk = 'm|' + r.clip + '|' + r.channel_id; if (((st.fails || {})[fk] || {}).n >= MAX_TRIES) { rec.skipped.push({ clip: r.clip, ch: r.channel_id, why: 'meta-gave-up' }); continue; }
       const mfail = async (why, code) => { const f = (st.fails = st.fails || {})[fk] || { n: 0 }; st.fails[fk] = { n: f.n + 1, at: now, why: why + ':' + code }; await setLock(db, r.clip, r.channel_id, { err: (why + ':' + code).slice(0, 120) }); await DIST.social_ack(db, { clip: r.clip, channel_id: r.channel_id, state: 'failed', err: ('meta-' + why + ':' + code).slice(0, 120) }); rec.skipped.push({ clip: r.clip, ch: r.channel_id, why: 'meta-' + why }); };
       let lock = await lockOf(db, r.clip, r.channel_id);
-      if (lock && lock.provider !== 'meta') continue;
+      if (lock && lock.provider !== 'meta') { rec.skipped.push({ clip: r.clip, ch: r.channel_id, why: 'lock-' + lock.provider }); continue; }
       // --- duyệt: chỉ bài ĐÃ DUYỆT (tay hoặc tự duyệt đủ điều kiện) mới công khai ---
       const bid = await boardId(r.clip, r.channel_id); let b = await one(db, 'SELECT * FROM soc_board WHERE id = ?', bid);
       const c = clips.get(r.clip);
@@ -707,7 +708,7 @@ export async function runAuto(env, { src = 'cron', now = Date.now(), fetcher = f
         lock = await lockOf(db, r.clip, r.channel_id);
       } else if (lock.gc_cancel === 'pending') gcSchedUnreach = b.state === 'scheduled';
       const step = metaStep({ platform: r.platform, slot_ms: r.slot_ms, lock, state: r.state, gcScheduledUnreachable: gcSchedUnreach }, now);
-      if (step === 'done' || step === 'wait') { if (step === 'wait') rec.skipped.push({ clip: r.clip, ch: r.channel_id, why: 'meta-wait' }); continue; }
+      if (step === 'done' || step === 'wait') { rec.skipped.push({ clip: r.clip, ch: r.channel_id, why: step === 'wait' ? 'meta-wait' : 'meta-done:' + ((lock && lock.state) || '') }); continue; }
       if (step === 'too-late') { await setLock(db, r.clip, r.channel_id, { state: 'skipped', err: 'too-late' }); rec.skipped.push({ clip: r.clip, ch: r.channel_id, why: 'too-late' }); continue; }
       if (['fb', 'ig-container'].includes(step) && !(await claimLedger(db, r.channel_id, r.clip, Math.max(r.slot_ms, now), now, await ledgerRule(db, r.channel_id)))) { rec.skipped.push({ clip: r.clip, ch: r.channel_id, why: 'ledger-gap' }); continue; } // bài trễ không dồn một lúc
       const C = await chan(r.channel_id).catch(e => { if (e.metaStop && e.ch) { dead.add(e.ch); return null; } throw e; });

@@ -118,6 +118,7 @@
   // ---------- Thi thử ----------
   routes.tests = App.guard(async function () {
     const w = App.W;
+    if (App.ux1On && App.ux1On() && App.testsV2 && self.ST2 && ST2.tests) return App.testsV2({ EXAMS });
     const ex = App.exam(), g = state.game || {};
     const mocks = await w(Core.Store.get('mocks', []));
     const toeic = (g.toeicTests || []).slice(-5).reverse(), lb = g.listenBest || {};
