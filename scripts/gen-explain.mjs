@@ -10,6 +10,7 @@ const srcEn = new Set(); // lời giải Cambridge viết gốc TIẾNG ANH (doc
 JSON.stringify(g.CAMBRIDGE || [], (k, v) => { if (k === 'explain' && typeof v === 'string' && v.trim()) srcEn.add(v); return v; });
 JSON.stringify([g.LISTENING, g.READ_EXPLAIN, g.TOEIC, g.TOEFL], (k, v) => { if ((k === 'why' || k === 'explain') && typeof v === 'string' && v.trim()) src.add(v); return v; });
 JSON.stringify(g.TOEIC_HOWTO || {}, (k, v) => { if ((k === 'how' || k === 'trap' || k === 'tip' || k === 'why') && typeof v === 'string' && v.trim()) src.add(v); return v; }); // bài giảng "Cách làm" TOEIC (web/cpack/toeic/howto.js)
+JSON.stringify(g.TOEIC_HOWTO || {}, (k, v) => { if (k === 'explain' && typeof v === 'string' && v.trim()) src.add(v); return v; }); // practice[].explain (web/cpack/toeic/practice.js)
 export const hash = s => { let h = 0x811c9dc5; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return (h >>> 0).toString(36); };
 const VI = /[ăđơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹ]/i; // trích dẫn tiếng Việt → dịch; tiếng Anh → giữ nguyên
 const LET = /(→\s*|\((?=[A-D]\))|[Đđ]áp án\s+|[Cc]họn\s+|[Pp]hương án\s+)([A-D])\b/g;

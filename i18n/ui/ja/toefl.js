@@ -23,7 +23,7 @@
 "Bắt đầu viết bài của bạn…":"エッセイを書き始めてください…",
 "Bộ {n}":"{n}を設定します",
 "Chiến lược TOEFL":"TOEFL 戦略",
-"Câu hỏi tiếp":"次の質問",
+"Câu hỏi tiếp":"次の問題",
 "Câu trả lời mẫu & mẹo":"解答例とヒント",
 "Cấu trúc đề":"試験の構成",
 "Cần cho phép dùng micro để ghi âm.":"録音するにはマイクへのアクセスを許可してください。",
