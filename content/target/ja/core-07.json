@@ -2587,52 +2587,6 @@
    }
   },
   {
-   "word": "達する",
-   "pos": "v",
-   "kana": "たっする",
-   "romaji": "tassuru",
-   "pitch": 0,
-   "jlpt": 3,
-   "vclass": "godan",
-   "ipa": "tassɯɾɯ",
-   "gl": {
-    "vi": "đạt",
-    "en": "to reach",
-    "es": "alcanzar",
-    "pt": "alcançar",
-    "fr": "atteindre",
-    "de": "erreichen",
-    "id": "mencapai",
-    "th": "ถึง",
-    "zh": "达到",
-    "ja": "達する",
-    "ko": "도달하다",
-    "hi": "पहुंचना",
-    "ar": "يصل",
-    "ru": "достигать",
-    "tr": "ulaşmak"
-   },
-   "ex": {
-    "ja": "目標に達します。",
-    "en": "I reach the goal."
-   },
-   "exForm": "達します",
-   "rank": 2661,
-   "qa": {
-    "gen": "openai/gpt-oss-120b",
-    "judges": [
-     "qwen/qwen3.8-27b",
-     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
-    ],
-    "bt": "qwen/qwen3.8-27b",
-    "scores": [
-     5,
-     5
-    ],
-    "pitchSrc": "ojt"
-   }
-  },
-  {
    "word": "度",
    "pos": "n",
    "kana": "たび",

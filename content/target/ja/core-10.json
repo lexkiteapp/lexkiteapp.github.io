@@ -4032,7 +4032,7 @@
    "romaji": "abareru",
    "pitch": 0,
    "jlpt": 2,
-   "vclass": "godan",
+   "vclass": "ichidan",
    "ipa": "abaɾeɾɯ",
    "gl": {
     "vi": "táo tợn",
@@ -9025,52 +9025,6 @@
      5
     ],
     "pitchAi": 0,
-    "pitchSrc": "ojt"
-   }
-  },
-  {
-   "word": "信ずる",
-   "pos": "v",
-   "kana": "しんずる",
-   "romaji": "shinzuru",
-   "pitch": 0,
-   "jlpt": 2,
-   "vclass": "godan",
-   "ipa": "ɕiɴzɯɾɯ",
-   "gl": {
-    "vi": "tin tưởng",
-    "en": "to believe",
-    "es": "creer",
-    "pt": "acreditar",
-    "fr": "croire",
-    "de": "glauben",
-    "id": "percaya",
-    "th": "เชื่อ",
-    "zh": "相信",
-    "ja": "信ずる",
-    "ko": "믿다",
-    "hi": "विश्वास करना",
-    "ar": "يؤمن",
-    "ru": "верить",
-    "tr": "inanmak"
-   },
-   "ex": {
-    "ja": "神様を信ずります。",
-    "en": "I believe in God."
-   },
-   "exForm": "信ずります",
-   "rank": 4080,
-   "qa": {
-    "gen": "openai/gpt-oss-120b",
-    "judges": [
-     "qwen/qwen3.8-27b",
-     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
-    ],
-    "bt": "qwen/qwen3.8-27b",
-    "scores": [
-     5,
-     5
-    ],
     "pitchSrc": "ojt"
    }
   },

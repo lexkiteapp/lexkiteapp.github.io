@@ -4053,7 +4053,7 @@
    "romaji": "hazureru",
    "pitch": 0,
    "jlpt": 3,
-   "vclass": "godan",
+   "vclass": "ichidan",
    "ipa": "hazɯɾeɾɯ",
    "gl": {
     "vi": "bị rơi ra",
@@ -7312,53 +7312,6 @@
    }
   },
   {
-   "word": "感ずる",
-   "pos": "v",
-   "kana": "かんずる",
-   "romaji": "kanzuru",
-   "pitch": 0,
-   "jlpt": 2,
-   "vclass": "godan",
-   "ipa": "kaɴzɯɾɯ",
-   "gl": {
-    "ja": "感ずる",
-    "en": "to feel, to sense",
-    "es": "sentir",
-    "pt": "sentir",
-    "fr": "sentir",
-    "de": "fühlen",
-    "id": "merasakan",
-    "th": "รู้สึก",
-    "zh": "感受",
-    "ko": "느끼다",
-    "hi": "महसूस करना",
-    "ar": "يشعر",
-    "ru": "чувствовать",
-    "tr": "hissetmek",
-    "vi": "cảm nhận"
-   },
-   "ex": {
-    "ja": "彼は痛みを感ずります。",
-    "en": "He feels the pain."
-   },
-   "exForm": "感ずります",
-   "rank": 3659,
-   "qa": {
-    "gen": "openai/gpt-oss-120b",
-    "judges": [
-     "qwen/qwen3.8-27b",
-     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
-    ],
-    "bt": "qwen/qwen3.8-27b",
-    "scores": [
-     5,
-     5
-    ],
-    "fixed": "openai/gpt-oss-120b",
-    "pitchSrc": "ojt"
-   }
-  },
-  {
    "word": "勘違い",
    "pos": "n",
    "kana": "かんちがい",
@@ -10437,54 +10390,6 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b",
-    "pitchSrc": "ojt"
-   }
-  },
-  {
-   "word": "生ずる",
-   "pos": "v",
-   "kana": "しょうずる",
-   "romaji": "shouzuru",
-   "pitch": 0,
-   "jlpt": 2,
-   "vclass": "godan",
-   "ipa": "ɕoːzɯɾɯ",
-   "gl": {
-    "vi": "phát sinh",
-    "en": "to arise",
-    "es": "surgir",
-    "pt": "surgir",
-    "fr": "survenir",
-    "de": "entstehen",
-    "id": "muncul",
-    "th": "เกิดขึ้น",
-    "zh": "产生",
-    "ja": "生ずる",
-    "ko": "생기다",
-    "hi": "उत्पन्न होना",
-    "ar": "ينشأ",
-    "ru": "возникать",
-    "tr": "ortaya çıkmak"
-   },
-   "ex": {
-    "ja": "問題が生ずります。",
-    "en": "A problem arises."
-   },
-   "exForm": "生ずります",
-   "rank": 4043,
-   "qa": {
-    "gen": "openai/gpt-oss-120b",
-    "judges": [
-     "qwen/qwen3.8-27b",
-     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
-    ],
-    "bt": "qwen/qwen3.8-27b",
-    "scores": [
-     5,
-     5
-    ],
-    "fixed": "openai/gpt-oss-120b",
-    "pitchAi": 1,
     "pitchSrc": "ojt"
    }
   },

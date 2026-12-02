@@ -2488,53 +2488,6 @@
    }
   },
   {
-   "word": "適する",
-   "pos": "v",
-   "kana": "てきする",
-   "romaji": "tekisuru",
-   "pitch": 3,
-   "jlpt": 3,
-   "vclass": "godan",
-   "ipa": "tekʲisɯɾɯ",
-   "gl": {
-    "vi": "phù hợp",
-    "en": "to suit",
-    "es": "ser adecuado",
-    "pt": "ser adequado",
-    "fr": "convenir",
-    "de": "passen",
-    "id": "cocok",
-    "th": "เหมาะกับ",
-    "zh": "适合",
-    "ja": "適する",
-    "ko": "적합하다",
-    "hi": "अनुकूल होना",
-    "ar": "يناسب",
-    "ru": "подходить",
-    "tr": "uygun olmak"
-   },
-   "ex": {
-    "ja": "この仕事は私に適しますか。",
-    "en": "Does this job suit me?"
-   },
-   "exForm": "適します",
-   "rank": 2793,
-   "qa": {
-    "gen": "openai/gpt-oss-120b",
-    "judges": [
-     "qwen/qwen3.8-27b",
-     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
-    ],
-    "bt": "qwen/qwen3.8-27b",
-    "scores": [
-     5,
-     5
-    ],
-    "pitchAi": 0,
-    "pitchSrc": "ojt"
-   }
-  },
-  {
    "word": "哲学",
    "pos": "n",
    "kana": "てつがく",
@@ -9884,54 +9837,6 @@
     "en": "The corner of the desk is a right angle."
    },
    "rank": 4322,
-   "qa": {
-    "gen": "openai/gpt-oss-120b",
-    "judges": [
-     "qwen/qwen3.8-27b",
-     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
-    ],
-    "bt": "qwen/qwen3.8-27b",
-    "scores": [
-     5,
-     5
-    ],
-    "fixed": "openai/gpt-oss-120b",
-    "pitchAi": 1,
-    "pitchSrc": "ojt"
-   }
-  },
-  {
-   "word": "通ずる",
-   "pos": "v",
-   "kana": "つうずる",
-   "romaji": "tsuuzuru",
-   "pitch": 0,
-   "jlpt": 2,
-   "vclass": "godan",
-   "ipa": "tsɯːzɯɾɯ",
-   "gl": {
-    "vi": "dẫn đến",
-    "en": "to lead",
-    "es": "conducir",
-    "pt": "conduzir",
-    "fr": "conduire",
-    "de": "führen",
-    "id": "mengarah",
-    "th": "นำไปสู่",
-    "zh": "通ずる",
-    "ja": "通ずる",
-    "ko": "통하다",
-    "hi": "ले जाना",
-    "ar": "يؤدي إلى",
-    "ru": "вести к",
-    "tr": "yönlendirmek"
-   },
-   "ex": {
-    "ja": "この道は駅へ通ずります。",
-    "en": "This road leads to the station."
-   },
-   "exForm": "通ずります",
-   "rank": 4330,
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
