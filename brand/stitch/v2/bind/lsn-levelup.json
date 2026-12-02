@@ -54,7 +54,8 @@
  },
  "recolor": {
   "lt:shadow-[0_2px_0_theme(colors.secondary)]": "lt:shadow-[0_2px_0_#895100]",
-  "text-[#fe9d19]": "text-[#00514d]",
+  "text-[#fe9d19]": "lt:text-[#00514d] dk:text-[#5FD0C4]",
+  "opacity-50": "opacity-70",
   "lt:text-[#bec9c7]": "lt:text-[#74817F]"
  }
 }
