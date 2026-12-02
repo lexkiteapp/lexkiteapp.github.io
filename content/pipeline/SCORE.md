@@ -18,9 +18,9 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 | Đích es | **100** | 100 | 100% | 100% | 0 |
 | Đích fr | **100** | 100 | 100% | 100% | 0 |
 | Đích ja | **100** | 100 | 100% | 100% | 0 |
-| Đích ko | **81.6** | 81.6 | 81.6% | 100% | 0 |
+| Đích ko | **82.4** | 81.6 | 82.4% | 100% | 0 |
 | Đích pt | **96.5** | 76.1 | 96.5% | 100% | 0 |
-| Ngôn ngữ đích | **95.6** | 91.5 | 0% | 100% | 0 |
+| Ngôn ngữ đích | **95.8** | 91.5 | 0% | 100% | 0 |
 
 ## Kho từ
 
@@ -176,7 +176,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 
 | Thành phần | Có / chuẩn | % | Trọng số |
 |---|---|---|---|
-| từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4) (chưa làm) | 1382 / 3000 | 46% | 30 |
+| từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4) (chưa làm) | 1454 / 3000 | 48% | 30 |
 | điểm ngữ pháp A1–B2 (chưa làm) | 170 / 165 | 100% | 10 |
 | câu điền từ (3/điểm) (chưa làm) | 510 / 495 | 100% | 15 |
 | mục Can-do (15 ngôn ngữ) (chưa làm) | 170 / 150 | 100% | 10 |

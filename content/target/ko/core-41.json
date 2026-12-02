@@ -1,0 +1,230 @@
+{
+  "v": 1,
+  "tl": "ko",
+  "variant": "ko-KR",
+  "status": "reviewed",
+  "source": {
+    "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 ko_full",
+    "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/ko/ko_full.txt",
+    "license": "CC BY-SA 4.0 (dữ liệu) – chỉ dùng thứ hạng để chọn từ; ghi công trong spec"
+  },
+  "words": [
+    {
+      "word": "야구",
+      "pos": "n",
+      "pron": "야구",
+      "romaja": "yagu",
+      "topik": 1,
+      "hanja": "野球",
+      "ipa": "jaɡu",
+      "gl": {
+        "vi": "bóng chày",
+        "en": "baseball",
+        "es": "béisbol",
+        "pt": "beisebol",
+        "fr": "baseball",
+        "de": "Baseball",
+        "id": "bisbol",
+        "th": "เบสบอล",
+        "zh": "棒球",
+        "ja": "野球",
+        "ko": "야구",
+        "hi": "बेसबॉल",
+        "ar": "البيسبول",
+        "ru": "бейсбол",
+        "tr": "beyzbol"
+      },
+      "ex": {
+        "ko": "야구를 좋아해요.",
+        "en": "I like baseball."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "spot": true
+      },
+      "rank": 8997
+    },
+    {
+      "word": "트레이",
+      "pos": "n",
+      "pron": "트레이",
+      "romaja": "teurei",
+      "topik": 3,
+      "ipa": "tʰɯɾei",
+      "gl": {
+        "vi": "khay",
+        "en": "tray",
+        "es": "bandeja",
+        "pt": "bandeja",
+        "fr": "plateau",
+        "de": "Tablett",
+        "id": "nampan",
+        "th": "ถาด",
+        "zh": "托盘",
+        "ja": "トレイ",
+        "ko": "트레이",
+        "hi": "ट्रे",
+        "ar": "صينية",
+        "ru": "поднос",
+        "tr": "tepsi"
+      },
+      "ex": {
+        "ko": "트레이에 물을 부었어요.",
+        "en": "I poured water onto the tray."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 9259
+    },
+    {
+      "word": "유대인",
+      "pos": "n",
+      "pron": "유대인",
+      "romaja": "yudaein",
+      "topik": 3,
+      "hanja": "猶太人",
+      "ipa": "judɛin",
+      "gl": {
+        "en": "Jew",
+        "ko": "유대인",
+        "vi": "người Do Thái",
+        "es": "judío",
+        "pt": "judeu",
+        "fr": "juif",
+        "de": "Jude",
+        "id": "Yahudi",
+        "th": "ยิว",
+        "zh": "犹太人",
+        "ja": "ユダヤ人",
+        "hi": "यहूदी",
+        "ar": "يهودي",
+        "ru": "еврей",
+        "tr": "Yahudi"
+      },
+      "ex": {
+        "ko": "유대인 친구가 있어요.",
+        "en": "I have a Jewish friend."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "fixed": "openai/gpt-oss-120b"
+      },
+      "rank": 10215
+    },
+    {
+      "word": "종료",
+      "pos": "n",
+      "pron": "종뇨",
+      "romaja": "jongnyo",
+      "topik": 3,
+      "hanja": "終了",
+      "ipa": "tɕoŋnjo",
+      "gl": {
+        "en": "termination; end",
+        "ko": "종료",
+        "vi": "kết thúc",
+        "es": "terminación",
+        "pt": "encerramento",
+        "fr": "fin",
+        "de": "Beendigung",
+        "id": "penghentian",
+        "th": "การสิ้นสุด",
+        "zh": "结束",
+        "ja": "終了",
+        "hi": "समाप्ति",
+        "ar": "إنهاء",
+        "ru": "завершение",
+        "tr": "sonlandırma"
+      },
+      "ex": {
+        "ko": "프로그램이 종료됐어요.",
+        "en": "The program has ended."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "fixed": "openai/gpt-oss-120b"
+      },
+      "rank": 10731
+    },
+    {
+      "word": "향수",
+      "pos": "n",
+      "pron": "향수",
+      "romaja": "hyangsu",
+      "topik": 2,
+      "hanja": "香水",
+      "ipa": "hjaŋsu",
+      "gl": {
+        "vi": "nước hoa",
+        "en": "perfume",
+        "es": "perfume",
+        "pt": "perfume",
+        "fr": "parfum",
+        "de": "Parfüm",
+        "id": "parfum",
+        "th": "น้ำหอม",
+        "zh": "香水",
+        "ja": "香水",
+        "ko": "향수",
+        "hi": "इत्र",
+        "ar": "عطر",
+        "ru": "парфюм",
+        "tr": "parfüm"
+      },
+      "ex": {
+        "ko": "그녀는 향수를 뿌렸어요.",
+        "en": "She sprayed perfume."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 11282
+    }
+  ]
+}

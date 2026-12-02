@@ -1,0 +1,98 @@
+{
+  "v": 1,
+  "tl": "ko",
+  "variant": "ko-KR",
+  "status": "reviewed",
+  "source": {
+    "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 ko_full",
+    "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/ko/ko_full.txt",
+    "license": "CC BY-SA 4.0 (dữ liệu) – chỉ dùng thứ hạng để chọn từ; ghi công trong spec"
+  },
+  "words": [
+    {
+      "word": "이미",
+      "pos": "adv",
+      "pron": "이미",
+      "romaja": "imi",
+      "topik": 1,
+      "ipa": "imi",
+      "gl": {
+        "en": "already",
+        "vi": "đã",
+        "es": "ya",
+        "pt": "já",
+        "fr": "déjà",
+        "de": "schon",
+        "id": "sudah",
+        "th": "แล้ว",
+        "zh": "已经",
+        "ja": "すでに",
+        "ko": "이미",
+        "hi": "पहले ही",
+        "ar": "بالفعل",
+        "ru": "уже",
+        "tr": "zaten"
+      },
+      "ex": {
+        "ko": "이미 끝났어요.",
+        "en": "It's already finished."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 199
+    },
+    {
+      "word": "매우",
+      "pos": "adv",
+      "pron": "매우",
+      "romaja": "maeu",
+      "topik": 1,
+      "ipa": "mɛu",
+      "gl": {
+        "en": "very",
+        "vi": "rất",
+        "es": "muy",
+        "pt": "muito",
+        "fr": "très",
+        "de": "sehr",
+        "id": "sangat",
+        "th": "มาก",
+        "zh": "非常",
+        "ja": "とても",
+        "ko": "매우",
+        "hi": "बहुत",
+        "ar": "جداً",
+        "ru": "очень",
+        "tr": "çok"
+      },
+      "ex": {
+        "ko": "매우 맛있어요.",
+        "en": "It's very delicious."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "spot": true
+      },
+      "rank": 444
+    }
+  ]
+}

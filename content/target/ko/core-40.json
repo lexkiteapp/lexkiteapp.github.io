@@ -1,0 +1,145 @@
+{
+  "v": 1,
+  "tl": "ko",
+  "variant": "ko-KR",
+  "status": "reviewed",
+  "source": {
+    "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 ko_full",
+    "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/ko/ko_full.txt",
+    "license": "CC BY-SA 4.0 (dữ liệu) – chỉ dùng thứ hạng để chọn từ; ghi công trong spec"
+  },
+  "words": [
+    {
+      "word": "긴급",
+      "pos": "n",
+      "pron": "긴급",
+      "romaja": "gingeup",
+      "topik": 2,
+      "hanja": "緊急",
+      "ipa": "kinɡɯp̚",
+      "gl": {
+        "vi": "khẩn cấp",
+        "en": "emergency",
+        "es": "emergencia",
+        "pt": "emergência",
+        "fr": "urgence",
+        "de": "Notfall",
+        "id": "darurat",
+        "th": "ฉุกเฉิน",
+        "zh": "紧急",
+        "ja": "緊急",
+        "ko": "긴급",
+        "hi": "आपातकाल",
+        "ar": "حالة طارئة",
+        "ru": "чрезвычайная ситуация",
+        "tr": "acil"
+      },
+      "ex": {
+        "ko": "긴급 상황이에요.",
+        "en": "It's an emergency."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 3698
+    },
+    {
+      "word": "남기다",
+      "pos": "v",
+      "pron": "남기다",
+      "romaja": "namgida",
+      "topik": 2,
+      "conj": "reg",
+      "ipa": "namɡida",
+      "gl": {
+        "vi": "để lại",
+        "en": "to leave (behind)",
+        "es": "dejar (algo)",
+        "pt": "deixar (algo)",
+        "fr": "laisser (quelque chose)",
+        "de": "hinterlassen",
+        "id": "meninggalkan",
+        "th": "ทิ้งไว้",
+        "zh": "留下",
+        "ja": "残す",
+        "ko": "남기다",
+        "hi": "छोड़ना",
+        "ar": "يترك",
+        "ru": "оставлять",
+        "tr": "bırakmak"
+      },
+      "ex": {
+        "ko": "편지를 남기고 떠났어요.",
+        "en": "He left a note and went away."
+      },
+      "exForm": "남기고",
+      "qa": {
+        "gen": "@cf/openai/gpt-oss-120b",
+        "judges": [
+          "gemini-3.6-flash",
+          "qwen/qwen3.8-27b"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "spot": true
+      },
+      "rank": 5648
+    },
+    {
+      "word": "다니다",
+      "pos": "v",
+      "pron": "다니다",
+      "romaja": "danida",
+      "topik": 2,
+      "conj": "reg",
+      "ipa": "tanida",
+      "gl": {
+        "vi": "đi thường xuyên",
+        "en": "to attend, to go regularly",
+        "es": "asistir, ir regularmente",
+        "pt": "frequentar",
+        "fr": "fréquenter",
+        "de": "besuchen",
+        "id": "menghadiri",
+        "th": "ไปเรียน",
+        "zh": "上学/去",
+        "ja": "通う",
+        "ko": "다니다",
+        "hi": "जाना",
+        "ar": "يذهب بانتظام",
+        "ru": "посещать",
+        "tr": "gitmek"
+      },
+      "ex": {
+        "ko": "학교에 다니고 있어요.",
+        "en": "I am attending school."
+      },
+      "exForm": "다니고",
+      "qa": {
+        "gen": "@cf/openai/gpt-oss-120b",
+        "judges": [
+          "gemini-3.6-flash",
+          "qwen/qwen3.8-27b"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 6418
+    }
+  ]
+}

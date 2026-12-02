@@ -1,0 +1,58 @@
+{
+  "v": 1,
+  "tl": "ko",
+  "variant": "ko-KR",
+  "status": "reviewed",
+  "source": {
+    "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 ko_full",
+    "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/ko/ko_full.txt",
+    "license": "CC BY-SA 4.0 (dữ liệu) – chỉ dùng thứ hạng để chọn từ; ghi công trong spec"
+  },
+  "words": [
+    {
+      "word": "뚱뚱하다",
+      "pos": "adj",
+      "pron": "뚱뚱하다",
+      "romaja": "ttungttunghada",
+      "topik": 2,
+      "conj": "하",
+      "ipa": "t͈uŋt͈uŋhada",
+      "gl": {
+        "vi": "béo; mập",
+        "en": "chubby; plump",
+        "es": "gordo; regordete",
+        "pt": "gordo; rechonchudo",
+        "fr": "potelé; rond",
+        "de": "pummelig; rundlich",
+        "id": "gemuk; gendut",
+        "th": "อ้วน; ท้วม",
+        "zh": "胖乎乎的；丰满的",
+        "ja": "ぽっちゃりした",
+        "ko": "뚱뚱하다",
+        "hi": "मोटा; गोल-मटोल",
+        "ar": "سمين؛ ممتلئ",
+        "ru": "полный; пухлый",
+        "tr": "şişman; tombul"
+      },
+      "ex": {
+        "ko": "그 고양이는 뚱뚱하고 귀여워요.",
+        "en": "The cat is chubby and cute."
+      },
+      "exForm": "뚱뚱하고",
+      "qa": {
+        "gen": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+        "judges": [
+          "@cf/openai/gpt-oss-120b",
+          "qwen/qwen3.8-27b"
+        ],
+        "bt": "openai/gpt-oss-120b",
+        "scores": [
+          5,
+          5
+        ],
+        "spot": true
+      },
+      "rank": 33039
+    }
+  ]
+}

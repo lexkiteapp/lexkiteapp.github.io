@@ -1,0 +1,315 @@
+{
+  "v": 1,
+  "tl": "ko",
+  "variant": "ko-KR",
+  "status": "reviewed",
+  "source": {
+    "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 ko_full",
+    "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/ko/ko_full.txt",
+    "license": "CC BY-SA 4.0 (dữ liệu) – chỉ dùng thứ hạng để chọn từ; ghi công trong spec"
+  },
+  "words": [
+    {
+      "word": "결국",
+      "pos": "adv",
+      "pron": "결국",
+      "romaja": "gyeolguk",
+      "topik": 2,
+      "ipa": "kjʌlɡuk̚",
+      "gl": {
+        "vi": "cuối cùng",
+        "en": "in the end",
+        "es": "al final",
+        "pt": "no final",
+        "fr": "enfin",
+        "de": "schließlich",
+        "id": "akhirnya",
+        "th": "ในที่สุด",
+        "zh": "最终",
+        "ja": "結局",
+        "ko": "결국",
+        "hi": "अंत में",
+        "ar": "في النهاية",
+        "ru": "в конце концов",
+        "tr": "sonunda"
+      },
+      "ex": {
+        "ko": "결국 우리는 늦었어요.",
+        "en": "In the end we were late."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 577
+    },
+    {
+      "word": "몰래",
+      "pos": "adv",
+      "pron": "몰래",
+      "romaja": "mollae",
+      "topik": 3,
+      "ipa": "mollɛ",
+      "gl": {
+        "vi": "lén",
+        "en": "secretly",
+        "es": "secretamente",
+        "pt": "secretamente",
+        "fr": "secrètement",
+        "de": "heimlich",
+        "id": "diam-diam",
+        "th": "ลับๆ",
+        "zh": "偷偷",
+        "ja": "こっそり",
+        "ko": "몰래",
+        "hi": "गुप्त रूप से",
+        "ar": "سراً",
+        "ru": "тайно",
+        "tr": "gizlice"
+      },
+      "ex": {
+        "ko": "몰래 들어갔어요.",
+        "en": "I entered secretly."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 1495
+    },
+    {
+      "word": "이틀",
+      "pos": "n",
+      "pron": "이틀",
+      "romaja": "iteul",
+      "topik": 1,
+      "ipa": "itʰɯl",
+      "gl": {
+        "vi": "hai ngày",
+        "en": "two days",
+        "es": "dos días",
+        "pt": "dois dias",
+        "fr": "deux jours",
+        "de": "zwei Tage",
+        "id": "dua hari",
+        "th": "สองวัน",
+        "zh": "两天",
+        "ja": "二日間",
+        "ko": "이틀",
+        "hi": "दो दिन",
+        "ar": "يومان",
+        "ru": "два дня",
+        "tr": "iki gün"
+      },
+      "ex": {
+        "ko": "이틀 뒤에 만나요.",
+        "en": "Let's meet in two days."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 2751
+    },
+    {
+      "word": "살아남다",
+      "pos": "v",
+      "pron": "사라남따",
+      "romaja": "saranamda",
+      "topik": 3,
+      "conj": "reg",
+      "ipa": "saɾanamt͈a",
+      "gl": {
+        "vi": "sống sót",
+        "en": "to survive",
+        "es": "sobrevivido",
+        "pt": "sobrevivido",
+        "fr": "survécu",
+        "de": "überlebt",
+        "id": "selamat",
+        "th": "รอดชีวิต",
+        "zh": "幸存的",
+        "ja": "生き残った",
+        "ko": "살아남다",
+        "hi": "बचा हुआ",
+        "ar": "ناجٍ",
+        "ru": "выживший",
+        "tr": "hayatta kalan"
+      },
+      "ex": {
+        "ko": "그는 살아남은 사람 중 하나예요.",
+        "en": "He is one of the survivors."
+      },
+      "exForm": "살아남은",
+      "qa": {
+        "gen": "@cf/openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "fixed": "openai/gpt-oss-120b"
+      },
+      "rank": 8126
+    },
+    {
+      "word": "가르치다",
+      "pos": "v",
+      "pron": "가르치다",
+      "romaja": "gareuchida",
+      "topik": 2,
+      "conj": "reg",
+      "ipa": "kaɾɯtɕʰida",
+      "gl": {
+        "vi": "dạy",
+        "en": "to teach",
+        "es": "enseñar",
+        "pt": "ensinar",
+        "fr": "enseigner",
+        "de": "unterrichten",
+        "id": "mengajar",
+        "th": "สอน",
+        "zh": "教",
+        "ja": "教える",
+        "ko": "가르치다",
+        "hi": "सिखाना",
+        "ar": "يُدرّس",
+        "ru": "учить",
+        "tr": "öğretmek"
+      },
+      "ex": {
+        "ko": "선생님은 학생들에게 한국어를 가르치고 있어요.",
+        "en": "The teacher is teaching Korean to the students."
+      },
+      "exForm": "가르치고",
+      "qa": {
+        "gen": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+        "judges": [
+          "openai/gpt-oss-120b",
+          "qwen/qwen3.8-27b"
+        ],
+        "bt": "openai/gpt-oss-120b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 9724
+    },
+    {
+      "word": "정도",
+      "pos": "n",
+      "pron": "정도",
+      "romaja": "jeongdo",
+      "topik": 2,
+      "ipa": "tɕʌŋdo",
+      "gl": {
+        "vi": "mức độ, khoảng",
+        "en": "degree, extent; about",
+        "es": "grado",
+        "pt": "grau",
+        "fr": "degré",
+        "de": "Grad",
+        "id": "derajat",
+        "th": "ระดับ",
+        "zh": "程度",
+        "ja": "程度",
+        "ko": "정도",
+        "hi": "डिग्री",
+        "ar": "درجة",
+        "ru": "степень",
+        "tr": "derece"
+      },
+      "ex": {
+        "ko": "이 정도면 충분해요.",
+        "en": "This much is enough."
+      },
+      "exForm": "정도면",
+      "qa": {
+        "gen": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+        "judges": [
+          "openai/gpt-oss-120b",
+          "qwen/qwen3.8-27b"
+        ],
+        "bt": "openai/gpt-oss-120b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 9992
+    },
+    {
+      "word": "지켜보다",
+      "pos": "v",
+      "pron": "지켜보다",
+      "romaja": "jikyeoboda",
+      "topik": 3,
+      "conj": "reg",
+      "ipa": "tɕikʰjʌboda",
+      "gl": {
+        "vi": "theo dõi",
+        "en": "to watch over",
+        "es": "vigilar",
+        "pt": "vigiar",
+        "fr": "surveiller",
+        "de": "beobachten",
+        "id": "mengawasi",
+        "th": "เฝ้าดู",
+        "zh": "守望",
+        "ja": "見守る",
+        "ko": "지켜보다",
+        "hi": "देखना",
+        "ar": "يراقب",
+        "ru": "наблюдать",
+        "tr": "gözlemlemek"
+      },
+      "ex": {
+        "ko": "그를 지켜봐요.",
+        "en": "I watch over him."
+      },
+      "exForm": "지켜봐요",
+      "qa": {
+        "gen": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+        "judges": [
+          "openai/gpt-oss-120b",
+          "qwen/qwen3.8-27b"
+        ],
+        "bt": "openai/gpt-oss-120b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 10035
+    }
+  ]
+}
