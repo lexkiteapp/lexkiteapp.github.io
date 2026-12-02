@@ -147,6 +147,7 @@ if (REG.todo && Object.keys(REG.todo).length) console.log('⚠ lexicon-expand vi
   // L1 vi sai nghĩa khoá (idol "thần tượng", bequest "di chúc"): vi chỉ 1 nguồn → trượt; vi không qua trắc nghiệm nghĩa → trượt
   ok(gateEntry({ ...base(), qa: { ...base().qa, viSrc: ['a'] } }).why.some(x => /2 nguồn/.test(x)) && gateEntry({ ...base(), qa: { ...base().qa, viSrc: ['b', 'c'] } }).why.some(x => /cần Wiktionary/.test(x)), 'L1: vi 1 nguồn / chỉ AI đồng thuận (expel "trục xuất") → trượt');
   // 31/10 phễu 600 (rớt vi 178): Wiktionary tiếng Việt = nguồn người viết thứ hai (wv) – vẫn cần ≥ 2 nguồn + trắc nghiệm 3/3 + không bị AI phản bác
+  ok(gateEntry({ ...base(), qa: { ...base().qa, viSrc: ['a', 'b', 'c'] } }).ok && !gateEntry({ ...base(), qa: { ...base().qa, viSrc: ['a', 'b'] } }).ok, 'L1: làn vi-AI3 – CẢ 3 họ AI trùng = đạt; 2 họ AI = trượt');
   ok(gateEntry({ ...base(), qa: { ...base().qa, viSrc: ['wv', 'a'] } }).ok && gateEntry({ ...base(), qa: { ...base().qa, viSrc: ['wv'] } }).why.some(x => /2 nguồn/.test(x)), 'L1: vi Wiktionary tiếng Việt + 1 AI = đạt; 1 nguồn = trượt');
   { const r = viAgreeSources({ wk: [], wv: ['bóc vỏ', 'gọt vỏ', 'lột'], a: 'bóc vỏ', b: 'lột vỏ', c: '' }); ok(r.length === 1 && r[0].v === 'bóc vỏ' && r[0].src.join() === 'wv,a', 'viAgreeSources: wv + AI trùng → phương án (peel#v "bóc vỏ")');
     ok(!viContested({ v: 'bóc vỏ', src: ['wv', 'a', 'b'] }, { a: 'bóc vỏ', b: 'bóc vỏ', c: 'lột' }) && viContested({ v: 'gọt', src: ['wv', 'a'] }, { a: 'gọt', b: 'bóc vỏ', c: 'lột vỏ' }), 'viContested: wv là người viết – không tính phiếu ủng hộ AI; AI họ khác phản bác vẫn chặn'); }
@@ -509,7 +510,7 @@ ok(fs.readFileSync(new URL('../../.github/workflows/lexicon-expand.yml', import.
   ok(humanSrc(e, {}, ['chạy'], null).vi === 1 && humanSrc(e, { vi: [{ w: 'chạy' }] }, null, null).vi === 1 && humanSrc(e, {}, [], null).vi === 0, 'humanSrc: vi Wiktionary vi / en; không có = 0');
   ok(JSON.stringify(humanSrc(e, { err: true }, [], null)) === '{"vi":1,"ex":2}', 'humanSrc: kaikki lỗi mạng = không lọc (hạ tầng)');
   const job = fs.readFileSync(path.join(ROOT, 'scripts/lexicon/expand/job.mjs'), 'utf8');
-  ok(/no-prefilter/.test(job) && /if \(!h\.vi\) stat\.pre\.noVi\+\+; else if \(h\.ex < 2\) stat\.pre\.noEx\+\+; else keep\.push\(e\)/.test(job) && /pool = mixPool\(rtK, frK, N, share\)/.test(job) && /pre: stat\.pre/.test(job), 'job.mjs: lọc trước AI nối vào chọn mục + báo cáo'); }
+  ok(/no-prefilter/.test(job) && /if \(!h\.vi && !VI_AI3\) stat\.pre\.noVi\+\+; else if \(h\.ex < 2\) stat\.pre\.noEx\+\+; else keep\.push\(e\)/.test(job) && /pool = mixPool\(rtK, frK, N, share\)/.test(job) && /pre: stat\.pre/.test(job), 'job.mjs: lọc trước AI nối vào chọn mục + báo cáo'); }
 // 08/11 xuất trong ngày: lô riêng mỗi lượt (plan → --batch <ngày>-r<số lượt>), soát/xuất mọi lô chờ đã khép trừ lô của chính lượt; concurrency không huỷ (lượt trước đã khép)
 { const wf = fs.readFileSync(path.join(ROOT, '.github/workflows/lexicon-expand.yml'), 'utf8');
   ok(/batch=\$\(date -u \+%Y%m%d\)-r\$\{\{ github\.run_number \}\}/.test(wf) && /EXTRA\+=\(--batch "\$\{\{ needs\.plan\.outputs\.batch \}\}"\)/.test(wf) && /\[ "\$B" = "\$CUR" \] && continue/.test(wf) && /cancel-in-progress: false/.test(wf), 'workflow: lô riêng mỗi lượt + xuất lô đã khép trong ngày'); }

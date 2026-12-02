@@ -23,6 +23,7 @@ on:
       force: { description: 'Bỏ cổng «lượt gần rỗng» ở bước plan (1 = chạy dù last-run báo < EMPTY_RUN mục); soát/mẫu cố định không bị cổng', default: '0' }
       rescue: { description: 'Rescue hàng duyệt theo lớp lỗi, cổng KHÔNG đổi (13/11): wd:300 = 300 mục rớt vi/ví dụ có nhãn Wikidata-vi · rewrite:300 = rớt nghĩa/def/ví dụ → viết lại qua AI; pilot nhỏ trước, đo yieldRetry, rồi nâng số', default: '' }
       retry_share: { description: 'Phần N dành cho mục làm lại (mặc định 0.25; rescue pilot đặt 1)', default: '' }
+      vi_ai3: { description: 'Làn vi-AI3 (02/12): 1 = nghĩa vi thiếu nguồn người viết vào làn AI – nhận khi CẢ 3 họ AI trùng + trắc nghiệm nghĩa 3/3 + từ điển Việt + dịch ngược; cổng khác không đổi', default: '0' }
       words: { description: 'Mẫu pilot CỐ ĐỊNH (vd content/lexicon/expand/pilot/hard.json): chỉ xử lý các từ đó, chấm tự động (grade.mjs), KHÔNG ghi repo', default: '' }
 permissions:
   contents: write
@@ -142,6 +143,7 @@ jobs:
           GROQ_POOL: ${{ secrets.GROQ_POOL }}
           CF_ACCOUNT_1: ${{ secrets.CF_ACCOUNT_ID }}
           VIMG_POOL_SKIP: '0'
+          LX_VI_AI3: ${{ github.event.inputs.vi_ai3 || vars.LX_VI_AI3 || '0' }}   # làn vi-AI3 (02/12)
           VIMG_CF_USE_CF2: '0'   # tài khoản 2 thuộc script-bank/news-auto (workers_ai_b độc quyền) – lexicon chỉ dùng kho
         # LEASE_AI_B_NEURONS đặt NGAY trong lệnh: bước thuê ghi LEASE_AI_B_NEURONS=0 vào GITHUB_ENV (đè env của bước)
         # biến repo so TRONG bash: biểu thức GitHub coi '' == '0' (26/10) – dispatch thắng biến repo
