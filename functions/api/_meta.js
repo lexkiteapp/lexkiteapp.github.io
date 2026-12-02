@@ -31,7 +31,8 @@ export function metaClient(env, { token = '', host = 'fb', fetcher = fetch, onCa
   const mc = async (m, p, params, o = {}) => {
     const url = new URL(o.url || `${base}/${ver}/${p}`), headers = { Authorization: 'Bearer ' + tok, Accept: 'application/json', ...(o.headers || {}) };
     let body;
-    if (m === 'GET') { for (const [k, v] of Object.entries(params || {})) if (v != null) url.searchParams.set(k, String(v)); }
+    if (o.body != null) body = o.body; // byte thô (rupload) – đúng header do người gọi đặt
+    else if (m === 'GET') { for (const [k, v] of Object.entries(params || {})) if (v != null) url.searchParams.set(k, String(v)); }
     else { const f = new URLSearchParams(); for (const [k, v] of Object.entries(params || {})) if (v != null && v !== '') f.set(k, String(v)); body = f.toString(); headers['Content-Type'] = 'application/x-www-form-urlencoded'; }
     const ctl = new AbortController(), timer = setTimeout(() => ctl.abort(), TIMEOUT);
     let st = 502, text = '';
@@ -65,15 +66,18 @@ export async function tokenHealth(mc, pageId, now = Date.now()) {
 /** Chi tiết lỗi Graph/rupload để chẩn đoán (≤ 60 ký tự, không chứa token): debug_info.type/message của rupload hoặc error.error_subcode/message. */
 export const metaDetail = r => { const d = (r && r.data) || {}, e = d.error || {}, di = d.debug_info || {}; return String([di.type, di.message, e.error_subcode, e.type, e.message].filter(Boolean).join(' ').replace(/(access_token|EAA\w+)[^\s]*/g, '[x]')).replace(/\s+/g, ' ').slice(0, 160); };
 
-/** Reel Facebook Page qua Reels API (3 lượt): start → rupload (Meta tự tải file_url) → finish (PUBLISHED, hoặc SCHEDULED nếu at ≥ now + 15 phút).
+/** Reel Facebook Page qua Reels API (3 lượt): start → rupload (đẩy byte trực tiếp, hoặc Meta tự tải file_url) → finish (PUBLISHED, hoặc SCHEDULED nếu at ≥ now + 15 phút).
  * Trả { video_id, scheduled, permalink } hoặc ném lỗi { meta: true, kind, code, step }. onStart(video_id) lưu id NGAY sau bước 1 (chống trùng khi lượt chết giữa chừng). */
-export async function fbReel(mc, pageId, { file_url, description, title, at = 0, now = Date.now(), video_id = '', onStart = null }) {
+export async function fbReel(mc, pageId, { file_url, bytes = null, description, title, at = 0, now = Date.now(), video_id = '', onStart = null }) {
   const page = String(pageId), err = (r, step) => Object.assign(new Error('meta'), { meta: true, kind: r.kind, code: r.code || String(r.status), step, detail: metaDetail(r) });
   if (!video_id) {
     const s = await mc('POST', `${page}/video_reels`, { upload_phase: 'start' }); const vid = String((s.data && s.data.video_id) || '');
     if (s.status >= 400 || !ID.test(vid)) throw err(s, 'start');
     video_id = vid; if (onStart) await onStart(vid);
-    const u = await mc('POST', '', null, { url: `${RUPLOAD}/${mc.ver}/${vid}`, headers: { file_url } });
+    // có byte → ĐẨY thẳng lên rupload (Meta không phải tự kéo URL: lỗi FileUrlProcessingError khi nguồn là Drive qua Pages); không có → Meta kéo file_url như cũ
+    const u = bytes && bytes.byteLength
+      ? await mc('POST', '', null, { url: `${RUPLOAD}/${mc.ver}/${vid}`, headers: { Authorization: 'OAuth ' + mc.tok(), offset: '0', file_size: String(bytes.byteLength), 'Content-Type': 'application/octet-stream' }, body: bytes })
+      : await mc('POST', '', null, { url: `${RUPLOAD}/${mc.ver}/${vid}`, headers: { file_url } });
     if (u.status >= 400) throw err(u, 'upload');
   }
   const sched = at >= now + 15 * 60e3;
