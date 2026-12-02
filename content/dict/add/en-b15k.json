@@ -1,0 +1,752 @@
+{
+ "awkward": {
+  "mis": [
+   {
+    "w": "I felt awkwardly when she asked me.",
+    "r": "I felt awkward when she asked me.",
+    "why": "After a linking verb like feel, use the adjective awkward, not the adverb."
+   },
+   {
+    "w": "The box is awkward to carry it.",
+    "r": "The box is awkward to carry.",
+    "why": "After an adjective plus to-infinitive, the object is already the subject, so do not repeat it."
+   }
+  ],
+  "u": "Awkward covers three ideas: socially uncomfortable (an awkward pause), physically hard to handle (an awkward corner), and clumsy in movement. It describes the situation or object, while embarrassed describes the person feeling it. People say a conversation is awkward when nobody knows what to say. The adverb is awkwardly, used for movement or speech: he laughed awkwardly."
+ },
+ "beneficiary": {
+  "mis": [
+   {
+    "w": "She is the beneficiary from the will.",
+    "r": "She is the beneficiary of the will.",
+    "why": "Beneficiary takes of before the document or thing that gives the benefit."
+   },
+   {
+    "w": "He is a beneficiar of the fund.",
+    "r": "He is a beneficiary of the fund.",
+    "why": "The noun ends in -ary; the common misspelling drops the final -y."
+   }
+  ],
+  "u": "A beneficiary is someone who gains from a will, insurance policy, trust or law, so you hear it mostly in legal and financial writing. It also works more broadly: small farmers were the main beneficiaries of the new subsidy. Unlike heir, which suggests inheritance from a family member, beneficiary can be anyone named to receive money or advantage. The plural is beneficiaries."
+ },
+ "blast": {
+  "mis": [
+   {
+    "w": "The bomb blasted killed two people.",
+    "r": "The bomb blast killed two people.",
+    "why": "In bomb blast the noun blast is needed; blasted is a verb form."
+   },
+   {
+    "w": "We had a blast on the party.",
+    "r": "We had a blast at the party.",
+    "why": "Use at with an event: have a blast at a party."
+   }
+  ],
+  "u": "As a noun, blast means a sudden explosion or a strong rush of air, heat or sound: a bomb blast, a blast of cold air. In informal speech, have a blast means to have a wonderful time. The verb blast also means to criticise harshly or to play music very loudly. Compared with explosion, blast stresses the force and shock wave rather than the event itself."
+ },
+ "bold": {
+  "mis": [
+   {
+    "w": "She made a bold to change careers.",
+    "r": "She made a bold move to change careers.",
+    "why": "Bold is an adjective and needs a noun such as move or decision after it."
+   },
+   {
+    "w": "He spoke boldness in the meeting.",
+    "r": "He spoke boldly in the meeting.",
+    "why": "After a verb you need the adverb boldly; boldness is a noun."
+   }
+  ],
+  "u": "Bold praises confidence and willingness to take risks: a bold strategy, a bold claim. With colours, patterns or design it means strong and eye-catching. It is usually positive, though a bold remark can also sound rude if it is too direct. In printing, bold or bold type means thick, dark letters. Unlike brave, bold does not always involve physical danger."
+ },
+ "buffer": {
+  "mis": [
+   {
+    "w": "Savings are a buffer for unexpected costs.",
+    "r": "Savings are a buffer against unexpected costs.",
+    "why": "Use buffer against for the danger you are protected from, or between for two sides."
+   },
+   {
+    "w": "The buffers zone protects the border.",
+    "r": "The buffer zone protects the border.",
+    "why": "In a noun compound the first noun stays singular: buffer zone."
+   }
+  ],
+  "u": "A buffer is something that absorbs a shock or keeps two things apart, such as a buffer zone between two armies or a cash buffer against bad times. The sense is protective and often financial or political. In computing, a buffer is temporary storage, which is why video can be buffering. Cushion is similar but softer and more everyday; buffer sounds more technical."
+ },
+ "casualty": {
+  "mis": [
+   {
+    "w": "There were many casualty in the accident.",
+    "r": "There were many casualties in the accident.",
+    "why": "Casualty is countable; use the plural casualties after many."
+   },
+   {
+    "w": "He is a casualty by the new law.",
+    "r": "He is a casualty of the new law.",
+    "why": "Casualty is followed by of, not by, to name what caused the harm."
+   }
+  ],
+  "u": "A casualty is a person killed or injured in a war or accident, usually used in the plural: the army reported heavy casualties. It is also used figuratively for anything damaged by an event, such as a company that is a casualty of the recession. In British English, casualty can mean the hospital emergency department. Victim stresses suffering; casualty is more neutral and statistical."
+ },
+ "certainty": {
+  "mis": [
+   {
+    "w": "I can say it with certain.",
+    "r": "I can say it with certainty.",
+    "why": "After the preposition with, use the noun certainty, not the adjective certain."
+   },
+   {
+    "w": "I am certainty that he will come.",
+    "r": "I am certain that he will come.",
+    "why": "After be use the adjective certain; certainty is a noun."
+   }
+  ],
+  "u": "Certainty is the state of being completely sure, or something that is sure to happen. It often appears in negatives: there is no certainty that the deal will close. Say with certainty when you state a fact firmly, and a near certainty when something is almost sure. The adjective is certain, and it is usually uncountable when it means confidence, but a certainty can be countable when it means a sure thing."
+ },
+ "charter": {
+  "mis": [
+   {
+    "w": "The city charted a boat for the tour.",
+    "r": "The city chartered a boat for the tour.",
+    "why": "To hire a vehicle is charter; chart means to map or plan."
+   },
+   {
+    "w": "We booked a charter for flight.",
+    "r": "We booked a charter flight.",
+    "why": "Charter works directly before flight as a noun modifier, with no for."
+   }
+  ],
+  "u": "As a noun, charter is a formal document that grants rights or sets out the aims of a body, such as the UN Charter or a company charter. It can also mean a permission from a ruler, as in a royal charter. As a verb it means to hire a plane, boat or bus for private use, so a charter flight is booked by a group instead of sold seat by seat."
+ },
+ "clarity": {
+  "mis": [
+   {
+    "w": "The report needs more clarities.",
+    "r": "The report needs more clarity.",
+    "why": "Clarity is uncountable, so it has no plural."
+   },
+   {
+    "w": "Please explain it with more clear.",
+    "r": "Please explain it with more clarity.",
+    "why": "After more or with use the noun clarity, not the adjective clear."
+   }
+  ],
+  "u": "Clarity is the quality of being easy to understand, see or think about: clarity of expression, a photo with great clarity. Business writers use it for goals and instructions, as in we need clarity on the deadline. It is uncountable and formal; in daily speech people say clear instead. Phrases such as for the sake of clarity introduce a rewording or a simplification."
+ },
+ "commander": {
+  "mis": [
+   {
+    "w": "He is a commander of army.",
+    "r": "He is a commander in the army.",
+    "why": "Use in the army with the article."
+   },
+   {
+    "w": "He commanders the unit.",
+    "r": "He commands the unit.",
+    "why": "The verb is command; commander is only the person noun."
+   }
+  ],
+  "u": "A commander is the officer in charge of a military unit, ship or operation. Specific ranks exist too, such as wing commander in the air force. The phrase commander in chief means the person with supreme authority over the armed forces, often the president. Outside the military it is rare and sounds dramatic. The verb is command, with the noun command meaning authority or an order."
+ },
+ "commentator": {
+  "mis": [
+   {
+    "w": "He is a commentary on TV.",
+    "r": "He is a commentator on TV.",
+    "why": "Commentary is the comments; commentator is the person."
+   },
+   {
+    "w": "She is a sport commentator.",
+    "r": "She is a sports commentator.",
+    "why": "The usual compound is sports commentator, with sports in the plural form."
+   }
+  ],
+  "u": "A commentator is a person who describes live events, as in football commentary, or gives expert opinions on news and politics. Sports commentators speak while the action happens, while political commentators analyse afterwards. Pundit is close but suggests a recognised expert and sometimes sounds ironic. The related verb is comment, the noun commentary means the description, and a comment is a single remark."
+ },
+ "commissioner": {
+  "mis": [
+   {
+    "w": "He is the commisioner of police.",
+    "r": "He is the commissioner of police.",
+    "why": "The word has two s and two m's in the middle: commissioner."
+   },
+   {
+    "w": "She is a commissioner on the European Union.",
+    "r": "She is a commissioner of the European Union.",
+    "why": "Use of for the body or office, not on or by."
+   }
+  ],
+  "u": "A commissioner is an official appointed to head a government department or to oversee a particular area of public life. Titles include police commissioner and, in the EU, trade commissioner. In sports a commissioner runs a league. It is a formal job title, so it is capitalised before a name: Commissioner Lee. The verb commission means to order or authorise something, such as a report or painting."
+ },
+ "confrontation": {
+  "mis": [
+   {
+    "w": "They had a confrontation to each other.",
+    "r": "They had a confrontation with each other.",
+    "why": "Confrontation is followed by with, not to."
+   },
+   {
+    "w": "He confrontation his boss yesterday.",
+    "r": "He confronted his boss yesterday.",
+    "why": "Confrontation is a noun; the verb is confront."
+   }
+  ],
+  "u": "A confrontation is an open, often angry meeting between people or groups with opposing views, sometimes close to a fight. It can be verbal, political or military: a confrontation between police and protesters. Because it implies tension, people avoid confrontation at work. A disagreement can be calm, while a confrontation usually is not. The verb confront means to face a person or problem directly."
+ },
+ "constitutional": {
+  "mis": [
+   {
+    "w": "The constitutional of Vietnam is old.",
+    "r": "The constitution of Vietnam is old.",
+    "why": "Constitutional is an adjective; the noun you need is constitution."
+   },
+   {
+    "w": "This is against the constitutional.",
+    "r": "This is against the constitution.",
+    "why": "After the, use a noun. Constitutional cannot stand alone as a noun."
+   }
+  ],
+  "u": "Constitutional describes anything connected with a country's constitution, the basic laws that set up its government: a constitutional right, a constitutional court. A constitutional monarchy is one where the ruler's power is limited by law. It is not the same as legal, which is broader; something can be legal but not constitutional. The noun is constitution, and unconstitutional means against it."
+ },
+ "contributor": {
+  "mis": [
+   {
+    "w": "Smoking is a contributor of lung disease.",
+    "r": "Smoking is a contributor to lung disease.",
+    "why": "Contributor takes to for what is being helped or caused."
+   },
+   {
+    "w": "He is a contribution to the magazine.",
+    "r": "He is a contributor to the magazine.",
+    "why": "A person is a contributor; a contribution is the thing given."
+   }
+  ],
+  "u": "A contributor is a person who gives money, ideas, articles or effort to something, such as a regular contributor to a magazine. It can also be a thing that helps cause a result, especially a problem: traffic is a major contributor to air pollution. It is followed by to. Donor is narrower and mostly for money or organs; contributor is wider and covers writing and causes too."
+ },
+ "conviction": {
+  "mis": [
+   {
+    "w": "He has a conviction of theft.",
+    "r": "He has a conviction for theft.",
+    "why": "The noun conviction takes for plus the crime, while the verb convict takes of."
+   },
+   {
+    "w": "He was convicted for murder.",
+    "r": "He was convicted of murder.",
+    "why": "Convict is followed by of, not for, to name the crime."
+   }
+  ],
+  "u": "Conviction has two main meanings. One is a firm belief or principle: he spoke with great conviction, or people with strong political convictions. The other is a legal decision that someone is guilty of a crime, as in a conviction for fraud. A previous conviction means an earlier guilty verdict. The related verb is convict, with of before the crime, and a person who is found guilty is a convict."
+ },
+ "cooperative": {
+  "mis": [
+   {
+    "w": "He is very cooperate with the police.",
+    "r": "He is very cooperative with the police.",
+    "why": "Cooperate is a verb; the adjective is cooperative."
+   },
+   {
+    "w": "They are cooperative to us.",
+    "r": "They are cooperative with us.",
+    "why": "Use cooperative with, not to, for the person you work with."
+   }
+  ],
+  "u": "As an adjective, cooperative means willing to help and work with others: a cooperative witness. It can also describe an organisation owned and run by its members, such as a cooperative bank. As a noun, a cooperative is a business of that kind, such as a farmers' cooperative. Both cooperative and co-operative are seen; American usage prefers the first form. Use with after it."
+ },
+ "copper": {
+  "mis": [
+   {
+    "w": "Copper are used for wires.",
+    "r": "Copper is used for wires.",
+    "why": "Copper is an uncountable material, so it takes a singular verb."
+   },
+   {
+    "w": "I need a copper for the wires.",
+    "r": "I need some copper for the wires.",
+    "why": "With uncountable materials use some or a piece of, not a."
+   }
+  ],
+  "u": "Copper is a reddish-brown metal that conducts heat and electricity well, so it is used in wires, pipes and electronics. As a material it is uncountable: some copper, a piece of copper. It is also the colour reddish brown, and in British slang a copper is a police officer. Bronze and brass are different, as they are alloys that contain copper."
+ },
+ "counterpart": {
+  "mis": [
+   {
+    "w": "He met his counterpart of France.",
+    "r": "He met his counterpart in France.",
+    "why": "Counterpart is followed by in or from a place, not of."
+   },
+   {
+    "w": "She met her counterpart from the French.",
+    "r": "She met her French counterpart.",
+    "why": "Use the adjective French before counterpart, not from the French."
+   }
+  ],
+  "u": "Counterpart means a person or thing that has the same position or function in a different place, group or system: the prime minister spoke with his Canadian counterpart. It is neutral and slightly formal, common in news and business. A counterpart is not an opponent; it simply does the matching job. In contracts it can also mean one of two copies of a document."
+ },
+ "declaration": {
+  "mis": [
+   {
+    "w": "The country made a declaration independence.",
+    "r": "The country made a declaration of independence.",
+    "why": "The noun declaration needs of before what is declared."
+   },
+   {
+    "w": "I have nothing to declaration.",
+    "r": "I have nothing to declare.",
+    "why": "After to use the verb declare, not the noun."
+   }
+  ],
+  "u": "A declaration is a formal or public statement, such as the Declaration of Independence or a declaration of war. It is also a form where you state information to officials, for example a customs declaration or a tax declaration. It sounds official, more than statement. The verb is declare, the adjective is declared, and the plural is declarations."
+ },
+ "deliberate": {
+  "mis": [
+   {
+    "w": "She did it deliberate.",
+    "r": "She did it deliberately.",
+    "why": "After a verb or object, use the adverb deliberately, not the adjective."
+   },
+   {
+    "w": "The deliberate was a surprise.",
+    "r": "The deliberate decision was a surprise.",
+    "why": "Deliberate is an adjective and needs a noun after it."
+   }
+  ],
+  "u": "Deliberate as an adjective means done on purpose and carefully planned: a deliberate insult, a deliberate delay. It can also describe slow, careful movement or speech: she walked with deliberate steps. The adverb is deliberately. Note that the verb deliberate, meaning to think carefully, is pronounced with a clear -ate sound, /dɪˈlɪbəreɪt/, unlike the adjective."
+ },
+ "denominate": {
+  "mis": [
+   {
+    "w": "The loan is denominated by dollars.",
+    "r": "The loan is denominated in dollars.",
+    "why": "Use in with the currency a value is expressed in."
+   },
+   {
+    "w": "Prices are denominate in euros.",
+    "r": "Prices are denominated in euros.",
+    "why": "The passive needs the past participle denominated."
+   }
+  ],
+  "u": "To denominate is to state or fix a value in a certain currency or unit, nearly always in the passive: a loan denominated in dollars. It belongs to finance and law, so it is rare in everyday talk. The noun is denomination, meaning the face value of a coin or note, or a religious group. Say is priced in or quoted in for ordinary speech."
+ },
+ "denounce": {
+  "mis": [
+   {
+    "w": "The minister denounced about the plan.",
+    "r": "The minister denounced the plan.",
+    "why": "Denounce is a transitive verb, so it takes a direct object without about."
+   },
+   {
+    "w": "He was denounced to be a spy.",
+    "r": "He was denounced as a spy.",
+    "why": "Use as to say what someone is accused of being."
+   }
+  ],
+  "u": "To denounce is to criticise something or someone strongly in public, saying that it is wrong or evil: leaders denounced the attack. It is stronger and more formal than criticise, and close to condemn. It can also mean to report someone to the authorities. A person is denounced as something, such as a traitor. The noun is denunciation."
+ },
+ "disastrous": {
+  "mis": [
+   {
+    "w": "The result was disaster.",
+    "r": "The result was disastrous.",
+    "why": "After was use the adjective disastrous to describe it; disaster is the noun."
+   },
+   {
+    "w": "It was a disasterous decision.",
+    "r": "It was a disastrous decision.",
+    "why": "The adjective drops the e: disastrous, not disasterous."
+   }
+  ],
+  "u": "Disastrous describes something that causes great damage, failure or suffering: a disastrous harvest, a disastrous mistake. It is stronger than bad and is used for results rather than for people. In daily speech it can be mildly exaggerated, as in the party was a disaster. The adverb is disastrously. A common pattern is prove disastrous, or have disastrous consequences for something."
+ },
+ "disclose": {
+  "mis": [
+   {
+    "w": "The firm did not disclose me the price.",
+    "r": "The firm did not disclose the price to me.",
+    "why": "Disclose takes the thing directly and uses to for the person told."
+   },
+   {
+    "w": "He disclosed about his illness.",
+    "r": "He disclosed his illness.",
+    "why": "Disclose is transitive and does not take about."
+   }
+  ],
+  "u": "To disclose is to make something known, especially information that was private or secret: the bank must disclose its fees. It is formal and common in law, finance and news, where reveal is more dramatic. You disclose something to someone. Companies disclose profits, and people disclose conflicts of interest. The noun is disclosure, and the opposite is conceal."
+ },
+ "disclosure": {
+  "mis": [
+   {
+    "w": "The firm made a disclose of its profits.",
+    "r": "The firm made a disclosure of its profits.",
+    "why": "Disclose is a verb; the noun after a is disclosure."
+   },
+   {
+    "w": "There were many disclosure in the report.",
+    "r": "There were many disclosures in the report.",
+    "why": "When it means separate revelations, disclosure is countable."
+   }
+  ],
+  "u": "Disclosure is the act of making facts known, or a fact that is revealed. In business it often means a legal duty to share information, as in financial disclosure or a disclosure of conflicts of interest. It can be uncountable (full disclosure is required) or countable (a shocking disclosure about the minister). The verb is disclose."
+ },
+ "discourage": {
+  "mis": [
+   {
+    "w": "The fee discourages people to use it.",
+    "r": "The fee discourages people from using it.",
+    "why": "Discourage is followed by from plus the -ing form."
+   },
+   {
+    "w": "I was discouraging by the result.",
+    "r": "I was discouraged by the result.",
+    "why": "Use the -ed adjective for the person who feels discouraged."
+   }
+  ],
+  "u": "To discourage means to make someone less likely to do something, or to take away their confidence: high prices discourage buyers. The pattern is discourage somebody from doing something. The opposite is encourage. Discouraged describes how someone feels, while discouraging describes what causes it: a discouraging result. It is gentler than forbid, as it only reduces the wish to act."
+ },
+ "discretion": {
+  "mis": [
+   {
+    "w": "It is up to your discretions.",
+    "r": "It is at your discretion.",
+    "why": "Discretion is uncountable here, and the fixed phrase is at your discretion."
+   },
+   {
+    "w": "Please use discreet when you share this.",
+    "r": "Please use discretion when you share this.",
+    "why": "After use, a noun is needed, so discretion, not discreet."
+   }
+  ],
+  "u": "Discretion has two meanings. It is the freedom to decide what to do: the manager has discretion over bonuses, or it is at your discretion. It is also tact and care about private matters: please handle this with discretion. It is uncountable and slightly formal. The adjective discreet means careful about what you say; do not confuse it with discrete, which means separate."
+ },
+ "divert": {
+  "mis": [
+   {
+    "w": "Traffic was diverted at the side road.",
+    "r": "Traffic was diverted onto the side road.",
+    "why": "Use onto or to for the new route, not at."
+   },
+   {
+    "w": "They diverted their attention at the problem.",
+    "r": "They diverted their attention from the problem.",
+    "why": "Use from for the thing you turn away from; at is wrong here."
+   }
+  ],
+  "u": "To divert is to change the direction or purpose of something, such as traffic, a flight, money or attention: the airline diverted the plane to Paris. Diverting funds can sound dishonest, as it often means using money for another purpose. In British English it can also mean to amuse, with the adjective diverting. Use from to say what is left and to for the new target."
+ },
+ "dot": {
+  "mis": [
+   {
+    "w": "My email is lexkite at gmail point com.",
+    "r": "My email is lexkite at gmail dot com.",
+    "why": "In email and web addresses, say dot, not point."
+   },
+   {
+    "w": "The train left at 8 dot.",
+    "r": "The train left at 8 on the dot.",
+    "why": "The idiom meaning exactly on time is on the dot."
+   }
+  ],
+  "u": "A dot is a small round mark or spot, such as the dot on the letter i or a dot on a map. In web addresses it is read aloud: lexkite dot com. The idiom on the dot means at exactly the stated time, and to connect the dots means to see how separate facts link up. Point is used for decimals in maths, but dot is used online."
+ },
+ "embody": {
+  "mis": [
+   {
+    "w": "She embodies of the company's values.",
+    "r": "She embodies the company's values.",
+    "why": "Embody is transitive and takes no preposition."
+   },
+   {
+    "w": "He is embodiment the idea.",
+    "r": "He embodies the idea.",
+    "why": "Embodiment is a noun; use the verb embody after a subject."
+   }
+  ],
+  "u": "To embody is to be a clear example of an idea or quality, or to give it a visible form: the athlete embodies determination. Embody is stronger than represent because the person or thing seems to be the idea itself. It is formal and usually positive. The noun is embodiment, as in she is the embodiment of kindness."
+ },
+ "empower": {
+  "mis": [
+   {
+    "w": "The course empowers students become independent.",
+    "r": "The course empowers students to become independent.",
+    "why": "Empower is followed by an object and a to-infinitive."
+   },
+   {
+    "w": "They were empowering to make decisions.",
+    "r": "They were empowered to make decisions.",
+    "why": "Use the passive empowered for the person given the power."
+   }
+  ],
+  "u": "To empower is to give someone the power, authority or confidence to do something or control their own life: the programme empowers young people. It is common in business and social policy, where it can sound like a buzzword. The pattern is empower somebody to do something. The noun is empowerment, and a person who is empowered by law is officially allowed to act."
+ },
+ "endless": {
+  "mis": [
+   {
+    "w": "The list is endlessly.",
+    "r": "The list is endless.",
+    "why": "After be, use the adjective endless, not the adverb endlessly."
+   },
+   {
+    "w": "He had a endless patience.",
+    "r": "He had endless patience.",
+    "why": "Patience is uncountable, so no article is needed with endless."
+   }
+  ],
+  "u": "Endless means having no end, or seeming to have none: an endless queue, endless possibilities. In everyday speech it is often an exaggeration that shows annoyance, as in endless meetings. Infinite is more mathematical, and limitless suggests no limits rather than no end. The adverb is endlessly, and the noun is endlessness. It is usually placed before a noun."
+ },
+ "endure": {
+  "mis": [
+   {
+    "w": "She endured from a long illness.",
+    "r": "She endured a long illness.",
+    "why": "Endure is transitive and takes no from."
+   },
+   {
+    "w": "The old bridge endured for centuries ago.",
+    "r": "The old bridge has endured for centuries.",
+    "why": "Endure for a period needs the present perfect, not ago."
+   }
+  ],
+  "u": "To endure is to suffer or stay in a difficult situation for a long time without giving up: the villagers endured a harsh winter. It can also mean to last, as in memories that endure. It is stronger and more formal than bear or put up with. The adjective is enduring, the noun is endurance, and used in negatives it expresses dislike: I cannot endure noise."
+ },
+ "exile": {
+  "mis": [
+   {
+    "w": "He lived in the exile for ten years.",
+    "r": "He lived in exile for ten years.",
+    "why": "In exile is a fixed phrase without the."
+   },
+   {
+    "w": "They exiled from their country.",
+    "r": "They were exiled from their country.",
+    "why": "The verb exile needs the passive when the subject is the person sent away."
+   }
+  ],
+  "u": "Exile is the state of being forced to live outside your own country, usually for political reasons, or a person in that situation. The phrase is in exile, and people go into exile or are sent into exile. As a verb it is almost always passive: he was exiled for his views. It can also be self-imposed, when someone leaves by choice to avoid danger. It is different from emigrate, which is voluntary."
+ },
+ "explosive": {
+  "mis": [
+   {
+    "w": "The company had an explosive of growth.",
+    "r": "The company had explosive growth.",
+    "why": "Explosive is an adjective, so it must come before a noun."
+   },
+   {
+    "w": "It is a very explosion topic.",
+    "r": "It is a very explosive topic.",
+    "why": "Use the adjective explosive; explosion is the noun."
+   }
+  ],
+  "u": "Explosive describes things that can blow up, such as an explosive device, or things likely to cause sudden strong reactions: an explosive debate, explosive growth. People can have an explosive temper. As a noun, explosive means a substance that explodes, usually plural, such as plastic explosives. It sounds stronger than volatile, which suggests changeable rather than violent."
+ },
+ "fierce": {
+  "mis": [
+   {
+    "w": "The competition is fiercely.",
+    "r": "The competition is fierce.",
+    "why": "After be use the adjective fierce, not the adverb."
+   },
+   {
+    "w": "It was a fierse storm.",
+    "r": "It was a fierce storm.",
+    "why": "The spelling is fierce: i before e after f, then rce."
+   }
+  ],
+  "u": "Fierce describes aggressive, strong or very intense things: a fierce dog, fierce competition, a fierce storm. People are fiercely proud or loyal, using the adverb. For animals it suggests danger, while for rivalry it means strong determination. It is more emotional than intense, and in slang a fierce outfit can mean impressive. The noun is fierceness."
+ },
+ "flourish": {
+  "mis": [
+   {
+    "w": "The plants flourish good in the sun.",
+    "r": "The plants flourish in the sun.",
+    "why": "Flourish is intransitive and needs no adverb good here."
+   },
+   {
+    "w": "Her career is flourishing very much.",
+    "r": "Her career is flourishing.",
+    "why": "Flourish already carries a strong sense, so very much is not needed."
+   }
+  ],
+  "u": "To flourish is to grow or develop in a healthy, successful way: plants flourish in warm soil, and small firms can flourish with support. It is formal and positive, and works for people, ideas and businesses. Thrive is very close but more everyday. As a noun, a flourish is a bold gesture or decoration, as in she signed with a flourish."
+ },
+ "formerly": {
+  "mis": [
+   {
+    "w": "The hotel is formerly a bank.",
+    "r": "The hotel was formerly a bank.",
+    "why": "Formerly refers to the past, so the verb must be past tense."
+   },
+   {
+    "w": "He formerly is a manager.",
+    "r": "He was formerly a manager.",
+    "why": "The adverb goes after be: was formerly."
+   }
+  ],
+  "u": "Formerly means at an earlier time, and is used to compare the past with the present: the company, formerly known as Apex, changed its name. It is formal and common in writing and in company names. It goes with was or were, and before a noun. Do not confuse it with formally, which means in a formal way. Previously and once are close, but once is less formal."
+ },
+ "formulate": {
+  "mis": [
+   {
+    "w": "They formulate a plan yesterday.",
+    "r": "They formulated a plan yesterday.",
+    "why": "Yesterday needs the past tense formulated."
+   },
+   {
+    "w": "She formulated about a new policy.",
+    "r": "She formulated a new policy.",
+    "why": "Formulate is transitive and takes no about."
+   }
+  ],
+  "u": "To formulate is to prepare or express something carefully and in detail, such as a plan, policy, theory or answer: the committee formulated a strategy. It suggests thinking and organising before you present the result. In science it can mean to create a formula or mixture, as in a drug formulated for children. The noun is formulation."
+ },
+ "genuinely": {
+  "mis": [
+   {
+    "w": "She is genuine interested in art.",
+    "r": "She is genuinely interested in art.",
+    "why": "Use the adverb genuinely to modify the adjective interested."
+   },
+   {
+    "w": "She genuinely surprised by the news.",
+    "r": "She was genuinely surprised by the news.",
+    "why": "The sentence needs the verb be before the adjective surprised."
+   }
+  ],
+  "u": "Genuinely means truly and sincerely, and adds emphasis to feelings or facts: I am genuinely grateful. It often shows that you are not just being polite. The adjective genuine also describes real things, such as a genuine leather bag. It sits before an adjective or verb. Honestly can be a little more casual, and really is used more in speaking."
+ },
+ "governance": {
+  "mis": [
+   {
+    "w": "Good governances is vital.",
+    "r": "Good governance is vital.",
+    "why": "Governance is uncountable, so it has no plural and takes a singular verb."
+   },
+   {
+    "w": "The governor of the company is weak.",
+    "r": "The governance of the company is weak.",
+    "why": "A governor is a person; governance is the system of managing."
+   }
+  ],
+  "u": "Governance means the system and process by which an organisation or country is directed, controlled and held accountable. It is a formal word used in business, politics and the public sector: corporate governance, global governance. It focuses on rules, oversight and decision-making, whereas government usually means the people in power. It is normally uncountable."
+ },
+ "halt": {
+  "mis": [
+   {
+    "w": "The factory was halted for production.",
+    "r": "Production was halted at the factory.",
+    "why": "Halt takes production as an object; the passive subject is the thing stopped."
+   },
+   {
+    "w": "Traffic came to halt.",
+    "r": "Traffic came to a halt.",
+    "why": "The idiom needs the article a: come to a halt."
+   }
+  ],
+  "u": "Halt means to stop, or to make something stop, and it is more formal than stop: authorities halted the construction. It is common in news and about processes, vehicles or progress. As a noun, it appears in come to a halt and grind to a halt, which describes slowing until it stops. Call a halt to something means decide it must end."
+ },
+ "handful": {
+  "mis": [
+   {
+    "w": "A handful of student came.",
+    "r": "A handful of students came.",
+    "why": "After a handful of use a plural noun."
+   },
+   {
+    "w": "A handful people came.",
+    "r": "A handful of people came.",
+    "why": "Handful needs of before the noun."
+   }
+  ],
+  "u": "A handful is the amount you can hold in one hand, but it usually means a small number of people or things: only a handful of fans came. It is followed by of and a plural or uncountable noun. The verb agrees with the noun after of, so a handful of people were present. It can also describe a difficult child: that boy is a real handful."
+ },
+ "harsh": {
+  "mis": [
+   {
+    "w": "The teacher spoke harsh to him.",
+    "r": "The teacher spoke harshly to him.",
+    "why": "After a verb use the adverb harshly."
+   },
+   {
+    "w": "The winter was harshly.",
+    "r": "The winter was harsh.",
+    "why": "After be use the adjective harsh, not the adverb."
+   }
+  ],
+  "u": "Harsh describes something unpleasantly severe, whether the weather, conditions, light, sound or words: a harsh winter, harsh criticism. It suggests lack of gentleness. It can sound unfair, as in a harsh sentence. Strict is about rules, while harsh is about how rough the effect feels. The adverb is harshly, and the noun is harshness."
+ },
+ "icon": {
+  "mis": [
+   {
+    "w": "Click on the icone.",
+    "r": "Click on the icon.",
+    "why": "The spelling is icon, with no final e."
+   },
+   {
+    "w": "He is an icon in fashion world.",
+    "r": "He is an icon of the fashion world.",
+    "why": "Use icon of for the field a person represents, and include the."
+   }
+  ],
+  "u": "An icon is a small picture on a screen that you click to open something. It also means a person or thing admired as a symbol of a field or era: a style icon, a cultural icon. In religion it is a painted image of a holy figure. Icon is often used for famous people, but idol suggests worship by fans."
+ },
+ "inadequate": {
+  "mis": [
+   {
+    "w": "The supply is inadequate of demand.",
+    "r": "The supply is inadequate for demand.",
+    "why": "Use inadequate for or to meet; of is wrong."
+   },
+   {
+    "w": "The inadequate of the service is clear.",
+    "r": "The inadequacy of the service is clear.",
+    "why": "Inadequate is an adjective; the noun is inadequacy."
+   }
+  ],
+  "u": "Inadequate means not enough in amount or not good enough in quality: inadequate funding, an inadequate response. It is stronger than limited and common in reports and criticism. A person can also feel inadequate, meaning not good enough, which is emotional. The pattern is inadequate for something or inadequate to do something. The noun is inadequacy."
+ },
+ "intensify": {
+  "mis": [
+   {
+    "w": "The competition is intensify.",
+    "r": "The competition is intensifying.",
+    "why": "After is, use the -ing or past form, not the base verb."
+   },
+   {
+    "w": "They intensified to their efforts.",
+    "r": "They intensified their efforts.",
+    "why": "Intensify is transitive, so no preposition."
+   }
+  ],
+  "u": "Intensify can mean to become stronger or more extreme, or to make something so: the fighting intensified, the company intensified its marketing. It suggests a gradual rise in force or degree, and it is more formal than increase. It is used with pressure, competition, efforts and feelings. The noun is intensification and the adjective is intense."
+ },
+ "interference": {
+  "mis": [
+   {
+    "w": "Their interference of my work annoyed me.",
+    "r": "Their interference in my work annoyed me.",
+    "why": "Interference takes in or with, not of."
+   },
+   {
+    "w": "They had no interferences.",
+    "r": "They had no interference.",
+    "why": "Interference is uncountable and has no plural here."
+   }
+  ],
+  "u": "Interference is the act of getting involved in something that is not your business, or something that blocks or disturbs: government interference, radio interference. It usually sounds negative, as in political interference. The verb is interfere, followed by with or in. Intervention is more neutral and may be helpful, while interference is unwanted."
+ },
+ "interim": {
+  "mis": [
+   {
+    "w": "He is the interim of the team.",
+    "r": "He is the interim leader of the team.",
+    "why": "Interim is an adjective and needs a noun, such as leader."
+   },
+   {
+    "w": "In interim, we will work from home.",
+    "r": "In the interim, we will work from home.",
+    "why": "The fixed phrase is in the interim, with the."
+   }
+  ],
+  "u": "Interim describes something temporary that lasts until a permanent arrangement is made: an interim CEO, interim results. It is formal and common in business, politics and finance. As a noun, in the interim means in the time between two events. Acting is close for roles, and provisional suggests plans that may change. It rarely applies to everyday objects."
+ }
+}

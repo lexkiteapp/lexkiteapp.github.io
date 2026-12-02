@@ -1,0 +1,752 @@
+{
+ "photographic": {
+  "mis": [
+   {
+    "w": "She has a photography memory.",
+    "r": "She has a photographic memory.",
+    "why": "Photography is a noun; the adjective photographic is needed before memory."
+   },
+   {
+    "w": "He took photographical evidence of the damage.",
+    "r": "He took photographic evidence of the damage.",
+    "why": "The adjective is photographic, not photographical."
+   }
+  ],
+  "u": "Photographic is the adjective for anything connected with photographs or taking them: photographic equipment, a photographic archive, photographic evidence. Its best-known use is in photographic memory, the ability to recall pages or faces in fine detail, usually said half-jokingly. It can also describe a very precise, lifelike style of painting or description. For a single picture, use the noun photograph, not this word."
+ },
+ "physically": {
+  "mis": [
+   {
+    "w": "The job is very physical demanding.",
+    "r": "The job is very physically demanding.",
+    "why": "An adverb is needed to modify the adjective demanding."
+   },
+   {
+    "w": "He is physicaly strong.",
+    "r": "He is physically strong.",
+    "why": "The adverb is spelled physically, with double l from physical + -ly."
+   }
+  ],
+  "u": "Physically describes things done by or happening to the body, as opposed to the mind or emotions: physically exhausted, physically present, physically impossible. It often appears next to mentally or emotionally to contrast the two. Before an adjective it works as an intensifier of body-related quality, as in physically demanding work. It is more common in speech and writing than the formal bodily, which sounds stiff in most contexts."
+ },
+ "physiologic": {
+  "mis": [
+   {
+    "w": "The study measured physiology changes in patients.",
+    "r": "The study measured physiologic changes in patients.",
+    "why": "Physiology is a noun; an adjective such as physiologic is needed before changes."
+   },
+   {
+    "w": "Fever is a physiologically reaction of the body.",
+    "r": "Fever is a physiologic reaction of the body.",
+    "why": "Before a noun you need the adjective physiologic, not the adverb physiologically."
+   }
+  ],
+  "u": "Physiologic is a technical adjective meaning relating to the normal functions of a living body, such as breathing, circulation or hormone balance. It is a less common variant of physiological, with essentially the same meaning, and appears mostly in medical and scientific writing, especially American. It is usually contrasted with pathologic, which describes disease. In everyday English, people simply say physical or use the longer form physiological."
+ },
+ "physiological": {
+  "mis": [
+   {
+    "w": "Hunger is a physiology need.",
+    "r": "Hunger is a physiological need.",
+    "why": "Physiology is a noun; use the adjective physiological before need."
+   },
+   {
+    "w": "Stress has physiological and psychology effects.",
+    "r": "Stress has physiological and psychological effects.",
+    "why": "Both words need adjective forms; psychology is a noun."
+   }
+  ],
+  "u": "Physiological describes how living bodies work, from heart rate and digestion to hormone levels. It is the standard adjective in science, medicine and psychology, often paired with psychological to separate bodily from mental causes: physiological needs such as food and sleep, physiological arousal, physiological effects of stress. It is more formal than bodily and narrower than physical, because it focuses on internal functions rather than appearance or strength."
+ },
+ "pituitary": {
+  "mis": [
+   {
+    "w": "The pituary gland controls many hormones.",
+    "r": "The pituitary gland controls many hormones.",
+    "why": "The word is spelled pituitary, with an i before the second t."
+   },
+   {
+    "w": "Hormones are made by pituitary.",
+    "r": "Hormones are made by the pituitary.",
+    "why": "As a noun it needs the article the, or it appears in the phrase pituitary gland."
+   }
+  ],
+  "u": "The pituitary is a small, pea-sized gland at the base of the brain that releases hormones controlling growth, metabolism, reproduction and other glands. People usually say the pituitary gland, but the shorter noun is common in medicine. It has two lobes, the anterior and posterior. Doctors may mention a pituitary tumor or low pituitary function. Hypophysis is the rare, technical alternative name."
+ },
+ "plosive": {
+  "mis": [
+   {
+    "w": "Plosive sounds is made by stopping the air.",
+    "r": "Plosive sounds are made by stopping the air.",
+    "why": "The plural subject sounds needs the plural verb are."
+   },
+   {
+    "w": "P, t and k are plosive consonant.",
+    "r": "P, t and k are plosive consonants.",
+    "why": "The noun consonant must be plural after the plural subject."
+   }
+  ],
+  "u": "A plosive is a speech sound made by blocking the airflow completely and then releasing it suddenly, as with p, b, t, d, k and g. Phonetics textbooks classify them by voicing (voiced or voiceless) and place (bilabial, alveolar, velar). Stop is a near synonym, often used for the closure itself. Plosive works as both a noun and an adjective, as in plosive sounds. Sound engineers also use it for pops caused by air hitting a microphone."
+ },
+ "portray": {
+  "mis": [
+   {
+    "w": "The film portrays him like a hero.",
+    "r": "The film portrays him as a hero.",
+    "why": "Portray is followed by as, not like, when describing how someone is presented."
+   },
+   {
+    "w": "The actor portrayed to be a doctor.",
+    "r": "The actor portrayed a doctor.",
+    "why": "Portray takes a direct object and no to-infinitive or preposition."
+   }
+  ],
+  "u": "Portray means to show or describe someone or something in a particular way in a painting, film, book or the news. It usually takes an object and often as: the media portrayed him as a villain. An actor portrays a character, which is more neutral than pretend. The word suggests an interpretation, not just a record, so it is useful when talking about how fair or accurate a picture is. Depict is similar but sounds more visual."
+ },
+ "portrayal": {
+  "mis": [
+   {
+    "w": "His portrayal on the villain was great.",
+    "r": "His portrayal of the villain was great.",
+    "why": "Portrayal is followed by of, not on or in."
+   },
+   {
+    "w": "The portrayal of women are often unfair.",
+    "r": "The portrayal of women is often unfair.",
+    "why": "The subject is the singular noun portrayal, so the verb must be is."
+   }
+  ],
+  "u": "Portrayal is the noun for how a person, group or event is shown in a film, book, play or the media. It usually takes of: a portrayal of life in Victorian London. It can also mean an actor's performance of a role, as in his portrayal of Hamlet. Adjectives such as accurate, unfair or sympathetic show your judgment. It is more formal than description, and depiction is a close synonym."
+ },
+ "positively": {
+  "mis": [
+   {
+    "w": "She is positive thinking about the future.",
+    "r": "She is thinking positively about the future.",
+    "why": "An adverb, positively, is needed after the verb thinking."
+   },
+   {
+    "w": "The test result was positive identified.",
+    "r": "The test result was positively identified.",
+    "why": "Positively is an adverb modifying the participle identified."
+   }
+  ],
+  "u": "Positively has two uses. In its main sense it means in a good, hopeful or favorable way: respond positively, think positively, affect something positively. In informal speech it is also an intensifier meaning definitely or absolutely, as in positively delighted or positively dangerous. In science, positively charged and positively identified refer to a positive electric charge or a certain match. Its meaning depends on the verb or adjective that follows."
+ },
+ "positivism": {
+  "mis": [
+   {
+    "w": "Positivism believe that science explains everything.",
+    "r": "Positivism holds that science explains everything.",
+    "why": "Positivism is a singular noun, so the verb takes -s; believe is also an odd choice for a doctrine."
+   },
+   {
+    "w": "He is a positivism.",
+    "r": "He is a positivist.",
+    "why": "The person who follows the theory is a positivist, not positivism."
+   }
+  ],
+  "u": "Positivism is a philosophy holding that real knowledge comes only from observation, experiment and scientific method, not from speculation or religion. It was developed by Auguste Comte in the nineteenth century. Later logical positivism went further, saying statements are meaningful only if they can be tested. The word is uncountable. A follower is a positivist, and the adjective is positivist. In everyday talk, it should not be confused with positive thinking."
+ },
+ "practicality": {
+  "mis": [
+   {
+    "w": "I chose it for its practical.",
+    "r": "I chose it for its practicality.",
+    "why": "After its you need a noun; practical is an adjective."
+   },
+   {
+    "w": "I like its practicalness.",
+    "r": "I like its practicality.",
+    "why": "The usual noun is practicality; practicalness is rare and sounds unnatural."
+   }
+  ],
+  "u": "Practicality is the quality of being useful, sensible and workable in real life rather than only in theory. It is uncountable when it describes a trait: the practicality of a design, a decision based on practicality. The plural practicalities means the real details of doing something, such as costs and timing. It is often contrasted with style or idealism, as in beauty over practicality. Feasibility asks whether something can be done; practicality asks whether it is sensible."
+ },
+ "predominantly": {
+  "mis": [
+   {
+    "w": "The class is predominant female.",
+    "r": "The class is predominantly female.",
+    "why": "An adverb is needed before the adjective female."
+   },
+   {
+    "w": "The audience was predominately young.",
+    "r": "The audience was predominantly young.",
+    "why": "The standard spelling is predominantly; predominately is a common but nonstandard form."
+   }
+  ],
+  "u": "Predominantly means mainly or for the most part, and it suggests that one group or feature is clearly larger than the rest but not the only one: a predominantly Catholic country, a predominantly urban population. It is more formal than mostly and common in reports, news and academic writing. Pair it with adjectives of description, not with exact figures. The adjective is predominant, and the verb is predominate."
+ },
+ "preposterous": {
+  "mis": [
+   {
+    "w": "It is a preposterous for me to agree.",
+    "r": "It is preposterous for me to agree.",
+    "why": "Preposterous is an adjective and takes no article here."
+   },
+   {
+    "w": "That story is preposterously.",
+    "r": "That story is preposterous.",
+    "why": "After be you need the adjective, not the adverb."
+   }
+  ],
+  "u": "Preposterous describes something so unreasonable or silly that it is almost laughable: a preposterous excuse, a preposterous price. It is stronger than silly and has a slightly formal, sarcastic edge, so people use it to reject an idea firmly. It is often used with utterly, quite or simply. The adverb is preposterously. Use absurd for something illogical, and preposterous when you also want to show scorn."
+ },
+ "primer": {
+  "mis": [
+   {
+    "w": "This is a primer of economy.",
+    "r": "This is a primer on economics.",
+    "why": "Primer takes on with the subject, and the subject is economics, not economy."
+   },
+   {
+    "w": "Apply the primar before painting.",
+    "r": "Apply the primer before painting.",
+    "why": "The correct spelling is primer, ending in -er."
+   }
+  ],
+  "u": "Primer has two main meanings. It can be a short, basic book or guide that introduces a subject to beginners: a primer on climate science. It is also the first coat of paint or sealant applied to bare wood, metal or walls so that the top coat sticks. The two senses are said differently by some speakers, but both are spelled the same. In biology, a primer also starts DNA copying. Context makes the meaning clear."
+ },
+ "problematic": {
+  "mis": [
+   {
+    "w": "This is a problematic of our company.",
+    "r": "This is a problem for our company.",
+    "why": "Problematic is an adjective; the noun problem is needed after a."
+   },
+   {
+    "w": "The plan is very problemic.",
+    "r": "The plan is very problematic.",
+    "why": "The adjective is problematic; problemic does not exist."
+   }
+  ],
+  "u": "Problematic describes something that causes difficulty or is open to doubt: a problematic schedule, problematic data. It is slightly more formal and more critical than difficult, and often suggests a hidden or ongoing issue instead of a one-time obstacle. In current usage it is also common for content or behavior that raises ethical or social concerns. Do not use it as a noun. Use problem for the thing and problematic for the quality."
+ },
+ "procedural": {
+  "mis": [
+   {
+    "w": "There was a procedure error in the trial.",
+    "r": "There was a procedural error in the trial.",
+    "why": "Use the adjective procedural before error, not the noun procedure."
+   },
+   {
+    "w": "The case was dismissed for procedurally reasons.",
+    "r": "The case was dismissed for procedural reasons.",
+    "why": "Procedurally is an adverb; the noun reasons needs an adjective."
+   }
+  ],
+  "u": "Procedural means connected with the correct steps or rules for doing something, especially in law, administration and computing. A procedural error is a mistake in the process, not in the facts or the final decision. In programming, procedural languages organize code into step-by-step routines. A procedural TV drama follows investigators through their routine work. It is formal, and it almost always comes before a noun."
+ },
+ "professorship": {
+  "mis": [
+   {
+    "w": "She got a professorship of history.",
+    "r": "She got a professorship in history.",
+    "why": "Professorship takes in with a subject."
+   },
+   {
+    "w": "He is professorship at the university.",
+    "r": "He holds a professorship at the university.",
+    "why": "Professorship is a noun, so you need a verb such as holds."
+   }
+  ],
+  "u": "A professorship is the position of a professor at a university. It is countable and usually followed by in and a subject: a professorship in physics. People hold, accept, win or are appointed to a professorship. An endowed or named professorship is funded by a gift and named after a donor. Chair is a near synonym in British English. The word names the job, while professor names the person."
+ },
+ "proficient": {
+  "mis": [
+   {
+    "w": "He is proficient on English.",
+    "r": "He is proficient in English.",
+    "why": "Proficient takes in with a subject or skill, not on."
+   },
+   {
+    "w": "She is very proficiency at typing.",
+    "r": "She is very proficient at typing.",
+    "why": "Proficiency is a noun; the adjective proficient is needed after very."
+   }
+  ],
+  "u": "Proficient means able to do something well because of training or practice. It is followed by in a subject (proficient in Spanish) or at an activity (proficient at coding). It is a step above competent but less than expert, which makes it handy on CVs and language tests. The noun is proficiency. It sounds formal, so in casual speech people say good at."
+ },
+ "profound": {
+  "mis": [
+   {
+    "w": "The movie had a profound on me.",
+    "r": "The movie had a profound effect on me.",
+    "why": "Profound is an adjective and needs a noun such as effect."
+   },
+   {
+    "w": "He felt a profoundly sadness.",
+    "r": "He felt a profound sadness.",
+    "why": "A noun needs the adjective profound, not the adverb profoundly."
+   }
+  ],
+  "u": "Profound describes something very deep in feeling, effect or meaning: profound grief, a profound change, a profound idea. It is stronger and more serious than deep and is common in writing, speeches and academic prose. It collocates with abstract nouns like impact, influence, silence and insight, not with physical depth, so you would not call a river profound. The adverb is profoundly, as in profoundly moved."
+ },
+ "progeny": {
+  "mis": [
+   {
+    "w": "The couple had a progeny.",
+    "r": "The couple had children.",
+    "why": "Progeny is a collective noun for descendants as a group, not for one child."
+   },
+   {
+    "w": "Her progenys are doctors.",
+    "r": "Her progeny are doctors.",
+    "why": "Progeny has no -s plural; the same form is used for the group."
+   }
+  ],
+  "u": "Progeny refers to the children or descendants of a person, animal or plant, taken as a group. It is formal or literary, appearing in legal, historical and scientific contexts, as in the progeny of a famous racehorse or a cross between two plants. It is uncountable, so you do not say a progeny or progenies for individuals. Offspring is a more common synonym, and in biology, progeny is the next generation."
+ },
+ "prominence": {
+  "mis": [
+   {
+    "w": "She rose to prominent in the 1990s.",
+    "r": "She rose to prominence in the 1990s.",
+    "why": "After to you need the noun prominence, not the adjective prominent."
+   },
+   {
+    "w": "The newspaper gave prominence of the story.",
+    "r": "The newspaper gave prominence to the story.",
+    "why": "Give prominence takes to, not of."
+   }
+  ],
+  "u": "Prominence is the state of being important, well known or easy to notice. It is uncountable and appears in set phrases such as rise to prominence, come to prominence and give prominence to something, meaning to place it where people will see it first. It is often used about public figures, ideas or issues. It can also mean a physical bump or raised part, a rarer use. The adjective is prominent."
+ },
+ "promontory": {
+  "mis": [
+   {
+    "w": "The castle stands in a promontory.",
+    "r": "The castle stands on a promontory.",
+    "why": "A promontory is a piece of land, so use on, not in."
+   },
+   {
+    "w": "We walked to the top of the promonotory.",
+    "r": "We walked to the top of the promontory.",
+    "why": "Spelling: promontory is pro-mon-tor-y, with no extra o."
+   }
+  ],
+  "u": "A promontory is a high piece of land that sticks out into the sea or a lake, often with steep sides. It is a literary and geographical word, more descriptive than ordinary words such as point and often used for places with a view or a lighthouse. Headland is a very close synonym; cape is used mainly in names. People stand on, climb or look out from a promontory."
+ },
+ "psychoanalysis": {
+  "mis": [
+   {
+    "w": "Psychoanalysis are used to treat patients.",
+    "r": "Psychoanalysis is used to treat patients.",
+    "why": "Psychoanalysis is a singular uncountable noun, so it takes is."
+   },
+   {
+    "w": "He went through a psychoanalyse.",
+    "r": "He went through psychoanalysis.",
+    "why": "Psychoanalyse is a verb; the noun is psychoanalysis."
+   }
+  ],
+  "u": "Psychoanalysis is a method of treating mental and emotional problems developed by Sigmund Freud, in which a patient talks about dreams, memories and feelings so that hidden causes can be uncovered. It is also the name of the theory behind that method. The word is uncountable and takes a singular verb. People undergo psychoanalysis, usually over many sessions. It is narrower than psychotherapy, which covers many approaches."
+ },
+ "psychoanalyst": {
+  "mis": [
+   {
+    "w": "She is a psychoanalysist.",
+    "r": "She is a psychoanalyst.",
+    "why": "The noun for the person is psychoanalyst, with no -sist ending."
+   },
+   {
+    "w": "He is a psychoanalysis.",
+    "r": "He is a psychoanalyst.",
+    "why": "Psychoanalysis is the method; the person is a psychoanalyst."
+   }
+  ],
+  "u": "A psychoanalyst is a therapist trained in psychoanalysis, who helps patients explore unconscious thoughts and past experiences by talking over many sessions. It is narrower than psychologist or psychiatrist: a psychiatrist is a medical doctor and may prescribe drugs, while a psychoanalyst follows a Freudian-style method and may not be a doctor. Shrink is an informal and sometimes mocking synonym. The related adjective is psychoanalytic."
+ },
+ "psychoanalytic": {
+  "mis": [
+   {
+    "w": "He wrote a psychoanalysis theory.",
+    "r": "He wrote a psychoanalytic theory.",
+    "why": "Before a noun you need the adjective psychoanalytic, not the noun psychoanalysis."
+   },
+   {
+    "w": "He wrote a psychoanalitic study.",
+    "r": "He wrote a psychoanalytic study.",
+    "why": "Spelling: the ending is -lytic, with y, like analytic."
+   }
+  ],
+  "u": "Psychoanalytic means relating to psychoanalysis, the Freudian approach to understanding the mind. It is used in academic writing about psychology and also in literary, film and cultural criticism, where a psychoanalytic reading looks at hidden desires and symbols in a text. It almost always comes before a noun: psychoanalytic theory, psychoanalytic therapy. Psychoanalytical is a rarer variant with the same meaning."
+ },
+ "psychologist": {
+  "mis": [
+   {
+    "w": "She is a psycologist.",
+    "r": "She is a psychologist.",
+    "why": "Spelling: psychologist begins with psych-, including the h."
+   },
+   {
+    "w": "He studies to be a psychology.",
+    "r": "He is studying to be a psychologist.",
+    "why": "The person is a psychologist; psychology is the subject."
+   }
+  ],
+  "u": "A psychologist is a person trained to study the mind and behavior, often working with patients or clients. Unlike a psychiatrist, who is a medical doctor, a psychologist usually has a degree in psychology and treats people through talking therapy and tests rather than medicine. You can specify the field: clinical, child, sports or educational psychologist. Therapist and counselor are broader terms."
+ },
+ "punctuality": {
+  "mis": [
+   {
+    "w": "Punctuality are important in business.",
+    "r": "Punctuality is important in business.",
+    "why": "Punctuality is an uncountable singular noun, so use is."
+   },
+   {
+    "w": "He is known for his punctual.",
+    "r": "He is known for his punctuality.",
+    "why": "After his you need the noun punctuality, not the adjective punctual."
+   }
+  ],
+  "u": "Punctuality is the habit of arriving or doing things at the agreed time, neither early nor late. It is uncountable and often appears as a workplace or school value: punctuality is expected, a record of poor punctuality. The related adjective is punctual, and the adverb is punctually. Promptness is a close synonym but can also mean acting quickly, while punctuality is only about time."
+ },
+ "purely": {
+  "mis": [
+   {
+    "w": "It was pure by accident.",
+    "r": "It was purely by accident.",
+    "why": "An adverb, purely, is needed before by accident."
+   },
+   {
+    "w": "I did it for fun purely.",
+    "r": "I did it purely for fun.",
+    "why": "Purely normally comes before the phrase it modifies, not after."
+   }
+  ],
+  "u": "Purely means only or entirely, and it excludes other reasons or factors: a purely personal matter, purely out of curiosity. It stands directly before the word or phrase it limits, often with by, for, on or adjectives like financial and technical. It is more formal and emphatic than just, and softer than strictly. It can also mean in a pure way, as in purely white, though this is rare."
+ },
+ "purposeful": {
+  "mis": [
+   {
+    "w": "She walked purposeful across the room.",
+    "r": "She walked purposefully across the room.",
+    "why": "An adverb, purposefully, is needed to modify the verb walked."
+   },
+   {
+    "w": "She has a purposeful to succeed.",
+    "r": "She has a purpose to succeed.",
+    "why": "Purposeful is an adjective; the noun purpose is needed after a."
+   }
+  ],
+  "u": "Purposeful describes actions or people that show a clear aim and determination: a purposeful stride, purposeful activity. It carries a positive tone of focus and energy. It differs from purposeless, its opposite, and from on purpose, which only says an act was done deliberately. Teachers also talk about purposeful learning. The adverb is purposefully."
+ },
+ "quantitative": {
+  "mis": [
+   {
+    "w": "The research is quantity.",
+    "r": "The research is quantitative.",
+    "why": "After be you need the adjective quantitative, not the noun quantity."
+   },
+   {
+    "w": "Quantitative data is opposite to quality data.",
+    "r": "Quantitative data is the opposite of qualitative data.",
+    "why": "The contrasting adjective is qualitative, not quality."
+   }
+  ],
+  "u": "Quantitative describes information, methods or research based on numbers and measurement, such as survey scores, counts or percentages. It is usually contrasted with qualitative, which deals with opinions, meanings and descriptions. Studies often combine both. The word appears in quantitative analysis, quantitative data and quantitative easing, an economic policy. Do not confuse it with quantity, the noun, or qualitative, which sounds similar."
+ },
+ "quash": {
+  "mis": [
+   {
+    "w": "The judge quashed to the verdict.",
+    "r": "The judge quashed the verdict.",
+    "why": "Quash is a transitive verb and takes a direct object with no to."
+   },
+   {
+    "w": "The court quash the conviction yesterday.",
+    "r": "The court quashed the conviction yesterday.",
+    "why": "Yesterday needs the past tense quashed."
+   }
+  ],
+  "u": "Quash is a formal verb with two main uses. In law, to quash a conviction, verdict or order means to officially cancel it. More generally, to quash a rebellion, rumor or hope means to stop or crush it completely and quickly. It is stronger than stop and is common in news reports. It is always transitive. Squash sounds similar but means to flatten something."
+ },
+ "quotable": {
+  "mis": [
+   {
+    "w": "The speech had many quotable.",
+    "r": "The speech had many quotable lines.",
+    "why": "Quotable is an adjective and needs a noun such as lines."
+   },
+   {
+    "w": "Her book is very quoteable.",
+    "r": "Her book is very quotable.",
+    "why": "The standard spelling drops the e: quotable."
+   }
+  ],
+  "u": "Quotable describes words that are memorable or witty enough to be repeated or quoted: a quotable line, a quotable speaker. It is a compliment for writers, politicians and film scripts alike, as in an endlessly quotable comedy. It can also mean permitted to be quoted, as in a quotable source. The spelling quotable is standard; quoteable is a common error."
+ },
+ "radicalism": {
+  "mis": [
+   {
+    "w": "He supported the radicalism ideas.",
+    "r": "He supported radical ideas.",
+    "why": "Before a noun use the adjective radical, not radicalism."
+   },
+   {
+    "w": "Radicalism are growing in the region.",
+    "r": "Radicalism is growing in the region.",
+    "why": "Radicalism is uncountable and takes a singular verb."
+   }
+  ],
+  "u": "Radicalism is the belief in or support for fundamental political, social or economic change, often through strong measures. Depending on the writer, it may sound admiring, such as the radicalism of the early reformers, or negative, close to extremism. It is uncountable. Radical is the adjective and a radical is the person. The word is not limited to violence, so it is broader than extremism."
+ },
+ "radioisotope": {
+  "mis": [
+   {
+    "w": "Radioisotope are used in medicine.",
+    "r": "Radioisotopes are used in medicine.",
+    "why": "As a general plural noun it needs the plural form radioisotopes."
+   },
+   {
+    "w": "The radio isotope has a short half-life.",
+    "r": "The radioisotope has a short half-life.",
+    "why": "The standard form is one word: radioisotope."
+   }
+  ],
+  "u": "A radioisotope is an unstable form of an element that gives off radiation as it decays. Doctors use radioisotopes in scans and cancer treatment, and scientists use them for dating, as with carbon-14. Each one has a half-life, the time needed for half of it to decay. The word is countable and written as one word. Radionuclide is a close synonym, more common in physics."
+ },
+ "rampart": {
+  "mis": [
+   {
+    "w": "We walked on the old ramperts.",
+    "r": "We walked on the old ramparts.",
+    "why": "Spelling: rampart is spelled with -part, not -pert."
+   },
+   {
+    "w": "The soldiers stood in the rampart.",
+    "r": "The soldiers stood on the rampart.",
+    "why": "You stand on the top of a rampart, so use on."
+   }
+  ],
+  "u": "A rampart is a wide defensive wall or mound of earth or stone, usually built around a castle or town, often with a walkway on top. In history writing, soldiers defend the ramparts and tourists walk along them. It is usually used in the plural for the whole circuit. Figuratively, it can mean a strong protection. Bulwark is a close figurative synonym."
+ },
+ "randomly": {
+  "mis": [
+   {
+    "w": "The students were random selected.",
+    "r": "The students were randomly selected.",
+    "why": "An adverb is needed to modify the participle selected."
+   },
+   {
+    "w": "We choose the winner at randomly.",
+    "r": "We choose the winner randomly.",
+    "why": "Use either at random or randomly, not at randomly."
+   }
+  ],
+  "u": "Randomly means without any plan, order or pattern, so that every option has the same chance: randomly selected, randomly assigned. It is a key word in research and statistics, where it signals an unbiased sample. In everyday speech it can also mean for no obvious reason, as in he randomly called me. Use at random or randomly, but not a mix of the two."
+ },
+ "reactive": {
+  "mis": [
+   {
+    "w": "The reactive of this metal is high.",
+    "r": "The reactivity of this metal is high.",
+    "why": "After the, a noun is needed: reactivity, not the adjective reactive."
+   },
+   {
+    "w": "The metal is very react.",
+    "r": "The metal is very reactive.",
+    "why": "After be and very you need the adjective reactive, not the verb react."
+   }
+  ],
+  "u": "Reactive has two senses. In management and psychology it means responding to events after they happen rather than planning ahead; reactive is often opposed to proactive. In science it describes substances that readily undergo chemical change, such as highly reactive metals. It can also mean quick to respond. The noun is reactivity, and the verb is react. Context tells you which meaning is intended."
+ },
+ "realism": {
+  "mis": [
+   {
+    "w": "The film shows a lot of realistic.",
+    "r": "The film shows a lot of realism.",
+    "why": "After a lot of you need a noun, not the adjective realistic."
+   },
+   {
+    "w": "She approached the problem with realistic.",
+    "r": "She approached the problem with realism.",
+    "why": "With needs a noun here; use realism."
+   }
+  ],
+  "u": "Realism has three common meanings. In daily life it is the attitude of accepting situations as they are and acting sensibly: a dose of realism. In art and literature it is the style that shows life truthfully, as in social realism. In philosophy and international relations it names theories based on how things actually work. It is uncountable. The related person is a realist, and the adjective is realistic."
+ },
+ "recapture": {
+  "mis": [
+   {
+    "w": "The army recaptured back the town.",
+    "r": "The army recaptured the town.",
+    "why": "Re- already means again, so back is redundant."
+   },
+   {
+    "w": "The team recaptures the title last year.",
+    "r": "The team recaptured the title last year.",
+    "why": "Last year needs the past tense recaptured."
+   }
+  ],
+  "u": "Recapture means to capture something again after losing it, such as a city, an escaped prisoner or a sports title. It is also used figuratively for bringing back a feeling or time: recapture the magic of childhood. It is transitive and formal. Retake is a simpler synonym for places and positions. The noun recapture is also possible, as in the recapture of the fort."
+ },
+ "refractive": {
+  "mis": [
+   {
+    "w": "Glass has a high refraction index.",
+    "r": "Glass has a high refractive index.",
+    "why": "Use the adjective refractive before index, not the noun refraction."
+   },
+   {
+    "w": "The lens is very reflective.",
+    "r": "The lens is very refractive.",
+    "why": "Reflective means bouncing light back; refractive means bending it."
+   }
+  ],
+  "u": "Refractive describes anything that bends light as it passes through, such as glass, water or the eye. Its most common use is refractive index, a number showing how much a material bends light. In eye care, refractive errors such as shortsightedness and astigmatism are fixed by glasses or laser refractive surgery. Do not confuse refractive with reflective, which means throwing light back."
+ },
+ "regimen": {
+  "mis": [
+   {
+    "w": "He follows a strict regime of exercise.",
+    "r": "He follows a strict regimen of exercise.",
+    "why": "For a planned program of health care or diet, regimen is the usual word; regime means a government."
+   },
+   {
+    "w": "She takes a regimen of vitamin.",
+    "r": "She takes a regimen of vitamins.",
+    "why": "Vitamin is countable here, so it must be plural."
+   }
+  ],
+  "u": "A regimen is a planned course of treatment, diet or exercise followed over time, especially to improve health. People follow, stick to or start a regimen: a daily medication regimen, a strict exercise regimen. It is more formal and medical than routine. Do not confuse it with regime, which usually means a government or system of ruling, though regime is sometimes used for diets."
+ },
+ "regularity": {
+  "mis": [
+   {
+    "w": "He goes there with regular.",
+    "r": "He goes there with regularity.",
+    "why": "After with a noun is needed: regularity."
+   },
+   {
+    "w": "The regularity of the trains are good.",
+    "r": "The regularity of the trains is good.",
+    "why": "The subject is regularity, a singular noun, so use is."
+   }
+  ],
+  "u": "Regularity is the quality of happening at fixed, even intervals or following a clear pattern. It is uncountable and often appears in with regularity, meaning again and again at steady times: she visits with surprising regularity. It can also describe an even shape or arrangement, as in the regularity of the windows. Consistency is similar but stresses sameness of quality, while regularity stresses timing."
+ },
+ "rejection": {
+  "mis": [
+   {
+    "w": "He was afraid of reject.",
+    "r": "He was afraid of rejection.",
+    "why": "After of you need a noun: rejection, not the verb reject."
+   },
+   {
+    "w": "The rejection of my application are painful.",
+    "r": "The rejection of my application is painful.",
+    "why": "The singular subject rejection takes is."
+   }
+  ],
+  "u": "Rejection is the act of refusing to accept, use or believe something or someone, and also the feeling of being refused. In daily life it appears with jobs, applications, ideas and relationships: a rejection letter, fear of rejection. It can be countable (he received three rejections) or uncountable (emotional rejection). Refusal is a neutral synonym, while rejection often suggests personal hurt."
+ },
+ "remuneration": {
+  "mis": [
+   {
+    "w": "He worked without any remunerate.",
+    "r": "He worked without any remuneration.",
+    "why": "Remunerate is a verb; the noun remuneration is needed after any."
+   },
+   {
+    "w": "The remuneration are fair.",
+    "r": "The remuneration is fair.",
+    "why": "Remuneration is uncountable and singular."
+   }
+  ],
+  "u": "Remuneration is a formal word for payment for work or services, including salary, bonuses and benefits: a generous remuneration package. It is mostly found in contracts, company reports and legal language, where plain pay or salary would sound too casual. It is usually uncountable. The verb is remunerate and the adjective is remunerative, meaning well paid or profitable."
+ },
+ "render": {
+  "mis": [
+   {
+    "w": "The storm rendered the road to impassable.",
+    "r": "The storm rendered the road impassable.",
+    "why": "Render takes an object plus an adjective with no to."
+   },
+   {
+    "w": "The doctor rendered an assist.",
+    "r": "The doctor rendered assistance.",
+    "why": "Render assistance uses the noun assistance, not assist."
+   }
+  ],
+  "u": "Render is a formal verb with two main uses. Followed by an object and adjective, it means to cause someone or something to be in a state: the news rendered her speechless. It can also mean to give or provide, as in render assistance, a verdict or a service. In computing and art, it means to produce an image from data. It is more formal than make or give."
+ },
+ "reorganize": {
+  "mis": [
+   {
+    "w": "We need to reorganize again the files.",
+    "r": "We need to reorganize the files again.",
+    "why": "Again normally goes after the object, not between verb and object."
+   },
+   {
+    "w": "The company reorganized its structures last year.",
+    "r": "The company reorganized its structure last year.",
+    "why": "Use the singular structure for an overall organization."
+   }
+  ],
+  "u": "Reorganize means to arrange or structure something again, usually to make it work better: reorganize the office, the files, a timetable. The British spelling reorganise is also correct. It is more neutral than restructure, which often hints at job cuts, and broader than rearrange, which is only about order. The noun is reorganization."
+ },
+ "replication": {
+  "mis": [
+   {
+    "w": "The replication of the study are needed.",
+    "r": "Replication of the study is needed.",
+    "why": "The subject is replication, singular, so use is."
+   },
+   {
+    "w": "Scientists want to replicate of the result.",
+    "r": "Scientists want to replicate the result.",
+    "why": "Replicate is a verb taking a direct object, so no of."
+   }
+  ],
+  "u": "Replication is the act of repeating something exactly, especially an experiment or a process. In science it means that other researchers repeat a study and check whether they get the same result; failed replication has fueled talk of a replication crisis. In biology, DNA replication is how cells copy their genetic material. It is more technical than copy and is usually uncountable in research contexts."
+ },
+ "repose": {
+  "mis": [
+   {
+    "w": "She slept in the repose.",
+    "r": "She slept in repose.",
+    "why": "In repose is a fixed phrase with no article."
+   },
+   {
+    "w": "He reposes to the sofa.",
+    "r": "He reposes on the sofa.",
+    "why": "As a verb, repose takes on or in, not to."
+   }
+  ],
+  "u": "Repose is a literary word for rest, calm or a peaceful state. The phrase in repose describes a person or face when relaxed and not doing anything: her face in repose looked sad. It can also be a verb meaning to lie at rest, though this is rare. Repose belongs mostly in writing, especially poetry and description. In everyday speech use rest or relax."
+ },
+ "republic": {
+  "mis": [
+   {
+    "w": "Republic is a country without king.",
+    "r": "A republic is a country without a king.",
+    "why": "Singular countable nouns need an article: a republic, a king."
+   },
+   {
+    "w": "The Republic Of Ireland.",
+    "r": "The Republic of Ireland.",
+    "why": "Of is lower case within the name."
+   }
+  ],
+  "u": "A republic is a country whose head of state is not a monarch and where power is held by citizens and their elected representatives. It can be presidential, parliamentary or a mix. It is countable: France became a republic after the Revolution. In names it is capitalized, as in the Republic of Ireland. Banana republic is a mocking term for an unstable country."
+ },
+ "repurchase": {
+  "mis": [
+   {
+    "w": "The company repurchased back its shares.",
+    "r": "The company repurchased its shares.",
+    "why": "Re- already means again; do not add back."
+   },
+   {
+    "w": "They announced a stock repurchase of own shares.",
+    "r": "They announced a stock repurchase of their own shares.",
+    "why": "Own needs a possessive like their before it."
+   }
+  ],
+  "u": "Repurchase means to buy something again or buy back what you sold, mostly in finance: a company repurchase of its own shares, called a buyback, or a repurchase agreement, a short loan backed by securities. It works as a verb and as a noun. In ordinary shopping, buy again or buy back is more natural. The word is formal and technical."
+ }
+}

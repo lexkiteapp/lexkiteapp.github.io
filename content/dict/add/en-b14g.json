@@ -1,0 +1,752 @@
+{
+ "mist": {
+  "mis": [
+   {
+    "w": "The mist are thick this morning.",
+    "r": "The mist is thick this morning.",
+    "why": "Mist is treated as a singular, uncountable noun, so it takes a singular verb."
+   },
+   {
+    "w": "I mist the bus and arrived late.",
+    "r": "I missed the bus and arrived late.",
+    "why": "Mist is a noun; the past tense of the verb miss is missed."
+   }
+  ],
+  "u": "Mist is thinner and lighter than fog: you can usually still see some distance through it, and it often lifts as the day warms up. It also works as a verb. A window or your eyes can mist over, and you can mist plants with a fine spray from a bottle. Use mist for gentle, atmospheric scenes and fog when visibility is genuinely poor."
+ },
+ "myth": {
+  "mis": [
+   {
+    "w": "I read a book of Greek myth.",
+    "r": "I read a book of Greek myths.",
+    "why": "When you mean several traditional stories, myth is a countable noun and needs the plural -s."
+   },
+   {
+    "w": "Scientists dispelled the myth for goldfish memory.",
+    "r": "Scientists dispelled the myth about goldfish memory.",
+    "why": "Use about (or a that-clause) after myth to say what the false belief is about."
+   }
+  ],
+  "u": "Myth has two main senses. In literature it means a traditional story about gods or heroes, such as a Greek myth. In everyday talk it means a widely held idea that is false, as in the myth that we use only ten percent of our brains. Calling something a myth is a polite way to say people believe it wrongly, and it pairs naturally with dispel or debunk."
+ },
+ "nicely": {
+  "mis": [
+   {
+    "w": "She sings nice.",
+    "r": "She sings nicely.",
+    "why": "Use the adverb nicely, not the adjective nice, to describe how a verb is done."
+   },
+   {
+    "w": "The dinner was nicely.",
+    "r": "The dinner was nice.",
+    "why": "After be (and linking verbs like seem), use an adjective, not an adverb."
+   }
+  ],
+  "u": "Nicely is a flexible adverb that means in a pleasant, tidy or polite way. It praises quality (nicely done, nicely organised), manner (ask nicely) and sometimes fit or timing (it fits nicely). Parents often say Ask nicely! to mean politely. In British English nicely can also mean healthily, as in She is doing nicely after the operation."
+ },
+ "null": {
+  "mis": [
+   {
+    "w": "The contract is nulled and void.",
+    "r": "The contract is null and void.",
+    "why": "Null is an adjective, so the fixed phrase is null and void, not nulled."
+   },
+   {
+    "w": "My test score was null.",
+    "r": "My test score was zero.",
+    "why": "Null means having no legal force or no value in maths and computing; for a score, say zero."
+   }
+  ],
+  "u": "Null is a formal word with two main uses. In law it means without legal effect, almost always in the phrase null and void, as when a court cancels an agreement. In science and computing it means zero, empty or nonexistent: a null value, the null hypothesis, the null set. It is rarely used for people or everyday situations, where invalid or worthless sounds more natural."
+ },
+ "pest": {
+  "mis": [
+   {
+    "w": "Farmers spray pest on their crops.",
+    "r": "Farmers spray pesticide on their crops.",
+    "why": "A pest is the animal or insect itself; the chemical used to kill it is a pesticide."
+   },
+   {
+    "w": "There are many pest in my garden.",
+    "r": "There are many pests in my garden.",
+    "why": "Pest is a countable noun, so use the plural -s after many."
+   }
+  ],
+  "u": "A pest is an insect or small animal that harms crops, stored food or buildings, such as aphids, rats or termites. People talk about pest control and pest-resistant plants. In informal speech, pest can also describe an annoying person, usually a child who keeps bothering you. Do not confuse it with pesticide, which is the substance sprayed to kill pests."
+ },
+ "pragmatic": {
+  "mis": [
+   {
+    "w": "He is a pragmatical person.",
+    "r": "He is a pragmatic person.",
+    "why": "The adjective is pragmatic; pragmatical is a rare, old-fashioned variant that learners wrongly create."
+   },
+   {
+    "w": "She is very pragmatic of money.",
+    "r": "She is very pragmatic about money.",
+    "why": "Use about (or in) after pragmatic to say which area you are practical in."
+   }
+  ],
+  "u": "Pragmatic describes someone who focuses on what works in real conditions rather than on ideals or theory. It is a compliment about judgment, often used for leaders, plans and compromises: a pragmatic approach. It can sound slightly cool, because a pragmatic person may put results before principles. Practical is similar but can also mean useful, while pragmatic is mostly about decisions and attitudes."
+ },
+ "precipitation": {
+  "mis": [
+   {
+    "w": "There were many precipitations last year.",
+    "r": "There was a lot of precipitation last year.",
+    "why": "In weather reports precipitation is normally uncountable, so use a lot of and a singular verb."
+   },
+   {
+    "w": "The percipitation in this region is low.",
+    "r": "The precipitation in this region is low.",
+    "why": "The correct spelling is precipitation, with pre- and no extra c."
+   }
+  ],
+  "u": "Precipitation is the scientific and weather-forecast word for any water that falls from clouds: rain, snow, sleet or hail. It is a measurement term, so you read about annual precipitation in millimetres or a forty percent chance of precipitation. In ordinary conversation people say rain or snow instead. Precipitation is uncountable; do not add an -s."
+ },
+ "prejudice": {
+  "mis": [
+   {
+    "w": "He has a prejudice to foreign people.",
+    "r": "He has a prejudice against foreign people.",
+    "why": "Prejudice takes the preposition against when it is negative toward a group."
+   },
+   {
+    "w": "She is very prejudice.",
+    "r": "She is very prejudiced.",
+    "why": "Prejudice is a noun; the adjective is prejudiced."
+   }
+  ],
+  "u": "Prejudice is a negative opinion formed in advance, without enough knowledge, usually about a group such as a race, religion or gender. It can be uncountable (deal with prejudice) or countable (hold deep prejudices). The adjective is prejudiced, and the usual preposition is against. Bias is broader and can be mild or even statistical, while prejudice suggests unfair hostility."
+ },
+ "progressive": {
+  "mis": [
+   {
+    "w": "The progressive of the project is very good.",
+    "r": "The progress of the project is very good.",
+    "why": "Progressive is an adjective; the noun meaning forward movement is progress."
+   },
+   {
+    "w": "He is a progress thinker.",
+    "r": "He is a progressive thinker.",
+    "why": "Use the adjective progressive before a noun, not the noun progress."
+   }
+  ],
+  "u": "Progressive usually describes people, policies or institutions that favour reform and new ideas, especially in politics and education. It is generally positive, though opponents may use it critically. A progressive tax takes a higher percentage from higher incomes. In medicine it means a disease that gets steadily worse, and in grammar the progressive tense shows an action in progress."
+ },
+ "psychiatric": {
+  "mis": [
+   {
+    "w": "She works as a psychiatric.",
+    "r": "She works as a psychiatrist.",
+    "why": "Psychiatric is an adjective; the person is a psychiatrist."
+   },
+   {
+    "w": "The test measured the psychiatric skills of students.",
+    "r": "The test measured the psychological skills of students.",
+    "why": "Psychiatric relates to treating mental illness; psychological relates to the mind in general."
+   }
+  ],
+  "u": "Psychiatric always connects to the medical treatment of mental illness: a psychiatric hospital, psychiatric drugs, a psychiatric assessment. It is stronger and more clinical than psychological, which covers the mind and behaviour in general and is also used for normal feelings. A psychiatrist is a medical doctor, while a psychologist usually is not. Be careful, because the topic can feel sensitive."
+ },
+ "punch": {
+  "mis": [
+   {
+    "w": "He punched on my face.",
+    "r": "He punched me in the face.",
+    "why": "Punch is followed directly by the person hit, then in plus the body part."
+   },
+   {
+    "w": "He punched to me during the argument.",
+    "r": "He punched me during the argument.",
+    "why": "Punch is a transitive verb, so no preposition is needed before the object."
+   }
+  ],
+  "u": "To punch is to hit hard with a closed fist, so it is more specific and violent than hit. Say punch someone in the face, with the person as the object. It has other meanings too: punch a hole, punch in numbers on a keypad, and punch the air when celebrating. The noun has the same form: he threw a punch."
+ },
+ "rationality": {
+  "mis": [
+   {
+    "w": "The rationality for his decision was unclear.",
+    "r": "The rationale for his decision was unclear.",
+    "why": "Rationale means the reason behind something; rationality is the quality of being rational."
+   },
+   {
+    "w": "She acted with rational.",
+    "r": "She acted with rationality.",
+    "why": "After a preposition use the noun rationality, not the adjective rational."
+   }
+  ],
+  "u": "Rationality is the quality of thinking clearly and acting on reason instead of emotion. It is an abstract, often academic word used in economics, philosophy and psychology, as in the rationality of consumers or bounded rationality. Do not confuse it with rationale, which is the set of reasons behind a decision. In normal conversation, saying reason or logic is more common."
+ },
+ "realm": {
+  "mis": [
+   {
+    "w": "He is famous in realm of politics.",
+    "r": "He is famous in the realm of politics.",
+    "why": "Realm is almost always used with the, as in the realm of."
+   },
+   {
+    "w": "New discoveries are happening at the realm of medicine.",
+    "r": "New discoveries are happening in the realm of medicine.",
+    "why": "Use in the realm of to talk about a field of activity."
+   }
+  ],
+  "u": "Realm has an old meaning of a kingdom, as in the defence of the realm. Today it mostly means a field or area of activity, thought or experience, in the pattern the realm of something: the realm of science, the realm of possibility. It sounds a bit grand, so it fits writing and speeches better than casual talk. Beyond the realm of possibility means practically impossible."
+ },
+ "reconstruct": {
+  "mis": [
+   {
+    "w": "The police reconstructed of the accident.",
+    "r": "The police reconstructed the accident.",
+    "why": "Reconstruct is transitive and takes a direct object with no preposition."
+   },
+   {
+    "w": "They reconstruction the old bridge last year.",
+    "r": "They reconstructed the old bridge last year.",
+    "why": "After a subject use the verb reconstructed; reconstruction is the noun."
+   }
+  ],
+  "u": "Reconstruct means to build or form something again after it was damaged or lost, and also to work out how something happened from evidence. Detectives reconstruct a crime, historians reconstruct the past, and engineers reconstruct a bridge. It suggests careful, detailed work, unlike rebuild, which is plainer and used for physical things. The noun is reconstruction."
+ },
+ "reign": {
+  "mis": [
+   {
+    "w": "The queen rained for sixty years.",
+    "r": "The queen reigned for sixty years.",
+    "why": "Reign sounds like rain but has a different spelling; the past tense is reigned."
+   },
+   {
+    "w": "The king reigned the country for ten years.",
+    "r": "The king reigned over the country for ten years.",
+    "why": "Reign is intransitive, so it needs over before the territory; or use ruled."
+   }
+  ],
+  "u": "To reign is to rule as king or queen, and it is normally intransitive: she reigned for sixty years, or she reigned over a large empire. It can also be figurative, as in silence reigned or chaos reigned, meaning something dominated. The phrase reign supreme means to be the best or strongest in a field. For elected leaders, use govern or lead, not reign."
+ },
+ "relic": {
+  "mis": [
+   {
+    "w": "There are many relic in the museum.",
+    "r": "There are many relics in the museum.",
+    "why": "Relic is countable, so use the plural -s after many."
+   },
+   {
+    "w": "The custom is a relic about the past.",
+    "r": "The custom is a relic of the past.",
+    "why": "Use of or from after relic to say where it comes from."
+   }
+  ],
+  "u": "A relic is an object, custom or system that survives from an earlier time. It can be a physical item found by archaeologists, a holy object in religion such as the bone of a saint, or something outdated: this rule is a relic of the past. The tone is often a little negative when applied to ideas or machines, suggesting they should be replaced."
+ },
+ "repute": {
+  "mis": [
+   {
+    "w": "He is a lawyer with good repute.",
+    "r": "He is a lawyer of good repute.",
+    "why": "Repute is mostly used in the fixed phrase of good (or ill) repute."
+   },
+   {
+    "w": "She is repute to be honest.",
+    "r": "She is reputed to be honest.",
+    "why": "The adjective and participle form is reputed, used in is reputed to."
+   }
+  ],
+  "u": "Repute is a formal, slightly old-fashioned noun for what people generally think of someone or something. It appears in set phrases such as of good repute, of ill repute, a writer of some repute, and to know a person by repute. In modern English, reputation is far more common and flexible. Related forms: reputed, meaning generally believed, and the adverb reputedly."
+ },
+ "resettlement": {
+  "mis": [
+   {
+    "w": "The new resettlement was founded by pioneers in 1850.",
+    "r": "The new settlement was founded by pioneers in 1850.",
+    "why": "Resettlement is the act of moving people again; a place where people live is a settlement."
+   },
+   {
+    "w": "The agency arranged resettlement to the refugees.",
+    "r": "The agency arranged resettlement of the refugees.",
+    "why": "Use of for the people being moved; to marks the destination."
+   }
+  ],
+  "u": "Resettlement is the process of moving a group of people to live in a new place, usually organised by a government or agency. It appears often in news about refugees, dams and disasters, and it can be voluntary or forced. Use of for the people moved (the resettlement of villagers) and in or to for the new location. It is more formal and humane in tone than relocation."
+ },
+ "rhetoric": {
+  "mis": [
+   {
+    "w": "She asked a rhetoric question.",
+    "r": "She asked a rhetorical question.",
+    "why": "The adjective is rhetorical; rhetoric is the noun."
+   },
+   {
+    "w": "The rhetorics of the minister were empty.",
+    "r": "The rhetoric of the minister was empty.",
+    "why": "Rhetoric is uncountable, so it has no plural and takes a singular verb."
+   }
+  ],
+  "u": "Rhetoric has a neutral sense, the art of speaking or writing persuasively, and a common negative sense: fine-sounding language with little real substance. In news you often meet empty rhetoric, heated rhetoric or political rhetoric. It is uncountable. Do not mix it up with the adjective rhetorical, as in a rhetorical question, which needs no answer."
+ },
+ "rhythm": {
+  "mis": [
+   {
+    "w": "I like this rythm.",
+    "r": "I like this rhythm.",
+    "why": "Rhythm is spelled with two h letters and a y; it has no vowels other than y."
+   },
+   {
+    "w": "They danced on the rhythm of the music.",
+    "r": "They danced to the rhythm of the music.",
+    "why": "Use to with rhythm and music when you move in time with it."
+   }
+  ],
+  "u": "Rhythm is a regular pattern of strong and weak beats in music, speech or movement, and by extension any steady repeating pattern: the rhythm of the seasons, a circadian rhythm, the rhythm of daily life. Beat is the basic pulse you tap, while rhythm is the pattern built on it. People say someone has good rhythm when they keep time well. The spelling is famously hard."
+ },
+ "rub": {
+  "mis": [
+   {
+    "w": "She rubed her eyes.",
+    "r": "She rubbed her eyes.",
+    "why": "Double the final b before -ed: rub becomes rubbed."
+   },
+   {
+    "w": "Rub on the table with a cloth.",
+    "r": "Rub the table with a cloth.",
+    "why": "Rub is transitive; the thing you clean comes straight after it."
+   }
+  ],
+  "u": "Rub means to press and move something back and forth over a surface, either to clean, warm, spread or relieve pain. It is gentler than scrub, which implies hard cleaning. Common phrasal verbs include rub in (spread cream), rub out (erase) and rub off on someone, meaning qualities that transfer. Rub it in means to keep reminding someone of a mistake."
+ },
+ "ruthless": {
+  "mis": [
+   {
+    "w": "He is ruthless of his enemies.",
+    "r": "He is ruthless toward his enemies.",
+    "why": "Use to or toward after ruthless to name the people treated that way."
+   },
+   {
+    "w": "The company acted ruthless to cut costs.",
+    "r": "The company acted ruthlessly to cut costs.",
+    "why": "Use the adverb ruthlessly to describe how someone acts."
+   }
+  ],
+  "u": "Ruthless describes someone willing to hurt others to reach a goal, with no pity or doubt. It is usually negative: a ruthless dictator, ruthless competition. In business or sport it can sound admiring, as in ruthless efficiency, meaning very determined and unsentimental. It is stronger than strict or tough. The adverb is ruthlessly and the noun is ruthlessness."
+ },
+ "ruthlessness": {
+  "mis": [
+   {
+    "w": "He is known for his ruthless.",
+    "r": "He is known for his ruthlessness.",
+    "why": "After his you need a noun: ruthlessness, not the adjective ruthless."
+   },
+   {
+    "w": "She is a ruthlessness leader.",
+    "r": "She is a ruthless leader.",
+    "why": "Before a noun use the adjective ruthless, not the noun ruthlessness."
+   }
+  ],
+  "u": "Ruthlessness is the noun for being without pity: acting harshly and not caring who is hurt. It is uncountable and appears with of, as in the ruthlessness of the regime, or with adjectives such as cold or sheer. It can criticise a tyrant, but business writers sometimes use it to praise the hard determination needed to win. Cruelty stresses causing pain, while ruthlessness stresses lack of mercy."
+ },
+ "sailplane": {
+  "mis": [
+   {
+    "w": "We sailed the sailplane over the valley.",
+    "r": "We flew the sailplane over the valley.",
+    "why": "A sailplane is an aircraft, so you fly it; you sail boats."
+   },
+   {
+    "w": "He is a sail plane pilot.",
+    "r": "He is a sailplane pilot.",
+    "why": "Write sailplane as one word."
+   }
+  ],
+  "u": "A sailplane is a high-performance glider, an aircraft with long narrow wings and no engine that stays up by riding rising air currents, called thermals. The word is common in American English and in the sport of soaring, while ordinary speakers just say glider. Sailplanes are usually towed into the air by a powered plane or launched by a winch."
+ },
+ "sandalwood": {
+  "mis": [
+   {
+    "w": "I bought a pair of sandalwood.",
+    "r": "I bought a pair of sandals.",
+    "why": "Sandalwood is a fragrant wood; shoes are called sandals."
+   },
+   {
+    "w": "The smell of sandalwoods is relaxing.",
+    "r": "The smell of sandalwood is relaxing.",
+    "why": "Sandalwood is uncountable when it means the wood or its scent."
+   }
+  ],
+  "u": "Sandalwood is the pale, sweet-smelling heartwood of certain trees, valued for carving, incense and perfume. It is uncountable. Its oil is used in aromatherapy and cosmetics, and in India and Southeast Asia it has religious use. True sandalwood from the Santalum tree is expensive and protected in some countries. Do not confuse the word with sandals, the open shoes."
+ },
+ "sate": {
+  "mis": [
+   {
+    "w": "He sate his hunger with a big meal.",
+    "r": "He sated his hunger with a big meal.",
+    "why": "The regular past tense of sate is sated; sate is also an old past form of sit."
+   },
+   {
+    "w": "She was sated of the fame.",
+    "r": "She was sated with the fame.",
+    "why": "Use with after sated to say what has satisfied someone fully."
+   }
+  ],
+  "u": "Sate is a literary, formal verb meaning to satisfy a want completely, often to the point of having more than enough. Typical objects are hunger, thirst, curiosity or desire. It is often used in the passive, as in sated with food, and the adjective sated suggests fullness. In everyday talk, satisfy or fill up is more natural. Do not confuse it with satiate, a close cousin."
+ },
+ "screenplay": {
+  "mis": [
+   {
+    "w": "He is a famous screenplay.",
+    "r": "He is a famous screenwriter.",
+    "why": "The person who writes a screenplay is a screenwriter."
+   },
+   {
+    "w": "I wrote a screenplay of a short film.",
+    "r": "I wrote a screenplay for a short film.",
+    "why": "Use for to say which film the screenplay was written for."
+   }
+  ],
+  "u": "A screenplay is the written text of a film, containing dialogue, action and scene descriptions in a set format. The person who writes it is a screenwriter. Awards such as the Oscars distinguish original from adapted screenplays. Script is the broader word and also covers plays and television, while a screenplay is specifically for the screen."
+ },
+ "secrete": {
+  "mis": [
+   {
+    "w": "The gland secrete insulin.",
+    "r": "The gland secretes insulin.",
+    "why": "Add -s to the verb after a singular subject in the present simple."
+   },
+   {
+    "w": "The kidneys secrete waste in urine.",
+    "r": "The kidneys excrete waste in urine.",
+    "why": "Secrete means to release a useful substance; excrete means to remove waste."
+   }
+  ],
+  "u": "Secrete is a biological verb: a gland or cell produces and releases a substance such as a hormone, enzyme, sweat or mucus. The substance is useful to the body, which separates it from excrete, which means to expel waste. It is stressed on the second syllable, so it sounds different from the adjective secret. The noun is secretion."
+ },
+ "seedling": {
+  "mis": [
+   {
+    "w": "Farmers sow seedlings in rows.",
+    "r": "Farmers plant seedlings in rows.",
+    "why": "You sow seeds, but you plant or transplant seedlings."
+   },
+   {
+    "w": "Water the seeding every day.",
+    "r": "Water the seedling every day.",
+    "why": "The word for a young plant is seedling, not seeding."
+   }
+  ],
+  "u": "A seedling is a very young plant that has just grown from a seed, usually with only its first leaves. Gardeners start seedlings indoors in trays, harden them off, then transplant them outside. Seedlings are fragile, so the word often appears with care instructions. Once a tree has grown taller and woody it is called a sapling, and sprout is the first tiny shoot."
+ },
+ "selective": {
+  "mis": [
+   {
+    "w": "The company is selective of its employees.",
+    "r": "The company is selective about its employees.",
+    "why": "Use about (or in) after selective for the thing being chosen carefully."
+   },
+   {
+    "w": "A selective group of students joined the course.",
+    "r": "A select group of students joined the course.",
+    "why": "Select means carefully chosen and exclusive; selective means careful about choosing."
+   }
+  ],
+  "u": "Selective describes someone or something that chooses carefully rather than accepting everything. A school can be highly selective, and a person can have selective memory, remembering only what suits them. It can be positive (discriminating) or critical (unfairly choosy). Do not mix it up with select, which describes the chosen group itself, as in a select few."
+ },
+ "semantic": {
+  "mis": [
+   {
+    "w": "He studies semantic at university.",
+    "r": "He studies semantics at university.",
+    "why": "The subject name is semantics, with -s."
+   },
+   {
+    "w": "There is a semantic error: She go to school.",
+    "r": "There is a grammatical error: She go to school.",
+    "why": "A wrong verb form is grammar, not semantics; semantic is about meaning."
+   }
+  ],
+  "u": "Semantic means relating to meaning in language or logic. It is a technical adjective used in linguistics and computing: semantic analysis, semantic field, semantic web. Do not use it for grammar mistakes, which are syntactic or grammatical. When someone says it is just semantics, the noun means an argument about word choice, usually unimportant."
+ },
+ "sensitivity": {
+  "mis": [
+   {
+    "w": "She lacks sensibility to other people's feelings.",
+    "r": "She lacks sensitivity to other people's feelings.",
+    "why": "Sensibility is a refined taste or feeling for art; for awareness of feelings use sensitivity."
+   },
+   {
+    "w": "He has a sensitivity for pain.",
+    "r": "He has a sensitivity to pain.",
+    "why": "Use to after sensitivity for what a person or thing reacts to."
+   }
+  ],
+  "u": "Sensitivity has two common meanings. One is physical or technical: how strongly something reacts to light, touch or a chemical, as in sensitivity to light. The other is social: awareness of other people's feelings, as in cultural sensitivity or handling bad news with sensitivity. It can sound positive or, for someone easily offended, mildly negative. Use to, not for."
+ },
+ "sensory": {
+  "mis": [
+   {
+    "w": "My skin is very sensory.",
+    "r": "My skin is very sensitive.",
+    "why": "Sensory describes the senses themselves; sensitive describes reacting easily."
+   },
+   {
+    "w": "The sensual experience of taste is stronger in children.",
+    "r": "The sensory experience of taste is stronger in children.",
+    "why": "Sensual means pleasing to the body, often sexual; sensory just means about the senses."
+   }
+  ],
+  "u": "Sensory means relating to the senses of sight, hearing, smell, taste and touch, or to the nerves that carry such information. It is a neutral, scientific word: sensory input, sensory organs, sensory overload. It is often used with children, such as sensory play, and with conditions in which sounds or textures feel overwhelming. Do not use it instead of sensitive or sensual."
+ },
+ "shrew": {
+  "mis": [
+   {
+    "w": "Shrews are rodents like mice.",
+    "r": "Shrews look like mice but they are not rodents.",
+    "why": "A shrew is a small insectivorous mammal, not a rodent, though it resembles a mouse."
+   },
+   {
+    "w": "I saw two shrew in the garden.",
+    "r": "I saw two shrews in the garden.",
+    "why": "Shrew is countable, so use the plural -s."
+   }
+  ],
+  "u": "A shrew is a tiny mouse-like mammal with a pointed snout, small eyes and a very fast metabolism, so it eats insects and worms almost constantly. It is not a rodent, which surprises many learners. Shrews are common in woodland and gardens. In old English the word also meant a bad-tempered woman, as in Shakespeare's play The Taming of the Shrew, but that sense is now offensive."
+ },
+ "silversmith": {
+  "mis": [
+   {
+    "w": "He is a silver smith.",
+    "r": "He is a silversmith.",
+    "why": "Write silversmith as one word."
+   },
+   {
+    "w": "She works as silversmith.",
+    "r": "She works as a silversmith.",
+    "why": "A job title after as needs the article a."
+   }
+  ],
+  "u": "A silversmith is a craftsperson who makes or repairs objects from silver, such as cutlery, bowls, jewellery and trophies. The profession is traditional, so the word often appears in historical or museum contexts: a master silversmith, a silversmith's workshop. A goldsmith works with gold, and a jeweller usually sells or sets stones. You can say works as a silversmith."
+ },
+ "sin": {
+  "mis": [
+   {
+    "w": "He did a sin.",
+    "r": "He committed a sin.",
+    "why": "The usual verb with sin is commit, not do."
+   },
+   {
+    "w": "He was arrested for his sin.",
+    "r": "He was arrested for his crime.",
+    "why": "A sin breaks religious or moral law; a crime breaks the law of the state."
+   }
+  ],
+  "u": "Sin is an act that breaks religious or moral law, so it belongs to religion and ethics rather than courts. Common patterns are commit a sin, confess your sins and the seven deadly sins. It is also used lightly: it is a sin to waste good food. Sin does not mean crime, and a person who sins is a sinner."
+ },
+ "skip": {
+  "mis": [
+   {
+    "w": "She skiped lunch yesterday.",
+    "r": "She skipped lunch yesterday.",
+    "why": "Double the p before -ed: skip becomes skipped."
+   },
+   {
+    "w": "He skipped to eat breakfast.",
+    "r": "He skipped breakfast.",
+    "why": "Skip takes a noun (or an -ing form), not a to-infinitive."
+   }
+  ],
+  "u": "Skip has two main meanings. The first is to not do something that you normally should do, such as skip breakfast, skip a class or skip a step; it is informal and sometimes shows a choice to avoid effort. The second is to move with light hops, as children do when they skip along. In reading, skip means jump past a section. It takes a noun or -ing form."
+ },
+ "skunk": {
+  "mis": [
+   {
+    "w": "I saw two skunk near the camp.",
+    "r": "I saw two skunks near the camp.",
+    "why": "Skunk is countable, so add -s for the plural."
+   },
+   {
+    "w": "The dog was sprayed by a scunk.",
+    "r": "The dog was sprayed by a skunk.",
+    "why": "The correct spelling starts with sk, not sc."
+   }
+  ],
+  "u": "A skunk is a North American mammal, black with white stripes or spots, famous for the foul-smelling liquid it sprays when frightened. People say smell like a skunk for a very bad odor. Skunks are mostly nocturnal and eat insects and small animals. In informal speech, to skunk someone can also mean to defeat them badly in a game."
+ },
+ "slab": {
+  "mis": [
+   {
+    "w": "He built a path with a slap of concrete.",
+    "r": "He built a path with a slab of concrete.",
+    "why": "A slab is a thick flat piece; slap means a hit with a flat hand."
+   },
+   {
+    "w": "She ate a slab cake.",
+    "r": "She ate a slab of cake.",
+    "why": "Use of between slab and the material or food."
+   }
+  ],
+  "u": "A slab is a thick, flat, usually rectangular piece of something solid, such as stone, concrete, wood, meat or cake. It suggests weight and size, so a slab of cake sounds larger and heavier than a slice. In construction a concrete slab is the flat base of a building. The word is often followed by of."
+ },
+ "slash": {
+  "mis": [
+   {
+    "w": "Type the address as http:\\\\www.example.com.",
+    "r": "Type the address as http://www.example.com.",
+    "why": "Web addresses use forward slashes, not backslashes."
+   },
+   {
+    "w": "Press the back slash key.",
+    "r": "Press the backslash key.",
+    "why": "Write backslash as one word."
+   }
+  ],
+  "u": "As a noun, slash is the sign / placed between words, numbers or parts of an address. In British English people often call it a stroke or an oblique, but slash is standard in the United States and in computing: forward slash for / and backslash for the reverse. Writers use it in and/or and he/she, though a slash can look informal in formal prose."
+ },
+ "slavery": {
+  "mis": [
+   {
+    "w": "Many people were sold as a slavery.",
+    "r": "Many people were sold into slavery.",
+    "why": "Slavery is uncountable; say sold into slavery or sold as slaves."
+   },
+   {
+    "w": "Millions of slavery worked on plantations.",
+    "r": "Millions of slaves worked on plantations.",
+    "why": "A person is a slave; slavery is the system."
+   }
+  ],
+  "u": "Slavery is the system or condition of people being owned by others and forced to work without pay or freedom. It is uncountable, and the individual is a slave. Historians discuss the abolition of slavery, and today modern slavery covers forced labour and trafficking. Servitude is a slightly wider, more formal term. The word carries heavy moral weight."
+ },
+ "sneeze": {
+  "mis": [
+   {
+    "w": "He sneezed to the tissue.",
+    "r": "He sneezed into the tissue.",
+    "why": "Use into for the place the air goes."
+   },
+   {
+    "w": "Someone sneeze loudly last night.",
+    "r": "Someone sneezed loudly last night.",
+    "why": "Use the past form sneezed with a past time word."
+   }
+  ],
+  "u": "To sneeze is to force air out of your nose and mouth suddenly and noisily, usually because of dust, pollen, a cold or a bright light. People often say bless you after a sneeze. It is different from cough, which comes from the throat. The phrase not to be sneezed at means worth taking seriously, such as a pay rise."
+ },
+ "sniff": {
+  "mis": [
+   {
+    "w": "The soup sniffs good.",
+    "r": "The soup smells good.",
+    "why": "Smell, not sniff, describes the odor something gives off."
+   },
+   {
+    "w": "The dog sniffed to my bag.",
+    "r": "The dog sniffed at my bag.",
+    "why": "Use sniff at, or sniff directly followed by the object."
+   }
+  ],
+  "u": "To sniff is to draw air in short audible breaths through the nose, either to smell something or because you have a cold or are about to cry. Dogs sniff things out. It is more deliberate than smell, which can also be passive. The phrase sniff at means to treat something with disdain, as in an offer not to be sniffed at."
+ },
+ "spaceship": {
+  "mis": [
+   {
+    "w": "They built a space ship.",
+    "r": "They built a spaceship.",
+    "why": "Write spaceship as one word."
+   },
+   {
+    "w": "We traveled there by a spaceship.",
+    "r": "We traveled there by spaceship.",
+    "why": "After by, a means of transport has no article."
+   }
+  ],
+  "u": "A spaceship is a vehicle that carries people through space. The word is informal and popular in stories and films, where aliens or heroes fly spaceships. In scientific or news contexts, spacecraft is preferred, because it also covers unmanned probes. Starship usually suggests a vessel that travels between stars, while a rocket is the launch vehicle."
+ },
+ "span": {
+  "mis": [
+   {
+    "w": "The project has a span for three years.",
+    "r": "The project has a span of three years.",
+    "why": "Use of after span to give its length."
+   },
+   {
+    "w": "The bridge is spanned 300 meters.",
+    "r": "The bridge spans 300 meters.",
+    "why": "Span is used in the active voice here and takes the length directly."
+   }
+  ],
+  "u": "As a noun, span is the length of time something lasts or the distance across something: a lifespan, a short attention span, a wingspan. It often follows of, as in a span of ten years. It is also a verb: a bridge spans a river, and a career spans decades. Span feels more neutral and measurable than duration."
+ },
+ "spectrum": {
+  "mis": [
+   {
+    "w": "There is a spectra of opinions.",
+    "r": "There is a spectrum of opinions.",
+    "why": "Spectra is plural; with a use the singular spectrum."
+   },
+   {
+    "w": "The survey covered a wide spectrum from opinions.",
+    "r": "The survey covered a wide spectrum of opinions.",
+    "why": "Use of after spectrum to list what it covers."
+   }
+  ],
+  "u": "Spectrum has a scientific sense, the band of colours into which light splits, and a wider everyday one: a complete range of related things, such as the political spectrum or the autism spectrum. The plural is spectra or, informally, spectrums. A spectrum suggests a continuous scale, not separate categories. A wide spectrum of opinion means many different views."
+ },
+ "spice": {
+  "mis": [
+   {
+    "w": "This soup is very spice.",
+    "r": "This soup is very spicy.",
+    "why": "Spice is a noun; use the adjective spicy to describe food."
+   },
+   {
+    "w": "He added much spices.",
+    "r": "He added a lot of spice.",
+    "why": "Use a lot of (or many with the plural) for the amount of spice."
+   }
+  ],
+  "u": "A spice is a dried plant part, such as pepper, cinnamon or cumin, used to flavour food. It can be uncountable (add some spice) or countable (a shelf of spices). It also means excitement or interest, as in variety is the spice of life or the spice of the story. A herb comes from leaves, spices from seeds, bark or roots. The adjective is spicy, meaning hot or strongly flavoured."
+ },
+ "splice": {
+  "mis": [
+   {
+    "w": "He made a slice in the rope to join the ends.",
+    "r": "He made a splice in the rope to join the ends.",
+    "why": "A splice joins two ends; slice means cut into pieces."
+   },
+   {
+    "w": "There is a splice on the cable.",
+    "r": "There is a splice in the cable.",
+    "why": "Use in for a join inside a rope or cable."
+   }
+  ],
+  "u": "A splice is a join made by connecting two ends, especially by weaving rope strands together or by joining cables, film or tape. It is common in sailing, electrical work and editing. As a verb, to splice also means to join genes (gene splicing). It is more specific than a joint because the two pieces become part of one continuous length."
+ },
+ "statewide": {
+  "mis": [
+   {
+    "w": "The test is for all students in state wide.",
+    "r": "The test is for all students statewide.",
+    "why": "Write statewide as one word, used as an adjective or adverb."
+   },
+   {
+    "w": "The ban applies in statewide.",
+    "r": "The ban applies statewide.",
+    "why": "As an adverb, statewide needs no preposition."
+   }
+  ],
+  "u": "Statewide means happening in or covering the whole of a state. It is mainly American, since the United States has states. It works as an adjective (a statewide ban) and as an adverb (the law applies statewide). The pattern is the same as nationwide and citywide. It is uncommon in countries without states."
+ },
+ "static": {
+  "mis": [
+   {
+    "w": "The radio has a lot of statics.",
+    "r": "The radio has a lot of static.",
+    "why": "Static is uncountable when it means noise or electricity."
+   },
+   {
+    "w": "The price stays static since 2020.",
+    "r": "The price has stayed static since 2020.",
+    "why": "Use the present perfect with since."
+   }
+  ],
+  "u": "As an adjective, static means not moving, changing or developing: static prices, a static image. It can sound negative, suggesting stagnation. In science, static electricity is a charge that builds up on surfaces, and in computing a static page does not change. As an uncountable noun, static is the crackling noise on a radio or the electricity itself. The opposite is dynamic."
+ }
+}
