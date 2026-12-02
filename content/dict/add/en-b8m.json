@@ -1,0 +1,752 @@
+{
+ "drag": {
+  "mis": [
+   {
+    "w": "She draged the bag across the room.",
+    "r": "She dragged the bag across the room.",
+    "why": "Drag ends in one vowel plus one consonant, so the final consonant doubles before -ed: dragged."
+   },
+   {
+    "w": "The children dragged me for the toy shop.",
+    "r": "The children dragged me to the toy shop.",
+    "why": "Use to or into to show the destination of a movement; for gives a purpose, not a place."
+   }
+  ],
+  "u": "Drag means to pull something heavy along the ground with effort, or to take someone somewhere against their wishes: Mum dragged me to the dentist. It is a regular verb (drag, dragged, dragging) and usually takes a direction word such as across, along, out of or into. Figuratively, a meeting or film drags on when it feels endless, and to drag your feet is to act slowly on purpose. Pull is more neutral and needs less effort."
+ },
+ "dramatic": {
+  "mis": [
+   {
+    "w": "The price rose dramatic last year.",
+    "r": "The price rose dramatically last year.",
+    "why": "Dramatic is an adjective; to describe how a verb happens you need the adverb dramatically."
+   },
+   {
+    "w": "The change was very dramatical.",
+    "r": "The change was very dramatic.",
+    "why": "The adjective is dramatic; dramatical is not used in modern English."
+   }
+  ],
+  "u": "Dramatic describes a change or event that is sudden, large and easy to notice: a dramatic rise in temperature, a dramatic rescue. It often pairs with words like increase, fall, change, improvement and effect. It can also mean theatrical, as in a dramatic gesture, which sometimes sounds slightly negative when someone exaggerates. Do not confuse it with drama, the noun, or with dramatically, the adverb used after verbs."
+ },
+ "ease": {
+  "mis": [
+   {
+    "w": "She passed the exam with an ease.",
+    "r": "She passed the exam with ease.",
+    "why": "In the phrase with ease, ease is uncountable and takes no article."
+   },
+   {
+    "w": "I feel ease when I speak English.",
+    "r": "I feel at ease when I speak English.",
+    "why": "Use the fixed phrase at ease to say you feel relaxed; ease alone does not work as an adjective."
+   }
+  ],
+  "u": "As a noun, ease means absence of difficulty or a relaxed, comfortable state. It is uncountable and appears mostly in fixed phrases: with ease (without effort), ease of use, at ease (relaxed), ill at ease (uncomfortable). The same word is also a verb meaning to make pain or a problem less severe: ease the pressure. Choose ease when you want a slightly formal tone; easiness is rare."
+ },
+ "efficient": {
+  "mis": [
+   {
+    "w": "He is a very efficient in his work.",
+    "r": "He is very efficient in his work.",
+    "why": "Efficient is an adjective, so it follows be directly without an article."
+   },
+   {
+    "w": "This machine is more efficient to save electricity.",
+    "r": "This machine is more efficient at saving electricity.",
+    "why": "Efficient takes the preposition at (or in) plus a gerund, not an infinitive."
+   }
+  ],
+  "u": "Efficient describes a person, machine or method that gets good results without wasting time, money or energy. You can say an efficient worker or an energy-efficient fridge, and be efficient at doing something. Efficient focuses on the lack of waste, while effective only means that the result is achieved, even if slowly. The noun is efficiency and the adverb is efficiently; the opposite is inefficient."
+ },
+ "elect": {
+  "mis": [
+   {
+    "w": "They elected him to be the mayor.",
+    "r": "They elected him mayor.",
+    "why": "After elect, the position follows the person directly, with no to be and usually no article."
+   },
+   {
+    "w": "The members elected for a new chairman.",
+    "r": "The members elected a new chairman.",
+    "why": "Elect is a transitive verb and takes its object directly, without for."
+   }
+  ],
+  "u": "Elect means to choose someone for a public or official position by voting. The pattern is elect someone (as) something, often without an article for a unique role: They elected her president. In the passive, use be elected to a body or office: elected to the council. Do not confuse it with select or choose, which need no vote. As an adjective after a noun, as in president-elect, it means chosen but not yet in office."
+ },
+ "eloquence": {
+  "mis": [
+   {
+    "w": "He spoke with a great eloquent.",
+    "r": "He spoke with great eloquence.",
+    "why": "Eloquent is an adjective; after with you need the noun eloquence."
+   },
+   {
+    "w": "Her eloquence of speaking impressed everyone.",
+    "r": "Her eloquence impressed everyone.",
+    "why": "Eloquence already means skill in speaking, so adding of speaking is redundant."
+   }
+  ],
+  "u": "Eloquence is the skill of speaking or writing in a clear, forceful and persuasive way that moves an audience. It is uncountable and typically follows with or is praised with adjectives like great, rare, quiet. The related adjective is eloquent and the adverb is eloquently. It suggests style and emotional power, not just correctness, so it is stronger than fluency, which only means smooth speech."
+ },
+ "embrace": {
+  "mis": [
+   {
+    "w": "She embraced to her brother at the station.",
+    "r": "She embraced her brother at the station.",
+    "why": "Embrace is a transitive verb, so no preposition is needed before the object."
+   },
+   {
+    "w": "We should embrace to new technology.",
+    "r": "We should embrace new technology.",
+    "why": "Do not put to after embrace; the verb takes its object directly."
+   }
+  ],
+  "u": "Embrace has two main uses. Literally, it means to hold someone closely in your arms, a little more formal and emotional than hug. Figuratively, it means to accept an idea, change or opportunity with enthusiasm: embrace new technology, embrace a culture. It is a transitive verb, so no preposition is needed. It can also be a noun: a warm embrace. In business writing it often carries a positive tone."
+ },
+ "emphasize": {
+  "mis": [
+   {
+    "w": "The teacher emphasized on the importance of practice.",
+    "r": "The teacher emphasized the importance of practice.",
+    "why": "Emphasize is transitive and takes its object directly, with no on."
+   },
+   {
+    "w": "He emphasized me to arrive early.",
+    "r": "He stressed that I should arrive early.",
+    "why": "Emphasize cannot be followed by a person plus an infinitive; use a that-clause."
+   }
+  ],
+  "u": "Emphasize means to give special importance to something so that people notice it. It is followed by a noun or a that-clause: emphasize the need for change, emphasize that safety comes first. The noun is emphasis, which takes on: put the emphasis on grammar. Spelling is emphasize in American English and emphasise in British English. Stress is a near synonym, while highlight often means to bring attention to a feature."
+ },
+ "engage": {
+  "mis": [
+   {
+    "w": "They engaged to a long discussion.",
+    "r": "They engaged in a long discussion.",
+    "why": "Engage takes the preposition in when it means to take part in an activity."
+   },
+   {
+    "w": "She is engaged to the discussion.",
+    "r": "She is engaged in the discussion.",
+    "why": "Be engaged in means to be involved in an activity; engaged to means promised in marriage."
+   }
+  ],
+  "u": "Engage is used in several patterns. Engage in means to take part in an activity: engage in sport, engage in debate. Engage with means to interact seriously with people or ideas. As a transitive verb, engage someone means to attract and hold their attention: a lesson that engages learners. It can also mean to hire a professional: engage a lawyer. Related forms are engagement and engaging."
+ },
+ "epic": {
+  "mis": [
+   {
+    "w": "The Odyssey is an epic poetry.",
+    "r": "The Odyssey is an epic poem.",
+    "why": "Poetry is uncountable; a single work is a poem, so use an epic poem or an epic."
+   },
+   {
+    "w": "I watched an epic of the film yesterday.",
+    "r": "I watched an epic film yesterday.",
+    "why": "As a noun epic means a long poem or story; to describe a grand film, use it as an adjective before film."
+   }
+  ],
+  "u": "As a noun, an epic is a very long poem or story about the deeds of heroes and the history of a people, such as the Iliad or the Ramayana. It is countable: two great epics. Epic is also an adjective meaning grand in scale or heroic: an epic journey, an epic battle. In casual speech it can simply mean impressive. Do not use it as an uncountable noun: say epic poetry for the genre."
+ },
+ "establishment": {
+  "mis": [
+   {
+    "w": "The company was establishment in 1990.",
+    "r": "The company was established in 1990.",
+    "why": "After was you need the past participle established, not the noun."
+   },
+   {
+    "w": "My parents own a small establish in the town.",
+    "r": "My parents own a small establishment in the town.",
+    "why": "Establish is a verb; the noun for a place of business is establishment."
+   }
+  ],
+  "u": "Establishment has two main meanings. First, it is the act of setting something up: the establishment of a new university. Second, it is a formal word for an organisation or place of business, such as a shop, hotel or restaurant: a dining establishment. With the capital E and the, the Establishment means the powerful group that controls a society and resists change. It is more formal than shop or business in everyday talk."
+ },
+ "evaluation": {
+  "mis": [
+   {
+    "w": "The evaluation about the project was positive.",
+    "r": "The evaluation of the project was positive.",
+    "why": "Evaluation is followed by of to name the thing being judged."
+   },
+   {
+    "w": "The teacher made an evaluate of my essay.",
+    "r": "The teacher made an evaluation of my essay.",
+    "why": "Evaluate is a verb; after an article you need the noun evaluation."
+   }
+  ],
+  "u": "Evaluation is a careful judgement of the quality, value or progress of something, usually after collecting information. It is used in education, business and science: a teacher's evaluation, a medical evaluation, a product evaluation. It can be countable (two evaluations) or uncountable (continuous evaluation). The verb is evaluate. Assessment is very close; evaluation often stresses reaching an overall conclusion, while test or exam only measure."
+ },
+ "excess": {
+  "mis": [
+   {
+    "w": "There is an excess of a sugar in this drink.",
+    "r": "There is an excess of sugar in this drink.",
+    "why": "Excess of is followed directly by an uncountable noun without an article."
+   },
+   {
+    "w": "The cost is excess of 500 dollars.",
+    "r": "The cost is in excess of 500 dollars.",
+    "why": "The fixed phrase is in excess of, meaning more than; the preposition in cannot be dropped."
+   }
+  ],
+  "u": "Excess is an amount that is more than is needed, allowed or healthy. Common patterns are an excess of something, in excess of (formally, more than), and to excess (too much): to eat to excess. It is mostly uncountable, but excesses can mean extreme or harmful behaviour. As a modifier before a noun it works like an adjective: excess baggage, excess weight. The adjective excessive carries a stronger, negative tone."
+ },
+ "executive": {
+  "mis": [
+   {
+    "w": "She works as executive in a big bank.",
+    "r": "She works as an executive in a big bank.",
+    "why": "Executive is a countable noun, so a singular job title needs an article."
+   },
+   {
+    "w": "My uncle is a executive at a bank.",
+    "r": "My uncle is an executive at a bank.",
+    "why": "Use an before a vowel sound: an executive."
+   }
+  ],
+  "u": "As a noun, an executive is a person with a senior management position in a company, who helps make important decisions: a sales executive, a bank executive. Chief executive (CEO) is the top role. As an adjective it means related to running or deciding things: executive decisions, executive board. In politics, the executive is the branch of government that carries out laws. Executive suggests higher status than ordinary manager."
+ },
+ "exhaust": {
+  "mis": [
+   {
+    "w": "I am exhausting after the long trip.",
+    "r": "I am exhausted after the long trip.",
+    "why": "Use the -ed adjective for how a person feels and the -ing adjective for what causes the feeling."
+   },
+   {
+    "w": "We exhausted for all possible solutions.",
+    "r": "We exhausted all possible solutions.",
+    "why": "Exhaust is transitive and takes its object directly, without for."
+   }
+  ],
+  "u": "Exhaust has two senses. It can mean to use up completely: exhaust our funds, exhaust every option. It can also mean to make someone extremely tired: the climb exhausted us. The adjectives are exhausted (very tired, feeling) and exhausting (tiring, causing the feeling), while exhaustion is the noun. Exhausted is stronger than tired. As a noun, exhaust also means the waste gas from an engine: exhaust fumes."
+ },
+ "expense": {
+  "mis": [
+   {
+    "w": "The expense of the trip are very high.",
+    "r": "The expense of the trip is very high.",
+    "why": "When expense refers to one cost, the verb is singular: is."
+   },
+   {
+    "w": "I spent a lot of expenses on my phone.",
+    "r": "I spent a lot of money on my phone.",
+    "why": "Expenses are costs you have to pay; the thing you spend is money, so use spend money on."
+   }
+  ],
+  "u": "An expense is money you spend on something, and expenses are the regular costs of living or doing business: travel expenses, living expenses. Singular expense stresses a particular cost or a great cost: at great expense. The phrase at the expense of means harming or losing something else: success at the expense of health. Company staff can claim expenses back. It is more formal and narrower than cost; cost is more general."
+ },
+ "extend": {
+  "mis": [
+   {
+    "w": "We extended to our holiday for two days.",
+    "r": "We extended our holiday by two days.",
+    "why": "Extend is transitive and the amount of extra time is introduced by by."
+   },
+   {
+    "w": "The forest extends until the river.",
+    "r": "The forest extends to the river.",
+    "why": "Use to for how far something reaches in space; until is for time only."
+   }
+  ],
+  "u": "Extend means to make something longer, larger or last longer: extend a deadline, extend the runway. When used for space it describes reach: The beach extends for miles; The garden extends to the river. You can extend an invitation, a welcome or your thanks, which is formal. The noun is extension, and the adjective is extensive. Prolong is only for time, while extend works for time and space."
+ },
+ "extensive": {
+  "mis": [
+   {
+    "w": "The storm caused an extensive of damage.",
+    "r": "The storm caused extensive damage.",
+    "why": "Extensive is an adjective placed before the noun; it is not followed by of."
+   },
+   {
+    "w": "She has extensive knowledges about art.",
+    "r": "She has extensive knowledge of art.",
+    "why": "Knowledge is uncountable and takes of, not about, with this meaning."
+   }
+  ],
+  "u": "Extensive describes something large in area, amount or range, or something covering many details: extensive damage, an extensive collection, extensive experience. It combines naturally with research, knowledge, repairs, coverage and network. It does not mean expensive; students often confuse the two. Intensive is also different, meaning concentrated and requiring a lot of effort in a short time. The noun is extent and the adverb is extensively."
+ },
+ "extent": {
+  "mis": [
+   {
+    "w": "I agree with you in some extent.",
+    "r": "I agree with you to some extent.",
+    "why": "The fixed phrase is to some extent, with the preposition to."
+   },
+   {
+    "w": "The extent of the damage were huge.",
+    "r": "The extent of the damage was huge.",
+    "why": "The subject is the singular noun extent, so the verb is was."
+   }
+  ],
+  "u": "Extent refers to how large, serious or far-reaching something is. It appears in fixed phrases: to some extent (partly), to a large extent (mostly), to what extent (how much), to the extent that (so far that). Also the full extent of the damage means how bad it really is. It can also mean physical area or size. It sounds more formal than degree or how much."
+ },
+ "fade": {
+  "mis": [
+   {
+    "w": "The photo has fade over the years.",
+    "r": "The photo has faded over the years.",
+    "why": "After has you need the past participle faded."
+   },
+   {
+    "w": "The sound faded slowly into a silence.",
+    "r": "The sound faded slowly into silence.",
+    "why": "Say into silence with no article; silence is uncountable in this phrase."
+   }
+  ],
+  "u": "Fade means to gradually lose colour, strength, brightness or importance: faded jeans, a fading memory, hopes fade. It is intransitive: the light faded. With away it often describes disappearing completely: the sound faded away; with out it suggests a film or sound gradually disappearing (fade out). Fade into the background means to become less noticeable. The adjective faded describes something that has lost brightness."
+ },
+ "faint": {
+  "mis": [
+   {
+    "w": "She fell faint when she saw the blood.",
+    "r": "She fainted when she saw the blood.",
+    "why": "Faint is a verb meaning to lose consciousness; fell faint is not used."
+   },
+   {
+    "w": "She was fainted in the heat.",
+    "r": "She fainted in the heat.",
+    "why": "Faint is an intransitive verb, so it has no passive form."
+   }
+  ],
+  "u": "As a verb, faint means to lose consciousness for a short time, usually because of heat, shock, hunger or fear: She fainted in the heat. The adjective feel faint means you think you might lose consciousness: I feel faint. Faint is also an adjective meaning weak or hard to see or hear, as in a faint noise. Pass out is the common spoken phrase, while faint sounds slightly more literary."
+ },
+ "faith": {
+  "mis": [
+   {
+    "w": "I have a faith on you.",
+    "r": "I have faith in you.",
+    "why": "Faith takes the preposition in, and in this sense it is uncountable, so no article."
+   },
+   {
+    "w": "She lost her faith to the government.",
+    "r": "She lost her faith in the government.",
+    "why": "The preposition after faith must be in, not to."
+   }
+  ],
+  "u": "Faith is a strong belief that someone or something is honest, reliable or good: have faith in the doctor. It is usually uncountable and takes in. It is also used for religious belief, and in that sense it can be countable: people of many faiths. In good faith means honestly, with no intention to cheat. Faith is stronger and more emotional than trust or confidence, and often does not need proof."
+ },
+ "faithfully": {
+  "mis": [
+   {
+    "w": "I wrote a letter to the manager and ended with Yours faithful.",
+    "r": "I wrote a letter to the manager and ended with Yours faithfully.",
+    "why": "The closing phrase needs the adverb faithfully, not the adjective faithful."
+   },
+   {
+    "w": "I begin my letter Dear Mr Lee and end with Yours faithfully.",
+    "r": "I begin my letter Dear Mr Lee and end with Yours sincerely.",
+    "why": "Yours faithfully goes only with Dear Sir or Madam; when you use the name, close with Yours sincerely."
+   }
+  ],
+  "u": "Faithfully is an adverb meaning in a loyal, reliable or accurate way: He served the company faithfully for thirty years; the film faithfully follows the book. In British English, Yours faithfully ends a formal letter that begins Dear Sir or Madam. If the letter begins with a name, close with Yours sincerely. The adjective is faithful, and the opposite is unfaithfully or disloyally."
+ },
+ "famed": {
+  "mis": [
+   {
+    "w": "The city is famed to its beaches.",
+    "r": "The city is famed for its beaches.",
+    "why": "Famed takes the preposition for, not to."
+   },
+   {
+    "w": "He is a famed of his speeches.",
+    "r": "He is famed for his speeches.",
+    "why": "Famed is an adjective, so it needs be before it and cannot be followed by of."
+   }
+  ],
+  "u": "Famed is a literary, slightly formal adjective meaning well known and highly respected. It is often used before a noun in descriptions: the famed architect, the famed city of Venice. After be it is followed by for: famed for its beauty. In everyday English famous is more common, and renowned is a close, formal alternative. Famed is not usually used for infamous people or things; for a bad reputation, use notorious."
+ },
+ "fault": {
+  "mis": [
+   {
+    "w": "This is not my fault of the accident.",
+    "r": "This is not my fault.",
+    "why": "Fault already means responsibility for the problem, so do not add of the accident here."
+   },
+   {
+    "w": "I made a fault in my homework.",
+    "r": "I made a mistake in my homework.",
+    "why": "Fault means blame or a flaw; an error you make is a mistake."
+   }
+  ],
+  "u": "Fault has two main meanings. First, it is responsibility for a mistake or bad situation: It's not your fault; he was at fault. Second, it is a flaw in a person, object or system: a fault in the engine, her one fault is impatience. Find fault with someone means to criticise them constantly. It is uncountable for blame but countable for flaws. Compared with mistake, fault focuses on who is to blame."
+ },
+ "fictitious": {
+  "mis": [
+   {
+    "w": "The characters in this novel are all fiction.",
+    "r": "The characters in this novel are all fictitious.",
+    "why": "Fiction is a noun; after are you need the adjective fictitious."
+   },
+   {
+    "w": "He gave a fictional address to the police.",
+    "r": "He gave a fictitious address to the police.",
+    "why": "Fictitious describes false details given to deceive; fictional is for stories."
+   }
+  ],
+  "u": "Fictitious means invented or untrue, and not real. It is often used for names, addresses and companies made up for a purpose, sometimes to deceive: he gave a fictitious address. Fictitious and fictional are close, but fictional usually describes characters and events in books, films and stories, while fictitious often suggests a false or pretended thing. It is a formal word, and the noun is fiction. It is common in legal and official writing."
+ },
+ "fool": {
+  "mis": [
+   {
+    "w": "Don't make a fool to me.",
+    "r": "Don't make a fool of me.",
+    "why": "The idiom is make a fool of someone; the preposition is of."
+   },
+   {
+    "w": "He was fooled to believe the story.",
+    "r": "He was fooled into believing the story.",
+    "why": "Use fool someone into plus a gerund to say someone was tricked into doing something."
+   }
+  ],
+  "u": "As a noun, a fool is a person who acts stupidly or without good judgement. It is quite rude, though it can be affectionate among friends. Key phrases are make a fool of yourself (embarrass yourself), play the fool (act silly) and no fool (someone clever). As a verb, fool means to trick: fool someone into doing something, fool around (waste time). Idiot is stronger and more insulting."
+ },
+ "freedom": {
+  "mis": [
+   {
+    "w": "Students have the freedom for choosing their topic.",
+    "r": "Students have the freedom to choose their topic.",
+    "why": "After freedom, use to plus an infinitive to say what you are free to do."
+   },
+   {
+    "w": "The freedoms of speech is important.",
+    "r": "Freedom of speech is important.",
+    "why": "Freedom is uncountable in this phrase, so it has no plural or article."
+   }
+  ],
+  "u": "Freedom is the state of being free to act, speak or choose without control or restriction. It is usually uncountable: freedom of speech, freedom of movement. Say freedom to do something or freedom from something (freedom from fear). It can be countable in the plural when it means specific rights: civil freedoms. Liberty is a close formal synonym, while independence is more about a country or person not relying on others."
+ },
+ "frequency": {
+  "mis": [
+   {
+    "w": "The buses are frequency in the morning.",
+    "r": "The buses are frequent in the morning.",
+    "why": "Frequency is a noun; after be you need the adjective frequent."
+   },
+   {
+    "w": "How frequency do you go to the gym?",
+    "r": "How often do you go to the gym?",
+    "why": "Frequency is a noun; in a question use how often or how frequently."
+   }
+  ],
+  "u": "Frequency is how often something happens or is repeated: the frequency of accidents, with increasing frequency. It is also a technical word for the number of waves per second, as in radio frequency and high or low frequency sounds. It takes of: the frequency of earthquakes. In language study, word frequency tells how common a word is. The adjective is frequent and the adverb is frequently. Do not use frequency as a question word."
+ },
+ "frequent": {
+  "mis": [
+   {
+    "w": "He is a frequent to this café.",
+    "r": "He is a frequent customer at this café.",
+    "why": "Frequent is an adjective and needs a noun to modify, such as customer or visitor."
+   },
+   {
+    "w": "I go to the library frequent.",
+    "r": "I go to the library frequently.",
+    "why": "To describe how an action happens, use the adverb frequently, not the adjective."
+   }
+  ],
+  "u": "Frequent is an adjective meaning happening often or repeated at short intervals: frequent buses, frequent mistakes, a frequent visitor. It goes before the noun. The opposite is infrequent or rare. The adverb is frequently, and the noun is frequency. There is also a verb pronounced /frɪˈkwɛnt/ meaning to visit a place often: He frequents that cafe. In speech, often is more natural than frequently."
+ },
+ "fulfill": {
+  "mis": [
+   {
+    "w": "He fullfilled his promise.",
+    "r": "He fulfilled his promise.",
+    "why": "The word is spelled ful + fill, with one l in each part; fullfill is a common misspelling."
+   },
+   {
+    "w": "She fulfilled to her dream.",
+    "r": "She fulfilled her dream.",
+    "why": "Fulfill is transitive, so it takes its object directly with no to."
+   }
+  ],
+  "u": "Fulfill means to do or achieve something that was promised, hoped for or required: fulfill a promise, fulfill a dream, fulfill the requirements. It is transitive. The British spelling is fulfil, though fulfilled and fulfilling are the same in both. Fulfill yourself means to use your abilities and feel satisfied. The noun is fulfillment. Meet is the everyday word for requirements, while fulfill is slightly more formal."
+ },
+ "fully": {
+  "mis": [
+   {
+    "w": "The hotel is full booked tonight.",
+    "r": "The hotel is fully booked tonight.",
+    "why": "To modify the adjective booked you need the adverb fully, not the adjective full."
+   },
+   {
+    "w": "I fully don't agree with you.",
+    "r": "I don't fully agree with you.",
+    "why": "With a negative, put fully after the auxiliary: don't fully agree means partly agree."
+   }
+  ],
+  "u": "Fully is an adverb meaning completely or to the greatest degree. It usually comes before an adjective or past participle: fully aware, fully booked, fully recovered, or before a verb: I fully understand. Note the word order with negatives: I don't fully agree is milder than I completely disagree. Fully is also used in compounds like fully-equipped. It is not the adverb of full; it is spelled with double l then y."
+ },
+ "functional": {
+  "mis": [
+   {
+    "w": "The machine is function again after repair.",
+    "r": "The machine is functional again after repair.",
+    "why": "Function is a noun and verb; the adjective that means working is functional."
+   },
+   {
+    "w": "The kitchen is functioning but not beautiful.",
+    "r": "The kitchen is functional but not beautiful.",
+    "why": "Functioning means currently working; functional means practical in design."
+   }
+  ],
+  "u": "Functional describes something designed to be useful and practical rather than decorative: a functional kitchen, functional clothes. It also means working properly: the system is fully functional. In science and linguistics, functional relates to the function of something, as in functional grammar. The word can sound neutral or slightly negative when it suggests that something is plain. The noun is function and the adverb is functionally."
+ },
+ "gaze": {
+  "mis": [
+   {
+    "w": "She gazed the window for an hour.",
+    "r": "She gazed out of the window for an hour.",
+    "why": "Gaze is intransitive and needs a preposition such as at or out of."
+   },
+   {
+    "w": "He gazed to the stars in silence.",
+    "r": "He gazed at the stars in silence.",
+    "why": "Gaze takes at before the thing being looked at; to is not used."
+   }
+  ],
+  "u": "Gaze means to look steadily and for a long time, often because you are interested, surprised, admiring or thinking deeply. It is intransitive and usually used with at, into, out of or across: gaze at the sky, gaze into her eyes. The tone is calm or dreamy. Stare can feel rude or fixed; glance is a very short look. As a noun, gaze means a long look: under his gaze."
+ },
+ "gem": {
+  "mis": [
+   {
+    "w": "The ring has a big gems.",
+    "r": "The ring has a big gem.",
+    "why": "Gem is a countable noun; after a big you need the singular form gem."
+   },
+   {
+    "w": "This restaurant is a hidden jem.",
+    "r": "This restaurant is a hidden gem.",
+    "why": "The correct spelling is gem, with g and not j."
+   }
+  ],
+  "u": "A gem is a precious or semi-precious stone, usually cut and polished for jewellery, such as a diamond or ruby. Figuratively it means something or someone excellent and valuable: a gem of a book. Hidden gem is a popular phrase for a wonderful place that few people know. It is countable. Jewel is similar, but jewel can also mean the finished piece of jewellery, and gem is the stone itself."
+ },
+ "goose": {
+  "mis": [
+   {
+    "w": "I saw three gooses by the lake.",
+    "r": "I saw three geese by the lake.",
+    "why": "Goose has an irregular plural: geese."
+   },
+   {
+    "w": "A goose are flying over the river.",
+    "r": "A goose is flying over the river.",
+    "why": "A singular noun needs the singular verb is."
+   }
+  ],
+  "u": "A goose is a large bird, bigger than a duck, with a long neck, kept on farms or seen wild by lakes and rivers. The plural is irregular: geese. A male is a gander and a young one is a gosling. Goose is also the meat of the bird, an uncountable noun then: We ate roast goose. In informal English, a silly person can be called a silly goose, and wild goose chase means a pointless search."
+ },
+ "grab": {
+  "mis": [
+   {
+    "w": "He grabbed to my arm.",
+    "r": "He grabbed my arm.",
+    "why": "Grab is transitive and takes its object directly without to."
+   },
+   {
+    "w": "He grabed the bag and ran.",
+    "r": "He grabbed the bag and ran.",
+    "why": "Grab ends in a single vowel plus consonant, so the b doubles: grabbed."
+   }
+  ],
+  "u": "Grab means to take something suddenly and firmly: She grabbed her bag and ran. In informal English it also means to get something quickly: grab a coffee, grab a seat, grab a bite to eat. It is regular with a doubled b (grabbed, grabbing). It can be figurative: grab attention, grab the chance. It is more forceful than take. As a noun, up for grabs means available to anyone."
+ },
+ "gradually": {
+  "mis": [
+   {
+    "w": "The weather is gradual improving.",
+    "r": "The weather is gradually improving.",
+    "why": "To modify a verb or participle, use the adverb gradually, not the adjective gradual."
+   },
+   {
+    "w": "I gradual learned to speak English.",
+    "r": "I gradually learned to speak English.",
+    "why": "Gradually is the adverb needed before the verb."
+   }
+  ],
+  "u": "Gradually means slowly and in small steps over time: gradually get better, gradually disappear. It often goes with verbs of change such as increase, improve, grow, change and learn, but not with one-time events. The adjective is gradual: a gradual change. It sits before the main verb or at the end of the clause: Prices gradually rose. Suddenly is the opposite. Slowly only tells speed, while gradually stresses development in stages."
+ },
+ "grand": {
+  "mis": [
+   {
+    "w": "The grand of the palace amazed us.",
+    "r": "The grandeur of the palace amazed us.",
+    "why": "Grand is an adjective; the noun for magnificence is grandeur."
+   },
+   {
+    "w": "The hall is very grandly.",
+    "r": "The hall is very grand.",
+    "why": "After be, use the adjective grand, not the adverb grandly."
+   }
+  ],
+  "u": "Grand describes something large, impressive and made with great style: a grand hotel, a grand entrance. It can also mean important or highest in rank: the Grand Prix, Grand Canyon, grand total. In informal British English, grand can mean very good or fine: That's grand. A grand is slang for a thousand pounds or dollars. Grand is more positive than just big, and it can sound slightly old-fashioned."
+ },
+ "greatly": {
+  "mis": [
+   {
+    "w": "I greatly like this film.",
+    "r": "I like this film very much.",
+    "why": "Greatly is used with verbs of change or feeling like appreciate, not with like."
+   },
+   {
+    "w": "Thank you greatly for your help.",
+    "r": "Thank you very much for your help.",
+    "why": "Greatly does not follow thank you; use very much."
+   }
+  ],
+  "u": "Greatly is an adverb meaning very much or to a high degree. It is used before a participle or with certain verbs: greatly appreciated, greatly improved, differ greatly, be greatly missed. It is formal and often pairs with verbs of change, difference, effect or emotion. We do not normally say greatly like or greatly tall; use very much or very. The adjective is great."
+ },
+ "grin": {
+  "mis": [
+   {
+    "w": "She grinned to me.",
+    "r": "She grinned at me.",
+    "why": "Grin takes at when you direct the smile toward someone."
+   },
+   {
+    "w": "He grined when he saw the result.",
+    "r": "He grinned when he saw the result.",
+    "why": "The final n doubles before -ed: grinned."
+   }
+  ],
+  "u": "Grin means to smile widely, often showing teeth, with pleasure, amusement or mischief: She grinned at the joke. It is regular with a doubled n (grinned, grinning). Used as a noun, a grin is a broad smile: a cheeky grin. Grin and bear it means to accept an unpleasant situation without complaint. A grin is bigger and more playful than a smile, and sometimes less innocent."
+ },
+ "grind": {
+  "mis": [
+   {
+    "w": "I grinded the coffee beans.",
+    "r": "I ground the coffee beans.",
+    "why": "Grind is irregular: grind, ground, ground."
+   },
+   {
+    "w": "The traffic grinded to a halt.",
+    "r": "The traffic ground to a halt.",
+    "why": "The past tense of grind is ground; grinded is not correct."
+   }
+  ],
+  "u": "Grind means to crush something into very small pieces or powder by rubbing or pressing: grind coffee, grind pepper. It is irregular (grind, ground, ground). It also means to rub together: grind your teeth. Grind to a halt means to slowly stop. As a noun, the daily grind is tiring, boring work. Mash is for soft food, while grind is for hard things such as beans, spices or grain."
+ },
+ "handrail": {
+  "mis": [
+   {
+    "w": "Please hold on the handrail.",
+    "r": "Please hold on to the handrail.",
+    "why": "The phrasal verb is hold on to, with the full preposition to."
+   },
+   {
+    "w": "There is a handrail in each side of the stairs.",
+    "r": "There is a handrail on each side of the stairs.",
+    "why": "Use on, not in, for a position at the side of something."
+   }
+  ],
+  "u": "A handrail is a bar or rail fixed beside stairs, a ramp, a balcony or a bath so that people can hold it for support. It is a countable noun and is often written as one word, though hand rail also appears. Typical verbs are hold, grip, grab and lean on. In British English a bannister (or banister) specifically means the handrail on a staircase. Handrail is more general and appears in safety rules."
+ },
+ "headland": {
+  "mis": [
+   {
+    "w": "The lighthouse stands on the head land.",
+    "r": "The lighthouse stands on the headland.",
+    "why": "Headland is written as one word."
+   },
+   {
+    "w": "The ship sailed round headland.",
+    "r": "The ship sailed round the headland.",
+    "why": "Headland is a countable noun and needs the article before the singular."
+   }
+  ],
+  "u": "A headland is a narrow area of high land that sticks out into the sea, often with steep cliffs. It is countable and is usually mentioned in geography, travel writing and sailing: a lighthouse on the headland, sail round the headland. A cape is a larger or more famous example, and a peninsula is almost surrounded by water but is much bigger. Headland places often give good views over the sea."
+ },
+ "hell": {
+  "mis": [
+   {
+    "w": "The exam was a hell for me.",
+    "r": "The exam was hell for me.",
+    "why": "In this sense hell is uncountable and takes no article."
+   },
+   {
+    "w": "We had a hell time at the airport.",
+    "r": "We had a hellish time at the airport.",
+    "why": "Hell is a noun; to describe a very unpleasant noun phrase you need the adjective hellish."
+   }
+  ],
+  "u": "Hell is the place of punishment after death in some religions, but in everyday English it often describes any very unpleasant situation: Traffic was hell; a living hell. In this sense it is uncountable. Hell is also common in informal exclamations and phrases such as what the hell, go to hell and hell of a day. It can offend some listeners, so in polite writing use awful or nightmare instead."
+ },
+ "herring": {
+  "mis": [
+   {
+    "w": "We ate two herrings for dinner.",
+    "r": "We ate two herring for dinner.",
+    "why": "The plural of herring is usually unchanged: herring."
+   },
+   {
+    "w": "The red herring was delicious with potatoes.",
+    "r": "The pickled herring was delicious with potatoes.",
+    "why": "A red herring is a misleading clue in an idiom, not a real fish; use pickled or smoked herring for food."
+   }
+  ],
+  "u": "A herring is a small silver oily fish from the northern Atlantic and Pacific, popular as food in northern Europe: smoked herring, pickled herring. As a plural, herring often stays unchanged, though herrings is possible when talking about several types. A kipper is a smoked herring. Red herring is an idiom for a false clue that distracts attention, from the old practice of using strong-smelling fish to mislead hounds."
+ },
+ "highland": {
+  "mis": [
+   {
+    "w": "I visited the highland in Scotland.",
+    "r": "I visited the Highlands in Scotland.",
+    "why": "The region of Scotland is called the Highlands, plural and capitalised."
+   },
+   {
+    "w": "I like walking in the highland of Vietnam.",
+    "r": "I like walking in the highlands of Vietnam.",
+    "why": "A region of high land is usually called the highlands, in the plural."
+   }
+  ],
+  "u": "A highland is an area of land that is higher than the land around it, usually hilly or mountainous. The plural highlands is more common: the highlands of Central America. With capital letters, the Highlands refers to the mountainous north of Scotland. It can also be an adjective: highland cattle, highland games. The opposite is lowland. Upland is a close synonym, and highland suggests a larger region."
+ },
+ "hint": {
+  "mis": [
+   {
+    "w": "Can you give me a hint of the answer?",
+    "r": "Can you give me a hint about the answer?",
+    "why": "Hint about introduces the topic; hint of means a very small amount."
+   },
+   {
+    "w": "She hinted me that she was leaving.",
+    "r": "She hinted to me that she was leaving.",
+    "why": "Hint takes to before the person: hint to someone that."
+   }
+  ],
+  "u": "A hint is a small piece of information that helps you guess or do something: Can you give me a hint? It also means an indirect suggestion: She dropped a hint about the party. The phrase a hint of means a very small amount: a hint of lemon. Take the hint means understand a suggestion you were not told directly. As a verb, hint at something. Hint is subtler than tip or clue."
+ },
+ "historian": {
+  "mis": [
+   {
+    "w": "He wants to be a historic.",
+    "r": "He wants to be a historian.",
+    "why": "Historic is an adjective; the person who studies history is a historian."
+   },
+   {
+    "w": "The historians says the battle was in 1010.",
+    "r": "The historians say the battle was in 1010.",
+    "why": "A plural subject such as historians takes the plural verb say."
+   }
+  ],
+  "u": "A historian is a person who studies, researches or writes about the past, usually as a profession: a military historian, an art historian. It is countable and takes of for the subject: a historian of science. Do not confuse historian with historic (important in history) and historical (relating to the past). Use a, not an, before historian in modern English, because the h is pronounced."
+ },
+ "hook": {
+  "mis": [
+   {
+    "w": "Hang your coat in the hook.",
+    "r": "Hang your coat on the hook.",
+    "why": "Things are hung on a hook, not in it."
+   },
+   {
+    "w": "The bag is hanged on the hook.",
+    "r": "The bag is hung on the hook.",
+    "why": "For objects, the past participle of hang is hung; hanged is used only for execution."
+   }
+  ],
+  "u": "A hook is a curved or bent piece of metal, plastic or wood used to hang things, catch fish or fasten clothes: a coat hook, a fish hook. Use on for the place: hang it on the hook. Figuratively, a hook is a catchy part of a song or story that grabs attention. Off the hook means free from trouble or blame. As a verb, hook up means to connect, and be hooked on means to be addicted to something."
+ }
+}
