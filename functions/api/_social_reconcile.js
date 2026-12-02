@@ -1,8 +1,8 @@
 /* Đối soát lịch hẹn ↔ bài đã đăng (chỉ đọc D1, 0 lượt GrabCast/Meta). Chạy mỗi giờ (social-reconcile.yml, op reconcile).
  *   lag  = slot đã qua > LATE_MS (30 phút) mà dist_social còn planned|pushed|failed (chưa lên kênh) – kèm mã lỗi cụ thể (err) để báo.
  *   noid = state 'published' nhưng KHÔNG có post_id (không chứng minh được đã đăng) – 'posted' chỉ hợp lệ khi API trả ID bài.
- * Lag > 0 → CI chạy 1 lượt autopilot (tự thử lại / chuyển Meta), không đăng tay. Cửa sổ: slot trong 12 giờ qua (xa hơn = quá hạn cứu, _social_auto MAX_LATE_MS). */
-export const LATE_MS = 30 * 60e3, WINDOW_MS = 12 * 36e5, NOID_DAYS = 7;
+ * Lag > 0 → CI chạy 1 lượt autopilot (tự thử lại / chuyển Meta), không đăng tay. Cửa sổ: slot trong 36 giờ qua (xa hơn = quá hạn cứu, _social_auto MAX_LATE_MS). */
+export const LATE_MS = 30 * 60e3, WINDOW_MS = 36 * 36e5, NOID_DAYS = 7;
 const q = (db, sql, ...a) => db.prepare(sql).bind(...a).all().then(r => r.results || []);
 /** Thuần: gom lag theo mã lỗi → { n, by_code, items (≤ 20) }. */
 export function summarize(rows, now = Date.now()) {

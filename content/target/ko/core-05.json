@@ -2,7 +2,7 @@
  "v": 1,
  "tl": "ko",
  "variant": "ko-KR",
- "status": "pending-review",
+ "status": "reviewed",
  "source": {
   "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 ko_full",
   "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/ko/ko_full.txt",
@@ -77,8 +77,8 @@
     "vi": "nhưng"
    },
    "ex": {
-    "ko": "비가 오는데, 근데 저는 집에 있어요.",
-    "en": "It's raining, but I'm staying at home."
+    "ko": "근데 이거 얼마예요?",
+    "en": "By the way, how much is this?"
    },
    "qa": {
     "gen": "openai/gpt-oss-120b",
@@ -279,7 +279,7 @@
    "conj": "reg",
    "ipa": "tʰada",
    "gl": {
-    "vi": "đi bằng",
+    "vi": "đi (xe); cưỡi",
     "en": "to ride",
     "es": "montar",
     "pt": "andar de",
@@ -400,49 +400,6 @@
    }
   },
   {
-   "word": "주지",
-   "pos": "n",
-   "pron": "주지",
-   "romaja": "juji",
-   "topik": 3,
-   "hanja": "主旨",
-   "ipa": "tɕudʑi",
-   "gl": {
-    "vi": "điểm chính",
-    "en": "main point",
-    "es": "punto principal",
-    "pt": "ponto principal",
-    "fr": "point principal",
-    "de": "Hauptpunkt",
-    "id": "pokok utama",
-    "th": "ประเด็นสำคัญ",
-    "zh": "要点",
-    "ja": "要旨",
-    "ko": "주지",
-    "hi": "मुख्य बिंदु",
-    "ar": "النقطة الرئيسية",
-    "ru": "главный пункт",
-    "tr": "ana nokta"
-   },
-   "ex": {
-    "ko": "그 말의 주지는 뭐예요?",
-    "en": "What is the main point of that statement?"
-   },
-   "qa": {
-    "gen": "openai/gpt-oss-120b",
-    "judges": [
-     "qwen/qwen3.8-27b",
-     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
-    ],
-    "bt": "qwen/qwen3.8-27b",
-    "scores": [
-     5,
-     5
-    ]
-   },
-   "rank": 1004
-  },
-  {
    "word": "열심히",
    "pos": "adv",
    "pron": "열심히",
@@ -450,7 +407,7 @@
    "topik": 1,
    "ipa": "jʌlɕimhi",
    "gl": {
-    "vi": "hard, diligently",
+    "vi": "chăm chỉ",
     "en": "hard",
     "es": "duro",
     "pt": "duro",
@@ -723,7 +680,7 @@
     "tr": "kan"
    },
    "ex": {
-    "ko": "피가 빨갛어요.",
+    "ko": "피가 빨개요.",
     "en": "The blood is red."
    },
    "rank": 1328,
@@ -748,7 +705,7 @@
    "topik": 2,
    "ipa": "amuɾi",
    "gl": {
-    "vi": "dù sao",
+    "vi": "dù có... đi nữa",
     "en": "no matter how",
     "es": "por mucho que",
     "pt": "não importa como",
@@ -956,50 +913,6 @@
    }
   },
   {
-   "word": "검",
-   "pos": "n",
-   "pron": "검",
-   "romaja": "geom",
-   "topik": 2,
-   "hanja": "劍",
-   "ipa": "kʌm",
-   "gl": {
-    "en": "sword",
-    "es": "espada",
-    "pt": "espada",
-    "fr": "épée",
-    "de": "Schwert",
-    "id": "pedang",
-    "th": "ดาบ",
-    "zh": "剑",
-    "ja": "剣",
-    "ko": "검",
-    "hi": "तलवार",
-    "ar": "سيف",
-    "ru": "меч",
-    "tr": "kılıç",
-    "vi": "kiếm"
-   },
-   "ex": {
-    "ko": "검을 들었어요.",
-    "en": "He/she held a sword."
-   },
-   "rank": 1630,
-   "qa": {
-    "gen": "openai/gpt-oss-120b",
-    "judges": [
-     "qwen/qwen3.8-27b",
-     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
-    ],
-    "bt": "qwen/qwen3.8-27b",
-    "scores": [
-     5,
-     5
-    ],
-    "fixed": "openai/gpt-oss-120b"
-   }
-  },
-  {
    "word": "카메라",
    "pos": "n",
    "pron": "카메라",
@@ -1178,8 +1091,8 @@
    "topik": 3,
    "ipa": "amuɾɛdo",
    "gl": {
-    "vi": "dù sao",
-    "en": "anyway",
+    "vi": "có lẽ; dù thế nào thì",
+    "en": "probably; no matter what",
     "es": "de todos modos",
     "pt": "de qualquer forma",
     "fr": "de toute façon",
@@ -1196,7 +1109,7 @@
    },
    "ex": {
     "ko": "아무래도 비가 올 것 같아요.",
-    "en": "It seems it will rain anyway."
+    "en": "It seems it will probably rain."
    },
    "qa": {
     "gen": "openai/gpt-oss-120b",
@@ -1238,8 +1151,8 @@
     "tr": "fırlatma"
    },
    "ex": {
-    "ko": "로켓이 발사했어요.",
-    "en": "The rocket was launched."
+    "ko": "로켓을 발사해요.",
+    "en": "I launch the rocket."
    },
    "qa": {
     "gen": "openai/gpt-oss-120b",
@@ -1324,7 +1237,7 @@
    },
    "ex": {
     "ko": "다른 갈래로 가요.",
-    "en": "Let's go the other way."
+    "en": "I go by a different path."
    },
    "qa": {
     "gen": "openai/gpt-oss-120b",
@@ -1392,8 +1305,8 @@
    "conj": "reg",
    "ipa": "sɛŋɡida",
    "gl": {
-    "vi": "nếu xảy ra",
-    "en": "if it occurs",
+    "vi": "xảy ra; xuất hiện; có",
+    "en": "to happen; to arise",
     "es": "si ocurre",
     "pt": "se acontecer",
     "fr": "si cela se produit",
@@ -1436,8 +1349,8 @@
    "conj": "reg",
    "ipa": "p͈adʑida",
    "gl": {
-    "vi": "thiếu",
-    "en": "missing",
+    "vi": "rơi vào; thiếu; rụng",
+    "en": "to fall into; to be missing",
     "es": "faltante",
     "pt": "faltando",
     "fr": "manquant",
@@ -1567,7 +1480,7 @@
    "ipa": "s͈auda",
    "gl": {
     "en": "to fight",
-    "vi": "chiến đấu",
+    "vi": "đánh nhau; cãi nhau",
     "es": "pelear",
     "pt": "lutar",
     "fr": "se battre",
@@ -2335,49 +2248,6 @@
    "rank": 2975
   },
   {
-   "word": "공격",
-   "pos": "n",
-   "pron": "공격",
-   "romaja": "gonggyeok",
-   "topik": 2,
-   "hanja": "攻擊",
-   "ipa": "koŋɡjʌk̚",
-   "gl": {
-    "en": "attack",
-    "es": "ataque",
-    "pt": "ataque",
-    "fr": "attaque",
-    "de": "Angriff",
-    "vi": "đợt tấn công",
-    "id": "serangan",
-    "th": "การโจมตี",
-    "zh": "攻击",
-    "ja": "攻撃",
-    "ko": "공격",
-    "hi": "आक्रमण",
-    "ar": "هجوم",
-    "ru": "атака",
-    "tr": "saldırı"
-   },
-   "ex": {
-    "ko": "그는 공격을 멈추었어요.",
-    "en": "He stopped the attack."
-   },
-   "qa": {
-    "gen": "openai/gpt-oss-120b",
-    "judges": [
-     "qwen/qwen3.8-27b",
-     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
-    ],
-    "bt": "qwen/qwen3.8-27b",
-    "scores": [
-     5,
-     5
-    ]
-   },
-   "rank": 3079
-  },
-  {
    "word": "세계",
    "pos": "n",
    "pron": "세계",
@@ -2556,8 +2426,8 @@
    "topik": 3,
    "ipa": "kwajʌn",
    "gl": {
-    "vi": "thật ra",
-    "en": "indeed",
+    "vi": "quả thật; thực sự",
+    "en": "indeed; really",
     "es": "en efecto",
     "pt": "de fato",
     "fr": "en effet",
@@ -3294,7 +3164,7 @@
    "hanja": "化粧室",
    "ipa": "hwadʑaŋɕil",
    "gl": {
-    "vi": "phòng tắm",
+    "vi": "nhà vệ sinh",
     "en": "restroom",
     "es": "baño",
     "pt": "banheiro",
@@ -3595,7 +3465,7 @@
    "conj": "ㄹ",
    "ipa": "alda",
    "gl": {
-    "en": "to know; if you know",
+    "en": "to know",
     "es": "saber; si sabes",
     "pt": "saber; se souber",
     "fr": "savoir; si vous savez",
@@ -3609,13 +3479,13 @@
     "ar": "يعرف; إذا علم",
     "ru": "знать; если знаешь",
     "tr": "bilmek; eğer biliyorsan",
-    "vi": "biết; nếu biết"
+    "vi": "biết"
    },
    "ex": {
-    "ko": "알았으면 좋겠어요.",
-    "en": "I hope you understand."
+    "ko": "저는 그 사람을 잘 알아요.",
+    "en": "I know that person well."
    },
-   "exForm": "알았으면",
+   "exForm": "알아요",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4105,49 +3975,6 @@
    "rank": 5536
   },
   {
-   "word": "그놈",
-   "pos": "n",
-   "pron": "그놈",
-   "romaja": "geunom",
-   "topik": 2,
-   "ipa": "kɯnom",
-   "gl": {
-    "vi": "cái đó (khinh bỉ)",
-    "en": "that guy (derogatory)",
-    "es": "ese tipo (despectivo)",
-    "pt": "aquele cara (desdenhoso)",
-    "fr": "ce type (dépréciatif)",
-    "de": "dieser Typ (abwertend)",
-    "id": "pria itu (merendahkan)",
-    "th": "ผู้ชายคนนั้น (ดูถูก)",
-    "zh": "那家伙（贬义）",
-    "ja": "あいつ（軽蔑的）",
-    "ko": "그놈",
-    "hi": "वह आदमी (अपमानजनक)",
-    "ar": "ذلك الرجل (مُهين)",
-    "ru": "тот парень (уничижительно)",
-    "tr": "o adam (küçümseyici)"
-   },
-   "ex": {
-    "ko": "그놈을 잡아야 해요.",
-    "en": "We have to catch that guy."
-   },
-   "exForm": "그놈을",
-   "qa": {
-    "gen": "openai/gpt-oss-120b",
-    "judges": [
-     "qwen/qwen3.8-27b",
-     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
-    ],
-    "bt": "qwen/qwen3.8-27b",
-    "scores": [
-     5,
-     5
-    ]
-   },
-   "rank": 5588
-  },
-  {
    "word": "데이터",
    "pos": "n",
    "pron": "데이터",
@@ -4234,49 +4061,6 @@
    "rank": 6184
   },
   {
-   "word": "거",
-   "pos": "n",
-   "pron": "거",
-   "romaja": "geo",
-   "topik": 2,
-   "ipa": "kʌ",
-   "gl": {
-    "vi": "đồ vật",
-    "en": "thing",
-    "es": "cosa",
-    "pt": "coisa",
-    "fr": "chose",
-    "de": "Ding",
-    "id": "benda",
-    "th": "สิ่งของ",
-    "zh": "东西",
-    "ja": "もの",
-    "ko": "거",
-    "hi": "चीज़",
-    "ar": "شيء",
-    "ru": "вещь",
-    "tr": "şey"
-   },
-   "ex": {
-    "ko": "그거 주세요.",
-    "en": "Give me that thing."
-   },
-   "exForm": "그거",
-   "rank": 6208,
-   "qa": {
-    "gen": "openai/gpt-oss-120b",
-    "judges": [
-     "qwen/qwen3.8-27b",
-     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
-    ],
-    "bt": "qwen/qwen3.8-27b",
-    "scores": [
-     5,
-     5
-    ]
-   }
-  },
-  {
    "word": "형제",
    "pos": "n",
    "pron": "형제",
@@ -4327,7 +4111,7 @@
    "topik": 2,
    "ipa": "madi",
    "gl": {
-    "vi": "từ",
+    "vi": "lời (đếm lời nói); đốt, khớp",
     "en": "word; knot",
     "es": "palabra; nudo",
     "pt": "palavra; nó",
@@ -4447,48 +4231,6 @@
    "rank": 6534
   },
   {
-   "word": "킹",
-   "pos": "n",
-   "pron": "킹",
-   "romaja": "king",
-   "topik": 3,
-   "ipa": "kʰiŋ",
-   "gl": {
-    "vi": "vua (cờ)",
-    "en": "king (chess piece)",
-    "es": "rey (ajedrez)",
-    "pt": "rei (xadrez)",
-    "fr": "roi (échecs)",
-    "de": "König (Schach)",
-    "id": "raja (catur)",
-    "th": "กษัตริย์ (หมากรุก)",
-    "zh": "国王 (棋子)",
-    "ja": "キング",
-    "ko": "킹",
-    "hi": "राजा (शतरंज)",
-    "ar": "ملك (شطرنج)",
-    "ru": "король (шахматы)",
-    "tr": "şah (satranç)"
-   },
-   "ex": {
-    "ko": "킹을 잡았어요.",
-    "en": "I captured the king."
-   },
-   "qa": {
-    "gen": "openai/gpt-oss-120b",
-    "judges": [
-     "qwen/qwen3.8-27b",
-     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
-    ],
-    "bt": "qwen/qwen3.8-27b",
-    "scores": [
-     5,
-     5
-    ]
-   },
-   "rank": 6566
-  },
-  {
    "word": "영광",
    "pos": "n",
    "pron": "영광",
@@ -4531,48 +4273,6 @@
     ]
    },
    "rank": 6570
-  },
-  {
-   "word": "메스",
-   "pos": "n",
-   "pron": "메스",
-   "romaja": "meseu",
-   "topik": 4,
-   "ipa": "mesɯ",
-   "gl": {
-    "vi": "dao mổ",
-    "en": "scalpel",
-    "es": "bisturí",
-    "pt": "bisturi",
-    "fr": "scalpel",
-    "de": "Skalpell",
-    "id": "pisau bedah",
-    "th": "มีดผ่าตัด",
-    "zh": "手术刀",
-    "ja": "メス",
-    "ko": "메스",
-    "hi": "स्कैल्पेल",
-    "ar": "مشرط",
-    "ru": "скальпель",
-    "tr": "bisturi"
-   },
-   "ex": {
-    "ko": "메스로 절개했어요.",
-    "en": "I incised with a scalpel."
-   },
-   "qa": {
-    "gen": "openai/gpt-oss-120b",
-    "judges": [
-     "qwen/qwen3.8-27b",
-     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
-    ],
-    "bt": "qwen/qwen3.8-27b",
-    "scores": [
-     5,
-     5
-    ]
-   },
-   "rank": 6575
   },
   {
    "word": "정상",
@@ -4946,10 +4646,10 @@
     "tr": "bilgilendirmek"
    },
    "ex": {
-    "ko": "그 사실을 알려주지 마세요.",
-    "en": "Please don't tell me that fact."
+    "ko": "친구에게 소식을 알려요.",
+    "en": "I let my friend know the news."
    },
-   "exForm": "알려주지",
+   "exForm": "알려요",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [

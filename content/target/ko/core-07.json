@@ -2,57 +2,13 @@
  "v": 1,
  "tl": "ko",
  "variant": "ko-KR",
- "status": "pending-review",
+ "status": "reviewed",
  "source": {
   "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 ko_full",
   "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/ko/ko_full.txt",
   "license": "CC BY-SA 4.0 (dữ liệu) – chỉ dùng thứ hạng để chọn từ; ghi công trong spec"
  },
  "words": [
-  {
-   "word": "바",
-   "pos": "n",
-   "pron": "바",
-   "romaja": "ba",
-   "topik": 2,
-   "hanja": "巴",
-   "ipa": "pa",
-   "gl": {
-    "vi": "quán bar",
-    "en": "bar",
-    "es": "bar",
-    "pt": "bar",
-    "fr": "bar",
-    "de": "Bar",
-    "id": "bar",
-    "th": "บาร์",
-    "zh": "酒吧",
-    "ja": "バー",
-    "ko": "바",
-    "hi": "बार",
-    "ar": "بار",
-    "ru": "бар",
-    "tr": "bar"
-   },
-   "ex": {
-    "ko": "바에 가요.",
-    "en": "Let's go to the bar."
-   },
-   "rank": 108,
-   "qa": {
-    "gen": "openai/gpt-oss-120b",
-    "judges": [
-     "qwen/qwen3.8-27b",
-     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
-    ],
-    "bt": "qwen/qwen3.8-27b",
-    "scores": [
-     5,
-     5
-    ],
-    "spot": true
-   }
-  },
   {
    "word": "어디",
    "pos": "pron",
@@ -136,49 +92,6 @@
     ]
    },
    "rank": 144
-  },
-  {
-   "word": "거지",
-   "pos": "n",
-   "pron": "거지",
-   "romaja": "geoji",
-   "topik": 3,
-   "hanja": "乞子",
-   "ipa": "kʌdʑi",
-   "gl": {
-    "vi": "đồ ăn xin",
-    "en": "beggar",
-    "es": "mendigo",
-    "pt": "mendigo",
-    "fr": "mendiant",
-    "de": "Bettler",
-    "id": "pengemis",
-    "th": "ขอทาน",
-    "zh": "乞丐",
-    "ja": "乞食",
-    "ko": "거지",
-    "hi": "भिखारी",
-    "ar": "متسول",
-    "ru": "нищий",
-    "tr": "dilen"
-   },
-   "ex": {
-    "ko": "그는 거지였어요.",
-    "en": "He was a beggar."
-   },
-   "qa": {
-    "gen": "openai/gpt-oss-120b",
-    "judges": [
-     "qwen/qwen3.8-27b",
-     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
-    ],
-    "bt": "qwen/qwen3.8-27b",
-    "scores": [
-     5,
-     5
-    ]
-   },
-   "rank": 152
   },
   {
    "word": "저기",
@@ -704,8 +617,8 @@
    "hanja": "約束",
    "ipa": "jak̚s͈ok̚",
    "gl": {
-    "vi": "hứa hẹn",
-    "en": "promise",
+    "vi": "lời hứa; cuộc hẹn",
+    "en": "promise; appointment",
     "es": "promesa",
     "pt": "promessa",
     "fr": "promesse",
@@ -1165,49 +1078,6 @@
     ]
    },
    "rank": 2044
-  },
-  {
-   "word": "섹스",
-   "pos": "n",
-   "pron": "섹쓰",
-   "romaja": "sekseu",
-   "topik": 3,
-   "ipa": "sek̚s͈ɯ",
-   "gl": {
-    "vi": "quan hệ tình dục",
-    "en": "sex",
-    "es": "sexo",
-    "pt": "sexo",
-    "fr": "sexe",
-    "de": "Sex",
-    "id": "seks",
-    "th": "เพศสัมพันธ์",
-    "zh": "性行为",
-    "ja": "セックス",
-    "ko": "섹스",
-    "hi": "सेक्स",
-    "ar": "جنس",
-    "ru": "секс",
-    "tr": "seks"
-   },
-   "ex": {
-    "ko": "그들은 섹스에 대해 이야기했어요.",
-    "en": "They talked about sex."
-   },
-   "exForm": "섹스에",
-   "qa": {
-    "gen": "openai/gpt-oss-120b",
-    "judges": [
-     "qwen/qwen3.8-27b",
-     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
-    ],
-    "bt": "qwen/qwen3.8-27b",
-    "scores": [
-     5,
-     5
-    ]
-   },
-   "rank": 2261
   },
   {
    "word": "꼬마",
@@ -1692,8 +1562,8 @@
    "conj": "reg",
    "ipa": "tɛda",
    "gl": {
-    "vi": "đặt lên",
-    "en": "to place on",
+    "vi": "chạm vào; đặt vào",
+    "en": "to touch; to put against",
     "es": "colocar sobre",
     "pt": "colocar sobre",
     "fr": "poser sur",
@@ -1709,10 +1579,10 @@
     "tr": "üstüne koymak"
    },
    "ex": {
-    "ko": "책을 손에 대고 읽어요.",
-    "en": "I read while holding the book in my hand."
+    "ko": "이마에 손을 대요.",
+    "en": "I put my hand on my forehead."
    },
-   "exForm": "대고",
+   "exForm": "대요",
    "rank": 3303,
    "qa": {
     "gen": "openai/gpt-oss-120b",
@@ -1820,8 +1690,8 @@
    "conj": "으",
    "ipa": "apʰɯda",
    "gl": {
-    "vi": "đau",
-    "en": "painful",
+    "vi": "đau; ốm",
+    "en": "to hurt; to be sick",
     "es": "doloroso",
     "pt": "doloroso",
     "fr": "douloureux",
@@ -1837,10 +1707,10 @@
     "tr": "acı"
    },
    "ex": {
-    "ko": "머리가 아프게 느껴져요.",
-    "en": "My head feels painful."
+    "ko": "머리가 아파요.",
+    "en": "I have a headache."
    },
-   "exForm": "아프게",
+   "exForm": "아파요",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2075,49 +1945,6 @@
    }
   },
   {
-   "word": "나리",
-   "pos": "n",
-   "pron": "나리",
-   "romaja": "nari",
-   "topik": 5,
-   "ipa": "naɾi",
-   "gl": {
-    "vi": "hoa lily",
-    "en": "lily",
-    "es": "lirio",
-    "pt": "lírio",
-    "fr": "lis",
-    "de": "Lilie",
-    "id": "lili",
-    "th": "ดอกลิลี่",
-    "zh": "百合",
-    "ja": "ユリ",
-    "ko": "나리",
-    "hi": "कुमुदिनी",
-    "ar": "زنبق",
-    "ru": "лилия",
-    "tr": "zambak"
-   },
-   "ex": {
-    "ko": "정원에 나리가 피었어요.",
-    "en": "Lilies bloomed in the garden."
-   },
-   "exForm": "나리가",
-   "qa": {
-    "gen": "openai/gpt-oss-120b",
-    "judges": [
-     "qwen/qwen3.8-27b",
-     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
-    ],
-    "bt": "qwen/qwen3.8-27b",
-    "scores": [
-     5,
-     5
-    ]
-   },
-   "rank": 3586
-  },
-  {
    "word": "찍다",
    "pos": "v",
    "pron": "찍따",
@@ -2218,7 +2045,7 @@
     "es": "entorno",
     "fr": "environnement",
     "de": "Umgebung",
-    "vi": "vòng quanh",
+    "vi": "xung quanh",
     "pt": "cerca",
     "zh": "周围",
     "ja": "周囲",
@@ -2403,10 +2230,10 @@
     "tr": "konuşmak"
    },
    "ex": {
-    "ko": "얘기한 것이 있어요.",
-    "en": "There is something I talked about."
+    "ko": "친구와 전화로 얘기해요.",
+    "en": "I talk with a friend on the phone."
    },
-   "exForm": "얘기한",
+   "exForm": "얘기해요",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2851,49 +2678,6 @@
    "rank": 4735
   },
   {
-   "word": "종양",
-   "pos": "n",
-   "pron": "종양",
-   "romaja": "jongyang",
-   "topik": 4,
-   "hanja": "腫瘤",
-   "ipa": "tɕoŋjaŋ",
-   "gl": {
-    "en": "tumor",
-    "es": "tumor",
-    "pt": "tumor",
-    "fr": "tumeur",
-    "de": "Tumor",
-    "vi": "khối u",
-    "id": "tumor",
-    "th": "เนื้องอก",
-    "zh": "肿瘤",
-    "ja": "腫瘍",
-    "ko": "종양",
-    "hi": "ट्यूमर",
-    "ar": "ورم",
-    "ru": "опухоль",
-    "tr": "tümör"
-   },
-   "ex": {
-    "ko": "그는 종양이 있어요.",
-    "en": "He has a tumor."
-   },
-   "qa": {
-    "gen": "openai/gpt-oss-120b",
-    "judges": [
-     "qwen/qwen3.8-27b",
-     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
-    ],
-    "bt": "qwen/qwen3.8-27b",
-    "scores": [
-     5,
-     5
-    ]
-   },
-   "rank": 4747
-  },
-  {
    "word": "비상",
    "pos": "n",
    "pron": "비상",
@@ -3029,7 +2813,7 @@
    "topik": 1,
    "ipa": "imo",
    "gl": {
-    "vi": "cô",
+    "vi": "dì",
     "en": "aunt (maternal)",
     "es": "tía (materna)",
     "pt": "tia (materna)",
@@ -3215,7 +2999,7 @@
     "ar": "تمرين",
     "ru": "упражнение",
     "tr": "egzersiz",
-    "vi": "bài tập"
+    "vi": "tập thể dục; vận động"
    },
    "ex": {
     "ko": "운동을 해요.",
@@ -3347,7 +3131,7 @@
    },
    "ex": {
     "ko": "잘 했어요.",
-    "en": "Did well."
+    "en": "You did well."
    },
    "qa": {
     "gen": "openai/gpt-oss-120b",

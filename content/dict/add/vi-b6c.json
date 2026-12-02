@@ -1,0 +1,752 @@
+{
+ "pallet": {
+  "mis": [
+   {
+    "w": "We stacked the boxes on a palette.",
+    "r": "We stacked the boxes on a pallet.",
+    "why": "Palette là bảng pha màu của họa sĩ; tấm nền phẳng để kê hàng là pallet."
+   },
+   {
+    "w": "The shipment was twelve pallet.",
+    "r": "The shipment was twelve pallets.",
+    "why": "Pallet là danh từ đếm được nên khi có số lớn hơn một phải thêm -s."
+   }
+  ],
+  "u": "Nhân viên kho vận dùng pallet để chỉ tấm nền phẳng bằng gỗ hoặc nhựa giúp xe nâng nhấc cả chồng thùng cùng lúc. Đây là danh từ đếm được, và hàng hóa thường được tính giá theo từng pallet. Các động từ hay đi kèm là load, stack và wrap. Hãy viết hai chữ t, đừng lẫn với palette là bảng màu của họa sĩ."
+ },
+ "pedagogy": {
+  "mis": [
+   {
+    "w": "She is a famous pedagogy.",
+    "r": "She is a famous pedagogue.",
+    "why": "Pedagogy là lĩnh vực giảng dạy; người làm nghề dạy học là pedagogue."
+   },
+   {
+    "w": "She wrote a book about the pedagogy for science.",
+    "r": "She wrote a book about the pedagogy of science.",
+    "why": "Môn học được dạy nối với pedagogy bằng of chứ không dùng for."
+   }
+  ],
+  "u": "Hãy dùng pedagogy khi bàn về cách dạy học trong ngữ cảnh học thuật hoặc chuyên môn, bao gồm cả lý thuyết lẫn thực hành trên lớp. Các cụm như critical pedagogy hay the pedagogy of languages xuất hiện nhiều trong tạp chí giáo dục. Đây là danh từ không đếm được, mang sắc thái trang trọng; nói thường ngày người ta chỉ dùng teaching."
+ },
+ "personalization": {
+  "mis": [
+   {
+    "w": "The site personalization its offers for each user.",
+    "r": "The site personalizes its offers for each user.",
+    "why": "Personalization là danh từ; ở đây cần động từ personalize."
+   },
+   {
+    "w": "The app improves the personality of its messages.",
+    "r": "The app improves the personalization of its messages.",
+    "why": "Personality là tính cách của một người; điều chỉnh nội dung cho từng khách hàng là personalization."
+   }
+  ],
+  "u": "Trong marketing, personalization là việc điều chỉnh email, ưu đãi hay trang web theo thói quen và thông tin của từng khách hàng. Từ này thường không đếm được và hay gặp trong personalization of hoặc personalization at scale. Người Anh viết là personalisation. Nó chỉ chính hoạt động đó, còn động từ personalize chỉ hành động thực hiện."
+ },
+ "photosynthesis": {
+  "mis": [
+   {
+    "w": "Plants make photosynthesis in their leaves.",
+    "r": "Plants carry out photosynthesis in their leaves.",
+    "why": "Photosynthesis là một quá trình nên đi với carry out hoặc undergo; thứ cây tạo ra là thức ăn hay đường."
+   },
+   {
+    "w": "Plants photosynthesis when the sun is out.",
+    "r": "Plants photosynthesize when the sun is out.",
+    "why": "Photosynthesis là danh từ; dạng động từ là photosynthesize."
+   }
+  ],
+  "u": "Photosynthesis là cách cây xanh, tảo và một số vi khuẩn biến ánh sáng, nước và carbon dioxide thành đường đồng thời thải oxy. Sách sinh học coi đây là danh từ không đếm được và thường nhắc đến chlorophyll, sắc tố xanh hấp thụ ánh sáng. Nói photosynthesis occurs hoặc takes place, còn hành động thì dùng động từ photosynthesize."
+ },
+ "pollutant": {
+  "mis": [
+   {
+    "w": "Smoke is a pollution.",
+    "r": "Smoke is a pollutant.",
+    "why": "Pollution là tình trạng ô nhiễm, không đếm được; một chất gây hại cụ thể là pollutant."
+   },
+   {
+    "w": "These chemicals make the lake pollute.",
+    "r": "These chemicals make the lake polluted.",
+    "why": "Sau make cần tính từ polluted để mô tả hồ, không dùng động từ nguyên mẫu pollute."
+   }
+  ],
+  "u": "Pollutant là một chất cụ thể làm hại không khí, nước hoặc đất, ví dụ nitrogen dioxide, chì hay hạt nhựa. Vì đếm được nên ta có thể liệt kê nhiều pollutants hoặc đo pollutant levels. Báo cáo môi trường hay dùng với các động từ release, emit và discharge. Còn tình trạng bẩn nói chung thì gọi là pollution."
+ },
+ "postgraduate": {
+  "mis": [
+   {
+    "w": "He is studying postgraduate at Oxford.",
+    "r": "He is studying for a postgraduate degree at Oxford.",
+    "why": "Là tính từ nên postgraduate phải đi trước một danh từ như degree hay course."
+   },
+   {
+    "w": "She took a postgraduated course.",
+    "r": "She took a postgraduate course.",
+    "why": "Postgraduate vốn đã là tính từ, không thêm đuôi -d."
+   }
+  ],
+  "u": "Postgraduate dùng cho mọi thứ diễn ra sau bằng đại học đầu tiên, như postgraduate diploma, course hay student. Đây là thuật ngữ quen thuộc ở Anh, còn người Mỹ thường nói graduate, ví dụ graduate school. Ở Anh nó cũng có thể là danh từ: a postgraduate là sinh viên đang học một chương trình như vậy."
+ },
+ "pre-arrival": {
+  "mis": [
+   {
+    "w": "We sent the guests a pre-arrival.",
+    "r": "We sent the guests a pre-arrival email.",
+    "why": "Pre-arrival là tính từ nên cần danh từ theo sau, như email hay checklist."
+   },
+   {
+    "w": "Please complete the pre-arrive form.",
+    "r": "Please complete the pre-arrival form.",
+    "why": "Tính từ này tạo từ danh từ arrival nên là pre-arrival, không phải pre-arrive."
+   }
+  ],
+  "u": "Khách sạn, trường đại học và nhà tuyển dụng dùng pre-arrival cho các bước thực hiện trước khi ai đó đến, như pre-arrival email, form hoặc briefing. Đây là tính từ có gạch nối, đứng trước danh từ. Cụm đối lập là post-arrival. Muốn nói bằng cụm thời gian thì dùng before arrival hoặc prior to arrival."
+ },
+ "prerequisite": {
+  "mis": [
+   {
+    "w": "A good teacher is prerequisite for learning.",
+    "r": "A good teacher is a prerequisite for learning.",
+    "why": "Ở đây prerequisite là danh từ đếm được nên cần mạo từ a."
+   },
+   {
+    "w": "This course has no prerequisite requirements.",
+    "r": "This course has no prerequisites.",
+    "why": "Prerequisite đã có nghĩa là điều kiện bắt buộc từ trước nên thêm requirements là thừa."
+   }
+  ],
+  "u": "Prerequisite là điều phải có trước, thường là môn học cần đạt trước khi đăng ký môn tiếp theo. Nghĩa rộng hơn cũng dùng được: trust is a prerequisite for teamwork. Người học thường ghép nó với for, và nó là danh từ hoặc, ở Mỹ, là tính từ như trong prerequisite courses."
+ },
+ "quota": {
+  "mis": [
+   {
+    "w": "The country has a quota on 500 tonnes of rice.",
+    "r": "The country has a quota of 500 tonnes of rice.",
+    "why": "Dùng quota of trước lượng được phép; quota on đứng trước loại hàng hoặc hoạt động bị giới hạn."
+   },
+   {
+    "w": "We have exceeded this month's quote.",
+    "r": "We have exceeded this month's quota.",
+    "why": "Quote là báo giá hoặc câu trích dẫn; phần định mức cố định là quota."
+   }
+  ],
+  "u": "Quota là lượng hoặc số lượng cố định được phép, như hạn ngạch nhập khẩu đường hay chỉ tiêu doanh số của một nhóm. Chính phủ áp đặt hoặc bỏ quotas, còn doanh nghiệp đạt, bỏ lỡ hoặc vượt chúng. Đây là danh từ đếm được, và dễ bị nhầm với quote."
+ },
+ "re-export": {
+  "mis": [
+   {
+    "w": "They import goods and then re-import them to Laos.",
+    "r": "They import goods and then re-export them to Laos.",
+    "why": "Re-import là đưa trở lại hàng mình đã xuất; chuyển hàng nhập sang nước khác là re-export."
+   },
+   {
+    "w": "Singapore profits from its re-exports hub.",
+    "r": "Singapore profits from its re-export hub.",
+    "why": "Danh từ bổ nghĩa cho danh từ khác giữ ở số ít nên là re-export hub."
+   }
+  ],
+  "u": "Re-export là hoạt động buôn bán hàng đã nhập vào một nước rồi gửi tiếp ra nước ngoài, thường ít hoặc không qua chế biến. Các trung tâm như Singapore và Hồng Kông kiếm tiền từ đó. Là danh từ, nó chỉ hoạt động hoặc lô hàng; cùng cách viết cũng là động từ, như to re-export components."
+ },
+ "rebranding": {
+  "mis": [
+   {
+    "w": "Rebranding is just a new advertisement.",
+    "r": "Rebranding is changing a company's name, logo or overall image.",
+    "why": "Rebranding là thay đổi toàn bộ nhận diện; một quảng cáo chỉ là phần rất nhỏ trong đó."
+   },
+   {
+    "w": "The rebranding campaign was succeeded.",
+    "r": "The rebranding campaign was successful.",
+    "why": "Succeeded là dạng động từ; tính từ nghĩa là đạt kết quả tốt là successful."
+   }
+  ],
+  "u": "Rebranding là sự thay đổi có chủ đích cách một công ty hay sản phẩm thể hiện mình, thường gồm tên, logo, khẩu hiệu và giọng điệu cùng lúc. Doanh nghiệp rebrand để xóa tiếng xấu, tiếp cận khách trẻ hoặc đánh dấu sáp nhập. Nói chung là không đếm được nhưng có thể đi với a, như a costly rebranding. Động từ là rebrand."
+ },
+ "reforestation": {
+  "mis": [
+   {
+    "w": "Reforestation has destroyed half of the forest.",
+    "r": "Deforestation has destroyed half of the forest.",
+    "why": "Reforestation là trồng lại cây; việc phá rừng gọi là deforestation."
+   },
+   {
+    "w": "The reforest project planted a million trees.",
+    "r": "The reforestation project planted a million trees.",
+    "why": "Reforest là động từ; danh từ đứng trước project là reforestation."
+   }
+  ],
+  "u": "Reforestation là việc trồng lại cây trên vùng đất rừng đã bị chặt, cháy hoặc mất đi. Chính phủ và tổ chức từ thiện triển khai các dự án reforestation để phục hồi môi trường sống của động vật và hấp thụ carbon. Người Anh đôi khi dùng reafforestation. Đừng nhầm với afforestation, nghĩa là trồng rừng ở nơi trước đó chưa có rừng."
+ },
+ "resilience": {
+  "mis": [
+   {
+    "w": "The town showed great resilient after the flood.",
+    "r": "The town showed great resilience after the flood.",
+    "why": "Resilient là tính từ; danh từ đứng sau great là resilience."
+   },
+   {
+    "w": "Farmers need more resilience of climate change.",
+    "r": "Farmers need more resilience to climate change.",
+    "why": "Resilience đi với to hoặc against cho cú sốc cần chống chịu, không dùng of."
+   }
+  ],
+  "u": "Resilience là khả năng phục hồi sau khó khăn, dù ở một người, một doanh nghiệp hay một hệ sinh thái. Đây là danh từ không đếm được, hay đứng sau các từ như climate, economic hoặc community. Ta build, show hoặc strengthen resilience, và điều phải vượt qua đi sau to. Tính từ là resilient."
+ },
+ "runoff": {
+  "mis": [
+   {
+    "w": "The water runoff the roof into the gutter.",
+    "r": "The water runs off the roof into the gutter.",
+    "why": "Runoff là danh từ; dạng động từ là cụm hai từ run off."
+   },
+   {
+    "w": "Heavy rain increases the runoffs from the farm.",
+    "r": "Heavy rain increases the runoff from the farm.",
+    "why": "Theo nghĩa này runoff không đếm được nên không thêm -s."
+   }
+  ],
+  "u": "Runoff là nước mưa hoặc tuyết tan chảy tràn trên mặt đất thay vì thấm xuống, cuốn theo đất, phân bón hay dầu mỡ đổ ra sông. Nước chảy tràn từ nông nghiệp và đô thị là nguyên nhân phổ biến gây ô nhiễm nước. Từ này thường không đếm được. Cũng có thể viết run-off, còn động từ là run off."
+ },
+ "sampling": {
+  "mis": [
+   {
+    "w": "The sampling of 100 students was too small.",
+    "r": "The sample of 100 students was too small.",
+    "why": "Sample là nhóm đã được chọn; sampling là quá trình chọn nhóm đó."
+   },
+   {
+    "w": "Random sampling means choosing the first people you meet.",
+    "r": "Convenience sampling means choosing the first people you meet.",
+    "why": "Random sampling cho mọi người cơ hội ngang nhau; chọn người dễ gặp nhất là convenience sampling."
+   }
+  ],
+  "u": "Trong nghiên cứu, sampling là phương pháp chọn người, trường học hay mẫu vật đại diện cho cả tổng thể lớn hơn. Các thuật ngữ như random, purposive và stratified sampling chỉ những cách chọn khác nhau, còn sampling frame là danh sách dùng để lấy mẫu. Kết quả của quá trình đó gọi là a sample."
+ },
+ "seasonality": {
+  "mis": [
+   {
+    "w": "Seasonality is when the weather changes.",
+    "r": "Seasonality is a regular rise and fall in demand over the year.",
+    "why": "Seasonality mô tả quy luật lặp lại hằng năm của kinh doanh hoặc nhu cầu, không phải thời tiết."
+   },
+   {
+    "w": "Tourism seasonalities are a big problem.",
+    "r": "Tourism seasonality is a big problem.",
+    "why": "Seasonality không đếm được và không có số nhiều theo nghĩa này."
+   }
+  ],
+  "u": "Seasonality là quy luật có thể dự đoán khi nhu cầu, doanh thu hoặc giá tăng giảm vào những thời điểm nhất định trong năm. Khu nghỉ dưỡng ven biển, khu trượt tuyết và cửa hàng bán lẻ đều lập kế hoạch dựa trên nó. Từ này không đếm được và hay đứng sau tourism, retail hay demand. Tính từ là seasonal, như seasonal workers."
+ },
+ "sewage": {
+  "mis": [
+   {
+    "w": "The sewages flow into the canal.",
+    "r": "The sewage flows into the canal.",
+    "why": "Sewage không đếm được, đi với động từ số ít và không có dạng số nhiều."
+   },
+   {
+    "w": "Workers repaired the sewage under the street.",
+    "r": "Workers repaired the sewer under the street.",
+    "why": "Sewage là chất thải; đường ống ngầm dẫn nó đi là sewer."
+   }
+  ],
+  "u": "Sewage là nước bẩn và chất thải của người thoát ra từ nhà vệ sinh, nhà bếp và nhà máy. Nó chảy qua cống đến nhà máy xử lý; nếu không được xử lý trước thì làm ô nhiễm sông và bãi biển. Từ này không đếm được nên viết raw sewage, không phải a sewage. Chính hệ thống đường ống được gọi là sewerage trong tiếng Anh Anh."
+ },
+ "shipper": {
+  "mis": [
+   {
+    "w": "The shipper delivered the parcel to my house.",
+    "r": "The carrier delivered the parcel to my house.",
+    "why": "Shipper là bên gửi hàng; carrier hay courier mới là bên vận chuyển và giao hàng."
+   },
+   {
+    "w": "The shipper receives the goods at the port.",
+    "r": "The consignee receives the goods at the port.",
+    "why": "Shipper là người gửi; người nhận hàng là consignee."
+   }
+  ],
+  "u": "Trong logistics, shipper là bên gửi hàng, thường là người bán hoặc nhà xuất khẩu ghi trên vận đơn. Shipper giao hàng cho carrier, bên này chuyển đến consignee. Từ này không chỉ con tàu hay tài xế. Đây là danh từ đếm được, và shipper thường cung cấp trọng lượng cùng mô tả hàng hóa."
+ },
+ "sourcing": {
+  "mis": [
+   {
+    "w": "We are sourcing for new suppliers in Asia.",
+    "r": "We are sourcing materials from suppliers in Asia.",
+    "why": "Source nhận hàng hóa làm tân ngữ, và from chỉ nhà cung cấp hay nơi mua."
+   },
+   {
+    "w": "Sourcing means selling goods to customers.",
+    "r": "Sourcing means finding suppliers to buy goods from.",
+    "why": "Sourcing thuộc phía mua hàng của doanh nghiệp, không phải phía bán."
+   }
+  ],
+  "u": "Sourcing là công việc phía mua: tìm và chọn nhà cung cấp nguyên liệu, linh kiện hoặc dịch vụ. Doanh nghiệp nói về global sourcing, ethical sourcing và local sourcing tùy nơi và cách họ mua. Từ này không đếm được. Động từ source nhận hàng hóa làm tân ngữ, như to source cotton from India."
+ },
+ "specimen": {
+  "mis": [
+   {
+    "w": "Scientists collected three specimen.",
+    "r": "Scientists collected three specimens.",
+    "why": "Specimen là danh từ đếm được nên sau three phải dùng dạng số nhiều specimens."
+   },
+   {
+    "w": "The museum keeps a speciman of the beetle.",
+    "r": "The museum keeps a specimen of the beetle.",
+    "why": "Từ này kết thúc bằng -men chứ không phải -man."
+   }
+  ],
+  "u": "Specimen là một mẫu vật thực vật, động vật, đá hay dịch cơ thể được thu thập để nghiên cứu hoặc xét nghiệm. Bảo tàng lưu giữ chúng, còn bệnh viện lấy mẫu máu hoặc nước tiểu gửi phòng xét nghiệm. Từ này cũng chỉ một ví dụ tiêu biểu, như a fine specimen of an oak. Số nhiều là specimens."
+ },
+ "stockout": {
+  "mis": [
+   {
+    "w": "The shop was stockout of rice.",
+    "r": "The shop had a stockout of rice.",
+    "why": "Stockout là danh từ chỉ sự kiện; cụm tính từ tương ứng là out of stock."
+   },
+   {
+    "w": "A stockout is when we hold too much stock.",
+    "r": "A stockout is when we hold no stock of an item.",
+    "why": "Stockout là tình trạng hết hàng chứ không phải thừa; thừa hàng gọi là overstock."
+   }
+  ],
+  "u": "Stockout xảy ra khi khách muốn mua một mặt hàng mà cửa hàng hay kho đã hết. Nhà bán lẻ đo tỷ lệ stockout và cố tránh các stockout tốn kém bằng dự báo tốt hơn và tồn kho an toàn. Từ này là danh từ đếm được, đôi khi viết stock-out. Nó là vấn đề ngược lại với overstock."
+ },
+ "storytelling": {
+  "mis": [
+   {
+    "w": "Brands use storytellings to sell more.",
+    "r": "Brands use storytelling to sell more.",
+    "why": "Storytelling không đếm được và không có số nhiều."
+   },
+   {
+    "w": "Storytelling is a person who tells stories.",
+    "r": "A storyteller is a person who tells stories.",
+    "why": "Storytelling là hoạt động; người kể chuyện là storyteller."
+   }
+  ],
+  "u": "Storytelling là nghệ thuật dùng một câu chuyện để giữ sự chú ý, dù bên đống lửa hay trong một quảng cáo. Trong kinh doanh, brand storytelling gắn giá trị của công ty với một câu chuyện con người để khách hàng ghi nhớ. Từ này không đếm được. Người làm việc đó là storyteller."
+ },
+ "surcharge": {
+  "mis": [
+   {
+    "w": "Carriers add a surcharge on 5 dollars per box.",
+    "r": "Carriers add a surcharge of 5 dollars per box.",
+    "why": "Số tiền đi sau surcharge bằng of; on dùng cho hàng hóa hay dịch vụ bị áp phụ phí."
+   },
+   {
+    "w": "Many shippers add a surcharge off the basic rate.",
+    "r": "Many shippers add a surcharge on top of the basic rate.",
+    "why": "Surcharge được cộng thêm vào giá cơ bản, không bao giờ trừ đi."
+   }
+  ],
+  "u": "Surcharge là khoản phí bổ sung cộng vào giá thông thường, thường nêu rõ lý do như chi phí nhiên liệu, mùa cao điểm hay thanh toán trễ. Hãng tàu ghi fuel surcharge tách riêng khỏi cước cơ bản. Đây là danh từ đếm được, với các động từ thường gặp là impose, add và pay."
+ },
+ "testimonial": {
+  "mis": [
+   {
+    "w": "The site shows testimony from happy clients.",
+    "r": "The site shows testimonials from happy clients.",
+    "why": "Testimony là lời khai trước tòa; lời khen của khách hàng là testimonial."
+   },
+   {
+    "w": "We posted a testimonial of a customer.",
+    "r": "We posted a testimonial from a customer.",
+    "why": "Testimonial xuất phát từ người đưa ra nó nên dùng from."
+   }
+  ],
+  "u": "Testimonial là lời nhận xét của chính khách hàng khen sản phẩm hay dịch vụ, thường đặt trên trang chủ kèm tên và ảnh để tạo niềm tin. Có thể ở dạng văn bản, âm thanh hoặc video. Đây là danh từ đếm được. Đôi khi nó còn chỉ một buổi vinh danh trang trọng. Đừng nhầm với testimony."
+ },
+ "touchpoint": {
+  "mis": [
+   {
+    "w": "A touchpoint is only a physical shop.",
+    "r": "A touchpoint is any point of contact, including a website, call or delivery.",
+    "why": "Touchpoint bao gồm mọi lần khách tương tác với thương hiệu chứ không chỉ cửa hàng."
+   },
+   {
+    "w": "We make touchpoints at every stage.",
+    "r": "We map touchpoints at every stage.",
+    "why": "Touchpoint vốn đã tồn tại; ta map, identify hoặc improve chúng chứ không make."
+   }
+  ],
+  "u": "Touchpoint là bất kỳ thời điểm nào khách hàng gặp thương hiệu: quảng cáo, trang web, cuộc gọi, tài xế giao hàng hay hóa đơn. Người làm marketing vẽ sơ đồ touchpoints dọc hành trình khách hàng để tìm điểm yếu. Đây là danh từ đếm được, viết touchpoint hoặc touch point, thường đi với key, digital hay customer."
+ },
+ "validity": {
+  "mis": [
+   {
+    "w": "The ticket's validity is valid for one month.",
+    "r": "The ticket is valid for one month.",
+    "why": "Validity là danh từ còn valid là tính từ; không nói validity is valid."
+   },
+   {
+    "w": "We doubted the validation of his claim.",
+    "r": "We doubted the validity of his claim.",
+    "why": "Validation là hành động kiểm tra; tính hợp lệ hay đúng đắn là validity."
+   }
+  ],
+  "u": "Validity là trạng thái hợp lệ về pháp lý hoặc vững về logic, đồng thời chỉ thời hạn một giấy tờ còn dùng được. Ta có thể kiểm tra validity của visa, nghi ngờ validity của một lập luận, hoặc nói thẻ có validity năm năm. Từ này không đếm được, tính từ của nó là valid."
+ },
+ "velocity": {
+  "mis": [
+   {
+    "w": "Velocity is the same as speed.",
+    "r": "Velocity is speed in a particular direction.",
+    "why": "Trong vật lý velocity có kèm hướng, còn speed thì không."
+   },
+   {
+    "w": "The ball reached a high velocity of speed.",
+    "r": "The ball reached a high velocity.",
+    "why": "Velocity đã mang nghĩa tốc độ có hướng nên thêm of speed là thừa."
+   }
+  ],
+  "u": "Trong khoa học, velocity là tốc độ thay đổi vị trí của vật theo một hướng nhất định, đo bằng mét trên giây. Một chiếc xe vào cua với tốc độ không đổi vẫn đổi velocity vì hướng thay đổi. Tiếng Anh đời thường hay dùng speed thay thế. Wind velocity và escape velocity là các thuật ngữ chuẩn."
+ },
+ "warehousing": {
+  "mis": [
+   {
+    "w": "A warehousing is near the port.",
+    "r": "A warehouse is near the port.",
+    "why": "Warehousing là dịch vụ hay hoạt động; tòa nhà là warehouse."
+   },
+   {
+    "w": "We pay a lot for warehousings.",
+    "r": "We pay a lot for warehousing.",
+    "why": "Warehousing không đếm được nên không thêm -s."
+   }
+  ],
+  "u": "Warehousing là hoạt động kinh doanh lưu trữ hàng hóa trong kho cho đến khi bán hoặc vận chuyển, thường kèm đóng gói và phân phối. Doanh nghiệp trả warehousing costs, còn cold-chain warehousing giữ thực phẩm lạnh. Từ này không đếm được và chỉ dịch vụ, còn warehouse là tòa nhà."
+ },
+ "wastewater": {
+  "mis": [
+   {
+    "w": "The factory pours wastewaters into the river.",
+    "r": "The factory pours wastewater into the river.",
+    "why": "Wastewater không đếm được và không có dạng số nhiều."
+   },
+   {
+    "w": "Farmers use wasted water to irrigate crops.",
+    "r": "Farmers use wastewater to irrigate crops.",
+    "why": "Wasted water là nước bị lãng phí; wastewater là nước đã qua sử dụng từ nhà ở hoặc công nghiệp."
+   }
+  ],
+  "u": "Wastewater là nước đã được dùng trong gia đình, trang trại hay nhà máy và giờ mang theo bụi bẩn, hóa chất hoặc chất thải. Nó phải được xử lý trước khi thải ra hoặc tái sử dụng. Sewage là phần chứa chất thải của người. Từ này viết liền một chữ và không đếm được."
+ },
+ "watershed": {
+  "mis": [
+   {
+    "w": "The watershed is the water in the river.",
+    "r": "The watershed is the land area that drains into the river.",
+    "why": "Watershed là vùng đất thu nước mưa đổ vào sông, không phải bản thân nước."
+   },
+   {
+    "w": "Pollution has damaged the water shed.",
+    "r": "Pollution has damaged the watershed.",
+    "why": "Từ này viết liền một chữ, watershed."
+   }
+  ],
+  "u": "Trong địa lý, watershed là toàn bộ vùng đất mà nước mưa và dòng suối chảy vào cùng một sông hoặc hồ. Các nhà quản lý bảo vệ thượng nguồn để giữ cho hồ chứa sạch. Tiếng Anh Mỹ ưa dùng nghĩa này, còn tiếng Anh Anh thường chỉ đường sườn núi ngăn hai vùng như vậy. Từ này cũng có nghĩa là bước ngoặt."
+ },
+ "wetland": {
+  "mis": [
+   {
+    "w": "A wetland is the same as a lake.",
+    "r": "A wetland is land that stays soaked or shallowly flooded, unlike a lake.",
+    "why": "Wetland là vùng đất giống đầm lầy với nước nông hoặc đất bão hòa nước, không phải mặt nước sâu."
+   },
+   {
+    "w": "We visited the wet land near the river.",
+    "r": "We visited the wetland near the river.",
+    "why": "Từ này viết liền một chữ, wetland."
+   }
+  ],
+  "u": "Wetland là khu vực mà nước bao phủ hoặc làm bão hòa mặt đất trong phần lớn năm, như đầm lầy, đầm sình hay rừng ngập mặn. Những môi trường sống này nuôi chim, cá và thực vật, lọc ô nhiễm và hấp thụ lũ. Từ này đếm được, và dạng số nhiều wetlands cũng dùng cho cả một vùng."
+ },
+ "ant": {
+  "mis": [
+   {
+    "w": "There are many ant in the kitchen.",
+    "r": "There are many ants in the kitchen.",
+    "why": "Ant đếm được; many phải đi với dạng số nhiều ants."
+   },
+   {
+    "w": "My ant lives in Hue.",
+    "r": "My aunt lives in Hue.",
+    "why": "Ant là con kiến; chị hoặc em của bố mẹ là aunt."
+   }
+  ],
+  "u": "Ants là loài côn trùng nhỏ sống và làm việc cùng nhau trong những tổ có tổ chức do một kiến chúa dẫn dắt. Sức mạnh so với thân hình và thói quen đi thành hàng khiến chúng trở thành biểu tượng của sự chăm chỉ. Có thể thấy ants trong bếp hoặc vườn. Trong vài giọng, ant nghe giống aunt nhưng cách viết khác nhau."
+ },
+ "athletics": {
+  "mis": [
+   {
+    "w": "An athletics won the race.",
+    "r": "An athlete won the race.",
+    "why": "Athletics là môn thể thao hay các nội dung thi; người thi đấu là athlete."
+   },
+   {
+    "w": "In Britain, athletics means any game with a ball.",
+    "r": "In Britain, athletics means track and field events such as running and jumping.",
+    "why": "Athletics ở Anh gồm chạy, nhảy và ném, không phải các môn bóng."
+   }
+  ],
+  "u": "Athletics là nhóm môn thể thao dựa trên chạy, nhảy và ném, mà người Mỹ gọi là track and field. Trong một số ngữ cảnh, nhất là trường học ở Mỹ, nó bao hàm mọi môn thi đấu. Từ này đi với động từ số ít, như Athletics is popular here. Vận động viên là athlete."
+ },
+ "cliff": {
+  "mis": [
+   {
+    "w": "We saw the clif above the sea.",
+    "r": "We saw the cliff above the sea.",
+    "why": "Từ này viết với hai chữ f: cliff."
+   },
+   {
+    "w": "A cliff is a flat hill beside the sea.",
+    "r": "A cliff is a steep, high rock face, often beside the sea.",
+    "why": "Cliff là vách đá dốc đứng, không phải đồi bằng phẳng."
+   }
+  ],
+  "u": "Cliff là mặt đá cao và dốc, thường ở rìa biển hoặc thung lũng sông. Biển cảnh báo yêu cầu du khách tránh xa mép, và có người nhảy cliff diving hoặc leo vách đá biển để chơi thể thao. Có thể đi dọc cliff top hoặc rơi khỏi a cliff. Crag và bluff là các từ gần nghĩa."
+ },
+ "dice": {
+  "mis": [
+   {
+    "w": "She rolled a dice and got a six.",
+    "r": "She rolled a die and got a six.",
+    "why": "Chặt chẽ thì dice là số nhiều và một viên là a die, dù nhiều người nay vẫn nói a dice."
+   },
+   {
+    "w": "Roll the dices again.",
+    "r": "Roll the dice again.",
+    "why": "Dice đã là số nhiều nên dices là sai."
+   }
+  ],
+  "u": "Dice là những khối lập phương nhỏ có từ một đến sáu chấm, được tung để ra số ngẫu nhiên trong trò chơi bàn và cờ bạc. Theo chuẩn, số ít là die, dù lời nói hằng ngày thường dùng dice cho cả một viên. Người ta nói throw the dice hoặc a pair of dice. Làm động từ, dice nghĩa là cắt thực phẩm thành khối nhỏ."
+ },
+ "fragrance": {
+  "mis": [
+   {
+    "w": "The soup has a nice fragrance.",
+    "r": "The soup has a nice aroma.",
+    "why": "Fragrance hợp với hoa và nước hoa; mùi thức ăn đang nấu là aroma."
+   },
+   {
+    "w": "The garden is full of fragrance flowers.",
+    "r": "The garden is full of fragrant flowers.",
+    "why": "Fragrance là danh từ; tính từ đứng trước flowers là fragrant."
+   }
+  ],
+  "u": "Fragrance là mùi thơm dễ chịu, nhất là từ hoa, xà phòng hay nước hoa. Từ này có thể không đếm được, như the fragrance of roses, hoặc đếm được khi chỉ một sản phẩm, như a new men's fragrance. Thức ăn có aroma chứ không có fragrance. Tính từ là fragrant."
+ },
+ "genius": {
+  "mis": [
+   {
+    "w": "Mozart was genius.",
+    "r": "Mozart was a genius.",
+    "why": "Ở đây genius là danh từ chỉ người nên cần mạo từ a."
+   },
+   {
+    "w": "Einstein and Newton were geniuss.",
+    "r": "Einstein and Newton were geniuses.",
+    "why": "Số nhiều của genius là geniuses."
+   }
+  ],
+  "u": "Genius là người có trí tuệ hoặc tài năng sáng tạo phi thường, ví dụ a musical genius. Cùng từ đó cũng chỉ chính loại năng lực ấy, như trong a stroke of genius, khi đó không đếm được. Bạn bè có thể đùa gọi ai đó là genius khi họ giải được chuyện nhỏ. Số nhiều là geniuses."
+ },
+ "gulp": {
+  "mis": [
+   {
+    "w": "He drank a gulp water.",
+    "r": "He drank a gulp of water.",
+    "why": "Gulp là danh từ chỉ một lượng nên cần of trước thứ được nuốt."
+   },
+   {
+    "w": "She took a small gulp of hot tea to taste it.",
+    "r": "She took a small sip of hot tea to taste it.",
+    "why": "Gulp là ngụm lớn và nhanh; ngụm nhỏ để nếm là sip."
+   }
+  ],
+  "u": "Gulp là một ngụm lớn, nuốt nhanh đồ uống hoặc không khí, như khi rất khát. Người ta uống a big gulp of water hoặc cạn ly in one gulp. Đây là danh từ đếm được. Cùng từ đó là động từ, và gulp down nghĩa là nuốt vội. Ngụm nhỏ hơn gọi là sip."
+ },
+ "ointment": {
+  "mis": [
+   {
+    "w": "I need a ointment for my burn.",
+    "r": "I need an ointment for my burn.",
+    "why": "Ointment bắt đầu bằng âm nguyên âm nên mạo từ là an."
+   },
+   {
+    "w": "Swallow the ointment twice a day.",
+    "r": "Apply the ointment to the skin twice a day.",
+    "why": "Ointment được thoa lên da, không phải nuốt."
+   }
+  ],
+  "u": "Ointment là loại thuốc đặc, béo mà bạn thoa lên da để chữa bỏng, vết cắt, phát ban hoặc da khô. Các loại thường gặp gồm thuốc mỡ kẽm, kháng sinh và bỏng. Từ này có thể không đếm được hoặc tính theo tuýp. Ta apply hoặc rub it in. Ointment đặc hơn cream, loại nhẹ hơn."
+ },
+ "peel": {
+  "mis": [
+   {
+    "w": "He slipped on a banana peal.",
+    "r": "He slipped on a banana peel.",
+    "why": "Peel (vỏ trái cây) viết với ee; peal là tiếng chuông ngân."
+   },
+   {
+    "w": "Do not eat the peeling.",
+    "r": "Do not eat the peel.",
+    "why": "Peeling là hành động bóc hay lớp bong tróc; lớp vỏ của quả là peel."
+   }
+  ],
+  "u": "Peel là lớp vỏ mỏng bên ngoài của trái cây hoặc rau củ, như vỏ cam hay vỏ chuối. Bạn có thể bào vỏ chanh vào bánh để tạo hương vị. Thường là danh từ không đếm được, và động từ peel nghĩa là bóc lớp đó đi. Trong bếp, vỏ táo và khoai tây cũng gọi là peel, còn chuối và cam thì bóc bằng tay."
+ },
+ "revenge": {
+  "mis": [
+   {
+    "w": "He took revenge to his rival.",
+    "r": "He took revenge on his rival.",
+    "why": "Revenge được thực hiện lên người bị trả thù nên giới từ là on."
+   },
+   {
+    "w": "She revenged her brother's death.",
+    "r": "She avenged her brother's death.",
+    "why": "Động từ chỉ việc trả thù thay người khác là avenge; revenge là danh từ."
+   }
+  ],
+  "u": "Revenge là việc làm hại ai đó để đáp lại điều họ đã gây ra cho mình, thường kèm cơn giận dữ mạnh. Ta take, get hoặc seek revenge, và hay nói là ngọt ngào. Từ này không đếm được và theo sau là on cộng người bị trả thù. Động từ tương ứng là avenge, còn revenge chủ yếu là danh từ."
+ },
+ "sentient": {
+  "mis": [
+   {
+    "w": "Scientists ask if robots can become sentimental.",
+    "r": "Scientists ask if robots can become sentient.",
+    "why": "Sentimental là đa cảm, hoài niệm; sentient là có khả năng cảm nhận."
+   },
+   {
+    "w": "The sentience beings in the film are aliens.",
+    "r": "The sentient beings in the film are aliens.",
+    "why": "Sentience là danh từ; tính từ đứng trước beings là sentient."
+   }
+  ],
+  "u": "Sentient mô tả một sinh vật có thể cảm nhận và tri giác, chẳng hạn đau hay vui, nên có một dạng nhận thức nào đó. Triết gia tranh luận về sentience của động vật, còn khoa học viễn tưởng hỏi liệu máy móc có thể sentient không. Đây là tính từ dùng trong văn trang trọng hoặc chuyên môn. Danh từ là sentience."
+ },
+ "sickness": {
+  "mis": [
+   {
+    "w": "I have a sickness today so I cannot come.",
+    "r": "I am sick today so I cannot come.",
+    "why": "Với bệnh ngắn ngày, dùng tính từ sick hoặc ill thay vì danh từ sickness."
+   },
+   {
+    "w": "She took two weeks of sickness.",
+    "r": "She took two weeks of sick leave.",
+    "why": "Thời gian nghỉ làm vì bệnh gọi là sick leave, không chỉ riêng sickness."
+   }
+  ],
+  "u": "Sickness là tình trạng bị bệnh, hoặc một căn bệnh cụ thể, như motion sickness hay morning sickness. Ở nơi làm việc kiểu Anh, nó xuất hiện trong sickness absence và sickness benefit. Với cảm lạnh thông thường, người ta dùng tính từ: I am sick hoặc I am ill. Từ này chủ yếu không đếm được, nhưng một căn bệnh có tên thì đếm được."
+ },
+ "skinny": {
+  "mis": [
+   {
+    "w": "You look so skinny and beautiful.",
+    "r": "You look so slim and beautiful.",
+    "why": "Skinny thường mang sắc thái tiêu cực; slim là từ tích cực cho dáng người thon gọn."
+   },
+   {
+    "w": "She wore a skin jeans.",
+    "r": "She wore skinny jeans.",
+    "why": "Tính từ là skinny chứ không phải skin; jeans là số nhiều nên không có mạo từ a."
+   }
+  ],
+  "u": "Skinny miêu tả người rất gầy, và thường gợi ý rằng người đó quá gầy hoặc trông yếu. Slim và slender nghe dễ chịu hơn. Với quần áo thì trung tính: skinny jeans ôm sát chân. Ảnh cũ cho thấy Tom từng skinny. Nói thẳng ai đó là skinny có thể bị coi là thô lỗ."
+ },
+ "tomb": {
+  "mis": [
+   {
+    "w": "We visited the ancient tumb near Hue.",
+    "r": "We visited the ancient tomb near Hue.",
+    "why": "Từ này kết thúc bằng -mb với chữ b câm nên viết là tomb."
+   },
+   {
+    "w": "The cemetery has many tombs dug in the ground.",
+    "r": "The cemetery has many graves dug in the ground.",
+    "why": "Tomb là phòng hoặc công trình xây; hố đào trong đất là grave."
+   }
+  ],
+  "u": "Tomb là phòng, công trình hoặc đài tưởng niệm chứa thi hài, như lăng tẩm vua gần Huế hay phòng chôn trong kim tự tháp. Nó được xây trên hoặc dưới mặt đất và thường lộng lẫy hơn grave, tức hố đào trong đất. Chữ b câm: đọc /tuːm/. Tomb raider là cụm từ quen thuộc."
+ },
+ "township": {
+  "mis": [
+   {
+    "w": "A township is a very large city.",
+    "r": "A township is a small administrative area, usually smaller than a city.",
+    "why": "Township là đơn vị hành chính nhỏ của vùng đất, không phải thành phố lớn."
+   },
+   {
+    "w": "She works at the town ship office.",
+    "r": "She works at the township office.",
+    "why": "Từ này viết liền một chữ, township."
+   }
+  ],
+  "u": "Township là một đơn vị hành chính nhỏ. Ở Mỹ và Canada nó là phân khu của hạt có chính quyền địa phương riêng, còn ở Nam Phi chỉ khu dân cư đô thị bị tách biệt thời apartheid. Ở Việt Nam có thể dịch là thị trấn. Đừng nhầm với thành phố lớn hơn."
+ },
+ "ameliorate": {
+  "mis": [
+   {
+    "w": "The new law ameliorated to living conditions.",
+    "r": "The new law ameliorated living conditions.",
+    "why": "Ameliorate là ngoại động từ, nhận tân ngữ trực tiếp, không có to."
+   },
+   {
+    "w": "The ameliorate of conditions took years.",
+    "r": "The improvement of conditions took years.",
+    "why": "Ameliorate là động từ; danh từ là amelioration, hoặc đơn giản hơn là improvement."
+   }
+  ],
+  "u": "Ameliorate nghĩa là làm cho tình huống xấu hoặc khó khăn tốt lên, thường trong văn trang trọng về chính sách, sức khỏe hay điều kiện xã hội. Ta ameliorate poverty, pain hoặc the effects of a crisis. Động từ này nhận tân ngữ trực tiếp. Nó trang trọng hơn improve, và danh từ là amelioration."
+ },
+ "analytics": {
+  "mis": [
+   {
+    "w": "We check the website analytic every day.",
+    "r": "We check the website analytics every day.",
+    "why": "Từ này là analytics, không có dạng số ít theo nghĩa này."
+   },
+   {
+    "w": "We did an analytics of our sales.",
+    "r": "We did an analysis of our sales.",
+    "why": "An analysis là một lần phân tích; analytics là việc dùng công cụ dữ liệu liên tục."
+   }
+  ],
+  "u": "Analytics là việc dùng dữ liệu và phần mềm để đo hiệu quả và hiểu hành vi, như khách truy cập đọc trang nào. Từ này tận cùng bằng -s nhưng thường được coi là số ít: Web analytics shows... Danh từ hay gặp trong data analytics và predictive analytics. Một lần nghiên cứu dữ liệu riêng lẻ gọi là an analysis."
+ },
+ "arch": {
+  "mis": [
+   {
+    "w": "The student drew an arch of a circle.",
+    "r": "The student drew an arc of a circle.",
+    "why": "Arc là đường cong; arch là công trình cong như trong cây cầu."
+   },
+   {
+    "w": "The cat arch its back.",
+    "r": "The cat arches its back.",
+    "why": "Là động từ, arch thêm -es ở ngôi thứ ba số ít."
+   }
+  ],
+  "u": "Arch là hình chữ U ngược cong, thường xây để đỡ cầu, cửa ra vào hoặc tường. Vòm đá có thể tồn tại hàng thế kỷ, còn arch of the foot là phần cong của lòng bàn chân. Nó cũng là động từ, như the cat arched its back. Đừng nhầm với arc, tức đường cong."
+ },
+ "archeologist": {
+  "mis": [
+   {
+    "w": "She is an archeologist who studies dinosaurs.",
+    "r": "She is a paleontologist who studies dinosaurs.",
+    "why": "Nhà khảo cổ nghiên cứu lịch sử loài người qua hiện vật; hóa thạch khủng long do nhà cổ sinh vật học nghiên cứu."
+   },
+   {
+    "w": "He studies archeology and is an archeology.",
+    "r": "He studies archeology and is an archeologist.",
+    "why": "Người làm nghề là archeologist; archeology là ngành học."
+   }
+  ],
+  "u": "Archeologist là nhà nghiên cứu tìm hiểu quá khứ loài người bằng cách khai quật và khảo sát công trình, dụng cụ, đồ gốm và các di vật khác. Công việc thực địa tại địa điểm là cốt lõi. Tiếng Anh Mỹ viết archeologist hoặc archaeologist; tiếng Anh Anh ưa archaeologist. Ngành học là archeology."
+ }
+}
