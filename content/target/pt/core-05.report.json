@@ -1,0 +1,5392 @@
+{
+ "at": "2026-12-01T17:06:14.037Z",
+ "accepted": 118,
+ "rejected": [
+  {
+   "form": "sete",
+   "word": "sete",
+   "why": [
+    "cổng: sete: ngôn ngữ nghĩa lạ it",
+    "sau sửa: giám khảo A: IPA is incorrect; 'sete' is pronounced /ˈsɛ.tʃi/ (open e), not /ˈse.tʃi/ (closed e). / cổng: sete: ngôn ngữ nghĩa lạ it"
+   ]
+  },
+  {
+   "form": "direto",
+   "word": "direto",
+   "why": [
+    "cổng: direto: ngôn ngữ nghĩa lạ it",
+    "sau sửa: cổng: direto: ngôn ngữ nghĩa lạ it"
+   ]
+  },
+  {
+   "form": "cheiro",
+   "word": "cheiro",
+   "why": [
+    "cổng: cheiro: ngôn ngữ nghĩa lạ it",
+    "sau sửa: cổng: cheiro: ngôn ngữ nghĩa lạ it"
+   ]
+  },
+  {
+   "form": "rio",
+   "word": "rio",
+   "why": [
+    "cổng: rio: ngôn ngữ nghĩa lạ it",
+    "sau sửa: cổng: rio: ngôn ngữ nghĩa lạ it"
+   ]
+  },
+  {
+   "form": "saída",
+   "word": "saída",
+   "why": [
+    "cổng: saída: ngôn ngữ nghĩa lạ it",
+    "sau sửa: cổng: saída: ngôn ngữ nghĩa lạ it"
+   ]
+  },
+  {
+   "form": "cheia",
+   "word": "cheio",
+   "why": [
+    "trùng lemma"
+   ]
+  },
+  {
+   "form": "eddie",
+   "why": "skip: proper name"
+  },
+  {
+   "form": "prestes",
+   "word": "presto",
+   "why": [
+    "giám khảo A: The word 'presto' is not the same as 'prestes', which is the correct form for 'about to'.",
+    "giám khảo B: Lemma is 'presto' but key is 'prestes'; 'prestes' is the standard invariable form used in the example ('está prestes a'). The entry conflates the two forms incorrectly.",
+    "sau sửa: dịch ngược lệch: de / cổng: prestes: exForm thừa"
+   ]
+  },
+  {
+   "form": "in",
+   "why": "skip: not a standard Portuguese word"
+  },
+  {
+   "form": "acesso",
+   "word": "acesso",
+   "why": [
+    "LanguageTool: MORFOLOGIK_RULE_PT_BR: Wi – Encontrado possível erro de ortografia.",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "ligado",
+   "word": "ligado",
+   "why": [
+    "dịch ngược lệch: es,fr,de,id",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "prefeito",
+   "word": "prefeito",
+   "why": [
+    "LanguageTool: REDUNDANCY_INAUGURAR_NOVO: inaugurou a nova – Para conferir mais clareza ao seu texto, evite pleonasmos.",
+    "sau sửa: dịch ngược lệch: id / cổng: prefeito: thiếu nghĩa id"
+   ]
+  },
+  {
+   "form": "usado",
+   "word": "usado",
+   "why": [
+    "dịch ngược lệch: id",
+    "cổng: usado: thiếu nghĩa id",
+    "sau sửa: dịch ngược lệch: id / cổng: usado: thiếu nghĩa id"
+   ]
+  },
+  {
+   "form": "chuva",
+   "word": "chuva",
+   "why": [
+    "dịch ngược lệch: id",
+    "cổng: chuva: thiếu nghĩa id",
+    "sau sửa: dịch ngược lệch: id / cổng: chuva: thiếu nghĩa id"
+   ]
+  },
+  {
+   "form": "honesto",
+   "word": "honesto",
+   "why": [
+    "dịch ngược lệch: id",
+    "cổng: honesto: thiếu nghĩa id; honesto: câu ví dụ không chứa \"honesto\"",
+    "sau sửa: dịch ngược lệch: id / cổng: honesto: thiếu nghĩa id"
+   ]
+  },
+  {
+   "form": "militar",
+   "word": "militar",
+   "why": [
+    "dịch ngược lệch: id,th",
+    "cổng: militar: thiếu nghĩa id",
+    "sau sửa: dịch ngược lệch: id,th / cổng: militar: thiếu nghĩa id"
+   ]
+  },
+  {
+   "form": "roubo",
+   "word": "roubo",
+   "why": [
+    "dịch ngược lệch: id",
+    "cổng: roubo: thiếu nghĩa id",
+    "sau sửa: dịch ngược lệch: id / cổng: roubo: thiếu nghĩa id"
+   ]
+  },
+  {
+   "form": "lance",
+   "word": "lance",
+   "why": [
+    "dịch ngược lệch: id",
+    "cổng: lance: thiếu nghĩa id",
+    "sau sửa: dịch ngược lệch: id,hi / cổng: lance: thiếu nghĩa id"
+   ]
+  },
+  {
+   "form": "soar",
+   "word": "soar",
+   "why": [
+    "giám khảo B: Incorrect translation for 'soar', should be 'to rise' or 'to fly' instead of 'to sound'",
+    "dịch ngược lệch: id",
+    "cổng: soar: thiếu nghĩa id",
+    "sau sửa: giám khảo A: Example sentence is unnatural/incorrect; 'soar' means to make a sound, not to rise (that is 'subir'). The English translation 'to rise' is also a mistranslation of the primary sense. / giám khảo B: English translation 'to rise' does not match Portuguese 'soar', which means 'to sound' or 'to ring' / dịch ngược lệch: vi,es,fr,de,id,th,zh,ja,ko,hi,ar,ru,tr / cổng: soar: thiếu nghĩa id"
+   ]
+  },
+  {
+   "form": "útil",
+   "word": "útil",
+   "why": [
+    "dịch ngược lệch: id",
+    "cổng: útil: thiếu nghĩa id",
+    "sau sửa: dịch ngược lệch: id / cổng: útil: thiếu nghĩa id"
+   ]
+  },
+  {
+   "form": "admitir",
+   "word": "admitir",
+   "why": [
+    "dịch ngược lệch: id",
+    "cổng: admitir: thiếu nghĩa id",
+    "sau sửa: dịch ngược lệch: id / cổng: admitir: thiếu nghĩa id"
+   ]
+  },
+  {
+   "form": "walter",
+   "why": "skip: proper name"
+  },
+  {
+   "form": "europa",
+   "why": "skip: proper name"
+  },
+  {
+   "form": "leste",
+   "word": "leste",
+   "why": [
+    "giám khảo A: IPA is incorrect; 'leste' is pronounced /ˈlɛs.tʃi/ or /ˈlɛs.ti/, not /ˈlɛʃ.tʃi/ (which implies a 'sh' sound not present in standard pt-BR for this word, though 'ch' is /tʃ/ or /ʃ/ depending on region, the provided IPA mixes elements incorrectly or represents a non-standard variant). More critically, the IPA provided /ˈlɛʃ.tʃi/ is phonetically inconsistent for 'leste'.",
+    "sau sửa: giám khảo A: IPA is incorrect; 'leste' is pronounced /ˈlɛs.tʃi/ or /ˈlɛs.ti/, not /ˈlɛs.tʃi/ with a 'tʃ' sound which is not standard for this word in most pt-BR dialects (usually /tʃ/ or /ti/ depending on region, but the provided IPA /ˈlɛs.tʃi/ is actually a valid representation for the 's' before 't' in some analyses, however, the standard IPA for 'leste' is often cited as /ˈlɛs.tʃi/ or /ˈlɛs.ti/. Let's re-evaluate. Actually, 'leste' ends in -te. In pt-BR, 's' before 't' often becomes /ʃ/ or /s/. The IPA provided is /ˈlɛs.tʃi/. This implies the 's' is /s/ and 't' is /tʃ/? No, 'leste' is /ˈlɛs.tʃi/ is a common transcription for the 's' becoming /ʃ/ or /s/ and the 't' being /t/. Wait, the IPA provided is /ˈlɛs.tʃi/. This looks like 'les-tchi'. The word is 'leste'. The 's' is between vowels. In pt-BR, 's' between vowels is /z/. So it should be /ˈlɛz.tʃi/ or /ˈlɛz.ti/. The provided IPA has /s/ (voiceless) and /tʃ/ (affricate). This is incorrect. The 's' should be voiced /z/ in intervocalic position. Also, the 't' is usually /t/ or /d/ (if flapped), not /tʃ/. So the IPA is wrong."
+   ]
+  },
+  {
+   "form": "fundos",
+   "word": "fundo",
+   "why": [
+    "giám khảo B: ipa and word do not match the plural form 'fundos'",
+    "dịch ngược lệch: th,hi",
+    "sau sửa: dịch ngược lệch: de,th,hi / cổng: fundos: exForm thừa"
+   ]
+  },
+  {
+   "form": "new",
+   "why": "skip: not standard pt-BR"
+  },
+  {
+   "form": "chicago",
+   "why": "skip: proper name"
+  },
+  {
+   "form": "babaca",
+   "why": "skip: vulgar"
+  },
+  {
+   "form": "ed",
+   "why": "skip: non‑standard"
+  },
+  {
+   "form": "alan",
+   "why": "skip: proper name"
+  },
+  {
+   "form": "levaram",
+   "word": "levar",
+   "why": [
+    "trùng lemma"
+   ]
+  },
+  {
+   "form": "sincronia",
+   "word": "sincronia",
+   "why": [
+    "dịch ngược lệch: th",
+    "sau sửa: dịch ngược lệch: vi,fr,de,id,th,zh,ja,ko,hi,ar,ru,tr"
+   ]
+  },
+  {
+   "form": "sean",
+   "why": "skip: proper name"
+  },
+  {
+   "form": "jackson",
+   "why": "skip: proper name"
+  },
+  {
+   "form": "joey",
+   "why": "skip: proper name"
+  },
+  {
+   "form": "vôo",
+   "why": "skip: nonstandard orthography"
+  },
+  {
+   "form": "califórnia",
+   "why": "skip: proper name"
+  },
+  {
+   "form": "kim",
+   "why": "skip: proper name"
+  },
+  {
+   "form": "percebe",
+   "word": "perceber",
+   "why": [
+    "giám khảo A: IPA is French (peʁ.seˈbeʁ), not Brazilian Portuguese (pɛʁsɛˈbɛʁ or pɛʁsɛˈbɛ). Also, the key 'percebe' is a conjugated form, while the entry word is the lemma 'perceber', which is acceptable, but the IPA error is critical.",
+    "giám khảo B: Incorrect verb form in exForm",
+    "sau sửa: giám khảo A: IPA is French (peʁ.seˈbeʁ) instead of Brazilian Portuguese (peɾseˈbeɾ). / giám khảo B: wrong IPA, should be /peʁ.seˈbe/ for Brazilian Portuguese, and the word 'percebe' is not the same as 'perceber', it seems to be a misspelling or incorrect form"
+   ]
+  },
+  {
+   "form": "digitar",
+   "word": "digitar",
+   "why": [
+    "giám khảo A: IPA is incorrect; 'digitar' is pronounced /diʒiˈta(ʁ)/, not /dʒiɡiˈtʃaʁ/.",
+    "sau sửa: giám khảo A: IPA is incorrect (starts with /dʒ/ instead of /di/); gloss 'gõ' is nonsensical/wrong."
+   ]
+  },
+  {
+   "form": "céus",
+   "word": "céu",
+   "why": [
+    "giám khảo B: Part of speech and gender do not match the plural form 'céus'",
+    "sau sửa: giám khảo B: The translation for 'en' should be 'skies' instead of 'heavens' to match the example sentence. / dịch ngược lệch: vi,id,tr"
+   ]
+  },
+  {
+   "form": "donna",
+   "why": "skip: not a standard Portuguese word"
+  },
+  {
+   "form": "cia",
+   "why": "skip: abbreviation not a lexical item"
+  },
+  {
+   "form": "compromisso",
+   "word": "compromisso",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "sopa",
+   "word": "sopa",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "acusação",
+   "word": "acusação",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "aliança",
+   "word": "aliança",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "dom",
+   "word": "dom",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "gasolina",
+   "word": "gasolina",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "sexta",
+   "word": "sexta",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "botão",
+   "word": "botão",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "rick",
+   "why": "skip: proper name"
+  },
+  {
+   "form": "custar",
+   "word": "custar",
+   "why": [
+    "cổng: custar: câu ví dụ không chứa \"custar\"",
+    "sau sửa: dịch ngược lệch: vi,id,th"
+   ]
+  },
+  {
+   "form": "coincidência",
+   "word": "coincidência",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "infância",
+   "word": "infância",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "uísque",
+   "word": "uísque",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "esforço",
+   "word": "esforço",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "cobertura",
+   "word": "cobertura",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "horário",
+   "word": "horário",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "sombra",
+   "word": "sombra",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "rico",
+   "word": "rico",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "reação",
+   "word": "reação",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "mágico",
+   "word": "mágico",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "patrick",
+   "why": "skip: proper name"
+  },
+  {
+   "form": "portão",
+   "word": "portão",
+   "why": [
+    "dịch ngược lệch: fr,th,ko,hi,tr",
+    "sau sửa: dịch ngược lệch: tr"
+   ]
+  },
+  {
+   "form": "molly",
+   "why": "skip: proper name"
+  },
+  {
+   "form": "conseguiram",
+   "word": "conseguir",
+   "why": [
+    "trùng lemma"
+   ]
+  },
+  {
+   "form": "mac",
+   "why": "skip: proper name or non-standard"
+  },
+  {
+   "form": "red",
+   "why": "skip: not a standard Portuguese word"
+  },
+  {
+   "form": "amém",
+   "word": "amém",
+   "why": [
+    "cổng: amém: lẫn tiếng Việt ở pt; amém: nghĩa vi = nguyên từ pt",
+    "sau sửa: nghĩa vi chưa dịch (trùng tiếng Anh \"amen\")"
+   ]
+  },
+  {
+   "form": "rebecca",
+   "why": "skip: proper name"
+  },
+  {
+   "form": "carlos",
+   "why": "skip: proper name"
+  },
+  {
+   "form": "andrew",
+   "why": "skip: proper name"
+  },
+  {
+   "form": "pó",
+   "word": "pó",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "favorito",
+   "word": "favorito",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "recado",
+   "word": "recado",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "mencionar",
+   "word": "mencionar",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "abrigo",
+   "word": "abrigo",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "assalto",
+   "word": "assalto",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "convidar",
+   "word": "convidar",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "jamie",
+   "why": "skip: proper name"
+  },
+  {
+   "form": "carol",
+   "why": "skip: proper name"
+  },
+  {
+   "form": "jay",
+   "why": "skip: proper name"
+  },
+  {
+   "form": "be",
+   "why": "skip: not Portuguese"
+  },
+  {
+   "form": "teto",
+   "word": "teto",
+   "why": [
+    "dịch ngược lệch: es,hi,ar",
+    "sau sửa: dịch ngược lệch: es,hi,ar"
+   ]
+  },
+  {
+   "form": "justin",
+   "why": "skip: proper name"
+  },
+  {
+   "form": "puro",
+   "word": "puro",
+   "why": [
+    "giám khảo A: Example sentence is grammatically incorrect (gender agreement error: 'água' is feminine, so it should be 'pura').",
+    "dịch ngược lệch: dịch ngược không trả",
+    "cổng: puro: IPA sai ký tự: 'puɾu"
+   ]
+  },
+  {
+   "form": "estudo",
+   "word": "estudo",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả",
+    "cổng: estudo: IPA sai ký tự: is'tudu"
+   ]
+  },
+  {
+   "form": "convite",
+   "word": "convite",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả",
+    "cổng: convite: IPA sai ký tự: kõ'vi.tʃi"
+   ]
+  },
+  {
+   "form": "investigar",
+   "word": "investigar",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả",
+    "cổng: investigar: IPA sai ký tự: ĩveʃ.tʃi'gaʁ"
+   ]
+  },
+  {
+   "form": "tela",
+   "word": "tela",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả",
+    "cổng: tela: IPA sai ký tự: 'tɛ.la"
+   ]
+  },
+  {
+   "form": "virgem",
+   "word": "virgem",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả",
+    "cổng: virgem: IPA sai ký tự: 'viʁ.ʒẽ"
+   ]
+  },
+  {
+   "form": "moral",
+   "word": "moral",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả",
+    "cổng: moral: IPA sai ký tự: mo'ɾaw"
+   ]
+  },
+  {
+   "form": "papo",
+   "word": "papo",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả",
+    "cổng: papo: IPA sai ký tự: 'pa.pu"
+   ]
+  },
+  {
+   "form": "camarada",
+   "word": "camarada",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả",
+    "cổng: camarada: IPA sai ký tự: ka.ma'ɾa.dɐ"
+   ]
+  },
+  {
+   "form": "perca",
+   "word": "perca",
+   "why": [
+    "dịch ngược lệch: vi,zh,tr",
+    "sau sửa: giám khảo A: IPA is incorrect for Brazilian Portuguese; the vowel in the first syllable is /e/ (as in 'pé'), not /ɛ/ (as in 'cá'). The correct IPA is /ˈpeɾkɐ/. / dịch ngược lệch: vi,zh,ko,tr / cổng: perca: nghĩa th sai chữ viết: perch fish"
+   ]
+  },
+  {
+   "form": "roy",
+   "why": "skip: proper name"
+  },
+  {
+   "form": "el",
+   "why": "skip: proper name"
+  },
+  {
+   "form": "vincent",
+   "why": "skip: proper name"
+  },
+  {
+   "form": "russo",
+   "word": "russo",
+   "why": [
+    "dịch ngược lệch: vi,id,zh,ja,ko",
+    "sau sửa: dịch ngược lệch: vi,id,th,zh,ja,ko"
+   ]
+  },
+  {
+   "form": "hannah",
+   "why": "skip: proper name"
+  },
+  {
+   "form": "oliver",
+   "why": "skip: proper name"
+  },
+  {
+   "form": "vinha",
+   "word": "vir",
+   "why": [
+    "trùng lemma"
+   ]
+  },
+  {
+   "form": "construção",
+   "word": "construção",
+   "why": [
+    "giám khảo A: IPA is incorrect; the final syllable is /sɐ̃w/ (nasal 'ão'), not /sɐ̃w/ with a non-nasal 'w' or incorrect stress representation. Standard IPA is /kõs.tɾuˈsɐ̃w/.",
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "criminoso",
+   "word": "criminoso",
+   "why": [
+    "giám khảo A: Part of speech is ambiguous/wrong for the example. The example uses it as a noun ('um criminoso'), but the entry lists it as 'adj'. While it can be an adjective, the primary sense in this context is nominal. Also, IPA /kɾimiˈnozu/ is acceptable, but the POS mismatch with the example usage is the main issue.",
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "gastar",
+   "word": "gastar",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "falsa",
+   "word": "falso",
+   "why": [
+    "giám khảo A: The key is 'falsa' but the entry word is 'falso'. While 'falsa' is the feminine form, the deck item key should match the lemma or the specific form being taught. More critically, the IPA /ˈfalzu/ is for 'falso'. If the item is specifically 'falsa', the IPA should reflect the feminine ending /ˈfalsə/ or /ˈfalsu/ depending on dialect, but usually, the lemma is 'falso'. The mismatch between key 'falsa' and entry word 'falso' is inconsistent. However, the biggest issue is that 'falsa' is not a lemma, it's a form. If the deck treats 'falsa' as a separate item, the entry should be for 'falsa'. If it's a variant of 'falso', the key should be 'falso'. Given the key is 'falsa', the entry word 'falso' is a mismatch.",
+    "giám khảo B: headword 'falso' does not match example form 'falsa'",
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "amado",
+   "word": "amado",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "negativo",
+   "word": "negativo",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "civil",
+   "word": "civil",
+   "why": [
+    "giám khảo A: The example sentence 'Ele tem um comportamento civil' is unnatural and semantically odd in pt-BR. 'Civil' usually refers to civilian status, civil law, or polite behavior (as in 'civilizado' or 'educado'). 'Comportamento civil' is not a standard collocation. A better example would be 'Ele é um funcionário civil' or 'Ele se comportou de forma civilizada'.",
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "sós",
+   "word": "só",
+   "why": [
+    "trùng lemma"
+   ]
+  },
+  {
+   "form": "reconhecer",
+   "word": "reconhecer",
+   "why": [
+    "cổng: reconhecer: câu ví dụ không chứa \"reconhecer\"",
+    "sau sửa: dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "trato",
+   "word": "trato",
+   "why": [
+    "dịch ngược lệch: vi,es,de,id",
+    "sau sửa: dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "ansioso",
+   "word": "ansioso",
+   "why": [
+    "dịch ngược lệch: de,hi,tr",
+    "sau sửa: dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "batata",
+   "word": "batata",
+   "why": [
+    "dịch ngược lệch: es",
+    "sau sửa: dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "pastor",
+   "word": "pastor",
+   "why": [
+    "dịch ngược lệch: th,hi,ar",
+    "sau sửa: dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "lou",
+   "why": "skip: proper name"
+  },
+  {
+   "form": "oscar",
+   "why": "skip: proper name"
+  },
+  {
+   "form": "jeremy",
+   "why": "skip: proper name"
+  },
+  {
+   "form": "ensino",
+   "word": "ensino",
+   "why": [
+    "dịch ngược lệch: vi,id,ja,ko,hi,ru,tr",
+    "sau sửa: dịch ngược lệch: ja,ru"
+   ]
+  },
+  {
+   "form": "interromper",
+   "word": "interromper",
+   "why": [
+    "dịch ngược lệch: ko,hi",
+    "sau sửa: dịch ngược lệch: ko,tr"
+   ]
+  },
+  {
+   "form": "cole",
+   "word": "colar",
+   "why": [
+    "giám khảo B: Entry word does not match the given word 'cole', it should be 'colar'",
+    "sau sửa: giám khảo B: entry word does not match exForm"
+   ]
+  },
+  {
+   "form": "todd",
+   "why": "skip: proper name"
+  },
+  {
+   "form": "vivar",
+   "why": "skip: non‑standard form"
+  },
+  {
+   "form": "destas",
+   "why": "skip: phrase, not a standalone lemma"
+  },
+  {
+   "form": "nate",
+   "why": "skip: proper name"
+  },
+  {
+   "form": "mudaram",
+   "word": "mudar",
+   "why": [
+    "trùng lemma"
+   ]
+  },
+  {
+   "form": "durmir",
+   "why": "skip: non-standard"
+  },
+  {
+   "form": "sentada",
+   "word": "sentar",
+   "why": [
+    "trùng lemma"
+   ]
+  },
+  {
+   "form": "centavo",
+   "word": "centavo",
+   "why": [
+    "cổng: centavo: nghĩa vi = nguyên từ pt; centavo: câu ví dụ không chứa \"centavo\"",
+    "sau sửa: nghĩa vi chưa dịch (trùng tiếng Anh \"cent\")"
+   ]
+  },
+  {
+   "form": "rússia",
+   "why": "skip: proper name"
+  },
+  {
+   "form": "itália",
+   "why": "skip: proper name"
+  },
+  {
+   "form": "keith",
+   "why": "skip: proper name"
+  },
+  {
+   "form": "comercial",
+   "word": "comercial",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "solitário",
+   "word": "solitário",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả",
+    "cổng: solitário: câu ví dụ không chứa \"solitário\""
+   ]
+  },
+  {
+   "form": "boneca",
+   "word": "boneca",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "sensível",
+   "word": "sensível",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "confissão",
+   "word": "confissão",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "seção",
+   "word": "seção",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "satisfeito",
+   "word": "satisfeito",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "jennifer",
+   "why": "skip: proper name"
+  },
+  {
+   "form": "brad",
+   "why": "skip: proper name"
+  },
+  {
+   "form": "lindar",
+   "why": "skip: non‑standard or unknown form"
+  },
+  {
+   "form": "tinta",
+   "word": "tinta",
+   "why": [
+    "dịch ngược lệch: es",
+    "sau sửa: giám khảo A: IPA is incorrect; 't' is /t/ not /tʃ/ and nasalization is wrong for standard pt-BR. / dịch ngược lệch: de,id,th,hi / cổng: tinta: thiếu nghĩa pt"
+   ]
+  },
+  {
+   "form": "produto",
+   "word": "produto",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "jean",
+   "word": "jean",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "cavaleiro",
+   "word": "cavaleiro",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "jaqueta",
+   "word": "jaqueta",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "calado",
+   "word": "calado",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "apagar",
+   "word": "apagar",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "tradição",
+   "word": "tradição",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "esquadrão",
+   "word": "esquadrão",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "conde",
+   "word": "conde",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "espião",
+   "word": "espião",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "operação",
+   "word": "operação",
+   "why": [
+    "dịch ngược lệch: ko",
+    "sau sửa: giám khảo A: IPA is incorrect; the final syllable is /sɐ̃w̃/ (nasal 'ão'), not /sɐ̃w̃/ with a trailing 'w' that implies a different vowel quality or stress pattern, and the stress marker placement is ambiguous/incorrect for the diphthong."
+   ]
+  },
+  {
+   "form": "martha",
+   "why": "skip: proper name"
+  },
+  {
+   "form": "ashley",
+   "why": "skip: proper name"
+  },
+  {
+   "form": "vince",
+   "why": "skip: proper name"
+  },
+  {
+   "form": "apoiar",
+   "word": "apoiar",
+   "why": [
+    "cổng: apoiar: lẫn tiếng Việt ở th",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "comissário",
+   "word": "comissário",
+   "why": [
+    "dịch ngược lệch: vi,th,ja,ko",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "alteza",
+   "word": "alteza",
+   "why": [
+    "dịch ngược lệch: vi,fr,id,ko,tr",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "rude",
+   "word": "rude",
+   "why": [
+    "cổng: rude: lẫn tiếng Việt ở th",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "objeto",
+   "word": "objeto",
+   "why": [
+    "cổng: objeto: lẫn tiếng Việt ở th",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "mover",
+   "word": "mover",
+   "why": [
+    "cổng: mover: lẫn tiếng Việt ở th",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "bandido",
+   "word": "bandido",
+   "why": [
+    "cổng: bandido: lẫn tiếng Việt ở th",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "mear",
+   "why": "skip: non‑standard or vulgar term"
+  },
+  {
+   "form": "liz",
+   "why": "skip: proper name"
+  },
+  {
+   "form": "jonathan",
+   "why": "skip: proper name"
+  },
+  {
+   "form": "ás",
+   "word": "ás",
+   "why": [
+    "LanguageTool: HOMOPHONE_AS_CARD: ás – Possível confusão de termos. A contração (a+as) escreve-se com acento grave.",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "túmulo",
+   "word": "túmulo",
+   "why": [
+    "dịch ngược lệch: vi,th,hi",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "suspeito",
+   "word": "suspeito",
+   "why": [
+    "dịch ngược lệch: hi",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "sacrifício",
+   "word": "sacrifício",
+   "why": [
+    "dịch ngược lệch: ru",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "foco",
+   "word": "foco",
+   "why": [
+    "dịch ngược lệch: vi,hi",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "namorados",
+   "word": "namorado",
+   "why": [
+    "giám khảo A: Glosses define the singular 'boyfriend', but the example uses the plural 'namorados' (couples/lovers) and translates it as 'The couples', creating a mismatch between the entry's primary definition and the example's usage/translation.",
+    "giám khảo B: Entry word is 'namorado', but example uses 'namorados'",
+    "dịch ngược lệch: ar,ru,tr",
+    "sau sửa: không trả/không chấm"
+   ]
+  },
+  {
+   "form": "lois",
+   "why": "skip: proper name"
+  },
+  {
+   "form": "ken",
+   "why": "skip: not standard Portuguese"
+  },
+  {
+   "form": "fotografia",
+   "word": "fotografia",
+   "why": [
+    "dịch ngược lệch: es,fr,de,ru",
+    "sau sửa: dịch ngược lệch: es,fr,de,ru"
+   ]
+  },
+  {
+   "form": "aaron",
+   "why": "skip: proper name"
+  },
+  {
+   "form": "elena",
+   "why": "skip: proper name"
+  },
+  {
+   "form": "empresar",
+   "why": "skip: non-standard form"
+  },
+  {
+   "form": "ma",
+   "why": "skip: non‑standard or colloquial form"
+  },
+  {
+   "form": "malcolm",
+   "why": "skip: proper name"
+  },
+  {
+   "form": "ocasião",
+   "word": "ocasião",
+   "why": [
+    "dịch ngược lệch: vi,id,th,zh,ja,ko,hi,ar,tr",
+    "sau sửa: giám khảo A: IPA is incorrect; the final syllable is /w/ (or /u/), not /w̃/ (nasalized). The word ends in a vowel, not a nasal consonant."
+   ]
+  },
+  {
+   "form": "rob",
+   "why": "skip: not a standard Portuguese word"
+  },
+  {
+   "form": "viajar",
+   "word": "viajar",
+   "why": [
+    "cổng: viajar: nghĩa vi = nguyên từ pt",
+    "sau sửa: dịch ngược lệch: id"
+   ]
+  },
+  {
+   "form": "letras",
+   "word": "letra",
+   "why": [
+    "giám khảo B: Entry word is 'letra', but key is 'letras'",
+    "cổng: letra: nghĩa vi = nguyên từ pt",
+    "sau sửa: cổng: letras: câu ví dụ không chứa \"letras\""
+   ]
+  },
+  {
+   "form": "pretender",
+   "word": "pretender",
+   "why": [
+    "dịch ngược lệch: fr",
+    "cổng: pretender: nghĩa vi = nguyên từ pt; pretender: câu ví dụ không chứa \"pretender\"",
+    "sau sửa: giám khảo A: Example sentence is unnatural and redundant ('pretendo pretender'); 'pretender' means to intend/claim, not to intend to intend. / giám khảo B: English translation 'I intend to intend to study Portuguese' is unnatural and ungrammatical"
+   ]
+  },
+  {
+   "form": "bobo",
+   "word": "bobo",
+   "why": [
+    "cổng: bobo: nghĩa vi = nguyên từ pt; bobo: câu ví dụ không chứa \"bobo\"",
+    "sau sửa: giám khảo A: English translation 'silly joke' is unfaithful to 'comentário bobo' (silly comment)."
+   ]
+  },
+  {
+   "form": "white",
+   "why": "skip: not a Portuguese word"
+  },
+  {
+   "form": "janet",
+   "why": "skip: proper name"
+  },
+  {
+   "form": "abril",
+   "why": "skip: proper name"
+  },
+  {
+   "form": "green",
+   "why": "skip: not Portuguese"
+  },
+  {
+   "form": "atendar",
+   "why": "skip: non‑standard verb form"
+  },
+  {
+   "form": "with",
+   "why": "skip: not Portuguese"
+  },
+  {
+   "form": "machucado",
+   "word": "machucado",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "confiante",
+   "word": "confiante",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "sexual",
+   "word": "sexual",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "seco",
+   "word": "seco",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "rumor",
+   "word": "rumor",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "sobremesa",
+   "word": "sobremesa",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "alienígena",
+   "word": "alienígena",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "like",
+   "why": "skip: not a Portuguese word"
+  },
+  {
+   "form": "samantha",
+   "why": "skip: proper name"
+  },
+  {
+   "form": "lincoln",
+   "why": "skip: proper name"
+  },
+  {
+   "form": "distrito",
+   "word": "distrito",
+   "why": [
+    "dịch ngược lệch: id,ja,ar",
+    "sau sửa: giám khảo A: IPA is incorrect; 'distrito' starts with /d/ not /dʒ/."
+   ]
+  },
+  {
+   "form": "nº",
+   "word": "número",
+   "why": [
+    "giám khảo B: Entry word does not match the abbreviation",
+    "sau sửa: LanguageTool: NUMBER_ABREVIATION: nº – As abreviaturas para número são: “n.º” ou “núm.”"
+   ]
+  },
+  {
+   "form": "stanley",
+   "why": "skip: proper name"
+  },
+  {
+   "form": "gabriel",
+   "why": "skip: proper name"
+  },
+  {
+   "form": "von",
+   "why": "skip: not a Portuguese word"
+  },
+  {
+   "form": "namorar",
+   "word": "namorar",
+   "why": [
+    "dịch ngược lệch: de",
+    "sau sửa: dịch ngược lệch: de"
+   ]
+  },
+  {
+   "form": "flórida",
+   "why": "skip: proper name"
+  },
+  {
+   "form": "criminal",
+   "word": "criminal",
+   "why": [
+    "dịch ngược lệch: th,ja,ko",
+    "sau sửa: dịch ngược lệch: th"
+   ]
+  },
+  {
+   "form": "lógica",
+   "word": "lógica",
+   "why": [
+    "nghĩa vi chưa dịch (trùng tiếng Anh \"logic\")",
+    "sau sửa: nghĩa vi chưa dịch (trùng tiếng Anh \"logic\")"
+   ]
+  },
+  {
+   "form": "julian",
+   "why": "skip: proper name"
+  },
+  {
+   "form": "kitty",
+   "why": "skip: non‑standard or foreign term"
+  },
+  {
+   "form": "combinar",
+   "word": "combinar",
+   "why": [
+    "giám khảo A: Example translation is unfaithful; 'combinar o horário' means 'to agree on/arrange', not just 'combine'.",
+    "sau sửa: dịch ngược lệch: ja,ko,hi"
+   ]
+  },
+  {
+   "form": "iraque",
+   "why": "skip: proper name"
+  },
+  {
+   "form": "gwen",
+   "why": "skip: proper name"
+  },
+  {
+   "form": "atrasados",
+   "word": "atrasado",
+   "why": [
+    "trùng lemma"
+   ]
+  },
+  {
+   "form": "isca",
+   "word": "isca",
+   "why": [
+    "dịch ngược lệch: hi",
+    "sau sửa: dịch ngược lệch: hi"
+   ]
+  },
+  {
+   "form": "cento",
+   "word": "cento",
+   "why": [
+    "giám khảo A: Example sentence is unnatural; 'cento' is rarely used as a standalone noun for 'one hundred' in this context (usually 'cem' or 'cento de' with specific nouns, but 'Ele tem cento de moedas' is awkward).",
+    "sau sửa: giám khảo A: Example sentence is unnatural; 'cento de moedas' is not standard pt-BR usage (should be 'cem moedas' or 'cento de moedas' only in very specific archaic/poetic contexts, but 'cem' is the standard cardinal number)."
+   ]
+  },
+  {
+   "form": "sandy",
+   "why": "skip: proper name or non‑Portuguese"
+  },
+  {
+   "form": "clay",
+   "why": "skip: non‑Portuguese"
+  },
+  {
+   "form": "césar",
+   "why": "skip: proper name"
+  },
+  {
+   "form": "debbie",
+   "why": "skip: proper name or non‑Portuguese"
+  },
+  {
+   "form": "vez",
+   "word": "vez",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ vezes"
+   ]
+  },
+  {
+   "form": "campo",
+   "word": "campo",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ campos"
+   ]
+  },
+  {
+   "form": "juro",
+   "word": "juro",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ juros"
+   ]
+  },
+  {
+   "form": "socorro",
+   "word": "socorro",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ socorros/metaphonic"
+   ]
+  },
+  {
+   "form": "revisão",
+   "word": "revisão",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ revisões"
+   ]
+  },
+  {
+   "form": "bolsa",
+   "word": "bolsa",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ bolsas"
+   ]
+  },
+  {
+   "form": "pedido",
+   "word": "pedido",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ pedidos"
+   ]
+  },
+  {
+   "form": "justiça",
+   "word": "justiça",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ justiças"
+   ]
+  },
+  {
+   "form": "espírito",
+   "word": "espírito",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ espíritos"
+   ]
+  },
+  {
+   "form": "relatório",
+   "word": "relatório",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ relatórios"
+   ]
+  },
+  {
+   "form": "árvore",
+   "word": "árvore",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ árvores"
+   ]
+  },
+  {
+   "form": "brincadeira",
+   "word": "brincadeira",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ brincadeiras"
+   ]
+  },
+  {
+   "form": "animal",
+   "word": "animal",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ animais"
+   ]
+  },
+  {
+   "form": "temporada",
+   "word": "temporada",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ temporadas"
+   ]
+  },
+  {
+   "form": "carreira",
+   "word": "carreira",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ carreiras"
+   ]
+  },
+  {
+   "form": "confiança",
+   "word": "confiança",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ confianças"
+   ]
+  },
+  {
+   "form": "redor",
+   "word": "redor",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ redores"
+   ]
+  },
+  {
+   "form": "imagem",
+   "word": "imagem",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ imagens"
+   ]
+  },
+  {
+   "form": "faca",
+   "word": "faca",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ facas"
+   ]
+  },
+  {
+   "form": "madame",
+   "word": "madame",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ madames"
+   ]
+  },
+  {
+   "form": "detalhe",
+   "word": "detalhe",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ detalhes"
+   ]
+  },
+  {
+   "form": "presa",
+   "word": "presa",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ presas"
+   ]
+  },
+  {
+   "form": "interesse",
+   "word": "interesse",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ interesses"
+   ]
+  },
+  {
+   "form": "avô",
+   "word": "avô",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ avôs/avós"
+   ]
+  },
+  {
+   "form": "assistente",
+   "word": "assistente",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ assistentes"
+   ]
+  },
+  {
+   "form": "unidade",
+   "word": "unidade",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ unidades"
+   ]
+  },
+  {
+   "form": "câncer",
+   "word": "câncer",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ cânceres"
+   ]
+  },
+  {
+   "form": "ação",
+   "word": "ação",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ ações"
+   ]
+  },
+  {
+   "form": "rosa",
+   "word": "rosa",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ rosas"
+   ]
+  },
+  {
+   "form": "canto",
+   "word": "canto",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ cantos"
+   ]
+  },
+  {
+   "form": "cheque",
+   "word": "cheque",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ cheques"
+   ]
+  },
+  {
+   "form": "talento",
+   "word": "talento",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ talentos"
+   ]
+  },
+  {
+   "form": "ato",
+   "word": "ato",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ atos"
+   ]
+  },
+  {
+   "form": "alegria",
+   "word": "alegria",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ alegrias"
+   ]
+  },
+  {
+   "form": "gênio",
+   "word": "gênio",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ gênios/gênias"
+   ]
+  },
+  {
+   "form": "fazenda",
+   "word": "fazenda",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ fazendas"
+   ]
+  },
+  {
+   "form": "mano",
+   "word": "mano",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ manos/manas"
+   ]
+  },
+  {
+   "form": "documento",
+   "word": "documento",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ documentos"
+   ]
+  },
+  {
+   "form": "impressão",
+   "word": "impressão",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ impressões"
+   ]
+  },
+  {
+   "form": "mágica",
+   "word": "mágica",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ mágicas"
+   ]
+  },
+  {
+   "form": "sujeito",
+   "word": "sujeito",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ sujeitos"
+   ]
+  },
+  {
+   "form": "bolso",
+   "word": "bolso",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ bolsos/metaphonic"
+   ]
+  },
+  {
+   "form": "televisão",
+   "word": "televisão",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ televisões"
+   ]
+  },
+  {
+   "form": "piscina",
+   "word": "piscina",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ piscinas"
+   ]
+  },
+  {
+   "form": "folga",
+   "word": "folga",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ folgas"
+   ]
+  },
+  {
+   "form": "milagre",
+   "word": "milagre",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ milagres"
+   ]
+  },
+  {
+   "form": "limite",
+   "word": "limite",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ limites"
+   ]
+  },
+  {
+   "form": "jornal",
+   "word": "jornal",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ jornais"
+   ]
+  },
+  {
+   "form": "pesadelo",
+   "word": "pesadelo",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ pesadelos"
+   ]
+  },
+  {
+   "form": "compra",
+   "word": "compra",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ compras"
+   ]
+  },
+  {
+   "form": "pássaro",
+   "word": "pássaro",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ pássaros/pássaras"
+   ]
+  },
+  {
+   "form": "traseiro",
+   "word": "traseiro",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ traseiros"
+   ]
+  },
+  {
+   "form": "vaca",
+   "word": "vaca",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ vacas"
+   ]
+  },
+  {
+   "form": "bobagem",
+   "word": "bobagem",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ bobagens"
+   ]
+  },
+  {
+   "form": "treinamento",
+   "word": "treinamento",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ treinamentos"
+   ]
+  },
+  {
+   "form": "bruxa",
+   "word": "bruxa",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ bruxas/bruxos"
+   ]
+  },
+  {
+   "form": "alemão",
+   "word": "alemão",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ alemães/alemãs"
+   ]
+  },
+  {
+   "form": "maravilha",
+   "word": "maravilha",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ maravilhas"
+   ]
+  },
+  {
+   "form": "aparência",
+   "word": "aparência",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ aparências"
+   ]
+  },
+  {
+   "form": "espelho",
+   "word": "espelho",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ espelhos"
+   ]
+  },
+  {
+   "form": "página",
+   "word": "página",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ páginas"
+   ]
+  },
+  {
+   "form": "uniforme",
+   "word": "uniforme",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ uniformes"
+   ]
+  },
+  {
+   "form": "cura",
+   "word": "cura",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ curas"
+   ]
+  },
+  {
+   "form": "urso",
+   "word": "urso",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ ursos/ursas"
+   ]
+  },
+  {
+   "form": "agência",
+   "word": "agência",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ agências"
+   ]
+  },
+  {
+   "form": "equipamento",
+   "word": "equipamento",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ equipamentos"
+   ]
+  },
+  {
+   "form": "criatura",
+   "word": "criatura",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ criaturas"
+   ]
+  },
+  {
+   "form": "garagem",
+   "word": "garagem",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ garagens"
+   ]
+  },
+  {
+   "form": "pensamento",
+   "word": "pensamento",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ pensamentos"
+   ]
+  },
+  {
+   "form": "ferro",
+   "word": "ferro",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ ferros"
+   ]
+  },
+  {
+   "form": "campeão",
+   "word": "campeão",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ campeões/campeãs"
+   ]
+  },
+  {
+   "form": "babá",
+   "word": "babá",
+   "why": [
+    "wiktionary: giống mf ↔ f"
+   ]
+  },
+  {
+   "form": "explicação",
+   "word": "explicação",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ explicações"
+   ]
+  },
+  {
+   "form": "declaração",
+   "word": "declaração",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ declarações"
+   ]
+  },
+  {
+   "form": "paraíso",
+   "word": "paraíso",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ paraísos"
+   ]
+  },
+  {
+   "form": "região",
+   "word": "região",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ regiões"
+   ]
+  },
+  {
+   "form": "combate",
+   "word": "combate",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ combates"
+   ]
+  },
+  {
+   "form": "elevador",
+   "word": "elevador",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ elevadores/elevadoras"
+   ]
+  },
+  {
+   "form": "importância",
+   "word": "importância",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ importâncias"
+   ]
+  },
+  {
+   "form": "habilidade",
+   "word": "habilidade",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ habilidades"
+   ]
+  },
+  {
+   "form": "lágrima",
+   "word": "lágrima",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ lágrimas"
+   ]
+  },
+  {
+   "form": "terno",
+   "word": "terno",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ ternos"
+   ]
+  },
+  {
+   "form": "macaco",
+   "word": "macaco",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ macacos/macacas"
+   ]
+  },
+  {
+   "form": "estacionamento",
+   "word": "estacionamento",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ estacionamentos"
+   ]
+  },
+  {
+   "form": "imaginação",
+   "word": "imaginação",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ imaginações"
+   ]
+  },
+  {
+   "form": "moto",
+   "word": "moto",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ motos"
+   ]
+  },
+  {
+   "form": "audiência",
+   "word": "audiência",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ audiências"
+   ]
+  },
+  {
+   "form": "alcance",
+   "word": "alcance",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ alcances"
+   ]
+  },
+  {
+   "form": "terapia",
+   "word": "terapia",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ terapias"
+   ]
+  },
+  {
+   "form": "mudança",
+   "word": "mudança",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ mudanças"
+   ]
+  },
+  {
+   "form": "território",
+   "word": "território",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ territórios"
+   ]
+  },
+  {
+   "form": "matéria",
+   "word": "matéria",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ matérias"
+   ]
+  },
+  {
+   "form": "prisioneiro",
+   "word": "prisioneiro",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ prisioneiros/prisioneiras"
+   ]
+  },
+  {
+   "form": "re",
+   "word": "re",
+   "why": [
+    "wiktionary: không có trang Wiktionary"
+   ]
+  },
+  {
+   "form": "fio",
+   "word": "fio",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ fios/fio/fia/fias"
+   ]
+  },
+  {
+   "form": "champanhe",
+   "word": "champanhe",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ champanhes"
+   ]
+  },
+  {
+   "form": "escada",
+   "word": "escada",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ escadas"
+   ]
+  },
+  {
+   "form": "título",
+   "word": "título",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ títulos"
+   ]
+  },
+  {
+   "form": "tema",
+   "word": "tema",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ temas"
+   ]
+  },
+  {
+   "form": "instrução",
+   "word": "instrução",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ instruções"
+   ]
+  },
+  {
+   "form": "progresso",
+   "word": "progresso",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ progressos"
+   ]
+  },
+  {
+   "form": "onda",
+   "word": "onda",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ ondas"
+   ]
+  },
+  {
+   "form": "combustível",
+   "word": "combustível",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ combustíveis"
+   ]
+  },
+  {
+   "form": "prata",
+   "word": "prata",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ pratas"
+   ]
+  },
+  {
+   "form": "grau",
+   "word": "grau",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ graus"
+   ]
+  },
+  {
+   "form": "heroína",
+   "word": "heroína",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ heroínas/heróis"
+   ]
+  },
+  {
+   "form": "dupla",
+   "word": "dupla",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ duplas"
+   ]
+  },
+  {
+   "form": "palhaço",
+   "word": "palhaço",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ palhaços/palhaças"
+   ]
+  },
+  {
+   "form": "prazo",
+   "word": "prazo",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ prazos"
+   ]
+  },
+  {
+   "form": "despedida",
+   "word": "despedida",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ despedidas"
+   ]
+  },
+  {
+   "form": "traição",
+   "word": "traição",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ traições"
+   ]
+  },
+  {
+   "form": "média",
+   "word": "média",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ médias"
+   ]
+  },
+  {
+   "form": "recepção",
+   "word": "recepção",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ recepções"
+   ]
+  },
+  {
+   "form": "patrão",
+   "word": "patrão",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ patrões/patroas"
+   ]
+  },
+  {
+   "form": "desenho",
+   "word": "desenho",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ desenhos"
+   ]
+  },
+  {
+   "form": "influência",
+   "word": "influência",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ influências"
+   ]
+  },
+  {
+   "form": "maquiagem",
+   "word": "maquiagem",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ maquiagens"
+   ]
+  },
+  {
+   "form": "amanhecer",
+   "word": "amanhecer",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ amanheceres"
+   ]
+  },
+  {
+   "form": "existência",
+   "word": "existência",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ existências"
+   ]
+  },
+  {
+   "form": "atividade",
+   "word": "atividade",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ atividades"
+   ]
+  },
+  {
+   "form": "drama",
+   "word": "drama",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ dramas"
+   ]
+  },
+  {
+   "form": "adivinha",
+   "word": "adivinha",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ adivinhas"
+   ]
+  },
+  {
+   "form": "caneta",
+   "word": "caneta",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ canetas"
+   ]
+  },
+  {
+   "form": "parente",
+   "word": "parente",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ parentes/parentas"
+   ]
+  },
+  {
+   "form": "tragédia",
+   "word": "tragédia",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ tragédias"
+   ]
+  },
+  {
+   "form": "treino",
+   "word": "treino",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ treinos"
+   ]
+  },
+  {
+   "form": "assinatura",
+   "word": "assinatura",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ assinaturas"
+   ]
+  },
+  {
+   "form": "político",
+   "word": "político",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ políticos/políticas"
+   ]
+  },
+  {
+   "form": "ferramenta",
+   "word": "ferramenta",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ ferramentas"
+   ]
+  },
+  {
+   "form": "procedimento",
+   "word": "procedimento",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ procedimentos"
+   ]
+  },
+  {
+   "form": "julho",
+   "word": "julho",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ julhos"
+   ]
+  },
+  {
+   "form": "leitura",
+   "word": "leitura",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ leituras"
+   ]
+  },
+  {
+   "form": "pílula",
+   "word": "pílula",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ pílulas"
+   ]
+  },
+  {
+   "form": "brinquedo",
+   "word": "brinquedo",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ brinquedos"
+   ]
+  },
+  {
+   "form": "banheira",
+   "word": "banheira",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ banheiras"
+   ]
+  },
+  {
+   "form": "química",
+   "word": "química",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ químicas"
+   ]
+  },
+  {
+   "form": "folha",
+   "word": "folha",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ folhas"
+   ]
+  },
+  {
+   "form": "concurso",
+   "word": "concurso",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ concursos"
+   ]
+  },
+  {
+   "form": "trânsito",
+   "word": "trânsito",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ trânsitos"
+   ]
+  },
+  {
+   "form": "circo",
+   "word": "circo",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ circos"
+   ]
+  },
+  {
+   "form": "peru",
+   "word": "peru",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ perus/peruas"
+   ]
+  },
+  {
+   "form": "plástico",
+   "word": "plástico",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ plásticos"
+   ]
+  },
+  {
+   "form": "gabinete",
+   "word": "gabinete",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ gabinetes"
+   ]
+  },
+  {
+   "form": "ingresso",
+   "word": "ingresso",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ ingressos"
+   ]
+  },
+  {
+   "form": "custo",
+   "word": "custo",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ custos"
+   ]
+  },
+  {
+   "form": "escravo",
+   "word": "escravo",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ escravos/escravas"
+   ]
+  },
+  {
+   "form": "tatuagem",
+   "word": "tatuagem",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ tatuagens"
+   ]
+  },
+  {
+   "form": "perdedor",
+   "word": "perdedor",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ perdedores/perdedoras"
+   ]
+  },
+  {
+   "form": "tecido",
+   "word": "tecido",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ tecidos"
+   ]
+  },
+  {
+   "form": "tapete",
+   "word": "tapete",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ tapetes"
+   ]
+  },
+  {
+   "form": "junho",
+   "word": "junho",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ junhos"
+   ]
+  },
+  {
+   "form": "gatilho",
+   "word": "gatilho",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ gatilhos"
+   ]
+  },
+  {
+   "form": "passageiro",
+   "word": "passageiro",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ passageiros/passageiras"
+   ]
+  },
+  {
+   "form": "grito",
+   "word": "grito",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ gritos"
+   ]
+  },
+  {
+   "form": "transmissão",
+   "word": "transmissão",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ transmissões"
+   ]
+  },
+  {
+   "form": "abertura",
+   "word": "abertura",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ aberturas"
+   ]
+  },
+  {
+   "form": "planta",
+   "word": "planta",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ plantas"
+   ]
+  },
+  {
+   "form": "rumo",
+   "word": "rumo",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ rumos"
+   ]
+  },
+  {
+   "form": "atmosfera",
+   "word": "atmosfera",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ atmosferas"
+   ]
+  },
+  {
+   "form": "couro",
+   "word": "couro",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ couros"
+   ]
+  },
+  {
+   "form": "audição",
+   "word": "audição",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ audições"
+   ]
+  },
+  {
+   "form": "fracasso",
+   "word": "fracasso",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ fracassos"
+   ]
+  },
+  {
+   "form": "bondade",
+   "word": "bondade",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ bondades"
+   ]
+  },
+  {
+   "form": "sobrevivência",
+   "word": "sobrevivência",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ sobrevivências"
+   ]
+  },
+  {
+   "form": "trauma",
+   "word": "trauma",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ traumas"
+   ]
+  },
+  {
+   "form": "traficante",
+   "word": "traficante",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ traficantes"
+   ]
+  },
+  {
+   "form": "esporte",
+   "word": "esporte",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ esportes"
+   ]
+  },
+  {
+   "form": "kit",
+   "word": "kit",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ kits"
+   ]
+  },
+  {
+   "form": "barra",
+   "word": "barra",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ barras"
+   ]
+  },
+  {
+   "form": "embaixador",
+   "word": "embaixador",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ embaixadores"
+   ]
+  },
+  {
+   "form": "dificuldade",
+   "word": "dificuldade",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ dificuldades"
+   ]
+  },
+  {
+   "form": "chip",
+   "word": "chip",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ chips"
+   ]
+  },
+  {
+   "form": "jornalista",
+   "word": "jornalista",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ jornalistas"
+   ]
+  },
+  {
+   "form": "ferida",
+   "word": "ferida",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ feridas"
+   ]
+  },
+  {
+   "form": "escrita",
+   "word": "escrita",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ escritas"
+   ]
+  },
+  {
+   "form": "quintal",
+   "word": "quintal",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ quintais"
+   ]
+  },
+  {
+   "form": "curiosidade",
+   "word": "curiosidade",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ curiosidades"
+   ]
+  },
+  {
+   "form": "publicidade",
+   "word": "publicidade",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ publicidades"
+   ]
+  },
+  {
+   "form": "toalha",
+   "word": "toalha",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ toalhas"
+   ]
+  },
+  {
+   "form": "promoção",
+   "word": "promoção",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ promoções"
+   ]
+  },
+  {
+   "form": "garçom",
+   "word": "garçom",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ garçons/garçonetes"
+   ]
+  },
+  {
+   "form": "pato",
+   "word": "pato",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ patos/patas"
+   ]
+  },
+  {
+   "form": "hall",
+   "word": "hall",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ halls"
+   ]
+  },
+  {
+   "form": "mira",
+   "word": "mira",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ miras"
+   ]
+  },
+  {
+   "form": "conflito",
+   "word": "conflito",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ conflitos"
+   ]
+  },
+  {
+   "form": "milho",
+   "word": "milho",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ milhos"
+   ]
+  },
+  {
+   "form": "traje",
+   "word": "traje",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ trajes"
+   ]
+  }
+ ],
+ "tried": [
+  "que",
+  "a",
+  "eu",
+  "uma",
+  "ele",
+  "me",
+  "da",
+  "na",
+  "tem",
+  "foi",
+  "estou",
+  "só",
+  "um",
+  "vou",
+  "sei",
+  "te",
+  "sabe",
+  "quem",
+  "disse",
+  "quero",
+  "dizer",
+  "mim",
+  "todos",
+  "tempo",
+  "esse",
+  "saber",
+  "também",
+  "dos",
+  "sem",
+  "pai",
+  "alguém",
+  "este",
+  "vez",
+  "ficar",
+  "depois",
+  "pessoas",
+  "apenas",
+  "dois",
+  "faz",
+  "fora",
+  "trabalho",
+  "ninguém",
+  "mundo",
+  "podemos",
+  "pessoa",
+  "fazer",
+  "poder",
+  "poderia",
+  "nome",
+  "outro",
+  "nosso",
+  "filho",
+  "ok",
+  "volta",
+  "tipo",
+  "menos",
+  "espere",
+  "deveria",
+  "entre",
+  "esperar",
+  "dever",
+  "voltar",
+  "feliz",
+  "família",
+  "tenha",
+  "todas",
+  "querida",
+  "alguns",
+  "lado",
+  "nas",
+  "precisamos",
+  "momento",
+  "gente",
+  "ter",
+  "toda",
+  "querido",
+  "algum",
+  "cabeça",
+  "enquanto",
+  "desde",
+  "legal",
+  "cada",
+  "outros",
+  "importa",
+  "primeira",
+  "nova",
+  "difícil",
+  "semana",
+  "entrar",
+  "precisar",
+  "importar",
+  "primeiro",
+  "deixe",
+  "sido",
+  "caminho",
+  "crianças",
+  "sorte",
+  "aos",
+  "teve",
+  "feito",
+  "entendo",
+  "chegar",
+  "dê",
+  "esposa",
+  "deixar",
+  "ser",
+  "gosta",
+  "garoto",
+  "jogo",
+  "devo",
+  "passar",
+  "senhora",
+  "entender",
+  "gostar",
+  "começar",
+  "exatamente",
+  "pois",
+  "pensando",
+  "causa",
+  "marido",
+  "sangue",
+  "uns",
+  "estranho",
+  "boca",
+  "fala",
+  "pensar",
+  "tirar",
+  "capitão",
+  "novamente",
+  "eram",
+  "sabemos",
+  "matou",
+  "saia",
+  "deixou",
+  "morreu",
+  "neste",
+  "acontecer",
+  "vindo",
+  "erar",
+  "matar",
+  "morrer",
+  "casamento",
+  "equipe",
+  "jantar",
+  "esteja",
+  "viver",
+  "prazer",
+  "terá",
+  "minuto",
+  "nossas",
+  "incrível",
+  "vivo",
+  "perder",
+  "estar",
+  "plano",
+  "próxima",
+  "trás",
+  "olhar",
+  "pena",
+  "fale",
+  "filme",
+  "louco",
+  "caras",
+  "pensa",
+  "mostrar",
+  "entende",
+  "próximo",
+  "caro",
+  "continuar",
+  "srta",
+  "adeus",
+  "fazem",
+  "semanas",
+  "hospital",
+  "último",
+  "falei",
+  "após",
+  "saiu",
+  "brincando",
+  "garotas",
+  "real",
+  "negócio",
+  "pelos",
+  "pé",
+  "rua",
+  "dólares",
+  "sair",
+  "brincar",
+  "garota",
+  "prisão",
+  "puta",
+  "cabelo",
+  "policial",
+  "alto",
+  "seguro",
+  "dólar",
+  "futuro",
+  "respeito",
+  "estará",
+  "sinal",
+  "milhões",
+  "foto",
+  "consegui",
+  "pense",
+  "pediu",
+  "perdeu",
+  "voltou",
+  "sistema",
+  "conseguir",
+  "pedir",
+  "achou",
+  "boas",
+  "chama",
+  "dez",
+  "idade",
+  "usando",
+  "tente",
+  "levou",
+  "natal",
+  "motivo",
+  "ótima",
+  "continue",
+  "achar",
+  "usar",
+  "tentar",
+  "levar",
+  "chão",
+  "acabei",
+  "sonho",
+  "ordem",
+  "hotel",
+  "acidente",
+  "advogado",
+  "joe",
+  "charlie",
+  "show",
+  "voce",
+  "morta",
+  "ótimo",
+  "acabar",
+  "conversa",
+  "monte",
+  "banco",
+  "george",
+  "perdi",
+  "explicar",
+  "céu",
+  "mike",
+  "continua",
+  "tivemos",
+  "contato",
+  "papel",
+  "morto",
+  "interessante",
+  "dando",
+  "banheiro",
+  "penso",
+  "tradução",
+  "prova",
+  "hein",
+  "tenente",
+  "através",
+  "saindo",
+  "breve",
+  "bar",
+  "continuum",
+  "tar",
+  "lamento",
+  "igreja",
+  "namorada",
+  "segredo",
+  "naquele",
+  "vítima",
+  "namorado",
+  "mandou",
+  "cair",
+  "loucura",
+  "ouvindo",
+  "puder",
+  "aposto",
+  "general",
+  "celular",
+  "somente",
+  "parecer",
+  "louca",
+  "dito",
+  "mandar",
+  "ouvir",
+  "carne",
+  "fugir",
+  "maldito",
+  "diferença",
+  "passo",
+  "longo",
+  "max",
+  "conheci",
+  "bater",
+  "gostei",
+  "provar",
+  "ambos",
+  "conhecer",
+  "direita",
+  "empresa",
+  "informação",
+  "relação",
+  "destino",
+  "quais",
+  "resolver",
+  "creio",
+  "sentar",
+  "poderíamos",
+  "várias",
+  "qual",
+  "crer",
+  "henry",
+  "queira",
+  "corte",
+  "lixo",
+  "deveríamos",
+  "necessário",
+  "dançar",
+  "liberdade",
+  "tempos",
+  "chamou",
+  "steve",
+  "máquina",
+  "receber",
+  "paris",
+  "aula",
+  "la",
+  "tornar",
+  "chamar",
+  "parir",
+  "preocupar",
+  "atirar",
+  "série",
+  "exceto",
+  "comando",
+  "diretor",
+  "notícia",
+  "alta",
+  "alex",
+  "emergência",
+  "policiais",
+  "batalha",
+  "prefiro",
+  "haverá",
+  "dança",
+  "líder",
+  "vergonha",
+  "risco",
+  "vários",
+  "cansado",
+  "novos",
+  "peço",
+  "policiar",
+  "preferir",
+  "haver",
+  "imaginar",
+  "entra",
+  "pernas",
+  "trata",
+  "ficam",
+  "mora",
+  "procura",
+  "sapatos",
+  "restaurante",
+  "flores",
+  "viram",
+  "provas",
+  "tenham",
+  "classe",
+  "infelizmente",
+  "usou",
+  "it",
+  "perna",
+  "tratar",
+  "sapato",
+  "flor",
+  "xerife",
+  "visão",
+  "yeah",
+  "mentindo",
+  "estranha",
+  "correndo",
+  "tamanho",
+  "havendo",
+  "amar",
+  "super",
+  "matei",
+  "idiotas",
+  "mentir",
+  "estranhar",
+  "correr",
+  "deixando",
+  "código",
+  "ridículo",
+  "terminou",
+  "inocente",
+  "escreveu",
+  "jake",
+  "departamento",
+  "estrelas",
+  "adoraria",
+  "obviamente",
+  "pescoço",
+  "idiota",
+  "terminar",
+  "escrever",
+  "estrela",
+  "mantenha",
+  "processo",
+  "diabo",
+  "esperem",
+  "agradeço",
+  "chris",
+  "histórias",
+  "virar",
+  "chegamos",
+  "adorar",
+  "manter",
+  "agradecer",
+  "história",
+  "perguntou",
+  "seguida",
+  "passe",
+  "mercado",
+  "conhecido",
+  "sr",
+  "relógio",
+  "espécie",
+  "perdendo",
+  "ryan",
+  "poucos",
+  "política",
+  "kevin",
+  "concordo",
+  "levantar",
+  "velocidade",
+  "avó",
+  "chaves",
+  "cinema",
+  "hum",
+  "chamam",
+  "depende",
+  "recebeu",
+  "fechar",
+  "noites",
+  "disser",
+  "briga",
+  "vítimas",
+  "maldita",
+  "descansar",
+  "km",
+  "concordar",
+  "chave",
+  "depender",
+  "termos",
+  "peso",
+  "lee",
+  "tomou",
+  "obter",
+  "calças",
+  "der",
+  "garrafa",
+  "salvo",
+  "aberta",
+  "corpos",
+  "termo",
+  "tomar",
+  "vovó",
+  "decidiu",
+  "forças",
+  "descobri",
+  "central",
+  "voar",
+  "teoria",
+  "frança",
+  "mr",
+  "antiga",
+  "perda",
+  "calor",
+  "corpo",
+  "força",
+  "descobrir",
+  "contei",
+  "feita",
+  "kelly",
+  "verá",
+  "scott",
+  "natural",
+  "enfim",
+  "confie",
+  "universidade",
+  "responsabilidade",
+  "liguei",
+  "momentos",
+  "antigo",
+  "contar",
+  "confiar",
+  "próximos",
+  "cala",
+  "escrito",
+  "casas",
+  "interessado",
+  "encontre",
+  "quisesse",
+  "voltando",
+  "mata",
+  "acaso",
+  "modelo",
+  "baile",
+  "ligar",
+  "calar",
+  "casar",
+  "interessar",
+  "encontrar",
+  "parada",
+  "my",
+  "seguindo",
+  "chamando",
+  "santo",
+  "dói",
+  "aviso",
+  "coloquei",
+  "objetivo",
+  "sensação",
+  "paga",
+  "orgulhoso",
+  "seguir",
+  "doer",
+  "colocar",
+  "propriedade",
+  "rir",
+  "apaixonado",
+  "domingo",
+  "corredor",
+  "devido",
+  "ovos",
+  "toca",
+  "partes",
+  "carona",
+  "confusão",
+  "inútil",
+  "ovo",
+  "invés",
+  "lição",
+  "caralho",
+  "homicídio",
+  "foder",
+  "nota",
+  "vossa",
+  "tempestade",
+  "los",
+  "posto",
+  "cabo",
+  "explodir",
+  "fortes",
+  "presença",
+  "ultimamente",
+  "preparado",
+  "neve",
+  "lutando",
+  "vosso",
+  "forte",
+  "não",
+  "é",
+  "se",
+  "isso",
+  "mas",
+  "no",
+  "sim",
+  "meu",
+  "as",
+  "vamos",
+  "então",
+  "eles",
+  "estava",
+  "já",
+  "ou",
+  "há",
+  "posso",
+  "porque",
+  "estão",
+  "assim",
+  "quê",
+  "pra",
+  "cara",
+  "temos",
+  "estamos",
+  "mãe",
+  "isto",
+  "verdade",
+  "parece",
+  "tinha",
+  "pouco",
+  "deve",
+  "fazendo",
+  "acha",
+  "precisa",
+  "queria",
+  "sinto",
+  "dinheiro",
+  "quanto",
+  "vá",
+  "oi",
+  "certeza",
+  "outra",
+  "preciso",
+  "sentir",
+  "problema",
+  "realmente",
+  "seria",
+  "daqui",
+  "ah",
+  "às",
+  "olhe",
+  "faça",
+  "olha",
+  "frente",
+  "dias",
+  "podem",
+  "pare",
+  "caso",
+  "pegar",
+  "somos",
+  "gostaria",
+  "homens",
+  "tanto",
+  "amo",
+  "jeito",
+  "têm",
+  "podar",
+  "parar",
+  "irmão",
+  "quase",
+  "essas",
+  "forma",
+  "dizendo",
+  "esses",
+  "vejo",
+  "juntos",
+  "nisso",
+  "manhã",
+  "morte",
+  "ali",
+  "junto",
+  "quarto",
+  "minutos",
+  "cima",
+  "num",
+  "significa",
+  "vir",
+  "última",
+  "acontecendo",
+  "ideia",
+  "havia",
+  "fim",
+  "significar",
+  "mamãe",
+  "espera",
+  "arma",
+  "terra",
+  "única",
+  "guerra",
+  "tal",
+  "música",
+  "nenhuma",
+  "maior",
+  "houve",
+  "mulheres",
+  "único",
+  "nenhum",
+  "esperando",
+  "preocupe",
+  "além",
+  "suficiente",
+  "muitas",
+  "muitos",
+  "maneira",
+  "durante",
+  "certa",
+  "muito",
+  "irá",
+  "conheço",
+  "provavelmente",
+  "mil",
+  "chegou",
+  "pergunta",
+  "conseguiu",
+  "sala",
+  "falta",
+  "devemos",
+  "mudar",
+  "falou",
+  "certo",
+  "sabem",
+  "jovem",
+  "cama",
+  "ouça",
+  "palavra",
+  "ouviu",
+  "país",
+  "baixo",
+  "estiver",
+  "vendo",
+  "perguntar",
+  "cedo",
+  "vim",
+  "atenção",
+  "estávamos",
+  "resto",
+  "ganhar",
+  "volte",
+  "queremos",
+  "devem",
+  "doutor",
+  "escute",
+  "cuidar",
+  "sam",
+  "fato",
+  "amiga",
+  "deste",
+  "ai",
+  "palavras",
+  "menina",
+  "escutar",
+  "amigar",
+  "pro",
+  "tio",
+  "visto",
+  "grupo",
+  "rosto",
+  "preso",
+  "sexo",
+  "chamado",
+  "jesus",
+  "you",
+  "grandes",
+  "rapazes",
+  "entendeu",
+  "bonita",
+  "mensagem",
+  "crime",
+  "local",
+  "encontrei",
+  "precisam",
+  "professor",
+  "disseram",
+  "programa",
+  "vontade",
+  "rapaz",
+  "bonito",
+  "sol",
+  "perguntas",
+  "encontrou",
+  "caixa",
+  "erro",
+  "us",
+  "inferno",
+  "vale",
+  "abrir",
+  "tiver",
+  "loja",
+  "u",
+  "pelas",
+  "assassinato",
+  "reunião",
+  "divertido",
+  "fundo",
+  "fomos",
+  "trabalha",
+  "parecia",
+  "dei",
+  "carta",
+  "detetive",
+  "área",
+  "trabalhar",
+  "dar",
+  "horrível",
+  "beleza",
+  "mudou",
+  "funciona",
+  "velha",
+  "barco",
+  "quantos",
+  "bebida",
+  "conselho",
+  "ler",
+  "pronta",
+  "anda",
+  "funcionar",
+  "tinham",
+  "leva",
+  "saiba",
+  "drogas",
+  "imediatamente",
+  "tu",
+  "time",
+  "mar",
+  "vista",
+  "desses",
+  "pronto",
+  "droga",
+  "mestre",
+  "oficial",
+  "esquecer",
+  "serão",
+  "buscar",
+  "centro",
+  "vestido",
+  "meninas",
+  "chamada",
+  "bela",
+  "chegando",
+  "delas",
+  "cliente",
+  "falo",
+  "encontramos",
+  "segundos",
+  "coronel",
+  "acredite",
+  "dessas",
+  "perigo",
+  "doce",
+  "sentindo",
+  "belo",
+  "segundo",
+  "acreditar",
+  "serei",
+  "norte",
+  "tiro",
+  "ficaria",
+  "toque",
+  "base",
+  "graça",
+  "sul",
+  "honra",
+  "importo",
+  "direção",
+  "existem",
+  "experiência",
+  "volto",
+  "justo",
+  "saco",
+  "desejo",
+  "quão",
+  "terei",
+  "poderá",
+  "pega",
+  "tanta",
+  "verão",
+  "parecem",
+  "silêncio",
+  "meia",
+  "exemplo",
+  "conseguimos",
+  "lhes",
+  "cadê",
+  "existir",
+  "dou",
+  "azul",
+  "perdido",
+  "colocou",
+  "harry",
+  "esperança",
+  "errada",
+  "devagar",
+  "américa",
+  "usa",
+  "jimmy",
+  "adam",
+  "errado",
+  "vive",
+  "começando",
+  "bill",
+  "sequer",
+  "nível",
+  "computador",
+  "irmãos",
+  "nick",
+  "tony",
+  "livros",
+  "braço",
+  "cale",
+  "criar",
+  "som",
+  "roubou",
+  "defesa",
+  "fbi",
+  "cartas",
+  "inimigo",
+  "londres",
+  "don",
+  "tirou",
+  "segura",
+  "felizes",
+  "roubar",
+  "cartar",
+  "irão",
+  "carros",
+  "percebi",
+  "sejam",
+  "nomes",
+  "apareceu",
+  "buraco",
+  "soldados",
+  "cadeia",
+  "acima",
+  "sejar",
+  "caramba",
+  "estás",
+  "pedindo",
+  "soubesse",
+  "vídeo",
+  "endereço",
+  "praia",
+  "laboratório",
+  "cortar",
+  "johnny",
+  "natureza",
+  "testemunha",
+  "aparecer",
+  "soldado",
+  "navio",
+  "responder",
+  "estilo",
+  "bêbado",
+  "toma",
+  "dados",
+  "americano",
+  "pergunte",
+  "mark",
+  "dado",
+  "amy",
+  "clientes",
+  "coma",
+  "of",
+  "escapar",
+  "conhecia",
+  "van",
+  "amava",
+  "milhares",
+  "beijo",
+  "troca",
+  "universo",
+  "apoio",
+  "imagino",
+  "banda",
+  "valor",
+  "caminhão",
+  "milhar",
+  "sabendo",
+  "dentes",
+  "cavalos",
+  "baby",
+  "majestade",
+  "ponha",
+  "dente",
+  "cavalo",
+  "ponhar",
+  "discutir",
+  "perdemos",
+  "éramos",
+  "cirurgia",
+  "machucar",
+  "vêm",
+  "livrar",
+  "preocupada",
+  "ficamos",
+  "portanto",
+  "ganha",
+  "levando",
+  "vadia",
+  "manda",
+  "bateu",
+  "normalmente",
+  "palco",
+  "tiveram",
+  "preocupado",
+  "ganho",
+  "casado",
+  "trocar",
+  "unidos",
+  "comprei",
+  "controlar",
+  "martin",
+  "unido",
+  "comprar",
+  "acordar",
+  "mostre",
+  "dedos",
+  "charles",
+  "ameaça",
+  "americanos",
+  "perguntando",
+  "futebol",
+  "lar",
+  "querendo",
+  "nacional",
+  "luzes",
+  "dedo",
+  "luz",
+  "veremos",
+  "inglaterra",
+  "resultado",
+  "rachel",
+  "fantasma",
+  "devíamos",
+  "vitória",
+  "adorável",
+  "morar",
+  "senão",
+  "porco",
+  "decidi",
+  "decidir",
+  "cai",
+  "escolheu",
+  "terceiro",
+  "firme",
+  "pesquisa",
+  "consertar",
+  "servir",
+  "quebrou",
+  "ficaram",
+  "oeste",
+  "tô",
+  "lisa",
+  "escolher",
+  "quebrar",
+  "espada",
+  "demorar",
+  "acabamos",
+  "portas",
+  "pegamos",
+  "viemos",
+  "chegaram",
+  "proteção",
+  "thomas",
+  "crédito",
+  "imprensa",
+  "liso",
+  "portar",
+  "acampamento",
+  "vovô",
+  "grana",
+  "mande",
+  "funcionando",
+  "tenta",
+  "darei",
+  "enviou",
+  "membro",
+  "segredos",
+  "sinais",
+  "smith",
+  "enviar",
+  "lago",
+  "felicidade",
+  "membros",
+  "montanha",
+  "peito",
+  "vingança",
+  "ferido",
+  "aeroporto",
+  "prêmio",
+  "impedir",
+  "começamos",
+  "falso",
+  "comedir",
+  "o",
+  "você",
+  "para",
+  "com",
+  "em",
+  "como",
+  "os",
+  "aqui",
+  "seu",
+  "vai",
+  "tudo",
+  "pode",
+  "quando",
+  "nós",
+  "era",
+  "ao",
+  "lá",
+  "sou",
+  "acho",
+  "mesmo",
+  "algo",
+  "nunca",
+  "essa",
+  "ainda",
+  "favor",
+  "obrigado",
+  "esta",
+  "vida",
+  "sempre",
+  "seus",
+  "oh",
+  "coisas",
+  "pelo",
+  "nem",
+  "todo",
+  "fez",
+  "das",
+  "ei",
+  "alguma",
+  "seja",
+  "coisa",
+  "suas",
+  "qualquer",
+  "lhe",
+  "meus",
+  "vão",
+  "obrigada",
+  "sabia",
+  "diga",
+  "venha",
+  "suar",
+  "viu",
+  "pensei",
+  "vi",
+  "fui",
+  "fiz",
+  "tarde",
+  "fique",
+  "foram",
+  "amanhã",
+  "amigos",
+  "logo",
+  "rápido",
+  "tentando",
+  "medo",
+  "horas",
+  "pessoal",
+  "contra",
+  "perto",
+  "deu",
+  "polícia",
+  "ajuda",
+  "elas",
+  "for",
+  "veja",
+  "hora",
+  "acabou",
+  "veio",
+  "teria",
+  "acredito",
+  "nossos",
+  "razão",
+  "consigo",
+  "problemas",
+  "ia",
+  "ficou",
+  "devia",
+  "numa",
+  "tivesse",
+  "velho",
+  "festa",
+  "conhece",
+  "podia",
+  "fácil",
+  "irmã",
+  "pais",
+  "cinco",
+  "muita",
+  "número",
+  "lembra",
+  "the",
+  "quatro",
+  "possa",
+  "café",
+  "lembrar",
+  "acordo",
+  "ruim",
+  "consegue",
+  "diferente",
+  "procurando",
+  "outras",
+  "chega",
+  "desta",
+  "direito",
+  "faria",
+  "segurança",
+  "procurar",
+  "conversar",
+  "pegue",
+  "trouxe",
+  "ponto",
+  "tchau",
+  "nele",
+  "trazer",
+  "paz",
+  "cá",
+  "pior",
+  "acontece",
+  "sob",
+  "lembro",
+  "existe",
+  "desculpa",
+  "estes",
+  "seis",
+  "mau",
+  "escritório",
+  "especial",
+  "fiquei",
+  "controle",
+  "si",
+  "presidente",
+  "aonde",
+  "esteve",
+  "finalmente",
+  "ama",
+  "aqueles",
+  "sentido",
+  "aquelar",
+  "trabalhando",
+  "sozinha",
+  "estivesse",
+  "perfeito",
+  "livre",
+  "própria",
+  "entendi",
+  "estas",
+  "andar",
+  "mesa",
+  "leve",
+  "sozinho",
+  "próprio",
+  "voz",
+  "daí",
+  "situação",
+  "ar",
+  "modo",
+  "simples",
+  "estive",
+  "estaria",
+  "conosco",
+  "michael",
+  "questão",
+  "estivar",
+  "ficará",
+  "farei",
+  "odeio",
+  "hey",
+  "irei",
+  "senhores",
+  "precisava",
+  "irar",
+  "mortos",
+  "ataque",
+  "frank",
+  "parabéns",
+  "ficando",
+  "naquela",
+  "espaço",
+  "lei",
+  "estarei",
+  "ligou",
+  "lutar",
+  "tome",
+  "exército",
+  "passa",
+  "tire",
+  "passada",
+  "governo",
+  "luta",
+  "certamente",
+  "capaz",
+  "tentei",
+  "triste",
+  "bons",
+  "senti",
+  "teremos",
+  "avião",
+  "nela",
+  "ligue",
+  "missão",
+  "impossível",
+  "terrível",
+  "maioria",
+  "verdadeiro",
+  "roupa",
+  "nave",
+  "diferentes",
+  "fazemos",
+  "vidas",
+  "né",
+  "começa",
+  "fazia",
+  "vidar",
+  "adoro",
+  "james",
+  "padre",
+  "esperava",
+  "época",
+  "posição",
+  "teste",
+  "ligação",
+  "planeta",
+  "teu",
+  "embaixo",
+  "guarda",
+  "igual",
+  "pensou",
+  "porquê",
+  "lugares",
+  "chame",
+  "aprender",
+  "últimos",
+  "bola",
+  "desculpas",
+  "deixei",
+  "cerca",
+  "lugar",
+  "regras",
+  "público",
+  "oportunidade",
+  "tia",
+  "propósito",
+  "york",
+  "ordens",
+  "comandante",
+  "and",
+  "senhoras",
+  "perigoso",
+  "oito",
+  "desculpar",
+  "clube",
+  "sonhos",
+  "janela",
+  "sucesso",
+  "aceitar",
+  "escuta",
+  "rainha",
+  "entendido",
+  "dormindo",
+  "repente",
+  "vender",
+  "tínhamos",
+  "passei",
+  "contrário",
+  "ora",
+  "liga",
+  "humanos",
+  "humano",
+  "venham",
+  "lua",
+  "jamais",
+  "legenda",
+  "cartão",
+  "ilha",
+  "sarah",
+  "parem",
+  "traga",
+  "excelente",
+  "bob",
+  "preço",
+  "tragar",
+  "esconder",
+  "jovens",
+  "jane",
+  "parceiro",
+  "opinião",
+  "seguinte",
+  "daquele",
+  "rádio",
+  "fiquem",
+  "apesar",
+  "costumava",
+  "má",
+  "almoço",
+  "pude",
+  "negro",
+  "gostou",
+  "bunda",
+  "enorme",
+  "ganhou",
+  "julgamento",
+  "juiz",
+  "gay",
+  "inteira",
+  "costumar",
+  "dizia",
+  "estação",
+  "merece",
+  "billy",
+  "dúvida",
+  "evitar",
+  "pedaço",
+  "cheguei",
+  "ido",
+  "gentil",
+  "filmes",
+  "gelo",
+  "inteiro",
+  "merecer",
+  "busca",
+  "richard",
+  "limpar",
+  "inglês",
+  "início",
+  "prédio",
+  "vieram",
+  "parede",
+  "entrada",
+  "descobriu",
+  "metros",
+  "projeto",
+  "limpo",
+  "gostava",
+  "bravo",
+  "pedra",
+  "fé",
+  "poderiam",
+  "velhos",
+  "contigo",
+  "afinal",
+  "vimos",
+  "olhem",
+  "metro",
+  "maria",
+  "tira",
+  "sentimentos",
+  "visita",
+  "bala",
+  "distância",
+  "vencer",
+  "nariz",
+  "pontos",
+  "nove",
+  "quieto",
+  "ficarei",
+  "uso",
+  "li",
+  "robert",
+  "use",
+  "recebi",
+  "médicos",
+  "parou",
+  "gostam",
+  "salvou",
+  "bobby",
+  "milhão",
+  "marca",
+  "nao",
+  "mesmos",
+  "encontrado",
+  "verdadeira",
+  "sobreviver",
+  "permissão",
+  "princesa",
+  "ruas",
+  "pensava",
+  "anel",
+  "parado",
+  "maravilhosa",
+  "ponte",
+  "língua",
+  "debaixo",
+  "estaremos",
+  "correto",
+  "daniel",
+  "matt",
+  "daria",
+  "estados",
+  "eric",
+  "sentado",
+  "deveriam",
+  "conheceu",
+  "maravilhoso",
+  "estado",
+  "deram",
+  "camisa",
+  "aparentemente",
+  "brian",
+  "sociedade",
+  "agir",
+  "oferta",
+  "preto",
+  "profissional",
+  "responda",
+  "altura",
+  "maluco",
+  "perguntei",
+  "chapéu",
+  "jardim",
+  "verificar",
+  "mostra",
+  "terão",
+  "fonte",
+  "visitar",
+  "juntar",
+  "artista",
+  "pressa",
+  "legendas",
+  "okay",
+  "voltei",
+  "casal",
+  "tantas",
+  "casaco",
+  "canção",
+  "legendar",
+  "pequenos",
+  "ensinar",
+  "mentiu",
+  "valeu",
+  "sábado",
+  "geral",
+  "torna",
+  "entanto",
+  "fita",
+  "washington",
+  "segure",
+  "jason",
+  "atirou",
+  "queriam",
+  "construir",
+  "competição",
+  "corra",
+  "besteira",
+  "partido",
+  "encontraram",
+  "chocolate",
+  "mandei",
+  "material",
+  "acorde",
+  "segurar",
+  "atacar",
+  "saí",
+  "presos",
+  "passagem",
+  "rock",
+  "topo",
+  "humor",
+  "original",
+  "exato",
+  "copo",
+  "tens",
+  "anjo",
+  "chamo",
+  "pôde",
+  "recuperar",
+  "cuide",
+  "andy",
+  "acontecido",
+  "aprendi",
+  "amigas",
+  "avisar",
+  "ouve",
+  "grace",
+  "william",
+  "primeiros",
+  "estarão",
+  "alice",
+  "deixem",
+  "luke",
+  "cães",
+  "bolas",
+  "gritar",
+  "evidência",
+  "jogou",
+  "on",
+  "claramente",
+  "poderoso",
+  "vinte",
+  "respirar",
+  "passamos",
+  "exame",
+  "registros",
+  "social",
+  "cão",
+  "jogar",
+  "atender",
+  "solução",
+  "chances",
+  "confortável",
+  "kyle",
+  "testes",
+  "terceira",
+  "geralmente",
+  "poderes",
+  "identidade",
+  "annie",
+  "treinador",
+  "registro",
+  "testar",
+  "colegas",
+  "pequenas",
+  "nervosa",
+  "transar",
+  "prender",
+  "mexer",
+  "envolvido",
+  "conseguia",
+  "star",
+  "roger",
+  "puxa",
+  "famílias",
+  "colega",
+  "nervoso",
+  "envolver",
+  "costa",
+  "condições",
+  "dará",
+  "votos",
+  "ocupada",
+  "preocupa",
+  "fábrica",
+  "abre",
+  "joga",
+  "louis",
+  "inteligência",
+  "óculos",
+  "condição",
+  "voto",
+  "ocupado",
+  "de",
+  "e",
+  "está",
+  "por",
+  "do",
+  "bem",
+  "ela",
+  "mais",
+  "sua",
+  "minha",
+  "agora",
+  "tenho",
+  "quer",
+  "nos",
+  "nada",
+  "onde",
+  "são",
+  "sobre",
+  "até",
+  "vocês",
+  "à",
+  "tão",
+  "melhor",
+  "talvez",
+  "deus",
+  "senhor",
+  "anos",
+  "dele",
+  "claro",
+  "antes",
+  "boa",
+  "ano",
+  "aí",
+  "disso",
+  "hoje",
+  "comigo",
+  "nossa",
+  "será",
+  "pela",
+  "dela",
+  "desculpe",
+  "olá",
+  "aconteceu",
+  "falando",
+  "três",
+  "diz",
+  "amor",
+  "embora",
+  "atrás",
+  "ajudar",
+  "duas",
+  "indo",
+  "vem",
+  "merda",
+  "gosto",
+  "dentro",
+  "fosse",
+  "mal",
+  "deles",
+  "algumas",
+  "meio",
+  "minhas",
+  "dá",
+  "demais",
+  "achei",
+  "fossar",
+  "espero",
+  "quiser",
+  "aquela",
+  "papai",
+  "fica",
+  "filha",
+  "tive",
+  "mesma",
+  "aquele",
+  "olhos",
+  "mãos",
+  "ontem",
+  "sendo",
+  "querem",
+  "digo",
+  "faço",
+  "estavam",
+  "ouvi",
+  "licença",
+  "deixa",
+  "meses",
+  "bebê",
+  "idéia",
+  "mês",
+  "vê",
+  "dessa",
+  "bastante",
+  "filhos",
+  "desse",
+  "possível",
+  "quis",
+  "culpa",
+  "telefone",
+  "iria",
+  "final",
+  "aquilo",
+  "nessa",
+  "porra",
+  "pagar",
+  "diabos",
+  "passado",
+  "nesse",
+  "calma",
+  "iriar",
+  "sente",
+  "john",
+  "médico",
+  "fogo",
+  "dizem",
+  "jack",
+  "começou",
+  "linda",
+  "rei",
+  "alô",
+  "fico",
+  "nesta",
+  "pegou",
+  "encontro",
+  "armas",
+  "umas",
+  "pequena",
+  "escolha",
+  "engraçado",
+  "passou",
+  "mente",
+  "esqueça",
+  "uh",
+  "agente",
+  "presente",
+  "dor",
+  "partir",
+  "assassino",
+  "sai",
+  "olhando",
+  "tom",
+  "viagem",
+  "linha",
+  "salvar",
+  "emprego",
+  "melhores",
+  "contou",
+  "lindo",
+  "acredita",
+  "doente",
+  "normal",
+  "menino",
+  "melhorar",
+  "soube",
+  "lista",
+  "resposta",
+  "peguei",
+  "povo",
+  "diria",
+  "aniversário",
+  "david",
+  "fotos",
+  "fome",
+  "totalmente",
+  "energia",
+  "serviço",
+  "negócios",
+  "completamente",
+  "segunda",
+  "pudesse",
+  "notícias",
+  "fará",
+  "olhada",
+  "roupas",
+  "fizemos",
+  "abra",
+  "ben",
+  "apartamento",
+  "metade",
+  "prometo",
+  "tentou",
+  "decisão",
+  "tv",
+  "prometer",
+  "tendo",
+  "ajude",
+  "ouro",
+  "pobre",
+  "faremos",
+  "alma",
+  "paul",
+  "senhorita",
+  "companhia",
+  "peter",
+  "começo",
+  "estrada",
+  "cheio",
+  "entrou",
+  "saúde",
+  "duro",
+  "proteger",
+  "coloque",
+  "basta",
+  "costas",
+  "esquerda",
+  "pés",
+  "cérebro",
+  "acham",
+  "garotos",
+  "branco",
+  "cerveja",
+  "cena",
+  "caiu",
+  "to",
+  "inteligente",
+  "chá",
+  "faculdade",
+  "vezes",
+  "importante",
+  "longe",
+  "campo",
+  "juro",
+  "sete",
+  "direto",
+  "prontos",
+  "cheiro",
+  "rio",
+  "saída",
+  "tua",
+  "socorro",
+  "vermelho",
+  "revisão",
+  "bolsa",
+  "iremos",
+  "pedido",
+  "planos",
+  "justiça",
+  "espírito",
+  "cheia",
+  "relatório",
+  "diante",
+  "destruir",
+  "morrendo",
+  "árvore",
+  "brincadeira",
+  "carreira",
+  "animal",
+  "confiança",
+  "total",
+  "preparar",
+  "temporada",
+  "eddie",
+  "redor",
+  "imagem",
+  "faca",
+  "fantástico",
+  "prestes",
+  "madame",
+  "detalhes",
+  "presa",
+  "arrumar",
+  "desistir",
+  "acesso",
+  "acabado",
+  "possamos",
+  "detalhe",
+  "come",
+  "in",
+  "interesse",
+  "esperto",
+  "avô",
+  "ligado",
+  "assistente",
+  "pessoalmente",
+  "unidade",
+  "usado",
+  "chuva",
+  "pensam",
+  "dão",
+  "honesto",
+  "militar",
+  "roubo",
+  "lance",
+  "prefeito",
+  "sentiu",
+  "soa",
+  "útil",
+  "admitir",
+  "crescer",
+  "voltarei",
+  "soar",
+  "walter",
+  "funcionou",
+  "feche",
+  "direitos",
+  "rosa",
+  "câncer",
+  "falam",
+  "canto",
+  "ações",
+  "leste",
+  "resultados",
+  "fundos",
+  "sexy",
+  "europa",
+  "aulas",
+  "cheque",
+  "tomando",
+  "pergunto",
+  "ação",
+  "gênio",
+  "talento",
+  "médica",
+  "tido",
+  "fechado",
+  "chato",
+  "aparece",
+  "ato",
+  "aconteça",
+  "fazenda",
+  "new",
+  "estudar",
+  "coloca",
+  "alegria",
+  "és",
+  "chicago",
+  "mano",
+  "virou",
+  "notas",
+  "recentemente",
+  "documentos",
+  "impressão",
+  "zero",
+  "gritando",
+  "babaca",
+  "ed",
+  "nojento",
+  "trabalhou",
+  "levaram",
+  "criou",
+  "notar",
+  "documento",
+  "trabalhava",
+  "mágica",
+  "difíceis",
+  "alan",
+  "sujeito",
+  "surpreso",
+  "dura",
+  "bolso",
+  "lavar",
+  "sincronia",
+  "testemunhas",
+  "parecido",
+  "durar",
+  "testemunhar",
+  "sean",
+  "jackson",
+  "estúpida",
+  "tomei",
+  "joey",
+  "televisão",
+  "arriscar",
+  "piscina",
+  "vôo",
+  "folga",
+  "imagens",
+  "amei",
+  "estúpido",
+  "esperamos",
+  "califórnia",
+  "sentia",
+  "confuso",
+  "escondido",
+  "pedaços",
+  "tirando",
+  "kim",
+  "percebe",
+  "mentiroso",
+  "milagre",
+  "limite",
+  "jornais",
+  "pesadelo",
+  "deva",
+  "digitais",
+  "praticamente",
+  "conversando",
+  "jornal",
+  "covarde",
+  "mensagens",
+  "mantém",
+  "bebendo",
+  "compras",
+  "casada",
+  "fatos",
+  "pássaro",
+  "evidências",
+  "superior",
+  "calmo",
+  "traseiro",
+  "assumir",
+  "vaca",
+  "podíamos",
+  "bobagem",
+  "negros",
+  "treinamento",
+  "digitar",
+  "compra",
+  "bruxa",
+  "alemão",
+  "sabiam",
+  "maravilha",
+  "aparência",
+  "espelho",
+  "céus",
+  "página",
+  "caindo",
+  "conseguem",
+  "uniforme",
+  "adorei",
+  "chateado",
+  "cura",
+  "urso",
+  "pede",
+  "quiserem",
+  "agência",
+  "equipamento",
+  "criatura",
+  "marcas",
+  "leia",
+  "legais",
+  "garagem",
+  "marcar",
+  "legar",
+  "seres",
+  "donna",
+  "cia",
+  "acertar",
+  "enganar",
+  "prefere",
+  "rick",
+  "ouço",
+  "entenda",
+  "feio",
+  "custa",
+  "prometi",
+  "pensamentos",
+  "verei",
+  "ferro",
+  "acreditam",
+  "campeão",
+  "babá",
+  "devesse",
+  "explicação",
+  "ouçam",
+  "custar",
+  "pensamento",
+  "bebe",
+  "respire",
+  "brava",
+  "procure",
+  "ricos",
+  "garotinha",
+  "péssimo",
+  "tentamos",
+  "declaração",
+  "secreta",
+  "paraíso",
+  "advogados",
+  "região",
+  "permite",
+  "combate",
+  "elevador",
+  "patrick",
+  "portão",
+  "importância",
+  "fria",
+  "popular",
+  "cabeças",
+  "secreto",
+  "permitir",
+  "extremamente",
+  "conseguiram",
+  "molly",
+  "habilidades",
+  "lágrimas",
+  "terno",
+  "macaco",
+  "estacionamento",
+  "lembre",
+  "apaixonada",
+  "incomoda",
+  "amém",
+  "frio",
+  "habilidade",
+  "lágrima",
+  "morrido",
+  "imaginação",
+  "moto",
+  "audiência",
+  "alcance",
+  "terapia",
+  "enganado",
+  "mac",
+  "red",
+  "alimentar",
+  "favorita",
+  "incomodar",
+  "rebecca",
+  "mencionou",
+  "amamos",
+  "dava",
+  "carlos",
+  "andrew",
+  "convidou",
+  "mudanças",
+  "jamie",
+  "teto",
+  "carol",
+  "jay",
+  "queres",
+  "matéria",
+  "senta",
+  "be",
+  "território",
+  "perdoar",
+  "farão",
+  "atraente",
+  "pura",
+  "mudança",
+  "atacou",
+  "justin",
+  "prisioneiro",
+  "re",
+  "espacial",
+  "esquisito",
+  "fio",
+  "champanhe",
+  "top",
+  "perca",
+  "escadas",
+  "maneiras",
+  "russo",
+  "recebe",
+  "atrasada",
+  "roy",
+  "escada",
+  "maneiro",
+  "causou",
+  "amam",
+  "tranquilo",
+  "el",
+  "vincent",
+  "nascer",
+  "pênis",
+  "abençoe",
+  "continuem",
+  "filhas",
+  "vinha",
+  "atrasado",
+  "causar",
+  "abençoar",
+  "hannah",
+  "preparando",
+  "criminosos",
+  "puro",
+  "oliver",
+  "título",
+  "atravessar",
+  "campos",
+  "reconhece",
+  "comi",
+  "estranhas",
+  "trabalhamos",
+  "tema",
+  "sós",
+  "retirar",
+  "trato",
+  "ansioso",
+  "batatas",
+  "pastor",
+  "reconhecer",
+  "batata",
+  "ensino",
+  "curioso",
+  "interromper",
+  "lou",
+  "instruções",
+  "repetir",
+  "militares",
+  "cole",
+  "oscar",
+  "mortes",
+  "jeremy",
+  "progresso",
+  "instrução",
+  "todd",
+  "acertou",
+  "levarei",
+  "mudaram",
+  "vivemos",
+  "dormi",
+  "ondas",
+  "destas",
+  "acorda",
+  "escolhi",
+  "combustível",
+  "esperei",
+  "prata",
+  "graus",
+  "nate",
+  "confirmar",
+  "escreve",
+  "desejos",
+  "vivar",
+  "onda",
+  "grau",
+  "durma",
+  "centavos",
+  "palhaço",
+  "sentada",
+  "subindo",
+  "heroína",
+  "nobre",
+  "assustou",
+  "aceite",
+  "puxar",
+  "dupla",
+  "rússia",
+  "durmir",
+  "centavo",
+  "subir",
+  "assustar",
+  "itália",
+  "aviões",
+  "vier",
+  "keith",
+  "enviado",
+  "rica",
+  "tinta",
+  "tivéssemos",
+  "prazo",
+  "convidar",
+  "importaria",
+  "jennifer",
+  "brad",
+  "gostoso",
+  "lindas",
+  "despedida",
+  "tênis",
+  "traição",
+  "destruiu",
+  "oficialmente",
+  "ambas",
+  "lindar",
+  "bêbada",
+  "avisei",
+  "acreditava",
+  "interessada",
+  "operações",
+  "contratou",
+  "média",
+  "lidando",
+  "recepção",
+  "patrão",
+  "maquiagem",
+  "desenho",
+  "aérea",
+  "influência",
+  "martha",
+  "operação",
+  "contratar",
+  "lidar",
+  "aéreo",
+  "apoiar",
+  "aceitou",
+  "comissário",
+  "ashley",
+  "alteza",
+  "rude",
+  "levaria",
+  "objeto",
+  "mova",
+  "honesta",
+  "vince",
+  "encontrará",
+  "bandidos",
+  "amanhecer",
+  "existência",
+  "atividade",
+  "drama",
+  "realizar",
+  "mover",
+  "bandido",
+  "miserável",
+  "adivinha",
+  "caneta",
+  "informar",
+  "sagrado",
+  "sofrendo",
+  "atingido",
+  "parentes",
+  "condicional",
+  "professores",
+  "haveria",
+  "meias",
+  "liz",
+  "tragédia",
+  "parecendo",
+  "compre",
+  "treino",
+  "assinatura",
+  "ótimas",
+  "jonathan",
+  "túmulo",
+  "suspeitos",
+  "ás",
+  "usada",
+  "sofrer",
+  "atingir",
+  "parente",
+  "mear",
+  "sacrifício",
+  "político",
+  "ficarem",
+  "doze",
+  "foco",
+  "mencionar",
+  "viesse",
+  "paguei",
+  "namorados",
+  "ferramentas",
+  "vestindo",
+  "procedimento",
+  "suspeito",
+  "ferramenta",
+  "vestir",
+  "fotografia",
+  "julho",
+  "viveu",
+  "culpada",
+  "leitura",
+  "banheira",
+  "pílulas",
+  "brinquedos",
+  "lois",
+  "mostrando",
+  "ken",
+  "sra",
+  "culpado",
+  "pílula",
+  "brinquedo",
+  "aaron",
+  "química",
+  "promete",
+  "escutando",
+  "elena",
+  "empresas",
+  "folhas",
+  "concurso",
+  "trânsito",
+  "circo",
+  "tais",
+  "peru",
+  "empresar",
+  "folha",
+  "ma",
+  "perdidos",
+  "ficarmos",
+  "malcolm",
+  "ocasião",
+  "plástico",
+  "escravos",
+  "combinado",
+  "gabinete",
+  "ingressos",
+  "líderes",
+  "sonhando",
+  "custo",
+  "viajando",
+  "precisará",
+  "tatuagem",
+  "perdedor",
+  "pouca",
+  "escravo",
+  "ingresso",
+  "sonhar",
+  "letras",
+  "tecido",
+  "cansei",
+  "rob",
+  "pretendo",
+  "acreditei",
+  "aproximar",
+  "boba",
+  "sobrou",
+  "reuniões",
+  "morrerá",
+  "solto",
+  "viajar",
+  "cansar",
+  "pretender",
+  "bobo",
+  "chamadas",
+  "ciente",
+  "tapete",
+  "vomitar",
+  "junho",
+  "relatórios",
+  "gatilho",
+  "passageiros",
+  "white",
+  "gritos",
+  "rumo",
+  "transmissão",
+  "sobrar",
+  "passageiro",
+  "grito",
+  "tragam",
+  "bati",
+  "filmar",
+  "altos",
+  "janet",
+  "abril",
+  "abertura",
+  "federais",
+  "celebrar",
+  "suficientes",
+  "planta",
+  "derrotar",
+  "fecha",
+  "federal",
+  "sexuais",
+  "green",
+  "rumores",
+  "encontros",
+  "buracos",
+  "faziam",
+  "concordou",
+  "atende",
+  "with",
+  "atendar",
+  "like",
+  "iniciar",
+  "distrito",
+  "manteve",
+  "samantha",
+  "zoe",
+  "escutei",
+  "explique",
+  "couro",
+  "atmosfera",
+  "deter",
+  "terríveis",
+  "audição",
+  "mentes",
+  "lincoln",
+  "fracasso",
+  "bondade",
+  "sobrevivência",
+  "zoar",
+  "trauma",
+  "voltarmos",
+  "traficante",
+  "navios",
+  "vingar",
+  "sobreviveu",
+  "nº",
+  "esporte",
+  "pareça",
+  "kit",
+  "barra",
+  "atingiu",
+  "criando",
+  "convencido",
+  "embaixador",
+  "namorando",
+  "britânico",
+  "stanley",
+  "namorar",
+  "postos",
+  "gabriel",
+  "von",
+  "chip",
+  "prossiga",
+  "dificuldades",
+  "jornalista",
+  "lutou",
+  "complexo",
+  "criminal",
+  "lógica",
+  "prosseguir",
+  "dificuldade",
+  "feridas",
+  "escrita",
+  "prove",
+  "cuidarei",
+  "feminino",
+  "quintal",
+  "ajudem",
+  "flórida",
+  "surgiu",
+  "falhar",
+  "combina",
+  "experiências",
+  "ferida",
+  "surgir",
+  "áreas",
+  "loira",
+  "fiel",
+  "viciado",
+  "curiosidade",
+  "julian",
+  "kitty",
+  "pagam",
+  "publicidade",
+  "envie",
+  "toalha",
+  "combinar",
+  "loiro",
+  "chutar",
+  "isca",
+  "cento",
+  "iraque",
+  "hall",
+  "promoção",
+  "gwen",
+  "atrasados",
+  "garçom",
+  "pato",
+  "mira",
+  "lento",
+  "sandy",
+  "conflito",
+  "clay",
+  "inconsciente",
+  "césar",
+  "milho",
+  "debbie",
+  "traje",
+  "heather",
+  "apropriado",
+  "sairmos",
+  "custou"
+ ],
+ "spot": [
+  "longe",
+  "destruir",
+  "feio",
+  "extremamente",
+  "atraente",
+  "puxar",
+  "sonhar",
+  "feminino"
+ ],
+ "fixed": 52,
+ "yield": {
+  "accepted": 305,
+  "rejected": 225,
+  "tried": 2562,
+  "stop": null,
+  "perCall": 0.822
+ },
+ "skipped": {
+  "dup": 182,
+  "name": 0
+ },
+ "gem": 4,
+ "stats": {
+  "used": {
+   "lexai": 0,
+   "gc": 0,
+   "cf2": 5637,
+   "cfLeak": 0,
+   "cf2Dead": [],
+   "gem": 0,
+   "groq": 275
+  },
+  "budget": {
+   "lexai": 0,
+   "gc": 100,
+   "cf2": 120000
+  },
+  "by": {
+   "groq|openai/gpt-oss-120b": {
+    "ok": 97,
+    "fail": 0,
+    "bad": 0
+   },
+   "groq|qwen/qwen3.8-27b": {
+    "ok": 178,
+    "fail": 0,
+    "bad": 0
+   },
+   "gem|gemini-3.8-flash": {
+    "ok": 0,
+    "fail": 4,
+    "bad": 0
+   },
+   "cf2|@cf/meta/llama-3.3-70b-instruct-fp8-fast": {
+    "ok": 90,
+    "fail": 0,
+    "bad": 0
+   },
+   "cf2|@cf/openai/gpt-oss-120b": {
+    "ok": 2,
+    "fail": 0,
+    "bad": 0
+   }
+  },
+  "keys": {
+   "gem": {
+    "size": 85,
+    "live": 73,
+    "parked": {
+     "day": 10,
+     "auth": 2
+    }
+   },
+   "groq": {
+    "size": 109,
+    "live": 106,
+    "parked": {
+     "day": 1,
+     "auth": 1,
+     "minute": 1
+    }
+   }
+  }
+ },
+ "wiktFlags": [
+  "diante: từ loại prep ↔ adv",
+  "tais: từ loại pron ↔ det/noun/verb"
+ ]
+}
