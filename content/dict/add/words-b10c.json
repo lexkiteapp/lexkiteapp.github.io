@@ -1,0 +1,818 @@
+{
+ "soccer": {
+  "ipaUS": "/ˈsɑːkər/",
+  "col": [
+   "play soccer",
+   "a soccer match",
+   "soccer team",
+   "soccer field",
+   "youth soccer",
+   "watch soccer"
+  ],
+  "syn": [
+   "football",
+   "association football"
+  ]
+ },
+ "sock": {
+  "ipaUS": "/sɑːk/",
+  "col": [
+   "a pair of socks",
+   "wool socks",
+   "ankle socks",
+   "put on your socks",
+   "odd socks",
+   "wear socks"
+  ],
+  "syn": [
+   "stocking",
+   "hose"
+  ]
+ },
+ "solid": {
+  "ipaUS": "/ˈsɑːləd/",
+  "col": [
+   "solid ground",
+   "solid wood",
+   "a solid foundation",
+   "solid evidence",
+   "a solid performance",
+   "frozen solid"
+  ],
+  "syn": [
+   "firm",
+   "sturdy",
+   "hard",
+   "dense",
+   "substantial"
+  ]
+ },
+ "someday": {
+  "ipaUS": "/ˈsʌmdeɪ/",
+  "col": [
+   "someday soon",
+   "someday I will",
+   "hope to someday",
+   "maybe someday",
+   "someday we'll meet",
+   "dream of someday"
+  ],
+  "syn": [
+   "eventually",
+   "one day",
+   "sometime",
+   "in the future"
+  ]
+ },
+ "sonography": {
+  "ipaUS": "/səˈnɑːɡrəfi/",
+  "col": [
+   "obstetric sonography",
+   "medical sonography",
+   "a sonography exam",
+   "sonography machine",
+   "undergo sonography",
+   "sonography results"
+  ],
+  "syn": [
+   "ultrasound",
+   "ultrasonography",
+   "echography"
+  ]
+ },
+ "southern": {
+  "ipaUS": "/ˈsʌðərn/",
+  "col": [
+   "southern hemisphere",
+   "southern Europe",
+   "southern accent",
+   "the southern coast",
+   "southern states",
+   "southern hospitality"
+  ],
+  "syn": [
+   "southerly",
+   "austral"
+  ]
+ },
+ "specifically": {
+  "ipaUS": "/spəˈsɪfɪkli/",
+  "col": [
+   "specifically designed for",
+   "specifically asked",
+   "more specifically",
+   "specifically mention",
+   "specifically for",
+   "specifically state"
+  ],
+  "syn": [
+   "particularly",
+   "in particular",
+   "explicitly",
+   "expressly",
+   "precisely"
+  ]
+ },
+ "spider": {
+  "ipaUS": "/ˈspaɪdər/",
+  "col": [
+   "spin a web",
+   "a garden spider",
+   "poisonous spider",
+   "spider web",
+   "spider bite",
+   "a hairy spider"
+  ],
+  "syn": [
+   "arachnid",
+   "creepy-crawly"
+  ]
+ },
+ "spirit": {
+  "ipaUS": "/ˈspɪrət/",
+  "col": [
+   "team spirit",
+   "fighting spirit",
+   "free spirit",
+   "in good spirits",
+   "the spirit of the law",
+   "holy spirit"
+  ],
+  "syn": [
+   "soul",
+   "essence",
+   "psyche"
+  ]
+ },
+ "spot": {
+  "ipaUS": "/spɑːt/",
+  "col": [
+   "a quiet spot",
+   "a parking spot",
+   "a sunny spot",
+   "on the spot",
+   "spot a mistake",
+   "a blind spot"
+  ],
+  "syn": [
+   "place",
+   "location",
+   "site",
+   "stain",
+   "mark"
+  ]
+ },
+ "spreadsheet": {
+  "ipaUS": "/ˈspredʃit/",
+  "col": [
+   "a spreadsheet program",
+   "create a spreadsheet",
+   "open a spreadsheet",
+   "an Excel spreadsheet",
+   "spreadsheet software",
+   "update the spreadsheet"
+  ],
+  "syn": [
+   "worksheet",
+   "datasheet"
+  ]
+ },
+ "staff": {
+  "ipaUS": "/stæf/",
+  "col": [
+   "hotel staff",
+   "staff meeting",
+   "a staff member",
+   "medical staff",
+   "staff shortage",
+   "office staff"
+  ],
+  "syn": [
+   "personnel",
+   "employees",
+   "workforce",
+   "team"
+  ]
+ },
+ "stapler": {
+  "ipaUS": "/ˈsteɪpələr/",
+  "col": [
+   "an electric stapler",
+   "refill the stapler",
+   "a heavy-duty stapler",
+   "borrow a stapler",
+   "staple with a stapler",
+   "a stapler jams"
+  ],
+  "syn": [
+   "fastener",
+   "staple gun"
+  ]
+ },
+ "sticker": {
+  "ipaUS": "/ˈstɪkər/",
+  "col": [
+   "a sticker price",
+   "put a sticker on",
+   "peel off a sticker",
+   "a name sticker",
+   "a bumper sticker",
+   "sticker album"
+  ],
+  "syn": [
+   "label",
+   "decal",
+   "adhesive label"
+  ]
+ },
+ "stranger": {
+  "ipaUS": "/ˈstreɪndʒər/",
+  "col": [
+   "a complete stranger",
+   "talk to strangers",
+   "a perfect stranger",
+   "a stranger to",
+   "a stranger in town",
+   "stranger danger"
+  ],
+  "syn": [
+   "outsider",
+   "newcomer",
+   "foreigner"
+  ]
+ },
+ "strength": {
+  "ipaUS": "/streŋkθ/",
+  "col": [
+   "physical strength",
+   "mental strength",
+   "great strength",
+   "build strength",
+   "strengths and weaknesses",
+   "the strength of"
+  ],
+  "syn": [
+   "power",
+   "might",
+   "force",
+   "toughness",
+   "fortitude"
+  ]
+ },
+ "strongly": {
+  "ipaUS": "/ˈstrɔːŋli/",
+  "col": [
+   "strongly recommend",
+   "strongly disagree",
+   "strongly believe",
+   "strongly support",
+   "strongly oppose",
+   "feel strongly about"
+  ],
+  "syn": [
+   "firmly",
+   "powerfully",
+   "intensely",
+   "vigorously"
+  ]
+ },
+ "subway": {
+  "ipaUS": "/ˈsʌbweɪ/",
+  "col": [
+   "take the subway",
+   "a subway station",
+   "subway line",
+   "ride the subway",
+   "subway system",
+   "subway map"
+  ],
+  "syn": [
+   "metro",
+   "underground",
+   "tube"
+  ]
+ },
+ "sudden": {
+  "ipaUS": "/ˈsʌdn/",
+  "col": [
+   "a sudden change",
+   "all of a sudden",
+   "sudden death",
+   "a sudden stop",
+   "sudden illness",
+   "a sudden noise"
+  ],
+  "syn": [
+   "abrupt",
+   "unexpected",
+   "sharp",
+   "swift",
+   "unforeseen"
+  ]
+ },
+ "suffer": {
+  "ipaUS": "/ˈsʌfər/",
+  "col": [
+   "suffer from",
+   "suffer a loss",
+   "suffer pain",
+   "suffer the consequences",
+   "suffer from stress",
+   "suffer a heart attack"
+  ],
+  "syn": [
+   "endure",
+   "undergo",
+   "bear",
+   "experience"
+  ]
+ },
+ "suitable": {
+  "ipaUS": "/ˈsuːtəbl/",
+  "col": [
+   "suitable for",
+   "a suitable candidate",
+   "suitable time",
+   "suitable accommodation",
+   "not suitable",
+   "suitable clothing"
+  ],
+  "syn": [
+   "appropriate",
+   "fitting",
+   "proper",
+   "apt",
+   "right"
+  ]
+ },
+ "suitcase": {
+  "ipaUS": "/ˈsuːtkeɪs/",
+  "col": [
+   "pack a suitcase",
+   "a heavy suitcase",
+   "carry a suitcase",
+   "unpack your suitcase",
+   "a suitcase full of",
+   "a hard-shell suitcase"
+  ],
+  "syn": [
+   "case",
+   "bag",
+   "valise"
+  ]
+ },
+ "summarize": {
+  "ipaUS": "/ˈsʌməraɪz/",
+  "col": [
+   "summarize the main points",
+   "briefly summarize",
+   "summarize a book",
+   "summarize the results",
+   "to summarize",
+   "summarize in your own words"
+  ],
+  "syn": [
+   "sum up",
+   "outline",
+   "recap",
+   "condense"
+  ]
+ },
+ "sunscreen": {
+  "ipaUS": "/ˈsʌnskrin/",
+  "col": [
+   "apply sunscreen",
+   "a sunscreen lotion",
+   "SPF 50 sunscreen",
+   "waterproof sunscreen",
+   "reapply sunscreen",
+   "broad-spectrum sunscreen"
+  ],
+  "syn": [
+   "sunblock",
+   "sun cream",
+   "suntan lotion"
+  ]
+ },
+ "supplementary": {
+  "ipaUS": "/ˌsʌpləˈmentəri/",
+  "col": [
+   "supplementary material",
+   "supplementary income",
+   "a supplementary course",
+   "supplementary information",
+   "supplementary reading",
+   "supplementary budget"
+  ],
+  "syn": [
+   "additional",
+   "supplemental",
+   "extra",
+   "auxiliary"
+  ]
+ },
+ "supporter": {
+  "ipaUS": "/səˈpɔːrtər/",
+  "col": [
+   "a loyal supporter",
+   "a strong supporter",
+   "football supporters",
+   "supporter of the cause",
+   "a supporter club",
+   "a political supporter"
+  ],
+  "syn": [
+   "backer",
+   "advocate",
+   "fan",
+   "follower",
+   "champion"
+  ]
+ },
+ "surely": {
+  "ipaUS": "/ˈʃʊrli/",
+  "col": [
+   "surely not",
+   "surely you must",
+   "surely there must be",
+   "slowly but surely",
+   "surely someone knows"
+  ],
+  "syn": [
+   "certainly",
+   "definitely",
+   "undoubtedly",
+   "doubtless"
+  ]
+ },
+ "surprisingly": {
+  "ipaUS": "/sərˈpraɪzɪŋli/",
+  "col": [
+   "surprisingly good",
+   "surprisingly easy",
+   "not surprisingly",
+   "surprisingly well",
+   "surprisingly few",
+   "surprisingly quickly"
+  ],
+  "syn": [
+   "unexpectedly",
+   "astonishingly",
+   "amazingly",
+   "remarkably"
+  ]
+ },
+ "swimmer": {
+  "ipaUS": "/ˈswɪmər/",
+  "col": [
+   "a strong swimmer",
+   "a good swimmer",
+   "an Olympic swimmer",
+   "a competitive swimmer",
+   "a weak swimmer",
+   "a swimmer's body"
+  ],
+  "syn": [
+   "bather",
+   "paddler"
+  ]
+ },
+ "tablecloth": {
+  "ipaUS": "/ˈteɪblklɔːθ/",
+  "col": [
+   "spread a tablecloth",
+   "a linen tablecloth",
+   "a white tablecloth",
+   "a plastic tablecloth",
+   "a checkered tablecloth",
+   "remove the tablecloth"
+  ],
+  "syn": [
+   "table cover",
+   "table linen"
+  ]
+ },
+ "theology": {
+  "ipaUS": "/θiˈɑːlədʒi/",
+  "col": [
+   "Christian theology",
+   "study theology",
+   "liberation theology",
+   "a theology degree",
+   "moral theology",
+   "systematic theology"
+  ],
+  "syn": [
+   "divinity",
+   "theological studies"
+  ]
+ },
+ "though": {
+  "ipaUS": "/ðoʊ/",
+  "col": [
+   "even though",
+   "as though",
+   "though not",
+   "though it was late",
+   "as though nothing happened",
+   "though he tried"
+  ],
+  "syn": [
+   "although",
+   "even though",
+   "while",
+   "albeit"
+  ]
+ },
+ "throat": {
+  "ipaUS": "/θroʊt/",
+  "col": [
+   "a sore throat",
+   "clear your throat",
+   "a throat infection",
+   "cut the throat",
+   "a lump in the throat",
+   "throat lozenges"
+  ],
+  "syn": [
+   "gullet",
+   "pharynx"
+  ]
+ },
+ "throne": {
+  "ipaUS": "/θroʊn/",
+  "col": [
+   "sit on the throne",
+   "the royal throne",
+   "take the throne",
+   "heir to the throne",
+   "the throne room",
+   "abdicate the throne"
+  ],
+  "syn": [
+   "royal seat",
+   "seat of power",
+   "crown"
+  ]
+ },
+ "throughout": {
+  "ipaUS": "/θruˈaʊt/",
+  "col": [
+   "throughout the year",
+   "throughout the country",
+   "throughout history",
+   "throughout the day",
+   "throughout the world",
+   "throughout the meeting"
+  ],
+  "syn": [
+   "all through",
+   "all over",
+   "across"
+  ]
+ },
+ "thunderstorm": {
+  "ipaUS": "/ˈθʌndərstɔːrm/",
+  "col": [
+   "a violent thunderstorm",
+   "a severe thunderstorm",
+   "a summer thunderstorm",
+   "thunderstorm warning",
+   "caught in a thunderstorm",
+   "a thunderstorm approaches"
+  ],
+  "syn": [
+   "storm",
+   "electrical storm",
+   "tempest"
+  ]
+ },
+ "thyme": {
+  "ipaUS": "/θaɪm/",
+  "col": [
+   "fresh thyme",
+   "dried thyme",
+   "a sprig of thyme",
+   "lemon thyme",
+   "thyme and rosemary",
+   "chopped thyme"
+  ],
+  "syn": [
+   "herb",
+   "seasoning"
+  ]
+ },
+ "tire": {
+  "ipaUS": "/ˈtaɪər/",
+  "col": [
+   "a flat tire",
+   "change a tire",
+   "a spare tire",
+   "pump up a tire",
+   "tire pressure",
+   "a punctured tire"
+  ],
+  "syn": [
+   "tyre",
+   "casing"
+  ]
+ },
+ "totally": {
+  "ipaUS": "/ˈtoʊtəli/",
+  "col": [
+   "totally agree",
+   "totally different",
+   "totally ridiculous",
+   "totally unacceptable",
+   "totally wrong",
+   "totally forgot"
+  ],
+  "syn": [
+   "completely",
+   "entirely",
+   "utterly",
+   "absolutely",
+   "wholly"
+  ]
+ },
+ "toward": {
+  "ipaUS": "/təˈwɔːrd/",
+  "col": [
+   "toward the end",
+   "move toward",
+   "toward the door",
+   "turn toward",
+   "head toward",
+   "a step toward"
+  ],
+  "syn": [
+   "towards",
+   "in the direction of"
+  ]
+ },
+ "translate": {
+  "ipaUS": "/trænzˈleɪt/",
+  "col": [
+   "translate into",
+   "translate from",
+   "translate a document",
+   "translate word for word",
+   "translate a sentence",
+   "translate literally"
+  ],
+  "syn": [
+   "interpret",
+   "render",
+   "convert"
+  ]
+ },
+ "traveler": {
+  "ipaUS": "/ˈtrævələr/",
+  "col": [
+   "a frequent traveler",
+   "business traveler",
+   "solo traveler",
+   "seasoned traveler",
+   "a fellow traveler",
+   "weary traveler"
+  ],
+  "syn": [
+   "tourist",
+   "voyager",
+   "wayfarer",
+   "passenger"
+  ]
+ },
+ "tuna": {
+  "ipaUS": "/ˈtuːnə/",
+  "col": [
+   "canned tuna",
+   "fresh tuna",
+   "tuna salad",
+   "tuna steak",
+   "a tuna sandwich",
+   "bluefin tuna"
+  ],
+  "syn": [
+   "tunny",
+   "tuna fish"
+  ]
+ },
+ "turtle": {
+  "ipaUS": "/ˈtɜːrtl/",
+  "col": [
+   "a sea turtle",
+   "a snapping turtle",
+   "a turtle shell",
+   "turtle soup",
+   "a baby turtle",
+   "a pet turtle"
+  ],
+  "syn": [
+   "terrapin",
+   "tortoise",
+   "chelonian"
+  ]
+ },
+ "unable": {
+  "ipaUS": "/ʌnˈeɪbl/",
+  "col": [
+   "unable to attend",
+   "unable to find",
+   "unable to cope",
+   "unable to sleep",
+   "unable to work",
+   "be unable to"
+  ],
+  "syn": [
+   "incapable",
+   "powerless",
+   "not able"
+  ]
+ },
+ "underground": {
+  "ipaUS": "/ˈʌndərɡraʊnd/",
+  "col": [
+   "underground parking",
+   "underground station",
+   "an underground tunnel",
+   "underground water",
+   "go underground",
+   "underground railway"
+  ],
+  "syn": [
+   "subterranean",
+   "buried",
+   "below ground",
+   "hidden"
+  ]
+ },
+ "unhappy": {
+  "ipaUS": "/ənˈhæpi/",
+  "col": [
+   "unhappy with",
+   "an unhappy childhood",
+   "look unhappy",
+   "deeply unhappy",
+   "unhappy customer",
+   "feel unhappy"
+  ],
+  "syn": [
+   "sad",
+   "miserable",
+   "upset",
+   "dissatisfied",
+   "sorrowful"
+  ]
+ },
+ "unlike": {
+  "ipaUS": "/ənˈlaɪk/",
+  "col": [
+   "unlike the others",
+   "unlike his brother",
+   "quite unlike",
+   "unlike before",
+   "very unlike",
+   "unlike anything else"
+  ],
+  "syn": [
+   "different from",
+   "dissimilar to",
+   "in contrast to"
+  ]
+ },
+ "unlikely": {
+  "ipaUS": "/ʌnˈlaɪkli/",
+  "col": [
+   "highly unlikely",
+   "an unlikely hero",
+   "unlikely to happen",
+   "seem unlikely",
+   "extremely unlikely",
+   "an unlikely story"
+  ],
+  "syn": [
+   "improbable",
+   "doubtful",
+   "implausible",
+   "remote"
+  ]
+ },
+ "unwell": {
+  "ipaUS": "/ənˈwel/",
+  "col": [
+   "feel unwell",
+   "look unwell",
+   "unwell for days",
+   "suddenly unwell",
+   "unwell today",
+   "visibly unwell"
+  ],
+  "syn": [
+   "ill",
+   "sick",
+   "poorly",
+   "ailing"
+  ]
+ }
+}

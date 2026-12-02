@@ -1,0 +1,828 @@
+{
+ "tasty": {
+  "ipaUS": "/ˈteɪsti/",
+  "col": [
+   "tasty food",
+   "a tasty snack",
+   "tasty and healthy",
+   "a tasty meal",
+   "look tasty",
+   "a tasty treat"
+  ],
+  "syn": [
+   "delicious",
+   "flavorful",
+   "yummy",
+   "appetizing"
+  ]
+ },
+ "tax": {
+  "ipaUS": "/tæks/",
+  "col": [
+   "pay tax",
+   "income tax",
+   "sales tax",
+   "tax return",
+   "tax rate",
+   "before tax",
+   "tax break"
+  ],
+  "syn": [
+   "levy",
+   "duty",
+   "tariff",
+   "charge"
+  ]
+ },
+ "teen": {
+  "ipaUS": "/tiːn/",
+  "col": [
+   "a teen magazine",
+   "teen years",
+   "young teens",
+   "teen idol",
+   "teen market",
+   "a teen drama"
+  ],
+  "syn": [
+   "teenager",
+   "adolescent",
+   "youth",
+   "youngster"
+  ]
+ },
+ "tend": {
+  "ipaUS": "/tend/",
+  "col": [
+   "tend to be",
+   "tend to forget",
+   "tend to happen",
+   "tend to think",
+   "tend to rise",
+   "a tendency to"
+  ],
+  "syn": [
+   "be inclined",
+   "be apt",
+   "be prone",
+   "lean"
+  ]
+ },
+ "tent": {
+  "ipaUS": "/tent/",
+  "col": [
+   "pitch a tent",
+   "put up a tent",
+   "take down a tent",
+   "a camping tent",
+   "sleep in a tent",
+   "a circus tent"
+  ],
+  "syn": [
+   "shelter",
+   "marquee",
+   "canopy",
+   "pavilion"
+  ]
+ },
+ "tidy": {
+  "ipaUS": "/ˈtaɪdi/",
+  "col": [
+   "keep tidy",
+   "a tidy room",
+   "tidy up",
+   "a tidy desk",
+   "neat and tidy",
+   "tidy your room"
+  ],
+  "syn": [
+   "neat",
+   "orderly",
+   "organized",
+   "well-kept"
+  ]
+ },
+ "tight": {
+  "ipaUS": "/taɪt/",
+  "col": [
+   "a tight schedule",
+   "tight clothes",
+   "hold tight",
+   "a tight budget",
+   "tight security",
+   "too tight"
+  ],
+  "syn": [
+   "firm",
+   "snug",
+   "taut",
+   "secure"
+  ]
+ },
+ "till": {
+  "ipaUS": "/tɪl/",
+  "col": [
+   "till now",
+   "till the end",
+   "wait till",
+   "stay till",
+   "open till",
+   "from morning till night"
+  ],
+  "syn": [
+   "until",
+   "up until",
+   "up to"
+  ]
+ },
+ "timetable": {
+  "ipaUS": "/ˈtaɪmteɪbl/",
+  "col": [
+   "a train timetable",
+   "a school timetable",
+   "check the timetable",
+   "a busy timetable",
+   "a tight timetable",
+   "a project timetable"
+  ],
+  "syn": [
+   "schedule",
+   "calendar",
+   "itinerary",
+   "programme"
+  ]
+ },
+ "tiny": {
+  "ipaUS": "/ˈtaɪni/",
+  "col": [
+   "a tiny flat",
+   "tiny details",
+   "a tiny fraction",
+   "tiny amounts",
+   "tiny hands",
+   "a tiny bit"
+  ],
+  "syn": [
+   "minute",
+   "miniature",
+   "minuscule",
+   "petite"
+  ]
+ },
+ "tongue": {
+  "ipaUS": "/tʌŋ/",
+  "col": [
+   "bite your tongue",
+   "slip of the tongue",
+   "mother tongue",
+   "tongue twister",
+   "on the tip of my tongue",
+   "stick out your tongue"
+  ],
+  "syn": [
+   "language",
+   "speech"
+  ]
+ },
+ "towel": {
+  "ipaUS": "/ˈtaʊəl/",
+  "col": [
+   "a bath towel",
+   "a paper towel",
+   "dry with a towel",
+   "a beach towel",
+   "throw in the towel",
+   "a hand towel"
+  ],
+  "syn": [
+   "cloth",
+   "washcloth"
+  ]
+ },
+ "trade": {
+  "ipaUS": "/treɪd/",
+  "col": [
+   "international trade",
+   "trade deal",
+   "free trade",
+   "trade between",
+   "trade war",
+   "the tourist trade",
+   "fair trade"
+  ],
+  "syn": [
+   "commerce",
+   "business",
+   "dealings",
+   "exchange"
+  ]
+ },
+ "trash": {
+  "ipaUS": "/træʃ/",
+  "col": [
+   "take out the trash",
+   "a trash can",
+   "trash bag",
+   "talk trash",
+   "trash day",
+   "trash collection"
+  ],
+  "syn": [
+   "rubbish",
+   "garbage",
+   "litter",
+   "junk"
+  ]
+ },
+ "treat": {
+  "ipaUS": "/triːt/",
+  "col": [
+   "treat someone fairly",
+   "treat an illness",
+   "treat with respect",
+   "treat with suspicion",
+   "a treat for",
+   "treat yourself"
+  ],
+  "syn": [
+   "handle",
+   "deal with",
+   "manage",
+   "regard"
+  ]
+ },
+ "treatment": {
+  "ipaUS": "/ˈtriːtmənt/",
+  "col": [
+   "receive treatment",
+   "medical treatment",
+   "cancer treatment",
+   "unfair treatment",
+   "special treatment",
+   "treatment for"
+  ],
+  "syn": [
+   "therapy",
+   "care",
+   "remedy",
+   "handling"
+  ]
+ },
+ "truth": {
+  "ipaUS": "/truːθ/",
+  "col": [
+   "tell the truth",
+   "the whole truth",
+   "the truth about",
+   "in truth",
+   "hidden truth",
+   "the truth is"
+  ],
+  "syn": [
+   "fact",
+   "reality",
+   "verity",
+   "veracity"
+  ]
+ },
+ "typically": {
+  "ipaUS": "/ˈtɪpɪkli/",
+  "col": [
+   "typically used",
+   "typically found",
+   "typically take",
+   "typically between",
+   "typically involves",
+   "typically occurs"
+  ],
+  "syn": [
+   "usually",
+   "normally",
+   "generally",
+   "commonly"
+  ]
+ },
+ "ugly": {
+  "ipaUS": "/ˈʌɡli/",
+  "col": [
+   "an ugly building",
+   "ugly duckling",
+   "an ugly truth",
+   "get ugly",
+   "an ugly scene",
+   "ugly weather"
+  ],
+  "syn": [
+   "unattractive",
+   "hideous",
+   "unsightly",
+   "unlovely"
+  ]
+ },
+ "value": {
+  "ipaUS": "/ˈvæljuː/",
+  "col": [
+   "market value",
+   "good value",
+   "value for money",
+   "a high value",
+   "moral values",
+   "of great value"
+  ],
+  "syn": [
+   "worth",
+   "merit",
+   "importance",
+   "price"
+  ]
+ },
+ "vanilla": {
+  "ipaUS": "/vəˈnɪlə/",
+  "col": [
+   "vanilla ice cream",
+   "vanilla flavor",
+   "vanilla extract",
+   "vanilla bean",
+   "vanilla essence",
+   "a vanilla cake"
+  ],
+  "syn": [
+   "flavoring",
+   "essence"
+  ]
+ },
+ "waste": {
+  "ipaUS": "/weɪst/",
+  "col": [
+   "waste time",
+   "waste money",
+   "a waste of",
+   "waste water",
+   "waste your breath",
+   "waste an opportunity"
+  ],
+  "syn": [
+   "squander",
+   "fritter away",
+   "throw away",
+   "misspend"
+  ]
+ },
+ "weapon": {
+  "ipaUS": "/ˈwepən/",
+  "col": [
+   "carry a weapon",
+   "a deadly weapon",
+   "nuclear weapons",
+   "a secret weapon",
+   "weapon of choice",
+   "weapon ban"
+  ],
+  "syn": [
+   "arm",
+   "armament",
+   "firearm"
+  ]
+ },
+ "weekday": {
+  "ipaUS": "/ˈwiːkdeɪ/",
+  "col": [
+   "on weekdays",
+   "weekday mornings",
+   "a weekday evening",
+   "weekday traffic",
+   "a typical weekday",
+   "weekday rates"
+  ],
+  "syn": [
+   "workday",
+   "working day"
+  ]
+ },
+ "weigh": {
+  "ipaUS": "/weɪ/",
+  "col": [
+   "weigh yourself",
+   "weigh the pros and cons",
+   "weigh heavily on",
+   "weigh anchor",
+   "weigh in",
+   "weigh up"
+  ],
+  "syn": [
+   "measure",
+   "consider",
+   "assess",
+   "balance"
+  ]
+ },
+ "whale": {
+  "ipaUS": "/weɪl/",
+  "col": [
+   "a blue whale",
+   "whale watching",
+   "a killer whale",
+   "a humpback whale",
+   "hunt whales",
+   "a whale of a time"
+  ],
+  "syn": [
+   "cetacean",
+   "leviathan"
+  ]
+ },
+ "wile": {
+  "ipaUS": "/waɪl/",
+  "col": [
+   "feminine wiles",
+   "use his wiles",
+   "full of wiles",
+   "wiles and charm",
+   "the wiles of",
+   "wiles and charms"
+  ],
+  "syn": [
+   "trick",
+   "ruse",
+   "ploy",
+   "stratagem"
+  ]
+ },
+ "wing": {
+  "ipaUS": "/wɪŋ/",
+  "col": [
+   "flap its wings",
+   "a wing of the building",
+   "left wing",
+   "spread its wings",
+   "wing mirror",
+   "in the wings"
+  ],
+  "syn": [
+   "pinion",
+   "annex",
+   "extension",
+   "section"
+  ]
+ },
+ "wreck": {
+  "ipaUS": "/rek/",
+  "col": [
+   "wreck a plan",
+   "wreck the economy",
+   "wreck a car",
+   "a nervous wreck",
+   "a shipwreck",
+   "wreck someone's life"
+  ],
+  "syn": [
+   "destroy",
+   "ruin",
+   "demolish",
+   "smash"
+  ]
+ },
+ "youth": {
+  "ipaUS": "/juːθ/",
+  "col": [
+   "youth centre",
+   "youth culture",
+   "in his youth",
+   "youth unemployment",
+   "a youth club",
+   "the youth of today"
+  ],
+  "syn": [
+   "adolescent",
+   "young man",
+   "juvenile",
+   "teenager"
+  ]
+ },
+ "abdicate": {
+  "ipaUS": "/ˈæbdəkeɪt/",
+  "col": [
+   "abdicate the throne",
+   "abdicate responsibility",
+   "abdicate power",
+   "abdicate in favor of",
+   "forced to abdicate",
+   "abdicate a duty"
+  ],
+  "syn": [
+   "renounce",
+   "resign",
+   "relinquish",
+   "step down"
+  ]
+ },
+ "abolishment": {
+  "ipaUS": "/əˈbɑːlɪʃmənt/",
+  "col": [
+   "abolishment of slavery",
+   "call for abolishment",
+   "abolishment of the law",
+   "total abolishment",
+   "demand abolishment",
+   "the abolishment of a tax"
+  ],
+  "syn": [
+   "abolition",
+   "ending",
+   "annulment",
+   "repeal"
+  ]
+ },
+ "accelerate": {
+  "ipaUS": "/ækˈseləreɪt/",
+  "col": [
+   "accelerate growth",
+   "accelerate the process",
+   "accelerate quickly",
+   "accelerate away",
+   "accelerate the pace of",
+   "accelerate rapidly"
+  ],
+  "syn": [
+   "speed up",
+   "quicken",
+   "hasten",
+   "expedite"
+  ]
+ },
+ "acceleration": {
+  "ipaUS": "/ækˌseləˈreɪʃn/",
+  "col": [
+   "rapid acceleration",
+   "acceleration of",
+   "force of acceleration",
+   "rate of acceleration",
+   "acceleration due to gravity",
+   "sudden acceleration"
+  ],
+  "syn": [
+   "speeding up",
+   "increase",
+   "quickening"
+  ]
+ },
+ "accomplice": {
+  "ipaUS": "/əˈkɑːmpləs/",
+  "col": [
+   "an accomplice to",
+   "an accomplice in the crime",
+   "a willing accomplice",
+   "act as an accomplice",
+   "an unwitting accomplice",
+   "find an accomplice"
+  ],
+  "syn": [
+   "accessory",
+   "partner in crime",
+   "collaborator",
+   "confederate"
+  ]
+ },
+ "acid": {
+  "ipaUS": "/ˈæsɪd/",
+  "col": [
+   "acid rain",
+   "citric acid",
+   "stomach acid",
+   "an acid test",
+   "acid reflux",
+   "strong acid"
+  ],
+  "syn": [
+   "chemical",
+   "compound"
+  ]
+ },
+ "acumen": {
+  "ipaUS": "/ˈækjəmən/",
+  "col": [
+   "business acumen",
+   "political acumen",
+   "financial acumen",
+   "sharp acumen",
+   "show acumen",
+   "commercial acumen"
+  ],
+  "syn": [
+   "insight",
+   "shrewdness",
+   "astuteness",
+   "judgment"
+  ]
+ },
+ "adverse": {
+  "ipaUS": "/ˈædvɜːrs/",
+  "col": [
+   "adverse effect",
+   "adverse weather",
+   "adverse conditions",
+   "adverse reaction",
+   "adverse publicity",
+   "adverse impact"
+  ],
+  "syn": [
+   "harmful",
+   "negative",
+   "unfavorable",
+   "detrimental"
+  ]
+ },
+ "aerodrome": {
+  "ipaUS": "/ˈerədroʊm/",
+  "col": [
+   "a small aerodrome",
+   "a military aerodrome",
+   "aerodrome in the countryside",
+   "a disused aerodrome",
+   "an aerodrome runway",
+   "a private aerodrome"
+  ],
+  "syn": [
+   "airfield",
+   "airstrip",
+   "airport"
+  ]
+ },
+ "affirm": {
+  "ipaUS": "/əˈfɜːrm/",
+  "col": [
+   "affirm a commitment",
+   "affirm the importance of",
+   "affirm your faith",
+   "affirm a decision",
+   "affirm publicly",
+   "affirm that"
+  ],
+  "syn": [
+   "assert",
+   "declare",
+   "confirm",
+   "maintain"
+  ]
+ },
+ "algebraic": {
+  "ipaUS": "/ˌældʒəˈbreɪɪk/",
+  "col": [
+   "algebraic expression",
+   "an algebraic equation",
+   "algebraic structure",
+   "algebraic geometry",
+   "algebraic number",
+   "algebraic proof"
+  ],
+  "syn": [
+   "symbolic",
+   "mathematical"
+  ]
+ },
+ "allocation": {
+  "ipaUS": "/ˌæləˈkeɪʃn/",
+  "col": [
+   "budget allocation",
+   "resource allocation",
+   "allocation of funds",
+   "fair allocation",
+   "the allocation of",
+   "allocation process"
+  ],
+  "syn": [
+   "allotment",
+   "distribution",
+   "share",
+   "assignment"
+  ]
+ },
+ "aluminum": {
+  "ipaUS": "/əˈluːmɪnəm/",
+  "col": [
+   "aluminum foil",
+   "an aluminum can",
+   "an aluminum frame",
+   "made of aluminum",
+   "recycled aluminum",
+   "aluminum alloy"
+  ],
+  "syn": [
+   "aluminium",
+   "Al"
+  ]
+ },
+ "amalgamate": {
+  "ipaUS": "/əˈmælɡəmeɪt/",
+  "col": [
+   "amalgamate into one",
+   "amalgamate two companies",
+   "amalgamate the groups",
+   "amalgamate with",
+   "amalgamate departments",
+   "fully amalgamate"
+  ],
+  "syn": [
+   "merge",
+   "combine",
+   "unite",
+   "fuse"
+  ]
+ },
+ "amalgamation": {
+  "ipaUS": "/əˌmælɡəˈmeɪʃn/",
+  "col": [
+   "an amalgamation of",
+   "amalgamation of companies",
+   "amalgamation of styles",
+   "the amalgamation process",
+   "a new amalgamation",
+   "amalgamation of schools"
+  ],
+  "syn": [
+   "merger",
+   "union",
+   "fusion",
+   "blend"
+  ]
+ },
+ "anthropology": {
+  "ipaUS": "/ˌænθrəˈpɑːlədʒi/",
+  "col": [
+   "cultural anthropology",
+   "study anthropology",
+   "social anthropology",
+   "physical anthropology",
+   "a professor of anthropology",
+   "anthropology degree"
+  ],
+  "syn": [
+   "ethnology",
+   "social science"
+  ]
+ },
+ "antidepressant": {
+  "ipaUS": "/ˌæntidɪˈpresnt/",
+  "col": [
+   "take antidepressants",
+   "prescribe antidepressants",
+   "an antidepressant drug",
+   "a mild antidepressant",
+   "antidepressant medication",
+   "stop taking antidepressants"
+  ],
+  "syn": [
+   "psychiatric drug",
+   "medication",
+   "SSRI"
+  ]
+ },
+ "antiquity": {
+  "ipaUS": "/ænˈtɪkwəti/",
+  "col": [
+   "in antiquity",
+   "classical antiquity",
+   "late antiquity",
+   "the wonders of antiquity",
+   "dating from antiquity",
+   "an object of antiquity"
+  ],
+  "syn": [
+   "ancient times",
+   "the ancient world",
+   "classical era",
+   "olden days"
+  ]
+ },
+ "apothecary": {
+  "ipaUS": "/əˈpɑːθəkeri/",
+  "col": [
+   "a village apothecary",
+   "an apothecary shop",
+   "an apothecary jar",
+   "a medieval apothecary",
+   "apothecary garden",
+   "apothecary and physician"
+  ],
+  "syn": [
+   "pharmacist",
+   "chemist",
+   "druggist"
+  ]
+ },
+ "archaeology": {
+  "ipaUS": "/ˌɑːrkiˈɑːlədʒi/",
+  "col": [
+   "study archaeology",
+   "underwater archaeology",
+   "field of archaeology",
+   "industrial archaeology",
+   "an archaeology student",
+   "marine archaeology"
+  ],
+  "syn": [
+   "antiquarianism",
+   "excavation"
+  ]
+ }
+}

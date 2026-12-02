@@ -1,0 +1,886 @@
+{
+ "battle": {
+  "ipaUS": "/ˈbætl/",
+  "col": [
+   "a fierce battle",
+   "win the battle",
+   "battle for control",
+   "battle against cancer",
+   "lose a battle",
+   "fight a battle"
+  ],
+  "syn": [
+   "fight",
+   "combat",
+   "clash",
+   "struggle"
+  ]
+ },
+ "bean": {
+  "ipaUS": "/biːn/",
+  "col": [
+   "coffee beans",
+   "green beans",
+   "a can of beans",
+   "baked beans",
+   "bean sprouts",
+   "spill the beans",
+   "black beans"
+  ],
+  "syn": [
+   "legume",
+   "pulse",
+   "seed"
+  ]
+ },
+ "beat": {
+  "ipaUS": "/biːt/",
+  "col": [
+   "beat the champions",
+   "beat the traffic",
+   "beat the odds",
+   "beat an egg",
+   "beat the record",
+   "heart beats",
+   "beat the heat"
+  ],
+  "syn": [
+   "defeat",
+   "overcome",
+   "outdo",
+   "conquer",
+   "trounce"
+  ]
+ },
+ "beauty": {
+  "ipaUS": "/ˈbjuːti/",
+  "col": [
+   "natural beauty",
+   "a rare beauty",
+   "beauty salon",
+   "beauty products",
+   "the beauty of",
+   "breathtaking beauty",
+   "beauty and the beast"
+  ],
+  "syn": [
+   "loveliness",
+   "attractiveness",
+   "elegance",
+   "charm"
+  ]
+ },
+ "belief": {
+  "ipaUS": "/bɪˈliːf/",
+  "col": [
+   "a strong belief",
+   "religious beliefs",
+   "belief in God",
+   "contrary to popular belief",
+   "firm belief",
+   "beyond belief",
+   "shared beliefs"
+  ],
+  "syn": [
+   "conviction",
+   "faith",
+   "opinion",
+   "view"
+  ]
+ },
+ "bell": {
+  "ipaUS": "/bel/",
+  "col": [
+   "ring a bell",
+   "school bell",
+   "church bells",
+   "doorbell",
+   "bell tower",
+   "the bell rings",
+   "wedding bells"
+  ],
+  "syn": [
+   "chime",
+   "gong",
+   "buzzer"
+  ]
+ },
+ "bend": {
+  "ipaUS": "/bend/",
+  "col": [
+   "bend your knees",
+   "bend over",
+   "bend down",
+   "bend the rules",
+   "bend a wire",
+   "road bends",
+   "bend the truth"
+  ],
+  "syn": [
+   "curve",
+   "flex",
+   "twist",
+   "arch"
+  ]
+ },
+ "bite": {
+  "ipaUS": "/baɪt/",
+  "col": [
+   "bite your nails",
+   "bite into",
+   "bite the dust",
+   "a dog bites",
+   "mosquito bite",
+   "bite your tongue",
+   "take a bite"
+  ],
+  "syn": [
+   "chew",
+   "nibble",
+   "gnaw",
+   "snap"
+  ]
+ },
+ "bloom": {
+  "ipaUS": "/bluːm/",
+  "col": [
+   "flowers bloom",
+   "bloom in spring",
+   "in full bloom",
+   "bloom all summer",
+   "trees bloom",
+   "begin to bloom",
+   "come into bloom"
+  ],
+  "syn": [
+   "blossom",
+   "flower",
+   "flourish",
+   "thrive"
+  ]
+ },
+ "brand": {
+  "ipaUS": "/brænd/",
+  "col": [
+   "a well-known brand",
+   "brand name",
+   "brand loyalty",
+   "brand new",
+   "luxury brand",
+   "build a brand",
+   "own brand"
+  ],
+  "syn": [
+   "trademark",
+   "label",
+   "make",
+   "name"
+  ]
+ },
+ "breathe": {
+  "ipaUS": "/briːð/",
+  "col": [
+   "breathe deeply",
+   "breathe in",
+   "breathe out",
+   "breathe fresh air",
+   "breathe easily",
+   "breathe a sigh of relief",
+   "can't breathe"
+  ],
+  "syn": [
+   "inhale",
+   "respire",
+   "exhale",
+   "gasp"
+  ]
+ },
+ "breeze": {
+  "ipaUS": "/briːz/",
+  "col": [
+   "light breeze",
+   "sea breeze",
+   "gentle breeze",
+   "cool breeze",
+   "a warm breeze",
+   "enjoy the breeze",
+   "a breeze blows"
+  ],
+  "syn": [
+   "zephyr",
+   "draft",
+   "puff",
+   "air"
+  ]
+ },
+ "broom": {
+  "ipaUS": "/bruːm/",
+  "col": [
+   "sweep with a broom",
+   "broom closet",
+   "a broom handle",
+   "new broom",
+   "push broom",
+   "broom and dustpan",
+   "witch's broom"
+  ],
+  "syn": [
+   "besom",
+   "brush",
+   "sweeper"
+  ]
+ },
+ "bulb": {
+  "ipaUS": "/bʌlb/",
+  "col": [
+   "light bulb",
+   "change a bulb",
+   "tulip bulb",
+   "bulb burns out",
+   "energy-saving bulb",
+   "plant bulbs",
+   "a flashbulb"
+  ],
+  "syn": [
+   "globe",
+   "tuber",
+   "corm"
+  ]
+ },
+ "bury": {
+  "ipaUS": "/ˈberi/",
+  "col": [
+   "bury a treasure",
+   "bury the dead",
+   "buried alive",
+   "bury your face",
+   "bury the hatchet",
+   "buried in snow",
+   "bury yourself in work"
+  ],
+  "syn": [
+   "inter",
+   "entomb",
+   "hide",
+   "conceal"
+  ]
+ },
+ "cab": {
+  "ipaUS": "/kæb/",
+  "col": [
+   "take a cab",
+   "call a cab",
+   "hail a cab",
+   "cab driver",
+   "cab fare",
+   "taxi cab",
+   "a cab ride"
+  ],
+  "syn": [
+   "taxi",
+   "hackney",
+   "minicab"
+  ]
+ },
+ "calm": {
+  "ipaUS": "/kɑːm/",
+  "col": [
+   "stay calm",
+   "calm down",
+   "a calm sea",
+   "keep calm",
+   "a calm voice",
+   "calm and quiet",
+   "remain calm"
+  ],
+  "syn": [
+   "relaxed",
+   "peaceful",
+   "composed",
+   "serene",
+   "tranquil"
+  ]
+ },
+ "camel": {
+  "ipaUS": "/ˈkæml/",
+  "col": [
+   "ride a camel",
+   "camel caravan",
+   "Arabian camel",
+   "camel hair",
+   "camel race",
+   "two-humped camel",
+   "camel train"
+  ],
+  "syn": [
+   "dromedary",
+   "Bactrian"
+  ]
+ },
+ "cap": {
+  "ipaUS": "/kæp/",
+  "col": [
+   "baseball cap",
+   "wear a cap",
+   "bottle cap",
+   "put the cap on",
+   "cap and gown",
+   "salary cap",
+   "flat cap"
+  ],
+  "syn": [
+   "hat",
+   "lid",
+   "cover",
+   "top"
+  ]
+ },
+ "cavalry": {
+  "ipaUS": "/ˈkævəlri/",
+  "col": [
+   "cavalry charge",
+   "light cavalry",
+   "cavalry unit",
+   "the cavalry arrived",
+   "cavalry officer",
+   "mounted cavalry",
+   "cavalry regiment"
+  ],
+  "syn": [
+   "horsemen",
+   "mounted troops",
+   "horse soldiers"
+  ]
+ },
+ "cell": {
+  "ipaUS": "/sel/",
+  "col": [
+   "blood cell",
+   "cell phone",
+   "prison cell",
+   "cell division",
+   "stem cell",
+   "solar cell",
+   "cell membrane"
+  ],
+  "syn": [
+   "compartment",
+   "unit",
+   "chamber"
+  ]
+ },
+ "centripetal": {
+  "ipaUS": "/sɛnˈtrɪpətl/",
+  "col": [
+   "centripetal force",
+   "centripetal acceleration",
+   "centripetal motion",
+   "provide centripetal force",
+   "centripetal and centrifugal",
+   "centripetal component",
+   "centripetal tendency"
+  ],
+  "syn": [
+   "center-seeking",
+   "inward"
+  ]
+ },
+ "chain": {
+  "ipaUS": "/tʃeɪn/",
+  "col": [
+   "a chain of events",
+   "supply chain",
+   "gold chain",
+   "chain reaction",
+   "bicycle chain",
+   "hotel chain",
+   "in chains"
+  ],
+  "syn": [
+   "series",
+   "sequence",
+   "string",
+   "line"
+  ]
+ },
+ "chef": {
+  "ipaUS": "/ʃef/",
+  "col": [
+   "head chef",
+   "pastry chef",
+   "celebrity chef",
+   "a French chef",
+   "sous chef",
+   "chef de cuisine",
+   "chef's knife"
+  ],
+  "syn": [
+   "cook",
+   "head cook"
+  ]
+ },
+ "chest": {
+  "ipaUS": "/tʃest/",
+  "col": [
+   "chest pain",
+   "broad chest",
+   "treasure chest",
+   "chest of drawers",
+   "tight chest",
+   "chest infection",
+   "get it off your chest"
+  ],
+  "syn": [
+   "breast",
+   "torso",
+   "thorax"
+  ]
+ },
+ "childhood": {
+  "ipaUS": "/ˈtʃaɪldhʊd/",
+  "col": [
+   "happy childhood",
+   "in my childhood",
+   "early childhood",
+   "childhood memories",
+   "childhood friend",
+   "childhood dream",
+   "since childhood"
+  ],
+  "syn": [
+   "boyhood",
+   "girlhood",
+   "youth",
+   "infancy"
+  ]
+ },
+ "claim": {
+  "ipaUS": "/kleɪm/",
+  "col": [
+   "claim responsibility",
+   "claim compensation",
+   "claim to be",
+   "lay claim to",
+   "make a claim",
+   "insurance claim",
+   "claim benefits"
+  ],
+  "syn": [
+   "assert",
+   "allege",
+   "maintain",
+   "declare"
+  ]
+ },
+ "clap": {
+  "ipaUS": "/klæp/",
+  "col": [
+   "clap your hands",
+   "clap loudly",
+   "clap along",
+   "clap for",
+   "clap in time",
+   "a clap of thunder",
+   "clap and cheer"
+  ],
+  "syn": [
+   "applaud",
+   "cheer",
+   "acclaim"
+  ]
+ },
+ "click": {
+  "ipaUS": "/klɪk/",
+  "col": [
+   "click on",
+   "double click",
+   "right click",
+   "click the button",
+   "click a link",
+   "click here",
+   "click and drag"
+  ],
+  "syn": [
+   "tap",
+   "press",
+   "hit"
+  ]
+ },
+ "clumsy": {
+  "ipaUS": "/ˈklʌmzi/",
+  "col": [
+   "clumsy person",
+   "clumsy mistake",
+   "feel clumsy",
+   "clumsy hands",
+   "clumsy attempt",
+   "clumsy handling",
+   "clumsy and slow"
+  ],
+  "syn": [
+   "awkward",
+   "ungainly",
+   "maladroit",
+   "gawky"
+  ]
+ },
+ "coin": {
+  "ipaUS": "/kɔɪn/",
+  "col": [
+   "toss a coin",
+   "gold coin",
+   "coin collection",
+   "flip a coin",
+   "a pocketful of coins",
+   "the other side of the coin",
+   "coin a phrase"
+  ],
+  "syn": [
+   "piece",
+   "token"
+  ]
+ },
+ "combine": {
+  "ipaUS": "/kəmˈbaɪn/",
+  "col": [
+   "combine with",
+   "combine ingredients",
+   "combine forces",
+   "combined effect",
+   "combine work and study",
+   "combine into one",
+   "a combined total"
+  ],
+  "syn": [
+   "merge",
+   "mix",
+   "blend",
+   "unite",
+   "fuse"
+  ]
+ },
+ "complaint": {
+  "ipaUS": "/kəmˈpleɪnt/",
+  "col": [
+   "make a complaint",
+   "file a complaint",
+   "a formal complaint",
+   "complaint about",
+   "customer complaint",
+   "receive a complaint",
+   "lodge a complaint"
+  ],
+  "syn": [
+   "grievance",
+   "objection",
+   "protest",
+   "gripe"
+  ]
+ },
+ "confuse": {
+  "ipaUS": "/kənˈfjuːz/",
+  "col": [
+   "confuse with",
+   "confuse the issue",
+   "confuse people",
+   "easily confused",
+   "get confused",
+   "confuse A and B",
+   "deliberately confuse"
+  ],
+  "syn": [
+   "bewilder",
+   "puzzle",
+   "baffle",
+   "mix up",
+   "perplex"
+  ]
+ },
+ "correctly": {
+  "ipaUS": "/kəˈrektli/",
+  "col": [
+   "answer correctly",
+   "correctly spelled",
+   "pronounce correctly",
+   "correctly identify",
+   "do it correctly",
+   "correctly installed",
+   "use correctly"
+  ],
+  "syn": [
+   "properly",
+   "accurately",
+   "rightly",
+   "precisely"
+  ]
+ },
+ "daisy": {
+  "ipaUS": "/ˈdeɪzi/",
+  "col": [
+   "white daisy",
+   "wild daisies",
+   "daisy chain",
+   "a field of daisies",
+   "pick a daisy",
+   "common daisy",
+   "fresh as a daisy"
+  ],
+  "syn": [
+   "marguerite",
+   "oxeye"
+  ]
+ },
+ "deal": {
+  "ipaUS": "/diːl/",
+  "col": [
+   "make a deal",
+   "a good deal",
+   "business deal",
+   "strike a deal",
+   "big deal",
+   "a great deal of",
+   "deal with"
+  ],
+  "syn": [
+   "agreement",
+   "bargain",
+   "arrangement",
+   "transaction"
+  ]
+ },
+ "development": {
+  "ipaUS": "/dɪˈveləpmənt/",
+  "col": [
+   "economic development",
+   "software development",
+   "a new development",
+   "development of",
+   "child development",
+   "career development",
+   "housing development"
+  ],
+  "syn": [
+   "growth",
+   "progress",
+   "advancement",
+   "evolution"
+  ]
+ },
+ "dial": {
+  "ipaUS": "/ˈdaɪəl/",
+  "col": [
+   "dial a number",
+   "dial tone",
+   "dial 911",
+   "dial up",
+   "dial down",
+   "dial the operator",
+   "rotary dial"
+  ],
+  "syn": [
+   "call",
+   "phone",
+   "ring",
+   "telephone"
+  ]
+ },
+ "diet": {
+  "ipaUS": "/ˈdaɪət/",
+  "col": [
+   "balanced diet",
+   "go on a diet",
+   "healthy diet",
+   "diet plan",
+   "low-fat diet",
+   "strict diet",
+   "diet and exercise"
+  ],
+  "syn": [
+   "regimen",
+   "nutrition",
+   "fare"
+  ]
+ },
+ "divide": {
+  "ipaUS": "/dɪˈvaɪd/",
+  "col": [
+   "divide into",
+   "divide by",
+   "divide equally",
+   "divide and conquer",
+   "divide the cost",
+   "a divided country",
+   "divide among"
+  ],
+  "syn": [
+   "split",
+   "separate",
+   "partition",
+   "share",
+   "part"
+  ]
+ },
+ "doubt": {
+  "ipaUS": "/daʊt/",
+  "col": [
+   "no doubt",
+   "without a doubt",
+   "beyond doubt",
+   "in doubt",
+   "doubt about",
+   "cast doubt on",
+   "serious doubts"
+  ],
+  "syn": [
+   "uncertainty",
+   "suspicion",
+   "hesitation",
+   "misgiving"
+  ]
+ },
+ "drown": {
+  "ipaUS": "/draʊn/",
+  "col": [
+   "drown in the river",
+   "nearly drown",
+   "drown out",
+   "drown your sorrows",
+   "drown in debt",
+   "a drowning man",
+   "drown at sea"
+  ],
+  "syn": [
+   "suffocate",
+   "submerge",
+   "flood",
+   "swamp"
+  ]
+ },
+ "dust": {
+  "ipaUS": "/dʌst/",
+  "col": [
+   "cover with dust",
+   "wipe away dust",
+   "dust cloud",
+   "a layer of dust",
+   "dust mites",
+   "dust the shelves",
+   "gather dust"
+  ],
+  "syn": [
+   "dirt",
+   "powder",
+   "grime",
+   "soot"
+  ]
+ },
+ "edge": {
+  "ipaUS": "/edʒ/",
+  "col": [
+   "the edge of",
+   "on the edge",
+   "cutting edge",
+   "edge of the table",
+   "a sharp edge",
+   "knife edge",
+   "water's edge"
+  ],
+  "syn": [
+   "rim",
+   "border",
+   "margin",
+   "brink",
+   "fringe"
+  ]
+ },
+ "effective": {
+  "ipaUS": "/ɪˈfektɪv/",
+  "col": [
+   "effective way",
+   "highly effective",
+   "cost-effective",
+   "effective immediately",
+   "effective treatment",
+   "become effective",
+   "effective at"
+  ],
+  "syn": [
+   "efficient",
+   "successful",
+   "useful",
+   "productive",
+   "potent"
+  ]
+ },
+ "effectively": {
+  "ipaUS": "/ɪˈfektɪvli/",
+  "col": [
+   "work effectively",
+   "communicate effectively",
+   "effectively use",
+   "effectively ended",
+   "use time effectively",
+   "effectively the same",
+   "deal effectively"
+  ],
+  "syn": [
+   "efficiently",
+   "successfully",
+   "in effect",
+   "practically"
+  ]
+ },
+ "eighth": {
+  "ipaUS": "/eɪtθ/",
+  "col": [
+   "the eighth day",
+   "eighth grade",
+   "eighth place",
+   "an eighth of",
+   "eighth floor",
+   "one eighth",
+   "eighth wonder"
+  ],
+  "syn": [
+   "8th",
+   "number eight"
+  ]
+ },
+ "enemy": {
+  "ipaUS": "/ˈenəmi/",
+  "col": [
+   "sworn enemy",
+   "mortal enemy",
+   "enemy of",
+   "public enemy",
+   "enemy forces",
+   "common enemy",
+   "make an enemy"
+  ],
+  "syn": [
+   "foe",
+   "opponent",
+   "adversary",
+   "rival"
+  ]
+ },
+ "entrance": {
+  "ipaUS": "/ˈentrəns/",
+  "col": [
+   "main entrance",
+   "front entrance",
+   "entrance fee",
+   "entrance exam",
+   "at the entrance",
+   "make an entrance",
+   "entrance hall"
+  ],
+  "syn": [
+   "entry",
+   "doorway",
+   "access",
+   "gate",
+   "way in"
+  ]
+ }
+}

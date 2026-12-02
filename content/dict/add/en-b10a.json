@@ -1,0 +1,752 @@
+{
+ "murder": {
+  "mis": [
+   {
+    "w": "He was accused of the murder to his neighbor.",
+    "r": "He was accused of the murder of his neighbor.",
+    "why": "The victim of a murder is linked with of, not to."
+   },
+   {
+    "w": "The police found a murder in the park.",
+    "r": "The police found a murder victim in the park.",
+    "why": "A murder is the crime itself, so you cannot find it like an object; you find a body or a victim."
+   }
+  ],
+  "u": "Murder is the legal and everyday word for deliberately killing a person, so it is stronger than death or accident. It is uncountable for the crime in general (murder is illegal) but countable for cases (three murders this year). Verbs: commit, investigate, solve, be charged with. Manslaughter is a lesser crime without clear intent, while homicide is the broader official term. Informally, murder can mean something very hard, as in the traffic was murder."
+ },
+ "murderer": {
+  "mis": [
+   {
+    "w": "The murder was arrested last night.",
+    "r": "The murderer was arrested last night.",
+    "why": "Murder is the crime; the person who does it is a murderer."
+   },
+   {
+    "w": "She is murderer of the old man.",
+    "r": "She is the murderer of the old man.",
+    "why": "This noun needs an article before it, here the, because it names one specific person."
+   }
+  ],
+  "u": "Murderer names a person who has committed murder, and the word carries a strong moral charge, so reporters often prefer suspect or killer until a court decides. Killer is wider and can include accidents or war, while assassin is only for targeted political or paid killings. The feminine form murderess is old-fashioned; use murderer for anyone. Typical frames: the murderer of the victim, a convicted murderer."
+ },
+ "narrate": {
+  "mis": [
+   {
+    "w": "He narrated me the whole story.",
+    "r": "He narrated the whole story to me.",
+    "why": "Narrate cannot take a person directly after it; put the listener after to."
+   },
+   {
+    "w": "The movie is narrating by an old man.",
+    "r": "The movie is narrated by an old man.",
+    "why": "A passive sentence needs the past participle narrated, not the -ing form."
+   }
+  ],
+  "u": "Narrate is a fairly formal verb for telling a story or a series of events, in writing or aloud, often as the voice of a book, film or documentary. Compare tell, which is everyday and takes an indirect object (tell me a story), and recount, which stresses a factual account of something that happened. You narrate something to someone. The noun narrator names the voice, and narration the act."
+ },
+ "necessarily": {
+  "mis": [
+   {
+    "w": "Expensive things are necessarily good.",
+    "r": "Expensive things are not necessarily good.",
+    "why": "This adverb is mostly used in a negative sentence to deny an automatic link; without not it sounds like a strong claim."
+   },
+   {
+    "w": "It is not necessary true that he lied.",
+    "r": "It is not necessarily true that he lied.",
+    "why": "You need the adverb necessarily to modify an adjective like true, not the adjective necessary."
+   }
+  ],
+  "u": "Necessarily means as a certain or unavoidable result. You will meet it most often in not necessarily, a polite way to say that something is not always true: a high price does not necessarily mean high quality. It can be a short reply too (Is he rich? Not necessarily). Without not it is formal and often with must, as in a leader must necessarily accept risk. It is related to the adjective necessary, but it modifies verbs and adjectives."
+ },
+ "necklace": {
+  "mis": [
+   {
+    "w": "She wore a necklace on her neck with gold.",
+    "r": "She wore a gold necklace.",
+    "why": "Put the material before the noun; do not add it afterwards with with."
+   },
+   {
+    "w": "I bought a necklaces for my mother.",
+    "r": "I bought a necklace for my mother.",
+    "why": "A is used only with a singular noun, so drop the plural -s."
+   }
+  ],
+  "u": "A necklace is any decorative band, chain or string of beads worn around the neck. It is countable, and the usual verbs are wear, put on, take off and fasten. A chain is just the metal links, a pendant is the hanging piece, and a choker fits tightly at the throat. Material comes before the noun: a pearl necklace, a gold necklace. You rarely need to say around the neck, since it is already inside the meaning."
+ },
+ "neighborhood": {
+  "mis": [
+   {
+    "w": "I live at a quiet neighborhood.",
+    "r": "I live in a quiet neighborhood.",
+    "why": "A neighborhood is an area you are inside of, so use in, not at."
+   },
+   {
+    "w": "My neighborhoods are very kind.",
+    "r": "My neighbors are very kind.",
+    "why": "Neighborhood is the place; the people are neighbors."
+   }
+  ],
+  "u": "Neighborhood means a part of a town where people live, with its own character: a safe neighborhood, a poor neighborhood. It is smaller and more personal than district or area, and it can also mean the people living there (the whole neighborhood came out). Americans write neighborhood, while British English writes neighbourhood. The neighbors are the individuals, and in the neighborhood of is also a way to say roughly, as in in the neighborhood of five hundred dollars."
+ },
+ "nor": {
+  "mis": [
+   {
+    "w": "He doesn't eat meat, nor he drinks milk.",
+    "r": "He doesn't eat meat, nor does he drink milk.",
+    "why": "After nor at the start of a clause, the auxiliary comes before the subject, as in a question."
+   },
+   {
+    "w": "I don't like tea, nor I don't like coffee.",
+    "r": "I don't like tea, nor do I like coffee.",
+    "why": "Nor already makes the clause negative, so do not add another negative."
+   }
+  ],
+  "u": "Nor adds a second negative idea after a first one, and it pulls the verb forward: She can't swim, nor can she ride a bike. It pairs with neither (neither he nor I know), but it also works alone after a negative clause. Because nor is already negative, you never add not or never to the same clause. In casual speech people often prefer neither do I or me neither, so nor sounds a bit more careful and formal."
+ },
+ "northern": {
+  "mis": [
+   {
+    "w": "They live in the north part of the country.",
+    "r": "They live in the northern part of the country.",
+    "why": "Use the adjective northern before part; north is mainly a noun or direction."
+   },
+   {
+    "w": "Northern of Vietnam is cold in winter.",
+    "r": "Northern Vietnam is cold in winter.",
+    "why": "Northern is an adjective and cannot be followed by of; say Northern Vietnam or the north of Vietnam."
+   }
+  ],
+  "u": "Northern describes something in, from or toward the north: northern Europe, a northern accent. It is an adjective, so it sits before a noun, while north is the noun or direction (in the north, travel north). Capitalise it when it is part of a name, such as Northern Ireland. The northern lights, or aurora, is a fixed phrase. Related adjectives for direction include southern, eastern and western."
+ },
+ "noteworthy": {
+  "mis": [
+   {
+    "w": "It is noteworthy to say that sales rose.",
+    "r": "It is noteworthy that sales rose.",
+    "why": "The pattern is it is noteworthy that + clause; to say is not used."
+   },
+   {
+    "w": "It was a notworthy achievement.",
+    "r": "It was a noteworthy achievement.",
+    "why": "The word is note + worthy, so it keeps the e in note."
+   }
+  ],
+  "u": "Noteworthy is a fairly formal adjective for something that deserves attention because it is unusual or important. It often appears in reports and reviews, in patterns like it is noteworthy that sales doubled or a noteworthy achievement. It is close to notable, but a little more neutral and less about fame. It has no negative form in everyday use; people say nothing noteworthy happened. For stronger praise, choose remarkable or outstanding."
+ },
+ "novelist": {
+  "mis": [
+   {
+    "w": "He is a novelist of many books.",
+    "r": "He is a novelist who has written many books.",
+    "why": "Novelist does not take of for the works; use a relative clause or say the author of many books."
+   },
+   {
+    "w": "She is novelist.",
+    "r": "She is a novelist.",
+    "why": "A singular job noun needs an article after be."
+   }
+  ],
+  "u": "A novelist is a person who writes novels, so the word is narrower than writer or author, which also cover non-fiction, poems and articles. It is a countable job noun and needs an article: she is a novelist. Add a genre for detail (crime novelist, romance novelist). Fiction writer is broader than novelist, since it also includes people who write short stories. The related noun novel names the book itself."
+ },
+ "obviously": {
+  "mis": [
+   {
+    "w": "Obviously, I am agree with you.",
+    "r": "Obviously, I agree with you.",
+    "why": "Agree is a verb and does not take am; the adverb just sits before the clause."
+   },
+   {
+    "w": "He was obvious tired after the trip.",
+    "r": "He was obviously tired after the trip.",
+    "why": "An adjective like tired is modified by an adverb, obviously, not the adjective obvious."
+   }
+  ],
+  "u": "Obviously is used when something is easy to see or what any person would expect: he was obviously tired. As a sentence adverb it can sound impatient, as if the listener should have known (obviously, I locked the door), so use it carefully with a boss or stranger. Clearly is more neutral and evidently suggests a conclusion drawn from signs. In replies, obviously not is a blunt no."
+ },
+ "official": {
+  "mis": [
+   {
+    "w": "He made an offical statement.",
+    "r": "He made an official statement.",
+    "why": "Official is spelled with a double f."
+   },
+   {
+    "w": "The school website is a official one.",
+    "r": "The school website is an official one.",
+    "why": "Official begins with a vowel sound, so the article must be an."
+   }
+  ],
+  "u": "As an adjective, official describes something approved or done by someone in authority: an official language, an official statement. It contrasts with unofficial or informal. As a noun it means a person who holds a public office, such as a government official or a league official. The official version of a story is the one authorities accept. Official can also feel stiff, as in an official tone."
+ },
+ "operate": {
+  "mis": [
+   {
+    "w": "The doctor operated the patient.",
+    "r": "The doctor operated on the patient.",
+    "why": "In the medical sense, operate needs on before the patient."
+   },
+   {
+    "w": "The company operates in Vietnam since 2010.",
+    "r": "The company has operated in Vietnam since 2010.",
+    "why": "Since a starting point needs the present perfect, not the simple present."
+   }
+  ],
+  "u": "Operate has two main uses. For machines and businesses it means to make something work or to run it: operate a crane, operate in three countries. For medicine it means to cut into the body to treat a problem, and then needs on: the surgeon operated on his knee. A machine can also operate by itself. Run is shorter and everyday, while function stresses how well a system performs. The noun is operation, and the person is an operator."
+ },
+ "operation": {
+  "mis": [
+   {
+    "w": "He had an operation of his heart.",
+    "r": "He had an operation on his heart.",
+    "why": "A surgery done to a body part uses on, not of."
+   },
+   {
+    "w": "The new rule is on operation from Monday.",
+    "r": "The new rule is in operation from Monday.",
+    "why": "The set phrase for something that is working or in force is in operation."
+   }
+  ],
+  "u": "Operation is a countable noun with several meanings: a medical surgery (a heart operation), an organized activity such as a rescue or military operation, and the way a machine or system works (the operation of the engine). In operation means working or in force, while come into operation means start. In medicine, surgery is the field and the everyday word, while operation is a single event. A company's operations are its daily activities."
+ },
+ "ore": {
+  "mis": [
+   {
+    "w": "The mine produces many ores per year.",
+    "r": "The mine produces a lot of ore per year.",
+    "why": "In the mining sense it is used as an uncountable mass noun, so say a lot of ore, not many ores."
+   },
+   {
+    "w": "They found a gold in the ore.",
+    "r": "They found gold in the ore.",
+    "why": "Gold as a metal is uncountable and takes no article."
+   }
+  ],
+  "u": "Ore is rock or earth that holds enough metal to be worth mining, so it is a raw material, not the finished metal. Most of the time it is uncountable: iron ore, tons of ore. A plural, ores, appears in technical writing about different kinds. It is not the same as mineral, which is any naturally formed substance, nor metal, which is the result after processing. Do not confuse it with the preposition or, which sounds exactly the same."
+ },
+ "originally": {
+  "mis": [
+   {
+    "w": "I am originally come from Hue.",
+    "r": "I am originally from Hue.",
+    "why": "Do not combine be and come; originally goes with from here or I originally came from Hue."
+   },
+   {
+    "w": "Original, the shop sold books.",
+    "r": "Originally, the shop sold books.",
+    "why": "You need the adverb originally to describe how things began, not the adjective original."
+   }
+  ],
+  "u": "Originally describes how something was at the very beginning, usually before a change: the house was originally a school. It often sets up a contrast with now, and the sentence then uses was, used to or but. Where are you originally from? asks about birthplace or family roots, not the present city. Initially and at first are close but suggest a short stage, while originally can cover a long time."
+ },
+ "overly": {
+  "mis": [
+   {
+    "w": "I am overly tired to go.",
+    "r": "I am too tired to go.",
+    "why": "Overly does not go with a to-infinitive result; use too + adjective + to."
+   },
+   {
+    "w": "He overly worried about the test.",
+    "r": "He worried too much about the test.",
+    "why": "Overly modifies an adjective or adverb, not a verb."
+   }
+  ],
+  "u": "Overly means more than is wise or needed, and it sits before an adjective or another adverb: overly cautious, overly optimistic. It is slightly formal and often has a critical edge, while too is the plain everyday choice. A common soft use is the negative: not overly worried means not very worried. Do not put overly straight before a verb; use too much or excessively there."
+ },
+ "package": {
+  "mis": [
+   {
+    "w": "The package contain three books.",
+    "r": "The package contains three books.",
+    "why": "A singular noun takes a verb with -s in the present tense."
+   },
+   {
+    "w": "I sent it by the post.",
+    "r": "I sent it by post.",
+    "why": "By post is a fixed phrase with no article."
+   }
+  ],
+  "u": "A package is something wrapped or put in a box for storage or posting; in American English it is the usual word for anything delivered. A parcel is its British near-twin, a packet is a small paper or plastic pack of goods (a packet of crisps), and a box is just the container. The word also means a set of things sold or agreed together, such as a software package, a holiday package or an aid package. As a verb, it means to wrap or present."
+ },
+ "painter": {
+  "mis": [
+   {
+    "w": "The painter paint the wall yesterday.",
+    "r": "The painter painted the wall yesterday.",
+    "why": "Yesterday needs the simple past form painted."
+   },
+   {
+    "w": "My uncle is a drawer in a studio.",
+    "r": "My uncle is a painter in a studio.",
+    "why": "Drawer is a piece of furniture; the person who paints is a painter."
+   }
+  ],
+  "u": "A painter can be an artist who makes pictures with paint (Monet was a painter) or a worker who paints walls and buildings. Context decides, and many speakers add a word to be clear: landscape painter, house painter, portrait painter. A decorator in British English may also hang wallpaper, so it is wider. Do not say drawer for a person who draws; the word is artist or illustrator. The related noun painting names the picture."
+ },
+ "parcel": {
+  "mis": [
+   {
+    "w": "I received a parcel from my uncle's.",
+    "r": "I received a parcel from my uncle.",
+    "why": "From takes the person directly; do not add 's here."
+   },
+   {
+    "w": "Please send this parcel in Hanoi.",
+    "r": "Please send this parcel to Hanoi.",
+    "why": "Send takes to for the destination, not in."
+   }
+  ],
+  "u": "A parcel is something wrapped up for sending by post or courier, and it is the usual British word where Americans prefer package. It is typically a bit smaller and plainer than a package and is countable: a parcel arrived. Verbs are send, receive, collect and wrap. The phrase part and parcel of means an essential part (stress is part and parcel of the job). Pass the parcel is a children's party game."
+ },
+ "particularly": {
+  "mis": [
+   {
+    "w": "I like fruit, particularly of mangoes.",
+    "r": "I like fruit, particularly mangoes.",
+    "why": "Particularly comes directly before the item it singles out, with no of."
+   },
+   {
+    "w": "He is particular good at math.",
+    "r": "He is particularly good at math.",
+    "why": "Use the adverb particularly to modify the adjective good."
+   }
+  ],
+  "u": "Particularly singles out a person, thing or quality as more than the rest: the soup was particularly good. It is close to especially, though particularly feels a little more careful in writing. In the negative, not particularly is a polite way of saying not much: I'm not particularly hungry. Do not use it to mean only for one reason; that is specifically. Particular (adjective) can also mean fussy, as in she is particular about food."
+ },
+ "path": {
+  "mis": [
+   {
+    "w": "I walked on the path in the forest by a long time.",
+    "r": "I walked along the path in the forest for a long time.",
+    "why": "Use along for movement following a path, and for with a period of time."
+   },
+   {
+    "w": "He is on the right way for success.",
+    "r": "He is on the right path to success.",
+    "why": "The set phrase is on the right path; to joins a path to its goal."
+   }
+  ],
+  "u": "A path is a narrow track for walking, made by feet or built in a park or garden, and it also describes a course of life or action: a career path, the path to success. A road is for vehicles, a trail is long and outdoors, and a route is a planned way between places. Fixed phrases include cross paths with someone, lead someone down the garden path, and on the right path."
+ },
+ "pathogen": {
+  "mis": [
+   {
+    "w": "The test finds many pathogens viruses.",
+    "r": "The test finds many pathogens, including viruses.",
+    "why": "Pathogen is a general category; viruses are examples, so use including."
+   },
+   {
+    "w": "A pathogen cause the disease.",
+    "r": "A pathogen causes the disease.",
+    "why": "Third-person singular needs -s on the verb."
+   }
+  ],
+  "u": "A pathogen is a bacterium, virus, fungus or other organism that causes disease, so it is a technical word used in medicine, biology and public health. Germ is the casual everyday word and often vague. Bug is slang. Pathogens are described as bacterial, viral or airborne and as spreading, infecting or entering the body. The adjective pathogenic means capable of causing disease, and the person getting sick is the host."
+ },
+ "percentage": {
+  "mis": [
+   {
+    "w": "A large percentage of students is late.",
+    "r": "A large percentage of students are late.",
+    "why": "The verb agrees with the noun after of (students), not with percentage."
+   },
+   {
+    "w": "The percentage of men is 40 percentage.",
+    "r": "The percentage of men is 40 percent.",
+    "why": "The figure takes percent; percentage is the general noun, not a unit after a number."
+   }
+  ],
+  "u": "A percentage is a part of a whole stated as out of one hundred. It is usually used without an exact figure (a high percentage of voters) and takes a plural verb after a plural noun: a large percentage of students are late. When you give the figure, use percent or per cent: 20 percent. Rate suggests a ratio over time, proportion is wider, and share suggests ownership. Percentage point is the unit when a percent itself changes."
+ },
+ "perfectly": {
+  "mis": [
+   {
+    "w": "She speaks English perfect.",
+    "r": "She speaks English perfectly.",
+    "why": "A verb is modified by an adverb, so use perfectly."
+   },
+   {
+    "w": "The weather is perfectly very good today.",
+    "r": "The weather is perfectly good today.",
+    "why": "Do not stack two intensifiers; perfectly already means completely."
+   }
+  ],
+  "u": "Perfectly has two jobs. It means without any mistake (she plays perfectly) and it is an intensifier meaning completely, as in perfectly normal, perfectly clear. The second use is very common with adjectives of ordinary quality and sounds slightly emphatic or reassuring. Do not add very to it. Fine and normal fit most contexts, and perfectly makes them stronger: perfectly fine, perfectly reasonable."
+ },
+ "persuade": {
+  "mis": [
+   {
+    "w": "She persuaded me going to the party.",
+    "r": "She persuaded me to go to the party.",
+    "why": "Persuade is followed by object + to-infinitive."
+   },
+   {
+    "w": "I persuaded to my friend.",
+    "r": "I persuaded my friend.",
+    "why": "Persuade is transitive and takes the person directly, without to."
+   }
+  ],
+  "u": "Persuade means to make someone do something by giving reasons or asking, and the usual pattern is persuade someone to do something. When the goal is to change belief, use persuade someone that or of something. Convince is close, but it is mostly about belief (I convinced him it was safe), while persuade focuses on action. Persuade has a mild feel; urge is stronger and pressure harsher. The noun is persuasion."
+ },
+ "photocopy": {
+  "mis": [
+   {
+    "w": "Please make me a photocopy for this page.",
+    "r": "Please make me a photocopy of this page.",
+    "why": "Use of to connect a copy with its original page."
+   },
+   {
+    "w": "I photocopy a paper yesterday.",
+    "r": "I photocopied a paper yesterday.",
+    "why": "Yesterday needs the past form photocopied."
+   }
+  ],
+  "u": "A photocopy is a copy of a paper made by a copying machine. As a noun it is countable, and the pattern is a photocopy of something. It is also a verb: photocopy the contract. Copy is wider and may be digital or handwritten, while a scan is an electronic image. The machine is a photocopier (a copier in American English), and Xerox is a brand name that many people use loosely as a verb or noun."
+ },
+ "pillow": {
+  "mis": [
+   {
+    "w": "I put my head in the pillow.",
+    "r": "I put my head on the pillow.",
+    "why": "Your head rests on top of a pillow, so use on."
+   },
+   {
+    "w": "I need a pillows for sleep.",
+    "r": "I need a pillow to sleep.",
+    "why": "Use a with a singular noun, and to + verb for purpose."
+   }
+  ],
+  "u": "A pillow is a soft rectangular object you rest your head on in bed. It is countable, and you put your head on a pillow, hug a pillow, or fluff a pillow. A cushion is for sitting on or decorating a sofa, and a bolster is a long round pillow. The case that covers it is a pillowcase. Pillow talk means private, intimate chat in bed. Pillows may be soft or firm, and filled with feathers, foam or fiber."
+ },
+ "pleasure": {
+  "mis": [
+   {
+    "w": "It was a pleasure for meet you.",
+    "r": "It was a pleasure to meet you.",
+    "why": "After pleasure, an infinitive is introduced by to, not for."
+   },
+   {
+    "w": "She takes a pleasure in reading.",
+    "r": "She takes pleasure in reading.",
+    "why": "In this fixed phrase pleasure is uncountable and takes no article."
+   }
+  ],
+  "u": "Pleasure is a feeling of happy enjoyment. It is uncountable when it names the feeling (take pleasure in helping), and countable for an enjoyable thing or event (it's a pleasure to meet you; the simple pleasures). Polite replies use my pleasure or with pleasure, which are warmer than you're welcome. Pleasure suggests a calm, personal enjoyment, while delight is stronger and joy is deeper. Business or pleasure asks the purpose of a trip."
+ },
+ "plot": {
+  "mis": [
+   {
+    "w": "The plot of this film are very exciting.",
+    "r": "The plot of this film is very exciting.",
+    "why": "Plot is singular, so the verb must be is."
+   },
+   {
+    "w": "They plotted for kill the king.",
+    "r": "They plotted to kill the king.",
+    "why": "Plot takes a to-infinitive for the aim, not for."
+   }
+  ],
+  "u": "Plot is the series of events that make up a story, as in the plot of a novel or film. In another sense it is a secret plan, especially a harmful one: a plot to rob a bank. As a verb it means to plan secretly (plot a robbery) or to mark a position on a chart (plot a course). It also means a small piece of land (a vegetable plot). Plot is the chain of events, while story is the whole tale."
+ },
+ "poem": {
+  "mis": [
+   {
+    "w": "She wrote a poem on her mother.",
+    "r": "She wrote a poem about her mother.",
+    "why": "A poem has a subject introduced by about, not on."
+   },
+   {
+    "w": "He reads many poems of Tagore.",
+    "r": "He reads many poems by Tagore.",
+    "why": "Use by to name the author of a work."
+   }
+  ],
+  "u": "A poem is a piece of writing arranged in lines, often with rhythm, rhyme or imagery. It is countable: write a poem, learn a poem by heart. Poetry is the art or the whole body of poems and is uncountable. A verse can be one line or a section of a poem or song. Poems are by an author and about a subject. A short poem may be called a rhyme, while a song's words are lyrics."
+ },
+ "poet": {
+  "mis": [
+   {
+    "w": "He is a poem writer.",
+    "r": "He is a poet.",
+    "why": "The person is a poet; poem is the work."
+   },
+   {
+    "w": "She wants to become poet.",
+    "r": "She wants to become a poet.",
+    "why": "A singular job noun needs an article."
+   }
+  ],
+  "u": "A poet is a person who writes poems. It is a countable noun and needs an article: she is a poet. It is narrower than writer because it names one specific art. Poets are often described by period or country (a romantic poet, a Vietnamese poet). Bard is an old or literary word, often for a national or singing poet. The related noun poetry names the art, poem names one work, and poetic is the adjective."
+ },
+ "poetry": {
+  "mis": [
+   {
+    "w": "She likes many poetries.",
+    "r": "She likes many kinds of poetry.",
+    "why": "Poetry is uncountable, so it has no plural; use kinds of or a poem for one item."
+   },
+   {
+    "w": "He wrote a poetry about the sea.",
+    "r": "He wrote a poem about the sea.",
+    "why": "One work is a poem; poetry cannot take a."
+   }
+  ],
+  "u": "Poetry is the art of writing poems, or poems as a group. It is uncountable: she studies poetry, a volume of poetry. For one item say poem; there is no a poetry. Poetry also describes language or beauty with a poem-like feel (the poetry of motion). Verse is a neutral or older word for poetry, especially with meter or rhyme. Prose is the plain writing without lines. The adjective poetic describes things in poetry."
+ },
+ "political": {
+  "mis": [
+   {
+    "w": "He is interested in political.",
+    "r": "He is interested in politics.",
+    "why": "After a preposition you need a noun; politics is the noun, political is an adjective."
+   },
+   {
+    "w": "She is a politic person.",
+    "r": "She is a political person.",
+    "why": "The word for relating to government is political; politic means tactful."
+   }
+  ],
+  "u": "Political is an adjective for anything about government, parties, power or public affairs: a political party, political reform. It differs from politic, which is rare and means wise or tactful, and from politically, which is the adverb (politically sensitive). Political can describe a person who loves politics, or be mildly critical (that's a political decision, based on image). Nouns are politics, politician and political science, the academic study."
+ },
+ "politician": {
+  "mis": [
+   {
+    "w": "My father is a politic.",
+    "r": "My father is a politician.",
+    "why": "The person is a politician; politic is a rare adjective."
+   },
+   {
+    "w": "She became a politician in the party Labour.",
+    "r": "She became a politician in the Labour Party.",
+    "why": "Party names put the name first: the Labour Party."
+   }
+  ],
+  "u": "A politician is a person who works in politics, especially as an elected member of a government. The word is neutral in a news report but can sound critical in speech, suggesting someone who says what voters want to hear. Statesman is a respectful word for a wise senior leader, and lawmaker is a more neutral term for someone who writes laws. Describe one by place, party or office: a local politician, a Labour politician."
+ },
+ "politics": {
+  "mis": [
+   {
+    "w": "Politics are difficult to understand.",
+    "r": "Politics is difficult to understand.",
+    "why": "When it means the subject or activity, politics takes a singular verb."
+   },
+   {
+    "w": "I am interesting in politics.",
+    "r": "I am interested in politics.",
+    "why": "A person feels interested; the thing is interesting."
+   }
+  ],
+  "u": "Politics is the activity of government and the competition for power, and it also names a school subject or field of study. It ends in -s but is usually singular as a subject: politics is complicated. It can be plural when you mean someone's views (her politics are left-wing). Office politics means unspoken struggles for influence at work, and it often has a negative feel. The adjective is political, while the person is a politician."
+ },
+ "possibly": {
+  "mis": [
+   {
+    "w": "I can't possible come tomorrow.",
+    "r": "I can't possibly come tomorrow.",
+    "why": "Use the adverb possibly to modify the verb come."
+   },
+   {
+    "w": "He will possibly to win.",
+    "r": "He will possibly win.",
+    "why": "A modal verb is followed by the base form, not to."
+   }
+  ],
+  "u": "Possibly shows that something may be true or may happen, but with less certainty than probably. It also appears with could or can to make requests polite or to emphasize impossibility: Could you possibly help me? I can't possibly accept. Perhaps and maybe usually start a sentence, while possibly more often sits inside it (she possibly left early), though it can open a sentence too."
+ },
+ "postcard": {
+  "mis": [
+   {
+    "w": "I sent a postcard to my friend by the mail.",
+    "r": "I sent a postcard to my friend by mail.",
+    "why": "By mail is a fixed phrase with no article."
+   },
+   {
+    "w": "I wrote a postcard for my parents.",
+    "r": "I wrote a postcard to my parents.",
+    "why": "The person you write or send something to takes to, not for."
+   }
+  ],
+  "u": "A postcard is a card, usually with a picture on one side, that you send without an envelope. It is countable, and typical verbs are send, write, get and receive. A postcard from Paris was sent by someone there, while a postcard of Paris just shows the city. It is shorter and more casual than a letter, and tourists often send one. A greeting card goes in an envelope, and stamps go on a postcard."
+ },
+ "pour": {
+  "mis": [
+   {
+    "w": "She poured me a cup of tea in the pot.",
+    "r": "She poured me a cup of tea from the pot.",
+    "why": "The liquid comes from a source, so use from."
+   },
+   {
+    "w": "It is pouring the rain.",
+    "r": "It is pouring.",
+    "why": "Here it is the empty subject, so rain is not added after pouring."
+   }
+  ],
+  "u": "Pour means to make liquid flow out of a container, usually on purpose: pour milk into a glass. It also describes heavy rain (it's pouring), a crowd moving out (people poured out of the station), and large resources going in (pour money into a project). Spill is accidental, while pour is controlled. Pour someone a drink uses an indirect object. Pour out can also mean to express feelings fully, as in pour out your heart."
+ },
+ "powerful": {
+  "mis": [
+   {
+    "w": "She gave a powerfully speech.",
+    "r": "She gave a powerful speech.",
+    "why": "Before a noun you need the adjective powerful, not the adverb."
+   },
+   {
+    "w": "The engine is power.",
+    "r": "The engine is powerful.",
+    "why": "After be, use the adjective powerful; power is a noun."
+   }
+  ],
+  "u": "Powerful describes something with great strength, force or influence: a powerful engine, a powerful leader, a powerful speech. It is wider than strong, which is more physical, and it can describe emotional impact too. Potent is used for drugs, drinks or arguments, and influential for people whose opinions matter. The powerful, as a noun group, means those in authority. Its opposite is powerless. The adverb is powerfully, and the noun is power."
+ },
+ "practical": {
+  "mis": [
+   {
+    "w": "This is a practice method.",
+    "r": "This is a practical method.",
+    "why": "The adjective is practical; practice is a noun or verb."
+   },
+   {
+    "w": "He is a very practicable person.",
+    "r": "He is a very practical person.",
+    "why": "Practicable means able to be done; for a sensible person the word is practical."
+   }
+  ],
+  "u": "Practical describes things connected with real action rather than theory: practical advice, practical experience. It is also a compliment for a person who deals with real problems in a sensible way. Compare realistic, which is about expectations, and useful, which is about benefit. Do not confuse it with practice. For practical purposes means in reality or for real use. A practical, as a noun, is a lesson or exam where you do the work yourself."
+ },
+ "presentation": {
+  "mis": [
+   {
+    "w": "I did a presentation in front of the class about my hobby.",
+    "r": "I gave a presentation to the class about my hobby.",
+    "why": "The verb collocation is give a presentation, and the audience takes to."
+   },
+   {
+    "w": "The presentation is very interested.",
+    "r": "The presentation is very interesting.",
+    "why": "The thing causing the feeling is interesting."
+   }
+  ],
+  "u": "A presentation is a formal talk that shows information or ideas to a group, often with slides: give a presentation, prepare a presentation on climate. It can also mean the way something is shown or served (the presentation of the food), or a formal giving of a prize. A speech is usually more persuasive and a lecture more academic, while a presentation is organized and visual. Verbs: give, deliver, make, prepare. The verb is present."
+ },
+ "pressure": {
+  "mis": [
+   {
+    "w": "I have a lot of pressures at work.",
+    "r": "I have a lot of pressure at work.",
+    "why": "In the sense of stress, pressure is uncountable."
+   },
+   {
+    "w": "He felt pressure to doing well.",
+    "r": "He felt pressure to do well.",
+    "why": "Pressure to is followed by the base form of the verb."
+   }
+  ],
+  "u": "Pressure is a force pressing on something, such as air or water pressure, and it also means the stress caused by demands or expectations. In the second sense it is uncountable: work under pressure, put pressure on someone. Blood pressure is a medical measure. Peer pressure means influence from people of your own age. Stress is the feeling, while pressure is the force from outside that causes it. As a verb, pressure someone into doing something is a more forceful way to make people act."
+ },
+ "pretend": {
+  "mis": [
+   {
+    "w": "He pretended being asleep.",
+    "r": "He pretended to be asleep.",
+    "why": "Pretend is followed by a to-infinitive, not an -ing form."
+   },
+   {
+    "w": "She pretended me that she was happy.",
+    "r": "She pretended to me that she was happy.",
+    "why": "Pretend cannot take a person directly; put the person after to, or say she pretended she was happy."
+   }
+  ],
+  "u": "Pretend means to act as if something is true when it is not. Children pretend in play (pretend to be a pirate), while adults may pretend to hide feelings or avoid trouble, which is deception. Patterns: pretend to do, pretend to be, pretend that + clause. Fake and feign are close, but feign is formal and fake can mean making a false thing, while pretend can be harmless. Pretend as an adjective means imaginary, as in a pretend kitchen."
+ },
+ "prisoner": {
+  "mis": [
+   {
+    "w": "He was a prisoner on five years.",
+    "r": "He was a prisoner for five years.",
+    "why": "Use for with the length of time."
+   },
+   {
+    "w": "The prison was released yesterday.",
+    "r": "The prisoner was released yesterday.",
+    "why": "A prison is the building; the person held there is a prisoner."
+   }
+  ],
+  "u": "A prisoner is a person kept in prison as punishment, or anyone kept by force, like a prisoner of war. Inmate is a common neutral word for someone living in a prison or hospital, convict stresses a criminal conviction, and captive suggests being held by an enemy. In law, be held prisoner or take someone prisoner are fixed phrases. A prisoner can also feel trapped by a situation, as in a prisoner of habit."
+ },
+ "private": {
+  "mis": [
+   {
+    "w": "She is a very privacy person.",
+    "r": "She is a very private person.",
+    "why": "Privacy is a noun; before person you need the adjective private."
+   },
+   {
+    "w": "We talked on private.",
+    "r": "We talked in private.",
+    "why": "The fixed phrase is in private."
+   }
+  ],
+  "u": "Private describes something meant for one person or group only, not for the public: a private room, private property, private life. It also describes services not run by the state (a private school, private health care). In private is a fixed phrase for with no one else listening. Personal is about you, confidential is about shared secrets, and secret is hidden. In the army, a private is the lowest rank, and privacy is the noun."
+ },
+ "producer": {
+  "mis": [
+   {
+    "w": "He is a producer of the film with many awards.",
+    "r": "He is a film producer with many awards.",
+    "why": "Put the type of work before producer instead of a long of-phrase."
+   },
+   {
+    "w": "The company is a big producer of cars in 2020.",
+    "r": "The company was a big producer of cars in 2020.",
+    "why": "A past year needs a past verb, was."
+   }
+  ],
+  "u": "A producer is a person, company or country that makes goods (an oil producer, a food producer) or the person who organizes and funds a film, play, record or show. A manufacturer makes things in factories, a grower raises crops, and a creator invents something. In film, the producer manages the project while the director guides the creative work. The verb is produce, with stress on the second syllable, and the noun product has it on the first."
+ },
+ "profit": {
+  "mis": [
+   {
+    "w": "We made much profits this year.",
+    "r": "We made a big profit this year.",
+    "why": "Much is not used with a plural count noun; say a big profit or large profits."
+   },
+   {
+    "w": "He sold the house with a profit.",
+    "r": "He sold the house at a profit.",
+    "why": "The fixed phrase is at a profit, also at a loss."
+   }
+  ],
+  "u": "Profit is the money left after costs have been paid: make a profit, a net profit, a profit margin. For a single result it is countable (a small profit), and in general it is uncountable (profit is not the only goal). Sell something at a profit and at a loss are fixed. Gain is wider and includes non-money benefit, while earnings often means a person's or firm's income. As a verb, profit from means to benefit."
+ },
+ "pronoun": {
+  "mis": [
+   {
+    "w": "Use a pronoun for replace a noun.",
+    "r": "Use a pronoun to replace a noun.",
+    "why": "Purpose after use is expressed with to + verb, not for."
+   },
+   {
+    "w": "Your pronoun of this word is perfect.",
+    "r": "Your pronunciation of this word is perfect.",
+    "why": "A pronoun is a grammar word; the way a word is said is pronunciation."
+   }
+  ],
+  "u": "A pronoun is a word that stands in for a noun or noun phrase, so you do not repeat it: Anna said she was tired. Main kinds are personal (I, she), possessive (mine, hers), relative (who, which), and demonstrative (this, that). It must agree with what it replaces, in number and person. Some people state preferred pronouns, such as she, he or they. Unclear pronoun reference, when it is not clear who it points to, is a common writing error."
+ },
+ "proper": {
+  "mis": [
+   {
+    "w": "This is a properly way to do it.",
+    "r": "This is the proper way to do it.",
+    "why": "Before a noun you need an adjective, proper, not the adverb properly."
+   },
+   {
+    "w": "He did it proper.",
+    "r": "He did it properly.",
+    "why": "After a verb, use the adverb properly."
+   }
+  ],
+  "u": "Proper means correct, suitable or according to the rules: a proper meal, the proper way, proper behavior. In British English it can also mean real or satisfactory (a proper job). A proper noun is a name with a capital letter, such as Hanoi. Its adverb is properly, which is the one you use after verbs. Appropriate is more formal and suggests fitting a situation, and correct is about being without error. A proper fraction is smaller than one."
+ }
+}

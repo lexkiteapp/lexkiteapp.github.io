@@ -1,0 +1,752 @@
+{
+ "comparative": {
+  "mis": [
+   {
+    "w": "This phone is more cheaper than that one.",
+    "r": "This phone is cheaper than that one.",
+    "why": "Cheap already has a comparative form, so you cannot add more."
+   },
+   {
+    "w": "She did a comparative of the two schools.",
+    "r": "She did a comparative study of the two schools.",
+    "why": "Comparative is an adjective and needs a noun such as study or analysis."
+   }
+  ],
+  "u": "Comparative describes something that involves comparing, as in comparative literature or a comparative study, or something judged relative to others: comparative calm. In grammar, the comparative form is the one ending in -er or using more, such as taller. As a noun it names that form. It is more academic than relative, and its adverb is comparatively."
+ },
+ "competence": {
+  "mis": [
+   {
+    "w": "He showed a high competence of English.",
+    "r": "He showed a high level of competence in English.",
+    "why": "Competence takes in for a field, and of belongs to level."
+   },
+   {
+    "w": "Her competent impressed the boss.",
+    "r": "Her competence impressed the boss.",
+    "why": "After her you need the noun competence, not the adjective competent."
+   }
+  ],
+  "u": "Competence is the ability to do something well enough, usually in a job or skill: competence in teaching. It is mostly uncountable, though competences can mean separate skills in education and HR. It sounds adequate rather than excellent, so it is weaker than expertise. In law, it also means the authority of a court. The adjective is competent."
+ },
+ "competent": {
+  "mis": [
+   {
+    "w": "She is very competent on mathematics.",
+    "r": "She is very competent in mathematics.",
+    "why": "Competent takes in for a field or at for a task, not on."
+   },
+   {
+    "w": "He is a very competence teacher.",
+    "r": "He is a very competent teacher.",
+    "why": "Before a noun you need the adjective competent."
+   }
+  ],
+  "u": "Competent means having enough skill or knowledge to do a job properly. It is a measured compliment: a competent engineer does the work well, but may not impress. Use competent at a task or competent in a field. In law, it can mean legally able, such as a competent witness. The opposite is incompetent, and the noun is competence."
+ },
+ "computation": {
+  "mis": [
+   {
+    "w": "The computer does many computation.",
+    "r": "The computer does many computations.",
+    "why": "Computation is countable for individual calculations, so use plural after many."
+   },
+   {
+    "w": "Computers can computation very fast.",
+    "r": "Computers can compute very fast.",
+    "why": "The verb is compute; computation is a noun."
+   }
+  ],
+  "u": "Computation is the act or process of calculating, especially with a computer or in mathematics. It can be uncountable (the cost of computation) or countable for single operations (a long computation). It is more technical than calculation and often appears in science and computing: computation time, quantum computation. The verb is compute."
+ },
+ "comradeship": {
+  "mis": [
+   {
+    "w": "They share a strong comradeships.",
+    "r": "They share a strong comradeship.",
+    "why": "Comradeship is uncountable and has no plural form."
+   },
+   {
+    "w": "She is my comradeship from the war.",
+    "r": "She is my comrade from the war.",
+    "why": "A person is a comrade; comradeship is the feeling between comrades."
+   }
+  ],
+  "u": "Comradeship is the close friendship and trust between people who share work, danger or a cause, such as soldiers or union members. It is uncountable and a little old-fashioned, with a warmer, more serious tone than friendship. Camaraderie is the usual modern equivalent, often lighter and more social. Comrade is the related noun."
+ },
+ "conditional": {
+  "mis": [
+   {
+    "w": "The offer is conditional of passing the exam.",
+    "r": "The offer is conditional on passing the exam.",
+    "why": "Conditional is followed by on for the requirement."
+   },
+   {
+    "w": "If it will rain, we stay home.",
+    "r": "If it rains, we will stay home.",
+    "why": "In a real conditional, the if-clause uses the present tense, not will."
+   }
+  ],
+  "u": "Conditional means depending on something else happening first: a conditional offer, a conditional release. The pattern is conditional on plus a noun or -ing form. In grammar, a conditional sentence has an if clause, and the conditional is the form with would. As a noun it names that form. It is the opposite of unconditional."
+ },
+ "confound": {
+  "mis": [
+   {
+    "w": "The results were confounded the experts.",
+    "r": "The results confounded the experts.",
+    "why": "Confound is used actively here; do not add was or were before it."
+   },
+   {
+    "w": "He confounded fact to opinion.",
+    "r": "He confounded fact with opinion.",
+    "why": "To mix up two things, use confound X with Y."
+   }
+  ],
+  "u": "Confound means to surprise or confuse people by turning out differently from what they expected: the results confounded the experts. A second sense is to mix up one thing with another, as in confounding variables in research. It is stronger and more formal than confuse, and has an old-fashioned use as a mild curse: confound it!"
+ },
+ "congruent": {
+  "mis": [
+   {
+    "w": "His actions are congruent to his words.",
+    "r": "His actions are congruent with his words.",
+    "why": "Congruent usually takes with, not to, for agreement."
+   },
+   {
+    "w": "The two angles are congruence.",
+    "r": "The two angles are congruent.",
+    "why": "After be you need the adjective congruent, not the noun congruence."
+   }
+  ],
+  "u": "Congruent has a math meaning and a general one. In geometry, congruent shapes have the same size and shape. More generally it means in agreement or harmony: behavior congruent with your values. The usual pattern is congruent with. The noun is congruence or congruity. It is more formal than matching."
+ },
+ "conjecture": {
+  "mis": [
+   {
+    "w": "We conjecture about the answer is five.",
+    "r": "We conjecture that the answer is five.",
+    "why": "Use conjecture that with a clause, or about with a noun."
+   },
+   {
+    "w": "He conjectured me that the plan would fail.",
+    "r": "He conjectured that the plan would fail.",
+    "why": "Conjecture cannot take a person as an indirect object; use tell or suggest for that."
+   }
+  ],
+  "u": "Conjecture is a formal word. As a verb it means to form an opinion from incomplete evidence: scientists conjectured that the star was dying. The noun is more common, meaning an unproven idea, and in mathematics a conjecture is a statement believed true but not yet proved. It is stronger than guess, and more careful than assert."
+ },
+ "connector": {
+  "mis": [
+   {
+    "w": "Plug the connection into the laptop.",
+    "r": "Plug the connector into the laptop.",
+    "why": "The physical part is a connector; connection is the abstract link."
+   },
+   {
+    "w": "The connector of the cable are broken.",
+    "r": "The connector on the cable is broken.",
+    "why": "Connector is singular, so use is, and on for a part on a cable."
+   }
+  ],
+  "u": "A connector is a part that joins two things, such as a plug on a cable. In grammar and writing, connectors, or linking words such as however and therefore, join ideas. In software, it can be a module that links two systems. Say connector for the object and connection for the link it creates."
+ },
+ "conscious": {
+  "mis": [
+   {
+    "w": "She is conscious about her health.",
+    "r": "She is conscious of her health.",
+    "why": "Conscious takes of for the thing you are aware of."
+   },
+   {
+    "w": "He made a consciously decision.",
+    "r": "He made a conscious decision.",
+    "why": "Before a noun you need the adjective conscious, not the adverb."
+   }
+  ],
+  "u": "Conscious means awake and able to think, or aware of something: conscious of the noise. It also means deliberate: a conscious choice. The opposite is unconscious, which can mean knocked out, or unaware. Cost-conscious or health-conscious means careful about that matter. Conscious is not a sign of conscience, which is a sense of right and wrong."
+ },
+ "consciousness": {
+  "mis": [
+   {
+    "w": "He lost the consciousness after the fall.",
+    "r": "He lost consciousness after the fall.",
+    "why": "In lose consciousness, the noun takes no article."
+   },
+   {
+    "w": "She has a consciousness of the problem.",
+    "r": "She is conscious of the problem.",
+    "why": "To say someone is aware, the adjective conscious is more natural."
+   }
+  ],
+  "u": "Consciousness is the state of being awake and aware of yourself and your surroundings. In medical contexts you lose or regain consciousness. In philosophy it covers the mystery of subjective experience. It is mostly uncountable: raise consciousness means increase awareness of a social issue. It is broader than awareness, and the adjective is conscious."
+ },
+ "conservatism": {
+  "mis": [
+   {
+    "w": "He is a conservatism voter.",
+    "r": "He is a conservative voter.",
+    "why": "The person or adjective is conservative; conservatism is the belief."
+   },
+   {
+    "w": "She supports the conservatisms.",
+    "r": "She supports conservatism.",
+    "why": "As a political belief, conservatism is uncountable."
+   }
+  ],
+  "u": "Conservatism is a political or social outlook that values tradition and prefers gradual change to radical reform. It is uncountable and also covers caution in style or taste: the conservatism of the bank. The adjective is conservative, and a person is a conservative. Capital C Conservatism usually names a specific party, such as in the UK."
+ },
+ "conserve": {
+  "mis": [
+   {
+    "w": "Let us conservation water.",
+    "r": "Let us conserve water.",
+    "why": "The verb is conserve; conservation is the noun."
+   },
+   {
+    "w": "The government conserves the old castle to be demolished.",
+    "r": "The government preserves the old castle from being demolished.",
+    "why": "Conserve suits resources; for protecting a building, use preserve."
+   }
+  ],
+  "u": "Conserve means to use something carefully so it lasts, especially energy, water and other resources: conserve water in summer. It can also mean to protect nature. Conserve is about saving and protecting something from waste, while preserve means keeping it unchanged. As a noun, conserve is also a type of jam, pronounced with stress on the first syllable."
+ },
+ "consonant": {
+  "mis": [
+   {
+    "w": "The word hour begins with a consonant sound.",
+    "r": "The word hour begins with a vowel sound.",
+    "why": "The h in hour is silent, so the first sound is a vowel."
+   },
+   {
+    "w": "He saw an university.",
+    "r": "He saw a university.",
+    "why": "University starts with the consonant sound /j/, so use a."
+   }
+  ],
+  "u": "A consonant is a speech sound made by blocking or narrowing the airflow, or a letter that represents one, such as b, d or k. Vowels are the other group. Learners often confuse letters with sounds: the word hour starts with the consonant letter h but a vowel sound. A consonant cluster is a group like str in street."
+ },
+ "conspire": {
+  "mis": [
+   {
+    "w": "They conspired for kill him.",
+    "r": "They conspired to kill him.",
+    "why": "Conspire takes to plus a verb for the aim."
+   },
+   {
+    "w": "He conspired to his boss.",
+    "r": "He conspired against his boss.",
+    "why": "The target of a plot follows against, not to."
+   }
+  ],
+  "u": "Conspire means to plan something secretly with others, usually something illegal or harmful: conspire to commit fraud. The patterns are conspire with someone and conspire against someone. It also has a literary use: circumstances conspired to make us late. It is stronger and more formal than plot, and the noun is conspiracy."
+ },
+ "continuity": {
+  "mis": [
+   {
+    "w": "We need a continuity in the plan.",
+    "r": "We need continuity in the plan.",
+    "why": "Continuity is uncountable here, so no article."
+   },
+   {
+    "w": "The continuation of a company is important.",
+    "r": "The continuity of a company is important.",
+    "why": "Continuation means starting again; continuity means no break."
+   }
+  ],
+  "u": "Continuity is the state of continuing without a break or sudden change: the continuity of service. It is uncountable and used in business (business continuity), medicine (continuity of care) and film, where a continuity error is a mismatch between scenes. It differs from continuation, which is the act of going on or resuming."
+ },
+ "contradictory": {
+  "mis": [
+   {
+    "w": "The two stories are contradiction.",
+    "r": "The two stories are contradictory.",
+    "why": "After be you need the adjective contradictory."
+   },
+   {
+    "w": "His words are contradictory with his actions.",
+    "r": "His words are contradictory to his actions.",
+    "why": "Contradictory takes to, not with, for the thing it clashes with."
+   }
+  ],
+  "u": "Contradictory describes statements or facts that cannot both be true: contradictory reports. It can also describe a person with opposing views or behavior. It is stronger than different and slightly more logical than conflicting. The related verb is contradict, and the noun is contradiction. A related adjective is self-contradictory."
+ },
+ "converge": {
+  "mis": [
+   {
+    "w": "The roads converge to the town.",
+    "r": "The roads converge on the town.",
+    "why": "Converge takes on for the point of meeting."
+   },
+   {
+    "w": "The two lines are converging each other.",
+    "r": "The two lines are converging.",
+    "why": "Converge is intransitive and takes no direct object."
+   }
+  ],
+  "u": "Converge means to move toward the same point and meet there: roads converge at the station, or fans converge on a stadium. It is also used for ideas, interests and technologies that become similar. In math, a series converges when it approaches a limit. It is intransitive, with the noun convergence. The opposite is diverge."
+ },
+ "coronary": {
+  "mis": [
+   {
+    "w": "He has coronary arteries disease.",
+    "r": "He has coronary artery disease.",
+    "why": "Noun modifiers stay singular: artery, not arteries."
+   },
+   {
+    "w": "He died of a coronal heart disease.",
+    "r": "He died of coronary heart disease.",
+    "why": "Coronal and coronary are different words; the heart disease term uses coronary."
+   }
+  ],
+  "u": "Coronary is mainly a medical adjective for the arteries that feed the heart: coronary artery, coronary bypass. In everyday speech, a coronary can be a noun meaning a heart attack. It is narrower than cardiac, which covers anything about the heart. The word comes from the Latin for crown, since the arteries circle the heart."
+ },
+ "coronation": {
+  "mis": [
+   {
+    "w": "They watched the coronation of the king in the television.",
+    "r": "They watched the coronation of the king on television.",
+    "why": "Use on television, without the."
+   },
+   {
+    "w": "They celebrated her coronate.",
+    "r": "They celebrated her coronation.",
+    "why": "Coronate is a rare verb; the noun needed here is coronation."
+   }
+  ],
+  "u": "A coronation is the ceremony in which a king, queen or emperor is crowned. It is a countable noun: the coronation took place in Westminster Abbey. It marks the formal start of a reign, which may begin earlier. The verb is crown, and you can also use coronation figuratively for a victory that seems certain."
+ },
+ "correlate": {
+  "mis": [
+   {
+    "w": "Sleep correlates to exam scores.",
+    "r": "Sleep correlates with exam scores.",
+    "why": "Correlate usually takes with, not to."
+   },
+   {
+    "w": "The two variables are correlation.",
+    "r": "The two variables are correlated.",
+    "why": "After be you need the participle correlated."
+   }
+  ],
+  "u": "Correlate means that two things change together in a related way: height correlates with weight. It is common in statistics and science, with positive or negative correlation. Correlation does not mean causation; correlate only shows connection. It can be intransitive or transitive, as in researchers correlated the data. The noun is correlation."
+ },
+ "corrode": {
+  "mis": [
+   {
+    "w": "The pipe is corroding by the water.",
+    "r": "The pipe is being corroded by the water.",
+    "why": "Passive needs be plus corroded; the progressive is being corroded."
+   },
+   {
+    "w": "Salt corrosion the metal.",
+    "r": "Salt corrodes the metal.",
+    "why": "Corrosion is the noun; the verb is corrode."
+   }
+  ],
+  "u": "Corrode means to destroy something gradually by a chemical reaction, especially metal damaged by water, salt or acid. It works both ways: acid corrodes pipes, and iron corrodes in damp air. Figuratively, it describes slow damage to trust or morale. It is broader than rust, which applies only to iron. The noun is corrosion."
+ },
+ "cosmonaut": {
+  "mis": [
+   {
+    "w": "He is a cosmonauts.",
+    "r": "He is a cosmonaut.",
+    "why": "Use the singular noun after a."
+   },
+   {
+    "w": "An American cosmonaut walked in space.",
+    "r": "An American astronaut walked in space.",
+    "why": "Cosmonaut usually refers to Russian or Soviet space travelers."
+   }
+  ],
+  "u": "A cosmonaut is a person trained to travel in space, used especially for Russian or Soviet space travelers, as in Yuri Gagarin, the first cosmonaut. For Americans and many others, the word is astronaut, and for Chinese travelers taikonaut is sometimes used. The word comes from Greek for universe sailor. It is countable and neutral."
+ },
+ "countable": {
+  "mis": [
+   {
+    "w": "Water is a countable noun.",
+    "r": "Water is an uncountable noun.",
+    "why": "Water names a substance, so it is uncountable."
+   },
+   {
+    "w": "Advices is countable.",
+    "r": "Advice is uncountable.",
+    "why": "Advice never takes a plural s."
+   }
+  ],
+  "u": "Countable has two main uses. In grammar, a countable noun has a plural and can follow a number: two books. In mathematics, a countable set can be matched with the natural numbers, even if infinite. Learners often mark uncountable nouns like information, advice and furniture as countable. Use a dictionary label, such as C or U, to check."
+ },
+ "credibility": {
+  "mis": [
+   {
+    "w": "The article has no credible.",
+    "r": "The article has no credibility.",
+    "why": "After no you need the noun credibility, not the adjective."
+   },
+   {
+    "w": "He lost his credibilities.",
+    "r": "He lost his credibility.",
+    "why": "Credibility is uncountable and has no plural."
+   }
+  ],
+  "u": "Credibility is the quality of being trusted or believed: a witness with no credibility. It is uncountable, and usually gained, lost or damaged. A credibility gap is a distance between what leaders say and what they do. Do not mix it with credit. Credible is the adjective, and incredible means unbelievable or amazing."
+ },
+ "crystal": {
+  "mis": [
+   {
+    "w": "The water is crystal clearly.",
+    "r": "The water is crystal clear.",
+    "why": "Crystal clear is an adjective phrase, so it has no -ly."
+   },
+   {
+    "w": "Snowflakes are made of crystal.",
+    "r": "Snowflakes are made of crystals.",
+    "why": "As individual pieces, crystals is countable and plural."
+   }
+  ],
+  "u": "A crystal is a solid whose atoms form a regular pattern, such as ice or salt, or a clear, hard mineral like quartz. It can also mean high-quality glass: a crystal vase. It is countable for pieces and uncountable for the glass. Crystal clear means perfectly clear, and a crystal ball is used by fortune tellers."
+ },
+ "cure": {
+  "mis": [
+   {
+    "w": "There is no cure of cancer yet.",
+    "r": "There is no cure for cancer yet.",
+    "why": "Cure takes for the illness."
+   },
+   {
+    "w": "The medicine cured to him.",
+    "r": "The medicine cured him.",
+    "why": "Cure is transitive and takes the patient directly."
+   }
+  ],
+  "u": "Cure is a treatment that ends an illness, or a solution to a problem: a cure for cancer. As a verb it takes the patient or disease as object: the drug cured him, cure the disease. Cure is stronger than treat, which may only ease symptoms. Remedy is gentler and often home-made. It also means to preserve meat or fish."
+ },
+ "curiosity": {
+  "mis": [
+   {
+    "w": "I asked out of curious.",
+    "r": "I asked out of curiosity.",
+    "why": "After of you need the noun curiosity."
+   },
+   {
+    "w": "She has a curiosity for science.",
+    "r": "She has a curiosity about science.",
+    "why": "Curiosity takes about, not for."
+   }
+  ],
+  "u": "Curiosity is a strong desire to know or learn something: out of curiosity. It is uncountable for the trait, and countable when it means an unusual object: the shop is full of curiosities. It is often positive, but can suggest nosiness when it is about private matters. The adjective is curious, and the proverb says curiosity killed the cat."
+ },
+ "cylinder": {
+  "mis": [
+   {
+    "w": "The cylinder is round shape.",
+    "r": "The cylinder has a round shape.",
+    "why": "Use has a round shape or is round; a noun phrase needs a verb like has."
+   },
+   {
+    "w": "I need a four cylinders engine.",
+    "r": "I need a four-cylinder engine.",
+    "why": "In a compound modifier, the noun stays singular with a hyphen."
+   }
+  ],
+  "u": "A cylinder is a solid shape with straight sides and two equal round ends, or an object shaped like that, such as a gas cylinder. In engines, the cylinder is the chamber in which the piston moves; cars are described by their number of cylinders: a six-cylinder engine. The adjective is cylindrical. Tube is hollow and thinner."
+ },
+ "deceiver": {
+  "mis": [
+   {
+    "w": "He is a decieveer.",
+    "r": "He is a deceiver.",
+    "why": "Spelling: after c, write ei, as in deceive and receive."
+   },
+   {
+    "w": "She deceived with her friend.",
+    "r": "She deceived her friend.",
+    "why": "Deceive is transitive and takes the person directly."
+   }
+  ],
+  "u": "A deceiver is a person who tricks others by hiding the truth or lying. It is a strong, slightly literary word, found in religion, fiction and moral writing, such as the great deceiver. Everyday English prefers liar or cheat. The verb is deceive, and the noun is deception. Note the spelling: e before i after c."
+ },
+ "deflection": {
+  "mis": [
+   {
+    "w": "The deflection of the ball make a goal.",
+    "r": "The deflection of the ball led to a goal.",
+    "why": "Deflection is singular, and led to fits the past result."
+   },
+   {
+    "w": "The shot had a deflect.",
+    "r": "The shot had a deflection.",
+    "why": "Deflect is a verb; the noun after a is deflection."
+   }
+  ],
+  "u": "Deflection is a change in the direction of something that hits or passes by an object: the deflection of a ball, of light by gravity. In engineering it is how far a beam bends under load. Figuratively, deflection can describe avoiding a question or blame: his joke was a deflection. The verb is deflect."
+ },
+ "dehumanize": {
+  "mis": [
+   {
+    "w": "They dehumanized to the prisoners.",
+    "r": "They dehumanized the prisoners.",
+    "why": "Dehumanize is transitive and takes its object directly."
+   },
+   {
+    "w": "The work is very dehumanization.",
+    "r": "The work is very dehumanizing.",
+    "why": "Use dehumanizing as an adjective; dehumanization is the noun."
+   }
+  ],
+  "u": "Dehumanize means to take away someone's human qualities, so that they are treated as less than people. It appears in discussions of war, propaganda, prisons and cold workplaces: dehumanize the enemy. The British spelling is dehumanise. The adjective is dehumanizing, the noun dehumanization. It is stronger than treat badly."
+ },
+ "deliberately": {
+  "mis": [
+   {
+    "w": "He did it deliberate.",
+    "r": "He did it deliberately.",
+    "why": "To modify a verb you need the adverb deliberately."
+   },
+   {
+    "w": "He deliberatly broke the rule.",
+    "r": "He deliberately broke the rule.",
+    "why": "Spelling: deliberately keeps the e before ly."
+   }
+  ],
+  "u": "Deliberately means on purpose, not by accident: he deliberately broke the rule. It can also describe slow, careful action: she spoke deliberately. Intentionally is similar and neutral, while deliberately often implies a conscious decision, sometimes with bad motive. The adjective is deliberate, pronounced differently from the verb deliberate."
+ },
+ "deliberation": {
+  "mis": [
+   {
+    "w": "After much deliberate, they agreed.",
+    "r": "After much deliberation, they agreed.",
+    "why": "After much you need the noun deliberation."
+   },
+   {
+    "w": "The jury's deliberations was long.",
+    "r": "The jury's deliberations were long.",
+    "why": "A plural noun needs the plural verb were."
+   }
+  ],
+  "u": "Deliberation is careful thought about a decision, or formal discussion before reaching one: the committee's deliberations. It is uncountable for the process (after much deliberation) and often plural for a jury or group. It can also mean slowness and care in movement. It is more formal than thought, and the verb is deliberate."
+ },
+ "demography": {
+  "mis": [
+   {
+    "w": "The demography of the city are changing.",
+    "r": "The demography of the city is changing.",
+    "why": "Demography is singular and uncountable here."
+   },
+   {
+    "w": "She works as a demography.",
+    "r": "She works as a demographer.",
+    "why": "The person who studies it is a demographer."
+   }
+  ],
+  "u": "Demography is the study of human populations: their size, age, births, deaths and movement. The adjective is demographic, and the noun for the numbers themselves, demographics, is often used in marketing. Demography is the field and demographics the data. It is mostly uncountable, with the expert called a demographer."
+ },
+ "demonstrator": {
+  "mis": [
+   {
+    "w": "Many demonstrator marched.",
+    "r": "Many demonstrators marched.",
+    "why": "Many needs a plural noun."
+   },
+   {
+    "w": "The demonstrators was arrested.",
+    "r": "The demonstrators were arrested.",
+    "why": "A plural subject needs the plural verb were."
+   }
+  ],
+  "u": "A demonstrator is mostly someone who takes part in a public protest: police and demonstrators clashed. A second meaning is a person who shows how a product or experiment works, such as a lab demonstrator. The verb is demonstrate, and in British English a demo is the short form. Protester is more common in news."
+ },
+ "denominator": {
+  "mis": [
+   {
+    "w": "Four is the numerator in three quarters.",
+    "r": "Four is the denominator in three quarters.",
+    "why": "The bottom number is the denominator; the top is the numerator."
+   },
+   {
+    "w": "The denominators of the fraction is four.",
+    "r": "The denominator of the fraction is four.",
+    "why": "A fraction has one denominator, so use singular."
+   }
+  ],
+  "u": "The denominator is the number below the line in a fraction. It tells how many equal parts make up the whole, while the numerator counts the parts taken. Outside maths, common denominator means something shared by different people or things, and lowest common denominator often criticizes content aimed at the least demanding audience."
+ },
+ "deportment": {
+  "mis": [
+   {
+    "w": "She has many deportments.",
+    "r": "She has good deportment.",
+    "why": "Deportment is uncountable."
+   },
+   {
+    "w": "They will deportment him tomorrow.",
+    "r": "They will deport him tomorrow.",
+    "why": "The verb meaning expel is deport; deportment is a noun for behavior."
+   }
+  ],
+  "u": "Deportment is the way a person stands, walks and behaves, especially in a formal or polite way: lessons in deportment. It is slightly old-fashioned and often linked with schools, etiquette or the army. It is uncountable and does not mean deportation, which is forcing someone to leave a country. Posture is only about the body."
+ },
+ "derisive": {
+  "mis": [
+   {
+    "w": "He gave a derision laugh.",
+    "r": "He gave a derisive laugh.",
+    "why": "Before a noun use the adjective derisive."
+   },
+   {
+    "w": "The crowd gave a derisive to the speaker.",
+    "r": "The crowd gave a derisive cheer to the speaker.",
+    "why": "Derisive is an adjective and cannot stand alone as a noun."
+   }
+  ],
+  "u": "Derisive describes behavior that shows contempt by mocking: a derisive laugh, a derisive comment. It is stronger than amused and carries a sneering, unkind tone. The stress is on the second syllable. Related words are derision and the verb deride. Compared with mocking, derisive suggests the person looks down on the target."
+ },
+ "derivative": {
+  "mis": [
+   {
+    "w": "The film is derivative from older movies.",
+    "r": "The film is derivative of older movies.",
+    "why": "Derivative takes of for the source it copies."
+   },
+   {
+    "w": "The idea is derivated from an older story.",
+    "r": "The idea is derived from an older story.",
+    "why": "The verb derive has the past participle derived, not derivated."
+   }
+  ],
+  "u": "As an adjective, derivative is critical: it describes work that copies other work and lacks new ideas. Pattern: derivative of something. It also has a neutral meaning in science, such as a derivative substance. As a noun it means something derived, a financial contract based on another asset, or a calculus term. Context shows which."
+ },
+ "descriptor": {
+  "mis": [
+   {
+    "w": "The descriptor explains what is the level.",
+    "r": "The descriptor explains what the level means.",
+    "why": "In an embedded clause, keep statement order: the level means."
+   },
+   {
+    "w": "It is a descriptive for the job.",
+    "r": "It is a descriptor for the job.",
+    "why": "The noun is descriptor; descriptive is an adjective."
+   }
+  ],
+  "u": "A descriptor is a word, phrase or tag that describes the features of something. It is common in education, where a band descriptor sets out what a learner can do, and in IT, where metadata descriptors label files. It is more technical than description, and the plural is descriptors. Do not confuse it with descriptive, the adjective."
+ },
+ "detection": {
+  "mis": [
+   {
+    "w": "The detect of the fire was fast.",
+    "r": "The detection of the fire was fast.",
+    "why": "Detect is the verb; the noun after the is detection."
+   },
+   {
+    "w": "Early detection of the disease help treatment.",
+    "r": "Early detection of the disease helps treatment.",
+    "why": "The singular subject detection needs a verb with -s."
+   }
+  ],
+  "u": "Detection is the act of noticing or discovering something that is hidden, such as an illness, a crime or a signal: early detection of cancer. It is uncountable and often used in compounds such as smoke detection. To avoid detection means not to be noticed. The verb is detect, the person is a detective, and the device is a detector."
+ },
+ "detonation": {
+  "mis": [
+   {
+    "w": "The detonation of the bomb were loud.",
+    "r": "The detonation of the bomb was loud.",
+    "why": "The subject detonation is singular, so use was."
+   },
+   {
+    "w": "They detonation the bomb safely.",
+    "r": "They detonated the bomb safely.",
+    "why": "Detonate is the verb; detonation is the noun."
+   }
+  ],
+  "u": "Detonation is the moment an explosive blows up, often on purpose: the controlled detonation of an old bomb. It is more technical than explosion, because it stresses the trigger and the sudden chemical or nuclear release. In engines, detonation can mean knocking. The verb is detonate and the device is a detonator."
+ },
+ "deviation": {
+  "mis": [
+   {
+    "w": "There was a deviation to the plan.",
+    "r": "There was a deviation from the plan.",
+    "why": "Deviation takes from, since it means moving away."
+   },
+   {
+    "w": "The deviate was small.",
+    "r": "The deviation was small.",
+    "why": "Deviate is the verb; the noun is deviation."
+   }
+  ],
+  "u": "Deviation is a difference from what is normal, expected or planned: a deviation from the rules. In statistics, standard deviation measures how spread out data is. The pattern is deviation from. It can be neutral or negative, and is more formal than difference. The verb is deviate, and a deviant behavior is unusual."
+ },
+ "dialectical": {
+  "mis": [
+   {
+    "w": "He studied dialectical at university.",
+    "r": "He studied dialectic at university.",
+    "why": "Dialectical is an adjective; the noun for the method is dialectic."
+   },
+   {
+    "w": "They are in dialectical to each other.",
+    "r": "They are in dialectical tension with each other.",
+    "why": "Dialectical is an adjective and needs a noun like tension."
+   }
+  ],
+  "u": "Dialectical describes reasoning that moves forward by comparing opposing ideas to reach a deeper truth, from Socrates to Hegel and Marx. A dialectical relationship is one where two sides shape each other. It is a formal, academic word, mostly found in philosophy and social science. The noun is dialectic, usually uncountable."
+ },
+ "dictate": {
+  "mis": [
+   {
+    "w": "The weather dictates to what we wear.",
+    "r": "The weather dictates what we wear.",
+    "why": "In this meaning, dictate takes its object directly."
+   },
+   {
+    "w": "She dictated me a letter.",
+    "r": "She dictated a letter to me.",
+    "why": "Dictate takes the person with to, not as an indirect object."
+   }
+  ],
+  "u": "Dictate has two main senses. You dictate words aloud for someone to write down or for software to type: dictate a letter. It also means to control or decide: your budget will dictate where you stay. People dictate terms to others, which sounds bossy. As a noun, dictates are orders, as in the dictates of conscience."
+ },
+ "dielectric": {
+  "mis": [
+   {
+    "w": "Copper is a good dielectric.",
+    "r": "Rubber is a good dielectric.",
+    "why": "A dielectric does not conduct electricity; copper does."
+   },
+   {
+    "w": "The dielectrics is a poor conductor.",
+    "r": "A dielectric is a poor conductor.",
+    "why": "Dielectric is a singular countable noun here, so use a and is."
+   }
+  ],
+  "u": "A dielectric is a material that does not conduct electric current well but can be polarized by an electric field, such as glass or plastic. It sits between the plates of a capacitor. As an adjective, dielectric describes this property: dielectric constant. It is a technical word used in physics and engineering."
+ },
+ "dilute": {
+  "mis": [
+   {
+    "w": "Dilute the juice by water.",
+    "r": "Dilute the juice with water.",
+    "why": "Dilute takes with for what you add."
+   },
+   {
+    "w": "Please delute the syrup.",
+    "r": "Please dilute the syrup.",
+    "why": "Spelling: dilute is written with i, not e."
+   }
+  ],
+  "u": "Dilute means to make a liquid weaker by adding water or another liquid: dilute the paint with water. Figuratively, it means to reduce the strength of an idea, effect or share: diluted ownership. As an adjective it describes the result, and the stress differs: dilute solution. Concentrate is the opposite."
+ },
+ "directive": {
+  "mis": [
+   {
+    "w": "The government made a directive.",
+    "r": "The government issued a directive.",
+    "why": "Directives are issued, not made."
+   },
+   {
+    "w": "The directive were sent to all staff.",
+    "r": "The directive was sent to all staff.",
+    "why": "Directive is singular, so use was."
+   }
+  ],
+  "u": "A directive is an official instruction or order from an authority: the company issued a directive on remote work. In the European Union, it is a law that sets goals each member state must reach. It is stronger than a guideline and weaker than a statute. As an adjective, directive means giving instructions."
+ }
+}

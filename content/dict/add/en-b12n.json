@@ -1,0 +1,752 @@
+{
+ "interplanetary": {
+  "mis": [
+   {
+    "w": "The probe made an interplanetary trip between two stars.",
+    "r": "The probe made an interstellar trip between two stars.",
+    "why": "Interplanetary means between planets of one system; between stars you need interstellar."
+   },
+   {
+    "w": "They plan an interplanetary travels to Mars.",
+    "r": "They plan interplanetary travel to Mars.",
+    "why": "Travel is uncountable here, so it takes no plural s or article."
+   }
+  ],
+  "u": "A technical adjective that goes before a noun: interplanetary travel, dust, missions. It describes what lies between or connects planets, usually inside our solar system. Do not confuse it with interstellar (between stars) or planetary (belonging to one planet). It rarely appears after be. You will meet it in science writing, space news and science fiction, seldom in everyday talk."
+ },
+ "interrogator": {
+  "mis": [
+   {
+    "w": "The interrogator asked me politely about my hobbies at the party.",
+    "r": "The person asked me politely about my hobbies at the party.",
+    "why": "Interrogator suggests harsh formal questioning, not friendly chat."
+   },
+   {
+    "w": "He was interrogator by the police for hours.",
+    "r": "He was interrogated by the police for hours.",
+    "why": "The passive needs the verb form interrogated, not the noun interrogator."
+   }
+  ],
+  "u": "An interrogator is someone whose job or role is to press a suspect or prisoner for information, so the word carries pressure and hostility. It belongs to police, military and spy contexts, not to polite questions. The matching verb is interrogate and the noun for the act is interrogation. For a neutral person asking questions, choose interviewer or questioner instead."
+ },
+ "invert": {
+  "mis": [
+   {
+    "w": "She inverted the glass upside down.",
+    "r": "She inverted the glass.",
+    "why": "Invert already means turn upside down, so upside down is redundant."
+   },
+   {
+    "w": "The order was inverse in the new list.",
+    "r": "The order was inverted in the new list.",
+    "why": "Inverse is an adjective or noun; the verb and past participle is inverted."
+   }
+  ],
+  "u": "Invert means to turn something upside down or swap its order or position, and it is more technical than flip. Cooks invert a cake onto a plate, designers invert colours, and grammar books talk about inverted word order. The adjective is inverted and the noun is inversion. Do not mix it with invest. It takes a direct object and usually sounds precise rather than casual."
+ },
+ "judicious": {
+  "mis": [
+   {
+    "w": "She made a judiciary decision about the budget.",
+    "r": "She made a judicious decision about the budget.",
+    "why": "Judicious (wise) is often confused with judicial (of courts) and judiciary (the courts)."
+   },
+   {
+    "w": "He used the money judicious.",
+    "r": "He used the money judiciously.",
+    "why": "To modify a verb you need the adverb judiciously, not the adjective."
+   }
+  ],
+  "u": "Judicious praises good judgment shown in a practical choice, especially about how to use something carefully: judicious use of time, a judicious choice of words. It is formal and mostly appears before a noun. It is not about courts, which is judicial. Compared with wise, it stresses careful weighing of options in a particular decision rather than general wisdom."
+ },
+ "juniper": {
+  "mis": [
+   {
+    "w": "I picked a juniper from the hedge for the sauce.",
+    "r": "I picked some juniper berries from the bush for the sauce.",
+    "why": "The berries are what people cook with; a juniper itself is the shrub."
+   },
+   {
+    "w": "The junipers is growing on the hill.",
+    "r": "The junipers are growing on the hill.",
+    "why": "A plural noun needs a plural verb: are, not is."
+   }
+  ],
+  "u": "Juniper names an evergreen shrub or small tree with needle-like leaves and blue-purple cones that look like berries. It is a countable noun for the plant but often uncountable when it means the wood, oil or flavour. People link it with gin, which gets its taste from juniper berries. Do not swap it with cedar or pine, which are different trees."
+ },
+ "keystroke": {
+  "mis": [
+   {
+    "w": "I typed ten keystroke in one second.",
+    "r": "I typed ten keystrokes in one second.",
+    "why": "Keystroke is countable, so more than one needs the plural -s."
+   },
+   {
+    "w": "Press the keystroke to save.",
+    "r": "Press the key to save.",
+    "why": "You press a key; a keystroke is the act of pressing, not the thing you press."
+   }
+  ],
+  "u": "A keystroke is one press of a key on a keyboard, counted as an event rather than the key itself. It appears in typing speed, security software (a keystroke logger) and shortcuts that save effort. People say it takes a few keystrokes to do something. Use key for the physical button and keystroke for the action."
+ },
+ "laudable": {
+  "mis": [
+   {
+    "w": "It was a laudably goal.",
+    "r": "It was a laudable goal.",
+    "why": "Before a noun you need the adjective laudable, not an adverb."
+   },
+   {
+    "w": "Her efforts were laudatory.",
+    "r": "Her efforts were laudable.",
+    "why": "Laudatory means expressing praise; laudable means deserving praise."
+   }
+  ],
+  "u": "Laudable describes an aim, effort or act that deserves praise, even if the result is not perfect. It is formal and often sets up a contrast: the goal is laudable, but the plan is flawed. Do not confuse it with laudatory, which describes words that praise. It usually modifies abstract nouns such as goal, ambition or intention rather than people."
+ },
+ "leatherback": {
+  "mis": [
+   {
+    "w": "The leatherback are the largest sea turtle.",
+    "r": "The leatherback is the largest sea turtle.",
+    "why": "A singular noun with the takes a singular verb: is, not are."
+   },
+   {
+    "w": "I saw a leatherbacks on the beach.",
+    "r": "I saw a leatherback on the beach.",
+    "why": "After a you need a singular noun, so drop the plural -s."
+   }
+  ],
+  "u": "Leatherback names a very large sea turtle whose back is covered by tough, flexible skin instead of a hard shell. It works as a noun on its own or as a modifier in leatherback turtle. It is the largest living turtle and is often described as endangered. Use it only for this one species; other sea turtles, such as the green turtle, have hard shells."
+ },
+ "legislator": {
+  "mis": [
+   {
+    "w": "The legislators passed the law and he is a legislature.",
+    "r": "The legislators passed the law and he is a legislator.",
+    "why": "A legislature is the body; a legislator is one member of it."
+   },
+   {
+    "w": "A legislator make new laws.",
+    "r": "A legislator makes new laws.",
+    "why": "A singular subject takes the verb ending -s."
+   }
+  ],
+  "u": "A legislator is a person who belongs to a body that makes laws, such as a congress or parliament. It is more formal than lawmaker and often appears in news about votes and bills. Do not mix it with legislature, which is the institution, or legislation, which is the laws. It is neutral and does not say which party the person belongs to."
+ },
+ "legitimate": {
+  "mis": [
+   {
+    "w": "This is a legitimate to ask.",
+    "r": "This is a legitimate question to ask.",
+    "why": "Legitimate is an adjective and needs a noun after it."
+   },
+   {
+    "w": "His claim is legitimately and fair.",
+    "r": "His claim is legitimate and fair.",
+    "why": "After is, use the adjective legitimate, not the adverb."
+   }
+  ],
+  "u": "Legitimate means accepted as lawful, genuine or reasonable. It describes reasons, businesses, concerns and governments, and it often defends something from doubt: a legitimate question. It is wider than legal, since a legitimate complaint need not involve law at all. The opposite is illegitimate, and the verb is legitimize. The last syllable is weak: /-mət/, not /-meɪt/ for the adjective."
+ },
+ "lever": {
+  "mis": [
+   {
+    "w": "She pulled a leaver to start the machine.",
+    "r": "She pulled a lever to start the machine.",
+    "why": "The spelling is lever, with ev, not leaver."
+   },
+   {
+    "w": "The union has no lever on the government.",
+    "r": "The union has no lever over the government.",
+    "why": "Use over, not on, for influence over someone."
+   }
+  ],
+  "u": "A lever is a bar that turns on a fixed point to lift or move a load, and by extension a handle that controls a machine. The figurative sense is a means of influence, as in a lever for change or political levers. It goes with verbs such as pull, push and operate. The related noun leverage names the advantage a lever gives, and lever can also be a verb meaning to move with a bar."
+ },
+ "liable": {
+  "mis": [
+   {
+    "w": "He is liable of the damage.",
+    "r": "He is liable for the damage.",
+    "why": "Liable takes for with the thing you must pay for."
+   },
+   {
+    "w": "It is liable raining this evening.",
+    "r": "It is liable to rain this evening.",
+    "why": "Liable needs to plus a base verb when it means likely."
+   }
+  ],
+  "u": "Liable has two common uses. In law it means legally responsible, usually followed by for: liable for the costs. It also means likely to do or suffer something unwelcome, followed by to plus a verb: liable to flood. Liable is not the same as likely, which can be good news. Do not confuse it with libel, a written false claim."
+ },
+ "liberalism": {
+  "mis": [
+   {
+    "w": "He is a liberalism.",
+    "r": "He is a liberal.",
+    "why": "Liberalism is the belief; the person who holds it is a liberal."
+   },
+   {
+    "w": "Liberalism are popular here.",
+    "r": "Liberalism is popular here.",
+    "why": "Liberalism is an uncountable noun and takes a singular verb."
+   }
+  ],
+  "u": "Liberalism is a political and moral outlook that stresses individual freedom, equal rights and limited state power. Its meaning differs by country: in the United States it often means left-leaning, while in Europe it can mean support for free markets. The word names the doctrine, so a follower is a liberal and the adjective is liberal. It is an uncountable noun."
+ },
+ "lifelong": {
+  "mis": [
+   {
+    "w": "We were friends lifelong.",
+    "r": "We were lifelong friends.",
+    "why": "Lifelong is an adjective and sits before the noun; it is not an adverb."
+   },
+   {
+    "w": "He has a lifelong of experience.",
+    "r": "He has a lifetime of experience.",
+    "why": "Use the noun lifetime after a; lifelong needs a noun after it."
+   }
+  ],
+  "u": "Lifelong describes something that lasts for a whole life: a lifelong friend, lifelong learning, a lifelong fear. It is an adjective that comes before the noun, and it rarely stands alone after be. Lifetime is a close word, but it is usually a noun (in my lifetime) or a modifier for things offered once (a lifetime achievement award). It is warm in tone."
+ },
+ "liver": {
+  "mis": [
+   {
+    "w": "He eats a liver of chicken every day.",
+    "r": "He eats chicken liver every day.",
+    "why": "As food, liver is uncountable and goes after the animal name."
+   },
+   {
+    "w": "My liver hurt after the party.",
+    "r": "My liver hurts after the party.",
+    "why": "A singular subject needs a singular present verb: hurts."
+   }
+  ],
+  "u": "The liver is the large organ that cleans the blood and helps digest fat. Medical English uses it before nouns: liver disease, liver function. As food it is uncountable, as in chicken liver or liver and onions. The plural is livers when you mean several organs. Do not confuse the stress pattern with live as a verb: the noun starts with a short i sound."
+ },
+ "locus": {
+  "mis": [
+   {
+    "w": "There are many locus of power.",
+    "r": "There are many loci of power.",
+    "why": "Locus is Latin; its plural is loci, not locus or locuses in careful writing."
+   },
+   {
+    "w": "The locus for the decision is the board.",
+    "r": "The locus of the decision is the board.",
+    "why": "The usual preposition after locus is of."
+   }
+  ],
+  "u": "Locus is a formal word for the exact point or place where something happens or is centred, as in the locus of control or of power. The plural is loci. It is common in science, law and academic writing, while a news article would just say centre or site. Choose it when you want to stress a precise position."
+ },
+ "logistical": {
+  "mis": [
+   {
+    "w": "The event had many logistical.",
+    "r": "The event had many logistical problems.",
+    "why": "Logistical is an adjective and needs a noun after it."
+   },
+   {
+    "w": "The logistical of the event were hard.",
+    "r": "The logistics of the event were hard.",
+    "why": "Logistical is an adjective; use the noun logistics after the."
+   }
+  ],
+  "u": "Logistical is the adjective for the practical organisation of moving people, goods and supplies: logistical support, a logistical nightmare. It is a close match to logistic, but logistical is the more common form in everyday English. The noun logistics is plural in form and usually takes a singular or plural verb depending on style. It sounds businesslike rather than casual."
+ },
+ "malleable": {
+  "mis": [
+   {
+    "w": "Gold is very malleably.",
+    "r": "Gold is very malleable.",
+    "why": "After is you need the adjective malleable, not an adverb."
+   },
+   {
+    "w": "Gold can be malleable into a thin sheet.",
+    "r": "Gold can be hammered into a thin sheet because it is malleable.",
+    "why": "Malleable is an adjective, not a verb, so it cannot take into."
+   }
+  ],
+  "u": "Malleable describes a material, usually metal, that can be hammered or pressed into shape without breaking. It also applies to people or opinions that are easy to influence: a malleable mind. Ductile is related but means able to be drawn into wire. For people, malleable can sound mildly negative, as if someone has no firm views."
+ },
+ "marble": {
+  "mis": [
+   {
+    "w": "I bought a marble for the kitchen floor.",
+    "r": "I bought some marble for the kitchen floor.",
+    "why": "As a material, marble is uncountable and takes some, not a."
+   },
+   {
+    "w": "The marble is a hard stone, and the children play with marble on the floor.",
+    "r": "The children play with marbles on the floor.",
+    "why": "For the small glass balls the noun is countable, so use the plural marbles."
+   }
+  ],
+  "u": "Marble is a hard, smooth stone used for buildings, floors and statues. In that sense it is uncountable: a floor made of marble. It is also a countable noun for a small glass ball in a children's game, and the idiom lose your marbles means to go mad. Marble often suggests luxury or coldness in descriptions."
+ },
+ "marrow": {
+  "mis": [
+   {
+    "w": "He donated his marrows to save her life.",
+    "r": "He donated bone marrow to save her life.",
+    "why": "Bone marrow is uncountable and has no plural."
+   },
+   {
+    "w": "He needs a marrow transplantation.",
+    "r": "He needs a marrow transplant.",
+    "why": "The usual compound is marrow transplant, not transplantation."
+   }
+  ],
+  "u": "Marrow is the soft tissue inside bones, where blood cells are made. Medical news mentions bone marrow tests and transplants, and the idiom chilled to the marrow means deeply frightened. In British English a marrow is also a large green vegetable like a big courgette. The meaning depends on context. The medical sense is uncountable."
+ },
+ "mascot": {
+  "mis": [
+   {
+    "w": "The mascot of our team is wear a bear suit.",
+    "r": "The mascot of our team wears a bear suit.",
+    "why": "Do not combine is and a base verb; use the present simple wears."
+   },
+   {
+    "w": "The bear is a mascot to the team.",
+    "r": "The bear is the mascot of the team.",
+    "why": "The usual phrase is mascot of a group, with the article the."
+   }
+  ],
+  "u": "A mascot is a person, animal or character chosen to represent a team, school or brand and bring good luck. It is often a costume at sports games, so mascot can mean the performer inside. The preposition is of: the mascot of the club. A mascot is meant to be friendly and fun, unlike a logo, which is just a design."
+ },
+ "maternal": {
+  "mis": [
+   {
+    "w": "She has a maternal to her students.",
+    "r": "She has a maternal attitude toward her students.",
+    "why": "Maternal is an adjective and must come before a noun."
+   },
+   {
+    "w": "My maternal uncle is my father's brother.",
+    "r": "My maternal uncle is my mother's brother.",
+    "why": "Maternal means on the mother's side; paternal means on the father's side."
+   }
+  ],
+  "u": "Maternal means relating to a mother, either her feelings and care (maternal love) or family on her side (maternal grandmother). The father's side is paternal. It is neutral and formal, common in science and health writing, such as maternal health. Motherly is warmer and describes a woman who acts like a mother, even without children."
+ },
+ "mathematical": {
+  "mis": [
+   {
+    "w": "She is very good at mathematical.",
+    "r": "She is very good at mathematics.",
+    "why": "After at you need the noun mathematics; mathematical is an adjective."
+   },
+   {
+    "w": "It is a mathematic problem.",
+    "r": "It is a mathematical problem.",
+    "why": "The adjective ends in -al: mathematical."
+   }
+  ],
+  "u": "Mathematical is the adjective for things connected with mathematics: a mathematical model, formula or proof. It also describes something exact or logical, as in mathematical precision. For the subject, use the noun mathematics (or maths in British English), not this adjective. It is rare to say someone is mathematical; say they are good at maths."
+ },
+ "memoir": {
+  "mis": [
+   {
+    "w": "She is reading a memoire.",
+    "r": "She is reading a memoir.",
+    "why": "The spelling is memoir, with no final e."
+   },
+   {
+    "w": "His memoir are very honest.",
+    "r": "His memoir is very honest.",
+    "why": "A singular subject needs is."
+   }
+  ],
+  "u": "A memoir is a book in which the writer recounts personal experiences, often from one period or theme. It is narrower than an autobiography, which covers a whole life. Memoir in the singular suggests a single work; the plural memoirs is the usual way to refer to a public figure's collected recollections. It usually stresses personal memory over strict fact."
+ },
+ "mercury": {
+  "mis": [
+   {
+    "w": "I bought a mercury at the shop.",
+    "r": "I bought a mercury thermometer at the shop.",
+    "why": "As a metal, mercury is uncountable and needs a noun after it for a product."
+   },
+   {
+    "w": "Mercury is the closest planet to the sun, so it have no moon.",
+    "r": "Mercury is the closest planet to the sun, so it has no moon.",
+    "why": "Third-person singular present of have is has."
+   }
+  ],
+  "u": "Mercury is a heavy silver metal that stays liquid at room temperature, once used in thermometers. It is poisonous, so you hear of mercury poisoning and mercury levels in fish. With a capital letter, Mercury is the planet nearest the sun and the Roman god. The metal sense is uncountable, so do not say a mercury."
+ },
+ "mesmerism": {
+  "mis": [
+   {
+    "w": "She was mesmerism by the music.",
+    "r": "She was mesmerised by the music.",
+    "why": "The state is the verb form mesmerised; mesmerism names the practice."
+   },
+   {
+    "w": "He studied a mesmerism in the museum.",
+    "r": "He studied mesmerism in the museum.",
+    "why": "Mesmerism is uncountable and takes no article."
+   }
+  ],
+  "u": "Mesmerism is an old name for hypnosis, taken from Franz Mesmer, an 18th-century doctor who claimed that an invisible fluid could heal. Today it mostly appears in history or in a figurative sense of spellbound attention. The everyday word is hypnosis. The related verb mesmerise, meaning to hold someone's attention completely, is far more common than the noun."
+ },
+ "metabolite": {
+  "mis": [
+   {
+    "w": "The body breaks the drug into metabolism.",
+    "r": "The body breaks the drug into metabolites.",
+    "why": "Metabolism is the process; metabolites are the substances it produces."
+   },
+   {
+    "w": "The metabolite are measured in blood.",
+    "r": "The metabolites are measured in blood.",
+    "why": "A plural subject needs are and the noun needs plural -s."
+   }
+  ],
+  "u": "A metabolite is a small molecule produced during or used in metabolism, the chemical processes of a living thing. Scientists measure metabolites in blood or urine to study health or drug effects. Primary metabolites are needed for growth; secondary ones, such as many plant compounds, are not. The word is technical and stress falls on the second syllable. Do not confuse it with metabolism."
+ },
+ "metallurgical": {
+  "mis": [
+   {
+    "w": "He studies metallurgical at university.",
+    "r": "He studies metallurgy at university.",
+    "why": "Use the noun metallurgy for the subject, not the adjective."
+   },
+   {
+    "w": "She is a metallurgy engineer.",
+    "r": "She is a metallurgical engineer.",
+    "why": "Before a noun use the adjective metallurgical."
+   }
+  ],
+  "u": "Metallurgical is the technical adjective for metallurgy, the science of extracting metals from ore and studying their properties. It appears in engineering and industry phrases such as a metallurgical engineer, metallurgical coal or metallurgical testing. It is a long, formal word that you will find in specialist writing, not in everyday speech. Do not use it for simple metalwork or crafts."
+ },
+ "metalworker": {
+  "mis": [
+   {
+    "w": "He is a metalwork.",
+    "r": "He is a metalworker.",
+    "why": "A person is a metalworker; metalwork names the craft."
+   },
+   {
+    "w": "The metalworkers is very skilled.",
+    "r": "The metalworkers are very skilled.",
+    "why": "A plural subject needs are."
+   }
+  ],
+  "u": "A metalworker is someone who shapes, cuts or joins metal, from a blacksmith hammering iron to a factory worker using machines. It is a general job word, so use a narrower noun such as welder or blacksmith when you know the trade. History books often mention ancient metalworkers when describing bronze or iron tools. The craft itself is metalwork, and a person who does it is skilled."
+ },
+ "metaphor": {
+  "mis": [
+   {
+    "w": "\"Her smile is like the sun\" is a metaphor.",
+    "r": "\"Her smile is the sun\" is a metaphor.",
+    "why": "A comparison with like is a simile; a metaphor says one thing is another."
+   },
+   {
+    "w": "It is a metaphor of freedom.",
+    "r": "It is a metaphor for freedom.",
+    "why": "Metaphor takes for when it stands for an idea."
+   }
+  ],
+  "u": "A metaphor describes one thing by calling it another, such as time is a thief, without using like or as. It differs from a simile, which uses those words. The usual preposition is for: a metaphor for loss. Writers speak of an extended metaphor that runs through a text, or a mixed metaphor that clashes. Metaphorical is the adjective."
+ },
+ "meticulously": {
+  "mis": [
+   {
+    "w": "He is meticulously about his work.",
+    "r": "He is meticulous about his work.",
+    "why": "After is you need the adjective meticulous; meticulously modifies verbs or adjectives."
+   },
+   {
+    "w": "She meticulous planned the trip.",
+    "r": "She meticulously planned the trip.",
+    "why": "To modify planned you need an adverb ending in -ly."
+   }
+  ],
+  "u": "Meticulously is an adverb meaning with great care for small details: meticulously planned, meticulously clean. It is stronger than carefully and often praises effort, though it can hint at fussiness. It usually comes before a past participle. The adjective is meticulous. Compare painstakingly, which stresses slow, laborious effort more than precision."
+ },
+ "microprocessor": {
+  "mis": [
+   {
+    "w": "The microprocessors is the brain of the PC.",
+    "r": "The microprocessor is the brain of the PC.",
+    "why": "The singular subject matches is; remove the plural -s."
+   },
+   {
+    "w": "A microprocessor stores all your photos.",
+    "r": "A hard drive stores all your photos.",
+    "why": "A microprocessor processes instructions; storage is done by memory or a drive."
+   }
+  ],
+  "u": "A microprocessor is a tiny chip that holds a computer's central processing unit and carries out instructions. It powers phones, laptops and many appliances, and engineers describe it by speed or number of cores. In everyday talk people say processor or CPU. It is not memory; it calculates while memory stores. The word is written as one."
+ },
+ "millennium": {
+  "mis": [
+   {
+    "w": "It happened two millenium ago.",
+    "r": "It happened two millennia ago.",
+    "why": "The plural is millennia, and the spelling has double l and double n."
+   },
+   {
+    "w": "A millennium is a period of one hundred years.",
+    "r": "A millennium is a period of one thousand years.",
+    "why": "One hundred years is a century; a millennium is one thousand."
+   }
+  ],
+  "u": "A millennium is a period of one thousand years, and it also names the point when such a period begins or ends, as at the turn of the millennium. The plural is millennia, and the spelling with double n is a common trap. It sounds grander than a thousand years and appears in history, religion and news. The adjective is millennial."
+ },
+ "millionaire": {
+  "mis": [
+   {
+    "w": "He became a millionaire dollar.",
+    "r": "He became a millionaire.",
+    "why": "Millionaire already includes the money; do not add dollar."
+   },
+   {
+    "w": "She is a millionnaire.",
+    "r": "She is a millionaire.",
+    "why": "Spell it with one n in the middle: millionaire."
+   }
+  ],
+  "u": "A millionaire is a person whose wealth is at least a million in a currency such as dollars or pounds. It is a plain, countable noun, and a billionaire is far richer. Common phrases are a self-made millionaire and become a millionaire. The word does not say how the money was earned, and the currency is often assumed from context. Spell it with one n."
+ },
+ "misappropriation": {
+  "mis": [
+   {
+    "w": "He was accused of misappropriate money.",
+    "r": "He was accused of misappropriating money.",
+    "why": "After a preposition use the -ing form or the noun misappropriation."
+   },
+   {
+    "w": "The misappropriation for funds was found.",
+    "r": "The misappropriation of funds was found.",
+    "why": "The noun takes of before what was taken."
+   }
+  ],
+  "u": "Misappropriation is the dishonest use of money or property that was placed in your care, such as a manager spending company funds on personal needs. It belongs to law, finance and news reports. It is close to embezzlement but more general. The verb is misappropriate and the person is a misappropriator. It is uncountable and followed by of."
+ },
+ "mobility": {
+  "mis": [
+   {
+    "w": "Mobility phones are popular.",
+    "r": "Mobile phones are popular.",
+    "why": "Before a noun use the adjective mobile, not the noun mobility."
+   },
+   {
+    "w": "A mobilities is important for old people.",
+    "r": "Mobility is important for old people.",
+    "why": "Mobility is uncountable and takes no article or plural."
+   }
+  ],
+  "u": "Mobility is the ability to move or be moved easily, either physically (reduced mobility after surgery) or socially (upward social mobility). It is an uncountable noun. In technology it also describes mobile devices. Choose mobility for the general ability and movement for a particular act. The adjective is mobile and the verb is mobilise."
+ },
+ "moderation": {
+  "mis": [
+   {
+    "w": "He drinks in the moderation.",
+    "r": "He drinks in moderation.",
+    "why": "The phrase in moderation takes no article."
+   },
+   {
+    "w": "Everything with moderation is fine.",
+    "r": "Everything in moderation is fine.",
+    "why": "The set phrase uses in, not with."
+   }
+  ],
+  "u": "Moderation is the habit of avoiding extremes, especially in what you eat, drink or say. The fixed phrase in moderation means a small, sensible amount, as in eat sweets in moderation. It is uncountable. In online contexts it also means checking content for rules. Moderation is gentler than self-denial because it allows some enjoyment."
+ },
+ "momentum": {
+  "mis": [
+   {
+    "w": "The campaign gained a momentum.",
+    "r": "The campaign gained momentum.",
+    "why": "Momentum is uncountable here and takes no article."
+   },
+   {
+    "w": "The movement is losing the momentums.",
+    "r": "The movement is losing momentum.",
+    "why": "There is no plural for this sense."
+   }
+  ],
+  "u": "Momentum is the force that keeps something moving or developing; in physics it is mass times velocity. Figuratively, a campaign, team or project gains, builds or loses momentum. It is uncountable and almost always follows those verbs. Impetus is the push that starts a thing, while momentum is the continuing movement once it is going."
+ },
+ "monetary": {
+  "mis": [
+   {
+    "w": "The bank sets the monetary of the country.",
+    "r": "The bank sets the monetary policy of the country.",
+    "why": "Monetary is an adjective and needs a noun after it."
+   },
+   {
+    "w": "This is a monetory value.",
+    "r": "This is a monetary value.",
+    "why": "The spelling is monetary, with a."
+   }
+  ],
+  "u": "Monetary describes anything related to money, especially a country's currency and banking: monetary policy, monetary union. It differs from fiscal, which relates to government taxes and spending. In personal talk, monetary value or monetary reward means measured in money, not in other benefits. It sounds formal and usually appears before the noun."
+ },
+ "monopoly": {
+  "mis": [
+   {
+    "w": "The company has a monopoly in the market of phones.",
+    "r": "The company has a monopoly on the phone market.",
+    "why": "Monopoly takes on (or over) the thing controlled."
+   },
+   {
+    "w": "The firm has monopoly on the market.",
+    "r": "The firm has a monopoly on the market.",
+    "why": "Monopoly is countable here, so it needs a."
+   }
+  ],
+  "u": "A monopoly is complete control of a market, product or activity by one company or group, so buyers have no real choice. Governments often regulate monopolies. Figuratively, you can say nobody has a monopoly on wisdom. Monopoly with a capital M is a board game. Common patterns are have a monopoly on and break a monopoly. It is countable."
+ },
+ "monotony": {
+  "mis": [
+   {
+    "w": "The monotony made me monotonous.",
+    "r": "The monotony made me bored.",
+    "why": "Monotonous describes things, not the person who feels it; use bored."
+   },
+   {
+    "w": "I want to break the monotonous of my job.",
+    "r": "I want to break the monotony of my job.",
+    "why": "After the, use the noun monotony, not the adjective."
+   }
+  ],
+  "u": "Monotony is the dull, tiring feeling caused by sameness and repetition, as in the monotony of office work. It is uncountable and often follows break or relieve: a trip to break the monotony. The adjective is monotonous and the adverb monotonously. Monotony describes the situation, while bored describes the person feeling it."
+ },
+ "morality": {
+  "mis": [
+   {
+    "w": "He has a strong moral.",
+    "r": "He has a strong sense of morality.",
+    "why": "As a noun, moral means a lesson of a story; for principles use morality or morals."
+   },
+   {
+    "w": "Their moralities is different.",
+    "r": "Their moralities are different.",
+    "why": "A plural noun needs are, and it is countable when comparing systems."
+   }
+  ],
+  "u": "Morality means beliefs or standards about right and wrong behaviour, whether personal or shared by a society. It can be uncountable (public morality) or countable when comparing systems (different moralities). Ethics is more formal and often professional, as in medical ethics. Morality questions are often discussed in religion, law and philosophy. The adjective is moral."
+ },
+ "morphological": {
+  "mis": [
+   {
+    "w": "She studies the morphological of words.",
+    "r": "She studies the morphology of words.",
+    "why": "Use the noun morphology after the; morphological is an adjective."
+   },
+   {
+    "w": "This is a morphology change.",
+    "r": "This is a morphological change.",
+    "why": "Before a noun, use the adjective."
+   }
+  ],
+  "u": "Morphological is the adjective for morphology, the study of form and structure. In linguistics it concerns how words are built from stems, prefixes and endings; in biology it concerns the shape of organisms. It appears before nouns such as analysis, change or variation. It is technical and rare outside academic writing."
+ },
+ "morphology": {
+  "mis": [
+   {
+    "w": "Morphology are the study of words.",
+    "r": "Morphology is the study of words.",
+    "why": "It names a field and takes a singular verb."
+   },
+   {
+    "w": "The morphology of the word are simple.",
+    "r": "The morphology of the word is simple.",
+    "why": "The subject morphology is singular, so use is."
+   }
+  ],
+  "u": "Morphology is the study of form and structure: in linguistics, how words are built from parts; in biology, the shape and structure of organisms. It is uncountable and usually takes of before the thing studied. Do not mix it with morphological, the adjective, or with phonology, which studies sounds. You will mostly hear it in lectures and academic articles."
+ },
+ "mortality": {
+  "mis": [
+   {
+    "w": "The mortality of many people died last year.",
+    "r": "Mortality was high last year.",
+    "why": "Mortality is a rate or state, not a number of people."
+   },
+   {
+    "w": "Mortality rates is falling.",
+    "r": "Mortality rates are falling.",
+    "why": "A plural noun needs are."
+   }
+  ],
+  "u": "Mortality has two meanings. In statistics it means the number or rate of deaths in a group or period: child mortality, a mortality rate. It also means being human and therefore bound to die, as in confront your own mortality. It is uncountable. The adjective is mortal, and the opposite of mortality is immortality."
+ },
+ "motionless": {
+  "mis": [
+   {
+    "w": "The motionless of the lake was beautiful.",
+    "r": "The stillness of the lake was beautiful.",
+    "why": "Motionless is an adjective; the noun is stillness."
+   },
+   {
+    "w": "She was motionless of fear.",
+    "r": "She was motionless with fear.",
+    "why": "Use with, not of, to give the cause of being unable to move."
+   }
+  ],
+  "u": "Motionless means not moving at all, often with a hint of tension, fear or calm: he stood motionless. It follows verbs like stand, lie, sit and remain. It is more dramatic than still. A motionless object is stopped, while stationary is used mostly for vehicles. The adverb is rare; people use the adjective after the verb."
+ },
+ "motorway": {
+  "mis": [
+   {
+    "w": "I drove on the motorway in the US.",
+    "r": "I drove on the freeway in the US.",
+    "why": "Motorway is British; Americans say freeway or highway."
+   },
+   {
+    "w": "We drove in the motorway for an hour.",
+    "r": "We drove on the motorway for an hour.",
+    "why": "With roads, use on, not in."
+   }
+  ],
+  "u": "Motorway is the British word for a wide road built for fast long-distance traffic, with separate lanes and no direct side access. Americans say freeway or highway, and in some countries expressway. People drive on a motorway and join or leave it at a junction. It often appears with M and a number, such as the M25."
+ },
+ "multiplier": {
+  "mis": [
+   {
+    "w": "Multiplier is the act of multiplying.",
+    "r": "Multiplication is the act of multiplying.",
+    "why": "Multiplier names the number that multiplies, not the act."
+   },
+   {
+    "w": "The multipliers effect is large.",
+    "r": "The multiplier effect is large.",
+    "why": "In a noun compound the first noun stays singular."
+   }
+  ],
+  "u": "A multiplier is a number by which another number is multiplied, and in economics it names the effect where one change causes a larger total change, the multiplier effect. In games it is a bonus that increases points. In compounds the noun is singular, as in multiplier effect. The act is multiplication and the verb is multiply."
+ },
+ "multiply": {
+  "mis": [
+   {
+    "w": "Multiply 5 with 3.",
+    "r": "Multiply 5 by 3.",
+    "why": "Use by after multiply, not with."
+   },
+   {
+    "w": "Bacteria are multiplicating fast.",
+    "r": "Bacteria are multiplying fast.",
+    "why": "The verb is multiply, so the -ing form is multiplying."
+   }
+  ],
+  "u": "Multiply has two main senses. In maths, you multiply one number by another: multiply six by four. In general English it means to increase greatly in number, as when bacteria or problems multiply, or to breed. It can take an object or stand alone. The related nouns are multiplication and multiplier."
+ },
+ "mutability": {
+  "mis": [
+   {
+    "w": "The mutability are obvious.",
+    "r": "The mutability is obvious.",
+    "why": "Mutability is uncountable and takes a singular verb."
+   },
+   {
+    "w": "He wrote about the mutable of time.",
+    "r": "He wrote about the mutability of time.",
+    "why": "After the, use the noun mutability, not the adjective mutable."
+   }
+  ],
+  "u": "Mutability is the quality of being able to change, often used in literary or philosophical writing about time, fortune or life, and in programming for data that can be altered. It is uncountable and usually followed by of. The adjective is mutable, and the opposite is immutability. It sounds formal; in plain talk you would say changeability or that something can change."
+ }
+}
