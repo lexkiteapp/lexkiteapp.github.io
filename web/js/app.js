@@ -354,7 +354,6 @@ App.frPx = { en: 'cpack/fr/px-en.js', vi: 'cpack/fr/px-vi.js', es: 'cpack/fr/px-
     streak: ['streak', 'ret'],
     style: 'quick',
     task1: 'writing',
-    tests: 'testsv2',
     tlprep: 'tlpick',
     toefl: ['listening', 'toefl'],
     'toefl-p': ['listening', 'toefl'],

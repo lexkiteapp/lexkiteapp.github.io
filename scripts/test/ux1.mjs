@@ -254,10 +254,6 @@ await go('#/me', '.me-head, .v2-me');
 ok($('#bnav a[data-tab="me"]').getAttribute('aria-current') === 'page', 'tab Tôi đang chọn');
 const me = new Set($$('#view a[href^="#/"]').filter(a => !a.closest('.v2 > header')).map(a => a.getAttribute('href')));
 const tabH = new Set(tabs.map(a => a.getAttribute('href')));
-// Tab Thi thử (Stitch v2 "tests", web/js/tests-hub.js): chip kỳ thi, thẻ sẵn sàng, thi thử đầy đủ, kiểm tra nhanh, đề khác, lịch sử điểm – đủ lối vào của bản cũ
-await go('#/tests', '.v2-tests'); const exSel = $$('.v2-tests [data-exam-set][aria-selected="true"]'); ok($$('.v2-tests [data-exam-set]').length === 5 && exSel.length === 1 && exSel[0].dataset.examSet === w.App.exam(), 'Thi thử (v2): 5 chip kỳ thi, chip đang chọn = kỳ thi hiện tại');
-ok($('.v2-tests [data-href="' + ({ ielts: '#/mock', ieltsgt: '#/mock', toeic: '#/toeic', toefl: '#/toefl', general: '#/cambridge' })[w.App.exam()] + '"]') && $('.v2-tests [data-href="#/placement"]') && $('.v2-tests [data-href="#/stats"]') && (!/^ielts/.test(w.App.exam()) || ($('.v2-tests a[href="#/cbt"]') && $('.v2-tests a[href="#/listening"]'))), 'Thi thử (v2): thi thử đầy đủ, kiểm tra nhanh, lịch sử (+ CBT, Listening 40 câu cho IELTS) đều có lối vào');
-ok($('.v2-tests [role=progressbar]') && $$('.v2-tests h1').length === 1 && $$('.v2-tests button, .v2-tests a').every(b => b.textContent.trim() || b.getAttribute('aria-label')), 'Thi thử (v2): thanh sẵn sàng, 1 h1, mọi nút có nhãn');
 const tabHubs = new Set(); for (const r of ['vocab', 'skills', 'tests']) { await go('#/' + r, '.hub-grid, .hub-hero, [class*="v2-hub"], .v2-skills'); $$('#view a[href^="#/"]').forEach(a => tabHubs.add(a.getAttribute('href').replace('?hub=1', ''))); }
 const lost = OLD.filter(h => !hub.has(h) && !me.has(h) && !tabH.has(h) && !tabHubs.has(h));
 ok(OLD.length >= 20 && !lost.length, `không cắt: ${OLD.length} lối vào cũ đều tới được qua 5 tab (Từ vựng, Kỹ năng, Thi) / Luyện / Tôi` + (lost.length ? ' – thiếu: ' + lost.join(' ') : ''));

@@ -26,10 +26,10 @@
   {"id":"day-lesson","area":"app","name":"Buổi học theo ngày","routes":["day"],"status":"stitch","stitch":["ef162f57","e30cad6c"],"gate":"diff:day","batch":"-"},
 
   {"id":"hub-vocab","area":"app","name":"Hub Từ vựng","routes":["vocab"],"status":"stitch","stitch":["66a8a4f8","95826e15"],"gate":"diff:vocab-hub","batch":"-"},
-  {"id":"hub-skills","area":"app","name":"Hub Kỹ năng","routes":["skills","skill"],"status":"stitch","stitch":["6c30fd9f","bd1af8e9"],"gate":"diff:skills","batch":"-","note":"khuôn v2 skills (bản sao Practice) + bind/skills.json; ref v3 hub-skills chưa đổi sang"},
-  {"id":"hub-tests","area":"app","name":"Hub Thi thử","routes":["tests"],"status":"stitch","stitch":["39a612e2","d6518e5f"],"gate":"diff:tests","batch":"-","note":"ref v3 hub-tests → brand/stitch/v2/tests-*.html (hex ngoài token đổi sang token), bind/tests.json, web/js/tests-hub.js"},
-  {"id":"library","area":"app","name":"Thư viện + chủ đề","routes":["library","topic"],"status":"stitch","stitch":["912dd5e3","8a6bfda4"],"gate":"diff:library","batch":"-","note":"chủ đề #/topic có cổng riêng diff:topic (a2f79107 / dd663e2d)"},
-  {"id":"deck","area":"app","name":"Bộ thẻ của tôi (+Anki)","routes":["deck"],"status":"stitch","stitch":["fb36db6b","b70c4134"],"gate":"diff:deck","batch":"-"},
+  {"id":"hub-skills","area":"app","name":"Hub Kỹ năng","routes":["skills","skill"],"status":"ref","batch":"A2","stitch":["cb5fe88d","de674fc1"],"ref":"brand/stitch/v3/app/hub-skills"},
+  {"id":"hub-tests","area":"app","name":"Hub Thi thử","routes":["tests"],"status":"ref","batch":"A2","stitch":["02960404","affaf6ce"],"ref":"brand/stitch/v3/app/hub-tests"},
+  {"id":"library","area":"app","name":"Thư viện + chủ đề","routes":["library","topic"],"status":"ref","batch":"A2","stitch":["d8865208","7864dd4c"],"ref":"brand/stitch/v3/app/library"},
+  {"id":"deck","area":"app","name":"Bộ thẻ của tôi (+Anki)","routes":["deck"],"status":"ref","batch":"A2","stitch":["76fb6f7f","9fce8c3d"],"ref":"brand/stitch/v3/app/deck"},
 
   {"id":"dict","area":"app","name":"Từ điển: đầu trang + ô tìm + Gần đây + Khám phá nhanh (thẻ mục từ/lưu ngữ cảnh còn khung cũ)","routes":["dict"],"status":"stitch","stitch":["dict-light","dict-dark"],"gate":"diff:dict","batch":"-","note":"đợt 2 port thẻ mục từ + hình thái + không thấy theo dict-entry-layout"},
   {"id":"phrases","area":"app","name":"Cụm từ / mẫu câu","routes":["phrases","model","models"],"status":"ref","batch":"A3","refs":{"phrases":["34796f81","095cb931"]}},

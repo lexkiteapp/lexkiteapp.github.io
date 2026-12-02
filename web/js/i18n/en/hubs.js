@@ -1,8 +1,6 @@
 /* English UI strings – web/js/hubs.js (5 main sections, exam picker, hub pages, breadcrumbs) */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D.en = Object.assign(D.en || {}, {
 "Gói học": "Learning tracks",
-"Cần thêm {n}": "{n} to go",
-"Tập trung vào {s} để rút ngắn khoảng cách tới mục tiêu.": "Focus on {s} to close the gap to your target.",
 "Đổi gói hoặc học nhiều gói cùng lúc": "Switch tracks or follow several at once",
 'Hôm nay': 'Today',
 'Kỹ năng': 'Skills',
