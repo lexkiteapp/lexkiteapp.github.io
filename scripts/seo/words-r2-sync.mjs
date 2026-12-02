@@ -24,7 +24,8 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   console.log(`words-r2-sync: ${all.length} trang, ${todo.length} đổi/mới${DRY ? ' (dry)' : ''}`);
   if (DRY) process.exit(0);
   let i = 0, err = 0; const q = [...todo];
-  await Promise.all(Array.from({ length: 16 }, async () => { for (let x; (x = q.shift());) { try { await r2Put(cfg, x.key, x.b, 'text/html; charset=utf-8'); man[x.key] = x.h; } catch (e) { err++; console.error('✗', x.key, e.message); } i++; } }));
+  const save = () => r2Put(cfg, MANIFEST, Buffer.from(JSON.stringify(man)), 'application/json'); // điểm lưu sổ giữa chừng: lượt bị huỷ/hết giờ không mất tiến độ (lô lớn như bật ngôn ngữ mới)
+  await Promise.all(Array.from({ length: 48 }, async () => { for (let x; (x = q.shift());) { try { await r2Put(cfg, x.key, x.b, 'text/html; charset=utf-8'); man[x.key] = x.h; } catch (e) { err++; console.error('✗', x.key, e.message); } if (++i % 500 === 0) { console.log(`… ${i}/${todo.length}`); try { await save(); } catch (e) { /* lần sau */ } } } }));
   await r2Put(cfg, MANIFEST, Buffer.from(JSON.stringify(man)), 'application/json'); // sổ ghi cả khi có lỗi lẻ → lượt sau chỉ đẩy lại phần thiếu
   const ks = all.map(x => x.key), probe = [ks[0], ks[ks.length >> 1], ks.at(-1)];
   for (const k of probe) { const g = await r2Get(cfg, k), h = all.find(x => x.key === k).h; if (!g || sha256hex(g) !== h) { console.error(`✗ mẫu đọc lại lệch: ${k}`); err++; } }

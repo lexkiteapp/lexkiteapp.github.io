@@ -1,0 +1,230 @@
+{
+  "v": 1,
+  "tl": "ko",
+  "variant": "ko-KR",
+  "status": "reviewed",
+  "source": {
+    "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 ko_full",
+    "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/ko/ko_full.txt",
+    "license": "CC BY-SA 4.0 (dữ liệu) – chỉ dùng thứ hạng để chọn từ; ghi công trong spec"
+  },
+  "words": [
+    {
+      "word": "백",
+      "pos": "num",
+      "pron": "백",
+      "romaja": "baek",
+      "topik": 1,
+      "hanja": "百",
+      "ipa": "pɛk̚",
+      "gl": {
+        "vi": "trăm",
+        "en": "hundred",
+        "es": "cien",
+        "pt": "cem",
+        "fr": "cent",
+        "de": "hundert",
+        "id": "seratus",
+        "th": "หนึ่งร้อย",
+        "zh": "百",
+        "ja": "百",
+        "ko": "백",
+        "hi": "सौ",
+        "ar": "مائة",
+        "ru": "сто",
+        "tr": "yüz"
+      },
+      "ex": {
+        "ko": "백 명이 모였어요.",
+        "en": "One hundred people gathered."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "spot": true
+      },
+      "rank": 3724
+    },
+    {
+      "word": "지하",
+      "pos": "n",
+      "pron": "지하",
+      "romaja": "jiha",
+      "topik": 2,
+      "hanja": "地下",
+      "ipa": "tɕiha",
+      "gl": {
+        "vi": "dưới lòng đất; tầng hầm",
+        "en": "underground",
+        "es": "subterráneo",
+        "pt": "subterrâneo",
+        "fr": "souterrain",
+        "de": "unterirdisch",
+        "id": "bawah tanah",
+        "th": "ใต้ดิน",
+        "zh": "地下",
+        "ja": "地下",
+        "ko": "지하",
+        "hi": "भूमिगत",
+        "ar": "تحت الأرض",
+        "ru": "подземный",
+        "tr": "yer altı"
+      },
+      "ex": {
+        "ko": "지하에 주차장이 있어요.",
+        "en": "There is a parking lot underground."
+      },
+      "rank": 6285,
+      "qa": {
+        "gen": "@cf/openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "fixed": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "word": "옆",
+      "pos": "n",
+      "pron": "엽",
+      "romaja": "yeop",
+      "topik": 2,
+      "hanja": "側",
+      "ipa": "jʌp̚",
+      "gl": {
+        "vi": "bên cạnh",
+        "en": "side",
+        "es": "lado",
+        "pt": "lado",
+        "fr": "côté",
+        "de": "Seite",
+        "id": "sisi",
+        "th": "ด้านข้าง",
+        "zh": "旁边",
+        "ja": "横",
+        "ko": "옆",
+        "hi": "पार्श्व",
+        "ar": "جانب",
+        "ru": "бок",
+        "tr": "yan"
+      },
+      "ex": {
+        "ko": "책상 옆에 의자가 있어요.",
+        "en": "There is a chair next to the desk."
+      },
+      "rank": 6665,
+      "qa": {
+        "gen": "@cf/openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "fixed": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "word": "폭풍",
+      "pos": "n",
+      "pron": "폭풍",
+      "romaja": "pokpung",
+      "topik": 3,
+      "hanja": "暴風",
+      "ipa": "pʰok̚pʰuŋ",
+      "gl": {
+        "en": "storm",
+        "es": "tormenta",
+        "pt": "tempestade",
+        "fr": "tempête",
+        "de": "Sturm",
+        "vi": "bão",
+        "id": "badai",
+        "th": "พายุ",
+        "zh": "暴风",
+        "ja": "嵐",
+        "ko": "폭풍",
+        "hi": "तूफ़ान",
+        "ar": "عاصفة",
+        "ru": "буря",
+        "tr": "fırtına"
+      },
+      "ex": {
+        "ko": "오늘은 폭풍이 와요.",
+        "en": "A storm is coming today."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+          "qwen/qwen3.8-27b"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 8259
+    },
+    {
+      "word": "덩치",
+      "pos": "n",
+      "pron": "덩치",
+      "romaja": "deongchi",
+      "topik": 4,
+      "ipa": "tʌŋtɕʰi",
+      "gl": {
+        "en": "size, build",
+        "es": "tamaño",
+        "pt": "tamanho",
+        "fr": "taille",
+        "de": "Statur",
+        "vi": "thể hình",
+        "id": "bentuk tubuh",
+        "th": "รูปร่าง",
+        "zh": "体格",
+        "ja": "体格",
+        "ko": "덩치",
+        "hi": "शारीरिक आकार",
+        "ar": "قامة",
+        "ru": "телосложение",
+        "tr": "vücut ölçüsü"
+      },
+      "ex": {
+        "ko": "그는 큰 덩치를 가졌어요.",
+        "en": "He has a big build."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+          "qwen/qwen3.8-27b"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 8349
+    }
+  ]
+}

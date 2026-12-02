@@ -741,14 +741,14 @@
   },
   "target:ko": {
    "name": "Đích ko",
-   "score": 80.2,
-   "coverage": 80.2,
+   "score": 81.6,
+   "coverage": 81.6,
    "pass": 100,
    "errors": 0,
    "parts": [
     {
      "k": "từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4)",
-     "have": 1261,
+     "have": 1382,
      "std": 3000,
      "w": 30,
      "future": true
@@ -799,14 +799,14 @@
   },
   "target:pt": {
    "name": "Đích pt",
-   "score": 76.1,
-   "coverage": 76.1,
+   "score": 96.5,
+   "coverage": 96.5,
    "pass": 100,
    "errors": 0,
    "parts": [
     {
      "k": "từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4)",
-     "have": 898,
+     "have": 2689,
      "std": 3000,
      "w": 30,
      "future": true
@@ -857,7 +857,7 @@
   },
   "target": {
    "name": "Ngôn ngữ đích",
-   "score": 91.3,
+   "score": 95.6,
    "coverage": 0,
    "pass": 100,
    "errors": 0,

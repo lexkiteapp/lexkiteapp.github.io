@@ -260,7 +260,6 @@
     ['stall', '/stɔːl/', 'n', 'quầy hàng', 'a table or small shop in a market', 'She runs a fruit stall at the market.', 'market stall|food stall|set up a stall', 'booth|stand', 'B2', ''],
     ['lure', '/lʊə/', 'n', 'mồi nhử', 'something that attracts people', 'The retailer used heavy discounts to lure shoppers away from its competitors.', 'the lure of|lure of money|a lure for tourists', 'bait|attraction|temptation', 'B1', '', '/lʊr/'],
     ['populist', '/ˈpɒpjʊlɪst/', 'n', 'người theo chủ nghĩa dân túy', 'a politician who claims to represent ordinary people against the elite', 'Populist parties have gained support in several countries.', 'a populist leader|populist party|right-wing populist', 'demagogue', 'B1', '', '/ˈpɑːpjələst/'],
-    ['contemplate', '/ˈkɒntəmˌpleɪt/', 'v', 'cân nhắc; ngẫm nghĩ; suy ngẫm', 'to think carefully about something, especially a possible future action', 'The company is contemplating a move to Singapore.', '', '', 'C1', '', '/ˈkɑːntəmpleɪt/'],
     ['raid', '/reɪd/', 'n', 'cuộc khám xét đột xuất', 'a sudden visit by police or officials to search a place', 'Tax officials carried out a raid on the company\'s offices.', 'police raid|dawn raid|air raid', 'attack|search', 'C1', ''],
     ['liquidate', '/ˈlɪkwɪdeɪt/', 'v', 'thanh lý', 'to close a business and sell everything it owns in order to pay its debts', 'The firm was forced to liquidate after it lost its biggest client.', 'liquidate a company|liquidate assets|liquidate stock', 'pay off', 'B1', ''],
     ['debenture', '/dɪˈbentjʊə/', 'n', 'trái phiếu không bảo đảm', 'a long-term loan to a company that pays fixed interest', 'The company issued debentures to raise capital for its new factory.', 'issue debentures|debenture holder|secured debenture', '', 'B1', '', '/dəˈbentʃər/'],
@@ -307,9 +306,9 @@
     ['tort', '/tɔːt/', 'n', 'sai phạm dân sự', 'a wrong act, other than breaking a contract, for which a person can be sued', 'Negligence is the most common type of tort.', 'law of tort|a tort claim|tort liability', 'civil wrong', 'B1', '', '/tɔːrt/'],
     ['constituency', '/kənˈstɪtʃuənsi/', 'n', 'khu vực bầu cử', 'an area whose voters elect a representative', 'The politician met business owners in her constituency.', 'local constituency|constituency office|marginal constituency', 'district|electorate', 'C1', ''],
     ['explosion', '/ɪkˈspləʊʒən/', 'n', 'sự bùng nổ', 'a sudden large increase; also a violent burst', 'There has been an explosion in online shopping.', 'a huge explosion|population explosion|bomb explosion', 'blast|bang|detonation', 'B1', '', '/ɪkˈsploʊʒn/'],
+    ['remarkably', '/rɪˈmɑːkəbli/', 'adv', 'đáng chú ý', 'in a surprising or unusual way', 'Sales held up remarkably well during the crisis.', 'remarkably well|remarkably similar|remarkably easy', 'strikingly|notably|unusually', 'B1', '', '/rɪˈmɑːrkəbli/'],
   ], 'bsl');
   add('bsl4', 'BSL 301–400', '💼', 'Business Service List: từ vựng công việc, văn phòng, kinh doanh hay gặp trong TOEIC', [
-    ['remarkably', '/rɪˈmɑːkəbli/', 'adv', 'đáng chú ý', 'in a surprising or unusual way', 'Sales held up remarkably well during the crisis.', 'remarkably well|remarkably similar|remarkably easy', 'strikingly|notably|unusually', 'B1', '', '/rɪˈmɑːrkəbli/'],
     ['spark', '/spɑːk/', 'n', 'yếu tố khơi mào', 'something that causes an activity to start', 'The announcement sparked a rise in share prices.', 'a spark of|spark off|a spark of hope', 'trigger|catalyst', 'B1', '', '/spɑːrk/'],
     ['competitiveness', '/kəmˈpetɪtɪvnəs/', 'n', 'khả năng cạnh tranh', 'the ability to compete successfully', 'Lower production costs improved the company\'s competitiveness in international markets.', 'improve competitiveness|international competitiveness|competitiveness of', 'fight', 'B1', '', '/kəmˈpetɪtɪvnɪs/'],
     ['copper', '/ˈkɒpə/', 'n', 'đồng', 'a reddish-brown metal used for wires and pipes', 'Copper prices rose sharply this year because of strong demand from electric car makers.', 'copper wire|copper pipe|copper mine', '', 'C1', '', '/ˈkɑːpər/'],
@@ -409,9 +408,9 @@
     ['accusation', '/ˌækjʊˈzeɪʃ(ə)n/', 'n', 'lời buộc tội', 'a statement saying that someone has done something wrong', 'The company rejected the accusation of unfair pricing.', 'false accusation|make an accusation|accusation of', 'allegation|charge', 'C1', '', '/ˌækjəˈzeɪʃn/'],
     ['entrepreneurial', '/ˌɒntrəprəˈnɜːriəl/', 'adj', 'có tinh thần kinh doanh', 'showing the qualities needed to start and run a business', 'She has a strong entrepreneurial spirit and started her first business at twenty.', 'entrepreneurial spirit|entrepreneurial skills|entrepreneurial culture', 'enterprising|business-minded', 'B1', '', '/ˌɑːntrəprəˈnɜːriəl/'],
     ['precious', '/ˈpreʃəs/', 'adj', 'quý giá', 'very valuable or important', 'Time is precious, so let\'s start the meeting.', 'precious metal|precious stones|precious time', 'valuable|treasured|prized|priceless', 'B2', ''],
+    ['regain', '/riːˈɡeɪn/', 'v', 'lấy lại', 'to get back something that was lost', 'The company regained its position as market leader.', 'regain control|regain consciousness|regain strength', 'recover|retrieve', 'C1', '', '/rɪˈɡeɪn/'],
   ], 'bsl');
   add('bsl5', 'BSL 401–500', '💼', 'Business Service List: từ vựng công việc, văn phòng, kinh doanh hay gặp trong TOEIC', [
-    ['regain', '/riːˈɡeɪn/', 'v', 'lấy lại', 'to get back something that was lost', 'The company regained its position as market leader.', 'regain control|regain consciousness|regain strength', 'recover|retrieve', 'C1', '', '/rɪˈɡeɪn/'],
     ['restrictive', '/rɪˈstrɪktɪv/', 'adj', 'hạn chế', 'limiting what people can do', 'The bank\'s lending rules are very restrictive for people who are self-employed.', 'restrictive measures|restrictive rules|restrictive covenant', 'limiting|strict|confining', 'B1', ''],
     ['deed', '/diːd/', 'n', 'chứng thư', 'a legal document showing who owns a property', 'Keep the property deed in a safe place.', 'title deed|sign the deed|property deed', 'title', 'C1', ''],
     ['horror', '/ˈhɒrə/', 'n', 'sự kinh hoàng', 'a feeling of great shock and fear', 'To our horror, the files had been deleted.', 'horror film|in horror|to my horror', 'terror|fear|dread', 'B1', '', '/ˈhɔːrər/'],
@@ -511,9 +510,9 @@
     ['void', '/vɔɪd/', 'adj', 'vô hiệu', 'having no legal force', 'The contract was declared void because one of the signatures was missing.', 'null and void|declare void|void contract', 'null', 'B1', ''],
     ['deliberate', '/dɪˈlɪb(ə)rət/', 'adj', 'có chủ ý', 'done on purpose', 'It was a deliberate decision to keep prices low.', 'a deliberate attempt|deliberate act|deliberate mistake', 'intentional|planned|calculated', 'B2', '', '/dɪˈlɪbərət/'],
     ['blast', '/blɑːst/', 'n', 'vụ nổ', 'a strong explosion; also a powerful rush of air', 'The marketing team had a blast at the conference.', 'bomb blast|blast of cold air|powerful blast', 'gust', 'C1', '', '/blæst/'],
-  ], 'bsl');
-  add('bsl6', 'BSL 501–542', '💼', 'Business Service List: từ vựng công việc, văn phòng, kinh doanh hay gặp trong TOEIC', [
     ['alas', '/əˈlæs/', 'adv', 'than ôi', 'used to express sadness or regret (old-fashioned)', 'We hoped to win the contract, but alas, the client chose another supplier.', 'alas, too late|alas, it is true|alas for the lost', 'unfortunately', 'B1', ''],
+  ], 'bsl');
+  add('bsl6', 'BSL 501–541', '💼', 'Business Service List: từ vựng công việc, văn phòng, kinh doanh hay gặp trong TOEIC', [
     ['impair', '/ɪmˈpeə/', 'v', 'làm suy yếu', 'to damage or weaken something', 'Lack of sleep can seriously impair your judgment when making important decisions.', 'impair judgment|impair vision|severely impaired', 'damage|weaken|harm', 'B1', '', '/ɪmˈper/'],
     ['testify', '/ˈtestɪfaɪ/', 'v', 'làm chứng', 'to give evidence in court', 'The manager was asked to testify in court.', 'testify in court|testify against|testify under oath', 'give evidence|bear witness', 'C1', '', '/ˈtestəfaɪ/'],
     ['prod', '/prɒd/', 'v', 'thúc giục', 'to encourage someone to do something', 'The new rules prodded companies to cut emissions.', 'prod gently|prod someone into|prod a fire', 'nudge|urge|poke', 'B1', '', '/prɑːd/'],

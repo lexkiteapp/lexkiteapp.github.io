@@ -34,7 +34,7 @@ async function check(w) {
   if (w.pos !== 'n') return {};
   const g = new Set(mine.flatMap(e => [...genderOf(e)])), pl = new Set(mine.flatMap(e => [...pluralsOf(e)]));
   if (g.size && !g.has(w.gender)) return { bad: `giống ${w.gender} ↔ ${[...g].join('/')}` };
-  if (pl.size && !pl.has(String(w.plural).toLowerCase()) && !(w.plural === w.word && /invariable/.test(JSON.stringify(mine.map(e => e.head_templates))))) return { bad: `số nhiều ${w.plural} ↔ ${[...pl].join('/')}` };
+  if (pl.size && w.plural !== undefined && !pl.has(String(w.plural).toLowerCase()) && !(w.plural === w.word && /invariable/.test(JSON.stringify(mine.map(e => e.head_templates))))) return { bad: `số nhiều ${w.plural} ↔ ${[...pl].join('/')}` };
   return {};
 }
 
