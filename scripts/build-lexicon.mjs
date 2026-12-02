@@ -76,7 +76,7 @@ for (const e of all) {
   const r = e.row; while (r.length < 11) r.push('');
   for (const o of [OV[key(r)], OV[key(r) + '@' + e.set]]) if (o) { for (const [f, i] of Object.entries({ ipa: 1, vi: 3, def: 4, ex: 5, col: 6, syn: 7, level: 8, emoji: 9, ipaUS: 10 })) if (o[f] != null && r[i] !== o[f]) { r[i] = o[f]; stats.override++; } }
   // web/js/** = gói nền của người học, ngân sách byte gần cạn (size-budget: ngsl.js ≤ 159 KB gz) → col chỉ ghi vào web/cpack (tải lười) + mục mở rộng
-  if (!r[6] && COLX[key(r)] && !e.file.startsWith('web/js/')) { r[6] = COLX[key(r)]; stats.colAdded = (stats.colAdded || 0) + 1; }
+  if (!r[6] && COLX[key(r)] && !e.file.startsWith('web/js/') && !/cpack\/lib\/ngsl2?\.js$/.test(e.file)) { r[6] = COLX[key(r)]; stats.colAdded = (stats.colAdded || 0) + 1; }
   if (!r[7]) { const sy = synFor(key(r)); if (sy) { r[7] = sy; stats.override++; } } // đồng nghĩa WordNet theo nghĩa (content/lexicon/syn.json); overrides.json ở trên vẫn thắng
   r[1] = ipaUK(r[1], r[0]);
   const man = MANUAL_US[key(r)];
