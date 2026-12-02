@@ -45,7 +45,7 @@
       const day = d => { if (!d) return ''; try { return new Date(d).toLocaleDateString(I18N.lang()); } catch (e) { return ''; } };
       const rows = rowsRaw.map((r, i) => ({ hi: i === 0, score: r.score, name: r.name, when: [r.ex, day(r.at)].filter(Boolean).join(' · ') }));
       const more = (MORE[ex] || []).map(([href, icon, name, note]) => ({ href, icon, name: t(name), note: t(note) }));
-      const teacher = self.Chars ? Chars.slot('ama', { pose: 'point', size: 'm', lazy: false, hip: true }) : '';
+      const teacher = self.Chars ? Chars.slot('ama', { pose: 'point', size: 's', lazy: false, hip: true }) : '';
       const exams = Object.keys(EXAMS).map(k => ({ k, on: k === ex, name: k === 'general' ? EXAMS[k].name : EXAMS[k].short }));
       ST2.mount(App.view, 'tests', {
         title: t('Thi thử'), sub: t('Làm đề đầy đủ có tính giờ để biết mình đang ở đâu.'), examAria: t('Đổi kỳ thi: {x}', { x: X.short }), exams,
