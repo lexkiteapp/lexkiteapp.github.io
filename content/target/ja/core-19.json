@@ -4736,54 +4736,6 @@
    }
   },
   {
-   "word": "害する",
-   "pos": "v",
-   "kana": "がいする",
-   "romaji": "gaisuru",
-   "pitch": 3,
-   "jlpt": 1,
-   "vclass": "irregular",
-   "ipa": "gaisɯɾɯ",
-   "gl": {
-    "vi": "gây hại",
-    "en": "to harm, to damage",
-    "es": "dañar, ofender",
-    "pt": "prejudicar, ofender",
-    "fr": "nuire, offenser",
-    "de": "schaden, beleidigen",
-    "id": "merugikan, menyinggung",
-    "th": "ทำร้าย, ทำให้เสียใจ",
-    "zh": "伤害，冒犯",
-    "ja": "害する",
-    "ko": "해를 끼치다",
-    "hi": "हानि पहुंचाना, अपमानित करना",
-    "ar": "يضر، يسيء",
-    "ru": "вредить, оскорблять",
-    "tr": "zarar vermek, hakaret etmek"
-   },
-   "ex": {
-    "ja": "それは人を害します。",
-    "en": "It harms people."
-   },
-   "exForm": "害します",
-   "rank": 5711,
-   "qa": {
-    "gen": "openai/gpt-oss-120b",
-    "judges": [
-     "qwen/qwen3.8-27b",
-     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
-    ],
-    "bt": "qwen/qwen3.8-27b",
-    "scores": [
-     5,
-     5
-    ],
-    "fixed": "openai/gpt-oss-120b",
-    "pitchAi": 1,
-    "pitchSrc": "ojt"
-   }
-  },
-  {
    "word": "モデル",
    "pos": "n",
    "kana": "モデル",
