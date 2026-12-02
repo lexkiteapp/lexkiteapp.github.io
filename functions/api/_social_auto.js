@@ -223,7 +223,7 @@ export async function claimLedger(db, channel_id, clip, at_ms, now = Date.now(),
   return !!(await one(db, 'SELECT 1 AS x FROM soc_ledger WHERE channel_id = ? AND clip = ?', channel_id, clip));
 }
 /** Dòng sổ cái đang chặn (cùng kênh, khác clip, trong khoảng gap) → 'clip@ISO' để log biết bài nào/giờ nào chặn. */
-export const ledgerBlocker = async (db, channel_id, clip, at_ms) => { const b = await one(db, 'SELECT clip, at_ms FROM soc_ledger WHERE channel_id = ? AND clip != ? AND at_ms > ? AND at_ms < ? ORDER BY at_ms DESC LIMIT 1', channel_id, clip, at_ms - LEDGER_GAP_MS, at_ms + LEDGER_GAP_MS).catch(() => null); return b ? `${b.clip}@${new Date(+b.at_ms).toISOString().slice(0, 16)}` : ''; };
+export const ledgerBlocker = async (db, channel_id, clip, at_ms) => { const b = await one(db, 'SELECT clip, at_ms FROM soc_ledger WHERE channel_id = ? AND clip != ? AND at_ms > ? AND at_ms < ? ORDER BY at_ms DESC LIMIT 1', channel_id, clip, at_ms - LEDGER_GAP_MS, at_ms + LEDGER_GAP_MS).catch(() => null); return b ? `${b.clip}@${new Date(+b.at_ms).toISOString().slice(0, 16)}` : 'day-cap'; };
 export const releaseLedger = (db, channel_id, clip) => run(db, 'DELETE FROM soc_ledger WHERE channel_id = ? AND clip = ?', channel_id, clip).catch(() => {});
 /** Máy gác (pure): rows [{channel_id, at_ms}] → kênh có 2 bài cách nhau < gapMs (và, nếu perDay, > perDay bài/ngày theo tz). Dùng cho health + test CI. */
 export function postingViolations(rows, { gapMs = LEDGER_GAP_MS, perDay = 0, dayOf = ledgerDay } = {}) {
