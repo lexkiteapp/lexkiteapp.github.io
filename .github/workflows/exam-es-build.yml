@@ -5,8 +5,8 @@ name: exam-es-build
 on:
   workflow_dispatch:
     inputs:
-      tl: { description: 'Ngôn ngữ đích (es | fr)', default: 'es' }
-      levels: { description: 'Cấp dựng lại nguồn (cách nhau dấu phẩy; cấp khác giữ nguyên)', default: 'B2,C1,C2' } # fr: A1,A2,B1,B2,C1,C2 (chưa có cấp nào)
+      tl: { description: 'Ngôn ngữ đích (es | fr | pt)', default: 'es' }
+      levels: { description: 'Cấp dựng lại nguồn (cách nhau dấu phẩy; cấp khác giữ nguyên)', default: 'B2,C1,C2' } # fr, pt: A1,A2,B1,B2,C1,C2 (chưa có cấp nào)
 permissions: { contents: read }
 concurrency: { group: "exam-build-${{ github.event.inputs.tl || 'es' }}-${{ github.ref }}", cancel-in-progress: true }
 jobs:
@@ -18,12 +18,12 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
-      - name: Tải Tatoeba (es → spa, fr → fra) + FrequencyWords (chỉ làm thứ hạng)
+      - name: Tải Tatoeba (es → spa, fr → fra, pt → por; FrequencyWords của pt là pt_br) + FrequencyWords (chỉ làm thứ hạng)
         run: |
-          case "$TL" in es) ISO=spa ;; fr) ISO=fra ;; *) echo "tl lạ: $TL"; exit 2 ;; esac
+          case "$TL" in es) ISO=spa; FQ=es ;; fr) ISO=fra; FQ=fr ;; pt) ISO=por; FQ=pt_br ;; *) echo "tl lạ: $TL"; exit 2 ;; esac
           curl -fsSL --retry 5 -o "$RUNNER_TEMP/tat.tsv.bz2" "https://downloads.tatoeba.org/exports/per_language/$ISO/${ISO}_sentences_detailed.tsv.bz2"
           bunzip2 -f "$RUNNER_TEMP/tat.tsv.bz2"
-          curl -fsSL --retry 5 -o "$RUNNER_TEMP/freq.txt" "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/$TL/${TL}_50k.txt"
+          curl -fsSL --retry 5 -o "$RUNNER_TEMP/freq.txt" "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/$FQ/${FQ}_50k.txt"
       - name: Chọn câu → nguồn, ghi công, gói cpack, add-on
         env: { LEVELS: "${{ github.event.inputs.levels || 'B2,C1,C2' }}" }
         run: |
