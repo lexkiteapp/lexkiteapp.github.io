@@ -1,0 +1,287 @@
+{
+ "v": 1,
+ "tl": "ja",
+ "variant": "ja-JP",
+ "status": "reviewed",
+ "source": {
+  "name": "open-anki-jlpt-decks (jamsinclair) – danh sách từ JLPT N5–N1 của Jonathan Waller (tanos.co.uk)",
+  "url": "https://raw.githubusercontent.com/jamsinclair/open-anki-jlpt-decks/main/src/",
+  "license": "MIT (bộ thẻ) / CC BY (danh sách tanos) – ghi công trong spec"
+ },
+ "words": [
+  {
+   "word": "蕎麦",
+   "pos": "n",
+   "kana": "そば",
+   "romaji": "soba",
+   "pitch": 1,
+   "jlpt": 3,
+   "ipa": "soba",
+   "gl": {
+    "ja": "蕎麦",
+    "en": "buckwheat noodles",
+    "es": "fideos de trigo sarraceno",
+    "pt": "macarrão de trigo sarraceno",
+    "fr": "nouilles de sarrasin",
+    "de": "Buchweizennudeln",
+    "id": "soba",
+    "th": "บะหมี่โซบะ",
+    "zh": "荞麦面",
+    "ko": "소바",
+    "hi": "सोबा नूडल्स",
+    "ar": "نودلز الحنطة السوداء",
+    "ru": "соба",
+    "tr": "soba",
+    "vi": "soba"
+   },
+   "ex": {
+    "ja": "昼ごはんに蕎麦を食べました。",
+    "en": "I ate soba for lunch."
+   },
+   "rank": 2587,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "pitchAi": 0,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "他",
+   "pos": "n",
+   "kana": "た",
+   "romaji": "ta",
+   "pitch": 0,
+   "jlpt": 3,
+   "ipa": "ta",
+   "gl": {
+    "ja": "他",
+    "en": "other",
+    "es": "otro",
+    "pt": "outro",
+    "fr": "autre",
+    "de": "andere",
+    "id": "lain",
+    "th": "อื่น",
+    "zh": "其他",
+    "ko": "다른",
+    "hi": "अन्य",
+    "ar": "آخر",
+    "ru": "другой",
+    "tr": "diğer",
+    "vi": "khác"
+   },
+   "ex": {
+    "ja": "他の方法を試してください。",
+    "en": "Please try another method."
+   },
+   "rank": 2602,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "readOjt": "ホカ",
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "大臣",
+   "pos": "n",
+   "kana": "だいじん",
+   "romaji": "daijin",
+   "pitch": 1,
+   "jlpt": 3,
+   "ipa": "daidʑiɴ",
+   "gl": {
+    "ja": "大臣",
+    "en": "minister",
+    "es": "ministro",
+    "pt": "ministro",
+    "fr": "ministre",
+    "de": "Minister",
+    "id": "menteri",
+    "th": "รัฐมนตรี",
+    "zh": "大臣",
+    "ko": "장관",
+    "hi": "मंत्री",
+    "ar": "وزير",
+    "ru": "министр",
+    "tr": "bakan",
+    "vi": "bộ trưởng"
+   },
+   "ex": {
+    "ja": "彼は外務大臣です。",
+    "en": "He is the foreign minister."
+   },
+   "rank": 2618,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "pitchAi": 0,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "代理",
+   "pos": "n",
+   "kana": "だいり",
+   "romaji": "dairi",
+   "pitch": 0,
+   "jlpt": 3,
+   "ipa": "daiɾʲi",
+   "gl": {
+    "ja": "代理",
+    "en": "proxy",
+    "es": "representante",
+    "pt": "representante",
+    "fr": "proxy",
+    "de": "Vertreter",
+    "id": "proxy",
+    "th": "ตัวแทน",
+    "zh": "代理",
+    "ko": "대리",
+    "hi": "प्रतिनिधि",
+    "ar": "وكيل",
+    "ru": "заместитель",
+    "tr": "vekil",
+    "vi": "đại diện"
+   },
+   "ex": {
+    "ja": "彼は私の代理です。",
+    "en": "He is my proxy."
+   },
+   "rank": 2632,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "助ける",
+   "pos": "v",
+   "kana": "たすける",
+   "romaji": "tasukeru",
+   "pitch": 3,
+   "jlpt": 3,
+   "vclass": "ichidan",
+   "ipa": "tasɯkeɾɯ",
+   "gl": {
+    "ja": "助ける",
+    "en": "to help",
+    "es": "ayudar",
+    "pt": "ajudar",
+    "fr": "aider",
+    "de": "helfen",
+    "id": "membantu",
+    "th": "ช่วย",
+    "zh": "帮助",
+    "ko": "돕다",
+    "hi": "मदद करना",
+    "ar": "مساعدة",
+    "ru": "помогать",
+    "tr": "yardım etmek",
+    "vi": "giúp"
+   },
+   "ex": {
+    "ja": "友達を助けます。",
+    "en": "I will help my friend."
+   },
+   "exForm": "助けます",
+   "rank": 2648,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "pitchAi": 0,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "相当",
+   "pos": "adj",
+   "kana": "そうとう",
+   "romaji": "soutou",
+   "pitch": 0,
+   "jlpt": 3,
+   "aclass": "na",
+   "ipa": "soːtoː",
+   "gl": {
+    "ja": "相当",
+    "en": "considerably",
+    "es": "considerablemente",
+    "pt": "consideravelmente",
+    "fr": "considérablement",
+    "de": "beträchtlich",
+    "id": "lumayan",
+    "th": "ค่อนข้าง",
+    "zh": "相当",
+    "ko": "상당히",
+    "hi": "काफी",
+    "ar": "بشكل كبير",
+    "ru": "значительно",
+    "tr": "oldukça",
+    "vi": "khá"
+   },
+   "ex": {
+    "ja": "この仕事は相当難しいです。",
+    "en": "This job is considerably difficult."
+   },
+   "rank": 2571,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "@cf/openai/gpt-oss-120b",
+    "spot": true,
+    "pitchSrc": "ojt"
+   }
+  }
+ ],
+ "review": "claude-qc-sample"
+}

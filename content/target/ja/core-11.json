@@ -1,0 +1,3174 @@
+{
+ "v": 1,
+ "tl": "ja",
+ "variant": "ja-JP",
+ "status": "reviewed",
+ "source": {
+  "name": "open-anki-jlpt-decks (jamsinclair) – danh sách từ JLPT N5–N1 của Jonathan Waller (tanos.co.uk)",
+  "url": "https://raw.githubusercontent.com/jamsinclair/open-anki-jlpt-decks/main/src/",
+  "license": "MIT (bộ thẻ) / CC BY (danh sách tanos) – ghi công trong spec"
+ },
+ "words": [
+  {
+   "word": "自慢",
+   "pos": "n",
+   "kana": "じまん",
+   "romaji": "jiman",
+   "pitch": 0,
+   "jlpt": 3,
+   "ipa": "dʑimaɴ",
+   "gl": {
+    "vi": "khoe khoang",
+    "en": "pride, boast",
+    "es": "presunción",
+    "pt": "orgulho",
+    "fr": "fierté",
+    "de": "Prahlerei",
+    "id": "pamer",
+    "th": "อวด",
+    "zh": "自豪",
+    "ja": "自慢",
+    "ko": "자랑",
+    "hi": "गर्व",
+    "ar": "تباه",
+    "ru": "гордость",
+    "tr": "gurur"
+   },
+   "ex": {
+    "ja": "彼は自慢します。",
+    "en": "He boasts."
+   },
+   "exForm": "自慢します",
+   "rank": 1363,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b",
+    "pitchAi": 1,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "降ろす",
+   "pos": "v",
+   "kana": "おろす",
+   "romaji": "orosu",
+   "pitch": 2,
+   "jlpt": 3,
+   "vclass": "godan",
+   "ipa": "oɾosɯ",
+   "gl": {
+    "vi": "hạ xuống",
+    "en": "to take down",
+    "es": "bajar",
+    "pt": "descer",
+    "fr": "déposer",
+    "de": "ausladen",
+    "id": "menurunkan",
+    "th": "ลง",
+    "zh": "降下",
+    "ja": "降ろす",
+    "ko": "내리다",
+    "hi": "उतराना",
+    "ar": "إنزال",
+    "ru": "снизить",
+    "tr": "indirmek"
+   },
+   "ex": {
+    "ja": "荷物を降ろします。",
+    "en": "I unload the luggage."
+   },
+   "exForm": "降ろします",
+   "rank": 1811,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b",
+    "spot": true,
+    "pitchAi": 1,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "議員",
+   "pos": "n",
+   "kana": "ぎいん",
+   "romaji": "giin",
+   "pitch": 1,
+   "jlpt": 3,
+   "ipa": "gʲiːɴ",
+   "gl": {
+    "vi": "người nghị sĩ",
+    "en": "member of the Diet",
+    "es": "diputado",
+    "pt": "deputado",
+    "fr": "député",
+    "de": "Abgeordneter",
+    "id": "anggota parlemen",
+    "th": "สมาชิกสภา",
+    "zh": "议员",
+    "ja": "議員",
+    "ko": "의원",
+    "hi": "सांसद",
+    "ar": "نائب",
+    "ru": "депутат",
+    "tr": "parlamenter"
+   },
+   "ex": {
+    "ja": "彼は議員です。",
+    "en": "He is a member of parliament."
+   },
+   "rank": 1957,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b",
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "博士",
+   "pos": "n",
+   "kana": "はかせ",
+   "romaji": "hakase",
+   "pitch": 1,
+   "jlpt": 3,
+   "ipa": "hakase",
+   "gl": {
+    "vi": "tiến sĩ",
+    "en": "doctor",
+    "es": "doctor",
+    "pt": "doutor",
+    "fr": "docteur",
+    "de": "Doktor",
+    "id": "doktor",
+    "th": "ด็อกเตอร์",
+    "zh": "博士",
+    "ja": "博士",
+    "ko": "박사",
+    "hi": "डॉक्टर",
+    "ar": "دكتور",
+    "ru": "доктор",
+    "tr": "doktor"
+   },
+   "ex": {
+    "ja": "彼は博士です。",
+    "en": "He is a doctor."
+   },
+   "rank": 2984,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "spot": true,
+    "pitchAi": 0,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "腹",
+   "pos": "n",
+   "kana": "はら",
+   "romaji": "hara",
+   "pitch": 2,
+   "jlpt": 3,
+   "ipa": "haɾa",
+   "gl": {
+    "vi": "bụng",
+    "en": "stomach",
+    "es": "estómago",
+    "pt": "estômago",
+    "fr": "ventre",
+    "de": "Bauch",
+    "id": "perut",
+    "th": "ท้อง",
+    "zh": "腹部",
+    "ja": "腹",
+    "ko": "배",
+    "hi": "पेट",
+    "ar": "بطن",
+    "ru": "живот",
+    "tr": "karın"
+   },
+   "ex": {
+    "ja": "腹がすきました。",
+    "en": "I got hungry."
+   },
+   "rank": 3032,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "pitchAi": 0,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "ぶつかる",
+   "pos": "v",
+   "kana": "ぶつかる",
+   "romaji": "butsukaru",
+   "pitch": 0,
+   "jlpt": 3,
+   "vclass": "godan",
+   "ipa": "bɯtsɯkaɾɯ",
+   "gl": {
+    "vi": "va chạm",
+    "en": "to collide",
+    "es": "chocar",
+    "pt": "colidir",
+    "fr": "entrer en collision",
+    "de": "kollidieren",
+    "id": "menabrak",
+    "th": "ชน",
+    "zh": "碰撞",
+    "ja": "ぶつかる",
+    "ko": "충돌하다",
+    "hi": "टकराना",
+    "ar": "يصطدم",
+    "ru": "столкнуться",
+    "tr": "çarpmak"
+   },
+   "ex": {
+    "ja": "彼は壁にぶつかります。",
+    "en": "He bumps into the wall."
+   },
+   "exForm": "ぶつかります",
+   "rank": 3116,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "spot": true,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "プラスチック",
+   "pos": "n",
+   "kana": "プラスチック",
+   "romaji": "purasuchikku",
+   "pitch": 4,
+   "jlpt": 3,
+   "ipa": "pɯɾasɯtɕikkɯ",
+   "gl": {
+    "vi": "nhựa",
+    "en": "plastic",
+    "es": "plástico",
+    "pt": "plástico",
+    "fr": "plastique",
+    "de": "Kunststoff",
+    "id": "plastik",
+    "th": "พลาสติก",
+    "zh": "塑料",
+    "ja": "プラスチック",
+    "ko": "플라스틱",
+    "hi": "प्लास्टिक",
+    "ar": "بلاستيك",
+    "ru": "пластик",
+    "tr": "plastik"
+   },
+   "ex": {
+    "ja": "プラスチック製のボトルです。",
+    "en": "It is a plastic bottle."
+   },
+   "rank": 3128,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "pitchAi": 0,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "分野",
+   "pos": "n",
+   "kana": "ぶんや",
+   "romaji": "bun'ya",
+   "pitch": 1,
+   "jlpt": 3,
+   "ipa": "bɯɴja",
+   "gl": {
+    "vi": "lĩnh vực",
+    "en": "field",
+    "es": "campo",
+    "pt": "campo",
+    "fr": "domaine",
+    "de": "Gebiet",
+    "id": "bidang",
+    "th": "สาขา",
+    "zh": "分野",
+    "ja": "分野",
+    "ko": "분야",
+    "hi": "क्षेत्र",
+    "ar": "مجال",
+    "ru": "область",
+    "tr": "alan"
+   },
+   "ex": {
+    "ja": "彼は医学の分野で働いています。",
+    "en": "He works in the field of medicine."
+   },
+   "rank": 3140,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "pitchAi": 0,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "衆",
+   "pos": "n",
+   "kana": "しゅう",
+   "romaji": "shuu",
+   "pitch": 1,
+   "jlpt": 3,
+   "ipa": "ɕɯː",
+   "gl": {
+    "vi": "đám đông",
+    "en": "masses",
+    "es": "multitud",
+    "pt": "multidão",
+    "fr": "foule",
+    "de": "Menge",
+    "id": "massa",
+    "th": "ฝูงชน",
+    "zh": "众",
+    "ja": "衆",
+    "ko": "군중",
+    "hi": "भीड़",
+    "ar": "جماهير",
+    "ru": "массы",
+    "tr": "kalabalık"
+   },
+   "ex": {
+    "ja": "衆は街に集まりました。",
+    "en": "The masses gathered in the city."
+   },
+   "rank": 3236,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "pitchAi": 0,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "ショック",
+   "pos": "n",
+   "kana": "ショック",
+   "romaji": "shokku",
+   "pitch": 1,
+   "jlpt": 3,
+   "ipa": "ɕokkɯ",
+   "gl": {
+    "vi": "cú sốc",
+    "en": "shock",
+    "es": "choque",
+    "pt": "choque",
+    "fr": "choc",
+    "de": "Schock",
+    "id": "kejutan",
+    "th": "ช็อก",
+    "zh": "冲击",
+    "ja": "ショック",
+    "ko": "쇼크",
+    "hi": "आघात",
+    "ar": "صدمة",
+    "ru": "шок",
+    "tr": "şok"
+   },
+   "ex": {
+    "ja": "彼はショックで言葉が出ませんでした。",
+    "en": "He was in shock and couldn't speak."
+   },
+   "rank": 3248,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "pitchAi": 0,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "生やす",
+   "pos": "v",
+   "kana": "はやす",
+   "romaji": "hayasu",
+   "pitch": 2,
+   "jlpt": 3,
+   "vclass": "godan",
+   "ipa": "hajasɯ",
+   "gl": {
+    "vi": "trồng",
+    "en": "to grow",
+    "es": "cultivar",
+    "pt": "cultivar",
+    "fr": "cultiver",
+    "de": "züchten",
+    "id": "menumbuhkan",
+    "th": "ปลูก",
+    "zh": "种植",
+    "ja": "生やす",
+    "ko": "키우다",
+    "hi": "उगाना",
+    "ar": "يزرع",
+    "ru": "выращивать",
+    "tr": "yetiştirmek"
+   },
+   "ex": {
+    "ja": "髭を生やすのは好きですか？",
+    "en": "Do you like growing a beard?"
+   },
+   "rank": 3321,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b",
+    "pitchAi": 1,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "野党",
+   "pos": "n",
+   "kana": "やとう",
+   "romaji": "yatou",
+   "pitch": 1,
+   "jlpt": 3,
+   "ipa": "jatoː",
+   "gl": {
+    "vi": "đảng đối lập",
+    "en": "opposition party",
+    "es": "partido de oposición",
+    "pt": "partido de oposição",
+    "fr": "parti d'opposition",
+    "de": "Oppositionspartei",
+    "id": "partai oposisi",
+    "th": "พรรคฝ่ายค้าน",
+    "zh": "在野党",
+    "ja": "野党",
+    "ko": "야당",
+    "hi": "विपक्षी दल",
+    "ar": "حزب المعارضة",
+    "ru": "оппозиционная партия",
+    "tr": "muhalefet partisi"
+   },
+   "ex": {
+    "ja": "野党は政府に質問しました。",
+    "en": "The opposition party questioned the government."
+   },
+   "rank": 3345,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b",
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "あいまい",
+   "pos": "adj",
+   "kana": "あいまい",
+   "romaji": "aimai",
+   "pitch": 0,
+   "jlpt": 2,
+   "aclass": "na",
+   "ipa": "aimai",
+   "gl": {
+    "vi": "mơ hồ",
+    "en": "vague",
+    "es": "vago",
+    "pt": "vago",
+    "fr": "vague",
+    "de": "vage",
+    "id": "kabur",
+    "th": "คลุมเครือ",
+    "zh": "模糊",
+    "ja": "あいまい",
+    "ko": "모호한",
+    "hi": "अस्पष्ट",
+    "ar": "غامض",
+    "ru": "неясный",
+    "tr": "belirsiz"
+   },
+   "ex": {
+    "ja": "答えはあいまいです。",
+    "en": "The answer is vague."
+   },
+   "rank": 3357,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b",
+    "pitchAi": 1,
+    "pitchSrc": "ojt",
+    "wikt": "từ loại adj ↔ noun"
+   }
+  },
+  {
+   "word": "余る",
+   "pos": "v",
+   "kana": "あまる",
+   "romaji": "amaru",
+   "pitch": 2,
+   "jlpt": 2,
+   "vclass": "godan",
+   "ipa": "amaɾɯ",
+   "gl": {
+    "vi": "còn lại",
+    "en": "to be left over",
+    "es": "sobrar",
+    "pt": "sobrar",
+    "fr": "rester",
+    "de": "übrig bleiben",
+    "id": "tersisa",
+    "th": "เหลืออยู่",
+    "zh": "剩余",
+    "ja": "余る",
+    "ko": "남다",
+    "hi": "बचा रहना",
+    "ar": "يتبقى",
+    "ru": "оставаться",
+    "tr": "kalan"
+   },
+   "ex": {
+    "ja": "食べ物が余ると困ります。",
+    "en": "It becomes a problem when food is left over."
+   },
+   "rank": 3381,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b",
+    "pitchAi": 1,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "有難い",
+   "pos": "adj",
+   "kana": "ありがたい",
+   "romaji": "arigatai",
+   "pitch": 4,
+   "jlpt": 2,
+   "aclass": "i",
+   "ipa": "aɾʲigatai",
+   "gl": {
+    "vi": "đáng biết ơn",
+    "en": "grateful",
+    "es": "agradecido",
+    "pt": "grato",
+    "fr": "reconnaissant",
+    "de": "dankbar",
+    "id": "bersyukur",
+    "th": "ขอบคุณ",
+    "zh": "感激",
+    "ja": "有難い",
+    "ko": "감사한",
+    "hi": "आभारी",
+    "ar": "ممتن",
+    "ru": "благодарный",
+    "tr": "minnettar"
+   },
+   "ex": {
+    "ja": "助けてくれて有難いです。",
+    "en": "I am grateful for your help."
+   },
+   "rank": 3393,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b",
+    "pitchAi": 1,
+    "pitchSrc": "ojt",
+    "wikt": "từ loại adj ↔ soft-redirect"
+   }
+  },
+  {
+   "word": "幾分",
+   "pos": "adv",
+   "kana": "いくぶん",
+   "romaji": "ikubun",
+   "pitch": 0,
+   "jlpt": 2,
+   "ipa": "ikɯbɯɴ",
+   "gl": {
+    "vi": "hơi",
+    "en": "somewhat",
+    "es": "algo",
+    "pt": "um pouco",
+    "fr": "quelque peu",
+    "de": "ein wenig",
+    "id": "sedikit",
+    "th": "บ้าง",
+    "zh": "有点",
+    "ja": "幾分",
+    "ko": "다소",
+    "hi": "कुछ हद तक",
+    "ar": "قليلاً",
+    "ru": "несколько",
+    "tr": "biraz"
+   },
+   "ex": {
+    "ja": "幾分難しいです。",
+    "en": "It is somewhat difficult."
+   },
+   "rank": 3405,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b",
+    "pitchAi": 1,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "一斉",
+   "pos": "adv",
+   "kana": "いっせい",
+   "romaji": "issei",
+   "pitch": 0,
+   "jlpt": 2,
+   "ipa": "isseː",
+   "gl": {
+    "vi": "đồng loạt",
+    "en": "simultaneous",
+    "es": "simultáneo",
+    "pt": "simultâneo",
+    "fr": "simultané",
+    "de": "simultan",
+    "id": "serentak",
+    "th": "พร้อมกัน",
+    "zh": "同时",
+    "ja": "一斉",
+    "ko": "동시",
+    "hi": "एक साथ",
+    "ar": "متزامن",
+    "ru": "одновременно",
+    "tr": "eşzamanlı"
+   },
+   "ex": {
+    "ja": "一斉に拍手しました。",
+    "en": "We clapped all at once."
+   },
+   "rank": 3417,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b",
+    "pitchAi": 1,
+    "pitchSrc": "ojt",
+    "wikt": "từ loại adv ↔ noun"
+   }
+  },
+  {
+   "word": "浮かべる",
+   "pos": "v",
+   "kana": "うかべる",
+   "romaji": "ukaberu",
+   "pitch": 0,
+   "jlpt": 2,
+   "vclass": "ichidan",
+   "ipa": "ɯkabeɾɯ",
+   "gl": {
+    "vi": "nổi lên",
+    "en": "to float",
+    "es": "flotar",
+    "pt": "flutuar",
+    "fr": "flotter",
+    "de": "schweben",
+    "id": "mengapung",
+    "th": "ลอย",
+    "zh": "漂浮",
+    "ja": "浮かべる",
+    "ko": "뜨다",
+    "hi": "तैरना",
+    "ar": "يطفو",
+    "ru": "плавать",
+    "tr": "yüzmek"
+   },
+   "ex": {
+    "ja": "水面に葉を浮かべます。",
+    "en": "I float a leaf on the water surface."
+   },
+   "exForm": "浮かべます",
+   "rank": 3441,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "裏返す",
+   "pos": "v",
+   "kana": "うらがえす",
+   "romaji": "uragaesu",
+   "pitch": 3,
+   "jlpt": 2,
+   "vclass": "godan",
+   "ipa": "ɯɾagaesɯ",
+   "gl": {
+    "vi": "lật ngược",
+    "en": "to turn over",
+    "es": "dar la vuelta",
+    "pt": "virar",
+    "fr": "retourner",
+    "de": "umdrehen",
+    "id": "membalik",
+    "th": "พลิก",
+    "zh": "翻转",
+    "ja": "裏返す",
+    "ko": "뒤집다",
+    "hi": "उलटना",
+    "ar": "يقلب",
+    "ru": "перевернуть",
+    "tr": "tersine çevirmek"
+   },
+   "ex": {
+    "ja": "本のページを裏返します。",
+    "en": "I turn the page of the book over."
+   },
+   "exForm": "裏返します",
+   "rank": 3453,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "pitchAi": 0,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "うろうろ",
+   "pos": "adv",
+   "kana": "うろうろ",
+   "romaji": "urouro",
+   "pitch": 1,
+   "jlpt": 2,
+   "ipa": "ɯɾoːɾo",
+   "gl": {
+    "vi": "đi loanh quanh",
+    "en": "loitering",
+    "es": "vagar",
+    "pt": "vadiar",
+    "fr": "errer",
+    "de": "herumirren",
+    "id": "berjalan‑jalan",
+    "th": "เดินวน",
+    "zh": "徘徊",
+    "ja": "うろうろ",
+    "ko": "배회하다",
+    "hi": "इधर‑उधर घूमना",
+    "ar": "يتجول بلا هدف",
+    "ru": "блуждать",
+    "tr": "dolaşmak"
+   },
+   "ex": {
+    "ja": "彼は駅前でうろうろしています。",
+    "en": "He is loitering in front of the station."
+   },
+   "exForm": "うろうろしています",
+   "rank": 3465,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "pitchAi": 0,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "園芸",
+   "pos": "n",
+   "kana": "えんげい",
+   "romaji": "engei",
+   "pitch": 0,
+   "jlpt": 2,
+   "ipa": "eŋgeː",
+   "gl": {
+    "vi": "trồng cây",
+    "en": "horticulture",
+    "es": "horticultura",
+    "pt": "horticultura",
+    "fr": "horticulture",
+    "de": "Gartenbau",
+    "id": "hortikultura",
+    "th": "การทำสวน",
+    "zh": "园艺",
+    "ja": "園芸",
+    "ko": "원예",
+    "hi": "बागवानी",
+    "ar": "البستنة",
+    "ru": "садоводство",
+    "tr": "bahçecilik"
+   },
+   "ex": {
+    "ja": "趣味で園芸をしています。",
+    "en": "I practice gardening as a hobby."
+   },
+   "rank": 3477,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "おかず",
+   "pos": "n",
+   "kana": "おかず",
+   "romaji": "okazu",
+   "pitch": 0,
+   "jlpt": 2,
+   "ipa": "okazɯ",
+   "gl": {
+    "vi": "món ăn kèm",
+    "en": "side dish",
+    "es": "guarnición",
+    "pt": "acompanhamento",
+    "fr": "accompagnement",
+    "de": "Beilage",
+    "id": "lauk",
+    "th": "เครื่องเคียง",
+    "zh": "配菜",
+    "ja": "おかず",
+    "ko": "반찬",
+    "hi": "साइड डिश",
+    "ar": "طبق جانبي",
+    "ru": "гарнир",
+    "tr": "yan yemek"
+   },
+   "ex": {
+    "ja": "ご飯におかずを添えます。",
+    "en": "I add a side dish to the rice."
+   },
+   "rank": 3501,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "pitchSrc": "ai"
+   }
+  },
+  {
+   "word": "伯父",
+   "pos": "n",
+   "kana": "おじ",
+   "romaji": "oji",
+   "pitch": 0,
+   "jlpt": 2,
+   "ipa": "odʑi",
+   "gl": {
+    "vi": "bác (đời cha)",
+    "en": "uncle (older than one's parent)",
+    "es": "tío (mayor que los padres)",
+    "pt": "tio (mais velho que os pais)",
+    "fr": "oncle (plus âgé que les parents)",
+    "de": "Onkel (älter als die Eltern)",
+    "id": "paman (lebih tua dari orang tua)",
+    "th": "ลุง (อายุมากกว่าพ่อแม่)",
+    "zh": "伯父（比父母年长的叔叔）",
+    "ja": "伯父",
+    "ko": "삼촌 (부모보다 연상)",
+    "hi": "चाचा (माता‑पिता से बड़े)",
+    "ar": "عم (أكبر من الوالدين)",
+    "ru": "дядя (старше родителей)",
+    "tr": "amca (ebeveynlerden büyük)"
+   },
+   "ex": {
+    "ja": "伯父は東京に住んでいます。",
+    "en": "My uncle lives in Tokyo."
+   },
+   "rank": 3513,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "脅かす",
+   "pos": "v",
+   "kana": "おどかす",
+   "romaji": "odokasu",
+   "pitch": 4,
+   "jlpt": 2,
+   "vclass": "godan",
+   "ipa": "odokasɯ",
+   "gl": {
+    "vi": "đe dọa",
+    "en": "to threaten",
+    "es": "amenazar",
+    "pt": "ameaçar",
+    "fr": "menacer",
+    "de": "drohen",
+    "id": "mengancam",
+    "th": "ข่มขู่",
+    "zh": "威胁",
+    "ja": "脅かす",
+    "ko": "협박하다",
+    "hi": "धमकाना",
+    "ar": "يهدد",
+    "ru": "угрожать",
+    "tr": "tehdit etmek"
+   },
+   "ex": {
+    "ja": "彼は私を脅かしました。",
+    "en": "He threatened me."
+   },
+   "exForm": "脅かしました",
+   "rank": 3525,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "readOjt": "オビヤカス",
+    "pitchAi": 0,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "可決",
+   "pos": "n",
+   "kana": "かけつ",
+   "romaji": "kaketsu",
+   "pitch": 0,
+   "jlpt": 2,
+   "ipa": "kaketsɯ",
+   "gl": {
+    "vi": "phê duyệt",
+    "en": "approval, passage",
+    "es": "aprobación, aprobación (de una moción)",
+    "pt": "aprovação, passagem",
+    "fr": "approbation, adoption",
+    "de": "Verabschiedung, Annahme",
+    "id": "persetujuan, pengesahan",
+    "th": "การอนุมัติ",
+    "zh": "可决, 通过",
+    "ja": "可決",
+    "ko": "가결",
+    "hi": "स्वीकृति, पारित",
+    "ar": "اعتماد, إقرار",
+    "ru": "одобрение, принятие",
+    "tr": "onay, kabul"
+   },
+   "ex": {
+    "ja": "議案は可決されました。",
+    "en": "The proposal was passed."
+   },
+   "rank": 3597,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "過剰",
+   "pos": "adj",
+   "kana": "かじょう",
+   "romaji": "kajou",
+   "pitch": 0,
+   "jlpt": 2,
+   "aclass": "na",
+   "ipa": "kadʑoː",
+   "gl": {
+    "vi": "quá mức",
+    "en": "excess, over-",
+    "es": "exceso",
+    "pt": "excesso",
+    "fr": "excès",
+    "de": "Überschuss",
+    "id": "kelebihan",
+    "th": "เกินจำนวน",
+    "zh": "过剩, 过度",
+    "ja": "過剰",
+    "ko": "과잉",
+    "hi": "अधिकता",
+    "ar": "إفراط",
+    "ru": "избыточность",
+    "tr": "aşırı"
+   },
+   "ex": {
+    "ja": "過剰な在庫は問題です。",
+    "en": "Excess inventory is a problem."
+   },
+   "exForm": "過剰な",
+   "rank": 3609,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "傾く",
+   "pos": "v",
+   "kana": "かたむく",
+   "romaji": "katamuku",
+   "pitch": 3,
+   "jlpt": 2,
+   "vclass": "godan",
+   "ipa": "katamɯkɯ",
+   "gl": {
+    "vi": "nghiêng",
+    "en": "to incline toward, to slant, to lurch",
+    "es": "inclinarse, inclinar",
+    "pt": "inclinar, pender",
+    "fr": "pencher, s'incliner",
+    "de": "neigen, kippen",
+    "id": "miring, condong",
+    "th": "เอน, เอียง",
+    "zh": "倾斜, 倾向",
+    "ja": "傾く",
+    "ko": "기울다",
+    "hi": "झुकना",
+    "ar": "يميل",
+    "ru": "наклоняться",
+    "tr": "eğilmek"
+   },
+   "ex": {
+    "ja": "船が左に傾いています。",
+    "en": "The ship is tilting to the left."
+   },
+   "exForm": "傾いています",
+   "rank": 3621,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "pitchAi": 0,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "カラー",
+   "pos": "n",
+   "kana": "カラー",
+   "romaji": "karaa",
+   "pitch": 1,
+   "jlpt": 2,
+   "ipa": "kaɾaː",
+   "gl": {
+    "vi": "màu sắc",
+    "en": "color, collar",
+    "es": "color, cuello",
+    "pt": "cor, colarinho",
+    "fr": "couleur, col",
+    "de": "Farbe, Kragen",
+    "id": "warna, kerah",
+    "th": "สี, คอเสื้อ",
+    "zh": "颜色, 领子",
+    "ja": "カラー",
+    "ko": "컬러",
+    "hi": "रंग, कॉलर",
+    "ar": "لون, ياقة",
+    "ru": "цвет, воротник",
+    "tr": "renk, yaka"
+   },
+   "ex": {
+    "ja": "このシャツは鮮やかなカラーです。",
+    "en": "This shirt has a vivid color."
+   },
+   "rank": 3645,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "pitchAi": 0,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "書店",
+   "pos": "n",
+   "kana": "しょてん",
+   "romaji": "shoten",
+   "pitch": 0,
+   "jlpt": 2,
+   "ipa": "ɕoteɴ",
+   "gl": {
+    "vi": "cửa hàng sách",
+    "en": "bookshop",
+    "es": "librería",
+    "pt": "livraria",
+    "fr": "librairie",
+    "de": "Buchhandlung",
+    "id": "toko buku",
+    "th": "ร้านหนังสือ",
+    "zh": "书店",
+    "ja": "書店",
+    "ko": "서점",
+    "hi": "पुस्तक दुकान",
+    "ar": "مكتبة",
+    "ru": "книжный магазин",
+    "tr": "kitabevi"
+   },
+   "ex": {
+    "ja": "近くの書店で新しい本を買いました。",
+    "en": "I bought a new book at a nearby bookstore."
+   },
+   "rank": 4065,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b",
+    "pitchAi": 1,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "真空",
+   "pos": "n",
+   "kana": "しんくう",
+   "romaji": "shinkuu",
+   "pitch": 0,
+   "jlpt": 2,
+   "ipa": "ɕiŋkɯː",
+   "gl": {
+    "vi": "chân không",
+    "en": "vacuum",
+    "es": "vacío",
+    "pt": "vácuo",
+    "fr": "vide",
+    "de": "Vakuum",
+    "id": "vakum",
+    "th": "สุญญากาศ",
+    "zh": "真空",
+    "ja": "真空",
+    "ko": "진공",
+    "hi": "शून्य",
+    "ar": "فراغ",
+    "ru": "вакуум",
+    "tr": "vakum"
+   },
+   "ex": {
+    "ja": "真空パックで食べ物を保存します。",
+    "en": "We store food in vacuum packs."
+   },
+   "rank": 4077,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b",
+    "pitchAi": 1,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "すっきり",
+   "pos": "adv",
+   "kana": "すっきり",
+   "romaji": "sukkiri",
+   "pitch": 3,
+   "jlpt": 2,
+   "ipa": "sɯkkʲiɾʲi",
+   "gl": {
+    "vi": "sạch sẽ",
+    "en": "neatly",
+    "es": "claramente",
+    "pt": "claramente",
+    "fr": "clairement",
+    "de": "klar",
+    "id": "jelas",
+    "th": "ชัดเจน",
+    "zh": "清爽",
+    "ja": "すっきり",
+    "ko": "상쾌하게",
+    "hi": "स्पष्ट रूप से",
+    "ar": "بوضوح",
+    "ru": "чётко",
+    "tr": "net"
+   },
+   "ex": {
+    "ja": "部屋を掃除して、すっきりしました。",
+    "en": "I cleaned the room and it feels refreshed."
+   },
+   "exForm": "すっきりしました",
+   "rank": 4125,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b",
+    "pitchAi": 1,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "全般",
+   "pos": "n",
+   "kana": "ぜんぱん",
+   "romaji": "zenpan",
+   "pitch": 0,
+   "jlpt": 2,
+   "ipa": "zempaɴ",
+   "gl": {
+    "vi": "toàn bộ",
+    "en": "the whole, general",
+    "es": "en general",
+    "pt": "geral",
+    "fr": "général",
+    "de": "allgemein",
+    "id": "seluruh",
+    "th": "โดยทั่วไป",
+    "zh": "全般",
+    "ja": "全般",
+    "ko": "전반",
+    "hi": "संपूर्ण",
+    "ar": "عام",
+    "ru": "в целом",
+    "tr": "genel"
+   },
+   "ex": {
+    "ja": "全般について話しましょう。",
+    "en": "Let's talk about the whole matter."
+   },
+   "rank": 4185,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b",
+    "pitchAi": 1,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "対立",
+   "pos": "n",
+   "kana": "たいりつ",
+   "romaji": "tairitsu",
+   "pitch": 0,
+   "jlpt": 2,
+   "ipa": "taiɾʲitsɯ",
+   "gl": {
+    "vi": "đối lập",
+    "en": "confrontation",
+    "es": "confrontación",
+    "pt": "confronto",
+    "fr": "confrontation",
+    "de": "Konfrontation",
+    "id": "konfrontasi",
+    "th": "การเผชิญหน้า",
+    "zh": "对立",
+    "ja": "対立",
+    "ko": "대립",
+    "hi": "विरोध",
+    "ar": "صراع",
+    "ru": "противостояние",
+    "tr": "karşıtlık"
+   },
+   "ex": {
+    "ja": "二つの意見が対立しています。",
+    "en": "Two opinions are in confrontation."
+   },
+   "rank": 4245,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b",
+    "pitchAi": 1,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "脱線",
+   "pos": "n",
+   "kana": "だっせん",
+   "romaji": "dassen",
+   "pitch": 0,
+   "jlpt": 2,
+   "ipa": "dasseɴ",
+   "gl": {
+    "vi": "lệch hướng",
+    "en": "digression",
+    "es": "desvío",
+    "pt": "desvio",
+    "fr": "digression",
+    "de": "Abschweifung",
+    "id": "penyimpangan",
+    "th": "การเบี่ยงเบน",
+    "zh": "脱线",
+    "ja": "脱線",
+    "ko": "탈선",
+    "hi": "भटकाव",
+    "ar": "انحراف",
+    "ru": "отклонение",
+    "tr": "sapma"
+   },
+   "ex": {
+    "ja": "話が脱線しました。",
+    "en": "The conversation digressed."
+   },
+   "rank": 4257,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b",
+    "pitchAi": 1,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "地点",
+   "pos": "n",
+   "kana": "ちてん",
+   "romaji": "chiten",
+   "pitch": 1,
+   "jlpt": 2,
+   "ipa": "tɕiteɴ",
+   "gl": {
+    "vi": "địa điểm",
+    "en": "site",
+    "es": "punto",
+    "pt": "ponto",
+    "fr": "point",
+    "de": "Punkt",
+    "id": "titik",
+    "th": "จุด",
+    "zh": "地点",
+    "ja": "地点",
+    "ko": "지점",
+    "hi": "स्थान",
+    "ar": "نقطة",
+    "ru": "точка",
+    "tr": "nokta"
+   },
+   "ex": {
+    "ja": "この地点は安全です。",
+    "en": "This point is safe."
+   },
+   "rank": 4293,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b",
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "超過",
+   "pos": "n",
+   "kana": "ちょうか",
+   "romaji": "chouka",
+   "pitch": 0,
+   "jlpt": 2,
+   "ipa": "tɕoːka",
+   "gl": {
+    "vi": "vượt quá",
+    "en": "excess",
+    "es": "exceso",
+    "pt": "excesso",
+    "fr": "excès",
+    "de": "Überschreitung",
+    "id": "kelebihan",
+    "th": "เกิน",
+    "zh": "超過",
+    "ja": "超過",
+    "ko": "초과",
+    "hi": "अधिक",
+    "ar": "تجاوز",
+    "ru": "превышение",
+    "tr": "aşım"
+   },
+   "ex": {
+    "ja": "速度を超過しないでください。",
+    "en": "Please do not exceed the speed limit."
+   },
+   "rank": 4305,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b",
+    "pitchAi": 1,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "直線",
+   "pos": "n",
+   "kana": "ちょくせん",
+   "romaji": "chokusen",
+   "pitch": 0,
+   "jlpt": 2,
+   "ipa": "tɕokɯseɴ",
+   "gl": {
+    "vi": "đường thẳng",
+    "en": "straight line",
+    "es": "línea recta",
+    "pt": "linha reta",
+    "fr": "ligne droite",
+    "de": "Gerade",
+    "id": "garis lurus",
+    "th": "เส้นตรง",
+    "zh": "直線",
+    "ja": "直線",
+    "ko": "직선",
+    "hi": "सीधी रेखा",
+    "ar": "خط مستقيم",
+    "ru": "прямая",
+    "tr": "doğru çizgi"
+   },
+   "ex": {
+    "ja": "道路は直線です。",
+    "en": "The road is straight."
+   },
+   "rank": 4317,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b",
+    "pitchAi": 1,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "綱",
+   "pos": "n",
+   "kana": "つな",
+   "romaji": "tsuna",
+   "pitch": 2,
+   "jlpt": 2,
+   "ipa": "tsɯna",
+   "gl": {
+    "vi": "cáp",
+    "en": "rope",
+    "es": "cuerda",
+    "pt": "cabo",
+    "fr": "corde",
+    "de": "Seil",
+    "id": "tali",
+    "th": "เชือก",
+    "zh": "绳索",
+    "ja": "綱",
+    "ko": "줄",
+    "hi": "रस्सी",
+    "ar": "حبل",
+    "ru": "канат",
+    "tr": "halat"
+   },
+   "ex": {
+    "ja": "綱で荷物を結びました。",
+    "en": "I tied the luggage with a rope."
+   },
+   "rank": 4341,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b",
+    "pitchAi": 1,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "吊る",
+   "pos": "v",
+   "kana": "つる",
+   "romaji": "tsuru",
+   "pitch": 0,
+   "jlpt": 2,
+   "vclass": "godan",
+   "ipa": "tsɯɾɯ",
+   "gl": {
+    "vi": "treo",
+    "en": "to hang",
+    "es": "colgar",
+    "pt": "pendurar",
+    "fr": "suspendre",
+    "de": "aufhängen",
+    "id": "menggantung",
+    "th": "แขวน",
+    "zh": "吊る",
+    "ja": "吊る",
+    "ko": "걸다",
+    "hi": "लटकाना",
+    "ar": "يعلق",
+    "ru": "вешать",
+    "tr": "asmak"
+   },
+   "ex": {
+    "ja": "絵を壁に吊ります。",
+    "en": "I hang the picture on the wall."
+   },
+   "exForm": "吊ります",
+   "rank": 4353,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b",
+    "pitchAi": 1,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "出入口",
+   "pos": "n",
+   "kana": "でいりぐち",
+   "romaji": "deiriguchi",
+   "pitch": 3,
+   "jlpt": 2,
+   "ipa": "deːɾʲigɯtɕi",
+   "gl": {
+    "vi": "lối vào và ra",
+    "en": "exit and entrance",
+    "es": "entrada y salida",
+    "pt": "entrada e saída",
+    "fr": "entrée et sortie",
+    "de": "Ein- und Ausgang",
+    "id": "pintu masuk dan keluar",
+    "th": "ทางเข้าและออก",
+    "zh": "出入口",
+    "ja": "出入口",
+    "ko": "출입구",
+    "hi": "प्रवेश और निकास",
+    "ar": "مدخل ومخرج",
+    "ru": "вход и выход",
+    "tr": "giriş ve çıkış"
+   },
+   "ex": {
+    "ja": "出入口は右側にあります。",
+    "en": "The entrance/exit is on the right side."
+   },
+   "rank": 4365,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b",
+    "pitchAi": 1,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "でたらめ",
+   "pos": "n",
+   "kana": "でたらめ",
+   "romaji": "detarame",
+   "pitch": 0,
+   "jlpt": 2,
+   "ipa": "detaɾame",
+   "gl": {
+    "vi": "vô nghĩa",
+    "en": "nonsense",
+    "es": "sin sentido",
+    "pt": "sem sentido",
+    "fr": "absurde",
+    "de": "Unsinn",
+    "id": "tidak masuk akal",
+    "th": "ไร้สาระ",
+    "zh": "胡说",
+    "ja": "でたらめ",
+    "ko": "터무니없는",
+    "hi": "बेतुका",
+    "ar": "عبث",
+    "ru": "бессмыслица",
+    "tr": "saçma"
+   },
+   "ex": {
+    "ja": "でたらめな話を聞きました。",
+    "en": "I heard a nonsense story."
+   },
+   "exForm": "でたらめな",
+   "rank": 4377,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b",
+    "pitchAi": 1,
+    "pitchSrc": "ojt",
+    "wikt": "từ loại n ↔ soft-redirect"
+   }
+  },
+  {
+   "word": "どきどき",
+   "pos": "adv",
+   "kana": "どきどき",
+   "romaji": "dokidoki",
+   "pitch": 1,
+   "jlpt": 2,
+   "ipa": "dokʲidokʲi",
+   "gl": {
+    "vi": "đập tim nhanh",
+    "en": "heart pounding",
+    "es": "latido rápido",
+    "pt": "batimento rápido",
+    "fr": "battement rapide",
+    "de": "Herzklopfen",
+    "id": "detak jantung cepat",
+    "th": "หัวใจเต้นเร็ว",
+    "zh": "心跳加速",
+    "ja": "どきどき",
+    "ko": "두근두근",
+    "hi": "धड़कन तेज़",
+    "ar": "خفقان سريع",
+    "ru": "быстрое биение сердца",
+    "tr": "kalp çarpması"
+   },
+   "ex": {
+    "ja": "胸がどきどきします。",
+    "en": "My heart pounds."
+   },
+   "rank": 4425,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b",
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "にこにこ",
+   "pos": "adv",
+   "kana": "にこにこ",
+   "romaji": "nikoniko",
+   "pitch": 1,
+   "jlpt": 2,
+   "ipa": "ɲikoɲiko",
+   "gl": {
+    "vi": "cười tươi",
+    "en": "smiling",
+    "es": "sonriendo",
+    "pt": "sorrindo",
+    "fr": "souriant",
+    "de": "lächelnd",
+    "id": "tersenyum",
+    "th": "ยิ้มแย้ม",
+    "zh": "笑眯眯",
+    "ja": "にこにこ",
+    "ko": "활짝 웃으며",
+    "hi": "मुस्कुराते हुए",
+    "ar": "مبتسم",
+    "ru": "улыбаясь",
+    "tr": "gülümseyerek"
+   },
+   "ex": {
+    "ja": "彼はにこにこ笑います。",
+    "en": "He smiles cheerfully."
+   },
+   "rank": 4485,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b",
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "歯車",
+   "pos": "n",
+   "kana": "はぐるま",
+   "romaji": "haguruma",
+   "pitch": 2,
+   "jlpt": 2,
+   "ipa": "hagɯɾɯma",
+   "gl": {
+    "vi": "bánh răng",
+    "en": "gear, cog-wheel",
+    "es": "engranaje, rueda dentada",
+    "pt": "engrenagem, roda dentada",
+    "fr": "rouage, pignon",
+    "de": "Zahnrad, Getriebe",
+    "id": "roda gigi",
+    "th": "ฟันเฟือง",
+    "zh": "齿轮",
+    "ja": "歯車",
+    "ko": "기어",
+    "hi": "गियर, दाँत वाला पहिया",
+    "ar": "ترس, عجلة مسننة",
+    "ru": "шестерня, зубчатое колесо",
+    "tr": "dişli, çark"
+   },
+   "ex": {
+    "ja": "機械の歯車が壊れました。",
+    "en": "The gear of the machine broke."
+   },
+   "rank": 4533,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "pitchAi": 0,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "果たして",
+   "pos": "adv",
+   "kana": "はたして",
+   "romaji": "hatashite",
+   "pitch": 2,
+   "jlpt": 2,
+   "ipa": "hataɕite",
+   "gl": {
+    "vi": "thật ra",
+    "en": "as was expected, just as one thought, sure enough",
+    "es": "como se esperaba, como se pensaba",
+    "pt": "como se esperava, como se pensava",
+    "fr": "comme on le pensait, comme prévu",
+    "de": "wie erwartet, wie man dachte",
+    "id": "seperti yang diharapkan",
+    "th": "ตามที่คาดไว้",
+    "zh": "果然",
+    "ja": "果たして",
+    "ko": "역시",
+    "hi": "जैसा कि उम्मीद थी",
+    "ar": "كما كان متوقعًا",
+    "ru": "как и ожидалось",
+    "tr": "beklendiği gibi"
+   },
+   "ex": {
+    "ja": "果たして彼は来ました。",
+    "en": "Sure enough, he came."
+   },
+   "rank": 4545,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "pitchAi": 0,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "甚だしい",
+   "pos": "adj",
+   "kana": "はなはだしい",
+   "romaji": "hanahadashii",
+   "pitch": 5,
+   "jlpt": 2,
+   "aclass": "i",
+   "ipa": "hanahadaɕiː",
+   "gl": {
+    "vi": "quá mức",
+    "en": "extreme, excessive, terrible",
+    "es": "extremo, excesivo, terrible",
+    "pt": "extremo, excessivo, terrível",
+    "fr": "extrême, excessif, terrible",
+    "de": "extrem, übermäßig, schrecklich",
+    "id": "ekstrem, berlebihan, mengerikan",
+    "th": "สุดโต่ง, เกินไป, น่าสะพรึงกลัว",
+    "zh": "极端, 过度, 可怕",
+    "ja": "甚だしい",
+    "ko": "극심한",
+    "hi": "अत्यधिक, अत्यधिक, भयानक",
+    "ar": "شديد, مفرط, رهيب",
+    "ru": "чрезмерный, ужасный",
+    "tr": "aşırı, aşırı derecede"
+   },
+   "ex": {
+    "ja": "その失礼は甚だしいです。",
+    "en": "That rudeness is extreme."
+   },
+   "rank": 4557,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "spot": true,
+    "pitchAi": 0,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "張り切る",
+   "pos": "v",
+   "kana": "はりきる",
+   "romaji": "harikiru",
+   "pitch": 3,
+   "jlpt": 2,
+   "vclass": "godan",
+   "ipa": "haɾʲikʲiɾɯ",
+   "gl": {
+    "vi": "hăng hái",
+    "en": "to be in high spirits, to be full of vigor",
+    "es": "animarse, estar entusiasmado",
+    "pt": "animar-se, estar cheio de vigor",
+    "fr": "être plein d'entrain, être très motivé",
+    "de": "sich begeistern, voller Elan sein",
+    "id": "bersemangat, penuh semangat",
+    "th": "เต็มที่, มีพลัง",
+    "zh": "充满活力",
+    "ja": "張り切る",
+    "ko": "열심히 하다",
+    "hi": "उत्साहित होना",
+    "ar": "متحمس, مليء بالحيوية",
+    "ru": "быть в приподнятом настроении",
+    "tr": "coşkulu olmak"
+   },
+   "ex": {
+    "ja": "彼は試合に向かって張り切っています。",
+    "en": "He is enthusiastic about the match."
+   },
+   "exForm": "張り切っています",
+   "rank": 4569,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "pitchAi": 0,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "付属",
+   "pos": "n",
+   "kana": "ふぞく",
+   "romaji": "fuzoku",
+   "pitch": 0,
+   "jlpt": 2,
+   "ipa": "ɸɯzokɯ",
+   "gl": {
+    "vi": "đính kèm",
+    "en": "being attached (to), being affiliated (to), belonging (to), going with",
+    "es": "adjunto",
+    "pt": "anexo",
+    "fr": "annexe",
+    "de": "Zugehörigkeit",
+    "id": "lampiran",
+    "th": "ที่แนบมาด้วย",
+    "zh": "附属",
+    "ja": "付属",
+    "ko": "부속",
+    "hi": "संलग्न",
+    "ar": "ملحق",
+    "ru": "приложение",
+    "tr": "ek"
+   },
+   "ex": {
+    "ja": "付属のマニュアルを読んでください。",
+    "en": "Please read the attached manual."
+   },
+   "rank": 4665,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "ぶらさげる",
+   "pos": "v",
+   "kana": "ぶらさげる",
+   "romaji": "burasageru",
+   "pitch": 0,
+   "jlpt": 2,
+   "vclass": "ichidan",
+   "ipa": "bɯɾasageɾɯ",
+   "gl": {
+    "vi": "treo",
+    "en": "to hang, to suspend, to swing",
+    "es": "colgar",
+    "pt": "pendurar",
+    "fr": "suspendre",
+    "de": "aufhängen",
+    "id": "menggantung",
+    "th": "แขวน",
+    "zh": "悬挂",
+    "ja": "ぶらさげる",
+    "ko": "걸다",
+    "hi": "लटकाना",
+    "ar": "يعلق",
+    "ru": "вешать",
+    "tr": "asmak"
+   },
+   "ex": {
+    "ja": "壁に絵をぶらさげます。",
+    "en": "I will hang a picture on the wall."
+   },
+   "exForm": "ぶらさげます",
+   "rank": 4677,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "ふわふわ",
+   "pos": "adv",
+   "kana": "ふわふわ",
+   "romaji": "fuwafuwa",
+   "pitch": 1,
+   "jlpt": 2,
+   "ipa": "ɸɯwaɸɯwa",
+   "gl": {
+    "vi": "mềm mại",
+    "en": "light, soft",
+    "es": "suave",
+    "pt": "fofo",
+    "fr": "doux",
+    "de": "weich",
+    "id": "lembut",
+    "th": "นุ่ม",
+    "zh": "柔软",
+    "ja": "ふわふわ",
+    "ko": "부드럽다",
+    "hi": "नरम",
+    "ar": "ناعم",
+    "ru": "мягкий",
+    "tr": "yumuşak"
+   },
+   "ex": {
+    "ja": "このクッションはふわふわです。",
+    "en": "This cushion is fluffy."
+   },
+   "rank": 4689,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "pitchAi": 0,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "分類",
+   "pos": "n",
+   "kana": "ぶんるい",
+   "romaji": "bunrui",
+   "pitch": 0,
+   "jlpt": 2,
+   "ipa": "bɯnɾɯi",
+   "gl": {
+    "vi": "phân loại",
+    "en": "classification",
+    "es": "clasificación",
+    "pt": "classificação",
+    "fr": "classification",
+    "de": "Klassifizierung",
+    "id": "klasifikasi",
+    "th": "การจัดประเภท",
+    "zh": "分类",
+    "ja": "分類",
+    "ko": "분류",
+    "hi": "वर्गीकरण",
+    "ar": "تصنيف",
+    "ru": "классификация",
+    "tr": "sınıflandırma"
+   },
+   "ex": {
+    "ja": "本をジャンル別に分類します。",
+    "en": "I classify books by genre."
+   },
+   "rank": 4701,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "別々",
+   "pos": "adv",
+   "kana": "べつべつ",
+   "romaji": "betsubetsu",
+   "pitch": 0,
+   "jlpt": 2,
+   "ipa": "betsɯbetsɯ",
+   "gl": {
+    "vi": "riêng biệt",
+    "en": "separately, individually",
+    "es": "separadamente",
+    "pt": "separadamente",
+    "fr": "séparément",
+    "de": "separat",
+    "id": "terpisah",
+    "th": "แยกกัน",
+    "zh": "分别",
+    "ja": "別々",
+    "ko": "별도로",
+    "hi": "अलग-अलग",
+    "ar": "بشكل منفصل",
+    "ru": "по отдельности",
+    "tr": "ayrı ayrı"
+   },
+   "ex": {
+    "ja": "二人は別々に座ります。",
+    "en": "The two sit separately."
+   },
+   "rank": 4713,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "pitchSrc": "ojt",
+    "wikt": "từ loại adv ↔ soft-redirect"
+   }
+  },
+  {
+   "word": "防止",
+   "pos": "n",
+   "kana": "ぼうし",
+   "romaji": "boushi",
+   "pitch": 0,
+   "jlpt": 2,
+   "ipa": "boːɕi",
+   "gl": {
+    "vi": "ngăn ngừa",
+    "en": "prevention, check",
+    "es": "prevención",
+    "pt": "prevenção",
+    "fr": "prévention",
+    "de": "Verhinderung",
+    "id": "pencegahan",
+    "th": "การป้องกัน",
+    "zh": "防止",
+    "ja": "防止",
+    "ko": "방지",
+    "hi": "रोकथाम",
+    "ar": "منع",
+    "ru": "предотвращение",
+    "tr": "önleme"
+   },
+   "ex": {
+    "ja": "事故の防止が重要です。",
+    "en": "Preventing accidents is important."
+   },
+   "rank": 4725,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "牧場",
+   "pos": "n",
+   "kana": "ぼくじょう",
+   "romaji": "bokujou",
+   "pitch": 0,
+   "jlpt": 2,
+   "ipa": "bokɯdʑoː",
+   "gl": {
+    "vi": "trang trại",
+    "en": "farm (livestock); pasture land",
+    "es": "rancho",
+    "pt": "fazenda",
+    "fr": "ferme",
+    "de": "Weide",
+    "id": "peternakan",
+    "th": "ฟาร์มเลี้ยงสัตว์",
+    "zh": "牧场",
+    "ja": "牧場",
+    "ko": "목장",
+    "hi": "चराई भूमि",
+    "ar": "مزرعة",
+    "ru": "ферма",
+    "tr": "çiftlik"
+   },
+   "ex": {
+    "ja": "牧場で牛を飼っています。",
+    "en": "I raise cows on a farm."
+   },
+   "rank": 4737,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "交じる",
+   "pos": "v",
+   "kana": "まじる",
+   "romaji": "majiru",
+   "pitch": 2,
+   "jlpt": 2,
+   "vclass": "ichidan",
+   "ipa": "madʑiɾɯ",
+   "gl": {
+    "vi": "trộn",
+    "en": "to mix",
+    "es": "mezclar",
+    "pt": "misturar",
+    "fr": "mélanger",
+    "de": "mischen",
+    "id": "mencampur",
+    "th": "ผสม",
+    "zh": "混合",
+    "ja": "交じる",
+    "ko": "섞이다",
+    "hi": "मिलाना",
+    "ar": "يمزج",
+    "ru": "смешиваться",
+    "tr": "karışmak"
+   },
+   "ex": {
+    "ja": "スープに野菜が交じります。",
+    "en": "Vegetables mix into the soup."
+   },
+   "exForm": "交じります",
+   "rank": 4761,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "pitchAi": 0,
+    "pitchSrc": "ojt",
+    "wikt": "từ loại v ↔ soft-redirect"
+   }
+  },
+  {
+   "word": "真っ白",
+   "pos": "adj",
+   "kana": "まっしろ",
+   "romaji": "masshiro",
+   "pitch": 3,
+   "jlpt": 2,
+   "aclass": "na",
+   "ipa": "maɕɕiɾo",
+   "gl": {
+    "vi": "trắng tinh khiết",
+    "en": "pure white",
+    "es": "blanco puro",
+    "pt": "branco puro",
+    "fr": "blanc pur",
+    "de": "reines Weiß",
+    "id": "putih murni",
+    "th": "สีขาวบริสุทธิ์",
+    "zh": "纯白",
+    "ja": "真っ白",
+    "ko": "순백",
+    "hi": "शुद्ध सफ़ेद",
+    "ar": "أبيض نقي",
+    "ru": "чисто белый",
+    "tr": "tamamen beyaz"
+   },
+   "ex": {
+    "ja": "雪が真っ白です。",
+    "en": "The snow is pure white."
+   },
+   "rank": 4773,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "pitchAi": 0,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "人民",
+   "pos": "n",
+   "kana": "じんみん",
+   "romaji": "jinmin",
+   "pitch": 3,
+   "jlpt": 1,
+   "ipa": "dʑimmʲiɴ",
+   "gl": {
+    "vi": "dân chúng",
+    "en": "people, public",
+    "es": "pueblo, público",
+    "pt": "povo, público",
+    "fr": "peuple, public",
+    "de": "Volk, Öffentlichkeit",
+    "id": "rakyat, publik",
+    "th": "ประชาชน, สาธารณะ",
+    "zh": "人民",
+    "ja": "人民",
+    "ko": "인민",
+    "hi": "जनता, सार्वजनिक",
+    "ar": "الشعب، العامة",
+    "ru": "народ, общественность",
+    "tr": "halk, kamu"
+   },
+   "ex": {
+    "ja": "人民は平和を望んでいます。",
+    "en": "The people desire peace."
+   },
+   "rank": 6321,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "pitchAi": 0,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "生計",
+   "pos": "n",
+   "kana": "せいけい",
+   "romaji": "seikei",
+   "pitch": 0,
+   "jlpt": 1,
+   "ipa": "seːkeː",
+   "gl": {
+    "vi": "sinh kế",
+    "en": "livelihood, living",
+    "es": "sustento",
+    "pt": "meio de vida",
+    "fr": "moyens de subsistance",
+    "de": "Lebensunterhalt",
+    "id": "mata pencaharian",
+    "th": "การดำรงชีวิต",
+    "zh": "生計",
+    "ja": "生計",
+    "ko": "생계",
+    "hi": "जीविका",
+    "ar": "معيشة",
+    "ru": "жизненный уровень",
+    "tr": "geçim"
+   },
+   "ex": {
+    "ja": "彼は漁業で生計を立てています。",
+    "en": "He makes a living from fishing."
+   },
+   "rank": 6369,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "正常",
+   "pos": "adj",
+   "kana": "せいじょう",
+   "romaji": "seijou",
+   "pitch": 0,
+   "jlpt": 1,
+   "aclass": "na",
+   "ipa": "seːdʑoː",
+   "gl": {
+    "vi": "bình thường",
+    "en": "normal",
+    "es": "normal",
+    "pt": "normal",
+    "fr": "normal",
+    "de": "normal",
+    "id": "normal",
+    "th": "ปกติ",
+    "zh": "正常",
+    "ja": "正常",
+    "ko": "정상",
+    "hi": "सामान्य",
+    "ar": "طبيعي",
+    "ru": "нормальный",
+    "tr": "normal"
+   },
+   "ex": {
+    "ja": "この機械は正常に動作しています。",
+    "en": "This machine is operating normally."
+   },
+   "rank": 6381,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "征服",
+   "pos": "n",
+   "kana": "せいふく",
+   "romaji": "seifuku",
+   "pitch": 0,
+   "jlpt": 1,
+   "ipa": "seːɸɯkɯ",
+   "gl": {
+    "vi": "chinh phục",
+    "en": "conquest, subjugation, overcoming",
+    "es": "conquista",
+    "pt": "conquista",
+    "fr": "conquête",
+    "de": "Eroberung",
+    "id": "penaklukan",
+    "th": "การพิชิต",
+    "zh": "征服",
+    "ja": "征服",
+    "ko": "정복",
+    "hi": "विजय",
+    "ar": "غزو",
+    "ru": "завоевание",
+    "tr": "fetih"
+   },
+   "ex": {
+    "ja": "歴史家は古代の征服について研究しています。",
+    "en": "Historians study ancient conquests."
+   },
+   "rank": 6393,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "世辞",
+   "pos": "n",
+   "kana": "せじ",
+   "romaji": "seji",
+   "pitch": 0,
+   "jlpt": 1,
+   "ipa": "sedʑi",
+   "gl": {
+    "vi": "khen ngợi giả dối",
+    "en": "flattery, compliment",
+    "es": "halago",
+    "pt": "flato",
+    "fr": "flatterie",
+    "de": "Schmeichelei",
+    "id": "pujian",
+    "th": "คำชมเชย",
+    "zh": "世辞",
+    "ja": "世辞",
+    "ko": "아첨",
+    "hi": "चापलूसी",
+    "ar": "مجاملة",
+    "ru": "льстивость",
+    "tr": "iltifat"
+   },
+   "ex": {
+    "ja": "彼は世辞を言わない人です。",
+    "en": "He is a person who does not give compliments."
+   },
+   "rank": 6405,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "人体",
+   "pos": "n",
+   "kana": "じんたい",
+   "romaji": "jintai",
+   "pitch": 1,
+   "jlpt": 1,
+   "ipa": "dʑintai",
+   "gl": {
+    "vi": "cơ thể người",
+    "en": "human body",
+    "es": "cuerpo humano",
+    "pt": "corpo humano",
+    "fr": "corps humain",
+    "de": "menschlicher Körper",
+    "id": "tubuh manusia",
+    "th": "ร่างกายมนุษย์",
+    "zh": "人体",
+    "ja": "人体",
+    "ko": "인체",
+    "hi": "मानव शरीर",
+    "ar": "جسم الإنسان",
+    "ru": "человеческое тело",
+    "tr": "insan vücudu"
+   },
+   "ex": {
+    "ja": "人体は複雑なシステムです。",
+    "en": "The human body is a complex system."
+   },
+   "rank": 6309,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b",
+    "pitchAi": 0,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "据える",
+   "pos": "v",
+   "kana": "すえる",
+   "romaji": "sueru",
+   "pitch": 0,
+   "jlpt": 1,
+   "vclass": "ichidan",
+   "ipa": "sɯeɾɯ",
+   "gl": {
+    "vi": "đặt, đặt xuống",
+    "en": "to set, to lay, to place",
+    "es": "colocar, poner",
+    "pt": "colocar, pôr",
+    "fr": "poser, placer",
+    "de": "setzen, legen",
+    "id": "menempatkan",
+    "th": "วาง, ตั้ง",
+    "zh": "据える",
+    "ja": "据える",
+    "ko": "두다",
+    "hi": "रखना, स्थापित करना",
+    "ar": "وضع، وضع",
+    "ru": "устанавливать, размещать",
+    "tr": "yerleştirmek"
+   },
+   "ex": {
+    "ja": "鍋を火に据えました。",
+    "en": "I set the pot on the stove."
+   },
+   "exForm": "据えました",
+   "rank": 6333,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b",
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "スラックス",
+   "pos": "n",
+   "kana": "スラックス",
+   "romaji": "surakkusu",
+   "pitch": 2,
+   "jlpt": 1,
+   "ipa": "sɯɾakkɯsɯ",
+   "gl": {
+    "vi": "quần âu",
+    "en": "slacks",
+    "es": "pantalones de vestir",
+    "pt": "calças sociais",
+    "fr": "pantalon de costume",
+    "de": "Anzughose",
+    "id": "celana panjang formal",
+    "th": "กางเกงสแลค",
+    "zh": "西装裤",
+    "ja": "スラックス",
+    "ko": "슬랙스",
+    "hi": "स्लैक्‍स",
+    "ar": "سروال رسمي",
+    "ru": "брюки",
+    "tr": "gömlek pantolon"
+   },
+   "ex": {
+    "ja": "今日はスラックスをはいています。",
+    "en": "I am wearing slacks today."
+   },
+   "rank": 6357,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b",
+    "pitchAi": 0,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "説得",
+   "pos": "n",
+   "kana": "せっとく",
+   "romaji": "settoku",
+   "pitch": 0,
+   "jlpt": 1,
+   "ipa": "settokɯ",
+   "gl": {
+    "vi": "thuyết phục",
+    "en": "persuasion",
+    "es": "persuasión",
+    "pt": "persuasão",
+    "fr": "persuasion",
+    "de": "Überzeugung",
+    "id": "pembujukan",
+    "th": "การชักชวน",
+    "zh": "説得",
+    "ja": "説得",
+    "ko": "설득",
+    "hi": "मनाना",
+    "ar": "إقناع",
+    "ru": "убеждение",
+    "tr": "ikna"
+   },
+   "ex": {
+    "ja": "彼は私を説得しました。",
+    "en": "He persuaded me."
+   },
+   "rank": 6417,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b",
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "脱出",
+   "pos": "n",
+   "kana": "だっしゅつ",
+   "romaji": "dasshutsu",
+   "pitch": 0,
+   "jlpt": 1,
+   "ipa": "daɕɕɯtsɯ",
+   "gl": {
+    "vi": "đào thoát",
+    "en": "escape",
+    "es": "escape",
+    "pt": "fuga",
+    "fr": "évasion",
+    "de": "Flucht",
+    "id": "pelarian",
+    "th": "การหลบหนี",
+    "zh": "逃脱",
+    "ja": "脱出",
+    "ko": "탈출",
+    "hi": "पलायन",
+    "ar": "هروب",
+    "ru": "побег",
+    "tr": "kaçış"
+   },
+   "ex": {
+    "ja": "脱出に成功しました。",
+    "en": "The escape was successful."
+   },
+   "rank": 6561,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b",
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "束ねる",
+   "pos": "v",
+   "kana": "たばねる",
+   "romaji": "tabaneru",
+   "pitch": 3,
+   "jlpt": 1,
+   "vclass": "ichidan",
+   "ipa": "tabaneɾɯ",
+   "gl": {
+    "vi": "buộc lại",
+    "en": "to tie up in a bundle, to control",
+    "es": "atar en un haz",
+    "pt": "amarrar em feixe",
+    "fr": "lier en faisceau",
+    "de": "bündeln",
+    "id": "mengikat dalam bundel",
+    "th": "มัดเป็นกอง",
+    "zh": "束缚",
+    "ja": "束ねる",
+    "ko": "묶다",
+    "hi": "गुच्छा बनाना",
+    "ar": "ربط في حزمة",
+    "ru": "связывать в связку",
+    "tr": "demetlemek"
+   },
+   "ex": {
+    "ja": "紙を束ねます。",
+    "en": "I bundle the paper."
+   },
+   "exForm": "束ねます",
+   "rank": 6573,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b",
+    "pitchAi": 0,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "治安",
+   "pos": "n",
+   "kana": "ちあん",
+   "romaji": "chian",
+   "pitch": 0,
+   "jlpt": 1,
+   "ipa": "tɕiaɴ",
+   "gl": {
+    "vi": "an ninh công cộng",
+    "en": "public order, security",
+    "es": "seguridad pública",
+    "pt": "segurança pública",
+    "fr": "sécurité publique",
+    "de": "öffentliche Sicherheit",
+    "id": "keamanan publik",
+    "th": "ความปลอดภัยสาธารณะ",
+    "zh": "治安",
+    "ja": "治安",
+    "ko": "치안",
+    "hi": "सार्वजनिक सुरक्षा",
+    "ar": "الأمن العام",
+    "ru": "общественный порядок",
+    "tr": "kamu güvenliği"
+   },
+   "ex": {
+    "ja": "治安は良好です。",
+    "en": "Public order is good."
+   },
+   "rank": 6609,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b",
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "蝶",
+   "pos": "n",
+   "kana": "ちょう",
+   "romaji": "chou",
+   "pitch": 1,
+   "jlpt": 1,
+   "ipa": "tɕoː",
+   "gl": {
+    "vi": "bướm",
+    "en": "butterfly",
+    "es": "mariposa",
+    "pt": "borboleta",
+    "fr": "papillon",
+    "de": "Schmetterling",
+    "id": "kupu-kupu",
+    "th": "ผีเสื้อ",
+    "zh": "蝴蝶",
+    "ja": "蝶",
+    "ko": "나비",
+    "hi": "तितली",
+    "ar": "فراشة",
+    "ru": "бабочка",
+    "tr": "kelebek"
+   },
+   "ex": {
+    "ja": "蝶が花の上にとまっています。",
+    "en": "A butterfly is perched on the flower."
+   },
+   "rank": 6645,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b",
+    "pitchAi": 0,
+    "pitchSrc": "ojt"
+   }
+  }
+ ],
+ "review": "claude-qc-sample"
+}
