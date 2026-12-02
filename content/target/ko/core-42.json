@@ -1,0 +1,484 @@
+{
+  "v": 1,
+  "tl": "ko",
+  "variant": "ko-KR",
+  "status": "reviewed",
+  "source": {
+    "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 ko_full",
+    "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/ko/ko_full.txt",
+    "license": "CC BY-SA 4.0 (dữ liệu) – chỉ dùng thứ hạng để chọn từ; ghi công trong spec"
+  },
+  "words": [
+    {
+      "word": "감자",
+      "pos": "n",
+      "pron": "감자",
+      "romaja": "gamja",
+      "topik": 1,
+      "hanja": "甘藷",
+      "ipa": "kamdʑa",
+      "gl": {
+        "vi": "khoai tây",
+        "en": "potato",
+        "es": "patata",
+        "pt": "batata",
+        "fr": "pomme de terre",
+        "de": "Kartoffel",
+        "id": "kentang",
+        "th": "มันฝรั่ง",
+        "zh": "土豆",
+        "ja": "ジャガイモ",
+        "ko": "감자",
+        "hi": "आलू",
+        "ar": "بطاطس",
+        "ru": "картофель",
+        "tr": "patates"
+      },
+      "ex": {
+        "ko": "감자를 씻어요?",
+        "en": "Do you wash the potatoes?"
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "spot": true
+      },
+      "rank": 6602
+    },
+    {
+      "word": "천재",
+      "pos": "n",
+      "pron": "천재",
+      "romaja": "cheonjae",
+      "topik": 2,
+      "hanja": "天才",
+      "ipa": "tɕʰʌndʑɛ",
+      "gl": {
+        "vi": "thiên tài",
+        "en": "genius",
+        "es": "genio",
+        "pt": "gênio",
+        "fr": "génie",
+        "de": "Genie",
+        "id": "jenius",
+        "th": "อัจฉริยะ",
+        "zh": "天才",
+        "ja": "天才",
+        "ko": "천재",
+        "hi": "प्रतिभा",
+        "ar": "عبقري",
+        "ru": "гений",
+        "tr": "deha"
+      },
+      "ex": {
+        "ko": "그는 천재예요.",
+        "en": "He is a genius."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 8716
+    },
+    {
+      "word": "절반",
+      "pos": "n",
+      "pron": "절반",
+      "romaja": "jeolban",
+      "topik": 2,
+      "ipa": "tɕʌlban",
+      "gl": {
+        "en": "half",
+        "es": "mitad",
+        "fr": "moitié",
+        "de": "halb",
+        "vi": "nửa",
+        "pt": "metade",
+        "id": "setengah",
+        "th": "ครึ่ง",
+        "zh": "一半",
+        "ja": "半分",
+        "ko": "절반",
+        "hi": "आधा",
+        "ar": "نصف",
+        "ru": "половина",
+        "tr": "yarı"
+      },
+      "ex": {
+        "ko": "사과의 절반을 먹었어요.",
+        "en": "I ate half of the apple."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 10851
+    },
+    {
+      "word": "크리켓",
+      "pos": "n",
+      "pron": "크리켇",
+      "romaja": "keuriket",
+      "topik": 4,
+      "ipa": "kʰɯɾikʰet̚",
+      "gl": {
+        "en": "cricket (sport)",
+        "es": "críquet",
+        "fr": "cricket",
+        "de": "Cricket",
+        "vi": "cricket",
+        "pt": "críquete",
+        "id": "kriket",
+        "th": "คริกเก็ต",
+        "zh": "板球",
+        "ja": "クリケット",
+        "ko": "크리켓",
+        "hi": "क्रिकेट",
+        "ar": "الكريكيت",
+        "ru": "крикет",
+        "tr": "kriket"
+      },
+      "ex": {
+        "ko": "그는 크리켓을 좋아해요.",
+        "en": "He likes cricket."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 10984
+    },
+    {
+      "word": "성질",
+      "pos": "n",
+      "pron": "성질",
+      "romaja": "seongjil",
+      "topik": 2,
+      "hanja": "性質",
+      "ipa": "sʌŋdʑil",
+      "gl": {
+        "en": "temper",
+        "es": "carácter",
+        "fr": "tempérament",
+        "de": "Temperament",
+        "vi": "tính khí, tính chất",
+        "pt": "temperamento",
+        "id": "sifat",
+        "th": "อารมณ์",
+        "zh": "性格",
+        "ja": "性格",
+        "ko": "성질",
+        "hi": "स्वभाव",
+        "ar": "طبع",
+        "ru": "темперамент",
+        "tr": "mizaç"
+      },
+      "ex": {
+        "ko": "그는 성질이 급해요.",
+        "en": "He has a quick temper."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 11059
+    },
+    {
+      "word": "내리다",
+      "pos": "v",
+      "pron": "내리다",
+      "romaja": "naerida",
+      "topik": 1,
+      "conj": "reg",
+      "ipa": "nɛɾida",
+      "gl": {
+        "vi": "xuống; rơi (mưa, tuyết); xuống xe",
+        "en": "to go down; to fall (rain, snow); to get off",
+        "es": "bajar",
+        "pt": "descer",
+        "fr": "descendre",
+        "de": "herunterkommen",
+        "id": "turun",
+        "th": "ลง",
+        "zh": "下雨或下车",
+        "ja": "降る・降りる",
+        "ko": "내리다",
+        "hi": "उतरना",
+        "ar": "ينزل",
+        "ru": "спускаться",
+        "tr": "inmek"
+      },
+      "ex": {
+        "ko": "비가 내리면 좋겠어요.",
+        "en": "I wish it would rain."
+      },
+      "exForm": "내리면",
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 14113
+    },
+    {
+      "word": "갈기갈기",
+      "pos": "adv",
+      "pron": "갈기갈기",
+      "romaja": "galgigalgi",
+      "topik": 4,
+      "ipa": "kalɡiɡalɡi",
+      "gl": {
+        "ko": "갈기갈기",
+        "en": "to shreds",
+        "es": "desgarrado",
+        "pt": "despedaçado",
+        "fr": "déchiré en morceaux",
+        "de": "zerrissen",
+        "id": "sobek berantakan",
+        "th": "ฉีกเป็นชิ้น",
+        "zh": "支离破碎",
+        "ja": "バラバラに裂けた",
+        "hi": "टुकड़ों में फटा",
+        "ar": "ممزق إلى قطع",
+        "ru": "разорванный на куски",
+        "tr": "parçalanmış",
+        "vi": "xé nát vụn"
+      },
+      "ex": {
+        "ko": "옷이 갈기갈기 찢어졌어요.",
+        "en": "The clothes were torn to pieces."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 15607
+    },
+    {
+      "word": "모드",
+      "pos": "n",
+      "pron": "모드",
+      "romaja": "modeu",
+      "topik": 3,
+      "ipa": "modɯ",
+      "gl": {
+        "ko": "모드",
+        "en": "mode",
+        "es": "modo",
+        "pt": "modo",
+        "fr": "mode",
+        "de": "Modus",
+        "id": "mode",
+        "th": "โหมด",
+        "zh": "模式",
+        "ja": "モード",
+        "hi": "मोड",
+        "ar": "وضع",
+        "ru": "режим",
+        "tr": "mod",
+        "vi": "chế độ"
+      },
+      "ex": {
+        "ko": "새로운 모드를 선택했어요.",
+        "en": "I selected a new mode."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 15826
+    },
+    {
+      "word": "테니스",
+      "pos": "n",
+      "pron": "테니스",
+      "romaja": "teniseu",
+      "topik": 2,
+      "ipa": "tʰenisɯ",
+      "gl": {
+        "ko": "테니스",
+        "en": "tennis",
+        "es": "tenis",
+        "pt": "tênis",
+        "fr": "tennis",
+        "de": "Tennis",
+        "id": "tenis",
+        "th": "เทนนิส",
+        "zh": "网球",
+        "ja": "テニス",
+        "hi": "टेनिस",
+        "ar": "تنس",
+        "ru": "теннис",
+        "tr": "tenis",
+        "vi": "quần vợt"
+      },
+      "ex": {
+        "ko": "테니스를 즐겨요.",
+        "en": "I enjoy tennis."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 15973
+    },
+    {
+      "word": "화물",
+      "pos": "n",
+      "pron": "화물",
+      "romaja": "hwamul",
+      "topik": 2,
+      "hanja": "貨物",
+      "ipa": "hwamul",
+      "gl": {
+        "vi": "hàng hoá",
+        "en": "cargo",
+        "es": "carga",
+        "pt": "carga",
+        "fr": "fret",
+        "de": "Fracht",
+        "id": "kargo",
+        "th": "สินค้า",
+        "zh": "货物",
+        "ja": "貨物",
+        "ko": "화물",
+        "hi": "माल",
+        "ar": "شحنة",
+        "ru": "груз",
+        "tr": "kargo"
+      },
+      "ex": {
+        "ko": "화물을 보냈어요.",
+        "en": "I sent the cargo."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "gemini-3.6-flash",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 17776
+    },
+    {
+      "word": "올라오다",
+      "pos": "v",
+      "pron": "올라오다",
+      "romaja": "ollaoda",
+      "topik": 2,
+      "conj": "reg",
+      "ipa": "ollaoda",
+      "gl": {
+        "vi": "lên",
+        "en": "to come up",
+        "es": "subir",
+        "pt": "subir",
+        "fr": "monter",
+        "de": "aufsteigen",
+        "id": "naik",
+        "th": "ขึ้นมา",
+        "zh": "上来",
+        "ja": "上がる",
+        "ko": "올라오다",
+        "hi": "आना",
+        "ar": "يأتي إلى الأعلى",
+        "ru": "подниматься",
+        "tr": "yukarı gelmek"
+      },
+      "ex": {
+        "ko": "그는 계단을 올라와요.",
+        "en": "He comes up the stairs."
+      },
+      "exForm": "올라와요",
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "gemini-3.6-flash",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 17831
+    }
+  ]
+}

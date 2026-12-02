@@ -741,14 +741,14 @@
   },
   "target:ko": {
    "name": "Đích ko",
-   "score": 81.6,
-   "coverage": 81.6,
+   "score": 82.4,
+   "coverage": 82.4,
    "pass": 100,
    "errors": 0,
    "parts": [
     {
      "k": "từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4)",
-     "have": 1382,
+     "have": 1454,
      "std": 3000,
      "w": 30,
      "future": true
@@ -857,7 +857,7 @@
   },
   "target": {
    "name": "Ngôn ngữ đích",
-   "score": 95.6,
+   "score": 95.8,
    "coverage": 0,
    "pass": 100,
    "errors": 0,

@@ -1,0 +1,316 @@
+{
+  "v": 1,
+  "tl": "ko",
+  "variant": "ko-KR",
+  "status": "reviewed",
+  "source": {
+    "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 ko_full",
+    "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/ko/ko_full.txt",
+    "license": "CC BY-SA 4.0 (dữ liệu) – chỉ dùng thứ hạng để chọn từ; ghi công trong spec"
+  },
+  "words": [
+    {
+      "word": "살해",
+      "pos": "n",
+      "pron": "살해",
+      "romaja": "salhae",
+      "topik": 4,
+      "ipa": "salhɛ",
+      "gl": {
+        "en": "murder",
+        "es": "asesinato",
+        "fr": "meurtre",
+        "de": "Mord",
+        "pt": "assassinato",
+        "vi": "giết người",
+        "id": "pembunuhan",
+        "th": "การฆาตกรรม",
+        "zh": "谋杀",
+        "ja": "殺人",
+        "ko": "살해",
+        "hi": "हत्या",
+        "ar": "قتل",
+        "ru": "убийство",
+        "tr": "cinayet"
+      },
+      "ex": {
+        "ko": "그는 살해 사건을 조사했어요.",
+        "en": "He investigated the murder case."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 4276
+    },
+    {
+      "word": "실례",
+      "pos": "n",
+      "pron": "실례",
+      "romaja": "sillye",
+      "topik": 2,
+      "ipa": "ɕillje",
+      "gl": {
+        "en": "rudeness; excuse me",
+        "es": "disculpa",
+        "fr": "excusez-moi",
+        "de": "Entschuldigung",
+        "pt": "com licença",
+        "vi": "xin lỗi",
+        "id": "maaf",
+        "th": "ขอโทษ",
+        "zh": "失礼",
+        "ja": "失礼",
+        "ko": "실례",
+        "hi": "माफ़ कीजिए",
+        "ar": "عذرًا",
+        "ru": "извините",
+        "tr": "affedersiniz"
+      },
+      "ex": {
+        "ko": "실례지만, 물 좀 주세요.",
+        "en": "Excuse me, could you give me some water?"
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "spot": true
+      },
+      "rank": 4628
+    },
+    {
+      "word": "응급",
+      "pos": "n",
+      "pron": "응급",
+      "romaja": "eunggeup",
+      "topik": 3,
+      "ipa": "ɯŋɡɯp̚",
+      "gl": {
+        "en": "emergency",
+        "es": "emergencia",
+        "fr": "urgence",
+        "de": "Notfall",
+        "pt": "emergência",
+        "vi": "cấp cứu",
+        "id": "darurat",
+        "th": "ฉุกเฉิน",
+        "zh": "紧急",
+        "ja": "緊急",
+        "ko": "응급",
+        "hi": "आपातकाल",
+        "ar": "طوارئ",
+        "ru": "чрезвычайная ситуация",
+        "tr": "acil"
+      },
+      "ex": {
+        "ko": "응급 상황이에요.",
+        "en": "It’s an emergency."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 5190
+    },
+    {
+      "word": "케이크",
+      "pos": "n",
+      "pron": "케이크",
+      "romaja": "keikeu",
+      "topik": 2,
+      "ipa": "kʰeikʰɯ",
+      "gl": {
+        "vi": "bánh",
+        "en": "cake",
+        "es": "pastel",
+        "pt": "bolo",
+        "fr": "gâteau",
+        "de": "Kuchen",
+        "id": "kue",
+        "th": "เค้ก",
+        "zh": "蛋糕",
+        "ja": "ケーキ",
+        "ko": "케이크",
+        "hi": "केक",
+        "ar": "كعكة",
+        "ru": "торт",
+        "tr": "kek"
+      },
+      "ex": {
+        "ko": "생일에 케이크를 샀어요.",
+        "en": "I bought a cake for my birthday."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 6296
+    },
+    {
+      "word": "더하다",
+      "pos": "v",
+      "pron": "더하다",
+      "romaja": "deohada",
+      "topik": 2,
+      "conj": "reg",
+      "ipa": "tʌhada",
+      "gl": {
+        "vi": "thêm vào, cộng",
+        "en": "to add",
+        "es": "añadido",
+        "pt": "adicionado",
+        "fr": "ajouté",
+        "de": "hinzugefügt",
+        "id": "ditambahkan",
+        "th": "เพิ่ม",
+        "zh": "添加的",
+        "ja": "追加された",
+        "ko": "더한",
+        "hi": "जोड़ दिया",
+        "ar": "مضاف",
+        "ru": "добавленный",
+        "tr": "eklenmiş"
+      },
+      "ex": {
+        "ko": "물에 소금을 더했어요.",
+        "en": "I added salt to the water."
+      },
+      "exForm": "더했어요",
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 7058
+    },
+    {
+      "word": "변신",
+      "pos": "n",
+      "pron": "변신",
+      "romaja": "byeonsin",
+      "topik": 2,
+      "hanja": "變身",
+      "ipa": "pjʌnɕin",
+      "gl": {
+        "vi": "biến hình",
+        "en": "transformation",
+        "es": "transformación",
+        "pt": "transformação",
+        "fr": "transformation",
+        "de": "Verwandlung",
+        "id": "transformasi",
+        "th": "การแปลงร่าง",
+        "zh": "变身",
+        "ja": "変身",
+        "ko": "변신",
+        "hi": "रूपांतरण",
+        "ar": "تحول",
+        "ru": "превращение",
+        "tr": "dönüşüm"
+      },
+      "ex": {
+        "ko": "그는 변신을 했어요.",
+        "en": "He transformed."
+      },
+      "exForm": "변신을 했어요",
+      "rank": 9649,
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+          "qwen/qwen3.8-27b"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "fixed": "@cf/openai/gpt-oss-120b"
+      }
+    },
+    {
+      "word": "산책",
+      "pos": "n",
+      "pron": "산책",
+      "romaja": "sanchaek",
+      "topik": 1,
+      "hanja": "散策",
+      "ipa": "santɕʰɛk̚",
+      "gl": {
+        "vi": "đi dạo",
+        "en": "walk",
+        "es": "paseo",
+        "pt": "caminhada",
+        "fr": "promenade",
+        "de": "Spaziergang",
+        "id": "jalan-jalan",
+        "th": "การเดินเล่น",
+        "zh": "散步",
+        "ja": "散歩",
+        "ko": "산책",
+        "hi": "सैर",
+        "ar": "نزهة",
+        "ru": "прогулка",
+        "tr": "yürüyüş"
+      },
+      "ex": {
+        "ko": "우리는 산책을 해요.",
+        "en": "We take a walk."
+      },
+      "exForm": "산책을 해요",
+      "rank": 9863,
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+          "qwen/qwen3.8-27b"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "fixed": "@cf/openai/gpt-oss-120b"
+      }
+    }
+  ]
+}
