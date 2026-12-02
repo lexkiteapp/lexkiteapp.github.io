@@ -67,7 +67,7 @@
       <div class="grid" style="grid-template-columns:minmax(0,1fr) 300px;align-items:start" id="spGrid">
         <div class="stack">
           <div class="card">
-            <div class="row between"><span class="chip">${esc(t(P.desc))}</span><span class="row nowrap" style="gap:.5rem"><span class="tiny muted" id="qIdx"></span><button class="btn sm primary" id="spFin" data-lk-primary>${t('Xong')}</button></span></div>
+            <div class="row between"><span class="chip">${esc(t(P.desc))}</span><span class="row nowrap" style="gap:.5rem"><span class="tiny muted" id="qIdx"></span><button class="btn sm" id="spFin" data-lk-primary>${t('Xong')}</button></span></div>
             <div id="qBox" style="margin-top:.8rem"></div>
             <div class="row" style="margin-top:1rem"><button class="btn" id="hear">🔊 ${t('Nghe giám khảo hỏi')}</button>${qs.length > 1 ? `<button class="btn ghost" id="nextQ">${t('Câu khác')} →</button>` : ''}<button class="btn ghost" id="spSkip" data-lk-skip>${t('Bỏ qua')}</button></div>
           </div>
