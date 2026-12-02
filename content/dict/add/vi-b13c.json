@@ -1,0 +1,752 @@
+{
+ "subset": {
+  "mis": [
+   {
+    "w": "A subset from the students passed the test.",
+    "r": "A subset of the students passed the test.",
+    "why": "Subset đi với of, không phải from, để chỉ nhóm lớn hơn mà nó thuộc về."
+   },
+   {
+    "w": "We analysed a sub set of the data.",
+    "r": "We analysed a subset of the data.",
+    "why": "Subset viết liền thành một từ, không tách khoảng trắng."
+   }
+  ],
+  "u": "Subset chỉ một nhóm nhỏ hơn được lấy ra từ một nhóm lớn hơn, và hầu như luôn đi trong khung a subset of cùng với toàn bộ nhóm. Từ này phổ biến trong toán, thống kê và dữ liệu, nhưng cũng dùng trong báo cáo thường ngày (a subset of customers). Khác với sample, subset không nhất thiết là ngẫu nhiên; khác với part, nó ngụ ý một nhóm rõ ràng có các thành viên xác định."
+ },
+ "substrate": {
+  "mis": [
+   {
+    "w": "The enzyme acts at one substrate.",
+    "r": "The enzyme acts on one substrate.",
+    "why": "Trong hóa sinh, enzyme tác động lên (act on) cơ chất của nó, nên giới từ là on."
+   },
+   {
+    "w": "The roots need a good substrates.",
+    "r": "The roots need a good substrate.",
+    "why": "Sau a good phải là danh từ số ít, nên substrate không được thêm s."
+   }
+  ],
+  "u": "Substrate là từ chuyên ngành với hai cách dùng phổ biến. Trong sinh học và hóa học, nó là chất mà enzyme tác động lên (cơ chất). Trong làm vườn, nuôi cá cảnh và khoa học vật liệu, nó là bề mặt hoặc vật liệu để sinh vật phát triển hay để phủ lớp lên. Đừng nhầm với substance trong lời nói chung; substrate luôn hàm ý có thứ khác tác động hoặc sống trên nó."
+ },
+ "suburban": {
+  "mis": [
+   {
+    "w": "They live in a suburb area.",
+    "r": "They live in a suburban area.",
+    "why": "Suburb là danh từ; để mô tả một khu vực cần dùng tính từ suburban."
+   },
+   {
+    "w": "He moved to the suburban of London.",
+    "r": "He moved to the suburbs of London.",
+    "why": "Suburban là tính từ nên không thể thay cho danh từ suburbs sau the."
+   }
+  ],
+  "u": "Suburban mô tả nơi chốn, nhà cửa hay lối sống ở các khu dân cư quanh một thành phố. Từ này có thể trung tính (a suburban school) nhưng thường gợi cảm giác yên tĩnh, thoải mái và khá bình thường, như trong suburban sprawl hay suburban boredom. Danh từ tương ứng là suburb, thường ở dạng số nhiều the suburbs; suburban chỉ đứng trước danh từ hoặc sau be."
+ },
+ "succulent": {
+  "mis": [
+   {
+    "w": "Succulents needs very little water.",
+    "r": "Succulents need very little water.",
+    "why": "Chủ ngữ số nhiều đi với động từ số nhiều need, không có -s."
+   },
+   {
+    "w": "I bought a succulant for my desk.",
+    "r": "I bought a succulent for my desk.",
+    "why": "Đuôi từ viết là -ent, không phải -ant."
+   }
+  ],
+  "u": "Là danh từ, succulent chỉ loài cây như lô hội hay cây ngọc bích, trữ nước trong lá hoặc thân dày và mọng. Xương rồng là succulent, nhưng không phải succulent nào cũng là xương rồng. Cùng từ này còn là tính từ chỉ món ăn mọng nước, ngon (a succulent steak), nên hãy xem ngữ cảnh. Người làm vườn thường khuyên tưới succulent thật ít vì tưới quá nhiều sẽ làm cây chết."
+ },
+ "suitor": {
+  "mis": [
+   {
+    "w": "He is a suiter of the princess.",
+    "r": "He is a suitor of the princess.",
+    "why": "Từ này viết đuôi -or, không phải -er."
+   },
+   {
+    "w": "Several suitors wanted marry the princess.",
+    "r": "Several suitors wanted to marry the princess.",
+    "why": "Want theo sau bởi động từ nguyên mẫu có to, không phải động từ trần."
+   }
+  ],
+  "u": "Suitor là từ hơi cổ chỉ người đàn ông tán tỉnh, theo đuổi một người phụ nữ, chủ yếu gặp trong truyện, lịch sử và văn hài hước. Trong tin kinh doanh nó có nghĩa bóng hiện đại: công ty muốn mua lại công ty khác là một suitor, như a potential suitor for the bank. Đừng nhầm với suit hay suitable; từ này đọc là SOO-ter."
+ },
+ "supergiant": {
+  "mis": [
+   {
+    "w": "Betelgeuse is a super giant.",
+    "r": "Betelgeuse is a supergiant.",
+    "why": "Thuật ngữ thiên văn này viết liền thành một từ."
+   },
+   {
+    "w": "A supergiant stars collapses at the end.",
+    "r": "A supergiant star collapses at the end.",
+    "why": "Supergiant đứng như tính từ trước star, và star giữ số ít sau a."
+   }
+  ],
+  "u": "Supergiant là thuật ngữ thiên văn chỉ một trong những loại sao lớn và sáng nhất, lớn hơn nhiều so với sao khổng lồ thông thường. Sao siêu khổng lồ đỏ như Betelgeuse thì nguội, còn sao siêu khổng lồ xanh thì nóng. Vì đốt nhiên liệu rất nhanh, chúng thường kết thúc đời bằng vụ nổ siêu tân tinh. Từ này vừa là danh từ vừa là từ bổ nghĩa: a supergiant hoặc a supergiant star."
+ },
+ "surfactant": {
+  "mis": [
+   {
+    "w": "Surfactants increase the surface tension of water.",
+    "r": "Surfactants lower the surface tension of water.",
+    "why": "Theo định nghĩa, chất hoạt động bề mặt làm giảm sức căng bề mặt chứ không làm tăng."
+   },
+   {
+    "w": "Soap is a surfactants.",
+    "r": "Soap is a surfactant.",
+    "why": "Sau a cần dạng số ít nên bỏ s số nhiều."
+   }
+  ],
+  "u": "Surfactant là từ khoa học chỉ hợp chất làm giảm sức căng bề mặt của chất lỏng, nên xà phòng, dầu gội và nhiều sản phẩm tẩy rửa đều chứa nó. Từ này là dạng rút gọn của surface active agent. Trong y học, chất hoạt động bề mặt ở phổi giúp các túi khí của trẻ sơ sinh luôn mở. Đây là danh từ đếm được nên nói a surfactant hoặc surfactants."
+ },
+ "surgical": {
+  "mis": [
+   {
+    "w": "He needs a surgery treatment.",
+    "r": "He needs surgical treatment.",
+    "why": "Dùng tính từ surgical để mô tả phương pháp điều trị; surgery là danh từ chỉ chính ca phẫu thuật."
+   },
+   {
+    "w": "The surgical was successful.",
+    "r": "The surgery was successful.",
+    "why": "Surgical là tính từ cần đi với danh từ; ca mổ gọi là surgery."
+   }
+  ],
+  "u": "Surgical là tính từ chỉ mọi thứ liên quan đến phẫu thuật: dụng cụ phẫu thuật, đội phẫu thuật, khoa ngoại. Nó còn có nghĩa bóng là cực kỳ chính xác và có giới hạn, như trong a surgical strike chỉ đánh trúng một mục tiêu. Hãy nhớ danh từ là surgery, còn người mổ là surgeon. Điều trị surgical thường được đặt đối lập với điều trị nội khoa bằng thuốc."
+ },
+ "surplus": {
+  "mis": [
+   {
+    "w": "There is a surplus in food this year.",
+    "r": "There is a surplus of food this year.",
+    "why": "Surplus đi với of để nêu thứ bị dư."
+   },
+   {
+    "w": "The country exports more than it imports, so it has a trade deficit.",
+    "r": "The country exports more than it imports, so it has a trade surplus.",
+    "why": "Surplus nghĩa là nhiều hơn mức cần; xuất khẩu nhiều hơn nhập khẩu tạo ra thặng dư (surplus), không phải thâm hụt."
+   }
+  ],
+  "u": "Surplus chỉ lượng còn dư sau khi đã đáp ứng nhu cầu, rất phổ biến trong kinh tế (a budget surplus), nông nghiệp (surplus grain) và cửa hàng (hàng dư bán rẻ). Nó vừa là danh từ vừa là tính từ. Từ trái nghĩa là deficit hoặc shortage. Khác với excess thuần túy, surplus thường nghe trung tính hoặc thậm chí tích cực, vì phần dư có thể để dành, bán hoặc chia sẻ."
+ },
+ "surrealistic": {
+  "mis": [
+   {
+    "w": "Dalí was a surrealistic.",
+    "r": "Dalí was a surrealist.",
+    "why": "Người theo trào lưu này là surrealist; surrealistic chỉ là tính từ."
+   },
+   {
+    "w": "His paintings are very surrealism.",
+    "r": "His paintings are very surrealistic.",
+    "why": "Sau very cần tính từ chứ không phải danh từ surrealism."
+   }
+  ],
+  "u": "Surrealistic mô tả nghệ thuật, hình ảnh hay cảnh tượng theo phong cách siêu thực, với những sự kết hợp phi logic như trong mơ, lạ lùng nhưng sống động. Từ này trang trọng hơn và gắn với nghệ thuật nhiều hơn surreal, vốn cũng dùng cho những khoảnh khắc kỳ lạ ngoài đời (cả ngày thấy thật phi thực). Hãy nhớ người theo trào lưu là surrealist, còn trào lưu là surrealism."
+ },
+ "susceptibility": {
+  "mis": [
+   {
+    "w": "Her susceptibility of infection is high.",
+    "r": "Her susceptibility to infection is high.",
+    "why": "Susceptibility đi với giới từ to, không phải of."
+   },
+   {
+    "w": "Children are susceptibility to colds.",
+    "r": "Children are susceptible to colds.",
+    "why": "Sau are cần tính từ susceptible, không phải danh từ susceptibility."
+   }
+  ],
+  "u": "Susceptibility là trạng thái dễ bị tác động bởi điều gì đó, thường là điều có hại như bệnh tật, áp lực hay sai sót. Cấu trúc điển hình là susceptibility to cộng danh từ. Từ này phổ biến trong y học, sinh học và tâm lý học và khá trang trọng. Tính từ tương ứng là susceptible, đôi khi còn có nghĩa dễ bị ảnh hưởng về mặt cảm xúc."
+ },
+ "swap": {
+  "mis": [
+   {
+    "w": "I swapped my old phone with a new one.",
+    "r": "I swapped my old phone for a new one.",
+    "why": "Swap thứ này for thứ khác; with dùng cho người mà bạn đổi cùng."
+   },
+   {
+    "w": "They swapped the seats each other.",
+    "r": "They swapped seats.",
+    "why": "Swap đã hàm ý hai bên, nên không thêm each other, và seats ở đây không cần the."
+   }
+  ],
+  "u": "Swap nghĩa là đưa thứ này và nhận thứ khác, mang sắc thái thân mật, không trang trọng. Cấu trúc là swap A for B và swap something with someone. Nó cũng dùng không có tân ngữ khi mọi người đổi chỗ cho nhau (Can we swap?). Trong nhiều trường hợp nó giống switch, nhưng swap nhấn mạnh sự trao đổi qua lại, còn switch có thể chỉ một lần đổi."
+ },
+ "swindle": {
+  "mis": [
+   {
+    "w": "He swindled my money.",
+    "r": "He swindled me out of my money.",
+    "why": "Nạn nhân là tân ngữ của swindle, còn thứ bị lấy đi đứng sau out of."
+   },
+   {
+    "w": "She was swindle by a stranger.",
+    "r": "She was swindled by a stranger.",
+    "why": "Câu bị động cần quá khứ phân từ swindled."
+   }
+  ],
+  "u": "Swindle nghĩa là lừa ai đó, nhất là để lấy tiền, bằng sự gian dối hoặc một kế hoạch giả khéo léo. Cấu trúc thông dụng là swindle someone out of something. Từ này mạnh hơn và mang tính tội phạm hơn trick, và bạn có thể swindle một người hoặc một công ty. Là danh từ, a swindle là chính mưu đồ lừa đảo. Kẻ thực hiện gọi là swindler."
+ },
+ "sword": {
+  "mis": [
+   {
+    "w": "I saw an old sord in the museum.",
+    "r": "I saw an old sword in the museum.",
+    "why": "Chữ w không đọc nhưng vẫn phải viết: sword."
+   },
+   {
+    "w": "Social media is a double-edge sword.",
+    "r": "Social media is a double-edged sword.",
+    "why": "Thành ngữ dùng tính từ double-edged, có đuôi -ed."
+   }
+  ],
+  "u": "Sword là vũ khí có lưỡi kim loại dài và cán cầm. Từ này xuất hiện trong lịch sử, truyện giả tưởng và thể thao (đấu kiếm). Các thành ngữ nổi tiếng gồm a double-edged sword, nghĩa là thứ có cả mặt tốt lẫn xấu, và cross swords, nghĩa là tranh cãi. Chữ w câm nên đọc như sord. Sword có lưỡi dài, còn dao (knife) ngắn hơn nhiều."
+ },
+ "syllable": {
+  "mis": [
+   {
+    "w": "The word has three syllable.",
+    "r": "The word has three syllables.",
+    "why": "Syllable là danh từ đếm được nên thêm -s số nhiều sau số lớn hơn một."
+   },
+   {
+    "w": "Put the stress on the first sylable.",
+    "r": "Put the stress on the first syllable.",
+    "why": "Cách viết đúng là syllable, có hai chữ l và chữ y."
+   }
+  ],
+  "u": "Syllable (âm tiết) là đơn vị âm thanh trong một từ có một nguyên âm, như ba-na-na có ba âm tiết. Người học cần nó để học trọng âm, vì tiếng Anh nhấn một số âm tiết nhất định, và để học nhịp trong thơ. Khi làm bổ ngữ nó ở số ít và có dấu gạch nối (a two-syllable word). Đừng nhầm với chữ cái hay cả một từ."
+ },
+ "synthesis": {
+  "mis": [
+   {
+    "w": "The report is a synthesis from many studies.",
+    "r": "The report is a synthesis of many studies.",
+    "why": "Synthesis đi với of để nêu những thứ được kết hợp."
+   },
+   {
+    "w": "The two synthesis were compared.",
+    "r": "The two syntheses were compared.",
+    "why": "Số nhiều của synthesis là syntheses, đọc với âm -eez."
+   }
+  ],
+  "u": "Synthesis nghĩa là ghép các phần riêng rẽ thành một thứ mới và trọn vẹn, thường là ý tưởng, bằng chứng hay chất hóa học. Trong văn học thuật, nó là kỹ năng cao hơn tóm tắt: bạn kết hợp nhiều nguồn thành một lập luận. Số nhiều là syntheses và động từ là synthesize. Nó đối lập với analysis, vốn tách một tổng thể thành các phần."
+ },
+ "systematic": {
+  "mis": [
+   {
+    "w": "He keeps his files in a very system way.",
+    "r": "He keeps his files in a very systematic way.",
+    "why": "Cần tính từ systematic; system là danh từ."
+   },
+   {
+    "w": "The disease is systematic and affects the whole body.",
+    "r": "The disease is systemic and affects the whole body.",
+    "why": "Systemic nghĩa là ảnh hưởng toàn cơ thể hay hệ thống; systematic nghĩa là làm theo kế hoạch."
+   }
+  ],
+  "u": "Systematic mô tả công việc được làm theo kế hoạch hay phương pháp rõ ràng, từng bước, thay vì tùy tiện. Từ này tích cực với nghiên cứu và tổ chức (a systematic review) nhưng có thể tiêu cực với lạm dụng hay thiên vị, khi đó nghĩa là có tính lan rộng và có chủ đích. Đừng lẫn với systemic, nghĩa là ảnh hưởng cả một hệ thống như cơ thể. Trạng từ là systematically."
+ },
+ "systolic": {
+  "mis": [
+   {
+    "w": "The systolic pressure is the lower number.",
+    "r": "The systolic pressure is the higher number.",
+    "why": "Systolic là áp lực khi tim co bóp, tức là số trên, số cao hơn."
+   },
+   {
+    "w": "Her systole pressure is high.",
+    "r": "Her systolic pressure is high.",
+    "why": "Systole là danh từ; tính từ đứng trước pressure là systolic."
+   }
+  ],
+  "u": "Systolic là tính từ y học chỉ thời điểm tim co bóp và đẩy máu ra. Trong chỉ số huyết áp như 120 trên 80, số đầu tiên và cao hơn là systolic. Số thứ hai là diastolic. Từ này chủ yếu dùng trước các danh từ như pressure, reading hay murmur, còn danh từ là systole."
+ },
+ "tapeworm": {
+  "mis": [
+   {
+    "w": "He has a tape worm in his stomach.",
+    "r": "He has a tapeworm in his stomach.",
+    "why": "Tapeworm viết liền thành một từ và chỉ một loài ký sinh, không phải tài liệu."
+   },
+   {
+    "w": "A tapeworm is a kind of bacteria.",
+    "r": "A tapeworm is a kind of parasitic worm.",
+    "why": "Sán dây là một loài giun đa bào, không phải vi khuẩn."
+   }
+  ],
+  "u": "Tapeworm (sán dây) là loài ký sinh dài, dẹt, giống dải băng, sống trong ruột người và động vật. Người ta thường nhiễm do ăn thịt sống hoặc chưa chín, hay thức ăn nhiễm trứng. Bác sĩ chữa bằng thuốc. Từ này viết liền thành một từ và là danh từ đếm được: one tapeworm, many tapeworms."
+ },
+ "technically": {
+  "mis": [
+   {
+    "w": "The camera is technical advanced.",
+    "r": "The camera is technically advanced.",
+    "why": "Cần trạng từ để bổ nghĩa cho tính từ advanced."
+   },
+   {
+    "w": "The phone is technically very advanced, with AI built in.",
+    "r": "The phone is technologically very advanced, with AI built in.",
+    "why": "Technically liên quan đến quy tắc hay kỹ năng; technologically liên quan đến công nghệ."
+   }
+  ],
+  "u": "Technically có hai nghĩa chính. Thứ nhất là theo đúng quy tắc hay sự thật, thường dùng để chỉnh hoặc giới hạn một nhận định (Technically, you are late). Thứ hai là về mặt kỹ năng hay phương pháp kỹ thuật. Nó thường báo hiệu sắp có chữ but, như technically legal but unfair. Đừng dùng để nói về công nghệ cao; khi đó dùng technologically."
+ },
+ "terminology": {
+  "mis": [
+   {
+    "w": "Medical terminologies are hard to learn.",
+    "r": "Medical terminology is hard to learn.",
+    "why": "Terminology thường là danh từ không đếm được nên không có số nhiều và đi với động từ số ít."
+   },
+   {
+    "w": "She studied the terminalogy of law.",
+    "r": "She studied the terminology of law.",
+    "why": "Cách viết đúng là terminology, không phải terminalogy."
+   }
+  ],
+  "u": "Terminology là tập hợp các từ và cách diễn đạt chuyên biệt dùng trong một lĩnh vực hay nghề nghiệp, như thuật ngữ y khoa hay pháp lý. Đây là danh từ không đếm được, nên đừng nói a terminology trừ khi ý một hệ thống thuật ngữ cụ thể. Nó mang sắc thái trung tính hoặc tích cực, khác với jargon thường gợi ngôn ngữ khó hiểu hoặc khoe mẽ với người ngoài."
+ },
+ "terribly": {
+  "mis": [
+   {
+    "w": "I'm terriblely sorry for the delay.",
+    "r": "I'm terribly sorry for the delay.",
+    "why": "Trạng từ của terrible là terribly; đuôi -ble đổi thành -bly."
+   },
+   {
+    "w": "The team played terrible yesterday.",
+    "r": "The team played terribly yesterday.",
+    "why": "Động từ được bổ nghĩa bằng trạng từ nên dùng terribly, không phải tính từ terrible."
+   }
+  ],
+  "u": "Terribly có hai cách dùng. Là từ nhấn mạnh, nó nghĩa là rất, thường trong cụm lịch sự như terribly sorry hay not terribly interested, nghe hơi kiểu Anh và trang trọng. Là trạng từ thông thường, nó nghĩa là một cách rất tệ (the team played terribly). Tính từ là terrible nên tránh dùng nó khi cần trạng từ."
+ },
+ "terse": {
+  "mis": [
+   {
+    "w": "She replied terse to my message.",
+    "r": "She replied tersely to my message.",
+    "why": "Động từ cần trạng từ; dạng trạng từ là tersely."
+   },
+   {
+    "w": "He answered with terse voice.",
+    "r": "He answered in a terse voice.",
+    "why": "Nói in a terse voice, có mạo từ a, hoặc đơn giản là answer tersely."
+   }
+  ],
+  "u": "Terse mô tả lời nói hoặc văn bản rất ngắn và thẳng, không có từ thừa. Nó có thể trung tính, nhưng trong hội thoại thường gợi người nói lạnh lùng, bực bội hoặc không muốn nói chuyện, nên mạnh hơn concise. Concise là lời khen; terse thường thì không. Từ hay đi với reply, statement, note và email."
+ },
+ "theorem": {
+  "mis": [
+   {
+    "w": "Einstein's theorem of relativity changed physics.",
+    "r": "Einstein's theory of relativity changed physics.",
+    "why": "Định lý (theorem) được chứng minh bằng toán; thuyết tương đối là một lý thuyết (theory) khoa học."
+   },
+   {
+    "w": "The teacher proofed the theorem.",
+    "r": "The teacher proved the theorem.",
+    "why": "Động từ là prove, quá khứ là proved; proof là danh từ."
+   }
+  ],
+  "u": "Theorem (định lý) là một mệnh đề trong toán hay logic đã được chứng minh từ các kết quả trước đó, như định lý Pythagore. Nó khác với theory, vốn giải thích các quan sát trong khoa học và được kiểm nghiệm chứ không chứng minh. Bạn prove, state hay apply một theorem. Kết quả phụ đã chứng minh để dùng cho kết quả lớn hơn gọi là lemma."
+ },
+ "theoretically": {
+  "mis": [
+   {
+    "w": "Theoretical, it is possible.",
+    "r": "Theoretically, it is possible.",
+    "why": "Cần trạng từ để bổ nghĩa cả câu nên dùng theoretically."
+   },
+   {
+    "w": "It is a theoretically question.",
+    "r": "It is a theoretical question.",
+    "why": "Trước danh từ cần tính từ theoretical."
+   }
+  ],
+  "u": "Theoretically nghĩa là theo lý thuyết hay về nguyên tắc, và thường báo hiệu thực tế có thể khác, như theoretically possible but difficult in practice. Nó hay đứng đầu câu hoặc trước một tính từ. So với hypothetically, nó nói về điều có thể theo các quy tắc đã được chấp nhận, chứ không phải một tình huống tưởng tượng. Tính từ là theoretical."
+ },
+ "theorist": {
+  "mis": [
+   {
+    "w": "She is a famous economic theory.",
+    "r": "She is a famous economic theorist.",
+    "why": "Người xây dựng các lý thuyết là theorist; theory là chính ý tưởng."
+   },
+   {
+    "w": "Many theorists tries to explain it.",
+    "r": "Many theorists try to explain it.",
+    "why": "Chủ ngữ số nhiều đi với động từ số nhiều try."
+   }
+  ],
+  "u": "Theorist là người xây dựng hoặc nghiên cứu các ý tưởng nền tảng của một lĩnh vực, thay vì làm việc thực hành. Từ này phổ biến trong các ngành học thuật như kinh tế, chính trị và văn học. Cẩn thận với conspiracy theorist, mang nghĩa tiêu cực, chỉ người tin vào những âm mưu khó xảy ra. Các từ theory và theorise có liên quan, còn theoretician là từ đồng nghĩa hiếm hơn."
+ },
+ "thermal": {
+  "mis": [
+   {
+    "w": "The building has good thermic insulation.",
+    "r": "The building has good thermal insulation.",
+    "why": "Tính từ thông dụng chỉ nhiệt trong cụm này là thermal."
+   },
+   {
+    "w": "I bought a thermal for my coffee.",
+    "r": "I bought a thermos for my coffee.",
+    "why": "Thermal là tính từ (hoặc luồng khí nóng bốc lên); bình giữ nhiệt là thermos."
+   }
+  ],
+  "u": "Thermal nghĩa là liên quan đến nhiệt hay nhiệt độ. Nó xuất hiện trong khoa học (thermal energy), trong nhà (thermal insulation) và trong quần áo (thermal underwear, giữ nhiệt cho cơ thể). Thermal spring là nguồn nước nóng tự nhiên. Là danh từ, a thermal là luồng không khí ấm bốc lên mà chim và phi công tàu lượn tận dụng, nên hãy xem ngữ cảnh."
+ },
+ "toxic": {
+  "mis": [
+   {
+    "w": "Rat poison is toxic for humans.",
+    "r": "Rat poison is toxic to humans.",
+    "why": "Toxic đi với to, không phải for, trước đối tượng bị hại."
+   },
+   {
+    "w": "Some plants are toxicity.",
+    "r": "Some plants are toxic.",
+    "why": "Sau are cần tính từ toxic; toxicity là danh từ."
+   }
+  ],
+  "u": "Toxic mô tả những chất có thể gây độc cho sinh vật, như toxic waste hay toxic fumes, và là từ thông dụng trong khoa học và an toàn. Trong văn nói nó còn chỉ người hay tình huống có hại, như a toxic relationship hay môi trường làm việc độc hại. Poisonous phổ biến hơn khi nói về cây và động vật mà người ta chạm hoặc ăn phải, còn toxic hợp với hóa chất."
+ },
+ "toxicant": {
+  "mis": [
+   {
+    "w": "Exposure of toxicants can harm children.",
+    "r": "Exposure to toxicants can harm children.",
+    "why": "Exposure đi với to trước thứ gây hại."
+   },
+   {
+    "w": "The factory released toxicants gas.",
+    "r": "The factory released toxic gas.",
+    "why": "Toxicant là danh từ; trước gas cần tính từ toxic."
+   }
+  ],
+  "u": "Toxicant là danh từ khoa học chỉ chất độc, thường do hoạt động con người tạo ra hoặc thải ra, như thuốc trừ sâu hay hóa chất công nghiệp. Ngược lại, toxin theo nghĩa chặt chẽ là chất độc do sinh vật sống tạo ra, dù nhiều người dùng hai từ thay thế nhau. Bạn chủ yếu gặp toxicant trong các báo cáo về môi trường và sức khỏe."
+ },
+ "traitor": {
+  "mis": [
+   {
+    "w": "He is a traitor of his country.",
+    "r": "He is a traitor to his country.",
+    "why": "Traitor đi với giới từ to để chỉ đối tượng bị phản bội."
+   },
+   {
+    "w": "He was punished for committing traitor.",
+    "r": "He was punished for committing treason.",
+    "why": "Tội danh là treason; traitor là người phạm tội."
+   }
+  ],
+  "u": "Traitor là người phản bội đất nước, nhóm hay bạn bè, nhất là bằng cách giúp kẻ thù. Về mặt pháp luật, tội này gọi là treason. Đây là từ rất mạnh và là lời xúc phạm trong đời thường nên cần dùng cẩn thận. Từ đi với to: a traitor to the cause. Turncoat gợi người đổi phe vì lợi ích, chứ không phải phản bội ngầm."
+ },
+ "transplant": {
+  "mis": [
+   {
+    "w": "He did a kidney transplant last year.",
+    "r": "He had a kidney transplant last year.",
+    "why": "Bệnh nhân have hoặc undergo ca ghép; bác sĩ phẫu thuật mới perform nó."
+   },
+   {
+    "w": "She is waiting for a transplant of heart.",
+    "r": "She is waiting for a heart transplant.",
+    "why": "Cơ quan đứng trước transplant như bổ ngữ danh từ, không dùng of đặt sau."
+   }
+  ],
+  "u": "Là danh từ, transplant nghĩa là ca phẫu thuật ghép cơ quan hay mô từ người này sang người khác, hoặc chính cơ quan được ghép. Trọng âm ở âm tiết đầu (TRANS-plant). Động từ nhấn âm thứ hai (trans-PLANT) và còn có nghĩa chuyển cây đi trồng chỗ khác. Bệnh nhân have hoặc receive một ca ghép, còn bác sĩ perform nó."
+ },
+ "traverse": {
+  "mis": [
+   {
+    "w": "We traversed through the desert.",
+    "r": "We traversed the desert.",
+    "why": "Traverse là ngoại động từ, nhận tân ngữ trực tiếp, không cần giới từ."
+   },
+   {
+    "w": "The path traverse the valley.",
+    "r": "The path traverses the valley.",
+    "why": "Chủ ngữ số ít cần -s ngôi thứ ba."
+   }
+  ],
+  "u": "Traverse nghĩa là đi ngang qua hoặc xuyên qua một khu vực, thường dài hoặc khó, như sa mạc hay sống núi. Từ này trang trọng hơn cross và gợi quãng đường xa hay sự gắng sức. Nó cũng là động từ kỹ thuật trong tin học (traverse a tree) và leo núi. Nó nhận tân ngữ trực tiếp nên đừng thêm through hay across."
+ },
+ "trumpet": {
+  "mis": [
+   {
+    "w": "She plays the trumpet since five years.",
+    "r": "She has played the trumpet for five years.",
+    "why": "Với khoảng thời gian kéo dài đến hiện tại, dùng hiện tại hoàn thành với for."
+   },
+   {
+    "w": "He bought a new trumphet.",
+    "r": "He bought a new trumpet.",
+    "why": "Cách viết đúng là trumpet, không có chữ h."
+   }
+  ],
+  "u": "Trumpet là nhạc cụ bằng đồng thau, người chơi rung môi vào ống ngậm nhỏ, có ba van để đổi nốt. Với nhạc cụ ta thường nói play the trumpet, có the. Nó cũng là động từ: voi trumpet (rống), và người ta trumpet tin tức, nghĩa là loan báo ầm ĩ. Người chơi gọi là trumpeter."
+ },
+ "trustworthy": {
+  "mis": [
+   {
+    "w": "She is a trustful friend.",
+    "r": "She is a trustworthy friend.",
+    "why": "Trustful nghĩa là hay tin người khác; người mà người khác có thể tin là trustworthy."
+   },
+   {
+    "w": "I don't trustworthy him.",
+    "r": "I don't trust him.",
+    "why": "Trustworthy là tính từ; động từ là trust."
+   }
+  ],
+  "u": "Trustworthy mô tả người, nguồn hoặc thông tin đáng tin vì trung thực và đáng tin cậy. Đây là từ mạnh, thiên về phẩm chất hơn dependable, vốn nói đến việc làm đúng điều đã hứa. Cẩn thận với trustful, nghĩa là sẵn lòng tin người khác, và trusty, nghe cổ hoặc hài hước."
+ },
+ "turbid": {
+  "mis": [
+   {
+    "w": "The lake was turgid after the storm.",
+    "r": "The lake was turbid after the storm.",
+    "why": "Turbid mô tả nước đục; turgid nghĩa là sưng phồng hoặc rườm rà."
+   },
+   {
+    "w": "We measured the turbid of the river.",
+    "r": "We measured the turbidity of the river.",
+    "why": "Turbid là tính từ; danh từ chỉ độ đục là turbidity."
+   }
+  ],
+  "u": "Turbid là tính từ trang trọng, chủ yếu mang tính khoa học, chỉ chất lỏng đục vì bùn, phù sa hay các hạt nhỏ nên không nhìn xuyên qua được. Từ này phổ biến trong báo cáo về sông, hồ và nước uống. Danh từ là turbidity, thước đo độ đục của nước. Trong lời nói thường ngày, người ta chỉ nói muddy hoặc cloudy."
+ },
+ "ultrasonography": {
+  "mis": [
+   {
+    "w": "Ultrasonography uses X-rays to make pictures.",
+    "r": "Ultrasonography uses sound waves to make pictures.",
+    "why": "Nó dùng sóng âm tần số cao, không phải bức xạ như tia X."
+   },
+   {
+    "w": "The doctor ordered an ultrasonograpy.",
+    "r": "The doctor ordered an ultrasonography.",
+    "why": "Từ này kết thúc bằng -graphy, có chữ h."
+   }
+  ],
+  "u": "Ultrasonography là kỹ thuật y học tạo hình ảnh các cơ quan hoặc thai nhi trong bụng mẹ bằng sóng âm tần số cao. Đây là tên gọi trang trọng; ultrasound là từ thông thường cho cả phương pháp lẫn lần siêu âm. Nó an toàn vì không dùng bức xạ. Bác sĩ perform nó, và nói chung nó là danh từ không đếm được."
+ },
+ "ultraviolet": {
+  "mis": [
+   {
+    "w": "Sunscreen protects against ultra violet.",
+    "r": "Sunscreen protects against ultraviolet rays.",
+    "why": "Ultraviolet viết liền, là tính từ nên cần danh từ như rays."
+   },
+   {
+    "w": "Ultraviolet light has a longer wavelength than violet light.",
+    "r": "Ultraviolet light has a shorter wavelength than violet light.",
+    "why": "Tia cực tím nằm sau màu tím trong quang phổ nên bước sóng ngắn hơn."
+   }
+  ],
+  "u": "Ultraviolet mô tả ánh sáng có bước sóng ngắn hơn ánh sáng tím nhìn thấy nhưng dài hơn tia X, mà mắt người không nhìn được. Thường viết tắt là UV, như UV protection. Tiếp xúc quá nhiều với bức xạ ultraviolet gây cháy nắng và tăng nguy cơ ung thư da, nhưng nó cũng được dùng để khử trùng nước và thiết bị."
+ },
+ "unanimous": {
+  "mis": [
+   {
+    "w": "The decision was unanimously.",
+    "r": "The decision was unanimous.",
+    "why": "Sau was cần tính từ unanimous; unanimously là trạng từ."
+   },
+   {
+    "w": "They were unanimous to approve the plan.",
+    "r": "They were unanimous in approving the plan.",
+    "why": "Unanimous đi với in cộng dạng -ing, không dùng to nguyên mẫu."
+   }
+  ],
+  "u": "Unanimous nghĩa là mọi người liên quan đều đồng ý, không ai phản đối, như a unanimous vote hay verdict. Đây là từ mạnh và tuyệt đối nên trong văn cẩn thận tránh very hay almost unanimous; hãy nói overwhelming majority. Trạng từ là unanimously. Nhớ phát âm bắt đầu bằng yoo, như trong từ unique."
+ },
+ "unbearably": {
+  "mis": [
+   {
+    "w": "It was unbearable hot in the room.",
+    "r": "It was unbearably hot in the room.",
+    "why": "Cần trạng từ để bổ nghĩa cho tính từ hot."
+   },
+   {
+    "w": "The heat was unbearly strong.",
+    "r": "The heat was unbearably strong.",
+    "why": "Trạng từ viết là unbearably, với đuôi -ably."
+   }
+  ],
+  "u": "Unbearably là từ nhấn mạnh nghĩa là đến mức không thể chịu nổi. Nó thường đứng trước tính từ tiêu cực hoặc cực đoan: unbearably hot, loud, painful, sad. Nó mạnh hơn very, nên đừng dùng với tính từ tích cực trừ khi nói đùa. Cụm động từ tương ứng là cannot bear it."
+ },
+ "uncensored": {
+  "mis": [
+   {
+    "w": "The video was uncensured.",
+    "r": "The video was uncensored.",
+    "why": "Censor nghĩa là cắt bỏ nội dung; censure nghĩa là chỉ trích, nên dùng uncensored."
+   },
+   {
+    "w": "I watched the uncensor version.",
+    "r": "I watched the uncensored version.",
+    "why": "Dùng quá khứ phân từ uncensored làm tính từ."
+   }
+  ],
+  "u": "Uncensored mô tả nội dung chưa bị chỉnh sửa để loại bỏ phần thô tục, bạo lực, chính trị hay bí mật, như phim hay bản tin uncensored. Nó có thể mang nghĩa tích cực là trung thực và tự do, hoặc cảnh báo nội dung có thể không phù hợp với trẻ em. Đừng nhầm censored với censured; từ sau nghĩa là bị chính thức chỉ trích."
+ },
+ "underneath": {
+  "mis": [
+   {
+    "w": "The cat is underneath of the bed.",
+    "r": "The cat is underneath the bed.",
+    "why": "Underneath là giới từ và nhận tân ngữ trực tiếp, không có of."
+   },
+   {
+    "w": "Write your name under neath the line.",
+    "r": "Write your name underneath the line.",
+    "why": "Underneath viết liền thành một từ."
+   }
+  ],
+  "u": "Underneath nghĩa là ngay bên dưới hoặc bị cái gì đó che phủ, và dùng được như giới từ (underneath the table), trạng từ (look underneath) và cả danh từ chỉ mặt dưới. Nó nhấn mạnh hơn under một chút, thường gợi điều bị giấu. Theo nghĩa bóng, underneath it all là trong bản chất thật của ai đó, bên dưới vẻ bề ngoài."
+ },
+ "understandable": {
+  "mis": [
+   {
+    "w": "I am not understandable this lesson.",
+    "r": "I don't understand this lesson.",
+    "why": "Understandable nghĩa là có thể hiểu được; để nói bạn không theo kịp, dùng động từ understand."
+   },
+   {
+    "w": "Her English is understanding.",
+    "r": "Her English is understandable.",
+    "why": "Understanding mô tả người thông cảm; lời nói rõ ràng là understandable."
+   }
+  ],
+  "u": "Understandable có hai cách dùng phổ biến. Nó mô tả ngôn ngữ hay ý tưởng rõ ràng, dễ theo dõi, và mô tả hành vi mà bạn có thể thông cảm, như an understandable reaction. Nó nói về điều hay người được hiểu, không phải người nghe. Đừng nhầm với understanding, khi mô tả một người thì nghĩa là tử tế và biết thông cảm."
+ },
+ "unforgivable": {
+  "mis": [
+   {
+    "w": "What he did was unforgiveable.",
+    "r": "What he did was unforgivable.",
+    "why": "Bỏ chữ e trước -able: unforgivable."
+   },
+   {
+    "w": "I can't forgive him; his actions are unforgiving.",
+    "r": "I can't forgive him; his actions are unforgivable.",
+    "why": "Unforgiving mô tả người không tha thứ; hành động không thể tha thứ là unforgivable."
+   }
+  ],
+  "u": "Unforgivable mô tả hành động hay lỗi tệ đến mức không thể tha thứ, như an unforgivable betrayal. Nó mạnh hơn inexcusable, vốn nhấn mạnh là không có lời bào chữa. Đừng dùng cho người không chịu tha thứ; đó là unforgiving. Người nói hay dùng để bày tỏ sự giận dữ, nhưng cũng có thể nói vui (quên bánh thì thật không thể tha thứ)."
+ },
+ "unfounded": {
+  "mis": [
+   {
+    "w": "The rumors were unfound.",
+    "r": "The rumors were unfounded.",
+    "why": "Tính từ là unfounded, không phải unfound."
+   },
+   {
+    "w": "The unfunded rumour was false.",
+    "r": "The unfounded rumour was false.",
+    "why": "Unfunded nghĩa là thiếu tiền; lời đồn không có cơ sở là unfounded."
+   }
+  ],
+  "u": "Unfounded mô tả một tuyên bố, nỗi sợ, tin đồn hay lời buộc tội không có bằng chứng hay lý do vững chắc. Từ này phổ biến trong tin tức và ngôn ngữ pháp lý (unfounded allegations) và trong lời trấn an (your fears are unfounded). Nó trang trọng hơn baseless một chút, và đứng riêng: nói the claim is unfounded, không nói unfounded on facts."
+ },
+ "unintelligible": {
+  "mis": [
+   {
+    "w": "His handwriting is unintelligent.",
+    "r": "His handwriting is unintelligible.",
+    "why": "Unintelligent nghĩa là không thông minh; chữ viết không đọc được là unintelligible."
+   },
+   {
+    "w": "The message was unintelligible for me.",
+    "r": "The message was unintelligible to me.",
+    "why": "Unintelligible đi với to trước người nghe."
+   }
+  ],
+  "u": "Unintelligible mô tả lời nói, chữ viết hay âm thanh không thể hiểu được, thường vì không rõ, bị méo hoặc ở ngôn ngữ bạn không biết. Từ này trang trọng hơn unclear và hay đi với mumble, noise và handwriting. Đừng lẫn với unintelligent, mô tả người không thông minh."
+ },
+ "unity": {
+  "mis": [
+   {
+    "w": "The European Unity has many members.",
+    "r": "The European Union has many members.",
+    "why": "Tên gọi là European Union; unity là trạng thái đoàn kết."
+   },
+   {
+    "w": "The country needs more unities.",
+    "r": "The country needs more unity.",
+    "why": "Unity theo nghĩa này là danh từ không đếm được, không có số nhiều."
+   }
+  ],
+  "u": "Unity là trạng thái gắn kết hoặc đồng thuận, như national unity hay unity of purpose. Đây là danh từ không đếm được và mang nghĩa tích cực. Unity nói về cảm giác hoặc hành động như một khối, còn union là sự kết nối thực tế hoặc một tổ chức. Cấu trúc thường gặp là show unity và unity in diversity."
+ },
+ "unreliability": {
+  "mis": [
+   {
+    "w": "He complained about the unreliable of the bus.",
+    "r": "He complained about the unreliability of the bus.",
+    "why": "Sau the cần danh từ unreliability, không phải tính từ unreliable."
+   },
+   {
+    "w": "The unreability of the car annoyed her.",
+    "r": "The unreliability of the car annoyed her.",
+    "why": "Cách viết đúng là unreliability, từ rely."
+   }
+  ],
+  "u": "Unreliability là danh từ chỉ tính chất không đáng tin cậy, dù là máy móc, nguồn tin, nhân chứng hay con người. Từ này trang trọng và điển hình trong báo cáo và bài đánh giá, thường trong cấu trúc the unreliability of something. Trong lời nói, người ta hay dùng tính từ unreliable hơn. Nó là danh từ không đếm được và trái nghĩa với reliability."
+ },
+ "unrivaled": {
+  "mis": [
+   {
+    "w": "The restaurant is unrivaled to any other.",
+    "r": "The restaurant is unrivaled by any other.",
+    "why": "Unrivaled đi với by (hoặc in) cho đối thủ, không dùng to."
+   },
+   {
+    "w": "The hotel has unriveled views.",
+    "r": "The hotel has unrivaled views.",
+    "why": "Viết là unrivaled, từ rival, có chữ a."
+   }
+  ],
+  "u": "Unrivaled nghĩa là tốt hơn tất cả, không có đối thủ hay đối trọng. Đây là từ tích cực và mạnh, dùng trong quảng cáo và lời khen: unrivaled quality, an unrivaled view. Tiếng Anh Mỹ viết unrivaled, còn tiếng Anh Anh thích unrivalled với hai chữ l. Thường không dùng với very vì bản thân nó đã nghĩa là tốt nhất."
+ },
+ "unstable": {
+  "mis": [
+   {
+    "w": "The table is instable.",
+    "r": "The table is unstable.",
+    "why": "Trái nghĩa của stable là unstable, không phải instable."
+   },
+   {
+    "w": "There is political unstability.",
+    "r": "There is political instability.",
+    "why": "Danh từ là instability, với in-, còn tính từ là unstable."
+   }
+  ],
+  "u": "Unstable mô tả thứ gì dễ thay đổi, di chuyển hoặc đổ, dù là vật thể, tình huống hay con người. Trong tin tức nó hay xuất hiện là politically unstable hay an unstable economy. Emotionally unstable là mô tả nghiêm trọng về tâm trạng của ai đó nên cần dùng cẩn thận. Dạng danh từ dùng tiền tố khác: instability."
+ },
+ "upward": {
+  "mis": [
+   {
+    "w": "Prices went upwardly last year.",
+    "r": "Prices went upward last year.",
+    "why": "Upward đã là trạng từ; upwardly hiếm và chỉ xuất hiện trong upwardly mobile."
+   },
+   {
+    "w": "Profits are going to upward.",
+    "r": "Profits are going upward.",
+    "why": "Upward là trạng từ chỉ hướng và không cần giới từ."
+   }
+  ],
+  "u": "Upward nghĩa là hướng về nơi hoặc mức cao hơn, và vừa là trạng từ (prices moved upward) vừa là tính từ (an upward trend). Tiếng Anh Mỹ dùng phổ biến cho cả hai, còn tiếng Anh Anh thường thích upwards cho trạng từ. Nó mô tả hướng và xu hướng, và upward mobility nghĩa là đi lên vị trí xã hội hoặc kinh tế cao hơn."
+ }
+}

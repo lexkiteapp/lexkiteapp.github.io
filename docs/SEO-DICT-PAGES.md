@@ -206,3 +206,6 @@ Trước: en 148/200, vi 180/200 đạt ngưỡng (điểm ≥ 70 và ≥ 150 ch
 
 ## 17. Lô b10–b12 (+750 từ, 2/12/2026)
 `ext-queue.mjs 750` → `words/en/vi-b{10,11,12}[a-o].json` (15 phần × 50 từ), soạn rồi rà lại từng từ bằng agent riêng (đồng nghĩa thật, lỗi `mis` là lỗi người học thật, vi khớp en, IPA Mỹ; mỗi phần sửa 16–35/50 từ). **Số đo dựng thật:** URL words index được 8.064 → 8.737 (en 2.108 → 2.413, vi 2.006 → 2.374); pool-ext 3.000 từ; dist 15.758 file (trần cổng 18.000). Cổng dict-add, dict-pages, seo-topics, seo-sitemap, seo-pages xanh.
+
+## 18. Lô b13–b15 (+750 từ, 2/12/2026)
+`ext-queue.mjs 750` → `words/en/vi-b{13,14,15}[a-o].json`, mỗi phần 50 từ do một agent soạn rồi tự rà theo cùng tiêu chí §16 (đồng nghĩa thật, lỗi `mis` thật, IPA Mỹ, vi khớp en; mỗi phần sửa 3–25 từ). **Số đo dựng thật:** URL words index được 8.737 → 9.311 (en 2.413 → 2.666, vi 2.374 → 2.695); pool-ext 3.750 từ; dist 17.258 file (trần cổng 18.000) → lô kế tiếp phải chuyển en/vi sang R2 (§13) hoặc nâng trần có kiểm soát trước. Cổng dict-add, dict-pages, seo-topics, seo-sitemap, seo-pages xanh.

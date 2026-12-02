@@ -1,0 +1,752 @@
+{
+ "tighten": {
+  "mis": [
+   {
+    "w": "The bank has tighten its lending rules.",
+    "r": "The bank has tightened its lending rules.",
+    "why": "After have, the verb needs the past participle tightened."
+   },
+   {
+    "w": "Please tight the screw on the left.",
+    "r": "Please tighten the screw on the left.",
+    "why": "Tight is an adjective; the verb meaning \"make tighter\" is tighten."
+   }
+  ],
+  "u": "Tighten works in two quite different settings: physical, as when you tighten a bolt or a grip, and figurative, as when authorities tighten rules, security or budgets. The figurative sense usually means making something stricter after a problem. The idiom tighten your belt means to spend less money. Do not confuse it with the adjective tight, and remember that loosen is its natural opposite."
+ },
+ "timber": {
+  "mis": [
+   {
+    "w": "These chairs are made from timbers.",
+    "r": "These chairs are made from timber.",
+    "why": "As a building material, timber is uncountable and takes no plural."
+   },
+   {
+    "w": "Hundreds of timbers grow in this forest.",
+    "r": "Hundreds of trees grow in this forest.",
+    "why": "Timber is wood that has been cut for use; living plants are trees."
+   }
+  ],
+  "u": "Timber means wood prepared for building or carpentry, so it appears with construction, forestry and trade: a timber frame, timber exports, a timber merchant. It is normally uncountable. In British English it is the usual word; North American speakers often say lumber instead. The plural timbers refers to the large beams of a ship or an old house. For the material in general, wood is more common and less technical."
+ },
+ "tobacco": {
+  "mis": [
+   {
+    "w": "Tobacco are harmful to health.",
+    "r": "Tobacco is harmful to health.",
+    "why": "Tobacco is an uncountable noun, so it takes a singular verb."
+   },
+   {
+    "w": "He stopped using tabacco last year.",
+    "r": "He stopped using tobacco last year.",
+    "why": "The correct spelling is tobacco, with o in the second syllable."
+   }
+  ],
+  "u": "Tobacco names both the plant and the dried leaves that are smoked, chewed or sniffed. It is uncountable, so say some tobacco and a pouch of tobacco, not a tobacco. News and health writing pair it with control, advertising and tax. Tobacco is the broad word, whereas cigarette and cigar name finished products. In Britain, baccy is a casual, old-fashioned word for the same thing."
+ },
+ "tolerate": {
+  "mis": [
+   {
+    "w": "I cannot tolerate to wait in long queues.",
+    "r": "I cannot tolerate waiting in long queues.",
+    "why": "Tolerate is followed by a noun or an -ing form, not by to + verb."
+   },
+   {
+    "w": "She tolerated with the noise for years.",
+    "r": "She tolerated the noise for years.",
+    "why": "Tolerate is a transitive verb and takes its object directly, with no preposition."
+   }
+  ],
+  "u": "Tolerate often appears in negatives, as in I will not tolerate lies, where it signals a firm limit. In positive sentences it suggests grudging acceptance of something unpleasant, with a little more patience than stand and a little less strain than endure. It can also describe bodies and materials, such as a plant that tolerates shade. Do not confuse it with the noun tolerance or with the adjective tolerant."
+ },
+ "trustee": {
+  "mis": [
+   {
+    "w": "She is a trusty of the charity.",
+    "r": "She is a trustee of the charity.",
+    "why": "Trusty is an old adjective meaning reliable; the person who manages assets is a trustee."
+   },
+   {
+    "w": "The three trustee approved the budget.",
+    "r": "The three trustees approved the budget.",
+    "why": "A plural subject after three needs the plural form trustees."
+   }
+  ],
+  "u": "A trustee holds money or property on behalf of others and must act in their interest, not their own. The word is common in charities, schools, pension schemes and family trusts, often as the board of trustees. A trustee has a legal duty, which a custodian or guardian does not always have. People often confuse it with trusty, a dated adjective, or with trust, the arrangement itself."
+ },
+ "undoubtedly": {
+  "mis": [
+   {
+    "w": "Undoubtly, he is the best player.",
+    "r": "Undoubtedly, he is the best player.",
+    "why": "The adverb keeps the -ed of undoubted: undoubtedly."
+   },
+   {
+    "w": "It is undoubtedly that prices will rise.",
+    "r": "Prices will undoubtedly rise.",
+    "why": "Undoubtedly is an adverb and cannot be followed by that after be; place it before the verb."
+   }
+  ],
+  "u": "Undoubtedly is a fairly formal adverb that adds confidence to a claim: she is undoubtedly the best candidate. It can stand at the start of a sentence, before the main verb or after be. It is stronger than probably and close to certainly. The related adjective is undoubted, as in an undoubted success. In everyday speech, definitely or no doubt is more usual."
+ },
+ "unveil": {
+  "mis": [
+   {
+    "w": "The firm will unveiled its new car next week.",
+    "r": "The firm will unveil its new car next week.",
+    "why": "After will, use the base form of the verb."
+   },
+   {
+    "w": "They unveiled about their new plan.",
+    "r": "They unveiled their new plan.",
+    "why": "Unveil is transitive and takes a direct object with no preposition."
+   }
+  ],
+  "u": "Unveil literally means to remove a cover, as when a monument is unveiled, and it is used for public launches of products, plans and policies. It suggests a planned, ceremonial moment rather than a leak. Companies unveil gadgets, governments unveil budgets, and artists unveil works. Reveal is broader and also covers secrets; launch focuses on starting to sell or operate something."
+ },
+ "weaken": {
+  "mis": [
+   {
+    "w": "He is weaken after the illness.",
+    "r": "He is weak after the illness.",
+    "why": "After be, use the adjective weak, not the verb weaken."
+   },
+   {
+    "w": "Her voice weaked after the long speech.",
+    "r": "Her voice weakened after the long speech.",
+    "why": "The past tense of weaken is regular: weakened."
+   }
+  ],
+  "u": "Weaken can be intransitive, as in the currency weakened, or transitive, as in the scandal weakened the government. It describes a gradual loss of strength, power, value or resolve, for people, materials, economies and arguments. It is milder than destroy and often paired with over time. The adjective is weak, the noun is weakness, and the usual opposite is strengthen."
+ },
+ "wholly": {
+  "mis": [
+   {
+    "w": "I whole agree with you.",
+    "r": "I wholly agree with you.",
+    "why": "An adverb is needed to modify agree, so use wholly, not the adjective whole."
+   },
+   {
+    "w": "He is wholy responsible for the loss.",
+    "r": "He is wholly responsible for the loss.",
+    "why": "Wholly is spelled with a double l."
+   }
+  ],
+  "u": "Wholly is a slightly formal adverb meaning to the full extent. It is typical in business and legal writing: a wholly owned subsidiary, wholly responsible. It often appears in negatives to soften a claim, as in not wholly convinced, which means partly doubtful. Completely and totally are more casual. Spelling is a common trap, because the adjective whole has one l and the adverb has two."
+ },
+ "worsen": {
+  "mis": [
+   {
+    "w": "The situation became worsen quickly.",
+    "r": "The situation worsened quickly.",
+    "why": "Become needs an adjective such as worse; use the verb worsen on its own instead."
+   },
+   {
+    "w": "Prices have worsen since last year.",
+    "r": "Prices have worsened since last year.",
+    "why": "The present perfect needs the past participle worsened."
+   }
+  ],
+  "u": "Worsen is both intransitive and transitive: the weather worsened, or a delay worsened the problem. It is the verb form of worse, and it fits news about health, relations, conditions and the economy. It is plainer than deteriorate, which stresses gradual decline, and less technical than exacerbate, which always needs an object. The opposite is improve."
+ },
+ "worthy": {
+  "mis": [
+   {
+    "w": "She is worthy for the prize.",
+    "r": "She is worthy of the prize.",
+    "why": "Worthy is followed by of, not for."
+   },
+   {
+    "w": "It is a worthy to visit.",
+    "r": "It is worth visiting.",
+    "why": "Worth + -ing means \"good enough to do\"; worthy is an adjective used with of."
+   }
+  ],
+  "u": "Worthy describes people, causes or things that deserve respect, support or attention, and it has a slightly formal, moral tone: a worthy cause, a worthy winner. It usually takes of: worthy of praise. Do not confuse it with worth, which is followed by an amount or an -ing form, as in worth visiting. In names and titles, it can sound old-fashioned or ironic."
+ },
+ "abruptly": {
+  "mis": [
+   {
+    "w": "He abrupt left the room.",
+    "r": "He abruptly left the room.",
+    "why": "An adverb is needed to modify left, so use abruptly."
+   },
+   {
+    "w": "The music stopped abrubtly.",
+    "r": "The music stopped abruptly.",
+    "why": "The correct spelling is abruptly, with p before t."
+   }
+  ],
+  "u": "Abruptly describes a sudden change or action that feels unexpected or even rude, such as a conversation that ends abruptly or a person who leaves abruptly. It focuses on the lack of warning or transition. Suddenly simply means quickly and unexpectedly, while abruptly often adds a harsh or incomplete feeling. The adjective abrupt can also describe a curt manner of speaking."
+ },
+ "abyss": {
+  "mis": [
+   {
+    "w": "The ship fell in the abyss.",
+    "r": "The ship fell into the abyss.",
+    "why": "Movement toward the inside of a place needs into, not in."
+   },
+   {
+    "w": "He looked down at the abiss.",
+    "r": "He looked down at the abyss.",
+    "why": "The spelling is abyss, with y in the middle."
+   }
+  ],
+  "u": "Abyss means a hole so deep that it seems to have no bottom, and in writing it often stands for something frightening and endless: the abyss of despair, a country on the edge of the abyss. In science it can mean the deepest part of the ocean. It is more dramatic than gap and often appears with into or on the edge of. The adjective is abysmal, meaning extremely bad."
+ },
+ "adjoin": {
+  "mis": [
+   {
+    "w": "The kitchen adjoins to the dining room.",
+    "r": "The kitchen adjoins the dining room.",
+    "why": "Adjoin is transitive and needs no preposition."
+   },
+   {
+    "w": "The adjoin rooms share a door.",
+    "r": "The adjoining rooms share a door.",
+    "why": "Use the -ing form adjoining as the adjective before a noun."
+   }
+  ],
+  "u": "Adjoin is a formal verb meaning to be next to something and touching it, and it is common in property, planning and legal texts: the lot adjoins a river. It takes a direct object. Its adjective form adjoining is far more common in everyday English, as in adjoining rooms in a hotel. Adjacent only describes closeness, while adjoin implies a shared wall or border."
+ },
+ "aimlessly": {
+  "mis": [
+   {
+    "w": "He walked aimless in the park.",
+    "r": "He walked aimlessly in the park.",
+    "why": "An adverb is needed to modify walked, so use aimlessly."
+   },
+   {
+    "w": "She wandered aimlessly around of the city.",
+    "r": "She wandered aimlessly around the city.",
+    "why": "Around is already a preposition and does not take of."
+   }
+  ],
+  "u": "Aimlessly describes movement or activity with no goal, usually with a slightly sad or bored feeling. It pairs well with verbs of motion such as wander, drift or roam, and with modern habits like scrolling through a phone. It is not the same as randomly, which stresses chance and lack of pattern. The adjective is aimless, as in an aimless life."
+ },
+ "amazement": {
+  "mis": [
+   {
+    "w": "In my amazement, the door was open.",
+    "r": "To my amazement, the door was open.",
+    "why": "The fixed phrase is to my amazement."
+   },
+   {
+    "w": "She was full of amazed.",
+    "r": "She was full of amazement.",
+    "why": "After of, use the noun amazement, not the adjective amazed."
+   }
+  ],
+  "u": "Amazement is the noun for strong surprise mixed with admiration or disbelief. It is uncountable and appears in fixed phrases: in amazement, with amazement, to my amazement. The last is a sentence adverbial that introduces something unexpected. Surprise can be mild, while amazement is intense. The adjective is amazed, used for people, and amazing, used for what causes the feeling."
+ },
+ "anther": {
+  "mis": [
+   {
+    "w": "The anther is the female part of a flower.",
+    "r": "The anther is the male part of a flower.",
+    "why": "The anther produces pollen, so it belongs to the male structure."
+   },
+   {
+    "w": "The deer has big anthers.",
+    "r": "The deer has big antlers.",
+    "why": "Anthers are in flowers; the horn-like growths on a deer are antlers."
+   }
+  ],
+  "u": "Anther is a botanical term for the part at the top of a stamen that produces and releases pollen. Together with the filament, the thin stalk that holds it up, it forms the stamen, the male part of a flower. Anthers are often yellow, orange or dark and split open when ripe. Students often confuse the word with antler, the horn-like growth on a deer, and with ovary."
+ },
+ "apex": {
+  "mis": [
+   {
+    "w": "The apex at the triangle is pointed.",
+    "r": "The apex of the triangle is pointed.",
+    "why": "Use of to say which shape the highest point belongs to."
+   },
+   {
+    "w": "The plural of apex is apexs.",
+    "r": "The plural of apex is apexes or apices.",
+    "why": "Words ending in -x form a plural with -es, and the Latin plural is apices."
+   }
+  ],
+  "u": "Apex means the highest point or tip of something, whether a triangle, a mountain or a career. In the figurative sense it is a formal word for the moment of greatest success: the apex of her career. Peak is more common in everyday use. In science, apex predator names an animal at the top of the food chain. The plural can be apexes or the Latin apices."
+ },
+ "assent": {
+  "mis": [
+   {
+    "w": "He gave his assent for the plan.",
+    "r": "He gave his assent to the plan.",
+    "why": "Assent is followed by to."
+   },
+   {
+    "w": "The climbers made a slow assent of the mountain.",
+    "r": "The climbers made a slow ascent of the mountain.",
+    "why": "Assent means agreement; going up is ascent."
+   }
+  ],
+  "u": "Assent is a formal word for agreement, often given to an official proposal. It is used in law and politics: royal assent turns a bill into law. As a noun it takes to, and it is uncountable. The verb assent to means agree. It is less active than consent, which stresses giving permission, and it is a homophone of ascent, so check which one you want."
+ },
+ "backache": {
+  "mis": [
+   {
+    "w": "I have back ache since Monday.",
+    "r": "I have had backache since Monday.",
+    "why": "Since needs the present perfect, and backache is one word."
+   },
+   {
+    "w": "I am backache after gardening.",
+    "r": "I have backache after gardening.",
+    "why": "Pain is something you have, not something you are."
+   }
+  ],
+  "u": "Backache is a common word for pain in the back, and like headache or toothache it is used with have: I have backache. In British English it is usually uncountable, so people say I have backache, while American speakers often say a backache or back pain. It suggests a general ache rather than a diagnosed condition. Doctors prefer back pain, and lumbago is an old-fashioned word."
+ },
+ "bald": {
+  "mis": [
+   {
+    "w": "He is bald head.",
+    "r": "He is bald.",
+    "why": "Bald is an adjective, so it needs no noun after be; or say he has a bald head."
+   },
+   {
+    "w": "He is baldness because of age.",
+    "r": "He is bald because of age.",
+    "why": "Baldness is a noun; the adjective is bald."
+   }
+  ],
+  "u": "Bald describes a head with little or no hair, and it is neutral rather than rude, although some people prefer to say they are losing their hair. People go bald or are going bald, which is gradual. It is also used for objects with no covering: a bald tyre has no tread. The noun is baldness. The word balding means in the process of losing hair."
+ },
+ "blush": {
+  "mis": [
+   {
+    "w": "She blushed of embarrassment.",
+    "r": "She blushed with embarrassment.",
+    "why": "The cause of blushing is introduced with with."
+   },
+   {
+    "w": "His comment made me blushing.",
+    "r": "His comment made me blush.",
+    "why": "After make + object, use the base verb."
+   }
+  ],
+  "u": "Blush describes the sudden reddening of the face, usually from embarrassment, shyness or guilt, and it is involuntary. It is often followed by with or at: blush with shame, blush at the compliment. Flush is broader and can also come from heat, anger or illness. The word also names the redness itself, as in a blush spread across her face."
+ },
+ "bravery": {
+  "mis": [
+   {
+    "w": "He received a medal for his brave.",
+    "r": "He received a medal for his bravery.",
+    "why": "After a possessive, use the noun bravery, not the adjective brave."
+   },
+   {
+    "w": "Bravery are important in war.",
+    "r": "Bravery is important in war.",
+    "why": "Bravery is uncountable and takes a singular verb."
+   }
+  ],
+  "u": "Bravery is the noun for brave behaviour, especially facing danger or pain in a visible way: an act of bravery, a bravery award. It is uncountable. It emphasises actions that others can see, whereas courage is the broader inner quality and can cover moral or emotional situations. Bravery sounds natural for soldiers, firefighters and children at the dentist."
+ },
+ "candidly": {
+  "mis": [
+   {
+    "w": "He spoke candid about his mistakes.",
+    "r": "He spoke candidly about his mistakes.",
+    "why": "An adverb is needed to modify spoke, so use candidly."
+   },
+   {
+    "w": "She candidly told to me the truth.",
+    "r": "She candidly told me the truth.",
+    "why": "Tell takes the person directly, with no to, when the thing told follows."
+   }
+  ],
+  "u": "Candidly means in an honest and open way, often about something uncomfortable. It is more polished than honestly and fits interviews, reviews and meetings: she candidly admitted the plan had failed. It can also open a sentence as a comment adverb, as in candidly, I was nervous. Frankly sounds more direct, and bluntly implies a lack of tact."
+ },
+ "cheat": {
+  "mis": [
+   {
+    "w": "He cheated in his wife.",
+    "r": "He cheated on his wife.",
+    "why": "To be unfaithful to a partner is cheat on."
+   },
+   {
+    "w": "He cheated my money.",
+    "r": "He cheated me out of my money.",
+    "why": "Cheat takes the victim as object, then out of for what was taken."
+   }
+  ],
+  "u": "Cheat means to act dishonestly to gain an advantage, and prepositions change the meaning. You cheat in or on an exam, at a game, and on a partner who is unfaithful. You cheat someone out of money when you take it by trickery, and you cheat the system when you find an unfair shortcut. Cheat is stronger than trick and is often moral rather than legal."
+ },
+ "circumflex": {
+  "mis": [
+   {
+    "w": "The circumflex looks like two dots above the vowel.",
+    "r": "The circumflex looks like a small roof (^) above the vowel.",
+    "why": "Two dots are a diaeresis or umlaut; a circumflex is a hat-shaped mark."
+   },
+   {
+    "w": "In French, the circumflex is written under the letter.",
+    "r": "In French, the circumflex is written above the letter.",
+    "why": "A circumflex always sits above a vowel, never below."
+   }
+  ],
+  "u": "The circumflex is the hat-shaped mark (^) written over a vowel, as in the French words for forest and hotel. In French it often shows that an s has disappeared historically, while in Portuguese and Vietnamese it marks a different vowel quality. In Vietnamese, the vowels with a hat are separate sounds. English rarely uses it, except in borrowed words such as role or crepe spelled the French way."
+ },
+ "clast": {
+  "mis": [
+   {
+    "w": "The sandstone is made of many clast.",
+    "r": "The sandstone is made of many clasts.",
+    "why": "Clast is a countable noun, so the plural clasts is needed."
+   },
+   {
+    "w": "The geologist measured each class in the rock.",
+    "r": "The geologist measured each clast in the rock.",
+    "why": "Clast is the geological term for a rock fragment; class means a category."
+   }
+  ],
+  "u": "Clast is a geology term for a fragment of rock or mineral that has broken off a larger body, whether by weathering, erosion or volcanic activity. Clasts can be as small as sand grains or as large as boulders, and their shape, angular or rounded, shows how far they travelled. Rocks made of such fragments are called clastic. The word is technical and rarely used outside science."
+ },
+ "crease": {
+  "mis": [
+   {
+    "w": "There is a lot of crease on my shirt.",
+    "r": "There are a lot of creases on my shirt.",
+    "why": "In this sense crease is countable, so use the plural creases."
+   },
+   {
+    "w": "The dress got crease in the suitcase.",
+    "r": "The dress got creased in the suitcase.",
+    "why": "Got needs the past participle creased."
+   }
+  ],
+  "u": "Crease is the line left when cloth or paper is folded or pressed, and it can be wanted, as in a sharp crease in trousers, or unwanted, as in creases in a shirt. It is also used for lines in skin and in cricket. As a verb it means to form such lines. Wrinkle is more often used for skin and soft cloth, while crease suggests a neat or deliberate fold."
+ },
+ "crescent": {
+  "mis": [
+   {
+    "w": "Tonight we can see a cresent moon.",
+    "r": "Tonight we can see a crescent moon.",
+    "why": "The correct spelling is crescent, with sc."
+   },
+   {
+    "w": "A crescent is round like a full circle.",
+    "r": "A crescent is curved with pointed ends, not a full circle.",
+    "why": "A crescent is only part of a circle, with two pointed tips."
+   }
+  ],
+  "u": "Crescent describes the thin curved shape of the moon in its early or late phase, with two pointed tips. It is also used for a street that curves, especially in British addresses, and for foods such as crescent rolls. The Red Crescent is a humanitarian organisation, and the Fertile Crescent is an ancient arc of farmland in the Middle East. A crescent is curved but not a half circle."
+ },
+ "dawn": {
+  "mis": [
+   {
+    "w": "I get up in the dawn.",
+    "r": "I get up at dawn.",
+    "why": "Use at with dawn, as in at dawn."
+   },
+   {
+    "w": "It dawned me that I was wrong.",
+    "r": "It dawned on me that I was wrong.",
+    "why": "The verb dawn takes on when it means \"become clear\"."
+   }
+  ],
+  "u": "Dawn is the first light before sunrise, and it fits poetic or descriptive writing. It is used with at: at dawn, not in the dawn. Figuratively, the dawn of an era is its beginning. As a verb, a day dawns, and it dawns on you when you suddenly realise something. Dawn is a time of day, while sunrise is the exact moment the sun appears."
+ },
+ "deaf": {
+  "mis": [
+   {
+    "w": "He became deafness after the accident.",
+    "r": "He became deaf after the accident.",
+    "why": "Became needs an adjective; deafness is a noun."
+   },
+   {
+    "w": "She is deaf of one ear.",
+    "r": "She is deaf in one ear.",
+    "why": "Use in to say which ear is affected."
+   }
+  ],
+  "u": "Deaf describes someone who cannot hear, either completely or partly. Many people use Deaf with a capital D for members of the Deaf community who use sign language, so the word is not an insult. Hard of hearing or hearing-impaired is common in medical and official contexts. Figuratively, being deaf to advice means refusing to listen. The noun is deafness."
+ },
+ "densely": {
+  "mis": [
+   {
+    "w": "The region is dense populated.",
+    "r": "The region is densely populated.",
+    "why": "An adverb is needed to modify the adjective populated, so use densely."
+   },
+   {
+    "w": "The city is densely population.",
+    "r": "The city is densely populated.",
+    "why": "Use the adjective populated after the adverb, not the noun population."
+   }
+  ],
+  "u": "Densely is an adverb meaning in a thick, closely packed way, and it mostly modifies past participles: densely populated, densely packed, densely wooded. It is typical in geography, urban planning and descriptions of text or data. The opposite is sparsely. Thickly is more everyday and is used for things such as snow or hair, while densely feels more factual."
+ },
+ "descend": {
+  "mis": [
+   {
+    "w": "She descended down the stairs.",
+    "r": "She descended the stairs.",
+    "why": "Descend already means go down, so down is redundant."
+   },
+   {
+    "w": "We descended to the mountain.",
+    "r": "We descended the mountain.",
+    "why": "Descend takes the place directly as its object."
+   }
+  ],
+  "u": "Descend is a fairly formal verb meaning to move from a higher to a lower place, as in a plane descends or hikers descend a slope. It is used without down because the idea is already included. It can also mean to arrive in large numbers, as in tourists descend on a town, and to get worse, as in descend into chaos. To be descended from someone means to be their relative in a later generation."
+ },
+ "detest": {
+  "mis": [
+   {
+    "w": "I detest to wait in queues.",
+    "r": "I detest waiting in queues.",
+    "why": "Detest is followed by a noun or an -ing form, not to + verb."
+   },
+   {
+    "w": "I am detest of cold weather.",
+    "r": "I detest cold weather.",
+    "why": "Detest is a verb with a direct object, not an adjective used with be."
+   }
+  ],
+  "u": "Detest is a strong word for hating someone or something intensely, a step above dislike. It is more formal and often more emotional than hate, and the object is often a person, an idea or an activity: I detest being late. It is followed by a noun or an -ing form. The adjective is detestable, meaning deserving hatred, but few people use it casually."
+ },
+ "doubly": {
+  "mis": [
+   {
+    "w": "It is double important to check the data.",
+    "r": "It is doubly important to check the data.",
+    "why": "An adverb is needed to modify the adjective important."
+   },
+   {
+    "w": "She was doubly more careful.",
+    "r": "She was doubly careful.",
+    "why": "Doubly already means twice as much, so more is redundant."
+   }
+  ],
+  "u": "Doubly means twice as much or for two reasons, and it usually modifies an adjective: doubly important, doubly difficult. It also appears in fixed expressions such as to make doubly sure. It is a little formal and does not combine with more. Twice is the plain word with verbs and numbers, while doubly emphasises a quality being added to or repeated."
+ },
+ "duck": {
+  "mis": [
+   {
+    "w": "Two duck are swimming in the pond.",
+    "r": "Two ducks are swimming in the pond.",
+    "why": "After two, the noun needs the plural ending -s."
+   },
+   {
+    "w": "I had a duck for dinner.",
+    "r": "I had duck for dinner.",
+    "why": "When duck means meat, it is uncountable and has no article."
+   }
+  ],
+  "u": "Duck names a common water bird and also its meat, and the two uses differ in grammar. The bird is countable, with the plural ducks, while the food is uncountable: roast duck. Male ducks are drakes and young ones are ducklings. As a verb, duck means to lower your head quickly to avoid something. In British English, it can also be a friendly way to address someone."
+ },
+ "dusk": {
+  "mis": [
+   {
+    "w": "We arrived in dusk.",
+    "r": "We arrived at dusk.",
+    "why": "Use at with dusk, as in at dusk."
+   },
+   {
+    "w": "We woke up at dusk to see the sunrise.",
+    "r": "We woke up at dawn to see the sunrise.",
+    "why": "Dusk is the evening; the sunrise happens at dawn."
+   }
+  ],
+  "u": "Dusk is the period of partial darkness just after sunset, and it is typical in descriptions and in expressions of time such as at dusk. It is the evening counterpart of dawn, and the two often appear together: from dusk till dawn. Twilight is nearly the same but is often longer and can also mean the light of morning. Nightfall focuses on the moment darkness arrives."
+ },
+ "eucalypt": {
+  "mis": [
+   {
+    "w": "An eucalypt can grow very tall.",
+    "r": "A eucalypt can grow very tall.",
+    "why": "Eucalypt starts with a consonant sound /j/, so use a."
+   },
+   {
+    "w": "Koalas eat the leaf of eucalypts only.",
+    "r": "Koalas eat only eucalypt leaves.",
+    "why": "Use eucalypt as a noun adjunct before leaves."
+   }
+  ],
+  "u": "Eucalypt is the common name for any tree of the genus Eucalyptus, most of them native to Australia. The word is more informal than eucalyptus, which is also the plant name in other contexts and the source of eucalyptus oil. Australians also call these trees gum trees. Koalas feed on their leaves. It is mainly used in ecology and environmental writing."
+ },
+ "exclaim": {
+  "mis": [
+   {
+    "w": "She exclaimed me that it was beautiful.",
+    "r": "She exclaimed that it was beautiful.",
+    "why": "Exclaim does not take an indirect object; use to me if needed."
+   },
+   {
+    "w": "He exclaimed at surprise.",
+    "r": "He exclaimed in surprise.",
+    "why": "The feeling behind an exclamation is introduced with in or with."
+   }
+  ],
+  "u": "Exclaim means to speak suddenly and strongly because of emotion such as surprise, joy or anger. It is mostly literary or reporting: she exclaimed in delight. It can introduce a quoted sentence or a that clause, as in he exclaimed that it was unfair. Shout and yell focus on volume, while exclaim focuses on feeling. The noun is exclamation, and the punctuation mark is an exclamation mark."
+ },
+ "exemplary": {
+  "mis": [
+   {
+    "w": "His behaviour was an exemplary.",
+    "r": "His behaviour was exemplary.",
+    "why": "Exemplary is an adjective, so it takes no article after be."
+   },
+   {
+    "w": "She is the exemplary of kindness.",
+    "r": "She is the exemplar of kindness.",
+    "why": "The noun meaning a perfect example is exemplar."
+   }
+  ],
+  "u": "Exemplary describes something so good that it deserves to be copied: exemplary behaviour, an exemplary record. It is positive and formal, used in reports, references and awards. It has a second, rarer sense in law, as in exemplary damages, meaning punishment severe enough to set an example. It is stronger than good and slightly more official than model. The noun is exemplar."
+ },
+ "eyelash": {
+  "mis": [
+   {
+    "w": "She has long eyelash.",
+    "r": "She has long eyelashes.",
+    "why": "People have many eyelashes, so the plural is needed."
+   },
+   {
+    "w": "She put mascara on her eye lash.",
+    "r": "She put mascara on her eyelashes.",
+    "why": "Eyelash is written as one word."
+   }
+  ],
+  "u": "Eyelash is one of the short hairs growing along the edge of the eyelid, and it protects the eye from dust. It is usually used in the plural, as in long eyelashes, and in beauty contexts: false eyelashes, an eyelash curler, mascara for lashes. Lash is the shorter, informal form. Do not confuse eyelashes with eyebrows, the hairs above the eye."
+ },
+ "eyelid": {
+  "mis": [
+   {
+    "w": "She put shadow on her eyelash.",
+    "r": "She put shadow on her eyelid.",
+    "why": "Eye shadow goes on the eyelid, the skin fold, not the lashes."
+   },
+   {
+    "w": "He closed his eye lid.",
+    "r": "He closed his eyelid.",
+    "why": "Eyelid is written as one word."
+   }
+  ],
+  "u": "Eyelid is the thin fold of skin that covers and protects the eye when it closes. Each eye has an upper and a lower eyelid, and the word is used in everyday talk, in beauty and in medicine: heavy eyelids mean you are tired, and an eyelid twitch is a small involuntary movement. Lid alone can be used for short, but it usually needs context."
+ },
+ "fad": {
+  "mis": [
+   {
+    "w": "Pet rocks were a fade in the 1970s.",
+    "r": "Pet rocks were a fad in the 1970s.",
+    "why": "The word is fad, spelled with one d."
+   },
+   {
+    "w": "This fad lasted for decades.",
+    "r": "This trend lasted for decades.",
+    "why": "A fad is short-lived by definition, so a long-lasting thing is a trend."
+   }
+  ],
+  "u": "Fad names a style, activity or product that becomes very popular for a short time and then disappears: a fad diet, a passing fad. It often carries a slightly critical tone, suggesting that the interest is silly or shallow. A trend can last for years, and a craze is a more intense fad. Calling something a fad is often an opinion that it will not last."
+ },
+ "fanatic": {
+  "mis": [
+   {
+    "w": "He is fanatic about cars.",
+    "r": "He is a fanatic about cars.",
+    "why": "Fanatic as a noun needs an article; the adjective form is fanatical."
+   },
+   {
+    "w": "She is a fanatic of football.",
+    "r": "She is a fanatic about football.",
+    "why": "Fanatic is usually followed by about, not of."
+   }
+  ],
+  "u": "Fanatic is a person with extreme enthusiasm, especially for a cause, a religion or a hobby. It can be negative, for someone who is dangerously intolerant: a religious fanatic. In casual speech it can be playful, as in a fitness fanatic. The adjective is fanatical, and the noun for the behaviour is fanaticism. Fan is milder and always friendly."
+ },
+ "fiend": {
+  "mis": [
+   {
+    "w": "He is my best fiend.",
+    "r": "He is my best friend.",
+    "why": "Fiend means an evil spirit; a close companion is a friend."
+   },
+   {
+    "w": "The story has two fiend.",
+    "r": "The story has two fiends.",
+    "why": "A plural noun after two needs -s."
+   }
+  ],
+  "u": "Fiend means an evil spirit or a very cruel person, and it feels literary or dramatic. In informal English it can mean someone with an obsessive habit, as in a coffee fiend. Do not confuse it with friend: the letters ie are reversed and the two words sound different. A related adjective is fiendish, and an adverb is fiendishly. Devil and demon are more common for spirits."
+ },
+ "fiendish": {
+  "mis": [
+   {
+    "w": "It was a fiend plan.",
+    "r": "It was a fiendish plan.",
+    "why": "Use the adjective fiendish before a noun, not the noun fiend."
+   },
+   {
+    "w": "The puzzle was fiendish difficult.",
+    "r": "The puzzle was fiendishly difficult.",
+    "why": "An adverb is needed to modify difficult, so use fiendishly."
+   }
+  ],
+  "u": "Fiendish describes something wicked or cruel, like a fiend, and in casual English it also means extremely clever or difficult in a way that is annoying: a fiendish puzzle. It is stronger than bad and often has an element of playfulness. The adverb fiendishly is frequently used to intensify adjectives, as in fiendishly hard. Diabolical and devilish are similar."
+ },
+ "flue": {
+  "mis": [
+   {
+    "w": "I caught a flue last week.",
+    "r": "I caught the flu last week.",
+    "why": "Illness is flu; flue is the pipe of a chimney."
+   },
+   {
+    "w": "He lit the fire after opening the flu.",
+    "r": "He lit the fire after opening the flue.",
+    "why": "The chimney pipe is spelled flue, with an e."
+   }
+  ],
+  "u": "Flue is a duct, pipe or channel that carries smoke and hot gases from a fire, stove or boiler up and out of a building. It is part of a chimney. Blocked flues are dangerous because they can let carbon monoxide build up, so they are regularly cleaned. Flue sounds exactly like flu, the illness, so spelling is the main confusion. Flue gas is the exhaust."
+ },
+ "generously": {
+  "mis": [
+   {
+    "w": "He gave generous to the charity.",
+    "r": "He gave generously to the charity.",
+    "why": "An adverb is needed to modify gave, so use generously."
+   },
+   {
+    "w": "He treated generously his staff.",
+    "r": "He treated his staff generously.",
+    "why": "Put the object right after the verb and the adverb after the object."
+   }
+  ],
+  "u": "Generously describes giving or doing something in a kind, plentiful way, whether with money, time or praise: donate generously, tip generously. It can also mean in large amounts, as in generously sized portions. The adverb usually follows the object or comes before the verb, but not between a verb and its object. Liberally is similar but more formal. The adjective is generous."
+ },
+ "hyperthyroidism": {
+  "mis": [
+   {
+    "w": "Hyperthyroidism is when the thyroid makes too little hormone.",
+    "r": "Hyperthyroidism is when the thyroid makes too much hormone.",
+    "why": "Hyper- means over; too little hormone is hypothyroidism."
+   },
+   {
+    "w": "She has a hyperthyroidism.",
+    "r": "She has hyperthyroidism.",
+    "why": "Names of medical conditions are usually uncountable and take no article."
+   }
+  ],
+  "u": "Hyperthyroidism is a medical condition in which the thyroid gland produces too much thyroid hormone, which speeds up the body. Typical signs are weight loss, a fast heartbeat, sweating and anxiety. The opposite is hypothyroidism, an underactive thyroid, and the two names are easy to mix up. It is usually uncountable and appears without an article. Doctors treat it with medicine, radioiodine or surgery."
+ },
+ "influx": {
+  "mis": [
+   {
+    "w": "There was an influx of tourist in summer.",
+    "r": "There was an influx of tourists in summer.",
+    "why": "Use the plural after an influx of when you mean many people."
+   },
+   {
+    "w": "Social media has a great influx on teenagers.",
+    "r": "Social media has a great influence on teenagers.",
+    "why": "Influx means a flow in; the effect on people is influence."
+   }
+  ],
+  "u": "Influx is the arrival of many people or things at the same time, such as tourists, refugees, money or ideas. It usually appears with a: a sudden influx of tourists. It stresses movement inward and quantity, so it fits news and economic writing. It is not the same as influence, which is the power to affect someone. The opposite is outflow or exodus."
+ }
+}

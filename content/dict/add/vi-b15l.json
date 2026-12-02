@@ -1,0 +1,752 @@
+{
+ "investigator": {
+  "mis": [
+   {
+    "w": "He is an investigator of the crime.",
+    "r": "He is investigating the crime.",
+    "why": "Danh từ chỉ người; muốn nói hành động thì dùng động từ investigate."
+   },
+   {
+    "w": "She works as investigater for the bank.",
+    "r": "She works as an investigator for the bank.",
+    "why": "Từ này viết đuôi -or, và tên nghề cần mạo từ an."
+   }
+  ],
+  "u": "Investigator là người có công việc hoặc nhiệm vụ điều tra có hệ thống một việc, chẳng hạn một vụ án, tai nạn, gian lận hay vấn đề khoa học. Từ này rộng hơn detective, vốn thường chỉ công việc của cảnh sát hoặc thám tử tư. Hãy thêm từ bổ nghĩa cho rõ: private investigator, insurance investigator, the lead investigator. Trong nghiên cứu, principal investigator là người chủ trì một nghiên cứu. Từ này mang sắc thái trung tính, chuyên nghiệp, gợi việc thu thập bằng chứng cẩn thận chứ không phải đoán nhanh."
+ },
+ "isolation": {
+  "mis": [
+   {
+    "w": "The scientists worked in isolated for years.",
+    "r": "The scientists worked in isolation for years.",
+    "why": "Sau giới từ in phải dùng danh từ isolation, không dùng tính từ isolated."
+   },
+   {
+    "w": "Isolation of the patient is need.",
+    "r": "Isolation of the patient is needed.",
+    "why": "Câu bị động cần quá khứ phân từ needed."
+   }
+  ],
+  "u": "Isolation là trạng thái tách biệt khỏi người khác, nơi chốn hoặc sự vật khác. Nó có thể là về mặt vật lý, như ở một hòn đảo xa, hoặc về mặt cảm xúc, như sự cô đơn. Khác với solitude, vốn có thể yên bình và do mình chọn, isolation thường mang nghĩa tiêu cực hoặc bị ép buộc. Cụm in isolation còn có nghĩa là riêng lẻ, không xét bối cảnh rộng hơn: You cannot judge these figures in isolation. Trong y tế, từ này nghĩa là cách ly người nhiễm bệnh. Tính từ là isolated."
+ },
+ "legislative": {
+  "mis": [
+   {
+    "w": "The legislation process takes many months.",
+    "r": "The legislative process takes many months.",
+    "why": "Trước danh từ cần tính từ legislative; legislation là danh từ."
+   },
+   {
+    "w": "The government has a legislative of new rules.",
+    "r": "The government has a legislative proposal for new rules.",
+    "why": "Legislative là tính từ, không thể đứng một mình như danh từ ở đây."
+   }
+  ],
+  "u": "Legislative mô tả mọi thứ liên quan đến việc làm ra hoặc sửa đổi luật. Đây là từ trang trọng dùng trong chính trị và pháp luật, hầu như luôn đứng trước danh từ: legislative power, legislative reform, a legislative session. Từ này thường đối lập với executive (thi hành luật) và judicial (giải thích luật) khi nói về ba nhánh của chính quyền. Đừng nhầm với legislation, tức chính các đạo luật, hay legislator, tức người làm luật."
+ },
+ "legislature": {
+  "mis": [
+   {
+    "w": "The legislature are meeting today.",
+    "r": "The legislature is meeting today.",
+    "why": "Ở đây legislature được dùng như danh từ số ít."
+   },
+   {
+    "w": "The legislature passed a new legislation.",
+    "r": "The legislature passed new legislation.",
+    "why": "Legislation là danh từ không đếm được nên không dùng a hay số nhiều."
+   }
+  ],
+  "u": "Legislature là cơ quan chính thức có quyền làm và sửa luật cho một quốc gia hoặc một bang. Parliament, congress và assembly là những dạng cụ thể của legislature, nên legislature là thuật ngữ chung, trung tính dùng trong khoa học chính trị và báo chí. Cụm state legislature của Mỹ rất phổ biến. Một legislature có thể có một viện hoặc hai viện; hai viện gọi là bicameral. Đừng nhầm với legislation (các đạo luật được ban hành) hay legislative (tính từ)."
+ },
+ "lesser": {
+  "mis": [
+   {
+    "w": "This problem is lesser than that one.",
+    "r": "This problem is less serious than that one.",
+    "why": "Lesser không dùng sau be để so sánh; hãy dùng less cộng tính từ."
+   },
+   {
+    "w": "It was the lesser of the three evils.",
+    "r": "It was the least of the three evils.",
+    "why": "Lesser so sánh hai thứ; với ba thứ trở lên dùng least."
+   }
+  ],
+  "u": "Lesser nghĩa là nhỏ hơn hoặc kém quan trọng hơn và thường đứng trước danh từ, không đứng sau động từ: a lesser role, a lesser-known author. Đây là dạng so sánh hoạt động như tính từ chỉ thứ bậc nên không đi với than. Từ hay xuất hiện trong cụm cố định như to a lesser extent và the lesser of two evils. Dùng less cho số lượng và mức độ (less time), còn lesser chỉ khi muốn nói thứ yếu hoặc cấp thấp hơn."
+ },
+ "leverage": {
+  "mis": [
+   {
+    "w": "She has a big leverage over the board.",
+    "r": "She has a lot of leverage over the board.",
+    "why": "Leverage là danh từ không đếm được nên không dùng a."
+   },
+   {
+    "w": "They leverage on their brand to grow.",
+    "r": "They leverage their brand to grow.",
+    "why": "Khi là động từ, leverage đi thẳng với tân ngữ, không có giới từ."
+   }
+  ],
+  "u": "Leverage có hai nghĩa chính. Trong tài chính, nó là việc dùng tiền vay để tăng lợi nhuận có thể có, và cũng làm tăng rủi ro thua lỗ. Nghĩa rộng hơn là sức ảnh hưởng lên người khác hoặc quyết định, thường nhờ nắm giữ thứ họ muốn: Our biggest customer had leverage in the price talks. Đây là danh từ không đếm được. Trong tiếng Anh thương mại, leverage còn là động từ nghĩa là tận dụng triệt để một thứ để có lợi thế, một số sách phong cách xem đó là biệt ngữ."
+ },
+ "liberty": {
+  "mis": [
+   {
+    "w": "You are at liberty of leaving now.",
+    "r": "You are at liberty to leave now.",
+    "why": "Cụm cố định là at liberty theo sau là to cộng động từ."
+   },
+   {
+    "w": "He took the liberty to open the window.",
+    "r": "He took the liberty of opening the window.",
+    "why": "Take the liberty đi với of cộng dạng -ing."
+   }
+  ],
+  "u": "Liberty nghĩa là tự do sống và hành động theo ý mình, đặc biệt theo nghĩa chính trị hoặc pháp lý: civil liberties, deprived of liberty. Từ này trang trọng và trừu tượng hơn freedom, thường nói đến việc được bảo vệ khỏi sự kiểm soát của nhà nước. At liberty to nghĩa là được phép, còn take liberties là cư xử quá tự tiện hoặc thiếu tôn trọng. Take the liberty of (doing) something là cách nói lịch sự, trang trọng khi bạn làm gì mà chưa xin phép trước."
+ },
+ "modest": {
+  "mis": [
+   {
+    "w": "He is very modesty about his success.",
+    "r": "He is very modest about his success.",
+    "why": "Dùng tính từ modest sau be; modesty là danh từ."
+   },
+   {
+    "w": "My salary is modest than yours.",
+    "r": "My salary is more modest than yours.",
+    "why": "Modest tạo so sánh hơn bằng more, không chỉ dùng than."
+   }
+  ],
+  "u": "Modest có hai cách dùng phổ biến. Với sự vật, nó nghĩa là khá nhỏ hoặc hạn chế, thường mang sắc thái trung tính hoặc hơi tích cực: a modest salary, a modest rise. Với con người, nó nghĩa là không khoe khoang khả năng hay thành tích, điều được đề cao ở nhiều nền văn hóa. Đừng nhầm với humble, vốn nhấn mạnh địa vị thấp hoặc không kiêu căng, hay với shy. Lưu ý: a modest amount thường ít hơn mong đợi."
+ },
+ "occasional": {
+  "mis": [
+   {
+    "w": "I go there occasional.",
+    "r": "I go there occasionally.",
+    "why": "Dùng trạng từ occasionally để bổ nghĩa cho động từ."
+   },
+   {
+    "w": "I have occasional headache.",
+    "r": "I have an occasional headache.",
+    "why": "Danh từ đếm được số ít vẫn cần mạo từ an."
+   }
+  ],
+  "u": "Occasional nghĩa là thỉnh thoảng xảy ra, không đều đặn hay thường xuyên. Từ này đứng trước danh từ, không dùng sau be theo nghĩa này: occasional showers, an occasional visitor. Trạng từ là occasionally. Mẫu the occasional cộng danh từ gợi điều thỉnh thoảng xảy ra, thường là một lỗi nhỏ hoặc niềm vui nhỏ: the occasional mistake. Nó nhẹ hơn rare và ngụ ý tần suất cao hơn hardly ever."
+ },
+ "odds": {
+  "mis": [
+   {
+    "w": "The odd of winning is low.",
+    "r": "The odds of winning are low.",
+    "why": "Odds ở dạng số nhiều nên đi với động từ số nhiều."
+   },
+   {
+    "w": "What is the odds of rain tomorrow?",
+    "r": "What are the odds of rain tomorrow?",
+    "why": "Odds đi với động từ số nhiều are."
+   }
+  ],
+  "u": "Odds mô tả khả năng xảy ra của một việc, trong cá cược thường là tỉ lệ như ba ăn một, còn trong lời nói chung là cơ hội. Từ này là số nhiều: The odds are good. Các cụm against the odds (bất chấp khả năng thấp), beat the odds và the odds are that... rất phổ biến. Odds and ends nghĩa là những thứ lặt vặt, không liên quan. Dùng chance cho một sự việc đơn lẻ: There is a chance of rain."
+ },
+ "openly": {
+  "mis": [
+   {
+    "w": "He openly to admitted his mistake.",
+    "r": "He openly admitted his mistake.",
+    "why": "Đặt trạng từ trước động từ, không có to."
+   },
+   {
+    "w": "She spoke open about her illness.",
+    "r": "She spoke openly about her illness.",
+    "why": "Dùng trạng từ openly để mô tả cách cô ấy nói."
+   }
+  ],
+  "u": "Openly là trạng từ của open, nghĩa là không che giấu điều gì, thường nói về cảm xúc, ý kiến hay sự việc người ta hay giữ kín: She openly admitted she was afraid. Nó cũng có thể nghĩa là công khai thay vì bí mật: openly gay, openly criticise the government. Nó không giống open trong open the door. So sánh: frankly nhấn mạnh sự thẳng thắn trong lời nói, còn publicly nhấn mạnh việc ai cũng thấy."
+ },
+ "optimism": {
+  "mis": [
+   {
+    "w": "She is full of optimism person.",
+    "r": "She is a very optimistic person.",
+    "why": "Optimism là danh từ; trước person dùng tính từ optimistic."
+   },
+   {
+    "w": "There is optimism for the future.",
+    "r": "There is optimism about the future.",
+    "why": "Giới từ thường dùng sau optimism là about."
+   }
+  ],
+  "u": "Optimism là thói quen hoặc cảm giác mong đợi những điều tốt đẹp sẽ xảy ra. Đây là danh từ không đếm được, thường theo sau bằng about hoặc for: optimism about the economy. Các mẫu phổ biến gồm cautious optimism, a note of optimism và grounds for optimism. Người có tính này là an optimist, tính từ là optimistic. Từ này đối lập với pessimism. Nó là tâm trạng chung nên không dùng cho một mong ước riêng lẻ: khi đó dùng hope."
+ },
+ "originate": {
+  "mis": [
+   {
+    "w": "The tradition was originated from Italy.",
+    "r": "The tradition originated in Italy.",
+    "why": "Originate ở đây thường là nội động từ và đi với in, không dùng bị động."
+   },
+   {
+    "w": "The word is originate from Latin.",
+    "r": "The word originates from Latin.",
+    "why": "Câu cần động từ chia, không dùng dạng nguyên mẫu sau is."
+   }
+  ],
+  "u": "Originate nghĩa là bắt đầu hoặc ra đời, thường theo sau bằng in, from hoặc with. Dùng in cho nơi chốn (The custom originated in Japan), from cho nguồn gốc (The word originates from Latin) và with cho người hoặc nhóm (The idea originated with her). Nó cũng có thể là ngoại động từ nghĩa là tạo ra cái mới, nhưng cách dùng này hiếm. Danh từ là origin, còn tính từ là original."
+ },
+ "outsider": {
+  "mis": [
+   {
+    "w": "He is an outsider from the company.",
+    "r": "He is an outsider to the company.",
+    "why": "Giới từ sau outsider theo nghĩa này là to."
+   },
+   {
+    "w": "The outsiders of the group were angry.",
+    "r": "The outsiders to the group were angry.",
+    "why": "Dùng outsider to khi nói quan hệ với nhóm; of nghe không tự nhiên."
+   }
+  ],
+  "u": "Outsider là người không thuộc về một nhóm, tổ chức hay cộng đồng nào đó, hoặc không được nhóm đó chấp nhận. Từ có thể trung tính, như khi một công ty thuê người ngoài làm giám đốc điều hành, hoặc mang cảm giác bị gạt ra ngoài: I always felt like an outsider. Trong thể thao và chính trị, nó còn chỉ đối thủ ít cơ hội thắng. Từ trái nghĩa là insider. Nó không giống foreigner, vốn nói về quốc tịch."
+ },
+ "overwhelm": {
+  "mis": [
+   {
+    "w": "I am overwhelm by work.",
+    "r": "I am overwhelmed by work.",
+    "why": "Sau be, bị động cần quá khứ phân từ overwhelmed."
+   },
+   {
+    "w": "The crowd overwhelming the small shop.",
+    "r": "The crowd overwhelmed the small shop.",
+    "why": "Sự việc đã xảy ra cần thì quá khứ, không chỉ dùng -ing."
+   }
+  ],
+  "u": "Overwhelm nghĩa là quá mạnh hoặc quá nhiều đến mức ai đó không thể xoay xở, về cảm xúc (She was overwhelmed with joy) hoặc về số lượng (Complaints overwhelmed the help desk). Nghĩa có thể tích cực hoặc tiêu cực. Dùng bị động overwhelmed by để mô tả cảm xúc, và overwhelming làm tính từ chỉ nguyên nhân: an overwhelming majority. Trong quân sự, từ này nghĩa là đánh bại bằng lực lượng áp đảo."
+ },
+ "parliamentary": {
+  "mis": [
+   {
+    "w": "The parliament election is next month.",
+    "r": "The parliamentary election is next month.",
+    "why": "Dùng tính từ parliamentary trước danh từ election."
+   },
+   {
+    "w": "It needs the approval of parliamentary.",
+    "r": "It needs parliamentary approval.",
+    "why": "Parliamentary là tính từ nên phải đứng trước danh từ."
+   }
+  ],
+  "u": "Parliamentary mô tả mọi thứ liên quan đến nghị viện, nhất là ở các nước như Anh, Ấn Độ hay Đức. Từ đứng trước danh từ: parliamentary elections, a parliamentary committee, parliamentary approval. Parliamentary system là hệ thống mà chính phủ phụ thuộc vào sự ủng hộ của nghị viện, đối lập với hệ thống tổng thống. Ở Mỹ, tính từ tương đương thường là congressional. Parliamentary procedure còn chỉ các quy tắc chính thức để điều hành cuộc họp."
+ },
+ "persistent": {
+  "mis": [
+   {
+    "w": "He is persistent to finish the task.",
+    "r": "He is persistent in finishing the task.",
+    "why": "Persistent đi với in cộng dạng -ing."
+   },
+   {
+    "w": "The persistence cough kept her awake.",
+    "r": "The persistent cough kept her awake.",
+    "why": "Dùng tính từ persistent trước danh từ."
+   }
+  ],
+  "u": "Persistent có hai cách dùng. Với vấn đề hoặc tình trạng, nó nghĩa là kéo dài mà không dứt: a persistent cough. Với con người, nó nghĩa là không chịu bỏ cuộc, thường mang sắc thái tích cực, dù đôi khi gây khó chịu: a persistent salesman. Persistent gần với stubborn nhưng thường tích cực hơn. Danh từ là persistence và động từ là persist, đi với in hoặc with, như persist in your efforts."
+ },
+ "predecessor": {
+  "mis": [
+   {
+    "w": "She replaced her predecessor of the post.",
+    "r": "She replaced her predecessor in the post.",
+    "why": "Giới từ đúng là in khi nói về chức vụ."
+   },
+   {
+    "w": "He is the predecessor of me.",
+    "r": "He is my predecessor.",
+    "why": "Dùng sở hữu cách thay vì cấu trúc of me nặng nề."
+   }
+  ],
+  "u": "Predecessor là người từng giữ một công việc hoặc chức vụ trước người hiện tại, hoặc vật có trước một phiên bản mới hơn: the iPhone's predecessor. Từ dùng trong bối cảnh trang trọng và kinh doanh, thường đi với sở hữu cách (her predecessor) hoặc giới từ (the predecessor to this model). Từ trái nghĩa là successor. Không dùng cho tổ tiên trong gia đình, khi đó từ bình thường là ancestor."
+ },
+ "presidency": {
+  "mis": [
+   {
+    "w": "He won the presidency in 2020 year.",
+    "r": "He won the presidency in 2020.",
+    "why": "Không thêm year sau mốc năm."
+   },
+   {
+    "w": "During the presidency of him, taxes fell.",
+    "r": "During his presidency, taxes fell.",
+    "why": "Dùng sở hữu cách thay vì the presidency of him."
+   }
+  ],
+  "u": "Presidency nghĩa là chức tổng thống hay chủ tịch, hoặc khoảng thời gian một người nắm giữ chức đó: during her presidency, the race for the presidency. Từ có thể dùng cho một quốc gia, công ty, trường đại học hay câu lạc bộ. Thường đi với các động từ win, hold, assume và run for. Nó không đếm được khi chỉ vai trò, nhưng đếm được khi chỉ một nhiệm kỳ cụ thể: two presidencies. Người giữ chức là president."
+ },
+ "proclaim": {
+  "mis": [
+   {
+    "w": "He proclaimed that he to be innocent.",
+    "r": "He proclaimed that he was innocent.",
+    "why": "Dùng một mệnh đề đầy đủ sau proclaim that."
+   },
+   {
+    "w": "She proclaimed me her decision.",
+    "r": "She proclaimed her decision to me.",
+    "why": "Proclaim không nhận tân ngữ gián tiếp trực tiếp; phải dùng to."
+   }
+  ],
+  "u": "Proclaim nghĩa là công bố một điều gì đó công khai và chính thức, thường là điều quan trọng như độc lập, một đạo luật hay chiến thắng. Từ mạnh và trang trọng hơn announce, và có thể gợi giọng to, tự hào: The banner proclaimed the team's success. Nó cũng có thể nghĩa là thể hiện rõ một phẩm chất. Danh từ là proclamation. Đừng dùng cho tin tức hằng ngày; khi đó dùng say hoặc announce."
+ },
+ "proscribe": {
+  "mis": [
+   {
+    "w": "They proscribed to smoke indoors.",
+    "r": "They proscribed smoking indoors.",
+    "why": "Proscribe đi với tân ngữ hoặc dạng -ing, không dùng to cộng động từ."
+   },
+   {
+    "w": "The rules prescribe all gifts.",
+    "r": "The rules proscribe all gifts.",
+    "why": "Prescribe nghĩa là chỉ định hoặc khuyên dùng; proscribe nghĩa là cấm."
+   }
+  ],
+  "u": "Proscribe nghĩa là cấm chính thức, thường bằng luật, quy định hoặc quyền lực. Đây là từ trang trọng và hiếm, thấy trong luật, chính trị và tôn giáo, như proscribed organisations (tổ chức bị cấm). Cẩn thận đừng nhầm với prescribe, nghĩa là chỉ định hoặc kê đơn như bác sĩ kê thuốc. Hai từ chỉ khác pro- và pre-, nhưng nghĩa gần như trái ngược. Trong lời nói hằng ngày, hãy dùng ban hoặc forbid."
+ },
+ "protester": {
+  "mis": [
+   {
+    "w": "The protesters was arrested by police.",
+    "r": "The protesters were arrested by police.",
+    "why": "Protesters là số nhiều nên dùng were."
+   },
+   {
+    "w": "The protestor shouted loudly.",
+    "r": "The protester shouted loudly.",
+    "why": "Cách viết chuẩn là protester; protestor ít phổ biến hơn."
+   }
+  ],
+  "u": "Protester là người công khai thể hiện sự phản đối điều gì đó, thường bằng cách tham gia diễu hành, tụ tập hay biểu tình. Từ này trung tính trong tin tức. Demonstrator rất gần nghĩa, còn activist chỉ người vận động thường xuyên chứ không chỉ ở một sự kiện. Động từ protest nhấn âm tiết thứ hai, còn danh từ protest nhấn âm tiết đầu. Protester là cách viết thông dụng, dù protestor cũng xuất hiện."
+ },
+ "provoke": {
+  "mis": [
+   {
+    "w": "His comment provoked me to angry.",
+    "r": "His comment provoked me to anger.",
+    "why": "Sau to dùng danh từ anger, không dùng tính từ angry."
+   },
+   {
+    "w": "The remark provoked to a debate.",
+    "r": "The remark provoked a debate.",
+    "why": "Provoke là ngoại động từ, đi thẳng với tân ngữ, không có to."
+   }
+  ],
+  "u": "Provoke nghĩa là gây ra một phản ứng, đặc biệt là phản ứng mạnh hoặc tiêu cực như giận dữ, tiếng cười hay tranh luận. Tân ngữ có thể là phản ứng (provoke criticism) hoặc người (provoke him into replying). Khác với cause, nó gợi ý có điều gì đó khơi dậy phản ứng, dù cố ý hay vô tình. Provoke cũng dùng khi cố tình chọc tức ai đó: Don't provoke the dog. Tính từ là provocative."
+ },
+ "pursuit": {
+  "mis": [
+   {
+    "w": "He left in pursuit for a better job.",
+    "r": "He left in pursuit of a better job.",
+    "why": "Cụm cố định là in pursuit of."
+   },
+   {
+    "w": "She enjoys many pursuits as reading.",
+    "r": "She enjoys many pursuits such as reading.",
+    "why": "Dùng such as để đưa ví dụ sau danh từ."
+   }
+  ],
+  "u": "Pursuit nghĩa là hành động theo đuổi hoặc cố đạt được điều gì, chẳng hạn một mục tiêu, một người hay một ước mơ: the pursuit of excellence, in pursuit of the thief. Cụm in hot pursuit nghĩa là đuổi sát. Ở số nhiều, pursuits là các hoạt động làm để giải trí: outdoor pursuits. Từ trang trọng hơn chase và thường không đếm được khi nói về việc cố đạt mục tiêu. Động từ là pursue."
+ },
+ "realization": {
+  "mis": [
+   {
+    "w": "I made a realization that I was wrong.",
+    "r": "I came to the realization that I was wrong.",
+    "why": "Cách kết hợp tự nhiên là come to the realization."
+   },
+   {
+    "w": "There is a realize that prices will rise.",
+    "r": "There is a realization that prices will rise.",
+    "why": "Realize là động từ; danh từ là realization."
+   }
+  ],
+  "u": "Realization là khoảnh khắc hoặc quá trình hiểu rõ điều gì lần đầu: the sudden realization that she was late. Nó cũng có thể nghĩa là việc đạt được mục tiêu, như the realization of a dream. Theo sau là that, of hoặc about: a growing realization that training matters. Động từ là realize (Anh-Anh cũng viết realise), và danh từ kiểu Anh có thể viết là realisation."
+ },
+ "rebel": {
+  "mis": [
+   {
+    "w": "She rebelled to her parents.",
+    "r": "She rebelled against her parents.",
+    "why": "Động từ rebel đi với giới từ against."
+   },
+   {
+    "w": "He is a rebellion.",
+    "r": "He is a rebel.",
+    "why": "Rebellion là hành động; người là rebel."
+   }
+  ],
+  "u": "Là danh từ, rebel chỉ người từ chối vâng lời quyền lực hoặc chống lại chính quyền hay người lãnh đạo: rebel forces, a rebel against tradition. Nghĩa có thể tích cực, gợi sự độc lập, hoặc tiêu cực, gợi sự hỗn loạn. Danh từ nhấn âm tiết đầu, còn động từ rebel (nổi loạn chống lại) nhấn âm tiết thứ hai. Hành động là rebellion và tính từ là rebellious. Đừng nhầm với revolution, nghĩa là một thay đổi lớn."
+ },
+ "rebuild": {
+  "mis": [
+   {
+    "w": "They rebuilded the bridge.",
+    "r": "They rebuilt the bridge.",
+    "why": "Rebuild là động từ bất quy tắc: rebuild, rebuilt, rebuilt."
+   },
+   {
+    "w": "We need to rebuild again the road.",
+    "r": "We need to rebuild the road.",
+    "why": "Re- đã có nghĩa là lại nên again là thừa."
+   }
+  ],
+  "u": "Rebuild nghĩa là xây lại thứ gì đó sau khi bị hư hại hoặc phá hủy, nhưng cũng dùng cho những thứ không hữu hình: rebuild trust, rebuild a career. Đây là động từ bất quy tắc, quá khứ là rebuilt. Tiền tố re- đã có nghĩa là lại nên tránh thêm again. Rebuild nhấn mạnh làm lại từ nền, còn restore gợi việc đưa về trạng thái cũ và repair gợi việc sửa hư hỏng."
+ },
+ "receiver": {
+  "mis": [
+   {
+    "w": "The receiver of the letter was happy.",
+    "r": "The recipient of the letter was happy.",
+    "why": "Trong văn trang trọng, recipient tự nhiên hơn receiver khi chỉ người."
+   },
+   {
+    "w": "I picked up the receiver of phone.",
+    "r": "I picked up the telephone receiver.",
+    "why": "Dùng telephone làm từ bổ nghĩa; of phone là sai."
+   }
+  ],
+  "u": "Receiver có nhiều nghĩa. Nó có thể chỉ người hoặc tổ chức nhận được thứ gì, nhưng ở nghĩa này recipient phổ biến hơn. Nó cũng là thiết bị thu tín hiệu, như radio hay vệ tinh, và là phần ống nghe của điện thoại truyền thống: pick up the receiver. Trong bóng bầu dục Mỹ, wide receiver là người bắt bóng chuyền. Trong luật, receiver là người quản lý tài sản của một công ty phá sản."
+ },
+ "refusal": {
+  "mis": [
+   {
+    "w": "His refusal of pay was a surprise.",
+    "r": "His refusal to pay was a surprise.",
+    "why": "Refusal đi với to cộng động từ khi nói về một hành động."
+   },
+   {
+    "w": "She made a refuse to help.",
+    "r": "She made a refusal to help.",
+    "why": "Refuse là động từ; dùng danh từ refusal."
+   }
+  ],
+  "u": "Refusal là hành động nói không với một lời đề nghị, yêu cầu hoặc mệnh lệnh. Thường theo sau là to cộng động từ chỉ điều bị từ chối: her refusal to sign. Nó có thể đếm được (a polite refusal) hoặc không đếm được. Đừng nhầm với rejection, vốn là một lời từ chối mạnh hơn, thường mang tính cá nhân. Động từ là refuse, và tính từ không phổ biến."
+ },
+ "regain": {
+  "mis": [
+   {
+    "w": "He regained back his health.",
+    "r": "He regained his health.",
+    "why": "Regain đã có nghĩa là lấy lại nên back là thừa."
+   },
+   {
+    "w": "She regained to the lead.",
+    "r": "She regained the lead.",
+    "why": "Regain là ngoại động từ, không cần giới từ."
+   }
+  ],
+  "u": "Regain nghĩa là lấy lại thứ đã mất, dù hữu hình hay trừu tượng: regain consciousness, regain control, regain trust. Đây là ngoại động từ và cần tân ngữ. Từ này trang trọng hơn get back và thường dùng cho sức khỏe, vị trí hay khả năng. Trạng từ back sau regain là không cần thiết. So sánh recover, cũng có thể nghĩa là khỏe lại sau bệnh."
+ },
+ "regulatory": {
+  "mis": [
+   {
+    "w": "The regulation body approved the drug.",
+    "r": "The regulatory body approved the drug.",
+    "why": "Dùng tính từ regulatory trước body."
+   },
+   {
+    "w": "They need a regulatory of the market.",
+    "r": "They need regulation of the market.",
+    "why": "Regulatory là tính từ; danh từ là regulation."
+   }
+  ],
+  "u": "Regulatory là tính từ chỉ mọi thứ liên quan đến các quy tắc kiểm soát một ngành hay hoạt động, và hầu như luôn đứng trước danh từ: a regulatory body, regulatory approval, regulatory compliance. Từ phổ biến trong kinh doanh, luật, tài chính và y tế. A regulator là tổ chức hoặc người thực thi các quy tắc, còn regulation là chính quy tắc đó hoặc hành động kiểm soát. Từ nghe trang trọng và mang tính kỹ thuật."
+ },
+ "relevance": {
+  "mis": [
+   {
+    "w": "It has no relevance with my job.",
+    "r": "It has no relevance to my job.",
+    "why": "Relevance đi với to."
+   },
+   {
+    "w": "The relevant of this topic is clear.",
+    "r": "The relevance of this topic is clear.",
+    "why": "Relevant là tính từ; danh từ là relevance."
+   }
+  ],
+  "u": "Relevance là mức độ một điều có liên quan hoặc hữu ích đối với việc đang bàn hay đang làm. Đây là danh từ không đếm được và theo sau là to: the relevance of the data to our case. Tính từ là relevant. Có thể nói little relevance, direct relevance hay no relevance. Từ trái nghĩa là irrelevance. Nó trang trọng hơn một chút so với importance và nhấn mạnh sự liên quan hơn là mức độ lớn."
+ },
+ "reportedly": {
+  "mis": [
+   {
+    "w": "He reportedly to be ill.",
+    "r": "He is reportedly ill.",
+    "why": "Reportedly là trạng từ đặt trước tính từ hoặc động từ, không trước to."
+   },
+   {
+    "w": "It is reportedly that she resigned.",
+    "r": "She has reportedly resigned.",
+    "why": "Reportedly bổ nghĩa trực tiếp cho động từ; không dùng với it is...that."
+   }
+  ],
+  "u": "Reportedly nghĩa là theo những gì được nói hoặc đưa tin, mà người viết không xác nhận là thật. Từ phổ biến trong tin tức: The company is reportedly planning layoffs. Thường đứng trước động từ chính hoặc tính từ. Nó cho biết thông tin là gián tiếp, và ít mang tính buộc tội hơn allegedly, vốn chủ yếu dùng cho cáo buộc sai phạm. Đừng dùng cho những sự thật mà bạn đã tự kiểm chứng."
+ },
+ "revival": {
+  "mis": [
+   {
+    "w": "The revive of the old style is surprising.",
+    "r": "The revival of the old style is surprising.",
+    "why": "Revive là động từ; danh từ là revival."
+   },
+   {
+    "w": "There is a revival to the tradition.",
+    "r": "There is a revival of the tradition.",
+    "why": "Revival đi với of."
+   }
+  ],
+  "u": "Revival là sự sống lại, mạnh lên, phổ biến trở lại hoặc được dùng lại sau một giai đoạn suy giảm: an economic revival, a revival of interest in vinyl records. Trong sân khấu và điện ảnh, nó là bản dựng mới của một vở cũ. Trong tôn giáo, nó là thời kỳ đức tin được làm mới. Động từ là revive và giới từ thường là of. Từ mang sắc thái tích cực và gợi rằng thứ gần như đã mất nay đã trở lại."
+ },
+ "safeguard": {
+  "mis": [
+   {
+    "w": "This is a safeguard for fraud.",
+    "r": "This is a safeguard against fraud.",
+    "why": "Giới từ thường dùng là against."
+   },
+   {
+    "w": "We must safeguards our data.",
+    "r": "We must safeguard our data.",
+    "why": "Sau động từ khuyết thiếu dùng dạng nguyên mẫu safeguard."
+   }
+  ],
+  "u": "Là danh từ, safeguard là quy tắc, biện pháp hay thiết bị bảo vệ khỏi thiệt hại, mất mát hoặc lạm dụng: legal safeguards, a safeguard against fraud. Thường theo sau là against. Nó cũng là động từ: safeguard children, safeguard your data. Từ nghe trang trọng và chuyên nghiệp, phổ biến trong luật, tài chính và an toàn. Nó giống precaution, nhưng safeguard thường được xây vào hệ thống chứ không phải một hành động đơn lẻ."
+ },
+ "scandal": {
+  "mis": [
+   {
+    "w": "It is a scandalous that he lied.",
+    "r": "It is a scandal that he lied.",
+    "why": "Sau a dùng danh từ scandal, không dùng tính từ scandalous."
+   },
+   {
+    "w": "The scandal was happened last year.",
+    "r": "The scandal happened last year.",
+    "why": "Happen là nội động từ, không có dạng bị động."
+   }
+  ],
+  "u": "Scandal là sự việc hoặc tình huống gây sốc cho công chúng vì liên quan đến hành vi thiếu trung thực, vô đạo đức hoặc phạm pháp, đặc biệt của người nổi tiếng hay tổ chức: a financial scandal. Nó có thể đếm được (a scandal broke) hoặc không đếm được (a life of scandal). Nó cũng nghĩa là một tình trạng đáng xấu hổ: It's a scandal that so many people go hungry. Từ mạnh hơn controversy, vốn chỉ là sự bất đồng công khai."
+ },
+ "scrutiny": {
+  "mis": [
+   {
+    "w": "The plan is under a scrutiny.",
+    "r": "The plan is under scrutiny.",
+    "why": "Scrutiny là danh từ không đếm được và không có mạo từ ở đây."
+   },
+   {
+    "w": "They scrutiny the accounts carefully.",
+    "r": "They scrutinise the accounts carefully.",
+    "why": "Scrutiny là danh từ; động từ là scrutinise hoặc scrutinize."
+   }
+  ],
+  "u": "Scrutiny là sự xem xét cẩn thận, phê phán và chi tiết, thường bởi công chúng, báo chí hay cơ quan chức năng nhằm tìm sai sót hoặc sai phạm: the plan came under close scrutiny. Từ chủ yếu không đếm được và xuất hiện trong các cụm cố định: under scrutiny, subject to scrutiny, withstand scrutiny. Nó mạnh hơn look at vì ngụ ý kiểm tra lỗi. Động từ là scrutinise."
+ },
+ "sentiment": {
+  "mis": [
+   {
+    "w": "She is a sentiment person.",
+    "r": "She is a sentimental person.",
+    "why": "Tính từ là sentimental, không phải sentiment."
+   },
+   {
+    "w": "I share your sentiment of the matter.",
+    "r": "I share your sentiment on the matter.",
+    "why": "Giới từ thường dùng là on hoặc about."
+   }
+  ],
+  "u": "Sentiment là cảm xúc hoặc ý kiến chung, đặc biệt là điều nhiều người cùng có: public sentiment, consumer sentiment. Trong tài chính, market sentiment là cảm nhận của nhà đầu tư về giá cả. Nó cũng có thể là một ý nghĩ được diễn đạt bằng lời: I agree with the sentiments in your letter. Đừng nhầm với sentimentality, nghĩa là quá nhiều cảm xúc ủy mị. Sentiment thường ở số nhiều khi chỉ các ý kiến."
+ },
+ "sheer": {
+  "mis": [
+   {
+    "w": "The sheer of the building impressed us.",
+    "r": "The sheer size of the building impressed us.",
+    "why": "Sheer là tính từ nên cần danh từ theo sau."
+   },
+   {
+    "w": "It was a very sheer luck.",
+    "r": "It was sheer luck.",
+    "why": "Sheer đã có nghĩa là hoàn toàn nên very là thừa."
+   }
+  ],
+  "u": "Sheer dùng trước danh từ để nhấn mạnh mức độ lớn hoặc hoàn toàn của điều gì: sheer size, sheer luck, sheer determination. Không dùng với very. Nó cũng có thể nghĩa là dốc, gần như thẳng đứng, như a sheer cliff, hoặc rất mỏng, trong suốt, như sheer fabric. Ở nghĩa nhấn mạnh, nó thường đi với danh từ trừu tượng, đặc biệt về số lượng, cảm xúc hay may rủi. Nó tương tự utter hoặc absolute."
+ },
+ "socialist": {
+  "mis": [
+   {
+    "w": "He is a socialism politician.",
+    "r": "He is a socialist politician.",
+    "why": "Dùng tính từ socialist trước politician."
+   },
+   {
+    "w": "The socialist believes in equal wealth.",
+    "r": "Socialists believe in equal wealth.",
+    "why": "Câu nói chung tự nhiên hơn ở số nhiều, không có the."
+   }
+  ],
+  "u": "Socialist là tính từ chỉ mọi thứ liên quan đến chủ nghĩa xã hội, niềm tin rằng của cải và các ngành then chốt nên thuộc sở hữu hoặc do cộng đồng, nhà nước kiểm soát: a socialist government, socialist policies. Nó cũng có thể là danh từ: a socialist là người ủng hộ tư tưởng này. Socialist không phải lúc nào cũng giống communist, vốn thiên tả hơn. Người viết thường chỉ viết hoa khi nó nằm trong tên đảng."
+ },
+ "speculation": {
+  "mis": [
+   {
+    "w": "There are many speculations about his plans.",
+    "r": "There is a lot of speculation about his plans.",
+    "why": "Speculation theo nghĩa này là danh từ không đếm được."
+   },
+   {
+    "w": "The speculation of the company's sale is false.",
+    "r": "The speculation about the company's sale is false.",
+    "why": "Giới từ thường dùng là about, không phải of."
+   }
+  ],
+  "u": "Speculation có hai nghĩa chính. Thứ nhất là đoán hoặc hình thành ý kiến khi chưa đủ thông tin: There is speculation that the firm will be sold. Thứ hai, trong tài chính, là mua tài sản với hy vọng lãi nhanh bất chấp rủi ro: property speculation. Ở nghĩa thứ nhất, nó không đếm được và thường theo sau là about hoặc that. Từ trung tính hơn rumour, vốn gợi lời đồn chưa kiểm chứng. Động từ là speculate."
+ },
+ "summit": {
+  "mis": [
+   {
+    "w": "The leaders attended to the summit.",
+    "r": "The leaders attended the summit.",
+    "why": "Attend nghĩa là có mặt tại không đi với giới từ."
+   },
+   {
+    "w": "Two summit were held this year.",
+    "r": "Two summits were held this year.",
+    "why": "Summit là danh từ đếm được nên số nhiều cần -s."
+   }
+  ],
+  "u": "Summit có hai nghĩa. Một là đỉnh cao nhất của ngọn núi: reach the summit. Hai là cuộc họp chính thức giữa lãnh đạo các chính phủ hoặc tổ chức: a G20 summit, a trade summit. Ở nghĩa cuộc họp, nó là sự kiện trang trọng, cấp cao, mạnh hơn meeting hay conference. Dùng summit meeting hoặc chỉ summit. Đừng dùng cho các cuộc họp kinh doanh thông thường."
+ },
+ "supervision": {
+  "mis": [
+   {
+    "w": "Children need a supervision.",
+    "r": "Children need supervision.",
+    "why": "Supervision là danh từ không đếm được và không có mạo từ."
+   },
+   {
+    "w": "She works under supervise.",
+    "r": "She works under supervision.",
+    "why": "Sau giới từ under dùng danh từ supervision."
+   }
+  ],
+  "u": "Supervision là việc theo dõi người hoặc công việc để chắc chắn mọi thứ được làm đúng và an toàn: children need adult supervision. Đây là danh từ không đếm được và thường theo sau under, without hoặc with: under close supervision. Từ cụ thể hơn management vì tập trung vào giám sát công việc và hành vi. Người giám sát là supervisor và động từ là supervise. Từ nghe trang trọng và phổ biến ở nơi làm việc và trường học."
+ },
+ "surrender": {
+  "mis": [
+   {
+    "w": "The thief surrendered himself to the police.",
+    "r": "The thief surrendered to the police.",
+    "why": "Surrender đã đủ nghĩa; himself không cần ở đây."
+   },
+   {
+    "w": "They surrender yesterday.",
+    "r": "They surrendered yesterday.",
+    "why": "Mốc thời gian quá khứ cần thì quá khứ surrendered."
+   }
+  ],
+  "u": "Surrender nghĩa là ngừng chiến đấu và chấp nhận thất bại, hoặc giao nộp thứ gì vì bị buộc hay theo yêu cầu: surrender to the police, surrender your passport. Nó có thể là nội động từ (The army surrendered) hoặc ngoại động từ (surrender weapons). Nó cũng có thể nghĩa là buông theo một cảm giác: surrender to sleep. Từ mạnh hơn give up và thường mang cảm giác mất quyền lực hoặc kiểm soát. Danh từ có cùng dạng."
+ },
+ "suspicion": {
+  "mis": [
+   {
+    "w": "I have a suspicion for him.",
+    "r": "I have a suspicion about him.",
+    "why": "Dùng about, không dùng for, sau suspicion."
+   },
+   {
+    "w": "He is suspicion of the plan.",
+    "r": "He is suspicious of the plan.",
+    "why": "Tính từ suspicious đứng sau is; suspicion là danh từ."
+   }
+  ],
+  "u": "Suspicion là cảm giác rằng có điều gì sai hoặc ai đó đã làm điều xấu, mà chưa có bằng chứng rõ ràng: arouse suspicion, be under suspicion. Nó có thể không đếm được hoặc đếm được ở số nhiều: confirm his suspicions. Suspicion of đi với người hoặc ý tưởng: suspicion of fraud. Nó yếu hơn sự chắc chắn nhưng mạnh hơn một sự nghi ngờ mơ hồ. Tính từ là suspicious và động từ là suspect."
+ },
+ "tactical": {
+  "mis": [
+   {
+    "w": "It was a tactic decision.",
+    "r": "It was a tactical decision.",
+    "why": "Dùng tính từ tactical, không dùng danh từ tactic, trước decision."
+   },
+   {
+    "w": "This tactical is useful for us.",
+    "r": "This tactic is useful for us.",
+    "why": "Tactical là tính từ; danh từ là tactic."
+   }
+  ],
+  "u": "Tactical mô tả các hành động được lên kế hoạch để đạt mục tiêu ngắn hạn trong một kế hoạch lớn hơn, đặc biệt trong chiến tranh, kinh doanh hay thể thao: a tactical retreat, a tactical decision. Khác với strategic, vốn nói về kế hoạch dài hạn. Một nước đi tactical có thể trông như lùi một bước nhưng giúp bạn thắng về sau. Danh từ là tactic, thường ở số nhiều tactics, và tactician là người giỏi việc này."
+ },
+ "taxpayer": {
+  "mis": [
+   {
+    "w": "The tax payer funded the project.",
+    "r": "The taxpayer funded the project.",
+    "why": "Taxpayer viết liền thành một từ."
+   },
+   {
+    "w": "The bridge was paid by taxpayers.",
+    "r": "The bridge was paid for by taxpayers.",
+    "why": "Pay for là cụm động từ đúng cho thứ được mua."
+   }
+  ],
+  "u": "Taxpayer là người hoặc công ty nộp thuế cho chính phủ. Từ thường dùng khi bàn về chi tiêu công, nơi taxpayers là công chúng cung cấp tiền cho các dịch vụ: waste of taxpayers' money. Đây là danh từ đếm được phổ biến, thường ở số nhiều trong văn chính trị. Taxpayer-funded và taxpayer money là các từ ghép phổ biến. Đừng dùng cho công dân nói chung nếu họ không nộp thuế."
+ },
+ "technological": {
+  "mis": [
+   {
+    "w": "Technology development is fast.",
+    "r": "Technological development is fast.",
+    "why": "Dùng tính từ technological trước danh từ."
+   },
+   {
+    "w": "It is a technological problem of the engine.",
+    "r": "It is a technical problem with the engine.",
+    "why": "Technical, chứ không phải technological, dùng cho sự cố cụ thể của máy."
+   }
+  ],
+  "u": "Technological là tính từ của technology, nghĩa là liên quan đến tri thức khoa học được áp dụng vào thực tế: technological advances, technological change. Từ trang trọng và bao quát hơn technical, vốn nói về kỹ năng hoặc chi tiết cụ thể của cách một thứ vận hành. A technical fault là sự cố của một chiếc máy, còn technological progress mô tả thay đổi trên toàn xã hội. Trạng từ là technologically."
+ },
+ "testify": {
+  "mis": [
+   {
+    "w": "He testified to against his boss.",
+    "r": "He testified against his boss.",
+    "why": "Chỉ dùng một giới từ: against."
+   },
+   {
+    "w": "She will testimony in court.",
+    "r": "She will testify in court.",
+    "why": "Testimony là danh từ; động từ là testify."
+   }
+  ],
+  "u": "Testify nghĩa là đưa ra lời khai chính thức về điều mình thấy hoặc biết, nhất là ở tòa dưới lời thề: testify against, testify for the defence. Nó cũng dùng cho điều chứng minh một sự thật: Her success testifies to her hard work. Danh từ là testimony. Trong tiếng Anh Mỹ, từ này trang trọng hơn give evidence và có thể theo sau bằng that, against, for hoặc to."
+ },
+ "thereafter": {
+  "mis": [
+   {
+    "w": "Thereafter of that, he left.",
+    "r": "Thereafter, he left.",
+    "why": "Thereafter đã có nghĩa là sau đó nên of that là thừa."
+   },
+   {
+    "w": "Two years thereafter that, she retired.",
+    "r": "Two years thereafter, she retired.",
+    "why": "Thereafter đứng một mình, không đi với that."
+   }
+  ],
+  "u": "Thereafter là trạng từ trang trọng nghĩa là sau thời điểm hoặc sự kiện đó. Phổ biến trong văn bản pháp lý, kinh doanh và học thuật: The fee is paid monthly thereafter. Có thể đứng cuối mệnh đề hoặc đầu câu, theo sau là dấu phẩy. Từ đã bao hàm ý that nên đừng thêm vào. Trong lời nói hằng ngày, dùng after that hoặc later. Nó mạnh hơn then ở chỗ gợi một khoảng thời gian kéo dài."
+ }
+}

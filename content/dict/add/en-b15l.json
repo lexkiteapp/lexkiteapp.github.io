@@ -1,0 +1,752 @@
+{
+ "investigator": {
+  "mis": [
+   {
+    "w": "He is an investigator of the crime.",
+    "r": "He is investigating the crime.",
+    "why": "The noun names the person; use the verb investigate for the action."
+   },
+   {
+    "w": "She works as investigater for the bank.",
+    "r": "She works as an investigator for the bank.",
+    "why": "The spelling ends in -or, and a job title needs the article an."
+   }
+  ],
+  "u": "An investigator is someone whose job or task is to look into something systematically, such as a crime, an accident, a fraud or a scientific question. It is more general than detective, which usually means police or private crime work. Add a modifier to be precise: a private investigator, an insurance investigator, the lead investigator. In research, the principal investigator leads a study. The word is neutral and professional, and it suggests careful gathering of evidence rather than quick guessing."
+ },
+ "isolation": {
+  "mis": [
+   {
+    "w": "The scientists worked in isolated for years.",
+    "r": "The scientists worked in isolation for years.",
+    "why": "After the preposition in, use the noun isolation, not the adjective isolated."
+   },
+   {
+    "w": "Isolation of the patient is need.",
+    "r": "Isolation of the patient is needed.",
+    "why": "The passive form requires the past participle needed."
+   }
+  ],
+  "u": "Isolation is the state of being apart from other people, places or things. It can be physical, as on a remote island, or emotional, as in loneliness. Unlike solitude, which can be peaceful and chosen, isolation often sounds negative or forced. The phrase in isolation also means separately, without considering the wider context: You cannot judge these figures in isolation. In health contexts it means keeping infected people away from others. The adjective is isolated."
+ },
+ "legislative": {
+  "mis": [
+   {
+    "w": "The legislation process takes many months.",
+    "r": "The legislative process takes many months.",
+    "why": "You need the adjective legislative before a noun; legislation is a noun."
+   },
+   {
+    "w": "The government has a legislative of new rules.",
+    "r": "The government has a legislative proposal for new rules.",
+    "why": "Legislative is an adjective and cannot stand alone as a noun here."
+   }
+  ],
+  "u": "Legislative describes anything connected with making or changing laws. It is a formal word used in politics and law, nearly always before a noun: legislative power, legislative reform, a legislative session. It is often contrasted with executive (carrying out laws) and judicial (interpreting them) to describe the three branches of government. Do not confuse it with legislation, which is the laws themselves, or legislator, a person who makes laws."
+ },
+ "legislature": {
+  "mis": [
+   {
+    "w": "The legislature are meeting today.",
+    "r": "The legislature is meeting today.",
+    "why": "Legislature is treated as a singular noun here."
+   },
+   {
+    "w": "The legislature passed a new legislation.",
+    "r": "The legislature passed new legislation.",
+    "why": "Legislation is uncountable, so it cannot take a or a plural form."
+   }
+  ],
+  "u": "A legislature is the official body with the power to make and change laws for a country or state. Parliament, congress and assembly are particular kinds of legislature, so legislature is the general, neutral term used in political science and news. The American phrase state legislature is common. A legislature can have one chamber or two; two is called bicameral. Do not confuse it with legislation (the laws made) or legislative (the adjective)."
+ },
+ "lesser": {
+  "mis": [
+   {
+    "w": "This problem is lesser than that one.",
+    "r": "This problem is less serious than that one.",
+    "why": "Lesser is not used after be to compare; use less plus an adjective."
+   },
+   {
+    "w": "It was the lesser of the three evils.",
+    "r": "It was the least of the three evils.",
+    "why": "Lesser compares two things; for three or more, use least."
+   }
+  ],
+  "u": "Lesser means smaller or less important and normally appears before a noun, not after a verb: a lesser role, a lesser-known author. It is a comparative that works as an adjective of rank, so it is not followed by than. It often appears in fixed phrases such as to a lesser extent and the lesser of two evils. Use less for amounts and quality (less time) and lesser only when you mean secondary or of lower rank."
+ },
+ "leverage": {
+  "mis": [
+   {
+    "w": "She has a big leverage over the board.",
+    "r": "She has a lot of leverage over the board.",
+    "why": "Leverage is uncountable, so do not use a with it."
+   },
+   {
+    "w": "They leverage on their brand to grow.",
+    "r": "They leverage their brand to grow.",
+    "why": "As a verb, leverage takes a direct object with no preposition."
+   }
+  ],
+  "u": "Leverage has two main meanings. In finance it is the use of borrowed money to increase possible profit, and also the risk of loss. More generally it means power to influence people or decisions, usually from holding something they want: Our biggest customer had leverage in the price talks. It is uncountable. In business English it is also used as a verb meaning to use something fully for advantage, which some style guides consider jargon."
+ },
+ "liberty": {
+  "mis": [
+   {
+    "w": "You are at liberty of leaving now.",
+    "r": "You are at liberty to leave now.",
+    "why": "The fixed phrase is at liberty followed by to plus a verb."
+   },
+   {
+    "w": "He took the liberty to open the window.",
+    "r": "He took the liberty of opening the window.",
+    "why": "Take the liberty is followed by of plus an -ing form."
+   }
+  ],
+  "u": "Liberty means the freedom to live and act as you choose, especially in a political or legal sense: civil liberties, deprived of liberty. It is more formal and abstract than freedom and often refers to protection from state control. At liberty to means allowed to, and take liberties means to behave in a way that is too free or disrespectful. Take the liberty of (doing) something is a polite formal way of saying you acted without asking first."
+ },
+ "modest": {
+  "mis": [
+   {
+    "w": "He is very modesty about his success.",
+    "r": "He is very modest about his success.",
+    "why": "Use the adjective modest after be; modesty is a noun."
+   },
+   {
+    "w": "My salary is modest than yours.",
+    "r": "My salary is more modest than yours.",
+    "why": "Modest takes more to form the comparative, not than alone."
+   }
+  ],
+  "u": "Modest has two common uses. For things, it means fairly small or limited, often with a slightly positive or neutral tone: a modest salary, a modest rise. For people, it means not boasting about your own abilities or achievements, which is admired in many cultures. Do not confuse it with humble, which stresses low status or lack of pride, or with shy. Be careful: a modest amount is often smaller than hoped."
+ },
+ "occasional": {
+  "mis": [
+   {
+    "w": "I go there occasional.",
+    "r": "I go there occasionally.",
+    "why": "Use the adverb occasionally to modify a verb."
+   },
+   {
+    "w": "I have occasional headache.",
+    "r": "I have an occasional headache.",
+    "why": "A singular countable noun still needs the article an."
+   }
+  ],
+  "u": "Occasional means happening from time to time but not regularly or often. It is used before a noun, never after be in this sense: occasional showers, an occasional visitor. The adverb is occasionally. The pattern the occasional plus noun suggests something that happens now and then, often a small flaw or pleasure: the occasional mistake. It is gentler than rare and implies more frequency than hardly ever."
+ },
+ "odds": {
+  "mis": [
+   {
+    "w": "The odd of winning is low.",
+    "r": "The odds of winning are low.",
+    "why": "Odds is plural in form and takes a plural verb."
+   },
+   {
+    "w": "What is the odds of rain tomorrow?",
+    "r": "What are the odds of rain tomorrow?",
+    "why": "Odds takes the plural verb are."
+   }
+  ],
+  "u": "Odds describes how likely something is, in betting often as a ratio such as three to one, and in general speech as chances. It is plural: The odds are good. The phrases against the odds (despite a small chance), beat the odds and the odds are that... are very common. Odds and ends means random small items and is unrelated. Use chance for a single event: There is a chance of rain."
+ },
+ "openly": {
+  "mis": [
+   {
+    "w": "He openly to admitted his mistake.",
+    "r": "He openly admitted his mistake.",
+    "why": "Place the adverb before the verb without to."
+   },
+   {
+    "w": "She spoke open about her illness.",
+    "r": "She spoke openly about her illness.",
+    "why": "Use the adverb openly to describe how she spoke."
+   }
+  ],
+  "u": "Openly is the adverb of open and means without hiding anything, often about feelings, opinions or facts people usually keep private: She openly admitted she was afraid. It can also mean in public rather than secretly: openly gay, openly criticise the government. It is not the same as open in open the door. Compare frankly, which stresses honesty in what you say, and publicly, which stresses being seen by everyone."
+ },
+ "optimism": {
+  "mis": [
+   {
+    "w": "She is full of optimism person.",
+    "r": "She is a very optimistic person.",
+    "why": "Optimism is a noun; use the adjective optimistic before person."
+   },
+   {
+    "w": "There is optimism for the future.",
+    "r": "There is optimism about the future.",
+    "why": "The usual preposition after optimism is about."
+   }
+  ],
+  "u": "Optimism is the habit or feeling of expecting good things to happen. It is uncountable and usually followed by about or for: optimism about the economy. Common patterns include cautious optimism, a note of optimism and grounds for optimism. The person is an optimist, and the adjective is optimistic. It is the opposite of pessimism. It is a general mood, so it is not used for a single hope: use hope instead."
+ },
+ "originate": {
+  "mis": [
+   {
+    "w": "The tradition was originated from Italy.",
+    "r": "The tradition originated in Italy.",
+    "why": "Originate is usually intransitive here and takes in, not a passive form."
+   },
+   {
+    "w": "The word is originate from Latin.",
+    "r": "The word originates from Latin.",
+    "why": "The sentence needs a conjugated verb, not the base form after is."
+   }
+  ],
+  "u": "Originate means to begin or come into existence, and it is usually followed by in, from or with. Use in for a place (The custom originated in Japan), from for a source (The word originates from Latin) and with for a person or group (The idea originated with her). It can also be transitive and mean to create something new, but this is rare. The noun is origin, and original is the adjective."
+ },
+ "outsider": {
+  "mis": [
+   {
+    "w": "He is an outsider from the company.",
+    "r": "He is an outsider to the company.",
+    "why": "The preposition after outsider in this meaning is to."
+   },
+   {
+    "w": "The outsiders of the group were angry.",
+    "r": "The outsiders to the group were angry.",
+    "why": "Use outsider to for the group relationship; of is unnatural."
+   }
+  ],
+  "u": "An outsider is someone who does not belong to a particular group, organisation or community, or who is not accepted by it. It can be neutral, as when a company hires an outsider as chief executive, or it can carry feelings of exclusion: I always felt like an outsider. In sport and politics, it also means a competitor with little chance of winning. The opposite is insider. It is not the same as foreigner, which refers to nationality."
+ },
+ "overwhelm": {
+  "mis": [
+   {
+    "w": "I am overwhelm by work.",
+    "r": "I am overwhelmed by work.",
+    "why": "After be, the passive needs the past participle overwhelmed."
+   },
+   {
+    "w": "The crowd overwhelming the small shop.",
+    "r": "The crowd overwhelmed the small shop.",
+    "why": "A past event needs the past tense, not -ing alone."
+   }
+  ],
+  "u": "Overwhelm means to be so strong or so much that someone cannot cope, either emotionally (She was overwhelmed with joy) or in amount (Complaints overwhelmed the help desk). It can be positive or negative. Use the passive overwhelmed by to describe a feeling, and overwhelming as the adjective for the cause: an overwhelming majority. In military use, it means to defeat by greater force."
+ },
+ "parliamentary": {
+  "mis": [
+   {
+    "w": "The parliament election is next month.",
+    "r": "The parliamentary election is next month.",
+    "why": "Use the adjective parliamentary before the noun election."
+   },
+   {
+    "w": "It needs the approval of parliamentary.",
+    "r": "It needs parliamentary approval.",
+    "why": "Parliamentary is an adjective and must come before a noun."
+   }
+  ],
+  "u": "Parliamentary describes anything connected with a parliament, especially in countries like the UK, India or Germany. It appears before nouns: parliamentary elections, a parliamentary committee, parliamentary approval. A parliamentary system is one where the government depends on the support of parliament, as opposed to a presidential system. In the United States the equivalent adjective is usually congressional. Parliamentary procedure also means formal rules for running meetings."
+ },
+ "persistent": {
+  "mis": [
+   {
+    "w": "He is persistent to finish the task.",
+    "r": "He is persistent in finishing the task.",
+    "why": "Persistent is followed by in plus an -ing form."
+   },
+   {
+    "w": "The persistence cough kept her awake.",
+    "r": "The persistent cough kept her awake.",
+    "why": "Use the adjective persistent before a noun."
+   }
+  ],
+  "u": "Persistent has two uses. About a problem or condition, it means continuing for a long time without stopping: a persistent cough. About a person, it means refusing to give up, often with a positive tone, though it can sound annoying: a persistent salesman. Persistent is close to stubborn but usually more positive. The noun is persistence and the verb is persist, which takes in or with, as in persist in your efforts."
+ },
+ "predecessor": {
+  "mis": [
+   {
+    "w": "She replaced her predecessor of the post.",
+    "r": "She replaced her predecessor in the post.",
+    "why": "The correct preposition is in for a job or position."
+   },
+   {
+    "w": "He is the predecessor of me.",
+    "r": "He is my predecessor.",
+    "why": "Use a possessive instead of a heavy of me structure."
+   }
+  ],
+  "u": "A predecessor is a person who held a job or position before the current holder, or a thing that came before a newer version: the iPhone's predecessor. It is used in formal and business contexts and usually comes with a possessive (her predecessor) or a preposition (the predecessor to this model). The opposite is successor. It is not used for family ancestors, where ancestor is the normal word."
+ },
+ "presidency": {
+  "mis": [
+   {
+    "w": "He won the presidency in 2020 year.",
+    "r": "He won the presidency in 2020.",
+    "why": "Do not add year after a date."
+   },
+   {
+    "w": "During the presidency of him, taxes fell.",
+    "r": "During his presidency, taxes fell.",
+    "why": "Use a possessive instead of the presidency of him."
+   }
+  ],
+  "u": "Presidency means the office of a president or the period when someone holds it: during her presidency, the race for the presidency. It can refer to a country, a company, a university or a club. It is often used with the verbs win, hold, assume and run for. It is uncountable when it means the role, but a countable noun when you mean a specific term: two presidencies. The person is president."
+ },
+ "proclaim": {
+  "mis": [
+   {
+    "w": "He proclaimed that he to be innocent.",
+    "r": "He proclaimed that he was innocent.",
+    "why": "Use a full clause after proclaim that."
+   },
+   {
+    "w": "She proclaimed me her decision.",
+    "r": "She proclaimed her decision to me.",
+    "why": "Proclaim does not take an indirect object directly; use to."
+   }
+  ],
+  "u": "Proclaim means to announce something publicly and officially, often something important such as independence, a law or a victory. It is stronger and more formal than announce, and it can suggest a loud, proud tone: The banner proclaimed the team's success. It can also mean to clearly show a quality. The noun is proclamation. Do not use it for everyday news; use say or announce instead."
+ },
+ "proscribe": {
+  "mis": [
+   {
+    "w": "They proscribed to smoke indoors.",
+    "r": "They proscribed smoking indoors.",
+    "why": "Proscribe takes a direct object or -ing form, not to plus verb."
+   },
+   {
+    "w": "The rules prescribe all gifts.",
+    "r": "The rules proscribe all gifts.",
+    "why": "Prescribe means order or recommend; proscribe means forbid."
+   }
+  ],
+  "u": "Proscribe means to forbid officially, usually by law, rule or authority. It is a formal, rare word found in law, politics and religion, as in proscribed organisations. Be careful not to confuse it with prescribe, which means to order or recommend, as a doctor does with medicine. The two differ by pro- versus pre-, and the meanings are nearly opposite. In everyday speech, use ban or forbid."
+ },
+ "protester": {
+  "mis": [
+   {
+    "w": "The protesters was arrested by police.",
+    "r": "The protesters were arrested by police.",
+    "why": "Protesters is plural, so use were."
+   },
+   {
+    "w": "The protestor shouted loudly.",
+    "r": "The protester shouted loudly.",
+    "why": "The standard spelling is protester; protestor is a less common variant."
+   }
+  ],
+  "u": "A protester is a person who publicly shows opposition to something, usually by joining a march, gathering or demonstration. It is neutral in news reporting. Demonstrator is very close, while activist describes someone who campaigns regularly, not only at one event. The verb protest is stressed on the second syllable, while the noun protest is stressed on the first. Protester is the usual spelling, though protestor also appears."
+ },
+ "provoke": {
+  "mis": [
+   {
+    "w": "His comment provoked me to angry.",
+    "r": "His comment provoked me to anger.",
+    "why": "After to, use the noun anger, not the adjective angry."
+   },
+   {
+    "w": "The remark provoked to a debate.",
+    "r": "The remark provoked a debate.",
+    "why": "Provoke is transitive and takes a direct object without to."
+   }
+  ],
+  "u": "Provoke means to cause a reaction, especially a strong or negative one such as anger, laughter or debate. The object can be the reaction (provoke criticism) or the person (provoke him into replying). It differs from cause because it suggests that something stirred up a response on purpose or by accident. Provoke is also used for deliberately annoying someone: Don't provoke the dog. The adjective is provocative."
+ },
+ "pursuit": {
+  "mis": [
+   {
+    "w": "He left in pursuit for a better job.",
+    "r": "He left in pursuit of a better job.",
+    "why": "The fixed phrase is in pursuit of."
+   },
+   {
+    "w": "She enjoys many pursuits as reading.",
+    "r": "She enjoys many pursuits such as reading.",
+    "why": "Use such as to give examples after a noun."
+   }
+  ],
+  "u": "Pursuit means the act of following or trying to achieve something, such as a goal, a person or a dream: the pursuit of excellence, in pursuit of the thief. The phrase in hot pursuit means chasing closely. In the plural, pursuits are activities you do for pleasure: outdoor pursuits. It is more formal than chase and is usually uncountable when it means trying to reach a goal. The verb is pursue."
+ },
+ "realization": {
+  "mis": [
+   {
+    "w": "I made a realization that I was wrong.",
+    "r": "I came to the realization that I was wrong.",
+    "why": "The natural collocation is come to the realization."
+   },
+   {
+    "w": "There is a realize that prices will rise.",
+    "r": "There is a realization that prices will rise.",
+    "why": "Realize is a verb; the noun is realization."
+   }
+  ],
+  "u": "Realization is the moment or process of understanding something clearly for the first time: the sudden realization that she was late. It can also mean the achievement of a goal, as in the realization of a dream. It is followed by that, of or about: a growing realization that training matters. The verb is realize (British spelling also realise), and the British noun can be spelled realisation."
+ },
+ "rebel": {
+  "mis": [
+   {
+    "w": "She rebelled to her parents.",
+    "r": "She rebelled against her parents.",
+    "why": "The verb rebel takes the preposition against."
+   },
+   {
+    "w": "He is a rebellion.",
+    "r": "He is a rebel.",
+    "why": "Rebellion is the act; a person is a rebel."
+   }
+  ],
+  "u": "As a noun, a rebel is someone who refuses to obey authority or fights against a government or leader: rebel forces, a rebel against tradition. It can be positive, suggesting independence, or negative, suggesting disorder. The noun is stressed on the first syllable, while the verb rebel (to rebel against) is stressed on the second. The act is rebellion, and the adjective is rebellious. Do not confuse it with revolution, which means a major change."
+ },
+ "rebuild": {
+  "mis": [
+   {
+    "w": "They rebuilded the bridge.",
+    "r": "They rebuilt the bridge.",
+    "why": "Rebuild is irregular: rebuild, rebuilt, rebuilt."
+   },
+   {
+    "w": "We need to rebuild again the road.",
+    "r": "We need to rebuild the road.",
+    "why": "Re- already means again, so again is redundant."
+   }
+  ],
+  "u": "Rebuild means to build something again after it has been damaged or destroyed, but it is also used for things that are not physical: rebuild trust, rebuild a career. It is irregular, with past forms rebuilt. The prefix re- already means again, so avoid again after it. Rebuild stresses starting over from the ground, while restore suggests returning something to its former state and repair suggests fixing damage."
+ },
+ "receiver": {
+  "mis": [
+   {
+    "w": "The receiver of the letter was happy.",
+    "r": "The recipient of the letter was happy.",
+    "why": "In formal writing, recipient is more natural than receiver for a person."
+   },
+   {
+    "w": "I picked up the receiver of phone.",
+    "r": "I picked up the telephone receiver.",
+    "why": "Use telephone as a modifier; of phone is incorrect."
+   }
+  ],
+  "u": "Receiver has several meanings. It can mean a person or organisation that gets something, but recipient is more common in this sense. It also names a device that picks up signals, such as a radio or satellite receiver, and the part of a traditional phone you hold to your ear: pick up the receiver. In American football, a wide receiver catches passes. In law, a receiver manages a bankrupt company's assets."
+ },
+ "refusal": {
+  "mis": [
+   {
+    "w": "His refusal of pay was a surprise.",
+    "r": "His refusal to pay was a surprise.",
+    "why": "Refusal is followed by to plus a verb for an action."
+   },
+   {
+    "w": "She made a refuse to help.",
+    "r": "She made a refusal to help.",
+    "why": "Refuse is a verb; use the noun refusal."
+   }
+  ],
+  "u": "Refusal is the act of saying no to something, either an offer, a request or an order. It is usually followed by to plus a verb for the thing refused: her refusal to sign. It can be countable (a polite refusal) or uncountable. Do not confuse it with rejection, which suggests a stronger, often personal no. The verb is refuse, and the adjective is not common."
+ },
+ "regain": {
+  "mis": [
+   {
+    "w": "He regained back his health.",
+    "r": "He regained his health.",
+    "why": "Regain already means get back, so back is redundant."
+   },
+   {
+    "w": "She regained to the lead.",
+    "r": "She regained the lead.",
+    "why": "Regain is transitive and takes no preposition."
+   }
+  ],
+  "u": "Regain means to get something back after losing it, whether physical or abstract: regain consciousness, regain control, regain trust. It is transitive and needs a direct object. It is a bit more formal than get back and often used about health, position or ability. The adverb back after regain is unnecessary. Compare recover, which can also mean getting better after illness."
+ },
+ "regulatory": {
+  "mis": [
+   {
+    "w": "The regulation body approved the drug.",
+    "r": "The regulatory body approved the drug.",
+    "why": "Use the adjective regulatory before body."
+   },
+   {
+    "w": "They need a regulatory of the market.",
+    "r": "They need regulation of the market.",
+    "why": "Regulatory is an adjective; the noun is regulation."
+   }
+  ],
+  "u": "Regulatory is an adjective for anything connected with rules that control an industry or activity, and it nearly always comes before a noun: a regulatory body, regulatory approval, regulatory compliance. It is common in business, law, finance and health. A regulator is the organisation or person that enforces the rules, and regulation is the rule itself or the act of controlling. It sounds formal and technical."
+ },
+ "relevance": {
+  "mis": [
+   {
+    "w": "It has no relevance with my job.",
+    "r": "It has no relevance to my job.",
+    "why": "Relevance is followed by to."
+   },
+   {
+    "w": "The relevant of this topic is clear.",
+    "r": "The relevance of this topic is clear.",
+    "why": "Relevant is an adjective; the noun is relevance."
+   }
+  ],
+  "u": "Relevance is the degree to which something is connected to or useful for what is being discussed or done. It is uncountable and is followed by to: the relevance of the data to our case. The adjective is relevant. You can say little relevance, direct relevance or no relevance. The opposite is irrelevance. It is a little more formal than importance and emphasises connection rather than size."
+ },
+ "reportedly": {
+  "mis": [
+   {
+    "w": "He reportedly to be ill.",
+    "r": "He is reportedly ill.",
+    "why": "Reportedly is an adverb placed before the adjective or verb, not before to."
+   },
+   {
+    "w": "It is reportedly that she resigned.",
+    "r": "She has reportedly resigned.",
+    "why": "Reportedly modifies the verb directly; it is not used with it is...that."
+   }
+  ],
+  "u": "Reportedly means according to what has been said or reported, without the writer confirming it is true. It is common in news: The company is reportedly planning layoffs. It normally comes before the main verb or adjective. It signals that the information is secondhand, and it is less accusing than allegedly, which is mainly used for claims of wrongdoing. Do not use it for facts that you have checked yourself."
+ },
+ "revival": {
+  "mis": [
+   {
+    "w": "The revive of the old style is surprising.",
+    "r": "The revival of the old style is surprising.",
+    "why": "Revive is a verb; the noun is revival."
+   },
+   {
+    "w": "There is a revival to the tradition.",
+    "r": "There is a revival of the tradition.",
+    "why": "Revival is followed by of."
+   }
+  ],
+  "u": "Revival is a return to life, strength, popularity or use after a period of decline: an economic revival, a revival of interest in vinyl records. In theatre and film, it is a new production of an old play. In religion, it is a period of renewed faith. The verb is revive, and the preposition is usually of. It is positive and suggests something that was nearly lost is back."
+ },
+ "safeguard": {
+  "mis": [
+   {
+    "w": "This is a safeguard for fraud.",
+    "r": "This is a safeguard against fraud.",
+    "why": "The usual preposition is against."
+   },
+   {
+    "w": "We must safeguards our data.",
+    "r": "We must safeguard our data.",
+    "why": "After a modal verb, use the base form safeguard."
+   }
+  ],
+  "u": "As a noun, a safeguard is a rule, measure or device that protects against harm, loss or abuse: legal safeguards, a safeguard against fraud. It is usually followed by against. It is also a verb: safeguard children, safeguard your data. It sounds formal and professional, and is common in law, finance and safety. It is similar to precaution, but a safeguard is usually built into a system, not a single act."
+ },
+ "scandal": {
+  "mis": [
+   {
+    "w": "It is a scandalous that he lied.",
+    "r": "It is a scandal that he lied.",
+    "why": "Use the noun scandal after a, not the adjective scandalous."
+   },
+   {
+    "w": "The scandal was happened last year.",
+    "r": "The scandal happened last year.",
+    "why": "Happen is active and intransitive; it has no passive form."
+   }
+  ],
+  "u": "A scandal is an event or situation that shocks the public because it involves dishonest, immoral or illegal behaviour, especially by well-known people or organisations: a financial scandal. It can be countable (a scandal broke) or uncountable (a life of scandal). It also means a shameful situation: It's a scandal that so many people go hungry. It is stronger than controversy, which just means public disagreement."
+ },
+ "scrutiny": {
+  "mis": [
+   {
+    "w": "The plan is under a scrutiny.",
+    "r": "The plan is under scrutiny.",
+    "why": "Scrutiny is uncountable and takes no article here."
+   },
+   {
+    "w": "They scrutiny the accounts carefully.",
+    "r": "They scrutinise the accounts carefully.",
+    "why": "Scrutiny is a noun; the verb is scrutinise or scrutinize."
+   }
+  ],
+  "u": "Scrutiny is careful, critical and detailed examination, often by the public, the media or officials, to check for mistakes or wrongdoing: the plan came under close scrutiny. It is mostly uncountable and appears in fixed phrases: under scrutiny, subject to scrutiny, withstand scrutiny. It is stronger than look at because it implies checking for faults. The verb is scrutinise."
+ },
+ "sentiment": {
+  "mis": [
+   {
+    "w": "She is a sentiment person.",
+    "r": "She is a sentimental person.",
+    "why": "The adjective is sentimental, not sentiment."
+   },
+   {
+    "w": "I share your sentiment of the matter.",
+    "r": "I share your sentiment on the matter.",
+    "why": "The usual preposition is on or about."
+   }
+  ],
+  "u": "A sentiment is a general feeling or opinion, especially one shared by many people: public sentiment, consumer sentiment. In finance, market sentiment means how investors feel about prices. It can also mean a thought expressed in words: I agree with the sentiments in your letter. Do not confuse it with sentimentality, which means too much tender emotion. Sentiment is often plural in the sense of opinions."
+ },
+ "sheer": {
+  "mis": [
+   {
+    "w": "The sheer of the building impressed us.",
+    "r": "The sheer size of the building impressed us.",
+    "why": "Sheer is an adjective and needs a noun after it."
+   },
+   {
+    "w": "It was a very sheer luck.",
+    "r": "It was sheer luck.",
+    "why": "Sheer already means complete, so very is unnecessary."
+   }
+  ],
+  "u": "Sheer is used before a noun to stress how great or complete something is: sheer size, sheer luck, sheer determination. It does not take very. It can also mean steep, almost vertical, as in a sheer cliff, or very thin and see-through, as in sheer fabric. In the emphasis sense, it usually goes with abstract nouns, especially of amount, feeling or chance. It is the same as utter or absolute."
+ },
+ "socialist": {
+  "mis": [
+   {
+    "w": "He is a socialism politician.",
+    "r": "He is a socialist politician.",
+    "why": "Use the adjective socialist before politician."
+   },
+   {
+    "w": "The socialist believes in equal wealth.",
+    "r": "Socialists believe in equal wealth.",
+    "why": "A general statement works better in the plural without the."
+   }
+  ],
+  "u": "Socialist is an adjective for anything connected with socialism, the belief that wealth and key industries should be owned or controlled by the community or state: a socialist government, socialist policies. It can also be a noun: a socialist is a person who supports this. Socialist is not always the same as communist, which is further to the left. Writers often capitalise it only when part of a party name."
+ },
+ "speculation": {
+  "mis": [
+   {
+    "w": "There are many speculations about his plans.",
+    "r": "There is a lot of speculation about his plans.",
+    "why": "Speculation in this meaning is uncountable."
+   },
+   {
+    "w": "The speculation of the company's sale is false.",
+    "r": "The speculation about the company's sale is false.",
+    "why": "The usual preposition is about, not of."
+   }
+  ],
+  "u": "Speculation has two main meanings. It is guessing or forming opinions without full information: There is speculation that the firm will be sold. Also, in finance it is buying assets in the hope of a quick profit despite the risk: property speculation. In the first meaning it is uncountable and usually followed by about or that. It is more neutral than rumour, which suggests unproven talk. The verb is speculate."
+ },
+ "summit": {
+  "mis": [
+   {
+    "w": "The leaders attended to the summit.",
+    "r": "The leaders attended the summit.",
+    "why": "Attend meaning be present at takes no preposition."
+   },
+   {
+    "w": "Two summit were held this year.",
+    "r": "Two summits were held this year.",
+    "why": "Summit is countable, so the plural needs -s."
+   }
+  ],
+  "u": "Summit has two meanings. It means the highest point of a mountain: reach the summit. It also means an official meeting between leaders of governments or organisations: a G20 summit, a trade summit. In the meeting sense it is a formal, high-level event, and is stronger than meeting or conference. Use summit meeting or just summit. Do not use it for ordinary business meetings."
+ },
+ "supervision": {
+  "mis": [
+   {
+    "w": "Children need a supervision.",
+    "r": "Children need supervision.",
+    "why": "Supervision is uncountable and takes no article."
+   },
+   {
+    "w": "She works under supervise.",
+    "r": "She works under supervision.",
+    "why": "After the preposition under, use the noun supervision."
+   }
+  ],
+  "u": "Supervision is the act of watching over people or work to make sure it is done correctly and safely: children need adult supervision. It is uncountable and often follows under, without or with: under close supervision. It is more specific than management because it focuses on overseeing tasks and behaviour. The person is a supervisor and the verb is supervise. It sounds formal and common in workplace and school contexts."
+ },
+ "surrender": {
+  "mis": [
+   {
+    "w": "The thief surrendered himself to the police.",
+    "r": "The thief surrendered to the police.",
+    "why": "Surrender is already complete; himself is not needed here."
+   },
+   {
+    "w": "They surrender yesterday.",
+    "r": "They surrendered yesterday.",
+    "why": "A past time needs the past tense surrendered."
+   }
+  ],
+  "u": "Surrender means to stop fighting and accept defeat, or to hand over something because you are forced or required to: surrender to the police, surrender your passport. It can be intransitive (The army surrendered) or transitive (surrender weapons). It can also mean to give in to a feeling: surrender to sleep. It is stronger than give up and often carries a sense of losing power or control. The noun is the same word."
+ },
+ "suspicion": {
+  "mis": [
+   {
+    "w": "I have a suspicion for him.",
+    "r": "I have a suspicion about him.",
+    "why": "Use about, not for, after suspicion."
+   },
+   {
+    "w": "He is suspicion of the plan.",
+    "r": "He is suspicious of the plan.",
+    "why": "The adjective suspicious follows is; suspicion is a noun."
+   }
+  ],
+  "u": "Suspicion is a feeling that something is wrong or that someone has done something bad, without clear proof: arouse suspicion, be under suspicion. It can be uncountable or countable in the plural: confirm his suspicions. Suspicion of is followed by a person or an idea: suspicion of fraud. It is weaker than certainty but stronger than a vague doubt. The adjective is suspicious and the verb is suspect."
+ },
+ "tactical": {
+  "mis": [
+   {
+    "w": "It was a tactic decision.",
+    "r": "It was a tactical decision.",
+    "why": "Use the adjective tactical, not the noun tactic, before decision."
+   },
+   {
+    "w": "This tactical is useful for us.",
+    "r": "This tactic is useful for us.",
+    "why": "Tactical is an adjective; the noun is tactic."
+   }
+  ],
+  "u": "Tactical describes actions planned to achieve a short-term goal within a larger plan, especially in war, business or sport: a tactical retreat, a tactical decision. It differs from strategic, which refers to the long-term plan. A tactical move may look like a step back but helps you win later. The noun is tactic, usually plural tactics, and tactician is a person skilled at it."
+ },
+ "taxpayer": {
+  "mis": [
+   {
+    "w": "The tax payer funded the project.",
+    "r": "The taxpayer funded the project.",
+    "why": "Taxpayer is written as one word."
+   },
+   {
+    "w": "The bridge was paid by taxpayers.",
+    "r": "The bridge was paid for by taxpayers.",
+    "why": "Pay for is the correct phrasal verb for what is bought."
+   }
+  ],
+  "u": "A taxpayer is a person or company that pays tax to the government. It is often used in discussions about public spending, where taxpayers are the public who fund services: waste of taxpayers' money. It is a common countable noun, usually plural in political writing. Taxpayer-funded and taxpayer money are common compounds. Do not use it for general citizens who do not pay tax."
+ },
+ "technological": {
+  "mis": [
+   {
+    "w": "Technology development is fast.",
+    "r": "Technological development is fast.",
+    "why": "Use the adjective technological before the noun."
+   },
+   {
+    "w": "It is a technological problem of the engine.",
+    "r": "It is a technical problem with the engine.",
+    "why": "Technical, not technological, is used for specific machine problems."
+   }
+  ],
+  "u": "Technological is the adjective for technology, meaning connected with scientific knowledge applied to practical use: technological advances, technological change. It is more formal and wide-ranging than technical, which refers to specific skills or details of how something works. A technical fault is a single machine problem, while technological progress describes society-wide change. The adverb is technologically."
+ },
+ "testify": {
+  "mis": [
+   {
+    "w": "He testified to against his boss.",
+    "r": "He testified against his boss.",
+    "why": "Use one preposition: against."
+   },
+   {
+    "w": "She will testimony in court.",
+    "r": "She will testify in court.",
+    "why": "Testimony is a noun; the verb is testify."
+   }
+  ],
+  "u": "Testify means to give a formal statement of what you saw or know, especially in court under oath: testify against, testify for the defence. It is also used for something that proves a fact: Her success testifies to her hard work. The noun is testimony. It is more formal than give evidence in American English and may be followed by that, against, for or to."
+ },
+ "thereafter": {
+  "mis": [
+   {
+    "w": "Thereafter of that, he left.",
+    "r": "Thereafter, he left.",
+    "why": "Thereafter already means after that, so of that is redundant."
+   },
+   {
+    "w": "Two years thereafter that, she retired.",
+    "r": "Two years thereafter, she retired.",
+    "why": "Thereafter stands alone and is not followed by that."
+   }
+  ],
+  "u": "Thereafter is a formal adverb meaning after that time or event. It is common in legal, business and academic writing: The fee is paid monthly thereafter. It can come at the end of a clause or at the start, followed by a comma. It already includes the idea of that, so do not add it. In everyday speech, use after that or later. It is stronger than then in suggesting a lasting time period."
+ }
+}

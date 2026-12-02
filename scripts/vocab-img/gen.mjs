@@ -14,6 +14,7 @@ import path from 'path';
 import { promptFor } from './style.mjs';
 import { promptFromCard } from './strict.mjs';
 import { cfProvider, CfQuota, CfSafety } from './cf-direct.mjs';
+import { assertFreeAccount } from '../lib/cf-paid-deny.mjs';
 
 const arg = n => { const i = process.argv.indexOf('--' + n); return i > 0 ? process.argv[i + 1] : undefined; };
 const OUT = arg('out') || 'out/vocab-img', ATT = +(arg('attempt') || 1), DRY = process.argv.includes('--dry-run');
@@ -33,7 +34,7 @@ export const PROVIDERS = [
   // 24/10 chủ: GrabCast TRƯỚC và gần như duy nhất (kho ~70 khóa Cloudflare, chưa có người dùng thật → dùng tối đa, chừa ~10 %); cf2 mặc định 0
   { id: 'grabcast', max: +(env.VIMG_MAX_GC || 40), ok: () => env.GRABCAST_AI_KEY, run: grabcast },
   { id: 'cf2', max: +(env.VIMG_MAX_CF2 || 0), ok: () => env.CF_AI_TOKEN_2 && env.CF_ACCOUNT_2, run: p => cfRest(env.CF_ACCOUNT_2, env.CF_AI_TOKEN_2, p) },
-  { id: 'main', max: +(env.VIMG_MAX_MAIN || 0), ok: () => (env.CF_AI_TOKEN_1 && env.CF_ACCOUNT_1) || env.STUDIO_CALLBACK_SECRET,
+  { id: 'main', max: 0, ok: () => false,   // 02/12: TẮT CỨNG – tài khoản chính trả phí (hoá đơn Workers AI $8,28); studio imageGen chạy trên binding AI của Pages = tài khoản chính
     run: p => (env.CF_AI_TOKEN_1 ? cfRest(env.CF_ACCOUNT_1, env.CF_AI_TOKEN_1, p) : studio(p)) },
 ];
 class Quota extends Error {}
@@ -42,7 +43,7 @@ export class Safety extends Error {}
 const isImg = b => b && b.length > 1000 && ((b[0] === 0xff && b[1] === 0xd8) || (b[0] === 0x89 && b[1] === 0x50) || b.slice(8, 12).toString() === 'WEBP');   // JPEG/PNG/WebP
 const quotaish = s => /4006|daily free allocation|neurons?\b.*(limit|exceed)|quota/i.test(s);   // 3040 'Capacity temporarily exceeded' = tạm thời, KHÔNG phải hết hạn mức
 async function cfRest(acct, tok, prompt) {
-  const r = await fetch(`https://api.cloudflare.com/client/v4/accounts/${acct}/ai/run/${FLUX}`, { method: 'POST', headers: { Authorization: 'Bearer ' + tok, 'Content-Type': 'application/json' }, body: JSON.stringify({ prompt, steps: 4 }) });
+  const r = await fetch(`https://api.cloudflare.com/client/v4/accounts/${assertFreeAccount(acct)}/ai/run/${FLUX}`, { method: 'POST', headers: { Authorization: 'Bearer ' + tok, 'Content-Type': 'application/json' }, body: JSON.stringify({ prompt, steps: 4 }) });
   const j = await r.json().catch(() => ({}));
   if (!r.ok || !j.success) { const m = `${r.status} ${JSON.stringify(j.errors || '').slice(0, 160)}`; if (r.status === 429 || quotaish(m) || r.status === 403 || /10000|Authentication/.test(m)) throw new Quota(m); throw new Error(m); }
   return Buffer.from(j.result.image, 'base64');

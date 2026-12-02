@@ -1,0 +1,752 @@
+{
+ "catheter": {
+  "mis": [
+   {
+    "w": "The doctor inserted a catheter on his bladder.",
+    "r": "The doctor inserted a catheter into his bladder.",
+    "why": "A catheter goes into the body, so use into rather than on."
+   },
+   {
+    "w": "A catheter was used for drain the fluid.",
+    "r": "A catheter was used to drain the fluid.",
+    "why": "After for you need a noun or an -ing form; to + verb states the purpose."
+   }
+  ],
+  "u": "A catheter is a thin flexible tube that is placed in the body to drain fluid, such as urine, or to deliver medicine and fluids. It is a medical term, so it is common in hospital and nursing contexts. The usual verbs are insert, place, remove and change, and it is often modified by words like urinary, intravenous or central. Say a catheter is put in, not worn."
+ },
+ "clergy": {
+  "mis": [
+   {
+    "w": "The clergy are very kind. One clergy came to visit us.",
+    "r": "The clergy are very kind. One clergyman came to visit us.",
+    "why": "Clergy is a collective plural noun; for one person use clergyman, clergywoman or priest."
+   },
+   {
+    "w": "Many clergies attended the ceremony.",
+    "r": "Many clergy attended the ceremony.",
+    "why": "Clergy has no plural form with -s; it already refers to many people."
+   }
+  ],
+  "u": "Clergy is a collective noun for all the people officially ordained for religious work, especially in Christian churches. It takes a plural verb in most contexts, as in the clergy were present, and it never takes an -s. Because it names a group, you cannot call one person a clergy; choose clergyman, clergywoman, priest or minister instead. It sounds formal and is common in history and news."
+ },
+ "cochlea": {
+  "mis": [
+   {
+    "w": "The cochlea is located in the middle ear.",
+    "r": "The cochlea is located in the inner ear.",
+    "why": "The cochlea belongs to the inner ear; the middle ear holds the three tiny bones."
+   },
+   {
+    "w": "Two cochleas help us hear sound.",
+    "r": "Two cochleae help us hear sound.",
+    "why": "Cochlea has a Latin plural, cochleae (cochleas is also seen), and each ear has one."
+   }
+  ],
+  "u": "The cochlea is the coiled, fluid-filled part of the inner ear shaped like a snail shell. Tiny hair cells inside it turn sound vibrations into electrical signals that travel to the brain along the auditory nerve. The word is technical and appears in anatomy, medicine and hearing science. Do not confuse it with the eardrum, which is part of the outer and middle ear. A cochlear implant replaces damaged hair cell function."
+ },
+ "comparatively": {
+  "mis": [
+   {
+    "w": "Comparatively to last year, sales are higher.",
+    "r": "Compared with last year, sales are higher.",
+    "why": "Comparatively is an adverb of degree; to start a comparison use compared with."
+   },
+   {
+    "w": "This is a comparatively cheap, but it is good.",
+    "r": "This is comparatively cheap, but it is good.",
+    "why": "Comparatively modifies an adjective, so no article is needed before it alone."
+   }
+  ],
+  "u": "Comparatively means to a fair degree when you judge something against other things or against a normal level. It usually goes before an adjective or adverb, as in comparatively quiet, and it is a little more formal than relatively. The comparison can be only implied, so the sentence does not need a than clause. The phrase comparatively speaking tells the listener that your statement is a relative one, not an absolute one."
+ },
+ "condemnation": {
+  "mis": [
+   {
+    "w": "The leaders expressed their condemnation to the attack.",
+    "r": "The leaders expressed their condemnation of the attack.",
+    "why": "Condemnation takes of (or for) before the thing criticized, not to."
+   },
+   {
+    "w": "The act was met with a condemn from everyone.",
+    "r": "The act was met with condemnation from everyone.",
+    "why": "Condemn is a verb; the noun you need here is condemnation."
+   }
+  ],
+  "u": "Condemnation is the strong public expression of disapproval, usually on moral grounds, as in condemnation of violence. It is stronger and more formal than criticism, and you often meet it in news about politicians, courts or governments. Typical patterns are condemnation of something, condemnation from someone, and draw, meet with or face condemnation. Legally it can also mean the official declaration that a building is unfit for use."
+ },
+ "console": {
+  "mis": [
+   {
+    "w": "She tried to console to her sister.",
+    "r": "She tried to console her sister.",
+    "why": "Console is a transitive verb, so the person follows it directly with no preposition."
+   },
+   {
+    "w": "He consoled himself by to eat ice cream.",
+    "r": "He consoled himself by eating ice cream.",
+    "why": "After the preposition by use an -ing form, not to + verb."
+   }
+  ],
+  "u": "To console someone is to offer comfort and sympathy when they are sad, disappointed or grieving, often with kind words or a gentle touch. It is more specific than comfort because it focuses on easing a sense of loss. You can console yourself, usually with a thought or small pleasure, as in she consoled herself with the idea that it was over. Do not mix it up with the noun console, a control panel, which is stressed on the first syllable."
+ },
+ "cowardly": {
+  "mis": [
+   {
+    "w": "He acted very cowardlily.",
+    "r": "He acted in a very cowardly way.",
+    "why": "Cowardly already ends in -ly but is an adjective; make an adverbial phrase with in a cowardly way."
+   },
+   {
+    "w": "It was a cowardice decision.",
+    "r": "It was a cowardly decision.",
+    "why": "Cowardice is a noun; the adjective before decision is cowardly."
+   }
+  ],
+  "u": "Cowardly describes a person or action that lacks courage, especially when someone avoids danger or responsibility in a shameful way. It is clearly negative and sounds like an accusation, so it is stronger than timid or shy. People talk about a cowardly attack, meaning one carried out against a defenseless victim or from a safe hiding place. For an ordinary lack of nerve, the nouns coward and cowardice are used, while cowardly is the adjective."
+ },
+ "dam": {
+  "mis": [
+   {
+    "w": "They built a dam in the river for hold water.",
+    "r": "They built a dam on the river to hold water.",
+    "why": "Use to + verb for purpose, and a dam is built on or across a river."
+   },
+   {
+    "w": "The dam of the river broke last night.",
+    "r": "The dam on the river broke last night.",
+    "why": "Use on, not of, to say which river a dam is built on."
+   }
+  ],
+  "u": "A dam is a barrier built across a river or stream to hold back water, create a reservoir, control floods or produce hydroelectric power. As a noun it has the same spelling as the verb dam, to block a flow, and the old-fashioned animal word meaning a mother, especially of horses and dogs. Do not confuse it with damn, the swear word, which is spelled with an extra n although the pronunciation is the same."
+ },
+ "dandelion": {
+  "mis": [
+   {
+    "w": "There are many dandelion in the garden.",
+    "r": "There are many dandelions in the garden.",
+    "why": "Dandelion is countable, so use the plural -s after many."
+   },
+   {
+    "w": "I like to drink dandelion tea, it help me sleep.",
+    "r": "I like to drink dandelion tea; it helps me sleep.",
+    "why": "Use a semicolon or period between two clauses, and add -s to help after it."
+   }
+  ],
+  "u": "A dandelion is a common wild plant with bright yellow flowers that turn into a round, white ball of fluffy seeds. Gardeners often treat it as a weed, yet its leaves can be eaten in salads and its roots are used for tea. Children blow on the seed head and make a wish. The word comes from the French dent de lion, lion's tooth, referring to the jagged shape of the leaves."
+ },
+ "darling": {
+  "mis": [
+   {
+    "w": "Thank you, darlin.",
+    "r": "Thank you, darling.",
+    "why": "The word is spelled darling with a final -g, even when spoken casually."
+   },
+   {
+    "w": "He called his wife with darling.",
+    "r": "He called his wife darling.",
+    "why": "Call + person + name takes no preposition between them."
+   }
+  ],
+  "u": "Darling is an affectionate name for someone you love, used between partners, to children or by close friends, as in thank you, darling. It sounds warm but can seem too intimate or patronizing from a stranger or a colleague, especially in the workplace. Used as a noun with the, it also means a person who is greatly favored, such as the darling of the media or of fashion. It is a noun here, and the adjective sense, dear or beloved, is rarer."
+ },
+ "daydream": {
+  "mis": [
+   {
+    "w": "He likes to daydream of be a pilot.",
+    "r": "He likes to daydream about being a pilot.",
+    "why": "After the preposition about use an -ing form, not to be."
+   },
+   {
+    "w": "The teacher told me to stop daydream.",
+    "r": "The teacher told me to stop daydreaming.",
+    "why": "Stop is followed by an -ing form when it means to quit an activity."
+   }
+  ],
+  "u": "To daydream is to let your mind drift into pleasant thoughts, plans or fantasies while you are awake, often when you should be paying attention to something else. It is usually used with about, as in daydream about a holiday, or with of. The tone can be fond or mildly critical, as when a teacher complains that a student daydreams in class. It is also a countable noun, a daydream, and the verb is regular, so daydreamed and daydreaming are normal."
+ },
+ "desperation": {
+  "mis": [
+   {
+    "w": "He sold his car in desperate.",
+    "r": "He sold his car in desperation.",
+    "why": "After in, use the noun desperation; desperate is an adjective."
+   },
+   {
+    "w": "She felt desperation about her future.",
+    "r": "She felt desperate about her future.",
+    "why": "Feel is followed by an adjective for a state; desperation is a noun naming the feeling itself."
+   }
+  ],
+  "u": "Desperation is the state of feeling that a situation is so bad that you will try anything, even risky or foolish things, to change it. It combines hopelessness with urgency, which makes it more active than plain despair. It often appears in the phrases in desperation and out of desperation, followed by a surprising action. The related adjective is desperate and the adverb is desperately, so use those forms when describing a person or a need."
+ },
+ "disadvantage": {
+  "mis": [
+   {
+    "w": "There is a disadvantage to live in a big city.",
+    "r": "There is a disadvantage to living in a big city.",
+    "why": "In this pattern to is a preposition, so it needs an -ing form."
+   },
+   {
+    "w": "He was in a disadvantage because he was new.",
+    "r": "He was at a disadvantage because he was new.",
+    "why": "The fixed phrase is at a disadvantage, not in."
+   }
+  ],
+  "u": "A disadvantage is a condition or feature that makes something less effective, successful or attractive than it could be. It is the opposite of advantage, and the two are often listed together when weighing a choice. Use it as a countable noun for specific drawbacks, as in one disadvantage of this plan. Be careful with the fixed phrase at a disadvantage, which means in a weaker position than others, and with to before an -ing form, as in the disadvantage of living far away."
+ },
+ "disbelief": {
+  "mis": [
+   {
+    "w": "She looked at me with disbelieve.",
+    "r": "She looked at me with disbelief.",
+    "why": "Disbelieve is a verb; the noun is disbelief."
+   },
+   {
+    "w": "I listened with a disbelief.",
+    "r": "I listened in disbelief.",
+    "why": "The phrase is in disbelief, with no article and the preposition in."
+   }
+  ],
+  "u": "Disbelief is the feeling of being unable or unwilling to accept that something is true, typically because it is shocking or surprising. It is mostly uncountable and appears in the set phrase in disbelief, as in she stared in disbelief. It differs from doubt, which is milder, and from skepticism, which is a thinking attitude. The phrase suspend disbelief refers to accepting unrealistic events in a story, such as a film about flying people, while you enjoy it."
+ },
+ "disburse": {
+  "mis": [
+   {
+    "w": "The bank will disburse to the money soon.",
+    "r": "The bank will disburse the money soon.",
+    "why": "Disburse is transitive, so the money follows directly without to."
+   },
+   {
+    "w": "The bank disbursed the loan in three installment.",
+    "r": "The bank disbursed the loan in three installments.",
+    "why": "After a number greater than one the noun takes plural -s."
+   }
+  ],
+  "u": "To disburse is to pay out money, often in stages, from a fund, budget, loan or account. It is a formal word used in finance, government and law, where a lender disburses a loan or an agency disburses grants. It differs from simply spending money, because it stresses the act of paying out as an official step. Do not confuse it with reimburse, which means to pay someone back for money they already spent. The noun is disbursement."
+ },
+ "disrespectful": {
+  "mis": [
+   {
+    "w": "He was disrespectful with his teacher.",
+    "r": "He was disrespectful to his teacher.",
+    "why": "The usual preposition after disrespectful is to (or of), not with."
+   },
+   {
+    "w": "It is a disrespect behavior.",
+    "r": "It is disrespectful behavior.",
+    "why": "Disrespect is a noun; the adjective that modifies behavior is disrespectful."
+   }
+  ],
+  "u": "Disrespectful describes words or behavior that show a lack of respect for a person, rule or tradition. It is milder than insulting and more about attitude, such as ignoring someone or using a mocking tone toward an elder. Common patterns are disrespectful to a person and disrespectful of a rule or custom. Compared with rude, it suggests that the offence is against someone's status or dignity. The noun is disrespect, as in show disrespect."
+ },
+ "dovecote": {
+  "mis": [
+   {
+    "w": "Doves live in a dovecot of the garden.",
+    "r": "Doves live in a dovecote in the garden.",
+    "why": "Use in to give the location, and the usual spelling is dovecote (dovecot is a variant)."
+   },
+   {
+    "w": "They keep pigeons in a dovecote house.",
+    "r": "They keep pigeons in a dovecote.",
+    "why": "Dovecote already means the house for pigeons, so adding house is redundant."
+   }
+  ],
+  "u": "A dovecote is a small building or box with compartments where doves or pigeons are kept, often raised on a post or built as a tower. In Britain and France many medieval dovecotes survive on old estates, because pigeons once provided meat and eggs. The spelling dovecot is also correct. The word is quite rare outside the countryside, history and architecture, and it should not be mixed up with a cage, which is much smaller."
+ },
+ "dramatist": {
+  "mis": [
+   {
+    "w": "Shakespeare is a famous dramatic.",
+    "r": "Shakespeare is a famous dramatist.",
+    "why": "Dramatic is an adjective; the noun for the person is dramatist."
+   },
+   {
+    "w": "Arthur Miller was a great dramatist, so he wrote many dramas.",
+    "r": "Arthur Miller was a great dramatist, so he wrote many plays.",
+    "why": "Drama is the genre or art form; individual works for the stage are plays."
+   }
+  ],
+  "u": "A dramatist is a person who writes plays for the theater, and the word is a slightly formal alternative to playwright. It often appears in literary and historical writing, for example about an Elizabethan dramatist or a leading modern dramatist. Both words mean the same thing, though playwright is more common in everyday speech and news. A dramatist is not an actor or a director; the person only writes the text that others perform."
+ },
+ "duplication": {
+  "mis": [
+   {
+    "w": "We must avoid the duplicate of work.",
+    "r": "We must avoid the duplication of work.",
+    "why": "Duplicate is a verb or adjective here; the noun for the act is duplication."
+   },
+   {
+    "w": "There are many duplications in the document, so it is long.",
+    "r": "There is a lot of duplication in the document, so it is long.",
+    "why": "In this sense duplication is uncountable, so use a lot of rather than many duplications."
+   }
+  ],
+  "u": "Duplication is the act of copying something so that two identical things exist, or the wasteful repeating of the same work. In business it often has a negative sense, as in duplication of effort between two departments. In science it has a neutral meaning, for example gene duplication in biology. It is usually uncountable. The related verb is duplicate, stressed on the first syllable as a verb in speech, and the adjective duplicate means exactly the same."
+ },
+ "dysmenorrhea": {
+  "mis": [
+   {
+    "w": "She is dysmenorrhea every month.",
+    "r": "She suffers from dysmenorrhea every month.",
+    "why": "Dysmenorrhea is a condition (a noun), so use suffer from rather than is."
+   },
+   {
+    "w": "She took a medicine for dysmenorrhoeas.",
+    "r": "She took medicine for dysmenorrhea.",
+    "why": "It is an uncountable condition, so avoid the plural, and medicine is uncountable here."
+   }
+  ],
+  "u": "Dysmenorrhea is the medical term for painful menstrual periods, usually with cramps in the lower abdomen. Doctors divide it into primary dysmenorrhea, which has no underlying disease, and secondary dysmenorrhea, which is caused by a condition such as endometriosis. The word is clinical and uncountable, so it is used in medical writing or discussions with doctors, while ordinary speakers say period pain or cramps. British spelling is dysmenorrhoea."
+ },
+ "easygoing": {
+  "mis": [
+   {
+    "w": "My boss is very easy going.",
+    "r": "My boss is very easygoing.",
+    "why": "The adjective is written as one word, easygoing, or sometimes easy-going with a hyphen."
+   },
+   {
+    "w": "She is easygoing about everything, so she is a easygoing person.",
+    "r": "She is easygoing about everything, so she is an easygoing person.",
+    "why": "Use an before a vowel sound, as in an easygoing person."
+   }
+  ],
+  "u": "Easygoing describes a person who is relaxed, tolerant and not easily upset or bothered by problems or other people's choices. It is a positive word in most contexts, as in an easygoing boss or an easygoing atmosphere. It overlaps with laid-back, which is more informal, and it can occasionally imply someone is too casual about rules or deadlines. It is spelled as one word or with a hyphen, easy-going, and it is mainly an adjective placed before a noun or after be."
+ },
+ "electromyography": {
+  "mis": [
+   {
+    "w": "The doctor ordered an electromyography of muscles.",
+    "r": "The doctor ordered an electromyography test on my muscles.",
+    "why": "Electromyography is a technique, so it is natural to say a test, and use on or of the person's muscles."
+   },
+   {
+    "w": "The electromyographies showed nerve damage.",
+    "r": "The electromyography showed nerve damage.",
+    "why": "The name of the technique is uncountable and has no plural -s."
+   }
+  ],
+  "u": "Electromyography, or EMG, is a diagnostic technique that records the electrical activity of muscles, using small electrodes placed on the skin or a thin needle inserted into the muscle. Doctors use it to find nerve or muscle problems such as pinched nerves, muscle disease or weakness whose cause is unclear. The word is technical and long, so in speech it is almost always shortened to EMG. The recording itself is an electromyogram."
+ },
+ "emissary": {
+  "mis": [
+   {
+    "w": "The king sent an emissary for the neighboring country.",
+    "r": "The king sent an emissary to the neighboring country.",
+    "why": "Emissaries are sent to a place or a person, not for."
+   },
+   {
+    "w": "He was emissary of the king.",
+    "r": "He was an emissary of the king.",
+    "why": "A singular countable noun like emissary needs an article such as an."
+   }
+  ],
+  "u": "An emissary is a person sent on a special mission to represent a government, leader or organization, often to deliver a message or begin talks. It is a formal and slightly literary word, found in history, diplomacy and news about negotiations. It is close to envoy, though an envoy usually has a higher official rank. The pattern is an emissary of someone to somewhere, as in a papal emissary to the court."
+ },
+ "evoke": {
+  "mis": [
+   {
+    "w": "The song evoke happy memories for me.",
+    "r": "The song evokes happy memories for me.",
+    "why": "The third-person singular verb needs -s, so evokes."
+   },
+   {
+    "w": "The smell evoked me of my childhood.",
+    "r": "The smell reminded me of my childhood.",
+    "why": "Evoke takes the memory as its object, while remind takes the person plus of."
+   }
+  ],
+  "u": "To evoke something is to bring a feeling, memory or image into your mind, or to produce a reaction in other people. The subject is usually a thing, such as a smell, song or picture, and the object is the feeling or memory it calls up. It is slightly literary and more indirect than cause. Compare evoke with remind: a perfume evokes a memory, but a perfume reminds you of a person. The related adjective is evocative."
+ },
+ "explicitly": {
+  "mis": [
+   {
+    "w": "He explicit told us not to go.",
+    "r": "He explicitly told us not to go.",
+    "why": "An adverb is needed to modify the verb, so explicitly, not explicit."
+   },
+   {
+    "w": "The rule explicitly forbids to park here.",
+    "r": "The rule explicitly forbids parking here.",
+    "why": "Forbid is followed by an -ing form, or by someone + to infinitive, not a bare to + verb."
+   }
+  ],
+  "u": "Explicitly means in a clear and direct way that leaves no room for doubt, with nothing hidden or only suggested. It often appears with stated, told or forbidden, as in the contract explicitly says. Its opposite is implicitly, meaning understood without being said. In everyday English the adverb is often used for emphasis about rules and permissions, while with media, explicit can also describe content such as language or images that is very direct about sex or violence."
+ },
+ "feral": {
+  "mis": [
+   {
+    "w": "The feral is living in the barn.",
+    "r": "The feral cat is living in the barn.",
+    "why": "Feral is an adjective and needs a noun, such as cat or dog."
+   },
+   {
+    "w": "The feral cats lives near the station.",
+    "r": "The feral cats live near the station.",
+    "why": "A plural subject needs a plural verb, so live, not lives."
+   }
+  ],
+  "u": "Feral describes an animal that was once domestic, such as a cat, dog or pig, but now lives wild without human care. It differs from wild, which is used for species that were never tamed, and the difference matters in ecology and pest control. Feral cats are not pets, though some can be socialized. By extension, the word can describe a person or behavior that is savage, uncontrolled or fierce, which sounds insulting."
+ },
+ "fisherman": {
+  "mis": [
+   {
+    "w": "The fishermans caught many fish.",
+    "r": "The fishermen caught many fish.",
+    "why": "Fisherman has an irregular plural, fishermen."
+   },
+   {
+    "w": "He is a fisherman, so he works in fishing a boat.",
+    "r": "He is a fisherman, so he works on a fishing boat.",
+    "why": "The noun phrase is a fishing boat, and you work on a boat."
+   }
+  ],
+  "u": "A fisherman is a person who catches fish, either for a living or as a hobby. Its plural is irregular, fishermen, and the possessive is fisherman's for one person. Today the neutral terms fisher or angler are sometimes preferred, and a woman is often just a fisher or fisherwoman. Professionals tend to be called commercial fishermen, while those who fish for fun with a rod are usually called anglers, especially in British English."
+ },
+ "forcibly": {
+  "mis": [
+   {
+    "w": "He was forcible removed from the room.",
+    "r": "He was forcibly removed from the room.",
+    "why": "The adverb forcibly is needed to modify the verb removed."
+   },
+   {
+    "w": "They forcibly the people to leave.",
+    "r": "They forcibly made the people leave.",
+    "why": "Forcibly is an adverb and needs a verb after it; forced is the verb."
+   }
+  ],
+  "u": "Forcibly means by using physical force, usually against someone's will, as in the protesters were forcibly removed. It is a formal word common in news, law and human rights reports, often with removed, displaced, evicted or detained. Do not confuse it with forcefully, which describes strong, energetic speech or action without necessarily being against someone's will. If a person is forced to do something, the adverb forcibly can describe how the action was imposed."
+ },
+ "forebrain": {
+  "mis": [
+   {
+    "w": "The forebrain is in the back of the head.",
+    "r": "The forebrain is at the front of the brain.",
+    "why": "Forebrain means the front part of the brain, so it is at the front, not the back."
+   },
+   {
+    "w": "The forebrain control our thinking.",
+    "r": "The forebrain controls our thinking.",
+    "why": "The singular noun needs a singular verb with -s."
+   }
+  ],
+  "u": "The forebrain is the front and largest division of the brain in vertebrates. In humans it contains the cerebrum, which handles thinking, memory and voluntary movement, as well as the thalamus and hypothalamus. It develops from the front section of the neural tube in the embryo, beside the midbrain and hindbrain. The word is mostly used in biology, psychology and medical texts. A synonym in scientific writing is prosencephalon."
+ },
+ "forensic": {
+  "mis": [
+   {
+    "w": "The police found a forensic evidence at the scene.",
+    "r": "The police found forensic evidence at the scene.",
+    "why": "Evidence is uncountable, so it takes no article a and no plural."
+   },
+   {
+    "w": "He studied forensic as his major.",
+    "r": "He studied forensic science as his major.",
+    "why": "Forensic is an adjective and needs a noun such as science or medicine."
+   }
+  ],
+  "u": "Forensic means related to the use of scientific methods to investigate crimes, accidents or legal disputes, and to present the findings in court. It is mainly an adjective placed before a noun, as in forensic evidence, forensic scientist or forensic accounting. The noun forensics is plural in form but takes a singular verb for the field and is often heard in crime dramas. The word also means relating to courts, but that sense is rare."
+ },
+ "forgiveness": {
+  "mis": [
+   {
+    "w": "I hope for your forgiveness me.",
+    "r": "I hope for your forgiveness.",
+    "why": "Forgiveness is a noun and cannot take a direct object like me."
+   },
+   {
+    "w": "She asked forgive from her friend.",
+    "r": "She asked for forgiveness from her friend.",
+    "why": "After ask you need for + the noun forgiveness, not the verb forgive."
+   }
+  ],
+  "u": "Forgiveness is the act of deciding no longer to blame or feel angry at someone who has wronged you, or the state of being forgiven. It is uncountable and appears in phrases like ask for forgiveness and beg for forgiveness. It is warmer and more personal than pardon, which belongs to formal or legal settings. You ask someone for forgiveness, grant forgiveness to someone, or forgive them, so the verb and noun need different patterns."
+ },
+ "gallstone": {
+  "mis": [
+   {
+    "w": "He has a gallstone in his stomach.",
+    "r": "He has a gallstone in his gallbladder.",
+    "why": "Gallstones form in the gallbladder or bile ducts, not the stomach."
+   },
+   {
+    "w": "The doctor said I have gallstone.",
+    "r": "The doctor said I have gallstones.",
+    "why": "Patients usually have several, so the plural gallstones is common, or use a gallstone."
+   }
+  ],
+  "u": "A gallstone is a hard lump that forms in the gallbladder or in the bile ducts, made mainly of cholesterol or bilirubin. Many people have them without symptoms, but a stone can block a duct and cause a sharp pain in the upper right abdomen, called a gallstone attack. Doctors may recommend removing the gallbladder if attacks are repeated. The word is countable, and gallstones is the form used most often."
+ },
+ "gateau": {
+  "mis": [
+   {
+    "w": "I ate two gateaus.",
+    "r": "I ate two gateaux.",
+    "why": "The French-style plural is gateaux (gateaus is accepted in some dictionaries)."
+   },
+   {
+    "w": "She baked a gateau cake.",
+    "r": "She baked a gateau.",
+    "why": "Gateau already means a rich cake, so adding cake is redundant."
+   }
+  ],
+  "u": "Gateau is a rich, often layered cake decorated with cream, fruit or chocolate, usually served as a dessert or for a celebration. It comes from the French word for cake and is more common in British English than American English, where layer cake is usual. The plural is gateaux, and the final x is silent in the singular and the plural alike. The classic example is a Black Forest gateau with cherries and chocolate."
+ },
+ "geologically": {
+  "mis": [
+   {
+    "w": "The island is geological young.",
+    "r": "The island is geologically young.",
+    "why": "An adverb is needed to modify the adjective young."
+   },
+   {
+    "w": "The area is geologically interesting for the geology.",
+    "r": "The area is geologically interesting.",
+    "why": "Adding for the geology repeats the meaning already carried by geologically."
+   }
+  ],
+  "u": "Geologically means in a way that relates to geology, the study of the earth's rocks and structure and of how they change over time. It is often used to modify an adjective, as in geologically active or geologically stable, and it can also open a sentence as in geologically speaking, a few million years is short. The word is used in scientific writing, travel and news about earthquakes, volcanoes and fossils."
+ },
+ "ghost": {
+  "mis": [
+   {
+    "w": "I saw a ghost in the old house yesterday night.",
+    "r": "I saw a ghost in the old house last night.",
+    "why": "Use last night, not yesterday night, for the previous evening."
+   },
+   {
+    "w": "I am afraid for ghosts.",
+    "r": "I am afraid of ghosts.",
+    "why": "The preposition after afraid is of when you name the thing that frightens you."
+   }
+  ],
+  "u": "A ghost is the spirit of a dead person that some people believe they can see, hear or feel, often in a house or place linked to that person. It is the main word for this idea in everyday English and in stories, films and Halloween traditions. Spirit is broader and can be religious, while phantom is more literary. The word also appears in compounds such as ghost town and ghostwriter, and in the phrase the ghost of a smile."
+ },
+ "glitter": {
+  "mis": [
+   {
+    "w": "The river glitters on the sunlight.",
+    "r": "The river glitters in the sunlight.",
+    "why": "Use in the sunlight, not on, for light that surrounds a thing."
+   },
+   {
+    "w": "All that glitter is not gold.",
+    "r": "All that glitters is not gold.",
+    "why": "The verb glitters needs -s because it agrees with that, a singular idea."
+   }
+  ],
+  "u": "To glitter is to shine with many small, quick flashes of light, like frost, jewels or water in the sun. It suggests brightness and often glamour, and it is slightly more literary than sparkle. The proverb all that glitters is not gold warns that attractive things may be worthless. The word is also a noun, glitter, for tiny shiny pieces of plastic or metal used in crafts and makeup. The verb is regular: glittered, glittering."
+ },
+ "glorify": {
+  "mis": [
+   {
+    "w": "The movie glorifies about violence.",
+    "r": "The movie glorifies violence.",
+    "why": "Glorify is transitive, so no preposition follows it."
+   },
+   {
+    "w": "They glorified the soldiers for hero.",
+    "r": "They glorified the soldiers as heroes.",
+    "why": "Use as to show how someone is presented or described."
+   }
+  ],
+  "u": "To glorify is to praise someone or something highly, or to make something seem more admirable, noble or important than it really is. In religion it means to give praise to God. In media discussions it is usually critical, as when people say a film glorifies war or violence by making it look exciting. It is therefore more negative than praise or honor. The noun is glorification."
+ },
+ "handbag": {
+  "mis": [
+   {
+    "w": "I put my phone in my handbags.",
+    "r": "I put my phone in my handbag.",
+    "why": "Each person has one handbag here, so use the singular."
+   },
+   {
+    "w": "She is wearing a handbag.",
+    "r": "She is carrying a handbag.",
+    "why": "You carry a handbag; you wear clothes and accessories such as a scarf."
+   }
+  ],
+  "u": "A handbag is a small or medium bag, usually carried by women, that holds personal items such as a phone, wallet and keys. It is the standard word in British English, while American English prefers purse or pocketbook, and in British English a purse is only a small wallet. A handbag may be carried by hand or over the shoulder. The phrase to carry a handbag is natural, whereas you wear a backpack."
+ },
+ "hastily": {
+  "mis": [
+   {
+    "w": "He hastily left, he forgot his keys.",
+    "r": "He left hastily and forgot his keys.",
+    "why": "Do not join two clauses with only a comma; use and or start a new sentence."
+   },
+   {
+    "w": "He answered hastily without think.",
+    "r": "He answered hastily without thinking.",
+    "why": "After the preposition without use an -ing form, not the base verb."
+   }
+  ],
+  "u": "Hastily means in a hurry, often without enough thought or care, and it nearly always suggests that the result is poor. Typical uses are hastily written, hastily arranged and hastily made decisions. It is more formal and negative than quickly, which is neutral. The adjective is hasty and the noun is haste, as in in haste. A well-known proverb is marry in haste, repent at leisure. Use hurriedly when you only want to describe speed."
+ },
+ "impediment": {
+  "mis": [
+   {
+    "w": "Poverty is an impediment of education.",
+    "r": "Poverty is an impediment to education.",
+    "why": "The preposition after impediment is to, not of."
+   },
+   {
+    "w": "He has a speech impediments.",
+    "r": "He has a speech impediment.",
+    "why": "A speech impediment is a single condition, so use the singular after a."
+   }
+  ],
+  "u": "An impediment is something that makes it difficult for a person or process to move forward, whether a physical obstacle, a rule or a personal disadvantage. It is formal and appears in law, business and health writing. The pattern is an impediment to something. In a legal sense it can mean a reason why a marriage cannot take place, and a speech impediment refers to a condition such as a stammer that affects how clearly someone speaks."
+ },
+ "incredibly": {
+  "mis": [
+   {
+    "w": "The weather was incredible hot.",
+    "r": "The weather was incredibly hot.",
+    "why": "An adverb is needed to modify the adjective hot."
+   },
+   {
+    "w": "He is incredibly very tall.",
+    "r": "He is incredibly tall.",
+    "why": "Do not use two intensifiers together; incredibly already means very."
+   }
+  ],
+  "u": "Incredibly is an intensifier that means to an extremely high degree, as in incredibly kind or incredibly difficult. It sounds stronger and more emotional than very and is common in speech and informal writing. At the start of a sentence it can also comment on a surprising fact, as in incredibly, no one was hurt. Do not use it with another intensifier such as very, because incredibly already means extremely, and avoid using it with gradable words in formal writing."
+ },
+ "inexhaustible": {
+  "mis": [
+   {
+    "w": "The ocean is not inexhaustable.",
+    "r": "The ocean is not inexhaustible.",
+    "why": "The ending is -ible, not -able."
+   },
+   {
+    "w": "She has an inexhaustible patience of her students.",
+    "r": "She has inexhaustible patience with her students.",
+    "why": "Use with for patience toward people, and uncountable nouns take no article here."
+   }
+  ],
+  "u": "Inexhaustible describes something that cannot be used up, because there is so much of it, or someone who never seems to tire. It is positive and a little formal, used for energy, patience, curiosity, resources and supplies. It does not mean never ending in time, but never running out in amount. The spelling is -ible, not -able, and the opposite is exhaustible, which is rare, so people normally use limited or finite instead."
+ },
+ "inhabitant": {
+  "mis": [
+   {
+    "w": "The town has 5,000 inhabitant.",
+    "r": "The town has 5,000 inhabitants.",
+    "why": "Inhabitant is countable and needs the plural -s after a number."
+   },
+   {
+    "w": "The inhabitant of this house are friendly.",
+    "r": "The inhabitants of this house are friendly.",
+    "why": "The verb are is plural, so the subject must be plural: inhabitants."
+   }
+  ],
+  "u": "An inhabitant is a person or animal that lives in a particular place, such as a town, country or island. It is typically used for the whole population of a place and is common in statistics, history and geography, as in the town has 20,000 inhabitants. It is more formal than resident, which also suggests legal status or a current address. The verb is inhabit, which takes a direct object and no preposition."
+ },
+ "lamina": {
+  "mis": [
+   {
+    "w": "The lamina are very thin.",
+    "r": "The lamina is very thin.",
+    "why": "Lamina is singular, so it takes is; the plural is laminae."
+   },
+   {
+    "w": "Two laminas cover the surface.",
+    "r": "Two laminae cover the surface.",
+    "why": "The usual plural of lamina is laminae, although laminas is occasionally seen."
+   }
+  ],
+  "u": "A lamina is a thin flat layer or plate of material, and the word appears across several sciences. In botany it is the broad blade of a leaf, in anatomy it is a thin layer of tissue such as the basal lamina under cells, and in geology and physics it means a thin sheet or layer. The plural is laminae. It is a technical word and is not used in daily conversation, where people say layer or sheet."
+ },
+ "lineage": {
+  "mis": [
+   {
+    "w": "He comes from a long lineages.",
+    "r": "He comes from a long lineage.",
+    "why": "After a long you need a singular noun, so lineage without -s."
+   },
+   {
+    "w": "She is proud of her lineage with the king.",
+    "r": "She is proud of her lineage from the king.",
+    "why": "Use from to show descent from an ancestor."
+   }
+  ],
+  "u": "Lineage is the line of descent from a particular ancestor, showing who came from whom across several generations. It is used for families, royal houses, animals and even species in biology, as in a lineage of horses. It is more formal than family tree and often carries a sense of status, pride or tradition, as in royal lineage. The usual patterns are trace your lineage and lineage from an ancestor."
+ },
+ "mathematician": {
+  "mis": [
+   {
+    "w": "He is a mathematic.",
+    "r": "He is a mathematician.",
+    "why": "Mathematic is not the noun for a person; use mathematician."
+   },
+   {
+    "w": "My brother studies mathematician at university.",
+    "r": "My brother studies mathematics at university.",
+    "why": "Mathematics is the subject; a mathematician is the person who works in it."
+   }
+  ],
+  "u": "A mathematician is a person who is an expert in mathematics, or who studies or works with it as a profession, such as a university researcher. The word names the person, while mathematics is the subject and mathematical is the adjective. Mathematicians prove theorems, build models and find patterns; they are not the same as accountants or people who use arithmetic at work. The word is stressed on the third syllable: math-uh-muh-TISH-un."
+ },
+ "maze": {
+  "mis": [
+   {
+    "w": "We walked in the maze for find the exit.",
+    "r": "We walked through the maze to find the exit.",
+    "why": "Use through for movement inside a maze and to + verb for purpose."
+   },
+   {
+    "w": "I was lost at the maze.",
+    "r": "I was lost in the maze.",
+    "why": "You are in a maze, not at it, because it surrounds you."
+   }
+  ],
+  "u": "A maze is a network of paths and walls or hedges designed so that people must find their way through, often as a game or a tourist attraction. It differs from a labyrinth, which has a single winding path without choices. Figuratively, a maze of rules, streets or regulations means something so complicated that it is hard to understand or find a way through. It is a countable noun and often used with of."
+ },
+ "metastasize": {
+  "mis": [
+   {
+    "w": "The cancer metastasized in the liver.",
+    "r": "The cancer metastasized to the liver.",
+    "why": "Use to for the new organ the disease reaches."
+   },
+   {
+    "w": "The tumor was metastasized.",
+    "r": "The tumor had metastasized.",
+    "why": "Metastasize is intransitive, so use the active form instead of the passive."
+   }
+  ],
+  "u": "To metastasize is to spread from the original site of a disease, especially cancer, to other parts of the body through the blood or lymph. It is an intransitive medical verb, so it has no passive form, and it is followed by to plus the new place, as in the cancer metastasized to the bones. Metastasis is the noun and metastatic is the adjective. British spelling is metastasise, and the plural noun is metastases."
+ },
+ "methodical": {
+  "mis": [
+   {
+    "w": "He is methodic in his work.",
+    "r": "He is methodical in his work.",
+    "why": "The adjective is methodical; methodic is rare."
+   },
+   {
+    "w": "She did it methodical, step by step.",
+    "r": "She did it methodically, step by step.",
+    "why": "Use the adverb methodically to describe how she did it."
+   }
+  ],
+  "u": "Methodical describes a person or action that follows an orderly, careful and logical plan, doing things step by step. It is usually positive, suggesting reliability, though it can also hint that someone is slow or rigid. Typical uses are a methodical approach, a methodical search and a methodical person. Systematic is close but is more about the structure of a plan, while methodical describes the habit or style of the person carrying it out."
+ },
+ "mistrustful": {
+  "mis": [
+   {
+    "w": "He is mistrustful to strangers.",
+    "r": "He is mistrustful of strangers.",
+    "why": "The preposition after mistrustful is of, not to."
+   },
+   {
+    "w": "She is a mistrust person.",
+    "r": "She is a mistrustful person.",
+    "why": "Mistrust is a noun or verb; the adjective is mistrustful."
+   }
+  ],
+  "u": "Mistrustful describes a person or attitude that does not trust someone or something, often because of past experience or a sense that they may be dishonest. It is followed by of, as in mistrustful of strangers, and it is often used with grow, become or remain. It is close to distrustful, and both are interchangeable for most speakers. It is more about general lack of confidence than suspicious, which suggests thinking that someone has done wrong."
+ }
+}

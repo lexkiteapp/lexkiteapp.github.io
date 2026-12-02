@@ -165,10 +165,10 @@ if (fs.existsSync(mf)) {
   // Cloudflare REST: định dạng thân + lỗi giấy phép, token không lọt vào lỗi
   const sent = [];
   const fakeFetch = async (url, init) => { sent.push({ url, body: JSON.parse(init.body), auth: init.headers.Authorization }); return url.includes('llama-3.2') ? new Response(JSON.stringify({ success: false, errors: [{ code: 5016, message: 'Model Agreement: submit agree' }] }), { status: 403 }) : new Response(JSON.stringify({ success: true, result: { response: { ok: 1 } } }), { status: 200 }); };
-  const out = await cfVisionProvider(CF_VISION.scout).run({ prompt: 'p', b64: 'QQ==' }, { fetch: fakeFetch, cfToken: 'cf_TOKEN_SECRET_123' });
+  const out = await cfVisionProvider(CF_VISION.scout).run({ prompt: 'p', b64: 'QQ==' }, { fetch: fakeFetch, cfToken: 'cf_TOKEN_SECRET_123', cfAccount: 'a'.repeat(32) });
   assert.deepEqual(out, { ok: 1 });
   assert.ok(sent[0].url.endsWith('/ai/run/@cf/meta/llama-4-scout-17b-16e-instruct') && sent[0].body.messages[0].content[1].image_url.url.startsWith('data:image/jpeg;base64,'), 'scout: messages + image_url');
-  let err; try { await cfVisionProvider(CF_VISION.llama32).run({ prompt: 'p', b64: 'QQ==' }, { fetch: fakeFetch, cfToken: 'cf_TOKEN_SECRET_123' }); } catch (e) { err = e; }
+  let err; try { await cfVisionProvider(CF_VISION.llama32).run({ prompt: 'p', b64: 'QQ==' }, { fetch: fakeFetch, cfToken: 'cf_TOKEN_SECRET_123', cfAccount: 'a'.repeat(32) }); } catch (e) { err = e; }
   assert.ok(err && err.code === 5016 && !err.message.includes('cf_TOKEN_SECRET_123') && sent[1].body.image === 'QQ==', 'llama-3.2: image base64 + lỗi 5016');
   n++;
 }

@@ -1,0 +1,823 @@
+{
+ "mist": {
+  "ipaUS": "/mɪst/",
+  "col": [
+   "morning mist",
+   "thick mist",
+   "light mist",
+   "mist rises",
+   "mist over the lake",
+   "mist clears"
+  ],
+  "syn": [
+   "fog",
+   "haze",
+   "vapor"
+  ]
+ },
+ "myth": {
+  "ipaUS": "/mɪθ/",
+  "col": [
+   "a popular myth",
+   "dispel a myth",
+   "Greek myth",
+   "debunk a myth",
+   "urban myth",
+   "myth and reality"
+  ],
+  "syn": [
+   "legend",
+   "fable",
+   "misconception",
+   "fallacy"
+  ]
+ },
+ "nicely": {
+  "ipaUS": "/ˈnaɪsli/",
+  "col": [
+   "nicely done",
+   "dress nicely",
+   "ask nicely",
+   "nicely decorated",
+   "nicely put",
+   "turn out nicely"
+  ],
+  "syn": [
+   "pleasantly",
+   "politely",
+   "agreeably",
+   "well"
+  ]
+ },
+ "null": {
+  "ipaUS": "/nʌl/",
+  "col": [
+   "null and void",
+   "null hypothesis",
+   "declared null",
+   "null value",
+   "render null",
+   "null set"
+  ],
+  "syn": [
+   "void",
+   "invalid",
+   "ineffective"
+  ]
+ },
+ "pest": {
+  "ipaUS": "/pest/",
+  "col": [
+   "pest control",
+   "garden pest",
+   "crop pest",
+   "pest infestation",
+   "insect pests",
+   "pest-resistant"
+  ],
+  "syn": [
+   "nuisance",
+   "vermin"
+  ]
+ },
+ "pragmatic": {
+  "ipaUS": "/præɡˈmætɪk/",
+  "col": [
+   "pragmatic approach",
+   "pragmatic solution",
+   "pragmatic about",
+   "pragmatic decision",
+   "take a pragmatic view",
+   "pragmatic and realistic"
+  ],
+  "syn": [
+   "practical",
+   "realistic",
+   "sensible",
+   "down-to-earth"
+  ]
+ },
+ "precipitation": {
+  "ipaUS": "/prɪˌsɪpəˈteɪʃən/",
+  "col": [
+   "annual precipitation",
+   "heavy precipitation",
+   "precipitation levels",
+   "average precipitation",
+   "precipitation falls",
+   "chance of precipitation"
+  ],
+  "syn": [
+   "rainfall",
+   "rain",
+   "snowfall"
+  ]
+ },
+ "prejudice": {
+  "ipaUS": "/ˈpredʒədɪs/",
+  "col": [
+   "racial prejudice",
+   "overcome prejudice",
+   "prejudice against",
+   "deep-seated prejudice",
+   "without prejudice",
+   "challenge prejudice"
+  ],
+  "syn": [
+   "bias",
+   "bigotry",
+   "intolerance"
+  ]
+ },
+ "progressive": {
+  "ipaUS": "/prəˈɡresɪv/",
+  "col": [
+   "progressive policies",
+   "progressive politics",
+   "progressive tax",
+   "progressive education",
+   "progressive disease",
+   "a progressive thinker"
+  ],
+  "syn": [
+   "liberal",
+   "reformist",
+   "forward-thinking",
+   "enlightened"
+  ]
+ },
+ "psychiatric": {
+  "ipaUS": "/ˌsaɪkiˈætrɪk/",
+  "col": [
+   "psychiatric hospital",
+   "psychiatric disorder",
+   "psychiatric care",
+   "psychiatric evaluation",
+   "psychiatric patient",
+   "psychiatric ward"
+  ],
+  "syn": [
+   "mental",
+   "psychological"
+  ]
+ },
+ "punch": {
+  "ipaUS": "/pʌntʃ/",
+  "col": [
+   "punch someone in the face",
+   "punch the air",
+   "punch a hole",
+   "punch a button",
+   "punch a card",
+   "punch hard"
+  ],
+  "syn": [
+   "hit",
+   "strike",
+   "thump",
+   "jab"
+  ]
+ },
+ "rationality": {
+  "ipaUS": "/ˌræʃəˈnæləti/",
+  "col": [
+   "human rationality",
+   "economic rationality",
+   "bounded rationality",
+   "rationality of",
+   "appeal to rationality",
+   "scientific rationality"
+  ],
+  "syn": [
+   "reason",
+   "logic",
+   "sanity",
+   "reasonableness"
+  ]
+ },
+ "realm": {
+  "ipaUS": "/relm/",
+  "col": [
+   "the realm of",
+   "in the realm of possibility",
+   "royal realm",
+   "beyond the realm of",
+   "realm of politics",
+   "the realm of fantasy"
+  ],
+  "syn": [
+   "domain",
+   "sphere",
+   "kingdom",
+   "field"
+  ]
+ },
+ "reconstruct": {
+  "ipaUS": "/ˌriːkənˈstrʌkt/",
+  "col": [
+   "reconstruct the events",
+   "reconstruct a building",
+   "reconstruct the past",
+   "reconstruct a crime scene",
+   "reconstruct a face",
+   "reconstruct history"
+  ],
+  "syn": [
+   "rebuild",
+   "recreate",
+   "restore",
+   "remake"
+  ]
+ },
+ "reign": {
+  "ipaUS": "/reɪn/",
+  "col": [
+   "reign over",
+   "reign supreme",
+   "reign for years",
+   "reign as king",
+   "chaos reigns",
+   "reign for decades"
+  ],
+  "syn": [
+   "rule",
+   "govern",
+   "hold sway",
+   "prevail"
+  ]
+ },
+ "relic": {
+  "ipaUS": "/ˈrelɪk/",
+  "col": [
+   "ancient relic",
+   "relic of the past",
+   "religious relic",
+   "sacred relic",
+   "a relic from",
+   "Cold War relic"
+  ],
+  "syn": [
+   "remnant",
+   "artifact",
+   "vestige",
+   "survival"
+  ]
+ },
+ "repute": {
+  "ipaUS": "/rɪˈpjuːt/",
+  "col": [
+   "of good repute",
+   "of ill repute",
+   "man of repute",
+   "a hotel of repute",
+   "of high repute",
+   "hold in high repute"
+  ],
+  "syn": [
+   "reputation",
+   "standing",
+   "esteem",
+   "renown"
+  ]
+ },
+ "resettlement": {
+  "ipaUS": "/ˌriːˈsetlmənt/",
+  "col": [
+   "refugee resettlement",
+   "forced resettlement",
+   "resettlement program",
+   "resettlement camp",
+   "resettlement of families",
+   "mass resettlement"
+  ],
+  "syn": [
+   "relocation",
+   "rehousing",
+   "transfer"
+  ]
+ },
+ "rhetoric": {
+  "ipaUS": "/ˈretərɪk/",
+  "col": [
+   "political rhetoric",
+   "empty rhetoric",
+   "heated rhetoric",
+   "inflammatory rhetoric",
+   "campaign rhetoric",
+   "rhetoric and reality"
+  ],
+  "syn": [
+   "oratory",
+   "eloquence",
+   "bombast",
+   "hyperbole"
+  ]
+ },
+ "rhythm": {
+  "ipaUS": "/ˈrɪðəm/",
+  "col": [
+   "steady rhythm",
+   "sense of rhythm",
+   "rhythm and blues",
+   "rhythm of life",
+   "daily rhythm",
+   "circadian rhythm"
+  ],
+  "syn": [
+   "beat",
+   "tempo",
+   "cadence",
+   "pulse"
+  ]
+ },
+ "rub": {
+  "ipaUS": "/rʌb/",
+  "col": [
+   "rub your hands",
+   "rub your eyes",
+   "rub in cream",
+   "rub against",
+   "rub off",
+   "rub salt in the wound"
+  ],
+  "syn": [
+   "scrub",
+   "massage",
+   "wipe",
+   "chafe"
+  ]
+ },
+ "ruthless": {
+  "ipaUS": "/ˈruːθləs/",
+  "col": [
+   "ruthless dictator",
+   "ruthless efficiency",
+   "ruthless competition",
+   "ruthless ambition",
+   "a ruthless businessman",
+   "ruthless pursuit"
+  ],
+  "syn": [
+   "pitiless",
+   "merciless",
+   "remorseless",
+   "cruel"
+  ]
+ },
+ "ruthlessness": {
+  "ipaUS": "/ˈruːθləsnəs/",
+  "col": [
+   "ruthlessness of the regime",
+   "cold ruthlessness",
+   "sheer ruthlessness",
+   "show ruthlessness",
+   "brutal ruthlessness",
+   "with ruthlessness"
+  ],
+  "syn": [
+   "mercilessness",
+   "cruelty",
+   "callousness",
+   "brutality"
+  ]
+ },
+ "sailplane": {
+  "ipaUS": "/ˈseɪlpleɪn/",
+  "col": [
+   "fly a sailplane",
+   "launch a sailplane",
+   "sailplane pilot",
+   "sailplane club",
+   "tow a sailplane",
+   "soar in a sailplane"
+  ],
+  "syn": [
+   "glider",
+   "aircraft"
+  ]
+ },
+ "sandalwood": {
+  "ipaUS": "/ˈsændlˌwʊd/",
+  "col": [
+   "sandalwood oil",
+   "sandalwood incense",
+   "sandalwood scent",
+   "carved sandalwood",
+   "sandalwood paste",
+   "a sandalwood box"
+  ],
+  "syn": [
+   "santal",
+   "hardwood"
+  ]
+ },
+ "sate": {
+  "ipaUS": "/seɪt/",
+  "col": [
+   "sate your hunger",
+   "sate his appetite",
+   "sate their curiosity",
+   "sate a thirst",
+   "be sated",
+   "sate your desire"
+  ],
+  "syn": [
+   "satisfy",
+   "satiate",
+   "appease",
+   "quench",
+   "fill"
+  ]
+ },
+ "screenplay": {
+  "ipaUS": "/ˈskriːnpleɪ/",
+  "col": [
+   "write a screenplay",
+   "original screenplay",
+   "adapted screenplay",
+   "screenplay for",
+   "screenplay by",
+   "award-winning screenplay"
+  ],
+  "syn": [
+   "script",
+   "scenario"
+  ]
+ },
+ "secrete": {
+  "ipaUS": "/sɪˈkriːt/",
+  "col": [
+   "secrete hormones",
+   "secrete fluid",
+   "glands secrete",
+   "secrete mucus",
+   "secrete enzymes",
+   "secrete a toxin"
+  ],
+  "syn": [
+   "release",
+   "emit",
+   "discharge",
+   "exude"
+  ]
+ },
+ "seedling": {
+  "ipaUS": "/ˈsiːdlɪŋ/",
+  "col": [
+   "plant a seedling",
+   "tree seedling",
+   "young seedling",
+   "tomato seedling",
+   "seedling tray",
+   "transplant seedlings"
+  ],
+  "syn": [
+   "sapling",
+   "sprout",
+   "shoot",
+   "plantlet"
+  ]
+ },
+ "selective": {
+  "ipaUS": "/səˈlektɪv/",
+  "col": [
+   "selective about",
+   "selective memory",
+   "selective in",
+   "highly selective",
+   "selective school",
+   "selective breeding"
+  ],
+  "syn": [
+   "choosy",
+   "discriminating",
+   "particular",
+   "picky"
+  ]
+ },
+ "semantic": {
+  "ipaUS": "/sɪˈmæntɪk/",
+  "col": [
+   "semantic meaning",
+   "semantic analysis",
+   "semantic difference",
+   "semantic field",
+   "semantic change",
+   "semantic error"
+  ],
+  "syn": [
+   "lexical",
+   "linguistic"
+  ]
+ },
+ "sensitivity": {
+  "ipaUS": "/ˌsensəˈtɪvəti/",
+  "col": [
+   "sensitivity to light",
+   "cultural sensitivity",
+   "show sensitivity",
+   "emotional sensitivity",
+   "handle with sensitivity",
+   "sensitivity training"
+  ],
+  "syn": [
+   "tact",
+   "delicacy",
+   "empathy",
+   "responsiveness"
+  ]
+ },
+ "sensory": {
+  "ipaUS": "/ˈsensəri/",
+  "col": [
+   "sensory experience",
+   "sensory organs",
+   "sensory input",
+   "sensory overload",
+   "sensory nerve",
+   "sensory deprivation"
+  ],
+  "syn": [
+   "perceptual",
+   "sensorial"
+  ]
+ },
+ "shrew": {
+  "ipaUS": "/ʃruː/",
+  "col": [
+   "common shrew",
+   "pygmy shrew",
+   "water shrew",
+   "Etruscan shrew",
+   "shrew habitat",
+   "The Taming of the Shrew"
+  ],
+  "syn": [
+   "shrewmouse",
+   "insectivore"
+  ]
+ },
+ "silversmith": {
+  "ipaUS": "/ˈsɪlvərˌsmɪθ/",
+  "col": [
+   "master silversmith",
+   "skilled silversmith",
+   "local silversmith",
+   "trained as a silversmith",
+   "a silversmith's workshop",
+   "apprentice silversmith"
+  ],
+  "syn": [
+   "metalsmith",
+   "goldsmith",
+   "silverworker"
+  ]
+ },
+ "sin": {
+  "ipaUS": "/sɪn/",
+  "col": [
+   "commit a sin",
+   "original sin",
+   "deadly sin",
+   "mortal sin",
+   "confess a sin",
+   "sin of omission"
+  ],
+  "syn": [
+   "wrongdoing",
+   "transgression",
+   "vice",
+   "misdeed"
+  ]
+ },
+ "skip": {
+  "ipaUS": "/skɪp/",
+  "col": [
+   "skip a meal",
+   "skip school",
+   "skip a step",
+   "skip class",
+   "skip breakfast",
+   "skip over"
+  ],
+  "syn": [
+   "omit",
+   "miss",
+   "bypass",
+   "hop"
+  ]
+ },
+ "skunk": {
+  "ipaUS": "/skʌŋk/",
+  "col": [
+   "spotted skunk",
+   "striped skunk",
+   "skunk spray",
+   "smell like a skunk",
+   "pet skunk",
+   "skunk smell"
+  ],
+  "syn": [
+   "polecat",
+   "mephitid"
+  ]
+ },
+ "slab": {
+  "ipaUS": "/slæb/",
+  "col": [
+   "slab of concrete",
+   "slab of stone",
+   "thick slab",
+   "concrete slab",
+   "marble slab",
+   "slab of cake"
+  ],
+  "syn": [
+   "block",
+   "chunk",
+   "hunk",
+   "plank"
+  ]
+ },
+ "slash": {
+  "ipaUS": "/slæʃ/",
+  "col": [
+   "forward slash",
+   "backslash",
+   "double slash",
+   "slash key",
+   "type a slash",
+   "slash between words"
+  ],
+  "syn": [
+   "stroke",
+   "solidus",
+   "virgule"
+  ]
+ },
+ "slavery": {
+  "ipaUS": "/ˈsleɪvəri/",
+  "col": [
+   "abolish slavery",
+   "modern slavery",
+   "end slavery",
+   "sold into slavery",
+   "slavery and freedom",
+   "debt slavery"
+  ],
+  "syn": [
+   "bondage",
+   "servitude",
+   "enslavement",
+   "thralldom"
+  ]
+ },
+ "sneeze": {
+  "ipaUS": "/sniːz/",
+  "col": [
+   "sneeze loudly",
+   "cough and sneeze",
+   "make her sneeze",
+   "sneeze into a tissue",
+   "sneeze violently",
+   "not to be sneezed at"
+  ],
+  "syn": [
+   "sternutate",
+   "cough"
+  ]
+ },
+ "sniff": {
+  "ipaUS": "/snɪf/",
+  "col": [
+   "sniff the air",
+   "sniff the flowers",
+   "sniff around",
+   "sniff at",
+   "sniff out",
+   "sniff back tears"
+  ],
+  "syn": [
+   "smell",
+   "inhale",
+   "snuffle",
+   "whiff"
+  ]
+ },
+ "spaceship": {
+  "ipaUS": "/ˈspeɪsʃɪp/",
+  "col": [
+   "alien spaceship",
+   "board a spaceship",
+   "launch a spaceship",
+   "build a spaceship",
+   "spaceship lands",
+   "pilot a spaceship"
+  ],
+  "syn": [
+   "spacecraft",
+   "starship",
+   "rocket"
+  ]
+ },
+ "span": {
+  "ipaUS": "/spæn/",
+  "col": [
+   "life span",
+   "attention span",
+   "span of time",
+   "wide span",
+   "bridge span",
+   "over a span of"
+  ],
+  "syn": [
+   "duration",
+   "period",
+   "length",
+   "stretch"
+  ]
+ },
+ "spectrum": {
+  "ipaUS": "/ˈspektrəm/",
+  "col": [
+   "wide spectrum",
+   "political spectrum",
+   "full spectrum",
+   "autism spectrum",
+   "across the spectrum",
+   "broad-spectrum antibiotic"
+  ],
+  "syn": [
+   "range",
+   "scale",
+   "gamut",
+   "continuum"
+  ]
+ },
+ "spice": {
+  "ipaUS": "/spaɪs/",
+  "col": [
+   "add spice",
+   "herbs and spices",
+   "variety is the spice of life",
+   "a pinch of spice",
+   "hot spice",
+   "ground spices"
+  ],
+  "syn": [
+   "seasoning",
+   "flavoring",
+   "condiment"
+  ]
+ },
+ "splice": {
+  "ipaUS": "/splaɪs/",
+  "col": [
+   "splice in the rope",
+   "splice of two cables",
+   "make a splice",
+   "tape splice",
+   "film splice",
+   "gene splice"
+  ],
+  "syn": [
+   "joint",
+   "junction",
+   "join",
+   "seam"
+  ]
+ },
+ "statewide": {
+  "ipaUS": "/ˈsteɪtwaɪd/",
+  "col": [
+   "statewide ban",
+   "statewide election",
+   "statewide survey",
+   "statewide test",
+   "statewide program",
+   "on a statewide basis"
+  ],
+  "syn": [
+   "state-wide",
+   "state-level"
+  ]
+ },
+ "static": {
+  "ipaUS": "/ˈstætɪk/",
+  "col": [
+   "static image",
+   "static electricity",
+   "remain static",
+   "static friction",
+   "static IP",
+   "static noise"
+  ],
+  "syn": [
+   "fixed",
+   "stationary",
+   "motionless",
+   "unchanging",
+   "stagnant"
+  ]
+ }
+}

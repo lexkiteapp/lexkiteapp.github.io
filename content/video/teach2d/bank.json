@@ -24591,6 +24591,24 @@
    "state": "banked",
    "tries": 0
   },
+  "t2s_fam": {
+   "run": "46865066774",
+   "at": "2026-12-02T11:30Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "c3892bf10e81416d",
+    "wide": "798333aaa6b41e95"
+   },
+   "why": [],
+   "state": "banked",
+   "publish_block": [
+    "cefr"
+   ],
+   "tries": 0
+  },
   "t2s_fandom": {
    "run": "46498695837",
    "at": "2026-11-30T20:18Z",
@@ -24610,18 +24628,18 @@
    "tries": 0
   },
   "t2s_fedup": {
-   "run": "46854615792",
-   "at": "2026-12-02T10:28Z",
+   "run": "46865066774",
+   "at": "2026-12-02T11:30Z",
    "score": {
+    "short": 100.0,
     "wide": 100.0
    },
    "sha": {
-    "wide": "eba3292ac4317eb0"
+    "short": "3ac93cc05f73b0f1",
+    "wide": "a0497288d680fcd7"
    },
-   "why": [
-    "short: no render"
-   ],
-   "state": "failed",
+   "why": [],
+   "state": "banked",
    "tries": 1
   },
   "t2s_finebyme": {
@@ -25094,8 +25112,8 @@
    "tries": 3
   },
   "t2s_imstarving": {
-   "run": "46854615792",
-   "at": "2026-12-02T10:28Z",
+   "run": "46865066774",
+   "at": "2026-12-02T11:30Z",
    "score": {},
    "sha": {},
    "why": [
@@ -25103,11 +25121,11 @@
     "wide: no render"
    ],
    "state": "failed",
-   "tries": 1
+   "tries": 2
   },
   "t2s_imswamped": {
-   "run": "46854615792",
-   "at": "2026-12-02T10:28Z",
+   "run": "46865066774",
+   "at": "2026-12-02T11:30Z",
    "score": {},
    "sha": {},
    "why": [
@@ -25115,11 +25133,11 @@
     "wide: no render"
    ],
    "state": "failed",
-   "tries": 1
+   "tries": 2
   },
   "t2s_influencer": {
-   "run": "46854615792",
-   "at": "2026-12-02T10:28Z",
+   "run": "46865066774",
+   "at": "2026-12-02T11:30Z",
    "score": {},
    "sha": {},
    "why": [
@@ -25127,7 +25145,7 @@
     "wide: no render"
    ],
    "state": "failed",
-   "tries": 1
+   "tries": 2
   },
   "t2s_intheloop": {
    "run": "46535785554",
@@ -25522,6 +25540,18 @@
    "state": "banked",
    "tries": 0
   },
+  "t2s_noob": {
+   "run": "46865066774",
+   "at": "2026-12-02T11:30Z",
+   "score": {},
+   "sha": {},
+   "why": [
+    "short: no render",
+    "wide: no render"
+   ],
+   "state": "failed",
+   "tries": 1
+  },
   "t2s_nooffense": {
    "run": "46589877978",
    "at": "2026-12-01T07:05Z",
@@ -25562,6 +25592,21 @@
    "sha": {
     "short": "9ffe81f8f3f2b538",
     "wide": "56c3dc69b87278c4"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2s_offtherecord": {
+   "run": "46865066774",
+   "at": "2026-12-02T11:30Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "f00957a642c40506",
+    "wide": "6257338c8360c251"
    },
    "why": [],
    "state": "banked",
@@ -25808,8 +25853,8 @@
    "tries": 2
   },
   "t2s_throwshade": {
-   "run": "46854615792",
-   "at": "2026-12-02T10:28Z",
+   "run": "46865066774",
+   "at": "2026-12-02T11:30Z",
    "score": {},
    "sha": {},
    "why": [
@@ -25817,7 +25862,7 @@
     "wide: no render"
    ],
    "state": "failed",
-   "tries": 1
+   "tries": 2
   },
   "t2s_touchbase": {
    "run": "46854615792",
