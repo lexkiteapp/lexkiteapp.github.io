@@ -1,0 +1,816 @@
+{
+ "satirical": {
+  "ipaUS": "/səˈtɪrəkl/",
+  "col": [
+   "satirical novel",
+   "satirical magazine",
+   "satirical comedy",
+   "satirical sketch",
+   "satirical cartoon",
+   "a satirical take on"
+  ],
+  "syn": [
+   "mocking",
+   "ironic",
+   "sarcastic",
+   "sardonic"
+  ]
+ },
+ "sausage": {
+  "ipaUS": "/ˈsɔːsɪdʒ/",
+  "col": [
+   "pork sausage",
+   "grilled sausage",
+   "sausage roll",
+   "sausage and eggs",
+   "smoked sausage",
+   "sausage meat"
+  ],
+  "syn": [
+   "banger",
+   "frankfurter",
+   "wurst"
+  ]
+ },
+ "score": {
+  "ipaUS": "/skɔːr/",
+  "col": [
+   "final score",
+   "a perfect score",
+   "low score",
+   "test score",
+   "keep score",
+   "a score of three to one"
+  ],
+  "syn": [
+   "tally",
+   "result",
+   "mark"
+  ]
+ },
+ "scrap": {
+  "ipaUS": "/skræp/",
+  "col": [
+   "scrap metal",
+   "scrap of paper",
+   "scrap yard",
+   "scrap dealer",
+   "scrap heap",
+   "not a scrap of evidence"
+  ],
+  "syn": [
+   "remnant",
+   "fragment",
+   "shred",
+   "bit"
+  ]
+ },
+ "search": {
+  "ipaUS": "/sɜːrtʃ/",
+  "col": [
+   "search for",
+   "search the house",
+   "search online",
+   "search a database",
+   "search thoroughly",
+   "search high and low"
+  ],
+  "syn": [
+   "look",
+   "hunt",
+   "seek",
+   "scour"
+  ]
+ },
+ "season": {
+  "ipaUS": "/ˈsiːzn/",
+  "col": [
+   "rainy season",
+   "dry season",
+   "holiday season",
+   "tourist season",
+   "football season",
+   "season ticket",
+   "peak season"
+  ],
+  "syn": [
+   "period",
+   "spell",
+   "time"
+  ]
+ },
+ "secretary": {
+  "ipaUS": "/ˈsekrəteri/",
+  "col": [
+   "personal secretary",
+   "legal secretary",
+   "Secretary of State",
+   "company secretary",
+   "hire a secretary",
+   "secretary general"
+  ],
+  "syn": [
+   "assistant",
+   "clerk",
+   "aide"
+  ]
+ },
+ "seize": {
+  "ipaUS": "/siːz/",
+  "col": [
+   "seize power",
+   "seize an opportunity",
+   "seize control",
+   "seize the chance",
+   "seize a shipment",
+   "seize hold of"
+  ],
+  "syn": [
+   "grab",
+   "capture",
+   "snatch",
+   "confiscate"
+  ]
+ },
+ "selectivity": {
+  "ipaUS": "/sɪlekˈtɪvəti/",
+  "col": [
+   "high selectivity",
+   "selectivity of the filter",
+   "degree of selectivity",
+   "sensor selectivity",
+   "selectivity ratio",
+   "lack of selectivity"
+  ],
+  "syn": [
+   "selectiveness",
+   "discrimination",
+   "choosiness"
+  ]
+ },
+ "seniority": {
+  "ipaUS": "/sɪnˈjɔːrəti/",
+  "col": [
+   "years of seniority",
+   "seniority system",
+   "based on seniority",
+   "lose seniority",
+   "seniority pay",
+   "rank and seniority"
+  ],
+  "syn": [
+   "rank",
+   "standing",
+   "precedence",
+   "superiority"
+  ]
+ },
+ "separate": {
+  "ipaUS": "/ˈseprət/",
+  "col": [
+   "separate rooms",
+   "separate bank accounts",
+   "keep separate",
+   "separate entrance",
+   "go separate ways",
+   "a separate issue"
+  ],
+  "syn": [
+   "distinct",
+   "individual",
+   "independent",
+   "detached"
+  ]
+ },
+ "serious": {
+  "ipaUS": "/ˈsɪriəs/",
+  "col": [
+   "serious problem",
+   "serious injury",
+   "serious illness",
+   "serious about",
+   "a serious mistake",
+   "serious doubts"
+  ],
+  "syn": [
+   "grave",
+   "severe",
+   "solemn",
+   "earnest"
+  ]
+ },
+ "serve": {
+  "ipaUS": "/sɜːrv/",
+  "col": [
+   "serve dinner",
+   "serve customers",
+   "serve a purpose",
+   "serve a sentence",
+   "serve in the army",
+   "serve as"
+  ],
+  "syn": [
+   "provide",
+   "supply",
+   "dish up"
+  ]
+ },
+ "several": {
+  "ipaUS": "/ˈsevrəl/",
+  "col": [
+   "several times",
+   "several days",
+   "several years ago",
+   "several people",
+   "several of them",
+   "several different"
+  ],
+  "syn": [
+   "various",
+   "multiple",
+   "numerous"
+  ]
+ },
+ "shed": {
+  "ipaUS": "/ʃed/",
+  "col": [
+   "shed jobs",
+   "shed costs",
+   "shed weight",
+   "shed light on",
+   "shed tears",
+   "shed skin"
+  ],
+  "syn": [
+   "discard",
+   "drop",
+   "cast off"
+  ]
+ },
+ "shepherd": {
+  "ipaUS": "/ˈʃepərd/",
+  "col": [
+   "a young shepherd",
+   "shepherd and his flock",
+   "shepherd's crook",
+   "shepherd boy",
+   "a lone shepherd",
+   "a shepherd's hut"
+  ],
+  "syn": [
+   "herder",
+   "herdsman",
+   "sheepherder"
+  ]
+ },
+ "shipowner": {
+  "ipaUS": "/ˈʃɪpoʊnər/",
+  "col": [
+   "Greek shipowner",
+   "wealthy shipowner",
+   "shipowner and merchant",
+   "shipowners' association",
+   "liability of the shipowner",
+   "a rich shipowner"
+  ],
+  "syn": [
+   "shipping magnate",
+   "shipping tycoon",
+   "shipping baron"
+  ]
+ },
+ "shoulder": {
+  "ipaUS": "/ˈʃoʊldər/",
+  "col": [
+   "broad shoulders",
+   "shoulder blade",
+   "shrug your shoulders",
+   "shoulder pain",
+   "look over your shoulder",
+   "a shoulder to cry on",
+   "shoulder bag"
+  ],
+  "syn": [
+   "scapula",
+   "shoulder blade"
+  ]
+ },
+ "shrink": {
+  "ipaUS": "/ʃrɪŋk/",
+  "col": [
+   "shrink in size",
+   "shrink in the wash",
+   "shrink away",
+   "shrink back",
+   "shrink from",
+   "shrinking market"
+  ],
+  "syn": [
+   "contract",
+   "dwindle",
+   "diminish",
+   "decrease"
+  ]
+ },
+ "silver": {
+  "ipaUS": "/ˈsɪlvər/",
+  "col": [
+   "sterling silver",
+   "solid silver",
+   "silver coin",
+   "silver medal",
+   "silver lining",
+   "pure silver",
+   "silver jewelry"
+  ],
+  "syn": [
+   "argent",
+   "sterling"
+  ]
+ },
+ "sinew": {
+  "ipaUS": "/ˈsɪnjuː/",
+  "col": [
+   "muscle and sinew",
+   "tough sinew",
+   "sinew and bone",
+   "sinew and muscle",
+   "strain every sinew",
+   "cut the sinew"
+  ],
+  "syn": [
+   "tendon",
+   "ligament"
+  ]
+ },
+ "sir": {
+  "ipaUS": "/sɜːr/",
+  "col": [
+   "yes sir",
+   "excuse me sir",
+   "dear Sir",
+   "thank you sir",
+   "sir or madam",
+   "Sir Isaac Newton"
+  ],
+  "syn": [
+   "mister",
+   "master"
+  ]
+ },
+ "slag": {
+  "ipaUS": "/slæɡ/",
+  "col": [
+   "blast furnace slag",
+   "steel slag",
+   "slag heap",
+   "slag cement",
+   "molten slag",
+   "slag wool"
+  ],
+  "syn": [
+   "dross",
+   "scoria",
+   "clinker"
+  ]
+ },
+ "slowly": {
+  "ipaUS": "/ˈsloʊli/",
+  "col": [
+   "speak slowly",
+   "move slowly",
+   "slowly but surely",
+   "drive slowly",
+   "slowly improve",
+   "slowly and carefully"
+  ],
+  "syn": [
+   "gradually",
+   "leisurely",
+   "unhurriedly",
+   "sluggishly"
+  ]
+ },
+ "smallpox": {
+  "ipaUS": "/ˈsmɔːlpɑːks/",
+  "col": [
+   "smallpox vaccine",
+   "eradicate smallpox",
+   "outbreak of smallpox",
+   "smallpox epidemic",
+   "die of smallpox",
+   "smallpox virus"
+  ],
+  "syn": [
+   "variola",
+   "pox"
+  ]
+ },
+ "smoke": {
+  "ipaUS": "/smoʊk/",
+  "col": [
+   "cigarette smoke",
+   "thick smoke",
+   "smoke alarm",
+   "smoke detector",
+   "a cloud of smoke",
+   "secondhand smoke"
+  ],
+  "syn": [
+   "fumes",
+   "smog",
+   "haze"
+  ]
+ },
+ "smoker": {
+  "ipaUS": "/ˈsmoʊkər/",
+  "col": [
+   "cigarette smoker",
+   "heavy smoker",
+   "chain smoker",
+   "non-smoker",
+   "lifelong smoker",
+   "former smoker"
+  ],
+  "syn": [
+   "tobacco user",
+   "nicotine user"
+  ]
+ },
+ "sociality": {
+  "ipaUS": "/ˌsoʊʃiˈæləti/",
+  "col": [
+   "animal sociality",
+   "human sociality",
+   "degree of sociality",
+   "evolution of sociality",
+   "insect sociality",
+   "high sociality"
+  ],
+  "syn": [
+   "sociability",
+   "gregariousness"
+  ]
+ },
+ "sociobiology": {
+  "ipaUS": "/ˌsoʊsioʊbaɪˈɑːlədʒi/",
+  "col": [
+   "human sociobiology",
+   "field of sociobiology",
+   "sociobiology and evolution",
+   "critic of sociobiology",
+   "behavioral sociobiology",
+   "study of sociobiology"
+  ],
+  "syn": [
+   "behavioral ecology",
+   "evolutionary biology"
+  ]
+ },
+ "sociologist": {
+  "ipaUS": "/ˌsoʊsiˈɑːlədʒɪst/",
+  "col": [
+   "leading sociologist",
+   "American sociologist",
+   "sociologist and author",
+   "noted sociologist",
+   "renowned sociologist",
+   "urban sociologist"
+  ],
+  "syn": [
+   "social scientist",
+   "social theorist"
+  ]
+ },
+ "soft": {
+  "ipaUS": "/sɑːft/",
+  "col": [
+   "soft pillow",
+   "soft voice",
+   "soft drink",
+   "soft skin",
+   "soft toy",
+   "soft landing",
+   "soft spot"
+  ],
+  "syn": [
+   "tender",
+   "supple",
+   "gentle",
+   "squashy"
+  ]
+ },
+ "softness": {
+  "ipaUS": "/ˈsɔːftnəs/",
+  "col": [
+   "softness of the skin",
+   "extra softness",
+   "silky softness",
+   "velvety softness",
+   "a feeling of softness",
+   "softness to the touch"
+  ],
+  "syn": [
+   "gentleness",
+   "tenderness",
+   "smoothness",
+   "suppleness"
+  ]
+ },
+ "soldier": {
+  "ipaUS": "/ˈsoʊldʒər/",
+  "col": [
+   "a young soldier",
+   "brave soldier",
+   "soldier on",
+   "foot soldier",
+   "toy soldier",
+   "retired soldier",
+   "enlist as a soldier"
+  ],
+  "syn": [
+   "serviceman",
+   "trooper",
+   "warrior",
+   "fighter"
+  ]
+ },
+ "solute": {
+  "ipaUS": "/ˈsɑːljuːt/",
+  "col": [
+   "dissolved solute",
+   "solute concentration",
+   "solute and solvent",
+   "solute particles",
+   "solute molecules",
+   "dissolve a solute"
+  ],
+  "syn": [
+   "dissolved substance",
+   "dissolved material"
+  ]
+ },
+ "solve": {
+  "ipaUS": "/sɑːlv/",
+  "col": [
+   "solve a problem",
+   "solve a puzzle",
+   "solve a mystery",
+   "solve an equation",
+   "solve a crime",
+   "solve the issue"
+  ],
+  "syn": [
+   "resolve",
+   "fix",
+   "crack",
+   "settle"
+  ]
+ },
+ "somewhere": {
+  "ipaUS": "/ˈsʌmwer/",
+  "col": [
+   "somewhere else",
+   "somewhere near",
+   "somewhere in between",
+   "somewhere to go",
+   "somewhere nice",
+   "somewhere in the world"
+  ],
+  "syn": [
+   "someplace",
+   "somewhere or other"
+  ]
+ },
+ "sorcery": {
+  "ipaUS": "/ˈsɔːrsəri/",
+  "col": [
+   "black sorcery",
+   "accused of sorcery",
+   "practice sorcery",
+   "sorcery and witchcraft",
+   "dark sorcery",
+   "use sorcery"
+  ],
+  "syn": [
+   "witchcraft",
+   "magic",
+   "wizardry",
+   "necromancy"
+  ]
+ },
+ "sort": {
+  "ipaUS": "/sɔːrt/",
+  "col": [
+   "what sort of",
+   "all sorts of",
+   "a sort of",
+   "of some sort",
+   "the same sort of thing",
+   "this sort of thing"
+  ],
+  "syn": [
+   "kind",
+   "type",
+   "category",
+   "variety"
+  ]
+ },
+ "speaker": {
+  "ipaUS": "/ˈspiːkər/",
+  "col": [
+   "guest speaker",
+   "keynote speaker",
+   "native speaker",
+   "public speaker",
+   "motivational speaker",
+   "speaker system"
+  ],
+  "syn": [
+   "orator",
+   "lecturer",
+   "presenter"
+  ]
+ },
+ "spy": {
+  "ipaUS": "/spaɪ/",
+  "col": [
+   "spy on",
+   "spy on a neighbor",
+   "spy for a country",
+   "spy on competitors",
+   "accused of spying",
+   "spy out the land"
+  ],
+  "syn": [
+   "snoop",
+   "watch",
+   "observe"
+  ]
+ },
+ "squalor": {
+  "ipaUS": "/ˈskwɑːlər/",
+  "col": [
+   "live in squalor",
+   "abject squalor",
+   "squalor and poverty",
+   "filth and squalor",
+   "sink into squalor",
+   "squalor of the slums"
+  ],
+  "syn": [
+   "filth",
+   "wretchedness",
+   "sordidness",
+   "grime"
+  ]
+ },
+ "square": {
+  "ipaUS": "/skwer/",
+  "col": [
+   "town square",
+   "market square",
+   "main square",
+   "a perfect square",
+   "square root",
+   "back to square one",
+   "a square of chocolate"
+  ],
+  "syn": [
+   "plaza",
+   "piazza",
+   "quadrangle"
+  ]
+ },
+ "squeeze": {
+  "ipaUS": "/skwiːz/",
+  "col": [
+   "squeeze a lemon",
+   "squeeze tightly",
+   "squeeze into a space",
+   "squeeze profits",
+   "squeeze someone's hand",
+   "squeeze through"
+  ],
+  "syn": [
+   "press",
+   "compress",
+   "crush"
+  ]
+ },
+ "stair": {
+  "ipaUS": "/ster/",
+  "col": [
+   "climb the stairs",
+   "flight of stairs",
+   "spiral stair",
+   "top of the stairs",
+   "up the stairs",
+   "bottom stair",
+   "narrow stairs"
+  ],
+  "syn": [
+   "step",
+   "stairway",
+   "staircase"
+  ]
+ },
+ "steam": {
+  "ipaUS": "/stiːm/",
+  "col": [
+   "steam engine",
+   "full steam",
+   "let off steam",
+   "run out of steam",
+   "steam power",
+   "clouds of steam",
+   "steam room"
+  ],
+  "syn": [
+   "vapor",
+   "mist"
+  ]
+ },
+ "steep": {
+  "ipaUS": "/stiːp/",
+  "col": [
+   "steep hill",
+   "steep rise",
+   "steep slope",
+   "steep price",
+   "steep decline",
+   "steep learning curve"
+  ],
+  "syn": [
+   "sharp",
+   "sheer",
+   "precipitous",
+   "abrupt"
+  ]
+ },
+ "stethoscope": {
+  "ipaUS": "/ˈsteθəskoʊp/",
+  "col": [
+   "listen with a stethoscope",
+   "wear a stethoscope",
+   "use a stethoscope",
+   "digital stethoscope",
+   "stethoscope around the neck",
+   "place a stethoscope"
+  ],
+  "syn": [
+   "scope",
+   "phonendoscope"
+  ]
+ },
+ "stone": {
+  "ipaUS": "/stoʊn/",
+  "col": [
+   "made of stone",
+   "precious stone",
+   "stepping stone",
+   "stone wall",
+   "throw a stone",
+   "a stone's throw"
+  ],
+  "syn": [
+   "rock",
+   "pebble",
+   "boulder"
+  ]
+ },
+ "store": {
+  "ipaUS": "/stɔːr/",
+  "col": [
+   "grocery store",
+   "department store",
+   "convenience store",
+   "store manager",
+   "store hours",
+   "in store",
+   "open a store"
+  ],
+  "syn": [
+   "shop",
+   "outlet",
+   "retailer"
+  ]
+ },
+ "storm": {
+  "ipaUS": "/stɔːrm/",
+  "col": [
+   "a violent storm",
+   "storm warning",
+   "storm clouds",
+   "a snow storm",
+   "weather the storm",
+   "storm damage",
+   "a storm brews"
+  ],
+  "syn": [
+   "tempest",
+   "gale",
+   "squall"
+  ]
+ }
+}

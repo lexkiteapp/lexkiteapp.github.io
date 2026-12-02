@@ -1,0 +1,752 @@
+{
+ "credential": {
+  "mis": [
+   {
+    "w": "She is credential for this job.",
+    "r": "She has the credentials for this job.",
+    "why": "Credential is a noun, so it cannot describe a person; use have the credentials."
+   },
+   {
+    "w": "He has a strong credential in teaching.",
+    "r": "He has strong credentials in teaching.",
+    "why": "In the sense of qualifications the word is normally plural: credentials."
+   }
+  ],
+  "u": "Credential is a countable noun, and in the sense of qualifications it usually appears in the plural: her teaching credentials, the credentials required. It can mean a diploma, a licence or proof of experience. In computing, login credentials are the username and password. Qualification is the more general word for a course you passed, while credential stresses the proof you can show an employer."
+ },
+ "creditor": {
+  "mis": [
+   {
+    "w": "A creditor is a person who owes money.",
+    "r": "A creditor is a person who is owed money.",
+    "why": "The creditor is the one who is owed money; the one who owes is the debtor."
+   },
+   {
+    "w": "We must repay to the creditor.",
+    "r": "We must repay the creditor.",
+    "why": "Repay takes the person directly as its object, without to."
+   }
+  ],
+  "u": "A creditor is whoever is owed money, whether a bank, a supplier or a friend. It is the opposite of debtor, so keep the two straight when you describe who must pay whom. The word is common in business and law: secured creditors are repaid first when a firm goes bankrupt. It is not a synonym for customer, since a creditor lends rather than buys."
+ },
+ "cyclical": {
+  "mis": [
+   {
+    "w": "The economy is cyclically.",
+    "r": "The economy is cyclical.",
+    "why": "After be you need the adjective cyclical, not the adverb."
+   },
+   {
+    "w": "Housing is a cyclical in the economy.",
+    "r": "Housing is a cyclical industry.",
+    "why": "Cyclical is an adjective and needs a noun after it, or use it after be: Housing is cyclical."
+   }
+  ],
+  "u": "Cyclical describes things that rise and fall in repeating cycles, most often in economics: a cyclical industry such as construction or travel does well in booms and badly in recessions. It is an adjective, so it comes before a noun or after be. It is not the same as seasonal, which follows the calendar year, while a cycle can last several years."
+ },
+ "debenture": {
+  "mis": [
+   {
+    "w": "He bought a debenture shares in the firm.",
+    "r": "He bought debentures in the firm.",
+    "why": "A debenture is a loan, not a share; you hold debentures, not shares."
+   },
+   {
+    "w": "The company issued a debenture for to raise capital.",
+    "r": "The company issued debentures to raise capital.",
+    "why": "Purpose is expressed with to + verb, without for."
+   }
+  ],
+  "u": "A debenture is a long-term loan a company takes from investors and repays with fixed interest. Holders are lenders, not owners, so they have no vote, unlike shareholders. Secured debentures are backed by company assets; unsecured ones rely on the firm's credit. In the US, bond is the everyday word, and debenture often means an unsecured bond specifically."
+ },
+ "debtor": {
+  "mis": [
+   {
+    "w": "The bank is a debtor because we owe it money.",
+    "r": "The bank is a creditor because we owe it money.",
+    "why": "The side that is owed money is the creditor; we are the debtor."
+   },
+   {
+    "w": "He is a debt and cannot pay on time.",
+    "r": "He is a debtor and cannot pay on time.",
+    "why": "Debt is the money owed; the person who owes it is a debtor."
+   }
+  ],
+  "u": "A debtor is a person, company or country that owes money. The word is formal and legal, so in everyday talk you would say someone is in debt or owes money. Do not confuse debtor with debt, which is the amount owed. Phrases like debtor nation describe countries that borrow heavily, and its opposite is creditor."
+ },
+ "decentralize": {
+  "mis": [
+   {
+    "w": "The firm decentralized to regional offices power.",
+    "r": "The firm decentralized power to regional offices.",
+    "why": "Decentralize takes its object directly, and the destination comes after to."
+   },
+   {
+    "w": "The government decided to decentralise from the capital.",
+    "r": "The government decided to decentralize power from the capital.",
+    "why": "Decentralize is transitive and needs an object such as power or services."
+   }
+  ],
+  "u": "To decentralize is to spread control, decisions or services from one central point to several smaller units, such as regional offices or local councils. It is transitive, so say what is being spread: decentralize power, decentralize the system. British writers also write decentralise. Its opposite is centralize, and devolve is similar but suits governments handing power downward."
+ },
+ "depreciate": {
+  "mis": [
+   {
+    "w": "The car depreciated its value fast.",
+    "r": "The car depreciated in value fast.",
+    "why": "In this meaning depreciate is intransitive; value comes after in."
+   },
+   {
+    "w": "Computers depreciate of 30 percent a year.",
+    "r": "Computers depreciate by 30 percent a year.",
+    "why": "The amount of change is introduced by by, not of."
+   }
+  ],
+  "u": "Depreciate means to lose value, usually through age or wear or, for a currency, through market forces. It is mostly intransitive: the car depreciates, the pound depreciated. Accountants also use it transitively to spread an asset's cost over its life. Its opposite is appreciate. Do not mix it with deprecate, which means to criticize or disapprove of something."
+ },
+ "deter": {
+  "mis": [
+   {
+    "w": "The price deterred them to buy it.",
+    "r": "The price deterred them from buying it.",
+    "why": "Deter someone from is followed by an -ing form, never to + verb."
+   },
+   {
+    "w": "Cameras deter from crime.",
+    "r": "Cameras deter crime.",
+    "why": "Deter takes the thing prevented as a direct object, so no from is needed here."
+   }
+  ],
+  "u": "Deter means to make someone decide not to act, usually by fear of the consequences or by difficulty. The pattern is deter somebody from doing something, but you can also deter a thing directly: deter crime, deter attacks. It is stronger and more formal than discourage, and it often suggests a threat or penalty. Note the double r in deterred and deterring."
+ },
+ "digit": {
+  "mis": [
+   {
+    "w": "My phone number has ten digit.",
+    "r": "My phone number has ten digits.",
+    "why": "Digit is countable, so after ten it must be plural."
+   },
+   {
+    "w": "The temperature was in double digit.",
+    "r": "The temperature was in the double digits.",
+    "why": "The expression is usually plural with the: the double digits."
+   }
+  ],
+  "u": "A digit is one single written number from 0 to 9, so 2026 has four digits but is only one number. That is the difference from number, which can be any size. It is countable: a three-digit code, the last digit. Growth in double digits means ten percent or more. Anatomy also uses digit for a finger or toe."
+ },
+ "discretionary": {
+  "mis": [
+   {
+    "w": "The manager has a discretion power to approve it.",
+    "r": "The manager has discretionary power to approve it.",
+    "why": "Discretion is a noun; the adjective that modifies power is discretionary."
+   },
+   {
+    "w": "She earns a lot of discretionary incomes.",
+    "r": "She has a lot of discretionary income.",
+    "why": "In this financial sense income is uncountable and has no plural."
+   }
+  ],
+  "u": "Discretionary describes something decided by a person's own judgement rather than fixed by rules. In personal finance, discretionary income is what remains after essentials like rent and tax, and discretionary spending covers extras such as travel or dining out. Officials also have discretionary powers they may use or not. It is more formal than optional and is used mostly with money and authority."
+ },
+ "dismal": {
+  "mis": [
+   {
+    "w": "The weather was very dismally yesterday.",
+    "r": "The weather was very dismal yesterday.",
+    "why": "After was you need the adjective dismal; dismally is an adverb."
+   },
+   {
+    "w": "The team played dismal in the final.",
+    "r": "The team played dismally in the final.",
+    "why": "To describe how someone played you need the adverb dismally."
+   }
+  ],
+  "u": "Dismal means very bad or depressing, and it is stronger than poor or disappointing. It fits weather, results, news and prospects: a dismal performance, a dismal grey day. The adverb is dismally, as in dismally low sales. The tone is critical and a little dramatic, so it suits commentary more than neutral reports. Bleak is close but suggests no hope at all."
+ },
+ "distortion": {
+  "mis": [
+   {
+    "w": "The report is a distortion for the facts.",
+    "r": "The report is a distortion of the facts.",
+    "why": "Use of after distortion to say what is distorted."
+   },
+   {
+    "w": "The speakers produce a distortion.",
+    "r": "The speakers produce distortion.",
+    "why": "Meaning bad sound quality, distortion is uncountable and takes no article."
+   }
+  ],
+  "u": "Distortion is the change that makes something false, unclear or misshapen. It covers facts (a distortion of the truth), audio and images (signal distortion) and economics (market distortion caused by subsidies). Use of after it for the thing changed. In the sound sense it is uncountable, but a distortion of the truth is countable. The verb is distort, with the stress on the second syllable."
+ },
+ "diversify": {
+  "mis": [
+   {
+    "w": "The company diversified in new markets.",
+    "r": "The company diversified into new markets.",
+    "why": "Diversify takes into for the new area you move toward."
+   },
+   {
+    "w": "We should diversify our portfolio of the stocks.",
+    "r": "We should diversify our portfolio of stocks.",
+    "why": "With a general plural noun after of, no article is needed."
+   }
+  ],
+  "u": "To diversify is to develop a wider range of products, services or investments so you depend less on one thing. It works both with and without an object: the firm diversified into software, or investors diversify their holdings. A related idea is spreading risk, and the common advice is not to put all your eggs in one basket. It is more formal than branch out."
+ },
+ "doubtful": {
+  "mis": [
+   {
+    "w": "I am doubtful to win the game.",
+    "r": "I am doubtful about winning the game.",
+    "why": "Doubtful is followed by about, whether or that, not by to + verb."
+   },
+   {
+    "w": "It is doubt that he will come.",
+    "r": "It is doubtful that he will come.",
+    "why": "Doubt is a noun or verb; the adjective here is doubtful."
+   }
+  ],
+  "u": "Doubtful means unlikely or uncertain. When describing a person, it means they are not convinced: I am doubtful about the plan. When describing a result, it means it probably will not happen: it is doubtful whether he will come. Be careful with the pattern, since doubtful takes about, whether or that, not an infinitive. Dubious is stronger and often suggests something is suspect."
+ },
+ "downside": {
+  "mis": [
+   {
+    "w": "The downside for this plan is the cost.",
+    "r": "The downside of this plan is the cost.",
+    "why": "The usual preposition after downside is of."
+   },
+   {
+    "w": "There are some downside to this plan.",
+    "r": "There are some downsides to this plan.",
+    "why": "In this sense downside is countable, so some needs the plural."
+   }
+  ],
+  "u": "The downside is the negative or less attractive part of an otherwise good situation. It is nearly always used with the: the downside of working from home is isolation. The opposite is upside. In finance, downside risk means the chance of losing money. It is less formal than disadvantage and gentler than drawback, so it fits conversation and reviews well."
+ },
+ "downward": {
+  "mis": [
+   {
+    "w": "We saw a downwards trend in sales.",
+    "r": "We saw a downward trend in sales.",
+    "why": "Before a noun use the adjective form downward; downwards is only an adverb."
+   },
+   {
+    "w": "Prices went downwardly last year.",
+    "r": "Prices went downward last year.",
+    "why": "Downwardly is almost never used; downward or downwards works as the adverb."
+   }
+  ],
+  "u": "Downward as an adverb means towards a lower level or position: prices moved downward, she looked downward. American English prefers downward, while British English often uses downwards for the adverb. As an adjective only downward is used, before a noun: a downward trend. Avoid downwardly, which sounds odd. The simple word down is more natural in casual speech."
+ },
+ "duly": {
+  "mis": [
+   {
+    "w": "The form was duly sign by the manager.",
+    "r": "The form was duly signed by the manager.",
+    "why": "After was, the passive needs the participle signed."
+   },
+   {
+    "w": "We will be duly to pay the fee.",
+    "r": "We will duly pay the fee.",
+    "why": "Duly is an adverb and cannot follow be or take a to-infinitive."
+   }
+  ],
+  "u": "Duly is a formal adverb meaning in the correct or expected way, at the proper time. It appears in legal and official writing: the form was duly signed, the winner was duly announced. It usually goes before the main verb or a participle. It is also used lightly for dry humour, as in duly noted. Do not use it as a general word for on time."
+ },
+ "empowerment": {
+  "mis": [
+   {
+    "w": "The empowerment of women are important.",
+    "r": "The empowerment of women is important.",
+    "why": "Empowerment is singular and uncountable, so it takes is."
+   },
+   {
+    "w": "The program gives empowerment for young people.",
+    "r": "The program gives young people a sense of empowerment.",
+    "why": "Give empowerment is unnatural; say a sense of empowerment, or use the verb empower."
+   }
+  ],
+  "u": "Empowerment is the process of giving people more control over their own lives, work or decisions, or the feeling that results from it. It is uncountable and singular, so it takes a singular verb and no article: women's empowerment, financial empowerment. The verb is empower, as in empower employees to decide. It is common in social policy and management writing, where it sounds positive and a little formal."
+ },
+ "enhancement": {
+  "mis": [
+   {
+    "w": "This is a great enhancement of the old version.",
+    "r": "This is a great enhancement to the old version.",
+    "why": "An enhancement is added to something, so the usual preposition is to."
+   },
+   {
+    "w": "The software has many enhancement.",
+    "r": "The software has many enhancements.",
+    "why": "In this sense enhancement is countable, so many needs the plural."
+   }
+  ],
+  "u": "An enhancement is an improvement that adds quality, value or a feature to something already existing. Software teams ship enhancements alongside bug fixes, and photographers use image enhancement. It is countable when it means a specific upgrade and uncountable when it means the process. Unlike repair, it does not fix a fault; it makes something better than it was. Performance enhancement can be controversial in sport."
+ },
+ "enlarge": {
+  "mis": [
+   {
+    "w": "The picture enlarged when I clicked it.",
+    "r": "The picture got bigger when I clicked it.",
+    "why": "As a verb with an object enlarge needs someone to enlarge it; for a thing growing on its own use get bigger or grow."
+   },
+   {
+    "w": "They enlarged their house for two rooms.",
+    "r": "They enlarged their house by two rooms.",
+    "why": "The amount added is expressed with by, not for."
+   }
+  ],
+  "u": "Enlarge means to make something bigger, such as a photo, a room or a business, and it is mainly transitive: you enlarge an image. It is more formal than make bigger. Note enlarge on is a different expression meaning to say more about a subject. For something growing by itself, use grow or expand. Enlarged can also describe a body part that has swollen, as in an enlarged heart."
+ },
+ "enlargement": {
+  "mis": [
+   {
+    "w": "The enlargement the building will cost much.",
+    "r": "The enlargement of the building will cost a lot.",
+    "why": "Enlargement needs of before the thing that is enlarged."
+   },
+   {
+    "w": "She ordered an enlarge of the photo.",
+    "r": "She ordered an enlargement of the photo.",
+    "why": "Enlarge is a verb; the noun for a bigger copy is enlargement."
+   }
+  ],
+  "u": "Enlargement is the act or result of making something bigger. It is countable for a physical object, such as a poster-sized enlargement of a photograph, and uncountable for the process, such as the enlargement of the EU. In medicine it describes a swollen organ. Expansion is the broader word for growth in size, number or reach, while enlargement leans toward physical size."
+ },
+ "exempt": {
+  "mis": [
+   {
+    "w": "Students are exempt to pay the fee.",
+    "r": "Students are exempt from paying the fee.",
+    "why": "Exempt takes from, followed by a noun or an -ing form."
+   },
+   {
+    "w": "He is exempt of tax.",
+    "r": "He is exempt from tax.",
+    "why": "Exempt takes from, not of."
+   }
+  ],
+  "u": "Exempt describes someone or something that is not required to do or pay what others must, as a result of a rule or special status. The pattern is exempt from + noun or -ing: exempt from tax, exempt from military service. As a verb, exempt takes the same preposition: the law exempts small firms from the rule. Excused sounds lighter and is used for lessons or duties, not tax."
+ },
+ "exert": {
+  "mis": [
+   {
+    "w": "He exerted on his team to win.",
+    "r": "He exerted pressure on his team to win.",
+    "why": "Exert needs an object such as pressure or influence; on introduces who receives it."
+   },
+   {
+    "w": "Don't exert you too much.",
+    "r": "Don't exert yourself too much.",
+    "why": "When the effort comes from the person, exert needs the reflexive pronoun yourself."
+   }
+  ],
+  "u": "Exert means to use power, influence or effort to make something happen. It always has an object: exert pressure, exert influence, exert control. With a reflexive pronoun it means to make a physical or mental effort, often a warning: do not exert yourself. Use on or over for the person or thing affected. It is more formal than use and often suggests a deliberate push."
+ },
+ "expectancy": {
+  "mis": [
+   {
+    "w": "The life expectance in Japan is high.",
+    "r": "Life expectancy in Japan is high.",
+    "why": "The noun is expectancy; expectance is rare and incorrect here."
+   },
+   {
+    "w": "The expectancy of the students was a good result.",
+    "r": "The students' expectation was a good result.",
+    "why": "Expectancy means a state of waiting or a statistic; for what you hope will happen use expectation."
+   }
+  ],
+  "u": "Expectancy mostly appears in the set phrase life expectancy, the average number of years a person is expected to live. It can also mean a feeling of excited waiting: a hush of expectancy filled the hall. It is uncountable and not interchangeable with expectation, which is what you believe or hope will happen. Say life expectancy in Japan is 84, not the expectancy."
+ },
+ "explode": {
+  "mis": [
+   {
+    "w": "The bomb was exploded near the station.",
+    "r": "The bomb exploded near the station.",
+    "why": "Explode is intransitive here, so it is not used in the passive."
+   },
+   {
+    "w": "She exploded of anger.",
+    "r": "She exploded with anger.",
+    "why": "The emotion that causes the outburst follows with."
+   }
+  ],
+  "u": "Explode means to burst violently with a loud noise, as a bomb does, or to increase suddenly and greatly: sales exploded last year. It also describes a sudden show of emotion: she exploded with anger. As a transitive verb it can mean to prove something false, as in explode a myth. The noun is explosion, and detonate is the technical word for setting off a device."
+ },
+ "fiduciary": {
+  "mis": [
+   {
+    "w": "The manager has a fiduciary for the clients.",
+    "r": "The manager has a fiduciary duty to the clients.",
+    "why": "Fiduciary is an adjective and needs a noun such as duty or responsibility."
+   },
+   {
+    "w": "A fiduciary duty is to act in own interest.",
+    "r": "A fiduciary duty is to act in the client's interest.",
+    "why": "Fiduciary duty means acting for the other person's benefit, not your own."
+   }
+  ],
+  "u": "Fiduciary is a legal and financial adjective for a relationship of trust in which one person manages money or property for another. A trustee, a financial adviser or a company director owes a fiduciary duty to act in the other party's best interest, not their own. It is almost always used before duty, responsibility or relationship, and it is rarely heard in everyday speech outside business and law."
+ },
+ "fighter": {
+  "mis": [
+   {
+    "w": "My grandmother was a fighter of her illness.",
+    "r": "My grandmother was a fighter against her illness.",
+    "why": "Fighter takes against (or for) with the cause, not of."
+   },
+   {
+    "w": "He is a fight for justice.",
+    "r": "He is a fighter for justice.",
+    "why": "A person is a fighter; fight is the action or the noun for the contest."
+   }
+  ],
+  "u": "A fighter is someone who fights, such as a boxer or a soldier, but in this sense it means a person who keeps trying and does not give up. Calling someone a fighter is praise: she is a real fighter. It often takes for or against: a fighter for equality. Compounds like freedom fighter and firefighter are common. Do not confuse the person (fighter) with the act or contest (fight)."
+ },
+ "flotation": {
+  "mis": [
+   {
+    "w": "The flotation from the company raised millions.",
+    "r": "The flotation of the company raised millions.",
+    "why": "The company being floated is introduced by of."
+   },
+   {
+    "w": "The firm floatation was a success.",
+    "r": "The firm's flotation was a success.",
+    "why": "The word is spelled flotation, without a second a."
+   }
+  ],
+  "u": "A flotation is the first sale of a company's shares to the public on a stock market, after which the firm becomes publicly listed. The verb is float: the company plans to float next spring. Americans more often say IPO or initial public offering. The spelling is flotation, not floatation, though both appear for the buoyancy sense. It is mainly a business term and is usually countable."
+ },
+ "forecaster": {
+  "mis": [
+   {
+    "w": "Yesterday the forecaster said it will rain.",
+    "r": "Yesterday the forecaster said it would rain.",
+    "why": "Reported speech after a past verb moves the tense back to would."
+   },
+   {
+    "w": "She works as a forecast on TV.",
+    "r": "She works as a forecaster on TV.",
+    "why": "A person is a forecaster; forecast is the prediction itself."
+   }
+  ],
+  "u": "A forecaster is a person who predicts future events, especially the weather or economic trends. Weather forecaster is the common compound, and economic forecasters publish figures for growth and inflation. Do not mix it up with forecast, which is the prediction itself. Forecaster is more neutral than prophet, which suggests mystical knowledge, and more professional than predictor, which can describe anyone or anything."
+ },
+ "foreigner": {
+  "mis": [
+   {
+    "w": "He is a foreign.",
+    "r": "He is a foreigner.",
+    "why": "Foreign is an adjective; the noun for the person is foreigner."
+   },
+   {
+    "w": "There are many foreigner in Hanoi.",
+    "r": "There are many foreigners in Hanoi.",
+    "why": "Many needs a plural noun: foreigners."
+   }
+  ],
+  "u": "A foreigner is a person from another country. It can feel cold or even excluding because it stresses that someone does not belong, so many speakers prefer neutral choices such as visitor, international student or expat, or simply name the nationality. Foreign is the adjective (a foreign language) and the noun is foreigner. Use it carefully, especially when addressing the person directly."
+ },
+ "fraudulent": {
+  "mis": [
+   {
+    "w": "The company was fraud with its accounts.",
+    "r": "The company was fraudulent with its accounts.",
+    "why": "Fraud is a noun; the adjective is fraudulent."
+   },
+   {
+    "w": "He made a fraudulently claim.",
+    "r": "He made a fraudulent claim.",
+    "why": "A noun like claim needs the adjective fraudulent, not the adverb."
+   }
+  ],
+  "u": "Fraudulent describes something dishonest and illegal that is done to cheat people out of money or advantages: a fraudulent claim, a fraudulent website. It is stronger and more legal than dishonest, since it suggests an actual crime. The noun is fraud and the adverb is fraudulently. Fake only means not real, whereas fraudulent includes the intention to deceive for gain."
+ },
+ "frontier": {
+  "mis": [
+   {
+    "w": "Scientists work at the frontier in medicine.",
+    "r": "Scientists work at the frontier of medicine.",
+    "why": "After frontier in this sense, use of to name the field."
+   },
+   {
+    "w": "Scientists push the frontier in the knowledge.",
+    "r": "Scientists push back the frontiers of knowledge.",
+    "why": "The set phrase is frontiers of knowledge, usually plural and without in the."
+   }
+  ],
+  "u": "A frontier is the border between two countries, and in British English it is common for official crossings. It also means the furthest limit of what is known or developed: the frontiers of medicine, push back the frontiers of knowledge. In American history the frontier was the edge of settled land in the West. Border is the more everyday word for the actual line between nations."
+ },
+ "gamble": {
+  "mis": [
+   {
+    "w": "He did a gamble with the money.",
+    "r": "He took a gamble with the money.",
+    "why": "The natural verb with the noun gamble is take, not do."
+   },
+   {
+    "w": "It is a gamble to invest on the startup.",
+    "r": "It is a gamble to invest in the startup.",
+    "why": "Invest is followed by in."
+   }
+  ],
+  "u": "A gamble, as a noun, is a risky action whose result is uncertain, often with something valuable at stake: moving abroad for the job was a big gamble. The usual verb is take: take a gamble. It is not limited to casinos, so you can call a business plan a gamble. The verb gamble on means to bet or depend on something uncertain. A gamble is milder than a reckless risk."
+ },
+ "geographic": {
+  "mis": [
+   {
+    "w": "The geographic is important for trade.",
+    "r": "The geographic location is important for trade.",
+    "why": "Geographic is an adjective and needs a noun after it."
+   },
+   {
+    "w": "She studies geographic at university.",
+    "r": "She studies geography at university.",
+    "why": "The subject is geography; geographic is only the adjective."
+   }
+  ],
+  "u": "Geographic means connected with geography or with the position of places on the Earth: geographic location, geographic area. It is a variant of geographical, and the two usually mean the same. American English leans toward geographic, especially in fixed names like National Geographic, while British writers often prefer geographical. As an adjective it always comes before a noun, never alone."
+ },
+ "geographical": {
+  "mis": [
+   {
+    "w": "The geographical is very varied here.",
+    "r": "The geography is very varied here.",
+    "why": "Geographical is an adjective; the noun for the physical layout is geography."
+   },
+   {
+    "w": "It is a geographically feature of the area.",
+    "r": "It is a geographical feature of the area.",
+    "why": "Before the noun feature you need the adjective geographical."
+   }
+  ],
+  "u": "Geographical means relating to geography, meaning the physical features and the position of places: geographical location, geographical barriers. It is the longer, more common form in British English, while geographic is frequent in American usage. The adverb is geographically, as in geographically isolated. Use the noun geography for the subject or the physical layout, never geographical on its own."
+ },
+ "globally": {
+  "mis": [
+   {
+    "w": "The product is global known.",
+    "r": "The product is globally known.",
+    "why": "To modify the adjective known you need the adverb globally."
+   },
+   {
+    "w": "We sell our goods in globally.",
+    "r": "We sell our goods globally.",
+    "why": "Globally is an adverb and takes no preposition."
+   }
+  ],
+  "u": "Globally is an adverb meaning around the world or in a worldwide way: globally recognised brands, think globally and act locally. It can also mean as a whole, without looking at details: globally speaking, sales are up. It often modifies an adjective or participle (globally competitive, globally connected). Do not add in or to before it. Worldwide and internationally are near equivalents, but globally sounds more modern."
+ },
+ "governmental": {
+  "mis": [
+   {
+    "w": "The governmental is responsible for it.",
+    "r": "The government is responsible for it.",
+    "why": "Governmental is an adjective; the noun for the body is government."
+   },
+   {
+    "w": "She works for a governmentally agency.",
+    "r": "She works for a governmental agency.",
+    "why": "A noun needs the adjective governmental, not the adverb."
+   }
+  ],
+  "u": "Governmental is the adjective for things relating to or run by a government: a governmental agency, governmental policy. Much of the time government can be used as a noun modifier instead (government policy), which is shorter and more natural. Governmental is common in formal and legal writing, and in non-governmental organization (NGO). It describes institutions, not people, so a person is a government official."
+ },
+ "handset": {
+  "mis": [
+   {
+    "w": "I bought a new handset of Samsung.",
+    "r": "I bought a new Samsung handset.",
+    "why": "A brand name comes before handset as a modifier, not after of."
+   },
+   {
+    "w": "The handsets of my phone is broken.",
+    "r": "The handset of my phone is broken.",
+    "why": "A phone has one handset, so singular with is."
+   }
+  ],
+  "u": "A handset is the part of a telephone you hold to your ear and mouth, or, in telecoms, the mobile phone itself: a mobile handset, handset makers. In British English it also means the receiver on a landline. In casual speech people just say phone, and the word handset is mostly used in business, repairs and industry news. Cordless home phones usually have several handsets sharing one base."
+ },
+ "heir": {
+  "mis": [
+   {
+    "w": "He is the heir of the throne.",
+    "r": "He is the heir to the throne.",
+    "why": "Heir is usually followed by to for the thing inherited."
+   },
+   {
+    "w": "She heired a large fortune.",
+    "r": "She inherited a large fortune.",
+    "why": "Heir is a noun; the verb is inherit."
+   }
+  ],
+  "u": "An heir is a person who will receive money, property or a title when someone dies. The h is silent, so it sounds like air. Use to for the thing inherited: heir to the throne, heir to a fortune. The verb is inherit, not heir,. Heir apparent means someone certain to inherit, while a female heir is still called an heir, though heiress exists."
+ },
+ "helicopter": {
+  "mis": [
+   {
+    "w": "We went there with a helicopter.",
+    "r": "We went there by helicopter.",
+    "why": "Transport is expressed with by and no article."
+   },
+   {
+    "w": "The helicopter flew over the sky.",
+    "r": "The helicopter flew across the sky.",
+    "why": "Across fits the movement over an area of sky, and over the sky is unnatural."
+   }
+  ],
+  "u": "A helicopter is an aircraft with large rotating blades on top that lets it rise straight up, hover and land almost anywhere. For transport say by helicopter, with no article. Chopper is a friendly informal word, often used in the news, and copter is a short form mainly in compounds. The plural is helicopters. Pilots fly a helicopter, while passengers ride in one."
+ },
+ "hostility": {
+  "mis": [
+   {
+    "w": "There was hostility against the new rules.",
+    "r": "There was hostility toward the new rules.",
+    "why": "Hostility usually takes toward or towards for the target."
+   },
+   {
+    "w": "The hostilities between the two men was clear.",
+    "r": "The hostility between the two men was clear.",
+    "why": "For personal unfriendliness it is singular and uncountable."
+   }
+  ],
+  "u": "Hostility is unfriendly, aggressive feeling or behaviour toward someone or something. It is uncountable and singular when it describes attitudes: open hostility, hostility between neighbours. The plural hostilities has a separate meaning, acts of war, as in hostilities ended. After hostility use toward or towards. It is stronger than dislike and more formal than anger, and often suggests a lasting attitude."
+ },
+ "hurdle": {
+  "mis": [
+   {
+    "w": "We jumped the hurdle of the funding.",
+    "r": "We cleared the hurdle of funding.",
+    "why": "The usual verbs are clear or overcome a hurdle, not jump."
+   },
+   {
+    "w": "The biggest hurdle for us is the language.",
+    "r": "The biggest hurdle for us is the language barrier.",
+    "why": "When you mean obstacle, keep the word barrier with language for the set phrase."
+   }
+  ],
+  "u": "A hurdle is a problem or obstacle that must be dealt with before you can make progress: the final hurdle was getting a visa. In sport it is a low fence jumped in a race, which is the source of the figure. Typical verbs are clear, overcome and face a hurdle. It is friendlier than barrier, which sounds more permanent, and less formal than impediment."
+ },
+ "hypothetical": {
+  "mis": [
+   {
+    "w": "It is a hypothesis situation.",
+    "r": "It is a hypothetical situation.",
+    "why": "The adjective formed from hypothesis is hypothetical."
+   },
+   {
+    "w": "This is hypothetical but it will happen tomorrow.",
+    "r": "This is hypothetical, so it might never happen.",
+    "why": "Hypothetical means imagined, so it cannot describe a definite future event."
+   }
+  ],
+  "u": "Hypothetical means based on an imagined situation or on a theory rather than on fact: a hypothetical example, a purely hypothetical question. People often use it to say something is not real, as in this is hypothetical, but what would you do? Use hypothetical as an adjective only. The noun is hypothesis and the adverb is hypothetically, as in hypothetically speaking."
+ },
+ "ideological": {
+  "mis": [
+   {
+    "w": "They have ideology differences.",
+    "r": "They have ideological differences.",
+    "why": "Before a noun use the adjective ideological, not the noun ideology."
+   },
+   {
+    "w": "The war was ideologically.",
+    "r": "The war was ideological.",
+    "why": "After be, an adjective is needed; ideologically is an adverb."
+   }
+  ],
+  "u": "Ideological means based on or influenced by a set of political, economic or social beliefs: ideological differences, an ideological battle. It often hints at rigid thinking, so calling a policy ideological can sound critical, as if it ignores facts. The noun is ideology and the adverb is ideologically. It is common in news, politics and academic writing, but unusual in casual talk."
+ },
+ "idle": {
+  "mis": [
+   {
+    "w": "The machines are idled all day.",
+    "r": "The machines are idle all day.",
+    "why": "After be you need the adjective idle; idled is a verb form."
+   },
+   {
+    "w": "The factory stood idly all week.",
+    "r": "The factory stood idle all week.",
+    "why": "After stand, the state is described by the adjective idle; idly is an adverb meaning without purpose."
+   }
+  ],
+  "u": "Idle describes something or someone not working or not being used: idle machines, an idle afternoon. For people, it can mean temporarily without work or, less kindly, lazy. For talk or threats it means empty, with no real purpose or effect: idle gossip, an idle threat. Do not confuse it with the noun idol, which sounds almost the same but refers to a hero or statue."
+ },
+ "impair": {
+  "mis": [
+   {
+    "w": "Alcohol impairs you to drive well.",
+    "r": "Alcohol impairs your ability to drive.",
+    "why": "Impair takes a thing such as ability or judgment, not a to-infinitive."
+   },
+   {
+    "w": "Noise impaired of his hearing.",
+    "r": "Noise impaired his hearing.",
+    "why": "Impair is transitive, so no preposition goes before the object."
+   }
+  ],
+  "u": "To impair is to damage or weaken something so that it works less well: alcohol impairs judgment, injury impaired his vision. It always has an object and is formal, found in medical, legal and safety writing. Use the participle adjective impaired for the result, as in impaired driving or visually impaired. It is milder than destroy and more specific than harm, since it points to reduced ability."
+ },
+ "impairment": {
+  "mis": [
+   {
+    "w": "He has a hearing impair.",
+    "r": "He has a hearing impairment.",
+    "why": "Impair is the verb; the noun is impairment."
+   },
+   {
+    "w": "People with impairments of vision is supported.",
+    "r": "People with visual impairments are supported.",
+    "why": "People is plural so the verb needs are, and the adjective visual is shorter."
+   }
+  ],
+  "u": "Impairment is a reduction in ability, function or value, most often a medical or disability term: visual impairment, cognitive impairment. It is countable when it names a specific condition and uncountable for general damage. In accounting, an impairment is a fall in an asset's value. It is more neutral and formal than handicap, which many people now avoid. The verb is impair."
+ },
+ "importer": {
+  "mis": [
+   {
+    "w": "Vietnam is a big importer from oil.",
+    "r": "Vietnam is a big importer of oil.",
+    "why": "The goods imported follow of."
+   },
+   {
+    "w": "She is an import of electronics.",
+    "r": "She is an importer of electronics.",
+    "why": "The person or firm is an importer; import is the goods or action."
+   }
+  ],
+  "u": "An importer is a person, company or country that brings in goods from another country to sell or use. The goods come after of: importer of oil, a major importer of electronics. Importer is the opposite of exporter. Do not confuse the person with the word import, which is the goods or the act itself. The stress falls on the second syllable in the verb but on the first in the noun import."
+ },
+ "incorporation": {
+  "mis": [
+   {
+    "w": "The incorporate of the company took a week.",
+    "r": "The incorporation of the company took a week.",
+    "why": "Incorporate is the verb; the noun is incorporation."
+   },
+   {
+    "w": "The company was incorporation in 2010.",
+    "r": "The company was incorporated in 2010.",
+    "why": "Incorporation is the noun; the passive uses the participle incorporated."
+   }
+  ],
+  "u": "Incorporation is the legal process of forming a company so that it becomes a separate legal entity from its owners. Documents include the certificate and articles of incorporation, and the country of incorporation is where the company is registered. The word also has a general meaning, the act of including something as part of a whole: the incorporation of new ideas. The verb is incorporate."
+ },
+ "indirectly": {
+  "mis": [
+   {
+    "w": "This is indirectly cause by the new policy.",
+    "r": "This was indirectly caused by the new policy.",
+    "why": "The passive needs the participle caused and was."
+   },
+   {
+    "w": "She told me indirect that she was upset.",
+    "r": "She told me indirectly that she was upset.",
+    "why": "To describe how she told, use the adverb indirectly."
+   }
+  ],
+  "u": "Indirectly is an adverb meaning not directly, through another person, thing or step: the change indirectly affects prices, she criticised him indirectly. It often precedes a participle or verb: indirectly caused, indirectly involved. It is the opposite of directly. Indirectly can sound polite, since an indirect hint avoids saying something bluntly. Do not use the adjective indirect where the adverb is needed."
+ }
+}

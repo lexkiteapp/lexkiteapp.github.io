@@ -1,0 +1,752 @@
+{
+ "organization": {
+  "mis": [
+   {
+    "w": "She works in a international organization.",
+    "r": "She works in an international organization.",
+    "why": "Use an before a vowel sound; international starts with a vowel sound."
+   },
+   {
+    "w": "I am a member in this organization.",
+    "r": "I am a member of this organization.",
+    "why": "The noun member takes of, not in, to name the group."
+   }
+  ],
+  "u": "An organization is a formal group with a shared purpose, such as a charity, a company or a club. It is a countable noun, and in American English it usually takes a singular verb. The noun can also mean the way something is arranged or planned, as in the organization of a schedule, and the verb is organize."
+ },
+ "organize": {
+  "mis": [
+   {
+    "w": "He is very organize.",
+    "r": "He is very organized.",
+    "why": "After be you need the adjective organized, not the base verb."
+   },
+   {
+    "w": "I need to organizing my files.",
+    "r": "I need to organize my files.",
+    "why": "After need to, use the base form of the verb."
+   }
+  ],
+  "u": "Organize means to plan something or put things in order so that they work well. It is transitive, so it needs an object: organize a meeting, organize your desk. The past participle organized is also an adjective for a tidy, efficient person. It is more about structure and order than arrange, which can be a simple, small step."
+ },
+ "orthodontics": {
+  "mis": [
+   {
+    "w": "Orthodontics are expensive in this city.",
+    "r": "Orthodontics is expensive in this city.",
+    "why": "Names of fields ending in -ics, like orthodontics, take a singular verb."
+   },
+   {
+    "w": "She is an orthodontics.",
+    "r": "She is an orthodontist.",
+    "why": "Orthodontics is the field; the person who practises it is an orthodontist."
+   }
+  ],
+  "u": "Orthodontics is the branch of dentistry that straightens teeth and corrects the bite, often with braces or clear aligners. It is uncountable and takes a singular verb, so say orthodontics is, never orthodontics are. The practitioner is an orthodontist. It is narrower than dentistry in general, which also covers fillings, cleaning and extractions."
+ },
+ "ourselves": {
+  "mis": [
+   {
+    "w": "We enjoyed us at the party.",
+    "r": "We enjoyed ourselves at the party.",
+    "why": "When subject and object are the same people, use the reflexive ourselves, not us."
+   },
+   {
+    "w": "We did it by ourself.",
+    "r": "We did it by ourselves.",
+    "why": "The reflexive pronoun for we is always plural: ourselves."
+   }
+  ],
+  "u": "Ourselves is the reflexive form of we. Use it when we are both the doer and the receiver (we taught ourselves), or for emphasis (we built it ourselves). With by it means alone or without help. The form ourself is rare. Do not use it as a subject; say we, not ourselves, at the start of a sentence."
+ },
+ "overwrite": {
+  "mis": [
+   {
+    "w": "I overwrited the old file.",
+    "r": "I overwrote the old file.",
+    "why": "Overwrite is irregular: overwrote in the past, overwritten as a participle."
+   },
+   {
+    "w": "The new data overwrote on the old file.",
+    "r": "The new data overwrote the old file.",
+    "why": "Overwrite is transitive and takes no preposition before its object."
+   }
+  ],
+  "u": "In computing, overwrite means to save new data in the place of old data so the old data is lost. It is irregular: overwrite, overwrote, overwritten. It takes a direct object with no preposition. It is stronger than replace because the earlier content usually cannot be recovered. Software often asks a warning question first, such as Do you want to overwrite this file?"
+ },
+ "owner": {
+  "mis": [
+   {
+    "w": "He is the owner from this shop.",
+    "r": "He is the owner of this shop.",
+    "why": "Use of after owner to show what is owned."
+   },
+   {
+    "w": "She ownered a small shop.",
+    "r": "She owned a small shop.",
+    "why": "Owner is a noun; the verb is own, with the past form owned."
+   }
+  ],
+  "u": "An owner is the person who legally has something, such as a house, a pet or a business. It follows the pattern owner of: the owner of the car. Many compounds exist, like homeowner, shop owner and pet owner. The verb is own, and the noun owner is made by adding -er. Compare it with manager, who runs a place but may not own it."
+ },
+ "oxidizer": {
+  "mis": [
+   {
+    "w": "An oxidizer is a substance who causes oxidation.",
+    "r": "An oxidizer is a substance that causes oxidation.",
+    "why": "Use that or which for things; who is only for people."
+   },
+   {
+    "w": "Oxygen is oxidizer.",
+    "r": "Oxygen is an oxidizer.",
+    "why": "A singular countable noun needs a or an after be."
+   }
+  ],
+  "u": "An oxidizer is a substance that takes electrons from another or gives it oxygen, helping it burn or corrode. In rocketry, fuel and oxidizer are mixed to make thrust. It is a countable technical noun, so say an oxidizer. The words oxidant and oxidizing agent mean almost the same. It is not the same as an oxidant in everyday talk about air pollution."
+ },
+ "paleobiology": {
+  "mis": [
+   {
+    "w": "Paleobiology study fossils as living things.",
+    "r": "Paleobiology studies fossils as living things.",
+    "why": "Paleobiology is an uncountable noun, so the verb is singular."
+   },
+   {
+    "w": "She graduated in paleobiologist.",
+    "r": "She graduated in paleobiology.",
+    "why": "The field is paleobiology; a paleobiologist is the person."
+   }
+  ],
+  "u": "Paleobiology is the study of ancient life as living organisms, looking at how animals and plants grew, behaved and interacted, not just what their fossils look like. It is uncountable and takes a singular verb. The specialist is a paleobiologist. It overlaps with paleontology, but it stresses biology and ecology over the description of fossils."
+ },
+ "paleontologist": {
+  "mis": [
+   {
+    "w": "A paleontologist study fossils.",
+    "r": "A paleontologist studies fossils.",
+    "why": "A singular subject needs the third-person -s on the verb."
+   },
+   {
+    "w": "He is a paleontology.",
+    "r": "He is a paleontologist.",
+    "why": "Paleontology is the science; the scientist is a paleontologist."
+   }
+  ],
+  "u": "A paleontologist is a scientist who studies fossils to learn about life in the distant past, often digging in the field and then analysing finds in a lab. It is countable, and the British spelling is palaeontologist. The related science is paleontology. A paleontologist works with ancient life, while an archaeologist studies human history and objects."
+ },
+ "panhandler": {
+  "mis": [
+   {
+    "w": "A panhandler asked me for a money.",
+    "r": "A panhandler asked me for money.",
+    "why": "Money is uncountable, so it takes no article here."
+   },
+   {
+    "w": "She panhandler near the station every day.",
+    "r": "She panhandles near the station every day.",
+    "why": "Panhandler is the noun; the verb is panhandle."
+   }
+  ],
+  "u": "A panhandler is a person who asks strangers for money in public places. It is mainly American English; British speakers more often say beggar. The verb is panhandle, and the act is panhandling. The word can sound a little informal or even judgmental, so a neutral choice in careful writing may be a person asking for money."
+ },
+ "particular": {
+  "mis": [
+   {
+    "w": "I am very particular in food.",
+    "r": "I am very particular about food.",
+    "why": "The adjective particular takes about when it means fussy."
+   },
+   {
+    "w": "Is there any particularly reason?",
+    "r": "Is there any particular reason?",
+    "why": "A noun needs the adjective particular, not the adverb particularly."
+   }
+  ],
+  "u": "Particular points to one specific thing rather than things in general: this particular road, no particular reason. In particular means especially. When someone is particular about food or tidiness, it means they are hard to please. Do not use the adverb particularly before a noun; use the adjective. It is stronger and more precise than certain."
+ },
+ "pass": {
+  "mis": [
+   {
+    "w": "I hope I will pass in the exam.",
+    "r": "I hope I will pass the exam.",
+    "why": "Pass is transitive here; do not add a preposition before the exam."
+   },
+   {
+    "w": "I have passed the test yesterday.",
+    "r": "I passed the test yesterday.",
+    "why": "With a finished time such as yesterday, use the simple past, not the present perfect."
+   }
+  ],
+  "u": "Pass has two common senses here: to go past or through a place, and to succeed in an exam. It takes a direct object in both: pass the shop, pass the test. Do not add in or by with the exam sense. Its past tense is passed, not past, which is a different word. Pass an exam is the opposite of fail, and has nothing to do with simply taking it."
+ },
+ "passenger": {
+  "mis": [
+   {
+    "w": "The passengers is waiting at the gate.",
+    "r": "The passengers are waiting at the gate.",
+    "why": "A plural subject needs a plural verb."
+   },
+   {
+    "w": "She was a passenger of the bus.",
+    "r": "She was a passenger on the bus.",
+    "why": "Use on for a passenger on a bus, train or plane."
+   }
+  ],
+  "u": "A passenger travels in a vehicle such as a car, bus, train or plane without driving or operating it. Use on for public transport (a passenger on the train) and in for a car. It is more specific than traveler, which can include someone who walks. A commuter travels the same route regularly, and a passenger may travel just once."
+ },
+ "passport": {
+  "mis": [
+   {
+    "w": "I forgot bring my passport.",
+    "r": "I forgot to bring my passport.",
+    "why": "Forget is followed by to + verb when you mean you did not remember to do it."
+   },
+   {
+    "w": "I have to renovate my passport.",
+    "r": "I have to renew my passport.",
+    "why": "Renew means to make valid again; renovate is for buildings."
+   }
+  ],
+  "u": "A passport is an official document that proves who you are and lets you travel between countries. You apply for it, renew it when it expires, and show it at passport control. The visa is a different thing, a permit from the country you enter. Passport is countable: two passports. Many countries ask that it stay valid for months after your trip."
+ },
+ "pattern": {
+  "mis": [
+   {
+    "w": "I noticed a pattern on his behavior.",
+    "r": "I noticed a pattern in his behavior.",
+    "why": "A pattern in something is the usual phrase, not on."
+   },
+   {
+    "w": "These pattern show a trend.",
+    "r": "These patterns show a trend.",
+    "why": "These is plural, so the noun must be plural: patterns."
+   }
+  ],
+  "u": "Pattern covers two ideas: a repeated design, like stripes or flowers on fabric, and a regular way something happens, such as a sleep pattern or a weather pattern. It is countable. Use in for the thing that shows it: a pattern in the data. Pattern of can introduce what repeats. It suggests repetition and order more than design alone does."
+ },
+ "pepper": {
+  "mis": [
+   {
+    "w": "She bought three pepper at the market.",
+    "r": "She bought three peppers at the market.",
+    "why": "When pepper means the vegetable it is countable, so use the plural."
+   },
+   {
+    "w": "Please add a little peppers to the soup.",
+    "r": "Please add a little pepper to the soup.",
+    "why": "The spice is uncountable, so a little goes with the singular."
+   }
+  ],
+  "u": "Pepper names both a hot spice and a vegetable. The spice is uncountable (a little black pepper), while the vegetable is countable (three red peppers). Salt and pepper is a fixed pair in that order. In British English, capsicum is a more technical word for the vegetable. Make clear which sense you mean by adding black, bell or chili."
+ },
+ "perform": {
+  "mis": [
+   {
+    "w": "They performed very good in the final.",
+    "r": "They performed very well in the final.",
+    "why": "Perform is a verb, so use the adverb well, not the adjective good."
+   },
+   {
+    "w": "The actors performance well last night.",
+    "r": "The actors performed well last night.",
+    "why": "Performance is a noun; the verb needs the past form performed."
+   }
+  ],
+  "u": "Perform means to do an action or task, especially one that needs skill: perform surgery, perform an experiment. It also means to entertain an audience by acting, singing or playing music. With no object, it describes how well something works: the engine performs well. It is more formal than do. The noun is performance."
+ },
+ "perfumer": {
+  "mis": [
+   {
+    "w": "She is a perfume who creates scents.",
+    "r": "She is a perfumer who creates scents.",
+    "why": "The person who makes perfume is a perfumer, not perfume."
+   },
+   {
+    "w": "A perfumer make new scents each year.",
+    "r": "A perfumer makes new scents each year.",
+    "why": "A singular subject needs -s on the present-tense verb."
+   }
+  ],
+  "u": "A perfumer is a person who creates perfumes by blending oils and other ingredients, and some also sell them. The job needs a refined sense of smell and years of training. The French loan perfumier is sometimes used for the same job. A perfumer is the creator, whereas a salesperson in a perfume shop only sells ready-made scents."
+ },
+ "perhaps": {
+  "mis": [
+   {
+    "w": "Perhaps is he right.",
+    "r": "Perhaps he is right.",
+    "why": "After perhaps, keep normal word order; do not invert subject and verb."
+   },
+   {
+    "w": "Perhaps we can to meet on Friday.",
+    "r": "Perhaps we can meet on Friday.",
+    "why": "After the modal can, use the base verb without to."
+   }
+  ],
+  "u": "Perhaps is an adverb that shows something is possible but not certain. It often starts a sentence, and then the word order stays normal: Perhaps we should leave. It is a little more formal than maybe and softer than a direct statement, so it works for polite suggestions. Perhaps not and perhaps so work as short answers."
+ },
+ "periodicity": {
+  "mis": [
+   {
+    "w": "The data shows a clear periodic of 24 hours.",
+    "r": "The data shows a clear periodicity of 24 hours.",
+    "why": "Periodic is an adjective; the noun here is periodicity."
+   },
+   {
+    "w": "There is a periodicity from the tides.",
+    "r": "There is a periodicity in the tides.",
+    "why": "Use in to say where a regular repeating pattern appears."
+   }
+  ],
+  "u": "Periodicity is the quality of repeating at regular intervals, such as tides, seasons or signals in a wave. It is a technical, mostly uncountable noun used in science, maths and engineering. Say periodicity of the signal or periodicity in the data. It is more formal than regularity, and it stresses a fixed time gap rather than simple steadiness."
+ },
+ "permission": {
+  "mis": [
+   {
+    "w": "She gave me a permission to leave.",
+    "r": "She gave me permission to leave.",
+    "why": "Permission is uncountable, so it takes no a."
+   },
+   {
+    "w": "I asked his permission for to enter.",
+    "r": "I asked his permission to enter.",
+    "why": "Permission is followed by to + verb, with no for."
+   }
+  ],
+  "u": "Permission is the right to do something that someone allows. It is uncountable: ask for permission, get permission, never a permission. It is followed by to + verb: permission to park. It is more general than consent, which suggests agreeing to something that affects you, and less formal than authorization. The related verb is permit."
+ },
+ "perplex": {
+  "mis": [
+   {
+    "w": "I am perplex by the question.",
+    "r": "I am perplexed by the question.",
+    "why": "After be, use the participle perplexed to describe the feeling."
+   },
+   {
+    "w": "The result perplexed to the scientists.",
+    "r": "The result perplexed the scientists.",
+    "why": "Perplex is transitive; it takes the object directly, with no to."
+   }
+  ],
+  "u": "Perplex means to make someone confused because something is hard to understand. It is a transitive verb, so the thing perplexes the person: the result perplexed the experts. The adjectives are perplexed (the person) and perplexing (the thing). It is more formal and stronger than puzzle, and suggests worry as well as not understanding."
+ },
+ "persecutor": {
+  "mis": [
+   {
+    "w": "He was a persecutor to the Christians.",
+    "r": "He was a persecutor of the Christians.",
+    "why": "The group being harmed follows of after persecutor."
+   },
+   {
+    "w": "The persecuters were punished.",
+    "r": "The persecutors were punished.",
+    "why": "The noun is spelled persecutor, ending in -or."
+   }
+  ],
+  "u": "A persecutor is someone who treats others cruelly and unfairly, especially because of their race, religion or beliefs. It is a formal, strong word found in history and religion. Use it with of: a persecutor of minorities. The verb is persecute and the act is persecution. Do not mix it up with prosecutor, a lawyer who brings a case against someone."
+ },
+ "personality": {
+  "mis": [
+   {
+    "w": "She has a nice personal.",
+    "r": "She has a nice personality.",
+    "why": "Personal is an adjective; the noun for a person's character is personality."
+   },
+   {
+    "w": "My personality is similar with my father's.",
+    "r": "My personality is similar to my father's.",
+    "why": "Similar takes to, not with."
+   }
+  ],
+  "u": "Personality is the set of qualities that make up a person's character: how they usually think, feel and behave. It is countable when you compare people (two different personalities) and also describes a famous person (a TV personality). Say similar to, not similar with. It is broader than temperament, which is the natural, inborn part."
+ },
+ "pharmacokinetics": {
+  "mis": [
+   {
+    "w": "Pharmacokinetics are important in dosing.",
+    "r": "Pharmacokinetics is important in dosing.",
+    "why": "A field name ending in -ics usually takes a singular verb."
+   },
+   {
+    "w": "The pharmacokinetic of this drug is slow.",
+    "r": "The pharmacokinetics of this drug is slow.",
+    "why": "The noun keeps its final -s; pharmacokinetic alone is an adjective."
+   }
+  ],
+  "u": "Pharmacokinetics is the study of how the body absorbs, spreads, breaks down and removes a drug over time. It explains why one dose works for hours and another does not. The word is uncountable and ends in -s even though it takes a singular verb. It differs from pharmacodynamics, which studies what the drug does to the body."
+ },
+ "pharmacological": {
+  "mis": [
+   {
+    "w": "This is a pharmacology effect.",
+    "r": "This is a pharmacological effect.",
+    "why": "Before a noun, use the adjective pharmacological, not the field name."
+   },
+   {
+    "w": "The study looked at pharmacologically treatment.",
+    "r": "The study looked at pharmacological treatment.",
+    "why": "A noun is described by an adjective, not by the adverb pharmacologically."
+   }
+  ],
+  "u": "Pharmacological describes anything connected with drugs and how they affect the body. It often contrasts with non-pharmacological treatment such as exercise or therapy. It appears before nouns like effect, agent and treatment. It is a formal, scientific adjective; in everyday speech people just say drug or medicine. The field is pharmacology and the adverb is pharmacologically."
+ },
+ "phenomenology": {
+  "mis": [
+   {
+    "w": "Phenomenology are a branch of philosophy.",
+    "r": "Phenomenology is a branch of philosophy.",
+    "why": "It is an uncountable noun and needs a singular verb."
+   },
+   {
+    "w": "She is a phenomenology.",
+    "r": "She is a phenomenologist.",
+    "why": "The field is phenomenology; the person is a phenomenologist."
+   }
+  ],
+  "u": "Phenomenology is a philosophy that studies how things appear in conscious experience, starting from what a person lives through instead of from abstract theories. It is closely linked with Husserl, Heidegger and Merleau-Ponty. The noun is uncountable and academic. The adjective is phenomenological, and the specialist a phenomenologist."
+ },
+ "photochemistry": {
+  "mis": [
+   {
+    "w": "Photochemistry deal with light.",
+    "r": "Photochemistry deals with light.",
+    "why": "An uncountable singular subject needs -s on the verb."
+   },
+   {
+    "w": "This is a photochemistry reaction.",
+    "r": "This is a photochemical reaction.",
+    "why": "Before a noun use the adjective photochemical."
+   }
+  ],
+  "u": "Photochemistry is the branch of chemistry that studies reactions started by light, from plant photosynthesis to the damage of ozone and the making of photographs. It is uncountable and takes a singular verb. The adjective is photochemical (a photochemical reaction), and the compound word is written without a hyphen. The light energy itself provides what heat provides in ordinary reactions."
+ },
+ "pit": {
+  "mis": [
+   {
+    "w": "Workers fell on the pit.",
+    "r": "Workers fell into the pit.",
+    "why": "Use into for movement from outside to inside a hole."
+   },
+   {
+    "w": "They dug the pit by a spade.",
+    "r": "They dug the pit with a spade.",
+    "why": "Use with, not by, for the tool you use."
+   }
+  ],
+  "u": "A pit is a large, deep hole in the ground, either dug on purpose, as in a coal pit, or formed naturally. It can also mean the area beside a race track for repairs, as in a pit stop. In British English, pit also means a coal mine. It is wider and rougher than a hole, and it suggests depth or danger."
+ },
+ "plead": {
+  "mis": [
+   {
+    "w": "He pleaded me to help.",
+    "r": "He pleaded with me to help.",
+    "why": "Plead takes with before the person you ask."
+   },
+   {
+    "w": "He pleaded guiltily in court.",
+    "r": "He pleaded guilty in court.",
+    "why": "Plead guilty uses the adjective guilty, not an adverb."
+   }
+  ],
+  "u": "Plead means to ask for something in an urgent, emotional way, or, in law, to say in court whether you are guilty. Say plead with someone for something: she pleaded with him for more time. The past tense is pleaded; pled is used mostly in American English. It is stronger and more emotional than ask, and close to beg."
+ },
+ "pledge": {
+  "mis": [
+   {
+    "w": "The company pledged cutting its emissions.",
+    "r": "The company pledged to cut its emissions.",
+    "why": "Pledge takes to + base verb, not an -ing form."
+   },
+   {
+    "w": "The firm pledged for support to the school.",
+    "r": "The firm pledged support to the school.",
+    "why": "Pledge is transitive; do not put for before the thing promised."
+   }
+  ],
+  "u": "Pledge means to make a serious, often public promise, either to do something or to give money or support. It is followed by to + verb or by a noun: pledge to help, pledge support. It is more formal and stronger than promise because it is a committed statement, often by an organisation or a leader."
+ },
+ "pleurisy": {
+  "mis": [
+   {
+    "w": "He has a pleurisy.",
+    "r": "He has pleurisy.",
+    "why": "Disease names like pleurisy are uncountable and take no a."
+   },
+   {
+    "w": "He suffers pleurisy.",
+    "r": "He suffers from pleurisy.",
+    "why": "Use suffer from before the name of an illness."
+   }
+  ],
+  "u": "Pleurisy is the inflammation of the thin membrane that surrounds the lungs, causing sharp chest pain when you breathe in. It is uncountable, so say has pleurisy, not a pleurisy. It is often a complication of another illness such as pneumonia. Pleuritis is the medical term, and pleurisy is the usual everyday word."
+ },
+ "ploughshare": {
+  "mis": [
+   {
+    "w": "Swords were beaten into ploughshare.",
+    "r": "Swords were beaten into ploughshares.",
+    "why": "Swords is plural, so the result noun must be plural too."
+   },
+   {
+    "w": "The ploughshare cut in the soil.",
+    "r": "The ploughshare cut into the soil.",
+    "why": "Cut into shows the blade entering the ground."
+   }
+  ],
+  "u": "A ploughshare is the cutting blade of a plough, the part that slices the soil. It is spelled plowshare in American English. It is best known from the Bible phrase swords into ploughshares, meaning to turn weapons into tools of peace. Outside farming or this idiom, the word is rare."
+ },
+ "plunge": {
+  "mis": [
+   {
+    "w": "Sales plunged until 30 percent.",
+    "r": "Sales plunged by 30 percent.",
+    "why": "Use by to show the size of a change."
+   },
+   {
+    "w": "Share prices plunge yesterday.",
+    "r": "Share prices plunged yesterday.",
+    "why": "Yesterday needs the past tense plunged."
+   }
+  ],
+  "u": "Plunge means to fall or drop suddenly and steeply, often used for prices, temperatures and sales. It can also mean to dive into water, or to push something quickly into a place. It is stronger than fall or drop. Use by for the amount (plunged by 20%) and to for the final figure. It is regular: plunge, plunged."
+ },
+ "pocket": {
+  "mis": [
+   {
+    "w": "He put his phone on his pocket.",
+    "r": "He put his phone in his pocket.",
+    "why": "Use in for something inside a pocket."
+   },
+   {
+    "w": "She has two pocket in her coat.",
+    "r": "She has two pockets in her coat.",
+    "why": "Two needs a plural noun: pockets."
+   }
+  ],
+  "u": "A pocket is a small bag sewn into clothing for carrying small things such as keys or a phone. Use in for the thing inside (in my pocket) and from or out of to take it away. It is countable. Many fixed phrases exist: pocket money means small sums given to children, and a pocket knife is a small folding knife."
+ },
+ "polyhedral": {
+  "mis": [
+   {
+    "w": "A cube is a polyhedral.",
+    "r": "A cube is a polyhedron.",
+    "why": "Polyhedral is an adjective; the solid itself is a polyhedron."
+   },
+   {
+    "w": "This polyhedron shape has six faces.",
+    "r": "This polyhedral shape has six faces.",
+    "why": "Before a noun use the adjective polyhedral."
+   }
+  ],
+  "u": "Polyhedral describes something shaped like, or relating to, a polyhedron, a solid with many flat faces. It appears in geometry and in games, where polyhedral dice have 4, 8, 12 or 20 sides. It is an adjective only, used before a noun: a polyhedral surface. For the solid itself, use polyhedron."
+ },
+ "polyhedron": {
+  "mis": [
+   {
+    "w": "These polyhedron have flat faces.",
+    "r": "These polyhedra have flat faces.",
+    "why": "These needs a plural; the plural of polyhedron is polyhedra or polyhedrons."
+   },
+   {
+    "w": "The polyhedron have six faces.",
+    "r": "The polyhedron has six faces.",
+    "why": "A singular subject takes has."
+   }
+  ],
+  "u": "A polyhedron is a solid shape with flat faces, straight edges and sharp corners, such as a cube or a pyramid. The plural is polyhedra, though polyhedrons is also accepted. It belongs to maths. Spheres and cylinders are not polyhedra because they have curved surfaces. The adjective is polyhedral."
+ },
+ "populace": {
+  "mis": [
+   {
+    "w": "Many populace were angry.",
+    "r": "Many people were angry.",
+    "why": "Populace is a collective noun and cannot follow many."
+   },
+   {
+    "w": "The populace of the town are 5,000.",
+    "r": "The population of the town is 5,000.",
+    "why": "Use population for a number of people; populace is the people as a group."
+   }
+  ],
+  "u": "Populace means the ordinary people living in a place, especially when you think of them as a group that can be led, influenced or angry. It is a formal collective noun, normally with the. It is not used with numbers: for a figure, say population. In British English it can take a singular or plural verb, though singular is safer."
+ },
+ "possibility": {
+  "mis": [
+   {
+    "w": "There is no possible that he will come.",
+    "r": "There is no possibility that he will come.",
+    "why": "After no, use the noun possibility, not the adjective possible."
+   },
+   {
+    "w": "There is a possibility to win.",
+    "r": "There is a possibility of winning.",
+    "why": "Possibility takes of + -ing, not to + verb."
+   }
+  ],
+  "u": "A possibility is something that may happen or be true. Use of with a noun or -ing, or that with a clause: a possibility of rain, a possibility that he left. It is countable, and the plural describes options: explore all the possibilities. It is weaker than probability, which says how likely it is, and more neutral than chance."
+ },
+ "posterity": {
+  "mis": [
+   {
+    "w": "The photos will be kept for posterior.",
+    "r": "The photos will be kept for posterity.",
+    "why": "Posterior means at the back; the word for future generations is posterity."
+   },
+   {
+    "w": "Posterities will judge us.",
+    "r": "Posterity will judge us.",
+    "why": "Posterity is uncountable and has no plural."
+   }
+  ],
+  "u": "Posterity means all the people who will live after us, especially a person's descendants. It is uncountable and mostly used in fixed phrases: for posterity means so that future people can see it, and preserved for posterity. It is formal and slightly literary. Do not confuse it with prosperity, which means wealth and success."
+ },
+ "postoperative": {
+  "mis": [
+   {
+    "w": "She is in postoperatively recovery.",
+    "r": "She is in postoperative recovery.",
+    "why": "Before a noun use the adjective postoperative, not the adverb."
+   },
+   {
+    "w": "The postoperation pain was severe.",
+    "r": "The postoperative pain was severe.",
+    "why": "Postoperation is not a word; use the adjective postoperative."
+   }
+  ],
+  "u": "Postoperative describes things that happen or are done after a surgical operation: postoperative care, postoperative pain. It is a medical adjective used before a noun, and is often written postoperative or post-operative. Post-op is the short spoken form. It is the opposite of preoperative, which means before surgery."
+ },
+ "power": {
+  "mis": [
+   {
+    "w": "She is very power.",
+    "r": "She is very powerful.",
+    "why": "After very, use the adjective powerful, not the noun power."
+   },
+   {
+    "w": "The storm cut the power of the whole city.",
+    "r": "The storm cut off the power in the whole city.",
+    "why": "Use cut off for stopping supply, and in for the place."
+   }
+  ],
+  "u": "Power has two main meanings here: the electricity that runs homes and machines, and the ability to control people or events. The first is uncountable (a power cut, lose power); the second can follow have or come to: she has the power to decide. It is not a countable word when it means electricity. The adjective is powerful."
+ },
+ "prayer": {
+  "mis": [
+   {
+    "w": "She made a pray before dinner.",
+    "r": "She said a prayer before dinner.",
+    "why": "Pray is the verb; the noun is prayer, and the usual verb with it is say."
+   },
+   {
+    "w": "They made a prayer before eating.",
+    "r": "They said a prayer before eating.",
+    "why": "The collocation is say a prayer, not make a prayer."
+   }
+  ],
+  "u": "A prayer is an act of speaking to God or a god, to give thanks, ask for help or worship. It is countable when it means a specific act (say a prayer) and uncountable in general (in prayer). The verb is pray, and the person who prays is not a prayer."
+ },
+ "precast": {
+  "mis": [
+   {
+    "w": "The beams are precasted in a factory.",
+    "r": "The beams are precast in a factory.",
+    "why": "Precast is irregular: its past participle has no -ed."
+   },
+   {
+    "w": "The bridge is made by precast concrete.",
+    "r": "The bridge is made of precast concrete.",
+    "why": "Use of for the material something is made of."
+   }
+  ],
+  "u": "Precast describes building parts, usually concrete, that are shaped and hardened in a factory or yard before being moved to the building site. Examples are precast panels and beams. It is used before a noun and is often written as one word. It contrasts with cast-in-place, or poured on site. It does not change in the past form."
+ },
+ "precious": {
+  "mis": [
+   {
+    "w": "Time is precious than money.",
+    "r": "Time is more precious than money.",
+    "why": "Precious has three syllables, so the comparative needs more."
+   },
+   {
+    "w": "These stones are precious for me.",
+    "r": "These stones are precious to me.",
+    "why": "Precious takes to for the person who values it."
+   }
+  ],
+  "u": "Precious means very valuable, either in money (precious metals) or in feeling (precious memories). It often goes with to: precious to me. Precious little means almost nothing. It is more emotional than valuable, and softer than priceless. Said in a different tone, it can sound fussy or false."
+ },
+ "predictable": {
+  "mis": [
+   {
+    "w": "The result was predictive.",
+    "r": "The result was predictable.",
+    "why": "Predictive means able to predict; predictable means able to be predicted."
+   },
+   {
+    "w": "The ending is very predictably.",
+    "r": "The ending is very predictable.",
+    "why": "After be, use the adjective predictable."
+   }
+  ],
+  "u": "Predictable describes something that can be known or expected before it happens. It can be positive, as in a predictable schedule, or negative, as in a boring, predictable film. Be careful: predictive means able to predict, while predictable means able to be predicted. Its opposite is unpredictable."
+ },
+ "preservative": {
+  "mis": [
+   {
+    "w": "This juice has no preservation.",
+    "r": "This juice has no preservatives.",
+    "why": "Preservation is the act of preserving; the added substance is a preservative."
+   },
+   {
+    "w": "It contains many preservative.",
+    "r": "It contains many preservatives.",
+    "why": "Many needs a plural noun."
+   }
+  ],
+  "u": "A preservative is a substance added to food, wood or other materials to stop them from going bad. It is countable (several preservatives), though labels say no preservatives. It is usually negative in marketing, so natural and free from preservatives are selling points. The noun for the act is preservation, and the verb is preserve."
+ },
+ "president": {
+  "mis": [
+   {
+    "w": "He became a president of the club.",
+    "r": "He became president of the club.",
+    "why": "No article is used for a unique position after become."
+   },
+   {
+    "w": "She is president in our company.",
+    "r": "She is president of our company.",
+    "why": "Use of, not in, for the organisation someone leads."
+   }
+  ],
+  "u": "A president is the head of a country, company, club or organisation. It takes no article when it is a title with a name or a role after be or become: she became president. With names, it is capitalised: President Lincoln. Use of for the organisation. It sounds higher than manager and, in a company, close to chief executive."
+ },
+ "prevail": {
+  "mis": [
+   {
+    "w": "Justice prevailed to evil.",
+    "r": "Justice prevailed over evil.",
+    "why": "Prevail takes over for what is defeated."
+   },
+   {
+    "w": "The old customs are still prevail.",
+    "r": "The old customs still prevail.",
+    "why": "Prevail is already a verb, so do not add are."
+   }
+  ],
+  "u": "Prevail means to win or be stronger after a struggle (justice prevailed over evil) or to be the most common at a certain time (the view that prevails). It is intransitive, so do not give it a direct object, and it takes over, against or in. It is formal. The adjective prevailing means current or most common."
+ },
+ "printer": {
+  "mis": [
+   {
+    "w": "My printer is print slowly.",
+    "r": "My printer is printing slowly.",
+    "why": "After be, use the -ing form for an action in progress."
+   },
+   {
+    "w": "The printer needs a paper.",
+    "r": "The printer needs paper.",
+    "why": "Paper is uncountable here, so no a."
+   }
+  ],
+  "u": "A printer is a machine connected to a computer that puts text or images on paper. Common types are laser, inkjet and 3D printers. Send the file to the printer, print it on the printer, and the printer runs out of ink. It can also mean a person or company that prints books, but the machine is the main sense for learners."
+ }
+}

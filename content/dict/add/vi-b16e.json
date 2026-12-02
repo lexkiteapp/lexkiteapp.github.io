@@ -1,0 +1,752 @@
+{
+ "extricate": {
+  "mis": [
+   {
+    "w": "He extricated from the trap.",
+    "r": "He extricated himself from the trap.",
+    "why": "Extricate cần có tân ngữ, và khi tự giải thoát cho mình thì tân ngữ là đại từ phản thân."
+   },
+   {
+    "w": "She extricated herself of the contract.",
+    "r": "She extricated herself from the contract.",
+    "why": "Giới từ đi với extricate là from, không phải of."
+   }
+  ],
+  "u": "Extricate nghe trang trọng và gợi ý phải tốn công: bạn giải thoát ai đó hoặc chính mình khỏi thứ đang giữ chặt, như đống đổ nát, một khoản nợ hay cuộc trò chuyện khó xử. Từ này thường đi với đại từ phản thân và from. So với free, nó ngụ ý tình huống rối rắm, khó thoát, còn so với disentangle thì nó dùng cho người nhiều như cho sợi dây."
+ },
+ "fair": {
+  "mis": [
+   {
+    "w": "The teacher is fair with all students.",
+    "r": "The teacher is fair to all students.",
+    "why": "Khi muốn nói đối xử công bằng với ai, fair đi với giới từ to."
+   },
+   {
+    "w": "We need a fairly treatment.",
+    "r": "We need fair treatment.",
+    "why": "Danh từ cần tính từ bổ nghĩa, không phải trạng từ fairly."
+   }
+  ],
+  "u": "Fair mô tả quyết định, mức giá và con người tuân theo quy tắc và đối xử bình đẳng với mọi người. Trong hội thoại nó thường xuất hiện ở mẫu it's not fair that, hoặc cụm that's fair, nghĩa là bạn chấp nhận ý của người kia. Nó thân mật và đời thường hơn impartial, vốn dùng cho thẩm phán và báo cáo, và có thể đứng trước danh từ hoặc sau be."
+ },
+ "faithful": {
+  "mis": [
+   {
+    "w": "He is faithful with his wife.",
+    "r": "He is faithful to his wife.",
+    "why": "Faithful đi với to khi nêu người hoặc lý tưởng mà bạn trung thành."
+   },
+   {
+    "w": "She is a faithfully friend.",
+    "r": "She is a faithful friend.",
+    "why": "Faithfully là trạng từ; danh từ friend cần tính từ faithful."
+   }
+  ],
+  "u": "Faithful mô tả người giữ lòng trung thành trong thời gian dài, thường trong tình yêu, tình bạn hay niềm tin. Từ này thường đi với to: faithful to his wife, faithful to the cause. Chó là những người bạn đồng hành trung thành điển hình. Nó hơi cổ điển và mang tính đạo đức hơn loyal, và cũng có thể nghĩa là chính xác như trong a faithful copy, dù nghĩa đó thuộc mục khác."
+ },
+ "fallible": {
+  "mis": [
+   {
+    "w": "Everyone is infallible, so we all make mistakes.",
+    "r": "Everyone is fallible, so we all make mistakes.",
+    "why": "Infallible nghĩa là không bao giờ sai; từ hợp với việc mắc lỗi là fallible."
+   },
+   {
+    "w": "Fallible is a part of being human.",
+    "r": "Being fallible is part of being human.",
+    "why": "Fallible là tính từ, nên muốn làm chủ ngữ cần being đứng trước hoặc dùng danh từ fallibility."
+   }
+  ],
+  "u": "Fallible là từ trang trọng chỉ con người, trí nhớ hay hệ thống có thể mắc lỗi. Nó hay xuất hiện trong lời thừa nhận nhẹ nhàng như we are all fallible, hoặc trong văn viết về bằng chứng và chuyên môn. Từ trái nghĩa là infallible, mạnh hơn và hiếm hơn nhiều. Nó ít tiêu cực hơn unreliable, vì chỉ nêu một giới hạn chứ không chê chất lượng."
+ },
+ "fashion": {
+  "mis": [
+   {
+    "w": "He is very fashion.",
+    "r": "He is very fashionable.",
+    "why": "Fashion là danh từ; tính từ mang nghĩa hợp thời trang là fashionable."
+   },
+   {
+    "w": "These shoes are in the fashion.",
+    "r": "These shoes are in fashion.",
+    "why": "Thành ngữ in fashion không dùng mạo từ."
+   }
+  ],
+  "u": "Fashion chỉ các kiểu quần áo được ưa chuộng vào một thời điểm, và cả ngành kinh doanh xung quanh nó. Là danh từ không đếm được, nó không cần mạo từ trong cụm in fashion và out of fashion. Một fashion là một kiểu nhất thời, như a fashion for short skirts. Nó rộng hơn style, vốn thuộc về từng người, và bền hơn fad hay craze."
+ },
+ "fate": {
+  "mis": [
+   {
+    "w": "She believes in the fate.",
+    "r": "She believes in fate.",
+    "why": "Fate theo nghĩa chung được dùng không có mạo từ."
+   },
+   {
+    "w": "It was a fatal that we met.",
+    "r": "It was fate that we met.",
+    "why": "Fatal là tính từ nghĩa là gây chết người; danh từ cần dùng ở đây là fate."
+   }
+  ],
+  "u": "Fate là sức mạnh mà một số người tin là quyết định mọi việc, và cũng là điều cuối cùng xảy đến với một người hay vật. Nghĩa này hay mang sắc buồn: the fate of the prisoners. Ở nghĩa thứ hai bạn dùng the fate of cộng danh từ, rất tự nhiên trong tin tức. Nó gần với destiny, nhưng destiny nghe trọng đại và đầy hy vọng, còn fate thường ảm đạm hoặc ngoài tầm kiểm soát."
+ },
+ "fear": {
+  "mis": [
+   {
+    "w": "I have fear of dogs.",
+    "r": "I have a fear of dogs.",
+    "why": "Khi fear chỉ một nỗi sợ cụ thể thì nó đếm được và cần mạo từ."
+   },
+   {
+    "w": "She is fear of spiders.",
+    "r": "She is afraid of spiders.",
+    "why": "Fear là danh từ; để mô tả người cần dùng tính từ afraid."
+   }
+  ],
+  "u": "Fear là cảm giác bạn có khi nhận ra nguy hiểm, có thể không đếm được như trong cry out in fear, hoặc đếm được như a fear of heights. Nó đi với of trước điều bạn sợ. Cụm for fear of nghĩa là để tránh điều gì, như for fear of being late. Terror và dread mạnh hơn nhiều."
+ },
+ "feudalism": {
+  "mis": [
+   {
+    "w": "Feudalism are a system of land and loyalty.",
+    "r": "Feudalism is a system of land and loyalty.",
+    "why": "Feudalism là danh từ không đếm được và đi với động từ số ít."
+   },
+   {
+    "w": "In the feudalism, lords owned the land.",
+    "r": "In feudalism, lords owned the land.",
+    "why": "Feudalism chỉ một hệ thống nói chung nên không dùng mạo từ."
+   }
+  ],
+  "u": "Feudalism chỉ hệ thống thời trung cổ, trong đó lãnh chúa ban đất cho chư hầu để đổi lấy nghĩa vụ quân sự và lòng trung thành. Đây là thuật ngữ lịch sử dùng trong giờ học và văn viết, và có tính từ feudal như trong feudal lords. Đôi khi người ta dùng nghĩa bóng cho bất kỳ hệ thống bất công nào mà vài người quyền lực nắm hết, nhưng cách dùng này mang tính phê phán."
+ },
+ "figure": {
+  "mis": [
+   {
+    "w": "I need the exact figure of sales.",
+    "r": "I need the exact figure for sales.",
+    "why": "Dùng for sau figure để nói con số đó thuộc về cái gì."
+   },
+   {
+    "w": "She has a good figures.",
+    "r": "She has a good figure.",
+    "why": "Sau a, danh từ phải ở số ít: a good figure."
+   }
+  ],
+  "u": "Là danh từ, figure là một con số trong báo cáo, như sales figures hay the unemployment figure, và cũng là dáng người hoặc hình bóng ở xa. Figures thường ở số nhiều khi chỉ dữ liệu. Nó trang trọng hơn number và hay dùng cho tiền bạc, thống kê và số lượng. Figure còn có thể chỉ một nhân vật quan trọng, như a public figure."
+ },
+ "firehouse": {
+  "mis": [
+   {
+    "w": "The firehouse are close to my home.",
+    "r": "The firehouse is close to my home.",
+    "why": "Firehouse ở đây là số ít nên đi với is."
+   },
+   {
+    "w": "The firefighters live in firehouse.",
+    "r": "The firefighters live in the firehouse.",
+    "why": "Danh từ đếm được số ít cần mạo từ hoặc từ hạn định."
+   }
+  ],
+  "u": "Firehouse là tòa nhà chứa xe cứu hỏa và là nơi lính cứu hỏa chờ cuộc gọi. Đây là từ thông dụng trong tiếng Anh Mỹ; tiếng Anh Anh thích fire station hơn, và cả hai đều được hiểu. Vì là một địa điểm, người ta nói at the firehouse hoặc down the street from the firehouse. Từ này hay thấy trong tin về thị trấn nhỏ, nơi firehouse còn tổ chức bữa tối cộng đồng."
+ },
+ "flee": {
+  "mis": [
+   {
+    "w": "They fleed the city before the storm.",
+    "r": "They fled the city before the storm.",
+    "why": "Flee là động từ bất quy tắc: quá khứ và quá khứ phân từ là fled."
+   },
+   {
+    "w": "The thieves flew from the police.",
+    "r": "The thieves fled from the police.",
+    "why": "Flew là quá khứ của fly; quá khứ của flee là fled."
+   }
+  ],
+  "u": "Flee nghĩa là chạy trốn nhanh khỏi nguy hiểm, mạnh và kịch tính hơn leave. Nó có thể có tân ngữ trực tiếp như flee the country, hoặc đi với from như flee from the fire. Các dạng là flee, fled, fled. Từ này phổ biến trong tin về chiến tranh và thảm họa, và trong truyện hình sự, nơi nghi phạm flee the scene."
+ },
+ "fluoresce": {
+  "mis": [
+   {
+    "w": "The mineral fluorescence under UV light.",
+    "r": "The mineral fluoresces under UV light.",
+    "why": "Fluorescence là danh từ; động từ cần dùng là fluoresce, thêm -es sau chủ ngữ số ít."
+   },
+   {
+    "w": "The rock fluoresces to green.",
+    "r": "The rock fluoresces green.",
+    "why": "Fluoresce đi thẳng với màu sắc, không cần giới từ."
+   }
+  ],
+  "u": "Fluoresce là động từ khoa học: một chất fluoresce khi hấp thụ ánh sáng hoặc bức xạ rồi lập tức phát ra ánh sáng màu khác, thường thấy dưới đèn cực tím. Nó thường không có tân ngữ và đi sau là màu sắc hoặc under cùng nguồn sáng. Khác với glow, nó tắt gần như ngay khi nguồn sáng bị tắt."
+ },
+ "forehead": {
+  "mis": [
+   {
+    "w": "She kissed him in the forehead.",
+    "r": "She kissed him on the forehead.",
+    "why": "Với bề mặt cơ thể như forehead, cheek, hand, dùng giới từ on."
+   },
+   {
+    "w": "My forehead are hot.",
+    "r": "My forehead is hot.",
+    "why": "Forehead ở đây là số ít nên động từ là is."
+   }
+  ],
+  "u": "Forehead là phần phẳng của khuôn mặt nằm giữa lông mày và chân tóc. Người ta lau nó khi đổ mồ hôi, đặt tay lên để kiểm tra sốt, và nhăn nó khi lo lắng. Brow mang sắc thái văn chương hơn và có thể gồm cả lông mày. Cách đọc thường gặp trong tiếng Anh Mỹ là FOR-hed, dù FOR-id cũng tồn tại."
+ },
+ "foreign": {
+  "mis": [
+   {
+    "w": "She speaks three foreigns languages.",
+    "r": "She speaks three foreign languages.",
+    "why": "Tính từ trong tiếng Anh không thêm -s số nhiều."
+   },
+   {
+    "w": "He is a foreign from Spain.",
+    "r": "He is a foreigner from Spain.",
+    "why": "Foreign là tính từ; người nước ngoài là foreigner."
+   }
+  ],
+  "u": "Foreign mô tả những thứ thuộc về hoặc đến từ nước khác: a foreign language, foreign policy, foreign investors. Với đồ vật và tổ chức thì nó trung tính, nhưng với con người đôi khi nghe lạnh lùng nên nhiều người thích from abroad hoặc international hơn. Nó cũng có thể nghĩa là xa lạ, như a feeling foreign to him."
+ },
+ "foreleg": {
+  "mis": [
+   {
+    "w": "The man broke his foreleg.",
+    "r": "The man broke his leg.",
+    "why": "Foreleg dùng cho động vật bốn chân; con người có leg và arm."
+   },
+   {
+    "w": "The horse hurt on its foreleg.",
+    "r": "The horse hurt its foreleg.",
+    "why": "Hurt đi thẳng với tân ngữ, không cần on."
+   }
+  ],
+  "u": "Foreleg là một trong hai chân trước của động vật đi bằng bốn chân, như ngựa, chó hay bò. Nó đối lập với hind leg, và từ ghép được viết liền. Bạn sẽ gặp nó trong ngữ cảnh thú y và cưỡi ngựa, ví dụ khi mô tả chấn thương. Với con người dùng arm; với côn trùng và nhện dùng front leg."
+ },
+ "forest": {
+  "mis": [
+   {
+    "w": "We walked in forest all morning.",
+    "r": "We walked in the forest all morning.",
+    "why": "Một khu rừng cụ thể, đã biết thì dùng mạo từ the."
+   },
+   {
+    "w": "She lives near of a forest.",
+    "r": "She lives near a forest.",
+    "why": "Near tự nó đã là giới từ và không đi với of."
+   }
+  ],
+  "u": "Forest là khu vực rộng phủ chủ yếu bởi cây, lớn và hoang dã hơn woods hay a wood. Người ta nói in the forest, deep in the forest hoặc a forest of tall pines. Rừng thường được bàn trong tin môi trường, chẳng hạn khi nói về nạn phá rừng hay cháy rừng. Từ này cũng dùng nghĩa bóng, như a forest of cranes trên đường chân trời."
+ },
+ "forward": {
+  "mis": [
+   {
+    "w": "I look forward to meet you.",
+    "r": "I look forward to meeting you.",
+    "why": "Trong look forward to, to là giới từ nên động từ theo sau thêm -ing."
+   },
+   {
+    "w": "The car went forward of the truck.",
+    "r": "The car went ahead of the truck.",
+    "why": "Forward không đi với of; dùng ahead of để chỉ vị trí phía trước."
+   }
+  ],
+  "u": "Là trạng từ, forward nghĩa là về phía trước hoặc về tương lai: step forward, move forward with the plan. Trong tiếng Anh Anh, forwards cũng phổ biến cho hướng di chuyển vật lý, còn tiếng Anh Mỹ thích forward hơn. Nó kết hợp trong các cụm cố định như look forward to và put forward an idea. Từ trái nghĩa là back hoặc backward."
+ },
+ "fossilization": {
+  "mis": [
+   {
+    "w": "Fossilization are a slow process.",
+    "r": "Fossilization is a slow process.",
+    "why": "Fossilization là danh từ không đếm được và đi với động từ số ít."
+   },
+   {
+    "w": "Fossilize of bones takes a long time.",
+    "r": "Fossilization of bones takes a long time.",
+    "why": "Ở vị trí chủ ngữ cần danh từ fossilization; fossilize là động từ."
+   }
+  ],
+  "u": "Fossilization là quá trình chậm khiến xác của thực vật hay động vật hóa thành hóa thạch giống đá, thường sau khi bị vùi trong bùn hoặc cát. Nó cần điều kiện phù hợp nên hầu hết sinh vật không bao giờ hóa thạch. Từ này chủ yếu mang tính khoa học và không đếm được. Petrification là thuật ngữ gần nghĩa, nhưng tập trung vào gỗ hay mô biến thành đá."
+ },
+ "fossilize": {
+  "mis": [
+   {
+    "w": "The shell fossilized itself in the mud.",
+    "r": "The shell fossilized in the mud.",
+    "why": "Fossilize không dùng đại từ phản thân khi vật tự biến đổi."
+   },
+   {
+    "w": "The bones are fossilize after millions of years.",
+    "r": "The bones are fossilized after millions of years.",
+    "why": "Dùng quá khứ phân từ fossilized sau are để tạo câu bị động."
+   }
+  ],
+  "u": "Fossilize có thể dùng chủ động như bones fossilize slowly, hoặc bị động như the footprints were fossilized in mud. Phân từ fossilized thường làm tính từ: fossilized remains. Chỉ một phần rất nhỏ sinh vật từng trở thành hóa thạch. Nghĩa bóng chỉ ý tưởng không bao giờ thay đổi, nhưng khi học sinh học hãy giữ nghĩa đen."
+ },
+ "frivolity": {
+  "mis": [
+   {
+    "w": "Don't be frivolity.",
+    "r": "Don't be frivolous.",
+    "why": "Frivolity là danh từ; sau be cần tính từ frivolous."
+   },
+   {
+    "w": "She was criticized for her frivolous.",
+    "r": "She was criticized for her frivolity.",
+    "why": "Sau her cần danh từ, và danh từ đó là frivolity."
+   }
+  ],
+  "u": "Frivolity là tính chất ngớ ngẩn hoặc không nghiêm túc khi hoàn cảnh đòi hỏi sự nghiêm túc. Nó có thể hơi tiêu cực, như khi báo cáo chê sự phù phiếm của chi tiêu, hoặc nhẹ nhàng tích cực, như a moment of frivolity ở bữa tiệc. Từ này trang trọng và chủ yếu không đếm được. Levity gần nghĩa nhưng dùng cho sự hài hước làm dịu khoảnh khắc căng thẳng."
+ },
+ "fur": {
+  "mis": [
+   {
+    "w": "The cat has a soft furs.",
+    "r": "The cat has soft fur.",
+    "why": "Fur là danh từ không đếm được nên không có số nhiều và không dùng a."
+   },
+   {
+    "w": "The dog's fur are wet.",
+    "r": "The dog's fur is wet.",
+    "why": "Vì fur không đếm được nên đi với động từ số ít."
+   }
+  ],
+  "u": "Fur là lớp lông mềm, dày bao phủ nhiều loài thú như mèo, thỏ và gấu. Nó không đếm được: nói a lot of fur chứ không nói many furs, trừ nghĩa thương mại là da thú. Fur còn là chất liệu làm áo khoác. Hair là từ chung và dùng cho người, còn fur gợi lớp lông dày của động vật."
+ },
+ "furniture": {
+  "mis": [
+   {
+    "w": "We need three furnitures for the room.",
+    "r": "We need three pieces of furniture for the room.",
+    "why": "Furniture không đếm được nên đếm bằng piece of."
+   },
+   {
+    "w": "The furniture are very expensive.",
+    "r": "The furniture is very expensive.",
+    "why": "Furniture đi với động từ số ít."
+   }
+  ],
+  "u": "Furniture là danh từ không đếm được chỉ đồ vật di chuyển được như bàn, ghế, giường. Không bao giờ thêm -s; để đếm dùng a piece of furniture hoặc an item of furniture, và dùng động từ số ít. Furnishings rộng hơn và gồm cả rèm cửa, thảm. Động từ liên quan là furnish, và căn phòng có thể furnished hoặc unfurnished."
+ },
+ "furtively": {
+  "mis": [
+   {
+    "w": "He looked furtive around the room.",
+    "r": "He looked furtively around the room.",
+    "why": "Động từ looked cần trạng từ furtively để mô tả cách nhìn."
+   },
+   {
+    "w": "He furtively glanced to his watch.",
+    "r": "He furtively glanced at his watch.",
+    "why": "Glance đi với at, không phải to, trước vật bạn liếc nhìn."
+   }
+  ],
+  "u": "Furtively mô tả hành động làm lặng lẽ, cẩn thận để không ai để ý, thường vì hơi sai trái hoặc ngượng ngùng. Nó hợp với những cử động nhỏ như liếc nhìn, lẻn đi hoặc kiểm tra điện thoại. Nó gợi vẻ có lỗi hoặc lo lắng, khác với secretly chỉ nói rằng điều gì đó được giấu. Từ này chủ yếu mang tính văn chương và hay gặp trong truyện."
+ },
+ "futility": {
+  "mis": [
+   {
+    "w": "He felt a futile.",
+    "r": "He felt a sense of futility.",
+    "why": "Futile là tính từ; danh từ hợp sau a là futility, thường trong a sense of futility."
+   },
+   {
+    "w": "I saw the futility to argue.",
+    "r": "I saw the futility of arguing.",
+    "why": "Danh từ futility đi với of và dạng -ing."
+   }
+  ],
+  "u": "Futility là tính chất vô ích vì mọi việc bạn làm đều không thể thành công. Đây là danh từ trang trọng, hay gặp trong cụm như the futility of war hoặc a sense of futility, và thường theo sau là of cộng dạng -ing. Tính từ liên quan là futile. Nó mạnh hơn uselessness, vì gợi công sức bị lãng phí từ trước."
+ },
+ "gametophyte": {
+  "mis": [
+   {
+    "w": "The gametophyte are haploid.",
+    "r": "The gametophyte is haploid.",
+    "why": "Gametophyte là số ít nên động từ là is."
+   },
+   {
+    "w": "The gametophyte produces spores.",
+    "r": "The gametophyte produces gametes.",
+    "why": "Bào tử đến từ thể bào tử; thể giao tử tạo ra giao tử."
+   }
+  ],
+  "u": "Gametophyte là giai đoạn trong vòng đời của thực vật có một nửa số nhiễm sắc thể thông thường và tạo ra giao tử, tức tế bào trứng hoặc tinh trùng. Nó mọc từ bào tử và xen kẽ với thể bào tử. Ở rêu, nó là cây xanh có lá mà bạn nhìn thấy, còn ở thực vật có hoa thì rất nhỏ và nằm ẩn trong hoa."
+ },
+ "geneticist": {
+  "mis": [
+   {
+    "w": "She is a genetic who studies DNA.",
+    "r": "She is a geneticist who studies DNA.",
+    "why": "Genetic là tính từ; người làm nghề này là geneticist."
+   },
+   {
+    "w": "The geneticist study genes.",
+    "r": "The geneticist studies genes.",
+    "why": "Chủ ngữ số ít cần động từ có đuôi -s."
+   }
+  ],
+  "u": "Geneticist là nhà khoa học nghiên cứu gen, di truyền và cách các đặc điểm truyền từ cha mẹ sang con. Từ này được tạo từ genetics cộng đuôi -ist, giống biologist. Bạn có thể chỉ rõ lĩnh vực: a medical geneticist, a plant geneticist. Đây là chức danh nghề nghiệp, nên dùng mạo từ: she works as a geneticist."
+ },
+ "geographer": {
+  "mis": [
+   {
+    "w": "She works as geographer.",
+    "r": "She works as a geographer.",
+    "why": "Chức danh nghề là danh từ đếm được số ít nên cần mạo từ a."
+   },
+   {
+    "w": "She is a geography who studies rivers.",
+    "r": "She is a geographer who studies rivers.",
+    "why": "Geography là môn học; người làm nghề là geographer."
+   }
+  ],
+  "u": "Geographer là người nghiên cứu bề mặt Trái Đất, gồm địa hình, khí hậu, dân cư và cách con người sử dụng không gian. Lĩnh vực chia thành địa lý tự nhiên, nói về thiên nhiên, và địa lý nhân văn, nói về xã hội. Đây là chức danh nghề nên cần mạo từ. Đừng nhầm với cartographer là người làm bản đồ; nhiều geographer dùng bản đồ nhưng không vẽ chúng."
+ },
+ "geopolitics": {
+  "mis": [
+   {
+    "w": "Geopolitics are complicated.",
+    "r": "Geopolitics is complicated.",
+    "why": "Tên các lĩnh vực tận cùng -ics như geopolitics dùng động từ số ít."
+   },
+   {
+    "w": "He is interested in the geopolitic.",
+    "r": "He is interested in geopolitics.",
+    "why": "Từ này luôn tận cùng -s và ở đây không cần mạo từ."
+   }
+  ],
+  "u": "Geopolitics là cách địa lý, tài nguyên và vị trí định hình quyền lực và quan hệ giữa các quốc gia. Đây vừa là môn học vừa là từ dùng thoáng trong bình luận tin tức, như the geopolitics of oil hay Pacific geopolitics. Dù tận cùng -s, nó đi với động từ số ít. Tính từ là geopolitical, như a geopolitical rivalry."
+ },
+ "geothermal": {
+  "mis": [
+   {
+    "w": "Iceland uses geothermal for heating.",
+    "r": "Iceland uses geothermal energy for heating.",
+    "why": "Geothermal là tính từ nên cần danh từ như energy."
+   },
+   {
+    "w": "We use geothermally energy at home.",
+    "r": "We use geothermal energy at home.",
+    "why": "Danh từ được bổ nghĩa bằng tính từ, không phải trạng từ geothermally."
+   }
+  ],
+  "u": "Geothermal mô tả nhiệt đến từ sâu trong lòng đất, hoặc những thứ sử dụng nhiệt đó. Bạn sẽ thấy nó trước các danh từ như energy, power, plant, spring và gradient. Nó chỉ là tính từ nên không đứng một mình như danh từ. Những nước có núi lửa như Iceland dựa nhiều vào geothermal energy để sưởi ấm và phát điện."
+ },
+ "god": {
+  "mis": [
+   {
+    "w": "In myths there are many god.",
+    "r": "In myths there are many gods.",
+    "why": "Many cần danh từ số nhiều nên thêm -s."
+   },
+   {
+    "w": "People pray at God.",
+    "r": "People pray to God.",
+    "why": "Pray đi với to khi hướng lời cầu đến một vị thần."
+   }
+  ],
+  "u": "God viết hoa G chỉ đấng tối cao duy nhất trong các tôn giáo nhất thần, còn a god viết thường là một trong nhiều vị thần, như trong thần thoại Hy Lạp. God viết hoa không cần mạo từ. Dạng nữ là goddess. Các cụm thông tục như thank God và for God's sake rất phổ biến nhưng có thể làm người theo đạo phật ý."
+ },
+ "goddess": {
+  "mis": [
+   {
+    "w": "She is a female god.",
+    "r": "She is a goddess.",
+    "why": "Tiếng Anh đã có từ riêng cho thần nữ là goddess."
+   },
+   {
+    "w": "Athena is the goddess from war.",
+    "r": "Athena is the goddess of war.",
+    "why": "Dùng of để nói vị thần cai quản lĩnh vực nào."
+   }
+  ],
+  "u": "Goddess là vị thần nữ được thờ trong thần thoại hoặc tôn giáo, như Athena hay Isis. Nó thường đi với of cộng lĩnh vực nàng cai quản: the goddess of the harvest. Trong lời nói thân mật, gọi một phụ nữ là goddess là lời khen cao về nhan sắc hay tài năng, dù có thể nghe cường điệu. Từ tương ứng giống đực là god."
+ },
+ "gorgeous": {
+  "mis": [
+   {
+    "w": "You look very gorgeous.",
+    "r": "You look absolutely gorgeous.",
+    "why": "Gorgeous vốn đã là từ mạnh nên đi với absolutely hoặc really hơn là very."
+   },
+   {
+    "w": "She wore a gorgeously dress.",
+    "r": "She wore a gorgeous dress.",
+    "why": "Danh từ cần tính từ, không phải trạng từ gorgeously."
+   }
+  ],
+  "u": "Gorgeous là từ đầy hứng khởi để chỉ người hay vật rất đẹp hoặc dễ chịu, từ hoàng hôn, bánh ngọt đến con người. Nó mạnh hơn pretty, và là tính từ cực độ nên đi với absolutely hoặc simply, không đi với very. Bạn bè hay dùng như lời khen thân mật, còn trong văn viết trang trọng thì stunning hoặc striking nghe chừng mực hơn."
+ },
+ "government": {
+  "mis": [
+   {
+    "w": "The goverment raised taxes.",
+    "r": "The government raised taxes.",
+    "why": "Government hay bị viết sai; nhớ có chữ n trước m."
+   },
+   {
+    "w": "She works at the government.",
+    "r": "She works for the government.",
+    "why": "Bạn work for một chính phủ hoặc người sử dụng lao động, không dùng at."
+   }
+  ],
+  "u": "Government là nhóm người điều hành một quốc gia, bang hay thành phố, và cũng là hệ thống hoặc hoạt động cai trị. Khi chỉ cơ quan cầm quyền hiện tại, nhiều người viết the government không viết hoa. Trong tiếng Anh Anh nó có thể đi với động từ số nhiều, nhưng động từ số ít luôn an toàn. Regime gợi lối cai trị khắc nghiệt hoặc phi dân chủ."
+ },
+ "grass": {
+  "mis": [
+   {
+    "w": "We sat on the grasses.",
+    "r": "We sat on the grass.",
+    "why": "Ở nghĩa này grass không đếm được và không có số nhiều."
+   },
+   {
+    "w": "Keep out the grass.",
+    "r": "Keep off the grass.",
+    "why": "Biển báo dùng off the grass, nghĩa là đừng đi lên đó."
+   }
+  ],
+  "u": "Grass là loài cây xanh phủ bãi cỏ, cánh đồng và công viên. Nó không đếm được nên nói some grass hoặc a blade of grass, và dạng số nhiều grasses chỉ dùng cho các loài khác nhau. Hành động thường gặp là cut, mow hoặc water the grass. Lawn là phần cỏ được chăm sóc quanh nhà, còn grass là chính loài cây đó."
+ },
+ "grave": {
+  "mis": [
+   {
+    "w": "Many people were buried in a mass graves.",
+    "r": "Many people were buried in a mass grave.",
+    "why": "Sau a dùng danh từ số ít grave."
+   },
+   {
+    "w": "She laid flowers in the grave.",
+    "r": "She laid flowers on the grave.",
+    "why": "Hoa đặt phía trên mặt đất thì ở on the grave, không phải in."
+   }
+  ],
+  "u": "Grave là hố hoặc nơi trong lòng đất chôn người đã mất, thường có bia đánh dấu. Người ta visit a grave, đặt hoa lên đó và đứng bên graveside. Mass grave chứa nhiều thi thể, xuất hiện trong tin về tội ác chiến tranh. Tomb công phu hơn, thường là công trình xây dựng chứ không chỉ là hố trong đất."
+ },
+ "grip": {
+  "mis": [
+   {
+    "w": "He gripped to the rope.",
+    "r": "He gripped the rope.",
+    "why": "Grip là ngoại động từ và đi thẳng với tân ngữ, không có to."
+   },
+   {
+    "w": "She gripped her bag strong.",
+    "r": "She gripped her bag tightly.",
+    "why": "Động từ cần trạng từ tightly, không phải tính từ strong."
+   }
+  ],
+  "u": "Grip nghĩa là nắm thật chặt vật gì bằng tay, như grip the steering wheel. Nó còn dùng nghĩa bóng: nỗi sợ có thể grip cả thành phố, và một câu chuyện có thể grip bạn, nghĩa là giữ trọn sự chú ý. Động từ này có tân ngữ trực tiếp và không dùng giới từ. Grasp gần nghĩa nhưng gợi việc vươn ra và nắm lấy, còn clutch gợi việc bám chặt vì cần."
+ },
+ "guilt": {
+  "mis": [
+   {
+    "w": "He felt very guilt.",
+    "r": "He felt very guilty.",
+    "why": "Sau feel, tính từ guilty mô tả người; guilt là danh từ."
+   },
+   {
+    "w": "The judge proved his guilty.",
+    "r": "The judge proved his guilt.",
+    "why": "Sau his cần danh từ nên dùng guilt."
+   }
+  ],
+  "u": "Guilt có hai cách dùng chính: sự thật pháp lý là đã vi phạm luật, như the jury decided on his guilt, và cảm giác khó chịu sau khi làm sai, như a sense of guilt. Ở cả hai nghĩa nó đều không đếm được. Tính từ liên quan là guilty, dùng sau feel hoặc be. Blame chỉ ra ai chịu trách nhiệm, còn guilt là trạng thái hay cảm giác."
+ },
+ "gusher": {
+  "mis": [
+   {
+    "w": "The gushers produces a lot of oil.",
+    "r": "The gusher produces a lot of oil.",
+    "why": "Chủ ngữ số ít cần động từ số ít nên dùng danh từ số ít."
+   },
+   {
+    "w": "He drilled a gush and struck oil.",
+    "r": "He drilled a gusher and struck oil.",
+    "why": "Danh từ chỉ giếng dầu phun mạnh là gusher, không phải gush."
+   }
+  ],
+  "u": "Gusher là giếng dầu có dầu chảy ra thành dòng lớn, nhanh nhờ áp suất tự nhiên, không cần bơm. Những gusher đầu tiên ở Texas khiến nhiều người giàu lên, nhưng cũng nguy hiểm và lãng phí cho đến khi các đội khoan học cách bịt chúng lại. Từ này bắt nguồn từ động từ gush. Đây là thuật ngữ chuyên ngành dầu khí và tin tức xưa."
+ },
+ "gynecology": {
+  "mis": [
+   {
+    "w": "She is a gynecology.",
+    "r": "She is a gynecologist.",
+    "why": "Gynecology là lĩnh vực; bác sĩ là gynecologist."
+   },
+   {
+    "w": "The department of ginecology is on floor two.",
+    "r": "The department of gynecology is on floor two.",
+    "why": "Gynecology viết với chữ y, từ gốc Hy Lạp gyne."
+   }
+  ],
+  "u": "Gynecology là ngành y học về sức khỏe phụ nữ, đặc biệt là hệ sinh sản. Nó thường đi cùng obstetrics, ngành về thai sản và sinh nở, trong cụm obstetrics and gynecology. Tiếng Anh Anh viết là gynaecology. Bác sĩ là gynecologist, và tên ngành không đếm được nên đi với động từ số ít."
+ },
+ "habit": {
+  "mis": [
+   {
+    "w": "She has habit of waking up early.",
+    "r": "She has a habit of waking up early.",
+    "why": "Danh từ đếm được số ít habit cần mạo từ a."
+   },
+   {
+    "w": "I habit drinking tea every morning.",
+    "r": "I have a habit of drinking tea every morning.",
+    "why": "Habit là danh từ, không phải động từ, nên cần have a habit of."
+   }
+  ],
+  "u": "Habit là việc bạn làm đều đặn, thường không cần nghĩ, như cắn móng tay hay đọc sách trước khi ngủ. Các mẫu thường gặp là the habit of doing something, get into the habit of và break a habit. Habit có thể tốt hoặc xấu. Nó mang tính cá nhân hơn custom, vốn thuộc về một nhóm, và ít có kế hoạch hơn routine."
+ },
+ "hallucinatory": {
+  "mis": [
+   {
+    "w": "The drug caused hallucinatory.",
+    "r": "The drug caused hallucinations.",
+    "why": "Hallucinatory là tính từ; danh từ cần sau caused là hallucinations."
+   },
+   {
+    "w": "They sold hallucination drugs.",
+    "r": "They sold hallucinatory drugs.",
+    "why": "Tính từ hallucinatory mô tả loại thuốc, không phải danh từ hallucination."
+   }
+  ],
+  "u": "Hallucinatory là tính từ chỉ thứ gây ra, giống hoặc liên quan đến ảo giác, tức thấy hoặc nghe những thứ không có thật. Nó phổ biến nhất trong văn y học, khoa học và văn chương: hallucinatory effects, a hallucinatory state. Nó cũng mô tả cảnh không thực, như mơ trong nghệ thuật hay phim. Hallucinogenic hẹp hơn và thường nói về các chất."
+ },
+ "handover": {
+  "mis": [
+   {
+    "w": "The hand over of power was peaceful.",
+    "r": "The handover of power was peaceful.",
+    "why": "Khi là danh từ, từ này viết liền; hai từ là cụm động từ."
+   },
+   {
+    "w": "They will handover the keys tomorrow.",
+    "r": "They will hand over the keys tomorrow.",
+    "why": "Cụm động từ hand over gồm hai từ."
+   }
+  ],
+  "u": "Handover là danh từ chỉ khoảnh khắc hoặc quá trình trao quyền kiểm soát, trách nhiệm hay tài sản cho người khác, như the handover of power hay handover ca trực ở bệnh viện. Là danh từ nó viết liền, còn động từ gồm hai từ, hand over. Nó thường đi với of hoặc to. Transition là giai đoạn thay đổi dài hơn, còn handover nhấn mạnh hành động trao tay."
+ },
+ "happenstance": {
+  "mis": [
+   {
+    "w": "We met by the happenstance.",
+    "r": "We met by happenstance.",
+    "why": "Trong by happenstance không có mạo từ."
+   },
+   {
+    "w": "We meet happenstance at the shop.",
+    "r": "We met by happenstance at the shop.",
+    "why": "Happenstance là danh từ nên cần by đứng trước."
+   }
+  ],
+  "u": "Happenstance là từ hơi văn chương chỉ sự việc tình cờ mà trông như được sắp đặt, và hay xuất hiện trong cụm by happenstance. Nó chủ yếu không đếm được và nhẹ nhàng hơn accident, vốn có thể mang nghĩa gây hại. Nó gần với coincidence, nhưng happenstance gợi một bất ngờ dễ chịu hoặc trung tính. Pure happenstance nghĩa là không có gì được sắp đặt."
+ },
+ "hardwood": {
+  "mis": [
+   {
+    "w": "We installed hard wood floors.",
+    "r": "We installed hardwood floors.",
+    "why": "Loại gỗ này viết liền thành một từ, hardwood."
+   },
+   {
+    "w": "Pine is a typical hardwood.",
+    "r": "Pine is a typical softwood.",
+    "why": "Hardwood đến từ cây lá rộng; thông là cây lá kim nên cho softwood."
+   }
+  ],
+  "u": "Hardwood là gỗ từ cây lá rộng như sồi, phong và tếch, đối lập với softwood từ cây lá kim. Tên gọi nói về nguồn gốc thực vật chứ không phải độ cứng thực tế, nên có hardwood như balsa lại khá mềm. Nó vừa đếm được, khi nói về các loại gỗ, vừa không đếm được. Người mua hàng gặp nó trong hardwood floors và đồ nội thất cao cấp."
+ },
+ "hatred": {
+  "mis": [
+   {
+    "w": "He has a hatred to his boss.",
+    "r": "He has a hatred for his boss.",
+    "why": "Hatred đi với of hoặc for, không dùng to."
+   },
+   {
+    "w": "I hatred him.",
+    "r": "I hate him.",
+    "why": "Hatred là danh từ; động từ là hate."
+   }
+  ],
+  "u": "Hatred là cảm giác ghét mãnh liệt và kéo dài đối với một người, nhóm hoặc thứ gì đó. Nó chủ yếu không đếm được và đi với of hoặc for: hatred of injustice. Nó mạnh và nghiêm trọng hơn dislike, và hay xuất hiện trong tin về định kiến, như racial hatred. Dùng hate cho động từ, còn danh từ hate ngắn hơn và thân mật hơn."
+ },
+ "hearer": {
+  "mis": [
+   {
+    "w": "A speaker must think about the heard.",
+    "r": "A speaker must think about the hearer.",
+    "why": "Người nghe là hearer; heard là dạng quá khứ của động từ."
+   },
+   {
+    "w": "Each hearer have a different background.",
+    "r": "Each hearer has a different background.",
+    "why": "Each đi với chủ ngữ số ít nên động từ là has."
+   }
+  ],
+  "u": "Hearer là người tiếp nhận điều người nói phát ra, đặc biệt trong ngôn ngữ học và giao tiếp, nơi speaker và hearer đi cặp. Trong lời nói hàng ngày người ta dùng listener, gợi ý chủ động chú ý, còn hearer chỉ có nghĩa là người nghe thấy. Từ này hơi trang trọng hoặc học thuật, và đôi khi gặp trong văn bản tôn giáo."
+ },
+ "heart": {
+  "mis": [
+   {
+    "w": "I learned the poem by the heart.",
+    "r": "I learned the poem by heart.",
+    "why": "Thành ngữ by heart không có mạo từ."
+   },
+   {
+    "w": "He has a heart attack yesterday.",
+    "r": "He had a heart attack yesterday.",
+    "why": "Yesterday cần thì quá khứ nên dùng had."
+   }
+  ],
+  "u": "Heart là cơ quan trong lồng ngực bơm máu, và từ này dùng nghĩa đen trong ngữ cảnh y khoa, như heart attack, heart rate và heart disease. Nó cũng là biểu tượng của tình yêu và lòng can đảm, thể hiện trong thành ngữ. Hầu hết thành ngữ không cần mạo từ: by heart, at heart. Ticker là từ thân mật chỉ cơ quan này và chủ yếu dùng khi đùa về sức khỏe."
+ },
+ "helmsman": {
+  "mis": [
+   {
+    "w": "The helmsman steer the ship.",
+    "r": "The helmsman steers the ship.",
+    "why": "Chủ ngữ số ít cần động từ có đuôi -s."
+   },
+   {
+    "w": "The helmsmans were tired.",
+    "r": "The helmsmen were tired.",
+    "why": "Helmsman có số nhiều bất quy tắc là helmsmen."
+   }
+  ],
+  "u": "Helmsman là người lái tàu hoặc thuyền, đứng ở bánh lái hoặc cần lái trong khi thuyền trưởng ra lệnh. Số nhiều là helmsmen, như hầu hết từ tận cùng -man. Trong chèo thuyền buồm, helmsman điều khiển hướng đi, còn thủy thủ đoàn chỉnh buồm. Từ này cũng dùng nghĩa bóng cho người dẫn dắt một tổ chức qua giai đoạn khó khăn."
+ },
+ "hero": {
+  "mis": [
+   {
+    "w": "Many heros saved lives that night.",
+    "r": "Many heroes saved lives that night.",
+    "why": "Danh từ tận cùng o sau phụ âm như hero thường thêm -es ở số nhiều."
+   },
+   {
+    "w": "She is my hero woman.",
+    "r": "She is my heroine.",
+    "why": "Từ thông thường cho nữ anh hùng là heroine, dù hero cũng dùng cho cả hai giới."
+   }
+  ],
+  "u": "Hero là người được ngưỡng mộ vì lòng dũng cảm lớn, hành động cao đẹp hoặc thành tựu xuất sắc, và cũng là nhân vật nam chính trong truyện. Ngày nay nhiều người dùng hero cho cả nam và nữ, còn heroine là từ nữ truyền thống. Số nhiều là heroes. Idol nhấn vào sự hâm mộ một người nổi tiếng, còn hero nhấn vào hành động dũng cảm."
+ },
+ "herself": {
+  "mis": [
+   {
+    "w": "Anna cut her while cooking.",
+    "r": "Anna cut herself while cooking.",
+    "why": "Khi chủ ngữ và tân ngữ là cùng một người thì dùng đại từ phản thân herself."
+   },
+   {
+    "w": "She made the cake by her own.",
+    "r": "She made the cake by herself.",
+    "why": "By herself nghĩa là một mình hoặc không có ai giúp; by her own không được dùng."
+   }
+  ],
+  "u": "Herself là đại từ phản thân cho người nữ. Dùng khi cô ấy vừa là người làm vừa là người nhận hành động, như she taught herself, hoặc để nhấn mạnh, như she herself said so. By herself nghĩa là một mình hoặc không có ai giúp. Nó không bao giờ đứng làm chủ ngữ riêng lẻ, nên không được nhầm she với herself."
+ }
+}

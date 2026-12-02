@@ -1,0 +1,752 @@
+{
+ "charity": {
+  "mis": [
+   {
+    "w": "She gave me a charity of ten dollars.",
+    "r": "She gave ten dollars to charity.",
+    "why": "Ở nghĩa này charity là việc hoặc quỹ giúp người nghèo nói chung, không phải một món quà đưa cho một người."
+   },
+   {
+    "w": "He works for a charity organizations.",
+    "r": "He works for a charity organization.",
+    "why": "Sau mạo từ a, danh từ phải ở dạng số ít nên organizations không phù hợp."
+   }
+  ],
+  "u": "Charity chỉ một tổ chức giúp người khó khăn, đồng thời chỉ tiền bạc hay lòng tốt dành cho họ. Cả donate to a charity lẫn give to charity đều tự nhiên, còn give charity nghe cổ. Dùng dạng đếm được khi nói về một nhóm cụ thể (three charities) và không đếm được khi nói về ý niệm cho đi. Charity shop là cửa hàng bán đồ cũ để làm từ thiện. Từ này trang trọng hơn help và hẹp hơn donation."
+ },
+ "cheerful": {
+  "mis": [
+   {
+    "w": "She is cheerfully girl.",
+    "r": "She is a cheerful girl.",
+    "why": "Cheerfully là trạng từ; trước danh từ cần dùng tính từ cheerful."
+   },
+   {
+    "w": "He felt cheerful about to see her.",
+    "r": "He felt cheerful about seeing her.",
+    "why": "Sau giới từ như about phải dùng danh động từ, không dùng động từ nguyên mẫu."
+   }
+  ],
+  "u": "Cheerful miêu tả người có tâm trạng tươi sáng và đều đặn, hoặc thứ làm không gian thêm tươi vui, như a cheerful kitchen. Nó ấm áp và điềm đạm hơn excited, gợi một thói quen tính cách hơn là niềm vui chợt đến. Dùng trước danh từ hoặc sau be, seem, look. Trạng từ là cheerfully, như she cheerfully agreed. Cheery thân mật hơn, còn jolly vui nhộn hơn."
+ },
+ "cholecystitis": {
+  "mis": [
+   {
+    "w": "He suffers from a cholecystitis.",
+    "r": "He suffers from cholecystitis.",
+    "why": "Tên bệnh như cholecystitis thường không đếm được và không dùng mạo từ."
+   },
+   {
+    "w": "The doctor said cholecystitis is a inflammation of the liver.",
+    "r": "The doctor said cholecystitis is an inflammation of the gallbladder.",
+    "why": "Bệnh này ảnh hưởng túi mật chứ không phải gan, và trước nguyên âm phải dùng an."
+   }
+  ],
+  "u": "Cholecystitis là thuật ngữ y khoa chỉ túi mật bị viêm, thường do sỏi mật làm tắc ống dẫn. Bác sĩ nói acute cholecystitis khi cơn đau đến đột ngột và chronic cholecystitis khi bệnh tái đi tái lại. Từ này không đếm được và không dùng mạo từ. Trong lời nói thường ngày người ta nói gallbladder problems hoặc a gallbladder attack. Đừng nhầm với cirrhosis, bệnh làm tổn thương gan, một cơ quan khác."
+ },
+ "church": {
+  "mis": [
+   {
+    "w": "We go to the church every Sunday.",
+    "r": "We go to church every Sunday.",
+    "why": "Khi nói về hoạt động đi lễ, church không dùng mạo từ."
+   },
+   {
+    "w": "I met her in front of the church's.",
+    "r": "I met her in front of the church.",
+    "why": "Không cần dấu sở hữu 's ở đây; nó phải có danh từ theo sau."
+   }
+  ],
+  "u": "Church có thể là tòa nhà của đạo Cơ Đốc hoặc buổi lễ diễn ra ở đó, và sự khác biệt này đổi cách dùng ngữ pháp. Với hoạt động đi lễ thì không dùng mạo từ: go to church, be in church. Với tòa nhà thì dùng the hoặc a: the church on the corner. Church viết hoa chỉ tổ chức, như the Church of England. Chapel nhỏ hơn, còn cathedral là nhà thờ chính của một vùng."
+ },
+ "circle": {
+  "mis": [
+   {
+    "w": "They sat on a circle.",
+    "r": "They sat in a circle.",
+    "why": "Dùng in với circle khi người hoặc vật được xếp theo hình đó."
+   },
+   {
+    "w": "She has a small circle of friend.",
+    "r": "She has a small circle of friends.",
+    "why": "Sau of trong cụm này danh từ phải ở số nhiều vì chỉ nhiều người."
+   }
+  ],
+  "u": "Circle là một đường hoặc hình tròn, đồng thời chỉ nhóm người có điểm chung, như a circle of friends. In a circle mô tả cách sắp xếp; around in circles nghĩa là loay hoay không tiến triển. Đừng dùng cho vật thể ba chiều, vốn là sphere hoặc ball. Ring thường là một vòng mảnh, như wedding ring, còn circle có thể là cả vùng tròn đầy."
+ },
+ "cirrhosis": {
+  "mis": [
+   {
+    "w": "He has a cirrhosis.",
+    "r": "He has cirrhosis.",
+    "why": "Cirrhosis là tên bệnh không đếm được nên không cần mạo từ."
+   },
+   {
+    "w": "The doctor warned of the cirrhoses of the liver.",
+    "r": "The doctor warned of cirrhosis of the liver.",
+    "why": "Dùng dạng số ít không đếm được cho căn bệnh; dạng số nhiều cirrhoses hiếm khi cần."
+   }
+  ],
+  "u": "Cirrhosis là tình trạng gan bị xơ sẹo giai đoạn muộn, thường sau nhiều năm uống nhiều rượu hoặc viêm gan. Từ này không đếm được và thường theo sau là of the liver; dạng tính từ là cirrhotic. Khác với bệnh ngắn ngày, đây là tổn thương vĩnh viễn nên người ta nói live with cirrhosis chứ không phải catch. Bác sĩ cũng nói liver cirrhosis. Nó nặng hơn gan nhiễm mỡ, vốn vẫn có thể hồi phục."
+ },
+ "clash": {
+  "mis": [
+   {
+    "w": "There was a clash for the budget.",
+    "r": "There was a clash over the budget.",
+    "why": "Bất đồng về một vấn đề dùng over, không dùng for."
+   },
+   {
+    "w": "A clash happened between of the two teams.",
+    "r": "A clash happened between the two teams.",
+    "why": "Between đi thẳng với các đối tượng; không được thêm of sau nó."
+   }
+  ],
+  "u": "Là danh từ, clash chỉ một cuộc ẩu đả bất ngờ hoặc bất đồng gay gắt giữa người hay nhóm, thường gặp trong tin tức. Nó cũng dùng cho những thứ không hợp nhau, như clash of colors hay clash of schedules. Nói a clash between A and B, a clash with someone, và a clash over an issue. Từ này kịch tính hơn disagreement nhưng bớt trang trọng hơn confrontation."
+ },
+ "classical": {
+  "mis": [
+   {
+    "w": "I like classic music very much.",
+    "r": "I like classical music very much.",
+    "why": "Classical là tính từ chuẩn cho thể loại nhạc; classic nghĩa là một ví dụ nổi tiếng."
+   },
+   {
+    "w": "She plays the classical.",
+    "r": "She plays classical music.",
+    "why": "Classical là tính từ nên cần danh từ đi kèm, hoặc dùng the classics cho các tác phẩm."
+   }
+  ],
+  "u": "Classical mô tả nghệ thuật, âm nhạc hay tư tưởng theo các hình thức lâu đời, nhất là của Hy Lạp, La Mã cổ đại hoặc nhạc châu Âu cuối thế kỷ mười tám. Nó khác classic, nghĩa là ví dụ tiêu biểu hay xuất sắc, như a classic car. Nói classical music nhưng a classic film. Đừng dùng một mình như danh từ; hãy thêm music, art hoặc period."
+ },
+ "classmate": {
+  "mis": [
+   {
+    "w": "He is my classmate from the same class of English.",
+    "r": "He is my classmate in the English class.",
+    "why": "Classmate đã chứa ý lớp học; lặp lại là thừa và giới từ nên là in."
+   },
+   {
+    "w": "I talked to my classmate, they said hello.",
+    "r": "I talked to my classmate; she said hello.",
+    "why": "Một bạn học cần đại từ số ít, không phải they, trừ khi chưa biết giới tính."
+   }
+  ],
+  "u": "Classmate là người học cùng lớp với bạn ở trường hay đại học. Từ này không phân biệt giới và dùng ở mọi lứa tuổi. Classmate cùng học một lớp, còn schoolmate chỉ cùng trường nhưng có thể khác lớp. Dùng my classmate cho người đang học cùng và a former classmate cho người từ quá khứ. Đây là từ giản dị, thân thiện và nghe gần gũi hơn colleague."
+ },
+ "clear": {
+  "mis": [
+   {
+    "w": "The teacher explained very clear.",
+    "r": "The teacher explained very clearly.",
+    "why": "Explained là động từ nên cần trạng từ clearly, không phải tính từ."
+   },
+   {
+    "w": "It is clear that to him she was upset.",
+    "r": "It is clear to him that she was upset.",
+    "why": "Cụm to him phải đứng ngay sau tính từ clear."
+   }
+  ],
+  "u": "Clear có vài nghĩa gần nhau: dễ hiểu, dễ nhìn xuyên qua, và không bị cản trở. Hướng dẫn có thể clear, kính, thời tiết hay con đường cũng vậy. Trong it is clear that, nó nêu điều hiển nhiên và mạnh hơn likely. Với cách thức của hành động, hãy đổi sang clearly. Make something clear nghĩa là giải thích không còn nghi ngờ, và clear trái nghĩa với vague."
+ },
+ "clearly": {
+  "mis": [
+   {
+    "w": "She explained me clearly the rule.",
+    "r": "She clearly explained the rule to me.",
+    "why": "Trạng từ thường đứng trước động từ, và tân ngữ phải theo sau động từ với giới từ to."
+   },
+   {
+    "w": "Please speak clear so I can hear.",
+    "r": "Please speak clearly so I can hear.",
+    "why": "Speak là động từ nên cần trạng từ, vì vậy dùng clearly."
+   }
+  ],
+  "u": "Clearly có hai cách dùng: mô tả cách làm một việc (speak clearly, see clearly) và nhận xét về một sự thật dễ thấy (clearly, he was tired). Ở cách dùng thứ hai nó hay đứng đầu câu. Nó mạnh hơn apparently, vốn gợi chút nghi ngờ. Tránh đặt nó giữa động từ và tân ngữ trực tiếp. Với nghĩa cách thức, nó hay đi với speak, think, see và explain."
+ },
+ "climate": {
+  "mis": [
+   {
+    "w": "The climate today is very hot.",
+    "r": "The weather today is very hot.",
+    "why": "Climate là quy luật dài hạn; điều kiện của một ngày là weather."
+   },
+   {
+    "w": "Vietnam has a hot and humid climates.",
+    "r": "Vietnam has a hot and humid climate.",
+    "why": "Sau mạo từ a, climate phải ở số ít."
+   }
+  ],
+  "u": "Climate là kiểu thời tiết điển hình của một vùng qua nhiều năm, không phải thứ bạn thấy ngoài cửa sổ hôm nay, vốn là weather. Người ta hỏi what is the climate like ở một thành phố và mô tả là mild, harsh hay tropical. Từ này còn mở rộng sang bầu không khí, như the political climate hay a climate of fear. Climate change chỉ những thay đổi dài hạn của nhiệt độ toàn cầu."
+ },
+ "climatology": {
+  "mis": [
+   {
+    "w": "She is a climatology.",
+    "r": "She is a climatologist.",
+    "why": "Climatology là ngành; người làm là climatologist."
+   },
+   {
+    "w": "Climatology predicts the weather for tomorrow.",
+    "r": "Meteorology predicts the weather for tomorrow.",
+    "why": "Climatology nghiên cứu mức trung bình dài hạn, còn dự báo ngắn hạn thuộc meteorology."
+   }
+  ],
+  "u": "Climatology là ngành khoa học nghiên cứu khí hậu, xét các giá trị trung bình và quy luật qua nhiều thập kỷ chứ không phải theo ngày. Đây là danh từ không đếm được nên không dùng mạo từ, và chuyên gia là climatologist. Nó giao nhau với meteorology, nhưng meteorology lo thời tiết hằng ngày và dự báo. Các nhánh thường gặp gồm urban, historical và regional climatology. Bạn gặp từ này chủ yếu trong văn học thuật và khoa học, ít trong lời nói thường."
+ },
+ "clothing": {
+  "mis": [
+   {
+    "w": "I bought three clothings yesterday.",
+    "r": "I bought three items of clothing yesterday.",
+    "why": "Clothing không đếm được nên không có số nhiều; đếm bằng items hoặc pieces."
+   },
+   {
+    "w": "She is wearing a clothing.",
+    "r": "She is wearing nice clothing.",
+    "why": "Không dùng a trước clothing; hãy nêu tên một món đồ cụ thể."
+   }
+  ],
+  "u": "Clothing là danh từ chung, không đếm được, chỉ thứ người ta mặc. Nó đi với động từ số ít (the clothing is wet) và được đếm bằng a piece of hoặc an item of. Clothes là từ họ hàng chỉ có số nhiều, dùng nhiều hơn trong đời thường và không đi với số đếm. Clothing trang trọng hoặc mang tính thương mại hơn, như clothing store hay protective clothing. Garment là một món cụ thể, còn apparel là từ ngành thương mại."
+ },
+ "cloudy": {
+  "mis": [
+   {
+    "w": "It is cloud today.",
+    "r": "It is cloudy today.",
+    "why": "Cloud là danh từ; để mô tả thời tiết dùng tính từ cloudy."
+   },
+   {
+    "w": "There are many cloudy in the sky.",
+    "r": "There are many clouds in the sky.",
+    "why": "Sau many cần danh từ clouds, không phải tính từ."
+   }
+  ],
+  "u": "Cloudy mô tả bầu trời đầy mây hoặc chất lỏng không trong, như cloudy water. Dự báo nói partly cloudy khi còn chút nắng và mostly cloudy khi gần như không có. Overcast nghĩa là cả bầu trời phủ một lớp xám dày, nên mạnh hơn. Đây là tính từ, nên đứng sau be hoặc trước danh từ; còn danh từ là cloud. Đừng dùng cho người."
+ },
+ "coach": {
+  "mis": [
+   {
+    "w": "He is my coach teacher of tennis.",
+    "r": "He is my tennis coach.",
+    "why": "Coach đã có nghĩa là huấn luyện viên; hãy thêm môn thể thao đứng trước làm bổ nghĩa."
+   },
+   {
+    "w": "She coaches me how to swim.",
+    "r": "She coaches me in swimming.",
+    "why": "Coach không đi thẳng với how to; dùng in cộng hoạt động hoặc dùng teach."
+   }
+  ],
+  "u": "Coach huấn luyện một cá nhân hay một đội, chủ yếu trong thể thao nhưng cũng trong kinh doanh hoặc kỹ năng cá nhân, như life coach. Coach quyết định chiến thuật và hướng dẫn, khác với teacher tập trung vào bài giảng. Trong tiếng Anh Anh, coach còn là xe khách đường dài, nên cần xét ngữ cảnh. Là danh từ đếm được: a good coach, two coaches. Trainer thông dụng trong thể hình, còn manager dùng cho câu lạc bộ bóng đá."
+ },
+ "coast": {
+  "mis": [
+   {
+    "w": "We went to the coast for swim.",
+    "r": "We went to the coast for a swim.",
+    "why": "Cụm for a swim cần mạo từ a trước danh từ."
+   },
+   {
+    "w": "The hotel is on the coastal of the island.",
+    "r": "The hotel is on the coast of the island.",
+    "why": "Coastal là tính từ; sau the cần danh từ coast."
+   }
+  ],
+  "u": "Coast là vùng đất dọc mép biển, nhìn như một dải dài chứ không phải một điểm. Nói on the coast, along the coast, còn off the coast cho vùng nước gần bờ. Nó rộng hơn shore, vốn nhấn vào đường tiếp giáp giữa đất và nước, và rộng hơn beach, là bãi cát. Tính từ là coastal. Trong tiếng Anh Mỹ, the coast thường chỉ vùng duyên hải phía đông hoặc tây."
+ },
+ "coffin": {
+  "mis": [
+   {
+    "w": "They put the dead body in a coffer.",
+    "r": "They put the dead body in a coffin.",
+    "why": "Coffer nghĩa là két đựng tiền; hộp đựng thi hài là coffin."
+   },
+   {
+    "w": "The coffin was carry by six men.",
+    "r": "The coffin was carried by six men.",
+    "why": "Câu bị động cần quá khứ phân từ carried."
+   }
+  ],
+  "u": "Coffin là chiếc hộp đặt người chết vào để chôn hoặc hỏa táng. Nó thường hẹp hơn ở đầu và chân, khác với casket hình chữ nhật phổ biến trong tiếng Anh Mỹ. Người ta carry, lower hoặc bury a coffin, và người đưa tang đi theo sau. Từ này nghe khá lạnh lẽo nên nhân viên tang lễ thường chuộng casket. Sarcophagus là quan tài đá thời cổ, thường có trang trí."
+ },
+ "collectivism": {
+  "mis": [
+   {
+    "w": "He supports a collectivism.",
+    "r": "He supports collectivism.",
+    "why": "Collectivism là danh từ không đếm được và không dùng mạo từ ở đây."
+   },
+   {
+    "w": "Collectivism is opposite of individualism.",
+    "r": "Collectivism is the opposite of individualism.",
+    "why": "Opposite khi là danh từ cần the đứng trước."
+   }
+  ],
+  "u": "Collectivism là niềm tin rằng nhóm, cộng đồng hay nhà nước quan trọng hơn cá nhân, và tài sản hay sản xuất nên được chia sẻ. Nó cũng dùng cho các nền văn hóa đặt lòng trung thành với gia đình hay xã hội lên trước. Đây là khái niệm đối lập chuẩn với individualism. Là danh từ khối, không dùng mạo từ và thường không có số nhiều. Tính từ liên quan là collectivist, động từ là collectivize."
+ },
+ "collectivization": {
+  "mis": [
+   {
+    "w": "The collectivization of farm were rapid.",
+    "r": "The collectivization of farms was rapid.",
+    "why": "Danh từ sau of nên ở số nhiều, và chủ ngữ số ít cần was."
+   },
+   {
+    "w": "They collectivization the land.",
+    "r": "They collectivized the land.",
+    "why": "Ở đây cần một động từ, nên dùng dạng quá khứ collectivized."
+   }
+  ],
+  "u": "Collectivization là quá trình đưa nông trại, đất đai hay doanh nghiệp tư nhân về dưới quyền kiểm soát chung hoặc của nhà nước, nổi tiếng nhất ở Liên Xô và Trung Quốc. Đây là danh từ chỉ hành động, còn collectivism là niềm tin đứng sau. Dùng of cho đối tượng bị tác động: the collectivization of agriculture. Nó hay đi với forced, rapid, mass. Chủ đề mang tính lịch sử và chính trị nên hợp với bài luận, không dùng trong nói chuyện thường."
+ },
+ "collectivize": {
+  "mis": [
+   {
+    "w": "The government collectivized to the farms.",
+    "r": "The government collectivized the farms.",
+    "why": "Collectivize là ngoại động từ và đi thẳng với tân ngữ, không có to."
+   },
+   {
+    "w": "They are collectivize the land now.",
+    "r": "They are collectivizing the land now.",
+    "why": "Thì tiếp diễn cần dạng -ing sau are."
+   }
+  ],
+  "u": "Collectivize nghĩa là biến đất, nông trại hay công nghiệp tư nhân thành tài sản chung của một nhóm hoặc nhà nước. Đây là ngoại động từ nên luôn có tân ngữ: collectivize the farms. Quá khứ phân từ collectivized thường làm tính từ, như collectivized agriculture. Nó thường mô tả các chính sách do chính phủ áp đặt, hàm ý có cưỡng ép. Đây là từ trang trọng, mang tính lịch sử, với danh từ là collectivization."
+ },
+ "colonnaded": {
+  "mis": [
+   {
+    "w": "The building has a colonnaded of marble.",
+    "r": "The building has a colonnaded entrance of marble.",
+    "why": "Colonnaded là tính từ và cần một danh từ theo sau."
+   },
+   {
+    "w": "It is a colonnade walkway.",
+    "r": "It is a colonnaded walkway.",
+    "why": "Để nói lối đi có hàng cột, dùng tính từ colonnaded, không dùng danh từ colonnade."
+   }
+  ],
+  "u": "Colonnaded là tính từ kiến trúc chỉ tòa nhà hay không gian có hàng cột cách đều nhau, thường dọc lối đi, sân trong hoặc mặt tiền. Nó được tạo từ danh từ colonnade, chính là hàng cột đó. Bạn sẽ gặp nó trong văn du lịch, sách hướng dẫn và mô tả cung điện hay đền. Trong lời nói nó hiếm. Pillared đơn giản hơn, còn arcaded nói về vòm cuốn chứ không phải cột."
+ },
+ "column": {
+  "mis": [
+   {
+    "w": "I write the number in the row vertical.",
+    "r": "I write the number in the column.",
+    "why": "Hàng dọc các mục là column, không phải row."
+   },
+   {
+    "w": "The column is pronounced /kəˈlʌmən/.",
+    "r": "The column is pronounced /ˈkɑːləm/.",
+    "why": "Chữ n cuối trong column là âm câm; không có thêm âm tiết."
+   }
+  ],
+  "u": "Column có ba nghĩa thường gặp: một trụ thẳng đứng nâng đỡ hoặc trang trí tòa nhà, một danh sách dọc các số hay chữ trong bảng, và một bài báo định kỳ của một tác giả. Chữ n cuối là âm câm. Column chạy dọc, còn row chạy ngang. Với một dải bốc lên, dùng a column of smoke. Pillar tương tự nhưng thường dày và vuông hơn."
+ },
+ "combative": {
+  "mis": [
+   {
+    "w": "He is very combat when he argues.",
+    "r": "He is very combative when he argues.",
+    "why": "Combat là danh từ hoặc động từ; tính từ là combative."
+   },
+   {
+    "w": "She is combative to her boss.",
+    "r": "She is combative with her boss.",
+    "why": "Combative thường đi với with cho người mà bạn tranh cãi."
+   }
+  ],
+  "u": "Combative mô tả người sẵn sàng tranh cãi hoặc đánh nhau, hoặc một phong cách, một tâm trạng. Nó có thể tiêu cực, nghĩa là hay gây gổ, hoặc hơi tích cực trong thể thao và chính trị, nghĩa là hăng hái. Nó nhẹ hơn violent vì không nhất thiết có bạo lực thể xác. Người ta combative trong phỏng vấn, tranh luận hay đàm phán. Khuôn thường gặp là a combative attitude. Belligerent mạnh và thù địch hơn, còn aggressive rộng nghĩa hơn."
+ },
+ "comedy": {
+  "mis": [
+   {
+    "w": "I watched a comedy movies last night.",
+    "r": "I watched a comedy movie last night.",
+    "why": "Sau mạo từ a, danh từ movie phải ở số ít."
+   },
+   {
+    "w": "The comedy was very funnily.",
+    "r": "The comedy was very funny.",
+    "why": "Sau be dùng tính từ funny, không dùng trạng từ."
+   }
+  ],
+  "u": "Comedy là vở kịch, bộ phim hay chương trình nhằm gây cười, thường có kết thúc có hậu, khác với tragedy. Nó đếm được khi chỉ một tác phẩm cụ thể (a new comedy) và không đếm được khi chỉ thể loại hay sự hài hước nói chung (he prefers comedy to drama). Các loại con gồm romantic comedy và black comedy. Sitcom là loạt phim hài trên truyền hình, còn farce dựa vào tình huống phi lý."
+ },
+ "comfortable": {
+  "mis": [
+   {
+    "w": "I feel uncomfortable to speak English.",
+    "r": "I feel uncomfortable speaking English.",
+    "why": "Sau feel comfortable hoặc uncomfortable, dùng with hoặc danh động từ, không dùng nguyên mẫu."
+   },
+   {
+    "w": "This bed is comfortably.",
+    "r": "This bed is comfortable.",
+    "why": "Sau be dùng tính từ comfortable, không dùng trạng từ."
+   }
+  ],
+  "u": "Comfortable mô tả những thứ dễ chịu khi dùng, như giường hay giày, và người cảm thấy thư thái. Nó cũng mô tả cuộc sống đủ đầy về tiền bạc, như a comfortable income. Feel comfortable with something nghĩa là bạn không lo lắng về nó; lỗi thường gặp là dùng giới từ khác with. Phát âm ba âm tiết, KUMF-ter-bul. Cozy ấm cúng và nhỏ hơn, còn snug gợi sự vừa khít."
+ },
+ "commercialization": {
+  "mis": [
+   {
+    "w": "The commercialization of Tet are growing.",
+    "r": "The commercialization of Tet is growing.",
+    "why": "Chủ ngữ là commercialization số ít nên động từ phải là is."
+   },
+   {
+    "w": "They commercialization the product.",
+    "r": "They commercialized the product.",
+    "why": "Ở đây cần một động từ; dùng commercialized."
+   }
+  ],
+  "u": "Commercialization là quá trình biến ý tưởng, sản phẩm hay truyền thống thành thứ bán để kiếm lời. Nó có thể trung tính, như the commercialization of a new drug, hoặc chê bai khi người ta thấy lợi nhuận làm hỏng điều đáng quý, như the commercialization of holidays. Dùng of cho thứ bị biến đổi. Đây là danh từ không đếm được và chủ yếu dùng trong văn viết. Monetization hẹp hơn, thường chỉ việc kiếm tiền từ dịch vụ hay nội dung."
+ },
+ "compel": {
+  "mis": [
+   {
+    "w": "The law compels people paying taxes.",
+    "r": "The law compels people to pay taxes.",
+    "why": "Compel đi với tân ngữ cộng to-động từ nguyên mẫu, không dùng -ing."
+   },
+   {
+    "w": "She compelled that he leave.",
+    "r": "She compelled him to leave.",
+    "why": "Compel cần tân ngữ trực tiếp, không dùng mệnh đề that."
+   }
+  ],
+  "u": "Compel nghĩa là buộc ai đó làm gì bằng luật pháp, bổn phận hay áp lực mạnh. Cấu trúc là compel someone to do something, thường ở thể bị động: he was compelled to resign. Trong cụm feel compelled to, áp lực đến từ bên trong, như ý thức bổn phận. Nó trang trọng hơn make hay force. Tính từ compelling nghĩa là rất thuyết phục hoặc khó làm ngơ, như a compelling story."
+ },
+ "competition": {
+  "mis": [
+   {
+    "w": "She joined in the competition of English speaking.",
+    "r": "She entered an English speaking competition.",
+    "why": "Dùng enter, không dùng join in, với a competition, và loại cuộc thi đứng trước danh từ."
+   },
+   {
+    "w": "There is a big competition in this market.",
+    "r": "There is strong competition in this market.",
+    "why": "Khi chỉ sự cạnh tranh nói chung, competition không đếm được và không cần a."
+   }
+  ],
+  "u": "Competition có hai nghĩa. Một là sự kiện đếm được mà mọi người cố giành giải, như a singing competition. Hai là sự cạnh tranh không đếm được, như competition for jobs. Dùng enter hoặc take part in với sự kiện, và dùng fierce, strong, tough với nghĩa không đếm được. Tính từ liên quan là competitive, người tham gia là competitor. Contest gần nghĩa với sự kiện, thường ngắn hơn."
+ },
+ "conceal": {
+  "mis": [
+   {
+    "w": "He concealed from me the truth.",
+    "r": "He concealed the truth from me.",
+    "why": "Tân ngữ đứng ngay sau động từ, rồi mới đến from cộng người."
+   },
+   {
+    "w": "She conceals to be nervous.",
+    "r": "She conceals her nervousness.",
+    "why": "Conceal cần tân ngữ là danh từ, không phải to-động từ nguyên mẫu."
+   }
+  ],
+  "u": "Conceal nghĩa là giữ cho điều gì không bị thấy hay biết, thường là cố ý. Tân ngữ có thể là vật (a weapon), sự thật (the truth) hay cảm xúc (anger). Khuôn thường dùng là conceal something from someone. Nó trang trọng hơn hide và hay xuất hiện trong văn pháp lý hoặc tin tức, như concealing evidence. Danh từ là concealment. Disguise làm thay đổi vẻ ngoài, còn conceal chỉ che đi."
+ },
+ "condemn": {
+  "mis": [
+   {
+    "w": "They condemned him of stealing.",
+    "r": "They condemned him for stealing.",
+    "why": "Dùng for để nêu lý do bạn lên án ai; of dùng với convict."
+   },
+   {
+    "w": "The leaders condemned to the attack.",
+    "r": "The leaders condemned the attack.",
+    "why": "Condemn là ngoại động từ và không có giới từ trước tân ngữ."
+   }
+  ],
+  "u": "Condemn nghĩa là nói mạnh mẽ và công khai rằng điều gì sai trái hoặc không thể chấp nhận, như khi các nhà lãnh đạo condemn violence. Nó mạnh hơn criticize và trang trọng hơn blame. Trong luật có thể mang nghĩa kết án, như condemned to death. Một tòa nhà cũng có thể bị condemned khi bị tuyên bố không an toàn. Dùng condemn someone for doing something. Danh từ là condemnation. Denounce gần nghĩa, còn decry nhẹ hơn."
+ },
+ "condition": {
+  "mis": [
+   {
+    "w": "The car is in a good condition.",
+    "r": "The car is in good condition.",
+    "why": "Ở nghĩa này, condition không đếm được và không có mạo từ sau good."
+   },
+   {
+    "w": "The condition of living here are bad.",
+    "r": "The living conditions here are bad.",
+    "why": "Dùng số nhiều conditions cho hoàn cảnh sống nói chung, và hòa hợp động từ."
+   }
+  ],
+  "u": "Condition có nhiều cách dùng: tình trạng vật lý của một thứ (the car is in good condition), vấn đề sức khỏe (a heart condition), hoàn cảnh xung quanh (working conditions) và điều kiện trong một thỏa thuận (on one condition). Khi nghĩa là tình trạng, nó không đếm được. Khi nghĩa là hoàn cảnh, thường ở số nhiều. Cụm on condition that mở đầu một điều khoản, còn in no condition to nghĩa là không thể."
+ },
+ "conference": {
+  "mis": [
+   {
+    "w": "She will make a conference in Seoul.",
+    "r": "She will speak at a conference in Seoul.",
+    "why": "Bạn attend hoặc speak at một hội nghị; make không dùng cho sự kiện như vậy."
+   },
+   {
+    "w": "The conference was held on the Hanoi.",
+    "r": "The conference was held in Hanoi.",
+    "why": "Dùng in trước tên thành phố, không dùng on hay the."
+   }
+  ],
+  "u": "Conference là cuộc họp lớn có tổ chức, thường kéo dài nhiều ngày, nơi mọi người chia sẻ ý tưởng về một chủ đề, như hội nghị y khoa. Các động từ thường dùng là attend, hold hoặc speak at a conference. Press conference là sự kiện ngắn nơi quan chức trả lời phóng viên. Conference room là phòng họp nhỏ trong công việc. Convention gợi một buổi lớn hay thiên về thương mại, còn symposium mang tính học thuật hơn."
+ },
+ "confront": {
+  "mis": [
+   {
+    "w": "He confronted to the problem directly.",
+    "r": "He confronted the problem directly.",
+    "why": "Confront là ngoại động từ và không cần giới từ trước tân ngữ."
+   },
+   {
+    "w": "She confronted him for lying.",
+    "r": "She confronted him about lying.",
+    "why": "Chủ đề của cuộc đối chất đi sau about, không phải for."
+   }
+  ],
+  "u": "Confront nghĩa là đối mặt trực tiếp với một người hay vấn đề thay vì né tránh. Với người, nó nghĩa là chất vấn họ, thường vì điều sai trái: confront him about the money. Với vấn đề, nó nghĩa là xử lý công khai. Ở thể bị động, confronted with nghĩa là đứng trước điều khó khăn: confronted with the evidence. Nó nghiêm trọng hơn face và mang cảm giác căng thẳng hoặc can đảm."
+ },
+ "consanguinity": {
+  "mis": [
+   {
+    "w": "They are consanguinity cousins.",
+    "r": "They are consanguineous cousins.",
+    "why": "Tính từ là consanguineous; consanguinity là danh từ."
+   },
+   {
+    "w": "The consanguinity between they is close.",
+    "r": "The consanguinity between them is close.",
+    "why": "Sau giới từ dùng đại từ tân ngữ them, không dùng they."
+   }
+  ],
+  "u": "Consanguinity nghĩa là quan hệ huyết thống qua tổ tiên chung, chứ không phải do hôn nhân. Đây là thuật ngữ trang trọng dùng trong luật, di truyền và quy định của giáo hội, ví dụ khi hôn nhân bị cấm giữa người có huyết thống gần. Tính từ là consanguineous. Trong lời nói thường người ta nói related by blood. Đây là danh từ không đếm được. Affinity, từ đối lập, chỉ quan hệ do hôn nhân tạo ra."
+ },
+ "consider": {
+  "mis": [
+   {
+    "w": "I am considering to move abroad.",
+    "r": "I am considering moving abroad.",
+    "why": "Consider đi với danh động từ, không dùng nguyên mẫu."
+   },
+   {
+    "w": "She considers him to be a good teacher as.",
+    "r": "She considers him a good teacher.",
+    "why": "Với nghĩa quan điểm, dùng consider cộng tân ngữ cộng danh từ, không có as."
+   }
+  ],
+  "u": "Consider có hai cách dùng chính: suy nghĩ kỹ về điều gì trước khi quyết định (consider the options) và có quan điểm (I consider him honest). Ở nghĩa thứ nhất nó đi với danh động từ: consider moving, không bao giờ consider to move. Ở nghĩa thứ hai nó đi với tân ngữ và bổ ngữ, không có as hay to be: consider it a mistake. Nó trang trọng hơn think about. Danh từ là consideration."
+ },
+ "consistency": {
+  "mis": [
+   {
+    "w": "The team shows a good consistent.",
+    "r": "The team shows good consistency.",
+    "why": "Consistent là tính từ; danh từ ở đây là consistency."
+   },
+   {
+    "w": "We need consistency on our quality.",
+    "r": "We need consistency in our quality.",
+    "why": "Dùng in, không dùng on, với consistency về tiêu chuẩn hay chất lượng."
+   }
+  ],
+  "u": "Consistency nghĩa là làm hay ở một cách giống nhau theo thời gian, để kết quả đáng tin, như cầu thủ nổi tiếng nhờ consistency. Nó còn mô tả độ đặc của một hỗn hợp, như nước sốt có a smooth consistency. Thường không đếm được. Hay đi với maintain, lack hoặc ensure. Tính từ là consistent, từ trái nghĩa là inconsistency. Nó tích cực hơn sameness, vốn có thể nghe nhàm chán."
+ },
+ "conspiracy": {
+  "mis": [
+   {
+    "w": "They made a conspiracy for kill the king.",
+    "r": "They formed a conspiracy to kill the king.",
+    "why": "Mục đích sau conspiracy dùng to-động từ nguyên mẫu, và form là động từ tự nhiên."
+   },
+   {
+    "w": "He is a conspiracy.",
+    "r": "He is a conspirator.",
+    "why": "Conspiracy là kế hoạch; người tham gia là conspirator."
+   }
+  ],
+  "u": "Conspiracy là kế hoạch bí mật của nhiều người nhằm làm điều có hại hoặc bất hợp pháp, như a conspiracy to commit fraud. Luật dùng nó làm tội danh ngay cả trước khi tội ác xảy ra. Conspiracy theory là niềm tin rằng thế lực ngầm điều khiển sự kiện, thường không có bằng chứng. Động từ là conspire, người tham gia là conspirator. Plot gần nghĩa nhưng có thể chỉ một người, còn conspiracy luôn là một nhóm."
+ },
+ "constituency": {
+  "mis": [
+   {
+    "w": "He lives in my constituency's.",
+    "r": "He lives in my constituency.",
+    "why": "Constituency's cần danh từ theo sau; ở đây dùng danh từ thường."
+   },
+   {
+    "w": "The constituencies of the MP are happy.",
+    "r": "The MP's constituents are happy.",
+    "why": "Constituents là cử tri; constituency là khu vực họ sống."
+   }
+  ],
+  "u": "Constituency là khu vực địa lý mà cử tri bầu ra một đại diện, như nghị sĩ, và mở rộng ra là chính các cử tri đó. Trong tiếng Anh Anh, một MP phục vụ một constituency, còn trong tiếng Anh Mỹ từ này thường chỉ một nhóm ủng hộ, như a political constituency. Những người trong đó là constituents. Constituency cũng xuất hiện trong kinh doanh cho một nhóm có lợi ích chung."
+ },
+ "contiguity": {
+  "mis": [
+   {
+    "w": "The two countries are contiguity.",
+    "r": "The two countries are contiguous.",
+    "why": "Sau are cần tính từ contiguous; contiguity là danh từ."
+   },
+   {
+    "w": "These states have contiguous of each other.",
+    "r": "These states are contiguous with each other.",
+    "why": "Contiguous là tính từ và cần động từ như are đứng trước."
+   }
+  ],
+  "u": "Contiguity là trạng thái chạm nhau hoặc chung đường biên, không có gì ở giữa. Nó phổ biến trong địa lý, luật và tâm lý học, nơi nguyên tắc contiguity nói rằng các ý tưởng xảy ra cùng nhau sẽ liên kết. Tính từ là contiguous, như the contiguous United States, tức bốn mươi tám bang liền kề. Nó mạnh hơn proximity, vốn chỉ có nghĩa là gần, và không đếm được."
+ },
+ "continually": {
+  "mis": [
+   {
+    "w": "It rained continuously for a few times.",
+    "r": "It rained continually over the week.",
+    "why": "Continually nghĩa là lặp đi lặp lại có ngắt quãng; continuously là không ngừng."
+   },
+   {
+    "w": "He continually to complain.",
+    "r": "He continually complains.",
+    "why": "Continually là trạng từ đặt trước động từ; động từ phải chia."
+   }
+  ],
+  "u": "Continually nghĩa là xảy ra lặp đi lặp lại trong một khoảng thời gian, thường có ngắt quãng ngắn, như he continually interrupts. Continuously nghĩa là không ngừng, như dòng sông chảy continuously. Sự khác biệt nhỏ và nhiều người dùng thay thế nhau, nhưng người viết cẩn thận vẫn phân biệt. Continually thường mang chút bực bội khi đi với lời phàn nàn. Nó thường đứng trước động từ chính hoặc sau trợ động từ."
+ },
+ "control": {
+  "mis": [
+   {
+    "w": "The teacher controlled to the class.",
+    "r": "The teacher controlled the class.",
+    "why": "Control là ngoại động từ và đi thẳng với tân ngữ."
+   },
+   {
+    "w": "She couldn't controlling her anger.",
+    "r": "She couldn't control her anger.",
+    "why": "Sau động từ khuyết thiếu dùng dạng nguyên thể control."
+   }
+  ],
+  "u": "Là động từ, control nghĩa là điều khiển cách một thứ vận hành hoặc hạn chế kích cỡ hay sự lan rộng: control costs, control a fire, control your temper. Dạng quá khứ là controlled, gấp đôi chữ l. Nó khác manage, nghĩa là điều hành, và khác regulate, gợi đến quy tắc. Danh từ control xuất hiện trong lose control và under control. Người controlling cố chi phối người khác, nghĩa tiêu cực."
+ },
+ "copy": {
+  "mis": [
+   {
+    "w": "Please give me a copy of this documents.",
+    "r": "Please give me a copy of this document.",
+    "why": "Sau this, danh từ phải ở số ít; documents cần these."
+   },
+   {
+    "w": "I need two copy of the form.",
+    "r": "I need two copies of the form.",
+    "why": "Số nhiều của copy là copies, không phải copy."
+   }
+  ],
+  "u": "Là danh từ, copy là thứ được làm giống hệt một thứ khác, hoặc một bản của sách, báo hay tệp. Nói a copy of something và make, send hoặc keep a copy. A hard copy là bản in, a soft copy là bản điện tử. Original là từ trái nghĩa. Copy là bản chính xác, còn imitation có thể kém hơn. Đừng nhầm với copyright, tức quyền sở hữu hợp pháp."
+ },
+ "corner": {
+  "mis": [
+   {
+    "w": "The shop is in the corner of the street.",
+    "r": "The shop is on the corner of the street.",
+    "why": "Góc ngoài, như ở ngã tư, dùng on; in the corner dùng cho bên trong phòng."
+   },
+   {
+    "w": "He sat at the corner of the room.",
+    "r": "He sat in the corner of the room.",
+    "why": "Góc trong phòng dùng in."
+   }
+  ],
+  "u": "Corner là nơi hai đường, hai bức tường hay hai con phố gặp nhau. Dùng in the corner cho bên trong phòng và on the corner cho ngã rẽ đường phố; at the corner of the street and the road cũng được. Around the corner nghĩa là rất gần, về không gian hay thời gian: Christmas is around the corner. Động từ to corner nghĩa là dồn ai vào thế bí, còn corner shop là cửa hàng nhỏ trong khu phố."
+ },
+ "corrupt": {
+  "mis": [
+   {
+    "w": "The corruption officials took money.",
+    "r": "The corrupt officials took money.",
+    "why": "Dùng tính từ corrupt trước danh từ; corruption là danh từ."
+   },
+   {
+    "w": "He was corrupted to take bribes.",
+    "r": "He was corrupt and took bribes.",
+    "why": "Corrupted nghĩa là bị làm hỏng bởi thứ khác; khi là đặc điểm, nói corrupt."
+   }
+  ],
+  "u": "Là tính từ, corrupt mô tả người hay hệ thống hành động gian dối vì tiền hoặc quyền lực, như corrupt police hay a corrupt government. Nó cũng mô tả dữ liệu hỏng, như a corrupt file. Danh từ là corruption, còn động từ corrupt nghĩa là làm ai đó hoặc thứ gì trở nên gian dối hay hư hại. Đây là từ mạnh; dishonest nhẹ hơn. Corrupt trang trọng, còn crooked thân mật."
+ },
+ "cosmology": {
+  "mis": [
+   {
+    "w": "He is a cosmology at the university.",
+    "r": "He is a cosmologist at the university.",
+    "why": "Ngành là cosmology; người làm là cosmologist."
+   },
+   {
+    "w": "Cosmology is the study of cosmetics.",
+    "r": "Cosmology is the study of the universe.",
+    "why": "Cosmetics là từ khác; cosmology có gốc từ cosmos, nghĩa là vũ trụ."
+   }
+  ],
+  "u": "Cosmology là khoa học, đôi khi là triết học, về vũ trụ như một tổng thể: nó bắt đầu thế nào, cấu trúc ra sao và có thể kết thúc ra sao. Đây là danh từ không đếm được và không dùng mạo từ, dù a particular cosmology có thể chỉ một hệ tín ngưỡng về thế giới. Astronomy quan sát các vật thể, còn cosmology hỏi về toàn bộ. Chuyên gia là cosmologist. Từ này chủ yếu gặp trong văn khoa học."
+ },
+ "cotyledon": {
+  "mis": [
+   {
+    "w": "The seed has one cotyledons.",
+    "r": "The seed has one cotyledon.",
+    "why": "One đi với danh từ số ít nên dùng cotyledon."
+   },
+   {
+    "w": "The cotyledons is stored food.",
+    "r": "The cotyledons store food.",
+    "why": "Chủ ngữ số nhiều cần động từ số nhiều; store là dạng số nhiều."
+   }
+  ],
+  "u": "Cotyledon là lá đầu tiên, hay lá mầm, bên trong hạt cây, dự trữ hoặc hấp thụ chất dinh dưỡng cho cây con. Cây được phân nhóm theo số lượng: monocot có một, dicot có hai. Số nhiều là cotyledons. Đây là thuật ngữ thực vật học, chủ yếu xuất hiện trong bài sinh học. Lá thật đầu tiên mọc sau và trông khác với cotyledon."
+ },
+ "counterfeiter": {
+  "mis": [
+   {
+    "w": "He is a counterfeit.",
+    "r": "He is a counterfeiter.",
+    "why": "Counterfeit là món hàng giả hoặc động từ; người làm là counterfeiter."
+   },
+   {
+    "w": "The police arrested counterfeiter of the money.",
+    "r": "The police arrested a counterfeiter of money.",
+    "why": "Danh từ cần mạo từ, và money ở đây không đếm được nên không có the."
+   }
+  ],
+  "u": "Counterfeiter là người làm tiền, hàng hóa hay giấy tờ giả và đem bán như thật. Hành vi là counterfeiting, món đồ giả là counterfeit, và động từ là counterfeit. Counterfeiter thường làm giả tiền hoặc hàng hiệu, còn forger làm giả chữ ký, tác phẩm nghệ thuật hay giấy tờ. Từ này xuất hiện trong tin tội phạm và lịch sử. Trọng âm ở âm tiết đầu: COUN-ter-fei-ter."
+ },
+ "counterrevolution": {
+  "mis": [
+   {
+    "w": "The counterrevolution are growing.",
+    "r": "The counterrevolution is growing.",
+    "why": "Danh từ số ít cần động từ số ít is."
+   },
+   {
+    "w": "They counterrevolution the government.",
+    "r": "They plotted a counterrevolution against the government.",
+    "why": "Cần một động từ; danh từ counterrevolution đứng sau plotted."
+   }
+  ],
+  "u": "Counterrevolution là phong trào hay cuộc nổi dậy tìm cách đảo ngược những thay đổi do một cuộc cách mạng tạo ra và khôi phục trật tự cũ. Từ viết liền counterrevolution hoặc có gạch nối. Người tham gia là counterrevolutionary. Chính quyền thường dùng từ này để gán đối thủ là kẻ thù của nhà nước mới. Reaction nhẹ hơn và chỉ sự chống đối nói chung. Đây là từ lịch sử và chính trị."
+ },
+ "countryman": {
+  "mis": [
+   {
+    "w": "He is a countrymans of mine.",
+    "r": "He is a countryman of mine.",
+    "why": "Countryman là số ít; số nhiều là countrymen, không phải countrymans."
+   },
+   {
+    "w": "She is my countryman.",
+    "r": "She is my countrywoman.",
+    "why": "Countryman chỉ nam giới; với nữ dùng countrywoman hoặc compatriot."
+   }
+  ],
+  "u": "Countryman là nam giới cùng quốc gia với bạn, nên fellow countryman nghĩa là người cùng quốc tịch. Số nhiều là countrymen, dạng nữ là countrywoman. Compatriot trung tính về giới và hơi trang trọng hơn. Lưu ý một nghĩa cũ khác: người đàn ông sống ở nông thôn, đối lập với thành thị. Ngữ cảnh cho biết nghĩa nào áp dụng. Từ này không phổ biến trong lời nói hiện đại."
+ }
+}

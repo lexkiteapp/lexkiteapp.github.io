@@ -1,0 +1,752 @@
+{
+ "satirical": {
+  "mis": [
+   {
+    "w": "The show is satirical to politics.",
+    "r": "The show is satirical about politics.",
+    "why": "Satirical is followed by about or of, not by to, when you name the target."
+   },
+   {
+    "w": "He wrote a satire novel about the king.",
+    "r": "He wrote a satirical novel about the king.",
+    "why": "Satire is a noun; the adjective that modifies novel is satirical."
+   }
+  ],
+  "u": "Satirical describes writing, comedy or art that exposes faults by exaggeration and wit, usually in politics or public life. It is milder than sarcastic, which targets a person in conversation, and it implies a deliberate target rather than simple teasing. A satirical piece can still be funny, so do not treat it as a synonym for angry or hostile."
+ },
+ "sausage": {
+  "mis": [
+   {
+    "w": "I ate two sausage for breakfast.",
+    "r": "I ate two sausages for breakfast.",
+    "why": "When you mean separate pieces, sausage is countable and needs the plural."
+   },
+   {
+    "w": "The sausages is ready.",
+    "r": "The sausages are ready.",
+    "why": "A plural subject takes the plural verb are."
+   }
+  ],
+  "u": "Sausage works both ways: countable for single links (three sausages) and uncountable for the food or the filling (sausage meat, a little sausage on the pizza). British speakers often say banger informally, while American menus favour the type, such as bratwurst or Italian sausage. A sausage roll is a baked pastry, not a hot dog."
+ },
+ "score": {
+  "mis": [
+   {
+    "w": "I got 90 scores in the test.",
+    "r": "I got a score of 90 on the test.",
+    "why": "One test gives one score, so use a score of 90, not a plural number of scores."
+   },
+   {
+    "w": "I did a good score on the exam.",
+    "r": "I got a good score on the exam.",
+    "why": "The usual verb with score is get, not do or make."
+   }
+  ],
+  "u": "As a noun, score is the number of points in a game or test, so you get, achieve or record one rather than doing it. Say the score is 2-1 for a match and a score of 85 percent for an exam. It differs from mark, which is more British for school work, and from result, which also covers win or lose."
+ },
+ "scrap": {
+  "mis": [
+   {
+    "w": "He sold many scraps metal.",
+    "r": "He sold a lot of scrap metal.",
+    "why": "In this sense scrap is an uncountable modifier, so it does not take an s before metal."
+   },
+   {
+    "w": "There wasn't a scrap of evidences.",
+    "r": "There wasn't a scrap of evidence.",
+    "why": "Evidence is uncountable, so it never takes a plural s after a scrap of."
+   }
+  ],
+  "u": "As a noun, scrap covers two uses: old metal or other waste kept for recycling (scrap metal) and a very small piece of something (a scrap of paper). Negative sentences like not a scrap of evidence stress that there is nothing at all. Scrap is looser than fragment, which suggests a piece broken from a whole, and it also appears as a verb meaning to cancel a plan."
+ },
+ "search": {
+  "mis": [
+   {
+    "w": "I searched my keys everywhere.",
+    "r": "I searched for my keys everywhere.",
+    "why": "Use search for before the thing you want to find; search takes the place directly."
+   },
+   {
+    "w": "He search for a job last year.",
+    "r": "He searched for a job last year.",
+    "why": "A past action needs the past form searched."
+   }
+  ],
+  "u": "The preposition changes the meaning: search a place means to examine it carefully, while search for an item means to try to find it. So you search the house for your keys, never search your keys. It is more thorough than look for, and police searches often imply a legal power. Online, a search engine lets you search for or search by a term."
+ },
+ "season": {
+  "mis": [
+   {
+    "w": "In my country has four seasons.",
+    "r": "My country has four seasons.",
+    "why": "Has needs a subject; remove the extra phrase In or use There are."
+   },
+   {
+    "w": "It is very hot at summer season.",
+    "r": "It is very hot in the summer season.",
+    "why": "Use in, not at, with seasons and long periods."
+   }
+  ],
+  "u": "Season names both the four parts of the year and any regular period linked to an activity, such as the rainy season or the football season. Use in with it (in the summer season), and on for a specific day. The phrase in season means that food is naturally available now, and out of season means it is not."
+ },
+ "secretary": {
+  "mis": [
+   {
+    "w": "She is a secretery in a law firm.",
+    "r": "She is a secretary in a law firm.",
+    "why": "The spelling is secretary, with -ary at the end."
+   },
+   {
+    "w": "She works as secretary of the manager.",
+    "r": "She works as secretary to the manager.",
+    "why": "Use secretary to a person you work for; of is for an organization or office."
+   }
+  ],
+  "u": "A secretary handles letters, calls and appointments for another person, and you work as secretary to your boss. Today many offices prefer assistant or administrator, which sound broader and less old-fashioned. In government the word is different: a Secretary of State or the Secretary General of the UN is a senior official, not an office worker."
+ },
+ "seize": {
+  "mis": [
+   {
+    "w": "He seized to the rope.",
+    "r": "He seized the rope.",
+    "why": "Seize is transitive, so the object follows directly without to."
+   },
+   {
+    "w": "They sieze the moment.",
+    "r": "They seize the moment.",
+    "why": "Remember the spelling: ei in seize, not ie."
+   }
+  ],
+  "u": "Seize means to take something quickly, forcefully or with legal authority. Police and customs seize goods, armies seize territory, and in positive writing people seize an opportunity or the day. It is stronger than take and more formal than grab. Do not confuse it with be seized by fear or a seizure, which are about sudden attacks."
+ },
+ "selectivity": {
+  "mis": [
+   {
+    "w": "The college admits few students because of its selective.",
+    "r": "The college admits few students because of its selectivity.",
+    "why": "After its you need a noun, so use selectivity, not the adjective selective."
+   },
+   {
+    "w": "The selectivities of this method are impressive.",
+    "r": "The selectivity of this method is impressive.",
+    "why": "Selectivity is usually uncountable, so keep it singular with is."
+   }
+  ],
+  "u": "Selectivity is the degree to which something chooses or accepts only certain items. In science it measures how well a filter, sensor or reaction picks one target (high selectivity); in education it describes how few applicants a university admits. It sounds neutral or technical, whereas choosiness suggests a fussy person, and selectiveness is a rarer alternative."
+ },
+ "seniority": {
+  "mis": [
+   {
+    "w": "She has many seniorities in the company.",
+    "r": "She has a lot of seniority in the company.",
+    "why": "Seniority is uncountable, so it has no plural form."
+   },
+   {
+    "w": "He is higher seniority than me.",
+    "r": "He has more seniority than me.",
+    "why": "Seniority is something you have, so use have more, not be higher."
+   }
+  ],
+  "u": "Seniority comes from length of service or higher rank, and workplaces use it to decide promotions, pay, holidays and layoffs, as in last in, first out. You have seniority; you do not hold a seniority. It is different from age and from skill: a young manager can outrank an older worker, and a long-serving worker may lack experience elsewhere."
+ },
+ "separate": {
+  "mis": [
+   {
+    "w": "I will seperate the files.",
+    "r": "I will separate the files.",
+    "why": "The spelling has -par-, not -per-, in the middle."
+   },
+   {
+    "w": "They sleep in separates rooms.",
+    "r": "They sleep in separate rooms.",
+    "why": "Adjectives do not change for plural nouns in English."
+   }
+  ],
+  "u": "As an adjective, separate (pronounced with a short last syllable) means not joined to or connected with something else: separate bills, separate bedrooms. The verb version is pronounced differently, with a clear -ayt. A common spelling trap is replacing the middle a with e. It is slightly softer than distinct, which stresses a clear difference instead of physical division."
+ },
+ "serious": {
+  "mis": [
+   {
+    "w": "He is serious of his studies.",
+    "r": "He is serious about his studies.",
+    "why": "Serious takes about when you say what someone is committed to."
+   },
+   {
+    "w": "She spoke serious to the class.",
+    "r": "She spoke seriously to the class.",
+    "why": "An adverb is needed after the verb spoke, so use seriously."
+   }
+  ],
+  "u": "Serious can mean important and worrying (a serious problem), not funny (a serious expression) or committed (serious about music). The meaning depends on the noun. It is stronger than bad and less formal than grave. The adverb seriously is common in speech to emphasise or ask if someone is joking, as in Seriously?"
+ },
+ "serve": {
+  "mis": [
+   {
+    "w": "The restaurant serves to customers.",
+    "r": "The restaurant serves customers.",
+    "why": "Serve takes its object directly, so do not add to."
+   },
+   {
+    "w": "He served like a waiter.",
+    "r": "He served as a waiter.",
+    "why": "As shows a role or job; like means similar to."
+   }
+  ],
+  "u": "Serve has several uses: give food or drinks (serve dinner), help a customer, spend time in a role (serve in the army, serve a prison sentence) and be useful (serve a purpose). The preposition as shows a role. In tennis it means to start a point. It is wider than provide, which usually needs the thing supplied, and is less physical than wait on."
+ },
+ "several": {
+  "mis": [
+   {
+    "w": "I have been there several time.",
+    "r": "I have been there several times.",
+    "why": "Several is followed by a plural noun, so time must be times."
+   },
+   {
+    "w": "Several of student came.",
+    "r": "Several of the students came.",
+    "why": "After several of you need the or a possessive and a plural noun."
+   }
+  ],
+  "u": "Several means more than two but not a large number, and it works only with plural countable nouns: several books, never several book or several water. It can also stand alone as a pronoun (several of them left). It is vaguer than three or four and smaller than numerous, and it works in both formal and ordinary writing."
+ },
+ "shed": {
+  "mis": [
+   {
+    "w": "The company sheded 500 jobs.",
+    "r": "The company shed 500 jobs.",
+    "why": "Shed is irregular: the past tense is also shed, without -ed."
+   },
+   {
+    "w": "The report shed a light of the problem.",
+    "r": "The report shed light on the problem.",
+    "why": "The fixed phrase is shed light on, with no article and the preposition on."
+   }
+  ],
+  "u": "Shed means to let something fall away or get rid of it: a snake sheds skin, a tree sheds leaves and companies shed jobs. Note that shed stays the same in past tense and participle (shed, shed). It also appears in idioms such as shed tears and shed light on. The noun shed, a small outdoor building, shares its spelling but not its meaning."
+ },
+ "shepherd": {
+  "mis": [
+   {
+    "w": "The shepherd looks after his sheeps.",
+    "r": "The shepherd looks after his sheep.",
+    "why": "Sheep is the same in singular and plural, so it never takes an s."
+   },
+   {
+    "w": "My uncle is shepherd.",
+    "r": "My uncle is a shepherd.",
+    "why": "A job name as a singular noun needs the article a."
+   }
+  ],
+  "u": "A shepherd is a person who tends sheep, and the word often carries a quiet, rural, even biblical feeling. Female shepherd is possible, but shepherdess is old-fashioned. Figuratively, a shepherd leads or guides a group, as in shepherd the children across the road. Do not confuse it with the dog breed German shepherd, which only borrows the name."
+ },
+ "shipowner": {
+  "mis": [
+   {
+    "w": "The shipowners is responsible for safety.",
+    "r": "The shipowners are responsible for safety.",
+    "why": "A plural subject needs the plural verb are."
+   },
+   {
+    "w": "The shipowner steered the vessel through the storm.",
+    "r": "The captain steered the vessel through the storm.",
+    "why": "A shipowner owns the ship; the person who commands and steers it is the captain."
+   }
+  ],
+  "u": "A shipowner owns one or more ships, usually to carry cargo or passengers for profit, and the word appears mostly in shipping law, insurance and trade news. Ownership does not mean command: the shipowner hires the captain and crew. It is normally written as one word, though ship owner also exists, and it is narrower than ship operator."
+ },
+ "shoulder": {
+  "mis": [
+   {
+    "w": "He shrugged his shoulder and walked away.",
+    "r": "He shrugged his shoulders and walked away.",
+    "why": "A shrug uses both shoulders, so the plural is the natural form."
+   },
+   {
+    "w": "I have a pain on my shoulder.",
+    "r": "I have a pain in my shoulder.",
+    "why": "Pain is felt in a body part, so use in rather than on."
+   }
+  ],
+  "u": "Shoulder is the body part where an arm joins the torso, and English often uses the plural for two sides: broad shoulders, shrug your shoulders. Figurative phrases are common: a shoulder to cry on means comfort, and carrying a weight on your shoulders means bearing responsibility. As a road word, the shoulder is the edge strip beside the lane."
+ },
+ "shrink": {
+  "mis": [
+   {
+    "w": "My sweater shrinked in the wash.",
+    "r": "My sweater shrank in the wash.",
+    "why": "Shrink is irregular: shrink, shrank, shrunk."
+   },
+   {
+    "w": "Do not shrink to ask for help.",
+    "r": "Do not shrink from asking for help.",
+    "why": "The phrasal pattern is shrink from followed by an -ing form."
+   }
+  ],
+  "u": "Shrink means to become smaller, by itself (clothes shrink in the wash) or by pressure (a shrinking market). Its forms are shrink, shrank, shrunk. It can also describe recoiling out of fear or reluctance, as in shrink from a challenge. In informal US English a shrink is a therapist, so avoid that sense in formal writing."
+ },
+ "silver": {
+  "mis": [
+   {
+    "w": "This spoon is made by silver.",
+    "r": "This spoon is made of silver.",
+    "why": "Use made of for the material something is built from."
+   },
+   {
+    "w": "I bought two silvers.",
+    "r": "I bought two silver rings.",
+    "why": "Silver as a metal is uncountable, so name the object that is countable."
+   }
+  ],
+  "u": "Silver is a precious white-grey metal and also its colour. As a metal it is uncountable, so name the object when you count: two silver rings, not two silvers. It often appears in sterling silver, a silver medal (second place) and the proverb every cloud has a silver lining. In British English it can also mean silver cutlery or coins."
+ },
+ "sinew": {
+  "mis": [
+   {
+    "w": "The sinew connects bone to bone.",
+    "r": "The sinew connects muscle to bone.",
+    "why": "A sinew, or tendon, joins muscle to bone, while a ligament joins bone to bone."
+   },
+   {
+    "w": "He strained every sinews to win.",
+    "r": "He strained every sinew to win.",
+    "why": "After every, the noun stays singular."
+   }
+  ],
+  "u": "Sinew is tough tissue that joins muscle to bone, and the everyday word is tendon. Sinew feels older and more literary; it also appears in meat and in phrases about effort, such as strain every sinew. In the plural, sinews can mean physical strength, as in the sinews of war meaning funds. It does not mean the same as muscle itself."
+ },
+ "sir": {
+  "mis": [
+   {
+    "w": "Excuse me, Sir Smith.",
+    "r": "Excuse me, Mr Smith.",
+    "why": "Sir is not used with a surname; use Mr Smith, or Sir with a first name for knights."
+   },
+   {
+    "w": "She called her female teacher sir.",
+    "r": "She called her female teacher ma'am.",
+    "why": "Sir is for men; the polite form for women is ma'am or madam."
+   }
+  ],
+  "u": "Sir is a polite way of addressing a man, especially in shops, schools, the military and service jobs: Yes, sir. It stands alone, not before a surname. It is also a British title for knights, always with a first name: Sir Elton or Sir Elton John, never Sir John alone unless that is the name. Dear Sir opens formal letters."
+ },
+ "slag": {
+  "mis": [
+   {
+    "w": "They melted the slags.",
+    "r": "They melted the slag.",
+    "why": "In metallurgy slag is uncountable, so it has no plural."
+   },
+   {
+    "w": "Steel slags are used in road building.",
+    "r": "Steel slag is used in road building.",
+    "why": "Use the singular uncountable form with is."
+   }
+  ],
+  "u": "Slag is the glassy by-product that floats on molten metal when ore is smelted, and a heap of it is a slag heap. It is uncountable and technical, though blast furnace slag has uses in cement and roads, so it is not always plain waste. Dross is the scum on molten metal in general, while slag comes from the smelting process."
+ },
+ "slowly": {
+  "mis": [
+   {
+    "w": "The economy is growing slowlier.",
+    "r": "The economy is growing more slowly.",
+    "why": "Adverbs ending in -ly form the comparative with more, not -er."
+   },
+   {
+    "w": "He is a slowly runner.",
+    "r": "He is a slow runner.",
+    "why": "Before a noun use the adjective slow, not the adverb."
+   }
+  ],
+  "u": "Slowly is the adverb of slow and describes how an action is done or how fast something changes: speak slowly, change slowly. For the comparative, say more slowly, not slowlier. The proverb slowly but surely praises steady progress. Gradually stresses change by small steps over time, while slowly simply focuses on low speed."
+ },
+ "smallpox": {
+  "mis": [
+   {
+    "w": "Smallpoxes killed millions of people.",
+    "r": "Smallpox killed millions of people.",
+    "why": "Disease names like smallpox are uncountable and take no plural."
+   },
+   {
+    "w": "Small pox is a serious disease.",
+    "r": "Smallpox is a serious disease.",
+    "why": "Write smallpox as one word."
+   }
+  ],
+  "u": "Smallpox is a deadly viral disease, once widespread, that was declared eradicated worldwide in 1980 after a vaccination campaign. It is uncountable and written as one word, usually with the verb die of. Variola is the medical name of the virus and disease. It is unrelated to chickenpox, a much milder illness."
+ },
+ "smoke": {
+  "mis": [
+   {
+    "w": "There were many smokes in the room.",
+    "r": "There was a lot of smoke in the room.",
+    "why": "Smoke is usually uncountable, so use a lot of, not many."
+   },
+   {
+    "w": "The room was full with smoke.",
+    "r": "The room was full of smoke.",
+    "why": "The correct preposition after full is of."
+   }
+  ],
+  "u": "As a noun, smoke is the grey or black cloud produced by burning, and it is normally uncountable: a lot of smoke, a cloud of smoke. The proverb where there is smoke, there is fire means rumors often have a cause. It differs from fumes, which suggests harmful gases, and from smog, which is air pollution over a city."
+ },
+ "smoker": {
+  "mis": [
+   {
+    "w": "I am smoker.",
+    "r": "I am a smoker.",
+    "why": "A singular job-like noun needs the article a."
+   },
+   {
+    "w": "He is a smoke.",
+    "r": "He is a smoker.",
+    "why": "The person is a smoker; smoke is the gas or the verb."
+   }
+  ],
+  "u": "A smoker is someone who smokes tobacco regularly, so a person who tried one cigarette is not a smoker. Useful partners are heavy smoker, chain smoker, former smoker and non-smoker. In British usage a smoker can also mean a railway carriage for smokers in older texts. Both smokers and non-smokers are affected by secondhand smoke."
+ },
+ "sociality": {
+  "mis": [
+   {
+    "w": "Dogs show high sociable.",
+    "r": "Dogs show high sociality.",
+    "why": "After high you need a noun, so use sociality, not sociable."
+   },
+   {
+    "w": "Sociality are common in ants.",
+    "r": "Sociality is common in ants.",
+    "why": "Sociality is an uncountable noun and takes a singular verb."
+   }
+  ],
+  "u": "Sociality is a mainly scientific word for the tendency of a species or person to live in groups and interact with others. Biologists study the sociality of ants and primates; psychologists use it for human social needs. It is more abstract than sociability, which describes a friendly, outgoing nature. Do not use it in casual talk about a party guest."
+ },
+ "sociobiology": {
+  "mis": [
+   {
+    "w": "Sociobiology studies about animals' behavior.",
+    "r": "Sociobiology studies animals' behavior.",
+    "why": "Studies is transitive here, so no about is needed."
+   },
+   {
+    "w": "She is a sociobiology.",
+    "r": "She is a sociobiologist.",
+    "why": "The word for the person is sociobiologist; sociobiology is the field."
+   }
+  ],
+  "u": "Sociobiology is the study of social behavior in animals and humans through the lens of evolution, popularized by E. O. Wilson in 1975. It stays controversial when applied to people, so critics link it to genetic determinism. It is a field name, uncountable, with person sociobiologist. Behavioral ecology is a closely related modern term."
+ },
+ "sociologist": {
+  "mis": [
+   {
+    "w": "He is a sociology.",
+    "r": "He is a sociologist.",
+    "why": "Sociology is the subject; the person is a sociologist."
+   },
+   {
+    "w": "A sociologist study society.",
+    "r": "A sociologist studies society.",
+    "why": "A singular subject needs the verb ending -s."
+   }
+  ],
+  "u": "A sociologist is an academic or researcher who studies society, groups and social behavior, using surveys, statistics and fieldwork. The word sounds neutral and professional; add a field before it for precision (urban sociologist). Do not confuse it with a psychologist, who studies the individual mind, or with a social worker, who helps people directly."
+ },
+ "soft": {
+  "mis": [
+   {
+    "w": "She speaks soft.",
+    "r": "She speaks softly.",
+    "why": "The verb speaks needs the adverb softly, not the adjective."
+   },
+   {
+    "w": "This pillow is more soft than that one.",
+    "r": "This pillow is softer than that one.",
+    "why": "One-syllable adjectives form the comparative with -er."
+   }
+  ],
+  "u": "Soft can describe touch (a soft towel), sound (a soft voice), light and even attitudes: having a soft spot for someone means loving them. A soft drink has no alcohol. In criticism, calling a person soft may mean weak or too lenient, so it can offend. It is the opposite of hard in physical senses and of loud for sounds."
+ },
+ "softness": {
+  "mis": [
+   {
+    "w": "I love the soft of this blanket.",
+    "r": "I love the softness of this blanket.",
+    "why": "After the you need a noun, so form softness from soft."
+   },
+   {
+    "w": "These towels have many softnesses.",
+    "r": "These towels have a lot of softness.",
+    "why": "Softness is uncountable and cannot be pluralized."
+   }
+  ],
+  "u": "Softness is the quality of being soft, and advertisements use it for fabrics, skin and bread: extra softness, softness to the touch. It can also mean a gentle manner or voice, though gentleness is more common for people. It is uncountable. Unlike softening, which is the process of becoming soft, softness is the state itself."
+ },
+ "soldier": {
+  "mis": [
+   {
+    "w": "The soldiers was tired after the march.",
+    "r": "The soldiers were tired after the march.",
+    "why": "A plural subject takes were, not was."
+   },
+   {
+    "w": "He joined the soldier last year.",
+    "r": "He joined the army last year.",
+    "why": "You join an organization such as the army, not the person soldier."
+   }
+  ],
+  "u": "A soldier is a member of an army, not of a navy or air force, who sail or fly; the general term is service member. As a verb, soldier on means to keep going despite difficulty. Soldier covers ranks from private upward, whereas warrior is a literary or historical word and fighter often means a non-regular combatant."
+ },
+ "solute": {
+  "mis": [
+   {
+    "w": "Water is the solute and sugar is the solvent.",
+    "r": "Sugar is the solute and water is the solvent.",
+    "why": "The solute is what dissolves; the solvent is what does the dissolving."
+   },
+   {
+    "w": "The solutes dissolves in water.",
+    "r": "The solutes dissolve in water.",
+    "why": "A plural subject takes dissolve without -s."
+   }
+  ],
+  "u": "A solute is the substance that dissolves in a liquid to form a solution; the liquid that does the dissolving is the solvent. In salt water, salt is the solute and water is the solvent. The word is technical and used mainly in chemistry and biology, usually with solvent. Remember the spelling: solute ends in -ute, and solution is a different noun."
+ },
+ "solve": {
+  "mis": [
+   {
+    "w": "I can't solve with this problem.",
+    "r": "I can't solve this problem.",
+    "why": "Solve is transitive, so do not add with before the object."
+   },
+   {
+    "w": "Can you solve me this question?",
+    "r": "Can you help me solve this question?",
+    "why": "Solve does not take a person as an indirect object; use help me solve."
+   }
+  ],
+  "u": "Solve means to find the answer to or a way of dealing with a problem, puzzle or crime. Its object is the problem itself, not the person with the problem, so say help someone solve it. It is more final than try to fix: a solved case is closed. Resolve is more formal and suits disputes, while crack is informal."
+ },
+ "somewhere": {
+  "mis": [
+   {
+    "w": "I want to go to somewhere warm.",
+    "r": "I want to go somewhere warm.",
+    "why": "Somewhere already includes the idea of a place, so no to is needed."
+   },
+   {
+    "w": "She lives somewhere in near the station.",
+    "r": "She lives somewhere near the station.",
+    "why": "Do not stack two prepositions; use somewhere near."
+   }
+  ],
+  "u": "Somewhere points to an unknown or unnamed place, and as an adverb it needs no preposition: go somewhere, live somewhere. It can precede an adjective (somewhere nice) or an infinitive (somewhere to stay). In American English someplace is common in speech. Use anywhere in negatives and questions: I can't find it anywhere."
+ },
+ "sorcery": {
+  "mis": [
+   {
+    "w": "He was accused for sorcery.",
+    "r": "He was accused of sorcery.",
+    "why": "The verb accuse takes of before the charge."
+   },
+   {
+    "w": "They believed in many sorceries.",
+    "r": "They believed in sorcery.",
+    "why": "Sorcery is uncountable in this sense, so use no plural."
+   }
+  ],
+  "u": "Sorcery is the use of magic, especially evil magic involving spirits, and the practitioner is a sorcerer. It is darker than magic, which can be entertainment, and it suggests a power attained through learning rather than birth. Historically, accused of sorcery was a serious charge. In fantasy it often pairs with swords: sword and sorcery."
+ },
+ "sort": {
+  "mis": [
+   {
+    "w": "What sort books do you like?",
+    "r": "What sort of books do you like?",
+    "why": "Sort needs of before the thing you are classifying."
+   },
+   {
+    "w": "I like all sort of music.",
+    "r": "I like all sorts of music.",
+    "why": "All is followed by the plural sorts when you mean many types."
+   }
+  ],
+  "u": "As a noun, sort means a type or category: what sort of food do you like? The pattern is sort of plus noun, and in casual speech sort of before an adjective means somewhat. It is more conversational than type and is close to kind. Do not confuse it with the verb sort, which means to arrange things in order or groups."
+ },
+ "speaker": {
+  "mis": [
+   {
+    "w": "He is a native speaker English.",
+    "r": "He is a native speaker of English.",
+    "why": "Use of to connect speaker with the language."
+   },
+   {
+    "w": "She is a good speak.",
+    "r": "She is a good speaker.",
+    "why": "The person doing the action is the speaker; speak is the verb."
+   }
+  ],
+  "u": "A speaker can be a person who talks to an audience, someone who uses a language (an English speaker) or a device that plays sound. Context makes the meaning clear: guest speaker, native speaker, Bluetooth speaker. In politics, the Speaker chairs a parliament. It is more neutral than orator, which suggests skilled, powerful public speech."
+ },
+ "spy": {
+  "mis": [
+   {
+    "w": "He spied the neighbour every night.",
+    "r": "He spied on the neighbour every night.",
+    "why": "In the sense of secretly watching, spy takes on before the person."
+   },
+   {
+    "w": "She spyed on her rivals.",
+    "r": "She spied on her rivals.",
+    "why": "Change y to i before -ed: spied."
+   }
+  ],
+  "u": "As a verb, spy means to watch or gather information secretly, usually spy on someone or spy for a country. Without on, spy is a literary word meaning to notice something at a distance. It is more serious than snoop, which is casual, nosy prying. The noun spy is a person doing this, and spying is the activity."
+ },
+ "squalor": {
+  "mis": [
+   {
+    "w": "They live in a squalor.",
+    "r": "They live in squalor.",
+    "why": "Squalor is uncountable, so no article is needed."
+   },
+   {
+    "w": "The room was squalor.",
+    "r": "The room was squalid.",
+    "why": "The adjective is squalid; squalor is the noun."
+   }
+  ],
+  "u": "Squalor is extreme dirtiness and misery, especially from poverty or neglect, and it usually follows in: live in squalor, sink into squalor. It is uncountable and strongly negative, describing both the dirt and the wretched conditions. The matching adjective is squalid. Filth focuses on the dirt itself; squalor adds the sense of a miserable, uncared-for place."
+ },
+ "square": {
+  "mis": [
+   {
+    "w": "Square has four equal sides.",
+    "r": "A square has four equal sides.",
+    "why": "A singular countable noun needs a or the."
+   },
+   {
+    "w": "The area of a square is the side multiply by itself.",
+    "r": "The area of a square is the side multiplied by itself.",
+    "why": "Use the past participle multiplied after the noun."
+   }
+  ],
+  "u": "As a noun, square names a shape with four equal sides and right angles, or an open public area in a town: Trafalgar Square, the main square. In maths, a number's square is that number multiplied by itself, written 5 squared. The idiom back to square one means starting again. Plaza and piazza suit foreign or American contexts; square is the common English word."
+ },
+ "squeeze": {
+  "mis": [
+   {
+    "w": "Five people squeezed to the small car.",
+    "r": "Five people squeezed into the small car.",
+    "why": "Use into to show entering a tight space."
+   },
+   {
+    "w": "She squeese the lemon.",
+    "r": "She squeezes the lemon.",
+    "why": "The spelling is squeeze, with two e's and a present-tense -s for she."
+   }
+  ],
+  "u": "Squeeze means to press something firmly to get liquid out (squeeze a lemon), to hold tightly, or to push into a small space. Figuratively it describes pressure on money, as in squeeze profits or a cost squeeze. It is gentler than crush, which destroys the shape, and is more physical than press."
+ },
+ "stair": {
+  "mis": [
+   {
+    "w": "She ran up the stair.",
+    "r": "She ran up the stairs.",
+    "why": "Going between floors is expressed with the plural stairs."
+   },
+   {
+    "w": "I live on the second stair.",
+    "r": "I live on the second floor.",
+    "why": "A floor is a level of a building, while a stair is a single step."
+   }
+  ],
+  "u": "A stair is one step in a set of steps, but we normally say the stairs for the whole set, in the plural: go up the stairs, fall down the stairs. A stair also appears in compounds like stair lift or staircase, the whole structure. Stairs are inside a building; steps are often outside. Each stair is usually called a step."
+ },
+ "steam": {
+  "mis": [
+   {
+    "w": "The engine ran out from steam.",
+    "r": "The engine ran out of steam.",
+    "why": "The idiom is run out of steam, not run out from."
+   },
+   {
+    "w": "There were many steams in the bathroom.",
+    "r": "There was a lot of steam in the bathroom.",
+    "why": "Steam is uncountable, so use a lot of and a singular verb."
+   }
+  ],
+  "u": "Steam is the hot gas formed when water boils, and it also names the power it produces: a steam engine. It is uncountable. In idioms it is lively: let off steam means to release anger or energy, and run out of steam means to lose energy. Steam is more precise than vapor, which can come from any liquid, and hotter than mist."
+ },
+ "steep": {
+  "mis": [
+   {
+    "w": "The road was very steeply.",
+    "r": "The road was very steep.",
+    "why": "After be, use the adjective steep, not an adverb."
+   },
+   {
+    "w": "The hill is more steep than that one.",
+    "r": "The hill is steeper than that one.",
+    "why": "One-syllable adjectives form the comparative with -er."
+   }
+  ],
+  "u": "Steep describes a slope rising or falling sharply (a steep hill), a rapid change (a steep rise in prices) or a price that feels too high: those fees are a bit steep. The adverb is steeply: prices rose steeply. Steep is milder than sheer, which suggests an almost vertical surface, and it is the common spoken word."
+ },
+ "stethoscope": {
+  "mis": [
+   {
+    "w": "The doctor listened my chest with stethoscope.",
+    "r": "The doctor listened to my chest with a stethoscope.",
+    "why": "Listen needs to before its object, and the instrument needs an article."
+   },
+   {
+    "w": "The nurse had a stethoskope.",
+    "r": "The nurse had a stethoscope.",
+    "why": "The spelling is stethoscope, with -scope ending."
+   }
+  ],
+  "u": "A stethoscope is the instrument doctors use to listen to the heart and lungs, with a chest piece and two earpieces. It is a countable noun, so say a stethoscope. The usual verbs are use, wear, place and listen with. Draped around the neck, it is a symbol of the medical profession. Scope is an informal short form."
+ },
+ "stone": {
+  "mis": [
+   {
+    "w": "The bridge is made by stone.",
+    "r": "The bridge is made of stone.",
+    "why": "Use made of for the material; by is for who did it."
+   },
+   {
+    "w": "The beach is a stone throw from here.",
+    "r": "The beach is a stone's throw from here.",
+    "why": "The idiom needs the possessive: a stone's throw."
+   }
+  ],
+  "u": "Stone is hard solid mineral material (a stone wall) and also a single piece of it. In Britain, stone is a unit of weight equal to 14 pounds, and the plural does not change (ten stone). It is used in idioms: a stepping stone is a step toward a goal, and kill two birds with one stone. Rock is bigger or more natural than a small stone."
+ },
+ "store": {
+  "mis": [
+   {
+    "w": "I went to the store for buy milk.",
+    "r": "I went to the store to buy milk.",
+    "why": "Use to plus the base verb to express purpose."
+   },
+   {
+    "w": "She works in a shoe's store.",
+    "r": "She works in a shoe store.",
+    "why": "A noun modifier stays plain, with no apostrophe or s."
+   }
+  ],
+  "u": "In American English, store is the usual word for a place that sells things, where British speakers prefer shop. Store also appears in compounds such as grocery store, department store and app store. As a verb or a noun it also means keep or a supply: store food, a store of wisdom. In store means about to happen."
+ },
+ "storm": {
+  "mis": [
+   {
+    "w": "Today is a storm.",
+    "r": "There is a storm today.",
+    "why": "Use there is for the presence of a storm, not today is."
+   },
+   {
+    "w": "It was a storm weather.",
+    "r": "It was stormy weather.",
+    "why": "The adjective stormy modifies weather; storm is the noun."
+   }
+  ],
+  "u": "A storm is bad weather with strong wind and rain, snow or thunder. Kinds include thunderstorm, snowstorm and sandstorm, written as one word. Figuratively, storm means a violent outburst of emotion or controversy (a storm of protest), and weather the storm means to survive hard times. It is wider than gale, which stresses wind speed."
+ }
+}
