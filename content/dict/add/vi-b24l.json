@@ -1,0 +1,737 @@
+{
+ "now": {
+  "mis": [
+   {
+    "w": "I have lived here since now five years.",
+    "r": "I have lived here for five years now.",
+    "why": "Since cần một mốc thời gian bắt đầu; for đi với một khoảng thời gian, còn now có thể đặt ở cuối câu."
+   },
+   {
+    "w": "I am studying now English.",
+    "r": "I am studying English now.",
+    "why": "Trạng từ chỉ thời gian như now thường đứng cuối hoặc đầu mệnh đề, không chen giữa động từ và tân ngữ."
+   }
+  ],
+  "u": "Now chỉ thời điểm đang nói, nên đi tự nhiên với thì hiện tại tiếp diễn (I am working now). Đặt ở đầu câu để tạo đối lập (Now we know) hoặc ở cuối để đưa thông tin thường. Just now nghĩa là vừa mới và dùng với thì quá khứ đơn, còn right now nhấn mạnh sự khẩn trương. Đừng dùng now với quá khứ đơn để nói gần đây."
+ },
+ "once": {
+  "mis": [
+   {
+    "w": "I have been to Japan one time ago.",
+    "r": "I went to Japan once.",
+    "why": "Once là trạng từ thông thường chỉ một lần; one time ago không phải tiếng Anh và thì cần là quá khứ."
+   },
+   {
+    "w": "I visit my grandmother one time a month.",
+    "r": "I visit my grandmother once a month.",
+    "why": "Khi nói tần suất, tiếng Anh dùng once, twice, three times chứ không dùng one time."
+   }
+  ],
+  "u": "Once làm trạng từ nghĩa là một lần duy nhất (once a day) hoặc ở một thời điểm nào đó trong quá khứ (he once lived in Rome). Người học hay nói one time; once ngắn gọn và tự nhiên hơn, còn với số lớn hơn thì three times vẫn đúng. At once nghĩa là ngay lập tức. Làm liên từ, once nghĩa là ngay khi, đừng nhầm hai cách dùng này."
+ },
+ "one": {
+  "mis": [
+   {
+    "w": "One of my friend lives in Hue.",
+    "r": "One of my friends lives in Hue.",
+    "why": "Sau one of phải dùng danh từ số nhiều vì nó chỉ một nhóm."
+   },
+   {
+    "w": "There are one hundreds students here.",
+    "r": "There are one hundred students here.",
+    "why": "Các số như hundred không thêm -s khi đứng sau một con số."
+   }
+  ],
+  "u": "Làm số đếm, one đứng trước danh từ số ít (one apple) và đi với động từ số ít. Cụm one of cần danh từ số nhiều và động từ số ít: one of the books is missing. Đừng thêm -s vào hundred, thousand, million sau một con số. Phát âm giống won chứ không giống chữ o, đây là chỗ người mới học hay sai."
+ },
+ "opinion": {
+  "mis": [
+   {
+    "w": "According to my opinion, the film is boring.",
+    "r": "In my opinion, the film is boring.",
+    "why": "Cụm cố định là in my opinion; according to dùng cho người khác hoặc nguồn tin."
+   },
+   {
+    "w": "I have an opinion to eat out tonight.",
+    "r": "I have an idea: let's eat out tonight.",
+    "why": "Opinion là điều bạn nghĩ về một việc, không phải kế hoạch hay gợi ý; gợi ý là idea."
+   }
+  ],
+  "u": "Opinion là quan điểm cá nhân mà người khác có thể không chia sẻ, nên hay đi kèm in my opinion, I think hoặc personally. Dùng với give, express, share, hold, và nói ask for someone's opinion. Nó khác fact, thứ có thể chứng minh được. Public opinion là điều đa số người nghĩ, còn a second opinion là ý kiến thêm của bác sĩ khác."
+ },
+ "out": {
+  "mis": [
+   {
+    "w": "She went out the room.",
+    "r": "She went out of the room.",
+    "why": "Khi là trạng từ, out cần of trước danh từ chỉ nơi chốn: out of the room."
+   },
+   {
+    "w": "The manager is not in, he is outing.",
+    "r": "The manager is out.",
+    "why": "Ở đây out là trạng từ hoặc tính từ, không phải động từ nên không thêm -ing."
+   }
+  ],
+  "u": "Làm trạng từ, out nghĩa là ra khỏi bên trong: go out, take out, run out. Nó tạo nhiều cụm động từ mà nghĩa không phải lúc nào cũng rõ, như find out, work out, give out. Trước danh từ chỉ nơi chốn phải thêm of (out of the car). Trong lời nói, he is out có thể nghĩa là anh ấy vắng mặt khỏi văn phòng, cách nói lịch sự để từ chối giúp."
+ },
+ "outside": {
+  "mis": [
+   {
+    "w": "The children are playing in outside.",
+    "r": "The children are playing outside.",
+    "why": "Outside đã là trạng từ chỉ nơi chốn nên không cần giới từ đứng trước."
+   },
+   {
+    "w": "She is waiting outside the school building of.",
+    "r": "She is waiting outside the school building.",
+    "why": "Làm giới từ, outside đi thẳng với danh từ; không thêm of ở cuối."
+   }
+  ],
+  "u": "Outside làm trạng từ khi không có tân ngữ (wait outside), làm giới từ khi có tân ngữ (outside the bank), và làm tính từ trước danh từ (the outside wall). Đừng đặt in hay at trước trạng từ này. Nó trái nghĩa với inside. Outdoors gần nghĩa, nhưng thường nói về hoạt động ngoài trời hơn là vị trí so với một tòa nhà."
+ },
+ "paint": {
+  "mis": [
+   {
+    "w": "She paints her house last weekend.",
+    "r": "She painted her house last weekend.",
+    "why": "Cụm last weekend đòi hỏi thì quá khứ đơn."
+   },
+   {
+    "w": "I painted with a brush on the wall in blue.",
+    "r": "I painted the wall blue.",
+    "why": "Paint nhận vật được sơn làm tân ngữ, và màu đứng ngay sau đó."
+   }
+  ],
+  "u": "Làm động từ, paint có thể là phủ màu lên bề mặt (paint the fence) hoặc vẽ tranh (paint a landscape). Ở nghĩa đầu, bề mặt là tân ngữ và màu theo sau: paint the door green. Dùng draw cho tranh vẽ bằng bút chì hoặc bút mực. Paint còn dùng theo nghĩa bóng, như paint a picture of, nghĩa là mô tả chi tiết."
+ },
+ "palpably": {
+  "mis": [
+   {
+    "w": "The room was palpable tense.",
+    "r": "The room was palpably tense.",
+    "why": "Từ bổ nghĩa cho một tính từ phải là trạng từ, nên dùng palpably."
+   },
+   {
+    "w": "He was palpably to be angry.",
+    "r": "He was palpably angry.",
+    "why": "Palpably đứng ngay trước tính từ hoặc động từ, không cần to."
+   }
+  ],
+  "u": "Palpably là trạng từ trang trọng cho cảm xúc hoặc tình trạng mạnh đến mức gần như chạm vào được. Thường đứng trước tính từ chỉ cảm xúc, như palpably nervous, hoặc trước động từ (the tension palpably rose). Nó mạnh hơn noticeably, từ trung tính và đời thường. Từ này phổ biến trong báo chí và văn chương, nhưng nghe nặng nề trong hội thoại thân mật."
+ },
+ "pay": {
+  "mis": [
+   {
+    "w": "I paid him for the taxi to.",
+    "r": "I paid for the taxi.",
+    "why": "Pay for đi với món được mua; không thêm to thừa."
+   },
+   {
+    "w": "I will pay you the bill tomorrow.",
+    "r": "I will pay the bill tomorrow.",
+    "why": "Pay nhận hóa đơn hoặc người nhận, và for cho món hàng: pay the bill, pay him for the repair."
+   }
+  ],
+  "u": "Pay bất quy tắc: pay, paid, paid. Nó nhận tiền hoặc hóa đơn làm tân ngữ (pay the rent), người nhận làm tân ngữ gián tiếp (pay him), và for trước món hàng (pay for lunch). Lưu ý pay attention, không phải give attention. Charge nói về số tiền người bán đòi, còn pay là số tiền người mua đưa."
+ },
+ "pen": {
+  "mis": [
+   {
+    "w": "Can I borrow your pencil to write in ink?",
+    "r": "Can I borrow your pen to write in ink?",
+    "why": "Pencil dùng chì, không dùng mực; hai từ chỉ hai dụng cụ khác nhau."
+   },
+   {
+    "w": "I wrote my name by a pen.",
+    "r": "I wrote my name with a pen.",
+    "why": "Dùng with, không dùng by, cho dụng cụ cầm trên tay."
+   }
+  ],
+  "u": "Pen viết bằng mực, còn pencil viết bằng chì có thể tẩy được. Nó đếm được (two pens), và dụng cụ được giới thiệu bằng with (write with a pen). Ở trường, giáo viên đôi khi yêu cầu dùng pen thay vì pencil trong bài thi. Pen còn có nghĩa là chuồng nhỏ nhốt gia súc, một từ khác viết giống hệt."
+ },
+ "phrase": {
+  "mis": [
+   {
+    "w": "I do not understand this phrase's meaning.",
+    "r": "I do not understand the meaning of this phrase.",
+    "why": "Với đồ vật thay vì người, cấu trúc of tự nhiên hơn 's."
+   },
+   {
+    "w": "She said a very nice phrases.",
+    "r": "She said a very nice phrase.",
+    "why": "A đi với danh từ số ít; dạng số nhiều phrases không đi với a."
+   }
+  ],
+  "u": "Phrase là một nhóm từ nhỏ diễn đạt ý nhưng không nhất thiết là câu hoàn chỉnh, như in the morning. Trong đời thường, người ta cũng dùng nó cho một câu nói hay thành ngữ ngắn (a handy phrase). Nó khác word và khác sentence, vốn cần chủ ngữ và động từ. Giáo viên thường bảo học viên học cụm từ cùng nhau để nói tự nhiên."
+ },
+ "piece": {
+  "mis": [
+   {
+    "w": "She gave me two advices.",
+    "r": "She gave me two pieces of advice.",
+    "why": "Advice là danh từ không đếm được nên đếm bằng pieces of."
+   },
+   {
+    "w": "I need a piece of informations.",
+    "r": "I need a piece of information.",
+    "why": "Sau a piece of, danh từ không đếm được giữ nguyên số ít."
+   }
+  ],
+  "u": "Piece cho phép đếm những thứ thường không đếm được: a piece of advice, news, furniture hay information. Nó còn chỉ một phần tách ra từ tổng thể (a piece of cake) hoặc một món trong bộ (a chess piece). Đừng nói two furnitures mà nói two pieces of furniture. In one piece nghĩa là nguyên vẹn, và piece by piece nghĩa là từ từ."
+ },
+ "pig": {
+  "mis": [
+   {
+    "w": "The pig is eating, it makes oink.",
+    "r": "The pig is eating and the pig oinks.",
+    "why": "Pig là danh từ đếm được và tiếng kêu là do con vật tự phát ra, không dùng it như vậy."
+   },
+   {
+    "w": "We eat pig for dinner.",
+    "r": "We eat pork for dinner.",
+    "why": "Thịt của con lợn gọi là pork; pig chỉ con vật."
+   }
+  ],
+  "u": "Pig là con vật; pork là thịt, còn bacon và ham là các sản phẩm riêng. Nó đếm được (three pigs). Gọi một người là pig là lời xúc phạm nghĩa là bẩn hoặc tham ăn, nên tránh đùa kiểu đó. Hog thường chỉ lợn nuôi to, và boar là lợn rừng đực. Cụm pig out nghĩa là ăn quá nhiều."
+ },
+ "pink": {
+  "mis": [
+   {
+    "w": "She wore a pinky dress.",
+    "r": "She wore a pink dress.",
+    "why": "Pink đã là tính từ; dạng -y thân mật hiếm dùng trong văn viết."
+   },
+   {
+    "w": "The sky became to pink at sunset.",
+    "r": "The sky turned pink at sunset.",
+    "why": "Dùng turn hoặc go cho sự đổi màu, theo sau trực tiếp là màu."
+   }
+  ],
+  "u": "Pink là màu nằm giữa đỏ và trắng. Nó làm tính từ (a pink rose) và danh từ (She loves pink). Dùng turn pink chứ không dùng become to pink. Sắc độ được mô tả bằng pale, light hoặc hot. Trong một số ngữ cảnh nó gợi sức khỏe (in the pink) hoặc nữ tính, tùy văn hóa. Rosy thơ mộng hơn pink thông thường."
+ },
+ "pious": {
+  "mis": [
+   {
+    "w": "He is a piety man.",
+    "r": "He is a pious man.",
+    "why": "Piety là danh từ; tính từ đứng trước man là pious."
+   },
+   {
+    "w": "She is very pious about her work.",
+    "r": "She is very devoted to her work.",
+    "why": "Pious liên quan đến tôn giáo; dùng devoted cho sự tận tụy với công việc."
+   }
+  ],
+  "u": "Pious miêu tả người thể hiện lòng sùng đạo sâu sắc trong đời sống, và thường mang nghĩa tích cực (a pious grandmother). Tuy nhiên nó có thể mang ý chê khi nghĩa là khoe đức hạnh (pious talk), sắc thái mà người học hay bỏ sót. Nó trang trọng hơn religious và cụ thể hơn devout, vốn nhấn mạnh sự chân thành. Pious hopes là mong ước khó thành hiện thực."
+ },
+ "place": {
+  "mis": [
+   {
+    "w": "The meeting will take a place tomorrow.",
+    "r": "The meeting will take place tomorrow.",
+    "why": "Take place là cụm cố định, không có mạo từ."
+   },
+   {
+    "w": "I live in a place near of the station.",
+    "r": "I live in a place near the station.",
+    "why": "Near đi thẳng với danh từ, không có of."
+   }
+  ],
+  "u": "Place là từ chung chỉ vị trí hoặc khu vực. Nó đếm được (many places) và xuất hiện trong các cụm quen thuộc như take place cho sự kiện, in the first place để nhấn mạnh, và out of place cho thứ không phù hợp. Spot chính xác hơn và thân mật, còn location trang trọng hơn."
+ },
+ "plane": {
+  "mis": [
+   {
+    "w": "I went to Hanoi with plane.",
+    "r": "I went to Hanoi by plane.",
+    "why": "Phương tiện được giới thiệu bằng by cộng danh từ không có mạo từ."
+   },
+   {
+    "w": "We took the plane in 8 o'clock.",
+    "r": "We took the plane at 8 o'clock.",
+    "why": "Giờ trên đồng hồ dùng at, không dùng in."
+   }
+  ],
+  "u": "Plane là dạng ngắn hằng ngày của airplane. Cấu trúc là by plane không có mạo từ, nhưng bạn board hoặc catch a plane, và máy bay takes off rồi lands. Aircraft bao gồm mọi máy bay kể cả trực thăng, còn jet gợi máy bay động cơ nhanh. Tiếng Anh Anh vẫn dùng aeroplane, người Mỹ hiếm nói."
+ },
+ "play": {
+  "mis": [
+   {
+    "w": "I play the football every Sunday.",
+    "r": "I play football every Sunday.",
+    "why": "Môn thể thao đi với play, không có mạo từ."
+   },
+   {
+    "w": "He plays guitar very well.",
+    "r": "He plays the guitar very well.",
+    "why": "Nhạc cụ cần mạo từ the trong tiếng Anh chuẩn."
+   }
+  ],
+  "u": "Play bao gồm trò chơi, thể thao, âm nhạc và diễn xuất. Thể thao không có mạo từ (play tennis) nhưng nhạc cụ dùng the (play the piano). Theo sau là with cho đồ chơi và người (play with a ball). Dùng go cộng -ing cho các hoạt động như swimming, không dùng play. Play a role mang nghĩa trừu tượng nên hợp với tiếng Anh công việc cũng như sân khấu."
+ },
+ "playground": {
+  "mis": [
+   {
+    "w": "The children are in the play ground.",
+    "r": "The children are in the playground.",
+    "why": "Playground viết liền thành một từ."
+   },
+   {
+    "w": "We went to a playground for play football.",
+    "r": "We went to a playground to play football.",
+    "why": "Mục đích dùng to cộng động từ nguyên mẫu, không dùng for."
+   }
+  ],
+  "u": "Playground là khu vực ngoài trời cho trẻ em, thường có xích đu và cầu trượt. Trong tiếng Anh Anh, học sinh cũng chơi ở sân trường trong giờ ra chơi. Giới từ thường là in the playground. Nó đếm được và khác park, lớn hơn và cho mọi người, hay pitch, sân thể thao có vạch kẻ."
+ },
+ "please": {
+  "mis": [
+   {
+    "w": "Please to sit down.",
+    "r": "Please sit down.",
+    "why": "Từ lịch sự please đứng thẳng trước động từ nguyên mẫu không có to."
+   },
+   {
+    "w": "Please you help me?",
+    "r": "Could you help me, please?",
+    "why": "Please là từ đánh dấu lịch sự và không thể là động từ chính trong lời nhờ này."
+   }
+  ],
+  "u": "Please là trạng từ lịch sự làm dịu lời đề nghị. Có thể đứng đầu (Please sit) hoặc cuối kèm dấu phẩy (Sit down, please). Đi với yes, như Yes, please, là chấp nhận lời đề nghị. Nói to hoặc thiếu please có thể nghe bất lịch sự. Làm động từ, please nghĩa là làm ai hài lòng, một cách dùng khác, như hard to please."
+ },
+ "point": {
+  "mis": [
+   {
+    "w": "There is no point to go there.",
+    "r": "There is no point in going there.",
+    "why": "Cấu trúc cố định là no point in cộng dạng -ing."
+   },
+   {
+    "w": "From my point of view, I agree to you.",
+    "r": "From my point of view, I agree with you.",
+    "why": "Agree đi với with cho người."
+   }
+  ],
+  "u": "Point rất linh hoạt: có thể là ý trong cuộc thảo luận (a fair point), điểm số (win by two points) hoặc một vị trí (the starting point). Các cụm hữu ích là make a point, miss the point và have a point. Nhớ no point in doing something, không phải to do. Làm động từ, nó đi với at để chỉ hướng (point at the board)."
+ },
+ "pointlessness": {
+  "mis": [
+   {
+    "w": "I felt a pointlessness in the task.",
+    "r": "I felt the pointlessness of the task.",
+    "why": "Pointlessness đi với of để chỉ điều vô nghĩa, không dùng in."
+   },
+   {
+    "w": "The pointlessness is for the argument.",
+    "r": "The argument is pointless.",
+    "why": "Tính từ pointless hợp với câu này; pointlessness là danh từ trừu tượng."
+   }
+  ],
+  "u": "Pointlessness là danh từ không đếm được chỉ tính chất không có mục đích. Thường đi sau sheer, utter hoặc sense of, và dùng of để chỉ đối tượng: the pointlessness of arguing. Nó hiếm và mang tính văn viết hơn futility, vốn gợi rằng nỗ lực sẽ thất bại. Trong lời nói hằng ngày, dùng tính từ pointless hoặc nói it is a waste of time."
+ },
+ "pretty": {
+  "mis": [
+   {
+    "w": "The film was pretty a good.",
+    "r": "The film was pretty good.",
+    "why": "Pretty làm trạng từ đứng trước tính từ, không có mạo từ ở giữa."
+   },
+   {
+    "w": "The soup is pretty a little salty.",
+    "r": "The soup is pretty salty.",
+    "why": "Pretty đã nghĩa là khá nên không thêm a little sau nó."
+   }
+  ],
+  "u": "Pretty làm trạng từ mang tính thân mật và nghĩa là khá (pretty tired). Nó làm nhẹ tính từ: pretty good thường kém very good. Phổ biến khi nói nhưng tránh trong văn viết trang trọng, nơi fairly hoặc rather hợp hơn. Tính từ pretty chỉ người hoặc vật đẹp, nên cần kiểm tra từ loại."
+ },
+ "price": {
+  "mis": [
+   {
+    "w": "The price of this shirt is very cheap.",
+    "r": "The price of this shirt is very low.",
+    "why": "Giá thì high hoặc low, còn hàng hóa thì cheap hoặc expensive."
+   },
+   {
+    "w": "How much is the price?",
+    "r": "How much is it?",
+    "why": "How much đã hỏi về giá nên không dùng cả hai."
+   }
+  ],
+  "u": "Price là số tiền được đòi cho hàng hóa hoặc dịch vụ. Dùng high hoặc low với price, còn cheap hoặc expensive với món đồ. Các động từ thường gặp là rise, fall, cut, drop. Cost là số tiền thật sự chi, fare dành cho đi lại, và fee cho dịch vụ hoặc hội viên. Price cũng dùng nghĩa bóng, như pay the price for a mistake."
+ },
+ "princess": {
+  "mis": [
+   {
+    "w": "She is a princess of Mr Brown, the king.",
+    "r": "She is Princess Anne, the king's daughter.",
+    "why": "Princess là danh hiệu đứng trước tên, không dùng of để gắn một người với nhà vua."
+   },
+   {
+    "w": "The princess are beautiful.",
+    "r": "The princess is beautiful.",
+    "why": "Danh từ ở đây là số ít nên động từ cũng là số ít."
+   }
+  ],
+  "u": "Princess là thành viên nữ của hoàng gia, thường là con gái của vua hoặc hoàng hậu, hoặc vợ của hoàng tử. Nó đếm được và là danh hiệu khi đứng trước tên (Princess Anne). Không giống queen, người trị vì hoặc là vợ của vua. Trong truyện, nó hay xuất hiện ở truyện cổ tích, nhưng từ này cũng dùng cho hoàng gia thật."
+ },
+ "put": {
+  "mis": [
+   {
+    "w": "I putted the book on the table.",
+    "r": "I put the book on the table.",
+    "why": "Put bất quy tắc và có cùng dạng ở quá khứ: put, put, put."
+   },
+   {
+    "w": "She put on the coat on the chair.",
+    "r": "She put the coat on the chair.",
+    "why": "Put on the coat nghĩa là mặc vào; để đặt ở đâu đó dùng put the coat on the chair."
+   }
+  ],
+  "u": "Put cần cả tân ngữ lẫn nơi chốn: put the keys on the desk. Dạng put, put, put không đổi, nên ngữ cảnh quyết định thì. Nó tạo nhiều cụm động từ với nghĩa khác nhau, như put on (mặc), put off (hoãn), put up with (chịu đựng). Place và set gọn hơn trong văn trang trọng, còn put là lựa chọn đời thường."
+ },
+ "quick": {
+  "mis": [
+   {
+    "w": "He ran quick in the race.",
+    "r": "He ran fast in the race.",
+    "why": "Sau động từ chuyển động, fast là trạng từ chỉ tốc độ; quick là tính từ."
+   },
+   {
+    "w": "Please come quick.",
+    "r": "Please come quickly.",
+    "why": "Sau động từ, trạng từ quickly là chuẩn; quick chỉ dùng thân mật khi nói."
+   }
+  ],
+  "u": "Quick làm tính từ miêu tả việc làm tốn ít thời gian (a quick shower) hoặc người hành động nhanh (quick to learn). Nó khác fast: a fast car có tốc độ cao, a quick break thì ngắn. Dùng quickly làm trạng từ trong văn trang trọng. Quick cũng nói ai đó hiểu hoặc phản ứng dễ dàng, như a quick mind."
+ },
+ "quickly": {
+  "mis": [
+   {
+    "w": "She walks quick to school.",
+    "r": "She walks quickly to school.",
+    "why": "Động từ được bổ nghĩa bằng trạng từ, nên dùng quickly."
+   },
+   {
+    "w": "The time passed very quickly fast.",
+    "r": "The time passed very quickly.",
+    "why": "Quickly và fast cùng nghĩa ở đây nên chỉ dùng một."
+   }
+  ],
+  "u": "Quickly là trạng từ của quick và miêu tả hành động được làm nhanh thế nào. Thường theo sau động từ hoặc tân ngữ của nó (She answered quickly) và cũng có thể đứng trước quá khứ phân từ (quickly forgotten). Nó trung tính hơn rapidly, nghe kỹ thuật, và swiftly, nghe văn chương. Fast cũng là trạng từ nhưng có cùng dạng với tính từ."
+ },
+ "quiet": {
+  "mis": [
+   {
+    "w": "Please be quite in the library.",
+    "r": "Please be quiet in the library.",
+    "why": "Quiet và quite là hai từ khác nhau; quite nghĩa là khá."
+   },
+   {
+    "w": "He speaks very quiet.",
+    "r": "He speaks very quietly.",
+    "why": "Động từ speaks cần trạng từ quietly."
+   }
+  ],
+  "u": "Quiet miêu tả mức ồn thấp (a quiet street) hoặc người điềm tĩnh ít nói. Hay bị nhầm với quite, một từ khác về chính tả và phát âm. Nói peace and quiet, không nói silence, cho khoảng thời gian yên nghỉ. Silent nghĩa là hoàn toàn không có tiếng, còn quiet cho phép một chút. Làm động từ, quiet down nghĩa là bớt ồn."
+ },
+ "quite": {
+  "mis": [
+   {
+    "w": "It was a quite good film.",
+    "r": "It was quite a good film.",
+    "why": "Quite đứng trước a hoặc an, không chen giữa mạo từ và tính từ."
+   },
+   {
+    "w": "I am quiet tired today.",
+    "r": "I am quite tired today.",
+    "why": "Quiet nghĩa là không ồn; quite là trạng từ nghĩa là khá."
+   }
+  ],
+  "u": "Quite có hai nghĩa. Trước tính từ có thể so sánh mức độ (quite good) nó nghĩa là khá; trước tính từ tuyệt đối (quite perfect) nó nghĩa là hoàn toàn. Trong tiếng Anh Anh nghĩa đầu phổ biến hơn; trong tiếng Anh Mỹ nó thường nghĩa là rất. Trật tự là quite a nice day, quite đứng trước a. Đừng nhầm với quiet, khác chính tả và phát âm."
+ },
+ "rain": {
+  "mis": [
+   {
+    "w": "It rains very strong today.",
+    "r": "It is raining hard today.",
+    "why": "Rain ở đây là động từ và đi với trạng từ hard, không phải strong."
+   },
+   {
+    "w": "I walked under the rain.",
+    "r": "I walked in the rain.",
+    "why": "Tiếng Anh nói in the rain khi ở ngoài lúc mưa; under gợi nơi trú."
+   }
+  ],
+  "u": "Rain là nước rơi từ mây. Nó không đếm được (some rain), nên dạng số nhiều rains chỉ xuất hiện cho mùa mưa ở một số vùng. Dùng heavy hoặc light, không dùng strong hay weak: heavy rain. Làm động từ, nó thường vô nhân xưng (It rains), và dạng tiếp diễn là It is raining. Drizzle là mưa phùn, downpour là mưa to bất chợt."
+ },
+ "ready": {
+  "mis": [
+   {
+    "w": "I am ready for go.",
+    "r": "I am ready to go.",
+    "why": "Ready đi với to cộng động từ hoặc for cộng danh từ."
+   },
+   {
+    "w": "Dinner is ready to eating.",
+    "r": "Dinner is ready to eat.",
+    "why": "Sau ready to dùng động từ nguyên mẫu, không dùng -ing."
+   }
+  ],
+  "u": "Ready miêu tả người hoặc vật đã sẵn sàng hành động. Cấu trúc: be ready to + động từ, be ready for + danh từ, get ready for một sự kiện. Thường theo sau be và chỉ đứng trước danh từ trong từ ghép như ready meal. Ready cũng có thể nghĩa là sẵn lòng (ready to help). Nó ít trang trọng hơn prepared, từ nhấn mạnh sự chuẩn bị từ trước."
+ },
+ "red": {
+  "mis": [
+   {
+    "w": "Her face turned to red.",
+    "r": "Her face turned red.",
+    "why": "Sau turn, màu đi ngay sau không có to."
+   },
+   {
+    "w": "She likes red color.",
+    "r": "She likes red.",
+    "why": "Red đã là một màu nên thêm color là thừa."
+   }
+  ],
+  "u": "Red là màu của máu. Làm tính từ, nó đứng trước danh từ (a red car), và làm danh từ, nó chỉ chính màu đó (dressed in red). Đừng thêm từ color sau nó. Mặt chuyển red có thể chỉ giận hoặc xấu hổ. Red light nghĩa là dừng, và in the red nghĩa là nợ tiền, một cụm tài chính đáng chú ý."
+ },
+ "repeat": {
+  "mis": [
+   {
+    "w": "Can you repeat again?",
+    "r": "Can you repeat that?",
+    "why": "Repeat đã có nghĩa là nói lại nên again là thừa."
+   },
+   {
+    "w": "Please repeat me the number.",
+    "r": "Please repeat the number.",
+    "why": "Repeat nhận điều cần nói làm tân ngữ trực tiếp, không phải người nghe."
+   }
+  ],
+  "u": "Repeat nghĩa là làm hoặc nói điều gì đó lần nữa. Tân ngữ là thứ được lặp lại (repeat the word), và với người dùng repeat after someone. Thêm again nghe thừa. Nói lần hai bằng Could you say that again. Repeat còn nghĩa là học lại một năm, nghĩa mà người mới học ít thấy."
+ },
+ "result": {
+  "mis": [
+   {
+    "w": "As the result, I was late.",
+    "r": "As a result, I was late.",
+    "why": "Cụm cố định là as a result với a, không phải the."
+   },
+   {
+    "w": "The result of the match is win.",
+    "r": "The result of the match is a win.",
+    "why": "Win làm danh từ sau be cần mạo từ."
+   }
+  ],
+  "u": "Result là điều xảy ra do việc khác, hoặc điểm số cuối của bài thi hay trận đấu. Nó đếm được. As a result là từ nối phổ biến, và as a result of đi với danh từ. Consequence gợi tác động nghiêm trọng, còn outcome trung tính. Trong khoa học, results show hoặc reveal điều gì đó, không phải prove."
+ },
+ "rice": {
+  "mis": [
+   {
+    "w": "I ate two rices for lunch.",
+    "r": "I ate two bowls of rice for lunch.",
+    "why": "Rice không đếm được nên đếm bằng từ chỉ vật đựng."
+   },
+   {
+    "w": "I eat the rice every day.",
+    "r": "I eat rice every day.",
+    "why": "Trong câu nói chung, danh từ không đếm được không có mạo từ."
+   }
+  ],
+  "u": "Rice là danh từ thực phẩm không đếm được, nên dùng a bowl, a grain hoặc a cup of rice thay vì a rice. Với ý chung, bỏ mạo từ (rice is cheap). Số nhiều rices chỉ xuất hiện trong văn chuyên ngành về các loại gạo. Nói cooked rice cho cơm và uncooked cho hạt sống. Với cây trồng, rice field và paddy chỉ khu vực canh tác."
+ },
+ "rich": {
+  "mis": [
+   {
+    "w": "The country is rich of oil.",
+    "r": "The country is rich in oil.",
+    "why": "Rich đi với in cho điều nó chứa."
+   },
+   {
+    "w": "He became richly after the deal.",
+    "r": "He became rich after the deal.",
+    "why": "Sau become dùng tính từ, không dùng trạng từ."
+   }
+  ],
+  "u": "Rich có thể miêu tả tiền bạc (a rich family), lượng chất tốt (rich in vitamins), hoặc vị và màu đậm (a rich sauce). Với tài nguyên, nói rich in, không phải rich of. Những người giàu là the rich, một nhóm số nhiều. Wealthy trang trọng hơn và gợi tài sản lâu đời, còn well-off nhẹ hơn."
+ },
+ "ride": {
+  "mis": [
+   {
+    "w": "I rided a horse yesterday.",
+    "r": "I rode a horse yesterday.",
+    "why": "Ride bất quy tắc: ride, rode, ridden."
+   },
+   {
+    "w": "She drives a bicycle to school.",
+    "r": "She rides a bicycle to school.",
+    "why": "Ride dùng cho thứ bạn ngồi lên như xe đạp và ngựa; drive dành cho ô tô."
+   }
+  ],
+  "u": "Ride nghĩa là ngồi lên và điều khiển xe đạp, ngựa hoặc xe máy, và cũng là đi như hành khách (ride the bus). Dạng của nó là ride, rode, ridden. Với xe đạp, ride là động từ đúng; đừng dùng drive. Làm danh từ, take a ride hay give someone a ride rất hữu ích. Nó có thể gợi sự thú vị và di chuyển chậm, khác với travel."
+ },
+ "right": {
+  "mis": [
+   {
+    "w": "I am agree, you are right.",
+    "r": "I agree, you are right.",
+    "why": "Agree là động từ nên không có be đứng trước."
+   },
+   {
+    "w": "He has right.",
+    "r": "He is right.",
+    "why": "Be dùng với right để chỉ đúng; have là sai."
+   }
+  ],
+  "u": "Right có thể nghĩa là đúng (the right answer) hoặc phía đối diện với trái (the right hand). Với người, dùng be right, không dùng have right: you are right. Wrong là đối nghĩa của nghĩa đúng, left là của nghĩa phía. Right now nghĩa là ngay lúc này, và all right là cụm cố định nghĩa là ổn. Đừng dùng như danh từ chỉ luật khi thiếu ngữ cảnh."
+ },
+ "rule": {
+  "mis": [
+   {
+    "w": "We must obey to the rules.",
+    "r": "We must obey the rules.",
+    "why": "Obey nhận tân ngữ trực tiếp, không có giới từ."
+   },
+   {
+    "w": "It is a rule that we are not allowed to smoke here.",
+    "r": "It is a rule that we must not smoke here.",
+    "why": "Rule đã nói không được phép; câu rõ hơn với must not."
+   }
+  ],
+  "u": "Rule nói điều gì được phép hoặc phải làm ở một nơi hay trong một trò chơi. Nó đếm được (the rules of football) và đi với follow, obey, break hoặc bend. As a rule nghĩa là thường thì. Regulation mang tính chính thức và thành văn, còn guideline chỉ là lời khuyên. Rule cũng có thể là động từ nghĩa là cai trị, một mẫu khác."
+ },
+ "run": {
+  "mis": [
+   {
+    "w": "He runned fast yesterday.",
+    "r": "He ran fast yesterday.",
+    "why": "Run bất quy tắc: run, ran, run."
+   },
+   {
+    "w": "She runs a quickly pace.",
+    "r": "She runs at a quick pace.",
+    "why": "Pace là danh từ cần tính từ quick, với at trước cụm."
+   }
+  ],
+  "u": "Run bất quy tắc (run, ran, run) và nghĩa là di chuyển nhanh bằng chân. Còn nhiều nghĩa khác: run a company, the engine runs, the river runs. Để tập thể dục dùng go for a run hoặc go running. Jog chậm hơn, sprint là chạy nhanh quãng ngắn, dash là lao nhanh. Đừng nhầm run out of (hết) với run away (bỏ chạy)."
+ },
+ "sad": {
+  "mis": [
+   {
+    "w": "I am sad because of my dog died.",
+    "r": "I am sad because my dog died.",
+    "why": "Because đi với mệnh đề; because of với danh từ."
+   },
+   {
+    "w": "She looks sadly.",
+    "r": "She looks sad.",
+    "why": "Sau look, trạng thái được miêu tả bằng tính từ, không dùng trạng từ."
+   }
+  ],
+  "u": "Sad miêu tả cảm giác buồn hoặc điều gây ra nó (sad news). Dùng với feel, look hoặc seem, theo sau là tính từ. A sad story khiến bạn thương cảm, còn người depressed có tình trạng lâu dài, nên đừng coi hai từ ngang nhau. Sad to say thể hiện sự tiếc nuối. Sadly là trạng từ."
+ },
+ "same": {
+  "mis": [
+   {
+    "w": "My phone is same as yours.",
+    "r": "My phone is the same as yours.",
+    "why": "Same cần the đứng trước trong phép so sánh này."
+   },
+   {
+    "w": "She has the same shoes like me.",
+    "r": "She has the same shoes as me.",
+    "why": "Sau the same dùng as, không dùng like."
+   }
+  ],
+  "u": "Same hầu như luôn dùng với the: the same age, the same place. So sánh bằng as (the same as) chứ không dùng like. Same khác similar, từ cho phép khác biệt nhỏ. Thân mật, same here nghĩa là tôi cũng vậy. Đừng dùng như đại từ thiếu the, trừ các cụm cố định."
+ },
+ "sandy": {
+  "mis": [
+   {
+    "w": "The beach is sand.",
+    "r": "The beach is sandy.",
+    "why": "Sand là danh từ; tính từ là sandy."
+   },
+   {
+    "w": "She has a sandy beach hair.",
+    "r": "She has sandy hair.",
+    "why": "Sandy hair là cụm chỉ màu tóc; thêm beach là sai."
+   }
+  ],
+  "u": "Sandy có vài cách dùng: phủ cát (a sandy beach), chứa cát (sandy soil), hoặc màu vàng nâu nhạt (sandy hair). Nó chỉ là tính từ nên đứng trước danh từ hoặc sau be. Đừng nói sand beach. Sand soil cũng lạ. Nó cũng là tên riêng như Sandy, một cách dùng khác."
+ },
+ "say": {
+  "mis": [
+   {
+    "w": "He said me that he was tired.",
+    "r": "He told me that he was tired.",
+    "why": "Say không nhận người làm tân ngữ; tell thì có."
+   },
+   {
+    "w": "She says me goodbye.",
+    "r": "She says goodbye to me.",
+    "why": "Với say, người nghe được thêm bằng to."
+   }
+  ],
+  "u": "Say tập trung vào lời được nói ra (say hello), còn tell cần một người (tell me). Lời tường thuật với say dùng to cho người nghe (She said to me), nhưng tell nhận người trực tiếp. Dạng bất quy tắc là say, said, said. Với ngôn ngữ thì dùng speak, như speak English."
+ },
+ "school": {
+  "mis": [
+   {
+    "w": "I go to the school every day.",
+    "r": "I go to school every day.",
+    "why": "Khi school nghĩa là đi học, không có mạo từ."
+   },
+   {
+    "w": "My brother studies in school of medicine.",
+    "r": "My brother studies at a school of medicine.",
+    "why": "Dùng at cho cơ sở, với a trước danh từ số ít."
+   }
+  ],
+  "u": "School là nơi học tập và có hai mẫu. Không có mạo từ, nó nghĩa là đi học (go to school, be at school). Có the, nó nghĩa là tòa nhà (I went to the school to meet the head). Nó đếm được (three schools). Trong tiếng Anh Mỹ, school có thể gồm college, nhưng ở Anh thường chỉ học sinh đến 18 tuổi."
+ },
+ "scientist": {
+  "mis": [
+   {
+    "w": "She is a science.",
+    "r": "She is a scientist.",
+    "why": "Science là môn học; người làm khoa học là scientist."
+   },
+   {
+    "w": "A scientist work in the lab.",
+    "r": "A scientist works in the lab.",
+    "why": "Chủ ngữ số ít cần -s ở động từ hiện tại."
+   }
+  ],
+  "u": "Scientist nghiên cứu thế giới tự nhiên bằng phương pháp và thử nghiệm cẩn thận. Nó đếm được và dùng a ở số ít (a scientist). Lĩnh vực đứng trước nó (a computer scientist). Đừng lẫn với science, môn học, hay scientific, tính từ chỉ phương pháp. Researcher chung hơn và có thể làm việc ngoài khoa học."
+ },
+ "sea": {
+  "mis": [
+   {
+    "w": "We swam in the sea blue.",
+    "r": "We swam in the blue sea.",
+    "why": "Tính từ đứng trước danh từ trong tiếng Anh."
+   },
+   {
+    "w": "I like to go to sea shore.",
+    "r": "I like to go to the seashore.",
+    "why": "Seashore viết liền và cần mạo từ ở đây."
+   }
+  ],
+  "u": "Sea là vùng nước mặn lớn, nhỏ hơn ocean, như biển Địa Trung Hải. Dùng the sea khi nói chung (live by the sea). Seafood và seaside là từ ghép viết liền. At sea nghĩa là trên tàu. Ocean dành cho các vùng lớn nhất, dù người ta thường dùng thay thế nhau."
+ },
+ "second": {
+  "mis": [
+   {
+    "w": "It is my two visit.",
+    "r": "It is my second visit.",
+    "why": "Số thứ tự như second chỉ thứ tự; số đếm two thì không."
+   },
+   {
+    "w": "I live on second floor.",
+    "r": "I live on the second floor.",
+    "why": "Số thứ tự cần the đứng trước."
+   }
+  ],
+  "u": "Second làm tính từ nghĩa là đứng sau thứ nhất, và gần như luôn có the (the second floor). Dùng cho thứ hạng hoặc thứ tự. So với another, không chỉ rõ thứ tự. A second language không phải tiếng mẹ đẻ. Làm danh từ, a second còn là đơn vị thời gian, một từ khác."
+ }
+}

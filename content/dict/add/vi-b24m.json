@@ -1,0 +1,752 @@
+{
+ "sell": {
+  "mis": [
+   {
+    "w": "I selled my old phone last week.",
+    "r": "I sold my old phone last week.",
+    "why": "Sell là động từ bất quy tắc: quá khứ là sold, không phải selled."
+   },
+   {
+    "w": "I want to sell my car to 3,000 dollars.",
+    "r": "I want to sell my car for 3,000 dollars.",
+    "why": "Giá bán được nối bằng for; to dùng cho người mua."
+   }
+  ],
+  "u": "Sell là từ đối lập với buy; sau món hàng là to cùng người mua và for cùng mức giá: sell a bike to a neighbour for fifty dollars. Cửa hàng bán hàng hoá, và hàng cũng có thể sell well khi khách ưa chuộng. Sell out nghĩa là hết sạch hàng, nên vé và giày thể thao hay sell out."
+ },
+ "send": {
+  "mis": [
+   {
+    "w": "I sended you the photos yesterday.",
+    "r": "I sent you the photos yesterday.",
+    "why": "Send là động từ bất quy tắc, quá khứ là sent."
+   },
+   {
+    "w": "She sent a letter for me last week.",
+    "r": "She sent a letter to me last week.",
+    "why": "Người nhận sau động từ send được nối bằng to, không phải for."
+   }
+  ],
+  "u": "Send đi với vật được gửi và người nhận: send a letter to Anna hoặc send Anna a letter. Đây là từ chung cho mọi cách chuyển, qua bưu điện, email hay chuyển phát. Dispatch trang trọng hơn và dùng cho hàng hoá hoặc nhân sự. Send cũng dùng cho người, như send a child to school."
+ },
+ "sentence": {
+  "mis": [
+   {
+    "w": "Each sentences needs a verb.",
+    "r": "Each sentence needs a verb.",
+    "why": "Each đi với danh từ số ít nên sentence không có -s."
+   },
+   {
+    "w": "This sentence has a mistake grammar.",
+    "r": "This sentence has a grammar mistake.",
+    "why": "Trong tiếng Anh danh từ bổ nghĩa đứng trước: grammar mistake, không phải mistake grammar."
+   }
+  ],
+  "u": "Sentence là một đơn vị ngữ pháp bắt đầu bằng chữ hoa, kết thúc bằng dấu chấm và thường có chủ ngữ cùng động từ. Giáo viên hay yêu cầu write a sentence với từ mới để kiểm tra nghĩa. Trong luật, từ này còn là bản án, như a prison sentence, nên cần chú ý ngữ cảnh."
+ },
+ "she": {
+  "mis": [
+   {
+    "w": "She like coffee in the morning.",
+    "r": "She likes coffee in the morning.",
+    "why": "Sau she, động từ hiện tại đơn cần thêm -s."
+   },
+   {
+    "w": "Me and she went to the market.",
+    "r": "She and I went to the market.",
+    "why": "Làm chủ ngữ phải dùng she and I, và theo phép lịch sự nên đặt mình sau cùng."
+   }
+  ],
+  "u": "She là đại từ chủ ngữ chỉ một người hoặc con vật giống cái mà người nghe đã biết. Dạng tân ngữ là her, nên nói I saw her, không phải I saw she. Tiếng Anh vẫn cần she dù đã bỏ tên, khác một số ngôn ngữ. Với nhóm hỗn hợp hoặc chưa rõ dùng they, còn đồ vật thường dùng it."
+ },
+ "sheep": {
+  "mis": [
+   {
+    "w": "There are three sheeps in the field.",
+    "r": "There are three sheep in the field.",
+    "why": "Sheep giữ nguyên dạng ở số nhiều."
+   },
+   {
+    "w": "There is ten sheep on the hill.",
+    "r": "There are ten sheep on the hill.",
+    "why": "Ten sheep là số nhiều nên động từ phải là are."
+   }
+  ],
+  "u": "Sheep có dạng số nhiều không đổi: one sheep, two sheep, và động từ cho biết số ít hay nhiều, như the sheep is sleeping hoặc the sheep are sleeping. Thịt gọi là mutton hoặc lamb, không gọi là sheep. Thành ngữ có the black sheep of the family, chỉ người khác biệt, và counting sheep để dễ ngủ."
+ },
+ "shoe": {
+  "mis": [
+   {
+    "w": "She is wearing a pair of shoe.",
+    "r": "She is wearing a pair of shoes.",
+    "why": "Sau a pair of, danh từ vẫn ở số nhiều: shoes."
+   },
+   {
+    "w": "Please wear off your shoes at the door.",
+    "r": "Please take off your shoes at the door.",
+    "why": "Wear off nghĩa là phai dần; cởi giày là take off."
+   }
+  ],
+  "u": "Giày đi theo đôi nên người ta nói a pair of shoes và dùng động từ số nhiều: these shoes are new. Put on là hành động mang vào, wear là trạng thái đang mang. Shoe che toàn bàn chân, khác sandal, còn boots che cả mắt cá. Ở Anh hay nói shoe shop, ở Mỹ thì shoe store phổ biến hơn."
+ },
+ "should": {
+  "mis": [
+   {
+    "w": "You should to see a doctor.",
+    "r": "You should see a doctor.",
+    "why": "Động từ khiếm khuyết như should đi với động từ nguyên mẫu không to."
+   },
+   {
+    "w": "I should have went earlier.",
+    "r": "I should have gone earlier.",
+    "why": "Sau should have phải dùng quá khứ phân từ gone, không dùng went."
+   }
+  ],
+  "u": "Should dùng để khuyên hoặc nói điều hợp lý, nhẹ hơn must. Nó không thêm -s và không có to theo sau: she should leave. Should have cộng quá khứ phân từ diễn tả sự tiếc nuối về việc đã qua, như I should have called. Nó còn chỉ khả năng cao, như the bus should be here soon. Ought to tương tự nhưng ít dùng hơn."
+ },
+ "sick": {
+  "mis": [
+   {
+    "w": "I have sick today.",
+    "r": "I am sick today.",
+    "why": "Sick là tính từ nên đi sau be chứ không phải have."
+   },
+   {
+    "w": "He is sick of a fever and stayed at home.",
+    "r": "He is sick with a fever and stayed at home.",
+    "why": "Bệnh gây ra tình trạng này đi với with, còn sick of nghĩa là chán ngấy."
+   }
+  ],
+  "u": "Sick là từ thường dùng trong tiếng Anh Mỹ cho trạng thái bị bệnh, còn người Anh hay dùng ill cho trạng thái đó và sick cho cảm giác buồn nôn: I feel sick. Dùng trước danh từ (a sick child) hoặc sau be. Sick of nghĩa là phát chán. Unwell lịch sự hơn trong thông báo và thư từ trang trọng."
+ },
+ "sing": {
+  "mis": [
+   {
+    "w": "Yesterday I sung a song for my mother.",
+    "r": "Yesterday I sang a song for my mother.",
+    "why": "Quá khứ đơn của sing là sang; sung là quá khứ phân từ."
+   },
+   {
+    "w": "She sings very beautiful.",
+    "r": "She sings very beautifully.",
+    "why": "Động từ được bổ nghĩa bằng trạng từ, nên dùng beautifully."
+   }
+  ],
+  "u": "Sing biến đổi bất quy tắc: sing, sang, sung. Ta sing a song hoặc sing to someone, và nói sing well hoặc badly chứ không dùng good. Sing along nghĩa là hát theo bài đang phát. Hum là ngân nga khi ngậm miệng, còn chant là lặp lời theo nhịp đều, thường theo nhóm."
+ },
+ "sit": {
+  "mis": [
+   {
+    "w": "She sitted down on the sofa.",
+    "r": "She sat down on the sofa.",
+    "why": "Sit là động từ bất quy tắc: sit, sat, sat."
+   },
+   {
+    "w": "I am sit near the window.",
+    "r": "I am sitting near the window.",
+    "why": "Sau am phải dùng dạng -ing để mô tả tư thế hiện tại."
+   }
+  ],
+  "u": "Sit mô tả tư thế, còn sit down mô tả hành động ngồi xuống. Đừng nhầm với seat vốn cần tân ngữ: please seat the guests, nhưng please sit here. Với ghế thường sit on, với ghế bành là sit in, còn bàn thì sit at. Sit còn có nghĩa là làm mẫu hoặc dự thi."
+ },
+ "skill": {
+  "mis": [
+   {
+    "w": "She has many skill in cooking.",
+    "r": "She has many skills in cooking.",
+    "why": "Skill đếm được khi chỉ các khả năng riêng nên many cần số nhiều."
+   },
+   {
+    "w": "He is very skill at drawing.",
+    "r": "He is very skilled at drawing.",
+    "why": "Tính từ là skilled và đi với at."
+   }
+  ],
+  "u": "Skill là điều học được qua luyện tập, nên có thể develop, improve hoặc master. Nó đếm được khi chỉ một khả năng cụ thể, như a useful skill, nhưng không đếm được khi nói chung, như it takes skill. Skill thiên về kỹ thuật được rèn, còn talent là năng khiếu bẩm sinh. Tính từ là skilled, ngoài ra còn skillful hoặc skilful."
+ },
+ "sleep": {
+  "mis": [
+   {
+    "w": "I didn't slept well last night.",
+    "r": "I didn't sleep well last night.",
+    "why": "Sau didn't, động từ chính giữ nguyên mẫu."
+   },
+   {
+    "w": "I usually sleep on bed at ten.",
+    "r": "I usually sleep in bed at ten.",
+    "why": "Cụm đúng là in bed, không có mạo từ, không phải on bed."
+   }
+  ],
+  "u": "Sleep bất quy tắc (slept) và vừa là động từ vừa là danh từ không đếm được: I need more sleep. Fall asleep là lúc chìm vào giấc, go to sleep là cả hành động đi ngủ, còn be asleep là trạng thái đang ngủ. Doze và nap nhẹ và ngắn hơn. Sleep well nghĩa là ngủ ngon, không phải ngủ lâu."
+ },
+ "small": {
+  "mis": [
+   {
+    "w": "There are a small amount of people here.",
+    "r": "There are a small number of people here.",
+    "why": "Dùng number với danh từ đếm được như people, amount với danh từ không đếm được."
+   },
+   {
+    "w": "My house is more small than yours.",
+    "r": "My house is smaller than yours.",
+    "why": "Tính từ ngắn tạo so sánh hơn bằng -er, không dùng more."
+   }
+  ],
+  "u": "Small là từ trái nghĩa đơn giản của big về kích thước, số lượng hay mức độ: a small town, a small mistake. Little thường mang cảm xúc, như a poor little dog, và hiếm khi đứng sau động từ. Tiny là cực nhỏ, còn compact là nhỏ mà gọn, thiết kế tốt. Small talk là chuyện xã giao nhẹ nhàng."
+ },
+ "some": {
+  "mis": [
+   {
+    "w": "I don't have some money with me.",
+    "r": "I don't have any money with me.",
+    "why": "Trong câu phủ định dùng any thay cho some."
+   },
+   {
+    "w": "Some of my friend live in Hue.",
+    "r": "Some of my friends live in Hue.",
+    "why": "Sau some of, danh từ phải ở số nhiều."
+   }
+  ],
+  "u": "Some chỉ một lượng không xác định, đi với danh từ số nhiều hoặc không đếm được: some books, some water. Nó dùng trong câu khẳng định và lời mời, đề nghị (Would you like some tea?), còn câu hỏi và phủ định thường dùng any. Some nhấn mạnh có thể nghĩa là nào đó không rõ: some man called. Trước số từ, nó nghĩa là khoảng."
+ },
+ "someone": {
+  "mis": [
+   {
+    "w": "Someone are knocking at the door.",
+    "r": "Someone is knocking at the door.",
+    "why": "Someone đi với động từ số ít."
+   },
+   {
+    "w": "I didn't see someone in the room.",
+    "r": "I didn't see anyone in the room.",
+    "why": "Trong câu phủ định dùng anyone, không dùng someone."
+   }
+  ],
+  "u": "Someone chỉ một người mà bạn không thể hoặc không muốn nêu tên, và luôn đi với động từ số ít dù chưa rõ là ai. Somebody có nghĩa y hệt và hơi thân mật hơn. Dùng anyone trong câu phủ định và phần lớn câu hỏi. Khi nhắc lại, dùng they hoặc their: someone left their bag."
+ },
+ "something": {
+  "mis": [
+   {
+    "w": "I need a something to eat.",
+    "r": "I need something to eat.",
+    "why": "Something đã là đại từ nên không dùng mạo từ."
+   },
+   {
+    "w": "I want something drink.",
+    "r": "I want something to drink.",
+    "why": "Sau something, dùng động từ nguyên mẫu có to để nói công dụng."
+   }
+  ],
+  "u": "Something thay cho một thứ không thể hoặc không cần gọi tên. Tính từ đứng sau nó: something cold, không phải cold something. Có thể thêm to-infinitive để chỉ mục đích, như something to read. Dùng trong lời mời (Would you like something?) và câu khẳng định, còn câu phủ định và câu hỏi thường dùng anything. Nó đi với động từ số ít."
+ },
+ "sometimes": {
+  "mis": [
+   {
+    "w": "Sometimes he is playing football on Sundays.",
+    "r": "Sometimes he plays football on Sundays.",
+    "why": "Thói quen lặp lại dùng hiện tại đơn, không dùng hiện tại tiếp diễn."
+   },
+   {
+    "w": "I sometime watch films at night.",
+    "r": "I sometimes watch films at night.",
+    "why": "Trạng từ tần suất có -s ở cuối: sometimes."
+   }
+  ],
+  "u": "Sometimes là trạng từ tần suất, nghĩa là vào một số dịp, không phải lúc nào cũng vậy. Nó đứng đầu mệnh đề hoặc trước động từ chính nhưng sau be: he is sometimes late. Đừng nhầm với some times (hai từ) nghĩa là vài lần, hay sometime nghĩa là một lúc nào đó không xác định."
+ },
+ "son": {
+  "mis": [
+   {
+    "w": "My sun is five years old.",
+    "r": "My son is five years old.",
+    "why": "Son và sun phát âm giống nhau nhưng sun là mặt trời."
+   },
+   {
+    "w": "She has one son and two daughter.",
+    "r": "She has one son and two daughters.",
+    "why": "Sau two danh từ phải ở số nhiều: daughters."
+   }
+  ],
+  "u": "Son là con trai nhìn từ phía cha mẹ, nên có thể nói my son, his son hoặc the son of a friend. Âm của nó giống sun, nên dễ viết nhầm. Từ này tạo ra các từ ghép như son-in-law. Người lớn tuổi hay gọi con trai là son, nhưng ngày nay đôi khi nghe có vẻ trịch thượng."
+ },
+ "soon": {
+  "mis": [
+   {
+    "w": "I will call you soon as I arrive.",
+    "r": "I will call you as soon as I arrive.",
+    "why": "Liên từ đúng là as soon as, có as ở cả hai đầu."
+   },
+   {
+    "w": "I will finish it in soon.",
+    "r": "I will finish it soon.",
+    "why": "Soon là trạng từ nên không cần giới từ."
+   }
+  ],
+  "u": "Soon nghĩa là chỉ lát nữa hoặc ngay sau một sự kiện khác: the train will leave soon, he left soon after. Dạng so sánh là sooner, và no sooner than diễn tả hai việc nối tiếp ngay. Soon không phải mốc giờ cụ thể, nên giờ dùng at còn khoảng thời gian dùng in: in ten minutes. Presently trang trọng hơn."
+ },
+ "sound": {
+  "mis": [
+   {
+    "w": "There was no sounds in the room.",
+    "r": "There was no sound in the room.",
+    "why": "Dùng số ít với no khi nghĩa là hoàn toàn im lặng."
+   },
+   {
+    "w": "The sound of the music are too loud.",
+    "r": "The sound of the music is too loud.",
+    "why": "Động từ hòa hợp với danh từ chính sound, vốn là số ít."
+   }
+  ],
+  "u": "Sound là bất cứ thứ gì nghe được và mang tính trung lập, khác noise thường là tiếng gây khó chịu. Nói the sound of rain, a loud sound, và speed of sound trong vật lý. Nó đếm được cho một âm riêng và không đếm được khi nói chung. Cùng dạng viết còn là động từ nghĩa là nghe có vẻ, và tính từ nghĩa là khoẻ mạnh hoặc hợp lý."
+ },
+ "south": {
+  "mis": [
+   {
+    "w": "The village lies to the south the lake.",
+    "r": "The village lies to the south of the lake.",
+    "why": "Từ chỉ hướng cần of trước mốc địa điểm: south of."
+   },
+   {
+    "w": "She lives at the south of Italy.",
+    "r": "She lives in the south of Italy.",
+    "why": "Vùng nằm trong một nơi dùng in, không dùng at."
+   }
+  ],
+  "u": "South là một hướng la bàn. Khi là danh từ thì đi với the, như in the south, và South viết hoa chỉ một vùng như the American South. Cụm south of nghĩa là ở phía nam của: Da Nang is south of Hue. Southern là dạng tính từ, và south còn là trạng từ: drive south."
+ },
+ "space": {
+  "mis": [
+   {
+    "w": "There isn't many space in my room.",
+    "r": "There isn't much space in my room.",
+    "why": "Space chỉ khoảng trống là danh từ không đếm được nên dùng much."
+   },
+   {
+    "w": "I need a space for sit.",
+    "r": "I need a space to sit.",
+    "why": "Sau danh từ dùng to cộng động từ, không dùng for cộng động từ nguyên mẫu."
+   }
+  ],
+  "u": "Space là khoảng trống có thể lấp đầy, và nghĩa này không đếm được: there is little space. Nó đếm được khi chỉ một chỗ cụ thể, như a parking space. Room gần giống ở nghĩa này, nhưng space thường gợi đến kích thước, còn area gợi đến bề mặt. Outer space là không gian ngoài Trái Đất."
+ },
+ "speak": {
+  "mis": [
+   {
+    "w": "I can speak English good.",
+    "r": "I can speak English well.",
+    "why": "Good là tính từ; trạng từ well mới bổ nghĩa cho cách nói."
+   },
+   {
+    "w": "I want to speak you about my plan.",
+    "r": "I want to speak to you about my plan.",
+    "why": "Speak cần giới từ to (hoặc with) trước người nghe."
+   }
+  ],
+  "u": "Speak nhấn vào việc phát ra lời hoặc ngôn ngữ ai đó dùng được: she speaks three languages. Động từ bất quy tắc (spoke, spoken). Ta speak to someone và talk about a topic, dù speak about cũng được. Speak hơi trang trọng hơn talk và hay gặp khi gọi điện: who is speaking?"
+ },
+ "spell": {
+  "mis": [
+   {
+    "w": "How do you spelling your name?",
+    "r": "How do you spell your name?",
+    "why": "Sau do dùng động từ nguyên mẫu spell."
+   },
+   {
+    "w": "Can you spell to me this word?",
+    "r": "Can you spell this word for me?",
+    "why": "Spell nhận từ làm tân ngữ trực tiếp, người nghe đi sau for."
+   }
+  ],
+  "u": "Spell nghĩa là đọc hoặc viết các chữ cái của một từ theo thứ tự. Cả spelled và spelt đều được chấp nhận, spelt phổ biến hơn trong tiếng Anh Anh. Spell out còn nghĩa là giải thích thật rõ ràng, và spell còn là danh từ chỉ câu thần chú hoặc một khoảng thời gian ngắn, như a cold spell. Spelling là danh từ chỉ kỹ năng này."
+ },
+ "spend": {
+  "mis": [
+   {
+    "w": "I spent two hours to do my homework.",
+    "r": "I spent two hours doing my homework.",
+    "why": "Spend time đi với dạng -ing, không dùng nguyên mẫu."
+   },
+   {
+    "w": "I spend a lot of money for clothes.",
+    "r": "I spend a lot of money on clothes.",
+    "why": "Món bạn chi tiền mua dùng on sau spend."
+   }
+  ],
+  "u": "Spend dùng cho cả tiền lẫn thời gian. Tiền chi cho vật dùng on (spend ten pounds on lunch), còn thời gian đi với -ing hoặc nơi chốn: spend the weekend reading. Động từ bất quy tắc: spent. Waste là từ mang nghĩa tiêu cực, vì bạn waste time, còn spend thì trung tính. Với tiền hãy dùng spend, không dùng pass."
+ },
+ "spring": {
+  "mis": [
+   {
+    "w": "Flowers bloom at spring.",
+    "r": "Flowers bloom in spring.",
+    "why": "Các mùa đi với in: in spring, in summer."
+   },
+   {
+    "w": "I like spring more than the others seasons.",
+    "r": "I like spring more than the other seasons.",
+    "why": "Other đứng trước danh từ số nhiều và không thêm -s."
+   }
+  ],
+  "u": "Spring là mùa sau đông và trước hạ. Khi nói chung thường không dùng mạo từ (I love spring), còn mùa cụ thể thì dùng the (the spring of 2020). Ở Mỹ, fall cạnh tranh với autumn, nhưng spring không có từ nào thay thế. Cùng từ này còn nghĩa là lò xo và mạch nước."
+ },
+ "stand": {
+  "mis": [
+   {
+    "w": "He standed there for an hour.",
+    "r": "He stood there for an hour.",
+    "why": "Stand là động từ bất quy tắc: stand, stood, stood."
+   },
+   {
+    "w": "I'm stand near the door.",
+    "r": "I'm standing near the door.",
+    "why": "Sau am cần dùng dạng -ing để mô tả vị trí hiện tại."
+   }
+  ],
+  "u": "Stand mô tả tư thế đứng thẳng, còn stand up là hành động đứng dậy từ chỗ ngồi. Động từ bất quy tắc (stood). Một số cụm đổi nghĩa: can't stand là rất ghét, stand for là đại diện cho. Đừng chia như động từ thường ở quá khứ. Stand by nghĩa là chờ sẵn hoặc ủng hộ."
+ },
+ "statement": {
+  "mis": [
+   {
+    "w": "He did a statement to the press.",
+    "r": "He made a statement to the press.",
+    "why": "Statement đi với make hoặc issue, không dùng do."
+   },
+   {
+    "w": "The statments were short.",
+    "r": "The statements were short.",
+    "why": "Chú ý chính tả: statement có chữ e trước -ment."
+   }
+  ],
+  "u": "Statement là điều được nói hoặc viết một cách chính thức hoặc rõ ràng, như press statement hay witness statement. Ta make hoặc issue a statement chứ không do. Trong ngữ pháp, nó là câu khẳng định, còn trong tài chính, a bank statement là bản sao kê tài khoản. Announcement dùng cho tin tức, còn assertion mạnh mẽ hơn."
+ },
+ "stay": {
+  "mis": [
+   {
+    "w": "I stayed in Hanoi since Monday.",
+    "r": "I have been staying in Hanoi since Monday.",
+    "why": "Since cần thì hiện tại hoàn thành khi việc ở vẫn tiếp diễn."
+   },
+   {
+    "w": "He stays in a hotel at three days.",
+    "r": "He is staying in a hotel for three days.",
+    "why": "Khoảng thời gian dùng for, không dùng at."
+   }
+  ],
+  "u": "Stay nghĩa là ở lại một nơi hoặc giữ nguyên trạng thái, hoặc ở tạm với tư cách khách. Ta stay at a hotel, with a friend hoặc in a city. Stay cộng tính từ giữ một trạng thái, như stay calm. Live dùng cho nơi ở lâu dài. Stay in touch nghĩa là giữ liên lạc, còn stay up là thức khuya."
+ },
+ "stealthily": {
+  "mis": [
+   {
+    "w": "He walked stealthy into the room.",
+    "r": "He walked stealthily into the room.",
+    "why": "Cần trạng từ để bổ nghĩa cho động từ walked."
+   },
+   {
+    "w": "She stealthily shouted at him.",
+    "r": "She angrily shouted at him.",
+    "why": "Stealthily nghĩa là lặng lẽ, không bị chú ý nên không thể bổ nghĩa cho hành động ồn ào."
+   }
+  ],
+  "u": "Stealthily mô tả việc di chuyển hoặc hành động lặng lẽ và cẩn thận đến mức không ai để ý, như con mèo, tên trộm hay thú rình mồi. Từ này gợi sự im lặng và cẩn trọng chứ không chỉ là bí mật. Secretly rộng hơn vì còn gồm cả kế hoạch giấu kín, còn furtively thêm vẻ lấm lét. Từ này hiếm trong đời thường, chủ yếu thấy trong truyện."
+ },
+ "still": {
+  "mis": [
+   {
+    "w": "I still didn't finish my homework.",
+    "r": "I haven't finished my homework yet.",
+    "why": "Trong câu phủ định, still đứng trước didn't không tự nhiên; dùng not yet với hiện tại hoàn thành."
+   },
+   {
+    "w": "He still is waiting for you.",
+    "r": "He is still waiting for you.",
+    "why": "Still đứng sau động từ be, không đứng trước."
+   }
+  ],
+  "u": "Still cho thấy một tình huống chưa thay đổi và vẫn tiếp diễn đến giờ, đôi khi kèm bất ngờ: she is still asleep. Nó đứng trước động từ chính nhưng sau be và sau trợ động từ đầu tiên: he has still not arrived. Trong câu phủ định, yet gợi sự mong đợi, còn still not gợi sự phàn nàn. Làm tính từ, nó nghĩa là đứng yên."
+ },
+ "story": {
+  "mis": [
+   {
+    "w": "I read a interesting story last night.",
+    "r": "I read an interesting story last night.",
+    "why": "Dùng an trước âm nguyên âm: an interesting story."
+   },
+   {
+    "w": "The story was happened in Paris.",
+    "r": "The story took place in Paris.",
+    "why": "Happen không dùng ở bị động; dùng took place hoặc happened."
+   }
+  ],
+  "u": "Story kể lại các sự kiện, thật hoặc hư cấu, nên có thể tell, read hoặc write một câu chuyện. Story là từ đời thường, còn tale nghe cổ hoặc dân gian hơn. Narrative trang trọng và dùng trong phân tích. Số nhiều là stories. Trong tiếng Anh Mỹ, một tầng nhà cũng là story, còn tiếng Anh Anh viết là storey."
+ },
+ "street": {
+  "mis": [
+   {
+    "w": "I live in Le Loi Street.",
+    "r": "I live on Le Loi Street.",
+    "why": "Với tên đường, tiếng Anh thường dùng on."
+   },
+   {
+    "w": "The shop is at the end of street.",
+    "r": "The shop is at the end of the street.",
+    "why": "Con đường cụ thể cần mạo từ the."
+   }
+  ],
+  "u": "Street là con đường trong thị trấn có nhà hai bên, nên ta walk down the street hoặc live on Main Street. Road rộng hơn và có thể nối các thị trấn, còn avenue thường rộng và có hàng cây. Ở Mỹ, on the street đôi khi còn nghĩa là vô gia cư. Tên đường viết hoa, như Baker Street."
+ },
+ "study": {
+  "mis": [
+   {
+    "w": "I study for become a doctor.",
+    "r": "I study to become a doctor.",
+    "why": "Mục đích diễn đạt bằng to cộng động từ, không dùng for cộng động từ nguyên mẫu."
+   },
+   {
+    "w": "He studied hardly for the test.",
+    "r": "He studied hard for the test.",
+    "why": "Hard vừa là tính từ vừa là trạng từ; hardly nghĩa là hầu như không."
+   }
+  ],
+  "u": "Study nghĩa là dành thời gian để học, thường trong môi trường chính thức: study law hoặc study for a test. Learn nhấn vào việc thu được kiến thức, còn study nhấn vào nỗ lực. Ngôi thứ ba là studies và quá khứ là studied. Làm danh từ, a study còn là một nghiên cứu hoặc căn phòng nhỏ để làm việc."
+ },
+ "subject": {
+  "mis": [
+   {
+    "w": "On the subject to money, we agree.",
+    "r": "On the subject of money, we agree.",
+    "why": "Cụm cố định là on the subject of."
+   },
+   {
+    "w": "Mathematic is my favourite subject.",
+    "r": "Mathematics is my favourite subject.",
+    "why": "Môn học là mathematics (hoặc maths), có -s."
+   }
+  ],
+  "u": "Là danh từ, subject là một môn học ở trường, hoặc điều đang được nói hay viết đến: a boring subject. Ta change the subject để chuyển sang chủ đề khác. Topic dùng cho một bài nói hay bài luận cụ thể, còn subject rộng hơn. Trong ngữ pháp, subject là chủ ngữ. Dạng động từ nhấn ở âm tiết thứ hai."
+ },
+ "subjectivism": {
+  "mis": [
+   {
+    "w": "She is a subjectivism.",
+    "r": "She is a subjectivist.",
+    "why": "Người theo quan điểm đó là subjectivist; subjectivism là tên học thuyết."
+   },
+   {
+    "w": "Subjectivism say that morals depend on people.",
+    "r": "Subjectivism says that morals depend on people.",
+    "why": "Subjectivism là danh từ không đếm được số ít nên động từ cần -s."
+   }
+  ],
+  "u": "Subjectivism là quan điểm triết học cho rằng chân lý, cái đẹp hay đạo đức phụ thuộc vào tâm trí người phán xét, không phụ thuộc vào sự thật độc lập nào. Từ này không đếm được và thường có từ bổ nghĩa: moral subjectivism. Đối lập là objectivism. Người theo thuyết này là subjectivist. Relativism gần nghĩa nhưng nói về nền văn hoá hay hệ quy chiếu chứ không phải cá nhân."
+ },
+ "success": {
+  "mis": [
+   {
+    "w": "He is a success person.",
+    "r": "He is a successful person.",
+    "why": "Success là danh từ; tính từ đứng trước danh từ là successful."
+   },
+   {
+    "w": "Congratulations for your success.",
+    "r": "Congratulations on your success.",
+    "why": "Congratulations đi với on, không dùng for."
+   }
+  ],
+  "u": "Success nghĩa là đạt được mục tiêu, không đếm được khi nói chung (I wish you success) nhưng đếm được khi chỉ một việc suôn sẻ: the show was a success. Tính từ là successful, động từ là succeed và trạng từ là successfully. Triumph mạnh hơn và gợi chiến thắng đáng nhớ."
+ },
+ "sun": {
+  "mis": [
+   {
+    "w": "The sun is shine today.",
+    "r": "The sun is shining today.",
+    "why": "Sau is dùng dạng -ing: shining."
+   },
+   {
+    "w": "She likes lying in sun.",
+    "r": "She likes lying in the sun.",
+    "why": "Sun cần the vì chỉ có một mặt trời."
+   }
+  ],
+  "u": "The sun là ngôi sao mà hành tinh chúng ta quay quanh. Thường đi với the, như the sun is out, và viết thường trừ khi gọi tên ngôi sao trong thiên văn. In the sun nghĩa là dưới ánh nắng, đối lập với bóng râm. Sunshine là chính ánh sáng, còn sunlight là các tia nắng. Sun chỉ đếm được khi nói đến các ngôi sao khác."
+ },
+ "surmountable": {
+  "mis": [
+   {
+    "w": "The problem is unsurmountable.",
+    "r": "The problem is insurmountable.",
+    "why": "Dạng phủ định thông dụng của từ này là insurmountable, với tiền tố in-."
+   },
+   {
+    "w": "Obstacles were surmountable overcame easily.",
+    "r": "The obstacles were surmountable and were overcome easily.",
+    "why": "Overcome là động từ bất quy tắc: quá khứ phân từ là overcome, và bị động cần were."
+   }
+  ],
+  "u": "Surmountable mô tả một trở ngại hay khó khăn có thể vượt qua bằng nỗ lực. Đây là từ trang trọng và thường gặp ở dạng phủ định insurmountable, phổ biến hơn nhiều. Người viết dùng surmountable khi muốn trấn an: a surmountable challenge. Manageable đơn giản và đời thường hơn, còn conquerable thì hiếm."
+ },
+ "swim": {
+  "mis": [
+   {
+    "w": "I swimmed in the sea yesterday.",
+    "r": "I swam in the sea yesterday.",
+    "why": "Swim là động từ bất quy tắc: swim, swam, swum."
+   },
+   {
+    "w": "She goes to swim every Sunday.",
+    "r": "She goes swimming every Sunday.",
+    "why": "Go cộng -ing là mẫu thường dùng cho hoạt động."
+   }
+  ],
+  "u": "Swim bất quy tắc (swam, swum) và gấp đôi chữ m trước -ing: swimming. Với thể thao hay giải trí, nói go swimming hoặc have a swim. Ta swim in a pool hoặc the sea, và swim across a river. Bathe trong tiếng Anh Anh nghĩa là xuống nước cho vui hoặc tắm rửa. Paddle là lội ở chỗ nước nông."
+ },
+ "table": {
+  "mis": [
+   {
+    "w": "Put the book in the table.",
+    "r": "Put the book on the table.",
+    "why": "Vật đặt trên một bề mặt dùng on, không dùng in."
+   },
+   {
+    "w": "We sat on the table to eat dinner.",
+    "r": "We sat at the table to eat dinner.",
+    "why": "Người ngồi ăn hay làm việc thì at the table; on the table nghĩa là ở trên mặt bàn."
+   }
+  ],
+  "u": "Table là mặt phẳng có chân, dùng để ăn, làm việc hoặc chơi, thường thấp hơn desk. Trong nhà hàng, a table còn là chỗ đã đặt: book a table for six. Giới từ rất quan trọng: at the table cho người, on the table cho đồ vật. Từ này còn là bảng số liệu, như a table of results."
+ },
+ "take": {
+  "mis": [
+   {
+    "w": "I took 1 hour to go home.",
+    "r": "It took me one hour to get home.",
+    "why": "Với khoảng thời gian dùng mẫu it takes someone time to do something."
+   },
+   {
+    "w": "Please take me a photo.",
+    "r": "Please take a photo of me.",
+    "why": "Người trong ảnh được nối bằng of; take me a photo không tự nhiên."
+   }
+  ],
+  "u": "Take là một trong những động từ phổ biến nhất và tạo nhiều kết hợp: take a photo, a bus, a break, a shower hay medicine. Động từ bất quy tắc (took, taken). Take đưa vật ra xa người nói, còn bring đưa vật về phía người nói. Với thời gian, dùng it takes cộng khoảng thời gian. Tiếng Anh Anh hay dùng have thay take: have a shower."
+ },
+ "talk": {
+  "mis": [
+   {
+    "w": "I talked him yesterday.",
+    "r": "I talked to him yesterday.",
+    "why": "Talk cần to hoặc with trước người nghe."
+   },
+   {
+    "w": "Let's talk about of the plan.",
+    "r": "Let's talk about the plan.",
+    "why": "About đã là giới từ nên không thêm of."
+   }
+  ],
+  "u": "Talk ít trang trọng hơn speak và thường chỉ trao đổi hai chiều: we talked for hours. Ta talk to hoặc with someone, và talk about a subject. Nó cũng là danh từ, như give a talk, nghĩa là một bài nói ngắn. Chat nhẹ nhàng hơn, còn converse nghe trang trọng. Talk back nghĩa là cãi lại thiếu lễ độ."
+ },
+ "tall": {
+  "mis": [
+   {
+    "w": "He is tall 1.8 metres.",
+    "r": "He is 1.8 metres tall.",
+    "why": "Số đo đứng trước tall."
+   },
+   {
+    "w": "My father is more tall than my uncle.",
+    "r": "My father is taller than my uncle.",
+    "why": "Tính từ một âm tiết thêm -er, không dùng more."
+   }
+  ],
+  "u": "Tall mô tả người, cây hoặc toà nhà cao hơn bình thường, thường có dáng hẹp. Với núi và trần nhà thì ưu tiên high. Hỏi how tall is he, không phải how high is he. So sánh hơn là taller, so sánh nhất là the tallest. A tall order là nhiệm vụ khó, còn a tall story là chuyện khó tin."
+ },
+ "tea": {
+  "mis": [
+   {
+    "w": "I eat tea every morning.",
+    "r": "I drink tea every morning.",
+    "why": "Ta drink tea; eat dùng cho đồ ăn rắn."
+   },
+   {
+    "w": "I want a cup of teas.",
+    "r": "I want a cup of tea.",
+    "why": "Sau a cup of, tea không đếm được và ở số ít."
+   }
+  ],
+  "u": "Tea không đếm được khi là đồ uống, nên nói some tea hoặc a cup of tea, dù two teas vẫn ổn khi gọi món. Nó đếm được khi chỉ loại: the herbal teas on the shelf. Ở Anh, tea còn có thể là bữa nhẹ buổi chiều. Make tea trong ấm, hoặc đơn giản là make a cup of tea."
+ },
+ "teach": {
+  "mis": [
+   {
+    "w": "He teached me English.",
+    "r": "He taught me English.",
+    "why": "Teach là động từ bất quy tắc: teach, taught, taught."
+   },
+   {
+    "w": "She teaches to us grammar.",
+    "r": "She teaches us grammar.",
+    "why": "Teach nhận người học trực tiếp, không có to."
+   }
+  ],
+  "u": "Teach nghĩa là dạy hoặc giúp ai đó học, nên người ta teach một môn hoặc teach someone something. Động từ bất quy tắc (taught). Teach và learn đối lập: giáo viên teach, học sinh learn. Instruct trang trọng hơn, tutor là kèm một kèm một, còn coach dùng cho thể thao hoặc kỹ năng. Teach yourself nghĩa là tự học."
+ },
+ "tell": {
+  "mis": [
+   {
+    "w": "My boss told that I was late.",
+    "r": "My boss told me that I was late.",
+    "why": "Tell cần tân ngữ, tức người được nói cho biết."
+   },
+   {
+    "w": "He said me the answer.",
+    "r": "He told me the answer.",
+    "why": "Say không nhận người nghe trực tiếp; tell thì có."
+   }
+  ],
+  "u": "Tell cần người nghe: tell me, tell her, tell the class. So sánh với say, không có người nghe trực tiếp. Động từ bất quy tắc (told) và có trong cụm cố định như tell the truth, tell a lie, tell a joke. Tell someone to do something là một mệnh lệnh. Tell the difference nghĩa là nhận ra hai thứ khác nhau thế nào."
+ },
+ "test": {
+  "mis": [
+   {
+    "w": "I did a test yesterday.",
+    "r": "I took a test yesterday.",
+    "why": "Ta take a test hoặc sit an exam; do không phải động từ thường dùng."
+   },
+   {
+    "w": "She is good in tests.",
+    "r": "She is good at tests.",
+    "why": "Good đi với at cho lĩnh vực ai đó giỏi."
+   }
+  ],
+  "u": "Test kiểm tra kiến thức, kỹ năng hoặc chất lượng, bao gồm bài kiểm tra ở trường, thi lái xe và xét nghiệm y tế. Ta take, pass, fail hoặc revise for a test, còn giáo viên set hoặc give bài test. Exam gợi một sự kiện lớn, chính thức hơn, còn quiz ngắn và nhẹ. Làm động từ, test còn nghĩa là dùng thử sản phẩm."
+ },
+ "than": {
+  "mis": [
+   {
+    "w": "My house is bigger then yours.",
+    "r": "My house is bigger than yours.",
+    "why": "Than dùng để so sánh; then liên quan đến thời gian."
+   },
+   {
+    "w": "He is more smarter than me.",
+    "r": "He is smarter than me.",
+    "why": "Không kết hợp more với dạng so sánh -er."
+   }
+  ],
+  "u": "Than đưa ra vế thứ hai của phép so sánh: taller than me, more than ten. Trong văn trang trọng, đại từ chủ ngữ có thể theo sau (than I am), nhưng me là bình thường trong lời nói. Đừng nhầm với then, nghĩa là lúc đó. Rather than và other than là cụm cố định với nghĩa khác nhau."
+ },
+ "thank": {
+  "mis": [
+   {
+    "w": "I thank to you for your help.",
+    "r": "I thank you for your help.",
+    "why": "Thank nhận tân ngữ trực tiếp, không có to."
+   },
+   {
+    "w": "Thank you for help me.",
+    "r": "Thank you for helping me.",
+    "why": "Sau for dùng dạng -ing."
+   }
+  ],
+  "u": "Thank nghĩa là nói với ai đó rằng bạn biết ơn, theo sau là người rồi đến for và lý do: thank you for the lift. Trong lời nói người ta thường nói thank you hoặc thanks, ít khi chỉ dùng động từ thank. Thanks to đưa ra nguyên nhân, thường là điều tốt: thanks to your help. Danh từ là thanks, luôn ở số nhiều."
+ }
+}

@@ -1,0 +1,803 @@
+{
+ "that": {
+  "ipaUS": "/ðæt/",
+  "col": [
+   "that one",
+   "that day",
+   "that kind of",
+   "at that time",
+   "that's why",
+   "that is to say"
+  ],
+  "syn": [
+   "this",
+   "those"
+  ]
+ },
+ "then": {
+  "ipaUS": "/ðen/",
+  "col": [
+   "and then",
+   "back then",
+   "since then",
+   "until then",
+   "by then",
+   "just then"
+  ],
+  "syn": [
+   "next",
+   "afterwards",
+   "subsequently"
+  ]
+ },
+ "they": {
+  "ipaUS": "/ðeɪ/",
+  "col": [
+   "they say",
+   "they both",
+   "they all",
+   "they themselves",
+   "they are",
+   "they were"
+  ],
+  "syn": [
+   "those people",
+   "the group"
+  ]
+ },
+ "thing": {
+  "ipaUS": "/θɪŋ/",
+  "col": [
+   "the first thing",
+   "a good thing",
+   "one thing",
+   "the same thing",
+   "a bad thing",
+   "the right thing"
+  ],
+  "syn": [
+   "object",
+   "item",
+   "matter",
+   "article"
+  ]
+ },
+ "think": {
+  "ipaUS": "/θɪŋk/",
+  "col": [
+   "think about",
+   "think of",
+   "think so",
+   "think twice",
+   "think carefully",
+   "think positive"
+  ],
+  "syn": [
+   "believe",
+   "suppose",
+   "reckon",
+   "consider"
+  ]
+ },
+ "this": {
+  "ipaUS": "/ðɪs/",
+  "col": [
+   "this one",
+   "this morning",
+   "this week",
+   "this time",
+   "like this",
+   "this way"
+  ],
+  "syn": [
+   "this particular",
+   "the present"
+  ]
+ },
+ "through": {
+  "ipaUS": "/θruː/",
+  "col": [
+   "through the door",
+   "go through",
+   "get through",
+   "through traffic",
+   "all through",
+   "see through"
+  ],
+  "syn": [
+   "via",
+   "across",
+   "by way of"
+  ]
+ },
+ "time": {
+  "ipaUS": "/taɪm/",
+  "col": [
+   "spare time",
+   "free time",
+   "a long time",
+   "on time",
+   "all the time",
+   "waste time"
+  ],
+  "syn": [
+   "period",
+   "duration",
+   "moment",
+   "occasion"
+  ]
+ },
+ "today": {
+  "ipaUS": "/təˈdeɪ/",
+  "col": [
+   "today's news",
+   "as of today",
+   "from today",
+   "later today",
+   "today only",
+   "here today"
+  ],
+  "syn": [
+   "nowadays",
+   "currently"
+  ]
+ },
+ "tonight": {
+  "ipaUS": "/təˈnaɪt/",
+  "col": [
+   "tonight's game",
+   "later tonight",
+   "see you tonight",
+   "what about tonight",
+   "tonight at eight",
+   "stay in tonight"
+  ],
+  "syn": [
+   "this evening",
+   "this night"
+  ]
+ },
+ "too": {
+  "ipaUS": "/tuː/",
+  "col": [
+   "too much",
+   "too many",
+   "too late",
+   "too bad",
+   "me too",
+   "too good to be true"
+  ],
+  "syn": [
+   "excessively",
+   "also",
+   "as well"
+  ]
+ },
+ "tooth": {
+  "ipaUS": "/tuːθ/",
+  "col": [
+   "brush your teeth",
+   "loose tooth",
+   "wisdom tooth",
+   "pull a tooth",
+   "sweet tooth",
+   "front teeth"
+  ],
+  "syn": [
+   "fang",
+   "tusk"
+  ]
+ },
+ "toothache": {
+  "ipaUS": "/ˈtuːθeɪk/",
+  "col": [
+   "a bad toothache",
+   "have a toothache",
+   "severe toothache",
+   "get a toothache",
+   "cure a toothache",
+   "relieve toothache"
+  ],
+  "syn": [
+   "odontalgia",
+   "dental pain"
+  ]
+ },
+ "town": {
+  "ipaUS": "/taʊn/",
+  "col": [
+   "town centre",
+   "small town",
+   "go into town",
+   "town hall",
+   "hometown",
+   "town square"
+  ],
+  "syn": [
+   "borough",
+   "municipality",
+   "settlement",
+   "township"
+  ]
+ },
+ "traffic": {
+  "ipaUS": "/ˈtræfɪk/",
+  "col": [
+   "heavy traffic",
+   "traffic jam",
+   "traffic lights",
+   "rush hour traffic",
+   "traffic accident",
+   "traffic police"
+  ],
+  "syn": [
+   "congestion",
+   "vehicles",
+   "road users"
+  ]
+ },
+ "tree": {
+  "ipaUS": "/triː/",
+  "col": [
+   "plant a tree",
+   "climb a tree",
+   "fruit tree",
+   "family tree",
+   "tall tree",
+   "cut down a tree"
+  ],
+  "syn": [
+   "sapling",
+   "conifer"
+  ]
+ },
+ "trip": {
+  "ipaUS": "/trɪp/",
+  "col": [
+   "a business trip",
+   "a day trip",
+   "go on a trip",
+   "a round trip",
+   "a school trip",
+   "take a trip"
+  ],
+  "syn": [
+   "journey",
+   "excursion",
+   "outing",
+   "tour"
+  ]
+ },
+ "true": {
+  "ipaUS": "/truː/",
+  "col": [
+   "come true",
+   "true story",
+   "true love",
+   "true friend",
+   "it is true that",
+   "true or false"
+  ],
+  "syn": [
+   "accurate",
+   "correct",
+   "genuine",
+   "factual"
+  ]
+ },
+ "try": {
+  "ipaUS": "/traɪ/",
+  "col": [
+   "try your best",
+   "try again",
+   "try on",
+   "try out",
+   "try to",
+   "try hard"
+  ],
+  "syn": [
+   "attempt",
+   "endeavour",
+   "strive",
+   "seek"
+  ]
+ },
+ "twice": {
+  "ipaUS": "/twaɪs/",
+  "col": [
+   "twice a day",
+   "twice a week",
+   "twice as much",
+   "think twice",
+   "once or twice",
+   "twice as long"
+  ],
+  "syn": [
+   "two times",
+   "doubly"
+  ]
+ },
+ "type": {
+  "ipaUS": "/taɪp/",
+  "col": [
+   "type of",
+   "this type",
+   "blood type",
+   "a different type",
+   "the same type",
+   "what type"
+  ],
+  "syn": [
+   "kind",
+   "sort",
+   "category",
+   "variety"
+  ]
+ },
+ "unclassifiable": {
+  "ipaUS": "/ʌnˈklæsɪfaɪəbəl/",
+  "col": [
+   "unclassifiable genre",
+   "largely unclassifiable",
+   "unclassifiable data",
+   "truly unclassifiable",
+   "remain unclassifiable",
+   "an unclassifiable voice"
+  ],
+  "syn": [
+   "uncategorisable",
+   "indefinable",
+   "unplaceable"
+  ]
+ },
+ "uncle": {
+  "ipaUS": "/ˈʌŋkl/",
+  "col": [
+   "my uncle",
+   "uncle and aunt",
+   "great uncle",
+   "favourite uncle",
+   "Uncle Sam",
+   "uncle on my mother's side"
+  ],
+  "syn": [
+   "nunky",
+   "unc"
+  ]
+ },
+ "undeniably": {
+  "ipaUS": "/ˌʌndɪˈnaɪəbli/",
+  "col": [
+   "undeniably true",
+   "undeniably beautiful",
+   "undeniably the best",
+   "undeniably clear",
+   "it is undeniably",
+   "undeniably important"
+  ],
+  "syn": [
+   "indisputably",
+   "unquestionably",
+   "certainly"
+  ]
+ },
+ "unmemorable": {
+  "ipaUS": "/ʌnˈmemərəbəl/",
+  "col": [
+   "unmemorable performance",
+   "largely unmemorable",
+   "unmemorable melody",
+   "thoroughly unmemorable",
+   "rather unmemorable",
+   "an unmemorable film"
+  ],
+  "syn": [
+   "forgettable",
+   "nondescript",
+   "unremarkable"
+  ]
+ },
+ "very": {
+  "ipaUS": "/ˈveri/",
+  "col": [
+   "very much",
+   "very well",
+   "very good",
+   "not very",
+   "very first",
+   "thank you very much"
+  ],
+  "syn": [
+   "extremely",
+   "really",
+   "highly",
+   "truly"
+  ]
+ },
+ "viewable": {
+  "ipaUS": "/ˈvjuːəbəl/",
+  "col": [
+   "viewable online",
+   "viewable on mobile",
+   "publicly viewable",
+   "easily viewable",
+   "viewable content",
+   "viewable area"
+  ],
+  "syn": [
+   "visible",
+   "watchable",
+   "displayable"
+  ]
+ },
+ "visit": {
+  "ipaUS": "/ˈvɪzɪt/",
+  "col": [
+   "visit a friend",
+   "visit the doctor",
+   "visit a website",
+   "pay a visit",
+   "visit often",
+   "visit relatives"
+  ],
+  "syn": [
+   "call on",
+   "see",
+   "stay with",
+   "drop in on"
+  ]
+ },
+ "wait": {
+  "ipaUS": "/weɪt/",
+  "col": [
+   "wait for",
+   "wait a minute",
+   "wait and see",
+   "wait in line",
+   "wait your turn",
+   "can't wait"
+  ],
+  "syn": [
+   "hold on",
+   "stay",
+   "linger",
+   "hang on"
+  ]
+ },
+ "wake": {
+  "ipaUS": "/weɪk/",
+  "col": [
+   "wake up",
+   "wake someone up",
+   "wake early",
+   "wake with a start",
+   "wake to find",
+   "wake from a dream"
+  ],
+  "syn": [
+   "rouse",
+   "awaken",
+   "stir"
+  ]
+ },
+ "walk": {
+  "ipaUS": "/wɔːk/",
+  "col": [
+   "walk home",
+   "walk to school",
+   "go for a walk",
+   "walk the dog",
+   "walk slowly",
+   "walk away"
+  ],
+  "syn": [
+   "stroll",
+   "stride",
+   "march",
+   "wander"
+  ]
+ },
+ "wall": {
+  "ipaUS": "/wɔːl/",
+  "col": [
+   "on the wall",
+   "brick wall",
+   "climb a wall",
+   "paint a wall",
+   "wall clock",
+   "city wall"
+  ],
+  "syn": [
+   "partition",
+   "barrier",
+   "fence"
+  ]
+ },
+ "way": {
+  "ipaUS": "/weɪ/",
+  "col": [
+   "the best way",
+   "in this way",
+   "by the way",
+   "on the way",
+   "a way of",
+   "give way"
+  ],
+  "syn": [
+   "manner",
+   "method",
+   "approach",
+   "means"
+  ]
+ },
+ "week": {
+  "ipaUS": "/wiːk/",
+  "col": [
+   "next week",
+   "last week",
+   "this week",
+   "every week",
+   "a week ago",
+   "weekly"
+  ],
+  "syn": [
+   "seven days",
+   "sennight"
+  ]
+ },
+ "welcome": {
+  "ipaUS": "/ˈwelkəm/",
+  "col": [
+   "welcome guests",
+   "welcome warmly",
+   "welcome a change",
+   "welcome to",
+   "warmly welcome",
+   "welcome back"
+  ],
+  "syn": [
+   "greet",
+   "receive",
+   "embrace"
+  ]
+ },
+ "well": {
+  "ipaUS": "/wel/",
+  "col": [
+   "well done",
+   "as well",
+   "well known",
+   "well prepared",
+   "get well",
+   "do well"
+  ],
+  "syn": [
+   "skilfully",
+   "properly",
+   "satisfactorily"
+  ]
+ },
+ "west": {
+  "ipaUS": "/west/",
+  "col": [
+   "the west",
+   "west of",
+   "west coast",
+   "go west",
+   "due west",
+   "Western world"
+  ],
+  "syn": [
+   "occident",
+   "westerly direction"
+  ]
+ },
+ "when": {
+  "ipaUS": "/wen/",
+  "col": [
+   "when I was young",
+   "since when",
+   "say when",
+   "when it comes to",
+   "until when",
+   "whenever possible"
+  ],
+  "syn": [
+   "at what time",
+   "whenever",
+   "as soon as"
+  ]
+ },
+ "which": {
+  "ipaUS": "/wɪtʃ/",
+  "col": [
+   "which one",
+   "which of",
+   "in which",
+   "of which",
+   "which way",
+   "which means"
+  ],
+  "syn": [
+   "what",
+   "that"
+  ]
+ },
+ "white": {
+  "ipaUS": "/waɪt/",
+  "col": [
+   "white paper",
+   "white lie",
+   "snow white",
+   "white wine",
+   "pure white",
+   "white board"
+  ],
+  "syn": [
+   "pale",
+   "snowy",
+   "ivory",
+   "colourless"
+  ]
+ },
+ "who": {
+  "ipaUS": "/huː/",
+  "col": [
+   "who is",
+   "who knows",
+   "who else",
+   "who cares",
+   "the one who",
+   "who on earth"
+  ],
+  "syn": [
+   "which person",
+   "whom",
+   "that"
+  ]
+ },
+ "why": {
+  "ipaUS": "/waɪ/",
+  "col": [
+   "that's why",
+   "why not",
+   "why don't you",
+   "explain why",
+   "the reason why",
+   "why on earth"
+  ],
+  "syn": [
+   "for what reason",
+   "wherefore"
+  ]
+ },
+ "wife": {
+  "ipaUS": "/waɪf/",
+  "col": [
+   "his wife",
+   "ex-wife",
+   "future wife",
+   "wife and children",
+   "a good wife",
+   "husband and wife"
+  ],
+  "syn": [
+   "spouse",
+   "partner",
+   "better half"
+  ]
+ },
+ "will": {
+  "ipaUS": "/wɪl/",
+  "col": [
+   "will be",
+   "will not",
+   "will have",
+   "will do",
+   "I will",
+   "will you"
+  ],
+  "syn": [
+   "shall",
+   "be going to"
+  ]
+ },
+ "win": {
+  "ipaUS": "/wɪn/",
+  "col": [
+   "win a prize",
+   "win the game",
+   "win a medal",
+   "win an argument",
+   "win the lottery",
+   "win by"
+  ],
+  "syn": [
+   "triumph",
+   "prevail",
+   "succeed",
+   "come first"
+  ]
+ },
+ "wine": {
+  "ipaUS": "/waɪn/",
+  "col": [
+   "red wine",
+   "white wine",
+   "a glass of wine",
+   "wine bottle",
+   "sparkling wine",
+   "wine tasting"
+  ],
+  "syn": [
+   "vino",
+   "plonk"
+  ]
+ },
+ "with": {
+  "ipaUS": "/wɪð/",
+  "col": [
+   "with pleasure",
+   "with care",
+   "go with",
+   "with me",
+   "angry with",
+   "agree with"
+  ],
+  "syn": [
+   "alongside",
+   "accompanied by",
+   "together with"
+  ]
+ },
+ "woman": {
+  "ipaUS": "/ˈwʊmən/",
+  "col": [
+   "young woman",
+   "a woman who",
+   "career woman",
+   "businesswoman",
+   "woman of the year",
+   "old woman"
+  ],
+  "syn": [
+   "lady",
+   "female",
+   "girl"
+  ]
+ },
+ "write": {
+  "ipaUS": "/raɪt/",
+  "col": [
+   "write a letter",
+   "write down",
+   "write an essay",
+   "write back",
+   "write to",
+   "handwriting"
+  ],
+  "syn": [
+   "compose",
+   "pen",
+   "draft",
+   "jot down"
+  ]
+ },
+ "yes": {
+  "ipaUS": "/jes/",
+  "col": [
+   "yes please",
+   "yes or no",
+   "say yes",
+   "yes, of course",
+   "yes, I do",
+   "yes sir"
+  ],
+  "syn": [
+   "yeah",
+   "certainly",
+   "sure",
+   "indeed"
+  ]
+ }
+}
