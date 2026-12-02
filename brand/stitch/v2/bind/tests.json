@@ -7,7 +7,7 @@
  "swap": {
   "max-w-[390px]": "",
   "min-h-screen": "min-h-0",
-  "pb-28": "pb-4"
+  "pb-28": "pb-24"
  },
  "i18n": {
   "Estimated Readiness": "Điểm dự đoán",
@@ -188,5 +188,10 @@
     }
    }
   }
- ]
+ ],
+ "cls": {
+  ":scope": {
+   "justify-center": "'flex-col'"
+  }
+ }
 }
