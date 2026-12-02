@@ -23,7 +23,7 @@
 "Bắt đầu viết bài của bạn…":"Mulailah menulis esai Anda…",
 "Bộ {n}":"Tetapkan {n}",
 "Chiến lược TOEFL":"Strategi TOEFL",
-"Câu hỏi tiếp":"Pertanyaan berikutnya",
+"Câu hỏi tiếp":"Soal berikutnya",
 "Câu trả lời mẫu & mẹo":"Contoh jawaban & tips",
 "Cấu trúc đề":"Struktur tes",
 "Cần cho phép dùng micro để ghi âm.":"Harap izinkan akses mikrofon untuk merekam.",

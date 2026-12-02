@@ -23,7 +23,7 @@
 "Bắt đầu viết bài của bạn…":"에세이 쓰기 시작…",
 "Bộ {n}":"{n} 설정",
 "Chiến lược TOEFL":"토플 전략",
-"Câu hỏi tiếp":"다음 질문",
+"Câu hỏi tiếp":"다음 문제",
 "Câu trả lời mẫu & mẹo":"샘플 답변 및 팁",
 "Cấu trúc đề":"시험 구성",
 "Cần cho phép dùng micro để ghi âm.":"녹음하려면 마이크 액세스를 허용해 주세요.",
