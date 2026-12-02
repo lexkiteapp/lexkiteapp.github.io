@@ -2,7 +2,7 @@
  "v": 1,
  "tl": "ko",
  "variant": "ko-KR",
- "status": "pending-review",
+ "status": "reviewed",
  "source": {
   "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 ko_full",
   "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/ko/ko_full.txt",
@@ -17,8 +17,8 @@
    "topik": 1,
    "ipa": "ʌsʌ",
    "gl": {
-    "en": "quickly, come quickly",
-    "vi": "nhanh lên",
+    "en": "quickly; (welcome) please",
+    "vi": "mau lên; mời (vào)",
     "es": "rápido",
     "pt": "rápido",
     "fr": "vite",
@@ -35,7 +35,7 @@
    },
    "ex": {
     "ko": "어서 오세요.",
-    "en": "Please come quickly."
+    "en": "Welcome! Please come in."
    },
    "rank": 101,
    "qa": {
@@ -634,10 +634,10 @@
     "tr": "başlangıç"
    },
    "ex": {
-    "ko": "수업이 시작했어요.",
-    "en": "The class started."
+    "ko": "수업이 곧 시작돼요.",
+    "en": "Class will start soon."
    },
-   "exForm": "시작했어요",
+   "exForm": "시작돼요",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [

@@ -2,7 +2,7 @@
  "v": 1,
  "tl": "ko",
  "variant": "ko-KR",
- "status": "pending-review",
+ "status": "reviewed",
  "source": {
   "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 ko_full",
   "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/ko/ko_full.txt",
@@ -316,8 +316,8 @@
    "conj": "reg",
    "ipa": "nollada",
    "gl": {
-    "vi": "đáng ngạc nhiên",
-    "en": "amazing",
+    "vi": "ngạc nhiên; giật mình",
+    "en": "to be surprised",
     "es": "asombroso",
     "pt": "incrível",
     "fr": "incroyable",
@@ -333,10 +333,10 @@
     "tr": "şaşırtıcı"
    },
    "ex": {
-    "ko": "그 소식이 놀라워요.",
-    "en": "That news is surprising."
+    "ko": "그 소식에 놀랐어요.",
+    "en": "I was surprised by the news."
    },
-   "exForm": "놀라워요",
+   "exForm": "놀랐어요",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -396,48 +396,6 @@
    "rank": 2247
   },
   {
-   "word": "미스",
-   "pos": "n",
-   "pron": "미스",
-   "romaja": "miseu",
-   "topik": 2,
-   "ipa": "misɯ",
-   "gl": {
-    "vi": "cô gái chưa kết hôn",
-    "en": "miss (title)",
-    "es": "señorita",
-    "pt": "miss",
-    "fr": "miss",
-    "de": "Miss",
-    "id": "miss",
-    "th": "มิส",
-    "zh": "小姐",
-    "ja": "ミス",
-    "ko": "미스",
-    "hi": "मिस",
-    "ar": "مس",
-    "ru": "мисс",
-    "tr": "bayan"
-   },
-   "ex": {
-    "ko": "그녀는 미스 코리아에 나갔어요.",
-    "en": "She participated in Miss Korea."
-   },
-   "qa": {
-    "gen": "openai/gpt-oss-120b",
-    "judges": [
-     "qwen/qwen3.8-27b",
-     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
-    ],
-    "bt": "qwen/qwen3.8-27b",
-    "scores": [
-     5,
-     5
-    ]
-   },
-   "rank": 2387
-  },
-  {
    "word": "편하다",
    "pos": "adj",
    "pron": "편하다",
@@ -447,7 +405,7 @@
    "ipa": "pʰjʌnhada",
    "gl": {
     "vi": "thoải mái",
-    "en": "comfortably",
+    "en": "comfortable",
     "es": "cófortablemente",
     "pt": "confortavelmente",
     "fr": "confortablement",
@@ -568,49 +526,6 @@
    "rank": 3032
   },
   {
-   "word": "키스",
-   "pos": "n",
-   "pron": "키스",
-   "romaja": "kiseu",
-   "topik": 2,
-   "ipa": "kʰisɯ",
-   "gl": {
-    "vi": "nụ hôn",
-    "en": "kiss",
-    "es": "beso",
-    "pt": "beijo",
-    "fr": "baiser",
-    "de": "Kuss",
-    "id": "ciuman",
-    "th": "จูบ",
-    "zh": "吻",
-    "ja": "キス",
-    "ko": "키스",
-    "hi": "चुम्बन",
-    "ar": "قبلة",
-    "ru": "поцелуй",
-    "tr": "öpücük"
-   },
-   "ex": {
-    "ko": "키스는 사랑의 표현이에요.",
-    "en": "A kiss is an expression of love."
-   },
-   "qa": {
-    "gen": "openai/gpt-oss-120b",
-    "judges": [
-     "qwen/qwen3.8-27b",
-     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
-    ],
-    "bt": "qwen/qwen3.8-27b",
-    "scores": [
-     5,
-     5
-    ],
-    "fixed": "openai/gpt-oss-120b"
-   },
-   "rank": 3219
-  },
-  {
    "word": "유전자",
    "pos": "n",
    "pron": "유전자",
@@ -681,54 +596,11 @@
     "tr": "soğuk"
    },
    "ex": {
-    "ko": "이 물은 찬가요?",
-    "en": "Is this water cold?"
+    "ko": "이 물은 차요.",
+    "en": "This water is cold."
    },
-   "exForm": "찬",
+   "exForm": "차요",
    "rank": 4377,
-   "qa": {
-    "gen": "openai/gpt-oss-120b",
-    "judges": [
-     "qwen/qwen3.8-27b",
-     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
-    ],
-    "bt": "qwen/qwen3.8-27b",
-    "scores": [
-     5,
-     5
-    ],
-    "fixed": "openai/gpt-oss-120b"
-   }
-  },
-  {
-   "word": "퀸",
-   "pos": "n",
-   "pron": "퀸",
-   "romaja": "kwin",
-   "topik": 4,
-   "ipa": "kʰɥin",
-   "gl": {
-    "vi": "nữ hoàng",
-    "en": "queen",
-    "es": "reina",
-    "pt": "rainha",
-    "fr": "reine",
-    "de": "Königin",
-    "id": "ratu",
-    "th": "ราชินี",
-    "zh": "女王",
-    "ja": "クイーン",
-    "ko": "퀸",
-    "hi": "रानी",
-    "ar": "ملكة",
-    "ru": "королева",
-    "tr": "kraliçe"
-   },
-   "ex": {
-    "ko": "그는 퀸을 좋아해요.",
-    "en": "He likes the queen."
-   },
-   "rank": 4388,
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -784,49 +656,6 @@
     ]
    },
    "rank": 4590
-  },
-  {
-   "word": "교회",
-   "pos": "n",
-   "pron": "교회",
-   "romaja": "gyohoe",
-   "topik": 1,
-   "hanja": "教會",
-   "ipa": "kjohwe",
-   "gl": {
-    "en": "church",
-    "vi": "nhà thờ",
-    "es": "iglesia",
-    "pt": "igreja",
-    "fr": "église",
-    "de": "Kirche",
-    "id": "gereja",
-    "th": "โบสถ์",
-    "zh": "教堂",
-    "ja": "教会",
-    "ko": "교회",
-    "hi": "चर्च",
-    "ar": "كنيسة",
-    "ru": "церковь",
-    "tr": "kilise"
-   },
-   "ex": {
-    "ko": "우리 동네에 큰 교회가 있어요.",
-    "en": "There is a big church in our neighborhood."
-   },
-   "qa": {
-    "gen": "openai/gpt-oss-120b",
-    "judges": [
-     "qwen/qwen3.8-27b",
-     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
-    ],
-    "bt": "qwen/qwen3.8-27b",
-    "scores": [
-     5,
-     5
-    ]
-   },
-   "rank": 4839
   },
   {
    "word": "밀다",
@@ -1088,49 +917,6 @@
     ]
    },
    "rank": 6105
-  },
-  {
-   "word": "엉덩이",
-   "pos": "n",
-   "pron": "엉덩이",
-   "romaja": "eongdeongi",
-   "topik": 2,
-   "ipa": "ʌŋdʌŋi",
-   "gl": {
-    "vi": "mông",
-    "en": "buttocks",
-    "es": "trasero",
-    "pt": "bumbum",
-    "fr": "fesses",
-    "de": "Gesäß",
-    "id": "pantat",
-    "th": "ก้น",
-    "zh": "臀部",
-    "ja": "尻",
-    "ko": "엉덩이",
-    "hi": "नितंब",
-    "ar": "المؤخرة",
-    "ru": "ягодицы",
-    "tr": "kalça"
-   },
-   "ex": {
-    "ko": "그는 엉덩이를 다쳤어요.",
-    "en": "He injured his buttocks."
-   },
-   "qa": {
-    "gen": "openai/gpt-oss-120b",
-    "judges": [
-     "qwen/qwen3.8-27b",
-     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
-    ],
-    "bt": "qwen/qwen3.8-27b",
-    "scores": [
-     5,
-     5
-    ],
-    "spot": true
-   },
-   "rank": 6180
   },
   {
    "word": "사귀다",
@@ -1520,50 +1306,6 @@
    }
   },
   {
-   "word": "현",
-   "pos": "n",
-   "pron": "현",
-   "romaja": "hyeon",
-   "topik": 4,
-   "hanja": "絃",
-   "ipa": "hjʌn",
-   "gl": {
-    "vi": "dây đàn",
-    "en": "string",
-    "es": "cuerda",
-    "pt": "corda",
-    "fr": "corde",
-    "de": "Saite",
-    "id": "senar",
-    "th": "สาย",
-    "zh": "弦",
-    "ja": "弦",
-    "ko": "현",
-    "hi": "तार",
-    "ar": "وتر",
-    "ru": "струна",
-    "tr": "tel"
-   },
-   "ex": {
-    "ko": "기타 현을 교체해야 해요.",
-    "en": "I need to replace the guitar string."
-   },
-   "rank": 7854,
-   "qa": {
-    "gen": "openai/gpt-oss-120b",
-    "judges": [
-     "qwen/qwen3.8-27b",
-     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
-    ],
-    "bt": "qwen/qwen3.8-27b",
-    "scores": [
-     5,
-     5
-    ],
-    "fixed": "openai/gpt-oss-120b"
-   }
-  },
-  {
    "word": "혈관",
    "pos": "n",
    "pron": "혈관",
@@ -1648,49 +1390,6 @@
     ],
     "wikt": "từ loại adv ↔ noun"
    }
-  },
-  {
-   "word": "가세",
-   "pos": "n",
-   "pron": "가세",
-   "romaja": "gase",
-   "topik": 5,
-   "hanja": "家世",
-   "ipa": "kase",
-   "gl": {
-    "en": "family lineage",
-    "es": "linaje familiar",
-    "pt": "linhagem familiar",
-    "fr": "lignée familiale",
-    "de": "Familienlinie",
-    "id": "garis keturunan keluarga",
-    "th": "สายตระกูล",
-    "zh": "家世",
-    "ja": "家系",
-    "ko": "가세",
-    "hi": "परिवार की वंशावली",
-    "ar": "سلالة عائلية",
-    "ru": "семейное происхождение",
-    "tr": "aile soy",
-    "vi": "dòng dõi gia đình"
-   },
-   "ex": {
-    "ko": "그 가세는 대대로 장군이었어요.",
-    "en": "His family has been generals for generations."
-   },
-   "qa": {
-    "gen": "openai/gpt-oss-120b",
-    "judges": [
-     "qwen/qwen3.8-27b",
-     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
-    ],
-    "bt": "qwen/qwen3.8-27b",
-    "scores": [
-     4,
-     5
-    ]
-   },
-   "rank": 8219
   },
   {
    "word": "방송",
@@ -1954,49 +1653,6 @@
    "rank": 8608
   },
   {
-   "word": "병력",
-   "pos": "n",
-   "pron": "병녁",
-   "romaja": "byeongnyeok",
-   "topik": 4,
-   "hanja": "兵力",
-   "ipa": "pjʌŋnjʌk̚",
-   "gl": {
-    "vi": "lực lượng quân đội",
-    "en": "troop strength",
-    "es": "fuerza militar",
-    "pt": "força militar",
-    "fr": "effectif",
-    "de": "Truppenstärke",
-    "id": "kekuatan militer",
-    "th": "กำลังทหาร",
-    "zh": "兵力",
-    "ja": "兵力",
-    "ko": "병력",
-    "hi": "सेना शक्ति",
-    "ar": "قوة عسكرية",
-    "ru": "военная сила",
-    "tr": "askeri güç"
-   },
-   "ex": {
-    "ko": "우리 군대는 병력이 충분해요.",
-    "en": "Our army has sufficient troops."
-   },
-   "qa": {
-    "gen": "openai/gpt-oss-120b",
-    "judges": [
-     "qwen/qwen3.8-27b",
-     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
-    ],
-    "bt": "qwen/qwen3.8-27b",
-    "scores": [
-     5,
-     5
-    ]
-   },
-   "rank": 8611
-  },
-  {
    "word": "한쪽",
    "pos": "n",
    "pron": "한쪽",
@@ -2132,7 +1788,7 @@
    "hanja": "英語",
    "ipa": "jʌŋʌ",
    "gl": {
-    "vi": "English (language)",
+    "vi": "tiếng Anh",
     "en": "English",
     "es": "inglés",
     "pt": "inglês",

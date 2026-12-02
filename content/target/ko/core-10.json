@@ -2,7 +2,7 @@
  "v": 1,
  "tl": "ko",
  "variant": "ko-KR",
- "status": "pending-review",
+ "status": "reviewed",
  "source": {
   "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 ko_full",
   "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/ko/ko_full.txt",
@@ -59,7 +59,7 @@
    "topik": 1,
    "ipa": "halmʌni",
    "gl": {
-    "vi": "bà ngoại",
+    "vi": "bà",
     "en": "grandmother",
     "es": "abuela",
     "pt": "avó",
@@ -274,8 +274,8 @@
    "topik": 2,
    "ipa": "todʑʌhi",
    "gl": {
-    "vi": "không thể",
-    "en": "by no means",
+    "vi": "không thể nào",
+    "en": "by no means; (cannot) at all",
     "es": "de ninguna manera",
     "pt": "de forma alguma",
     "fr": "en aucun cas",
@@ -291,8 +291,8 @@
     "tr": "asla"
    },
    "ex": {
-    "ko": "도저히 포기하지 않을 거예요.",
-    "en": "I will absolutely not give up."
+    "ko": "도저히 못 먹겠어요.",
+    "en": "I really can't eat it."
    },
    "qa": {
     "gen": "openai/gpt-oss-120b",
@@ -421,10 +421,10 @@
     "tr": "dilemek"
    },
    "ex": {
-    "ko": "당신이 행복하길 바래요.",
-    "en": "I wish you happiness."
+    "ko": "당신이 행복하길 바라요.",
+    "en": "I hope you are happy."
    },
-   "exForm": "바래요",
+   "exForm": "바라요",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -522,49 +522,6 @@
     ]
    },
    "rank": 3553
-  },
-  {
-   "word": "연방",
-   "pos": "n",
-   "pron": "연방",
-   "romaja": "yeonbang",
-   "topik": 3,
-   "hanja": "連邦",
-   "ipa": "jʌnbaŋ",
-   "gl": {
-    "en": "federation",
-    "es": "federación",
-    "pt": "federação",
-    "fr": "fédération",
-    "de": "Föderation",
-    "vi": "liên bang",
-    "id": "federasi",
-    "th": "สหพันธรัฐ",
-    "zh": "联邦",
-    "ja": "連邦",
-    "ko": "연방",
-    "hi": "संघ",
-    "ar": "اتحاد",
-    "ru": "федерация",
-    "tr": "federasyon"
-   },
-   "ex": {
-    "ko": "미국은 연방 정부를 가지고 있어요.",
-    "en": "The United States has a federal government."
-   },
-   "qa": {
-    "gen": "openai/gpt-oss-120b",
-    "judges": [
-     "qwen/qwen3.8-27b",
-     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
-    ],
-    "bt": "qwen/qwen3.8-27b",
-    "scores": [
-     5,
-     5
-    ]
-   },
-   "rank": 3567
   },
   {
    "word": "드레스",
@@ -676,10 +633,10 @@
     "vi": "quên"
    },
    "ex": {
-    "ko": "그 말을 잊어버려요.",
-    "en": "Please forget those words."
+    "ko": "약속을 잊어버렸어요.",
+    "en": "I forgot the appointment."
    },
-   "exForm": "잊어버려요",
+   "exForm": "잊어버렸어요",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -694,50 +651,6 @@
     "fixed": "openai/gpt-oss-120b"
    },
    "rank": 4080
-  },
-  {
-   "word": "자살",
-   "pos": "n",
-   "pron": "자살",
-   "romaja": "jasal",
-   "topik": 2,
-   "hanja": "自殺",
-   "ipa": "tɕasal",
-   "gl": {
-    "vi": "tự tử",
-    "en": "suicide",
-    "es": "suicidio",
-    "pt": "suicídio",
-    "fr": "suicide",
-    "de": "Suizid",
-    "id": "bunuh diri",
-    "th": "ฆ่าตัวตาย",
-    "zh": "自杀",
-    "ja": "自殺",
-    "ko": "자살",
-    "hi": "आत्महत्या",
-    "ar": "انتحار",
-    "ru": "самоубийство",
-    "tr": "intihar"
-   },
-   "ex": {
-    "ko": "자살은 절대 해서는 안 돼요.",
-    "en": "Suicide must never be done."
-   },
-   "qa": {
-    "gen": "openai/gpt-oss-120b",
-    "judges": [
-     "qwen/qwen3.8-27b",
-     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
-    ],
-    "bt": "qwen/qwen3.8-27b",
-    "scores": [
-     5,
-     5
-    ],
-    "fixed": "openai/gpt-oss-120b"
-   },
-   "rank": 4231
   },
   {
    "word": "정지",
@@ -866,48 +779,6 @@
     ]
    },
    "rank": 4540
-  },
-  {
-   "word": "미사일",
-   "pos": "n",
-   "pron": "미사일",
-   "romaja": "misail",
-   "topik": 3,
-   "ipa": "misail",
-   "gl": {
-    "vi": "tên lửa",
-    "en": "missile",
-    "es": "misil",
-    "pt": "míssil",
-    "fr": "missile",
-    "de": "Rakete",
-    "id": "misil",
-    "th": "ขีปนาวุธ",
-    "zh": "导弹",
-    "ja": "ミサイル",
-    "ko": "미사일",
-    "hi": "मिसाइल",
-    "ar": "صاروخ",
-    "ru": "ракета",
-    "tr": "füze"
-   },
-   "ex": {
-    "ko": "그 미사일은 발사됐어요.",
-    "en": "The missile was launched."
-   },
-   "qa": {
-    "gen": "openai/gpt-oss-120b",
-    "judges": [
-     "qwen/qwen3.8-27b",
-     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
-    ],
-    "bt": "qwen/qwen3.8-27b",
-    "scores": [
-     5,
-     5
-    ]
-   },
-   "rank": 4548
   },
   {
    "word": "부동산",
@@ -1670,10 +1541,10 @@
     "tr": "hissetmek"
    },
    "ex": {
-    "ko": "그 말이 마음에 느껴져요.",
-    "en": "I feel that word in my heart."
+    "ko": "저는 지금 행복을 느껴요.",
+    "en": "I feel happiness now."
    },
-   "exForm": "느껴져요",
+   "exForm": "느껴요",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1697,7 +1568,7 @@
    "conj": "reg",
    "ipa": "ʌt̚t͈a",
    "gl": {
-    "vi": "đạt",
+    "vi": "có được; nhận được",
     "en": "to obtain",
     "es": "obtener",
     "pt": "obter",
@@ -1714,10 +1585,10 @@
     "tr": "elde etmek"
    },
    "ex": {
-    "ko": "그는 열심히 일해서 돈을 얻게 되었어요.",
-    "en": "He earned money by working hard."
+    "ko": "좋은 정보를 얻었어요.",
+    "en": "I got good information."
    },
-   "exForm": "얻게",
+   "exForm": "얻었어요",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1740,7 +1611,7 @@
    "topik": 2,
    "ipa": "kitʰa",
    "gl": {
-    "vi": "lain",
+    "vi": "khác",
     "en": "other",
     "es": "otro",
     "pt": "outro",
@@ -1869,7 +1740,7 @@
    "hanja": "皮膚",
    "ipa": "pʰibu",
    "gl": {
-    "vi": "da da",
+    "vi": "da",
     "en": "skin",
     "es": "piel",
     "pt": "pele",
@@ -1989,49 +1860,6 @@
     "wikt": "từ loại adv ↔ noun"
    },
    "rank": 6559
-  },
-  {
-   "word": "맥",
-   "pos": "n",
-   "pron": "맥",
-   "romaja": "maek",
-   "topik": 3,
-   "hanja": "脈",
-   "ipa": "mɛk̚",
-   "gl": {
-    "vi": "mạch",
-    "en": "vein",
-    "es": "vena",
-    "pt": "veia",
-    "fr": "veine",
-    "de": "Vene",
-    "id": "vena",
-    "th": "หลอดเลือดดำ",
-    "zh": "脉",
-    "ja": "脈",
-    "ko": "맥",
-    "hi": "रक्तनली",
-    "ar": "وريد",
-    "ru": "вена",
-    "tr": "vena"
-   },
-   "ex": {
-    "ko": "맥이 아파요.",
-    "en": "My vein hurts."
-   },
-   "rank": 6576,
-   "qa": {
-    "gen": "openai/gpt-oss-120b",
-    "judges": [
-     "qwen/qwen3.8-27b",
-     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
-    ],
-    "bt": "qwen/qwen3.8-27b",
-    "scores": [
-     5,
-     5
-    ]
-   }
   },
   {
    "word": "버티다",
@@ -2263,8 +2091,8 @@
    "conj": "reg",
    "ipa": "tɕinaɡada",
    "gl": {
-    "vi": "to pass (past)",
-    "en": "passed",
+    "vi": "đi qua; trôi qua",
+    "en": "to pass by",
     "es": "pasado",
     "pt": "passado",
     "fr": "passé",
@@ -2297,51 +2125,6 @@
     ]
    },
    "rank": 7121
-  },
-  {
-   "word": "망치다",
-   "pos": "v",
-   "pron": "망치다",
-   "romaja": "mangchida",
-   "topik": 3,
-   "conj": "reg",
-   "ipa": "maŋtɕʰida",
-   "gl": {
-    "vi": "đánh búa; làm bẩn",
-    "en": "to hammer; to stain",
-    "es": "golpear; manchar",
-    "pt": "martelar; manchar",
-    "fr": "marteler; tacher",
-    "de": "hämmern; beflecken",
-    "id": "memukul; menodai",
-    "th": "ตี; ทำคราบ",
-    "zh": "敲打; 污染",
-    "ja": "叩く; 汚す",
-    "ko": "망치다",
-    "hi": "मारना; दाग लगाना",
-    "ar": "يضرب; يلطخ",
-    "ru": "бить; пачкать",
-    "tr": "çakmak; lekelemek"
-   },
-   "ex": {
-    "ko": "그는 나무를 망칠 때 조심했어요.",
-    "en": "He was careful when he hammered the wood."
-   },
-   "exForm": "망칠",
-   "rank": 7097,
-   "qa": {
-    "gen": "openai/gpt-oss-120b",
-    "judges": [
-     "qwen/qwen3.8-27b",
-     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
-    ],
-    "bt": "qwen/qwen3.8-27b",
-    "scores": [
-     5,
-     5
-    ],
-    "fixed": "openai/gpt-oss-120b"
-   }
   },
   {
    "word": "한때",
@@ -2940,48 +2723,6 @@
    "rank": 8459
   },
   {
-   "word": "시티",
-   "pos": "n",
-   "pron": "시티",
-   "romaja": "siti",
-   "topik": 3,
-   "ipa": "ɕitʰi",
-   "gl": {
-    "vi": "thành phố",
-    "en": "city",
-    "es": "ciudad",
-    "pt": "cidade",
-    "fr": "ville",
-    "de": "Stadt",
-    "id": "kota",
-    "th": "เมือง",
-    "zh": "城市",
-    "ja": "シティ",
-    "ko": "시티",
-    "hi": "शहर",
-    "ar": "مدينة",
-    "ru": "город",
-    "tr": "şehir"
-   },
-   "ex": {
-    "ko": "시티에 가고 싶어요.",
-    "en": "I want to go to the city."
-   },
-   "qa": {
-    "gen": "openai/gpt-oss-120b",
-    "judges": [
-     "qwen/qwen3.8-27b",
-     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
-    ],
-    "bt": "qwen/qwen3.8-27b",
-    "scores": [
-     5,
-     5
-    ]
-   },
-   "rank": 8462
-  },
-  {
    "word": "굴",
    "pos": "n",
    "pron": "굴",
@@ -3287,48 +3028,6 @@
    "rank": 8724
   },
   {
-   "word": "드래곤",
-   "pos": "n",
-   "pron": "드래곤",
-   "romaja": "deuraegon",
-   "topik": 2,
-   "ipa": "tɯɾɛɡon",
-   "gl": {
-    "vi": "rồng",
-    "en": "dragon",
-    "es": "dragón",
-    "pt": "dragão",
-    "fr": "dragon",
-    "de": "Drache",
-    "id": "naga",
-    "th": "มังกร",
-    "zh": "龙",
-    "ja": "ドラゴン",
-    "ko": "드래곤",
-    "hi": "ड्रैगन",
-    "ar": "تنين",
-    "ru": "дракон",
-    "tr": "ejderha"
-   },
-   "ex": {
-    "ko": "드래곤을 잡았어요.",
-    "en": "I caught a dragon."
-   },
-   "rank": 8763,
-   "qa": {
-    "gen": "openai/gpt-oss-120b",
-    "judges": [
-     "qwen/qwen3.8-27b",
-     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
-    ],
-    "bt": "qwen/qwen3.8-27b",
-    "scores": [
-     5,
-     5
-    ]
-   }
-  },
-  {
    "word": "뛰다",
    "pos": "v",
    "pron": "뛰다",
@@ -3373,50 +3072,6 @@
    "rank": 9175
   },
   {
-   "word": "피우다",
-   "pos": "v",
-   "pron": "피우다",
-   "romaja": "piuda",
-   "topik": 2,
-   "conj": "reg",
-   "ipa": "pʰiuda",
-   "gl": {
-    "vi": "đốt",
-    "en": "light",
-    "es": "encender",
-    "pt": "acender",
-    "fr": "allumer",
-    "de": "anzünden",
-    "id": "menyalakan",
-    "th": "จุดไฟ",
-    "zh": "点燃",
-    "ja": "点ける",
-    "ko": "피우다",
-    "hi": "जलाना",
-    "ar": "يشعل",
-    "ru": "зажигать",
-    "tr": "yakmak"
-   },
-   "ex": {
-    "ko": "그는 촛불을 피워요.",
-    "en": "He lights a candle."
-   },
-   "exForm": "피워요",
-   "qa": {
-    "gen": "openai/gpt-oss-120b",
-    "judges": [
-     "qwen/qwen3.8-27b",
-     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
-    ],
-    "bt": "qwen/qwen3.8-27b",
-    "scores": [
-     5,
-     5
-    ]
-   },
-   "rank": 9178
-  },
-  {
    "word": "점수",
    "pos": "n",
    "pron": "점수",
@@ -3458,49 +3113,6 @@
     ]
    },
    "rank": 9239
-  },
-  {
-   "word": "사지",
-   "pos": "n",
-   "pron": "사지",
-   "romaja": "saji",
-   "topik": 4,
-   "hanja": "四肢",
-   "ipa": "sadʑi",
-   "gl": {
-    "vi": "chi",
-    "en": "limb",
-    "es": "extremidad",
-    "pt": "membro",
-    "fr": "membre",
-    "de": "Gliedmaße",
-    "id": "anggota tubuh",
-    "th": "อวัยวะ",
-    "zh": "四肢",
-    "ja": "四肢",
-    "ko": "사지",
-    "hi": "अंग",
-    "ar": "طرف",
-    "ru": "конечность",
-    "tr": "uzuv"
-   },
-   "ex": {
-    "ko": "그는 사지가 아파요.",
-    "en": "His limbs hurt."
-   },
-   "qa": {
-    "gen": "openai/gpt-oss-120b",
-    "judges": [
-     "qwen/qwen3.8-27b",
-     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
-    ],
-    "bt": "qwen/qwen3.8-27b",
-    "scores": [
-     5,
-     5
-    ]
-   },
-   "rank": 9245
   },
   {
    "word": "자연",

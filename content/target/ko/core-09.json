@@ -2,7 +2,7 @@
  "v": 1,
  "tl": "ko",
  "variant": "ko-KR",
- "status": "pending-review",
+ "status": "reviewed",
  "source": {
   "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 ko_full",
   "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/ko/ko_full.txt",
@@ -660,8 +660,8 @@
    "topik": 2,
    "ipa": "ohiɾjʌ",
    "gl": {
-    "vi": "thay vì",
-    "en": "rather",
+    "vi": "ngược lại; trái lại",
+    "en": "rather; on the contrary",
     "es": "más bien",
     "pt": "em vez disso",
     "fr": "plutôt",
@@ -736,50 +736,6 @@
     ],
     "fixed": "openai/gpt-oss-120b"
    }
-  },
-  {
-   "word": "악마",
-   "pos": "n",
-   "pron": "앙마",
-   "romaja": "angma",
-   "topik": 2,
-   "hanja": "惡魔",
-   "ipa": "aŋma",
-   "gl": {
-    "ko": "악마",
-    "en": "devil",
-    "vi": "quỷ",
-    "es": "demonio",
-    "pt": "demônio",
-    "fr": "diable",
-    "de": "Teufel",
-    "id": "iblis",
-    "th": "ปีศาจ",
-    "zh": "恶魔",
-    "ja": "悪魔",
-    "hi": "शैतान",
-    "ar": "شيطان",
-    "ru": "дьявол",
-    "tr": "şeytan"
-   },
-   "ex": {
-    "ko": "악마가 나타났어요.",
-    "en": "A devil appeared."
-   },
-   "qa": {
-    "gen": "openai/gpt-oss-120b",
-    "judges": [
-     "qwen/qwen3.8-27b",
-     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
-    ],
-    "bt": "qwen/qwen3.8-27b",
-    "scores": [
-     5,
-     5
-    ],
-    "fixed": "openai/gpt-oss-120b"
-   },
-   "rank": 3462
   },
   {
    "word": "아야",
@@ -1024,8 +980,8 @@
     "tr": "anlam"
    },
    "ex": {
-    "ko": "그 말의 뜻인지 모르겠어요.",
-    "en": "I don't know what that word means."
+    "ko": "이 단어의 뜻이 뭐예요?",
+    "en": "What is the meaning of this word?"
    },
    "qa": {
     "gen": "openai/gpt-oss-120b",
@@ -1431,49 +1387,6 @@
    "rank": 5943
   },
   {
-   "word": "타임",
-   "pos": "n",
-   "pron": "타임",
-   "romaja": "taim",
-   "topik": 2,
-   "ipa": "tʰaim",
-   "gl": {
-    "en": "time",
-    "es": "tiempo",
-    "pt": "tempo",
-    "fr": "temps",
-    "de": "Zeit",
-    "vi": "thời gian",
-    "id": "waktu",
-    "th": "เวลา",
-    "zh": "时间",
-    "ja": "時間",
-    "ko": "타임",
-    "hi": "समय",
-    "ar": "وقت",
-    "ru": "время",
-    "tr": "zaman"
-   },
-   "ex": {
-    "ko": "타임을 확인했어요.",
-    "en": "I checked the time."
-   },
-   "qa": {
-    "gen": "openai/gpt-oss-120b",
-    "judges": [
-     "qwen/qwen3.8-27b",
-     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
-    ],
-    "bt": "qwen/qwen3.8-27b",
-    "scores": [
-     5,
-     5
-    ],
-    "wikt": "từ loại n ↔ suffix"
-   },
-   "rank": 5951
-  },
-  {
    "word": "아휴",
    "pos": "interj",
    "pron": "아휴",
@@ -1842,8 +1755,8 @@
     "tr": "makine"
    },
    "ex": {
-    "ko": "새 컴퓨터는 빠른 기계예요.",
-    "en": "The new computer is a fast machine."
+    "ko": "공장에 큰 기계가 있어요.",
+    "en": "There is a big machine in the factory."
    },
    "qa": {
     "gen": "openai/gpt-oss-120b",
@@ -2015,8 +1928,8 @@
     "tr": "kullanmak"
    },
    "ex": {
-    "ko": "도서를 이용해요.",
-    "en": "I use the book."
+    "ko": "지하철을 이용해요.",
+    "en": "I use the subway."
    },
    "exForm": "이용해요",
    "qa": {
@@ -2320,8 +2233,8 @@
     "tr": "ilk"
    },
    "ex": {
-    "ko": "초기에 시작했어요.",
-    "en": "It started at the beginning."
+    "ko": "초기에는 어려웠어요.",
+    "en": "It was difficult in the early stage."
    },
    "qa": {
     "gen": "openai/gpt-oss-120b",
@@ -2517,8 +2430,8 @@
    "conj": "reg",
    "ipa": "p͈ɛda",
    "gl": {
-    "vi": "trừ",
-    "en": "except",
+    "vi": "bỏ ra; trừ; rút",
+    "en": "to take out; to exclude; to subtract",
     "es": "excepto",
     "pt": "exceto",
     "fr": "sauf",
@@ -2690,7 +2603,7 @@
    "hanja": "照明",
    "ipa": "tɕomjʌŋ",
    "gl": {
-    "vi": "chiếu sáng",
+    "vi": "ánh sáng; chiếu sáng",
     "en": "lighting",
     "es": "iluminación",
     "pt": "iluminação",
@@ -2777,7 +2690,7 @@
    "ipa": "amho",
    "gl": {
     "vi": "mật mã",
-    "en": "code",
+    "en": "password; code",
     "es": "código",
     "pt": "código",
     "fr": "code",
@@ -3038,7 +2951,7 @@
    "hanja": "幽靈",
    "ipa": "juɾjʌŋ",
    "gl": {
-    "vi": "ma quái",
+    "vi": "ma",
     "en": "ghost",
     "es": "fantasma",
     "pt": "fantasma",
@@ -3080,7 +2993,7 @@
    "topik": 4,
    "ipa": "kalsuɾok̚",
    "gl": {
-    "vi": "càng... hơn",
+    "vi": "càng ngày càng",
     "en": "as ... goes",
     "es": "a medida que",
     "pt": "à medida que",
@@ -3167,7 +3080,7 @@
    "hanja": "要員",
    "ipa": "jowʌn",
    "gl": {
-    "vi": "đại lý",
+    "vi": "nhân viên; đặc vụ",
     "en": "agent",
     "es": "agente",
     "pt": "agente",
@@ -3228,10 +3141,10 @@
     "tr": "ayrılmak"
    },
    "ex": {
-    "ko": "그는 나를 떠나게 했어요.",
-    "en": "He made me leave."
+    "ko": "내일 한국을 떠나요.",
+    "en": "I leave Korea tomorrow."
    },
-   "exForm": "떠나게",
+   "exForm": "떠나요",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3466,49 +3379,6 @@
    "rank": 8934
   },
   {
-   "word": "카우보이",
-   "pos": "n",
-   "pron": "카우보이",
-   "romaja": "kauboi",
-   "topik": 4,
-   "ipa": "kʰauboi",
-   "gl": {
-    "vi": "cao bối",
-    "en": "cowboy",
-    "es": "vaquero",
-    "pt": "cowboy",
-    "fr": "cowboy",
-    "de": "Cowboy",
-    "id": "koboi",
-    "th": "คาวบอย",
-    "zh": "牛仔",
-    "ja": "カウボーイ",
-    "ko": "카우보이",
-    "hi": "काउबॉय",
-    "ar": "رعاة البقر",
-    "ru": "ковбой",
-    "tr": "kovboy"
-   },
-   "ex": {
-    "ko": "그는 카우보이처럼 멋져요.",
-    "en": "He looks cool like a cowboy."
-   },
-   "rank": 8955,
-   "qa": {
-    "gen": "openai/gpt-oss-120b",
-    "judges": [
-     "qwen/qwen3.8-27b",
-     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
-    ],
-    "bt": "qwen/qwen3.8-27b",
-    "scores": [
-     5,
-     5
-    ],
-    "fixed": "openai/gpt-oss-120b"
-   }
-  },
-  {
    "word": "혼자",
    "pos": "adv",
    "pron": "혼자",
@@ -3634,50 +3504,6 @@
     ]
    },
    "rank": 9220
-  },
-  {
-   "word": "변태",
-   "pos": "n",
-   "pron": "변태",
-   "romaja": "byeontae",
-   "topik": 2,
-   "hanja": "變態",
-   "ipa": "pjʌntʰɛ",
-   "gl": {
-    "vi": "đồi trụy",
-    "en": "pervert; metamorphosis",
-    "es": "pervertido",
-    "pt": "pervertido",
-    "fr": "pervers",
-    "de": "Pervers",
-    "id": "penyimpang",
-    "th": "เพอร์เวิร์ต",
-    "zh": "变态",
-    "ja": "変態",
-    "ko": "변태",
-    "hi": "विकृत",
-    "ar": "منحرف",
-    "ru": "извращенец",
-    "tr": "sapık"
-   },
-   "ex": {
-    "ko": "그는 변태예요.",
-    "en": "He is a pervert."
-   },
-   "exForm": "변태예요",
-   "qa": {
-    "gen": "openai/gpt-oss-120b",
-    "judges": [
-     "qwen/qwen3.8-27b",
-     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
-    ],
-    "bt": "qwen/qwen3.8-27b",
-    "scores": [
-     5,
-     5
-    ]
-   },
-   "rank": 9464
   },
   {
    "word": "터널",
