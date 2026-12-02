@@ -224,7 +224,7 @@ function inf(w, cls) {
 }
 function reg(st) {
   if (/^(그|이|저)러$/.test(st)) return st.slice(0, -1) + '래'; // 그러다/이러다/저러다 → 그래/이래/저래 (ㅓ+ㅓ → ㅐ; Wiktionary 그래요, 그랬어요)
-  if (/(두|투|바꾸)$/.test(st)) return st + '어'; // 두다: không rút ㅜ+ㅓ → 뒀 (Wiktionary/chuẩn: 두었어요)
+  if (/(두|투|바꾸|감추|춤추|돌려주)$/.test(st)) return st + '어'; // 두다: không rút ㅜ+ㅓ → 뒀 (Wiktionary/chuẩn: 두었어요)
   const a = [...st], x = split(a[a.length - 1]), head = a.slice(0, -1).join('');
   const v = BRIGHT.has(x.v) ? 'ㅏ' : 'ㅓ';
   if (x.t) return add(st, v);
