@@ -59,7 +59,7 @@
       }, 'tests');
       if (!rows.length) { const l = App.view.querySelector('.v2-tests section:last-child > div:nth-child(2)'); if (l) l.textContent = t('Chưa có bài thi nào. Làm bài kiểm tra trình độ 5 phút để bắt đầu.'); }
       { const ts = App.view.querySelector('.tslot'); if (ts && ts.parentElement) { ts.parentElement.style.overflow = 'visible'; const fg = ts.querySelector('.tslot-fig'); if (fg) { fg.style.left = fg.style.right = 'calc(var(--h)*-.08)'; ts.style.setProperty('--fh', 'calc(var(--h)*1.12)'); } } }
-      App.view.querySelectorAll('.v2-tests div[aria-label]:not([role])').forEach(el => el.setAttribute('role', 'img')); // axe: aria-label chỉ hợp lệ trên phần tử có role
+      App.view.querySelectorAll('.v2-tests div[aria-label]:not([role])').forEach(el => el.setAttribute('role', 'img'));
     };
   }
 })();
