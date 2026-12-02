@@ -1,33 +1,4 @@
 {
- "handsfree": [
-  "end",
-  "skip"
- ],
- "speaking": [
-  "end",
-  "skip"
- ],
- "listen": [
-  "enter",
-  "end",
-  "skip"
- ],
- "listen-test": [
-  "enter",
-  "skip"
- ],
- "dictation": [
-  "skip"
- ],
- "pron": [
-  "enter",
-  "skip"
- ],
- "roleplay": [
-  "enter",
-  "end",
-  "skip"
- ],
  "reflex": [
   "end"
  ]
