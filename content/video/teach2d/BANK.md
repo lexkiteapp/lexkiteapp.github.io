@@ -1664,7 +1664,7 @@
 | t2s_epicfail | – | – | red ×2: short: no render; wide: no render | 46487390408 |
 | t2s_epicwin | 100.0 | 100.0 | banked | 46487390408 |
 | t2s_era | 100.0 | 100.0 | banked | 46816745209 |
-| t2s_extra | – | – | red ×1: short: no render; wide: no render | 46838984422 |
+| t2s_extra | – | – | red ×2: short: no render; wide: no render | 46851122162 |
 | t2s_facepalm | 100.0 | 100.0 | banked | 46506324720 |
 | t2s_fairenough | 100.0 | 100.0 | banked | 46305964174 |
 | t2s_fandom | 100.0 | 100.0 | banked | 46498695837 |
@@ -1710,7 +1710,7 @@
 | t2s_lag | – | – | red ×2: short: no render; wide: no render | 46565500662 |
 | t2s_lame | – | – | red ×2: short: no render; wide: no render | 46477468129 |
 | t2s_lastminute | 100.0 | 100.0 | banked | 46548010011 |
-| t2s_legend | – | – | red ×1: short: no render; wide: no render | 46838984422 |
+| t2s_legend | – | – | red ×2: short: no render; wide: no render | 46851122162 |
 | t2s_legit | 100.0 | 100.0 | banked | 46441770902 |
 | t2s_letsroll | – | – | red ×2: short: no render; wide: no render | 46810590831 |
 | t2s_levelup | 100.0 | 100.0 | banked | 46838984422 |
@@ -1730,7 +1730,7 @@
 | t2s_nooffense | 100.0 | 100.0 | banked | 46589877978 |
 | t2s_norush | 100.0 | 100.0 | banked | 46838984422 |
 | t2s_nostringsattached | 100.0 | 100.0 | banked | 46838984422 |
-| t2s_onthehouse | – | – | red ×1: short: no render; wide: no render | 46838984422 |
+| t2s_onthehouse | – | – | red ×2: short: no render; wide: no render | 46851122162 |
 | t2s_overmyhead | 100.0 | 100.0 | banked | 46810590831 |
 | t2s_overrated | – | – | red ×2: short: no render; wide: no render | 46816745209 |
 | t2s_petty | – | – | red ×2: short: no render; wide: no render | 46542181541 |
