@@ -62,7 +62,7 @@
       <div class="row center small muted" style="gap:1rem;flex-wrap:wrap;margin-top:.8rem">
         <label class="md-sw"><input type="checkbox" id="hfEx" ${opt.ex ? 'checked' : ''}><span></span>${t('Câu ví dụ')}</label>
         <label class="md-sw"><input type="checkbox" id="hfMean" ${opt.mean ? 'checked' : ''}><span></span>${t('Đọc nghĩa (khi mở màn hình)')}</label>
-        <button type="button" class="btn sm ghost" id="hfDark">🌙 ${t('Màn tối')}</button><span id="hfPos"></span></div>
+        <button type="button" class="btn sm ghost" id="hfDark">🌙 ${t('Màn tối')}</button><button type="button" class="btn sm ghost" id="hfSkip" data-lk-skip>${t('Bỏ qua')}</button><span id="hfPos"></span></div>
       <p class="tiny muted center" style="margin-top:.8rem">🔒 ${t('Khóa màn hình vẫn phát tiếp tục qua tai nghe / loa ngoài. Danh sách: {t}', { t: esc(q.title) })}</p>`;
     if (!words.length) { $('#hfCard').innerHTML = `<p class="muted center">${t('Chưa có từ nào để nghe.')}</p>`; return; }
     let i = 0, playing = false, step = 0, timer = 0;
@@ -168,7 +168,19 @@
       next(true);
     }
 
-    const next = auto => { i = (i + 1) % words.length; step = 0; if (auto) run(); else { draw(); if (playing) run(); } };
+    // Bấm tay qua hết một lượt (ROUND từ / hết danh sách) → màn kết + bước tiếp; tự phát vẫn chạy liên tục (nghe khi khóa màn hình)
+    const ROUND = 20;
+    const finish = () => {
+      setPlay(false); $('#hfPos').textContent = `${i + 1}/${words.length}`;
+      $('#hfCard').innerHTML = `<div data-lesson-done><div class="hf-word" aria-hidden="true">🎉</div><h2>${t('Tuyệt vời!')}</h2><div class="small muted">${i === 0 ? words.length : i}/${words.length}</div></div>`;
+      App.lazy('nxs').then(() => NextStep.render($('#hfCard [data-lesson-done]'), 'listen', '')).catch(() => {});
+    };
+    const next = auto => {
+      const last = !auto && (i % ROUND === ROUND - 1 || i === words.length - 1);
+      i = (i + 1) % words.length; step = 0;
+      if (last) return finish();
+      if (auto) run(); else { draw(); if (playing) run(); }
+    };
     const prev = () => { i = (i - 1 + words.length) % words.length; step = 0; draw(); if (playing) run(); };
 
     audio.addEventListener('ended', advance);
@@ -191,6 +203,7 @@
     $('#hfPlay').onclick = () => setPlay(!playing);
     $('#hfDark').onclick = () => { document.body.classList.toggle('hf-ambient'); };
     $('#hfNext').onclick = () => next(false);
+    $('#hfSkip').onclick = () => { const w = words[i]; App.skipReview && App.skipReview('vocab', I18N.tk('Nghĩa của “{word}”?', { word: w.word }), w.word, App.meanOf(w)); next(false); }; // không nghe được từ này: sang từ sau, từ này vào Sổ lỗi sai
     $('#hfPrev').onclick = prev;
     $('#hfEx').onchange = e => { opt.ex = e.target.checked; state.settings.hf = opt; App.saveSettings(); };
     $('#hfMean').onchange = e => { opt.mean = e.target.checked; state.settings.hf = opt; App.saveSettings(); };

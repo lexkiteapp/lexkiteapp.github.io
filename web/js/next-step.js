@@ -8,6 +8,8 @@
       const R = g.READINGS || [], i = R.findIndex(x => x.id === id), nx = i >= 0 ? R[i + 1] || R[0] : null;
       if (nx && nx.id !== id) out.push(a('#/read/' + encodeURIComponent(nx.id), '📖', t('Bài đọc tiếp theo: {name}', { name: nx.title }), 1));
       out.push(a('#/listening', '🎧', t('Luyện nghe')), a('#/grammar', '📐', t('Ngữ pháp')));
+    } else if (kind === 'speak') {
+      out.push(a('#/speaking', '🗣️', t('Luyện nói'), 1), a('#/pron', '🔊', t('Thư viện phát âm')), a('#/listening', '🎧', t('Luyện nghe')));
     } else if (kind === 'write') {
       out.push(a('#/speaking', '🗣️', t('Luyện nói'), 1), a('#/reading', '📖', t('Đọc hiểu')), a('#/grammar', '📐', t('Ngữ pháp')));
     } else {

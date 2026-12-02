@@ -67,9 +67,9 @@
       <div class="grid" style="grid-template-columns:minmax(0,1fr) 300px;align-items:start" id="spGrid">
         <div class="stack">
           <div class="card">
-            <div class="row between"><span class="chip">${esc(t(P.desc))}</span><span class="tiny muted" id="qIdx"></span></div>
+            <div class="row between"><span class="chip">${esc(t(P.desc))}</span><span class="row nowrap" style="gap:.5rem"><span class="tiny muted" id="qIdx"></span><button class="btn sm primary" id="spFin" data-lk-primary>${t('Xong')}</button></span></div>
             <div id="qBox" style="margin-top:.8rem"></div>
-            <div class="row" style="margin-top:1rem"><button class="btn" id="hear">🔊 ${t('Nghe giám khảo hỏi')}</button>${qs.length > 1 ? `<button class="btn ghost" id="nextQ">${t('Câu khác')} →</button>` : ''}</div>
+            <div class="row" style="margin-top:1rem"><button class="btn" id="hear">🔊 ${t('Nghe giám khảo hỏi')}</button>${qs.length > 1 ? `<button class="btn ghost" id="nextQ">${t('Câu khác')} →</button>` : ''}<button class="btn ghost" id="spSkip" data-lk-skip>${t('Bỏ qua')}</button></div>
           </div>
           <div class="card" style="text-align:center">
             <div class="timer" id="clock" style="font-size:2.2rem">00:00</div>
@@ -78,7 +78,7 @@
             <div class="small muted" id="recHint">${part === 'p2' ? t('Bấm micro để trả lời (sẽ có 1 phút chuẩn bị)') : t('Bấm micro để trả lời')}</div>
             <div id="live" class="small" style="margin-top:.8rem;min-height:1.5em;color:var(--muted);font-style:italic"></div>
           </div>
-          <div id="result"></div>
+          <div id="result"></div><div id="spDone"></div>
         </div>
         <div class="stack" style="position:sticky;top:80px">
           <div class="card"><h3>💡 ${t('Từ vựng nên dùng')}</h3><div id="sugg"></div></div>
@@ -144,7 +144,17 @@
     showQ();
     const askText = () => part === 'p2' ? `${tp.p2.q} You should say: ${tp.p2.points.join(', ')}.` : qs[qi];
     $('#hear').onclick = () => tts(askText(), state.settings.accent, 0.95);
+    // Hết câu cuối → màn kết + bước tiếp (không quay vòng mãi); "Bỏ qua" = không nói được lúc này → câu vào Sổ lỗi sai
+    const finishPart = () => {
+      if (recording) stopRec(); UI.stopSpeak(); $('#spDone').innerHTML = `<div class="card celebrate" data-lesson-done><h2>${t('Tuyệt vời!')}</h2><div class="row center"><button class="btn" id="spAgain">${t('Làm lại')}</button></div></div>`;
+      $('#spAgain').onclick = () => { $('#spDone').innerHTML = ''; qi = 0; showQ(); $('#result').innerHTML = ''; window.scrollTo({ top: 0 }); };
+      App.lazy('nxs').then(() => NextStep.render($('#spDone .celebrate'), 'speak', part)).catch(() => {});
+      $('#spDone').scrollIntoView({ behavior: 'smooth', block: 'center' });
+    };
+    const moveOn = () => { if (qi >= qs.length - 1) return finishPart(); qi++; showQ(); $('#result').innerHTML = ''; tts(askText(), state.settings.accent, 0.95); };
+    $('#spFin').onclick = finishPart;
     if ($('#nextQ')) $('#nextQ').onclick = () => { qi = (qi + 1) % qs.length; showQ(); $('#result').innerHTML = ''; tts(askText(), state.settings.accent, 0.95); };
+    $('#spSkip').onclick = () => { App.skipReview && App.skipReview('vocab', part === 'p2' ? tp.p2.q : qs[qi], 'speaking/' + part + '/' + ti); moveOn(); };
     setTimeout(() => tts(askText(), state.settings.accent, 0.95), 400);
 
     // Ghi âm + nhận dạng giọng nói
