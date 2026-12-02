@@ -1,6 +1,6 @@
 /* 🏁 Tab Thi thử (Stitch v2 "tests", khung tự sinh web/js/st/v2/tests.js · bind/tests.json): điểm dự đoán + mục tiêu, thi thử đầy đủ, kiểm tra nhanh,
  * lối vào đề khác (CBT, Listening 40 câu, ngữ pháp 40, Cambridge) và lịch sử điểm. Tải lười (gói testsv2): hubs.js chỉ gọi App.testsV2 khi gói có mặt, thiếu thì vẽ bản cũ.
- * @icons headphones auto_stories edit_note record_voice_over desktop_windows school */
+ * @icons headphones auto_stories edit_note record_voice_over devices school */
 (function () {
   const ICON = { listening: 'headphones', reading: 'auto_stories', writing: 'edit_note', speaking: 'record_voice_over' };
   const SKN = { listening: 'Nghe hiểu', reading: 'Đọc hiểu', writing: 'Viết', speaking: 'Nói' };
@@ -13,7 +13,7 @@
   const HERO = { ielts: ['Thi thử IELTS 4 kỹ năng', '#/mock'], toeic: ['Đề TOEIC đầy đủ', '#/toeic'], toefl: ['Luyện theo phần TOEFL iBT', '#/toefl'], general: ['Cambridge English', '#/cambridge'] };
   HERO.ieltsgt = HERO.ielts;
   const MORE = {
-    ielts: [['#/cbt', 'desktop_windows', 'Đề Reading trên máy (60 phút)', '3 passage, giao diện như thi trên máy'], ['#/listening', 'headphones', 'Đề Listening 40 câu', 'Chọn đề ở trang Luyện nghe, làm như thi thật']],
+    ielts: [['#/cbt', 'devices', 'Đề Reading trên máy (60 phút)', '3 passage, giao diện như thi trên máy'], ['#/listening', 'headphones', 'Đề Listening 40 câu', 'Chọn đề ở trang Luyện nghe, làm như thi thật']],
     general: [['#/grammar/mix?n=40', 'edit_note', 'Kiểm tra ngữ pháp 40 câu', 'Trộn mọi chủ điểm, chấm ngay']],
   };
   MORE.ieltsgt = MORE.ielts;
