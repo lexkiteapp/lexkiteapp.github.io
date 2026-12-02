@@ -5,6 +5,7 @@ import * as L from '../video/post-ledger.mjs';
 import { summarize } from '../../functions/api/_social_reconcile.js';
 import { gcDownWhy, decideProvider, isDeferral, gaveUp, MAX_TRIES as AUTO_TRIES, GIVEUP_TTL_MS, problemCodes } from '../../functions/api/_social_auto.js';
 import { codes, budgetStop } from '../social/reconcile.mjs';
+import { fbReel, metaClient } from '../../functions/api/_meta.js';
 let fails = 0; const ok = (c, m) => { if (!c) { fails++; console.log('✗', m); } };
 // 1) phân loại + backoff
 ok(classify(200, {}) === 'ok' && classify(429, {}) === 'retry' && classify(500, {}) === 'retry' && classify(502, {}) === 'retry' && classify(0, {}) === 'retry', '429/5xx/mạng → retry');
@@ -54,4 +55,16 @@ const nowT = 1e12;
 ok(!gaveUp({ n: 1, why: 'schedule', at: nowT }, nowT) && gaveUp({ n: AUTO_TRIES, why: 'schedule', at: nowT - 3600e3 }, nowT) && !gaveUp({ n: AUTO_TRIES, why: 'schedule', at: nowT - GIVEUP_TTL_MS - 1 }, nowT) && gaveUp({ n: AUTO_TRIES, why: 'create', at: nowT - 99 * 3600e3 }, nowT), 'bỏ cuộc do bước lên lịch tự hết hạn sau 6 giờ; lỗi nội dung giữ đến khi Mở lại');
 const au2 = fs.readFileSync(new URL('../../functions/api/_social_auto.js', import.meta.url), 'utf8');
 ok(/rec\.scheduled === before && !rec\.skipped\.some\([^)]*isDeferral/.test(au2) && /why: 'rate-cap'/.test(au2) && /releaseLedger\(db, r\.channel_id, r\.clip\)/.test(au2), 'autopilot: rate_cap hoãn (không giveUp, không dừng cả lượt, nhả sổ cái)');
+// Reel FB: có byte → đẩy thẳng lên rupload (OAuth + offset/file_size), KHÔNG gửi file_url; không byte → Meta tự kéo file_url
+{
+  const calls = []; const fetcher = async (url, o) => { calls.push({ url: String(url), h: o.headers, body: o.body }); const u = String(url); return new Response(JSON.stringify(u.includes('video_reels') ? { video_id: '1234567890', success: true } : { success: true }), { status: 200 }); };
+  const mc = metaClient({}, { token: 'PAGETOK', fetcher });
+  const bytes = new Uint8Array([1, 2, 3, 4, 5]).buffer;
+  const r = await fbReel(mc, '999', { file_url: 'https://x/y.mp4', bytes, description: 'd', title: 't', at: 0, now: 1 });
+  const up = calls.find(c => c.url.includes('rupload'));
+  ok(r.video_id === '1234567890' && up && up.h.Authorization === 'OAuth PAGETOK' && up.h.offset === '0' && up.h.file_size === '5' && !up.h.file_url && up.body === bytes, 'fbReel có byte → rupload OAuth + offset 0 + file_size, thân là byte, không file_url');
+  calls.length = 0; await fbReel(mc, '999', { file_url: 'https://x/y.mp4', description: 'd', at: 0, now: 1 });
+  const up2 = calls.find(c => c.url.includes('rupload')); ok(up2 && up2.h.file_url === 'https://x/y.mp4' && up2.h.Authorization === 'Bearer PAGETOK', 'fbReel không byte → như cũ (Meta kéo file_url)');
+}
+
 console.log(fails ? `social-reliability: ${fails} lỗi` : 'social-reliability OK'); process.exit(fails ? 1 : 0);

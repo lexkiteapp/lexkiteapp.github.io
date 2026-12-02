@@ -1658,7 +1658,7 @@
 | t2s_drip | – | – | red ×2: short: no render; wide: no render | 46314557715 |
 | t2s_drivesmeupthewall | – | – | red ×2: short: no render; wide: no render | 46565500662 |
 | t2s_dropby | – | – | red ×2: short: no render; wide: no render | 46441770902 |
-| t2s_dude | – | 100.0 | red ×1: short: no render | 46816745209 |
+| t2s_dude | – | 100.0 | red ×2: short: no render | 46816745209 |
 | t2s_earlybird | 100.0 | 100.0 | banked | 46522085911 |
 | t2s_easypeasy | 100.0 | 100.0 | banked | 46810590831 |
 | t2s_epicfail | – | – | red ×2: short: no render; wide: no render | 46487390408 |
@@ -1701,7 +1701,7 @@
 | t2s_imin | – | – | red ×3: short: no render; wide: no render | 46565500662 |
 | t2s_intheloop | 100.0 | 100.0 | banked | 46535785554 |
 | t2s_itsallgreektome | 100.0 | 100.0 | banked | 46535785554 |
-| t2s_itsanobrainer | – | 100.0 | red ×1: short: no render | 46816745209 |
+| t2s_itsanobrainer | – | 100.0 | red ×2: short: no render | 46816745209 |
 | t2s_itsasteal | 100.0 | 100.0 | banked | 46548010011 |
 | t2s_itsgiving | 100.0 | 100.0 | banked | 46477468129 |
 | t2s_justkidding | 100.0 | 100.0 | banked | 46310739029 |
@@ -1725,7 +1725,7 @@
 | t2s_noclue | 100.0 | 100.0 | banked | 46548010011 |
 | t2s_nooffense | 100.0 | 100.0 | banked | 46589877978 |
 | t2s_overmyhead | 100.0 | 100.0 | banked | 46810590831 |
-| t2s_overrated | – | – | red ×1: short: no render; wide: no render | 46816745209 |
+| t2s_overrated | – | – | red ×2: short: no render; wide: no render | 46816745209 |
 | t2s_petty | – | – | red ×2: short: no render; wide: no render | 46542181541 |
 | t2s_pigout | 100.0 | 100.0 | banked | 46280020668 |
 | t2s_pulloff | 100.0 | 100.0 | banked | 46506324720 |
@@ -1737,4 +1737,4 @@
 | t2s_spillthetea | 100.0 | 100.0 | banked | 46816745209 |
 | t2s_sweatingbuckets | – | – | red ×3: short: no render; wide: no render | 46565500662 |
 | t2s_thrifting | – | – | red ×2: short: no render; wide: no render | 46565500662 |
-| t2s_undertheweather | – | – | red ×1: short: no render; wide: no render | 46816745209 |
+| t2s_undertheweather | – | – | red ×2: short: no render; wide: no render | 46816745209 |

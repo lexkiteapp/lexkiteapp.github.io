@@ -1,0 +1,270 @@
+{
+  "v": 1,
+  "tl": "ko",
+  "variant": "ko-KR",
+  "status": "reviewed",
+  "source": {
+    "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 ko_full",
+    "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/ko/ko_full.txt",
+    "license": "CC BY-SA 4.0 (dữ liệu) – chỉ dùng thứ hạng để chọn từ; ghi công trong spec"
+  },
+  "words": [
+    {
+      "word": "되게",
+      "pos": "adv",
+      "pron": "되게",
+      "romaja": "doege",
+      "topik": 2,
+      "ipa": "tweɡe",
+      "gl": {
+        "vi": "rất",
+        "en": "very",
+        "es": "muy",
+        "pt": "muito",
+        "fr": "très",
+        "de": "sehr",
+        "id": "sangat",
+        "th": "มาก",
+        "zh": "非常",
+        "ja": "とても",
+        "ko": "되게",
+        "hi": "बहुत",
+        "ar": "جداً",
+        "ru": "очень",
+        "tr": "çok"
+      },
+      "ex": {
+        "ko": "되게 맛있어요.",
+        "en": "It's very delicious."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 1755
+    },
+    {
+      "word": "일곱",
+      "pos": "num",
+      "pron": "일곱",
+      "romaja": "ilgop",
+      "topik": 1,
+      "ipa": "ilɡop̚",
+      "gl": {
+        "vi": "bảy",
+        "en": "seven",
+        "es": "siete",
+        "pt": "sete",
+        "fr": "sept",
+        "de": "sieben",
+        "id": "tujuh",
+        "th": "เจ็ด",
+        "zh": "七",
+        "ja": "七",
+        "ko": "일곱",
+        "hi": "सात",
+        "ar": "سبعة",
+        "ru": "семь",
+        "tr": "yedi"
+      },
+      "ex": {
+        "ko": "일곱 명이 모였어요.",
+        "en": "Seven people gathered."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 3238
+    },
+    {
+      "word": "칠",
+      "pos": "num",
+      "pron": "칠",
+      "romaja": "chil",
+      "topik": 2,
+      "ipa": "tɕʰil",
+      "gl": {
+        "vi": "bảy",
+        "en": "seven",
+        "es": "siete",
+        "pt": "sete",
+        "fr": "sept",
+        "de": "sieben",
+        "id": "tujuh",
+        "th": "เจ็ด",
+        "zh": "七",
+        "ja": "七",
+        "ko": "칠",
+        "hi": "सात",
+        "ar": "سبعة",
+        "ru": "семь",
+        "tr": "yedi"
+      },
+      "ex": {
+        "ko": "칠 번 버스를 타요.",
+        "en": "I take bus number seven."
+      },
+      "rank": 3370,
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "word": "연방",
+      "pos": "n",
+      "pron": "연방",
+      "romaja": "yeonbang",
+      "topik": 4,
+      "hanja": "連邦",
+      "ipa": "jʌnbaŋ",
+      "gl": {
+        "vi": "liên bang",
+        "en": "federation",
+        "es": "federación",
+        "pt": "federação",
+        "fr": "fédération",
+        "de": "Föderation",
+        "id": "federasi",
+        "th": "สหพันธ์",
+        "zh": "联邦",
+        "ja": "連邦",
+        "ko": "연방",
+        "hi": "संघ",
+        "ar": "اتحاد",
+        "ru": "федерация",
+        "tr": "federasyon"
+      },
+      "ex": {
+        "ko": "연방 정부가 새로운 정책을 발표했어요.",
+        "en": "The federal government announced a new policy."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 3567
+    },
+    {
+      "word": "작업",
+      "pos": "n",
+      "pron": "자겁",
+      "romaja": "jageop",
+      "topik": 2,
+      "hanja": "作業",
+      "ipa": "tɕaɡʌp̚",
+      "gl": {
+        "vi": "công việc",
+        "en": "work; task",
+        "es": "trabajo",
+        "pt": "trabalho",
+        "fr": "travail",
+        "de": "Arbeit",
+        "id": "pekerjaan",
+        "th": "งาน",
+        "zh": "工作",
+        "ja": "作業",
+        "ko": "작업",
+        "hi": "काम",
+        "ar": "عمل",
+        "ru": "работа",
+        "tr": "iş"
+      },
+      "ex": {
+        "ko": "오늘은 새로운 작업을 시작했어요.",
+        "en": "I started a new task today."
+      },
+      "qa": {
+        "gen": "@cf/openai/gpt-oss-120b",
+        "judges": [
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+          "qwen/qwen3.8-27b"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 3861
+    },
+    {
+      "word": "살리다",
+      "pos": "v",
+      "pron": "살리다",
+      "romaja": "sallida",
+      "topik": 2,
+      "conj": "reg",
+      "ipa": "sallida",
+      "gl": {
+        "vi": "cứu",
+        "en": "to save",
+        "es": "salvar",
+        "pt": "salvar",
+        "fr": "sauver",
+        "de": "retten",
+        "id": "menyelamatkan",
+        "th": "ช่วยชีวิต",
+        "zh": "拯救",
+        "ja": "救う",
+        "ko": "살리다",
+        "hi": "बचाना",
+        "ar": "ينقذ",
+        "ru": "спасать",
+        "tr": "kurtarmak"
+      },
+      "ex": {
+        "ko": "제발 저를 살려줘요.",
+        "en": "Please save me."
+      },
+      "exForm": "살려줘",
+      "qa": {
+        "gen": "@cf/openai/gpt-oss-120b",
+        "judges": [
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+          "qwen/qwen3.8-27b"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "spot": true
+      },
+      "rank": 4008
+    }
+  ]
+}

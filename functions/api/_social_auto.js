@@ -16,7 +16,7 @@ import { setup as ytSetup, chanCfg } from './youtube.js';
 import { postViolation } from './_social_audit.js';
 import { field } from './_clip_logic.js';
 import { gcClient, gcConfigured } from './_grabcast.js';
-import { manifest, signed } from './admin-shorts.js';
+import { manifest, signed, videoBytes } from './admin-shorts.js';
 import { once } from './_schema.js';
 import { clipHeld } from './_drive_state.js';
 import { encReady } from './_keys.js';
@@ -655,7 +655,7 @@ export async function runAuto(env, { src = 'cron', now = Date.now(), fetcher = f
       if (acts >= cfg.max_per_run || outOfTime()) break;
       if (dead.has(r.channel_id) || (br[r.channel_id] && br[r.channel_id].until > now)) { rec.skipped.push({ clip: r.clip, ch: r.channel_id, why: 'meta-channel-paused' }); continue; }
       const fk = 'm|' + r.clip + '|' + r.channel_id; if (((st.fails || {})[fk] || {}).n >= MAX_TRIES) { rec.skipped.push({ clip: r.clip, ch: r.channel_id, why: 'meta-gave-up' }); continue; }
-      const mfail = async (why, code) => { const f = (st.fails = st.fails || {})[fk] || { n: 0 }; st.fails[fk] = { n: f.n + 1, at: now, why: why + ':' + code }; await setLock(db, r.clip, r.channel_id, { err: (why + ':' + code).slice(0, 120) }); await DIST.social_ack(db, { clip: r.clip, channel_id: r.channel_id, state: 'failed', err: ('meta-' + why + ':' + code).slice(0, 120) }); rec.skipped.push({ clip: r.clip, ch: r.channel_id, why: 'meta-' + why }); };
+      const mfail = async (why, code) => { const f = (st.fails = st.fails || {})[fk] || { n: 0 }; st.fails[fk] = { n: f.n + 1, at: now, why: why + ':' + code }; await setLock(db, r.clip, r.channel_id, { err: (why + ':' + code).slice(0, 200) }); await DIST.social_ack(db, { clip: r.clip, channel_id: r.channel_id, state: 'failed', err: ('meta-' + why + ':' + code).slice(0, 120) }); rec.skipped.push({ clip: r.clip, ch: r.channel_id, why: 'meta-' + why }); };
       let lock = await lockOf(db, r.clip, r.channel_id);
       if (lock && lock.provider !== 'meta') { rec.skipped.push({ clip: r.clip, ch: r.channel_id, why: 'lock-' + lock.provider }); continue; }
       // --- duyệt: chỉ bài ĐÃ DUYỆT (tay hoặc tự duyệt đủ điều kiện) mới công khai ---
@@ -743,7 +743,8 @@ export async function runAuto(env, { src = 'cron', now = Date.now(), fetcher = f
             if (out.scheduled) M.scheduled++; else M.posted++;
             continue;
           }
-          const out = await fbReel(mc, tgt, { file_url, description: b.caption, title: b.title, at: r.slot_ms, now, video_id: lock.meta_id && lock.state === 'claimed' ? lock.meta_id : '', onStart: vid => setLock(db, r.clip, r.channel_id, { meta_id: vid }) }).catch(async e => { throw await mErr(e); });
+          const bytes = lock.meta_id && lock.state === 'claimed' ? null : await videoBytes(env, c._it); // video_id đã có → rupload đã xong ở lượt trước
+          const out = await fbReel(mc, tgt, { file_url, bytes, description: b.caption, title: b.title, at: r.slot_ms, now, video_id: lock.meta_id && lock.state === 'claimed' ? lock.meta_id : '', onStart: vid => setLock(db, r.clip, r.channel_id, { meta_id: vid }) }).catch(async e => { throw await mErr(e); });
           await setLock(db, r.clip, r.channel_id, { state: out.scheduled ? 'scheduled' : 'posted', meta_id: out.video_id, permalink: out.permalink, err: null });
           await done(r, bid, out.video_id, 'fb', out.permalink, !out.scheduled);
           if (out.scheduled) M.scheduled++; else M.posted++;
@@ -771,6 +772,7 @@ export async function runAuto(env, { src = 'cron', now = Date.now(), fetcher = f
         await done(r, bid, pub.media_id, 'ig', pub.permalink, true); M.posted++;
       } catch (e) {
         if (e.metaStop) { if (e.ch) { dead.add(e.ch); continue; } throw e; }
+        if (e.step === 'upload') await setLock(db, r.clip, r.channel_id, { meta_id: null }).catch(() => {}); // video_id của lượt hỏng không có byte → lượt sau phải start + upload lại (trước đây bỏ qua upload rồi finish hỏng mãi)
         await mfail(e.step || 'error', (e.code || 'error') + (e.detail ? ' ' + e.detail : ''));
       }
     }

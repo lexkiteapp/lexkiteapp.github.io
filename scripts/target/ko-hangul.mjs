@@ -223,7 +223,7 @@ function inf(w, cls) {
   }
 }
 function reg(st) {
-  if (st === '두' || st === '바꾸') return st + '어'; // 두다: không rút ㅜ+ㅓ → 뒀 (Wiktionary/chuẩn: 두었어요)
+  if (/(두|투|바꾸)$/.test(st)) return st + '어'; // 두다: không rút ㅜ+ㅓ → 뒀 (Wiktionary/chuẩn: 두었어요)
   const a = [...st], x = split(a[a.length - 1]), head = a.slice(0, -1).join('');
   const v = BRIGHT.has(x.v) ? 'ㅏ' : 'ㅓ';
   if (x.t) return add(st, v);
