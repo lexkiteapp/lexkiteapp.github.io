@@ -11309,8 +11309,8 @@
    "draw": 5,
    "v": "e4",
    "by": "@cf/openai/gpt-oss-120b",
-   "e4bad": 13,
-   "badAt": "2026-11-30T04:34:55.396Z"
+   "e4bad": 14,
+   "badAt": "2026-12-02T12:06:59.256Z"
   },
   "bush#n": {
    "ex": "How do you like my rose bushes?",
@@ -20851,17 +20851,17 @@
   },
   "course registration#n": {
    "ex": "Course registration opens online two weeks before the semester.",
-   "ps": "a student in a blue shirt hands a thick blank folder to a man behind a desk",
-   "sc": "a student in a blue shirt hands a thick blank folder to a man behind a desk",
-   "check": "Is a student giving a folder to a clerk to sign up for a class?",
-   "cap": "a student hands a folder to a desk clerk",
-   "key": "a student handing a thick blank folder; a man behind a desk receiving the folder",
+   "ps": "a student holds a blank sheet with a big green tick, a clerk hands a pen",
+   "sc": "a student holds a blank sheet with a big green tick, a clerk hands a pen",
+   "check": "Is a person completing the process of signing up for classes?",
+   "cap": "a student receiving a pen while holding a ticked sheet",
+   "key": "a big green tick on a blank sheet; a clerk handing a pen",
    "who": 2,
-   "draw": 4,
+   "draw": 5,
    "v": "e6",
    "by": "openai/gpt-oss-120b",
    "tries": 3,
-   "refix": 1
+   "refix": 2
   },
   "coursework#n": {
    "ex": "Coursework counts for forty per cent of the final mark.",
@@ -27588,8 +27588,8 @@
    "draw": 4,
    "v": "e4",
    "by": "@cf/openai/gpt-oss-120b",
-   "e4bad": 13,
-   "badAt": "2026-11-30T03:54:09.708Z"
+   "e4bad": 14,
+   "badAt": "2026-12-02T12:06:59.256Z"
   },
   "distance#n": {
    "skip": "sentence refers to specific places; cannot depict without text or symbols",
@@ -30732,8 +30732,8 @@
    "draw": 4,
    "v": "e4",
    "by": "@cf/openai/gpt-oss-120b",
-   "e4bad": 12,
-   "badAt": "2026-11-30T03:50:23.025Z"
+   "e4bad": 13,
+   "badAt": "2026-12-02T12:06:58.417Z"
   },
   "email#v": {
    "ex": "They didn't email me today.",
@@ -49606,17 +49606,17 @@
   },
   "invasive species#n": {
    "ex": "The golden apple snail is an invasive species that damages rice crops.",
-   "ps": "a large golden apple snail sits among green rice seedlings, many of which are chewed",
-   "sc": "a large golden apple snail sits among green rice seedlings, many of which are chewed",
-   "check": "Is there a non‑native creature harming the rice plants?",
-   "cap": "a golden snail eating rice seedlings in a flooded field",
-   "key": "a large golden apple snail; chewed rice seedlings",
+   "ps": "a large golden snail with a spiral shell sits on wilted rice seedlings, some stems broken",
+   "sc": "a large golden snail with a spiral shell sits on wilted rice seedlings, some stems broken",
+   "check": "Is there a creature that is damaging the rice plants?",
+   "cap": "a golden snail among damaged rice seedlings",
+   "key": "a large golden snail with a spiral shell; wilted rice seedlings with broken stems",
    "who": 0,
-   "draw": 4,
+   "draw": 5,
    "v": "e6",
    "by": "openai/gpt-oss-120b",
    "tries": 3,
-   "refix": 1
+   "refix": 2
   },
   "invasive#adj": {
    "ex": "Invasive species are a growing threat to native plants and animals.",
@@ -53338,6 +53338,20 @@
    "by": "openai/gpt-oss-120b",
    "tries": 3,
    "refix": 1
+  },
+  "lionfish#n": {
+   "ex": "The invasive lionfish has been spotted around Fort Jefferson.",
+   "ps": "a bright orange lionfish with long white stripes and spiny fins swims",
+   "sc": "a bright orange lionfish with long white stripes and spiny fins swims",
+   "check": "Is there a tropical fish with striped colors and long spiny fins?",
+   "cap": "a colorful fish with stripes and spiky fins swimming",
+   "key": "bright orange body with white stripes; long spiny fins",
+   "who": 0,
+   "draw": 5,
+   "v": "e6",
+   "by": "openai/gpt-oss-120b",
+   "tries": 3,
+   "refix": 2
   },
   "lipstick#n": {
    "ex": "Wearing lipstick is against school rules.",
@@ -57166,17 +57180,17 @@
   },
   "midterm#n": {
    "ex": "The midterm will cover chapters one to six of the textbook.",
-   "ps": "a student sits at a desk with a large blank sheet and a half‑filled hourglass",
-   "sc": "a student sits at a desk with a large blank sheet and a half‑filled hourglass",
-   "check": "Is the student taking a test that occurs at the middle point of a period?",
-   "cap": "a nervous student with a blank paper and an hourglass",
-   "key": "a large blank sheet on the desk; a half‑filled hourglass on the desk",
+   "ps": "a student sits at a desk holding a test booklet, under a long line with a dot in the middle",
+   "sc": "a student sits at a desk holding a test booklet, under a long line with a dot in the middle",
+   "check": "Is the person taking a test that occurs halfway through the course?",
+   "cap": "a student holding a test booklet beneath a centered timeline marker",
+   "key": "student holding a test booklet; long line with a dot at its center",
    "who": 1,
    "draw": 4,
    "v": "e6",
    "by": "openai/gpt-oss-120b",
    "tries": 3,
-   "refix": 1
+   "refix": 2
   },
   "midwife#n": {
    "ex": "My mother was a midwife.",
@@ -57817,8 +57831,8 @@
    "by": "openai/gpt-oss-120b"
   },
   "missal#n": {
-   "e4bad": 6,
-   "badAt": "2026-11-30T03:54:09.708Z"
+   "e4bad": 7,
+   "badAt": "2026-12-02T12:06:59.256Z"
   },
   "missile#n": {
    "skip": "weapon content not allowed",
@@ -63467,6 +63481,20 @@
    "by": "openai/gpt-oss-120b",
    "tries": 3
   },
+  "osteitis#n": {
+   "ex": "Pedal osteitis is another common inflammatory condition.",
+   "ps": "a woman holds her lower leg where a red swollen spot shows bone pain",
+   "sc": "a woman holds her lower leg where a red swollen spot shows bone pain",
+   "check": "Is the person showing a painful swelling on a bone?",
+   "cap": "a woman clutching her leg with a red swollen area",
+   "key": "a red swollen spot on the leg; the woman's pained expression",
+   "who": 1,
+   "draw": 4,
+   "v": "e6",
+   "by": "openai/gpt-oss-120b",
+   "tries": 3,
+   "refix": 2
+  },
   "ostensibly#adv": {
    "ex": "The road was ostensibly built for farmers, but mainly served the army.",
    "ps": "a woman wearing a chef's hat and apron is painting a canvas with a brush",
@@ -66887,8 +66915,8 @@
    "by": "openai/gpt-oss-120b"
   },
   "peripheral#n": {
-   "e4bad": 12,
-   "badAt": "2026-11-30T03:48:31.870Z"
+   "e4bad": 13,
+   "badAt": "2026-12-02T12:06:58.417Z"
   },
   "perishable goods#n": {
    "ex": "Perishable goods receive priority handling at the airport.",
