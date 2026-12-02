@@ -1,0 +1,968 @@
+{
+ "v": 1,
+ "tl": "ja",
+ "variant": "ja-JP",
+ "status": "reviewed",
+ "source": {
+  "name": "open-anki-jlpt-decks (jamsinclair) – danh sách từ JLPT N5–N1 của Jonathan Waller (tanos.co.uk)",
+  "url": "https://raw.githubusercontent.com/jamsinclair/open-anki-jlpt-decks/main/src/",
+  "license": "MIT (bộ thẻ) / CC BY (danh sách tanos) – ghi công trong spec"
+ },
+ "words": [
+  {
+   "word": "実行",
+   "pos": "n",
+   "kana": "じっこう",
+   "romaji": "jikkou",
+   "pitch": 0,
+   "jlpt": 3,
+   "ipa": "dʑikkoː",
+   "gl": {
+    "vi": "thực hiện",
+    "en": "execution, implementation",
+    "es": "ejecución",
+    "pt": "execução",
+    "fr": "exécution",
+    "de": "Ausführung",
+    "id": "pelaksanaan",
+    "th": "การดำเนินการ",
+    "zh": "执行",
+    "ja": "実行",
+    "ko": "실행",
+    "hi": "कार्यान्वयन",
+    "ar": "تنفيذ",
+    "ru": "выполнение",
+    "tr": "uygulama"
+   },
+   "ex": {
+    "ja": "計画を実行します。",
+    "en": "I will carry out the plan."
+   },
+   "exForm": "実行します",
+   "rank": 1340,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "住宅",
+   "pos": "n",
+   "kana": "じゅうたく",
+   "romaji": "juutaku",
+   "pitch": 0,
+   "jlpt": 3,
+   "ipa": "dʑɯːtakɯ",
+   "gl": {
+    "vi": "nhà ở",
+    "en": "housing, residence",
+    "es": "vivienda",
+    "pt": "habitação",
+    "fr": "logement",
+    "de": "Wohnung",
+    "id": "perumahan",
+    "th": "ที่อยู่อาศัย",
+    "zh": "住宅",
+    "ja": "住宅",
+    "ko": "주택",
+    "hi": "आवास",
+    "ar": "مسكن",
+    "ru": "жильё",
+    "tr": "konut"
+   },
+   "ex": {
+    "ja": "新しい住宅を建てました。",
+    "en": "I built a new residence."
+   },
+   "rank": 1384,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "代える",
+   "pos": "v",
+   "kana": "かえる",
+   "romaji": "kaeru",
+   "pitch": 0,
+   "jlpt": 3,
+   "vclass": "ichidan",
+   "ipa": "kaeɾɯ",
+   "gl": {
+    "vi": "thay thế",
+    "en": "to replace, to exchange",
+    "es": "reemplazar",
+    "pt": "substituir",
+    "fr": "remplacer",
+    "de": "ersetzen",
+    "id": "mengganti",
+    "th": "เปลี่ยน",
+    "zh": "代える",
+    "ja": "代える",
+    "ko": "바꾸다",
+    "hi": "बदलना",
+    "ar": "يستبدل",
+    "ru": "заменять",
+    "tr": "değiştirmek"
+   },
+   "ex": {
+    "ja": "古い電池を代えてください。",
+    "en": "Please replace the old battery."
+   },
+   "exForm": "代えて",
+   "rank": 1838,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "技師",
+   "pos": "n",
+   "kana": "ぎし",
+   "romaji": "gishi",
+   "pitch": 1,
+   "jlpt": 3,
+   "ipa": "gʲiɕi",
+   "gl": {
+    "vi": "kỹ sư",
+    "en": "engineer, technician",
+    "es": "ingeniero",
+    "pt": "engenheiro",
+    "fr": "ingénieur",
+    "de": "Ingenieur",
+    "id": "insinyur",
+    "th": "วิศวกร",
+    "zh": "技师",
+    "ja": "技師",
+    "ko": "기술자",
+    "hi": "इंजीनियर",
+    "ar": "مهندس",
+    "ru": "инженер",
+    "tr": "mühendis"
+   },
+   "ex": {
+    "ja": "彼は電気技師です。",
+    "en": "He is an electrical engineer."
+   },
+   "rank": 1973,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "pitchAi": 0,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "器用",
+   "pos": "adj",
+   "kana": "きよう",
+   "romaji": "kiyou",
+   "pitch": 1,
+   "jlpt": 3,
+   "aclass": "na",
+   "ipa": "kʲijoː",
+   "gl": {
+    "vi": "khéo léo",
+    "en": "skillful, handy",
+    "es": "hábil",
+    "pt": "hábil",
+    "fr": "habile",
+    "de": "geschickt",
+    "id": "terampil",
+    "th": "ชำนาญ",
+    "zh": "器用",
+    "ja": "器用",
+    "ko": "능숙한",
+    "hi": "कुशल",
+    "ar": "ماهر",
+    "ru": "ловкий",
+    "tr": "becerikli"
+   },
+   "ex": {
+    "ja": "彼はとても器用です。",
+    "en": "He is very skillful."
+   },
+   "rank": 2012,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "pitchAi": 0,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "敬意",
+   "pos": "n",
+   "kana": "けいい",
+   "romaji": "keii",
+   "pitch": 1,
+   "jlpt": 3,
+   "ipa": "keːː",
+   "gl": {
+    "vi": "sự kính trọng",
+    "en": "respect, honor",
+    "es": "respeto",
+    "pt": "respeito",
+    "fr": "respect",
+    "de": "Respekt",
+    "id": "kehormatan",
+    "th": "ความเคารพ",
+    "zh": "敬意",
+    "ja": "敬意",
+    "ko": "존경",
+    "hi": "सम्मान",
+    "ar": "احترام",
+    "ru": "уважение",
+    "tr": "saygı"
+   },
+   "ex": {
+    "ja": "先生に敬意を表します。",
+    "en": "I show respect to the teacher."
+   },
+   "rank": 2088,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "pitchAi": 0,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "言語",
+   "pos": "n",
+   "kana": "げんご",
+   "romaji": "gengo",
+   "pitch": 1,
+   "jlpt": 3,
+   "ipa": "geŋgo",
+   "gl": {
+    "vi": "ngôn ngữ",
+    "en": "language",
+    "es": "idioma",
+    "pt": "língua",
+    "fr": "langue",
+    "de": "Sprache",
+    "id": "bahasa",
+    "th": "ภาษา",
+    "zh": "语言",
+    "ja": "言語",
+    "ko": "언어",
+    "hi": "भाषा",
+    "ar": "لغة",
+    "ru": "язык",
+    "tr": "dil"
+   },
+   "ex": {
+    "ja": "日本語は難しい言語です。",
+    "en": "Japanese is a difficult language."
+   },
+   "rank": 2121,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "pitchAi": 0,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "四日",
+   "pos": "n",
+   "kana": "よっか",
+   "romaji": "yokka",
+   "pitch": 0,
+   "jlpt": 5,
+   "ipa": "jokka",
+   "gl": {
+    "vi": "ngày thứ tư",
+    "en": "fourth day",
+    "es": "cuarto día",
+    "pt": "quarto dia",
+    "fr": "quatrième jour",
+    "de": "vierter Tag",
+    "id": "hari keempat",
+    "th": "วันที่สี่",
+    "zh": "四日",
+    "ja": "四日",
+    "ko": "사일",
+    "hi": "चौथा दिन",
+    "ar": "اليوم الرابع",
+    "ru": "четвёртый день",
+    "tr": "dördüncü gün"
+   },
+   "ex": {
+    "ja": "四日は祝日です。",
+    "en": "The fourth day is a holiday."
+   },
+   "rank": 630,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b",
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "札",
+   "pos": "n",
+   "kana": "さつ",
+   "romaji": "satsu",
+   "pitch": 0,
+   "jlpt": 3,
+   "ipa": "satsɯ",
+   "gl": {
+    "vi": "tờ tiền",
+    "en": "bill",
+    "es": "billete",
+    "pt": "nota",
+    "fr": "billet",
+    "de": "Geldschein",
+    "id": "uang kertas",
+    "th": "ธนบัตร",
+    "zh": "札",
+    "ja": "札",
+    "ko": "지폐",
+    "hi": "नोट",
+    "ar": "ورقة نقدية",
+    "ru": "банкнота",
+    "tr": "banknot"
+   },
+   "ex": {
+    "ja": "財布に札が入っています。",
+    "en": "There is a bill in the wallet."
+   },
+   "rank": 2253,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b",
+    "pitchAi": 1,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "丸",
+   "pos": "n",
+   "kana": "まる",
+   "romaji": "maru",
+   "pitch": 0,
+   "jlpt": 3,
+   "ipa": "maɾɯ",
+   "gl": {
+    "vi": "vòng tròn",
+    "en": "circle",
+    "es": "círculo",
+    "pt": "círculo",
+    "fr": "cercle",
+    "de": "Kreis",
+    "id": "lingkaran",
+    "th": "วงกลม",
+    "zh": "丸",
+    "ja": "丸",
+    "ko": "원",
+    "hi": "वृत्त",
+    "ar": "دائرة",
+    "ru": "круг",
+    "tr": "daire"
+   },
+   "ex": {
+    "ja": "丸は円形です。",
+    "en": "A circle is a round shape."
+   },
+   "rank": 2265,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b",
+    "pitchAi": 1,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "剥く",
+   "pos": "v",
+   "kana": "むく",
+   "romaji": "muku",
+   "pitch": 0,
+   "jlpt": 3,
+   "vclass": "godan",
+   "ipa": "mɯkɯ",
+   "gl": {
+    "vi": "lột",
+    "en": "to peel",
+    "es": "pelar",
+    "pt": "descascar",
+    "fr": "peler",
+    "de": "schälen",
+    "id": "mengupas",
+    "th": "ลอก",
+    "zh": "剥く",
+    "ja": "剥く",
+    "ko": "벗기다",
+    "hi": "छीलना",
+    "ar": "قشر",
+    "ru": "очищать",
+    "tr": "soymak"
+   },
+   "ex": {
+    "ja": "野菜の皮を剥きます。",
+    "en": "I peel the vegetable skin."
+   },
+   "exForm": "剥きます",
+   "rank": 2289,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b",
+    "pitchAi": 1,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "面",
+   "pos": "n",
+   "kana": "めん",
+   "romaji": "men",
+   "pitch": 0,
+   "jlpt": 3,
+   "ipa": "meɴ",
+   "gl": {
+    "vi": "bề mặt",
+    "en": "face",
+    "es": "cara",
+    "pt": "rosto",
+    "fr": "visage",
+    "de": "Gesicht",
+    "id": "wajah",
+    "th": "หน้า",
+    "zh": "面",
+    "ja": "面",
+    "ko": "얼굴",
+    "hi": "चेहरा",
+    "ar": "وجه",
+    "ru": "лицо",
+    "tr": "yüz"
+   },
+   "ex": {
+    "ja": "この皿の面は滑らかです。",
+    "en": "The surface of this plate is smooth."
+   },
+   "rank": 2313,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b",
+    "pitchAi": 1,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "豊か",
+   "pos": "adj",
+   "kana": "ゆたか",
+   "romaji": "yutaka",
+   "pitch": 1,
+   "jlpt": 3,
+   "aclass": "na",
+   "ipa": "jɯtaka",
+   "gl": {
+    "vi": "phong phú",
+    "en": "abundant",
+    "es": "abundante",
+    "pt": "abundante",
+    "fr": "abondant",
+    "de": "reichlich",
+    "id": "melimpah",
+    "th": "อุดมสมบูรณ์",
+    "zh": "豊か",
+    "ja": "豊か",
+    "ko": "풍부한",
+    "hi": "समृद्ध",
+    "ar": "وفير",
+    "ru": "обильный",
+    "tr": "bol"
+   },
+   "ex": {
+    "ja": "この地域は自然が豊かです。",
+    "en": "The region is rich in nature."
+   },
+   "rank": 2374,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b",
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "注ぐ",
+   "pos": "v",
+   "kana": "そそぐ",
+   "romaji": "sosogu",
+   "pitch": 0,
+   "jlpt": 3,
+   "vclass": "godan",
+   "ipa": "sosogɯ",
+   "gl": {
+    "vi": "đổ",
+    "en": "to pour",
+    "es": "verter",
+    "pt": "derramar",
+    "fr": "verser",
+    "de": "gießen",
+    "id": "menuang",
+    "th": "เท",
+    "zh": "倒",
+    "ja": "注ぐ",
+    "ko": "붓다",
+    "hi": "डालना",
+    "ar": "يصب",
+    "ru": "лить",
+    "tr": "dökmek"
+   },
+   "ex": {
+    "ja": "お茶をカップに注ぎます。",
+    "en": "I pour tea into the cup."
+   },
+   "exForm": "注ぎます",
+   "rank": 2577,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "体温",
+   "pos": "n",
+   "kana": "たいおん",
+   "romaji": "taion",
+   "pitch": 1,
+   "jlpt": 3,
+   "ipa": "taioɴ",
+   "gl": {
+    "vi": "nhiệt độ cơ thể",
+    "en": "body temperature",
+    "es": "temperatura corporal",
+    "pt": "temperatura corporal",
+    "fr": "température corporelle",
+    "de": "Körpertemperatur",
+    "id": "suhu tubuh",
+    "th": "อุณหภูมิร่างกาย",
+    "zh": "体温",
+    "ja": "体温",
+    "ko": "체온",
+    "hi": "शरीर का तापमान",
+    "ar": "درجة حرارة الجسم",
+    "ru": "температура тела",
+    "tr": "vücut ısısı"
+   },
+   "ex": {
+    "ja": "体温は三十七度です。",
+    "en": "My body temperature is 37 degrees."
+   },
+   "rank": 2607,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "pitchAi": 0,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "大統領",
+   "pos": "n",
+   "kana": "だいとうりょう",
+   "romaji": "daitouryou",
+   "pitch": 3,
+   "jlpt": 3,
+   "ipa": "daitoːɾʲoː",
+   "gl": {
+    "vi": "tổng thống",
+    "en": "president",
+    "es": "presidente",
+    "pt": "presidente",
+    "fr": "président",
+    "de": "Präsident",
+    "id": "presiden",
+    "th": "ประธานาธิบดี",
+    "zh": "总统",
+    "ja": "大統領",
+    "ko": "대통령",
+    "hi": "राष्ट्रपति",
+    "ar": "رئيس",
+    "ru": "президент",
+    "tr": "başkan"
+   },
+   "ex": {
+    "ja": "大統領は明日演説します。",
+    "en": "The president will give a speech tomorrow."
+   },
+   "rank": 2622,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "pitchAi": 0,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "戦い",
+   "pos": "n",
+   "kana": "たたかい",
+   "romaji": "tatakai",
+   "pitch": 0,
+   "jlpt": 3,
+   "ipa": "tatakai",
+   "gl": {
+    "vi": "trận chiến",
+    "en": "battle",
+    "es": "batalla",
+    "pt": "batalha",
+    "fr": "bataille",
+    "de": "Schlacht",
+    "id": "pertempuran",
+    "th": "การต่อสู้",
+    "zh": "战斗",
+    "ja": "戦い",
+    "ko": "전투",
+    "hi": "युद्ध",
+    "ar": "معركة",
+    "ru": "битва",
+    "tr": "savaş"
+   },
+   "ex": {
+    "ja": "戦いは長く続きました。",
+    "en": "The battle lasted a long time."
+   },
+   "rank": 2652,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "種",
+   "pos": "n",
+   "kana": "たね",
+   "romaji": "tane",
+   "pitch": 1,
+   "jlpt": 3,
+   "ipa": "tane",
+   "gl": {
+    "vi": "hạt giống",
+    "en": "seed",
+    "es": "semilla",
+    "pt": "semente",
+    "fr": "graine",
+    "de": "Samen",
+    "id": "biji",
+    "th": "เมล็ด",
+    "zh": "种子",
+    "ja": "種",
+    "ko": "씨",
+    "hi": "बीज",
+    "ar": "بذرة",
+    "ru": "семя",
+    "tr": "tohum"
+   },
+   "ex": {
+    "ja": "この種を植えてください。",
+    "en": "Please plant this seed."
+   },
+   "rank": 2667,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "pitchAi": 0,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "黙る",
+   "pos": "v",
+   "kana": "だまる",
+   "romaji": "damaru",
+   "pitch": 2,
+   "jlpt": 3,
+   "vclass": "godan",
+   "ipa": "damaɾɯ",
+   "gl": {
+    "vi": "im lặng",
+    "en": "to be silent",
+    "es": "callarse",
+    "pt": "calar-se",
+    "fr": "se taire",
+    "de": "schweigen",
+    "id": "diam",
+    "th": "เงียบ",
+    "zh": "沉默",
+    "ja": "黙る",
+    "ko": "잠잠히 있다",
+    "hi": "चुप रहना",
+    "ar": "يصمت",
+    "ru": "молчать",
+    "tr": "susmak"
+   },
+   "ex": {
+    "ja": "会議中は黙ります。",
+    "en": "I will stay silent during the meeting."
+   },
+   "exForm": "黙ります",
+   "rank": 2680,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "pitchAi": 0,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "不足",
+   "pos": "n",
+   "kana": "ふそく",
+   "romaji": "fusoku",
+   "pitch": 0,
+   "jlpt": 3,
+   "ipa": "ɸɯsokɯ",
+   "gl": {
+    "vi": "thiếu hụt",
+    "en": "shortage",
+    "es": "escasez",
+    "pt": "escassez",
+    "fr": "pénurie",
+    "de": "Mangel",
+    "id": "kekurangan",
+    "th": "ขาดแคลน",
+    "zh": "不足",
+    "ja": "不足",
+    "ko": "부족",
+    "hi": "कमी",
+    "ar": "نقص",
+    "ru": "недостаток",
+    "tr": "eksiklik"
+   },
+   "ex": {
+    "ja": "水が不足しています。",
+    "en": "Water is insufficient."
+   },
+   "rank": 3109,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "ブレーキ",
+   "pos": "n",
+   "kana": "ブレーキ",
+   "romaji": "bureeki",
+   "pitch": 2,
+   "jlpt": 3,
+   "ipa": "bɯɾeːkʲi",
+   "gl": {
+    "vi": "phanh",
+    "en": "brake",
+    "es": "freno",
+    "pt": "freio",
+    "fr": "frein",
+    "de": "Bremse",
+    "id": "rem",
+    "th": "เบรก",
+    "zh": "刹车",
+    "ja": "ブレーキ",
+    "ko": "브레이크",
+    "hi": "ब्रेक",
+    "ar": "مكابح",
+    "ru": "тормоз",
+    "tr": "fren"
+   },
+   "ex": {
+    "ja": "車のブレーキがきれいに効きます。",
+    "en": "The car's brakes work well."
+   },
+   "rank": 3133,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "pitchAi": 0,
+    "pitchSrc": "ojt"
+   }
+  }
+ ],
+ "review": "claude-qc-sample"
+}

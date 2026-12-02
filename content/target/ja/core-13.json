@@ -1,0 +1,975 @@
+{
+ "v": 1,
+ "tl": "ja",
+ "variant": "ja-JP",
+ "status": "reviewed",
+ "source": {
+  "name": "open-anki-jlpt-decks (jamsinclair) – danh sách từ JLPT N5–N1 của Jonathan Waller (tanos.co.uk)",
+  "url": "https://raw.githubusercontent.com/jamsinclair/open-anki-jlpt-decks/main/src/",
+  "license": "MIT (bộ thẻ) / CC BY (danh sách tanos) – ghi công trong spec"
+ },
+ "words": [
+  {
+   "word": "夕方",
+   "pos": "n",
+   "kana": "ゆうがた",
+   "romaji": "yuugata",
+   "pitch": 0,
+   "jlpt": 5,
+   "ipa": "jɯːgata",
+   "gl": {
+    "vi": "buổi chiều",
+    "en": "evening; late afternoon",
+    "es": "tarde",
+    "pt": "final da tarde",
+    "fr": "soirée",
+    "de": "Abend",
+    "id": "sore",
+    "th": "ช่วงเย็น",
+    "zh": "傍晚",
+    "ja": "夕方",
+    "ko": "저녁",
+    "hi": "शाम",
+    "ar": "المساء",
+    "ru": "вечер",
+    "tr": "akşam"
+   },
+   "ex": {
+    "ja": "今日は夕方に映画を見ます。",
+    "en": "I will watch a movie in the evening."
+   },
+   "rank": 619,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "旧",
+   "pos": "n",
+   "kana": "きゅう",
+   "romaji": "kyuu",
+   "pitch": 1,
+   "jlpt": 3,
+   "ipa": "kʲɯː",
+   "gl": {
+    "vi": "cũ",
+    "en": "old; former",
+    "es": "antiguo",
+    "pt": "antigo",
+    "fr": "ancien",
+    "de": "alt",
+    "id": "lama",
+    "th": "เก่า",
+    "zh": "旧",
+    "ja": "旧",
+    "ko": "구",
+    "hi": "पुराना",
+    "ar": "قديم",
+    "ru": "старый",
+    "tr": "eski"
+   },
+   "ex": {
+    "ja": "旧校舎は取り壊されました。",
+    "en": "The old school building was demolished."
+   },
+   "rank": 2000,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "spot": true,
+    "pitchAi": 0,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "煙",
+   "pos": "n",
+   "kana": "けむり",
+   "romaji": "kemuri",
+   "pitch": 0,
+   "jlpt": 3,
+   "ipa": "kemɯɾʲi",
+   "gl": {
+    "vi": "khói",
+    "en": "smoke",
+    "es": "humo",
+    "pt": "fumaça",
+    "fr": "fumée",
+    "de": "Rauch",
+    "id": "asap",
+    "th": "ควัน",
+    "zh": "煙",
+    "ja": "煙",
+    "ko": "연기",
+    "hi": "धुआँ",
+    "ar": "دخان",
+    "ru": "дым",
+    "tr": "duman"
+   },
+   "ex": {
+    "ja": "煙が出ています。",
+    "en": "Smoke is coming out."
+   },
+   "rank": 2114,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "spot": true,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "射す",
+   "pos": "v",
+   "kana": "さす",
+   "romaji": "sasu",
+   "pitch": 1,
+   "jlpt": 3,
+   "vclass": "godan",
+   "ipa": "sasɯ",
+   "gl": {
+    "vi": "chiếu sáng",
+    "en": "to shine",
+    "es": "brillar",
+    "pt": "brilhar",
+    "fr": "briller",
+    "de": "scheinen",
+    "id": "menyinar",
+    "th": "ส่องแสง",
+    "zh": "照射",
+    "ja": "射す",
+    "ko": "비추다",
+    "hi": "चमकना",
+    "ar": "تسطع",
+    "ru": "сиять",
+    "tr": "parlamak"
+   },
+   "ex": {
+    "ja": "光が窓に射します。",
+    "en": "Light shines into the window."
+   },
+   "exForm": "射します",
+   "rank": 2250,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "@cf/openai/gpt-oss-120b",
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "選手",
+   "pos": "n",
+   "kana": "せんしゅ",
+   "romaji": "senshu",
+   "pitch": 1,
+   "jlpt": 3,
+   "ipa": "seɴɕɯ",
+   "gl": {
+    "vi": "cầu thủ",
+    "en": "player selected for a team (usually athletic)",
+    "es": "jugador",
+    "pt": "jogador",
+    "fr": "joueur",
+    "de": "Spieler",
+    "id": "pemain",
+    "th": "ผู้เล่น",
+    "zh": "选手",
+    "ja": "選手",
+    "ko": "선수",
+    "hi": "खिलाड़ी",
+    "ar": "لاعب",
+    "ru": "игрок",
+    "tr": "oyuncu"
+   },
+   "ex": {
+    "ja": "彼はサッカーの選手です。",
+    "en": "He is a soccer player."
+   },
+   "exForm": "選手です",
+   "rank": 2557,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "pitchAi": 0,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "騙す",
+   "pos": "v",
+   "kana": "だます",
+   "romaji": "damasu",
+   "pitch": 2,
+   "jlpt": 3,
+   "vclass": "godan",
+   "ipa": "damasɯ",
+   "gl": {
+    "vi": "lừa",
+    "en": "to trick, to cheat, to deceive",
+    "es": "engañar",
+    "pt": "enganar",
+    "fr": "tromper",
+    "de": "täuschen",
+    "id": "menipu",
+    "th": "หลอก",
+    "zh": "騙す",
+    "ja": "騙す",
+    "ko": "속이다",
+    "hi": "धोखा देना",
+    "ar": "يخدع",
+    "ru": "обмануть",
+    "tr": "aldatmak"
+   },
+   "ex": {
+    "ja": "彼は友達を騙しました。",
+    "en": "He deceived his friend."
+   },
+   "exForm": "騙しました",
+   "rank": 2676,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "pitchAi": 0,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "半ば",
+   "pos": "n",
+   "kana": "なかば",
+   "romaji": "nakaba",
+   "pitch": 0,
+   "jlpt": 3,
+   "ipa": "nakaba",
+   "gl": {
+    "vi": "giữa",
+    "en": "middle",
+    "es": "mitad",
+    "pt": "meio",
+    "fr": "milieu",
+    "de": "Mitte",
+    "id": "tengah",
+    "th": "กลาง",
+    "zh": "半ば",
+    "ja": "半ば",
+    "ko": "중반",
+    "hi": "मध्य",
+    "ar": "منتصف",
+    "ru": "середина",
+    "tr": "ortası"
+   },
+   "ex": {
+    "ja": "試合の半ばです。",
+    "en": "It's the middle of the match."
+   },
+   "rank": 2890,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "縄",
+   "pos": "n",
+   "kana": "なわ",
+   "romaji": "nawa",
+   "pitch": 2,
+   "jlpt": 3,
+   "ipa": "nawa",
+   "gl": {
+    "vi": "dây",
+    "en": "rope",
+    "es": "cuerda",
+    "pt": "corda",
+    "fr": "corde",
+    "de": "Seil",
+    "id": "tali",
+    "th": "เชือก",
+    "zh": "绳子",
+    "ja": "縄",
+    "ko": "밧줄",
+    "hi": "रस्सी",
+    "ar": "حبل",
+    "ru": "верёвка",
+    "tr": "ip"
+   },
+   "ex": {
+    "ja": "縄を結びます。",
+    "en": "I tie the rope."
+   },
+   "rank": 2914,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "pitchAi": 0,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "有機",
+   "pos": "adj",
+   "kana": "ゆうき",
+   "romaji": "yuuki",
+   "pitch": 1,
+   "jlpt": 3,
+   "aclass": "na",
+   "ipa": "jɯːkʲi",
+   "gl": {
+    "vi": "hữu cơ",
+    "en": "organic",
+    "es": "orgánico",
+    "pt": "orgânico",
+    "fr": "organique",
+    "de": "organisch",
+    "id": "organik",
+    "th": "อินทรีย์",
+    "zh": "有机",
+    "ja": "有機",
+    "ko": "유기",
+    "hi": "जैविक",
+    "ar": "عضوي",
+    "ru": "органический",
+    "tr": "organik"
+   },
+   "ex": {
+    "ja": "有機野菜を食べます。",
+    "en": "I eat organic vegetables."
+   },
+   "rank": 3347,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b",
+    "pitchSrc": "ojt",
+    "wikt": "từ loại adj ↔ noun"
+   }
+  },
+  {
+   "word": "厚かましい",
+   "pos": "adj",
+   "kana": "あつかましい",
+   "romaji": "atsukamashii",
+   "pitch": 5,
+   "jlpt": 2,
+   "aclass": "i",
+   "ipa": "atsɯkamaɕiː",
+   "gl": {
+    "vi": "đê tiện",
+    "en": "impudent, shameless",
+    "es": "descarado",
+    "pt": "descarado",
+    "fr": "effronté",
+    "de": "unverschämt",
+    "id": "tidak sopan",
+    "th": "หยาบคาย",
+    "zh": "厚颜无耻",
+    "ja": "厚かましい",
+    "ko": "뻔뻔스러운",
+    "hi": "बेशर्म",
+    "ar": "وقح",
+    "ru": "наглый",
+    "tr": "küstah"
+   },
+   "ex": {
+    "ja": "彼は厚かましいほど自信があります。",
+    "en": "He is so confident that it is shameless."
+   },
+   "rank": 3371,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b",
+    "pitchAi": 1,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "あみもの",
+   "pos": "n",
+   "kana": "あみもの",
+   "romaji": "amimono",
+   "pitch": 0,
+   "jlpt": 2,
+   "ipa": "amʲimono",
+   "gl": {
+    "vi": "đồ dệt",
+    "en": "knitting, web",
+    "es": "tejido",
+    "pt": "trama",
+    "fr": "tissage",
+    "de": "Strickware",
+    "id": "anyaman",
+    "th": "การถัก",
+    "zh": "编织物",
+    "ja": "あみもの",
+    "ko": "뜨개질",
+    "hi": "बुनाई",
+    "ar": "حياكة",
+    "ru": "вязаное изделие",
+    "tr": "örgü"
+   },
+   "ex": {
+    "ja": "あみものが好きです。",
+    "en": "I like knitting."
+   },
+   "rank": 3383,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b",
+    "pitchAi": 1,
+    "pitchSrc": "ojt",
+    "wikt": "từ loại n ↔ soft-redirect"
+   }
+  },
+  {
+   "word": "各地",
+   "pos": "n",
+   "kana": "かくち",
+   "romaji": "kakuchi",
+   "pitch": 1,
+   "jlpt": 2,
+   "ipa": "kakɯtɕi",
+   "gl": {
+    "vi": "các khu vực",
+    "en": "various parts of the country",
+    "es": "varias regiones",
+    "pt": "várias regiões",
+    "fr": "différentes régions",
+    "de": "verschiedene Regionen",
+    "id": "berbagai daerah",
+    "th": "หลายพื้นที่",
+    "zh": "各地",
+    "ja": "各地",
+    "ko": "각지",
+    "hi": "विभिन्न क्षेत्रों",
+    "ar": "مناطق مختلفة",
+    "ru": "разные регионы",
+    "tr": "çeşitli bölgeler"
+   },
+   "ex": {
+    "ja": "各地で祭りが行われます。",
+    "en": "Festivals are held in various regions."
+   },
+   "rank": 3587,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "pitchAi": 0,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "下降",
+   "pos": "n",
+   "kana": "かこう",
+   "romaji": "kakou",
+   "pitch": 0,
+   "jlpt": 2,
+   "ipa": "kakoː",
+   "gl": {
+    "vi": "sự suy giảm",
+    "en": "decline",
+    "es": "declive",
+    "pt": "declínio",
+    "fr": "déclin",
+    "de": "Rückgang",
+    "id": "penurunan",
+    "th": "การลดลง",
+    "zh": "下降",
+    "ja": "下降",
+    "ko": "하강",
+    "hi": "पतन",
+    "ar": "انخفاض",
+    "ru": "спад",
+    "tr": "düşüş"
+   },
+   "ex": {
+    "ja": "株価の下降が続いています。",
+    "en": "The stock price decline continues."
+   },
+   "rank": 3599,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "課税",
+   "pos": "n",
+   "kana": "かぜい",
+   "romaji": "kazei",
+   "pitch": 0,
+   "jlpt": 2,
+   "ipa": "kazeː",
+   "gl": {
+    "vi": "đánh thuế",
+    "en": "taxation",
+    "es": "tributación",
+    "pt": "tributação",
+    "fr": "imposition",
+    "de": "Besteuerung",
+    "id": "pajak",
+    "th": "การเก็บภาษี",
+    "zh": "课税",
+    "ja": "課税",
+    "ko": "과세",
+    "hi": "कराधान",
+    "ar": "الضرائب",
+    "ru": "налогообложение",
+    "tr": "vergi"
+   },
+   "ex": {
+    "ja": "課税が増えると生活費が上がります。",
+    "en": "When taxation increases, living expenses rise."
+   },
+   "rank": 3611,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "学科",
+   "pos": "n",
+   "kana": "がっか",
+   "romaji": "gakka",
+   "pitch": 0,
+   "jlpt": 2,
+   "ipa": "gakka",
+   "gl": {
+    "vi": "ngành học",
+    "en": "study subject",
+    "es": "asignatura",
+    "pt": "disciplina",
+    "fr": "matière d'étude",
+    "de": "Fach",
+    "id": "mata pelajaran",
+    "th": "สาขาวิชา",
+    "zh": "学科",
+    "ja": "学科",
+    "ko": "학과",
+    "hi": "विषय",
+    "ar": "تخصص",
+    "ru": "специальность",
+    "tr": "bölüm"
+   },
+   "ex": {
+    "ja": "彼は理系の学科を選びました。",
+    "en": "He chose a science department."
+   },
+   "rank": 3623,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "カバー",
+   "pos": "n",
+   "kana": "カバー",
+   "romaji": "kabaa",
+   "pitch": 1,
+   "jlpt": 2,
+   "ipa": "kabaː",
+   "gl": {
+    "vi": "bìa",
+    "en": "cover",
+    "es": "cobertura",
+    "pt": "capa",
+    "fr": "couverture",
+    "de": "Abdeckung",
+    "id": "penutup",
+    "th": "ปก",
+    "zh": "封面",
+    "ja": "カバー",
+    "ko": "커버",
+    "hi": "कवर",
+    "ar": "غطاء",
+    "ru": "обложка",
+    "tr": "kapak"
+   },
+   "ex": {
+    "ja": "本のカバーが破れました。",
+    "en": "The book's cover was torn."
+   },
+   "rank": 3635,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "pitchAi": 0,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "行列",
+   "pos": "n",
+   "kana": "ぎょうれつ",
+   "romaji": "gyouretsu",
+   "pitch": 0,
+   "jlpt": 2,
+   "ipa": "gʲoːɾetsɯ",
+   "gl": {
+    "vi": "hàng, hàng người",
+    "en": "line, procession",
+    "es": "fila, procesión",
+    "pt": "fila, procissão",
+    "fr": "file, procession",
+    "de": "Schlange, Prozession",
+    "id": "barisan, prosesi",
+    "th": "คิว, การเดินขบวน",
+    "zh": "行列",
+    "ja": "行列",
+    "ko": "줄, 행렬",
+    "hi": "पंक्ति, जुलूस",
+    "ar": "صف, موكب",
+    "ru": "очередь, процессия",
+    "tr": "kuyruk, alay"
+   },
+   "ex": {
+    "ja": "駅の前に長い行列ができました。",
+    "en": "A long line formed in front of the station."
+   },
+   "rank": 3707,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b",
+    "pitchAi": 1,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "くたびれる",
+   "pos": "v",
+   "kana": "くたびれる",
+   "romaji": "kutabireru",
+   "pitch": 4,
+   "jlpt": 2,
+   "vclass": "ichidan",
+   "ipa": "kɯtabʲiɾeɾɯ",
+   "gl": {
+    "vi": "mệt mỏi",
+    "en": "to get tired, to wear out",
+    "es": "cansarse",
+    "pt": "cansar-se",
+    "fr": "se fatiguer",
+    "de": "ermüden",
+    "id": "lelah",
+    "th": "เหนื่อย",
+    "zh": "疲倦",
+    "ja": "くたびれる",
+    "ko": "피곤해지다",
+    "hi": "थक जाना",
+    "ar": "يتعب",
+    "ru": "устать",
+    "tr": "yorgunluk"
+   },
+   "ex": {
+    "ja": "長い歩きでくたびれました。",
+    "en": "I got tired from the long walk."
+   },
+   "exForm": "くたびれました",
+   "rank": 3731,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b",
+    "pitchAi": 1,
+    "pitchSrc": "ojt",
+    "wikt": "từ loại v ↔ soft-redirect"
+   }
+  },
+  {
+   "word": "組み立てる",
+   "pos": "v",
+   "kana": "くみたてる",
+   "romaji": "kumitateru",
+   "pitch": 4,
+   "jlpt": 2,
+   "vclass": "ichidan",
+   "ipa": "kɯmʲitateɾɯ",
+   "gl": {
+    "vi": "lắp ráp",
+    "en": "to assemble, to set up, to construct",
+    "es": "ensamblar, montar",
+    "pt": "montar, montar",
+    "fr": "assembler",
+    "de": "zusammenbauen",
+    "id": "merakit",
+    "th": "ประกอบ",
+    "zh": "组装",
+    "ja": "組み立てる",
+    "ko": "조립하다",
+    "hi": "जोड़ना",
+    "ar": "تجميع",
+    "ru": "собирать",
+    "tr": "montaj yapmak"
+   },
+   "ex": {
+    "ja": "私は家具を組み立てます。",
+    "en": "I assemble furniture."
+   },
+   "exForm": "組み立てます",
+   "rank": 3743,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b",
+    "pitchAi": 1,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "原理",
+   "pos": "n",
+   "kana": "げんり",
+   "romaji": "genri",
+   "pitch": 1,
+   "jlpt": 2,
+   "ipa": "genɾʲi",
+   "gl": {
+    "vi": "nguyên tắc",
+    "en": "principle",
+    "es": "principio",
+    "pt": "princípio",
+    "fr": "principe",
+    "de": "Prinzip",
+    "id": "prinsip",
+    "th": "หลักการ",
+    "zh": "原理",
+    "ja": "原理",
+    "ko": "원리",
+    "hi": "सिद्धांत",
+    "ar": "مبدأ",
+    "ru": "принцип",
+    "tr": "prensip"
+   },
+   "ex": {
+    "ja": "この実験の原理はとても単純です。",
+    "en": "The principle of this experiment is very simple."
+   },
+   "rank": 3791,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "pitchAi": 0,
+    "pitchSrc": "ojt"
+   }
+  },
+  {
+   "word": "小遣い",
+   "pos": "n",
+   "kana": "こづかい",
+   "romaji": "kozukai",
+   "pitch": 1,
+   "jlpt": 2,
+   "ipa": "kozɯkai",
+   "gl": {
+    "vi": "tiền tiêu vặt",
+    "en": "pocket money",
+    "es": "dinero de bolsillo",
+    "pt": "mesada",
+    "fr": "argent de poche",
+    "de": "Taschengeld",
+    "id": "uang saku",
+    "th": "เงินเล็กน้อย",
+    "zh": "零用钱",
+    "ja": "小遣い",
+    "ko": "용돈",
+    "hi": "खर्चा",
+    "ar": "مصروف",
+    "ru": "карманные деньги",
+    "tr": "harçlık"
+   },
+   "ex": {
+    "ja": "毎月の小遣いは一万円です。",
+    "en": "My monthly allowance is ten thousand yen."
+   },
+   "rank": 3851,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "readOjt": "コズカイ",
+    "pitchAi": 0,
+    "pitchSrc": "ojt"
+   }
+  }
+ ],
+ "review": "claude-qc-sample"
+}
