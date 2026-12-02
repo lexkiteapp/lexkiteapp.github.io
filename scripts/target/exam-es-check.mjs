@@ -1,4 +1,4 @@
-// Cổng QC đề luyện định dạng (es: DELE/SIELE – spanish-exam-w5.md §5; fr: DELF/DALF – french-course.md W5; pt: Celpe-Bras pt-BR). Chạy: node scripts/target/exam-es-check.mjs [--tl es|fr|pt] [--lt] [--write-credits] [--require-src]
+// Cổng QC đề luyện định dạng (es: DELE/SIELE – spanish-exam-w5.md §5; fr: DELF/DALF – french-course.md W5). Chạy: node scripts/target/exam-es-check.mjs [--tl es|fr] [--lt] [--write-credits] [--require-src]
 // --require-src: CI bắt buộc có nguồn Tatoeba đủ 6 cấp (fr: sau khi exam-es-build đã dựng); không có cờ và tl chưa có nguồn nào → bỏ qua phần nguồn/đề với ghi chú rõ.
 // Nguồn câu = Tatoeba có id + tác giả; spec chỉ chứa số ĐÃ xác minh (cấm số đoán: chỗ chưa biết = null); nhãn 15 ngôn ngữ; consigna qua LanguageTool khi --lt (CI).
 import fs from 'node:fs';
@@ -34,15 +34,6 @@ const SPEC = {
       if (s.items !== null) E(`spec ${fam}.${lv}.items phải null`);
     }
     for (const k of ['tef', 'tcf']) if (!spec.related || !spec.related[k] || spec.related[k].scale !== null || spec.related[k].items !== null) E(`spec related.${k}: chưa xác minh → scale/items = null`);
-  },
-  pt: () => { // Celpe-Bras: chỉ mô tả công khai "2 phần" (viết/đọc tích hợp + nói); thời lượng/số tác vụ/thang điểm chưa xác minh → mọi số = null, không có quy tắc đạt/trượt (rule = null → UI chỉ hiện phần trăm)
-    if (spec.rule !== null) E('spec rule phải null (quy tắc đạt/trượt chưa xác minh)');
-    if (!spec.ref || spec.ref.name !== 'Celpe-Bras' || spec.ref.parts !== 2 || spec.ref.scale !== null || spec.ref.items !== null) E('spec ref: Celpe-Bras, parts 2, scale/items null');
-    for (const lv of EX_LV) {
-      const s = spec.pt && spec.pt[lv]; if (!s) { E(`spec pt.${lv} thiếu`); continue; }
-      for (const p of ['written', 'oral']) if (!s[p] || s[p].min !== null || s[p].tarefas !== null) E(`spec pt.${lv}.${p}: thời lượng/số tác vụ chưa xác minh phải null (cấm đoán số)`);
-      if (s.items !== null) E(`spec pt.${lv}.items phải null`);
-    }
   },
 };
 SPEC[TL]();

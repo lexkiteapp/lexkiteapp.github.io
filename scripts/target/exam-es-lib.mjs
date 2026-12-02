@@ -1,4 +1,4 @@
-// Luyện định dạng (es: DELE/SIELE – spanish-exam-w5.md; fr: DELF/DALF – french-course.md W5; pt: Celpe-Bras pt-BR): chọn câu NGƯỜI VIẾT từ Tatoeba (CC BY 2.0 FR, ghi công từng câu) → content/exams/<tl>/src/tatoeba-<cấp>.json.
+// Luyện định dạng (es: DELE/SIELE – spanish-exam-w5.md; fr: DELF/DALF – french-course.md W5): chọn câu NGƯỜI VIẾT từ Tatoeba (CC BY 2.0 FR, ghi công từng câu) → content/exams/<tl>/src/tatoeba-<cấp>.json.
 // MỘT engine cho mọi tl: mọi thứ riêng ngôn ngữ (mã Tatoeba, kho từ, danh sách cấm, hạn mức cấp, mẫu bẫy điền từ, spec, biến toàn cục gói) ở bảng EXT – không nhánh `if (tl)`.
 // Không AI sinh câu. Cấp = rank tần suất từ (FrequencyWords es_50k chỉ làm thứ hạng) + độ dài; câu điền từ: từ khuyết ∈ kho từ reviewed, bẫy chỉ nhận khi KHÔNG xuất hiện cạnh từ trước/sau trong 443k câu thật.
 // Chạy 1 lần khi đổi nguồn (LEVELS=B2,C1,C2 chỉ ghi các cấp đó, giữ nguyên cấp đã có): TL=es LEVELS=… TATOEBA=<spa_sentences_detailed.tsv> FREQ=<es_50k.txt> node scripts/target/exam-es-lib.mjs  (CI/check chỉ đọc file đã commit).
@@ -40,14 +40,6 @@ export const EXT = {
     vTrap: (t, i) => frVerbTraps(t, i),
     pack: (spec, lv) => ({ sp: spec.delf[lv] || spec.dalf[lv], rl: spec.rule }),
     credit: 'Câu tiếng Pháp', head: '# Ghi công câu Tatoeba (đề luyện định dạng DELF/DALF, W5 tiếng Pháp)' },
-  // pt (pt-BR): định dạng tham chiếu Celpe-Bras (2 phần: viết/đọc tích hợp + nói; số chưa xác minh = null) + 6 cấp A1–C2 tự soạn. Tatoeba 'por' lẫn pt-PT → BAN loại thêm dạng ngôi tu / từ riêng Bồ Đào Nha (cùng TL_RULES.pt.lint). Chưa có bộ chia động từ → vTrap null, bẫy chỉ là danh từ khác giống.
-  pt: { iso3: 'por', D: 'content/exams/pt/', G: 'PTX', kho: ['content/target/pt', /^(core-\d+|seed)\.json$/], title: 'Celpe-Bras', lang: 'tiếng Bồ Đào Nha (pt-BR)', check: 'exam-es-check.mjs --tl pt', freq: 'pt_br_50k.txt',
-    BAN: /(^|[^\p{L}])(tom|mary|maria|john|joão|pedro|paulo|bob|ken|jim|imbecil\w*|idiota\w*|babaca\w*|merda|porra|caralho|puta|demônio\w*|hospital|sangue|perdedor\w*|mort\w*|morr\w+|matar|matou|mataram|matei|assassin\w*|sexo|sexual\w*|guerra\w*|deus|jesus|igreja|religi\w+|suicíd\w*|droga\w*|violên\w*|estupr\w*|polític\w*|president\w*|governo|terror\w*|bomba\w*|armas?|armad\w+|racis\w+|gay|judeu\w*|judia\w*|muçulman\w*|câncer|cancer|noé|arca|dilúvio|cadáver\w*|polícia|policial\w*|advogad\w*|tu|ti|contigo|tens|estás|és|fazes|queres|podes|vós|gajo|gaja|bué|fixe|giro|pá|sumo|fato)(?=$|[^\p{L}])/iu,
-    start: /^[A-ZÀÁÂÃÇÉÊÍÓÔÕÚ]/, badChars: /[0-9@:\/"“”«»()]/, comma: /\p{L},\p{L}/u, cap: /^[A-ZÀÁÂÃÇÉÊÍÓÔÕÚ]/, clit: new Set(),
-    DET: { m: /^(o|um|este|esse|aquele|meu|seu|teu|nosso|outro|todo|nenhum|algum)$/, f: /^(a|uma|esta|essa|aquela|minha|sua|tua|nossa|outra|toda|nenhuma|alguma)$/ }, sameStart: () => true, vmin: 3,
-    vTrap: () => null,
-    pack: (spec, lv) => ({ sp: spec.pt[lv], rl: spec.rule }),
-    credit: 'Câu tiếng Bồ Đào Nha (pt-BR)', head: '# Ghi công câu Tatoeba (đề luyện định dạng Celpe-Bras, W5 tiếng Bồ Đào Nha)' },
 };
 export const SRC = (lv, tl = 'es') => `${EXT[tl].D}src/tatoeba-${lv}.json`;
 export const hasSrc = (tl = 'es') => EX_LV.filter(lv => fs.existsSync(SRC(lv, tl)));

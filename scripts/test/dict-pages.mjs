@@ -70,9 +70,8 @@ for (const mode of ['', 'all']) {
     r = await go(`/vi/tu-dien/${slug.toUpperCase()}`); ok(r.status === 301 && r.headers.get('location').endsWith(`/vi/tu-dien/${slug}/`), `worker: 301 chuẩn hoá ${r.status}`);
     r = await go('/en/dictionary/zzzz-not-a-word/'); ok(r.status === 404 && r.headers.get('x-robots-tag') === 'noindex', `worker: 404 ${r.status}`);
     r = await go('/vi/tu-dien/a/b/'); ok(r.status === 404, 'worker: đường dẫn lạ phải 404');
-    const pe = pages.en.find(x => !x.quality.pool) || pages.en[0]; // trang thuộc pool /words/ có rank 1e9 (không bao giờ mở theo DICT_INDEX) → lấy trang đầu KHÔNG thuộc pool, không phụ thuộc thứ tự chữ cái
-    r = await go(`/en/dictionary/${pe.slug}/`, { DICT: R2, DICT_INDEX: 'all' }); const be = await r.text();
-    ok(r.status === 200 && (pe.quality.index ? !r.headers.get('x-robots-tag') : /noindex/.test(r.headers.get('x-robots-tag'))), 'worker: DICT_INDEX mở → header robots theo cổng chất lượng');
+    r = await go(`/en/dictionary/${pages.en[0].slug}/`, { DICT: R2, DICT_INDEX: 'all' }); const be = await r.text();
+    ok(r.status === 200 && (pages.en[0].quality.index ? !r.headers.get('x-robots-tag') : /noindex/.test(r.headers.get('x-robots-tag'))), 'worker: DICT_INDEX mở → header robots theo cổng chất lượng');
     { const o = files['assets/dict-open.json']; const ASSETS = { fetch: async () => new Response(JSON.stringify({ vi: [slug], en: [] })) };
       ok(o && Array.isArray(JSON.parse(o).vi), 'dict-open.json có trong asset');
       const realFetch = globalThis.fetch; globalThis.fetch = async () => new Response('pages', { status: 200 });
