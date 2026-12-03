@@ -144,7 +144,7 @@ Tip: if you do not understand a word, say so. *Sorry, could you say that again m
 
 ## Allergies, medicines and medical history
 
-The doctor will almost always ask about these, so prepare your answers in advance.
+The doctor will almost always ask about these, so prepare your answers in advance. (If you work on the other side of the conversation, our guide to [medical English vocabulary for nurses](/en/blog/medical-english-vocabulary-for-nurses/) covers the same topics from the ward.)
 
 - *I'm allergic to penicillin.* / *I don't have any known allergies.*
 - *I'm taking medication for high blood pressure.* / *I take a daily vitamin.*

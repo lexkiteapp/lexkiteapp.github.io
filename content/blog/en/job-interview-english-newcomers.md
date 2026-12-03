@@ -122,6 +122,8 @@ Almost every interview ends with "Do you have any questions for us?" Say yes and
 
 Avoid starting with holidays, working hours or "how quickly can I be promoted".
 
+To get to the interview stage, see our step-by-step guide on [how to write a cover letter in English](/en/blog/how-to-write-a-cover-letter-in-english/).
+
 ## Prepare in Lexkite
 
 ![Lexkite phrase notebook for saving useful phrases](media:@s1 "The phrase notebook is where you can save interview phrases and sentence structures to review later")

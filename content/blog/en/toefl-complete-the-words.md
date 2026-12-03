@@ -170,3 +170,5 @@ The TOEFL uses American English, so expect forms such as *color* and *center*. I
 ### How can I improve quickly?
 
 Combine daily academic reading with self-made C-tests and a spelling list of your own mistakes. Most learners see faster progress from fixing plural and verb endings than from learning new rare words.
+
+For a wider look at how TOEFL compares with its main rival, read [TOEFL vs IELTS](/en/blog/toefl-vs-ielts/).

@@ -221,6 +221,8 @@ Browse more workplace words in the [English vocabulary pages](/en/vocabulary/).
 5. *A quick yes or no is fine.* It makes the answer small and clear.
 6. *Chase.* *I'm just chasing the invoice* is normal in the UK; Americans often say *following up on*.
 
+Before you follow up, make sure the application itself is strong with our guide on [how to write a cover letter in English](/en/blog/how-to-write-a-cover-letter-in-english/).
+
 ## Practise in Lexkite
 
 Writing the email is half the job; the other half is saying the same thing on a call or in a corridor. Open the [calls lesson](/app/#/confidence/calls) and read the dialogue aloud, then try the [interview lesson](/app/#/confidence/interview) to hear how an interview conversation opens and how a candidate answers. Save phrases such as *I wanted to follow up on...* and *Could you let me know by Friday?* in your [phrase notebook](/app/#/phrases), so you can reuse them without searching.
