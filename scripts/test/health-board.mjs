@@ -47,6 +47,9 @@ assert.match(render([], { total: 5 }), /không mục đỏ/);
 // record-yield
 const d1 = addYield(null, { n: 3.4, t: 'T' }, 'w'); assert.deepEqual(d1.runs, [{ t: 'T', n: 3 }]);
 let d = null; for (let i = 0; i < 130; i++) d = addYield(d, { n: i }, 'w'); assert.equal(d.runs.length, 120); assert.equal(addYield(null, { n: -5 }, 'w').runs[0].n, 0);
+// bảng không tự đếm lượt đỏ của chính nó (#1631); workflow khác vẫn đỏ như cũ
+{ const rs = [run('failure', 1), run('failure', 25), run('failure', 49)], of = file => kinds(classify({ wf: { name: 'X', file, state: 'active' }, runs: rs, now }));
+  assert.deepEqual(of('health-board.yml'), []); assert.deepEqual(of('x.yml'), ['critical:đỏ']); }
 console.log('health-board OK');
 // pace (kho từ → 20k)
 const { pace } = await import('../lexicon/expand/pace.mjs'), t0 = Date.parse('2026-11-17T00:00:00Z');
