@@ -1,0 +1,82 @@
+# 🎧 "Nghe bài viết" (blog) – dựng tiếng Kokoro trên CI (không chạy trên máy cá nhân), phát hành, rồi kiểm trên 3 máy thật của Playwright.
+# Thử nghiệm 3/12: 3 bài tiếng Anh (scripts/blog-listen/lib.mjs PILOT). Đặc tả + bàn giao: docs/specs/blog-listen.md.
+#  render: build blog → Kokoro-82M (Apache-2.0, một giọng) từng câu → một tệp .m4a/bài → GitHub Release "listen-<lang>" (0 byte trong site)
+#          + mốc câu content/blog/listen/<lang>/<slug>.json → main (scripts/ci/push-main.sh). Băm nội dung: bài không đổi chữ → bỏ qua.
+#  e2e:    build lại blog CÓ nút nghe → WebKit desktop, iPhone 13, Pixel 7 phát tệp thật từ Release: có tiếng, tua 60 %, lần phát đầu < 1,5 s, 0 lỗi console.
+name: Nghe bài viết (blog)
+on:
+  workflow_dispatch:
+    inputs:
+      lang: { description: 'ngôn ngữ (thử nghiệm: en)', default: 'en' }
+      slugs: { description: 'slug cách nhau dấu phẩy; trống = danh sách PILOT', default: '' }
+  push:
+    branches: [main]
+    paths: ['scripts/blog-listen/**', '.github/workflows/blog-listen.yml']
+permissions: { contents: read }
+concurrency: { group: blog-listen, cancel-in-progress: false }
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    permissions: { contents: write }
+    env: { LANG_: "${{ inputs.lang || 'en' }}", SLUGS: "${{ inputs.slugs || '' }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup-ffmpeg
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Cài kokoro-js + jsdom
+        timeout-minutes: 10
+        run: |
+          [[ "$LANG_" =~ ^[a-z]{2}$ ]] && [[ "$SLUGS" =~ ^[a-z0-9,-]*$ ]] || { echo "::error::lang/slugs không hợp lệ"; exit 2; }
+          bash scripts/ci/npm-retry.sh i --no-save --no-audit --no-fund --prefix /tmp/kk kokoro-js@1
+          bash scripts/ci/npm-retry.sh i --no-save --no-audit --no-fund jsdom@25.0.1
+      - name: Đệm mô hình Kokoro (fp32 ~330 MB)
+        uses: actions/cache@v4
+        with: { path: /tmp/kk/node_modules/@huggingface/transformers/.cache, key: kokoro-82m-v1-fp32-listen }
+      - name: Build blog (đọc đúng chữ của trang)
+        run: BLOG_OUT=.blog-dist node scripts/build-blog.mjs
+      - name: Dựng tiếng
+        run: NODE_PATH=/tmp/kk/node_modules BLOG_OUT=.blog-dist node scripts/blog-listen/render.mjs "$LANG_" "$SLUGS" --out .listen-out
+      - name: Phát hành Release "listen-${{ env.LANG_ }}" (thử lại có giãn cách)
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          ls .listen-out/*.m4a >/dev/null 2>&1 || { echo "không có tệp mới (chữ không đổi)"; exit 0; }
+          R="listen-$LANG_"
+          gh release view "$R" >/dev/null 2>&1 || gh release create "$R" --title "Listen audio ($LANG_)" --latest=false \
+            --notes "Tiếng 'Nghe bài viết' của blog ($LANG_), dựng bởi .github/workflows/blog-listen.yml (Kokoro-82M, Apache-2.0). Không sửa tay."
+          for f in .listen-out/*.m4a; do
+            for i in 1 2 3 4; do gh release upload "$R" "$f" --clobber && break; [ $i = 4 ] && exit 1; sleep $((i * 15)); done
+          done
+          ls -la .listen-out
+      - name: Mốc câu → main
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          bash scripts/ci/push-main.sh "Nghe bài viết: mốc câu $LANG_ (run ${{ github.run_id }})" content/blog/listen
+      - uses: actions/upload-artifact@v4
+        with: { name: blog-listen-json, path: content/blog/listen, retention-days: 7 }
+  e2e:
+    needs: render
+    runs-on: ${{ vars.PW_RUNNER || 'ubuntu-24.04' }}
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/download-artifact@v4
+        with: { name: blog-listen-json, path: content/blog/listen }
+      - uses: ./.github/actions/playwright-cache
+        with: { browsers: '--with-deps webkit chromium' }
+      - name: Cài Playwright
+        timeout-minutes: 14
+        run: |
+          npm i --no-save --no-audit --no-fund playwright@1.48.2 jsdom@25.0.1
+          bash scripts/ci/pw-install.sh --with-deps webkit chromium
+      - name: Phát thật trên WebKit desktop · iPhone 13 · Pixel 7
+        run: |
+          BLOG_OUT=.blog-dist node scripts/build-blog.mjs
+          mkdir -p .site && cp -R web/. .site/ && cp -R .blog-dist/. .site/
+          node scripts/test/blog-listen-e2e.mjs .site
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: blog-listen-e2e, path: out/blog-listen-e2e, retention-days: 14 }
