@@ -1,0 +1,450 @@
+{
+ "v": 1,
+ "tl": "ko",
+ "variant": "ko-KR",
+ "status": "reviewed",
+ "source": {
+  "name": "Wiktionary (ko) – 부록:자주 쓰이는 한국어 낱말 5800 (국립국어원 한국어 학습용 어휘) + FrequencyWords ko_full",
+  "url": "https://ko.wiktionary.org/w/index.php?title=%EB%B6%80%EB%A1%9D%3A%EC%9E%90%EC%A3%BC_%EC%93%B0%EC%9D%B4%EB%8A%94_%ED%95%9C%EA%B5%AD%EC%96%B4_%EB%82%B1%EB%A7%90_5800&action=raw",
+  "license": "CC BY-SA 4.0 (Wiktionary) – chỉ dùng danh sách/thứ hạng để chọn từ; ghi công trong spec"
+ },
+ "words": [
+  {
+   "word": "형식",
+   "pos": "n",
+   "pron": "형식",
+   "romaja": "hyeongsik",
+   "topik": 2,
+   "hanja": "形式",
+   "ipa": "hjʌŋɕik̚",
+   "gl": {
+    "vi": "định dạng",
+    "en": "form; format",
+    "es": "formato",
+    "pt": "formato",
+    "fr": "format",
+    "de": "Form",
+    "id": "format",
+    "th": "รูปแบบ",
+    "zh": "形式",
+    "ja": "形式",
+    "ko": "형식",
+    "hi": "रूप",
+    "ar": "شكل",
+    "ru": "форма",
+    "tr": "biçim"
+   },
+   "ex": {
+    "ko": "이 서류는 형식이 맞지 않아요.",
+    "en": "This document isn't in the right format."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 762
+  },
+  {
+   "word": "살아가다",
+   "pos": "v",
+   "pron": "사라가다",
+   "romaja": "saragada",
+   "topik": 3,
+   "conj": "reg",
+   "ipa": "saɾaɡada",
+   "gl": {
+    "vi": "sống",
+    "en": "to live on; to lead a life",
+    "es": "vivir",
+    "pt": "viver",
+    "fr": "vivre",
+    "de": "leben",
+    "id": "hidup",
+    "th": "อยู่ต่อ",
+    "zh": "活下去",
+    "ja": "生きていく",
+    "ko": "살아가다",
+    "hi": "जीना",
+    "ar": "يعيش",
+    "ru": "жить",
+    "tr": "yaşamak"
+   },
+   "ex": {
+    "ko": "우리는 앞으로도 함께 살아가요.",
+    "en": "We'll keep on living together."
+   },
+   "exForm": "살아가요",
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 830
+  },
+  {
+   "word": "까닭",
+   "pos": "n",
+   "pron": "까닥",
+   "romaja": "kkadak",
+   "topik": 3,
+   "ipa": "k͈adak̚",
+   "gl": {
+    "vi": "lý do",
+    "en": "reason",
+    "es": "razón",
+    "pt": "razão",
+    "fr": "raison",
+    "de": "Grund",
+    "id": "alasan",
+    "th": "เหตุผล",
+    "zh": "原因",
+    "ja": "理由",
+    "ko": "까닭",
+    "hi": "कारण",
+    "ar": "سبب",
+    "ru": "причина",
+    "tr": "neden"
+   },
+   "ex": {
+    "ko": "그 일의 까닭을 모르겠어요.",
+    "en": "I don't know the reason for that."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 858
+  },
+  {
+   "word": "벌다",
+   "pos": "v",
+   "pron": "벌다",
+   "romaja": "beolda",
+   "topik": 2,
+   "conj": "ㄹ",
+   "ipa": "pʌlda",
+   "gl": {
+    "vi": "kiếm tiền",
+    "en": "to earn; to make money",
+    "es": "ganar dinero",
+    "pt": "ganhar dinheiro",
+    "fr": "gagner de l'argent",
+    "de": "verdienen",
+    "id": "menghasilkan uang",
+    "th": "หาเงิน",
+    "zh": "赚取",
+    "ja": "稼ぐ",
+    "ko": "벌다",
+    "hi": "कमाना",
+    "ar": "يكسب",
+    "ru": "зарабатывать",
+    "tr": "kazanmak"
+   },
+   "ex": {
+    "ko": "그는 열심히 일해서 돈을 벌어요.",
+    "en": "He earns money by working hard."
+   },
+   "exForm": "벌어요",
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+     "qwen/qwen3.8-27b"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 974
+  },
+  {
+   "word": "불다",
+   "pos": "v",
+   "pron": "불다",
+   "romaja": "bulda",
+   "topik": 2,
+   "conj": "ㄹ",
+   "ipa": "pulda",
+   "gl": {
+    "vi": "thổi",
+    "en": "to blow",
+    "es": "soplar",
+    "pt": "soprar",
+    "fr": "souffler",
+    "de": "blasen",
+    "id": "meniup",
+    "th": "เป่า",
+    "zh": "吹",
+    "ja": "吹く",
+    "ko": "불다",
+    "hi": "फूँकना",
+    "ar": "ينفخ",
+    "ru": "дуть",
+    "tr": "üflemek"
+   },
+   "ex": {
+    "ko": "바람이 불어요.",
+    "en": "The wind blows."
+   },
+   "exForm": "불어요",
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 1118
+  },
+  {
+   "word": "매체",
+   "pos": "n",
+   "pron": "매체",
+   "romaja": "maeche",
+   "topik": 4,
+   "hanja": "媒體",
+   "ipa": "mɛtɕʰe",
+   "gl": {
+    "vi": "phương tiện truyền thông",
+    "en": "media",
+    "es": "medios",
+    "pt": "mídia",
+    "fr": "médias",
+    "de": "Medien",
+    "id": "media",
+    "th": "สื่อ",
+    "zh": "媒体",
+    "ja": "メディア",
+    "ko": "매체",
+    "hi": "माध्यम",
+    "ar": "وسائط",
+    "ru": "медиа",
+    "tr": "medya"
+   },
+   "ex": {
+    "ko": "인터넷은 중요한 매체예요.",
+    "en": "The Internet is an important medium."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "scores": [
+     5,
+     5
+    ],
+    "spot": true
+   },
+   "rank": 1190
+  },
+  {
+   "word": "따뜻하다",
+   "pos": "adj",
+   "pron": "따뜨타다",
+   "romaja": "ttatteutada",
+   "topik": 2,
+   "conj": "하",
+   "ipa": "t͈at͈ɯtʰada",
+   "gl": {
+    "vi": "ấm áp",
+    "en": "warm",
+    "es": "cálido",
+    "pt": "quente",
+    "fr": "chaud",
+    "de": "warm",
+    "id": "hangat",
+    "th": "อุ่น",
+    "zh": "温暖的",
+    "ja": "暖かい",
+    "ko": "따뜻하다",
+    "hi": "गर्म",
+    "ar": "دافئ",
+    "ru": "тёплый",
+    "tr": "sıcak"
+   },
+   "ex": {
+    "ko": "오늘은 날씨가 따뜻해요.",
+    "en": "The weather is warm today."
+   },
+   "exForm": "따뜻해요",
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "@cf/openai/gpt-oss-120b"
+   },
+   "rank": 1161
+  },
+  {
+   "word": "사물",
+   "pos": "n",
+   "pron": "사물",
+   "romaja": "samul",
+   "topik": 2,
+   "hanja": "事物",
+   "ipa": "samul",
+   "gl": {
+    "vi": "vật thể",
+    "en": "object; thing",
+    "es": "objeto",
+    "pt": "objeto",
+    "fr": "objet",
+    "de": "Gegenstand",
+    "id": "benda",
+    "th": "วัตถุ",
+    "zh": "事物",
+    "ja": "物",
+    "ko": "사물",
+    "hi": "वस्तु",
+    "ar": "شيء",
+    "ru": "предмет",
+    "tr": "nesne"
+   },
+   "ex": {
+    "ko": "책상 위에 사물이 있어요.",
+    "en": "There is an object on the desk."
+   },
+   "rank": 1172,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "@cf/openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "이념",
+   "pos": "n",
+   "pron": "이념",
+   "romaja": "inyeom",
+   "topik": 5,
+   "hanja": "理念",
+   "ipa": "injʌm",
+   "gl": {
+    "vi": "tư tưởng",
+    "en": "ideology",
+    "es": "ideología",
+    "pt": "ideologia",
+    "fr": "idéologie",
+    "de": "Ideologie",
+    "id": "ideologi",
+    "th": "อุดมการณ์",
+    "zh": "理念",
+    "ja": "イデオロギー",
+    "ko": "이념",
+    "hi": "विचारधारा",
+    "ar": "أيديولوجيا",
+    "ru": "идеология",
+    "tr": "ideoloji"
+   },
+   "ex": {
+    "ko": "그는 새로운 이념을 제시했어요.",
+    "en": "He presented a new ideology."
+   },
+   "rank": 1209,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "@cf/openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "중세",
+   "pos": "n",
+   "pron": "중세",
+   "romaja": "jungse",
+   "topik": 4,
+   "hanja": "中世",
+   "ipa": "tɕuŋse",
+   "gl": {
+    "vi": "trung cổ",
+    "en": "Middle Ages",
+    "es": "Edad Media",
+    "pt": "Idade Média",
+    "fr": "Moyen Âge",
+    "de": "Mittelalter",
+    "id": "Abad Pertengahan",
+    "th": "ยุคกลาง",
+    "zh": "中世纪",
+    "ja": "中世",
+    "ko": "중세",
+    "hi": "मध्य युग",
+    "ar": "العصور الوسطى",
+    "ru": "Средневековье",
+    "tr": "Orta Çağ"
+   },
+   "ex": {
+    "ko": "중세 유럽은 흥미로워요.",
+    "en": "The Middle Ages in Europe are interesting."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 1612
+  }
+ ]
+}

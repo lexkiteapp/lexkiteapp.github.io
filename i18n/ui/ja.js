@@ -564,6 +564,7 @@
 "Luyện thi B2 First – cụm động từ thường gặp":"B2 First – よく出る句動詞",
 "Luyện thi C1 Advanced – từ vựng nâng cao":"C1 Advanced – 上級語彙",
 "Luyện thêm kỹ năng":"他のスキルも練習",
+"Luyện tiếng Bồ Đào Nha":"ポルトガル語の練習",
 "Luyện tiếng Pháp":"フランス語の練習",
 "Luyện tiếng Tây Ban Nha":"スペイン語の練習",
 "Luyện tiếp":"練習を続ける",

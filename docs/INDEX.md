@@ -15,6 +15,7 @@
 - [API-KEYS.md](API-KEYS.md) — Bộ quản lý khóa API (Gemini, Groq, OpenRouter, Anthropic, OpenAI, Resend, Brevo, Cloudflare) trong một kho mã hóa, tự xoay vòng và báo sức khỏe; đọc khi: thêm/xoay khóa hoặc sửa _keys.js
 - [ACCOUNTS-LEDGER.md](ACCOUNTS-LEDGER.md) — Sổ tài khoản & khóa trong Admin: dịch vụ/khóa thuộc email nào, giữ ở đâu (chỉ tên), hạn + nhắc 14 ngày, có/thiếu secret. Đọc khi thêm secret hoặc gia hạn token.
 - [ASSET-LIBRARY.md](ASSET-LIBRARY.md) — Kho tài nguyên hình ảnh mô-đun (nhân vật, biểu cảm, phòng, đạo cụ…) để ghép tổ hợp vô hạn cho video, Call Mia, roleplay, bài học; đọc khi: sản xuất hoặc ghép tài nguyên ảnh/nhân vật
+- [PIPELINE.md](PIPELINE.md) — Quy trình chuẩn tự động cho mọi agent (Claude, Antigravity, agent khác): khởi động, vòng đời việc → PR → CI → merge → live, xử lý đỏ/treo, điều phối CI, trần & hạn mức; đọc khi: đầu phiên, nhận việc, PR đỏ/treo
 - [OWNER-DECISIONS.md](OWNER-DECISIONS.md) — Sổ tra nhanh quyết định quan trọng của chủ (pháp nhân LLC Wyoming, bản quyền/nhãn hiệu free-first, nội dung private, mục tiêu điểm nội dung, chi phí/CI) kèm link doc gốc; đọc khi: cần biết chủ đã chốt gì
 - [AUDIT-2026-10.md](AUDIT-2026-10.md) — Audit 17/10: SEO, pháp lý, khung trang, bảo mật + sửa đã làm; đọc khi: tra vì sao một lỗi/chính sách được sửa
 - [AUTOMATION.md](AUTOMATION.md) — Đường ống tự động A→Z video học + phân phối (Actions + Cloudflare, $0), cổng QC mỗi bước; đọc khi: sửa đường ống video/phân phối
@@ -25,6 +26,7 @@
 - [exam-sheet](specs/exam-sheet.md) — chọn ngôn ngữ rồi kỳ thi; đọc khi: sửa chip kỳ thi
 - [samples-visual](specs/samples-visual.md) — thư viện công khai lướt bằng mắt (huy hiệu, bento, thẻ, cổng SEO); đọc khi sửa /samples/ và các tab cùng họ
 - [toeic-learn-first](specs/toeic-learn-first.md) — spec "học cách làm trước, luyện sau" cho TOEIC; đọc khi làm bài giảng/UX luyện đề TOEIC
+- [muse-intake](specs/muse-intake.md) — clip Meta Muse thả inbox → QC → autopilot
 - [retention-1211](specs/retention-1211.md) — baseline giữ chân 12/11 (D1/D7, 5 điểm rơi) + cách đo ở Quản trị; đọc khi: làm vòng thói quen/nhắc/quay lại
 - [backlog-1211](specs/backlog-1211.md) — đối chiếu spec ↔ main 12/11: hạng mục #1–#12 xong/dở/chưa; đọc khi: chọn việc tiếp theo trong backlog nâng cấp
 - [learner-analytics-2026-12-03](reports/learner-analytics-2026-12-03.md) — phân tích người học 3/12 (D1 ẩn danh); đọc khi: chọn việc giữ chân/kích hoạt

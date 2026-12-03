@@ -564,6 +564,7 @@
 "Luyện thi B2 First – cụm động từ thường gặp":"B2 First – sık kullanılan phrasal verb’ler",
 "Luyện thi C1 Advanced – từ vựng nâng cao":"C1 Advanced – ileri düzey kelimeler",
 "Luyện thêm kỹ năng":"Daha fazla beceri pratiği",
+"Luyện tiếng Bồ Đào Nha":"Portekizce alıştırması",
 "Luyện tiếng Pháp":"Fransızca alıştırması",
 "Luyện tiếng Tây Ban Nha":"İspanyolca pratiği",
 "Luyện tiếp":"Pratiğe devam",

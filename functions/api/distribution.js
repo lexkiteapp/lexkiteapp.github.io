@@ -101,6 +101,15 @@ export async function socialChannels(db) {
   }
   return out;
 }
+/** Clip → kênh YouTube đang/đã giữ nó (một clip chỉ lên YouTube MỘT lần – kênh GrabCast gc-youtube-* và kênh trực tiếp UC… cùng tên là CÙNG kênh thật nên mọi bản thứ hai đều là reup).
+ *  Nguồn: dist_social youtube chưa bỏ (planned/pushed/published), yt_plan, yt_queue đã xếp/tải. Chỉ D1, 3 truy vấn theo cột. */
+export async function ytPresence(db) {
+  const m = new Map(), add = (clip, ch) => { if (!clip || !ch) return; const a = m.get(clip) || m.set(clip, []).get(clip); if (!a.includes(ch)) a.push(ch); };
+  for (const r of await all(db, "SELECT clip, channel_id FROM dist_social WHERE platform = 'youtube' AND state IN ('planned', 'pushed', 'published')").catch(() => [])) add(r.clip, r.channel_id);
+  for (const r of await all(db, 'SELECT clip, channel_id FROM yt_plan WHERE channel_id IS NOT NULL').catch(() => [])) add(r.clip, r.channel_id);
+  for (const r of await all(db, "SELECT clip, channel_id FROM yt_queue WHERE channel_id IS NOT NULL AND (video_id IS NOT NULL OR status IN ('queued', 'uploading', 'done'))").catch(() => [])) add(r.clip, r.channel_id);
+  return m;
+}
 async function cfgMap(db) { const m = {}; for (const c of await channels(db)) if (c.status === 'ok' && !foreignAccount({ name: c.title })) m[c.channel_id] = c.cfg; return m; }   // Page "Grabcast.click" không phải của Lexkite: không làm đích/luật ngầm
 /** Embed-channel load for pickEmbed: clips planned/uploaded per channel (today = touched since 00:00 UTC). */
 async function embedCounts(db) {
@@ -147,16 +156,20 @@ const OPS = {
     const q = await all(db, "SELECT q.clip, q.title, q.video_id, q.status FROM yt_queue q WHERE q.status IN ('manual', 'queued', 'uploading', 'done', 'failed', 'social') ORDER BY q.approved_at"), planned = new Map((await all(db, 'SELECT * FROM yt_plan')).map(r => [r.clip, r]));
     const cfgs = await cfgMap(db), embedCfgs = Object.fromEntries(Object.entries(cfgs).filter(([id, c]) => c.role === 'embed' && !isExt(id))), counts = await embedCounts(db), allRules = await rules(db), rl = allRules.filter(r => r.active), fb = await dflt(db), routed = {}, skipped = [], rows = [];
     const ytRules = rl.filter(r => platformOf(r.channel_id) === 'youtube'), soRules = [...rl.filter(r => platformOf(r.channel_id) !== 'youtube'), ...implicitSocialRules(allRules, cfgs)], social = {}, sRows = new Map(), sDone = new Set((await all(db, 'SELECT clip, channel_id FROM dist_social')).map(r => r.clip + '|' + r.channel_id));
+    const onYt = await ytPresence(db), ytAt = (clip, ch) => (onYt.get(clip) || []).some(x => x !== ch); // chống reup YouTube (YPP): clip đã có ở kênh YouTube khác (yt_plan / yt_queue / dist_social youtube) → không xếp thêm kênh YouTube nào
     for (const r of q) {
       const it = by.get(r.clip); if (!it) { skipped.push({ id: r.clip, why: 'unknown' }); continue; }
       const old = planned.get(r.clip), c = clipOf(it, r.title);
-      for (const so of routeAll(soRules, cfgs, c, null)) if (!sDone.has(r.clip + '|' + so.channel_id) && (!isCardClip(r.clip) || ['facebook_page', 'instagram'].includes(platformOf(so.channel_id)))) { (social[so.channel_id] = social[so.channel_id] || []).push(isCardClip(r.clip) ? { ...c, title: '' } : c); sRows.set(r.clip + '|' + so.channel_id, so); }
+      for (const so of routeAll(soRules, cfgs, c, null)) if (!sDone.has(r.clip + '|' + so.channel_id) && (!isCardClip(r.clip) || ['facebook_page', 'instagram'].includes(platformOf(so.channel_id)))) {
+        if (platformOf(so.channel_id) === 'youtube') { if (ytAt(r.clip, so.channel_id)) { skipped.push({ id: r.clip, why: 'yt-reup' }); continue; } (onYt.get(r.clip) || onYt.set(r.clip, []).get(r.clip)).push(so.channel_id); }
+        (social[so.channel_id] = social[so.channel_id] || []).push(isCardClip(r.clip) ? { ...c, title: '' } : c); sRows.set(r.clip + '|' + so.channel_id, so); }
       if (isCardClip(r.clip) || !['manual', 'queued'].includes(r.status)) continue; // carousel ảnh: chỉ social FB/IG · đã/đang lên YouTube hoặc YouTube lỗi: social vẫn được xếp (ở trên), kế hoạch YouTube thì thôi
       if (old && old.source === 'manual' && old.slot_ms) continue;
       let ch = old && old.source === 'manual' ? { channel_id: old.channel_id, rule: -2 } : route(ytRules, cfgs, c, fb);
       if (ch.rule !== -2 && ch.channel_id && embedCfgs[ch.channel_id]) { const pick = pickEmbed(embedCfgs, counts, { ...c, channel_id: old && old.channel_id, video_id: r.video_id }); // several embed channels → rotate
         if (pick) { ch = { ...ch, channel_id: pick }; (counts[pick] = counts[pick] || { today: 0, total: 0 }); if (!old || old.channel_id !== pick) { counts[pick].today++; counts[pick].total++; } } }
       if (!ch.channel_id || !cfgs[ch.channel_id]) { skipped.push({ id: r.clip, why: ch.why || 'no-channel' }); continue; }
+      if (ch.rule !== -2 && ytAt(r.clip, ch.channel_id)) { skipped.push({ id: r.clip, why: 'yt-reup' }); continue; } // đã có ở kênh YouTube khác (kể cả GrabCast YouTube xếp ngay trên) → không lên thêm kênh trực tiếp
       (routed[ch.channel_id] = routed[ch.channel_id] || []).push(c); rows.push([r.clip, ch]);
     }
     const existing = {}; for (const p of planned.values()) if (p.slot_ms && p.slot_ms > now - 864e5) { const it = by.get(p.clip) || {}; (existing[p.channel_id] = existing[p.channel_id] || []).push({ ms: p.slot_ms, title: it.title, template: it.template }); }
@@ -185,6 +198,7 @@ const OPS = {
     if (!ids.length || !CHID.test(ch)) return { status: 400, error: 'bad-input' };
     if (!(await db.prepare(isExt(ch) ? 'SELECT 1 AS x FROM dist_ext WHERE channel_id = ?' : "SELECT 1 AS x FROM yt_channel WHERE channel_id = ? AND status = 'ok'").bind(ch).first())) return { status: 404, error: 'not-found' };
     let ms = null; if (b.slot) { ms = Date.parse(b.slot); if (!Number.isFinite(ms) || ms < Date.now()) return { status: 400, error: 'bad-slot' }; }
+    if (isExt(ch) && platformOf(ch) === 'youtube') { const onYt = await ytPresence(db), dup = ids.filter(id => (onYt.get(id) || []).some(x => x !== ch)); if (dup.length) return { status: 409, error: 'yt-reup', ids: dup.slice(0, 20) }; } // xếp tay cũng không được reup YouTube
     if (isExt(ch)) { if (ms == null) return { status: 400, error: 'bad-slot' }; for (const id of ids) await run(db, "INSERT INTO dist_social (clip, channel_id, platform, slot_ms, source, rule, state, updated) VALUES (?, ?, ?, ?, 'manual', -2, 'planned', ?) ON CONFLICT(clip, channel_id) DO UPDATE SET slot_ms = excluded.slot_ms, source = 'manual', updated = excluded.updated", id, ch, platformOf(ch), ms, Date.now()); return { ok: true, count: ids.length }; }
     for (const id of ids) await run(db, "INSERT INTO yt_plan (clip, channel_id, slot_ms, source, rule, why, updated) VALUES (?, ?, ?, 'manual', -2, NULL, ?) ON CONFLICT(clip) DO UPDATE SET channel_id = excluded.channel_id, slot_ms = excluded.slot_ms, source = 'manual', rule = -2, updated = excluded.updated", id, ch, ms, Date.now());
     return { ok: true, count: ids.length };
