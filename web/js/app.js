@@ -1,13 +1,7 @@
 /* Lexkite v2 – khung ứng dụng: router, trạng thái, trang chủ, thư viện, từ điển, sổ từ, tiến độ, cài đặt. */
 (function () {
   const { Store, SRS, Cards, Stats, Golden, DEFAULT_SETTINGS, todayKey, endOfToday, DAY } = Core;
-  // Icon-flash: mạng chậm thì font-display:block lộ chữ "dark_mode" → ẩn ligature tới khi FontFace 'loaded'.
-  (function iconGuard() {
-    const F = document.fonts, h = document.documentElement; if (!F || !F.addEventListener) return;
-    const fam = { o: 'Material Symbols Outlined', r: 'Material Symbols Rounded' }; h.classList.add('ic-wait-o', 'ic-wait-r');
-    const chk = () => { for (const k in fam) if (h.classList.contains('ic-wait-' + k)) F.forEach(ff => { if (ff.status === 'loaded' && ff.family.replace(/"/g, '') === fam[k]) h.classList.remove('ic-wait-' + k); }); };
-    F.addEventListener('loadingdone', chk); chk();
-  })();
+  document.documentElement.classList.add('ic-wait-o', 'ic-wait-r'); // icon Material chờ đường SVG của ms-icons.js, không tải phông (CSS-NOTES §44)
   const { TOPICS, INDEX, GROUPS } = IELTS_DATA;
   const { $, $$, esc, highlight, toast, modal, closeModal, speak, pic, levelChip, posChip, ring, download, xpFloat } = UI;
   const view = $('#view');
