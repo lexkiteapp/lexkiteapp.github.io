@@ -746,5 +746,309 @@
  "discourse-tsumari": {
   "t": "つまり・たとえば",
   "x": "\"つまり\" diễn đạt lại bằng lời khác: 'nói cách khác, tức là': \"つまり、来ないということですか\" (Tức là bạn sẽ không đến sao?). \"たとえば\" đưa ra ví dụ: \"たとえば、りんごやバナナです\". Còn có \"すなわち\" trang trọng. Ví dụ: \"つまり、反対ですか\", \"たとえば、京都や奈良です\"."
+ },
+ "sonkei-forms": {
+  "t": "Động từ tôn kính: お〜になる và động từ đặc biệt",
+  "x": "Để nâng cao người mình nói tới, dùng お＋thân từ＋\"になる\" hoặc động từ đặc biệt: 言う→おっしゃる, 行く→いらっしゃる, 見る→ごらんになる, 食べる→召し上がる. \"先生が本をお読みになりました\" (Thầy đã đọc sách). \"部長はもう帰られました\" (Trưởng phòng đã về rồi). Không bao giờ dùng cho hành động của chính mình."
+ },
+ "kenjou-forms": {
+  "t": "Động từ khiêm nhường: お〜する và động từ đặc biệt",
+  "x": "Để hạ mình, dùng お＋thân từ＋\"する\" hoặc động từ đặc biệt: 行く→伺う・参る, 言う→申す, 見る→拝見する, もらう→いただく. \"先生のお宅に伺います\" (Em sẽ đến nhà thầy). \"私が資料をお持ちします\" (Tôi sẽ mang tài liệu). Chỉ dùng cho phía mình, không dùng cho người mình kính trọng."
+ },
+ "teineigo-gozaimasu": {
+  "t": "ございます và でございます: lịch sự trang trọng",
+  "x": "\"ございます\" là dạng rất lịch sự của ある, còn \"でございます\" là của です. Dùng ở cửa hàng, khách sạn, thông báo. \"こちらが受付でございます\" (Đây là quầy tiếp tân). \"おはようございます\" (Chào buổi sáng). Người nói dùng cho phía mình hoặc vật trung tính, không dùng cho người cần tôn kính."
+ },
+ "o-te-kudasai": {
+  "t": "お〜ください: lời nhờ tôn kính",
+  "x": "Đặt お trước thân từ động từ rồi thêm \"ください\" để nhờ khách hoặc cấp trên một cách lịch sự: \"こちらでお待ちください\" (Xin vui lòng đợi ở đây). Với động từ する dùng ご: \"ご確認ください\" (Xin hãy kiểm tra). Kính trọng hơn ～てください. Không dùng cho hành động của chính mình."
+ },
+ "sasete-itadaku": {
+  "t": "させていただく: xin phép một cách khiêm nhường",
+  "x": "\"V-させていただく\" nghĩa là 'tôi xin được làm với sự cho phép của quý vị', dùng cho hành động của mình. \"本日は私が説明させていただきます\" (Hôm nay tôi xin được giải thích). Dùng quá nhiều nghe nặng nề, nên chỉ dùng khi thật sự có sự cho phép hoặc lợi ích từ người nghe. Không dùng cho hành động của người khác."
+ },
+ "itadaku-kudasaru": {
+  "t": "いただく và くださる: nhận và cho một cách lịch sự",
+  "x": "\"くださる\" nghĩa là người bề trên cho tôi: \"先生が教えてくださいました\" (Thầy đã dạy cho tôi). \"いただく\" nghĩa là tôi nhận từ người bề trên: \"先生に教えていただきました\" (Tôi được thầy dạy). Chọn theo người thực hiện: bề trên dùng くださる, tôi dùng いただく."
+ },
+ "business-greetings": {
+  "t": "Câu chào công sở: お世話になっております",
+  "x": "Các câu cố định mở đầu và kết thúc cuộc trao đổi công việc. \"いつもお世話になっております\" nói đầu tiên khi gọi điện và trong email (Cảm ơn quý vị đã luôn giúp đỡ). \"よろしくお願いいたします\" kết thúc lời nhờ. \"お忙しいところ恐れ入ります\" xin lỗi vì làm phiền. Hãy học như những cụm cố định."
+ },
+ "keigo-email": {
+  "t": "Mở đầu và kết thúc email trang trọng",
+  "x": "Email trang trọng có bố cục cố định: lời chào, tự giới thiệu, nội dung chính, kết thư. \"ご確認のほど、よろしくお願いいたします\" (Xin quý vị kiểm tra giúp) là câu kết thường gặp. \"取り急ぎ、お礼まで\" (Vội vàng xin cảm ơn) kết một thư ngắn. \"貴社ますますご繁栄のこととお慶び申し上げます\" mở đầu thư rất trang trọng."
+ },
+ "ni-oite": {
+  "t": "において: ở, tại (trang trọng)",
+  "x": "\"N において\" chỉ nơi chốn, thời gian hay lĩnh vực trong văn nói và viết trang trọng; giống で. \"この分野において、彼は第一人者です\" (Trong lĩnh vực này, ông ấy là người đứng đầu). \"会議は東京において行われます\" (Cuộc họp được tổ chức tại Tokyo). Trước danh từ dùng ～における: \"日本における人口\"."
+ },
+ "ni-kansuru-modifier": {
+  "t": "に関する・についての: về, liên quan đến",
+  "x": "Để bổ nghĩa cho danh từ theo chủ đề, dùng \"N に関する\" hoặc \"N についての\": \"環境に関する調査\" (cuộc khảo sát về môi trường), \"日本についての本\" (cuốn sách về Nhật Bản). Đây là dạng bổ nghĩa danh từ của に関して và について. Văn phong tiêu đề, báo cáo ưa dùng に関する."
+ },
+ "ni-yoru-to": {
+  "t": "によると・によれば: theo như",
+  "x": "\"N によると/によれば\" nêu nguồn tin, theo sau là đuôi câu truyền đạt như そうだ・ということだ・らしい: \"新聞によると、来月値上がりするそうです\" (Theo báo, tháng sau giá sẽ tăng). Không dùng cho ý kiến của chính mình."
+ },
+ "ni-taishite-b2": {
+  "t": "に対する・に対して: đối với, trái lại",
+  "x": "\"N に対して\" chỉ đối tượng của hành động hay cảm xúc, hoặc sự tương phản: \"客に対して失礼です\" (Thật bất lịch sự với khách); \"兄は静かなのに対して、弟はにぎやかだ\" (Anh trai trầm lặng, trong khi em trai thì sôi nổi). Trước danh từ: に対する. \"環境問題に対する関心\"."
+ },
+ "ni-shitagatte": {
+  "t": "にしたがって・につれて: càng... càng, theo đó",
+  "x": "\"A にしたがって/につれて B\" nghĩa là B thay đổi khi A thay đổi: \"年をとるにつれて、体力が落ちます\" (Càng lớn tuổi, thể lực càng giảm). Cả A và B đều phải là sự thay đổi, không phải trạng thái cố định. につれて không đi với mệnh lệnh hay ý chí ở B."
+ },
+ "ni-totte": {
+  "t": "にとって: đối với, theo quan điểm của",
+  "x": "\"N にとって\" nêu người hoặc nhóm mà quan điểm được lấy làm chuẩn: \"私にとって、家族は一番大切です\" (Đối với tôi, gia đình là quan trọng nhất). Theo sau là một nhận định như 大切・難しい・重要. Không dùng với động từ hành động; hãy dùng のために."
+ },
+ "to-shite-wa": {
+  "t": "としては・にしては: với tư cách, xét về",
+  "x": "\"N としては\" nghĩa là 'với tư cách N': \"私としては賛成です\" (Về phần tôi, tôi tán thành). \"N にしては\" nghĩa là 'so với N thì bất ngờ': \"子どもにしては、よく知っています\" (Cậu bé biết nhiều so với một đứa trẻ). Cái đầu nêu lập trường, cái sau nêu khoảng cách với kỳ vọng."
+ },
+ "wo-chuushin-ni": {
+  "t": "を中心に: lấy ... làm trung tâm",
+  "x": "\"N を中心に(して)\" nghĩa là N là trung tâm hoặc phần chính: \"駅を中心に、店が集まっています\" (Các cửa hàng tập trung quanh nhà ga). Cũng dùng cho trọng tâm chính: \"音楽を中心に、文化を学ぶ\". Trước danh từ: を中心とした."
+ },
+ "wo-hajime": {
+  "t": "をはじめ: bắt đầu từ, đứng đầu là",
+  "x": "\"N をはじめ(として), ...\" nêu ví dụ quan trọng nhất trước, rồi đến những cái khác: \"社長をはじめ、全員が出席しました\" (Tất cả đều có mặt, đứng đầu là giám đốc). Theo sau là một nhóm những thứ tương tự. Dùng cho danh sách rộng, không dùng cho thứ tự đơn thuần."
+ },
+ "ni-kakete-mo": {
+  "t": "にかけては・にわたって: lĩnh vực và phạm vi",
+  "x": "\"N にわたって\" chỉ khoảng thời gian hay không gian rộng: \"三日間にわたって、会議が開かれました\" (Cuộc họp kéo dài suốt ba ngày). \"N にかけては\" nghĩa là 'nói về tài năng ở N': \"料理にかけては、彼女が一番です\" (Về nấu ăn, cô ấy giỏi nhất)."
+ },
+ "bakari-ka": {
+  "t": "ばかりか: không chỉ ... mà còn",
+  "x": "\"A ばかりか B\" thêm B mạnh hơn hoặc đáng ngạc nhiên hơn vào A: \"彼は英語ばかりか、中国語も話せます\" (Anh ấy không chỉ nói được tiếng Anh mà cả tiếng Trung). B thường đi với も hoặc さえ. Khá trang trọng; だけでなく là cách nói bình thường."
+ },
+ "ue-ni": {
+  "t": "うえに: hơn nữa, thêm vào đó",
+  "x": "\"A うえに B\" thêm B cùng loại (tốt+tốt hoặc xấu+xấu) vào A: \"この店は安いうえに、おいしいです\" (Quán này vừa rẻ lại vừa ngon). Gắn vào dạng thường; danh từ thêm の, tính từ な thêm な."
+ },
+ "ue-de": {
+  "t": "うえで: khi, sau khi",
+  "x": "\"V-る/Nの うえで\" nghĩa là 'trong quá trình làm': \"契約するうえで、注意が必要です\" (Cần chú ý khi ký hợp đồng). \"V-たうえで\" nghĩa là 'sau khi làm và dựa trên đó': \"よく相談したうえで、決めます\" (Tôi sẽ quyết định sau khi bàn bạc kỹ)."
+ },
+ "hanmen": {
+  "t": "反面・一方で: mặt khác",
+  "x": "\"A 反面/一方で B\" nêu hai mặt của cùng một sự việc: \"便利な反面、危険もあります\" (Tiện lợi nhưng cũng có nguy hiểm). A và B là mặt tốt và mặt xấu của cùng một chủ thể. 一方で cũng có thể nêu hai sự việc riêng biệt."
+ },
+ "kawari-ni": {
+  "t": "かわりに: thay vì, đổi lại",
+  "x": "\"N のかわりに\" nghĩa là 'thay cho N': \"肉のかわりに、豆腐を使います\" (Tôi dùng đậu phụ thay cho thịt). \"V-るかわりに\" nghĩa là 'đổi lại': \"手伝ってもらうかわりに、昼ご飯をおごります\" (Đổi lại việc được giúp, tôi sẽ mời bữa trưa)."
+ },
+ "nimo-kakawarazu": {
+  "t": "にもかかわらず: mặc dù",
+  "x": "\"A にもかかわらず B\" nói B xảy ra bất chấp A, một cách trang trọng: \"雨にもかかわらず、大勢の人が集まりました\" (Dù trời mưa, rất nhiều người đã tụ họp). Đứng trước là dạng thường; danh từ và tính từ な không thêm だ. B là sự thật, không phải lời yêu cầu."
+ },
+ "kuse-ni": {
+  "t": "くせに: thế mà (chê trách)",
+  "x": "\"A くせに B\" chê trách ai đó vì B trái với điều A khiến ta mong đợi: \"知っているくせに、教えてくれません\" (Biết rõ thế mà không chịu nói cho tôi). Mang sắc thái trách móc hoặc khinh thường, nên không dùng tùy tiện cho người đáng kính hay cho chính mình."
+ },
+ "monono": {
+  "t": "ものの・とはいえ: tuy nhiên",
+  "x": "\"A ものの B\" thừa nhận A nhưng B đi theo hướng ngược lại: \"頭では分かっているものの、行動できません\" (Tôi hiểu trong đầu nhưng không hành động được). Sắc thái trang trọng, hợp văn viết. \"とはいえ\" dùng tương tự: \"春とはいえ、まだ寒い\"."
+ },
+ "nagara-mo": {
+  "t": "ながらも: tuy vẫn, mặc dù",
+  "x": "\"A ながらも B\" nghĩa là 'tuy A nhưng B': \"貧しいながらも、幸せに暮らしました\" (Dù nghèo, họ vẫn sống hạnh phúc). Theo sau thân từ động từ, tính từ い hoặc danh từ. Chủ ngữ của hai vế là một. Không phải ながら 'đồng thời'."
+ },
+ "tokoro-ga": {
+  "t": "ところが: nhưng, thật bất ngờ",
+  "x": "\"ところが\" mở đầu câu mới có sự việc trái với điều dự đoán: \"早く着いた。ところが、店は閉まっていた\" (Tôi đến sớm. Nhưng cửa hàng đã đóng cửa). Nó thuật lại kết quả bất ngờ, không phải lời yêu cầu hay ý kiến. \"それなのに\" mang cảm xúc mạnh hơn."
+ },
+ "dake-atte": {
+  "t": "だけあって・だけに: xứng đáng với",
+  "x": "\"A だけあって B\" nói B đúng như điều A khiến ta mong đợi: \"専門家だけあって、詳しいですね\" (Đúng là chuyên gia, anh biết rõ thật). A là địa vị hay nỗ lực, B là kết quả tốt. \"だけに\" còn có thể thêm áp lực."
+ },
+ "okage-sei": {
+  "t": "おかげで・せいで: nhờ, tại vì",
+  "x": "\"おかげで\" chỉ nguyên nhân tốt, \"せいで\" chỉ nguyên nhân xấu: \"薬のおかげで、すぐ治りました\" (Nhờ thuốc, tôi khỏi nhanh). \"寝坊したせいで、遅刻した\" (Vì ngủ quên nên tôi đến muộn). Kết quả đã xảy ra rồi. Dùng ために cho nguyên nhân trung tính."
+ },
+ "kara-koso": {
+  "t": "からこそ: chính vì",
+  "x": "\"A からこそ B\" nhấn mạnh rằng chính A, chứ không gì khác, là lý do thật sự của B: \"努力したからこそ、成功しました\" (Chính vì đã nỗ lực nên tôi mới thành công). Dùng cho lý do mà người nói chắc chắn, thường là điều tích cực."
+ },
+ "bakari-ni": {
+  "t": "ばかりに: chỉ vì",
+  "x": "\"A ばかりに B\" nói rằng chỉ vì A mà có kết quả xấu B: \"油断したばかりに、失敗しました\" (Chỉ vì chủ quan mà tôi đã thất bại). Mang sắc thái hối tiếc. Dùng dạng thường; danh từ thêm な hoặc だった."
+ },
+ "totan": {
+  "t": "とたん・や否や: ngay khi",
+  "x": "\"V-たとたん(に) B\" nghĩa là B xảy ra ngay khi A xảy ra, thường bất ngờ: \"ドアを開けたとたん、猫が飛び出しました\" (Vừa mở cửa, con mèo đã nhảy ra). B là sự việc quá khứ, không phải mệnh lệnh hay ý chí. \"や否や\" cứng hơn: \"ベルが鳴るや否や\"."
+ },
+ "uchi-ni-b2": {
+  "t": "ないうちに・ているうちに",
+  "x": "\"V-ないうちに\" nghĩa là 'trước khi thay đổi': \"暗くならないうちに帰りましょう\" (Hãy về trước khi trời tối). \"V-ているうちに\" nghĩa là 'trong lúc đang diễn ra thì có thay đổi': \"話しているうちに、仲良くなった\" (Trong lúc trò chuyện, chúng tôi trở nên thân nhau)."
+ },
+ "tsutsu": {
+  "t": "つつ・つつある",
+  "x": "\"V-stem つつ\" trong văn viết nghĩa là làm hai việc cùng lúc: \"歩きつつ考える\" (vừa đi vừa nghĩ), hoặc 'mặc dù': \"悪いと知りつつ\". \"V-stem つつある\" nói một sự thay đổi đang tiến triển: \"景気は回復しつつあります\" (Kinh tế đang phục hồi)."
+ },
+ "ba-hodo": {
+  "t": "ば〜ほど: càng ... càng",
+  "x": "\"V-ば V-るほど\" nói rằng khi điều này tăng thì điều kia cũng tăng: \"読めば読むほど、面白くなります\" (Càng đọc càng thấy thú vị). Với tính từ: \"安ければ安いほどいい\". Cả hai vế lặp lại cùng một từ."
+ },
+ "dokoro-ka": {
+  "t": "どころか・どころではない",
+  "x": "\"A どころか B\" phủ nhận A và nói B, điều trái ngược hoặc cực đoan hơn: \"忙しくて、休むどころではありません\" (Bận đến mức không thể nói chuyện nghỉ ngơi). \"漢字どころか、ひらがなも読めない\" (Đến chữ hiragana còn không đọc được, nói gì chữ Hán)."
+ },
+ "ta-mama": {
+  "t": "たまま・っぱなし: để nguyên",
+  "x": "\"V-たまま\" nghĩa là trạng thái đó tiếp diễn không đổi: \"電気をつけたまま、寝てしまいました\" (Tôi ngủ quên mà đèn vẫn bật). \"V-っぱなし\" nghĩa là để nguyên như thế, thường kèm sự trách móc: \"窓を開けっぱなしにする\". Dùng động từ chỉ sự thay đổi, không dùng cùng hành động với trạng thái."
+ },
+ "tokoro-datta": {
+  "t": "ところだった: suýt nữa",
+  "x": "\"V-るところだった\" nói điều gì suýt xảy ra nhưng đã không xảy ra: \"もう少しで遅刻するところでした\" (Suýt nữa thì tôi đến muộn). Thường dùng với あやうく hoặc もう少しで. Đây là lời kể lại một tình huống suýt xảy ra trong quá khứ."
+ },
+ "kakeru-kakeru": {
+  "t": "〜かける・きる・つづける・だす",
+  "x": "Thêm các từ này vào thân từ động từ để chỉ giai đoạn: \"かける\" = làm dở, \"だす\" = đột nhiên bắt đầu, \"つづける\" = tiếp tục, \"きる\" = làm trọn. \"この本は三日で読みきれます\" (Cuốn sách này tôi đọc hết được trong ba ngày). \"急に雨が降りだした\" (Trời đột nhiên mưa)."
+ },
+ "you-ni-iu": {
+  "t": "ように言う・頼む・注意する",
+  "x": "Để thuật lại mệnh lệnh hay lời nhờ, dùng \"V-るように言う/頼む/注意する\"; lời nhờ phủ định dùng ないように: \"先生は静かにするように言いました\" (Cô giáo bảo chúng tôi giữ yên lặng). \"遅れないように注意した\" (Tôi đã nhắc đừng đến muộn). Đây là cách thuật lại gián tiếp."
+ },
+ "you-ni-naru-b2": {
+  "t": "ようになっている・ことになっている",
+  "x": "\"V-ことになっている\" nêu quy định hay kế hoạch: \"ここでは靴を脱ぐことになっています\" (Ở đây phải cởi giày). \"V-ようになっている\" nêu cách máy móc hay hệ thống vận hành: \"このドアは自動で開くようになっている\" (Cánh cửa này tự động mở)."
+ },
+ "ni-chigainai": {
+  "t": "にちがいない: chắc chắn là",
+  "x": "\"A にちがいない\" nêu niềm tin mạnh dựa trên bằng chứng: \"彼は犯人にちがいありません\" (Chắc chắn anh ta là thủ phạm). Đứng trước là dạng thường; danh từ và tính từ な không thêm だ. Dùng cho sự chắc chắn của chính người nói, không dùng cho điều đã biết trực tiếp."
+ },
+ "osore-ga-aru": {
+  "t": "おそれがある・かねない",
+  "x": "\"V-るおそれがある\" cảnh báo khả năng có kết quả xấu: \"台風で被害が出るおそれがあります\" (Có nguy cơ thiệt hại do bão). \"V-stem かねない\" cũng cảnh báo: \"このままでは事故が起きかねない\" (Cứ thế này có thể xảy ra tai nạn). Chỉ dùng cho điều xấu."
+ },
+ "kaneru-gatai": {
+  "t": "かねる・がたい: khó mà",
+  "x": "\"V-stem かねる\" từ chối một cách lịch sự: \"その意見には賛成しかねます\" (Tôi khó có thể tán thành ý kiến đó). \"V-stem がたい\" nói điều gì khó làm về mặt tình cảm: \"信じがたい話\" (câu chuyện khó tin). Đừng nhầm かねる với かねない nghĩa là 'rất có thể'."
+ },
+ "zaru-wo-enai": {
+  "t": "ざるを得ない: đành phải",
+  "x": "\"V-ざるを得ない\" nghĩa là không thể không làm, trái với ý muốn: \"会社の命令なので、行かざるを得ません\" (Là lệnh của công ty nên tôi đành phải đi). Dùng thân từ ない với ざる; する thành せざる."
+ },
+ "nai-wake-ni-wa": {
+  "t": "ないわけにはいかない",
+  "x": "\"V-ないわけにはいかない\" nghĩa là không thể tránh làm vì nghĩa vụ hay hoàn cảnh: \"今日は出席しないわけにはいきません\" (Hôm nay tôi không thể không tham dự). Dạng đối lập \"V-るわけにはいかない\" nghĩa là không thể làm."
+ },
+ "zu-ni-wa-irarenai": {
+  "t": "ないではいられない・ずにはいられない",
+  "x": "\"V-ないではいられない\" và \"V-ずにはいられない\" nghĩa là không thể không làm vì cảm xúc mạnh: \"その話を聞いて、笑わずにはいられませんでした\" (Nghe câu chuyện đó, tôi không thể không cười). する thành せずには."
+ },
+ "te-tamaranai": {
+  "t": "てたまらない・てしかたがない",
+  "x": "\"V-て/Aくてたまらない\" nói cảm giác hay cảm xúc không chịu nổi: \"眠くてたまりません\" (Tôi buồn ngủ không chịu nổi). てしかたがない cũng tương tự: \"心配でしかたがない\". Chủ yếu dùng cho cảm giác của chính người nói."
+ },
+ "tagaru-garu": {
+  "t": "たがる・がる: mong muốn của ngôi thứ ba",
+  "x": "\"たい\" không thể diễn tả trực tiếp mong muốn của người khác. Với ngôi thứ ba dùng \"V-たがる\": \"子どもは新しいおもちゃを欲しがっています\" (Đứa trẻ muốn món đồ chơi mới). Với cảm giác dùng \"A-がる\": \"寒がる\" (thấy lạnh). Ngôi thứ nhất dùng たい."
+ },
+ "bekarazu": {
+  "t": "べからず・てはならない: cấm đoán trong văn viết",
+  "x": "\"V-るべからず\" và \"V-てはならない\" là lời cấm trong văn viết, trên biển báo và quy định: \"芝生に入るべからず\" (Cấm vào bãi cỏ). \"ここでたばこを吸ってはならない\". Cứng hơn ～てはいけません. する dùng するべからず."
+ },
+ "moraemasenka": {
+  "t": "てもらえませんか・ていただけませんか",
+  "x": "\"V-てもらえませんか\" hỏi lịch sự xem ai đó có thể làm gì cho mình không. \"V-ていただけませんか\" lịch sự hơn: \"資料を送っていただけませんか\" (Anh có thể gửi tài liệu cho tôi được không?). Dạng câu hỏi phủ định nhẹ nhàng hơn ください."
+ },
+ "moshi-ba-tara": {
+  "t": "もし〜たら・ば・なら",
+  "x": "\"もし\" đánh dấu giả định và đi cùng たら, ば hoặc なら: \"もし宝くじに当たったら、世界旅行をします\" (Nếu trúng số, tôi sẽ đi du lịch vòng quanh thế giới). たら rộng nhất; ば hợp với điều kiện chung; なら nêu một chủ đề."
+ },
+ "to-sureba": {
+  "t": "とすれば・としたら・とすると",
+  "x": "\"A とすれば/としたら/とすると B\" nghĩa là 'nếu giả sử A thì B': \"行くとしたら、いつがいいですか\" (Nếu đi thì khi nào là tốt?). Nói về giả định chưa thành sự thật; B là suy nghĩ hay câu hỏi, không phải kết quả."
+ },
+ "ta-toshite-mo": {
+  "t": "たとえ〜ても・としても: dù cho",
+  "x": "\"たとえ V-ても/V-たとしても\" nghĩa là dù trong trường hợp đã cho, kết quả vẫn không đổi: \"たとえ失敗しても、後悔しません\" (Dù có thất bại, tôi cũng không hối hận). たとえ thường được thêm vào để nhấn mạnh."
+ },
+ "nai-kagiri": {
+  "t": "ないかぎり・かぎり",
+  "x": "\"V-ないかぎり B\" nghĩa là 'trừ khi A xảy ra, B vẫn tiếp tục': \"雨が降らないかぎり、試合は行われます\" (Trừ khi trời mưa, trận đấu vẫn diễn ra). \"V-るかぎり\" nghĩa là 'chừng nào còn': \"生きているかぎり、忘れません\" (Chừng nào còn sống, tôi sẽ không quên)."
+ },
+ "nara-no": {
+  "t": "なら〜のに: trái với thực tế",
+  "x": "\"A なら/ば B のに\" tiếc nuối điều không có thật: \"お金があれば、買えるのに\" (Nếu có tiền thì tôi mua được rồi). Tiếc nuối về quá khứ dùng たら〜のに hoặc ば〜のに với dạng quá khứ: \"早く起きていれば、間に合ったのに\"."
+ },
+ "sae-ba": {
+  "t": "さえ〜ば: chỉ cần",
+  "x": "\"N さえ V-ば\" nghĩa là chỉ một điều kiện cũng đủ: \"時間さえあれば、行きたいです\" (Chỉ cần có thời gian, tôi muốn đi). Với động từ: \"V-stem さえすれば\". Diễn đạt điều kiện tối thiểu."
+ },
+ "dewa-nai-ka": {
+  "t": "ではないか・じゃないか",
+  "x": "\"じゃないか\" dùng để bộc lộ cảm xúc, xác nhận hay rủ rê. Giọng đi xuống thể hiện sự ngạc nhiên: \"これは便利じゃないか\" (Cái này tiện quá còn gì!). V-よう＋じゃないか là lời rủ: \"行こうじゃないか\" (Đi nào!). Mang sắc thái nam tính, thân mật."
+ },
+ "yoo-da-hearsay": {
+  "t": "ということだ・とのことだ",
+  "x": "\"ということだ/とのことだ\" truyền đạt tin nghe được, trang trọng hơn そうだ: \"会議は中止になるということです\" (Nghe nói cuộc họp sẽ bị hủy). とのことだ nhấn mạnh thông điệp trực tiếp. Dùng cho điều nghe từ một nguồn."
+ },
+ "mono-da": {
+  "t": "ものだ・ものではない",
+  "x": "\"V-たものだ\" nhớ lại thói quen xưa với nỗi hoài niệm: \"子どものころは、よく川で遊んだものだ\" (Hồi nhỏ tôi thường chơi ở sông). \"V-るものだ\" nêu chân lý chung: \"人は変わるものだ\". \"V-るものではない\" nghĩa là không nên làm."
+ },
+ "no-dewa-nai-ka": {
+  "t": "んじゃない・のではないか",
+  "x": "\"のではないか\" nhẹ nhàng nêu nghi ngờ hay ý kiến: \"それは間違いではないでしょうか\" (Đó có phải là nhầm lẫn không ạ?). Thân mật: \"んじゃない?\" \"〜のではないかと思う\" là cách nêu quan điểm mềm mỏng hơn. Tránh khẳng định dứt khoát."
+ },
+ "ka-na-kana": {
+  "t": "かな・かしら・だろうか",
+  "x": "\"かな\" (thân mật), \"かしら\" (nhẹ nhàng, thường là nữ) và \"だろうか\" (văn viết) dùng để tự hỏi thành tiếng: \"明日は晴れるかな\" (Không biết mai trời có nắng không nhỉ). Đây không phải câu hỏi dành cho người nghe; dùng ですか cho việc đó."
+ },
+ "kanji-reading": {
+  "t": "Âm On và âm Kun",
+  "x": "Hầu hết chữ Hán có âm On (gốc Hán, dùng trong từ ghép) và âm Kun (thuần Nhật, dùng riêng lẻ). \"山の上に、山頂があります\" (Trên núi có đỉnh). 山 đọc là やま khi đứng một mình nhưng là さん trong từ ghép như 山頂. Hãy học từ, không chỉ học chữ."
+ },
+ "jukugo-structure": {
+  "t": "Cấu trúc từ ghép Hán tự",
+  "x": "Từ ghép hai chữ Hán được tạo theo các mẫu: nghĩa tương tự (生産 sản xuất), đối nghĩa (大小), bổ nghĩa + danh từ (高山), động từ + tân ngữ (読書). \"経済が発展しています\" (Kinh tế đang phát triển). Nhận ra mẫu giúp đoán nghĩa từ mới."
+ },
+ "keiyoushi-sa-mi": {
+  "t": "〜さ・〜み: danh từ hóa tính từ",
+  "x": "Thêm \"さ\" vào thân tính từ để tạo danh từ chỉ mức độ: \"この橋の長さは百メートルです\" (Chiều dài cây cầu này là 100 mét). \"み\" chỉ chất lượng cảm nhận được: \"甘み\", \"悲しみ\". さ dùng được rộng rãi; み chỉ giới hạn ở một số từ."
+ },
+ "mei-kanji-prefix": {
+  "t": "Tiền tố 不・無・非・未",
+  "x": "Các tiền tố này phủ định danh từ: 不 (不便 bất tiện), 無 (無料 miễn phí), 非 (非常識 trái lẽ thường), 未 (未成年 vị thành niên). \"不便な所に住んでいます\" (Tôi sống ở nơi bất tiện). Mỗi tiền tố đi với những từ nhất định; hãy học như cụm cố định."
+ },
+ "katakana-gairaigo": {
+  "t": "Từ mượn và từ viết tắt",
+  "x": "Katakana dùng để viết từ mượn và dạng rút gọn: スマートフォン→スマホ, パーソナルコンピューター→パソコン. \"スマホでアプリを使います\" (Tôi dùng ứng dụng trên điện thoại thông minh). Cách phát âm có thể khác tiếng Anh, nên hãy học từng từ."
+ },
+ "numbers-writing": {
+  "t": "Chữ số Hán và số lớn",
+  "x": "Tiếng Nhật đếm số lớn theo đơn vị 万 (mười nghìn), 億 (một trăm triệu): 三千二百万 = 32.000.000. \"売り上げは三千二百万円でした\" (Doanh thu là 32 triệu yên). Nhóm theo bốn chữ số, không phải ba."
+ },
+ "passive-written": {
+  "t": "Thể bị động trong văn tin tức",
+  "x": "Văn tin tức ưa dùng thể bị động để tập trung vào sự việc: \"新しい法律が発表されました\" (Một đạo luật mới đã được công bố). Chủ thể hành động thường bị lược bỏ. Dùng V-あれる／られる cho động từ thường và される cho động từ する. Nếu nêu người làm thì đi với に."
+ },
+ "nominal-style": {
+  "t": "Văn phong danh từ hóa trong văn viết",
+  "x": "Thông báo trang trọng nén động từ thành danh từ: \"会議の開催は来週の予定です\" (Cuộc họp dự kiến tổ chức vào tuần sau). Thay vì 会議を開きます dùng 会議の開催. Các kết thúc điển hình là 予定です, を実施, の見込み. Nghe khách quan."
+ },
+ "da-dearu": {
+  "t": "Văn phong だ・である trong văn viết",
+  "x": "Tiểu luận và báo cáo dùng thể thường \"だ・である\" thay cho です・ます: \"これは重要な問題である\" (Đây là một vấn đề quan trọng). Không trộn với です・ます trong cùng một văn bản. Phủ định: ではない, quá khứ: であった."
+ },
+ "hedges-softeners": {
+  "t": "Từ làm mềm và rào đón",
+  "x": "Từ rào đón làm câu nói nhẹ đi và tránh khẳng định cứng: \"それはちょっと難しいですね\" (Cái đó hơi khó, e rằng vậy). ちょっと, なかなか, ～かもしれません, ～ではないでしょうか đều làm giảm sức nặng. Từ chối thẳng như 無理です nghe gay gắt."
+ },
+ "opinion-phrases": {
+  "t": "Nêu ý kiến",
+  "x": "Mở đầu quan điểm bằng các cụm cố định: \"私の考えでは、この計画は無理だと思います\" (Theo tôi, kế hoạch này không khả thi). Các cụm khác: ～と思います, ～ではないでしょうか, ～と考えられます. Thêm lý do phía sau. Làm mềm bằng と思います."
+ },
+ "shidai-depends": {
+  "t": "次第だ・によって決まる",
+  "x": "\"N 次第だ\" nghĩa là 'tùy thuộc vào N': \"成功するかどうかは、努力次第です\" (Có thành công hay không tùy vào nỗ lực). \"N によって決まる\" là dạng động từ: \"料金は時間によって決まる\". \"V-stem 次第\" là một cách dùng khác: 'ngay khi'."
+ },
+ "ni-oujite": {
+  "t": "に応じて・に従って",
+  "x": "\"N に応じて\" nghĩa là 'phù hợp với N': \"収入に応じて、税金が決まります\" (Thuế được quyết định theo thu nhập). \"N に従って\" nghĩa là 'làm theo quy tắc hay chỉ dẫn': \"規則に従って、行動してください\". Cái đầu là điều chỉnh theo, cái sau là tuân theo."
  }
 }

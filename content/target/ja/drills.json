@@ -6545,6 +6545,2666 @@
     ],
     "en": "He is my brother's son, in other words, my nephew."
    }
+  ],
+  "sonkei-forms": [
+   {
+    "s": "先生が本を___。",
+    "a": "お読みになりました",
+    "o": [
+     "拝読しました",
+     "お読みになりました",
+     "お読みしました",
+     "読みいたしました"
+    ],
+    "en": "The teacher read the book."
+   },
+   {
+    "s": "お客様が「いいですね」と___。",
+    "a": "おっしゃいました",
+    "o": [
+     "申しました",
+     "申し上げました",
+     "おっしゃいました",
+     "言いいたしました"
+    ],
+    "en": "The customer said, \"That's nice.\""
+   },
+   {
+    "s": "部長は明日大阪へ___。",
+    "a": "いらっしゃいます",
+    "o": [
+     "まいります",
+     "伺います",
+     "いらっしゃいます",
+     "拝見します"
+    ],
+    "en": "The manager will go to Osaka tomorrow."
+   }
+  ],
+  "kenjou-forms": [
+   {
+    "s": "先生のお宅へ___。",
+    "a": "伺います",
+    "o": [
+     "いらっしゃいます",
+     "おいでになります",
+     "お越しになります",
+     "伺います"
+    ],
+    "en": "I will visit the teacher's house."
+   },
+   {
+    "s": "私が荷物をお持ち___。",
+    "a": "します",
+    "o": [
+     "になります",
+     "ください",
+     "します",
+     "なさいます"
+    ],
+    "en": "I will carry your luggage."
+   },
+   {
+    "s": "私は田中と___。",
+    "a": "申します",
+    "o": [
+     "申します",
+     "おっしゃいます",
+     "言われます",
+     "お言いになります"
+    ],
+    "en": "My name is Tanaka."
+   }
+  ],
+  "teineigo-gozaimasu": [
+   {
+    "s": "こちらが会議室で___。",
+    "a": "ございます",
+    "o": [
+     "まいります",
+     "申します",
+     "ございます",
+     "おります"
+    ],
+    "en": "This is the meeting room."
+   },
+   {
+    "s": "おはよう___。",
+    "a": "ございます",
+    "o": [
+     "いたします",
+     "申します",
+     "まいります",
+     "ございます"
+    ],
+    "en": "Good morning."
+   },
+   {
+    "s": "こちらの商品は在庫が___。",
+    "a": "ございません",
+    "o": [
+     "ございません",
+     "いらっしゃいません",
+     "くださいません",
+     "あげません"
+    ],
+    "en": "We do not have this item in stock."
+   }
+  ],
+  "o-te-kudasai": [
+   {
+    "s": "どうぞお___ください。",
+    "a": "座り",
+    "o": [
+     "座る",
+     "座って",
+     "座り",
+     "座った"
+    ],
+    "en": "Please have a seat."
+   },
+   {
+    "s": "こちらの書類を___ください。",
+    "a": "ご確認",
+    "o": [
+     "ご確認して",
+     "確認して",
+     "ご確認",
+     "ご確認の"
+    ],
+    "en": "Please check these documents."
+   },
+   {
+    "s": "こちらにお名前をお書き___。",
+    "a": "ください",
+    "o": [
+     "ください",
+     "くれ",
+     "あげ",
+     "やる"
+    ],
+    "en": "Please write your name here."
+   }
+  ],
+  "sasete-itadaku": [
+   {
+    "s": "本日は私が司会を___。",
+    "a": "務めさせていただきます",
+    "o": [
+     "務めさせてあげます",
+     "務めさせていただきます",
+     "務めさせてくださいます",
+     "務めさせてやります"
+    ],
+    "en": "I will serve as the host today."
+   },
+   {
+    "s": "体調が悪いので、明日は休ませて___。",
+    "a": "いただきます",
+    "o": [
+     "いただきます",
+     "やります",
+     "さしあげます",
+     "あげます"
+    ],
+    "en": "I am unwell, so please let me take tomorrow off."
+   },
+   {
+    "s": "資料を拝見___。",
+    "a": "させていただきます",
+    "o": [
+     "していらっしゃいます",
+     "されていただきます",
+     "させていただきます",
+     "させてくださいます"
+    ],
+    "en": "I will look at the documents."
+   }
+  ],
+  "itadaku-kudasaru": [
+   {
+    "s": "先生が私に本を___。",
+    "a": "くださいました",
+    "o": [
+     "くださいました",
+     "いただきました",
+     "さしあげました",
+     "あげました"
+    ],
+    "en": "The teacher gave me a book."
+   },
+   {
+    "s": "私は先生に辞書を___。",
+    "a": "いただきました",
+    "o": [
+     "くださいました",
+     "いただきました",
+     "くれました",
+     "やりました"
+    ],
+    "en": "I received a dictionary from the teacher."
+   },
+   {
+    "s": "社長が来週の会議に出席して___。",
+    "a": "くださいます",
+    "o": [
+     "いただきます",
+     "くださいます",
+     "さしあげます",
+     "あげます"
+    ],
+    "en": "The president will kindly attend next week's meeting."
+   }
+  ],
+  "business-greetings": [
+   {
+    "s": "いつもお世話に___おります。",
+    "a": "なって",
+    "o": [
+     "して",
+     "なって",
+     "あげて",
+     "くれて"
+    ],
+    "en": "Thank you for your continued support."
+   },
+   {
+    "s": "先日は大変お世話に___ました。",
+    "a": "なり",
+    "o": [
+     "なり",
+     "し",
+     "くれ",
+     "やり"
+    ],
+    "en": "Thank you very much for your help the other day."
+   },
+   {
+    "s": "どうぞよろしくお___いたします。",
+    "a": "願い",
+    "o": [
+     "願う",
+     "頼う",
+     "願れ",
+     "願い"
+    ],
+    "en": "Thank you in advance for your kind help."
+   }
+  ],
+  "keigo-email": [
+   {
+    "s": "ご確認のほど、よろしくお願い___。",
+    "a": "いたします",
+    "o": [
+     "いらっしゃいます",
+     "おっしゃいます",
+     "いたします",
+     "くださいます"
+    ],
+    "en": "I would be grateful if you could check it."
+   },
+   {
+    "s": "貴社ますますご繁栄のこととお慶び___。",
+    "a": "申し上げます",
+    "o": [
+     "申し上げます",
+     "なさいます",
+     "おっしゃいます",
+     "くださいます"
+    ],
+    "en": "We are delighted to hear of your company's growing success."
+   },
+   {
+    "s": "本日の打ち合わせの件で、ご連絡を___。",
+    "a": "差し上げました",
+    "o": [
+     "くださいました",
+     "なさいました",
+     "差し上げました",
+     "召し上がりました"
+    ],
+    "en": "I am writing to you about today's meeting."
+   }
+  ],
+  "ni-oite": [
+   {
+    "s": "会議は東京___行われます。",
+    "a": "において",
+    "o": [
+     "において",
+     "にとって",
+     "に対して",
+     "に関して"
+    ],
+    "en": "The meeting is held in Tokyo."
+   },
+   {
+    "s": "医学の分野___、彼女は有名です。",
+    "a": "において",
+    "o": [
+     "において",
+     "にとって",
+     "に対して",
+     "にしたがって"
+    ],
+    "en": "In the field of medicine, she is famous."
+   },
+   {
+    "s": "現代社会___は、情報が大切です。",
+    "a": "においては",
+    "o": [
+     "にわたっては",
+     "においては",
+     "につれては",
+     "にしたがっては"
+    ],
+    "en": "In modern society, information is important."
+   }
+  ],
+  "ni-kansuru-modifier": [
+   {
+    "s": "環境問題___調査が行われました。",
+    "a": "に関する",
+    "o": [
+     "に関すると",
+     "に関しの",
+     "に関せず",
+     "に関する"
+    ],
+    "en": "A survey on environmental problems was carried out."
+   },
+   {
+    "s": "日本の歴史___本を読みました。",
+    "a": "についての",
+    "o": [
+     "についてな",
+     "についてを",
+     "にとっての",
+     "についての"
+    ],
+    "en": "I read a book about Japanese history."
+   },
+   {
+    "s": "教育___ニュースが多いです。",
+    "a": "に関する",
+    "o": [
+     "に関すれば",
+     "に関しない",
+     "に関する",
+     "に関せば"
+    ],
+    "en": "There is a lot of news about education."
+   }
+  ],
+  "ni-yoru-to": [
+   {
+    "s": "天気予報___、明日は雪が降るそうです。",
+    "a": "によると",
+    "o": [
+     "にとって",
+     "に対して",
+     "にしたがって",
+     "によると"
+    ],
+    "en": "According to the forecast, it will snow tomorrow."
+   },
+   {
+    "s": "友達の話___、その店は閉まったらしいです。",
+    "a": "によれば",
+    "o": [
+     "にとって",
+     "に応じて",
+     "について",
+     "によれば"
+    ],
+    "en": "According to my friend, the shop has closed."
+   },
+   {
+    "s": "先生の説明___、試験は来週だということです。",
+    "a": "によると",
+    "o": [
+     "に対すると",
+     "によると",
+     "にかけると",
+     "にしては"
+    ],
+    "en": "According to the teacher, the exam is next week."
+   }
+  ],
+  "ni-taishite-b2": [
+   {
+    "s": "先生___、そんな言い方は失礼です。",
+    "a": "に対して",
+    "o": [
+     "に関して",
+     "によって",
+     "に対して",
+     "にわたって"
+    ],
+    "en": "That way of speaking to a teacher is rude."
+   },
+   {
+    "s": "環境問題___関心が高まっています。",
+    "a": "に対する",
+    "o": [
+     "に対する",
+     "に対しの",
+     "に対しな",
+     "に対すると"
+    ],
+    "en": "Interest in environmental problems is growing."
+   },
+   {
+    "s": "兄は社交的な___、弟は内気だ。",
+    "a": "のに対して",
+    "o": [
+     "にもかかわらず",
+     "のに対して",
+     "にとって",
+     "にしたがって"
+    ],
+    "en": "My older brother is sociable, whereas my younger brother is shy."
+   }
+  ],
+  "ni-shitagatte": [
+   {
+    "s": "年を___につれて、体力が落ちます。",
+    "a": "とる",
+    "o": [
+     "とる",
+     "とった",
+     "とって",
+     "とれ"
+    ],
+    "en": "As one ages, strength declines."
+   },
+   {
+    "s": "町が発展する___、人口が増えました。",
+    "a": "にしたがって",
+    "o": [
+     "にもかかわらず",
+     "にとって",
+     "に対して",
+     "にしたがって"
+    ],
+    "en": "As the town developed, the population grew."
+   },
+   {
+    "s": "夜が更ける___、寒くなってきました。",
+    "a": "につれて",
+    "o": [
+     "にとって",
+     "にもかかわらず",
+     "において",
+     "につれて"
+    ],
+    "en": "As the night deepens, it has become cold."
+   }
+  ],
+  "ni-totte": [
+   {
+    "s": "私___、家族は一番大切です。",
+    "a": "にとって",
+    "o": [
+     "に対して",
+     "にとって",
+     "によって",
+     "にしたがって"
+    ],
+    "en": "For me, family is the most important."
+   },
+   {
+    "s": "子ども___、この本は難しすぎます。",
+    "a": "にとって",
+    "o": [
+     "にかけて",
+     "につれて",
+     "において",
+     "にとって"
+    ],
+    "en": "For a child, this book is too hard."
+   },
+   {
+    "s": "日本語の学習者___、漢字は大変です。",
+    "a": "にとって",
+    "o": [
+     "にわたって",
+     "にしたがって",
+     "にとって",
+     "に応じて"
+    ],
+    "en": "For learners of Japanese, kanji are hard."
+   }
+  ],
+  "to-shite-wa": [
+   {
+    "s": "彼は外国人___、日本語が上手です。",
+    "a": "にしては",
+    "o": [
+     "に対して",
+     "によって",
+     "にしては",
+     "にわたって"
+    ],
+    "en": "He speaks good Japanese for a foreigner."
+   },
+   {
+    "s": "私___は、この案に反対です。",
+    "a": "として",
+    "o": [
+     "をして",
+     "として",
+     "のして",
+     "でして"
+    ],
+    "en": "As for me, I am against this plan."
+   },
+   {
+    "s": "この値段___、味がいいですね。",
+    "a": "にしては",
+    "o": [
+     "にしては",
+     "に対して",
+     "によって",
+     "にわたって"
+    ],
+    "en": "The taste is good for this price."
+   }
+  ],
+  "wo-chuushin-ni": [
+   {
+    "s": "駅___中心に、店が集まっています。",
+    "a": "を",
+    "o": [
+     "が",
+     "を",
+     "に",
+     "も"
+    ],
+    "en": "Shops are gathered around the station."
+   },
+   {
+    "s": "このイベントは若者を___にした企画です。",
+    "a": "中心",
+    "o": [
+     "中心と",
+     "中心で",
+     "中心",
+     "中心の"
+    ],
+    "en": "This event is planned with young people at its center."
+   },
+   {
+    "s": "台風は関東___、大きな被害を出しました。",
+    "a": "を中心に",
+    "o": [
+     "が中心に",
+     "を中心で",
+     "を中心が",
+     "を中心に"
+    ],
+    "en": "The typhoon did great damage mainly in Kanto."
+   }
+  ],
+  "wo-hajime": [
+   {
+    "s": "社長___はじめ、全員が出席しました。",
+    "a": "を",
+    "o": [
+     "が",
+     "を",
+     "に",
+     "で"
+    ],
+    "en": "Everyone attended, starting with the president."
+   },
+   {
+    "s": "東京をはじめ、大都市は人が___。",
+    "a": "多いです",
+    "o": [
+     "少ないです",
+     "いません",
+     "ありません",
+     "多いです"
+    ],
+    "en": "In big cities, starting with Tokyo, there are many people."
+   },
+   {
+    "s": "この店では、コーヒー___はじめ、紅茶も人気です。",
+    "a": "を",
+    "o": [
+     "が",
+     "は",
+     "に",
+     "を"
+    ],
+    "en": "In this shop, tea is popular too, starting with coffee."
+   }
+  ],
+  "ni-kakete-mo": [
+   {
+    "s": "三日間___、会議が開かれました。",
+    "a": "にわたって",
+    "o": [
+     "にかけては",
+     "にしては",
+     "にとって",
+     "にわたって"
+    ],
+    "en": "The meeting was held over three days."
+   },
+   {
+    "s": "走る___は、彼にかなう人はいません。",
+    "a": "ことにかけて",
+    "o": [
+     "ことにわたって",
+     "ことにとって",
+     "ことにしては",
+     "ことにかけて"
+    ],
+    "en": "When it comes to running, nobody can match him."
+   },
+   {
+    "s": "その川は市の全体___流れています。",
+    "a": "にわたって",
+    "o": [
+     "にかけては",
+     "にわたって",
+     "にとっては",
+     "に対しては"
+    ],
+    "en": "The river flows across the whole city."
+   }
+  ],
+  "bakari-ka": [
+   {
+    "s": "彼は英語___、中国語も話せます。",
+    "a": "ばかりか",
+    "o": [
+     "ばかりに",
+     "ところで",
+     "ばかりか",
+     "くせに"
+    ],
+    "en": "He can speak not only English but also Chinese."
+   },
+   {
+    "s": "この薬は高い___、効き目もありません。",
+    "a": "ばかりか",
+    "o": [
+     "ところで",
+     "ばかりか",
+     "ように",
+     "たびに"
+    ],
+    "en": "This medicine is expensive and, what is more, does not work."
+   },
+   {
+    "s": "雨が降った___、風も強くなりました。",
+    "a": "ばかりか",
+    "o": [
+     "ばかりも",
+     "ばかりを",
+     "ばかりか",
+     "ばかりの"
+    ],
+    "en": "Not only did it rain, but the wind also grew strong."
+   }
+  ],
+  "ue-ni": [
+   {
+    "s": "この店は安い___、おいしいです。",
+    "a": "うえに",
+    "o": [
+     "うえで",
+     "ものの",
+     "くせに",
+     "うえに"
+    ],
+    "en": "This shop is cheap, and delicious too."
+   },
+   {
+    "s": "彼は頭がいい___、性格もいいです。",
+    "a": "うえに",
+    "o": [
+     "うえで",
+     "ものの",
+     "くせに",
+     "うえに"
+    ],
+    "en": "He is smart and has a good personality too."
+   },
+   {
+    "s": "今日は雨が降っている___、風も強いです。",
+    "a": "うえに",
+    "o": [
+     "うえで",
+     "ところで",
+     "うえに",
+     "ものの"
+    ],
+    "en": "It is raining today, and also windy."
+   }
+  ],
+  "ue-de": [
+   {
+    "s": "契約する___、注意が必要です。",
+    "a": "うえで",
+    "o": [
+     "うえに",
+     "くせに",
+     "うえで",
+     "ものの"
+    ],
+    "en": "Care is needed when signing a contract."
+   },
+   {
+    "s": "よく考えた___、返事をします。",
+    "a": "うえで",
+    "o": [
+     "うえで",
+     "うえに",
+     "くせに",
+     "ばかりに"
+    ],
+    "en": "I will answer after thinking it over carefully."
+   },
+   {
+    "s": "日本で生活する___、日本語は大切です。",
+    "a": "うえで",
+    "o": [
+     "うえに",
+     "ばかりか",
+     "うえで",
+     "ところが"
+    ],
+    "en": "Japanese is important for living in Japan."
+   }
+  ],
+  "hanmen": [
+   {
+    "s": "この町は便利な___、家賃が高いです。",
+    "a": "反面",
+    "o": [
+     "反面",
+     "ばかり",
+     "ごと",
+     "きり"
+    ],
+    "en": "This town is convenient, but the rent is high."
+   },
+   {
+    "s": "この仕事は楽しい___、大変でもあります。",
+    "a": "反面",
+    "o": [
+     "ばかり",
+     "ごと",
+     "きり",
+     "反面"
+    ],
+    "en": "This job is fun, but also hard."
+   },
+   {
+    "s": "インターネットは便利な反面、個人情報が___。",
+    "a": "漏れやすいです",
+    "o": [
+     "漏れやすいです",
+     "漏れません",
+     "漏れたくないです",
+     "漏れられます"
+    ],
+    "en": "The internet is convenient, but personal information leaks easily."
+   }
+  ],
+  "kawari-ni": [
+   {
+    "s": "肉の___、豆腐を使います。",
+    "a": "かわりに",
+    "o": [
+     "かわりに",
+     "ために",
+     "うえに",
+     "くせに"
+    ],
+    "en": "I use tofu instead of meat."
+   },
+   {
+    "s": "手伝ってもらう___、昼ご飯をおごります。",
+    "a": "かわりに",
+    "o": [
+     "ように",
+     "かわりに",
+     "くせに",
+     "ばかりに"
+    ],
+    "en": "In return for your help, I will treat you to lunch."
+   },
+   {
+    "s": "母のかわりに、私が学校へ___。",
+    "a": "行きました",
+    "o": [
+     "行きたがりました",
+     "行きました",
+     "行かれました",
+     "行かせられました"
+    ],
+    "en": "I went to school in place of my mother."
+   }
+  ],
+  "nimo-kakawarazu": [
+   {
+    "s": "雨___、大勢の人が集まりました。",
+    "a": "にもかかわらず",
+    "o": [
+     "のおかげで",
+     "にもかかわらず",
+     "のせいで",
+     "によって"
+    ],
+    "en": "Despite the rain, many people gathered."
+   },
+   {
+    "s": "忙しい___、手伝ってくれました。",
+    "a": "にもかかわらず",
+    "o": [
+     "おかげで",
+     "せいで",
+     "にもかかわらず",
+     "ために"
+    ],
+    "en": "Despite being busy, he helped me."
+   },
+   {
+    "s": "彼は病気___、会議に出席しました。",
+    "a": "にもかかわらず",
+    "o": [
+     "にもかかわらず",
+     "のおかげで",
+     "のせいで",
+     "によって"
+    ],
+    "en": "Despite being ill, he attended the meeting."
+   }
+  ],
+  "kuse-ni": [
+   {
+    "s": "知っている___、教えてくれません。",
+    "a": "くせに",
+    "o": [
+     "うえで",
+     "ところで",
+     "ほど",
+     "くせに"
+    ],
+    "en": "He knows it, yet he won't tell me."
+   },
+   {
+    "s": "子どもの___、大人のような話し方をします。",
+    "a": "くせに",
+    "o": [
+     "うえで",
+     "くせに",
+     "ばかりに",
+     "ところで"
+    ],
+    "en": "Though a child, he talks like an adult."
+   },
+   {
+    "s": "お金がある___、いつもけちです。",
+    "a": "くせに",
+    "o": [
+     "くせに",
+     "うえで",
+     "おかげで",
+     "ために"
+    ],
+    "en": "Although he has money, he is always stingy."
+   }
+  ],
+  "monono": [
+   {
+    "s": "頭では分かっている___、行動できません。",
+    "a": "ものの",
+    "o": [
+     "うえで",
+     "ほど",
+     "ように",
+     "ものの"
+    ],
+    "en": "I understand it in my head, but I cannot act."
+   },
+   {
+    "s": "買った___、まだ一度も使っていません。",
+    "a": "ものの",
+    "o": [
+     "おかげで",
+     "ものの",
+     "うえで",
+     "ように"
+    ],
+    "en": "I bought it, but I have not used it even once."
+   },
+   {
+    "s": "春と___、まだ寒い日が続きます。",
+    "a": "はいえ",
+    "o": [
+     "へいえ",
+     "がいえ",
+     "はいえ",
+     "もいえ"
+    ],
+    "en": "Though it is spring, cold days continue."
+   }
+  ],
+  "nagara-mo": [
+   {
+    "s": "貧しい___、幸せに暮らしました。",
+    "a": "ながらも",
+    "o": [
+     "ながらに",
+     "ながらも",
+     "ほどに",
+     "おかげで"
+    ],
+    "en": "They lived happily, though poor."
+   },
+   {
+    "s": "彼は失敗を知り___、認めようとしません。",
+    "a": "ながらも",
+    "o": [
+     "ながらに",
+     "たがらも",
+     "ながらも",
+     "ながれも"
+    ],
+    "en": "Though he knows his failure, he will not admit it."
+   },
+   {
+    "s": "狭いながらも、楽しい___です。",
+    "a": "わが家",
+    "o": [
+     "わが家に",
+     "わが家",
+     "わが家は",
+     "わが家を"
+    ],
+    "en": "Though small, it is a happy home of ours."
+   }
+  ],
+  "tokoro-ga": [
+   {
+    "s": "早く着きました。___、店は閉まっていました。",
+    "a": "ところが",
+    "o": [
+     "ところが",
+     "そこで",
+     "したがって",
+     "たとえば"
+    ],
+    "en": "I arrived early. But the shop was closed."
+   },
+   {
+    "s": "行ってみた。___、誰もいなかった。",
+    "a": "ところが",
+    "o": [
+     "それで",
+     "ところが",
+     "だから",
+     "したがって"
+    ],
+    "en": "I went to look. But nobody was there."
+   },
+   {
+    "s": "天気予報は晴れでした。___、午後から雨が降りました。",
+    "a": "ところが",
+    "o": [
+     "それで",
+     "ところが",
+     "だから",
+     "つまり"
+    ],
+    "en": "The forecast said sunny. But it rained from the afternoon."
+   }
+  ],
+  "dake-atte": [
+   {
+    "s": "専門家___、詳しいですね。",
+    "a": "だけあって",
+    "o": [
+     "くせに",
+     "にもかかわらず",
+     "ばかりに",
+     "だけあって"
+    ],
+    "en": "As expected of an expert, you know a lot."
+   },
+   {
+    "s": "努力した___、結果が出ました。",
+    "a": "だけあって",
+    "o": [
+     "くせに",
+     "だけあって",
+     "ものの",
+     "にもかかわらず"
+    ],
+    "en": "It paid off, as expected of all the effort."
+   },
+   {
+    "s": "老舗の___、味が違います。",
+    "a": "だけあって",
+    "o": [
+     "くせに",
+     "だけあって",
+     "ものの",
+     "ばかりに"
+    ],
+    "en": "As expected of an old shop, the taste is different."
+   }
+  ],
+  "okage-sei": [
+   {
+    "s": "薬の___、すぐ治りました。",
+    "a": "おかげで",
+    "o": [
+     "せいで",
+     "おかげで",
+     "くせに",
+     "ものの"
+    ],
+    "en": "Thanks to the medicine, I recovered soon."
+   },
+   {
+    "s": "寝坊した___、会議に遅れました。",
+    "a": "せいで",
+    "o": [
+     "せいで",
+     "おかげで",
+     "くせに",
+     "ものの"
+    ],
+    "en": "Because I overslept, I was late for the meeting."
+   },
+   {
+    "s": "友達が手伝ってくれた___、早く終わりました。",
+    "a": "おかげで",
+    "o": [
+     "せいで",
+     "くせに",
+     "おかげで",
+     "にもかかわらず"
+    ],
+    "en": "Thanks to my friend's help, it ended early."
+   }
+  ],
+  "kara-koso": [
+   {
+    "s": "努力した___、成功しました。",
+    "a": "からこそ",
+    "o": [
+     "からには",
+     "からこそ",
+     "くせに",
+     "ばかりに"
+    ],
+    "en": "It is precisely because I made an effort that I succeeded."
+   },
+   {
+    "s": "好き___、厳しく言うのです。",
+    "a": "だからこそ",
+    "o": [
+     "だけあって",
+     "のくせに",
+     "にもかかわらず",
+     "だからこそ"
+    ],
+    "en": "It is precisely because I like you that I speak sternly."
+   },
+   {
+    "s": "失敗したからこそ、多くのことを___。",
+    "a": "学べました",
+    "o": [
+     "学びません",
+     "学ばせました",
+     "学べました",
+     "学べません"
+    ],
+    "en": "It is precisely because I failed that I learned a lot."
+   }
+  ],
+  "bakari-ni": [
+   {
+    "s": "油断した___、失敗しました。",
+    "a": "ばかりに",
+    "o": [
+     "おかげで",
+     "ばかりに",
+     "くせに",
+     "だけあって"
+    ],
+    "en": "Just because I let my guard down, I failed."
+   },
+   {
+    "s": "うそをついた___、信用を失いました。",
+    "a": "ばかりに",
+    "o": [
+     "おかげで",
+     "だけあって",
+     "ばかりに",
+     "ところで"
+    ],
+    "en": "Just because I lied, I lost trust."
+   },
+   {
+    "s": "急いでいた___、財布を忘れてしまいました。",
+    "a": "ばかりに",
+    "o": [
+     "おかげで",
+     "だけあって",
+     "ばかりに",
+     "ところで"
+    ],
+    "en": "Just because I was in a hurry, I forgot my wallet."
+   }
+  ],
+  "totan": [
+   {
+    "s": "ドアを開けた___、猫が飛び出しました。",
+    "a": "とたん",
+    "o": [
+     "とたん",
+     "うちに",
+     "ばかり",
+     "あいだ"
+    ],
+    "en": "The moment I opened the door, the cat ran out."
+   },
+   {
+    "s": "彼は電車に乗った___、寝てしまいました。",
+    "a": "とたんに",
+    "o": [
+     "うちに",
+     "あいだに",
+     "とたんに",
+     "ながらに"
+    ],
+    "en": "The moment he got on the train, he fell asleep."
+   },
+   {
+    "s": "ベルが鳴る___、生徒たちは教室を出た。",
+    "a": "や否や",
+    "o": [
+     "ながらも",
+     "や否や",
+     "ばかりに",
+     "くせに"
+    ],
+    "en": "The instant the bell rang, the students left the room."
+   }
+  ],
+  "uchi-ni-b2": [
+   {
+    "s": "暗く___うちに帰りましょう。",
+    "a": "ならない",
+    "o": [
+     "ならず",
+     "ならない",
+     "ならなく",
+     "なれない"
+    ],
+    "en": "Let's go home before it gets dark."
+   },
+   {
+    "s": "食べて___うちに、眠くなりました。",
+    "a": "いる",
+    "o": [
+     "いて",
+     "いる",
+     "いれ",
+     "いろ"
+    ],
+    "en": "While I was eating, I became sleepy."
+   },
+   {
+    "s": "忘れない___、メモしておきます。",
+    "a": "うちに",
+    "o": [
+     "あいだで",
+     "ところに",
+     "うちに",
+     "ばかりに"
+    ],
+    "en": "I will take a note before I forget."
+   }
+  ],
+  "tsutsu": [
+   {
+    "s": "景気は回復し___あります。",
+    "a": "つつ",
+    "o": [
+     "ながら",
+     "つつ",
+     "たまま",
+     "ばかり"
+    ],
+    "en": "The economy is recovering."
+   },
+   {
+    "s": "地球は温暖化し___あります。",
+    "a": "つつ",
+    "o": [
+     "つつ",
+     "ながら",
+     "ばかり",
+     "たまま"
+    ],
+    "en": "The earth is getting warmer."
+   },
+   {
+    "s": "悪いと知り___、うそをついた。",
+    "a": "つつ",
+    "o": [
+     "たまま",
+     "つつ",
+     "ところ",
+     "ばかり"
+    ],
+    "en": "Knowing it was wrong, I lied."
+   }
+  ],
+  "ba-hodo": [
+   {
+    "s": "読め___読むほど、面白くなります。",
+    "a": "ば",
+    "o": [
+     "て",
+     "と",
+     "ば",
+     "たら"
+    ],
+    "en": "The more I read, the more interesting it gets."
+   },
+   {
+    "s": "安ければ安い___いいです。",
+    "a": "ほど",
+    "o": [
+     "ほど",
+     "ごと",
+     "まで",
+     "やら"
+    ],
+    "en": "The cheaper, the better."
+   },
+   {
+    "s": "練習すれば練習する___、上手になります。",
+    "a": "ほど",
+    "o": [
+     "ばかり",
+     "ので",
+     "ほど",
+     "のに"
+    ],
+    "en": "The more you practice, the better you get."
+   }
+  ],
+  "dokoro-ka": [
+   {
+    "s": "忙しくて、休む___ではありません。",
+    "a": "どころ",
+    "o": [
+     "うえ",
+     "くせ",
+     "ばかりか",
+     "どころ"
+    ],
+    "en": "I am so busy that I cannot even rest."
+   },
+   {
+    "s": "漢字___か、ひらがなも読めません。",
+    "a": "どころ",
+    "o": [
+     "どころ",
+     "ほど",
+     "あたり",
+     "くらい"
+    ],
+    "en": "He cannot read even hiragana, let alone kanji."
+   },
+   {
+    "s": "暑い___か、寒くて震えています。",
+    "a": "どころ",
+    "o": [
+     "ほど",
+     "あたり",
+     "どころ",
+     "くらい"
+    ],
+    "en": "Far from hot, I am shivering with cold."
+   }
+  ],
+  "ta-mama": [
+   {
+    "s": "電気をつけ___、寝てしまいました。",
+    "a": "たまま",
+    "o": [
+     "まま",
+     "てまま",
+     "ためま",
+     "たまま"
+    ],
+    "en": "I fell asleep with the light on."
+   },
+   {
+    "s": "靴を履いた___、部屋に入らないでください。",
+    "a": "まま",
+    "o": [
+     "ほど",
+     "まま",
+     "くらい",
+     "ごろ"
+    ],
+    "en": "Please do not enter the room with your shoes on."
+   },
+   {
+    "s": "ドアを開け___にして出かけました。",
+    "a": "っぱなし",
+    "o": [
+     "っぱなし",
+     "たっぱなし",
+     "てっぱなし",
+     "ずっぱなし"
+    ],
+    "en": "I went out leaving the door open."
+   }
+  ],
+  "tokoro-datta": [
+   {
+    "s": "もう少しで遅刻する___でした。",
+    "a": "ところ",
+    "o": [
+     "ところ",
+     "ところが",
+     "ところを",
+     "ところで"
+    ],
+    "en": "I almost was late."
+   },
+   {
+    "s": "車にひかれる___だったが、無事だった。",
+    "a": "ところ",
+    "o": [
+     "ところが",
+     "ところを",
+     "ところ",
+     "ところに"
+    ],
+    "en": "I was almost hit by a car, but was safe."
+   },
+   {
+    "s": "あやうく財布を忘れる___でした。",
+    "a": "ところ",
+    "o": [
+     "ところが",
+     "ところ",
+     "ところを",
+     "ところに"
+    ],
+    "en": "I almost forgot my wallet."
+   }
+  ],
+  "kakeru-kakeru": [
+   {
+    "s": "この本は三日で読み___。",
+    "a": "きれます",
+    "o": [
+     "かけます",
+     "だします",
+     "つづけます",
+     "きれます"
+    ],
+    "en": "I can finish reading this book in three days."
+   },
+   {
+    "s": "急に雨が降り___。",
+    "a": "だした",
+    "o": [
+     "きった",
+     "だした",
+     "つづけた",
+     "なおした"
+    ],
+    "en": "It suddenly began to rain."
+   },
+   {
+    "s": "食べ物を半分食べ___、電話に出ました。",
+    "a": "かけて",
+    "o": [
+     "きって",
+     "つづけて",
+     "なおして",
+     "かけて"
+    ],
+    "en": "I answered the phone with the food half eaten."
+   }
+  ],
+  "you-ni-iu": [
+   {
+    "s": "先生は静かにする___言いました。",
+    "a": "ように",
+    "o": [
+     "ように",
+     "ために",
+     "ことに",
+     "ものに"
+    ],
+    "en": "The teacher told us to be quiet."
+   },
+   {
+    "s": "母に早く寝る___言われました。",
+    "a": "ように",
+    "o": [
+     "ために",
+     "ばかり",
+     "ように",
+     "うちに"
+    ],
+    "en": "My mother told me to go to bed early."
+   },
+   {
+    "s": "遅れない___注意しました。",
+    "a": "ように",
+    "o": [
+     "ように",
+     "ために",
+     "ところに",
+     "うえに"
+    ],
+    "en": "I warned them not to be late."
+   }
+  ],
+  "you-ni-naru-b2": [
+   {
+    "s": "ここでは靴を脱ぐ___になっています。",
+    "a": "こと",
+    "o": [
+     "こと",
+     "ため",
+     "もの",
+     "わけ"
+    ],
+    "en": "Here, shoes must be taken off."
+   },
+   {
+    "s": "このドアは自動で開く___になっています。",
+    "a": "よう",
+    "o": [
+     "よう",
+     "こと",
+     "もの",
+     "ため"
+    ],
+    "en": "This door is designed to open automatically."
+   },
+   {
+    "s": "毎週月曜日に会議を行う___なっています。",
+    "a": "ことに",
+    "o": [
+     "ために",
+     "ものに",
+     "わけに",
+     "ことに"
+    ],
+    "en": "The meeting is scheduled for every Monday."
+   }
+  ],
+  "ni-chigainai": [
+   {
+    "s": "彼は犯人___ちがいありません。",
+    "a": "に",
+    "o": [
+     "が",
+     "に",
+     "で",
+     "も"
+    ],
+    "en": "He must be the culprit."
+   },
+   {
+    "s": "あの人は先生に___。",
+    "a": "ちがいない",
+    "o": [
+     "ちがわない",
+     "ちがえない",
+     "ちがうない",
+     "ちがいない"
+    ],
+    "en": "That person must be a teacher."
+   },
+   {
+    "s": "この雲なら、もうすぐ雨が降る___。",
+    "a": "にちがいない",
+    "o": [
+     "にちがいない",
+     "がちがいない",
+     "のちがいない",
+     "をちがいない"
+    ],
+    "en": "With these clouds, it will surely rain soon."
+   }
+  ],
+  "osore-ga-aru": [
+   {
+    "s": "台風で被害が出る___があります。",
+    "a": "おそれ",
+    "o": [
+     "はず",
+     "つもり",
+     "おそれ",
+     "わけ"
+    ],
+    "en": "There is a risk of damage from the typhoon."
+   },
+   {
+    "s": "このままでは事故が起き___。",
+    "a": "かねない",
+    "o": [
+     "かねない",
+     "かねる",
+     "がたい",
+     "かたい"
+    ],
+    "en": "At this rate an accident may happen."
+   },
+   {
+    "s": "病気が広がる___があるので、注意してください。",
+    "a": "おそれ",
+    "o": [
+     "はず",
+     "ところ",
+     "おそれ",
+     "わけ"
+    ],
+    "en": "There is a risk that the disease will spread, so be careful."
+   }
+  ],
+  "kaneru-gatai": [
+   {
+    "s": "その意見には賛成し___。",
+    "a": "かねます",
+    "o": [
+     "かねよう",
+     "かねます",
+     "かねて",
+     "かねな"
+    ],
+    "en": "I cannot agree with that opinion."
+   },
+   {
+    "s": "信じ___話ですが、本当です。",
+    "a": "がたい",
+    "o": [
+     "かたい",
+     "がたく",
+     "がたい",
+     "がたさ"
+    ],
+    "en": "It is hard to believe, but it is true."
+   },
+   {
+    "s": "その質問にはお答え___。",
+    "a": "しかねます",
+    "o": [
+     "しかねます",
+     "しかねよう",
+     "しかねて",
+     "しかなえます"
+    ],
+    "en": "I am afraid I cannot answer that question."
+   }
+  ],
+  "zaru-wo-enai": [
+   {
+    "s": "会社の命令なので、行か___を得ません。",
+    "a": "ざる",
+    "o": [
+     "ない",
+     "ざる",
+     "ず",
+     "なく"
+    ],
+    "en": "It is a company order, so I have no choice but to go."
+   },
+   {
+    "s": "雨でも、試合を続け___を得ない。",
+    "a": "ざる",
+    "o": [
+     "ない",
+     "ず",
+     "ざる",
+     "なく"
+    ],
+    "en": "Even in rain, we have no choice but to continue the game."
+   },
+   {
+    "s": "証拠がある以上、認め___を得ない。",
+    "a": "ざる",
+    "o": [
+     "ざる",
+     "ない",
+     "ず",
+     "なく"
+    ],
+    "en": "Given the evidence, I must admit it."
+   }
+  ],
+  "nai-wake-ni-wa": [
+   {
+    "s": "今日は出席し___わけにはいきません。",
+    "a": "ない",
+    "o": [
+     "ない",
+     "なく",
+     "ず",
+     "た"
+    ],
+    "en": "I cannot avoid attending today."
+   },
+   {
+    "s": "友人の頼みだから、断る___にはいかない。",
+    "a": "わけ",
+    "o": [
+     "はず",
+     "つもり",
+     "こと",
+     "わけ"
+    ],
+    "en": "Since it is a friend's request, I cannot refuse."
+   },
+   {
+    "s": "大切な試験なので、勉強しない___にはいかない。",
+    "a": "わけ",
+    "o": [
+     "はず",
+     "つもり",
+     "わけ",
+     "こと"
+    ],
+    "en": "It is an important exam, so I have to study."
+   }
+  ],
+  "zu-ni-wa-irarenai": [
+   {
+    "s": "その話を聞いて、笑わ___はいられませんでした。",
+    "a": "ずに",
+    "o": [
+     "なくて",
+     "なかったに",
+     "ないに",
+     "ずに"
+    ],
+    "en": "I could not help laughing at the story."
+   },
+   {
+    "s": "かわいい子犬を見て、触ら___にはいられない。",
+    "a": "ず",
+    "o": [
+     "なく",
+     "ず",
+     "なくて",
+     "なかった"
+    ],
+    "en": "Seeing the cute puppy, I cannot help touching it."
+   },
+   {
+    "s": "甘いものを見ると、食べ___いられない。",
+    "a": "ないでは",
+    "o": [
+     "なくては",
+     "なくでは",
+     "ずで",
+     "ないでは"
+    ],
+    "en": "When I see sweets, I cannot help eating them."
+   }
+  ],
+  "te-tamaranai": [
+   {
+    "s": "眠くて___。",
+    "a": "たまりません",
+    "o": [
+     "たまりません",
+     "たまれません",
+     "たまらせます",
+     "たまります"
+    ],
+    "en": "I am unbearably sleepy."
+   },
+   {
+    "s": "試験の結果が心配で___がない。",
+    "a": "しかた",
+    "o": [
+     "しがた",
+     "かたし",
+     "しかけ",
+     "しかた"
+    ],
+    "en": "I am so worried about the exam result."
+   },
+   {
+    "s": "喉が渇いて___。",
+    "a": "たまらない",
+    "o": [
+     "たまった",
+     "たまらない",
+     "たまる",
+     "たまれない"
+    ],
+    "en": "I am dying of thirst."
+   }
+  ],
+  "tagaru-garu": [
+   {
+    "s": "子どもは新しいおもちゃを欲し___います。",
+    "a": "がって",
+    "o": [
+     "くて",
+     "たくて",
+     "がって",
+     "そうで"
+    ],
+    "en": "The child wants a new toy."
+   },
+   {
+    "s": "弟はカレーを食べ___います。",
+    "a": "たがって",
+    "o": [
+     "たくて",
+     "たがって",
+     "たがり",
+     "たいで"
+    ],
+    "en": "My younger brother wants to eat curry."
+   },
+   {
+    "s": "妹は暗い所を___。",
+    "a": "怖がっています",
+    "o": [
+     "怖がっています",
+     "怖いです",
+     "怖くています",
+     "怖たがっています"
+    ],
+    "en": "My younger sister is scared of dark places."
+   }
+  ],
+  "bekarazu": [
+   {
+    "s": "芝生に入る___。",
+    "a": "べからず",
+    "o": [
+     "べからで",
+     "べからに",
+     "べからを",
+     "べからず"
+    ],
+    "en": "Do not enter the lawn."
+   },
+   {
+    "s": "危険ですので、ここで泳い___ならない。",
+    "a": "ではは",
+    "o": [
+     "では",
+     "ても",
+     "ではは",
+     "てから"
+    ],
+    "en": "It is dangerous, so you must not swim here."
+   },
+   {
+    "s": "他人の秘密を話し___ならない。",
+    "a": "ては",
+    "o": [
+     "たら",
+     "ても",
+     "ずは",
+     "ては"
+    ],
+    "en": "You must not tell other people's secrets."
+   }
+  ],
+  "moraemasenka": [
+   {
+    "s": "資料を送って___。",
+    "a": "いただけませんか",
+    "o": [
+     "いただけませんが",
+     "いただけませんと",
+     "いただけますんか",
+     "いただけませんか"
+    ],
+    "en": "Could you send me the documents?"
+   },
+   {
+    "s": "ちょっと手伝って___。",
+    "a": "もらえませんか",
+    "o": [
+     "もらえませんが",
+     "もらえませんと",
+     "もらえますんか",
+     "もらえませんか"
+    ],
+    "en": "Could you help me a little?"
+   },
+   {
+    "s": "もう一度説明して___。",
+    "a": "いただけませんか",
+    "o": [
+     "いただけませんか",
+     "いただけませんが",
+     "いただけませんと",
+     "いただけますんか"
+    ],
+    "en": "Could you explain it once more?"
+   }
+  ],
+  "moshi-ba-tara": [
+   {
+    "s": "もし宝くじに当たっ___、世界旅行をします。",
+    "a": "たら",
+    "o": [
+     "たり",
+     "たら",
+     "ても",
+     "ながら"
+    ],
+    "en": "If I won the lottery, I would travel the world."
+   },
+   {
+    "s": "もし時間があれ___、手伝います。",
+    "a": "ば",
+    "o": [
+     "ば",
+     "たら",
+     "ても",
+     "と"
+    ],
+    "en": "If I have time, I will help."
+   },
+   {
+    "s": "もし雨が降っ___、試合は中止です。",
+    "a": "たら",
+    "o": [
+     "ながら",
+     "たり",
+     "たら",
+     "ほど"
+    ],
+    "en": "If it rains, the match is cancelled."
+   }
+  ],
+  "to-sureba": [
+   {
+    "s": "行く___、いつがいいですか。",
+    "a": "としたら",
+    "o": [
+     "としたら",
+     "ところで",
+     "ばかりか",
+     "くせに"
+    ],
+    "en": "If we were to go, when would be good?"
+   },
+   {
+    "s": "一人で住む___、どんな部屋がいいですか。",
+    "a": "とすれば",
+    "o": [
+     "にもかかわらず",
+     "おかげで",
+     "とすれば",
+     "くせに"
+    ],
+    "en": "If I were to live alone, what kind of room would be good?"
+   },
+   {
+    "s": "彼の話が本当だ___、大変なことです。",
+    "a": "とすると",
+    "o": [
+     "にもかかわらず",
+     "とすると",
+     "おかげで",
+     "せいで"
+    ],
+    "en": "If his story is true, it is serious."
+   }
+  ],
+  "ta-toshite-mo": [
+   {
+    "s": "たとえ失敗___、後悔しません。",
+    "a": "しても",
+    "o": [
+     "しながら",
+     "しても",
+     "しほど",
+     "しだけ"
+    ],
+    "en": "Even if I fail, I will not regret it."
+   },
+   {
+    "s": "たとえ雨が降っ___、行きます。",
+    "a": "ても",
+    "o": [
+     "ながら",
+     "たり",
+     "ても",
+     "ほど"
+    ],
+    "en": "Even if it rains, I will go."
+   },
+   {
+    "s": "たとえ反対された___、私はやります。",
+    "a": "としても",
+    "o": [
+     "ところが",
+     "ばかりに",
+     "としても",
+     "ほど"
+    ],
+    "en": "Even if I am opposed, I will do it."
+   }
+  ],
+  "nai-kagiri": [
+   {
+    "s": "雨が降ら___、試合は行われます。",
+    "a": "ないかぎり",
+    "o": [
+     "ないかぎが",
+     "ないかぎり",
+     "ないかぎで",
+     "ないかぎに"
+    ],
+    "en": "Unless it rains, the match will be held."
+   },
+   {
+    "s": "生きている___、あなたを忘れません。",
+    "a": "かぎり",
+    "o": [
+     "ばかり",
+     "ところ",
+     "かぎり",
+     "わけ"
+    ],
+    "en": "As long as I live, I will not forget you."
+   },
+   {
+    "s": "努力しない___、上手にはなりません。",
+    "a": "かぎり",
+    "o": [
+     "ところ",
+     "かぎり",
+     "うえで",
+     "ばかり"
+    ],
+    "en": "Unless you make an effort, you will not get good."
+   }
+  ],
+  "nara-no": [
+   {
+    "s": "お金があれ___、買えるのに。",
+    "a": "ば",
+    "o": [
+     "ば",
+     "て",
+     "と",
+     "ので"
+    ],
+    "en": "If I had money, I could buy it."
+   },
+   {
+    "s": "もっと時間があれば、旅行に行ける___。",
+    "a": "のに",
+    "o": [
+     "のに",
+     "ばかり",
+     "さえ",
+     "ずつ"
+    ],
+    "en": "If I had more time, I could go on a trip."
+   },
+   {
+    "s": "早く起きていれば、間に合った___。",
+    "a": "のに",
+    "o": [
+     "ばかり",
+     "さえ",
+     "のに",
+     "ずつ"
+    ],
+    "en": "If I had got up early, I would have been on time."
+   }
+  ],
+  "sae-ba": [
+   {
+    "s": "時間___あれば、行きたいです。",
+    "a": "さえ",
+    "o": [
+     "さえ",
+     "まで",
+     "しか",
+     "ずつ"
+    ],
+    "en": "If only I had time, I would like to go."
+   },
+   {
+    "s": "このボタンを押し___すれば、動きます。",
+    "a": "さえ",
+    "o": [
+     "まで",
+     "ほど",
+     "こそ",
+     "さえ"
+    ],
+    "en": "It will run if you only press this button."
+   },
+   {
+    "s": "彼女は笑顔さえ___、みんなが元気になります。",
+    "a": "見れば",
+    "o": [
+     "見た",
+     "見れば",
+     "見ても",
+     "見ない"
+    ],
+    "en": "If everyone only sees her smile, they cheer up."
+   }
+  ],
+  "dewa-nai-ka": [
+   {
+    "s": "これは便利___か。",
+    "a": "じゃない",
+    "o": [
+     "じゃなく",
+     "じゃなくて",
+     "ではなくて",
+     "じゃない"
+    ],
+    "en": "Isn't this handy!"
+   },
+   {
+    "s": "みんなで頑張ろう___か。",
+    "a": "じゃない",
+    "o": [
+     "では",
+     "じゃない",
+     "でも",
+     "ばかり"
+    ],
+    "en": "Let's all do our best."
+   },
+   {
+    "s": "なんだ、君も来ていた___か。",
+    "a": "じゃない",
+    "o": [
+     "じゃなく",
+     "じゃなくて",
+     "じゃない",
+     "ではなくて"
+    ],
+    "en": "Oh, you were here too!"
+   }
+  ],
+  "yoo-da-hearsay": [
+   {
+    "s": "会議は中止になる___ことです。",
+    "a": "という",
+    "o": [
+     "ようで",
+     "という",
+     "らしい",
+     "そうな"
+    ],
+    "en": "I hear the meeting will be cancelled."
+   },
+   {
+    "s": "社長は明日来られる___です。",
+    "a": "とのこと",
+    "o": [
+     "とのもの",
+     "とのはず",
+     "とのこと",
+     "とのわけ"
+    ],
+    "en": "I am told the president will come tomorrow."
+   },
+   {
+    "s": "天気予報によると、明日は雪だ___。",
+    "a": "ということです",
+    "o": [
+     "ようにです",
+     "らしくです",
+     "ということです",
+     "そうにです"
+    ],
+    "en": "According to the forecast, it will snow tomorrow."
+   }
+  ],
+  "mono-da": [
+   {
+    "s": "子どものころは、よく川で遊ん___。",
+    "a": "だものだ",
+    "o": [
+     "だものがだ",
+     "だものでだ",
+     "だものをだ",
+     "だものだ"
+    ],
+    "en": "As a child I often played in the river."
+   },
+   {
+    "s": "人は年をとると、体が弱る___。",
+    "a": "ものだ",
+    "o": [
+     "ものだ",
+     "ものが",
+     "ものを",
+     "ものに"
+    ],
+    "en": "People get weaker as they age."
+   },
+   {
+    "s": "人の悪口を言う___ではない。",
+    "a": "もの",
+    "o": [
+     "ものの",
+     "ものが",
+     "ものを",
+     "もの"
+    ],
+    "en": "One should not speak ill of others."
+   }
+  ],
+  "no-dewa-nai-ka": [
+   {
+    "s": "それは間違いでは___でしょうか。",
+    "a": "ない",
+    "o": [
+     "ない",
+     "ある",
+     "なく",
+     "なくて"
+    ],
+    "en": "Isn't that a mistake?"
+   },
+   {
+    "s": "彼は来ない___かと思います。",
+    "a": "のでは",
+    "o": [
+     "ものでは",
+     "のでは",
+     "ところでは",
+     "ばかりでは"
+    ],
+    "en": "I think he may not come."
+   },
+   {
+    "s": "この案のほうがいい___ですか。",
+    "a": "のではない",
+    "o": [
+     "のではなく",
+     "のではあり",
+     "のではする",
+     "のではない"
+    ],
+    "en": "Isn't this plan better?"
+   }
+  ],
+  "ka-na-kana": [
+   {
+    "s": "明日は晴れる___。",
+    "a": "かな",
+    "o": [
+     "かな",
+     "はな",
+     "もな",
+     "ばな"
+    ],
+    "en": "I wonder if it will be sunny tomorrow."
+   },
+   {
+    "s": "彼は来る___しら。",
+    "a": "か",
+    "o": [
+     "が",
+     "を",
+     "か",
+     "も"
+    ],
+    "en": "I wonder if he will come."
+   },
+   {
+    "s": "この計画は本当に成功する___。",
+    "a": "だろうか",
+    "o": [
+     "だろうを",
+     "だろうで",
+     "だろうの",
+     "だろうか"
+    ],
+    "en": "I wonder whether this plan will really succeed."
+   }
+  ],
+  "kanji-reading": [
+   {
+    "s": "山頂の「山」の読みは___。",
+    "a": "さん",
+    "o": [
+     "やま",
+     "せん",
+     "かわ",
+     "さん"
+    ],
+    "en": "The reading of 山 in 山頂 is."
+   },
+   {
+    "s": "「川」だけで読むときの読みは___。",
+    "a": "かわ",
+    "o": [
+     "かわ",
+     "せん",
+     "がわ",
+     "さん"
+    ],
+    "en": "The reading of 川 on its own is."
+   },
+   {
+    "s": "「学生」の「学」の読みは___。",
+    "a": "がく",
+    "o": [
+     "まな",
+     "もの",
+     "ま",
+     "がく"
+    ],
+    "en": "The reading of 学 in 学生 is."
+   }
+  ],
+  "jukugo-structure": [
+   {
+    "s": "「大小」は反対の意味の漢字を組み合わせた___です。",
+    "a": "熟語",
+    "o": [
+     "熟語",
+     "動詞",
+     "助詞",
+     "副詞"
+    ],
+    "en": "大小 is a compound that joins kanji of opposite meaning."
+   },
+   {
+    "s": "「読書」は「本を読む」と考えられ、動詞と___の組み合わせです。",
+    "a": "目的語",
+    "o": [
+     "反対語",
+     "同義語",
+     "目的語",
+     "助詞"
+    ],
+    "en": "読書 combines a verb and its object."
+   },
+   {
+    "s": "「高山」は「高い山」で、修飾語と___の組み合わせです。",
+    "a": "名詞",
+    "o": [
+     "動詞",
+     "助詞",
+     "名詞",
+     "反対語"
+    ],
+    "en": "高山 combines a modifier and a noun."
+   }
+  ],
+  "keiyoushi-sa-mi": [
+   {
+    "s": "彼の親切___に感謝します。",
+    "a": "さ",
+    "o": [
+     "み",
+     "さ",
+     "く",
+     "な"
+    ],
+    "en": "I am grateful for his kindness."
+   },
+   {
+    "s": "花の美し___に感動しました。",
+    "a": "さ",
+    "o": [
+     "み",
+     "く",
+     "な",
+     "さ"
+    ],
+    "en": "I was moved by the beauty of the flowers."
+   },
+   {
+    "s": "部屋の広___を測りました。",
+    "a": "さ",
+    "o": [
+     "み",
+     "さ",
+     "く",
+     "な"
+    ],
+    "en": "I measured the size of the room."
+   }
+  ],
+  "mei-kanji-prefix": [
+   {
+    "s": "便利の反対は___便です。",
+    "a": "不",
+    "o": [
+     "無",
+     "非",
+     "不",
+     "未"
+    ],
+    "en": "The opposite of convenient is inconvenient."
+   },
+   {
+    "s": "お金がかからないことは___料です。",
+    "a": "無",
+    "o": [
+     "不",
+     "非",
+     "無",
+     "未"
+    ],
+    "en": "Costing no money is free."
+   },
+   {
+    "s": "まだ成年になっていない人は___成年です。",
+    "a": "未",
+    "o": [
+     "不",
+     "無",
+     "未",
+     "非"
+    ],
+    "en": "A person who is not yet an adult is a minor."
+   }
+  ],
+  "katakana-gairaigo": [
+   {
+    "s": "「パーソナルコンピューター」の略は___です。",
+    "a": "パソコン",
+    "o": [
+     "スマホ",
+     "テレビ",
+     "アプリ",
+     "パソコン"
+    ],
+    "en": "The short form of \"personal computer\" is."
+   },
+   {
+    "s": "「スマートフォン」の略は___です。",
+    "a": "スマホ",
+    "o": [
+     "パソコン",
+     "コンビニ",
+     "スマホ",
+     "エアコン"
+    ],
+    "en": "The short form of \"smartphone\" is."
+   },
+   {
+    "s": "「コンビニエンスストア」の略は___です。",
+    "a": "コンビニ",
+    "o": [
+     "スマホ",
+     "コンビニ",
+     "パソコン",
+     "アプリ"
+    ],
+    "en": "The short form of \"convenience store\" is."
+   }
+  ],
+  "numbers-writing": [
+   {
+    "s": "一万の十倍は___です。",
+    "a": "十万",
+    "o": [
+     "百万",
+     "千万",
+     "十万",
+     "一億"
+    ],
+    "en": "Ten times 10,000 is."
+   },
+   {
+    "s": "一億は一万の___倍です。",
+    "a": "一万",
+    "o": [
+     "千",
+     "一万",
+     "百",
+     "十"
+    ],
+    "en": "100 million is 10,000 times 10,000."
+   },
+   {
+    "s": "三千二百万は、三千万と二百万を___数です。",
+    "a": "足した",
+    "o": [
+     "引いた",
+     "掛けた",
+     "割った",
+     "足した"
+    ],
+    "en": "32,000,000 is 30,000,000 plus 2,000,000."
+   }
+  ],
+  "passive-written": [
+   {
+    "s": "新しい法律が発表___。",
+    "a": "されました",
+    "o": [
+     "しました",
+     "されました",
+     "させました",
+     "できました"
+    ],
+    "en": "A new law was announced."
+   },
+   {
+    "s": "この橋は去年建て___。",
+    "a": "られました",
+    "o": [
+     "たられました",
+     "てれました",
+     "られました",
+     "させました"
+    ],
+    "en": "This bridge was built last year."
+   },
+   {
+    "s": "祭りは毎年十月に行わ___。",
+    "a": "れます",
+    "o": [
+     "せます",
+     "れたい",
+     "れろ",
+     "れます"
+    ],
+    "en": "The festival is held every October."
+   }
+  ],
+  "nominal-style": [
+   {
+    "s": "会議の___は来週の予定です。",
+    "a": "開催",
+    "o": [
+     "開催",
+     "開く",
+     "開いて",
+     "開いた"
+    ],
+    "en": "The holding of the meeting is scheduled for next week."
+   },
+   {
+    "s": "新製品の___は来月です。",
+    "a": "発売",
+    "o": [
+     "売る",
+     "売って",
+     "売った",
+     "発売"
+    ],
+    "en": "The sale of the new product is next month."
+   },
+   {
+    "s": "工事の___は三月末の見込みです。",
+    "a": "完了",
+    "o": [
+     "完了",
+     "終わる",
+     "終わって",
+     "終わった"
+    ],
+    "en": "Completion of the work is expected at the end of March."
+   }
+  ],
+  "da-dearu": [
+   {
+    "s": "これは重要な問題___。",
+    "a": "である",
+    "o": [
+     "ですます",
+     "でございます",
+     "でありません",
+     "である"
+    ],
+    "en": "This is an important issue."
+   },
+   {
+    "s": "この研究は現在も続いて___。",
+    "a": "いる",
+    "o": [
+     "いる",
+     "います",
+     "おります",
+     "いらっしゃる"
+    ],
+    "en": "This research is still continuing."
+   },
+   {
+    "s": "その結果は予想と異なって___。",
+    "a": "いた",
+    "o": [
+     "います",
+     "おりました",
+     "いた",
+     "いらっしゃった"
+    ],
+    "en": "The result differed from the expectation."
+   }
+  ],
+  "hedges-softeners": [
+   {
+    "s": "すみません、それは___無理かもしれません。",
+    "a": "ちょっと",
+    "o": [
+     "絶対",
+     "ちょっと",
+     "必ず",
+     "決して"
+    ],
+    "en": "Sorry, that may be a bit impossible."
+   },
+   {
+    "s": "その案は___難しいかもしれません。",
+    "a": "なかなか",
+    "o": [
+     "絶対",
+     "なかなか",
+     "必ず",
+     "決して"
+    ],
+    "en": "That plan may be fairly difficult."
+   },
+   {
+    "s": "明日は都合が悪いの___ないでしょうか。",
+    "a": "では",
+    "o": [
+     "では",
+     "が",
+     "を",
+     "に"
+    ],
+    "en": "Isn't tomorrow inconvenient?"
+   }
+  ],
+  "opinion-phrases": [
+   {
+    "s": "私の考え___は、この計画は無理だと思います。",
+    "a": "で",
+    "o": [
+     "が",
+     "を",
+     "で",
+     "も"
+    ],
+    "en": "In my view, this plan is impossible."
+   },
+   {
+    "s": "個人的に___、その案に賛成です。",
+    "a": "は",
+    "o": [
+     "は",
+     "が",
+     "を",
+     "の"
+    ],
+    "en": "Personally, I agree with that plan."
+   },
+   {
+    "s": "この方法のほうがよい___考えます。",
+    "a": "と",
+    "o": [
+     "が",
+     "を",
+     "と",
+     "に"
+    ],
+    "en": "I think this method is better."
+   }
+  ],
+  "shidai-depends": [
+   {
+    "s": "成功するかどうかは、努力___です。",
+    "a": "次第",
+    "o": [
+     "ごと",
+     "おき",
+     "次第",
+     "ぎり"
+    ],
+    "en": "Success depends on effort."
+   },
+   {
+    "s": "結果は天気___で変わります。",
+    "a": "次第",
+    "o": [
+     "次第",
+     "おかげ",
+     "せい",
+     "ところ"
+    ],
+    "en": "The result changes depending on the weather."
+   },
+   {
+    "s": "料金は時間___決まります。",
+    "a": "によって",
+    "o": [
+     "によって",
+     "にとって",
+     "に対して",
+     "につれて"
+    ],
+    "en": "The fee is decided by the time."
+   }
+  ],
+  "ni-oujite": [
+   {
+    "s": "収入___、税金が決まります。",
+    "a": "に応じて",
+    "o": [
+     "にわたって",
+     "にとって",
+     "について",
+     "に応じて"
+    ],
+    "en": "Taxes are decided in accordance with income."
+   },
+   {
+    "s": "規則___、行動してください。",
+    "a": "に従って",
+    "o": [
+     "に従って",
+     "に対して",
+     "にかけて",
+     "にとって"
+    ],
+    "en": "Please act following the rules."
+   },
+   {
+    "s": "状況に___、計画を変えます。",
+    "a": "応じて",
+    "o": [
+     "対して",
+     "関して",
+     "わたって",
+     "応じて"
+    ],
+    "en": "We will change the plan according to the situation."
+   }
   ]
  }
 }

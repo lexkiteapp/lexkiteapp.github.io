@@ -746,5 +746,309 @@
  "discourse-tsumari": {
   "t": "つまり・たとえば",
   "x": "\"つまり\" menyatakan ulang dengan kata lain: 'dengan kata lain, yaitu': \"つまり、来ないということですか\" (Jadi maksudnya Anda tidak datang?). \"たとえば\" memperkenalkan contoh: \"たとえば、りんごやバナナです\". Juga \"すなわち\" yang formal. Contoh: \"つまり、反対ですか\", \"たとえば、京都や奈良です\"."
+ },
+ "sonkei-forms": {
+  "t": "Kata kerja hormat: お〜になる dan kata kerja khusus",
+  "x": "Untuk menghormati orang yang dibicarakan, pakai お＋batang kata＋\"になる\" atau kata kerja khusus: 言う→おっしゃる, 行く→いらっしゃる, 見る→ごらんになる, 食べる→召し上がる. \"先生が本をお読みになりました\" (Guru membaca buku itu). \"部長はもう帰られました\" (Kepala bagian sudah pulang). Jangan dipakai untuk tindakan diri sendiri."
+ },
+ "kenjou-forms": {
+  "t": "Kata kerja rendah hati: お〜する dan kata kerja khusus",
+  "x": "Untuk merendahkan diri, pakai お＋batang kata＋\"する\" atau kata kerja khusus: 行く→伺う・参る, 言う→申す, 見る→拝見する, もらう→いただく. \"先生のお宅に伺います\" (Saya akan berkunjung ke rumah Bapak/Ibu guru). \"私が資料をお持ちします\" (Saya yang akan membawakan dokumennya). Hanya untuk pihak sendiri, bukan untuk orang yang dihormati."
+ },
+ "teineigo-gozaimasu": {
+  "t": "ございます dan でございます: sopan formal",
+  "x": "\"ございます\" adalah bentuk sangat sopan dari ある, dan \"でございます\" dari です. Dipakai di toko, hotel, dan pengumuman. \"こちらが受付でございます\" (Ini adalah meja resepsionis). \"おはようございます\" (Selamat pagi). Penutur memakainya untuk pihak sendiri atau hal netral, bukan untuk orang yang harus dihormati."
+ },
+ "o-te-kudasai": {
+  "t": "お〜ください: permintaan hormat",
+  "x": "Taruh お di depan batang kata kerja lalu tambahkan \"ください\" untuk permintaan sopan kepada pelanggan atau atasan: \"こちらでお待ちください\" (Silakan tunggu di sini). Untuk kata kerja する pakai ご: \"ご確認ください\" (Silakan periksa). Lebih hormat daripada ～てください. Jangan dipakai untuk tindakan sendiri."
+ },
+ "sasete-itadaku": {
+  "t": "させていただく: izin dengan rendah hati",
+  "x": "\"V-させていただく\" berarti 'saya melakukannya dengan rendah hati atas izin Anda' dan dipakai untuk tindakan sendiri. \"本日は私が説明させていただきます\" (Hari ini saya yang akan menjelaskan). Terlalu sering terdengar berat, jadi pakai bila memang ada izin atau manfaat dari lawan bicara. Jangan dipakai untuk tindakan orang lain."
+ },
+ "itadaku-kudasaru": {
+  "t": "いただく dan くださる: menerima dan memberi secara sopan",
+  "x": "\"くださる\" berarti orang yang dihormati memberi kepada saya: \"先生が教えてくださいました\" (Guru mengajari saya). \"いただく\" berarti saya menerima dari orang yang dihormati: \"先生に教えていただきました\" (Saya diajari oleh guru). Pilih menurut pelaku: atasan memakai くださる, saya memakai いただく."
+ },
+ "business-greetings": {
+  "t": "Frasa tetap bisnis: お世話になっております",
+  "x": "Frasa tetap membuka dan menutup pembicaraan bisnis. \"いつもお世話になっております\" diucapkan pertama kali di telepon dan email (Terima kasih atas dukungan Anda selama ini). \"よろしくお願いいたします\" menutup sebuah permintaan. \"お忙しいところ恐れ入ります\" meminta maaf karena merepotkan. Hafalkan sebagai satu kesatuan."
+ },
+ "keigo-email": {
+  "t": "Pembuka dan penutup email formal",
+  "x": "Email formal punya pola tetap: salam, perkenalan diri, pokok isi, penutup. \"ご確認のほど、よろしくお願いいたします\" (Mohon diperiksa) adalah penutup yang umum. \"取り急ぎ、お礼まで\" (Sekadar menyampaikan terima kasih, dengan tergesa) menutup catatan singkat. \"貴社ますますご繁栄のこととお慶び申し上げます\" membuka surat yang sangat formal."
+ },
+ "ni-oite": {
+  "t": "において: di, pada (formal)",
+  "x": "\"N において\" menandai tempat, waktu, atau bidang dalam tutur dan tulisan formal; mirip で. \"この分野において、彼は第一人者です\" (Di bidang ini, dia adalah tokoh terdepan). \"会議は東京において行われます\" (Rapat diadakan di Tokyo). Sebelum kata benda pakai ～における: \"日本における人口\"."
+ },
+ "ni-kansuru-modifier": {
+  "t": "に関する・についての: tentang, mengenai",
+  "x": "Untuk menerangkan kata benda berdasarkan topiknya, pakai \"N に関する\" atau \"N についての\": \"環境に関する調査\" (survei tentang lingkungan), \"日本についての本\" (buku tentang Jepang). Keduanya adalah bentuk penerang kata benda dari に関して dan について. Gaya judul atau laporan lebih suka に関する."
+ },
+ "ni-yoru-to": {
+  "t": "によると・によれば: menurut",
+  "x": "\"N によると/によれば\" menyebut sumber berita, diikuti akhiran kabar angin seperti そうだ・ということだ・らしい: \"新聞によると、来月値上がりするそうです\" (Menurut koran, harga akan naik bulan depan). Jangan dipakai untuk pendapat sendiri."
+ },
+ "ni-taishite-b2": {
+  "t": "に対する・に対して: terhadap, berbeda dengan",
+  "x": "\"N に対して\" menunjukkan sasaran tindakan atau perasaan, atau kontras: \"客に対して失礼です\" (Itu tidak sopan terhadap pelanggan); \"兄は静かなのに対して、弟はにぎやかだ\" (Kakak pendiam, sedangkan adiknya ramai). Sebelum kata benda: に対する. \"環境問題に対する関心\"."
+ },
+ "ni-shitagatte": {
+  "t": "にしたがって・につれて: seiring dengan",
+  "x": "\"A にしたがって/につれて B\" berarti B berubah seiring A berubah: \"年をとるにつれて、体力が落ちます\" (Seiring bertambah usia, stamina menurun). A dan B harus berupa perubahan, bukan keadaan tetap. につれて tidak bisa memakai perintah atau kehendak di B."
+ },
+ "ni-totte": {
+  "t": "にとって: bagi, dari sudut pandang",
+  "x": "\"N にとって\" menyebut orang atau kelompok yang sudut pandangnya dipakai: \"私にとって、家族は一番大切です\" (Bagi saya, keluarga adalah yang terpenting). Diikuti penilaian seperti 大切・難しい・重要. Jangan dipakai dengan kata kerja tindakan; untuk itu pakai のために."
+ },
+ "to-shite-wa": {
+  "t": "としては・にしては: sebagai, untuk ukuran",
+  "x": "\"N としては\" berarti 'sebagai N': \"私としては賛成です\" (Kalau saya sih setuju). \"N にしては\" berarti 'untuk ukuran N, di luar dugaan': \"子どもにしては、よく知っています\" (Untuk ukuran anak kecil, dia tahu banyak). Yang pertama menunjukkan pendirian, yang kedua selisih dengan harapan."
+ },
+ "wo-chuushin-ni": {
+  "t": "を中心に: berpusat pada",
+  "x": "\"N を中心に(して)\" berarti N adalah pusat atau bagian utama: \"駅を中心に、店が集まっています\" (Toko-toko berkumpul di sekitar stasiun). Juga untuk fokus utama: \"音楽を中心に、文化を学ぶ\" . Sebelum kata benda: を中心とした."
+ },
+ "wo-hajime": {
+  "t": "をはじめ: dimulai dari",
+  "x": "\"N をはじめ(として), ...\" menyebut contoh terpenting lebih dulu, lalu yang lain: \"社長をはじめ、全員が出席しました\" (Semua hadir, mulai dari direktur). Diikuti kelompok hal sejenis. Pakai untuk daftar yang luas, bukan sekadar urutan."
+ },
+ "ni-kakete-mo": {
+  "t": "にかけては・にわたって: bidang dan rentang",
+  "x": "\"N にわたって\" menunjukkan rentang waktu atau ruang yang luas: \"三日間にわたって、会議が開かれました\" (Rapat diadakan selama tiga hari). \"N にかけては\" berarti 'soal keahlian di N': \"料理にかけては、彼女が一番です\" (Soal memasak, dialah yang terbaik)."
+ },
+ "bakari-ka": {
+  "t": "ばかりか: bukan hanya, tetapi juga",
+  "x": "\"A ばかりか B\" menambahkan B yang lebih kuat atau mengejutkan pada A: \"彼は英語ばかりか、中国語も話せます\" (Dia bukan hanya bisa bahasa Inggris, tetapi juga bahasa Mandarin). B sering memakai も atau さえ. Agak formal; だけでなく adalah alternatif biasa."
+ },
+ "ue-ni": {
+  "t": "うえに: lagi pula, selain itu",
+  "x": "\"A うえに B\" menambahkan B yang sejenis (baik+baik atau buruk+buruk) pada A: \"この店は安いうえに、おいしいです\" (Toko ini murah dan juga enak). Pasang pada bentuk biasa; kata benda memakai の, kata sifat-な memakai な."
+ },
+ "ue-de": {
+  "t": "うえで: dalam hal, setelah",
+  "x": "\"V-る/Nの うえで\" berarti 'dalam proses melakukan': \"契約するうえで、注意が必要です\" (Perlu berhati-hati saat membuat kontrak). \"V-たうえで\" berarti 'setelah melakukan dan berdasarkan itu': \"よく相談したうえで、決めます\" (Saya akan memutuskan setelah berunding baik-baik)."
+ },
+ "hanmen": {
+  "t": "反面・一方で: di sisi lain",
+  "x": "\"A 反面/一方で B\" menunjukkan dua sisi dari satu hal: \"便利な反面、危険もあります\" (Praktis, tetapi ada bahayanya juga). A dan B adalah sisi baik dan buruk dari subjek yang sama. 一方で juga bisa mengawali dua fakta terpisah."
+ },
+ "kawari-ni": {
+  "t": "かわりに: sebagai ganti, imbalan",
+  "x": "\"N のかわりに\" berarti 'menggantikan N': \"肉のかわりに、豆腐を使います\" (Saya memakai tahu sebagai ganti daging). \"V-るかわりに\" berarti 'sebagai imbalan': \"手伝ってもらうかわりに、昼ご飯をおごります\" (Sebagai imbalan bantuannya, saya traktir makan siang)."
+ },
+ "nimo-kakawarazu": {
+  "t": "にもかかわらず: meskipun",
+  "x": "\"A にもかかわらず B\" menyatakan B terjadi walau ada A, secara formal: \"雨にもかかわらず、大勢の人が集まりました\" (Meskipun hujan, banyak orang berkumpul). Bentuk biasa mendahuluinya; kata benda dan kata sifat-な tanpa だ tambahan. B adalah fakta, bukan permintaan."
+ },
+ "kuse-ni": {
+  "t": "くせに: padahal (celaan)",
+  "x": "\"A くせに B\" mencela seseorang karena B bertentangan dengan yang diharapkan dari A: \"知っているくせに、教えてくれません\" (Padahal tahu, dia tidak mau memberi tahu saya). Mengandung celaan atau rasa meremehkan, jadi jangan dipakai sembarangan untuk orang yang dihormati atau diri sendiri."
+ },
+ "monono": {
+  "t": "ものの・とはいえ: walaupun",
+  "x": "\"A ものの B\" mengakui A tetapi B berlawanan arah: \"頭では分かっているものの、行動できません\" (Saya paham di kepala, tetapi tidak bisa bertindak). Nuansa formalnya cocok untuk tulisan. \"とはいえ\" mirip: \"春とはいえ、まだ寒い\"."
+ },
+ "nagara-mo": {
+  "t": "ながらも: meski begitu, walau",
+  "x": "\"A ながらも B\" berarti 'walaupun A, B': \"貧しいながらも、幸せに暮らしました\" (Mereka hidup bahagia, walau miskin). Mengikuti batang kata kerja, kata sifat-い, atau kata benda. Subjek kedua bagian sama. Bukan ながら yang berarti 'sambil'."
+ },
+ "tokoro-ga": {
+  "t": "ところが: tetapi, ternyata",
+  "x": "\"ところが\" membuka kalimat baru yang faktanya berlawanan dengan dugaan: \"早く着いた。ところが、店は閉まっていた\" (Saya tiba lebih awal. Tetapi, tokonya tutup). Melaporkan hasil mengejutkan, bukan permintaan atau pendapat. \"それなのに\" lebih emosional."
+ },
+ "dake-atte": {
+  "t": "だけあって・だけに: sesuai dengan",
+  "x": "\"A だけあって B\" berarti B persis seperti yang diharapkan dari A: \"専門家だけあって、詳しいですね\" (Sesuai dengan ahlinya, Anda tahu banyak). A adalah status atau usaha, dan B hasil yang baik. \"だけに\" juga bisa menambah tekanan."
+ },
+ "okage-sei": {
+  "t": "おかげで・せいで: berkat, gara-gara",
+  "x": "\"おかげで\" memberi sebab baik, \"せいで\" sebab buruk: \"薬のおかげで、すぐ治りました\" (Berkat obat itu, saya cepat sembuh). \"寝坊したせいで、遅刻した\" (Karena kesiangan, saya terlambat). Hasilnya sudah terjadi. Untuk sebab netral pakai ために."
+ },
+ "kara-koso": {
+  "t": "からこそ: justru karena",
+  "x": "\"A からこそ B\" menegaskan bahwa A, bukan yang lain, adalah alasan sebenarnya untuk B: \"努力したからこそ、成功しました\" (Justru karena saya berusaha, saya berhasil). Dipakai untuk alasan yang diyakini, sering yang positif."
+ },
+ "bakari-ni": {
+  "t": "ばかりに: hanya karena",
+  "x": "\"A ばかりに B\" berarti hanya karena A, terjadi hasil buruk B: \"油断したばかりに、失敗しました\" (Hanya karena lengah, saya gagal). Mengandung penyesalan. Pakai bentuk biasa; kata benda memakai な atau だった."
+ },
+ "totan": {
+  "t": "とたん・や否や: begitu",
+  "x": "\"V-たとたん(に) B\" berarti B terjadi seketika A terjadi, sering tak terduga: \"ドアを開けたとたん、猫が飛び出しました\" (Begitu saya membuka pintu, kucing itu melompat keluar). B adalah fakta lampau, bukan perintah atau kehendak. \"や否や\" lebih kaku: \"ベルが鳴るや否や\"."
+ },
+ "uchi-ni-b2": {
+  "t": "ないうちに・ているうちに",
+  "x": "\"V-ないうちに\" berarti 'sebelum berubah': \"暗くならないうちに帰りましょう\" (Ayo pulang sebelum gelap). \"V-ているうちに\" berarti 'selagi berlangsung, terjadi perubahan': \"話しているうちに、仲良くなった\" (Selagi mengobrol, kami jadi akrab)."
+ },
+ "tsutsu": {
+  "t": "つつ・つつある",
+  "x": "\"V-stem つつ\" berarti melakukan dua hal sekaligus dalam tulisan: \"歩きつつ考える\" (berpikir sambil berjalan), atau 'walaupun' : \"悪いと知りつつ\". \"V-stem つつある\" menyatakan perubahan sedang berlangsung: \"景気は回復しつつあります\" (Ekonomi sedang pulih)."
+ },
+ "ba-hodo": {
+  "t": "ば〜ほど: semakin, semakin",
+  "x": "\"V-ば V-るほど\" berarti seiring satu hal meningkat, hal lain ikut meningkat: \"読めば読むほど、面白くなります\" (Semakin dibaca, semakin menarik). Dengan kata sifat: \"安ければ安いほどいい\". Kedua bagian mengulang kata yang sama."
+ },
+ "dokoro-ka": {
+  "t": "どころか・どころではない",
+  "x": "\"A どころか B\" menyangkal A dan menyatakan B, kebalikan atau yang lebih ekstrem: \"忙しくて、休むどころではありません\" (Saya sangat sibuk sampai istirahat pun mustahil). \"漢字どころか、ひらがなも読めない\" (Jangankan kanji, hiragana pun dia tidak bisa baca)."
+ },
+ "ta-mama": {
+  "t": "たまま・っぱなし: dibiarkan begitu saja",
+  "x": "\"V-たまま\" berarti keadaan itu berlanjut tanpa berubah: \"電気をつけたまま、寝てしまいました\" (Saya tertidur dengan lampu menyala). \"V-っぱなし\" berarti membiarkan sesuatu apa adanya, sering dengan celaan: \"窓を開けっぱなしにする\". Pakai kata kerja perubahan, bukan tindakan yang sama dengan keadaannya."
+ },
+ "tokoro-datta": {
+  "t": "ところだった: nyaris",
+  "x": "\"V-るところだった\" menyatakan sesuatu hampir terjadi tetapi tidak jadi: \"もう少しで遅刻するところでした\" (Saya nyaris terlambat). Sering dipakai dengan あやうく atau もう少しで. Ini laporan lampau tentang nyaris celaka."
+ },
+ "kakeru-kakeru": {
+  "t": "〜かける・きる・つづける・だす",
+  "x": "Tambahkan ini pada batang kata kerja untuk menunjukkan tahap: \"かける\" = setengah jalan, \"だす\" = tiba-tiba mulai, \"つづける\" = terus, \"きる\" = tuntas. \"この本は三日で読みきれます\" (Buku ini bisa saya tamatkan dalam tiga hari). \"急に雨が降りだした\" (Tiba-tiba hujan mulai turun)."
+ },
+ "you-ni-iu": {
+  "t": "ように言う・頼む・注意する",
+  "x": "Untuk melaporkan perintah atau permintaan, pakai \"V-るように言う/頼む/注意する\"; permintaan negatif memakai ないように: \"先生は静かにするように言いました\" (Guru menyuruh kami diam). \"遅れないように注意した\" (Saya memperingatkan agar tidak terlambat). Ini pelaporan tidak langsung."
+ },
+ "you-ni-naru-b2": {
+  "t": "ようになっている・ことになっている",
+  "x": "\"V-ことになっている\" menyatakan aturan atau rencana: \"ここでは靴を脱ぐことになっています\" (Di sini sepatu harus dilepas). \"V-ようになっている\" menyatakan cara kerja mesin atau sistem: \"このドアは自動で開くようになっている\" (Pintu ini terbuka otomatis)."
+ },
+ "ni-chigainai": {
+  "t": "にちがいない: pasti",
+  "x": "\"A にちがいない\" menyatakan keyakinan kuat berdasarkan bukti: \"彼は犯人にちがいありません\" (Dia pasti pelakunya). Bentuk biasa mendahuluinya; kata benda dan kata sifat-な tanpa だ. Untuk keyakinan penutur sendiri, bukan fakta yang diketahui langsung."
+ },
+ "osore-ga-aru": {
+  "t": "おそれがある・かねない",
+  "x": "\"V-るおそれがある\" memperingatkan kemungkinan hasil buruk: \"台風で被害が出るおそれがあります\" (Ada risiko kerusakan akibat topan). \"V-stem かねない\" juga memperingatkan: \"このままでは事故が起きかねない\" (Kalau begini terus, kecelakaan bisa terjadi). Hanya untuk hal buruk."
+ },
+ "kaneru-gatai": {
+  "t": "かねる・がたい: sulit untuk",
+  "x": "\"V-stem かねる\" menolak dengan sopan: \"その意見には賛成しかねます\" (Saya tidak bisa menyetujui pendapat itu). \"V-stem がたい\" berarti sesuatu sulit dilakukan secara emosional: \"信じがたい話\" (cerita yang sulit dipercaya). Jangan tertukar dengan かねない yang berarti 'bisa saja'."
+ },
+ "zaru-wo-enai": {
+  "t": "ざるを得ない: tak punya pilihan",
+  "x": "\"V-ざるを得ない\" berarti tak bisa tidak melakukannya, di luar kehendak: \"会社の命令なので、行かざるを得ません\" (Karena perintah perusahaan, saya terpaksa pergi). Pakai batang ない dengan ざる; する menjadi せざる."
+ },
+ "nai-wake-ni-wa": {
+  "t": "ないわけにはいかない",
+  "x": "\"V-ないわけにはいかない\" berarti tak bisa menghindari melakukannya karena kewajiban atau keadaan: \"今日は出席しないわけにはいきません\" (Hari ini saya tidak bisa tidak hadir). Pasangannya \"V-るわけにはいかない\" berarti tidak boleh/tidak bisa melakukannya."
+ },
+ "zu-ni-wa-irarenai": {
+  "t": "ないではいられない・ずにはいられない",
+  "x": "\"V-ないではいられない\" dan \"V-ずにはいられない\" berarti tak tahan untuk tidak melakukannya, karena perasaan kuat: \"その話を聞いて、笑わずにはいられませんでした\" (Mendengar cerita itu, saya tak bisa menahan tawa). する menjadi せずには."
+ },
+ "te-tamaranai": {
+  "t": "てたまらない・てしかたがない",
+  "x": "\"V-て/Aくてたまらない\" menyatakan perasaan atau sensasi yang tak tertahankan: \"眠くてたまりません\" (Saya ngantuk sekali). てしかたがない mirip: \"心配でしかたがない\". Terutama untuk perasaan penutur sendiri."
+ },
+ "tagaru-garu": {
+  "t": "たがる・がる: keinginan orang ketiga",
+  "x": "\"たい\" tidak bisa menyatakan keinginan orang lain secara langsung. Pakai \"V-たがる\" untuk orang ketiga: \"子どもは新しいおもちゃを欲しがっています\" (Anak itu ingin mainan baru). Untuk perasaan pakai \"A-がる\": \"寒がる\" (merasa kedinginan). Orang pertama memakai たい."
+ },
+ "bekarazu": {
+  "t": "べからず・てはならない: larangan tertulis",
+  "x": "\"V-るべからず\" dan \"V-てはならない\" adalah larangan tertulis pada papan dan aturan: \"芝生に入るべからず\" (Dilarang masuk ke rumput). \"ここでたばこを吸ってはならない\". Lebih kaku daripada ～てはいけません. する menjadi するべからず."
+ },
+ "moraemasenka": {
+  "t": "てもらえませんか・ていただけませんか",
+  "x": "\"V-てもらえませんか\" menanyakan dengan sopan apakah seseorang bisa melakukan sesuatu untuk Anda. \"V-ていただけませんか\" lebih sopan: \"資料を送っていただけませんか\" (Bisakah Anda mengirimkan dokumennya?). Bentuk pertanyaan negatif lebih lembut daripada ください."
+ },
+ "moshi-ba-tara": {
+  "t": "もし〜たら・ば・なら",
+  "x": "\"もし\" menandai pengandaian dan berpasangan dengan たら, ば, atau なら: \"もし宝くじに当たったら、世界旅行をします\" (Kalau saya menang lotre, saya akan keliling dunia). たら paling luas; ば cocok untuk syarat umum; なら memberi topik."
+ },
+ "to-sureba": {
+  "t": "とすれば・としたら・とすると",
+  "x": "\"A とすれば/としたら/とすると B\" berarti 'kalau kita andaikan A, maka B': \"行くとしたら、いつがいいですか\" (Kalau kita pergi, kapan yang bagus?). Tentang pengandaian yang belum benar; B berupa pikiran atau pertanyaan, bukan hasil."
+ },
+ "ta-toshite-mo": {
+  "t": "たとえ〜ても・としても: sekalipun",
+  "x": "\"たとえ V-ても/V-たとしても\" berarti dalam kasus tertentu pun, hasilnya tidak berubah: \"たとえ失敗しても、後悔しません\" (Sekalipun gagal, saya tidak akan menyesal). たとえ sering ditambahkan untuk penekanan."
+ },
+ "nai-kagiri": {
+  "t": "ないかぎり・かぎり",
+  "x": "\"V-ないかぎり B\" berarti 'selama A tidak terjadi, B berlanjut': \"雨が降らないかぎり、試合は行われます\" (Selama tidak hujan, pertandingan tetap diadakan). \"V-るかぎり\" berarti 'selama': \"生きているかぎり、忘れません\" (Selama saya hidup, saya tidak akan lupa)."
+ },
+ "nara-no": {
+  "t": "なら〜のに: berlawanan fakta",
+  "x": "\"A なら/ば B のに\" menyesali hal yang tidak benar: \"お金があれば、買えるのに\" (Kalau punya uang, saya bisa membelinya). Penyesalan masa lalu memakai たら〜のに atau ば〜のに dengan bentuk lampau: \"早く起きていれば、間に合ったのに\"."
+ },
+ "sae-ba": {
+  "t": "さえ〜ば: asalkan",
+  "x": "\"N さえ V-ば\" berarti satu syarat saja sudah cukup: \"時間さえあれば、行きたいです\" (Asalkan ada waktu, saya ingin pergi). Dengan kata kerja: \"V-stem さえすれば\". Menyatakan syarat minimal."
+ },
+ "dewa-nai-ka": {
+  "t": "ではないか・じゃないか",
+  "x": "\"じゃないか\" dipakai untuk perasaan, konfirmasi, atau ajakan. Nada turun menunjukkan keterkejutan: \"これは便利じゃないか\" (Wah, ini praktis sekali!). V-よう＋じゃないか mengajak: \"行こうじゃないか\" (Ayo kita pergi!). Bernuansa maskulin dan santai."
+ },
+ "yoo-da-hearsay": {
+  "t": "ということだ・とのことだ",
+  "x": "\"ということだ/とのことだ\" melaporkan kabar angin, lebih formal daripada そうだ: \"会議は中止になるということです\" (Katanya rapat akan dibatalkan). とのことだ menekankan pesan langsung. Pakai untuk hal yang didengar dari sumber."
+ },
+ "mono-da": {
+  "t": "ものだ・ものではない",
+  "x": "\"V-たものだ\" mengenang kebiasaan lampau dengan nostalgia: \"子どものころは、よく川で遊んだものだ\" (Waktu kecil, saya sering bermain di sungai). \"V-るものだ\" menyatakan kebenaran umum: \"人は変わるものだ\". \"V-るものではない\" berarti tidak seharusnya."
+ },
+ "no-dewa-nai-ka": {
+  "t": "んじゃない・のではないか",
+  "x": "\"のではないか\" menyatakan keraguan atau pendapat dengan lembut: \"それは間違いではないでしょうか\" (Bukankah itu keliru?). Santai: \"んじゃない?\" \"〜のではないかと思う\" adalah cara lebih halus menyampaikan pandangan. Menghindari klaim yang tegas."
+ },
+ "ka-na-kana": {
+  "t": "かな・かしら・だろうか",
+  "x": "\"かな\" (santai), \"かしら\" (lembut, sering dipakai perempuan), dan \"だろうか\" (tulisan) menyatakan bertanya-tanya sendiri: \"明日は晴れるかな\" (Apakah besok cerah, ya?). Bukan pertanyaan kepada lawan bicara; untuk itu pakai ですか."
+ },
+ "kanji-reading": {
+  "t": "Bacaan on'yomi dan kun'yomi",
+  "x": "Kebanyakan kanji punya on'yomi (berasal dari Tiongkok, dipakai dalam kata majemuk) dan kun'yomi (asli Jepang, dipakai sendiri). \"山の上に、山頂があります\" (Di atas gunung ada puncaknya). 山 dibaca やま sendirian tetapi さん dalam kata majemuk seperti 山頂. Pelajari kata, bukan hanya kanji."
+ },
+ "jukugo-structure": {
+  "t": "Struktur kata majemuk kanji",
+  "x": "Kata majemuk dua kanji dibangun dengan pola: makna serupa (produksi 生産), berlawanan (大小), penerang + benda (高山), kata kerja + objek (読書). \"経済が発展しています\" (Ekonomi sedang berkembang). Mengenali pola membantu menebak kata baru."
+ },
+ "keiyoushi-sa-mi": {
+  "t": "〜さ・〜み: membendakan kata sifat",
+  "x": "Tambahkan \"さ\" pada batang kata sifat untuk membuat kata benda tingkat: \"この橋の長さは百メートルです\" (Panjang jembatan ini 100 m). \"み\" memberi kesan yang dirasakan: \"甘み\", \"悲しみ\". さ produktif; み terbatas pada kata tertentu."
+ },
+ "mei-kanji-prefix": {
+  "t": "Awalan 不・無・非・未",
+  "x": "Awalan ini menegasikan kata benda: 不 (不便 tidak praktis), 無 (無料 gratis), 非 (非常識 tidak masuk akal), 未 (未成年 di bawah umur). \"不便な所に住んでいます\" (Saya tinggal di tempat yang kurang praktis). Masing-masing berpasangan dengan kata tertentu; hafalkan sebagai satu kesatuan."
+ },
+ "katakana-gairaigo": {
+  "t": "Kata serapan dan singkatan",
+  "x": "Katakana menulis kata serapan dan bentuk singkatan: スマートフォン→スマホ, パーソナルコンピューター→パソコン. \"スマホでアプリを使います\" (Saya memakai aplikasi di ponsel pintar). Perubahan bunyi bisa berbeda dari bahasa Inggris, jadi pelajari tiap kata."
+ },
+ "numbers-writing": {
+  "t": "Angka kanji dan bilangan besar",
+  "x": "Bahasa Jepang menghitung bilangan besar dengan satuan 万 (10 ribu) dan 億 (100 juta): 三千二百万 = 32.000.000. \"売り上げは三千二百万円でした\" (Penjualan sebesar 32 juta yen). Kelompokkan per empat digit, bukan tiga."
+ },
+ "passive-written": {
+  "t": "Pasif dalam gaya berita",
+  "x": "Tulisan berita lebih suka pasif untuk menonjolkan peristiwa: \"新しい法律が発表されました\" (Undang-undang baru diumumkan). Pelakunya sering dihilangkan. Pakai V-あれる／られる untuk kata kerja biasa dan される untuk kata kerja する. Pelaku, bila disebut, memakai に."
+ },
+ "nominal-style": {
+  "t": "Gaya nominal dalam tulisan",
+  "x": "Pengumuman formal memadatkan kata kerja menjadi kata benda: \"会議の開催は来週の予定です\" (Rapat dijadwalkan minggu depan). Alih-alih 会議を開きます pakai 会議の開催. Akhiran khasnya 予定です, を実施, の見込み. Terdengar objektif."
+ },
+ "da-dearu": {
+  "t": "Gaya だ・である dalam tulisan",
+  "x": "Esai dan laporan memakai bentuk biasa \"だ・である\" sebagai ganti です・ます: \"これは重要な問題である\" (Ini adalah masalah penting). Jangan dicampur dengan です・ます dalam satu teks. Negatif: ではない, lampau: であった."
+ },
+ "hedges-softeners": {
+  "t": "Pelunak dan ungkapan hati-hati",
+  "x": "Ungkapan hati-hati melunakkan pernyataan dan menghindari klaim keras: \"それはちょっと難しいですね\" (Itu agak sulit, sepertinya). ちょっと, なかなか, ～かもしれません, ～ではないでしょうか semuanya mengurangi daya tekan. Penolakan blak-blakan seperti 無理です terdengar kasar."
+ },
+ "opinion-phrases": {
+  "t": "Menyampaikan pendapat",
+  "x": "Awali pandangan Anda dengan frasa tetap: \"私の考えでは、この計画は無理だと思います\" (Menurut saya, rencana ini mustahil). Lainnya: ～と思います, ～ではないでしょうか, ～と考えられます. Tambahkan alasan sesudahnya. Lunakkan dengan と思います."
+ },
+ "shidai-depends": {
+  "t": "次第だ・によって決まる",
+  "x": "\"N 次第だ\" berarti 'tergantung N': \"成功するかどうかは、努力次第です\" (Berhasil atau tidaknya tergantung usaha). \"N によって決まる\" adalah bentuk kata kerjanya: \"料金は時間によって決まる\". \"V-stem 次第\" adalah pemakaian lain: 'begitu'."
+ },
+ "ni-oujite": {
+  "t": "に応じて・に従って",
+  "x": "\"N に応じて\" berarti 'sesuai dengan N': \"収入に応じて、税金が決まります\" (Pajak ditentukan sesuai penghasilan). \"N に従って\" berarti 'mengikuti aturan atau petunjuk': \"規則に従って、行動してください\". Yang pertama menyesuaikan diri, yang kedua menaati."
  }
 }

@@ -746,5 +746,309 @@
  "discourse-tsumari": {
   "t": "つまり・たとえば",
   "x": "\"つまり\" reformula con otras palabras: 'es decir, o sea': \"つまり、来ないということですか\" (O sea, ¿quieres decir que no vendrás?). \"たとえば\" introduce un ejemplo: \"たとえば、りんごやバナナです\". También \"すなわち\" es formal. Ejemplos: \"つまり、反対ですか\", \"たとえば、京都や奈良です\"."
+ },
+ "sonkei-forms": {
+  "t": "Verbos honoríficos: お〜になる y verbos especiales",
+  "x": "Para elevar a la persona de quien hablas, usa お＋raíz＋\"になる\" o un verbo especial: 言う→おっしゃる, 行く→いらっしゃる, 見る→ごらんになる, 食べる→召し上がる. \"先生が本をお読みになりました\" (El profesor leyó el libro). \"部長はもう帰られました\" (El gerente ya se fue a casa). Nunca los uses para tus propias acciones."
+ },
+ "kenjou-forms": {
+  "t": "Verbos humildes: お〜する y verbos especiales",
+  "x": "Para rebajarte a ti mismo, usa お＋raíz＋\"する\" o un verbo especial: 行く→伺う・参る, 言う→申す, 見る→拝見する, もらう→いただく. \"先生のお宅に伺います\" (Visitaré su casa, profesor). \"私が資料をお持ちします\" (Yo llevaré los documentos). Úsalos solo para tu propio lado, nunca para la persona a quien respetas."
+ },
+ "teineigo-gozaimasu": {
+  "t": "ございます y でございます: cortesía formal",
+  "x": "\"ございます\" es la forma muy cortés de ある, y \"でございます\" la de です. Se usan en tiendas, hoteles y anuncios. \"こちらが受付でございます\" (Esta es la recepción). \"おはようございます\" (Buenos días). El hablante lo usa para su propio lado o para algo neutro, no para una persona a quien se honra."
+ },
+ "o-te-kudasai": {
+  "t": "お〜ください: petición honorífica",
+  "x": "Pon お antes de la raíz del verbo y añade \"ください\" para una petición cortés a un cliente o superior: \"こちらでお待ちください\" (Espere aquí, por favor). Con verbos する usa ご: \"ご確認ください\" (Por favor, verifique). Es más respetuoso que ～てください. No lo uses para tus propias acciones."
+ },
+ "sasete-itadaku": {
+  "t": "させていただく: permiso humilde",
+  "x": "\"V-させていただく\" significa 'lo hago humildemente con su permiso' y se usa para tus propias acciones. \"本日は私が説明させていただきます\" (Hoy daré yo la explicación). Abusar de él suena pesado; úsalo cuando el permiso o el beneficio del oyente sea real. No lo uses para el acto de otra persona."
+ },
+ "itadaku-kudasaru": {
+  "t": "いただく y くださる: recibir y dar con cortesía",
+  "x": "\"くださる\" significa que una persona respetada me da algo: \"先生が教えてくださいました\" (El profesor me enseñó). \"いただく\" significa que recibo de una persona respetada: \"先生に教えていただきました\" (Me enseñó el profesor). Elige según quién actúa: el superior usa くださる, yo uso いただく."
+ },
+ "business-greetings": {
+  "t": "Fórmulas de negocios: お世話になっております",
+  "x": "Las fórmulas fijas abren y cierran la conversación de negocios. \"いつもお世話になっております\" se dice primero en llamadas y correos (Gracias por su apoyo constante). \"よろしくお願いいたします\" cierra una petición. \"お忙しいところ恐れ入ります\" pide disculpas por la molestia. Apréndelas como bloques fijos."
+ },
+ "keigo-email": {
+  "t": "Inicios y cierres de un correo formal",
+  "x": "Un correo formal tiene una estructura fija: saludo, presentación, el asunto, cierre. \"ご確認のほど、よろしくお願いいたします\" (Le ruego que lo verifique) es un cierre común. \"取り急ぎ、お礼まで\" (Solo para agradecerle, con prisa) cierra una nota breve. \"貴社ますますご繁栄のこととお慶び申し上げます\" abre una carta muy formal."
+ },
+ "ni-oite": {
+  "t": "において: en (formal)",
+  "x": "\"N において\" marca un lugar, un tiempo o un ámbito en el habla y la escritura formales; es como で. \"この分野において、彼は第一人者です\" (En este campo es la máxima figura). \"会議は東京において行われます\" (La reunión se celebra en Tokio). Ante un sustantivo usa ～における: \"日本における人口\"."
+ },
+ "ni-kansuru-modifier": {
+  "t": "に関する・についての: sobre, acerca de",
+  "x": "Para describir un sustantivo por su tema, usa \"N に関する\" o \"N についての\": \"環境に関する調査\" (una encuesta sobre el medio ambiente), \"日本についての本\" (un libro sobre Japón). Son las formas que modifican sustantivos de に関して y について. En títulos e informes se prefiere に関する."
+ },
+ "ni-yoru-to": {
+  "t": "によると・によれば: según",
+  "x": "\"N によると/によれば\" indica la fuente de una noticia y va seguido de un final de oídas como そうだ・ということだ・らしい: \"新聞によると、来月値上がりするそうです\" (Según el periódico, los precios subirán el mes que viene). No lo uses para tu propia opinión."
+ },
+ "ni-taishite-b2": {
+  "t": "に対する・に対して: hacia, en contraste con",
+  "x": "\"N に対して\" muestra el destinatario de una acción o sentimiento, o un contraste: \"客に対して失礼です\" (Es una falta de respeto hacia los clientes); \"兄は静かなのに対して、弟はにぎやかだ\" (Mi hermano mayor es tranquilo, mientras que el menor es animado). Ante un sustantivo: に対する. \"環境問題に対する関心\"."
+ },
+ "ni-shitagatte": {
+  "t": "にしたがって・につれて: a medida que",
+  "x": "\"A にしたがって/につれて B\" dice que B cambia a medida que cambia A: \"年をとるにつれて、体力が落ちます\" (A medida que uno envejece, decae la fuerza). A y B deben ser cambios, no estados fijos. につれて no admite en B una orden ni la voluntad."
+ },
+ "ni-totte": {
+  "t": "にとって: para, desde el punto de vista de",
+  "x": "\"N にとって\" indica la persona o el grupo cuyo punto de vista se adopta: \"私にとって、家族は一番大切です\" (Para mí, la familia es lo más importante). Va seguido de un juicio como 大切・難しい・重要. No lo uses con un verbo de acción; para eso usa のために."
+ },
+ "to-shite-wa": {
+  "t": "としては・にしては: como, teniendo en cuenta",
+  "x": "\"N としては\" significa 'como N': \"私としては賛成です\" (En cuanto a mí, estoy de acuerdo). \"N にしては\" significa 'para ser N, inesperadamente': \"子どもにしては、よく知っています\" (Sabe mucho para ser un niño). El primero da una postura; el segundo, un desajuste con lo esperado."
+ },
+ "wo-chuushin-ni": {
+  "t": "を中心に: centrado en",
+  "x": "\"N を中心に(して)\" dice que N es el centro o la parte principal: \"駅を中心に、店が集まっています\" (Las tiendas se concentran alrededor de la estación). También para un foco principal: \"音楽を中心に、文化を学ぶ\" . Ante un sustantivo: を中心とした."
+ },
+ "wo-hajime": {
+  "t": "をはじめ: empezando por",
+  "x": "\"N をはじめ(として), ...\" nombra primero el ejemplo más importante y luego otros: \"社長をはじめ、全員が出席しました\" (Asistieron todos, empezando por el presidente). Va seguido de un grupo de cosas similares. Úsalo para una lista amplia, no para un simple orden."
+ },
+ "ni-kakete-mo": {
+  "t": "にかけては・にわたって: ámbito y alcance",
+  "x": "\"N にわたって\" muestra un amplio alcance de tiempo o espacio: \"三日間にわたって、会議が開かれました\" (La reunión se celebró durante tres días). \"N にかけては\" significa 'en cuanto a la habilidad en N': \"料理にかけては、彼女が一番です\" (En cuanto a cocinar, ella es la mejor)."
+ },
+ "bakari-ka": {
+  "t": "ばかりか: no solo, sino también",
+  "x": "\"A ばかりか B\" añade a A un B más fuerte o más sorprendente: \"彼は英語ばかりか、中国語も話せます\" (Habla no solo inglés sino también chino). B suele llevar も o さえ. Es bastante formal; だけでなく es una alternativa neutra."
+ },
+ "ue-ni": {
+  "t": "うえに: además",
+  "x": "\"A うえに B\" añade a A un B del mismo tipo (bueno+bueno o malo+malo): \"この店は安いうえに、おいしいです\" (Esta tienda es barata y además deliciosa). Se une a la forma simple; los sustantivos llevan の y los adjetivos な llevan な."
+ },
+ "ue-de": {
+  "t": "うえで: al hacer, tras hacer",
+  "x": "\"V-る/Nの うえで\" significa 'en el proceso de hacer': \"契約するうえで、注意が必要です\" (Se necesita cuidado al firmar un contrato). \"V-たうえで\" significa 'tras hacer y sobre esa base': \"よく相談したうえで、決めます\" (Decidiré tras consultarlo bien)."
+ },
+ "hanmen": {
+  "t": "反面・一方で: por otro lado",
+  "x": "\"A 反面/一方で B\" muestra dos caras de una misma cosa: \"便利な反面、危険もあります\" (Es cómodo, pero también hay peligros). A y B son el lado bueno y el malo del mismo sujeto. 一方で también puede contraponer dos hechos distintos."
+ },
+ "kawari-ni": {
+  "t": "かわりに: en lugar de, a cambio",
+  "x": "\"N のかわりに\" significa 'en lugar de N': \"肉のかわりに、豆腐を使います\" (Uso tofu en lugar de carne). \"V-るかわりに\" significa 'a cambio de': \"手伝ってもらうかわりに、昼ご飯をおごります\" (A cambio de la ayuda, te invito a comer)."
+ },
+ "nimo-kakawarazu": {
+  "t": "にもかかわらず: a pesar de",
+  "x": "\"A にもかかわらず B\" dice que B ocurre a pesar de A, de modo formal: \"雨にもかかわらず、大勢の人が集まりました\" (A pesar de la lluvia, se reunió mucha gente). Antes van formas simples; los sustantivos y adjetivos な no llevan だ. B es un hecho, no una petición."
+ },
+ "kuse-ni": {
+  "t": "くせに: a pesar de (crítica)",
+  "x": "\"A くせに B\" critica a alguien porque B va contra lo que A hace esperar: \"知っているくせに、教えてくれません\" (Lo sabe y aun así no me lo dice). Lleva reproche o desprecio, así que no lo uses con una persona respetada ni contigo mismo a la ligera."
+ },
+ "monono": {
+  "t": "ものの・とはいえ: aunque",
+  "x": "\"A ものの B\" admite A pero dice que B va en sentido contrario: \"頭では分かっているものの、行動できません\" (Lo entiendo con la cabeza, pero no puedo actuar). Su tono formal conviene a la escritura. \"とはいえ\" funciona de forma parecida: \"春とはいえ、まだ寒い\"."
+ },
+ "nagara-mo": {
+  "t": "ながらも: aun así, aunque",
+  "x": "\"A ながらも B\" significa 'aunque A, B': \"貧しいながらも、幸せに暮らしました\" (Vivieron felices, aunque pobres). Sigue a la raíz de un verbo, a un adjetivo い o a un sustantivo. El sujeto es el mismo en ambas partes. No es el ながら de 'al mismo tiempo'."
+ },
+ "tokoro-ga": {
+  "t": "ところが: pero, para mi sorpresa",
+  "x": "\"ところが\" inicia una oración nueva cuyo hecho es lo contrario de lo esperado: \"早く着いた。ところが、店は閉まっていた\" (Llegué temprano. Pero la tienda estaba cerrada). Informa de un resultado sorprendente, no de una petición ni de una opinión. \"それなのに\" es más emotivo."
+ },
+ "dake-atte": {
+  "t": "だけあって・だけに: como cabe esperar de",
+  "x": "\"A だけあって B\" dice que B es justo lo que A hace esperar: \"専門家だけあって、詳しいですね\" (Como cabe esperar de un experto, sabe mucho). A es una condición o un esfuerzo, y B un buen resultado. \"だけに\" también puede añadir presión."
+ },
+ "okage-sei": {
+  "t": "おかげで・せいで: gracias a, por culpa de",
+  "x": "\"おかげで\" da una causa buena, \"せいで\" una mala: \"薬のおかげで、すぐ治りました\" (Gracias a la medicina, me curé pronto). \"寝坊したせいで、遅刻した\" (Por haberme quedado dormido, llegué tarde). El resultado ya ocurrió. Para una causa neutra usa ために."
+ },
+ "kara-koso": {
+  "t": "からこそ: precisamente porque",
+  "x": "\"A からこそ B\" subraya que A, y nada más, es la verdadera razón de B: \"努力したからこそ、成功しました\" (Precisamente porque me esforcé, tuve éxito). Se usa para una razón de la que se está seguro, a menudo positiva."
+ },
+ "bakari-ni": {
+  "t": "ばかりに: solo porque",
+  "x": "\"A ばかりに B\" dice que, solo por A, resultó un mal efecto B: \"油断したばかりに、失敗しました\" (Solo por bajar la guardia, fracasé). Expresa arrepentimiento. Usa la forma simple; los sustantivos llevan な o だった."
+ },
+ "totan": {
+  "t": "とたん・や否や: en cuanto",
+  "x": "\"V-たとたん(に) B\" significa que B ocurre en el instante en que ocurrió A, a menudo de forma inesperada: \"ドアを開けたとたん、猫が飛び出しました\" (En cuanto abrí la puerta, el gato salió corriendo). B es un hecho pasado, no una orden ni una voluntad. \"や否や\" es más rígido: \"ベルが鳴るや否や\"."
+ },
+ "uchi-ni-b2": {
+  "t": "ないうちに・ているうちに",
+  "x": "\"V-ないうちに\" significa 'antes de que cambie': \"暗くならないうちに帰りましょう\" (Volvamos a casa antes de que oscurezca). \"V-ているうちに\" significa 'mientras algo continúa, ocurre un cambio': \"話しているうちに、仲良くなった\" (Mientras hablábamos, nos hicimos amigos)."
+ },
+ "tsutsu": {
+  "t": "つつ・つつある",
+  "x": "\"V-stem つつ\" significa hacer dos cosas a la vez en la escritura: \"歩きつつ考える\" (pensar mientras se camina), o 'aunque': \"悪いと知りつつ\". \"V-stem つつある\" dice que un cambio está en curso: \"景気は回復しつつあります\" (La economía se está recuperando)."
+ },
+ "ba-hodo": {
+  "t": "ば〜ほど: cuanto más, más",
+  "x": "\"V-ば V-るほど\" dice que, al aumentar una cosa, aumenta también otra: \"読めば読むほど、面白くなります\" (Cuanto más leo, más interesante se vuelve). Con adjetivos: \"安ければ安いほどいい\". Ambas partes repiten la misma palabra."
+ },
+ "dokoro-ka": {
+  "t": "どころか・どころではない",
+  "x": "\"A どころか B\" niega A y dice B, lo contrario o algo más extremo: \"忙しくて、休むどころではありません\" (Estoy tan ocupado que descansar es imposible). \"漢字どころか、ひらがなも読めない\" (No sabe leer ni hiragana, y mucho menos kanji)."
+ },
+ "ta-mama": {
+  "t": "たまま・っぱなし: dejado tal cual",
+  "x": "\"V-たまま\" significa que ese estado continúa sin cambios: \"電気をつけたまま、寝てしまいました\" (Me quedé dormido con la luz encendida). \"V-っぱなし\" significa dejar algo tal cual, a menudo con reproche: \"窓を開けっぱなしにする\". Usa verbos de cambio, no la misma acción que el estado."
+ },
+ "tokoro-datta": {
+  "t": "ところだった: casi",
+  "x": "\"V-るところだった\" dice que algo estuvo a punto de ocurrir pero no ocurrió: \"もう少しで遅刻するところでした\" (Casi llego tarde). Suele usarse con あやうく o もう少しで. Es un relato en pasado de algo que se evitó por poco."
+ },
+ "kakeru-kakeru": {
+  "t": "〜かける・きる・つづける・だす",
+  "x": "Se añaden a la raíz de un verbo para indicar la fase: \"かける\" = a medias, \"だす\" = empezar de repente, \"つづける\" = seguir, \"きる\" = hacer por completo. \"この本は三日で読みきれます\" (Puedo terminar de leer este libro en tres días). \"急に雨が降りだした\" (De repente empezó a llover)."
+ },
+ "you-ni-iu": {
+  "t": "ように言う・頼む・注意する",
+  "x": "Para referir una orden o petición, usa \"V-るように言う/頼む/注意する\"; una petición negativa usa ないように: \"先生は静かにするように言いました\" (El profesor nos dijo que guardáramos silencio). \"遅れないように注意した\" (Advertí que no llegaran tarde). Es discurso indirecto."
+ },
+ "you-ni-naru-b2": {
+  "t": "ようになっている・ことになっている",
+  "x": "\"V-ことになっている\" expresa una regla o un plan: \"ここでは靴を脱ぐことになっています\" (Aquí hay que quitarse los zapatos). \"V-ようになっている\" expresa cómo funciona una máquina o un sistema: \"このドアは自動で開くようになっている\" (Esta puerta se abre automáticamente)."
+ },
+ "ni-chigainai": {
+  "t": "にちがいない: seguramente",
+  "x": "\"A にちがいない\" expresa una fuerte convicción basada en pruebas: \"彼は犯人にちがいありません\" (Seguro que él es el culpable). Antes va la forma simple; los sustantivos y adjetivos な no llevan だ. Es para la certeza propia del hablante, no para hechos conocidos directamente."
+ },
+ "osore-ga-aru": {
+  "t": "おそれがある・かねない",
+  "x": "\"V-るおそれがある\" advierte de un posible mal resultado: \"台風で被害が出るおそれがあります\" (Existe el riesgo de daños por el tifón). \"V-stem かねない\" también advierte: \"このままでは事故が起きかねない\" (Así, podría ocurrir un accidente). Úsalos solo para cosas malas."
+ },
+ "kaneru-gatai": {
+  "t": "かねる・がたい: difícil de",
+  "x": "\"V-stem かねる\" rechaza con cortesía: \"その意見には賛成しかねます\" (No puedo estar de acuerdo con esa opinión). \"V-stem がたい\" dice que algo es difícil de hacer por motivos emocionales: \"信じがたい話\" (una historia difícil de creer). No confundas かねる con かねない, que significa 'bien podría'."
+ },
+ "zaru-wo-enai": {
+  "t": "ざるを得ない: no tener más remedio",
+  "x": "\"V-ざるを得ない\" significa que no puedes evitar hacerlo, contra tu voluntad: \"会社の命令なので、行かざるを得ません\" (Es una orden de la empresa, así que no tengo más remedio que ir). Usa la raíz de ない con ざる; する pasa a せざる."
+ },
+ "nai-wake-ni-wa": {
+  "t": "ないわけにはいかない",
+  "x": "\"V-ないわけにはいかない\" significa que no puedes evitar hacerlo por deber o por las circunstancias: \"今日は出席しないわけにはいきません\" (No puedo dejar de asistir hoy). Su contrapartida \"V-るわけにはいかない\" significa que no puedes hacerlo."
+ },
+ "zu-ni-wa-irarenai": {
+  "t": "ないではいられない・ずにはいられない",
+  "x": "\"V-ないではいられない\" y \"V-ずにはいられない\" significan que uno no puede evitar hacerlo, por un sentimiento fuerte: \"その話を聞いて、笑わずにはいられませんでした\" (Al oír la historia, no pude evitar reírme). する pasa a せずには."
+ },
+ "te-tamaranai": {
+  "t": "てたまらない・てしかたがない",
+  "x": "\"V-て/Aくてたまらない\" dice que un sentimiento o una sensación es insoportable: \"眠くてたまりません\" (Tengo un sueño insoportable). てしかたがない es parecido: \"心配でしかたがない\". Se usa sobre todo para el sentimiento del propio hablante."
+ },
+ "tagaru-garu": {
+  "t": "たがる・がる: deseo de tercera persona",
+  "x": "\"たい\" no puede mostrar directamente el deseo de otra persona. Usa \"V-たがる\" para una tercera persona: \"子どもは新しいおもちゃを欲しがっています\" (El niño quiere un juguete nuevo). Para sentimientos usa \"A-がる\": \"寒がる\" (sentir frío). La primera persona usa たい."
+ },
+ "bekarazu": {
+  "t": "べからず・てはならない: prohibiciones escritas",
+  "x": "\"V-るべからず\" y \"V-てはならない\" son prohibiciones escritas en carteles y reglamentos: \"芝生に入るべからず\" (No pisar el césped). \"ここでたばこを吸ってはならない\". Son más rígidas que ～てはいけません. する usa するべからず."
+ },
+ "moraemasenka": {
+  "t": "てもらえませんか・ていただけませんか",
+  "x": "\"V-てもらえませんか\" pide con cortesía si alguien puede hacer algo por ti. \"V-ていただけませんか\" es más cortés: \"資料を送っていただけませんか\" (¿Podría enviarme los documentos?). La pregunta en forma negativa es más suave que ください."
+ },
+ "moshi-ba-tara": {
+  "t": "もし〜たら・ば・なら",
+  "x": "\"もし\" marca una hipótesis y se empareja con たら, ば o なら: \"もし宝くじに当たったら、世界旅行をします\" (Si me tocara la lotería, daría la vuelta al mundo). たら es el más general; ば va bien con condiciones generales; なら introduce un tema."
+ },
+ "to-sureba": {
+  "t": "とすれば・としたら・とすると",
+  "x": "\"A とすれば/としたら/とすると B\" significa 'si suponemos A, entonces B': \"行くとしたら、いつがいいですか\" (Si fuéramos, ¿cuándo sería bueno?). Trata de una suposición aún no cierta; B es un pensamiento o una pregunta, no un resultado."
+ },
+ "ta-toshite-mo": {
+  "t": "たとえ〜ても・としても: aunque",
+  "x": "\"たとえ V-ても/V-たとしても\" significa que, incluso en un caso dado, el resultado no cambia: \"たとえ失敗しても、後悔しません\" (Aunque fracase, no me arrepentiré). たとえ se añade a menudo para dar énfasis."
+ },
+ "nai-kagiri": {
+  "t": "ないかぎり・かぎり",
+  "x": "\"V-ないかぎり B\" significa 'a menos que ocurra A, B continúa': \"雨が降らないかぎり、試合は行われます\" (A menos que llueva, el partido se jugará). \"V-るかぎり\" significa 'mientras': \"生きているかぎり、忘れません\" (Mientras viva, no lo olvidaré)."
+ },
+ "nara-no": {
+  "t": "なら〜のに: contrario a la realidad",
+  "x": "\"A なら/ば B のに\" lamenta lo que no es cierto: \"お金があれば、買えるのに\" (Si tuviera dinero, podría comprarlo). Los lamentos sobre el pasado usan たら〜のに o ば〜のに con una forma pasada: \"早く起きていれば、間に合ったのに\"."
+ },
+ "sae-ba": {
+  "t": "さえ〜ば: con tal de que",
+  "x": "\"N さえ V-ば\" significa que una sola condición basta: \"時間さえあれば、行きたいです\" (Con que tuviera tiempo, me gustaría ir). Con un verbo: \"V-stem さえすれば\". Expresa una condición mínima."
+ },
+ "dewa-nai-ka": {
+  "t": "ではないか・じゃないか",
+  "x": "\"じゃないか\" se usa para sentimiento, confirmación o invitación. El tono descendente muestra sorpresa: \"これは便利じゃないか\" (¡Qué práctico es esto!). V-よう＋じゃないか invita: \"行こうじゃないか\" (¡Vamos!). Es masculino e informal."
+ },
+ "yoo-da-hearsay": {
+  "t": "ということだ・とのことだ",
+  "x": "\"ということだ/とのことだ\" transmite lo que se ha oído, de modo más formal que そうだ: \"会議は中止になるということです\" (He oído que se cancelará la reunión). とのことだ subraya un mensaje directo. Se usa para lo que oíste de una fuente."
+ },
+ "mono-da": {
+  "t": "ものだ・ものではない",
+  "x": "\"V-たものだ\" recuerda hábitos pasados con nostalgia: \"子どものころは、よく川で遊んだものだ\" (De niño jugaba a menudo en el río). \"V-るものだ\" expresa una verdad general: \"人は変わるものだ\". \"V-るものではない\" significa que no se debe."
+ },
+ "no-dewa-nai-ka": {
+  "t": "んじゃない・のではないか",
+  "x": "\"のではないか\" expresa con suavidad una duda u opinión: \"それは間違いではないでしょうか\" (¿No será un error?). Informal: \"んじゃない?\" \"〜のではないかと思う\" es una forma más suave de dar una opinión. Evita una afirmación tajante."
+ },
+ "ka-na-kana": {
+  "t": "かな・かしら・だろうか",
+  "x": "\"かな\" (informal), \"かしら\" (suave, a menudo femenino) y \"だろうか\" (escrito) expresan una duda en voz alta: \"明日は晴れるかな\" (Me pregunto si mañana hará sol). No son una pregunta al oyente; para eso usa ですか."
+ },
+ "kanji-reading": {
+  "t": "Lectura on'yomi y kun'yomi",
+  "x": "La mayoría de los kanji tienen una lectura on'yomi (de origen chino, usada en compuestos) y una kun'yomi (japonesa nativa, usada sola). \"山の上に、山頂があります\" (En lo alto de la montaña hay una cumbre). 山 es やま solo, pero さん en compuestos como 山頂. Aprende palabras, no solo kanji."
+ },
+ "jukugo-structure": {
+  "t": "Estructura de los compuestos de kanji",
+  "x": "Los compuestos de dos kanji siguen patrones: significados parecidos (producción 生産), opuestos (大小), modificador + sustantivo (高山), verbo + objeto (読書). \"経済が発展しています\" (La economía se está desarrollando). Ver el patrón ayuda a adivinar palabras nuevas."
+ },
+ "keiyoushi-sa-mi": {
+  "t": "〜さ・〜み: sustantivar adjetivos",
+  "x": "Añade \"さ\" a la raíz de un adjetivo para formar un sustantivo de grado: \"この橋の長さは百メートルです\" (La longitud de este puente es de 100 m). \"み\" da una cualidad percibida: \"甘み\", \"悲しみ\". さ es productivo; み se limita a ciertas palabras."
+ },
+ "mei-kanji-prefix": {
+  "t": "Prefijos 不・無・非・未",
+  "x": "Estos prefijos niegan un sustantivo: 不 (不便 incómodo), 無 (無料 gratis), 非 (非常識 contrario al sentido común), 未 (未成年 menor de edad). \"不便な所に住んでいます\" (Vivo en un lugar incómodo). Cada uno se combina con palabras fijas; apréndelas como bloques."
+ },
+ "katakana-gairaigo": {
+  "t": "Préstamos y abreviaturas",
+  "x": "El katakana escribe préstamos y formas abreviadas: スマートフォン→スマホ, パーソナルコンピューター→パソコン. \"スマホでアプリを使います\" (Uso aplicaciones en mi teléfono). Los cambios de sonido pueden diferir del inglés, así que aprende cada palabra."
+ },
+ "numbers-writing": {
+  "t": "Numerales en kanji y cifras grandes",
+  "x": "El japonés cuenta las cifras grandes en unidades de 万 (diez mil) y 億 (cien millones): 三千二百万 = 32.000.000. \"売り上げは三千二百万円でした\" (Las ventas fueron de 32 millones de yenes). Se agrupa de cuatro en cuatro cifras, no de tres en tres."
+ },
+ "passive-written": {
+  "t": "Pasiva en estilo periodístico",
+  "x": "La prensa prefiere la pasiva para centrarse en el hecho: \"新しい法律が発表されました\" (Se anunció una nueva ley). El agente suele omitirse. Usa V-あれる／られる con verbos ordinarios y される con verbos する. El agente, si se muestra, lleva に."
+ },
+ "nominal-style": {
+  "t": "Estilo nominal en la escritura",
+  "x": "Los avisos formales condensan los verbos en sustantivos: \"会議の開催は来週の予定です\" (La reunión está prevista para la próxima semana). En lugar de 会議を開きます se usa 会議の開催. Finales típicos son 予定です, を実施, の見込み. Suena objetivo."
+ },
+ "da-dearu": {
+  "t": "Estilo だ・である en la escritura",
+  "x": "Los ensayos e informes usan el estilo llano \"だ・である\" en lugar de です・ます: \"これは重要な問題である\" (Este es un problema importante). No los mezcles con です・ます en un mismo texto. Negativo: ではない, pasado: であった."
+ },
+ "hedges-softeners": {
+  "t": "Atenuadores y evasivas",
+  "x": "Los atenuadores suavizan una frase y evitan afirmar con dureza: \"それはちょっと難しいですね\" (Me temo que eso es un poco difícil). ちょっと, なかなか, ～かもしれません, ～ではないでしょうか restan fuerza. Un rechazo tajante como 無理です suena brusco."
+ },
+ "opinion-phrases": {
+  "t": "Cómo dar opiniones",
+  "x": "Introduce tu punto de vista con fórmulas fijas: \"私の考えでは、この計画は無理だと思います\" (En mi opinión, este plan es imposible). Otras: ～と思います, ～ではないでしょうか, ～と考えられます. Añade una razón después. Suaviza con と思います."
+ },
+ "shidai-depends": {
+  "t": "次第だ・によって決まる",
+  "x": "\"N 次第だ\" significa 'depende de N': \"成功するかどうかは、努力次第です\" (Que tengas éxito depende del esfuerzo). \"N によって決まる\" es la forma verbal: \"料金は時間によって決まる\". \"V-stem 次第\" es otro uso: 'en cuanto'."
+ },
+ "ni-oujite": {
+  "t": "に応じて・に従って",
+  "x": "\"N に応じて\" significa 'conforme a N': \"収入に応じて、税金が決まります\" (Los impuestos se fijan según los ingresos). \"N に従って\" significa 'siguiendo reglas o instrucciones': \"規則に従って、行動してください\". El primero se adapta; el segundo obedece."
  }
 }
