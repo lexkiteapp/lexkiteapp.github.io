@@ -74,7 +74,7 @@ for (const [u, k, h, b] of [['u_learner1', 'meta', 'h_meta', sampleMeta], ['u_le
   sql.prepare('INSERT INTO docs (uid, k, h, body, updated) VALUES (?, ?, ?, ?, ?)').run(u, k, h, b, now);
 const docsOf = uid => sql.prepare('SELECT COUNT(*) AS c FROM docs WHERE uid = ?').get(uid).c;
 
-console.log('0. Nâng lược đồ sync 2 → 3 trên D1 production cũ (cột cc):');
+console.log('0. Nâng lược đồ sync 2 → 4 trên D1 production cũ (cột cc, lang):');
 // Giả lập D1 đang chạy: đã ghi schema_ver sync=2, bảng users chưa có cc, đã có người dùng. Gọi /api/sync TRƯỚC admin (admin.js tự thêm cột, sẽ che lỗi).
 sql.exec('CREATE TABLE IF NOT EXISTS schema_ver (k TEXT PRIMARY KEY, v INTEGER NOT NULL, at INTEGER) WITHOUT ROWID');
 sql.prepare('INSERT INTO schema_ver (k, v, at) VALUES (?, ?, ?)').run('sync', 2, now - 864e5);
@@ -83,10 +83,12 @@ sql.prepare('INSERT INTO schema_ver (k, v, at) VALUES (?, ?, ?)').run('sync', 2,
   assert.equal((await sync('u_learner2', { op: 'pull', have: {} })).s, 200, 'đồng bộ chạy được ngay trong lượt nâng lược đồ');
   assert.ok(sql.prepare('PRAGMA table_info(users)').all().some(c => c.name === 'cc'), 'once(sync, 3) thêm cột cc trên D1 đang ở phiên bản 2');
   assert.ok(sql.prepare("SELECT 1 FROM sqlite_master WHERE type = 'index' AND name = 'idx_users_cc'").get(), 'tạo chỉ mục idx_users_cc');
-  assert.equal(sql.prepare("SELECT v FROM schema_ver WHERE k = 'sync'").get().v, 3, 'ghi phiên bản lược đồ 3');
+  assert.ok(sql.prepare('PRAGMA table_info(users)').all().some(c => c.name === 'lang'), 'once(sync, 4) thêm cột lang (ngôn ngữ giao diện)');
+  assert.ok(sql.prepare("SELECT 1 FROM sqlite_master WHERE type = 'index' AND name = 'idx_users_lang'").get(), 'tạo chỉ mục idx_users_lang');
+  assert.equal(sql.prepare("SELECT v FROM schema_ver WHERE k = 'sync'").get().v, 4, 'ghi phiên bản lược đồ 4');
   assert.deepEqual(sql.prepare('SELECT uid, email, name, created, seen, plat, n FROM users ORDER BY uid').all(), before, 'dữ liệu người dùng cũ giữ nguyên');
   assert.equal(sql.prepare('SELECT COUNT(*) AS c FROM users WHERE cc IS NULL').get().c, before.length, 'tài khoản cũ: cc = NULL (nhóm "chưa rõ"), không đoán'); }
-console.log('✓ chỉ THÊM cột/chỉ mục (không đổi/xoá), dữ liệu cũ nguyên vẹn, phiên bản 2 → 3');
+console.log('✓ chỉ THÊM cột/chỉ mục (không đổi/xoá), dữ liệu cũ nguyên vẹn, phiên bản 2 → 4');
 
 console.log('1. Cổng quản trị:');
 assert.equal((await adm('userBlock', { uid: 'u_learner1', blocked: 1, confirm: 'learner1@lexkite.com' }, null)).s, 403, 'không token → 403');
@@ -143,6 +145,35 @@ console.log('3b. Quốc gia & bộ lọc tab Người dùng:');
   assert.match(sql.prepare("EXPLAIN QUERY PLAN SELECT uid FROM users WHERE cc = 'VN'").all().map(x => x.detail).join(' '), /idx_users_cc/, 'lọc quốc gia dùng chỉ mục');
   sql.prepare("DELETE FROM users WHERE uid = 'u_cc'").run(); }
 console.log('✓ quốc gia từ Cloudflare (không IP), đếm/lọc/CSV, ngày tham gia, sắp xếp, đọc theo chỉ mục');
+
+console.log('3c. Ngôn ngữ giao diện + add-on (plat ext) – lưu, hiện, lọc:');
+{ const row = uid => sql.prepare('SELECT plat, lang FROM users WHERE uid = ?').get(uid), back = uid => sql.prepare('UPDATE users SET seen = seen - 7200000 WHERE uid = ?').run(uid);
+  assert.equal((await sync('u_ext', { op: 'pull', have: {}, plat: 'ext', lang: 'ko' })).s, 200);
+  assert.deepEqual({ ...row('u_ext') }, { plat: 'ext', lang: 'ko' }, 'web có cầu nối add-on → plat ext + ngôn ngữ giao diện');
+  assert.equal((await sync('u_web', { op: 'pull', have: {}, lang: 'pt-BR' })).s, 200);
+  assert.deepEqual({ ...row('u_web') }, { plat: 'web', lang: 'pt-BR' }, 'web thường → plat web, lang có vùng');
+  back('u_web'); await sync('u_web', { op: 'pull', have: {}, lang: "vi'; DROP TABLE users; --" }); assert.equal(row('u_web').lang, 'pt-BR', 'lang bẩn bị bỏ, giữ giá trị cũ');
+  back('u_web'); await sync('u_web', { op: 'pull', have: {} }); assert.equal(row('u_web').lang, 'pt-BR', 'máy cũ không gửi lang → giữ giá trị cũ');
+  back('u_web'); await sync('u_web', { op: 'pull', have: {}, lang: 'ja' }); assert.equal(row('u_web').lang, 'ja', 'đổi ngôn ngữ → cập nhật ở lượt ghi kế tiếp');
+  assert.deepEqual(SyncApi.userMeta('capacitor://localhost', { plat: 'ext' }), { plat: 'ios', lang: null }, 'app iOS không bị gợi ý ext ghi đè');
+  assert.deepEqual(SyncApi.userMeta('https://localhost', { plat: 'ext', lang: 'ar' }), { plat: 'android', lang: 'ar' }, 'app Android giữ android');
+  assert.equal(SyncApi.userMeta('https://lexkite.com', { plat: 'ios' }).plat, 'web', 'web không tự nhận là iOS');
+  assert.equal(SyncApi.userMeta('chrome-extension://abc', {}).plat, 'ext', 'Origin add-on → ext');
+  assert.equal(SyncApi.userMeta('', { lang: 'x'.repeat(40) }).lang, null, 'lang quá dài bị bỏ');
+  const r = (await adm('users', {})).j;
+  assert.equal(r.rows.find(u => u.uid === 'u_ext').lang, 'ko', 'cột ngôn ngữ trong danh sách');
+  assert.deepEqual(r.langs.find(x => x.k === 'ko'), { k: 'ko', n: 1 }, 'đếm người dùng theo ngôn ngữ');
+  assert.ok(r.langs.find(x => x.k === ''), 'tài khoản chưa đồng bộ lại → nhóm "chưa rõ"');
+  assert.deepEqual((await adm('users', { lang: 'ko' })).j.rows.map(u => u.uid), ['u_ext'], 'lọc theo ngôn ngữ');
+  assert.deepEqual((await adm('users', { plat: 'ext' })).j.rows.map(u => u.uid), ['u_ext'], 'lọc nền tảng add-on');
+  assert.equal((await adm('users', { lang: '??' })).j.rows.every(u => u.lang == null), true, 'lọc "chưa rõ ngôn ngữ"');
+  assert.equal((await adm('users', { lang: "ko' OR 1=1 --" })).j.filtered, (await adm('users', {})).j.filtered, 'mã bẩn bị bỏ qua (không chèn SQL)');
+  assert.equal((await adm('users', { sort: 'lang', dir: 'asc' })).s, 200, 'sắp xếp theo ngôn ngữ (danh sách trắng)');
+  assert.equal((await adm('usersExport', { lang: 'ko' })).j.rows[0].lang, 'ko', 'CSV có ngôn ngữ');
+  assert.equal((await adm('user', { uid: 'u_ext' })).j.user.lang, 'ko', 'hồ sơ người dùng có ngôn ngữ');
+  assert.match(sql.prepare("EXPLAIN QUERY PLAN SELECT uid FROM users WHERE lang = 'ko'").all().map(x => x.detail).join(' '), /idx_users_lang/, 'lọc ngôn ngữ dùng chỉ mục');
+  for (const u of ['u_ext', 'u_web']) sql.prepare('DELETE FROM users WHERE uid = ?').run(u); }
+console.log('✓ lang + plat ext lưu đúng, giữ cũ khi thiếu/bẩn, hiện/lọc/CSV/hồ sơ ở trang quản trị');
 
 console.log('4. Đặt lại & khôi phục:');
 { const r = await adm('userReset', { uid: 'u_learner1', confirm: 'learner1@lexkite.com' });
