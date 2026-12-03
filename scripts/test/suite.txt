@@ -269,6 +269,7 @@ node scripts/test/headers.mjs
 node scripts/test/static-routes.mjs
 node scripts/test/words-r2-fn.mjs
 node scripts/test/words-r2-present.mjs
+node scripts/test/words-noindex-dyn.mjs dist dist-words
 node scripts/test/cf-words-cache.mjs
 node scripts/test/ci-wait-budget.mjs
 node scripts/test/layout-guards.mjs
@@ -348,6 +349,7 @@ node scripts/target/exam-es-check.mjs
 node scripts/target/exam-es-check.mjs --tl fr
 node scripts/test/es-exam.mjs
 node scripts/test/fr-exam.mjs
+node scripts/test/pt-exam.mjs
 node scripts/test/grammar-inventory.mjs
 node scripts/grammar/build-lazy-idx.mjs
 node scripts/test/grammar-lazy.mjs

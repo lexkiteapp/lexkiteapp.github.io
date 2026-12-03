@@ -114,7 +114,7 @@ Short channels such as Slack, Teams or text messages need shorter politeness. A 
 - *"Thanks, that is really helpful."*
 - *"No rush, but could you look at this before Friday?"*
 
-On the phone, start with who you are and why you are calling: *"Hello, this is Linh from Finance. I am calling about the invoice."* If you need time, say *"Could you hold on for a moment?"* and not just *"Wait."* Close with *"Thanks for your help. Have a good day."* Our [business phone calls guide](/en/blog/business-phone-calls-in-english-guide/) has full call scripts.
+On the phone, start with who you are and why you are calling: *"Hello, this is Linh from Finance. I am calling about the invoice."* If you need time, say *"Could you hold on for a moment?"* and not just *"Wait."* Close with *"Thanks for your help. Have a good day."* Our [business phone calls guide](/en/blog/business-phone-calls-in-english-guide/) has full call scripts. If you talk to customers rather than colleagues, our list of [customer service English phrases](/en/blog/customer-service-english-phrases/) covers apologies, holds and transfers.
 
 ## Polite emails
 

@@ -1,0 +1,752 @@
+{
+ "domination": {
+  "mis": [
+   {
+    "w": "Their domination on the market lasted years.",
+    "r": "Their domination of the market lasted years.",
+    "why": "Domination takes of before the thing controlled, not on."
+   },
+   {
+    "w": "The team showed a complete dominate in the final.",
+    "r": "The team showed complete domination in the final.",
+    "why": "Dominate is the verb; after an adjective like complete you need the noun domination."
+   }
+  ],
+  "u": "Domination stresses power used over others, often with a negative or forceful tone: male domination, foreign domination. Dominance is more neutral and common in sport, business and biology (the team's dominance, genetic dominance). Use domination of plus the thing controlled. It is usually uncountable, and the jokey phrase world domination is common in informal writing about ambitious companies."
+ },
+ "elevation": {
+  "mis": [
+   {
+    "w": "The town is in an elevation of 800 metres.",
+    "r": "The town is at an elevation of 800 metres.",
+    "why": "When giving a height, elevation is used with the preposition at."
+   },
+   {
+    "w": "The elevation of the hotel is high, so it has forty floors.",
+    "r": "The hotel is tall, so it has forty floors.",
+    "why": "Elevation describes how high a place is above sea level, not how tall a building is."
+   }
+  ],
+  "u": "Elevation is a technical-sounding word for how high a place sits above sea level, common in geography, hiking and weather reports. Altitude is very close but is used more for aircraft and the air itself, while height is the everyday word for people and objects. The plural higher elevations means high areas in general: snow is expected at higher elevations."
+ },
+ "embryo": {
+  "mis": [
+   {
+    "w": "The embryoes were stored in the lab.",
+    "r": "The embryos were stored in the lab.",
+    "why": "The plural of embryo is embryos, without an e."
+   },
+   {
+    "w": "At six months of pregnancy, the embryo can hear sounds.",
+    "r": "At six months of pregnancy, the fetus can hear sounds.",
+    "why": "After about eight weeks, a developing human is called a fetus, not an embryo."
+   }
+  ],
+  "u": "Embryo is a scientific term for the earliest stage of development, from fertilisation until about the eighth week in humans; after that, use fetus. It appears in medicine, IVF and biology, as in embryo transfer or frozen embryos. Figuratively, in embryo describes an idea or plan that exists only in a very early form: the project was still in embryo."
+ },
+ "estimation": {
+  "mis": [
+   {
+    "w": "Can you give me an estimation of the repair cost?",
+    "r": "Can you give me an estimate of the repair cost?",
+    "why": "For a specific approximate figure, native speakers normally say an estimate."
+   },
+   {
+    "w": "She went up on my estimation after that.",
+    "r": "She went up in my estimation after that.",
+    "why": "The fixed phrase is go up or down in someone's estimation, with in."
+   }
+  ],
+  "u": "Estimation names the process of judging or calculating roughly, or someone's opinion of a person. For an actual figure, prefer estimate: we got three estimates for the repair. In my estimation means in my opinion and sounds slightly formal. Someone can go up or down in your estimation when your respect for them changes. Technical writing uses estimation for methods: cost estimation, statistical estimation."
+ },
+ "fetal": {
+  "mis": [
+   {
+    "w": "The doctor checked the fetus heartbeat.",
+    "r": "The doctor checked the fetal heartbeat.",
+    "why": "Before a noun, use the adjective fetal rather than the noun fetus."
+   },
+   {
+    "w": "She lay in fetal position on the bed.",
+    "r": "She lay in the fetal position on the bed.",
+    "why": "The fixed phrase takes the article: the fetal position."
+   }
+  ],
+  "u": "Fetal is used almost only before nouns, in medical or pregnancy contexts: fetal growth, fetal heart rate. British English often spells it foetal, but fetal is standard in American and scientific writing. Prenatal describes care or events before birth (prenatal classes), while fetal describes the unborn baby itself. The everyday phrase curled up in the fetal position describes someone lying with knees pulled to the chest."
+ },
+ "forte": {
+  "mis": [
+   {
+    "w": "Maths is not my strong forte.",
+    "r": "Maths is not my forte.",
+    "why": "Forte already means a strong point, so adding strong is redundant."
+   },
+   {
+    "w": "His forte is to cook Italian food.",
+    "r": "His forte is cooking Italian food.",
+    "why": "After forte is, use a noun or an -ing form, not a to-infinitive."
+   }
+  ],
+  "u": "Forte is a slightly formal or playful way to name what someone does especially well. It often appears in the negative with understatement: patience isn't really my forte. It is followed by a noun or -ing form. In American English it is often pronounced like fort, though for-tay is also common; the musical term forte, meaning loud, is a different word."
+ },
+ "fossil": {
+  "mis": [
+   {
+    "w": "Coal and oil are fossils fuels.",
+    "r": "Coal and oil are fossil fuels.",
+    "why": "When fossil modifies another noun, it stays singular."
+   },
+   {
+    "w": "We found fossil in the cliff.",
+    "r": "We found a fossil in the cliff.",
+    "why": "Fossil is countable, so it needs an article or a plural form."
+   }
+  ],
+  "u": "Fossil is countable: a fossil, several fossils. As a modifier it stays singular in fixed terms such as fossil fuels and the fossil record, the whole history preserved in rock. Remains is broader and covers any bodies or bones, even recent ones, while a fossil has turned to stone over very long periods. Informally, calling a person an old fossil means they are old-fashioned."
+ },
+ "fraction": {
+  "mis": [
+   {
+    "w": "Only a fraction people recycle their plastic.",
+    "r": "Only a fraction of people recycle their plastic.",
+    "why": "Fraction needs of before the noun it measures."
+   },
+   {
+    "w": "He had a fraction in his leg after the fall.",
+    "r": "He had a fracture in his leg after the fall.",
+    "why": "A broken bone is a fracture; fraction means a part or a number like one half."
+   }
+  ],
+  "u": "In everyday English, a fraction of usually stresses how small an amount is: at a fraction of the price, in a fraction of a second. A large or significant fraction is possible but less common. In maths, fractions such as three quarters are written 3/4; American English often says three fourths. Do not mix it up with fracture, a crack or break in a bone."
+ },
+ "grammatical": {
+  "mis": [
+   {
+    "w": "This sentence is not grammar.",
+    "r": "This sentence is not grammatical.",
+    "why": "Grammar is a noun; after be you need the adjective grammatical."
+   },
+   {
+    "w": "She speaks very grammatical.",
+    "r": "She speaks very grammatically.",
+    "why": "To describe how someone speaks, use the adverb grammatically."
+   }
+  ],
+  "u": "Grammatical has two uses. Before a noun it means connected with grammar: grammatical terms, grammatical range in IELTS. After be it means correct according to the rules: is this sentence grammatical? Ungrammatical is the opposite. People say grammar mistakes and grammatical errors interchangeably, but grammatical errors sounds more academic. The adverb is grammatically, as in grammatically correct."
+ },
+ "gyroscope": {
+  "mis": [
+   {
+    "w": "The drone uses gyroscope to stay level.",
+    "r": "The drone uses a gyroscope to stay level.",
+    "why": "Gyroscope is a countable noun, so it needs an article."
+   },
+   {
+    "w": "This phone has gyroscope sensors that measures tilt.",
+    "r": "This phone has gyroscope sensors that measure tilt.",
+    "why": "Sensors is plural, so the verb must be measure without -s."
+   }
+  ],
+  "u": "A gyroscope is a technical noun from physics and engineering. It keeps its orientation because of a fast-spinning wheel, so it is used in aircraft, ships, drones and phones to sense tilt and keep things stable. In everyday tech talk people often shorten it to gyro, and phone specifications list a gyroscope next to the accelerometer. Pronounce the first syllable like jai, not gee."
+ },
+ "hallucination": {
+  "mis": [
+   {
+    "w": "He hallucinationed that someone was in the room.",
+    "r": "He hallucinated that someone was in the room.",
+    "why": "Hallucination is a noun; the verb is hallucinate."
+   },
+   {
+    "w": "The fever made her see hallucination.",
+    "r": "The fever made her have hallucinations.",
+    "why": "People usually have or experience hallucinations, and the word is normally plural here."
+   }
+  ],
+  "u": "A hallucination is a perception of something that is not there, such as hearing voices or seeing shapes, usually caused by illness, drugs or extreme tiredness. An illusion, by contrast, is a misreading of something real, and a delusion is a false belief. People have or experience hallucinations. In AI, the word now also describes a chatbot confidently giving false information."
+ },
+ "herbicide": {
+  "mis": [
+   {
+    "w": "Farmers use herbicide to kill insects on crops.",
+    "r": "Farmers use insecticide to kill insects on crops.",
+    "why": "Herbicide kills plants; a chemical that kills insects is an insecticide."
+   },
+   {
+    "w": "We bought a herbicides for the garden.",
+    "r": "We bought a herbicide for the garden.",
+    "why": "After a, the noun must be singular."
+   }
+  ],
+  "u": "Herbicide is the technical word for a chemical that kills plants, especially weeds; at home people usually say weedkiller. It belongs to a family with the ending -cide, meaning killing: pesticide is the general term, insecticide targets insects and fungicide targets fungi. It is countable for types (selective herbicides) and uncountable for the substance (they sprayed herbicide on the field)."
+ },
+ "hernia": {
+  "mis": [
+   {
+    "w": "He got hernia from lifting heavy boxes.",
+    "r": "He got a hernia from lifting heavy boxes.",
+    "why": "Hernia is countable, so it needs a or an."
+   },
+   {
+    "w": "The doctor operated his hernia last week.",
+    "r": "The doctor operated on his hernia last week.",
+    "why": "The verb operate takes on before the body part or condition."
+   }
+  ],
+  "u": "Hernia is a medical noun for a weakness in a muscle wall that lets tissue bulge through, often in the groin or near the stomach. It is countable: develop a hernia, have a hernia repaired. Rupture is an older everyday word for the same thing but also means any burst, so doctors prefer hernia. In medical writing, herniation describes the process, as in disc herniation."
+ },
+ "horizon": {
+  "mis": [
+   {
+    "w": "We saw a ship in the horizon.",
+    "r": "We saw a ship on the horizon.",
+    "why": "Things appear on the horizon, not in it."
+   },
+   {
+    "w": "Travel helps to broaden your horizon.",
+    "r": "Travel helps to broaden your horizons.",
+    "why": "In this fixed phrase, horizons is plural."
+   }
+  ],
+  "u": "The horizon is singular with the: the sun dipped below the horizon. Use on the horizon for something seen far away, and figuratively for something likely to happen soon: there are changes on the horizon. Plural horizons means the limits of your knowledge or experience, as in broaden or expand your horizons. Skyline is narrower, usually the outline of buildings against the sky."
+ },
+ "horizontal": {
+  "mis": [
+   {
+    "w": "Draw a horizontal line up the page.",
+    "r": "Draw a vertical line up the page.",
+    "why": "A line going up the page is vertical; horizontal lines run from side to side."
+   },
+   {
+    "w": "Keep the shelf horizontally.",
+    "r": "Keep the shelf horizontal.",
+    "why": "After keep plus an object, use the adjective horizontal, not the adverb."
+   }
+  ],
+  "u": "Horizontal means parallel to the ground or running from left to right, the opposite of vertical. It is common in maths and design: the horizontal axis of a graph, horizontal stripes. Level suggests no slope at all and is more everyday for surfaces, while flat focuses on smoothness. In business, horizontal integration or a horizontal structure means links at the same level rather than through a hierarchy."
+ },
+ "hypertext": {
+  "mis": [
+   {
+    "w": "The page has many hypertexts to click.",
+    "r": "The page has many hyperlinks to click.",
+    "why": "The clickable items are hyperlinks; hypertext is usually uncountable and names the linked-text system."
+   },
+   {
+    "w": "HTML means Hypertext Making Language.",
+    "r": "HTML stands for Hypertext Markup Language.",
+    "why": "The M in HTML is Markup, and we say an abbreviation stands for its full name."
+   }
+  ],
+  "u": "Hypertext is a computing term, mostly uncountable, for text that contains links to other text. It is the HT in HTML and HTTP, the basic technologies of the web. In everyday speech people rarely say hypertext now; they talk about links or hyperlinks, which are the clickable parts. Hypermedia extends the idea to images, audio and video, and hypertext fiction is a story readers navigate by choosing links."
+ },
+ "impeccable": {
+  "mis": [
+   {
+    "w": "Her English is very impeccable.",
+    "r": "Her English is impeccable.",
+    "why": "Impeccable already means perfect, so very sounds wrong; use absolutely or nothing."
+   },
+   {
+    "w": "He dressed impeccable for the interview.",
+    "r": "He dressed impeccably for the interview.",
+    "why": "To modify the verb dressed, use the adverb impeccably."
+   }
+  ],
+  "u": "Impeccable is high praise meaning there is nothing to criticise, used for manners, taste, timing, records or style rather than objects that are simply undamaged. Because it is an absolute word, avoid very; absolutely or quite impeccable is fine. Flawless and faultless are close, while immaculate and spotless lean toward cleanness and neatness. The adverb impeccably is common: impeccably dressed, impeccably behaved."
+ },
+ "importation": {
+  "mis": [
+   {
+    "w": "Japan increased its importations of cars.",
+    "r": "Japan increased its imports of cars.",
+    "why": "For goods or amounts bought from abroad, English uses imports; importation is usually uncountable."
+   },
+   {
+    "w": "The importation from illegal drugs is a crime.",
+    "r": "The importation of illegal drugs is a crime.",
+    "why": "Importation is followed by of before the goods."
+   }
+  ],
+  "u": "Importation is a formal, often legal word for the act or process of bringing goods into a country, as in laws banning the importation of ivory. In ordinary English, import is far more common, both for the activity and for the goods themselves (car imports). Importation is mostly uncountable and appears in customs rules, history and trade law. Its opposite is exportation, though exports and exporting are more usual."
+ },
+ "inalienable": {
+  "mis": [
+   {
+    "w": "Every person has the inalienable right for education.",
+    "r": "Every person has the inalienable right to education.",
+    "why": "Right takes to before the thing people are entitled to."
+   },
+   {
+    "w": "These basic rights are unalienated.",
+    "r": "These basic rights are inalienable.",
+    "why": "Unalienated is not the right word; the adjective meaning impossible to take away is inalienable."
+   }
+  ],
+  "u": "Inalienable is a formal, legal and political word used almost entirely with rights, freedoms or territory: inalienable rights, an inalienable part of the nation. It means no government or person can take the thing away, and even its owner cannot give it up. The US Declaration of Independence uses the older variant unalienable. Inviolable is close but stresses that something must not be broken or attacked."
+ },
+ "inclusion": {
+  "mis": [
+   {
+    "w": "Her inclusion to the team surprised everyone.",
+    "r": "Her inclusion in the team surprised everyone.",
+    "why": "Inclusion takes in before the group or list, not to."
+   },
+   {
+    "w": "The price is inclusion of tax.",
+    "r": "The price is inclusive of tax.",
+    "why": "To say something is contained in a price, use the adjective inclusive."
+   }
+  ],
+  "u": "Inclusion means adding someone or something to a group, list or set, and in social contexts it means making sure everyone, including disabled or minority people, can take part fully. Typical patterns are the inclusion of something and inclusion in something. Compared with addition, inclusion focuses on belonging rather than simply putting something extra in. Diversity and inclusion is a common workplace phrase; the opposite is exclusion."
+ },
+ "incompressible": {
+  "mis": [
+   {
+    "w": "Water is often called incompressive.",
+    "r": "Water is often called incompressible.",
+    "why": "The correct adjective ends in -ible: incompressible."
+   },
+   {
+    "w": "Liquids are incompressible more than gases.",
+    "r": "Liquids are much less compressible than gases.",
+    "why": "Incompressible is an absolute idea; for comparisons, use less compressible."
+   }
+  ],
+  "u": "Incompressible is a technical adjective from physics and engineering for a substance whose volume does not change under pressure. In practice most liquids are only nearly incompressible, so writers often add almost or essentially. It is common in fluid dynamics: incompressible flow, an incompressible fluid. For comparisons, use the positive form instead: oil is less compressible than air. In computing, incompressible data cannot be made smaller."
+ },
+ "incontrovertible": {
+  "mis": [
+   {
+    "w": "The police have incontrovertible evidences.",
+    "r": "The police have incontrovertible evidence.",
+    "why": "Evidence is uncountable, so it has no plural -s."
+   },
+   {
+    "w": "Nobody can incontrovertible this fact.",
+    "r": "Nobody can dispute this fact.",
+    "why": "Incontrovertible is an adjective, not a verb; use dispute or deny."
+   }
+  ],
+  "u": "Incontrovertible is a formal word for evidence, proof or facts so strong that no reasonable person could argue against them. It appears in legal, scientific and journalistic writing, usually before nouns like evidence or proof. Indisputable and undeniable are close and a little more common; irrefutable stresses that an argument cannot be proved wrong. In casual speech, people prefer clear or obvious, since incontrovertible sounds weighty."
+ },
+ "indolence": {
+  "mis": [
+   {
+    "w": "His indolent stopped him from finishing the course.",
+    "r": "His indolence stopped him from finishing the course.",
+    "why": "Indolent is the adjective; the noun needed here is indolence."
+   },
+   {
+    "w": "The indolence of the students were obvious.",
+    "r": "The indolence of the students was obvious.",
+    "why": "The subject is indolence, which is singular and uncountable, so use was."
+   }
+  ],
+  "u": "Indolence is a literary, formal word for a settled habit of avoiding work or effort. It is uncountable and sounds more judgemental and old-fashioned than laziness, which is the everyday choice. Idleness can simply mean having nothing to do, and sloth carries a moral or religious tone. You will meet indolence in novels, essays and historical writing, often describing a comfortable, slow lifestyle."
+ },
+ "inductor": {
+  "mis": [
+   {
+    "w": "An inductor stores energy in an electric field.",
+    "r": "An inductor stores energy in a magnetic field.",
+    "why": "Inductors store energy magnetically; it is a capacitor that uses an electric field."
+   },
+   {
+    "w": "The circuit has two inductances in series.",
+    "r": "The circuit has two inductors in series.",
+    "why": "Inductance is the property measured in henries; the physical component is the inductor."
+   }
+  ],
+  "u": "Inductor is an electronics term for a component, usually a coil of wire, that resists changes in current and stores energy in its magnetic field. It is countable and appears beside resistor and capacitor in circuit diagrams. Keep the device and the property separate: an inductor has an inductance measured in henries. Engineers also call some inductors chokes when they are used to block high-frequency signals."
+ },
+ "inferior": {
+  "mis": [
+   {
+    "w": "This phone is inferior than the old one.",
+    "r": "This phone is inferior to the old one.",
+    "why": "Inferior takes to, not than, when comparing."
+   },
+   {
+    "w": "This model is more inferior to that one.",
+    "r": "This model is inferior to that one.",
+    "why": "Inferior is already comparative in meaning, so do not add more."
+   }
+  ],
+  "u": "Inferior already carries a comparison, so use inferior to rather than than, and avoid more inferior; say far or vastly inferior instead. It can describe quality (inferior goods) or rank and status (feel inferior to colleagues). It sounds more formal than worse and less blunt than second-rate. The noun is inferiority, as in an inferiority complex; the opposite is superior, which follows the same rules."
+ },
+ "inhibition": {
+  "mis": [
+   {
+    "w": "She has no inhibitions to speak in public.",
+    "r": "She has no inhibitions about speaking in public.",
+    "why": "Inhibitions is followed by about plus an -ing form, not a to-infinitive."
+   },
+   {
+    "w": "He is very inhibition when he meets new people.",
+    "r": "He is very inhibited when he meets new people.",
+    "why": "To describe a person, use the adjective inhibited, not the noun."
+   }
+  ],
+  "u": "Inhibition usually refers to a feeling of embarrassment or worry that stops you acting naturally. In this sense it is often plural: lose your inhibitions, have no inhibitions about dancing. Shyness is a general trait, while inhibitions are the specific restraints you feel in certain situations. In science, inhibition also means slowing a process, as in enzyme inhibition, so check the context."
+ },
+ "initiation": {
+  "mis": [
+   {
+    "w": "His initiation to the club was strange.",
+    "r": "His initiation into the club was strange.",
+    "why": "When joining a group, the usual preposition is into."
+   },
+   {
+    "w": "The manager will initiation the project next week.",
+    "r": "The manager will initiate the project next week.",
+    "why": "Initiation is the noun; after will, use the verb initiate."
+   }
+  ],
+  "u": "Initiation has two common senses. In formal writing it means the start of a process: the initiation of talks, of treatment or of legal proceedings. In social contexts it means the act or ceremony of admitting someone into a group, often with a test: an initiation rite, initiation into a fraternity. Start and beginning are much more everyday; commencement and launch suit official or business contexts."
+ },
+ "inoculation": {
+  "mis": [
+   {
+    "w": "Children need an inoculation for measles.",
+    "r": "Children need an inoculation against measles.",
+    "why": "Inoculation is followed by against before the disease it protects you from."
+   },
+   {
+    "w": "The nurse inoculationed the baby.",
+    "r": "The nurse inoculated the baby.",
+    "why": "Inoculation is a noun; the past-tense verb is inoculated."
+   }
+  ],
+  "u": "Inoculation is a slightly formal or medical word for giving someone a vaccine or substance to make them immune. Today vaccination is more common, while jab (British) and shot (American) are informal. Historically, inoculation meant deliberately infecting people with smallpox material before vaccines existed. In science it also means introducing bacteria into a culture. Note the spelling with one n at the start: inoculation, not innoculation."
+ },
+ "interviewer": {
+  "mis": [
+   {
+    "w": "The interviewee asked me many questions about my experience.",
+    "r": "The interviewer asked me many questions about my experience.",
+    "why": "The interviewer asks the questions; the interviewee is the person who answers them."
+   },
+   {
+    "w": "The interviewer made me many questions.",
+    "r": "The interviewer asked me many questions.",
+    "why": "In English you ask questions, not make them."
+   }
+  ],
+  "u": "An interviewer is the person who asks questions, whether in a job interview, a survey or a media interview. The person answering is the interviewee or, in hiring, the candidate. Interrogator suggests police or hostile questioning, and examiner suits tests such as the IELTS speaking exam. Typical verbs are impress, convince and answer the interviewer. In formal hiring, a group of interviewers may be called a panel."
+ },
+ "invasion": {
+  "mis": [
+   {
+    "w": "The invasion to France began in 1944.",
+    "r": "The invasion of France began in 1944.",
+    "why": "Invasion takes of before the place attacked, not to."
+   },
+   {
+    "w": "These photos are an invade of my privacy.",
+    "r": "These photos are an invasion of my privacy.",
+    "why": "After an, you need the noun invasion; invade is the verb."
+   }
+  ],
+  "u": "Invasion is mainly a military noun for entering another country with force: launch, repel or resist an invasion. Incursion suggests a smaller, shorter raid across a border. The word is also widely used figuratively, especially in invasion of privacy, and for a sudden large arrival of people, plants or animals: an invasion of tourists. The verb is invade and the person is an invader."
+ },
+ "inventor": {
+  "mis": [
+   {
+    "w": "Bell was the discoverer of the telephone.",
+    "r": "Bell was the inventor of the telephone.",
+    "why": "You discover things that already exist; you invent new machines or devices."
+   },
+   {
+    "w": "She is an inventer who holds ten patents.",
+    "r": "She is an inventor who holds ten patents.",
+    "why": "The noun is spelled with -or, not -er."
+   }
+  ],
+  "u": "An inventor creates a new device, machine or process, often one that can be patented, and the word is followed by of: the inventor of the telephone. Compare discoverer, someone who finds something that already existed, such as a planet. Innovator is broader and covers new methods or business ideas, while creator suits art, games and characters. The noun ends in -or, like actor and director."
+ },
+ "inversion": {
+  "mis": [
+   {
+    "w": "Never I have seen such a mess.",
+    "r": "Never have I seen such a mess.",
+    "why": "After a negative adverb at the start, English uses inversion, putting the auxiliary before the subject."
+   },
+   {
+    "w": "The inversion of dollars into euros was expensive.",
+    "r": "The conversion of dollars into euros was expensive.",
+    "why": "Changing money or form is conversion; inversion means turning upside down or reversing order."
+   }
+  ],
+  "u": "Inversion means turning something upside down or reversing its normal order. In grammar it describes placing the auxiliary before the subject, as in questions and after negative openers: not only did she win, but she also broke a record. In weather, a temperature inversion traps cold air and pollution near the ground. Reversal is broader and more everyday, while inversion is technical and appears in grammar, maths, music and science."
+ },
+ "irreversible": {
+  "mis": [
+   {
+    "w": "The damage to the forest is unreversible.",
+    "r": "The damage to the forest is irreversible.",
+    "why": "The negative prefix for reversible is ir-, not un-."
+   },
+   {
+    "w": "Once signed, the decision was irreversibly.",
+    "r": "Once signed, the decision was irreversible.",
+    "why": "After be, use the adjective irreversible, not the adverb."
+   }
+  ],
+  "u": "Irreversible describes a change, damage or decision that cannot be undone, and is common in medicine, environmental writing and law: irreversible brain damage, an irreversible loss of habitat. Irrevocable is used mainly for decisions and legal arrangements, while irreparable focuses on harm that cannot be repaired. Reversible is the positive form. Notice the prefix ir- before r, just like irregular and irrelevant."
+ },
+ "isotope": {
+  "mis": [
+   {
+    "w": "Many other elements also has isotopes.",
+    "r": "Many other elements also have isotopes.",
+    "why": "The subject elements is plural, so the verb must be have."
+   },
+   {
+    "w": "Carbon-14 is an isotope from carbon.",
+    "r": "Carbon-14 is an isotope of carbon.",
+    "why": "Isotope is followed by of before the element."
+   }
+  ],
+  "u": "Isotopes are versions of the same chemical element whose atoms have different numbers of neutrons, so they behave alike chemically but differ in mass. The word is countable and used with of: isotopes of uranium. Some are stable, while radioactive isotopes, also called radioisotopes, decay over time and are used in dating, medicine and energy. Nuclide is the broader technical term for any specific atomic nucleus."
+ },
+ "justification": {
+  "mis": [
+   {
+    "w": "There is no justification to raise prices.",
+    "r": "There is no justification for raising prices.",
+    "why": "Justification usually takes for plus a noun or an -ing form."
+   },
+   {
+    "w": "He couldn't justification his decision.",
+    "r": "He couldn't justify his decision.",
+    "why": "After could not, use the verb justify; justification is the noun."
+   }
+  ],
+  "u": "A justification is a good, acceptable reason that shows something is right or necessary. It often appears with for and in negative or questioning contexts: there is no justification for violence; what is the justification for this cost? Excuse suggests an attempt to avoid blame, while rationale is the underlying logic of a plan. In typography, justification also means aligning text evenly on both margins."
+ },
+ "labyrinth": {
+  "mis": [
+   {
+    "w": "We got lost in a labyrinth from narrow streets.",
+    "r": "We got lost in a labyrinth of narrow streets.",
+    "why": "Labyrinth takes of before the things that form it."
+   },
+   {
+    "w": "The city's old town is very labyrinth.",
+    "r": "The city's old town is very labyrinthine.",
+    "why": "To describe something, use the adjective labyrinthine."
+   }
+  ],
+  "u": "A labyrinth is a confusing network of paths, rooms or passages, and the word often appears figuratively for complicated systems: a labyrinth of regulations. Maze is the everyday word and is used for puzzles and garden hedges; labyrinth sounds more literary and recalls the Greek myth of the Minotaur. Warren suggests many small, crowded rooms or streets. The adjective is labyrinthine."
+ },
+ "lateral": {
+  "mis": [
+   {
+    "w": "He made a lateral to a new department with the same salary.",
+    "r": "He made a lateral move to a new department with the same salary.",
+    "why": "Lateral is an adjective here, so it needs a noun such as move after it."
+   },
+   {
+    "w": "We need more laterally thinking in this team.",
+    "r": "We need more lateral thinking in this team.",
+    "why": "Thinking is a noun here, so it is modified by the adjective lateral."
+   }
+  ],
+  "u": "Lateral means relating to the side. In anatomy and engineering it describes sideways position or movement: the lateral side of the knee, lateral forces on a building. In careers, a lateral move is a change to a different job at the same level. Lateral thinking means solving problems creatively by approaching them from an unexpected angle. Sideways is the everyday equivalent for physical movement."
+ },
+ "lexical": {
+  "mis": [
+   {
+    "w": "My lexical is limited, so I need to learn more words.",
+    "r": "My vocabulary is limited, so I need to learn more words.",
+    "why": "Lexical is an adjective; the noun for the words you know is vocabulary."
+   },
+   {
+    "w": "Lexicon resource is a criterion in IELTS Writing.",
+    "r": "Lexical resource is a criterion in IELTS Writing.",
+    "why": "Before resource, use the adjective lexical, not the noun lexicon."
+   }
+  ],
+  "u": "Lexical is a linguistics term for anything to do with words as units of meaning, as opposed to grammar. Teachers and exam criteria use it often: lexical resource in IELTS means the range and accuracy of your vocabulary. A lexical verb carries meaning, like run, while an auxiliary verb only does a grammatical job. In everyday conversation, people simply say vocabulary or word choice instead."
+ },
+ "linear": {
+  "mis": [
+   {
+    "w": "The growth is lineal over time.",
+    "r": "The growth is linear over time.",
+    "why": "The adjective for a straight-line pattern is linear; lineal refers to family descent."
+   },
+   {
+    "w": "The story moves in a linear.",
+    "r": "The story moves in a linear way.",
+    "why": "Linear is an adjective and needs a noun such as way or fashion after it."
+   }
+  ],
+  "u": "Linear describes something arranged in a straight line or moving through steps in a fixed order. In maths and science, a linear relationship produces a straight line on a graph. In storytelling and learning, a linear structure goes from start to finish without jumps, and non-linear is its common opposite. Sequential is close but just means following an order, while straight is the everyday physical word."
+ },
+ "lymphocyte": {
+  "mis": [
+   {
+    "w": "Lymphocytes is important for immunity.",
+    "r": "Lymphocytes are important for immunity.",
+    "why": "Lymphocytes is plural, so the verb must be are."
+   },
+   {
+    "w": "A lymphocyte is a kind of red blood cell.",
+    "r": "A lymphocyte is a kind of white blood cell.",
+    "why": "Lymphocytes belong to the white blood cells, which fight infection."
+   }
+  ],
+  "u": "Lymphocyte is a medical and biology term for a type of white blood cell that helps the body recognise and fight infection. The two main groups are B lymphocytes, which make antibodies, and T lymphocytes, which attack infected cells directly; people often shorten them to B cells and T cells. Blood test results mention a lymphocyte count. Leukocyte is the broader term for all white blood cells."
+ },
+ "machination": {
+  "mis": [
+   {
+    "w": "The minister lost his job because of a machination.",
+    "r": "The minister lost his job because of political machinations.",
+    "why": "Machination is almost always used in the plural, machinations."
+   },
+   {
+    "w": "They machination to remove the leader.",
+    "r": "They plotted to remove the leader.",
+    "why": "Machination is a noun; use a verb such as plotted or schemed."
+   }
+  ],
+  "u": "Machinations are secret, clever plans designed to gain power or harm someone, and the word is nearly always plural and disapproving: the machinations of rival politicians. It suits writing about politics, business and history. Plot and conspiracy are similar but often describe a single, defined plan, while intrigue focuses on the atmosphere of secrecy. In American English the ch is pronounced like k: mak-uh-NAY-shun."
+ },
+ "manipulation": {
+  "mis": [
+   {
+    "w": "He is very manipulation with his friends.",
+    "r": "He is very manipulative with his friends.",
+    "why": "To describe a person's behaviour, use the adjective manipulative."
+   },
+   {
+    "w": "The study warns about manipulation on data.",
+    "r": "The study warns about manipulation of data.",
+    "why": "Manipulation is followed by of before the thing being controlled."
+   }
+  ],
+  "u": "Manipulation has a neutral sense and a negative one. Neutrally, it means skilful handling, especially in science or computing: data manipulation, the manipulation of images. Negatively, it means controlling people or information unfairly for your own benefit: emotional manipulation, market manipulation. Context usually makes the tone clear. Influence is softer and can be positive, while exploitation stresses taking unfair advantage."
+ },
+ "mausoleum": {
+  "mis": [
+   {
+    "w": "There are four mausoleum in the park.",
+    "r": "There are four mausoleums in the park.",
+    "why": "After four, the plural mausoleums is needed."
+   },
+   {
+    "w": "The mausoleum is the place where bodies are burned.",
+    "r": "The crematorium is the place where bodies are burned.",
+    "why": "A mausoleum holds tombs; a building where bodies are burned is a crematorium."
+   }
+  ],
+  "u": "A mausoleum is a large, impressive building above ground that contains one or more tombs, often of rulers or wealthy families; the Taj Mahal and the Ho Chi Minh Mausoleum are famous examples. A tomb can be any burial place, and a crypt is a room under a church. The usual plural is mausoleums. Figuratively, a huge, cold, empty building may be described as a mausoleum."
+ },
+ "medieval": {
+  "mis": [
+   {
+    "w": "In the medium age, people lived in castles.",
+    "r": "In the Middle Ages, people lived in castles.",
+    "why": "The period is called the Middle Ages, plural and capitalised; its adjective is medieval."
+   },
+   {
+    "w": "Life was hard in medieval time.",
+    "r": "Life was hard in medieval times.",
+    "why": "The fixed phrase is plural: in medieval times."
+   }
+  ],
+  "u": "Medieval refers to the European Middle Ages, roughly 500 to 1500 AD: medieval castles, medieval literature. British writers sometimes use the older spelling mediaeval. Informally, people also call something medieval if it seems cruel or very old-fashioned: their rules are positively medieval. Feudal describes the social system of that era specifically. Note that the noun phrase is the Middle Ages, never the Medieval Ages."
+ },
+ "missile": {
+  "mis": [
+   {
+    "w": "The army fired a missle at the base.",
+    "r": "The army fired a missile at the base.",
+    "why": "The word is spelled missile, with an i before le."
+   },
+   {
+    "w": "They launched missile toward the ship.",
+    "r": "They launched a missile toward the ship.",
+    "why": "Missile is countable, so it needs a or a plural form."
+   }
+  ],
+  "u": "A missile is a weapon that is fired or thrown, today usually a self-propelled explosive guided to a target: launch, fire or intercept a missile. Rocket can mean a missile too, but also a space vehicle or a firework. In older or legal English, any thrown object can be a missile, so a stone thrown by protesters counts. American English pronounces it like missal, while British English rhymes the end with mile."
+ },
+ "mole": {
+  "mis": [
+   {
+    "w": "I have a small mole in my face.",
+    "r": "I have a small mole on my face.",
+    "why": "Marks on the skin are on a body part, not in it."
+   },
+   {
+    "w": "She has hundreds of moles across her nose from the sun.",
+    "r": "She has hundreds of freckles across her nose from the sun.",
+    "why": "Small light-brown spots caused by sun are freckles; a mole is a darker, often raised mark."
+   }
+  ],
+  "u": "Mole is a countable noun with several unrelated meanings. On the skin it is a small, dark, often raised spot that doctors may check for changes; a freckle is flatter, lighter and caused by sun. The animal is a small, nearly blind mammal that digs tunnels and leaves molehills in gardens. In spy stories, a mole is also a secret agent working inside an organisation."
+ },
+ "molecular": {
+  "mis": [
+   {
+    "w": "Scientists studied the molecule structure of the drug.",
+    "r": "Scientists studied the molecular structure of the drug.",
+    "why": "Before a noun like structure, use the adjective molecular rather than the noun molecule."
+   },
+   {
+    "w": "The changes happen in the molecular level.",
+    "r": "The changes happen at the molecular level.",
+    "why": "The usual phrase is at the molecular level, with at."
+   }
+  ],
+  "u": "Molecular is a scientific adjective meaning relating to molecules, the groups of atoms that make up substances. It appears in fixed terms such as molecular biology, molecular structure and molecular weight, and in the phrase at the molecular level for very small-scale processes. Atomic refers to single atoms, so the two are not interchangeable. Molecular gastronomy is cooking that uses scientific techniques."
+ },
+ "mutable": {
+  "mis": [
+   {
+    "w": "Our plans are mutation, so they may change.",
+    "r": "Our plans are mutable, so they may change.",
+    "why": "Mutation is a noun; the adjective meaning able to change is mutable."
+   },
+   {
+    "w": "This rule is immutable, so we can change it.",
+    "r": "This rule is mutable, so we can change it.",
+    "why": "Immutable means unable to change; for something that can be changed, use mutable."
+   }
+  ],
+  "u": "Mutable is a formal or technical word for something able to change. In literature and philosophy it describes changeable things such as opinions, identity or fortune, while in programming a mutable object can be modified after it is created. Its opposite, immutable, is actually more common in everyday writing. Changeable is the plain everyday choice, and fluid suggests continuous, easy change."
+ },
+ "nanotube": {
+  "mis": [
+   {
+    "w": "Carbon nanotubes is used in electronics.",
+    "r": "Carbon nanotubes are used in electronics.",
+    "why": "Nanotubes is plural, so it takes are."
+   },
+   {
+    "w": "The material is made from carbon nano tubes.",
+    "r": "The material is made from carbon nanotubes.",
+    "why": "Nanotube is written as one word, without a space."
+   }
+  ],
+  "u": "A nanotube is an extremely thin, hollow cylinder of atoms, most often carbon, with a diameter of only a few nanometres. The word is countable and usually appears in the plural with carbon: carbon nanotubes are strong, light and conduct electricity well, so researchers use them in batteries, sensors and composite materials. Buckytube is an informal synonym linked to buckminsterfullerene. Write it as one word."
+ },
+ "neural": {
+  "mis": [
+   {
+    "w": "Scientists measured the neurals in the brain.",
+    "r": "Scientists measured the neurons in the brain.",
+    "why": "Neural is an adjective; the nerve cells themselves are neurons."
+   },
+   {
+    "w": "The app uses a neutral network to learn.",
+    "r": "The app uses a neural network to learn.",
+    "why": "Neutral means not taking sides; neural relates to nerves or brain-like networks."
+   }
+  ],
+  "u": "Neural is a scientific adjective meaning connected with nerves, neurons or the nervous system: neural pathways, neural tissue. Neurological is used more for medicine and diseases, while nervous in everyday speech usually means anxious, so avoid it for this sense. In technology, a neural network is a computer system loosely modelled on the brain. Be careful not to confuse neural with neutral."
+ }
+}

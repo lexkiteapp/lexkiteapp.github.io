@@ -121,6 +121,8 @@ You can practice your pronunciation and pacing for every meeting phrase in the s
 
 Meeting online? Read [English for video calls and remote work](/en/blog/english-for-video-calls-and-remote-work/).
 
+For the words behind plans and status reports, see our [project management English vocabulary](/en/blog/project-management-english-vocabulary/) guide.
+
 ## Frequently Asked Questions (FAQ)
 
 ### What should I say if I fail to understand a colleague's fast speech or accent?

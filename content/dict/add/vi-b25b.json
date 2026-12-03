@@ -1,0 +1,752 @@
+{
+ "error": {
+  "mis": [
+   {
+    "w": "He did an error in the report.",
+    "r": "He made an error in the report.",
+    "why": "Error đi với động từ make, không dùng do."
+   },
+   {
+    "w": "The bill was sent to me by error.",
+    "r": "The bill was sent to me in error.",
+    "why": "Cụm cố định là in error (hoặc by mistake), không có \"by error\"."
+   }
+  ],
+  "u": "Error trang trọng hơn mistake và hay gặp trong văn bản kỹ thuật, pháp lý, khoa học: a system error, an error of judgment, human error. Trong lời nói hằng ngày người ta thường dùng mistake. Error có thể đếm được (two errors) hoặc không đếm được trong các cụm như human error và trial and error. Dùng in error để nói việc gì xảy ra do nhầm, ví dụ a payment sent in error."
+ },
+ "expert": {
+  "mis": [
+   {
+    "w": "She is an expert of tax law.",
+    "r": "She is an expert in tax law.",
+    "why": "Expert đi với in hoặc on + lĩnh vực, không dùng of."
+   },
+   {
+    "w": "Many expert say the plan will fail.",
+    "r": "Many experts say the plan will fail.",
+    "why": "Sau many cần danh từ đếm được số nhiều experts."
+   }
+  ],
+  "u": "Expert là người có kiến thức sâu, đã được kiểm chứng, thường nhờ nhiều năm học tập hoặc làm việc. Nói an expert in economics hay an expert on Roman history; on hay dùng với chủ đề, in với lĩnh vực. Expert cũng đứng trước danh từ khác (expert advice, expert witness). So với specialist, expert nhấn mạnh tay nghề và uy tín, còn specialist nhấn mạnh một mảng công việc hẹp, nhất là trong y khoa."
+ },
+ "expiration": {
+  "mis": [
+   {
+    "w": "My passport has expiration next month.",
+    "r": "My passport expires next month.",
+    "why": "Dùng động từ expire cho sự việc; expiration là danh từ, không đứng sau has theo cách này."
+   },
+   {
+    "w": "Check the expiring date on the box.",
+    "r": "Check the expiration date on the box.",
+    "why": "Cụm cố định là expiration date (tiếng Anh-Anh: expiry date), không phải expiring date."
+   }
+  ],
+  "u": "Expiration là từ thông dụng trong tiếng Anh-Mỹ chỉ thời điểm giấy tờ, hợp đồng hay sản phẩm hết hiệu lực; tiếng Anh-Anh chuộng expiry. Từ này gặp nhiều nhất trong expiration date và trong cụm trang trọng như upon expiration of the lease. Để nói chính hành động, động từ expire tự nhiên hơn: the offer expires on Friday. Termination gợi ý có người chủ động chấm dứt thỏa thuận, còn expiration xảy ra đơn giản vì hết thời hạn."
+ },
+ "factor": {
+  "mis": [
+   {
+    "w": "Price is an important factor for choose a phone.",
+    "r": "Price is an important factor in choosing a phone.",
+    "why": "Dùng factor in + V-ing hoặc danh từ; sau for không dùng động từ nguyên mẫu."
+   },
+   {
+    "w": "There are many factor that affect sleep.",
+    "r": "There are many factors that affect sleep.",
+    "why": "Factor là danh từ đếm được nên many cần số nhiều factors."
+   }
+  ],
+  "u": "Factor là một trong nhiều yếu tố cùng tạo ra kết quả, nên từ này ngầm hiểu còn những yếu tố khác: cost was one factor, but timing mattered more. Từ này hay dùng trong văn phân tích với các tính từ như key, major, decisive hay contributing, và trong thuật ngữ cố định như risk factor. Khác với cause, factor không khẳng định là toàn bộ nguyên nhân mà chỉ góp một phần."
+ },
+ "factual": {
+  "mis": [
+   {
+    "w": "The report is completely factually.",
+    "r": "The report is completely factual.",
+    "why": "Sau be cần tính từ factual; factually là trạng từ."
+   },
+   {
+    "w": "He gave a factual of the accident.",
+    "r": "He gave a factual account of the accident.",
+    "why": "Factual là tính từ nên cần danh từ như account hoặc report theo sau."
+   }
+  ],
+  "u": "Factual mô tả nội dung dựa trên sự thật chứ không phải ý kiến hay tưởng tượng: a factual report, factual information. Factual error là lỗi sai về dữ kiện, vì vậy biên tập viên cẩn thận luôn kiểm tra factual accuracy. So sánh với true, vốn đánh giá điều gì có đúng hay không, và objective, vốn đánh giá thái độ người viết. Từ này có sắc thái trung tính, hợp với tin tức, báo cáo, bài luận và văn bản pháp lý."
+ },
+ "fibre": {
+  "mis": [
+   {
+    "w": "The fabric is made from a natural fibres.",
+    "r": "The fabric is made from natural fibres.",
+    "why": "Không dùng a trước danh từ số nhiều; ở đây natural fibres không cần mạo từ."
+   },
+   {
+    "w": "The carpet is made by wool fibre.",
+    "r": "The carpet is made of wool fibre.",
+    "why": "Dùng made of hoặc made from cho chất liệu; made by chỉ người làm ra."
+   }
+  ],
+  "u": "Fibre là cách viết Anh-Anh; tiếng Anh-Mỹ viết fiber, nghĩa như nhau. Khi chỉ vật liệu, từ này đếm được khi nói từng sợi (the fibres of a rope) và không đếm được khi nói chất liệu (cotton fibre, glass fibre). Thread được se từ nhiều fibre, nên fibre là đơn vị nhỏ và thô hơn. Nhãn quần áo thường ghi fibre content, ví dụ 80% wool và 20% nylon."
+ },
+ "generator": {
+  "mis": [
+   {
+    "w": "We opened the generator when the power went out.",
+    "r": "We started the generator when the power went out.",
+    "why": "Máy móc thì dùng start hoặc turn on, không dùng open."
+   },
+   {
+    "w": "The generator makes electric.",
+    "r": "The generator makes electricity.",
+    "why": "Electric là tính từ; danh từ chỉ điện năng là electricity."
+   }
+  ],
+  "u": "Generator biến chuyển động, thường từ động cơ chạy nhiên liệu, thành điện. Trong đời sống, từ này thường chỉ máy phát dự phòng dùng khi mất điện, nên câu như the generator kicked in rất phổ biến. Dynamo là từ cũ hơn, thường chỉ thiết bị nhỏ, còn alternator là bộ phận phát điện trong ô tô. Trong ngữ cảnh kỹ thuật, generator có thể rất lớn, như trong nhà máy điện."
+ },
+ "habitual": {
+  "mis": [
+   {
+    "w": "He is a habitually smoker.",
+    "r": "He is a habitual smoker.",
+    "why": "Trước danh từ dùng tính từ habitual, không dùng trạng từ habitually."
+   },
+   {
+    "w": "Running is my habitual every morning.",
+    "r": "Running is my habit every morning.",
+    "why": "Habitual là tính từ; danh từ chỉ thói quen là habit."
+   }
+  ],
+  "u": "Habitual nghĩa là làm thường xuyên đến mức thành thói quen, và thường đứng trước danh từ: a habitual liar, his habitual silence. Khi nói về người, từ này hay mang sắc thái tiêu cực, nhất là trong cụm pháp lý như habitual offender. Customary trung tính hơn và nói về tập quán xã hội, còn chronic gợi một vấn đề kéo dài. Về ngữ pháp, hành động quen làm trong quá khứ thường diễn đạt bằng used to hoặc would."
+ },
+ "hardware": {
+  "mis": [
+   {
+    "w": "I bought two new hardwares for my PC.",
+    "r": "I bought two new pieces of hardware for my PC.",
+    "why": "Hardware không đếm được, nên dùng pieces of hardware hoặc gọi tên từng món."
+   },
+   {
+    "w": "Windows is my favourite hardware.",
+    "r": "Windows is my favourite software.",
+    "why": "Hardware là thiết bị vật lý; chương trình như Windows là software."
+   }
+  ],
+  "u": "Hardware luôn không đếm được. Trong tin học, từ này chỉ các bộ phận vật lý chạm được, như màn hình, chip và dây cáp, đối lập với software chạy trên chúng. Trong cửa hàng, nó chỉ dụng cụ, đinh, khóa và vật tư xây dựng, nên hardware store bán những thứ này; người Anh có thể gọi là ironmongery. Hardware upgrade nghĩa là thay hoặc thêm linh kiện vật lý."
+ },
+ "hygiene": {
+  "mis": [
+   {
+    "w": "Please keep a good hygiene in the kitchen.",
+    "r": "Please keep good hygiene in the kitchen.",
+    "why": "Hygiene không đếm được nên không đi với a."
+   },
+   {
+    "w": "Washing your hands is very hygiene.",
+    "r": "Washing your hands is very hygienic.",
+    "why": "Sau be cần tính từ hygienic; hygiene là danh từ."
+   }
+  ],
+  "u": "Hygiene chỉ thói quen và điều kiện giúp ngăn vi trùng lây lan, nên gắn với sức khỏe hơn là vẻ ngoài. Cleanliness chỉ đơn giản là sạch sẽ, còn sanitation thường nói về hệ thống công cộng như cống rãnh và xử lý rác. Dùng hygiene với personal, oral hoặc food để nêu lĩnh vực liên quan. Tính từ là hygienic, và nơi vệ sinh kém là unhygienic."
+ },
+ "identification": {
+  "mis": [
+   {
+    "w": "Please show me your identify.",
+    "r": "Please show me your identification.",
+    "why": "Identify là động từ; danh từ chỉ giấy tờ là identification (hoặc ID)."
+   },
+   {
+    "w": "I forgot my identifications at home.",
+    "r": "I forgot my identification at home.",
+    "why": "Với nghĩa giấy tờ, identification thường không đếm được nên không có số nhiều."
+   }
+  ],
+  "u": "Với nghĩa này, identification là từ trang trọng chỉ giấy tờ chứng minh bạn là ai, như hộ chiếu hay bằng lái xe. Khi nói, người ta thường rút gọn thành ID. Từ này thường không đếm được: bring some identification, two forms of identification. Cơ quan, ngân hàng và sân bay hay dùng từ này trong hướng dẫn. Identity card chỉ một loại giấy tờ cụ thể, còn identification bao gồm mọi giấy tờ được chấp nhận."
+ },
+ "image": {
+  "mis": [
+   {
+    "w": "The company wants to change its imagine.",
+    "r": "The company wants to change its image.",
+    "why": "Imagine là động từ nghĩa là tưởng tượng; danh từ là image."
+   },
+   {
+    "w": "She has a good image about her school.",
+    "r": "She has a good image of her school.",
+    "why": "Image đi với of, không dùng about, trước vật được thể hiện hay mô tả."
+   }
+  ],
+  "u": "Image bao gồm hai ý liên quan: hình ảnh nhìn thấy, như một image trên màn hình, và ấn tượng công chúng có về một người hay tổ chức. Với nghĩa thứ hai, từ này đi với các động từ như improve, damage hoặc protect. Reputation được xây dựng từ hành động qua thời gian, còn image có thể được định hình bằng tiếp thị. Picture là từ đời thường hơn cho ảnh chụp và tranh vẽ."
+ },
+ "inspector": {
+  "mis": [
+   {
+    "w": "The inspector inspected at the restaurant yesterday.",
+    "r": "The inspector inspected the restaurant yesterday.",
+    "why": "Inspect là ngoại động từ nên đi thẳng với tân ngữ, không cần at."
+   },
+   {
+    "w": "My father works as inspection for the city.",
+    "r": "My father works as an inspector for the city.",
+    "why": "Inspection là hoạt động kiểm tra; người làm việc đó là inspector, và nghề nghiệp sau as cần mạo từ."
+   }
+  ],
+  "u": "Inspector là viên chức có nhiệm vụ đến các nơi để kiểm tra xem tiêu chuẩn hay luật lệ có được tuân thủ không. Lĩnh vực thường đứng trước: a fire inspector, a food safety inspector. Ở Anh, ticket inspector kiểm tra vé hành khách trên tàu. Auditor hẹp hơn và làm việc với sổ sách tài chính, còn examiner thường chấm bài thi. Một chuyến kiểm tra của inspector có thể dẫn tới báo cáo, tiền phạt hoặc lệnh đóng cửa."
+ },
+ "inspiration": {
+  "mis": [
+   {
+    "w": "This book gave me many inspirations.",
+    "r": "This book gave me a lot of inspiration.",
+    "why": "Với nghĩa này inspiration chủ yếu không đếm được, nên dùng a lot of thay vì số nhiều."
+   },
+   {
+    "w": "She took inspiration of nature for her designs.",
+    "r": "She took inspiration from nature for her designs.",
+    "why": "Người ta draw hoặc take inspiration from một nguồn, không dùng of."
+   }
+  ],
+  "u": "Inspiration là tia lửa mang lại cho bạn ý tưởng mới hoặc mong muốn sáng tạo. Từ này thường không đếm được, dù một người có thể là an inspiration to others. Motivation nói về lý do để tiếp tục làm việc, còn inspiration nói về ý tưởng hay cảm xúc ban đầu khởi động công việc. Cụm the inspiration behind giới thiệu nguồn gốc của một bài hát, cuốn sách hay thiết kế."
+ },
+ "installation": {
+  "mis": [
+   {
+    "w": "The installment of solar panels took two days.",
+    "r": "The installation of solar panels took two days.",
+    "why": "Installment là một đợt trả góp; installation là việc lắp đặt thiết bị."
+   },
+   {
+    "w": "I did the installation the printer myself.",
+    "r": "I did the installation of the printer myself.",
+    "why": "Installation là danh từ nên cần of trước vật được lắp đặt."
+   }
+  ],
+  "u": "Installation chỉ quá trình lắp đặt thiết bị hoặc cài phần mềm lên máy, và hay gặp trong sách hướng dẫn, báo giá, hóa đơn. Từ này có thể không đếm được (installation is free) hoặc đếm được khi nói một lần lắp. Trong lời nói hằng ngày, người ta thường dùng động từ: we installed it yesterday. Fitting mang tính Anh-Anh và vật lý hơn, như lắp bếp, còn setup gợi việc cấu hình sau khi đã lắp xong."
+ },
+ "intonation": {
+  "mis": [
+   {
+    "w": "He has a strong intonation from Texas.",
+    "r": "He has a strong accent from Texas.",
+    "why": "Cách phát âm theo vùng là accent; intonation chỉ là sự lên xuống của giọng."
+   },
+   {
+    "w": "You should intonation the question upward.",
+    "r": "You should use rising intonation for the question.",
+    "why": "Intonation là danh từ, không phải động từ; động từ intone có tồn tại nhưng nghĩa là đọc ngân nga."
+   }
+  ],
+  "u": "Intonation là giai điệu của lời nói: giọng lên xuống thế nào trong cả một cụm từ. Nó báo hiệu câu hỏi, sự ngạc nhiên, nghi ngờ hay phép lịch sự, nên ngữ điệu sai có thể nghe thô lỗ dù từ ngữ đúng. Đừng nhầm với stress, là lực nhấn trên một âm tiết, hay accent, là cách phát âm theo vùng. Pitch là thuật ngữ chỉ độ cao thấp của một âm riêng lẻ."
+ },
+ "irregular": {
+  "mis": [
+   {
+    "w": "She works irregular.",
+    "r": "She works irregularly.",
+    "why": "Để mô tả cách ai đó làm việc, dùng trạng từ irregularly."
+   },
+   {
+    "w": "This verb is unregular.",
+    "r": "This verb is irregular.",
+    "why": "Tiền tố phủ định của regular là ir-, nên từ đúng là irregular."
+   }
+  ],
+  "u": "Irregular có thể mô tả thời gian không theo nhịp cố định (irregular meals, an irregular heartbeat) hoặc thứ phá vỡ quy tắc thông thường (an irregular verb). Trong ngôn ngữ trang trọng hay hành chính, từ này có thể ám chỉ sai phạm, như irregular payments. Erratic gợi hành vi khó đoán, còn uneven thường tả bề mặt hoặc chất lượng. Lưu ý hai chữ r: tiền tố ir- đứng trước từ bắt đầu bằng r."
+ },
+ "lobby": {
+  "mis": [
+   {
+    "w": "Let's meet at lobby at nine.",
+    "r": "Let's meet in the lobby at nine.",
+    "why": "Lobby cần mạo từ the, và thường nói in the lobby."
+   },
+   {
+    "w": "I'll wait you in the lobby.",
+    "r": "I'll wait for you in the lobby.",
+    "why": "Wait cần for trước người được chờ."
+   }
+  ],
+  "u": "Lobby là khu vực rộng ngay sau lối vào chính của khách sạn, tòa văn phòng hay nhà hát, nơi người ta chờ, gặp nhau hoặc làm thủ tục. Foyer hay dùng cho nhà hát và nghe trang trọng hơn một chút; reception thường chỉ chính cái quầy chứ không phải cả không gian. Trong tiếng Anh-Mỹ, lobby là từ thông dụng, và hẹn gặp ai đó in the lobby là cách hẹn rất phổ biến."
+ },
+ "logo": {
+  "mis": [
+   {
+    "w": "The shirt has the logo of Nike company.",
+    "r": "The shirt has the Nike logo.",
+    "why": "Tiếng Anh thường đặt tên hãng trước logo thay vì dùng of ... company."
+   },
+   {
+    "w": "They printed their logos on each cups.",
+    "r": "They printed their logo on each cup.",
+    "why": "Each đi với danh từ số ít, và một công ty thường chỉ có một logo."
+   }
+  ],
+  "u": "Logo là dấu hiệu hình ảnh, thường là một hình nhỏ có hoặc không có chữ, giúp nhận ra công ty hay sản phẩm dễ dàng. Nhà thiết kế nói creating, refreshing hoặc redesigning a logo. Trademark là dấu hiệu đã đăng ký pháp lý, còn emblem mang cảm giác truyền thống hoặc chính thức hơn, như a national emblem. Số nhiều đơn giản là logos."
+ },
+ "mentor": {
+  "mis": [
+   {
+    "w": "I want to find a mentoring.",
+    "r": "I want to find a mentor.",
+    "why": "Mentoring là hoạt động kèm cặp; người kèm cặp là mentor."
+   },
+   {
+    "w": "He is my mentee and gives me advice.",
+    "r": "He is my mentor and gives me advice.",
+    "why": "Mentor là người hướng dẫn; mentee là người được hướng dẫn."
+   }
+  ],
+  "u": "Mentor là người đáng tin, giàu kinh nghiệm hơn, dẫn dắt ai đó trong thời gian dài, thường trong sự nghiệp hoặc việc học. Mối quan hệ này mang tính cá nhân và thường tự nguyện, khác với giáo viên, người dạy theo giáo trình, hay huấn luyện viên, người rèn kỹ năng cụ thể. Nói a mentor to someone hoặc someone's mentor. Nhiều công ty nay có chương trình chính thức ghép nhân viên mới với mentor."
+ },
+ "mineral": {
+  "mis": [
+   {
+    "w": "The region is rich of minerals.",
+    "r": "The region is rich in minerals.",
+    "why": "Cụm đúng là rich in, không phải rich of."
+   },
+   {
+    "w": "I'd like a bottle of mineral.",
+    "r": "I'd like a bottle of mineral water.",
+    "why": "Mineral đứng một mình chỉ chất khoáng; đồ uống là mineral water."
+   }
+  ],
+  "u": "Mineral là chất rắn hình thành tự nhiên trong lòng đất, như thạch anh, muối hay quặng sắt. Nhà địa chất dùng từ này chính xác, nhưng trong lời nói hằng ngày nó cũng xuất hiện trong cụm như mineral water. Ore là đá có thể tách ra khoáng chất hữu ích, thường là kim loại. Các nước giàu mineral resources thường xây dựng kinh tế dựa vào khai khoáng và xuất khẩu."
+ },
+ "modification": {
+  "mis": [
+   {
+    "w": "We did several modifications to the car.",
+    "r": "We made several modifications to the car.",
+    "why": "Modification đi với make, không dùng do."
+   },
+   {
+    "w": "The plan needs a modification on the budget.",
+    "r": "The plan needs a modification to the budget.",
+    "why": "Giới từ sau modification là to, không phải on."
+   }
+  ],
+  "u": "Modification thường chỉ một thay đổi có giới hạn nhằm cải thiện hay điều chỉnh thứ gì mà không thay thế nó, như a modification to a law, a machine hay a recipe. Từ này trang trọng và kỹ thuật hơn change, hay gặp trong tài liệu kỹ thuật và chính sách. Alteration gần nghĩa nhưng thường nói về quần áo hoặc nhà cửa. Động từ modify cũng thông dụng: the design was modified twice."
+ },
+ "monarch": {
+  "mis": [
+   {
+    "w": "The monarchy visited the city.",
+    "r": "The monarch visited the city.",
+    "why": "Monarchy là chế độ hoặc thể chế; người trị vì là monarch."
+   },
+   {
+    "w": "She was monarch longest in British history.",
+    "r": "She was the longest-reigning monarch in British history.",
+    "why": "So sánh nhất cần the và đứng trước danh từ."
+   }
+  ],
+  "u": "Monarch là từ trung tính về giới chỉ vua, nữ hoàng, hoàng đế hay người trị vì tương tự, thường được kế vị. Ngày nay từ này hay xuất hiện khi bàn về chế độ quân chủ lập hiến, nơi monarch chủ yếu giữ vai trò nghi lễ. Từ này trang trọng hơn king hay queen và hữu ích khi giới tính người trị vì không quan trọng. Sovereign còn trang trọng hơn và nhấn mạnh quyền lực tối cao."
+ },
+ "monument": {
+  "mis": [
+   {
+    "w": "They built a monument for the soldiers.",
+    "r": "They built a monument to the soldiers.",
+    "why": "Monument dùng để tưởng niệm ai đó, và giới từ thường dùng là to."
+   },
+   {
+    "w": "The pyramids are monumental of Egypt.",
+    "r": "The pyramids are monuments of Egypt.",
+    "why": "Monumental là tính từ nghĩa là đồ sộ; danh từ là monument."
+   }
+  ],
+  "u": "Monument được xây để lưu giữ ký ức về một người hay sự kiện, nên thường đặt ở nơi công cộng: tượng, cột, khải hoàn môn hay lăng mộ. Nói a monument to someone. Memorial rất gần nghĩa nhưng thường gợi sự tưởng niệm người đã khuất, như a war memorial. Theo nghĩa rộng, monument còn chỉ công trình và di tích cổ được bảo vệ, như an ancient monument."
+ },
+ "nomination": {
+  "mis": [
+   {
+    "w": "She got a nomination to best actress.",
+    "r": "She got a nomination for best actress.",
+    "why": "Nomination for đứng trước giải thưởng hoặc chức vụ."
+   },
+   {
+    "w": "The committee nominationed three candidates.",
+    "r": "The committee nominated three candidates.",
+    "why": "Nomination là danh từ; động từ là nominate."
+   }
+  ],
+  "u": "Nomination là hành động chính thức đề cử ai đó cho một chức vụ, cuộc bầu cử hay giải thưởng, và cũng là tư cách có được nhờ đó: three nominations, an Oscar nomination. Được đề cử không có nghĩa là thắng; chỉ là có tên trong danh sách. Người được đề cử là nominee. Proposal mang nghĩa chung hơn, còn candidacy chỉ tình trạng đang ứng cử một vị trí."
+ },
+ "normal": {
+  "mis": [
+   {
+    "w": "Things are back to the normal.",
+    "r": "Things are back to normal.",
+    "why": "Trong cụm cố định này normal đóng vai danh từ và không có the."
+   },
+   {
+    "w": "He speaks normal, not loudly.",
+    "r": "He speaks normally, not loudly.",
+    "why": "Dùng trạng từ normally để mô tả cách ai đó làm việc gì."
+   }
+  ],
+  "u": "Normal mô tả điều điển hình hoặc đúng như mong đợi, thường để đối lập với điều đáng lo: a normal temperature, perfectly normal behaviour. Trong hội thoại, từ này dùng để trấn an: don't worry, that's normal. Usual nhấn mạnh điều hay xảy ra nhất với một người cụ thể, còn ordinary gợi sự bình thường không có gì đặc biệt. Cẩn thận khi nói ai đó not normal vì có thể xúc phạm; dùng different hoặc unusual sẽ tế nhị hơn."
+ },
+ "occupant": {
+  "mis": [
+   {
+    "w": "The occupants of the house is away.",
+    "r": "The occupants of the house are away.",
+    "why": "Chủ ngữ là occupants số nhiều nên dùng are."
+   },
+   {
+    "w": "The occupation of the flat moved out.",
+    "r": "The occupant of the flat moved out.",
+    "why": "Occupation là nghề nghiệp hoặc việc chiếm giữ; người ở là occupant."
+   }
+  ],
+  "u": "Occupant là từ trang trọng, trung tính chỉ bất kỳ ai đang ở một nơi vào thời điểm nhất định, nên hay gặp trong hợp đồng thuê, biên bản cảnh sát và thông báo an toàn. Thư gửi The Occupant được dùng khi không biết tên người nhận. Resident gợi việc sống lâu dài ở đâu đó, còn tenant là người trả tiền thuê. Bản thân occupant không nói gì về quyền sở hữu hay thời gian ở."
+ },
+ "option": {
+  "mis": [
+   {
+    "w": "I had no option except accept the offer.",
+    "r": "I had no option but to accept the offer.",
+    "why": "Mẫu cố định là have no option but to + động từ."
+   },
+   {
+    "w": "Students can option for online classes.",
+    "r": "Students can opt for online classes.",
+    "why": "Option là danh từ; động từ liên quan là opt."
+   }
+  ],
+  "u": "Option là một trong các khả năng bạn có thể chọn, và hay xuất hiện trong ngữ cảnh chính thức hoặc thực tế: payment options, the default option. Choice có thể chỉ cả hành động chọn lẫn thứ được chọn, còn option tập trung vào những gì đang có sẵn. Dùng the option of + danh từ hoặc V-ing, hoặc the option to + động từ. Keep your options open nghĩa là tránh quyết định quá sớm."
+ },
+ "patent": {
+  "mis": [
+   {
+    "w": "She has a patent of a new battery.",
+    "r": "She has a patent on a new battery.",
+    "why": "Người ta giữ patent on hoặc for một phát minh, không dùng of."
+   },
+   {
+    "w": "The company bought the copyright for the new engine.",
+    "r": "The company bought the patent for the new engine.",
+    "why": "Phát minh được bảo hộ bằng patent; copyright bảo hộ tác phẩm sáng tạo như sách và nhạc."
+   }
+  ],
+  "u": "Patent trao cho nhà phát minh quyền pháp lý ngăn người khác sản xuất, sử dụng hay bán phát minh trong một số năm nhất định. Công ty file hoặc apply for patents, và patent có thể hết hạn hoặc bị xâm phạm. Nó khác copyright, vốn bảo hộ tác phẩm sáng tạo, và khác trademark, vốn bảo hộ tên thương hiệu và logo. Trong tiếng Anh-Mỹ, nguyên âm đầu thường đọc như trong cat."
+ },
+ "petition": {
+  "mis": [
+   {
+    "w": "Over 5,000 people signed on the petition.",
+    "r": "Over 5,000 people signed the petition.",
+    "why": "Ở đây sign là ngoại động từ nên không cần on."
+   },
+   {
+    "w": "They started a petition for stop the factory.",
+    "r": "They started a petition to stop the factory.",
+    "why": "Dùng to + động từ để chỉ mục đích; for phải đi với danh từ hoặc V-ing."
+   }
+  ],
+  "u": "Petition là văn bản kiến nghị, thường gửi tới cơ quan có thẩm quyền như chính phủ hay trường học, có nhiều chữ ký ủng hộ. Người ta start, launch, sign và deliver petitions, và ngày nay phần lớn là trực tuyến. Petition against phản đối điều gì, còn petition calling for đòi hỏi điều gì. So với request, petition nhấn mạnh áp lực tập thể từ công chúng chứ không phải một người đề nghị."
+ },
+ "plausible": {
+  "mis": [
+   {
+    "w": "His story sounds plausibly.",
+    "r": "His story sounds plausible.",
+    "why": "Sau động từ nối như sound hay seem, dùng tính từ chứ không dùng trạng từ."
+   },
+   {
+    "w": "Rain is plausible tomorrow.",
+    "r": "Rain is likely tomorrow.",
+    "why": "Plausible nghĩa là nghe hợp lý (lời giải thích, nhận định), không phải có khả năng xảy ra."
+   }
+  ],
+  "u": "Plausible mô tả lời giải thích, câu chuyện hay lập luận có vẻ hợp lý và rất có thể đúng. Từ này thường hàm chút dè dặt: a plausible excuse vẫn có thể là lời nói dối. Điều đó khiến nó khác probable, vốn ước lượng khả năng xảy ra, và khác credible, vốn chú trọng việc người hay nguồn tin có đáng tin không. Từ trái nghĩa là implausible."
+ },
+ "probable": {
+  "mis": [
+   {
+    "w": "It is probable to rain this afternoon.",
+    "r": "It is likely to rain this afternoon.",
+    "why": "Probable không đi với to + động từ; dùng likely, hoặc nói it is probable that it will rain."
+   },
+   {
+    "w": "He will probable arrive late.",
+    "r": "He will probably arrive late.",
+    "why": "Để bổ nghĩa cho động từ, dùng trạng từ probably."
+   }
+  ],
+  "u": "Probable nghĩa là khả năng xảy ra cao hơn không xảy ra, nên mạnh hơn possible nhưng yếu hơn certain. Từ này trang trọng hơn likely và hay gặp trong ngữ cảnh pháp lý, y khoa, tin tức: the probable cause of death. Về ngữ pháp, dùng it is probable that + mệnh đề; khác likely, nó không nhận chủ ngữ chỉ người kèm to. Trong hội thoại, trạng từ probably phổ biến hơn nhiều."
+ },
+ "prominent": {
+  "mis": [
+   {
+    "w": "He is prominent for his research.",
+    "r": "He is well known for his research.",
+    "why": "Prominent thường không đi với for; dùng well known for, hoặc prominent in + lĩnh vực."
+   },
+   {
+    "w": "The sign was placed in a prominence position.",
+    "r": "The sign was placed in a prominent position.",
+    "why": "Prominence là danh từ; trước position cần tính từ prominent."
+   }
+  ],
+  "u": "Prominent có hai nghĩa liên quan: quan trọng và nổi tiếng (a prominent lawyer), hoặc dễ thấy vì nổi bật về mặt vật lý (a prominent nose, a prominent position on the page). Khi nói về người, từ này gợi sự hiện diện trước công chúng hơn là sự vĩ đại; eminent trân trọng và mang tính học thuật hơn. Conspicuous cũng nghĩa là dễ thấy, nhưng có thể hàm ý thu hút sự chú ý không mong muốn."
+ },
+ "puzzle": {
+  "mis": [
+   {
+    "w": "I like to play puzzles on Sundays.",
+    "r": "I like to do puzzles on Sundays.",
+    "why": "Tiếng Anh thường dùng do, solve hoặc complete với puzzle, không dùng play."
+   },
+   {
+    "w": "I am puzzle about his answer.",
+    "r": "I am puzzled about his answer.",
+    "why": "Để nói cảm giác của ai đó, dùng tính từ puzzled."
+   }
+  ],
+  "u": "Puzzle có thể là trò chơi giải trí, như ghép hình hay ô chữ, hoặc một vấn đề thật khó hiểu: the cause of the illness remains a puzzle. Riddle là câu đố có đáp án mẹo, còn enigma là người hoặc vật bí ẩn. Cụm the missing piece of the puzzle chỉ dữ kiện cuối cùng cần có để hiểu ra một chuyện."
+ },
+ "questionnaire": {
+  "mis": [
+   {
+    "w": "Please fill the questionnaire.",
+    "r": "Please fill out the questionnaire.",
+    "why": "Với biểu mẫu dùng fill out hoặc fill in; fill đứng một mình nghĩa là đổ đầy."
+   },
+   {
+    "w": "Please return the questionaire by Friday.",
+    "r": "Please return the questionnaire by Friday.",
+    "why": "Từ này viết với hai chữ n."
+   }
+  ],
+  "u": "Questionnaire là chính bộ câu hỏi in sẵn hoặc trực tuyến, còn survey là cuộc khảo sát rộng hơn có thể dùng bộ câu hỏi đó. Nhà nghiên cứu design, send out và analyse questionnaires; người tham gia complete hoặc fill them out. Từ này khá trang trọng, nên khi nói chuyện thân mật người ta có thể chỉ nói a form. Nhớ hai chữ n, xuất phát từ cách viết tiếng Pháp."
+ },
+ "region": {
+  "mis": [
+   {
+    "w": "She comes from north region of Vietnam.",
+    "r": "She comes from the northern region of Vietnam.",
+    "why": "Dùng mạo từ the và tính từ northern trước region."
+   },
+   {
+    "w": "The price was in the region from $500.",
+    "r": "The price was in the region of $500.",
+    "why": "Thành ngữ nghĩa là khoảng chừng là in the region of."
+   }
+  ],
+  "u": "Region là đơn vị lớn hơn và thường trang trọng hơn area, dùng cho phần của một nước hay thế giới có đặc điểm chung: the Arctic region, a wine-growing region. District thường có ranh giới hành chính trong một thành phố hay hạt. In the region of là cụm cố định nghĩa là khoảng chừng, như costs in the region of a million dollars. Tính từ là regional."
+ },
+ "serial": {
+  "mis": [
+   {
+    "w": "Please write the serie number on the form.",
+    "r": "Please write the serial number on the form.",
+    "why": "Tính từ là serial; serie không phải từ tiếng Anh, còn series là danh từ."
+   },
+   {
+    "w": "Check the cereal number on the device.",
+    "r": "Check the serial number on the device.",
+    "why": "Cereal là ngũ cốc ăn sáng; nó chỉ đồng âm với serial."
+   }
+  ],
+  "u": "Serial mô tả những thứ xảy ra hoặc được sắp xếp nối tiếp nhau thành chuỗi. Từ này chủ yếu đứng trước danh từ: a serial number định danh một sản phẩm trong lô sản xuất, còn a serial offender phạm cùng một tội nhiều lần. Serial entrepreneur, người khởi nghiệp hết doanh nghiệp này đến doanh nghiệp khác, cho thấy cách dùng tích cực hơn. Consecutive nhấn mạnh thứ tự liền mạch, như three consecutive days."
+ },
+ "signature": {
+  "mis": [
+   {
+    "w": "Please put your sign at the bottom.",
+    "r": "Please put your signature at the bottom.",
+    "why": "Khi là danh từ, sign chỉ biển báo hay ký hiệu; tên mình ký là signature."
+   },
+   {
+    "w": "Can I have your signature on my poster? I'm a big fan!",
+    "r": "Can I have your autograph on my poster? I'm a big fan!",
+    "why": "Chữ ký người nổi tiếng tặng người hâm mộ là autograph; signature dùng cho giấy tờ."
+   }
+  ],
+  "u": "Signature là tên bạn viết theo kiểu riêng để thể hiện đồng ý hoặc phê duyệt một văn bản. Bạn sign a contract và put your signature on it; giả mạo chữ ký người khác là phạm tội. Autograph là từ chỉ chữ ký người nổi tiếng được xin làm kỷ niệm. Trên mạng, electronic signature có giá trị pháp lý như chữ ký tay ở nhiều nước."
+ },
+ "source": {
+  "mis": [
+   {
+    "w": "Vegetables are a good source for vitamins.",
+    "r": "Vegetables are a good source of vitamins.",
+    "why": "Source đi với of trước thứ mà nó cung cấp."
+   },
+   {
+    "w": "The resource of the river is in the mountains.",
+    "r": "The source of the river is in the mountains.",
+    "why": "Nơi bắt nguồn của sông là source; resources là tài nguyên hữu ích như dầu mỏ hay tiền."
+   }
+  ],
+  "u": "Source chỉ nơi một thứ bắt đầu hoặc xuất phát, dù là dòng sông, nguồn năng lượng hay một mẩu thông tin. Nhà báo bảo vệ nguồn tin của mình, còn sinh viên phải trích dẫn nguồn trong bài luận. Origin nhấn mạnh khởi nguồn trong lịch sử, còn supply tập trung vào lượng có sẵn. A reliable hoặc trusted source là nguồn đáng tin; anonymous sources rất phổ biến trong tin tức."
+ },
+ "structure": {
+  "mis": [
+   {
+    "w": "The structure of this essay are clear.",
+    "r": "The structure of this essay is clear.",
+    "why": "Chủ ngữ là structure, số ít, nên dùng is."
+   },
+   {
+    "w": "My essay has no structural.",
+    "r": "My essay has no structure.",
+    "why": "Structural là tính từ; sau no cần danh từ structure."
+   }
+  ],
+  "u": "Structure chỉ cách các phần của một thứ được sắp xếp và liên kết, dù là câu văn, tổ chức, phân tử hay tòa nhà. Giáo viên hay nhận xét về structure của bài luận, tức trình tự và logic. Framework gợi một khung đỡ cơ bản còn chờ lấp đầy, còn organisation nhấn mạnh cách các phần phối hợp với nhau. Tính từ là structural."
+ },
+ "superior": {
+  "mis": [
+   {
+    "w": "This model is superior than the old one.",
+    "r": "This model is superior to the old one.",
+    "why": "Superior đi với to, không dùng than."
+   },
+   {
+    "w": "This phone is more superior to that one.",
+    "r": "This phone is superior to that one.",
+    "why": "Superior đã mang nghĩa so sánh nên không thêm more."
+   }
+  ],
+  "u": "Superior nghĩa là tốt hơn về chất lượng hoặc cao hơn về cấp bậc, và bản thân đã chứa ý so sánh, nên đi với to chứ không dùng than. Từ này trang trọng, hay gặp trong quảng cáo (superior comfort) và trong quân đội hay công sở (a superior officer). Để nhấn mạnh, dùng far hoặc vastly chứ không dùng very much more. Từ trái nghĩa là inferior, theo cùng ngữ pháp."
+ },
+ "supervisor": {
+  "mis": [
+   {
+    "w": "I need to ask permission to my supervisor.",
+    "r": "I need to ask my supervisor for permission.",
+    "why": "Mẫu đúng là ask someone for something."
+   },
+   {
+    "w": "She supervisors twenty workers.",
+    "r": "She supervises twenty workers.",
+    "why": "Supervisor là người giám sát; động từ là supervise."
+   }
+  ],
+  "u": "Supervisor trực tiếp giám sát công việc hằng ngày của một nhóm người, thường ở cửa hàng, nhà máy hay tổng đài, và thường xếp dưới manager. Ở đại học, supervisor hướng dẫn đề tài nghiên cứu hoặc luận văn của sinh viên. Foreman là từ cũ hơn, dùng cho đội lao động chân tay ở công trường; boss thân mật và có thể chỉ bất kỳ ai cấp trên. Nhân viên report to their supervisor."
+ },
+ "terminal": {
+  "mis": [
+   {
+    "w": "We arrived to the terminal early.",
+    "r": "We arrived at the terminal early.",
+    "why": "Arrive đi với at khi nói tới một tòa nhà hay địa điểm, không bao giờ dùng to."
+   },
+   {
+    "w": "The bus stops at the terminate.",
+    "r": "The bus stops at the terminal.",
+    "why": "Terminate là động từ nghĩa là kết thúc; nơi đến là terminal."
+   }
+  ],
+  "u": "Terminal là tòa nhà lớn nơi hành khách bắt đầu hoặc kết thúc hành trình và chuyển tuyến, nhất là ở sân bay, cảng và bến xe. Sân bay lớn đánh số các terminal, nên hành khách cần xem chuyến bay của mình dùng terminal nào. Terminus nhấn mạnh điểm cuối tuyến, thường cho tàu hoặc xe buýt, còn depot thường là nơi để xe. Freight terminals xử lý hàng hóa chứ không phải hành khách."
+ },
+ "torture": {
+  "mis": [
+   {
+    "w": "He confessed under the torture.",
+    "r": "He confessed under torture.",
+    "why": "Cụm cố định under torture không có mạo từ."
+   },
+   {
+    "w": "International law forbids to torture prisoners.",
+    "r": "International law forbids the torture of prisoners.",
+    "why": "Ở đây forbid đi với danh từ hoặc V-ing, nên dùng the torture of prisoners."
+   }
+  ],
+  "u": "Torture là việc cố ý gây đau đớn nghiêm trọng, thường do người có chức quyền thực hiện, để ép khai hoặc lấy thông tin, hay để trừng phạt. Hành vi này bị luật quốc tế cấm, và các báo cáo thường nhắc tới victims of torture hoặc methods of torture. Là danh từ, nó thường không đếm được. Torment mang tính văn chương hơn và có thể chỉ nỗi khổ tinh thần kéo dài, còn abuse là thuật ngữ rộng hơn nhiều cho sự đối xử gây hại."
+ },
+ "trainee": {
+  "mis": [
+   {
+    "w": "She is a trainer at the bank and is still learning.",
+    "r": "She is a trainee at the bank and is still learning.",
+    "why": "Trainee là người được đào tạo; trainer là người đào tạo."
+   },
+   {
+    "w": "Five new trainee joined us today.",
+    "r": "Five new trainees joined us today.",
+    "why": "Sau số đếm như five, danh từ đếm được trainee phải ở số nhiều."
+   }
+  ],
+  "u": "Trainee là người đang được dạy kỹ năng của một công việc cụ thể, thường là khi đã được tuyển và có lương, hay theo một chương trình bài bản. Từ này đứng tốt trước danh từ khác: trainee teacher, trainee pilot. Apprentice học nghề trong nhiều năm, thường để lấy chứng chỉ, còn intern thường là sinh viên thực tập ngắn hạn. Đuôi -ee chỉ người nhận hành động, như trong employee."
+ },
+ "transmission": {
+  "mis": [
+   {
+    "w": "My car has an automatic transmit.",
+    "r": "My car has an automatic transmission.",
+    "why": "Transmit là động từ; hệ thống hộp số là transmission."
+   },
+   {
+    "w": "There was a problem with the data transmissions speed.",
+    "r": "There was a problem with the data transmission speed.",
+    "why": "Khi một danh từ bổ nghĩa cho danh từ khác, nó thường giữ dạng số ít."
+   }
+  ],
+  "u": "Transmission có hai nghĩa chính: truyền tín hiệu hay dữ liệu từ nơi này sang nơi khác, và bộ phận của xe truyền lực từ động cơ tới bánh xe. Ngữ cảnh quyết định nghĩa nào: data transmission so với a car with a manual transmission. Người lái xe ở Anh thường nói gearbox cho nghĩa thứ hai. Broadcast hẹp hơn, dùng cho chương trình phát thanh và truyền hình phát tới công chúng."
+ },
+ "transport": {
+  "mis": [
+   {
+    "w": "There are many transports in the city.",
+    "r": "There are many types of transport in the city.",
+    "why": "Với nghĩa này transport không đếm được, nên đếm bằng types hoặc means."
+   },
+   {
+    "w": "I prefer travelling by the public transport.",
+    "r": "I prefer travelling by public transport.",
+    "why": "Sau by, phương tiện đi lại không dùng mạo từ."
+   }
+  ],
+  "u": "Transport là từ thông dụng trong tiếng Anh-Anh chỉ hệ thống hoặc ngành vận chuyển người và hàng hóa, còn tiếng Anh-Mỹ chuộng transportation. Từ này thường không đếm được: public transport, good transport links. Khi cần đếm, nói a means hoặc mode of transport. Haulage chỉ vận chuyển hàng hóa, thường bằng đường bộ, còn transit phổ biến trong tiếng Anh-Mỹ cho xe buýt và tàu trong thành phố."
+ },
+ "tropical": {
+  "mis": [
+   {
+    "w": "Vietnam has a tropic climate.",
+    "r": "Vietnam has a tropical climate.",
+    "why": "Tropic là danh từ; trước climate cần tính từ tropical."
+   },
+   {
+    "w": "Mangoes grow well in tropical.",
+    "r": "Mangoes grow well in the tropics.",
+    "why": "Tropical là tính từ nên cần danh từ đi kèm; nếu không thì nói in the tropics."
+   }
+  ],
+  "u": "Tropical liên quan tới vùng nằm giữa chí tuyến Bắc và chí tuyến Nam, nơi nóng quanh năm và thường rất ẩm ướt. Từ này mô tả khí hậu, cây cối, động vật, thời tiết và bệnh tật đặc trưng của vùng đó. Là tính từ phân loại, nó hiếm khi đi với very. Equatorial hẹp hơn, nghĩa là ngay tại xích đạo, còn humid hay sultry chỉ tả không khí chứ không tả nơi chốn."
+ },
+ "tunnel": {
+  "mis": [
+   {
+    "w": "The train went across the tunnel.",
+    "r": "The train went through the tunnel.",
+    "why": "Với chuyển động bên trong không gian kín từ đầu này sang đầu kia, dùng through."
+   },
+   {
+    "w": "They digged a tunnel under the wall.",
+    "r": "They dug a tunnel under the wall.",
+    "why": "Quá khứ của dig là bất quy tắc: dug."
+   }
+  ],
+  "u": "Tunnel là lối đi kín được xây dưới lòng đất, xuyên qua đồi hoặc dưới nước, dành cho đường bộ, đường sắt hay đường ống. Xe cộ go through a tunnel, còn công nhân dig hoặc bore nó. Underpass là đoạn đường ngắn chui dưới một con đường khác, và trong tiếng Anh-Anh subway là đường hầm đi bộ. Hình ảnh light at the end of the tunnel nghĩa là hy vọng sau một thời gian dài khó khăn."
+ },
+ "urgent": {
+  "mis": [
+   {
+    "w": "This is very urgency.",
+    "r": "This is very urgent.",
+    "why": "Urgency là danh từ; sau be cần tính từ urgent."
+   },
+   {
+    "w": "I have an urgent to tell you.",
+    "r": "I have something urgent to tell you.",
+    "why": "Urgent là tính từ nên cần danh từ hoặc đại từ như something."
+   }
+  ],
+  "u": "Urgent mô tả việc phải xử lý ngay vì chậm trễ có thể gây hại. Email đánh dấu urgent báo hiệu ưu tiên, và bác sĩ nói urgent care cho những vấn đề nghiêm trọng nhưng chưa phải cấp cứu. Pressing trang trọng hơn một chút và thường tả vấn đề hay mối lo, còn critical hàm ý kết quả phụ thuộc rất nhiều vào hành động. Danh từ là urgency, như trong a matter of urgency."
+ }
+}

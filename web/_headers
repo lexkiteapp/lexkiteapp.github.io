@@ -158,3 +158,8 @@
 /i18n/*
   Cache-Control: public, max-age=86400
   Access-Control-Allow-Origin: *
+
+# Shard trang từ noindex dựng động (docs/specs/words-noindex-dynamic.md): dữ liệu cho Function, không phải trang → không index.
+/*/words/_n/*
+  X-Robots-Tag: noindex
+  Cache-Control: public, max-age=3600

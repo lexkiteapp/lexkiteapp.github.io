@@ -1,0 +1,807 @@
+{
+ "vaccination": {
+  "ipaUS": "/ˌvæksəˈneɪʃn/",
+  "col": [
+   "vaccination campaign",
+   "routine vaccination",
+   "vaccination program",
+   "vaccination rate",
+   "flu vaccination"
+  ],
+  "syn": [
+   "inoculation",
+   "immunization",
+   "shot",
+   "jab"
+  ]
+ },
+ "amnesia": {
+  "ipaUS": "/æmˈniːʒə/",
+  "col": [
+   "suffer from amnesia",
+   "temporary amnesia",
+   "retrograde amnesia",
+   "selective amnesia",
+   "partial amnesia"
+  ],
+  "syn": [
+   "memory loss",
+   "forgetfulness",
+   "blackout"
+  ]
+ },
+ "campus": {
+  "ipaUS": "/ˈkæmpəs/",
+  "col": [
+   "on campus",
+   "off campus",
+   "campus tour",
+   "university campus",
+   "campus life",
+   "corporate campus"
+  ],
+  "syn": [
+   "grounds",
+   "site",
+   "premises"
+  ]
+ },
+ "client": {
+  "ipaUS": "/ˈklaɪənt/",
+  "col": [
+   "meet a client",
+   "regular client",
+   "client list",
+   "new client",
+   "client base",
+   "attract clients"
+  ],
+  "syn": [
+   "customer",
+   "patron",
+   "account"
+  ]
+ },
+ "diagram": {
+  "ipaUS": "/ˈdaɪəɡræm/",
+  "col": [
+   "draw a diagram",
+   "flow diagram",
+   "wiring diagram",
+   "simple diagram",
+   "labeled diagram",
+   "the diagram shows"
+  ],
+  "syn": [
+   "chart",
+   "sketch",
+   "plan",
+   "drawing",
+   "figure"
+  ]
+ },
+ "drum": {
+  "ipaUS": "/drʌm/",
+  "col": [
+   "play the drums",
+   "beat a drum",
+   "bass drum",
+   "drum kit",
+   "oil drum",
+   "steel drum"
+  ],
+  "syn": [
+   "barrel",
+   "cylinder",
+   "canister"
+  ]
+ },
+ "pollution": {
+  "ipaUS": "/pəˈluːʃn/",
+  "col": [
+   "air pollution",
+   "water pollution",
+   "noise pollution",
+   "reduce pollution",
+   "pollution levels",
+   "cause pollution"
+  ],
+  "syn": [
+   "contamination",
+   "fouling",
+   "defilement"
+  ]
+ },
+ "sauna": {
+  "ipaUS": "/ˈsɔːnə/",
+  "col": [
+   "use the sauna",
+   "sit in the sauna",
+   "have a sauna",
+   "sauna room",
+   "infrared sauna",
+   "sauna and steam room"
+  ],
+  "syn": [
+   "steam room",
+   "steam bath"
+  ]
+ },
+ "statue": {
+  "ipaUS": "/ˈstætʃuː/",
+  "col": [
+   "bronze statue",
+   "stone statue",
+   "marble statue",
+   "erect a statue",
+   "unveil a statue",
+   "life-size statue"
+  ],
+  "syn": [
+   "sculpture",
+   "figure",
+   "effigy",
+   "monument"
+  ]
+ },
+ "tradition": {
+  "ipaUS": "/trəˈdɪʃn/",
+  "col": [
+   "long tradition",
+   "follow a tradition",
+   "break with tradition",
+   "keep a tradition alive",
+   "family tradition",
+   "by tradition"
+  ],
+  "syn": [
+   "custom",
+   "convention",
+   "practice",
+   "ritual"
+  ]
+ },
+ "vengeance": {
+  "ipaUS": "/ˈvendʒəns/",
+  "col": [
+   "seek vengeance",
+   "take vengeance on",
+   "act of vengeance",
+   "swear vengeance",
+   "thirst for vengeance",
+   "with a vengeance"
+  ],
+  "syn": [
+   "revenge",
+   "retribution",
+   "payback",
+   "reprisal"
+  ]
+ },
+ "bloc": {
+  "ipaUS": "/blɑːk/",
+  "col": [
+   "trading bloc",
+   "Eastern bloc",
+   "political bloc",
+   "voting bloc",
+   "regional bloc",
+   "power bloc"
+  ],
+  "syn": [
+   "alliance",
+   "coalition",
+   "union",
+   "axis"
+  ]
+ },
+ "coma": {
+  "ipaUS": "/ˈkoʊmə/",
+  "col": [
+   "in a coma",
+   "fall into a coma",
+   "come out of a coma",
+   "induced coma",
+   "deep coma",
+   "diabetic coma"
+  ],
+  "syn": [
+   "unconsciousness",
+   "stupor"
+  ]
+ },
+ "exorbitant": {
+  "ipaUS": "/ɪɡˈzɔːrbɪtənt/",
+  "col": [
+   "exorbitant price",
+   "exorbitant fees",
+   "exorbitant rent",
+   "exorbitant cost",
+   "exorbitant interest rates"
+  ],
+  "syn": [
+   "excessive",
+   "extortionate",
+   "outrageous",
+   "inflated",
+   "steep"
+  ]
+ },
+ "inexorable": {
+  "ipaUS": "/ɪˈneksərəbl/",
+  "col": [
+   "inexorable rise",
+   "inexorable decline",
+   "inexorable logic",
+   "inexorable march",
+   "inexorable process"
+  ],
+  "syn": [
+   "relentless",
+   "unstoppable",
+   "inevitable",
+   "unrelenting"
+  ]
+ },
+ "insatiable": {
+  "ipaUS": "/ɪnˈseɪʃəbl/",
+  "col": [
+   "insatiable appetite",
+   "insatiable demand",
+   "insatiable curiosity",
+   "insatiable hunger",
+   "insatiable desire",
+   "insatiable thirst"
+  ],
+  "syn": [
+   "unquenchable",
+   "voracious",
+   "greedy",
+   "ravenous"
+  ]
+ },
+ "irrevocable": {
+  "ipaUS": "/ɪˈrevəkəbl/",
+  "col": [
+   "irrevocable decision",
+   "irrevocable damage",
+   "irrevocable step",
+   "irrevocable change",
+   "irrevocable trust"
+  ],
+  "syn": [
+   "irreversible",
+   "final",
+   "unalterable",
+   "permanent"
+  ]
+ },
+ "nuance": {
+  "ipaUS": "/ˈnuːɑːns/",
+  "col": [
+   "subtle nuance",
+   "nuance of meaning",
+   "cultural nuances",
+   "capture every nuance",
+   "lack nuance"
+  ],
+  "syn": [
+   "subtlety",
+   "shade",
+   "nicety",
+   "distinction"
+  ]
+ },
+ "prose": {
+  "ipaUS": "/proʊz/",
+  "col": [
+   "prose style",
+   "prose poem",
+   "in prose",
+   "clear prose",
+   "elegant prose",
+   "prose fiction"
+  ],
+  "syn": [
+   "writing",
+   "text"
+  ]
+ },
+ "radiation": {
+  "ipaUS": "/ˌreɪdiˈeɪʃn/",
+  "col": [
+   "solar radiation",
+   "ultraviolet radiation",
+   "radiation exposure",
+   "nuclear radiation",
+   "radiation therapy",
+   "emit radiation"
+  ],
+  "syn": [
+   "emission",
+   "rays"
+  ]
+ },
+ "sprint": {
+  "ipaUS": "/sprɪnt/",
+  "col": [
+   "sprint planning",
+   "sprint review",
+   "sprint goal",
+   "sprint backlog",
+   "two-week sprint",
+   "sprint retrospective"
+  ],
+  "syn": [
+   "iteration",
+   "cycle",
+   "timebox"
+  ]
+ },
+ "telegram": {
+  "ipaUS": "/ˈteləɡræm/",
+  "col": [
+   "send a telegram",
+   "receive a telegram",
+   "telegram from",
+   "urgent telegram",
+   "overseas telegram",
+   "congratulatory telegram"
+  ],
+  "syn": [
+   "wire",
+   "cable",
+   "cablegram"
+  ]
+ },
+ "tornado": {
+  "ipaUS": "/tɔːrˈneɪdoʊ/",
+  "col": [
+   "tornado warning",
+   "tornado watch",
+   "tornado season",
+   "tornado shelter",
+   "a tornado hit",
+   "a tornado touched down"
+  ],
+  "syn": [
+   "twister",
+   "cyclone",
+   "whirlwind"
+  ]
+ },
+ "ware": {
+  "ipaUS": "/wer/",
+  "col": [
+   "sell their wares",
+   "display their wares",
+   "peddle their wares",
+   "hawk their wares",
+   "advertise their wares"
+  ],
+  "syn": [
+   "merchandise",
+   "goods",
+   "products",
+   "commodities"
+  ]
+ },
+ "win-win": {
+  "ipaUS": "/ˌwɪnˈwɪn/",
+  "col": [
+   "win-win situation",
+   "win-win solution",
+   "win-win deal",
+   "win-win outcome",
+   "win-win approach"
+  ],
+  "syn": [
+   "mutually beneficial",
+   "mutually advantageous"
+  ]
+ },
+ "hashtag": {
+  "ipaUS": "/ˈhæʃtæɡ/",
+  "col": [
+   "use a hashtag",
+   "trending hashtag",
+   "campaign hashtag",
+   "branded hashtag",
+   "follow a hashtag"
+  ],
+  "syn": [
+   "tag",
+   "keyword"
+  ]
+ },
+ "influencer": {
+  "ipaUS": "/ˈɪnfluənsər/",
+  "col": [
+   "social media influencer",
+   "influencer marketing",
+   "work with an influencer",
+   "fashion influencer",
+   "influencer campaign"
+  ],
+  "syn": [
+   "content creator",
+   "tastemaker",
+   "opinion leader"
+  ]
+ },
+ "minibar": {
+  "ipaUS": "/ˈmɪnibɑːr/",
+  "col": [
+   "minibar charges",
+   "restock the minibar",
+   "help yourself to the minibar",
+   "minibar items",
+   "well-stocked minibar"
+  ],
+  "syn": [
+   "mini-fridge",
+   "honor bar"
+  ]
+ },
+ "webinar": {
+  "ipaUS": "/ˈwebɪnɑːr/",
+  "col": [
+   "host a webinar",
+   "attend a webinar",
+   "free webinar",
+   "register for a webinar",
+   "live webinar",
+   "webinar recording"
+  ],
+  "syn": [
+   "online seminar",
+   "web seminar",
+   "web conference"
+  ]
+ },
+ "ambivalent": {
+  "ipaUS": "/æmˈbɪvələnt/",
+  "col": [
+   "ambivalent about",
+   "ambivalent feelings",
+   "ambivalent attitude",
+   "deeply ambivalent",
+   "ambivalent relationship",
+   "remain ambivalent"
+  ],
+  "syn": [
+   "uncertain",
+   "undecided",
+   "conflicted",
+   "torn"
+  ]
+ },
+ "detective": {
+  "ipaUS": "/dɪˈtektɪv/",
+  "col": [
+   "police detective",
+   "private detective",
+   "detective work",
+   "detective story",
+   "detective novel",
+   "hire a detective"
+  ],
+  "syn": [
+   "investigator",
+   "sleuth",
+   "inspector"
+  ]
+ },
+ "incessant": {
+  "ipaUS": "/ɪnˈsesnt/",
+  "col": [
+   "incessant noise",
+   "incessant rain",
+   "incessant demands",
+   "incessant chatter",
+   "incessant barking",
+   "incessant questions"
+  ],
+  "syn": [
+   "constant",
+   "unending",
+   "ceaseless",
+   "nonstop",
+   "continual"
+  ]
+ },
+ "rampant": {
+  "ipaUS": "/ˈræmpənt/",
+  "col": [
+   "rampant inflation",
+   "rampant corruption",
+   "rampant crime",
+   "run rampant",
+   "rampant speculation",
+   "rampant growth"
+  ],
+  "syn": [
+   "uncontrolled",
+   "widespread",
+   "unchecked",
+   "rife"
+  ]
+ },
+ "succinct": {
+  "ipaUS": "/səkˈsɪŋkt/",
+  "col": [
+   "succinct summary",
+   "succinct answer",
+   "succinct explanation",
+   "short and succinct",
+   "succinct style",
+   "succinct account"
+  ],
+  "syn": [
+   "concise",
+   "brief",
+   "terse",
+   "pithy"
+  ]
+ },
+ "acceptable": {
+  "ipaUS": "/əkˈseptəbl/",
+  "col": [
+   "perfectly acceptable",
+   "socially acceptable",
+   "acceptable level",
+   "acceptable standard",
+   "acceptable to",
+   "acceptable behavior"
+  ],
+  "syn": [
+   "satisfactory",
+   "adequate",
+   "tolerable",
+   "passable"
+  ]
+ },
+ "acne": {
+  "ipaUS": "/ˈækni/",
+  "col": [
+   "suffer from acne",
+   "treat acne",
+   "severe acne",
+   "acne scars",
+   "teenage acne",
+   "acne breakout"
+  ],
+  "syn": [
+   "pimples",
+   "spots",
+   "zits",
+   "breakouts"
+  ]
+ },
+ "acquisition": {
+  "ipaUS": "/ˌækwəˈzɪʃn/",
+  "col": [
+   "language acquisition",
+   "land acquisition",
+   "the acquisition of",
+   "skill acquisition",
+   "data acquisition",
+   "recent acquisition"
+  ],
+  "syn": [
+   "obtaining",
+   "procurement",
+   "attainment",
+   "purchase"
+  ]
+ },
+ "administration": {
+  "ipaUS": "/ædˌmɪnɪˈstreɪʃn/",
+  "col": [
+   "business administration",
+   "school administration",
+   "public administration",
+   "hospital administration",
+   "administration costs",
+   "the administration of"
+  ],
+  "syn": [
+   "management",
+   "running",
+   "direction",
+   "governance"
+  ]
+ },
+ "angle": {
+  "ipaUS": "/ˈæŋɡl/",
+  "col": [
+   "right angle",
+   "acute angle",
+   "sharp angle",
+   "at an angle",
+   "wide angle",
+   "angle of 90 degrees"
+  ],
+  "syn": [
+   "corner",
+   "vertex"
+  ]
+ },
+ "association": {
+  "ipaUS": "/əˌsoʊsiˈeɪʃn/",
+  "col": [
+   "trade association",
+   "professional association",
+   "housing association",
+   "join an association",
+   "member of an association",
+   "parents' association"
+  ],
+  "syn": [
+   "organization",
+   "society",
+   "club",
+   "federation",
+   "union"
+  ]
+ },
+ "atom": {
+  "ipaUS": "/ˈætəm/",
+  "col": [
+   "carbon atom",
+   "hydrogen atom",
+   "oxygen atom",
+   "split the atom",
+   "atoms and molecules"
+  ],
+  "syn": [
+   "particle",
+   "corpuscle"
+  ]
+ },
+ "ballet": {
+  "ipaUS": "/bæˈleɪ/",
+  "col": [
+   "ballet dancer",
+   "ballet company",
+   "ballet class",
+   "classical ballet",
+   "go to the ballet",
+   "ballet shoes"
+  ],
+  "syn": [
+   "dance",
+   "classical dance"
+  ]
+ },
+ "barometer": {
+  "ipaUS": "/bəˈrɑːmɪtər/",
+  "col": [
+   "barometer reading",
+   "the barometer is falling",
+   "mercury barometer",
+   "aneroid barometer",
+   "barometer of public opinion",
+   "economic barometer"
+  ],
+  "syn": [
+   "glass",
+   "weatherglass",
+   "indicator"
+  ]
+ },
+ "blockade": {
+  "ipaUS": "/blɑːˈkeɪd/",
+  "col": [
+   "naval blockade",
+   "military blockade",
+   "economic blockade",
+   "impose a blockade",
+   "lift a blockade",
+   "break a blockade"
+  ],
+  "syn": [
+   "siege",
+   "barrier",
+   "cordon"
+  ]
+ },
+ "cable": {
+  "ipaUS": "/ˈkeɪbl/",
+  "col": [
+   "charging cable",
+   "USB cable",
+   "power cable",
+   "fiber-optic cable",
+   "cable TV",
+   "plug in the cable"
+  ],
+  "syn": [
+   "wire",
+   "cord",
+   "lead",
+   "line"
+  ]
+ },
+ "cancer": {
+  "ipaUS": "/ˈkænsər/",
+  "col": [
+   "lung cancer",
+   "breast cancer",
+   "cancer treatment",
+   "cancer patient",
+   "diagnosed with cancer",
+   "cancer research"
+  ],
+  "syn": [
+   "malignancy",
+   "tumor",
+   "carcinoma"
+  ]
+ },
+ "cardiovascular": {
+  "ipaUS": "/ˌkɑːrdioʊˈvæskjələr/",
+  "col": [
+   "cardiovascular disease",
+   "cardiovascular system",
+   "cardiovascular health",
+   "cardiovascular exercise",
+   "cardiovascular fitness",
+   "cardiovascular risk"
+  ],
+  "syn": [
+   "circulatory",
+   "cardiac"
+  ]
+ },
+ "combustion": {
+  "ipaUS": "/kəmˈbʌstʃn/",
+  "col": [
+   "internal combustion engine",
+   "spontaneous combustion",
+   "combustion chamber",
+   "fuel combustion",
+   "complete combustion",
+   "combustion process"
+  ],
+  "syn": [
+   "burning",
+   "ignition",
+   "oxidation"
+  ]
+ },
+ "composition": {
+  "ipaUS": "/ˌkɑːmpəˈzɪʃn/",
+  "col": [
+   "chemical composition",
+   "the composition of",
+   "ethnic composition",
+   "social composition",
+   "change in composition",
+   "age composition"
+  ],
+  "syn": [
+   "makeup",
+   "structure",
+   "constitution",
+   "mix"
+  ]
+ },
+ "concentration": {
+  "ipaUS": "/ˌkɑːnsənˈtreɪʃn/",
+  "col": [
+   "lose concentration",
+   "powers of concentration",
+   "lack of concentration",
+   "break someone's concentration",
+   "require concentration",
+   "total concentration"
+  ],
+  "syn": [
+   "focus",
+   "attention",
+   "attentiveness",
+   "absorption"
+  ]
+ }
+}

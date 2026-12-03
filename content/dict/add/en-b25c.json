@@ -1,0 +1,752 @@
+{
+ "usage": {
+  "mis": [
+   {
+    "w": "We need to reduce the usages of water.",
+    "r": "We need to reduce water usage.",
+    "why": "In the sense of the amount used, usage is uncountable and has no plural."
+   },
+   {
+    "w": "The usage of a dictionary helps you learn new words.",
+    "r": "The use of a dictionary helps you learn new words.",
+    "why": "For the simple act of using something, English prefers use; usage suggests an amount or a customary way."
+   }
+  ],
+  "u": "Usage sounds technical and usually refers to how much of something is consumed (data usage, fuel usage) or to the way something is normally used. For the plain act of using an object, use is more natural: the use of phones in class, not the usage. It is normally uncountable and often comes second in a compound."
+ },
+ "verbal": {
+  "mis": [
+   {
+    "w": "He gave me a verbally warning.",
+    "r": "He gave me a verbal warning.",
+    "why": "Before a noun you need the adjective verbal, not the adverb verbally."
+   },
+   {
+    "w": "We only have verbal agreement.",
+    "r": "We only have a verbal agreement.",
+    "why": "Agreement is countable here, so the singular form needs an article."
+   }
+  ],
+  "u": "In everyday business English, verbal usually means spoken rather than written: a verbal agreement has no signed contract behind it, so it can be hard to prove. Oral is the stricter choice when you mean only by mouth, as in an oral exam. Verbal warnings at work are often the first step before a written warning."
+ },
+ "vitamin": {
+  "mis": [
+   {
+    "w": "Fresh fruit contains many vitamin.",
+    "r": "Fresh fruit contains many vitamins.",
+    "why": "Vitamin is countable, so after many it must be plural."
+   },
+   {
+    "w": "Carrots are rich of vitamin A.",
+    "r": "Carrots are rich in vitamin A.",
+    "why": "The adjective rich takes in when describing what something contains."
+   }
+  ],
+  "u": "Vitamin is countable when you talk about pills or types (take your vitamins, several vitamins), but a named one such as vitamin C behaves like an uncountable noun with no article: get enough vitamin D. The letter follows the word and is capitalized. Americans say the first syllable like vie, while British speakers usually say vit."
+ },
+ "wellness": {
+  "mis": [
+   {
+    "w": "The company cares about our wellnesses.",
+    "r": "The company cares about our wellness.",
+    "why": "Wellness is uncountable and has no plural form."
+   },
+   {
+    "w": "After the holiday I feel wellness.",
+    "r": "After the holiday I feel well.",
+    "why": "Wellness is a noun; after feel you need the adjective well."
+   }
+  ],
+  "u": "Wellness is a fairly modern word linked to workplaces, marketing and the health industry, so it often sits before another noun: wellness program, wellness app. It suggests an active effort to stay healthy in body and mind, whereas health is the neutral everyday word and well-being leans toward happiness and comfort."
+ },
+ "admission": {
+  "mis": [
+   {
+    "w": "Admission for the museum is free on Sundays.",
+    "r": "Admission to the museum is free on Sundays.",
+    "why": "Admission takes to before the place you enter."
+   },
+   {
+    "w": "We paid an admission of ten dollars.",
+    "r": "We paid an admission fee of ten dollars.",
+    "why": "Meaning the price, admission is uncountable; add fee or charge to state a specific amount."
+   }
+  ],
+  "u": "Admission covers both the right to enter and the money you pay for it, so signs say Admission: $10 or Free admission. Entrance is more physical, referring to a door or the act of coming in, while admittance is formal and appears mostly on No Admittance signs. In this sense admission is normally uncountable."
+ },
+ "audit": {
+  "mis": [
+   {
+    "w": "The auditors will make an audit next week.",
+    "r": "The auditors will carry out an audit next week.",
+    "why": "Audit collocates with carry out, conduct or do, not make."
+   },
+   {
+    "w": "The audit of the accounts are finished.",
+    "r": "The audit of the accounts is finished.",
+    "why": "The subject is the singular noun audit, so the verb is singular, not plural like accounts."
+   }
+  ],
+  "u": "An audit is a formal, systematic check, usually done by qualified auditors following set rules, so it sounds more serious than a review or a check. It can be internal, done by the company's own staff, or external, done by an independent firm. In American English, being audited often means the tax office is examining your return."
+ },
+ "contraction": {
+  "mis": [
+   {
+    "w": "There was a contraction of 5% on sales.",
+    "r": "There was a contraction of 5% in sales.",
+    "why": "Use in to name the area that shrinks; of introduces the amount."
+   },
+   {
+    "w": "The economy contractioned last year.",
+    "r": "The economy contracted last year.",
+    "why": "Contraction is the noun; the verb form is contract."
+   }
+  ],
+  "u": "In business news, contraction is the formal opposite of expansion and describes an economy, market or sector getting smaller over a period. It sounds more technical than decline or drop, and economists often pair it with growth figures or quarters. Use it for gradual shrinking measured in numbers, not for a sudden collapse."
+ },
+ "couple": {
+  "mis": [
+   {
+    "w": "I have couple of questions.",
+    "r": "I have a couple of questions.",
+    "why": "The quantity expression needs the article: a couple of."
+   },
+   {
+    "w": "A couple of students was late.",
+    "r": "A couple of students were late.",
+    "why": "The verb agrees with the plural noun students, not with couple."
+   }
+  ],
+  "u": "For people, couple means two partners in a romantic relationship; for two matching things, pair is better (a pair of shoes). In everyday speech a couple of means two or a few, so it is deliberately vague. In British English the couple can take a plural verb, as in the couple are moving abroad."
+ },
+ "cycle": {
+  "mis": [
+   {
+    "w": "The water cycle start with evaporation.",
+    "r": "The water cycle starts with evaporation.",
+    "why": "Cycle is a singular subject, so the present-tense verb needs -s."
+   },
+   {
+    "w": "Many families are trapped in a cycle poverty.",
+    "r": "Many families are trapped in a cycle of poverty.",
+    "why": "Cycle needs of before the thing that repeats."
+   }
+  ],
+  "u": "A cycle stresses that events return to their starting point and begin again, which is why it suits nature, economics and habits. A vicious cycle, called a vicious circle in British English, is a bad situation that keeps feeding itself. Pattern only means a repeated arrangement, while stage or phase names one part of a cycle."
+ },
+ "data": {
+  "mis": [
+   {
+    "w": "We need more datas for the report.",
+    "r": "We need more data for the report.",
+    "why": "Data never takes -s; it is already plural in origin."
+   },
+   {
+    "w": "I found an interesting data about sales.",
+    "r": "I found an interesting piece of data about sales.",
+    "why": "Data is not used with a or an; say a piece of data or a figure."
+   }
+  ],
+  "u": "Data comes from a Latin plural, so academic writers often use a plural verb (the data suggest), while most everyday and business English treats it as uncountable with a singular verb (the data shows). Both are accepted; just stay consistent. The singular datum is rare outside science, and information is the plainer everyday word."
+ },
+ "deck": {
+  "mis": [
+   {
+    "w": "We sat in the deck and watched the sea.",
+    "r": "We sat on the deck and watched the sea.",
+    "why": "A deck is a surface, so English uses on, not in."
+   },
+   {
+    "w": "The passengers went to the downstairs deck.",
+    "r": "The passengers went down to the lower deck.",
+    "why": "Downstairs is not used before a noun here; the levels of a ship are upper and lower decks."
+   }
+  ],
+  "u": "On a ship, deck refers to each floor level, and people say on deck for the open top level and below deck for the inside. At a house, especially in North America, a deck is a raised wooden platform for relaxing outdoors, whereas a patio is usually stone or concrete at ground level. Both senses take on."
+ },
+ "drama": {
+  "mis": [
+   {
+    "w": "She studies dramas at university.",
+    "r": "She studies drama at university.",
+    "why": "As a subject or art form, drama is uncountable."
+   },
+   {
+    "w": "The ending of the film was very drama.",
+    "r": "The ending of the film was very dramatic.",
+    "why": "Drama is a noun; after very you need the adjective dramatic."
+   }
+  ],
+  "u": "Drama is uncountable for the art form or subject (study drama) and countable for individual works, especially on TV (a hospital drama). Informally it also means exciting or emotional events, often with a negative tone: there was a lot of drama at work. A play is one specific piece staged in a theatre, while drama is the broader category."
+ },
+ "elegant": {
+  "mis": [
+   {
+    "w": "She always dresses very elegant.",
+    "r": "She always dresses very elegantly.",
+    "why": "To describe how someone dresses, you need the adverb elegantly."
+   },
+   {
+    "w": "The hotel has an elegance lobby.",
+    "r": "The hotel has an elegant lobby.",
+    "why": "Elegance is the noun; before a noun use the adjective elegant."
+   }
+  ],
+  "u": "Elegant praises beauty that comes from simplicity, good taste and careful proportion rather than decoration, so it suits clothes, rooms, handwriting and even ideas, such as an elegant solution. It is more refined than pretty and calmer than glamorous, which suggests glitter. Fashionable means popular now, whereas elegant suggests lasting style."
+ },
+ "excellence": {
+  "mis": [
+   {
+    "w": "The hotel is known for its excellences in service.",
+    "r": "The hotel is known for its excellence in service.",
+    "why": "Excellence is uncountable and has no plural."
+   },
+   {
+    "w": "The food at the reception was excellence.",
+    "r": "The food at the reception was excellent.",
+    "why": "After was you need the adjective excellent, not the noun."
+   }
+  ],
+  "u": "Excellence is an abstract, formal noun used in mission statements, awards and academic contexts: a commitment to excellence, an award for excellence in teaching. It normally takes in to name the field. In casual speech, people praise specific things with excellent or great rather than the noun, which can sound like corporate language."
+ },
+ "fatigue": {
+  "mis": [
+   {
+    "w": "Many workers have a fatigue after night shifts.",
+    "r": "Many workers experience fatigue after night shifts.",
+    "why": "Fatigue is uncountable, so it cannot take a."
+   },
+   {
+    "w": "I am very fatigue today.",
+    "r": "I am very fatigued today.",
+    "why": "Fatigue is a noun; to describe how you feel use the adjective fatigued or simply tired."
+   }
+  ],
+  "u": "Fatigue is more formal and medical-sounding than tiredness, and it usually describes deep, lasting tiredness caused by long hours, illness or lack of sleep. Safety notices warn about driver fatigue, and doctors ask about fatigue as a symptom. In conversation, most people simply say they are exhausted or worn out."
+ },
+ "franchise": {
+  "mis": [
+   {
+    "w": "He opened a franchise of coffee last year.",
+    "r": "He opened a coffee franchise last year.",
+    "why": "The brand or product type normally goes before franchise as a modifier."
+   },
+   {
+    "w": "The franchise pays the parent company a monthly fee.",
+    "r": "The franchisee pays the parent company a monthly fee.",
+    "why": "The person who buys the right is the franchisee; the franchise is the right or business itself."
+   }
+  ],
+  "u": "A franchise is both the right to run a business under a famous brand and the individual outlet that results, so a city can have dozens of franchises of one chain. The company granting it is the franchisor and the buyer is the franchisee. Unlike a simple license, it usually includes training, branding rules and ongoing fees."
+ },
+ "gallon": {
+  "mis": [
+   {
+    "w": "The tank holds twenty gallon of fuel.",
+    "r": "The tank holds twenty gallons of fuel.",
+    "why": "After a number larger than one, gallon needs the plural -s."
+   },
+   {
+    "w": "Gas costs four dollars a gallons.",
+    "r": "Gas costs four dollars a gallon.",
+    "why": "In rate expressions with a or per, the unit stays singular."
+   }
+  ],
+  "u": "The gallon is the standard unit for fuel and milk in the United States, where it equals about 3.8 liters; the British imperial gallon is larger, about 4.5 liters, so figures are not interchangeable. US fuel efficiency is given in miles per gallon, written mpg. Most other countries use liters, so travelers often need to convert."
+ },
+ "impatient": {
+  "mis": [
+   {
+    "w": "She is impatient for start her new job.",
+    "r": "She is impatient to start her new job.",
+    "why": "Before a verb, impatient takes to plus the base form; impatient for is followed by a noun."
+   },
+   {
+    "w": "Don't be unpatient with the new staff.",
+    "r": "Don't be impatient with the new staff.",
+    "why": "The negative prefix for patient is im-, not un-."
+   }
+  ],
+  "u": "Impatient describes irritation at waiting or at people who are slow, and it often carries mild criticism: he is impatient with beginners. Use with for people or situations, for plus a noun for something you want, and to plus a verb for an action you want to do. Eager is positive and focuses on desire, while restless suggests being unable to stay still."
+ },
+ "induction": {
+  "mis": [
+   {
+    "w": "We will induction the new staff on Monday.",
+    "r": "We will induct the new staff on Monday.",
+    "why": "Induction is a noun; the verb is induct."
+   },
+   {
+    "w": "Every new employee has to do an induction training.",
+    "r": "Every new employee has to do induction training.",
+    "why": "Training is uncountable, so induction training takes no a."
+   }
+  ],
+  "u": "Induction is the usual British and Commonwealth term for the process that welcomes new employees and introduces them to the company, its rules and their colleagues. American workplaces more often say orientation, and tech companies say onboarding. It usually happens in the first days, and it often works as a modifier: induction pack, induction day."
+ },
+ "inspection": {
+  "mis": [
+   {
+    "w": "The officer made an inspection to the factory.",
+    "r": "The officer carried out an inspection of the factory.",
+    "why": "Inspection takes of before the thing checked, and carry out is the usual verb."
+   },
+   {
+    "w": "The building failed the inspect.",
+    "r": "The building failed the inspection.",
+    "why": "Inspect is the verb; after the article you need the noun inspection."
+   }
+  ],
+  "u": "An inspection is an official, often scheduled visit by someone with authority to check that standards are met, such as a fire or health inspection. It sounds more formal than a check and less financial than an audit. The phrase on closer inspection means when examined more carefully, and it often introduces a surprising detail."
+ },
+ "item": {
+  "mis": [
+   {
+    "w": "I bought three items of furnitures.",
+    "r": "I bought three items of furniture.",
+    "why": "Furniture is uncountable; item of is used to count it, so furniture stays singular."
+   },
+   {
+    "w": "The first item in the agenda is the budget.",
+    "r": "The first item on the agenda is the budget.",
+    "why": "Things listed in an agenda or list are on it, not in it."
+   }
+  ],
+  "u": "Item is a neutral, slightly formal word for one thing within a group or list, so it appears often in shops, budgets and meetings. It is especially useful for counting uncountable nouns: an item of clothing, an item of news. In conversation, thing is more natural, while article is the formal shop word and entry refers to a line in a list or record."
+ },
+ "memorandum": {
+  "mis": [
+   {
+    "w": "The director sent two memorandum yesterday.",
+    "r": "The director sent two memoranda yesterday.",
+    "why": "The plural is memoranda or memorandums, not the singular form."
+   },
+   {
+    "w": "The memorandum was sent for all staff.",
+    "r": "The memorandum was sent to all staff.",
+    "why": "Use to before the people who receive it."
+   }
+  ],
+  "u": "Memorandum is the full, formal form of memo and now appears mostly in legal, government and diplomatic writing, as in a memorandum of understanding between two organizations. In everyday office life people simply say memo, and many memos have been replaced by email. Both plurals, memoranda and memorandums, are correct; memoranda sounds more formal."
+ },
+ "parade": {
+  "mis": [
+   {
+    "w": "The parade will pass at Main Street.",
+    "r": "The parade will pass along Main Street.",
+    "why": "Movement down a route takes along or through, not at."
+   },
+   {
+    "w": "Thousands of people participated the parade.",
+    "r": "Thousands of people participated in the parade.",
+    "why": "Participate needs in before the event."
+   }
+  ],
+  "u": "A parade is a planned public event in which people, bands or vehicles move along a route while crowds watch, usually to celebrate a holiday, a victory or a community. Procession is more formal and often serious, as at a funeral or religious event, while march may suggest a protest. Streets are usually closed, so notices mention the parade route."
+ },
+ "patience": {
+  "mis": [
+   {
+    "w": "Thank you for your patients.",
+    "r": "Thank you for your patience.",
+    "why": "Patients are people receiving medical care; the quality of waiting calmly is patience."
+   },
+   {
+    "w": "He has no patience to children.",
+    "r": "He has no patience with children.",
+    "why": "Patience takes with before people."
+   }
+  ],
+  "u": "Patience is uncountable and describes calm acceptance of waiting, delay or difficulty. In customer service it is the polite formula of choice: thank you for your patience sounds more gracious than sorry for the wait. Say patience with people and patience for tasks. Common verbs are lose, run out of and test, as in the delays tested our patience."
+ },
+ "projection": {
+  "mis": [
+   {
+    "w": "Our sales projection for next year are strong.",
+    "r": "Our sales projections for next year are strong.",
+    "why": "Projection is countable, so with the plural verb are it must be plural too."
+   },
+   {
+    "w": "The projections of next quarter look good.",
+    "r": "The projections for next quarter look good.",
+    "why": "Use for to name the period the estimate covers."
+   }
+  ],
+  "u": "In business, a projection is a calculated estimate of future figures based on current data and assumptions, so it sounds more technical than a guess. Forecast is very similar and common in economics; prediction is broader and can rest on intuition. Reports usually use the plural, and results can meet, exceed or fall short of projections."
+ },
+ "route": {
+  "mis": [
+   {
+    "w": "Which route should I take for the airport?",
+    "r": "Which route should I take to the airport?",
+    "why": "Route uses to before the destination."
+   },
+   {
+    "w": "There are many route into teaching.",
+    "r": "There are many routes into teaching.",
+    "why": "Route is countable, so after many it must be plural."
+   }
+  ],
+  "u": "A route is a planned or regular way from one place to another, such as a bus or delivery route, and figuratively a method of reaching a goal, like a route into a career. It is more planned than way and more specific than path. In American English route can rhyme with root or with out; British speakers say root."
+ },
+ "site": {
+  "mis": [
+   {
+    "w": "The workers are in the building site.",
+    "r": "The workers are on the building site.",
+    "why": "Site usually takes on, as in on site and on the building site."
+   },
+   {
+    "w": "We visited the historic sight of the battle.",
+    "r": "We visited the historic site of the battle.",
+    "why": "Sight relates to seeing; the place where something happened is a site."
+   }
+  ],
+  "u": "Site is a slightly formal word for the exact place where something is built, happened or will happen, so it suits construction, history and planning. Do not confuse it with sight, which relates to seeing, or cite, which means to quote. Location is a general alternative, but site suggests an area chosen or used for a particular purpose."
+ },
+ "stimulus": {
+  "mis": [
+   {
+    "w": "The two programs were important stimulus for growth.",
+    "r": "The two programs were important stimuli for growth.",
+    "why": "The plural of stimulus is stimuli."
+   },
+   {
+    "w": "The new policy will stimulus growth.",
+    "r": "The new policy will stimulate growth.",
+    "why": "Stimulus is the noun; the verb is stimulate."
+   }
+  ],
+  "u": "In economics, stimulus usually refers to government spending or tax cuts meant to encourage activity during a slowdown, and it is often uncountable: more stimulus is needed. More generally, a stimulus is anything that prompts action or growth. Incentive focuses on a reward that motivates people, while boost is the informal everyday equivalent."
+ },
+ "stress": {
+  "mis": [
+   {
+    "w": "I have many stresses at work.",
+    "r": "I have a lot of stress at work.",
+    "why": "Meaning mental pressure, stress is usually uncountable."
+   },
+   {
+    "w": "I am very stress about the exam.",
+    "r": "I am very stressed about the exam.",
+    "why": "To describe how you feel, use the adjective stressed."
+   }
+  ],
+  "u": "Stress is most often uncountable and describes mental pressure from work, money or relationships; you are under stress or suffer from stress. Use stressed for the feeling and stressful for the situation that causes it. Its second meaning, special importance, appears in phrases like place stress on safety and in pronunciation, where stress falls on a syllable."
+ },
+ "suite": {
+  "mis": [
+   {
+    "w": "We stayed in a sweet on the top floor.",
+    "r": "We stayed in a suite on the top floor.",
+    "why": "Suite sounds like sweet but is spelled differently and means a set of rooms."
+   },
+   {
+    "w": "The company rents a suit on the fifth floor.",
+    "r": "The company rents a suite on the fifth floor.",
+    "why": "A suit is clothing; a set of connected offices is a suite."
+   }
+  ],
+  "u": "A suite is a set of connected rooms used as one unit, such as a hotel suite with a bedroom and a sitting room, or a suite of offices in a business building. It sounds more upscale than a room. Remember that suite sounds exactly like sweet, while suit, the clothing, is pronounced like soot or with a long u."
+ },
+ "symbol": {
+  "mis": [
+   {
+    "w": "The tower has become symbol of the city.",
+    "r": "The tower has become a symbol of the city.",
+    "why": "Symbol is countable, so the singular form needs an article."
+   },
+   {
+    "w": "In many cultures, the lion symbols courage.",
+    "r": "In many cultures, the lion symbolizes courage.",
+    "why": "Symbol is a noun; the verb is symbolize."
+   }
+  ],
+  "u": "A symbol stands for an idea larger than itself, such as a flag for a nation or an expensive car as a status symbol. Sign is broader and often gives practical information, like a road sign. Emblem usually refers to an official design, and icon can mean a famous image or person that represents something. Use of before what is represented."
+ },
+ "ton": {
+  "mis": [
+   {
+    "w": "The ship can carry 500 ton of cargo.",
+    "r": "The ship can carry 500 tons of cargo.",
+    "why": "After a number larger than one, ton takes -s."
+   },
+   {
+    "w": "Steel now costs $800 per tons.",
+    "r": "Steel now costs $800 per ton.",
+    "why": "After per the unit stays singular."
+   }
+  ],
+  "u": "Ton is confusing because it names different weights: in the US a short ton is 2,000 pounds, the British long ton is 2,240 pounds, and the metric ton, often spelled tonne, is 1,000 kilograms. In shipping and trade, say which one you mean. In casual speech, weigh a ton exaggerates heaviness, as in this suitcase weighs a ton."
+ },
+ "visa": {
+  "mis": [
+   {
+    "w": "I applied a visa last month.",
+    "r": "I applied for a visa last month.",
+    "why": "Apply needs for before the thing you request."
+   },
+   {
+    "w": "You need a visa for enter the country.",
+    "r": "You need a visa to enter the country.",
+    "why": "Use to plus the base verb to express purpose, not for."
+   }
+  ],
+  "u": "A visa is official permission, stamped in a passport or issued electronically, that allows you to enter or stay in a country for a stated purpose and period. You apply for a visa, are granted or refused one, and a visa can expire or be extended. Do not confuse it with a passport, which proves your identity and nationality."
+ },
+ "adapter": {
+  "mis": [
+   {
+    "w": "I forgot the adapter of my laptop.",
+    "r": "I forgot the adapter for my laptop.",
+    "why": "Use for to show what device an adapter serves."
+   },
+   {
+    "w": "I need an adopter for my phone charger.",
+    "r": "I need an adapter for my phone charger.",
+    "why": "An adopter is someone who adopts a child or pet; the device is an adapter."
+   }
+  ],
+  "u": "An adapter lets two pieces of equipment that would not normally fit work together, such as a travel adapter for foreign sockets or a USB-C adapter. A simple plug adapter changes only the shape of the connection; to change voltage you need a converter or transformer. Adaptor is an accepted British spelling, but adapter is more common."
+ },
+ "antique": {
+  "mis": [
+   {
+    "w": "My grandmother collects antics.",
+    "r": "My grandmother collects antiques.",
+    "why": "Antics are silly or funny behavior; old valuable objects are antiques."
+   },
+   {
+    "w": "This chair is very antique of the 1800s.",
+    "r": "This chair is an antique from the 1800s.",
+    "why": "Here antique is a countable noun needing an article, and from introduces the period."
+   }
+  ],
+  "u": "An antique is an old object, usually at least a hundred years old, that people value for its age, beauty or craftsmanship. Vintage is used for younger items, often clothes or wine. As a noun it is countable (a shop full of antiques), and it also works before another noun: antique furniture. The stress falls on the second syllable."
+ },
+ "assassin": {
+  "mis": [
+   {
+    "w": "The assasin was arrested near the palace.",
+    "r": "The assassin was arrested near the palace.",
+    "why": "The word has a double s twice: a-ss-a-ss-in."
+   },
+   {
+    "w": "The president was assassin by a gunman.",
+    "r": "The president was assassinated by a gunman.",
+    "why": "Assassin is the person; the verb is assassinate."
+   }
+  ],
+  "u": "An assassin kills a particular person, typically a public figure such as a president, for political, religious or paid reasons, so the word suggests planning and a high-profile target. A murderer can kill anyone for any reason, while hitman is an informal word for someone paid to kill. News reports use would-be assassin for someone who tried but failed."
+ },
+ "automobile": {
+  "mis": [
+   {
+    "w": "He works in automobile industry.",
+    "r": "He works in the automobile industry.",
+    "why": "An industry named this way needs the definite article."
+   },
+   {
+    "w": "Let's take my automobile to the beach.",
+    "r": "Let's take my car to the beach.",
+    "why": "Automobile sounds formal or old-fashioned in casual speech; car is the natural choice."
+   }
+  ],
+  "u": "Automobile is the formal, mainly American word for a car, and today it appears mostly in industry, insurance and legal language rather than conversation. Americans also shorten it to auto, as in auto parts. In British English, motorcar is old-fashioned and car is used almost everywhere. Vehicle is wider and includes trucks, buses and motorcycles."
+ },
+ "brochure": {
+  "mis": [
+   {
+    "w": "Can I take a brochure of your hotel?",
+    "r": "Can I take a brochure about your hotel?",
+    "why": "Use about or for to show what a brochure describes."
+   },
+   {
+    "w": "She handed me a brochure with just one page.",
+    "r": "She handed me a leaflet.",
+    "why": "A single printed sheet is a leaflet or flyer; a brochure has several pages."
+   }
+  ],
+  "u": "A brochure is a small, usually glossy booklet that promotes a product, place or service with photos and short descriptions. It is mainly for marketing, whereas a pamphlet is often thinner and more informational, and a leaflet or flyer is a single sheet. Many brochures now come as PDFs. In American English the stress usually falls on the second syllable."
+ },
+ "buffet": {
+  "mis": [
+   {
+    "w": "We had buffet for lunch.",
+    "r": "We had a buffet lunch.",
+    "why": "Buffet is countable, so it needs an article or works as a modifier before lunch."
+   },
+   {
+    "w": "Breakfast buffet serves from six to ten.",
+    "r": "The breakfast buffet is served from six to ten.",
+    "why": "The buffet does not serve anyone; it is served, so use the passive."
+   }
+  ],
+  "u": "A buffet is a meal where dishes are laid out on a table and guests serve themselves, common at hotels, weddings and conferences. An all-you-can-eat buffet charges one price for unlimited food. In this sense the final t is silent, and Americans usually stress the second syllable. It also works before a noun: buffet breakfast, buffet table."
+ },
+ "carton": {
+  "mis": [
+   {
+    "w": "Could you buy a carton milk on your way home?",
+    "r": "Could you buy a carton of milk on your way home?",
+    "why": "Use of between the container and its contents."
+   },
+   {
+    "w": "Please recycle the cartoon after use.",
+    "r": "Please recycle the carton after use.",
+    "why": "A cartoon is a drawing or animated film; a cardboard box is a carton."
+   }
+  ],
+  "u": "A carton is a box made of cardboard or coated paper, used either for shipping goods or for selling liquids and food, like a carton of juice or eggs. It is lighter than a crate and more specific than box. In shipping documents, cartons are counted as units. Do not mix it up with cartoon, which has an extra o."
+ },
+ "compliment": {
+  "mis": [
+   {
+    "w": "Thank you for the complement on my presentation.",
+    "r": "Thank you for the compliment on my presentation.",
+    "why": "Complement with an e means something that completes; praise is compliment with an i."
+   },
+   {
+    "w": "She said me a nice compliment.",
+    "r": "She paid me a nice compliment.",
+    "why": "The natural verb is pay or give, and say does not take a person as its direct object."
+   }
+  ],
+  "u": "A compliment is a specific remark praising someone, such as about their work or appearance. People pay or give compliments and receive or accept them, and compliments on something is the usual pattern. Compliments of the chef means offered free. Praise is uncountable and more general, while flattery suggests insincere praise used to win favor."
+ },
+ "concierge": {
+  "mis": [
+   {
+    "w": "Ask to the concierge for a taxi.",
+    "r": "Ask the concierge for a taxi.",
+    "why": "Ask takes the person directly, without to."
+   },
+   {
+    "w": "Please contact with the concierge if you need a taxi.",
+    "r": "Please contact the concierge if you need a taxi.",
+    "why": "Contact is a transitive verb, so it takes the concierge directly without with."
+   }
+  ],
+  "u": "A concierge is a hotel employee whose job goes beyond check-in: booking restaurants, taxis, tours and tickets, and giving local advice. A receptionist mainly handles arrivals, departures and payments. The word comes from French and keeps a French-style pronunciation. Hotels place the concierge desk in the lobby, often near the main entrance."
+ },
+ "conductor": {
+  "mis": [
+   {
+    "w": "The conductor controlled our tickets.",
+    "r": "The conductor checked our tickets.",
+    "why": "Control does not mean check or inspect in English; this is a common false friend."
+   },
+   {
+    "w": "The conductor directed to the orchestra.",
+    "r": "The conductor directed the orchestra.",
+    "why": "Direct and conduct take the orchestra as a direct object, without to."
+   }
+  ],
+  "u": "Conductor has two common meanings that context separates: the person who leads an orchestra with a baton, and the official who checks tickets on a train or bus. On British trains the second role is also called a guard or ticket inspector, while US railways say conductor. Maestro is a respectful title used only for distinguished music conductors."
+ },
+ "costume": {
+  "mis": [
+   {
+    "w": "He wore a costume of Superman to the party.",
+    "r": "He wore a Superman costume to the party.",
+    "why": "The character normally comes before costume as a modifier."
+   },
+   {
+    "w": "Men must wear a costume to the business meeting.",
+    "r": "Men must wear a suit to the business meeting.",
+    "why": "A costume is for dressing up as someone else; formal business clothes are a suit."
+   }
+  ],
+  "u": "A costume is clothing worn to look like someone or something else, such as at Halloween, a theme party or in a play. It is not used for normal formal clothes, which are a suit or an outfit. British English often says fancy dress for party costumes. In theatre and film, costume covers all the clothes actors wear on stage or screen."
+ },
+ "digital": {
+  "mis": [
+   {
+    "w": "Many bank services are now digitally.",
+    "r": "Many bank services are now digital.",
+    "why": "After be, use the adjective digital, not the adverb."
+   },
+   {
+    "w": "The digital is changing education.",
+    "r": "Digital technology is changing education.",
+    "why": "Digital is an adjective and needs a noun after it."
+   }
+  ],
+  "u": "Digital describes anything that stores or processes information as numbers, which today mostly means computers, phones and the internet. It contrasts with analog, as in digital versus analog watches. Online refers specifically to being connected to the internet, while electronic simply means powered by electricity. Phrases like the digital age describe modern technology in general."
+ },
+ "diploma": {
+  "mis": [
+   {
+    "w": "She has a diploma of accounting.",
+    "r": "She has a diploma in accounting.",
+    "why": "Use in before the subject studied."
+   },
+   {
+    "w": "He has a diploma of bachelor in law.",
+    "r": "He has a bachelor's degree in law.",
+    "why": "A university bachelor's qualification is called a degree, not a diploma."
+   }
+  ],
+  "u": "A diploma is the official document or qualification you receive after completing a course. In the US it often means the paper handed out at graduation, especially a high school diploma. In Britain and many other countries a diploma is usually a qualification below a full university degree, often focused on practical or vocational skills."
+ },
+ "exterior": {
+  "mis": [
+   {
+    "w": "The house looks old in the exterior.",
+    "r": "The house looks old on the exterior.",
+    "why": "Like on the outside, use on the exterior, not in."
+   },
+   {
+    "w": "We need to paint the exteriors walls.",
+    "r": "We need to paint the exterior walls.",
+    "why": "Before a noun, exterior acts as a modifier and takes no plural -s."
+   }
+  ],
+  "u": "Exterior is a more formal word for the outside of something, common in architecture, real estate and car descriptions: the exterior of the hotel, a sleek exterior. Its opposite is interior. In everyday speech, outside is more natural. Figuratively, a person's exterior is the way they appear to others, as in a calm exterior hiding nervousness."
+ },
+ "garage": {
+  "mis": [
+   {
+    "w": "I parked the car in garage.",
+    "r": "I parked the car in the garage.",
+    "why": "Garage is countable, so it needs an article."
+   },
+   {
+    "w": "I need to take my car to the garage to fix.",
+    "r": "I need to take my car to the garage to be fixed.",
+    "why": "The car does not fix anything; it is fixed by mechanics, so use the passive infinitive."
+   }
+  ],
+  "u": "Garage has two main senses: a building at home where you keep a car, and a business that repairs cars, which Americans more often call a repair shop or auto shop. A parking garage is a multi-level public car park. Americans stress the second syllable, while British speakers usually stress the first. A garage sale sells used household items."
+ },
+ "graduation": {
+  "mis": [
+   {
+    "w": "I will graduation next year.",
+    "r": "I will graduate next year.",
+    "why": "Graduation is the noun; the verb is graduate."
+   },
+   {
+    "w": "She found a job after her graduation of university.",
+    "r": "She found a job after her graduation from university.",
+    "why": "Graduation takes from before the school or university."
+   }
+  ],
+  "u": "Graduation means both successfully finishing a school or university course and the ceremony where diplomas are given. Americans also use it for finishing high school, while in Britain it mainly refers to university. Commencement is the formal American name for the ceremony. In time phrases, after graduation and upon graduation usually appear without an article."
+ },
+ "gravitation": {
+  "mis": [
+   {
+    "w": "The gravitation pull of the moon causes tides.",
+    "r": "The gravitational pull of the moon causes tides.",
+    "why": "Before pull or force, use the adjective gravitational."
+   },
+   {
+    "w": "Gravitations hold the planets in orbit.",
+    "r": "Gravitation holds the planets in orbit.",
+    "why": "Gravitation is uncountable and takes a singular verb."
+   }
+  ],
+  "u": "Gravitation is the scientific term for the attraction between all masses, best known from Newton's law of universal gravitation. In everyday English and most school science, gravity is the usual word and often refers to Earth's pull. Gravitation sounds more technical and theoretical, so it suits physics textbooks and lectures rather than conversation."
+ }
+}

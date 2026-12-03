@@ -570,6 +570,7 @@
 "Luyện tập":"Практика",
 "Luyện từng kỹ năng theo đúng dạng bài của kỳ thi bạn chọn.":"Практикуйте каждый навык на реальных типах заданий экзамена.",
 "Luyện viết":"Письменная практика",
+"Luyện định dạng Celpe-Bras":"Формат Celpe-Bras",
 "Luyện định dạng DELE/SIELE":"Формат DELE/SIELE",
 "Luyện định dạng DELF/DALF":"Формат DELF/DALF",
 "Luôn có":"Всегда доступно",

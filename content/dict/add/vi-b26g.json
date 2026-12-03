@@ -1,0 +1,752 @@
+{
+ "motor": {
+  "mis": [
+   {
+    "w": "The fan has a motor small.",
+    "r": "The fan has a small motor.",
+    "why": "Trong tiếng Anh, tính từ đứng trước danh từ mà nó bổ nghĩa."
+   },
+   {
+    "w": "The motor of my car broke on the motorway.",
+    "r": "My car's engine broke down on the motorway.",
+    "why": "Với ô tô, người bản xứ thường nói engine, và máy móc thì dùng break down chứ không chỉ break."
+   }
+  ],
+  "u": "Motor thường chạy bằng điện và biến năng lượng thành chuyển động: motor của quạt, của máy giặt, motor điện trong đồ chơi. Với ô tô, tàu và máy bay đốt nhiên liệu, engine là từ tự nhiên hơn, dù tiếng Anh Mỹ vẫn gọi động cơ thuyền nhỏ là motor. Khi đứng trước danh từ khác, motor nghĩa là liên quan đến xe cộ: motor vehicle, motor racing."
+ },
+ "multiple": {
+  "mis": [
+   {
+    "w": "She speaks multiple language.",
+    "r": "She speaks multiple languages.",
+    "why": "Multiple nghĩa là nhiều hơn một, nên danh từ theo sau phải ở số nhiều."
+   },
+   {
+    "w": "I have called him multiple.",
+    "r": "I have called him multiple times.",
+    "why": "Multiple là tính từ, cần có danh từ đi sau; nó không đứng một mình như trạng từ được."
+   }
+  ],
+  "u": "Multiple nhấn mạnh rằng có hơn một thứ, thường ở nhiều dạng hoặc từ nhiều nơi khác nhau: multiple sources, multiple injuries. Từ này nghe trang trọng và chuyên môn hơn many, nên hay gặp trong báo cáo, y khoa và tin học. Khác với several, nó không gợi ý gì về số lượng. Trong bài thi multiple-choice, bạn chọn trong vài đáp án cho sẵn."
+ },
+ "obligation": {
+  "mis": [
+   {
+    "w": "You have no obligation for buying anything.",
+    "r": "You are under no obligation to buy anything.",
+    "why": "Obligation đi với to cộng động từ, và cụm cố định là under no obligation."
+   },
+   {
+    "w": "He did it by obligation.",
+    "r": "He did it out of obligation.",
+    "why": "Để nói lý do, cụm thường dùng là out of obligation chứ không phải by obligation."
+   }
+  ],
+  "u": "Obligation là từ trang trọng chỉ điều bạn buộc phải làm vì luật, hợp đồng hoặc quy tắc đạo đức. Ta nói have, feel hoặc meet an obligation, và be under an obligation to làm gì đó. So với duty, từ này thường mang sắc thái pháp lý hoặc hợp đồng hơn. Ở cửa hàng, no obligation nghĩa là bạn có thể dùng thử mà không bắt buộc phải mua."
+ },
+ "observable": {
+  "mis": [
+   {
+    "w": "The change was observable for everyone.",
+    "r": "The change was observable to everyone.",
+    "why": "Các tính từ chỉ sự nhận biết như observable đi với to trước người nhận thấy."
+   },
+   {
+    "w": "We observabled a small difference.",
+    "r": "We observed a small difference.",
+    "why": "Observable là tính từ; động từ là observe."
+   }
+  ],
+  "u": "Observable thuộc về văn phong khoa học và học thuật: nó mô tả điều có thể nhìn thấy, đo đạc hoặc ghi nhận, chứ không chỉ phỏng đoán. Nhà nghiên cứu nói observable behaviour hay observable effects để tách dữ kiện khỏi lý thuyết. Trong giao tiếp hằng ngày, noticeable hoặc visible nghe tự nhiên hơn. Các trạng từ như directly, clearly và readily thường đứng trước nó."
+ },
+ "observation": {
+  "mis": [
+   {
+    "w": "The patient is in observation.",
+    "r": "The patient is under observation.",
+    "why": "Cụm cố định là under observation, nghĩa là đang được theo dõi kỹ."
+   },
+   {
+    "w": "She did an interesting observation.",
+    "r": "She made an interesting observation.",
+    "why": "Với nghĩa lời nhận xét, observation đi với make chứ không đi với do."
+   }
+  ],
+  "u": "Observation có hai cách dùng chính. Khi không đếm được, nó nghĩa là theo dõi cẩn thận trong một thời gian, như under observation hay powers of observation. Khi đếm được, nó là lời nhận xét dựa trên điều bạn để ý: make an observation about something. Đừng nhầm với observance, nghĩa là tuân thủ luật lệ hoặc nghi lễ tôn giáo."
+ },
+ "opera": {
+  "mis": [
+   {
+    "w": "We watched an opera in the opera house last night and it sang beautifully.",
+    "r": "We saw an opera at the opera house last night, and the singers were beautiful.",
+    "why": "Vở opera không tự hát mà ca sĩ hát; và ta thường dùng see an opera at the opera house."
+   },
+   {
+    "w": "I love operas music.",
+    "r": "I love opera music.",
+    "why": "Khi opera bổ nghĩa cho danh từ khác, nó giữ dạng số ít như một từ bổ nghĩa."
+   }
+  ],
+  "u": "Opera có thể đếm được khi chỉ một tác phẩm (a Verdi opera) hoặc không đếm được khi chỉ loại hình nghệ thuật (she loves opera). Go to the opera nghĩa là đi xem một buổi diễn. Số nhiều là operas; số nhiều của từ Latin opus cũng là opera, nhưng cách dùng này hiếm. Musical thì khác vì xen lời thoại nói với bài hát."
+ },
+ "opium": {
+  "mis": [
+   {
+    "w": "He was addicted with opium.",
+    "r": "He was addicted to opium.",
+    "why": "Tính từ addicted đi với to chứ không đi với with."
+   },
+   {
+    "w": "The police found three opiums in his bag.",
+    "r": "The police found three kilos of opium in his bag.",
+    "why": "Opium không đếm được, nên phải dùng đơn vị như kilos hoặc a quantity of."
+   }
+  ],
+  "u": "Opium là danh từ không đếm được, chỉ loại ma túy thô làm từ nhựa cây thuốc phiện, nguồn gốc của morphine và heroin. Từ này chủ yếu xuất hiện trong lịch sử, y khoa và tin tội phạm: the opium trade, an opium den. Opiate là thuật ngữ rộng hơn cho các chất làm từ nó. Karl Marx từng gọi tôn giáo là the opium of the people, tức thứ làm dịu nỗi đau."
+ },
+ "opposition": {
+  "mis": [
+   {
+    "w": "There was strong opposition against the new law.",
+    "r": "There was strong opposition to the new law.",
+    "why": "Opposition thường đi với giới từ to trước điều bị phản đối."
+   },
+   {
+    "w": "The plan met many oppositions.",
+    "r": "The plan met a lot of opposition.",
+    "why": "Với nghĩa này opposition không đếm được, nên không có số nhiều."
+   }
+  ],
+  "u": "Opposition là dạng danh từ của oppose, và thường dùng như danh từ không đếm được: strong, fierce hoặc growing opposition to một kế hoạch. Khi đi với the, nó thường chỉ các đảng chính trị chính không nắm chính quyền, hoặc đội đối thủ. Cụm in opposition to nghĩa là chống lại. Resistance gợi ý nỗ lực ngăn cản tích cực hơn."
+ },
+ "oscilloscope": {
+  "mis": [
+   {
+    "w": "We measured the voltage by an oscilloscope.",
+    "r": "We measured the voltage with an oscilloscope.",
+    "why": "Dùng with trước dụng cụ dùng để đo."
+   },
+   {
+    "w": "The signal appears in the oscilloscope.",
+    "r": "The signal appears on the oscilloscope.",
+    "why": "Hình ảnh và số đo hiện trên màn hình, nên ta nói on the oscilloscope."
+   }
+  ],
+  "u": "Oscilloscope là từ chuyên môn mà kỹ sư, sinh viên vật lý và thợ sửa chữa hay dùng. Nó cho thấy điện áp thay đổi theo thời gian dưới dạng sóng trên màn hình, nên người ta nói xem tín hiệu on an oscilloscope. Trong phòng thí nghiệm, từ này thường gọi tắt là scope. Đồng hồ vạn năng chỉ cho ra con số, không phải hình ảnh chuyển động."
+ },
+ "oxidation": {
+  "mis": [
+   {
+    "w": "The metal was oxidationed by the air.",
+    "r": "The metal was oxidized by the air.",
+    "why": "Oxidation là danh từ; động từ là oxidize (Anh-Anh viết oxidise)."
+   },
+   {
+    "w": "Iron reacts with oxygen and makes an oxidation.",
+    "r": "Iron reacts with oxygen and undergoes oxidation.",
+    "why": "Oxidation là một quá trình và thường không đếm được; vật chất undergo oxidation."
+   }
+  ],
+  "u": "Oxidation chủ yếu là thuật ngữ hóa học, thường không đếm được, chỉ phản ứng trong đó một chất kết hợp với oxy hoặc mất electron. Nó thường đi cặp với reduction, như trong phản ứng oxi hóa khử. Trong đời sống, từ này giải thích hiện tượng gỉ sét, táo cắt bị thâm hay rượu bị hỏng. Khi kim loại là sắt, từ thông dụng là rusting."
+ },
+ "participant": {
+  "mis": [
+   {
+    "w": "Every participant of the survey got a gift.",
+    "r": "Every participant in the survey got a gift.",
+    "why": "Participant thường đi với in trước sự kiện hoặc hoạt động."
+   },
+   {
+    "w": "She participanted in the race.",
+    "r": "She participated in the race.",
+    "why": "Participant là danh từ chỉ người; động từ là participate."
+   }
+  ],
+  "u": "Participant là từ trung tính, hơi trang trọng, chỉ bất kỳ ai tham gia một sự kiện, nghiên cứu, khóa học hay cuộc thảo luận. Từ này rất phổ biến trong nghiên cứu, nơi người tham gia thí nghiệm được gọi là participants thay vì subjects. Active và willing là những tính từ hay đứng trước nó. Với cuộc đua hay cuộc thi, entrant hoặc competitor có thể cụ thể hơn."
+ },
+ "participation": {
+  "mis": [
+   {
+    "w": "Participation to the meeting is required.",
+    "r": "Participation in the meeting is required.",
+    "why": "Giống động từ participate, participation đi với in."
+   },
+   {
+    "w": "Thank you for your participations.",
+    "r": "Thank you for your participation.",
+    "why": "Participation không đếm được, nên thường không dùng số nhiều."
+   }
+  ],
+  "u": "Participation là danh từ không đếm được, nghĩa là hành động tham gia, và nhấn vào việc tham gia chứ không phải bản thân những người tham gia. Giáo viên chấm điểm class participation, chính phủ khuyến khích public participation, và khảo sát đo participation rates. Involvement gần nghĩa nhưng có thể thụ động hoặc thiên về cảm xúc, còn participation gợi ý thực sự làm gì đó."
+ },
+ "partner": {
+  "mis": [
+   {
+    "w": "He is my partner of business.",
+    "r": "He is my business partner.",
+    "why": "Tiếng Anh dùng danh từ ghép business partner chứ không nói partner of business."
+   },
+   {
+    "w": "Work in partner and discuss the question.",
+    "r": "Work with a partner and discuss the question.",
+    "why": "Partner là danh từ đếm được nên cần mạo từ; câu quen thuộc trong lớp là work with a partner hoặc work in pairs."
+   }
+  ],
+  "u": "Partner bao gồm nhiều mối quan hệ: công ty hoặc quốc gia mà bạn làm ăn cùng, người cùng làm việc hay cùng khiêu vũ, và người bạn sống chung hoặc yêu, bất kể đã kết hôn hay giới tính. Ngữ cảnh thường làm rõ nghĩa. Ở các hãng luật, partner là người đồng sở hữu. Ally gợi ý sự ủng hộ khi có xung đột, còn associate trang trọng hơn."
+ },
+ "passage": {
+  "mis": [
+   {
+    "w": "Read the passage below and answer to the questions.",
+    "r": "Read the passage below and answer the questions.",
+    "why": "Answer là ngoại động từ, nên đi thẳng với the questions mà không cần to."
+   },
+   {
+    "w": "I found this passage at page 20.",
+    "r": "I found this passage on page 20.",
+    "why": "Chữ nằm trên trang, nên dùng on chứ không dùng at."
+   }
+  ],
+  "u": "Trong đề thi và sách giáo khoa, passage là một đoạn văn được chọn để luyện đọc. Nó cũng có thể là lối đi hẹp trong tòa nhà hoặc giữa hai nơi, gần nghĩa với corridor. Trong văn viết trang trọng, the passage of time hay of a law nghĩa là sự trôi qua hoặc sự thông qua. Extract hay excerpt được trích từ một tác phẩm dài hơn, và passage cũng có thể như vậy."
+ },
+ "pedal": {
+  "mis": [
+   {
+    "w": "Push your foot on the pedal of brake.",
+    "r": "Put your foot on the brake pedal.",
+    "why": "Tiếng Anh dùng danh từ ghép brake pedal, với loại bàn đạp đứng trước."
+   },
+   {
+    "w": "He forgot to brake and pressed the peddle.",
+    "r": "He forgot to brake and pressed the pedal.",
+    "why": "Peddle là động từ khác nghĩa là bán rong; bàn đạp viết là pedal."
+   }
+  ],
+  "u": "Pedal là cần gạt bạn đẩy bằng chân, có trên xe đạp, ô tô, đàn piano và máy may. Người ta press, push hoặc step on a pedal, và tài xế đạp mạnh gas pedal để tăng tốc. Pedal cũng là động từ nghĩa là đạp xe. Đừng nhầm với petal, là cánh hoa."
+ },
+ "peer": {
+  "mis": [
+   {
+    "w": "He felt pressure of his peers to smoke.",
+    "r": "He felt pressure from his peers to smoke.",
+    "why": "Áp lực đến từ người khác, nên dùng from; cụm phổ biến là peer pressure."
+   },
+   {
+    "w": "Children learn a lot from their peer.",
+    "r": "Children learn a lot from their peers.",
+    "why": "Khi nói về nhóm người ngang hàng với ai đó, peers thường ở số nhiều."
+   }
+  ],
+  "u": "Peer thường ở dạng số nhiều để nói về những người cùng tuổi, cùng cấp bậc hoặc năng lực với ai đó. Từ này rất phổ biến trong giáo dục và tâm lý học: peer pressure, peer group, peer feedback. Peer review là việc các chuyên gia khác kiểm tra một nghiên cứu. Ở Anh, peer còn là thành viên giới quý tộc. Khi là động từ, peer nghĩa là nhìn kỹ."
+ },
+ "perception": {
+  "mis": [
+   {
+    "w": "My perception about him has changed.",
+    "r": "My perception of him has changed.",
+    "why": "Perception thường đi với of chứ không đi với about."
+   },
+   {
+    "w": "There is a perception the economy is weak.",
+    "r": "There is a perception that the economy is weak.",
+    "why": "Khi perception dẫn một mệnh đề, thường giữ that."
+   }
+  ],
+  "u": "Perception vừa chỉ cách các giác quan tiếp nhận thông tin, như visual perception, vừa chỉ niềm tin mà người ta hình thành về điều gì đó. Ở nghĩa thứ hai, từ này thường ngầm ý rằng niềm tin ấy có thể không khớp với thực tế: the public perception of crime. Impression nhẹ hơn và mang tính cá nhân, còn perception gợi ý một cách nhìn chung hoặc lâu dài."
+ },
+ "permanent": {
+  "mis": [
+   {
+    "w": "She got a permanant contract.",
+    "r": "She got a permanent contract.",
+    "why": "Đuôi của từ viết là -ent chứ không phải -ant."
+   },
+   {
+    "w": "He lives here permanent.",
+    "r": "He lives here permanently.",
+    "why": "Để mô tả cách ai đó sống, cần dùng trạng từ permanently."
+   }
+  ],
+  "u": "Permanent mô tả thứ được dự định tồn tại rất lâu hoặc mãi mãi, trái với temporary. Permanent job là việc làm không có ngày kết thúc, còn permanent damage là tổn hại không thể sửa. Từ này không phải lúc nào cũng nghĩa là vĩnh viễn theo đúng nghĩa đen; permanent exhibition chỉ là triển lãm luôn ở lại bảo tàng. Lasting ít tuyệt đối hơn và hay dùng cho cảm xúc hay tác động."
+ },
+ "personnel": {
+  "mis": [
+   {
+    "w": "Only authorized personal may enter.",
+    "r": "Only authorized personnel may enter.",
+    "why": "Personal là tính từ nghĩa là riêng tư; danh từ chỉ nhân viên là personnel."
+   },
+   {
+    "w": "Three personnels were injured.",
+    "r": "Three members of staff were injured.",
+    "why": "Personnel là danh từ tập hợp không có dạng số nhiều, nên không đếm bằng số được."
+   }
+  ],
+  "u": "Personnel là danh từ tập hợp trang trọng chỉ những người làm việc cho một tổ chức, đặc biệt là quân đội, cảnh sát, bệnh viện hoặc hãng hàng không. Trong đa số trường hợp nó đi với động từ số nhiều: personnel are required to wear badges. Staff là từ thường ngày. Lưu ý trọng âm ở âm tiết cuối, giúp phân biệt với personal."
+ },
+ "pigeon": {
+  "mis": [
+   {
+    "w": "There were many pigeon in the square.",
+    "r": "There were many pigeons in the square.",
+    "why": "Pigeon là danh từ đếm được, nên sau many phải ở số nhiều."
+   },
+   {
+    "w": "We gave food for the pigeons.",
+    "r": "We fed the pigeons.",
+    "why": "Động từ tự nhiên là feed, hoặc give food to, chứ không phải give food for."
+   }
+  ],
+  "u": "Pigeon là tên thông dụng của loài chim xám thường thấy ở quảng trường và trên mái nhà trong thành phố. Dove thuộc cùng họ nhưng thường chỉ chim nhỏ hơn, hay có màu trắng, và được dùng làm biểu tượng hòa bình. Bồ câu được huấn luyện để tìm đường về nhà gọi là homing hoặc carrier pigeons. Bồ câu non dùng làm thức ăn gọi là squab."
+ },
+ "plumage": {
+  "mis": [
+   {
+    "w": "The peacock has beautiful plumages.",
+    "r": "The peacock has beautiful plumage.",
+    "why": "Plumage là danh từ không đếm được chỉ toàn bộ lông chim, nên không có số nhiều."
+   },
+   {
+    "w": "The bird lost a plumage.",
+    "r": "The bird lost a feather.",
+    "why": "Plumage chỉ cả lớp lông bao phủ; một chiếc lông riêng lẻ là feather."
+   }
+  ],
+  "u": "Plumage là từ mang tính miêu tả, hơi văn chương, chỉ toàn bộ bộ lông của một con chim, nhất là màu sắc và hoa văn. Người quan sát chim dùng nó để so sánh con trống với con mái hoặc giữa các mùa: breeding plumage, winter plumage. Với một chiếc lông riêng lẻ, hãy dùng feather. Đôi khi người viết dùng plumage một cách hài hước cho quần áo lòe loẹt, nhưng cách dùng này hiếm."
+ },
+ "proclamation": {
+  "mis": [
+   {
+    "w": "The king made a proclamation about that all taxes would rise.",
+    "r": "The king issued a proclamation that all taxes would rise.",
+    "why": "Mệnh đề that theo ngay sau proclamation mà không cần about, và động từ thường dùng là issue."
+   },
+   {
+    "w": "The president proclamationed a holiday.",
+    "r": "The president proclaimed a holiday.",
+    "why": "Proclamation là danh từ; động từ là proclaim."
+   }
+  ],
+  "u": "Proclamation là tuyên bố công khai chính thức của nhà vua, chính phủ hoặc lãnh đạo, thường đánh dấu sự kiện quan trọng như độc lập, ngày lễ hay tình trạng khẩn cấp. Từ này nghe trang trọng và mang màu lịch sử. Lãnh đạo issue hoặc sign proclamations. Announcement là từ thường ngày, còn decree thêm nghĩa một mệnh lệnh pháp lý buộc phải tuân theo."
+ },
+ "prostate": {
+  "mis": [
+   {
+    "w": "He has prostrate cancer.",
+    "r": "He has prostate cancer.",
+    "why": "Prostrate nghĩa là nằm sấp; tuyến này viết là prostate, không có chữ r thứ hai."
+   },
+   {
+    "w": "She went for a prostate check.",
+    "r": "He went for a prostate check.",
+    "why": "Chỉ nam giới mới có tuyến tiền liệt, nên chủ ngữ phải là nam."
+   }
+  ],
+  "u": "Prostate là từ y khoa chỉ một tuyến chỉ có ở nam giới, nằm dưới bàng quang. Từ này chủ yếu xuất hiện trong ngữ cảnh sức khỏe, hầu như luôn làm từ bổ nghĩa: prostate cancer, prostate exam, an enlarged prostate. Nhiều người bản xứ nói nhầm thành prostrate, vốn nghĩa là nằm sấp trên mặt đất, nên người nói cẩn thận tránh lỗi này."
+ },
+ "protagonist": {
+  "mis": [
+   {
+    "w": "The protagonist in the novel is a young doctor.",
+    "r": "The protagonist of the novel is a young doctor.",
+    "why": "Protagonist thường đi với of trước tên sách, phim hoặc vở kịch."
+   },
+   {
+    "w": "The villain is the protagonist who fights the hero.",
+    "r": "The villain is the antagonist who fights the hero.",
+    "why": "Nhân vật chống lại nhân vật chính là antagonist, không phải protagonist."
+   }
+  ],
+  "u": "Protagonist là thuật ngữ văn học chỉ nhân vật trung tâm của câu chuyện, người có mục tiêu thúc đẩy cốt truyện. Khác với hero, từ này không ngụ ý nhân vật tốt hay dũng cảm; protagonist có thể có khuyết điểm, thậm chí phạm tội. Main protagonist rất phổ biến nhưng một số biên tập viên cho là thừa. Trong tin tức, protagonists còn có thể chỉ những nhân vật chính trong một cuộc tranh chấp."
+ },
+ "protein": {
+  "mis": [
+   {
+    "w": "Eggs contain a lot of proteins for breakfast.",
+    "r": "Eggs contain a lot of protein.",
+    "why": "Khi nói về thực phẩm và chế độ ăn, protein thường không đếm được."
+   },
+   {
+    "w": "This bar is rich of protein.",
+    "r": "This bar is rich in protein.",
+    "why": "Tính từ rich đi với in khi mô tả thứ gì đó chứa gì."
+   }
+  ],
+  "u": "Khi nói chuyện hằng ngày về thức ăn, protein không đếm được: thịt, trứng và đậu là good sources of protein, còn vận động viên theo dõi protein intake. Trong sinh học, từ này trở thành đếm được vì có nhiều loại proteins khác nhau, mỗi loại có chức năng riêng trong cơ thể. Trong tiếng Anh Mỹ, từ này đọc hai âm tiết, trọng âm ở âm đầu."
+ },
+ "province": {
+  "mis": [
+   {
+    "w": "Da Lat is the province capital of Lam Dong.",
+    "r": "Da Lat is the provincial capital of Lam Dong.",
+    "why": "Trước capital, tiếng Anh dùng tính từ provincial chứ không dùng danh từ province."
+   },
+   {
+    "w": "He lives at the province.",
+    "r": "He lives in the provinces.",
+    "why": "Ta sống in một vùng, và the provinces ở số nhiều nghĩa là các vùng ngoài thủ đô."
+   }
+  ],
+  "u": "Province là đơn vị hành chính lớn của một quốc gia, dùng cho những nơi như Canada, Trung Quốc, Việt Nam hay Nam Phi, còn Hoa Kỳ dùng state. Khi gọi tên, đặt Province sau tên riêng hoặc nói the province of. Trong tiếng Anh-Anh, the provinces ở số nhiều nghĩa là mọi nơi ngoài thủ đô, đôi khi mang chút sắc thái coi thường."
+ },
+ "provisional": {
+  "mis": [
+   {
+    "w": "The date is provisional to change.",
+    "r": "The date is provisional and subject to change.",
+    "why": "Provisional không đi với to cộng động từ; muốn thêm ý này hãy dùng and subject to change."
+   },
+   {
+    "w": "We booked the hall provisional.",
+    "r": "We booked the hall provisionally.",
+    "why": "Để bổ nghĩa cho động từ booked, phải dùng trạng từ provisionally."
+   }
+  ],
+  "u": "Provisional mô tả điều được sắp xếp tạm thời và có thể được xác nhận hoặc thay đổi sau, như kết quả, ngày tháng hoặc đặt chỗ. Từ này phổ biến trong ngôn ngữ hành chính và kinh doanh. Provisional government cầm quyền cho đến khi tổ chức bầu cử. Temporary nhấn vào thời gian ngắn, còn provisional nhấn rằng quyết định cuối cùng vẫn chưa có. Người học lái ở Anh có provisional driving licence."
+ },
+ "python": {
+  "mis": [
+   {
+    "w": "The python bit him with poison.",
+    "r": "The python squeezed him tightly.",
+    "why": "Trăn không có nọc độc; chúng giết mồi bằng cách siết chặt, nên poison là sai ở đây."
+   },
+   {
+    "w": "I saw two python at the zoo.",
+    "r": "I saw two pythons at the zoo.",
+    "why": "Python là danh từ đếm được, nên sau two phải ở số nhiều."
+   }
+  ],
+  "u": "Python là loài rắn lớn giết mồi bằng cách quấn quanh và siết chặt, nên thuộc nhóm gọi là constrictors. Trăn sống ở châu Phi, châu Á và châu Úc; loài boa tương tự chủ yếu ở châu Mỹ. Khi viết hoa chữ P, Python còn là tên một ngôn ngữ lập trình, nên trong văn bản kỹ thuật cần chú ý ngữ cảnh."
+ },
+ "racial": {
+  "mis": [
+   {
+    "w": "He was a victim of racial.",
+    "r": "He was a victim of racism.",
+    "why": "Racial là tính từ; danh từ chỉ sự đối xử bất công vì chủng tộc là racism."
+   },
+   {
+    "w": "The new manager is very racial.",
+    "r": "The new manager is very racist.",
+    "why": "Racial chỉ có nghĩa liên quan đến chủng tộc; người có định kiến là racist."
+   }
+  ],
+  "u": "Racial là tính từ trung tính nghĩa là liên quan đến chủng tộc. Nó thường đứng trước danh từ: racial equality, racial tension, racial diversity. Từ này không mô tả thái độ của một người; thái độ đó là racist. Ethnic thiên về văn hóa, ngôn ngữ và nguồn gốc, còn racial thiên về đặc điểm ngoại hình. Vì chủ đề nhạy cảm, hãy chọn từ cẩn thận."
+ },
+ "regional": {
+  "mis": [
+   {
+    "w": "She speaks with a regionally accent.",
+    "r": "She speaks with a regional accent.",
+    "why": "Trước danh từ cần dùng tính từ regional, không phải trạng từ."
+   },
+   {
+    "w": "This dish is regional of the north.",
+    "r": "This dish is typical of the north.",
+    "why": "Regional không đi với of; hãy dùng typical of hoặc nói a northern regional dish."
+   }
+  ],
+  "u": "Regional mô tả những thứ thuộc về hoặc diễn ra ở một khu vực của đất nước hay thế giới, như regional accent, regional news hoặc regional food. Từ này thường đứng trước danh từ. Trong kinh doanh, regional manager quản lý nhiều chi nhánh địa phương. Local chỉ khu vực nhỏ hơn như một thị trấn, còn national bao trùm cả nước."
+ },
+ "restriction": {
+  "mis": [
+   {
+    "w": "There are restrictions about smoking here.",
+    "r": "There are restrictions on smoking here.",
+    "why": "Restriction đi với on trước điều bị hạn chế."
+   },
+   {
+    "w": "The government removed the restrict on imports.",
+    "r": "The government removed the restriction on imports.",
+    "why": "Restrict là động từ; sau the cần dùng danh từ restriction."
+   }
+  ],
+  "u": "Restriction thường đếm được và hay ở số nhiều khi nói về quy định chính thức: travel restrictions, restrictions on imports. Chính quyền impose, place hoặc introduce restrictions rồi sau đó ease hoặc lift chúng. Limit thường chỉ một con số cụ thể, như speed limit, còn restriction mô tả quy định ngăn người ta làm điều gì đó một cách tự do."
+ },
+ "rival": {
+  "mis": [
+   {
+    "w": "Real Madrid is the biggest rival with Barcelona.",
+    "r": "Real Madrid is Barcelona's biggest rival.",
+    "why": "Rival đi với dạng sở hữu hoặc với of, không đi với with."
+   },
+   {
+    "w": "They have been rivals since years.",
+    "r": "They have been rivals for years.",
+    "why": "Với khoảng thời gian, dùng for chứ không dùng since."
+   }
+  ],
+  "u": "Rival là người cạnh tranh với bạn cho cùng một mục tiêu, giải thưởng hay thị trường, và từ này thường gợi ý cuộc cạnh tranh lâu dài hoặc mang tính cá nhân. Nó phổ biến trong thể thao, kinh doanh và chính trị: bitter rivals, a political rival. Rival cũng có thể làm tính từ trước danh từ, như rival gangs. Competitor trung tính và mang tính công việc hơn, còn enemy ngụ ý thù ghét."
+ },
+ "rose": {
+  "mis": [
+   {
+    "w": "He gave her a bouquet of rose.",
+    "r": "He gave her a bouquet of roses.",
+    "why": "Rose là danh từ đếm được, nên sau a bouquet of phải ở số nhiều."
+   },
+   {
+    "w": "The prices have rosen this year.",
+    "r": "The prices have risen this year.",
+    "why": "Rose cũng là quá khứ của rise, nhưng quá khứ phân từ là risen."
+   }
+  ],
+  "u": "Khi là loài hoa, rose đếm được và xuất hiện trong nhiều thành ngữ: a dozen red roses, a bed of roses chỉ cuộc sống dễ dàng, và every rose has its thorn. Cùng một từ này còn là quá khứ của rise, nên người học cần để ý ngữ cảnh. Rose còn là màu hồng nhạt, và rosé là rượu vang hồng."
+ },
+ "rural": {
+  "mis": [
+   {
+    "w": "He grew up in a rural.",
+    "r": "He grew up in a rural area.",
+    "why": "Rural là tính từ, nên cần một danh từ như area theo sau."
+   },
+   {
+    "w": "Life in rural is quiet.",
+    "r": "Life in the countryside is quiet.",
+    "why": "Rural không thể dùng làm danh từ chỉ nơi chốn; danh từ là the countryside."
+   }
+  ],
+  "u": "Rural là tính từ khá trang trọng, trái nghĩa với urban, dùng trong báo cáo và tin tức về khu vực ngoài thị trấn: rural development, rural schools, the rural population. Nó gần như luôn đứng trước danh từ. Trong giao tiếp hằng ngày, người ta hay nói the countryside hoặc in the country hơn. Rustic thêm cảm giác mộc mạc, dễ thương mà rural không có."
+ },
+ "sabotage": {
+  "mis": [
+   {
+    "w": "The fire was a sabotage.",
+    "r": "The fire was an act of sabotage.",
+    "why": "Sabotage là danh từ không đếm được, nên ta nói an act of sabotage."
+   },
+   {
+    "w": "Police think somebody did sabotage to the engine.",
+    "r": "Police think somebody sabotaged the engine.",
+    "why": "Cách nói tự nhiên là dùng sabotage như động từ với tân ngữ trực tiếp."
+   }
+  ],
+  "u": "Sabotage là việc cố ý phá hỏng máy móc, hệ thống hoặc kế hoạch, thường một cách bí mật, để ngăn kẻ thù hay đối thủ thành công. Khi là danh từ, nó không đếm được: suspect sabotage, an act of sabotage. Nó cũng là động từ thông dụng, hay dùng theo nghĩa bóng: she sabotaged her own chances. Vandalism là phá hoại vô cớ, còn sabotage luôn có mục đích."
+ },
+ "sanction": {
+  "mis": [
+   {
+    "w": "The UN put sanctions to the country.",
+    "r": "The UN imposed sanctions on the country.",
+    "why": "Động từ thường dùng là impose, và giới từ trước đối tượng là on hoặc against."
+   },
+   {
+    "w": "The country faces a sanction from many nations.",
+    "r": "The country faces sanctions from many nations.",
+    "why": "Trong chính trị, sanctions gần như luôn ở số nhiều."
+   }
+  ],
+  "u": "Trong chính trị quốc tế, sanctions thường ở số nhiều và chỉ các hình phạt như cấm vận thương mại để gây sức ép lên một nước. Chính phủ impose, tighten hoặc lift sanctions. Lưu ý: trong ngôn ngữ trang trọng, sanction còn có thể nghĩa là sự chấp thuận chính thức, nên từ này có hai nghĩa gần như trái ngược. Ngữ cảnh, đặc biệt là dạng số nhiều, thường cho thấy đó là nghĩa hình phạt."
+ },
+ "satisfaction": {
+  "mis": [
+   {
+    "w": "I was full of satisfaction for my results.",
+    "r": "I felt great satisfaction with my results.",
+    "why": "Khi nêu nguyên nhân, satisfaction đi với with hoặc at chứ không đi với for."
+   },
+   {
+    "w": "The service was satisfaction.",
+    "r": "The service was satisfactory.",
+    "why": "Sau was cần một tính từ; satisfactory nghĩa là đạt yêu cầu."
+   }
+  ],
+  "u": "Satisfaction thường không đếm được và mô tả cảm giác dễ chịu khi đạt được điều mình muốn hoặc làm tốt việc gì đó. Từ này phổ biến trong công việc và kinh doanh: job satisfaction, customer satisfaction surveys. To your satisfaction nghĩa là theo cách làm bạn hài lòng. Đừng nhầm danh từ này với các tính từ satisfied, dùng cho người, và satisfactory, dùng cho kết quả."
+ },
+ "segment": {
+  "mis": [
+   {
+    "w": "Young people are an important segment in the market.",
+    "r": "Young people are an important segment of the market.",
+    "why": "Segment thường đi với of trước tổng thể mà nó thuộc về."
+   },
+   {
+    "w": "Cut the orange into segment.",
+    "r": "Cut the orange into segments.",
+    "why": "Segment là danh từ đếm được, nên sau into phải ở số nhiều."
+   }
+  ],
+  "u": "Segment nghĩa là một trong các phần mà một thứ được chia ra, thường có ranh giới rõ ràng. Trong kinh doanh, nó chỉ các nhóm khách hàng, như market segments; trên truyền hình và đài phát thanh, là một phần ngắn của chương trình; trong toán học, là một phần của đường thẳng. Section là từ chung, còn segment gợi ý cách chia tự nhiên hoặc có chủ ý, như các múi cam."
+ },
+ "semiconductor": {
+  "mis": [
+   {
+    "w": "Silicon is a semi conductor.",
+    "r": "Silicon is a semiconductor.",
+    "why": "Từ này viết liền, không có khoảng trắng."
+   },
+   {
+    "w": "The factory produces semiconductor for phones.",
+    "r": "The factory produces semiconductors for phones.",
+    "why": "Semiconductor là danh từ đếm được, nên ở đây cần số nhiều hoặc mạo từ."
+   }
+  ],
+  "u": "Trong vật lý, semiconductor là vật liệu như silicon dẫn điện tốt hơn chất cách điện nhưng kém hơn kim loại. Trong kinh doanh và tin tức, semiconductors thường chỉ đơn giản là chip máy tính, như the semiconductor industry hay a global semiconductor shortage. Từ này hay đứng trước danh từ khác. Từ chip thường ngày ít chuyên môn hơn."
+ },
+ "session": {
+  "mis": [
+   {
+    "w": "We had a session of training yesterday.",
+    "r": "We had a training session yesterday.",
+    "why": "Tiếng Anh thường đặt hoạt động trước session thành danh từ ghép."
+   },
+   {
+    "w": "Parliament is on session now.",
+    "r": "Parliament is in session now.",
+    "why": "Cụm cố định chỉ một cơ quan chính thức đang họp là in session."
+   }
+  ],
+  "u": "Session là khoảng thời gian dành cho một hoạt động, thường có tổ chức với điểm bắt đầu và kết thúc rõ ràng: a training session, a therapy session, a recording session. Các cơ quan chính thức như tòa án và quốc hội in session khi họ họp. Trong tin học, session là thời gian bạn đăng nhập. Meeting nhấn vào việc mọi người tụ họp, còn session nhấn vào hoạt động."
+ },
+ "similar": {
+  "mis": [
+   {
+    "w": "My bag is similar with yours.",
+    "r": "My bag is similar to yours.",
+    "why": "Similar đi với to chứ không đi với with."
+   },
+   {
+    "w": "The two brothers look very similar to.",
+    "r": "The two brothers look very similar.",
+    "why": "Khi cả hai đối tượng so sánh đều nằm ở chủ ngữ, similar không cần giới từ theo sau."
+   }
+  ],
+  "u": "Similar nghĩa là giống nhưng không y hệt, và là một trong những từ so sánh phổ biến nhất trong văn viết học thuật. Dùng similar to trước đối tượng được so sánh, hoặc similar in trước đặc điểm: similar in size. Alike thường đứng sau động từ (they look alike), còn similar có thể đứng trước danh từ. Same nghĩa là y hệt và cần có the."
+ },
+ "skipper": {
+  "mis": [
+   {
+    "w": "The skipper of ship gave the order.",
+    "r": "The skipper of the ship gave the order.",
+    "why": "Ship là danh từ đếm được, nên cần mạo từ sau of."
+   },
+   {
+    "w": "He is skipper of the boat for two years.",
+    "r": "He has been the skipper of the boat for two years.",
+    "why": "Với for và một khoảng thời gian kéo dài đến hiện tại, dùng thì hiện tại hoàn thành."
+   }
+  ],
+  "u": "Skipper là từ thân mật chỉ thuyền trưởng của tàu nhỏ, thuyền đánh cá hoặc du thuyền. Thủy thủ cũng có thể gọi trực tiếp thuyền trưởng là skipper. Trong báo thể thao Anh, skipper là đội trưởng, nhất là trong cricket và bóng đá. Captain là từ chung, trang trọng hơn, còn master là chức danh chính thức trên tàu buôn."
+ },
+ "stock": {
+  "mis": [
+   {
+    "w": "This shoe is out of the stock.",
+    "r": "This shoe is out of stock.",
+    "why": "Các cụm cố định là in stock và out of stock, không có mạo từ."
+   },
+   {
+    "w": "He bought many stock of Apple.",
+    "r": "He bought a lot of Apple stock.",
+    "why": "Với nghĩa cổ phần, stock thường không đếm được, hoặc có thể nói many Apple shares."
+   }
+  ],
+  "u": "Stock có hai cách dùng chính. Ở cửa hàng, nó là hàng hóa có sẵn để bán, với các cụm cố định in stock và out of stock. Trong tài chính, nó là cổ phần của một công ty; tiếng Anh Mỹ thường dùng stocks cho ý chung, còn tiếng Anh-Anh chuộng shares. Stock còn có thể là nguồn dự trữ để dùng sau, như stock up on food."
+ },
+ "synonym": {
+  "mis": [
+   {
+    "w": "Big is a synonym with large.",
+    "r": "Big is a synonym for large.",
+    "why": "Synonym thường đi với for hoặc of chứ không đi với with."
+   },
+   {
+    "w": "Hot and cold are synonyms.",
+    "r": "Hot and cold are antonyms.",
+    "why": "Từ trái nghĩa là antonyms; synonyms là từ có cùng nghĩa."
+   }
+  ],
+  "u": "Synonym là từ có nghĩa giống hoặc gần giống một từ khác. Phần lớn từ đồng nghĩa không thay thế hoàn hảo cho nhau vì khác về mức độ trang trọng, sắc thái hoặc cách kết hợp; big và large gần nghĩa, nhưng ta nói a big mistake chứ thường không nói a large one. Theo nghĩa bóng, một cái tên có thể trở thành synonym for một phẩm chất, như a brand synonymous with quality."
+ },
+ "telegraph": {
+  "mis": [
+   {
+    "w": "They sent the news with telegraph.",
+    "r": "They sent the news by telegraph.",
+    "why": "Với phương tiện liên lạc, dùng by và không có mạo từ."
+   },
+   {
+    "w": "She received a telegraph from her brother.",
+    "r": "She received a telegram from her brother.",
+    "why": "Bức điện là telegram; telegraph là hệ thống hoặc thiết bị gửi nó."
+   }
+  ],
+  "u": "Telegraph là hệ thống gửi tin qua dây dẫn dưới dạng tín hiệu điện, thường bằng mã Morse, trước khi điện thoại trở nên phổ biến. Từ này chủ yếu xuất hiện trong văn viết lịch sử: telegraph poles, the telegraph office. Tin nhắn gửi theo cách này là telegram, từ mà người học hay nhầm với telegraph. Khi là động từ, telegraph còn có nghĩa bóng là để lộ ý định của mình."
+ },
+ "thermometer": {
+  "mis": [
+   {
+    "w": "The temperature in the thermometer is thirty degrees.",
+    "r": "The thermometer reads thirty degrees.",
+    "why": "Tiếng Anh thường để thermometer làm chủ ngữ và dùng reads hoặc shows."
+   },
+   {
+    "w": "The nurse measured my temperature with a thermometer.",
+    "r": "The nurse took my temperature with a thermometer.",
+    "why": "Cách kết hợp tự nhiên khi đo thân nhiệt là take someone's temperature."
+   }
+  ],
+  "u": "Thermometer đo nhiệt độ của không khí, cơ thể, thức ăn hoặc lò nướng. Người ta nói the thermometer reads, shows hoặc says một con số, và y tá take your temperature bằng nó. Trong tin tức, the thermometer hit forty degrees nghĩa là trời trở nên rất nóng. Trọng âm rơi vào âm tiết thứ hai, chỗ người học hay đọc sai."
+ },
+ "torso": {
+  "mis": [
+   {
+    "w": "He had tattoos on all his torso.",
+    "r": "He had tattoos all over his torso.",
+    "why": "Để diễn tả phủ kín cả một vùng, tiếng Anh dùng all over."
+   },
+   {
+    "w": "Both soldiers were hit in their torsoes.",
+    "r": "Both soldiers were hit in the torso.",
+    "why": "Số nhiều là torsos, và với bộ phận cơ thể tiếng Anh hay dùng the với danh từ số ít."
+   }
+  ],
+  "u": "Torso là từ khá trung tính, hơi chuyên môn, chỉ cơ thể người không tính đầu, tay và chân. Từ này phổ biến trong thể hình, y khoa, nghệ thuật và tin tội phạm: rotate your torso, a muscular torso, the statue's torso. Trong giao tiếp thân mật, người ta nói chest, stomach hoặc upper body thay thế. Trunk là từ đồng nghĩa mang tính khoa học hơn."
+ },
+ "transition": {
+  "mis": [
+   {
+    "w": "The transition of school to work can be hard.",
+    "r": "The transition from school to work can be hard.",
+    "why": "Transition dùng from trước điểm bắt đầu và to trước điểm kết thúc."
+   },
+   {
+    "w": "The country is on transition.",
+    "r": "The country is in transition.",
+    "why": "Cụm cố định chỉ trạng thái đang chuyển đổi là in transition."
+   }
+  ],
+  "u": "Transition mô tả quá trình chuyển từ trạng thái hoặc giai đoạn này sang giai đoạn khác, thường diễn ra dần dần chứ không đột ngột. Từ này phổ biến trong chính trị, kinh doanh, giáo dục và viết lách, nơi transition words nối các ý. Người ta make the transition from một thứ to một thứ khác, và mục tiêu là a smooth transition. Change là từ chung; transition nhấn vào khoảng thời gian ở giữa."
+ },
+ "universal": {
+  "mis": [
+   {
+    "w": "Healthcare in that country is universe.",
+    "r": "Healthcare in that country is universal.",
+    "why": "Universe là danh từ chỉ toàn bộ vũ trụ; tính từ là universal."
+   },
+   {
+    "w": "Smartphones are very universal now.",
+    "r": "Smartphones are almost universal now.",
+    "why": "Universal gần như mang nghĩa tuyệt đối, nên đi với almost hoặc nearly chứ không đi với very."
+   }
+  ],
+  "u": "Universal nghĩa là đúng với, được làm bởi hoặc dành cho mọi người, không có ngoại lệ. Từ này dùng cho các quyền và dịch vụ (universal healthcare, universal suffrage) và cho những trải nghiệm mà ai cũng có. Vì ý nghĩa là tuyệt đối, nó đi với almost hoặc nearly chứ không đi với very. Global chỉ toàn thế giới, còn universal chỉ từng người một."
+ },
+ "variation": {
+  "mis": [
+   {
+    "w": "There is a lot of variation of prices.",
+    "r": "There is a lot of variation in prices.",
+    "why": "Variation đi với in trước điều thay đổi."
+   },
+   {
+    "w": "This song is a variation of the old one.",
+    "r": "This song is a variation on the old one.",
+    "why": "Khi nghĩa là một phiên bản mới của thứ gì đó, cụm thường dùng là a variation on."
+   }
+  ],
+  "u": "Variation có thể không đếm được khi chỉ mức độ thay đổi hay khác biệt bên trong một thứ, như variation in prices hay temperature. Khi đếm được, nó là một dạng hơi khác của thứ gì đó: a variation on a classic recipe. Từ này phổ biến trong khoa học và thống kê. Variety gợi ý nhiều loại khác nhau, còn variation nhấn vào khác biệt bên trong một thứ."
+ }
+}
