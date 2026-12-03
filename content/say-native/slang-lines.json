@@ -330,11 +330,14 @@
  },
  "basic|ex": {
   "ar": "خطتي \"basic\".",
-  "de": "Mein Plan ist so \"basic\"."
+  "de": "Mein Plan ist so \"basic\".",
+  "es": "Mi plan es tan \"basic\".",
+  "fr": "Mon plan est tellement \"basic\"."
  },
  "basic|hook": {
   "ar": "بيتزا وفيلم مرة أخرى؟ هذا basic",
-  "de": "\"basic\" – wieder Pizza und ein Film?"
+  "de": "\"basic\" – wieder Pizza und ein Film?",
+  "es": "¿Pizza y película otra vez? Eso es basic."
  },
  "beats me|ex": {
   "ar": "أين المفتاح؟ \"Beats me\".",
@@ -473,7 +476,8 @@
  },
  "big mood|hook": {
   "ar": "هذا القط النعسان يعبر عني، big mood",
-  "de": "Das schläfrige Kätzchen bin ich, das ist \"big mood\"."
+  "de": "Das schläfrige Kätzchen bin ich, das ist \"big mood\".",
+  "es": "Ese gato soñoliento es big mood."
  },
  "big w|ex": {
   "ar": "هل اجتزت الاختبار؟ هذا \"big W\"!",
@@ -814,7 +818,8 @@
  },
  "bruh|hook": {
   "ar": "ما في واجب مرة ثانية؟ bruh",
-  "de": "Wieder keine Hausaufgaben erledigt? \"bruh\"!"
+  "de": "Wieder keine Hausaufgaben erledigt? \"bruh\"!",
+  "es": "¿Otra vez sin tarea? ¡bruh!"
  },
  "buddy|ex": {
   "ar": "إنه الـ \"buddy\" الخاص بي في الدراسة.",
@@ -833,7 +838,8 @@
  },
  "buddy|hook": {
   "ar": "من يدرس معك، buddy؟",
-  "de": "Wer lernt mit dir, buddy?"
+  "de": "Wer lernt mit dir, buddy?",
+  "es": "¿Quién estudia contigo, buddy?"
  },
  "bummed out|ex": {
   "ar": "أنا \"bummed out\" بشأن الرحلة.",
@@ -852,7 +858,8 @@
  },
  "bummed out|hook": {
   "ar": "تم إلغاء الرحلة، أنا bummed out",
-  "de": "Reise abgesagt. So traurig, ich bin \"bummed out\"."
+  "de": "Reise abgesagt. So traurig, ich bin \"bummed out\".",
+  "es": "Viaje cancelado. Estoy bummed out."
  },
  "bummer|ex": {
   "ar": "هل أُلغيت الرحلة؟ يا له من أمر \"bummer\".",
@@ -984,7 +991,8 @@
  },
  "bussin|hook": {
   "ar": "معكرونة أمي طعمها bussin",
-  "de": "Mamas Pasta schmeckt so gut, das ist \"bussin\"."
+  "de": "Mamas Pasta schmeckt so gut, das ist \"bussin\".",
+  "es": "La pasta de mamá está bussin."
  },
  "busy as a bee|ex": {
   "ar": "أنا \"busy as a bee\" هذا الأسبوع.",
@@ -1364,10 +1372,16 @@
   "zh": "尝尝这个，然后告诉我！\"chef's kiss\"。"
  },
  "chill|ex": {
-  "ar": "سأبقى في البيت اليوم وأ chill"
+  "ar": "سأبقى في البيت اليوم وأ chill",
+  "de": "Ich werde heute einfach zu Hause \"chill\".",
+  "es": "Solo voy a \"chill\" en casa hoy.",
+  "fr": "Je vais juste \"chill\" à la maison aujourd’hui."
  },
  "chill|hook": {
-  "ar": "الأحد الممطر. لا خطط. مثالي! \"chill\""
+  "ar": "الأحد الممطر. لا خطط. مثالي! \"chill\"",
+  "de": "Regnerischer Sonntag. Keine Pläne. Perfekt! \"chill\"",
+  "es": "Domingo lluvioso, sin planes. Perfecto, chill.",
+  "fr": "Dimanche pluvieux. Aucun plan. Parfait pour \"chill\" !"
  },
  "chin up|ex": {
   "ar": "\"Chin up\"، غداً سيكون أفضل.",
@@ -1542,11 +1556,14 @@
  },
  "clingy|ex": {
   "ar": "جروّي \"clingy\" جداً.",
-  "de": "Mein Welpe ist so 'clingy'."
+  "de": "Mein Welpe ist so 'clingy'.",
+  "es": "Mi cachorro es tan \"clingy\".",
+  "fr": "Mon chiot est tellement \"clingy\"."
  },
  "clingy|hook": {
   "ar": "إنها clingy وتراسلني بلا توقف!",
-  "de": "Sie schreibt mir nonstop, sie ist echt clingy."
+  "de": "Sie schreibt mir nonstop, sie ist echt clingy.",
+  "es": "¡Me escribe sin parar, es clingy!"
  },
  "clutch|ex": {
   "ar": "هدف الدقيقة الأخيرة كان \"clutch\" بحق.",
@@ -1831,10 +1848,15 @@
  },
  "cram|ex": {
   "ar": "عليّ أن \"cram\" للرياضيات.",
-  "de": "Ich muss für Mathe \"cram\"."
+  "de": "Ich muss für Mathe \"cram\".",
+  "es": "Tengo que 'cram' para matemáticas.",
+  "fr": "Je dois \"cram\" pour les maths."
  },
  "cram|hook": {
-  "ar": "اختبار الرياضيات! لم أدرس!"
+  "ar": "اختبار الرياضيات! لم أدرس!",
+  "de": "Mathetest! Ich habe nicht gelernt! \"cram\"",
+  "es": "¡Examen de matemáticas! No estudié, tengo que 'cram'.",
+  "fr": "Test de maths ! Je n’ai pas étudié !"
  },
  "cranky|ex": {
   "ar": "أكون \"cranky\" (نزقاً / سيئ المزاج) قبل تناول الإفطار.",
@@ -1868,11 +1890,14 @@
  },
  "cringe|ex": {
   "ar": "صور المدرسة القديمة \"cringe\" للغاية.",
-  "de": "Meine alten Schulbilder sind so \"cringe\"."
+  "de": "Meine alten Schulbilder sind so \"cringe\".",
+  "es": "Mis fotos de la escuela primaria son tan \"cringe\".",
+  "fr": "Mes vieilles photos d'école sont tellement \"cringe\"."
  },
  "cringe|hook": {
   "ar": "صور المدرسة القديمة. \"cringe\"! أحتاج مساعدة.",
-  "de": "Meine alten Schulbilder. Hilfe!"
+  "de": "Meine alten Schulbilder. Hilfe!",
+  "es": "Mis fotos de la escuela primaria. ¡Ayuda!"
  },
  "crushing it|ex": {
   "ar": "أنت تبدع حقاً (\"crushing it\") في عملك الجديد!",
@@ -1933,11 +1958,15 @@
  },
  "delulu|ex": {
   "ar": "أنا \"delulu\"، أعتقد أنه سيتواصل أولاً.",
-  "de": "Ich bin delulu, ich denke, er schreibt zuerst."
+  "de": "Ich bin delulu, ich denke, er schreibt zuerst.",
+  "es": "Estoy \"delulu\", creo que él me enviará un mensaje primero.",
+  "fr": "Je suis \"delulu\", je pense qu’il va m’envoyer un message en premier."
  },
  "delulu|hook": {
   "ar": "سأتزوج ذلك المغني المشهور! \"delulu\"",
-  "de": "Ich heirate diesen berühmten Sänger – das ist delulu!"
+  "de": "Ich heirate diesen berühmten Sänger – das ist delulu!",
+  "es": "¡Voy a casarme con ese cantante famoso! Qué \"delulu\".",
+  "fr": "Je vais épouser ce chanteur célèbre, je suis \"delulu\" !"
  },
  "dig in|ex": {
   "ar": "العشاء جاهز، لذا \"dig in\"!",
@@ -2055,7 +2084,9 @@
  },
  "dressed to impress|ex": {
   "ar": "هو جاء \"dressed to impress\".",
-  "de": "Er kam \"dressed to impress\"."
+  "de": "Er kam \"dressed to impress\".",
+  "es": "Él llegó \"dressed to impress\".",
+  "fr": "Il est venu \"dressed to impress\"."
  },
  "dressed to impress|hook": {
   "ar": "يوم المقابلة. \"dressed to impress\" بدلة وربطة عنق!",
@@ -2089,14 +2120,17 @@
  },
  "drip|hook": {
   "ar": "سترة جديدة! إنها drip",
-  "de": "Neue Jacke! So cool, das ist \"drip\"."
+  "de": "Neue Jacke! So cool, das ist \"drip\".",
+  "es": "¡Nueva chaqueta! Está drip."
  },
  "drives me up the wall|ex": {
-  "ar": "ذلك الضجيج \"drives me up the wall\"."
+  "ar": "ذلك الضجيج \"drives me up the wall\".",
+  "de": "Dieser Lärm treibt mich in den Wahnsinn! \"drives me up the wall\""
  },
  "drives me up the wall|hook": {
   "ar": "هذا النقر لا يتوقف أبداً، drives me up the wall! يا إلهي!",
-  "de": "Dieses Tippen treibt mich up the wall. Aargh!"
+  "de": "Dieses Tippen treibt mich up the wall. Aargh!",
+  "es": "Ese golpeteo nunca se detiene. ¡Aargh! (drives me up the wall)"
  },
  "drop by|ex": {
   "ar": "لا تتردد في أن تمر علينا (\"drop by\") في أي وقت.",
@@ -2129,11 +2163,15 @@
  },
  "dude|ex": {
   "ar": "\"dude\"، لن تصدق هذا!",
-  "de": "Dude, du wirst das nicht glauben!"
+  "de": "Dude, du wirst das nicht glauben!",
+  "es": "\"Dude\", no vas a creer esto.",
+  "fr": "« Dude », tu ne vas pas croire ça !"
  },
  "dude|hook": {
   "ar": "لن تصدق ما حدث، \"dude\"!",
-  "de": "Du wirst nicht glauben, was passiert ist!"
+  "de": "Du wirst nicht glauben, was passiert ist!",
+  "es": "¡No vas a creer lo que pasó, \"dude\"!",
+  "fr": "« dude », tu ne vas pas croire ce qui s'est passé !"
  },
  "early bird|ex": {
   "ar": "أبي هو \"early bird\".",
@@ -2165,11 +2203,15 @@
  },
  "easy peasy|ex": {
   "ar": "تحضير الخبز المحمص سهل جدًا \"easy peasy\".",
-  "de": "Toast zu machen ist \"easy peasy\"."
+  "de": "Toast zu machen ist \"easy peasy\".",
+  "es": "Hacer tostadas es \"easy peasy\".",
+  "fr": "Faire du pain grillé, c’est \"easy peasy\"."
  },
  "easy peasy|hook": {
   "ar": "ما مدى صعوبة عمل توست؟ easy peasy.",
-  "de": "Wie schwer ist das Toastmachen? Ganz easy peasy."
+  "de": "Wie schwer ist das Toastmachen? Ganz easy peasy.",
+  "es": "¿Qué tan difícil es hacer tostadas? \"easy peasy\"",
+  "fr": "À quel point faire du pain grillé est difficile?"
  },
  "epic fail|ex": {
   "ar": "هبطت كعكتي تماماً. \"Epic fail\" تام!",
@@ -2188,7 +2230,9 @@
  },
  "epic fail|hook": {
   "ar": "سقطت كعكتي للتو!",
-  "de": "Mein Kuchen ist gerade runtergefallen, epic fail!"
+  "de": "Mein Kuchen ist gerade runtergefallen, epic fail!",
+  "es": "Mi pastel se cayó, ¡qué \"epic fail\"!",
+  "fr": "Mon gâteau vient de s’effondrer !"
  },
  "epic win|ex": {
   "ar": "سجلنا في الثانية الأخيرة. \"Epic win\"!",
@@ -2222,18 +2266,27 @@
  },
  "era|ex": {
   "ar": "أنا في \"era\" الخَبز الآن.",
-  "de": "Ich bin gerade in meiner \"era\" des Backens."
+  "de": "Ich bin gerade in meiner \"era\" des Backens.",
+  "es": "Estoy en mi \"era\" de repostería ahora mismo.",
+  "fr": "Je suis dans mon « era » de pâtisserie en ce moment."
  },
  "era|hook": {
-  "de": "Neues Hobby, neues Ich! (\"era\")"
+  "ar": "era: هواية جديدة، أنا جديد!",
+  "de": "Neues Hobby, neues Ich! (\"era\")",
+  "es": "Nuevo hobby, nueva \"era\".",
+  "fr": "Nouveau hobby, nouveau moi!"
  },
  "extra|ex": {
   "ar": "جلبت بالونات إلى مجموعة الدراسة. \"extra\"",
-  "de": "Sie hat Luftballons zur Lerngruppe mitgebracht. So \"extra\"."
+  "de": "Sie hat Luftballons zur Lerngruppe mitgebracht. So \"extra\".",
+  "es": "Ella trajo globos al grupo de estudio. Tan \"extra\".",
+  "fr": "Elle a apporté des ballons au groupe d'étude. Tellement « extra »."
  },
  "extra|hook": {
   "ar": "\"extra\"، جلبت بالونات إلى مجموعة الدراسة!",
-  "de": "Sie hat Luftballons zur Lerngruppe mitgebracht! (\"extra\")"
+  "de": "Sie hat Luftballons zur Lerngruppe mitgebracht! (\"extra\")",
+  "es": "¡Ella trajo globos al grupo de estudio!",
+  "fr": "Elle a apporté des ballons au groupe d'étude ! « extra »"
  },
  "facepalm|ex": {
   "ar": "كان هاتفي في يدي. \"facepalm\"!",
@@ -2294,11 +2347,14 @@
  },
  "fam|ex": {
   "ar": "ما الأخبار يا \"fam\"؟",
-  "de": "Was geht, \"fam\"?"
+  "de": "Was geht, \"fam\"?",
+  "es": "¿Qué pasa, fam?",
+  "fr": "Quoi de neuf, « fam » ?"
  },
  "fam|hook": {
   "ar": "من هو الـ fam بتاعك في المدرسة؟",
-  "de": "Wer ist deine Gruppe in der Schule?"
+  "de": "Wer ist deine Gruppe in der Schule?",
+  "es": "¿Quién es tu fam en la escuela?"
  },
  "fandom|ex": {
   "ar": "يحب الـ \"fandom\" هذه الفرقة.",
@@ -2325,11 +2381,14 @@
  },
  "fed up|ex": {
   "ar": "أنا \"fed up\" من هذا المطر.",
-  "de": "Ich bin \"fed up\" mit diesem Regen."
+  "de": "Ich bin \"fed up\" mit diesem Regen.",
+  "es": "Estoy fed up con esta lluvia.",
+  "fr": "Je suis « fed up » avec cette pluie."
  },
  "fed up|hook": {
   "ar": "المطر مرة أخرى؟ حقًا؟",
-  "de": "Wieder Regen? Im Ernst?"
+  "de": "Wieder Regen? Im Ernst?",
+  "es": "¿Lluvia otra vez? ¿En serio? fed up."
  },
  "fine by me|ex": {
   "ar": "بيتزا أم تاكو؟ \"fine by me\".",
@@ -2472,26 +2531,39 @@
  },
  "fomo|ex": {
   "ar": "أشعر بـ FOMO من صور الحفلات.",
-  "de": "Ich bekomme FOMO von Partyfotos."
+  "de": "Ich bekomme FOMO von Partyfotos.",
+  "es": "Me da FOMO al ver fotos de la fiesta.",
+  "fr": "Je ressens du FOMO en voyant les photos de la soirée."
  },
  "fomo|hook": {
-  "ar": "إنهم يحتفلون بدوني! FOMO"
+  "ar": "إنهم يحتفلون بدوني! FOMO",
+  "de": "Sie feiern ohne mich – FOMO!",
+  "es": "¡Ellos están de fiesta sin mí! \"FOMO\"",
+  "fr": "Ils font la fête sans moi !"
  },
  "foodie|ex": {
   "ar": "أختي \"foodie\".",
-  "de": "Meine Schwester ist ein \"foodie\"."
+  "de": "Meine Schwester ist ein \"foodie\".",
+  "es": "Mi hermana es una \"foodie\".",
+  "fr": "Ma sœur est une \"foodie\"."
  },
  "foodie|hook": {
   "ar": "هي تعرف كل مقهى!",
-  "de": "Sie kennt jedes Café – echte foodie."
+  "de": "Sie kennt jedes Café – echte foodie.",
+  "es": "Ella conoce cada café, es una \"foodie\".",
+  "fr": "Elle connaît tous les cafés !"
  },
  "for real|ex": {
   "ar": "هل فزت بتذكرة؟ \"for real\"؟",
-  "de": "Du hast ein Ticket gewonnen? \"for real\"?"
+  "de": "Du hast ein Ticket gewonnen? \"for real\"?",
+  "es": "¿Ganaste un boleto? ¿'for real'?",
+  "fr": "Tu as gagné un ticket ? « For real » ?"
  },
  "for real|hook": {
   "ar": "فزت بتذكرة! «for real»",
-  "de": "\"for real\", ich habe ein Ticket gewonnen!"
+  "de": "\"for real\", ich habe ein Ticket gewonnen!",
+  "es": "¡Gané un boleto, 'for real'!",
+  "fr": "« For real », j’ai gagné un ticket !"
  },
  "for sure|ex": {
   "ar": "بيتزا الليلة؟ \"For sure\"!",
@@ -2524,11 +2596,15 @@
  },
  "frenemy|ex": {
   "ar": "إنها \"frenemy\" لي في المدرسة.",
-  "de": "Sie ist meine \"frenemy\" in der Schule."
+  "de": "Sie ist meine \"frenemy\" in der Schule.",
+  "es": "Ella es mi 'frenemy' en la escuela.",
+  "fr": "Elle est ma \"frenemy\" à l’école."
  },
  "frenemy|hook": {
   "ar": "نحن أصدقاء، لكننا نتنافس!",
-  "de": "Wir sind Freunde, aber wir konkurrieren – das ist ein frenemy."
+  "de": "Wir sind Freunde, aber wir konkurrieren – das ist ein frenemy.",
+  "es": "Somos amigos, pero competimos, somos 'frenemy'.",
+  "fr": "Nous sommes amis, mais nous nous faisons concurrence !"
  },
  "fyi|ex": {
   "ar": "\"FYI\"، المحل يغلق في الخامسة.",
@@ -2593,14 +2669,18 @@
   "de": "Sein lautes Summen get on my nerves."
  },
  "get on my nerves|hook": {
-  "ar": "إنه يمضغ بصوت عالٍ جدًا. بجد، \"get on my nerves\"."
+  "ar": "إنه يمضغ بصوت عالٍ جدًا. بجد، \"get on my nerves\".",
+  "de": "Er kaut so laut. Im Ernst! \"get on my nerves\""
  },
  "get over it|ex": {
   "ar": "هيا، \"get over it\"!",
-  "de": "Komm schon, \"get over it\"!"
+  "de": "Komm schon, \"get over it\"!",
+  "es": "¡Vamos, get over it!",
+  "fr": "Allez, « get over it » !"
  },
  "get over it|hook": {
-  "ar": "ما زلت غاضبًا بشأن الأسبوع الماضي؟"
+  "ar": "ما زلت غاضبًا بشأن الأسبوع الماضي؟",
+  "de": "Bist du immer noch wegen letzter Woche sauer? 'get over it'."
  },
  "get the ball rolling|ex": {
   "ar": "فلنقم بـ \"get the ball rolling\" بطرح الأفكار.",
@@ -2660,10 +2740,13 @@
   "zh": "比赛刚结束，\"GG\" 表示敬意吗？"
  },
  "ghost|ex": {
+  "ar": "توقف عن الرد في مجموعة الدردشة الخاصة بنا الأسبوع الماضي! \"ghost\"",
   "de": "Er hat letzte Woche unseren Gruppenchat geghostet."
  },
  "ghost|hook": {
-  "ar": "ثلاث رسائل. لا رد. لماذا؟ ghost"
+  "ar": "ثلاث رسائل. لا رد. لماذا؟ ghost",
+  "de": "Drei Nachrichten, keine Antwort – warum? \"ghost\"",
+  "fr": "Trois messages. Pas de réponse. Pourquoi ?"
  },
  "glow-up|ex": {
   "ar": "واو، الـ \"glow-up\" الخاص بك هذا العام مذهل.",
@@ -2696,11 +2779,14 @@
  },
  "goat|ex": {
   "ar": "جدتي هي \"GOAT\" في صنع الحساء.",
-  "de": "Meine Oma ist die GOAT der Suppe."
+  "de": "Meine Oma ist die GOAT der Suppe.",
+  "es": "Mi abuela es la \"GOAT\" de la sopa.",
+  "fr": "Ma grand-mère est le GOAT de la soupe."
  },
  "goat|hook": {
   "ar": "من هو الأفضل على الإطلاق؟",
-  "de": "Wer ist der GOAT?"
+  "de": "Wer ist der GOAT?",
+  "es": "¿Quién es el mejor de todos?"
  },
  "good as new|ex": {
   "ar": "بعد القيلولة، أشعر أنني \"good as new\".",
@@ -2732,49 +2818,69 @@
  },
  "good vibes only|ex": {
   "ar": "يوم على الشاطئ، good vibes only!",
-  "de": "Strandtag, „good vibes only“!"
+  "de": "Strandtag, „good vibes only“!",
+  "es": "Día de playa, 'good vibes only'!"
  },
  "good vibes only|hook": {
   "ar": "يوم على الشاطئ، good vibes only، ولا مزاجات سلبية!",
-  "de": "Strandtag. Keine schlechten Stimmungen – das ist \"good vibes only\"!"
+  "de": "Strandtag. Keine schlechten Stimmungen – das ist \"good vibes only\"!",
+  "es": "Día de playa. ¡Sin malos humores! good vibes only."
  },
  "grab a bite|ex": {
   "ar": "هل تريد \"grab a bite\" بعد الحصة؟",
-  "de": "Willst du nach dem Unterricht grab a bite?"
+  "de": "Willst du nach dem Unterricht grab a bite?",
+  "es": "¿Quieres \"grab a bite\" después de clase?",
+  "fr": "Tu veux \"grab a bite\" après le cours ?"
  },
  "grab a bite|hook": {
   "ar": "انتهت الحصة. جائع؟ \"grab a bite\"",
-  "de": "Der Unterricht ist vorbei. Hunger? Lass uns grab a bite!"
+  "de": "Der Unterricht ist vorbei. Hunger? Lass uns grab a bite!",
+  "es": "La clase terminó. ¿Quieres \"grab a bite\"?",
+  "fr": "Le cours est fini. Tu as faim ? On peut \"grab a bite\"."
  },
  "grind|ex": {
   "ar": "أنا أستمر في \"grind\" للوصول إلى المستوى الخمسين.",
-  "de": "Ich grind, um Level fünfzig zu erreichen."
+  "de": "Ich grind, um Level fünfzig zu erreichen.",
+  "es": "Estoy \"grinding\" para alcanzar el nivel cincuenta.",
+  "fr": "Je suis en train de « grind » pour atteindre le niveau cinquante."
  },
  "grind|hook": {
-  "ar": "استيقظت الساعة الخامسة. مرة أخرى. لماذا؟ \"grind\""
+  "ar": "استيقظت الساعة الخامسة. مرة أخرى. لماذا؟ \"grind\"",
+  "de": "Um fünf Uhr aufstehen. Wieder. Warum? \"grind\"",
+  "es": "A las cinco, otra vez. ¿Por qué? grind."
  },
  "hang in there|ex": {
   "ar": "\"hang in there\"، تقريباً عطلة نهاية الأسبوع!",
-  "de": "\"Hang in there\", fast Wochenende!"
+  "de": "\"Hang in there\", fast Wochenende!",
+  "es": "\"Hang in there\", casi es fin de semana.",
+  "fr": "\"hang in there\", presque le week‑end !"
  },
  "hang in there|hook": {
   "ar": "تقريباً عطلة نهاية الأسبوع. \"hang in there\"؟",
-  "de": "Fast Wochenende. Hang in there, du schaffst das!"
+  "de": "Fast Wochenende. Hang in there, du schaffst das!",
+  "es": "Casi es fin de semana. ¿Cansado? \"Hang in there\".",
+  "fr": "Presque le week‑end. Fatigué ? \"hang in there\""
  },
  "hang out|ex": {
   "ar": "هل تريد \"hang out\" هذا الأسبوع؟",
-  "de": "Willst du dieses Wochenende hang out?"
+  "de": "Willst du dieses Wochenende hang out?",
+  "es": "¿Quieres \"hang out\" este fin de semana?"
  },
  "hang out|hook": {
-  "ar": "متفرغ هذا الأسبوع؟ لنلتقِ! \"hang out\"."
+  "ar": "متفرغ هذا الأسبوع؟ لنلتقِ! \"hang out\".",
+  "de": "Dieses Wochenende frei? Lass uns treffen! \"hang out\"",
+  "es": "¿Libre este fin de semana? Vamos a \"hang out\"."
  },
  "hangry|ex": {
   "ar": "أطعمني، أنا \"hangry\"!",
-  "de": "Füttere mich, ich bin 'hangry'!"
+  "de": "Füttere mich, ich bin 'hangry'!",
+  "es": "¡Aliméntame, estoy \"hangry\"!",
+  "fr": "Donne‑moi à manger, je suis \"hangry\"."
  },
  "hangry|hook": {
   "ar": "لا تتكلم معي وأنا hangry!",
-  "de": "Sprich mich nicht an, wenn ich hangry bin!"
+  "de": "Sprich mich nicht an, wenn ich hangry bin!",
+  "es": "¡No me hables, estoy hangry!"
  },
  "heads up|ex": {
   "ar": "مجرد \"heads up\"، الاجتماع سيبدأ مبكراً.",
@@ -2804,19 +2910,26 @@
  },
  "highkey|ex": {
   "ar": "أنا \"highkey\" أحب هذا الألبوم الجديد.",
-  "de": "Ich highkey liebe dieses neue Album."
+  "de": "Ich highkey liebe dieses neue Album.",
+  "es": "Yo \"highkey\" amo este nuevo álbum."
  },
  "highkey|hook": {
   "ar": "سر: أنا أحب هذا الألبوم!",
-  "de": "Geheimnis: Ich liebe dieses Album!"
+  "de": "Geheimnis: Ich liebe dieses Album!",
+  "es": "Secreto: me encanta este álbum, \"highkey\".",
+  "fr": "Secret : j'adore cet album !"
  },
  "hilarious|ex": {
   "ar": "هذه النكتة كانت \"hilarious\"!",
-  "de": "Dieser Witz war „hilarious“!"
+  "de": "Dieser Witz war „hilarious“!",
+  "es": "¡Ese chiste fue \"hilarious\"!",
+  "fr": "Cette blague était « hilarious » !"
  },
  "hilarious|hook": {
   "ar": "ذلك الفيديو كان \"hilarious\"! جعلني أبكي من الضحك.",
-  "de": "Dieses Video war „hilarious“ – ich habe fast vor Lachen geweint."
+  "de": "Dieses Video war „hilarious“ – ich habe fast vor Lachen geweint.",
+  "es": "¡Ese video me hizo reír a carcajadas!",
+  "fr": "Cette vidéo m'a fait éclater de rire, c'était « hilarious » !"
  },
  "hit me up|ex": {
   "ar": "\"hit me up\" إذا كنت بحاجة إلى مساعدة.",
@@ -2875,45 +2988,67 @@
   "tr": "Gelecek hafta finaller. \"Hit the books\" zamanı!"
  },
  "hit the roof|ex": {
-  "ar": "انفجرت أمي \"hit the roof\" عندما رأت الفوضى."
+  "ar": "انفجرت أمي \"hit the roof\" عندما رأت الفوضى.",
+  "de": "Mama hat hit the roof, als sie das Chaos sah.",
+  "es": "Mamá \"hit the roof\" cuando vio el desorden."
  },
  "hit the roof|hook": {
   "ar": "hit the roof: أمي وجدت الإناء المكسور!",
-  "de": "Mama hat die zerbrochene Vase gefunden – sie wird gleich \"hit the roof\"!"
+  "de": "Mama hat die zerbrochene Vase gefunden – sie wird gleich \"hit the roof\"!",
+  "es": "¡Mamá encontró el jarrón roto! \"hit the roof\""
  },
  "hit the sack|ex": {
   "ar": "أنا تعبان، فأنا راح أ hit the sack",
-  "de": "Ich bin müde, also gehe ich \"hit the sack\"."
+  "de": "Ich bin müde, also gehe ich \"hit the sack\".",
+  "es": "Estoy cansado, así que voy a \"hit the sack\".",
+  "fr": "Je suis fatigué, alors je vais \"hit the sack\"."
  },
  "hit the sack|hook": {
   "ar": "الساعة منتصف الليل. حان وقت النوم، أليس كذلك؟ \"hit the sack\"!",
-  "de": "Es ist Mitternacht. Schlafenszeit, oder?"
+  "de": "Es ist Mitternacht. Schlafenszeit, oder?",
+  "es": "Son medianoche. Hora de ir a la cama, ¿no? hit the sack."
  },
  "hit the spot|ex": {
   "ar": "ذلك الحساء حقًا \"hit the spot\".",
-  "de": "Diese Suppe hat wirklich \"hit the spot\"."
+  "de": "Diese Suppe hat wirklich \"hit the spot\".",
+  "es": "Esa sopa realmente \"hit the spot\".",
+  "fr": "Cette soupe a vraiment « hit the spot »."
  },
  "hit the spot|hook": {
-  "de": "Kalter Tag. Heiße Suppe. Wow! (\"hit the spot\")"
+  "ar": "hit the spot، يوم بارد. حساء ساخن. واو!",
+  "de": "Kalter Tag. Heiße Suppe. Wow! (\"hit the spot\")",
+  "es": "Día frío. Sopa caliente. ¡Vaya, \"hit the spot\"!",
+  "fr": "Jour froid. Soupe chaude. Wow!"
  },
  "hits different|ex": {
-  "ar": "البيتزا hits different بعد كرة القدم."
+  "ar": "البيتزا hits different بعد كرة القدم.",
+  "de": "Pizza hits different nach dem Fußball.",
+  "es": "La pizza \"hits different\" después del fútbol.",
+  "fr": "La pizza « hits different » après le foot."
  },
  "hits different|hook": {
   "ar": "بيتزا بعد كرة القدم؟ واو، إنها hits different!",
-  "de": "Pizza nach dem Fußball? Das \"hits different\"!"
+  "de": "Pizza nach dem Fußball? Das \"hits different\"!",
+  "es": "¿Pizza después del fútbol? ¡Wow! hits different.",
+  "fr": "Pizza après le foot ? Ça « hits different » !"
  },
  "hot mess|ex": {
   "ar": "أنا اليوم \"hot mess\" تمامًا.",
-  "de": "Heute bin ich ein totaler 'hot mess'."
+  "de": "Heute bin ich ein totaler 'hot mess'.",
+  "es": "Hoy soy un total \"hot mess\".",
+  "fr": "Aujourd'hui, je suis un \"hot mess\" total."
  },
  "hot mess|hook": {
   "ar": "أنا متأخر وضائع تمامًا، أشعر أنني \"hot mess\".",
-  "de": "Ich bin zu spät und total verwirrt! ('hot mess')"
+  "de": "Ich bin zu spät und total verwirrt! ('hot mess')",
+  "es": "¡Llego tarde y estoy tan perdido!",
+  "fr": "Je suis en retard et complètement perdu, je suis un \"hot mess\" !"
  },
  "hot take|ex": {
   "ar": "Hot take: الأناناس على البيتزا فائز.",
-  "de": "\"hot take\": Ananas auf Pizza gewinnt."
+  "de": "\"hot take\": Ananas auf Pizza gewinnt.",
+  "es": "\"Hot take\": la piña en la pizza gana.",
+  "fr": "\"Hot take\" : l’ananas sur la pizza, c’est le meilleur."
  },
  "hot take|hook": {
   "ar": "بيتزا بالأناناس هي الأفضل! \"hot take\"",
@@ -2932,27 +3067,37 @@
  },
  "hype|ex": {
   "ar": "هل الفيلم يستحق \"hype\"؟",
-  "de": "Ist der Film das \"hype\" wert?"
+  "de": "Ist der Film das \"hype\" wert?",
+  "es": "¿Vale la película el hype?",
+  "fr": "Le film vaut‑il le \"hype\" ?"
  },
  "hype|hook": {
   "ar": "لماذا هو مشهور هكذا؟ \"hype\"!",
-  "de": "Warum ist das so berühmt?"
+  "de": "Warum ist das so berühmt?",
+  "es": "¿Por qué es tan famoso?"
  },
  "i can't even|ex": {
   "ar": "فيديو الجرو هذا؟ \"I can't even\"!",
-  "de": "Dieses Welpen-Video? \"I can't even\"!"
+  "de": "Dieses Welpen-Video? \"I can't even\"!",
+  "es": "¿Ese video de cachorros? \"I can't even\"!",
+  "fr": "Cette vidéo de chiot ? \"I can't even\" !"
  },
  "i can't even|hook": {
   "ar": "فيديو الجرو هذا! I can't even!",
-  "de": "Dieses Welpen-Video! \"I can't even\"!"
+  "de": "Dieses Welpen-Video! \"I can't even\"!",
+  "es": "¡Ese video de cachorros! ¡Ayuda! \"I can't even\"",
+  "fr": "Cette vidéo de chiot ! « I can't even » !"
  },
  "i'm beat|ex": {
   "ar": "\"I'm beat\"، لذا سأتخطى العشاء الليلة.",
-  "de": "\"I'm beat\", also lasse ich das Abendessen heute Abend aus."
+  "de": "\"I'm beat\", also lasse ich das Abendessen heute Abend aus.",
+  "es": "\"I'm beat\", así que me salto la cena esta noche.",
+  "fr": "\"I'm beat\", alors je saute le dîner ce soir."
  },
  "i'm beat|hook": {
   "ar": "يوم طويل. لا طاقة لدي! \"I'm beat\"",
-  "de": "Langer Tag. Keine Energie mehr! \"I'm beat\"."
+  "de": "Langer Tag. Keine Energie mehr! \"I'm beat\".",
+  "es": "Día largo. ¡No me queda energía! \"I'm beat\""
  },
  "i'm dead|ex": {
   "ar": "القطة قفزت في الصندوق. 'I'm dead'!",
@@ -3034,54 +3179,83 @@
  },
  "i'm in|ex": {
   "ar": "ليلة بيتزا؟ \"I'm in\"!",
-  "de": "Pizzaabend? \"I'm in\"!"
+  "de": "Pizzaabend? \"I'm in\"!",
+  "es": "¿Noche de pizza? \"I'm in\"!",
+  "fr": "Soirée pizza ? « I'm in » !"
  },
  "i'm in|hook": {
   "ar": "رحلة نهاية الأسبوع. هل تنضم إلينا؟ \"I'm in\"",
-  "de": "Wochenendausflug. Machst du mit? \"I'm in\"."
+  "de": "Wochenendausflug. Machst du mit? \"I'm in\".",
+  "es": "Viaje de fin de semana. ¿Te unes? I'm in."
  },
  "i'm over it|ex": {
   "ar": "هذا الاتجاه قديم. \"I'm over it\".",
-  "de": "Dieser Trend ist alt. \"I'm over it\"."
+  "de": "Dieser Trend ist alt. \"I'm over it\".",
+  "es": "Esa tendencia es vieja. \"I'm over it\".",
+  "fr": "Cette tendance est vieille. \"I'm over it\"."
  },
  "i'm over it|hook": {
   "ar": "ذلك الاتجاه القديم مرة أخرى؟",
-  "de": "Diesen alten Trend schon wieder?"
+  "de": "Diesen alten Trend schon wieder?",
+  "es": "¿Otra vez esa tendencia vieja? \"I'm over it\"",
+  "fr": "Encore cette vieille tendance ?"
  },
  "i'm starving|ex": {
   "ar": "أنا \"I'm starving\"! ماذا سيكون على العشاء؟",
-  "de": "Ich bin \"I'm starving\"! Was gibt's zum Abendessen?"
+  "de": "Ich bin \"I'm starving\"! Was gibt's zum Abendessen?",
+  "es": "I'm starving! ¿Qué hay para cenar?",
+  "fr": "Je suis « I'm starving » ! Qu'est-ce qu'on mange ce soir ?"
  },
  "i'm starving|hook": {
   "ar": "تخطيت الغداء. ماذا سيكون على العشاء؟",
-  "de": "Mittagessen ausgelassen. Was gibt's zum Abendessen?"
+  "de": "Mittagessen ausgelassen. Was gibt's zum Abendessen?",
+  "es": "Me salté el almuerzo. I'm starving, ¿qué hay para cenar?"
  },
  "i'm swamped|ex": {
-  "ar": "آسف، I'm swamped مع الواجبات"
+  "ar": "آسف، I'm swamped مع الواجبات",
+  "de": "Entschuldigung, ich bin mit den Hausaufgaben \"I'm swamped\".",
+  "es": "Lo siento, estoy \"I'm swamped\" con la tarea."
+ },
+ "i'm swamped|hook": {
+  "ar": "i'm swamped، سبعة عشر مهمةً في ظهر واحد!",
+  "de": "I'm swamped – siebzehn Aufgaben an einem Nachmittag!",
+  "es": "¡Diecisiete tareas en una tarde!",
+  "fr": "« I'm swamped » : dix‑sept tâches en un après‑midi !"
  },
  "i'm weak|ex": {
   "ar": "هذا الميم؟ \"I'm weak!\"",
-  "de": "Dieses Meme? I'm weak!"
+  "de": "Dieses Meme? I'm weak!",
+  "es": "¿Ese meme? \"I'm weak\"!",
+  "fr": "Ce mème ? I'm weak !"
  },
  "i'm weak|hook": {
   "ar": "I'm weak: انظر إلى هذه الميم المضحكة!",
-  "de": "Schau dir dieses lustige Meme an, I'm weak!"
+  "de": "Schau dir dieses lustige Meme an, I'm weak!",
+  "es": "¡Mira este meme gracioso!"
  },
  "iconic|ex": {
   "ar": "تلك السترة الحمراء حقًا \"iconic\".",
-  "de": "Diese rote Jacke ist wirklich iconic."
+  "de": "Diese rote Jacke ist wirklich iconic.",
+  "es": "Esa chaqueta roja es verdaderamente \"iconic\".",
+  "fr": "Cette veste rouge est vraiment iconic."
  },
  "iconic|hook": {
   "ar": "تذكر تلك السترة الحمراء؟ iconic.",
-  "de": "Erinnerst du dich an die iconic rote Jacke?"
+  "de": "Erinnerst du dich an die iconic rote Jacke?",
+  "es": "¿Recuerdas esa chaqueta roja? \"iconic\"",
+  "fr": "Tu te souviens de cette veste rouge?"
  },
  "idk|ex": {
   "ar": "\"IDK\"، ربما يجب أن نبقى في المنزل.",
-  "de": "\"IDK\", vielleicht sollten wir zu Hause bleiben."
+  "de": "\"IDK\", vielleicht sollten wir zu Hause bleiben.",
+  "es": "\"IDK\", tal vez deberíamos quedarnos en casa.",
+  "fr": "\"IDK\", peut‑être devrions‑nous rester à la maison."
  },
  "idk|hook": {
   "ar": "IDK، أين نتناول العشاء الليلة؟",
-  "de": "Wo essen wir heute Abend? \"IDK\"."
+  "de": "Wo essen wir heute Abend? \"IDK\".",
+  "es": "¿Dónde vamos a comer esta noche? \"IDK\"",
+  "fr": "Où allons‑nous manger ce soir ? \"IDK\"."
  },
  "in the loop|ex": {
   "ar": "أبقِني \"in the loop\" بشأن الرحلة.",
@@ -3112,30 +3286,50 @@
  },
  "influencer|ex": {
   "ar": "هي تريد أن تكون \"influencer\".",
-  "de": "Sie will ein \"influencer\" werden."
+  "de": "Sie will ein \"influencer\" werden.",
+  "es": "Ella quiere ser \"influencer\".",
+  "fr": "Elle veut devenir « influencer »."
  },
  "influencer|hook": {
   "ar": "عدد المتابعين كبير! influencer",
-  "de": "So viele Follower! (\"influencer\")"
+  "de": "So viele Follower! (\"influencer\")",
+  "es": "¡Tantos seguidores!",
+  "fr": "Tellement de followers ! « influencer »"
  },
  "irl|ex": {
   "ar": "قابلتها \"IRL\" الأسبوع الماضي.",
-  "de": "Ich habe sie letzte Woche \"IRL\" getroffen."
+  "de": "Ich habe sie letzte Woche \"IRL\" getroffen.",
+  "es": "La conocí 'IRL' la semana pasada.",
+  "fr": "Je l'ai rencontrée IRL la semaine dernière."
+ },
+ "irl|hook": {
+  "ar": "كنا نتحدث فقط عبر الإنترنت! \"IRL\"",
+  "de": "Wir haben nur online gechattet – IRL war das nicht.",
+  "es": "Solo chateamos en línea, ¡ahora nos vemos IRL!",
+  "fr": "On ne faisait que discuter en ligne, pas « IRL » !"
  },
  "it's a no-brainer|ex": {
   "ar": "تذاكر مجانية؟ It's a no-brainer!",
-  "de": "Kostenlose Tickets? \"it's a no-brainer\"!"
+  "de": "Kostenlose Tickets? \"it's a no-brainer\"!",
+  "es": "¿Entradas gratis? \"It's a no-brainer\"!",
+  "fr": "Billets gratuits? « it's a no-brainer »!"
  },
  "it's a no-brainer|hook": {
-  "de": "Kostenlose Tickets oder zu Hause bleiben? (\"it's a no-brainer\")"
+  "ar": "it's a no-brainer: تذاكر مجانية أم البقاء في المنزل؟",
+  "de": "Kostenlose Tickets oder zu Hause bleiben? (\"it's a no-brainer\")",
+  "es": "¿Entradas gratis o quedarse en casa? it's a no-brainer.",
+  "fr": "Billets gratuits ou rester à la maison?"
  },
  "it's a steal|ex": {
   "ar": "عشرة دولارات؟ \"it's a steal\"!",
-  "de": "Zehn Dollar? „It's a steal“!"
+  "de": "Zehn Dollar? „It's a steal“!",
+  "es": "¿Diez dólares? \"It's a steal\"!",
+  "fr": "Dix dollars ? « It's a steal » !"
  },
  "it's a steal|hook": {
   "ar": "عشرة دولارات لهذا الجاكيت؟",
-  "de": "Zehn Dollar für diese Jacke?"
+  "de": "Zehn Dollar für diese Jacke?",
+  "es": "¿Diez dólares por esta chaqueta? It's a steal."
  },
  "it's all greek to me|ex": {
   "ar": "هذا الواجب بالنسبة لي \"it's all Greek to me\".",
@@ -3222,19 +3416,26 @@
   "zh": "我吃了你的蛋糕！\"just kidding\""
  },
  "keep me posted|ex": {
-  "ar": "\"keep me posted\" على نتائج الاختبار!"
+  "ar": "\"keep me posted\" على نتائج الاختبار!",
+  "de": "Halte mich über die Testergebnisse auf dem Laufenden! \"keep me posted\"",
+  "es": "¡\"keep me posted\" sobre los resultados del examen!",
+  "fr": "« keep me posted » sur les résultats du test !"
  },
  "keep me posted|hook": {
   "ar": "هل ستصدر نتائج الاختبار غداً؟ \"keep me posted\"",
-  "de": "Kommen die Testergebnisse morgen heraus? \"keep me posted\"."
+  "de": "Kommen die Testergebnisse morgen heraus? \"keep me posted\".",
+  "es": "¿Los resultados del examen salen mañana? keep me posted."
  },
  "lag|ex": {
   "ar": "هناك الكثير من \"lag\"، لا أستطيع اللعب.",
-  "de": "Es gibt zu viel 'lag', ich kann nicht spielen."
+  "de": "Es gibt zu viel 'lag', ich kann nicht spielen.",
+  "es": "Hay demasiado \"lag\", no puedo jugar.",
+  "fr": "Il y a trop de \"lag\", je ne peux pas jouer."
  },
  "lag|hook": {
   "ar": "لعبتي تتجمد باستمرار بسبب lag!",
-  "de": "Mein Spiel hat ständig Lag."
+  "de": "Mein Spiel hat ständig Lag.",
+  "es": "¡Mi juego sigue congelándose por el \"lag\"!"
  },
  "lame|ex": {
   "ar": "تلك الحفلة كانت نوعاً ما \"lame\".",
@@ -3253,31 +3454,44 @@
  },
  "lame|hook": {
   "ar": "انتهت الحفلة في الثامنة؟",
-  "de": "Die Party endete um acht? So lame."
+  "de": "Die Party endete um acht? So lame.",
+  "es": "¿La fiesta terminó a las ocho? ¡Qué 'lame'!",
+  "fr": "La fête s’est terminée à huit ?"
  },
  "last minute|ex": {
   "ar": "كان قرارًا \"last minute\".",
-  "de": "Es war eine „last minute“-Entscheidung."
+  "de": "Es war eine „last minute“-Entscheidung.",
+  "es": "Fue una decisión \"last minute\".",
+  "fr": "C'était une décision « last minute »."
  },
  "last minute|hook": {
   "ar": "الحفلة تبدأ بعد عشر دقائق!",
-  "de": "Die Party beginnt in zehn Minuten!"
+  "de": "Die Party beginnt in zehn Minuten!",
+  "es": "¡La fiesta empieza en diez!"
  },
  "left on read|ex": {
   "ar": "لقد تم \"left on read\" لي مرة أخرى.",
-  "de": "Ich wurde wieder „left on read“."
+  "de": "Ich wurde wieder „left on read“.",
+  "es": "Me dejaron \"left on read\" otra vez.",
+  "fr": "J'ai encore reçu un « left on read »."
  },
  "left on read|hook": {
   "ar": "تمت القراءة، \"left on read\"، لا رد. حقًا؟",
-  "de": "Gesehen. Keine Antwort. Ernsthaft? Ich wurde „left on read“."
+  "de": "Gesehen. Keine Antwort. Ernsthaft? Ich wurde „left on read“.",
+  "es": "Visto. Sin respuesta. ¿En serio?",
+  "fr": "Vu. Pas de réponse. Sérieusement ? C’est du « left on read »."
  },
  "legend|ex": {
   "ar": "شكراً على الوجبات الخفيفة، أنت \"legend\"!",
-  "de": "Danke für die Snacks, du bist ein \"legend\"!"
+  "de": "Danke für die Snacks, du bist ein \"legend\"!",
+  "es": "Gracias por los snacks, ¡eres una \"legend\"!",
+  "fr": "Merci pour les snacks, tu es une « legend » !"
  },
  "legend|hook": {
   "ar": "\"legend\"، أحضرت وجبات خفيفة للجميع!",
-  "de": "Du hast Snacks für alle mitgebracht! (\"legend\")"
+  "de": "Du hast Snacks für alle mitgebracht! (\"legend\")",
+  "es": "¡Trajiste snacks para todos!",
+  "fr": "Tu as apporté des snacks pour tout le monde ! « legend »"
  },
  "legit|ex": {
   "ar": "هذا المتجر \"legit\"، أختي اشترت أحذية من هناك.",
@@ -3310,50 +3524,69 @@
   "zh": "这家店是真的吗？\"legit\""
  },
  "let's roll|ex": {
-  "ar": "الحقائب على الظهر، \"let's roll\"!"
+  "ar": "الحقائب على الظهر، \"let's roll\"!",
+  "de": "Rucksäcke an, \"let's roll\"!",
+  "es": "¡Mochilas puestas, \"let's roll\"!",
+  "fr": "Sac à dos en place, let's roll!"
  },
  "let's roll|hook": {
   "ar": "الحقائب جاهزة. هل أنت مستعد؟ let's roll.",
-  "de": "Koffer gepackt. Bereit? Let’s roll!"
+  "de": "Koffer gepackt. Bereit? Let’s roll!",
+  "es": "Mochilas empacadas. ¿Listos? \"Let's roll\".",
+  "fr": "Sacs prêts. Prêt?"
  },
  "level up|ex": {
   "ar": "أريد أن \"level up\" طبخي.",
-  "de": "Ich möchte mein Kochen \"level up\"."
+  "de": "Ich möchte mein Kochen \"level up\".",
+  "es": "Quiero \"level up\" mi cocina."
  },
  "level up|hook": {
   "ar": "حان الوقت لـ \"level up\" في الطبخ!",
-  "de": "Zeit, beim Kochen besser zu werden!"
+  "de": "Zeit, beim Kochen besser zu werden!",
+  "es": "¡Es hora de \"level up\" en la cocina!",
+  "fr": "Il est temps de « level up » en cuisine !"
  },
  "living for it|ex": {
   "ar": "إنهم يغنون أغنيتي. \"living for it\"!",
-  "de": "Sie singen mein Lied. \"Living for it!\""
+  "de": "Sie singen mein Lied. \"Living for it!\"",
+  "es": "Están cantando mi canción. \"Living for it\"!"
  },
  "living for it|hook": {
   "ar": "إنهم يشغّلون أغنيتي المفضلة!",
-  "de": "Sie spielen mein Lieblingslied!"
+  "de": "Sie spielen mein Lieblingslied!",
+  "es": "¡Están poniendo mi canción favorita! \"Living for it\".",
+  "fr": "Ils jouent ma chanson préférée !"
  },
  "locked in|ex": {
   "ar": "أنا \"locked in\" حتى يُنتهي هذا المقال.",
-  "de": "Ich bin \"locked in\", bis dieser Aufsatz fertig ist."
+  "de": "Ich bin \"locked in\", bis dieser Aufsatz fertig ist.",
+  "es": "Estoy \"locked in\" hasta que termine este ensayo.",
+  "fr": "Je suis \"locked in\" jusqu'à ce que cet essai soit terminé."
  },
  "locked in|hook": {
   "ar": "الهاتف مطفأ. وضع كتابة المقال \"locked in\"!",
-  "de": "Handy aus. Aufsatzmodus an!"
+  "de": "Handy aus. Aufsatzmodus an!",
+  "es": "Teléfono apagado. Modo ensayo activado."
  },
  "long story short|ex": {
   "ar": "\"Long story short\"، تعطلت دراجتي.",
-  "de": "\"long story short\", mein Fahrrad ist kaputt."
+  "de": "\"long story short\", mein Fahrrad ist kaputt.",
+  "es": "Long story short, mi bici se rompió.",
+  "fr": "« long story short », mon vélo s'est cassé."
  },
  "long story short|hook": {
-  "ar": "لا تسأل لماذا تعطلت دراجتي!"
+  "ar": "لا تسأل لماذا تعطلت دراجتي!",
+  "es": "No preguntes por qué se rompió mi bici, long story short."
  },
  "losing it|ex": {
   "ar": "أنا \"losing it\" مع كل هذا الضجيج.",
-  "de": "Ich verliere die Kontrolle bei all dem Lärm. \"losing it\"."
+  "de": "Ich verliere die Kontrolle bei all dem Lärm. \"losing it\".",
+  "es": "Estoy \"losing it\" con todo este ruido."
  },
  "losing it|hook": {
   "ar": "أربعة أطفال، هاتف واحد، ولا هدوء. \"losing it\"!",
-  "de": "Vier Kinder, ein Handy, null Ruhe! \"losing it\"."
+  "de": "Vier Kinder, ein Handy, null Ruhe! \"losing it\".",
+  "es": "¡Cuatro niños, un teléfono, cero silencio! losing it."
  },
  "low blow|ex": {
   "ar": "تلك المزحة كانت \"low blow\" (ربة تحت الحزام / تصرفاً غير منصف).",
@@ -3386,26 +3619,37 @@
  },
  "lowkey|ex": {
   "ar": "أنا \"lowkey\" أريد البقاء في المنزل والقيلولة.",
-  "de": "Ich lowkey will zu Hause bleiben und ein Nickerchen machen."
+  "de": "Ich lowkey will zu Hause bleiben und ein Nickerchen machen.",
+  "es": "Yo lowkey quiero quedarme en casa y echar una siesta."
  },
  "lowkey|hook": {
   "ar": "صراحة: أريد قيلولة! \"lowkey\"",
-  "de": "Ehrlich: Ich will ein Nickerchen! \"lowkey\""
+  "de": "Ehrlich: Ich will ein Nickerchen! \"lowkey\"",
+  "es": "Lowkey, quiero una siesta."
  },
  "lurk|ex": {
   "ar": "أنا فقط \"lurk\" في تلك الدردشة الجماعية.",
-  "de": "Ich \"lurk\" einfach in diesem Gruppenchat."
+  "de": "Ich \"lurk\" einfach in diesem Gruppenchat.",
+  "es": "Yo solo lurk en ese chat grupal.",
+  "fr": "Je me contente de « lurk » dans ce groupe de discussion."
  },
  "lurk|hook": {
   "ar": "أنا أقرأ لكن لا أنشر، أظل \"lurk\".",
-  "de": "Ich lese, poste aber nie! ('lurk')"
+  "de": "Ich lese, poste aber nie! ('lurk')",
+  "es": "Leo pero nunca publico, solo lurk.",
+  "fr": "Je lis mais je ne \"lurk\" jamais !"
  },
  "main character energy|ex": {
   "ar": "هي تمتلك «main character energy».",
-  "de": "Sie hat \"main character energy\"."
+  "de": "Sie hat \"main character energy\".",
+  "es": "Ella tiene 'main character energy'.",
+  "fr": "Elle a main character energy."
  },
  "main character energy|hook": {
-  "de": "\"main character energy\", sie geht wie ein Star!"
+  "ar": "إنها تمشي كالنجم! \"main character energy\"",
+  "de": "\"main character energy\", sie geht wie ein Star!",
+  "es": "Ella camina como una estrella, con 'main character energy'.",
+  "fr": "« Main character energy », elle marche comme une star !"
  },
  "makes no sense|ex": {
   "ar": "قاعدة اللعبة هذه \"makes no sense\" (لا معنى لها / غير منطقية).",
@@ -3438,7 +3682,13 @@
  },
  "mate|ex": {
   "ar": "تحية، mate، أراك غداً!",
-  "de": "Prost, „mate“, bis morgen!"
+  "de": "Prost, „mate“, bis morgen!",
+  "es": "¡Salud, 'mate', nos vemos mañana!"
+ },
+ "mate|hook": {
+  "ar": "من صديقك من لندن؟ \"mate\"",
+  "de": "Wer ist dein \"mate\" aus London?",
+  "es": "¿Quién es tu mate de Londres?"
  },
  "meh|ex": {
   "ar": "الفيلم؟ \"Meh\".",
@@ -3470,95 +3720,134 @@
  },
  "meme|ex": {
   "ar": "أرسلت لي \"meme\" مضحك.",
-  "de": "Sie hat mir ein lustiges \"meme\" geschickt."
+  "de": "Sie hat mir ein lustiges \"meme\" geschickt.",
+  "es": "Me envió un meme gracioso. \"meme\"",
+  "fr": "Elle m'a envoyé un \"meme\" drôle."
  },
  "meme|hook": {
   "ar": "الصورة دي صارت meme في كل مكان!",
-  "de": "Dieses Bild ist überall – das ist ein \"meme\"!"
+  "de": "Dieses Bild ist überall – das ist ein \"meme\"!",
+  "es": "¡Esta imagen está en todas partes! \"meme\""
  },
  "mid|ex": {
   "ar": "الفيلم كان \"mid\"، بصراحة.",
-  "de": "Der Film war \"mid\", ehrlich gesagt."
+  "de": "Der Film war \"mid\", ehrlich gesagt.",
+  "es": "La película fue \"mid\", honestamente.",
+  "fr": "Le film était « mid », honnêtement."
  },
  "mid|hook": {
   "ar": "الجميع يحبها. أنت؟ \"mid\"",
-  "de": "Jeder liebt es. Und du? \"mid\"."
+  "de": "Jeder liebt es. Und du? \"mid\".",
+  "es": "A todos les encanta. ¿Y a ti? (mid)"
  },
  "mixed signals|ex": {
   "ar": "هو يرسل لي “mixed signals”.",
-  "de": "Er schickt mir 'mixed signals'."
+  "de": "Er schickt mir 'mixed signals'.",
+  "es": "Él me envía \"mixed signals\".",
+  "fr": "Il m'envoie des « mixed signals »."
  },
  "mixed signals|hook": {
-  "de": "Er sendet mir mixed signals, mag er mich oder nicht?"
+  "ar": "هل هو معجب بك أم لا؟ \"mixed signals\"",
+  "de": "Er sendet mir mixed signals, mag er mich oder nicht?",
+  "es": "¿Le gusto o no? \"Mixed signals\".",
+  "fr": "Est‑ce qu'il m'aime ou pas ? \"mixed signals\""
  },
  "mood|ex": {
   "ar": "قطة النوم تلك؟ \"mood\" تمامًا.",
-  "de": "Diese schlafende Katze? Total „mood“."
+  "de": "Diese schlafende Katze? Total „mood“.",
+  "es": "¿Ese gato durmiendo? Total mood.",
+  "fr": "Ce chat qui fait la sieste ? Total « mood »."
  },
  "mood|hook": {
   "ar": "mood: قطة تنام طوال اليوم، أليس هذا ما تشعر به؟",
-  "de": "Katze schläft den ganzen Tag – mood."
+  "de": "Katze schläft den ganzen Tag – mood.",
+  "es": "Gato durmiendo todo el día. ¿Te identificas? \"mood\".",
+  "fr": "Chat qui fait la sieste toute la journée. « mood » ?"
  },
  "move on|ex": {
-  "ar": "دعنا move on إلى اللعبة التالية"
+  "ar": "دعنا move on إلى اللعبة التالية",
+  "es": "Vamos a \"move on\" al siguiente juego."
  },
  "move on|hook": {
   "ar": "ما زلت تفكر في تلك اللعبة؟ حان وقت الـ move on",
-  "de": "Denkst du immer noch an das Spiel? (\"move on\")"
+  "de": "Denkst du immer noch an das Spiel? (\"move on\")",
+  "es": "¿Sigues pensando en ese juego? Move on."
  },
  "my bad|ex": {
   "ar": "\"My bad\"، نسيت كتابك.",
-  "de": "„My bad“, ich habe dein Buch vergessen."
+  "de": "„My bad“, ich habe dein Buch vergessen.",
+  "es": "\"My bad\", olvidé tu libro.",
+  "fr": "« My bad », j'ai oublié ton livre."
  },
  "my bad|hook": {
   "ar": "نسيت كتابك. عذرًا؟",
-  "de": "Ich habe dein Buch vergessen. Entschuldigung?"
+  "de": "Ich habe dein Buch vergessen. Entschuldigung?",
+  "es": "Olvidé tu libro. Lo siento, my bad."
  },
  "my fault|ex": {
   "ar": "هذا \"my fault\"، أعتذر.",
-  "de": "Das war my fault, tut mir leid."
+  "de": "Das war my fault, tut mir leid.",
+  "es": "Eso es \"my fault\", lo siento.",
+  "fr": "My fault, je suis désolé."
  },
  "my fault|hook": {
-  "ar": "من أسكب العصير؟ my fault."
+  "ar": "من أسكب العصير؟ my fault.",
+  "de": "Wer hat den Saft verschüttet? \"my fault\"",
+  "es": "¿Quién derramó el jugo? \"My fault\".",
+  "fr": "Qui a renversé le jus?"
  },
  "my plate is full|ex": {
   "ar": "آسف، \"my plate is full\".",
-  "de": "Entschuldigung, \"my plate is full\"."
+  "de": "Entschuldigung, \"my plate is full\".",
+  "es": "Lo siento, \"my plate is full\".",
+  "fr": "Désolé, « my plate is full »."
  },
  "my plate is full|hook": {
+  "ar": "my plate is full، هل يمكنك أن تتولى مهمةً أخرى؟",
   "de": "Kannst du noch eine Aufgabe übernehmen? \"my plate is full\"."
  },
  "my pleasure|ex": {
   "ar": "شكرًا! My pleasure.",
-  "de": "Danke! „My pleasure“."
+  "de": "Danke! „My pleasure“.",
+  "es": "¡Gracias! \"my pleasure\".",
+  "fr": "Merci ! « My pleasure »."
  },
  "my pleasure|hook": {
   "ar": "شكرًا لمساعدتك في حمل هذه!",
-  "de": "Danke, dass du beim Tragen geholfen hast!"
+  "de": "Danke, dass du beim Tragen geholfen hast!",
+  "es": "¡Gracias por ayudar a cargar esto! \"my pleasure\"."
  },
  "my treat|ex": {
   "ar": "لا تقلق، هذا \"my treat\" الليلة.",
-  "de": "Keine Sorge, das ist my treat heute Abend."
+  "de": "Keine Sorge, das ist my treat heute Abend.",
+  "es": "No te preocupes, es \"my treat\" esta noche.",
+  "fr": "Ne t'inquiète pas, c'est my treat ce soir."
  },
  "my treat|hook": {
   "ar": "لا تفتح محفظتك، my treat.",
-  "de": "Greif nicht nach deiner Geldbörse, das ist my treat."
+  "de": "Greif nicht nach deiner Geldbörse, das ist my treat.",
+  "es": "¡No saques la cartera! \"My treat\".",
+  "fr": "Ne cherchez pas votre portefeuille!"
  },
  "nailed it|ex": {
   "ar": "أنا \"nailed it\"! صفق المعلم.",
-  "de": "Ich habe „nailed it“! Der Lehrer klatschte."
+  "de": "Ich habe „nailed it“! Der Lehrer klatschte.",
+  "fr": "J'ai réussi, « nailed it » ! Le professeur a applaudi."
  },
  "nailed it|hook": {
   "ar": "خطابي كان ممتازًا، nailed it!",
-  "de": "Meine Rede lief super, ich habe \"nailed it\"!"
+  "de": "Meine Rede lief super, ich habe \"nailed it\"!",
+  "es": "¡Mi discurso salió muy bien!"
  },
  "neat|ex": {
   "ar": "\"neat\" خدعة رائعة!",
-  "de": "Das ist ein \"neat\" Trick!"
+  "de": "Das ist ein \"neat\" Trick!",
+  "es": "¡Ese truco es \"neat\"!"
  },
  "neat|hook": {
   "ar": "انظر إلى هذه الخدعة الورقية، إنها neat.",
-  "de": "Sieh dir diesen Kartentrick an! – das ist \"neat\"."
+  "de": "Sieh dir diesen Kartentrick an! – das ist \"neat\".",
+  "es": "¡Mira este truco de cartas! neat."
  },
  "ngl|ex": {
   "ar": "\"Ngl\"، لقد أحببت ذلك الفيلم.",
@@ -3577,21 +3866,33 @@
  },
  "ngl|hook": {
   "ar": "هل أعجبك الفيلم؟",
-  "de": "ngl, hat dir der Film gefallen?"
+  "de": "ngl, hat dir der Film gefallen?",
+  "es": "¿Te gustó la película? ngl.",
+  "fr": "As‑tu aimé le film ?"
  },
  "night owl|ex": {
   "ar": "أنا \"night owl\"، لذا أدرس في وقت متأخر.",
-  "de": "Ich bin ein \"night owl\", also lerne ich spät."
+  "de": "Ich bin ein \"night owl\", also lerne ich spät.",
+  "es": "Soy un \"night owl\", así que estudio hasta tarde.",
+  "fr": "Je suis un « night owl », donc j'étudie tard."
  },
  "night owl|hook": {
-  "ar": "ما زلت مستيقظًا عند منتصف الليل، night owl؟"
+  "ar": "ما زلت مستيقظًا عند منتصف الليل، night owl؟",
+  "de": "Night owl – bist du noch um Mitternacht wach?",
+  "es": "¿Sigues despierto a medianoche? Eres un 'night owl'.",
+  "fr": "Toujours réveillé(e) à minuit ? « night owl » ?"
  },
  "no big deal|ex": {
   "ar": "إنه \"no big deal\"، حقًا.",
-  "de": "Es ist \"no big deal\", wirklich."
+  "de": "Es ist \"no big deal\", wirklich.",
+  "es": "No es gran cosa, de verdad. no big deal.",
+  "fr": "Ce n'est pas grave, vraiment. « no big deal »."
  },
  "no big deal|hook": {
-  "de": "Entschuldige, dass ich zu spät bin!"
+  "ar": "no big deal، أعتذر عن التأخير!",
+  "de": "Entschuldige, dass ich zu spät bin!",
+  "es": "¡Lo siento por llegar tarde!",
+  "fr": "Je suis désolé d'être en retard ! « no big deal »."
  },
  "no cap|ex": {
   "ar": "هذه البيتزا هي الأفضل في المدينة، 'no cap'.",
@@ -3625,225 +3926,328 @@
  },
  "no clue|ex": {
   "ar": "ما عندي no clue عن ما أطبخ",
-  "de": "Ich habe „no clue“, was ich kochen soll."
+  "de": "Ich habe „no clue“, was ich kochen soll.",
+  "fr": "Je n'ai « no clue » de ce qu'il faut cuisiner."
  },
  "no clue|hook": {
   "ar": "ماذا نطبخ الليلة؟",
-  "de": "Was sollen wir heute Abend kochen?"
+  "de": "Was sollen wir heute Abend kochen?",
+  "es": "¿Qué deberíamos cocinar esta noche? No clue."
  },
  "no kidding|ex": {
   "ar": "No kidding، لقد أمطرت طوال الأسبوع.",
-  "de": "No kidding, es hat die ganze Woche geregnet."
+  "de": "No kidding, es hat die ganze Woche geregnet.",
+  "es": "\"No kidding\", llovió toda la semana.",
+  "fr": "« No kidding », il a plu toute la semaine."
  },
  "no kidding|hook": {
   "ar": "أمطرت طوال الأسبوع! no kidding.",
-  "de": "Es hat die ganze Woche geregnet! \"No kidding\"."
+  "de": "Es hat die ganze Woche geregnet! \"No kidding\".",
+  "es": "¡Llovió toda la semana! \"no kidding\""
  },
  "no offense|ex": {
   "ar": "no offense، لكنني أفضّل الأحمر.",
-  "de": "No offense, aber ich bevorzuge das Rote."
+  "de": "No offense, aber ich bevorzuge das Rote.",
+  "es": "\"No offense\", pero prefiero el rojo.",
+  "fr": "No offense, mais je préfère le rouge."
  },
  "no offense|hook": {
   "ar": "هل يمكنني أن أكون صريحاً؟ no offense.",
-  "de": "No offense, darf ich ehrlich sein?"
+  "de": "No offense, darf ich ehrlich sein?",
+  "es": "¿Puedo ser honesto? \"No offense\"."
  },
  "no problem|ex": {
   "ar": "\"No problem\", سعيد بالمساعدة.",
-  "de": "\"No problem\", gern geschehen."
+  "de": "\"No problem\", gern geschehen.",
+  "es": "\"no problem\", encantado de ayudar."
  },
  "no problem|hook": {
   "ar": "no problem: شكرًا على إبقاء الباب مفتوحًا!",
-  "de": "Danke, dass du die Tür gehalten hast! – \"no problem\"."
+  "de": "Danke, dass du die Tür gehalten hast! – \"no problem\".",
+  "es": "¡Gracias por sostener la puerta! \"no problem\""
  },
  "no rush|ex": {
   "ar": "\"no rush\"، أرسله غداً.",
-  "de": "\"no rush\", schick es morgen."
+  "de": "\"no rush\", schick es morgen.",
+  "es": "\"No rush\", envíalo mañana.",
+  "fr": "« no rush », envoie‑le demain."
  },
  "no rush|hook": {
   "ar": "هل يمكنك إرساله اليوم؟ no rush",
-  "de": "Kannst du es heute schicken? (\"no rush\")"
+  "de": "Kannst du es heute schicken? (\"no rush\")",
+  "es": "¿Puedes enviarlo hoy?",
+  "fr": "Peux‑tu l'envoyer aujourd'hui ? « no rush »"
  },
  "no strings attached|ex": {
   "ar": "إنها هدية مجانية، \"no strings attached\".",
-  "de": "Es ist ein kostenloses Geschenk, \"no strings attached\"."
+  "de": "Es ist ein kostenloses Geschenk, \"no strings attached\".",
+  "es": "Es un regalo gratis, \"no strings attached\".",
+  "fr": "C'est un cadeau gratuit, « no strings attached »."
  },
  "no strings attached|hook": {
-  "de": "Kostenloses Geschenk. Wo ist der Haken?"
+  "ar": "no strings attached، هدية مجانية. ما هو الشرط؟",
+  "de": "Kostenloses Geschenk. Wo ist der Haken?",
+  "es": "Regalo gratis. ¿Cuál es la trampa? \"No strings attached\".",
+  "fr": "Cadeau gratuit. Où est le piège ? « no strings attached »."
  },
  "no way|ex": {
   "ar": "\"No way\"! هل حصلت على تذاكر؟",
-  "de": "\"No way\"! Hast du Karten?"
+  "de": "\"No way\"! Hast du Karten?",
+  "es": "¡No way! ¿Conseguiste entradas?",
+  "fr": "\"No way!\" Tu as des billets ?"
  },
  "no way|hook": {
   "ar": "خمن ماذا؟ تذاكر مجانية للحفل!",
-  "de": "Rate mal! Kostenlose Konzertkarten!"
+  "de": "Rate mal! Kostenlose Konzertkarten!",
+  "es": "¿Adivina qué? ¡Entradas gratuitas para el concierto! \"no way\"",
+  "fr": "Devine quoi ? Des billets gratuits pour le concert !"
  },
  "no worries|ex": {
   "ar": "«no worries»، إنها مجرد بقعة صغيرة.",
-  "de": "\"no worries\", es ist nur ein kleiner Fleck."
+  "de": "\"no worries\", es ist nur ein kleiner Fleck.",
+  "es": "No worries, es solo una mancha pequeña.",
+  "fr": "No worries, ce n’est qu’une petite tache."
  },
  "no worries|hook": {
   "ar": "آسف، سكبت قطرة! «no worries»",
-  "de": "\"no worries\", sorry, ich habe einen Tropfen verschüttet."
+  "de": "\"no worries\", sorry, ich habe einen Tropfen verschüttet.",
+  "es": "Lo siento, se me derramó una gota, no worries.",
+  "fr": "« No worries », désolé, j’ai renversé une goutte !"
  },
  "noob|ex": {
   "ar": "أنا \"noob\"، لذا يرجى الصبر.",
-  "de": "Ich bin ein \"noob\", also bitte sei geduldig."
+  "de": "Ich bin ein \"noob\", also bitte sei geduldig.",
+  "es": "Soy un noob, así que por favor ten paciencia.",
+  "fr": "Je suis un « noob », alors soyez patient s'il vous plaît."
  },
  "noob|hook": {
-  "de": "Er drückt alles!"
+  "ar": "noob، هو يضغط على كل شيء!",
+  "de": "Er drückt alles!",
+  "es": "¡Ese noob presiona todo!"
  },
  "npc|ex": {
   "ar": "أشعر أنني كـ \"NPC\" أؤدي الأعمال المنزلية.",
-  "de": "Ich fühle mich wie ein NPC, der Hausarbeiten macht."
+  "de": "Ich fühle mich wie ein NPC, der Hausarbeiten macht.",
+  "es": "Me siento como un NPC haciendo tareas.",
+  "fr": "Je me sens comme un NPC en train de faire les corvées."
  },
  "npc|hook": {
-  "ar": "هي تكرر نفس الجملة يوميًا! NPC"
+  "ar": "هي تكرر نفس الجملة يوميًا! NPC",
+  "de": "Sie wiederholt täglich dieselbe Zeile! \"NPC\"",
+  "es": "¡Ella repite la misma frase todos los días, como una NPC!",
+  "fr": "Elle répète la même phrase tous les jours !"
  },
  "obsessed|ex": {
   "ar": "أنا \"obsessed\" بهذه الأغنية الجديدة.",
-  "de": "Ich bin \"obsessed\" mit diesem neuen Song."
+  "de": "Ich bin \"obsessed\" mit diesem neuen Song.",
+  "es": "Estoy \"obsessed\" con esta canción nueva."
  },
  "obsessed|hook": {
-  "ar": "هذه الأغنية على التكرار! أنا obsessed"
+  "ar": "هذه الأغنية على التكرار! أنا obsessed",
+  "de": "Ich bin \"obsessed\" mit diesem Song, er läuft immer wieder!",
+  "es": "Estoy obsessed con esta canción, la tengo en repeat."
  },
  "off the record|ex": {
   "ar": "«off the record»، أنا أحب اللون الأحمر.",
-  "de": "Off the record, ich mag das Rote."
+  "de": "Off the record, ich mag das Rote.",
+  "es": "\"Off the record\", me gusta el rojo.",
+  "fr": "Off the record, j’aime le rouge."
  },
  "off the record|hook": {
   "ar": "أعدني أنك لن تقول شيئًا، off the record!",
-  "de": "Versprich, du wirst es nicht erzählen!"
+  "de": "Versprich, du wirst es nicht erzählen!",
+  "es": "¡Promete que no lo dirás, \"off the record\"!"
  },
  "og|ex": {
   "ar": "هو العضو OG في نادينا.",
-  "de": "Er ist das \"OG\"-Mitglied unseres Clubs."
+  "de": "Er ist das \"OG\"-Mitglied unseres Clubs.",
+  "es": "Él es el miembro \"OG\" de nuestro club.",
+  "fr": "Il est le membre « OG » de notre club."
  },
  "og|hook": {
-  "ar": "من هو العضو OG في نادينا؟"
+  "ar": "من هو العضو OG في نادينا؟",
+  "es": "¿Quién se unió primero a nuestro club? OG."
  },
  "on cloud nine|ex": {
   "ar": "إنها \"on cloud nine\" بعد الخبر.",
-  "de": "Sie ist \"on cloud nine\" nach den Neuigkeiten."
+  "de": "Sie ist \"on cloud nine\" nach den Neuigkeiten.",
+  "es": "Ella está \"on cloud nine\" después de la noticia."
  },
  "on cloud nine|hook": {
   "ar": "\"on cloud nine\"! لقد تلقت خبرًا رائعًا!",
-  "de": "Sie ist \"on cloud nine\", weil sie gerade tolle Neuigkeiten bekommen hat."
+  "de": "Sie ist \"on cloud nine\", weil sie gerade tolle Neuigkeiten bekommen hat.",
+  "es": "¡Ella acaba de recibir una noticia increíble! Está \"on cloud nine\"."
  },
  "on my last legs|ex": {
   "ar": "أنا \"on my last legs\" بعد هذه الرحلة.",
-  "de": "Ich bin nach dieser Wanderung \"on my last legs\"."
+  "de": "Ich bin nach dieser Wanderung \"on my last legs\".",
+  "es": "Estoy \"on my last legs\" después de esta caminata.",
+  "fr": "Je suis « on my last legs » après cette randonnée."
  },
  "on my last legs|hook": {
   "ar": "قريبًا من المنزل، \"on my last legs\"، لا أستطيع التحرك!",
-  "de": "Fast zu Hause. Ich kann mich nicht mehr bewegen – ich bin „on my last legs“."
+  "de": "Fast zu Hause. Ich kann mich nicht mehr bewegen – ich bin „on my last legs“.",
+  "es": "Casi llego a casa. No puedo moverme, estoy \"on my last legs\".",
+  "fr": "Presque chez moi. Je suis « on my last legs », je ne peux plus bouger !"
  },
  "on point|ex": {
   "ar": "شعرك \"on point\" اليوم.",
-  "de": "Deine Haare sind heute 'on point'."
+  "de": "Deine Haare sind heute 'on point'.",
+  "es": "Tu cabello está on point hoy.",
+  "fr": "Tes cheveux sont \"on point\" aujourd'hui."
  },
  "on point|hook": {
   "ar": "هل ملابسي \"on point\"؟",
-  "de": "Habe ich das richtige Outfit gewählt? ('on point')"
+  "de": "Habe ich das richtige Outfit gewählt? ('on point')",
+  "es": "¿Elegí el outfit correcto?"
  },
  "on the fence|ex": {
   "ar": "أنا «on the fence» بخصوص الرحلة.",
-  "de": "Ich bin \"on the fence\" wegen der Reise."
+  "de": "Ich bin \"on the fence\" wegen der Reise.",
+  "es": "Estoy 'on the fence' sobre el viaje.",
+  "fr": "Je suis on the fence à propos du voyage."
  },
  "on the fence|hook": {
   "ar": "رحلة أم لا، hmm؟ أنا on the fence!",
-  "de": "Reise oder keine Reise, hmm? \"on the fence\"."
+  "de": "Reise oder keine Reise, hmm? \"on the fence\".",
+  "es": "¿Viaje o no viaje? Estoy \"on the fence\".",
+  "fr": "« On the fence », voyage ou pas, hmm ?"
  },
  "on the house|ex": {
   "ar": "الحلوى اليوم \"on the house\"!",
-  "de": "Das Dessert ist heute \"on the house\"!"
+  "de": "Das Dessert ist heute \"on the house\"!",
+  "es": "El postre está \"on the house\" hoy.",
+  "fr": "Le dessert est « on the house » aujourd'hui !"
  },
  "on the house|hook": {
   "ar": "حلوى مجانية اليوم؟ حقًا؟ on the house",
-  "de": "Heute kostenloses Dessert? Wirklich?"
+  "de": "Heute kostenloses Dessert? Wirklich?",
+  "es": "¿Postre gratis hoy? ¿De verdad?",
+  "fr": "Dessert gratuit aujourd'hui ? Vraiment ? « on the house »."
  },
  "on the same page|ex": {
   "ar": "دعونا نتأكد أننا on the same page",
-  "de": "Lass uns sicherstellen, dass wir \"on the same page\" sind."
+  "de": "Lass uns sicherstellen, dass wir \"on the same page\" sind.",
+  "es": "Asegurémonos de que estamos en la misma sintonía. on the same page.",
+  "fr": "Assurons‑nous d’être « on the same page »."
  },
  "on the same page|hook": {
   "ar": "انتظر، من يقوم بماذا؟",
-  "de": "Warte, wer macht was? Wir müssen erst on the same page sein."
+  "de": "Warte, wer macht was? Wir müssen erst on the same page sein.",
+  "es": "Espera, ¿quién hace qué?",
+  "fr": "« on the same page » : attendez, qui fait quoi ?"
  },
  "oof|ex": {
   "ar": "Oof، ذلك الاختبار كان صعبًا!",
-  "de": "\"Oof\", dieser Test war hart!"
+  "de": "\"Oof\", dieser Test war hart!",
+  "es": "\"Oof\", ese examen fue duro."
  },
  "oof|hook": {
   "ar": "كانت نتيجتي في الاختبار سيئة للغاية. \"oof\"!",
-  "de": "Mein Testergebnis war schrecklich. \"oof\"! Hilfe."
+  "de": "Mein Testergebnis war schrecklich. \"oof\"! Hilfe.",
+  "es": "¡\"Oof\"! Mi nota del examen fue terrible. ¡Ayuda!"
  },
  "op|ex": {
   "ar": "ذلك السيف الجديد تمامًا \"OP\".",
-  "de": "Dieses neue Schwert ist total OP."
+  "de": "Dieses neue Schwert ist total OP.",
+  "es": "Esa nueva espada es totalmente OP.",
+  "fr": "Cette nouvelle épée est totalement 'OP'."
  },
  "op|hook": {
-  "ar": "ذلك السيف دائمًا يفوز! \"OP\"."
+  "ar": "ذلك السيف دائمًا يفوز! \"OP\".",
+  "de": "Dieses Schwert gewinnt immer! \"OP\"",
+  "es": "Esa espada siempre gana, es \"OP\".",
+  "fr": "Cette épée gagne toujours, elle est 'OP'."
  },
  "out of the blue|ex": {
-  "de": "Sie rief mich \"out of the blue\" an."
+  "de": "Sie rief mich \"out of the blue\" an.",
+  "es": "Me llamó \"out of the blue\"."
  },
  "out of the blue|hook": {
   "ar": "اتصلت بي بعد خمس سنوات! \"out of the blue\"",
-  "de": "Sie rief nach fünf Jahren an! \"out of the blue\""
+  "de": "Sie rief nach fünf Jahren an! \"out of the blue\"",
+  "es": "¡Me llamó out of the blue después de cinco años!"
  },
  "over my head|ex": {
   "ar": "ذلك الدرس كان \"over my head\".",
-  "de": "Die Lektion ging \"over my head\"."
+  "de": "Die Lektion ging \"over my head\".",
+  "fr": "Cette leçon était \"over my head\"."
  },
  "over my head|hook": {
   "ar": "المحاضرة صارت صعبة جدًا عليّ \"over my head\"!",
-  "de": "Die Vorlesung war \"over my head\"."
+  "de": "Die Vorlesung war \"over my head\".",
+  "es": "¡La conferencia se volvió demasiado difícil! \"over my head\"",
+  "fr": "Le cours était trop difficile, c’est \"over my head\"."
  },
  "over the moon|ex": {
   "ar": "كانت over the moon بخصوص الخبر",
-  "de": "Sie war \"over the moon\" wegen der Neuigkeiten."
+  "de": "Sie war \"over the moon\" wegen der Neuigkeiten.",
+  "es": "Estaba \"over the moon\" con la noticia."
  },
  "over the moon|hook": {
   "ar": "\"over the moon\"! نجح في اختبار القيادة!",
-  "de": "Over the moon, er hat seine Fahrprüfung bestanden!"
+  "de": "Over the moon, er hat seine Fahrprüfung bestanden!",
+  "es": "¡Aprobó su examen de conducir!"
  },
  "overrated|ex": {
   "ar": "أعتقد أن هذا المقهى \"overrated\".",
-  "de": "Ich finde, dass das Café \"overrated\" ist."
+  "de": "Ich finde, dass das Café \"overrated\" ist.",
+  "es": "Creo que ese café está \"overrated\".",
+  "fr": "Je trouve que ce café est « overrated »."
  },
  "overrated|hook": {
-  "de": "Jeder liebt dieses Café. Warum? (\"overrated\")"
+  "ar": "overrated: الجميع يحب هذا المقهى. لماذا؟",
+  "de": "Jeder liebt dieses Café. Warum? (\"overrated\")",
+  "es": "Todo el mundo adora este café. ¿Por qué? overrated.",
+  "fr": "Tout le monde adore ce café. Pourquoi?"
  },
  "penny-pincher|ex": {
   "ar": "أبي «penny-pincher».",
-  "de": "Mein Vater ist ein \"penny-pincher\"."
+  "de": "Mein Vater ist ein \"penny-pincher\".",
+  "es": "Mi papá es un penny-pincher.",
+  "fr": "Mon père est un penny-pincher."
  },
  "penny-pincher|hook": {
-  "de": "Er zählt jede Münze zweimal! \"penny-pincher\"."
+  "ar": "هو يحسب كل عملة مرتين! \"penny-pincher\"",
+  "de": "Er zählt jede Münze zweimal! \"penny-pincher\".",
+  "es": "¡Ese penny-pincher cuenta cada moneda dos veces!",
+  "fr": "« Penny-pincher », il compte chaque pièce deux fois !"
  },
  "periodt|ex": {
   "ar": "البيتزا هي أفضل طعام، periodt.",
-  "de": "Pizza ist das beste Essen, periodt."
+  "de": "Pizza ist das beste Essen, periodt.",
+  "es": "La pizza es la mejor comida, \"periodt\".",
+  "fr": "La pizza est le meilleur plat, periodt."
  },
  "periodt|hook": {
-  "ar": "البيتزا هي الأفضل. أي أسئلة؟ periodt"
+  "ar": "البيتزا هي الأفضل. أي أسئلة؟ periodt",
+  "de": "Pizza ist das Beste – periodt. Gibt es Fragen?",
+  "es": "La pizza es la mejor. ¿Alguna pregunta? \"periodt\"",
+  "fr": "La pizza, c'est le meilleur. Des questions ? « periodt »"
  },
  "petty|ex": {
   "ar": "عدّ الكعك شيء petty.",
-  "de": "Kekse zählen ist so petty."
+  "de": "Kekse zählen ist so petty.",
+  "es": "Contar galletas es tan \"petty\".",
+  "fr": "Compter les biscuits, c’est tellement \"petty\"."
  },
  "petty|hook": {
   "ar": "هل يريد كوكيته مرة أخرى؟",
-  "de": "Er will seinen Keks zurück? Das ist echt petty."
+  "de": "Er will seinen Keks zurück? Das ist echt petty.",
+  "es": "¿Quiere su galleta de vuelta? Qué \"petty\".",
+  "fr": "Il veut récupérer son cookie ?"
  },
  "piece of cake|ex": {
   "ar": "كان الاختبار \"piece of cake\".",
-  "de": "Das Quiz war ein \"piece of cake\"."
+  "de": "Das Quiz war ein \"piece of cake\".",
+  "es": "El examen fue \"piece of cake\".",
+  "fr": "Le quiz était un « piece of cake »."
  },
  "piece of cake|hook": {
   "ar": "كيف كان الاختبار؟ piece of cake",
-  "de": "Wie war das Quiz? (\"piece of cake\")"
+  "de": "Wie war das Quiz? (\"piece of cake\")",
+  "es": "¿Cómo estuvo el examen?",
+  "fr": "Comment s'est passé le quiz ? « piece of cake »"
  },
  "pig out|ex": {
   "ar": "لقد قمنا بـ 'pig out' على البيتزا ليلة أمس.",
@@ -3876,21 +4280,37 @@
   "zh": "整张披萨都没了！\"pig out\"。"
  },
  "play it by ear|ex": {
-  "ar": "دعونا \"play it by ear\"."
+  "ar": "دعونا \"play it by ear\".",
+  "de": "Lass uns \"play it by ear\".",
+  "es": "Vamos a \"play it by ear\"."
  },
  "play it by ear|hook": {
-  "ar": "لا توجد خطط بعد. أي أفكار؟ play it by ear"
+  "ar": "لا توجد خطط بعد. أي أفكار؟ play it by ear",
+  "de": "Noch keine Pläne. Irgendwelche Ideen? \"play it by ear\"",
+  "es": "Sin planes todavía. ¿Alguna idea?"
  },
  "pop quiz|ex": {
   "ar": "كان لدينا \"pop quiz\" في مادة الرياضيات اليوم.",
-  "de": "Wir hatten heute einen \"pop quiz\" in Mathe."
+  "de": "Wir hatten heute einen \"pop quiz\" in Mathe.",
+  "es": "Tuvimos un 'pop quiz' de matemáticas hoy.",
+  "fr": "Nous avons eu un « pop quiz » en maths aujourd'hui."
  },
  "pop quiz|hook": {
-  "ar": "مفاجأة! أخرج الورقة، pop quiz!"
+  "ar": "مفاجأة! أخرج الورقة، pop quiz!",
+  "de": "Pop quiz – Überraschung! Holt das Papier raus!",
+  "es": "¡Sorpresa! Saquen papel, es un 'pop quiz'.",
+  "fr": "Surprise ! Sortez votre feuille pour le « pop quiz » !"
  },
  "pull an all-nighter|ex": {
   "ar": "قمت بـ \"pull an all-nighter\" من أجل العلوم.",
-  "de": "Ich habe „pull an all-nighter“ für die Wissenschaft gemacht."
+  "de": "Ich habe „pull an all-nighter“ für die Wissenschaft gemacht.",
+  "es": "Hice un \"pull an all-nighter\" para la ciencia.",
+  "fr": "J'ai fait un « pull an all-nighter » pour la science."
+ },
+ "pull an all-nighter|hook": {
+  "ar": "شروق الشمس مرة أخرى؟ لم أنم أبداً! \"pull an all-nighter\"",
+  "de": "Wieder Sonnenaufgang? Ich habe die ganze Nacht nicht geschlafen! \"pull an all-nighter\"",
+  "es": "¿Otro amanecer? ¡Nunca dormí!"
  },
  "pull off|ex": {
   "ar": "ليس كل شخص يستطيع أن \"pull off\" (ينجح في ارتداء/إتقان) ذلك اللون.",
@@ -3921,25 +4341,36 @@
  },
  "pumped|ex": {
   "ar": "أنا \"pumped\" جداً للحفل!",
-  "de": "Ich bin so \"pumped\" für das Konzert!"
+  "de": "Ich bin so \"pumped\" für das Konzert!",
+  "es": "¡Estoy tan pumped para el concierto!"
  },
  "pumped|hook": {
-  "ar": "حفل الليلة! نعم! \"pumped\""
+  "ar": "حفل الليلة! نعم! \"pumped\"",
+  "de": "Konzert heute Abend! Ich bin total \"pumped\"!",
+  "es": "¡Concierto esta noche! ¡Sí!"
  },
  "rage quit|ex": {
   "ar": "هو \"rage quit\" بعد أن خسر.",
-  "de": "Er hat nach seiner Niederlage einen \"rage quit\" gemacht."
+  "de": "Er hat nach seiner Niederlage einen \"rage quit\" gemacht.",
+  "es": "He rage quit después de perder.",
+  "fr": "Il a « rage quit » après avoir perdu."
  },
  "rage quit|hook": {
-  "ar": "خسر ثم غادر فورًا!"
+  "ar": "خسر ثم غادر فورًا!",
+  "es": "Perdió y simplemente se fue, rage quit.",
+  "fr": "Il a perdu et il a fait un « rage quit » !"
  },
  "rain check|ex": {
   "ar": "هل يمكنني أخذ \"rain check\"؟ لدي واجب منزلي.",
-  "de": "Kann ich einen 'rain check' nehmen? Ich habe Hausaufgaben."
+  "de": "Kann ich einen 'rain check' nehmen? Ich habe Hausaufgaben.",
+  "es": "¿Puedo tomar un rain check? Tengo tarea.",
+  "fr": "Puis-je prendre un \"rain check\" ? J'ai des devoirs."
  },
  "rain check|hook": {
   "ar": "هل يمكننا أخذ \"rain check\" واللقاء غدًا بدلاً من ذلك؟",
-  "de": "Können wir uns stattdessen morgen treffen? ('rain check')"
+  "de": "Können wir uns stattdessen morgen treffen? ('rain check')",
+  "es": "¿Podemos quedar mañana en su lugar?",
+  "fr": "Peut-on prendre un \"rain check\" et se rencontrer demain à la place ?"
  },
  "raining cats and dogs|ex": {
   "ar": "إنها \"raining cats and dogs\"!",
@@ -3969,59 +4400,86 @@
   "tr": "Dışarı bak! \"Raining cats and dogs\" olduğundan şemsiyeyi al!"
  },
  "ratio'd|ex": {
-  "ar": "حصل منشوره على \"ratio'd\" بسبب الردود."
+  "ar": "حصل منشوره على \"ratio'd\" بسبب الردود.",
+  "de": "Sein Beitrag wurde von den Antworten \"ratio'd\".",
+  "es": "Su publicación quedó ratio'd por las respuestas.",
+  "fr": "Son post a été \"ratio'd\" par les réponses."
  },
  "ratio'd|hook": {
   "ar": "\"ratio'd\" أكثر ردود غاضبة من الإعجابات!",
-  "de": "Mehr wütende Antworten als Likes – total ratio'd!"
+  "de": "Mehr wütende Antworten als Likes – total ratio'd!",
+  "es": "¡Más respuestas enojadas que likes, ratio'd!",
+  "fr": "Plus de réponses en colère que de likes ! \"ratio'd\""
  },
  "read the room|ex": {
   "ar": "\"read the room\" قبل أن تقول تلك النكتة.",
-  "de": "\"read the room\" bevor du diesen Witz erzählst."
+  "de": "\"read the room\" bevor du diesen Witz erzählst.",
+  "es": "\"Read the room\" antes de contar ese chiste.",
+  "fr": "\"read the room\" avant de raconter cette blague."
  },
  "read the room|hook": {
   "ar": "نحن حزينون. هو يمزح؟",
-  "de": "Wir sind traurig. Er macht Witze?"
+  "de": "Wir sind traurig. Er macht Witze?",
+  "es": "Estamos tristes. ¿Él bromea? \"read the room\"",
+  "fr": "Nous sommes tristes. Il plaisante ?"
  },
  "red flag|ex": {
   "ar": "ذلك التغيير المفاجئ في السعر هو \"red flag\".",
-  "de": "Diese plötzliche Preisänderung ist ein \"red flag\"."
+  "de": "Diese plötzliche Preisänderung ist ein \"red flag\".",
+  "es": "Ese repentino cambio de precio es una \"red flag\".",
+  "fr": "Ce changement de prix soudain est un « red flag »."
  },
  "red flag|hook": {
   "ar": "هو كذب مرتين في الموعد الأول! \"red flag\"",
-  "de": "Er hat beim ersten Date zweimal gelogen! \"red flag\"."
+  "de": "Er hat beim ersten Date zweimal gelogen! \"red flag\".",
+  "es": "¡Mentió dos veces en la primera cita! (red flag)"
  },
  "rent-free|ex": {
   "ar": "تلك الأغنية السخيفة تعيش في رأسي rent-free.",
-  "de": "Dieser alberne Song lebt in meinem Kopf \"rent-free\"."
+  "de": "Dieser alberne Song lebt in meinem Kopf \"rent-free\".",
+  "es": "Esa canción tonta vive en mi cabeza rent-free."
  },
  "rent-free|hook": {
   "ar": "تلك الأغنية السخيفة لن تغادر! \"rent-free\"",
-  "de": "Dieser alberne Song geht nicht weg! (\"rent-free\")"
+  "de": "Dieser alberne Song geht nicht weg! (\"rent-free\")",
+  "es": "Esa canción tonta se queda rent-free en mi cabeza."
+ },
+ "roast|ex": {
+  "es": "Mis amigos \"roast\" mi sombrero."
  },
  "roast|hook": {
-  "de": "Sie haben über meinen Hut gescherzt. \"roast\"."
+  "ar": "هم سخروا من قبعتي! \"roast\"",
+  "de": "Sie haben über meinen Hut gescherzt. \"roast\".",
+  "es": "¡Se burlaron de mi sombrero! \"roast\"."
  },
  "rock it|ex": {
   "ar": "أنت حقًا \"rock it\" في تلك القبعة!",
   "de": "Du rock it total mit diesem Hut!"
  },
  "rock it|hook": {
-  "ar": "متوتر بشأن ارتداء قبعتي! \"rock it\""
+  "ar": "متوتر بشأن ارتداء قبعتي! \"rock it\"",
+  "de": "Nervös, weil ich meinen Hut tragen soll! \"rock it\"",
+  "es": "¡Nervioso por usar mi sombrero! Tengo que \"rock it\"."
  },
  "run out of steam|ex": {
-  "ar": "نفدت طاقتي حوالي الظهر، run out of steam."
+  "ar": "نفدت طاقتي حوالي الظهر، run out of steam.",
+  "fr": "J'ai « run out of steam » vers midi."
  },
  "run out of steam|hook": {
-  "ar": "الظهر بالفعل؟ أنا أتباطأ!"
+  "ar": "الظهر بالفعل؟ أنا أتباطأ!",
+  "es": "¿Ya es mediodía? Estoy run out of steam.",
+  "fr": "Midi déjà ? Je suis en train de « run out of steam » !"
  },
  "running on fumes|ex": {
   "ar": "أنا \"running on fumes\" اليوم.",
-  "de": "Ich bin heute \"running on fumes\"."
+  "de": "Ich bin heute \"running on fumes\".",
+  "es": "Estoy 'running on fumes' hoy.",
+  "fr": "Je suis \"running on fumes\" aujourd'hui."
  },
  "running on fumes|hook": {
   "ar": "أسبوع الامتحانات النهائية ولا نوم، أنا running on fumes!",
-  "de": "Prüfungswoche. Kein Schlaf – das ist \"running on fumes\"!"
+  "de": "Prüfungswoche. Kein Schlaf – das ist \"running on fumes\"!",
+  "es": "Semana de exámenes finales. ¡Sin dormir! \"running on fumes\""
  },
  "salty|ex": {
   "ar": "إنه 'salty' لأنني فزت في لعبة الورق.",
@@ -4055,25 +4513,37 @@
  },
  "same|ex": {
   "ar": "تعبان بالفعل؟ Same.",
-  "de": "Schon müde? Same."
+  "de": "Schon müde? Same.",
+  "es": "¿Ya estás cansado? \"same\".",
+  "fr": "Déjà fatigué·e ? Same."
  },
  "same|hook": {
   "ar": "الإثنين مرة أخرى، \"same\"، متعب جدًا!",
-  "de": "Montag wieder. So müde! „same“."
+  "de": "Montag wieder. So müde! „same“.",
+  "es": "Lunes otra vez. Tan cansado, \"same\".",
+  "fr": "Lundi encore. Tellement fatigué(e) ! « same »"
  },
  "savage|ex": {
   "ar": "ذلك الرد كان \"savage\"، لكنه مضحك.",
-  "de": "Diese Antwort war \"savage\", aber witzig."
+  "de": "Diese Antwort war \"savage\", aber witzig.",
+  "es": "Esa respuesta fue \"savage\", pero graciosa."
  },
  "savage|hook": {
-  "ar": "كان ذلك الرد savage!"
+  "ar": "كان ذلك الرد savage!",
+  "de": "Die Antwort war \"savage\"!",
+  "es": "Esa respuesta fue \"savage\"."
  },
  "say less|ex": {
   "ar": "وجبات خفيفة مجانية؟ \"say less\"!",
-  "de": "Kostenlose Snacks? \"say less\"!"
+  "de": "Kostenlose Snacks? \"say less\"!",
+  "es": "¿Snacks gratis? say less!",
+  "fr": "Des snacks gratuits ? « say less » !"
  },
  "say less|hook": {
-  "ar": "وجبات خفيفة مجانية عندي!"
+  "ar": "وجبات خفيفة مجانية عندي!",
+  "de": "Kostenlose Snacks bei mir – 'say less'!",
+  "es": "¡Snacks gratis en mi casa! say less.",
+  "fr": "Des snacks gratuits chez moi, « say less » !"
  },
  "scorcher|ex": {
   "ar": "اليوم يوم حار جداً، إنه \"scorcher\" بحق!",
@@ -4104,57 +4574,82 @@
   "zh": "太阳炽热，连阴凉处都很热！"
  },
  "scratching my head|ex": {
-  "ar": "أنا \"scratching my head\" بخصوص هذا اللغز."
+  "ar": "أنا \"scratching my head\" بخصوص هذا اللغز.",
+  "es": "Estoy \"scratching my head\" con este rompecabezas."
  },
  "scratching my head|hook": {
   "ar": "هذا اللغز لا معنى له! scratching my head",
-  "de": "Dieses Rätsel ergibt keinen Sinn! (\"scratching my head\")"
+  "de": "Dieses Rätsel ergibt keinen Sinn! (\"scratching my head\")",
+  "es": "Este rompecabezas no tiene sentido, me tiene \"scratching my head\"."
  },
  "see you around|ex": {
   "ar": "سعدت بلقائك، \"see you around\"!",
-  "de": "Schön, dich kennenzulernen, see you around!"
+  "de": "Schön, dich kennenzulernen, see you around!",
+  "es": "Encantado de conocerte, \"see you around\"."
  },
  "see you around|hook": {
   "ar": "دردشة لطيفة. \"see you around\"!",
-  "de": "Schönes Gespräch. \"see you around\"!"
+  "de": "Schönes Gespräch. \"see you around\"!",
+  "es": "Buena charla. ¡Hasta luego! see you around."
  },
  "sheesh|ex": {
   "ar": "\"Sheesh\"، لقد أنهيت ذلك بسرعة!",
-  "de": "Sheesh, du hast das so schnell erledigt!"
+  "de": "Sheesh, du hast das so schnell erledigt!",
+  "es": "¡\"Sheesh\", lo terminaste tan rápido!"
  },
  "sheesh|hook": {
   "ar": "\"sheesh\"! أنهى ذلك بسرعة!",
-  "de": "Sheesh, er hat das schnell erledigt!"
+  "de": "Sheesh, er hat das schnell erledigt!",
+  "es": "¡\"Sheesh\", terminó eso tan rápido!"
  },
  "shook|ex": {
   "ar": "أنا \"shook\"، حصلت على درجة كاملة!",
-  "de": "Ich bin \"shook\", ich habe die perfekte Punktzahl bekommen!"
+  "de": "Ich bin \"shook\", ich habe die perfekte Punktzahl bekommen!",
+  "es": "Estoy \"shook\", ¡obtuve una puntuación perfecta!"
  },
  "shook|hook": {
   "ar": "\"shook\"! حصلت على درجة كاملة!",
-  "de": "Shook, ich habe die perfekte Punktzahl bekommen!"
+  "de": "Shook, ich habe die perfekte Punktzahl bekommen!",
+  "es": "¡Obtuve una puntuación perfecta!"
  },
  "side-eye|ex": {
   "ar": "أعطتني \"side-eye\".",
-  "de": "Sie gab mir den \"side-eye\"."
+  "de": "Sie gab mir den \"side-eye\".",
+  "es": "Me dio una \"side-eye\"."
+ },
+ "side-eye|hook": {
+  "de": "Warum wirft sie einen side-eye?",
+  "es": "¿Por qué ella está mirando de reojo?"
  },
  "sketchy|ex": {
   "ar": "ذلك الموقع يبدو \"sketchy\"، لذا سأغلقه.",
-  "de": "Diese Website sieht \"sketchy\" aus, also schließe ich sie."
+  "de": "Diese Website sieht \"sketchy\" aus, also schließe ich sie.",
+  "es": "Ese sitio web parece sketchy, así que lo cierro.",
+  "fr": "Ce site Web a l'air \"sketchy\", alors je le ferme."
  },
  "sketchy|hook": {
   "ar": "رابط غريب، هاتف مجاني، همم؟ sketchy",
-  "de": "„Sketchy“ Link, kostenloses Handy, hm?"
+  "de": "„Sketchy“ Link, kostenloses Handy, hm?",
+  "es": "Enlace raro, teléfono gratis, ¿suena sketchy?",
+  "fr": "Lien \"sketchy\", téléphone gratuit, hmm ?"
  },
  "skip class|ex": {
   "ar": "لا \"skip class\"، الاختبار اليوم."
  },
  "skip class|hook": {
   "ar": "إنه يوم مشمس، الصف ممل، أريد أن \"skip class\".",
-  "de": "Sonniger Tag. Der Unterricht ist langweilig! ('skip class')"
+  "de": "Sonniger Tag. Der Unterricht ist langweilig! ('skip class')",
+  "es": "Día soleado. La clase es aburrida, así que skip class.",
+  "fr": "Jour ensoleillé. Le cours est ennuyeux, je vais \"skip class\"."
+ },
+ "slay|ex": {
+  "ar": "أبدعت في تلك الخطبة! \"slay\"",
+  "es": "¡Lo hiciste genial en ese discurso! \"slay\""
  },
  "slay|hook": {
-  "ar": "لقد ألقَت أفضل خطاب، slay!"
+  "ar": "لقد ألقَت أفضل خطاب، slay!",
+  "de": "Sie hat gerade die beste Rede gehalten – 'slay'.",
+  "es": "¡Acaba de dar el mejor discurso! \"slay\""
  },
  "slip up|ex": {
   "ar": "لقد \"slip up\" ونسيت المفتاح.",
@@ -4166,30 +4661,43 @@
  },
  "smh|ex": {
   "ar": "لقد نسي مرة أخرى، \"SMH\".",
-  "de": "Er hat es wieder vergessen, SMH."
+  "de": "Er hat es wieder vergessen, SMH.",
+  "es": "Se olvidó otra vez, \"SMH\".",
+  "fr": "Il a encore oublié, SMH."
  },
  "smh|hook": {
   "ar": "لقد نسي مرة أخرى. حقًا؟",
-  "de": "Er hat es wieder vergessen. Ernsthaft?"
+  "de": "Er hat es wieder vergessen. Ernsthaft?",
+  "es": "Se olvidó otra vez. ¿En serio?",
+  "fr": "Il a encore oublié. Sérieusement ?"
  },
  "sounds like a plan|ex": {
   "ar": "بيتزا، ثم فيلم؟ \"sounds like a plan\"!",
-  "de": "Pizza, dann Film? \"Sounds like a plan\"!"
+  "de": "Pizza, dann Film? \"Sounds like a plan\"!",
+  "es": "¿Pizza, luego película? \"Sounds like a plan\"!",
+  "fr": "Pizza, puis un film ? « sounds like a plan » !"
  },
  "sounds like a plan|hook": {
   "ar": "بيتزا ثم فيلم؟ sounds like a plan!",
-  "de": "Pizza, dann ein Film? \"Sounds like a plan\"?"
+  "de": "Pizza, dann ein Film? \"Sounds like a plan\"?",
+  "es": "Pizza, luego una película? sounds like a plan."
  },
  "spill the tea|ex": {
   "ar": "\"Spill the tea\" عن رحلة المدرسة!",
-  "de": "\"Spill the tea\" über den Schulausflug!"
+  "de": "\"Spill the tea\" über den Schulausflug!",
+  "es": "\"Spill the tea\" sobre el viaje escolar!",
+  "fr": "« spill the tea » à propos du voyage scolaire!"
  },
  "spill the tea|hook": {
-  "de": "Warte, was ist beim Mittagessen passiert? (\"spill the tea\")"
+  "ar": "spill the tea: انتظر، ماذا حدث أثناء الغداء؟",
+  "de": "Warte, was ist beim Mittagessen passiert? (\"spill the tea\")",
+  "es": "Espera, ¿qué pasó en el almuerzo? spill the tea.",
+  "fr": "Attends, que s’est‑il passé à midi?"
  },
  "splurge|ex": {
   "ar": "لقد \"splurge\" على عشاء جميل.",
-  "de": "Ich habe bei einem schönen Abendessen \"splurge\" gemacht."
+  "de": "Ich habe bei einem schönen Abendessen \"splurge\" gemacht.",
+  "es": "Me di un \"splurge\" con una buena cena."
  },
  "splurge|hook": {
   "ar": "عشاء فاخر. مرة واحدة فقط! splurge",
@@ -4197,370 +4705,524 @@
  },
  "spoiler|ex": {
   "ar": "من فضلك لا \"spoiler\"! لم أنتهِ منه بعد.",
-  "de": "Keine spoiler, bitte! Ich habe es noch nicht beendet."
+  "de": "Keine spoiler, bitte! Ich habe es noch nicht beendet.",
+  "es": "¡No spoiler, por favor! No lo he terminado.",
+  "fr": "Pas de « spoiler », s’il vous plaît ! Je ne l’ai pas encore fini."
  },
  "spoiler|hook": {
-  "ar": "spoiler: هي أخبرتني بالنهاية!"
+  "ar": "spoiler: هي أخبرتني بالنهاية!",
+  "de": "Sie hat mir das Ende gesagt, das ist ein \"spoiler\".",
+  "es": "¡Me contó el final! \"spoiler\""
  },
  "squad|ex": {
   "ar": "فريقي \"squad\" ذاهب للعب البولينج.",
-  "de": "Meine \"squad\" geht bowlen."
+  "de": "Meine \"squad\" geht bowlen.",
+  "es": "Mi \"squad\" va a jugar bolos."
  },
  "squad|hook": {
   "ar": "من سيأتي للعب البولينج معك؟ \"squad\"",
-  "de": "Wer kommt mit dir bowlen? \"squad\""
+  "de": "Wer kommt mit dir bowlen? \"squad\"",
+  "es": "¿Quién viene a jugar bolos con tu \"squad\"?"
  },
  "stan|ex": {
   "ar": "أنا حقًا stan هذه الفرقة.",
-  "de": "Ich stan diese Band total."
+  "de": "Ich stan diese Band total.",
+  "es": "Yo \"stan\" totalmente a esta banda.",
+  "fr": "Je suis totalement « stan » de ce groupe."
  },
  "stan|hook": {
-  "de": "Ich liebe diese Band so sehr! – ich \"stan\" sie."
+  "ar": "أنا أحب هذه الفرقة كثيراً! \"stan\"",
+  "de": "Ich liebe diese Band so sehr! – ich \"stan\" sie.",
+  "es": "¡Me encanta esta banda tanto! stan."
  },
  "stellar|ex": {
   "ar": "قمت بعمل \"stellar\" اليوم.",
-  "de": "Du hast heute einen \"stellar\" Job gemacht."
+  "de": "Du hast heute einen \"stellar\" Job gemacht.",
+  "es": "Hiciste un trabajo stellar hoy.",
+  "fr": "Tu as fait un travail « stellar » aujourd'hui."
  },
  "stellar|hook": {
   "ar": "تقريرك حصل على علامات ممتازة، stellar!",
-  "de": "Dein Bericht ist echt stellar!"
+  "de": "Dein Bericht ist echt stellar!",
+  "es": "¡Tu informe está stellar!"
  },
  "stoked|ex": {
   "ar": "أنا \"stoked\" بشأن الرحلة!",
-  "de": "Ich bin \"stoked\" wegen der Reise!"
+  "de": "Ich bin \"stoked\" wegen der Reise!",
+  "es": "Estoy \"stoked\" por el viaje!"
  },
  "stoked|hook": {
   "ar": "رحلة برية مع أصدقائي غدًا! \"stoked\"",
-  "de": "Roadtrip mit meinen Freunden morgen! (\"stoked\")"
+  "de": "Roadtrip mit meinen Freunden morgen! (\"stoked\")",
+  "es": "¡Viaje por carretera con mis amigos mañana! \"stoked\""
  },
  "subtweet|ex": {
   "ar": "هذه \"subtweet\" عنّا.",
-  "de": "Das ist ein \"subtweet\" über uns."
+  "de": "Das ist ein \"subtweet\" über uns.",
+  "es": "Eso es un \"subtweet\" sobre nosotros.",
+  "fr": "C'est un \"subtweet\" à notre sujet."
  },
  "subtweet|hook": {
   "ar": "هل تلك المشاركة subtweet عني؟",
-  "de": "Ist das ein \"subtweet\" über mich?"
+  "de": "Ist das ein \"subtweet\" über mich?",
+  "es": "¿Ese post es sobre mí? \"subtweet\""
  },
  "sus|ex": {
   "ar": "كنت قريبًا من الكوكيز. شيء من sus.",
-  "de": "Du warst in der Nähe der Kekse. Irgendwie „sus“."
+  "de": "Du warst in der Nähe der Kekse. Irgendwie „sus“.",
+  "es": "Estuviste cerca de las galletas. Un poco 'sus'."
  },
  "sus|hook": {
-  "ar": "كنت قريبًا من الكوكيز، sus!"
+  "ar": "كنت قريبًا من الكوكيز، sus!",
+  "de": "Du warst bei den Keksen, das ist \"sus\".",
+  "es": "¡Estuviste cerca de las galletas! sus."
  },
  "sweating buckets|ex": {
   "ar": "أنا \"sweating buckets\" بعد ذلك الجري.",
-  "de": "Ich schwitze \"sweating buckets\" nach dem Lauf."
+  "de": "Ich schwitze \"sweating buckets\" nach dem Lauf.",
+  "es": "Estoy \"sweating buckets\" después de esa carrera.",
+  "fr": "Je suis « sweating buckets » après cette course."
  },
  "sweating buckets|hook": {
   "ar": "ركضت. الآن أنا \"sweating buckets\"!",
-  "de": "Ich bin gerannt. Jetzt bin ich völlig durchnässt!"
+  "de": "Ich bin gerannt. Jetzt bin ich völlig durchnässt!",
+  "es": "Corrí. ¡Ahora estoy \"sweating buckets\"!"
  },
  "sweet|ex": {
   "ar": "Sweet! حصلنا على مقاعد في الصف الأمامي!",
-  "de": "\"Sweet\"! Wir haben Plätze in der ersten Reihe!"
+  "de": "\"Sweet\"! Wir haben Plätze in der ersten Reihe!",
+  "es": "¡Sweet! ¡Conseguimos asientos en primera fila!"
  },
  "sweet|hook": {
-  "ar": "حصلنا على مقاعد الصف الأمامي! \"sweet\""
+  "ar": "حصلنا على مقاعد الصف الأمامي! \"sweet\"",
+  "de": "Wir haben Plätze in der ersten Reihe! Das ist \"sweet\".",
+  "es": "¡Sweet, conseguimos asientos en primera fila!"
  },
  "swing by|ex": {
   "ar": "سأمر swing by بعد المدرسة.",
-  "de": "Ich „swing by“ nach der Schule."
+  "de": "Ich „swing by“ nach der Schule.",
+  "es": "Voy a swing by después de la escuela."
  },
  "swing by|hook": {
   "ar": "ممكن swing by لاحقًا؟",
-  "de": "Kannst du später swing by vorbeischauen?"
+  "de": "Kannst du später swing by vorbeischauen?",
+  "es": "¿Puedes swing by más tarde?"
  },
  "tacky|ex": {
   "ar": "تبدو تلك اللافتة قليلاً tacky",
-  "de": "Dieses Schild sieht ein bisschen \"tacky\" aus."
+  "de": "Dieses Schild sieht ein bisschen \"tacky\" aus.",
+  "es": "Ese letrero se ve un poco tacky.",
+  "fr": "Ce panneau a l’air un peu « tacky »."
  },
  "tacky|hook": {
   "ar": "ارتدت أقراطًا لامعة. لماذا؟",
-  "de": "Sie trug blinkende Ohrringe. Warum? Das ist echt tacky."
+  "de": "Sie trug blinkende Ohrringe. Warum? Das ist echt tacky.",
+  "es": "Llevaba pendientes llamativos. ¿Por qué? tacky.",
+  "fr": "« tacky » : elle portait des boucles d’oreilles clignotantes. Pourquoi ?"
  },
  "tag along|ex": {
   "ar": "هل يمكنني “tag along” إلى الفيلم؟",
-  "de": "Kann ich 'tag along' zum Film gehen?"
+  "de": "Kann ich 'tag along' zum Film gehen?",
+  "es": "¿Puedo \"tag along\" a la película?",
+  "fr": "Je peux « tag along » au cinéma ?"
  },
  "tag along|hook": {
-  "ar": "هل يمكنني “tag along” معك؟"
+  "ar": "هل يمكنني “tag along” معك؟",
+  "de": "Kann ich \"tag along\" mitkommen?",
+  "es": "¿Puedo ir contigo? \"Tag along\"."
  },
  "take it easy|ex": {
-  "ar": "Take it easy في عطلة نهاية الأسبوع"
+  "ar": "Take it easy في عطلة نهاية الأسبوع",
+  "es": "\"take it easy\" este fin de semana."
  },
  "take it easy|hook": {
   "ar": "أسبوع طويل. هل لديك أي خطط لعطلة نهاية الأسبوع؟ تذكر أن take it easy",
-  "de": "Lange Woche. Hast du am Wochenende etwas vor? (\"take it easy\")"
+  "de": "Lange Woche. Hast du am Wochenende etwas vor? (\"take it easy\")",
+  "es": "Semana larga. ¿Algún plan para el fin de semana? \"take it easy\"."
  },
  "take the l|ex": {
   "ar": "لقد خسرت، لذا فقط “take the L”.",
-  "de": "Du hast verloren, also nimm einfach 'take the L'."
+  "de": "Du hast verloren, also nimm einfach 'take the L'.",
+  "es": "Perdiste, así que solo \"take the L\".",
+  "fr": "Tu as perdu, alors « take the L »."
  },
  "take the l|hook": {
   "ar": "لقد خسرت. حان الوقت لتقبل “take the L”؟",
-  "de": "Ich habe verloren. Zeit, 'take the L' zu akzeptieren?"
+  "de": "Ich habe verloren. Zeit, 'take the L' zu akzeptieren?",
+  "es": "Perdí. ¿Hora de aceptar? \"Take the L\".",
+  "fr": "J'ai perdu. Il faut « take the L » ?"
  },
  "teacher's pet|ex": {
   "ar": "سام هو \"teacher's pet\".",
-  "de": "Sam ist \"teacher's pet\"."
+  "de": "Sam ist \"teacher's pet\".",
+  "es": "Sam es \"teacher's pet\".",
+  "fr": "Sam est le \"teacher's pet\"."
  },
  "teacher's pet|hook": {
   "ar": "هي دائمًا تحصل على نجمة الذهب، teacher's pet!",
-  "de": "Sie bekommt immer den Goldstern – das ist \"teacher's pet\"!"
+  "de": "Sie bekommt immer den Goldstern – das ist \"teacher's pet\"!",
+  "es": "¡Siempre saca la estrella de oro! \"teacher's pet\""
  },
  "that slaps|ex": {
   "ar": "ارفع الصوت! هذه الأغنية الجديدة “that slaps” حقاً.",
-  "de": "Dreh die Lautstärke auf! Dieser neue Song ist that slaps."
+  "de": "Dreh die Lautstärke auf! Dieser neue Song ist that slaps.",
+  "es": "¡Sube el volumen! Esta canción nueva realmente that slaps.",
+  "fr": "Monte le son ! Cette nouvelle chanson « that slaps »."
  },
  "that slaps|hook": {
   "ar": "that slaps: شغّل هذه الأغنية الجديدة!",
-  "de": "Dreh den neuen Song auf – das ist that slaps."
+  "de": "Dreh den neuen Song auf – das ist that slaps.",
+  "es": "¡Sube el volumen de esta canción nueva!"
  },
  "that's a riot|ex": {
   "ar": "ذلك الفيديو هو \"that's a riot\"!",
-  "de": "Dieses Video ist \"that's a riot\"!"
+  "de": "Dieses Video ist \"that's a riot\"!",
+  "es": "¡Ese video es \"that's a riot\"!"
  },
  "that's a riot|hook": {
   "ar": "شاهد هذا المقطع المضحك! \"that's a riot\"",
-  "de": "Schau dir diesen lustigen Clip an! (\"that's a riot\")"
+  "de": "Schau dir diesen lustigen Clip an! (\"that's a riot\")",
+  "es": "¡Mira este clip, that's a riot!"
  },
  "that's cap|ex": {
   "ar": "عشرون ميلاً؟ \"that's cap\".",
-  "de": "Zwanzig Meilen? that's cap."
+  "de": "Zwanzig Meilen? that's cap.",
+  "es": "¿Veinte millas? That's cap.",
+  "fr": "Vingt miles ? 'that's cap'."
  },
  "that's cap|hook": {
-  "ar": "ركضت عشرين ميلاً! \"that's cap\"."
+  "ar": "ركضت عشرين ميلاً! \"that's cap\".",
+  "de": "Ich bin zwanzig Meilen gelaufen – das ist 'that's cap'.",
+  "es": "¡Corrí veinte millas!"
  },
  "the real deal|ex": {
   "ar": "هذا المتجر هو \"the real deal\".",
-  "de": "Dieser Laden ist \"the real deal\"."
+  "de": "Dieser Laden ist \"the real deal\".",
+  "es": "Esta tienda es the real deal.",
+  "fr": "Ce magasin est « the real deal »."
  },
  "the real deal|hook": {
   "ar": "هل هذا المتجر هو the real deal فعلاً؟",
-  "de": "Ist dieser Laden wirklich \"the real deal\"?"
+  "de": "Ist dieser Laden wirklich \"the real deal\"?",
+  "es": "¿Esta tienda es realmente buena? the real deal.",
+  "fr": "Ce magasin est‑il vraiment « the real deal » ?"
  },
  "third wheel|ex": {
   "ar": "شعرت أنني \"third wheel\".",
-  "de": "Ich fühlte mich wie ein \"third wheel\"."
+  "de": "Ich fühlte mich wie ein \"third wheel\".",
+  "es": "Me sentí como \"third wheel\"."
  },
  "third wheel|hook": {
-  "ar": "صديقان يخرجان معًا. وأنا third wheel!"
+  "ar": "صديقان يخرجان معًا. وأنا third wheel!",
+  "de": "Zwei Freunde gehen aus, und ich bin das \"third wheel\"!",
+  "es": "Dos amigos están saliendo. Yo soy \"third wheel\"."
  },
  "thrifting|ex": {
   "ar": "نحن \"thrifting\" للسترات هذا الأسبوع.",
-  "de": "Wir gehen dieses Wochenende 'thrifting' für Jacken."
+  "de": "Wir gehen dieses Wochenende 'thrifting' für Jacken.",
+  "fr": "On fait du \"thrifting\" pour des vestes ce week‑end."
  },
  "thrifting|hook": {
   "ar": "سترات بخمسة دولارات لكل واحدة! \"thrifting\"",
-  "de": "Jacken für fünf Dollar pro Stück! \"thrifting\"."
+  "de": "Jacken für fünf Dollar pro Stück! \"thrifting\".",
+  "es": "¡Chaquetas a cinco dólares cada una! (thrifting)"
  },
  "throw shade|ex": {
   "ar": "هي throw shade على قبعتي الجديدة"
  },
  "throw shade|hook": {
-  "ar": "قبعة لطيفة… لطفل؟"
+  "ar": "قبعة لطيفة… لطفل؟",
+  "de": "Throw shade – süßer Hut… für ein Kind?",
+  "es": "¿Sombrero lindo… para un niño? throw shade.",
+  "fr": "« throw shade » : chapeau mignon… pour un enfant ?"
  },
  "ticked off|ex": {
   "ar": "أنا \"ticked off\" من التأخير.",
-  "de": "Ich bin 'ticked off' wegen der Verspätung."
+  "de": "Ich bin 'ticked off' wegen der Verspätung.",
+  "es": "Estoy \"ticked off\" por el retraso."
  },
  "ticked off|hook": {
   "ar": "رحلتي تأخرت مرة أخرى. \"ticked off\"!",
-  "de": "Mein Flug hat sich wieder verspätet. Ich bin 'ticked off'."
+  "de": "Mein Flug hat sich wieder verspätet. Ich bin 'ticked off'.",
+  "es": "¡Mi vuelo se retrasó otra vez. Ugh! \"ticked off\""
  },
  "tight on cash|ex": {
   "ar": "أنا \"tight on cash\" هذا الشهر.",
-  "de": "Ich bin diesen Monat 'tight on cash'."
+  "de": "Ich bin diesen Monat 'tight on cash'.",
+  "es": "Estoy tight on cash este mes.",
+  "fr": "Je suis \"tight on cash\" ce mois-ci."
  },
  "tight on cash|hook": {
-  "ar": "هل يمكننا تخطي المطعم؟ \"tight on cash\"."
+  "ar": "هل يمكننا تخطي المطعم؟ \"tight on cash\".",
+  "de": "Können wir das Restaurant auslassen? \"tight on cash\"",
+  "es": "¿Podemos saltarnos el restaurante?"
  },
  "to be honest|ex": {
   "ar": "to be honest، أحببت الأول.",
-  "de": "„To be honest“, ich mochte das erste."
+  "de": "„To be honest“, ich mochte das erste.",
+  "es": "To be honest, me gustó el primero."
  },
  "to be honest|hook": {
   "ar": "أيّهما تفضّلت؟ to be honest",
-  "de": "To be honest, welches hat dir besser gefallen?"
+  "de": "To be honest, welches hat dir besser gefallen?",
+  "es": "¿Cuál prefieres? to be honest."
  },
  "too funny|ex": {
   "ar": "فيديو الجراء \"too funny\".",
-  "de": "Das Welpen-Video ist \"too funny\"."
+  "de": "Das Welpen-Video ist \"too funny\".",
+  "es": "El video del cachorro es \"too funny\"."
  },
  "too funny|hook": {
   "ar": "شاهد هذا الفيديو للجراء! \"too funny\"",
-  "de": "Schau dir dieses Welpen-Video an! (\"too funny\")"
+  "de": "Schau dir dieses Welpen-Video an! (\"too funny\")",
+  "es": "¡Mira este video de cachorros, too funny!"
  },
  "top-notch|ex": {
   "ar": "الخدمة هنا \"top-notch\".",
-  "de": "Der Service hier ist „top-notch“."
+  "de": "Der Service hier ist „top-notch“.",
+  "es": "El servicio aquí es \"top-notch\".",
+  "fr": "Le service ici est « top-notch »."
  },
  "top-notch|hook": {
   "ar": "top-notch: أرقى خدمة تلقيتها على الإطلاق!",
-  "de": "Bester Service, den ich je hatte – top-notch!"
+  "de": "Bester Service, den ich je hatte – top-notch!",
+  "es": "¡El mejor servicio que he tenido! \"top-notch\"."
  },
  "totally|ex": {
-  "ar": "كانت تلك البيتزا \"totally\" تستحق ذلك."
+  "ar": "كانت تلك البيتزا \"totally\" تستحق ذلك.",
+  "de": "Die Pizza war \"totally\" es wert.",
+  "es": "Esa pizza valió la pena 'totally'.",
+  "fr": "Cette pizza valait \"totally\" le coup."
  },
  "totally|hook": {
-  "ar": "هل كانت البيتزا تستحق ذلك؟ totally"
+  "ar": "هل كانت البيتزا تستحق ذلك؟ totally",
+  "es": "¿La pizza valió la pena? totally."
  },
  "touch base|ex": {
   "ar": "دعونا touch base يوم الاثنين بخصوص الخطة",
-  "de": "Lass uns am Montag bezüglich des Plans touch base."
+  "de": "Lass uns am Montag bezüglich des Plans touch base.",
+  "es": "Vamos a \"touch base\" el lunes sobre el plan."
  },
  "touch base|hook": {
   "ar": "لم نتحدث منذ أسابيع!",
-  "de": "Wir haben wochenlang nicht gesprochen – lass uns touch base."
+  "de": "Wir haben wochenlang nicht gesprochen – lass uns touch base.",
+  "es": "¡No hemos hablado en semanas!",
+  "fr": "« touch base » : ça fait des semaines qu’on ne s’est pas parlé !"
  },
  "touch grass|ex": {
   "ar": "\"Touch grass\"، الجو مشمس في الخارج.",
-  "de": "\"Touch grass\", es ist sonnig draußen."
+  "de": "\"Touch grass\", es ist sonnig draußen.",
+  "es": "\"Touch grass\", está soleado.",
+  "fr": "\"touch grass\", il fait soleil dehors."
  },
  "touch grass|hook": {
   "ar": "ثمانية ساعات على الإنترنت. وقت للراحة؟",
-  "de": "Acht Stunden online. Zeit für eine Pause?"
+  "de": "Acht Stunden online. Zeit für eine Pause?",
+  "es": "Ocho horas en línea. ¿Hora de \"touch grass\"?",
+  "fr": "Huit heures en ligne. Une pause ?"
  },
  "toxic|ex": {
   "ar": "تلك مجموعة الدردشة تبدو toxic.",
-  "de": "Dieser Gruppenchat fühlt sich toxic an."
+  "de": "Dieser Gruppenchat fühlt sich toxic an.",
+  "es": "Ese chat grupal se siente \"toxic\".",
+  "fr": "Ce groupe de discussion est toxic."
  },
  "toxic|hook": {
-  "ar": "لماذا تشعر تلك الدردشة بالسوء؟ toxic"
+  "ar": "لماذا تشعر تلك الدردشة بالسوء؟ toxic",
+  "de": "Warum fühlt sich dieser Chat so toxic an?",
+  "es": "¿Por qué ese chat se siente tan horrible? \"toxic\"",
+  "fr": "Pourquoi ce chat semble‑t‑il si désagréable ?"
+ },
+ "troll|ex": {
+  "es": "Ignóralo, solo está \"troll\"."
  },
  "troll|hook": {
   "ar": "إنه يعلق فقط لإزعاج الآخرين. \"troll\"!",
-  "de": "Er kommentiert nur, um zu nerven. \"troll\"."
+  "de": "Er kommentiert nur, um zu nerven. \"troll\".",
+  "es": "Él comenta solo para molestar. \"troll\"."
  },
  "tryhard|ex": {
   "ar": "لا تكن tryhard، فقط استرخِ.",
-  "de": "Sei kein tryhard, entspann dich einfach."
+  "de": "Sei kein tryhard, entspann dich einfach.",
+  "es": "No seas un \"tryhard\", solo relájate.",
+  "fr": "Ne sois pas un tryhard, détends‑toi."
  },
  "tryhard|hook": {
   "ar": "تدرّب على وضعه الرائع! tryhard",
-  "de": "Er übte seine coole Pose!"
+  "de": "Er übte seine coole Pose!",
+  "es": "¡Él practicó su pose genial! \"tryhard\"",
+  "fr": "Il a pratiqué sa pose cool !"
  },
  "under the weather|ex": {
   "ar": "أنا أشعر بـ under the weather قليلًا.",
-  "de": "Ich bin ein bisschen \"under the weather\"."
+  "de": "Ich bin ein bisschen \"under the weather\".",
+  "es": "\"I'm a bit under the weather\", estoy un poco enfermo.",
+  "fr": "Je suis un peu \"under the weather\"."
  },
  "under the weather|hook": {
   "ar": "لماذا أشعر بتعب اليوم؟ \"under the weather\"",
-  "de": "Warum fühle ich mich heute komisch? \"under the weather\"."
+  "de": "Warum fühle ich mich heute komisch? \"under the weather\".",
+  "es": "¿Por qué me siento \"under the weather\" hoy?",
+  "fr": "Pourquoi je me sens bizarre aujourd'hui ? \"under the weather\"."
  },
  "underrated|ex": {
   "ar": "هذا البرنامج \"underrated\" جدًا.",
-  "de": "Diese Serie ist total \"underrated\"."
+  "de": "Diese Serie ist total \"underrated\".",
+  "es": "Ese programa está tan \"underrated\"."
  },
  "underrated|hook": {
   "ar": "لماذا لا أحد يشاهد هذا البرنامج؟ إنه underrated.",
-  "de": "Warum schaut niemand diese Serie? – sie ist \"underrated\"."
+  "de": "Warum schaut niemand diese Serie? – sie ist \"underrated\".",
+  "es": "¿Por qué nadie ve este programa? \"underrated\""
  },
  "understood the assignment|ex": {
-  "ar": "هي understood the assignment."
+  "ar": "هي understood the assignment.",
+  "es": "Ella \"understood the assignment\".",
+  "fr": "Elle a « understood the assignment »."
  },
  "understood the assignment|hook": {
-  "ar": "حفلة قراصنة؟ زي كامل! هذا حقًا understood the assignment."
+  "ar": "حفلة قراصنة؟ زي كامل! هذا حقًا understood the assignment.",
+  "es": "¿Fiesta pirata? ¡Disfraz completo! understood the assignment.",
+  "fr": "Fête de pirates ? Costumes complets ! Ça « understood the assignment »."
  },
  "unfollow|ex": {
   "ar": "كان عليّ أن unfollowه.",
-  "de": "Ich musste ihn \"unfollow\"."
+  "de": "Ich musste ihn \"unfollow\".",
+  "es": "Tuve que unfollow a él."
  },
  "unfollow|hook": {
   "ar": "كل ما ينشره هو الشكاوى! \"unfollow\"",
-  "de": "Alles, was er postet, sind Beschwerden! \"unfollow\""
+  "de": "Alles, was er postet, sind Beschwerden! \"unfollow\"",
+  "es": "Todo lo que publica son quejas, deberías unfollow."
  },
  "unhinged|ex": {
   "ar": "قطتي \"unhinged\" في منتصف الليل.",
-  "de": "Meine Katze ist um Mitternacht 'unhinged'."
+  "de": "Meine Katze ist um Mitternacht 'unhinged'.",
+  "es": "Mi gato está \"unhinged\" a medianoche."
  },
  "unhinged|hook": {
   "ar": "قطتي تنطلق في منتصف الليل! \"unhinged\"",
-  "de": "Meine Katze sprintet um Mitternacht! (\"unhinged\")"
+  "de": "Meine Katze sprintet um Mitternacht! (\"unhinged\")",
+  "es": "¡Mi gato corre a toda velocidad a medianoche! \"unhinged\""
  },
  "unpopular opinion|ex": {
-  "ar": "“unpopular opinion”: أيام الاثنين جيدة."
+  "ar": "“unpopular opinion”: أيام الاثنين جيدة.",
+  "de": "Unpopular opinion: Montag ist okay.",
+  "es": "\"Unpopular opinion\": los lunes están bien.",
+  "fr": "Unpopular opinion : les lundis, c'est bien."
  },
  "unpopular opinion|hook": {
-  "ar": "unpopular opinion: أنت تكره أيام الاثنين أيضاً؟"
+  "ar": "unpopular opinion: أنت تكره أيام الاثنين أيضاً؟",
+  "de": "Unpopular opinion – du hasst Montag auch?",
+  "es": "¿También odias los lunes? \"Unpopular opinion\"."
  },
  "up in the air|ex": {
   "ar": "رحلتنا لا تزال \"up in the air\".",
-  "de": "Unsere Reise ist noch „up in the air“."
+  "de": "Unsere Reise ist noch „up in the air“.",
+  "es": "Nuestro viaje todavía está \"up in the air\".",
+  "fr": "Notre voyage est toujours « up in the air »."
  },
  "up in the air|hook": {
   "ar": "up in the air: هل رحلتنا ستتم؟",
-  "de": "Ist unsere Reise noch up in the air?"
+  "de": "Ist unsere Reise noch up in the air?",
+  "es": "¿Nuestro viaje va a suceder? \"up in the air\".",
+  "fr": "Notre voyage est‑il encore « up in the air » ?"
  },
  "vibe check|ex": {
   "ar": "فحص سريع \"vibe check\": هل هذه الموسيقى مناسبة؟",
-  "de": "Kurzer \"vibe check\": Ist diese Musik okay?"
+  "de": "Kurzer \"vibe check\": Ist diese Musik okay?",
+  "es": "Rápido \"vibe check\": ¿está bien esta música?"
  },
  "vibe check|hook": {
   "ar": "\"vibe check\" هل هذه الموسيقى مناسبة؟",
-  "de": "Vibe check: Ist diese Musik okay?"
+  "de": "Vibe check: Ist diese Musik okay?",
+  "es": "¿Esta música está bien? \"vibe check\"."
  },
  "vibe|ex": {
   "ar": "أنا أحب \"vibe\" في هذا المقهى الصغير.",
-  "de": "Ich liebe die 'vibe' in diesem kleinen Café."
+  "de": "Ich liebe die 'vibe' in diesem kleinen Café.",
+  "es": "Me encanta el \"vibe\" de este pequeño café."
  },
  "vibe|hook": {
   "ar": "هذا المكان يشعر بالدفء! \"vibe\"",
-  "de": "Dieser Ort hat eine gemütliche 'vibe'!"
+  "de": "Dieser Ort hat eine gemütliche 'vibe'!",
+  "es": "¡Este lugar se siente acogedor! \"vibe\""
  },
  "vibing|ex": {
-  "ar": "نحن فقط \"vibing\" مع الموسيقى اليوم."
+  "ar": "نحن فقط \"vibing\" مع الموسيقى اليوم.",
+  "de": "Wir sind heute einfach \"vibing\" zur Musik.",
+  "es": "Solo estamos \"vibing\" con música hoy."
  },
  "vibing|hook": {
-  "ar": "الموسيقى شغّالة، لا خطط، \"vibing\"!"
+  "ar": "الموسيقى شغّالة، لا خطط، \"vibing\"!",
+  "de": "Musik an, keine Pläne, ich bin einfach \"vibing\"!",
+  "es": "Música puesta, sin planes, feliz."
  },
  "wait, what|ex": {
   "ar": "\"wait, what\"؟ الحفلة غداً؟",
-  "de": "'wait, what'? Die Party ist morgen?"
+  "de": "'wait, what'? Die Party ist morgen?",
+  "es": "\"Wait, what\"? ¿La fiesta es mañana?"
  },
  "wait, what|hook": {
   "ar": "الحفلة انتقلت إلى الغد! \"wait, what\"",
-  "de": "Die Party wurde auf morgen verschoben! 'wait, what'?"
+  "de": "Die Party wurde auf morgen verschoben! 'wait, what'?",
+  "es": "¡La fiesta se ha movido a mañana! \"wait, what\""
  },
  "win-win|ex": {
   "ar": "إنه \"win-win\" لكلا منا.",
-  "de": "Das ist ein \"win-win\" für uns beide."
+  "de": "Das ist ein \"win-win\" für uns beide.",
+  "es": "Es un \"win-win\" para ambos.",
+  "fr": "C'est \"win-win\" pour nous deux."
  },
  "win-win|hook": {
   "ar": "\"win-win\" كلانا سَنَحصل على الكعك!",
-  "de": "Das ist ein echter win-win, wir beide bekommen Kuchen!"
+  "de": "Das ist ein echter win-win, wir beide bekommen Kuchen!",
+  "es": "¡Win-win, los dos conseguimos pastel!",
+  "fr": "Nous deux, on a du gâteau ! \"win-win\""
  },
  "wiped out|ex": {
   "ar": "أنا \"wiped out\" الليلة.",
-  "de": "Ich bin heute Abend \"wiped out\"."
+  "de": "Ich bin heute Abend \"wiped out\".",
+  "es": "Estoy wiped out esta noche.",
+  "fr": "Je suis \"wiped out\" ce soir."
  },
  "wiped out|hook": {
   "ar": "ليلة فيلم؟ \"wiped out\"!",
-  "de": "Filmabend? Ich bin total wiped out!"
+  "de": "Filmabend? Ich bin total wiped out!",
+  "es": "¿Noche de película? Estoy wiped out.",
+  "fr": "Soirée film ? Trop \"wiped out\" !"
  },
  "works for me|ex": {
   "ar": "السابعة \"works for me\".",
-  "de": "Sieben Uhr works for me."
+  "de": "Sieben Uhr works for me.",
+  "es": "Las siete, \"works for me\".",
+  "fr": "Sept heures works for me."
  },
  "works for me|hook": {
   "ar": "السابعة، هل يناسبك؟",
-  "de": "Sieben Uhr, passt das?"
+  "de": "Sieben Uhr, passt das?",
+  "es": "¿Siete en punto, te viene bien?"
  },
  "worth it|ex": {
   "ar": "طابور طويل، لكنه \"worth it\".",
-  "de": "Lange Schlange, aber \"worth it\"."
+  "de": "Lange Schlange, aber \"worth it\".",
+  "es": "Larga fila, pero worth it."
  },
  "worth it|hook": {
   "ar": "ساعتان في الصف، still worth it؟",
-  "de": "Zwei Stunden Schlange stehen. Noch \"worth it\"?"
+  "de": "Zwei Stunden Schlange stehen. Noch \"worth it\"?",
+  "es": "Dos horas en fila. ¿Vale la pena? worth it."
  },
  "wrap up|ex": {
   "ar": "هيا \"wrap up\" ثم نذهب إلى المنزل.",
-  "de": "Lass uns \"wrap up\" und nach Hause gehen."
+  "de": "Lass uns \"wrap up\" und nach Hause gehen.",
+  "es": "Vamos a \"wrap up\" y a ir a casa.",
+  "fr": "On « wrap up » et on rentre à la maison."
  },
  "wrap up|hook": {
-  "ar": "الوقت متأخر. هل انتهينا، wrap up?"
+  "ar": "الوقت متأخر. هل انتهينا، wrap up?",
+  "de": "Wrap up – es ist spät. Sind wir fertig?",
+  "fr": "Il est tard. On a fini, on peut « wrap up » ?"
  },
  "yeet|ex": {
   "ar": "قمت بـ \"yeet\" ورقتي في السلة.",
@@ -4568,28 +5230,38 @@
  },
  "yeet|hook": {
   "ar": "ارمِها في السلة! \"yeet\"",
-  "de": "Wirf es in den Mülleimer! 'yeet'"
+  "de": "Wirf es in den Mülleimer! 'yeet'",
+  "es": "¡Yeet, échalo al cubo!"
  },
  "you bet|ex": {
   "ar": "هل يمكنك مساعدتي؟ \"You bet!\"",
-  "de": "Kannst du mir helfen? \"You bet!\""
+  "de": "Kannst du mir helfen? \"You bet!\"",
+  "es": "¿Puedes ayudarme? \"you bet\"!"
  },
  "you bet|hook": {
-  "ar": "you bet: هل يمكنك مساعدتي في النقل؟"
+  "ar": "you bet: هل يمكنك مساعدتي في النقل؟",
+  "es": "¿Puedes ayudarme a mudarme? you bet."
  },
  "you've got this|ex": {
   "ar": "تنفس عميق، \"you've got this\"!",
-  "de": "Tief durchatmen, \"you've got this\"!"
+  "de": "Tief durchatmen, \"you've got this\"!",
+  "es": "¡Respira hondo, \"you've got this\"!"
  },
  "you've got this|hook": {
-  "ar": "اختبار كبير. أنا خائف! \"you've got this\""
+  "ar": "اختبار كبير. أنا خائف! \"you've got this\"",
+  "de": "Große Prüfung. Ich habe Angst! Du schaffst das, you've got this.",
+  "es": "Gran examen. Tengo miedo, pero you've got this."
  },
  "zonked|ex": {
   "ar": "\"I'm zonked\"، لذا سأتوجه إلى السرير.",
-  "de": "Ich bin zonked, also gehe ich ins Bett."
+  "de": "Ich bin zonked, also gehe ich ins Bett.",
+  "es": "Estoy \"zonked\", así que me voy a la cama.",
+  "fr": "I'm zonked, alors je vais me coucher."
  },
  "zonked|hook": {
   "ar": "أخيرًا وصلت إلى المنزل. السرير الآن!",
-  "de": "Endlich zu Hause. Jetzt ins Bett!"
+  "de": "Endlich zu Hause. Jetzt ins Bett!",
+  "es": "Ya en casa. ¡A la cama, ahora!",
+  "fr": "Enfin à la maison. Au lit, tout de suite !"
  }
 }
