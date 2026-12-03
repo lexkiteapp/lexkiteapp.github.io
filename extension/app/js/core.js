@@ -74,6 +74,7 @@
     },
     async set(key, value) {
       if (hasChrome) return chrome.storage.local.set({ [key]: value });
+      if (key === 'cards') try { localStorage.setItem(PREFIX + 'nc', '' + Object.keys(value || {}).length); } catch (e) { /* route-skel.mjs */ }
       if (isBig(key)) { try { await idbDo('readwrite', st => st.put(value, PREFIX + key)); localStorage.removeItem(PREFIX + key); return; } catch (e) { /* không có IndexedDB → localStorage */ } }
       try { localStorage.setItem(PREFIX + key, JSON.stringify(value)); }
       catch (e) {
@@ -467,6 +468,39 @@
     return { get, of, need, shard: sh };
   })();
 
+  // ---------- Chuỗi ngày học: lõi thuần dùng chung (app.js streak/applyFreeze/reward; kiểm thử scripts/test/streak-tz.mjs) ----------
+  // Khóa ngày LUÔN là ngày ĐỊA PHƯƠNG của máy (todayKey) – không toISOString/UTC – nên qua nửa đêm ở UTC+8 / UTC-5 / UTC+14 không lệch, không đếm đôi.
+  const Streak = {
+    /** Tập ngày tính chuỗi: stats.days > 0 ∪ game.days[].xp > 0 ∪ game.frozen */
+    active(stats, game) {
+      const set = new Set(), sd = (stats && stats.days) || {}, gm = game || {};
+      for (const k of Object.keys(sd)) if (sd[k] > 0) set.add(k);
+      for (const [k, v] of Object.entries(gm.days || {})) if (v && v.xp > 0) set.add(k);
+      Object.keys(gm.frozen || {}).forEach(k => set.add(k));
+      return set;
+    },
+    /** Chuỗi liền tới hôm nay (hôm nay chưa học vẫn giữ chuỗi từ hôm qua) */
+    count(days, now) {
+      const d = new Date(now == null ? Date.now() : now); let n = 0;
+      if (!days.has(todayKey(d))) d.setDate(d.getDate() - 1);
+      while (days.has(todayKey(d))) { n++; d.setDate(d.getDate() - 1); }
+      return n;
+    },
+    /** Ngày cần tự đóng băng (lỡ đúng hôm qua, hôm kia có học, còn lượt) → khóa ngày, không thì '' */
+    freezeDay(game, days, now) {
+      if (!((game && game.freezes) > 0)) return '';
+      const d = new Date(now == null ? Date.now() : now); d.setDate(d.getDate() - 1);
+      const y = todayKey(d); d.setDate(d.getDate() - 1);
+      return !days.has(y) && days.has(todayKey(d)) ? y : '';
+    },
+    /** Đến mốc 7/14/21… → +1 lượt (≤ 2). Đã tặng cho mốc này của CHUỖI NÀY ⇔ freezeOn = hôm nay (mốc n của một chuỗi rơi đúng 1 ngày).
+     *  Trước đây so freezeAt === n → chuỗi MỚI chạm lại 7 ngày (sau khi đứt) không bao giờ được tặng nữa. */
+    grantDue(game, st, now) {
+      const gm = game || {};
+      return !!st && !(st % 7) && (gm.freezes || 0) < 2 && gm.freezeOn !== todayKey(new Date(now == null ? Date.now() : now));
+    },
+  };
+
   g.ColX = ColX;
-  g.Core = { keyOf, tlKey, cardKey, Golden, Store, SRS, Cards, Stats, DEFAULT_SETTINGS, todayKey, startOfToday, endOfToday, daysTo, DAY, ensurePersist };
+  g.Core = { keyOf, tlKey, cardKey, Golden, Store, SRS, Cards, Stats, DEFAULT_SETTINGS, todayKey, startOfToday, endOfToday, daysTo, DAY, ensurePersist, Streak };
 })(typeof self !== 'undefined' ? self : this);

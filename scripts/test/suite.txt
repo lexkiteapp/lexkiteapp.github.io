@@ -182,6 +182,8 @@ node scripts/push-copy.mjs --check
 node scripts/jobs/gen.mjs
 node scripts/test/jobs.mjs
 node scripts/test/rollback.mjs
+node scripts/test/media-archive.mjs
+node scripts/test/backup-health.mjs
 node scripts/test/code-mirror.mjs
 node scripts/test/drive-repair.mjs
 node scripts/test/keys.mjs
@@ -590,3 +592,4 @@ node scripts/test/social-reliability.mjs
 node scripts/test/social-import-token.mjs
 node scripts/test/first-lesson.mjs
 node scripts/test/cf-paid-deny.mjs
+node scripts/test/streak-tz.mjs

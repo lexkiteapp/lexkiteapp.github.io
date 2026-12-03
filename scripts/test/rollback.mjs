@@ -112,13 +112,13 @@ const back = wf('d1-backup.yml'); ok(/cron: '15 0 \* \* \*'/.test(back) && /d1-r
 // và mỗi workflow sao lưu có bước `if: failure()` đặt cờ (giám sát không mù khi workflow chết ngoài script) + sổ đẩy qua ledger-push.
 {
   const rd = f => fs.readFileSync(f, 'utf8');
-  const sc = { backup_code: ['scripts/ops/code-bundle.mjs', 'scripts/ops/code-mirror.mjs'], backup_d1: ['scripts/ops/d1-backup.mjs', 'scripts/ops/d1-restore.mjs'], backup_rel: ['scripts/ops/release-archive.mjs'] };
+  const sc = { backup_code: ['scripts/ops/code-bundle.mjs', 'scripts/ops/code-mirror.mjs'], backup_d1: ['scripts/ops/d1-backup.mjs', 'scripts/ops/d1-restore.mjs'], backup_rel: ['scripts/ops/release-archive.mjs', 'scripts/ops/media-archive.mjs'] };
   for (const [k, fl] of Object.entries(sc)) {
     const src = fl.map(rd).join('\n');
     ok(new RegExp("alert\\('" + k + "', false").test(src), k + ': có đặt cờ khi lỗi');
     ok(new RegExp("alert\\('" + k + "', (true|!)").test(src), k + ': có GỠ cờ khi xanh');
   }
-  for (const [w, k] of [['code-bundle', 'backup_code'], ['code-mirror', 'backup_code'], ['d1-backup', 'backup_d1'], ['release-archive', 'backup_rel']]) {
+  for (const [w, k] of [['code-bundle', 'backup_code'], ['code-mirror', 'backup_code'], ['d1-backup', 'backup_d1'], ['release-archive', 'backup_rel'], ['media-archive', 'backup_rel']]) {
     const y = wf(w + '.yml');
     ok(y.includes('scripts/ops/flag.mjs ' + k) && /failure\(\)/.test(y), w + '.yml: bước failure() đặt cờ ' + k);
     ok(y.includes('scripts/ops/ledger-push.mjs'), w + '.yml: sổ đẩy qua ledger-push (gộp khi xung đột)');
