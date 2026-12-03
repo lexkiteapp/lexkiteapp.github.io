@@ -1,0 +1,275 @@
+{
+  "v": 1,
+  "tl": "ko",
+  "variant": "ko-KR",
+  "status": "reviewed",
+  "source": {
+    "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 ko_full",
+    "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/ko/ko_full.txt",
+    "license": "CC BY-SA 4.0 (dữ liệu) – chỉ dùng thứ hạng để chọn từ; ghi công trong spec"
+  },
+  "words": [
+    {
+      "word": "질투",
+      "pos": "n",
+      "pron": "질투",
+      "romaja": "jiltu",
+      "topik": 2,
+      "hanja": "嫉妬",
+      "ipa": "tɕiltʰu",
+      "gl": {
+        "vi": "sự ghen tị",
+        "en": "jealousy",
+        "es": "celos",
+        "pt": "ciúmes",
+        "fr": "jalousie",
+        "de": "Neid",
+        "id": "cemburu",
+        "th": "อิจฉา",
+        "zh": "嫉妒",
+        "ja": "嫉妬",
+        "ko": "질투",
+        "hi": "ईर्ष्या",
+        "ar": "غيور",
+        "ru": "ревность",
+        "tr": "kıskançlık"
+      },
+      "ex": {
+        "ko": "그는 질투가 심해요.",
+        "en": "He is very jealous."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "spot": true
+      },
+      "rank": 13649,
+      "exForm": "질투가"
+    },
+    {
+      "word": "뮤지컬",
+      "pos": "n",
+      "pron": "뮤지컬",
+      "romaja": "myujikeol",
+      "topik": 3,
+      "ipa": "mjudʑikʰʌl",
+      "gl": {
+        "vi": "nhạc kịch",
+        "en": "musical",
+        "es": "musical",
+        "pt": "musical",
+        "fr": "comédie musicale",
+        "de": "Musical",
+        "id": "musikal",
+        "th": "ละครเพลง",
+        "zh": "音乐剧",
+        "ja": "ミュージカル",
+        "ko": "뮤지컬",
+        "hi": "संगीतात्मक नाटक",
+        "ar": "مسرحية موسيقية",
+        "ru": "мюзикл",
+        "tr": "müzikal"
+      },
+      "ex": {
+        "ko": "요즘 뮤지컬을 많이 봐요.",
+        "en": "I watch many musicals these days."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 16728
+    },
+    {
+      "word": "감동",
+      "pos": "n",
+      "pron": "감동",
+      "romaja": "gamdong",
+      "topik": 2,
+      "hanja": "感動",
+      "ipa": "kamdoŋ",
+      "gl": {
+        "vi": "sự cảm động",
+        "en": "being moved, deep emotion",
+        "es": "emoción",
+        "pt": "emoção",
+        "fr": "émotion",
+        "de": "Emotion",
+        "id": "emosi",
+        "th": "อารมณ์",
+        "zh": "感动",
+        "ja": "感動",
+        "ko": "감동",
+        "hi": "भावना",
+        "ar": "عاطفة",
+        "ru": "эмоция",
+        "tr": "duygu"
+      },
+      "ex": {
+        "ko": "그 영화를 보고 큰 감동을 받았어요.",
+        "en": "I was deeply moved by that movie."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 21506,
+      "exForm": "감동을"
+    },
+    {
+      "word": "플레이어",
+      "pos": "n",
+      "pron": "플레이어",
+      "romaja": "peulleieo",
+      "topik": 5,
+      "ipa": "pʰɯlleiʌ",
+      "gl": {
+        "vi": "trình phát",
+        "en": "player",
+        "es": "reproductor",
+        "pt": "reprodutor",
+        "fr": "lecteur",
+        "de": "Spieler",
+        "id": "pemutar",
+        "th": "เครื่องเล่น",
+        "zh": "播放器",
+        "ja": "プレーヤー",
+        "ko": "플레이어",
+        "hi": "प्लेयर",
+        "ar": "مشغل",
+        "ru": "плеер",
+        "tr": "oyuncu"
+      },
+      "ex": {
+        "ko": "음악을 듣기 위해 플레이어를 켰어요.",
+        "en": "I turned on the player to listen to music."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 21737
+    },
+    {
+      "word": "신고하다",
+      "pos": "v",
+      "pron": "신고하다",
+      "romaja": "singohada",
+      "topik": 3,
+      "conj": "하",
+      "ipa": "ɕinɡohada",
+      "gl": {
+        "vi": "trình báo, khai báo",
+        "en": "to report (to the authorities)",
+        "es": "informar",
+        "pt": "relatar",
+        "fr": "signaler",
+        "de": "melden",
+        "id": "melaporkan",
+        "th": "รายงาน",
+        "zh": "报告",
+        "ja": "報告する",
+        "ko": "신고하다",
+        "hi": "रिपोर्ट करना",
+        "ar": "الإبلاغ",
+        "ru": "сообщать",
+        "tr": "rapor etmek"
+      },
+      "ex": {
+        "ko": "경찰에 도난을 신고했어요.",
+        "en": "I reported the theft to the police."
+      },
+      "exForm": "신고했어요",
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 21817
+    },
+    {
+      "word": "베풀다",
+      "pos": "v",
+      "pron": "베풀다",
+      "romaja": "bepulda",
+      "topik": 3,
+      "conj": "ㄹ",
+      "ipa": "pepʰulda",
+      "gl": {
+        "vi": "ban phát, làm (ơn)",
+        "en": "to show (kindness), to bestow",
+        "es": "otorgar",
+        "pt": "conceder",
+        "fr": "accorder",
+        "de": "gewähren",
+        "id": "memberi",
+        "th": "มอบให้",
+        "zh": "授予",
+        "ja": "授ける",
+        "ko": "베풀다",
+        "hi": "प्रदान करना",
+        "ar": "يمنح",
+        "ru": "предоставлять",
+        "tr": "vermek"
+      },
+      "ex": {
+        "ko": "어려운 이웃에게 친절을 베풀어요.",
+        "en": "I show kindness to neighbors in need."
+      },
+      "exForm": "베풀어요",
+      "rank": 23013,
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "fixed": "openai/gpt-oss-120b"
+      }
+    }
+  ]
+}
