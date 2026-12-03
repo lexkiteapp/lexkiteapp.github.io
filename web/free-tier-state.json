@@ -4,10 +4,10 @@
  "level": "alert",
  "day": "2026-12-03",
  "paused": [
-  "ci-filler.yml",
   "vocab-img-scene.yml",
   "lighthouse.yml",
-  "i18n.yml"
+  "i18n.yml",
+  "ci-filler.yml"
  ],
  "r2": "frozen",
  "doc": "docs/FREE-TIER.md §3"

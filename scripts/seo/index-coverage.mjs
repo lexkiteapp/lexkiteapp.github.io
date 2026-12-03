@@ -43,13 +43,25 @@ export function summarize(maps, checked) {
     const gc = c.result?.googleCanonical, uc = c.result?.userCanonical;
     if (gc && uc && gc !== uc) g.canonMismatch++;
   }
+  // Ngày Google thu thập lần cuối theo tuần (thứ Hai, UTC) + trạng thái tải: phân biệt "Google không quay lại" (nhu cầu crawl thấp) với lỗi kỹ thuật (fetch ≠ SUCCESSFUL).
+  const crawl = {}, fetch = {};
+  for (const c of checked) { if (c.error || !c.result) continue; const t = c.result.lastCrawlTime, f = c.result.pageFetchState;
+    const k = t ? weekOf(t) : 'chưa từng'; crawl[k] = (crawl[k] || 0) + 1; if (f && f !== 'PAGE_FETCH_STATE_UNSPECIFIED') fetch[f] = (fetch[f] || 0) + 1; }
   let urls = 0, est = 0, sampled = 0, indexed = 0; const states = {};
   for (const g of Object.values(groups)) {
     g.rate = g.sampled ? g.indexed / g.sampled : null; g.estIndexed = g.rate == null ? null : Math.round(g.rate * g.urls);
     urls += g.urls; sampled += g.sampled; indexed += g.indexed; est += g.estIndexed || 0;
     for (const [k, v] of Object.entries(g.states)) states[k] = (states[k] || 0) + v;
   }
-  return { urls, sampled, indexed, estIndexed: est, rate: sampled ? indexed / sampled : null, states, groups };
+  return { urls, sampled, indexed, estIndexed: est, rate: sampled ? indexed / sampled : null, states, groups, crawl, fetch };
+}
+export const weekOf = t => { const d = new Date(String(t).slice(0, 10) + 'T00:00:00Z'); d.setUTCDate(d.getUTCDate() - ((d.getUTCDay() + 6) % 7)); return d.toISOString().slice(0, 10); };
+/** Chẩn đoán nhu cầu crawl: tỉ lệ URL đã từng được thu thập mà lần cuối cách ngày đo > STALE_CRAWL_DAYS (không phải ngưỡng máy gác – chỉ ghi trong báo cáo). */
+export const STALE_CRAWL_DAYS = 21;
+export function crawlDemand(date, crawl = {}) {
+  const cut = new Date(new Date(date + 'T00:00:00Z').getTime() - STALE_CRAWL_DAYS * 864e5).toISOString().slice(0, 10);
+  let seen = 0, stale = 0; for (const [k, v] of Object.entries(crawl)) { if (k === 'chưa từng') continue; seen += v; if (weekOf(k) < weekOf(cut)) stale += v; }
+  return { seen, stale, never: crawl['chưa từng'] || 0, staleShare: seen ? stale / seen : null };
 }
 
 const readJson = f => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch { return null; } };
@@ -89,6 +101,13 @@ export function markdown(rep) {
   for (const [k, g] of Object.entries(s.groups).sort((a, b) => b[1].urls - a[1].urls)) L.push(`| ${k} | ${g.urls} | ${g.sampled} | ${g.indexed} | ${pct(g.rate)} | ${g.estIndexed ?? '–'} | ${g.canonMismatch} |`);
   L.push('', '## Trạng thái phủ (mẫu)', '', '| Trạng thái | Số URL |', '|---|---|');
   for (const [k, v] of Object.entries(s.states).sort((a, b) => b[1] - a[1])) L.push(`| ${k} | ${v} |`);
+  if (s.crawl && Object.keys(s.crawl).length) {
+    const cd = crawlDemand(rep.date, s.crawl);
+    L.push('', '## Google thu thập lần cuối (mẫu, theo tuần)', '', '| Tuần (thứ Hai) | Số URL |', '|---|---|');
+    for (const [k, v] of Object.entries(s.crawl).sort((a, b) => (a[0] === 'chưa từng') - (b[0] === 'chưa từng') || (a[0] < b[0] ? -1 : 1))) L.push(`| ${k} | ${v} |`);
+    if (s.fetch && Object.keys(s.fetch).length) L.push('', `Trạng thái tải lần cuối: ${Object.entries(s.fetch).map(([k, v]) => `${k} ${v}`).join(' · ')}`);
+    if (cd.staleShare != null) L.push('', `${cd.staleShare >= 0.5 ? '⚠ ' : ''}${cd.stale}/${cd.seen} URL đã thu thập có lần cuối > ${STALE_CRAWL_DAYS} ngày trước; ${cd.never} URL Google chưa từng thu thập.${cd.staleShare >= 0.5 && !Object.keys(s.fetch || {}).some(k => k !== 'SUCCESSFUL') ? ' Tải đều SUCCESSFUL → không phải lỗi kỹ thuật: Google không quay lại (nhu cầu crawl thấp – chất lượng/trùng lặp, xem docs/SEO-GROWTH-PLAN.md §1b).' : ''}`);
+  }
   if (rep.sitemaps?.length) {
     L.push('', '## Sitemap Google đã đọc', '', '| Sitemap | Đọc lần cuối | Đã gửi | Lỗi | Cảnh báo |', '|---|---|---|---|---|');
     for (const m of rep.sitemaps) L.push(`| ${m.path.replace(ORIGIN, '')} | ${(m.lastDownloaded || '–').slice(0, 10)} | ${(m.contents || []).reduce((a, c) => a + Number(c.submitted || 0), 0)} | ${m.errors || 0} | ${m.warnings || 0} |`);
