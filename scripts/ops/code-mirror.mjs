@@ -10,7 +10,8 @@ import path from 'path';
 import { execFileSync } from 'child_process';
 import { arg, loadJson, saveJson, summary, stamp, sha256File, uploadTwoCopies, pruneOld, alert, downloadCopy, QUOTA } from './lib.mjs';
 
-const git = (args, o = {}) => execFileSync('git', args, { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'], maxBuffer: 1 << 28, ...o }).trim();
+// gc/maintenance chạy nền sau fetch còn ghi vào objects/ lúc dọn thư mục (ENOTEMPTY) → tắt cho mọi lệnh git của script.
+const git = (args, o = {}) => execFileSync('git', ['-c', 'gc.auto=0', '-c', 'maintenance.auto=false', ...args], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'], maxBuffer: 1 << 28, ...o }).trim();
 const tryGit = args => { try { git(args); return true; } catch { return false; } };
 export const DAY = 864e5;
 
@@ -60,7 +61,7 @@ export function restoreChain(full, inc, expect, work) {
     if (expect && got !== expect) bad.push(`main sau khôi phục ${got.slice(0, 7)} ≠ ${expect.slice(0, 7)}`);
     git(['-C', d, 'fsck', '--connectivity-only', '--no-dangling']);
   } catch (e) { bad.push('khôi phục chuỗi lỗi: ' + String(e.stderr || e.message).slice(0, 200)); }
-  fs.rmSync(d, { recursive: true, force: true });
+  fs.rmSync(d, { recursive: true, force: true, maxRetries: 10, retryDelay: 200 });
   return bad;
 }
 
