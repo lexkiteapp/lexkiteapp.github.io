@@ -14,7 +14,7 @@ ok(Object.keys(X.lv).join() === LV.join() && LV.every(l => X.lv[l] === `${DIR}x-
 ok(Object.keys(X.ui).sort().join() === [...L15].sort().join() && L15.every(l => X.ui[l] === `${DIR}x-ui-${l}.js`), 'App.ptX.ui = 15 ngôn ngữ nhãn');
 ok(Object.values({ ...X.lv, ...X.ui }).every(f => fs.existsSync(path.join(WEB, f))), 'mọi gói App.ptX có trong web/packs (không nằm trong web/js|web/cpack)');
 ok(/ptx: \{[^\n]*App\.esexam\(q\.get\('lv'\), q\.get\('e'\), q\.get\('p'\), 'pt'\)/.test(fs.readFileSync(path.join(WEB, 'js/study.js'), 'utf8')), 'study.js có MODES.ptx → App.esexam(..., \'pt\')');
-ok(/Target\.enabled\('pt'\) && Object\.keys\(App\.ptX\.lv\)\.length \? \[\['ptx'/.test(app), 'ô chế độ ptx chỉ hiện khi Target bật pt và có gói');
+ok(/Target\.enabled\('pt'\) \? \[[^\n]*Object\.keys\(App\.ptX\.lv\)\.length \? \[\['ptx'/.test(app), 'ô chế độ ptx chỉ hiện khi Target bật pt và có gói');
 
 // (b) jsdom
 const html = fs.readFileSync(path.join(WEB, 'app', 'index.html'), 'utf8'), scripts = [...html.matchAll(/<script(?: defer)? src="([^"]+)"><\/script>/g)].map(m => m[1]);
