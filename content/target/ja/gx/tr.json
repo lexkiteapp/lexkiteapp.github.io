@@ -746,5 +746,309 @@
  "discourse-tsumari": {
   "t": "つまり・たとえば",
   "x": "\"つまり\" başka sözlerle yeniden ifade eder: 'yani, diğer bir deyişle': \"つまり、来ないということですか\" (Yani gelmeyeceğinizi mi söylüyorsunuz?). \"たとえば\" bir örnek getirir: \"たとえば、りんごやバナナです\". Ayrıca \"すなわち\" resmîdir. Örnekler: \"つまり、反対ですか\", \"たとえば、京都や奈良です\"."
+ },
+ "sonkei-forms": {
+  "t": "Saygı fiilleri: お〜になる ve özel fiiller",
+  "x": "Sözünü ettiğiniz kişiyi yüceltmek için お＋fiil kökü＋\"になる\" ya da özel bir fiil kullanın: 言う→おっしゃる, 行く→いらっしゃる, 見る→ごらんになる, 食べる→召し上がる. \"先生が本をお読みになりました\" (Öğretmen kitabı okudu). \"部長はもう帰られました\" (Müdür çoktan eve gitti). Kendi eylemleriniz için asla kullanmayın."
+ },
+ "kenjou-forms": {
+  "t": "Alçakgönüllü fiiller: お〜する ve özel fiiller",
+  "x": "Kendinizi alçaltmak için お＋fiil kökü＋\"する\" ya da özel bir fiil kullanın: 行く→伺う・参る, 言う→申す, 見る→拝見する, もらう→いただく. \"先生のお宅に伺います\" (Öğretmenim, evinizi ziyaret edeceğim). \"私が資料をお持ちします\" (Belgeleri ben getiririm). Yalnızca kendi tarafınız için kullanın, saygı duyduğunuz kişi için asla."
+ },
+ "teineigo-gozaimasu": {
+  "t": "ございます ve でございます: resmî nezaket",
+  "x": "\"ございます\", ある fiilinin, \"でございます\" ise です'in çok nazik biçimidir. Mağazalarda, otellerde ve anonslarda kullanılır. \"こちらが受付でございます\" (Burası resepsiyon). \"おはようございます\" (Günaydın). Konuşan bunu kendi tarafı ya da tarafsız bir şey için kullanır, saygı gösterilecek kişi için değil."
+ },
+ "o-te-kudasai": {
+  "t": "お〜ください: saygılı rica",
+  "x": "Müşteriye ya da üste nazik bir rica için fiil köküne お ekleyip \"ください\" getirin: \"こちらでお待ちください\" (Lütfen burada bekleyin). する fiillerinde ご kullanılır: \"ご確認ください\" (Lütfen kontrol edin). ～てください'den daha saygılıdır. Kendi eylemleriniz için kullanmayın."
+ },
+ "sasete-itadaku": {
+  "t": "させていただく: alçakgönüllü izin",
+  "x": "\"V-させていただく\", 'izninizle alçakgönüllülükle yaparım' demektir ve kendi eylemleriniz için kullanılır. \"本日は私が説明させていただきます\" (Bugün açıklamayı ben yapacağım). Aşırı kullanımı ağır durur; izin ya da dinleyiciden gelen fayda gerçekten varsa kullanın. Başkasının eylemi için kullanmayın."
+ },
+ "itadaku-kudasaru": {
+  "t": "いただく ve くださる: nazik alma ve verme",
+  "x": "\"くださる\", saygı duyulan birinin bana verdiği anlamına gelir: \"先生が教えてくださいました\" (Öğretmen bana öğretti). \"いただく\", benim saygı duyulan birinden aldığım anlamına gelir: \"先生に教えていただきました\" (Öğretmenden öğrendim). Eylemi yapana göre seçin: üst くださる, ben いただく kullanırım."
+ },
+ "business-greetings": {
+  "t": "İş kalıpları: お世話になっております",
+  "x": "Kalıplar iş konuşmasını açar ve kapatır. \"いつもお世話になっております\" telefonda ve e-postada ilk söylenir (Sürekli desteğiniz için teşekkürler). \"よろしくお願いいたします\" ricayı kapatır. \"お忙しいところ恐れ入ります\" verilen zahmet için özür diler. Bunları hazır kalıp olarak öğrenin."
+ },
+ "keigo-email": {
+  "t": "Resmî e-posta girişleri ve kapanışları",
+  "x": "Resmî e-postanın sabit bir düzeni vardır: selam, kendini tanıtma, asıl konu, kapanış. \"ご確認のほど、よろしくお願いいたします\" (Lütfen kontrol ediniz) yaygın bir kapanıştır. \"取り急ぎ、お礼まで\" (Acele ile yalnızca teşekkür için) kısa bir notu bitirir. \"貴社ますますご繁栄のこととお慶び申し上げます\" çok resmî bir mektubu açar."
+ },
+ "ni-oite": {
+  "t": "において: -de, -da (resmî)",
+  "x": "\"N において\", resmî konuşma ve yazıda yer, zaman ya da alanı belirtir; で'ye benzer. \"この分野において、彼は第一人者です\" (Bu alanda o, önde gelen isimdir). \"会議は東京において行われます\" (Toplantı Tokyo'da yapılır). İsimden önce ～における kullanılır: \"日本における人口\"."
+ },
+ "ni-kansuru-modifier": {
+  "t": "に関する・についての: hakkında",
+  "x": "Bir ismi konusuyla nitelemek için \"N に関する\" ya da \"N についての\" kullanın: \"環境に関する調査\" (çevre üzerine bir araştırma), \"日本についての本\" (Japonya hakkında bir kitap). Bunlar に関して ve について'nin isim niteleyen biçimleridir. Başlık ve rapor üslubunda に関する tercih edilir."
+ },
+ "ni-yoru-to": {
+  "t": "によると・によれば: -e göre",
+  "x": "\"N によると/によれば\", haberin kaynağını belirtir; ardından そうだ・ということだ・らしい gibi bir aktarma sonu gelir: \"新聞によると、来月値上がりするそうです\" (Gazeteye göre fiyatlar gelecek ay artacakmış). Kendi görüşünüz için kullanmayın."
+ },
+ "ni-taishite-b2": {
+  "t": "に対する・に対して: karşı, -e kıyasla",
+  "x": "\"N に対して\", bir eylemin ya da duygunun hedefini veya bir karşıtlığı gösterir: \"客に対して失礼です\" (Müşteriye karşı kabalıktır); \"兄は静かなのに対して、弟はにぎやかだ\" (Ağabeyim sessizken kardeşim canlıdır). İsimden önce に対する: \"環境問題に対する関心\"."
+ },
+ "ni-shitagatte": {
+  "t": "にしたがって・につれて: -dikçe",
+  "x": "\"A にしたがって/につれて B\", A değiştikçe B'nin de değiştiğini söyler: \"年をとるにつれて、体力が落ちます\" (Yaşlandıkça güç azalır). A ve B değişim olmalı, sabit durum olmamalı. につれて'nin B kısmında emir ya da irade bulunamaz."
+ },
+ "ni-totte": {
+  "t": "にとって: için, açısından",
+  "x": "\"N にとって\", bakış açısı alınan kişi ya da grubu verir: \"私にとって、家族は一番大切です\" (Benim için aile en önemlisi). Ardından 大切・難しい・重要 gibi bir yargı gelir. Eylem fiiliyle kullanmayın; bunun için のために kullanılır."
+ },
+ "to-shite-wa": {
+  "t": "としては・にしては: olarak, -e göre",
+  "x": "\"N としては\", 'N olarak' demektir: \"私としては賛成です\" (Bana gelince, katılıyorum). \"N にしては\", 'N için beklenmedik biçimde' demektir: \"子どもにしては、よく知っています\" (Bir çocuk için çok şey biliyor). Birincisi bakış açısı, ikincisi beklentiyle fark verir."
+ },
+ "wo-chuushin-ni": {
+  "t": "を中心に: merkez alarak",
+  "x": "\"N を中心に(して)\", N'nin merkez ya da ana bölüm olduğunu söyler: \"駅を中心に、店が集まっています\" (Mağazalar istasyon çevresinde toplanmıştır). Ana odak için de kullanılır: \"音楽を中心に、文化を学ぶ\" . İsimden önce を中心とした."
+ },
+ "wo-hajime": {
+  "t": "をはじめ: başta ... olmak üzere",
+  "x": "\"N をはじめ(として), ...\" önce en önemli örneği sayar, sonra diğerlerini: \"社長をはじめ、全員が出席しました\" (Başkan başta olmak üzere herkes katıldı). Ardından benzer şeylerden oluşan bir grup gelir. Düz sıralama için değil, geniş bir liste için kullanın."
+ },
+ "ni-kakete-mo": {
+  "t": "にかけては・にわたって: alan ve kapsam",
+  "x": "\"N にわたって\", geniş bir zaman ya da mekân kapsamını gösterir: \"三日間にわたって、会議が開かれました\" (Toplantı üç gün boyunca yapıldı). \"N にかけては\", 'N konusunda beceriye gelince' demektir: \"料理にかけては、彼女が一番です\" (Yemek konusunda en iyisi o)."
+ },
+ "bakari-ka": {
+  "t": "ばかりか: yalnız ... değil, üstelik",
+  "x": "\"A ばかりか B\", A'ya daha güçlü ya da şaşırtıcı bir B ekler: \"彼は英語ばかりか、中国語も話せます\" (O yalnızca İngilizce değil, Çince de konuşur). B'de sık sık も ya da さえ bulunur. Oldukça resmîdir; だけでなく sade bir alternatiftir."
+ },
+ "ue-ni": {
+  "t": "うえに: üstelik, ayrıca",
+  "x": "\"A うえに B\", A'ya aynı türden bir B ekler (iyi+iyi ya da kötü+kötü): \"この店は安いうえに、おいしいです\" (Bu dükkân ucuz, üstelik lezzetli). Düz biçime eklenir; isimler の, な sıfatları な alır."
+ },
+ "ue-de": {
+  "t": "うえで: -erken, -dikten sonra",
+  "x": "\"V-る/Nの うえで\", 'yapma sürecinde' demektir: \"契約するうえで、注意が必要です\" (Sözleşme yaparken dikkat gerekir). \"V-たうえで\", 'yaptıktan sonra ve buna dayanarak' demektir: \"よく相談したうえで、決めます\" (İyice görüştükten sonra karar vereceğim)."
+ },
+ "hanmen": {
+  "t": "反面・一方で: öte yandan",
+  "x": "\"A 反面/一方で B\", tek bir şeyin iki yüzünü gösterir: \"便利な反面、危険もあります\" (Pratik olsa da tehlikeleri de var). A ve B aynı konunun iyi ve kötü yanlarıdır. 一方で iki ayrı olguyu karşılaştırmak için de kullanılabilir."
+ },
+ "kawari-ni": {
+  "t": "かわりに: yerine, karşılığında",
+  "x": "\"N のかわりに\", 'N yerine' demektir: \"肉のかわりに、豆腐を使います\" (Et yerine tofu kullanırım). \"V-るかわりに\", 'karşılığında' demektir: \"手伝ってもらうかわりに、昼ご飯をおごります\" (Yardımın karşılığında öğle yemeğini ben ısmarlarım)."
+ },
+ "nimo-kakawarazu": {
+  "t": "にもかかわらず: -e rağmen",
+  "x": "\"A にもかかわらず B\", B'nin A'ya rağmen, resmî biçimde gerçekleştiğini söyler: \"雨にもかかわらず、大勢の人が集まりました\" (Yağmura rağmen çok kişi toplandı). Öncesinde düz biçimler gelir; isimler ve な sıfatları fazladan だ almaz. B bir olgudur, rica değil."
+ },
+ "kuse-ni": {
+  "t": "くせに: -e rağmen (eleştiri)",
+  "x": "\"A くせに B\", A'nın doğurduğu beklentinin tersine B olduğu için birini eleştirir: \"知っているくせに、教えてくれません\" (Biliyor da bana söylemiyor). Suçlama ya da küçümseme taşır; saygı duyulan biri ya da kendiniz için gelişigüzel kullanmayın."
+ },
+ "monono": {
+  "t": "ものの・とはいえ: -se de",
+  "x": "\"A ものの B\", A'yı kabul eder ama B'nin ters yönde olduğunu söyler: \"頭では分かっているものの、行動できません\" (Kafamda anlıyorum ama harekete geçemiyorum). Resmî havası yazıya uyar. \"とはいえ\" benzer işlev görür: \"春とはいえ、まだ寒い\"."
+ },
+ "nagara-mo": {
+  "t": "ながらも: -e rağmen, -se de",
+  "x": "\"A ながらも B\", 'A olsa da B' demektir: \"貧しいながらも、幸せに暮らしました\" (Yoksul olsalar da mutlu yaşadılar). Fiil kökü, い sıfatı ya da isimle kullanılır. İki bölümde özne aynıdır. 'Aynı anda' anlamındaki ながら değildir."
+ },
+ "tokoro-ga": {
+  "t": "ところが: ama, şaşırtıcı biçimde",
+  "x": "\"ところが\", beklenenin tersi bir olguyu bildiren yeni bir cümle başlatır: \"早く着いた。ところが、店は閉まっていた\" (Erken geldim. Ama dükkân kapalıydı). Şaşırtıcı bir sonucu bildirir, rica ya da görüş bildirmez. \"それなのに\" daha duygusaldır."
+ },
+ "dake-atte": {
+  "t": "だけあって・だけに: yaraşır biçimde",
+  "x": "\"A だけあって B\", B'nin tam da A'dan beklenen şey olduğunu söyler: \"専門家だけあって、詳しいですね\" (Uzman olunca çok şey biliyorsunuz). A bir statü ya da çaba, B ise iyi bir sonuçtur. \"だけに\" baskı da ekleyebilir."
+ },
+ "okage-sei": {
+  "t": "おかげで・せいで: sayesinde, yüzünden",
+  "x": "\"おかげで\" iyi bir nedeni, \"せいで\" kötü bir nedeni verir: \"薬のおかげで、すぐ治りました\" (İlaç sayesinde çabuk iyileştim). \"寝坊したせいで、遅刻した\" (Uyuyakaldığım için geç kaldım). Sonuç gerçekleşmiştir. Nötr neden için ために kullanın."
+ },
+ "kara-koso": {
+  "t": "からこそ: tam da ... olduğu için",
+  "x": "\"A からこそ B\", B'nin gerçek nedeninin başka bir şey değil, tam olarak A olduğunu vurgular: \"努力したからこそ、成功しました\" (Başardım, çünkü tam da çaba gösterdim). Kişinin emin olduğu, çoğunlukla olumlu bir neden için kullanılır."
+ },
+ "bakari-ni": {
+  "t": "ばかりに: sırf ... yüzünden",
+  "x": "\"A ばかりに B\", yalnızca A yüzünden kötü bir sonuç B çıktığını söyler: \"油断したばかりに、失敗しました\" (Sırf dikkatsiz davrandığım için başarısız oldum). Pişmanlık taşır. Düz biçim kullanın; isimler な ya da だった alır."
+ },
+ "totan": {
+  "t": "とたん・や否や: ... anda",
+  "x": "\"V-たとたん(に) B\", A olur olmaz, çoğu kez beklenmedik biçimde B'nin olduğunu belirtir: \"ドアを開けたとたん、猫が飛び出しました\" (Kapıyı açar açmaz kedi fırladı). B geçmişte olmuş bir olgudur, emir ya da irade değil. \"や否や\" daha katıdır: \"ベルが鳴るや否や\"."
+ },
+ "uchi-ni-b2": {
+  "t": "ないうちに・ているうちに",
+  "x": "\"V-ないうちに\", 'değişmeden önce' demektir: \"暗くならないうちに帰りましょう\" (Hava kararmadan eve gidelim). \"V-ているうちに\", 'sürerken bir değişim olur' demektir: \"話しているうちに、仲良くなった\" (Konuşurken arkadaş olduk)."
+ },
+ "tsutsu": {
+  "t": "つつ・つつある",
+  "x": "\"V-stem つつ\", yazıda iki işi aynı anda yapmayı: \"歩きつつ考える\" (yürürken düşünmek) ya da 'olmasına rağmen' anlamını verir: \"悪いと知りつつ\". \"V-stem つつある\", bir değişimin sürmekte olduğunu söyler: \"景気は回復しつつあります\" (Ekonomi toparlanmakta)."
+ },
+ "ba-hodo": {
+  "t": "ば〜ほど: ne kadar ... o kadar",
+  "x": "\"V-ば V-るほど\", bir şey arttıkça diğerinin de arttığını söyler: \"読めば読むほど、面白くなります\" (Okudukça daha ilginç oluyor). Sıfatlarla: \"安ければ安いほどいい\". İki bölümde de aynı sözcük tekrarlanır."
+ },
+ "dokoro-ka": {
+  "t": "どころか・どころではない",
+  "x": "\"A どころか B\", A'yı reddeder ve tersini ya da daha uç olanı, yani B'yi söyler: \"忙しくて、休むどころではありません\" (O kadar meşgulüm ki dinlenmek söz konusu bile değil). \"漢字どころか、ひらがなも読めない\" (Kanji şöyle dursun, hiragana bile okuyamıyor)."
+ },
+ "ta-mama": {
+  "t": "たまま・っぱなし: olduğu gibi bırakmak",
+  "x": "\"V-たまま\", durumun değişmeden sürdüğü anlamına gelir: \"電気をつけたまま、寝てしまいました\" (Işık açıkken uyuyakaldım). \"V-っぱなし\", bir şeyi olduğu gibi bırakmak demektir ve çoğu kez sitem taşır: \"窓を開けっぱなしにする\". Durumla aynı eylemi değil, değişim bildiren fiilleri kullanın."
+ },
+ "tokoro-datta": {
+  "t": "ところだった: neredeyse",
+  "x": "\"V-るところだった\", bir şeyin neredeyse olduğunu ama olmadığını söyler: \"もう少しで遅刻するところでした\" (Neredeyse geç kalıyordum). Sıklıkla あやうく ya da もう少しで ile gelir. Kıl payı kurtulmanın geçmişe dönük bir bildirimidir."
+ },
+ "kakeru-kakeru": {
+  "t": "〜かける・きる・つづける・だす",
+  "x": "Evre göstermek için fiil köküne eklenir: \"かける\" = yarım kalmış, \"だす\" = birdenbire başlamak, \"つづける\" = sürdürmek, \"きる\" = tamamen yapmak. \"この本は三日で読みきれます\" (Bu kitabı üç günde bitirebilirim). \"急に雨が降りだした\" (Birden yağmur yağmaya başladı)."
+ },
+ "you-ni-iu": {
+  "t": "ように言う・頼む・注意する",
+  "x": "Bir emri ya da ricayı aktarmak için \"V-るように言う/頼む/注意する\" kullanılır; olumsuz rica ないように alır: \"先生は静かにするように言いました\" (Öğretmen sessiz olmamızı söyledi). \"遅れないように注意した\" (Geç kalmamaları için uyardım). Dolaylı aktarım yapar."
+ },
+ "you-ni-naru-b2": {
+  "t": "ようになっている・ことになっている",
+  "x": "\"V-ことになっている\", bir kuralı ya da planı bildirir: \"ここでは靴を脱ぐことになっています\" (Burada ayakkabılar çıkarılır). \"V-ようになっている\", bir makinenin ya da sistemin nasıl çalıştığını bildirir: \"このドアは自動で開くようになっている\" (Bu kapı otomatik açılır)."
+ },
+ "ni-chigainai": {
+  "t": "にちがいない: kesinlikle",
+  "x": "\"A にちがいない\", kanıta dayanan güçlü bir inancı bildirir: \"彼は犯人にちがいありません\" (O mutlaka suçludur). Öncesinde düz biçim gelir; isimler ve な sıfatları だ almaz. Konuşanın kendi kesinliği içindir, doğrudan bilinen olgular için değil."
+ },
+ "osore-ga-aru": {
+  "t": "おそれがある・かねない",
+  "x": "\"V-るおそれがある\", olası kötü bir sonucu uyarır: \"台風で被害が出るおそれがあります\" (Tayfun yüzünden hasar riski var). \"V-stem かねない\" da uyarır: \"このままでは事故が起きかねない\" (Böyle giderse kaza olabilir). Yalnızca kötü şeyler için kullanın."
+ },
+ "kaneru-gatai": {
+  "t": "かねる・がたい: -mesi zor",
+  "x": "\"V-stem かねる\", nazikçe reddeder: \"その意見には賛成しかねます\" (Bu görüşe katılamam). \"V-stem がたい\", bir şeyin duygusal olarak yapılmasının zor olduğunu söyler: \"信じがたい話\" (inanması zor bir hikâye). かねる'yi 'olabilir' anlamındaki かねない ile karıştırmayın."
+ },
+ "zaru-wo-enai": {
+  "t": "ざるを得ない: çaresi yok",
+  "x": "\"V-ざるを得ない\", istemeseniz de yapmaktan kendinizi alamayacağınız anlamına gelir: \"会社の命令なので、行かざるを得ません\" (Şirket emri olduğu için gitmekten başka çare yok). ない kökü ile ざる kullanın; する, せざる olur."
+ },
+ "nai-wake-ni-wa": {
+  "t": "ないわけにはいかない",
+  "x": "\"V-ないわけにはいかない\", görev ya da koşullar yüzünden yapmaktan kaçınamayacağınız anlamına gelir: \"今日は出席しないわけにはいきません\" (Bugün katılmamam mümkün değil). Karşıtı \"V-るわけにはいかない\", yapamayacağınız anlamına gelir."
+ },
+ "zu-ni-wa-irarenai": {
+  "t": "ないではいられない・ずにはいられない",
+  "x": "\"V-ないではいられない\" ve \"V-ずにはいられない\", güçlü bir duygu yüzünden yapmaktan kendini alamamak demektir: \"その話を聞いて、笑わずにはいられませんでした\" (Hikâyeyi duyunca gülmeden edemedim). する, せずには olur."
+ },
+ "te-tamaranai": {
+  "t": "てたまらない・てしかたがない",
+  "x": "\"V-て/Aくてたまらない\", bir duygu ya da hissin dayanılmaz olduğunu söyler: \"眠くてたまりません\" (Dayanılmaz derecede uykum var). てしかたがない de benzerdir: \"心配でしかたがない\". Esas olarak konuşanın kendi duygusu içindir."
+ },
+ "tagaru-garu": {
+  "t": "たがる・がる: üçüncü kişinin isteği",
+  "x": "\"たい\", başkasının isteğini doğrudan bildiremez. Üçüncü kişi için \"V-たがる\" kullanın: \"子どもは新しいおもちゃを欲しがっています\" (Çocuk yeni bir oyuncak istiyor). Duygular için \"A-がる\" kullanın: \"寒がる\" (üşümek). Birinci kişi たい kullanır."
+ },
+ "bekarazu": {
+  "t": "べからず・てはならない: yazılı yasaklar",
+  "x": "\"V-るべからず\" ve \"V-てはならない\", tabelalarda ve kurallarda yazılı yasaklardır: \"芝生に入るべからず\" (Çimlere girmeyin). \"ここでたばこを吸ってはならない\". ～てはいけません'den daha katıdır. する, するべからず alır."
+ },
+ "moraemasenka": {
+  "t": "てもらえませんか・ていただけませんか",
+  "x": "\"V-てもらえませんか\", birinin sizin için bir şey yapıp yapamayacağını nazikçe sorar. \"V-ていただけませんか\" daha naziktir: \"資料を送っていただけませんか\" (Belgeleri gönderebilir misiniz?). Olumsuz soru biçimi ください'den daha yumuşaktır."
+ },
+ "moshi-ba-tara": {
+  "t": "もし〜たら・ば・なら",
+  "x": "\"もし\", bir varsayımı belirtir ve たら, ば ya da なら ile eşleşir: \"もし宝くじに当たったら、世界旅行をします\" (Piyangoyu kazansam dünya turuna çıkarım). たら en geniş kullanımlıdır; ば genel koşullara uyar; なら bir konu verir."
+ },
+ "to-sureba": {
+  "t": "とすれば・としたら・とすると",
+  "x": "\"A とすれば/としたら/とすると B\", 'A'yı varsayarsak B' demektir: \"行くとしたら、いつがいいですか\" (Gidecek olsak ne zaman iyi olur?). Henüz gerçek olmayan bir varsayımdır; B bir düşünce ya da sorudur, sonuç değil."
+ },
+ "ta-toshite-mo": {
+  "t": "たとえ〜ても・としても: olsa bile",
+  "x": "\"たとえ V-ても/V-たとしても\", belirli bir durumda bile sonucun değişmediği anlamına gelir: \"たとえ失敗しても、後悔しません\" (Başarısız olsam bile pişman olmam). たとえ çoğu zaman vurgu için eklenir."
+ },
+ "nai-kagiri": {
+  "t": "ないかぎり・かぎり",
+  "x": "\"V-ないかぎり B\", 'A olmadıkça B sürer' demektir: \"雨が降らないかぎり、試合は行われます\" (Yağmur yağmadıkça maç oynanır). \"V-るかぎり\", '-dığı sürece' demektir: \"生きているかぎり、忘れません\" (Yaşadığım sürece unutmam)."
+ },
+ "nara-no": {
+  "t": "なら〜のに: gerçeğe aykırı",
+  "x": "\"A なら/ば B のに\", gerçek olmayan şeye hayıflanır: \"お金があれば、買えるのに\" (Param olsa alabilirdim). Geçmiş pişmanlıklar için geçmiş biçimli たら〜のに ya da ば〜のに kullanılır: \"早く起きていれば、間に合ったのに\"."
+ },
+ "sae-ba": {
+  "t": "さえ〜ば: yeter ki",
+  "x": "\"N さえ V-ば\", tek bir koşulun yeterli olduğu anlamına gelir: \"時間さえあれば、行きたいです\" (Yeter ki vaktim olsun, gitmek isterim). Fiille: \"V-stem さえすれば\". En alt düzey koşulu ifade eder."
+ },
+ "dewa-nai-ka": {
+  "t": "ではないか・じゃないか",
+  "x": "\"じゃないか\" duygu, doğrulama ya da davet için kullanılır. Alçalan tonlama şaşkınlığı gösterir: \"これは便利じゃないか\" (Ne kullanışlı bu!). V-よう＋じゃないか davet eder: \"行こうじゃないか\" (Hadi gidelim). Erkeksi ve gündelik bir kalıptır."
+ },
+ "yoo-da-hearsay": {
+  "t": "ということだ・とのことだ",
+  "x": "\"ということだ/とのことだ\", duyum aktarır; そうだ'dan daha resmîdir: \"会議は中止になるということです\" (Toplantının iptal edileceği söyleniyor). とのことだ doğrudan iletilen bir mesajı vurgular. Bir kaynaktan duyduklarınız için kullanın."
+ },
+ "mono-da": {
+  "t": "ものだ・ものではない",
+  "x": "\"V-たものだ\", geçmiş alışkanlıkları özlemle anar: \"子どものころは、よく川で遊んだものだ\" (Çocukken sık sık nehirde oynardım). \"V-るものだ\", genel bir gerçeği bildirir: \"人は変わるものだ\". \"V-るものではない\", 'yapılmamalı' demektir."
+ },
+ "no-dewa-nai-ka": {
+  "t": "んじゃない・のではないか",
+  "x": "\"のではないか\", bir şüpheyi ya da görüşü yumuşak biçimde bildirir: \"それは間違いではないでしょうか\" (Bu bir hata değil mi acaba?). Gündelik biçimi: \"んじゃない?\" \"〜のではないかと思う\", görüş bildirmenin daha yumuşak yoludur. Kesin iddiadan kaçınır."
+ },
+ "ka-na-kana": {
+  "t": "かな・かしら・だろうか",
+  "x": "\"かな\" (gündelik), \"かしら\" (yumuşak, çoğunlukla kadınlarca) ve \"だろうか\" (yazı dili) kendi kendine merak etmeyi ifade eder: \"明日は晴れるかな\" (Yarın hava güzel olur mu acaba). Dinleyiciye soru değildir; bunun için ですか kullanın."
+ },
+ "kanji-reading": {
+  "t": "On'yomi ve kun'yomi okunuşları",
+  "x": "Çoğu kanjinin bir on'yomi (Çin kökenli, bileşiklerde kullanılır) ve bir kun'yomi (Japon kökenli, tek başına kullanılır) okunuşu vardır. \"山の上に、山頂があります\" (Dağın tepesinde bir zirve var). 山 tek başına やま, 山頂 gibi bileşiklerde さん okunur. Yalnızca kanjiyi değil, sözcükleri öğrenin."
+ },
+ "jukugo-structure": {
+  "t": "Kanji bileşiklerinin yapısı",
+  "x": "İki kanjili bileşikler kalıplarla kurulur: benzer anlamlı (üretim 生産), karşıt (大小), niteleyen + isim (高山), fiil + nesne (読書). \"経済が発展しています\" (Ekonomi gelişiyor). Kalıbı görmek yeni sözcükleri tahmin etmenize yardım eder."
+ },
+ "keiyoushi-sa-mi": {
+  "t": "〜さ・〜み: sıfatları isimleştirme",
+  "x": "Derece belirten bir isim yapmak için sıfat köküne \"さ\" ekleyin: \"この橋の長さは百メートルです\" (Bu köprünün uzunluğu yüz metredir). \"み\", hissedilen bir niteliği verir: \"甘み\", \"悲しみ\". さ üretkendir; み yalnızca belirli sözcüklerle sınırlıdır."
+ },
+ "mei-kanji-prefix": {
+  "t": "不・無・非・未 önekleri",
+  "x": "Bu önekler bir ismi olumsuzlar: 不 (不便 elverişsiz), 無 (無料 ücretsiz), 非 (非常識 sağduyuya aykırı), 未 (未成年 reşit olmayan). \"不便な所に住んでいます\" (Elverişsiz bir yerde yaşıyorum). Her biri belirli sözcüklerle eşleşir; bunları hazır kalıp olarak öğrenin."
+ },
+ "katakana-gairaigo": {
+  "t": "Alıntı sözcükler ve kısaltmalar",
+  "x": "Katakana alıntı sözcükleri ve kısaltmaları yazar: スマートフォン→スマホ, パーソナルコンピューター→パソコン. \"スマホでアプリを使います\" (Akıllı telefonumda uygulama kullanırım). Ses değişimleri İngilizceden farklı olabilir; her sözcüğü ayrı öğrenin."
+ },
+ "numbers-writing": {
+  "t": "Kanji rakamlar ve büyük sayılar",
+  "x": "Japonca büyük sayıları 万 (on bin), 億 (yüz milyon) birimleriyle sayar: 三千二百万 = 32.000.000. \"売り上げは三千二百万円でした\" (Satışlar 32 milyon yendi). Basamakları üçlü değil, dörtlü gruplayın."
+ },
+ "passive-written": {
+  "t": "Haber dilinde edilgen",
+  "x": "Haber yazımı, olaya odaklanmak için edilgeni tercih eder: \"新しい法律が発表されました\" (Yeni bir yasa açıklandı). Fail çoğu kez düşer. Sıradan fiillerde V-あれる／られる, する fiillerinde される kullanın. Fail belirtilirse に alır."
+ },
+ "nominal-style": {
+  "t": "Yazıda isim tümceli üslup",
+  "x": "Resmî duyurular fiilleri isimlere sıkıştırır: \"会議の開催は来週の予定です\" (Toplantının önümüzdeki hafta yapılması planlanıyor). 会議を開きます yerine 会議の開催 kullanılır. Tipik sonlar 予定です, を実施, の見込み'dir. Nesnel görünür."
+ },
+ "da-dearu": {
+  "t": "Yazıda だ・である üslubu",
+  "x": "Denemeler ve raporlar です・ます yerine düz \"だ・である\" kullanır: \"これは重要な問題である\" (Bu önemli bir sorundur). Aynı metinde です・ます ile karıştırmayın. Olumsuz: ではない, geçmiş: であった."
+ },
+ "hedges-softeners": {
+  "t": "Yumuşatıcılar ve çekinceler",
+  "x": "Çekinceler ifadeyi yumuşatır, sert iddiadan kaçınır: \"それはちょっと難しいですね\" (Bu biraz zor, korkarım). ちょっと, なかなか, ～かもしれません, ～ではないでしょうか hep gücü azaltır. 無理です gibi düz bir ret sert durur."
+ },
+ "opinion-phrases": {
+  "t": "Görüş bildirme",
+  "x": "Görüşünüzü kalıplarla açın: \"私の考えでは、この計画は無理だと思います\" (Bence bu plan olanaksız). Diğerleri: ～と思います, ～ではないでしょうか, ～と考えられます. Ardından bir gerekçe ekleyin. と思います ile yumuşatın."
+ },
+ "shidai-depends": {
+  "t": "次第だ・によって決まる",
+  "x": "\"N 次第だ\", 'N\\'ye bağlıdır' demektir: \"成功するかどうかは、努力次第です\" (Başarıp başaramayacağınız çabaya bağlı). \"N によって決まる\" fiil biçimidir: \"料金は時間によって決まる\". \"V-stem 次第\" başka bir kullanımdır: '-ır -maz'."
+ },
+ "ni-oujite": {
+  "t": "に応じて・に従って",
+  "x": "\"N に応じて\", 'N\\'ye uygun olarak' demektir: \"収入に応じて、税金が決まります\" (Vergi gelire göre belirlenir). \"N に従って\", 'kurallara ya da talimatlara uyarak' demektir: \"規則に従って、行動してください\". Birincisi uyum sağlar, ikincisi itaat eder."
  }
 }
