@@ -146,5 +146,13 @@ const mk = { ...MQ, seeds: () => [mseed] };
   t(!pick(K, { n: 1e9, state: st }).some(x => x.k === 's0' || x.k === 's1'), 'pick: bỏ hạt đã xong / đã trượt đủ lần');
 }
 
+// ---------- đường dẫn `git add` / push-main của bước gom phải tồn tại (01–03/12: 'android' không có → exit 128, mất cả lô đêm) ----------
+{
+  const src = ['scripts/factory/open-pr.sh', '.github/workflows/content-factory.yml'].map(f => fs.readFileSync(root + f, 'utf8')).join('\n');
+  const L = [...src.matchAll(/(?:git add -A|push-main\.sh "[^"]*") ([a-z0-9 /_-]+)/g)].flatMap(x => x[1].trim().split(/ +/));
+  t(L.length >= 8, 'gom lô: không đọc được danh sách git add');
+  for (const d of new Set(L)) t(fs.existsSync(root + d), `gom lô: git add '${d}' không tồn tại`);
+}
+
 if (bad) { console.error(`✗ content-factory: ${bad} lỗi`); process.exit(1); }
 console.log('✓ content-factory: lõi + comm/functions + grammar/mcq (pool giả, apply vào thư mục tạm)');
