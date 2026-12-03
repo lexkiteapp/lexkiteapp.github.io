@@ -104,6 +104,7 @@
     frpr: ['cpack/fr/dr.js'], // câu hỏi luyện tiếng Pháp (js/espr.js chung engine es; french-course.md W2)
     calles: ['cpack/es/cl.js'],
     callfr: ['cpack/fr/cl.js'], // 24 cuộc gọi AI tiếng Pháp A1–C1 (french-course.md W4; js/call.js chọn theo tl)
+    jakana: ['packs/tl/ja/kana-ui.js'], // bài chữ cái hiragana/katakana (japanese-course.md W1a; dữ liệu nét App.jaKana), ngoài cpack
     japr: ['packs/tl/ja/drill/dr.js'], // câu hỏi luyện tiếng Nhật (js/espr.js TLC.ja; japanese-course.md W2b), ngoài cpack
     callja: ['packs/tl/ja/cl.js'], // cuộc gọi ja (japanese-course.md W4), ngoài cpack
     esx: ['cpack/es-app/exam-ui.js'],
