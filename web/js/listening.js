@@ -172,6 +172,7 @@
     const tabs = all.length > 1 ? `<div class="tabs" style="margin-bottom:1rem">${all.map(n => `<a class="${n === cur ? 'on' : ''}" href="#/listening?t=${n}" ${n === cur ? 'aria-current="page"' : ''}>Test ${n}${(state.game.listenBest || {})[n] != null ? ' ✓' : ''}</a>`).join('')}</div>` : '';
     const done = state.game.listenDone || {};
     const best = state.game.listenBest || {};
+    if (ALL().length && App.ux1On && App.ux1On()) { if (App.listenV2 && self.ST2 && ST2['listen-hub']) return App.listenV2({ all, cur, parts: partsOf(cur), PART: PART(), ACC, done, best }); if (!App.listenTry) { App.listenTry = 1; return App.need('listenv2').catch(() => 0).then(() => routes.listening(arg, query)); } }
     view.innerHTML = `
       <div class="page-head"><div><h1>${UI.icon('headphones')} ${t('Luyện nghe IELTS')}</h1><p class="muted">${t('Đề tự biên soạn theo đúng cấu trúc IELTS Listening (4 phần · 40 câu). Mỗi người nói một giọng riêng – Anh, Mỹ, Úc. Luyện từng phần với nghe lại & chỉ chỗ có đáp án, hoặc thi thật nghe một lần.')}</p></div></div>
       ${App.voiceTipHtml && App.voiceTipHtml() ? `<div class="tip small" style="margin-bottom:1rem">${App.voiceTipHtml()}</div>` : ''}
