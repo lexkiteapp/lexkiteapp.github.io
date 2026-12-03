@@ -240,7 +240,7 @@ jobs:
         run: |
           node scripts/test/ios-e2e/report.mjs je-ios > /dev/null || true
           cat je-ios/report.md >> "$GITHUB_STEP_SUMMARY" 2>/dev/null || true
-          node -e "const r=JSON.parse(require('fs').readFileSync('je-ios/journey/results.json'));const bad=r.events.filter(e=>e.type==='step'&&(e.issues||[]).some(i=>/^(journey|js|promise|stall|harness)$/.test(i.kind)));for(const b of bad)console.log('✗',b.step,b.lang,JSON.stringify(b.issues).slice(0,600));console.log(bad.length+' bước lỗi, done='+r.done);process.exit(bad.length||!r.done?1:0)"
+          node -e "const r=JSON.parse(require('fs').readFileSync('je-ios/journey/results.json'));const bad=r.events.filter(e=>e.type==='step'&&(e.issues||[]).some(i=>/^(journey|js|promise|stall|harness)$/.test(i.kind)));for(const b of bad)console.log('✗',b.step,b.lang,JSON.stringify(b.issues.filter(i=>/^(journey|js|promise|stall|harness)$/.test(i.kind))).slice(0,600));console.log(bad.length+' bước lỗi, done='+r.done);process.exit(bad.length||!r.done?1:0)"
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: journey-ios, path: je-ios/, retention-days: 7 }

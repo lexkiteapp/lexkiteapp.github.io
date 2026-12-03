@@ -110,9 +110,12 @@ let kbRan = 0;
 for (const [route, css] of [['write', '#essay'], ['dict', '#q'], ['home', '#gq']]) {
   await clearAnr();
   const pos = await ev(`location.hash = '#/${route}'; for (let i = 0; i < 20 && !document.querySelector(${JSON.stringify(css)}); i++) await new Promise(r => setTimeout(r, 400));
-    const el = document.querySelector(${JSON.stringify(css)}); if (!el || el.getBoundingClientRect().width < 2) return null; el.scrollIntoView({ block: 'nearest' }); await new Promise(r => setTimeout(r, 300));
-    const b = el.getBoundingClientRect(), x = b.left + Math.min(b.width / 2, 40), y = b.top + Math.min(b.height / 2, 20), h = y >= 0 && y < innerHeight && document.elementFromPoint(x, y);
-    return { x, y, dpr: devicePixelRatio, ih: innerHeight, hit: !!h && (h === el || el.contains(h) || h.contains(el)) }`);
+    const el = document.querySelector(${JSON.stringify(css)}); if (!el) return null;
+    // Hôm nay v2 trên điện thoại: ô #gq ẩn sau nút kính lúp → chạm nút đó như người dùng (ux1.js headBtns đưa focus vào #gq)
+    const sb = el.id === 'gq' && [...document.querySelectorAll('[data-act="search"]')].find(x => x.getBoundingClientRect().width > 1);
+    const tg = sb || el; if (tg.getBoundingClientRect().width < 2) return null; tg.scrollIntoView({ block: 'nearest' }); await new Promise(r => setTimeout(r, 300));
+    const b = tg.getBoundingClientRect(), x = b.left + Math.min(b.width / 2, 40), y = b.top + Math.min(b.height / 2, 20), h = y >= 0 && y < innerHeight && document.elementFromPoint(x, y);
+    return { x, y, dpr: devicePixelRatio, ih: innerHeight, hit: !!h && (h === tg || tg.contains(h) || h.contains(tg)) }`);
   if (!pos || pos.__err) { bad.push(`[bàn phím] #/${route}: không thấy ô ${css}`); continue; }
   if (!pos.hit) { console.log(`bàn phím #/${route}: ${css} không chạm tới được khi chưa có bàn phím (ẩn/che) – bỏ qua`); continue; }
   const wb = await webBox(); if (!wb) { bad.push('[bàn phím] không đọc được khung WebView (uiautomator)'); break; }
