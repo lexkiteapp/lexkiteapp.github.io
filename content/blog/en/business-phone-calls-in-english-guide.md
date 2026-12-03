@@ -22,7 +22,7 @@ However, developing structured fluency for **business phone calls in english** t
 
 ## The Five-Stage Framework of Professional Business Calls
 
-Every successful cross-border voice interaction adheres to a well-defined five-phase conversational flow:
+Every successful cross-border voice interaction adheres to a well-defined five-phase conversational flow: (For calls with customers, especially complaints, see our [customer service English phrases](/en/blog/customer-service-english-phrases/).)
 
 1. **Greeting and Professional Identification:** State your full name, title, and organization clearly during the initial seconds.
 2. **Declaring Purpose and Connecting Extensions:** Concisely articulate why you are reaching out or identify the correct departmental representative.

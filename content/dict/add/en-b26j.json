@@ -1,0 +1,752 @@
+{
+ "profession": {
+  "mis": [
+   {
+    "w": "He is a doctor of profession.",
+    "r": "He is a doctor by profession.",
+    "why": "The fixed phrase uses by, not of: a doctor by profession."
+   },
+   {
+    "w": "Plumbing is a good profession for him.",
+    "r": "Plumbing is a good trade for him.",
+    "why": "Profession usually means a job needing long formal training, such as law or medicine; skilled manual work is a trade."
+   }
+  ],
+  "u": "Profession is narrower than job or occupation: it suggests years of study, a qualification and often a professional body, as with law, medicine, nursing or teaching. The profession can also mean all the people who do that work (the legal profession welcomed the change). Say someone is an engineer by profession. For skilled manual work such as plumbing, trade sounds more natural."
+ },
+ "proletariat": {
+  "mis": [
+   {
+    "w": "A proletariat demanded higher wages.",
+    "r": "The proletariat demanded higher wages.",
+    "why": "Proletariat names a whole social class, so it normally takes the, not a."
+   },
+   {
+    "w": "He is a proletariat from a mining town.",
+    "r": "He is a proletarian from a mining town.",
+    "why": "One person is a proletarian; proletariat is the collective class."
+   }
+  ],
+  "u": "Proletariat is a term from Marxist theory for wage workers who own no means of production. It sounds academic or political, so in everyday talk people say the working class instead. It is a collective noun, used with the and a singular or plural verb. The opposite class is the bourgeoisie, and an individual member is a proletarian."
+ },
+ "protest": {
+  "mis": [
+   {
+    "w": "They held a protest to the new law.",
+    "r": "They held a protest against the new law.",
+    "why": "As a noun, protest takes against (or over) the thing people oppose."
+   },
+   {
+    "w": "She left the room for protest.",
+    "r": "She left the room in protest.",
+    "why": "The fixed phrase is in protest, meaning as a way of showing disagreement."
+   }
+  ],
+  "u": "A protest can be a public event (thousands joined the protest) or simply a statement of disagreement (she resigned in protest). Demonstration is the more formal word for the event; rally suggests a gathering with speeches, often in support of something. Note the stress: the noun is PROtest, while the verb is proTEST. In American English the verb can take an object directly: protest the decision."
+ },
+ "qualification": {
+  "mis": [
+   {
+    "w": "She has a qualification of nursing.",
+    "r": "She has a qualification in nursing.",
+    "why": "Use in for the subject of a qualification."
+   },
+   {
+    "w": "What qualification do you need to be a pilot?",
+    "r": "What qualifications do you need to be a pilot?",
+    "why": "When asking about requirements in general, English normally uses the plural qualifications."
+   }
+  ],
+  "u": "Qualification is countable and often plural when talking about the exams, degrees and training a job requires (formal qualifications). It can also mean a skill or quality that makes you suitable (her main qualification is patience), or a limit added to a statement (I agree, with one qualification). Certificate is the physical document; qualification is the achievement it proves."
+ },
+ "rare": {
+  "mis": [
+   {
+    "w": "It is rare that he to be late.",
+    "r": "It is rare for him to be late.",
+    "why": "The pattern is it is rare for someone to do something."
+   },
+   {
+    "w": "Clean water is rare in the area after the flood.",
+    "r": "Clean water is scarce in the area after the flood.",
+    "why": "Rare means not often found; for supplies that are not enough to meet need, scarce is the usual word."
+   }
+  ],
+  "u": "Rare describes things that are seldom found or seldom happen (a rare bird, a rare visit). It differs from scarce, which stresses a shortage compared with demand. With meat it has a separate meaning: lightly cooked and still red inside. Common patterns include it is rare for someone to do something and the adverb rarely, which is often placed before the main verb."
+ },
+ "religion": {
+  "mis": [
+   {
+    "w": "He doesn't believe any religion.",
+    "r": "He doesn't believe in any religion.",
+    "why": "To accept that something is true or exists, use believe in."
+   },
+   {
+    "w": "In my country, the religion is important.",
+    "r": "In my country, religion is important.",
+    "why": "When speaking about religion in general, do not use the."
+   }
+  ],
+  "u": "Religion is uncountable when it means belief in a god or gods in general (the role of religion in society) and countable for a particular system (Buddhism and other religions). Faith is softer and more personal, while creed is formal and stresses a fixed set of beliefs. People practise or follow a religion, and you can convert to one."
+ },
+ "rifle": {
+  "mis": [
+   {
+    "w": "He shot the target by a rifle.",
+    "r": "He shot the target with a rifle.",
+    "why": "Use with for the tool or weapon used to do something."
+   },
+   {
+    "w": "She carried a rifle in her pocket.",
+    "r": "She carried a pistol in her pocket.",
+    "why": "A rifle is long and fired from the shoulder; a small gun held in one hand is a pistol or handgun."
+   }
+  ],
+  "u": "A rifle is a long gun fired from the shoulder, named after the spiral grooves (rifling) inside its barrel that make the bullet spin. That separates it from a shotgun, which fires many small pellets, and from a pistol or handgun. Gun is the general everyday word. You load, aim and fire a rifle. As a verb, rifle through means to search quickly and roughly."
+ },
+ "server": {
+  "mis": [
+   {
+    "w": "The website is down because the server is crash.",
+    "r": "The website is down because the server has crashed.",
+    "why": "Crash is a verb here, so it needs a proper tense, not is crash."
+   },
+   {
+    "w": "I saved the file in the server.",
+    "r": "I saved the file on the server.",
+    "why": "Data is stored on a server, just as it is on a computer or a disk."
+   }
+  ],
+  "u": "In computing, a server is a machine or program that supplies data or services to other computers, called clients. Files are on the server, and you connect to it. In restaurants, especially in American English, server is a gender-neutral word for a waiter or waitress. In tennis and volleyball, the server is the player who starts the point."
+ },
+ "signal": {
+  "mis": [
+   {
+    "w": "There is no signals here.",
+    "r": "There is no signal here.",
+    "why": "For phone or radio reception, signal is normally uncountable and singular."
+   },
+   {
+    "w": "He made a signal us to stop.",
+    "r": "He signalled us to stop.",
+    "why": "Make a signal does not take a direct object; use the verb signal someone to do something."
+   }
+  ],
+  "u": "A signal is anything that passes on information: a gesture, a light, a sound or an electronic wave. For phones and radio it often means reception (I've got no signal). Sign is more general and can be passive evidence, while a signal is usually sent on purpose. Common verbs include send, give and receive a signal. Signal is also a verb."
+ },
+ "skateboard": {
+  "mis": [
+   {
+    "w": "He goes to school by a skateboard.",
+    "r": "He goes to school on a skateboard.",
+    "why": "With by for transport there is no article; with an article, use on a skateboard."
+   },
+   {
+    "w": "She drives her skateboard to the park.",
+    "r": "She rides her skateboard to the park.",
+    "why": "You ride a skateboard, like a bike, not drive it."
+   }
+  ],
+  "u": "A skateboard is a narrow board on four wheels that you stand on and push along with one foot. You ride it, and the activity is skateboarding or simply skating. Skaters often call it a board, and the wooden top is the deck. Skateboard can also be used as a verb (they skateboarded down the hill), though go skateboarding is more common."
+ },
+ "smartphone": {
+  "mis": [
+   {
+    "w": "I read the news in my smartphone.",
+    "r": "I read the news on my smartphone.",
+    "why": "Content is seen or used on a device, so use on."
+   },
+   {
+    "w": "Smartphone has changed how we live.",
+    "r": "Smartphones have changed how we live.",
+    "why": "Smartphone is countable; to speak in general, use the plural or a smartphone."
+   }
+  ],
+  "u": "Smartphone stresses that the phone runs apps and connects to the internet, like a small computer. In everyday speech people usually just say phone, with mobile in British English and cell phone in American English. Handset is a technical or sales term. Things happen on a smartphone (play games on your smartphone), and apps are downloaded to it."
+ },
+ "software": {
+  "mis": [
+   {
+    "w": "I installed two new softwares.",
+    "r": "I installed two new software programs.",
+    "why": "Software is uncountable, so it has no plural; count programs or pieces of software."
+   },
+   {
+    "w": "This software is very usefully.",
+    "r": "This software is very useful.",
+    "why": "After be you need the adjective useful, not the adverb."
+   }
+  ],
+  "u": "Software is the general, uncountable word for programs that run on a device, as opposed to hardware, the physical machine. To count it, say a piece of software or a program. App usually means a single program for a phone or tablet. Typical verbs are install, run, update and uninstall software, and people often speak of software that runs on a system."
+ },
+ "standard": {
+  "mis": [
+   {
+    "w": "The food here is in a high standard.",
+    "r": "The food here is of a high standard.",
+    "why": "Quality is described with of: of a high standard."
+   },
+   {
+    "w": "Our products reach the international standard.",
+    "r": "Our products meet international standards.",
+    "why": "The usual verb is meet, and standards in this sense are often plural without the."
+   }
+  ],
+  "u": "A standard is a level of quality that is expected or reached (high standards of service), or an official rule used to measure things (safety standards). Things meet, maintain, raise or fall below a standard. Standard of living refers to how comfortably people live. As an adjective, standard means normal or usual (standard procedure), which is different from the noun's idea of quality."
+ },
+ "surface": {
+  "mis": [
+   {
+    "w": "There is dust in the surface of the table.",
+    "r": "There is dust on the surface of the table.",
+    "why": "Things lying on the outer layer are on the surface, not in it."
+   },
+   {
+    "w": "The surface of the lake was very calmly.",
+    "r": "The surface of the lake was very calm.",
+    "why": "After was you need the adjective calm, not the adverb."
+   }
+  ],
+  "u": "Surface is the outer or top layer of something, whether solid or liquid (the surface of the moon, the surface of the sea). Things are on the surface, and divers come to the surface. Figuratively, on the surface means judging by appearances, often before a contrast: on the surface he seemed calm. Top is narrower, while exterior suggests the outside of a building or object."
+ },
+ "synagogue": {
+  "mis": [
+   {
+    "w": "They go to the church on Saturday.",
+    "r": "They go to synagogue on Saturday.",
+    "why": "Jewish people worship in a synagogue, not a church, which is Christian."
+   },
+   {
+    "w": "She prays at the synagogue every Saturdays.",
+    "r": "She prays at the synagogue every Saturday.",
+    "why": "After every, use a singular noun."
+   }
+  ],
+  "u": "A synagogue is a building where Jewish people meet for worship, study and community events. Like church and school, it can be used without an article when the focus is the activity: they go to synagogue on Saturdays. Many Reform communities call their building a temple, and Yiddish speakers may use shul. The person who leads it is usually a rabbi."
+ },
+ "trainer": {
+  "mis": [
+   {
+    "w": "The trainer explained us the new system.",
+    "r": "The trainer explained the new system to us.",
+    "why": "Explain does not take the listener as a direct object; use explain something to someone."
+   },
+   {
+    "w": "He is a trainee who teaches new staff.",
+    "r": "He is a trainer who teaches new staff.",
+    "why": "The -er form is the teacher; a trainee is the person being trained."
+   }
+  ],
+  "u": "A trainer teaches practical skills, especially in sport, fitness, animals or workplace courses, so a personal trainer helps you exercise and a corporate trainer runs staff courses. Coach usually suggests a sports team or long-term guidance, and instructor fits fixed skills like driving or yoga. In British English, trainers are also sports shoes, so context matters."
+ },
+ "tube": {
+  "mis": [
+   {
+    "w": "I bought a tube toothpaste.",
+    "r": "I bought a tube of toothpaste.",
+    "why": "Containers take of before what they hold: a tube of toothpaste."
+   },
+   {
+    "w": "Water came out of the garden tube.",
+    "r": "Water came out of the garden hose.",
+    "why": "A long flexible tube for watering the garden is called a hose."
+   }
+  ],
+  "u": "A tube is a long, hollow cylinder for holding or carrying something, either rigid (a glass tube) or soft and squeezable (a tube of cream). Pipe is usually larger and fixed, carrying water or gas through buildings, while a hose is a long flexible tube for water. In London, the Tube is the informal name for the Underground railway."
+ },
+ "vampire": {
+  "mis": [
+   {
+    "w": "Vampires are drinking blood at night in stories.",
+    "r": "In stories, vampires drink blood at night.",
+    "why": "For habits and general truths, use the present simple, not the continuous."
+   },
+   {
+    "w": "She is afraid from vampires.",
+    "r": "She is afraid of vampires.",
+    "why": "Afraid is followed by of."
+   }
+  ],
+  "u": "A vampire is a creature from folklore and horror fiction that rises from the dead and drinks human blood, usually at night. Famous examples include Count Dracula. The word is also used figuratively for someone who drains others of energy or money (an energy vampire). A vampire bat is a real animal in Central and South America that feeds on blood."
+ },
+ "vase": {
+  "mis": [
+   {
+    "w": "She put the flowers on a vase.",
+    "r": "She put the flowers in a vase.",
+    "why": "Flowers go inside the container, so use in."
+   },
+   {
+    "w": "There is a vase with flowers fresh on the desk.",
+    "r": "There is a vase of fresh flowers on the desk.",
+    "why": "Adjectives come before the noun, and a vase of flowers is the natural phrase."
+   }
+  ],
+  "u": "A vase is an open container, usually decorative, for cut flowers or for display. Americans usually say it to rhyme with face or days, while British speakers say vahz. An urn is larger, often with a lid, and may hold ashes; a jar is for storing food. Fill a vase with water and arrange the flowers in it."
+ },
+ "volleyball": {
+  "mis": [
+   {
+    "w": "We played the volleyball after work.",
+    "r": "We played volleyball after work.",
+    "why": "Names of sports take no article after play."
+   },
+   {
+    "w": "He plays volleyball very good.",
+    "r": "He plays volleyball very well.",
+    "why": "To describe how someone plays, use the adverb well."
+   }
+  ],
+  "u": "Volleyball is a team sport in which two sides of six players hit a ball over a high net with their hands, trying to make it land on the other side. Beach volleyball is played on sand in pairs. The word also names the ball itself, so it can be countable (buy a new volleyball) or uncountable as the game (play volleyball)."
+ },
+ "yoga": {
+  "mis": [
+   {
+    "w": "I play yoga every morning.",
+    "r": "I do yoga every morning.",
+    "why": "Yoga is an activity, not a game, so English uses do, not play."
+   },
+   {
+    "w": "She takes a yogas class.",
+    "r": "She takes a yoga class.",
+    "why": "Yoga is uncountable, and as a noun before another noun it stays singular."
+   }
+  ],
+  "u": "Yoga combines body postures, breathing and meditation, and comes from ancient Indian tradition. It is uncountable, so say do yoga or practise yoga, never play yoga or a yoga. It often works like an adjective before nouns: yoga class, yoga mat, yoga teacher. Styles include hatha and hot yoga. The individual poses are called asanas or simply poses."
+ },
+ "agent": {
+  "mis": [
+   {
+    "w": "She works as agent for a football player.",
+    "r": "She works as an agent for a football player.",
+    "why": "Agent is countable, so a singular job title needs an article after as."
+   },
+   {
+    "w": "We booked the tickets by our travel agent.",
+    "r": "We booked the tickets through our travel agent.",
+    "why": "When someone arranges something for you, use through."
+   }
+  ],
+  "u": "An agent acts or does business on behalf of another person or company: a travel agent books holidays, an estate agent sells houses, and a literary agent finds publishers for writers. You do something through an agent. Representative is broader and more formal, while broker is used for finance and insurance. A secret agent is a spy, a separate everyday meaning."
+ },
+ "album": {
+  "mis": [
+   {
+    "w": "I put the photos on an album.",
+    "r": "I put the photos in an album.",
+    "why": "Photos are placed inside the pages of an album, so use in."
+   },
+   {
+    "w": "The band produced a new album last month.",
+    "r": "The band released a new album last month.",
+    "why": "When an album becomes available to the public, the natural verb is release."
+   }
+  ],
+  "u": "Album has two common meanings: a book with blank pages for keeping photos, stamps or similar items, and a collection of music tracks released together. For music, bands record and release albums, and a first one is a debut album. An LP is the vinyl format, and EP is a short album. A scrapbook mixes photos with tickets and notes."
+ },
+ "antonym": {
+  "mis": [
+   {
+    "w": "Cold is the antonym with hot.",
+    "r": "Cold is the antonym of hot.",
+    "why": "Use antonym of (or antonym for), not with."
+   },
+   {
+    "w": "Big and large are antonyms.",
+    "r": "Big and large are synonyms.",
+    "why": "Words with the same meaning are synonyms; antonyms have opposite meanings."
+   }
+  ],
+  "u": "Antonym is a technical word from language study for a word with the opposite meaning, as hot is to cold. In everyday speech people simply say the opposite of. A word can have several antonyms depending on its sense, so light is opposed to dark and also to heavy. It pairs naturally with synonym, its own opposite in meaning."
+ },
+ "attraction": {
+  "mis": [
+   {
+    "w": "The castle is a famous tourist attractive.",
+    "r": "The castle is a famous tourist attraction.",
+    "why": "Attractive is an adjective; after a famous tourist you need the noun attraction."
+   },
+   {
+    "w": "She felt a strong attraction for him.",
+    "r": "She felt a strong attraction to him.",
+    "why": "Feelings of being drawn to a person are attraction to someone."
+   }
+  ],
+  "u": "As a countable noun, an attraction is a place or event people want to visit (the city's main attractions). As an uncountable noun, attraction is the feeling of liking or being drawn to someone or something (physical attraction). A sight is used mainly in see the sights, while landmark stresses a well-known building. Draw is informal and means something that pulls crowds."
+ },
+ "base": {
+  "mis": [
+   {
+    "w": "The company has its base on Singapore.",
+    "r": "The company has its base in Singapore.",
+    "why": "With cities and countries, use in."
+   },
+   {
+    "w": "The company is base in Hanoi.",
+    "r": "The company is based in Hanoi.",
+    "why": "The adjective form is based, the past participle of the verb base."
+   }
+  ],
+  "u": "Base can mean the main place where a person or organization works from (the company's base in Singapore), a military site (an army base), or the starting point from which something develops. The most common related form is be based in a place or be based on an idea. Headquarters is the main office of a large organization, while hub suggests a busy centre of activity."
+ },
+ "cage": {
+  "mis": [
+   {
+    "w": "The parrot lives on a cage.",
+    "r": "The parrot lives in a cage.",
+    "why": "An animal is inside a cage, so use in."
+   },
+   {
+    "w": "The farmer kept the sheep in a cage in the field.",
+    "r": "The farmer kept the sheep in a pen in the field.",
+    "why": "A fenced area outdoors for farm animals is a pen, not a cage."
+   }
+  ],
+  "u": "A cage is a structure of bars or wire that keeps an animal or bird shut in. A pen is an open fenced area for farm animals, a coop is for chickens, and a hutch is a small box for rabbits; enclosure is the general zoo word. Figuratively, feeling caged means feeling trapped. The bones around your chest are called the rib cage."
+ },
+ "canal": {
+  "mis": [
+   {
+    "w": "We took a boat in the canal.",
+    "r": "We took a boat along the canal.",
+    "why": "For travelling the length of a canal, use along or on."
+   },
+   {
+    "w": "The river canal was dug in the 1800s.",
+    "r": "The canal was dug in the 1800s.",
+    "why": "A canal is man-made; a river is natural, so they are not combined like this."
+   }
+  ],
+  "u": "A canal is a waterway built by people, for boats, shipping or irrigation, which separates it from a river or stream that formed naturally. Boats travel along or on a canal, and houses stand beside it. Channel is broader and can be natural. In biology, canal also names a narrow tube in the body, such as the ear canal."
+ },
+ "champion": {
+  "mis": [
+   {
+    "w": "She is the champion of the national tennis.",
+    "r": "She is the national tennis champion.",
+    "why": "The sport and level go before champion as modifiers."
+   },
+   {
+    "w": "He is a champion for the poor.",
+    "r": "He is a champion of the poor.",
+    "why": "A person who supports a cause is a champion of it."
+   }
+  ],
+  "u": "A champion is the person or team that has won a competition, often with a modifier: world champion, defending champion. A second meaning is someone who publicly fights for a cause or group (a champion of women's rights). Winner is general and can apply to any single contest, while champion suggests a title. Champion can also be a verb: to champion a cause."
+ },
+ "disk": {
+  "mis": [
+   {
+    "w": "Save the files in the disk.",
+    "r": "Save the files to the disk.",
+    "why": "Saving moves data to a storage device; data then sits on it."
+   },
+   {
+    "w": "My computer has no more disk spaces.",
+    "r": "My computer has no more disk space.",
+    "why": "Space meaning room for data is uncountable."
+   }
+  ],
+  "u": "Disk is a flat round object, and in computing a storage device such as a hard disk. The spelling disk is standard for computers in both British and American English, while disc is preferred in British English for CDs, DVDs and the discs in your spine. Data is saved to a disk and stored on it. Running out of disk space means storage is full."
+ },
+ "flu": {
+  "mis": [
+   {
+    "w": "I have a flu since Monday.",
+    "r": "I have had the flu since Monday.",
+    "why": "Flu usually takes the (or no article), and since needs the present perfect."
+   },
+   {
+    "w": "I think I have flu, I just sneezed twice.",
+    "r": "I think I have a cold; I just sneezed twice.",
+    "why": "A mild illness with sneezing is a cold; flu is more serious, with fever and aches."
+   }
+  ],
+  "u": "Flu is the short, everyday form of influenza, a viral illness with fever, aches and tiredness. Americans usually say the flu, while British speakers often say flu or the flu. Learners often use it for any minor illness, but a runny nose and sneezing are usually a cold. People catch or come down with the flu, and many get a flu shot each autumn."
+ },
+ "gorilla": {
+  "mis": [
+   {
+    "w": "Gorillas is the largest apes.",
+    "r": "Gorillas are the largest apes.",
+    "why": "A plural subject needs the plural verb are."
+   },
+   {
+    "w": "The gorilla is a kind of monkey.",
+    "r": "The gorilla is a kind of ape.",
+    "why": "Gorillas are apes, which have no tail; monkeys are a different group."
+   }
+  ],
+  "u": "A gorilla is the largest of the great apes, living in the forests of Central Africa. Adult males are called silverbacks because of the grey hair on their backs. Learners often call apes monkeys, but scientists keep them apart: apes have no tail. Informally, gorilla can describe a big, rough man, but this use can sound insulting."
+ },
+ "grain": {
+  "mis": [
+   {
+    "w": "We need two grains of rices.",
+    "r": "We need two grains of rice.",
+    "why": "Rice is uncountable, so it has no plural after of."
+   },
+   {
+    "w": "There isn't a grain of truths in it.",
+    "r": "There isn't a grain of truth in it.",
+    "why": "In the idiom a grain of truth, truth is uncountable."
+   }
+  ],
+  "u": "Grain is uncountable for the seeds of crops like wheat, rice and barley grown for food (grain prices rose), and countable for a single tiny piece (a grain of rice, a grain of sand). Cereal often means the same crops but also breakfast food. Figuratively, a grain of truth means a small amount, and wood grain is the pattern of fibres in wood."
+ },
+ "gram": {
+  "mis": [
+   {
+    "w": "Add 200 gram of sugar.",
+    "r": "Add 200 grams of sugar.",
+    "why": "After a number greater than one, gram takes the plural s."
+   },
+   {
+    "w": "The bag weighs 500 grams sugar.",
+    "r": "The bag holds 500 grams of sugar.",
+    "why": "A measurement before a substance needs of."
+   }
+  ],
+  "u": "A gram is a metric unit of weight, one thousandth of a kilogram, used for food labels, recipes and science. The usual abbreviation is g, written with no full stop and no plural (500 g). British English also uses the spelling gramme, though gram is now common everywhere. Measurements follow the pattern number plus grams of something."
+ },
+ "impression": {
+  "mis": [
+   {
+    "w": "She did a good impression at the interview.",
+    "r": "She made a good impression at the interview.",
+    "why": "The fixed collocation is make an impression; do an impression means imitate someone."
+   },
+   {
+    "w": "I was in the impression that the shop was open.",
+    "r": "I was under the impression that the shop was open.",
+    "why": "The idiom is under the impression, used for a belief that may be wrong."
+   }
+  ],
+  "u": "Impression is the idea or feeling you form about someone or something, especially quickly: first impressions count. You make an impression on someone, and something can give the impression that it is true. Under the impression suggests a belief that turned out wrong. Do an impression of someone means imitate them for fun, which is a separate meaning."
+ },
+ "innocent": {
+  "mis": [
+   {
+    "w": "The court found him innocent from the crime.",
+    "r": "The court found him innocent of the crime.",
+    "why": "Innocent is followed by of when naming the crime."
+   },
+   {
+    "w": "He is innocence.",
+    "r": "He is innocent.",
+    "why": "Innocence is the noun; after is you need the adjective innocent."
+   }
+  ],
+  "u": "Innocent describes someone who has not done wrong, especially not committed a crime (innocent of murder). In court, the formal verdict is not guilty, though innocent is common in speech. It also describes victims who did nothing to deserve harm (innocent bystanders) and things done without bad intention (an innocent question). Applied to people, it can also mean naive about the world."
+ },
+ "kilogram": {
+  "mis": [
+   {
+    "w": "My bag weighs 23 kilogram.",
+    "r": "My bag weighs 23 kilograms.",
+    "why": "After a number greater than one, kilogram takes the plural s."
+   },
+   {
+    "w": "Rice costs two dollars a kilogram of.",
+    "r": "Rice costs two dollars a kilogram.",
+    "why": "For price per unit, say a kilogram or per kilogram, with no of."
+   }
+  ],
+  "u": "A kilogram is the basic metric unit of mass, equal to 1,000 grams. In everyday speech it is usually shortened to kilo, and on labels to kg (with no plural s). The verb weigh is followed directly by the amount: I weigh 60 kilograms. British English sometimes writes kilogramme. For prices, use a kilogram or per kilogram."
+ },
+ "patriot": {
+  "mis": [
+   {
+    "w": "He is very patriot.",
+    "r": "He is very patriotic.",
+    "why": "Patriot is a noun; after very you need the adjective patriotic."
+   },
+   {
+    "w": "Patriots love to their country.",
+    "r": "Patriots love their country.",
+    "why": "Love takes a direct object with no to."
+   }
+  ],
+  "u": "A patriot is a person who loves their country and is ready to support or defend it. The word is usually positive, unlike nationalist, which can suggest believing your nation is better than others. The adjective is patriotic and the noun for the feeling is patriotism. In politics, calling yourself a true patriot can be used to question other people's loyalty."
+ },
+ "production": {
+  "mis": [
+   {
+    "w": "The factory increased its productions.",
+    "r": "The factory increased its production.",
+    "why": "Meaning the amount produced, production is uncountable."
+   },
+   {
+    "w": "The company's productivity of cars rose by ten percent.",
+    "r": "The company's production of cars rose by ten percent.",
+    "why": "Productivity is how efficiently people work; production is the amount made."
+   }
+  ],
+  "u": "Production refers to the process of making goods in large amounts, or to the quantity made (oil production fell). It is usually uncountable in these senses. Don't confuse it with productivity, which measures efficiency, or product, which is the thing made. A production can also be a countable film, play or show (a new production of Hamlet)."
+ },
+ "respect": {
+  "mis": [
+   {
+    "w": "We should have respect to our teachers.",
+    "r": "We should have respect for our teachers.",
+    "why": "As a noun, respect takes for."
+   },
+   {
+    "w": "She earned many respects from her colleagues.",
+    "r": "She earned a lot of respect from her colleagues.",
+    "why": "Respect is uncountable here; respects means formal greetings, as in pay your respects."
+   }
+  ],
+  "u": "Respect is uncountable when it means admiring someone or treating people well (respect for elders). You show, earn, gain or lose respect. The plural respects is used only in polite phrases like pay your respects, especially at a funeral. In this respect means in this detail. Esteem is more formal, and admiration is warmer and more emotional."
+ },
+ "risk": {
+  "mis": [
+   {
+    "w": "Smoking increases the risk for cancer.",
+    "r": "Smoking increases the risk of cancer.",
+    "why": "Risk is followed by of before the bad result."
+   },
+   {
+    "w": "He made a big risk by quitting his job.",
+    "r": "He took a big risk by quitting his job.",
+    "why": "The natural verb is take a risk, not make."
+   }
+  ],
+  "u": "Risk is the possibility that something bad will happen, usually followed by of (the risk of injury). People take risks or run the risk of something, and someone who could be harmed is at risk. Danger is the threat itself, while risk is the probability. Hazard often means a specific thing that may cause harm, such as a fire hazard."
+ },
+ "royal": {
+  "mis": [
+   {
+    "w": "We saw the royal at the palace.",
+    "r": "We saw a royal at the palace.",
+    "why": "As a noun meaning a member of the royal family, royal is countable and normally takes a."
+   },
+   {
+    "w": "The palace looked very royalty.",
+    "r": "The palace looked very regal.",
+    "why": "Royalty is a noun; to describe something that looks grand like a king, use regal."
+   }
+  ],
+  "u": "Royal means belonging to or connected with a king or queen (the royal family, a royal palace). Regal describes how something looks or behaves, grand and dignified, while royal states an actual link to the monarchy. Informally, the royals means members of the royal family, especially in Britain. Many British institutions use it in their names, such as the Royal Mail."
+ },
+ "sand": {
+  "mis": [
+   {
+    "w": "The children played in the sands.",
+    "r": "The children played in the sand.",
+    "why": "Sand is uncountable in everyday use; the sands is a literary form for a large area."
+   },
+   {
+    "w": "I got a sand in my eye.",
+    "r": "I got a grain of sand in my eye.",
+    "why": "Sand cannot take a; for one tiny piece, say a grain of sand."
+   }
+  ],
+  "u": "Sand is uncountable: you lie on the sand, play in the sand, or get sand in your shoes. To refer to one piece, say a grain of sand. The plural sands appears in literary or fixed phrases for large areas (the desert sands) and the image of time running out (the sands of time). As a verb, sand means to smooth wood with sandpaper."
+ },
+ "sexual": {
+  "mis": [
+   {
+    "w": "The company has rules against sex harassment.",
+    "r": "The company has rules against sexual harassment.",
+    "why": "The fixed term uses the adjective sexual: sexual harassment."
+   },
+   {
+    "w": "Biology class covered sexy reproduction in plants.",
+    "r": "Biology class covered sexual reproduction in plants.",
+    "why": "Sexy means attractive; the neutral scientific word is sexual."
+   }
+  ],
+  "u": "Sexual is the neutral, factual adjective for anything connected with sex, reproduction or gender, used in law, medicine and biology (sexual health, sexual reproduction). Do not confuse it with sexy, which means attractive and is informal. Erotic suggests something intended to arouse desire. In workplace policy, the key term is sexual harassment, meaning unwanted sexual behavior."
+ },
+ "snack": {
+  "mis": [
+   {
+    "w": "Let's eat some snack before the meeting.",
+    "r": "Let's eat a snack before the meeting.",
+    "why": "Snack is countable, so use a snack or some snacks."
+   },
+   {
+    "w": "I usually make a snack at four o'clock.",
+    "r": "I usually have a snack at four o'clock.",
+    "why": "The usual verb for eating a snack is have; make means prepare it."
+   }
+  ],
+  "u": "A snack is a small amount of food eaten between meals, such as fruit, crisps or a biscuit. It is countable: have a snack, healthy snacks. A bite to eat is an informal phrase for a quick light meal, and refreshments are snacks and drinks served at an event. Snack is also a verb meaning to eat between meals: try not to snack late at night."
+ },
+ "substance": {
+  "mis": [
+   {
+    "w": "Water is the most common substances on Earth.",
+    "r": "Water is the most common substance on Earth.",
+    "why": "After the most common with a singular subject, use the singular substance."
+   },
+   {
+    "w": "His speech had no substances.",
+    "r": "His speech had no substance.",
+    "why": "In the sense of real meaning or value, substance is uncountable."
+   }
+  ],
+  "u": "Substance usually means a type of solid, liquid or gas with particular properties (a sticky substance, toxic substances). It is common in science and safety writing, and illegal substances means drugs. Material often refers to what objects are made of, while stuff is the informal choice. Uncountable substance also means real meaning or importance: an argument without substance."
+ },
+ "talent": {
+  "mis": [
+   {
+    "w": "She has a talent in drawing.",
+    "r": "She has a talent for drawing.",
+    "why": "The usual preposition is for: a talent for something."
+   },
+   {
+    "w": "He is a very talent musician.",
+    "r": "He is a very talented musician.",
+    "why": "Talent is a noun; to describe a person, use the adjective talented."
+   }
+  ],
+  "u": "Talent is a natural ability to do something well, often without much training. It can be countable (she has many talents) or uncountable (a player with real talent). Use a talent for something. Gift is close but sounds more special, while aptitude is formal and often used in testing. Talent can also mean talented people as a group: the company attracts young talent."
+ },
+ "trick": {
+  "mis": [
+   {
+    "w": "They made a trick on their teacher.",
+    "r": "They played a trick on their teacher.",
+    "why": "The fixed phrase is play a trick on someone."
+   },
+   {
+    "w": "He showed us a trick with cards magic.",
+    "r": "He showed us a magic trick with cards.",
+    "why": "Magic goes before trick as a modifier: a magic trick."
+   }
+  ],
+  "u": "A trick can be a clever act to entertain (a card trick) or something done to fool someone (they played a trick on me). It also means a useful method: the trick is to stay calm. Prank stresses harmless fun, while ruse and ploy are more formal and suggest a plan to deceive. The idiom do the trick means achieve the result you want."
+ },
+ "union": {
+  "mis": [
+   {
+    "w": "The workers joined to a union.",
+    "r": "The workers joined a union.",
+    "why": "Join takes a direct object with no to."
+   },
+   {
+    "w": "She is a member of the union of teachers.",
+    "r": "She is a member of the teachers' union.",
+    "why": "The usual pattern puts the group before union: the teachers' union."
+   }
+  ],
+  "u": "A union is an organization of workers who act together to protect their pay and conditions, called a trade union in British English and a labor union in American English. People join, form or belong to a union. More broadly, union means a joining of groups or states (the European Union) or, formally, a marriage. Guild is an older word for a craft association."
+ },
+ "violent": {
+  "mis": [
+   {
+    "w": "The film has too many violent.",
+    "r": "The film has too much violence.",
+    "why": "Violent is an adjective; the uncountable noun is violence."
+   },
+   {
+    "w": "He reacted violent when they arrested him.",
+    "r": "He reacted violently when they arrested him.",
+    "why": "To describe how someone acts, use the adverb violently."
+   }
+  ],
+  "u": "Violent describes actions or people that use physical force to hurt or damage (violent crime, a violent man). It is also used for strong natural forces or feelings, such as a violent storm or a violent argument. Aggressive is broader and can describe attitudes without physical harm, while brutal stresses cruelty. The noun is violence and the adverb is violently."
+ }
+}

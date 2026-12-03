@@ -128,6 +128,8 @@ Furthermore, strengthening your conference networking skills through [networking
 
 ---
 
+For the coding part of an engineering interview, see our [tech interview English](/en/blog/tech-interview-english-for-software-engineers/) phrases for thinking aloud.
+
 ## Hone Your Interview Delivery and Fluency with Lexkite
 
 Drafting structured STAR answers on paper is merely the beginning. Under the adrenaline and pressure of a live interview panel, the ability to articulate complex technical ideas clearly and authoritatively makes the difference between an offer and a rejection.

@@ -133,3 +133,5 @@ A persistent plateau at band 6.0 indicates that you are understanding general gi
 
 Choose your version first with [IELTS General vs Academic for immigration](/en/blog/ielts-general-vs-academic-immigration/), or compare tests with [PTE vs IELTS for Australia](/en/blog/pte-vs-ielts-australia/).
 
+
+Still deciding between online and centre-based tests? Read [Duolingo English Test vs IELTS](/en/blog/duolingo-english-test-vs-ielts/) before you book.

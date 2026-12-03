@@ -1,0 +1,826 @@
+{
+ "usage": {
+  "ipaUS": "/ˈjuːsədʒ/",
+  "col": [
+   "data usage",
+   "energy usage",
+   "water usage",
+   "heavy usage",
+   "common usage",
+   "usage limit"
+  ],
+  "syn": [
+   "use",
+   "utilization",
+   "consumption"
+  ]
+ },
+ "verbal": {
+  "ipaUS": "/ˈvɜːrbl/",
+  "col": [
+   "verbal agreement",
+   "verbal warning",
+   "verbal communication",
+   "verbal instructions",
+   "verbal skills",
+   "verbal promise"
+  ],
+  "syn": [
+   "oral",
+   "spoken",
+   "unwritten"
+  ]
+ },
+ "vitamin": {
+  "ipaUS": "/ˈvaɪtəmɪn/",
+  "col": [
+   "vitamin C",
+   "vitamin D",
+   "vitamin supplement",
+   "vitamin deficiency",
+   "rich in vitamins",
+   "take vitamins"
+  ],
+  "syn": [
+   "supplement",
+   "nutrient"
+  ]
+ },
+ "wellness": {
+  "ipaUS": "/ˈwelnəs/",
+  "col": [
+   "wellness program",
+   "wellness center",
+   "health and wellness",
+   "employee wellness",
+   "wellness retreat",
+   "promote wellness"
+  ],
+  "syn": [
+   "health",
+   "well-being",
+   "fitness"
+  ]
+ },
+ "admission": {
+  "ipaUS": "/ədˈmɪʃn/",
+  "col": [
+   "admission fee",
+   "free admission",
+   "admission ticket",
+   "gain admission to",
+   "admission charge",
+   "price of admission"
+  ],
+  "syn": [
+   "entry",
+   "entrance",
+   "access",
+   "admittance"
+  ]
+ },
+ "audit": {
+  "ipaUS": "/ˈɔːdɪt/",
+  "col": [
+   "financial audit",
+   "annual audit",
+   "carry out an audit",
+   "internal audit",
+   "external audit",
+   "tax audit",
+   "audit report"
+  ],
+  "syn": [
+   "inspection",
+   "review",
+   "examination",
+   "check"
+  ]
+ },
+ "contraction": {
+  "ipaUS": "/kənˈtrækʃn/",
+  "col": [
+   "economic contraction",
+   "market contraction",
+   "sharp contraction",
+   "slight contraction",
+   "contraction in demand",
+   "period of contraction"
+  ],
+  "syn": [
+   "shrinking",
+   "shrinkage",
+   "reduction",
+   "decline"
+  ]
+ },
+ "couple": {
+  "ipaUS": "/ˈkʌpl/",
+  "col": [
+   "married couple",
+   "young couple",
+   "a couple of days",
+   "a couple of times",
+   "elderly couple",
+   "the happy couple"
+  ],
+  "syn": [
+   "pair",
+   "duo",
+   "twosome"
+  ]
+ },
+ "cycle": {
+  "ipaUS": "/ˈsaɪkl/",
+  "col": [
+   "life cycle",
+   "economic cycle",
+   "business cycle",
+   "vicious cycle",
+   "break the cycle",
+   "cycle of poverty"
+  ],
+  "syn": [
+   "circle",
+   "pattern",
+   "sequence",
+   "round"
+  ]
+ },
+ "data": {
+  "ipaUS": "/ˈdeɪtə/",
+  "col": [
+   "collect data",
+   "data analysis",
+   "raw data",
+   "data protection",
+   "personal data",
+   "data set",
+   "analyze the data"
+  ],
+  "syn": [
+   "information",
+   "figures",
+   "statistics",
+   "facts"
+  ]
+ },
+ "deck": {
+  "ipaUS": "/dek/",
+  "col": [
+   "upper deck",
+   "lower deck",
+   "sun deck",
+   "on deck",
+   "below deck",
+   "wooden deck",
+   "build a deck"
+  ],
+  "syn": [
+   "platform",
+   "terrace",
+   "patio"
+  ]
+ },
+ "drama": {
+  "ipaUS": "/ˈdrɑːmə/",
+  "col": [
+   "television drama",
+   "drama school",
+   "period drama",
+   "drama class",
+   "high drama",
+   "family drama"
+  ],
+  "syn": [
+   "play",
+   "theatre",
+   "excitement"
+  ]
+ },
+ "elegant": {
+  "ipaUS": "/ˈelɪɡənt/",
+  "col": [
+   "elegant design",
+   "elegant restaurant",
+   "elegant dress",
+   "elegant solution",
+   "simple and elegant",
+   "look elegant"
+  ],
+  "syn": [
+   "stylish",
+   "graceful",
+   "refined",
+   "chic",
+   "sophisticated"
+  ]
+ },
+ "excellence": {
+  "ipaUS": "/ˈeksələns/",
+  "col": [
+   "award for excellence",
+   "commitment to excellence",
+   "academic excellence",
+   "center of excellence",
+   "pursuit of excellence",
+   "standard of excellence"
+  ],
+  "syn": [
+   "quality",
+   "superiority",
+   "distinction",
+   "merit"
+  ]
+ },
+ "fatigue": {
+  "ipaUS": "/fəˈtiːɡ/",
+  "col": [
+   "suffer from fatigue",
+   "driver fatigue",
+   "chronic fatigue",
+   "mental fatigue",
+   "physical fatigue",
+   "signs of fatigue"
+  ],
+  "syn": [
+   "exhaustion",
+   "tiredness",
+   "weariness",
+   "lethargy"
+  ]
+ },
+ "franchise": {
+  "ipaUS": "/ˈfræntʃaɪz/",
+  "col": [
+   "franchise owner",
+   "fast food franchise",
+   "franchise agreement",
+   "buy a franchise",
+   "franchise fee",
+   "run a franchise"
+  ],
+  "syn": [
+   "license",
+   "concession",
+   "dealership"
+  ]
+ },
+ "gallon": {
+  "ipaUS": "/ˈɡælən/",
+  "col": [
+   "per gallon",
+   "gallons of water",
+   "miles per gallon",
+   "a gallon of milk",
+   "a gallon of paint",
+   "price per gallon"
+  ],
+  "syn": [
+   "gal",
+   "four quarts"
+  ]
+ },
+ "impatient": {
+  "ipaUS": "/ɪmˈpeɪʃnt/",
+  "col": [
+   "impatient customer",
+   "grow impatient",
+   "get impatient",
+   "impatient with",
+   "impatient for",
+   "impatient to leave"
+  ],
+  "syn": [
+   "restless",
+   "eager",
+   "irritable",
+   "edgy"
+  ]
+ },
+ "induction": {
+  "ipaUS": "/ɪnˈdʌkʃn/",
+  "col": [
+   "induction program",
+   "induction training",
+   "induction day",
+   "induction session",
+   "staff induction",
+   "induction course"
+  ],
+  "syn": [
+   "orientation",
+   "onboarding",
+   "initiation",
+   "introduction"
+  ]
+ },
+ "inspection": {
+  "ipaUS": "/ɪnˈspekʃn/",
+  "col": [
+   "safety inspection",
+   "carry out an inspection",
+   "routine inspection",
+   "close inspection",
+   "pass an inspection",
+   "on closer inspection"
+  ],
+  "syn": [
+   "examination",
+   "check",
+   "audit",
+   "review"
+  ]
+ },
+ "item": {
+  "ipaUS": "/ˈaɪtəm/",
+  "col": [
+   "household item",
+   "item on the agenda",
+   "news item",
+   "luxury item",
+   "item of clothing",
+   "single item"
+  ],
+  "syn": [
+   "object",
+   "entry",
+   "article",
+   "thing"
+  ]
+ },
+ "memorandum": {
+  "ipaUS": "/ˌmeməˈrændəm/",
+  "col": [
+   "memorandum of understanding",
+   "issue a memorandum",
+   "internal memorandum",
+   "send a memorandum",
+   "confidential memorandum",
+   "draft a memorandum"
+  ],
+  "syn": [
+   "memo",
+   "note",
+   "notice",
+   "circular"
+  ]
+ },
+ "parade": {
+  "ipaUS": "/pəˈreɪd/",
+  "col": [
+   "holiday parade",
+   "parade route",
+   "victory parade",
+   "military parade",
+   "watch the parade",
+   "march in a parade"
+  ],
+  "syn": [
+   "procession",
+   "march",
+   "cavalcade"
+  ]
+ },
+ "patience": {
+  "ipaUS": "/ˈpeɪʃns/",
+  "col": [
+   "thank you for your patience",
+   "lose patience",
+   "have patience",
+   "run out of patience",
+   "test someone's patience",
+   "require patience"
+  ],
+  "syn": [
+   "tolerance",
+   "calmness",
+   "composure",
+   "forbearance"
+  ]
+ },
+ "projection": {
+  "ipaUS": "/prəˈdʒekʃn/",
+  "col": [
+   "sales projection",
+   "financial projection",
+   "revenue projection",
+   "growth projection",
+   "make a projection",
+   "exceed projections"
+  ],
+  "syn": [
+   "forecast",
+   "estimate",
+   "prediction"
+  ]
+ },
+ "route": {
+  "ipaUS": "/ruːt/",
+  "col": [
+   "trade route",
+   "bus route",
+   "escape route",
+   "the quickest route",
+   "alternative route",
+   "route to success"
+  ],
+  "syn": [
+   "path",
+   "way",
+   "road",
+   "course"
+  ]
+ },
+ "site": {
+  "ipaUS": "/saɪt/",
+  "col": [
+   "building site",
+   "historic site",
+   "construction site",
+   "on site",
+   "site visit",
+   "choose a site"
+  ],
+  "syn": [
+   "location",
+   "place",
+   "spot",
+   "position"
+  ]
+ },
+ "stimulus": {
+  "ipaUS": "/ˈstɪmjələs/",
+  "col": [
+   "economic stimulus",
+   "stimulus package",
+   "fiscal stimulus",
+   "stimulus plan",
+   "provide a stimulus",
+   "stimulus spending"
+  ],
+  "syn": [
+   "boost",
+   "incentive",
+   "spur",
+   "impetus"
+  ]
+ },
+ "stress": {
+  "ipaUS": "/stres/",
+  "col": [
+   "under stress",
+   "reduce stress",
+   "work-related stress",
+   "cope with stress",
+   "stress levels",
+   "place stress on"
+  ],
+  "syn": [
+   "pressure",
+   "strain",
+   "tension",
+   "emphasis"
+  ]
+ },
+ "suite": {
+  "ipaUS": "/swiːt/",
+  "col": [
+   "hotel suite",
+   "office suite",
+   "executive suite",
+   "presidential suite",
+   "honeymoon suite",
+   "book a suite"
+  ],
+  "syn": [
+   "apartment",
+   "rooms",
+   "chambers"
+  ]
+ },
+ "symbol": {
+  "ipaUS": "/ˈsɪmbl/",
+  "col": [
+   "national symbol",
+   "status symbol",
+   "symbol of peace",
+   "chemical symbol",
+   "a powerful symbol",
+   "become a symbol"
+  ],
+  "syn": [
+   "sign",
+   "emblem",
+   "icon",
+   "token"
+  ]
+ },
+ "ton": {
+  "ipaUS": "/tʌn/",
+  "col": [
+   "tons of",
+   "metric ton",
+   "a ton of",
+   "ten tons",
+   "weigh a ton",
+   "per ton"
+  ],
+  "syn": [
+   "tonne",
+   "metric ton"
+  ]
+ },
+ "visa": {
+  "ipaUS": "/ˈviːzə/",
+  "col": [
+   "apply for a visa",
+   "work visa",
+   "tourist visa",
+   "student visa",
+   "visa application",
+   "issue a visa"
+  ],
+  "syn": [
+   "permit",
+   "entry permit",
+   "authorization"
+  ]
+ },
+ "adapter": {
+  "ipaUS": "/əˈdæptər/",
+  "col": [
+   "power adapter",
+   "travel adapter",
+   "plug adapter",
+   "USB adapter",
+   "AC adapter",
+   "laptop adapter"
+  ],
+  "syn": [
+   "converter",
+   "connector",
+   "plug"
+  ]
+ },
+ "antique": {
+  "ipaUS": "/ænˈtiːk/",
+  "col": [
+   "antique shop",
+   "antique furniture",
+   "antique dealer",
+   "valuable antique",
+   "collect antiques",
+   "antique fair"
+  ],
+  "syn": [
+   "heirloom",
+   "relic",
+   "collectible",
+   "curio"
+  ]
+ },
+ "assassin": {
+  "ipaUS": "/əˈsæsn/",
+  "col": [
+   "hired assassin",
+   "would-be assassin",
+   "professional assassin",
+   "political assassin",
+   "the assassin's bullet"
+  ],
+  "syn": [
+   "killer",
+   "hitman",
+   "murderer"
+  ]
+ },
+ "automobile": {
+  "ipaUS": "/ˈɔːtəməbiːl/",
+  "col": [
+   "automobile industry",
+   "automobile insurance",
+   "automobile accident",
+   "automobile manufacturer",
+   "automobile dealer"
+  ],
+  "syn": [
+   "car",
+   "motor vehicle",
+   "motorcar",
+   "vehicle"
+  ]
+ },
+ "brochure": {
+  "ipaUS": "/broʊˈʃʊr/",
+  "col": [
+   "travel brochure",
+   "product brochure",
+   "glossy brochure",
+   "company brochure",
+   "free brochure",
+   "request a brochure"
+  ],
+  "syn": [
+   "pamphlet",
+   "booklet",
+   "leaflet",
+   "catalogue"
+  ]
+ },
+ "buffet": {
+  "ipaUS": "/bəˈfeɪ/",
+  "col": [
+   "breakfast buffet",
+   "buffet lunch",
+   "all-you-can-eat buffet",
+   "cold buffet",
+   "buffet dinner",
+   "hot buffet"
+  ],
+  "syn": [
+   "smorgasbord",
+   "spread",
+   "self-service meal"
+  ]
+ },
+ "carton": {
+  "ipaUS": "/ˈkɑːrtn/",
+  "col": [
+   "carton of milk",
+   "cardboard carton",
+   "juice carton",
+   "egg carton",
+   "shipping carton",
+   "empty carton"
+  ],
+  "syn": [
+   "box",
+   "container",
+   "package",
+   "pack"
+  ]
+ },
+ "compliment": {
+  "ipaUS": "/ˈkɑːmpləmənt/",
+  "col": [
+   "pay a compliment",
+   "compliments of",
+   "take it as a compliment",
+   "receive compliments",
+   "fish for compliments",
+   "a big compliment"
+  ],
+  "syn": [
+   "praise",
+   "flattery",
+   "tribute",
+   "accolade"
+  ]
+ },
+ "concierge": {
+  "ipaUS": "/ˌkɑːnsiˈerʒ/",
+  "col": [
+   "hotel concierge",
+   "concierge desk",
+   "ask the concierge",
+   "concierge service",
+   "head concierge"
+  ],
+  "syn": [
+   "hall porter",
+   "doorman"
+  ]
+ },
+ "conductor": {
+  "ipaUS": "/kənˈdʌktər/",
+  "col": [
+   "train conductor",
+   "orchestra conductor",
+   "bus conductor",
+   "guest conductor",
+   "principal conductor",
+   "chief conductor"
+  ],
+  "syn": [
+   "maestro",
+   "ticket inspector",
+   "guard"
+  ]
+ },
+ "costume": {
+  "ipaUS": "/ˈkɑːstuːm/",
+  "col": [
+   "costume party",
+   "Halloween costume",
+   "fancy-dress costume",
+   "wear a costume",
+   "dress up in a costume",
+   "costume designer"
+  ],
+  "syn": [
+   "outfit",
+   "disguise",
+   "fancy dress",
+   "getup"
+  ]
+ },
+ "digital": {
+  "ipaUS": "/ˈdɪdʒətl/",
+  "col": [
+   "digital divide",
+   "digital age",
+   "digital camera",
+   "digital technology",
+   "digital marketing",
+   "digital skills",
+   "go digital"
+  ],
+  "syn": [
+   "electronic",
+   "online",
+   "computerized"
+  ]
+ },
+ "diploma": {
+  "ipaUS": "/dɪˈploʊmə/",
+  "col": [
+   "high school diploma",
+   "earn a diploma",
+   "diploma course",
+   "postgraduate diploma",
+   "receive a diploma",
+   "diploma in nursing"
+  ],
+  "syn": [
+   "certificate",
+   "qualification",
+   "credential"
+  ]
+ },
+ "exterior": {
+  "ipaUS": "/ɪkˈstɪriər/",
+  "col": [
+   "exterior of the building",
+   "exterior door",
+   "exterior walls",
+   "exterior paint",
+   "a calm exterior",
+   "clean the exterior"
+  ],
+  "syn": [
+   "outside",
+   "surface",
+   "facade",
+   "shell"
+  ]
+ },
+ "garage": {
+  "ipaUS": "/ɡəˈrɑːʒ/",
+  "col": [
+   "parking garage",
+   "garage door",
+   "two-car garage",
+   "underground garage",
+   "take the car to the garage",
+   "garage sale"
+  ],
+  "syn": [
+   "repair shop",
+   "workshop",
+   "parking structure"
+  ]
+ },
+ "graduation": {
+  "ipaUS": "/ˌɡrædʒuˈeɪʃn/",
+  "col": [
+   "graduation ceremony",
+   "after graduation",
+   "graduation day",
+   "graduation party",
+   "upon graduation",
+   "graduation gown"
+  ],
+  "syn": [
+   "commencement",
+   "convocation",
+   "completion"
+  ]
+ },
+ "gravitation": {
+  "ipaUS": "/ˌɡrævɪˈteɪʃn/",
+  "col": [
+   "law of gravitation",
+   "theory of gravitation",
+   "constant of gravitation",
+   "universal gravitation",
+   "Newton's law of gravitation",
+   "force of gravitation"
+  ],
+  "syn": [
+   "gravity",
+   "gravitational force",
+   "attraction"
+  ]
+ }
+}

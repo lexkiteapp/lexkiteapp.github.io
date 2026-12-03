@@ -118,6 +118,8 @@ Start strong with how to [answer "Tell me about yourself"](/en/blog/tell-me-abou
 
 After the interview, send a [follow-up email](/en/blog/follow-up-email-in-english-examples-and-timing/).
 
+Applying for a developer role? Our guide to [tech interview English](/en/blog/tech-interview-english-for-software-engineers/) covers coding and system design rounds.
+
 ## Frequently Asked Questions (FAQ)
 
 ### What should I do if I fail to understand an interviewer's question?

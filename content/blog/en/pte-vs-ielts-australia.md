@@ -159,3 +159,5 @@ Do not assume so. Home Affairs did not accept fully online tests on the pages we
 Lexkite is an independent practice tool; it is not connected with Pearson, IELTS or the Australian Government.
 
 For the IELTS bands behind each Australian English level, read [IELTS score for Australia PR](/en/blog/ielts-score-australia-pr/).
+
+If you choose PTE, build your word base with our [PTE Academic vocabulary guide](/en/blog/pte-academic-vocabulary-list/).
