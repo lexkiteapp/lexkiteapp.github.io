@@ -1,5 +1,5 @@
 {
- "total": 86.2,
+ "total": 86.6,
  "areas": {
   "vocab": {
    "name": "Kho từ",
@@ -10,35 +10,35 @@
    "parts": [
     {
      "k": "từ#loại duy nhất",
-     "have": 10656,
+     "have": 10662,
      "std": 20000,
      "w": 25,
      "future": false
     },
     {
      "k": "IPA·nghĩa·định nghĩa·ví dụ·CEFR",
-     "have": 10656,
-     "std": 10656,
+     "have": 10662,
+     "std": 10662,
      "w": 20,
      "future": false
     },
     {
      "k": "collocation",
-     "have": 10620,
+     "have": 10622,
      "std": 20000,
      "w": 12,
      "future": false
     },
     {
      "k": "đồng nghĩa",
-     "have": 8406,
+     "have": 8409,
      "std": 20000,
      "w": 8,
      "future": false
     },
     {
      "k": "IPA Mỹ",
-     "have": 10643,
+     "have": 10649,
      "std": 20000,
      "w": 5,
      "future": false
@@ -52,7 +52,7 @@
     },
     {
      "k": "C2",
-     "have": 1339,
+     "have": 1345,
      "std": 1000,
      "w": 10,
      "future": false
@@ -284,8 +284,8 @@
   },
   "exam": {
    "name": "Đề thi",
-   "score": 84.2,
-   "coverage": 84.2,
+   "score": 88.2,
+   "coverage": 88.2,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -396,14 +396,14 @@
     },
     {
      "k": "Cambridge C1",
-     "have": 4,
+     "have": 6,
      "std": 6,
      "w": 8,
      "future": true
     },
     {
      "k": "Cambridge C2",
-     "have": 2,
+     "have": 3,
      "std": 6,
      "w": 8,
      "future": true
@@ -412,8 +412,8 @@
   },
   "quality": {
    "name": "Chất lượng đề",
-   "score": 96.5,
-   "coverage": 96.5,
+   "score": 96.6,
+   "coverage": 96.6,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -433,7 +433,7 @@
     },
     {
      "k": "lời giải riêng từng câu (rập khuôn ≤ 2 %)",
-     "have": 94.5,
+     "have": 94.7,
      "std": 100,
      "w": 15,
      "future": false
@@ -477,8 +477,8 @@
     },
     {
      "k": "nội dung có lo hợp lệ",
-     "have": 12158,
-     "std": 12162,
+     "have": 12164,
+     "std": 12168,
      "w": 35,
      "future": false
     },
@@ -741,14 +741,14 @@
   },
   "target:ko": {
    "name": "Đích ko",
-   "score": 83.9,
-   "coverage": 83.9,
+   "score": 84.8,
+   "coverage": 84.8,
    "pass": 100,
    "errors": 0,
    "parts": [
     {
      "k": "từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4)",
-     "have": 1583,
+     "have": 1661,
      "std": 3000,
      "w": 30,
      "future": true
@@ -857,7 +857,7 @@
   },
   "target": {
    "name": "Ngôn ngữ đích",
-   "score": 96.8,
+   "score": 97,
    "coverage": 0,
    "pass": 100,
    "errors": 0,

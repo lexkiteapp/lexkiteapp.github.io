@@ -1,0 +1,752 @@
+{
+ "bedroom": {
+  "mis": [
+   {
+    "w": "I sleep in my bedroom's.",
+    "r": "I sleep in my bedroom.",
+    "why": "Không thêm 's vào danh từ khi sau đó không có sự sở hữu nào; chỉ dùng danh từ."
+   },
+   {
+    "w": "We rent a three bedrooms apartment.",
+    "r": "We rent a three-bedroom apartment.",
+    "why": "Khi số đếm cộng danh từ đóng vai tính từ đứng trước danh từ khác, danh từ giữ số ít và nối bằng dấu gạch ngang."
+   }
+  ],
+  "u": "Bedroom chỉ căn phòng trong nhà dùng để ngủ và là danh từ đếm được: my bedroom, three bedrooms. Người môi giới nhà đất mô tả diện tích bằng cụm có gạch nối như a two-bedroom flat, và danh từ ở đó không thêm s. Nói in the bedroom để chỉ vị trí, còn go to bed để chỉ hành động đi ngủ. Master bedroom là phòng lớn nhất, thường có phòng tắm riêng."
+ },
+ "beef": {
+  "mis": [
+   {
+    "w": "I ate a beef for dinner.",
+    "r": "I ate beef for dinner.",
+    "why": "Với nghĩa thịt, beef là danh từ không đếm được nên không dùng mạo từ."
+   },
+   {
+    "w": "She cooked two beefs for the guests.",
+    "r": "She cooked two beef dishes for the guests.",
+    "why": "Beef chỉ món ăn không có dạng số nhiều; hãy nêu rõ các món hoặc phần ăn."
+   }
+  ],
+  "u": "Beef là từ không đếm được chỉ thịt bò, nên nói some beef hoặc a kilo of beef, không bao giờ nói a beef. Trong tiếng Anh con vật và phần thịt có tên khác nhau: cow thành beef, giống như pig thành pork. Để mô tả cách chế biến, dùng roast beef, beef stew hoặc beef steak. Trong văn nói thân mật beef còn có nghĩa là lời phàn nàn, nhưng đó là một nghĩa khác."
+ },
+ "begin": {
+  "mis": [
+   {
+    "w": "The lesson is begin at nine.",
+    "r": "The lesson begins at nine.",
+    "why": "Động từ ở thì hiện tại đơn cần thêm s sau chủ ngữ số ít; không dùng be cộng động từ nguyên mẫu."
+   },
+   {
+    "w": "She began learn English last year.",
+    "r": "She began learning English last year.",
+    "why": "Sau begin, dùng to cộng động từ nguyên mẫu hoặc dạng -ing, không dùng động từ trần."
+   }
+  ],
+  "u": "Begin hơi trang trọng hơn start và thường gặp trong văn viết, bài phát biểu và lịch trình. Các dạng là begin, began, begun, và người học hay nhầm hai dạng cuối: I began yesterday, nhưng I have begun. Cả begin to do lẫn begin doing đều đúng và gần như không đổi nghĩa. Dùng begin with cho mục đầu tiên trong danh sách, như Let us begin with the easy questions."
+ },
+ "behind": {
+  "mis": [
+   {
+    "w": "The cat is hiding behind of the sofa.",
+    "r": "The cat is hiding behind the sofa.",
+    "why": "Behind đã là giới từ nên không đi kèm of."
+   },
+   {
+    "w": "I sat in the behind row.",
+    "r": "I sat in the back row.",
+    "why": "Behind là giới từ hoặc trạng từ chứ không phải tính từ; dùng back để mô tả vị trí."
+   }
+  ],
+  "u": "Behind cho biết vật này ở phía sau vật kia, như behind the hotel, và còn có nghĩa chậm hơn kế hoạch hoặc kém hơn người khác: behind schedule, behind in maths. Không thêm of sau nó. So với after dùng cho thời gian hoặc thứ tự, và at the back of dài hơn nhưng cùng nghĩa. Khi là trạng từ nó có thể đứng một mình: Don't leave your keys behind."
+ },
+ "believe": {
+  "mis": [
+   {
+    "w": "I am believing you.",
+    "r": "I believe you.",
+    "why": "Believe là động từ trạng thái và thường không dùng ở thì tiếp diễn."
+   },
+   {
+    "w": "She believes to God.",
+    "r": "She believes in God.",
+    "why": "Believe in là cụm cố định chỉ việc tin rằng điều gì tồn tại hoặc tốt; dùng to ở đây là sai."
+   }
+  ],
+  "u": "Believe nghĩa là chấp nhận điều gì là đúng, và đi với mệnh đề that hoặc tân ngữ trực tiếp: I believe you, I believe he is honest. Dùng believe someone khi tin lời họ, còn believe in someone khi tin vào năng lực hoặc sự tồn tại của họ. Nó mạnh hơn think, và trong lời nói hằng ngày I believe so là cách lịch sự để đồng ý mà chưa chắc chắn."
+ },
+ "between": {
+  "mis": [
+   {
+    "w": "There is a secret between you and I.",
+    "r": "There is a secret between you and me.",
+    "why": "Between là giới từ nên đi với đại từ tân ngữ như me."
+   },
+   {
+    "w": "The prize was shared between the five winners.",
+    "r": "The prize was shared among the five winners.",
+    "why": "Between thường dùng cho hai đối tượng hoặc các đối tượng tách biệt rõ; among phù hợp với nhóm nhiều hơn hai."
+   }
+  ],
+  "u": "Between đặt vật vào khoảng không hoặc mối quan hệ ngăn cách hai điểm hay hai người: between the bank and the shop, between you and me. Trước mục thứ hai nó cần and, không dùng or hay to, nên viết between 5 and 6 pm. Nhiều giáo viên gắn among với nhóm ba trở lên, dù between cũng dùng khi các đối tượng được xét từng cái một. Là trạng từ, in between đứng một mình."
+ },
+ "big": {
+  "mis": [
+   {
+    "w": "She is a very big person, but she has a small heart.",
+    "r": "She is a very tall person, but she has a small heart.",
+    "why": "Với người, big có thể nghe bất lịch sự hoặc mơ hồ; tall mô tả chiều cao."
+   },
+   {
+    "w": "I have a big problem to find a job.",
+    "r": "I have a big problem finding a job.",
+    "why": "Sau big problem trong mẫu này dùng -ing, không dùng to cộng động từ nguyên mẫu."
+   }
+  ],
+  "u": "Big là từ thông dụng chỉ kích thước, tầm quan trọng hoặc mức nghiêm trọng: a big house, a big decision, a big mistake. Nó thân mật hơn large, vốn phổ biến trong số đo và văn trang trọng, nên viết a large sum chứ thường không phải a big sum. Hãy cẩn thận với người, vì gọi ai đó là big có thể ám chỉ cân nặng. Dạng so sánh và cao nhất là bigger và biggest, gấp đôi chữ g."
+ },
+ "bike": {
+  "mis": [
+   {
+    "w": "I go to school with bike.",
+    "r": "I go to school by bike.",
+    "why": "Phương tiện di chuyển dùng by và không có mạo từ."
+   },
+   {
+    "w": "He drives his bike every morning.",
+    "r": "He rides his bike every morning.",
+    "why": "Với xe đạp, dùng ride chứ không dùng drive."
+   }
+  ],
+  "u": "Bike là dạng rút gọn thân mật của bicycle, và ở nhiều nơi còn chỉ motorbike, nên cần xem ngữ cảnh. Động từ thường dùng là ride, như ride a bike, còn cụm cố định chỉ phương tiện là by bike, không có mạo từ. Người học hay nói drive vì tiếng mẹ đẻ dùng một động từ cho mọi loại xe. Với thể thao có thể nghe cycling, còn xe đạp cố định trong phòng tập gọi là exercise bike."
+ },
+ "bill": {
+  "mis": [
+   {
+    "w": "Please bring me the account.",
+    "r": "Please bring me the bill.",
+    "why": "Account không phải tờ giấy tính tiền ở nhà hàng; từ đúng là bill (hoặc check trong tiếng Anh Mỹ)."
+   },
+   {
+    "w": "I need to pay the electricity bill until Friday.",
+    "r": "I need to pay the electricity bill by Friday.",
+    "why": "Until dùng cho việc kéo dài đến một thời điểm; by đánh dấu hạn chót."
+   }
+  ],
+  "u": "Ở nghĩa này, bill là giấy yêu cầu thanh toán bằng văn bản, từ nhà hàng, công ty tiện ích hay cửa hàng. Bạn pay, settle hoặc split nó, và trong tiếng Anh Anh hỏi for the bill, còn người Mỹ thường hỏi for the check. Invoice trang trọng và thiên về kinh doanh hơn, còn bill có thể là loại hóa đơn gia đình hằng ngày. Cùng từ này còn nghĩa là tờ tiền ở Mỹ, như a ten-dollar bill."
+ },
+ "black": {
+  "mis": [
+   {
+    "w": "She has a black hairs.",
+    "r": "She has black hair.",
+    "why": "Hair chỉ toàn bộ tóc trên đầu là danh từ không đếm được, không thêm s hay mạo từ."
+   },
+   {
+    "w": "I like the black.",
+    "r": "I like black.",
+    "why": "Khi nói chung về màu sắc dùng danh từ không có the."
+   }
+  ],
+  "u": "Black là màu của than hoặc đêm không có ánh sáng, và dùng như tính từ (a black coat) hoặc danh từ (She wears black). A black coffee là cà phê không sữa, một cách nói đáng học. Cụm black and white trong một số ngữ cảnh nghĩa là rõ ràng rành mạch, còn black market là buôn bán bất hợp pháp. Hãy cẩn thận khi mô tả con người vì từ này có thể nhạy cảm; khi đó hãy theo cách gọi lịch sự mà người đó ưa dùng."
+ },
+ "blue": {
+  "mis": [
+   {
+    "w": "I painted the wall in blue colour.",
+    "r": "I painted the wall blue.",
+    "why": "Sau paint, màu sắc là tính từ đứng ngay sau tân ngữ."
+   },
+   {
+    "w": "She wore a blue dark dress.",
+    "r": "She wore a dark blue dress.",
+    "why": "Từ chỉ sắc độ đứng trước màu: dark blue, light blue."
+   }
+  ],
+  "u": "Blue là màu của bầu trời quang và dùng như tính từ hoặc danh từ. Để đổi sắc độ, đặt dark, light hoặc bright trước nó, và nối các từ ghép như sky-blue hoặc navy blue. Thành ngữ out of the blue nghĩa là đột ngột không báo trước, còn feel blue nghĩa là buồn, dù cách này chủ yếu dùng ở Mỹ. Dạng số nhiều the blues còn là tên một thể loại nhạc và trạng thái buồn chán."
+ },
+ "book": {
+  "mis": [
+   {
+    "w": "I read a book about the history in English.",
+    "r": "I read a book about history in English.",
+    "why": "Dùng history không có the khi nói về môn học nói chung."
+   },
+   {
+    "w": "He is reading the book of me.",
+    "r": "He is reading my book.",
+    "why": "Sự sở hữu dùng tính từ sở hữu, không dùng the book of me."
+   }
+  ],
+  "u": "Là danh từ, book là tập các trang đóng lại để đọc, và đếm được: a book, two books. Người ta read, write, borrow hoặc publish sách. Người học đôi khi nói see a book trong khi read a book mới đúng. Cùng từ còn là động từ nghĩa là đặt chỗ, như book a table, và nghĩa thân mật the book chỉ các quy định. The Book thường có nghĩa là Kinh Thánh."
+ },
+ "boot": {
+  "mis": [
+   {
+    "w": "I bought a boot for winter.",
+    "r": "I bought a pair of boots for winter.",
+    "why": "Boot được mang theo đôi nên dùng a pair of boots hoặc số nhiều."
+   },
+   {
+    "w": "My boots is wet.",
+    "r": "My boots are wet.",
+    "why": "Boots là danh từ số nhiều nên cần động từ số nhiều are."
+   }
+  ],
+  "u": "Boot là loại giày che bàn chân và một phần cẳng chân, thường bằng da hoặc cao su, và thường đếm theo đôi: a pair of boots. Người Anh còn gọi cốp xe là the boot, còn người Mỹ nói trunk. Wellingtons là ủng cao su chống nước, và hiking boots có đế dày để đi bộ đường dài. Là động từ, boot up nghĩa là khởi động máy tính."
+ },
+ "boy": {
+  "mis": [
+   {
+    "w": "The boy are playing football.",
+    "r": "The boys are playing football.",
+    "why": "Số nhiều của boy là boys; danh từ số ít cần động từ số ít."
+   },
+   {
+    "w": "He is a boy who age is ten.",
+    "r": "He is a boy whose age is ten.",
+    "why": "Dùng whose chứ không dùng who để chỉ sở hữu."
+   }
+  ],
+  "u": "Boy nghĩa là người nam trẻ, từ em bé đến tuổi thiếu niên. So với man dùng cho người lớn, và kid có thể chỉ cả hai giới và thân mật hơn. Trong một số ngữ cảnh, gọi người lớn là boy là xúc phạm nên tránh. Từ này cũng phổ biến trong từ ghép như boyfriend và schoolboy. Số nhiều là boys, không phải boyes, và sở hữu là boy's cho một người và boys' cho nhiều người."
+ },
+ "bread": {
+  "mis": [
+   {
+    "w": "I bought two breads at the shop.",
+    "r": "I bought two loaves of bread at the shop.",
+    "why": "Bread là danh từ không đếm được, nên đếm bằng đơn vị như loaf hoặc slice."
+   },
+   {
+    "w": "The bread are fresh.",
+    "r": "The bread is fresh.",
+    "why": "Danh từ không đếm được đi với động từ số ít."
+   }
+  ],
+  "u": "Bread là thực phẩm nướng làm từ bột mì, nước và thường là men, và là danh từ không đếm được nên dùng a slice, a loaf hoặc a piece để đếm. Dùng động từ số ít: the bread is fresh. Dạng số nhiều breads chỉ xuất hiện khi nói về các loại, như French breads. Cụm bread and butter còn nghĩa là nguồn thu nhập chính, và breadwinner là người kiếm sống chính."
+ },
+ "break": {
+  "mis": [
+   {
+    "w": "She breaked the window yesterday.",
+    "r": "She broke the window yesterday.",
+    "why": "Break là động từ bất quy tắc: break, broke, broken."
+   },
+   {
+    "w": "I have broke my phone.",
+    "r": "I have broken my phone.",
+    "why": "Thì hiện tại hoàn thành cần quá khứ phân từ broken."
+   }
+  ],
+  "u": "Break là động từ bất quy tắc rất thông dụng: break, broke, broken. Nghĩa gốc là làm vật tách thành nhiều mảnh, nhưng nó còn xuất hiện trong nhiều cụm: break a promise, break the law, break a record. Một số cụm động từ đổi hẳn nghĩa, nên break down là ngừng hoạt động còn break up là chấm dứt mối quan hệ. Là danh từ, a break là lúc nghỉ, như a coffee break."
+ },
+ "breakfast": {
+  "mis": [
+   {
+    "w": "I eat the breakfast at seven.",
+    "r": "I eat breakfast at seven.",
+    "why": "Tên bữa ăn thường không dùng mạo từ trong câu nói chung."
+   },
+   {
+    "w": "I took breakfast with my family.",
+    "r": "I had breakfast with my family.",
+    "why": "Động từ thường dùng với bữa ăn là have, không phải take."
+   }
+  ],
+  "u": "Breakfast là bữa ăn đầu tiên trong ngày, và các động từ thường dùng là have, eat hoặc make. Tên bữa ăn như breakfast, lunch và dinner không dùng mạo từ trong câu nói chung: I have breakfast at seven. Khi bữa ăn cụ thể hoặc được mô tả, có thể thêm a: a big breakfast. Ở khách sạn kiểu Anh, bed and breakfast là chỗ ngủ kèm bữa sáng."
+ },
+ "bride": {
+  "mis": [
+   {
+    "w": "The bride wore a long white dress, and he looked beautiful.",
+    "r": "The bride wore a long white dress, and she looked beautiful.",
+    "why": "Đại từ phải khớp với cô dâu, tức là she, không phải he."
+   },
+   {
+    "w": "The bride and groom is very happy.",
+    "r": "The bride and groom are very happy.",
+    "why": "Hai người nối bằng and đi với động từ số nhiều."
+   }
+  ],
+  "u": "Bride là người phụ nữ vào hoặc ngay trước ngày cưới, còn người bạn đời là the groom. Các từ như bride-to-be cho thấy đám cưới chưa diễn ra. Bride xuất hiện trong cụm cố định như bride and groom và the bride's family. Newlywed trung tính hơn vì bao gồm cả hai người sau lễ cưới. Đừng dùng bride cho người vợ đã cưới từ lâu."
+ },
+ "bring": {
+  "mis": [
+   {
+    "w": "She bringed her laptop to class.",
+    "r": "She brought her laptop to class.",
+    "why": "Bring là động từ bất quy tắc: bring, brought, brought."
+   },
+   {
+    "w": "Bring this letter to the post office for me.",
+    "r": "Take this letter to the post office for me.",
+    "why": "Bring chuyển vật về phía người nói; take chuyển đi xa."
+   }
+  ],
+  "u": "Bring nghĩa là mang vật hoặc người đến nơi người nói đang ở hoặc sẽ ở, và các dạng là bring, brought, brought. Dùng take cho chuyển động rời xa người nói. So sánh: Bring your book here, nhưng Take this book to the library. Nó kết hợp với nhiều tiểu từ: bring up a child, bring about a change, bring back memories. Đừng nói bringed."
+ },
+ "brown": {
+  "mis": [
+   {
+    "w": "She has a brown hairs.",
+    "r": "She has brown hair.",
+    "why": "Hair ở nghĩa này là danh từ không đếm được nên không thêm s hay a."
+   },
+   {
+    "w": "The bread is brown dark.",
+    "r": "The bread is dark brown.",
+    "why": "Từ chỉ sắc độ đứng trước tên màu."
+   }
+  ],
+  "u": "Brown là màu của gỗ, cà phê hoặc sô-cô-la. Là tính từ, nó mô tả mắt, tóc, da và thức ăn: brown eyes, brown sugar, brown bread. Đặt sắc độ trước nó, như light hoặc dark brown, và dùng golden brown cho món ăn chín vàng đẹp. Là động từ, nó nghĩa là nấu đến khi có màu nâu, ví dụ brown the onions. Nó cũng là danh từ chỉ màu: She wore brown."
+ },
+ "build": {
+  "mis": [
+   {
+    "w": "They builded a school last year.",
+    "r": "They built a school last year.",
+    "why": "Build là động từ bất quy tắc: build, built, built."
+   },
+   {
+    "w": "The house was build in 1990.",
+    "r": "The house was built in 1990.",
+    "why": "Câu bị động cần quá khứ phân từ built."
+   }
+  ],
+  "u": "Build nghĩa là tạo ra thứ gì bằng cách ghép các phần lại, dù là ngôi nhà hay một mối quan hệ, và là động từ bất quy tắc: build, built, built. Các cách dùng trừu tượng rất phổ biến: build trust, build a career, build a team. Construct trang trọng và mang tính kỹ thuật hơn, nên công ty build a home còn kỹ sư construct a bridge. Các cụm như build up hoặc build on nghĩa là tăng lên hoặc dùng làm nền."
+ },
+ "busy": {
+  "mis": [
+   {
+    "w": "I am busy to do my homework.",
+    "r": "I am busy doing my homework.",
+    "why": "Sau busy dùng -ing, không dùng to cộng động từ nguyên mẫu."
+   },
+   {
+    "w": "I am busy with finish my report.",
+    "r": "I am busy with my report.",
+    "why": "Giới từ with cần danh từ, không đi với động từ trần."
+   }
+  ],
+  "u": "Busy mô tả người có nhiều việc phải làm, hoặc nơi đầy hoạt động: a busy street, a busy day. Mẫu là be busy doing something hoặc be busy with something, không bao giờ busy to do. Đường dây điện thoại đang có người dùng phát ra busy signal trong tiếng Anh Mỹ và engaged tone trong tiếng Anh Anh. Để từ chối lịch sự có thể nói I am tied up, nghe trang trọng hơn busy."
+ },
+ "but": {
+  "mis": [
+   {
+    "w": "I like tea, but also coffee.",
+    "r": "I like tea, and also coffee.",
+    "why": "But thể hiện sự đối lập; để thêm vật tương tự thì dùng and."
+   },
+   {
+    "w": "Although it was cold, but we went out.",
+    "r": "Although it was cold, we went out.",
+    "why": "Không dùng although và but cùng nhau trong một cặp mệnh đề."
+   }
+  ],
+  "u": "But nối hai ý đối lập: The flat is small, but it is cheap. Đặt dấu phẩy trước nó khi nối hai mệnh đề đầy đủ. Không bao giờ ghép nó với although hoặc even though trong cùng câu vì một từ là đủ. Nó cũng xuất hiện trong nothing but nghĩa là chỉ, và all but nghĩa là gần như. Mở đầu câu bằng But là chấp nhận được trong văn viết hiện đại nếu dùng tiết chế."
+ },
+ "buy": {
+  "mis": [
+   {
+    "w": "I buyed a new phone yesterday.",
+    "r": "I bought a new phone yesterday.",
+    "why": "Buy là động từ bất quy tắc: buy, bought, bought."
+   },
+   {
+    "w": "She bought a gift to her mother.",
+    "r": "She bought a gift for her mother.",
+    "why": "Dùng for, không dùng to, để chỉ người nhận món đồ đã mua."
+   }
+  ],
+  "u": "Buy nghĩa là có được thứ gì bằng cách trả tiền, và các dạng là buy, bought, bought. Người bán sells còn khách hàng buys, nên đừng lẫn. Dùng for để nói ai nhận: buy a gift for her, hoặc buy her a gift không có giới từ. Purchase trang trọng hơn, và cụm buy time nghĩa là trì hoãn để có cơ hội hành động. Thân mật, món hời gọi là a good buy."
+ },
+ "cake": {
+  "mis": [
+   {
+    "w": "Would you like some cakes?",
+    "r": "Would you like some cake?",
+    "why": "Sau some, cake nghĩa món ăn là không đếm được và giữ số ít."
+   },
+   {
+    "w": "She cut a piece cake.",
+    "r": "She cut a piece of cake.",
+    "why": "Từ chỉ lượng cần of trước danh từ."
+   }
+  ],
+  "u": "Cake là món nướng ngọt làm từ bột mì, trứng, đường và chất béo. Nó đếm được khi chỉ một cái nguyên (a birthday cake) và không đếm được khi nói về món ăn hoặc một phần: some cake, a slice of cake. Thành ngữ piece of cake nghĩa là rất dễ, còn have your cake and eat it nghĩa là muốn hai điều không thể cùng có. Bạn bake bánh trong lò, rồi cut thành lát trước khi dọn ra."
+ },
+ "call": {
+  "mis": [
+   {
+    "w": "I will call to you tomorrow.",
+    "r": "I will call you tomorrow.",
+    "why": "Call có tân ngữ trực tiếp nên không cần to."
+   },
+   {
+    "w": "She called me for the name John.",
+    "r": "She called me John.",
+    "why": "Để đặt tên, dùng call someone name không cần for."
+   }
+  ],
+  "u": "Là động từ, call có thể nghĩa là gọi điện, hét lên hoặc đặt tên: Call me tonight, They called him Jack. Khi gọi điện, nó có tân ngữ trực tiếp và không có to, nên viết call me, không phải call to me. Trong tiếng Anh Anh ring cũng phổ biến, còn người Mỹ hay nói give someone a call. Các cụm động từ thêm nghĩa: call off là hủy, call back là gọi lại."
+ },
+ "camera": {
+  "mis": [
+   {
+    "w": "Please turn on the camera of the laptop.",
+    "r": "Please turn on the laptop camera.",
+    "why": "Tiếng Anh ưa danh từ ghép hơn cụm of khi nói về bộ phận của thiết bị."
+   },
+   {
+    "w": "She is afraid to be in front of camera.",
+    "r": "She is afraid to be in front of the camera.",
+    "why": "Camera là danh từ đếm được và cần mạo từ ở đây."
+   }
+  ],
+  "u": "Camera là thiết bị chụp ảnh hoặc quay video, và đếm được: a camera, two cameras. Hiện nay nhiều người dùng camera điện thoại, nhưng máy riêng thường gọi là digital camera. Giới từ on xuất hiện trong on camera, nghĩa là đang được quay. Security camera ghi hình một khu vực, và CCTV là thuật ngữ của Anh. Camera phone là điện thoại có sẵn camera."
+ },
+ "can": {
+  "mis": [
+   {
+    "w": "She can to swim very well.",
+    "r": "She can swim very well.",
+    "why": "Động từ khiếm khuyết đi với động từ nguyên mẫu không to."
+   },
+   {
+    "w": "He cans speak three languages.",
+    "r": "He can speak three languages.",
+    "why": "Can không thêm s ở ngôi thứ ba."
+   }
+  ],
+  "u": "Can là động từ khiếm khuyết chỉ khả năng, khả năng xảy ra và sự cho phép thân mật: I can swim, Can I sit here? Nó không bao giờ thêm s hay to, nên viết she can swim. Quá khứ của nó là could, hoặc was able to cho một sự kiện thành công. Trong lời xin phép trang trọng, may lịch sự hơn can. Dạng phủ định cannot viết một từ và can't là dạng rút gọn. Sau nó là động từ nguyên mẫu, không bao giờ là dạng -ing."
+ },
+ "carry": {
+  "mis": [
+   {
+    "w": "She carryed the box upstairs.",
+    "r": "She carried the box upstairs.",
+    "why": "Động từ tận cùng bằng phụ âm cộng y đổi y thành ied ở quá khứ."
+   },
+   {
+    "w": "He carries the baby in his hand.",
+    "r": "He carries the baby in his arms.",
+    "why": "Người ta bế em bé trên tay, in his arms, chứ không phải bằng bàn tay."
+   }
+  ],
+  "u": "Carry nghĩa là cầm giữ vật gì khi di chuyển, và các dạng là carry, carried, carrying. Nó khác take vốn nhấn vào đích đến, và khác bring. Có nhiều cách dùng trừu tượng: carry out a plan, carry on working, carry weight nghĩa là có ảnh hưởng. Túi hoặc em bé được carry trên tay, trên vai hoặc trong một bàn tay. Đừng bỏ chữ i trong carried."
+ },
+ "cat": {
+  "mis": [
+   {
+    "w": "I have a cat, it is very cute.",
+    "r": "I have a cat. It is very cute.",
+    "why": "Dấu phẩy không thể nối hai câu đầy đủ; dùng dấu chấm hoặc liên từ."
+   },
+   {
+    "w": "My cat eat fish every day.",
+    "r": "My cat eats fish every day.",
+    "why": "Chủ ngữ ngôi thứ ba số ít cần s ở động từ hiện tại."
+   }
+  ],
+  "u": "Cat là loài vật nhỏ có lông được nuôi làm thú cưng, và con của nó là kitten. Nó đếm được: a cat, two cats. Dùng it cho con vật bạn không biết và she hoặc he cho thú cưng bạn biết. Thành ngữ như let the cat out of the bag nghĩa là để lộ bí mật. Từ thân mật kitty mang sắc thái yêu thương, còn feline là thuật ngữ chuyên môn hoặc trang trọng."
+ },
+ "change": {
+  "mis": [
+   {
+    "w": "I changed my mind about to go.",
+    "r": "I changed my mind about going.",
+    "why": "Sau giới từ dùng dạng -ing."
+   },
+   {
+    "w": "The weather has changed to cold.",
+    "r": "The weather has turned cold.",
+    "why": "Change to dùng cho sự biến đổi thành thứ cụ thể; turn hợp với thời tiết."
+   }
+  ],
+  "u": "Change có thể nghĩa là làm cho hoặc trở nên khác đi, và vừa là động từ vừa là danh từ. Là động từ nó có tân ngữ trực tiếp: change your plans, hoặc không có: Things have changed. Ở nghĩa tiền xu nó không đếm được: Keep the change. Với quần áo hoặc phương tiện, nói change clothes và change trains với danh từ số nhiều. A change in something là sự khác biệt, không phải a change of it."
+ },
+ "cheap": {
+  "mis": [
+   {
+    "w": "This shirt is cheap, so I will buy it with a cheap price.",
+    "r": "This shirt is cheap, so I will buy it at a low price.",
+    "why": "Giá thì thấp hoặc cao, không phải cheap; chỉ đồ vật mới cheap."
+   },
+   {
+    "w": "The food is very cheaply.",
+    "r": "The food is very cheap.",
+    "why": "Sau be dùng tính từ cheap; cheaply là trạng từ."
+   }
+  ],
+  "u": "Cheap mô tả thứ tốn ít tiền, nhưng cũng có thể chê chất lượng kém: a cheap watch. Để giữ giọng trung tính hoặc tích cực, dùng inexpensive, affordable hoặc low-cost. Giá và tiền vé không phải cheap mà là low. Dirt cheap là cách nói thân mật cho rất rẻ. Trạng từ là cheaply, dù cheap cũng làm trạng từ trong cụm cố định như buy it cheap."
+ },
+ "check": {
+  "mis": [
+   {
+    "w": "Please check on your answers.",
+    "r": "Please check your answers.",
+    "why": "Check có tân ngữ trực tiếp ở đây và không cần giới từ."
+   },
+   {
+    "w": "I checked the weather to know if it rains.",
+    "r": "I checked the weather to see if it would rain.",
+    "why": "Dùng see hoặc find out với if, không dùng know."
+   }
+  ],
+  "u": "Check nghĩa là xem xét thứ gì để chắc nó đúng hoặc an toàn: check your answers, check the oil. Nó có tân ngữ trực tiếp, còn check on dùng cho người hoặc tình huống: check on the baby. Các cụm động từ gồm check in ở khách sạn và check out. Check còn là danh từ, và trong tiếng Anh Mỹ the check là hóa đơn nhà hàng, còn cheque là séc ngân hàng của Anh."
+ },
+ "cheese": {
+  "mis": [
+   {
+    "w": "I bought three cheeses for the party.",
+    "r": "I bought three kinds of cheese for the party.",
+    "why": "Cheese là danh từ không đếm được; dùng kinds of hoặc types of để đếm các loại."
+   },
+   {
+    "w": "The cheese are expensive.",
+    "r": "The cheese is expensive.",
+    "why": "Danh từ không đếm được cần động từ số ít."
+   }
+  ],
+  "u": "Cheese là thực phẩm làm từ sữa, và thường dùng như danh từ không đếm được: some cheese, a piece of cheese. Dạng số nhiều cheeses có thể dùng khi so sánh các loại, như French cheeses. Nó thường đi với các từ như cheddar, goat hoặc blue. Cụm say cheese là câu nhiếp ảnh gia nói để mọi người cười, và cheesy có thể mô tả điều gì đó sến sẩm."
+ },
+ "child": {
+  "mis": [
+   {
+    "w": "There are three childs in the room.",
+    "r": "There are three children in the room.",
+    "why": "Số nhiều của child là bất quy tắc: children."
+   },
+   {
+    "w": "My child are at school.",
+    "r": "My child is at school.",
+    "why": "Child số ít cần động từ số ít is."
+   }
+  ],
+  "u": "Child là người trẻ, thường dưới khoảng mười bốn tuổi, và số nhiều bất quy tắc là children, không bao giờ là childs. Nó trung tính và hơi trang trọng; kid thân mật hơn. Child còn dùng cho một người trong quan hệ với cha mẹ, nên người lớn cũng có thể là con của ai đó. Các từ ghép là childhood, childcare và childlike. Minor là từ pháp lý cho người chưa đến tuổi trưởng thành."
+ },
+ "chin": {
+  "mis": [
+   {
+    "w": "He hit me on the chins.",
+    "r": "He hit me on the chin.",
+    "why": "Mỗi người chỉ có một cằm nên dùng số ít ở đây."
+   },
+   {
+    "w": "She put her hand in her chin.",
+    "r": "She put her hand on her chin.",
+    "why": "Dùng on để chỉ sự tiếp xúc với bề mặt cơ thể."
+   }
+  ],
+  "u": "Chin là phần dưới phía trước của khuôn mặt, bên dưới miệng. Dùng on the chin để chỉ sự tiếp xúc: a bruise on the chin. Người ta chống cằm lên tay hoặc ngẩng cằm đầy tự hào. Keep your chin up là thành ngữ nghĩa là hãy vui lên, và take it on the chin nghĩa là chấp nhận tin xấu một cách can đảm. Double chin là lớp mỡ thừa dưới cằm."
+ },
+ "choose": {
+  "mis": [
+   {
+    "w": "She choosed the red dress.",
+    "r": "She chose the red dress.",
+    "why": "Choose là động từ bất quy tắc: choose, chose, chosen."
+   },
+   {
+    "w": "I have chose a new phone.",
+    "r": "I have chosen a new phone.",
+    "why": "Thì hiện tại hoàn thành cần quá khứ phân từ chosen."
+   }
+  ],
+  "u": "Choose nghĩa là chọn một thứ trong nhiều thứ, và các dạng là choose, chose, chosen. Sau nó là danh từ hoặc to cộng động từ: choose a book, choose to leave. Choose between hai hay nhiều lựa chọn, và choose from một danh sách. Danh từ của nó là choice, và choosy mô tả người khó tính. Pick thân mật và đời thường hơn."
+ },
+ "chrism": {
+  "mis": [
+   {
+    "w": "The priest used a chrism to anoint him.",
+    "r": "The priest used chrism to anoint him.",
+    "why": "Chrism là chất liệu và không đếm được nên không dùng mạo từ."
+   },
+   {
+    "w": "They anointed him by chrism.",
+    "r": "They anointed him with chrism.",
+    "why": "Dùng with cho chất liệu dùng để xức dầu cho ai."
+   }
+  ],
+  "u": "Chrism là hỗn hợp dầu ô-liu và nhựa thơm đã được thánh hóa, dùng trong một số giáo hội Cơ Đốc để xức dầu cho người trong lễ rửa tội, thêm sức hoặc truyền chức. Đây là thuật ngữ tôn giáo trang trọng và là danh từ không đếm được, nên nói some chrism, không phải a chrism. Từ liên quan là chrismal, và giám mục thường ban phước nó mỗi năm một lần, thường trong buổi lễ trước Lễ Phục Sinh."
+ },
+ "city": {
+  "mis": [
+   {
+    "w": "I live in a city center of Hanoi.",
+    "r": "I live in the city centre of Hanoi.",
+    "why": "Danh từ có thể bổ nghĩa cho danh từ khác mà không cần of: city centre."
+   },
+   {
+    "w": "There are many citys in Vietnam.",
+    "r": "There are many cities in Vietnam.",
+    "why": "Danh từ tận cùng bằng phụ âm cộng y đổi y thành ies ở số nhiều."
+   }
+  ],
+  "u": "City là thị trấn lớn và quan trọng với nhiều người, doanh nghiệp và dịch vụ. Nó đếm được và số nhiều là cities. Dùng in the city cho vị trí và to the city cho chuyển động. Cuộc sống thành phố thường nhanh và ồn ào so với nông thôn. The city centre trong tiếng Anh Anh là downtown trong tiếng Anh Mỹ. Đừng nhầm city với town, thường nhỏ hơn."
+ },
+ "clean": {
+  "mis": [
+   {
+    "w": "The water is not clear enough to drink.",
+    "r": "The water is not clean enough to drink.",
+    "why": "Clear nghĩa là trong suốt; clean nghĩa là không bẩn hoặc không có chất độc hại."
+   },
+   {
+    "w": "The room is cleaning now.",
+    "r": "The room is clean now.",
+    "why": "Cleaning là dạng động từ; sau be dùng tính từ clean."
+   }
+  ],
+  "u": "Clean vừa là tính từ vừa là động từ: a clean kitchen, clean the kitchen. Là tính từ nó nghĩa là không bẩn, và còn có thể nghĩa là công bằng hoặc trung thực, như a clean record. Spotless mạnh hơn clean, và tidy nói về sự gọn gàng chứ không phải bụi bẩn. Clean up thường nghĩa là dọn dẹp sau khi bừa bộn. Đừng nhầm tính từ này với clear."
+ },
+ "climb": {
+  "mis": [
+   {
+    "w": "We climbed up to the mountain.",
+    "r": "We climbed the mountain.",
+    "why": "Với tân ngữ trực tiếp, climb không cần giới từ."
+   },
+   {
+    "w": "He climb every Sunday.",
+    "r": "He climbs every Sunday.",
+    "why": "Chủ ngữ ngôi thứ ba số ít cần s."
+   }
+  ],
+  "u": "Climb nghĩa là đi lên thứ gì đó như đồi, cầu thang hay cây, và là động từ có quy tắc. Chữ b không phát âm nên đọc giống clime. Nó có tân ngữ trực tiếp không cần giới từ: climb a mountain, nhưng climb up to the top. Nó còn nghĩa là tăng dần, như prices climb. So sánh climb với go up, chung hơn, và ascend, trang trọng."
+ },
+ "come": {
+  "mis": [
+   {
+    "w": "She comed home late.",
+    "r": "She came home late.",
+    "why": "Come là động từ bất quy tắc: come, came, come."
+   },
+   {
+    "w": "I will come to there tomorrow.",
+    "r": "I will come there tomorrow.",
+    "why": "Không dùng to trước there hoặc here."
+   }
+  ],
+  "u": "Come nghĩa là di chuyển về phía người nói hoặc đến nơi, và các dạng là come, came, come. Nó đối lập với go, nghĩa là di chuyển rời xa người nói. So sánh: Come here, nhưng Go there. Bạn có thể mời ai bằng Can you come to my party? Có nhiều cụm động từ: come across nghĩa là tình cờ thấy, và come up with nghĩa là nghĩ ra."
+ },
+ "company": {
+  "mis": [
+   {
+    "w": "I work in a big company since 2020.",
+    "r": "I have worked at a big company since 2020.",
+    "why": "Since với tình huống kéo dài cần thì hiện tại hoàn thành."
+   },
+   {
+    "w": "The company have increased its prices.",
+    "r": "The company has increased its prices.",
+    "why": "Trong hầu hết ngữ cảnh company là số ít và đi với has; một số văn Anh dùng số nhiều."
+   }
+  ],
+  "u": "Company là doanh nghiệp bán hàng hóa hoặc dịch vụ. Nó đếm được (two companies) và thường viết Co. hoặc Ltd. trong tên. Nó còn nghĩa là sự có mặt của người khác: I enjoy her company, hoặc I will keep you company. Đừng lẫn nghĩa kinh doanh với nghĩa xã giao. Firm thân mật hơn, còn corporation thường chỉ doanh nghiệp lớn."
+ },
+ "complete": {
+  "mis": [
+   {
+    "w": "I completed to write the report.",
+    "r": "I completed the report.",
+    "why": "Complete đi với danh từ, không đi với to cộng động từ."
+   },
+   {
+    "w": "It is a completed silence.",
+    "r": "It is complete silence.",
+    "why": "Complete là tính từ chỉ hoàn toàn; completed nghĩa là đã xong."
+   }
+  ],
+  "u": "Là động từ, complete nghĩa là hoàn thành hoặc làm cho đầy đủ: complete the form, complete a set. Là tính từ nó nghĩa là hoàn toàn, như a complete failure, hoặc không thiếu gì. Đừng dùng nó với to cộng động từ; dùng finish cho trường hợp đó. Complete trang trọng hơn finish và phổ biến trong biểu mẫu và bài thi. Trạng từ là completely và danh từ là completion."
+ },
+ "cook": {
+  "mis": [
+   {
+    "w": "My mother cooks very good.",
+    "r": "My mother cooks very well.",
+    "why": "Dùng trạng từ well để bổ nghĩa động từ; good là tính từ."
+   },
+   {
+    "w": "I am cooking a rice.",
+    "r": "I am cooking rice.",
+    "why": "Rice không đếm được và không dùng mạo từ."
+   }
+  ],
+  "u": "Cook nghĩa là chế biến thức ăn bằng cách làm nóng. Nó có thể không cần tân ngữ, như She cooks well, hoặc có tân ngữ: cook dinner. Danh từ cook là người nấu ăn, và a good cook là người giỏi nấu nướng. Make chung hơn cook, còn prepare trang trọng hơn. Thành ngữ gồm cook the books nghĩa là làm giả sổ sách, và cook up nghĩa là bịa ra một kế hoạch hoặc câu chuyện."
+ },
+ "cool": {
+  "mis": [
+   {
+    "w": "The weather is cooling today.",
+    "r": "The weather is cool today.",
+    "why": "Sau be dùng tính từ cool; cooling là dạng động từ."
+   },
+   {
+    "w": "I am cool in this weather, so I need a jacket.",
+    "r": "I am cold in this weather, so I need a jacket.",
+    "why": "Để nói người cảm thấy lạnh khó chịu, dùng cold; cool chỉ mức mát nhẹ."
+   }
+  ],
+  "u": "Cool có ba cách dùng phổ biến: nhiệt độ vừa phải, như cool air; bình tĩnh, như stay cool; và sành điệu hoặc tuyệt, như a cool idea. Nghĩa cuối là thân mật và dùng trong lời nói. Nó nằm giữa warm và cold, nên cool water có nhiệt độ thấp dễ chịu. Là động từ, cool down và cool off đều nghĩa là mát đi, nhưng cool off còn có thể nghĩa là nguôi giận."
+ },
+ "could": {
+  "mis": [
+   {
+    "w": "She could to speak French.",
+    "r": "She could speak French.",
+    "why": "Động từ khiếm khuyết đi với động từ nguyên mẫu không to."
+   },
+   {
+    "w": "I could pass the exam yesterday.",
+    "r": "I was able to pass the exam yesterday.",
+    "why": "Với một thành công cụ thể trong quá khứ, dùng was able to, không dùng could."
+   }
+  ],
+  "u": "Could là động từ khiếm khuyết có nhiều vai trò: quá khứ của can (I could swim at five), lời đề nghị lịch sự (Could you open the window?) và khả năng chưa chắc (It could rain). Với một thành công cụ thể trong quá khứ, dùng was able to thay vì could. Trong câu điều kiện nó diễn tả khả năng không có thật: If I could fly. Dùng could have cộng quá khứ phân từ cho điều từng có thể nhưng đã không xảy ra."
+ },
+ "country": {
+  "mis": [
+   {
+    "w": "There are many countrys in Asia.",
+    "r": "There are many countries in Asia.",
+    "why": "Danh từ tận cùng bằng phụ âm cộng y đổi y thành ies."
+   },
+   {
+    "w": "I live in the country in Vietnam.",
+    "r": "I live in the countryside in Vietnam.",
+    "why": "The country có thể nghĩa là quốc gia; để chỉ nông thôn dùng countryside."
+   }
+  ],
+  "u": "Country là vùng đất có chính phủ riêng, như Canada hoặc Việt Nam. Nó đếm được: a country, many countries. Khi đứng sau the, the country còn có thể nghĩa là vùng nông thôn, như a house in the country. Nation nhấn vào con người và state nhấn vào chính quyền, nên không phải lúc nào cũng thay thế được. Home country là nơi bạn sinh ra."
+ },
+ "cow": {
+  "mis": [
+   {
+    "w": "The cows eats grass in the field.",
+    "r": "The cows eat grass in the field.",
+    "why": "Chủ ngữ số nhiều cần động từ số nhiều không có s."
+   },
+   {
+    "w": "There are five cattles in the field.",
+    "r": "There are five cattle in the field.",
+    "why": "Cattle là danh từ số nhiều không có s."
+   }
+  ],
+  "u": "Cow là con vật nông trại cái lớn được nuôi lấy sữa hoặc thịt, và đếm được: one cow, two cows. Con đực là bull, và con non là calf. Bò sống ở đồng cỏ, còn cattle là dạng số nhiều tập hợp chỉ cả đàn. Thịt của nó là beef. A cash cow là việc kinh doanh sinh lợi đều đặn. Gọi một phụ nữ là cow là thô lỗ."
+ },
+ "craven": {
+  "mis": [
+   {
+    "w": "It was a cravenly act.",
+    "r": "It was a craven act.",
+    "why": "Craven đã là tính từ; cravenly là trạng từ và không bổ nghĩa cho danh từ."
+   },
+   {
+    "w": "She made a very craven.",
+    "r": "She made a very craven decision.",
+    "why": "Craven là tính từ và cần danh từ theo sau."
+   }
+  ],
+  "u": "Craven là tính từ hiếm và mang tính văn chương, nghĩa là cực kỳ hèn nhát, đặc biệt theo cách đáng xấu hổ. Nó mạnh hơn timid và thường chê người thiếu can đảm hành động, như a craven surrender. Người viết ghép nó với các danh từ như coward, fear và retreat. Từ này không phổ biến trong hội thoại, nên dùng afraid hoặc cowardly trong lời nói hằng ngày."
+ }
+}

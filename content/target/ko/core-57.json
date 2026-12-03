@@ -1,0 +1,612 @@
+{
+  "v": 1,
+  "tl": "ko",
+  "variant": "ko-KR",
+  "status": "reviewed",
+  "source": {
+    "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 ko_full",
+    "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/ko/ko_full.txt",
+    "license": "CC BY-SA 4.0 (dữ liệu) – chỉ dùng thứ hạng để chọn từ; ghi công trong spec"
+  },
+  "words": [
+    {
+      "word": "칸",
+      "pos": "n",
+      "pron": "칸",
+      "romaja": "kan",
+      "topik": 1,
+      "ipa": "kʰan",
+      "gl": {
+        "vi": "ô",
+        "en": "cell",
+        "es": "celda",
+        "pt": "célula",
+        "fr": "cellule",
+        "de": "Zelle",
+        "id": "sel",
+        "th": "ช่อง",
+        "zh": "格子",
+        "ja": "セル",
+        "ko": "칸",
+        "hi": "कोष्ठक",
+        "ar": "خلية",
+        "ru": "ячейка",
+        "tr": "hücre"
+      },
+      "ex": {
+        "ko": "표에 빈 칸을 채워 주세요.",
+        "en": "Please fill the empty cell in the table."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 11087
+    },
+    {
+      "word": "흔히",
+      "pos": "adv",
+      "pron": "흔히",
+      "romaja": "heunhi",
+      "topik": 1,
+      "ipa": "hɯnhi",
+      "gl": {
+        "vi": "thường",
+        "en": "commonly",
+        "es": "comúnmente",
+        "pt": "comumente",
+        "fr": "couramment",
+        "de": "häufig",
+        "id": "biasanya",
+        "th": "โดยทั่วไป",
+        "zh": "常常",
+        "ja": "よく",
+        "ko": "흔히",
+        "hi": "आमतौर पर",
+        "ar": "غالبًا",
+        "ru": "обычно",
+        "tr": "genellikle"
+      },
+      "ex": {
+        "ko": "그 말은 흔히 쓰여요.",
+        "en": "That word is commonly used."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 11309
+    },
+    {
+      "word": "테러리스트",
+      "pos": "n",
+      "pron": "테러리스트",
+      "romaja": "tereoriseuteu",
+      "topik": 4,
+      "ipa": "tʰeɾʌɾisɯtʰɯ",
+      "gl": {
+        "vi": "kẻ khủng bố",
+        "en": "terrorist",
+        "es": "terrorista",
+        "pt": "terrorista",
+        "fr": "terroriste",
+        "de": "Terrorist",
+        "id": "teroris",
+        "th": "ผู้ก่อการร้าย",
+        "zh": "恐怖分子",
+        "ja": "テロリスト",
+        "ko": "테러리스트",
+        "hi": "आतंकवादी",
+        "ar": "إرهابي",
+        "ru": "террорист",
+        "tr": "terörist"
+      },
+      "ex": {
+        "ko": "그는 테러리스트가 아니에요.",
+        "en": "He is not a terrorist."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "gemini-3.8-flash"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 11503
+    },
+    {
+      "word": "어르신",
+      "pos": "n",
+      "pron": "어르신",
+      "romaja": "eoreusin",
+      "topik": 2,
+      "ipa": "ʌɾɯɕin",
+      "gl": {
+        "vi": "người cao tuổi",
+        "en": "elder",
+        "es": "anciano",
+        "pt": "idoso",
+        "fr": "aîné",
+        "de": "Ältere",
+        "id": "orang tua",
+        "th": "ผู้สูงอายุ",
+        "zh": "长辈",
+        "ja": "年配の方",
+        "ko": "어르신",
+        "hi": "बुजुर्ग",
+        "ar": "كبير السن",
+        "ru": "старший",
+        "tr": "yaşlı"
+      },
+      "ex": {
+        "ko": "어르신, 안녕하세요?",
+        "en": "Hello, sir/ma'am."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "gemini-3.8-flash"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 11798
+    },
+    {
+      "word": "총각",
+      "pos": "n",
+      "pron": "총각",
+      "romaja": "chonggak",
+      "topik": 2,
+      "hanja": "總角",
+      "ipa": "tɕʰoŋɡak̚",
+      "gl": {
+        "vi": "chàng trai chưa vợ; trai độc thân",
+        "en": "bachelor; unmarried young man",
+        "es": "soltero",
+        "pt": "solteiro",
+        "fr": "célibataire",
+        "de": "Junggeselle",
+        "id": "lajang",
+        "th": "โสด",
+        "zh": "单身男子",
+        "ja": "独身男性",
+        "ko": "총각",
+        "hi": "अविवाहित पुरुष",
+        "ar": "عازب",
+        "ru": "холостяк",
+        "tr": "bekar"
+      },
+      "ex": {
+        "ko": "그는 아직 총각이에요.",
+        "en": "He is still a bachelor."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 14611
+    },
+    {
+      "word": "보일러",
+      "pos": "n",
+      "pron": "보일러",
+      "romaja": "boilleo",
+      "topik": 2,
+      "ipa": "poillʌ",
+      "gl": {
+        "vi": "nồi hơi; lò sưởi sàn/bình đun nước nóng",
+        "en": "boiler; heating system",
+        "es": "caldera",
+        "pt": "caldeira",
+        "fr": "chaudière",
+        "de": "Heizung",
+        "id": "boiler",
+        "th": "หม้อไอน้ำ",
+        "zh": "锅炉",
+        "ja": "ボイラー",
+        "ko": "보일러",
+        "hi": "बॉयलर",
+        "ar": "غلاية",
+        "ru": "котел",
+        "tr": "kazan"
+      },
+      "ex": {
+        "ko": "보일러가 고장났어요.",
+        "en": "The boiler broke down."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 14721
+    },
+    {
+      "word": "절차",
+      "pos": "n",
+      "pron": "절차",
+      "romaja": "jeolcha",
+      "topik": 2,
+      "hanja": "程序",
+      "ipa": "tɕʌltɕʰa",
+      "gl": {
+        "vi": "quy trình",
+        "en": "procedure",
+        "es": "procedimiento",
+        "pt": "procedimento",
+        "fr": "procédure",
+        "de": "Verfahren",
+        "id": "prosedur",
+        "th": "ขั้นตอน",
+        "zh": "程序",
+        "ja": "手続き",
+        "ko": "절차",
+        "hi": "प्रक्रिया",
+        "ar": "إجراء",
+        "ru": "процедура",
+        "tr": "prosedür"
+      },
+      "ex": {
+        "ko": "절차를 따르세요.",
+        "en": "Please follow the procedure."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 14778
+    },
+    {
+      "word": "할렐루야",
+      "pos": "interj",
+      "pron": "할렐루야",
+      "romaja": "hallelluya",
+      "topik": 5,
+      "ipa": "hallelluja",
+      "gl": {
+        "en": "halleluja!",
+        "es": "¡aleluya!",
+        "fr": "alléluia!",
+        "de": "Halleluja!",
+        "vi": "haleluja!",
+        "pt": "aleluia!",
+        "id": "haleluja!",
+        "th": "อัลเลลูยา!",
+        "zh": "哈利路亚!",
+        "ja": "ハレルヤ!",
+        "ko": "할렐루야",
+        "hi": "हलेलुया!",
+        "ar": "هللويا!",
+        "ru": "аллилуйя!",
+        "tr": "haleluyya!"
+      },
+      "ex": {
+        "ko": "할렐루야, 오늘도 감사해요.",
+        "en": "Halleluja, I'm grateful today as well."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "wikt": "từ loại interj ↔ noun"
+      },
+      "rank": 15353
+    },
+    {
+      "word": "딸기",
+      "pos": "n",
+      "pron": "딸기",
+      "romaja": "ttalgi",
+      "topik": 1,
+      "ipa": "t͈alɡi",
+      "gl": {
+        "en": "strawberry",
+        "es": "fresa",
+        "fr": "fraise",
+        "de": "Erdbeere",
+        "vi": "dâu tây",
+        "pt": "morango",
+        "id": "stroberi",
+        "th": "สตรอเบอร์รี",
+        "zh": "草莓",
+        "ja": "イチゴ",
+        "ko": "딸기",
+        "hi": "स्ट्रॉबेरी",
+        "ar": "فراولة",
+        "ru": "клубника",
+        "tr": "çilek"
+      },
+      "ex": {
+        "ko": "딸기를 좋아해요.",
+        "en": "I like strawberries."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 15486
+    },
+    {
+      "word": "에피네프린",
+      "pos": "n",
+      "pron": "에피네프린",
+      "romaja": "epinepeurin",
+      "topik": 5,
+      "ipa": "epʰinepʰɯɾin",
+      "gl": {
+        "en": "epinephrine",
+        "es": "epinefrina",
+        "fr": "adrénaline",
+        "de": "Epinephrin",
+        "vi": "adrenaline",
+        "pt": "epinefrina",
+        "id": "epinefrin",
+        "th": "เอพิเนฟริน",
+        "zh": "肾上腺素",
+        "ja": "エピネフリン",
+        "ko": "에피네프린",
+        "hi": "एपिनेफ्रिन",
+        "ar": "الإبينفرين",
+        "ru": "эпинефрин",
+        "tr": "epinefrin"
+      },
+      "ex": {
+        "ko": "에피네프린은 혈압을 올려요.",
+        "en": "Epinephrine raises blood pressure."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "spot": true
+      },
+      "rank": 15511
+    },
+    {
+      "word": "달라지다",
+      "pos": "v",
+      "pron": "달라지다",
+      "romaja": "dallajida",
+      "topik": 2,
+      "conj": "reg",
+      "ipa": "talladʑida",
+      "gl": {
+        "vi": "thay đổi",
+        "en": "to change",
+        "es": "cambiar",
+        "pt": "mudar",
+        "fr": "changer",
+        "de": "ändern",
+        "id": "berubah",
+        "th": "เปลี่ยนแปลง",
+        "zh": "改变",
+        "ja": "変わる",
+        "ko": "달라지다",
+        "hi": "बदलना",
+        "ar": "يتغير",
+        "ru": "изменяться",
+        "tr": "değişmek"
+      },
+      "ex": {
+        "ko": "날씨가 달라져요.",
+        "en": "The weather changes."
+      },
+      "exForm": "달라져요",
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 15632
+    },
+    {
+      "word": "개발",
+      "pos": "n",
+      "pron": "개발",
+      "romaja": "gaebal",
+      "topik": 2,
+      "hanja": "開發",
+      "ipa": "kɛbal",
+      "gl": {
+        "vi": "phát triển",
+        "en": "development",
+        "es": "desarrollo",
+        "pt": "desenvolvimento",
+        "fr": "développement",
+        "de": "Entwicklung",
+        "id": "pengembangan",
+        "th": "การพัฒนา",
+        "zh": "发展",
+        "ja": "開発",
+        "ko": "개발",
+        "hi": "विकास",
+        "ar": "تطوير",
+        "ru": "развитие",
+        "tr": "gelişim"
+      },
+      "ex": {
+        "ko": "새로운 기술을 개발해요.",
+        "en": "We develop new technology."
+      },
+      "exForm": "개발해요",
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 15679
+    },
+    {
+      "word": "자르다",
+      "pos": "v",
+      "pron": "자르다",
+      "romaja": "jareuda",
+      "topik": 1,
+      "conj": "르",
+      "ipa": "tɕaɾɯda",
+      "gl": {
+        "vi": "cắt",
+        "en": "to cut",
+        "es": "cortar",
+        "pt": "cortar",
+        "fr": "couper",
+        "de": "schneiden",
+        "id": "memotong",
+        "th": "ตัด",
+        "zh": "切割",
+        "ja": "切る",
+        "ko": "자르다",
+        "hi": "कटना",
+        "ar": "يقطع",
+        "ru": "резать",
+        "tr": "kesmek"
+      },
+      "ex": {
+        "ko": "음식을 자르지 마세요.",
+        "en": "Please don't cut the food."
+      },
+      "exForm": "자르지",
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 15728
+    },
+    {
+      "word": "레코드",
+      "pos": "n",
+      "pron": "레코드",
+      "romaja": "rekodeu",
+      "topik": 3,
+      "ipa": "ɾekʰodɯ",
+      "gl": {
+        "vi": "đĩa nhạc (đĩa than); kỷ lục",
+        "en": "record (vinyl disc; best result)",
+        "es": "registro",
+        "pt": "registro",
+        "fr": "enregistrement",
+        "de": "Aufnahme",
+        "id": "rekaman",
+        "th": "บันทึก",
+        "zh": "记录",
+        "ja": "レコード",
+        "ko": "레코드",
+        "hi": "रिकॉर्ड",
+        "ar": "سجل",
+        "ru": "запись",
+        "tr": "kayıt"
+      },
+      "ex": {
+        "ko": "아버지는 오래된 레코드를 모으세요.",
+        "en": "My father collects old records."
+      },
+      "exForm": "레코드를",
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 15829
+    }
+  ]
+}

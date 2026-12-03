@@ -1,0 +1,752 @@
+{
+ "ask": {
+  "mis": [
+   {
+    "w": "She asked me where was the station.",
+    "r": "She asked me where the station was.",
+    "why": "In an indirect question the word order is the same as in a statement, not the question order."
+   },
+   {
+    "w": "He asked to me for some money.",
+    "r": "He asked me for some money.",
+    "why": "Ask takes the person as a direct object, so no preposition to is needed before it."
+   }
+  ],
+  "u": "Ask is the everyday verb for putting a question or making a request. You ask someone a question, ask for something you want, and ask about a topic. After ask, a person plus to-infinitive expresses a request: she asked me to wait. Ask is less formal than inquire and gentler than demand. In reported questions, keep statement word order and use if or whether for yes-no questions."
+ },
+ "assuredly": {
+  "mis": [
+   {
+    "w": "He was assuredly about his answer.",
+    "r": "He was sure about his answer.",
+    "why": "Assuredly is an adverb, but after be you need an adjective such as sure or assured."
+   },
+   {
+    "w": "I assuredly you that the food is safe.",
+    "r": "I assure you that the food is safe.",
+    "why": "The verb is assure; assuredly is the adverb form and cannot take an object."
+   }
+  ],
+  "u": "Assuredly is a formal, slightly old-fashioned adverb meaning without any doubt. It usually modifies a verb or a whole statement: she answered assuredly, or assuredly, the plan will work. It sounds more solemn than certainly and much stronger than probably. The phrase most assuredly adds emphasis in speeches or literature. In everyday talk, definitely or for sure is more natural."
+ },
+ "aunt": {
+  "mis": [
+   {
+    "w": "My aunt she lives in Hue.",
+    "r": "My aunt lives in Hue.",
+    "why": "Do not repeat the subject with a pronoun; my aunt is already the subject."
+   },
+   {
+    "w": "I have two aunt in Hanoi.",
+    "r": "I have two aunts in Hanoi.",
+    "why": "Aunt is a countable noun, so use the plural -s after two."
+   }
+  ],
+  "u": "Aunt covers your parent's sister and also the wife of your parent's brother, so English has no separate words for the maternal and paternal sides. Before a name it becomes a title with a capital letter: Aunt Mai. Without a name, use lowercase: my aunt. Auntie is warmer and common with children, while great-aunt means a grandparent's sister."
+ },
+ "avowedly": {
+  "mis": [
+   {
+    "w": "The party is avowed Marxist.",
+    "r": "The party is avowedly Marxist.",
+    "why": "To modify the adjective Marxist you need the adverb avowedly, not the adjective avowed."
+   },
+   {
+    "w": "She avowedly that she disliked the plan.",
+    "r": "She avowed that she disliked the plan.",
+    "why": "The verb is avow; avowedly is an adverb and cannot be followed by a that-clause."
+   }
+  ],
+  "u": "Avowedly means that someone has openly declared a belief or position, often one that others might criticize. It typically sits before an adjective: an avowedly political film, avowedly hostile to change. It differs from admittedly, which concedes a weakness in your own argument. It is a formal word found mostly in journalism and academic writing, rarely in speech."
+ },
+ "bar": {
+  "mis": [
+   {
+    "w": "I went to bar last night.",
+    "r": "I went to a bar last night.",
+    "why": "Bar is a countable noun, so it needs an article such as a or the."
+   },
+   {
+    "w": "She bought a bar chocolate.",
+    "r": "She bought a bar of chocolate.",
+    "why": "With a solid piece of something, use a bar of plus the material."
+   }
+  ],
+  "u": "As a place, a bar sells drinks and is often casual, whereas a pub in British English is a more traditional, family-friendly local. The same word also means a long solid piece: a bar of soap, a chocolate bar, an iron bar. In the counter sense you sit at the bar, and a person behind bars is in prison. Choose the article carefully, because bar is countable."
+ },
+ "bath": {
+  "mis": [
+   {
+    "w": "I make a bath every evening.",
+    "r": "I take a bath every evening.",
+    "why": "The usual collocation is take or have a bath; make does not collocate with bath."
+   },
+   {
+    "w": "I need to bath my baby.",
+    "r": "I need to bathe my baby.",
+    "why": "Bath is the noun; the verb is bathe, with a final e and a different vowel sound."
+   }
+  ],
+  "u": "Bath is mainly a noun for washing your body in a tub or for the tub itself. British speakers say have a bath or run a bath, while Americans often say take a bath or take a shower. The verb is bathe, pronounced with a long vowel. Baths in the plural can mean public swimming or spa buildings. A bath is usually relaxing, whereas a shower is quicker."
+ },
+ "beautiful": {
+  "mis": [
+   {
+    "w": "What a beautiful weather!",
+    "r": "What beautiful weather!",
+    "why": "Weather is uncountable, so it cannot take a or an after what."
+   },
+   {
+    "w": "The song sounds beautifully.",
+    "r": "The song sounds beautiful.",
+    "why": "After a linking verb like sound, use an adjective, not an adverb."
+   }
+  ],
+  "u": "Beautiful praises appearance, sound, places or even ideas, and it is stronger than pretty or nice. For people it is a general compliment, though handsome is more common for men. The adverb is beautifully, used with action verbs: she sings beautifully. After feel, look and sound, keep the adjective. Gorgeous and stunning are even more emphatic than beautiful."
+ },
+ "because": {
+  "mis": [
+   {
+    "w": "Because it rained, so we stayed home.",
+    "r": "Because it rained, we stayed home.",
+    "why": "Because already links the two clauses, so adding so is redundant."
+   },
+   {
+    "w": "I was late because the traffic.",
+    "r": "I was late because of the traffic.",
+    "why": "Because introduces a clause with a subject and verb; before a noun phrase use because of."
+   }
+  ],
+  "u": "Because gives the reason and introduces a full clause: I stayed home because I was ill. It is stronger and more direct than since or as, which often present a reason the listener already knows. For is formal and only comes in the middle. A because-clause can open a sentence, but a standalone Because! is informal. Do not pair because with so in the same sentence."
+ },
+ "beer": {
+  "mis": [
+   {
+    "w": "Do you want a beer's glass?",
+    "r": "Do you want a glass of beer?",
+    "why": "Name the container first with of; do not use a possessive for a glass of a drink."
+   },
+   {
+    "w": "I drank too much beers last night.",
+    "r": "I drank too many beers last night.",
+    "why": "Much goes with uncountable nouns and many with plural nouns; use too much beer or too many beers."
+   }
+  ],
+  "u": "Beer is usually uncountable when you talk about the drink in general: I like beer. It becomes countable when you mean servings or kinds: two beers, please, or several local beers. A glass, a bottle or a pint of beer names the amount. Ale and lager are types of beer, and a brew is an informal word for it. Add a measure word for a clear amount."
+ },
+ "before": {
+  "mis": [
+   {
+    "w": "Before to go to bed, I brush my teeth.",
+    "r": "Before going to bed, I brush my teeth.",
+    "why": "After the preposition before, use the -ing form, not to plus the base verb."
+   },
+   {
+    "w": "I met her before two years.",
+    "r": "I met her two years ago.",
+    "why": "Before refers to a point earlier than another; for a time counted back from now use ago."
+   }
+  ],
+  "u": "As a preposition, before places one event earlier than another: before lunch, before the exam. It is followed by a noun or an -ing form, not an infinitive. Before is the opposite of after and is less formal than prior to. For a period measured from the present, use ago, not before. Before is also a conjunction and an adverb, but here it is a preposition."
+ },
+ "below": {
+  "mis": [
+   {
+    "w": "The temperature is below of zero.",
+    "r": "The temperature is below zero.",
+    "why": "Below is a preposition that takes its object directly, without of."
+   },
+   {
+    "w": "The cat is below the table, touching my feet.",
+    "r": "The cat is under the table, touching my feet.",
+    "why": "Use under for something directly beneath or in contact; below only says it is at a lower level."
+   }
+  ],
+  "u": "Below describes a lower position, level or amount, with no need for the two things to touch: below the window, below average, below freezing. Under suggests being covered or directly beneath, so the cat is under the table but the picture is below the clock. Beneath is more literary. In texts, below can also be an adverb: see the table below."
+ },
+ "bird": {
+  "mis": [
+   {
+    "w": "Birds is flying in the sky.",
+    "r": "Birds are flying in the sky.",
+    "why": "Birds is plural, so the verb must be are, not is."
+   },
+   {
+    "w": "A bird has two wing.",
+    "r": "A bird has two wings.",
+    "why": "After two, the noun wing must take the plural -s."
+   }
+  ],
+  "u": "Bird is a basic countable noun: one bird, two birds. Collective forms use of: a flock of birds, a bird of prey. Fowl usually means farm or game birds such as chickens and ducks, so it is not a general replacement. The idiom early bird refers to someone who arrives or acts early, and a bird's-eye view means a view from high above."
+ },
+ "boat": {
+  "mis": [
+   {
+    "w": "We crossed the river with a boat.",
+    "r": "We crossed the river by boat.",
+    "why": "Use by boat with no article to name the means of transport."
+   },
+   {
+    "w": "Many boat are in the harbor.",
+    "r": "Many boats are in the harbor.",
+    "why": "After many, a countable noun must be plural."
+   }
+  ],
+  "u": "A boat is a small vessel used on water, while a ship is bigger and travels the sea. Say by boat for transport, but on the boat or in a boat when you mean a specific one. The idiom miss the boat means to lose an opportunity. In British English, people also say take the boat for a ferry crossing."
+ },
+ "body": {
+  "mis": [
+   {
+    "w": "My body are tired.",
+    "r": "My body is tired.",
+    "why": "Body is singular, so use the singular verb is."
+   },
+   {
+    "w": "I have pain in all my bodies.",
+    "r": "I have pain all over my body.",
+    "why": "One person has one body, and all over takes the singular."
+   }
+  ],
+  "u": "Body means a person's physical self, in contrast to mind: a healthy body, body language. It is countable but rarely plural when talking about one person. Physique and figure focus on shape and build, often with a sense of fitness or appearance. The same word can mean a dead person, a group such as a governing body, or the main part of something."
+ },
+ "both": {
+  "mis": [
+   {
+    "w": "Both of my sisters is married.",
+    "r": "Both of my sisters are married.",
+    "why": "Both always takes a plural verb because it refers to two."
+   },
+   {
+    "w": "Both of them are not here.",
+    "r": "Neither of them is here.",
+    "why": "Both with not is unclear; use neither for a clear negative about two."
+   }
+  ],
+  "u": "Both refers to two people or things together and takes a plural verb: both of my parents are teachers. It can come before a noun, before of plus a pronoun, or after the subject: they both agreed. The pattern both A and B joins two equal parts. Avoid both in negatives, because neither is clearer. Each stresses them one by one."
+ },
+ "bottle": {
+  "mis": [
+   {
+    "w": "She bought a bottle water.",
+    "r": "She bought a bottle of water.",
+    "why": "Use of to name the contents: a bottle of water."
+   },
+   {
+    "w": "I drank two bottle of juice.",
+    "r": "I drank two bottles of juice.",
+    "why": "After a number greater than one, bottle takes the plural -s."
+   }
+  ],
+  "u": "Bottle is a container with a narrow neck for liquids. The contents follow of: a bottle of wine, a bottle of water. A bottle of water is the container with its contents, while a water bottle is the empty container made for carrying water. Flask often means a flat or insulated container, and vial a tiny one. The verb bottle also exists, meaning to put into bottles."
+ },
+ "box": {
+  "mis": [
+   {
+    "w": "Put the books in box.",
+    "r": "Put the books in the box.",
+    "why": "Box is countable, so it needs an article when it is a specific one."
+   },
+   {
+    "w": "We packed three boxs.",
+    "r": "We packed three boxes.",
+    "why": "Nouns ending in x take -es in the plural."
+   }
+  ],
+  "u": "A box is a container with straight sides, usually with a lid. A carton is lighter, often for food or drink, and a crate is a strong box for transport. Box also appears in common phrases: a box of chocolates, the post box, tick the box. Think outside the box means to think creatively. The plural is boxes, not boxs."
+ },
+ "brother": {
+  "mis": [
+   {
+    "w": "My brother older is a pilot.",
+    "r": "My older brother is a pilot.",
+    "why": "In English the adjective goes before the noun."
+   },
+   {
+    "w": "I have two brother.",
+    "r": "I have two brothers.",
+    "why": "After a number above one, brother must be plural."
+   }
+  ],
+  "u": "Brother names a male sibling, and English adds older or younger when age matters since there is no single word for it. Big brother and little brother are informal. A half-brother shares only one parent. Bro is slang, and sibling is neutral for brother or sister. Brother can also be a religious title, and brotherhood means friendship or a group."
+ },
+ "business": {
+  "mis": [
+   {
+    "w": "I am going to Hanoi for a business.",
+    "r": "I am going to Hanoi on business.",
+    "why": "The fixed phrase is on business or for business, without an article."
+   },
+   {
+    "w": "Business are good this year.",
+    "r": "Business is good this year.",
+    "why": "Business in the general sense is uncountable and takes a singular verb."
+   }
+  ],
+  "u": "Business is the activity of trade, as in business is slow, or a particular company, as in a small business. In the first sense it is uncountable. It also appears in idioms: mind your own business, on business, none of your business. A firm or company names the organisation itself, while commerce is the wider system of buying and selling. Do not say a business trip is a business."
+ },
+ "butterfly": {
+  "mis": [
+   {
+    "w": "The butterflys flew away.",
+    "r": "The butterflies flew away.",
+    "why": "Nouns ending in consonant plus y change y to ies in the plural."
+   },
+   {
+    "w": "I have butterfly in my stomach.",
+    "r": "I have butterflies in my stomach.",
+    "why": "The idiom is always plural, as it describes many fluttering feelings."
+   }
+  ],
+  "u": "Butterfly is the colourful insect with large wings that flies by day. Moths are close relatives but usually dull and nocturnal. Lepidopteran is a scientific term. The idiom butterflies in my stomach means nervousness before an event. The butterfly effect describes a small change causing a big result. The plural is butterflies, and the swimming stroke is also called butterfly."
+ },
+ "capitulate": {
+  "mis": [
+   {
+    "w": "The army capitulated the enemy.",
+    "r": "The army capitulated to the enemy.",
+    "why": "Capitulate is intransitive and takes to before the party you give in to."
+   },
+   {
+    "w": "The city was capitulated after a siege.",
+    "r": "The city capitulated after a siege.",
+    "why": "Capitulate has no passive; the subject does the surrendering."
+   }
+  ],
+  "u": "Capitulate means to stop resisting and accept defeat or another side's terms. It is more formal than give in and often suggests an agreed surrender in war or a negotiation. You capitulate to something: demands, pressure, a rival. It sounds negative when someone drops their principles. Yield is softer and can describe things as well as people."
+ },
+ "car": {
+  "mis": [
+   {
+    "w": "I go to work with car.",
+    "r": "I go to work by car.",
+    "why": "Use by plus a noun with no article to name the means of transport."
+   },
+   {
+    "w": "I have a car red.",
+    "r": "I have a red car.",
+    "why": "In English the adjective comes before the noun."
+   }
+  ],
+  "u": "Car is the everyday word for a small road vehicle with four wheels. Automobile is formal and mostly American; vehicle is broader and includes trucks and buses. You drive a car, get in or out of it, and travel by car. Car park is the British term, parking lot the American one. In a car or on a train: use in for cars, on for public transport."
+ },
+ "card": {
+  "mis": [
+   {
+    "w": "I play cards game with my friends.",
+    "r": "I play card games with my friends.",
+    "why": "Use card as a noun adjunct in the singular before games."
+   },
+   {
+    "w": "Can I pay with a card credit?",
+    "r": "Can I pay with a credit card?",
+    "why": "In English the modifier credit comes before the noun card."
+   }
+  ],
+  "u": "Card covers several things: a small plastic item such as a bank or ID card, stiff paper sent on occasions such as a birthday card, and a playing card. You pay by card or with a card. As a noun adjunct, card stays singular: a card game, a card reader. Cards without an article means the activity of playing: let's play cards."
+ },
+ "career": {
+  "mis": [
+   {
+    "w": "I am looking for a career at the moment.",
+    "r": "I am looking for a job at the moment.",
+    "why": "A career is a whole working life; for a position you want now, use job."
+   },
+   {
+    "w": "I want a career of teacher.",
+    "r": "I want a career as a teacher.",
+    "why": "Use as a before the job title after career."
+   }
+  ],
+  "u": "Career means the long path of work in a field, not a single post: a career in law, a career change. A job is one position you hold, while a profession is a skilled field that needs training. Common phrases are pursue a career and career path. A career is something you build, so it sounds less casual than just saying a job."
+ },
+ "catechism": {
+  "mis": [
+   {
+    "w": "He learned the catachism by heart.",
+    "r": "He learned the catechism by heart.",
+    "why": "The correct spelling is catechism, with the middle -e- before -chism."
+   },
+   {
+    "w": "She teaches the catechism for children.",
+    "r": "She teaches the catechism to children.",
+    "why": "Teach something to someone, not for someone."
+   }
+  ],
+  "u": "A catechism is a summary of Christian beliefs set out as questions and answers, historically used to teach children. Its plural is catechisms. Outside church life it can mean any set of fixed, repeated questions and answers, often with a slightly ironic tone. A primer is any basic introduction. Catechesis refers to the teaching process itself."
+ },
+ "center": {
+  "mis": [
+   {
+    "w": "She lives in the center from the city.",
+    "r": "She lives in the center of the city.",
+    "why": "The noun center is followed by of to name what it is the middle of."
+   },
+   {
+    "w": "He stood in center of the room.",
+    "r": "He stood in the center of the room.",
+    "why": "The phrase needs the article: in the center of."
+   }
+  ],
+  "u": "Center is the American spelling of centre. It means the middle point of a space or the main place of an activity: city center, medical center. In the center of is the usual phrase, and centre of attention names who everyone is watching. Middle is more general, while heart suggests the busiest part. A hub is a center of connection, like an airport hub."
+ },
+ "century": {
+  "mis": [
+   {
+    "w": "The castle was built in 15th century.",
+    "r": "The castle was built in the 15th century.",
+    "why": "Centuries are named with the definite article."
+   },
+   {
+    "w": "The castle is five century old.",
+    "r": "The castle is five centuries old.",
+    "why": "Plural nouns ending in consonant plus y use -ies, even in expressions of age."
+   }
+  ],
+  "u": "A century is a period of one hundred years, usually counted by the calendar: the 20th century covers 1901 to 2000. Always say in the nineteenth century with the article. Mid-century means around the 50-year mark. Century can also mean one hundred runs in cricket or one hundred of something. Centennial means relating to a hundred-year anniversary."
+ },
+ "chair": {
+  "mis": [
+   {
+    "w": "Please take a sit on the chair.",
+    "r": "Please take a seat on the chair.",
+    "why": "The noun in this idiom is seat, not sit; sit is a verb."
+   },
+   {
+    "w": "She sat down in a chair of table.",
+    "r": "She sat down on a chair at the table.",
+    "why": "Use at the table for the place and avoid of for a type of chair."
+   }
+  ],
+  "u": "A chair is a piece of furniture for one person to sit on, with a back and often legs. Seat is more general and includes bus and theatre seats, while a stool has no back. Armchair has arms. The verb to chair means to lead a meeting, and the chair can be the person doing so. Say take a seat for an invitation to sit."
+ },
+ "chicken": {
+  "mis": [
+   {
+    "w": "Chickens meat is tasty.",
+    "r": "Chicken meat is tasty.",
+    "why": "The first noun in a noun compound is usually singular."
+   },
+   {
+    "w": "There are many chicken in the yard.",
+    "r": "There are many chickens in the yard.",
+    "why": "Live birds are countable, so many needs the plural chickens."
+   }
+  ],
+  "u": "Chicken is countable for the live bird: three chickens in the yard. As food it is uncountable: we had chicken for dinner. A hen is a female chicken, and poultry covers all farmed birds. Calling someone a chicken means they are cowardly. A chicken breast and a chicken leg are cuts of meat, with no article before the word when it is meat."
+ },
+ "class": {
+  "mis": [
+   {
+    "w": "I study in a class of English.",
+    "r": "I take an English class.",
+    "why": "Put the subject before class: an English class, not a class of English."
+   },
+   {
+    "w": "Our class have thirty students.",
+    "r": "Our class has thirty students.",
+    "why": "In American English class is singular, so it takes has."
+   }
+  ],
+  "u": "Class can mean a group of students, the lesson they attend, or a social level. You are in class or at class, with no article for the general activity. In British English a class may take a plural verb, but in American English it stays singular. A lesson is one session, while a course is the whole series. Class is also used for quality: first class."
+ },
+ "clavicle": {
+  "mis": [
+   {
+    "w": "He broke his clavical in the match.",
+    "r": "He broke his clavicle in the match.",
+    "why": "The spelling ends in -icle, not -ical."
+   },
+   {
+    "w": "She has pain in clavicle.",
+    "r": "She has pain in her clavicle.",
+    "why": "Body parts usually take a possessive, not a bare noun."
+   }
+  ],
+  "u": "The clavicle is the collarbone, the long bone between the shoulder and the breastbone. Clavicle is the technical word used by doctors, whereas collarbone is the everyday one. Each person has two. You can break, fracture or dislocate it, and an injury to it is a clavicle fracture. It is the most commonly broken bone in young athletes."
+ },
+ "clock": {
+  "mis": [
+   {
+    "w": "I wear a clock on my wrist.",
+    "r": "I wear a watch on my wrist.",
+    "why": "A clock stands or hangs; what you wear on your wrist is a watch."
+   },
+   {
+    "w": "The clock is five minutes quick.",
+    "r": "The clock is five minutes fast.",
+    "why": "The usual adjective for a clock showing a later time is fast."
+   }
+  ],
+  "u": "A clock shows the time and is not worn, unlike a watch. It can be on a wall, a tower or beside a bed. An alarm clock wakes you up, and around the clock means all day and night. The clock is ticking suggests time is running out. You say that a clock is fast, slow or right, never quick."
+ },
+ "close": {
+  "mis": [
+   {
+    "w": "Please close the light.",
+    "r": "Please turn off the light.",
+    "why": "Close is for things that open and shut; lights are turned off."
+   },
+   {
+    "w": "The shop is close now.",
+    "r": "The shop is closed now.",
+    "why": "The adjective meaning not open is closed; close with an s sound is nearby."
+   }
+  ],
+  "u": "Close as a verb means to shut something or bring something to an end: close the door, close a meeting. The z sound distinguishes it from the adjective close, meaning near. Shut is more common in speech and often more forceful. Close down means a business stops operating, and close a deal means to finalise it. Use closed for a state: the bank is closed."
+ },
+ "clothes": {
+  "mis": [
+   {
+    "w": "She bought a new clothes.",
+    "r": "She bought some new clothes.",
+    "why": "Clothes is plural only, so it cannot take a."
+   },
+   {
+    "w": "My clothes is dirty.",
+    "r": "My clothes are dirty.",
+    "why": "Clothes is plural and takes are."
+   }
+  ],
+  "u": "Clothes is always plural with no singular form: my clothes are wet. For one item, say a piece of clothing or name the garment: a shirt. Clothing is an uncountable, slightly formal word for clothes in general. Garments is formal, and attire very formal. Outfit means a set worn together. Say change clothes, but change your shirt for one item."
+ },
+ "coat": {
+  "mis": [
+   {
+    "w": "I wear off my coat when I get home.",
+    "r": "I take off my coat when I get home.",
+    "why": "Wear off means fade away; to remove clothes use take off."
+   },
+   {
+    "w": "She is wearing a coat of rain.",
+    "r": "She is wearing a raincoat.",
+    "why": "The compound is one word: raincoat, not coat of rain."
+   }
+  ],
+  "u": "A coat is an outer garment with sleeves, worn for warmth or protection. A jacket is shorter and lighter, and an overcoat is long and heavy. You put on or take off a coat, and wear it all day. Coat also means a layer: a coat of paint, or an animal's fur. Coat hanger and coat rack are common compounds."
+ },
+ "coffee": {
+  "mis": [
+   {
+    "w": "I drank much coffees this morning.",
+    "r": "I drank a lot of coffee this morning.",
+    "why": "Coffee as a drink is uncountable, so it has no plural after much."
+   },
+   {
+    "w": "I drink a coffee cup every morning.",
+    "r": "I drink a cup of coffee every morning.",
+    "why": "Name the container first and the contents after of."
+   }
+  ],
+  "u": "Coffee is uncountable when it means the drink or the beans: I like coffee. In cafes it becomes countable for servings: two coffees, please. Measure with a cup of coffee, and compare with a coffee cup, which is the empty container. Black coffee has no milk. Java is informal, and brew can also mean any prepared drink."
+ },
+ "coherently": {
+  "mis": [
+   {
+    "w": "He speaks very coherent.",
+    "r": "He speaks very coherently.",
+    "why": "Use the adverb coherently to describe how someone speaks."
+   },
+   {
+    "w": "Her ideas are coherently.",
+    "r": "Her ideas are coherent.",
+    "why": "After be, use the adjective coherent."
+   }
+  ],
+  "u": "Coherently describes how ideas are connected in a logical way so that others can follow them. It usually follows verbs of thinking or communication: speak, argue, write, explain. Clearly stresses how easy something is to understand, whereas coherently stresses logical order. Its opposite is incoherently, used for confused speech. The adjective is coherent."
+ },
+ "cold": {
+  "mis": [
+   {
+    "w": "The weather is very coldly.",
+    "r": "The weather is very cold.",
+    "why": "After be you need an adjective, so use cold, not coldly."
+   },
+   {
+    "w": "I have cold today.",
+    "r": "I am cold today.",
+    "why": "To describe how you feel, use be plus the adjective cold."
+   }
+  ],
+  "u": "Cold is a general adjective for a low temperature, stronger than cool and milder than freezing. You are cold, or it is cold. I have a cold uses it as a noun for an illness. It also describes people as unfriendly: a cold stare. Chilly is mild and unpleasant, and icy is extremely cold. Use cold, not coldly, after be."
+ },
+ "college": {
+  "mis": [
+   {
+    "w": "He is college student.",
+    "r": "He is a college student.",
+    "why": "A singular countable noun phrase needs an article."
+   },
+   {
+    "w": "She graduated the college last year.",
+    "r": "She graduated from college last year.",
+    "why": "Graduate takes from before the institution."
+   }
+  ],
+  "u": "College is a place of higher education. In American English it often means any four-year school, and people say go to college without an article. In Britain it can be a school for 16 to 18-year-olds or part of a university. Say graduate from college, not graduate the college. University grants more advanced degrees, whereas college is more general."
+ },
+ "colonialism": {
+  "mis": [
+   {
+    "w": "He was a colonialism.",
+    "r": "He was a colonialist.",
+    "why": "The person is a colonialist; colonialism is the system."
+   },
+   {
+    "w": "Colonialism in Africa were brutal.",
+    "r": "Colonialism in Africa was brutal.",
+    "why": "Colonialism is singular, so use was."
+   }
+  ],
+  "u": "Colonialism is the system by which a country takes control of another territory and exploits it. It is an uncountable noun, so it takes a singular verb. A person who supports it is a colonialist, and the adjective is colonial. Imperialism is broader and refers to extending power by any means, while colonization is the act of settling. The prefix is anti- in anti-colonialism."
+ },
+ "commandment": {
+  "mis": [
+   {
+    "w": "He obeyed the ten commandment.",
+    "r": "He obeyed the Ten Commandments.",
+    "why": "The set is named in plural with capital letters."
+   },
+   {
+    "w": "She commandments him to leave.",
+    "r": "She commanded him to leave.",
+    "why": "The verb is command; commandment is a noun."
+   }
+  ],
+  "u": "A commandment is a rule given as a divine order, especially one of the Ten Commandments. It is a countable noun and often has a religious tone. Outside religion it can be used humorously: the first commandment of cooking. The verb is command, and the order itself is a command. Precept is a general rule of conduct. It is not a usual word for a casual order."
+ },
+ "commendable": {
+  "mis": [
+   {
+    "w": "Your work is commendation.",
+    "r": "Your work is commendable.",
+    "why": "After be you need the adjective commendable."
+   },
+   {
+    "w": "She was commendable to rescue the dog.",
+    "r": "It was commendable of her to rescue the dog.",
+    "why": "Commendable describes the act, so use it with it and of."
+   }
+  ],
+  "u": "Commendable describes an action or quality that deserves praise: commendable courage, a commendable effort. It is a formal adjective, warmer than good but less strong than outstanding. It usually refers to the act rather than the person, so say it was commendable of her. Its relatives are commend and commendation. Laudable is similar but even more formal."
+ },
+ "common": {
+  "mis": [
+   {
+    "w": "Nguyen is a very commonly name.",
+    "r": "Nguyen is a very common name.",
+    "why": "Before a noun use the adjective common, not an adverb."
+   },
+   {
+    "w": "We have many things common.",
+    "r": "We have many things in common.",
+    "why": "The fixed phrase is have something in common."
+   }
+  ],
+  "u": "Common describes something found often or shared by many: a common name, common sense. In common means shared: we have a lot in common. It can also be negative in British English, meaning vulgar. Usual refers to what normally happens, while common refers to how many people or cases there are. Common ground is a point of agreement."
+ },
+ "compare": {
+  "mis": [
+   {
+    "w": "Compare this phone from that one.",
+    "r": "Compare this phone with that one.",
+    "why": "Compare takes with or to, not from."
+   },
+   {
+    "w": "She is comparing with her sister.",
+    "r": "She is comparing herself with her sister.",
+    "why": "Compare needs an object; add herself or the thing being compared."
+   }
+  ],
+  "u": "Compare means to examine how things are alike and different. You compare A with B to find similarities and differences, and compare A to B when you say one is like the other. Both are accepted. It needs an object: compare prices, compare yourself with others. Contrast focuses on differences only. Compared with is a common way to link two facts."
+ },
+ "cost": {
+  "mis": [
+   {
+    "w": "The cost of this phone is expensive.",
+    "r": "The cost of this phone is high.",
+    "why": "Cost is high or low; the item itself is expensive."
+   },
+   {
+    "w": "Costs of living is rising.",
+    "r": "The cost of living is rising.",
+    "why": "The idiom is the cost of living, with the article and a singular noun."
+   }
+  ],
+  "u": "Cost is the money you must spend for something: the cost of a ticket. Price is what a seller asks, while cost can also mean a loss or sacrifice, as in at all costs. Costs in the plural means business expenses. Say the cost is high or low, not expensive. The verb cost is irregular: cost, cost, cost."
+ },
+ "counterpoint": {
+  "mis": [
+   {
+    "w": "Her view is a counterpoint of his.",
+    "r": "Her view is a counterpoint to his.",
+    "why": "Counterpoint is followed by to."
+   },
+   {
+    "w": "Counterpoints are an old technique.",
+    "r": "Counterpoint is an old technique.",
+    "why": "As a music term it is uncountable and takes a singular verb."
+   }
+  ],
+  "u": "Counterpoint is the art of combining two or more melodies that stay independent but sound well together, as in Bach. In general use it means a contrasting element that sets off another: the humour was a counterpoint to the grief. It takes to, as in a counterpoint to. In music it is uncountable, while a counterpoint in the general sense is countable."
+ },
+ "course": {
+  "mis": [
+   {
+    "w": "I attend a course of photography.",
+    "r": "I take a photography course.",
+    "why": "Put the subject before course, with no of."
+   },
+   {
+    "w": "In course of the year, prices rose.",
+    "r": "In the course of the year, prices rose.",
+    "why": "The fixed phrase is in the course of, with the article."
+   }
+  ],
+  "u": "Course has several meanings: a series of lessons (a cooking course), the direction something takes (the course of the river), a part of a meal (the main course), and an area for sport (a golf course). The phrase of course means obviously. Say take or do a course, and in the course of for during. A class is a single session, while a course is the whole series."
+ },
+ "crag": {
+  "mis": [
+   {
+    "w": "We hiked up a crag mountain.",
+    "r": "We hiked up a craggy mountain.",
+    "why": "The adjective is craggy, with -y."
+   },
+   {
+    "w": "We drove along the crag by the sea.",
+    "r": "We drove along the cliff by the sea.",
+    "why": "A crag is rugged rock, often inland; a cliff edges the sea."
+   }
+  ],
+  "u": "A crag is a steep, rough mass of rock that rises up from the land, usually in hills or mountains. It is often used in descriptions of Britain or climbing areas. A cliff is a high vertical rock face, often by the sea, and a bluff is a broad steep bank. The adjective craggy describes rocky terrain or a lined, rugged face."
+ },
+ "creditable": {
+  "mis": [
+   {
+    "w": "I have a creditable card.",
+    "r": "I have a credit card.",
+    "why": "The card is a credit card; creditable means deserving praise."
+   },
+   {
+    "w": "He is not creditable; he always lies.",
+    "r": "He is not credible; he always lies.",
+    "why": "Credible means believable; creditable means deserving praise."
+   }
+  ],
+  "u": "Creditable means good enough to earn some praise, though not outstanding: a creditable performance, a creditable second place. It often suggests a respectable effort under hard conditions. Do not confuse it with credible, meaning believable, or credit-worthy, meaning likely to repay a loan. It is a bit formal and mostly found in sports and reports."
+ },
+ "criminologist": {
+  "mis": [
+   {
+    "w": "She is a criminology.",
+    "r": "She is a criminologist.",
+    "why": "The person is a criminologist; criminology is the subject."
+   },
+   {
+    "w": "He works as criminologist.",
+    "r": "He works as a criminologist.",
+    "why": "A singular job title after as needs an article."
+   }
+  ],
+  "u": "A criminologist studies crime, criminals and the justice system, usually as an academic or researcher. The subject is criminology and the adjective criminological. It differs from a detective, who investigates individual cases, and from a forensic scientist, who analyses physical evidence. Add a before the title when you introduce someone, as in she is a criminologist."
+ }
+}

@@ -1,0 +1,227 @@
+{
+  "v": 1,
+  "tl": "ko",
+  "variant": "ko-KR",
+  "status": "reviewed",
+  "source": {
+    "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 ko_full",
+    "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/ko/ko_full.txt",
+    "license": "CC BY-SA 4.0 (dữ liệu) – chỉ dùng thứ hạng để chọn từ; ghi công trong spec"
+  },
+  "words": [
+    {
+      "word": "제한",
+      "pos": "n",
+      "pron": "제한",
+      "romaja": "jehan",
+      "topik": 2,
+      "hanja": "限制",
+      "ipa": "tɕehan",
+      "gl": {
+        "vi": "giới hạn, hạn chế",
+        "en": "limit; restriction",
+        "es": "límite; restricción",
+        "pt": "limite; restrição",
+        "fr": "limite; restriction",
+        "de": "Grenze; Beschränkung",
+        "id": "batas; pembatasan",
+        "th": "ขีดจำกัด; การจำกัด",
+        "zh": "限制; 限制",
+        "ja": "制限; 限度",
+        "ko": "제한",
+        "hi": "सीमा; प्रतिबंध",
+        "ar": "حد; تقييد",
+        "ru": "ограничение; лимит",
+        "tr": "sınırlama; kısıtlama"
+      },
+      "ex": {
+        "ko": "속도 제한이 있어요.",
+        "en": "There is a speed limit."
+      },
+      "qa": {
+        "gen": "@cf/openai/gpt-oss-120b",
+        "judges": [
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+          "qwen/qwen3.8-27b"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 12524
+    },
+    {
+      "word": "생선",
+      "pos": "n",
+      "pron": "생선",
+      "romaja": "saengseon",
+      "topik": 1,
+      "ipa": "sɛŋsʌn",
+      "gl": {
+        "vi": "cá (thức ăn)",
+        "en": "fish (as food)",
+        "es": "pescado",
+        "pt": "peixe (comida)",
+        "fr": "poisson (nourriture)",
+        "de": "Fisch (Essen)",
+        "id": "ikan (makanan)",
+        "th": "ปลา (อาหาร)",
+        "zh": "鱼（食物）",
+        "ja": "魚（食べ物）",
+        "ko": "생선",
+        "hi": "मछली (भोजन)",
+        "ar": "سمك (طعام)",
+        "ru": "рыба (еда)",
+        "tr": "balık (gıda)"
+      },
+      "ex": {
+        "ko": "생선을 좋아해요.",
+        "en": "I like fish."
+      },
+      "qa": {
+        "gen": "@cf/openai/gpt-oss-120b",
+        "judges": [
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+          "qwen/qwen3.8-27b"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "spot": true
+      },
+      "rank": 12659
+    },
+    {
+      "word": "최악",
+      "pos": "n",
+      "pron": "최악",
+      "romaja": "choeak",
+      "topik": 3,
+      "hanja": "最惡",
+      "ipa": "tɕʰweak̚",
+      "gl": {
+        "vi": "tệ nhất",
+        "en": "the worst",
+        "es": "lo peor",
+        "pt": "o pior",
+        "fr": "le pire",
+        "de": "das Schlimmste",
+        "id": "yang terburuk",
+        "th": "ที่แย่ที่สุด",
+        "zh": "最糟的",
+        "ja": "最悪",
+        "ko": "최악",
+        "hi": "सबसे बुरा",
+        "ar": "الأسوأ",
+        "ru": "худший",
+        "tr": "en kötüsü"
+      },
+      "ex": {
+        "ko": "그 영화는 최악이에요.",
+        "en": "That movie is the worst."
+      },
+      "qa": {
+        "gen": "@cf/openai/gpt-oss-120b",
+        "judges": [
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+          "qwen/qwen3.8-27b"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 12699
+    },
+    {
+      "word": "빨간색",
+      "pos": "n",
+      "pron": "빨간색",
+      "romaja": "ppalgansaek",
+      "topik": 1,
+      "ipa": "p͈alɡansɛk̚",
+      "gl": {
+        "vi": "màu đỏ",
+        "en": "red color",
+        "es": "color rojo",
+        "pt": "cor vermelha",
+        "fr": "couleur rouge",
+        "de": "rote Farbe",
+        "id": "warna merah",
+        "th": "สีแดง",
+        "zh": "红色",
+        "ja": "赤色",
+        "ko": "빨간색",
+        "hi": "लाल रंग",
+        "ar": "لون أحمر",
+        "ru": "красный цвет",
+        "tr": "kırmızı renk"
+      },
+      "ex": {
+        "ko": "빨간색을 좋아해요.",
+        "en": "I like the color red."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 13538
+    },
+    {
+      "word": "신생아",
+      "pos": "n",
+      "pron": "신생아",
+      "romaja": "sinsaenga",
+      "topik": 3,
+      "hanja": "新生兒",
+      "ipa": "ɕinsɛŋa",
+      "gl": {
+        "vi": "trẻ sơ sinh",
+        "en": "newborn",
+        "es": "recién nacido",
+        "pt": "recém-nascido",
+        "fr": "nouveau-né",
+        "de": "Neugeborenes",
+        "id": "bayi baru lahir",
+        "th": "ทารกแรกเกิด",
+        "zh": "新生儿",
+        "ja": "新生児",
+        "ko": "신생아",
+        "hi": "नवजात शिशु",
+        "ar": "مولود جديد",
+        "ru": "новорожденный",
+        "tr": "yenidoğan"
+      },
+      "ex": {
+        "ko": "신생아는 많이 울어요.",
+        "en": "Newborn babies cry a lot."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 13613
+    }
+  ]
+}

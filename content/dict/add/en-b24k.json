@@ -1,0 +1,737 @@
+{
+ "keep": {
+  "mis": [
+   {
+    "w": "She kept to study every night.",
+    "r": "She kept studying every night.",
+    "why": "After keep, the verb takes -ing, not to-infinitive."
+   },
+   {
+    "w": "Please keep silence in the library.",
+    "r": "Please keep quiet in the library.",
+    "why": "Keep is followed by an adjective like quiet; silence needs a phrase such as keep silent or maintain silence."
+   }
+  ],
+  "u": "Keep is one of the most flexible verbs in English. It can mean hold on to something (keep the change), continue an action (keep walking), or leave something in a state (keep the door open). Unlike save, it does not suggest putting something aside for the future. With keep plus -ing, the action is repeated or does not stop, so it often shows mild annoyance."
+ },
+ "key": {
+  "mis": [
+   {
+    "w": "I opened the door with a key of my house.",
+    "r": "I opened the door with my house key.",
+    "why": "English usually uses a noun compound (house key) instead of key of my house."
+   },
+   {
+    "w": "I forgot my keys at home, so I can not open.",
+    "r": "I forgot my keys at home, so I can not open the door.",
+    "why": "Open needs an object here; it cannot stand alone when you mean open the door."
+   }
+  ],
+  "u": "As a noun, key most often means the small metal object that works a lock, and it is countable: a key, two keys, a bunch of keys. People usually say a key to the front door or a door key. The same word is used for a button on a keyboard and a note group in music, so context decides. A key to something can also mean the way to understand or achieve it."
+ },
+ "kind": {
+  "mis": [
+   {
+    "w": "I like this kinds of movie.",
+    "r": "I like this kind of movie.",
+    "why": "After this or that, kind stays singular: this kind of."
+   },
+   {
+    "w": "What kind of the food do you like?",
+    "r": "What kind of food do you like?",
+    "why": "Kind of is followed directly by a noun without the."
+   }
+  ],
+  "u": "The noun kind means a type or group of things that share features. The common pattern is a kind of plus noun, with no article after of: what kind of music. Agreement matters: this kind of book, but these kinds of books. It is more casual than category and slightly less formal than type. Do not confuse it with the adjective kind, which describes a friendly, caring person."
+ },
+ "laity": {
+  "mis": [
+   {
+    "w": "A laity attended the meeting.",
+    "r": "The laity attended the meeting.",
+    "why": "Laity is a collective noun meant for the whole group, so it needs the, not a."
+   },
+   {
+    "w": "Three laities joined the choir.",
+    "r": "Three laypeople joined the choir.",
+    "why": "Laity is uncountable; for individuals, use laypeople or laymen."
+   }
+  ],
+  "u": "Laity is a formal word from religious writing that refers collectively to ordinary church members, as opposed to the clergy. It is uncountable and normally appears with the: the laity. When you mean individuals, use layperson or laypeople instead. Outside church contexts, the broader idea of ordinary people who are not experts is usually expressed with layman or non-specialist, so laity can sound old-fashioned there."
+ },
+ "land": {
+  "mis": [
+   {
+    "w": "They bought many lands near the river.",
+    "r": "They bought a lot of land near the river.",
+    "why": "Land meaning ground is usually uncountable, so many lands is unnatural."
+   },
+   {
+    "w": "The farmer grows rice on the lands.",
+    "r": "The farmer grows rice on the land.",
+    "why": "For a general area of ground, use the singular uncountable form land."
+   }
+  ],
+  "u": "As an uncountable noun, land means the solid ground, usually thought of as property or farming space: buy land, farm land. The plural lands is rare and literary, used for countries or regions (distant lands). Compared with ground, land highlights ownership, use, or contrast with the sea, while ground is the surface under your feet. The same word is also a verb meaning to arrive on a surface."
+ },
+ "late": {
+  "mis": [
+   {
+    "w": "I arrived at the station lately.",
+    "r": "I arrived at the station late.",
+    "why": "Lately means recently; the adverb for not on time is late."
+   },
+   {
+    "w": "He is late to school every day.",
+    "r": "He is late for school every day.",
+    "why": "Use late for with a place or event, not late to."
+   }
+  ],
+  "u": "As an adjective, late describes something after the expected time (a late bus) or near the end of a period (late afternoon). Its adverb is also late, not lately, which means recently. Use late for a thing or event: late for class. Compared with delayed, which suggests an outside cause, late simply states the time and can sound critical when it describes a person."
+ },
+ "leave": {
+  "mis": [
+   {
+    "w": "He left from the room quickly.",
+    "r": "He left the room quickly.",
+    "why": "Leave takes the place directly as its object, with no preposition."
+   },
+   {
+    "w": "I will leave to Hanoi tomorrow.",
+    "r": "I will leave for Hanoi tomorrow.",
+    "why": "Use leave for plus destination to say where you are heading."
+   }
+  ],
+  "u": "Leave is an irregular verb (leave, left, left). As a transitive verb it means go away from a place: leave the room, with no preposition before the place. To state the destination, add for: leave for Paris. It also means let something stay behind (leave a note). Compared with depart, leave is far more common and works in casual speech, while depart sounds formal and often appears on timetables."
+ },
+ "left": {
+  "mis": [
+   {
+    "w": "The bank is in the left of the street.",
+    "r": "The bank is on the left side of the street.",
+    "why": "Use on the left (side) for position; in the left sounds wrong."
+   },
+   {
+    "w": "Turn to left at the corner.",
+    "r": "Turn left at the corner.",
+    "why": "After turn, left works as an adverb, so no preposition is needed."
+   }
+  ],
+  "u": "As an adjective, left points to the side of the body opposite the right: the left hand, the left lane. It usually sits before a noun. For position, English uses on the left, not in the left. With turn, left becomes an adverb and needs no preposition: turn left. Do not confuse it with left as the past of leave. Left also names a political wing when capitalized in context."
+ },
+ "leg": {
+  "mis": [
+   {
+    "w": "My leg are very tired.",
+    "r": "My legs are very tired.",
+    "why": "People have two legs, so use the plural with are."
+   },
+   {
+    "w": "I have pain in my feet and leg.",
+    "r": "I have pain in my feet and legs.",
+    "why": "When more than one is meant, leg needs the plural ending."
+   }
+  ],
+  "u": "Leg refers to the whole limb used for walking, from the hip down, so it covers the thigh and the foot is a separate part. Because we have two, the plural legs is very common in speech: my legs hurt. It is also used for furniture parts (the leg of a chair) and for one stage of a journey or race. Break a leg is an idiom meaning good luck."
+ },
+ "let": {
+  "mis": [
+   {
+    "w": "My boss let me to leave early.",
+    "r": "My boss let me leave early.",
+    "why": "Let is followed by a bare infinitive, without to."
+   },
+   {
+    "w": "They don't let us to park here.",
+    "r": "They don't let us park here.",
+    "why": "Even in negative sentences, let takes the bare infinitive."
+   }
+  ],
+  "u": "Let is an irregular verb with the same form in the present and past: let, let, let. It is followed by an object and a bare infinitive: let me go. Allow works similarly but needs to (allow me to go), and sounds more formal. Let is also used in suggestions (Let's go) and in the passive it switches to be allowed to, since be let is unusual."
+ },
+ "life": {
+  "mis": [
+   {
+    "w": "Many lifes were lost in the flood.",
+    "r": "Many lives were lost in the flood.",
+    "why": "The plural of life is lives, with a v."
+   },
+   {
+    "w": "She enjoys the life in the countryside.",
+    "r": "She enjoys life in the countryside.",
+    "why": "When life is general, English does not use the."
+   }
+  ],
+  "u": "Life can be uncountable, meaning the state of being alive or living in general (life is short), or countable, meaning one person's existence (three lives were saved). Its plural is irregular: lives. Use no article for life in general, but add one for a specific description: a happy life. Compared with existence, life carries warmth and experience, while existence is more neutral and philosophical."
+ },
+ "light": {
+  "mis": [
+   {
+    "w": "There are many lights in the room to read.",
+    "r": "There is enough light in the room to read.",
+    "why": "For general brightness, light is uncountable and takes is, not are."
+   },
+   {
+    "w": "The room has a very strong lights.",
+    "r": "The room has very strong light.",
+    "why": "Light as brightness is uncountable and cannot take a or a plural s here."
+   }
+  ],
+  "u": "As a noun, light is uncountable when it means brightness (natural light) and countable when it means a lamp or signal (a light, traffic lights). The same spelling is an adjective for something not heavy or pale in color, and the verb is irregular: light, lit. Compared with brightness, light names the thing itself, while brightness is its degree or quality."
+ },
+ "like": {
+  "mis": [
+   {
+    "w": "I am like music very much.",
+    "r": "I like music very much.",
+    "why": "Like is already the main verb, so do not add am."
+   },
+   {
+    "w": "She likes to listens to jazz.",
+    "r": "She likes to listen to jazz.",
+    "why": "After like to, use the base form of the verb."
+   }
+  ],
+  "u": "Like as a verb is followed by a noun, an -ing form, or to plus a base verb: like tea, like swimming, like to swim. It expresses a mild positive feeling, weaker than love and more general than enjoy, which suits specific activities. Would like is the polite way to say want (I would like a coffee). Do not use am or is before it, because like is the verb itself."
+ },
+ "line": {
+  "mis": [
+   {
+    "w": "We waited on the line for tickets.",
+    "r": "We waited in line for tickets.",
+    "why": "In American English, wait in line; on line is mostly local usage."
+   },
+   {
+    "w": "Please write your name on the lines.",
+    "r": "Please write your name on the line.",
+    "why": "For one blank space, use singular line."
+   }
+  ],
+  "u": "Line is a countable noun with several meanings: a long thin mark (draw a line), a row of people waiting (a line of people), or a telephone connection (the line is busy). In American English you wait in line, while British speakers say queue. Compared with row, line often suggests something drawn or a path, whereas row is seats or objects side by side."
+ },
+ "list": {
+  "mis": [
+   {
+    "w": "I wrote a list from things to buy.",
+    "r": "I wrote a list of things to buy.",
+    "why": "Use list of to say what the list contains."
+   },
+   {
+    "w": "Your name is in the list.",
+    "r": "Your name is on the list.",
+    "why": "English says on a list, not in a list."
+   }
+  ],
+  "u": "List is a countable noun for items written one after another: a to-do list, a guest list. Normally you write a list of something, and a name is on the list. Compared with inventory, which is a formal record of goods, list is general and can be informal. As a verb it means to put items in order: the report lists three causes."
+ },
+ "little": {
+  "mis": [
+   {
+    "w": "I have a little friends here.",
+    "r": "I have few friends here.",
+    "why": "Little goes with uncountable nouns; with plurals use few."
+   },
+   {
+    "w": "There is little money, so we can buy it.",
+    "r": "There is a little money, so we can buy it.",
+    "why": "A little means some; little alone means almost none."
+   }
+  ],
+  "u": "As an adjective, little can mean small (a little garden), often with a friendly or affectionate tone. In quantity use, little means not much and goes only with uncountable nouns: little time, little hope. A little means some and is positive, while little alone suggests there is not enough. Compared with small, little feels warmer and is less common after be."
+ },
+ "look": {
+  "mis": [
+   {
+    "w": "Look the picture on the wall.",
+    "r": "Look at the picture on the wall.",
+    "why": "Look needs at before the thing you are viewing."
+   },
+   {
+    "w": "She looks like happy today.",
+    "r": "She looks happy today.",
+    "why": "Look takes an adjective directly; like is used before a noun."
+   }
+  ],
+  "u": "Look is a verb of deliberate seeing, and it needs a preposition: look at a thing, look for something you are seeking. It also works as a linking verb with adjectives (look tired) and with like plus a noun (look like a doctor). It differs from see, which describes noticing, and from watch, which suggests following movement over time."
+ },
+ "lose": {
+  "mis": [
+   {
+    "w": "I loose my keys yesterday.",
+    "r": "I lost my keys yesterday.",
+    "why": "The past of lose is lost; loose is an adjective with a different meaning."
+   },
+   {
+    "w": "Our team lost to win the match.",
+    "r": "Our team failed to win the match.",
+    "why": "Lose cannot mean fail to do something; use fail to."
+   }
+  ],
+  "u": "Lose is irregular (lose, lost, lost) and has several uses: no longer have something (lose a wallet), fail to win (lose a game), or reduce (lose weight). Learners often mix it up with loose, an adjective meaning not tight. Compared with mislay, lose is more general, while mislay suggests you just cannot remember where you put it."
+ },
+ "love": {
+  "mis": [
+   {
+    "w": "I am loving this song very much.",
+    "r": "I love this song very much.",
+    "why": "Love as a state of feeling is not usually used in continuous tenses."
+   },
+   {
+    "w": "She loves very much her brother.",
+    "r": "She loves her brother very much.",
+    "why": "Do not put an adverb between a verb and its object."
+   }
+  ],
+  "u": "As a verb, love expresses strong affection for a person or deep enjoyment of something (love swimming). It is stronger than like and works with nouns, -ing forms, and to plus verb. In everyday speech, I love it is a common reaction, but I am loving it is reserved for informal advertising use. Compared with adore, love is the neutral everyday choice."
+ },
+ "lunch": {
+  "mis": [
+   {
+    "w": "We eat a lunch at noon.",
+    "r": "We have lunch at noon.",
+    "why": "Lunch as a routine meal usually takes no article and goes with have."
+   },
+   {
+    "w": "Let's go to eat the lunch.",
+    "r": "Let's go to have lunch.",
+    "why": "Use have lunch for the meal; eat the lunch sounds like one specific lunch."
+   }
+  ],
+  "u": "Lunch is the meal eaten around midday. For a routine meal, no article is used and the usual verb is have: have lunch, go to lunch. With a, an, or the, it refers to a particular lunch (a quick lunch, the lunch we had). Compared with luncheon, which sounds formal, lunch is everyday, and it can also name the food you bring (a packed lunch)."
+ },
+ "main": {
+  "mis": [
+   {
+    "w": "This is the most main reason.",
+    "r": "This is the main reason.",
+    "why": "Main is already a superlative idea, so most is not needed."
+   },
+   {
+    "w": "The reason is main.",
+    "r": "The main reason is this.",
+    "why": "Main is only used before a noun, not after be."
+   }
+  ],
+  "u": "Main is an adjective that always comes before a noun: the main road, the main idea, the main course. It means most important or largest, so it is not used with more or most, and it is rarely used after be. Compared with major, which suggests big or serious, main points to the central one among several. Primary is more formal."
+ },
+ "man": {
+  "mis": [
+   {
+    "w": "There are three mans in the room.",
+    "r": "There are three men in the room.",
+    "why": "The plural of man is men, which is irregular."
+   },
+   {
+    "w": "A man called Tom, he works here.",
+    "r": "A man called Tom works here.",
+    "why": "Do not repeat the subject with he after a noun."
+   }
+  ],
+  "u": "Man is an adult male person, with the irregular plural men (pronounced /men/). It is countable and takes a or the: a man at the door. In older writing, man could mean humanity in general, but modern usage prefers people or humans. Compared with gentleman, which is polite and respectful, and guy, which is casual, man is the neutral everyday term."
+ },
+ "many": {
+  "mis": [
+   {
+    "w": "I have many money.",
+    "r": "I have a lot of money.",
+    "why": "Many goes with countable nouns; money is uncountable."
+   },
+   {
+    "w": "There are many informations.",
+    "r": "There is a lot of information.",
+    "why": "Information is uncountable, so many is not used."
+   }
+  ],
+  "u": "Many is a determiner for a large number of countable things: many people, how many books. For uncountable nouns, use much or a lot of instead. In everyday positive statements, a lot of sounds more natural than many, which is common in questions and negatives (I don't have many friends). It is more neutral than numerous, which is formal."
+ },
+ "map": {
+  "mis": [
+   {
+    "w": "I looked the map to find the hotel.",
+    "r": "I looked at the map to find the hotel.",
+    "why": "Look needs at before the object."
+   },
+   {
+    "w": "There is a river in the map.",
+    "r": "There is a river on the map.",
+    "why": "Use on a map for what is shown there."
+   }
+  ],
+  "u": "A map is a flat drawing of an area: a road map, a map of the city. It is countable, and we usually say on a map for locations. Compared with a chart, which shows data or sea routes, map is the general word, and plan usually means a detailed drawing of a building or small area. The word also works as a verb meaning to record or plan."
+ },
+ "maybe": {
+  "mis": [
+   {
+    "w": "He maybe come tomorrow.",
+    "r": "Maybe he will come tomorrow.",
+    "why": "Maybe is an adverb of possibility and normally begins the sentence."
+   },
+   {
+    "w": "It may be that he comes, maybe.",
+    "r": "It may be that he comes.",
+    "why": "Do not repeat uncertainty; use maybe or may be, not both."
+   }
+  ],
+  "u": "Maybe is an adverb meaning possibly. It is written as one word and usually opens the sentence: maybe we can go. Do not confuse it with may be, two words, where may is a modal verb (it may be true). Compared with perhaps, maybe is more casual, and compared with probably, it suggests less certainty."
+ },
+ "meal": {
+  "mis": [
+   {
+    "w": "I eat three meal a day.",
+    "r": "I eat three meals a day.",
+    "why": "Meal is countable, so use the plural after three."
+   },
+   {
+    "w": "The meal is delicious food.",
+    "r": "The meal is delicious.",
+    "why": "Meal already means the food eaten, so no extra food."
+   }
+  ],
+  "u": "Meal is a countable noun for food eaten at a regular time: breakfast, lunch, and dinner are the three meals of the day. People say have a meal, cook a meal, or skip a meal. Compared with food, which is a general uncountable word for what we eat, meal refers to one occasion. Repast is an old formal word for the same thing."
+ },
+ "mean": {
+  "mis": [
+   {
+    "w": "What does it means?",
+    "r": "What does it mean?",
+    "why": "After does, the verb stays in base form."
+   },
+   {
+    "w": "I mean to said you were late.",
+    "r": "I mean to say you were late.",
+    "why": "Mean to is followed by a base verb."
+   }
+  ],
+  "u": "Mean is an irregular verb (mean, meant, meant). It states what a word or sign indicates (what does this word mean?) or what someone intends (I did not mean to hurt you). Compared with imply, which suggests an indirect message, mean is direct. The adjective mean, unrelated in sense, describes unkind or stingy people."
+ },
+ "meat": {
+  "mis": [
+   {
+    "w": "I bought two meats at the market.",
+    "r": "I bought some meat at the market.",
+    "why": "Meat is usually uncountable; use some or a piece of."
+   },
+   {
+    "w": "I like to eat the meat.",
+    "r": "I like to eat meat.",
+    "why": "For meat in general, English uses no article."
+   }
+  ],
+  "u": "Meat is the flesh of animals eaten as food and is normally uncountable: I do not eat much meat. To count it, use a piece of meat or types of meat. The word names the food, while the animal has its own name: pig and pork, cow and beef. Do not confuse it with meet, which sounds the same but means to come together."
+ },
+ "meet": {
+  "mis": [
+   {
+    "w": "I met with my teacher yesterday by chance.",
+    "r": "I met my teacher yesterday by chance.",
+    "why": "Meet takes a direct object; meet with suggests a planned meeting."
+   },
+   {
+    "w": "We meet us at the cafe.",
+    "r": "We meet at the cafe.",
+    "why": "Meet already includes each other; no pronoun is needed."
+   }
+  ],
+  "u": "Meet is an irregular verb (meet, met, met) that means come together, whether planned or by chance. With a person it takes a direct object: meet my friend. Meet with a person usually implies a formal appointment, and meet up is casual. It also means to satisfy a requirement (meet a deadline). Nice to meet you is the polite greeting on a first encounter."
+ },
+ "milk": {
+  "mis": [
+   {
+    "w": "I drink a milk every morning.",
+    "r": "I drink milk every morning.",
+    "why": "Milk is uncountable, so a is not used."
+   },
+   {
+    "w": "Please buy two milks.",
+    "r": "Please buy two cartons of milk.",
+    "why": "To count milk, use a container word like carton or glass."
+   }
+  ],
+  "u": "Milk is an uncountable noun for the white liquid from cows, goats, or plants. To count it, use a measure: a glass of milk, two cartons of milk. In shops people also say two milks to mean servings, but this is informal. It is also a verb meaning take milk from an animal, or use someone for gain."
+ },
+ "miss": {
+  "mis": [
+   {
+    "w": "I lost the bus this morning.",
+    "r": "I missed the bus this morning.",
+    "why": "Lose means no longer have; the verb for failing to catch is miss."
+   },
+   {
+    "w": "I miss to see you.",
+    "r": "I miss seeing you.",
+    "why": "Miss is followed by -ing, not to-infinitive."
+   }
+  ],
+  "u": "Miss has two main senses: fail to catch, hit, or see something (miss the train), and feel sad because someone is not there (I miss my family). It is followed by a noun or -ing: I miss seeing you. Compared with lose, which means no longer have, miss means fail to reach or notice. Miss out on means lose a chance."
+ },
+ "mistake": {
+  "mis": [
+   {
+    "w": "I did a mistake in my homework.",
+    "r": "I made a mistake in my homework.",
+    "why": "The collocation is make a mistake, not do a mistake."
+   },
+   {
+    "w": "There is a mistake in by this answer.",
+    "r": "There is a mistake in this answer.",
+    "why": "Do not stack two prepositions; use in before the place of the error."
+   }
+  ],
+  "u": "Mistake is a countable noun for something wrong done by accident: a spelling mistake. The natural verb is make, not do: make a mistake. By mistake means accidentally. Compared with error, which sounds technical (a computer error), mistake is more common in everyday speech. A blunder is a bigger and more embarrassing mistake."
+ },
+ "money": {
+  "mis": [
+   {
+    "w": "I need an money for the bus.",
+    "r": "I need some money for the bus.",
+    "why": "Money is uncountable, so use some, not a or an."
+   },
+   {
+    "w": "How many money do you have?",
+    "r": "How much money do you have?",
+    "why": "Use much with uncountable nouns like money."
+   }
+  ],
+  "u": "Money is an uncountable noun, so it takes much, some, and a lot of, never a, an, or many, and the verb is singular: money is important. To count it, use currency units or phrases like a sum of money. Money names wealth in general, whereas cash means notes and coins you can hand over."
+ },
+ "month": {
+  "mis": [
+   {
+    "w": "I stayed there for three month.",
+    "r": "I stayed there for three months.",
+    "why": "Use the plural months after a number above one."
+   },
+   {
+    "w": "She was born at March.",
+    "r": "She was born in March.",
+    "why": "Use in for months, not at."
+   }
+  ],
+  "u": "A month is one of the twelve parts of the year, and it is countable: a month, six months. Use in with a name (in March), and this, last, or next with no preposition (last month). For a duration, a three-month course uses a singular noun in the hyphenated form. In speech, a month is also a shorthand for about four weeks."
+ },
+ "mouse": {
+  "mis": [
+   {
+    "w": "There are two mouses in the kitchen.",
+    "r": "There are two mice in the kitchen.",
+    "why": "The plural of the animal mouse is mice."
+   },
+   {
+    "w": "Click on the mouse's button on screen.",
+    "r": "Click the mouse button.",
+    "why": "Use a noun compound (mouse button), not a possessive."
+   }
+  ],
+  "u": "Mouse names a small rodent and the computer device you move by hand. The animal plural is irregular: mice. For the computer device, mice and mouses are both used, although mice is more common in writing. People click the mouse or move the mouse, and a mouse pad is the mat under it. A touchpad is a different device."
+ },
+ "mouth": {
+  "mis": [
+   {
+    "w": "Don't talk with full mouth.",
+    "r": "Don't talk with your mouth full.",
+    "why": "English uses a possessive plus adjective: your mouth full."
+   },
+   {
+    "w": "The doctor looked in my mouth's inside.",
+    "r": "The doctor looked inside my mouth.",
+    "why": "Use inside my mouth, not a possessive on mouth."
+   }
+  ],
+  "u": "Mouth is the opening in your face used for eating and speaking. It is pronounced with a final soft th sound, and the verb form, to mouth, has a voiced th. Use the singular when each person has one mouth: open wide, please. Mouth also names the place where a river meets the sea, and word of mouth means information passed by speaking."
+ },
+ "move": {
+  "mis": [
+   {
+    "w": "We moved to in a bigger flat.",
+    "r": "We moved to a bigger flat.",
+    "why": "Move to is followed directly by the place, with no extra preposition."
+   },
+   {
+    "w": "I moved my house last year.",
+    "r": "I moved house last year.",
+    "why": "Move house is a fixed phrase without a possessive."
+   }
+  ],
+  "u": "Move is a regular verb with a wide range. It can be transitive (move the table) or intransitive (the car moved). To change home, say move to or move house: we moved to a new flat. Compared with relocate, which is formal and often work-related, move is plain and everyday. Move on means stop dealing with something and go forward."
+ },
+ "movie": {
+  "mis": [
+   {
+    "w": "We saw a movie in the cinema yesterday night.",
+    "r": "We saw a movie at the cinema last night.",
+    "why": "Use last night, not yesterday night."
+   },
+   {
+    "w": "I will go to see a movie theater.",
+    "r": "I will go to see a movie at the theater.",
+    "why": "The movie is the film; the theater is where you watch it."
+   }
+  ],
+  "u": "Movie is the usual word in American English for a film, with the plural movies. In British English, film is more common, while movie sounds casual. The phrase go to the movies means to go to the cinema. A movie theater is the building, and the film shown there is the movie. Motion picture is formal and old-fashioned."
+ },
+ "much": {
+  "mis": [
+   {
+    "w": "I like it much.",
+    "r": "I like it very much.",
+    "why": "In positive statements, much needs very or so before it."
+   },
+   {
+    "w": "There are much people here.",
+    "r": "There are many people here.",
+    "why": "People is countable, so use many, not much."
+   }
+  ],
+  "u": "Much is used with uncountable nouns (much time) or as an adverb (much better). It appears mostly in questions and negatives: how much, not much. In positive statements, it sounds stiff, so use a lot of instead. As an adverb, I like it much is incorrect, but very much is fine. For countable nouns, many is the right choice."
+ },
+ "music": {
+  "mis": [
+   {
+    "w": "I like musics from Korea.",
+    "r": "I like music from Korea.",
+    "why": "Music is uncountable and has no plural."
+   },
+   {
+    "w": "She plays a music at night.",
+    "r": "She plays some music at night.",
+    "why": "Use some or a piece of music, not a."
+   }
+  ],
+  "u": "Music is an uncountable noun for organized sound: listen to music, a piece of music. It has no plural, so musics is incorrect in everyday English. A musician plays music, and a song or tune is one item. Compared with melody, which is just the main tune, music includes harmony and rhythm too."
+ },
+ "must": {
+  "mis": [
+   {
+    "w": "She must to leave now.",
+    "r": "She must leave now.",
+    "why": "Must is followed by the bare infinitive without to."
+   },
+   {
+    "w": "Yesterday I must go to the bank.",
+    "r": "Yesterday I had to go to the bank.",
+    "why": "Must has no past form; use had to."
+   }
+  ],
+  "u": "Must is a modal verb for strong obligation (you must wear a seat belt) or a confident guess (it must be late). It never takes -s and is followed by the bare infinitive. Its negative mustn't means forbidden, which is different from don't have to. For past obligation, use had to."
+ },
+ "nape": {
+  "mis": [
+   {
+    "w": "He has a pain in his nape's neck.",
+    "r": "He has a pain in the nape of his neck.",
+    "why": "Use the nape of the neck, not a possessive."
+   },
+   {
+    "w": "A tattoo is on her napes.",
+    "r": "A tattoo is on her nape.",
+    "why": "Nape is singular for one person."
+   }
+  ],
+  "u": "Nape is the back of the neck, the area just below the hairline. It is a countable noun but is nearly always singular: the nape. It most often appears in the phrase the nape of the neck. Compared with scruff, which suggests the loose skin by which an animal is held, nape is neutral and anatomical."
+ },
+ "need": {
+  "mis": [
+   {
+    "w": "She needs to goes now.",
+    "r": "She needs to go now.",
+    "why": "After to, use the base form."
+   },
+   {
+    "w": "I need that you help me.",
+    "r": "I need you to help me.",
+    "why": "Need takes an object plus to-infinitive, not a that-clause."
+   }
+  ],
+  "u": "Need is a verb for something necessary. As a main verb it takes a noun (I need help) or to plus a verb (I need to leave) and adds -s in the third person: she needs. As a modal in questions and negatives, need appears without -s or to: you needn't go. Compared with want, need suggests necessity, not just desire."
+ },
+ "negative": {
+  "mis": [
+   {
+    "w": "He has a negative about the plan.",
+    "r": "He has a negative opinion about the plan.",
+    "why": "As an adjective, negative needs a noun after it."
+   },
+   {
+    "w": "The effect was very negatively.",
+    "r": "The effect was very negative.",
+    "why": "After be, use the adjective negative, not the adverb."
+   }
+  ],
+  "u": "Negative as an adjective describes something harmful, unwanted, or pessimistic: a negative effect, a negative attitude. It also describes a medical test with no sign of illness (test negative). Its opposite is positive. Compared with bad, negative sounds more analytical and is common in reports. As a noun it can mean a refusal or a photo film."
+ },
+ "next": {
+  "mis": [
+   {
+    "w": "I will see you in next week.",
+    "r": "I will see you next week.",
+    "why": "Do not use in before next."
+   },
+   {
+    "w": "The bank is next the post office.",
+    "r": "The bank is next to the post office.",
+    "why": "Beside is expressed with next to; next alone needs to."
+   }
+  ],
+  "u": "Next means coming immediately after in time or order: the next bus, next week. With a time word it takes no preposition. It differs from following, which describes what comes after a past point; in stories use the next day, not next day. Next to is a different phrase meaning beside. Next door means the neighboring house."
+ },
+ "nice": {
+  "mis": [
+   {
+    "w": "The weather is nicely today.",
+    "r": "The weather is nice today.",
+    "why": "After be, use the adjective nice, not the adverb."
+   },
+   {
+    "w": "It was nice to meeting you.",
+    "r": "It was nice to meet you.",
+    "why": "Nice to is followed by a base verb."
+   }
+  ],
+  "u": "Nice is a common, general adjective for pleasant or agreeable things and people: a nice day, a nice person. It is flexible but vague, so writers often replace it with more exact words like lovely or kind. Nice to meet you is a polite greeting. Nice and warm uses and as an intensifier. It is rarely used for important formal praise."
+ },
+ "night": {
+  "mis": [
+   {
+    "w": "I slept well in last night.",
+    "r": "I slept well last night.",
+    "why": "Do not use in before last night."
+   },
+   {
+    "w": "I study at the night.",
+    "r": "I study at night.",
+    "why": "The fixed phrase is at night without the."
+   }
+  ],
+  "u": "Night is the dark part of the day and a countable noun: three nights. Prepositions are fixed: at night, but in the morning. Last night needs no preposition. Good night is used when parting or going to bed, while good evening greets someone. Tonight means this coming night. Night is also found in compounds like nightlife and night shift."
+ },
+ "nothing": {
+  "mis": [
+   {
+    "w": "I don't have nothing to wear.",
+    "r": "I have nothing to wear.",
+    "why": "Do not use two negatives; nothing already makes it negative."
+   },
+   {
+    "w": "Nothing are in the box.",
+    "r": "Nothing is in the box.",
+    "why": "Nothing is singular and takes is."
+   }
+  ],
+  "u": "Nothing is a pronoun meaning not anything. It already carries a negative meaning, so the verb stays positive: there is nothing here, not there isn't nothing. It is singular, and adjectives follow it: nothing special. Compared with nil or zilch, which are used for scores or slang, nothing is the standard general term."
+ },
+ "noun": {
+  "mis": [
+   {
+    "w": "Teacher is a noun, so it is a noun word.",
+    "r": "Teacher is a noun.",
+    "why": "Do not add word after the part-of-speech label; just say a noun."
+   },
+   {
+    "w": "A noun is a word what names a thing.",
+    "r": "A noun is a word that names a thing.",
+    "why": "After a noun, the relative pronoun is that or which, not what."
+   }
+  ],
+  "u": "A noun is a word that names a person, place, thing, or idea. Common nouns are general (city), proper nouns name specific things and begin with a capital letter (Paris). Nouns can be countable or uncountable, and countable nouns have plural forms. Many grammar books also call it a naming word for young learners."
+ }
+}

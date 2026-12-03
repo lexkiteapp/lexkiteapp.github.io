@@ -1,0 +1,752 @@
+{
+ "sell": {
+  "mis": [
+   {
+    "w": "I selled my old phone last week.",
+    "r": "I sold my old phone last week.",
+    "why": "Sell is irregular: its past form is sold, not selled."
+   },
+   {
+    "w": "I want to sell my car to 3,000 dollars.",
+    "r": "I want to sell my car for 3,000 dollars.",
+    "why": "The price you receive is introduced by for; to marks the buyer."
+   }
+  ],
+  "u": "Sell is the opposite of buy, and the thing sold is followed by to the buyer and for the price: sell a bike to a neighbour for fifty dollars. A shop sells goods, but goods can also sell well when customers want them. Sell out means that nothing is left in stock, which is why tickets and trainers sell out."
+ },
+ "send": {
+  "mis": [
+   {
+    "w": "I sended you the photos yesterday.",
+    "r": "I sent you the photos yesterday.",
+    "why": "Send is irregular and its past form is sent."
+   },
+   {
+    "w": "She sent a letter for me last week.",
+    "r": "She sent a letter to me last week.",
+    "why": "The person who receives something after send is introduced by to, not for."
+   }
+  ],
+  "u": "Send takes an object plus a receiver: send a letter to Anna or send Anna a letter. It is the general word for any delivery, whether by post, email or a courier. Dispatch sounds more official and is used for goods or staff. Send also works for people, as in send a child to school."
+ },
+ "sentence": {
+  "mis": [
+   {
+    "w": "Each sentences needs a verb.",
+    "r": "Each sentence needs a verb.",
+    "why": "Each is followed by a singular noun, so sentence has no -s."
+   },
+   {
+    "w": "This sentence has a mistake grammar.",
+    "r": "This sentence has a grammar mistake.",
+    "why": "In English the describing noun comes first: grammar mistake, not mistake grammar."
+   }
+  ],
+  "u": "A sentence is a unit of grammar that begins with a capital letter and ends with a full stop, and normally has a subject and a verb. Teachers ask you to write a sentence with a new word to check meaning. In law the same word means a punishment, as in a prison sentence, so be careful with context."
+ },
+ "she": {
+  "mis": [
+   {
+    "w": "She like coffee in the morning.",
+    "r": "She likes coffee in the morning.",
+    "why": "After she, a present simple verb needs -s."
+   },
+   {
+    "w": "Me and she went to the market.",
+    "r": "She and I went to the market.",
+    "why": "As a subject you need she and I, and it is polite to put yourself last."
+   }
+  ],
+  "u": "She is a subject pronoun for one female person or animal already known to the listener. Its object form is her, so say I saw her, not I saw she. English needs she even when the name is dropped, unlike some languages. For a mixed or unknown group use they, and for objects normally use it."
+ },
+ "sheep": {
+  "mis": [
+   {
+    "w": "There are three sheeps in the field.",
+    "r": "There are three sheep in the field.",
+    "why": "Sheep keeps the same form in the plural."
+   },
+   {
+    "w": "There is ten sheep on the hill.",
+    "r": "There are ten sheep on the hill.",
+    "why": "Ten sheep is plural, so the verb must be are."
+   }
+  ],
+  "u": "Sheep is an unchanging plural: one sheep, two sheep, and the verb tells you which is meant, as in the sheep is sleeping or the sheep are sleeping. The meat is mutton or lamb, never sheep. Idioms include the black sheep of the family, an odd member, and counting sheep to fall asleep."
+ },
+ "shoe": {
+  "mis": [
+   {
+    "w": "She is wearing a pair of shoe.",
+    "r": "She is wearing a pair of shoes.",
+    "why": "After a pair of the noun stays plural: shoes."
+   },
+   {
+    "w": "Please wear off your shoes at the door.",
+    "r": "Please take off your shoes at the door.",
+    "why": "Wear off means to fade; removing shoes is take off."
+   }
+  ],
+  "u": "Shoes come in pairs, so people say a pair of shoes and use plural verbs: these shoes are new. Put on describes the action and wear the state. A shoe covers the whole foot, unlike a sandal, while boots cover the ankle. In the UK, shoe shop is the usual phrase, and in the US, shoe store is more common."
+ },
+ "should": {
+  "mis": [
+   {
+    "w": "You should to see a doctor.",
+    "r": "You should see a doctor.",
+    "why": "A modal verb like should is followed by the bare infinitive, without to."
+   },
+   {
+    "w": "I should have went earlier.",
+    "r": "I should have gone earlier.",
+    "why": "After should have, use the past participle gone, not went."
+   }
+  ],
+  "u": "Should gives advice or says what is sensible, and it is milder than must. It never takes -s or to afterwards: she should leave. Should have plus a past participle regrets a past action, as in I should have called. It also expresses likelihood, as in the bus should be here soon. Ought to is similar but less common."
+ },
+ "sick": {
+  "mis": [
+   {
+    "w": "I have sick today.",
+    "r": "I am sick today.",
+    "why": "Sick is an adjective, so it follows be rather than have."
+   },
+   {
+    "w": "He is sick of a fever and stayed at home.",
+    "r": "He is sick with a fever and stayed at home.",
+    "why": "An illness that causes the problem is introduced by with, while sick of means fed up."
+   }
+  ],
+  "u": "Sick is the usual word in American English for being ill, while British speakers often prefer ill for the state and use sick for being about to vomit: I feel sick. Use it before a noun (a sick child) or after be. Sick of means fed up. Unwell is more polite in formal messages and notices."
+ },
+ "sing": {
+  "mis": [
+   {
+    "w": "Yesterday I sung a song for my mother.",
+    "r": "Yesterday I sang a song for my mother.",
+    "why": "The simple past of sing is sang; sung is the past participle."
+   },
+   {
+    "w": "She sings very beautiful.",
+    "r": "She sings very beautifully.",
+    "why": "A verb is described by an adverb, so use beautifully."
+   }
+  ],
+  "u": "Sing follows an irregular pattern: sing, sang, sung. You sing a song or sing to someone, and you can sing well or badly rather than good. Sing along means to join a song that is already playing. Hum keeps the mouth closed, whereas chant repeats words in a steady rhythm, usually in a group."
+ },
+ "sit": {
+  "mis": [
+   {
+    "w": "She sitted down on the sofa.",
+    "r": "She sat down on the sofa.",
+    "why": "Sit is irregular: sit, sat, sat."
+   },
+   {
+    "w": "I am sit near the window.",
+    "r": "I am sitting near the window.",
+    "why": "After am, use the -ing form to describe the position now."
+   }
+  ],
+  "u": "Sit describes the position, and sit down describes the movement into it. Do not mix it with seat, which needs an object: please seat the guests, but please sit here. After a chair you say sit on it or in it for an armchair, and at a desk or table. Sit also means to be a model or to take an exam."
+ },
+ "skill": {
+  "mis": [
+   {
+    "w": "She has many skill in cooking.",
+    "r": "She has many skills in cooking.",
+    "why": "Skill is countable when it means separate abilities, so many needs the plural."
+   },
+   {
+    "w": "He is very skill at drawing.",
+    "r": "He is very skilled at drawing.",
+    "why": "The adjective is skilled, and it takes at."
+   }
+  ],
+  "u": "A skill is something learned through practice, so you can develop, improve or master it. It is countable for a particular ability, as in a useful skill, but uncountable in a general sense, as in it takes skill. Skill suggests trained technique, while talent suggests natural gift. The adjective is skilled, and skillful or skilful also exists."
+ },
+ "sleep": {
+  "mis": [
+   {
+    "w": "I didn't slept well last night.",
+    "r": "I didn't sleep well last night.",
+    "why": "After didn't, the main verb stays in the base form."
+   },
+   {
+    "w": "I usually sleep on bed at ten.",
+    "r": "I usually sleep in bed at ten.",
+    "why": "The phrase is in bed, with no article, not on bed."
+   }
+  ],
+  "u": "Sleep is irregular (slept) and works as a verb and an uncountable noun: I need more sleep. Use fall asleep for the moment of dropping off and go to sleep for the whole act, then be asleep for the state. Doze and nap are lighter and shorter. Sleep well means to rest properly, not to sleep for a long time."
+ },
+ "small": {
+  "mis": [
+   {
+    "w": "There are a small amount of people here.",
+    "r": "There are a small number of people here.",
+    "why": "Use number with countable nouns like people, and amount with uncountable ones."
+   },
+   {
+    "w": "My house is more small than yours.",
+    "r": "My house is smaller than yours.",
+    "why": "Short adjectives form the comparative with -er, not more."
+   }
+  ],
+  "u": "Small is the plain opposite of big for size, number or importance: a small town, a small mistake. Little often carries feeling, as in a poor little dog, and is rarely used after a verb. Tiny means extremely small, and compact suggests something small but well designed. Small talk means light, polite conversation."
+ },
+ "some": {
+  "mis": [
+   {
+    "w": "I don't have some money with me.",
+    "r": "I don't have any money with me.",
+    "why": "In negative sentences, use any instead of some."
+   },
+   {
+    "w": "Some of my friend live in Hue.",
+    "r": "Some of my friends live in Hue.",
+    "why": "After some of, the noun must be plural."
+   }
+  ],
+  "u": "Some marks an unspecified quantity, with plural or uncountable nouns: some books, some water. It is normal in positive statements and in offers or requests (Would you like some tea?), while questions and negatives usually prefer any. Stressed some can mean certain or unknown: some man called. Before a number it means about."
+ },
+ "someone": {
+  "mis": [
+   {
+    "w": "Someone are knocking at the door.",
+    "r": "Someone is knocking at the door.",
+    "why": "Someone takes a singular verb."
+   },
+   {
+    "w": "I didn't see someone in the room.",
+    "r": "I didn't see anyone in the room.",
+    "why": "In negative sentences use anyone, not someone."
+   }
+  ],
+  "u": "Someone refers to a person you cannot or do not want to name, and it takes a singular verb even though the number is unclear. Somebody means exactly the same and is a little more casual. Use anyone in negatives and most questions. Later, refer back with they or their: someone left their bag."
+ },
+ "something": {
+  "mis": [
+   {
+    "w": "I need a something to eat.",
+    "r": "I need something to eat.",
+    "why": "Something is already a pronoun and takes no article."
+   },
+   {
+    "w": "I want something drink.",
+    "r": "I want something to drink.",
+    "why": "After something, an infinitive with to describes its use."
+   }
+  ],
+  "u": "Something stands for a thing you cannot or need not name. Adjectives come after it: something cold, not cold something. A to-infinitive can follow to show purpose, as in something to read. It is used in offers (Would you like something?) and positive sentences, while negatives and questions normally take anything. It takes a singular verb."
+ },
+ "sometimes": {
+  "mis": [
+   {
+    "w": "Sometimes he is playing football on Sundays.",
+    "r": "Sometimes he plays football on Sundays.",
+    "why": "A repeated habit uses the present simple, not the continuous."
+   },
+   {
+    "w": "I sometime watch films at night.",
+    "r": "I sometimes watch films at night.",
+    "why": "The adverb of frequency ends in -s: sometimes."
+   }
+  ],
+  "u": "Sometimes is an adverb of frequency meaning on some occasions, not always. It sits at the start of a clause, or before the main verb but after be: he is sometimes late. Do not confuse it with the two words some times, which means several occasions, or with sometime, meaning an unspecified moment."
+ },
+ "son": {
+  "mis": [
+   {
+    "w": "My sun is five years old.",
+    "r": "My son is five years old.",
+    "why": "Son and sun sound alike but sun is the star in the sky."
+   },
+   {
+    "w": "She has one son and two daughter.",
+    "r": "She has one son and two daughters.",
+    "why": "After two the noun must be plural: daughters."
+   }
+  ],
+  "u": "Son is a male child seen from a parent's side, so a person can be my son, his son or the son of a friend. Its sound matches sun, which is a common spelling slip. Family words build from it, such as son-in-law. Old-fashioned speakers address boys as son, though today it can sound patronising."
+ },
+ "soon": {
+  "mis": [
+   {
+    "w": "I will call you soon as I arrive.",
+    "r": "I will call you as soon as I arrive.",
+    "why": "The conjunction is as soon as, with as at both ends."
+   },
+   {
+    "w": "I will finish it in soon.",
+    "r": "I will finish it soon.",
+    "why": "Soon is an adverb and needs no preposition."
+   }
+  ],
+  "u": "Soon means a short time from now or after another event: the train will leave soon, he left soon after. Its comparative is sooner, and no sooner than describes an immediate sequence. Soon is not a time to be fixed, so for a clock time use at and for a duration use in: in ten minutes. Presently is more formal."
+ },
+ "sound": {
+  "mis": [
+   {
+    "w": "There was no sounds in the room.",
+    "r": "There was no sound in the room.",
+    "why": "Use the singular with no when it means silence or nothing heard."
+   },
+   {
+    "w": "The sound of the music are too loud.",
+    "r": "The sound of the music is too loud.",
+    "why": "The verb agrees with the head noun sound, which is singular."
+   }
+  ],
+  "u": "Sound is whatever can be heard, and it is neutral, unlike noise, which is usually unwanted. Say the sound of rain, a loud sound, and speed of sound in physics. It is countable for a single event and uncountable in general. The same spelling is also a verb meaning to seem, and an adjective meaning healthy or sensible."
+ },
+ "south": {
+  "mis": [
+   {
+    "w": "The village lies to the south the lake.",
+    "r": "The village lies to the south of the lake.",
+    "why": "Direction words need of before the landmark: south of."
+   },
+   {
+    "w": "She lives at the south of Italy.",
+    "r": "She lives in the south of Italy.",
+    "why": "A region inside a place takes in, not at."
+   }
+  ],
+  "u": "South is a compass direction. As a noun it takes the, as in in the south, and capital South names a region such as the American South. The phrase south of means farther south than: Da Nang is south of Hue. Southern is the adjective form, and south can also be an adverb: drive south."
+ },
+ "space": {
+  "mis": [
+   {
+    "w": "There isn't many space in my room.",
+    "r": "There isn't much space in my room.",
+    "why": "Space meaning empty room is uncountable, so use much."
+   },
+   {
+    "w": "I need a space for sit.",
+    "r": "I need a space to sit.",
+    "why": "A noun is followed by to plus a verb, not for plus a base verb."
+   }
+  ],
+  "u": "Space is empty room that can be filled, and in that sense it is uncountable: there is little space. It becomes countable for a particular place, such as a parking space. Room is nearly the same in this meaning, but space often suggests measure, and area suggests a surface. Outer space means beyond the Earth."
+ },
+ "speak": {
+  "mis": [
+   {
+    "w": "I can speak English good.",
+    "r": "I can speak English well.",
+    "why": "Good is an adjective; an adverb well describes how you speak."
+   },
+   {
+    "w": "I want to speak you about my plan.",
+    "r": "I want to speak to you about my plan.",
+    "why": "Speak needs the preposition to (or with) before the listener."
+   }
+  ],
+  "u": "Speak stresses the act of producing words or the language you can use: she speaks three languages. It is irregular (spoke, spoken). You speak to someone and talk about a topic, though speak about is possible. Speak sounds slightly more formal than talk and is common in phone calls: who is speaking?"
+ },
+ "spell": {
+  "mis": [
+   {
+    "w": "How do you spelling your name?",
+    "r": "How do you spell your name?",
+    "why": "After do, use the base verb spell."
+   },
+   {
+    "w": "Can you spell to me this word?",
+    "r": "Can you spell this word for me?",
+    "why": "Spell takes the word as a direct object, and the listener comes after for."
+   }
+  ],
+  "u": "Spell means saying or writing the letters of a word in order. Both spelled and spelt are accepted, with spelt more common in British English. Spell out also means to explain very clearly, and spell can be a noun for a magic formula or a short period, as in a cold spell. Spelling is the noun for the skill."
+ },
+ "spend": {
+  "mis": [
+   {
+    "w": "I spent two hours to do my homework.",
+    "r": "I spent two hours doing my homework.",
+    "why": "Spend time is followed by an -ing form, not an infinitive."
+   },
+   {
+    "w": "I spend a lot of money for clothes.",
+    "r": "I spend a lot of money on clothes.",
+    "why": "The thing you pay for uses on after spend."
+   }
+  ],
+  "u": "Spend covers both money and time. Money goes on things (spend ten pounds on lunch), while time is followed by -ing or a place: spend the weekend reading. It is irregular: spent. Waste is a negative partner, since you waste time, but you spend it neutrally. Use spend, not pass, for money."
+ },
+ "spring": {
+  "mis": [
+   {
+    "w": "Flowers bloom at spring.",
+    "r": "Flowers bloom in spring.",
+    "why": "Seasons take in: in spring, in summer."
+   },
+   {
+    "w": "I like spring more than the others seasons.",
+    "r": "I like spring more than the other seasons.",
+    "why": "Other is invariable before a plural noun and takes no -s."
+   }
+  ],
+  "u": "Spring is the season after winter and before summer. It is usually used without an article for the general season (I love spring), and with the for a specific one (the spring of 2020). In the US, the term fall competes with autumn, but spring has no rival. The same word also means a coil of metal and a water source."
+ },
+ "stand": {
+  "mis": [
+   {
+    "w": "He standed there for an hour.",
+    "r": "He stood there for an hour.",
+    "why": "Stand is irregular: stand, stood, stood."
+   },
+   {
+    "w": "I'm stand near the door.",
+    "r": "I'm standing near the door.",
+    "why": "After am, use the -ing form to describe the position now."
+   }
+  ],
+  "u": "Stand describes the position of being upright, while stand up is the movement from sitting. It is irregular (stood). Some phrases change the meaning: can't stand means dislike strongly, and stand for means represent. Do not treat it as a regular verb in the past. Stand by means to wait ready or to support."
+ },
+ "statement": {
+  "mis": [
+   {
+    "w": "He did a statement to the press.",
+    "r": "He made a statement to the press.",
+    "why": "Statement goes with make or issue, not do."
+   },
+   {
+    "w": "The statments were short.",
+    "r": "The statements were short.",
+    "why": "Check the spelling: statement has an e before -ment."
+   }
+  ],
+  "u": "A statement is something said or written officially or clearly, such as a press statement or a witness statement. You make or issue a statement rather than do one. In grammar it means a declarative sentence, and in finance a bank statement is a record of your account. Announcement is for news, while assertion is firmer."
+ },
+ "stay": {
+  "mis": [
+   {
+    "w": "I stayed in Hanoi since Monday.",
+    "r": "I have been staying in Hanoi since Monday.",
+    "why": "Since needs a present perfect form when the stay continues now."
+   },
+   {
+    "w": "He stays in a hotel at three days.",
+    "r": "He is staying in a hotel for three days.",
+    "why": "A length of time is introduced by for, not at."
+   }
+  ],
+  "u": "Stay means to remain in a place or state, or to live somewhere temporarily as a guest. You stay at a hotel, with a friend, or in a city. Stay plus an adjective keeps a condition, as in stay calm. Live is for permanent homes. Stay in touch means keep contact, and stay up means not going to bed."
+ },
+ "stealthily": {
+  "mis": [
+   {
+    "w": "He walked stealthy into the room.",
+    "r": "He walked stealthily into the room.",
+    "why": "An adverb is needed to describe the verb walked."
+   },
+   {
+    "w": "She stealthily shouted at him.",
+    "r": "She angrily shouted at him.",
+    "why": "Stealthily means quietly and unnoticed, so it cannot describe a loud action."
+   }
+  ],
+  "u": "Stealthily describes moving or acting so quietly and carefully that no one notices, as with a cat, a thief or an animal stalking prey. It suggests silence and care, not just secrecy. Secretly is broader, as it also covers hidden plans, while furtively adds a nervous look. It is rare in everyday speech and mainly found in stories."
+ },
+ "still": {
+  "mis": [
+   {
+    "w": "I still didn't finish my homework.",
+    "r": "I haven't finished my homework yet.",
+    "why": "In negatives, still before didn't is unnatural; use not yet with the present perfect."
+   },
+   {
+    "w": "He still is waiting for you.",
+    "r": "He is still waiting for you.",
+    "why": "Still comes after the verb be, not before it."
+   }
+  ],
+  "u": "Still shows that a situation has not changed and goes on up to now, sometimes with surprise: she is still asleep. It goes before the main verb but after be and after the first auxiliary: he has still not arrived. In negatives, yet suggests expectation, while still not suggests complaint. As an adjective it means not moving."
+ },
+ "story": {
+  "mis": [
+   {
+    "w": "I read a interesting story last night.",
+    "r": "I read an interesting story last night.",
+    "why": "Use an before a vowel sound: an interesting story."
+   },
+   {
+    "w": "The story was happened in Paris.",
+    "r": "The story took place in Paris.",
+    "why": "Happen is not used in the passive; use took place or happened."
+   }
+  ],
+  "u": "A story tells events, either real or invented, so you can tell, read or write one. Story is the everyday word, while tale sounds older or folkloric. Narrative is formal and used in analysis. The plural is stories. In American English a floor of a building is also a story, spelled storey in British English."
+ },
+ "street": {
+  "mis": [
+   {
+    "w": "I live in Le Loi Street.",
+    "r": "I live on Le Loi Street.",
+    "why": "For a street name, English normally uses on."
+   },
+   {
+    "w": "The shop is at the end of street.",
+    "r": "The shop is at the end of the street.",
+    "why": "A specific street needs the article the."
+   }
+  ],
+  "u": "A street is a road in a town with buildings along it, so you walk down the street or live on Main Street. Road is wider and may lead between towns, and avenue is wider and often tree-lined. In the US, on the street may also mean homeless. Street names are capitalised, as in Baker Street."
+ },
+ "study": {
+  "mis": [
+   {
+    "w": "I study for become a doctor.",
+    "r": "I study to become a doctor.",
+    "why": "Purpose is shown by to plus a base verb, not for plus a base verb."
+   },
+   {
+    "w": "He studied hardly for the test.",
+    "r": "He studied hard for the test.",
+    "why": "Hard is both adjective and adverb; hardly means almost not."
+   }
+  ],
+  "u": "Study means to spend time learning, usually in a formal setting: study law or study for a test. Learn focuses on getting the knowledge, and study on the effort. The third person is studies and the past is studied. As a noun, a study is also a piece of research, or a small room for work."
+ },
+ "subject": {
+  "mis": [
+   {
+    "w": "On the subject to money, we agree.",
+    "r": "On the subject of money, we agree.",
+    "why": "The fixed phrase is on the subject of."
+   },
+   {
+    "w": "Mathematic is my favourite subject.",
+    "r": "Mathematics is my favourite subject.",
+    "why": "The school subject is mathematics (or maths), with an -s."
+   }
+  ],
+  "u": "As a noun, subject is an area of study at school, or what is being talked or written about: a boring subject. You change the subject to start a different topic. Topic is for a single talk or essay, while subject is broader. In grammar, the subject is the doer. The verb form is stressed on the second syllable."
+ },
+ "subjectivism": {
+  "mis": [
+   {
+    "w": "She is a subjectivism.",
+    "r": "She is a subjectivist.",
+    "why": "The person who holds the view is a subjectivist; subjectivism names the doctrine."
+   },
+   {
+    "w": "Subjectivism say that morals depend on people.",
+    "r": "Subjectivism says that morals depend on people.",
+    "why": "Subjectivism is a singular uncountable noun, so the verb needs -s."
+   }
+  ],
+  "u": "Subjectivism is a philosophical view that truth, beauty or morality depends on the mind of the person judging, not on any independent fact. It is uncountable and normally taken with a modifier: moral subjectivism. The opposite is objectivism. A believer is a subjectivist. Relativism is close but speaks of cultures or frameworks, not individuals."
+ },
+ "success": {
+  "mis": [
+   {
+    "w": "He is a success person.",
+    "r": "He is a successful person.",
+    "why": "Success is a noun; the adjective before a noun is successful."
+   },
+   {
+    "w": "Congratulations for your success.",
+    "r": "Congratulations on your success.",
+    "why": "Congratulations is followed by on, not for."
+   }
+  ],
+  "u": "Success means reaching a goal, and it is uncountable in general (I wish you success) but countable for a thing that went well: the show was a success. The adjective is successful, the verb is succeed and the adverb is successfully. Triumph is stronger and suggests a famous win."
+ },
+ "sun": {
+  "mis": [
+   {
+    "w": "The sun is shine today.",
+    "r": "The sun is shining today.",
+    "why": "After is, use the -ing form: shining."
+   },
+   {
+    "w": "She likes lying in sun.",
+    "r": "She likes lying in the sun.",
+    "why": "Sun needs the, because there is one sun."
+   }
+  ],
+  "u": "The sun is the star our planet moves around. It normally takes the, as in the sun is out, and a lowercase s unless it names the star in astronomy. In the sun means in the sunlight, as opposed to the shade. Sunshine means the light itself, and sunlight the rays. Sun is a countable noun only for other stars."
+ },
+ "surmountable": {
+  "mis": [
+   {
+    "w": "The problem is unsurmountable.",
+    "r": "The problem is insurmountable.",
+    "why": "The usual negative form of this word is insurmountable, with in-."
+   },
+   {
+    "w": "Obstacles were surmountable overcame easily.",
+    "r": "The obstacles were surmountable and were overcome easily.",
+    "why": "Overcome is irregular: its past participle is overcome, and a passive needs were."
+   }
+  ],
+  "u": "Surmountable describes an obstacle or difficulty that can be overcome with effort. It is a formal word and most often appears in its negative form, insurmountable, which is far more common. Writers use surmountable when they want to reassure: a surmountable challenge. Manageable is plainer and everyday, while conquerable is rarer."
+ },
+ "swim": {
+  "mis": [
+   {
+    "w": "I swimmed in the sea yesterday.",
+    "r": "I swam in the sea yesterday.",
+    "why": "Swim is irregular: swim, swam, swum."
+   },
+   {
+    "w": "She goes to swim every Sunday.",
+    "r": "She goes swimming every Sunday.",
+    "why": "Go plus -ing is the usual pattern for activities."
+   }
+  ],
+  "u": "Swim is irregular (swam, swum) and doubles the m before -ing: swimming. For sport or leisure, say go swimming or have a swim. You swim in a pool or the sea, and across a river. Bathe in British English means to enter water for pleasure or to wash. Paddle means to walk in shallow water."
+ },
+ "table": {
+  "mis": [
+   {
+    "w": "Put the book in the table.",
+    "r": "Put the book on the table.",
+    "why": "Something resting on a surface takes on, not in."
+   },
+   {
+    "w": "We sat on the table to eat dinner.",
+    "r": "We sat at the table to eat dinner.",
+    "why": "People sitting to eat or work are at the table; on the table means on top."
+   }
+  ],
+  "u": "A table is a flat surface on legs, used for meals, work or games, and usually shorter than a desk. In a restaurant, a table is also the reservation: book a table for six. Preposition choice matters: at the table for people, on the table for objects. The word also names a chart of data, as in a table of results."
+ },
+ "take": {
+  "mis": [
+   {
+    "w": "I took 1 hour to go home.",
+    "r": "It took me one hour to get home.",
+    "why": "With a duration the pattern is it takes someone time to do something."
+   },
+   {
+    "w": "Please take me a photo.",
+    "r": "Please take a photo of me.",
+    "why": "The person in a photo is introduced with of; take me a photo is unnatural."
+   }
+  ],
+  "u": "Take is among the commonest English verbs and forms many collocations: take a photo, a bus, a break, a shower or medicine. It is irregular (took, taken). Take moves things away from the speaker, while bring moves them towards the speaker. For time, use it takes plus a duration. Have often replaces take in British speech: have a shower."
+ },
+ "talk": {
+  "mis": [
+   {
+    "w": "I talked him yesterday.",
+    "r": "I talked to him yesterday.",
+    "why": "Talk needs to or with before the person."
+   },
+   {
+    "w": "Let's talk about of the plan.",
+    "r": "Let's talk about the plan.",
+    "why": "About is already a preposition, so of is not added."
+   }
+  ],
+  "u": "Talk is less formal than speak and often means a two-way exchange: we talked for hours. You talk to or with someone, and talk about a subject. It is also a noun, as in give a talk, meaning a short lecture. Chat is lighter, while converse sounds formal. Talk back means to answer rudely."
+ },
+ "tall": {
+  "mis": [
+   {
+    "w": "He is tall 1.8 metres.",
+    "r": "He is 1.8 metres tall.",
+    "why": "The measurement comes before tall."
+   },
+   {
+    "w": "My father is more tall than my uncle.",
+    "r": "My father is taller than my uncle.",
+    "why": "One-syllable adjectives take -er, not more."
+   }
+  ],
+  "u": "Tall describes a person, tree or building that is greater than usual in height, usually with a narrow shape. For mountains and ceilings, high is preferred. Say how tall he is, not how high he is. The comparative is taller, the superlative the tallest. A tall order means a hard task, and a tall story is a tale hard to believe."
+ },
+ "tea": {
+  "mis": [
+   {
+    "w": "I eat tea every morning.",
+    "r": "I drink tea every morning.",
+    "why": "You drink tea; eat is for solid food."
+   },
+   {
+    "w": "I want a cup of teas.",
+    "r": "I want a cup of tea.",
+    "why": "After a cup of, tea stays uncountable and singular."
+   }
+  ],
+  "u": "Tea is uncountable as a drink, so say some tea or a cup of tea, though two teas is fine when ordering. It is also a countable type: the herbal teas on the shelf. In Britain, tea can even mean a light meal in the afternoon. Make tea in a pot, or just make a cup of tea."
+ },
+ "teach": {
+  "mis": [
+   {
+    "w": "He teached me English.",
+    "r": "He taught me English.",
+    "why": "Teach is irregular: teach, taught, taught."
+   },
+   {
+    "w": "She teaches to us grammar.",
+    "r": "She teaches us grammar.",
+    "why": "Teach takes the learner directly, without to."
+   }
+  ],
+  "u": "Teach means to give lessons or help someone learn, so a person teaches a subject or teaches someone something. It is irregular (taught). Teach and learn are opposites: a teacher teaches, a student learns. Instruct is more formal, tutor is for one-to-one help, and coach is for sport or skills. Teach yourself means to learn alone."
+ },
+ "tell": {
+  "mis": [
+   {
+    "w": "My boss told that I was late.",
+    "r": "My boss told me that I was late.",
+    "why": "Tell needs an object, the person who is told."
+   },
+   {
+    "w": "He said me the answer.",
+    "r": "He told me the answer.",
+    "why": "Say does not take the listener directly; tell does."
+   }
+  ],
+  "u": "Tell needs a listener: tell me, tell her, tell the class. Compare say, which does not. It is irregular (told) and appears in fixed phrases such as tell the truth, tell a lie and tell a joke. Tell someone to do something is an instruction. Tell the difference means notice how two things differ."
+ },
+ "test": {
+  "mis": [
+   {
+    "w": "I did a test yesterday.",
+    "r": "I took a test yesterday.",
+    "why": "You take a test or sit an exam; do is not the usual verb."
+   },
+   {
+    "w": "She is good in tests.",
+    "r": "She is good at tests.",
+    "why": "Good takes at for the thing you are skilled in."
+   }
+  ],
+  "u": "A test checks knowledge, skill or quality, and the word covers school quizzes, driving tests and medical checks alike. You take, pass, fail or revise for a test, and a teacher sets or gives one. Exam suggests a larger, official event, while quiz is short and light. As a verb, test also means to try out a product."
+ },
+ "than": {
+  "mis": [
+   {
+    "w": "My house is bigger then yours.",
+    "r": "My house is bigger than yours.",
+    "why": "Than compares; then refers to time."
+   },
+   {
+    "w": "He is more smarter than me.",
+    "r": "He is smarter than me.",
+    "why": "Do not combine more with an -er comparative."
+   }
+  ],
+  "u": "Than introduces the second part of a comparison: taller than me, more than ten. In formal writing, a subject pronoun may follow (than I am), but me is normal in speech. Do not confuse it with then, meaning at that time. Rather than and other than are fixed phrases with different meanings."
+ },
+ "thank": {
+  "mis": [
+   {
+    "w": "I thank to you for your help.",
+    "r": "I thank you for your help.",
+    "why": "Thank takes its object directly, without to."
+   },
+   {
+    "w": "Thank you for help me.",
+    "r": "Thank you for helping me.",
+    "why": "After for, use the -ing form."
+   }
+  ],
+  "u": "Thank means to tell someone you are grateful, followed by the person and then for the reason: thank you for the lift. In speech people usually say thank you or thanks, and only rarely use the plain verb thank. Thanks to introduces a cause, often a good one: thanks to your help. The noun is thanks, always plural."
+ }
+}

@@ -1,0 +1,845 @@
+{
+ "sell": {
+  "ipaUS": "/sel/",
+  "col": [
+   "sell online",
+   "sell at a discount",
+   "sell out",
+   "sell for fifty dollars",
+   "sell a house",
+   "sell well"
+  ],
+  "syn": [
+   "vend",
+   "trade",
+   "market",
+   "retail"
+  ]
+ },
+ "send": {
+  "ipaUS": "/send/",
+  "col": [
+   "send an email",
+   "send a message",
+   "send a parcel",
+   "send someone a letter",
+   "send by post",
+   "send money"
+  ],
+  "syn": [
+   "dispatch",
+   "mail",
+   "post",
+   "forward",
+   "transmit"
+  ]
+ },
+ "sentence": {
+  "ipaUS": "/ˈsentns/",
+  "col": [
+   "write a sentence",
+   "a complete sentence",
+   "a simple sentence",
+   "a topic sentence",
+   "in one sentence",
+   "translate a sentence",
+   "read the sentence aloud"
+  ],
+  "syn": [
+   "statement",
+   "utterance"
+  ]
+ },
+ "she": {
+  "ipaUS": "/ʃiː/",
+  "col": [
+   "she said that",
+   "she and her friends",
+   "she is a teacher",
+   "she doesn't know",
+   "she told me",
+   "she has been"
+  ],
+  "syn": [
+   "the woman",
+   "that lady"
+  ]
+ },
+ "sheep": {
+  "ipaUS": "/ʃiːp/",
+  "col": [
+   "a flock of sheep",
+   "graze sheep",
+   "shear sheep",
+   "the black sheep",
+   "a sheep farm",
+   "count sheep",
+   "lost sheep"
+  ],
+  "syn": [
+   "ewe",
+   "ram",
+   "lamb"
+  ]
+ },
+ "shoe": {
+  "ipaUS": "/ʃuː/",
+  "col": [
+   "a pair of shoes",
+   "put on your shoes",
+   "take off your shoes",
+   "tie your shoes",
+   "running shoes",
+   "new shoes",
+   "shoe size"
+  ],
+  "syn": [
+   "footwear",
+   "sneaker"
+  ]
+ },
+ "should": {
+  "ipaUS": "/ʃʊd/",
+  "col": [
+   "you should know",
+   "should have been",
+   "should be able to",
+   "should I go",
+   "shouldn't have said",
+   "you should try",
+   "should we start"
+  ],
+  "syn": [
+   "ought to",
+   "had better"
+  ]
+ },
+ "sick": {
+  "ipaUS": "/sɪk/",
+  "col": [
+   "feel sick",
+   "get sick",
+   "call in sick",
+   "sick leave",
+   "a sick child",
+   "sick day",
+   "a sick note"
+  ],
+  "syn": [
+   "ill",
+   "unwell",
+   "poorly",
+   "ailing"
+  ]
+ },
+ "sing": {
+  "ipaUS": "/sɪŋ/",
+  "col": [
+   "sing a song",
+   "sing in a choir",
+   "sing along",
+   "sing out of tune",
+   "sing loudly",
+   "sing someone to sleep",
+   "sing for fun"
+  ],
+  "syn": [
+   "chant",
+   "croon",
+   "warble",
+   "hum"
+  ]
+ },
+ "sit": {
+  "ipaUS": "/sɪt/",
+  "col": [
+   "sit down",
+   "sit still",
+   "sit on a chair",
+   "sit next to",
+   "sit in a circle",
+   "sit at a desk",
+   "sit up straight"
+  ],
+  "syn": [
+   "perch",
+   "be seated"
+  ]
+ },
+ "skill": {
+  "ipaUS": "/skɪl/",
+  "col": [
+   "communication skills",
+   "language skills",
+   "develop a skill",
+   "learn a skill",
+   "a useful skill",
+   "basic skills",
+   "skills training"
+  ],
+  "syn": [
+   "ability",
+   "talent",
+   "expertise",
+   "proficiency"
+  ]
+ },
+ "sleep": {
+  "ipaUS": "/sliːp/",
+  "col": [
+   "sleep well",
+   "go to sleep",
+   "sleep late",
+   "sleep soundly",
+   "sleep through the night",
+   "need more sleep",
+   "a good night's sleep"
+  ],
+  "syn": [
+   "slumber",
+   "doze",
+   "nap",
+   "snooze"
+  ]
+ },
+ "small": {
+  "ipaUS": "/smɔːl/",
+  "col": [
+   "a small town",
+   "a small amount",
+   "a small business",
+   "small talk",
+   "small change",
+   "a small child",
+   "a small number of"
+  ],
+  "syn": [
+   "little",
+   "tiny",
+   "compact",
+   "minor"
+  ]
+ },
+ "some": {
+  "ipaUS": "/sʌm/",
+  "col": [
+   "some people",
+   "some of us",
+   "some time",
+   "some more",
+   "some other",
+   "some water",
+   "some day"
+  ],
+  "syn": [
+   "several",
+   "a few",
+   "certain",
+   "a number of"
+  ]
+ },
+ "someone": {
+  "ipaUS": "/ˈsʌmwʌn/",
+  "col": [
+   "someone else",
+   "someone special",
+   "someone you know",
+   "talk to someone",
+   "someone like you",
+   "ask someone",
+   "call someone"
+  ],
+  "syn": [
+   "somebody",
+   "a person"
+  ]
+ },
+ "something": {
+  "ipaUS": "/ˈsʌmθɪŋ/",
+  "col": [
+   "something to eat",
+   "something else",
+   "something wrong",
+   "something special",
+   "something like that",
+   "something new",
+   "something cold to drink"
+  ],
+  "syn": [
+   "summat",
+   "a thing"
+  ]
+ },
+ "sometimes": {
+  "ipaUS": "/ˈsʌmtaɪmz/",
+  "col": [
+   "sometimes happens",
+   "only sometimes",
+   "sometimes I wonder",
+   "but sometimes",
+   "sometimes called",
+   "sometimes feel"
+  ],
+  "syn": [
+   "occasionally",
+   "at times",
+   "now and then",
+   "from time to time"
+  ]
+ },
+ "son": {
+  "ipaUS": "/sʌn/",
+  "col": [
+   "eldest son",
+   "only son",
+   "son and daughter",
+   "have a son",
+   "youngest son",
+   "son-in-law",
+   "a proud father of a son"
+  ],
+  "syn": [
+   "boy",
+   "lad"
+  ]
+ },
+ "soon": {
+  "ipaUS": "/suːn/",
+  "col": [
+   "as soon as possible",
+   "see you soon",
+   "very soon",
+   "too soon",
+   "soon after",
+   "sooner or later",
+   "get well soon"
+  ],
+  "syn": [
+   "shortly",
+   "presently",
+   "before long"
+  ]
+ },
+ "sound": {
+  "ipaUS": "/saʊnd/",
+  "col": [
+   "the sound of",
+   "a loud sound",
+   "a strange sound",
+   "sound effects",
+   "make a sound",
+   "sound waves",
+   "the speed of sound"
+  ],
+  "syn": [
+   "noise",
+   "tone"
+  ]
+ },
+ "south": {
+  "ipaUS": "/saʊθ/",
+  "col": [
+   "in the south",
+   "to the south",
+   "south of",
+   "the south of France",
+   "head south",
+   "the south coast",
+   "due south"
+  ],
+  "syn": [
+   "southland",
+   "southern region"
+  ]
+ },
+ "space": {
+  "ipaUS": "/speɪs/",
+  "col": [
+   "a parking space",
+   "enough space",
+   "personal space",
+   "outer space",
+   "free space",
+   "a lot of space",
+   "storage space"
+  ],
+  "syn": [
+   "room",
+   "gap",
+   "expanse"
+  ]
+ },
+ "speak": {
+  "ipaUS": "/spiːk/",
+  "col": [
+   "speak English",
+   "speak slowly",
+   "speak up",
+   "speak to someone",
+   "speak out",
+   "speak about",
+   "speak fluently"
+  ],
+  "syn": [
+   "talk",
+   "converse",
+   "address"
+  ]
+ },
+ "spell": {
+  "ipaUS": "/spel/",
+  "col": [
+   "spell a word",
+   "spell your name",
+   "spell correctly",
+   "spell out",
+   "spell check",
+   "can you spell",
+   "spelled wrong"
+  ],
+  "syn": [
+   "write out",
+   "spell out"
+  ]
+ },
+ "spend": {
+  "ipaUS": "/spend/",
+  "col": [
+   "spend money",
+   "spend time",
+   "spend a day",
+   "spend on",
+   "spend a fortune",
+   "spend the night",
+   "spend time with"
+  ],
+  "syn": [
+   "expend",
+   "pay out",
+   "use up"
+  ]
+ },
+ "spring": {
+  "ipaUS": "/sprɪŋ/",
+  "col": [
+   "in spring",
+   "early spring",
+   "spring break",
+   "spring flowers",
+   "spring weather",
+   "spring cleaning",
+   "last spring"
+  ],
+  "syn": [
+   "springtime",
+   "springtide"
+  ]
+ },
+ "stand": {
+  "ipaUS": "/stænd/",
+  "col": [
+   "stand up",
+   "stand in line",
+   "stand still",
+   "stand next to",
+   "stand on your feet",
+   "stand in front of",
+   "stand for hours"
+  ],
+  "syn": [
+   "rise",
+   "get up"
+  ]
+ },
+ "statement": {
+  "ipaUS": "/ˈsteɪtmənt/",
+  "col": [
+   "make a statement",
+   "an official statement",
+   "issue a statement",
+   "a press statement",
+   "a bank statement",
+   "a false statement",
+   "a written statement"
+  ],
+  "syn": [
+   "declaration",
+   "announcement",
+   "assertion"
+  ]
+ },
+ "stay": {
+  "ipaUS": "/steɪ/",
+  "col": [
+   "stay at a hotel",
+   "stay with friends",
+   "stay in touch",
+   "stay home",
+   "stay overnight",
+   "stay for a week",
+   "stay up late"
+  ],
+  "syn": [
+   "remain",
+   "lodge",
+   "sojourn"
+  ]
+ },
+ "stealthily": {
+  "ipaUS": "/ˈstelθəli/",
+  "col": [
+   "move stealthily",
+   "creep stealthily",
+   "stealthily approach",
+   "act stealthily",
+   "slip away stealthily",
+   "stealthily climb"
+  ],
+  "syn": [
+   "secretly",
+   "furtively",
+   "covertly",
+   "surreptitiously"
+  ]
+ },
+ "still": {
+  "ipaUS": "/stɪl/",
+  "col": [
+   "still here",
+   "still waiting",
+   "still hungry",
+   "still not",
+   "still alive",
+   "still remember",
+   "is still"
+  ],
+  "syn": [
+   "yet",
+   "even now"
+  ]
+ },
+ "story": {
+  "ipaUS": "/ˈstɔːri/",
+  "col": [
+   "tell a story",
+   "a true story",
+   "a love story",
+   "a bedtime story",
+   "a short story",
+   "the story of my life",
+   "read a story"
+  ],
+  "syn": [
+   "tale",
+   "narrative",
+   "account",
+   "anecdote"
+  ]
+ },
+ "street": {
+  "ipaUS": "/striːt/",
+  "col": [
+   "cross the street",
+   "on the street",
+   "street food",
+   "down the street",
+   "main street",
+   "a street lamp",
+   "a street market"
+  ],
+  "syn": [
+   "road",
+   "avenue",
+   "lane",
+   "boulevard"
+  ]
+ },
+ "study": {
+  "ipaUS": "/ˈstʌdi/",
+  "col": [
+   "study English",
+   "study hard",
+   "study abroad",
+   "study for an exam",
+   "study law",
+   "study at university",
+   "study together"
+  ],
+  "syn": [
+   "learn",
+   "revise",
+   "examine"
+  ]
+ },
+ "subject": {
+  "ipaUS": "/ˈsʌbdʒɪkt/",
+  "col": [
+   "a school subject",
+   "a favourite subject",
+   "change the subject",
+   "on the subject of",
+   "subject matter",
+   "the main subject",
+   "a sensitive subject"
+  ],
+  "syn": [
+   "topic",
+   "theme",
+   "discipline"
+  ]
+ },
+ "subjectivism": {
+  "ipaUS": "/səbˈdʒektɪvɪzəm/",
+  "col": [
+   "moral subjectivism",
+   "ethical subjectivism",
+   "subjectivism in ethics",
+   "aesthetic subjectivism",
+   "radical subjectivism",
+   "reject subjectivism"
+  ],
+  "syn": [
+   "relativism",
+   "perspectivism"
+  ]
+ },
+ "success": {
+  "ipaUS": "/səkˈses/",
+  "col": [
+   "great success",
+   "achieve success",
+   "the key to success",
+   "a success story",
+   "success rate",
+   "business success",
+   "without success"
+  ],
+  "syn": [
+   "triumph",
+   "accomplishment",
+   "achievement",
+   "victory"
+  ]
+ },
+ "sun": {
+  "ipaUS": "/sʌn/",
+  "col": [
+   "the sun rises",
+   "in the sun",
+   "the sun sets",
+   "bright sun",
+   "sun cream",
+   "a sun hat",
+   "bask in the sun"
+  ],
+  "syn": [
+   "daystar",
+   "Sol"
+  ]
+ },
+ "surmountable": {
+  "ipaUS": "/sərˈmaʊntəbəl/",
+  "col": [
+   "a surmountable obstacle",
+   "not surmountable",
+   "easily surmountable",
+   "a surmountable difficulty",
+   "a surmountable barrier",
+   "seem surmountable"
+  ],
+  "syn": [
+   "conquerable",
+   "beatable",
+   "manageable",
+   "superable"
+  ]
+ },
+ "swim": {
+  "ipaUS": "/swɪm/",
+  "col": [
+   "swim in the sea",
+   "swim across",
+   "swim laps",
+   "go for a swim",
+   "swim in the pool",
+   "swim underwater",
+   "learn to swim"
+  ],
+  "syn": [
+   "bathe",
+   "paddle",
+   "dip"
+  ]
+ },
+ "table": {
+  "ipaUS": "/ˈteɪbəl/",
+  "col": [
+   "book a table",
+   "set the table",
+   "clear the table",
+   "a dining table",
+   "a coffee table",
+   "a table for two",
+   "table tennis"
+  ],
+  "syn": [
+   "board",
+   "counter"
+  ]
+ },
+ "take": {
+  "ipaUS": "/teɪk/",
+  "col": [
+   "take a photo",
+   "take the bus",
+   "take a break",
+   "take a shower",
+   "take medicine",
+   "take care",
+   "take a seat"
+  ],
+  "syn": [
+   "grab",
+   "seize",
+   "pick up"
+  ]
+ },
+ "talk": {
+  "ipaUS": "/tɔːk/",
+  "col": [
+   "talk to",
+   "talk about",
+   "talk on the phone",
+   "talk nonsense",
+   "talk business",
+   "talk it over",
+   "talk loudly"
+  ],
+  "syn": [
+   "speak",
+   "chat",
+   "converse",
+   "chatter"
+  ]
+ },
+ "tall": {
+  "ipaUS": "/tɔːl/",
+  "col": [
+   "a tall building",
+   "a tall man",
+   "a tall tree",
+   "six feet tall",
+   "tall and slim",
+   "a tall order",
+   "grow tall"
+  ],
+  "syn": [
+   "high",
+   "lofty",
+   "towering",
+   "lanky"
+  ]
+ },
+ "tea": {
+  "ipaUS": "/tiː/",
+  "col": [
+   "a cup of tea",
+   "green tea",
+   "make tea",
+   "herbal tea",
+   "iced tea",
+   "a tea bag",
+   "black tea"
+  ],
+  "syn": [
+   "cuppa",
+   "brew",
+   "infusion"
+  ]
+ },
+ "teach": {
+  "ipaUS": "/tiːtʃ/",
+  "col": [
+   "teach English",
+   "teach a class",
+   "teach someone how to",
+   "teach at a school",
+   "teach children",
+   "teach yourself",
+   "teach a lesson"
+  ],
+  "syn": [
+   "instruct",
+   "educate",
+   "tutor",
+   "coach"
+  ]
+ },
+ "tell": {
+  "ipaUS": "/tel/",
+  "col": [
+   "tell the truth",
+   "tell a story",
+   "tell a joke",
+   "tell me about",
+   "tell the difference",
+   "tell someone to",
+   "tell a lie"
+  ],
+  "syn": [
+   "inform",
+   "notify",
+   "relate"
+  ]
+ },
+ "test": {
+  "ipaUS": "/test/",
+  "col": [
+   "take a test",
+   "pass a test",
+   "fail a test",
+   "a blood test",
+   "a driving test",
+   "test results",
+   "a test of"
+  ],
+  "syn": [
+   "examination",
+   "exam",
+   "quiz",
+   "assessment"
+  ]
+ },
+ "than": {
+  "ipaUS": "/ðæn/",
+  "col": [
+   "more than",
+   "less than",
+   "rather than",
+   "better than",
+   "other than",
+   "bigger than",
+   "older than"
+  ],
+  "syn": [
+   "compared with",
+   "versus"
+  ]
+ },
+ "thank": {
+  "ipaUS": "/θæŋk/",
+  "col": [
+   "thank you",
+   "thank someone for",
+   "thank God",
+   "thank you very much",
+   "thank you for coming",
+   "thanks to",
+   "thank someone for their help"
+  ],
+  "syn": [
+   "show gratitude",
+   "acknowledge"
+  ]
+ }
+}

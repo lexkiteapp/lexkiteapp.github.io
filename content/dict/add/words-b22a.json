@@ -1,0 +1,872 @@
+{
+ "ask": {
+  "ipaUS": "/æsk/",
+  "col": [
+   "ask a question",
+   "ask for help",
+   "ask for advice",
+   "ask permission",
+   "ask about",
+   "ask someone to do something",
+   "ask around"
+  ],
+  "syn": [
+   "inquire",
+   "question",
+   "request",
+   "query"
+  ]
+ },
+ "assuredly": {
+  "ipaUS": "/əˈʃʊrədli/",
+  "col": [
+   "answer assuredly",
+   "speak assuredly",
+   "assuredly true",
+   "most assuredly",
+   "act assuredly",
+   "assuredly the best"
+  ],
+  "syn": [
+   "certainly",
+   "surely",
+   "definitely",
+   "undoubtedly",
+   "positively"
+  ]
+ },
+ "aunt": {
+  "ipaUS": "/ænt/",
+  "col": [
+   "my aunt",
+   "great-aunt",
+   "maternal aunt",
+   "paternal aunt",
+   "aunt and uncle",
+   "visit an aunt",
+   "favorite aunt"
+  ],
+  "syn": [
+   "auntie",
+   "aunty"
+  ]
+ },
+ "avowedly": {
+  "ipaUS": "/əˈvaʊədli/",
+  "col": [
+   "avowedly political",
+   "avowedly religious",
+   "avowedly hostile",
+   "avowedly partisan",
+   "avowedly feminist",
+   "avowedly committed"
+  ],
+  "syn": [
+   "openly",
+   "frankly",
+   "overtly",
+   "explicitly",
+   "publicly"
+  ]
+ },
+ "bar": {
+  "ipaUS": "/bɑːr/",
+  "col": [
+   "a hotel bar",
+   "sit at the bar",
+   "a bar of chocolate",
+   "behind bars",
+   "a wine bar",
+   "a bar of soap",
+   "order at the bar"
+  ],
+  "syn": [
+   "pub",
+   "tavern",
+   "saloon",
+   "taproom"
+  ]
+ },
+ "bath": {
+  "ipaUS": "/bæθ/",
+  "col": [
+   "take a bath",
+   "have a bath",
+   "run a bath",
+   "a hot bath",
+   "a bubble bath",
+   "soak in the bath",
+   "bath towel"
+  ],
+  "syn": [
+   "soak",
+   "wash",
+   "dip"
+  ]
+ },
+ "beautiful": {
+  "ipaUS": "/ˈbjuːtəfl/",
+  "col": [
+   "a beautiful woman",
+   "beautiful scenery",
+   "a beautiful day",
+   "absolutely beautiful",
+   "a beautiful voice",
+   "beautiful and talented",
+   "a beautiful view"
+  ],
+  "syn": [
+   "lovely",
+   "gorgeous",
+   "stunning",
+   "attractive",
+   "pretty"
+  ]
+ },
+ "because": {
+  "ipaUS": "/bɪˈkɔːz/",
+  "col": [
+   "just because",
+   "simply because",
+   "only because",
+   "mainly because",
+   "not because",
+   "because I said so",
+   "because it was raining"
+  ],
+  "syn": [
+   "since",
+   "as",
+   "for",
+   "seeing that"
+  ]
+ },
+ "beer": {
+  "ipaUS": "/bɪr/",
+  "col": [
+   "a glass of beer",
+   "a cold beer",
+   "draft beer",
+   "craft beer",
+   "a bottle of beer",
+   "brew beer",
+   "a beer garden"
+  ],
+  "syn": [
+   "ale",
+   "lager",
+   "brew",
+   "pint"
+  ]
+ },
+ "before": {
+  "ipaUS": "/bɪˈfɔːr/",
+  "col": [
+   "before lunch",
+   "before noon",
+   "the day before yesterday",
+   "before the meeting",
+   "long before",
+   "shortly before",
+   "before dawn"
+  ],
+  "syn": [
+   "prior to",
+   "ahead of",
+   "earlier than"
+  ]
+ },
+ "below": {
+  "ipaUS": "/bɪˈloʊ/",
+  "col": [
+   "below zero",
+   "below average",
+   "below the surface",
+   "below sea level",
+   "below the knee",
+   "below the age of",
+   "just below"
+  ],
+  "syn": [
+   "under",
+   "beneath",
+   "underneath",
+   "lower than"
+  ]
+ },
+ "bird": {
+  "ipaUS": "/bɜːrd/",
+  "col": [
+   "a flock of birds",
+   "a bird of prey",
+   "a bird's nest",
+   "birds migrate",
+   "a bird feeder",
+   "an early bird",
+   "a rare bird"
+  ],
+  "syn": [
+   "fowl",
+   "birdie"
+  ]
+ },
+ "boat": {
+  "ipaUS": "/boʊt/",
+  "col": [
+   "row a boat",
+   "sail a boat",
+   "by boat",
+   "a fishing boat",
+   "a rowing boat",
+   "miss the boat",
+   "a boat trip"
+  ],
+  "syn": [
+   "vessel",
+   "craft",
+   "ship"
+  ]
+ },
+ "body": {
+  "ipaUS": "/ˈbɑːdi/",
+  "col": [
+   "the human body",
+   "body language",
+   "body weight",
+   "body temperature",
+   "a healthy body",
+   "the whole body",
+   "a body part"
+  ],
+  "syn": [
+   "physique",
+   "figure",
+   "build",
+   "frame"
+  ]
+ },
+ "both": {
+  "ipaUS": "/boʊθ/",
+  "col": [
+   "both hands",
+   "both sides",
+   "both of them",
+   "both parents",
+   "both ways",
+   "in both cases",
+   "both ... and"
+  ],
+  "syn": [
+   "the two",
+   "each"
+  ]
+ },
+ "bottle": {
+  "ipaUS": "/ˈbɑːtl/",
+  "col": [
+   "a bottle of water",
+   "a plastic bottle",
+   "a baby bottle",
+   "open a bottle",
+   "an empty bottle",
+   "a water bottle",
+   "a bottle cap"
+  ],
+  "syn": [
+   "flask",
+   "flagon",
+   "carafe",
+   "vial"
+  ]
+ },
+ "box": {
+  "ipaUS": "/bɑːks/",
+  "col": [
+   "a cardboard box",
+   "a box of chocolates",
+   "a shoe box",
+   "open the box",
+   "pack a box",
+   "tick the box",
+   "think outside the box"
+  ],
+  "syn": [
+   "carton",
+   "case",
+   "crate",
+   "chest",
+   "container"
+  ]
+ },
+ "brother": {
+  "ipaUS": "/ˈbrʌðər/",
+  "col": [
+   "an older brother",
+   "a younger brother",
+   "a big brother",
+   "a twin brother",
+   "brother and sister",
+   "a half-brother",
+   "my brother-in-law"
+  ],
+  "syn": [
+   "bro",
+   "sibling"
+  ]
+ },
+ "business": {
+  "ipaUS": "/ˈbɪznəs/",
+  "col": [
+   "run a business",
+   "a small business",
+   "a business trip",
+   "a family business",
+   "a business plan",
+   "start a business",
+   "on business"
+  ],
+  "syn": [
+   "company",
+   "firm",
+   "enterprise",
+   "trade",
+   "commerce"
+  ]
+ },
+ "butterfly": {
+  "ipaUS": "/ˈbʌtərflaɪ/",
+  "col": [
+   "a colourful butterfly",
+   "butterfly wings",
+   "butterflies in my stomach",
+   "a monarch butterfly",
+   "a butterfly net",
+   "the butterfly effect",
+   "catch a butterfly"
+  ],
+  "syn": [
+   "lepidopteran",
+   "papilionid"
+  ]
+ },
+ "capitulate": {
+  "ipaUS": "/kəˈpɪtʃuːleɪt/",
+  "col": [
+   "capitulate to demands",
+   "refuse to capitulate",
+   "capitulate to pressure",
+   "capitulate without a fight",
+   "finally capitulate",
+   "force them to capitulate"
+  ],
+  "syn": [
+   "surrender",
+   "yield",
+   "submit",
+   "give in",
+   "succumb"
+  ]
+ },
+ "car": {
+  "ipaUS": "/kɑːr/",
+  "col": [
+   "drive a car",
+   "park the car",
+   "by car",
+   "rent a car",
+   "a car park",
+   "a car accident",
+   "get in the car"
+  ],
+  "syn": [
+   "automobile",
+   "vehicle",
+   "auto",
+   "motorcar"
+  ]
+ },
+ "card": {
+  "ipaUS": "/kɑːrd/",
+  "col": [
+   "a birthday card",
+   "a credit card",
+   "send a card",
+   "playing cards",
+   "a greeting card",
+   "a business card",
+   "pay by card"
+  ],
+  "syn": [
+   "postcard",
+   "pass"
+  ]
+ },
+ "career": {
+  "ipaUS": "/kəˈrɪr/",
+  "col": [
+   "a successful career",
+   "a career path",
+   "a career change",
+   "pursue a career",
+   "a career in medicine",
+   "start a career",
+   "career advice"
+  ],
+  "syn": [
+   "profession",
+   "occupation",
+   "vocation",
+   "calling"
+  ]
+ },
+ "catechism": {
+  "ipaUS": "/ˈkætəkɪzəm/",
+  "col": [
+   "learn the catechism",
+   "catechism class",
+   "recite the catechism",
+   "a Catholic catechism",
+   "a short catechism",
+   "teach the catechism"
+  ],
+  "syn": [
+   "catechesis",
+   "primer"
+  ]
+ },
+ "center": {
+  "ipaUS": "/ˈsentər/",
+  "col": [
+   "the city center",
+   "a shopping center",
+   "the center of attention",
+   "the center of the room",
+   "a medical center",
+   "a sports center",
+   "in the center of"
+  ],
+  "syn": [
+   "middle",
+   "heart",
+   "core",
+   "hub",
+   "midpoint"
+  ]
+ },
+ "century": {
+  "ipaUS": "/ˈsentʃəri/",
+  "col": [
+   "the 21st century",
+   "the turn of the century",
+   "last century",
+   "half a century",
+   "in the twentieth century",
+   "mid-century",
+   "a century of history"
+  ],
+  "syn": [
+   "hundred years",
+   "centennial"
+  ]
+ },
+ "chair": {
+  "ipaUS": "/tʃer/",
+  "col": [
+   "sit on a chair",
+   "pull up a chair",
+   "an armchair",
+   "a high chair",
+   "a rocking chair",
+   "an office chair",
+   "a chair leg"
+  ],
+  "syn": [
+   "seat",
+   "stool",
+   "armchair"
+  ]
+ },
+ "chicken": {
+  "ipaUS": "/ˈtʃɪkən/",
+  "col": [
+   "roast chicken",
+   "fried chicken",
+   "chicken soup",
+   "chicken breast",
+   "grilled chicken",
+   "free-range chicken",
+   "chicken and rice"
+  ],
+  "syn": [
+   "poultry",
+   "hen",
+   "fowl"
+  ]
+ },
+ "class": {
+  "ipaUS": "/klæs/",
+  "col": [
+   "take a class",
+   "attend class",
+   "in class",
+   "a language class",
+   "first class",
+   "the class teacher",
+   "a class of thirty"
+  ],
+  "syn": [
+   "lesson",
+   "course",
+   "form"
+  ]
+ },
+ "clavicle": {
+  "ipaUS": "/ˈklævəkl/",
+  "col": [
+   "a broken clavicle",
+   "a clavicle fracture",
+   "the left clavicle",
+   "break a clavicle",
+   "clavicle pain",
+   "fracture of the clavicle"
+  ],
+  "syn": [
+   "collarbone",
+   "collar bone"
+  ]
+ },
+ "clock": {
+  "ipaUS": "/klɑːk/",
+  "col": [
+   "an alarm clock",
+   "a wall clock",
+   "set the clock",
+   "the clock is ticking",
+   "around the clock",
+   "a clock tower",
+   "the clock strikes"
+  ],
+  "syn": [
+   "timepiece",
+   "chronometer"
+  ]
+ },
+ "close": {
+  "ipaUS": "/kloʊz/",
+  "col": [
+   "close the door",
+   "close a window",
+   "close the account",
+   "close down",
+   "close your eyes",
+   "close the meeting",
+   "close the deal"
+  ],
+  "syn": [
+   "shut",
+   "fasten",
+   "seal",
+   "conclude"
+  ]
+ },
+ "clothes": {
+  "ipaUS": "/kloʊðz/",
+  "col": [
+   "wear clothes",
+   "wash clothes",
+   "change clothes",
+   "put on clothes",
+   "new clothes",
+   "a clothes shop",
+   "a change of clothes"
+  ],
+  "syn": [
+   "clothing",
+   "garments",
+   "attire",
+   "apparel",
+   "outfit"
+  ]
+ },
+ "coat": {
+  "ipaUS": "/koʊt/",
+  "col": [
+   "a winter coat",
+   "put on a coat",
+   "a raincoat",
+   "a coat hanger",
+   "a wool coat",
+   "a coat of paint",
+   "take off your coat"
+  ],
+  "syn": [
+   "jacket",
+   "overcoat",
+   "parka"
+  ]
+ },
+ "coffee": {
+  "ipaUS": "/ˈkɑːfi/",
+  "col": [
+   "a cup of coffee",
+   "black coffee",
+   "a coffee shop",
+   "iced coffee",
+   "strong coffee",
+   "instant coffee",
+   "make coffee"
+  ],
+  "syn": [
+   "java",
+   "brew"
+  ]
+ },
+ "coherently": {
+  "ipaUS": "/koʊˈhiːrəntli/",
+  "col": [
+   "think coherently",
+   "speak coherently",
+   "argue coherently",
+   "write coherently",
+   "express ideas coherently",
+   "present coherently"
+  ],
+  "syn": [
+   "logically",
+   "clearly",
+   "consistently",
+   "rationally",
+   "lucidly"
+  ]
+ },
+ "cold": {
+  "ipaUS": "/koʊld/",
+  "col": [
+   "freezing cold",
+   "cold water",
+   "cold weather",
+   "a cold day",
+   "bitterly cold",
+   "ice cold",
+   "the Cold War"
+  ],
+  "syn": [
+   "chilly",
+   "freezing",
+   "cool",
+   "icy",
+   "frosty"
+  ]
+ },
+ "college": {
+  "ipaUS": "/ˈkɑːlɪdʒ/",
+  "col": [
+   "go to college",
+   "a college student",
+   "a college degree",
+   "a community college",
+   "the college campus",
+   "a college graduate",
+   "apply to college"
+  ],
+  "syn": [
+   "institute",
+   "academy",
+   "university"
+  ]
+ },
+ "colonialism": {
+  "ipaUS": "/kəˈloʊniəlɪzəm/",
+  "col": [
+   "European colonialism",
+   "the legacy of colonialism",
+   "the end of colonialism",
+   "British colonialism",
+   "resist colonialism",
+   "colonialism and slavery",
+   "a history of colonialism"
+  ],
+  "syn": [
+   "imperialism",
+   "colonization"
+  ]
+ },
+ "commandment": {
+  "ipaUS": "/kəˈmændmənt/",
+  "col": [
+   "the Ten Commandments",
+   "break a commandment",
+   "keep a commandment",
+   "the first commandment",
+   "a divine commandment",
+   "obey a commandment",
+   "a new commandment"
+  ],
+  "syn": [
+   "precept",
+   "decree",
+   "edict",
+   "injunction",
+   "order"
+  ]
+ },
+ "commendable": {
+  "ipaUS": "/kəˈmendəbl/",
+  "col": [
+   "commendable effort",
+   "highly commendable",
+   "commendable courage",
+   "commendable work",
+   "a commendable attitude",
+   "a commendable job"
+  ],
+  "syn": [
+   "praiseworthy",
+   "laudable",
+   "admirable",
+   "creditable",
+   "worthy"
+  ]
+ },
+ "common": {
+  "ipaUS": "/ˈkɑːmən/",
+  "col": [
+   "a common name",
+   "a common problem",
+   "common sense",
+   "common ground",
+   "in common",
+   "the common cold",
+   "quite common"
+  ],
+  "syn": [
+   "usual",
+   "ordinary",
+   "frequent",
+   "widespread",
+   "everyday"
+  ]
+ },
+ "compare": {
+  "ipaUS": "/kəmˈper/",
+  "col": [
+   "compare prices",
+   "compare with",
+   "compare to",
+   "compare notes",
+   "compare and contrast",
+   "compare favourably",
+   "unable to compare"
+  ],
+  "syn": [
+   "contrast",
+   "juxtapose",
+   "liken",
+   "weigh"
+  ]
+ },
+ "cost": {
+  "ipaUS": "/kɑːst/",
+  "col": [
+   "the cost of living",
+   "a high cost",
+   "reduce costs",
+   "at all costs",
+   "the cost of production",
+   "labour costs",
+   "cut costs"
+  ],
+  "syn": [
+   "price",
+   "expense",
+   "charge",
+   "expenditure",
+   "outlay"
+  ]
+ },
+ "counterpoint": {
+  "ipaUS": "/ˈkaʊntərpɔɪnt/",
+  "col": [
+   "a counterpoint to",
+   "in counterpoint with",
+   "melody and counterpoint",
+   "provide a counterpoint",
+   "musical counterpoint",
+   "a sharp counterpoint",
+   "write in counterpoint"
+  ],
+  "syn": [
+   "contrast",
+   "foil",
+   "complement",
+   "antithesis"
+  ]
+ },
+ "course": {
+  "ipaUS": "/kɔːrs/",
+  "col": [
+   "take a course",
+   "an online course",
+   "of course",
+   "a course of action",
+   "a golf course",
+   "the main course",
+   "in the course of"
+  ],
+  "syn": [
+   "class",
+   "programme",
+   "module"
+  ]
+ },
+ "crag": {
+  "ipaUS": "/kræɡ/",
+  "col": [
+   "a rocky crag",
+   "climb a crag",
+   "on the crag",
+   "a limestone crag",
+   "a steep crag",
+   "perch on a crag",
+   "a sheer crag"
+  ],
+  "syn": [
+   "cliff",
+   "bluff",
+   "tor"
+  ]
+ },
+ "creditable": {
+  "ipaUS": "/ˈkredətəbl/",
+  "col": [
+   "a creditable performance",
+   "a creditable result",
+   "a creditable effort",
+   "a creditable showing",
+   "a creditable draw",
+   "perfectly creditable"
+  ],
+  "syn": [
+   "praiseworthy",
+   "commendable",
+   "respectable",
+   "laudable",
+   "worthy"
+  ]
+ },
+ "criminologist": {
+  "ipaUS": "/ˌkrɪmɪˈnɑːlədʒɪst/",
+  "col": [
+   "a leading criminologist",
+   "a forensic criminologist",
+   "a criminologist at the university",
+   "a renowned criminologist",
+   "a criminologist argues",
+   "a trained criminologist"
+  ],
+  "syn": [
+   "penologist",
+   "criminalist"
+  ]
+ }
+}

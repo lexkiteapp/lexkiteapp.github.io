@@ -1,0 +1,752 @@
+{
+ "bedroom": {
+  "mis": [
+   {
+    "w": "I sleep in my bedroom's.",
+    "r": "I sleep in my bedroom.",
+    "why": "Do not add 's to a noun when no possession follows; just use the noun."
+   },
+   {
+    "w": "We rent a three bedrooms apartment.",
+    "r": "We rent a three-bedroom apartment.",
+    "why": "When a number plus noun works as an adjective before another noun, the noun stays singular and is hyphenated."
+   }
+  ],
+  "u": "Bedroom names a room in a home where someone sleeps, and it is countable: my bedroom, three bedrooms. Estate agents describe size with a hyphenated modifier, such as a two-bedroom flat, and the noun never takes an s there. Say in the bedroom for location, but go to bed for the action of sleeping. A master bedroom is the largest one, usually with its own bathroom."
+ },
+ "beef": {
+  "mis": [
+   {
+    "w": "I ate a beef for dinner.",
+    "r": "I ate beef for dinner.",
+    "why": "In the meat sense, beef is uncountable, so it takes no article."
+   },
+   {
+    "w": "She cooked two beefs for the guests.",
+    "r": "She cooked two beef dishes for the guests.",
+    "why": "Beef as food has no plural form; name the dishes or portions instead."
+   }
+  ],
+  "u": "Beef is the uncountable word for meat from a cow or bull, so you say some beef or a kilo of beef, never a beef. In English the animal and the meat have different names: a cow becomes beef, just as a pig becomes pork. To describe how it is cooked, use roast beef, beef stew or beef steak. In casual speech beef can also mean a complaint, but that is a separate sense."
+ },
+ "begin": {
+  "mis": [
+   {
+    "w": "The lesson is begin at nine.",
+    "r": "The lesson begins at nine.",
+    "why": "A present simple verb needs the correct s form after a singular subject; do not use be plus the base verb."
+   },
+   {
+    "w": "She began learn English last year.",
+    "r": "She began learning English last year.",
+    "why": "After begin, use either to plus the base verb or the -ing form, not the bare verb."
+   }
+  ],
+  "u": "Begin is slightly more formal than start and is common in writing, speeches and schedules. Its forms are begin, began, begun, and learners often mix up the last two: I began yesterday, but I have begun. Both begin to do and begin doing are correct with almost no change in meaning. Use begin with for the first item in a list, as in Let us begin with the easy questions."
+ },
+ "behind": {
+  "mis": [
+   {
+    "w": "The cat is hiding behind of the sofa.",
+    "r": "The cat is hiding behind the sofa.",
+    "why": "Behind is already a preposition, so it is not followed by of."
+   },
+   {
+    "w": "I sat in the behind row.",
+    "r": "I sat in the back row.",
+    "why": "Behind is a preposition or adverb, not an adjective; use back to describe a position."
+   }
+  ],
+  "u": "Behind shows that one thing is at the back of another, as in behind the hotel, and it can also mean later than a schedule or less advanced than others: behind schedule, behind in maths. Do not add of after it. Compare it with after, which is about time or order, and with at the back of, which is longer but means the same. As an adverb it can stand alone: Don't leave your keys behind."
+ },
+ "believe": {
+  "mis": [
+   {
+    "w": "I am believing you.",
+    "r": "I believe you.",
+    "why": "Believe is a stative verb and is not normally used in the continuous form."
+   },
+   {
+    "w": "She believes to God.",
+    "r": "She believes in God.",
+    "why": "Believe in is the fixed phrase for trusting that something exists or is good; to is wrong here."
+   }
+  ],
+  "u": "Believe means to accept that something is true, and it takes a that clause or a direct object: I believe you, I believe he is honest. Choose believe someone when you trust their words, but believe in someone when you have faith in their ability or existence. It is stronger than think and, in everyday speech, I believe so is a polite way to agree without being certain."
+ },
+ "between": {
+  "mis": [
+   {
+    "w": "There is a secret between you and I.",
+    "r": "There is a secret between you and me.",
+    "why": "Between is a preposition, so it takes object pronouns such as me."
+   },
+   {
+    "w": "The prize was shared between the five winners.",
+    "r": "The prize was shared among the five winners.",
+    "why": "Between is normally for two items or clearly separate ones; among suits a group of more than two."
+   }
+  ],
+  "u": "Between places something in the space or relationship separating two points or people: between the bank and the shop, between you and me. It needs and, not or or to, before the second item, so you write between 5 and 6 pm. Many teachers link among with groups of three or more, though between is also used when the items are seen one by one. As an adverb, in between stands alone."
+ },
+ "big": {
+  "mis": [
+   {
+    "w": "She is a very big person, but she has a small heart.",
+    "r": "She is a very tall person, but she has a small heart.",
+    "why": "For people, big can sound rude or vague; tall describes height."
+   },
+   {
+    "w": "I have a big problem to find a job.",
+    "r": "I have a big problem finding a job.",
+    "why": "Big problem is followed by -ing in this pattern, not to plus the base verb."
+   }
+  ],
+  "u": "Big is the everyday word for size, importance or seriousness: a big house, a big decision, a big mistake. It is more informal than large, which is common in measurements and formal writing, so write a large sum, not usually a big sum. Be careful with people, since calling someone big can hint at weight. The comparative and superlative are bigger and biggest, with the g doubled."
+ },
+ "bike": {
+  "mis": [
+   {
+    "w": "I go to school with bike.",
+    "r": "I go to school by bike.",
+    "why": "Means of transport uses by without an article."
+   },
+   {
+    "w": "He drives his bike every morning.",
+    "r": "He rides his bike every morning.",
+    "why": "You ride, not drive, a bike."
+   }
+  ],
+  "u": "Bike is the casual short form of bicycle and also, in many places, of motorbike, so check context. The usual verb is ride, as in ride a bike, and the fixed phrase for transport is by bike with no article. Learners often say drive because their own language uses one verb for all vehicles. For sport you may hear cycling, and a stationary one in a gym is an exercise bike."
+ },
+ "bill": {
+  "mis": [
+   {
+    "w": "Please bring me the account.",
+    "r": "Please bring me the bill.",
+    "why": "Account does not mean the paper you pay at a restaurant; the word is bill (or check in US English)."
+   },
+   {
+    "w": "I need to pay the electricity bill until Friday.",
+    "r": "I need to pay the electricity bill by Friday.",
+    "why": "Until is for something that continues up to a time; by marks a deadline."
+   }
+  ],
+  "u": "In this sense, a bill is a written request for payment, whether from a restaurant, a utility or a shop. You pay, settle or split it, and you ask for the bill in British English, while Americans usually ask for the check. An invoice is more formal and business-focused, whereas a bill can be the everyday household kind. The same word also means a banknote in the US, as in a ten-dollar bill."
+ },
+ "black": {
+  "mis": [
+   {
+    "w": "She has a black hairs.",
+    "r": "She has black hair.",
+    "why": "Hair meaning all the hair on a head is uncountable and has no plural s or article."
+   },
+   {
+    "w": "I like the black.",
+    "r": "I like black.",
+    "why": "Name a colour as a noun without the when speaking generally."
+   }
+  ],
+  "u": "Black is the colour of coal or a night with no light, and it works as an adjective (a black coat) or a noun (She wears black). A black coffee has no milk, which is an idiom worth learning. The phrase black and white means plainly clear in some contexts, and a black market is illegal trade. Be careful when describing people, because the word can be sensitive; in that case follow the polite terms the person prefers."
+ },
+ "blue": {
+  "mis": [
+   {
+    "w": "I painted the wall in blue colour.",
+    "r": "I painted the wall blue.",
+    "why": "After paint, the colour is an adjective that follows the object directly."
+   },
+   {
+    "w": "She wore a blue dark dress.",
+    "r": "She wore a dark blue dress.",
+    "why": "Shade words come before the colour: dark blue, light blue."
+   }
+  ],
+  "u": "Blue is the colour of a clear sky and works as an adjective or a noun. To change the shade put dark, light or bright before it, and join compounds such as sky-blue or navy blue. The idiom out of the blue means suddenly and without warning, and feel blue means feel sad, though the latter is mainly American. The plural blues also names a style of music and a low mood."
+ },
+ "book": {
+  "mis": [
+   {
+    "w": "I read a book about the history in English.",
+    "r": "I read a book about history in English.",
+    "why": "Use history without the when speaking about the subject in general."
+   },
+   {
+    "w": "He is reading the book of me.",
+    "r": "He is reading my book.",
+    "why": "Possession is expressed with a possessive, not the book of me."
+   }
+  ],
+  "u": "As a noun, a book is a set of pages bound together to be read, and it is countable: a book, two books. People read, write, borrow or publish books. Learners sometimes say see a book where read a book is correct. The same word is also a verb meaning to reserve, as in book a table, and an informal sense, the book, refers to the rules. The Book often means the Bible."
+ },
+ "boot": {
+  "mis": [
+   {
+    "w": "I bought a boot for winter.",
+    "r": "I bought a pair of boots for winter.",
+    "why": "Boots are worn as a pair, so use a pair of boots or the plural."
+   },
+   {
+    "w": "My boots is wet.",
+    "r": "My boots are wet.",
+    "why": "Boots is a plural noun, so it needs the plural verb are."
+   }
+  ],
+  "u": "A boot is footwear that covers the foot and part of the leg, usually of leather or rubber, and it is normally counted in pairs: a pair of boots. The British also call the luggage space of a car the boot, while Americans say trunk. Wellingtons are waterproof rubber boots, and hiking boots have thick soles for walking. As a verb, boot up means start a computer."
+ },
+ "boy": {
+  "mis": [
+   {
+    "w": "The boy are playing football.",
+    "r": "The boys are playing football.",
+    "why": "The plural of boy is boys; a singular noun needs a singular verb."
+   },
+   {
+    "w": "He is a boy who age is ten.",
+    "r": "He is a boy whose age is ten.",
+    "why": "Use whose, not who, to show possession."
+   }
+  ],
+  "u": "Boy means a young male person, from baby to teenager. Compare it with man, used for adults, and kid, which can be either sex and is more informal. In some contexts, calling an adult a boy is insulting, so avoid it. The word is also common in compounds like boyfriend and schoolboy. The plural is boys, not boyes, and the possessive is boy's for one and boys' for many."
+ },
+ "bread": {
+  "mis": [
+   {
+    "w": "I bought two breads at the shop.",
+    "r": "I bought two loaves of bread at the shop.",
+    "why": "Bread is uncountable, so count it with a unit such as loaf or slice."
+   },
+   {
+    "w": "The bread are fresh.",
+    "r": "The bread is fresh.",
+    "why": "An uncountable noun takes a singular verb."
+   }
+  ],
+  "u": "Bread is baked food made from flour, water and usually yeast, and it is uncountable, so use a slice, a loaf or a piece to count it. Use a singular verb: the bread is fresh. The plural breads appears only when speaking of types, such as French breads. The phrase bread and butter also means a main source of income, and breadwinner is the person who earns it."
+ },
+ "break": {
+  "mis": [
+   {
+    "w": "She breaked the window yesterday.",
+    "r": "She broke the window yesterday.",
+    "why": "Break is irregular: break, broke, broken."
+   },
+   {
+    "w": "I have broke my phone.",
+    "r": "I have broken my phone.",
+    "why": "The present perfect needs the past participle broken."
+   }
+  ],
+  "u": "Break is a very common irregular verb: break, broke, broken. Its core meaning is to separate something into pieces, but it also appears in many phrases: break a promise, break the law, break a record. Some phrasal verbs change meaning completely, so break down means stop working and break up means end a relationship. As a noun, a break is a rest, as in a coffee break."
+ },
+ "breakfast": {
+  "mis": [
+   {
+    "w": "I eat the breakfast at seven.",
+    "r": "I eat breakfast at seven.",
+    "why": "Meal names normally take no article in general statements."
+   },
+   {
+    "w": "I took breakfast with my family.",
+    "r": "I had breakfast with my family.",
+    "why": "The usual verb with meals is have, not take."
+   }
+  ],
+  "u": "Breakfast is the first meal of the day, and the usual verbs are have, eat or make. Meal names such as breakfast, lunch and dinner take no article in general statements: I have breakfast at seven. When the meal is specific or described, you can add a: a big breakfast. In British hotels, bed and breakfast is a place to sleep that includes the morning meal."
+ },
+ "bride": {
+  "mis": [
+   {
+    "w": "The bride wore a long white dress, and he looked beautiful.",
+    "r": "The bride wore a long white dress, and she looked beautiful.",
+    "why": "The pronoun must match the bride, which is she, not he."
+   },
+   {
+    "w": "The bride and groom is very happy.",
+    "r": "The bride and groom are very happy.",
+    "why": "Two people joined by and take a plural verb."
+   }
+  ],
+  "u": "A bride is a woman on or just before her wedding day, and the partner is the groom. Words such as bride-to-be show that the wedding has not yet happened. Brides appear in set phrases like bride and groom, and the bride's family. A newlywed is more neutral because it covers either partner after the wedding. Do not use bride for a wife who has been married a long time."
+ },
+ "bring": {
+  "mis": [
+   {
+    "w": "She bringed her laptop to class.",
+    "r": "She brought her laptop to class.",
+    "why": "Bring is irregular: bring, brought, brought."
+   },
+   {
+    "w": "Bring this letter to the post office for me.",
+    "r": "Take this letter to the post office for me.",
+    "why": "Bring moves things toward the speaker; take moves them away."
+   }
+  ],
+  "u": "Bring means to carry something or someone to the place where the speaker is or will be, and its forms are bring, brought, brought. Use take for movement away from the speaker. Compare: Bring your book here, but Take this book to the library. It combines with many particles: bring up a child, bring about a change, bring back memories. Do not say bringed."
+ },
+ "brown": {
+  "mis": [
+   {
+    "w": "She has a brown hairs.",
+    "r": "She has brown hair.",
+    "why": "Hair in this sense is uncountable, so no plural s or a."
+   },
+   {
+    "w": "The bread is brown dark.",
+    "r": "The bread is dark brown.",
+    "why": "A shade word comes before the colour name."
+   }
+  ],
+  "u": "Brown is the colour of wood, coffee or chocolate. As an adjective it describes eyes, hair, skin and food: brown eyes, brown sugar, brown bread. Put a shade before it, as in light or dark brown, and use golden brown for food that is nicely cooked. As a verb it means to cook until brown, for example brown the onions. It also names the colour: She wore brown."
+ },
+ "build": {
+  "mis": [
+   {
+    "w": "They builded a school last year.",
+    "r": "They built a school last year.",
+    "why": "Build is irregular: build, built, built."
+   },
+   {
+    "w": "The house was build in 1990.",
+    "r": "The house was built in 1990.",
+    "why": "A passive form needs the past participle built."
+   }
+  ],
+  "u": "Build means to make something by putting parts together, whether a house or a relationship, and it is irregular: build, built, built. The abstract uses are common: build trust, build a career, build a team. Construct is more formal and technical, so a company builds a home but an engineer constructs a bridge. Phrasal forms such as build up or build on mean increase or use as a base."
+ },
+ "busy": {
+  "mis": [
+   {
+    "w": "I am busy to do my homework.",
+    "r": "I am busy doing my homework.",
+    "why": "After busy, use -ing, not to plus the base verb."
+   },
+   {
+    "w": "I am busy with finish my report.",
+    "r": "I am busy with my report.",
+    "why": "The preposition with needs a noun, not a bare verb."
+   }
+  ],
+  "u": "Busy describes a person with a lot to do, or a place full of activity: a busy street, a busy day. The pattern is be busy doing something or be busy with something, never busy to do. A phone line in use gives a busy signal in American English and an engaged tone in British English. For a polite refusal you might say I am tied up, which sounds more formal than busy."
+ },
+ "but": {
+  "mis": [
+   {
+    "w": "I like tea, but also coffee.",
+    "r": "I like tea, and also coffee.",
+    "why": "But shows contrast; to add a similar item, use and."
+   },
+   {
+    "w": "Although it was cold, but we went out.",
+    "r": "Although it was cold, we went out.",
+    "why": "Do not use although and but together in the same clause pair."
+   }
+  ],
+  "u": "But joins two ideas that contrast: The flat is small, but it is cheap. Put a comma before it when it links two full clauses. Never pair it with although or even though in the same sentence, as one is enough. It also appears in nothing but, meaning only, and all but, meaning almost. Beginning a sentence with But is acceptable in modern writing if used sparingly."
+ },
+ "buy": {
+  "mis": [
+   {
+    "w": "I buyed a new phone yesterday.",
+    "r": "I bought a new phone yesterday.",
+    "why": "Buy is irregular: buy, bought, bought."
+   },
+   {
+    "w": "She bought a gift to her mother.",
+    "r": "She bought a gift for her mother.",
+    "why": "Use for, not to, to show who gets the thing bought."
+   }
+  ],
+  "u": "Buy means to get something by paying money for it, and its forms are buy, bought, bought. The seller sells and the customer buys, so do not mix them. Use for to say who receives it: buy a gift for her, or buy her a gift without a preposition. Purchase is more formal, and the phrase buy time means delay something to gain a chance to act. Informally, a bargain is a good buy."
+ },
+ "cake": {
+  "mis": [
+   {
+    "w": "Would you like some cakes?",
+    "r": "Would you like some cake?",
+    "why": "After some, the food sense of cake is uncountable and stays singular."
+   },
+   {
+    "w": "She cut a piece cake.",
+    "r": "She cut a piece of cake.",
+    "why": "A quantity word needs of before the noun."
+   }
+  ],
+  "u": "A cake is a sweet baked food made from flour, eggs, sugar and fat. It is countable when you mean a whole one (a birthday cake) and uncountable when speaking of the food or a portion: some cake, a slice of cake. The idiom piece of cake means very easy, and have your cake and eat it means to want two incompatible things. You bake a cake in an oven, but you cut it into slices before serving."
+ },
+ "call": {
+  "mis": [
+   {
+    "w": "I will call to you tomorrow.",
+    "r": "I will call you tomorrow.",
+    "why": "Call takes a direct object, so no to is needed."
+   },
+   {
+    "w": "She called me for the name John.",
+    "r": "She called me John.",
+    "why": "To give a name, use call someone name without for."
+   }
+  ],
+  "u": "As a verb, call can mean to phone someone, to shout, or to name: Call me tonight, They called him Jack. When phoning, it takes a direct object and no to, so write call me, not call to me. In British English ring is also common, while Americans often say give someone a call. Phrasal verbs add meaning: call off is cancel, call back is return a phone call."
+ },
+ "camera": {
+  "mis": [
+   {
+    "w": "Please turn on the camera of the laptop.",
+    "r": "Please turn on the laptop camera.",
+    "why": "English prefers a noun-noun compound to an of-phrase for a part of a device."
+   },
+   {
+    "w": "She is afraid to be in front of camera.",
+    "r": "She is afraid to be in front of the camera.",
+    "why": "Camera is countable and needs an article here."
+   }
+  ],
+  "u": "A camera is a device that takes photographs or video, and it is countable: a camera, two cameras. Many people now use a phone camera, but a stand-alone one is often called a digital camera. The preposition on appears in on camera, meaning being filmed. A security camera records an area, and CCTV is the British term. A camera phone is a phone with a built-in camera."
+ },
+ "can": {
+  "mis": [
+   {
+    "w": "She can to swim very well.",
+    "r": "She can swim very well.",
+    "why": "Modal verbs are followed by the bare infinitive, without to."
+   },
+   {
+    "w": "He cans speak three languages.",
+    "r": "He can speak three languages.",
+    "why": "Can does not take s in the third person."
+   }
+  ],
+  "u": "Can is a modal verb for ability, possibility and informal permission: I can swim, Can I sit here? It never takes s or to, so write she can swim. Its past is could, or was able to for one successful event. In formal requests may is more polite than can. For the negative, cannot is one word and can't is its contracted form. Add a verb after it, never an -ing form."
+ },
+ "carry": {
+  "mis": [
+   {
+    "w": "She carryed the box upstairs.",
+    "r": "She carried the box upstairs.",
+    "why": "Verbs ending in consonant plus y change y to ied in the past."
+   },
+   {
+    "w": "He carries the baby in his hand.",
+    "r": "He carries the baby in his arms.",
+    "why": "You carry a baby in your arms, not in your hand."
+   }
+  ],
+  "u": "Carry means to hold something while moving it, and its forms are carry, carried, carrying. It differs from take, which stresses the destination, and from bring. Many abstract uses exist: carry out a plan, carry on working, carry weight, meaning to have influence. A bag or a baby is carried in the arms, over the shoulder or in a hand. Do not drop the i in carried."
+ },
+ "cat": {
+  "mis": [
+   {
+    "w": "I have a cat, it is very cute.",
+    "r": "I have a cat. It is very cute.",
+    "why": "A comma cannot join two full sentences; use a full stop or a conjunction."
+   },
+   {
+    "w": "My cat eat fish every day.",
+    "r": "My cat eats fish every day.",
+    "why": "A third-person singular subject needs s on the present verb."
+   }
+  ],
+  "u": "A cat is a small furry animal kept as a pet, and its young is a kitten. It is countable: a cat, two cats. Say it for an animal you do not know and she or he for a pet you know. Idioms such as let the cat out of the bag mean reveal a secret. The informal word kitty is affectionate, and feline is the technical or formal term."
+ },
+ "change": {
+  "mis": [
+   {
+    "w": "I changed my mind about to go.",
+    "r": "I changed my mind about going.",
+    "why": "After a preposition, use the -ing form."
+   },
+   {
+    "w": "The weather has changed to cold.",
+    "r": "The weather has turned cold.",
+    "why": "Change to is used for a transformation into something specific; turn fits the weather."
+   }
+  ],
+  "u": "Change can mean to make or become different, and it is both a verb and a noun. As a verb it takes a direct object: change your plans, or none: Things have changed. In the sense of coins it is uncountable: Keep the change. For clothes or transport, learners should say change clothes and change trains, with a plural noun. A change in something is a difference, not a change of it."
+ },
+ "cheap": {
+  "mis": [
+   {
+    "w": "This shirt is cheap, so I will buy it with a cheap price.",
+    "r": "This shirt is cheap, so I will buy it at a low price.",
+    "why": "A price is low or high, not cheap; things are cheap."
+   },
+   {
+    "w": "The food is very cheaply.",
+    "r": "The food is very cheap.",
+    "why": "After be, use the adjective cheap; cheaply is an adverb."
+   }
+  ],
+  "u": "Cheap describes something that costs little, but it can also criticise poor quality: a cheap watch. For a neutral or positive tone use inexpensive, affordable or low-cost. Prices and fares are not cheap; they are low. Dirt cheap is an informal way to say very cheap. The adverb is cheaply, though cheap is used as an adverb in set phrases such as buy it cheap."
+ },
+ "check": {
+  "mis": [
+   {
+    "w": "Please check on your answers.",
+    "r": "Please check your answers.",
+    "why": "Check takes a direct object here and no preposition."
+   },
+   {
+    "w": "I checked the weather to know if it rains.",
+    "r": "I checked the weather to see if it would rain.",
+    "why": "Use see or find out with if, not know."
+   }
+  ],
+  "u": "Check means to look at something to make sure it is correct or safe: check your answers, check the oil. It takes a direct object, so check on is for a person or situation: check on the baby. Phrasal verbs include check in at a hotel and check out. Check can also be a noun, and in US English the check is the restaurant bill, spelled cheque in the British banking sense."
+ },
+ "cheese": {
+  "mis": [
+   {
+    "w": "I bought three cheeses for the party.",
+    "r": "I bought three kinds of cheese for the party.",
+    "why": "Cheese is uncountable; use kinds of or types of to count varieties."
+   },
+   {
+    "w": "The cheese are expensive.",
+    "r": "The cheese is expensive.",
+    "why": "An uncountable noun needs a singular verb."
+   }
+  ],
+  "u": "Cheese is a food made from milk, and in general use it is uncountable: some cheese, a piece of cheese. The plural cheeses is possible when you compare types, as in French cheeses. It is paired with words such as cheddar, goat or blue. The phrase say cheese is what a photographer says to make people smile, and cheesy can describe something corny."
+ },
+ "child": {
+  "mis": [
+   {
+    "w": "There are three childs in the room.",
+    "r": "There are three children in the room.",
+    "why": "The plural of child is irregular: children."
+   },
+   {
+    "w": "My child are at school.",
+    "r": "My child is at school.",
+    "why": "A singular child needs the singular verb is."
+   }
+  ],
+  "u": "A child is a young person, usually under about fourteen, and the irregular plural is children, never childs. It is neutral and slightly formal; kid is more casual. Child is also used for a person in relation to a parent, so an adult can be someone's child. Compound terms are childhood, childcare and childlike. Minor is a legal word for anyone under the age of adulthood."
+ },
+ "chin": {
+  "mis": [
+   {
+    "w": "He hit me on the chins.",
+    "r": "He hit me on the chin.",
+    "why": "A person has one chin, so use the singular here."
+   },
+   {
+    "w": "She put her hand in her chin.",
+    "r": "She put her hand on her chin.",
+    "why": "Use on for contact with a surface of the body."
+   }
+  ],
+  "u": "The chin is the lower front part of the face, below the mouth. Use on the chin for contact: a bruise on the chin. People rest their chin on their hand or raise it in pride. Keep your chin up is an idiom meaning stay cheerful, and take it on the chin means accept bad news bravely. A double chin is extra fat under the chin."
+ },
+ "choose": {
+  "mis": [
+   {
+    "w": "She choosed the red dress.",
+    "r": "She chose the red dress.",
+    "why": "Choose is irregular: choose, chose, chosen."
+   },
+   {
+    "w": "I have chose a new phone.",
+    "r": "I have chosen a new phone.",
+    "why": "The present perfect needs the past participle chosen."
+   }
+  ],
+  "u": "Choose means to select one thing from several, and its forms are choose, chose, chosen. It is followed by a noun or to plus a verb: choose a book, choose to leave. Choose between two or more options, and choose from a list. Its noun is choice, and choosy describes someone who is hard to please. Pick is more informal and casual."
+ },
+ "chrism": {
+  "mis": [
+   {
+    "w": "The priest used a chrism to anoint him.",
+    "r": "The priest used chrism to anoint him.",
+    "why": "Chrism names a substance and is uncountable, so no article is used."
+   },
+   {
+    "w": "They anointed him by chrism.",
+    "r": "They anointed him with chrism.",
+    "why": "Use with for the substance you anoint someone with."
+   }
+  ],
+  "u": "Chrism is a consecrated mixture of olive oil and balsam used in some Christian churches to anoint people during baptism, confirmation or ordination. It is a formal, religious term and an uncountable noun, so you say some chrism, not a chrism. The related word is chrismal, and a bishop usually blesses it once a year, often during a service before Easter."
+ },
+ "city": {
+  "mis": [
+   {
+    "w": "I live in a city center of Hanoi.",
+    "r": "I live in the city centre of Hanoi.",
+    "why": "A noun can modify another noun without of: city centre."
+   },
+   {
+    "w": "There are many citys in Vietnam.",
+    "r": "There are many cities in Vietnam.",
+    "why": "Nouns ending in consonant plus y change y to ies in the plural."
+   }
+  ],
+  "u": "A city is a large and important town with many people, businesses and services. It is countable and its plural is cities. Use in the city for location and to the city for movement. City life is often fast and noisy compared with the country. The city centre in British English is the American downtown. Do not confuse city with town, which is usually smaller."
+ },
+ "clean": {
+  "mis": [
+   {
+    "w": "The water is not clear enough to drink.",
+    "r": "The water is not clean enough to drink.",
+    "why": "Clear means transparent; clean means free from dirt or harmful things."
+   },
+   {
+    "w": "The room is cleaning now.",
+    "r": "The room is clean now.",
+    "why": "Cleaning is a verb form; after be use the adjective clean."
+   }
+  ],
+  "u": "Clean is both an adjective and a verb: a clean kitchen, clean the kitchen. As an adjective it means free from dirt, and it can also mean fair or honest, as in a clean record. Spotless is stronger than clean, and tidy refers to order rather than dirt. Clean up often means to tidy after a mess. Do not confuse the adjective with clear."
+ },
+ "climb": {
+  "mis": [
+   {
+    "w": "We climbed up to the mountain.",
+    "r": "We climbed the mountain.",
+    "why": "With a direct object, climb needs no preposition."
+   },
+   {
+    "w": "He climb every Sunday.",
+    "r": "He climbs every Sunday.",
+    "why": "A third-person singular subject needs s."
+   }
+  ],
+  "u": "Climb means to go up something, such as a hill, stairs or a tree, and it is a regular verb. The b is silent, so it sounds like clime. It takes a direct object without a preposition: climb a mountain, but climb up to the top. It can also mean rise gradually, as in prices climb. Compare climb with go up, which is more general, and ascend, which is formal."
+ },
+ "come": {
+  "mis": [
+   {
+    "w": "She comed home late.",
+    "r": "She came home late.",
+    "why": "Come is irregular: come, came, come."
+   },
+   {
+    "w": "I will come to there tomorrow.",
+    "r": "I will come there tomorrow.",
+    "why": "Do not use to before there or here."
+   }
+  ],
+  "u": "Come means to move toward the speaker or to arrive, and its forms are come, came, come. It is the opposite of go, which means moving away from the speaker. Compare: Come here, but Go there. You can invite someone with Can you come to my party? Many phrasal verbs exist: come across means find by chance, and come up with means invent."
+ },
+ "company": {
+  "mis": [
+   {
+    "w": "I work in a big company since 2020.",
+    "r": "I have worked at a big company since 2020.",
+    "why": "Since with a continuing situation needs the present perfect."
+   },
+   {
+    "w": "The company have increased its prices.",
+    "r": "The company has increased its prices.",
+    "why": "In most contexts company is singular and takes has; some British writing uses plural."
+   }
+  ],
+  "u": "A company is a business that sells goods or services. It is countable (two companies) and often written Co. or Ltd. in names. It can also mean being with other people: I enjoy her company, or I will keep you company. Do not confuse the business meaning with the social one. Firm is more informal, and corporation usually points to a large business."
+ },
+ "complete": {
+  "mis": [
+   {
+    "w": "I completed to write the report.",
+    "r": "I completed the report.",
+    "why": "Complete takes a noun, not to plus a verb."
+   },
+   {
+    "w": "It is a completed silence.",
+    "r": "It is complete silence.",
+    "why": "Complete is the adjective for total; completed means done."
+   }
+  ],
+  "u": "As a verb, complete means to finish or to make whole: complete the form, complete a set. As an adjective it means total, as in a complete failure, or with nothing missing. Do not use it with to plus a verb; use finish for that. Complete is more formal than finish and common in forms and exams. The adverb is completely and the noun is completion."
+ },
+ "cook": {
+  "mis": [
+   {
+    "w": "My mother cooks very good.",
+    "r": "My mother cooks very well.",
+    "why": "Use an adverb, well, to modify a verb; good is an adjective."
+   },
+   {
+    "w": "I am cooking a rice.",
+    "r": "I am cooking rice.",
+    "why": "Rice is uncountable and takes no article."
+   }
+  ],
+  "u": "Cook means to prepare food by heating it. It can be intransitive, as in She cooks well, or take an object: cook dinner. The noun cook means a person who cooks, and a good cook is skilled at it. Make is more general than cook, and prepare is more formal. Idioms include cook the books, meaning to falsify accounts, and cook up, meaning to invent a plan or story."
+ },
+ "cool": {
+  "mis": [
+   {
+    "w": "The weather is cooling today.",
+    "r": "The weather is cool today.",
+    "why": "After be, use the adjective cool; cooling is a verb form."
+   },
+   {
+    "w": "I am cool in this weather, so I need a jacket.",
+    "r": "I am cold in this weather, so I need a jacket.",
+    "why": "To say a person feels uncomfortably low in temperature, use cold; cool is mild."
+   }
+  ],
+  "u": "Cool has three common uses: a mild temperature, as in cool air; calm, as in stay cool; and fashionable or great, as in a cool idea. The last sense is informal and spoken. It sits between warm and cold, so cool water is pleasantly low in temperature. As a verb, cool down and cool off both mean become cooler, but cool off can also mean to calm your anger."
+ },
+ "could": {
+  "mis": [
+   {
+    "w": "She could to speak French.",
+    "r": "She could speak French.",
+    "why": "Modals take the bare infinitive without to."
+   },
+   {
+    "w": "I could pass the exam yesterday.",
+    "r": "I was able to pass the exam yesterday.",
+    "why": "For one specific success in the past, use was able to, not could."
+   }
+  ],
+  "u": "Could is a modal verb with several jobs: the past of can (I could swim at five), polite requests (Could you open the window?) and unlikely possibility (It could rain). For one specific past success, use was able to rather than could. In conditionals it expresses unreal ability: If I could fly. Use could have plus a past participle for something that was possible but did not happen."
+ },
+ "country": {
+  "mis": [
+   {
+    "w": "There are many countrys in Asia.",
+    "r": "There are many countries in Asia.",
+    "why": "Nouns ending in consonant plus y change y to ies."
+   },
+   {
+    "w": "I live in the country in Vietnam.",
+    "r": "I live in the countryside in Vietnam.",
+    "why": "The country can mean the nation; for rural areas use countryside."
+   }
+  ],
+  "u": "A country is an area of land with its own government, such as Canada or Vietnam. It is countable: a country, many countries. Preceded by the, the country can also mean the countryside, as in a house in the country. Nation stresses the people and state stresses the government, so they are not always interchangeable. Home country means where you were born."
+ },
+ "cow": {
+  "mis": [
+   {
+    "w": "The cows eats grass in the field.",
+    "r": "The cows eat grass in the field.",
+    "why": "A plural subject needs a plural verb without s."
+   },
+   {
+    "w": "There are five cattles in the field.",
+    "r": "There are five cattle in the field.",
+    "why": "Cattle is a plural noun with no s."
+   }
+  ],
+  "u": "A cow is a large female farm animal kept for milk or meat, and it is countable: one cow, two cows. Its male is a bull, and its young is a calf. Cows are found in fields, and cattle is the collective plural for the group. The meat is beef. A cash cow is a business that produces steady profit. Calling a woman a cow is rude."
+ },
+ "craven": {
+  "mis": [
+   {
+    "w": "It was a cravenly act.",
+    "r": "It was a craven act.",
+    "why": "Craven is already an adjective; cravenly is the adverb and cannot modify a noun."
+   },
+   {
+    "w": "She made a very craven.",
+    "r": "She made a very craven decision.",
+    "why": "Craven is an adjective and needs a noun after it."
+   }
+  ],
+  "u": "Craven is a rare, literary adjective meaning extremely cowardly, especially in a shameful way. It is stronger than timid and usually criticises someone who lacks the courage to act, as in a craven surrender. Writers pair it with nouns such as coward, fear and retreat. It is not a common word in conversation, so use afraid or cowardly in everyday speech."
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "ui": {
+  "ti": "Pronunciación del portugués",
+  "pk": "Elige un sonido para practicar",
+  "ex": "Escucha ejemplos",
+  "pp": "Pares mínimos",
+  "dc": "Dictado",
+  "sy": "Dilo tú",
+  "qp": "¿Qué palabra oyes?",
+  "qd": "Escribe lo que oyes",
+  "qs": "Toca el micrófono y di la palabra",
+  "mic": "Toca para hablar",
+  "hd": "Entendí: “{h}”",
+  "rt": "No te entendí. Inténtalo otra vez.",
+  "sk": "Omitir",
+  "nm": "Aquí no hay micrófono. Practica con pares o dictado.",
+  "tp": "Consejo"
+ },
+ "tp": {
+  "vowels-nasal": {
+   "t": "Vocales nasales",
+   "x": "El portugués de Brasil tiene vocales nasales: el aire sale también por la nariz. Una vocal con tilde (ã, õ) o antes de m o n al final de sílaba es nasal: “lã”, “mãe”, “bom”, “bem”, “sim”, “um”. No añadas un sonido n o m claro detrás. La diferencia importa: “lá” (allí) y “lã” (lana) son palabras distintas."
+  },
+  "open-closed": {
+   "t": "E y O abiertas y cerradas",
+   "x": "El portugués tiene dos sonidos e y dos sonidos o. El acento agudo marca el abierto (é, ó) y el circunflejo marca el cerrado (ê, ô): “pó” (polvo) y “pô”, “avó” (abuela) y “avô” (abuelo). Abierta: boca bien abierta. Cerrada: boca más estrecha y tensa. El acento indica qué sonido usar."
+  },
+  "lh-nh": {
+   "t": "lh y nh",
+   "x": "lh es como la “gli” del italiano “figlio”, una sola “l” palatal: “filho”, “olho”, “alho”. nh es como la “ñ” del español: “banho”, “ninho”, “minha”. Cada una es un único sonido, no dos letras leídas por separado, así que “pena” (pluma) y “penha” (peña) son palabras distintas."
+  },
+  "r-rr": {
+   "t": "r y rr",
+   "x": "Una r simple entre vocales es un golpe rápido de la lengua, como la r de “caro” en español: “caro”, “coro”. A principio de palabra o cuando se escribe rr, es un sonido más fuerte desde el fondo de la boca, parecido a una “j” suave española: “rato”, “carro”, “terra”. “caro” (caro, costoso) y “carro” (coche) son palabras distintas."
+  },
+  "ti-di": {
+   "t": "t y d ante i",
+   "x": "En la mayor parte de Brasil, la t ante sonido i se pronuncia como la “ch” de “chico” y la d ante sonido i como una “y” fuerte, parecida a la “dy” de “ayuda” muy marcada: “tipo”, “tia”, “dia”, “cidade”, “tarde”. Ante otras vocales siguen siendo una t y una d claras: “tudo”, “dado”. La e final átona también cuenta como sonido i: “tarde”, “cidade”."
+  },
+  "final-l": {
+   "t": "l final",
+   "x": "En el portugués de Brasil, la l al final de sílaba suena como una “u” breve (una “w”), no como la l oscura del inglés: “Brasil”, “sol”, “final”, “papel”, “azul”. Piensa en “Brasiu”. No toques el paladar con la lengua: “mau” (malo) y “mal” (mal) suenan casi igual."
+  },
+  "stress": {
+   "t": "Acento tónico y tilde",
+   "x": "Las palabras terminadas en a, e, o, as, es, os, am, em o ens llevan el acento en la penúltima sílaba; la mayoría de las demás, en la última. Una tilde rompe la regla y señala la vocal tónica: “público” (público) y “publico” (yo publico), “sabia” (sabía) y “sábia” (sabia), “para” (para) y “pará” (el estado de Pará). El acento puede cambiar el significado."
+  },
+  "s-z-sound": {
+   "t": "s, ss, ç, z, x",
+   "x": "s entre vocales suena como z: “casa”, “asa”. La doble ss y la ç suenan como s: “assa”, “caça”. Así, “casa” (casa) y “caça” (caza) son distintas. A principio de palabra s es /s/, y la x puede sonar como z en “exame”. La ortografía indica qué sonido usar."
+  }
+ }
+}

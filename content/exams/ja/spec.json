@@ -1,0 +1,108 @@
+{
+ "_note": "Cấu trúc JLPT N5–N1 (文字・語彙 / 文法 / 読解 / 聴解; N5–N4 gộp 言語知識 + 読解). Chỉ mô tả định dạng, KHÔNG phải đề thật; không liên kết Japan Foundation / JEES. Mọi số thời lượng/số câu/ngưỡng đạt CHƯA đối chiếu nguồn chính thức = null, cấm đoán số: UI chỉ báo phần trăm.",
+ "label": {
+  "vi": "Luyện theo định dạng JLPT",
+  "en": "JLPT format practice"
+ },
+ "rule": null,
+ "jlpt": {
+  "N5": {
+   "src": "jlpt.jp (mô tả công khai)",
+   "blocks": [
+    "gengo",
+    "dokkai",
+    "choukai"
+   ],
+   "listen": {
+    "min": null,
+    "tareas": null
+   },
+   "read": {
+    "min": null,
+    "tareas": null
+   },
+   "items": null,
+   "pass": null,
+   "note": "Thời lượng, số câu, ngưỡng đạt chưa xác minh = null; chỉ báo phần trăm."
+  },
+  "N4": {
+   "src": "jlpt.jp (mô tả công khai)",
+   "blocks": [
+    "gengo",
+    "dokkai",
+    "choukai"
+   ],
+   "listen": {
+    "min": null,
+    "tareas": null
+   },
+   "read": {
+    "min": null,
+    "tareas": null
+   },
+   "items": null,
+   "pass": null,
+   "note": "Thời lượng, số câu, ngưỡng đạt chưa xác minh = null; chỉ báo phần trăm."
+  },
+  "N3": {
+   "src": "jlpt.jp (mô tả công khai)",
+   "blocks": [
+    "moji-goi",
+    "bunpou",
+    "dokkai",
+    "choukai"
+   ],
+   "listen": {
+    "min": null,
+    "tareas": null
+   },
+   "read": {
+    "min": null,
+    "tareas": null
+   },
+   "items": null,
+   "pass": null,
+   "note": "Thời lượng, số câu, ngưỡng đạt chưa xác minh = null; chỉ báo phần trăm."
+  },
+  "N2": {
+   "src": "jlpt.jp (mô tả công khai)",
+   "blocks": [
+    "moji-goi",
+    "bunpou",
+    "dokkai",
+    "choukai"
+   ],
+   "listen": {
+    "min": null,
+    "tareas": null
+   },
+   "read": {
+    "min": null,
+    "tareas": null
+   },
+   "items": null,
+   "pass": null,
+   "note": "Thời lượng, số câu, ngưỡng đạt chưa xác minh = null; chỉ báo phần trăm."
+  },
+  "N1": {
+   "src": "jlpt.jp (mô tả công khai)",
+   "blocks": [
+    "moji-goi",
+    "bunpou",
+    "dokkai",
+    "choukai"
+   ],
+   "listen": {
+    "min": null,
+    "tareas": null
+   },
+   "read": {
+    "min": null,
+    "tareas": null
+   },
+   "items": null,
+   "pass": null,
+   "note": "Thời lượng, số câu, ngưỡng đạt chưa xác minh = null; chỉ báo phần trăm."
+  }
+ }
+}
