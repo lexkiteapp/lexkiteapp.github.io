@@ -152,6 +152,13 @@ ok(pulled.pageCur.length === 2 && pulled.pagePrev.length === 2, 'kéo đủ page
 const prevCall = calls.filter(c => c.body.includes('"dimensions":["page"]')).pop();
 ok(prevCall && prevCall.body.includes('"startDate":"2026-08-29"'), 'kỳ trước đúng ngày');
 ok(calls.filter(c => c.url.includes('oauth2')).length === 1, 'chỉ xin token 1 lần');
+ok(pulled.daily.length === 2 && calls.some(c => c.body.includes('"dimensions":["date"]') && c.body.includes('"startDate":"2026-08-29"') && c.body.includes('"endDate":"2026-10-23"')), 'kéo chuỗi ngày đủ 56 ngày (kỳ trước + kỳ này)');
+{ const d = (k, c, i, p) => ({ keys: [k], clicks: c, impressions: i, position: p });
+  const w = G.weekly([d('2026-10-26', 1, 3000, 30), d('2026-10-30', 2, 1000, 10), d('2026-11-02', 3, 10, 2), d('2026-10-25', 0, 5, 40)]);
+  eq(w.map(x => [x.week, x.days, x.clicks, x.impressions]), [['2026-10-19', 1, 0, 5], ['2026-10-26', 2, 3, 4000], ['2026-11-02', 1, 3, 10]], 'gộp ngày → tuần thứ Hai UTC');
+  eq(w[1].position, 25, 'hạng TB tuần có trọng số hiển thị');
+  const md = G.markdown({ date: '2026-11-30', site: 'sc-domain:lexkite.com', range: { startDate: 'a', endDate: 'b' }, prevRange: { startDate: 'c', endDate: 'd' }, totals: { current: { clicks: 1, impressions: 2, ctr: 0.5, position: 1 }, previous: { clicks: 1, impressions: 2, ctr: 0.5, position: 1 } }, weekly: w, priority: [], gaps: [], striking: [], cannibal: [], declines: [], dictQueue: [] });
+  ok(/### Theo tuần/.test(md) && /\| 2026-10-26 \| 2 \| 3 \| 4000 \| 25 \|/.test(md), 'markdown có bảng theo tuần'); }
 
 // --- điểm ưu tiên theo nhóm CPM: cùng gain, truy vấn nước CPM cao xếp trên; VN không bị loại ---
 { const q = (k, c) => R([k, U('en', 'nope'), c], 200, 0, 40);
