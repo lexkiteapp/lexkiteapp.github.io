@@ -1012,4 +1012,6 @@ Khóa khung app cần ngay → để ở nhóm gốc hoặc en/xcore.js; scripts
 '{n} tình huống': '{n} scenarios',
 'Luyện nhanh (tình huống ngẫu nhiên)': 'Quick practice (random scenario)',
 'Bấm để lưu': 'Tap to save',
+'Gợi ý tiếp theo': 'Recommended next',
+'{n} dạng câu hỏi': '{n} question types',
 }); })(typeof self !== 'undefined' ? self : this);

@@ -32,7 +32,14 @@ const seed = new Set(readJSON(seedPath(TL)).words.map(w => w.word.toLowerCase())
 const prev = coreFiles(TL).flatMap(f => readJSON(f).words); // lô trước: chỉ để chống trùng, KHÔNG ghi lại
 const have = new Set([...seed, ...prev.map(w => w.word.toLowerCase())]);
 // dạng đã từng bị loại/đã quy về lemma có trong report các lô trước → không gửi lại (tiết kiệm hạn mức ai-pool)
-const tried = new Set(coreFiles(TL).flatMap(f => { const rf = f.replace(/\.json$/, '.report.json'); return fs.existsSync(rf) ? (readJSON(rf).tried || []) : []; }));
+// …trừ dạng chỉ rớt vì ai-pool không trả/không chấm hoặc trùng lemma trong cùng lượt (không phải lỗi nội dung) → lượt sau thử lại; lemma đã có vẫn bị lọc bởi `have`
+const reports = coreFiles(TL).map(f => f.replace(/\.json$/, '.report.json')).filter(rf => fs.existsSync(rf)).map(rf => readJSON(rf));
+const TRANSIENT = /không trả|không chấm|ai-pool hết|^trùng lemma$/;
+const keysOf = x => [x.form, x.word].filter(Boolean).map(v => String(v).toLowerCase()), rej = reports.flatMap(r => r.rejected || []);
+const isTransient = x => [].concat(x.why || []).every(w => TRANSIENT.test(w));
+const hard = new Set(rej.filter(x => !isTransient(x)).flatMap(keysOf)); // từng rớt vì nội dung ở bất kỳ lô nào → không thử lại
+const retry = new Set(rej.filter(isTransient).flatMap(keysOf).filter(k => !hard.has(k)));
+const tried = new Set(reports.flatMap(r => r.tried || []).filter(f => !retry.has(f)));
 const cand = fromList.filter(x => /^\p{L}+$/u.test(x.form || '') && (x.form.length > 1 || G.one.test(x.form)) && !have.has(x.form.toLowerCase()) && !tried.has(x.form.toLowerCase())).filter((x, i) => i % SN === SK);
 console.log(`ứng viên ${cand.length} (đã có ${have.size}) – nguồn ${SOURCE.name}`);
 if (DRY) { console.log(cand.slice(0, 40).map(x => x.rank + ':' + x.form).join(' ')); process.exit(cand.length ? 0 : 1); }
@@ -44,11 +51,11 @@ const lemmaQ = [], qSeen = new Set(); let ci = 0, skipped = { dup: 0, name: 0 };
 // bảng có strip (ko: tiểu từ dính sau danh từ) → bóc khi gốc cũng là dạng đứng riêng trong 50k dạng đầu (우리가 → 우리; 고양이 giữ nguyên vì 고양 không đứng riêng)
 const TOP = G.strip ? new Set(fromList.slice(0, 50000).map(x => x.form)) : null;
 const stripOf = (form, top = TOP) => { if (!G.strip) return form; const b = form.replace(G.strip, ''); return b && b !== form && top.has(b) ? b : form; };
-const lemmaOf = async form => { const f = stripOf(form); return G.lemma === false ? { lemmas: [f] } : lemmaFromEntries(f, G.kaikki ? await kaikki(G.kaikki, f) : []); }; // lemma:false = danh sách nguồn đã là mục từ (JLPT)
+const lemmaOf = async (form, x = {}) => { if (x.lemma) return { lemmas: [form] }; const f = stripOf(form); return G.lemma === false ? { lemmas: [f] } : lemmaFromEntries(f, G.kaikki ? await kaikki(G.kaikki, f) : []); }; // lemma:false (bảng) / x.lemma (ứng viên) = nguồn đã là mục từ (JLPT, danh sách từ cơ bản ko) – không bóc tiểu từ, không tra kaikki
 async function fillQ(min) { // kéo dạng theo thứ hạng tới khi hàng lemma mới đủ min (6 yêu cầu kaikki song song)
   while (lemmaQ.length < min && ci < cand.length) {
     const part = cand.slice(ci, ci + 6); ci += 6;
-    const res = await Promise.all(part.map(x => lemmaOf(x.form.toLowerCase())));
+    const res = await Promise.all(part.map(x => lemmaOf(x.form.toLowerCase(), x)));
     part.forEach((x, j) => {
       const L = res[j].lemmas.find(l => !seen.has(l) && !qSeen.has(l) && !tried.has(l)); // lemma đã thử ở lô trước (bị loại) → không gửi lại
       tried.add(x.form.toLowerCase());
