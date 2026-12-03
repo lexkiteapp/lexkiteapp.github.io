@@ -1,0 +1,576 @@
+{
+  "v": 1,
+  "tl": "ko",
+  "variant": "ko-KR",
+  "status": "reviewed",
+  "source": {
+    "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 ko_full",
+    "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/ko/ko_full.txt",
+    "license": "CC BY-SA 4.0 (dữ liệu) – chỉ dùng thứ hạng để chọn từ; ghi công trong spec"
+  },
+  "words": [
+    {
+      "word": "제작자",
+      "pos": "n",
+      "pron": "제작짜",
+      "romaja": "jejakja",
+      "topik": 3,
+      "hanja": "製作者",
+      "ipa": "tɕedʑak̚t͈ɕa",
+      "gl": {
+        "vi": "nhà sản xuất",
+        "en": "producer, maker",
+        "es": "creador",
+        "pt": "criador",
+        "fr": "créateur",
+        "de": "Ersteller",
+        "id": "pencipta",
+        "th": "ผู้สร้าง",
+        "zh": "制作人",
+        "ja": "制作者",
+        "ko": "제작자",
+        "hi": "निर्माता",
+        "ar": "صانع",
+        "ru": "создатель",
+        "tr": "yaratıcı"
+      },
+      "ex": {
+        "ko": "그는 이 영화의 제작자예요.",
+        "en": "He is the producer of this movie."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "spot": true
+      },
+      "rank": 16277,
+      "exForm": "제작자예요"
+    },
+    {
+      "word": "야생동물",
+      "pos": "n",
+      "pron": "야생동물",
+      "romaja": "yasaengdongmul",
+      "topik": 3,
+      "hanja": "野生動物",
+      "ipa": "jasɛŋdoŋmul",
+      "gl": {
+        "en": "wild animal",
+        "es": "animal salvaje",
+        "pt": "animal selvagem",
+        "fr": "animal sauvage",
+        "de": "wildes Tier",
+        "vi": "động vật hoang dã",
+        "id": "hewan liar",
+        "th": "สัตว์ป่า",
+        "zh": "野生动物",
+        "ja": "野生動物",
+        "ko": "야생동물",
+        "hi": "जंगली जानवर",
+        "ar": "حيوان بري",
+        "ru": "дикое животное",
+        "tr": "vahşi hayvan"
+      },
+      "ex": {
+        "ko": "야생동물은 보호가 필요해요.",
+        "en": "Wild animals need protection."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 23035
+    },
+    {
+      "word": "퇴학",
+      "pos": "n",
+      "pron": "퇴학",
+      "romaja": "toehak",
+      "topik": 3,
+      "hanja": "退學",
+      "ipa": "tʰwehak̚",
+      "gl": {
+        "vi": "đuổi học",
+        "en": "expulsion",
+        "es": "expulsión",
+        "pt": "expulsão",
+        "fr": "expulsion",
+        "de": "Ausschluss",
+        "id": "pengusiran",
+        "th": "ไล่ออก",
+        "zh": "退学",
+        "ja": "退学",
+        "ko": "퇴학",
+        "hi": "निष्कासन",
+        "ar": "طرد",
+        "ru": "исключение",
+        "tr": "okuldan atılma"
+      },
+      "ex": {
+        "ko": "그는 학교에서 퇴학을 당했어요.",
+        "en": "He was expelled from school."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          4,
+          5
+        ]
+      },
+      "rank": 26704,
+      "exForm": "퇴학을"
+    },
+    {
+      "word": "만화",
+      "pos": "n",
+      "pron": "만화",
+      "romaja": "manhwa",
+      "topik": 1,
+      "hanja": "漫畫",
+      "ipa": "manhwa",
+      "gl": {
+        "vi": "truyện tranh",
+        "en": "comic",
+        "es": "cómic",
+        "pt": "quadrinho",
+        "fr": "bande dessinée",
+        "de": "Comic",
+        "id": "komik",
+        "th": "การ์ตูน",
+        "zh": "漫画",
+        "ja": "漫画",
+        "ko": "만화",
+        "hi": "कॉमिक",
+        "ar": "كوميك",
+        "ru": "комикс",
+        "tr": "çizgi roman"
+      },
+      "ex": {
+        "ko": "재미있는 만화를 읽어요.",
+        "en": "I read an interesting comic."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 28931
+    },
+    {
+      "word": "복사",
+      "pos": "n",
+      "pron": "복싸",
+      "romaja": "boksa",
+      "topik": 2,
+      "hanja": "複寫",
+      "ipa": "pok̚s͈a",
+      "gl": {
+        "vi": "bản sao",
+        "en": "copy",
+        "es": "copia",
+        "pt": "cópia",
+        "fr": "copie",
+        "de": "Kopie",
+        "id": "salinan",
+        "th": "สำเนา",
+        "zh": "复制",
+        "ja": "コピー",
+        "ko": "복사",
+        "hi": "कॉपी",
+        "ar": "نسخة",
+        "ru": "копия",
+        "tr": "kopya"
+      },
+      "ex": {
+        "ko": "복사를 해 주세요.",
+        "en": "Please make a copy."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 31900
+    },
+    {
+      "word": "징그럽다",
+      "pos": "adj",
+      "pron": "징그럽따",
+      "romaja": "jinggeureopda",
+      "topik": 4,
+      "conj": "ㅂ",
+      "ipa": "tɕiŋɡɯɾʌp̚t͈a",
+      "gl": {
+        "vi": "ghê, rợn người",
+        "en": "creepy, gross",
+        "es": "asqueroso",
+        "pt": "nojento",
+        "fr": "dégoûtant",
+        "de": "ekelhaft",
+        "id": "menjijikkan",
+        "th": "น่าขยะแขยง",
+        "zh": "令人作呕",
+        "ja": "気持ち悪い",
+        "ko": "징그럽다",
+        "hi": "घिनौना",
+        "ar": "مقزز",
+        "ru": "отвратительный",
+        "tr": "iğrenç"
+      },
+      "ex": {
+        "ko": "벌레가 너무 징그러워요.",
+        "en": "The bugs are so creepy."
+      },
+      "exForm": "징그러워요",
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 31909
+    },
+    {
+      "word": "헌신",
+      "pos": "n",
+      "pron": "헌신",
+      "romaja": "heonsin",
+      "topik": 3,
+      "hanja": "獻身",
+      "ipa": "hʌnɕin",
+      "gl": {
+        "en": "dedication",
+        "es": "dedicación",
+        "pt": "dedicação",
+        "fr": "dévouement",
+        "de": "Hingabe",
+        "id": "pengabdian",
+        "th": "การอุทิศตน",
+        "zh": "奉献",
+        "ja": "献身",
+        "ko": "헌신",
+        "hi": "समर्पण",
+        "ar": "إخلاص",
+        "ru": "преданность",
+        "tr": "özveri",
+        "vi": "cống hiến"
+      },
+      "ex": {
+        "ko": "어머니의 헌신에 감사해요.",
+        "en": "I am grateful for my mother's dedication."
+      },
+      "exForm": "헌신에",
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 32068
+    },
+    {
+      "word": "홍수",
+      "pos": "n",
+      "pron": "홍수",
+      "romaja": "hongsu",
+      "topik": 2,
+      "hanja": "洪水",
+      "ipa": "hoŋsu",
+      "gl": {
+        "vi": "lũ lụt",
+        "en": "flood",
+        "es": "inundación",
+        "pt": "inundação",
+        "fr": "inondation",
+        "de": "Überschwemmung",
+        "id": "banjir",
+        "th": "น้ำท่วม",
+        "zh": "洪水",
+        "ja": "洪水",
+        "ko": "홍수",
+        "hi": "बाढ़",
+        "ar": "فيضان",
+        "ru": "наводнение",
+        "tr": "sel"
+      },
+      "ex": {
+        "ko": "홍수가 났어요.",
+        "en": "A flood occurred."
+      },
+      "rank": 32096,
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "word": "주사위",
+      "pos": "n",
+      "pron": "주사위",
+      "romaja": "jusawi",
+      "topik": 2,
+      "ipa": "tɕusaɥi",
+      "gl": {
+        "vi": "xúc xắc",
+        "en": "dice",
+        "es": "dado",
+        "pt": "dado",
+        "fr": "dé",
+        "de": "Würfel",
+        "id": "dadu",
+        "th": "ลูกเต๋า",
+        "zh": "骰子",
+        "ja": "サイコロ",
+        "ko": "주사위",
+        "hi": "पासा",
+        "ar": "نرد",
+        "ru": "кубик",
+        "tr": "zar"
+      },
+      "ex": {
+        "ko": "주사위를 굴렸어요.",
+        "en": "I rolled the dice."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 32173
+    },
+    {
+      "word": "분해",
+      "pos": "n",
+      "pron": "분해",
+      "romaja": "bunhae",
+      "topik": 2,
+      "hanja": "分解",
+      "ipa": "punhɛ",
+      "gl": {
+        "vi": "sự phân hủy; sự tháo rời",
+        "en": "decomposition",
+        "es": "descomposición",
+        "pt": "decomposição",
+        "fr": "décomposition",
+        "de": "Zerlegung",
+        "id": "dekomposisi",
+        "th": "การสลาย",
+        "zh": "分解",
+        "ja": "分解",
+        "ko": "분해",
+        "hi": "विघटन",
+        "ar": "تحليل",
+        "ru": "разложение",
+        "tr": "parçalanma"
+      },
+      "ex": {
+        "ko": "이 플라스틱은 자연에서 잘 분해되지 않아요.",
+        "en": "This plastic does not decompose well in nature."
+      },
+      "rank": 33016,
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "exForm": "분해되지"
+    },
+    {
+      "word": "대야",
+      "pos": "n",
+      "pron": "대야",
+      "romaja": "daeya",
+      "topik": 2,
+      "ipa": "tɛja",
+      "gl": {
+        "vi": "chậu",
+        "en": "basin, washbowl",
+        "es": "batea",
+        "pt": "bacia",
+        "fr": "bassin",
+        "de": "Becken",
+        "id": "bak",
+        "th": "อ่างใหญ่",
+        "zh": "大盆",
+        "ja": "大きな桶",
+        "ko": "대야",
+        "hi": "बड़ा बर्तन",
+        "ar": "حوض كبير",
+        "ru": "большой чан",
+        "tr": "büyük leğen"
+      },
+      "ex": {
+        "ko": "세탁물을 대야에 넣어요.",
+        "en": "I put the laundry into the basin."
+      },
+      "rank": 33033,
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "word": "인쇄",
+      "pos": "n",
+      "pron": "인쇄",
+      "romaja": "inswae",
+      "topik": 3,
+      "hanja": "印刷",
+      "ipa": "inswɛ",
+      "gl": {
+        "en": "printing",
+        "es": "impresión",
+        "pt": "impressão",
+        "fr": "impression",
+        "de": "Druck",
+        "vi": "in ấn",
+        "id": "pencetakan",
+        "th": "การพิมพ์",
+        "zh": "印刷",
+        "ja": "印刷",
+        "ko": "인쇄",
+        "hi": "प्रिंटिंग",
+        "ar": "طباعة",
+        "ru": "печать",
+        "tr": "baskı"
+      },
+      "ex": {
+        "ko": "책을 인쇄해 주세요.",
+        "en": "Please print the book."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 33392
+    },
+    {
+      "word": "라자냐",
+      "pos": "n",
+      "pron": "라자냐",
+      "romaja": "rajanya",
+      "topik": 3,
+      "ipa": "ɾadʑanja",
+      "gl": {
+        "en": "lasagna",
+        "es": "lasaña",
+        "pt": "lasanha",
+        "fr": "lasagne",
+        "de": "Lasagne",
+        "vi": "mì lasagna",
+        "id": "lasagna",
+        "th": "ลาซานญา",
+        "zh": "千层面",
+        "ja": "ラザニア",
+        "ko": "라자냐",
+        "hi": "लाज़ानिया",
+        "ar": "لازانيا",
+        "ru": "лазанья",
+        "tr": "lazanya"
+      },
+      "ex": {
+        "ko": "저는 라자냐를 좋아해요.",
+        "en": "I like lasagna."
+      },
+      "rank": 33329,
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "fixed": "openai/gpt-oss-120b"
+      }
+    }
+  ]
+}
