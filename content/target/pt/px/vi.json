@@ -1,0 +1,53 @@
+{
+ "ui": {
+  "ti": "Phát âm tiếng Bồ Đào Nha",
+  "pk": "Chọn một âm để luyện",
+  "ex": "Nghe ví dụ",
+  "pp": "Cặp từ tối thiểu",
+  "dc": "Nghe chép chính tả",
+  "sy": "Nói theo",
+  "qp": "Bạn nghe thấy từ nào?",
+  "qd": "Gõ lại những gì bạn nghe",
+  "qs": "Chạm micro và nói từ này",
+  "mic": "Chạm để nói",
+  "hd": "Mình nghe được: “{h}”",
+  "rt": "Chưa nghe rõ. Thử lại nhé.",
+  "sk": "Bỏ qua",
+  "nm": "Thiết bị này không có micro. Hãy luyện bằng cặp từ hoặc nghe chép.",
+  "tp": "Mẹo"
+ },
+ "tp": {
+  "vowels-nasal": {
+   "t": "Nguyên âm mũi",
+   "x": "Tiếng Bồ Đào Nha Brazil có nguyên âm mũi: hơi thoát ra cả qua mũi. Nguyên âm có dấu ngã (ã, õ) hoặc đứng trước m, n ở cuối âm tiết đều là âm mũi: “lã”, “mãe”, “bom”, “bem”, “sim”, “um”. Đừng thêm âm n hay m rõ ràng phía sau. Sự khác biệt rất quan trọng: “lá” (ở đó) và “lã” (len) là hai từ khác nhau."
+  },
+  "open-closed": {
+   "t": "E và O mở – đóng",
+   "x": "Tiếng Bồ Đào Nha có hai âm e và hai âm o. Dấu sắc đánh dấu âm mở (é, ó), dấu mũ đánh dấu âm đóng (ê, ô): “pó” (bụi) và “pô”, “avó” (bà) và “avô” (ông). Âm mở: miệng mở rộng. Âm đóng: miệng hẹp và căng hơn. Dấu cho bạn biết phải đọc âm nào."
+  },
+  "lh-nh": {
+   "t": "lh và nh",
+   "x": "lh là một âm đơn, gần giống “li” trong tiếng Việt đọc liền với nguyên âm sau, hơi giống “lia” nói nhanh: “filho”, “olho”, “alho”. nh giống “nh” trong tiếng Việt: “banho”, “ninho”, “minha”. Mỗi cặp chữ là một âm duy nhất, không đọc tách từng chữ, nên “pena” (lông vũ) và “penha” (tảng đá) là hai từ khác nhau."
+  },
+  "r-rr": {
+   "t": "r và rr",
+   "x": "Chữ r đơn giữa hai nguyên âm là một cái búng nhẹ đầu lưỡi, gần giống âm r trong “ra” khi nói nhanh: “caro”, “coro”. Ở đầu từ hoặc khi viết rr, đó là âm mạnh hơn phát ra từ sâu trong họng, gần giống âm h nhẹ: “rato”, “carro”, “terra”. “caro” (đắt) và “carro” (xe hơi) là hai từ khác nhau."
+  },
+  "ti-di": {
+   "t": "t và d trước i",
+   "x": "Ở phần lớn Brazil, t đứng trước âm i được đọc như “ch” trong “chi”, còn d đứng trước âm i đọc như “gi” trong “gì”: “tipo”, “tia”, “dia”, “cidade”, “tarde”. Trước các nguyên âm khác, chúng vẫn là t và d rõ ràng: “tudo”, “dado”. Chữ e không nhấn ở cuối từ cũng được tính là âm i: “tarde”, “cidade”."
+  },
+  "final-l": {
+   "t": "l cuối âm tiết",
+   "x": "Trong tiếng Bồ Đào Nha Brazil, l ở cuối âm tiết nghe như âm “u” ngắn (như “w”), không phải âm l có lưỡi chạm vòm miệng: “Brasil”, “sol”, “final”, “papel”, “azul”. Hãy nghĩ là “Brasiu”. Đừng chạm lưỡi vào vòm miệng: “mau” (xấu) và “mal” (tệ) nghe gần như giống nhau."
+  },
+  "stress": {
+   "t": "Trọng âm và dấu",
+   "x": "Từ kết thúc bằng a, e, o, as, es, os, am, em hoặc ens được nhấn ở âm tiết áp chót; hầu hết các từ còn lại nhấn ở âm tiết cuối. Dấu phụ phá quy tắc này và chỉ ra nguyên âm được nhấn: “público” (công cộng) và “publico” (tôi đăng), “sabia” (đã biết) và “sábia” (thông thái), “para” (cho, để) và “pará” (bang Pará). Trọng âm có thể đổi nghĩa."
+  },
+  "s-z-sound": {
+   "t": "s, ss, ç, z, x",
+   "x": "s giữa hai nguyên âm đọc như z: “casa”, “asa”. ss đôi và ç đọc như s: “assa”, “caça”. Vì vậy “casa” (nhà) và “caça” (săn bắn) khác nhau. Ở đầu từ, s đọc là /s/, và x có thể đọc như z trong “exame”. Chính tả cho biết bạn cần đọc âm nào."
+  }
+ }
+}
