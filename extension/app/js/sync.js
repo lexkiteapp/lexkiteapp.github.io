@@ -297,6 +297,7 @@
     if (remote.settings && (remote.settingsAt || 0) > (await Store.get('settingsAt', 0))) { await Store.set('settings', remote.settings); await Store.set('settingsAt', remote.settingsAt); }
     await syncExtension();
     await App.load();
+    if (App.applyFreeze) await App.applyFreeze().catch(() => {}); // máy này mở với dữ liệu cũ → lúc khởi động chưa thấy hôm kia có học; gộp xong mới tự đóng băng được
     const after = stable([await Cards.all(), await Core.Stats.get(), await Game.get(), await Store.get('settings', {})]);
     if (after !== before && /^#\/(home|deck|library|stats|settings|path|welcome(\/.*)?)?(\?|$)/.test(location.hash || '#/')) { const y = scrollY; App.route(); requestAnimationFrame(() => scrollTo(0, y)); }
   }
