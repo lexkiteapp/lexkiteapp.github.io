@@ -9,7 +9,7 @@ import { noProd } from './lib/no-prod.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { serve } from '../quality/serve.mjs';
-import { HUBS, FIXED } from './lib/learn-samples.mjs';
+import { HUBS, FIXED, sampleLink } from './lib/learn-samples.mjs';
 
 const arg = (k, d) => { const i = process.argv.indexOf('--' + k); return i > 0 ? process.argv[i + 1] : d; };
 const ROOT = arg('root', 'dist'), OUT = path.resolve(arg('out', 'out/nav-sweep')), STEPS = +arg('steps', '40');
@@ -38,7 +38,7 @@ for (const r of cls.WITH_ARG) {
   let h = null;
   for (const hub of [r, ...(HUBS[r] || [])]) {
     await go(page0, '/' + hub);
-    h = await page0.evaluate(rr => { const a = [...document.querySelectorAll(`#view a[href^="#/${rr}/"]`)].find(x => !/\/mix\b/.test(x.getAttribute('href'))); return a ? a.getAttribute('href').slice(1) : null; }, r);
+    h = await page0.evaluate(sampleLink, r);
     if (h) break;
   }
   if (h) samples.push([r, h]);
