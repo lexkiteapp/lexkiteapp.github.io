@@ -9,6 +9,7 @@
   const TLX = {
     es: { px: App.esPx, G: 'ESX', data: 'espr', route: 'esp', key: 'lk.es.px', acc: a => t('Cẩn thận dấu (tilde): {a}', { a }) },
     fr: { px: App.frPx, G: 'FRX', data: 'frpx', route: 'frp', key: 'lk.fr.px', acc: a => t('Cẩn thận dấu (é, è, ç…): {a}', { a }) },
+    pt: { px: App.ptPx, G: 'PTX', data: 'ptpx', route: 'ptp', key: 'lk.pt.px', acc: a => t('Cẩn thận dấu (ã, ç, é…): {a}', { a }) }, // pt-BR (portuguese-course.md W3): gói web/packs/tl/pt/px*
   };
   let TL = 'es'; const C = () => TLX[TL], PX = () => C().px, KEY = () => C().key, ACC = () => (window.Target && Target.speechLang(TL)) || 'es-419';
   const ls = (k, v) => { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { /* riêng tư */ } return null; };
@@ -75,7 +76,7 @@
     play.hidden = false; play.onclick = () => speak(say); if (slow) { slow.hidden = false; slow.onclick = () => speak(say, 0.55); }
     if (it.k === 'pp') {
       S.list = rnd([it.a, it.b]); chk.onclick = check;
-      const paint = () => App.esQ.opts(S.list, S.pick, o => { S.pick = o; chk.disabled = false; paint(); }, () => S.checked); paint();
+      const paint = () => App.esQ.opts(S.list, S.pick, o => { S.pick = o; chk.disabled = false; paint(); }, () => S.checked, TL); paint();
     } else if (it.k === 'dc') {
       body.className = 'flex flex-col gap-3 mb-[1rem]'; body.innerHTML = ST.lsnIn(u('qd')); chk.onclick = check;
       const inp = $('#lsnIn'); inp.lang = TL; inp.oninput = () => { chk.disabled = !inp.value.trim(); }; inp.onkeydown = e => { if (e.key === 'Enter' && inp.value.trim()) check(); }; setTimeout(() => inp.focus(), 50);

@@ -568,6 +568,7 @@
 "Luyện thi B2 First – cụm động từ thường gặp":"B2 First – частые фразовые глаголы",
 "Luyện thi C1 Advanced – từ vựng nâng cao":"C1 Advanced – продвинутая лексика",
 "Luyện thêm kỹ năng":"Ещё практика",
+"Luyện tiếng Bồ Đào Nha":"Практика португальского",
 "Luyện tiếng Nhật":"Практика японского",
 "Luyện tiếng Pháp":"Практика французского",
 "Luyện tiếng Tây Ban Nha":"Практика испанского",

@@ -568,6 +568,7 @@
 "Luyện thi B2 First – cụm động từ thường gặp":"B2 First – phrasal verb yang sering muncul",
 "Luyện thi C1 Advanced – từ vựng nâng cao":"C1 Advanced – kosakata tingkat lanjut",
 "Luyện thêm kỹ năng":"Latihan keterampilan lain",
+"Luyện tiếng Bồ Đào Nha":"Latihan bahasa Portugis",
 "Luyện tiếng Nhật":"Latihan bahasa Jepang",
 "Luyện tiếng Pháp":"Latihan bahasa Prancis",
 "Luyện tiếng Tây Ban Nha":"Latihan bahasa Spanyol",

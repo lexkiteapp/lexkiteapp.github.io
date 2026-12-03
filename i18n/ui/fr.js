@@ -568,6 +568,7 @@
 "Luyện thi B2 First – cụm động từ thường gặp":"B2 First – verbes à particule courants",
 "Luyện thi C1 Advanced – từ vựng nâng cao":"C1 Advanced – vocabulaire avancé",
 "Luyện thêm kỹ năng":"Plus d'entraînement",
+"Luyện tiếng Bồ Đào Nha":"Pratique du portugais",
 "Luyện tiếng Nhật":"Pratique du japonais",
 "Luyện tiếng Pháp":"Pratique du français",
 "Luyện tiếng Tây Ban Nha":"Pratique de l'espagnol",

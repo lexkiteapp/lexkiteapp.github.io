@@ -570,6 +570,19 @@
    "lease": true
   },
   {
+   "id": "muse-intake",
+   "workflow": "muse-intake.yml",
+   "cron": [
+    "17 * * * *"
+   ],
+   "priority": "publishing",
+   "resources": [],
+   "minutes": 2,
+   "est": {},
+   "lease": false,
+   "_note": "03/12: clip Meta Muse chủ thả vào lexkite-shorts/inbox → QC ≥95 + chống trùng + nhãn AI → kho shorts (scripts/video/muse/intake.py); inbox rỗng dừng sau sparse clone"
+  },
+  {
    "id": "drive-tidy",
    "workflow": "drive-tidy.yml",
    "cron": [

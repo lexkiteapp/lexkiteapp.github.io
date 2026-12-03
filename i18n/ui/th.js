@@ -568,6 +568,7 @@
 "Luyện thi B2 First – cụm động từ thường gặp":"B2 First – ฟรเซลเวิร์บที่พบบ่อย",
 "Luyện thi C1 Advanced – từ vựng nâng cao":"C1 Advanced – คำศัพท์ขั้นสูง",
 "Luyện thêm kỹ năng":"ฝึกทักษะเพิ่ม",
+"Luyện tiếng Bồ Đào Nha":"ฝึกภาษาโปรตุเกส",
 "Luyện tiếng Nhật":"ฝึกภาษาญี่ปุ่น",
 "Luyện tiếng Pháp":"ฝึกภาษาฝรั่งเศส",
 "Luyện tiếng Tây Ban Nha":"ฝึกภาษาสเปน",
