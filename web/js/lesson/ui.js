@@ -366,7 +366,7 @@
     setTimeout(shown, 4000); // dự phòng mạng chậm
     const chat = $('#lsnChat'); L.tl = { ama: chat.children[0], carlos: chat.children[1] }; L.tl.ama.remove(); L.tl.carlos.remove(); // 2 bong bóng mẫu = khuôn cho câu thoại mới
     const og = $('#lsnBody'); L.tplq = { on: og.children[0], off: og.children[1] }; og.textContent = ''; L.qblk = view.querySelector('.lsn-qblk'); L.qfootEl = view.querySelector('.lsn-qfoot'); L.qblk.style.display = og.style.display = 'none'; // khuôn thẻ đáp án (đã chọn / chưa) lấy từ mẫu; khối câu hỏi chỉ hiện ở bước kiểm
-    chat.querySelectorAll('.lsn-ln button').forEach((b, i) => { b.onclick = () => say(L.log[i].sent, false, L.log[i].who); });
+    chat.querySelectorAll('.lsn-ln button').forEach((b, i) => { const ln = L.log[i]; if (ln) b.onclick = () => say(ln.sent, false, ln.who); }); // giữ câu lúc gắn: bấm sau khi L.log đổi/L = null từng ném 'n.log[h].sent' undefined
     const grab = who => { const got = [], ce = document.createElement; document.createElement = function (tg) { const e = ce.apply(this, arguments); if (String(tg).toLowerCase() === 'video') got.push(e); return e; }; try { return [LessonTeacher.mount($(who === 'ama' ? '#lsnTch' : '#lsnTch2'), who), got]; } finally { document.createElement = ce; } };
     try { L.vids = {}; const [ama, va] = window.LessonTeacher ? grab('ama') : [null, []]; L.teacher = ama; if (ama) { const [car, vc] = grab('carlos'); L.teachers = { ama, carlos: car }; L.vids = { ama: va, carlos: vc }; } else L.teachers = null; } catch (e) { L.teacher = null; L.teachers = null; }
   }
