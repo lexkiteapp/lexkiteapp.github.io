@@ -11,6 +11,7 @@ const MACHINES = { 'webkit-desktop': [webkit, devices['Desktop Safari']], 'iphon
 const want = (process.argv[3] || Object.keys(MACHINES).join(',')).split(',');
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.webp': 'image/webp', '.woff2': 'font/woff2' };
 const srv = http.createServer((q, r) => {
+  if (q.url.startsWith('/api/')) { r.writeHead(204); return r.end(); } // máy di động gửi /api/hit (CTA cài app) – bản tĩnh không có Functions
   let f = path.join(ROOT, decodeURIComponent(q.url.split('?')[0])); if (f.endsWith('/')) f += 'index.html';
   if (!f.startsWith(ROOT) || !fs.existsSync(f)) { r.writeHead(404); return r.end(); }
   r.writeHead(200, { 'Content-Type': TYPES[path.extname(f)] || 'application/octet-stream' }); fs.createReadStream(f).pipe(r);

@@ -1,16 +1,19 @@
 // 🎧 "Nghe bài viết" (blog): phần dùng chung cho CI dựng tiếng (render.mjs), build-blog.mjs (nút + loader) và test.
-// Thử nghiệm (3/12): 3 bài tiếng Anh, Kokoro-82M (Apache-2.0) MỘT giọng cho cả bài. Đặc tả + bàn giao: docs/specs/blog-listen.md.
+// 3/12: MỌI bài tiếng Anh đã đăng (plan.mjs), Kokoro-82M (Apache-2.0) MỘT giọng cho cả bài. Đặc tả + bàn giao: docs/specs/blog-listen.md.
 // Âm thanh: GitHub Release "listen-<lang>" (0 byte trong bundle site). Mốc thời gian câu: content/blog/listen/<lang>/<slug>.json
 // (nhỏ, trong repo) → build chép thành /<lang>/blog/<slug>/listen.json, chỉ tải khi bấm nút. jsDelivr không dùng được:
 // repo chính 1,6 GB > giới hạn gói 50 MB của jsDelivr ("Package size exceeded the configured limit of 50 MB").
 import crypto from 'node:crypto'; import fs from 'node:fs';
 
 export const REPO = 'lexkiteapp/lexkiteapp.github.io';
-export const PILOT = { en: ['active-recall-for-vocabulary', 'articles-a-an-the-rules', 'airport-english-phrases-immigration-check-in-delays'] };
+export const PILOT = { en: ['active-recall-for-vocabulary', 'articles-a-an-the-rules'] }; // bài mẫu cho e2e (đã đăng)
 export const VOICE = { en: 'af_heart' }; // giọng Kokoro chính của app (scripts/word-audio/lib.mjs VOICES) – một giọng cho cả bài
 export const RENDER_VER = 'r1'; // đổi cách dựng (khoảng lặng, mã hoá…) → tăng để dựng lại mọi bài
-export const release = lang => `listen-${lang}`;
-export const audioUrl = (lang, slug) => `https://github.com/${REPO}/releases/download/${release(lang)}/${slug}.m4a`;
+// GitHub giới hạn 1000 tệp/Release → đầy ~900 thì mở listen-<lang>-2, -3…; tên Release nằm trong JSON src (trình phát không cần biết)
+export const RELEASE_CAP = 900;
+export const release = (lang, n = 1) => `listen-${lang}${n > 1 ? `-${n}` : ''}`;
+export const releaseOfSrc = src => String(src || '').match(/\/releases\/download\/(listen-[a-z]{2}(?:-\d+)?)\//)?.[1] || null;
+export const audioUrl = (lang, slug, rel = release(lang)) => `https://github.com/${REPO}/releases/download/${rel}/${slug}.m4a`;
 export const jsonPath = (lang, slug) => `content/blog/listen/${lang}/${slug}.json`;
 
 // Khối được đọc: con TRỰC TIẾP của <article class="post"> (khối markdown đã dựng) – trình phát và CI dùng CÙNG bộ chọn này

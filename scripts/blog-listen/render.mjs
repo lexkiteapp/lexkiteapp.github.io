@@ -1,14 +1,19 @@
 // 🎧 Dựng tiếng "Nghe bài viết" trên CI (blog-listen.yml) – KHÔNG chạy trên máy cá nhân (mô hình nặng).
-//   NODE_PATH=<thư mục có kokoro-js> BLOG_OUT=dist node scripts/blog-listen/render.mjs [lang] [slug,slug…] --out .listen-out
+//   NODE_PATH=<thư mục có kokoro-js> BLOG_OUT=dist node scripts/blog-listen/render.mjs [lang] [slug,slug…] --out .listen-out [--release listen-en]
+// --release: tải tệp lên Release NGAY sau mỗi bài, chỉ khi tải được mới ghi JSON (job bị cắt giữa chừng không mất bài đã xong).
+// LISTEN_BUDGET_MIN: quá số phút này thì không bắt đầu bài mới (lượt sau làm tiếp nhờ băm).
 // Mỗi bài: đọc trang ĐÃ BUILD (cùng bộ chọn khối với trình phát – lib.mjs SEL), Kokoro đọc từng câu (cùng một giọng), gọt lặng đầu/cuối,
 // fade 8 ms vào / 12 ms ra, nghỉ 0,22 s giữa câu và 0,45 s giữa khối → MỘT tệp liền mạch, chuẩn hoá −16 LUFS một lượt, AAC 32 kbps .m4a.
 // Mốc thời gian đo chính xác lúc ghép (không ước lượng). Băm nội dung trùng JSON cũ → bỏ qua (chỉ dựng lại bài đổi chữ).
 import fs from 'node:fs'; import path from 'node:path'; import { execFileSync } from 'node:child_process'; import { createRequire } from 'node:module';
 import { JSDOM } from 'jsdom';
-import { PILOT, VOICE, SEL, norm, key, sentences, textHash, audioUrl, jsonPath } from './lib.mjs';
+import { PILOT, VOICE, SEL, norm, key, sentences, textHash, audioUrl, jsonPath, release, releaseOfSrc } from './lib.mjs';
 import { loadKokoro, SR } from '../word-audio/kokoro.mjs'; import { isMain } from '../lib/is-main.mjs';
 
-const args = process.argv.slice(2), oi = args.indexOf('--out'), OUTA = oi >= 0 ? args.splice(oi, 2)[1] : '.listen-out';
+const args = process.argv.slice(2);
+const opt = (name, d) => { const i = args.indexOf(name); return i >= 0 ? args.splice(i, 2)[1] : d; };
+const OUTA = opt('--out', '.listen-out'), REL = opt('--release', ''), BUDGET_MIN = +(process.env.LISTEN_BUDGET_MIN || 0);
+const CPS = [7, 25]; // ký tự/giây hợp lý của bản đọc; ngoài khoảng = nuốt chữ / lặp / lặng dài → không phát hành
 const LANG = args[0] || 'en', SLUGS = (args[1] || PILOT[LANG].join(',')).split(',').filter(Boolean), DIST = process.env.BLOG_OUT || 'dist';
 const SENT_GAP = 0.22, BLOCK_GAP = 0.45, FADE_IN = 0.008, FADE_OUT = 0.012, THR_DB = -45;
 const BACKOFF = [2, 5, 15]; // giây – lỗi sinh tiếng tạm thời (bộ nhớ ONNX…) thử lại, hết lượt thì bài đó lỗi, bài khác vẫn làm
@@ -39,11 +44,20 @@ async function say(k, text, voice) {
 }
 const aacEnc = () => { try { return /libfdk_aac/.test(execFileSync('ffmpeg', ['-hide_banner', '-encoders'], { encoding: 'utf8' })) ? ['-c:a', 'libfdk_aac', '-profile:a', 'aac_he'] : ['-c:a', 'aac']; } catch (e) { return ['-c:a', 'aac']; } };
 
+async function upload(file, rel) {
+  for (let i = 1; ; i++) {
+    try { execFileSync('gh', ['release', 'upload', rel, file, '--clobber'], { stdio: 'inherit' }); return; }
+    catch (e) { if (i >= 4) throw new Error(`tải lên Release ${rel} lỗi: ${e.message}`); await sleep(i * 15); }
+  }
+}
+
 async function main() {
   const require = createRequire(process.env.NODE_PATH ? process.env.NODE_PATH.split(':')[0] + '/' : import.meta.url);
   fs.mkdirSync(OUTA, { recursive: true });
   let k = null; const done = [], failed = [], enc = aacEnc();
+  const start = Date.now();
   for (const slug of SLUGS) {
+    if (BUDGET_MIN && Date.now() - start > BUDGET_MIN * 6e4) { console.log(`hết ${BUDGET_MIN} phút – phần còn lại để lượt sau`); break; }
     const page = path.join(DIST, LANG, 'blog', slug, 'index.html');
     if (!fs.existsSync(page)) { failed.push(`${slug}: chưa build (${page})`); continue; }
     const blocks = blocksOfHtml(fs.readFileSync(page, 'utf8')), h = textHash(LANG, blocks.map(b => b.text)), jf = jsonPath(LANG, slug);
@@ -71,9 +85,14 @@ async function main() {
       execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', wav, '-af', 'loudnorm=I=-16:TP=-1.5:LRA=11', '-ar', '24000', '-ac', '1', ...enc, '-b:a', '32k', '-movflags', '+faststart', m4a]);
       fs.rmSync(wav);
       const dur = +execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'default=nw=1:nk=1', m4a], { encoding: 'utf8' }).trim();
-      const doc = { v: 1, h, lang: LANG, voice: `kokoro:${VOICE[LANG]}`, codec: enc.includes('aac_he') ? 'he-aac' : 'aac-lc', dur: Math.round(dur * 100) / 100, src: audioUrl(LANG, slug), b: meta };
+      const cps = blocks.reduce((s, b) => s + b.text.length, 0) / dur;
+      if (!(cps >= CPS[0] && cps <= CPS[1])) throw new Error(`nhịp đọc bất thường ${cps.toFixed(1)} ký tự/s (cần ${CPS.join('–')})`);
+      const rel = releaseOfSrc(old.src) || REL || release(LANG);
+      if (REL) { await upload(m4a, rel); }
+      const doc = { v: 1, h, lang: LANG, voice: `kokoro:${VOICE[LANG]}`, codec: enc.includes('aac_he') ? 'he-aac' : 'aac-lc', dur: Math.round(dur * 100) / 100, src: audioUrl(LANG, slug, rel), b: meta };
       fs.mkdirSync(path.dirname(jf), { recursive: true }); fs.writeFileSync(jf, JSON.stringify(doc) + '\n');
       done.push(`${slug} ${Math.round(dur)} s, ${blocks.length} khối, ${(fs.statSync(m4a).size / 1024).toFixed(0)} KB, dựng ${Math.round((Date.now() - t0) / 1000)} s`);
+      if (REL) fs.rmSync(m4a);
       console.log('✓', done.at(-1));
     } catch (e) { failed.push(`${slug}: ${e.message}`); console.error('✗', failed.at(-1)); }
   }

@@ -1,16 +1,17 @@
-# 🎧 Nghe bài viết (blog) – thử nghiệm
+# 🎧 Nghe bài viết (blog)
 
 > TL;DR: nút "Listen · ~N min" trên bài blog phát MỘT tệp .m4a liền mạch (Kokoro-82M, Apache-2.0, một giọng/bài) dựng trên CI,
 > lưu ở GitHub Release `listen-<lang>` (0 byte trong site), mốc câu nhỏ đi cùng trang và chỉ tải khi bấm. Thử nghiệm 3/12/2026: 3 bài tiếng Anh.
 > Mã: `scripts/blog-listen/` · `web/js/blog-listen.js` · `.github/workflows/blog-listen.yml` · test `scripts/test/blog-listen*.mjs`.
 
 ## Luồng
-1. `blog-listen.yml` (push main đổi `scripts/blog-listen/**` hoặc chạy tay) → build blog → `render.mjs`: đọc trang ĐÃ build theo bộ chọn `SEL`
-   (con trực tiếp của `article.post`: h1–h3, p, blockquote, li) → Kokoro `af_heart` từng câu (câu ≤ 280 ký tự) → gọt lặng (−45 dB), fade 8/12 ms,
-   nghỉ 0,22 s giữa câu, 0,45 s giữa khối → một WAV → `loudnorm` −16 LUFS một lượt → AAC 32 kbps mono 24 kHz, `+faststart`.
-   Kokoro lỗi → thử lại 2/5/15 s; một bài lỗi không chặn bài khác.
+1. `blog-listen.yml` (push main đổi `scripts/blog-listen/**` / `content/blog/en/*.md`, cron 6 giờ, chạy tay) → job `plan` (`plan.mjs`): bài đã đăng
+   chưa có tiếng hoặc đổi chữ → ≤8 shard, chừa ≥16 runner cho PR, tối đa 24 bài/shard; còn dư → tự gọi lượt kế.
+   Shard `render.mjs`: đọc trang ĐÃ build theo bộ chọn `SEL` (con trực tiếp của `article.post`: h1–h3, p, blockquote, li) → Kokoro `af_heart`
+   từng câu (câu ≤ 280 ký tự) → gọt lặng (−45 dB), fade 8/12 ms, nghỉ 0,22 s giữa câu, 0,45 s giữa khối → một WAV → `loudnorm` −16 LUFS một lượt
+   → AAC 32 kbps mono 24 kHz, `+faststart`. Nhịp ngoài 7–25 ký tự/s → loại bài đó. Kokoro lỗi → thử lại 2/5/15 s; một bài lỗi không chặn bài khác.
 2. Băm (`RENDER_VER` + giọng + chữ từng khối) trùng JSON cũ → bỏ qua. Đổi cách dựng → tăng `RENDER_VER`.
-3. Tệp → Release `listen-<lang>` (`gh release upload --clobber`, thử lại 4 lần). Mốc → `content/blog/listen/<lang>/<slug>.json` → main (`push-main.sh`).
+3. Tệp → Release `listen-<lang>` ngay sau mỗi bài (`--clobber`, thử lại 4 lần; ≥900 tệp → `listen-<lang>-2`…). Job `publish` gộp mốc → `content/blog/listen/<lang>/<slug>.json` → main (`push-main.sh`).
    JSON: `{v,h,lang,voice,codec,dur,src,b:[[khóa khối,[[a,b,t0,t1],…]],…]}` – a/b = vị trí ký tự trong chữ đã chuẩn hoá của khối, t = 1/100 s.
 4. `build-blog.mjs`: bài có JSON → nút + CSS + loader nhỏ, chép JSON thành `/<lang>/blog/<slug>/listen.json`. Bài không có → 0 byte.
 5. Bấm nút: loader tạo `<audio>` và `play()` NGAY trong cú chạm (iOS), rồi nạp `/js/blog-listen.js`: thanh tua, tốc độ (giữ cao độ),

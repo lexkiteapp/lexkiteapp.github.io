@@ -2,8 +2,9 @@
 // nút + loader chỉ ở bài có tiếng (0 byte bài khác), nhãn đủ 15 ngôn ngữ, CSP cho Release, trình phát không bao giờ dùng giọng máy mặc định.
 // e2e có tiếng thật (WebKit/iPhone/Pixel): scripts/test/blog-listen-e2e.mjs trong blog-listen.yml. Chạy: node scripts/test/blog-listen.mjs
 import fs from 'node:fs'; import vm from 'node:vm'; import assert from 'node:assert/strict';
-import { sentences, key, norm, textHash, listenOf, labels, I18N, SEL, PILOT, LISTEN_LOADER, audioUrl, jsonPath } from '../blog-listen/lib.mjs';
+import { sentences, key, norm, textHash, listenOf, labels, I18N, SEL, PILOT, LISTEN_LOADER, audioUrl, jsonPath, release, releaseOfSrc } from '../blog-listen/lib.mjs';
 import { blocksOfHtml, trimPcm } from '../blog-listen/render.mjs';
+import { pending, shardsFor, split, PER_SHARD } from '../blog-listen/plan.mjs';
 import { SR } from '../word-audio/kokoro.mjs';
 
 // chia câu: vị trí ký tự trên chữ đã chuẩn hoá, câu dài cắt ≤ 280
@@ -44,6 +45,16 @@ const bb = fs.readFileSync('scripts/build-blog.mjs', 'utf8');
 for (const s of ['listenOf(p)', "listen ? listen.button : ''", 'LISTEN_CSS', 'LISTEN_LOADER', "'listen.json'"]) assert.ok(bb.includes(s), `build-blog thiếu ${s}`);
 for (const s of PILOT.en) assert.ok(fs.existsSync(`content/blog/en/${s}.md`), `bài thử nghiệm không tồn tại: ${s}`);
 assert.equal(jsonPath('en', 'a'), 'content/blog/listen/en/a.json');
+
+// chia việc: chỉ bài đã đăng, bỏ bài chữ không đổi; ≤8 shard, chừa ≥16 runner; Release đầy → listen-en-2
+const posts = ['old', 'new', 'future', 'done'].map((slug, i) => ({ lang: 'en', slug, publishAt: ['2026-01-01', '2026-02-01', '2030-01-01', '2026-01-02'][i] }));
+const page = '<article class="post"><h1>Hi there</h1></article>';
+const read = f => (f.endsWith('.html') ? page : f === jsonPath('en', 'done') ? JSON.stringify({ h: textHash('en', ['Hi there']) }) : null);
+assert.deepEqual(pending('en', 'd', { now: Date.parse('2026-12-03'), posts, read }), ['new', 'old']);
+assert.equal(shardsFor(0, 0), 0); assert.equal(shardsFor(160, 0), 8); assert.equal(shardsFor(160, 20), 4); assert.equal(shardsFor(160, 40), 1); assert.equal(shardsFor(3, 0), 1);
+const all = Array.from({ length: 60 }, (_, i) => `s${i}`);
+assert.equal(split(all, 2).flatMap(x => x.slugs.split(',')).length, 2 * PER_SHARD);
+assert.equal(release('en', 2), 'listen-en-2'); assert.equal(releaseOfSrc(audioUrl('en', 'x', 'listen-en-2')), 'listen-en-2'); assert.equal(releaseOfSrc(undefined), null);
 
 // CSP: Release (302 → release-assets) được phép phát; mốc câu cùng gốc
 const csp = fs.readFileSync('web/_headers', 'utf8').match(/media-src[^;]*/)[0];
