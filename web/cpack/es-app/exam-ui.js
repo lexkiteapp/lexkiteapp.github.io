@@ -14,11 +14,15 @@
       note: a => t('Cẩn thận dấu (é, è, ç…): {a}', { a }), name: () => t('Luyện định dạng DELF/DALF'),
       score: (d, p, pct) => d.rl ? { n: Math.round(pct * d.rl.partMax / 100), b: '' } : null, // mỗi phần /25 (quy tắc chung DELF/DALF), ước lượng từ %
       groups: r => PARTS.map(p => r[p]), pass: (d, g) => { const r = d.rl; if (!r) return null; const n = g.map(x => x * r.partMax / 100); return n.reduce((a, b) => a + b, 0) >= r.passTotal && n.every(x => x >= r.partMin); } },
+    // ja (japanese-exam-w5.md): cấp N5–N1; chữ không cách từ → fold = NFKC + katakana→hiragana, bỏ dấu câu/khoảng trắng; viết/nói đếm KÝ TỰ, từ nối so chuỗi; ngưỡng đạt chưa xác minh → chỉ %
+    ja: { key: 'lk.ja.x', route: '#/practice/jax', G: 'JAX', lang: 'ja', acc: 'ja-JP', xp: () => App.jaX, XL: {}, LV: ['N5', 'N4', 'N3', 'N2', 'N1'], NEED: { N5: 2, N4: 3, N3: 4, N2: 5, N1: 6 },
+      fold: s => String(s).normalize('NFKC').replace(/[ァ-ヶ]/g, c => String.fromCharCode(c.charCodeAt(0) - 96)).toLowerCase(), rub: /[\s\p{P}\p{S}]+/gu, dict: /[\s\p{P}\p{S}]+/gu, chars: true,
+      note: () => '', name: () => t('Luyện theo định dạng JLPT'), score: () => null, groups: r => PARTS.map(p => r[p]), pass: () => null },
   };
   let C = TX.es, XP = null;
   const ls = (k, v) => { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { /* riêng tư */ } return null; };
   const X = () => (self[C.G] = self[C.G] || {});
-  const fold = s => String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+  const fold0 = s => String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(), fold = s => (C.fold || fold0)(s);
   const rnd = a => a.map(v => [Math.random(), v]).sort((p, q) => p[0] - q[0]).map(p => p[1]);
   const lang = () => { const l = window.I18N && I18N.learnLang ? I18N.learnLang() : 'en'; return XP.ui[l] ? l : 'en'; };
   const KEY = () => C.key, ACC = () => C.acc;
@@ -96,9 +100,9 @@
 
   // Viết / Nói: rubric trên máy (đếm từ, từ nối, ý khóa); không gửi gì đi. Nói: nhận dạng giọng (Web Speech / Whisper trên máy) điền vào ô văn bản, sửa được.
   function rubric(text, task, con, lv) {
-    const f = ' ' + fold(text).replace(/’/g, "'").replace(C.rub, ' ').replace(/\s+/g, ' ').trim() + ' ', words = f.trim() ? f.trim().split(' ').length : 0;
-    const cn = con.filter(c => f.includes(' ' + c + ' ')).length, hit = task.g.filter(g => new RegExp(g).test(f)).length;
-    const a = Math.min(1, words / task.min), b = Math.min(1, cn / NEED[lv]), c = hit / task.g.length;
+    const f = ' ' + fold(text).replace(/’/g, "'").replace(C.rub, ' ').replace(/\s+/g, ' ').trim() + ' ', words = C.chars ? f.replace(/\s/g, '').length : f.trim() ? f.trim().split(' ').length : 0;
+    const cn = con.filter(c => f.includes(C.chars ? fold(c) : ' ' + c + ' ')).length, hit = task.g.filter(g => new RegExp(g).test(f)).length;
+    const a = Math.min(1, words / task.min), b = Math.min(1, cn / (C.NEED || NEED)[lv]), c = hit / task.g.length;
     return { words, cn, hit, pct: Math.round(40 * a + 25 * b + 35 * c), a, b, c };
   }
   function freeform() {
@@ -124,7 +128,7 @@
     };
   }
 
-  const AV = () => LVS.filter(l => XP.lv[l] || C.XL[l]); // cấp đã có gói đề (fr: chỉ sau khi CI dựng nguồn Tatoeba và thêm dòng vào App.frX)
+  const AV = () => (C.LV || LVS).filter(l => XP.lv[l] || C.XL[l]); // cấp đã có gói đề (fr: chỉ sau khi CI dựng nguồn Tatoeba và thêm dòng vào App.frX)
   App.esexam = async function (lv, e, p, tl) { // #/practice/esx|frx[?lv=A1&e=1&p=rd|ls|wr|sp] (study.js MODES.esx / MODES.frx); không có lv → danh sách đề
     C = TX[tl] || TX.es; XP = C.xp(); const tok = App.routeToken(), av = AV();
     view.innerHTML = `<div class="card" role="status">${esc(t('Đang tải…'))}</div>`;

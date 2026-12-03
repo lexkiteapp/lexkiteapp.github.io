@@ -3,11 +3,12 @@
  * Dữ liệu tĩnh tải lười: cpack/es/dr.js (câu hỏi) + cpack/es/gx-<ngôn ngữ>.js (giải thích). Dựng bởi scripts/target/drill-pack.mjs (spanish-course.md W2b).
  * Vào bằng URL (không cần cờ es_course); lối vào ở Luyện tập chỉ hiện khi cờ bật. */
 (function () {
-  const { $, esc } = UI, App = window.App, view = App.view, N = 10, LV = ['A1', 'A2', 'B1'], LET = 'ABCD';
+  const { $, esc } = UI, App = window.App, view = App.view, N = 10, LV0 = ['A1', 'A2', 'B1'], LET = 'ABCD';
   // Bảng theo ngôn ngữ đích: gx = gói giải thích theo ngôn ngữ người học (khai ở app.js – đường dẫn nguyên văn để build-cpack đặt tên băm), G = biến toàn cục gói, data = gói câu hỏi (bundle), acc = nhắc thiếu dấu
   const TLC = {
     es: { gx: App.esGx, G: 'ESX', data: 'espr', day: 'esday', get title() { return t('Luyện tiếng Tây Ban Nha'); }, acc: a => t('Cẩn thận dấu (tilde): {a}', { a }) },
     fr: { G: 'FRX', data: 'frpr', day: 'frday', get title() { return t('Luyện tiếng Pháp'); }, acc: a => t('Cẩn thận dấu (é, è, ç…): {a}', { a }), gx: App.frGx },
+    ja: { G: 'JAX', data: 'japr', get title() { return t('Luyện tiếng Nhật'); }, acc: () => '', gx: App.jaGx, LV: ['A1', 'A2', 'B1', 'B2', 'C1'] }, // N5→N1 (điểm N2 = B2, N1 = C1); chỉ điền từ (không bài chia)
   };
   let TL = 'es'; const C = () => TLC[TL], GX = () => C().gx, KEY = () => 'lk.' + TL + '.lv';
   const ls = (k, v) => { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { /* riêng tư */ } return null; };
@@ -33,7 +34,7 @@
 
   App.espr = async function (arg, pid, tl) { // gọi từ #/practice/<tl>?lv=A1&p=<điểm ngữ pháp> (study.js MODES.es / MODES.fr)
     TL = TLC[tl] ? tl : 'es';
-    const lv = LV.includes(arg) ? arg : LV.includes(ls(KEY())) ? ls(KEY()) : 'A1';
+    const LV = C().LV || LV0, lv = LV.includes(arg) ? arg : LV.includes(ls(KEY())) ? ls(KEY()) : 'A1';
     ls(KEY(), lv); const tok = App.routeToken();
     view.innerHTML = UI.skelPage(t('Đang tải…')); // hiện ngay khi gói còn đang về (mạng chậm)
     try { await Promise.all([App.need('espr'), App.need(C().data), App.loadScript(GX()[lang()]), lang() === 'en' ? 0 : App.loadScript(GX().en)]); } catch (e) { if (App.routeStale(tok)) return; view.innerHTML = `<div class="card">${esc(t('Không tải được bài. Kiểm tra mạng rồi thử lại.'))}</div>`; return; }
@@ -126,7 +127,7 @@
     finish();
   }
   const finish = () => end({ tl: S.tl, n: S.items.length, ok: S.ok, first: S.first, best: S.best, chip: S.lv, rev: t('Cấp {l}', { l: nx() }), revHref: '#/practice/' + S.tl + '?lv=' + nx(), again: () => App.espr(S.lv, undefined, S.tl) });
-  const nx = () => LV[(LV.indexOf(S.lv) + 1) % LV.length];
+  const nx = () => { const LV = C().LV || LV0; return LV[(LV.indexOf(S.lv) + 1) % LV.length]; };
   // Màn kết Stitch (lesson-complete) dùng chung với cpack/es-app/pron-ui.js qua App.esEnd: o = { n, ok, first, best, chip, title, rev, revHref, again }
   async function end(o) {
     const ot = TLC[o.tl] ? o.tl : 'es', oc = TLC[ot]; // o.tl: phiên espr truyền; pron-ui/exam-ui es không truyền → es
