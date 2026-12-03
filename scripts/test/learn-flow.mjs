@@ -164,7 +164,7 @@ ok(h && /Band/.test(h.textContent) && (pl.lo === pl.hi || h.textContent.includes
 ok(h && cs(h).color !== cs($('.pl-how')).color, 'tiêu đề dùng màu chữ chính (không xám như chữ phụ)');
 ok($$('.pl-skill').length === 2 && $$('.pl-skill .ring b').every(b => /^\d\.\d$/.test(b.textContent)), 'vòng kỹ năng hiện band từng kỹ năng (nhất quán với band tổng)');
 const ctas = $$('.pl-cta .btn');
-ok(ctas.length === 3 && ctas[0].classList.contains('primary') && /home/.test(ctas[0].getAttribute('href')) && !ctas[1].classList.contains('primary') && /path/.test(ctas[1].getAttribute('href')) && !ctas[2].classList.contains('primary') && /outcome/.test(ctas[2].getAttribute('href')), 'CTA: “Xem kế hoạch hôm nay” chính, “Lộ trình” và “Đo nói + viết” (#/outcome) phụ');
+ok(ctas.length === 4 && ctas[0].classList.contains('primary') && ctas[0].getAttribute('href') === '#/day/go' && !ctas[1].classList.contains('primary') && /home/.test(ctas[1].getAttribute('href')) && !ctas[2].classList.contains('primary') && /path/.test(ctas[2].getAttribute('href')) && !ctas[3].classList.contains('primary') && /outcome/.test(ctas[3].getAttribute('href')), 'CTA: “Bắt đầu học” (vào thẳng bài 1) chính; “Xem kế hoạch hôm nay”, “Lộ trình”, “Đo nói + viết” (#/outcome) phụ');
 
 // ===== 5) Kế hoạch & lộ trình đổi theo kết quả =====
 w.App.state.settings.placement = { ...pl, weak: 'grammar', gCefr: 'B2', stage: 's2' };
@@ -217,6 +217,15 @@ ok((await w.App.todayPlan()).some(x => x.href === '#/placement') && w.App.pathCu
   ok(rec['ngsl1.1~1'] && rec['ngsl1.1~1'].s.includes('match'), 'xong Ghép thẻ → ghi bước của Ngày 1');
   await go('#/practice/mcq?src=topic:ngsl1.1~1', 400);
   ok($('.day-bar') && /1\/6/.test($('.day-bar').textContent), 'thanh tiến độ buổi học trên trang bài tập: ' + (($('.day-bar') || {}).textContent || '').trim());
+  // #/day/go: vào THẲNG bước đầu chưa xong của Ngày hiện tại (sau thiết lập / bài đầu vào / "Bài tiếp theo"), không dừng ở trang tổng
+  w.localStorage.removeItem('vb.daySess');
+  await go('#/day/go', 300); for (let i = 0; i < 30 && !/^#\/practice\//.test(w.location.hash); i++) await tick(100);
+  ok(/^#\/practice\/learn\?src=topic%3Angsl1\.1~1$/.test(w.location.hash) && w.localStorage.getItem('vb.daySess') === 'ngsl1.1~1', '#/day/go → vào thẳng bước Học từ mới của Ngày 1 + giữ phiên: ' + w.location.hash);
+  // màn kết bước: luôn có nút chính "Bài tiếp theo" sang bài kế (path-reward.js)
+  { const v = w.App.view; v.innerHTML = '<div class="celebrate"></div>';
+    w.PathReward.show({ unit: { topic: { name: 'Ngày 1', emoji: '📅' } }, steps: [], next: { name: 'Ngày 2', emoji: '📅', href: '#/day/go' } });
+    const a = v.querySelector('.path-reward a.btn.primary');
+    ok(a && a.getAttribute('href') === '#/day/go' && /Bài tiếp theo|Next lesson/.test(a.textContent), 'màn kết: nút chính "Bài tiếp theo" → #/day/go: ' + (a && a.textContent)); }
   await go('#/path', 400);
   ok($$('.node[data-day]').length > 20 && $('.node.current[aria-current=step]') && /Ngày 1|Day 1/.test($('.path-cta').textContent), 'bản đồ: nút Ngày + Ngày hiện tại + CTA: ' + $$('.node[data-day]').length + ' ' + !!$('.node.current') + ' ' + (($('.path-cta') || {}).textContent || ''));
 }
@@ -343,8 +352,8 @@ ok((await w.App.todayPlan()).some(x => x.href === '#/placement') && w.App.pathCu
   for (let i = 0; i < 5 && !$('#go'); i++) { click($('#obNext')); await tick(100); }
   ok($('#go') && /Day 1|Ngày 1/.test($('#go').textContent) && $('.v2s-onb-ready') && /Công sở|Work/i.test($('.v2s-onb-ready').textContent), 'chọn gói Công sở + trình độ → màn tóm tắt + nút Bắt đầu Ngày 1');
   S.cards = realData.cards; S.game.xp = realData.xp;
-  click($('#go')); await tick(1500);
-  ok(S.settings.tracks.cur === 'work' && S.settings.tracks.lv.work.s === 'work2' && S.settings.exam === 'general' && /^#\/day/.test(w.location.hash), 'thiết lập xong → gói Công sở, chặng 2, vào Ngày 1 của gói: ' + w.location.hash);
+  click($('#go')); for (let i = 0; i < 30 && !/^#\/practice\//.test(w.location.hash); i++) await tick(100); await tick(300);
+  ok(S.settings.tracks.cur === 'work' && S.settings.tracks.lv.work.s === 'work2' && S.settings.exam === 'general' && /^#\/practice\/[a-z]+\?src=topic%3A/.test(w.location.hash), 'thiết lập xong → gói Công sở, chặng 2, vào THẲNG bài đầu của gói (không dừng ở trang Ngày): ' + w.location.hash);
   ok(!S.user && !w.document.querySelector('#view [data-acct], #view .gsi'), 'vào Ngày 1 KHÔNG cần tài khoản, không có nút đăng nhập trên trang bài học');
 }
 
