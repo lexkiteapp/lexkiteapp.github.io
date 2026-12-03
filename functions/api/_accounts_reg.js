@@ -249,6 +249,20 @@ export const ROWS = [
   "note": "Tạo 3/11/2026. Xoay vòng: tạo token mới cùng scope → cập nhật secret → xóa token cũ."
  },
  {
+  "id": "gh-offsite",
+  "service": "Sao lưu ngoài GitHub: gương GitLab private + dataset Hugging Face private",
+  "account": "GitLab (owner) · Hugging Face (owner)",
+  "store": "github",
+  "names": [
+   "GITLAB_TOKEN",
+   "HF_TOKEN"
+  ],
+  "scope": "GITLAB_TOKEN: personal access token write_repository + read_user (code-mirror.yml đẩy main mỗi lần đổi) · HF_TOKEN: fine-grained, ghi repo của chủ (offsite-sync.yml, backup-health.yml). docs/BACKUP.md §3",
+  "manage": "https://gitlab.com/-/user_settings/personal_access_tokens · https://huggingface.co/settings/tokens",
+  "expires": "",
+  "note": "Thiếu secret → bước tự bỏ qua; quá hạn ân hạn 17/12 → backup-health đỏ. Xoay vòng: tạo token mới cùng quyền → cập nhật secret → thu hồi token cũ."
+ },
+ {
   "id": "gh-deploy-keys",
   "service": "Khóa deploy kho media (CI)",
   "account": "GitHub · lexkiteapp",

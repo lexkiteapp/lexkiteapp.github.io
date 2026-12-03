@@ -274,5 +274,15 @@ ok(S.provider.mode === 'grabcast' && S.meta.configured && S.meta.tokens.some(t =
   ok(/FB\/IG route/.test(te) && /GrabCast overloaded/.test(te) && /Approve \(Meta\)/.test(te) && !/[ăđơư]|[ạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹ]/i.test(te), 'tiếng Anh: khối Meta không sót tiếng Việt');
 }
 
+// 03/12 (TikTok 0 bài từ 02/12, log "lượt GrabCast 0 · đường FB/IG meta (manual)"): chế độ tay 'meta' chỉ đưa FB/IG sang Graph API – GrabCast VẪN lo TikTok/YouTube GC trong cùng lượt
+{
+  await A.autoOpFor('POST', 'lk/auto/provider')({ db: DB, b: { mode: 'meta' } }); await A.autoOpFor('POST', 'lk/auto/reset')({ db: DB }); GC.down = false; GC.err = 0; GC.dead = false;
+  ext.run('gc-tiktok-4', 'tiktok', '4', 'Lexkite TT', 'ok', now);
+  const T0 = now + 30 * H; due(CE, 'gc-tiktok-4', T0 + H);
+  gcCalls = []; MG.calls = []; const rr = await RUN(ENV, { now: T0, sleep });
+  ok(rr.provider.cur === 'meta' && gcCalls.length > 0 && rr.calls > 0, `chế độ tay meta: lượt GrabCast vẫn chạy cho nền tảng ngoài FB/IG (${gcCalls.length} lời gọi, ${JSON.stringify(rr.provider)})`);
+  ok(ds(CE, 'gc-tiktok-4').state !== 'planned' || rr.skipped.some(x => x.clip === CE), `bài TikTok đến hạn được xử lý bởi GrabCast (state ${ds(CE, 'gc-tiktok-4').state})`);
+}
+
 console.log(fails ? `✗ social-meta: ${fails}/${n} lỗi` : `✓ social-meta: ${n} kiểm tra đạt (failover, chống trùng, IG container, token, hồi phục, chỉ mục D1, UI)`);
 process.exit(fails ? 1 : 0);

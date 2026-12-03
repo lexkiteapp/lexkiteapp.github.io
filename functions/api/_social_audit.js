@@ -100,3 +100,28 @@ export async function healChanCfg(db, apply = false) {
   }
   return out;
 }
+
+/** 03/12 (YPP: không reup YouTube): clip có mặt ở ≥ 2 kênh YouTube (dist_social youtube · yt_plan · yt_queue; gc-youtube-* và UC… cùng tên là CÙNG kênh thật nên bản thứ hai nào cũng là reup)
+ *  → giữ MỘT bản theo hạng: đã tải lên YouTube (yt_queue có video_id) > đã gửi/đăng GrabCast > hàng tải queued > kế hoạch yt_plan > bài planned sớm nhất. Bản còn lại ở TƯƠNG LAI (> now + 15 phút):
+ *  dist_social 'planned' → 'skipped' (err reup-yt), yt_plan nguồn 'auto' → xoá. Bản đã gửi/tải chỉ ĐẾM (cần API nền tảng để gỡ). apply=false → chỉ đếm. Trả { apply, clips, cancelled_social, removed_plan, kept_live, ids }. */
+export async function dedupeYt(db, now = Date.now(), apply = false) {
+  const all = async (sql, ...p) => { try { return ((await db.prepare(sql).bind(...p).all()) || {}).results || []; } catch (e) { return []; } }, run = (sql, ...p) => db.prepare(sql).bind(...p).run();
+  const by = new Map(), add = (clip, o) => (by.get(clip) || by.set(clip, []).get(clip)).push(o), lo = now + 15 * 60e3;
+  for (const r of await all("SELECT clip, channel_id, slot_ms, state, source FROM dist_social WHERE platform = 'youtube' AND state IN ('planned', 'pushed', 'published')")) add(r.clip, { src: 'social', ch: r.channel_id, ms: +r.slot_ms || 0, rank: r.state === 'planned' ? 4 : 1, movable: r.state === 'planned' && +r.slot_ms > lo });
+  for (const r of await all('SELECT clip, channel_id, slot_ms, source FROM yt_plan WHERE channel_id IS NOT NULL')) add(r.clip, { src: 'plan', ch: r.channel_id, ms: +r.slot_ms || 0, rank: 3, movable: r.source === 'auto' && +r.slot_ms > lo });
+  for (const r of await all("SELECT clip, channel_id, status, video_id, publish_at FROM yt_queue WHERE channel_id IS NOT NULL AND (video_id IS NOT NULL OR status IN ('queued', 'uploading', 'done'))")) add(r.clip, { src: 'queue', ch: r.channel_id, ms: Date.parse(r.publish_at || '') || 0, rank: r.video_id || r.status !== 'queued' ? 0 : 2, movable: false });
+  const out = { apply: !!apply, clips: 0, cancelled_social: 0, removed_plan: 0, kept_live: 0, ids: [] };
+  for (const [clip, xs] of by) {
+    // yt_plan + yt_queue cùng kênh của CÙNG clip là một bài (kế hoạch → hàng tải), không phải reup
+    const chans = new Set(xs.map(x => x.ch)); if (chans.size < 2) continue;
+    xs.sort((a, b) => a.rank - b.rank || a.ms - b.ms); const keep = xs[0].ch; out.clips++; out.ids.push(clip);
+    for (const x of xs) {
+      if (x.ch === keep) continue;
+      if (!x.movable) { out.kept_live++; continue; }
+      if (x.src === 'social') { out.cancelled_social++; if (apply) await run("UPDATE dist_social SET state = 'skipped', err = 'reup-yt', updated = ? WHERE clip = ? AND channel_id = ? AND state = 'planned'", now, clip, x.ch); }
+      else { out.removed_plan++; if (apply) await run("DELETE FROM yt_plan WHERE clip = ? AND channel_id = ? AND source = 'auto'", clip, x.ch); }
+    }
+  }
+  out.ids = out.ids.slice(0, 50);
+  return out;
+}
