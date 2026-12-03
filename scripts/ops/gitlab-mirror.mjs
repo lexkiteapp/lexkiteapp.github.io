@@ -17,6 +17,12 @@ export const authEnv = token => ({ GIT_CONFIG_COUNT: '1', GIT_CONFIG_KEY_0: `htt
 export const needsFullHistory = err => /shallow update not allowed|did not receive expected object|missing necessary objects|unpack failed|remote unpack/i.test(String(err));
 const redact = (s, t) => String(s || '').split(t).join('***').replace(/Basic [A-Za-z0-9+/=]+/g, 'Basic ***');
 
+/** Dọn thư mục tạm: lỗi dọn (vd ENOTEMPTY) không được biến lượt đã đẩy + kiểm khớp thành đỏ. */
+export function cleanup(dir, rm = fs.rmSync) {
+  try { rm(dir, { recursive: true, force: true, maxRetries: 10, retryDelay: 200 }); return true; }
+  catch (e) { console.warn('⚠ gitlab-mirror: không dọn được thư mục tạm (' + (e.code || e.message) + ')'); return false; }
+}
+
 async function main() {
   const A = process.argv.slice(2), T = (process.env.GITLAB_TOKEN || '').trim(), MAN = path.resolve(arg(A, 'manifest', 'infra/backups/code-mirror.json'));
   const SRC = arg(A, 'src', 'https://github.com/lexkiteapp/lexkiteapp.github.io.git'), NAME = arg(A, 'project', 'lexkite-mirror');
@@ -25,7 +31,7 @@ async function main() {
   const me = await fetch(`${HOST}/api/v4/user`, { headers: { 'PRIVATE-TOKEN': T } });
   if (!me.ok) return fail(`GitLab /user HTTP ${me.status} (token hết hạn/thiếu quyền read_user?)`);
   const user = (await me.json()).username, url = projectUrl(user, NAME), env = { ...process.env, ...authEnv(T) };
-  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'gl-')), git = a => execFileSync('git', a, { cwd: dir, env, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'], maxBuffer: 1 << 26 }).trim();
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'gl-')), git = a => execFileSync('git', ['-c', 'gc.auto=0', '-c', 'maintenance.auto=false', ...a], { cwd: dir, env, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'], maxBuffer: 1 << 26 }).trim();
   try {
     git(['init', '-q', '--bare']);
     const since = new Date(Date.now() - 3 * 864e5).toISOString().slice(0, 10);
@@ -43,6 +49,6 @@ async function main() {
     summary(`✓ gitlab-mirror: ${user}/${NAME} main ${head.slice(0, 7)} (đẩy ${mode}, kiểm ls-remote khớp)`);
     return 0;
   } catch (e) { return fail(e.stderr || e.message); }
-  finally { fs.rmSync(dir, { recursive: true, force: true }); }
+  finally { cleanup(dir); }
 }
-if (process.argv[1] && process.argv[1].endsWith(path.join('ops', 'gitlab-mirror.mjs'))) main().then(c => process.exit(c)).catch(e => { console.error('✗ gitlab-mirror'); process.exit(1); });
+if (process.argv[1] && process.argv[1].endsWith(path.join('ops', 'gitlab-mirror.mjs'))) main().then(c => process.exit(c)).catch(e => { console.error('✗ gitlab-mirror: ' + redact(e.stack || e, (process.env.GITLAB_TOKEN || '').trim() || '\0').slice(0, 600)); process.exit(1); });
