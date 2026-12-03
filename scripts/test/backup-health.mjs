@@ -1,0 +1,50 @@
+// Kiểm scripts/ops/backup-health.mjs (gác tuổi sổ sao lưu + diễn tập hằng tháng, docs/BACKUP.md §2): hàm thuần + workflow, không mạng.
+//   node scripts/test/backup-health.mjs
+import fs from 'fs';
+import { staleness, STALE } from '../ops/backup-health.mjs';
+
+let n = 0, bad = 0;
+const ok = (c, m) => { n++; if (!c) { bad++; console.error('✗ ' + m); } };
+const now = Date.parse('2026-12-20T00:00:00Z'), ago = d => new Date(now - d * 864e5).toISOString();
+const led = { 'infra/backups/code-bundle.json': { items: [{ at: ago(3) }] }, 'infra/backups/code-mirror.json': { items: [{ at: ago(0.2) }] }, 'infra/backups/d1-main.json': { items: [{ at: ago(1) }] },
+  'infra/backups/releases.json': { updated: ago(5) }, 'infra/backups/media.json': { updated: ago(6) }, 'infra/backups/offsite.json': { updated: ago(1) } };
+led['infra/backups/code-mirror.json'].gitlab = { at: ago(0.1) };
+ok(staleness(f => led[f], now).every(r => r.ok), 'mọi sổ trong hạn → xanh');
+const old = { ...led, 'infra/backups/d1-main.json': { items: [{ at: ago(3) }] } }, r = staleness(f => old[f], now);
+ok(r.filter(x => !x.ok).length === 1 && r.find(x => !x.ok).kind === 'backup_d1', 'D1 3 ngày (hạn 2) → đỏ đúng cờ backup_d1');
+const miss = staleness(f => (f.endsWith('media.json') ? null : led[f]), now);
+ok(!miss.find(x => x.file.endsWith('media.json')).ok, 'sổ media mất sau hạn ân hạn → đỏ');
+ok(staleness(f => (f.endsWith('media.json') ? null : led[f]), Date.parse('2026-12-05T00:00:00Z')).find(x => x.file.endsWith('media.json')).ok, 'sổ media chưa có trong hạn ân hạn (workflow mới) → chưa báo');
+ok(!staleness(f => (f.endsWith('d1-main.json') ? { items: [] } : led[f]), now).find(x => x.kind === 'backup_d1').ok, 'sổ rỗng → đỏ');
+ok(STALE.every(s => ['backup_code', 'backup_d1', 'backup_rel'].includes(s.kind)), 'chỉ dùng cờ backup_* đã có (EXT_KINDS)');
+ok(STALE.every(s => fs.existsSync(s.file) || s.grace), 'sổ chưa tồn tại phải có hạn ân hạn');
+{ const gl = { ...led, 'infra/backups/code-mirror.json': { items: [{ at: ago(0.2) }], gitlab: { at: ago(2) } } };
+  ok(staleness(f => gl[f], now).filter(x => !x.ok).map(x => x.label).join() === 'Gương GitLab private (mỗi lần main đổi)', 'gương GitLab trễ 2 ngày (hạn 1) → đỏ, riêng dòng GitLab'); }
+const backups = fs.readdirSync('infra/backups').filter(f => f.endsWith('.json'));
+ok(backups.every(f => STALE.some(s => s.file === 'infra/backups/' + f)), 'mọi sổ infra/backups/*.json đều được gác tuổi');
+const y = fs.readFileSync('.github/workflows/backup-health.yml', 'utf8');
+ok(/cron: '50 7 \* \* \*'/.test(y) && /cron: '20 9 1 \* \*'/.test(y), 'backup-health.yml: hằng ngày (tuổi) + ngày 1 hằng tháng (diễn tập)');
+ok(/backup-health\.mjs --drill/.test(y) && /d1-restore\.mjs --latest --api --drill/.test(y), 'backup-health.yml: diễn tập mã + media + bản phát hành + D1');
+ok(/permissions: \{ contents: read \}/.test(y), 'backup-health.yml: chỉ đọc repo');
+// sao lưu file riêng tư (ACCOUNTS.local.md) – mã hoá/giải mã khứ hồi với khoá giả, sai AAD/khoá → lỗi
+{
+  const { seal, open } = await import('../ops/private-backup.mjs'), k = Buffer.alloc(32, 7), body = Buffer.from('| dịch vụ | email |\n'.repeat(50));
+  const env = seal(body, 'ACCOUNTS.local.md', k);
+  ok(open(env, k).equals(body) && !env.ct.includes(body.toString('base64').slice(0, 20)), 'private-backup: khứ hồi đúng, bản mã không lộ nội dung');
+  let threw = 0; try { open({ ...env, name: 'khac.md' }, k); } catch { threw++; } try { open(env, Buffer.alloc(32, 8)); } catch { threw++; }
+  ok(threw === 2, 'private-backup: sai tên (AAD) hoặc sai khoá → không giải mã được');
+  ok(fs.readFileSync('.gitignore', 'utf8').split('\n').some(l => l.trim() === '*.local.md'), '*.local.md bị .gitignore (sổ tài khoản không vào repo)');
+}
+// bản sao thứ ba Hugging Face (offsite-hf): kế hoạch đường dẫn cố định + chỉ tải phần đổi + xoá phần thừa
+{
+  const { plan, diff } = await import('../ops/offsite-hf.mjs'), items = plan();
+  ok(items.some(x => x.path === 'd1/lexkite-d1-main.bak.ndjson' && /\.bak\.ndjson$/.test(x.name)), 'offsite-hf: D1 chép NGUYÊN bản mã (.bak.ndjson mã hoá trong Worker)');
+  ok(new Set(items.map(x => x.path)).size === items.length, 'offsite-hf: đường dẫn không trùng');
+  const d = diff([{ path: 'a', sha256: '1' }, { path: 'b', sha256: '2' }], { a: { sha256: '1' }, b: { sha256: 'x' }, c: { sha256: '3' } });
+  ok(d.put.map(x => x.path).join() === 'b' && d.rm.join() === 'c', 'offsite-hf: chỉ tải mục đổi sha, xoá mục không còn trong kế hoạch');
+  const y = fs.readFileSync('.github/workflows/offsite-sync.yml', 'utf8'), py = fs.readFileSync('scripts/ops/hf_put.py', 'utf8');
+  ok(/private=True/.test(py) && /KHÔNG private/.test(py) && /super_squash_history/.test(py), 'hf_put.py: repo PRIVATE (dừng nếu không) + gộp lịch sử');
+  ok(/HF_TOKEN: '\$\{\{ secrets\.HF_TOKEN \}\}'/.test(y) && !/echo[^\n]*HF_TOKEN/.test(y), 'offsite-sync.yml: token chỉ qua secret, không in');
+}
+console.log(bad ? `✗ backup-health: ${bad}/${n} lỗi` : `✓ backup-health: ${n} kiểm tra`);
+process.exit(bad ? 1 : 0);

@@ -146,6 +146,8 @@ sha256sum out/restore/<file>                               # tự đối chiếu
 | `code-bundle` | CN 12:00 | 2 tuần | `infra/backups/code-bundle.json`; `backup_code` |
 | `code-mirror` (bundle tăng dần main, docs/BACKUP.md §3) | mỗi lần đẩy main (giãn 60′) + 09:41 | 6 bản | `infra/backups/code-mirror.json`; `backup_code` |
 | `release-archive` | sau mỗi build + T7 11:30 | 3 bản/loại | `infra/backups/releases.json`; `backup_rel` |
+| `media-archive` (kho media + asset Release, docs/BACKUP.md) | T4 11:30 | 1 bundle/kho, ota 2 bản | `infra/backups/media.json`; `backup_rel` |
+| `backup-health` (tuổi sổ + diễn tập hằng tháng) | 07:50 hằng ngày; ngày 1 09:20 | – | cờ theo loại + issue `ci-failure` |
 
 - Sổ việc nền `infra/jobs.json` (điều phối thuê tài nguyên, `docs/JOBS.md`); đăng ký tài nguyên `infra/resources.json` (mục `backup-rollback`). Chạy tay: Actions › workflow › *Run workflow* (`force` = làm lại dù tuần này đã có).
 - Dung lượng Kho Drive: bundle repo ≈ 0,9 GB × 2 bản × 2 tuần + D1 ≈ vài MB × 2 × 22 + bản phát hành (~vài chục MB × 3 × 3 loại × 2). Thiếu chỗ (< 1,2 × cần) → job dừng + cảnh báo thay vì làm đầy Drive; nối thêm Drive ở Quản trị › Kho Drive hoặc giảm `--keep`. Bản cũ vào *thùng rác Drive* (op `retire`, chỉ áp cho `backups/` và `releases/`), không xoá cứng.
