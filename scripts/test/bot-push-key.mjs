@@ -104,7 +104,8 @@ export function scanWorkflow(name, src) {
         if (/export\s+GIT_SSH_COMMAND=/.test(l)) ssh = true;
         if (/GIT_SSH_COMMAND=[^\n]*>>\s*"?\$GITHUB_ENV/.test(l)) envSsh = true;
         // script đẩy main
-        for (const [f, re] of Object.entries(SCRIPT_MAIN)) if (re.test(l)) { mainPush.push(n); if (ssh && !/env\s+-u\s+GIT_SSH_COMMAND/.test(l)) sshBad.push(n); void f; }
+        for (const [f, re] of Object.entries(SCRIPT_MAIN)) if (re.test(l) && !(external && f === 'scripts/ci/push-main.sh')) {   // push-main.sh đẩy kho ở thư mục hiện tại: cd sang kho khác (/tmp/shorts) = kho khác, như git push
+          mainPush.push(n); if (ssh && !/env\s+-u\s+GIT_SSH_COMMAND/.test(l)) sshBad.push(n); void f; }
         // lệnh push (có thể nhiều trên 1 dòng)
         for (const seg of l.split(/(?=(?<![\w./:@-])git\s)/)) {
           const p = parsePush(seg, onMain); if (!p || p.external) continue;
@@ -157,6 +158,8 @@ if (self) {
     ['git -c "có cách" push main', W(sched, CO0 + run('git -c user.name="Lexkite CI" -c user.email=a@b push -q origin HEAD:main')), 1],
     ['git stash push không phải push', W(sched, CO0 + run('git stash push -q -m x')), 0],
     ['git -C kho khác', W(sched, CO0 + run('git -C /tmp/x push -q origin HEAD:main')), 0],
+    ['push-main.sh ở kho khác (cd /tmp)', W(sched, CO0 + run('cd /tmp/shorts\nbash "$W/scripts/ci/push-main.sh" "x" inbox')), 0],
+    ['push-main.sh ở repo chính thiếu ssh-key', W(sched, CO0 + run('bash scripts/ci/push-main.sh "x" out')), 1],
     ['nhánh phụ bằng token', W(sched, CO0 + run('git push -qf "https://x-access-token:t@github.com/a/b.git" HEAD:screens')), 0],
     ['main bằng token', W(sched, CO + run('git commit -qm "x [skip ci]"\ngit push -qf "https://x-access-token:t@github.com/a/b.git" HEAD:main')), 1],
     ['tag', W(sched, CO0 + run('git push -q origin "refs/tags/$TAG"')), 0],
