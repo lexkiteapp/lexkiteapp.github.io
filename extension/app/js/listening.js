@@ -56,9 +56,12 @@
   function Player(p, opts = {}) {
     const cast = castVoices(p), kv = window.KVoice ? KVoice.voices(p) : null;
     const q = p.script.map((l, i) => ({ ...l, i }));
-    let pos = 0, playing = false, seq = 0, timer = null, el = null;
+    let pos = 0, playing = false, seq = 0, timer = null, el = null, wd = 0;
+    // LX-1014 ("nghe vài câu đầu rồi hết tiếng"): một câu không bao giờ báo xong (Chrome thu gom utterance → mất onend; mp3 kẹt mạng không có error)
+    // làm cả chuỗi dừng im lặng. Giữ tham chiếu utterance + đồng hồ canh mỗi câu: quá hạn → câu kế (mp3 chưa phát được → giọng máy cho câu đó).
+    const utts = [], WD_START = 8000, WD_STALL = 6000;
     const rate = () => opts.rate ? opts.rate() : (state.settings.listenRate || 0.95);
-    const stopNow = () => { seq++; clearTimeout(timer); if ('speechSynthesis' in window) speechSynthesis.cancel(); if (el) { el.onended = el.onerror = null; el.pause(); el = null; } };
+    const stopNow = () => { seq++; clearTimeout(timer); clearTimeout(wd); utts.length = 0; if ('speechSynthesis' in window) speechSynthesis.cancel(); if (el) { el.onended = el.onerror = el.onpause = el.ontimeupdate = null; el.pause(); el = null; } };
     const hqKey = l => { if (!kv || !hqOn()) return null; const k = KVoice.lineKey(l.say ? kv._narrator : (kv[l.s] || kv._narrator), l.say || l.t); return LISTEN_AUDIO.has(k) ? k : null; };
     // iOS chặn play() (chưa có cú chạm): dừng tại câu này, giữ vị trí, báo trang hiện ▶ "Chạm để nghe" – không ghi "Đang phát" khi im lặng
     let heard = false; const sound = () => { if (!heard) { heard = true; opts.onSound && opts.onSound(); } }; // lần đầu THẬT có tiếng (playing/onstart)
@@ -68,18 +71,30 @@
       if (pos >= q.length) { playing = false; opts.onLine && opts.onLine(-1); opts.onEnd && opts.onEnd(); return; }
       const l = q[pos];
       opts.onLine && opts.onLine(l.i);
-      const next = () => { if (my !== seq) return; pos++; step(my); };
+      let done = false; const next = () => { if (my !== seq || done) return; done = true; clearTimeout(wd); pos++; step(my); };
       if (l.pause != null) { timer = setTimeout(next, Math.min(8, l.pause) * 1000); return; }
       if (l.say && opts.skipNarrator) { next(); return; }
       const key = hqKey(l);
       if (key) {
         el = window.LKAudio && LKAudio.el ? LKAudio.el() : new Audio(); el.src = aUrl(key); el.preservesPitch = true; el.playbackRate = l.say ? 1 : Math.min(1.3, Math.max(0.6, rate() / 0.95)); // phần tử đã mồi trong cú chạm đầu: iOS cho phát câu kế sau setTimeout
-        const me = el; let ok = false;
-        el.onplaying = () => { ok = true; audioDown = 0; sound(); };
-        el.onended = () => { if (el === me) timer = setTimeout(next, l.say ? 600 : 280); };
-        el.onerror = () => { if (el !== me) return; el = null; if (!ok) { audioDown++; window.audioFail && window.audioFail(); } ttsLine(); };
+        const me = el, url = el.src; let ok = false;
+        const mine = () => my === seq && el === me && (me.currentSrc || me.src || '').endsWith(url.replace(/^https?:\/\/[^/]+/, ''));
+        // đồng hồ canh: chưa phát sau 8 s → giọng máy cho câu này; đang phát mà đứng yên 6 s → câu kế. Phần tử đã bị trang khác lấy → coi như tạm dừng.
+        const arm = ms => { clearTimeout(wd); wd = setTimeout(() => {
+          if (my !== seq || el !== me) return;
+          if (!mine()) { el = null; playing = false; seq++; opts.onState && opts.onState(false); return; }
+          me.onended = me.onerror = me.onpause = me.ontimeupdate = me.onplaying = null; try { me.pause(); } catch (e) { /* bỏ qua */ } el = null;
+          if (window.LKAudio && LKAudio.note) LKAudio.note('listen-wd', ok ? 'stall' : 'start');
+          if (ok) next(); else { audioDown++; ttsLine(); }
+        }, ms); };
+        arm(WD_START);
+        el.onplaying = () => { ok = true; audioDown = 0; sound(); arm(WD_STALL); };
+        el.ontimeupdate = () => { if (ok && el === me) arm(WD_STALL); };
+        el.onpause = () => { if (me.ended || !mine() || !ok) return; clearTimeout(wd); playing = false; seq++; el = null; opts.onState && opts.onState(false); }; // dừng từ ngoài (phím media, giọng khác) → hiện ▶, giữ vị trí
+        el.onended = () => { if (el === me) { clearTimeout(wd); timer = setTimeout(next, l.say ? 600 : 280); } };
+        el.onerror = () => { if (el !== me) return; clearTimeout(wd); el = null; if (!ok) { audioDown++; window.audioFail && window.audioFail(); } ttsLine(); };
         let pr; try { pr = el.play(); } catch (e) { pr = Promise.reject(e); }
-        if (pr && pr.catch) pr.catch(err => { if (el !== me || ok) return; el = null; if (err && err.name === 'NotAllowedError') return blockedAt(); ttsLine(); });
+        if (pr && pr.catch) pr.catch(err => { if (el !== me || ok) return; clearTimeout(wd); el = null; if (err && err.name === 'NotAllowedError') return blockedAt(); ttsLine(); });
         // tải trước câu kế tiếp → không bị khựng giữa các câu
         const nx = q.slice(pos + 1).find(x => x.t || x.say), nk = nx && hqKey(nx); if (nk) { const pre = new Audio(); pre.preload = 'auto'; pre.src = aUrl(nk); }
         return;
@@ -88,14 +103,17 @@
       function ttsLine() {
       if (!('speechSynthesis' in window)) { timer = setTimeout(next, 300); return; }
       const c = l.say ? cast._narrator : (cast[l.s] || cast._narrator);
-      const parts = UI.splitSentences(l.say || l.t);
+      const parts = UI.splitSentences(l.say || l.t), r = l.say ? 0.95 : rate();
+      utts.length = 0;
       parts.forEach((t, k) => {
-        const u = new SpeechSynthesisUtterance(t);
+        const u = new SpeechSynthesisUtterance(t); utts.push(u); // giữ tham chiếu: Chrome thu gom utterance đang chờ → không bao giờ gọi onend
         if (!k) u.onstart = sound;
-        u.lang = c.lang; if (c.voice) u.voice = c.voice; u.pitch = c.pitch; u.rate = l.say ? 0.95 : rate();
-        if (k === parts.length - 1) u.onend = u.onerror = () => { timer = setTimeout(next, l.say ? 600 : 280); };
+        u.lang = c.lang; if (c.voice) u.voice = c.voice; u.pitch = c.pitch; u.rate = r;
+        if (k === parts.length - 1) u.onend = u.onerror = () => { if (my !== seq) return; clearTimeout(wd); timer = setTimeout(next, l.say ? 600 : 280); };
         speechSynthesis.speak(u);
       });
+      // ~14 ký tự/giây ở tốc độ 1 → hạn rộng 110 ms/ký tự + 6 s (giọng mạng của Chrome nạp chậm); quá hạn → bỏ câu treo, đọc câu kế
+      clearTimeout(wd); wd = setTimeout(() => { if (my !== seq) return; if (window.LKAudio && LKAudio.note) LKAudio.note('listen-wd', 'tts'); utts.length = 0; speechSynthesis.cancel(); next(); }, WD_STALL + (l.say || l.t).length * 110 / r);
       }
     }
     return {
