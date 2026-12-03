@@ -133,6 +133,8 @@ Choose the correct word.
 7. **make** – *make a decision* is a fixed collocation.
 8. **boring** – the film causes the feeling.
 
+Contracts have their own tricky pairs, such as damage and damages; see our guide to [legal English vocabulary](/en/blog/legal-english-vocabulary/).
+
 ## Keep practising
 
 Confused pairs stick when you meet them repeatedly in context and test yourself before you forget. Look up both words of a pair in the [Lexkite dictionary](/#/dict/) to compare examples and collocations side by side, then save them as flashcards. Use [multiple-choice tests](/#/practice/test) to check that you can choose correctly under time pressure.

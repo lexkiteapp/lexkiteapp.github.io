@@ -1,0 +1,826 @@
+{
+ "sheriff": {
+  "ipaUS": "/ˈʃerəf/",
+  "col": [
+   "the county sheriff",
+   "the local sheriff",
+   "the sheriff's office",
+   "a sheriff's deputy",
+   "elected sheriff",
+   "run for sheriff"
+  ],
+  "syn": [
+   "lawman",
+   "marshal",
+   "constable"
+  ]
+ },
+ "stimulant": {
+  "ipaUS": "/ˈstɪmjələnt/",
+  "col": [
+   "a mild stimulant",
+   "a powerful stimulant",
+   "stimulant drugs",
+   "act as a stimulant",
+   "caffeine is a stimulant",
+   "prescription stimulants"
+  ],
+  "syn": [
+   "upper",
+   "excitant",
+   "pick-me-up",
+   "energizer"
+  ]
+ },
+ "violet": {
+  "ipaUS": "/ˈvaɪəlɪt/",
+  "col": [
+   "violet eyes",
+   "violet light",
+   "deep violet",
+   "pale violet",
+   "violet flowers",
+   "a violet glow"
+  ],
+  "syn": [
+   "purple",
+   "lavender",
+   "lilac",
+   "mauve"
+  ]
+ },
+ "accusation": {
+  "ipaUS": "/ˌækjəˈzeɪʃn/",
+  "col": [
+   "a false accusation",
+   "make an accusation",
+   "deny an accusation",
+   "face accusations of",
+   "a serious accusation",
+   "accusations of fraud"
+  ],
+  "syn": [
+   "allegation",
+   "charge",
+   "claim",
+   "indictment"
+  ]
+ },
+ "adoption": {
+  "ipaUS": "/əˈdɑːpʃn/",
+  "col": [
+   "the adoption of new technology",
+   "widespread adoption",
+   "early adoption",
+   "slow adoption",
+   "adoption rate",
+   "formal adoption"
+  ],
+  "syn": [
+   "acceptance",
+   "uptake",
+   "embrace",
+   "introduction"
+  ]
+ },
+ "bitter": {
+  "ipaUS": "/ˈbɪtər/",
+  "col": [
+   "a bitter dispute",
+   "bitter rivals",
+   "a bitter fight",
+   "feel bitter about",
+   "bitter disappointment",
+   "a bitter battle"
+  ],
+  "syn": [
+   "resentful",
+   "embittered",
+   "rancorous",
+   "acrimonious"
+  ]
+ },
+ "casino": {
+  "ipaUS": "/kəˈsiːnoʊ/",
+  "col": [
+   "an online casino",
+   "a casino resort",
+   "casino games",
+   "the casino floor",
+   "win at the casino",
+   "a casino hotel"
+  ],
+  "syn": [
+   "gambling house",
+   "gaming house",
+   "gaming club"
+  ]
+ },
+ "chaos": {
+  "ipaUS": "/ˈkeɪɑːs/",
+  "col": [
+   "total chaos",
+   "complete chaos",
+   "descend into chaos",
+   "cause chaos",
+   "political chaos",
+   "in chaos"
+  ],
+  "syn": [
+   "pandemonium",
+   "disorder",
+   "confusion",
+   "turmoil",
+   "mayhem"
+  ]
+ },
+ "coalition": {
+  "ipaUS": "/ˌkoʊəˈlɪʃn/",
+  "col": [
+   "a coalition government",
+   "form a coalition",
+   "a broad coalition",
+   "coalition partners",
+   "a coalition of groups",
+   "join a coalition"
+  ],
+  "syn": [
+   "alliance",
+   "union",
+   "partnership",
+   "bloc"
+  ]
+ },
+ "congressional": {
+  "ipaUS": "/kənˈɡreʃənl/",
+  "col": [
+   "a congressional committee",
+   "congressional approval",
+   "a congressional hearing",
+   "congressional leaders",
+   "a congressional district",
+   "congressional elections"
+  ],
+  "syn": [
+   "legislative",
+   "parliamentary"
+  ]
+ },
+ "conversion": {
+  "ipaUS": "/kənˈvɜːrʒn/",
+  "col": [
+   "currency conversion",
+   "the conversion rate",
+   "conversion into",
+   "a loft conversion",
+   "energy conversion",
+   "undergo conversion"
+  ],
+  "syn": [
+   "change",
+   "transformation",
+   "transition",
+   "adaptation"
+  ]
+ },
+ "delegation": {
+  "ipaUS": "/ˌdeləˈɡeɪʃn/",
+  "col": [
+   "a trade delegation",
+   "an official delegation",
+   "the head of the delegation",
+   "send a delegation",
+   "a delegation of experts",
+   "a high-level delegation"
+  ],
+  "syn": [
+   "deputation",
+   "mission",
+   "contingent"
+  ]
+ },
+ "doctrine": {
+  "ipaUS": "/ˈdɑːktrən/",
+  "col": [
+   "religious doctrine",
+   "military doctrine",
+   "a legal doctrine",
+   "church doctrine",
+   "follow a doctrine",
+   "the doctrine of"
+  ],
+  "syn": [
+   "principle",
+   "creed",
+   "dogma",
+   "teaching",
+   "philosophy"
+  ]
+ },
+ "echo": {
+  "ipaUS": "/ˈekoʊ/",
+  "col": [
+   "hear an echo",
+   "a faint echo",
+   "the echo of footsteps",
+   "an echo of the past",
+   "find an echo",
+   "a loud echo"
+  ],
+  "syn": [
+   "reverberation",
+   "resonance",
+   "repetition",
+   "reflection"
+  ]
+ },
+ "electoral": {
+  "ipaUS": "/ɪˈlektərl/",
+  "col": [
+   "electoral reform",
+   "the electoral system",
+   "an electoral victory",
+   "electoral fraud",
+   "the electoral roll",
+   "the Electoral College"
+  ],
+  "syn": [
+   "voting",
+   "elective"
+  ]
+ },
+ "exclusion": {
+  "ipaUS": "/ɪksˈkluːʒn/",
+  "col": [
+   "social exclusion",
+   "exclusion from school",
+   "the exclusion of",
+   "to the exclusion of",
+   "an exclusion zone",
+   "policy exclusions"
+  ],
+  "syn": [
+   "omission",
+   "ban",
+   "barring",
+   "rejection"
+  ]
+ },
+ "faction": {
+  "ipaUS": "/ˈfækʃn/",
+  "col": [
+   "a rival faction",
+   "a political faction",
+   "a rebel faction",
+   "warring factions",
+   "a breakaway faction",
+   "factions within the party"
+  ],
+  "syn": [
+   "splinter group",
+   "clique",
+   "camp",
+   "wing",
+   "bloc"
+  ]
+ },
+ "frustration": {
+  "ipaUS": "/frəˈstreɪʃn/",
+  "col": [
+   "feel frustration",
+   "growing frustration",
+   "sheer frustration",
+   "a source of frustration",
+   "in frustration",
+   "frustration with"
+  ],
+  "syn": [
+   "annoyance",
+   "irritation",
+   "exasperation",
+   "dissatisfaction"
+  ]
+ },
+ "hostile": {
+  "ipaUS": "/ˈhɑːstl/",
+  "col": [
+   "a hostile takeover",
+   "a hostile bid",
+   "a hostile environment",
+   "a hostile reaction",
+   "hostile to",
+   "hostile forces"
+  ],
+  "syn": [
+   "aggressive",
+   "unfriendly",
+   "antagonistic",
+   "belligerent"
+  ]
+ },
+ "imminent": {
+  "ipaUS": "/ˈɪmənənt/",
+  "col": [
+   "imminent danger",
+   "an imminent threat",
+   "imminent collapse",
+   "an imminent announcement",
+   "in imminent danger of",
+   "an imminent attack"
+  ],
+  "syn": [
+   "impending",
+   "looming",
+   "forthcoming",
+   "at hand"
+  ]
+ },
+ "insider": {
+  "ipaUS": "/ɪnˈsaɪdər/",
+  "col": [
+   "an industry insider",
+   "insider trading",
+   "insider information",
+   "a political insider",
+   "according to insiders",
+   "an insider's view"
+  ],
+  "syn": [
+   "initiate",
+   "member",
+   "confidant"
+  ]
+ },
+ "laser": {
+  "ipaUS": "/ˈleɪzər/",
+  "col": [
+   "a laser beam",
+   "a laser pointer",
+   "laser surgery",
+   "a laser printer",
+   "laser technology",
+   "laser treatment"
+  ],
+  "syn": [
+   "optical maser",
+   "laser beam"
+  ]
+ },
+ "municipal": {
+  "ipaUS": "/mjuːˈnɪsəpl/",
+  "col": [
+   "municipal council",
+   "municipal government",
+   "municipal bonds",
+   "municipal elections",
+   "a municipal library",
+   "municipal services"
+  ],
+  "syn": [
+   "civic",
+   "city",
+   "urban",
+   "local"
+  ]
+ },
+ "notable": {
+  "ipaUS": "/ˈnoʊtəbl/",
+  "col": [
+   "a notable exception",
+   "a notable achievement",
+   "a notable feature",
+   "notable for",
+   "most notable",
+   "a notable figure"
+  ],
+  "syn": [
+   "remarkable",
+   "noteworthy",
+   "significant",
+   "prominent"
+  ]
+ },
+ "obstacle": {
+  "ipaUS": "/ˈɑːbstəkl/",
+  "col": [
+   "overcome an obstacle",
+   "a major obstacle",
+   "an obstacle to",
+   "remove an obstacle",
+   "face obstacles",
+   "an obstacle course"
+  ],
+  "syn": [
+   "barrier",
+   "hurdle",
+   "obstruction",
+   "hindrance"
+  ]
+ },
+ "provincial": {
+  "ipaUS": "/prəˈvɪnʃl/",
+  "col": [
+   "the provincial government",
+   "a provincial capital",
+   "a provincial town",
+   "provincial elections",
+   "provincial authorities",
+   "provincial level"
+  ],
+  "syn": [
+   "regional",
+   "local"
+  ]
+ },
+ "reconstruction": {
+  "ipaUS": "/ˌriːkənˈstrʌkʃn/",
+  "col": [
+   "post-war reconstruction",
+   "reconstruction work",
+   "the reconstruction of",
+   "undergo reconstruction",
+   "economic reconstruction",
+   "facial reconstruction"
+  ],
+  "syn": [
+   "rebuilding",
+   "restoration",
+   "renovation",
+   "redevelopment"
+  ]
+ },
+ "regulator": {
+  "ipaUS": "/ˈreɡjəleɪtər/",
+  "col": [
+   "a financial regulator",
+   "the industry regulator",
+   "the energy regulator",
+   "approved by regulators",
+   "a government regulator",
+   "the banking regulator"
+  ],
+  "syn": [
+   "watchdog",
+   "supervisor",
+   "authority",
+   "overseer"
+  ]
+ },
+ "sacrifice": {
+  "ipaUS": "/ˈsækrəfaɪs/",
+  "col": [
+   "make a sacrifice",
+   "make sacrifices for",
+   "a great sacrifice",
+   "personal sacrifice",
+   "the ultimate sacrifice",
+   "at great sacrifice"
+  ],
+  "syn": [
+   "surrender",
+   "renunciation",
+   "self-denial",
+   "cost"
+  ]
+ },
+ "secular": {
+  "ipaUS": "/ˈsekjələr/",
+  "col": [
+   "a secular state",
+   "secular society",
+   "secular education",
+   "secular music",
+   "a secular government",
+   "secular values"
+  ],
+  "syn": [
+   "nonreligious",
+   "worldly",
+   "lay",
+   "temporal"
+  ]
+ },
+ "senator": {
+  "ipaUS": "/ˈsenətər/",
+  "col": [
+   "a US senator",
+   "a state senator",
+   "Senator Smith",
+   "elect a senator",
+   "a senior senator",
+   "the senator from Ohio"
+  ],
+  "syn": [
+   "legislator",
+   "lawmaker",
+   "parliamentarian"
+  ]
+ },
+ "succession": {
+  "ipaUS": "/səkˈseʃn/",
+  "col": [
+   "succession planning",
+   "the line of succession",
+   "in succession",
+   "in quick succession",
+   "a succession of",
+   "the succession to the throne"
+  ],
+  "syn": [
+   "sequence",
+   "series",
+   "accession",
+   "inheritance"
+  ]
+ },
+ "transparent": {
+  "ipaUS": "/trænˈsperənt/",
+  "col": [
+   "transparent about",
+   "a transparent process",
+   "fully transparent",
+   "transparent pricing",
+   "open and transparent",
+   "transparent decision-making"
+  ],
+  "syn": [
+   "open",
+   "candid",
+   "frank",
+   "forthright",
+   "clear"
+  ]
+ },
+ "tribal": {
+  "ipaUS": "/ˈtraɪbl/",
+  "col": [
+   "tribal leaders",
+   "tribal land",
+   "tribal customs",
+   "tribal elders",
+   "tribal communities",
+   "tribal art"
+  ],
+  "syn": [
+   "ethnic",
+   "clannish",
+   "tribalistic"
+  ]
+ },
+ "tribunal": {
+  "ipaUS": "/trəˈbjuːnl/",
+  "col": [
+   "an employment tribunal",
+   "a war crimes tribunal",
+   "appear before a tribunal",
+   "a tribunal ruling",
+   "an international tribunal",
+   "take a case to a tribunal"
+  ],
+  "syn": [
+   "court",
+   "panel",
+   "board"
+  ]
+ },
+ "triumph": {
+  "ipaUS": "/ˈtraɪəmf/",
+  "col": [
+   "a great triumph",
+   "a triumph over",
+   "a moment of triumph",
+   "a personal triumph",
+   "in triumph",
+   "a triumph of design"
+  ],
+  "syn": [
+   "victory",
+   "success",
+   "achievement",
+   "win"
+  ]
+ },
+ "abdomen": {
+  "ipaUS": "/ˈæbdəmən/",
+  "col": [
+   "the lower abdomen",
+   "the upper abdomen",
+   "pain in the abdomen",
+   "a swollen abdomen",
+   "abdominal muscles",
+   "a scan of the abdomen"
+  ],
+  "syn": [
+   "belly",
+   "stomach",
+   "tummy",
+   "midriff"
+  ]
+ },
+ "bagasse": {
+  "ipaUS": "/bəˈɡæs/",
+  "col": [
+   "sugarcane bagasse",
+   "bagasse fiber",
+   "burn bagasse",
+   "bagasse pulp",
+   "bagasse boilers",
+   "bagasse packaging"
+  ],
+  "syn": [
+   "megass",
+   "cane pulp",
+   "pulp"
+  ]
+ },
+ "grenade": {
+  "ipaUS": "/ɡrəˈneɪd/",
+  "col": [
+   "a hand grenade",
+   "a smoke grenade",
+   "throw a grenade",
+   "a stun grenade",
+   "a grenade attack",
+   "a grenade launcher"
+  ],
+  "syn": [
+   "bomb",
+   "explosive"
+  ]
+ },
+ "massif": {
+  "ipaUS": "/mæˈsiːf/",
+  "col": [
+   "a mountain massif",
+   "a granite massif",
+   "the central massif",
+   "a limestone massif",
+   "the massif rises",
+   "the summit of the massif"
+  ],
+  "syn": [
+   "highland",
+   "upland",
+   "range"
+  ]
+ },
+ "panorama": {
+  "ipaUS": "/ˌpænəˈræmə/",
+  "col": [
+   "a stunning panorama",
+   "a panorama of the city",
+   "a sweeping panorama",
+   "panorama photos",
+   "enjoy the panorama",
+   "a broad panorama"
+  ],
+  "syn": [
+   "view",
+   "vista",
+   "prospect",
+   "scene"
+  ]
+ },
+ "preeclampsia": {
+  "ipaUS": "/ˌpriːɪˈklæmpsiə/",
+  "col": [
+   "severe preeclampsia",
+   "develop preeclampsia",
+   "the risk of preeclampsia",
+   "signs of preeclampsia",
+   "diagnosed with preeclampsia",
+   "early-onset preeclampsia"
+  ],
+  "syn": [
+   "toxemia",
+   "toxemia of pregnancy"
+  ]
+ },
+ "satrap": {
+  "ipaUS": "/ˈseɪtræp/",
+  "col": [
+   "a Persian satrap",
+   "the satrap of Egypt",
+   "a local satrap",
+   "appoint a satrap",
+   "a powerful satrap",
+   "rule as satrap"
+  ],
+  "syn": [
+   "governor",
+   "viceroy",
+   "proconsul"
+  ]
+ },
+ "suffix": {
+  "ipaUS": "/ˈsʌfɪks/",
+  "col": [
+   "add a suffix",
+   "a common suffix",
+   "a noun suffix",
+   "the suffix -ness",
+   "prefixes and suffixes",
+   "an adjective suffix"
+  ],
+  "syn": [
+   "ending",
+   "affix",
+   "postfix"
+  ]
+ },
+ "vasoconstriction": {
+  "ipaUS": "/ˌveɪzoʊkənˈstrɪkʃn/",
+  "col": [
+   "cause vasoconstriction",
+   "peripheral vasoconstriction",
+   "cold-induced vasoconstriction",
+   "local vasoconstriction",
+   "lead to vasoconstriction",
+   "vasoconstriction and vasodilation"
+  ],
+  "syn": [
+   "constriction",
+   "narrowing"
+  ]
+ },
+ "accident": {
+  "ipaUS": "/ˈæksədənt/",
+  "col": [
+   "a car accident",
+   "have an accident",
+   "a serious accident",
+   "by accident",
+   "a road accident",
+   "an accident at work"
+  ],
+  "syn": [
+   "crash",
+   "collision",
+   "mishap",
+   "incident"
+  ]
+ },
+ "adsorption": {
+  "ipaUS": "/ədˈsɔːrpʃn/",
+  "col": [
+   "gas adsorption",
+   "adsorption onto",
+   "the adsorption process",
+   "surface adsorption",
+   "activated carbon adsorption",
+   "adsorption capacity"
+  ],
+  "syn": [
+   "sorption",
+   "surface binding"
+  ]
+ },
+ "allergen": {
+  "ipaUS": "/ˈælərdʒn/",
+  "col": [
+   "a common allergen",
+   "food allergens",
+   "airborne allergens",
+   "avoid allergens",
+   "exposure to allergens",
+   "contain allergens"
+  ],
+  "syn": [
+   "irritant",
+   "trigger",
+   "antigen"
+  ]
+ },
+ "ambulance": {
+  "ipaUS": "/ˈæmbjələns/",
+  "col": [
+   "call an ambulance",
+   "an ambulance driver",
+   "an ambulance crew",
+   "in an ambulance",
+   "an ambulance arrived",
+   "the ambulance service"
+  ],
+  "syn": [
+   "emergency vehicle",
+   "rescue vehicle",
+   "paramedic unit"
+  ]
+ },
+ "angioedema": {
+  "ipaUS": "/ˈæŋɡɪˌoʊdɪmə/",
+  "col": [
+   "hereditary angioedema",
+   "allergic angioedema",
+   "angioedema of the lips",
+   "develop angioedema",
+   "acute angioedema",
+   "angioedema and hives"
+  ],
+  "syn": [
+   "angioneurotic edema",
+   "Quincke's edema",
+   "Quincke's disease"
+  ]
+ }
+}

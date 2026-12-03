@@ -1,0 +1,752 @@
+{
+ "barbecue": {
+  "mis": [
+   {
+    "w": "We will make a barbecue on Saturday.",
+    "r": "We will have a barbecue on Saturday.",
+    "why": "English says have or hold a barbecue, not make one."
+   },
+   {
+    "w": "We ate barbecue in the park at the barbecue.",
+    "r": "We had a barbecue in the park.",
+    "why": "For the event, say have a barbecue instead of repeating ate barbecue."
+   }
+  ],
+  "u": "As a noun, barbecue names the social event and also the grill used outdoors, so context decides which one you mean. It is countable: a barbecue, two barbecues. Americans often call the casual event a cookout, while BBQ is common in informal writing and on menus. Unlike a picnic, a barbecue involves cooking food on the spot, usually meat or vegetables over charcoal or gas."
+ },
+ "basketball": {
+  "mis": [
+   {
+    "w": "I play the basketball every Sunday.",
+    "r": "I play basketball every Sunday.",
+    "why": "Sports take no article after play, so drop the."
+   },
+   {
+    "w": "He is a good basketball.",
+    "r": "He is a good basketball player.",
+    "why": "Basketball is the game, not the person; add player for someone who plays it."
+   }
+  ],
+  "u": "Basketball names both the sport and the ball itself. For the sport it is uncountable and takes no article: play basketball, watch basketball. For the ball it is countable: a new basketball. Hoops is a casual American alternative, common among fans. Compounds are frequent, such as basketball court, basketball shoes and basketball season, and the word is always written as one word."
+ },
+ "block": {
+  "mis": [
+   {
+    "w": "We live in the same block of flat.",
+    "r": "We live in the same block of flats.",
+    "why": "A block contains many flats, so flats must be plural."
+   },
+   {
+    "w": "He cut a block from cheese.",
+    "r": "He cut a block of cheese.",
+    "why": "Use of to say what a block is made of: a block of cheese, a block of wood."
+   }
+  ],
+  "u": "In British English a block is a large building divided into flats or offices, as in a block of flats or an office block; Americans prefer apartment building. In the other sense it is a solid piece with flat sides, often of wood, stone or ice. Compared with chunk, which is irregular, a block usually has straight edges and a regular shape."
+ },
+ "cafeteria": {
+  "mis": [
+   {
+    "w": "Let's eat at cafeteria.",
+    "r": "Let's eat in the cafeteria.",
+    "why": "Cafeteria is a countable noun and needs an article; in is more natural for the place."
+   },
+   {
+    "w": "The cafeteria serves foods from noon.",
+    "r": "The cafeteria serves food from noon.",
+    "why": "Food is normally uncountable when it means meals in general."
+   }
+  ],
+  "u": "A cafeteria is a self-service place where people collect food on a tray and pay, typically inside a school, hospital or workplace. British speakers often say canteen for the same idea. A café is different: it is a small independent shop where staff usually serve you. We say eat in the cafeteria or have lunch at the cafeteria, and cafeteria food often suggests something cheap and simple."
+ },
+ "central": {
+  "mis": [
+   {
+    "w": "The hotel is in central of the city.",
+    "r": "The hotel is in the centre of the city.",
+    "why": "Central is an adjective; the noun for the middle place is centre, or center in American English."
+   },
+   {
+    "w": "This idea is central for the project.",
+    "r": "This idea is central to the project.",
+    "why": "Central in the sense of essential is followed by to, not for."
+   }
+  ],
+  "u": "Central describes something in the middle, like a central location, or something most important, as in central to the debate. It is an adjective, so learners must switch to the noun centre or center when they need a place. Before city names it means the middle part: central Paris. It is not normally used in the comparative, so avoid more central unless comparing positions."
+ },
+ "commercial": {
+  "mis": [
+   {
+    "w": "This is a commerce area.",
+    "r": "This is a commercial area.",
+    "why": "Commerce is a noun; use the adjective commercial before area."
+   },
+   {
+    "w": "The film was a commercially success.",
+    "r": "The film was a commercial success.",
+    "why": "An adjective, not an adverb, must describe the noun success."
+   }
+  ],
+  "u": "Commercial describes anything connected with buying and selling, such as a commercial district or commercial law. It can also suggest that profit matters more than quality, as in a very commercial pop song, which may sound slightly negative. Compare with business, which works mainly as a noun modifier in compounds like business hours. The noun commerce names the activity, and commercially is the adverb."
+ },
+ "communication": {
+  "mis": [
+   {
+    "w": "We need more communications between teams.",
+    "r": "We need more communication between teams.",
+    "why": "In the sense of exchanging information, communication is uncountable."
+   },
+   {
+    "w": "He has good communicate skills.",
+    "r": "He has good communication skills.",
+    "why": "Communicate is a verb; use the noun communication in this compound."
+   }
+  ],
+  "u": "Communication is mostly uncountable when it means exchanging ideas, as in good communication or poor communication. The plural communications refers to systems such as phone networks or to an organisation's public messages, as in a communications team. It is broader than conversation, which is only spoken. People often pair it with skills, breakdown or channel."
+ },
+ "conclusion": {
+  "mis": [
+   {
+    "w": "We made a conclusion after the meeting.",
+    "r": "We reached a conclusion after the meeting.",
+    "why": "English says reach, come to or draw a conclusion, not make one."
+   },
+   {
+    "w": "In conclusion of, both options have advantages.",
+    "r": "In conclusion, both options have advantages.",
+    "why": "In conclusion is a fixed phrase and is not followed by of."
+   }
+  ],
+  "u": "A conclusion is the judgment you arrive at after thinking or looking at evidence. Typical verbs are reach, come to and draw, and jump to conclusions means deciding too quickly. In essays, in conclusion signals the final summary, but in conversation it sounds stiff. A decision is a choice about action, while a conclusion is a view about what is true."
+ },
+ "coupon": {
+  "mis": [
+   {
+    "w": "This coupon gives ten percent off for the purchase.",
+    "r": "This coupon gives ten percent off the purchase.",
+    "why": "With discounts, English says ten percent off something, without for."
+   },
+   {
+    "w": "Can I use coupon here?",
+    "r": "Can I use a coupon here?",
+    "why": "Coupon is countable, so it needs an article or a plural form."
+   }
+  ],
+  "u": "A coupon is a printed or digital ticket that gives a discount or a free item. In American English it is very common, and people clip coupons from newspapers or enter a coupon code online. British speakers often prefer voucher, especially for one that has a fixed money value. We redeem or use a coupon, and a coupon is usually for a product or off a price."
+ },
+ "cultural": {
+  "mis": [
+   {
+    "w": "There are many culture differences between the two countries.",
+    "r": "There are many cultural differences between the two countries.",
+    "why": "Use the adjective cultural before a noun; culture is the noun."
+   },
+   {
+    "w": "The city is very cultural rich.",
+    "r": "The city is culturally rich.",
+    "why": "An adverb, culturally, is needed to modify the adjective rich."
+   }
+  ],
+  "u": "Cultural relates to the customs, beliefs and arts of a society, as in cultural traditions or cultural diversity. It can also refer specifically to the arts, so a cultural centre hosts music, theatre or exhibitions. Learners often use the noun culture where the adjective is required. Compared with social, which concerns how people live together, cultural focuses on shared values and creative expression."
+ },
+ "definition": {
+  "mis": [
+   {
+    "w": "What is the definition for this word?",
+    "r": "What is the definition of this word?",
+    "why": "The usual preposition after definition is of."
+   },
+   {
+    "w": "This word has a lot of definition.",
+    "r": "This word has a lot of definitions.",
+    "why": "Definition is countable, so use the plural after a lot of."
+   }
+  ],
+  "u": "A definition is a statement of what a word or idea means, usually in a precise, formal way. The phrase by definition means that something is true because of what it is: a square, by definition, has four equal sides. Meaning is broader and more everyday, while definition suggests a careful, written explanation. We give, provide or look up a definition."
+ },
+ "dessert": {
+  "mis": [
+   {
+    "w": "We had ice cream as the dessert.",
+    "r": "We had ice cream for dessert.",
+    "why": "The natural phrase is for dessert, with no article."
+   },
+   {
+    "w": "The camels crossed the dessert.",
+    "r": "The camels crossed the desert.",
+    "why": "Dessert, with double s, is sweet food; the dry sandy land is desert."
+   }
+  ],
+  "u": "Dessert is the sweet course at the end of a meal, such as cake, fruit or ice cream. Use it without an article in phrases like for dessert or have dessert, but it is countable for particular dishes: two desserts. British speakers also say pudding or, informally, afters. A common spelling trap is desert, the dry land, which has one s and stress on the first syllable."
+ },
+ "editor": {
+  "mis": [
+   {
+    "w": "She is the editor for the magazine.",
+    "r": "She is the editor of the magazine.",
+    "why": "We say the editor of a publication."
+   },
+   {
+    "w": "My job is to editor books.",
+    "r": "My job is to edit books.",
+    "why": "Editor is the person; the verb is edit."
+   }
+  ],
+  "u": "An editor prepares and corrects text before publication, or is the senior person deciding what a newspaper or magazine prints. The same word covers people who cut films and the software used to change files, as in a text editor. A proofreader only checks small errors, while an editor may also change structure and content. Common titles include editor-in-chief and managing editor."
+ },
+ "effort": {
+  "mis": [
+   {
+    "w": "She did an effort to improve.",
+    "r": "She made an effort to improve.",
+    "why": "English uses make, not do, with effort."
+   },
+   {
+    "w": "He put many efforts into the project.",
+    "r": "He put a lot of effort into the project.",
+    "why": "When it means work or energy in general, effort is usually uncountable."
+   }
+  ],
+  "u": "Effort means the physical or mental energy you use to do something. It is uncountable for energy in general, as in it takes effort, but countable for a single attempt: an effort to save money. The key collocation is make an effort, never do an effort. Compared with attempt, effort stresses the hard work involved rather than whether you succeed."
+ },
+ "episode": {
+  "mis": [
+   {
+    "w": "I watched the episode one yesterday.",
+    "r": "I watched episode one yesterday.",
+    "why": "With a number after it, episode takes no article."
+   },
+   {
+    "w": "Did you see the last episode in the series?",
+    "r": "Did you see the last episode of the series?",
+    "why": "An episode is part of a series, so use of."
+   }
+  ],
+  "u": "An episode is one part of a TV series, radio show or podcast that is released separately. It can also mean a single event in someone's life, often an unusual or unpleasant one, as in a painful episode. Compared with instalment, episode is the everyday word for shows, while instalment is more common for stories in print or payments."
+ },
+ "escalator": {
+  "mis": [
+   {
+    "w": "Go up by the escalator to the second floor.",
+    "r": "Take the escalator to the second floor.",
+    "why": "Take the escalator is the most natural way to say you use it."
+   },
+   {
+    "w": "I went on escalator.",
+    "r": "I went on the escalator.",
+    "why": "Escalator is countable and needs an article."
+   }
+  ],
+  "u": "An escalator is a moving staircase in shopping centres, airports and stations. We take, use or ride an escalator, and stand at the top or bottom of it. An elevator, or lift in British English, is a box that carries people between floors, so do not confuse the two. Escalator also appears in figurative phrases like an escalator clause in contracts."
+ },
+ "extremist": {
+  "mis": [
+   {
+    "w": "He is an extreme.",
+    "r": "He is an extremist.",
+    "why": "Extreme is an adjective or a different noun; the person is an extremist."
+   },
+   {
+    "w": "The group spreads extremism views.",
+    "r": "The group spreads extremist views.",
+    "why": "Before a noun, use extremist, not the abstract noun extremism."
+   }
+  ],
+  "u": "An extremist holds political or religious views far outside the mainstream and may support violence to achieve them. It is strongly negative and usually chosen by critics, not by the people described. Radical can be neutral or even positive, as in a radical reform, while extremist almost never is. The word also works as an adjective: extremist ideas, extremist propaganda."
+ },
+ "familiar": {
+  "mis": [
+   {
+    "w": "I am not familiar about this software.",
+    "r": "I am not familiar with this software.",
+    "why": "When a person knows something, use familiar with."
+   },
+   {
+    "w": "This song is familiar with me.",
+    "r": "This song is familiar to me.",
+    "why": "When the thing is the subject, use familiar to plus the person."
+   }
+  ],
+  "u": "Familiar works in two directions, and the preposition shows which. A person is familiar with something they know well, while something is familiar to a person who recognises it. It often follows look, sound or seem: her face looks familiar. Compared with well-known, familiar is more personal, describing what you yourself have met before rather than what everyone knows."
+ },
+ "favor": {
+  "mis": [
+   {
+    "w": "Can you make me a favor?",
+    "r": "Can you do me a favor?",
+    "why": "The fixed phrase is do someone a favor, not make."
+   },
+   {
+    "w": "Could I ask you for favor?",
+    "r": "Could I ask you a favor?",
+    "why": "Favor is countable here and needs an article; ask you a favor is the usual pattern."
+   }
+  ],
+  "u": "A favor is a kind act you do to help someone, often expecting nothing in return, though people say they owe you one. The standard phrases are do someone a favor and ask someone a favor. Favor is the American spelling; British English writes favour. In requests, Could you do me a favor? politely prepares the listener before the real request comes."
+ },
+ "force": {
+  "mis": [
+   {
+    "w": "The police used forces to open the door.",
+    "r": "The police used force to open the door.",
+    "why": "In the sense of physical power, force is uncountable."
+   },
+   {
+    "w": "They took the city with force.",
+    "r": "They took the city by force.",
+    "why": "The fixed phrase is by force."
+   }
+  ],
+  "u": "As a noun meaning physical strength, force is uncountable: the force of the explosion. Use force means violence or pressure, and by force means against someone's will. Compared with strength, which is a quality someone has, force is the power actually applied to something. In other senses it becomes countable, as in the armed forces, but that is a different meaning."
+ },
+ "giraffe": {
+  "mis": [
+   {
+    "w": "I saw many giraffe at the zoo.",
+    "r": "I saw many giraffes at the zoo.",
+    "why": "Giraffe is a regular countable noun with the plural giraffes."
+   },
+   {
+    "w": "A giraffe has a long nose to reach leaves.",
+    "r": "A giraffe has a long neck to reach leaves.",
+    "why": "Learners often mix up neck and nose; the giraffe is famous for its neck."
+   }
+  ],
+  "u": "A giraffe is the tallest land animal, found wild in African savannas and recognised by its long neck and patterned coat. The plural is giraffes, and a young one is a calf. Pronunciation often trips learners: stress falls on the second syllable in both British and American English. Camelopard is an old word that survives mainly in scientific or historical texts."
+ },
+ "horrible": {
+  "mis": [
+   {
+    "w": "The weather was very horrible.",
+    "r": "The weather was absolutely horrible.",
+    "why": "Horrible is already extreme, so absolutely or really sounds more natural than very."
+   },
+   {
+    "w": "I feel horribly today.",
+    "r": "I feel horrible today.",
+    "why": "After feel, a linking verb, use the adjective, not the adverb."
+   }
+  ],
+  "u": "Horrible describes something very unpleasant, from bad weather to a frightening accident. In everyday speech it is often a strong way to say bad, as in a horrible cold. It can also describe unkind people: Don't be horrible to your sister. Compared with terrible and awful, it is roughly as strong, and frightful sounds old-fashioned. Strong intensifiers like absolutely fit it better than very."
+ },
+ "illegal": {
+  "mis": [
+   {
+    "w": "It is unlegal to park here.",
+    "r": "It is illegal to park here.",
+    "why": "The negative prefix for legal is il-, not un-."
+   },
+   {
+    "w": "Smoking here is illegal for law.",
+    "r": "Smoking here is against the law.",
+    "why": "Say illegal on its own or against the law; illegal for law is not English."
+   }
+  ],
+  "u": "Illegal means not allowed by law, and the common pattern is it is illegal to do something. Learners sometimes form unlegal, but the correct prefix before l is il-. For rules that are not laws, such as in a game, people often say against the rules or not allowed instead. Unlawful sounds more formal and legal, while illicit suggests something secret or socially disapproved."
+ },
+ "immigrant": {
+  "mis": [
+   {
+    "w": "Many immigrants have left our country to work in Japan.",
+    "r": "Many emigrants have left our country to work in Japan.",
+    "why": "People leaving their own country are emigrants; immigrant takes the view of the country they move to."
+   },
+   {
+    "w": "Many immigrant live in this area.",
+    "r": "Many immigrants live in this area.",
+    "why": "Immigrant is countable, so use the plural after many."
+   }
+  ],
+  "u": "An immigrant is someone who has moved to another country to live there permanently, seen from the point of view of the new country. Emigrant describes the same person from the country they left. Migrant is broader and may include people moving temporarily for work. Because illegal immigrant can sound harsh, many writers now prefer undocumented immigrant."
+ },
+ "importance": {
+  "mis": [
+   {
+    "w": "Teachers stress the important of reading.",
+    "r": "Teachers stress the importance of reading.",
+    "why": "Important is an adjective; after the you need the noun importance."
+   },
+   {
+    "w": "This matter has a great importance.",
+    "r": "This matter is of great importance.",
+    "why": "Importance is uncountable; the natural pattern is be of great importance."
+   }
+  ],
+  "u": "Importance is the noun for being important, and it is uncountable. Typical patterns are the importance of something, be of great importance and attach importance to something. Compared with significance, which often suggests meaning or long-term effect, importance is the plainer, more general word. Avoid adding a; say it is of little importance rather than it has a little importance."
+ },
+ "informal": {
+  "mis": [
+   {
+    "w": "The meeting was unformal.",
+    "r": "The meeting was informal.",
+    "why": "The negative of formal uses the prefix in-, not un-."
+   },
+   {
+    "w": "Please dress informally clothes on Friday.",
+    "r": "Please wear informal clothes on Friday.",
+    "why": "Use the adjective informal before clothes, with the verb wear."
+   }
+  ],
+  "u": "Informal describes situations, clothing or language that are relaxed and not official. An informal meeting has no fixed agenda, and informal English uses contractions and everyday words. Casual is close but focuses more on clothes and attitude, while unofficial stresses the lack of formal approval. Dictionaries mark slang and chatty expressions as informal, so learners should use them carefully in essays."
+ },
+ "instructor": {
+  "mis": [
+   {
+    "w": "My instructor of driving is very patient.",
+    "r": "My driving instructor is very patient.",
+    "why": "English puts the skill before instructor as a compound noun."
+   },
+   {
+    "w": "She instructors yoga at the gym.",
+    "r": "She teaches yoga at the gym.",
+    "why": "Instructor is a noun; the verb you need here is teach or instruct."
+   }
+  ],
+  "u": "An instructor teaches a practical skill, such as driving, skiing, swimming or using a machine. The skill normally comes first, as in a yoga instructor. Teacher is the general word, especially for schools, while trainer is common in sport and companies. In American universities, instructor can also be a junior teaching title below professor."
+ },
+ "intention": {
+  "mis": [
+   {
+    "w": "I have no intention to move abroad.",
+    "r": "I have no intention of moving abroad.",
+    "why": "After have no intention, use of plus the -ing form."
+   },
+   {
+    "w": "It was not my intend to hurt you.",
+    "r": "It was not my intention to hurt you.",
+    "why": "Intend is a verb; after my you need the noun intention."
+   }
+  ],
+  "u": "An intention is what you plan or mean to do. The most common pattern is have no intention of doing something, which often sounds firm or even defiant. Good intentions are plans to do good things, often ones that fail. Intent is close but more formal and legal, as in with intent to steal. An aim is usually a longer-term goal."
+ },
+ "invention": {
+  "mis": [
+   {
+    "w": "The invention for the printing press changed history.",
+    "r": "The invention of the printing press changed history.",
+    "why": "Use of to say what was invented."
+   },
+   {
+    "w": "Penicillin was an important invention by Fleming.",
+    "r": "Penicillin was an important discovery by Fleming.",
+    "why": "Things that already exist in nature are discovered, not invented."
+   }
+  ],
+  "u": "An invention is a new device or method that someone creates, and the word also names the act of creating it, as in the invention of paper. Learners often confuse it with discovery, which means finding something that already existed, such as a planet or a medicine in nature. Innovation stresses improvement and new ideas in business. Invention can also mean a made-up story."
+ },
+ "jungle": {
+  "mis": [
+   {
+    "w": "We walked into jungle.",
+    "r": "We walked into the jungle.",
+    "why": "The jungle as a type of place usually takes the definite article."
+   },
+   {
+    "w": "There are many jungle animals in the forest of the jungle.",
+    "r": "There are many animals in the jungle.",
+    "why": "Jungle already means a thick tropical forest, so forest of the jungle is redundant."
+   }
+  ],
+  "u": "A jungle is a hot, wet tropical forest with very thick plants, where moving through is difficult. It usually appears with the: life in the jungle. Rainforest is the more scientific term and is common in environmental writing, while jungle sounds more dramatic and adventurous. Figuratively, a concrete jungle is a harsh city, and the law of the jungle means survival of the strongest."
+ },
+ "killer": {
+  "mis": [
+   {
+    "w": "The police caught the kill.",
+    "r": "The police caught the killer.",
+    "why": "Kill is the verb or the act; the person is the killer."
+   },
+   {
+    "w": "Heart disease is the first killer in the country.",
+    "r": "Heart disease is the biggest killer in the country.",
+    "why": "English says the biggest or number one killer, not the first."
+   }
+  ],
+  "u": "A killer is a person, animal or thing that causes death. With people it is wider than murderer, which implies a crime by law, while killer can also describe diseases, as in a silent killer. In informal speech killer can be an adjective meaning excellent, as in a killer app, but that is a separate use from the noun in this entry."
+ },
+ "laptop": {
+  "mis": [
+   {
+    "w": "I saved the file in my laptop.",
+    "r": "I saved the file on my laptop.",
+    "why": "Files and programs are on a computer, not in it."
+   },
+   {
+    "w": "Can I borrow your laptop computer for an hour?",
+    "r": "Can I borrow your laptop for an hour?",
+    "why": "Laptop already means a portable computer, so adding computer is usually unnecessary in everyday speech."
+   }
+  ],
+  "u": "A laptop is a portable computer you can use on your lap or carry in a bag. People say on my laptop for files and work, and a laptop is usually what someone takes to meetings or cafés. Notebook is a synonym, especially in product names, but it can be confused with a paper notebook. Desktop is the opposite: a computer that stays on a desk."
+ },
+ "management": {
+  "mis": [
+   {
+    "w": "The managements of the hotel changed last year.",
+    "r": "The management of the hotel changed last year.",
+    "why": "As the group that runs a business, management is not normally made plural."
+   },
+   {
+    "w": "I want to talk to the manage.",
+    "r": "I want to talk to the management.",
+    "why": "Manage is a verb; the people in control are the management or the manager."
+   }
+  ],
+  "u": "Management in this sense means the group of people who run a business, as in the hotel is under new management. It is a collective noun, so British English may use a plural verb, while American English usually prefers singular; either way, the noun itself rarely takes -s. Compared with administration, management sounds more like business, and leadership stresses guiding people rather than controlling operations."
+ },
+ "massage": {
+  "mis": [
+   {
+    "w": "I went to the spa to make a massage.",
+    "r": "I went to the spa to get a massage.",
+    "why": "Say get or have a massage for receiving one, and give for the therapist."
+   },
+   {
+    "w": "She gave me a massage on my shoulders very relaxed.",
+    "r": "She gave me a very relaxing massage on my shoulders.",
+    "why": "Relaxing describes the massage; relaxed describes how a person feels."
+   }
+  ],
+  "u": "A massage is the rubbing and pressing of muscles to relieve tension or pain. You get or have a massage as the client, and give someone a massage as the person doing it. The word is countable, as in two massages a month. Learners may confuse it with message, which is spelled with an e and stressed on the first syllable; in American English, massage is stressed on the second."
+ },
+ "mast": {
+  "mis": [
+   {
+    "w": "The flag was at the top of the ship's mask.",
+    "r": "The flag was at the top of the ship's mast.",
+    "why": "Mask covers the face; the pole on a ship is a mast."
+   },
+   {
+    "w": "That ship has three mast.",
+    "r": "That ship has three masts.",
+    "why": "Mast is countable, so use the plural after three."
+   }
+  ],
+  "u": "A mast is the tall vertical pole on a ship or boat that holds the sails. In wider use, a radio or phone mast is a tall metal structure carrying antennas. The flag at half-mast shows mourning. Pole is the general word for any long thin piece of wood or metal, while spar is a technical sailing term that includes horizontal poles too."
+ },
+ "mosquito": {
+  "mis": [
+   {
+    "w": "I was eaten by a mosquito last night.",
+    "r": "I was bitten by a mosquito last night.",
+    "why": "Mosquitoes bite; use bitten, not eaten."
+   },
+   {
+    "w": "There are many mosquitos near the lake.",
+    "r": "There are many mosquitoes near the lake.",
+    "why": "The standard plural is mosquitoes, with -es."
+   }
+  ],
+  "u": "A mosquito is a small flying insect whose females bite people and animals to drink blood, sometimes spreading diseases like malaria and dengue. The usual plural is mosquitoes, though mosquitos also appears. Common compounds include mosquito net, mosquito bite and mosquito repellent. Gnat is a different tiny fly that usually does not bite, and skeeter or mozzie are informal regional words."
+ },
+ "muscle": {
+  "mis": [
+   {
+    "w": "I pulled a muscule in my leg.",
+    "r": "I pulled a muscle in my leg.",
+    "why": "The spelling is muscle; the c is silent."
+   },
+   {
+    "w": "Swimming is good for build muscle.",
+    "r": "Swimming is good for building muscle.",
+    "why": "After the preposition for, use the -ing form of the verb."
+   }
+  ],
+  "u": "A muscle is a body tissue that contracts to move parts of the body, and it is countable for individual ones: the muscles in your back. It becomes uncountable when talking about the amount of muscle tissue, as in build muscle or lose muscle. The c is silent, so it sounds like mussel, the shellfish. Figuratively, muscle can mean power or influence."
+ },
+ "nation": {
+  "mis": [
+   {
+    "w": "The all nation watched the match.",
+    "r": "The whole nation watched the match.",
+    "why": "Use the whole nation; all comes before the article, as in all the nation, which is less natural."
+   },
+   {
+    "w": "Vietnam is a nation which people love football.",
+    "r": "Vietnam is a nation whose people love football.",
+    "why": "Use whose to show possession in a relative clause."
+   }
+  ],
+  "u": "A nation is a country considered as its people, culture and government together. Country is the everyday word and often focuses on land, while nation stresses shared identity and is common in speeches and news, as in the nation mourns. State highlights the political system. In phrases like the United Nations, the word refers to countries as members of an organisation."
+ },
+ "occasion": {
+  "mis": [
+   {
+    "w": "We use the best plates in special occasions.",
+    "r": "We use the best plates on special occasions.",
+    "why": "Occasion takes on, not in."
+   },
+   {
+    "w": "I met him in an occassion.",
+    "r": "I met him on one occasion.",
+    "why": "Occasion is spelled with two c's and one s, and needs on."
+   }
+  ],
+  "u": "An occasion is a particular time when something happens, especially an important or special event such as a wedding or birthday. The preposition is on: on that occasion, on special occasions. Event is more general and can be planned by others, while occasion often suggests personal importance. To rise to the occasion means to perform well when it matters. Note the spelling with double c and single s."
+ },
+ "odor": {
+  "mis": [
+   {
+    "w": "The flowers give off a strong odor of sweet.",
+    "r": "The flowers give off a strong, sweet odor.",
+    "why": "Describe the odor with an adjective before the noun, not of plus an adjective."
+   },
+   {
+    "w": "This perfume has a lovely odor.",
+    "r": "This perfume has a lovely scent.",
+    "why": "Odor often sounds unpleasant; for perfume, scent or fragrance is more natural."
+   }
+  ],
+  "u": "Odor is a formal or technical word for a smell, often used in science, health and product labels, as in body odor or odor control. Although it can be neutral, it frequently suggests something unpleasant, so scent, fragrance or aroma suit nice smells better. Stench is very strong and bad. Odor is the American spelling; British English writes odour."
+ },
+ "oven": {
+  "mis": [
+   {
+    "w": "Put the cake on the oven for forty minutes.",
+    "r": "Put the cake in the oven for forty minutes.",
+    "why": "Food goes inside an oven, so use in."
+   },
+   {
+    "w": "Open the oven to 180 degrees.",
+    "r": "Preheat the oven to 180 degrees.",
+    "why": "You preheat or set an oven to a temperature, not open it."
+   }
+  ],
+  "u": "An oven is an enclosed box for baking, roasting or heating food. Food goes in the oven, and recipes ask you to preheat the oven first. A stove or cooker often includes both the oven and the burners on top, while a microwave oven heats food quickly using waves. A kiln is a very hot oven for pottery or bricks, not for cooking."
+ },
+ "parachute": {
+  "mis": [
+   {
+    "w": "He jumped from the plane with parachute.",
+    "r": "He jumped from the plane with a parachute.",
+    "why": "Parachute is countable and needs an article."
+   },
+   {
+    "w": "The soldiers landed by parachutes.",
+    "r": "The soldiers landed by parachute.",
+    "why": "After by for a means of transport or delivery, use the noun without an article or plural."
+   }
+  ],
+  "u": "A parachute is a large piece of fabric that opens to slow someone's fall from an aircraft. You open or pull a parachute, and supplies can be dropped by parachute. Chute is a short, informal form. In business, a golden parachute is a large payment to a top executive who loses their job. The word is stressed on the first syllable."
+ },
+ "passion": {
+  "mis": [
+   {
+    "w": "He has a passion about cooking.",
+    "r": "He has a passion for cooking.",
+    "why": "The usual preposition is for."
+   },
+   {
+    "w": "She talks with a lot of passions.",
+    "r": "She talks with a lot of passion.",
+    "why": "As a strong feeling, passion is uncountable here."
+   }
+  ],
+  "u": "Passion is a very strong positive feeling about an activity or idea, and the usual pattern is a passion for something. It is uncountable for the feeling, but countable when it names the thing you love: football is his great passion. Enthusiasm is milder and more temporary, while passion suggests deep, lasting commitment. It can also describe romantic desire."
+ },
+ "performance": {
+  "mis": [
+   {
+    "w": "The band made an amazing performance.",
+    "r": "The band gave an amazing performance.",
+    "why": "With performance, English uses give or put on, not make."
+   },
+   {
+    "w": "We went to see a performance about Swan Lake.",
+    "r": "We went to see a performance of Swan Lake.",
+    "why": "A performance is of a particular work."
+   }
+  ],
+  "u": "A performance is an act of entertaining an audience, such as a play, concert or dance. Artists give or put on a performance, and the audience sees or watches one. It is a performance of a specific work. Show is more informal and general, while concert is only for music. Performance also means how well someone does a job, but that is a different sense."
+ },
+ "popcorn": {
+  "mis": [
+   {
+    "w": "I bought two popcorns at the cinema.",
+    "r": "I bought two bags of popcorn at the cinema.",
+    "why": "Popcorn is uncountable; count it with bags, boxes or buckets."
+   },
+   {
+    "w": "The popcorn are delicious.",
+    "r": "The popcorn is delicious.",
+    "why": "As an uncountable noun, popcorn takes a singular verb."
+   }
+  ],
+  "u": "Popcorn is a snack made by heating corn kernels until they burst. It is uncountable, so we say some popcorn or a bucket of popcorn, never two popcorns. It is strongly linked with cinemas and watching films at home. Kettle corn is a sweet-and-salty variety. Figuratively, a popcorn movie is light entertainment that is fun rather than serious."
+ },
+ "port": {
+  "mis": [
+   {
+    "w": "The ship arrived to the port in the morning.",
+    "r": "The ship arrived at the port in the morning.",
+    "why": "After arrive, use at or in, never to."
+   },
+   {
+    "w": "Hai Phong is a important port.",
+    "r": "Hai Phong is an important port.",
+    "why": "Use an before a vowel sound such as important."
+   }
+  ],
+  "u": "A port is a town or area by the sea or a river where ships load and unload, and in port means a ship is docked there. Harbour or harbor refers more to the sheltered water itself, while port stresses the town and its trade. A dock is the specific place where a ship stops. Port also has other meanings, such as a computer socket."
+ },
+ "portrait": {
+  "mis": [
+   {
+    "w": "The museum has a portrait about the founder.",
+    "r": "The museum has a portrait of the founder.",
+    "why": "A portrait shows a person, so use of."
+   },
+   {
+    "w": "She drew a portrait for herself.",
+    "r": "She drew a self-portrait.",
+    "why": "A picture of yourself made by you is a self-portrait."
+   }
+  ],
+  "u": "A portrait is a painting, drawing or photograph of a person, usually focusing on the face and shoulders. Artists paint or draw a portrait, and the subject sits for it. Picture is the general word, while portrait stresses that the person is the main subject. In printing and phone screens, portrait also means a tall rather than wide layout, the opposite of landscape."
+ },
+ "poster": {
+  "mis": [
+   {
+    "w": "We sticked posters on the wall.",
+    "r": "We stuck posters on the wall.",
+    "why": "The past tense of stick is stuck, not sticked."
+   },
+   {
+    "w": "Put the poster at the wall.",
+    "r": "Put the poster on the wall.",
+    "why": "Things fixed to a wall's surface are on it."
+   }
+  ],
+  "u": "A poster is a large printed picture or notice put on a wall to decorate or to advertise something. We put up, stick up or hang a poster, and it is on the wall. A placard is usually carried at a protest, while a notice gives information rather than decoration. Poster child means someone who represents a cause, sometimes ironically."
+ },
+ "posture": {
+  "mis": [
+   {
+    "w": "Sitting all day gives me a bad postures.",
+    "r": "Sitting all day gives me bad posture.",
+    "why": "For the general way you hold your body, posture is uncountable."
+   },
+   {
+    "w": "Please keep your posture straightly.",
+    "r": "Please keep your back straight.",
+    "why": "Use the adjective straight for a body part; English talks about a straight back or good posture."
+   }
+  ],
+  "u": "Posture is the way you hold your body when standing or sitting, as in good posture or poor posture. It is usually uncountable in this sense, but countable for a particular position: a relaxed posture. Stance is more about how you stand, often in sport, while bearing suggests a dignified way of moving. In politics, posture can also mean an attitude or official position."
+ },
+ "pot": {
+  "mis": [
+   {
+    "w": "She cooked the soup on a large pot.",
+    "r": "She cooked the soup in a large pot.",
+    "why": "Food is cooked inside a pot, so use in."
+   },
+   {
+    "w": "Can you wash these pot?",
+    "r": "Can you wash these pots?",
+    "why": "After these, a countable noun must be plural."
+   }
+  ],
+  "u": "A pot is a deep, round container used for cooking soups, stews and rice, usually with a lid. A pan is wider and shallower, so you fry in a pan but boil in a pot. Pots and pans is the common phrase for kitchen equipment. In British English a pot of tea is a teapot full of tea, and pot can also hold plants, as in a flower pot."
+ }
+}

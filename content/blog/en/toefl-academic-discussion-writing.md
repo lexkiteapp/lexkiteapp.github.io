@@ -205,3 +205,5 @@ Yes. Personal or invented examples are normal in this task, as long as they are 
 ### Should I write a conclusion?
 
 A one-line close is helpful when you have time, but it is optional. Never write a separate concluding paragraph that repeats everything; with only 10 minutes, that space is better used for your example.
+
+Still choosing your test? See how the two formats differ in [TOEFL vs IELTS](/en/blog/toefl-vs-ielts/).

@@ -167,6 +167,8 @@ Save the phrases you like in your [phrase notebook](/app/#/phrases), and browse 
 
 Practise saying your answer aloud. Open the [interview lesson](/app/#/confidence/interview) and read the dialogue, then say your own three-part answer in the same rhythm. For a fuller conversation, try the [marketing interview role-play](/app/#/roleplay/marketing-interview) and answer the opening question out loud before moving on. Treat it as speaking practice, not a promise about how any real interview will go.
 
+Software engineers can continue with our guide to [tech interview English](/en/blog/tech-interview-english-for-software-engineers/) for the technical rounds.
+
 {{cta: /app/#/roleplay/marketing-interview | Rehearse your opening answer in a realistic interview conversation}}
 
 {{youtube: | Suggested video: a candidate gives a 75-second Present-Past-Future answer, then a version with a natural pause and tone}}

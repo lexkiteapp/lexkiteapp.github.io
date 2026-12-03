@@ -6,7 +6,7 @@
 // Dùng: node scripts/test/words-noindex-dyn.mjs [dist] [dist-words]
 import fs from 'node:fs'; import path from 'node:path'; import zlib from 'node:zlib';
 const F = await import('../../functions/[lang]/words/[[path]].js');
-const { onRequest, SHARD_N, SHARD_MAX, MARK, shardOf, shardPath, fillShell, pageFromShard, R2_LANGS } = F;
+const { onRequest, SHARD_TIMEOUT_MS, R2_TIMEOUT_MS, SHARD_N, SHARD_MAX, MARK, shardOf, shardPath, fillShell, pageFromShard, R2_LANGS } = F;
 let bad = 0; const ok = (c, m) => { console.log(`${c ? '✓' : '✗'} words-noindex-dyn: ${m}`); if (!c) bad++; };
 const NEXT = new Response('static'), next = async () => NEXT, GZ = 16 * 1024;
 const call = (url, env, method = 'GET') => { const u = new URL(url), s = u.pathname.split('/').filter(Boolean); return onRequest({ request: new Request(url, { method }), env, params: { lang: s[0], path: s.slice(2) }, next, waitUntil: () => {} }); };
@@ -30,6 +30,9 @@ r = await call('https://lexkite.com/ko/words/apple', { ASSETS: assets() }); ok(r
 r = await call('https://lexkite.com/ko/words/apple', { WORDS: r2none, ASSETS: assets() }, 'HEAD'); ok(r.status === 200 && (await r.text()) === '', 'HEAD → 200 không thân');
 ok(await call('https://lexkite.com/ko/words/appl', { WORDS: r2none, ASSETS: assets() }) === NEXT, 'slug là tiền tố của slug khác nhưng không có dòng → next() (không khớp nhầm apple/apple-pie)');
 ok(await call('https://lexkite.com/ja/words/apple', { WORDS: r2none, ASSETS: assets() }) === NEXT, 'shard của ngôn ngữ khác không có (404) → next()');
+{ const slow = { fetch: async req => { await new Promise(res => setTimeout(res, 2200)); return assets().fetch(req); } }; // live 3/12: lần đầu 0,4–2 s → trước đây quá trần 1,5 s → 404 bị cache
+  const rs = await call('https://lexkite.com/ko/words/apple', { WORDS: r2none, ASSETS: slow }); ok(rs !== NEXT && rs.status === 200, `shard tải chậm 2,2 s vẫn 200 (trần shard ${SHARD_TIMEOUT_MS} ms > trần R2 ${R2_TIMEOUT_MS} ms)`); }
+ok(SHARD_TIMEOUT_MS >= 5000, 'trần chờ shard ≥ 5 s (shard 5–9 MB, lần đầu chưa có cache biên)');
 ok(await call('https://lexkite.com/ko/words/apple', { WORDS: r2none, ASSETS: assets(true) }) === NEXT, 'ASSETS ném lỗi → next() (không 5xx)');
 ok(await call('https://lexkite.com/ko/words/apple', { WORDS: r2none, ASSETS: assets(), WORDS_R2: '0' }) === NEXT, 'cầu dao WORDS_R2=0 → next()');
 ok(await call('https://lexkite.com/ko/words/', { WORDS: r2none, ASSETS: assets() }) === NEXT, 'mục lục không có trên R2 → next() (không đọc shard)');

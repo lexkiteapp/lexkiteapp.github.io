@@ -11,6 +11,8 @@ const SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 // Trang noindex dựng động (docs/specs/words-noindex-dynamic.md): build ghi phần riêng của trang vào shard NDJSON tĩnh trên Pages
 // /<lang>/words/_n/<0..SHARD_N-1>.ndjson – dòng 0 {"shell":khung có chỗ trống MARK}, mỗi dòng sau {"s":slug,"v":[giá trị theo thứ tự chỗ trống]}
 // (hoặc {"s":slug,"f":html đủ} khi không tách được). R2 không có khoá → đọc shard qua env.ASSETS (asset tĩnh: không thêm lượt Function, không tốn R2).
+// Shard 5–9 MB: lần đầu (chưa có cache biên) đo live 0,4–2 s → KHÔNG dùng chung trần 1,5 s của R2 (quá giờ → 404 bị Cache Rule giữ 5', 3/12).
+export const SHARD_TIMEOUT_MS = 8000;
 export const SHARD_N = 8, MARK = '\uE000', SHARD_MAX = 20 * 1024 * 1024;
 /** Shard của slug: FNV-1a 32 bit mod SHARD_N (build dùng chung hàm này). */
 export function shardOf(slug) { let h = 0x811c9dc5; for (let i = 0; i < slug.length; i++) { h ^= slug.charCodeAt(i); h = Math.imul(h, 0x01000193) >>> 0; } return h % SHARD_N; }
@@ -70,9 +72,9 @@ export async function onRequest(context) {
 async function fromShard(context, url, lang, slug, cache, ck) {
   const { request, env } = context;
   if (!env.ASSETS) return null;
-  const r = await withTimeout(env.ASSETS.fetch(new Request(url.origin + shardPath(lang, slug), { method: 'GET' })), R2_TIMEOUT_MS);
-  if (!r || !r.ok) return null;
-  const html = pageFromShard(await withTimeout(r.arrayBuffer(), R2_TIMEOUT_MS), slug);
+  const buf = await withTimeout(env.ASSETS.fetch(new Request(url.origin + shardPath(lang, slug), { method: 'GET' })).then(r => (r && r.ok ? r.arrayBuffer() : null)), SHARD_TIMEOUT_MS); // một trần chung cho tải + đọc thân
+  if (!buf) return null;
+  const html = pageFromShard(buf, slug);
   if (!html) return null;
   const headers = { 'content-type': 'text/html; charset=utf-8', 'cache-control': CACHE_CONTROL, 'x-robots-tag': 'noindex', ...SECURITY_HEADERS };
   const res = new Response(html, { status: 200, headers });

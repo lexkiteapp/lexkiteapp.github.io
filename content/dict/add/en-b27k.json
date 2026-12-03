@@ -1,0 +1,752 @@
+{
+ "abdominal": {
+  "mis": [
+   {
+    "w": "I have a sharp pain in my abdominal.",
+    "r": "I have a sharp pain in my abdomen.",
+    "why": "Abdominal is an adjective; the body part itself is the noun abdomen."
+   },
+   {
+    "w": "She does abdomen exercises every morning.",
+    "r": "She does abdominal exercises every morning.",
+    "why": "Before a noun you need the adjective abdominal, not the noun abdomen."
+   }
+  ],
+  "u": "Abdominal is the formal, medical way to talk about the belly area, so it appears in clinics, sports science and news reports. In everyday speech people usually say stomach pain or tummy ache, and abdominal pain sounds like a doctor's description. It almost always comes before a noun (abdominal muscles, abdominal surgery). Gym talk shortens the muscles to abs, which is informal."
+ },
+ "abnormal": {
+  "mis": [
+   {
+    "w": "His reaction was completely unnormal.",
+    "r": "His reaction was completely abnormal.",
+    "why": "English has no word unnormal; the negative form of normal is abnormal."
+   },
+   {
+    "w": "It is abnormal hot for December.",
+    "r": "It is abnormally hot for December.",
+    "why": "To modify the adjective hot you need the adverb abnormally."
+   }
+  ],
+  "u": "Abnormal suggests that something differs from the usual pattern in a way that may signal a problem, which is why doctors, scientists and engineers use it for test results, cells or readings. Unusual is more neutral and can even be positive. Calling a person or their choices abnormal can sound harsh or judgemental, so speakers often prefer unusual or uncommon in social situations."
+ },
+ "absorption": {
+  "mis": [
+   {
+    "w": "The absorbtion of iron is affected by vitamin C.",
+    "r": "The absorption of iron is affected by vitamin C.",
+    "why": "The verb is absorb, but the noun is spelled with p: absorption."
+   },
+   {
+    "w": "Fibre slows the absorption from sugar.",
+    "r": "Fibre slows the absorption of sugar.",
+    "why": "The substance that is taken in follows of, not from."
+   }
+  ],
+  "u": "Absorption is mostly uncountable and belongs to science, medicine and technical writing: the absorption of nutrients, light or sound. It names the process, while absorbent describes a material that takes in liquid well, and absorbing describes something very interesting. Compared with uptake, which is common in biology, absorption is the broader everyday term. Watch the spelling change from absorb to absorption."
+ },
+ "abstinence": {
+  "mis": [
+   {
+    "w": "He chose abstinence of alcohol for a year.",
+    "r": "He chose abstinence from alcohol for a year.",
+    "why": "Abstinence takes the preposition from, like the verb abstain from."
+   },
+   {
+    "w": "Many monks abstinence from meat.",
+    "r": "Many monks abstain from meat.",
+    "why": "Abstinence is a noun; the verb you need is abstain."
+   }
+  ],
+  "u": "Abstinence is an uncountable noun for deliberately not doing something you might want, usually drinking alcohol, eating certain food or having sex. It sounds formal and is common in health, religious and medical contexts. Restraint is wider and means controlling yourself in general, while abstention usually refers to choosing not to vote. The related adjective is abstinent."
+ },
+ "admiration": {
+  "mis": [
+   {
+    "w": "I have great admiration to my teacher.",
+    "r": "I have great admiration for my teacher.",
+    "why": "Admiration is followed by for when you name the person or thing admired."
+   },
+   {
+    "w": "She looked at the painting with an admiration.",
+    "r": "She looked at the painting with admiration.",
+    "why": "Admiration is uncountable here, so it takes no article."
+   }
+  ],
+  "u": "Admiration mixes respect with a warm sense of wonder, so you feel it for skills, courage or beauty rather than for power alone. It is uncountable: you have, feel or express admiration for someone. Respect can be more formal or dutiful, and you may respect a rule without admiring it. Phrases like in admiration or a look of admiration describe how someone watches or listens."
+ },
+ "adorable": {
+  "mis": [
+   {
+    "w": "She adorable her grandson.",
+    "r": "She adores her grandson.",
+    "why": "Adorable is an adjective; the verb meaning love deeply is adore."
+   },
+   {
+    "w": "Look at that puppy! What an adorable!",
+    "r": "Look at that puppy! How adorable!",
+    "why": "Adorable is an adjective, so after what an you need a noun; otherwise use how."
+   }
+  ],
+  "u": "Adorable is informal and affectionate, used mostly for babies, small animals, children's clothes or a sweet gesture. It is stronger than cute and often comes with absolutely or so. When you call an adult adorable, it can sound loving or slightly teasing, depending on the relationship. In formal writing it is rare, because it expresses a personal, emotional reaction."
+ },
+ "algebra": {
+  "mis": [
+   {
+    "w": "I can't understand the algebras in this book.",
+    "r": "I can't understand the algebra in this book.",
+    "why": "As a school subject, algebra is uncountable and has no plural."
+   },
+   {
+    "w": "She is very good in algebra.",
+    "r": "She is very good at algebra.",
+    "why": "With school subjects and skills, English says good at."
+   }
+  ],
+  "u": "Algebra is usually uncountable when it means the school subject or general method of using letters for unknown numbers. Only in advanced mathematics do people speak of an algebra or algebras as particular systems. The adjective is algebraic, as in an algebraic expression. Students in the US study math, while British students study maths, and algebra is one branch of either."
+ },
+ "alkali": {
+  "mis": [
+   {
+    "w": "This cleaning liquid is very alkali.",
+    "r": "This cleaning liquid is very alkaline.",
+    "why": "Alkali is a noun; to describe a substance you need the adjective alkaline."
+   },
+   {
+    "w": "Sodium hydroxide is strong alkali.",
+    "r": "Sodium hydroxide is a strong alkali.",
+    "why": "Alkali is a countable noun here, so the singular needs an article."
+   }
+  ],
+  "u": "Alkali is mainly a school and laboratory word. Every alkali is a base, but chemists use alkali for a base that dissolves in water, such as sodium hydroxide. It is countable, with the plural alkalis, and the adjective is alkaline, which you also see on batteries and in talk about soil or water. Its natural partner in sentences is acid."
+ },
+ "altitude": {
+  "mis": [
+   {
+    "w": "The plane was flying in a high altitude.",
+    "r": "The plane was flying at a high altitude.",
+    "why": "With altitude, English uses the preposition at."
+   },
+   {
+    "w": "The altitude of the tower is 300 metres.",
+    "r": "The height of the tower is 300 metres.",
+    "why": "Altitude is measured from sea level; for how tall a building is, use height."
+   }
+  ],
+  "u": "Altitude means height above sea level and is typical of flying, mountaineering and geography. Pilots climb to a cruising altitude, and climbers suffer altitude sickness. For the height of a fixed point of land, elevation is also common, while height is the general word for how tall something is from its base. The phrase at high altitude often appears without an article."
+ },
+ "amplitude": {
+  "mis": [
+   {
+    "w": "The amplitude is the distance between two crests of a wave.",
+    "r": "The wavelength is the distance between two crests of a wave.",
+    "why": "Amplitude is the height of a wave from its middle line; the distance between crests is wavelength."
+   },
+   {
+    "w": "This sound has a very big amplitude.",
+    "r": "This sound has a very large amplitude.",
+    "why": "Amplitude normally collocates with large, high or small rather than big."
+   }
+  ],
+  "u": "Amplitude is a technical noun from physics and engineering, describing how far a wave or vibration moves from its resting position. In sound, a larger amplitude means a louder sound, while frequency controls pitch. Students often mix it up with wavelength. In rare formal writing amplitude can also mean breadth or scope, but learners will mostly meet it in science lessons."
+ },
+ "anticoagulant": {
+  "mis": [
+   {
+    "w": "My father takes anticoagulant every evening.",
+    "r": "My father takes an anticoagulant every evening.",
+    "why": "Anticoagulant is a countable noun, so the singular needs an article or a plural form."
+   },
+   {
+    "w": "Anticoagulants dissolve the clots that are already in your blood.",
+    "r": "Anticoagulants stop new clots from forming in your blood.",
+    "why": "Anticoagulants prevent clotting; drugs that break down existing clots have a different name."
+   }
+  ],
+  "u": "Anticoagulant is a medical term found on prescriptions, patient leaflets and hospital notes. Doctors say a patient is on anticoagulants, while ordinary people usually call these drugs blood thinners, even though they do not really make blood thinner. The word also works as an adjective, as in anticoagulant therapy. Because these medicines increase bleeding risk, the word often appears in warnings before surgery."
+ },
+ "aorta": {
+  "mis": [
+   {
+    "w": "An aorta carries blood from the heart to the body.",
+    "r": "The aorta carries blood from the heart to the body.",
+    "why": "Each person has only one aorta, so it takes the definite article."
+   },
+   {
+    "w": "The aorta is the largest vein in the body.",
+    "r": "The aorta is the largest artery in the body.",
+    "why": "Veins carry blood back to the heart; the aorta is an artery carrying blood away from it."
+   }
+  ],
+  "u": "Aorta is an anatomy term used in biology lessons and medicine. Because there is only one, it almost always appears as the aorta, often with a word for its section, such as ascending, descending or abdominal. The adjective is aortic, as in an aortic valve. In general conversation people rarely use it unless they are talking about a specific diagnosis or operation."
+ },
+ "approximation": {
+  "mis": [
+   {
+    "w": "The figure is a close approximate.",
+    "r": "The figure is a close approximation.",
+    "why": "Approximate is an adjective or verb; the noun is approximation."
+   },
+   {
+    "w": "This is only an approximation about the total cost.",
+    "r": "This is only an approximation of the total cost.",
+    "why": "Approximation is followed by of or to, not about."
+   }
+  ],
+  "u": "An approximation is a value, description or model that is close enough to be useful but not exact. It is common in maths, science and careful academic writing, often with rough, close or good. An estimate is the everyday word for a calculated guess, especially about prices or time. Something can also be an approximation to the truth, meaning it resembles it imperfectly."
+ },
+ "aquarium": {
+  "mis": [
+   {
+    "w": "I keep three goldfish in an aquarius.",
+    "r": "I keep three goldfish in an aquarium.",
+    "why": "Aquarius is a star sign; the glass tank for fish is an aquarium."
+   },
+   {
+    "w": "There are many fishes in my aquarium.",
+    "r": "There are many fish in my aquarium.",
+    "why": "For several fish of a group, the normal plural is fish."
+   }
+  ],
+  "u": "Aquarium has two common uses: a glass tank at home or in an office, and a public building where people go to see sea life. For the small home tank, fish tank is more casual. The usual plural is aquariums, though aquaria appears in scientific writing. You keep fish in an aquarium, but you visit or go to the aquarium as an attraction."
+ },
+ "argumentation": {
+  "mis": [
+   {
+    "w": "We had a loud argumentation with our neighbours.",
+    "r": "We had a loud argument with our neighbours.",
+    "why": "Argumentation means reasoning, not a quarrel; a disagreement between people is an argument."
+   },
+   {
+    "w": "His argumentations in the essay are weak.",
+    "r": "His argumentation in the essay is weak.",
+    "why": "Argumentation is normally uncountable, so it takes no plural and a singular verb."
+   }
+  ],
+  "u": "Argumentation is a formal, academic word for the process or skill of building reasons to support a conclusion. It belongs to essays, law, philosophy and debate teaching. It is usually uncountable, while argument is countable and can mean either a single line of reasoning or an angry disagreement. If you simply mean a reason, argument or point sounds more natural than argumentation."
+ },
+ "arrogance": {
+  "mis": [
+   {
+    "w": "I can't stand his arrogant any more.",
+    "r": "I can't stand his arrogance any more.",
+    "why": "After his you need the noun arrogance, not the adjective arrogant."
+   },
+   {
+    "w": "She has an arrogance when she talks to staff.",
+    "r": "She is arrogant when she talks to staff.",
+    "why": "Arrogance is uncountable; to describe a person's behaviour, the adjective arrogant is more natural."
+   }
+  ],
+  "u": "Arrogance is always critical: it describes behaving as if you are more important or cleverer than others. Confidence is positive, and pride can be good or bad, but arrogance is never a compliment. It is uncountable and often appears in phrases such as the arrogance to do something or the sheer arrogance of it. The adjective arrogant is often more natural when describing people directly."
+ },
+ "axiom": {
+  "mis": [
+   {
+    "w": "The earth turns on its axiom once a day.",
+    "r": "The earth turns on its axis once a day.",
+    "why": "An axis is a line something turns around; an axiom is a statement accepted as true."
+   },
+   {
+    "w": "It is an axiom which customers want good service.",
+    "r": "It is an axiom that customers want good service.",
+    "why": "The content of an axiom is introduced with that, not which."
+   }
+  ],
+  "u": "In mathematics and logic, an axiom is a starting statement that is assumed true and used to prove other things. In general writing it means a widely accepted principle, often in the pattern it is an axiom that. A maxim is a short rule for behaviour, and a truism is so obvious that it is hardly worth saying. The adjective axiomatic means self-evident."
+ },
+ "babysitter": {
+  "mis": [
+   {
+    "w": "Our baby sister comes every Friday night.",
+    "r": "Our babysitter comes every Friday night.",
+    "why": "The person who looks after children is a babysitter; baby sister means a younger sister."
+   },
+   {
+    "w": "Can you babysitter the kids tonight?",
+    "r": "Can you babysit the kids tonight?",
+    "why": "Babysitter is the person; the action is the verb babysit."
+   }
+  ],
+  "u": "A babysitter looks after children for a few hours, usually in the family's home while the parents go out, and is often a teenager or neighbour. A nanny works regularly, often full-time, and a childminder, mainly in British English, cares for children in her own home. The verb is babysit, with the past babysat. You can also write baby-sitter, but babysitter is more common."
+ },
+ "basalt": {
+  "mis": [
+   {
+    "w": "The cliffs are made of basalts rock.",
+    "r": "The cliffs are made of basalt rock.",
+    "why": "When basalt describes another noun, it stays singular."
+   },
+   {
+    "w": "Basalt forms when magma cools slowly deep underground.",
+    "r": "Basalt forms when lava cools quickly at or near the surface.",
+    "why": "Slow cooling underground produces coarse rock like granite; basalt cools fast, so its grains are tiny."
+   }
+  ],
+  "u": "Basalt is a geology term for the dark, fine-grained rock made from cooled lava. As a material it is uncountable, but geologists sometimes say basalts when comparing different types. It is often contrasted with granite, which is lighter in colour and forms underground. The adjective basaltic appears in technical descriptions, and famous sights like the Giant's Causeway are known for their basalt columns."
+ },
+ "bizarre": {
+  "mis": [
+   {
+    "w": "We bought spices and carpets at the bizarre.",
+    "r": "We bought spices and carpets at the bazaar.",
+    "why": "A market is a bazaar; bizarre is an adjective meaning very strange."
+   },
+   {
+    "w": "His explanation was a very bizarre.",
+    "r": "His explanation was very bizarre.",
+    "why": "Bizarre is an adjective, so it needs no article unless a noun follows."
+   }
+  ],
+  "u": "Bizarre is stronger than strange or odd: it describes something so unusual that it is hard to explain or believe. It is neutral to slightly negative and suits news stories, accidents and behaviour. Weird is more informal and conversational. A common pattern is it is bizarre that, and the adverb bizarrely often introduces a surprising fact at the start of a sentence."
+ },
+ "bomber": {
+  "mis": [
+   {
+    "w": "A fighter is a large plane that drops bombs on targets.",
+    "r": "A bomber is a large plane that drops bombs on targets.",
+    "why": "A fighter attacks other aircraft; a plane built to drop bombs is a bomber."
+   },
+   {
+    "w": "The bomb plane attacked the bridge at night.",
+    "r": "The bomber attacked the bridge at night.",
+    "why": "English uses the single noun bomber, not bomb plane, for this aircraft."
+   }
+  ],
+  "u": "In this sense a bomber is a military aircraft designed to carry and drop bombs, and the word is common in history books, war films and news about air forces. The second b is silent, so it is pronounced BOM-er. Context matters, because the same word can describe a person who plants bombs. A bomber jacket is a short fashion jacket based on pilots' clothing."
+ },
+ "carcinoma": {
+  "mis": [
+   {
+    "w": "He was diagnosed of carcinoma last year.",
+    "r": "He was diagnosed with carcinoma last year.",
+    "why": "The verb diagnose takes with before the illness."
+   },
+   {
+    "w": "Luckily, the doctor said it was a benign carcinoma.",
+    "r": "Luckily, the doctor said it was a benign tumour.",
+    "why": "A carcinoma is by definition malignant; a harmless growth is a benign tumour."
+   }
+  ],
+  "u": "Carcinoma is a precise medical term for cancer that starts in the cells lining organs and skin, so it appears in pathology reports and research papers rather than casual talk. Patients and journalists usually just say cancer. It is often preceded by the cell type or organ, as in squamous cell carcinoma. The usual plural is carcinomas, and the adjective carcinomatous is very technical."
+ },
+ "censor": {
+  "mis": [
+   {
+    "w": "My phone has a light censor that dims the screen.",
+    "r": "My phone has a light sensor that dims the screen.",
+    "why": "A device that detects light or movement is a sensor; a censor is a person who removes content."
+   },
+   {
+    "w": "The censor of the newspaper lasted ten years.",
+    "r": "The censorship of the newspaper lasted ten years.",
+    "why": "For the system or process of controlling content, use censorship."
+   }
+  ],
+  "u": "A censor is an official who checks books, films, letters or news and removes parts considered offensive or dangerous. People often speak of the censors in the plural, as a group or authority. The process is censorship, and censor is also a verb. Do not confuse it with censure, which means to criticise formally, or with sensor, a device that detects light, heat or movement."
+ },
+ "chromatin": {
+  "mis": [
+   {
+    "w": "Chromatins are made of DNA and proteins.",
+    "r": "Chromatin is made of DNA and proteins.",
+    "why": "Chromatin is an uncountable mass noun, so it takes a singular verb."
+   },
+   {
+    "w": "During mitosis, each chromatin splits into two.",
+    "r": "During mitosis, each chromosome splits into two chromatids.",
+    "why": "Chromatin is the material; the separate units that divide are chromosomes and their chromatids."
+   }
+  ],
+  "u": "Chromatin is a biology term for the mix of DNA and proteins found in the nucleus. It is uncountable, so you talk about chromatin, not a chromatin. Learners often confuse it with chromosome, the structure that chromatin forms when a cell divides, and chromatid, one of the two copies of a chromosome. Research articles discuss how chromatin structure affects which genes are active."
+ },
+ "classification": {
+  "mis": [
+   {
+    "w": "The classification for animals is based on shared features.",
+    "r": "The classification of animals is based on shared features.",
+    "why": "The things being grouped follow of, not for."
+   },
+   {
+    "w": "We need to classification these documents by date.",
+    "r": "We need to classify these documents by date.",
+    "why": "Classification is a noun; after to you need the verb classify."
+   }
+  ],
+  "u": "Classification can mean the act of sorting things into groups or the system that results, so it is both uncountable and countable. It is common in science, libraries, law and government, for example the classification of species or a security classification on secret files. Taxonomy is more technical, and categorization is a close but less formal choice. The verb is classify."
+ },
+ "coaxial": {
+  "mis": [
+   {
+    "w": "Plug the coaxial into the back of the TV.",
+    "r": "Plug the coaxial cable into the back of the TV.",
+    "why": "Coaxial is an adjective and needs a noun; informally people say coax, but not coaxial alone."
+   },
+   {
+    "w": "The inner tube is coaxial to the outer tube.",
+    "r": "The inner tube is coaxial with the outer tube.",
+    "why": "The usual preposition after coaxial is with."
+   }
+  ],
+  "u": "Coaxial is a technical adjective meaning that two or more parts share the same central axis. Most learners meet it in coaxial cable, the round cable used for TV and internet signals, which people informally shorten to coax. Engineers also describe coaxial speakers, rotors or shafts. Concentric is similar but is used more for circles on a flat surface than for long parts."
+ },
+ "colostrum": {
+  "mis": [
+   {
+    "w": "The mother gives a colostrum to her baby after birth.",
+    "r": "The mother gives colostrum to her baby after birth.",
+    "why": "Colostrum is an uncountable noun, like milk, so it takes no article."
+   },
+   {
+    "w": "Colostrum is produced several months after the birth.",
+    "r": "Colostrum is produced in the first few days after the birth.",
+    "why": "Colostrum is the early milk; later milk is simply called breast milk."
+   }
+  ],
+  "u": "Colostrum is the thick, yellowish first milk that mammals produce in the days after giving birth. It is uncountable and appears in midwifery, parenting advice and farming, where bovine colostrum from cows is also sold as a supplement. It is valued because it is rich in antibodies. In casual conversation parents often call it first milk or simply early breast milk."
+ },
+ "comparable": {
+  "mis": [
+   {
+    "w": "Prices here are comparable than in the capital.",
+    "r": "Prices here are comparable to those in the capital.",
+    "why": "Comparable is not a comparative form, so it takes to or with, not than."
+   },
+   {
+    "w": "They carried out a comparable study of two schools.",
+    "r": "They carried out a comparative study of two schools.",
+    "why": "A study that compares things is comparative; comparable means similar enough to compare."
+   }
+  ],
+  "u": "Comparable means that two things are close enough in size, quality or type for a fair comparison. It is common in reports, statistics and reviews, often in comparable to or comparable with, and with adverbs like broadly or directly. Do not confuse it with comparative, which describes the act of comparing. Most speakers stress the first syllable: COM-pa-ra-ble, though com-PAR-a-ble is also heard."
+ },
+ "conception": {
+  "mis": [
+   {
+    "w": "He has no conception about how hard the job is.",
+    "r": "He has no conception of how hard the job is.",
+    "why": "Conception in this sense is followed by of."
+   },
+   {
+    "w": "The teacher explained the conception of gravity.",
+    "r": "The teacher explained the concept of gravity.",
+    "why": "A general scientific idea is a concept; conception is a person's own understanding or picture of something."
+   }
+  ],
+  "u": "In this sense conception is a person's or group's understanding of what something is like, as in the popular conception of artists or different conceptions of justice. It is formal and common in academic writing. A concept is the abstract idea itself, while a conception is how someone pictures or interprets it. The phrase have no conception of means to have no idea at all."
+ },
+ "conceptual": {
+  "mis": [
+   {
+    "w": "The report offers a new conceptional framework.",
+    "r": "The report offers a new conceptual framework.",
+    "why": "The adjective from concept is conceptual; conceptional is not standard."
+   },
+   {
+    "w": "The idea is conceptual simple but hard to build.",
+    "r": "The idea is conceptually simple but hard to build.",
+    "why": "To modify the adjective simple you need the adverb conceptually."
+   }
+  ],
+  "u": "Conceptual describes things that exist as ideas, plans or models rather than as physical objects or practical steps. It is typical of academic, design and business writing, as in a conceptual framework or the conceptual stage of a project. Theoretical stresses theory as opposed to practice, while abstract can suggest difficulty. In art, conceptual art values the idea behind a work more than its appearance."
+ },
+ "conduction": {
+  "mis": [
+   {
+    "w": "Warm air rises to the ceiling by conduction.",
+    "r": "Warm air rises to the ceiling by convection.",
+    "why": "Heat carried by moving air or liquid is convection; conduction passes heat through direct contact."
+   },
+   {
+    "w": "Copper has a very high conduction.",
+    "r": "Copper has a very high conductivity.",
+    "why": "The property of how well a material conducts is conductivity; conduction is the process itself."
+   }
+  ],
+  "u": "Conduction is a science noun for heat, electricity or sound passing through a material, usually from particle to particle. It is uncountable and pairs with of, as in conduction of heat. Physics lessons contrast it with convection and radiation. Conductivity measures how good a material is at conduction, and a conductor is the material itself. In medicine, nerve conduction tests check electrical signals."
+ },
+ "cone": {
+  "mis": [
+   {
+    "w": "She wore a cone-shape party hat.",
+    "r": "She wore a cone-shaped party hat.",
+    "why": "Compound adjectives describing form use the past participle: cone-shaped."
+   },
+   {
+    "w": "I'd like two scoops of vanilla in cone, please.",
+    "r": "I'd like two scoops of vanilla in a cone, please.",
+    "why": "Cone is countable, so it needs an article in the singular."
+   }
+  ],
+  "u": "In geometry a cone is a solid with a circular base that narrows to a point, and the same word names many everyday objects with that shape, such as traffic cones and ice cream cones. In British English an ice cream cone is also called a cornet. Maths questions ask for the volume or surface area of a cone, and the adjective form is usually cone-shaped or conical."
+ },
+ "connotation": {
+  "mis": [
+   {
+    "w": "Look up the connotation of the word in your dictionary.",
+    "r": "Look up the definition of the word in your dictionary.",
+    "why": "A dictionary gives the basic meaning, the definition; connotations are the extra feelings a word suggests."
+   },
+   {
+    "w": "The word slim has positive connotations with health.",
+    "r": "The word slim has positive connotations of health.",
+    "why": "The idea a word suggests is introduced with of."
+   }
+  ],
+  "u": "A connotation is the extra feeling or association a word carries beyond its basic meaning, called its denotation. Slim and skinny describe a similar body, but slim has a positive connotation while skinny can be negative. The word is common in language lessons, writing advice and politics, often in the plural with of: connotations of danger. Being aware of connotations helps you sound natural and polite."
+ },
+ "consular": {
+  "mis": [
+   {
+    "w": "You can renew your passport at the consulate services.",
+    "r": "You can renew your passport through the consular services.",
+    "why": "Before a noun you need the adjective consular, not the noun consulate."
+   },
+   {
+    "w": "Ask the consular about your visa application.",
+    "r": "Ask the consular officer about your visa application.",
+    "why": "Consular is an adjective; the person is a consul or consular officer."
+   }
+  ],
+  "u": "Consular relates to a consul, the official who helps citizens abroad and handles visas, passports and trade matters. It is a formal adjective used before nouns in government, travel and legal contexts, such as consular assistance after losing a passport. Diplomatic is broader and refers mainly to relations between governments, usually through an embassy. The building where consular work happens is the consulate."
+ },
+ "contestable": {
+  "mis": [
+   {
+    "w": "The referee's decision is contestible.",
+    "r": "The referee's decision is contestable.",
+    "why": "The adjective from contest is spelled with -able."
+   },
+   {
+    "w": "The result can contestable in court.",
+    "r": "The result can be contested in court.",
+    "why": "Contestable is an adjective; after can you need a verb, here the passive be contested."
+   }
+  ],
+  "u": "Contestable describes a claim, decision or result that people can reasonably challenge, so it is a polite, formal way to say something is not certain. Debatable and questionable are close, though questionable can suggest something is dishonest. In economics a contestable market is one that new firms can easily enter, and in politics a contestable seat is one that more than one party could win."
+ },
+ "contour": {
+  "mis": [
+   {
+    "w": "The map has many contours lines close together.",
+    "r": "The map has many contour lines close together.",
+    "why": "When contour describes another noun, it stays singular."
+   },
+   {
+    "w": "The artist traced the contour about the mountain.",
+    "r": "The artist traced the contour of the mountain.",
+    "why": "The shape that is outlined follows of."
+   }
+  ],
+  "u": "Contour has two related uses: the outer shape of something, especially a smooth curved one, and a line on a map joining points at the same height. It is common in geography, art, design and beauty, as in the contours of a face. Outline is more general and can be a quick drawing, while contour suggests the curves of a surface. The plural often describes landscapes."
+ },
+ "convergence": {
+  "mis": [
+   {
+    "w": "The two roads move further apart, showing convergence.",
+    "r": "The two roads move further apart, showing divergence.",
+    "why": "Moving apart is divergence; convergence means coming together."
+   },
+   {
+    "w": "The two countries' economies are convergence.",
+    "r": "The two countries' economies are converging.",
+    "why": "After are you need the verb form converging, not the noun convergence."
+   }
+  ],
+  "u": "Convergence describes things that come together physically or become more alike over time, such as rivers, opinions, technologies or national economies. It is common in academic, economic and technical writing, often with of, as in a convergence of interests. Its opposite is divergence. In everyday speech people more often say coming together or growing closer. The verb is converge."
+ },
+ "convergent": {
+  "mis": [
+   {
+    "w": "Brainstorming lots of wild ideas is convergent thinking.",
+    "r": "Brainstorming lots of wild ideas is divergent thinking.",
+    "why": "Producing many ideas is divergent thinking; narrowing them to one answer is convergent thinking."
+   },
+   {
+    "w": "Volcanoes are common near a convergence boundary.",
+    "r": "Volcanoes are common near a convergent boundary.",
+    "why": "Before the noun boundary you need the adjective convergent, not the noun convergence."
+   }
+  ],
+  "u": "Convergent is a technical adjective for things moving toward the same point or becoming similar. Learners meet it in geography, where a convergent boundary is where tectonic plates push together, and in biology, where convergent evolution produces similar features in unrelated species. In psychology, convergent thinking finds one correct answer. Its opposite is divergent, and in everyday speech converging is more common."
+ },
+ "coordination": {
+  "mis": [
+   {
+    "w": "Tennis players need a good coordination.",
+    "r": "Tennis players need good coordination.",
+    "why": "Coordination is uncountable, so it takes no article."
+   },
+   {
+    "w": "The project coordination called me about the schedule.",
+    "r": "The project coordinator called me about the schedule.",
+    "why": "The person who organises things is the coordinator; coordination is the activity."
+   }
+  ],
+  "u": "Coordination is uncountable and has two main uses: organising people or groups so they work together smoothly, and the ability to control body movements well, as in hand-eye coordination. It is common in workplace, sports and health contexts. Cooperation stresses willingness to help each other, while coordination stresses timing and organisation. Phrases include coordination between departments and in coordination with partners."
+ },
+ "corpus": {
+  "mis": [
+   {
+    "w": "The police found a corpus in the river.",
+    "r": "The police found a corpse in the river.",
+    "why": "A dead body is a corpse; a corpus is a collection of texts."
+   },
+   {
+    "w": "The researchers compared three corpuses of spoken English.",
+    "r": "The researchers compared three corpora of spoken English.",
+    "why": "In linguistics the usual plural of corpus is corpora."
+   }
+  ],
+  "u": "Corpus is an academic word for a large, organised collection of texts, recordings or data, especially in linguistics, law and literature. Dictionary writers and language researchers use corpora to see how words are really used. The plural is normally corpora, though corpuses also exists. In literary study, a writer's corpus means the whole body of their work."
+ },
+ "cortex": {
+  "mis": [
+   {
+    "w": "Scientists compared the cortexs of different animals.",
+    "r": "Scientists compared the cortices of different animals.",
+    "why": "The plural of cortex is cortices (cortexes is also possible), never cortexs."
+   },
+   {
+    "w": "The cortex is the deepest part in the centre of the brain.",
+    "r": "The cortex is the outer layer of the brain.",
+    "why": "Cortex means an outer layer; the central parts have other names."
+   }
+  ],
+  "u": "Cortex is a biology and medical term for the outer layer of an organ, most often the brain. Without a modifier, the cortex usually means the cerebral cortex, linked to thinking, memory and language. Specific regions are named by function, such as the visual cortex. The adjective is cortical, and in informal speech people sometimes say grey matter. The scientific plural is cortices."
+ },
+ "courage": {
+  "mis": [
+   {
+    "w": "She finally had the courage of telling him the truth.",
+    "r": "She finally had the courage to tell him the truth.",
+    "why": "The pattern is have the courage to do something."
+   },
+   {
+    "w": "The firefighter was very courage.",
+    "r": "The firefighter was very brave.",
+    "why": "Courage is a noun; to describe a person after be, use brave or courageous."
+   }
+  ],
+  "u": "Courage is an uncountable noun for the strength to act despite fear, danger or pain. It covers both physical bravery and moral strength, such as admitting a mistake. It often follows verbs like have, show or summon up, and it takes courage to is a common pattern. Bravery leans more toward physical danger, while nerve and guts are informal. The adjective is courageous."
+ },
+ "critique": {
+  "mis": [
+   {
+    "w": "The critique gave the new film only two stars.",
+    "r": "The critic gave the new film only two stars.",
+    "why": "The person who judges films or books is a critic; a critique is the written judgement."
+   },
+   {
+    "w": "She wrote a sharp critique about the new policy.",
+    "r": "She wrote a sharp critique of the new policy.",
+    "why": "Critique is usually followed by of the thing being judged."
+   }
+  ],
+  "u": "A critique is a careful, often detailed judgement of a piece of work, idea or policy, pointing out strengths as well as weaknesses. It sounds more academic and balanced than criticism, which often suggests mainly negative comments. Students write critiques of articles, and designers ask for a critique of their work. The person who writes one is a critic, and critique can also be a verb."
+ },
+ "diameter": {
+  "mis": [
+   {
+    "w": "The table is one metre of diameter.",
+    "r": "The table is one metre in diameter.",
+    "why": "To give the size of something round, English says in diameter."
+   },
+   {
+    "w": "The diameter is half the length of the radius.",
+    "r": "The radius is half the length of the diameter.",
+    "why": "The diameter goes right across the circle, so it is twice the radius."
+   }
+  ],
+  "u": "Diameter is the distance straight across a circle or sphere through its centre, so it is twice the radius. Outside maths lessons it is used to give the size of round things like pipes, wheels, plates and trees, usually in the pattern ten centimetres in diameter. Width is the everyday general word, while bore and calibre are technical terms for the inside diameter of pipes or guns."
+ },
+ "diffusion": {
+  "mis": [
+   {
+    "w": "Experts worked for hours on the diffusion of the bomb.",
+    "r": "Experts worked for hours on defusing the bomb.",
+    "why": "Making a bomb safe is defusing; diffusion means spreading out."
+   },
+   {
+    "w": "Gases diffusion quickly in a warm room.",
+    "r": "Gases diffuse quickly in a warm room.",
+    "why": "Diffusion is a noun; the verb you need here is diffuse."
+   }
+  ],
+  "u": "Diffusion is a formal, mostly uncountable noun for something spreading gradually over a wide area or among many people. In science it describes molecules moving from where there are many to where there are few, and light being scattered. In social sciences it refers to ideas, languages or technology spreading. Spread is the everyday word, and dissemination stresses deliberate sharing of information."
+ },
+ "dilemma": {
+  "mis": [
+   {
+    "w": "Choosing between the two jobs was a real dilemna.",
+    "r": "Choosing between the two jobs was a real dilemma.",
+    "why": "The word is spelled with double m and no n: dilemma."
+   },
+   {
+    "w": "I have a dilemma: my car won't start.",
+    "r": "I have a problem: my car won't start.",
+    "why": "A dilemma involves choosing between difficult options; a simple difficulty is a problem."
+   }
+  ],
+  "u": "A dilemma is a situation where you must choose between two or more options that are all difficult or unpleasant. Strictly it is not just any problem, although casual speech sometimes stretches it that way. It is countable and common in ethics, business and personal stories: face, resolve or be in a dilemma. A quandary is similar but more literary, and predicament stresses being stuck in trouble."
+ },
+ "dissection": {
+  "mis": [
+   {
+    "w": "We watched a disection of a frog in biology class.",
+    "r": "We watched a dissection of a frog in biology class.",
+    "why": "Dissection is spelled with double s."
+   },
+   {
+    "w": "The students dissectioned a frog in class.",
+    "r": "The students dissected a frog in class.",
+    "why": "Dissection is a noun; the verb is dissect."
+   }
+  ],
+  "u": "Dissection means cutting up a dead animal, human body or plant carefully in order to study its structure. It belongs to school biology, medical training and research, as in a frog dissection or an anatomy dissection room. An autopsy is done to find out why a person died, so it is not the same as a teaching dissection. Both di- and dye- pronunciations are common."
+ },
+ "divination": {
+  "mis": [
+   {
+    "w": "He studied divination at a seminary to become a priest.",
+    "r": "He studied divinity at a seminary to become a priest.",
+    "why": "The academic study of religion is divinity; divination is trying to predict the future."
+   },
+   {
+    "w": "The old woman divinationed his future from tea leaves.",
+    "r": "The old woman divined his future from tea leaves.",
+    "why": "Divination is a noun; the verb is divine."
+   }
+  ],
+  "u": "Divination is the practice of trying to learn about the future or hidden things through supernatural signs, such as tarot cards, stars, bones or tea leaves. It is common in history, anthropology and religious studies, often in a form or method of divination. Fortune-telling is the everyday term and can sound commercial or playful, while augury and soothsaying are literary or old-fashioned."
+ },
+ "dominance": {
+  "mis": [
+   {
+    "w": "The company has dominance on the online market.",
+    "r": "The company has dominance over the online market.",
+    "why": "Dominance is followed by over or of, not on."
+   },
+   {
+    "w": "The team's dominant was clear from the first minute.",
+    "r": "The team's dominance was clear from the first minute.",
+    "why": "After the possessive you need the noun dominance, not the adjective dominant."
+   }
+  ],
+  "u": "Dominance is the state of being more powerful, successful or noticeable than others. It is uncountable and common in business, sport, politics and biology, as in market dominance or a team's dominance of a league. Domination is similar but often suggests the active, sometimes forceful, act of controlling others. Supremacy is stronger and more formal. The verb is dominate."
+ },
+ "dominant": {
+  "mis": [
+   {
+    "w": "A few large firms dominant the market.",
+    "r": "A few large firms dominate the market.",
+    "why": "Dominant is an adjective; the verb meaning control is dominate."
+   },
+   {
+    "w": "Red is the dominant of the flag.",
+    "r": "Red is the dominant colour of the flag.",
+    "why": "Dominant is an adjective and needs a noun after it here."
+   }
+  ],
+  "u": "Dominant describes the person, group or thing that is strongest, most important or most noticeable among others. It works before a noun (the dominant party) or after be (English is dominant online). In genetics a dominant gene shows its effect over a recessive one. Describing a person as dominant can suggest controlling behaviour, while main and leading are neutral."
+ }
+}
