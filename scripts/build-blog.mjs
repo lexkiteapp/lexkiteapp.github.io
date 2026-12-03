@@ -335,7 +335,9 @@ LIVE = new Set(posts.map(postUrl));
 const TAGN = new Map(); for (const p of posts) for (const g of p.tags || []) TAGN.set(`${p.lang}/${g}`, (TAGN.get(`${p.lang}/${g}`) || 0) + 1); // thẻ < 2 bài → không có trang thẻ
 const byKey = new Map(); for (const p of posts) (byKey.get(p.translationKey || p.slug) || byKey.set(p.translationKey || p.slug, []).get(p.translationKey || p.slug)).push(p);
 // x-default: bản tiếng Anh (khách quốc tế) nếu có, không thì ngôn ngữ phổ biến nhất trong cụm (khớp cổng seo-pages)
-const alts = p => { const g = byKey.get(p.translationKey || p.slug) || [p]; if (g.length < 2) return []; const a = g.map(x => ({ lang: x.lang, url: postUrl(x) })); const d = ['en', 'es', 'pt', 'fr', 'de', 'id', 'ru', 'tr', 'ja', 'ko', 'zh', 'th', 'ar', 'hi', 'vi'].map(l => g.find(x => x.lang === l)).find(Boolean) || g[0]; /* cùng thứ tự XD với cổng seo-pages */ /* luôn có x-default (cổng seo-pages) */ return d ? [...a, { lang: 'x-default', url: postUrl(d) }] : a; };
+// Một bản/ngôn ngữ trong cụm (P1-7: 2 bài ko cùng translationKey → hreflang ko lặp): giữ bài đăng sớm nhất (hoà → slug); bài trùng còn lại đứng ngoài cụm (không hreflang) để cụm vẫn hai chiều.
+const oneEach = g => { const m = new Map(); for (const x of [...g].sort((a, b) => when(a) - when(b) || (a.slug < b.slug ? -1 : a.slug > b.slug ? 1 : 0))) if (!m.has(x.lang)) m.set(x.lang, x); return [...m.values()]; };
+const alts = p => { const g0 = byKey.get(p.translationKey || p.slug) || [p], g = oneEach(g0); if (g.length < 2 || !g.includes(p)) return []; const a = g.map(x => ({ lang: x.lang, url: postUrl(x) })); const d = ['en', 'es', 'pt', 'fr', 'de', 'id', 'ru', 'tr', 'ja', 'ko', 'zh', 'th', 'ar', 'hi', 'vi'].map(l => g.find(x => x.lang === l)).find(Boolean) || g[0]; /* cùng thứ tự XD với cổng seo-pages */ /* luôn có x-default (cổng seo-pages) */ return d ? [...a, { lang: 'x-default', url: postUrl(d) }] : a; };
 
 // Bài viết
 for (const p of posts) {
