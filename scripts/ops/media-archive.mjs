@@ -9,6 +9,7 @@ import fs from 'fs';
 import path from 'path';
 import { execFileSync } from 'child_process';
 import { arg, loadJson, saveJson, summary, sha256File, uploadTwoCopies, pruneOld, alert, downloadCopy, QUOTA } from './lib.mjs';
+import { ghFetch, fetchRetry } from '../lib/retry5xx.mjs';
 import { refMap, drill } from './code-bundle.mjs';
 
 /** Release cần bản thứ hai: tiền tố tag → số release mới nhất giữ (0 = mọi release). Loại bỏ có lý do ở docs/BACKUP.md (wv-* dựng lại từ công thức, android-latest = build lại, pron-distill-* dữ liệu huấn luyện sinh lại). */
@@ -64,7 +65,7 @@ async function backupReleases(man, OUT, o) {
   const REPO = process.env.GITHUB_REPOSITORY || 'lexkiteapp/lexkiteapp.github.io', TOK = process.env.GITHUB_TOKEN || process.env.GH_TOKEN || '';
   if (!TOK) throw new Error('thiếu GITHUB_TOKEN');
   const H = { Authorization: 'Bearer ' + TOK, 'User-Agent': 'lexkite-media-archive', Accept: 'application/vnd.github+json' }, rels = [];
-  for (let p = 1; p <= 10; p++) { const page = await (await fetch(`https://api.github.com/repos/${REPO}/releases?per_page=100&page=${p}`, { headers: H })).json(); if (!Array.isArray(page)) throw new Error('GitHub API releases: ' + (page.message || 'lỗi')); rels.push(...page); if (page.length < 100) break; }
+  for (let p = 1; p <= 10; p++) { const page = await (await ghFetch(`https://api.github.com/repos/${REPO}/releases?per_page=100&page=${p}`, { headers: H })).json(); if (!Array.isArray(page)) throw new Error('GitHub API releases: ' + (page.message || 'lỗi')); rels.push(...page); if (page.length < 100) break; }
   const picked = pickReleases(rels), lines = [], keepTags = new Set(picked.map(x => x.release.tag_name));
   for (const { release } of picked) {
     const list = man.releases[release.tag_name] || (man.releases[release.tag_name] = []), have = new Map(list.map(x => [x.id, x]));
@@ -72,7 +73,7 @@ async function backupReleases(man, OUT, o) {
       const old = have.get(a.id); if (old && old.size === a.size && old.updated === a.updated_at && !o.force) continue;
       if (o.dry) { lines.push(`- (thử) ${release.tag_name}/${a.name} (${(a.size / 1e6).toFixed(1)} MB)`); continue; }
       const dir = path.join(OUT, 'rel'), f = path.join(dir, a.name); fs.mkdirSync(dir, { recursive: true });
-      const res = await fetch(a.url, { headers: { ...H, Accept: 'application/octet-stream' } }); if (!res.ok) throw new Error(`tải ${a.name}: HTTP ${res.status}`);
+      const res = await fetchRetry(a.url, { headers: { ...H, Accept: 'application/octet-stream' } }); if (!res.ok) throw new Error(`tải ${a.name}: HTTP ${res.status}`);
       fs.writeFileSync(f, Buffer.from(await res.arrayBuffer()));
       const sha = sha256File(f), size = fs.statSync(f).size; if (size !== a.size) throw new Error(`${a.name}: ${size} ≠ ${a.size} byte`);
       const copies = await uploadTwoCopies(f, { name: `${release.tag_name}__${a.name}`, folder: 'releases/gh/' + release.tag_name.replace(/[^A-Za-z0-9._-]/g, '_'), sha, assetId: `release:gh:${a.id}` });
