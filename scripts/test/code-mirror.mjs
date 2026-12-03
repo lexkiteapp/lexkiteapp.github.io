@@ -53,6 +53,9 @@ try {
     ok(!Object.values(e).some(v => v.includes('glpat-SECRET')) && /^Authorization: Basic /.test(e.GIT_CONFIG_VALUE_0) && e.GIT_CONFIG_KEY_0 === 'http.https://gitlab.com/.extraheader', 'gitlab-mirror: token chỉ trong header Basic qua biến môi trường, không lộ nguyên văn');
     ok(projectUrl('lk') === 'https://gitlab.com/lk/lexkite-mirror.git' && !projectUrl('lk').includes('@'), 'gitlab-mirror: URL không chứa token');
     ok(needsFullHistory('! [remote rejected] main -> main (shallow update not allowed)') && !needsFullHistory('HTTP 403'), 'gitlab-mirror: nhận diện lỗi đẩy nông → lấy đủ lịch sử'); }
+  { const { cleanup } = await import('../ops/gitlab-mirror.mjs'), w = console.warn; console.warn = () => {};
+    const r = cleanup('x', () => { throw Object.assign(new Error('not empty'), { code: 'ENOTEMPTY' }); }); console.warn = w;
+    ok(r === false, 'gitlab-mirror: lỗi dọn thư mục tạm không làm đỏ lượt đã đẩy xong'); }
   ok(/'code-inc'/.test(fs.readFileSync('scripts/ops/fetch-backup.mjs', 'utf8')), 'fetch-backup.mjs: tải được bản code-inc');
 } finally { fs.rmSync(T, { recursive: true, force: true, maxRetries: 10, retryDelay: 200 }); }
 console.log(bad ? `✗ code-mirror: ${bad}/${n} lỗi` : `✓ code-mirror: ${n} kiểm tra`);
