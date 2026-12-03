@@ -292,7 +292,9 @@ async function j2(h) {
     finally { await page.emulateMedia({ colorScheme: 'light' }); }
   } else console.log('⚠ journey: chưa có web/js/irv/core.json – bỏ qua bước Động từ bất quy tắc');
   await h.go('#/roleplay/salary');
-  const lv = await page.locator('.rp-seg button[aria-pressed="true"]').first().innerText().catch(() => '');
+  // nhóm trình độ theo vai trò (role="group" + aria-pressed), không theo class: brief v2 (#2821, khung Stitch) không còn .rp-seg của trang cũ (#2891)
+  await h.wait('#view [role="group"] [data-lv][aria-pressed="true"]', 8000);
+  const lv = await page.locator('#view [role="group"] [data-lv][aria-pressed="true"]').first().innerText({ timeout: 5000 }).catch(() => '');
   h.ok(/B2/.test(lv), 'nhập vai: mức chọn sẵn B2 (' + lv + ')');
   await h.click('#rpGo', { wait: 1200 });
   h.ok(/\bB2\b/.test(await page.locator('.page-head').first().innerText().catch(() => '')), 'phòng chat nhập vai ghi B2');
