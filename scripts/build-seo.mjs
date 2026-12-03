@@ -9,7 +9,7 @@ const SITE = 'https://lexkite.com/';
 const today = new Date().toISOString().slice(0, 10);
 // Ngày commit cuối của file nguồn (rẻ: 1 lệnh git), không có git thì lấy ngày build
 const gitDate = (...f) => { try { return execFileSync('git', ['log', '-1', '--format=%cs', '--', ...f], { encoding: 'utf8' }).trim() || today; } catch { return today; } };
-const alts = LANGS.map(l => `<xhtml:link rel="alternate" hreflang="${l}" href="${pageUrl(l)}"/>`).join('') + `<xhtml:link rel="alternate" hreflang="x-default" href="${SITE}"/>`;
+const alts = LANGS.map(l => `<xhtml:link rel="alternate" hreflang="${l}" href="${pageUrl(l)}"/>`).join('') + `<xhtml:link rel="alternate" hreflang="x-default" href="${pageUrl('en')}"/>`; // x-default = /en/ như <head> trang giới thiệu; "/" là 302 theo nước (P1-9)
 const url = (loc, lm, cf, pr, x = '') => `  <url><loc>${loc}</loc><lastmod>${lm}</lastmod><changefreq>${cf}</changefreq><priority>${pr}</priority>${x}</url>`;
 const landing = LANGS.map(l => url(pageUrl(l), gitDate(`content/landing/${l}.json`, 'content/landing/en.json', 'scripts/build-landing.mjs', fileOf(l)), 'weekly', l === 'vi' ? '1.0' : '0.9', alts));
 // Trang đích học thử /go/<lang>/ (build-go.mjs): có hreflang đầy đủ, lastmod theo nguồn chữ + bộ dựng

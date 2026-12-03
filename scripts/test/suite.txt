@@ -251,6 +251,8 @@ node scripts/audio-cdn-check.mjs --local
 node scripts/test/word-audio-s2.mjs
 node scripts/test/audio-loudness.mjs
 node scripts/test/klocal.mjs
+node scripts/test/listen-player.mjs
+node scripts/test/klocal-start.mjs
 node scripts/test/ios-audio-unlock.mjs
 node scripts/test/ext-bundles.mjs
 node scripts/test/img-api.mjs
@@ -283,6 +285,7 @@ node scripts/test/qa-bot-tapbox.mjs
 node scripts/test/st2-href.mjs
 node scripts/test/card-actions.mjs
 node scripts/test/mobile-guards.mjs
+node scripts/test/err-noise.mjs
 node scripts/test/currenttarget-await.mjs
 node scripts/test/late-insert.mjs
 node scripts/build-landing.mjs --check
