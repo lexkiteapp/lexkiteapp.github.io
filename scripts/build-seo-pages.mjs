@@ -17,7 +17,7 @@ const toolLine = l => { const s = toolStrings(l); return s ? `<p><a href="${tool
 
 if (process.env.SEO_PAGES === '0') { console.log('· SEO pages: tắt (SEO_PAGES=0)'); process.exit(0); }
 const SITE = 'https://lexkite.com', D = process.env.SEO_DIST || 'dist';
-const { r2Langs, WORDS_DIR } = await import('./lib/words-r2.mjs'), R2L = new Set(r2Langs()); // trang /<lang>/words/** của các ngôn ngữ này ghi ra dist-words/ (đồng bộ R2, Function đọc ra)
+const { r2Langs, WORDS_DIR, loadPresent, missingOnR2, r2Key } = await import('./lib/words-r2.mjs'), R2L = new Set(r2Langs()), PRESENT = loadPresent(); // trang /<lang>/words/** của các ngôn ngữ này ghi ra dist-words/ (đồng bộ R2, Function đọc ra)
 // Chọn trang + nội dung trang từ: scripts/lib/seo-words.mjs (dùng chung với hộp từ của build-blog.mjs) – nạp sau công tắc SEO_PAGES
 const { J, RTL, cap, setOf, idxW, slug, gloss, wPath, bodyOf, imgOf, en, appLink, cta, goLine } = await import('./lib/seo-words.mjs');
 const { topicPages, topicPath } = await import('./lib/seo-topics.mjs'); // trang chủ đề 13 ngôn ngữ (docs/specs/seo-topic-hubs.md)
@@ -36,9 +36,41 @@ const SERP = (() => { try { return JSON.parse(fs.readFileSync('content/seo/serp-
 const usedT = new Set(), usedD = new Set(); // tiêu đề/mô tả duy nhất trong mỗi ngôn ngữ (cổng seo-pages)
 const uniq = (set, l, s, alt) => { let v = s; if (set.has(l + v)) v = alt; set.add(l + v); return v; };
 const write = (p, html, { lm, alts, type, lang, index, im }) => {
-  const f = fileOf(p); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, html = themePage(html)); // chống nháy giao diện (site-layout themePage)
+  html = themePage(html); // chống nháy giao diện (site-layout themePage)
+  if (!index && isR2Word(p)) return shardAdd(p, html); // trang từ noindex của ngôn ngữ R2 → shard tĩnh trên Pages, Function dựng lại (docs/specs/words-noindex-dynamic.md)
+  const f = fileOf(p); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, html);
   // lastmod + băm IndexNow theo nội dung chính của từng trang (scripts/lib/lastmod.mjs) – đổi khung/asset không đẩy cả site về "hôm nay"
   if (index) { urls.push([url(p), LM.date(p, html, lm), alts, type, lang, im]); hashes.push(url(p) + ' ' + LM.hash(p)); }
+};
+// ---------- Trang từ noindex của ngôn ngữ R2 → shard NDJSON trên Pages (docs/specs/words-noindex-dynamic.md) ----------
+// Không file html, không ghi R2: khung chung/ngôn ngữ (dòng 0) + giá trị theo chỗ trống MARK; build kiểm khứ hồi fillShell(khung, v) === html từng trang.
+const { SHARD_N, MARK, SHARD_MAX, shardOf, fillShell } = await import('../functions/[lang]/words/[[path]].js');
+const isR2Word = p => { const s = p.split('/'); return R2L.has(s[1]) && s[2] === 'words' && s.length === 4 && !!s[3] && s[3] !== 'topic'; };
+const SH = {}, shells = {}; let nShard = 0, nShardFull = 0;
+const shellOf = l => shells[l] ||= themePage(page({ lang: l, title: MARK, desc: MARK, p: `/${l}/words/${MARK}`, alts: [], crumbs: [[MARK, MARK]], body: '', robots: 'noindex,follow', langHref: () => MARK, section: `/${l}/words/` }))
+  .replace(/<script type="application\/ld\+json">[\s\S]*?(?=<style)/, MARK).replace(/(<main id="nd">)[\s\S]*?(<\/main>)/, `$1${MARK}$2`);
+const unfill = (shell, html) => { // tách giá trị theo khung; null nếu không khớp
+  const seg = shell.split(MARK), v = []; if (!html.startsWith(seg[0])) return null;
+  let pos = seg[0].length;
+  for (let i = 1; i < seg.length; i++) {
+    const j = i === seg.length - 1 ? (html.endsWith(seg[i]) ? html.length - seg[i].length : -1) : html.indexOf(seg[i], pos);
+    if (j < pos || !seg[i]) return null; v.push(html.slice(pos, j)); pos = j + seg[i].length;
+  }
+  return fillShell(shell, v) === html ? v : null;
+};
+const shardAdd = (p, html) => {
+  const [, l, , s] = p.split('/'), v = unfill(shellOf(l), html);
+  ((SH[l] ||= Array.from({ length: SHARD_N }, () => []))[shardOf(s)]).push(JSON.stringify(v ? { s, v } : { s, f: html }));
+  nShard++; if (!v) nShardFull++;
+};
+const writeShards = l => { // gọi cuối mỗi ngôn ngữ → chỉ 1 ngôn ngữ nằm trong RAM
+  if (!R2L.has(l)) return;
+  for (let i = 0; i < SHARD_N; i++) {
+    const f = path.join(D, l, 'words', '_n', `${i}.ndjson`), txt = JSON.stringify({ shell: shellOf(l) }) + '\n' + ((SH[l] || [])[i] || []).join('\n') + '\n';
+    if (Buffer.byteLength(txt) > SHARD_MAX) throw new Error(`${f}: ${Buffer.byteLength(txt)} B > ${SHARD_MAX} (trần asset Pages 25 MiB) – tăng SHARD_N`);
+    fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, txt);
+  }
+  delete SH[l];
 };
 const hl = alts => alts.map(([l, p]) => `<link rel="alternate" hreflang="${l}" href="${url(p)}">`).join('');
 // x-default: bản en nếu index được; không thì ngôn ngữ phổ biến nhất có trong cụm (thứ tự cố định → mọi thành viên cùng 1 đích). Trước đây rơi về alts[0] = vi (de/outcome → /vi/words/outcome).
@@ -65,11 +97,12 @@ const crumbsLd = items => ({ '@context': 'https://schema.org', '@type': 'Breadcr
 const lmW = gitDate('web/js/data.js', 'web/js/lib', 'web/cpack/lib', 'web/packs', 'web/js/notes', 'web/js/usage', 'content/dict/wordnet.json', 'web/cpack/write/models.js', 'web/cpack/speak/samples.js', 'scripts/dict/build.mjs', 'scripts/build-seo-pages.mjs', 'scripts/lib/seo-words.mjs', 'scripts/lib/seo-pages-i18n.mjs', 'scripts/lib/word-depth.mjs');
 const twins = { v: 1, w: {}, c: {}, t: {} };
 const built = {}; // l → Map(mục → { body, faq, m }) – dựng ở scripts/lib/seo-words.mjs (bodyOf), cùng nguồn với hộp từ của blog
-let nW = 0, nWthin = 0, nWshallow = 0, nTopic = 0;
+let nW = 0, nWthin = 0, nWshallow = 0, nWr2miss = 0, nTopic = 0;
 for (const l of LANGS) {
   built[l] = new Map();
   for (const e of setOf[l]) {
     const b = bodyOf(l, e);
+    if (idxW[l].has(e) && missingOnR2(PRESENT, R2L, l, wPath(l, e))) { idxW[l].delete(e); nWr2miss++; } // chưa có trên R2 (R2 đóng băng) → noindex, ngoài sitemap/hreflang (§4d)
     if (idxW[l].has(e) && !deep(measure(b.body))) { idxW[l].delete(e); nWshallow++; } // dưới ngưỡng độ dày → noindex (trước khi dựng hreflang của mọi ngôn ngữ) – y hệt indexable() của lib
     built[l].set(e, b);
   }
@@ -96,6 +129,7 @@ for (const l of LANGS) {
     nW++; if (!idx) nWthin++;
     if (idx) twins.w[l][k] = slug.get(e);
   });
+  writeShards(l);
   // Mục lục A–Z (chỉ liệt kê, mọi trang trong ngôn ngữ đều được liên kết → không mồ côi)
   const by = {}; for (const e of [...list].sort((a, b) => a.word.localeCompare(b.word, 'en'))) (by[e.word[0].toUpperCase()] ||= []).push(e);
   const hp = `/${l}/words/`, n = list.length, title = fill(t.hubW, { n }), desc = clip(fill(t.hubWd, { n }));
@@ -122,6 +156,8 @@ ${cta(t.ctaB, t.ctaWn, appLink(l, 'vocab'), t.open)}${goLine(l, 'hub')}${toolLin
     nTopic++;
   }
 }
+
+if (nShard && nShardFull > nShard * .01) throw new Error(`shard noindex: ${nShardFull}/${nShard} trang không tách được theo khung (> 1 %) – khung trang đổi? (scripts/build-seo-pages.mjs shellOf)`);
 
 // ---------- Giao tiếp tự tin ----------
 const UD = 'content/confidence/units';
@@ -172,6 +208,8 @@ fs.writeFileSync(path.join(D, 'data/seo-twins.json'), JSON.stringify(twins));
 // ---------- Sitemap theo loại × ngôn ngữ ----------
 const xl = alts => alts.map(([l, p]) => `<xhtml:link rel="alternate" hreflang="${l}" href="${url(p)}"/>`).join('');
 const sm = (f, list) => fs.writeFileSync(path.join(D, f), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${list.map(([u, lm, alts, , , im]) => `  <url><loc>${u}</loc><lastmod>${lm}</lastmod>${xl(alts)}${im ? `<image:image><image:loc>${esc(im.url)}</image:loc></image:image>` : ''}</url>`).join('\n')}\n</urlset>\n`);
+// Cổng: mọi URL words của ngôn ngữ R2 trong sitemap phải có file trên R2 (theo sổ) – không bao giờ liệt kê URL 404 (§4d)
+if (PRESENT) { const bad = urls.filter(u => u[3] === 'words' && R2L.has(u[4]) && missingOnR2(PRESENT, R2L, u[4], new URL(u[0]).pathname)); if (bad.length) throw new Error(`build-seo-pages: ${bad.length} URL sitemap words không có trên R2 (vd ${bad[0][0]})`); if (nWr2miss) console.log(`· words R2: ${nWr2miss} trang chưa có trên R2 → noindex, ngoài sitemap (content/seo/words-r2-present.json)`); }
 for (const l of LANGS) sm(`sitemap-words-${l}.xml`, urls.filter(u => u[3] === 'words' && u[4] === l));
 sm('sitemap-conversations.xml', urls.filter(u => u[3] === 'conversations'));
 // + trang bài học tiếng Anh (build-samples-en.mjs: ngữ pháp, phát âm, IELTS Writing) → cùng một danh sách IndexNow
@@ -179,4 +217,4 @@ const extra = fs.existsSync('.seo-urls-en.txt') ? fs.readFileSync('.seo-urls-en.
 fs.writeFileSync('.seo-urls.txt', [...hashes, ...extra].join('\n') + '\n');
 if (LM.save({ prefixes: LANGS.flatMap(l => [`/${l}/words/`, `/${l}/conversations/`]) })) console.log('· lastmod: đã ghi sổ content/seo/lastmod.json');
 const per = LANGS.map(l => `${l} ${setOf[l].length}`).join(', ');
-console.log(`✓ SEO trang app: ${nW} trang từ (${nWthin} noindex, trong đó ${nWshallow} vì dưới ngưỡng độ dày; ${per}) + ${nTopic} trang chủ đề + ${nC} bài giao tiếp (${nCthin} noindex) + ${LANGS.length * 2} mục lục · ${urls.length} URL index được · dist/data/seo-twins.json`);
+console.log(`✓ SEO trang app: ${nW} trang từ (${nWthin} noindex, trong đó ${nWshallow} vì dưới ngưỡng độ dày, ${nShard} vào shard động${nShardFull ? ` (${nShardFull} nguyên trang)` : ''}; ${per}) + ${nTopic} trang chủ đề + ${nC} bài giao tiếp (${nCthin} noindex) + ${LANGS.length * 2} mục lục · ${urls.length} URL index được · dist/data/seo-twins.json`);

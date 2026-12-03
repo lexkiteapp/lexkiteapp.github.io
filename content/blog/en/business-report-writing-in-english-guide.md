@@ -104,6 +104,10 @@ Before forwarding an executive report to senior management or external investors
 3. **Tone Neutrality and Hedging Balance**: Verify that findings remain strictly evidence-based. Eliminate loaded emotional adjectives such as *"catastrophic outage"* or *"miraculous turnaround"*, replacing them with measured assessments like *"prolonged service disruption"* or *"substantial throughput recovery"*.
 4. **Actionable Accountability**: Ensure every recommendation specifies an operational owner, targeted completion timeframe, and measurable success indicator.
 
+When your report covers budgets or results, our guide to [accounting English vocabulary](/en/blog/accounting-english-vocabulary/) helps you use words like variance, accrual and revenue precisely.
+
+If your report is a project status update, our [project management English vocabulary](/en/blog/project-management-english-vocabulary/) guide gives the key terms and sentence patterns.
+
 ## Mastering Corporate English Fluency with Lexkite
 
 Producing clean, high-impact business documentation requires intuitive command over business vocabulary and sentence syntax:

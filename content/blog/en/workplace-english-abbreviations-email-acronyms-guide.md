@@ -162,6 +162,10 @@ Below is a realistic business email demonstrating how to integrate professional 
 
 If you encounter conflicting priorities or difficult deadlines within your department, read our comprehensive strategies on [workplace conflict resolution in English](/en/blog/workplace-conflict-resolution-in-english-guide/). You can also brush up on your networking conversations by reviewing [English small talk phrases for the workplace](/en/blog/english-small-talk-phrases-workplace-guide/).
 
+To learn the full words behind project updates, such as milestone and blocker, read our [project management English vocabulary](/en/blog/project-management-english-vocabulary/) guide.
+
+If you work in a finance team, our guide to [accounting English vocabulary](/en/blog/accounting-english-vocabulary/) explains the longer terms behind shorthand such as AP, AR and P&L.
+
 ## Frequently Asked Questions (FAQ)
 
 ### What is the precise distinction between EOD and COB?

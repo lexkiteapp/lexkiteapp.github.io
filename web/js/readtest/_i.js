@@ -31,5 +31,6 @@ g.RTI = [
 'Recycling will continue to be collected weekly',
 "discourage thirsty animals from feeding on it",
 "works that millions currently see each year",
+'Look at the following statements (Questions 27–30) and the list of researchers below. Match each statement with the correct researcher, A–D. NB You may use any letter more than once.',
 ];
 })(typeof self !== 'undefined' ? self : this);

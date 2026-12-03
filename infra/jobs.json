@@ -316,6 +316,20 @@
    "lease": false
   },
   {
+   "id": "words-r2-present",
+   "workflow": "words-r2-present.yml",
+   "cron": [
+    "50 4 * * *"
+   ],
+   "priority": "reports",
+   "resources": [
+    "gh_minutes"
+   ],
+   "minutes": 2,
+   "est": {},
+   "lease": false
+  },
+  {
    "id": "pr-unconflict",
    "workflow": "pr-unconflict.yml",
    "cron": [
@@ -554,6 +568,19 @@
     "drive_calls": 1500
    },
    "lease": true
+  },
+  {
+   "id": "muse-intake",
+   "workflow": "muse-intake.yml",
+   "cron": [
+    "17 * * * *"
+   ],
+   "priority": "publishing",
+   "resources": [],
+   "minutes": 2,
+   "est": {},
+   "lease": false,
+   "_note": "03/12: clip Meta Muse chủ thả vào lexkite-shorts/inbox → QC ≥95 + chống trùng + nhãn AI → kho shorts (scripts/video/muse/intake.py); inbox rỗng dừng sau sparse clone"
   },
   {
    "id": "drive-tidy",

@@ -146,7 +146,7 @@ paras: [
 ],
 groups: [
 { type: 'match',
-instr: 'Look at the following statements (Questions 27–30) and the list of researchers below. Match each statement with the correct researcher, A–D. NB You may use any letter more than once.',
+instr: g.RTI[30],
 options: [
 'A Daniel Lindqvist',
 'B Amara Osei',

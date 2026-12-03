@@ -268,6 +268,8 @@ node scripts/test/client-security.mjs
 node scripts/test/headers.mjs
 node scripts/test/static-routes.mjs
 node scripts/test/words-r2-fn.mjs
+node scripts/test/words-r2-present.mjs
+node scripts/test/words-noindex-dyn.mjs dist dist-words
 node scripts/test/cf-words-cache.mjs
 node scripts/test/ci-wait-budget.mjs
 node scripts/test/layout-guards.mjs
@@ -281,6 +283,7 @@ node scripts/test/qa-bot-tapbox.mjs
 node scripts/test/st2-href.mjs
 node scripts/test/card-actions.mjs
 node scripts/test/mobile-guards.mjs
+node scripts/test/currenttarget-await.mjs
 node scripts/test/late-insert.mjs
 node scripts/build-landing.mjs --check
 node scripts/test/landing-routing.mjs
@@ -288,6 +291,7 @@ node scripts/test/landing-v3.mjs
 node scripts/test/landing-fonts.mjs
 node scripts/test/sw-cache-fixed.mjs
 node scripts/test/sw-storage.mjs
+node scripts/test/api-nocache.mjs
 node scripts/test/get-app.mjs
 node scripts/test/install-links.mjs
 node scripts/test/brand-check.mjs
@@ -347,6 +351,8 @@ node scripts/target/exam-es-check.mjs
 node scripts/target/exam-es-check.mjs --tl fr
 node scripts/test/es-exam.mjs
 node scripts/test/fr-exam.mjs
+node scripts/test/pt-exam.mjs
+node scripts/test/pt-practice.mjs
 node scripts/test/grammar-inventory.mjs
 node scripts/grammar/build-lazy-idx.mjs
 node scripts/test/grammar-lazy.mjs
@@ -524,6 +530,7 @@ node scripts/test/body-limit.mjs
 node scripts/test/ai-task.mjs
 node scripts/test/video-junk.mjs
 node scripts/test/dict-add.mjs
+node scripts/test/cognate-gate.mjs
 node scripts/test/quote-english.mjs
 node scripts/test/css-notes.mjs
 node scripts/test/ci-portable.mjs

@@ -1,0 +1,752 @@
+{
+ "sheriff": {
+  "mis": [
+   {
+    "w": "He was elected as sheriff of the county last year.",
+    "r": "He was elected sheriff of the county last year.",
+    "why": "Sau elect, chức danh thường không cần mạo từ và không cần as."
+   },
+   {
+    "w": "The sheriff's office are investigating the theft.",
+    "r": "The sheriff's office is investigating the theft.",
+    "why": "Office ở đây là danh từ số ít nên động từ phải chia số ít."
+   }
+  ],
+  "u": "Ở Mỹ, sheriff thường là quan chức do dân bầu, phụ trách thực thi pháp luật cấp hạt, còn cảnh sát trưởng thì phục vụ thành phố. Phim cao bồi làm từ này nổi tiếng nên nó có thể nghe cổ điển hoặc giống phim. Dùng a sheriff's deputy cho nhân viên làm việc dưới quyền sheriff. Ở Anh, chức danh này nay chủ yếu mang tính nghi lễ."
+ },
+ "stimulant": {
+  "mis": [
+   {
+    "w": "Coffee is a stimulate that keeps me awake.",
+    "r": "Coffee is a stimulant that keeps me awake.",
+    "why": "Stimulate là động từ; danh từ chỉ chất kích thích là stimulant."
+   },
+   {
+    "w": "Doctors warned him not to take stimulant.",
+    "r": "Doctors warned him not to take stimulants.",
+    "why": "Stimulant là danh từ đếm được nên cần dùng số nhiều hoặc có mạo từ."
+   }
+  ],
+  "u": "Stimulant là từ trung tính, mang tính khoa học, chỉ mọi thứ làm hệ thần kinh hoạt động nhanh hơn, từ cà phê tới thuốc kê đơn. Trong giao tiếp hằng ngày, người ta nói upper hoặc pick-me-up. Từ này cũng có thể dùng theo nghĩa bóng, như a stimulant to the economy, dù với nghĩa đó stimulus phổ biến hơn. Từ trái nghĩa là depressant hoặc sedative."
+ },
+ "violet": {
+  "mis": [
+   {
+    "w": "She wore a violet colour dress.",
+    "r": "She wore a violet dress.",
+    "why": "Violet đã là tính từ chỉ màu nên thêm colour là thừa."
+   },
+   {
+    "w": "The sky turned into violet at sunset.",
+    "r": "The sky turned violet at sunset.",
+    "why": "Với turn và tính từ chỉ màu thì không dùng giới từ."
+   }
+  ],
+  "u": "Violet chỉ màu tím ngả xanh, nhạt và lạnh hơn purple thông thường. Trong khoa học, nó là bước sóng ngắn nhất mắt người thấy được, vì vậy ánh sáng ngay sau nó được gọi là ultraviolet. Trong thời trang và thơ ca, violet nghe mềm mại và thanh lịch hơn purple. Lavender và lilac là những sắc nhạt hơn."
+ },
+ "accusation": {
+  "mis": [
+   {
+    "w": "She made an accusation to him of lying.",
+    "r": "She made an accusation against him of lying.",
+    "why": "Ta dùng accusation against someone, không phải to someone."
+   },
+   {
+    "w": "He faced accusations for stealing money.",
+    "r": "He faced accusations of stealing money.",
+    "why": "Hành vi sai trái sau accusation được nối bằng of."
+   }
+  ],
+  "u": "Accusation là lời cho rằng ai đó đã làm sai, dù điều đó đã được chứng minh hay chưa. Dùng accusation against với người và accusation of với tội hoặc lỗi. Allegation nghe trang trọng và mang tính pháp lý hơn, còn charge là lời buộc tội chính thức của cảnh sát hoặc tòa án. Các động từ hay đi kèm là make, deny, face và level."
+ },
+ "adoption": {
+  "mis": [
+   {
+    "w": "The adoption new software took months.",
+    "r": "The adoption of the new software took months.",
+    "why": "Adoption cần có of trước thứ được áp dụng."
+   },
+   {
+    "w": "The company adoptioned a new policy.",
+    "r": "The company adopted a new policy.",
+    "why": "Adoption là danh từ; dạng động từ là adopt."
+   }
+  ],
+  "u": "Với nghĩa này, adoption là việc bắt đầu sử dụng một ý tưởng, phương pháp hay sản phẩm mới, rất phổ biến trong văn bản kinh doanh và công nghệ. Dùng kèm of, như the adoption of cloud tools. Uptake là từ thay thế gần nghĩa, ít trang trọng hơn. Lưu ý adoption còn có nghĩa là nhận con nuôi hợp pháp, nên ngữ cảnh sẽ quyết định nghĩa."
+ },
+ "bitter": {
+  "mis": [
+   {
+    "w": "He is still bitter with losing his job.",
+    "r": "He is still bitter about losing his job.",
+    "why": "Bitter đi với about trước nguyên nhân gây oán giận."
+   },
+   {
+    "w": "It was a very bitterly dispute.",
+    "r": "It was a very bitter dispute.",
+    "why": "Trước danh từ phải dùng tính từ bitter, không dùng trạng từ."
+   }
+  ],
+  "u": "Ngoài vị đắng, bitter còn chỉ người cảm thấy tức giận và tổn thương vì bị đối xử bất công, thường kéo dài. Nó cũng mô tả các cuộc xung đột gay gắt, đầy hận thù, như a bitter divorce. Resentful nhấn vào cảm xúc bên trong, còn acrimonious mô tả lời lẽ giận dữ qua lại. Dùng bitter about với sự việc và bitter toward với người."
+ },
+ "casino": {
+  "mis": [
+   {
+    "w": "We played in casino last night.",
+    "r": "We played at the casino last night.",
+    "why": "Casino là danh từ đếm được nên cần mạo từ, và giới từ thường dùng là at."
+   },
+   {
+    "w": "He won much money on the casino.",
+    "r": "He won a lot of money at the casino.",
+    "why": "Dùng at cho địa điểm, và a lot of nghe tự nhiên hơn trong câu khẳng định."
+   }
+  ],
+  "u": "Casino là tòa nhà hoặc doanh nghiệp nơi người ta đánh bạc với các trò như poker, roulette và máy đánh bạc. Ngành này thích dùng từ nhẹ nhàng gaming hơn gambling. Casino thường nằm trong khách sạn hoặc khu nghỉ dưỡng, nên casino resort rất phổ biến. Trong tiếng Ý, từ này từng có nghĩa là ngôi nhà nhỏ, nghĩa đó nay hiếm gặp."
+ },
+ "chaos": {
+  "mis": [
+   {
+    "w": "There was a chaos at the station.",
+    "r": "There was chaos at the station.",
+    "why": "Chaos là danh từ không đếm được nên không đi với a hoặc an."
+   },
+   {
+    "w": "The meeting was very chaos.",
+    "r": "The meeting was very chaotic.",
+    "why": "Sau very cần tính từ chaotic, không dùng danh từ."
+   }
+  ],
+  "u": "Chaos là tình trạng hoàn toàn mất trật tự, khi dường như không ai kiểm soát được. Đây là danh từ không đếm được, thường đi với các động từ như cause, create và descend into. Tính từ là chaotic. Pandemonium thêm sắc thái ồn ào, hoảng loạn, còn mayhem gợi bạo lực hoặc thiệt hại. Lưu ý cách phát âm: ch đọc như k."
+ },
+ "coalition": {
+  "mis": [
+   {
+    "w": "The two parties formed a coalition together with each other.",
+    "r": "The two parties formed a coalition.",
+    "why": "Coalition đã mang nghĩa liên kết với nhau nên together with each other là thừa."
+   },
+   {
+    "w": "A coalition from charities asked for more funding.",
+    "r": "A coalition of charities asked for more funding.",
+    "why": "Thành viên của một liên minh được nối bằng of."
+   }
+  ],
+  "u": "Coalition là sự liên kết tạm thời giữa các nhóm vẫn giữ bản sắc riêng nhưng cùng hướng tới một mục tiêu. Trong chính trị, nó thường chỉ các đảng chia sẻ quyền lực khi không ai giành đa số. Alliance nghe bền lâu hơn và hay dùng cho các quốc gia. Ta form, build hoặc lead một coalition, và nó có thể collapse hoặc break up."
+ },
+ "congressional": {
+  "mis": [
+   {
+    "w": "The plan needs congress approval.",
+    "r": "The plan needs congressional approval.",
+    "why": "Trước approval, dùng tính từ congressional thay vì danh từ congress."
+   },
+   {
+    "w": "He gave evidence at a congressional hearing to the bank.",
+    "r": "He gave evidence at a congressional hearing on the bank.",
+    "why": "Một phiên điều trần về một chủ đề dùng on hoặc into, không dùng to."
+   }
+  ],
+  "u": "Congressional hầu như luôn nói về Quốc hội Hoa Kỳ, nên rất đặc trưng cho tin tức Mỹ về luật, ngân sách và điều tra. Từ này chỉ đứng trước danh từ, như a congressional report. Với các nước khác, parliamentary hoặc legislative thường là lựa chọn tự nhiên. Nó thường viết thường, dù Congress được viết hoa."
+ },
+ "conversion": {
+  "mis": [
+   {
+    "w": "The conversion of the barn to a house cost a lot.",
+    "r": "The conversion of the barn into a house cost a lot.",
+    "why": "Cấu trúc thường dùng là conversion of something into something else."
+   },
+   {
+    "w": "They plan to conversion the office into flats.",
+    "r": "They plan to convert the office into flats.",
+    "why": "Sau to cần động từ convert, không dùng danh từ."
+   }
+  ],
+  "u": "Conversion nhấn mạnh việc đổi hình thức hoặc công năng trong khi vật vẫn nhận ra được, như biến gara thành phòng ngủ hay đổi đô la sang euro. Transformation gợi sự thay đổi sâu sắc, mạnh mẽ hơn. Trong marketing, conversion là việc khách truy cập thực hiện hành động mong muốn, nên conversion rate rất phổ biến trên mạng. Cải đạo tôn giáo cũng là một cách dùng thường gặp."
+ },
+ "delegation": {
+  "mis": [
+   {
+    "w": "A delegation of officials are visiting the factory today.",
+    "r": "A delegation of officials is visiting the factory today.",
+    "why": "Chủ ngữ là delegation nên động từ số ít là chuẩn, nhất là trong tiếng Anh Mỹ."
+   },
+   {
+    "w": "The minister led a delegate to Tokyo.",
+    "r": "The minister led a delegation to Tokyo.",
+    "why": "Delegate là một người; cả nhóm là delegation."
+   }
+  ],
+  "u": "Delegation là một nhóm được chọn để đại diện cho quốc gia, công ty hoặc tổ chức, thường trong các cuộc đàm phán, chuyến thăm hay hội nghị. Mỗi thành viên là một delegate. Ta send, lead hoặc receive một delegation, và nó đi tới một nơi nào đó. Đừng nhầm với nghĩa khác là giao việc cho người khác, như delegation of authority."
+ },
+ "doctrine": {
+  "mis": [
+   {
+    "w": "They believe on the doctrine of free trade.",
+    "r": "They believe in the doctrine of free trade.",
+    "why": "Động từ believe đi với in trước một ý tưởng hay nguyên tắc."
+   },
+   {
+    "w": "Many people still follow this doctrines.",
+    "r": "Many people still follow this doctrine.",
+    "why": "This đi với danh từ số ít; dùng these với doctrines."
+   }
+  ],
+  "u": "Doctrine là tập hợp niềm tin được một nhóm giảng dạy và chấp nhận, như giáo hội, quân đội, đảng phái hay tòa án. Từ này nghe trang trọng và chính thức. Dogma mạnh hơn, gợi những niềm tin không được phép nghi ngờ, còn philosophy rộng hơn và mang tính cá nhân hơn. Trong chính sách đối ngoại, một doctrine thường được đặt theo tên nhà lãnh đạo."
+ },
+ "echo": {
+  "mis": [
+   {
+    "w": "We heard our echos in the cave.",
+    "r": "We heard our echoes in the cave.",
+    "why": "Số nhiều của echo được viết là echoes."
+   },
+   {
+    "w": "His speech was an echo from the earlier report.",
+    "r": "His speech was an echo of the earlier report.",
+    "why": "An echo of something là cấu trúc thường dùng cho ý được lặp lại."
+   }
+  ],
+  "u": "Theo nghĩa đen, echo là âm thanh dội lại từ tường hoặc núi. Theo nghĩa bóng, nó là ý tưởng, phong cách hay cảm xúc lặp lại hoặc gợi nhớ điều trước đó, như echoes of the 1970s. Reverberation mang tính kỹ thuật hơn và chỉ nói về âm thanh. Động từ echo cũng rất phổ biến trong tin tức: the minister echoed these concerns."
+ },
+ "electoral": {
+  "mis": [
+   {
+    "w": "The party won a big election victory and electoral.",
+    "r": "The party won a big electoral victory.",
+    "why": "Electoral là tính từ, đứng trước danh từ mà nó bổ nghĩa."
+   },
+   {
+    "w": "Electoral is held every four years.",
+    "r": "The election is held every four years.",
+    "why": "Electoral chỉ là tính từ; bản thân sự kiện là election."
+   }
+  ],
+  "u": "Electoral mô tả những gì liên quan tới bầu cử và hệ thống bỏ phiếu, như cải cách, luật, gian lận hay thành công. Từ này hầu như luôn đứng trước danh từ. Election là danh từ, cũng có thể làm bổ ngữ như election day, nhưng electoral nghe trang trọng và mang tính thể chế hơn. Ở Mỹ, Electoral College là cơ quan chọn tổng thống."
+ },
+ "exclusion": {
+  "mis": [
+   {
+    "w": "They complained about the exclusion of women of the club.",
+    "r": "They complained about the exclusion of women from the club.",
+    "why": "Ta bị loại khỏi một nhóm hay nơi nào đó nên dùng from."
+   },
+   {
+    "w": "She felt excluding from the team.",
+    "r": "She felt excluded from the team.",
+    "why": "Để mô tả cảm giác của ai đó, dùng quá khứ phân từ excluded."
+   }
+  ],
+  "u": "Exclusion là hành động hoặc tình trạng bị loại ra khỏi một thứ gì đó, từ một nhóm tới một hợp đồng. Trong chính sách xã hội, social exclusion chỉ những người bị tách khỏi việc làm, dịch vụ hay đời sống cộng đồng. Trong bảo hiểm, exclusions là những điều hợp đồng không chi trả. Cụm to the exclusion of nghĩa là tập trung vào một thứ tới mức bỏ qua những thứ khác."
+ },
+ "faction": {
+  "mis": [
+   {
+    "w": "There are two factions inside of the party.",
+    "r": "There are two factions within the party.",
+    "why": "Within là lựa chọn tự nhiên cho các nhóm trong một tổ chức; inside of là cách nói thân mật."
+   },
+   {
+    "w": "The book is based on faction events.",
+    "r": "The book is based on factual events.",
+    "why": "Faction là danh từ chỉ một nhóm; tính từ nghĩa là dựa trên sự thật là factual."
+   }
+  ],
+  "u": "Faction là một nhóm nhỏ trong đảng, chính phủ hay tổ chức, bất đồng với phần còn lại và theo đuổi quan điểm riêng. Từ này thường gợi xung đột hoặc chia rẽ nên nghe tiêu cực hơn wing hay camp. Warring factions ám chỉ giao tranh công khai. Tính từ factional thường gặp trong các cụm như factional disputes."
+ },
+ "frustration": {
+  "mis": [
+   {
+    "w": "I felt a lot of frustrations about the delay.",
+    "r": "I felt a lot of frustration about the delay.",
+    "why": "Khi chỉ cảm xúc, frustration thường là danh từ không đếm được."
+   },
+   {
+    "w": "He shouted of frustration.",
+    "r": "He shouted in frustration.",
+    "why": "Cụm cố định chỉ hành động do cảm xúc này gây ra là in frustration."
+   }
+  ],
+  "u": "Frustration là cảm giác bực bội, bất lực khi có điều gì đó liên tục cản trở bạn đạt mục tiêu. Dùng frustration with hoặc at với tình huống hay người, và làm gì đó in frustration. Annoyance nhẹ hơn và có thể do chuyện nhỏ, còn exasperation gợi cảm giác gần hết kiên nhẫn. Dạng số nhiều đếm được frustrations chỉ các nguyên nhân cụ thể."
+ },
+ "hostile": {
+  "mis": [
+   {
+    "w": "The board was hostile with the proposal.",
+    "r": "The board was hostile to the proposal.",
+    "why": "Hostile đi với to hoặc toward trước điều bị phản đối."
+   },
+   {
+    "w": "They acted hostile against the new manager.",
+    "r": "They acted with hostility toward the new manager.",
+    "why": "Danh từ hostility phù hợp sau with, và toward là giới từ tự nhiên."
+   }
+  ],
+  "u": "Hostile mô tả người, phản ứng hoặc nơi chốn không thân thiện, sẵn sàng chống đối. Trong kinh doanh, a hostile takeover là thương vụ mua lại mà ban lãnh đạo công ty mục tiêu không muốn. Aggressive tập trung vào hành động, còn hostile có thể chỉ thái độ. A hostile environment cũng có thể chỉ điều kiện tự nhiên khắc nghiệt, như sa mạc hay không gian sâu."
+ },
+ "imminent": {
+  "mis": [
+   {
+    "w": "The storm is imminent to arrive.",
+    "r": "The storm is about to arrive.",
+    "why": "Imminent không đi với động từ nguyên mẫu; dùng about to cho ý này."
+   },
+   {
+    "w": "The minister is an eminent danger to the economy.",
+    "r": "The minister poses an imminent danger to the economy.",
+    "why": "Eminent nghĩa là nổi tiếng; imminent nghĩa là sắp xảy ra."
+   }
+  ],
+  "u": "Imminent nghĩa là điều gì đó, thường là khó chịu hoặc quan trọng, sắp xảy ra rất sớm. Từ này hay đi với danger, threat, attack và collapse, nhưng cũng có thể mô tả tin tức, như an imminent announcement. Impending tương tự nhưng ít gấp gáp hơn, còn looming thêm cảm giác lo sợ. Đừng nhầm với eminent, nghĩa là được kính trọng và nổi tiếng."
+ },
+ "insider": {
+  "mis": [
+   {
+    "w": "An inside revealed the details to reporters.",
+    "r": "An insider revealed the details to reporters.",
+    "why": "Người đó là insider; inside là trạng từ, giới từ hoặc danh từ chỉ phần bên trong."
+   },
+   {
+    "w": "He was jailed for insider trade.",
+    "r": "He was jailed for insider trading.",
+    "why": "Thuật ngữ cố định cho tội này là insider trading."
+   }
+  ],
+  "u": "Insider là người ở bên trong một nhóm, công ty hay lĩnh vực, biết những điều người ngoài không biết. Các bản tin thường trích dẫn những insider giấu tên làm nguồn. Trong tài chính, insider trading là việc dùng trái phép thông tin mật của công ty để mua bán cổ phiếu. Từ trái nghĩa là outsider, và an insider's view là góc nhìn về cách mọi thứ thực sự vận hành."
+ },
+ "laser": {
+  "mis": [
+   {
+    "w": "The doctor used a lazer to remove the mark.",
+    "r": "The doctor used a laser to remove the mark.",
+    "why": "Cách viết đúng là laser, vốn là từ viết tắt."
+   },
+   {
+    "w": "She had a laser on her eyes last year.",
+    "r": "She had laser surgery on her eyes last year.",
+    "why": "Phương pháp điều trị là laser surgery; laser là chính thiết bị."
+   }
+  ],
+  "u": "Laser ban đầu là từ viết tắt của light amplification by stimulated emission of radiation, nhưng nay được viết thường như một danh từ bình thường. Nó thường làm bổ ngữ, như laser printer hay laser surgery. Laser-focused là cách nói thân mật phổ biến chỉ sự tập trung cao độ. Số nhiều là lasers."
+ },
+ "municipal": {
+  "mis": [
+   {
+    "w": "He works for the municipality council.",
+    "r": "He works for the municipal council.",
+    "why": "Trước council, dùng tính từ municipal, không dùng danh từ municipality."
+   },
+   {
+    "w": "The library is very municipal.",
+    "r": "The library is run by the city.",
+    "why": "Municipal là tính từ phân loại nên không dùng với very hay sau be theo cách này."
+   }
+  ],
+  "u": "Municipal mô tả những thứ do chính quyền thị trấn hoặc thành phố quản lý hay sở hữu, như thư viện, hồ bơi, bầu cử và trái phiếu. Từ này nghe chính thức và phổ biến trong tin tức, văn bản công. Trong giao tiếp hằng ngày, người ta thường nói city hoặc local. Đây là tính từ phân loại nên thường đứng trước danh từ và không có dạng so sánh."
+ },
+ "notable": {
+  "mis": [
+   {
+    "w": "The town is notable of its old bridge.",
+    "r": "The town is notable for its old bridge.",
+    "why": "Notable đi với for trước lý do một thứ được biết đến."
+   },
+   {
+    "w": "It is notable that sales rose, notably.",
+    "r": "It is notable that sales rose.",
+    "why": "Dùng cả notable và notably là lặp ý."
+   }
+  ],
+  "u": "Notable nghĩa là đáng chú ý vì quan trọng, khác thường hoặc ấn tượng. Từ này hơi trang trọng và phổ biến trong báo cáo, như a notable exception hay a notable increase. Remarkable giàu cảm xúc hơn và gợi sự ngạc nhiên. Notable cũng có thể là danh từ chỉ người quan trọng, dù notable figure phổ biến hơn. Trạng từ notably thường dùng để dẫn ví dụ."
+ },
+ "obstacle": {
+  "mis": [
+   {
+    "w": "Money is the main obstacle for success.",
+    "r": "Money is the main obstacle to success.",
+    "why": "Giới từ chuẩn sau obstacle là to."
+   },
+   {
+    "w": "We need to overcome many obstacle.",
+    "r": "We need to overcome many obstacles.",
+    "why": "Obstacle là danh từ đếm được nên sau many phải ở số nhiều."
+   }
+  ],
+  "u": "Obstacle là bất cứ thứ gì, hữu hình hay trừu tượng, cản trở sự tiến triển, từ cái cây đổ tới việc thiếu tiền. Ta face, meet, overcome hoặc remove obstacles. Hurdle gợi một vấn đề có thể vượt qua bằng nỗ lực, còn barrier thường mang cảm giác lâu dài hơn. Dùng obstacle to something, thường theo sau là danh từ hoặc danh động từ."
+ },
+ "provincial": {
+  "mis": [
+   {
+    "w": "The province government approved the plan.",
+    "r": "The provincial government approved the plan.",
+    "why": "Trước government, dùng tính từ provincial, không dùng danh từ province."
+   },
+   {
+    "w": "He moved to a provincial in the north.",
+    "r": "He moved to a province in the north.",
+    "why": "Provincial là tính từ; bản thân vùng đất là province."
+   }
+  ],
+  "u": "Provincial chỉ một tỉnh hoặc các vùng ngoài thủ đô, như provincial authorities hay a provincial hospital. Hãy cẩn thận: khi mô tả con người hay sở thích, từ này có thể mang nghĩa tiêu cực là hẹp hòi, quê mùa. Regional là lựa chọn trung tính an toàn hơn khi chỉ muốn nói vị trí. Ở Canada và Trung Quốc, provincial là thuật ngữ chính thức thông thường."
+ },
+ "reconstruction": {
+  "mis": [
+   {
+    "w": "The reconstruction for the bridge took two years.",
+    "r": "The reconstruction of the bridge took two years.",
+    "why": "Thứ được xây dựng lại đứng sau of."
+   },
+   {
+    "w": "The city was reconstruction after the war.",
+    "r": "The city was reconstructed after the war.",
+    "why": "Trong câu bị động cần quá khứ phân từ reconstructed."
+   }
+  ],
+  "u": "Reconstruction là việc xây dựng lại thứ đã bị hư hại hoặc phá hủy, thường nói về cả thành phố, nền kinh tế hay đất nước sau chiến tranh hoặc thảm họa. Nó cũng có thể là việc dựng lại sự kiện quá khứ dựa trên bằng chứng, như a crime reconstruction. Renovation có quy mô nhỏ hơn, cải tạo thứ đã cũ, còn restoration nhằm đưa nó về trạng thái ban đầu."
+ },
+ "regulator": {
+  "mis": [
+   {
+    "w": "The regulator fined to the bank.",
+    "r": "The regulator fined the bank.",
+    "why": "Fine là ngoại động từ, nhận tân ngữ trực tiếp, không cần to."
+   },
+   {
+    "w": "The regulators has approved the deal.",
+    "r": "The regulators have approved the deal.",
+    "why": "Regulators là số nhiều nên động từ phải là have."
+   }
+  ],
+  "u": "Regulator là cơ quan chính thức đặt ra và thực thi quy định cho một ngành, như ngân hàng, năng lượng hay viễn thông. Báo chí thường gọi nó là watchdog, nhất là khi nó bảo vệ người tiêu dùng. Regulators có thể approve, fine, investigate và warn các công ty. Trong ngữ cảnh kỹ thuật, regulator còn là thiết bị điều chỉnh áp suất hoặc nhiệt độ."
+ },
+ "sacrifice": {
+  "mis": [
+   {
+    "w": "She did many sacrifices for her children.",
+    "r": "She made many sacrifices for her children.",
+    "why": "Động từ đi với sacrifice là make, không phải do."
+   },
+   {
+    "w": "He gave up his weekends as a sacrifice to the business.",
+    "r": "He gave up his weekends as a sacrifice for the business.",
+    "why": "Ta hy sinh for một mục tiêu hay người mình muốn giúp."
+   }
+  ],
+  "u": "Trong tiếng Anh hằng ngày, sacrifice là thứ quý giá bạn chọn từ bỏ, như thời gian, tiền bạc hay sự thoải mái, để đạt được điều quan trọng hơn. Ta thường make sacrifices for ai đó hoặc điều gì đó. The ultimate sacrifice nghĩa là hy sinh tính mạng vì một lý tưởng. Trong ngữ cảnh tôn giáo, sacrifice là lễ vật dâng thần linh, đó là nghĩa cổ hơn."
+ },
+ "secular": {
+  "mis": [
+   {
+    "w": "He attends a secularly school.",
+    "r": "He attends a secular school.",
+    "why": "Trước danh từ cần tính từ secular, không dùng trạng từ."
+   },
+   {
+    "w": "She is secular person who never goes to church.",
+    "r": "She is a secular person who never goes to church.",
+    "why": "Danh từ đếm được số ít như person cần có mạo từ."
+   }
+  ],
+  "u": "Secular mô tả những thứ không gắn với tôn giáo, như nhà nước, trường học, luật pháp hay ngày lễ. Một secular state tách biệt chính quyền và tôn giáo, nhưng không nhất thiết chống lại tôn giáo. Atheist nói về niềm tin cá nhân, còn secular nói về thể chế và đời sống công. Trong kinh tế, a secular trend là xu hướng dài hạn, đây là một nghĩa riêng."
+ },
+ "senator": {
+  "mis": [
+   {
+    "w": "She is a senator of California.",
+    "r": "She is a senator from California.",
+    "why": "Tiếng Anh Mỹ nói a senator from một bang."
+   },
+   {
+    "w": "The senators voted at the bill.",
+    "r": "The senators voted on the bill.",
+    "why": "Ta vote on một đề xuất hay dự luật."
+   }
+  ],
+  "u": "Senator là thành viên của thượng viện, viện trên của quốc hội ở các nước như Mỹ, Úc và Ý. Mỗi bang của Mỹ có hai senator, phục vụ nhiệm kỳ sáu năm. Khi đứng trước tên riêng, từ này được viết hoa, như Senator Lee. Lawmaker là từ rộng hơn, bao gồm cả thành viên hạ viện."
+ },
+ "succession": {
+  "mis": [
+   {
+    "w": "He won three titles in a succession.",
+    "r": "He won three titles in succession.",
+    "why": "Cụm cố định in succession không có mạo từ."
+   },
+   {
+    "w": "The company has no plan for successful when the director leaves.",
+    "r": "The company has no plan for succession when the director leaves.",
+    "why": "Successful là tính từ về thành công; succession là việc tiếp quản vai trò."
+   }
+  ],
+  "u": "Succession là việc một người tiếp quản vai trò hoặc vị trí sau người khác, như nhà vua, giám đốc điều hành hay chủ doanh nghiệp gia đình. Succession planning là thuật ngữ kinh doanh phổ biến chỉ việc chuẩn bị lãnh đạo tương lai. Từ này còn có nghĩa là một chuỗi những điều tương tự, như a succession of failures. Đừng nhầm với success, nghĩa là thành công."
+ },
+ "transparent": {
+  "mis": [
+   {
+    "w": "The company should be transparent on its fees.",
+    "r": "The company should be transparent about its fees.",
+    "why": "Transparent đi với about trước điều cần công khai."
+   },
+   {
+    "w": "We value transparent in all our work.",
+    "r": "We value transparency in all our work.",
+    "why": "Sau value cần danh từ transparency."
+   }
+  ],
+  "u": "Trong kinh doanh và chính trị, transparent nghĩa là công khai về quyết định, chi phí và quy trình để người khác có thể thấy và kiểm tra. Đây là từ mang nghĩa tích cực trong truyền thông doanh nghiệp và chính phủ. Frank và candid mô tả cách một người nói, còn transparent thường mô tả hệ thống và tổ chức. Nghĩa đen của nó là trong suốt như kính, và a transparent lie là lời nói dối lộ liễu."
+ },
+ "tribal": {
+  "mis": [
+   {
+    "w": "The tribe leaders met the minister.",
+    "r": "The tribal leaders met the minister.",
+    "why": "Trước leaders, tính từ tribal là dạng tự nhiên."
+   },
+   {
+    "w": "He studied tribal customs of the region.",
+    "r": "He studied the tribal customs of the region.",
+    "why": "Phong tục được xác định cụ thể bởi of the region cần có the."
+   }
+  ],
+  "u": "Tribal mô tả những gì thuộc về hoặc liên quan tới một bộ tộc, như đất đai, thủ lĩnh, phong tục hay nghệ thuật. Ở Mỹ, tribal là thuật ngữ pháp lý chuẩn cho các quốc gia và chính quyền của người Mỹ bản địa. Khi dùng cho chính trị hiện đại hay người hâm mộ thể thao, nó gợi lòng trung thành nhóm mạnh và thái độ thù địch với người ngoài. Hãy dùng một cách tôn trọng vì một số người thấy nó mang tính rập khuôn."
+ },
+ "tribunal": {
+  "mis": [
+   {
+    "w": "She brought her case in an employment tribunal.",
+    "r": "She brought her case before an employment tribunal.",
+    "why": "Một vụ việc được đưa ra before hoặc to một tribunal."
+   },
+   {
+    "w": "The tribunal decided in favour to the worker.",
+    "r": "The tribunal decided in favour of the worker.",
+    "why": "Cụm cố định là in favour of."
+   }
+  ],
+  "u": "Tribunal là cơ quan có quyền xét xử một loại tranh chấp cụ thể, như vụ việc lao động, thuế hay nhập cư. Nó thường ít trang trọng hơn một tòa án đầy đủ. Các tribunal quốc tế xử lý tội ác chiến tranh. Trong tiếng Anh Anh, employment tribunal là cụm phổ biến cho tranh chấp nơi làm việc, còn tiếng Anh Mỹ thường dùng board hoặc commission."
+ },
+ "triumph": {
+  "mis": [
+   {
+    "w": "It was a triumphant for the team.",
+    "r": "It was a triumph for the team.",
+    "why": "Sau a cần danh từ triumph; triumphant là tính từ."
+   },
+   {
+    "w": "Their win was a triumph against cancer.",
+    "r": "Their win was a triumph over cancer.",
+    "why": "Ta có a triumph over một khó khăn hay đối thủ."
+   }
+  ],
+  "u": "Triumph là chiến thắng hoặc thành công lớn, thường mang lại niềm tự hào hay niềm vui mạnh mẽ. Từ này nghe giàu cảm xúc và kịch tính hơn success. A triumph over something nghĩa là vượt qua một khó khăn hay kẻ thù. A triumph of something là ví dụ xuất sắc của điều đó, như a triumph of engineering. Tính từ là triumphant."
+ },
+ "abdomen": {
+  "mis": [
+   {
+    "w": "I have a pain on my abdomen.",
+    "r": "I have a pain in my abdomen.",
+    "why": "Cơn đau bên trong bộ phận cơ thể dùng in, không dùng on."
+   },
+   {
+    "w": "The doctor examined his abdomens.",
+    "r": "The doctor examined his abdomen.",
+    "why": "Mỗi người chỉ có một bụng nên dùng số ít."
+   }
+  ],
+  "u": "Abdomen là từ trang trọng, mang tính y khoa, chỉ phần cơ thể giữa ngực và hông, chứa dạ dày và ruột. Bác sĩ và y tá dùng từ này, còn phần lớn mọi người chỉ nói stomach hoặc belly, trẻ em thì nói tummy. Tính từ abdominal phổ biến trong các cụm như abdominal pain. Ở côn trùng, abdomen là phần thân sau."
+ },
+ "bagasse": {
+  "mis": [
+   {
+    "w": "The mill produces many bagasses every day.",
+    "r": "The mill produces a lot of bagasse every day.",
+    "why": "Bagasse là danh từ không đếm được nên không có số nhiều và dùng a lot of."
+   },
+   {
+    "w": "Bagasse is made of sugar after cooking.",
+    "r": "Bagasse is left over after juice is extracted from sugar cane.",
+    "why": "Bagasse là bã sợi còn lại, không phải sản phẩm làm từ đường."
+   }
+  ],
+  "u": "Bagasse là phần xơ khô còn lại sau khi mía hoặc cây tương tự được ép lấy nước. Đây là từ chuyên ngành dùng trong nông nghiệp, năng lượng và bao bì. Các nhà máy đường thường đốt nó làm nhiên liệu, và nó cũng được chế biến thành giấy, ván và hộp đựng thức ăn dùng một lần được quảng bá là thân thiện môi trường. Từ này không đếm được."
+ },
+ "grenade": {
+  "mis": [
+   {
+    "w": "The soldier threw a grenade to the enemy trench.",
+    "r": "The soldier threw a grenade into the enemy trench.",
+    "why": "Khi vật rơi vào bên trong một khoảng không, dùng into."
+   },
+   {
+    "w": "Police fired a grenade of smoke.",
+    "r": "Police fired a smoke grenade.",
+    "why": "Loại lựu đạn đứng trước danh từ, như smoke grenade."
+   }
+  ],
+  "u": "Grenade là thiết bị nổ nhỏ được ném bằng tay hoặc bắn từ súng phóng. Các bản tin quân sự và báo chí thường nêu rõ loại, như hand, smoke hay stun grenade. Bomb là từ rộng hơn, chỉ bất kỳ thiết bị nổ nào. Ta throw, lob hoặc detonate một grenade, và rút chốt để kích hoạt nó."
+ },
+ "massif": {
+  "mis": [
+   {
+    "w": "They climbed the massive in the Alps.",
+    "r": "They climbed the massif in the Alps.",
+    "why": "Massive là tính từ nghĩa là rất lớn; massif là danh từ địa chất."
+   },
+   {
+    "w": "The massif are very old.",
+    "r": "The massif is very old.",
+    "why": "Một massif đơn lẻ đi với động từ số ít."
+   }
+  ],
+  "u": "Massif là một cụm núi liền khối hoặc một khối vỏ trái đất lớn nổi bật so với vùng đất xung quanh. Đây là từ chuyên ngành địa chất và địa lý, mượn từ tiếng Pháp, thường là một phần của tên riêng. Range gợi một dãy núi dài, còn massif giống một cụm núi đặc, liền khối hơn."
+ },
+ "panorama": {
+  "mis": [
+   {
+    "w": "From the hill there is a panorama on the whole city.",
+    "r": "From the hill there is a panorama of the whole city.",
+    "why": "Nơi được nhìn thấy được nối bằng of."
+   },
+   {
+    "w": "The view was very panorama.",
+    "r": "The view was very panoramic.",
+    "why": "Sau very cần tính từ panoramic."
+   }
+  ],
+  "u": "Panorama là khung cảnh rộng, không bị che chắn của một vùng lớn, thường nhìn từ trên cao. Nó cũng có thể là cái nhìn tổng quan về một chủ đề, như a panorama of modern art. View là từ thông dụng hằng ngày, còn vista gợi cảnh đẹp trải dài được bao quanh bởi khung cảnh. Trong nhiếp ảnh, panorama là ảnh rất rộng ghép từ nhiều tấm."
+ },
+ "preeclampsia": {
+  "mis": [
+   {
+    "w": "She got a preeclampsia during her second pregnancy.",
+    "r": "She developed preeclampsia during her second pregnancy.",
+    "why": "Preeclampsia là bệnh không đếm được, và develop là động từ tự nhiên."
+   },
+   {
+    "w": "Preeclampsia happens before 20 weeks of pregnancy.",
+    "r": "Preeclampsia usually appears after 20 weeks of pregnancy.",
+    "why": "Bệnh này được xác định khi khởi phát sau tuần thứ hai mươi."
+   }
+  ],
+  "u": "Preeclampsia là thuật ngữ y khoa chỉ một bệnh nghiêm trọng khi mang thai, đặc trưng bởi huyết áp cao và dấu hiệu các cơ quan bị quá tải, như có protein trong nước tiểu. Tiếng Anh Anh thường viết pre-eclampsia. Bệnh nhân được diagnosed with hoặc develop bệnh này. Nếu không được chăm sóc, nó có thể dẫn tới eclampsia, kèm co giật. Toxemia là tên gọi cũ."
+ },
+ "satrap": {
+  "mis": [
+   {
+    "w": "The king made him satrap for Lydia.",
+    "r": "The king made him satrap of Lydia.",
+    "why": "Tỉnh mà satrap cai quản đứng sau of."
+   },
+   {
+    "w": "The satrapy ruled the province harshly.",
+    "r": "The satrap ruled the province harshly.",
+    "why": "Satrap là thống đốc; satrapy là chính vùng đất đó."
+   }
+  ],
+  "u": "Satrap là thống đốc một tỉnh trong Đế quốc Ba Tư cổ đại, và từ này chủ yếu xuất hiện trong sách lịch sử. Bản thân tỉnh đó gọi là satrapy. Trong văn viết hiện đại, nó đôi khi được dùng với ý chê bai để chỉ một người cai trị hay quan chức địa phương phục vụ một lãnh đạo quyền lực hơn. Governor là từ tương đương trung tính thông dụng."
+ },
+ "suffix": {
+  "mis": [
+   {
+    "w": "Happy becomes happiness when you add the prefix -ness.",
+    "r": "Happy becomes happiness when you add the suffix -ness.",
+    "why": "Prefix đứng đầu từ; suffix đứng cuối từ."
+   },
+   {
+    "w": "You add a suffix in the word to make a noun.",
+    "r": "You add a suffix to the word to make a noun.",
+    "why": "Ta add thứ gì đó to một từ, không dùng in."
+   }
+  ],
+  "u": "Suffix là một chữ cái hoặc nhóm chữ cái thêm vào cuối từ để tạo từ mới hoặc đổi ngữ pháp, như -ful trong hopeful hay -ed trong played. Affix là thuật ngữ chung bao gồm cả prefix lẫn suffix. Học các hậu tố phổ biến giúp bạn đoán từ loại của những từ chưa quen."
+ },
+ "vasoconstriction": {
+  "mis": [
+   {
+    "w": "Cold weather causes vasodilation in the fingers.",
+    "r": "Cold weather causes vasoconstriction in the fingers.",
+    "why": "Vasodilation là giãn mạch; lạnh làm mạch co lại, tức là vasoconstriction."
+   },
+   {
+    "w": "The drug vasoconstrictions the blood vessels.",
+    "r": "The drug constricts the blood vessels.",
+    "why": "Vasoconstriction là danh từ; dùng động từ constrict cho hành động."
+   }
+  ],
+  "u": "Vasoconstriction là thuật ngữ y khoa chỉ sự co hẹp mạch máu, làm tăng huyết áp và giảm lưu lượng máu tới một vùng. Từ này dùng trong sinh lý học và dược lý học, chẳng hạn khi mô tả tác động của lạnh, caffeine hay một số loại thuốc. Từ trái nghĩa là vasodilation. Trong giao tiếp hằng ngày, người ta nói mạch máu co lại hoặc hẹp lại."
+ },
+ "accident": {
+  "mis": [
+   {
+    "w": "I broke the vase by an accident.",
+    "r": "I broke the vase by accident.",
+    "why": "Cụm cố định by accident không có mạo từ."
+   },
+   {
+    "w": "He made an accident on the motorway.",
+    "r": "He had an accident on the motorway.",
+    "why": "Trong tiếng Anh ta have hoặc be in an accident, không dùng make."
+   }
+  ],
+  "u": "Accident là sự việc không lường trước gây thiệt hại hoặc thương tích, nhất là trên đường hay nơi làm việc. Ta have, be in hoặc be involved in an accident. By accident nghĩa là vô tình, trái nghĩa là on purpose. Crash và collision cụ thể hơn, dùng cho xe cộ, còn mishap gợi một sự cố nhỏ."
+ },
+ "adsorption": {
+  "mis": [
+   {
+    "w": "A sponge works by adsorption of water into its holes.",
+    "r": "A sponge works by absorption of water into its holes.",
+    "why": "Absorption là hút chất vào bên trong; adsorption là bám lên bề mặt."
+   },
+   {
+    "w": "The gas adsorption in the carbon surface.",
+    "r": "The gas is adsorbed onto the carbon surface.",
+    "why": "Adsorption là danh từ; động từ là adsorb, và giới từ thường dùng là onto."
+   }
+  ],
+  "u": "Adsorption là thuật ngữ khoa học chỉ hiện tượng phân tử khí hoặc chất lỏng bám lên bề mặt chất rắn và tạo thành một lớp mỏng. Nó rất quan trọng trong hóa học, lọc và công nghiệp, chẳng hạn trong bộ lọc than hoạt tính. Người học thường nhầm với absorption, khi chất thấm vào toàn bộ vật liệu. Sorption bao gồm cả hai quá trình."
+ },
+ "allergen": {
+  "mis": [
+   {
+    "w": "Peanuts are a common allergy for children.",
+    "r": "Peanuts are a common allergen for children.",
+    "why": "Allergy là phản ứng; allergen là chất gây ra phản ứng đó."
+   },
+   {
+    "w": "This product contains allergen.",
+    "r": "This product contains allergens.",
+    "why": "Allergen là danh từ đếm được nên cần số nhiều hoặc mạo từ."
+   }
+  ],
+  "u": "Allergen là bất kỳ chất nào, như phấn hoa, mạt bụi, các loại hạt hay lông thú, gây phản ứng dị ứng ở một số người. Từ này phổ biến trên nhãn thực phẩm, nơi các allergen được in đậm. Hãy phân biệt họ từ: allergen là tác nhân, allergy là tình trạng, còn allergic là tính từ. Irritant rộng hơn và có thể ảnh hưởng tới bất kỳ ai."
+ },
+ "ambulance": {
+  "mis": [
+   {
+    "w": "He was taken to hospital by an ambulance.",
+    "r": "He was taken to hospital by ambulance.",
+    "why": "Sau by chỉ phương tiện thì không dùng mạo từ."
+   },
+   {
+    "w": "Quick, call ambulance!",
+    "r": "Quick, call an ambulance!",
+    "why": "Ambulance là danh từ đếm được nên cần mạo từ."
+   }
+  ],
+  "u": "Ambulance là xe chở người ốm hoặc bị thương tới bệnh viện, có nhân viên cấp cứu đi kèm. Ta call hoặc send for an ambulance, và bệnh nhân được đưa tới bệnh viện by ambulance hoặc in an ambulance. Trong tiếng Anh Anh, the ambulance service là tổ chức công. Ambulance chaser là cách gọi miệt thị luật sư săn nạn nhân tai nạn."
+ },
+ "angioedema": {
+  "mis": [
+   {
+    "w": "She had an angioedema after eating shrimp.",
+    "r": "She had angioedema after eating shrimp.",
+    "why": "Là một bệnh lý, angioedema thường không đếm được."
+   },
+   {
+    "w": "Angioedema is a swelling on the surface of the skin.",
+    "r": "Angioedema is swelling in the deeper layers of the skin.",
+    "why": "Sưng ở bề mặt là mề đay; angioedema ảnh hưởng tới mô sâu hơn."
+   }
+  ],
+  "u": "Angioedema là thuật ngữ y khoa chỉ tình trạng sưng nhanh dưới da, thường quanh mắt, môi, lưỡi hoặc cổ họng. Nó có thể do dị ứng, do thuốc hoặc di truyền. Bệnh thường xuất hiện cùng với mề đay, vốn ảnh hưởng tới bề mặt da. Sưng ở cổ họng là trường hợp cấp cứu vì có thể gây tắc thở. Tiếng Anh Anh cũng viết angioedema, đôi khi là angio-oedema."
+ }
+}

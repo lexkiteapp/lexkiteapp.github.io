@@ -1,0 +1,752 @@
+{
+ "influence": {
+  "mis": [
+   {
+    "w": "Celebrities have a big influence to teenagers.",
+    "r": "Celebrities have a big influence on teenagers.",
+    "why": "The noun 'influence' takes 'on' (or 'over'), not 'to'."
+   },
+   {
+    "w": "His parents influenced on his decision.",
+    "r": "His parents influenced his decision.",
+    "why": "The verb 'influence' takes a direct object; 'on' belongs only after the noun."
+   }
+  ],
+  "u": "Influence is often uncountable (the influence of television) but becomes countable for a person or thing that affects you: 'She was a good influence on me.' Compared with 'impact', it suggests gradual, often indirect shaping of thoughts or behaviour rather than a sudden, strong effect. The fixed phrase 'under the influence' on its own usually means drunk."
+ },
+ "mental": {
+  "mis": [
+   {
+    "w": "Social media affects our mentality health.",
+    "r": "Social media affects our mental health.",
+    "why": "'Mentality' is a noun meaning a way of thinking; the adjective before 'health' is 'mental'."
+   },
+   {
+    "w": "Long exams are mental tiring.",
+    "r": "Long exams are mentally tiring.",
+    "why": "An adjective like 'tiring' must be modified by the adverb 'mentally'."
+   }
+  ],
+  "u": "Mental is used mainly before a noun (mental health, a mental image) and rarely after 'be'. In informal British English, calling a person 'mental' means crazy and can be offensive, so avoid it. 'Psychological' sounds more technical and often covers emotions and behaviour, while 'mental' is the everyday choice for anything happening in the mind."
+ },
+ "refill": {
+  "mis": [
+   {
+    "w": "I have two refill left on this prescription.",
+    "r": "I have two refills left on this prescription.",
+    "why": "'Refill' is countable, so a number before it needs the plural."
+   },
+   {
+    "w": "I need to fill again my prescription.",
+    "r": "I need a refill on my prescription.",
+    "why": "English uses the noun 'refill' (or the verb 'refill') rather than 'fill again'."
+   }
+  ],
+  "u": "In American pharmacy language, a refill is permission to collect the same medicine again without seeing the doctor for a new prescription; labels often show 'Refills: 2'. It is countable and often used with 'on' or 'of'. British English usually says 'repeat prescription'. The noun is stressed on the first syllable (REfill), the verb on the second (reFILL)."
+ },
+ "reptile": {
+  "mis": [
+   {
+    "w": "A frog is a reptile.",
+    "r": "A frog is an amphibian.",
+    "why": "Frogs and newts are amphibians, a different group from reptiles."
+   },
+   {
+    "w": "I'm afraid of reptile.",
+    "r": "I'm afraid of reptiles.",
+    "why": "To talk about a whole group of animals, use the plural of a countable noun."
+   }
+  ],
+  "u": "Reptile is a scientific category that covers snakes, lizards, turtles, tortoises and crocodiles. It is countable, so general statements use the plural: 'Reptiles lay eggs.' Don't mix it up with 'amphibian' (frogs, newts), whose young live in water. 'Lizard' and 'snake' are only types of reptile. The adjective is 'reptilian'."
+ },
+ "symptom": {
+  "mis": [
+   {
+    "w": "The symptom of flu are fever and cough.",
+    "r": "The symptoms of flu are fever and cough.",
+    "why": "With 'are' and two examples, the subject must be plural."
+   },
+   {
+    "w": "She has symptoms from diabetes.",
+    "r": "She has symptoms of diabetes.",
+    "why": "We say 'symptoms of' an illness, not 'from'."
+   }
+  ],
+  "u": "A symptom is something a patient feels or notices, such as pain or tiredness, while a 'sign' is often something a doctor can see or measure. The word is usually plural because illnesses rarely have just one. Typical verbs are 'have', 'show', 'develop' and 'relieve', and it normally takes 'of' before the illness."
+ },
+ "voicemail": {
+  "mis": [
+   {
+    "w": "I left a voicemail to her.",
+    "r": "I left her a voicemail.",
+    "why": "We leave a message 'for' someone or leave someone a message, not 'to' them."
+   },
+   {
+    "w": "The call went into the voicemail.",
+    "r": "The call went to voicemail.",
+    "why": "The fixed phrase is 'go to voicemail', with no article."
+   }
+  ],
+  "u": "Voicemail names both the system and a single recorded message, so it can be uncountable ('Check your voicemail') or countable ('I have three voicemails'). It is usually written as one word. When nobody answers, a call 'goes to voicemail'. It sounds more modern than 'answering machine', which was a separate device at home."
+ },
+ "precursor": {
+  "mis": [
+   {
+    "w": "The abacus was a precursor for the calculator.",
+    "r": "The abacus was a precursor to the calculator.",
+    "why": "'Precursor' takes 'to' or 'of', not 'for'."
+   },
+   {
+    "w": "He was my precursor as sales manager.",
+    "r": "He was my predecessor as sales manager.",
+    "why": "For the person who held a job before you, English uses 'predecessor'."
+   }
+  ],
+  "u": "Precursor is formal and suits academic writing about history, science and technology. It stresses that the earlier thing helped lead to the later one, whereas 'predecessor' simply means whatever or whoever came before. 'Forerunner' is a close, slightly less formal synonym. It is normally followed by 'to' or 'of'."
+ },
+ "proliferation": {
+  "mis": [
+   {
+    "w": "There has been a proliferation in fake news.",
+    "r": "There has been a proliferation of fake news.",
+    "why": "'Proliferation' is followed by 'of' and the thing that multiplies."
+   },
+   {
+    "w": "Smartphones have proliferation quickly.",
+    "r": "Smartphones have proliferated quickly.",
+    "why": "After 'have', you need the past participle of the verb 'proliferate', not the noun."
+   }
+  ],
+  "u": "Proliferation is formal and often suggests that an increase is fast, uncontrolled or worrying, as in 'nuclear proliferation'. It focuses on the number of things multiplying rather than on their size. It normally appears with 'the' and 'of': 'the proliferation of apps'. The verb is 'proliferate'."
+ },
+ "seminal": {
+  "mis": [
+   {
+    "w": "We all read his seminar paper on memory.",
+    "r": "We all read his seminal paper on memory.",
+    "why": "'Seminar' is a class or meeting; 'seminal' means very influential."
+   },
+   {
+    "w": "Her paper, published yesterday, is seminal.",
+    "r": "Her paper, published yesterday, could prove seminal.",
+    "why": "Something is called seminal only after it has shaped later work, so it is a judgement made with hindsight."
+   }
+  ],
+  "u": "Seminal is strong praise in academic and arts writing for a work or event that shaped much of what came after it. It usually stands before a noun: 'a seminal study'. Unlike 'important', it implies lasting influence on a whole field, so it is rarely softened with 'very' or used for minor achievements."
+ },
+ "consensus": {
+  "mis": [
+   {
+    "w": "After a long debate, we made a consensus.",
+    "r": "After a long debate, we reached a consensus.",
+    "why": "The natural verbs are 'reach', 'build' or 'achieve', not 'make'."
+   },
+   {
+    "w": "The team finally reached a concensus.",
+    "r": "The team finally reached a consensus.",
+    "why": "It is spelled with 's' after 'con', like 'consent', not with 'c'."
+   }
+  ],
+  "u": "Consensus means an agreement shared by most or all members of a group, usually after discussion. Typical verbs are 'reach', 'build' and 'achieve'. Because the word already means shared opinion, careful writers drop 'of opinion' from 'consensus of opinion'. It is stronger than 'majority', which only needs more than half."
+ },
+ "nebula": {
+  "mis": [
+   {
+    "w": "Astronomers photographed two nebula.",
+    "r": "Astronomers photographed two nebulae.",
+    "why": "The plural is 'nebulae' (or 'nebulas'), not 'nebula'."
+   },
+   {
+    "w": "The Milky Way is a nebula.",
+    "r": "The Milky Way is a galaxy.",
+    "why": "A galaxy is a huge system of stars; a nebula is a cloud of gas and dust."
+   }
+  ],
+  "u": "Nebula is a technical astronomy word, though it often appears in popular science news. The plural is 'nebulae' in scientific writing and 'nebulas' in everyday use. Named ones take capital letters (the Orion Nebula). Do not confuse it with a galaxy, a vast system of stars, or with 'nebulous', an adjective meaning vague."
+ },
+ "subduction": {
+  "mis": [
+   {
+    "w": "The Pacific plate subductions under Japan.",
+    "r": "The Pacific plate subducts under Japan.",
+    "why": "'Subduction' is a noun; the verb is 'subduct'."
+   },
+   {
+    "w": "Subduction happens when two plates move apart.",
+    "r": "Subduction happens when one plate slides beneath another.",
+    "why": "Plates moving apart is divergence; subduction needs plates moving towards each other."
+   }
+  ],
+  "u": "Subduction is a geology term, mostly uncountable, used in textbooks and in news about earthquakes, tsunamis and volcanoes. It most often appears in the compound 'subduction zone'. The related verb is 'subduct', and the sinking plate is said to be 'subducted'. Do not confuse it with a collision, where plates crumple upward instead."
+ },
+ "absent": {
+  "mis": [
+   {
+    "w": "He was absent in the meeting.",
+    "r": "He was absent from the meeting.",
+    "why": "'Absent' is followed by 'from', not 'in' or 'at'."
+   },
+   {
+    "w": "Three students absented today.",
+    "r": "Three students were absent today.",
+    "why": "'Absent' is normally an adjective used with 'be'; the verb 'absent oneself' is rare and formal."
+   }
+  ],
+  "u": "Absent is more formal than 'not here' or 'away' and is common in school and workplace records. It is followed by 'from'. It describes someone who is expected to be present, while 'missing' suggests nobody knows where a person or thing is. The noun is 'absence'; the reflexive verb 'absent oneself' is very formal."
+ },
+ "accessible": {
+  "mis": [
+   {
+    "w": "The website is accessable on any phone.",
+    "r": "The website is accessible on any phone.",
+    "why": "The word ends in '-ible', not '-able'."
+   },
+   {
+    "w": "The office is easy accessible by train.",
+    "r": "The office is easily accessible by train.",
+    "why": "An adjective like 'accessible' is modified by the adverb 'easily'."
+   }
+  ],
+  "u": "Accessible describes a place people can reach or enter, information they can get, or a service that is easy to use. On public signs it often means usable by disabled people: 'wheelchair accessible'. Use 'to' for people and 'by' for a means of travel: 'accessible to everyone', 'accessible by bus'. The noun is 'accessibility'."
+ },
+ "administrator": {
+  "mis": [
+   {
+    "w": "She works as administrator in a hospital.",
+    "r": "She works as an administrator in a hospital.",
+    "why": "A singular job title after 'work as' needs 'a' or 'an'."
+   },
+   {
+    "w": "He is an administer at the school.",
+    "r": "He is an administrator at the school.",
+    "why": "'Administer' is the verb; the person is an 'administrator'."
+   }
+  ],
+  "u": "An administrator runs the daily organisation of an office, school, hospital or computer system rather than making big strategic decisions. In IT, the short form 'admin' is very common. Compared with 'manager', it suggests paperwork, systems and procedures more than leading a team. The people in charge as a group are the 'administration'."
+ },
+ "ample": {
+  "mis": [
+   {
+    "w": "We have ample of time before the flight.",
+    "r": "We have ample time before the flight.",
+    "why": "'Ample' goes straight before the noun, without 'of', unlike 'plenty of'."
+   },
+   {
+    "w": "We had an ample time to finish the report.",
+    "r": "We had ample time to finish the report.",
+    "why": "'Time' here is uncountable, so it takes no 'a' or 'an'."
+   }
+  ],
+  "u": "Ample means more than enough, often with a comfortable amount left over. It sounds slightly formal and is common in notices and reports: 'ample parking', 'ample evidence'. It usually comes straight before a noun, mostly an uncountable one, with no 'of'. 'Plentiful' stresses a large supply, while 'sufficient' means only just enough."
+ },
+ "arc": {
+  "mis": [
+   {
+    "w": "We walked under the old stone arc.",
+    "r": "We walked under the old stone arch.",
+    "why": "An 'arch' is a curved structure you can walk under; an 'arc' is a curved line or path."
+   },
+   {
+    "w": "The ball flew in arc over the wall.",
+    "r": "The ball flew in an arc over the wall.",
+    "why": "'Arc' is countable, so the singular needs an article."
+   }
+  ],
+  "u": "An arc is a curved line, like part of a circle, often used to describe the path of movement or a shape: a ball flying through the air, the arc of a rainbow. An 'arch' is a physical curved structure, such as a doorway or bridge support. 'Arc' sounds exactly like 'ark', the large boat in the Bible story."
+ },
+ "assurance": {
+  "mis": [
+   {
+    "w": "He gave me an assurance to fix it.",
+    "r": "He gave me an assurance that he would fix it.",
+    "why": "'Assurance' is usually followed by a 'that' clause, not 'to' plus a verb."
+   },
+   {
+    "w": "Do you have car assurance?",
+    "r": "Do you have car insurance?",
+    "why": "Cover for cars, travel and health is 'insurance'; 'assurance' means a promise."
+   }
+  ],
+  "u": "An assurance is a formal promise meant to remove someone's doubt or worry, often given by an official or a company: 'We have received assurances that no jobs will be lost.' It is often plural. 'Quality assurance' is a fixed business term. It is more formal than 'promise' and less binding than a written 'guarantee'."
+ },
+ "audition": {
+  "mis": [
+   {
+    "w": "She has an audition to the new play.",
+    "r": "She has an audition for the new play.",
+    "why": "You have an audition 'for' a role, show or group, not 'to'."
+   },
+   {
+    "w": "He made an audition yesterday.",
+    "r": "He had an audition yesterday.",
+    "why": "Performers 'have', 'do' or 'go to' an audition, not 'make' one."
+   }
+  ],
+  "u": "An audition is a short performance in which actors, singers, dancers or musicians show their skill to win a role or a place. Performers 'have' or 'go to' an audition, while directors 'hold' auditions. In sport, the similar word is 'tryout'. 'Audition' can also be a verb: 'She auditioned for the lead role.'"
+ },
+ "auditor": {
+  "mis": [
+   {
+    "w": "He works as an auditor of a big firm.",
+    "r": "He works as an auditor at a big firm.",
+    "why": "Use 'at' or 'for' for your employer; 'auditor of' names the company being checked."
+   },
+   {
+    "w": "The auditor did an audition of our accounts.",
+    "r": "The auditor carried out an audit of our accounts.",
+    "why": "The process is an 'audit'; an 'audition' is a performance test."
+   }
+  ],
+  "u": "An auditor is a qualified person who officially examines an organisation's financial records to check that they are accurate and honest. 'External auditors' come from an independent firm, while 'internal auditors' are employees. The process is an 'audit', which auditors 'carry out' or 'conduct'. The word is more specific than 'accountant', who prepares the records."
+ },
+ "auditorium": {
+  "mis": [
+   {
+    "w": "She spoke to a full auditory.",
+    "r": "She spoke to a full auditorium.",
+    "why": "'Auditory' is an adjective about hearing; the room is an 'auditorium'."
+   },
+   {
+    "w": "The auditorium were listening carefully.",
+    "r": "The audience was listening carefully.",
+    "why": "The 'auditorium' is the room; the people in it are the 'audience'."
+   }
+  ],
+  "u": "An auditorium is the large room or building where an audience sits to watch a performance, lecture or ceremony. It is common in schools, universities and conference centres. Remember that the auditorium is the place and the 'audience' is the people. The plural is usually 'auditoriums', with 'auditoria' in formal British English."
+ },
+ "banquet": {
+  "mis": [
+   {
+    "w": "The company held a banquet for celebrate its anniversary.",
+    "r": "The company held a banquet to celebrate its anniversary.",
+    "why": "To express purpose before a verb, use 'to', not 'for'."
+   },
+   {
+    "w": "We had a small banquet with two friends.",
+    "r": "We had a small dinner with two friends.",
+    "why": "A banquet is large and formal, so it does not fit a small meal with friends."
+   }
+  ],
+  "u": "A banquet is a large, formal meal for many guests, usually with speeches or an award ceremony, organised by a company, organisation or government. It sounds grander than 'dinner' and more official than 'feast', which simply suggests plenty of delicious food. Hotels often have a 'banquet hall' or 'banquet room' for such events."
+ },
+ "bonus": {
+  "mis": [
+   {
+    "w": "All staff received bonus this year.",
+    "r": "All staff received a bonus this year.",
+    "why": "'Bonus' is countable, so the singular needs 'a'."
+   },
+   {
+    "w": "He got a bonus money for his sales.",
+    "r": "He got a bonus for his sales.",
+    "why": "'Bonus' already means extra money, and 'a' cannot go before uncountable 'money'."
+   }
+  ],
+  "u": "A bonus is extra money added to normal pay, usually as a reward for good results or at the end of the year. It is countable: 'a bonus', 'two bonuses'. Employees 'get', 'earn' or 'receive' a bonus, and companies 'pay' or 'award' one. Unlike a pay rise, it is a one-time payment, not a permanent increase."
+ },
+ "bulletin": {
+  "mis": [
+   {
+    "w": "I pinned the notice on the bulletin.",
+    "r": "I pinned the notice on the bulletin board.",
+    "why": "The 'bulletin' is the notice itself; the board that holds it is the 'bulletin board'."
+   },
+   {
+    "w": "The radio broadcast a news bullet at six.",
+    "r": "The radio broadcast a news bulletin at six.",
+    "why": "A 'bullet' is ammunition; a short news report is a 'bulletin'."
+   }
+  ],
+  "u": "A bulletin is a short, official piece of news or information, broadcast on radio or TV or published regularly by an organisation. It is shorter and more urgent than a 'report' and more formal than an 'update'. A 'newsletter' is usually longer and friendlier. In American English, notices are pinned on a 'bulletin board'."
+ },
+ "cabinet": {
+  "mis": [
+   {
+    "w": "I hang my clothes in the cabinet.",
+    "r": "I hang my clothes in the wardrobe.",
+    "why": "Clothes go in a wardrobe or closet; a cabinet usually holds files, dishes or medicine."
+   },
+   {
+    "w": "The cups are on the cabinet.",
+    "r": "The cups are in the cabinet.",
+    "why": "Things stored inside a cabinet are 'in' it; 'on' means on top."
+   }
+  ],
+  "u": "A cabinet is a piece of furniture with shelves, drawers or doors for storing things such as files, dishes or medicine. Kitchen cabinets are often fixed to the wall. In British English, 'cupboard' is the everyday word for kitchen storage, while 'cabinet' sounds more formal or describes office and display furniture."
+ },
+ "casual": {
+  "mis": [
+   {
+    "w": "Employees can dress casual on Fridays.",
+    "r": "Employees can dress casually on Fridays.",
+    "why": "'Dress' is a verb here, so it needs the adverb 'casually'."
+   },
+   {
+    "w": "The dress code is casual smart.",
+    "r": "The dress code is smart casual.",
+    "why": "The fixed dress-code phrase is 'smart casual', in that order."
+   }
+  ],
+  "u": "Casual describes clothes, manners and places that are relaxed rather than formal. It is very common in workplace dress codes: 'casual Friday', 'smart casual'. 'Informal' is a more neutral synonym, while 'relaxed' focuses on mood. About attitudes, casual can sound negative, suggesting too little care: 'a casual attitude to safety'."
+ },
+ "circuit": {
+  "mis": [
+   {
+    "w": "There was a circuit short in the kitchen.",
+    "r": "There was a short circuit in the kitchen.",
+    "why": "The fixed phrase is 'short circuit', with 'short' first."
+   },
+   {
+    "w": "The circuit breaker jumped during the storm.",
+    "r": "The circuit breaker tripped during the storm.",
+    "why": "A circuit breaker 'trips' when it cuts the power."
+   }
+  ],
+  "u": "A circuit is the complete path that electricity flows around; if the path is broken, nothing works. It is also a route that ends where it started, such as a motor-racing track or a series of venues performers visit: 'the comedy circuit'. Note the pronunciation: the 'ui' sounds like a short 'i', as in 'SUR-kit'."
+ },
+ "circulation": {
+  "mis": [
+   {
+    "w": "The magazine has a circulation about 50,000.",
+    "r": "The magazine has a circulation of about 50,000.",
+    "why": "A number after 'circulation' is introduced with 'of'."
+   },
+   {
+    "w": "The new coins came into circulate last year.",
+    "r": "The new coins came into circulation last year.",
+    "why": "After 'into' you need the noun 'circulation', not the verb."
+   }
+  ],
+  "u": "Circulation has two main business uses: the number of copies a newspaper or magazine sells or distributes, and the movement of money, goods or information around a system. Things 'in circulation' are currently being used or passed around, while 'out of circulation' means withdrawn. Doctors also talk about blood circulation. It is usually uncountable."
+ },
+ "code": {
+  "mis": [
+   {
+    "w": "Our office has a strict dress rule.",
+    "r": "Our office has a strict dress code.",
+    "why": "The fixed term for clothing rules is 'dress code'."
+   },
+   {
+    "w": "Doctors must follow a code of conducts.",
+    "r": "Doctors must follow a code of conduct.",
+    "why": "'Conduct' is uncountable here, so it has no plural 's'."
+   }
+  ],
+  "u": "A code can be a set of written rules for behaviour or work, such as a 'code of conduct' or 'building code', or a system of letters, numbers or symbols used to send messages or keep them secret. To 'break' or 'crack' a code means to work out its meaning. Compared with 'rules', it sounds more official and organised."
+ },
+ "collaboration": {
+  "mis": [
+   {
+    "w": "We did the study in collaboration of the university.",
+    "r": "We did the study in collaboration with the university.",
+    "why": "The fixed phrase is 'in collaboration with'."
+   },
+   {
+    "w": "Thank you for your collaborate on this project.",
+    "r": "Thank you for your collaboration on this project.",
+    "why": "After 'your' you need the noun 'collaboration', not the verb."
+   }
+  ],
+  "u": "Collaboration means people or organisations working together on a shared project, often creating something new such as research, a song or a product. It is uncountable for the activity and countable for a single joint project: 'their latest collaboration'. 'Cooperation' is broader and can simply mean helping each other or not causing problems."
+ },
+ "commerce": {
+  "mis": [
+   {
+    "w": "The city has many commerces.",
+    "r": "The city has a lot of commerce.",
+    "why": "'Commerce' is uncountable, so it has no plural form."
+   },
+   {
+    "w": "She studies commercial at university.",
+    "r": "She studies commerce at university.",
+    "why": "'Commercial' is an adjective; the subject is 'commerce'."
+   }
+  ],
+  "u": "Commerce is a formal, uncountable word for the buying and selling of goods and services, especially on a large scale between countries or companies. It appears in fixed names such as 'chamber of commerce' and 'e-commerce'. 'Trade' is the everyday equivalent, while 'business' is broader and can also mean a single company."
+ },
+ "compact": {
+  "mis": [
+   {
+    "w": "This printer is compacter than the old one.",
+    "r": "This printer is more compact than the old one.",
+    "why": "'Compact' forms its comparative with 'more'."
+   },
+   {
+    "w": "This bag is compact to carry.",
+    "r": "This bag is compact and easy to carry.",
+    "why": "'Compact' does not take 'to' plus a verb; add an adjective like 'easy'."
+   }
+  ],
+  "u": "Compact is a positive way to say small: it suggests that something is cleverly designed to save space, as in 'a compact camera'. 'Small' is neutral, and 'cramped' is negative, describing a space that feels too tight. Its comparative is usually 'more compact'. In American English, a 'compact car' is a specific size category."
+ },
+ "complication": {
+  "mis": [
+   {
+    "w": "There was a complicate with customs.",
+    "r": "There was a complication with customs.",
+    "why": "'Complicate' is a verb; after 'a' you need the noun 'complication'."
+   },
+   {
+    "w": "The project had many complication.",
+    "r": "The project had many complications.",
+    "why": "After 'many', a countable noun must be plural."
+   }
+  ],
+  "u": "A complication is a new problem that makes a situation harder to handle, often appearing after things seemed under control. It is countable and often plural. In medicine, it means a further health problem that develops during an illness or after treatment. 'Difficulty' is more general, while 'complication' suggests something added on top of an existing situation."
+ },
+ "confirmation": {
+  "mis": [
+   {
+    "w": "You will receive a confirmation about your booking.",
+    "r": "You will receive a confirmation of your booking.",
+    "why": "'Confirmation' normally takes 'of', not 'about'."
+   },
+   {
+    "w": "Please confirmation your attendance by Friday.",
+    "r": "Please confirm your attendance by Friday.",
+    "why": "After 'please' you need the verb 'confirm', not the noun."
+   }
+  ],
+  "u": "Confirmation is a message, document or statement showing that something is certain or has been arranged, such as a booking or payment. It is often uncountable ('We are waiting for confirmation') but countable for a single message ('a booking confirmation'). It usually takes 'of' or a 'that' clause. The verb is 'confirm'."
+ },
+ "consultation": {
+  "mis": [
+   {
+    "w": "I had a consultation to a lawyer.",
+    "r": "I had a consultation with a lawyer.",
+    "why": "You have a consultation 'with' an expert, not 'to'."
+   },
+   {
+    "w": "We need to consultation the experts first.",
+    "r": "We need to consult the experts first.",
+    "why": "After 'to' you need the verb 'consult', not the noun."
+   }
+  ],
+  "u": "A consultation is a meeting with an expert, such as a doctor, lawyer or adviser, to get professional advice, or a formal process of asking people's opinions before a decision. It sounds more professional than 'meeting'. Use 'with' for the expert and 'about' or 'on' for the topic. 'In consultation with' means after discussing with someone."
+ },
+ "continental": {
+  "mis": [
+   {
+    "w": "The hotel serves a free continent breakfast.",
+    "r": "The hotel serves a free continental breakfast.",
+    "why": "'Continent' is a noun; before 'breakfast' you need the adjective 'continental'."
+   },
+   {
+    "w": "The continental breakfast includes eggs and bacon.",
+    "r": "The continental breakfast includes bread, pastries and coffee.",
+    "why": "A continental breakfast is light and usually cold; eggs and bacon belong to a cooked breakfast."
+   }
+  ],
+  "u": "Continental relates to a continent. In British English it often means mainland Europe as opposed to the UK, as in 'continental holidays'. A 'continental breakfast' is a light, usually cold meal of bread, pastries and coffee. In American usage, 'the continental United States' refers to the states on the mainland, excluding Hawaii."
+ },
+ "contradiction": {
+  "mis": [
+   {
+    "w": "There is a contradiction among the two reports.",
+    "r": "There is a contradiction between the two reports.",
+    "why": "For two things, use 'between', not 'among'."
+   },
+   {
+    "w": "His actions contradiction his words.",
+    "r": "His actions contradict his words.",
+    "why": "The sentence needs the verb 'contradict', not the noun."
+   }
+  ],
+  "u": "A contradiction exists when two statements, facts or ideas cannot both be true. It is countable: 'several contradictions'. Use 'between' for two things and 'in' for one text or story: 'contradictions in his account'. 'A contradiction in terms' describes a phrase whose parts clash, like 'friendly enemy'. 'Inconsistency' is a milder word."
+ },
+ "correction": {
+  "mis": [
+   {
+    "w": "Please make a correction of the report.",
+    "r": "Please make a correction to the report.",
+    "why": "Use 'to' for the thing being corrected."
+   },
+   {
+    "w": "Thank you for your corrects.",
+    "r": "Thank you for your corrections.",
+    "why": "'Correct' is a verb or adjective; the noun is 'correction'."
+   }
+  ],
+  "u": "A correction is a change made to fix a mistake in writing, numbers or information. It is countable: editors 'make corrections', and newspapers 'issue' or 'publish a correction' when they got a story wrong. Use 'to' for the thing being fixed. 'Amendment' is more formal and used for documents and laws, while 'revision' suggests a broader rewrite."
+ },
+ "dissident": {
+  "mis": [
+   {
+    "w": "He became a well-known dissidence.",
+    "r": "He became a well-known dissident.",
+    "why": "'Dissidence' is the abstract idea of disagreeing; the person is a 'dissident'."
+   },
+   {
+    "w": "He is a dissident because he argues with his boss.",
+    "r": "He is a dissident because he openly criticises the government.",
+    "why": "A dissident opposes a government or ruling system, not ordinary everyday disagreements."
+   }
+  ],
+  "u": "A dissident is someone who publicly opposes a government or ruling system, usually an authoritarian one, and often faces prison or exile as a result. It is serious political vocabulary found mainly in news reports. Compared with 'protester', it suggests long-term, principled opposition rather than joining one demonstration. The related nouns are 'dissent' and 'dissidence'."
+ },
+ "distraction": {
+  "mis": [
+   {
+    "w": "Phones are a big distract in class.",
+    "r": "Phones are a big distraction in class.",
+    "why": "'Distract' is a verb; after 'a big' you need the noun 'distraction'."
+   },
+   {
+    "w": "The noise made distraction for me.",
+    "r": "The noise was a distraction for me.",
+    "why": "English says something 'is' or 'causes' a distraction, not 'makes distraction'."
+   }
+  ],
+  "u": "A distraction is anything that pulls your attention away from what you should be focusing on. It is often countable ('too many distractions') but can be uncountable. It is usually negative, yet 'a welcome distraction' means a pleasant break from stress or boredom. An 'interruption' stops an activity, whereas a distraction simply weakens your focus."
+ },
+ "distractor": {
+  "mis": [
+   {
+    "w": "Be careful: option B is a distraction.",
+    "r": "Be careful: option B is a distractor.",
+    "why": "In test design, a wrong answer choice is a 'distractor', not a 'distraction'."
+   },
+   {
+    "w": "Each question has three distractor.",
+    "r": "Each question has three distractors.",
+    "why": "After a number above one, the countable noun must be plural."
+   }
+  ],
+  "u": "A distractor is a technical term from test design: the incorrect choices in a multiple-choice question, written to look believable. Good test takers learn to spot typical distractors, such as options that repeat words from the text but change the meaning. It is also spelled 'distracter'. In everyday speech, people simply say 'wrong answer' or 'wrong option'."
+ },
+ "distribution": {
+  "mis": [
+   {
+    "w": "The firm handles distribution for electronic goods.",
+    "r": "The firm handles the distribution of electronic goods.",
+    "why": "Use 'the distribution of' before the goods being supplied."
+   },
+   {
+    "w": "They distribution products across Asia.",
+    "r": "They distribute products across Asia.",
+    "why": "The sentence needs the verb 'distribute', not the noun."
+   }
+  ],
+  "u": "Distribution is the process of moving products from manufacturers to shops or customers, covering storage, transport and delivery. It is usually uncountable. It can also describe how something is shared among people: 'the distribution of food aid'. 'Supply' focuses on providing goods, while 'delivery' is only the final step to the customer."
+ },
+ "distributor": {
+  "mis": [
+   {
+    "w": "We are looking for a distributer in Vietnam.",
+    "r": "We are looking for a distributor in Vietnam.",
+    "why": "The word ends in '-or', not '-er'."
+   },
+   {
+    "w": "They are the official distributor of our company.",
+    "r": "They are the official distributor for our company.",
+    "why": "Use 'for' with the company it represents and 'of' with the products it supplies."
+   }
+  ],
+  "u": "A distributor is a company that buys goods from manufacturers and sells or delivers them to shops, rather than directly to the public. An 'exclusive' or 'sole' distributor is the only one allowed to sell a brand in a region. 'Wholesaler' is close in meaning, while a 'retailer' is the shop that sells to final customers."
+ },
+ "dock": {
+  "mis": [
+   {
+    "w": "The ship arrived to the dock at noon.",
+    "r": "The ship arrived at the dock at noon.",
+    "why": "'Arrive' takes 'at' for a specific place, not 'to'."
+   },
+   {
+    "w": "He works as a docker worker.",
+    "r": "He works as a dock worker.",
+    "why": "Say 'dock worker' or 'docker'; combining them repeats the meaning."
+   }
+  ],
+  "u": "A dock is an area of a port where ships stop to load, unload or be repaired; the plural 'docks' often means the whole port area. A 'loading dock' is also the platform where trucks are loaded at a warehouse. The same word works as a verb: 'The ship docked at noon.' A 'pier' or 'jetty' sticks out into the water."
+ },
+ "document": {
+  "mis": [
+   {
+    "w": "I need to sign this documents today.",
+    "r": "I need to sign these documents today.",
+    "why": "'This' goes with a singular noun; plural 'documents' needs 'these'."
+   },
+   {
+    "w": "Please fill the document at the desk.",
+    "r": "Please fill in the form at the desk.",
+    "why": "You 'fill in' a form; a document is read, signed or prepared."
+   }
+  ],
+  "u": "A document is a paper or electronic file containing official or important information, such as a contract, passport or report. It is countable: 'two documents'. People 'sign', 'submit', 'draft' or 'upload' documents. 'Paper' is more informal and often plural ('your papers'), while 'record' stresses that information is kept for future reference."
+ },
+ "documentation": {
+  "mis": [
+   {
+    "w": "Please bring all your documentations.",
+    "r": "Please bring all your documentation.",
+    "why": "'Documentation' is uncountable, so it has no plural 's'."
+   },
+   {
+    "w": "Bring a documentation proving your address.",
+    "r": "Bring a document proving your address.",
+    "why": "For a single item, use 'a document'; 'documentation' cannot take 'a'."
+   }
+  ],
+  "u": "Documentation is the uncountable word for a set of official papers or records that prove something, such as identity, income or ownership. In technology, it also means the written guides explaining how software works. It sounds more formal than 'paperwork', which can also suggest boring administrative tasks. For one item, say 'a document'."
+ },
+ "dose": {
+  "mis": [
+   {
+    "w": "Do not take more than the recommend dose.",
+    "r": "Do not take more than the recommended dose.",
+    "why": "Before 'dose', use the past participle 'recommended' as an adjective."
+   },
+   {
+    "w": "I forgot to take my second dosis.",
+    "r": "I forgot to take my second dose.",
+    "why": "The English word is 'dose'; 'dosis' comes from other languages."
+   }
+  ],
+  "u": "A dose is the amount of medicine taken at one time, while 'dosage' usually means the instructions about how much and how often to take it. Doses are counted: 'a single dose', 'three doses a day'. Common verbs are 'take', 'give', 'miss' and 'exceed'. Taking a dangerously large amount is an 'overdose'."
+ },
+ "durable": {
+  "mis": [
+   {
+    "w": "These boots are very durability.",
+    "r": "These boots are very durable.",
+    "why": "After 'very' you need the adjective 'durable', not the noun 'durability'."
+   },
+   {
+    "w": "These shoes are durable for two years.",
+    "r": "These shoes last for two years.",
+    "why": "To give a length of time, use the verb 'last'; 'durable' does not take a time period."
+   }
+  ],
+  "u": "Durable describes something that can be used for a long time without breaking or wearing out, especially products and materials. It sounds slightly more formal than 'hard-wearing' or 'tough' and is common in product descriptions. In economics, 'durable goods' are items such as cars and fridges that last for years. The noun is 'durability'."
+ },
+ "editorial": {
+  "mis": [
+   {
+    "w": "She joined the editor team at the magazine.",
+    "r": "She joined the editorial team at the magazine.",
+    "why": "Before 'team', use the adjective 'editorial', not the noun 'editor'."
+   },
+   {
+    "w": "He is the editorial of a fashion magazine.",
+    "r": "He is the editor of a fashion magazine.",
+    "why": "The person who runs a publication is the 'editor'; 'editorial' describes the work."
+   }
+  ],
+  "u": "As an adjective, editorial relates to editing and to the people who decide what a newspaper, magazine or book will publish: 'editorial decisions', 'editorial staff'. It often contrasts with 'advertising' or 'commercial', as in 'editorial independence'. As a noun, an editorial is an article that gives the publication's own opinion."
+ },
+ "enthusiast": {
+  "mis": [
+   {
+    "w": "My uncle is a car enthusiastic.",
+    "r": "My uncle is a car enthusiast.",
+    "why": "'Enthusiastic' is an adjective; the person is an 'enthusiast'."
+   },
+   {
+    "w": "He is very enthusiast about the trip.",
+    "r": "He is very enthusiastic about the trip.",
+    "why": "To describe a feeling after 'very', use the adjective 'enthusiastic'."
+   }
+  ],
+  "u": "An enthusiast is someone very interested in a particular hobby or activity who spends time and money on it. It usually follows a noun naming the interest: 'a golf enthusiast'. It sounds warmer than 'fan', which often refers to supporters of a team or star, and more neutral than 'fanatic', which can sound extreme."
+ }
+}

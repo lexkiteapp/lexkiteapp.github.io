@@ -1,10 +1,10 @@
 {
- "total": 86.6,
+ "total": 87.5,
  "areas": {
   "vocab": {
    "name": "Kho từ",
-   "score": 66.5,
-   "coverage": 66.5,
+   "score": 66.6,
+   "coverage": 66.6,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -45,7 +45,7 @@
     },
     {
      "k": "ảnh theo nghĩa",
-     "have": 8620,
+     "have": 8629,
      "std": 20000,
      "w": 15,
      "future": false
@@ -191,8 +191,8 @@
   },
   "skills": {
    "name": "4 kỹ năng",
-   "score": 97.7,
-   "coverage": 97.7,
+   "score": 99.8,
+   "coverage": 99.8,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -268,7 +268,7 @@
     },
     {
      "k": "Viết: bài mẫu",
-     "have": 354,
+     "have": 402,
      "std": 400,
      "w": 18,
      "future": false
@@ -284,8 +284,8 @@
   },
   "exam": {
    "name": "Đề thi",
-   "score": 88.2,
-   "coverage": 88.2,
+   "score": 94.1,
+   "coverage": 94.1,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -298,7 +298,7 @@
     },
     {
      "k": "IELTS Reading AC",
-     "have": 480,
+     "have": 600,
      "std": 800,
      "w": 5,
      "future": false
@@ -312,14 +312,14 @@
     },
     {
      "k": "IELTS Writing Task 2",
-     "have": 100,
+     "have": 108,
      "std": 200,
      "w": 5,
      "future": false
     },
     {
      "k": "IELTS Writing Task 1 Academic",
-     "have": 52,
+     "have": 68,
      "std": 80,
      "w": 5,
      "future": false
@@ -403,7 +403,7 @@
     },
     {
      "k": "Cambridge C2",
-     "have": 3,
+     "have": 6,
      "std": 6,
      "w": 8,
      "future": true
@@ -433,14 +433,14 @@
     },
     {
      "k": "lời giải riêng từng câu (rập khuôn ≤ 2 %)",
-     "have": 94.7,
+     "have": 95,
      "std": 100,
      "w": 15,
      "future": false
     },
     {
      "k": "không trùng câu / đáp án nhiễu trùng",
-     "have": 95.3,
+     "have": 95.4,
      "std": 100,
      "w": 15,
      "future": false
@@ -477,8 +477,8 @@
     },
     {
      "k": "nội dung có lo hợp lệ",
-     "have": 12164,
-     "std": 12168,
+     "have": 12215,
+     "std": 12219,
      "w": 35,
      "future": false
     },
@@ -521,7 +521,7 @@
     },
     {
      "k": "Kỹ năng",
-     "have": 95.9,
+     "have": 96.1,
      "std": 100,
      "w": 25,
      "future": false
@@ -704,7 +704,7 @@
     },
     {
      "k": "câu điền từ (3/điểm)",
-     "have": 561,
+     "have": 906,
      "std": 495,
      "w": 15,
      "future": true
@@ -741,14 +741,14 @@
   },
   "target:ko": {
    "name": "Đích ko",
-   "score": 84.8,
-   "coverage": 84.8,
+   "score": 87.4,
+   "coverage": 87.4,
    "pass": 100,
    "errors": 0,
    "parts": [
     {
      "k": "từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4)",
-     "have": 1661,
+     "have": 1887,
      "std": 3000,
      "w": 30,
      "future": true
@@ -806,7 +806,7 @@
    "parts": [
     {
      "k": "từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4)",
-     "have": 3995,
+     "have": 4569,
      "std": 3000,
      "w": 30,
      "future": true
@@ -857,7 +857,7 @@
   },
   "target": {
    "name": "Ngôn ngữ đích",
-   "score": 97,
+   "score": 97.5,
    "coverage": 0,
    "pass": 100,
    "errors": 0,
