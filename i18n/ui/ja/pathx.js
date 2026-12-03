@@ -6,7 +6,6 @@
 "Bài mới đã mở: {name}":"新しいレッスンが解放されました：{name}",
 "Bài ngữ pháp hôm nay":"今日の文法",
 "Bài phát âm hôm nay":"今日の発音",
-"Bài tiếp theo":"次のレッスン",
 "Bước tiếp theo: {step}":"次のステップ：{step}",
 "Bạn đã hoàn thành toàn bộ lộ trình!":"学習コースをすべて修了しました！",
 "Bắt đầu Ngày {n}":"{n}日目を始める",

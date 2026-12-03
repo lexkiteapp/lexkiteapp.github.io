@@ -6,7 +6,6 @@
 "Bài mới đã mở: {name}":"تم فتح درس جديد: {name}",
 "Bài ngữ pháp hôm nay":"قواعد اليوم",
 "Bài phát âm hôm nay":"نطق اليوم",
-"Bài tiếp theo":"الدرس التالي",
 "Bước tiếp theo: {step}":"الخطوة التالية: {step}",
 "Bạn đã hoàn thành toàn bộ lộ trình!":"لقد أكملت مسار التعلّم بالكامل!",
 "Bắt đầu Ngày {n}":"ابدأ اليوم {n}",

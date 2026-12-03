@@ -19,12 +19,11 @@ Thay bằng `location.replace`, để nút Back không kẹt vòng lặp. Đổi
 - **`Sync.can === false`:** không hiện nút Đăng nhập, như hiện tại.
 
 ## Luồng thiết lập
-`goal → level → target → pace → ready → Bài 1 (vào thẳng bước đầu của Ngày 1, `#/day/go`) hoặc bài đầu vào → Bài 1`
+`goal → level → target → pace → ready → Ngày 1 hoặc bài đầu vào → Hôm nay`
 
 - Mỗi bước có hash riêng `#/welcome/setup?s=<bước>`, nên Back hệ thống và vuốt iOS đi đúng một bước, tải lại vẫn đúng màn.
 - Back hoặc X trên top-bar ≥ 44 px ở mọi bước, Esc cũng lùi. Bước đầu lùi về Welcome.
-- **Lời mời bài đầu vào (Đợt 1 #7):** chưa chọn trình độ (hoặc chọn "kiểm tra") → `ready` → lời mời 5 phút ở `#/placement` (Ama qua `Chars.slot`, Bắt đầu + **Bỏ qua**). Bỏ qua → vào thẳng Bài 1 của chặng đầu. Làm xong → chặng theo kết quả (`Tracks.start`), thêm ≤10 từ đúng CEFR từ vựng vào bộ thẻ; nút chính "Bắt đầu học" (tự focus) vào thẳng Bài 1, nút phụ về Hôm nay. Đã chọn trình độ tay → vào thẳng Bài 1, không mời.
-- **Vào thẳng bài (3/12, dữ liệu: 78 % học ≥ 1 ngày nhưng 8 % xong 1 bài lộ trình):** `#/day/go` (path-day.js `go`) thay trang bằng bước đầu chưa xong của Ngày hiện tại (bài đầu tiên bỏ bước ôn bộ thẻ khởi đầu), giữ phiên `vb.daySess`. Màn kết mỗi bước luôn có nút chính: bước kế trong ngày, hoặc "Bài tiếp theo" → `#/day/go`. Trang Ngày/Hôm nay vẫn nguyên, chỉ không còn là điểm dừng sau thiết lập. Cờ phiên `lk.plInv` (onboard.js ghi, placement.js xóa).
+- **Lời mời bài đầu vào (Đợt 1 #7):** chưa chọn trình độ (hoặc chọn "kiểm tra") → `ready` → lời mời 5 phút ở `#/placement` (Ama qua `Chars.slot`, Bắt đầu + **Bỏ qua**). Bỏ qua → Hôm nay, chặng đầu. Làm xong → chặng theo kết quả (`Tracks.start`), thêm ≤10 từ đúng CEFR từ vựng vào bộ thẻ, nút về Hôm nay. Đã chọn trình độ tay → vào thẳng Ngày 1, không mời. Cờ phiên `lk.plInv` (onboard.js ghi, placement.js xóa).
 - **Không hỏi lại:** có `settings.placement` (làm bài đầu vào từ Welcome) thì bước `level` ghi sẵn kết quả, được đổi nếu muốn. `settings.exam` và `examTarget` hợp thang thì chọn sẵn.
 - **Bài đầu vào từ Welcome khi chưa thiết lập:** nút cuối của kết quả đi `#/welcome/setup`, không đi `#/home` (bản cũ về Home chưa có mục tiêu, tải lại thì quay về Welcome). Đã thiết lập thì vẫn `#/home`.
 - **`#/style` từ Welcome:** không đổi logic; Back về Welcome, không chặn thiết lập.

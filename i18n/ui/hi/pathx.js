@@ -6,7 +6,6 @@
 "Bài mới đã mở: {name}":"नया पाठ खुल गया: {name}",
 "Bài ngữ pháp hôm nay":"आज का व्याकरण",
 "Bài phát âm hôm nay":"आज का उच्चारण",
-"Bài tiếp theo":"अगला पाठ",
 "Bước tiếp theo: {step}":"अगला चरण: {step}",
 "Bạn đã hoàn thành toàn bộ lộ trình!":"आपने पूरा लर्निंग पाथ पूरा कर लिया!",
 "Bắt đầu Ngày {n}":"दिन {n} शुरू करें",

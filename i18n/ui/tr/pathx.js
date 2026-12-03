@@ -6,7 +6,6 @@
 "Bài mới đã mở: {name}":"Yeni ders açıldı: {name}",
 "Bài ngữ pháp hôm nay":"Bugünün dilbilgisi",
 "Bài phát âm hôm nay":"Bugünün telaffuzu",
-"Bài tiếp theo":"Sonraki ders",
 "Bước tiếp theo: {step}":"Sonraki adım: {step}",
 "Bạn đã hoàn thành toàn bộ lộ trình!":"Tüm öğrenme yolunu tamamladın!",
 "Bắt đầu Ngày {n}":"{n}. Güne başla",

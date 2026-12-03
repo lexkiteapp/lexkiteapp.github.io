@@ -28,7 +28,7 @@ ok(/const fresh = !hasData\(\);/.test(app) && /App\.replaceHash\('#\/welcome'\)/
 ok(/location\.replace\(location\.pathname \+ location\.search \+ h\)/.test(app), 'replace giữ /app/ (app có <base href="/">)');
 ok(/const bare = v => String\(v \|\| ''\)\.replace\(\/\\\+\$\/, ''\)/.test(onb) && /examTarget: tg/.test(onb) && /targetBand = tg/.test(onb) && /IELTS 0–9, TOEIC 10–990, TOEFL 1–6, General A1–C2/.test(onb), 'examTarget/targetBand lưu không dấu +, có ghi chú thang');
 ok(!/mình là Kit|Kit\.svg/.test(onb) && frames.every(f => /aria-live="\$\{e\('polite'\)\}"/.test(f) && /onbSay/.test(f) && /onbBack/.test(f)), 'onboard: Ama thay Kit; mọi bước có aria-live #onbSay + #onbBack');
-ok(/state\.settings\.onboarded \? `<a class="btn primary lg block" href="#\/day\/go"[\s\S]{0,260}href="#\/home">[\s\S]{0,120}href="#\/welcome\/setup"/.test(pl), 'kết quả bài đầu vào: đã thiết lập → nút chính vào thẳng bài 1 (#/day/go) + nút Hôm nay; chưa thiết lập → nút cuối đi #/welcome/setup');
+ok(/state\.settings\.onboarded \? `<a class="btn primary lg block" href="#\/home">[\s\S]{0,120}href="#\/welcome\/setup"/.test(pl), 'kết quả bài đầu vào: chưa thiết lập → nút cuối đi #/welcome/setup');
 ok(/href="\$\{App\.homeHref\(\)\}" id="plX"/.test(pl) && /plXpDue = 1/.test(pl) && /plXpDue/.test(app), 'thoát bài đầu vào về Welcome cho người mới; XP hoãn tới khi xong thiết lập');
 
 // ---- 2. chạy app trong jsdom ----
@@ -97,8 +97,8 @@ ok(/5/.test($('#go').textContent), 'chưa chọn trình độ: nút cuối mời
 click($('#go')); await until(() => S.settings.onboarded && $('#plSkip'), 15000); await tick(400);
 ok(S.settings.onboarded && /^#\/placement/.test(hash()) && $('#plSkip') && $('.pl-inv .tslot') && $('.pl-say') && $('#go'), 'chưa chọn trình độ → lời mời bài đầu vào: Ama (Chars.slot), Bắt đầu + Bỏ qua: ' + hash());
 const nSeed = Object.keys(S.cards).length; ok(nSeed > 0, 'bộ thẻ ban đầu đã có trước lời mời');
-click($('#plSkip')); await until(() => /^#\/practice\//.test(hash())); await tick(300);
-ok(/^#\/practice\/[a-z]+\?src=topic%3A/.test(hash()) && !w.sessionStorage.getItem('lk.plInv') && !S.settings.placement, 'Bỏ qua → vào thẳng bài 1 (chặng đầu, trình độ mặc định): ' + hash());
+click($('#plSkip')); await until(() => hash() === '#/home'); await tick(300);
+ok(hash() === '#/home' && !w.sessionStorage.getItem('lk.plInv') && !S.settings.placement, 'Bỏ qua → Hôm nay, trình độ mặc định: ' + hash());
 { const at = hash(); w.history.back(); await tick(500); ok(!/welcome\/setup/.test(hash()), 'Back sau thiết lập: không đi qua các bước: ' + hash()); await go(at, 200); }
 ok(S.settings.examTarget === '900' && S.settings.exam === 'toeic', 'lưu examTarget không dấu +: ' + S.settings.examTarget);
 ok(S.settings.dailyGoal === 40 && S.settings.dailyNew === 20 && S.settings.pace === 40, 'lưu cường độ đúng ô Hôm nay + Tutor đọc');
@@ -135,14 +135,13 @@ const n0 = Object.keys(S.cards).length; click($('#go')); await tick(400);
 for (let i = 0; i < 40 && !$('.pl-result h2'); i++) { const o = [...w.document.querySelectorAll('.pl-wrap .option[data-k]')].filter(b => b.dataset.k !== '-1'); if (o.length) click(o[i % o.length]); await tick(320); }
 const PL = S.settings.placement;
 ok($('.pl-result h2') && PL && /^s[0-3]$/.test(PL.stage) && $('.pl-result a[href="#/home"]'), 'làm xong → kết quả, nút về Hôm nay');
-ok($('.pl-cta .btn.primary') && $('.pl-cta .btn.primary').getAttribute('href') === '#/day/go', 'làm xong → nút chính "Bắt đầu học" vào thẳng bài 1 (#/day/go)');
 { const T = w.Tracks, cur = S.settings.tracks && S.settings.tracks.cur; ok(T && cur && T.start(T.TR[cur]) && !(S.settings.tracks.lv || {})[cur], 'chặng lấy từ kết quả (không ghi đè trình độ tay): ' + (T && cur && T.start(T.TR[cur]))); }
 const lvW = Object.values(S.cards).length - n0; ok(lvW >= 0 && lvW <= 10 && (!lvW || /\b(A1|A2|B1|B2|C1|C2)\b/.test($('.pl-result').textContent)), 'thêm ≤10 từ đúng trình độ vào bộ thẻ: ' + lvW);
 ok(!w.sessionStorage.getItem('lk.plInv'), 'xong: xóa lời mời');
 await go($('.pl-result a[href="#/home"]').getAttribute('href'), 500); ok(hash() === '#/home', 'làm xong → Hôm nay: ' + hash()); // jsdom bỏ khối <base> chặn link "#/…" → đi theo href (trình duyệt thật: welcome-journey)
 asNew(); await go('#/welcome/setup?s=level', 900); await until(() => $('[data-lv]')); click($('[data-lv]:not([data-lv="test"])')); await tick(); for (let i = 0; i < 8 && !$('#go'); i++) { click($('#obNext')); await tick(150); }
-click($('#go')); await until(() => S.settings.onboarded && /^#\/practice\//.test(hash()), 15000); await tick(300);
-ok(/^#\/practice\/[a-z]+\?src=topic%3A/.test(hash()) && !w.sessionStorage.getItem('lk.plInv'), 'đã chọn trình độ tay → vào THẲNG bài 1 (bước đầu Ngày 1), không mời, không dừng ở trang tổng: ' + hash());
+click($('#go')); await until(() => S.settings.onboarded && /^#\/day/.test(hash()), 15000); await tick(300);
+ok(/^#\/day/.test(hash()) && !w.sessionStorage.getItem('lk.plInv'), 'đã chọn trình độ tay → vào thẳng Ngày 1, không mời: ' + hash());
 S.settings.onboarded = true;
 
 // ---- bài đầu vào làm trước: ghi sẵn, đổi được ----

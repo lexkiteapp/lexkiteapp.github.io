@@ -6,7 +6,6 @@
 "Bài mới đã mở: {name}":"Nueva lección desbloqueada: {name}",
 "Bài ngữ pháp hôm nay":"Gramática de hoy",
 "Bài phát âm hôm nay":"Pronunciación de hoy",
-"Bài tiếp theo":"Siguiente lección",
 "Bước tiếp theo: {step}":"Siguiente paso: {step}",
 "Bạn đã hoàn thành toàn bộ lộ trình!":"¡Has completado toda la ruta de aprendizaje!",
 "Bắt đầu Ngày {n}":"Empezar el día {n}",
