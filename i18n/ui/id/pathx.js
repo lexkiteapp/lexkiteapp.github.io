@@ -6,6 +6,7 @@
 "Bài mới đã mở: {name}":"Pelajaran baru terbuka: {name}",
 "Bài ngữ pháp hôm nay":"Tata bahasa hari ini",
 "Bài phát âm hôm nay":"Pelafalan hari ini",
+"Bài tiếp theo":"Pelajaran berikutnya",
 "Bước tiếp theo: {step}":"Langkah berikutnya: {step}",
 "Bạn đã hoàn thành toàn bộ lộ trình!":"Kamu telah menyelesaikan seluruh jalur belajar!",
 "Bắt đầu Ngày {n}":"Mulai Hari {n}",
