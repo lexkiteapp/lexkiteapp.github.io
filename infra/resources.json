@@ -1260,6 +1260,8 @@
         "code-bundle.yml",
         "release-archive.yml",
         "code-mirror.yml",
+        "media-archive.yml",
+        "backup-health.yml",
         "gitlab.com",
         "scripts/ops/rollback-pages.sh",
         "scripts/ops/pages-rollback.mjs",
