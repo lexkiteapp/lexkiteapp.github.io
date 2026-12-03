@@ -6,6 +6,7 @@
 "Bài mới đã mở: {name}":"새 레슨이 열렸어요: {name}",
 "Bài ngữ pháp hôm nay":"오늘의 문법",
 "Bài phát âm hôm nay":"오늘의 발음",
+"Bài tiếp theo":"다음 레슨",
 "Bước tiếp theo: {step}":"다음 단계: {step}",
 "Bạn đã hoàn thành toàn bộ lộ trình!":"학습 경로를 모두 완료했어요!",
 "Bắt đầu Ngày {n}":"{n}일차 시작",

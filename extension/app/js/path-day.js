@@ -220,6 +220,7 @@
     await load(); await TK().ready(curTr()); settleExt(); css();
     await App.live(g.Game.mutate(() => {})); // (App.live: bỏ nếu đã đổi trang) chờ phần thưởng/ghi điểm đang dở (vừa xong bài rồi quay lại nhanh): reward() gán state.game xong trước khi dựng → bước "đã xong" hiện đúng (không thay object state.game)
     const view = App.view, ds = days();
+    if (arg === 'go') return go(ds);
     const d = ds[(+arg || (ds.find(x => x.status === 'current') || ds[0] || {}).n) - 1];
     if (!d) { location.hash = '#/path'; return; }
     if (d.status === 'locked') { location.hash = '#/path'; setTimeout(() => open(d.n), 300); return; }
@@ -250,6 +251,20 @@
       else if (s && s.ext) ls('dayExt', JSON.stringify({ id: d.key, k: s.k, c: s.ext, base: today()[s.ext] || 0, day: Core.todayKey() }));
     }));
     App.lazy('lvideo').then(() => g.LessonVideo && LessonVideo.scan(view)).then(() => { const w = view.querySelector('[data-lvwrap]'), sl = w && w.querySelector('.lv-slot'); if (w && sl && !sl.hidden) w.hidden = false; }).catch(() => {}); // 🎬 "Video của ngày": thẻ Stitch chỉ hiện khi có video (facade nhẹ: poster, player chỉ tải khi bấm)
+  }
+
+  // ---------- #/day/go: vào THẲNG bài đang học (hoạt động đầu chưa xong của Ngày hiện tại) ----------
+  // Sau thiết lập / bài đầu vào / nút "Bài tiếp theo": không dừng ở trang tổng (dữ liệu 3/12: 78 % học ≥ 1 ngày, chỉ 8 % xong 1 bài lộ trình).
+  // location.replace → Back không quay lại #/day/go; giữ phiên buổi học (daySess) như khi bấm bước trên trang Ngày.
+  function go(ds) {
+    const d = ds.find(x => x.status === 'current') || ds.find(x => !x.done && x.status !== 'locked');
+    const st = d ? plan(d) : [], first = !ds.some(x => x.rec.done); // bài đầu tiên (chưa xong ngày nào): vào bài học mới, không mở đầu bằng ôn bộ thẻ khởi đầu
+    const nx = (first && st.find(s => !s.ok && s.k !== 'review')) || st.find(s => !s.ok);
+    if (!nx) return App.replaceHash(d ? '#/day/' + d.n : '#/path');
+    ls('daySess', d.id);
+    if (nx.tap) { mark(d.key, nx.k); finishIf(find(d.id)); }
+    else if (nx.ext) ls('dayExt', JSON.stringify({ id: d.key, k: nx.k, c: nx.ext, base: today()[nx.ext] || 0, day: Core.todayKey() }));
+    App.replaceHash(nx.href);
   }
 
   // ---------- Thanh tiến độ buổi học trên trang bài tập ----------
@@ -287,7 +302,7 @@
     const st2 = plan(d), nx = st2.find(x => !x.ok), ds = days(), next = ds[d.n];
     PathReward.show({ unit: { topic: { name: t('Ngày {n}', { n: d.n }) + ': ' + d.unit.topic.name, emoji: '📅' } },
       steps: st2.map(x => ({ m: x.k, em: x.em, name: x.name, ok: x.ok, href: x.href })),
-      next: nx ? { name: nx.name, href: nx.href, same: 1 } : fin || d.rec.done ? (next ? { name: t('Ngày {n}', { n: next.n }) + ' · ' + next.unit.topic.name, emoji: '📅', href: '#/day/' + next.n } : { name: t('Tiếp theo học gì?'), emoji: '🧭', href: '#/path' }) : null,
+      next: nx ? { name: nx.name, href: nx.href, same: 1 } : fin || d.rec.done ? (next ? { name: t('Ngày {n}', { n: next.n }) + ' · ' + next.unit.topic.name, emoji: '📅', href: '#/day/go' } : { name: t('Tiếp theo học gì?'), emoji: '🧭', href: '#/path', end: 1 }) : { name: d.unit.topic.name, emoji: '📅', href: '#/day/go' },
       title: fin ? '🎉 ' + t('Hoàn thành Ngày {n}!', { n: d.n }) : '' });
     // Nút bước kế tiếp trong buổi: giữ phiên + bộ đếm cho bước ngoài bộ luyện
     const cta = App.view.querySelector('.path-reward .btn.primary');
