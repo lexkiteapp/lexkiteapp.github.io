@@ -473,6 +473,7 @@ export const OPS = {
         const g = d.game || {}, tot = g.total || {}, ls = learnSummary(d); // ngày học = stats ∪ game.days (khóa ngày địa phương), chuỗi tính cả ngày đóng băng – functions/api/_streak.js
         const { studyDays, lastStudy, streak } = ls;
         learn = { xp: g.xp || 0, studyDays, lastStudy, streak, reviews: tot.reviews || 0, newWords: tot.newWords || 0, quizzes: tot.quizzes || 0, readings: tot.readings || 0, spoken: tot.spoken || 0, badges: Object.keys(g.badges || {}).length, chunks: top.chunks || 0 };
+        learn.listens = tot.listens != null ? tot.listens || 0 : Object.values(g.days || {}).reduce((a, x) => a + (+(x && x.listens) || 0), 0); // phần nghe (bản cũ chưa có total.listens → cộng theo ngày)
       }
     }
     // Ngăn chi tiết: quyền AI, báo lỗi người này gửi, thông báo đã đọc, dòng thời gian (gộp từ các mốc sẵn có – không đọc bảng lớn)

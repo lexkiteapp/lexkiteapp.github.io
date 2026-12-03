@@ -189,13 +189,18 @@ object SyncMerge {
 
     /** game.js EMPTY() */
     fun gameEmpty(): JsonObject = JsonObject(linkedMapOf("xp" to Js.ZERO, "days" to Js.EMPTY,
-        "total" to JsonObject(listOf("reviews", "newWords", "quizzes", "perfect", "matches", "spoken", "readings", "lookups").associateWith { Js.ZERO }),
+        "total" to JsonObject(listOf("reviews", "newWords", "quizzes", "perfect", "matches", "spoken", "readings", "listens", "lookups").associateWith { Js.ZERO }),
         "best" to Js.EMPTY, "badges" to Js.EMPTY, "questsDone" to Js.EMPTY))
     /** Game.get(): stored game over EMPTY(), totals over EMPTY().total. */
     fun gameGet(s: JsonElement?): JsonObject {
         val e = gameEmpty(); if (!truthy(s)) return e
         val o = LinkedHashMap<String, JsonElement>(e); o.putAll(spread(s))
-        o["total"] = JsonObject(LinkedHashMap<String, JsonElement>(e["total"] as JsonObject).apply { putAll(spread(prop(s, "total"))) })
+        o["total"] = JsonObject(LinkedHashMap<String, JsonElement>(e["total"] as JsonObject).apply {
+            putAll(spread(prop(s, "total")))
+            // game.js totalOf(): total.listens missing (stored before 12/2026) → sum of days[*].listens
+            val l = prop(prop(s, "total"), "listens")
+            if (l == null || l is JsonNull) put("listens", Js.number(Js.entries(prop(s, "days")).sumOf { val x = Js.num(prop(it.value, "listens")); if (x.isNaN()) 0.0 else x }))
+        })
         return JsonObject(o)
     }
 

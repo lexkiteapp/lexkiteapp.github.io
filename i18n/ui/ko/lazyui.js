@@ -575,6 +575,7 @@
 "Phản ánh với quản lý phòng gym về lớp tập bị hủy":"취소된 수업에 대해 헬스장 매니저에게 항의",
 "Phản đối":"반대",
 "Phần nghe":"듣기 파트",
+"Phần nghe: {n}":"듣기 파트: {n}",
 "Phần quảng cáo chưa tải xong – thử lại sau vài giây.":"광고 설정이 아직 로드 중입니다. 몇 초 후에 다시 시도하세요.",
 "Phỏng vấn Senior Developer":"Senior Developer 면접",
 "Phỏng vấn vị trí Marketing":"마케팅 직무 면접",
