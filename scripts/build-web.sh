@@ -28,6 +28,7 @@ grep -q "lexkite-[0-9]*-$H" dist/sw.js && echo "✓ sw cache: …-$H" || { echo 
 
 node scripts/build-seo.mjs && node scripts/build-samples.mjs && node scripts/build-samples-en.mjs && node scripts/build-ads.mjs && node scripts/build-blog.mjs && node scripts/build-video-pages.mjs && node scripts/build-seo-pages.mjs && node scripts/build-tools.mjs && node scripts/build-seo-verbs.mjs && node scripts/build-authority.mjs && node scripts/build-sitemap-index.mjs || { echo "✗ bước sinh trang tĩnh lỗi"; exit 1; }
 node scripts/test/theme-switch.mjs dist  # mọi trang tĩnh đã dựng: chống nháy + luật tối/sáng data-theme + nút giao diện (không có → không deploy)
+node scripts/build-csp.mjs dist  # /app/: CSP script-src không 'unsafe-inline' – băm script nội tuyến của dist/app/index.html CUỐI (sau app-loader/build-hash), ghi dist/_headers (P1-5)
 # Giới hạn Cloudflare Pages miễn phí: 20.000 file/lần deploy → cảnh báo sớm (xem docs/SEO-PLAN.md §12)
 n=$(find dist -type f | wc -l | tr -d ' ')
 if [ "$n" -gt 18000 ]; then echo "✗ dist có $n file (> 18.000 – cổng an toàn docs/SEO-ARCH.md, sát giới hạn 20.000 của Cloudflare Pages) – chuyển blog sang shard riêng theo §12"; exit 1; fi

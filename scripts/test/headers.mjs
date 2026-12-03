@@ -36,6 +36,23 @@ for (const [p, hs] of rules) if (p !== '/*' && hs.some(([k]) => k === 'content-s
 const adm = rules.get('/admin*') || [];
 for (const k of ['referrer-policy', 'permissions-policy', 'x-frame-options']) if (adm.some(([n]) => n === k) && !adm.some(([n, v]) => n === '!' && v === k)) errs.push(`/admin* đặt ${k} nhưng chưa gỡ bản chung (! ${k})`);
 if (!adm.some(([k, v]) => k === 'x-robots-tag' && /noindex/.test(v))) errs.push('/admin* thiếu X-Robots-Tag noindex');
+// P1-4 (04/12): CSP admin có script-src chặt – chỉ 'self' + Firebase SDK ghim phiên bản + gapi (signInWithPopup), không 'unsafe-inline'/'unsafe-eval'/host trống;
+// mọi <script src="https://…"> trong web/admin.html mang integrity (SRI) + crossorigin.
+{
+  const ac = (adm.find(([k]) => k === 'content-security-policy') || [])[1] || '';
+  const ss = (ac.split(';').map(x => x.trim()).find(x => x.startsWith('script-src ')) || '').split(/\s+/).slice(1);
+  if (!ss.length) errs.push('/admin* CSP thiếu script-src');
+  const okSrc = s => s === "'self'" || /^https:\/\/www\.gstatic\.com\/firebasejs\/\d+\.\d+\.\d+\/$/.test(s) || s === 'https://apis.google.com/js/';
+  for (const s of ss) if (!okSrc(s)) errs.push(`/admin* script-src có nguồn ngoài danh sách: ${s}`);
+  for (const d of ["object-src 'none'", "frame-ancestors 'none'", "base-uri 'self'"]) if (!ac.includes(d)) errs.push(`/admin* CSP thiếu ${d}`);
+  const ah = fs.readFileSync(new URL('../../web/admin.html', import.meta.url), 'utf8');
+  for (const m of ah.matchAll(/<script\b[^>]*\bsrc="(https:[^"]+)"[^>]*>/g)) {
+    if (!/\bintegrity="sha(256|384|512)-[A-Za-z0-9+/=]+"/.test(m[0]) || !/\bcrossorigin="anonymous"/.test(m[0])) errs.push(`admin.html: ${m[1]} thiếu integrity/crossorigin (SRI)`);
+    const ver = (m[1].match(/firebasejs\/(\d+\.\d+\.\d+)\//) || [])[1];
+    if (ver && !ss.includes(`https://www.gstatic.com/firebasejs/${ver}/`)) errs.push(`admin.html nạp Firebase ${ver} nhưng CSP admin ghim phiên bản khác`);
+  }
+  if (/<script(?![^>]*\bsrc=)[^>]*>\s*\S/.test(ah) || /\son[a-z]+=["']/.test(ah)) errs.push('admin.html có script/handler nội tuyến – CSP admin không cho phép');
+}
 // Tốc độ: ảnh/clip/font/âm thanh tĩnh phải được trình duyệt giữ lại (mặc định Pages max-age=0 → hỏi lại máy chủ từng file mỗi lượt xem; lỗi live tới 31/10)
 for (const p of ['/audio/*', '/icons/*', '/teach/*', '/fonts/*', '/img/*', '/sfx/*']) { const cc = ((rules.get(p) || []).find(([k]) => k === 'cache-control') || [])[1] || ''; const m = cc.match(/max-age=(\d+)/); if (!m || +m[1] < 3600 || /no-(cache|store)/.test(cc)) errs.push(`${p}: Cache-Control cần max-age ≥ 3600 (đang: ${cc || 'không khai'})`); }
 if (errs.length) { console.error('✗ headers:\n  - ' + errs.join('\n  - ')); process.exit(1); }

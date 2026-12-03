@@ -2,6 +2,7 @@
  * HTML nhỏ không cần JS: og:/twitter: meta (Facebook · Zalo · TikTok · X xem trước) + điểm + nút "Làm thử 30 giây" → /app/#/score/<id> (UTM giữ nguyên).
  * 15 ngôn ngữ: ?l= → Accept-Language → ngôn ngữ của người tạo. Không dữ liệu cá nhân (thẻ chỉ có điểm). Id lạ/không có → chuyển thẳng /app/#/score (bài thử mới). noindex. */
 import { getCard, ID_RE, VD_PID0 } from '../api/challenge.js';
+import { withSecurityHeaders } from '../api/_sechdr.js';
 
 const SITE = 'https://lexkite.com', ATTR = /^[A-Za-z0-9._~-]{1,40}$/;
 // [tiêu đề, mô tả, nút, lưu loát, phát âm, "điểm"]; {s} = điểm, {c} = CEFR
@@ -74,7 +75,9 @@ a.go{display:block;margin-top:20px;min-height:48px;line-height:48px;border-radiu
 <script>try{var b=function(e){navigator.sendBeacon('/api/hit',JSON.stringify({t:'q',ev:e}))};b('${vd ? 'vd' : 'sc'}_cview');document.getElementById('go').addEventListener('click',function(){b('${vd ? 'vd' : 'sc'}_cta')})}catch(e){}</script></body></html>`;
 }
 
-export async function onRequestGet({ request, env, params }) {
+// header bảo mật (HSTS, nosniff, XFO…) – _headers không áp cho Functions (P2)
+export async function onRequestGet(ctx) { return withSecurityHeaders(await cardGet(ctx)); }
+async function cardGet({ request, env, params }) {
   const url = new URL(request.url), id = String((params.path || [])[0] || '').toLowerCase();
   let card = null; try { card = ID_RE.test(id) ? await getCard(env.DB, id) : null; } catch (e) { /* D1 lỗi → vẫn chuyển hướng, không kẹt người bấm */ }
   if (!card) return new Response(null, { status: 302, headers: { Location: appUrl('', url.searchParams), 'Cache-Control': 'no-store' } });
