@@ -1,0 +1,33 @@
+# Sổ trang có trên R2 (docs/SEO-ARCH.md §4d): đọc _words/manifest.json (1 lượt Class B, chạy được cả khi R2 đóng băng – chỉ ĐỌC)
+# → content/seo/words-r2-present.json → build-seo-pages không liệt kê trang ngôn ngữ R2 chưa lên R2 (404) trong sitemap/hreflang.
+name: Words R2 present
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: ['Words R2 sync']
+    types: [completed]
+  schedule:
+    - cron: '50 4 * * *'
+permissions: { contents: read } # đẩy sổ bằng BOT_DEPLOY_KEY
+concurrency: { group: words-r2-present, cancel-in-progress: true }
+jobs:
+  present:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.head_branch == 'main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CI: 'true'
+    steps:
+      - uses: actions/checkout@v4
+        with: { ssh-key: '${{ secrets.BOT_DEPLOY_KEY }}' }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Khoá S3 từ token
+        run: node scripts/cdn/creds.mjs
+      - name: Đọc sổ R2 → content/seo/words-r2-present.json
+        run: node scripts/seo/words-r2-present.mjs && node scripts/test/words-r2-present.mjs
+      - name: Ghi sổ
+        run: |
+          [ -z "$(git status --porcelain content/seo/words-r2-present.json)" ] && { echo "sổ không đổi"; exit 0; }
+          bash scripts/ci/push-main.sh "SEO: sổ trang có trên R2 (words-r2-present)" content/seo/words-r2-present.json
