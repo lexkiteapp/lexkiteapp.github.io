@@ -38,6 +38,7 @@
       const st = stats();
       const okK = k => { const s = st[k]; return !!(s && s.t && s.r / s.t >= 0.75); }; // đạt mục tiêu 75% chưa
       const rec = ORDER.find(k => !okK(k) && all.some(u => u.kind === k)) || ORDER.find(k => all.some(u => u.kind === k)); // dạng khuyên luyện kế tiếp = nút chính (Enter)
+      if (App.ux1On && App.ux1On()) { if (App.rtypeV2 && self.ST2 && ST2['rtype-hub']) return App.rtypeV2({ all, st, ORDER, KIND: KIND(), rec, nums: u => QE.numsOf({ groups: [u.g] }).length }); if (!App.rtypeTry) { App.rtypeTry = 1; return App.need('rtypev2').catch(() => 0).then(() => routes.rtype(kind)); } } // Stitch v2 (gói lười rtypev2); lỗi nạp → trang cũ
       view.innerHTML = `
         <div class="page-head"><div><h1>🎯 ${t('Luyện Reading theo dạng câu hỏi')}</h1><p class="muted">${t('Tập trung 1 dạng câu hỏi tới khi tỉ lệ đúng đạt <b>70–80%</b> rồi mới chuyển dạng. Thứ tự khuyên dùng: Điền từ → TRUE/FALSE/NOT GIVEN → Trắc nghiệm → Nối.')}</p><a class="small" href="#/qstats">📊 ${t('Xem tiến bộ theo kỹ năng và dạng câu hỏi')} →</a></div></div>
         <div class="grid auto">${ORDER.map(k => { const n = all.filter(u => u.kind === k), s = st[k] || { r: 0, t: 0 }, pct = s.t ? Math.round(s.r / s.t * 100) : null;
