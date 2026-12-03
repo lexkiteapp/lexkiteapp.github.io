@@ -147,7 +147,8 @@
 - [mediation](specs/mediation.md) — Trung gian (O3): định dạng content/mediation/m<NN>.json gắn Can-do M.*, nguồn theo cấp, ý cần/ý bỏ, bài mẫu; cổng mediation-check; đọc khi viết/soát lô S-MED hoặc làm màn luyện trung gian
 - [spanish-course](specs/spanish-course.md) — Khóa tiếng Tây Ban Nha (tl `es`) cho 14 ngôn ngữ: mở rộng Target, nguồn miễn phí + giấy phép, 8 đợt W0–W7, ước tính token/CI, 6 cổng QC, điểm chủ quyết.
 - [french-course](specs/french-course.md) — Khóa tiếng Pháp (tl `fr`) cho 14 ngôn ngữ: cùng engine với es, nguồn miễn phí, 8 đợt W0–W7, h muet/aspiré + tu/vous, cổng QC; đọc khi thêm ngôn ngữ đích thứ ba hoặc đụng `content/target/fr/`.
-- [portuguese-course](specs/portuguese-course.md) — Khóa tiếng Bồ Đào Nha Brazil (tl `pt`): cùng engine es/fr, chuẩn pt-BR, đề Celpe-Bras tự soạn, gói ra web/packs, đợt W0–W7 kèm PR; đọc khi đụng `content/target/pt/` hoặc `content/exams/pt/`.
+- [portuguese-course](specs/portuguese-course.md) — Khóa tiếng Bồ Đào Nha Brazil (tl `pt`): cùng engine es/fr, đợt W0–W7; đọc khi đụng `content/target/pt/`.
+- [target-gap](specs/target-gap-es-fr-pt.md) — Còn thiếu es/fr/pt.
 - [japanese-course](specs/japanese-course.md) — Khóa tiếng Nhật (tl `ja`, JLPT N5→N1) cho 14 ngôn ngữ: cùng engine es/fr, đặc thù chữ viết ở `scripts/target/ja-kana.mjs` (kana → romaji/IPA, mora, furigana, chấm IME), 8 đợt W0–W7; đọc khi đụng `content/target/ja/`.
 - [japanese-exam-w5](specs/japanese-exam-w5.md) — W5 luyện theo định dạng JLPT N5→N1 (spec, chờ duyệt); đọc khi làm thi thử tiếng Nhật
 - [korean-course](specs/korean-course.md) — Khóa tiếng Hàn (tl `ko`, TOPIK 1→6): như es/fr/ja, đặc thù ở `ko-hangul.mjs`; đọc khi đụng `content/target/ko/`.

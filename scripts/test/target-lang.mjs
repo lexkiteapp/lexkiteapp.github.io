@@ -31,11 +31,14 @@ const load = (sb, f) => vm.runInContext(rd(f), sb, { filename: f });
   ok(T.cur() === 'en' && !T.enabled(), 'mặc định: en, cờ tắt');
   T.set('pt'); ok(T.cur() === 'en', 'cờ tắt: chọn pt vẫn ra en (thẻ pt ẩn)');
   ls.set('lk.pt', '1'); ok(T.enabled() && T.cur() === 'pt', 'lk.pt=1 → bật, cur = pt');
-  ls.delete('lk.pt'); ls.set('lk.cfg', JSON.stringify({ v: { pt_pilot: '1' } })); ok(T.enabled() && T.cur() === 'pt', 'cờ máy chủ pt_pilot=1 → bật');
-  ls.set('lk.cfg', JSON.stringify({ v: { pt_pilot: '0' } })); ok(!T.enabled() && T.cur() === 'en', 'cờ máy chủ 0 → tắt');
+  ls.delete('lk.pt'); ls.set('lk.cfg', JSON.stringify({ v: { pt_course: '1' } })); ok(T.enabled() && T.cur() === 'pt', 'cờ máy chủ pt_course=1 → bật');
+  ls.set('lk.cfg', JSON.stringify({ v: { pt_pilot: '1' } })); ok(!T.enabled() && T.cur() === 'en', 'cờ cũ pt_pilot không tự mở khóa pt');
+  ls.set('lk.cfg', JSON.stringify({ v: { pt_course: '1', pt_kill: '1' } })); ok(!T.enabled(), 'pt_kill=1 thắng cờ');
+  ls.set('lk.cfg', JSON.stringify({ v: { pt_course: '0' } })); ok(!T.enabled() && T.cur() === 'en', 'cờ máy chủ 0 → tắt');
   ls.set('lk.pt', '1'); T.set('xx'); ok(T.cur() === 'en' && !ls.has('lk.tl'), 'ngôn ngữ lạ → en, xoá khóa');
   T.set('pt'); ok(sb.events.at(-1) === 'pt', 'đổi ngôn ngữ → sự kiện lk:tl');
   ok(/'pt_pilot'/.test(rd('functions/api/config.js')) && /'pt_pilot'/.test(rd('functions/api/admin.js')), 'pt_pilot có trong PUBLIC_KEYS + CONFIG_KEYS');
+  for (const k of ['pt_course', 'pt_course_pct', 'pt_kill']) ok(rd('functions/api/config.js').includes(`'${k}'`) && rd('functions/api/admin.js').includes(`'${k}'`), k + ' có trong PUBLIC_KEYS + CONFIG_KEYS');
 }
 // ---------- 1b) es: cờ es_course RIÊNG, mặc định tắt (docs/specs/spanish-course.md W0) ----------
 {
@@ -45,7 +48,7 @@ const load = (sb, f) => vm.runInContext(rd(f), sb, { filename: f });
   ls.set('lk.pt', '1'); ok(T.cur() === 'en' && !T.enabled('es') && T.avail().join() === 'en,pt', 'bật pt KHÔNG bật es');
   ls.set('lk.es', '1'); ok(T.cur() === 'es' && T.avail().join() === 'en,pt,es', 'lk.es=1 → es');
   ls.delete('lk.es'); ls.delete('lk.pt'); ls.set('lk.cfg', JSON.stringify({ v: { es_course: true } })); ok(T.enabled() && T.enabled('es') && !T.enabled('pt') && T.cur() === 'es', 'cờ máy chủ es_course → es');
-  ls.set('lk.cfg', JSON.stringify({ v: { es_course: '0', pt_pilot: '1' } })); ok(T.cur() === 'en' && T.enabled() && !T.enabled('es'), 'es_course=0 → es tắt (pt vẫn bật)');
+  ls.set('lk.cfg', JSON.stringify({ v: { es_course: '0', pt_course: '1' } })); ok(T.cur() === 'en' && T.enabled() && !T.enabled('es'), 'es_course=0 → es tắt (pt vẫn bật)');
   ok(/'es_course'/.test(rd('functions/api/config.js')) && /'es_course'/.test(rd('functions/api/admin.js')), 'es_course có trong PUBLIC_KEYS + CONFIG_KEYS');
   // bật theo bậc: es_course_pct theo nhóm thiết bị lk.esb · es_kill tắt mọi đường · cờ 0 rõ ràng thắng %
   const cfg = v => ls.set('lk.cfg', JSON.stringify({ v }));
@@ -85,7 +88,7 @@ const load = (sb, f) => vm.runInContext(rd(f), sb, { filename: f });
 {
   const ux = rd('web/js/ux1.js'), { sb } = env(); load(sb, 'web/js/target.js'); const T = ready(sb.Target);
   ok(/Target\.cur\(\) !== 'en'[^;]*Target\.homeOf\(Target\.cur\(\)\)/.test(ux) && /location\.replace\(tlHome\)/.test(ux), 'ux1.map: tl≠en → vào lộ trình của ngôn ngữ đích, không vẽ lộ trình IELTS');
-  ok(T.LANGS.filter(k => k !== 'en').every(k => k === 'pt' || k === 'fr' || k === 'ja' || k === 'ko' /* fr, ja, ko: trang chủ = lộ trình ngày W4 */ || /^#\/practice\//.test(T.table(k).home || '')), 'mọi ngôn ngữ đích có trang chủ riêng (trừ pt thử nghiệm)');
+  ok(T.LANGS.filter(k => k !== 'en').every(k => k === 'fr' || k === 'ja' || k === 'ko' /* fr, ja, ko: trang chủ = lộ trình ngày W4 */ || /^#\/practice\//.test(T.table(k).home || '')), 'mọi ngôn ngữ đích có trang chủ riêng');
 }
 
 // ---------- 1c) nhãn ngôn ngữ đích (W7a): en = rỗng; es = huy hiệu cờ+tên → Cài đặt; mark chèn đúng 1 lần ----------
@@ -455,10 +458,10 @@ const load = (sb, f) => vm.runInContext(rd(f), sb, { filename: f });
 
 // 19/11: ready:false (fr/pt chưa có khóa thật) – cờ vẫn quyết enabled(), nhưng chỉ quản trị chọn được; người thường cur() = en, avail() không có
 { const { sb, ls } = env(); load(sb, 'web/js/target.js'); const T = sb.Target;
-  ls.set('lk.pt', '1'); T.set('pt'); ok(T.enabled('pt') && T.cur() === 'en' && T.avail().join() === 'en', 'pt ready:false: cờ bật nhưng người thường không chọn được (cur = en)');
+  ls.set('lk.pt', '1'); T.set('pt'); ok(T.enabled('pt') && T.cur() === 'pt' && T.avail().join() === 'en,pt', 'pt sẵn sàng (lộ trình ngày): cờ bật → người thường chọn được pt');
   ls.set('lk.fr', '1'); T.set('fr'); ok(T.enabled('fr') && T.cur() === 'fr' && T.avail().includes('fr'), 'fr sẵn sàng (W7, french-course.md): cờ bật → người thường chọn được fr');
-  ls.set('lk.ja', '1'); T.set('ja'); ok(T.enabled('ja') && T.cur() === 'en' && T.table('ja').ready === false, 'ja ready:false: như pt');
-  ls.set('lk.ko', '1'); T.set('ko'); ok(T.enabled('ko') && T.cur() === 'en' && T.table('ko').ready === false, 'ko ready:false: như pt');
+  ls.set('lk.ja', '1'); T.set('ja'); ok(T.enabled('ja') && T.cur() === 'en' && T.table('ja').ready === false, 'ja ready:false: cờ bật nhưng người thường không chọn được');
+  ls.set('lk.ko', '1'); T.set('ko'); ok(T.enabled('ko') && T.cur() === 'en' && T.table('ko').ready === false, 'ko ready:false: như ja');
   ls.set('lk.adm', '1'); T.set('fr'); ok(T.cur() === 'fr' && T.avail().includes('fr') && T.homeOf('fr') === '#/practice/frd', 'quản trị chọn được fr → lộ trình ngày fr (W4, cùng engine es)');
   ls.set('lk.es', '1'); T.set('es'); ok(T.cur() === 'es', 'es ready → vẫn chọn được'); }
 

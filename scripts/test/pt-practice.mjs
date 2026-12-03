@@ -69,4 +69,15 @@ for (let q = 0; q < 8 && $('#lsnCheck'); q++) {
   $('#lsnNext').click(); await tick();
 }
 ok(noteSeen >= 1, `dc: thiếu dấu → nhắc (ã, ç, é…) (${noteSeen} lần)`);
+// (d) lộ trình ngày + cuộc gọi pt (CÙNG day-ui.js bảng TLD.pt; gói web/packs/tl/pt, từ ở web/packs/pt)
+w.fetch = async u => { const m = /(packs\/pt\/[\w-]+\.json)\?v=\w+$/.exec(String(u)); if (!m) return { ok: false, status: 404, json: async () => ({}) }; const s = fs.readFileSync(path.join(WEB, m[1]), 'utf8'); return { ok: true, status: 200, json: async () => JSON.parse(s) }; };
+App.loadCss = async () => {}; loaded.length = 0;
+ok(w.Target.homeOf('pt') === '#/practice/ptd' && w.Target.table('pt').ready !== false && !w.Target.enabled('pt'), 'Target.pt: home #/practice/ptd, sẵn sàng nhưng mặc định tắt');
+await App.ptday(); await tick(80);
+ok($('.tp-today a.tp-go[href="#/practice/ptd?d=1"]') && w.PTX.dy.g.length === 170, 'hub lộ trình pt: 170 ngày, nút Bắt đầu ngày 1');
+await App.ptday('5'); await tick(80);
+const d5 = w.PTX.dyp(4, w.PTX.dy);
+ok($('#ds-g') && $(`a[href^="#/practice/pt?lv=A1&p=${d5[2]}"]`) && $('a[href^="#/practice/ptp?tp="]') && $(`a[href="#/call/${d5[6]}"]`), 'ngày 5: ngữ pháp + phát âm + cuộc gọi ' + d5[6]);
+ok(w.CALLS.filter(c => c.tl === 'pt').length === 25 && w.CallEngine.TLX.pt && w.CallX.UNSAFE_X.pt.test('que merda') && w.CallX.SAFE_SAY.pt, 'gói cl.js: 25 cuộc gọi tl:pt + bảng engine/an toàn pt');
+ok(!errors.length, 'lộ trình pt không lỗi: ' + errors.join(' | '));
 w.close(); process.exit(fails ? 1 : 0);
