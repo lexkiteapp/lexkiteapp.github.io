@@ -564,6 +564,7 @@
 "Luyện thi B2 First – cụm động từ thường gặp":"B2 First – 常见短语动词",
 "Luyện thi C1 Advanced – từ vựng nâng cao":"C1 Advanced – 高级词汇",
 "Luyện thêm kỹ năng":"更多技能练习",
+"Luyện tiếng Bồ Đào Nha":"葡萄牙语练习",
 "Luyện tiếng Pháp":"法语练习",
 "Luyện tiếng Tây Ban Nha":"西班牙语练习",
 "Luyện tiếp":"继续练习",

@@ -564,6 +564,7 @@
 "Luyện thi B2 First – cụm động từ thường gặp":"B2 First – phrasal verbs frecuentes",
 "Luyện thi C1 Advanced – từ vựng nâng cao":"C1 Advanced – vocabulario avanzado",
 "Luyện thêm kỹ năng":"Practicar más habilidades",
+"Luyện tiếng Bồ Đào Nha":"Práctica de portugués",
 "Luyện tiếng Pháp":"Práctica de francés",
 "Luyện tiếng Tây Ban Nha":"Practica español",
 "Luyện tiếp":"Seguir practicando",

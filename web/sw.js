@@ -69,6 +69,9 @@ self.addEventListener('fetch', e => {
   // (thêm lượt Functions), cất mọi lượt tra vào CACHE, dự phòng ignoreSearch có thể trả nhầm mục của TỪ KHÁC, và request qua SW bị treo quá 30 s
   // khi máy khách đã hủy (font audit 1/11: networkidle không bao giờ đạt ở #/review, #/practice/learn).
   if (url.pathname === '/api/dictlookup') return;
+  // Request mang Authorization (phản hồi riêng của người đăng nhập: notices, push cfg, ref, watch…): KHÔNG BAO GIỜ đi qua cache SW, không được trả cho người khác
+  // trên máy dùng chung khi offline/chậm (audit 3/12 P1-3). Trình duyệt tự đi mạng. /api/* công khai (không Authorization) vẫn theo nhánh dưới: offline → cache/503.
+  if (e.request.headers && e.request.headers.has && e.request.headers.has('Authorization')) return;
   // App/add-on gọi file từ lexkite.com (khác nguồn): lấy mạng trước, lưu lại để dùng khi offline
   if (e.request.method === 'GET' && url.origin !== location.origin && (url.hostname === 'lexkite.pages.dev' || url.hostname === 'lexkite.com')) {
     e.respondWith(fetch(e.request).then(r => { if (r.ok || r.type === 'opaque') putRt(e, r.clone()); return r; }).catch(() => caches.match(e.request)).then(r => r || new Response('', { status: 503, statusText: 'offline' }))); // không có trong cache → phản hồi 503 hợp lệ (không để respondWith nhận undefined; Response.error() làm WebKit báo lỗi console)

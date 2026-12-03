@@ -329,13 +329,14 @@
     }
     $('#genSave').onclick = async ev => {
       ev.stopPropagation();
+      const btn = ev.currentTarget; // giữ nút ngay lúc bấm (sự kiện phát xong thì currentTarget thành null – lỗi #/review 'setting textContent' 150+ lượt)
       const text = $('#genTxt').value.trim();
       if (!text) return;
       if (!UI.wordRegex(c.word).test(text)) return toast(t('Câu cần có từ “{word}” nhé', { word: c.word }));
       c.contexts = [{ text, title: 'Câu của tôi', at: Date.now() }, ...c.contexts].slice(0, 5);
       await Cards.update(c); state.cards[key] = c;
-      App.reward({ xp: Game.xpFor('answer', { mode: 'write' }) }, ev.currentTarget); Sfx.correct();
-      ev.currentTarget.textContent = '✓ ' + t('Đã lưu'); ev.currentTarget.disabled = true;
+      App.reward({ xp: Game.xpFor('answer', { mode: 'write' }) }, btn.isConnected ? btn : null); Sfx.correct();
+      btn.textContent = '✓ ' + t('Đã lưu'); btn.disabled = true;
     };
     $('#flipBtn').onclick = flip;
     $('#toggleRev').onclick = () => { session.reverse = !session.reverse; showCard(); };
@@ -421,6 +422,8 @@
     frp: { em: '🇫🇷', get name() { return t('Luyện phát âm'); }, run: (src, q) => App.need('espr').then(() => App.espron && App.espron(q.get('tp'), q.get('m'), 'fr')) }, // phát âm tiếng Pháp W3 (cùng cpack/es-app/pron-ui.js, bảng TLX; danh sách chủ đề khi không có m)
     frd: { em: '📅', get name() { return t('Luyện tiếng Pháp'); }, run: (src, q) => App.need('frday').then(() => App.frday && App.frday(q.get('d'))) }, // lộ trình ngày tiếng Pháp W4 (cpack/es-app/day-ui.js, cùng engine esd)
     fr: { em: '🇫🇷', get name() { return t('Luyện tiếng Pháp'); }, run: (src, q) => App.need('espr').then(() => App.espr && App.espr(q.get('lv'), q.get('p'), 'fr')) }, // luyện tiếng Pháp W2 (cùng js/espr.js, cờ fr_course ở lối vào) // phiên luyện TBN W2b (js/espr.js, cờ es_course ở lối vào)
+    pt: { em: '🇧🇷', get name() { return t('Luyện tiếng Bồ Đào Nha'); }, run: (src, q) => App.need('espr').then(() => App.espr && App.espr(q.get('lv'), q.get('p'), 'pt')) }, // luyện ngữ pháp pt-BR A1–B2 (cùng js/espr.js, bảng TLC.pt; gói web/packs/tl/pt/drill)
+    ptp: { em: '🇧🇷', get name() { return t('Luyện phát âm'); }, run: (src, q) => App.need('espr').then(() => App.espron && App.espron(q.get('tp'), q.get('m'), 'pt')) }, // phát âm pt-BR (cùng cpack/es-app/pron-ui.js, bảng TLX.pt)
     frx: { em: '🇫🇷', get name() { return t('Luyện định dạng DELF/DALF'); }, run: (src, q) => App.need('esx').then(() => App.esexam && App.esexam(q.get('lv'), q.get('e'), q.get('p'), 'fr')) }, // luyện định dạng DELF/DALF W5 (cùng cpack/es-app/exam-ui.js, bảng TX theo tl)
     ptx: { em: '🇧🇷', get name() { return t('Luyện định dạng Celpe-Bras'); }, run: (src, q) => App.need('esx').then(() => App.esexam && App.esexam(q.get('lv'), q.get('e'), q.get('p'), 'pt')) }, // luyện định dạng Celpe-Bras pt-BR (cùng exam-ui.js, bảng TX.pt; gói web/packs/tl/pt/drill)
   };

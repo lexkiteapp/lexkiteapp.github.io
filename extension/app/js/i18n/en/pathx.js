@@ -3,6 +3,7 @@
 const D = g.I18N_DICT = g.I18N_DICT || {};
 D.en = Object.assign(D.en || {}, {
 "Bỏ theo dõi": "Unfollow",
+"Bài tiếp theo": "Next lesson",
 "Chặng {n}": "Stage {n}",
 "Chọn 1 gói – có thể học thêm gói khác sau.": "Pick one track – you can add more later.",
 "Cuộc gọi luyện nói": "Speaking call",

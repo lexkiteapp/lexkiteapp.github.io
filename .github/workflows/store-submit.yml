@@ -77,8 +77,8 @@ jobs:
             echo "| Nền tảng | Version | Build | Ghi chú |"; echo "|---|---|---|---|"
             echo "| iOS | ${{ steps.ios.outputs.version || '–' }} | ${{ steps.ios.outputs.build || '–' }} | ${{ steps.ios.outputs.blocked == 'yes' && 'đang có bản chờ duyệt – chờ' || '' }} |"
             echo "| Android | ${{ steps.android.outputs.version || '–' }} | ${{ steps.android.outputs.code || '–' }} | ${{ steps.android.outputs.skipped == 'yes' && 'bỏ qua: chưa có PLAY_SERVICE_ACCOUNT_JSON' || '' }} |"
-            [ -f ios-plan.json ] && { echo; echo '<details><summary>App Store Connect (đọc)</summary>'; echo; echo '```json'; cat ios-plan.json; echo '```'; echo '</details>'; }
-            [ -f notes-ios.json ] && { echo; echo '### What'"'"'s New (vi / en)'; echo '```'; node -p "const n=require('./notes-ios.json');n.vi+'\n\n'+n.en"; echo '```'; }
+            if [ -f ios-plan.json ]; then { echo; echo '<details><summary>App Store Connect (đọc)</summary>'; echo; echo '```json'; cat ios-plan.json; echo '```'; echo '</details>'; }; fi
+            if [ -f notes-ios.json ]; then { echo; echo '### What'"'"'s New (vi / en)'; echo '```'; node -p "const n=require('./notes-ios.json');n.vi+'\n\n'+n.en"; echo '```'; }; fi  # platform=android: không có file iOS → && trả 1 dưới bash -e làm đỏ plan (run 47055973465)
           } >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v4
         if: ${{ !cancelled() }}
