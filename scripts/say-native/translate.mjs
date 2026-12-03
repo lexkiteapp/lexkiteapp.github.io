@@ -68,7 +68,7 @@ if (!kept && empty) process.exit(1);   // a run that produced nothing is red (ME
 async function runLines() {   // after the meanings (every L1 row needs its meaning first; lines retry rejects each run)
   if (!(NL > 0)) return;
   const AU = JSON.parse(fs.readFileSync(ROOT + 'content/video/teach2d/auto.json', 'utf8')).rows.filter(r => r.template === 'slang' && !r.lang).map(r => r.in.key.toLowerCase());   // English batch order (L1 rows repeat the keys)
-  const byK = Object.fromEntries(SL.map(it => [it.key.toLowerCase(), it])), keep = `Translate the whole line naturally for a learner; keep the English slang "%s" exactly as it is, in quotes if needed`;
+  const byK = Object.fromEntries(SL.map(it => [it.key.toLowerCase(), it])), keep = `Natural native line; then keep the English "%s" in (parentheses) after its native equivalent`;
   const lines = AU.slice(0, NL).filter(k => byK[k]).flatMap(k => { const it = byK[k], d = keep.replace('%s', it.key);
     return [{ k: `${k}|hook`, w: it.hook, pos: 'sentence', def: `${d}. It is a short situation line before learning "${it.key}" (${it.mean})`, ex: it.example.ctx },
             { k: `${k}|ex`, w: it.example.text, pos: 'sentence', def: `${d}. "${it.key}" means: ${it.mean}`, ex: it.example.ctx }]; });
@@ -83,7 +83,8 @@ async function runLines() {   // after the meanings (every L1 row needs its mean
         const { a, b } = await AI.judgePair({ mode: 'judge', lang, items: cand });
         for (const x of cand) {
           const slangKept = x.tr.toLowerCase().includes(x.k.split('|')[0].split(' ')[0]) || x.k.endsWith('|hook');   // the example must keep the English slang
-          const ok = score(a, x.k) >= 4 && score(b, x.k) >= 4 && slangKept;
+          const oneLine = !x.tr.includes(';') || x.w.includes(';');   // một câu, không phải danh sách phương án
+          const ok = score(a, x.k) >= 4 && score(b, x.k) >= 4 && slangKept && oneLine;
           if (ok) { (LN[x.k] = LN[x.k] || {})[lang] = x.tr; kept++; }
           if (!ok) (REJ[lang + '|' + x.k] = REJ[lang + '|' + x.k] || []).push(x.tr);
           console.log(`lines ${lang} ${ok ? '✓' : '✗'} ${x.w} → ${x.tr}  [${a && a.model}:${score(a, x.k)} ${b && b.model}:${score(b, x.k)}${slangKept ? '' : ' slang-lost'}]`);
