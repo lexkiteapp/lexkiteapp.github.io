@@ -52,6 +52,7 @@ const V2DATA = {
   review: ['web/js/ux1.js'],
   'roleplay-brief': ['web/js/roleplay-hub.js'],
   'roleplay-list': ['web/js/roleplay-hub.js'],
+  'rtype-hub': ['web/js/rtype-hub.js'],
   'say-back': ['web/js/say.js'],
   'say-front': ['web/js/say.js'],
   settings: ['web/js/settings.js'],

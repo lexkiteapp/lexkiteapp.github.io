@@ -78,6 +78,7 @@ export const SCREENS = {
   review: 'review?hub=1',
   'roleplay-brief': 'roleplay/cafe',
   'roleplay-list': 'roleplay',
+  'rtype-hub': 'rtype',
   score: 'score',
   settings: 'settings',
   skills: 'skills',
@@ -124,6 +125,7 @@ export const V2REF = {
   review: 'review',
   'roleplay-brief': 'roleplay-brief',
   'roleplay-list': 'roleplay-list',
+  'rtype-hub': 'rtype-hub',
   score: 'say-front', // Thử thách nói 30 giây (web/cpack/score-app/score30.js): cùng khung Stitch say-front (thanh trên + tab), thân riêng
   settings: 'settings',
   skills: 'skills',
