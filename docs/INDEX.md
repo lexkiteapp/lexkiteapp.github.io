@@ -55,7 +55,6 @@
 - [admin-ia-v2](specs/admin-ia-v2.md) — Admin IA v2: menu 7 nhóm, quy tắc một chỗ, 3 đợt; đọc khi: sửa menu/banner admin
 - [welcome](specs/welcome.md) — màn chào + thiết lập lần đầu: ai thấy gì, đi đâu; đọc khi sửa welcome.js, onboard.js, gen-hero
 - [kokoro-on-device](specs/kokoro-on-device.md) — Kokoro chạy trên máy (kokoro-js, Web Worker) cho chữ chưa có file dựng sẵn: cấp máy, tải lười, R2, cờ kl/kl_pct, lùi giọng máy; đọc khi: sửa web/js/klocal*.js, bật/tắt từ xa
-- [blog-listen](specs/blog-listen.md) — 🎧 Nghe bài viết (blog): Kokoro dựng trên CI → Release, mốc câu, trình phát, e2e 3 máy; đọc khi mở rộng sang ngôn ngữ/bài khác
 - [community](specs/community.md) — Spec Cộng đồng người học 3/11: phòng học, chat, phòng nói WebRTC, mời bạn/bạn học, học chung, an toàn + tuổi, $0 (DO/D1/TURN), 7 đợt sau cờ `community`; đọc khi: làm bất kỳ phần nào của #/community
 - [play-learn](specs/play-learn.md) — Spec vừa chơi vừa học 3/11: benchmark 6 app, lớp phản hồi (âm −16 LUFS, rung, reduced-motion), Thử thách 60 giây trên SRS thật + thách đấu bạn, mốc M1–M3, gate CI; đọc khi: thêm mini-game/âm thanh/hiệu ứng phản hồi
 - [game-system](specs/game-system.md) — Hệ thống game hoá chung 22/11: kiểm kê XP/chuỗi/giải/mini-game/âm, một luật thưởng Game.xpFor, 5 phần PR; đọc khi: sửa XP/chuỗi/giải/huy hiệu/combo/màn hoàn thành
