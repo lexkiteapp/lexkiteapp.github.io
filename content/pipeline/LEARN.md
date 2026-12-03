@@ -8,8 +8,8 @@ Tiêu chí & nguồn nghiên cứu: `docs/specs/learnability.md` · kế hoạch
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Ngữ pháp | 112 | **97.4** | 99.7 | 100 | 99.8 | 96.7 | 100 | 99.6 | 92.5 | 100 | 97.4 | 100 | 100 | 71.2 |
 | Bài lộ trình | 5 | **100** | 100 | – | 100 | 100 | – | 100 | 100 | – | 100 | 100 | – | 100 |
-| Bộ từ | 120 | **82.6** | – | – | – | 96.7 | 87.2 | 81.3 | – | – | 98.9 | – | 4.8 | – |
-| Kỹ năng | 455 | **95.9** | 86.2 | – | 98.8 | 99.6 | 99.4 | 96.1 | 99 | – | 100 | 84.9 | – | 100 |
+| Bộ từ | 120 | **82.6** | – | – | – | 96.7 | 87.2 | 81.4 | – | – | 98.9 | – | 4.8 | – |
+| Kỹ năng | 479 | **96.1** | 86.2 | – | 98.8 | 99.6 | 99.5 | 96.1 | 99.1 | – | 100 | 85.8 | – | 100 |
 
 a = Truy hồi chủ động · b = Lặp lại giãn cách · c = Tải nhận thức · d = i+1 (từ không vượt cấp) · e = Ví dụ + cặp ✗/✓ · f = Mã hoá kép (audio + hình) · g = Phản hồi "vì sao" · h = Xen kẽ luật cũ · i = Ngữ cảnh (câu gốc) · j = Đầu ra nói/viết · k = Mẹo nhớ · l = Thời lượng vừa vòng 30′
 
@@ -44,7 +44,7 @@ a = Truy hồi chủ động · b = Lặp lại giãn cách · c = Tải nhận 
 | 25 | Bộ từ | xw-time-place | B2 | 77.5 | mã hoá kép 62% (ảnh/audio từ/audio câu) · mẹo nhớ cho từ dễ nhầm (gold "why"): 0% |
 | 26 | Bộ từ | ex-toeic-l | B1 | 77.7 | ngữ cảnh: 18/108 từ chưa có câu gốc ≥ 5 từ chứa từ · mã hoá kép 67% (ảnh/audio từ/audio câu) · mẹo nhớ cho từ dễ nhầm (gold "why"): 0% |
 | 27 | Bộ từ | dom-mkt | B2 | 77.8 | mẹo nhớ cho từ dễ nhầm (gold "why"): 11% · ví dụ: thiếu collocation/đồng nghĩa |
-| 28 | Bộ từ | technology | C1 | 77.9 | mã hoá kép 70% (ảnh/audio từ/audio câu) · mẹo nhớ cho từ dễ nhầm (gold "why"): 0% |
+| 28 | Bộ từ | technology | C1 | 78 | mã hoá kép 70% (ảnh/audio từ/audio câu) · mẹo nhớ cho từ dễ nhầm (gold "why"): 0% |
 | 29 | Bộ từ | office-it | B1 | 78.1 | mẹo nhớ cho từ dễ nhầm (gold "why"): 0% |
 | 30 | Bộ từ | xw-religion-history | C1 | 78.3 | mã hoá kép 63% (ảnh/audio từ/audio câu) · mẹo nhớ cho từ dễ nhầm (gold "why"): 0% |
 
@@ -56,11 +56,11 @@ a = Truy hồi chủ động · b = Lặp lại giãn cách · c = Tải nhận 
 | b Lặp lại giãn cách | 0/112 | – | – | – |
 | c Tải nhận thức | 0/112 | 0/5 | – | 0/150 |
 | d i+1 (từ không vượt cấp) | 3/112 | 0/5 | 0/120 | 0/189 |
-| e Ví dụ + cặp ✗/✓ | 0/112 | – | 10/120 | 0/266 |
+| e Ví dụ + cặp ✗/✓ | 0/112 | – | 10/120 | 0/290 |
 | f Mã hoá kép (audio + hình) | 1/112 | 0/5 | 11/120 | 10/259 |
-| g Phản hồi "vì sao" | 0/112 | 0/5 | – | 0/385 |
+| g Phản hồi "vì sao" | 0/112 | 0/5 | – | 0/409 |
 | h Xen kẽ luật cũ | 0/112 | – | – | – |
 | i Ngữ cảnh (câu gốc) | 2/112 | 0/5 | 0/120 | 0/189 |
-| j Đầu ra nói/viết | 0/112 | 0/5 | – | 109/375 |
+| j Đầu ra nói/viết | 0/112 | 0/5 | – | 109/399 |
 | k Mẹo nhớ | 0/112 | – | 107/107 | – |
 | l Thời lượng vừa vòng 30′ | 22/112 | 0/5 | – | 0/189 |
