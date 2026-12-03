@@ -11,7 +11,7 @@ import { buildPath } from './path-lib.mjs';
 
 export const D = 'content/target/es/', LV = ['A1', 'A2', 'B1'];
 // Cấp mở cho người học: A1–B1 luôn có; B2 (và các cấp sau) mở khi MỌI điểm ngữ pháp của cấp đó đã có câu điền từ (drills.json) – dữ liệu tl nào sẵn sàng thì cấp đó tự hiện (khung chung, không cờ riêng)
-export const levelsOf = (inv, cloze) => [...LV, ...['B2', 'C1'].filter(l => { const ps = inv.filter(p => p.level === l); return ps.length && ps.every(p => (cloze[p.id] || []).length); })];
+export const levelsOf = (inv, cloze) => [...LV, ...['B2', 'C1', 'C2'].filter(l => { const ps = inv.filter(p => p.level === l); return ps.length && ps.every(p => (cloze[p.id] || []).length); })];
 export const GX_LANGS = ['en', 'vi', 'es', 'pt', 'fr', 'de', 'id', 'th', 'zh', 'ja', 'ko', 'hi', 'ar', 'ru', 'tr'];
 const VERBAL = new Set(['verb', 'mood', 'sereestar', 'modal', 'cond']);
 const VERBS = {
@@ -44,7 +44,7 @@ export const TLP = {
 function conjItems(pts, T = TLP.es, lvs = LV) {
   const out = Object.fromEntries(lvs.map(l => [l, []])), { form, conjugate, TENSES } = T.C;
   for (const p of pts) {
-    if (!lvs.includes(p.level) || !T.VERBAL.has(p.area)) continue;
+    if (!lvs.includes(p.level) || !T.VERBAL.has(p.area) || p.id.endsWith('-recognition')) continue; // điểm "chỉ nhận biết" không bắt gõ dạng chia
     const ts = (p.tenses || []).filter(t => TENSES.includes(t) && t !== 'impNeg').slice(0, 2); if (!ts.length) continue;
     const vs = T.VERBS[p.level] || T.VERBS.B1, h = hash(p.id); // B2: dùng bộ động từ B1 (khung chung, đủ dạng chia)
     for (let k = 0; k < 3; k++) {

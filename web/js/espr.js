@@ -6,7 +6,7 @@
   const { $, esc } = UI, App = window.App, view = App.view, N = 10, LV = ['A1', 'A2', 'B1'], LET = 'ABCD';
   // Bảng theo ngôn ngữ đích: gx = gói giải thích theo ngôn ngữ người học (khai ở app.js – đường dẫn nguyên văn để build-cpack đặt tên băm), G = biến toàn cục gói, data = gói câu hỏi (bundle), acc = nhắc thiếu dấu
   const TLC = {
-    es: { gx: App.esGx, G: 'ESX', data: 'espr', day: 'esday', get title() { return t('Luyện tiếng Tây Ban Nha'); }, acc: a => t('Cẩn thận dấu (tilde): {a}', { a }) },
+    es: { gx: App.esGx, G: 'ESX', data: 'espr', day: 'esday', lv: ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'], get title() { return t('Luyện tiếng Tây Ban Nha'); }, acc: a => t('Cẩn thận dấu (tilde): {a}', { a }) },
     fr: { G: 'FRX', data: 'frpr', day: 'frday', get title() { return t('Luyện tiếng Pháp'); }, acc: a => t('Cẩn thận dấu (é, è, ç…): {a}', { a }), gx: App.frGx },
     ja: { G: 'JAX', data: 'japr', get title() { return t('Luyện tiếng Nhật'); }, acc: () => '', gx: App.jaGx, lv: ['A1', 'A2', 'B1', 'B2', 'C1'] }, // N5→N1 (điểm N2 = B2, N1 = C1); chỉ điền từ (không bài chia)
     pt: { G: 'PTX', data: 'ptpr', day: 'ptday', get title() { return t('Luyện tiếng Bồ Đào Nha'); }, acc: a => t('Cẩn thận dấu (ã, ç, é…): {a}', { a }), gx: App.ptGx, lv: ['A1', 'A2', 'B1', 'B2'] }, // pt-BR: gói có thêm B2
@@ -26,7 +26,7 @@
     for (let k = 0; out.length < Math.min(N, all.length) && (g.length || c.length); k++) {
       const it = (k % 3 === 2 && c.length ? c : g.length ? g : c).shift(); if (!it) continue;
       if ((per[it[1]] = (per[it[1]] || 0) + 1) > (only ? 99 : 2)) continue;
-      out.push(it);
+      out.push(it[0] === 'g' ? it.map((v, j) => (j === 4 ? rnd(v) : v)) : it); // dữ liệu lưu đáp án đúng đứng đầu → trộn phương án mỗi lượt
     }
     return out;
   }
