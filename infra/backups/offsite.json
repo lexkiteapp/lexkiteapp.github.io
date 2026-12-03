@@ -1,0 +1,46 @@
+{
+ "version": 1,
+ "kind": "offsite",
+ "hf": {
+  "repo": "mrquyenbkpro/lexkite-backup",
+  "files": {
+   "d1/lexkite-d1-main.bak.ndjson": {
+    "sha256": "90155502f94fe2742b9171091f7f5eed79ab42110d8c2409bc1cce864212d41f",
+    "size": 4183573,
+    "src": "lexkite-d1-main-20261203.bak.ndjson",
+    "at": "2026-12-03T21:15:41.041Z"
+   },
+   "code/full.bundle": {
+    "sha256": "6e3b14cb331780346ec2dd97777ce4c550e6bebba1d524213f91abd40a51aedf",
+    "size": 1666301836,
+    "src": "lexkite-repo-20261129.bundle",
+    "at": "2026-12-03T21:17:43.656Z"
+   },
+   "code/main-inc.bundle": {
+    "sha256": "0e59e5272897e1f82aba94ab4de5d77eabb2a7d3b4974ec0e7d18fd48831bd45",
+    "size": 51516881,
+    "src": "lexkite-main-20261203-2013.inc.bundle",
+    "at": "2026-12-03T21:17:53.567Z"
+   },
+   "releases/android-aab/lexkite-1.1.0-2362.aab": {
+    "sha256": "184ad36940fe2a03575529935639ad5a8df83d9d856d962567e94f22508a8441",
+    "size": 85922724,
+    "src": "lexkite-1.1.0-2362.aab",
+    "at": "2026-12-03T21:18:38.153Z"
+   },
+   "releases/ios-ipa/lexkite-1.1-12.ipa": {
+    "sha256": "d9fee0e2ba979359b0b795bc2ef0af5d08fe6c9576152ccb9e38d887aa01fd48",
+    "size": 45895816,
+    "src": "lexkite-1.1-12.ipa",
+    "at": "2026-12-03T21:19:15.837Z"
+   },
+   "releases/addon-zip/lexkite-addon-2.7.1306-run17.zip": {
+    "sha256": "e833fe91439eee02bc379769311036782a10d9262d7487071ab9fc4c5ceeff0d",
+    "size": 20473187,
+    "src": "lexkite-addon-2.7.1306-run17.zip",
+    "at": "2026-12-03T21:19:50.984Z"
+   }
+  }
+ },
+ "updated": "2026-12-03T21:19:51.531Z"
+}
