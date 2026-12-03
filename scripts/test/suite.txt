@@ -270,6 +270,8 @@ node scripts/test/watch.mjs
 node scripts/test/dictlookup.mjs
 node scripts/test/client-security.mjs
 node scripts/test/headers.mjs
+node scripts/test/app-csp.mjs
+node scripts/test/functions-headers.mjs
 node scripts/test/static-routes.mjs
 node scripts/test/words-r2-fn.mjs
 node scripts/test/words-r2-present.mjs
