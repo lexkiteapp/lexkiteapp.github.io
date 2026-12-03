@@ -29,6 +29,18 @@
    "k": "c"
   },
   {
+   "id": 4712236,
+   "au": "anthrax26",
+   "s": "A vida da ___ está em perigo.",
+   "a": "mulher",
+   "o": [
+    "mulher",
+    "rock",
+    "início"
+   ],
+   "k": "c"
+  },
+  {
    "id": 9675620,
    "au": "Ricardo14",
    "s": "A ___ é a base de tudo.",
@@ -37,18 +49,6 @@
     "botão",
     "família",
     "escrito"
-   ],
-   "k": "c"
-  },
-  {
-   "id": 2033372,
-   "au": "marcelostockle",
-   "s": "Você é a ___ mais bonita que eu já vi.",
-   "a": "mulher",
-   "o": [
-    "banho",
-    "mulher",
-    "futuro"
    ],
    "k": "c"
   },
@@ -101,14 +101,86 @@
    "k": "c"
   },
   {
-   "id": 7068532,
-   "au": "iart61",
-   "s": "A ___ dos pais do amigo dele fica ao fundo da rua.",
+   "id": 8062178,
+   "au": "carlosalberto",
+   "s": "Eu nunca mais estive na ___ de minha tia.",
    "a": "casa",
    "o": [
-    "uísque",
     "casa",
-    "senso"
+    "mate",
+    "rock"
+   ],
+   "k": "c"
+  },
+  {
+   "id": 7068532,
+   "au": "iart61",
+   "s": "A casa dos pais do ___ dele fica ao fundo da rua.",
+   "a": "amigo",
+   "o": [
+    "grana",
+    "amigo",
+    "honra"
+   ],
+   "k": "c"
+  },
+  {
+   "id": 1695211,
+   "au": "alexmarcelo",
+   "s": "Você deu comida para o ___ hoje cedo?",
+   "a": "cachorro",
+   "o": [
+    "vantagem",
+    "excelência",
+    "cachorro"
+   ],
+   "k": "c"
+  },
+  {
+   "id": 1161064,
+   "au": "tulio",
+   "s": "Na frente da ___ tem uma árvore.",
+   "a": "casa",
+   "o": [
+    "casa",
+    "rock",
+    "olho"
+   ],
+   "k": "c"
+  },
+  {
+   "id": 6715299,
+   "au": "lucasmg123",
+   "s": "Viver na ___ é bem diferente de viver no campo.",
+   "a": "cidade",
+   "o": [
+    "cidade",
+    "ciúmes",
+    "botão"
+   ],
+   "k": "c"
+  },
+  {
+   "id": 5708500,
+   "au": "Ricardo14",
+   "s": "Você conseguiu perder o ___ de novo, não?",
+   "a": "ônibus",
+   "o": [
+    "grana",
+    "excelência",
+    "ônibus"
+   ],
+   "k": "c"
+  },
+  {
+   "id": 5261921,
+   "au": "carlosalberto",
+   "s": "O ___ não gosta do cão.",
+   "a": "gato",
+   "o": [
+    "grana",
+    "honra",
+    "gato"
    ],
    "k": "c"
   },
@@ -137,6 +209,18 @@
    "k": "c"
   },
   {
+   "id": 3052981,
+   "au": "Ricardo14",
+   "s": "Isso é um ___ e aquilo é um ônibus.",
+   "a": "carro",
+   "o": [
+    "grana",
+    "vantagem",
+    "carro"
+   ],
+   "k": "c"
+  },
+  {
    "id": 1775726,
    "au": "alexmarcelo",
    "s": "Esta é a ___ com a qual tirou a foto.",
@@ -157,90 +241,6 @@
     "mate",
     "rock",
     "honra"
-   ],
-   "k": "c"
-  },
-  {
-   "id": 12553321,
-   "au": "laetitiamg",
-   "s": "Eu não consegui dormir a ___ inteira.",
-   "a": "noite",
-   "o": [
-    "noite",
-    "natal",
-    "futuro"
-   ],
-   "k": "c"
-  },
-  {
-   "id": 4793251,
-   "au": "anthrax26",
-   "s": "Ele vem para a ___ de ônibus ou trem.",
-   "a": "escola",
-   "o": [
-    "escola",
-    "mate",
-    "rock"
-   ],
-   "k": "c"
-  },
-  {
-   "id": 728049,
-   "au": "brauliobezerra",
-   "s": "Nunca mais conte uma ___ para mim.",
-   "a": "mentira",
-   "o": [
-    "futebol",
-    "mentira",
-    "rock"
-   ],
-   "k": "c"
-  },
-  {
-   "id": 2053879,
-   "au": "alexmarcelo",
-   "s": "A ___ deste restaurante é boa?",
-   "a": "comida",
-   "o": [
-    "comida",
-    "banho",
-    "ônibus"
-   ],
-   "k": "c"
-  },
-  {
-   "id": 5189514,
-   "au": "Ricardo14",
-   "s": "Eu vou tomar um ___ primeiro.",
-   "a": "banho",
-   "o": [
-    "banho",
-    "aliança",
-    "grana"
-   ],
-   "k": "c"
-  },
-  {
-   "id": 1571878,
-   "au": "paula_guisard",
-   "s": "Ele é meu ___ de confiança.",
-   "a": "homem",
-   "o": [
-    "grana",
-    "mentira",
-    "homem"
-   ],
-   "k": "c"
-  },
-  {
-   "id": 7903745,
-   "au": "lucasmg123",
-   "s": "Esse é o ___ do qual você estava falando no outro dia?",
-   "a": "livro",
-   "o": [
-    "grana",
-    "livro",
-    "seção"
    ],
    "k": "c"
   },

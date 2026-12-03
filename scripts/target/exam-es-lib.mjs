@@ -41,10 +41,11 @@ export const EXT = {
     pack: (spec, lv) => ({ sp: spec.delf[lv] || spec.dalf[lv], rl: spec.rule }),
     credit: 'Câu tiếng Pháp', head: '# Ghi công câu Tatoeba (đề luyện định dạng DELF/DALF, W5 tiếng Pháp)' },
   // pt (pt-BR): định dạng tham chiếu Celpe-Bras (2 phần: viết/đọc tích hợp + nói; số chưa xác minh = null) + 6 cấp A1–C2 tự soạn. Tatoeba 'por' lẫn pt-PT → BAN loại thêm dạng ngôi tu / từ riêng Bồ Đào Nha (cùng TL_RULES.pt.lint). Chưa có bộ chia động từ → vTrap null, bẫy chỉ là danh từ khác giống.
-  pt: { a1rank: 1500, iso3: 'por', D: 'content/exams/pt/', G: 'PTX', kho: ['content/target/pt', /^(core-\d+|seed)\.json$/], title: 'Celpe-Bras', lang: 'tiếng Bồ Đào Nha (pt-BR)', check: 'exam-es-check.mjs --tl pt', freq: 'pt_br_50k.txt',
+  // pt: kho pt_br_50k ít danh từ A1 có mạo từ đánh dấu giống → đáp án không trùng TRONG MỘT đề (es/fr: không trùng cả 2 đề); trần hạng A1 1000, pool ×200
+  pt: { ansPerExam: true, poolx: 200, a1rank: 1000, iso3: 'por', D: 'content/exams/pt/', G: 'PTX', kho: ['content/target/pt', /^(core-\d+|seed)\.json$/], title: 'Celpe-Bras', lang: 'tiếng Bồ Đào Nha (pt-BR)', check: 'exam-es-check.mjs --tl pt', freq: 'pt_br_50k.txt',
     BAN: /(^|[^\p{L}])(tom|mary|maria|john|joão|pedro|paulo|bob|ken|jim|imbecil\w*|idiota\w*|babaca\w*|merda|porra|caralho|puta|demônio\w*|hospital|sangue|perdedor\w*|mort\w*|morr\w+|matar|matou|mataram|matei|assassin\w*|sexo|sexual\w*|guerra\w*|deus|jesus|igreja|religi\w+|suicíd\w*|droga\w*|violên\w*|estupr\w*|polític\w*|president\w*|governo|terror\w*|bomba\w*|armas?|armad\w+|racis\w+|gay|judeu\w*|judia\w*|muçulman\w*|câncer|cancer|noé|arca|dilúvio|cadáver\w*|polícia|policial\w*|advogad\w*|tu|ti|contigo|tens|estás|és|fazes|queres|podes|vós|gajo|gaja|bué|fixe|giro|pá|sumo|fato)(?=$|[^\p{L}])/iu,
     start: /^[A-ZÀÁÂÃÇÉÊÍÓÔÕÚ]/, badChars: /[0-9@:\/"“”«»()]/, comma: /\p{L},\p{L}/u, cap: /^[A-ZÀÁÂÃÇÉÊÍÓÔÕÚ]/, clit: new Set(),
-    DET: { m: /^(o|um|este|esse|aquele|meu|seu|teu|nosso|outro|todo|nenhum|algum)$/, f: /^(a|uma|esta|essa|aquela|minha|sua|tua|nossa|outra|toda|nenhuma|alguma)$/ }, sameStart: () => true, vmin: 3,
+    DET: { m: /^(o|um|este|esse|aquele|meu|seu|teu|nosso|outro|todo|nenhum|algum|do|no|ao|pelo|num|deste|desse|daquele|neste|nesse|naquele)$/, f: /^(a|uma|esta|essa|aquela|minha|sua|tua|nossa|outra|toda|nenhuma|alguma|da|na|pela|numa|desta|dessa|daquela|nesta|nessa|naquela)$/ }, sameStart: () => true, vmin: 3,
     vTrap: () => null,
     pack: (spec, lv) => ({ sp: spec.pt[lv], rl: spec.rule }),
     credit: 'Câu tiếng Bồ Đào Nha (pt-BR)', head: '# Ghi công câu Tatoeba (đề luyện định dạng Celpe-Bras, W5 tiếng Bồ Đào Nha)' },
@@ -71,7 +72,7 @@ export function build(tsv, freqTxt, tl = 'es') {
     if (words.slice(1).some(w => T.cap.test(w.replace(/^[¿¡]/, '')))) continue; // tên riêng giữa câu
     const mx = Math.max(...t.map(w => rk(rank, w))); const lv = EX_LV.find(l => mx <= (l === 'A1' && T.a1rank || CAP[l][0]) && t.length >= 4 && t.length <= CAP[l][1] && x.s.length <= CAP[l][2]); // nhận ở cấp THẤP nhất phù hợp
     if (!lv || t.length < MINTOK[lv]) continue;
-    const need = EX_N * (EX_CLOZE + EX_LISTEN); if (per[lv].length >= need * 40) continue; // dư để chọn
+    const need = EX_N * (EX_CLOZE + EX_LISTEN); if (per[lv].length >= need * (T.poolx || 40)) continue; // dư để chọn
     per[lv].push({ ...x, t });
   }
   const out = {};
@@ -82,7 +83,7 @@ export function build(tsv, freqTxt, tl = 'es') {
       if (clz.length < EX_N * EX_CLOZE) {
         const { DET } = T;
         const pos = x.t.map((w, i) => [w, i]).filter(([w, i]) => i > 0 && i < x.t.length - 1 && (kho.has(w) && w.length > 3 && !BAN.test(w) && kho.get(w) === 'n' && gen.get(w) && DET[gen.get(w)].test(x.t[i - 1]) && !DET[gen.get(w) === 'm' ? 'f' : 'm'].test(x.t[i - 1]) || w.length > T.vmin && !BAN.test(w) && T.vTrap(x.t, i, kho, w)));
-        const dup = pos.find(([w]) => !clz.some(c => c.a === w) && x.t.filter(u => u === w).length === 1); // từ khuyết chỉ xuất hiện một lần (khỏi thay nhầm chỗ)
+        const dup = pos.find(([w]) => !(T.ansPerExam ? clz.slice(clz.length - clz.length % EX_CLOZE) : clz).some(c => c.a === w) && x.t.filter(u => u === w).length === 1); // từ khuyết chỉ xuất hiện một lần (khỏi thay nhầm chỗ)
         if (dup) {
           const [a, i] = dup, vt = T.vTrap(x.t, i, kho, a), nn = !vt && kho.get(a) === 'n', same = vt ? [...vt] : [...kho].filter(([w, p]) => p === kho.get(a) && w !== a && w.length > 2 && !BAN.test(w) && (!nn || (gen.get(w) && gen.get(w) !== gen.get(a))) && nn && T.sameStart(a, w) && !x.t.includes(w) && !big.has(x.t[i - 1] + ' ' + w) && !big.has(w + ' ' + x.t[i + 1]) && !co(w, x.t.filter((u, j) => j !== i && rk(rank, u) > 150)) && Math.abs(rk(rank, w) - rk(rank, a)) < 4000).map(([w]) => w).sort((p, q) => Math.abs(rk(rank, p) - rk(rank, a)) - Math.abs(rk(rank, q) - rk(rank, a)));
           if (same.length >= 2) {

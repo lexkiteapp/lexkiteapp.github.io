@@ -5,6 +5,30 @@
  "lv": "C1",
  "items": [
   {
+   "id": 7788960,
+   "au": "carlosalberto",
+   "s": "Como vês, estou aqui ao lado desta fonte, e as jovens do povo desta ___ estão vindo para tirar água.",
+   "a": "cidade",
+   "o": [
+    "cidade",
+    "mate",
+    "compromisso"
+   ],
+   "k": "c"
+  },
+  {
+   "id": 7488860,
+   "au": "Ricardo14",
+   "s": "Acho que é impossível ela ter escondido algo dessa ___ de mim.",
+   "a": "magnitude",
+   "o": [
+    "magnitude",
+    "consumidor",
+    "aspirante"
+   ],
+   "k": "c"
+  },
+  {
    "id": 1047478,
    "au": "brauliobezerra",
    "s": "Eu nunca pensei que seria tão difícil criar um ___ para iPad.",
@@ -53,14 +77,14 @@
    "k": "c"
   },
   {
-   "id": 11076708,
-   "au": "sacredceltic",
-   "s": "Projetar uma ___ apenas para carros torna as estradas piores para os motoristas.",
-   "a": "cidade",
+   "id": 12537461,
+   "au": "carlosalberto",
+   "s": "Ele tem o maior número de partidas pela ___, mas há jogadores melhores na equipe.",
+   "a": "seleção",
    "o": [
-    "cidade",
-    "banho",
-    "natal"
+    "seleção",
+    "passarinho",
+    "sangramento"
    ],
    "k": "c"
   },
@@ -137,6 +161,30 @@
    "k": "c"
   },
   {
+   "id": 7883327,
+   "au": "carlosalberto",
+   "s": "O plano pareceu bom ao ___ e a todos os seus conselheiros.",
+   "a": "faraó",
+   "o": [
+    "infantaria",
+    "faraó",
+    "antena"
+   ],
+   "k": "c"
+  },
+  {
+   "id": 6120500,
+   "au": "carlosalberto",
+   "s": "Na manhã seguinte, ele pôs a mão debaixo da ___, esperando encontrar sob ela ouro.",
+   "a": "almofada",
+   "o": [
+    "atendimento",
+    "almofada",
+    "vigarista"
+   ],
+   "k": "c"
+  },
+  {
    "id": 2780318,
    "au": "Ricardo14",
    "s": "Tenha em mente que aquele ___ é seu amigo e não o seu inimigo.",
@@ -173,74 +221,26 @@
    "k": "c"
   },
   {
-   "id": 8118395,
-   "au": "lucasmg123",
-   "s": "A ___ só traz conflito e briga; os sábios aceitam bons conselhos.",
-   "a": "arrogância",
-   "o": [
-    "saguão",
-    "arrogância",
-    "rastreador"
-   ],
-   "k": "c"
-  },
-  {
-   "id": 3081062,
-   "au": "ruj",
-   "s": "Qualquer que seja a ___ que você escolha, ela estará sempre repleta de automóveis e caminhões.",
-   "a": "rodovia",
-   "o": [
-    "boneco",
-    "rodovia",
-    "choro"
-   ],
-   "k": "c"
-  },
-  {
-   "id": 2104140,
-   "au": "MarlonX19",
-   "s": "As escolas ensinam aos estudantes um ___ básico para aprender as coisas mais efetivamente.",
-   "a": "método",
-   "o": [
-    "poesia",
-    "método",
-    "perspectiva"
-   ],
-   "k": "c"
-  },
-  {
-   "id": 6382107,
-   "au": "carlosalberto",
-   "s": "A beleza é esse mistério grandioso que nem a ___ nem a retórica conseguem decifrar.",
-   "a": "psicologia",
-   "o": [
-    "domínio",
-    "chumbo",
-    "psicologia"
-   ],
-   "k": "c"
-  },
-  {
-   "id": 977545,
+   "id": 1346337,
    "au": "alexmarcelo",
-   "s": "As folhas de louro dão um ___ especial ao feijão e a outros cozidos.",
-   "a": "sabor",
+   "s": "Um ___ pode pescar com o verme que comeu de um rei e comer o peixe que se alimentou desse verme.",
+   "a": "homem",
    "o": [
-    "sobremesa",
-    "sabor",
-    "gravata"
+    "câmera",
+    "mentira",
+    "homem"
    ],
    "k": "c"
   },
   {
-   "id": 1047868,
+   "id": 2414254,
    "au": "alexmarcelo",
-   "s": "Qual é o ___ da lâmpada e qual é o do ventilador?",
-   "a": "botão",
+   "s": "Seu ___ foi publicado há apenas um mês e já vendeu milhares de cópias.",
+   "a": "livro",
    "o": [
-    "botão",
-    "aliança",
-    "sexta"
+    "costas",
+    "livro",
+    "honra"
    ],
    "k": "c"
   },
@@ -257,12 +257,6 @@
    "k": "l"
   },
   {
-   "id": 7788960,
-   "au": "carlosalberto",
-   "s": "Como vês, estou aqui ao lado desta fonte, e as jovens do povo desta cidade estão vindo para tirar água.",
-   "k": "l"
-  },
-  {
    "id": 7002068,
    "au": "iart61",
    "s": "Junta-te aos bons e serás como eles; junta-te aos maus e serás pior do que eles.",
@@ -272,12 +266,6 @@
    "id": 4825877,
    "au": "ianna",
    "s": "Todos os animais nascem iguais diante da vida e têm o mesmo direito à existência.",
-   "k": "l"
-  },
-  {
-   "id": 7488860,
-   "au": "Ricardo14",
-   "s": "Acho que é impossível ela ter escondido algo dessa magnitude de mim.",
    "k": "l"
   },
   {
@@ -314,6 +302,18 @@
    "id": 956339,
    "au": "alexmarcelo",
    "s": "Tive um emprego de meio período como camareira de um hotel, mas não gostei muito.",
+   "k": "l"
+  },
+  {
+   "id": 5339585,
+   "au": "carlosalberto",
+   "s": "Alce é um cervo grande de chifres em forma de palma, encontrado em países do hemisfério norte.",
+   "k": "l"
+  },
+  {
+   "id": 11076708,
+   "au": "sacredceltic",
+   "s": "Projetar uma cidade apenas para carros torna as estradas piores para os motoristas.",
    "k": "l"
   }
  ]
