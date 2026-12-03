@@ -207,3 +207,7 @@ The source is `docs/OWNER-DECISIONS.md`.
 - **i18n:** the pipeline and the 15-language string files.
 - **CI guards:** the `npm test` suite (`scripts/test/*`), required-gate, main-red-revert and free-tier-guard. Fix a guard rather than disabling it.
 - **Lazy loading:** the `web/js/bundles.js` lazy bundles and the `App.need` loading order. The JS error `Re is not a function` came from breaking that order.
+
+## 13. External dependencies and agent coordination
+- **GrabCast** is a separate project and repo at `~/Documents/GrabCast` on the owner's Mac. It is the backup social-publishing path for FB, IG, TikTok and YouTube; direct Meta and YouTube APIs are primary (`functions/api/_grabcast.js`, `docs/PR-PLATFORMS.md`, `GRABCAST_*` env names in §8). Its own handover lives in `~/Documents/GrabCast/AGENTS.md` and `HANDOFF.md`. Read those there; do not copy secrets **[V]** (files exist; content not inlined).
+- **Antigravity ⇄ Claude split:** see `GEMINI.md` and `docs/agents/BOARD.md`. Antigravity has been limited to UI work, delivered as PRs that Claude reviews, since 30/11 **[A]**. Content stays with Claude/Sonnet. Entry point for any agent: `AGENTS.md`.
