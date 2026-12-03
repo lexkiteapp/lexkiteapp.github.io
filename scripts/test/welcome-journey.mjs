@@ -48,7 +48,8 @@ const answerPlacement = async page => { await page.click('#go'); await page.wait
   await P.page.click('#obNext'); await see(P.page, '[data-lv]');
   await P.page.click('[data-lv]:not([data-lv="test"])');
   await steps(P.page); await P.page.click('#go');
-  ok(await hashIs(P.page, /^#\/day/, 15000), 'xong thiết lập → Ngày 1');
+  ok(await hashIs(P.page, /^#\/practice\/[a-z]+\?src=topic%3A/, 15000), 'xong thiết lập → vào THẲNG bài 1 (bước đầu của Ngày 1), không dừng ở trang tổng: ' + await P.hash());
+  ok(await P.page.evaluate(() => !!localStorage.getItem('vb.daySess')), 'giữ phiên buổi học (thanh Ngày 1 trên bài)');
   ok(await P.page.evaluate(() => sessionStorage.getItem('lk.onbPick') === null), 'xóa lk.onbPick');
   // Back hệ thống ngay sau thiết lập: một lần là ra khỏi luồng, không đi qua hash các bước, không kẹt Welcome (docs/specs/welcome.md)
   await P.page.goBack({ waitUntil: 'load' }).catch(() => {}); await sleep(700);
@@ -126,12 +127,13 @@ for (const h of ['#/tests', '#/dict/hello']) {
   ok(await P.page.locator(`[data-lv=${stage}][aria-checked=true]`).count() === 1, 'trình độ ghi sẵn từ kết quả: ' + stage);
   await P.page.click('#obNext'); ok(await see(P.page, '#bandT'), 'không hỏi lại: Tiếp tục đi thẳng bước sau');
   await steps(P.page); await P.page.click('#go');
-  ok(await hashIs(P.page, /^#\/day/, 15000), 'xong thiết lập → Ngày 1');
+  ok(await hashIs(P.page, /^#\/practice\/[a-z]+\?src=topic%3A/, 15000), 'xong thiết lập → vào THẲNG bài 1 (bước đầu của Ngày 1), không dừng ở trang tổng: ' + await P.hash());
+  ok(await P.page.evaluate(() => !!localStorage.getItem('vb.daySess')), 'giữ phiên buổi học (thanh Ngày 1 trên bài)');
   await sleep(500);
   ok(await P.page.evaluate(() => App.state.game.xp >= 20 && !App.state.settings.plXpDue), 'XP bài đầu vào cộng sau khi thiết lập');
   await P.ctx.close();
 }
-// ---- 6b. Lời mời bài đầu vào trong thiết lập (chưa chọn trình độ): Bỏ qua / làm xong → Hôm nay ----
+// ---- 6b. Lời mời bài đầu vào trong thiết lập (chưa chọn trình độ): Bỏ qua → vào thẳng bài 1 / làm xong → nút chính "Bắt đầu học" vào bài 1, Hôm nay vẫn có ----
 for (const done of [false, true]) {
   const P = await open('#/welcome/setup');
   await see(P.page, '#obNext'); await P.page.click('[data-track]'); await sleep(250);
@@ -140,10 +142,14 @@ for (const done of [false, true]) {
   if (done) {
     await answerPlacement(P.page);
     ok(await see(P.page, '.pl-result a[href="#/home"]', 30000), 'làm xong: kết quả có nút về Hôm nay');
+    ok(await P.page.evaluate(() => { const a = document.querySelector('.pl-cta .btn.primary'); return !!a && a.id === 'plStart' && a.getAttribute('href') === '#/day/go' && document.activeElement === a; }), 'làm xong: nút chính "Bắt đầu học" vào thẳng bài 1, được focus');
     ok(await P.page.evaluate(() => { const s = App.state.settings, T = window.Tracks; return !!(s.placement && T && T.start(T.TR[s.tracks.cur])); }), 'kết quả gán chặng của gói');
     await P.page.click('.pl-result a[href="#/home"]');
-  } else await P.page.click('#plSkip');
-  ok(await hashIs(P.page, /^#\/home$/, 8000) && await P.page.locator('#view h1, #view .card, #view [data-blk]').count() > 0, (done ? 'làm xong' : 'Bỏ qua') + ' → Hôm nay vẽ được');
+    ok(await hashIs(P.page, /^#\/home$/, 8000) && await P.page.locator('#view h1, #view .card, #view [data-blk]').count() > 0, 'làm xong → Hôm nay vẽ được');
+  } else {
+    await P.page.click('#plSkip');
+    ok(await hashIs(P.page, /^#\/practice\/[a-z]+\?src=topic%3A/, 8000), 'Bỏ qua → vào thẳng bài 1 của chặng đầu: ' + await P.hash());
+  }
   ok(await P.page.evaluate(() => Object.keys(App.state.cards).length > 0 && !sessionStorage.getItem('lk.plInv')), 'có bộ thẻ, lời mời đã xóa');
   ok(!P.errs.length, 'không lỗi JS: ' + P.errs.join(' | '));
   await P.ctx.close();
