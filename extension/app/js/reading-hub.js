@@ -19,7 +19,7 @@
       })),
     }, null);
     document.body.classList.remove('st', 'v2on'); // khung chung inner (như #/pron): giữ thanh trên (Back), thanh 5 tab và lề #view chung
-    { const ts = App.view.querySelector('.tslot'); if (ts && ts.parentElement) { ts.parentElement.style.overflow = 'visible'; const fg = ts.querySelector('.tslot-fig'); if (fg) { fg.style.left = fg.style.right = 'calc(var(--h)*-.08)'; ts.style.setProperty('--fh', 'calc(var(--h)*1.12)'); } } }
+    { const ts = App.view.querySelector('.tslot'); if (ts && ts.parentElement) { ts.parentElement.style.overflow = 'visible'; const fg = ts.querySelector('.tslot-fig'); if (fg) { fg.style.left = fg.style.right = 'calc(var(--h)*-.08)'; ts.style.setProperty('--fh', 'calc(var(--h)*1.12)'); const im = fg.querySelector('img'); if (im) { im.style.maxWidth = '100%'; im.style.objectFit = 'cover'; } } } }
     App.view.querySelectorAll('.v2-reading-list div[aria-label]:not([role])').forEach(el => el.setAttribute('role', 'img'));
     App.bindCommon();
   };

@@ -1,6 +1,6 @@
 # docs/ – đọc trước
 
-> TL;DR: Đầu phiên đọc `CODEMAP` (bản đồ mã) + `README` + `TOKEN-RULES` + `METHODS` + `agents/BOARD`; còn lại mở theo bảng chủ đề → file sở hữu dưới đây. Mô tả từng file: [INDEX.md](INDEX.md).
+> TL;DR: Đầu phiên đọc `CODEMAP` (bản đồ mã) + `README` + `TOKEN-RULES` + `METHODS` + `PIPELINE` + `agents/BOARD`; còn lại mở theo bảng chủ đề → file sở hữu dưới đây. Mô tả từng file: [INDEX.md](INDEX.md).
 > Đọc khi: đầu phiên.
 
 **Luật:** một chủ đề = một file sở hữu; nơi khác chỉ link `docs/X.md §n`, không chép lại. Cũ/lịch sử → `archive/`. Thêm doc mới = 1 dòng ở INDEX + khối `> TL;DR:` (test `docs-budget`: ≤ 45 KB/file, METHODS ≤ 20 KB).
@@ -10,6 +10,7 @@
 | Chủ đề | File (đọc khi đụng tới) |
 |---|---|
 | Luật lõi, ship/test, remote thật, ngân sách, lỗi đã mắc | `METHODS.md` |
+| Quy trình chuẩn tự động mọi agent (nhận vùng → PR → CI → merge → live, đỏ/treo, điều phối CI, trần) | `PIPELINE.md` (agent không phải Claude: `AGENTS.md`/`GEMINI.md` ở gốc) |
 | Tiết kiệm token · tiêu credit (BẮT BUỘC) | `TOKEN-RULES.md` · `CREDIT-RULES.md` |
 | Việc Antigravity ⇄ Claude · phân vùng file | `agents/BOARD.md` (xong: `BOARD-ARCHIVE.md`) · `COORDINATION.md` |
 | Runner GitHub / CI · việc nền, lịch, lease | `CI-RUNNERS.md` · `JOBS.md` (sinh từ `infra/jobs.json`) · `QUALITY-SWEEP.md` · bot QA `QA-BOT.md` |
