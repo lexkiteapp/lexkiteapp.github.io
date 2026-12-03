@@ -1,0 +1,408 @@
+{
+ "v": 1,
+ "tl": "pt",
+ "variant": "pt-BR",
+ "status": "reviewed",
+ "source": {
+  "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 pt_br_50k",
+  "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/pt_br/pt_br_50k.txt",
+  "license": "CC BY-SA 4.0 (dữ liệu) – chỉ dùng thứ hạng để chọn từ; ghi công trong spec"
+ },
+ "words": [
+  {
+   "word": "uau",
+   "pos": "interj",
+   "ipa": "wau",
+   "gl": {
+    "vi": "ồ",
+    "en": "wow",
+    "es": "guau",
+    "pt": "uau",
+    "fr": "ouah",
+    "de": "wow",
+    "id": "wow",
+    "th": "ว้าว",
+    "zh": "哇",
+    "ja": "わぁ",
+    "ko": "와우",
+    "hi": "वाह",
+    "ar": "واو",
+    "ru": "вау",
+    "tr": "vay"
+   },
+   "ex": {
+    "pt": "Uau, que vista linda!",
+    "en": "Wow, what a beautiful view!"
+   },
+   "rank": 1211,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "interior",
+   "pos": "adj",
+   "ipa": "ĩteɾˈjoʁ",
+   "gl": {
+    "vi": "bên trong",
+    "en": "inner",
+    "es": "interior",
+    "pt": "interior",
+    "fr": "intérieur",
+    "de": "inner",
+    "id": "dalam",
+    "th": "ภายใน",
+    "zh": "内部",
+    "ja": "内部",
+    "ko": "내부",
+    "hi": "भीतर",
+    "ar": "داخلي",
+    "ru": "внутренний",
+    "tr": "iç"
+   },
+   "ex": {
+    "pt": "A parte interior da casa é grande.",
+    "en": "The interior part of the house is big."
+   },
+   "rank": 2173,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "assinar",
+   "pos": "v",
+   "ipa": "asiˈnaʁ",
+   "gl": {
+    "vi": "ký",
+    "en": "to sign",
+    "es": "firmar",
+    "pt": "assinar",
+    "fr": "signer",
+    "de": "unterzeichnen",
+    "id": "menandatangani",
+    "th": "ลงนาม",
+    "zh": "签署",
+    "ja": "署名する",
+    "ko": "서명하다",
+    "hi": "हस्ताक्षर करना",
+    "ar": "يوقع",
+    "ru": "подписать",
+    "tr": "imzalamak"
+   },
+   "ex": {
+    "pt": "Vou assinar o contrato.",
+    "en": "I will sign the contract."
+   },
+   "rank": 2217,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "animado",
+   "pos": "adj",
+   "ipa": "aniˈmadu",
+   "gl": {
+    "vi": "sôi động",
+    "en": "lively",
+    "es": "animado",
+    "pt": "animado",
+    "fr": "animé",
+    "de": "lebhaft",
+    "id": "ceria",
+    "th": "กระตือรือร้น",
+    "zh": "活泼的",
+    "ja": "活発な",
+    "ko": "활기찬",
+    "hi": "उत्साही",
+    "ar": "متحرك",
+    "ru": "оживлённый",
+    "tr": "canlı"
+   },
+   "ex": {
+    "pt": "O filme é muito animado.",
+    "en": "The movie is very lively."
+   },
+   "rank": 3163,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "spot": true
+   }
+  },
+  {
+   "word": "afastar",
+   "pos": "v",
+   "ipa": "afasˈtaʁ",
+   "gl": {
+    "vi": "đẩy ra",
+    "en": "to move away",
+    "es": "alejar",
+    "pt": "afastar",
+    "fr": "éloigner",
+    "de": "entfernen",
+    "id": "menjauhkan",
+    "th": "หลีกเลี่ยง",
+    "zh": "远离",
+    "ja": "遠ざける",
+    "ko": "멀리하다",
+    "hi": "दूर करना",
+    "ar": "يبعد",
+    "ru": "отдалять",
+    "tr": "uzaklaştırmak"
+   },
+   "ex": {
+    "pt": "Ele tentou afastar o cachorro.",
+    "en": "He tried to move the dog away."
+   },
+   "rank": 3200,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "solitário",
+   "pos": "adj",
+   "ipa": "soliˈtaɾju",
+   "gl": {
+    "vi": "cô đơn",
+    "en": "lonely",
+    "es": "solitario",
+    "pt": "solitário",
+    "fr": "solitaire",
+    "de": "einsam",
+    "id": "kesepian",
+    "th": "โดดเดี่ยว",
+    "zh": "孤独的",
+    "ja": "孤独な",
+    "ko": "외로운",
+    "hi": "एकाकी",
+    "ar": "وحيد",
+    "ru": "одинокий",
+    "tr": "yalnız"
+   },
+   "ex": {
+    "pt": "Ele está solitário.",
+    "en": "He is lonely."
+   },
+   "rank": 3502,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "resistir",
+   "pos": "v",
+   "ipa": "ʁeziʃˈtiʁ",
+   "gl": {
+    "vi": "chống lại",
+    "en": "to resist",
+    "es": "resistir",
+    "pt": "resistir",
+    "fr": "résister",
+    "de": "widerstehen",
+    "id": "melawan",
+    "th": "ต้านทาน",
+    "zh": "抵抗",
+    "ja": "抵抗する",
+    "ko": "저항하다",
+    "hi": "प्रतिरोध करना",
+    "ar": "مقاومة",
+    "ru": "сопротивляться",
+    "tr": "direnmek"
+   },
+   "ex": {
+    "pt": "Ele tentou resistir ao frio.",
+    "en": "He tried to resist the cold."
+   },
+   "rank": 3876,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "substituir",
+   "pos": "v",
+   "ipa": "substiˈtʃiʁ",
+   "gl": {
+    "vi": "thay thế",
+    "en": "to replace",
+    "es": "reemplazar",
+    "pt": "substituir",
+    "fr": "remplacer",
+    "de": "ersetzen",
+    "id": "mengganti",
+    "th": "แทนที่",
+    "zh": "替换",
+    "ja": "置き換える",
+    "ko": "대체하다",
+    "hi": "बदलना",
+    "ar": "يستبدل",
+    "ru": "заменять",
+    "tr": "değiştirmek"
+   },
+   "ex": {
+    "pt": "Vou substituir o professor hoje.",
+    "en": "I will replace the teacher today."
+   },
+   "rank": 4722,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "contanto",
+   "pos": "conj",
+   "ipa": "kõˈtɐ̃tu",
+   "gl": {
+    "vi": "miễn là",
+    "en": "provided that",
+    "es": "siempre que",
+    "pt": "contanto",
+    "fr": "pourvu que",
+    "de": "vorausgesetzt, dass",
+    "id": "asalkan",
+    "th": "ถ้า",
+    "zh": "只要",
+    "ja": "ただし",
+    "ko": "조건으로",
+    "hi": "जब तक",
+    "ar": "شريطة أن",
+    "ru": "при условии, что",
+    "tr": "şartıyla"
+   },
+   "ex": {
+    "pt": "Você pode sair, contanto que volte cedo.",
+    "en": "You may go out, provided that you come back early."
+   },
+   "rank": 4734,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "presumir",
+   "pos": "v",
+   "ipa": "pɾezuˈmiʁ",
+   "gl": {
+    "vi": "giả định",
+    "en": "to presume",
+    "es": "presumir",
+    "pt": "presumir",
+    "fr": "présumer",
+    "de": "vermuten",
+    "id": "menganggap",
+    "th": "สมมติ",
+    "zh": "假设",
+    "ja": "推測する",
+    "ko": "추정하다",
+    "hi": "मान लेना",
+    "ar": "يفترض",
+    "ru": "предполагать",
+    "tr": "varsaymak"
+   },
+   "ex": {
+    "pt": "Não devemos presumir nada.",
+    "en": "We should not presume anything."
+   },
+   "rank": 4756,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   }
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "include": [
+    "/api/*",
+    "/",
+    "/c/*",
+    "/ar/words/*",
+    "/de/words/*",
+    "/es/words/*",
+    "/fr/words/*",
+    "/hi/words/*",
+    "/id/words/*",
+    "/ja/words/*",
+    "/ko/words/*",
+    "/pt/words/*",
+    "/ru/words/*",
+    "/th/words/*",
+    "/tr/words/*",
+    "/vi/words/*",
+    "/zh/words/*"
+  ],
+  "exclude": [
+    "/ar/words/_n/*",
+    "/de/words/_n/*",
+    "/es/words/_n/*",
+    "/fr/words/_n/*",
+    "/hi/words/_n/*",
+    "/id/words/_n/*",
+    "/ja/words/_n/*",
+    "/ko/words/_n/*",
+    "/pt/words/_n/*",
+    "/ru/words/_n/*",
+    "/th/words/_n/*",
+    "/tr/words/_n/*",
+    "/vi/words/_n/*",
+    "/zh/words/_n/*"
+  ]
+}

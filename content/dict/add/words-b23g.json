@@ -1,0 +1,826 @@
+{
+ "wash": {
+  "ipaUS": "/wɑːʃ/",
+  "col": [
+   "wash your hands",
+   "wash the dishes",
+   "wash your face",
+   "wash clothes",
+   "wash by hand",
+   "wash off the dirt"
+  ],
+  "syn": [
+   "clean",
+   "rinse",
+   "scrub",
+   "launder"
+  ]
+ },
+ "watch": {
+  "ipaUS": "/wɑːtʃ/",
+  "col": [
+   "watch TV",
+   "watch a film",
+   "watch carefully",
+   "watch the children",
+   "watch out for",
+   "watch someone do something"
+  ],
+  "syn": [
+   "observe",
+   "view",
+   "monitor",
+   "look at"
+  ]
+ },
+ "water": {
+  "ipaUS": "/ˈwɔːtər/",
+  "col": [
+   "a glass of water",
+   "drinking water",
+   "running water",
+   "tap water",
+   "boiling water",
+   "fresh water",
+   "pour water"
+  ],
+  "syn": [
+   "H2O",
+   "Adam's ale"
+  ]
+ },
+ "wear": {
+  "ipaUS": "/wer/",
+  "col": [
+   "wear a hat",
+   "wear glasses",
+   "wear a uniform",
+   "wear perfume",
+   "wear a ring",
+   "wear out"
+  ],
+  "syn": [
+   "put on",
+   "don",
+   "sport",
+   "have on"
+  ]
+ },
+ "wearer": {
+  "ipaUS": "/ˈwerər/",
+  "col": [
+   "protect the wearer",
+   "comfort of the wearer",
+   "glasses wearer",
+   "contact lens wearer",
+   "the wearer's skin",
+   "suit the wearer"
+  ],
+  "syn": [
+   "user",
+   "owner"
+  ]
+ },
+ "weather": {
+  "ipaUS": "/ˈweðər/",
+  "col": [
+   "good weather",
+   "bad weather",
+   "weather forecast",
+   "weather conditions",
+   "hot weather",
+   "the weather is nice",
+   "weather permitting"
+  ],
+  "syn": [
+   "climate",
+   "conditions",
+   "elements"
+  ]
+ },
+ "what": {
+  "ipaUS": "/wʌt/",
+  "col": [
+   "what time",
+   "what kind of",
+   "what do you mean",
+   "what about",
+   "what if",
+   "what for"
+  ],
+  "syn": [
+   "which",
+   "whatever"
+  ]
+ },
+ "where": {
+  "ipaUS": "/wer/",
+  "col": [
+   "where do you live",
+   "where from",
+   "where to",
+   "where else",
+   "know where",
+   "where on earth"
+  ],
+  "syn": [
+   "whereabouts",
+   "at which place"
+  ]
+ },
+ "window": {
+  "ipaUS": "/ˈwɪndoʊ/",
+  "col": [
+   "open the window",
+   "close the window",
+   "a broken window",
+   "window seat",
+   "shop window",
+   "look out of the window"
+  ],
+  "syn": [
+   "pane",
+   "casement"
+  ]
+ },
+ "without": {
+  "ipaUS": "/wɪˈðaʊt/",
+  "col": [
+   "without doubt",
+   "without any help",
+   "without a word",
+   "without fail",
+   "go without",
+   "without you"
+  ],
+  "syn": [
+   "lacking",
+   "minus",
+   "sans"
+  ]
+ },
+ "wonderful": {
+  "ipaUS": "/ˈwʌndərfl/",
+  "col": [
+   "a wonderful time",
+   "wonderful news",
+   "wonderful weather",
+   "absolutely wonderful",
+   "simply wonderful",
+   "a wonderful idea"
+  ],
+  "syn": [
+   "marvellous",
+   "fantastic",
+   "splendid",
+   "delightful"
+  ]
+ },
+ "word": {
+  "ipaUS": "/wɜːrd/",
+  "col": [
+   "a new word",
+   "in other words",
+   "word for word",
+   "keep your word",
+   "the right word",
+   "a word of advice"
+  ],
+  "syn": [
+   "term",
+   "expression",
+   "vocable"
+  ]
+ },
+ "work": {
+  "ipaUS": "/wɜːrk/",
+  "col": [
+   "work hard",
+   "work for a company",
+   "work from home",
+   "work overtime",
+   "work out",
+   "work on a project",
+   "work part-time"
+  ],
+  "syn": [
+   "labour",
+   "toil",
+   "function",
+   "operate"
+  ]
+ },
+ "worker": {
+  "ipaUS": "/ˈwɜːrkər/",
+  "col": [
+   "factory worker",
+   "office worker",
+   "hard worker",
+   "social worker",
+   "construction worker",
+   "skilled worker"
+  ],
+  "syn": [
+   "employee",
+   "labourer",
+   "operative",
+   "hand"
+  ]
+ },
+ "world": {
+  "ipaUS": "/wɜːrld/",
+  "col": [
+   "around the world",
+   "the whole world",
+   "world war",
+   "world record",
+   "the real world",
+   "all over the world"
+  ],
+  "syn": [
+   "globe",
+   "earth",
+   "planet"
+  ]
+ },
+ "writer": {
+  "ipaUS": "/ˈraɪtər/",
+  "col": [
+   "a famous writer",
+   "a freelance writer",
+   "a crime writer",
+   "writer's block",
+   "a gifted writer",
+   "the writer of the letter"
+  ],
+  "syn": [
+   "author",
+   "novelist",
+   "scribe"
+  ]
+ },
+ "wrong": {
+  "ipaUS": "/rɔːŋ/",
+  "col": [
+   "the wrong answer",
+   "the wrong way",
+   "go wrong",
+   "get it wrong",
+   "wrong number",
+   "be proved wrong"
+  ],
+  "syn": [
+   "incorrect",
+   "mistaken",
+   "erroneous",
+   "false"
+  ]
+ },
+ "yeah": {
+  "ipaUS": "/jæ/",
+  "col": [
+   "yeah right",
+   "oh yeah",
+   "yeah sure",
+   "yeah, okay",
+   "yeah, I know",
+   "yeah well"
+  ],
+  "syn": [
+   "yes",
+   "yep",
+   "yup",
+   "sure"
+  ]
+ },
+ "year": {
+  "ipaUS": "/jɪr/",
+  "col": [
+   "last year",
+   "next year",
+   "a leap year",
+   "school year",
+   "this time next year",
+   "year after year"
+  ],
+  "syn": [
+   "twelve months",
+   "annum"
+  ]
+ },
+ "yellow": {
+  "ipaUS": "/ˈjeloʊ/",
+  "col": [
+   "bright yellow",
+   "pale yellow",
+   "yellow light",
+   "yellow card",
+   "yellow fever",
+   "turn yellow"
+  ],
+  "syn": [
+   "golden",
+   "amber",
+   "lemon"
+  ]
+ },
+ "yesterday": {
+  "ipaUS": "/ˈjestərdeɪ/",
+  "col": [
+   "yesterday morning",
+   "yesterday afternoon",
+   "the day before yesterday",
+   "yesterday evening",
+   "only yesterday",
+   "as of yesterday"
+  ],
+  "syn": [
+   "the day before",
+   "the previous day"
+  ]
+ },
+ "yourself": {
+  "ipaUS": "/jərˈself/",
+  "col": [
+   "help yourself",
+   "look after yourself",
+   "be yourself",
+   "by yourself",
+   "treat yourself",
+   "enjoy yourself"
+  ],
+  "syn": [
+   "thyself",
+   "your own self"
+  ]
+ },
+ "zoologist": {
+  "ipaUS": "/zoʊˈɑːlədʒəst/",
+  "col": [
+   "a marine zoologist",
+   "a field zoologist",
+   "zoologist and author",
+   "a trained zoologist",
+   "become a zoologist",
+   "zoologist studying primates"
+  ],
+  "syn": [
+   "animal scientist",
+   "animal biologist"
+  ]
+ },
+ "petrol": {
+  "ipaUS": "/ˈpetroʊl/",
+  "col": [
+   "a litre of petrol",
+   "petrol station",
+   "petrol tank",
+   "unleaded petrol",
+   "petrol prices",
+   "run out of petrol"
+  ],
+  "syn": [
+   "gasoline",
+   "gas",
+   "fuel"
+  ]
+ },
+ "about": {
+  "ipaUS": "/əˈbaʊt/",
+  "col": [
+   "talk about",
+   "think about",
+   "worry about",
+   "what about",
+   "about ten minutes",
+   "a book about",
+   "how about"
+  ],
+  "syn": [
+   "concerning",
+   "regarding",
+   "approximately",
+   "around"
+  ]
+ },
+ "above": {
+  "ipaUS": "/əˈbʌv/",
+  "col": [
+   "above the clouds",
+   "above average",
+   "above all",
+   "the flat above",
+   "mentioned above",
+   "above sea level"
+  ],
+  "syn": [
+   "over",
+   "higher than",
+   "overhead",
+   "beyond"
+  ]
+ },
+ "adamant": {
+  "ipaUS": "/ˈædəmənt/",
+  "col": [
+   "adamant about",
+   "adamant that",
+   "remain adamant",
+   "an adamant refusal",
+   "adamant opposition",
+   "absolutely adamant"
+  ],
+  "syn": [
+   "unyielding",
+   "firm",
+   "determined",
+   "resolute"
+  ]
+ },
+ "add": {
+  "ipaUS": "/æd/",
+  "col": [
+   "add salt",
+   "add up",
+   "add to",
+   "add that",
+   "add a comment",
+   "add one to"
+  ],
+  "syn": [
+   "include",
+   "attach",
+   "append",
+   "total"
+  ]
+ },
+ "address": {
+  "ipaUS": "/əˈdres/",
+  "col": [
+   "home address",
+   "email address",
+   "address the issue",
+   "give a speech",
+   "change of address",
+   "web address"
+  ],
+  "syn": [
+   "location",
+   "residence",
+   "speech"
+  ]
+ },
+ "adroitly": {
+  "ipaUS": "/əˈdrɔɪtli/",
+  "col": [
+   "adroitly handled",
+   "adroitly avoid",
+   "adroitly steer",
+   "respond adroitly",
+   "adroitly done",
+   "move adroitly"
+  ],
+  "syn": [
+   "skilfully",
+   "deftly",
+   "cleverly",
+   "expertly"
+  ]
+ },
+ "afraid": {
+  "ipaUS": "/əˈfreɪd/",
+  "col": [
+   "afraid of",
+   "afraid to",
+   "I'm afraid so",
+   "afraid that",
+   "deadly afraid",
+   "not afraid"
+  ],
+  "syn": [
+   "scared",
+   "frightened",
+   "fearful",
+   "terrified"
+  ]
+ },
+ "again": {
+  "ipaUS": "/əˈɡen/",
+  "col": [
+   "try again",
+   "once again",
+   "again and again",
+   "come again",
+   "never again",
+   "all over again"
+  ],
+  "syn": [
+   "once more",
+   "anew",
+   "afresh",
+   "another time"
+  ]
+ },
+ "age": {
+  "ipaUS": "/eɪdʒ/",
+  "col": [
+   "at the age of",
+   "old age",
+   "middle age",
+   "age group",
+   "under age",
+   "come of age",
+   "the age of"
+  ],
+  "syn": [
+   "lifetime",
+   "era",
+   "period",
+   "generation"
+  ]
+ },
+ "agree": {
+  "ipaUS": "/əˈɡriː/",
+  "col": [
+   "agree with",
+   "agree to",
+   "agree on",
+   "strongly agree",
+   "fully agree",
+   "agree to disagree"
+  ],
+  "syn": [
+   "concur",
+   "consent",
+   "accept",
+   "assent"
+  ]
+ },
+ "all": {
+  "ipaUS": "/ɔːl/",
+  "col": [
+   "all day",
+   "all the time",
+   "all of us",
+   "all over",
+   "at all",
+   "all right",
+   "not at all"
+  ],
+  "syn": [
+   "every",
+   "whole",
+   "entire",
+   "each"
+  ]
+ },
+ "always": {
+  "ipaUS": "/ˈɔːlweɪz/",
+  "col": [
+   "always on time",
+   "almost always",
+   "always been",
+   "not always",
+   "always remember",
+   "as always",
+   "always late"
+  ],
+  "syn": [
+   "constantly",
+   "forever",
+   "invariably",
+   "continually"
+  ]
+ },
+ "ambiguously": {
+  "ipaUS": "/æmˈbɪɡjuəsli/",
+  "col": [
+   "ambiguously worded",
+   "speak ambiguously",
+   "ambiguously phrased",
+   "ambiguously defined",
+   "ambiguously stated",
+   "answer ambiguously"
+  ],
+  "syn": [
+   "vaguely",
+   "unclearly",
+   "equivocally",
+   "obscurely"
+  ]
+ },
+ "angry": {
+  "ipaUS": "/ˈæŋɡri/",
+  "col": [
+   "angry with",
+   "angry at",
+   "angry about",
+   "get angry",
+   "an angry crowd",
+   "angry words"
+  ],
+  "syn": [
+   "furious",
+   "cross",
+   "irate",
+   "mad"
+  ]
+ },
+ "any": {
+  "ipaUS": "/ˈeni/",
+  "col": [
+   "any questions",
+   "any more",
+   "not any",
+   "at any time",
+   "any longer",
+   "in any case",
+   "hardly any"
+  ],
+  "syn": [
+   "some",
+   "whichever"
+  ]
+ },
+ "anyone": {
+  "ipaUS": "/ˈeniwʌn/",
+  "col": [
+   "anyone else",
+   "anyone can",
+   "not anyone",
+   "does anyone",
+   "anyone who",
+   "hardly anyone"
+  ],
+  "syn": [
+   "anybody",
+   "everyone",
+   "whoever"
+  ]
+ },
+ "apron": {
+  "ipaUS": "/ˈeɪprən/",
+  "col": [
+   "wear an apron",
+   "kitchen apron",
+   "tie an apron",
+   "a chef's apron",
+   "leather apron",
+   "apron strings"
+  ],
+  "syn": [
+   "pinafore",
+   "smock"
+  ]
+ },
+ "autumn": {
+  "ipaUS": "/ˈɔːtəm/",
+  "col": [
+   "in autumn",
+   "early autumn",
+   "autumn leaves",
+   "autumn colours",
+   "last autumn",
+   "late autumn"
+  ],
+  "syn": [
+   "fall",
+   "harvest time"
+  ]
+ },
+ "away": {
+  "ipaUS": "/əˈweɪ/",
+  "col": [
+   "far away",
+   "right away",
+   "go away",
+   "take away",
+   "away from home",
+   "give away",
+   "run away"
+  ],
+  "syn": [
+   "off",
+   "absent",
+   "elsewhere"
+  ]
+ },
+ "back": {
+  "ipaUS": "/bæk/",
+  "col": [
+   "come back",
+   "go back",
+   "back home",
+   "back in time",
+   "call back",
+   "back and forth",
+   "bring back"
+  ],
+  "syn": [
+   "return",
+   "again",
+   "previously"
+  ]
+ },
+ "bad": {
+  "ipaUS": "/bæd/",
+  "col": [
+   "bad news",
+   "bad weather",
+   "a bad habit",
+   "too bad",
+   "go bad",
+   "feel bad",
+   "bad at"
+  ],
+  "syn": [
+   "poor",
+   "terrible",
+   "awful",
+   "unpleasant"
+  ]
+ },
+ "bag": {
+  "ipaUS": "/bæɡ/",
+  "col": [
+   "a plastic bag",
+   "carry a bag",
+   "pack a bag",
+   "shopping bag",
+   "handbag",
+   "a bag of rice"
+  ],
+  "syn": [
+   "sack",
+   "pouch",
+   "satchel",
+   "handbag"
+  ]
+ },
+ "ball": {
+  "ipaUS": "/bɔːl/",
+  "col": [
+   "kick a ball",
+   "throw a ball",
+   "a ball game",
+   "a tennis ball",
+   "catch the ball",
+   "a ball of wool"
+  ],
+  "syn": [
+   "sphere",
+   "globe",
+   "orb"
+  ]
+ },
+ "beach": {
+  "ipaUS": "/biːtʃ/",
+  "col": [
+   "a sandy beach",
+   "go to the beach",
+   "on the beach",
+   "beach towel",
+   "a beach holiday",
+   "private beach"
+  ],
+  "syn": [
+   "shore",
+   "seaside",
+   "coast",
+   "sands"
+  ]
+ },
+ "become": {
+  "ipaUS": "/bɪˈkʌm/",
+  "col": [
+   "become a doctor",
+   "become famous",
+   "become aware",
+   "become of",
+   "become more",
+   "become clear"
+  ],
+  "syn": [
+   "turn into",
+   "grow",
+   "get",
+   "develop into"
+  ]
+ },
+ "bed": {
+  "ipaUS": "/bed/",
+  "col": [
+   "go to bed",
+   "make the bed",
+   "get out of bed",
+   "a double bed",
+   "in bed",
+   "bed and breakfast"
+  ],
+  "syn": [
+   "bunk",
+   "cot",
+   "berth"
+  ]
+ }
+}

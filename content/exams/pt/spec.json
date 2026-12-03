@@ -1,0 +1,95 @@
+{
+ "_note": "Định dạng tham chiếu Celpe-Bras (mô tả công khai: 2 phần — Parte Escrita, tích hợp đọc/nghe/viết, và Parte Oral) + 6 cấp A1–C2 TỰ SOẠN của LexKite. Chỉ ghi số công khai ĐÃ xác minh từ nguồn chính thức; null = CHƯA xác minh (chưa đối chiếu được trang INEP khi soạn), cấm đoán số. Mô tả định dạng, không phải đề thật; không liên kết Celpe-Bras, INEP, CAPES hay CAPLE. Không có quy tắc đạt/trượt đã xác minh → rule = null (UI chỉ hiện phần trăm).",
+ "label": {
+  "vi": "Luyện theo định dạng",
+  "en": "Format practice"
+ },
+ "rule": null,
+ "ref": {
+  "name": "Celpe-Bras",
+  "parts": 2,
+  "scale": null,
+  "items": null,
+  "note": "Tham chiếu định dạng, chưa xác minh số liệu (thời lượng, số tác vụ, thang điểm) → null."
+ },
+ "pt": {
+  "A1": {
+   "src": "tự soạn (A1–C2), tham chiếu định dạng Celpe-Bras",
+   "written": {
+    "min": null,
+    "tarefas": null
+   },
+   "oral": {
+    "min": null,
+    "tarefas": null
+   },
+   "items": null,
+   "note": "Thời lượng, số tác vụ và thang điểm chưa xác minh = null; Celpe-Bras chỉ được mô tả công khai là 2 phần (viết/đọc tích hợp và nói). Đề luyện tự soạn theo 6 cấp A1–C2."
+  },
+  "A2": {
+   "src": "tự soạn (A1–C2), tham chiếu định dạng Celpe-Bras",
+   "written": {
+    "min": null,
+    "tarefas": null
+   },
+   "oral": {
+    "min": null,
+    "tarefas": null
+   },
+   "items": null,
+   "note": "Thời lượng, số tác vụ và thang điểm chưa xác minh = null; Celpe-Bras chỉ được mô tả công khai là 2 phần (viết/đọc tích hợp và nói). Đề luyện tự soạn theo 6 cấp A1–C2."
+  },
+  "B1": {
+   "src": "tự soạn (A1–C2), tham chiếu định dạng Celpe-Bras",
+   "written": {
+    "min": null,
+    "tarefas": null
+   },
+   "oral": {
+    "min": null,
+    "tarefas": null
+   },
+   "items": null,
+   "note": "Thời lượng, số tác vụ và thang điểm chưa xác minh = null; Celpe-Bras chỉ được mô tả công khai là 2 phần (viết/đọc tích hợp và nói). Đề luyện tự soạn theo 6 cấp A1–C2."
+  },
+  "B2": {
+   "src": "tự soạn (A1–C2), tham chiếu định dạng Celpe-Bras",
+   "written": {
+    "min": null,
+    "tarefas": null
+   },
+   "oral": {
+    "min": null,
+    "tarefas": null
+   },
+   "items": null,
+   "note": "Thời lượng, số tác vụ và thang điểm chưa xác minh = null; Celpe-Bras chỉ được mô tả công khai là 2 phần (viết/đọc tích hợp và nói). Đề luyện tự soạn theo 6 cấp A1–C2."
+  },
+  "C1": {
+   "src": "tự soạn (A1–C2), tham chiếu định dạng Celpe-Bras",
+   "written": {
+    "min": null,
+    "tarefas": null
+   },
+   "oral": {
+    "min": null,
+    "tarefas": null
+   },
+   "items": null,
+   "note": "Thời lượng, số tác vụ và thang điểm chưa xác minh = null; Celpe-Bras chỉ được mô tả công khai là 2 phần (viết/đọc tích hợp và nói). Đề luyện tự soạn theo 6 cấp A1–C2."
+  },
+  "C2": {
+   "src": "tự soạn (A1–C2), tham chiếu định dạng Celpe-Bras",
+   "written": {
+    "min": null,
+    "tarefas": null
+   },
+   "oral": {
+    "min": null,
+    "tarefas": null
+   },
+   "items": null,
+   "note": "Thời lượng, số tác vụ và thang điểm chưa xác minh = null; Celpe-Bras chỉ được mô tả công khai là 2 phần (viết/đọc tích hợp và nói). Đề luyện tự soạn theo 6 cấp A1–C2."
+  }
+ }
+}

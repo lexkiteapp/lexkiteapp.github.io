@@ -1,0 +1,13 @@
+{
+ "note": "Lỗi giao diện đã biết (qa-bot). Chỉ được XOÁ dòng khi đã sửa – không thêm dòng để làm xanh. docs/QA-BOT.md",
+ "known": {
+  "tap|div.main>header.topbar>a.brand": [
+   "home@768l",
+   "vocab@768l",
+   "practice@768l",
+   "skills@768l",
+   "tests@768l",
+   "me@768l"
+  ]
+ }
+}

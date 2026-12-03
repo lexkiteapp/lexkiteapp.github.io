@@ -40,13 +40,11 @@
     p3: { name: 'Part 3 · Thảo luận', target: [40, 70], desc: 'Câu hỏi trừu tượng – nêu quan điểm, lý do, ví dụ (~40–70 giây)' },
   };
 
-  let rec = null, media = null, chunks = [], stream = null, tick = null, prepT = null;
+  let sess = null, tick = null, prepT = null;
   const stopAll = () => {
     clearInterval(tick); clearInterval(prepT);
-    try { rec && rec.abort(); } catch (e) { /* đã dừng */ }
-    try { media && media.state !== 'inactive' && media.stop(); } catch (e) { /* đã dừng */ }
-    if (stream) stream.getTracks().forEach(t => t.stop());
-    rec = null; media = null; stream = null; UI.stopSpeak();
+    if (sess) sess.cancel();
+    sess = null; UI.stopSpeak();
   };
 
   // Chủ đề bổ sung (js/speak/*.js nạp trước): window.SPEAK_MORE = [{ topic, title, p1: [...], p2: { q, points }, p3: [...] }]
@@ -63,15 +61,15 @@
     App.cleanup = stopAll;
     const qs = part === 'p2' ? [tp.p2.q] : tp[part];
     view.innerHTML = `
-      <div class="page-head"><div><h1>🗣️ ${t('Phòng luyện Speaking')}</h1><p class="muted">${t('Giám khảo đọc câu hỏi → bạn ghi âm câu trả lời → nghe lại, xem bản chữ và phân tích từ vựng. Ghi âm chỉ nằm trên máy bạn.')}</p></div></div>
+      <div class="page-head"><div class="row between" style="flex-wrap:wrap;gap:.5rem"><div><h1>🗣️ ${t('Phòng luyện Speaking')}</h1><p class="muted">${t('Giám khảo đọc câu hỏi → bạn ghi âm câu trả lời → nghe lại, xem bản chữ và phân tích từ vựng. Ghi âm chỉ nằm trên máy bạn.')}</p></div><div><a href="#/criteria?skill=speaking" class="btn sm ghost">📊 ${t('Tiêu chí chấm band 4–9')}</a></div></div></div>
       <div class="tabs" style="display:inline-flex;margin-bottom:.8rem">${Object.entries(PARTS).map(([k, v]) => `<button class="${k === part ? 'on' : ''}" data-part="${k}">${t(v.name)}</button>`).join('')}</div>
-      <div class="row" style="margin-bottom:1rem">${BANK.map((b, i) => `<a class="chip ${i === +ti ? 'lv' : ''}" href="#/speaking/${part}/${i}">${App.topicOf(b.topic) ? App.topicOf(b.topic).emoji : '💬'} ${esc(t(b.title))}</a>`).join('')}</div>
+      <div class="row sp-topic" style="margin-bottom:1rem;gap:.5rem"><select class="input" id="spTopic" aria-label="${t('Chủ đề')}">${BANK.map((b, i) => `<option value="${i}" ${i === +ti ? 'selected' : ''}>${App.topicOf(b.topic) ? App.topicOf(b.topic).emoji : '💬'} ${esc(t(b.title))}</option>`).join('')}</select><button type="button" class="btn sm" id="spRand">🎲 ${t('Chủ đề ngẫu nhiên')}</button><span class="tiny muted">${t('{n} chủ đề', { n: BANK.length })}</span></div>
       <div class="grid" style="grid-template-columns:minmax(0,1fr) 300px;align-items:start" id="spGrid">
         <div class="stack">
           <div class="card">
-            <div class="row between"><span class="chip">${esc(t(P.desc))}</span><span class="tiny muted" id="qIdx"></span></div>
+            <div class="row between"><span class="chip">${esc(t(P.desc))}</span><span class="row nowrap" style="gap:.5rem"><span class="tiny muted" id="qIdx"></span><button class="btn sm" id="spFin" data-lk-primary>${t('Xong')}</button></span></div>
             <div id="qBox" style="margin-top:.8rem"></div>
-            <div class="row" style="margin-top:1rem"><button class="btn" id="hear">🔊 ${t('Nghe giám khảo hỏi')}</button>${qs.length > 1 ? `<button class="btn ghost" id="nextQ">${t('Câu khác')} →</button>` : ''}</div>
+            <div class="row" style="margin-top:1rem"><button class="btn" id="hear">🔊 ${t('Nghe giám khảo hỏi')}</button>${qs.length > 1 ? `<button class="btn ghost" id="nextQ">${t('Câu khác')} →</button>` : ''}<button class="btn ghost" id="spSkip" data-lk-skip>${t('Bỏ qua')}</button></div>
           </div>
           <div class="card" style="text-align:center">
             <div class="timer" id="clock" style="font-size:2.2rem">00:00</div>
@@ -80,7 +78,7 @@
             <div class="small muted" id="recHint">${part === 'p2' ? t('Bấm micro để trả lời (sẽ có 1 phút chuẩn bị)') : t('Bấm micro để trả lời')}</div>
             <div id="live" class="small" style="margin-top:.8rem;min-height:1.5em;color:var(--muted);font-style:italic"></div>
           </div>
-          <div id="result"></div>
+          <div id="result"></div><div id="spDone"></div>
         </div>
         <div class="stack" style="position:sticky;top:80px">
           <div class="card"><h3>💡 ${t('Từ vựng nên dùng')}</h3><div id="sugg"></div></div>
@@ -89,13 +87,15 @@
       </div>`;
     if (innerWidth < 900) $('#spGrid').style.gridTemplateColumns = '1fr';
     $$('[data-part]').forEach(b => b.onclick = () => { location.hash = `#/speaking/${b.dataset.part}/${ti}`; });
+    $('#spTopic').onchange = e => { location.hash = `#/speaking/${part}/${e.target.value}`; };
+    $('#spRand').onclick = () => { let r = +ti; while (BANK.length > 1 && r === +ti) r = Math.floor(Math.random() * BANK.length); location.hash = `#/speaking/${part}/${r}`; };
 
     // Từ vựng gợi ý theo chủ đề
     const topic = App.topicOf(tp.topic);
     const words = topic ? topic.words.slice(0, 8) : [];
     const extra = [...(App.topicOf('linking') || { words: [] }).words.slice(0, 2), ...(App.topicOf('idioms') || { words: [] }).words.slice(0, 2)];
     $('#sugg').innerHTML = [...words, ...extra].map(w => `<div class="row between nowrap" style="padding:.3rem 0;border-bottom:1px dashed var(--line)">
-      <div style="min-width:0"><b>${esc(w.word)}</b> <span class="tiny muted">${esc(w.vi)}</span></div>
+      <div style="min-width:0"><b>${esc(w.word)}</b> <span class="tiny muted">${esc(App.meanOf(w))}</span></div>
       <div class="row nowrap" style="gap:.2rem"><button class="icon-btn sm" data-speak="${esc(w.word)}">🔊</button>${App.inDeck(w.word) ? '' : `<button class="icon-btn sm" data-add-seed="${esc(w.word)}" title="${t('Thêm vào flashcard')}">＋</button>`}</div></div>`).join('');
     App.bindCommon();
 
@@ -115,19 +115,19 @@
       const sents = UI.splitSentences(smp.a);
       el.innerHTML = `<details class="sample-box"><summary><b>📝 ${t('Câu trả lời mẫu (band 7.5–8)')}</b> <span class="tiny muted">– ${t('xem sau khi đã tự trả lời')}</span></summary>
         <div class="sample-txt">${sents.map((x, i) => `<span class="sm-s" data-i="${i}">${esc(x)}</span>`).join(' ')}</div>
-        ${(smp.vocab || []).length ? `<div class="row" style="gap:.3rem;margin:.5rem 0">${smp.vocab.map(([en, vi]) => `<button class="chip sm-v" data-en="${esc(en)}" data-vi="${esc(vi)}" title="${esc(vi)} – ${t('bấm để lưu')}">+ ${esc(en)}</button>`).join('')}</div>` : ''}
-        <div class="row"><button class="btn sm" id="smPlay">🔊 ${t('Nghe cả bài')}</button><button class="btn sm primary" id="smShadow">🔁 ${t('Luyện shadowing')}</button></div><div id="smShadowBox"></div></details>`;
-      $$('.sm-v', el).forEach(b => b.onclick = () => App.savePhraseDialog && App.savePhraseDialog({ phrase: b.dataset.en, vi: b.dataset.vi, sentence: sents.find(x => x.toLowerCase().includes(b.dataset.en.toLowerCase().split(' ')[0])) || '', title: t('Speaking mẫu') }));
+        ${(smp.vocab || []).length ? `<div class="row" style="gap:.3rem;margin:.5rem 0">${smp.vocab.map(([en, vi]) => `<button class="chip sm-v" data-en="${esc(en)}" data-vi="${esc(vi)}" title="${I18N.learnLang() === 'vi' ? esc(vi) + ' – ' : ''}${t('bấm để lưu')}">+ ${esc(en)}</button>`).join('')}</div>` : ''}
+        <div class="row"><button class="btn sm" id="smPlay">🔊 ${t('Nghe cả bài')}</button><button class="btn sm" id="smShadow">🔁 ${t('Luyện shadowing')}</button></div><div id="smShadowBox"></div></details>`;
+      $$('.sm-v', el).forEach(b => b.onclick = () => App.savePhraseDialog && App.savePhraseDialog({ phrase: b.dataset.en, vi: I18N.learnLang() === 'vi' ? b.dataset.vi : '', sentence: sents.find(x => x.toLowerCase().includes(b.dataset.en.toLowerCase().split(' ')[0])) || '', title: t('Speaking mẫu') }));
       $('#smPlay', el).onclick = () => UI.tts(smp.a, state.settings.accent, 0.95, { onSentence: i => { $$('.sm-s', el).forEach((x, j) => x.classList.toggle('on', j === i)); } });
       $('#smShadow', el).onclick = () => shadow(sents, $('#smShadowBox', el));
     };
     function shadow(sents, box) {
       let k = 0, total = 0;
       const step = () => {
-        if (k >= sents.length) { box.innerHTML = `<div class="feedback ok" style="position:static;margin-top:.6rem"><b>${t('Hoàn thành shadowing · trung bình {pct}% giống mẫu', { pct: Math.round(total / sents.length) })}</b></div>`; App.reward({ spoken: 3, xp: 10 }); return; }
+        if (k >= sents.length) { box.innerHTML = `<div class="feedback ok" style="position:static;margin-top:.6rem"><b>${t('Hoàn thành shadowing · trung bình {pct}% giống mẫu', { pct: Math.round(total / sents.length) })}</b></div>`; App.reward({ spoken: 3, xp: Game.xpFor('say', { score: Math.round(total / sents.length) }) * 2 }); return; }
         const s2 = sents[k];
         box.innerHTML = `<div class="card" style="margin-top:.6rem;box-shadow:none;border:1px solid var(--line)"><div class="tiny muted">${t('Câu {i}/{n} – nghe rồi nói lặp lại, bắt chước nhịp và ngữ điệu', { i: k + 1, n: sents.length })}</div>
-          <div style="font-size:1.1rem;margin:.4rem 0">${esc(s2)}</div><div class="row"><button class="btn sm" id="shL">🔊 ${t('Nghe')}</button><button class="btn sm" id="shS">🐢</button><button class="btn sm primary" id="shR">🎙️ ${t('Nói lại')}</button><button class="btn sm ghost" id="shN">${t('Bỏ qua')} →</button></div><div id="shRes" class="small" style="margin-top:.4rem"></div></div>`;
+          <div style="font-size:1.1rem;margin:.4rem 0">${esc(s2)}</div><label class="md-sw small" style="margin:.2rem 0 .5rem"><input type="checkbox" data-whisper ${state.settings.whisperMode ? 'checked' : ''}><span></span>🤫 ${t('Thì thầm')}</label><div class="row"><button class="btn sm" id="shL">🔊 ${t('Nghe')}</button><button class="btn sm" id="shS">🐢</button><button class="btn sm primary" id="shR">🎙️ ${t('Nói lại')}</button><button class="btn sm ghost" id="shN">${t('Bỏ qua')} →</button></div><div id="shRes" class="small" style="margin-top:.4rem"></div></div>`;
         const say = r => UI.tts(s2, state.settings.accent, r);
         $('#shL').onclick = () => say(); $('#shS').onclick = () => say(0.7); $('#shN').onclick = () => { k++; step(); };
         $('#shR').onclick = () => {
@@ -144,32 +144,30 @@
     showQ();
     const askText = () => part === 'p2' ? `${tp.p2.q} You should say: ${tp.p2.points.join(', ')}.` : qs[qi];
     $('#hear').onclick = () => tts(askText(), state.settings.accent, 0.95);
+    // Hết câu cuối → màn kết + bước tiếp (không quay vòng mãi); "Bỏ qua" = không nói được lúc này → câu vào Sổ lỗi sai
+    const finishPart = () => {
+      if (recording) stopRec(); UI.stopSpeak(); $('#spDone').innerHTML = `<div class="card celebrate" data-lesson-done><h2>${t('Tuyệt vời!')}</h2><div class="row center"><button class="btn" id="spAgain">${t('Làm lại')}</button></div></div>`;
+      $('#spAgain').onclick = () => { $('#spDone').innerHTML = ''; qi = 0; showQ(); $('#result').innerHTML = ''; window.scrollTo({ top: 0 }); };
+      App.lazy('nxs').then(() => NextStep.render($('#spDone .celebrate'), 'speak', part)).catch(() => {});
+      $('#spDone').scrollIntoView({ behavior: 'smooth', block: 'center' });
+    };
+    const moveOn = () => { if (qi >= qs.length - 1) return finishPart(); qi++; showQ(); $('#result').innerHTML = ''; tts(askText(), state.settings.accent, 0.95); };
+    $('#spFin').onclick = finishPart;
     if ($('#nextQ')) $('#nextQ').onclick = () => { qi = (qi + 1) % qs.length; showQ(); $('#result').innerHTML = ''; tts(askText(), state.settings.accent, 0.95); };
+    $('#spSkip').onclick = () => { App.skipReview && App.skipReview('vocab', part === 'p2' ? tp.p2.q : qs[qi], 'speaking/' + part + '/' + ti); moveOn(); };
     setTimeout(() => tts(askText(), state.settings.accent, 0.95), 400);
 
     // Ghi âm + nhận dạng giọng nói
-    let recording = false, t0 = 0, finalText = '', interim = '';
+    let recording = false, t0 = 0;
+    const canSR = !!(window.SpeechRecognition || window.webkitSpeechRecognition);
     const clock = s => `${String(Math.floor(s / 60)).padStart(2, '0')}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
     const startRec = async () => {
       UI.stopSpeak();
-      try { stream = await navigator.mediaDevices.getUserMedia({ audio: true }); }
-      catch (e) { return toast('⚠️ ' + t('Cần cho phép dùng micro (biểu tượng 🎙️ trên thanh địa chỉ)')); }
-      chunks = []; finalText = ''; interim = '';
-      try { media = new MediaRecorder(stream); media.ondataavailable = e => e.data.size && chunks.push(e.data); media.start(); } catch (e) { media = null; }
-      const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
-      if (SR) {
-        rec = new SR(); rec.lang = state.settings.accent; rec.continuous = true; rec.interimResults = true;
-        rec.onresult = e => {
-          interim = '';
-          for (let i = e.resultIndex; i < e.results.length; i++) { const r = e.results[i]; if (r.isFinal) finalText += r[0].transcript + ' '; else interim += r[0].transcript; }
-          const l = $('#live'); if (l) l.textContent = (finalText + interim).slice(-160);
-        };
-        rec.onend = () => { if (recording && rec) try { rec.start(); } catch (e) { /* đang chạy */ } }; // Chrome tự dừng sau ~1 phút im lặng
-        try { rec.start(); } catch (e) { /* đã chạy */ }
-      }
+      sess = await UI.speechSession({ lang: state.settings.accent, slot: 'speak', onText: x => { const l = $('#live'); if (l) l.textContent = x.slice(-160); }, onError: c => toast(c === 'not-allowed' ? '⚠️ ' + t('Cần cho phép dùng micro (biểu tượng 🎙️ trên thanh địa chỉ)') : UI.recErrorText(c)) });
+      if (!sess) return;
       recording = true; t0 = Date.now();
       $('#recBtn').classList.add('rec'); $('#recBtn').textContent = '⏹';
-      $('#recHint').textContent = '🔴 ' + (SR ? t('Đang ghi âm và chuyển thành chữ… bấm để dừng') : t('Đang ghi âm… (trình duyệt không hỗ trợ chuyển giọng nói thành chữ)'));
+      $('#recHint').textContent = '🔴 ' + (canSR ? t('Đang ghi âm và chuyển thành chữ… bấm để dừng') : t('Đang ghi âm… (trình duyệt không hỗ trợ chuyển giọng nói thành chữ)'));
       tick = setInterval(() => {
         const s = (Date.now() - t0) / 1000, el = $('#clock'); if (!el) return;
         el.textContent = clock(s);
@@ -183,11 +181,8 @@
       const secs = (Date.now() - t0) / 1000;
       $('#recBtn').classList.remove('rec'); $('#recBtn').textContent = '🎙️';
       $('#recHint').textContent = t('Bấm micro để trả lời lại');
-      const done = () => analyse((finalText + ' ' + interim).trim(), secs, chunks.length ? UI.recUrl(new Blob(chunks, { type: (media && media.mimeType) || 'audio/webm' }), 'speak') : '');
-      try { rec && rec.stop(); } catch (e) { /* đã dừng */ }
-      rec = null;
-      if (media && media.state !== 'inactive') { media.onstop = () => { setTimeout(done, 300); if (stream) stream.getTracks().forEach(x => x.stop()); }; media.stop(); }
-      else { if (stream) stream.getTracks().forEach(x => x.stop()); setTimeout(done, 300); }
+      const cur = sess; sess = null;
+      if (cur) cur.stop().then(o => analyse(o.text, secs, o.audio));
     };
     $('#recBtn').onclick = () => {
       if (recording) return stopRec();
@@ -232,8 +227,10 @@
         ${topicWords.length || (a && (a.awl.size || a.link.size)) ? `<div class="row">${topicWords.map(w => `<span class="chip ok">✓ ${esc(w.word)}</span>`).join('')}${a ? [...a.awl.keys()].map(w => `<span class="chip lv">🎓 ${esc(w)}</span>`).join('') + [...a.link.keys()].map(w => `<span class="chip">🧷 ${esc(w)}</span>`).join('') : ''}</div>` : ''}
         <div><b class="small">💬 ${t('Nhận xét')}</b><ul style="margin:.3rem 0;padding-left:1.2rem">${notes.map(n => `<li style="margin:.3rem 0">${n}</li>`).join('')}</ul></div>
         <div class="tiny muted">${t('Phân tích tự động để luyện tập, không thay thế giám khảo.')}</div>
+        <a class="btn sm" href="#/score">🎤 ${t('Thử thách nói 30 giây')}</a>
+        ${App.vdOn && !App.vdOn() ? '' : `<a class="btn sm" href="#/diary">🎙️ ${t('Nhật ký giọng nói')}</a>`}
       </div>`;
-      if (words.length >= 10) { App.reward({ spoken: Math.min(10, Math.round(words.length / 10)), quizzes: 1, xp: 15 }, $('#recBtn')); Sfx.win(); }
+      if (words.length >= 10) { App.reward({ spoken: Math.min(10, Math.round(words.length / 10)), quizzes: 1, xp: Game.xpFor('talk', { right: Math.min(10, Math.round(words.length / 10)) }) }, $('#recBtn')); Sfx.win(); }
       if (window.AI && text) AI.attach($('#result'), () => ({ kind: 'speaking', task: askText(), text: `Q (${part.toUpperCase()}): ${askText()}\nA (${Math.round(secs)}s): ${text}` }));
       $('#result').scrollIntoView({ behavior: 'smooth', block: 'start' });
     }

@@ -1,0 +1,53 @@
+{
+ "ui": {
+  "ti": "Pelafalan bahasa Portugis",
+  "pk": "Pilih bunyi untuk dilatih",
+  "ex": "Dengarkan contoh",
+  "pp": "Pasangan minimal",
+  "dc": "Dikte",
+  "sy": "Ucapkan",
+  "qp": "Kata mana yang kamu dengar?",
+  "qd": "Ketik yang kamu dengar",
+  "qs": "Ketuk mikrofon dan ucapkan kata ini",
+  "mic": "Ketuk untuk bicara",
+  "hd": "Aku mendengar: “{h}”",
+  "rt": "Belum jelas. Coba lagi.",
+  "sk": "Lewati",
+  "nm": "Tidak ada mikrofon di sini. Latihan dengan pasangan kata atau dikte.",
+  "tp": "Tips"
+ },
+ "tp": {
+  "vowels-nasal": {
+   "t": "Vokal sengau",
+   "x": "Bahasa Portugis Brasil memiliki vokal sengau: udara juga keluar lewat hidung. Vokal dengan tilde (ã, õ) atau sebelum m atau n di akhir suku kata dibaca sengau: “lã”, “mãe”, “bom”, “bem”, “sim”, “um”. Jangan menambahkan bunyi n atau m yang jelas di belakangnya. Perbedaannya penting: “lá” (di sana) dan “lã” (wol) adalah kata yang berbeda."
+  },
+  "open-closed": {
+   "t": "E dan O terbuka dan tertutup",
+   "x": "Bahasa Portugis memiliki dua bunyi e dan dua bunyi o. Tanda akut menandai bunyi terbuka (é, ó), dan sirkumfleks menandai bunyi tertutup (ê, ô): “pó” (debu) dan “pô”, “avó” (nenek) dan “avô” (kakek). Terbuka: mulut terbuka lebar. Tertutup: mulut lebih sempit dan lebih tegang. Tanda aksen menunjukkan bunyi mana yang dipakai."
+  },
+  "lh-nh": {
+   "t": "lh dan nh",
+   "x": "lh seperti “ly” dalam kata “Australia” yang diucapkan satu bunyi, mirip “li” cepat: “filho”, “olho”, “alho”. nh seperti “ny” dalam “nyanyi”: “banho”, “ninho”, “minha”. Masing-masing adalah satu bunyi, bukan dua huruf yang dibaca terpisah, sehingga “pena” (bulu) dan “penha” (batu karang) adalah kata yang berbeda."
+  },
+  "r-rr": {
+   "t": "r dan rr",
+   "x": "Satu r di antara vokal adalah sentuhan cepat ujung lidah, seperti r dalam “kara” yang diucapkan sekali saja: “caro”, “coro”. Di awal kata atau jika ditulis rr, bunyinya lebih kuat dari belakang mulut, seperti “h” lembut dalam “hari”: “rato”, “carro”, “terra”. “caro” (mahal) dan “carro” (mobil) adalah kata yang berbeda."
+  },
+  "ti-di": {
+   "t": "t dan d sebelum i",
+   "x": "Di sebagian besar Brasil, t sebelum bunyi i diucapkan seperti “c” dalam “cinta”, dan d sebelum bunyi i seperti “j” dalam “jika”: “tipo”, “tia”, “dia”, “cidade”, “tarde”. Sebelum vokal lain, keduanya tetap t dan d yang jelas: “tudo”, “dado”. Huruf e tak bertekanan di akhir kata juga dihitung sebagai bunyi i: “tarde”, “cidade”."
+  },
+  "final-l": {
+   "t": "l di akhir suku kata",
+   "x": "Dalam bahasa Portugis Brasil, l di akhir suku kata terdengar seperti “u” pendek (seperti “w”), bukan l dengan lidah menempel di langit-langit: “Brasil”, “sol”, “final”, “papel”, “azul”. Bayangkan “Brasiu”. Jangan sentuhkan lidah ke langit-langit mulut: “mau” (buruk) dan “mal” (dengan buruk) terdengar hampir sama."
+  },
+  "stress": {
+   "t": "Tekanan dan tanda aksen",
+   "x": "Kata yang berakhir dengan a, e, o, as, es, os, am, em, atau ens ditekankan pada suku kata kedua dari belakang; kebanyakan kata lain pada suku kata terakhir. Tanda aksen melanggar aturan itu dan menunjukkan vokal yang ditekankan: “público” (umum) dan “publico” (saya menerbitkan), “sabia” (dulu tahu) dan “sábia” (bijak), “para” (untuk) dan “pará” (negara bagian Pará). Tekanan dapat mengubah makna."
+  },
+  "s-z-sound": {
+   "t": "s, ss, ç, z, x",
+   "x": "s di antara vokal terdengar seperti z: “casa”, “asa”. ss ganda dan ç terdengar seperti s: “assa”, “caça”. Jadi “casa” (rumah) dan “caça” (perburuan) berbeda. Di awal kata, s dibaca /s/, dan x dapat terdengar seperti z dalam “exame”. Ejaan menunjukkan bunyi mana yang dipakai."
+  }
+ }
+}

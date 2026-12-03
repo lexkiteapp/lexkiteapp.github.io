@@ -1,0 +1,752 @@
+{
+ "recycling": {
+  "mis": [
+   {
+    "w": "We should do more recyclings.",
+    "r": "We should do more recycling.",
+    "why": "Recycling là danh từ không đếm được nên không có dạng số nhiều."
+   },
+   {
+    "w": "I put the bottles in the recycle bin.",
+    "r": "I put the bottles in the recycling bin.",
+    "why": "Cụm chuẩn dùng danh từ recycling, không dùng động từ recycle."
+   }
+  ],
+  "u": "Recycling là danh từ không đếm được, chỉ cả quá trình thu gom, phân loại và tái chế rác. Trong gia đình ở Anh, từ này còn chỉ chính đồ cần tái chế: bạn mang recycling ra ngoài vào ngày thu gom. Dùng recycle cho hành động (we recycle glass) và recycling cho tên hoạt động hoặc hệ thống. Reuse thì khác: chiếc lọ được dùng lại giữ nguyên hình dạng, còn thủy tinh tái chế thì bị nấu chảy."
+ },
+ "robot": {
+  "mis": [
+   {
+    "w": "The factory uses robot to pack boxes.",
+    "r": "The factory uses robots to pack boxes.",
+    "why": "Robot là danh từ đếm được, nên dạng số ít cần mạo từ, nếu không phải dùng số nhiều."
+   },
+   {
+    "w": "A robot did the work automatical.",
+    "r": "A robot did the work automatically.",
+    "why": "Để mô tả cách công việc được làm, cần trạng từ automatically chứ không phải tính từ."
+   }
+  ],
+  "u": "Robot là bất kỳ cỗ máy nào tự thực hiện công việc, từ cánh tay trong nhà máy đến máy hút bụi; nó không cần trông giống người. Android hẹp hơn, chỉ robot được chế tạo giống con người. Trong văn nói, bot thường chỉ phần mềm chứ không phải máy móc. Gọi một người là robot hàm ý họ hành động máy móc, thiếu cảm xúc hay suy nghĩ."
+ },
+ "alliance": {
+  "mis": [
+   {
+    "w": "The two firms made an alliance to each other.",
+    "r": "The two firms formed an alliance with each other.",
+    "why": "Động từ thường dùng là form, và giới từ là with chứ không phải to."
+   },
+   {
+    "w": "Our countries are in an alience.",
+    "r": "Our countries are in an alliance.",
+    "why": "Từ này viết là alliance, có hai chữ l và đuôi -ance."
+   }
+  ],
+  "u": "Alliance gợi một thỏa thuận hợp tác chính thức hoặc lâu dài, thường giữa các nước, đảng phái hay công ty. Ta form, build hoặc enter into an alliance with ai đó, và liên minh có thể tan rã. Coalition thường là liên kết tạm thời vì một mục tiêu, nhất là chính phủ liên hiệp; partnership mang tính kinh doanh và bình đẳng hơn. In alliance with là cụm cố định nghĩa là cùng hợp tác."
+ },
+ "bouquet": {
+  "mis": [
+   {
+    "w": "He gave her a bouquet of rose.",
+    "r": "He gave her a bouquet of roses.",
+    "why": "Sau bouquet of phải dùng danh từ số nhiều vì có nhiều bông hoa."
+   },
+   {
+    "w": "She bought a bucket of flowers for the bride.",
+    "r": "She bought a bouquet of flowers for the bride.",
+    "why": "Người học hay nhầm bouquet với bucket (cái xô) vì phát âm gần giống."
+   }
+  ],
+  "u": "Bouquet là từ mượn tiếng Pháp nên chữ t cuối không đọc và trọng âm thường rơi vào âm tiết thứ hai. Từ này chỉ bó hoa được cắm chăm chút, thường dùng cho đám cưới, sinh nhật hay lời xin lỗi. Bunch đời thường hơn, chỉ bất kỳ nhóm hoa nào được bó lại. Trong ngành rượu vang, bouquet còn chỉ hương thơm dễ chịu, nhưng đó là nghĩa khác."
+ },
+ "colitis": {
+  "mis": [
+   {
+    "w": "She has a colitis.",
+    "r": "She has colitis.",
+    "why": "Tên bệnh như colitis thường không đếm được và không đi với mạo từ."
+   },
+   {
+    "w": "He was diagnosed of colitis.",
+    "r": "He was diagnosed with colitis.",
+    "why": "Động từ diagnose đi với giới từ with trước tên bệnh."
+   }
+  ],
+  "u": "Colitis là thuật ngữ y khoa; đuôi -itis luôn báo hiệu tình trạng viêm, như arthritis hay tonsillitis. Từ này không đếm được, nên nói he has colitis chứ không nói a colitis. Bác sĩ thường thêm loại bệnh, như ulcerative hay infectious colitis, vì nguyên nhân khác nhau. Trong trò chuyện thường ngày người ta có thể chỉ nói a bowel problem, nên colitis nghe mang tính lâm sàng và chính xác."
+ },
+ "countdown": {
+  "mis": [
+   {
+    "w": "The countdown for Christmas has started.",
+    "r": "The countdown to Christmas has started.",
+    "why": "Ta thường nói the countdown to + sự kiện, dùng giới từ to."
+   },
+   {
+    "w": "They will countdown from ten.",
+    "r": "They will count down from ten.",
+    "why": "Động từ viết thành hai từ count down; countdown chỉ là danh từ."
+   }
+  ],
+  "u": "Countdown nghĩa đen là đếm ngược về số không, như trước khi phóng tên lửa hay đón năm mới. Từ này cũng dùng rộng hơn cho khoảng thời gian trước một sự kiện quan trọng: the countdown to the exams. Danh từ viết liền, còn cụm động từ viết là count down. Run-up và lead-up cũng chỉ khoảng thời gian đó nhưng không có cảm giác thời gian đang đếm ngược."
+ },
+ "dense": {
+  "mis": [
+   {
+    "w": "The fog was very density this morning.",
+    "r": "The fog was very dense this morning.",
+    "why": "Density là danh từ; sau was very phải dùng tính từ dense."
+   },
+   {
+    "w": "This is a dense populated city.",
+    "r": "This is a densely populated city.",
+    "why": "Trước tính từ populated phải dùng trạng từ densely."
+   }
+  ],
+  "u": "Dense mô tả những thứ dày đặc, sát nhau như cây cối, nhà cửa, đám đông hay sương mù, khiến khó nhìn hoặc khó đi qua. Từ này cũng mô tả văn bản khó đọc vì chứa nhiều thông tin trong ít chữ. Thick phổ biến hơn với sương mù và tóc; crowded dùng cho nơi đông người. Trong văn nói, gọi ai đó là dense nghĩa là họ chậm hiểu."
+ },
+ "drain": {
+  "mis": [
+   {
+    "w": "The water won't go down the sink's drainage.",
+    "r": "The water won't go down the sink's drain.",
+    "why": "Drain là ống hoặc lỗ thoát; drainage là hệ thống hoặc quá trình thoát nước nói chung."
+   },
+   {
+    "w": "All that money went down to the drain.",
+    "r": "All that money went down the drain.",
+    "why": "Thành ngữ là go down the drain, không có to."
+   }
+  ],
+  "u": "Drain là ống, lỗ hoặc rãnh dẫn nước thải đi, như ở bồn rửa, vòi sen hay ngoài đường. Sewer là hệ thống cống ngầm lớn hơn mà các drain nối vào. Thành ngữ down the drain nghĩa là phí hoài, nói về tiền hoặc công sức. A drain on something là thứ hút dần nguồn lực: a drain on the budget. Động từ drain nghĩa là làm chất lỏng chảy ra hết."
+ },
+ "elite": {
+  "mis": [
+   {
+    "w": "Only elites people can afford this school.",
+    "r": "Only elite people can afford this school.",
+    "why": "Khi đứng trước danh từ, elite hoạt động như tính từ và không thêm -s."
+   },
+   {
+    "w": "He is an elite of the country.",
+    "r": "He is a member of the country's elite.",
+    "why": "Elite chỉ cả nhóm chứ không phải một người, nên một người là a member of the elite."
+   }
+  ],
+  "u": "The elite là danh từ tập hợp chỉ số ít người đứng đầu một xã hội hay lĩnh vực, và thường mang ý phê phán khi nói về quyền lực hay tiền bạc. Trong tiếng Anh Anh, nó có thể đi với động từ số ít hoặc số nhiều. Khi đứng trước danh từ, như elite athletes hay an elite school, nó lại khen kỹ năng và chất lượng. Tránh gọi một cá nhân là an elite."
+ },
+ "essence": {
+  "mis": [
+   {
+    "w": "The essence about the problem is money.",
+    "r": "The essence of the problem is money.",
+    "why": "Essence đi với giới từ of chứ không phải about."
+   },
+   {
+    "w": "In the essence, the plan is simple.",
+    "r": "In essence, the plan is simple.",
+    "why": "Cụm cố định in essence không có mạo từ."
+   }
+  ],
+  "u": "Essence chỉ phẩm chất cơ bản nhất làm nên bản chất của một thứ, nên nghe trừu tượng và trang trọng hơn core hay heart. In essence là cách tóm tắt tiện lợi: in essence, they want more time. Time is of the essence nghĩa là tốc độ là yếu tố sống còn. Trong nấu ăn, essence là tinh chất tạo hương đậm đặc như vanilla essence, một nghĩa cụ thể khác hẳn."
+ },
+ "flux": {
+  "mis": [
+   {
+    "w": "The market is in a flux.",
+    "r": "The market is in flux.",
+    "why": "Với nghĩa này flux không đếm được, nên cụm là in flux, không có a."
+   },
+   {
+    "w": "Prices are fluxing every day.",
+    "r": "Prices are fluctuating every day.",
+    "why": "Flux thường chỉ là danh từ; động từ diễn tả lên xuống là fluctuate."
+   }
+  ],
+  "u": "Flux là từ trang trọng chỉ sự thay đổi liên tục, và hầu như luôn xuất hiện trong cụm in flux hoặc in a state of flux. Nó gợi ý mọi thứ còn chưa ổn định và kết quả cuối cùng chưa rõ, chứ không chỉ đơn giản là thay đổi. Change là từ trung tính thường ngày. Trong vật lý, flux có nghĩa chuyên môn liên quan đến dòng chảy qua một bề mặt."
+ },
+ "idol": {
+  "mis": [
+   {
+    "w": "The villagers prayed to the idle.",
+    "r": "The villagers prayed to the idol.",
+    "why": "Idol và idle phát âm giống nhau, nhưng idle nghĩa là lười hoặc không hoạt động."
+   },
+   {
+    "w": "They worshipped to an idol.",
+    "r": "They worshipped an idol.",
+    "why": "Worship là ngoại động từ, đi trực tiếp với tân ngữ, không cần to."
+   }
+  ],
+  "u": "Với nghĩa này, idol là một hình tượng vật chất, thường tạc bằng gỗ hay đá, được người ta thờ như thần. Từ này có thể mang ý chê, nhất là trong kinh sách lên án việc thờ ngẫu tượng. Statue và image mang tính trung lập. Ngày nay chính từ này cũng rất hay dùng cho người nổi tiếng được hâm mộ, như pop idol, nên ngữ cảnh cho biết nghĩa nào được dùng."
+ },
+ "illusion": {
+  "mis": [
+   {
+    "w": "Mirrors make an illusion of space.",
+    "r": "Mirrors create the illusion of space.",
+    "why": "Động từ thường dùng là create hoặc give, và cụm thường là the illusion of."
+   },
+   {
+    "w": "The writer made an illusion to Shakespeare.",
+    "r": "The writer made an allusion to Shakespeare.",
+    "why": "Allusion là sự ám chỉ gián tiếp; illusion là ấn tượng sai lệch."
+   }
+  ],
+  "u": "Illusion là thứ có vẻ thật nhưng không thật, với mắt như optical illusion hoặc với tâm trí như the illusion of safety. Be under the illusion that nghĩa là bạn tin sai điều gì đó. Have no illusions about nghĩa là bạn nhìn tình hình một cách thực tế. Delusion mạnh hơn và thường chỉ niềm tin sai lầm kiên định, đôi khi liên quan đến bệnh tâm thần."
+ },
+ "innocence": {
+  "mis": [
+   {
+    "w": "He tried to prove his innocent.",
+    "r": "He tried to prove his innocence.",
+    "why": "Sau his cần danh từ innocence, không phải tính từ innocent."
+   },
+   {
+    "w": "She insisted her innocence.",
+    "r": "She insisted on her innocence.",
+    "why": "Insist cần on trước danh từ; cũng có thể nói protest hoặc maintain her innocence."
+   }
+  ],
+  "u": "Innocence theo nghĩa pháp lý là không phạm tội, và hay đi với prove, maintain và protest. Một nghi phạm protests their innocence, tức là khẳng định mạnh mẽ mình vô tội. The presumption of innocence là nguyên tắc suy đoán vô tội cho đến khi được chứng minh có tội. Trong ngữ cảnh khác, innocence chỉ sự ngây thơ, chưa trải đời, như childlike innocence."
+ },
+ "matrix": {
+  "mis": [
+   {
+    "w": "We multiplied the two matrixs.",
+    "r": "We multiplied the two matrices.",
+    "why": "Số nhiều thông dụng là matrices, dù đôi khi gặp matrixes."
+   },
+   {
+    "w": "Write the numbers in matrix.",
+    "r": "Write the numbers in a matrix.",
+    "why": "Matrix là danh từ đếm được, nên khi dùng số ít cần mạo từ."
+   }
+  ],
+  "u": "Trong toán học, matrix là bảng số xếp theo hình chữ nhật có thể cộng hoặc nhân theo quy tắc riêng. Trong kinh doanh, matrix là bảng lưới để so sánh các lựa chọn, như decision matrix. Rộng hơn, từ này chỉ môi trường trong đó một thứ phát triển, một cách dùng trang trọng và trừu tượng. Grid và table đơn giản hơn; matrix gợi một hệ thống có cấu trúc, mang tính kỹ thuật."
+ },
+ "membrane": {
+  "mis": [
+   {
+    "w": "Water passes the membrane.",
+    "r": "Water passes through the membrane.",
+    "why": "Sự di chuyển qua màng thường dùng through hoặc across."
+   },
+   {
+    "w": "The cell is covered by a thin membran.",
+    "r": "The cell is covered by a thin membrane.",
+    "why": "Từ này kết thúc bằng -brane, có chữ e ở cuối."
+   }
+  ],
+  "u": "Membrane chủ yếu dùng trong sinh học và ngữ cảnh kỹ thuật để chỉ một lớp mỏng, mềm dẻo bao bọc, lót hoặc ngăn cách một thứ. Mucous membranes lót trong mũi và miệng, và mỗi tế bào có một màng kiểm soát những gì đi qua. Thợ xây cũng nói đến waterproof membranes. Film và layer là từ chung; membrane hàm ý lớp mỏng có thể cho một số chất đi qua."
+ },
+ "metadata": {
+  "mis": [
+   {
+    "w": "Each photo has many metadatas.",
+    "r": "Each photo has a lot of metadata.",
+    "why": "Metadata thường được coi là không đếm được và không thêm -s."
+   },
+   {
+    "w": "The metadata of the file are wrong.",
+    "r": "The metadata for the file is wrong.",
+    "why": "Trong cách dùng thường ngày metadata thường đi với động từ số ít giống data, và hay dùng for."
+   }
+  ],
+  "u": "Metadata là thông tin về thông tin khác, như ngày, dung lượng, tác giả hay vị trí được lưu cùng ảnh hoặc tài liệu. Giống data, từ này thường đi với động từ số ít trong văn viết thường ngày và kỹ thuật, dù một số văn bản trang trọng coi nó là số nhiều. Công cụ tìm kiếm và thư viện dựa vào metadata để sắp xếp nội dung. Tags là một dạng metadata đơn giản."
+ },
+ "minus": {
+  "mis": [
+   {
+    "w": "Ten minus four are six.",
+    "r": "Ten minus four is six.",
+    "why": "Trong phép tính, kết quả đi với động từ số ít, nên dùng is hoặc equals."
+   },
+   {
+    "w": "The temperature was minus five degree.",
+    "r": "The temperature was minus five degrees.",
+    "why": "Sau một số khác một, degree phải ở dạng số nhiều."
+   }
+  ],
+  "u": "Minus là từ chỉ dấu trừ và việc lấy một số trừ đi số khác: ten minus four is six. Nó cũng đánh dấu nhiệt độ dưới không độ, như minus ten. Là danh từ, nó còn có nghĩa là điểm bất lợi, hay dùng trong cặp pluses and minuses. Trong điểm số ở trường, B minus nghĩa là thấp hơn B một chút."
+ },
+ "missive": {
+  "mis": [
+   {
+    "w": "She wrote me a missive message.",
+    "r": "She wrote me a missive.",
+    "why": "Missive là danh từ vốn đã có nghĩa là thư tín, nên thêm message là lặp ý."
+   },
+   {
+    "w": "He sent a missive for the king.",
+    "r": "He sent a missive to the king.",
+    "why": "Ta gửi missive to người nhận."
+   }
+  ],
+  "u": "Missive là từ trang trọng, khá cổ, chỉ thư hoặc tin nhắn viết tay. Ngày nay nó thường được dùng hài hước hoặc mỉa mai, nhất là với thư hay email dài dòng, ra vẻ quan trọng: another angry missive from the head office. Trong văn viết trung tính, letter hoặc message là lựa chọn tự nhiên. Missive hợp với truyện lịch sử, nơi nó thêm cảm giác trang trọng, chính thức."
+ },
+ "nest": {
+  "mis": [
+   {
+    "w": "The birds built a nest on the tree.",
+    "r": "The birds built a nest in the tree.",
+    "why": "Tổ nằm giữa các cành cây nên thường nói in the tree."
+   },
+   {
+    "w": "The bird is making its nest from branch.",
+    "r": "The bird is making its nest from twigs.",
+    "why": "Branch là danh từ đếm được và quá to; chim dùng twigs (cành nhỏ), ở số nhiều."
+   }
+  ],
+  "u": "Nest là cấu trúc chim làm để đẻ trứng và nuôi con, nhưng côn trùng và một số loài khác cũng làm tổ. Roost là nơi chim nghỉ hoặc ngủ, không nhất thiết là nơi sinh sản. Nghĩa bóng, leave the nest là con cái trưởng thành rời nhà, còn empty nest mô tả cha mẹ sau khi điều đó xảy ra. A nest egg là khoản tiền dành dụm cho tương lai."
+ },
+ "pancreatitis": {
+  "mis": [
+   {
+    "w": "He was treated for a pancreatitis.",
+    "r": "He was treated for pancreatitis.",
+    "why": "Tên bệnh có đuôi -itis thường không đếm được và không đi với mạo từ."
+   },
+   {
+    "w": "Drinking too much can cause pancreas.",
+    "r": "Drinking too much can cause pancreatitis.",
+    "why": "Pancreas là cơ quan tụy; pancreatitis là bệnh khi tụy bị viêm."
+   }
+  ],
+  "u": "Pancreatitis là thuật ngữ y khoa chỉ tình trạng viêm tụy, cơ quan giúp tiêu hóa thức ăn và điều hòa đường huyết. Bác sĩ phân biệt acute pancreatitis, khởi phát đột ngột, với chronic pancreatitis, kéo dài nhiều năm. Từ này không đếm được, nên nói she has pancreatitis. Tuy vậy, có thể nói an attack of pancreatitis hoặc an episode of pancreatitis để đếm từng đợt bệnh."
+ },
+ "prestige": {
+  "mis": [
+   {
+    "w": "Working there gives you many prestiges.",
+    "r": "Working there gives you a lot of prestige.",
+    "why": "Prestige là danh từ không đếm được nên không có số nhiều."
+   },
+   {
+    "w": "It is a very prestige university.",
+    "r": "It is a very prestigious university.",
+    "why": "Trước danh từ và sau very, cần tính từ prestigious."
+   }
+  ],
+  "u": "Prestige là sự kính trọng và ngưỡng mộ mà con người hay tổ chức có được nhờ thành công, chất lượng hoặc vị trí cao. Từ này không đếm được và hay đi với gain, lose, enjoy hoặc carry. Reputation có thể tốt hoặc xấu, còn prestige luôn tích cực và gợi địa vị xã hội cao. Khi đứng trước danh từ, như prestige car hay prestige project, nó nghĩa là đắt tiền và nhằm gây ấn tượng."
+ },
+ "progression": {
+  "mis": [
+   {
+    "w": "We made a good progression this week.",
+    "r": "We made good progress this week.",
+    "why": "Để nói tiến bộ trong công việc, dùng danh từ không đếm được progress; progression chỉ chuỗi phát triển dần dần."
+   },
+   {
+    "w": "The progression from the disease was slow.",
+    "r": "The progression of the disease was slow.",
+    "why": "Progression đi với of khi nói thứ đang phát triển."
+   }
+  ],
+  "u": "Progression nhấn mạnh sự chuyển dần từng bước từ giai đoạn này sang giai đoạn khác, nên hợp với bệnh tật, sự nghiệp, âm nhạc và trình tự học tập. Progress là từ không đếm được thường ngày chỉ sự tiến bộ, và ta make progress chứ không make a progression. A natural hoặc logical progression nghĩa là bước tiếp theo hợp lý sau bước trước. Trong âm nhạc, chord progression là chuỗi hợp âm."
+ },
+ "quiz": {
+  "mis": [
+   {
+    "w": "We had two quizs this week.",
+    "r": "We had two quizzes this week.",
+    "why": "Số nhiều gấp đôi chữ z và thêm -es: quizzes."
+   },
+   {
+    "w": "The teacher made a quiz to us.",
+    "r": "The teacher gave us a quiz.",
+    "why": "Giáo viên give a quiz cho học sinh, còn học sinh take hoặc do bài đó."
+   }
+  ],
+  "u": "Quiz là một loạt câu hỏi ngắn, không trang trọng, có thể là bài kiểm tra nhỏ trên lớp hoặc trò chơi giải trí, như pub quiz hay quiz show. Nó nhẹ nhàng hơn exam, vốn trang trọng và quan trọng. Ở trường học Mỹ, pop quiz là bài kiểm tra bất ngờ không báo trước. Lưu ý chính tả của dạng số nhiều và động từ: quizzes, quizzed."
+ },
+ "radius": {
+  "mis": [
+   {
+    "w": "Shops in a radius from two miles.",
+    "r": "Shops within a radius of two miles.",
+    "why": "Cấu trúc cố định là within a radius of + khoảng cách."
+   },
+   {
+    "w": "Measure the radiuses of both circles.",
+    "r": "Measure the radii of both circles.",
+    "why": "Số nhiều chuẩn là radii, nhất là trong toán học; radiuses mang tính thân mật."
+   }
+  ],
+  "u": "Trong hình học, radius là khoảng cách từ tâm đến mép đường tròn, bằng một nửa đường kính. Trong đời sống, nó chỉ vùng quanh một điểm, như within a ten-mile radius of the city. Range và reach chung chung hơn, còn radius gợi giới hạn hình tròn rõ ràng. Số nhiều radii là chuẩn trong văn bản kỹ thuật."
+ },
+ "terrain": {
+  "mis": [
+   {
+    "w": "We walked on many rough terrains.",
+    "r": "We walked over a lot of rough terrain.",
+    "why": "Terrain thường không đếm được khi mô tả mặt đất nói chung."
+   },
+   {
+    "w": "The terrian was very steep.",
+    "r": "The terrain was very steep.",
+    "why": "Chính tả đúng là terrain, kết thúc bằng -ain."
+   }
+  ],
+  "u": "Terrain chỉ một vùng đất xét theo đặc điểm tự nhiên, như đồi, đá hay rừng, và mức độ dễ đi qua. Từ này phổ biến trong du lịch, quân sự và thể thao, đi với tính từ như rough, rugged hay flat. Landscape chú trọng vẻ ngoài của vùng đất; terrain chú trọng bề mặt của nó. Nghĩa bóng, unfamiliar terrain là một tình huống mới mẻ, chưa chắc chắn."
+ },
+ "transliteration": {
+  "mis": [
+   {
+    "w": "Give me the transliteration of this sentence into English meaning.",
+    "r": "Give me the translation of this sentence into English.",
+    "why": "Transliteration chỉ đổi bảng chữ cái; translation chuyển nghĩa sang ngôn ngữ khác."
+   },
+   {
+    "w": "This is the transliteration from the name in Latin letters.",
+    "r": "This is the transliteration of the name in Latin letters.",
+    "why": "Dùng of để nối transliteration với từ được chuyển tự."
+   }
+  ],
+  "u": "Transliteration nghĩa là viết một từ bằng bảng chữ cái khác, theo từng chữ hoặc từng âm, mà không dịch nghĩa. Ví dụ, Москва thành Moskva bằng chữ Latinh. Romanization là chuyển tự riêng sang bảng chữ Latinh. Người học hay nhầm với translation, tức là chuyển nghĩa sang ngôn ngữ khác. Các hệ thống chuyển tự khác nhau có thể cho ra cách viết khác nhau của cùng một cái tên."
+ },
+ "trauma": {
+  "mis": [
+   {
+    "w": "She is still trauma from the accident.",
+    "r": "She is still traumatized by the accident.",
+    "why": "Trauma là danh từ; để mô tả trạng thái của người, dùng tính từ traumatized."
+   },
+   {
+    "w": "He suffered many traumas in his head.",
+    "r": "He suffered a serious head trauma.",
+    "why": "Với chấn thương thể chất, bác sĩ nói head trauma hoặc trauma to the head, không dùng in."
+   }
+  ],
+  "u": "Trauma bao gồm cả chấn thương thể chất nghiêm trọng, chủ yếu do bác sĩ dùng, và cú sốc tinh thần sâu sắc có thể kéo dài nhiều năm. Trong văn nói, nó hay được dùng lỏng lẻo cho bất kỳ trải nghiệm khó chịu nào, nhưng trong văn viết cẩn thận thì nó gợi tổn hại thật sự. Từ này có thể đếm được hoặc không. Shock thường ngắn và tức thời, còn trauma hàm ý ảnh hưởng lâu dài. Các dạng liên quan là traumatic và traumatized."
+ },
+ "trivial": {
+  "mis": [
+   {
+    "w": "Don't worry about such trivial.",
+    "r": "Don't worry about such trivial things.",
+    "why": "Trivial là tính từ nên ở đây cần danh từ đi sau."
+   },
+   {
+    "w": "It was a trivia problem.",
+    "r": "It was a trivial problem.",
+    "why": "Trivia là danh từ chỉ những thông tin vụn vặt; tính từ là trivial."
+   }
+  ],
+  "u": "Trivial mô tả điều quá nhỏ hoặc không quan trọng đến mức không đáng để tâm, và có thể nghe coi thường. Not trivial hoặc far from trivial là cách nói giảm hay gặp cho điều thực ra khó hoặc nghiêm trọng. Minor trung tính hơn, còn petty thêm sắc thái nhỏ nhen. Đừng nhầm với trivia, danh từ chỉ những thông tin vụn vặt dùng trong các câu đố."
+ },
+ "vague": {
+  "mis": [
+   {
+    "w": "He answered very vague.",
+    "r": "He answered very vaguely.",
+    "why": "Để mô tả cách ai đó trả lời, dùng trạng từ vaguely."
+   },
+   {
+    "w": "I don't have the vaguest.",
+    "r": "I don't have the vaguest idea.",
+    "why": "Thành ngữ cần danh từ: not have the vaguest idea."
+   }
+  ],
+  "u": "Vague mô tả điều không rõ ràng vì thiếu chi tiết, dù là lời nói, kế hoạch, ký ức hay hình dáng nhìn từ xa. A vague answer là câu trả lời né tránh chi tiết, đôi khi cố ý. Một người cũng có thể vague, nghĩa là họ diễn đạt không rõ ràng. Not have the vaguest idea là cách nhấn mạnh rằng bạn hoàn toàn không biết. Ambiguous thì khác: nó có hai nghĩa có thể hiểu."
+ },
+ "admiral": {
+  "mis": [
+   {
+    "w": "He was an admiral of the army.",
+    "r": "He was an admiral in the navy.",
+    "why": "Đô đốc thuộc hải quân; sĩ quan lục quân có cấp bậc như general."
+   },
+   {
+    "w": "The ship was commanded by admiral Nelson.",
+    "r": "The ship was commanded by Admiral Nelson.",
+    "why": "Khi làm danh xưng trước tên riêng, Admiral phải viết hoa."
+   }
+  ],
+  "u": "Admiral là một trong những sĩ quan cấp cao nhất của hải quân, thường chỉ huy cả hạm đội chứ không phải một con tàu, vốn do captain chỉ huy. Có nhiều bậc, như rear admiral, vice admiral và full admiral. Đứng trước tên riêng, nó là danh xưng và viết hoa: Admiral Yi Sun-sin. Cấp tương đương bên lục quân là general."
+ },
+ "adverb": {
+  "mis": [
+   {
+    "w": "She speaks English very good.",
+    "r": "She speaks English very well.",
+    "why": "Để bổ nghĩa cho động từ speaks cần trạng từ well, không phải tính từ good."
+   },
+   {
+    "w": "I go always to school by bus.",
+    "r": "I always go to school by bus.",
+    "why": "Trạng từ chỉ tần suất thường đứng trước động từ chính."
+   }
+  ],
+  "u": "Adverb là từ bổ sung thông tin cho động từ, tính từ, trạng từ khác hoặc cả câu, cho biết như thế nào, khi nào, ở đâu hay bao lâu một lần. Nhiều trạng từ có đuôi -ly như quickly, nhưng những từ thông dụng như well, fast, often và soon thì không. Một số từ đuôi -ly như friendly thực ra là tính từ. Vị trí rất quan trọng: trạng từ tần suất thường đứng trước động từ chính."
+ },
+ "allusion": {
+  "mis": [
+   {
+    "w": "The poem makes an allusion of the Bible.",
+    "r": "The poem makes an allusion to the Bible.",
+    "why": "Allusion đi với giới từ to, không phải of."
+   },
+   {
+    "w": "Magicians use allusions to trick us.",
+    "r": "Magicians use illusions to trick us.",
+    "why": "Illusion là ấn tượng sai lệch; allusion là sự ám chỉ gián tiếp."
+   }
+  ],
+  "u": "Allusion là sự nhắc đến gián tiếp một điều mà người nói nghĩ người nghe sẽ nhận ra, như một cuốn sách, sự kiện hay nhân vật nổi tiếng, mà không giải thích. Nhà văn dùng literary hoặc biblical allusions để tăng chiều sâu. Reference chung hơn và có thể trực tiếp, còn hint gợi điều được giấu một phần. Động từ là allude to. Đừng nhầm allusion với illusion."
+ },
+ "anterior": {
+  "mis": [
+   {
+    "w": "The anterior of the leg was injured.",
+    "r": "The front of the leg was injured.",
+    "why": "Anterior là tính từ, hiếm khi dùng làm danh từ; hãy nói the front hoặc the anterior part."
+   },
+   {
+    "w": "The muscle is anterior than the bone.",
+    "r": "The muscle is anterior to the bone.",
+    "why": "Anterior đã biểu thị vị trí nên đi với to, không dùng than."
+   }
+  ],
+  "u": "Anterior là tính từ chuyên môn dùng chủ yếu trong giải phẫu, y học và sinh học để chỉ phần nằm phía trước hoặc gần đầu hơn. Từ trái nghĩa là posterior. Khi so sánh vị trí, nó đi với to: the heart is anterior to the spine. Trong tiếng Anh thường ngày người ta chỉ nói front. Ví dụ quen thuộc là anterior cruciate ligament, dây chằng hay bị chấn thương khi chơi thể thao."
+ },
+ "aspiration": {
+  "mis": [
+   {
+    "w": "She has an aspiration of becoming a doctor.",
+    "r": "She has aspirations to become a doctor.",
+    "why": "Aspiration thường đi với to + động từ hoặc for + danh từ, và hay ở số nhiều."
+   },
+   {
+    "w": "He aspirations to be famous.",
+    "r": "He aspires to be famous.",
+    "why": "Aspiration là danh từ; động từ là aspire."
+   }
+  ],
+  "u": "Aspiration là từ trang trọng chỉ niềm hy vọng mạnh mẽ đạt được điều quan trọng, thường ở số nhiều cho mục tiêu dài hạn: career hoặc political aspirations. Nó nghe nghiêm túc và tích cực hơn wish, và ít tham vọng hơn ambition, vốn có thể gợi khát khao thành công hay quyền lực. Dream mang tính cá nhân và thân mật hơn. Aspirational mô tả sản phẩm hay lối sống mà người ta muốn vươn tới."
+ },
+ "audible": {
+  "mis": [
+   {
+    "w": "His voice was not audible for us.",
+    "r": "His voice was not audible to us.",
+    "why": "Audible đi với to trước người nghe."
+   },
+   {
+    "w": "The music was audibly from the street.",
+    "r": "The music was audible from the street.",
+    "why": "Sau was cần tính từ audible, không phải trạng từ."
+   }
+  ],
+  "u": "Audible nghĩa là đủ to để nghe được, và hay đi với barely, just, clearly hoặc quite để làm nhẹ hoặc nhấn mạnh. Nó mô tả âm thanh và giọng nói, không mô tả hành động nghe. An audible gasp hoặc sigh là tiếng mà người khác nhận ra, thường thể hiện ngạc nhiên hay khó chịu. Từ trái nghĩa là inaudible. Từ này trang trọng hơn can be heard."
+ },
+ "conscience": {
+  "mis": [
+   {
+    "w": "I have a guilty conscious about it.",
+    "r": "I have a guilty conscience about it.",
+    "why": "Conscious là tính từ nghĩa là tỉnh táo hoặc nhận thức; danh từ chỉ lương tâm là conscience."
+   },
+   {
+    "w": "I can't in good conscience to accept it.",
+    "r": "I can't in good conscience accept it.",
+    "why": "Sau can't, động từ ở dạng nguyên mẫu không có to."
+   }
+  ],
+  "u": "Conscience là cảm giác bên trong cho bạn biết điều đúng sai và khiến bạn áy náy sau khi làm sai. A guilty conscience làm bạn day dứt; a clear conscience nghĩa là bạn không có gì phải hối tiếc. Nếu điều gì đó on your conscience, nó cứ khiến bạn lo nghĩ. Morals là các nguyên tắc của bạn, còn conscience là cảm giác phán xét chính hành động của bạn. Từ này hay bị nhầm với conscious."
+ },
+ "expulsion": {
+  "mis": [
+   {
+    "w": "He was expulsion from school.",
+    "r": "He was expelled from school.",
+    "why": "Expulsion là danh từ; câu bị động cần động từ expelled."
+   },
+   {
+    "w": "The expulsion of school shocked his parents.",
+    "r": "His expulsion from school shocked his parents.",
+    "why": "Dùng from cho nơi người đó bị buộc rời đi; of dùng để chỉ người bị đuổi."
+   }
+  ],
+  "u": "Expulsion là hành động chính thức buộc ai đó rời khỏi trường học, tổ chức hay đất nước, hoặc đẩy một thứ ra ngoài, như không khí khỏi phổi. Từ này nghe chính thức và dứt khoát; học sinh face expulsion có thể mất chỗ học vĩnh viễn, khác với suspension là đình chỉ tạm thời. Expulsion of chỉ người bị trục xuất, còn expulsion from chỉ nơi bị đuổi khỏi. Động từ là expel."
+ },
+ "humble": {
+  "mis": [
+   {
+    "w": "He is humble about his success, so he talks about it all the time.",
+    "r": "He is humble about his success, so he rarely talks about it.",
+    "why": "Humble nghĩa là không kiêu ngạo, nên vế sau phải thể hiện sự khiêm tốn chứ không khoe khoang."
+   },
+   {
+    "w": "She thanked them humble.",
+    "r": "She thanked them humbly.",
+    "why": "Để mô tả cách cô ấy cảm ơn, dùng trạng từ humbly."
+   }
+  ],
+  "u": "Humble mô tả người không cho mình hơn người khác và không khoe khoang, thường được coi là đức tính tốt. Từ này còn có nghĩa là thấp kém về địa vị hoặc giản dị, như humble beginnings hay a humble home. In my humble opinion thường được dùng đùa khi người nói khá tự tin. Modest gần nghĩa, còn meek gợi sự quá nhút nhát hoặc dễ phục tùng."
+ },
+ "illustrator": {
+  "mis": [
+   {
+    "w": "She works as illustration for a publisher.",
+    "r": "She works as an illustrator for a publisher.",
+    "why": "Illustration là bức tranh minh họa; người vẽ là illustrator, cần có mạo từ."
+   },
+   {
+    "w": "He illustrator the book himself.",
+    "r": "He illustrated the book himself.",
+    "why": "Illustrator là danh từ; động từ quá khứ là illustrated."
+   }
+  ],
+  "u": "Illustrator là người vẽ tranh để đi kèm hoặc giải thích văn bản, như hình vẽ trong sách thiếu nhi, tạp chí, quảng cáo hay sách giáo khoa. Từ này nhấn mạnh rằng hình ảnh phục vụ một câu chuyện hay thông điệp, khác với painter, người có tác phẩm đứng độc lập. Họa sĩ minh họa có thể vẽ tay hoặc vẽ kỹ thuật số, và nhiều người làm tự do. Một cuốn sách thường ghi công cả tác giả lẫn họa sĩ minh họa."
+ },
+ "incurable": {
+  "mis": [
+   {
+    "w": "Doctors said his illness was uncurable.",
+    "r": "Doctors said his illness was incurable.",
+    "why": "Tiền tố phủ định đúng cho curable là in-, không phải un-."
+   },
+   {
+    "w": "She has an incurable.",
+    "r": "She has an incurable disease.",
+    "why": "Incurable là tính từ nên ở đây cần danh từ đi sau."
+   }
+  ],
+  "u": "Incurable mô tả căn bệnh không thể chữa khỏi, dù vẫn có thể điều trị hoặc kiểm soát; terminal mạnh hơn, nghĩa là bệnh sẽ dẫn đến tử vong. Từ này cũng được dùng hài hước cho thói quen hay tính cách sẽ không bao giờ thay đổi, như an incurable romantic hoặc an incurable optimist. Với cách dùng đó, nó mang sắc thái trìu mến hơn là tiêu cực. Từ trái nghĩa là curable."
+ },
+ "inexplicable": {
+  "mis": [
+   {
+    "w": "His decision was unexplicable.",
+    "r": "His decision was inexplicable.",
+    "why": "Tiền tố phủ định của explicable là in-, không phải un-."
+   },
+   {
+    "w": "The accident happened inexplicable.",
+    "r": "The accident happened inexplicably.",
+    "why": "Để bổ nghĩa cho động từ happened cần trạng từ inexplicably."
+   }
+  ],
+  "u": "Inexplicable mô tả điều dường như không thể giải thích, thường vì nó lạ hoặc bất ngờ: an inexplicable delay. Từ này trang trọng hơn strange hay weird và hay xuất hiện trong cụm for some inexplicable reason. Mysterious thêm cảm giác bí ẩn, còn incomprehensible nghĩa là không thể hiểu nổi. Nhiều người nhấn âm tiết thứ hai, số khác nhấn âm tiết thứ ba."
+ },
+ "invisible": {
+  "mis": [
+   {
+    "w": "Bacteria are invisible for the naked eye.",
+    "r": "Bacteria are invisible to the naked eye.",
+    "why": "Invisible đi với to trước người hoặc vật nhìn."
+   },
+   {
+    "w": "The star is unvisible from here.",
+    "r": "The star is invisible from here.",
+    "why": "Tiền tố phủ định của visible là in-, không phải un-."
+   }
+  ],
+  "u": "Invisible nghĩa là không thể nhìn thấy, vì thứ đó quá nhỏ, trong suốt hoặc bị che khuất, hoặc trong truyện là do phép thuật. Hidden gợi ý ai đó đã cố ý che giấu hay đặt nó khuất tầm mắt. Nghĩa bóng, người feel invisible cảm thấy bị người khác phớt lờ hoặc không để ý. Cụm invisible to the naked eye nghĩa là cần kính hiển vi hoặc kính thiên văn mới thấy được."
+ },
+ "otter": {
+  "mis": [
+   {
+    "w": "We saw an otters in the river.",
+    "r": "We saw an otter in the river.",
+    "why": "Sau an cần dạng số ít otter."
+   },
+   {
+    "w": "The otter was swimming at the river.",
+    "r": "The otter was swimming in the river.",
+    "why": "Động vật bơi trong nước nên giới từ là in."
+   }
+  ],
+  "u": "Otter là loài thú sống dưới nước, tinh nghịch, có bộ lông nâu dày, chân có màng và đuôi dài, họ hàng với chồn và lửng. Rái cá sông sống ở nước ngọt, còn rái cá biển nằm ngửa trôi trên mặt biển và dùng đá để đập vỏ sò. Rái cá con được gọi là pup hoặc cub. Rái cá hay xuất hiện trong văn viết về thiên nhiên như biểu tượng của dòng sông sạch."
+ },
+ "pastor": {
+  "mis": [
+   {
+    "w": "The pastor of the mosque led the prayers.",
+    "r": "The imam of the mosque led the prayers.",
+    "why": "Pastor dùng cho nhà thờ Thiên Chúa, chủ yếu là Tin Lành; nhà thờ Hồi giáo do imam dẫn dắt."
+   },
+   {
+    "w": "He works as pastor in a small town.",
+    "r": "He works as a pastor in a small town.",
+    "why": "Sau work as, danh từ nghề nghiệp đếm được cần mạo từ."
+   }
+  ],
+  "u": "Pastor là mục sư Thiên Chúa giáo dẫn dắt một cộng đoàn nhà thờ, nhất là trong các giáo hội Tin Lành và Phúc Âm, và trong tiếng Anh Mỹ đây là danh xưng phổ biến nhất. Vicar và parson điển hình hơn ở Giáo hội Anh, còn priest dùng cho linh mục Công giáo và Chính thống giáo. Trước tên riêng nó là danh xưng và viết hoa: Pastor Kim. Tính từ liên quan pastoral nghĩa là chăm lo đời sống tinh thần của con người."
+ },
+ "perfection": {
+  "mis": [
+   {
+    "w": "The steak was cooked to the perfection.",
+    "r": "The steak was cooked to perfection.",
+    "why": "Cụm cố định to perfection không có mạo từ."
+   },
+   {
+    "w": "She is a perfection in everything she does.",
+    "r": "She is a perfectionist in everything she does.",
+    "why": "Người đòi hỏi kết quả hoàn hảo là perfectionist; perfection là chính trạng thái hoàn hảo."
+   }
+  ],
+  "u": "Perfection là trạng thái hoàn toàn không có khuyết điểm, thường được xem là lý tưởng mà con người hướng tới nhưng hiếm khi đạt được. Từ này không đếm được và xuất hiện trong các cụm cố định như to perfection, nghĩa là cực kỳ tốt, nhất là khi nói về nấu ăn. Excellence nghĩa là chất lượng rất cao nhưng vẫn cho phép sai sót nhỏ. Perfectionist là người đòi hỏi sự hoàn hảo, đôi khi đến mức không lành mạnh."
+ },
+ "phytoplankton": {
+  "mis": [
+   {
+    "w": "A phytoplankton is very small.",
+    "r": "Phytoplankton are very small.",
+    "why": "Phytoplankton là danh từ tập hợp, thường không dùng với a và hay đi với động từ số nhiều."
+   },
+   {
+    "w": "Phytoplankton eat small fish.",
+    "r": "Small fish eat phytoplankton.",
+    "why": "Thực vật phù du tạo năng lượng từ ánh sáng mặt trời và là thức ăn cho động vật khác, không đi săn mồi."
+   }
+  ],
+  "u": "Phytoplankton là những sinh vật giống thực vật cực nhỏ trôi nổi trong đại dương và hồ, tạo năng lượng từ ánh sáng mặt trời giống như cây trên cạn. Chúng là nền tảng của hầu hết chuỗi thức ăn dưới nước và tạo ra phần lớn lượng oxy chúng ta hít thở. Từ này là danh từ tập hợp, thường đi với động từ số nhiều. Ngược lại, zooplankton là những động vật nhỏ trôi nổi ăn chúng."
+ },
+ "pleura": {
+  "mis": [
+   {
+    "w": "The doctor examined the pleura of his stomach.",
+    "r": "The doctor examined the pleura of his lungs.",
+    "why": "Màng phổi bao quanh phổi và lót lồng ngực, không phải dạ dày."
+   },
+   {
+    "w": "Both pleuras were inflamed.",
+    "r": "Both pleurae were inflamed.",
+    "why": "Số nhiều của pleura trong tiếng Anh y khoa là pleurae."
+   }
+  ],
+  "u": "Pleura là lớp màng mỏng kép bao quanh mỗi lá phổi: lá tạng bọc phổi và lá thành lót thành ngực. Một ít dịch giữa hai lớp giúp phổi chuyển động trơn tru khi thở. Từ này hầu như chỉ dùng trong y khoa; tính từ là pleural, như pleural effusion. Tình trạng viêm màng phổi được gọi là pleurisy."
+ },
+ "procrastination": {
+  "mis": [
+   {
+    "w": "I have many procrastinations this week.",
+    "r": "I have been procrastinating a lot this week.",
+    "why": "Procrastination không đếm được; để mô tả hành vi của chính mình, dùng động từ procrastinate tự nhiên hơn."
+   },
+   {
+    "w": "Stop procrastination your homework.",
+    "r": "Stop putting off your homework.",
+    "why": "Procrastination là danh từ, không thể có tân ngữ; hãy dùng put off hoặc delay."
+   }
+  ],
+  "u": "Procrastination là thói quen trì hoãn những việc lẽ ra phải làm ngay, thường bằng cách làm việc khác dễ hơn hoặc vui hơn. Từ này gợi một kiểu lặp lại chứ không phải một lần chậm trễ, và mang sắc thái phê phán nhẹ. Delay trung tính và có thể có lý do chính đáng; procrastination hàm ý né tránh. Động từ procrastinate là nội động từ, nên nói procrastinate on hoặc over a task."
+ },
+ "propaganda": {
+  "mis": [
+   {
+    "w": "The government spread many propagandas.",
+    "r": "The government spread a lot of propaganda.",
+    "why": "Propaganda là danh từ không đếm được nên không có số nhiều."
+   },
+   {
+    "w": "The film was propaganda for the war.",
+    "r": "The film was war propaganda.",
+    "why": "War propaganda là cụm ghép thông dụng; propaganda for thường chỉ lý tưởng được cổ xúy."
+   }
+  ],
+  "u": "Propaganda là thông tin, thường phiến diện hoặc sai lệch, được cố ý lan truyền để khiến người ta ủng hộ một chính phủ, đảng phái hay lý tưởng. Trong tiếng Anh hiện đại, từ này hầu như luôn mang nghĩa tiêu cực, gợi sự thao túng chứ không phải thuyết phục trung thực. Nó không đếm được. Advertising nhằm bán sản phẩm, còn propaganda cổ xúy ý tưởng. Spin là từ nhẹ và thân mật hơn, chỉ việc trình bày tin tức theo hướng có lợi."
+ }
+}

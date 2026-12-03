@@ -1,0 +1,752 @@
+{
+ "prosperous": {
+  "mis": [
+   {
+    "w": "The company became prosperity last year.",
+    "r": "The company became prosperous last year.",
+    "why": "Prosperity is a noun; after became you need the adjective prosperous."
+   },
+   {
+    "w": "We wish you a prosperous and happiness new year.",
+    "r": "We wish you a prosperous and happy new year.",
+    "why": "Adjectives in a list must match, and happiness is a noun, not an adjective."
+   }
+  ],
+  "u": "Prosperous describes people, places or periods that are doing well financially, usually over a long stretch rather than for a moment. It fits families, firms and regions: a prosperous town. It sounds more formal than rich and hints at steady growth, whereas wealthy stresses how much someone owns. The noun is prosperity and the verb is prosper; a prosperous new year is a common greeting."
+ },
+ "proxy": {
+  "mis": [
+   {
+    "w": "He voted with proxy.",
+    "r": "He voted by proxy.",
+    "why": "The fixed phrase uses by, not with."
+   },
+   {
+    "w": "The manager appointed a proxy to vote on behalf of him.",
+    "r": "The manager appointed a proxy to vote on his behalf.",
+    "why": "The idiom is on his behalf, with a possessive, not on behalf of him."
+   }
+  ],
+  "u": "A proxy is someone you authorise to act or vote in your place, and the fixed phrase by proxy means done through that person. Shareholders often send a proxy to a meeting they cannot attend. The word also appears in computing, as in a proxy server, and in politics, as in a proxy war fought by others on behalf of larger powers. It is a countable noun."
+ },
+ "quantify": {
+  "mis": [
+   {
+    "w": "It is hard to quantity the benefits.",
+    "r": "It is hard to quantify the benefits.",
+    "why": "Quantity is a noun; the verb meaning to measure is quantify."
+   },
+   {
+    "w": "We quantified about the risk.",
+    "r": "We quantified the risk.",
+    "why": "Quantify is transitive and takes its object directly, with no preposition."
+   }
+  ],
+  "u": "Quantify means to express something as a number, usually something that seems vague such as risk, impact or value. It is common in business and research, often in the pattern hard to quantify. Unlike measure, which can be a physical act with a tool, quantify suggests turning an idea into figures. It takes a direct object, and the noun is quantification."
+ },
+ "ratify": {
+  "mis": [
+   {
+    "w": "The senate ratified for the treaty.",
+    "r": "The senate ratified the treaty.",
+    "why": "Ratify is transitive, so the object follows it without for."
+   },
+   {
+    "w": "The treaty was ratify by all members.",
+    "r": "The treaty was ratified by all members.",
+    "why": "A passive verb needs the past participle ratified."
+   }
+  ],
+  "u": "Ratify is a formal word for giving an agreement its final, official approval, usually by a vote or signature from a parliament, board or member states. It applies to treaties, contracts and constitutions rather than everyday plans, where you would simply say approve. The people who ratify are normally a higher body than those who negotiated the text. The noun is ratification."
+ },
+ "realizable": {
+  "mis": [
+   {
+    "w": "The goal is realizeable.",
+    "r": "The goal is realizable.",
+    "why": "Drop the e before -able: realize becomes realizable."
+   },
+   {
+    "w": "The plan is realizable to achieve.",
+    "r": "The plan is realizable.",
+    "why": "Realizable already means able to be achieved, so adding to achieve repeats the idea."
+   }
+  ],
+  "u": "Realizable has two uses. In everyday English it means possible to achieve, as in a realizable goal. In finance it means able to be converted into cash, as in realizable assets or realizable value. It is a fairly formal word; most speakers would say achievable or feasible in conversation. Spell it realizable in American English and realisable in British English."
+ },
+ "rebound": {
+  "mis": [
+   {
+    "w": "There was a rebound of sales.",
+    "r": "There was a rebound in sales.",
+    "why": "After rebound, use in for the figure that is recovering."
+   },
+   {
+    "w": "He is on rebound after the breakup.",
+    "r": "He is on the rebound after the breakup.",
+    "why": "The fixed phrase needs the: on the rebound."
+   }
+  ],
+  "u": "As a noun, rebound means a recovery after a drop, most often in prices, sales or confidence: a sharp rebound in share prices. It can also mean a ball bouncing back, and the phrase on the rebound describes someone who has just ended a relationship and quickly starts another. Compared with recovery, rebound suggests a faster, more sudden move upward. The matching verb has the same spelling."
+ },
+ "reconciliation": {
+  "mis": [
+   {
+    "w": "The reconcilation of the accounts took two days.",
+    "r": "The reconciliation of the accounts took two days.",
+    "why": "The spelling has -ciliation, with an i after the l."
+   },
+   {
+    "w": "They sought a reconciliation between him with his wife.",
+    "r": "They sought a reconciliation between him and his wife.",
+    "why": "Between joins the two parties with and, not with."
+   }
+  ],
+  "u": "Reconciliation has two main meanings. In accounting it is the process of checking that two sets of records agree, such as a bank reconciliation. In general use it means ending a conflict and becoming friendly again, between people or whole groups, as in national reconciliation. The verb is reconcile, and the preposition is between or with a person. It is more formal than making up."
+ },
+ "redemption": {
+  "mis": [
+   {
+    "w": "You can redemption your points here.",
+    "r": "You can redeem your points here.",
+    "why": "Redemption is a noun; the verb you need after can is redeem."
+   },
+   {
+    "w": "The redemption on bonds happens in 2030.",
+    "r": "The redemption of bonds happens in 2030.",
+    "why": "Use of after redemption to name what is being redeemed."
+   }
+  ],
+  "u": "In finance and shopping, redemption is the act of exchanging something, such as a voucher or a bond, for money or goods, or of paying back a debt. A bond reaches its redemption date when the issuer repays it. In a wider sense it also means being saved from a bad situation, which is why beyond redemption describes something too bad to be improved. The verb is redeem."
+ },
+ "remarkably": {
+  "mis": [
+   {
+    "w": "The team performed remarkable well.",
+    "r": "The team performed remarkably well.",
+    "why": "An adverb is needed to modify the adverb well, so use remarkably."
+   },
+   {
+    "w": "It was remarkably that nobody was hurt.",
+    "r": "It was remarkable that nobody was hurt.",
+    "why": "After was you need the adjective remarkable, not the adverb."
+   }
+  ],
+  "u": "Remarkably is an adverb that stresses how unusual or impressive something is, and it is placed before the adjective or adverb it strengthens: remarkably well, remarkably similar. It can also open a sentence as a comment, as in Remarkably, nobody was hurt. It is stronger than quite and warmer than unusually, because it carries a note of admiration or surprise."
+ },
+ "repay": {
+  "mis": [
+   {
+    "w": "I repaid back the loan.",
+    "r": "I repaid the loan.",
+    "why": "Repay already contains the idea of back, so back is redundant."
+   },
+   {
+    "w": "She repaid to me the money.",
+    "r": "She repaid me the money.",
+    "why": "Put the person directly after repay without to, or say repaid the money to me."
+   }
+  ],
+  "u": "Repay means to give back money you borrowed, either in one go or in instalments: repay a loan, repay the debt. You can repay a person or repay the money, and you can also repay a favour or a kindness. Its past form is repaid. Reimburse is slightly different because it means returning money someone spent on your behalf, such as travel costs."
+ },
+ "reprint": {
+  "mis": [
+   {
+    "w": "The book is out of reprint.",
+    "r": "The book is out of print.",
+    "why": "The phrase out of print means no copies are being produced; a reprint is a new run of copies."
+   },
+   {
+    "w": "The magazine sold many reprint.",
+    "r": "The magazine sold many reprints.",
+    "why": "Reprint is countable, so it needs the plural after many."
+   }
+  ],
+  "u": "A reprint is a new printing of a book or document without significant changes, usually ordered because the first copies sold out. It differs from a new edition, which contains revisions or added material. Publishers speak of a second reprint or a reprint of the 2010 text. Be careful with the idiom out of print, which describes a book no longer being produced at all."
+ },
+ "restructure": {
+  "mis": [
+   {
+    "w": "The company restructure last year.",
+    "r": "The company restructured last year.",
+    "why": "Last year signals the past tense, so add -ed."
+   },
+   {
+    "w": "They restructured of the debt.",
+    "r": "They restructured the debt.",
+    "why": "Restructure is transitive and takes its object without of."
+   }
+  ],
+  "u": "Restructure means to change how a company, debt or system is organised, usually to cut costs or work better. In business it often accompanies layoffs, so it can sound like a polite word for cutting jobs. Restructuring debt means agreeing new payment terms with lenders. It is more specific than change and is stronger than adjust because it affects the whole framework."
+ },
+ "retention": {
+  "mis": [
+   {
+    "w": "We need to improve the retention staff.",
+    "r": "We need to improve staff retention.",
+    "why": "The noun retention comes last, and staff modifies it in front."
+   },
+   {
+    "w": "The company has a high retain rate.",
+    "r": "The company has a high retention rate.",
+    "why": "Retain is a verb; the noun retention is needed before rate."
+   }
+  ],
+  "u": "Retention is the ability or act of keeping something, especially staff, customers or information. Business teams track the retention rate to see how many people stay. It is uncountable and usually follows a noun adjunct, as in staff retention, or takes of, as in retention of talent. The verb is retain. In health it also appears in water retention."
+ },
+ "reversal": {
+  "mis": [
+   {
+    "w": "There was a reversal on the policy.",
+    "r": "There was a reversal of the policy.",
+    "why": "Reversal takes of for the thing that is reversed."
+   },
+   {
+    "w": "They played a role reversion.",
+    "r": "They played a role reversal.",
+    "why": "Reversion means returning to a former state; a change to the opposite is reversal."
+   }
+  ],
+  "u": "Reversal is a change to the opposite direction, position or result: a reversal of policy, a role reversal, a reversal of fortune. News writers use it for sudden shifts in markets or decisions. A U-turn is more informal and mostly about politicians changing their minds. A setback is different, because it only describes a delay or a problem, not a full opposite."
+ },
+ "salvage": {
+  "mis": [
+   {
+    "w": "The salvage of the old ship were difficult.",
+    "r": "The salvage of the old ship was difficult.",
+    "why": "The subject is the singular salvage, so the verb is was."
+   },
+   {
+    "w": "Divers recovered many salvages from the wreck.",
+    "r": "Divers recovered a lot of salvage from the wreck.",
+    "why": "In this sense salvage is uncountable and has no plural."
+   }
+  ],
+  "u": "As a noun, salvage is the act of saving property from damage or loss, such as a ship, cargo or a building after a fire. It also names the goods that are saved, and it is uncountable, so you say some salvage, not a salvage. Insurers pay for salvage operations, and a salvage yard sells parts from wrecked vehicles. The verb salvage can also be figurative: to salvage a deal."
+ },
+ "saver": {
+  "mis": [
+   {
+    "w": "My father is a good saving.",
+    "r": "My father is a good saver.",
+    "why": "The word for the person is saver; saving names the act."
+   },
+   {
+    "w": "Savers should keep his money safe.",
+    "r": "Savers should keep their money safe.",
+    "why": "A plural subject needs the plural pronoun their."
+   }
+  ],
+  "u": "A saver is a person who puts money aside, usually in a bank or savings account, rather than spending it. News about interest rates often contrasts savers with borrowers. Do not confuse it with investor, who takes more risk for higher returns. The ending -saver also forms compounds such as time-saver, meaning something that saves time."
+ },
+ "simplicity": {
+  "mis": [
+   {
+    "w": "I like the simply of this design.",
+    "r": "I like the simplicity of this design.",
+    "why": "After the you need a noun; simply is an adverb."
+   },
+   {
+    "w": "In the sake of simplicity, we use one colour.",
+    "r": "For the sake of simplicity, we use one colour.",
+    "why": "The fixed phrase is for the sake of."
+   }
+  ],
+  "u": "Simplicity is the quality of being easy to understand or use, and it is usually a compliment: the simplicity of the design. The phrase simplicity itself describes something extremely easy. For simplicity can introduce a deliberate shortcut, as in For simplicity, we ignore taxes. Do not confuse it with simplification, which is the act of making something simpler."
+ },
+ "skeptical": {
+  "mis": [
+   {
+    "w": "I am skeptical to his claim.",
+    "r": "I am skeptical about his claim.",
+    "why": "Skeptical takes about or of, not to."
+   },
+   {
+    "w": "Many people are skepticism about the plan.",
+    "r": "Many people are skeptical about the plan.",
+    "why": "Skepticism is a noun; after are you need the adjective skeptical."
+   }
+  ],
+  "u": "Skeptical describes someone who doubts a claim until they see proof. It is followed by about or of: skeptical about the results. It is milder than cynical, which suggests expecting the worst from people, and it can be a positive trait for scientists and journalists. The noun is skepticism, spelled scepticism in British English, and a person like this is a skeptic."
+ },
+ "slowdown": {
+  "mis": [
+   {
+    "w": "The economy slowdown last quarter.",
+    "r": "The economy slowed down last quarter.",
+    "why": "Slowdown is a noun; the verb is two words, slow down."
+   },
+   {
+    "w": "There is a slow down in sales.",
+    "r": "There is a slowdown in sales.",
+    "why": "The noun is written as one word, slowdown."
+   }
+  ],
+  "u": "Slowdown is a noun for a reduction in speed or activity, most often in an economy, a market or growth. It is milder than a recession, because activity still grows but more slowly. Write it as one word when it is a noun and as two words, slow down, when it is a verb. Typical frames are a slowdown in demand or signs of a slowdown."
+ },
+ "smuggle": {
+  "mis": [
+   {
+    "w": "The gang smuggle drugs last year.",
+    "r": "The gang smuggled drugs last year.",
+    "why": "Last year needs the past tense smuggled."
+   },
+   {
+    "w": "He smuggled some jewellery to the country.",
+    "r": "He smuggled some jewellery into the country.",
+    "why": "To show entering illegally, use into the country rather than to."
+   }
+  ],
+  "u": "Smuggle means to take goods or people across a border, or into a place, illegally and secretly, usually to avoid tax or a ban. The pattern is smuggle something into or out of a place. It can also be used lightly, as in smuggling snacks into a cinema. A smuggler is the person, and smuggling is the crime. It is more specific than steal or bring."
+ },
+ "sovereign": {
+  "mis": [
+   {
+    "w": "Sovereignty countries have their own laws.",
+    "r": "Sovereign countries have their own laws.",
+    "why": "Sovereignty is a noun; before a noun you need the adjective sovereign."
+   },
+   {
+    "w": "Greece had a sovereign debts of billions.",
+    "r": "Greece had sovereign debt of billions.",
+    "why": "In this sense debt is uncountable, so there is no a or plural."
+   }
+  ],
+  "u": "Sovereign describes a state with full power and independence to govern itself: a sovereign nation. In finance it relates to a government, so sovereign debt and sovereign bonds mean money a country borrows. A sovereign wealth fund invests a state's savings. It usually comes before a noun. The nouns are sovereignty for the power and sovereign for a monarch."
+ },
+ "spark": {
+  "mis": [
+   {
+    "w": "A spark of idea came to me.",
+    "r": "A spark of an idea came to me.",
+    "why": "A singular countable noun after of needs an article: an idea."
+   },
+   {
+    "w": "The speech was the sparks of the protest.",
+    "r": "The speech was the spark of the protest.",
+    "why": "One cause is singular, so use the spark, not sparks."
+   }
+  ],
+  "u": "Spark names a small thing that sets something larger in motion, such as a protest, a project or a feeling. A spark of hope or genius is a tiny but real trace of it. The word keeps its literal picture of fire, so a spark that ignites sounds natural. It is more vivid than cause, and it is usually singular. The verb spark is common in headlines."
+ },
+ "speculator": {
+  "mis": [
+   {
+    "w": "He is a speculate in oil.",
+    "r": "He is a speculator in oil.",
+    "why": "Speculate is a verb; the person is a speculator."
+   },
+   {
+    "w": "Speculators buys currency.",
+    "r": "Speculators buy currency.",
+    "why": "A plural subject takes the base form buy."
+   }
+  ],
+  "u": "A speculator buys and sells assets such as currency, land or shares hoping to profit quickly from price changes, rather than to use or hold them for long. The word often carries a hint of risk and can be negative in news about market crashes. An investor is usually seen as more patient. The verb is speculate, and the noun speculation."
+ },
+ "spur": {
+  "mis": [
+   {
+    "w": "The decision was made in the spur of the moment.",
+    "r": "The decision was made on the spur of the moment.",
+    "why": "The idiom uses on, not in."
+   },
+   {
+    "w": "It acted as a spur of innovation.",
+    "r": "It acted as a spur to innovation.",
+    "why": "Spur is followed by to for the thing it encourages."
+   }
+  ],
+  "u": "A spur is something that pushes people to act or develop, as in a spur to investment. It comes from the sharp tool on a rider's boot, so it suggests urgency. The phrase on the spur of the moment means suddenly and without planning. It is stronger than encouragement and more positive than pressure, and it takes to."
+ },
+ "statutory": {
+  "mis": [
+   {
+    "w": "Statute rights protect workers.",
+    "r": "Statutory rights protect workers.",
+    "why": "Statute is a noun; the adjective before rights is statutory."
+   },
+   {
+    "w": "It is a statutory to give notice.",
+    "r": "It is a statutory requirement to give notice.",
+    "why": "Statutory is an adjective and needs a noun after it."
+   }
+  ],
+  "u": "Statutory means set by law, specifically by a statute passed by a legislature, so a statutory minimum or statutory holiday pay cannot be reduced by a contract. It is an attributive adjective used before nouns like rights, duty and requirement. It is narrower than legal, which covers anything allowed by law. Typical sources are acts of parliament."
+ },
+ "stochastic": {
+  "mis": [
+   {
+    "w": "We built a stochastically model.",
+    "r": "We built a stochastic model.",
+    "why": "An adjective, not an adverb, goes before the noun model."
+   },
+   {
+    "w": "The process is stochastic of nature.",
+    "r": "The process is stochastic in nature.",
+    "why": "The fixed phrase is in nature."
+   }
+  ],
+  "u": "Stochastic is a technical word from mathematics and statistics. A stochastic process involves randomness, so its outcome can only be described with probabilities, not predicted exactly. It is the opposite of deterministic. You will meet it in finance, physics and machine learning, for example stochastic gradient descent. In ordinary speech, random is simpler."
+ },
+ "supervisory": {
+  "mis": [
+   {
+    "w": "She holds a supervision role.",
+    "r": "She holds a supervisory role.",
+    "why": "Supervision is a noun; the adjective needed here is supervisory."
+   },
+   {
+    "w": "The supervisory is responsible for the shift.",
+    "r": "The supervisor is responsible for the shift.",
+    "why": "Supervisory is an adjective; the person is a supervisor."
+   }
+  ],
+  "u": "Supervisory describes jobs, duties or bodies that involve watching over people or work to make sure rules are followed: a supervisory role, a supervisory board. It is always an adjective placed before a noun. It is narrower than managerial, which includes budgeting and strategy. The related people word is supervisor, and the verb is supervise."
+ },
+ "synergy": {
+  "mis": [
+   {
+    "w": "The two departments have a good synergies.",
+    "r": "The two departments have good synergy.",
+    "why": "After a good use the singular, or drop a and use good synergy as uncountable."
+   },
+   {
+    "w": "There is synergy between of the two firms.",
+    "r": "There is synergy between the two firms.",
+    "why": "Between is not followed by of."
+   }
+  ],
+  "u": "Synergy is the extra benefit that appears when two groups combine and achieve more than they would alone. It is a business favourite, used for mergers and teamwork: cost synergies, team synergy. Cooperation only says people work together, while synergy claims the result is greater than the sum of its parts. Overuse can sound like jargon, so give real examples."
+ },
+ "taxable": {
+  "mis": [
+   {
+    "w": "This income is taxable for 20 percent.",
+    "r": "This income is taxable at 20 percent.",
+    "why": "A rate is introduced with at."
+   },
+   {
+    "w": "Your bonus is taxation.",
+    "r": "Your bonus is taxable.",
+    "why": "Taxation is the system; taxable describes what can be taxed."
+   }
+  ],
+  "u": "Taxable describes income, goods or gains on which tax must be paid. It often appears in phrases like taxable income and taxable benefit, and is used for both people and companies. Its opposite is tax-free or non-taxable. A bonus is usually taxable, while some gifts are not. The connected verb is tax."
+ },
+ "telecom": {
+  "mis": [
+   {
+    "w": "My uncle works in telecom company.",
+    "r": "My uncle works in a telecom company.",
+    "why": "A singular countable noun like company needs an article."
+   },
+   {
+    "w": "The telecom industry have grown fast.",
+    "r": "The telecom industry has grown fast.",
+    "why": "Industry is singular, so use has."
+   }
+  ],
+  "u": "Telecom is a clipped form of telecommunications, covering phone, internet and mobile services. It usually works like an adjective before nouns such as company, sector or operator. You may also see telecoms in British English. It is less formal than telecommunications, and it is the usual word in business news."
+ },
+ "template": {
+  "mis": [
+   {
+    "w": "Use the templete below.",
+    "r": "Use the template below.",
+    "why": "The spelling is template, ending with -ate."
+   },
+   {
+    "w": "I used a template of a report.",
+    "r": "I used a template for a report.",
+    "why": "A template is made for a purpose, so use for."
+   }
+  ],
+  "u": "A template is a ready-made document or pattern you copy and adapt to make many similar items: a resume template, an email template. It saves time and keeps a consistent style. A template shows the structure; a sample or example shows a finished piece. In software, you also use templates for web pages. It takes for before the thing you make."
+ },
+ "tier": {
+  "mis": [
+   {
+    "w": "It is a three-tiers system.",
+    "r": "It is a three-tier system.",
+    "why": "A compound modifier before a noun stays singular."
+   },
+   {
+    "w": "Customers in the tire one get free delivery.",
+    "r": "Customers in tier one get free delivery.",
+    "why": "Tier means a level; tire is a different word for a wheel part."
+   }
+  ],
+  "u": "A tier is one of several levels in a system, arranged one above another: three tiers of membership, the top tier of a league. It can describe seats in a stadium, a cake, or companies ranked by quality. Tier is pronounced like tear, as in the eye liquid. As a modifier it stays singular, as in a two-tier system."
+ },
+ "tort": {
+  "mis": [
+   {
+    "w": "He was sent to prison for committing a tort.",
+    "r": "He was ordered to pay damages for committing a tort.",
+    "why": "A tort is a civil wrong that leads to compensation, not a crime punished by prison."
+   },
+   {
+    "w": "She did a tort against her neighbour.",
+    "r": "She committed a tort against her neighbour.",
+    "why": "The usual verb with tort is commit."
+   }
+  ],
+  "u": "A tort is a civil wrong, other than breaking a contract, for which the injured person can sue and win compensation. Negligence, defamation and nuisance are common examples. Tort law is separate from criminal law, where the state prosecutes. It is a technical legal term and is usually uncountable in the phrase law of tort. People commit a tort."
+ },
+ "trader": {
+  "mis": [
+   {
+    "w": "He works as a trade in London.",
+    "r": "He works as a trader in London.",
+    "why": "The person is a trader; trade is the activity."
+   },
+   {
+    "w": "The traders was busy this morning.",
+    "r": "The traders were busy this morning.",
+    "why": "A plural subject takes were."
+   }
+  ],
+  "u": "A trader is a person who buys and sells goods, shares or currencies, often as a job. The type is shown by the word before it: a currency trader, a street trader. A day trader closes positions within a single day. Trader suggests active dealing, while a merchant usually sells goods, and a broker acts for someone else."
+ },
+ "turmoil": {
+  "mis": [
+   {
+    "w": "The country was in a turmoil.",
+    "r": "The country was in turmoil.",
+    "why": "Turmoil is uncountable here and takes no article."
+   },
+   {
+    "w": "The news turmoiled the markets.",
+    "r": "The news threw the markets into turmoil.",
+    "why": "Turmoil is a noun only, so it needs a verb such as threw into."
+   }
+  ],
+  "u": "Turmoil is a state of great confusion, disorder or uncertainty, in a country, market or person: political turmoil, emotional turmoil. It is uncountable and usually appears in turmoil or throw into turmoil. It suggests loud, active disturbance, whereas confusion can be quiet. It is stronger than trouble and close to chaos, but implies change rather than just mess."
+ },
+ "uncertain": {
+  "mis": [
+   {
+    "w": "The result is uncertainty.",
+    "r": "The result is uncertain.",
+    "why": "After is you need the adjective uncertain, not the noun."
+   },
+   {
+    "w": "I am uncertain to go.",
+    "r": "I am uncertain about going.",
+    "why": "Uncertain takes about or whether, not a bare to-infinitive."
+   }
+  ],
+  "u": "Uncertain means not known, not fixed, or not sure. It can describe a situation, as in an uncertain future, or a person, as in uncertain about the date. It is more formal than unsure and often used about outcomes. Add whether or about when you want to say what is unsure. The noun is uncertainty, plural uncertainties."
+ },
+ "unchanged": {
+  "mis": [
+   {
+    "w": "Prices stayed unchange.",
+    "r": "Prices stayed unchanged.",
+    "why": "The adjective ends in -ed: unchanged."
+   },
+   {
+    "w": "The rate is unchanged to last year.",
+    "r": "The rate is unchanged from last year.",
+    "why": "Unchanged is followed by from or since, not to."
+   }
+  ],
+  "u": "Unchanged means staying exactly the same as before. It is common in reports on rates, prices and policies: the central bank left rates unchanged. It follows verbs like remain, stay and leave. Use from or since to show the earlier point of comparison. It is neutral, whereas stable suggests steadiness and constant suggests a fixed level."
+ },
+ "uncover": {
+  "mis": [
+   {
+    "w": "Investigators uncovered out the fraud.",
+    "r": "Investigators uncovered the fraud.",
+    "why": "Uncover takes its object directly and needs no particle."
+   },
+   {
+    "w": "The error was uncover by the audit.",
+    "r": "The error was uncovered by the audit.",
+    "why": "A passive verb needs the past participle uncovered."
+   }
+  ],
+  "u": "Uncover means to discover something that was hidden, secret or unknown, such as fraud, evidence or the truth. It literally means to remove a cover. Investigators, auditors and journalists uncover facts. It sounds more active than find, and it is less dramatic than expose, which implies shaming. Its past form is uncovered."
+ },
+ "undervalue": {
+  "mis": [
+   {
+    "w": "The shares are undervalue.",
+    "r": "The shares are undervalued.",
+    "why": "After are you need the past participle undervalued."
+   },
+   {
+    "w": "Do not undervalue to your staff.",
+    "r": "Do not undervalue your staff.",
+    "why": "Undervalue is transitive and takes no to."
+   }
+  ],
+  "u": "Undervalue means to think or state that something is worth less than it really is. It applies to assets, shares, currencies and people: undervalue staff. In markets, an undervalued share is one priced below its likely worth, which attracts buyers. Underestimate is similar but concerns size or ability more than price. The opposite is overvalue."
+ },
+ "underwrite": {
+  "mis": [
+   {
+    "w": "The bank underwrited the issue.",
+    "r": "The bank underwrote the issue.",
+    "why": "Underwrite is irregular: underwrote, underwritten."
+   },
+   {
+    "w": "The bank underwrote for the shares.",
+    "r": "The bank underwrote the shares.",
+    "why": "The verb takes its object directly, with no preposition."
+   }
+  ],
+  "u": "Underwrite means to agree to cover possible losses or to guarantee a financial deal. Insurers underwrite policies by accepting the risk, and banks underwrite a share issue by promising to buy any unsold shares. It can also mean supporting something with money, like a government underwriting a project. Its forms are underwrote and underwritten."
+ },
+ "unexpectedly": {
+  "mis": [
+   {
+    "w": "The rain came unexpected.",
+    "r": "The rain came unexpectedly.",
+    "why": "Use the adverb unexpectedly to modify the verb came."
+   },
+   {
+    "w": "Unexpectedly, was he late.",
+    "r": "Unexpectedly, he was late.",
+    "why": "Statements keep normal word order; there is no inversion."
+   }
+  ],
+  "u": "Unexpectedly is an adverb meaning in a way that was not predicted. It modifies verbs or adjectives: sales rose unexpectedly, unexpectedly high. It can open a sentence as a comment, followed by a comma. Suddenly stresses speed, while unexpectedly stresses that nobody predicted it. Compare with surprisingly, which describes the reaction of the speaker."
+ },
+ "unfair": {
+  "mis": [
+   {
+    "w": "The teacher is unfair with students.",
+    "r": "The teacher is unfair to students.",
+    "why": "Unfair takes to before the person treated badly."
+   },
+   {
+    "w": "That is a unfair decision.",
+    "r": "That is an unfair decision.",
+    "why": "Use an before a vowel sound: an unfair."
+   }
+  ],
+  "u": "Unfair describes treatment or a situation that is not equal or reasonable. You say unfair to someone, unfair that something happened, or an unfair advantage. It is more general than unjust, which sounds legal or moral. Unfair dismissal is a legal term for sacking someone without proper reason. The noun is unfairness, and the opposite is fair."
+ },
+ "unwilling": {
+  "mis": [
+   {
+    "w": "He is unwilling pay.",
+    "r": "He is unwilling to pay.",
+    "why": "Unwilling is followed by to plus the base verb."
+   },
+   {
+    "w": "The unwilling of the bank surprised me.",
+    "r": "The bank's unwillingness surprised me.",
+    "why": "Unwilling is an adjective; the noun is unwillingness."
+   }
+  ],
+  "u": "Unwilling means not wanting to do something, and it is followed by to plus a verb: unwilling to pay. It describes a firm refusal more than reluctant, which can mean hesitant but still agreeing. An unwilling participant is someone forced to take part. It can sound negative in business reports about banks or buyers. The noun is unwillingness."
+ },
+ "viewer": {
+  "mis": [
+   {
+    "w": "The show attracts millions of view.",
+    "r": "The show attracts millions of viewers.",
+    "why": "The person is viewer, and after millions of you need the plural noun."
+   },
+   {
+    "w": "The number of viewers are growing.",
+    "r": "The number of viewers is growing.",
+    "why": "The subject is the number, which is singular."
+   }
+  ],
+  "u": "A viewer is someone who watches television, video or a screen. Broadcasters count viewers to measure audience size, and websites count viewers of a video. A viewer may be at home, while a spectator attends a live event. In software, a viewer is also a program that displays files. The verb is view."
+ },
+ "volatile": {
+  "mis": [
+   {
+    "w": "The market is volatility.",
+    "r": "The market is volatile.",
+    "why": "After is you need the adjective volatile, not the noun volatility."
+   },
+   {
+    "w": "The market stayed volatile, so prices barely moved.",
+    "r": "The market stayed stable, so prices barely moved.",
+    "why": "Volatile means changing quickly, which contradicts barely moved."
+   }
+  ],
+  "u": "Volatile describes something likely to change suddenly and unexpectedly, such as prices, a market or a mood. It is neutral about direction: prices can swing up or down. People can be volatile too, meaning quick to anger. It is a standard word in finance and journalism. A volatile situation may become dangerous. The noun is volatility."
+ },
+ "volatility": {
+  "mis": [
+   {
+    "w": "The volatile of prices worries me.",
+    "r": "The volatility of prices worries me.",
+    "why": "After the you need the noun volatility."
+   },
+   {
+    "w": "There are many volatilities in the market.",
+    "r": "There is a lot of volatility in the market.",
+    "why": "Volatility is normally uncountable and has no plural."
+   }
+  ],
+  "u": "Volatility is the tendency of something to change suddenly and unpredictably, especially prices. Investors measure it with a volatility index. It is usually uncountable: high volatility, volatility in oil markets. It names size of swings, not direction, so volatility can accompany both rises and falls. It is more technical than instability."
+ },
+ "wary": {
+  "mis": [
+   {
+    "w": "I am wary to strangers.",
+    "r": "I am wary of strangers.",
+    "why": "Wary takes of or about, not to."
+   },
+   {
+    "w": "She gave a warily look.",
+    "r": "She gave a wary look.",
+    "why": "Before the noun look you need the adjective wary."
+   }
+  ],
+  "u": "Wary means careful because you think a problem or danger may exist. It is followed by of or about: wary of strangers. It sits between careful and afraid, because it suggests alert distrust. A wary investor holds back until risks are clear. The adverb is warily, and the noun is wariness."
+ },
+ "withhold": {
+  "mis": [
+   {
+    "w": "He withholded the payment.",
+    "r": "He withheld the payment.",
+    "why": "Withhold is irregular: withheld."
+   },
+   {
+    "w": "They withheld us the information.",
+    "r": "They withheld the information from us.",
+    "why": "Withhold needs from before the person who is denied."
+   }
+  ],
+  "u": "Withhold means to refuse to give something, or to keep back part of it. Employers withhold tax from pay, and clients withhold payment until work is finished. It is also used for information, consent and evidence. The structure is withhold something from someone. Its past forms are both withheld. It sounds formal and deliberate."
+ },
+ "woe": {
+  "mis": [
+   {
+    "w": "The company has many financial woe.",
+    "r": "The company has many financial woes.",
+    "why": "After many use the plural woes."
+   },
+   {
+    "w": "He is woe about his job.",
+    "r": "He is worried about his job.",
+    "why": "Woe is a noun, so it cannot describe a person; use an adjective like worried."
+   }
+  ],
+  "u": "Woe means problems or troubles. In modern news it is mostly plural, financial woes, and a little dramatic, as in airline woes. In the older singular sense it means great sadness, found in phrases like woe is me or a tale of woe. It is stronger than worry. Do not use it as an adjective."
+ },
+ "ability": {
+  "mis": [
+   {
+    "w": "She has ability speak French.",
+    "r": "She has the ability to speak French.",
+    "why": "Ability is followed by to plus a base verb and usually needs the."
+   },
+   {
+    "w": "She is ability to swim.",
+    "r": "She is able to swim.",
+    "why": "Ability is a noun; the adjective is able."
+   }
+  ],
+  "u": "Ability is the power or skill to do something: the ability to explain ideas. It can be natural or learned, and it is followed by to plus a verb, not -ing. The plural abilities refers to a set of talents. Skill is trained, while ability can be inborn. To the best of my ability means as well as I can."
+ }
+}

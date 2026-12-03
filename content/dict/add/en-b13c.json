@@ -1,0 +1,752 @@
+{
+ "subset": {
+  "mis": [
+   {
+    "w": "A subset from the students passed the test.",
+    "r": "A subset of the students passed the test.",
+    "why": "Subset is followed by of, not from, to name the larger group it belongs to."
+   },
+   {
+    "w": "We analysed a sub set of the data.",
+    "r": "We analysed a subset of the data.",
+    "why": "Subset is written as one word, without a space."
+   }
+  ],
+  "u": "Subset names a smaller group taken from a bigger one, and it almost always appears in the frame a subset of plus the whole group. It is common in maths, statistics and data work, but also in everyday reports (a subset of customers). Unlike sample, it need not be random, and unlike part, it implies a clear category with defined members."
+ },
+ "substrate": {
+  "mis": [
+   {
+    "w": "The enzyme acts at one substrate.",
+    "r": "The enzyme acts on one substrate.",
+    "why": "In biochemistry an enzyme acts on its substrate, so the preposition is on."
+   },
+   {
+    "w": "The roots need a good substrates.",
+    "r": "The roots need a good substrate.",
+    "why": "A good takes a singular noun, so substrate must not have the plural s."
+   }
+  ],
+  "u": "Substrate is a technical word with two common uses. In biology and chemistry it is the substance an enzyme works on. In gardening, aquariums and materials science it is the surface or material something grows on or is coated onto. Do not confuse it with substance in general speech; substrate always implies something else acts on it or lives on it."
+ },
+ "suburban": {
+  "mis": [
+   {
+    "w": "They live in a suburb area.",
+    "r": "They live in a suburban area.",
+    "why": "Suburb is a noun; to describe an area you need the adjective suburban."
+   },
+   {
+    "w": "He moved to the suburban of London.",
+    "r": "He moved to the suburbs of London.",
+    "why": "Suburban is an adjective and cannot replace the noun suburbs after the."
+   }
+  ],
+  "u": "Suburban describes places, homes or lifestyles in the residential zones around a city. It can be neutral (a suburban school) but often carries a mild suggestion of quiet, comfortable, rather ordinary life, as in suburban sprawl or suburban boredom. The matching noun is suburb, usually plural as the suburbs; use suburban only before a noun or after be."
+ },
+ "succulent": {
+  "mis": [
+   {
+    "w": "Succulents needs very little water.",
+    "r": "Succulents need very little water.",
+    "why": "A plural subject takes the plural verb need, without the -s."
+   },
+   {
+    "w": "I bought a succulant for my desk.",
+    "r": "I bought a succulent for my desk.",
+    "why": "The ending is spelled -ent, not -ant."
+   }
+  ],
+  "u": "As a noun, succulent means a plant such as aloe or jade that stores water in thick, fleshy leaves or stems. Cacti are succulents, but not all succulents are cacti. The same word is also an adjective for food that is juicy and tasty (a succulent steak), so check the context. Gardeners often advise watering succulents rarely, since overwatering kills them."
+ },
+ "suitor": {
+  "mis": [
+   {
+    "w": "He is a suiter of the princess.",
+    "r": "He is a suitor of the princess.",
+    "why": "The word is spelled -or, not -er."
+   },
+   {
+    "w": "Several suitors wanted marry the princess.",
+    "r": "Several suitors wanted to marry the princess.",
+    "why": "Want is followed by a to-infinitive, not the bare verb."
+   }
+  ],
+  "u": "Suitor is a somewhat old-fashioned word for a man who courts a woman, mostly found in stories, history and humour. In business news it has a modern figurative use: a company that wants to buy another is a suitor, as in a potential suitor for the bank. Do not confuse it with suit or suitable; it is pronounced SOO-ter."
+ },
+ "supergiant": {
+  "mis": [
+   {
+    "w": "Betelgeuse is a super giant.",
+    "r": "Betelgeuse is a supergiant.",
+    "why": "The astronomy term is written as one word."
+   },
+   {
+    "w": "A supergiant stars collapses at the end.",
+    "r": "A supergiant star collapses at the end.",
+    "why": "Supergiant works like an adjective before star, and star stays singular after a."
+   }
+  ],
+  "u": "Supergiant is an astronomy term for one of the largest and most luminous kinds of star, far bigger than an ordinary giant. Red supergiants such as Betelgeuse are cool, while blue supergiants are hot. Because these stars burn fuel quickly, they usually end their lives as supernovae. It is both a noun and a modifier: a supergiant or a supergiant star."
+ },
+ "surfactant": {
+  "mis": [
+   {
+    "w": "Surfactants increase the surface tension of water.",
+    "r": "Surfactants lower the surface tension of water.",
+    "why": "By definition a surfactant reduces surface tension, never increases it."
+   },
+   {
+    "w": "Soap is a surfactants.",
+    "r": "Soap is a surfactant.",
+    "why": "After a you need the singular form, so drop the plural s."
+   }
+  ],
+  "u": "Surfactant is a scientific word for a compound that lowers the surface tension of a liquid, which is why soaps, shampoos and many cleaning products contain one. It is a blend of surface active agent. In medicine, lung surfactant helps a baby's air sacs stay open. It is a countable noun, so say a surfactant or surfactants."
+ },
+ "surgical": {
+  "mis": [
+   {
+    "w": "He needs a surgery treatment.",
+    "r": "He needs surgical treatment.",
+    "why": "Use the adjective surgical to describe treatment; surgery is the noun for the operation itself."
+   },
+   {
+    "w": "The surgical was successful.",
+    "r": "The surgery was successful.",
+    "why": "Surgical is an adjective and needs a noun; the operation is called surgery."
+   }
+  ],
+  "u": "Surgical is the adjective for anything connected with surgery: surgical tools, a surgical team, a surgical ward. It also has a figurative sense meaning extremely precise and limited, as in a surgical strike that hits only one target. Remember the noun is surgery, and the person who operates is a surgeon. Surgical treatment is often contrasted with medical, drug-based treatment."
+ },
+ "surplus": {
+  "mis": [
+   {
+    "w": "There is a surplus in food this year.",
+    "r": "There is a surplus of food this year.",
+    "why": "Surplus is followed by of to name what is in excess."
+   },
+   {
+    "w": "The country exports more than it imports, so it has a trade deficit.",
+    "r": "The country exports more than it imports, so it has a trade surplus.",
+    "why": "A surplus means more than is needed; exporting more than importing gives a surplus, not a deficit."
+   }
+  ],
+  "u": "Surplus names an amount left over after needs are met, and it is common in economics (a budget surplus), farming (surplus grain) and shops (surplus stock sold cheaply). It is both a noun and an adjective. Its opposite is deficit or shortage. Unlike plain excess, surplus often sounds neutral or even positive, because the extra can be saved, sold or shared."
+ },
+ "surrealistic": {
+  "mis": [
+   {
+    "w": "Dalí was a surrealistic.",
+    "r": "Dalí was a surrealist.",
+    "why": "A person who follows the movement is a surrealist; surrealistic is only an adjective."
+   },
+   {
+    "w": "His paintings are very surrealism.",
+    "r": "His paintings are very surrealistic.",
+    "why": "After very you need an adjective, not the noun surrealism."
+   }
+  ],
+  "u": "Surrealistic describes art, images or scenes in the style of surrealism, with dreamlike, illogical combinations that feel strange yet vivid. It is a little more formal and more tied to art than surreal, which people also use for odd real-life moments (the whole day felt surreal). Remember the person is a surrealist, and the movement is surrealism."
+ },
+ "susceptibility": {
+  "mis": [
+   {
+    "w": "Her susceptibility of infection is high.",
+    "r": "Her susceptibility to infection is high.",
+    "why": "Susceptibility takes the preposition to, not of."
+   },
+   {
+    "w": "Children are susceptibility to colds.",
+    "r": "Children are susceptible to colds.",
+    "why": "After are you need the adjective susceptible, not the noun susceptibility."
+   }
+  ],
+  "u": "Susceptibility is the state of being easily affected by something, usually something harmful, such as a disease, pressure or a mistake. The typical pattern is susceptibility to plus a noun. It is common in medicine, biology and psychology, and it is rather formal. The adjective is susceptible, which can also mean emotionally open to influence."
+ },
+ "swap": {
+  "mis": [
+   {
+    "w": "I swapped my old phone with a new one.",
+    "r": "I swapped my old phone for a new one.",
+    "why": "Swap one thing for another; with is used for the person you swap with."
+   },
+   {
+    "w": "They swapped the seats each other.",
+    "r": "They swapped seats.",
+    "why": "Swap already implies two sides, so you do not add each other, and seats needs no the here."
+   }
+  ],
+  "u": "Swap means to give one thing and take another in return, and it is informal and friendly. The patterns are swap A for B and swap something with someone. It also works without an object for people changing places (Can we swap?). It is the same as switch in many cases, but swap focuses on a mutual exchange, while switch can mean a single change."
+ },
+ "swindle": {
+  "mis": [
+   {
+    "w": "He swindled my money.",
+    "r": "He swindled me out of my money.",
+    "why": "The victim is the object of swindle, and the thing taken follows out of."
+   },
+   {
+    "w": "She was swindle by a stranger.",
+    "r": "She was swindled by a stranger.",
+    "why": "The passive needs the past participle swindled."
+   }
+  ],
+  "u": "Swindle means to cheat someone, especially out of money, by deceit or a clever false plan. The usual pattern is swindle someone out of something. It is stronger and more criminal than trick, and you can swindle a person or a company. As a noun, a swindle is the scheme itself. The person who does it is a swindler."
+ },
+ "sword": {
+  "mis": [
+   {
+    "w": "I saw an old sord in the museum.",
+    "r": "I saw an old sword in the museum.",
+    "why": "The w is silent in pronunciation but must be written: sword."
+   },
+   {
+    "w": "Social media is a double-edge sword.",
+    "r": "Social media is a double-edged sword.",
+    "why": "The idiom uses the adjective double-edged, with -ed."
+   }
+  ],
+  "u": "A sword is a weapon with a long metal blade and a handle. It appears in history, fantasy and sport (fencing). Famous idioms include a double-edged sword, meaning something with both good and bad effects, and cross swords, meaning to argue. The w is silent, so it sounds like sord. A sword has a blade, while a knife is much shorter."
+ },
+ "syllable": {
+  "mis": [
+   {
+    "w": "The word has three syllable.",
+    "r": "The word has three syllables.",
+    "why": "Syllable is countable, so it takes the plural -s after a number above one."
+   },
+   {
+    "w": "Put the stress on the first sylable.",
+    "r": "Put the stress on the first syllable.",
+    "why": "The correct spelling is syllable, with two l's and a y."
+   }
+  ],
+  "u": "A syllable is a unit of sound in a word that has one vowel sound, such as the three in ba-na-na. Learners need it for stress, because English stresses certain syllables, and for rhythm in poetry. As a modifier it is singular with hyphens (a two-syllable word). Do not confuse it with a letter or a whole word."
+ },
+ "synthesis": {
+  "mis": [
+   {
+    "w": "The report is a synthesis from many studies.",
+    "r": "The report is a synthesis of many studies.",
+    "why": "Synthesis is followed by of to name what is combined."
+   },
+   {
+    "w": "The two synthesis were compared.",
+    "r": "The two syntheses were compared.",
+    "why": "The plural of synthesis is syntheses, pronounced with -eez."
+   }
+  ],
+  "u": "Synthesis means putting separate parts together to form something new and complete, usually ideas, evidence or chemical substances. In academic writing it is a skill beyond summary: you combine several sources into one argument. The plural is syntheses, and the verb is synthesize. It contrasts with analysis, which breaks a whole down into parts."
+ },
+ "systematic": {
+  "mis": [
+   {
+    "w": "He keeps his files in a very system way.",
+    "r": "He keeps his files in a very systematic way.",
+    "why": "You need the adjective systematic; system is a noun."
+   },
+   {
+    "w": "The disease is systematic and affects the whole body.",
+    "r": "The disease is systemic and affects the whole body.",
+    "why": "Systemic means affecting the whole body or system; systematic means done by a plan."
+   }
+  ],
+  "u": "Systematic describes work done according to a clear plan or method, step by step, rather than randomly. It is positive for research and organisation (a systematic review) but can be negative for abuse or bias, which then means widespread and deliberate. Do not mix it with systemic, which means affecting a whole system, such as the body. The adverb is systematically."
+ },
+ "systolic": {
+  "mis": [
+   {
+    "w": "The systolic pressure is the lower number.",
+    "r": "The systolic pressure is the higher number.",
+    "why": "Systolic is the pressure when the heart contracts, which is the top, higher number."
+   },
+   {
+    "w": "Her systole pressure is high.",
+    "r": "Her systolic pressure is high.",
+    "why": "Systole is the noun; the adjective before pressure is systolic."
+   }
+  ],
+  "u": "Systolic is a medical adjective for the moment the heart contracts and pushes blood out. In a blood pressure reading such as 120 over 80, the first and higher number is the systolic one. The second is diastolic. It is mostly used before nouns like pressure, reading or murmur, and the noun is systole."
+ },
+ "tapeworm": {
+  "mis": [
+   {
+    "w": "He has a tape worm in his stomach.",
+    "r": "He has a tapeworm in his stomach.",
+    "why": "Tapeworm is written as one word and names a parasite, not a document."
+   },
+   {
+    "w": "A tapeworm is a kind of bacteria.",
+    "r": "A tapeworm is a kind of parasitic worm.",
+    "why": "A tapeworm is a multicellular worm, not a bacterium."
+   }
+  ],
+  "u": "A tapeworm is a long, flat, ribbon-like parasite that lives in the intestines of humans and animals. People usually get infected by eating raw or undercooked meat or contaminated food that contains eggs. Doctors treat it with medicine. The word is written as one word, and it is a countable noun: one tapeworm, many tapeworms."
+ },
+ "technically": {
+  "mis": [
+   {
+    "w": "The camera is technical advanced.",
+    "r": "The camera is technically advanced.",
+    "why": "An adverb is needed to modify the adjective advanced."
+   },
+   {
+    "w": "The phone is technically very advanced, with AI built in.",
+    "r": "The phone is technologically very advanced, with AI built in.",
+    "why": "Technically refers to rules or skills; technologically refers to technology."
+   }
+  ],
+  "u": "Technically has two main meanings. First, according to the exact rules or facts, often used to correct or limit a statement (Technically, you are late). Second, in a way that concerns technical skill or method. It often signals a but is coming, as in technically legal but unfair. Do not use it to mean using advanced technology; that is technologically."
+ },
+ "terminology": {
+  "mis": [
+   {
+    "w": "Medical terminologies are hard to learn.",
+    "r": "Medical terminology is hard to learn.",
+    "why": "Terminology is normally uncountable, so it has no plural and takes a singular verb."
+   },
+   {
+    "w": "She studied the terminalogy of law.",
+    "r": "She studied the terminology of law.",
+    "why": "The spelling is terminology, not terminalogy."
+   }
+  ],
+  "u": "Terminology is the set of special words and expressions used in a particular subject or profession, such as medical or legal terminology. It is uncountable, so do not say a terminology unless you mean one system of terms. It is neutral or positive, unlike jargon, which often suggests language that outsiders find hard or pretentious."
+ },
+ "terribly": {
+  "mis": [
+   {
+    "w": "I'm terriblely sorry for the delay.",
+    "r": "I'm terribly sorry for the delay.",
+    "why": "The adverb of terrible is terribly; the e is dropped and no -ly is added after -ble."
+   },
+   {
+    "w": "The team played terrible yesterday.",
+    "r": "The team played terribly yesterday.",
+    "why": "A verb is modified by an adverb, so use terribly, not the adjective terrible."
+   }
+  ],
+  "u": "Terribly has two uses. As an intensifier it means very, often in polite phrases such as terribly sorry or not terribly interested, which sounds British and slightly formal. As a normal adverb it means in a very bad way (the team played terribly). The adjective is terrible, so avoid using it where an adverb is needed."
+ },
+ "terse": {
+  "mis": [
+   {
+    "w": "She replied terse to my message.",
+    "r": "She replied tersely to my message.",
+    "why": "A verb needs an adverb; the adverb form is tersely."
+   },
+   {
+    "w": "He answered with terse voice.",
+    "r": "He answered in a terse voice.",
+    "why": "Say in a terse voice, with the article a, or simply answer tersely."
+   }
+  ],
+  "u": "Terse describes speech or writing that is very short and direct, with no extra words. It can be neutral, but in conversation it usually suggests the person is cold, annoyed or unwilling to talk, so it is stronger than concise. Concise is a compliment; terse often is not. It is common with reply, statement, note and email."
+ },
+ "theorem": {
+  "mis": [
+   {
+    "w": "Einstein's theorem of relativity changed physics.",
+    "r": "Einstein's theory of relativity changed physics.",
+    "why": "A theorem is proved mathematically; relativity is a scientific theory."
+   },
+   {
+    "w": "The teacher proofed the theorem.",
+    "r": "The teacher proved the theorem.",
+    "why": "The verb is prove, whose past tense is proved; proof is a noun."
+   }
+  ],
+  "u": "A theorem is a statement in mathematics or logic that has been proved from earlier results, such as the Pythagorean theorem. It is different from a theory, which explains observations in science and is tested, not proved. You prove, state or apply a theorem. A less important proved result used for a bigger one is called a lemma."
+ },
+ "theoretically": {
+  "mis": [
+   {
+    "w": "Theoretical, it is possible.",
+    "r": "Theoretically, it is possible.",
+    "why": "An adverb is needed to modify the whole sentence, so use theoretically."
+   },
+   {
+    "w": "It is a theoretically question.",
+    "r": "It is a theoretical question.",
+    "why": "Before a noun you need the adjective theoretical."
+   }
+  ],
+  "u": "Theoretically means according to theory or in principle, and it usually signals that reality may be different, as in theoretically possible but difficult in practice. It often starts a sentence or appears before an adjective. Compared with hypothetically, it refers to what is possible under accepted rules, not to an imagined situation. The adjective is theoretical."
+ },
+ "theorist": {
+  "mis": [
+   {
+    "w": "She is a famous economic theory.",
+    "r": "She is a famous economic theorist.",
+    "why": "A person who develops theories is a theorist; theory is the idea itself."
+   },
+   {
+    "w": "Many theorists tries to explain it.",
+    "r": "Many theorists try to explain it.",
+    "why": "A plural subject takes the plural verb try."
+   }
+  ],
+  "u": "A theorist is a person who develops or studies the ideas behind a subject, rather than doing practical work. It is common in academic fields such as economics, politics and literature. Be careful with conspiracy theorist, which is negative and suggests someone who believes unlikely plots. The words theory and theorise are related, and theoretician is a rarer synonym."
+ },
+ "thermal": {
+  "mis": [
+   {
+    "w": "The building has good thermic insulation.",
+    "r": "The building has good thermal insulation.",
+    "why": "The normal adjective for heat in this phrase is thermal."
+   },
+   {
+    "w": "I bought a thermal for my coffee.",
+    "r": "I bought a thermos for my coffee.",
+    "why": "A thermal is an adjective (or a rising air current); the flask is a thermos."
+   }
+  ],
+  "u": "Thermal means relating to heat or temperature. It appears in science (thermal energy), in the home (thermal insulation) and in clothing (thermal underwear, which keeps heat in). Thermal springs are naturally hot water sources. As a noun, a thermal is a rising current of warm air used by birds and glider pilots, so check the context."
+ },
+ "toxic": {
+  "mis": [
+   {
+    "w": "Rat poison is toxic for humans.",
+    "r": "Rat poison is toxic to humans.",
+    "why": "Toxic is followed by to, not for, before the thing it harms."
+   },
+   {
+    "w": "Some plants are toxicity.",
+    "r": "Some plants are toxic.",
+    "why": "After are you need the adjective toxic; toxicity is a noun."
+   }
+  ],
+  "u": "Toxic describes substances that can poison living things, such as toxic waste or toxic fumes, and it is the usual scientific and safety word. Informally it also describes harmful people or situations, as in a toxic relationship or workplace. Poisonous is more common when talking about plants and animals one touches or eats, while toxic fits chemicals."
+ },
+ "toxicant": {
+  "mis": [
+   {
+    "w": "Exposure of toxicants can harm children.",
+    "r": "Exposure to toxicants can harm children.",
+    "why": "Exposure takes to before the harmful thing."
+   },
+   {
+    "w": "The factory released toxicants gas.",
+    "r": "The factory released toxic gas.",
+    "why": "Toxicant is a noun; use the adjective toxic before gas."
+   }
+  ],
+  "u": "Toxicant is a scientific noun for a poisonous substance, often one made or released by human activity, such as a pesticide or an industrial chemical. Toxin, in contrast, strictly refers to a poison produced by a living organism, though many people use the two interchangeably. You will see toxicant mainly in environmental and health reports."
+ },
+ "traitor": {
+  "mis": [
+   {
+    "w": "He is a traitor of his country.",
+    "r": "He is a traitor to his country.",
+    "why": "Traitor takes the preposition to for who is betrayed."
+   },
+   {
+    "w": "He was punished for committing traitor.",
+    "r": "He was punished for committing treason.",
+    "why": "The crime is treason; a traitor is the person."
+   }
+  ],
+  "u": "A traitor is someone who betrays a country, group or friend, especially by helping an enemy. In law the crime is treason. It is a very strong word and an insult in everyday talk, so use it carefully. It is followed by to: a traitor to the cause. Turncoat suggests someone who changes sides for gain, rather than betrays secretly."
+ },
+ "transplant": {
+  "mis": [
+   {
+    "w": "He did a kidney transplant last year.",
+    "r": "He had a kidney transplant last year.",
+    "why": "The patient has or undergoes a transplant; the surgeon performs it."
+   },
+   {
+    "w": "She is waiting for a transplant of heart.",
+    "r": "She is waiting for a heart transplant.",
+    "why": "The organ goes before transplant as a noun modifier, not after with of."
+   }
+  ],
+  "u": "As a noun, transplant means the operation of moving an organ or tissue from one person to another, or the organ itself. The stress is on the first syllable (TRANS-plant). The verb is stressed on the second (trans-PLANT), and it also means to move a plant. People have or receive a transplant, and doctors perform it."
+ },
+ "traverse": {
+  "mis": [
+   {
+    "w": "We traversed through the desert.",
+    "r": "We traversed the desert.",
+    "why": "Traverse is transitive and takes its object directly, with no preposition."
+   },
+   {
+    "w": "The path traverse the valley.",
+    "r": "The path traverses the valley.",
+    "why": "A singular subject takes the third-person -s."
+   }
+  ],
+  "u": "Traverse means to travel across or through an area, often a long or difficult one, such as a desert or a mountain ridge. It is more formal than cross and suggests distance or effort. It is also a technical verb in computing (traverse a tree) and mountaineering. It takes a direct object, so do not add through or across."
+ },
+ "trumpet": {
+  "mis": [
+   {
+    "w": "She plays the trumpet since five years.",
+    "r": "She has played the trumpet for five years.",
+    "why": "For a period up to now, use the present perfect with for."
+   },
+   {
+    "w": "He bought a new trumphet.",
+    "r": "He bought a new trumpet.",
+    "why": "The spelling is trumpet, with no h."
+   }
+  ],
+  "u": "A trumpet is a brass instrument played by buzzing the lips into a small mouthpiece, with three valves to change the notes. For instruments we usually say play the trumpet, with the. It is also a verb: elephants trumpet, and people trumpet news, meaning to announce it loudly. The player is a trumpeter."
+ },
+ "trustworthy": {
+  "mis": [
+   {
+    "w": "She is a trustful friend.",
+    "r": "She is a trustworthy friend.",
+    "why": "Trustful means tending to trust others; a person others can trust is trustworthy."
+   },
+   {
+    "w": "I don't trustworthy him.",
+    "r": "I don't trust him.",
+    "why": "Trustworthy is an adjective; the verb is trust."
+   }
+  ],
+  "u": "Trustworthy describes a person, source or piece of information that deserves trust because it is honest and reliable. It is a strong word, more about character than dependable, which is about doing what is promised. Be careful with trustful, which means willing to trust others, and with trusty, which is old-fashioned or humorous."
+ },
+ "turbid": {
+  "mis": [
+   {
+    "w": "The lake was turgid after the storm.",
+    "r": "The lake was turbid after the storm.",
+    "why": "Turbid describes cloudy water; turgid means swollen or overly formal."
+   },
+   {
+    "w": "We measured the turbid of the river.",
+    "r": "We measured the turbidity of the river.",
+    "why": "Turbid is an adjective; the noun for the cloudiness is turbidity."
+   }
+  ],
+  "u": "Turbid is a formal, mostly scientific adjective for a liquid that is cloudy because of mud, silt or tiny particles, so you cannot see through it. It is common in reports about rivers, lakes and drinking water. The noun is turbidity, the measure of how cloudy water is. In ordinary speech people simply say muddy or cloudy."
+ },
+ "ultrasonography": {
+  "mis": [
+   {
+    "w": "Ultrasonography uses X-rays to make pictures.",
+    "r": "Ultrasonography uses sound waves to make pictures.",
+    "why": "It works with high-frequency sound, not radiation like X-rays."
+   },
+   {
+    "w": "The doctor ordered an ultrasonograpy.",
+    "r": "The doctor ordered an ultrasonography.",
+    "why": "The word ends in -graphy, with the h."
+   }
+  ],
+  "u": "Ultrasonography is the medical technique that makes images of organs or a baby in the womb by using high-frequency sound waves. It is the formal name; ultrasound is the everyday word for both the method and the scan. It is safe because it uses no radiation. Doctors perform it, and it is uncountable in general use."
+ },
+ "ultraviolet": {
+  "mis": [
+   {
+    "w": "Sunscreen protects against ultra violet.",
+    "r": "Sunscreen protects against ultraviolet rays.",
+    "why": "Ultraviolet is one word and is an adjective, so it needs a noun like rays."
+   },
+   {
+    "w": "Ultraviolet light has a longer wavelength than violet light.",
+    "r": "Ultraviolet light has a shorter wavelength than violet light.",
+    "why": "Ultraviolet lies beyond violet in the spectrum, so its waves are shorter."
+   }
+  ],
+  "u": "Ultraviolet describes light with a wavelength shorter than visible violet light but longer than X-rays, which humans cannot see. It is usually shortened to UV, as in UV protection. Too much exposure to ultraviolet radiation causes sunburn and raises skin cancer risk, but it is also used for sterilizing water and equipment."
+ },
+ "unanimous": {
+  "mis": [
+   {
+    "w": "The decision was unanimously.",
+    "r": "The decision was unanimous.",
+    "why": "After was you need the adjective unanimous; unanimously is the adverb."
+   },
+   {
+    "w": "They were unanimous to approve the plan.",
+    "r": "They were unanimous in approving the plan.",
+    "why": "Unanimous takes in plus an -ing form, not a to-infinitive."
+   }
+  ],
+  "u": "Unanimous means that everyone involved agrees, with no one against, as in a unanimous vote or verdict. It is strong and absolute, so avoid very or almost unanimous in careful writing; say overwhelming majority instead. The adverb is unanimously. Remember the pronunciation starts with yoo, as in the word unique."
+ },
+ "unbearably": {
+  "mis": [
+   {
+    "w": "It was unbearable hot in the room.",
+    "r": "It was unbearably hot in the room.",
+    "why": "An adverb is needed to modify the adjective hot."
+   },
+   {
+    "w": "The heat was unbearly strong.",
+    "r": "The heat was unbearably strong.",
+    "why": "The adverb is spelled unbearably, with -ably."
+   }
+  ],
+  "u": "Unbearably is an intensifier that means to a degree that is too much to endure. It normally goes before a negative or extreme adjective: unbearably hot, loud, painful, sad. It is stronger than very, so do not use it with positive adjectives unless you are joking. The verb phrase is cannot bear it."
+ },
+ "uncensored": {
+  "mis": [
+   {
+    "w": "The video was uncensured.",
+    "r": "The video was uncensored.",
+    "why": "Censor means to remove material; censure means to criticise, so use uncensored."
+   },
+   {
+    "w": "I watched the uncensor version.",
+    "r": "I watched the uncensored version.",
+    "why": "Use the past participle uncensored as the adjective."
+   }
+  ],
+  "u": "Uncensored describes content that has not been edited to remove rude, violent, political or secret material, such as an uncensored film or news report. It can be positive, meaning honest and free, or warn that content may be unsuitable for children. Do not confuse censored with censured; the second one means formally criticised."
+ },
+ "underneath": {
+  "mis": [
+   {
+    "w": "The cat is underneath of the bed.",
+    "r": "The cat is underneath the bed.",
+    "why": "Underneath is a preposition and takes its object directly, without of."
+   },
+   {
+    "w": "Write your name under neath the line.",
+    "r": "Write your name underneath the line.",
+    "why": "Underneath is written as one word."
+   }
+  ],
+  "u": "Underneath means directly below or covered by something, and it works as a preposition (underneath the table), an adverb (look underneath) and even a noun for the bottom. It is slightly more emphatic than under, often suggesting something hidden. Figuratively, underneath it all means in someone's real character beneath appearances."
+ },
+ "understandable": {
+  "mis": [
+   {
+    "w": "I am not understandable this lesson.",
+    "r": "I don't understand this lesson.",
+    "why": "Understandable means able to be understood; to say you cannot follow, use the verb understand."
+   },
+   {
+    "w": "Her English is understanding.",
+    "r": "Her English is understandable.",
+    "why": "Understanding describes a sympathetic person; clear speech is understandable."
+   }
+  ],
+  "u": "Understandable has two common uses. It describes language or ideas that are clear and easy to follow, and it describes behaviour that you can sympathise with, as in an understandable reaction. It is about the thing or person being understood, not the listener. Do not confuse it with understanding, which means kind and sympathetic when describing a person."
+ },
+ "unforgivable": {
+  "mis": [
+   {
+    "w": "What he did was unforgiveable.",
+    "r": "What he did was unforgivable.",
+    "why": "Drop the e before -able: unforgivable."
+   },
+   {
+    "w": "I can't forgive him; his actions are unforgiving.",
+    "r": "I can't forgive him; his actions are unforgivable.",
+    "why": "Unforgiving describes a person who does not forgive; actions that cannot be forgiven are unforgivable."
+   }
+  ],
+  "u": "Unforgivable describes an action or mistake so bad that it cannot be forgiven, such as an unforgivable betrayal. It is stronger than inexcusable, which stresses that there is no excuse. Do not use it for a person who refuses to forgive; that is unforgiving. It is often used by speakers to express anger, but it can be playful (it would be unforgivable to forget cake)."
+ },
+ "unfounded": {
+  "mis": [
+   {
+    "w": "The rumors were unfound.",
+    "r": "The rumors were unfounded.",
+    "why": "The adjective is unfounded, not unfound."
+   },
+   {
+    "w": "The unfunded rumour was false.",
+    "r": "The unfounded rumour was false.",
+    "why": "Unfunded means lacking money; a claim without basis is unfounded."
+   }
+  ],
+  "u": "Unfounded describes a claim, fear, rumor or accusation that has no solid evidence or reason behind it. It is common in news and legal language (unfounded allegations) and in reassurance (your fears are unfounded). It is slightly more formal than baseless,, and it stands alone: say the claim is unfounded, not unfounded on facts."
+ },
+ "unintelligible": {
+  "mis": [
+   {
+    "w": "His handwriting is unintelligent.",
+    "r": "His handwriting is unintelligible.",
+    "why": "Unintelligent means not clever; writing that cannot be read is unintelligible."
+   },
+   {
+    "w": "The message was unintelligible for me.",
+    "r": "The message was unintelligible to me.",
+    "why": "Unintelligible takes to before the person."
+   }
+  ],
+  "u": "Unintelligible describes speech, writing or sound that cannot be understood, usually because it is unclear, garbled or in a language you do not know. It is more formal than unclear and is common with words like mumble, noise and handwriting. Do not mix it with unintelligent, which describes a person who is not clever."
+ },
+ "unity": {
+  "mis": [
+   {
+    "w": "The European Unity has many members.",
+    "r": "The European Union has many members.",
+    "why": "The name is the European Union; unity is the state of being together."
+   },
+   {
+    "w": "The country needs more unities.",
+    "r": "The country needs more unity.",
+    "why": "Unity in this sense is uncountable and has no plural."
+   }
+  ],
+  "u": "Unity is the state of being joined together or in agreement, such as national unity or unity of purpose. It is uncountable and positive. Unity is about feeling or acting as one, while union is the actual joining of things or the organisation. Common patterns are show unity and unity in diversity."
+ },
+ "unreliability": {
+  "mis": [
+   {
+    "w": "He complained about the unreliable of the bus.",
+    "r": "He complained about the unreliability of the bus.",
+    "why": "After the you need the noun unreliability, not the adjective unreliable."
+   },
+   {
+    "w": "The unreability of the car annoyed her.",
+    "r": "The unreliability of the car annoyed her.",
+    "why": "The correct spelling is unreliability, from rely."
+   }
+  ],
+  "u": "Unreliability is the noun for the quality of not being dependable, whether a machine, a source, a witness or a person. It is formal and typical of reports and reviews, usually in the pattern the unreliability of something. In speech, people more often use the adjective unreliable. It is uncountable and the opposite of reliability."
+ },
+ "unrivaled": {
+  "mis": [
+   {
+    "w": "The restaurant is unrivaled to any other.",
+    "r": "The restaurant is unrivaled by any other.",
+    "why": "Unrivaled takes by (or in) for the competitor, not to."
+   },
+   {
+    "w": "The hotel has unriveled views.",
+    "r": "The hotel has unrivaled views.",
+    "why": "Spell it unrivaled, from rival, with an a."
+   }
+  ],
+  "u": "Unrivaled means better than all others, with no competitor or equal. It is positive and strong, used in marketing and praise: unrivaled quality, an unrivaled view. American English spells it unrivaled, while British English prefers unrivalled with a double l. It is not usually used with very because it already means the best."
+ },
+ "unstable": {
+  "mis": [
+   {
+    "w": "The table is instable.",
+    "r": "The table is unstable.",
+    "why": "The opposite of stable is unstable, not instable."
+   },
+   {
+    "w": "There is political unstability.",
+    "r": "There is political instability.",
+    "why": "The noun is instability, with in-, while the adjective is unstable."
+   }
+  ],
+  "u": "Unstable describes something likely to change, move or fall, whether it is a physical object, a situation or a person. In news it often appears as politically unstable or an unstable economy. Emotionally unstable is a serious description of someone's mood, so use it carefully. The noun form uses a different prefix: instability."
+ },
+ "upward": {
+  "mis": [
+   {
+    "w": "Prices went upwardly last year.",
+    "r": "Prices went upward last year.",
+    "why": "Upward is already an adverb; upwardly is rare and only appears in upwardly mobile."
+   },
+   {
+    "w": "Profits are going to upward.",
+    "r": "Profits are going upward.",
+    "why": "Upward is an adverb of direction and needs no preposition."
+   }
+  ],
+  "u": "Upward means toward a higher place or level, and it is both an adverb (prices moved upward) and an adjective (an upward trend). In American English it is common as both; British English often prefers upwards for the adverb. It describes direction and trend, and upward mobility means moving to a higher social or economic position."
+ }
+}

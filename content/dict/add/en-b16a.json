@@ -1,0 +1,752 @@
+{
+ "avoidable": {
+  "mis": [
+   {
+    "w": "The delay was avoidible if we had planned better.",
+    "r": "The delay was avoidable if we had planned better.",
+    "why": "The adjective ends in -able, not -ible: avoid + able."
+   },
+   {
+    "w": "These deaths were unavoidable, so the hospital should have acted earlier.",
+    "r": "These deaths were avoidable, so the hospital should have acted earlier.",
+    "why": "Unavoidable means impossible to prevent, which is the opposite of what the sentence needs."
+   }
+  ],
+  "u": "Avoidable describes something bad that could have been stopped with care or better choices, so it often carries a hint of blame: an avoidable error, avoidable costs. It is common in reports about accidents, health and business. Its opposite is unavoidable, used for things nobody could prevent. Preventable is a close match, but avoidable also covers things you could simply steer clear of."
+ },
+ "award": {
+  "mis": [
+   {
+    "w": "She received a award for her research.",
+    "r": "She received an award for her research.",
+    "why": "Award starts with a vowel sound, so the article must be an."
+   },
+   {
+    "w": "He won the award of best actor.",
+    "r": "He won the award for best actor.",
+    "why": "Use for to name what the award recognizes."
+   }
+  ],
+  "u": "An award is something given to recognize achievement, often at a ceremony, and can be a trophy, certificate or money. You win, receive or get one, and the thing it honors follows for: an award for bravery. It is wider than prize, which suggests a competition with a winner, and less physical than trophy. Award-winning works as an adjective before a noun."
+ },
+ "awful": {
+  "mis": [
+   {
+    "w": "I feel awfully today, so I will stay home.",
+    "r": "I feel awful today, so I will stay home.",
+    "why": "After feel as a linking verb, use the adjective awful, not an adverb."
+   },
+   {
+    "w": "The view from the top was awful, so we took many photos.",
+    "r": "The view from the top was amazing, so we took many photos.",
+    "why": "Awful means very bad; it does not mean full of awe."
+   }
+  ],
+  "u": "Awful means very bad or unpleasant, and everyday speakers use it freely for weather, food, news or how they feel. It once meant inspiring awe, but that sense is now rare, so do not use it as praise. An awful lot of is a casual way to say very much. Terrible is similar, while awful sounds slightly milder and more chatty."
+ },
+ "bacteriology": {
+  "mis": [
+   {
+    "w": "She studies bacteriologies at university.",
+    "r": "She studies bacteriology at university.",
+    "why": "Names of sciences are uncountable, so bacteriology has no plural here."
+   },
+   {
+    "w": "Bacteriology is the study about bacteria.",
+    "r": "Bacteriology is the study of bacteria.",
+    "why": "Study takes of before the thing studied."
+   }
+  ],
+  "u": "Bacteriology is the branch of science that studies bacteria, especially those that cause disease. It is uncountable and usually appears in academic or medical settings: a bacteriology lab, a course in bacteriology. The person who works in it is a bacteriologist, and the adjective is bacteriological. It is narrower than microbiology, which also covers viruses and fungi."
+ },
+ "bail": {
+  "mis": [
+   {
+    "w": "He paid a bail to leave jail.",
+    "r": "He paid bail to leave jail.",
+    "why": "In this legal sense bail is uncountable, so it takes no article."
+   },
+   {
+    "w": "She was released with bail until the trial.",
+    "r": "She was released on bail until the trial.",
+    "why": "The fixed phrase is on bail, not with bail."
+   }
+  ],
+  "u": "Bail is money, or a promise to pay it, that lets an accused person stay free until their trial. It is uncountable and takes set verbs: a judge grants or denies bail, and a defendant posts it. People are out on bail, and someone who skips court jumps bail. In the phrase bail out, it also means rescuing a failing company."
+ },
+ "ballot": {
+  "mis": [
+   {
+    "w": "Many people casted a ballot early this year.",
+    "r": "Many people cast a ballot early this year.",
+    "why": "Cast is irregular: its past form is also cast."
+   },
+   {
+    "w": "The union voted for secret ballot on the pay offer.",
+    "r": "The union voted by secret ballot on the pay offer.",
+    "why": "Say by secret ballot to describe the method of voting."
+   }
+  ],
+  "u": "A ballot is the paper, or the whole system, used for voting, often in secret. You cast a ballot, drop it in a ballot box, and officials count the ballots afterwards. A spoiled ballot is one filled in wrongly. Ballot focuses on the act and the paper, while vote can mean a single choice or the result, and poll stresses the election event."
+ },
+ "bark": {
+  "mis": [
+   {
+    "w": "The dog barked me when I came in.",
+    "r": "The dog barked at me when I came in.",
+    "why": "Bark needs at before the person or thing it is aimed at."
+   },
+   {
+    "w": "The dog is barking since this morning.",
+    "r": "The dog has been barking since this morning.",
+    "why": "Since with a continuing action needs the present perfect continuous, not the present continuous."
+   }
+  ],
+  "u": "Bark is the sharp, loud sound a dog makes, and as a verb it takes at for the target: the dog barked at the postman. People can bark too, meaning they speak in a short, harsh voice, usually to give orders: the sergeant barked commands. Bark sounds more aggressive than yap, which is a high, annoying sound from a small dog."
+ },
+ "bathroom": {
+  "mis": [
+   {
+    "w": "Can I go to bathroom, please?",
+    "r": "Can I go to the bathroom, please?",
+    "why": "Bathroom is a countable noun and needs the article the here."
+   },
+   {
+    "w": "There are two bathroom in my house.",
+    "r": "There are two bathrooms in my house.",
+    "why": "After two a countable noun must be plural."
+   }
+  ],
+  "u": "A bathroom is a room with a bath or shower, a sink and often a toilet, though in American English it is also the polite word for a toilet anywhere: Where is the bathroom? In British English people more often say toilet, and public ones are restrooms in the US. Go to the bathroom is a gentle way to refer to using the toilet."
+ },
+ "belong": {
+  "mis": [
+   {
+    "w": "This book is belong to me.",
+    "r": "This book belongs to me.",
+    "why": "Belong is already a verb, so do not add be; use belongs with he, she or it."
+   },
+   {
+    "w": "This house is belonged to my family.",
+    "r": "This house belongs to my family.",
+    "why": "Belong is never used in the passive voice."
+   }
+  ],
+  "u": "Belong has two main uses. With to it shows ownership (the bag belongs to me) or membership (she belongs to the choir). With an adverb or place it says where something is properly kept or fits: the books belong on that shelf. It also describes feeling accepted, as in feel that you belong. It is a state verb, so avoid the continuous form and the passive."
+ },
+ "bicycle": {
+  "mis": [
+   {
+    "w": "I go to school by a bicycle.",
+    "r": "I go to school by bicycle.",
+    "why": "With by for transport, use the bare noun with no article."
+   },
+   {
+    "w": "He drove his bicycle to work.",
+    "r": "He rode his bicycle to work.",
+    "why": "You ride a bicycle; drive is for cars and similar vehicles."
+   }
+  ],
+  "u": "A bicycle is a two-wheeled vehicle you pedal. In conversation most people say bike, keeping bicycle for formal writing, signs and shops: bicycle lane, bicycle helmet. You ride one, park it in a rack, and chain it to a post. Cycle can also be a verb meaning to travel by bicycle, as in she cycles to work."
+ },
+ "biochemist": {
+  "mis": [
+   {
+    "w": "She is biochemist at the lab.",
+    "r": "She is a biochemist at the lab.",
+    "why": "A job title as a singular noun needs the article a."
+   },
+   {
+    "w": "My brother wants to be a biochemistry.",
+    "r": "My brother wants to be a biochemist.",
+    "why": "Biochemistry is the subject; the person is a biochemist."
+   }
+  ],
+  "u": "A biochemist is a scientist who studies the chemical processes inside living things, such as how cells make energy or how drugs affect the body. The subject is biochemistry, and the adjective is biochemical. Biochemists work in universities, hospitals and the pharmaceutical industry. Use a before the word when naming a job: she is a biochemist."
+ },
+ "biologically": {
+  "mis": [
+   {
+    "w": "Biological, men and women are different.",
+    "r": "Biologically, men and women are different.",
+    "why": "An adverb is needed to modify the whole sentence; biological is an adjective."
+   },
+   {
+    "w": "She is biologically mother of the child.",
+    "r": "She is the biological mother of the child.",
+    "why": "Before a noun use the adjective biological, not the adverb."
+   }
+  ],
+  "u": "Biologically is an adverb meaning in terms of biology or living processes. It often opens a sentence to limit a claim to the body, as in biologically, humans need sleep. It also modifies adjectives: biologically related, biologically active. To describe a noun, switch to the adjective, as in a biological parent. It is a formal, scientific word."
+ },
+ "biosphere": {
+  "mis": [
+   {
+    "w": "The biospheres are very fragile.",
+    "r": "The biosphere is very fragile.",
+    "why": "Used for the Earth's whole zone of life, biosphere is singular."
+   },
+   {
+    "w": "Biosphere is the science of living things.",
+    "r": "Biology is the science of living things.",
+    "why": "The biosphere is the zone where life exists, not a field of study."
+   }
+  ],
+  "u": "The biosphere is the thin layer of Earth, including land, water and air, where life exists. It is a big-picture word, mostly singular and preceded by the: pollution threatens the biosphere. A biosphere reserve is a protected area chosen to balance nature and human use. Do not confuse it with biology, the science that studies life, or an ecosystem, which is a much smaller community."
+ },
+ "biosynthesis": {
+  "mis": [
+   {
+    "w": "The biosynthesis of a protein happen in the cell.",
+    "r": "The biosynthesis of a protein happens in the cell.",
+    "why": "The subject biosynthesis is singular, so the verb needs -s."
+   },
+   {
+    "w": "Biosynthesis is the breaking down of molecules.",
+    "r": "Biosynthesis is the building of molecules.",
+    "why": "Biosynthesis builds compounds; breaking them down is catabolism."
+   }
+  ],
+  "u": "Biosynthesis is the process by which living cells build complex molecules from simpler ones, using enzymes. It is an uncountable science term, usually followed by of plus the product: the biosynthesis of proteins. Writers also put the product first, as in cholesterol biosynthesis. It is the building side of metabolism, the opposite of breakdown, which is called catabolism."
+ },
+ "bioterrorism": {
+  "mis": [
+   {
+    "w": "Many bioterrorisms happened last decade.",
+    "r": "Several acts of bioterrorism happened last decade.",
+    "why": "Bioterrorism is uncountable; use acts of to count it."
+   },
+   {
+    "w": "The bioterrorism was arrested at the airport.",
+    "r": "The bioterrorist was arrested at the airport.",
+    "why": "The person is a bioterrorist; bioterrorism is the activity."
+   }
+  ],
+  "u": "Bioterrorism is the deliberate release of harmful germs, toxins or viruses to frighten or hurt people. It is uncountable, so count it with acts of or threats of, and the person responsible is a bioterrorist. The word appears mainly in news, security and public health writing. It is narrower than terrorism in general, and related to biological warfare, which is carried out by states."
+ },
+ "birth": {
+  "mis": [
+   {
+    "w": "She was given birth to a boy last night.",
+    "r": "She gave birth to a boy last night.",
+    "why": "Give birth to is active: the mother is the one who gives."
+   },
+   {
+    "w": "My birth is on the fifth of June.",
+    "r": "My birthday is on the fifth of June.",
+    "why": "Birth is the event of being born; the yearly date is a birthday."
+   }
+  ],
+  "u": "Birth is the event of a baby being born, and it appears in set phrases: give birth to a child, date of birth, at birth, since birth. The mother gives birth, never is given it. It is also used for beginnings, as in the birth of a nation. Do not use it for the yearly celebration, which is a birthday."
+ },
+ "birthday": {
+  "mis": [
+   {
+    "w": "My birthday is in 5 May.",
+    "r": "My birthday is on 5 May.",
+    "why": "Use on with a specific date and in only with months."
+   },
+   {
+    "w": "We will make a birthday party for him.",
+    "r": "We will have a birthday party for him.",
+    "why": "The natural verbs for a party are have, throw or hold, not make."
+   }
+  ],
+  "u": "A birthday is the yearly anniversary of the day someone was born. You say happy birthday as a greeting, and the person has a party, gets presents and blows out candles on a cake. Use on with the date (on 5 May) and in only with the month. Birthday is the day itself, while birth is the event of being born."
+ },
+ "blend": {
+  "mis": [
+   {
+    "w": "Blend the flour to the butter slowly.",
+    "r": "Blend the flour with the butter slowly.",
+    "why": "Blend takes with (or into) for the second item, not to."
+   },
+   {
+    "w": "She easily blended in the crowd.",
+    "r": "She easily blended into the crowd.",
+    "why": "Say blend into or blend in with; blend in alone needs no object."
+   }
+  ],
+  "u": "Blend means to mix things so thoroughly that they become one smooth whole, in cooking, colours, sounds or ideas: blend the eggs with the sugar. Without an object it can mean to look or sound so similar to the surroundings that you are not noticed: blend in with the crowd. Blend is more thorough than mix, and often implies a pleasing result."
+ },
+ "blow": {
+  "mis": [
+   {
+    "w": "The wind blowed the leaves away.",
+    "r": "The wind blew the leaves away.",
+    "why": "Blow is irregular: blew in the past, blown as the participle."
+   },
+   {
+    "w": "She blew the candles off and made a wish.",
+    "r": "She blew the candles out and made a wish.",
+    "why": "Use blow out for putting out a flame."
+   }
+  ],
+  "u": "Blow means to move air, either by wind or by your own breath. The wind blows, you blow on hot soup to cool it, and children blow up balloons. Its past forms are irregular: blew and blown. Many phrasal verbs change the meaning sharply: blow out a candle, blow up a bridge, blow over when trouble passes."
+ },
+ "board": {
+  "mis": [
+   {
+    "w": "The teacher wrote the answer in the board.",
+    "r": "The teacher wrote the answer on the board.",
+    "why": "A surface takes on, not in."
+   },
+   {
+    "w": "The teacher is writing on the board with a chalk.",
+    "r": "The teacher is writing on the board with chalk.",
+    "why": "Chalk is uncountable here, so it takes no article."
+   }
+  ],
+  "u": "In this sense a board is a flat surface for writing or fixing information, such as the board in a classroom or a board in the office where notices are pinned. You write on it, using on rather than in. Whiteboards take markers and blackboards take chalk. Board has other meanings, like a committee or a plank of wood, so context matters."
+ },
+ "boardinghouse": {
+  "mis": [
+   {
+    "w": "We booked a luxury boardinghouse with a spa.",
+    "r": "We booked a luxury hotel with a spa.",
+    "why": "A boardinghouse is a modest private house with rooms, not a luxury hotel."
+   },
+   {
+    "w": "He lives at boardinghouse since 2010.",
+    "r": "He has lived in a boardinghouse since 2010.",
+    "why": "Use the present perfect with since, and add the article a."
+   }
+  ],
+  "u": "A boardinghouse is a private house where guests pay for a room and usually meals, often for weeks or months. The word feels historical, linked to workers and students in earlier times. It is cheaper and more personal than a hotel, and differs from a guesthouse, which is more often for short holiday stays. A woman running one was a landlady."
+ },
+ "bodywork": {
+  "mis": [
+   {
+    "w": "My car needs two bodyworks.",
+    "r": "My car needs a lot of bodywork.",
+    "why": "Bodywork is uncountable, so it has no plural or number."
+   },
+   {
+    "w": "The mechanic repaired the bodywork of the engine.",
+    "r": "The mechanic repaired the engine.",
+    "why": "Bodywork is the outer shell of a vehicle, not its engine."
+   }
+  ],
+  "u": "Bodywork is the outer metal or plastic shell of a vehicle, not the engine or the interior. It is uncountable: the bodywork was scratched, a garage that does bodywork. Repairs and paint on that shell are bodywork jobs. The word is mainly British. In American English people more often say the body of the car or auto body."
+ },
+ "bone": {
+  "mis": [
+   {
+    "w": "He broke his arm's bone in the fall.",
+    "r": "He broke a bone in his arm in the fall.",
+    "why": "Describe the location with in his arm, not with a possessive form."
+   },
+   {
+    "w": "I have a fish bone stuck on my throat.",
+    "r": "I have a fish bone stuck in my throat.",
+    "why": "Something lodged inside the throat takes in."
+   }
+  ],
+  "u": "A bone is one of the hard pieces that form the skeleton. It is countable (she has a broken bone) but also used for the material in general: bone is mostly calcium. People break, fracture or set a bone. Meat on the bone and fish bones are common food phrases. A bone to pick with someone is an idiom for a complaint."
+ },
+ "borrow": {
+  "mis": [
+   {
+    "w": "Can you borrow me your pen?",
+    "r": "Can you lend me your pen?",
+    "why": "The giver lends; the receiver borrows."
+   },
+   {
+    "w": "I borrowed my friend twenty dollars.",
+    "r": "I borrowed twenty dollars from my friend.",
+    "why": "Borrow takes from before the person who gives it."
+   }
+  ],
+  "u": "Borrow means to take something from someone with the promise to give it back. You borrow from the lender: she borrowed a book from the library. It is the opposite of lend, which describes the giver: please lend me your pen. Learners mix the two often. Borrowed money may carry interest, and a borrowed idea suggests it was not original."
+ },
+ "boss": {
+  "mis": [
+   {
+    "w": "The boss asked me do overtime.",
+    "r": "The boss asked me to do overtime.",
+    "why": "Ask someone takes to plus the base verb."
+   },
+   {
+    "w": "I will tell about it to my boss.",
+    "r": "I will tell my boss about it.",
+    "why": "Tell takes the listener directly, without to."
+   }
+  ],
+  "u": "A boss is the person who directs your work and has authority over you. The word is casual and common in speech, whereas manager or supervisor sounds more formal. Employees talk about my boss without a name, and a bossy person is someone who gives orders too much. Boss can also be a verb: boss someone around means to keep telling them what to do."
+ },
+ "botanist": {
+  "mis": [
+   {
+    "w": "She is a botanic who studies tropical flowers.",
+    "r": "She is a botanist who studies tropical flowers.",
+    "why": "Botanic is an adjective; the person is a botanist."
+   },
+   {
+    "w": "My uncle is a botany at the museum.",
+    "r": "My uncle is a botanist at the museum.",
+    "why": "Botany is the subject, so a person needs the ending -ist."
+   }
+  ],
+  "u": "A botanist is a scientist who studies plants, including how they grow, reproduce and relate to their environment. The field is botany and the adjective is botanical, as in botanical gardens. Botanists work in universities, museums and conservation groups, and an amateur botanist studies plants as a hobby. A gardener cares for plants, but a botanist researches them."
+ },
+ "bottom": {
+  "mis": [
+   {
+    "w": "The answer is in the bottom of the page.",
+    "r": "The answer is at the bottom of the page.",
+    "why": "Use at for the position at the end of a page, and keep the article the."
+   },
+   {
+    "w": "The key fell to bottom of the lake.",
+    "r": "The key fell to the bottom of the lake.",
+    "why": "Bottom needs the article the before of the lake."
+   }
+  ],
+  "u": "Bottom is the lowest part of something, or the surface on which it rests: the bottom of the page, the bottom of a glass. Use at with a position and to when something moves there. It also means last in a ranking (bottom of the class) and appears in idioms like rock bottom, a very low point, and the bottom line, the main fact."
+ },
+ "bounce": {
+  "mis": [
+   {
+    "w": "She bounced back after to lose her job.",
+    "r": "She bounced back after losing her job.",
+    "why": "After is followed by an -ing form, not to plus a verb."
+   },
+   {
+    "w": "The light bounced of the mirror.",
+    "r": "The light bounced off the mirror.",
+    "why": "Use off for a surface that sends something back."
+   }
+  ],
+  "u": "Bounce describes moving back up after hitting a surface, as a ball does. In everyday English it also describes recovery: markets bounce back, and a person bounces back from illness or failure. Bounce ideas off someone means to test them in conversation. With a surface, use off: the sound bounced off the walls. Bounce suggests faster, springier recovery than recover."
+ },
+ "bowl": {
+  "mis": [
+   {
+    "w": "I ate a bowl rice for lunch.",
+    "r": "I ate a bowl of rice for lunch.",
+    "why": "Name the contents with of after a container."
+   },
+   {
+    "w": "She poured the soup into a plate.",
+    "r": "She poured the soup into a bowl.",
+    "why": "A flat plate cannot hold liquid; soup goes in a bowl."
+   }
+  ],
+  "u": "A bowl is a round, open container for food or liquid, deeper than a plate. It also measures the amount inside: a bowl of rice, two bowls of soup. Different bowls have different jobs, like a mixing bowl for baking or a fruit bowl on the table. Cereal and soup go in bowls, while steaks go on plates."
+ },
+ "breach": {
+  "mis": [
+   {
+    "w": "There was a breach on the contract.",
+    "r": "There was a breach of the contract.",
+    "why": "The noun breach takes of before the rule or agreement broken."
+   },
+   {
+    "w": "The company did a breach of the law.",
+    "r": "The company committed a breach of the law.",
+    "why": "The usual verb with breach is commit, not do."
+   }
+  ],
+  "u": "A breach is a failure to keep a law, rule or agreement, as in breach of contract or a security breach. It always asks for of before what was broken. It sounds formal and appears in law, business and IT: a data breach exposes private information. People commit or are in breach of something. It is stronger than a simple mistake."
+ },
+ "brick": {
+  "mis": [
+   {
+    "w": "The wall was built by bricks.",
+    "r": "The wall was built of bricks.",
+    "why": "Use of or from for the material, not by."
+   },
+   {
+    "w": "We need three brick for the path.",
+    "r": "We need three bricks for the path.",
+    "why": "After a number, a countable noun is plural."
+   }
+  ],
+  "u": "A brick is a hard block of baked clay used to build walls and houses. It is countable when you count the pieces (we need fifty bricks) and often uncountable as a material: a house made of brick. It also works like an adjective in brick wall and brick house. Brick by brick means doing something slowly, one small step at a time."
+ },
+ "brimstone": {
+  "mis": [
+   {
+    "w": "The brimstones smelled terrible.",
+    "r": "The brimstone smelled terrible.",
+    "why": "Brimstone is an uncountable substance, so it has no plural."
+   },
+   {
+    "w": "Brimstone is the normal word in a modern chemistry lab.",
+    "r": "Sulfur is the normal word in a modern chemistry lab.",
+    "why": "Brimstone is old and biblical; science uses sulfur."
+   }
+  ],
+  "u": "Brimstone is an old word for sulfur, the yellow substance that burns with a sharp smell. Today it appears mostly in the phrase fire and brimstone, which comes from the Bible and describes hell or divine punishment. A fire-and-brimstone sermon is a fierce one about sin. In science and daily life, use sulfur instead."
+ },
+ "broadband": {
+  "mis": [
+   {
+    "w": "We have a broadband in our house.",
+    "r": "We have broadband in our house.",
+    "why": "Broadband is uncountable and takes no article."
+   },
+   {
+    "w": "The broadband here is very slowly.",
+    "r": "The broadband here is very slow.",
+    "why": "After be, use the adjective slow, not the adverb."
+   }
+  ],
+  "u": "Broadband is fast, always-on internet access, usually carried by cable, fibre or phone lines, as opposed to old dial-up. It is uncountable: do you have broadband at home? You also describe it by speed or provider: fast broadband, a broadband package. The word can work like an adjective, as in broadband connection. People compare broadband plans on speed and price."
+ },
+ "bronchus": {
+  "mis": [
+   {
+    "w": "The doctor checked both bronchus.",
+    "r": "The doctor checked both bronchi.",
+    "why": "The plural of bronchus is bronchi."
+   },
+   {
+    "w": "She has a bronchus infection.",
+    "r": "She has a bronchial infection.",
+    "why": "Use the adjective bronchial before another noun."
+   }
+  ],
+  "u": "A bronchus is one of the two main air tubes that split from the windpipe and lead into the lungs. Its plural is bronchi, and the adjective is bronchial, as in bronchial tubes. Each bronchus divides into smaller branches called bronchioles. The word is anatomical and rare outside medicine. Bronchitis is the inflammation of these tubes."
+ },
+ "burn": {
+  "mis": [
+   {
+    "w": "The toast smells burn.",
+    "r": "The toast smells burnt.",
+    "why": "After smells you need an adjective: burnt or burned."
+   },
+   {
+    "w": "She burned her tongue by hot tea.",
+    "r": "She burned her tongue on hot tea.",
+    "why": "Use on for touching something hot."
+   }
+  ],
+  "u": "Burn means to damage or destroy something with fire or heat. It can be transitive (he burned the letter) or intransitive (the wood burned for hours). Past forms are burned in American and burnt in British English, and burnt is common as an adjective. Burn down means destroyed completely, burn out means exhausted, and a burn is also the injury itself."
+ },
+ "button": {
+  "mis": [
+   {
+    "w": "Please push the button of start.",
+    "r": "Please push the start button.",
+    "why": "In English the modifier goes before the noun, not after with of."
+   },
+   {
+    "w": "I sewed the button in my shirt.",
+    "r": "I sewed the button on my shirt.",
+    "why": "A button is attached on a garment, not in it."
+   }
+  ],
+  "u": "A button is a small disc sewn on clothing to fasten it, or a part of a machine or screen that you press to start something. You press or push a button, and button up means to close a coat or shirt. It is also a belly button. A switch is moved, a knob is turned, but a button is pressed."
+ },
+ "cardiomyopathy": {
+  "mis": [
+   {
+    "w": "He suffers cardiomyopathy and takes pills.",
+    "r": "He suffers from cardiomyopathy and takes pills.",
+    "why": "Suffer needs from before the illness."
+   },
+   {
+    "w": "Cardiomyopathy is a heart attack caused by a blocked artery.",
+    "r": "Cardiomyopathy is a disease of the heart muscle.",
+    "why": "A heart attack is a blocked artery; cardiomyopathy weakens the muscle itself."
+   }
+  ],
+  "u": "Cardiomyopathy is a disease in which the heart muscle becomes weak, thick or stiff and pumps blood poorly. It comes in types named by how the muscle changes, such as dilated or hypertrophic cardiomyopathy. It can be inherited or follow infection and other causes. The word is medical and uncountable in general use, though cardiomyopathies appears when types are listed."
+ },
+ "care": {
+  "mis": [
+   {
+    "w": "She takes care about her mother.",
+    "r": "She takes care of her mother.",
+    "why": "The fixed phrase is take care of."
+   },
+   {
+    "w": "She gave her plants many cares.",
+    "r": "She gave her plants a lot of care.",
+    "why": "In this sense care is uncountable, so it takes much or a lot of."
+   }
+  ],
+  "u": "Care here means the work of looking after people, animals or things so they stay healthy or in good condition: child care, medical care, plant care. It is uncountable. Take care of means look after, and handle with care means be gentle. As a verb, care for someone can mean to look after them or to like them. Care also names worry, though that sense is less common."
+ },
+ "careful": {
+  "mis": [
+   {
+    "w": "Be careful for the hot water.",
+    "r": "Be careful with the hot water.",
+    "why": "Careful takes with or of, not for."
+   },
+   {
+    "w": "She is a carefull driver.",
+    "r": "She is a careful driver.",
+    "why": "The adjective has only one l at the end."
+   }
+  ],
+  "u": "Careful describes someone who thinks about what they are doing to avoid mistakes or harm, or work done that way. It is followed by with (a thing), about (a decision), of (a danger) or by to plus a verb: be careful not to spill it. It differs from cautious, which stresses avoiding risk. Careful driver, careful planning and careful consideration are common pairs."
+ },
+ "carefully": {
+  "mis": [
+   {
+    "w": "Please drive careful in the rain.",
+    "r": "Please drive carefully in the rain.",
+    "why": "A verb is modified by an adverb, so use carefully."
+   },
+   {
+    "w": "Be carefully with the glass.",
+    "r": "Be careful with the glass.",
+    "why": "After be you need the adjective careful."
+   }
+  ],
+  "u": "Carefully is the adverb of careful. It describes how an action is done, with attention and focus: read the instructions carefully, drive carefully. It often follows the verb, or stands before a past participle: a carefully planned trip. Do not use it after be; there you need careful. Closely and attentively overlap, but carefully is the most general."
+ },
+ "carpet": {
+  "mis": [
+   {
+    "w": "We bought a new carpets for the room.",
+    "r": "We bought a new carpet for the room.",
+    "why": "A is used with a singular noun, so keep carpet singular."
+   },
+   {
+    "w": "The children are sitting on carpet.",
+    "r": "The children are sitting on the carpet.",
+    "why": "A specific known carpet needs the."
+   }
+  ],
+  "u": "A carpet is a thick covering made of woven or tufted fibre that is fixed over a whole floor, or a large rug. It is countable when it is a separate piece and uncountable as a material: we need new carpet. A rug is smaller and loose. The red carpet is used for a special welcome, and sweep something under the carpet means hide a problem."
+ },
+ "cartography": {
+  "mis": [
+   {
+    "w": "She works as a cartography.",
+    "r": "She works as a cartographer.",
+    "why": "The person is a cartographer; cartography is the field."
+   },
+   {
+    "w": "Cartographies is a difficult subject.",
+    "r": "Cartography is a difficult subject.",
+    "why": "Names of fields are uncountable and take a singular verb."
+   }
+  ],
+  "u": "Cartography is the art and science of making maps and charts. It covers surveying, design and, today, digital tools like GIS. The person is a cartographer, and the adjective is cartographic. It is uncountable, so no plural is needed. People use it for professional contexts, whereas mapmaking is the plain everyday synonym."
+ },
+ "castle": {
+  "mis": [
+   {
+    "w": "We visited a castle in the hill.",
+    "r": "We visited a castle on the hill.",
+    "why": "A building on the top of a hill takes on."
+   },
+   {
+    "w": "The knights lived in a castel.",
+    "r": "The knights lived in a castle.",
+    "why": "Check the spelling: castle ends in -tle, with a silent t."
+   }
+  ],
+  "u": "A castle is a large, strongly built medieval building with thick walls and towers, made to defend a lord and his people against attack. It was also the home of a noble family. Castles are described with walls, towers and a moat. A fortress is a more purely military building, while a palace is a grand residence without a defensive purpose."
+ },
+ "causality": {
+  "mis": [
+   {
+    "w": "Hundreds of causalities were reported after the flood.",
+    "r": "Hundreds of casualties were reported after the flood.",
+    "why": "Casualties means people hurt or killed; causality is about cause and effect."
+   },
+   {
+    "w": "There is a causality of the disease.",
+    "r": "There is a cause of the disease.",
+    "why": "Causality is the relationship; the thing that produces an effect is a cause."
+   }
+  ],
+  "u": "Causality is the relationship between a cause and its effect, a key idea in science, law and philosophy. It is uncountable and often paired with correlation, since two things moving together does not prove one causes the other. You establish or prove causality. Do not confuse it with casualty, a person injured in an accident or war."
+ },
+ "cause": {
+  "mis": [
+   {
+    "w": "The storm caused me be late.",
+    "r": "The storm caused me to be late.",
+    "why": "Cause someone takes to plus a verb, not the bare verb."
+   },
+   {
+    "w": "The delay was caused of heavy rain.",
+    "r": "The delay was caused by heavy rain.",
+    "why": "The passive takes by for the agent or reason."
+   }
+  ],
+  "u": "Cause means to make something happen, usually something unwelcome. It takes a direct object: smoking causes cancer, the rain caused delays. With a person, add to: it caused her to leave. The passive uses by: the fire was caused by a spark. Unlike make, it names a result, not forced action. Cause is a noun too, meaning the reason something happens."
+ },
+ "celebrate": {
+  "mis": [
+   {
+    "w": "We celebrated for her birthday at a restaurant.",
+    "r": "We celebrated her birthday at a restaurant.",
+    "why": "Celebrate takes the event directly, without for."
+   },
+   {
+    "w": "We will celebrate a party on Saturday.",
+    "r": "We will have a party on Saturday.",
+    "why": "You celebrate an occasion, but you hold or have a party."
+   }
+  ],
+  "u": "Celebrate means to do something enjoyable for a special event, such as a birthday, a win or a holiday. The object is the occasion, not the party: celebrate her promotion. A party is something you have, and celebrating can also be quiet, like a dinner. For solemn events people use commemorate, which remembers the past."
+ },
+ "cerebellum": {
+  "mis": [
+   {
+    "w": "The cerebellum control balance.",
+    "r": "The cerebellum controls balance.",
+    "why": "The subject the cerebellum is singular, so the verb ends in -s."
+   },
+   {
+    "w": "We use the cerebellum to think and speak.",
+    "r": "We use the cerebrum to think and speak.",
+    "why": "Thought and speech come from the cerebrum; the cerebellum handles balance and coordination."
+   }
+  ],
+  "u": "The cerebellum is the part of the brain at the back, under the main hemispheres, that coordinates balance, posture and smooth movement. The Latin name means little brain. Damage to it can cause shaky movements and difficulty walking in a straight line. Its plural is cerebella or cerebellums. Do not confuse it with the cerebrum, the large front part used for thinking."
+ },
+ "certainly": {
+  "mis": [
+   {
+    "w": "I am certainly that he will come.",
+    "r": "I am certain that he will come.",
+    "why": "After be, the adjective certain is needed; certainly is an adverb."
+   },
+   {
+    "w": "He is certainly to win the race.",
+    "r": "He is certain to win the race.",
+    "why": "Use certain, not certainly, in be certain to."
+   }
+  ],
+  "u": "Certainly is an adverb meaning without doubt or of course. It adds strong confidence: I will certainly come. It also works as a polite reply to a request: Could you help? Certainly. Certainly not is a firm refusal. It goes before the main verb but after be: she is certainly right. Surely often asks for agreement, while certainly states a fact."
+ },
+ "chapel": {
+  "mis": [
+   {
+    "w": "We went to the chapel for pray.",
+    "r": "We went to the chapel to pray.",
+    "why": "Purpose after a noun uses to plus a verb, not for plus a verb."
+   },
+   {
+    "w": "They got married at chapel.",
+    "r": "They got married in the chapel.",
+    "why": "A specific building needs the article, and in fits a building."
+   }
+  ],
+  "u": "A chapel is a small place of worship, often within a larger building such as a hospital, school, prison or big church. It can also be a separate small church. People hold weddings, funerals and quiet services there. A chapel is smaller and more intimate than a church or cathedral, and many have a particular community or purpose."
+ },
+ "character": {
+  "mis": [
+   {
+    "w": "She is a funny character on this film.",
+    "r": "She is a funny character in this film.",
+    "why": "Use in for a role within a film or book."
+   },
+   {
+    "w": "He has a very strong characters.",
+    "r": "He has a very strong character.",
+    "why": "In this sense character is singular after a strong."
+   }
+  ],
+  "u": "Character has two main meanings. It is a person in a book, film or play: the main character. It is also the set of qualities that make a person different from others: she has a kind, strong character. In the first sense it is countable, and in the second it is usually singular. In character and out of character mean typical or not typical of someone."
+ }
+}

@@ -1,0 +1,868 @@
+{
+ "total": 87.5,
+ "areas": {
+  "vocab": {
+   "name": "Kho từ",
+   "score": 66.6,
+   "coverage": 66.6,
+   "pass": 100,
+   "errors": 0,
+   "parts": [
+    {
+     "k": "từ#loại duy nhất",
+     "have": 10662,
+     "std": 20000,
+     "w": 25,
+     "future": false
+    },
+    {
+     "k": "IPA·nghĩa·định nghĩa·ví dụ·CEFR",
+     "have": 10662,
+     "std": 10662,
+     "w": 20,
+     "future": false
+    },
+    {
+     "k": "collocation",
+     "have": 10622,
+     "std": 20000,
+     "w": 12,
+     "future": false
+    },
+    {
+     "k": "đồng nghĩa",
+     "have": 8409,
+     "std": 20000,
+     "w": 8,
+     "future": false
+    },
+    {
+     "k": "IPA Mỹ",
+     "have": 10649,
+     "std": 20000,
+     "w": 5,
+     "future": false
+    },
+    {
+     "k": "ảnh theo nghĩa",
+     "have": 8629,
+     "std": 20000,
+     "w": 15,
+     "future": false
+    },
+    {
+     "k": "C2",
+     "have": 1345,
+     "std": 1000,
+     "w": 10,
+     "future": false
+    },
+    {
+     "k": "A1",
+     "have": 871,
+     "std": 1000,
+     "w": 5,
+     "future": false
+    }
+   ]
+  },
+  "grammar": {
+   "name": "Ngữ pháp",
+   "score": 80.9,
+   "coverage": 80.9,
+   "pass": 100,
+   "errors": 0,
+   "parts": [
+    {
+     "k": "bài A1",
+     "have": 15,
+     "std": 15,
+     "w": 8,
+     "future": false
+    },
+    {
+     "k": "bài A2",
+     "have": 15,
+     "std": 15,
+     "w": 8,
+     "future": false
+    },
+    {
+     "k": "bài B1",
+     "have": 30,
+     "std": 30,
+     "w": 8,
+     "future": false
+    },
+    {
+     "k": "bài B2",
+     "have": 27,
+     "std": 27,
+     "w": 8,
+     "future": false
+    },
+    {
+     "k": "bài C1",
+     "have": 15,
+     "std": 15,
+     "w": 8,
+     "future": false
+    },
+    {
+     "k": "bài C2",
+     "have": 10,
+     "std": 10,
+     "w": 8,
+     "future": true
+    },
+    {
+     "k": "trắc nghiệm",
+     "have": 1615,
+     "std": 3000,
+     "w": 20,
+     "future": false
+    },
+    {
+     "k": "tự luận",
+     "have": 1643,
+     "std": 3000,
+     "w": 20,
+     "future": false
+    },
+    {
+     "k": "kho điểm ngữ pháp",
+     "have": 300,
+     "std": 300,
+     "w": 12,
+     "future": false
+    },
+    {
+     "k": "điểm đã có bài đúng cấp",
+     "have": 221,
+     "std": 300,
+     "w": 12,
+     "future": false
+    }
+   ]
+  },
+  "comm": {
+   "name": "Giao tiếp",
+   "score": 89.7,
+   "coverage": 89.7,
+   "pass": 100,
+   "errors": 0,
+   "parts": [
+    {
+     "k": "cuộc gọi Ama/Carlos",
+     "have": 60,
+     "std": 60,
+     "w": 20,
+     "future": false
+    },
+    {
+     "k": "roleplay",
+     "have": 60,
+     "std": 60,
+     "w": 20,
+     "future": false
+    },
+    {
+     "k": "tình huống Play & Speak",
+     "have": 40,
+     "std": 40,
+     "w": 20,
+     "future": false
+    },
+    {
+     "k": "mục gold (giải thích cách dùng)",
+     "have": 484,
+     "std": 1000,
+     "w": 20,
+     "future": false
+    },
+    {
+     "k": "sổ mẫu câu theo chức năng",
+     "have": 100,
+     "std": 100,
+     "w": 20,
+     "future": true
+    }
+   ]
+  },
+  "skills": {
+   "name": "4 kỹ năng",
+   "score": 99.8,
+   "coverage": 99.8,
+   "pass": 100,
+   "errors": 0,
+   "parts": [
+    {
+     "k": "Nghe: bộ bài",
+     "have": 80,
+     "std": 80,
+     "w": 15,
+     "future": false
+    },
+    {
+     "k": "Đọc: bài",
+     "have": 728,
+     "std": 600,
+     "w": 15,
+     "future": false
+    },
+    {
+     "k": "Đọc ngắn A1",
+     "have": 128,
+     "std": 80,
+     "w": 3,
+     "future": true
+    },
+    {
+     "k": "Đọc ngắn A2",
+     "have": 80,
+     "std": 80,
+     "w": 3,
+     "future": false
+    },
+    {
+     "k": "Đọc ngắn B1",
+     "have": 75,
+     "std": 80,
+     "w": 3,
+     "future": false
+    },
+    {
+     "k": "Đọc ngắn B2",
+     "have": 87,
+     "std": 80,
+     "w": 3,
+     "future": false
+    },
+    {
+     "k": "Đọc ngắn C1",
+     "have": 84,
+     "std": 80,
+     "w": 3,
+     "future": false
+    },
+    {
+     "k": "Đọc ngắn C2",
+     "have": 165,
+     "std": 80,
+     "w": 3,
+     "future": true
+    },
+    {
+     "k": "Nói: chủ đề",
+     "have": 70,
+     "std": 60,
+     "w": 10,
+     "future": false
+    },
+    {
+     "k": "Nói: câu trả lời mẫu",
+     "have": 680,
+     "std": 600,
+     "w": 10,
+     "future": false
+    },
+    {
+     "k": "Viết: bài mẫu",
+     "have": 402,
+     "std": 400,
+     "w": 18,
+     "future": false
+    },
+    {
+     "k": "trung gian (mediation)",
+     "have": 30,
+     "std": 30,
+     "w": 14,
+     "future": true
+    }
+   ]
+  },
+  "exam": {
+   "name": "Đề thi",
+   "score": 94.1,
+   "coverage": 94.1,
+   "pass": 100,
+   "errors": 0,
+   "parts": [
+    {
+     "k": "IELTS Listening",
+     "have": 800,
+     "std": 800,
+     "w": 5,
+     "future": false
+    },
+    {
+     "k": "IELTS Reading AC",
+     "have": 600,
+     "std": 800,
+     "w": 5,
+     "future": false
+    },
+    {
+     "k": "IELTS Reading GT",
+     "have": 280,
+     "std": 400,
+     "w": 5,
+     "future": false
+    },
+    {
+     "k": "IELTS Writing Task 2",
+     "have": 108,
+     "std": 200,
+     "w": 5,
+     "future": false
+    },
+    {
+     "k": "IELTS Writing Task 1 Academic",
+     "have": 68,
+     "std": 80,
+     "w": 5,
+     "future": false
+    },
+    {
+     "k": "TOEIC Listening",
+     "have": 1000,
+     "std": 1000,
+     "w": 5,
+     "future": false
+    },
+    {
+     "k": "TOEIC Reading",
+     "have": 1000,
+     "std": 1000,
+     "w": 5,
+     "future": false
+    },
+    {
+     "k": "TOEIC Speaking & Writing",
+     "have": 190,
+     "std": 190,
+     "w": 5,
+     "future": false
+    },
+    {
+     "k": "TOEFL Reading",
+     "have": 500,
+     "std": 500,
+     "w": 5,
+     "future": false
+    },
+    {
+     "k": "TOEFL Listening",
+     "have": 470,
+     "std": 400,
+     "w": 5,
+     "future": false
+    },
+    {
+     "k": "TOEFL Writing",
+     "have": 212,
+     "std": 200,
+     "w": 5,
+     "future": false
+    },
+    {
+     "k": "TOEFL Speaking",
+     "have": 296,
+     "std": 300,
+     "w": 5,
+     "future": false
+    },
+    {
+     "k": "Cambridge A2",
+     "have": 6,
+     "std": 6,
+     "w": 8,
+     "future": true
+    },
+    {
+     "k": "Cambridge B1",
+     "have": 6,
+     "std": 6,
+     "w": 8,
+     "future": true
+    },
+    {
+     "k": "Cambridge B2",
+     "have": 6,
+     "std": 6,
+     "w": 8,
+     "future": true
+    },
+    {
+     "k": "Cambridge C1",
+     "have": 6,
+     "std": 6,
+     "w": 8,
+     "future": true
+    },
+    {
+     "k": "Cambridge C2",
+     "have": 6,
+     "std": 6,
+     "w": 8,
+     "future": true
+    }
+   ]
+  },
+  "quality": {
+   "name": "Chất lượng đề",
+   "score": 96.6,
+   "coverage": 96.6,
+   "pass": 100,
+   "errors": 0,
+   "parts": [
+    {
+     "k": "đáp án cân bằng vị trí (lệch ≤ 3 %)",
+     "have": 100,
+     "std": 100,
+     "w": 15,
+     "future": false
+    },
+    {
+     "k": "đáp án đúng không lộ qua độ dài (≤ 10 %)",
+     "have": 100,
+     "std": 100,
+     "w": 20,
+     "future": false
+    },
+    {
+     "k": "lời giải riêng từng câu (rập khuôn ≤ 2 %)",
+     "have": 95,
+     "std": 100,
+     "w": 15,
+     "future": false
+    },
+    {
+     "k": "không trùng câu / đáp án nhiễu trùng",
+     "have": 95.4,
+     "std": 100,
+     "w": 15,
+     "future": false
+    },
+    {
+     "k": "qua giám khảo LLM (mẫu ≥ 1.500)",
+     "have": 94.4,
+     "std": 100,
+     "w": 35,
+     "future": true
+    }
+   ]
+  },
+  "lkf": {
+   "name": "Khung Can-do",
+   "score": 82.9,
+   "coverage": 82.9,
+   "pass": 100,
+   "errors": 0,
+   "parts": [
+    {
+     "k": "mục tiêu LKF tự soạn",
+     "have": 585,
+     "std": 600,
+     "w": 25,
+     "future": false
+    },
+    {
+     "k": "ô kỹ năng × cấp đủ ≥ 15",
+     "have": 36,
+     "std": 36,
+     "w": 15,
+     "future": false
+    },
+    {
+     "k": "nội dung có lo hợp lệ",
+     "have": 12215,
+     "std": 12219,
+     "w": 35,
+     "future": false
+    },
+    {
+     "k": "mục tiêu đã có nội dung luyện",
+     "have": 205,
+     "std": 600,
+     "w": 25,
+     "future": false
+    }
+   ]
+  },
+  "learn": {
+   "name": "Dễ học – dễ nhớ",
+   "score": 94,
+   "coverage": 94,
+   "pass": 100,
+   "errors": 0,
+   "parts": [
+    {
+     "k": "Ngữ pháp",
+     "have": 97.4,
+     "std": 100,
+     "w": 25,
+     "future": false
+    },
+    {
+     "k": "Bài lộ trình",
+     "have": 100,
+     "std": 100,
+     "w": 25,
+     "future": false
+    },
+    {
+     "k": "Bộ từ",
+     "have": 82.6,
+     "std": 100,
+     "w": 25,
+     "future": false
+    },
+    {
+     "k": "Kỹ năng",
+     "have": 96.1,
+     "std": 100,
+     "w": 25,
+     "future": false
+    }
+   ]
+  },
+  "i18n": {
+   "name": "i18n",
+   "score": 83.2,
+   "coverage": 83.2,
+   "pass": 100,
+   "errors": 0,
+   "parts": [
+    {
+     "k": "ngôn ngữ đạt i18n-qa",
+     "have": 13,
+     "std": 13,
+     "w": 45,
+     "future": false
+    },
+    {
+     "k": "nhãn ngắn dịch tay",
+     "have": 12.3,
+     "std": 13,
+     "w": 10,
+     "future": false
+    },
+    {
+     "k": "gói nghĩa từ theo ngôn ngữ",
+     "have": 6.7,
+     "std": 13,
+     "w": 20,
+     "future": false
+    },
+    {
+     "k": "điểm bản xứ (native-score/5)",
+     "have": 3.7,
+     "std": 5,
+     "w": 25,
+     "future": true
+    }
+   ]
+  },
+  "target:es": {
+   "name": "Đích es",
+   "score": 100,
+   "coverage": 100,
+   "pass": 100,
+   "errors": 0,
+   "parts": [
+    {
+     "k": "từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4)",
+     "have": 3068,
+     "std": 3000,
+     "w": 30,
+     "future": true
+    },
+    {
+     "k": "điểm ngữ pháp A1–B2",
+     "have": 165,
+     "std": 165,
+     "w": 10,
+     "future": true
+    },
+    {
+     "k": "câu điền từ (3/điểm)",
+     "have": 495,
+     "std": 495,
+     "w": 15,
+     "future": true
+    },
+    {
+     "k": "mục Can-do (15 ngôn ngữ)",
+     "have": 165,
+     "std": 150,
+     "w": 10,
+     "future": true
+    },
+    {
+     "k": "cuộc gọi AI A1→B2+",
+     "have": 24,
+     "std": 24,
+     "w": 10,
+     "future": true
+    },
+    {
+     "k": "chủ đề phát âm",
+     "have": 8,
+     "std": 8,
+     "w": 5,
+     "future": true
+    },
+    {
+     "k": "kiểm tra cấp độ trong khóa",
+     "have": 40,
+     "std": 40,
+     "w": 8,
+     "future": true
+    }
+   ]
+  },
+  "target:fr": {
+   "name": "Đích fr",
+   "score": 100,
+   "coverage": 100,
+   "pass": 100,
+   "errors": 0,
+   "parts": [
+    {
+     "k": "từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4)",
+     "have": 3063,
+     "std": 3000,
+     "w": 30,
+     "future": true
+    },
+    {
+     "k": "điểm ngữ pháp A1–B2",
+     "have": 168,
+     "std": 165,
+     "w": 10,
+     "future": true
+    },
+    {
+     "k": "câu điền từ (3/điểm)",
+     "have": 504,
+     "std": 495,
+     "w": 15,
+     "future": true
+    },
+    {
+     "k": "mục Can-do (15 ngôn ngữ)",
+     "have": 168,
+     "std": 150,
+     "w": 10,
+     "future": true
+    },
+    {
+     "k": "cuộc gọi AI A1→B2+",
+     "have": 37,
+     "std": 24,
+     "w": 10,
+     "future": true
+    },
+    {
+     "k": "chủ đề phát âm",
+     "have": 12,
+     "std": 8,
+     "w": 5,
+     "future": true
+    },
+    {
+     "k": "kiểm tra cấp độ trong khóa",
+     "have": 40,
+     "std": 40,
+     "w": 8,
+     "future": true
+    }
+   ]
+  },
+  "target:ja": {
+   "name": "Đích ja",
+   "score": 100,
+   "coverage": 100,
+   "pass": 100,
+   "errors": 0,
+   "parts": [
+    {
+     "k": "từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4)",
+     "have": 3649,
+     "std": 3000,
+     "w": 30,
+     "future": true
+    },
+    {
+     "k": "điểm ngữ pháp A1–B2",
+     "have": 263,
+     "std": 165,
+     "w": 10,
+     "future": true
+    },
+    {
+     "k": "câu điền từ (3/điểm)",
+     "have": 906,
+     "std": 495,
+     "w": 15,
+     "future": true
+    },
+    {
+     "k": "mục Can-do (15 ngôn ngữ)",
+     "have": 187,
+     "std": 150,
+     "w": 10,
+     "future": true
+    },
+    {
+     "k": "cuộc gọi AI A1→B2+",
+     "have": 24,
+     "std": 24,
+     "w": 10,
+     "future": true
+    },
+    {
+     "k": "chủ đề phát âm",
+     "have": 8,
+     "std": 8,
+     "w": 5,
+     "future": true
+    },
+    {
+     "k": "kiểm tra cấp độ trong khóa",
+     "have": 40,
+     "std": 40,
+     "w": 8,
+     "future": true
+    }
+   ]
+  },
+  "target:ko": {
+   "name": "Đích ko",
+   "score": 87.4,
+   "coverage": 87.4,
+   "pass": 100,
+   "errors": 0,
+   "parts": [
+    {
+     "k": "từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4)",
+     "have": 1887,
+     "std": 3000,
+     "w": 30,
+     "future": true
+    },
+    {
+     "k": "điểm ngữ pháp A1–B2",
+     "have": 170,
+     "std": 165,
+     "w": 10,
+     "future": true
+    },
+    {
+     "k": "câu điền từ (3/điểm)",
+     "have": 510,
+     "std": 495,
+     "w": 15,
+     "future": true
+    },
+    {
+     "k": "mục Can-do (15 ngôn ngữ)",
+     "have": 170,
+     "std": 150,
+     "w": 10,
+     "future": true
+    },
+    {
+     "k": "cuộc gọi AI A1→B2+",
+     "have": 25,
+     "std": 24,
+     "w": 10,
+     "future": true
+    },
+    {
+     "k": "chủ đề phát âm",
+     "have": 8,
+     "std": 8,
+     "w": 5,
+     "future": true
+    },
+    {
+     "k": "kiểm tra cấp độ trong khóa",
+     "have": 40,
+     "std": 40,
+     "w": 8,
+     "future": true
+    }
+   ]
+  },
+  "target:pt": {
+   "name": "Đích pt",
+   "score": 100,
+   "coverage": 100,
+   "pass": 100,
+   "errors": 0,
+   "parts": [
+    {
+     "k": "từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4)",
+     "have": 4569,
+     "std": 3000,
+     "w": 30,
+     "future": true
+    },
+    {
+     "k": "điểm ngữ pháp A1–B2",
+     "have": 170,
+     "std": 165,
+     "w": 10,
+     "future": true
+    },
+    {
+     "k": "câu điền từ (3/điểm)",
+     "have": 510,
+     "std": 495,
+     "w": 15,
+     "future": true
+    },
+    {
+     "k": "mục Can-do (15 ngôn ngữ)",
+     "have": 170,
+     "std": 150,
+     "w": 10,
+     "future": true
+    },
+    {
+     "k": "cuộc gọi AI A1→B2+",
+     "have": 25,
+     "std": 24,
+     "w": 10,
+     "future": true
+    },
+    {
+     "k": "chủ đề phát âm",
+     "have": 8,
+     "std": 8,
+     "w": 5,
+     "future": true
+    },
+    {
+     "k": "kiểm tra cấp độ trong khóa",
+     "have": 40,
+     "std": 40,
+     "w": 8,
+     "future": true
+    }
+   ]
+  },
+  "target": {
+   "name": "Ngôn ngữ đích",
+   "score": 97.5,
+   "coverage": 0,
+   "pass": 100,
+   "errors": 0,
+   "parts": []
+  }
+ },
+ "fails": []
+}

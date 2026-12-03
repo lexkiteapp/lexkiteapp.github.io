@@ -1,0 +1,136 @@
+{
+ "_doc": "Brief hội thoại (#/roleplay/<id>, cờ ux1) – d do web/js/roleplay-hub.js dựng từ một kịch bản window.ROLEPLAY: vai AI (tên, nghề, tính cách, giọng), mục tiêu (cando + you), từ vựng chủ đề (bấm lưu flashcard), trình độ, nút Bắt đầu / Chọn tình huống khác. Thanh trên Stitch (Back + loa thử) = thanh trên chung của app; ô 'Simulated Voice', '3 milestones', 'Standard mode', dòng nhịp nói + ghi chú không-hẹn-giờ (không có trong app) bỏ; thanh dưới nối tiếp trang (không dính đáy, tránh đè thanh tab).",
+ "remove": [
+  ":scope > main > div:nth-child(2) > section:nth-child(2) > div:nth-child(1) > span:nth-child(2)",
+  ":scope > main > div:nth-child(2) > section:nth-child(2) > div:nth-child(3)",
+  ":scope > main > div:nth-child(2) > section:nth-child(3) > div:nth-child(1) > span:nth-child(2)",
+  ":scope > main > div:nth-child(2) > section:nth-child(5) > div:nth-child(1) > span:nth-child(2)",
+  ":scope > main > footer > p",
+  ":scope > main > header"
+ ],
+ "swap": {
+  "max-w-[390px]": "",
+  "min-h-screen": "min-h-0",
+  "pb-28": "pb-24",
+  "sticky": "relative",
+  "bottom-0": "",
+  "border-dashed": "border-transparent"
+ },
+ "cls": {
+  ":scope": {
+   "justify-center": "'flex-col'"
+  }
+ },
+ "text": {
+  "Everyday English • Spoken Interaction • ~4 mins": "d.meta",
+  "Ordering at a cafe": "d.title",
+  "Backstage briefing: get familiar with your partner and goals before entering the practice room.": "d.sub",
+  "AI Speaking Partner": "d.aiL",
+  "M": "d.initial",
+  "Mia": "d.aiName",
+  "UK / AU": "d.accent",
+  "Barista • Friendly, patient, and a bit chatty": "d.aiRole",
+  "Your objectives": "d.goalL",
+  "Topic vocabulary": "d.vocL",
+  "Tap to save": "d.tapL",
+  "Tap any phrase to pin to your personal flashcard deck:": "d.vocHint",
+  "Target fluency level": "d.lvTitle",
+  "Start conversation": "d.startL",
+  "Choose another situation": "d.otherL"
+ },
+ "attr": {
+  ":scope > main > footer > button:nth-child(1)": {
+   "id": "'rpGo'",
+   "data-lk-primary": "''"
+  },
+  ":scope > main > footer > button:nth-child(2)": {
+   "data-href": "'#/roleplay'"
+  },
+  ":scope > main > div:nth-child(2) > section:nth-child(5) > div:nth-child(2)": {
+   "role": "'group'",
+   "aria-label": "d.lvTitle"
+  }
+ },
+ "repeat": [
+  {
+   "list": "d.goals",
+   "as": "r",
+   "variants": {
+    "c1": ":scope > main > div:nth-child(2) > section:nth-child(3) > ul > li:nth-child(1)"
+   },
+   "samples": ":scope > main > div:nth-child(2) > section:nth-child(3) > ul > li",
+   "pick": "'c1'",
+   "bind": {
+    "c1": {
+     "html": {
+      ":scope > span:nth-child(1)": "e(r.n)",
+      ":scope > span:nth-child(2)": "e(r.text)"
+     }
+    }
+   }
+  },
+  {
+   "list": "d.vocab",
+   "as": "r",
+   "variants": {
+    "c1": ":scope > main > div:nth-child(2) > section:nth-child(4) > div:nth-child(3) > button:nth-child(1)"
+   },
+   "samples": ":scope > main > div:nth-child(2) > section:nth-child(4) > div:nth-child(3) > button",
+   "pick": "'c1'",
+   "bind": {
+    "c1": {
+     "text": {
+      "takeaway": "r.w"
+     },
+     "attr": {
+      ":scope": {
+       "data-v": "r.i",
+       "title": "r.d",
+       "lang": "'en'"
+      }
+     }
+    }
+   }
+  },
+  {
+   "list": "d.lvs",
+   "as": "r",
+   "variants": {
+    "on": ":scope > main > div:nth-child(2) > section:nth-child(5) > div:nth-child(2) > button:nth-child(2)",
+    "off": ":scope > main > div:nth-child(2) > section:nth-child(5) > div:nth-child(2) > button:nth-child(1)"
+   },
+   "samples": ":scope > main > div:nth-child(2) > section:nth-child(5) > div:nth-child(2) > button",
+   "pick": "r.on ? 'on' : 'off'",
+   "bind": {
+    "on": {
+     "remove": [
+      ":scope > span:nth-child(2)"
+     ],
+     "html": {
+      ":scope > span:nth-child(1)": "e(r.name)"
+     },
+     "attr": {
+      ":scope": {
+       "data-lv": "r.i",
+       "aria-pressed": "r.on ? 'true' : 'false'"
+      }
+     }
+    },
+    "off": {
+     "remove": [
+      ":scope > span:nth-child(2)"
+     ],
+     "html": {
+      ":scope > span:nth-child(1)": "e(r.name)"
+     },
+     "attr": {
+      ":scope": {
+       "data-lv": "r.i",
+       "aria-pressed": "r.on ? 'true' : 'false'"
+      }
+     }
+    }
+   }
+  }
+ ]
+}

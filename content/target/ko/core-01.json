@@ -1,0 +1,945 @@
+{
+ "v": 1,
+ "tl": "ko",
+ "variant": "ko-KR",
+ "status": "reviewed",
+ "source": {
+  "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 ko_full",
+  "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/ko/ko_full.txt",
+  "license": "CC BY-SA 4.0 (dữ liệu) – chỉ dùng thứ hạng để chọn từ; ghi công trong spec"
+ },
+ "words": [
+  {
+   "word": "우리",
+   "pos": "pron",
+   "pron": "우리",
+   "romaja": "uri",
+   "topik": 1,
+   "ipa": "uɾi",
+   "gl": {
+    "en": "we; our",
+    "vi": "chúng tôi; của chúng tôi",
+    "es": "nosotros; nuestro",
+    "pt": "nós; nosso",
+    "fr": "nous; notre",
+    "de": "wir; unser",
+    "id": "kami; kami",
+    "th": "เรา; ของเรา",
+    "zh": "我们; 我们的",
+    "ja": "私たち; 私たちの",
+    "ko": "우리",
+    "hi": "हम; हमारा",
+    "ar": "نحن; لنا",
+    "ru": "мы; наш",
+    "tr": "biz; bizim"
+   },
+   "ex": {
+    "ko": "우리 집에 가요.",
+    "en": "Let's go to our house."
+   },
+   "rank": 134,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "spot": true
+   }
+  },
+  {
+   "word": "때문",
+   "pos": "n",
+   "pron": "때문",
+   "romaja": "ttaemun",
+   "topik": 1,
+   "ipa": "t͈ɛmun",
+   "gl": {
+    "en": "cause; because of",
+    "vi": "nguyên nhân; vì",
+    "es": "causa; debido a",
+    "pt": "causa; por causa de",
+    "fr": "cause; à cause de",
+    "de": "Ursache; wegen",
+    "id": "penyebab; karena",
+    "th": "สาเหตุ; เนื่องจาก",
+    "zh": "原因; 因为",
+    "ja": "原因; のため",
+    "ko": "때문",
+    "hi": "कारण; के कारण",
+    "ar": "سبب; بسبب",
+    "ru": "причина; из‑за",
+    "tr": "nedeni; yüzünden"
+   },
+   "ex": {
+    "ko": "비 때문에 늦었어요.",
+    "en": "I was late because of the rain."
+   },
+   "rank": 142,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "사람",
+   "pos": "n",
+   "pron": "사람",
+   "romaja": "saram",
+   "topik": 1,
+   "ipa": "saɾam",
+   "gl": {
+    "en": "person",
+    "vi": "người",
+    "es": "persona",
+    "pt": "pessoa",
+    "fr": "personne",
+    "de": "Person",
+    "id": "orang",
+    "th": "คน",
+    "zh": "人",
+    "ja": "人",
+    "ko": "사람",
+    "hi": "व्यक्ति",
+    "ar": "شخص",
+    "ru": "человек",
+    "tr": "kişi"
+   },
+   "ex": {
+    "ko": "사람이 많이 모였어요.",
+    "en": "Many people gathered."
+   },
+   "rank": 146,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "많이",
+   "pos": "adv",
+   "pron": "마니",
+   "romaja": "mani",
+   "topik": 1,
+   "ipa": "mani",
+   "gl": {
+    "en": "a lot; many",
+    "vi": "nhiều",
+    "es": "mucho",
+    "pt": "muito",
+    "fr": "beaucoup",
+    "de": "viel",
+    "id": "banyak",
+    "th": "มาก",
+    "zh": "很多",
+    "ja": "たくさん",
+    "ko": "많이",
+    "hi": "बहुत",
+    "ar": "كثيراً",
+    "ru": "много",
+    "tr": "çok"
+   },
+   "ex": {
+    "ko": "많이 먹어요.",
+    "en": "Eat a lot."
+   },
+   "rank": 150,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "저",
+   "pos": "pron",
+   "pron": "저",
+   "romaja": "jeo",
+   "topik": 1,
+   "ipa": "tɕʌ",
+   "gl": {
+    "en": "I (humble)",
+    "vi": "tôi (khiêm nhường)",
+    "es": "yo (humilde)",
+    "pt": "eu (humilde)",
+    "fr": "je (humble)",
+    "de": "ich (höflich)",
+    "id": "saya (sopan)",
+    "th": "ฉัน (สุภาพ)",
+    "zh": "我（谦逊）",
+    "ja": "私（謙譲）",
+    "ko": "저",
+    "hi": "मैं (विनम्र)",
+    "ar": "أنا (متواضع)",
+    "ru": "я (вежливый)",
+    "tr": "ben (kibar)"
+   },
+   "ex": {
+    "ko": "저는 학생이에요.",
+    "en": "I am a student."
+   },
+   "rank": 154,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "만약",
+   "pos": "conj",
+   "pron": "마냑",
+   "romaja": "manyak",
+   "topik": 2,
+   "ipa": "manjak̚",
+   "gl": {
+    "en": "if; in case",
+    "vi": "nếu; trong trường hợp",
+    "es": "si; en caso de",
+    "pt": "se; caso",
+    "fr": "si; au cas où",
+    "de": "wenn; falls",
+    "id": "jika; bila",
+    "th": "ถ้า; ในกรณีที่",
+    "zh": "如果; 假如",
+    "ja": "もし; の場合",
+    "ko": "만약",
+    "hi": "यदि; मामले में",
+    "ar": "إذا; في حالة",
+    "ru": "если; в случае",
+    "tr": "eğer; durumunda"
+   },
+   "ex": {
+    "ko": "만약 비가 오면, 집에 있겠어요.",
+    "en": "If it rains, I will stay at home."
+   },
+   "rank": 158,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "wikt": "từ loại conj ↔ adv"
+   }
+  },
+  {
+   "word": "항상",
+   "pos": "adv",
+   "pron": "항상",
+   "romaja": "hangsang",
+   "topik": 1,
+   "ipa": "haŋsaŋ",
+   "gl": {
+    "en": "always",
+    "vi": "luôn luôn",
+    "es": "siempre",
+    "pt": "sempre",
+    "fr": "toujours",
+    "de": "immer",
+    "id": "selalu",
+    "th": "เสมอ",
+    "zh": "总是",
+    "ja": "いつも",
+    "ko": "항상",
+    "hi": "हमेशा",
+    "ar": "دائماً",
+    "ru": "всегда",
+    "tr": "her zaman"
+   },
+   "ex": {
+    "ko": "항상 건강하세요.",
+    "en": "Stay healthy always."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 162
+  },
+  {
+   "word": "가장",
+   "pos": "adv",
+   "pron": "가장",
+   "romaja": "gajang",
+   "topik": 1,
+   "ipa": "kadʑaŋ",
+   "gl": {
+    "vi": "nhất",
+    "en": "most",
+    "es": "más",
+    "pt": "mais",
+    "fr": "le plus",
+    "de": "am meisten",
+    "id": "paling",
+    "th": "ที่สุด",
+    "zh": "最",
+    "ja": "最も",
+    "ko": "가장",
+    "hi": "सबसे",
+    "ar": "الأكثر",
+    "ru": "самый",
+    "tr": "en"
+   },
+   "ex": {
+    "ko": "가장 좋아하는 색은 파란색이에요.",
+    "en": "The color I like the most is blue."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 166
+  },
+  {
+   "word": "말",
+   "pos": "n",
+   "pron": "말",
+   "romaja": "mal",
+   "topik": 1,
+   "ipa": "mal",
+   "gl": {
+    "vi": "từ",
+    "en": "word",
+    "es": "palabra",
+    "pt": "palavra",
+    "fr": "mot",
+    "de": "Wort",
+    "id": "kata",
+    "th": "คำ",
+    "zh": "词",
+    "ja": "言葉",
+    "ko": "말",
+    "hi": "शब्द",
+    "ar": "كلمة",
+    "ru": "слово",
+    "tr": "kelime"
+   },
+   "ex": {
+    "ko": "새로운 말을 배웠어요.",
+    "en": "I learned a new word."
+   },
+   "rank": 174,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "안녕하세요",
+   "pos": "interj",
+   "pron": "안녕하세요",
+   "romaja": "annyeonghaseyo",
+   "topik": 1,
+   "ipa": "annjʌŋhasejo",
+   "gl": {
+    "vi": "xin chào",
+    "en": "hello",
+    "es": "hola",
+    "pt": "olá",
+    "fr": "bonjour",
+    "de": "hallo",
+    "id": "halo",
+    "th": "สวัสดี",
+    "zh": "你好",
+    "ja": "こんにちは",
+    "ko": "안녕하세요",
+    "hi": "नमस्ते",
+    "ar": "مرحبًا",
+    "ru": "привет",
+    "tr": "merhaba"
+   },
+   "ex": {
+    "ko": "안녕하세요, 저는 김민수예요.",
+    "en": "Hello, I am Kim Min-su."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "wikt": "từ loại interj ↔ phrase"
+   },
+   "rank": 178
+  },
+  {
+   "word": "절대",
+   "pos": "adv",
+   "pron": "절대",
+   "romaja": "jeoldae",
+   "topik": 2,
+   "hanja": "絶對",
+   "ipa": "tɕʌldɛ",
+   "gl": {
+    "vi": "tuyệt đối",
+    "en": "absolutely",
+    "es": "absolutamente",
+    "pt": "absolutamente",
+    "fr": "absolument",
+    "de": "absolut",
+    "id": "absolut",
+    "th": "อย่างแน่นอน",
+    "zh": "绝对",
+    "ja": "絶対に",
+    "ko": "절대",
+    "hi": "बिल्कुल",
+    "ar": "مطلقًا",
+    "ru": "абсолютно",
+    "tr": "kesinlikle"
+   },
+   "ex": {
+    "ko": "절대 포기하지 마세요.",
+    "en": "Never give up."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 214
+  },
+  {
+   "word": "둘",
+   "pos": "num",
+   "pron": "둘",
+   "romaja": "dul",
+   "topik": 1,
+   "ipa": "tul",
+   "gl": {
+    "vi": "hai",
+    "en": "two",
+    "es": "dos",
+    "pt": "dois",
+    "fr": "deux",
+    "de": "zwei",
+    "id": "dua",
+    "th": "สอง",
+    "zh": "二",
+    "ja": "二",
+    "ko": "둘",
+    "hi": "दो",
+    "ar": "اثنان",
+    "ru": "два",
+    "tr": "iki"
+   },
+   "ex": {
+    "ko": "둘이 같이 공부해요.",
+    "en": "Two people study together."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 222
+  },
+  {
+   "word": "아무",
+   "pos": "pron",
+   "pron": "아무",
+   "romaja": "amu",
+   "topik": 2,
+   "ipa": "amu",
+   "gl": {
+    "vi": "bất kỳ",
+    "en": "any, no",
+    "es": "cualquier",
+    "pt": "qualquer",
+    "fr": "n'importe quel",
+    "de": "irgendein",
+    "id": "apa saja",
+    "th": "ใดก็",
+    "zh": "任何",
+    "ja": "何でも",
+    "ko": "아무",
+    "hi": "कोई भी",
+    "ar": "أي",
+    "ru": "любой",
+    "tr": "herhangi"
+   },
+   "ex": {
+    "ko": "아무도 몰라요.",
+    "en": "Nobody knows."
+   },
+   "rank": 238,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "지금",
+   "pos": "n",
+   "pron": "지금",
+   "romaja": "jigeum",
+   "topik": 1,
+   "ipa": "tɕiɡɯm",
+   "gl": {
+    "vi": "bây giờ",
+    "en": "now",
+    "es": "ahora",
+    "pt": "agora",
+    "fr": "maintenant",
+    "de": "jetzt",
+    "id": "sekarang",
+    "th": "ตอนนี้",
+    "zh": "现在",
+    "ja": "今",
+    "ko": "지금",
+    "hi": "अब",
+    "ar": "الآن",
+    "ru": "сейчас",
+    "tr": "şimdi"
+   },
+   "ex": {
+    "ko": "지금 뭐 해요?",
+    "en": "What are you doing now?"
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 254
+  },
+  {
+   "word": "시간",
+   "pos": "n",
+   "pron": "시간",
+   "romaja": "sigan",
+   "topik": 1,
+   "hanja": "時間",
+   "ipa": "ɕiɡan",
+   "gl": {
+    "vi": "thời gian",
+    "en": "time",
+    "es": "tiempo",
+    "pt": "tempo",
+    "fr": "temps",
+    "de": "Zeit",
+    "id": "waktu",
+    "th": "เวลา",
+    "zh": "时间",
+    "ja": "時間",
+    "ko": "시간",
+    "hi": "समय",
+    "ar": "وقت",
+    "ru": "время",
+    "tr": "zaman"
+   },
+   "ex": {
+    "ko": "시간이 없어요.",
+    "en": "I don't have time."
+   },
+   "rank": 258,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "잠깐",
+   "pos": "adv",
+   "pron": "잠깐",
+   "romaja": "jamkkan",
+   "topik": 1,
+   "ipa": "tɕamk͈an",
+   "gl": {
+    "vi": "một chút",
+    "en": "a moment; briefly",
+    "es": "un momento; brevemente",
+    "pt": "um momento; brevemente",
+    "fr": "un instant; brièvement",
+    "de": "ein Moment; kurz",
+    "id": "sedikit waktu; sebentar",
+    "th": "สักครู่; อย่างสั้น",
+    "zh": "片刻; 简短地",
+    "ja": "ちょっと; 短く",
+    "ko": "잠깐",
+    "hi": "क्षणभर; संक्षेप में",
+    "ar": "لحظة; باختصار",
+    "ru": "мгновение; кратко",
+    "tr": "kısa bir süre; kısaca"
+   },
+   "ex": {
+    "ko": "잠깐만 기다려 주세요.",
+    "en": "Please wait a moment."
+   },
+   "rank": 315,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.6-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "여자",
+   "pos": "n",
+   "pron": "여자",
+   "romaja": "yeoja",
+   "topik": 1,
+   "hanja": "女子",
+   "ipa": "jʌdʑa",
+   "gl": {
+    "vi": "phụ nữ",
+    "en": "woman; female",
+    "es": "mujer; femenina",
+    "pt": "mulher; feminina",
+    "fr": "femme; féminin",
+    "de": "Frau; weiblich",
+    "id": "wanita; perempuan",
+    "th": "ผู้หญิง; เพศหญิง",
+    "zh": "女人; 女性",
+    "ja": "女性; 女",
+    "ko": "여자",
+    "hi": "महिला; स्त्री",
+    "ar": "امرأة; أنثى",
+    "ru": "женщина; женский",
+    "tr": "kadın; dişi"
+   },
+   "ex": {
+    "ko": "그녀는 여자예요.",
+    "en": "She is a woman."
+   },
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.6-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 327
+  },
+  {
+   "word": "밖",
+   "pos": "n",
+   "pron": "박",
+   "romaja": "bak",
+   "topik": 1,
+   "ipa": "pak̚",
+   "gl": {
+    "vi": "bên ngoài",
+    "en": "outside; outdoors",
+    "es": "afuera; exterior",
+    "pt": "fora; exterior",
+    "fr": "dehors; extérieur",
+    "de": "außen; draußen",
+    "id": "luar; di luar",
+    "th": "ข้างนอก; ภายนอก",
+    "zh": "外面; 外部",
+    "ja": "外; 外側",
+    "ko": "밖",
+    "hi": "बाहर; बाहरी",
+    "ar": "الخارج; في الخارج",
+    "ru": "снаружи; наружный",
+    "tr": "dışarı; dış"
+   },
+   "ex": {
+    "ko": "밖에 비가 와요.",
+    "en": "It's raining outside."
+   },
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.6-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "scores": [
+     5,
+     5
+    ],
+    "spot": true
+   },
+   "rank": 351
+  },
+  {
+   "word": "별",
+   "pos": "n",
+   "pron": "별",
+   "romaja": "byeol",
+   "topik": 1,
+   "hanja": "星",
+   "ipa": "pjʌl",
+   "gl": {
+    "vi": "sao",
+    "en": "star",
+    "es": "estrella",
+    "pt": "estrela",
+    "fr": "étoile",
+    "de": "Stern",
+    "id": "bintang",
+    "th": "ดาว",
+    "zh": "星星",
+    "ja": "星",
+    "ko": "별",
+    "hi": "तारा",
+    "ar": "نجم",
+    "ru": "звезда",
+    "tr": "yıldız"
+   },
+   "ex": {
+    "ko": "밤하늘에 별이 많이 보여요.",
+    "en": "Many stars are visible in the night sky."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 471
+  },
+  {
+   "word": "엄마",
+   "pos": "n",
+   "pron": "엄마",
+   "romaja": "eomma",
+   "topik": 1,
+   "ipa": "ʌmma",
+   "gl": {
+    "vi": "mẹ",
+    "en": "mother",
+    "es": "madre",
+    "pt": "mãe",
+    "fr": "maman",
+    "de": "Mutter",
+    "id": "ibu",
+    "th": "แม่",
+    "zh": "妈妈",
+    "ja": "母",
+    "ko": "엄마",
+    "hi": "माँ",
+    "ar": "أم",
+    "ru": "мама",
+    "tr": "anne"
+   },
+   "ex": {
+    "ko": "엄마는 지금 집에 계세요.",
+    "en": "Mother is at home now."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 480
+  },
+  {
+   "word": "애",
+   "pos": "n",
+   "pron": "애",
+   "romaja": "ae",
+   "topik": 1,
+   "ipa": "ɛ",
+   "gl": {
+    "vi": "đứa trẻ",
+    "en": "child",
+    "es": "niño",
+    "pt": "criança",
+    "fr": "enfant",
+    "de": "Kind",
+    "id": "anak",
+    "th": "เด็ก",
+    "zh": "孩子",
+    "ja": "子供",
+    "ko": "애",
+    "hi": "बच्चा",
+    "ar": "طفل",
+    "ru": "ребёнок",
+    "tr": "çocuk"
+   },
+   "ex": {
+    "ko": "그 애가 귀여워요.",
+    "en": "That child is cute."
+   },
+   "rank": 608,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "언제나",
+   "pos": "adv",
+   "pron": "언제나",
+   "romaja": "eonjena",
+   "topik": 1,
+   "ipa": "ʌndʑena",
+   "gl": {
+    "vi": "luôn luôn",
+    "en": "always",
+    "es": "siempre",
+    "pt": "sempre",
+    "fr": "toujours",
+    "de": "immer",
+    "id": "selalu",
+    "th": "เสมอ",
+    "zh": "总是",
+    "ja": "いつも",
+    "ko": "언제나",
+    "hi": "हमेशा",
+    "ar": "دائمًا",
+    "ru": "всегда",
+    "tr": "her zaman"
+   },
+   "ex": {
+    "ko": "언제나 도와줄게요.",
+    "en": "I will always help you."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 613
+  }
+ ]
+}

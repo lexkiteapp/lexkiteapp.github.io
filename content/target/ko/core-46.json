@@ -1,0 +1,143 @@
+{
+  "v": 1,
+  "tl": "ko",
+  "variant": "ko-KR",
+  "status": "reviewed",
+  "source": {
+    "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 ko_full",
+    "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/ko/ko_full.txt",
+    "license": "CC BY-SA 4.0 (dữ liệu) – chỉ dùng thứ hạng để chọn từ; ghi công trong spec"
+  },
+  "words": [
+    {
+      "word": "승객",
+      "pos": "n",
+      "pron": "승객",
+      "romaja": "seunggaek",
+      "topik": 2,
+      "hanja": "乘客",
+      "ipa": "sɯŋɡɛk̚",
+      "gl": {
+        "en": "passenger",
+        "es": "pasajero",
+        "pt": "passageiro",
+        "fr": "passager",
+        "de": "Passagier",
+        "id": "penumpang",
+        "th": "ผู้โดยสาร",
+        "zh": "乘客",
+        "ja": "乗客",
+        "ko": "승객",
+        "hi": "यात्री",
+        "ar": "راكب",
+        "ru": "пассажир",
+        "tr": "yolcu",
+        "vi": "hành khách"
+      },
+      "ex": {
+        "ko": "승객이 탑승했어요.",
+        "en": "The passenger boarded."
+      },
+      "rank": 9544,
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+          "qwen/qwen3.8-27b"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "fixed": "@cf/openai/gpt-oss-120b",
+        "spot": true
+      }
+    },
+    {
+      "word": "레스토랑",
+      "pos": "n",
+      "pron": "레스토랑",
+      "romaja": "reseutorang",
+      "topik": 2,
+      "ipa": "ɾesɯtʰoɾaŋ",
+      "gl": {
+        "en": "restaurant",
+        "es": "restaurante",
+        "pt": "restaurante",
+        "fr": "restaurant",
+        "de": "Restaurant",
+        "id": "restoran",
+        "th": "ร้านอาหาร",
+        "zh": "餐厅",
+        "ja": "レストラン",
+        "ko": "레스토랑",
+        "hi": "रेस्तरां",
+        "ar": "مطعم",
+        "ru": "ресторан",
+        "tr": "restoran",
+        "vi": "nhà hàng"
+      },
+      "ex": {
+        "ko": "이 레스토랑은 맛있어요.",
+        "en": "This restaurant is tasty."
+      },
+      "rank": 10061,
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+          "qwen/qwen3.8-27b"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "fixed": "@cf/openai/gpt-oss-120b"
+      }
+    },
+    {
+      "word": "사기꾼",
+      "pos": "n",
+      "pron": "사기꾼",
+      "romaja": "sagikkun",
+      "topik": 3,
+      "ipa": "saɡik͈un",
+      "gl": {
+        "en": "con artist",
+        "ko": "사기꾼",
+        "es": "estafador",
+        "pt": "golpista",
+        "fr": "escroc",
+        "de": "Betrüger",
+        "id": "penipu",
+        "th": "นักต้มตุ๋น",
+        "zh": "骗子",
+        "ja": "詐欺師",
+        "hi": "धोखेबाज़",
+        "ar": "نصاب",
+        "ru": "мошенник",
+        "tr": "dolandırıcı",
+        "vi": "kẻ lừa đảo"
+      },
+      "ex": {
+        "ko": "그는 사기꾼이에요.",
+        "en": "He is a con artist."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+          "qwen/qwen3.8-27b"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 11404
+    }
+  ]
+}

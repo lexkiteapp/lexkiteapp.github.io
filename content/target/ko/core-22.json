@@ -1,0 +1,184 @@
+{
+  "v": 1,
+  "tl": "ko",
+  "variant": "ko-KR",
+  "status": "reviewed",
+  "source": {
+    "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 ko_full",
+    "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/ko/ko_full.txt",
+    "license": "CC BY-SA 4.0 (dữ liệu) – chỉ dùng thứ hạng để chọn từ; ghi công trong spec"
+  },
+  "words": [
+    {
+      "word": "설마",
+      "pos": "adv",
+      "pron": "설마",
+      "romaja": "seolma",
+      "topik": 2,
+      "ipa": "sʌlma",
+      "gl": {
+        "vi": "lẽ nào; không lẽ",
+        "en": "surely not; no way",
+        "es": "de ninguna manera",
+        "pt": "de jeito nenhum",
+        "fr": "en aucun cas",
+        "de": "unter keinen Umständen",
+        "id": "tidak mungkin",
+        "th": "ไม่มีทาง",
+        "zh": "绝不",
+        "ja": "絶対に",
+        "ko": "설마",
+        "hi": "कभी नहीं",
+        "ar": "ليس بأي حال",
+        "ru": "ни в коем случае",
+        "tr": "asla"
+      },
+      "ex": {
+        "ko": "설마 그럴 줄 몰랐어요.",
+        "en": "I never expected that."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "spot": true
+      },
+      "rank": 1128
+    },
+    {
+      "word": "최소한",
+      "pos": "adv",
+      "pron": "최소한",
+      "romaja": "choesohan",
+      "topik": 3,
+      "hanja": "最小限",
+      "ipa": "tɕʰwesohan",
+      "gl": {
+        "vi": "ít nhất",
+        "en": "at least",
+        "es": "al menos",
+        "pt": "pelo menos",
+        "fr": "au moins",
+        "de": "mindestens",
+        "id": "setidaknya",
+        "th": "อย่างน้อย",
+        "zh": "至少",
+        "ja": "少なくとも",
+        "ko": "최소한",
+        "hi": "कम से कम",
+        "ar": "على الأقل",
+        "ru": "по крайней мере",
+        "tr": "en az"
+      },
+      "ex": {
+        "ko": "최소한 한 번은 가봐야 해요.",
+        "en": "You should at least go once."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 1875
+    },
+    {
+      "word": "조만간",
+      "pos": "adv",
+      "pron": "조만간",
+      "romaja": "jomangan",
+      "topik": 2,
+      "ipa": "tɕomanɡan",
+      "gl": {
+        "vi": "sớm",
+        "en": "soon",
+        "es": "pronto",
+        "pt": "em breve",
+        "fr": "bientôt",
+        "de": "bald",
+        "id": "segera",
+        "th": "เร็วๆนี้",
+        "zh": "很快",
+        "ja": "すぐに",
+        "ko": "조만간",
+        "hi": "जल्द ही",
+        "ar": "قريبًا",
+        "ru": "скоро",
+        "tr": "yakında"
+      },
+      "ex": {
+        "ko": "조만간 다시 만나요.",
+        "en": "We'll meet again soon."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 3407
+    },
+    {
+      "word": "방식",
+      "pos": "n",
+      "pron": "방식",
+      "romaja": "bangsik",
+      "topik": 2,
+      "hanja": "方式",
+      "ipa": "paŋɕik̚",
+      "gl": {
+        "vi": "phương pháp",
+        "en": "method",
+        "es": "método",
+        "pt": "método",
+        "fr": "méthode",
+        "de": "Methode",
+        "id": "metode",
+        "th": "วิธี",
+        "zh": "方式",
+        "ja": "方式",
+        "ko": "방식",
+        "hi": "विधि",
+        "ar": "طريقة",
+        "ru": "способ",
+        "tr": "yöntem"
+      },
+      "ex": {
+        "ko": "새로운 방식을 시도해요.",
+        "en": "We try a new method."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 3490
+    }
+  ]
+}

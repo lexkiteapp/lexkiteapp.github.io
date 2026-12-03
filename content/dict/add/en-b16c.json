@@ -1,0 +1,752 @@
+{
+ "cover": {
+  "mis": [
+   {
+    "w": "The snow was covered the roads.",
+    "r": "Snow covered the roads.",
+    "why": "Cover is an active verb here, so use covered without was; was covered would need a passive meaning and no object."
+   },
+   {
+    "w": "The book covers about the history of Rome.",
+    "r": "The book covers the history of Rome.",
+    "why": "Cover is transitive and takes its object directly, with no preposition."
+   }
+  ],
+  "u": "Cover works in several senses: to lay one thing over another (cover the pot), to hide or protect (cover your face), to include a subject (the course covers grammar), to be enough money for (a loan covers the fees), and to travel a distance. It is always transitive, so the object follows directly. In cover up, the particle shows deliberate hiding, usually of something wrong."
+ },
+ "credible": {
+  "mis": [
+   {
+    "w": "The witness was very credibility.",
+    "r": "The witness was very credible.",
+    "why": "Credibility is a noun; after was you need the adjective credible."
+   },
+   {
+    "w": "She is a credible to the jury.",
+    "r": "She is credible to the jury.",
+    "why": "Credible is an adjective and cannot take an article like a noun."
+   }
+  ],
+  "u": "Credible describes people, claims or sources that others have good reason to believe. It is stronger than possible: a story can be possible yet not credible. It is often used for threats, evidence and alternatives, where it means serious enough to take seriously. Do not confuse it with credulous, which describes a person who believes too easily. The noun is credibility."
+ },
+ "criminology": {
+  "mis": [
+   {
+    "w": "She is studying a criminology.",
+    "r": "She is studying criminology.",
+    "why": "Criminology is an uncountable subject name, so it takes no article."
+   },
+   {
+    "w": "He is a criminology.",
+    "r": "He is a criminologist.",
+    "why": "The person who works in the field is a criminologist, not a criminology."
+   }
+  ],
+  "u": "Criminology names the academic study of crime: why people offend, how crime spreads and how societies respond. Like other subject names ending in -ology, it is uncountable and normally takes no article. A specialist is a criminologist, and the adjective is criminological. It overlaps with criminal justice, which is more about courts and police practice than theory."
+ },
+ "cross": {
+  "mis": [
+   {
+    "w": "We crossed over the river by bridge.",
+    "r": "We crossed the river by bridge.",
+    "why": "Cross is transitive and does not need over; adding over is redundant."
+   },
+   {
+    "w": "Look both ways before you cross to the street.",
+    "r": "Look both ways before you cross the street.",
+    "why": "Cross takes its object directly; no preposition such as to is used."
+   }
+  ],
+  "u": "As a verb, cross means to go from one side of something to the other, and it takes a direct object: cross the road, cross a border. Do not add over or to. It is also used in fixed figurative phrases such as cross your mind (occur to you) and cross a line (go too far). Pass over and traverse sound more formal or literary."
+ },
+ "crusher": {
+  "mis": [
+   {
+    "w": "The crusher is crush the rocks.",
+    "r": "The crusher crushes the rocks.",
+    "why": "A sentence needs one finite verb; the noun crusher is the subject, so use crushes."
+   },
+   {
+    "w": "They bought a crush for the quarry.",
+    "r": "They bought a crusher for the quarry.",
+    "why": "The machine is a crusher, a noun; crush is a verb or a different noun meaning a crowd or infatuation."
+   }
+  ],
+  "u": "A crusher is a machine or tool that breaks hard material into smaller pieces. It is most common in mining, quarrying and recycling (jaw crusher, cone crusher), and in the kitchen for garlic and ice. In everyday speech it can also mean a crushing disappointment, though that sense is informal and rare. Grinder suggests finer, slower reduction than a crusher."
+ },
+ "crystallography": {
+  "mis": [
+   {
+    "w": "She works in a crystallography.",
+    "r": "She works in crystallography.",
+    "why": "Crystallography is an uncountable field name and takes no article."
+   },
+   {
+    "w": "He is a crystallography at the university.",
+    "r": "He is a crystallographer at the university.",
+    "why": "The person is a crystallographer; crystallography is the science itself."
+   }
+  ],
+  "u": "Crystallography is the science of how atoms are arranged in crystals and how that arrangement can be measured. In practice it usually means X-ray crystallography, which fires X-rays through a crystal to reveal a molecule's shape, as in the work that mapped DNA. It is uncountable, its specialist is a crystallographer, and its adjective is crystallographic."
+ },
+ "cumbersome": {
+  "mis": [
+   {
+    "w": "The box is too cumbersome for carry.",
+    "r": "The box is too cumbersome to carry.",
+    "why": "After a too + adjective phrase, use to + infinitive, not for + base verb."
+   },
+   {
+    "w": "It was a cumbersome of work.",
+    "r": "It was cumbersome work.",
+    "why": "Cumbersome is an adjective and cannot be followed by of like a noun."
+   }
+  ],
+  "u": "Cumbersome describes things that are hard to handle because of their size, weight or complexity: a cumbersome suitcase, but also a cumbersome approval process. The slow, tiring feeling is part of the meaning, which makes it more critical than simply large or complicated. Unwieldy focuses on physical shape, while burdensome stresses the load it places on you."
+ },
+ "cyanobacteria": {
+  "mis": [
+   {
+    "w": "A cyanobacteria grew in the pond.",
+    "r": "Cyanobacteria grew in the pond.",
+    "why": "Cyanobacteria is a plural form, so a is wrong; the singular is cyanobacterium."
+   },
+   {
+    "w": "Cyanobacteria is found in many lakes.",
+    "r": "Cyanobacteria are found in many lakes.",
+    "why": "Treat cyanobacteria as plural and use are in careful writing."
+   }
+  ],
+  "u": "Cyanobacteria are photosynthetic bacteria that make their own food from light and often give water a blue-green tint. They are historically called blue-green algae, though they are not true algae. The word is plural, with cyanobacterium for a single organism. News reports usually mention them when a harmful bloom closes a beach or poisons a water supply."
+ },
+ "debris": {
+  "mis": [
+   {
+    "w": "There were many debris on the road.",
+    "r": "There was a lot of debris on the road.",
+    "why": "Debris is uncountable, so use was and a lot of, not many."
+   },
+   {
+    "w": "Three debris fell from the building.",
+    "r": "Three pieces of debris fell from the building.",
+    "why": "Debris cannot take a number directly; count it with pieces of."
+   }
+  ],
+  "u": "Debris is the scattered remains of something broken or destroyed, such as wreckage after a storm, crash or collapse. It is uncountable, with no plural s added in pronunciation, since the final s is silent. Use it for physical fragments; for wider destruction use ruins. Rubble implies broken stone and brick, while wreckage suggests vehicles or structures."
+ },
+ "decapitate": {
+  "mis": [
+   {
+    "w": "The king was decapitated of his head.",
+    "r": "The king was decapitated.",
+    "why": "Decapitate already means to cut off the head, so adding head is redundant."
+   },
+   {
+    "w": "The statue decapitated by vandals.",
+    "r": "The statue was decapitated by vandals.",
+    "why": "A passive needs the auxiliary was before the past participle."
+   }
+  ],
+  "u": "Decapitate means to cut off the head of a person, animal or even a statue. It is a stark, formal word often used in history, crime reports and horror writing; behead is the more common everyday choice. Figuratively, to decapitate an organisation means to remove its leaders so it cannot function. The noun is decapitation."
+ },
+ "decent": {
+  "mis": [
+   {
+    "w": "He is a very decently man.",
+    "r": "He is a very decent man.",
+    "why": "Decent is the adjective; decently is an adverb and cannot describe a noun."
+   },
+   {
+    "w": "The service was decency.",
+    "r": "The service was decent.",
+    "why": "Decency is a noun meaning proper behaviour; use the adjective after was."
+   }
+  ],
+  "u": "Decent means good enough rather than excellent: a decent salary pays the bills, a decent meal satisfies. For people it means honest and respectable. Be careful with pronunciation, as it is DEE-sunt, and do not confuse it with descent (going down). A decent chance is a fair one. The adverb decently and noun decency follow the same stem."
+ },
+ "decolonization": {
+  "mis": [
+   {
+    "w": "The decolonization happened in 1960s.",
+    "r": "Decolonization happened in the 1960s.",
+    "why": "Decolonization as a general process takes no article, and decades need the 1960s."
+   },
+   {
+    "w": "Many countries decolonization after the war.",
+    "r": "Many countries gained independence through decolonization after the war.",
+    "why": "Decolonization is a noun and cannot be the verb; the verb form is decolonize."
+   }
+  ],
+  "u": "Decolonization is the process by which a colony becomes independent of the empire that ruled it. It is most often linked to the decades after the Second World War, when many African and Asian states gained independence. Today it is also used for efforts to remove colonial attitudes from education, museums or culture. The verb is decolonize, and it is uncountable."
+ },
+ "decontamination": {
+  "mis": [
+   {
+    "w": "The decontamination of the lab were quick.",
+    "r": "The decontamination of the lab was quick.",
+    "why": "The subject is decontamination, singular, so use was, not were."
+   },
+   {
+    "w": "They decontamination the area.",
+    "r": "They decontaminated the area.",
+    "why": "You need the verb decontaminate; decontamination is a noun."
+   }
+  ],
+  "u": "Decontamination is the removal of dangerous substances such as radiation, chemicals or germs from people, equipment or places. It is a technical word in medicine, industry and emergency response, often found in compounds like decontamination unit or procedure. Cleanup is the casual equivalent and does not imply a safety standard. The verb is decontaminate, and the noun is uncountable."
+ },
+ "deed": {
+  "mis": [
+   {
+    "w": "She did a good deeds for her neighbour.",
+    "r": "She did a good deed for her neighbour.",
+    "why": "Deed is singular after a, so deeds is wrong."
+   },
+   {
+    "w": "He signed the deeds of the house.",
+    "r": "He signed the deed to the house.",
+    "why": "The legal document uses deed to a property; of is not the normal link."
+   }
+  ],
+  "u": "Deed has two main uses. In law it is a signed document that proves or transfers ownership, usually of property (a title deed). In general English it means an action, especially a notable one: a good deed, brave deeds. Act is the neutral synonym, while deed sounds a little literary and often stresses the moral weight of what was done."
+ },
+ "deem": {
+  "mis": [
+   {
+    "w": "The board deemed to be the plan too costly.",
+    "r": "The board deemed the plan too costly.",
+    "why": "Deem takes an object and a complement directly, without to be in this pattern."
+   },
+   {
+    "w": "She deems that he is honest as a friend.",
+    "r": "She deems him honest.",
+    "why": "The usual pattern is deem + object + adjective; that-clauses are unnatural."
+   }
+  ],
+  "u": "Deem is a formal verb meaning to judge or consider something in a particular way, and it appears in legal, official and written contexts. The pattern is deem + object + adjective or noun (they deemed it unsafe). In the passive, deemed to be is common: the document is deemed to have been received. In casual speech people say think or consider instead."
+ },
+ "defensive": {
+  "mis": [
+   {
+    "w": "He became defensively when I asked.",
+    "r": "He became defensive when I asked.",
+    "why": "After became you need an adjective, not the adverb defensively."
+   },
+   {
+    "w": "She was defensive of the criticism.",
+    "r": "She was defensive about the criticism.",
+    "why": "Defensive is usually followed by about, not of."
+   }
+  ],
+  "u": "Defensive can describe protection against attack (a defensive wall, defensive driving) or a person who reacts to criticism by justifying or attacking back. In the second sense it is slightly negative: someone who gets defensive feels judged. Guarded is quieter and suggests holding back information, while protective often means caring. The adverb is defensively; the noun is defence."
+ },
+ "deferential": {
+  "mis": [
+   {
+    "w": "He was deferential for his boss.",
+    "r": "He was deferential to his boss.",
+    "why": "Deferential takes to, not for, before the person respected."
+   },
+   {
+    "w": "She spoke in a deference way.",
+    "r": "She spoke in a deferential way.",
+    "why": "Deference is a noun; the adjective deferential is needed before way."
+   }
+  ],
+  "u": "Deferential describes behaviour that shows polite respect by yielding to someone's authority, age or opinion. It is slightly more formal than respectful and can hint at excessive submission. Pair it with to: deferential to elders. Do not confuse it with difference or different. The noun is deference, often seen in the phrase in deference to."
+ },
+ "definitely": {
+  "mis": [
+   {
+    "w": "I will come definitely to your party.",
+    "r": "I will definitely come to your party.",
+    "why": "Place definitely before the main verb, after will."
+   },
+   {
+    "w": "He is definately right.",
+    "r": "He is definitely right.",
+    "why": "The correct spelling is definitely, with an i after the f and no a."
+   }
+  ],
+  "u": "Definitely adds strong certainty to what you say: I definitely locked the door. It usually sits before the main verb or after be, and it also works as a one-word answer (Are you coming? Definitely!). Do not write definately, a common misspelling. With a negative, definitely not is stronger than just no; compare with probably, which allows doubt."
+ },
+ "defoliant": {
+  "mis": [
+   {
+    "w": "The defoliant is killed the leaves.",
+    "r": "The defoliant killed the leaves.",
+    "why": "Do not combine is with a past form; choose one tense."
+   },
+   {
+    "w": "They sprayed defoliate on the trees.",
+    "r": "They sprayed defoliant on the trees.",
+    "why": "The substance is defoliant (noun); defoliate is the verb."
+   }
+  ],
+  "u": "A defoliant is a chemical sprayed on plants to make their leaves fall, used to ease harvesting or to clear vegetation. Agent Orange, used in the Vietnam War, is the best known example. It differs from a general herbicide, which kills the whole plant. The related verb is defoliate and the noun is defoliation; it takes a plural defoliants."
+ },
+ "deforest": {
+  "mis": [
+   {
+    "w": "The land was deforestation for farms.",
+    "r": "The land was deforested for farms.",
+    "why": "After was you need the past participle deforested, not the noun deforestation."
+   },
+   {
+    "w": "They deforest of the hills.",
+    "r": "They deforested the hills.",
+    "why": "Deforest is transitive and takes no preposition; also use the past tense."
+   }
+  ],
+  "u": "Deforest means to clear an area of trees, usually for farming, building or timber. It is mostly seen in the passive (the region was deforested) and in science writing. Most people use the noun deforestation or the phrase cut down forests instead. Do not confuse it with defrost. Its opposite is reforest or afforest."
+ },
+ "defy": {
+  "mis": [
+   {
+    "w": "He defied to the rules.",
+    "r": "He defied the rules.",
+    "why": "Defy is transitive and takes its object directly."
+   },
+   {
+    "w": "The result is defy explanation.",
+    "r": "The result defies explanation.",
+    "why": "Use the third-person verb defies; is defy is not grammatical."
+   }
+  ],
+  "u": "Defy has two main meanings: to openly refuse to obey a rule or person (defy the order), and to be impossible to explain or beat (defy logic, defy gravity). In the second sense the subject is usually a thing, not a person. It is more open and bold than disobey. Related forms are defiance and defiant."
+ },
+ "democratization": {
+  "mis": [
+   {
+    "w": "The democratization are happening in many countries.",
+    "r": "Democratization is happening in many countries.",
+    "why": "Democratization is an uncountable singular noun, so use is."
+   },
+   {
+    "w": "They democratization the country.",
+    "r": "They democratized the country.",
+    "why": "You need the verb democratize in the past tense; democratization is a noun."
+   }
+  ],
+  "u": "Democratization is the process of becoming, or being made, more democratic. It can be political (a country moving from dictatorship to elections) or social (making education, technology or information available to everyone). It is uncountable and the verb is democratize. Liberalization is related but narrower, often about freeing markets or rules rather than building democratic institutions."
+ },
+ "demographer": {
+  "mis": [
+   {
+    "w": "She is a demography.",
+    "r": "She is a demographer.",
+    "why": "Demography is the field; the person is a demographer."
+   },
+   {
+    "w": "Demographers is studying birth rates.",
+    "r": "Demographers are studying birth rates.",
+    "why": "A plural subject needs are, not is."
+   }
+  ],
+  "u": "A demographer studies populations: their size, age structure, births, deaths and movement. Governments, universities and think tanks employ them to forecast things like ageing or migration. The field is demography, and the adjective is demographic, as in demographic change. A statistician is wider; the demographer focuses specifically on human populations."
+ },
+ "department": {
+  "mis": [
+   {
+    "w": "I work at sales department.",
+    "r": "I work in the sales department.",
+    "why": "Use in the with a department; the article is required."
+   },
+   {
+    "w": "She is the manager of department.",
+    "r": "She is the manager of the department.",
+    "why": "The noun needs the because it refers to a specific one."
+   }
+  ],
+  "u": "A department is a section of a larger organisation such as a company, university, shop or government. We usually say in the sales department or the English department with the article. Division can be bigger than a department, and section is smaller. In the US, Department also names government ministries (the Department of Justice). A department store is a large shop with many sections."
+ },
+ "depolarization": {
+  "mis": [
+   {
+    "w": "The depolarization are fast.",
+    "r": "The depolarization is fast.",
+    "why": "The noun is singular, so use is."
+   },
+   {
+    "w": "The neuron depolarization.",
+    "r": "The neuron depolarizes.",
+    "why": "You need the verb depolarizes; depolarization is a noun."
+   }
+  ],
+  "u": "Depolarization is a term from biology and physics for the loss of polarity, most famously in nerve and muscle cells. When the electrical charge across a membrane becomes less negative, the cell depolarizes and may fire an impulse. It is followed by repolarization as the cell returns to rest. It is uncountable in general but can be counted for events."
+ },
+ "depolarize": {
+  "mis": [
+   {
+    "w": "The cell is depolarization quickly.",
+    "r": "The cell depolarizes quickly.",
+    "why": "Use the verb form depolarizes, not the noun."
+   },
+   {
+    "w": "The signal depolarized to the neuron.",
+    "r": "The signal depolarized the neuron.",
+    "why": "Depolarize is transitive here and takes no preposition."
+   }
+  ],
+  "u": "Depolarize means to reduce or remove polarity, especially the electrical difference across a cell membrane. It can be used transitively (the stimulus depolarizes the neuron) or intransitively (the membrane depolarizes). It is almost entirely scientific, so avoid it in everyday talk. The opposite is repolarize, and the related noun is depolarization."
+ },
+ "depose": {
+  "mis": [
+   {
+    "w": "They deposed from power.",
+    "r": "They were deposed from power.",
+    "why": "Depose is transitive; the people removed need to be the subject of a passive."
+   },
+   {
+    "w": "The army deposed against the king.",
+    "r": "The army deposed the king.",
+    "why": "No preposition follows depose; it takes the leader directly."
+   }
+  ],
+  "u": "Depose means to remove a ruler or high official from power, often by force or formal decision. It is formal and common in history, politics and news. In law, it also means to give sworn testimony in a deposition. Do not confuse it with dispose or deposit. Oust is shorter and more journalistic, while overthrow suggests violence."
+ },
+ "deprive": {
+  "mis": [
+   {
+    "w": "The noise deprived me sleep.",
+    "r": "The noise deprived me of sleep.",
+    "why": "Deprive requires of before the thing taken away."
+   },
+   {
+    "w": "They deprived of him his rights.",
+    "r": "They deprived him of his rights.",
+    "why": "The person comes right after deprive, then of and the thing taken."
+   }
+  ],
+  "u": "Deprive always needs the pattern deprive somebody of something: the storm deprived the town of power. The thing taken is usually something necessary or valuable, such as food, sleep or liberty. It is stronger than take away and often suggests unfairness. The adjective deprived describes people lacking basic needs, and sleep-deprived is a common compound."
+ },
+ "deputy": {
+  "mis": [
+   {
+    "w": "He is a deputy of the director.",
+    "r": "He is the deputy director.",
+    "why": "As a title, deputy comes before the job word; deputy of is unusual."
+   },
+   {
+    "w": "The deputy are in the office.",
+    "r": "The deputy is in the office.",
+    "why": "Singular deputy takes is; use are only with the plural deputies."
+   }
+  ],
+  "u": "A deputy is the person ranked directly below a manager or leader who can act in their place. It works as a noun (the deputy) and as a title word before a job (deputy head). In the US it can also mean a police officer working under a sheriff. Assistant suggests helping rather than replacing, whereas a deputy has real authority."
+ },
+ "deregulate": {
+  "mis": [
+   {
+    "w": "They deregulated of the banks.",
+    "r": "They deregulated the banks.",
+    "why": "Deregulate is transitive and takes no preposition."
+   },
+   {
+    "w": "The government will deregulation prices.",
+    "r": "The government will deregulate prices.",
+    "why": "After will you need the base verb deregulate, not the noun."
+   }
+  ],
+  "u": "Deregulate means to remove government rules or controls from an industry or activity, often to encourage competition. It is common in business and political debate, especially with airlines, energy and banking. Supporters see freedom and lower prices, while critics warn of risk. The noun is deregulation, and the opposite is regulate. Liberalize is similar but broader."
+ },
+ "desalinization": {
+  "mis": [
+   {
+    "w": "The desalinization are expensive.",
+    "r": "Desalinization is expensive.",
+    "why": "It is a singular uncountable noun, so use is."
+   },
+   {
+    "w": "They desalinization seawater.",
+    "r": "They desalinate seawater.",
+    "why": "You need a verb; desalinate (or desalinize) removes salt."
+   }
+  ],
+  "u": "Desalinization is the process of removing salt from seawater or brackish water to make it drinkable or usable for farming. It is more common in American English, while British writers prefer desalination. Both forms are correct. The verbs are desalinize and desalinate. The process is energy-intensive, which is why plants are mostly found in dry coastal regions."
+ },
+ "desert": {
+  "mis": [
+   {
+    "w": "We went to the dessert for a trip.",
+    "r": "We went to the desert for a trip.",
+    "why": "Dessert is a sweet course after a meal; the dry land is desert with one s."
+   },
+   {
+    "w": "The Sahara is a biggest desert.",
+    "r": "The Sahara is the biggest desert.",
+    "why": "A superlative takes the, not a."
+   }
+  ],
+  "u": "As a noun, desert means a large dry area with little rain and few plants, hot like the Sahara or cold like Antarctica. It is stressed on the first syllable (DEZ-ert). The verb desert (dih-ZURT) means to abandon, and dessert (dih-ZURT) is the sweet course; spelling is the main trap. A deserted place is simply empty."
+ },
+ "deservedly": {
+  "mis": [
+   {
+    "w": "She deservedly is famous.",
+    "r": "She is deservedly famous.",
+    "why": "The adverb goes after be and before the adjective it modifies."
+   },
+   {
+    "w": "He was a deservedly winner.",
+    "r": "He was a deserving winner.",
+    "why": "Before a noun use an adjective, deserving; deservedly is an adverb."
+   }
+  ],
+  "u": "Deservedly means in a way that is fair given what someone did or earned, usually positively: the team deservedly won. It often comes before an adjective or past participle (deservedly famous) or ends a comment (and deservedly so). The adjective is deserved, and the related verb deserve. It sounds slightly formal; in speech people say rightly or fairly."
+ },
+ "designer": {
+  "mis": [
+   {
+    "w": "She is a designer fashion.",
+    "r": "She is a fashion designer.",
+    "why": "The modifier fashion comes before the noun designer."
+   },
+   {
+    "w": "My brother is design for clothes.",
+    "r": "My brother is a designer of clothes.",
+    "why": "The person is a designer; design is the activity or the verb."
+   }
+  ],
+  "u": "A designer is a person who plans how something will look or work: clothes, buildings, websites, products or games. It is usually combined with the field first, as in graphic designer or interior designer. As an adjective before a noun it means high-end and branded: designer jeans. Architect is limited to buildings, while designer is broader."
+ },
+ "despair": {
+  "mis": [
+   {
+    "w": "He felt despaired after the loss.",
+    "r": "He felt despair after the loss.",
+    "why": "Despair is the noun here; despaired is a verb form."
+   },
+   {
+    "w": "She was in the despair.",
+    "r": "She was in despair.",
+    "why": "In despair takes no article."
+   }
+  ],
+  "u": "Despair is the feeling of having lost all hope. As a noun, it is uncountable and commonly appears in in despair or in the grip of despair. As a verb it takes of: despair of ever finding a job. It is stronger than sadness and more final, since the person sees no way forward. Desperation adds the idea of wild effort to escape."
+ },
+ "destabilize": {
+  "mis": [
+   {
+    "w": "The war destabilize the region.",
+    "r": "The war destabilizes the region.",
+    "why": "A singular subject needs the third-person form destabilizes."
+   },
+   {
+    "w": "It will destabilization the economy.",
+    "r": "It will destabilize the economy.",
+    "why": "After will use the base verb, not the noun."
+   }
+  ],
+  "u": "Destabilize means to make a system, country or situation unstable and more likely to collapse. It is used for politics, economies, markets and relationships. Typical subjects are wars, rumours, rising prices or hostile powers. British writers often spell it destabilise. The opposite is stabilize, and the noun is destabilization."
+ },
+ "detoxify": {
+  "mis": [
+   {
+    "w": "The liver detoxify the blood.",
+    "r": "The liver detoxifies the blood.",
+    "why": "Third-person singular needs detoxifies."
+   },
+   {
+    "w": "He wants to detoxification his body.",
+    "r": "He wants to detoxify his body.",
+    "why": "After to use the verb detoxify; detoxification is a noun."
+   }
+  ],
+  "u": "Detoxify means to remove poisonous or harmful substances from something, whether the body, water, soil or a chemical. In health writing it appears often, though evidence for many detox products is weak. It can also describe the liver breaking down toxins. The shorter detox is informal and may be a noun (go on a detox) or verb."
+ },
+ "devise": {
+  "mis": [
+   {
+    "w": "We need a new device a plan.",
+    "r": "We need to devise a new plan.",
+    "why": "The verb is devise with s; device is a noun meaning a tool."
+   },
+   {
+    "w": "She devised of a solution.",
+    "r": "She devised a solution.",
+    "why": "Devise is transitive and takes no preposition."
+   }
+  ],
+  "u": "Devise means to plan or invent something cleverly, usually a method, plan, system or scheme, using thought rather than material. The spelling is devise for the verb and device for the noun, a classic trap. It sounds more careful than think up and less rigid than design. Concoct can imply a slightly dishonest invention."
+ },
+ "differently": {
+  "mis": [
+   {
+    "w": "She dresses different from me.",
+    "r": "She dresses differently from me.",
+    "why": "A verb is modified by an adverb, so differently, not different."
+   },
+   {
+    "w": "He thinks differently with me.",
+    "r": "He thinks differently from me.",
+    "why": "Use from (or than in US speech), not with."
+   }
+  ],
+  "u": "Differently is the adverb of different and describes how an action is done in another way: she thinks differently. It commonly goes with from (or than in American English), as in differently from before. Do not use the adjective different with a verb. Otherwise often replaces it in formal writing when you mean in other circumstances."
+ },
+ "dinosaur": {
+  "mis": [
+   {
+    "w": "The dinosaurs is extinct.",
+    "r": "The dinosaurs are extinct.",
+    "why": "Plural dinosaurs needs are."
+   },
+   {
+    "w": "I saw a dinosaur's fossils in a dinosaur's museum.",
+    "r": "I saw dinosaur fossils in a dinosaur museum.",
+    "why": "Use dinosaur as a noun modifier instead of the possessive form."
+   }
+  ],
+  "u": "A dinosaur is one of the prehistoric reptiles that dominated the Earth until about 66 million years ago, such as Tyrannosaurus or Triceratops. The word is concrete, but it can also describe something hopelessly out of date: that system is a dinosaur. Birds are today's living descendants. Avoid calling any extinct reptile a dinosaur; flying and marine ones belong to separate groups."
+ },
+ "diplomatic": {
+  "mis": [
+   {
+    "w": "She answered very diplomatic.",
+    "r": "She answered very diplomatically.",
+    "why": "A verb is modified by an adverb, so use diplomatically."
+   },
+   {
+    "w": "He is a diplomatic at the embassy.",
+    "r": "He is a diplomat at the embassy.",
+    "why": "The person is a diplomat; diplomatic is an adjective."
+   }
+  ],
+  "u": "Diplomatic has two senses: relating to diplomacy between countries (diplomatic relations, diplomatic immunity) and tactful in handling people (a diplomatic reply). The second sense is positive and often suggests avoiding offence skilfully. It does not name a person; a diplomat works for a government, while someone diplomatic merely behaves tactfully. The adverb is diplomatically."
+ },
+ "direction": {
+  "mis": [
+   {
+    "w": "He gave me a direction to the station.",
+    "r": "He gave me directions to the station.",
+    "why": "Instructions on how to get somewhere use the plural directions."
+   },
+   {
+    "w": "Which direction the beach is?",
+    "r": "Which direction is the beach?",
+    "why": "Direct question order puts the verb before the subject."
+   }
+  ],
+  "u": "Direction means the way something moves or faces: which direction is north? It is countable and often follows in: in the opposite direction. The plural directions is the set of instructions for reaching a place or using something. It also means purpose or management (a sense of direction, new direction). Route describes the whole path, while direction is the heading."
+ },
+ "disadvantageous": {
+  "mis": [
+   {
+    "w": "It is disadvantage for us.",
+    "r": "It is disadvantageous for us.",
+    "why": "After is you need the adjective disadvantageous."
+   },
+   {
+    "w": "The deal is disadvantageous of us.",
+    "r": "The deal is disadvantageous to us.",
+    "why": "Use to for the person harmed, not of."
+   }
+  ],
+  "u": "Disadvantageous describes a situation, term or position that works against you and puts you at a disadvantage. It is formal and typical of legal, business and political writing: a disadvantageous contract. For ordinary speech, say bad for or unfavorable. It takes to for who is harmed: disadvantageous to small firms. Detrimental suggests damage, not just unfair terms."
+ },
+ "disagree": {
+  "mis": [
+   {
+    "w": "I am disagree with you.",
+    "r": "I disagree with you.",
+    "why": "Disagree is a verb; do not add am before it."
+   },
+   {
+    "w": "I disagree your idea.",
+    "r": "I disagree with your idea.",
+    "why": "Disagree needs with before the person or idea."
+   }
+  ],
+  "u": "Disagree means to hold a different opinion. It is a verb, so never use be before it: I disagree, not I am not agree. Use with for a person or idea (disagree with her) and about or on for a topic (disagree about money). Polite phrases such as I respectfully disagree soften the contrast. Differ is more neutral and less personal."
+ },
+ "disappear": {
+  "mis": [
+   {
+    "w": "The magician disappeared the coin.",
+    "r": "The magician made the coin disappear.",
+    "why": "Disappear is intransitive; to cause it, use make something disappear."
+   },
+   {
+    "w": "The cat was disappeared yesterday.",
+    "r": "The cat disappeared yesterday.",
+    "why": "Disappear cannot be used in the passive."
+   }
+  ],
+  "u": "Disappear means to stop being visible or to cease to exist. It is intransitive, so it takes no direct object, and it has no passive. To make someone or something vanish, use make X disappear, or the verb remove. Disappear can also be literal (the sun disappeared behind the clouds) or figurative (hope disappeared). Vanish is more dramatic than disappear."
+ },
+ "disaster": {
+  "mis": [
+   {
+    "w": "It was a disasterous trip.",
+    "r": "It was a disastrous trip.",
+    "why": "The adjective is spelled disastrous, with no e before ous."
+   },
+   {
+    "w": "The flood was a big disasters.",
+    "r": "The flood was a big disaster.",
+    "why": "A singular noun after a big needs no plural s."
+   }
+  ],
+  "u": "Disaster means an event that causes great harm or loss, such as a flood, fire or crash. In informal speech it also describes a complete failure: the party was a disaster. The spelling of its adjective is disastrous. Natural disaster, disaster relief and disaster area are common. Catastrophe is stronger, while fiasco suggests an embarrassing failure."
+ },
+ "discontinuation": {
+  "mis": [
+   {
+    "w": "The discontinuation the drug caused problems.",
+    "r": "The discontinuation of the drug caused problems.",
+    "why": "A noun like discontinuation needs of before its object."
+   },
+   {
+    "w": "They announced the discontinue of the product.",
+    "r": "They announced the discontinuation of the product.",
+    "why": "Discontinue is a verb; the noun form is discontinuation."
+   }
+  ],
+  "u": "Discontinuation is the act of stopping something that was ongoing, such as a medicine, a service or a product line. It is formal and common in medicine and business: sudden discontinuation of the drug can cause withdrawal. The verb is discontinue. It takes of for the thing stopped. Cessation is similar but sounds more final and less planned."
+ },
+ "discontinuity": {
+  "mis": [
+   {
+    "w": "There are many discontinuity in the data.",
+    "r": "There are many discontinuities in the data.",
+    "why": "The plural is discontinuities after many."
+   },
+   {
+    "w": "The discontinuity is among the two layers.",
+    "r": "The discontinuity is between the two layers.",
+    "why": "Between is used for two things; among is for three or more."
+   }
+  ],
+  "u": "A discontinuity is a break or gap where something that should be continuous is not. It appears in geology (between rock layers), mathematics (a point where a function jumps), film editing (an inconsistent cut) and everyday argument. It is countable, and the adjective is discontinuous. A gap is a plain space, whereas a discontinuity suggests something structural broke."
+ },
+ "discover": {
+  "mis": [
+   {
+    "w": "I discovered to my friend a new cafe.",
+    "r": "I discovered a new cafe.",
+    "why": "Discover takes a direct object and no preposition."
+   },
+   {
+    "w": "Columbus discovered America by him.",
+    "r": "Columbus discovered America.",
+    "why": "Remove by him; the subject already performs the action."
+   }
+  ],
+  "u": "Discover means to find something for the first time or learn something previously unknown: Fleming discovered penicillin; she discovered she was lost. It differs from invent, which is to create something new. Discover is often followed by a that clause. Find is the everyday word, while discover suggests novelty or surprise."
+ },
+ "disenfranchise": {
+  "mis": [
+   {
+    "w": "The law disenfranchise many voters.",
+    "r": "The law disenfranchises many voters.",
+    "why": "Third-person singular needs disenfranchises."
+   },
+   {
+    "w": "Many people disenfranchised their rights.",
+    "r": "Many people were disenfranchised.",
+    "why": "The people lost the right, so use the passive: were disenfranchised."
+   }
+  ],
+  "u": "Disenfranchise means to take away someone's right to vote, or more broadly to deprive a group of power or a voice. It is formal and political, typically describing laws or rules that shut people out. It is often used in the passive (voters were disenfranchised) or as the adjective disenfranchised, meaning left feeling powerless. The noun is disenfranchisement."
+ }
+}

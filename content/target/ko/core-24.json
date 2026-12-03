@@ -1,0 +1,56 @@
+{
+  "v": 1,
+  "tl": "ko",
+  "variant": "ko-KR",
+  "status": "reviewed",
+  "source": {
+    "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 ko_full",
+    "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/ko/ko_full.txt",
+    "license": "CC BY-SA 4.0 (dữ liệu) – chỉ dùng thứ hạng để chọn từ; ghi công trong spec"
+  },
+  "words": [
+    {
+      "word": "슈퍼",
+      "pos": "n",
+      "pron": "슈퍼",
+      "romaja": "syupeo",
+      "topik": 2,
+      "ipa": "ɕjupʰʌ",
+      "gl": {
+        "en": "supermarket (abbr.)",
+        "vi": "siêu thị (viết tắt)",
+        "es": "supermercado (abreviado)",
+        "pt": "supermercado (abreviação)",
+        "fr": "supermarché (abr.)",
+        "de": "Supermarkt (Abk.)",
+        "id": "supermarket (singkat)",
+        "th": "ซูเปอร์ (ย่อ)",
+        "zh": "超市（缩写）",
+        "ja": "スーパー",
+        "ko": "슈퍼",
+        "hi": "सुपरमार्केट (संक्षिप्त)",
+        "ar": "سوبر ماركت (مختصر)",
+        "ru": "супермаркет (сокр.)",
+        "tr": "süpermarket (kısaltma)"
+      },
+      "ex": {
+        "ko": "오늘 슈퍼에 가요.",
+        "en": "I’m going to the supermarket today."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "spot": true
+      },
+      "rank": 6368
+    }
+  ]
+}

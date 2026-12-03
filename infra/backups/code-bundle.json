@@ -1,0 +1,50 @@
+{
+ "version": 1,
+ "kind": "code-bundle",
+ "repo": "lexkiteapp/lexkiteapp.github.io",
+ "items": [
+  {
+   "name": "lexkite-repo-20261129.bundle",
+   "week": "2026-W48",
+   "at": "2026-11-29T20:19:43.358Z",
+   "sha256": "6e3b14cb331780346ec2dd97777ce4c550e6bebba1d524213f91abd40a51aedf",
+   "size": 1666301836,
+   "main": "a734886d464d546e28afb379bf7581c277c08152",
+   "branches": 1613,
+   "tags": 1113,
+   "copies": [
+    {
+     "driveId": 41,
+     "fileId": "1dRSCC0ViRsrsWlnWZrwxTQ093ihFI53v"
+    },
+    {
+     "driveId": 8,
+     "fileId": "1soi9OVK01Wfa9jpo3nY7lo4RCLITQrkn"
+    }
+   ],
+   "drill": "ok"
+  },
+  {
+   "name": "lexkite-repo-20261122.bundle",
+   "week": "2026-W47",
+   "at": "2026-11-22T19:22:17.216Z",
+   "sha256": "0575f853d0d454a514a17d9d9aa519d2cf42762f30d2739dcc6d86cf146ea60a",
+   "size": 1589705408,
+   "main": "288588add598a8508677a105bec1eb7a8fa51600",
+   "branches": 1337,
+   "tags": 994,
+   "copies": [
+    {
+     "driveId": 33,
+     "fileId": "1zZ_XbW_WqwBP2KkVsKnFh8bm_y9o_05p"
+    },
+    {
+     "driveId": 36,
+     "fileId": "1AK0P3SLnYj2LqkF5rSIZVvDWfISRIqpM"
+    }
+   ],
+   "drill": "ok"
+  }
+ ],
+ "updated": "2026-11-29T20:19:43.358Z"
+}

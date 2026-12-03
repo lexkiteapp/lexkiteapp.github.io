@@ -1,0 +1,862 @@
+{
+ "influence": {
+  "ipaUS": "/ˈɪnfluəns/",
+  "col": [
+   "have an influence on",
+   "a strong influence",
+   "under the influence of",
+   "a bad influence",
+   "exert influence over",
+   "cultural influence"
+  ],
+  "syn": [
+   "impact",
+   "effect",
+   "sway"
+  ]
+ },
+ "mental": {
+  "ipaUS": "/ˈmentl/",
+  "col": [
+   "mental health",
+   "mental illness",
+   "mental state",
+   "mental arithmetic",
+   "make a mental note",
+   "mental and physical",
+   "mental block"
+  ],
+  "syn": [
+   "psychological",
+   "cognitive",
+   "intellectual"
+  ]
+ },
+ "refill": {
+  "ipaUS": "/ˈriːfɪl/",
+  "col": [
+   "get a refill",
+   "prescription refill",
+   "request a refill",
+   "refills left",
+   "call in a refill",
+   "automatic refill"
+  ],
+  "syn": [
+   "repeat prescription",
+   "renewal"
+  ]
+ },
+ "reptile": {
+  "ipaUS": "/ˈreptaɪl/",
+  "col": [
+   "cold-blooded reptile",
+   "reptile species",
+   "reptile house",
+   "prehistoric reptile",
+   "keep reptiles as pets",
+   "reptiles and amphibians"
+  ],
+  "syn": [
+   "reptilian",
+   "herp"
+  ]
+ },
+ "symptom": {
+  "ipaUS": "/ˈsɪmptəm/",
+  "col": [
+   "common symptom",
+   "show symptoms",
+   "early symptoms",
+   "flu-like symptoms",
+   "relieve symptoms",
+   "develop symptoms",
+   "symptoms of stress"
+  ],
+  "syn": [
+   "sign",
+   "indication",
+   "manifestation",
+   "indicator"
+  ]
+ },
+ "voicemail": {
+  "ipaUS": "/ˈvɔɪsmeɪl/",
+  "col": [
+   "check your voicemail",
+   "leave a voicemail",
+   "go to voicemail",
+   "voicemail box",
+   "listen to a voicemail",
+   "voicemail greeting"
+  ],
+  "syn": [
+   "voice message",
+   "answering machine",
+   "phone message"
+  ]
+ },
+ "precursor": {
+  "ipaUS": "/prɪˈkɜːrsər/",
+  "col": [
+   "a precursor to",
+   "a precursor of",
+   "an early precursor",
+   "a direct precursor",
+   "serve as a precursor",
+   "the precursor of modern computers"
+  ],
+  "syn": [
+   "forerunner",
+   "predecessor",
+   "antecedent",
+   "harbinger"
+  ]
+ },
+ "proliferation": {
+  "ipaUS": "/ˌproʊlɪfəˈreɪʃn/",
+  "col": [
+   "rapid proliferation",
+   "nuclear proliferation",
+   "the proliferation of weapons",
+   "the proliferation of smartphones",
+   "cell proliferation",
+   "prevent proliferation"
+  ],
+  "syn": [
+   "spread",
+   "growth",
+   "multiplication",
+   "expansion"
+  ]
+ },
+ "seminal": {
+  "ipaUS": "/ˈsemənl/",
+  "col": [
+   "seminal work",
+   "seminal study",
+   "seminal paper",
+   "seminal moment",
+   "seminal figure",
+   "seminal influence",
+   "a seminal album"
+  ],
+  "syn": [
+   "influential",
+   "formative",
+   "groundbreaking",
+   "pioneering"
+  ]
+ },
+ "consensus": {
+  "ipaUS": "/kənˈsensəs/",
+  "col": [
+   "reach a consensus",
+   "broad consensus",
+   "general consensus",
+   "build a consensus",
+   "a consensus on",
+   "scientific consensus",
+   "consensus among"
+  ],
+  "syn": [
+   "agreement",
+   "accord",
+   "unanimity",
+   "concurrence"
+  ]
+ },
+ "nebula": {
+  "ipaUS": "/ˈnebjələ/",
+  "col": [
+   "planetary nebula",
+   "dark nebula",
+   "emission nebula",
+   "glowing nebula",
+   "the Orion Nebula",
+   "the Crab Nebula"
+  ],
+  "syn": [
+   "gas cloud",
+   "interstellar cloud"
+  ]
+ },
+ "subduction": {
+  "ipaUS": "/səbˈdʌkʃn/",
+  "col": [
+   "subduction zone",
+   "subduction process",
+   "oceanic subduction",
+   "active subduction",
+   "subduction of the plate",
+   "subduction earthquake"
+  ],
+  "syn": [
+   "underthrusting",
+   "plate convergence"
+  ]
+ },
+ "absent": {
+  "ipaUS": "/ˈæbsənt/",
+  "col": [
+   "absent from work",
+   "absent from school",
+   "be absent",
+   "conspicuously absent",
+   "largely absent",
+   "absent through illness"
+  ],
+  "syn": [
+   "away",
+   "missing",
+   "off"
+  ]
+ },
+ "accessible": {
+  "ipaUS": "/ækˈsesəbl/",
+  "col": [
+   "easily accessible",
+   "accessible to",
+   "accessible by car",
+   "wheelchair accessible",
+   "publicly accessible",
+   "readily accessible",
+   "fully accessible"
+  ],
+  "syn": [
+   "reachable",
+   "available",
+   "approachable",
+   "user-friendly"
+  ]
+ },
+ "administrator": {
+  "ipaUS": "/ədˈmɪnəstreɪtər/",
+  "col": [
+   "system administrator",
+   "office administrator",
+   "school administrator",
+   "database administrator",
+   "network administrator",
+   "hospital administrator",
+   "contact the administrator"
+  ],
+  "syn": [
+   "manager",
+   "admin",
+   "supervisor",
+   "director"
+  ]
+ },
+ "ample": {
+  "ipaUS": "/ˈæmpl/",
+  "col": [
+   "ample space",
+   "ample opportunity",
+   "ample time",
+   "ample evidence",
+   "ample parking",
+   "ample supply",
+   "ample room"
+  ],
+  "syn": [
+   "plentiful",
+   "abundant",
+   "generous",
+   "sufficient"
+  ]
+ },
+ "arc": {
+  "ipaUS": "/ɑːrk/",
+  "col": [
+   "form an arc",
+   "a wide arc",
+   "in an arc",
+   "an arc of light",
+   "a graceful arc",
+   "swing in an arc",
+   "the arc of a rainbow"
+  ],
+  "syn": [
+   "curve",
+   "arch",
+   "bend",
+   "crescent"
+  ]
+ },
+ "assurance": {
+  "ipaUS": "/əˈʃʊrəns/",
+  "col": [
+   "give an assurance",
+   "quality assurance",
+   "receive assurances",
+   "a written assurance",
+   "an assurance that",
+   "despite assurances",
+   "a firm assurance"
+  ],
+  "syn": [
+   "promise",
+   "guarantee",
+   "pledge",
+   "commitment"
+  ]
+ },
+ "audition": {
+  "ipaUS": "/ɑːˈdɪʃn/",
+  "col": [
+   "hold auditions",
+   "audition for",
+   "go to an audition",
+   "pass an audition",
+   "an open audition",
+   "an audition for a role"
+  ],
+  "syn": [
+   "tryout",
+   "screen test",
+   "trial"
+  ]
+ },
+ "auditor": {
+  "ipaUS": "/ˈɔːdɪtər/",
+  "col": [
+   "external auditor",
+   "internal auditor",
+   "independent auditor",
+   "the auditor's report",
+   "appoint an auditor",
+   "tax auditor"
+  ],
+  "syn": [
+   "examiner",
+   "inspector",
+   "accountant"
+  ]
+ },
+ "auditorium": {
+  "ipaUS": "/ˌɔːdəˈtɔːriəm/",
+  "col": [
+   "main auditorium",
+   "school auditorium",
+   "a packed auditorium",
+   "auditorium seats",
+   "a 500-seat auditorium",
+   "fill the auditorium"
+  ],
+  "syn": [
+   "hall",
+   "theater",
+   "assembly hall",
+   "lecture hall"
+  ]
+ },
+ "banquet": {
+  "ipaUS": "/ˈbæŋkwət/",
+  "col": [
+   "awards banquet",
+   "banquet hall",
+   "wedding banquet",
+   "state banquet",
+   "hold a banquet",
+   "a lavish banquet",
+   "attend a banquet"
+  ],
+  "syn": [
+   "feast",
+   "dinner",
+   "gala",
+   "spread"
+  ]
+ },
+ "bonus": {
+  "ipaUS": "/ˈboʊnəs/",
+  "col": [
+   "annual bonus",
+   "performance bonus",
+   "year-end bonus",
+   "signing bonus",
+   "pay a bonus",
+   "cash bonus",
+   "receive a bonus"
+  ],
+  "syn": [
+   "reward",
+   "incentive",
+   "premium",
+   "extra"
+  ]
+ },
+ "bulletin": {
+  "ipaUS": "/ˈbʊlɪtn/",
+  "col": [
+   "news bulletin",
+   "bulletin board",
+   "staff bulletin",
+   "weekly bulletin",
+   "issue a bulletin",
+   "the latest bulletin",
+   "health bulletin"
+  ],
+  "syn": [
+   "report",
+   "announcement",
+   "notice",
+   "newsletter",
+   "update"
+  ]
+ },
+ "cabinet": {
+  "ipaUS": "/ˈkæbənət/",
+  "col": [
+   "filing cabinet",
+   "kitchen cabinet",
+   "bathroom cabinet",
+   "medicine cabinet",
+   "a locked cabinet",
+   "display cabinet",
+   "cabinet door"
+  ],
+  "syn": [
+   "cupboard",
+   "closet",
+   "locker",
+   "chest"
+  ]
+ },
+ "casual": {
+  "ipaUS": "/ˈkæʒəwl/",
+  "col": [
+   "casual clothes",
+   "casual dress",
+   "casual Friday",
+   "casual wear",
+   "smart casual",
+   "a casual atmosphere",
+   "a casual conversation"
+  ],
+  "syn": [
+   "informal",
+   "relaxed",
+   "laid-back",
+   "easygoing"
+  ]
+ },
+ "circuit": {
+  "ipaUS": "/ˈsɜːrkət/",
+  "col": [
+   "electrical circuit",
+   "short circuit",
+   "circuit breaker",
+   "complete a circuit",
+   "circuit board",
+   "closed circuit",
+   "racing circuit"
+  ],
+  "syn": [
+   "loop",
+   "route",
+   "lap",
+   "course"
+  ]
+ },
+ "circulation": {
+  "ipaUS": "/ˌsɜːrkjəˈleɪʃn/",
+  "col": [
+   "in circulation",
+   "daily circulation",
+   "newspaper circulation",
+   "blood circulation",
+   "out of circulation",
+   "wide circulation",
+   "poor circulation"
+  ],
+  "syn": [
+   "readership",
+   "distribution",
+   "flow",
+   "movement"
+  ]
+ },
+ "code": {
+  "ipaUS": "/koʊd/",
+  "col": [
+   "code of conduct",
+   "dress code",
+   "secret code",
+   "break a code",
+   "postal code",
+   "follow the code",
+   "building code"
+  ],
+  "syn": [
+   "rules",
+   "regulations",
+   "cipher",
+   "protocol"
+  ]
+ },
+ "collaboration": {
+  "ipaUS": "/kəˌlæbəˈreɪʃn/",
+  "col": [
+   "in collaboration with",
+   "close collaboration",
+   "collaboration between",
+   "international collaboration",
+   "a successful collaboration",
+   "foster collaboration"
+  ],
+  "syn": [
+   "cooperation",
+   "teamwork",
+   "partnership",
+   "alliance"
+  ]
+ },
+ "commerce": {
+  "ipaUS": "/ˈkɑːmərs/",
+  "col": [
+   "e-commerce",
+   "electronic commerce",
+   "chamber of commerce",
+   "international commerce",
+   "a center of commerce",
+   "commerce and industry",
+   "global commerce"
+  ],
+  "syn": [
+   "trade",
+   "business",
+   "trading"
+  ]
+ },
+ "compact": {
+  "ipaUS": "/ˈkɑːmpækt/",
+  "col": [
+   "compact design",
+   "compact car",
+   "compact camera",
+   "compact size",
+   "compact and lightweight",
+   "a compact kitchen"
+  ],
+  "syn": [
+   "small",
+   "space-saving",
+   "neat",
+   "dense"
+  ]
+ },
+ "complication": {
+  "ipaUS": "/ˌkɑːmpləˈkeɪʃn/",
+  "col": [
+   "further complication",
+   "without complication",
+   "a serious complication",
+   "an unexpected complication",
+   "cause complications",
+   "avoid complications",
+   "a minor complication"
+  ],
+  "syn": [
+   "difficulty",
+   "problem",
+   "complexity",
+   "snag",
+   "setback"
+  ]
+ },
+ "confirmation": {
+  "ipaUS": "/ˌkɑːnfərˈmeɪʃn/",
+  "col": [
+   "booking confirmation",
+   "confirmation number",
+   "email confirmation",
+   "written confirmation",
+   "await confirmation",
+   "receive confirmation",
+   "confirmation of payment"
+  ],
+  "syn": [
+   "verification",
+   "acknowledgment",
+   "validation",
+   "proof"
+  ]
+ },
+ "consultation": {
+  "ipaUS": "/ˌkɑːnsəlˈteɪʃn/",
+  "col": [
+   "free consultation",
+   "in consultation with",
+   "public consultation",
+   "initial consultation",
+   "book a consultation",
+   "consultation fee",
+   "after consultation"
+  ],
+  "syn": [
+   "meeting",
+   "discussion",
+   "conference",
+   "appointment"
+  ]
+ },
+ "continental": {
+  "ipaUS": "/ˌkɑːntəˈnentl/",
+  "col": [
+   "continental breakfast",
+   "continental Europe",
+   "continental climate",
+   "continental shelf",
+   "continental drift",
+   "the continental United States"
+  ],
+  "syn": [
+   "mainland",
+   "European"
+  ]
+ },
+ "contradiction": {
+  "ipaUS": "/ˌkɑːntrəˈdɪkʃn/",
+  "col": [
+   "in contradiction to",
+   "a clear contradiction",
+   "contradiction between",
+   "a contradiction in terms",
+   "an apparent contradiction",
+   "an obvious contradiction"
+  ],
+  "syn": [
+   "inconsistency",
+   "conflict",
+   "discrepancy",
+   "paradox"
+  ]
+ },
+ "correction": {
+  "ipaUS": "/kəˈrekʃn/",
+  "col": [
+   "make a correction",
+   "issue a correction",
+   "a minor correction",
+   "corrections to",
+   "publish a correction",
+   "a necessary correction"
+  ],
+  "syn": [
+   "amendment",
+   "revision",
+   "fix",
+   "adjustment",
+   "rectification"
+  ]
+ },
+ "dissident": {
+  "ipaUS": "/ˈdɪsədənt/",
+  "col": [
+   "political dissident",
+   "a prominent dissident",
+   "exiled dissident",
+   "jailed dissident",
+   "a crackdown on dissidents",
+   "a leading dissident"
+  ],
+  "syn": [
+   "dissenter",
+   "protester",
+   "rebel",
+   "objector"
+  ]
+ },
+ "distraction": {
+  "ipaUS": "/dɪˈstrækʃn/",
+  "col": [
+   "a major distraction",
+   "without distraction",
+   "cause a distraction",
+   "a welcome distraction",
+   "free from distraction",
+   "avoid distractions",
+   "a constant distraction"
+  ],
+  "syn": [
+   "diversion",
+   "interruption",
+   "disturbance"
+  ]
+ },
+ "distractor": {
+  "ipaUS": "/dɪˈstræktər/",
+  "col": [
+   "a plausible distractor",
+   "a common distractor",
+   "avoid distractors",
+   "eliminate distractors",
+   "distractor options",
+   "a tempting distractor"
+  ],
+  "syn": [
+   "foil",
+   "decoy",
+   "wrong option"
+  ]
+ },
+ "distribution": {
+  "ipaUS": "/ˌdɪstrəˈbjuːʃn/",
+  "col": [
+   "distribution center",
+   "distribution network",
+   "distribution channel",
+   "global distribution",
+   "wide distribution",
+   "the distribution of goods"
+  ],
+  "syn": [
+   "supply",
+   "delivery",
+   "allocation",
+   "dispersal"
+  ]
+ },
+ "distributor": {
+  "ipaUS": "/dɪˈstrɪbjətər/",
+  "col": [
+   "exclusive distributor",
+   "local distributor",
+   "authorized distributor",
+   "wholesale distributor",
+   "sole distributor",
+   "film distributor"
+  ],
+  "syn": [
+   "supplier",
+   "wholesaler",
+   "dealer",
+   "stockist"
+  ]
+ },
+ "dock": {
+  "ipaUS": "/dɑːk/",
+  "col": [
+   "loading dock",
+   "dock worker",
+   "dry dock",
+   "at the dock",
+   "in dock",
+   "the dock area"
+  ],
+  "syn": [
+   "pier",
+   "wharf",
+   "quay",
+   "jetty"
+  ]
+ },
+ "document": {
+  "ipaUS": "/ˈdɑːkjəmənt/",
+  "col": [
+   "official document",
+   "legal document",
+   "sign a document",
+   "policy document",
+   "travel documents",
+   "draft a document",
+   "supporting documents"
+  ],
+  "syn": [
+   "record",
+   "paper",
+   "file",
+   "certificate"
+  ]
+ },
+ "documentation": {
+  "ipaUS": "/ˌdɑːkjəmenˈteɪʃn/",
+  "col": [
+   "supporting documentation",
+   "technical documentation",
+   "necessary documentation",
+   "provide documentation",
+   "full documentation",
+   "lack of documentation"
+  ],
+  "syn": [
+   "paperwork",
+   "records",
+   "papers",
+   "documents"
+  ]
+ },
+ "dose": {
+  "ipaUS": "/doʊs/",
+  "col": [
+   "daily dose",
+   "recommended dose",
+   "high dose",
+   "a single dose",
+   "take a dose",
+   "missed dose",
+   "a lethal dose"
+  ],
+  "syn": [
+   "dosage",
+   "amount",
+   "measure",
+   "portion"
+  ]
+ },
+ "durable": {
+  "ipaUS": "/ˈdʊrəbl/",
+  "col": [
+   "durable goods",
+   "highly durable",
+   "durable materials",
+   "durable and lightweight",
+   "a durable design",
+   "a durable finish"
+  ],
+  "syn": [
+   "long-lasting",
+   "hard-wearing",
+   "sturdy",
+   "robust",
+   "tough"
+  ]
+ },
+ "editorial": {
+  "ipaUS": "/ˌedəˈtɔːriəl/",
+  "col": [
+   "editorial team",
+   "editorial staff",
+   "editorial department",
+   "editorial decision",
+   "editorial board",
+   "editorial independence",
+   "editorial content"
+  ],
+  "syn": [
+   "journalistic",
+   "redactional"
+  ]
+ },
+ "enthusiast": {
+  "ipaUS": "/ɪnˈθuːziæst/",
+  "col": [
+   "car enthusiast",
+   "sports enthusiast",
+   "music enthusiast",
+   "a keen enthusiast",
+   "technology enthusiast",
+   "outdoor enthusiast",
+   "a passionate enthusiast"
+  ],
+  "syn": [
+   "fan",
+   "fanatic",
+   "buff",
+   "devotee",
+   "lover"
+  ]
+ }
+}

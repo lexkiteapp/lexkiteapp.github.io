@@ -1,0 +1,752 @@
+{
+ "satirical": {
+  "mis": [
+   {
+    "w": "The show is satirical to politics.",
+    "r": "The show is satirical about politics.",
+    "why": "Sau satirical phải dùng about hoặc of, không dùng to, khi nêu đối tượng bị châm biếm."
+   },
+   {
+    "w": "He wrote a satire novel about the king.",
+    "r": "He wrote a satirical novel about the king.",
+    "why": "Satire là danh từ; tính từ bổ nghĩa cho novel là satirical."
+   }
+  ],
+  "u": "Satirical mô tả văn bản, hài kịch hay nghệ thuật phơi bày khuyết điểm bằng sự phóng đại và dí dỏm, thường về chính trị hoặc đời sống công chúng. Nó nhẹ hơn sarcastic, vốn nhắm vào một người trong hội thoại, và ngụ ý có đối tượng bị nhắm tới chứ không chỉ trêu đùa. Một tác phẩm satirical vẫn có thể buồn cười, nên đừng coi nó là từ đồng nghĩa với giận dữ hay thù địch."
+ },
+ "sausage": {
+  "mis": [
+   {
+    "w": "I ate two sausage for breakfast.",
+    "r": "I ate two sausages for breakfast.",
+    "why": "Khi nói từng cái riêng lẻ, sausage đếm được nên cần dạng số nhiều."
+   },
+   {
+    "w": "The sausages is ready.",
+    "r": "The sausages are ready.",
+    "why": "Chủ ngữ số nhiều đi với động từ số nhiều are."
+   }
+  ],
+  "u": "Sausage dùng được theo hai cách: đếm được khi chỉ từng cái (three sausages) và không đếm được khi chỉ món ăn hoặc phần nhân (sausage meat, a little sausage on the pizza). Người Anh thường nói thân mật là banger, còn thực đơn kiểu Mỹ hay ghi tên loại như bratwurst hay Italian sausage. Sausage roll là bánh ngọt nướng có nhân, không phải bánh mì kẹp xúc xích."
+ },
+ "score": {
+  "mis": [
+   {
+    "w": "I got 90 scores in the test.",
+    "r": "I got a score of 90 on the test.",
+    "why": "Một bài thi cho một điểm, nên dùng a score of 90 chứ không dùng số nhiều scores."
+   },
+   {
+    "w": "I did a good score on the exam.",
+    "r": "I got a good score on the exam.",
+    "why": "Động từ thường đi với score là get, không phải do hay make."
+   }
+  ],
+  "u": "Là danh từ, score là số điểm trong một trận đấu hoặc bài kiểm tra, nên bạn get, achieve hay record điểm chứ không do điểm. Nói the score is 2-1 cho trận đấu và a score of 85 percent cho bài thi. Nó khác mark, vốn mang sắc thái Anh khi chấm bài ở trường, và khác result, từ này còn bao gồm cả thắng hay thua."
+ },
+ "scrap": {
+  "mis": [
+   {
+    "w": "He sold many scraps metal.",
+    "r": "He sold a lot of scrap metal.",
+    "why": "Ở nghĩa này scrap là từ bổ nghĩa không đếm được, nên không thêm s trước metal."
+   },
+   {
+    "w": "There wasn't a scrap of evidences.",
+    "r": "There wasn't a scrap of evidence.",
+    "why": "Evidence không đếm được nên không bao giờ thêm s sau a scrap of."
+   }
+  ],
+  "u": "Là danh từ, scrap có hai cách dùng: kim loại cũ hoặc phế liệu để tái chế (scrap metal) và một mẩu rất nhỏ của thứ gì đó (a scrap of paper). Câu phủ định như not a scrap of evidence nhấn mạnh là hoàn toàn không có gì. Scrap chung chung hơn fragment, vốn gợi mảnh vỡ ra từ một tổng thể, và nó còn là động từ nghĩa là hủy bỏ một kế hoạch."
+ },
+ "search": {
+  "mis": [
+   {
+    "w": "I searched my keys everywhere.",
+    "r": "I searched for my keys everywhere.",
+    "why": "Dùng search for trước thứ cần tìm; search chỉ đi thẳng với nơi chốn."
+   },
+   {
+    "w": "He search for a job last year.",
+    "r": "He searched for a job last year.",
+    "why": "Hành động trong quá khứ cần dạng quá khứ searched."
+   }
+  ],
+  "u": "Giới từ làm đổi nghĩa: search a place là kiểm tra kỹ nơi đó, còn search for an item là cố tìm vật đó. Vì vậy bạn search the house for your keys chứ không bao giờ search your keys. Nó kỹ lưỡng hơn look for, và việc cảnh sát search thường hàm ý có quyền hợp pháp. Trên mạng, công cụ tìm kiếm cho phép bạn search for hoặc search by một từ khóa."
+ },
+ "season": {
+  "mis": [
+   {
+    "w": "In my country has four seasons.",
+    "r": "My country has four seasons.",
+    "why": "Has cần có chủ ngữ; bỏ In thừa hoặc dùng There are."
+   },
+   {
+    "w": "It is very hot at summer season.",
+    "r": "It is very hot in the summer season.",
+    "why": "Dùng in, không dùng at, với mùa và khoảng thời gian dài."
+   }
+  ],
+  "u": "Season chỉ cả bốn mùa trong năm lẫn bất kỳ giai đoạn đều đặn gắn với một hoạt động, như the rainy season hay the football season. Đi với in (in the summer season) và on cho một ngày cụ thể. Cụm in season nghĩa là thực phẩm đang có tự nhiên vào lúc này, còn out of season thì ngược lại."
+ },
+ "secretary": {
+  "mis": [
+   {
+    "w": "She is a secretery in a law firm.",
+    "r": "She is a secretary in a law firm.",
+    "why": "Chính tả đúng là secretary, kết thúc bằng -ary."
+   },
+   {
+    "w": "She works as secretary of the manager.",
+    "r": "She works as secretary to the manager.",
+    "why": "Dùng secretary to với người mình phục vụ; of dành cho tổ chức hoặc chức vụ."
+   }
+  ],
+  "u": "Secretary lo thư từ, điện thoại và lịch hẹn cho người khác, và bạn làm secretary to sếp của mình. Ngày nay nhiều văn phòng thích dùng assistant hay administrator hơn vì rộng nghĩa và đỡ cũ kỹ. Trong chính phủ nghĩa lại khác: Secretary of State hay Secretary General của Liên Hợp Quốc là quan chức cấp cao, không phải nhân viên văn phòng."
+ },
+ "seize": {
+  "mis": [
+   {
+    "w": "He seized to the rope.",
+    "r": "He seized the rope.",
+    "why": "Seize là ngoại động từ nên tân ngữ theo sau trực tiếp, không có to."
+   },
+   {
+    "w": "They sieze the moment.",
+    "r": "They seize the moment.",
+    "why": "Nhớ chính tả: seize có ei, không phải ie."
+   }
+  ],
+  "u": "Seize nghĩa là lấy cái gì đó nhanh, mạnh tay hoặc nhân danh pháp luật. Cảnh sát và hải quan seize hàng hóa, quân đội seize lãnh thổ, còn trong văn tích cực người ta seize an opportunity hay seize the day. Nó mạnh hơn take và trang trọng hơn grab. Đừng nhầm với be seized by fear hay seizure, vốn nói về những cơn đột ngột."
+ },
+ "selectivity": {
+  "mis": [
+   {
+    "w": "The college admits few students because of its selective.",
+    "r": "The college admits few students because of its selectivity.",
+    "why": "Sau its cần một danh từ nên dùng selectivity, không dùng tính từ selective."
+   },
+   {
+    "w": "The selectivities of this method are impressive.",
+    "r": "The selectivity of this method is impressive.",
+    "why": "Selectivity thường không đếm được nên giữ số ít với is."
+   }
+  ],
+  "u": "Selectivity là mức độ mà một thứ chỉ chọn hoặc chấp nhận những mục nhất định. Trong khoa học, nó đo một bộ lọc, cảm biến hay phản ứng chọn đúng một mục tiêu tốt đến đâu (high selectivity); trong giáo dục, nó mô tả việc trường đại học nhận rất ít thí sinh. Từ này trung tính hoặc kỹ thuật, còn choosiness gợi một người khó tính, và selectiveness là lựa chọn hiếm gặp hơn."
+ },
+ "seniority": {
+  "mis": [
+   {
+    "w": "She has many seniorities in the company.",
+    "r": "She has a lot of seniority in the company.",
+    "why": "Seniority không đếm được nên không có dạng số nhiều."
+   },
+   {
+    "w": "He is higher seniority than me.",
+    "r": "He has more seniority than me.",
+    "why": "Seniority là thứ mình có, nên dùng have more, không dùng be higher."
+   }
+  ],
+  "u": "Seniority đến từ thời gian phục vụ lâu hoặc cấp bậc cao hơn, và nơi làm việc dùng nó để quyết định thăng chức, lương, ngày nghỉ và sa thải, như trong last in, first out. Bạn have seniority; không nói hold a seniority. Nó khác với tuổi tác và kỹ năng: một quản lý trẻ có thể cấp cao hơn công nhân lớn tuổi, và người làm lâu năm có thể thiếu kinh nghiệm ở chỗ khác."
+ },
+ "separate": {
+  "mis": [
+   {
+    "w": "I will seperate the files.",
+    "r": "I will separate the files.",
+    "why": "Chính tả đúng có -par- ở giữa, không phải -per-."
+   },
+   {
+    "w": "They sleep in separates rooms.",
+    "r": "They sleep in separate rooms.",
+    "why": "Tính từ trong tiếng Anh không đổi hình thức theo danh từ số nhiều."
+   }
+  ],
+  "u": "Là tính từ, separate (âm cuối đọc ngắn) nghĩa là không gắn liền hay liên quan với cái khác: separate bills, separate bedrooms. Dạng động từ thì phát âm khác, với -ayt rõ ràng. Một bẫy chính tả hay gặp là thay chữ a ở giữa bằng e. Nó nhẹ hơn distinct, vốn nhấn mạnh sự khác biệt rõ ràng thay vì sự tách rời về mặt vật lý."
+ },
+ "serious": {
+  "mis": [
+   {
+    "w": "He is serious of his studies.",
+    "r": "He is serious about his studies.",
+    "why": "Serious đi với about khi nói người ta nghiêm túc với điều gì."
+   },
+   {
+    "w": "She spoke serious to the class.",
+    "r": "She spoke seriously to the class.",
+    "why": "Sau động từ spoke cần trạng từ nên dùng seriously."
+   }
+  ],
+  "u": "Serious có thể nghĩa là quan trọng và đáng lo (a serious problem), không hài hước (a serious expression) hoặc nghiêm túc với việc gì (serious about music). Nghĩa tùy vào danh từ đi kèm. Nó mạnh hơn bad và ít trang trọng hơn grave. Trạng từ seriously rất hay dùng khi nói để nhấn mạnh hoặc hỏi xem ai đó có đùa không, như Seriously?"
+ },
+ "serve": {
+  "mis": [
+   {
+    "w": "The restaurant serves to customers.",
+    "r": "The restaurant serves customers.",
+    "why": "Serve có tân ngữ đi thẳng sau nó, không thêm to."
+   },
+   {
+    "w": "He served like a waiter.",
+    "r": "He served as a waiter.",
+    "why": "As chỉ vai trò hay công việc; like nghĩa là giống như."
+   }
+  ],
+  "u": "Serve có nhiều cách dùng: dọn đồ ăn thức uống (serve dinner), phục vụ khách, dành thời gian cho một vai trò (serve in the army, serve a prison sentence) và có ích (serve a purpose). Giới từ as chỉ vai trò. Trong quần vợt nó nghĩa là giao bóng. Nghĩa rộng hơn provide, vốn thường cần nêu thứ được cung cấp, và ít mang tính thể chất hơn wait on."
+ },
+ "several": {
+  "mis": [
+   {
+    "w": "I have been there several time.",
+    "r": "I have been there several times.",
+    "why": "Several đi với danh từ số nhiều, nên time phải thành times."
+   },
+   {
+    "w": "Several of student came.",
+    "r": "Several of the students came.",
+    "why": "Sau several of cần the hoặc sở hữu cách cùng danh từ số nhiều."
+   }
+  ],
+  "u": "Several nghĩa là hơn hai nhưng không nhiều, và chỉ dùng với danh từ đếm được số nhiều: several books, không bao giờ several book hay several water. Nó cũng đứng riêng như đại từ (several of them left). Nó mơ hồ hơn three hay four, nhỏ hơn numerous, và dùng được cả trong văn trang trọng lẫn thông thường."
+ },
+ "shed": {
+  "mis": [
+   {
+    "w": "The company sheded 500 jobs.",
+    "r": "The company shed 500 jobs.",
+    "why": "Shed là động từ bất quy tắc: quá khứ cũng là shed, không thêm -ed."
+   },
+   {
+    "w": "The report shed a light of the problem.",
+    "r": "The report shed light on the problem.",
+    "why": "Cụm cố định là shed light on, không có mạo từ và dùng giới từ on."
+   }
+  ],
+  "u": "Shed nghĩa là để rơi hoặc loại bỏ thứ gì đó: rắn lột da, cây rụng lá và công ty cắt giảm việc làm. Lưu ý shed giữ nguyên ở quá khứ và quá khứ phân từ (shed, shed). Nó cũng có trong thành ngữ như shed tears và shed light on. Danh từ shed, một căn nhà nhỏ ngoài trời, trùng chính tả nhưng khác nghĩa."
+ },
+ "shepherd": {
+  "mis": [
+   {
+    "w": "The shepherd looks after his sheeps.",
+    "r": "The shepherd looks after his sheep.",
+    "why": "Sheep giữ nguyên ở số ít và số nhiều nên không thêm s."
+   },
+   {
+    "w": "My uncle is shepherd.",
+    "r": "My uncle is a shepherd.",
+    "why": "Tên nghề ở dạng danh từ số ít cần mạo từ a."
+   }
+  ],
+  "u": "Shepherd là người chăn cừu, và từ này thường mang cảm giác yên tĩnh, thôn dã, thậm chí gợi Kinh Thánh. Có thể nói nữ chăn cừu, nhưng shepherdess đã cổ. Nghĩa bóng, shepherd là dẫn dắt hoặc hướng dẫn một nhóm, như shepherd the children across the road. Đừng nhầm với giống chó German shepherd, chỉ mượn tên."
+ },
+ "shipowner": {
+  "mis": [
+   {
+    "w": "The shipowners is responsible for safety.",
+    "r": "The shipowners are responsible for safety.",
+    "why": "Chủ ngữ số nhiều cần động từ số nhiều are."
+   },
+   {
+    "w": "The shipowner steered the vessel through the storm.",
+    "r": "The captain steered the vessel through the storm.",
+    "why": "Shipowner là người sở hữu tàu; người chỉ huy và lái tàu là thuyền trưởng (captain)."
+   }
+  ],
+  "u": "Shipowner là người sở hữu một hoặc nhiều tàu, thường để chở hàng hoặc hành khách kiếm lời, và từ này xuất hiện chủ yếu trong luật hàng hải, bảo hiểm và tin thương mại. Sở hữu không có nghĩa là chỉ huy: shipowner thuê thuyền trưởng và thủy thủ đoàn. Nó thường viết liền, dù ship owner cũng tồn tại, và hẹp hơn ship operator."
+ },
+ "shoulder": {
+  "mis": [
+   {
+    "w": "He shrugged his shoulder and walked away.",
+    "r": "He shrugged his shoulders and walked away.",
+    "why": "Nhún vai dùng cả hai vai nên dạng số nhiều là tự nhiên."
+   },
+   {
+    "w": "I have a pain on my shoulder.",
+    "r": "I have a pain in my shoulder.",
+    "why": "Cơn đau cảm nhận trong một bộ phận cơ thể nên dùng in thay vì on."
+   }
+  ],
+  "u": "Shoulder là bộ phận nơi cánh tay nối với thân, và tiếng Anh thường dùng số nhiều cho hai bên: broad shoulders, shrug your shoulders. Nhiều cụm nghĩa bóng rất hay gặp: a shoulder to cry on là chỗ dựa an ủi, còn gánh nặng trên vai nghĩa là chịu trách nhiệm. Trong giao thông, the shoulder là dải lề bên cạnh làn đường."
+ },
+ "shrink": {
+  "mis": [
+   {
+    "w": "My sweater shrinked in the wash.",
+    "r": "My sweater shrank in the wash.",
+    "why": "Shrink là động từ bất quy tắc: shrink, shrank, shrunk."
+   },
+   {
+    "w": "Do not shrink to ask for help.",
+    "r": "Do not shrink from asking for help.",
+    "why": "Mẫu cụm là shrink from theo sau là dạng -ing."
+   }
+  ],
+  "u": "Shrink nghĩa là nhỏ đi, tự nó (quần áo shrink khi giặt) hoặc do áp lực (a shrinking market). Các dạng là shrink, shrank, shrunk. Nó cũng mô tả việc co lại vì sợ hãi hoặc ngại, như shrink from a challenge. Trong tiếng Anh Mỹ thân mật, a shrink là bác sĩ tâm lý, nên tránh nghĩa đó trong văn trang trọng."
+ },
+ "silver": {
+  "mis": [
+   {
+    "w": "This spoon is made by silver.",
+    "r": "This spoon is made of silver.",
+    "why": "Dùng made of cho chất liệu tạo nên vật."
+   },
+   {
+    "w": "I bought two silvers.",
+    "r": "I bought two silver rings.",
+    "why": "Silver chỉ kim loại là không đếm được, nên hãy nêu vật đếm được."
+   }
+  ],
+  "u": "Silver là kim loại quý màu trắng xám và cũng là tên màu đó. Là kim loại, nó không đếm được, nên khi đếm hãy nêu tên vật: two silver rings, không nói two silvers. Từ thường có trong sterling silver, silver medal (huy chương hạng nhì) và câu tục ngữ every cloud has a silver lining. Trong tiếng Anh Anh, nó còn có thể chỉ bộ dao nĩa hoặc tiền xu bạc."
+ },
+ "sinew": {
+  "mis": [
+   {
+    "w": "The sinew connects bone to bone.",
+    "r": "The sinew connects muscle to bone.",
+    "why": "Sinew, hay gân, nối cơ với xương, còn dây chằng mới nối xương với xương."
+   },
+   {
+    "w": "He strained every sinews to win.",
+    "r": "He strained every sinew to win.",
+    "why": "Sau every, danh từ giữ ở số ít."
+   }
+  ],
+  "u": "Sinew là mô dai nối cơ với xương, và từ thông dụng hằng ngày là tendon. Sinew nghe cổ và văn chương hơn; nó cũng xuất hiện khi nói về thịt và trong cụm chỉ nỗ lực, như strain every sinew. Ở số nhiều, sinews có thể chỉ sức mạnh, như the sinews of war nghĩa là ngân quỹ. Nó không cùng nghĩa với bản thân cơ bắp."
+ },
+ "sir": {
+  "mis": [
+   {
+    "w": "Excuse me, Sir Smith.",
+    "r": "Excuse me, Mr Smith.",
+    "why": "Sir không đi với họ; dùng Mr Smith, hoặc Sir với tên riêng cho hiệp sĩ."
+   },
+   {
+    "w": "She called her female teacher sir.",
+    "r": "She called her female teacher ma'am.",
+    "why": "Sir dành cho nam; cách gọi lịch sự cho nữ là ma'am hoặc madam."
+   }
+  ],
+  "u": "Sir là cách gọi lịch sự một người đàn ông, nhất là ở cửa hàng, trường học, quân đội và công việc dịch vụ: Yes, sir. Nó đứng riêng, không đứng trước họ. Nó còn là tước hiệu hiệp sĩ của Anh, luôn đi với tên riêng: Sir Elton hay Sir Elton John. Dear Sir mở đầu thư trang trọng."
+ },
+ "slag": {
+  "mis": [
+   {
+    "w": "They melted the slags.",
+    "r": "They melted the slag.",
+    "why": "Trong luyện kim slag không đếm được nên không có số nhiều."
+   },
+   {
+    "w": "Steel slags are used in road building.",
+    "r": "Steel slag is used in road building.",
+    "why": "Dùng dạng số ít không đếm được với is."
+   }
+  ],
+  "u": "Slag là phụ phẩm dạng thủy tinh nổi trên kim loại nóng chảy khi nấu quặng, và một đống slag gọi là slag heap. Từ này không đếm được và mang tính kỹ thuật, dù blast furnace slag có công dụng trong xi măng và làm đường nên không phải lúc nào cũng là rác. Dross là lớp cặn nổi trên kim loại nóng chảy nói chung, còn slag đến từ quá trình nấu luyện."
+ },
+ "slowly": {
+  "mis": [
+   {
+    "w": "The economy is growing slowlier.",
+    "r": "The economy is growing more slowly.",
+    "why": "Trạng từ tận cùng -ly tạo so sánh hơn bằng more, không dùng -er."
+   },
+   {
+    "w": "He is a slowly runner.",
+    "r": "He is a slow runner.",
+    "why": "Trước danh từ dùng tính từ slow, không dùng trạng từ."
+   }
+  ],
+  "u": "Slowly là trạng từ của slow và mô tả cách một hành động diễn ra hoặc tốc độ thay đổi: speak slowly, change slowly. Ở so sánh hơn, hãy nói more slowly, không phải slowlier. Câu slowly but surely khen sự tiến bộ đều đặn. Gradually nhấn mạnh thay đổi theo từng bước nhỏ qua thời gian, còn slowly chỉ tập trung vào tốc độ thấp."
+ },
+ "smallpox": {
+  "mis": [
+   {
+    "w": "Smallpoxes killed millions of people.",
+    "r": "Smallpox killed millions of people.",
+    "why": "Tên bệnh như smallpox không đếm được và không có số nhiều."
+   },
+   {
+    "w": "Small pox is a serious disease.",
+    "r": "Smallpox is a serious disease.",
+    "why": "Viết smallpox thành một từ."
+   }
+  ],
+  "u": "Smallpox là bệnh do virus chết người, từng lan rộng, được tuyên bố đã bị xóa sổ trên toàn thế giới vào năm 1980 sau chiến dịch tiêm chủng. Nó không đếm được và viết liền một từ, thường đi với động từ die of. Variola là tên y khoa của virus và căn bệnh. Nó không liên quan đến chickenpox, một bệnh nhẹ hơn nhiều."
+ },
+ "smoke": {
+  "mis": [
+   {
+    "w": "There were many smokes in the room.",
+    "r": "There was a lot of smoke in the room.",
+    "why": "Smoke thường không đếm được nên dùng a lot of, không dùng many."
+   },
+   {
+    "w": "The room was full with smoke.",
+    "r": "The room was full of smoke.",
+    "why": "Giới từ đúng sau full là of."
+   }
+  ],
+  "u": "Là danh từ, smoke là đám khói xám hoặc đen sinh ra khi đốt cháy, và thường không đếm được: a lot of smoke, a cloud of smoke. Câu where there is smoke, there is fire nghĩa là tin đồn thường có nguyên nhân. Nó khác fumes, vốn gợi khí độc hại, và khác smog, là ô nhiễm không khí phủ trên thành phố."
+ },
+ "smoker": {
+  "mis": [
+   {
+    "w": "I am smoker.",
+    "r": "I am a smoker.",
+    "why": "Danh từ số ít chỉ người cần mạo từ a."
+   },
+   {
+    "w": "He is a smoke.",
+    "r": "He is a smoker.",
+    "why": "Người hút thuốc là smoker; smoke là khói hoặc động từ."
+   }
+  ],
+  "u": "Smoker là người hút thuốc lá thường xuyên, nên ai chỉ thử một điếu thì chưa là smoker. Các cụm hay dùng là heavy smoker, chain smoker, former smoker và non-smoker. Trong văn bản cũ của Anh, smoker còn có thể chỉ toa tàu dành cho người hút thuốc. Cả smoker lẫn non-smoker đều bị ảnh hưởng bởi khói thuốc thụ động."
+ },
+ "sociality": {
+  "mis": [
+   {
+    "w": "Dogs show high sociable.",
+    "r": "Dogs show high sociality.",
+    "why": "Sau high cần danh từ nên dùng sociality, không dùng sociable."
+   },
+   {
+    "w": "Sociality are common in ants.",
+    "r": "Sociality is common in ants.",
+    "why": "Sociality là danh từ không đếm được và đi với động từ số ít."
+   }
+  ],
+  "u": "Sociality chủ yếu là từ khoa học chỉ xu hướng của một loài hay một người sống theo nhóm và tương tác với người khác. Các nhà sinh học nghiên cứu sociality của kiến và linh trưởng; nhà tâm lý học dùng nó cho nhu cầu xã hội của con người. Nó trừu tượng hơn sociability, vốn mô tả tính cách thân thiện, hướng ngoại. Đừng dùng nó trong lời nói thường ngày về một vị khách dự tiệc."
+ },
+ "sociobiology": {
+  "mis": [
+   {
+    "w": "Sociobiology studies about animals' behavior.",
+    "r": "Sociobiology studies animals' behavior.",
+    "why": "Studies ở đây là ngoại động từ nên không cần about."
+   },
+   {
+    "w": "She is a sociobiology.",
+    "r": "She is a sociobiologist.",
+    "why": "Từ chỉ người là sociobiologist; sociobiology là tên lĩnh vực."
+   }
+  ],
+  "u": "Sociobiology là ngành nghiên cứu hành vi xã hội của động vật và con người qua lăng kính tiến hóa, được E. O. Wilson phổ biến năm 1975. Nó vẫn gây tranh cãi khi áp dụng cho con người, vì giới phê bình gắn nó với thuyết tiền định di truyền. Đây là tên một lĩnh vực, không đếm được, người làm là sociobiologist. Behavioral ecology là thuật ngữ hiện đại có liên quan chặt chẽ."
+ },
+ "sociologist": {
+  "mis": [
+   {
+    "w": "He is a sociology.",
+    "r": "He is a sociologist.",
+    "why": "Sociology là môn học; người làm nghề là sociologist."
+   },
+   {
+    "w": "A sociologist study society.",
+    "r": "A sociologist studies society.",
+    "why": "Chủ ngữ số ít cần động từ thêm -s."
+   }
+  ],
+  "u": "Sociologist là học giả hoặc nhà nghiên cứu xem xét xã hội, nhóm người và hành vi xã hội, bằng khảo sát, thống kê và nghiên cứu thực địa. Từ này trung tính và chuyên nghiệp; thêm lĩnh vực phía trước cho chính xác (urban sociologist). Đừng nhầm với psychologist, người nghiên cứu tâm trí cá nhân, hay social worker, người trực tiếp giúp đỡ mọi người."
+ },
+ "soft": {
+  "mis": [
+   {
+    "w": "She speaks soft.",
+    "r": "She speaks softly.",
+    "why": "Động từ speaks cần trạng từ softly, không dùng tính từ."
+   },
+   {
+    "w": "This pillow is more soft than that one.",
+    "r": "This pillow is softer than that one.",
+    "why": "Tính từ một âm tiết tạo so sánh hơn bằng -er."
+   }
+  ],
+  "u": "Soft có thể mô tả xúc giác (a soft towel), âm thanh (a soft voice), ánh sáng và cả thái độ: have a soft spot for someone nghĩa là quý mến họ. A soft drink là thức uống không cồn. Khi nhận xét, gọi một người là soft có thể nghĩa là yếu đuối hoặc quá dễ dãi nên có thể gây phật lòng. Nó trái nghĩa với hard về vật lý và với loud về âm thanh."
+ },
+ "softness": {
+  "mis": [
+   {
+    "w": "I love the soft of this blanket.",
+    "r": "I love the softness of this blanket.",
+    "why": "Sau the cần danh từ nên tạo softness từ soft."
+   },
+   {
+    "w": "These towels have many softnesses.",
+    "r": "These towels have a lot of softness.",
+    "why": "Softness không đếm được nên không thể chuyển sang số nhiều."
+   }
+  ],
+  "u": "Softness là phẩm chất của sự mềm, và quảng cáo dùng nó cho vải, da và bánh mì: extra softness, softness to the touch. Nó cũng có thể chỉ cách cư xử hoặc giọng nói dịu dàng, dù với người thì gentleness phổ biến hơn. Nó không đếm được. Khác với softening, tức quá trình trở nên mềm, softness là chính trạng thái ấy."
+ },
+ "soldier": {
+  "mis": [
+   {
+    "w": "The soldiers was tired after the march.",
+    "r": "The soldiers were tired after the march.",
+    "why": "Chủ ngữ số nhiều đi với were, không phải was."
+   },
+   {
+    "w": "He joined the soldier last year.",
+    "r": "He joined the army last year.",
+    "why": "Bạn gia nhập một tổ chức như quân đội (army), không phải người lính."
+   }
+  ],
+  "u": "Soldier là thành viên của lục quân, không phải hải quân hay không quân, những người đi biển hoặc bay; từ chung là service member. Là động từ, soldier on nghĩa là tiếp tục dù khó khăn. Soldier bao gồm các cấp từ binh nhì trở lên, còn warrior là từ văn chương hay lịch sử và fighter thường chỉ chiến binh không chính quy."
+ },
+ "solute": {
+  "mis": [
+   {
+    "w": "Water is the solute and sugar is the solvent.",
+    "r": "Sugar is the solute and water is the solvent.",
+    "why": "Solute là chất tan; solvent là chất làm cho nó tan."
+   },
+   {
+    "w": "The solutes dissolves in water.",
+    "r": "The solutes dissolve in water.",
+    "why": "Chủ ngữ số nhiều đi với dissolve không có -s."
+   }
+  ],
+  "u": "Solute là chất tan trong chất lỏng để tạo thành dung dịch; chất lỏng làm nó tan là solvent. Trong nước muối, muối là solute còn nước là solvent. Từ này mang tính kỹ thuật, dùng chủ yếu trong hóa học và sinh học, thường đi cùng solvent. Nhớ chính tả: solute kết thúc bằng -ute, còn solution là một danh từ khác."
+ },
+ "solve": {
+  "mis": [
+   {
+    "w": "I can't solve with this problem.",
+    "r": "I can't solve this problem.",
+    "why": "Solve là ngoại động từ nên không thêm with trước tân ngữ."
+   },
+   {
+    "w": "Can you solve me this question?",
+    "r": "Can you help me solve this question?",
+    "why": "Solve không nhận người làm tân ngữ gián tiếp; dùng help me solve."
+   }
+  ],
+  "u": "Solve nghĩa là tìm ra đáp án hoặc cách xử lý một vấn đề, câu đố hay vụ án. Tân ngữ của nó là chính vấn đề, không phải người đang gặp vấn đề, nên nói help someone solve it. Nó mang tính dứt điểm hơn try to fix: một vụ án đã solved là đã khép lại. Resolve trang trọng hơn và hợp với tranh chấp, còn crack thì thân mật."
+ },
+ "somewhere": {
+  "mis": [
+   {
+    "w": "I want to go to somewhere warm.",
+    "r": "I want to go somewhere warm.",
+    "why": "Somewhere đã bao hàm ý chỉ nơi chốn nên không cần to."
+   },
+   {
+    "w": "She lives somewhere in near the station.",
+    "r": "She lives somewhere near the station.",
+    "why": "Đừng chồng hai giới từ; dùng somewhere near."
+   }
+  ],
+  "u": "Somewhere chỉ một nơi chưa biết hoặc chưa nêu tên, và là trạng từ nên không cần giới từ: go somewhere, live somewhere. Nó có thể đứng trước tính từ (somewhere nice) hoặc động từ nguyên mẫu (somewhere to stay). Trong tiếng Anh Mỹ, someplace phổ biến khi nói. Dùng anywhere trong câu phủ định và câu hỏi: I can't find it anywhere."
+ },
+ "sorcery": {
+  "mis": [
+   {
+    "w": "He was accused for sorcery.",
+    "r": "He was accused of sorcery.",
+    "why": "Động từ accuse đi với of trước tội danh."
+   },
+   {
+    "w": "They believed in many sorceries.",
+    "r": "They believed in sorcery.",
+    "why": "Ở nghĩa này sorcery không đếm được nên không dùng số nhiều."
+   }
+  ],
+  "u": "Sorcery là việc dùng phép thuật, nhất là phép độc ác liên quan đến linh hồn, và người thực hành là sorcerer. Nó u ám hơn magic, vốn có thể chỉ là giải trí, và gợi sức mạnh có được nhờ học hơn là bẩm sinh. Trong lịch sử, accused of sorcery là tội danh nghiêm trọng. Trong truyện giả tưởng nó hay đi với kiếm: sword and sorcery."
+ },
+ "sort": {
+  "mis": [
+   {
+    "w": "What sort books do you like?",
+    "r": "What sort of books do you like?",
+    "why": "Sort cần of trước thứ được phân loại."
+   },
+   {
+    "w": "I like all sort of music.",
+    "r": "I like all sorts of music.",
+    "why": "All đi với dạng số nhiều sorts khi chỉ nhiều loại."
+   }
+  ],
+  "u": "Là danh từ, sort nghĩa là loại hoặc thể loại: what sort of food do you like? Mẫu là sort of cộng danh từ, và trong văn nói sort of trước tính từ nghĩa là hơi hơi. Nó thân mật hơn type và gần với kind. Đừng nhầm với động từ sort, nghĩa là sắp xếp mọi thứ theo thứ tự hay theo nhóm."
+ },
+ "speaker": {
+  "mis": [
+   {
+    "w": "He is a native speaker English.",
+    "r": "He is a native speaker of English.",
+    "why": "Dùng of để nối speaker với ngôn ngữ."
+   },
+   {
+    "w": "She is a good speak.",
+    "r": "She is a good speaker.",
+    "why": "Người thực hiện hành động là speaker; speak là động từ."
+   }
+  ],
+  "u": "Speaker có thể là người nói trước khán giả, người dùng một ngôn ngữ (an English speaker) hoặc thiết bị phát âm thanh. Ngữ cảnh làm rõ nghĩa: guest speaker, native speaker, Bluetooth speaker. Trong chính trị, the Speaker điều hành quốc hội. Nó trung tính hơn orator, vốn gợi lối diễn thuyết giỏi và đầy sức mạnh."
+ },
+ "spy": {
+  "mis": [
+   {
+    "w": "He spied the neighbour every night.",
+    "r": "He spied on the neighbour every night.",
+    "why": "Với nghĩa theo dõi bí mật, spy đi với on trước người bị theo dõi."
+   },
+   {
+    "w": "She spyed on her rivals.",
+    "r": "She spied on her rivals.",
+    "why": "Đổi y thành i trước -ed: spied."
+   }
+  ],
+  "u": "Là động từ, spy nghĩa là theo dõi hoặc thu thập thông tin một cách bí mật, thường là spy on someone hay spy for a country. Không có on, spy là từ văn chương nghĩa là nhận ra thứ gì ở xa. Nó nghiêm trọng hơn snoop, vốn là sự tọc mạch thông thường. Danh từ spy là người làm việc này, còn spying là hoạt động đó."
+ },
+ "squalor": {
+  "mis": [
+   {
+    "w": "They live in a squalor.",
+    "r": "They live in squalor.",
+    "why": "Squalor không đếm được nên không cần mạo từ."
+   },
+   {
+    "w": "The room was squalor.",
+    "r": "The room was squalid.",
+    "why": "Tính từ là squalid; squalor là danh từ."
+   }
+  ],
+  "u": "Squalor là sự bẩn thỉu và khốn khổ tột độ, nhất là do nghèo đói hoặc bỏ bê, và thường đi với in: live in squalor, sink into squalor. Nó không đếm được và mang sắc thái rất tiêu cực, mô tả cả sự dơ bẩn lẫn hoàn cảnh thảm hại. Tính từ tương ứng là squalid. Filth tập trung vào bản thân đồ dơ; squalor thêm cảm giác về một nơi khốn khổ, không ai chăm sóc."
+ },
+ "square": {
+  "mis": [
+   {
+    "w": "Square has four equal sides.",
+    "r": "A square has four equal sides.",
+    "why": "Danh từ đếm được số ít cần a hoặc the."
+   },
+   {
+    "w": "The area of a square is the side multiply by itself.",
+    "r": "The area of a square is the side multiplied by itself.",
+    "why": "Dùng quá khứ phân từ multiplied sau danh từ."
+   }
+  ],
+  "u": "Là danh từ, square là hình có bốn cạnh bằng nhau và các góc vuông, hoặc khu đất công cộng ở thị trấn: Trafalgar Square, the main square. Trong toán, bình phương của một số là số đó nhân với chính nó, viết 5 squared. Thành ngữ back to square one nghĩa là bắt đầu lại từ đầu. Plaza và piazza hợp ngữ cảnh nước ngoài hoặc kiểu Mỹ; square là từ tiếng Anh phổ biến."
+ },
+ "squeeze": {
+  "mis": [
+   {
+    "w": "Five people squeezed to the small car.",
+    "r": "Five people squeezed into the small car.",
+    "why": "Dùng into để chỉ việc chen vào không gian chật."
+   },
+   {
+    "w": "She squeese the lemon.",
+    "r": "She squeezes the lemon.",
+    "why": "Chính tả là squeeze, có hai chữ e, và thêm -s ở thì hiện tại với she."
+   }
+  ],
+  "u": "Squeeze nghĩa là ép mạnh một thứ để lấy chất lỏng ra (squeeze a lemon), siết chặt, hoặc chen vào không gian nhỏ. Nghĩa bóng, nó mô tả áp lực về tiền bạc, như squeeze profits hay a cost squeeze. Nó nhẹ nhàng hơn crush, vốn làm hỏng hình dạng, và mang tính vật lý hơn press."
+ },
+ "stair": {
+  "mis": [
+   {
+    "w": "She ran up the stair.",
+    "r": "She ran up the stairs.",
+    "why": "Việc di chuyển giữa các tầng được diễn đạt bằng số nhiều stairs."
+   },
+   {
+    "w": "I live on the second stair.",
+    "r": "I live on the second floor.",
+    "why": "Floor là một tầng của tòa nhà, còn stair chỉ một bậc."
+   }
+  ],
+  "u": "Stair là một bậc trong dãy bậc thang, nhưng thường ta nói the stairs, số nhiều, cho cả cầu thang: go up the stairs, fall down the stairs. Stair cũng có trong từ ghép như stair lift hay staircase, cả kết cấu cầu thang. Stairs thường ở trong nhà; steps thường ở ngoài. Từng bậc thường gọi là step."
+ },
+ "steam": {
+  "mis": [
+   {
+    "w": "The engine ran out from steam.",
+    "r": "The engine ran out of steam.",
+    "why": "Thành ngữ là run out of steam, không phải run out from."
+   },
+   {
+    "w": "There were many steams in the bathroom.",
+    "r": "There was a lot of steam in the bathroom.",
+    "why": "Steam không đếm được nên dùng a lot of và động từ số ít."
+   }
+  ],
+  "u": "Steam là khí nóng tạo ra khi nước sôi, và cũng gọi tên sức mạnh nó tạo ra: a steam engine. Nó không đếm được. Trong thành ngữ nó rất sinh động: let off steam nghĩa là xả giận hoặc năng lượng, và run out of steam nghĩa là cạn sức. Steam chính xác hơn vapor, vốn có thể đến từ bất kỳ chất lỏng nào, và nóng hơn mist."
+ },
+ "steep": {
+  "mis": [
+   {
+    "w": "The road was very steeply.",
+    "r": "The road was very steep.",
+    "why": "Sau be dùng tính từ steep, không dùng trạng từ."
+   },
+   {
+    "w": "The hill is more steep than that one.",
+    "r": "The hill is steeper than that one.",
+    "why": "Tính từ một âm tiết tạo so sánh hơn bằng -er."
+   }
+  ],
+  "u": "Steep mô tả dốc lên hoặc xuống gấp (a steep hill), thay đổi nhanh (a steep rise in prices) hoặc giá nghe có vẻ quá cao: those fees are a bit steep. Trạng từ là steeply: prices rose steeply. Steep nhẹ hơn sheer, vốn gợi bề mặt gần như thẳng đứng, và là từ phổ biến khi nói."
+ },
+ "stethoscope": {
+  "mis": [
+   {
+    "w": "The doctor listened my chest with stethoscope.",
+    "r": "The doctor listened to my chest with a stethoscope.",
+    "why": "Listen cần to trước tân ngữ, và dụng cụ cần mạo từ."
+   },
+   {
+    "w": "The nurse had a stethoskope.",
+    "r": "The nurse had a stethoscope.",
+    "why": "Chính tả là stethoscope, kết thúc bằng -scope."
+   }
+  ],
+  "u": "Stethoscope là dụng cụ bác sĩ dùng để nghe tim và phổi, gồm đầu nghe và hai ống tai. Nó là danh từ đếm được nên nói a stethoscope. Các động từ thường dùng là use, wear, place và listen with. Khi vắt quanh cổ, nó là biểu tượng của nghề y. Scope là dạng rút gọn thân mật."
+ },
+ "stone": {
+  "mis": [
+   {
+    "w": "The bridge is made by stone.",
+    "r": "The bridge is made of stone.",
+    "why": "Dùng made of cho chất liệu; by là cho người làm ra."
+   },
+   {
+    "w": "The beach is a stone throw from here.",
+    "r": "The beach is a stone's throw from here.",
+    "why": "Thành ngữ cần sở hữu cách: a stone's throw."
+   }
+  ],
+  "u": "Stone là vật liệu khoáng cứng, đặc (a stone wall) và cũng chỉ một mảnh riêng lẻ của nó. Ở Anh, stone còn là đơn vị cân nặng bằng 14 pound, và số nhiều không đổi (ten stone). Nó dùng trong thành ngữ: a stepping stone là bước đệm tới mục tiêu, và kill two birds with one stone. Rock lớn hơn hoặc tự nhiên hơn một viên stone nhỏ."
+ },
+ "store": {
+  "mis": [
+   {
+    "w": "I went to the store for buy milk.",
+    "r": "I went to the store to buy milk.",
+    "why": "Dùng to cộng động từ nguyên mẫu để chỉ mục đích."
+   },
+   {
+    "w": "She works in a shoe's store.",
+    "r": "She works in a shoe store.",
+    "why": "Danh từ bổ nghĩa giữ nguyên, không có dấu nháy hay s."
+   }
+  ],
+  "u": "Trong tiếng Anh Mỹ, store là từ thường dùng cho nơi bán hàng, còn người Anh thích dùng shop hơn. Store cũng có trong từ ghép như grocery store, department store và app store. Là động từ hay danh từ, nó còn nghĩa là cất giữ hoặc kho dự trữ: store food, a store of wisdom. In store nghĩa là sắp xảy ra."
+ },
+ "storm": {
+  "mis": [
+   {
+    "w": "Today is a storm.",
+    "r": "There is a storm today.",
+    "why": "Dùng there is để nói có một cơn bão, không dùng today is."
+   },
+   {
+    "w": "It was a storm weather.",
+    "r": "It was stormy weather.",
+    "why": "Tính từ stormy bổ nghĩa cho weather; storm là danh từ."
+   }
+  ],
+  "u": "Storm là thời tiết xấu với gió mạnh kèm mưa, tuyết hoặc sấm. Các loại gồm thunderstorm, snowstorm và sandstorm, viết liền. Nghĩa bóng, storm là sự bùng nổ mạnh của cảm xúc hoặc tranh cãi (a storm of protest), và weather the storm nghĩa là vượt qua thời kỳ khó khăn. Nó rộng hơn gale, vốn nhấn mạnh tốc độ gió."
+ }
+}

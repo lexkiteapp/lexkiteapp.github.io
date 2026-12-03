@@ -1,0 +1,752 @@
+{
+ "hound": {
+  "mis": [
+   {
+    "w": "Hounds follow the fox by their strong smell sense.",
+    "r": "Hounds follow the fox by their keen sense of smell.",
+    "why": "Cách nói tự nhiên là 'sense of smell'; tiếng Anh không dùng 'smell sense'."
+   },
+   {
+    "w": "Reporters hound to the actress wherever she goes.",
+    "r": "Reporters hound the actress wherever she goes.",
+    "why": "Khi làm động từ, hound là ngoại động từ nên tân ngữ theo ngay sau, không có to."
+   }
+  ],
+  "u": "Hound chỉ giống chó được nuôi để săn bằng khứu giác hoặc tốc độ, như foxhound hay greyhound, nên hẹp nghĩa hơn từ dog thông thường. Từ này hay gặp trong ngữ cảnh đi săn, trong các từ ghép như bloodhound, hound dog hoặc cụm a pack of hounds. Khi làm động từ, hound nghĩa là bám theo hoặc quấy rầy ai không ngừng, rất hay thấy trong tin tức về phóng viên."
+ },
+ "housewife": {
+  "mis": [
+   {
+    "w": "My mother is housewife and she cooks for us every day.",
+    "r": "My mother is a housewife and she cooks for us every day.",
+    "why": "Housewife là danh từ đếm được số ít nên sau is phải có mạo từ a."
+   },
+   {
+    "w": "Many housewifes in my village sell vegetables at the market.",
+    "r": "Many housewives in my village sell vegetables at the market.",
+    "why": "Số nhiều của housewife là housewives vì chữ f đổi thành v."
+   }
+  ],
+  "u": "Housewife chỉ người, theo truyền thống là phụ nữ, lo toàn bộ việc nhà và không có công việc được trả lương. Ngày nay nhiều người thích dùng homemaker hoặc stay-at-home mum hay dad hơn vì housewife nghe hơi cũ và bỏ qua nam giới. Nhớ số nhiều là housewives. Ví dụ: She was a housewife for ten years before she went back to work."
+ },
+ "hymn": {
+  "mis": [
+   {
+    "w": "The congregation prayed a hymn together before the sermon.",
+    "r": "The congregation sang a hymn together before the sermon.",
+    "why": "Bài thánh ca thì 'hát' (sing a hymn), còn 'pray' đi với prayer, nên động từ phải là sang."
+   },
+   {
+    "w": "The choir is practising hymn for the Christmas service.",
+    "r": "The choir is practising hymns for the Christmas service.",
+    "why": "Hymn là danh từ đếm được nên khi nói chung phải dùng số nhiều hymns hoặc có mạo từ."
+   }
+  ],
+  "u": "Hymn là bài hát ca ngợi, thường là bài thánh ca cả giáo đoàn cùng hát trong nhà thờ. Chữ n cuối là âm câm nên đọc /hɪm/. Ta nói sing a hymn, mở đầu buổi lễ bằng một bài hymn hoặc tra cuốn hymn book. Hymn cũng có thể là quốc ca như a national hymn, gần nghĩa với anthem nhưng mang sắc thái trang nghiêm, sùng kính hơn."
+ },
+ "hyphen": {
+  "mis": [
+   {
+    "w": "She is a well known author in our country.",
+    "r": "She is a well-known author in our country.",
+    "why": "Tính từ ghép đứng trước danh từ thường được nối bằng dấu gạch nối."
+   },
+   {
+    "w": "A long word can be split with a hyphen in the end of a line.",
+    "r": "A long word can be split with a hyphen at the end of a line.",
+    "why": "Cụm cố định là at the end of a line chứ không phải in the end."
+   }
+  ],
+  "u": "Hyphen là dấu gạch ngang ngắn (-) dùng nối các phần của từ ghép, như mother-in-law, hoặc báo hiệu từ còn tiếp ở dòng sau. Đừng nhầm với dash, là dấu dài hơn dùng để ngăn các phần của câu. Dùng hyphen trong cụm bổ nghĩa đứng trước danh từ, như a part-time job, còn sau động từ thường bỏ: The job is part time."
+ },
+ "imbalance": {
+  "mis": [
+   {
+    "w": "There is a big imbalance of men and women in this profession.",
+    "r": "There is a big imbalance between men and women in this profession.",
+    "why": "Imbalance giữa hai nhóm đi với between, không dùng of."
+   },
+   {
+    "w": "Eating only rice can cause an unbalance in your diet.",
+    "r": "Eating only rice can cause an imbalance in your diet.",
+    "why": "Danh từ đúng là imbalance; unbalance chủ yếu là động từ còn tính từ là unbalanced."
+   }
+  ],
+  "u": "Imbalance nghĩa là tình trạng những thứ lẽ ra phải bằng nhau hoặc cân đối lại không như vậy. Từ này hay đi kèm từ bổ nghĩa như a hormonal imbalance, a trade imbalance, a gender imbalance. Dùng between cho hai phía và in cho lĩnh vực, ví dụ an imbalance in the budget. Các động từ thường gặp là correct, redress, cause, và từ này trang trọng hơn cách nói not equal."
+ },
+ "immensely": {
+  "mis": [
+   {
+    "w": "Thank you immensely much for your help yesterday.",
+    "r": "Thank you very much for your help yesterday.",
+    "why": "Không ghép immensely với much; nói very much hoặc chỉ thank you immensely."
+   },
+   {
+    "w": "The company has grown immense in the last ten years.",
+    "r": "The company has grown immensely in the last ten years.",
+    "why": "Động từ được bổ nghĩa bằng trạng từ immensely chứ không phải tính từ immense."
+   }
+  ],
+  "u": "Immensely là trạng từ mạnh, nghĩa là ở mức độ rất lớn. Nó đứng trước tính từ như popular, grateful, talented và đứng sau động từ như enjoy, benefit, appreciate: She enjoyed the concert immensely. Từ này mạnh hơn và hơi trang trọng hơn very. Không đặt nó trước danh từ và không ghép với much, vì immensely đã mang sẵn ý rất nhiều."
+ },
+ "impress": {
+  "mis": [
+   {
+    "w": "I was very impressive by her speech last night.",
+    "r": "I was very impressed by her speech last night.",
+    "why": "Impressed mô tả người cảm thấy ngưỡng mộ, còn impressive mô tả vật gây ấn tượng."
+   },
+   {
+    "w": "He wants to impress to his new boss.",
+    "r": "He wants to impress his new boss.",
+    "why": "Impress là ngoại động từ, đi thẳng với tân ngữ và không cần to."
+   }
+  ],
+  "u": "Impress là ngoại động từ: bạn impress someone with something, còn người ta thì be impressed by hoặc with điều đó. Hãy phân biệt ba dạng: impress là động từ, impressed mô tả cảm giác của người, impressive mô tả thứ gây ra cảm giác ấy. Cấu trúc impress something on someone, như impress the need for care on the staff, nghĩa là khiến họ hiểu rõ điều đó."
+ },
+ "inch": {
+  "mis": [
+   {
+    "w": "She bought a six-inches ruler at the shop.",
+    "r": "She bought a six-inch ruler at the shop.",
+    "why": "Trong cụm tính từ có gạch nối đứng trước danh từ, đơn vị giữ ở số ít."
+   },
+   {
+    "w": "He is about seventy inch tall.",
+    "r": "He is about seventy inches tall.",
+    "why": "Sau số lớn hơn một, inch phải ở dạng số nhiều inches."
+   }
+  ],
+  "u": "Inch là đơn vị đo chiều dài, khoảng 2,54 cm, dùng ở Mỹ và đôi khi cả ở Anh. Dùng số nhiều sau số đếm (ten inches) nhưng giữ số ít trong cụm tính từ có gạch nối: a ten-inch screen. Thành ngữ give an inch nghĩa là nhượng bộ một chút, còn every inch of nghĩa là toàn bộ của thứ gì. Inch cũng có thể là động từ nghĩa là nhích đi rất chậm."
+ },
+ "independence": {
+  "mis": [
+   {
+    "w": "She wants independence of her parents and plans to move out.",
+    "r": "She wants independence from her parents and plans to move out.",
+    "why": "Independence đi với giới từ from để chỉ đối tượng mà bạn không còn lệ thuộc."
+   },
+   {
+    "w": "Many countries won their independency after the war.",
+    "r": "Many countries won their independence after the war.",
+    "why": "Danh từ đúng là independence; independency hiếm dùng và không dùng theo nghĩa này."
+   }
+  ],
+  "u": "Independence là trạng thái không phụ thuộc vào ai khác, có thể là một quốc gia thoát khỏi sự cai trị nước ngoài hoặc một người tự đưa ra quyết định. Hãy đi với from: independence from Britain. Tính từ independent đi với of hoặc from, còn danh từ chủ yếu đi với from. Các cụm quen thuộc là financial independence, gain independence và declare independence."
+ },
+ "infamous": {
+  "mis": [
+   {
+    "w": "She is infamous for her kindness to every neighbour.",
+    "r": "She is famous for her kindness to every neighbour.",
+    "why": "Infamous luôn mang nghĩa nổi tiếng vì điều xấu nên không thể dùng cho lòng tốt."
+   },
+   {
+    "w": "He is an unfamous singer, so almost nobody knows his songs.",
+    "r": "He is an unknown singer, so almost nobody knows his songs.",
+    "why": "Infamous nghĩa là nổi tiếng vì điều xấu; muốn nói không nổi tiếng, hãy dùng unknown hoặc little-known."
+   }
+  ],
+  "u": "Infamous mô tả người, nơi chốn hay sự kiện nổi tiếng vì điều xấu, như tội ác, vụ bê bối hay sự tàn bạo. Đây không phải từ trái nghĩa với famous theo kiểu vô danh: người infamous ai cũng biết, nhưng vì lý do không tốt. Nói an infamous dictator hoặc an infamous trial, và dùng for để nêu lý do: infamous for his cruelty. Notorious là từ đồng nghĩa gần nhất. Nhấn âm đầu, IN-fuh-mus, còn danh từ là infamy."
+ },
+ "infant": {
+  "mis": [
+   {
+    "w": "My infant brother is twelve years old and loves football.",
+    "r": "My younger brother is twelve years old and loves football.",
+    "why": "Infant chỉ em bé rất nhỏ chứ không phải em trai bất kỳ."
+   },
+   {
+    "w": "The infant mortality is falling in many countries.",
+    "r": "Infant mortality is falling in many countries.",
+    "why": "Infant mortality là khái niệm chung, không đếm được nên ở đây không dùng mạo từ."
+   }
+  ],
+  "u": "Infant là em bé hoặc trẻ rất nhỏ, thường dưới khoảng một hai tuổi, và trang trọng, mang tính chuyên môn hơn từ baby. Từ này hay thấy trong văn bản y tế, pháp lý và các cụm cố định như infant mortality, infant formula và infant school ở Anh. Làm tính từ, nó có nghĩa là còn non trẻ, mới bắt đầu, như an infant industry."
+ },
+ "initially": {
+  "mis": [
+   {
+    "w": "At the initially, I could not understand my teacher.",
+    "r": "At first, I could not understand my teacher.",
+    "why": "Initially là trạng từ đứng một mình; 'at the initially' không đúng ngữ pháp."
+   },
+   {
+    "w": "I initial thought the job would be easy.",
+    "r": "I initially thought the job would be easy.",
+    "why": "Cần một trạng từ để bổ nghĩa động từ nên phải dùng initially chứ không phải initial."
+   }
+  ],
+  "u": "Initially nghĩa là lúc bắt đầu của một quá trình hay tình huống, và thường gợi ý rằng sau đó mọi thứ đã thay đổi: Initially, I was nervous, but I soon relaxed. Từ này trang trọng hơn at first. Nó hay đứng trước động từ, như I initially thought, hoặc mở đầu câu rồi đến however hay but. Nó cũng có thể nhìn về phía trước: Initially, the system will serve only students. Đừng viết at the initially."
+ },
+ "insist": {
+  "mis": [
+   {
+    "w": "She insisted me to stay for dinner.",
+    "r": "She insisted that I stay for dinner.",
+    "why": "Insist không đi với tân ngữ rồi to; hãy dùng mệnh đề that hoặc insist on."
+   },
+   {
+    "w": "He insists to pay the bill every time.",
+    "r": "He insists on paying the bill every time.",
+    "why": "Sau insist là giới từ on rồi đến danh động từ, không dùng to cộng động từ nguyên mẫu."
+   }
+  ],
+  "u": "Insist có hai mẫu chính. Với on, theo sau là danh từ hoặc dạng -ing: He insists on paying. Với mệnh đề that, dùng động từ nguyên mẫu hoặc should: She insisted that he stay. Nghĩa là đòi hỏi kiên quyết, nhưng cũng là khăng khăng cho rằng điều gì đúng, như He insists he is innocent. Từ này mạnh hơn ask hay suggest."
+ },
+ "install": {
+  "mis": [
+   {
+    "w": "I need to install the application to my laptop first.",
+    "r": "I need to install the application on my laptop first.",
+    "why": "Phần mềm được cài trên thiết bị nên giới từ là on chứ không phải to."
+   },
+   {
+    "w": "The technician installation the new boiler yesterday.",
+    "r": "The technician installed the new boiler yesterday.",
+    "why": "Installation là danh từ; động từ là install và cần -ed ở quá khứ."
+   }
+  ],
+  "u": "Install nghĩa là lắp đặt thiết bị hoặc cài phần mềm để sẵn sàng sử dụng: install a heating system, install an app. Dùng on với máy tính hoặc điện thoại và in với tòa nhà hay căn phòng. Danh từ là installation, người thực hiện là installer. Trong văn trang trọng, nó còn nghĩa là chính thức đặt ai vào chức vụ, như install a new president. Đừng dùng installation làm động từ."
+ },
+ "insult": {
+  "mis": [
+   {
+    "w": "He insulted to me in front of everyone.",
+    "r": "He insulted me in front of everyone.",
+    "why": "Insult là ngoại động từ nên tân ngữ theo ngay sau, không có to."
+   },
+   {
+    "w": "I felt insulting when she laughed at my accent.",
+    "r": "I felt insulted when she laughed at my accent.",
+    "why": "Insulted mô tả người bị xúc phạm còn insulting mô tả lời nói hay hành động xúc phạm."
+   }
+  ],
+  "u": "Làm động từ, insult nghĩa là nói hoặc làm điều thô lỗ làm tổn thương lòng tự trọng người khác, trọng âm rơi vào âm tiết thứ hai: /ɪnˈsʌlt/. Danh từ thì nhấn âm đầu: an INsult. Người ta bị insulted bởi một lời nói, còn lời nói đó là insulting. Thành ngữ add insult to injury nghĩa là làm tình hình đã tệ càng tệ hơn."
+ },
+ "jail": {
+  "mis": [
+   {
+    "w": "He was sent to the jail for five years.",
+    "r": "He was sent to jail for five years.",
+    "why": "Không dùng mạo từ khi jail chỉ hình phạt, giống như go to school."
+   },
+   {
+    "w": "The thief was jailed to three years.",
+    "r": "The thief was jailed for three years.",
+    "why": "Thời hạn của bản án được dẫn bằng for."
+   }
+  ],
+  "u": "Jail là nơi giam người phạm tội hoặc người chờ xét xử; trong tiếng Anh Mỹ nó thường dùng rộng để chỉ cả nhà tù. Bỏ mạo từ trong cụm cố định: go to jail, be in jail, get out of jail. Dùng mạo từ khi nói đến tòa nhà: He walked past the jail. Làm động từ, nó đi với for: jailed for fraud."
+ },
+ "joint": {
+  "mis": [
+   {
+    "w": "The success was a join effort by the whole team.",
+    "r": "The success was a joint effort by the whole team.",
+    "why": "Tính từ là joint (có t ở cuối); join chỉ là động từ."
+   },
+   {
+    "w": "I share a joint bank account to my wife.",
+    "r": "I share a joint bank account with my wife.",
+    "why": "Bạn dùng chung cái gì với ai thì dùng giới từ with."
+   }
+  ],
+  "u": "Joint là tính từ mô tả điều được chia sẻ hoặc do hai người hay nhóm trở lên cùng làm: a joint statement, a joint venture, a joint account. Nó luôn đứng trước danh từ. Thường không cần thêm together sau đó vì nghĩa đã bao hàm sẵn. Joint cũng là danh từ, ví dụ khớp gối là a knee joint."
+ },
+ "joy": {
+  "mis": [
+   {
+    "w": "She was crying of joy when she saw her son.",
+    "r": "She was crying with joy when she saw her son.",
+    "why": "Cảm xúc mạnh gây ra hành động đi với with hoặc for chứ không phải of."
+   },
+   {
+    "w": "It was a joy to meeting you at last.",
+    "r": "It was a joy to meet you at last.",
+    "why": "Mẫu câu là a joy to cộng động từ nguyên mẫu."
+   }
+  ],
+  "u": "Joy là cảm giác hạnh phúc sâu sắc, rạng rỡ, mạnh hơn pleasure. Thường là danh từ không đếm được (great joy), nhưng a joy có thể chỉ một người hay trải nghiệm đáng yêu, còn joys nghĩa là những niềm vui của việc gì: the joys of travel. Các tổ hợp quen thuộc là jump for joy, cry with joy, tears of joy và It was a joy to see you."
+ },
+ "judgment": {
+  "mis": [
+   {
+    "w": "He has good judgment on people and rarely trusts the wrong person.",
+    "r": "He has good judgment about people and rarely trusts the wrong person.",
+    "why": "Judgment đi với about hoặc of để nêu đối tượng, không dùng on."
+   },
+   {
+    "w": "Please do not judgment others by their clothes.",
+    "r": "Please do not judge others by their clothes.",
+    "why": "Judgment là danh từ; động từ cần dùng ở đây là judge."
+   }
+  ],
+  "u": "Judgment là khả năng đưa ra ý kiến hợp lý, hoặc chính ý kiến đó: use your judgment, poor judgment, in my judgment. Nó cũng có thể là phán quyết chính thức của tòa. Anh-Anh thường viết thêm e thành judgement, còn judgment là chuẩn trong Anh-Mỹ và văn bản pháp lý. Pass judgment on someone nghĩa là chỉ trích ai, thường là thiếu công bằng."
+ },
+ "kangaroo": {
+  "mis": [
+   {
+    "w": "Kangaroos live in Australia, so we saw many kangaroo there.",
+    "r": "Kangaroos live in Australia, so we saw many kangaroos there.",
+    "why": "Many đi với danh từ số nhiều nên phải viết kangaroos."
+   },
+   {
+    "w": "A kangaroo carries its baby in a bag on its stomach.",
+    "r": "A kangaroo carries its baby in a pouch on its stomach.",
+    "why": "Con của loài thú có túi được mang trong túi (pouch) chứ không phải bag."
+   }
+  ],
+  "u": "Kangaroo là loài thú có túi lớn ở Úc, di chuyển bằng cách nhảy trên đôi chân sau khỏe. Con cái mang con non, gọi là joey, trong túi ở bụng. Số nhiều là kangaroos, và trong văn nói thân mật người ta hay gọi là roo. Cụm kangaroo court chỉ một nhóm tự lập ra để xét xử người khác một cách bất công, bỏ qua quy trình pháp lý đúng đắn."
+ },
+ "landscape": {
+  "mis": [
+   {
+    "w": "The hotel has a beautiful landscape from the room.",
+    "r": "The hotel has a beautiful view from the room.",
+    "why": "Căn phòng có view (cảnh nhìn ra); landscape là chính vùng đất chứ không phải thứ nhìn từ chỗ nào đó."
+   },
+   {
+    "w": "The whole landscape were white with snow.",
+    "r": "The whole landscape was white with snow.",
+    "why": "Landscape ở đây là số ít nên động từ phải là was."
+   }
+  ],
+  "u": "Landscape là một vùng đất rộng được nhìn như một tổng thể, gồm đồi, ruộng và công trình: a rural landscape. Nó cũng dùng theo nghĩa bóng như the political landscape hay the media landscape. Landscape là vẻ ngoài của vùng đất, còn view là thứ bạn nhìn thấy từ một chỗ. Trong nghệ thuật, landscape còn là khổ ngang, rộng hơn chiều cao."
+ },
+ "league": {
+  "mis": [
+   {
+    "w": "My team plays at the Premier League in London.",
+    "r": "My team plays in the Premier League in London.",
+    "why": "Một đội thi đấu in một giải đấu chứ không phải at."
+   },
+   {
+    "w": "Liverpool is on the top of the league this season.",
+    "r": "Liverpool is at the top of the league this season.",
+    "why": "Cụm cố định là at the top of chứ không phải on the top of."
+   }
+  ],
+  "u": "League là nhóm các đội thể thao thi đấu với nhau trong một mùa giải, và bảng xếp hạng cuối cùng là league table. Các đội play in a league, win the league hoặc đứng top of the league. Cụm in the same league as nghĩa là ngang tài, còn out of your league nghĩa là giỏi hơn bạn quá nhiều hoặc không xứng với bạn."
+ },
+ "lean": {
+  "mis": [
+   {
+    "w": "He leaned his back to the wall and waited.",
+    "r": "He leaned his back against the wall and waited.",
+    "why": "Lean dùng against cho bề mặt đỡ lấy bạn."
+   },
+   {
+    "w": "She leaned to the table and whispered to him.",
+    "r": "She leaned over the table and whispered to him.",
+    "why": "Để cúi người phía trên vật gì, dùng lean over; không dùng lean to ở đây."
+   }
+  ],
+  "u": "Lean là động từ nghĩa là nghiêng người, hoặc tựa vào vật gì. Giới từ làm đổi nghĩa: lean against a wall, lean on a stick, lean over a table, lean forward, lean out of a window. Quá khứ có hai dạng: leaned hoặc leant. Lean on someone còn nghĩa là dựa vào ai để được hỗ trợ."
+ },
+ "leap": {
+  "mis": [
+   {
+    "w": "She leaped to the chance to join the team.",
+    "r": "She leaped at the chance to join the team.",
+    "why": "Thành ngữ là leap at a chance, nghĩa là háo hức nhận lấy."
+   },
+   {
+    "w": "He leapt up on his feet when the door opened.",
+    "r": "He leapt to his feet when the door opened.",
+    "why": "Cụm cố định là leap to your feet chứ không phải up on."
+   }
+  ],
+  "u": "Leap nghĩa là nhảy cao hoặc xa, hay di chuyển đột ngột: The cat leapt onto the shelf. Quá khứ có thể là leapt hoặc leaped. Nhiều thành ngữ dùng từ này: leap at the chance, leap to your feet, leap into action. Danh từ cũng là leap, như a leap forward hoặc a leap of faith, và leap year là năm có thêm một ngày."
+ },
+ "lipstick": {
+  "mis": [
+   {
+    "w": "She drew lipstick on her mouth before the party.",
+    "r": "She put lipstick on before the party.",
+    "why": "Son môi được thoa (put on, apply) chứ không phải vẽ (draw)."
+   },
+   {
+    "w": "She bought a new lip stick for the wedding.",
+    "r": "She bought a new lipstick for the wedding.",
+    "why": "Lipstick được viết liền thành một từ."
+   }
+  ],
+  "u": "Lipstick là son màu dành cho môi, bán trong thỏi nhỏ. Bạn put on, apply hoặc wear lipstick, và take off hay wipe off khi tẩy. Khi nói chung là danh từ không đếm được (She wore red lipstick), còn a lipstick là một thỏi. Đừng viết lip stick thành hai từ và đừng nói draw lipstick."
+ },
+ "literally": {
+  "mis": [
+   {
+    "w": "The word 'breakfast' literal means breaking a fast.",
+    "r": "The word 'breakfast' literally means breaking a fast.",
+    "why": "Động từ được bổ nghĩa bằng trạng từ literally chứ không phải tính từ literal."
+   },
+   {
+    "w": "Literally speak, this plan will cost nothing.",
+    "r": "Literally speaking, this plan will cost nothing.",
+    "why": "Cụm cố định cần dạng -ing: literally speaking."
+   }
+  ],
+  "u": "Literally nghĩa là theo đúng nghĩa gốc của từ ngữ: The word breakfast literally means breaking a fast. Người ta cũng dùng nó để nhấn mạnh (I literally died laughing) nhưng nhiều giáo viên coi đó là cách dùng lỏng lẻo, nên hãy giữ cho nghĩa thật. Take something literally nghĩa là hiểu đúng từng chữ chứ không hiểu ý ẩn."
+ },
+ "livelihood": {
+  "mis": [
+   {
+    "w": "Many families depend of fishing for their livelihood.",
+    "r": "Many families depend on fishing for their livelihood.",
+    "why": "Động từ depend đi với on chứ không phải of."
+   },
+   {
+    "w": "He earns his live by selling fruit in the market.",
+    "r": "He earns his livelihood by selling fruit in the market.",
+    "why": "Live là động từ; danh từ chỉ cách kiếm sống là livelihood hoặc living."
+   }
+  ],
+  "u": "Livelihood là công việc hoặc phương tiện kiếm tiền để sống: Fishing is their livelihood. Từ này trang trọng hơn living và hay xuất hiện trong tin về nông nghiệp, đánh cá và phát triển. Bạn earn, make, lose hoặc threaten a livelihood, và depend on điều gì đó cho nó. Số nhiều livelihoods phổ biến trong văn bản viện trợ và chính sách."
+ },
+ "loose": {
+  "mis": [
+   {
+    "w": "I will loose five kilos before the summer.",
+    "r": "I will lose five kilos before the summer.",
+    "why": "Loose là tính từ; động từ mang nghĩa mất đi là lose."
+   },
+   {
+    "w": "These trousers are too lose for me now.",
+    "r": "These trousers are too loose for me now.",
+    "why": "Tính từ nghĩa là không chặt được viết với hai chữ o: loose."
+   }
+  ],
+  "u": "Loose là tính từ nghĩa là không chặt hoặc không gắn chắc: a loose tooth, loose clothing, a loose screw. Đọc là /lus/ kết thúc bằng âm s, khác với lose là động từ kết thúc bằng âm z. Loose cũng dùng trong cụm cố định như loose change và at a loose end. Động từ loosen nghĩa là làm cho bớt chặt."
+ },
+ "maintenance": {
+  "mis": [
+   {
+    "w": "The maintainance of this road costs a lot of money.",
+    "r": "The maintenance of this road costs a lot of money.",
+    "why": "Cách viết đúng là maintenance, đuôi -tenance chứ không phải -tainance."
+   },
+   {
+    "w": "The escalator is under maintenances this week.",
+    "r": "The escalator is under maintenance this week.",
+    "why": "Maintenance là danh từ không đếm được nên ở đây không có s."
+   }
+  ],
+  "u": "Maintenance là công việc giữ cho thứ gì ở tình trạng tốt bằng cách kiểm tra và sửa chữa, như máy móc, tòa nhà hay đường sá. Đây là danh từ không đếm được: The lift is closed for maintenance. Các kết hợp thường gặp là regular maintenance, maintenance work và maintenance costs. Động từ là maintain, nhưng danh từ viết đuôi -tenance chứ không phải -tainance, một lỗi rất hay gặp."
+ },
+ "malady": {
+  "mis": [
+   {
+    "w": "She is suffering of a rare malady and needs rest.",
+    "r": "She is suffering from a rare malady and needs rest.",
+    "why": "Suffer đi với from trước tên bệnh."
+   },
+   {
+    "w": "Many malady spread quickly in crowded camps.",
+    "r": "Many maladies spread quickly in crowded camps.",
+    "why": "Số nhiều của malady là maladies, y đổi thành ies."
+   }
+  ],
+  "u": "Malady là từ trang trọng hoặc văn chương chỉ bệnh tật, và cũng có thể chỉ một vấn đề sâu xa của xã hội: a social malady. Trong lời nói hằng ngày người ta dùng illness hoặc sickness. Bạn suffer from a malady, cure hoặc diagnose nó. Số nhiều là maladies. Từ này nghe cổ khi nói chuyện thường ngày nên tránh dùng khi trao đổi với bác sĩ."
+ },
+ "maltreatment": {
+  "mis": [
+   {
+    "w": "The maltreatment against animals is a crime here.",
+    "r": "The maltreatment of animals is a crime here.",
+    "why": "Maltreatment đi với of trước đối tượng chịu đối xử, không dùng against."
+   },
+   {
+    "w": "Many prisoners suffered a maltreatment in that camp.",
+    "r": "Many prisoners suffered maltreatment in that camp.",
+    "why": "Maltreatment là danh từ không đếm được nên không dùng mạo từ."
+   }
+  ],
+  "u": "Maltreatment nghĩa là sự đối xử tàn nhẫn hoặc gây hại với người hay động vật, là từ trang trọng hay dùng trong báo cáo, luật và công tác xã hội. Đây là danh từ không đếm được và theo sau bởi of: the maltreatment of prisoners. Child maltreatment bao gồm cả bạo hành và bỏ mặc. Các từ thông dụng thay thế là mistreatment và ill-treatment."
+ },
+ "mass": {
+  "mis": [
+   {
+    "w": "A mass people gathered in front of the station.",
+    "r": "A mass of people gathered in front of the station.",
+    "why": "Mass cần of trước danh từ mà nó đo lường."
+   },
+   {
+    "w": "I have a mass of homeworks to finish tonight.",
+    "r": "I have a mass of homework to finish tonight.",
+    "why": "Homework là danh từ không đếm được nên không có s."
+   }
+  ],
+  "u": "Mass là lượng hoặc số lớn của thứ gì, thường không có hình dạng rõ rệt: a mass of clouds, a mass of people. Theo sau dùng of. Trong vật lý, đây còn là khối lượng của vật. Trong mass media, mass production và mass appeal, nó là từ bổ nghĩa với nghĩa dành cho hoặc ảnh hưởng đến rất nhiều người. The masses nghĩa là quần chúng bình thường."
+ },
+ "massive": {
+  "mis": [
+   {
+    "w": "He was massive upset about the result.",
+    "r": "He was hugely upset about the result.",
+    "why": "Tính từ không bổ nghĩa cho tính từ khác; hãy dùng trạng từ như hugely hoặc massively."
+   },
+   {
+    "w": "The storm caused a massive damages to the city.",
+    "r": "The storm caused massive damage to the city.",
+    "why": "Damage ở đây không đếm được nên không dùng a và không thêm s."
+   }
+  ],
+  "u": "Massive mô tả thứ rất lớn, nặng hoặc nghiêm trọng, về kích thước hay tác động: a massive building, a massive increase, a massive success. Vì từ khá mạnh nên hợp với các danh từ như impact, loss, change. Đây là tính từ nên đứng trước danh từ, và trạng từ massively có thể thêm mức nhấn mạnh. Đừng dùng cho lượng nhỏ."
+ },
+ "mate": {
+  "mis": [
+   {
+    "w": "I live with three flat mates near the university.",
+    "r": "I live with three flatmates near the university.",
+    "why": "Flatmate thường được viết liền thành một từ."
+   },
+   {
+    "w": "Dear Professor, thank you, mate, for your advice.",
+    "r": "Dear Professor, thank you for your advice.",
+    "why": "Mate là tiếng lóng thân mật kiểu Anh, không phù hợp để nói với giáo sư."
+   }
+  ],
+  "u": "Trong tiếng Anh Anh, Úc và Ireland, mate là từ thân mật chỉ bạn bè, và cũng dùng để gọi một người đàn ông: Cheers, mate. Nó tạo thành các từ ghép như flatmate, classmate, teammate chỉ người cùng nơi ở hoặc cùng hoạt động. Trong văn viết trang trọng hoặc với thầy cô, cấp trên, hãy tránh dùng. Từ này hiếm trong tiếng Anh Mỹ."
+ },
+ "monthly": {
+  "mis": [
+   {
+    "w": "I pay the rent in monthly to my landlord.",
+    "r": "I pay the rent monthly to my landlord.",
+    "why": "Monthly có thể là trạng từ đứng một mình; không dùng in monthly."
+   },
+   {
+    "w": "He receives a month salary of three thousand dollars.",
+    "r": "He receives a monthly salary of three thousand dollars.",
+    "why": "Trước salary phải dùng tính từ monthly, không dùng danh từ month."
+   }
+  ],
+  "u": "Monthly nghĩa là xảy ra, được trả hoặc xuất bản mỗi tháng một lần: a monthly meeting, monthly rent. Từ này vừa là tính từ vừa là trạng từ nên có thể nói a monthly bill hoặc We meet monthly. Làm danh từ, nó có thể chỉ tạp chí phát hành hằng tháng. Cụm on a monthly basis phổ biến trong tiếng Anh trang trọng."
+ },
+ "moonlight": {
+  "mis": [
+   {
+    "w": "We walked on the moonlight along the river.",
+    "r": "We walked in the moonlight along the river.",
+    "why": "Dùng in the moonlight để nói đang được ánh trăng chiếu sáng."
+   },
+   {
+    "w": "The room was filled with moonlights.",
+    "r": "The room was filled with moonlight.",
+    "why": "Moonlight là danh từ không đếm được nên không có số nhiều."
+   }
+  ],
+  "u": "Moonlight là ánh sáng đến từ mặt trăng. Đây là danh từ không đếm được và đi theo mẫu in the moonlight hoặc by moonlight: We walked home by moonlight. Từ này hay xuất hiện trong văn miêu tả hoặc lãng mạn, với các động từ như shine, bathe, glitter. Làm động từ, moonlight còn nghĩa là làm thêm một công việc thứ hai, thường vào ban đêm."
+ },
+ "mount": {
+  "mis": [
+   {
+    "w": "The tension is mounted in the office these days.",
+    "r": "The tension is mounting in the office these days.",
+    "why": "Mount ở nghĩa này là nội động từ; hãy dùng thì tiếp diễn chứ không dùng bị động."
+   },
+   {
+    "w": "They will mount the picture in the wall.",
+    "r": "They will mount the picture on the wall.",
+    "why": "Vật gắn vào một bề mặt thì dùng giới từ on."
+   }
+  ],
+  "u": "Mount có ba nghĩa thường gặp. Tăng dần: Pressure is mounting. Tổ chức và bắt đầu việc gì: mount a campaign, mount a rescue. Và gắn vật lên giá đỡ: mount a TV on the wall. Nó còn có nghĩa là leo lên ngựa hoặc xe đạp. Với nghĩa đầu tiên, từ này dùng ở thể chủ động, thường ở thì tiếp diễn."
+ },
+ "needless": {
+  "mis": [
+   {
+    "w": "Needless saying, I love my parents very much.",
+    "r": "Needless to say, I love my parents very much.",
+    "why": "Cụm cố định là needless to say, dùng to cộng động từ nguyên mẫu."
+   },
+   {
+    "w": "I told her she was needless to worry about the exam.",
+    "r": "I told her there was no need for her to worry about the exam.",
+    "why": "Needless mô tả sự việc như rủi ro hay lo lắng chứ không mô tả người."
+   }
+  ],
+  "u": "Needless nghĩa là không cần thiết, và thường mô tả sự việc như needless risk, needless expense hay needless suffering. Từ này hay mang cảm giác lẽ ra có thể tránh được. Đừng dùng cho người; hãy nói there is no need for someone to. Cụm needless to say mở đầu cho điều hiển nhiên."
+ },
+ "nightclub": {
+  "mis": [
+   {
+    "w": "We went to nightclub last Saturday night.",
+    "r": "We went to a nightclub last Saturday night.",
+    "why": "Nightclub là danh từ đếm được số ít nên cần mạo từ."
+   },
+   {
+    "w": "We went to the nightclub for dance with our friends.",
+    "r": "We went to the nightclub to dance with our friends.",
+    "why": "Mục đích được diễn đạt bằng to cộng động từ chứ không phải for cộng động từ."
+   }
+  ],
+  "u": "Nightclub là nơi mở cửa đến khuya, có nhạc, khiêu vũ, đồ uống và đôi khi có biểu diễn. Người ta go to a nightclub hoặc go clubbing, và bouncer kiểm soát ai được vào. Nhiều người viết liền thành một từ, dù night club cũng xuất hiện. Trong văn nói thường ngày có thể nói gọn là club: We went to a club."
+ },
+ "ninth": {
+  "mis": [
+   {
+    "w": "She lives on the nineth floor of that tower.",
+    "r": "She lives on the ninth floor of that tower.",
+    "why": "Ninth bỏ chữ e của nine khi viết."
+   },
+   {
+    "w": "My birthday is on nine of June.",
+    "r": "My birthday is on the ninth of June.",
+    "why": "Ngày tháng dùng số thứ tự kèm the, không dùng số đếm."
+   }
+  ],
+  "u": "Ninth là số thứ tự sau eighth và trước tenth, viết tắt là 9th. Chú ý chính tả: nine thành ninth, không có e. Dùng cho thứ tự, ngày tháng và phân số: on the ninth floor, the ninth of June, a ninth of the cake. Ở trường Mỹ, ninth grade là năm đầu của trung học phổ thông. Hãy phát âm rõ âm th ở cuối."
+ },
+ "nowadays": {
+  "mis": [
+   {
+    "w": "Nowadays, people lived longer than before.",
+    "r": "Nowadays, people live longer than before.",
+    "why": "Nowadays chỉ hiện tại nên dùng thì hiện tại đơn."
+   },
+   {
+    "w": "The nowadays technology changes very fast.",
+    "r": "Today's technology changes very fast.",
+    "why": "Nowadays là trạng từ chứ không phải tính từ nên không đứng trước danh từ."
+   }
+  ],
+  "u": "Nowadays là trạng từ nghĩa là vào thời điểm hiện tại, thường đối lập với quá khứ: Nowadays, most people pay by card. Nó thường đứng đầu hoặc cuối mệnh đề và đi với các thì hiện tại. Không đặt nó trước danh từ, nên nói today's technology chứ không phải nowadays technology. Từ này viết liền thành một từ."
+ },
+ "numb": {
+  "mis": [
+   {
+    "w": "My leg became numbed after sitting on the floor.",
+    "r": "My leg went numb after sitting on the floor.",
+    "why": "Numb đã là tính từ nên sau go hoặc become không cần thêm -ed."
+   },
+   {
+    "w": "My fingers were numb of cold after the walk.",
+    "r": "My fingers were numb with cold after the walk.",
+    "why": "Nguyên nhân gây tê được dẫn bằng with."
+   }
+  ],
+  "u": "Numb mô tả bộ phận cơ thể không còn cảm giác, thường do lạnh, bị đè hoặc do thuốc: My fingers went numb. Nó cũng mô tả cảm xúc, như numb with shock, hoặc người không cảm thấy gì sau tin xấu. Chữ b ở cuối là âm câm, và động từ cũng viết là numb, như to numb the pain. Go numb tự nhiên hơn become numb."
+ },
+ "occasionally": {
+  "mis": [
+   {
+    "w": "I go to the cinema occasional with my sister.",
+    "r": "I go to the cinema occasionally with my sister.",
+    "why": "Chỗ này cần trạng từ occasionally để chỉ tần suất, không phải tính từ."
+   },
+   {
+    "w": "I occassionally eat out with my friends.",
+    "r": "I occasionally eat out with my friends.",
+    "why": "Occasionally có hai chữ c và một chữ s."
+   }
+  ],
+  "u": "Occasionally nghĩa là thỉnh thoảng nhưng không thường xuyên, hiếm hơn sometimes một chút. Nó thường đứng trước động từ chính hoặc ở đầu hay cuối câu: I occasionally eat out. Chú ý chính tả: hai chữ c, một chữ s, hai chữ l. Không dùng chung với từ phủ định như never. Các từ ngang nghĩa khác là now and then và from time to time."
+ },
+ "offense": {
+  "mis": [
+   {
+    "w": "He committed a offense and had to pay a fine.",
+    "r": "He committed an offense and had to pay a fine.",
+    "why": "Offense bắt đầu bằng nguyên âm nên mạo từ phải là an."
+   },
+   {
+    "w": "Don't make offense, I was only joking.",
+    "r": "Don't take offense, I was only joking.",
+    "why": "Kết hợp từ đúng là take offense, nghĩa là cảm thấy bị xúc phạm."
+   }
+  ],
+  "u": "Offense (Anh-Anh viết offence) có hai nghĩa chính: hành vi vi phạm luật hay quy định, và cảm giác bị tổn thương hoặc xúc phạm. Với nghĩa đầu, nói commit an offense hay a minor offense. Với nghĩa sau, bạn give offense hoặc take offense, và no offense là câu lịch sự trước lời nói thẳng. Trong thể thao Mỹ, /ˈɔfɛns/ là đội tấn công."
+ },
+ "outdistance": {
+  "mis": [
+   {
+    "w": "She outdistanced to all the other runners in the final.",
+    "r": "She outdistanced all the other runners in the final.",
+    "why": "Outdistance là ngoại động từ, tân ngữ đi thẳng sau nó và không cần to."
+   },
+   {
+    "w": "He outdistance the others by a long way last year.",
+    "r": "He outdistanced the others by a long way last year.",
+    "why": "Hành động xảy ra trong quá khứ nên động từ cần -ed."
+   }
+  ],
+  "u": "Outdistance là ngoại động từ trang trọng nghĩa là bỏ xa người khác về tốc độ hoặc quãng đường, hoặc làm tốt hơn họ rất nhiều. Từ này hay dùng trong thể thao và kinh doanh: outdistance rivals, outdistance the competition. Tân ngữ đứng ngay sau. Những từ gần nghĩa và thông dụng hơn là outrun, outpace và leave behind."
+ },
+ "outline": {
+  "mis": [
+   {
+    "w": "He gave me an outline about the project yesterday.",
+    "r": "He gave me an outline of the project yesterday.",
+    "why": "Outline đi với of chứ không phải about."
+   },
+   {
+    "w": "I write the outline before I writing the essay.",
+    "r": "I write the outline before writing the essay.",
+    "why": "Sau before dùng dạng -ing hoặc một mệnh đề đầy đủ, không dùng I writing."
+   }
+  ],
+  "u": "Outline là bản tóm tắt ngắn các ý chính không kèm chi tiết, hoặc đường viền cho thấy hình dạng của vật. Người viết lập outline trước khi viết bài: trước hết là các đề mục, sau đó là ý hỗ trợ. Dùng of cho chủ đề: an outline of the plan. Nó cũng có thể là động từ nghĩa là trình bày ngắn gọn các điểm chính."
+ },
+ "pace": {
+  "mis": [
+   {
+    "w": "Wages are not keeping pace to rising prices.",
+    "r": "Wages are not keeping pace with rising prices.",
+    "why": "Kết hợp từ đúng là keep pace with."
+   },
+   {
+    "w": "I like to learn in my pace without any pressure.",
+    "r": "I like to learn at my own pace without any pressure.",
+    "why": "Cụm cố định là at your own pace."
+   }
+  ],
+  "u": "Pace là tốc độ mà ai đó di chuyển hoặc việc gì diễn ra. Từ này xuất hiện trong các cụm cố định: at your own pace, keep pace with, set the pace, at a steady pace, the pace of change. Nó dùng cho nhịp tiến triển và công việc cũng như đi bộ hay chạy, và a fast pace of life là cụm quen thuộc. Pace còn là động từ nghĩa là đi đi lại lại."
+ },
+ "panic": {
+  "mis": [
+   {
+    "w": "She got a panic when the fire alarm rang.",
+    "r": "She fell into a panic when the fire alarm rang.",
+    "why": "Panic làm danh từ đi với in hoặc into a panic, không nói get a panic."
+   },
+   {
+    "w": "Don't be panic, we still have time.",
+    "r": "Don't panic, we still have time.",
+    "why": "Panic là danh từ và động từ; tính từ là panicky nên be panic là sai."
+   }
+  ],
+  "u": "Panic là nỗi sợ đột ngột, tràn ngập khiến người ta hành động mà không suy nghĩ. Làm danh từ, nó xuất hiện trong in a panic và a panic attack. Làm động từ có dạng panic, panicked, panicking: Don't panic! Tính từ là panicky, còn panic-stricken nghĩa là bị nỗi hoảng loạn chi phối. Nhớ chữ k trong panicked và panicking."
+ },
+ "pile": {
+  "mis": [
+   {
+    "w": "A pile books is on my desk right now.",
+    "r": "A pile of books is on my desk right now.",
+    "why": "Pile cần of trước danh từ mà nó chỉ số lượng."
+   },
+   {
+    "w": "There are a pile of dirty dishes in the sink.",
+    "r": "There is a pile of dirty dishes in the sink.",
+    "why": "Danh từ chính pile là số ít nên động từ là is."
+   }
+  ],
+  "u": "Pile là một số vật xếp chồng lên nhau, thường là lộn xộn: a pile of books, a pile of clothes. Dùng of với vật được xếp và coi pile là số ít: There is a pile of washing. Stack gọn gàng hơn, heap thì bừa bộn hơn. Thân mật, piles of nghĩa là rất nhiều. Làm động từ, pile up nghĩa là chất đống, tích tụ."
+ },
+ "pitch": {
+  "mis": [
+   {
+    "w": "The players ran into the pitch after the whistle.",
+    "r": "The players ran onto the pitch after the whistle.",
+    "why": "Dùng onto cho việc di chuyển lên mặt sân."
+   },
+   {
+    "w": "In America, kids play baseball on the pitch.",
+    "r": "In America, kids play baseball on the field.",
+    "why": "Bóng chày chơi trên field; pitch là từ Anh cho sân bóng đá hoặc bóng bầu dục."
+   }
+  ],
+  "u": "Pitch có nhiều nghĩa. Trong tiếng Anh Anh, đó là sân có kẻ vạch cho bóng đá, bóng bầu dục hoặc cricket. Nó cũng là độ cao thấp của âm thanh hay giọng nói: a high pitch. A sales pitch là bài thuyết trình thuyết phục, còn to pitch nghĩa là ném hoặc dựng lều. Hãy xác định nghĩa theo các danh từ xung quanh, và ở Mỹ nói field."
+ }
+}

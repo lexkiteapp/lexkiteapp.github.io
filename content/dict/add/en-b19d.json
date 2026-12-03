@@ -1,0 +1,752 @@
+{
+ "exactly": {
+  "mis": [
+   {
+    "w": "It is exactly the same with mine.",
+    "r": "It is exactly the same as mine.",
+    "why": "The adjective same is followed by as, not with, when comparing."
+   },
+   {
+    "w": "Exactly what time you arrive?",
+    "r": "Exactly what time do you arrive?",
+    "why": "After an exactly + question word the sentence still needs normal question word order with the auxiliary do."
+   }
+  ],
+  "u": "Exactly pins a fact down to the last detail: exactly five o'clock, exactly the same. In conversation it is also a one-word reply meaning you are completely right. Not exactly often softens a refusal or means only partly true, as in He is not exactly rich. It is stronger than about and more neutral than precisely, which can sound formal or pedantic."
+ },
+ "except": {
+  "mis": [
+   {
+    "w": "Everybody came except of Tom.",
+    "r": "Everybody came except Tom.",
+    "why": "The preposition except is followed directly by its object; do not add of."
+   },
+   {
+    "w": "Everyone came, except from Tom.",
+    "r": "Everyone came, except Tom.",
+    "why": "Except takes its object directly; from is not used after it."
+   }
+  ],
+  "u": "Except takes away one item from a group that is otherwise included: everyone except Anna. Do not put of after it. You can say except for before a noun or pronoun at the start of a sentence, and except that before a clause. After except, use the bare infinitive when the main verb is a form of do: He did nothing except wait. It is neutral and common, close to apart from."
+ },
+ "exist": {
+  "mis": [
+   {
+    "w": "Dinosaurs are not existing now.",
+    "r": "Dinosaurs do not exist now.",
+    "why": "Exist is a stative verb, so it is not used in the continuous form."
+   },
+   {
+    "w": "Many species are existed only in this forest.",
+    "r": "Many species exist only in this forest.",
+    "why": "Exist is intransitive and cannot be made passive; use the active verb."
+   }
+  ],
+  "u": "Exist says that something is real or present, as opposed to imaginary or gone: Ghosts do not exist. It never takes an object and is almost never used in the continuous form. It often pairs with in, as in Life exists in extreme places, or with side by side for things sharing a space. It is more formal and abstract than live, which is for people and animals making a home somewhere."
+ },
+ "existentialism": {
+  "mis": [
+   {
+    "w": "He is an existentialism.",
+    "r": "He is an existentialist.",
+    "why": "The philosophy is existentialism, but a person who follows it is an existentialist."
+   },
+   {
+    "w": "Existentialisms is popular in some courses.",
+    "r": "Existentialism is popular in some courses.",
+    "why": "Existentialism is an uncountable noun for the whole doctrine, so it has no plural here."
+   }
+  ],
+  "u": "Existentialism names a modern philosophy that puts individual freedom, choice and responsibility at the centre of human life. It is an uncountable noun, usually written without a capital letter, and the follower is an existentialist. Writers link it with Sartre, Camus and Kierkegaard, though not all accepted the label. Do not confuse it with existence, the plain state of being, or with a gloomy mood."
+ },
+ "expect": {
+  "mis": [
+   {
+    "w": "I expected the bus at the stop for ten minutes.",
+    "r": "I waited for the bus at the stop for ten minutes.",
+    "why": "Expect is a belief about the future; for actually waiting, use wait for."
+   },
+   {
+    "w": "I expect you coming to the party.",
+    "r": "I expect you to come to the party.",
+    "why": "Expect someone is followed by an infinitive with to, not an -ing form."
+   }
+  ],
+  "u": "Expect means you think something is likely, whether you welcome it or not: I expect rain. It takes a that-clause, a to-infinitive, or object plus to-infinitive, but not an -ing form. It is not the same as wait for, which describes actually waiting. Be expecting a baby is the usual polite way to say pregnant. Hope signals a wish, while expect signals a belief."
+ },
+ "express": {
+  "mis": [
+   {
+    "w": "She expressed me her thanks.",
+    "r": "She expressed her thanks to me.",
+    "why": "Express does not take an indirect object directly; put the person after to."
+   },
+   {
+    "w": "I can't express in English very well.",
+    "r": "I can't express myself in English very well.",
+    "why": "Express needs an object, such as myself or my ideas, to say what is being shown."
+   }
+  ],
+  "u": "Express means to put a thought or feeling into words, looks or actions, and it always needs an object: express an opinion, express doubt. Express yourself is the set way to say speak or act in your own way. It is more formal than say and wider than tell, since a smile or a painting can express something too. As a noun or adjective it also means fast, as in express delivery."
+ },
+ "facsimile": {
+  "mis": [
+   {
+    "w": "The museum shows the original, not a facsimiles.",
+    "r": "The museum shows the original, not a facsimile.",
+    "why": "After the article a, use the singular facsimile; the plural facsimiles needs no article."
+   },
+   {
+    "w": "This painting is facsimile of a famous work.",
+    "r": "This painting is a facsimile of a famous work.",
+    "why": "Facsimile is a countable noun, so it needs an article or another determiner."
+   }
+  ],
+  "u": "A facsimile is an exact copy of a document, page or object, made so closely that nothing is changed. It is a formal, slightly old-fashioned word, common in publishing, law and museums: a facsimile of a medieval manuscript. It suggests more faithful copying than imitation or copy. The old meaning of fax machine now sounds dated; the short form fax is used instead."
+ },
+ "factory": {
+  "mis": [
+   {
+    "w": "My father works in factory.",
+    "r": "My father works in a factory.",
+    "why": "Factory is a singular countable noun and needs an article after in."
+   },
+   {
+    "w": "He works in a factory of cars.",
+    "r": "He works in a car factory.",
+    "why": "Use the noun car as a modifier before factory, not a phrase with of."
+   }
+  ],
+  "u": "A factory is a building where goods are made, usually in large numbers and with machines. Say work in a factory, factory worker or factory floor. It is a general word, while plant often suggests heavy industry such as steel, and workshop suggests a small place with hand tools. Do not use it for a shop or an office. In British English the older word works also appears, as in a gasworks."
+ },
+ "fail": {
+  "mis": [
+   {
+    "w": "He failed to passing the test.",
+    "r": "He failed to pass the test.",
+    "why": "Fail to is followed by the bare infinitive, not an -ing form."
+   },
+   {
+    "w": "I failed in the test.",
+    "r": "I failed the test.",
+    "why": "Fail takes the exam or test as a direct object, without in."
+   }
+  ],
+  "u": "Fail covers not reaching a goal and breaking down. With a noun it means not pass: fail an exam. With to it means not do something you were supposed to: He failed to call. In the second case the grammar can sound formal. Fail is not the same as lose, which is for games and contests. Never fail to is a strong promise that something will always happen."
+ },
+ "fan": {
+  "mis": [
+   {
+    "w": "I am fan of this singer.",
+    "r": "I am a fan of this singer.",
+    "why": "Fan is a countable noun and needs an article after be."
+   },
+   {
+    "w": "I am a fan on football.",
+    "r": "I am a fan of football.",
+    "why": "The usual preposition after fan is of, not on."
+   }
+  ],
+  "u": "Fan has two unrelated meanings. A fan of someone loves a sport, team or artist: a big fan of jazz. The same word is also a machine or hand device that moves air. Context tells you which. Use of after it, as in a fan of the band, and the plural is fans. It is warmer and less formal than supporter, which suggests loyalty to a cause or club."
+ },
+ "fascicle": {
+  "mis": [
+   {
+    "w": "Each muscle is made of many fascicle.",
+    "r": "Each muscle is made of many fascicles.",
+    "why": "After many a plural noun is required, so add -s to fascicle."
+   },
+   {
+    "w": "A fascicle are a small group of fibers.",
+    "r": "A fascicle is a small group of fibers.",
+    "why": "Fascicle is singular here, so the verb must be is, not are."
+   }
+  ],
+  "u": "A fascicle is a small bundle of fibers, such as nerve or muscle fibers, held together by connective tissue. It is a technical term in anatomy and botany; there it is also called a fasciculus in Latin. In publishing, a fascicle is also one installment of a book issued in parts. In ordinary talk bundle is enough, but fascicle names a precise biological structure."
+ },
+ "feed": {
+  "mis": [
+   {
+    "w": "I feeded the dog this morning.",
+    "r": "I fed the dog this morning.",
+    "why": "Feed is irregular: the past tense and past participle are fed."
+   },
+   {
+    "w": "The cow feeds with grass.",
+    "r": "The cow feeds on grass.",
+    "why": "Animals feed on their food; with is the wrong preposition here."
+   }
+  ],
+  "u": "Feed means to give food to a person or animal: feed the baby. When the subject eats, use feed on: Owls feed on mice. The past is fed. It can also describe supplying a machine, a fire or a system, as in feed data into a computer. It differs from eat, since the one who feeds is usually not the one eating, and from serve, which is for restaurants."
+ },
+ "female": {
+  "mis": [
+   {
+    "w": "The females doctor is kind.",
+    "r": "The female doctor is kind.",
+    "why": "Adjectives do not take a plural -s in English; use female before the noun."
+   },
+   {
+    "w": "A female is waiting outside.",
+    "r": "A woman is waiting outside.",
+    "why": "Female alone as a noun for a person sounds clinical; woman is the natural word."
+   }
+  ],
+  "u": "Female is a neutral word for people, animals and plants belonging to the sex that bears young or produces eggs: a female lion. With people it is mainly used before a noun, as in female doctors, and in forms or statistics. Used alone as a noun, it can sound cold, so say woman or girl in normal speech. Feminine describes traits and style, not biology."
+ },
+ "field": {
+  "mis": [
+   {
+    "w": "The farmer works in the farm field's.",
+    "r": "The farmer works in the field.",
+    "why": "The apostrophe is not needed; simply use the noun field with the."
+   },
+   {
+    "w": "He is an expert on the field of medicine.",
+    "r": "He is an expert in the field of medicine.",
+    "why": "Use in with field when naming an area of work or study."
+   }
+  ],
+  "u": "Field is open ground, often for crops, animals or sport: a field of corn, a football field. By extension it means an area of knowledge or work: in the field of law. Say in the field of, not on. It is bigger and less enclosed than a garden and covers rural land, while meadow suggests grass and flowers. Field trip means a visit outside school or the lab."
+ },
+ "fight": {
+  "mis": [
+   {
+    "w": "They fighted in the street yesterday.",
+    "r": "They fought in the street yesterday.",
+    "why": "Fight is irregular; the past tense and past participle are fought."
+   },
+   {
+    "w": "The two boys fought themselves.",
+    "r": "The two boys fought each other.",
+    "why": "Fought themselves would mean each boy hit himself; use each other for fighting between two people."
+   }
+  ],
+  "u": "Fight means to use force against someone, or to try hard to stop something bad: fight a disease. Past tense is fought. Fight with a person can mean on the same side or against them, so many speakers prefer fight against or argue with. Over names the cause: fight over money. It can be physical or verbal. It is more general than battle, which suggests a larger, planned conflict."
+ },
+ "finally": {
+  "mis": [
+   {
+    "w": "Finally I think the movie was boring.",
+    "r": "In the end I thought the movie was boring.",
+    "why": "Finally normally means last in a series or after a delay; for a conclusion use in the end."
+   },
+   {
+    "w": "I finally am here.",
+    "r": "I am finally here.",
+    "why": "Finally goes after be but before the main verb: am finally here."
+   }
+  ],
+  "u": "Finally has two jobs. It marks the last step in a list, as in First, then, finally, and it shows relief that something happened after a wait: The rain finally stopped. Placed mid-sentence, it comes after be and before other main verbs. Unlike at last, which stresses impatience, finally can be neutral. It differs from lastly, which is only for lists, and from eventually."
+ },
+ "fit": {
+  "mis": [
+   {
+    "w": "These shoes fit to me.",
+    "r": "These shoes fit me.",
+    "why": "Fit is transitive for size and takes its object directly, without to."
+   },
+   {
+    "w": "The coat is not fitting me well.",
+    "r": "The coat does not fit me well.",
+    "why": "Fit in the sense of size is a stative verb, so it does not normally take the continuous form."
+   }
+  ],
+  "u": "Fit means be the right size or shape: The dress fits her. Past forms are fit or fitted in American English and fitted in British English, as in It fitted well. Fit into means go inside a space, as in My bag fits into the locker. It differs from suit, which is about style, not size: A color can suit you but not fit you. Fit can also be an adjective meaning healthy."
+ },
+ "fix": {
+  "mis": [
+   {
+    "w": "I fixed a meeting for to Monday.",
+    "r": "I fixed a meeting for Monday.",
+    "why": "No extra to is needed after for with a day; use for Monday."
+   },
+   {
+    "w": "I need to fix my bike repaired.",
+    "r": "I need to get my bike fixed.",
+    "why": "To have someone else do the work, use get or have plus the past participle."
+   }
+  ],
+  "u": "Fix means make something work again: fix a tap. In everyday speech it is looser than repair, which sounds more skilled and formal. It can also mean decide a date or price, or, in American English, prepare food: fix dinner. As a noun, a fix is a solution. Beware: informal fix can also mean cheat, as in a fixed match. Context makes clear which meaning is meant."
+ },
+ "flat": {
+  "mis": [
+   {
+    "w": "The road is more flat than before.",
+    "r": "The road is flatter than before.",
+    "why": "One-syllable adjectives form the comparative with -er, not more."
+   },
+   {
+    "w": "The land is very flatly.",
+    "r": "The land is very flat.",
+    "why": "Flat is already the adjective; flatly is an adverb and does not follow be here."
+   }
+  ],
+  "u": "Flat describes a surface without bumps or slopes: a flat roof, flat land. It can also mean not lively, as in a flat voice or flat soda, and in British English a flat is an apartment. A flat tire has lost air. Level suggests the surface is at the same height all over, while flat emphasises no curve. As an adverb, you get flat out, meaning at full speed."
+ },
+ "flatfish": {
+  "mis": [
+   {
+    "w": "There are two flatfishes in the market.",
+    "r": "There are two flatfish in the market.",
+    "why": "Flatfish usually keeps the same form in the plural, as most fish names do."
+   },
+   {
+    "w": "A flatfish swim on the sea floor.",
+    "r": "A flatfish swims on the sea floor.",
+    "why": "A singular subject needs the verb ending in -s in the present simple."
+   }
+  ],
+  "u": "Flatfish is the group name for fish with flat bodies that lie on one side on the sea floor, such as sole, plaice and halibut. Both eyes end up on the same side of the head as the fish grows. The plural is normally flatfish, while flatfishes appears in science to mean different species. It is a general category, not one specific fish, so name the kind when cooking."
+ },
+ "frankness": {
+  "mis": [
+   {
+    "w": "I appreciate your frank.",
+    "r": "I appreciate your frankness.",
+    "why": "Frank is an adjective; after your you need the noun frankness."
+   },
+   {
+    "w": "She answered with a frankness voice.",
+    "r": "She answered in a frank voice.",
+    "why": "Frankness is a noun and cannot describe another noun; use the adjective frank."
+   }
+  ],
+  "u": "Frankness is the quality of saying what you think honestly and directly, even when it may be uncomfortable. It is uncountable and often praised: I admired her frankness. Add a negative adjective such as brutal and it becomes harsh. It is milder and more polite than bluntness, which may suggest little care for feelings, and less formal than candor in American English."
+ },
+ "fresh": {
+  "mis": [
+   {
+    "w": "This is the most fresh bread in town.",
+    "r": "This is the freshest bread in town.",
+    "why": "Fresh is a one-syllable adjective, so the superlative is freshest."
+   },
+   {
+    "w": "We drank a fresh water from the spring.",
+    "r": "We drank fresh water from the spring.",
+    "why": "Water is uncountable, so do not use a before it."
+   }
+  ],
+  "u": "Fresh describes food that is newly made or picked and not preserved: fresh bread. It also means clean and cool, as in fresh air, or new and different, as in a fresh start. Fresh water has no salt. In informal speech, a fresh person can mean rude. It is close to new, but new says only that something has not existed before, while fresh stresses recent quality."
+ },
+ "fulcrum": {
+  "mis": [
+   {
+    "w": "The fulcrum of a lever are in the middle.",
+    "r": "The fulcrum of a lever is in the middle.",
+    "why": "The subject is the singular fulcrum, not lever, so the verb is is."
+   },
+   {
+    "w": "The fulcrum is the place which the lever turns.",
+    "r": "The fulcrum is the place on which the lever turns.",
+    "why": "The verb turn needs the preposition on before the relative pronoun."
+   }
+  ],
+  "u": "A fulcrum is the fixed point on which a lever turns, such as the middle of a seesaw. Beyond physics, writers use it for the key point on which an argument or situation depends: The budget is the fulcrum of the debate. The plural is fulcrums or fulcra. It is more technical than pivot, which also works as a verb meaning to turn around a point."
+ },
+ "fulfilment": {
+  "mis": [
+   {
+    "w": "He finds a fulfilment in teaching.",
+    "r": "He finds fulfilment in teaching.",
+    "why": "Fulfilment here is uncountable, so no article is used."
+   },
+   {
+    "w": "I am fulfilment with my job.",
+    "r": "I am fulfilled in my job.",
+    "why": "Fulfilment is a noun; to describe a feeling, use the adjective fulfilled."
+   }
+  ],
+  "u": "Fulfilment has two main meanings: the act of doing something promised or required, as in the fulfilment of a contract, and the deep satisfaction of using your abilities, as in job fulfilment. It is uncountable and the British spelling; American English writes fulfillment. It is stronger and more lasting than satisfaction, which can come from one meal or one result."
+ },
+ "gallery": {
+  "mis": [
+   {
+    "w": "I like to look at pictures in gallery.",
+    "r": "I like to look at pictures in a gallery.",
+    "why": "Gallery is a countable noun, so it needs an article."
+   },
+   {
+    "w": "We went to the galery.",
+    "r": "We went to the gallery.",
+    "why": "Gallery is spelled with a double l in the middle."
+   }
+  ],
+  "u": "A gallery is a place where art is shown, often for viewing or sale: an art gallery. It can also mean an upper level of seats in a theater or church, or a long narrow room. A museum usually keeps and studies a collection, while a gallery may only show works for a time. Photo gallery is also used online for a set of pictures on a web page."
+ },
+ "gap": {
+  "mis": [
+   {
+    "w": "There is a gap among the two houses.",
+    "r": "There is a gap between the two houses.",
+    "why": "Between is used for two things; among is for more than two."
+   },
+   {
+    "w": "There is a gap of knowledge.",
+    "r": "There is a gap in knowledge.",
+    "why": "A missing part of knowledge is a gap in it, not of it."
+   }
+  ],
+  "u": "A gap is an empty space between two things, or a missing part: a gap in the wall, a gap in my knowledge. Figuratively it shows a difference between groups, as in the gender pay gap. Bridge the gap means reduce that difference. It is more neutral than hole, which suggests damage, and larger than a crack. A gap year is a year off between school and university."
+ },
+ "gate": {
+  "mis": [
+   {
+    "w": "Please wait me at the gate.",
+    "r": "Please wait for me at the gate.",
+    "why": "Wait needs for before the person you are waiting for."
+   },
+   {
+    "w": "The flight leaves from the gate 12.",
+    "r": "The flight leaves from gate 12.",
+    "why": "A gate with a number takes no article."
+   }
+  ],
+  "u": "A gate is a movable barrier in a fence, wall or entrance: a garden gate. It is usually outdoors, unlike a door, which belongs to a building. At airports, a gate is the area where you board a plane: Go to gate 12. The same word appears in security terms like gatekeeper. A gate may be open, closed, or locked. Use through or at with it: go through the gate."
+ },
+ "gift": {
+  "mis": [
+   {
+    "w": "He gave a gift for me.",
+    "r": "He gave me a gift.",
+    "why": "With give, the receiver comes before the gift or after to; for is wrong."
+   },
+   {
+    "w": "She has a gift to music.",
+    "r": "She has a gift for music.",
+    "why": "The gift of a skill uses for, not to."
+   }
+  ],
+  "u": "A gift is something given freely, usually for a special reason: a birthday gift. It is slightly more formal than present, and also means a natural talent: a gift for languages. Use for after it with the skill. Gift card, gift shop and gift wrap are fixed combinations. A gift is not a payment, so the word suggests no money is expected back."
+ },
+ "glitz": {
+  "mis": [
+   {
+    "w": "The glitzes of Hollywood attract many.",
+    "r": "The glitz of Hollywood attracts many.",
+    "why": "Glitz is uncountable and has no plural form."
+   },
+   {
+    "w": "The party was glitz and expensive.",
+    "r": "The party was glitzy and expensive.",
+    "why": "Glitz is a noun; use the adjective glitzy after be."
+   }
+  ],
+  "u": "Glitz is showy, expensive-looking glamour, often tied to fame, fashion or entertainment. It is an uncountable informal noun, and the adjective is glitzy. It often carries a mild criticism, suggesting style without substance: all glitz, no substance. Compare glamour, which sounds more attractive and positive. Glitz and glamour is a common pair for the film world."
+ },
+ "gout": {
+  "mis": [
+   {
+    "w": "He has a gout in his toe.",
+    "r": "He has gout in his toe.",
+    "why": "Gout is an uncountable disease name and takes no article."
+   },
+   {
+    "w": "My uncle suffers gout.",
+    "r": "My uncle suffers from gout.",
+    "why": "Suffer takes from before the illness."
+   }
+  ],
+  "u": "Gout is a painful form of arthritis in which uric acid crystals build up in a joint, most often the big toe. It is uncountable: He has gout. Typical verbs are suffer from and develop, and attack names a sudden painful episode. Diet changes and medication help prevent it. It is a medical term but familiar in daily speech, and it is linked in jokes with rich food in history."
+ },
+ "greet": {
+  "mis": [
+   {
+    "w": "He greeted to me at the door.",
+    "r": "He greeted me at the door.",
+    "why": "Greet is transitive and takes its object directly, without to."
+   },
+   {
+    "w": "They greeted with a handshake each other.",
+    "r": "They greeted each other with a handshake.",
+    "why": "The object each other comes right after the verb, then the with phrase."
+   }
+  ],
+  "u": "Greet means to say hello to someone, often with a smile or a gesture: greet a visitor. It takes a direct object and no to. Used with news or events, it describes a reaction: The plan was greeted with cheers. It is more formal than say hello and more general than welcome, which suggests making someone feel at home."
+ },
+ "ground": {
+  "mis": [
+   {
+    "w": "The ball fell on ground.",
+    "r": "The ball fell on the ground.",
+    "why": "Ground used for the surface needs the definite article."
+   },
+   {
+    "w": "I put the book in the ground.",
+    "r": "I put the book on the ground.",
+    "why": "Use on for a surface; in the ground means buried inside it."
+   }
+  ],
+  "u": "Ground is the solid surface of the earth: sit on the ground. It also means soil, as in rich ground, and a piece of land used for something, as in a football ground. Use on the ground for the surface and in the ground for underneath. Ground floor is the level at street height in British English. It is less technical than soil and wider than floor."
+ },
+ "grout": {
+  "mis": [
+   {
+    "w": "I bought a grouts for the bathroom.",
+    "r": "I bought some grout for the bathroom.",
+    "why": "Grout is uncountable; use some, not a or a plural form."
+   },
+   {
+    "w": "We grouted the tiles with a grout.",
+    "r": "We grouted the tiles with grout.",
+    "why": "As a material, grout is uncountable and takes no article."
+   }
+  ],
+  "u": "Grout is a thin paste, usually cement-based, pushed between tiles to fill gaps and keep water out. It is uncountable: some grout. Colors and lines of grout affect how a floor looks. It can also be a verb, to grout tiles. It is thinner than mortar, which is thicker and used to bond bricks, and it is not a glue."
+ },
+ "guest": {
+  "mis": [
+   {
+    "w": "We have a guests tonight.",
+    "r": "We have guests tonight.",
+    "why": "A plural noun does not take a; use guests alone or one guest."
+   },
+   {
+    "w": "Our guests is arriving at six.",
+    "r": "Our guests are arriving at six.",
+    "why": "A plural subject needs the plural verb are."
+   }
+  ],
+  "u": "A guest is a person who is invited to someone's home or event, or a person paying to stay at a hotel. Wedding guest, hotel guest and guest room are usual pairings. In TV and radio, a guest appears on a show. A guest is different from a customer, who buys goods, and from a visitor, who may come without invitation."
+ },
+ "gun": {
+  "mis": [
+   {
+    "w": "He pointed the gun to me.",
+    "r": "He pointed the gun at me.",
+    "why": "Point at a person or thing; to is wrong here."
+   },
+   {
+    "w": "The police has a gun.",
+    "r": "The police have guns.",
+    "why": "Police is a plural noun in this sense and needs the plural verb have."
+   }
+  ],
+  "u": "Gun is a general word for a weapon that fires bullets or shells: a loaded gun. It can also be a tool that shoots something else, such as a glue gun or a water gun. Typical verbs are fire, hold and point at. Firearm is more formal and legal, and rifle and pistol name particular kinds. Gun control means laws about owning guns."
+ },
+ "guy": {
+  "mis": [
+   {
+    "w": "She is a very kind guy.",
+    "r": "She is a very kind woman.",
+    "why": "Guy usually refers to a man; for a woman, use woman or girl."
+   },
+   {
+    "w": "Hello, guy, how are you?",
+    "r": "Hi, guys, how are you?",
+    "why": "Guys is common as a plural way to greet a group; the singular sounds odd as an address."
+   }
+  ],
+  "u": "Guy is an informal word for a man: a nice guy. In the plural, guys addresses a mixed group of friends, as in Hi, guys. The tone is casual and friendly; avoid it in formal writing, where man or gentleman fits better. In British English, bloke and chap are similar, while Guy Fawkes shows the original meaning of a person in a strange costume."
+ },
+ "gym": {
+  "mis": [
+   {
+    "w": "I go to gym every day.",
+    "r": "I go to the gym every day.",
+    "why": "Gym here is a place and normally takes the."
+   },
+   {
+    "w": "I went to the gym for to lose weight.",
+    "r": "I went to the gym to lose weight.",
+    "why": "Purpose is shown with to plus a verb, not for to."
+   }
+  ],
+  "u": "Gym is a short form of gymnasium, a place with equipment for exercise: I go to the gym. It also names a school class, as in gym class. People usually say go to the gym, not go to gym, and a gym membership is the fee to use it. Working out is the activity, while the gym is the place where you do it."
+ },
+ "hall": {
+  "mis": [
+   {
+    "w": "The exam is in the town hall room.",
+    "r": "The exam is in the town hall.",
+    "why": "Town hall is already a building, so a following room is unnecessary."
+   },
+   {
+    "w": "The concert will be held in the hall of concert.",
+    "r": "The concert will be held in the concert hall.",
+    "why": "This is a compound noun, concert hall, not a phrase with of."
+   }
+  ],
+  "u": "Hall has two common senses: the passage inside a building leading to rooms, as in the hall of a house, and a large room for meetings or events: a concert hall. In American English, hallway is usual for the passage. Town hall is the building for local government. Hall of residence is a British university dormitory. Hall is bigger than a lobby."
+ },
+ "hatch": {
+  "mis": [
+   {
+    "w": "The chicks are hatching from the eggs yesterday.",
+    "r": "The chicks hatched from the eggs yesterday.",
+    "why": "Yesterday requires the simple past, not the continuous."
+   },
+   {
+    "w": "The chicks are hatched from the eggs.",
+    "r": "The chicks hatch from the eggs.",
+    "why": "In this sense hatch is intransitive and has no passive form."
+   }
+  ],
+  "u": "Hatch means to come out of an egg: The eggs hatch in May. It can also describe a bird or person bringing young out by sitting on eggs, as in hatch eggs. Figuratively, it means to invent a plot, as in hatch a plan. As a noun, a hatch is a small door in a ship or floor. It is intransitive in the first sense and transitive in the second."
+ },
+ "heat": {
+  "mis": [
+   {
+    "w": "The heats of summer are strong.",
+    "r": "The heat of summer is strong.",
+    "why": "Heat is uncountable in this sense and stays singular."
+   },
+   {
+    "w": "The heat today is very hot.",
+    "r": "It is very hot today.",
+    "why": "Heat is the noun and hot the adjective; do not combine them this way."
+   }
+  ],
+  "u": "Heat is the quality of being hot, or a high temperature: the heat of the sun. It is usually uncountable. In cooking, heat is the strength of the flame: low heat. Heat up is the phrasal verb for making warm. In sport, a heat is one round of a race. Warmth is gentler and more pleasant, while heat can be uncomfortable or intense."
+ },
+ "heavy": {
+  "mis": [
+   {
+    "w": "The box is very weight.",
+    "r": "The box is very heavy.",
+    "why": "Weight is a noun; use the adjective heavy after be."
+   },
+   {
+    "w": "It rained strongly yesterday, with a strong rain.",
+    "r": "It rained heavily yesterday, with heavy rain.",
+    "why": "Rain is described as heavy, not strong, and the adverb is heavily."
+   }
+  ],
+  "u": "Heavy describes things of great weight: a heavy suitcase. It extends to force and amount: heavy rain, heavy traffic. A heavy smoker smokes a lot. Heavy also describes food that fills you up or a mood that feels serious. Strong does not replace it in these phrases. The opposite for weight is light, and the adverb is heavily."
+ },
+ "height": {
+  "mis": [
+   {
+    "w": "What is your high?",
+    "r": "What is your height?",
+    "why": "High is an adjective; the noun for measurement is height."
+   },
+   {
+    "w": "The tower has a height of 100 metres high.",
+    "r": "The tower has a height of 100 metres.",
+    "why": "Do not repeat high after stating the height as a measure."
+   }
+  ],
+  "u": "Height is the measurement from bottom to top, as in a person's height or a building's height. Say What is your height? or How tall are you?, but not How high are you? for a person. Height can also mean a high position: heights. The peak of something is its height: at the height of summer. Elevation is used for places above sea level, and altitude for aircraft."
+ },
+ "helpful": {
+  "mis": [
+   {
+    "w": "He is very help.",
+    "r": "He is very helpful.",
+    "why": "Help is a verb or noun; use the adjective helpful after is very."
+   },
+   {
+    "w": "Thank you for your helpful of me.",
+    "r": "Thank you for your help.",
+    "why": "Helpful is an adjective; after your the noun help is needed."
+   }
+  ],
+  "u": "Helpful describes a person who gives help, or a thing that makes a task easier: a helpful guide. It usually comes before a noun or after be. The opposite is unhelpful. It is warmer than useful, which can describe objects only. Tips and advice are often called helpful. Be careful to use help for the action and helpful for the quality."
+ },
+ "hemothorax": {
+  "mis": [
+   {
+    "w": "He has a hemothorax after a car crash and it need surgery.",
+    "r": "He has a hemothorax after a car crash and it needs surgery.",
+    "why": "The verb must agree with the singular subject it and take -s."
+   },
+   {
+    "w": "A hemothorax is air in the chest.",
+    "r": "A hemothorax is blood in the chest cavity.",
+    "why": "Air in the chest cavity is a pneumothorax; hemothorax means blood."
+   }
+  ],
+  "u": "Hemothorax is a medical condition in which blood collects in the pleural space between the lung and the chest wall, usually after chest injury or surgery. The plural is hemothoraces. It is a technical word used by doctors and nurses, so avoid it in casual speech. British writers spell it haemothorax. It differs from pneumothorax, where air, not blood, is trapped."
+ },
+ "hide": {
+  "mis": [
+   {
+    "w": "I hided my keys yesterday.",
+    "r": "I hid my keys yesterday.",
+    "why": "Hide is irregular; the past is hid and the participle hidden."
+   },
+   {
+    "w": "The thief has hide the money.",
+    "r": "The thief has hidden the money.",
+    "why": "The past participle of hide is hidden."
+   }
+  ],
+  "u": "Hide means to put something where it cannot be seen, or to go where others cannot find you: The children hid behind the door. The forms are hide, hid, hidden. It can be transitive or intransitive. Hide and seek is a children's game. Figuratively, you can hide your feelings. It is more neutral than conceal, which feels formal."
+ },
+ "hill": {
+  "mis": [
+   {
+    "w": "We walked to the hill's top.",
+    "r": "We walked to the top of the hill.",
+    "why": "For things, the of structure is more natural than a possessive 's."
+   },
+   {
+    "w": "The village is in a hill.",
+    "r": "The village is on a hill.",
+    "why": "Use on for a place on a slope or top of a hill."
+   }
+  ],
+  "u": "A hill is a natural area of high land, smaller than a mountain. Use on a hill for being on its slope or top, and up or down the hill for movement. Over the hill is an informal phrase meaning past your best age. A hillside is the slope itself. A hill station in South Asia is a cooler town in the hills."
+ },
+ "himself": {
+  "mis": [
+   {
+    "w": "He cut him with a knife.",
+    "r": "He cut himself with a knife.",
+    "why": "When the subject and object are the same person, use the reflexive himself."
+   },
+   {
+    "w": "He prepared hisself for the exam.",
+    "r": "He prepared himself for the exam.",
+    "why": "The correct form is himself; hisself is nonstandard."
+   }
+  ],
+  "u": "Himself is the reflexive form of he. It refers back to the subject: He taught himself. It also adds emphasis, as in The manager himself called. By himself means alone or without help. Do not say hisself. It is not a subject: avoid Himself and John went. Use enjoy himself, behave himself and hurt himself as fixed combinations."
+ },
+ "hit": {
+  "mis": [
+   {
+    "w": "He hitted the ball over the fence.",
+    "r": "He hit the ball over the fence.",
+    "why": "Hit has the same form in the past and participle: hit."
+   },
+   {
+    "w": "The car hit to a tree.",
+    "r": "The car hit a tree.",
+    "why": "Hit is transitive and takes its object directly, with no to."
+   }
+  ],
+  "u": "Hit means to strike someone or something with force: The ball hit the window. All three forms are hit. It can describe vehicles colliding, a song becoming popular, or a problem arriving: The storm hit the coast. Hit the road means start a journey. It is more general than punch or slap, which name how the hand is used."
+ },
+ "huge": {
+  "mis": [
+   {
+    "w": "The house is very huge.",
+    "r": "The house is huge.",
+    "why": "Huge already means very large, so very is redundant; use absolutely or really huge instead."
+   },
+   {
+    "w": "There is a huge number of problem.",
+    "r": "There is a huge number of problems.",
+    "why": "After a number of, the noun is plural."
+   }
+  ],
+  "u": "Huge means extremely large in size, amount or degree: a huge mistake. It is a strong word, so do not add very; absolutely huge is natural. It is more informal and common than enormous. Use it with countable and uncountable nouns: a huge crowd, a huge amount of work. The opposite is tiny."
+ },
+ "human": {
+  "mis": [
+   {
+    "w": "The humans rights are important.",
+    "r": "Human rights are important.",
+    "why": "As a modifier, human does not take -s."
+   },
+   {
+    "w": "He is a very humane being.",
+    "r": "He is a very human being.",
+    "why": "Humane means kind; human being is the set phrase for a person."
+   }
+  ],
+  "u": "Human describes anything connected with people rather than animals or machines: human rights, human error. It is also a noun, a human, meaning a person. Do not mix it with humane, which means kind and compassionate. Human nature refers to typical behavior. To say someone is only human means they make mistakes."
+ }
+}

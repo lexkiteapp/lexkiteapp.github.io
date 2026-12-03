@@ -1,0 +1,752 @@
+{
+ "harmless": {
+  "mis": [
+   {
+    "w": "The snake is harmfulless.",
+    "r": "The snake is harmless.",
+    "why": "Trái nghĩa của harmful là harmless; hậu tố -less thay cho -ful chứ không đứng sau nó."
+   },
+   {
+    "w": "This chemical is harmless with humans.",
+    "r": "This chemical is harmless to humans.",
+    "why": "Harmless đi với giới từ to để chỉ người hoặc vật không bị ảnh hưởng."
+   }
+  ],
+  "u": "Dùng harmless cho người, con vật, chất hoặc hành động không thể gây hại, thường để trấn an: the spider is harmless. Từ này cũng có thể chỉ điều nhẹ nhàng, vô thưởng vô phạt, như harmless fun, đôi khi mang sắc thái coi nhẹ. Harmless là từ trái nghĩa đơn giản của harmful, còn innocuous trang trọng hơn và thường gợi ý rằng thứ đó trông nguy hiểm nhưng thật ra không."
+ },
+ "haul": {
+  "mis": [
+   {
+    "w": "She hauled the suitcase up to the stairs.",
+    "r": "She hauled the suitcase up the stairs.",
+    "why": "Dùng up the stairs, không có to; up đã chỉ hướng di chuyển."
+   },
+   {
+    "w": "They hall the cargo by train.",
+    "r": "They haul the cargo by train.",
+    "why": "Haul là động từ chỉ việc chở vật nặng; hall là hành lang hoặc sảnh lớn."
+   }
+  ],
+  "u": "Haul nghĩa là di chuyển vật nặng một cách vất vả, thường bằng cách kéo hoặc dùng xe: haul a boat out of the water, haul timber by truck. Từ này gợi sự gắng sức nên mạnh hơn carry hay pull. Haul away là kéo, chở đi thứ nặng, còn haul in hay dùng cho lưới hoặc dây thừng. Dạng quá khứ là hauled. Đừng nhầm động từ này với danh từ hall."
+ },
+ "headline": {
+  "mis": [
+   {
+    "w": "The headline of this chapter is very long.",
+    "r": "The title of this chapter is very long.",
+    "why": "Headline thuộc về một bài báo; chương sách thì có title hoặc heading."
+   },
+   {
+    "w": "The scandal made headline last week.",
+    "r": "The scandal made the headlines last week.",
+    "why": "Thành ngữ make the headlines dùng số nhiều và có mạo từ the."
+   }
+  ],
+  "u": "Headline là tiêu đề chữ lớn phía trên một bài báo, viết để thu hút người đọc. Thường rất ngắn, dùng thì hiện tại và lược bớt từ nhỏ: Mayor quits. Người ta nói make the headlines hoặc hit the headlines khi một câu chuyện được đưa tin rộng rãi. Dùng title cho sách và phim, còn heading cho mục bên trong một tài liệu."
+ },
+ "hospitable": {
+  "mis": [
+   {
+    "w": "The hosts were very hospitality.",
+    "r": "The hosts were very hospitable.",
+    "why": "Hospitality là danh từ; tính từ miêu tả chủ nhà là hospitable."
+   },
+   {
+    "w": "They are hospitable with strangers.",
+    "r": "They are hospitable to strangers.",
+    "why": "Hospitable đi với to khi nêu người được đón tiếp."
+   }
+  ],
+  "u": "Hospitable mô tả người hoặc nơi đón khách nồng hậu và hào phóng, bằng đồ ăn, chỗ ngủ hay sự tử tế giản dị: a hospitable family. Từ này cũng có thể dùng cho khí hậu hoặc môi trường dễ chịu với sinh vật, nhưng khi đó thường ở dạng phủ định: an inhospitable desert. Danh từ là hospitality. Friendly rộng nghĩa hơn và không gợi việc chăm sóc khách."
+ },
+ "hugely": {
+  "mis": [
+   {
+    "w": "The film was huge popular.",
+    "r": "The film was hugely popular.",
+    "why": "Cần trạng từ để bổ nghĩa cho tính từ popular, nên huge thành hugely."
+   },
+   {
+    "w": "The concert was hugly popular.",
+    "r": "The concert was hugely popular.",
+    "why": "Giữ chữ e của huge khi thêm -ly: huge cộng ly thành hugely."
+   }
+  ],
+  "u": "Hugely là trạng từ nhấn mạnh, nghĩa là ở mức độ rất lớn. Nó chủ yếu đứng trước tính từ và phân từ, như hugely popular hay hugely disappointed, hiếm khi đứng trước động từ. Từ này sinh động hơn very một chút và hay gặp khi viết về kinh doanh, truyền thông và quan điểm. Đừng dùng nó với tính từ vốn đã cực đoan như enormous."
+ },
+ "humankind": {
+  "mis": [
+   {
+    "w": "Humankinds have always asked about the universe.",
+    "r": "Humankind has always asked about the universe.",
+    "why": "Humankind là danh từ không đếm được, đi với động từ số ít nên không có dạng số nhiều."
+   },
+   {
+    "w": "The humankind needs clean water.",
+    "r": "Humankind needs clean water.",
+    "why": "Humankind chỉ toàn thể loài người nói chung và dùng không có mạo từ."
+   }
+  ],
+  "u": "Humankind nghĩa là toàn thể loài người xem như một nhóm, thường dùng khi bàn về lịch sử, khoa học hay tương lai. Từ này không đếm được, đi với động từ số ít và thường không có mạo từ: humankind has survived. Nó là lựa chọn trung tính về giới thay cho mankind, từ mà nhiều người viết nay tránh dùng. Humanity là từ đồng nghĩa gần nhưng còn có nghĩa lòng nhân ái, như an act of humanity."
+ },
+ "ignominy": {
+  "mis": [
+   {
+    "w": "The team suffered an ignominy defeat.",
+    "r": "The team suffered an ignominious defeat.",
+    "why": "Ignominy là danh từ; tính từ đứng trước danh từ là ignominious."
+   },
+   {
+    "w": "He died on ignominy.",
+    "r": "He died in ignominy.",
+    "why": "Cụm cố định là in ignominy và to live hay die in ignominy, không dùng on."
+   }
+  ],
+  "u": "Ignominy là từ trang trọng, mang tính văn chương, chỉ nỗi nhục công khai sâu sắc, nhất là sau một thất bại ê chề hay mất danh dự. Thường không đếm được và xuất hiện trong các cụm như the ignominy of defeat hoặc die in ignominy. Tính từ là ignominious. So với embarrassment thì nặng nề hơn nhiều, còn so với disgrace thì nhấn vào sự bẽ mặt mà người khác chứng kiến."
+ },
+ "immortal": {
+  "mis": [
+   {
+    "w": "Nobody is immortality.",
+    "r": "Nobody is immortal.",
+    "why": "Sau be cần tính từ immortal; immortality là danh từ."
+   },
+   {
+    "w": "The vampire is immoral, so he never dies.",
+    "r": "The vampire is immortal, so he never dies.",
+    "why": "Immoral nghĩa là trái đạo đức; immortal nghĩa là sống mãi không chết."
+   }
+  ],
+  "u": "Immortal mô tả những sinh thể không bao giờ chết, như các vị thần, hoặc những thứ nổi tiếng mãi mãi, như một câu thơ bất hủ. Từ này mạnh và giàu chất thơ hơn eternal, vốn thường nói về thời gian chứ không về con người. Danh từ là immortality, trái nghĩa là mortal. Đừng nhầm với immoral, từ nói về đúng và sai."
+ },
+ "impractical": {
+  "mis": [
+   {
+    "w": "It is unpractical to carry so much cash.",
+    "r": "It is impractical to carry so much cash.",
+    "why": "Dạng phủ định chuẩn của practical là impractical, không phải unpractical."
+   },
+   {
+    "w": "It is impractical for walk to work.",
+    "r": "It is impractical to walk to work.",
+    "why": "Sau impractical dùng to cộng động từ: impractical to do something."
+   }
+  ],
+  "u": "Impractical mô tả ý tưởng, kế hoạch hay đồ vật nghe thì ổn nhưng không hiệu quả trong đời thực: impractical shoes for a hike. Từ này thường đi với động từ nguyên mẫu: it is impractical to drive in the city centre. Khác với impossible, nó có nghĩa là khó hoặc thiếu khôn ngoan chứ không phải không thể. Nó cũng có thể chỉ người không giỏi những việc thường ngày."
+ },
+ "inappropriately": {
+  "mis": [
+   {
+    "w": "He behaved inappropriate at the meeting.",
+    "r": "He behaved inappropriately at the meeting.",
+    "why": "Động từ behaved cần trạng từ inappropriately chứ không phải tính từ."
+   },
+   {
+    "w": "He joked inappropriatly at the funeral.",
+    "r": "He joked inappropriately at the funeral.",
+    "why": "Thêm -ly vào cả từ inappropriate nên giữ chữ e: inappropriately."
+   }
+  ],
+  "u": "Inappropriately mô tả cách làm một việc không phù hợp với hoàn cảnh, quy tắc hay kỳ vọng xã hội: inappropriately dressed, laughed inappropriately. Từ này thường đứng sau động từ hoặc trước phân từ. Sắc thái từ chê nhẹ đến nghiêm trọng, như trong inappropriately touched. Improperly nhấn vào việc vi phạm quy tắc, còn unsuitably nhẹ và trung tính hơn."
+ },
+ "incisor": {
+  "mis": [
+   {
+    "w": "The incisors are used for grinding food.",
+    "r": "The incisors are used for cutting food.",
+    "why": "Răng cửa dùng để cắt và cắn; răng hàm phẳng ở phía sau mới dùng để nghiền thức ăn."
+   },
+   {
+    "w": "He has two upper incisor.",
+    "r": "He has two upper incisors.",
+    "why": "Từ hai răng trở lên cần dạng số nhiều incisors."
+   }
+  ],
+  "u": "Incisor là một trong những chiếc răng hẹp, có rìa sắc ở phía trước miệng, dùng để cắt và cắn thức ăn. Người có tám chiếc: bốn trên và bốn dưới, chia thành răng cửa giữa và răng cửa bên. Nha sĩ và sách sinh học dùng từ này nhiều hơn lời nói thường ngày, nơi người ta chỉ nói front teeth. Sau răng cửa là răng nanh, rồi răng tiền hàm và răng hàm."
+ },
+ "inconsistent": {
+  "mis": [
+   {
+    "w": "His story is inconsistent to the facts.",
+    "r": "His story is inconsistent with the facts.",
+    "why": "Inconsistent đi với with chứ không phải to khi so sánh hai thứ."
+   },
+   {
+    "w": "Her grades are unconsistent.",
+    "r": "Her grades are inconsistent.",
+    "why": "Dạng phủ định của consistent là inconsistent; unconsistent không được dùng."
+   }
+  ],
+  "u": "Inconsistent có hai cách dùng phổ biến. Nó mô tả người hay vật thay đổi khó đoán, như an inconsistent player, và mô tả lời nói hay dữ kiện không khớp nhau: inconsistent with the evidence. Với nghĩa thứ hai, dùng with. Danh từ là inconsistency. Từ này nhẹ hơn contradictory, vốn nói rằng hai điều không thể cùng đúng."
+ },
+ "incorporeal": {
+  "mis": [
+   {
+    "w": "Ghosts are often described as incorporal.",
+    "r": "Ghosts are often described as incorporeal.",
+    "why": "Cách viết đúng kết thúc bằng -eal: incorporeal."
+   },
+   {
+    "w": "He works for an incorporeal company.",
+    "r": "He works for an incorporated company.",
+    "why": "Incorporeal nghĩa là không có thân thể; công ty đã đăng ký hợp pháp là incorporated."
+   }
+  ],
+  "u": "Incorporeal mô tả thứ không có thân thể hay hình thể vật chất, như linh hồn, ma hay thần linh, và là từ trang trọng hoặc văn chương. Trong luật, incorporeal property là các quyền không gắn với vật cụ thể, như bản quyền hay bằng sáng chế. Nó trái nghĩa với corporeal. Intangible là lựa chọn phổ biến trong kinh doanh, còn immaterial thường có nghĩa là không quan trọng."
+ },
+ "indomitable": {
+  "mis": [
+   {
+    "w": "She showed an indomitably spirit.",
+    "r": "She showed an indomitable spirit.",
+    "why": "Trước danh từ cần tính từ indomitable chứ không phải trạng từ."
+   },
+   {
+    "w": "She faced the illness indomitable.",
+    "r": "She faced the illness indomitably.",
+    "why": "Để mô tả cách cô ấy đối mặt, dùng trạng từ indomitably."
+   }
+  ],
+  "u": "Indomitable là từ mạnh, mang ý ngưỡng mộ, dành cho người hay phẩm chất không thể bị đánh bại hay nản lòng dù thử thách lớn đến đâu. Thường mô tả tinh thần, ý chí, lòng can đảm hay quyết tâm, hiếm khi dùng cho vật thể. Nó văn chương hơn unbeatable, và khác với stubborn, nó mang ý khen chứ không chê. Trạng từ là indomitably."
+ },
+ "ineffective": {
+  "mis": [
+   {
+    "w": "The medicine is ineffective to cure the disease.",
+    "r": "The medicine is ineffective at curing the disease.",
+    "why": "Ineffective đi với at hoặc in cộng dạng -ing, không dùng to."
+   },
+   {
+    "w": "The ineffective machine wasted a lot of electricity.",
+    "r": "The inefficient machine wasted a lot of electricity.",
+    "why": "Ineffective nghĩa là không đạt kết quả; inefficient nghĩa là vẫn chạy nhưng lãng phí nguồn lực."
+   }
+  ],
+  "u": "Ineffective mô tả phương pháp, cách điều trị, quy định hay con người không tạo ra kết quả như mong muốn: an ineffective painkiller. Từ này hay đi với at cộng từ -ing, như ineffective at stopping crime. Đừng nhầm với inefficient, nói về thời gian hay năng lượng bị lãng phí, hoặc với ineffectual, thường dùng cho người yếu kém."
+ },
+ "inimical": {
+  "mis": [
+   {
+    "w": "The policy is inimical for growth.",
+    "r": "The policy is inimical to growth.",
+    "why": "Inimical đi với giới từ to để chỉ thứ bị gây hại."
+   },
+   {
+    "w": "Her inimical style makes her unique.",
+    "r": "Her inimitable style makes her unique.",
+    "why": "Inimical nghĩa là thù địch; inimitable nghĩa là không thể bắt chước."
+   }
+  ],
+  "u": "Inimical là từ trang trọng, nghĩa là thù địch hoặc gây hại. Thường gặp nhất trong mẫu inimical to something: laws inimical to free speech, conditions inimical to life. Nó cũng có thể mô tả thái độ không thân thiện, dù hiếm hơn. Từ này mạnh và trừu tượng hơn unfriendly. Đừng nhầm với inimitable, nghĩa là độc đáo đến mức không thể bắt chước."
+ },
+ "inordinate": {
+  "mis": [
+   {
+    "w": "He spent inordinate of time on the report.",
+    "r": "He spent an inordinate amount of time on the report.",
+    "why": "Inordinate là tính từ nên cần danh từ như amount theo sau."
+   },
+   {
+    "w": "She gave an inordinate performance, so everyone applauded.",
+    "r": "She gave an extraordinary performance, so everyone applauded.",
+    "why": "Inordinate nghĩa là quá mức và mang tính tiêu cực; extraordinary nghĩa là xuất sắc và mang tính tích cực."
+   }
+  ],
+  "u": "Inordinate nghĩa là vượt xa mức bình thường, hợp lý hay được mong đợi, và luôn mang giọng phê phán: an inordinate amount of time, an inordinate delay. Đây là từ trang trọng, chủ yếu đứng trước các danh từ như amount, length, degree hay fondness. Nó mạnh và trang trọng hơn cách nói too much. Khác với extraordinary, nó không bao giờ để khen."
+ },
+ "installment": {
+  "mis": [
+   {
+    "w": "I paid for the laptop by installments.",
+    "r": "I paid for the laptop in installments.",
+    "why": "Cụm cố định là pay in installments, không dùng by."
+   },
+   {
+    "w": "You can pay in three monthly installment.",
+    "r": "You can pay in three monthly installments.",
+    "why": "Sau số lớn hơn một, danh từ phải có -s số nhiều."
+   }
+  ],
+  "u": "Installment là một khoản trả trong nhiều khoản cùng thanh toán một chi phí lớn hơn, như khoản vay hay món hàng đã mua. Người ta pay in installments, lập installment plan hoặc miss an installment. Anh-Anh viết là instalment. Từ này còn có nghĩa một phần của một loạt, như phần mới nhất của một loạt phim, nhưng ở nghĩa trong mục này thì nó chỉ tiền."
+ },
+ "intercalary": {
+  "mis": [
+   {
+    "w": "February 29 is an intercalary.",
+    "r": "February 29 is an intercalary day.",
+    "why": "Intercalary là tính từ nên cần danh từ như day theo sau."
+   },
+   {
+    "w": "The calendar uses a intercalary month.",
+    "r": "The calendar uses an intercalary month.",
+    "why": "Dùng an trước từ bắt đầu bằng âm nguyên âm."
+   }
+  ],
+  "u": "Intercalary là thuật ngữ chỉ một ngày hay một tháng được chèn vào lịch để lịch khớp với các mùa hoặc mặt trời. Ngày 29 tháng 2 là ngày intercalary trong lịch Gregory, còn lịch Do Thái thêm một tháng intercalary vào một số năm. Từ này hầu như chỉ dùng cho lịch nên rất hiếm gặp trong hội thoại thường ngày."
+ },
+ "irresponsible": {
+  "mis": [
+   {
+    "w": "He is an unresponsible driver.",
+    "r": "He is an irresponsible driver.",
+    "why": "Trái nghĩa của responsible là irresponsible; unresponsible không phải từ chuẩn."
+   },
+   {
+    "w": "It was irresponsible of him leaving the child alone.",
+    "r": "It was irresponsible of him to leave the child alone.",
+    "why": "Sau irresponsible of someone, dùng to cộng động từ, không dùng dạng -ing."
+   }
+  ],
+  "u": "Irresponsible mô tả người hay hành động không quan tâm đúng mức đến hậu quả, nhất là đối với sự an toàn hay tiền bạc của người khác: irresponsible driving. Mẫu thường gặp là it is irresponsible of someone to do something. Nó mạnh hơn careless vì quy trách nhiệm cho người đó đã bỏ bê bổn phận. Reckless còn thêm ý liều lĩnh chấp nhận rủi ro."
+ },
+ "jawbone": {
+  "mis": [
+   {
+    "w": "The fossil jawbone were found in a cave.",
+    "r": "The fossil jawbone was found in a cave.",
+    "why": "Danh từ số ít cần động từ số ít was."
+   },
+   {
+    "w": "The mandible is the upper jawbone.",
+    "r": "The mandible is the lower jawbone.",
+    "why": "Mandible là xương hàm dưới; xương hàm trên là maxilla."
+   }
+  ],
+  "u": "Jawbone là xương hàm, nhất là xương hàm dưới cử động khi bạn mở miệng và nhai. Bác sĩ và chuyên gia hóa thạch dùng từ này thường xuyên: a broken jawbone, a fossil jawbone. Nó chỉ riêng cái xương, còn jaw có thể chỉ cả phần dưới của khuôn mặt. Tên chuyên môn của xương hàm dưới là mandible."
+ },
+ "jointly": {
+  "mis": [
+   {
+    "w": "They jointly owned together the house.",
+    "r": "They jointly owned the house.",
+    "why": "Jointly đã mang nghĩa together nên thêm together là lặp ý."
+   },
+   {
+    "w": "The firms are joint responsible for the damage.",
+    "r": "The firms are jointly responsible for the damage.",
+    "why": "Cần trạng từ để bổ nghĩa cho tính từ responsible."
+   }
+  ],
+  "u": "Jointly nghĩa là bởi hai hay nhiều người hoặc tổ chức cùng hành động hay sở hữu như một, và phổ biến trong tiếng Anh pháp lý, kinh doanh, hành chính: jointly owned, jointly liable, jointly announced. Nó thường đứng trước phân từ hoặc tính từ. Together là từ thường ngày, còn collectively nhấn vào cả nhóm như một khối. Jointly kém tự nhiên với hoạt động thường ngày như cùng ăn tối."
+ },
+ "lag": {
+  "mis": [
+   {
+    "w": "I have a jet lag after the flight.",
+    "r": "I have jet lag after the flight.",
+    "why": "Jet lag là danh từ không đếm được và không đi với mạo từ a."
+   },
+   {
+    "w": "There is a lag among the order and the delivery.",
+    "r": "There is a lag between the order and the delivery.",
+    "why": "Between dùng cho hai thứ; among dùng cho ba thứ trở lên."
+   }
+  ],
+  "u": "Lag là khoảng chênh lệch về thời gian giữa hai sự kiện có liên quan, như nguyên nhân và kết quả: a time lag between ordering and delivery. Trong máy tính, lag là độ trễ phản hồi, như network lag trong trò chơi. Jet lag, sự mệt mỏi sau chuyến bay dài, là danh từ không đếm được. Delay nghĩa chung hơn, còn lag gợi ý rằng điều gì đó chậm hơn mức cần có."
+ },
+ "lawmaker": {
+  "mis": [
+   {
+    "w": "Lawmaker must obey the Constitution.",
+    "r": "Lawmakers must obey the Constitution.",
+    "why": "Danh từ đếm được khi nói chung cần dạng số nhiều hoặc mạo từ."
+   },
+   {
+    "w": "She studied law and became a lawmaker, so she defends clients in court.",
+    "r": "She studied law and became a lawyer, so she defends clients in court.",
+    "why": "Lawmaker soạn và thông qua luật; lawyer tư vấn và bào chữa cho thân chủ."
+   }
+  ],
+  "u": "Lawmaker là quan chức được bầu để đề xuất, tranh luận và bỏ phiếu về luật, như thành viên quốc hội hay hội đồng bang. Từ này rất phổ biến trong tin tức, nhất là tiếng Anh Mỹ: lawmakers voted to raise taxes. Nó đơn giản hơn legislator và không liên quan đến việc đại diện thân chủ như lawyer. Thường dùng ở số nhiều."
+ },
+ "legally": {
+  "mis": [
+   {
+    "w": "The contract is legal binding.",
+    "r": "The contract is legally binding.",
+    "why": "Cần trạng từ trước tính từ binding."
+   },
+   {
+    "w": "She is legitimately blind, so she cannot drive.",
+    "r": "She is legally blind, so she cannot drive.",
+    "why": "Legally blind là cụm cố định chỉ mức thị lực kém theo định nghĩa pháp lý."
+   }
+  ],
+  "u": "Legally nghĩa là theo luật, hoặc theo cách luật cho phép hay yêu cầu. Nó thường đứng trước tính từ hoặc phân từ: legally binding, legally required, legally entitled. Nó cũng xuất hiện trong cụm cố định như legally blind. Lawfully trang trọng hơn, còn legitimately có thể nghĩa là chính đáng hay thật sự, không chỉ là luật cho phép."
+ },
+ "lessee": {
+  "mis": [
+   {
+    "w": "The lessee owns the building and rents it out.",
+    "r": "The lessor owns the building and rents it out.",
+    "why": "Lessor là người sở hữu và cho thuê; lessee là người thuê."
+   },
+   {
+    "w": "He is the lessee for the apartment.",
+    "r": "He is the lessee of the apartment.",
+    "why": "Dùng of sau lessee để nêu tài sản được thuê."
+   }
+  ],
+  "u": "Lessee là người hay công ty thuê tài sản, thiết bị hoặc đất theo hợp đồng thuê và trả tiền cho chủ. Từ này xuất hiện trong hợp đồng và luật tài sản, đi cặp với lessor, người sở hữu và cho thuê. Trong lời nói thường ngày người ta dùng tenant hoặc renter. Lessee có thể là doanh nghiệp chứ không chỉ cá nhân, và thường phải theo quy định của hợp đồng về sửa chữa."
+ },
+ "liquidate": {
+  "mis": [
+   {
+    "w": "They liquified all their assets to pay the debts.",
+    "r": "They liquidated all their assets to pay the debts.",
+    "why": "Liquefy nghĩa là hóa lỏng; liquidate nghĩa là bán tài sản lấy tiền mặt."
+   },
+   {
+    "w": "The company liquidated by its creditors.",
+    "r": "The company was liquidated by its creditors.",
+    "why": "Công ty bị người khác đóng cần dạng bị động was liquidated."
+   }
+  ],
+  "u": "Trong kinh doanh, liquidate nghĩa là đóng một công ty và bán tài sản để trả nợ. Nhà đầu tư cũng liquidate cổ phiếu hay các khoản nắm giữ khác khi chuyển chúng thành tiền mặt. Công ty bị liquidated, thường sau phá sản, và một liquidator quản lý quá trình đó. Đừng dùng nó cho nghĩa vật lý là hóa lỏng; động từ cho nghĩa đó là liquefy."
+ },
+ "lucrative": {
+  "mis": [
+   {
+    "w": "He found a lucritive job abroad.",
+    "r": "He found a lucrative job abroad.",
+    "why": "Từ này viết là lucrative, có chữ a ở âm tiết thứ hai."
+   },
+   {
+    "w": "She has a lucrative friendship with her teacher.",
+    "r": "She has a rewarding friendship with her teacher.",
+    "why": "Lucrative chỉ nói về việc kiếm tiền; rewarding bao gồm cả lợi ích phi tài chính."
+   }
+  ],
+  "u": "Lucrative mô tả một công việc, giao dịch, việc kinh doanh hay thị trường mang lại nhiều tiền. Đây là tính từ cho những cơ hội kiếm tiền: a lucrative contract. Từ này trang trọng hơn profitable và luôn nói về lợi ích tài chính nên không hợp với sự hài lòng hay tình bạn. Highly lucrative là một cụm kết hợp phổ biến."
+ },
+ "magnetism": {
+  "mis": [
+   {
+    "w": "Magnetisms is studied in physics.",
+    "r": "Magnetism is studied in physics.",
+    "why": "Magnetism không đếm được nên không có số nhiều và đi với động từ số ít."
+   },
+   {
+    "w": "He has a great magnetic that attracts people.",
+    "r": "He has great magnetism that attracts people.",
+    "why": "Sau từ hạn định cần danh từ magnetism chứ không phải tính từ magnetic."
+   }
+  ],
+  "u": "Magnetism là lực vật lý khiến nam châm hút sắt, đồng thời là ngành khoa học nghiên cứu nó: the Earth's magnetism. Đây là danh từ không đếm được nên không thể thay bằng magnetic. Nghĩa bóng, personal magnetism hay animal magnetism chỉ sức hút mạnh mẽ đối với người khác, thường mang ý ngưỡng mộ. Tính từ là magnetic."
+ },
+ "midday": {
+  "mis": [
+   {
+    "w": "I will see you in midday.",
+    "r": "I will see you at midday.",
+    "why": "Dùng at với midday, giống các mốc giờ khác."
+   },
+   {
+    "w": "She slept until the midday.",
+    "r": "She slept until midday.",
+    "why": "Midday dùng không có mạo từ sau until hoặc at."
+   }
+  ],
+  "u": "Midday là giữa ngày, khoảng mười hai giờ và vài giờ xung quanh. Người ta nói at midday, around midday hay by midday, không có mạo từ. Nó thường đi với heat hoặc sun, như the midday sun. Noon chính xác hơn, nghĩa là đúng mười hai giờ trưa, còn midday thoáng hơn. Trái nghĩa là midnight."
+ },
+ "mollify": {
+  "mis": [
+   {
+    "w": "She mollified to her angry boss.",
+    "r": "She mollified her angry boss.",
+    "why": "Mollify là ngoại động từ, nhận tân ngữ trực tiếp, không có giới từ."
+   },
+   {
+    "w": "I tried to mollify the problem.",
+    "r": "I tried to solve the problem.",
+    "why": "Mollify dùng cho cơn giận hay cảm xúc của người, không dùng cho vấn đề."
+   }
+  ],
+  "u": "Mollify nghĩa là làm một người đang giận hay buồn bình tĩnh lại, thường bằng cách cho họ điều gì đó hoặc nói đúng lời. Từ này hợp với người hoặc cảm xúc: mollify the crowd, mollify his anger. Giọng trang trọng và hơi văn chương. Placate gần như giống hệt, còn appease có thể gợi ý nhượng bộ yêu sách. Bạn không thể mollify một vấn đề."
+ },
+ "monastery": {
+  "mis": [
+   {
+    "w": "He lives in monastery.",
+    "r": "He lives in a monastery.",
+    "why": "Danh từ đếm được số ít cần có mạo từ."
+   },
+   {
+    "w": "We visited an old monastry in Tibet.",
+    "r": "We visited an old monastery in Tibet.",
+    "why": "Từ này viết là monastery, có chữ e sau t."
+   }
+  ],
+  "u": "Monastery là tòa nhà hoặc cộng đồng nơi các tu sĩ sống tách khỏi xã hội thường ngày, cùng cầu nguyện, học tập và làm việc. Từ này dùng cho nhiều tôn giáo nên có thể nói a Buddhist monastery hoặc a Christian monastery. Abbey là tu viện Kitô giáo do một viện trưởng đứng đầu. Convent là từ thường dùng cho nữ tu trong nhiều ngữ cảnh."
+ },
+ "naively": {
+  "mis": [
+   {
+    "w": "She naive believed the stranger.",
+    "r": "She naively believed the stranger.",
+    "why": "Cần trạng từ để bổ nghĩa cho động từ believed."
+   },
+   {
+    "w": "He trusted naively the salesman.",
+    "r": "He naively trusted the salesman.",
+    "why": "Không đặt trạng từ giữa động từ và tân ngữ; đặt nó trước động từ."
+   }
+  ],
+  "u": "Naively mô tả cách ai đó hành động hoặc tin tưởng vì thiếu kinh nghiệm và mong người khác trung thực hay mọi việc suôn sẻ. Thường mang ý chê nhẹ: naively assumed, naively trusted. Nó hay đứng trước động từ. Innocently có thể trung tính hoặc tích cực, còn gullibly nói ai đó quá dễ bị lừa."
+ },
+ "nationalize": {
+  "mis": [
+   {
+    "w": "The government nationalized to the bank.",
+    "r": "The government nationalized the bank.",
+    "why": "Nationalize là ngoại động từ và nhận tân ngữ trực tiếp."
+   },
+   {
+    "w": "The state nationalized the airline and sold it to private investors.",
+    "r": "The state privatized the airline and sold it to private investors.",
+    "why": "Nationalize đưa công ty về tay nhà nước; privatize thì ngược lại."
+   }
+  ],
+  "u": "Nationalize nghĩa là chính phủ nắm quyền kiểm soát một công ty tư nhân hay cả một ngành, thường là ngân hàng, đường sắt hay công ty năng lượng. Chủ sở hữu thường được bồi thường. Danh từ là nationalization, trái nghĩa là privatize. Anh-Anh còn viết là nationalise. Đôi khi nó có nghĩa làm cho thứ gì mang tính quốc gia, nhưng nghĩa này hiếm."
+ },
+ "necropolis": {
+  "mis": [
+   {
+    "w": "Millions of people live in the necropolis of Tokyo.",
+    "r": "Millions of people live in the metropolis of Tokyo.",
+    "why": "Necropolis là thành phố của người chết; metropolis là thành phố lớn của người sống."
+   },
+   {
+    "w": "Archaeologists found an necropolis near the hill.",
+    "r": "Archaeologists found a necropolis near the hill.",
+    "why": "Dùng a trước âm phụ âm, nên là a necropolis."
+   }
+  ],
+  "u": "Necropolis là khu chôn cất rộng lớn, nhất là khu cổ có nhiều lăng mộ, thường nằm ngoài thành phố: the necropolis of Giza. Tên gọi xuất phát từ tiếng Hy Lạp, nghĩa là thành phố của người chết. Các nhà khảo cổ và hướng dẫn viên dùng từ này nhiều hơn cemetery, vốn là từ thông thường. Số nhiều là necropolises. Đừng nhầm với metropolis."
+ },
+ "nod": {
+  "mis": [
+   {
+    "w": "They nodded each other.",
+    "r": "They nodded to each other.",
+    "why": "Nod cần to hoặc at trước người bạn chào."
+   },
+   {
+    "w": "He nodded off in agreement.",
+    "r": "He nodded in agreement.",
+    "why": "Nod off nghĩa là ngủ gật nên không thể diễn tả sự đồng ý."
+   }
+  ],
+  "u": "Nod nghĩa là gật đầu lên xuống, thường để nói có, đồng ý hoặc chào ai đó: she nodded in agreement. Bạn có thể nod to hoặc nod at một người. Cụm động từ nod off nghĩa là ngủ gật ngoài ý muốn nên có nghĩa hoàn toàn khác. Nod your head vẫn đúng, nhưng chỉ nói nod thì tự nhiên hơn."
+ },
+ "nostril": {
+  "mis": [
+   {
+    "w": "I breathe through my nostril.",
+    "r": "I breathe through my nostrils.",
+    "why": "Con người có hai lỗ nên dạng số nhiều nostrils là lựa chọn thông thường."
+   },
+   {
+    "w": "Water came out of his nose holes.",
+    "r": "Water came out of his nostrils.",
+    "why": "Tên chuẩn cho các lỗ của mũi là nostrils."
+   }
+  ],
+  "u": "Nostril là một trong hai lỗ ở mũi để bạn thở và ngửi. Thường dùng ở số nhiều vì con người có hai lỗ: she flared her nostrils. Ở số ít nó chỉ một bên, như the left nostril. Từ này được dùng trong y học, giải phẫu lẫn lời nói thường ngày. Từ khoa học naris hiếm gặp ngoài sinh học."
+ },
+ "obedient": {
+  "mis": [
+   {
+    "w": "The child is obedient with his parents.",
+    "r": "The child is obedient to his parents.",
+    "why": "Obedient đi với to để chỉ người ra lệnh."
+   },
+   {
+    "w": "She is a very obey girl.",
+    "r": "She is a very obedient girl.",
+    "why": "Obey là động từ; tính từ đứng trước danh từ là obedient."
+   }
+  ],
+  "u": "Obedient mô tả người hay con vật làm theo lời người có quyền, như đứa trẻ với cha mẹ hay con chó với chủ: an obedient child. Với thú cưng thường mang nghĩa tích cực, nhưng với người không bao giờ phản biện mệnh lệnh thì có thể hàm ý chê. Động từ là obey và danh từ là obedience. Docile còn thêm ý dễ bị điều khiển."
+ },
+ "offhand": {
+  "mis": [
+   {
+    "w": "I don't know offhandly.",
+    "r": "I don't know offhand.",
+    "why": "Offhand đã là trạng từ và không có dạng -ly."
+   },
+   {
+    "w": "Do you have a pen offhand?",
+    "r": "Do you have a pen on hand?",
+    "why": "On hand nghĩa là có sẵn; offhand nghĩa là không chuẩn bị trước."
+   }
+  ],
+  "u": "Là trạng từ, offhand nghĩa là không có thời gian suy nghĩ hay kiểm tra, nên câu trả lời đến thẳng từ trí nhớ: I can't say offhand. Người nói thường đặt nó ở đầu hoặc cuối câu. Từ này thân mật và dễ nhầm với on hand, nghĩa là có sẵn. Tính từ offhand, như trong an offhand remark, cũng có thể nghe thô lỗ hay cẩu thả."
+ },
+ "optimist": {
+  "mis": [
+   {
+    "w": "He is very optimist.",
+    "r": "He is a real optimist.",
+    "why": "Optimist là danh từ và cần mạo từ; tính từ là optimistic."
+   },
+   {
+    "w": "I am an optimist person.",
+    "r": "I am an optimistic person.",
+    "why": "Danh từ không thể bổ nghĩa cho danh từ ở đây; dùng tính từ optimistic."
+   }
+  ],
+  "u": "Optimist là người mong điều tốt đẹp xảy ra và nhìn vào mặt tươi sáng của tình huống. Đây là danh từ nên đi sau a hoặc an: she is an optimist. Tính từ là optimistic và phẩm chất là optimism. Trái nghĩa là pessimist. A cautious optimist là người hy vọng điều tốt nhất nhưng thừa nhận vấn đề vẫn có thể xảy ra."
+ },
+ "ounce": {
+  "mis": [
+   {
+    "w": "The recipe needs eight ounce flour.",
+    "r": "The recipe needs eight ounces of flour.",
+    "why": "Danh từ ở số nhiều sau eight và cần of trước chất được đo."
+   },
+   {
+    "w": "She didn't show an once of fear.",
+    "r": "She didn't show an ounce of fear.",
+    "why": "Từ đúng là ounce có chữ u; once là từ khác."
+   }
+  ],
+  "u": "Ounce là đơn vị khối lượng bằng khoảng hai mươi tám gam, dùng trong nấu ăn và cho kim loại quý; fluid ounce là đơn vị đo chất lỏng. Ký hiệu là oz. Nghĩa bóng, nó chỉ một lượng nhỏ, như not an ounce of pity. Dùng ounces sau số đếm và of trước vật liệu, như two ounces of gold."
+ },
+ "oust": {
+  "mis": [
+   {
+    "w": "He was ousted of his post.",
+    "r": "He was ousted from his post.",
+    "why": "Oust đi với from trước chức vụ hay nơi ai đó mất."
+   },
+   {
+    "w": "The leader ousted by the army.",
+    "r": "The leader was ousted by the army.",
+    "why": "Câu bị động cần động từ be trước phân từ."
+   }
+  ],
+  "u": "Oust nghĩa là buộc ai đó rời khỏi công việc, vị trí quyền lực hay một nơi, thường trái ý họ và đôi khi đột ngột: shareholders ousted the CEO. Từ này phổ biến trong tin chính trị và kinh doanh. Mẫu thường gặp là oust someone from something. Nó mạnh hơn remove và thường hàm ý có tranh giành. Danh từ là ouster."
+ },
+ "overcoat": {
+  "mis": [
+   {
+    "w": "He wore a overcoat in the snow.",
+    "r": "He wore an overcoat in the snow.",
+    "why": "Dùng an trước âm nguyên âm như overcoat."
+   },
+   {
+    "w": "He bought a new over coat.",
+    "r": "He bought a new overcoat.",
+    "why": "Overcoat được viết liền thành một từ."
+   }
+  ],
+  "u": "Overcoat là áo khoác dài, ấm mặc ngoài các quần áo khác khi trời lạnh, thường dài tới đầu gối hoặc hơn. Nó trang trọng và dày hơn jacket, thường làm bằng len: a dark overcoat. Người ta nói wear, put on hoặc take off an overcoat. Coat là từ chung, còn topcoat là từ tương tự ở một số vùng."
+ },
+ "overemphasize": {
+  "mis": [
+   {
+    "w": "The report overemphasizes on the cost.",
+    "r": "The report overemphasizes the cost.",
+    "why": "Overemphasize là ngoại động từ nên không có giới từ theo sau."
+   },
+   {
+    "w": "They overemphasized too much the risks.",
+    "r": "They overemphasized the risks.",
+    "why": "Tiền tố over- đã có nghĩa quá mức nên too much là lặp ý."
+   }
+  ],
+  "u": "Overemphasize nghĩa là dành cho điều gì nhiều tầm quan trọng hay sự chú ý hơn mức nó đáng có: overemphasize the risks. Đây là ngoại động từ nên tân ngữ theo ngay sau. Người viết Anh thường dùng overemphasise. Thành ngữ it cannot be overemphasized mang nghĩa tích cực, vì nó có nghĩa là điều gì cực kỳ quan trọng. Exaggerate là nói sự việc lớn hơn thực tế."
+ },
+ "pact": {
+  "mis": [
+   {
+    "w": "They did a pact to share the profits.",
+    "r": "They made a pact to share the profits.",
+    "why": "Động từ đi với pact là make, không phải do."
+   },
+   {
+    "w": "The pact among the two companies lasted ten years.",
+    "r": "The pact between the two companies lasted ten years.",
+    "why": "Dùng between cho đúng hai bên."
+   }
+  ],
+  "u": "Pact là thỏa thuận chính thức giữa người, nhóm hoặc quốc gia, thường bằng văn bản hoặc lời hứa trang trọng: a peace pact, a pact to share research. Người ta make, sign, seal hoặc break a pact. Nó cũng có thể là lời hứa bí mật giữa bạn bè. Nghe nghiêm trọng hơn deal và ít chuyên môn hơn treaty, vốn thường giữa các quốc gia."
+ },
+ "patrimony": {
+  "mis": [
+   {
+    "w": "They celebrated their patrimony at the church.",
+    "r": "They celebrated their matrimony at the church.",
+    "why": "Patrimony là thứ được thừa kế; matrimony nghĩa là hôn nhân."
+   },
+   {
+    "w": "The museum protects the national patrimonial.",
+    "r": "The museum protects the national patrimony.",
+    "why": "Patrimonial là tính từ; danh từ sau the là patrimony."
+   }
+  ],
+  "u": "Patrimony là từ trang trọng chỉ tài sản hay quyền thừa hưởng từ cha hoặc tổ tiên, hoặc di sản văn hóa của một quốc gia: the national patrimony. Từ này ít phổ biến hơn inheritance và xuất hiện trong luật, lịch sử và các bản dịch từ tiếng Pháp hay Tây Ban Nha. Một người có thể squander their patrimony. Đừng nhầm với matrimony, nghĩa là hôn nhân."
+ },
+ "payback": {
+  "mis": [
+   {
+    "w": "The payback is five year.",
+    "r": "The payback is five years.",
+    "why": "Khoảng thời gian dài hơn một năm cần số nhiều years."
+   },
+   {
+    "w": "The pay back period is short.",
+    "r": "The payback period is short.",
+    "why": "Khi là danh từ hay bổ nghĩa, payback viết liền; pay back là động từ."
+   }
+  ],
+  "u": "Trong kinh doanh và tài chính, payback là thời gian một khoản đầu tư cần để thu lại số tiền đã bỏ ra: a payback of six years. Payback period là thước đo cơ bản khi so sánh các dự án. Trong lời nói thân mật, từ này còn nghĩa là sự trả thù, như payback for an insult, nhưng đó không phải nghĩa ở đây. Pay back có khoảng trắng là động từ."
+ },
+ "pebble": {
+  "mis": [
+   {
+    "w": "The beach is covered with pebble.",
+    "r": "The beach is covered with pebbles.",
+    "why": "Bãi biển có nhiều viên đá nên dùng số nhiều pebbles."
+   },
+   {
+    "w": "She picked up a flat peble.",
+    "r": "She picked up a flat pebble.",
+    "why": "Pebble viết với hai chữ b, không phải một."
+   }
+  ],
+  "u": "Pebble là viên đá nhỏ, nhẵn, thường được nước mài tròn trên bãi biển hay lòng sông. Đây là danh từ đếm được: collect pebbles, skim a pebble across a lake. Pebble beach mô tả bờ biển toàn đá nhỏ chứ không phải cát. Nó nhỏ hơn rock và nhẹ nhàng hơn stone, và thường gợi sự dễ thương hay vô hại."
+ },
+ "peg": {
+  "mis": [
+   {
+    "w": "The country has a peg at the dollar.",
+    "r": "The country has a peg to the dollar.",
+    "why": "Peg tiền tệ gắn với đồng tiền khác bằng giới từ to."
+   },
+   {
+    "w": "The central bank ended the currency pegg.",
+    "r": "The central bank ended the currency peg.",
+    "why": "Peg viết với một chữ g."
+   }
+  ],
+  "u": "Trong kinh tế, peg là tỷ giá cố định gắn một đồng tiền với đồng tiền khác hoặc với vàng: a peg to the dollar. Chính phủ có thể bảo vệ, từ bỏ hoặc điều chỉnh một peg. Cùng từ đó còn chỉ những vật nhỏ dùng để treo hay cố định đồ, như tent peg, và xuất hiện trong thành ngữ như take someone down a peg."
+ },
+ "perilously": {
+  "mis": [
+   {
+    "w": "The economy is perilously for collapse.",
+    "r": "The economy is perilously close to collapse.",
+    "why": "Perilously cần close hoặc near và giới từ to ở đây."
+   },
+   {
+    "w": "Tom was perilous close to the edge.",
+    "r": "Tom was perilously close to the edge.",
+    "why": "Cần trạng từ để bổ nghĩa cho tính từ close."
+   }
+  ],
+  "u": "Perilously nghĩa là theo cách đầy nguy hiểm hoặc có nguy cơ gây hại lớn. Thường theo sau là close, near, low hoặc thin: perilously close to the edge. Giọng điệu kịch tính và hơi văn chương, hay gặp trong tin tức và tiểu thuyết. Dangerously là từ thường ngày đơn giản, còn precariously nhấn vào vị trí bấp bênh có thể sớm sụp đổ."
+ }
+}

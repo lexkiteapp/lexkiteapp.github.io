@@ -1,0 +1,827 @@
+{
+ "viewpoint": {
+  "ipaUS": "/ˈvjuːpɔɪnt/",
+  "col": [
+   "from my viewpoint",
+   "a different viewpoint",
+   "a viewpoint on",
+   "consider every viewpoint",
+   "from a legal viewpoint",
+   "share a viewpoint"
+  ],
+  "syn": [
+   "standpoint",
+   "perspective",
+   "outlook",
+   "angle"
+  ]
+ },
+ "vitreous": {
+  "ipaUS": "/ˈvɪtriəs/",
+  "col": [
+   "vitreous enamel",
+   "vitreous humor",
+   "vitreous china",
+   "vitreous body",
+   "vitreous silica",
+   "vitreous luster"
+  ],
+  "syn": [
+   "glassy",
+   "glasslike",
+   "hyaline"
+  ]
+ },
+ "voice": {
+  "ipaUS": "/vɔɪs/",
+  "col": [
+   "raise your voice",
+   "lose your voice",
+   "in a loud voice",
+   "a singing voice",
+   "the voice of reason",
+   "speak in a low voice"
+  ],
+  "syn": [
+   "speech",
+   "tone",
+   "utterance"
+  ]
+ },
+ "wave": {
+  "ipaUS": "/weɪv/",
+  "col": [
+   "a big wave",
+   "a heat wave",
+   "a wave of panic",
+   "ride a wave",
+   "crashing waves",
+   "a wave of protests"
+  ],
+  "syn": [
+   "breaker",
+   "billow",
+   "surge",
+   "swell"
+  ]
+ },
+ "weak": {
+  "ipaUS": "/wiːk/",
+  "col": [
+   "weak tea",
+   "a weak signal",
+   "a weak point",
+   "a weak economy",
+   "feel weak",
+   "a weak argument",
+   "weak and tired"
+  ],
+  "syn": [
+   "feeble",
+   "frail",
+   "delicate"
+  ]
+ },
+ "weight": {
+  "ipaUS": "/weɪt/",
+  "col": [
+   "lose weight",
+   "gain weight",
+   "put on weight",
+   "watch your weight",
+   "a heavy weight",
+   "the weight of evidence"
+  ],
+  "syn": [
+   "heaviness",
+   "mass",
+   "load",
+   "burden"
+  ]
+ },
+ "wet": {
+  "ipaUS": "/wet/",
+  "col": [
+   "soaking wet",
+   "wet weather",
+   "a wet floor",
+   "wet hair",
+   "a wet towel",
+   "the wet season",
+   "get wet"
+  ],
+  "syn": [
+   "damp",
+   "soaked",
+   "moist",
+   "soggy"
+  ]
+ },
+ "wheel": {
+  "ipaUS": "/wiːl/",
+  "col": [
+   "a front wheel",
+   "a spare wheel",
+   "a steering wheel",
+   "behind the wheel",
+   "turn the wheel",
+   "reinvent the wheel"
+  ],
+  "syn": [
+   "roller",
+   "caster"
+  ]
+ },
+ "while": {
+  "ipaUS": "/waɪl/",
+  "col": [
+   "while you were out",
+   "while waiting for",
+   "while it lasts",
+   "while at work",
+   "while I think of it",
+   "strike while the iron is hot"
+  ],
+  "syn": [
+   "as",
+   "whereas",
+   "when",
+   "whilst"
+  ]
+ },
+ "wide": {
+  "ipaUS": "/waɪd/",
+  "col": [
+   "a wide range of",
+   "wide open",
+   "a wide variety",
+   "wide awake",
+   "a wide gap",
+   "a wide smile"
+  ],
+  "syn": [
+   "broad",
+   "extensive",
+   "spacious",
+   "expansive"
+  ]
+ },
+ "winch": {
+  "ipaUS": "/wɪntʃ/",
+  "col": [
+   "an electric winch",
+   "a winch cable",
+   "use a winch",
+   "a winch motor",
+   "an anchor winch",
+   "a hand winch"
+  ],
+  "syn": [
+   "windlass",
+   "hoist",
+   "capstan"
+  ]
+ },
+ "windy": {
+  "ipaUS": "/ˈwɪndi/",
+  "col": [
+   "a windy day",
+   "windy weather",
+   "a windy night",
+   "windy and cold",
+   "a windy coast",
+   "the Windy City"
+  ],
+  "syn": [
+   "breezy",
+   "blustery",
+   "gusty"
+  ]
+ },
+ "wish": {
+  "ipaUS": "/wɪʃ/",
+  "col": [
+   "wish for",
+   "wish someone luck",
+   "wish upon a star",
+   "I wish I could",
+   "wish someone well",
+   "wish to leave"
+  ],
+  "syn": [
+   "want",
+   "desire",
+   "long",
+   "yearn"
+  ]
+ },
+ "wood": {
+  "ipaUS": "/wʊd/",
+  "col": [
+   "made of wood",
+   "a piece of wood",
+   "dry wood",
+   "chop wood",
+   "touch wood",
+   "out of the woods"
+  ],
+  "syn": [
+   "timber",
+   "lumber"
+  ]
+ },
+ "wooden": {
+  "ipaUS": "/ˈwʊdn/",
+  "col": [
+   "a wooden spoon",
+   "a wooden floor",
+   "a wooden bench",
+   "a wooden door",
+   "a wooden box",
+   "a wooden chair",
+   "a wooden leg"
+  ],
+  "syn": [
+   "timber",
+   "wood"
+  ]
+ },
+ "would": {
+  "ipaUS": "/wʊd/",
+  "col": [
+   "would like to",
+   "would rather",
+   "would you mind",
+   "I would say",
+   "would have been",
+   "it would seem"
+  ],
+  "syn": [
+   "could",
+   "will",
+   "might"
+  ]
+ },
+ "yet": {
+  "ipaUS": "/jet/",
+  "col": [
+   "not yet",
+   "yet again",
+   "has yet to",
+   "as yet",
+   "yet another",
+   "the best yet"
+  ],
+  "syn": [
+   "so far",
+   "thus far",
+   "until now",
+   "up to now"
+  ]
+ },
+ "accrual": {
+  "ipaUS": "/əˈkruːəl/",
+  "col": [
+   "interest accrual",
+   "accrual accounting",
+   "accrual of interest",
+   "accrual of benefits",
+   "leave accrual",
+   "an accrual rate"
+  ],
+  "syn": [
+   "accumulation",
+   "buildup"
+  ]
+ },
+ "accrue": {
+  "ipaUS": "/əˈkruː/",
+  "col": [
+   "interest accrues",
+   "accrue benefits",
+   "accrue over time",
+   "accrued interest",
+   "accrued vacation",
+   "accrue to someone"
+  ],
+  "syn": [
+   "accumulate",
+   "build up",
+   "mount up",
+   "grow"
+  ]
+ },
+ "alas": {
+  "ipaUS": "/əˈlæs/",
+  "col": [
+   "alas, too late",
+   "but alas",
+   "alas for the lost",
+   "alas, it was not to be",
+   "alas, I cannot"
+  ],
+  "syn": [
+   "unfortunately",
+   "sadly",
+   "regrettably",
+   "unhappily"
+  ]
+ },
+ "altruism": {
+  "ipaUS": "/ˈæltruɪzəm/",
+  "col": [
+   "pure altruism",
+   "an act of altruism",
+   "show altruism",
+   "selfless altruism",
+   "motivated by altruism",
+   "genuine altruism"
+  ],
+  "syn": [
+   "selflessness",
+   "generosity",
+   "kindness",
+   "unselfishness"
+  ]
+ },
+ "analytic": {
+  "ipaUS": "/ˌænəˈlɪtɪk/",
+  "col": [
+   "analytic skills",
+   "an analytic approach",
+   "analytic thinking",
+   "an analytic mind",
+   "analytic philosophy",
+   "an analytic method"
+  ],
+  "syn": [
+   "analytical",
+   "logical",
+   "methodical",
+   "rational"
+  ]
+ },
+ "annum": {
+  "ipaUS": "/ˈænəm/",
+  "col": [
+   "per annum",
+   "pounds per annum",
+   "interest per annum",
+   "dollars per annum",
+   "growth per annum",
+   "salary per annum"
+  ],
+  "syn": [
+   "year",
+   "twelvemonth"
+  ]
+ },
+ "archbishop": {
+  "ipaUS": "/ɑːrtʃˈbɪʃəp/",
+  "col": [
+   "the Archbishop of Canterbury",
+   "appoint an archbishop",
+   "the archbishop said",
+   "a Catholic archbishop",
+   "an Anglican archbishop",
+   "a retired archbishop"
+  ],
+  "syn": [
+   "primate",
+   "metropolitan",
+   "prelate"
+  ]
+ },
+ "armament": {
+  "ipaUS": "/ˈɑːrməmənt/",
+  "col": [
+   "main armament",
+   "gun armament",
+   "nuclear armament",
+   "the armament industry",
+   "secondary armament",
+   "armament factory"
+  ],
+  "syn": [
+   "weaponry",
+   "arms",
+   "weapons",
+   "ordnance"
+  ]
+ },
+ "asap": {
+  "ipaUS": "/ˌeɪˌeseɪˈpiː/",
+  "col": [
+   "reply ASAP",
+   "call me ASAP",
+   "need it ASAP",
+   "send it ASAP",
+   "ASAP, please",
+   "finish ASAP"
+  ],
+  "syn": [
+   "urgently",
+   "immediately",
+   "promptly",
+   "quickly"
+  ]
+ },
+ "audacious": {
+  "ipaUS": "/ɑːˈdeɪʃəs/",
+  "col": [
+   "an audacious plan",
+   "an audacious attempt",
+   "an audacious claim",
+   "an audacious move",
+   "an audacious goal",
+   "an audacious idea"
+  ],
+  "syn": [
+   "daring",
+   "bold",
+   "fearless",
+   "brazen"
+  ]
+ },
+ "backyard": {
+  "ipaUS": "/ˈbækjɑːrd/",
+  "col": [
+   "in the backyard",
+   "a large backyard",
+   "a backyard barbecue",
+   "a backyard garden",
+   "my own backyard",
+   "a backyard pool"
+  ],
+  "syn": [
+   "yard",
+   "back garden"
+  ]
+ },
+ "baseline": {
+  "ipaUS": "/ˈbeɪslaɪn/",
+  "col": [
+   "baseline data",
+   "a baseline measurement",
+   "a baseline level",
+   "establish a baseline",
+   "above the baseline",
+   "a baseline survey"
+  ],
+  "syn": [
+   "benchmark",
+   "standard",
+   "yardstick",
+   "reference point"
+  ]
+ },
+ "battalion": {
+  "ipaUS": "/bəˈtæljən/",
+  "col": [
+   "an infantry battalion",
+   "a battalion commander",
+   "a battalion of",
+   "command a battalion",
+   "join a battalion",
+   "a tank battalion"
+  ],
+  "syn": [
+   "unit",
+   "detachment"
+  ]
+ },
+ "birthplace": {
+  "ipaUS": "/ˈbɜːrθpleɪs/",
+  "col": [
+   "the birthplace of",
+   "his birthplace",
+   "a famous birthplace",
+   "the birthplace of jazz",
+   "visit someone's birthplace",
+   "her humble birthplace"
+  ],
+  "syn": [
+   "place of birth",
+   "cradle",
+   "origin"
+  ]
+ },
+ "bookmark": {
+  "ipaUS": "/ˈbʊkmɑːrk/",
+  "col": [
+   "add a bookmark",
+   "a leather bookmark",
+   "a browser bookmark",
+   "bookmark a page",
+   "bookmark this site",
+   "place a bookmark"
+  ],
+  "syn": [
+   "marker",
+   "tab"
+  ]
+ },
+ "brave": {
+  "ipaUS": "/breɪv/",
+  "col": [
+   "a brave decision",
+   "be brave",
+   "a brave man",
+   "put on a brave face",
+   "a brave soldier",
+   "brave the cold",
+   "brave new world"
+  ],
+  "syn": [
+   "courageous",
+   "fearless",
+   "bold",
+   "heroic",
+   "valiant"
+  ]
+ },
+ "breakable": {
+  "ipaUS": "/ˈbreɪkəbl/",
+  "col": [
+   "highly breakable",
+   "breakable items",
+   "fragile and breakable",
+   "breakable glass",
+   "easily breakable",
+   "a breakable vase"
+  ],
+  "syn": [
+   "fragile",
+   "delicate",
+   "brittle",
+   "frangible"
+  ]
+ },
+ "bribe": {
+  "ipaUS": "/braɪb/",
+  "col": [
+   "take a bribe",
+   "accept a bribe",
+   "offer a bribe",
+   "pay a bribe",
+   "demand a bribe",
+   "refuse a bribe"
+  ],
+  "syn": [
+   "kickback",
+   "payoff",
+   "backhander",
+   "sweetener",
+   "inducement"
+  ]
+ },
+ "bull": {
+  "ipaUS": "/bʊl/",
+  "col": [
+   "a bull market",
+   "a bull run",
+   "a bull and a bear",
+   "a bull in a china shop",
+   "take the bull by the horns",
+   "a charging bull"
+  ],
+  "syn": [
+   "speculator",
+   "optimist"
+  ]
+ },
+ "bulwark": {
+  "ipaUS": "/ˈbʊlwərk/",
+  "col": [
+   "a bulwark against",
+   "a bulwark of freedom",
+   "a bulwark of defence",
+   "stand as a bulwark",
+   "a bulwark of democracy",
+   "serve as a bulwark"
+  ],
+  "syn": [
+   "wall",
+   "rampart",
+   "bastion",
+   "fortification"
+  ]
+ },
+ "bust": {
+  "ipaUS": "/bʌst/",
+  "col": [
+   "go bust",
+   "bust a myth",
+   "bust out",
+   "bust a gut",
+   "bust up",
+   "bust a move"
+  ],
+  "syn": [
+   "break",
+   "smash",
+   "crack"
+  ]
+ },
+ "cartoon": {
+  "ipaUS": "/kɑːrˈtuːn/",
+  "col": [
+   "a cartoon strip",
+   "a political cartoon",
+   "a cartoon character",
+   "watch cartoons",
+   "a newspaper cartoon",
+   "an animated cartoon"
+  ],
+  "syn": [
+   "caricature",
+   "comic strip",
+   "sketch",
+   "animation"
+  ]
+ },
+ "census": {
+  "ipaUS": "/ˈsensəs/",
+  "col": [
+   "a population census",
+   "take a census",
+   "census data",
+   "a national census",
+   "conduct a census",
+   "a census bureau"
+  ],
+  "syn": [
+   "headcount",
+   "count",
+   "survey",
+   "tally"
+  ]
+ },
+ "centralize": {
+  "ipaUS": "/ˈsentrəlaɪz/",
+  "col": [
+   "centralize control",
+   "centralize power",
+   "centralize decision-making",
+   "centralize operations",
+   "centralize data",
+   "a highly centralized system"
+  ],
+  "syn": [
+   "concentrate",
+   "consolidate",
+   "unify"
+  ]
+ },
+ "cessation": {
+  "ipaUS": "/seˈseɪʃn/",
+  "col": [
+   "the cessation of hostilities",
+   "the cessation of payments",
+   "a sudden cessation",
+   "a complete cessation",
+   "smoking cessation",
+   "a cessation of work"
+  ],
+  "syn": [
+   "ending",
+   "halt",
+   "stop",
+   "end",
+   "termination"
+  ]
+ },
+ "cheaply": {
+  "ipaUS": "/ˈtʃiːpli/",
+  "col": [
+   "buy cheaply",
+   "produce cheaply",
+   "live cheaply",
+   "sold cheaply",
+   "travel cheaply",
+   "eat cheaply"
+  ],
+  "syn": [
+   "inexpensively",
+   "economically",
+   "affordably"
+  ]
+ },
+ "cheerfully": {
+  "ipaUS": "/ˈtʃɪrfəli/",
+  "col": [
+   "said cheerfully",
+   "smile cheerfully",
+   "work cheerfully",
+   "greet someone cheerfully",
+   "cheerfully admit",
+   "cheerfully ignore"
+  ],
+  "syn": [
+   "happily",
+   "merrily",
+   "brightly",
+   "gaily"
+  ]
+ },
+ "chronologically": {
+  "ipaUS": "/ˌkrɑːnəˈlɑːdʒɪkli/",
+  "col": [
+   "listed chronologically",
+   "arranged chronologically",
+   "ordered chronologically",
+   "organized chronologically",
+   "chronologically speaking"
+  ],
+  "syn": [
+   "sequentially",
+   "in sequence",
+   "successively"
+  ]
+ },
+ "circumspect": {
+  "ipaUS": "/ˈsɜːrkəmspekt/",
+  "col": [
+   "remain circumspect",
+   "be circumspect about",
+   "circumspect behavior",
+   "a circumspect approach",
+   "circumspect in his dealings",
+   "a circumspect manner"
+  ],
+  "syn": [
+   "cautious",
+   "discreet",
+   "prudent",
+   "wary"
+  ]
+ },
+ "clout": {
+  "ipaUS": "/klaʊt/",
+  "col": [
+   "political clout",
+   "have clout",
+   "financial clout",
+   "wield clout",
+   "clout with",
+   "considerable clout"
+  ],
+  "syn": [
+   "influence",
+   "power",
+   "leverage",
+   "sway"
+  ]
+ },
+ "cognizant": {
+  "ipaUS": "/ˈkɑːɡnəzənt/",
+  "col": [
+   "cognizant of the risks",
+   "be cognizant of",
+   "fully cognizant",
+   "cognizant of the fact",
+   "remain cognizant",
+   "cognizant that"
+  ],
+  "syn": [
+   "aware",
+   "conscious",
+   "mindful",
+   "informed"
+  ]
+ },
+ "composure": {
+  "ipaUS": "/kəmˈpoʊʒər/",
+  "col": [
+   "regain composure",
+   "keep your composure",
+   "lose composure",
+   "maintain composure",
+   "remarkable composure",
+   "recover composure"
+  ],
+  "syn": [
+   "calm",
+   "calmness",
+   "poise",
+   "self-control",
+   "equanimity"
+  ]
+ },
+ "conciliator": {
+  "ipaUS": "/kənˈsɪlieɪtər/",
+  "col": [
+   "act as a conciliator",
+   "a skilled conciliator",
+   "a conciliator between",
+   "a trusted conciliator",
+   "appoint a conciliator",
+   "a neutral conciliator"
+  ],
+  "syn": [
+   "mediator",
+   "peacemaker",
+   "go-between"
+  ]
+ }
+}

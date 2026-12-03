@@ -1,0 +1,98 @@
+{
+  "v": 1,
+  "tl": "ko",
+  "variant": "ko-KR",
+  "status": "reviewed",
+  "source": {
+    "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 ko_full",
+    "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/ko/ko_full.txt",
+    "license": "CC BY-SA 4.0 (dữ liệu) – chỉ dùng thứ hạng để chọn từ; ghi công trong spec"
+  },
+  "words": [
+    {
+      "word": "한숨",
+      "pos": "n",
+      "pron": "한숨",
+      "romaja": "hansum",
+      "topik": 1,
+      "ipa": "hansum",
+      "gl": {
+        "en": "sigh",
+        "es": "suspiro",
+        "pt": "suspiro",
+        "fr": "soupir",
+        "de": "Seufzer",
+        "id": "hela napas",
+        "th": "ถอนหายใจ",
+        "zh": "叹息",
+        "ja": "ため息",
+        "ko": "한숨",
+        "hi": "आह",
+        "ar": "تنهد",
+        "ru": "вздох",
+        "tr": "iç çekmek",
+        "vi": "thở dài"
+      },
+      "ex": {
+        "ko": "그는 한숨을 쉬었어요.",
+        "en": "He sighed."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 7107
+    },
+    {
+      "word": "드라마",
+      "pos": "n",
+      "pron": "드라마",
+      "romaja": "deurama",
+      "topik": 1,
+      "ipa": "tɯɾama",
+      "gl": {
+        "en": "drama",
+        "es": "drama",
+        "pt": "drama",
+        "fr": "drame",
+        "de": "Drama",
+        "id": "drama",
+        "th": "ละคร",
+        "zh": "电视剧",
+        "ja": "ドラマ",
+        "ko": "드라마",
+        "hi": "ड्रामा",
+        "ar": "دراما",
+        "ru": "драма",
+        "tr": "drama",
+        "vi": "phim truyền hình"
+      },
+      "ex": {
+        "ko": "요즘 드라마를 많이 봐요.",
+        "en": "I watch a lot of dramas these days."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "spot": true
+      },
+      "rank": 7347
+    }
+  ]
+}

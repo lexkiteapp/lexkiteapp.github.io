@@ -1,0 +1,752 @@
+{
+ "awkward": {
+  "mis": [
+   {
+    "w": "I felt awkwardly when she asked me.",
+    "r": "I felt awkward when she asked me.",
+    "why": "Sau động từ nối như feel phải dùng tính từ awkward, không dùng trạng từ."
+   },
+   {
+    "w": "The box is awkward to carry it.",
+    "r": "The box is awkward to carry.",
+    "why": "Sau tính từ + to-động từ, vật được nói đến đã là chủ ngữ nên không nhắc lại tân ngữ."
+   }
+  ],
+  "u": "Awkward gồm ba ý: khó xử về mặt xã giao (an awkward pause), khó xoay xở về mặt vật lý (an awkward corner) và vụng về trong cử động. Nó mô tả tình huống hoặc đồ vật, còn embarrassed mô tả người đang cảm thấy ngượng. Người ta nói cuộc trò chuyện awkward khi chẳng ai biết nói gì. Trạng từ là awkwardly, dùng cho cử động hoặc lời nói: he laughed awkwardly."
+ },
+ "beneficiary": {
+  "mis": [
+   {
+    "w": "She is the beneficiary from the will.",
+    "r": "She is the beneficiary of the will.",
+    "why": "Beneficiary đi với of trước văn bản hoặc nguồn mang lại lợi ích."
+   },
+   {
+    "w": "He is a beneficiar of the fund.",
+    "r": "He is a beneficiary of the fund.",
+    "why": "Danh từ này kết thúc bằng -ary; lỗi chính tả hay gặp là thiếu chữ y cuối."
+   }
+  ],
+  "u": "Beneficiary là người được hưởng lợi từ di chúc, hợp đồng bảo hiểm, quỹ ủy thác hoặc một đạo luật, nên chủ yếu gặp trong văn bản pháp lý và tài chính. Từ này cũng dùng rộng hơn: small farmers were the main beneficiaries of the new subsidy. Khác với heir vốn gợi sự thừa kế trong gia đình, beneficiary có thể là bất kỳ ai được chỉ định nhận tiền hoặc quyền lợi. Số nhiều là beneficiaries."
+ },
+ "blast": {
+  "mis": [
+   {
+    "w": "The bomb blasted killed two people.",
+    "r": "The bomb blast killed two people.",
+    "why": "Trong bomb blast cần danh từ blast; blasted là dạng động từ."
+   },
+   {
+    "w": "We had a blast on the party.",
+    "r": "We had a blast at the party.",
+    "why": "Dùng at với sự kiện: have a blast at a party."
+   }
+  ],
+  "u": "Là danh từ, blast nghĩa là vụ nổ đột ngột hoặc luồng khí, nhiệt, âm thanh mạnh: a bomb blast, a blast of cold air. Trong văn nói thân mật, have a blast nghĩa là chơi rất vui. Động từ blast còn có nghĩa chỉ trích gay gắt hoặc mở nhạc rất to. So với explosion, blast nhấn vào sức mạnh và sóng xung kích hơn là bản thân sự kiện."
+ },
+ "bold": {
+  "mis": [
+   {
+    "w": "She made a bold to change careers.",
+    "r": "She made a bold move to change careers.",
+    "why": "Bold là tính từ nên cần danh từ như move hoặc decision đi sau."
+   },
+   {
+    "w": "He spoke boldness in the meeting.",
+    "r": "He spoke boldly in the meeting.",
+    "why": "Sau động từ cần trạng từ boldly; boldness là danh từ."
+   }
+  ],
+  "u": "Bold khen sự tự tin và dám chấp nhận rủi ro: a bold strategy, a bold claim. Với màu sắc, hoa văn hoặc thiết kế, nó nghĩa là mạnh và nổi bật. Thường mang nghĩa tích cực, nhưng a bold remark cũng có thể nghe thô nếu quá thẳng. Trong in ấn, bold là chữ đậm. Khác với brave, bold không phải lúc nào cũng liên quan đến nguy hiểm về thể chất."
+ },
+ "buffer": {
+  "mis": [
+   {
+    "w": "Savings are a buffer for unexpected costs.",
+    "r": "Savings are a buffer against unexpected costs.",
+    "why": "Dùng buffer against cho nguy cơ được bảo vệ, hoặc between cho hai bên."
+   },
+   {
+    "w": "The buffers zone protects the border.",
+    "r": "The buffer zone protects the border.",
+    "why": "Trong danh từ ghép, danh từ đứng trước giữ số ít: buffer zone."
+   }
+  ],
+  "u": "Buffer là thứ hấp thụ cú sốc hoặc ngăn cách hai bên, như buffer zone giữa hai đội quân hoặc khoản tiền dự phòng cho lúc khó khăn. Nghĩa mang tính bảo vệ và thường dùng trong tài chính hay chính trị. Trong tin học, buffer là vùng lưu trữ tạm, vì vậy video mới có thể đang buffering. Cushion tương tự nhưng nhẹ nhàng, đời thường hơn; buffer nghe mang tính kỹ thuật hơn."
+ },
+ "casualty": {
+  "mis": [
+   {
+    "w": "There were many casualty in the accident.",
+    "r": "There were many casualties in the accident.",
+    "why": "Casualty đếm được; sau many dùng số nhiều casualties."
+   },
+   {
+    "w": "He is a casualty by the new law.",
+    "r": "He is a casualty of the new law.",
+    "why": "Casualty đi với of, không phải by, để nêu nguyên nhân gây hại."
+   }
+  ],
+  "u": "Casualty là người chết hoặc bị thương trong chiến tranh hay tai nạn, thường dùng số nhiều: the army reported heavy casualties. Nghĩa bóng chỉ bất cứ thứ gì bị thiệt hại vì một sự kiện, như một công ty là casualty of the recession. Trong tiếng Anh Anh, casualty còn có thể là khoa cấp cứu của bệnh viện. Victim nhấn vào sự đau khổ; casualty trung tính và mang tính thống kê hơn."
+ },
+ "certainty": {
+  "mis": [
+   {
+    "w": "I can say it with certain.",
+    "r": "I can say it with certainty.",
+    "why": "Sau giới từ with phải dùng danh từ certainty, không dùng tính từ certain."
+   },
+   {
+    "w": "I am certainty that he will come.",
+    "r": "I am certain that he will come.",
+    "why": "Sau be dùng tính từ certain; certainty là danh từ."
+   }
+  ],
+  "u": "Certainty là trạng thái hoàn toàn chắc chắn, hoặc điều chắc chắn sẽ xảy ra. Nó hay xuất hiện ở câu phủ định: there is no certainty that the deal will close. Dùng with certainty khi khẳng định một sự thật, và a near certainty khi việc gì gần như chắc chắn. Tính từ là certain; khi mang nghĩa sự chắc chắn thì thường không đếm được, nhưng a certainty có thể đếm được khi chỉ một điều chắc chắn."
+ },
+ "charter": {
+  "mis": [
+   {
+    "w": "The city charted a boat for the tour.",
+    "r": "The city chartered a boat for the tour.",
+    "why": "Thuê một phương tiện là charter; chart nghĩa là vẽ bản đồ hoặc lên kế hoạch."
+   },
+   {
+    "w": "We booked a charter for flight.",
+    "r": "We booked a charter flight.",
+    "why": "Charter đứng thẳng trước flight như từ bổ nghĩa danh từ, không có for."
+   }
+  ],
+  "u": "Là danh từ, charter là văn bản chính thức trao quyền hoặc nêu mục tiêu của một tổ chức, như UN Charter hay company charter. Nó cũng có thể là sự cho phép từ nhà vua, như royal charter. Là động từ, nó nghĩa là thuê máy bay, tàu thuyền hoặc xe buýt để dùng riêng, nên charter flight do một nhóm đặt trọn chuyến thay vì bán từng ghế."
+ },
+ "clarity": {
+  "mis": [
+   {
+    "w": "The report needs more clarities.",
+    "r": "The report needs more clarity.",
+    "why": "Clarity không đếm được nên không có số nhiều."
+   },
+   {
+    "w": "Please explain it with more clear.",
+    "r": "Please explain it with more clarity.",
+    "why": "Sau more hoặc with dùng danh từ clarity, không dùng tính từ clear."
+   }
+  ],
+  "u": "Clarity là chất lượng dễ hiểu, dễ thấy hoặc dễ suy nghĩ: clarity of expression, a photo with great clarity. Người viết kinh doanh dùng cho mục tiêu và hướng dẫn, như we need clarity on the deadline. Từ này không đếm được và trang trọng; trong lời nói hằng ngày người ta nói clear. Cụm for the sake of clarity dùng để diễn đạt lại hoặc đơn giản hóa."
+ },
+ "commander": {
+  "mis": [
+   {
+    "w": "He is a commander of army.",
+    "r": "He is a commander in the army.",
+    "why": "Dùng in the army, có mạo từ."
+   },
+   {
+    "w": "He commanders the unit.",
+    "r": "He commands the unit.",
+    "why": "Động từ là command; commander chỉ là danh từ chỉ người."
+   }
+  ],
+  "u": "Commander là sĩ quan phụ trách một đơn vị quân đội, tàu hoặc chiến dịch. Cũng có các cấp bậc cụ thể như wing commander trong không quân. Cụm commander in chief chỉ người có quyền tối cao với lực lượng vũ trang, thường là tổng thống. Ngoài quân đội từ này hiếm gặp và nghe kịch tính. Động từ là command, còn danh từ command nghĩa là quyền chỉ huy hoặc mệnh lệnh."
+ },
+ "commentator": {
+  "mis": [
+   {
+    "w": "He is a commentary on TV.",
+    "r": "He is a commentator on TV.",
+    "why": "Commentary là phần bình luận; commentator là người."
+   },
+   {
+    "w": "She is a sport commentator.",
+    "r": "She is a sports commentator.",
+    "why": "Cụm ghép thông dụng là sports commentator, với sports ở dạng số nhiều."
+   }
+  ],
+  "u": "Commentator là người thuyết minh trực tiếp các sự kiện, như bình luận bóng đá, hoặc đưa ra ý kiến chuyên môn về tin tức và chính trị. Bình luận viên thể thao nói ngay khi trận đấu diễn ra, còn bình luận viên chính trị phân tích sau đó. Pundit gần nghĩa nhưng gợi một chuyên gia được công nhận và đôi khi mang tính mỉa mai. Động từ liên quan là comment, danh từ commentary là phần thuyết minh, còn comment là một nhận xét đơn lẻ."
+ },
+ "commissioner": {
+  "mis": [
+   {
+    "w": "He is the commisioner of police.",
+    "r": "He is the commissioner of police.",
+    "why": "Từ này có hai chữ s và hai chữ m ở giữa: commissioner."
+   },
+   {
+    "w": "She is a commissioner on the European Union.",
+    "r": "She is a commissioner of the European Union.",
+    "why": "Dùng of cho cơ quan hoặc tổ chức, không dùng on hay by."
+   }
+  ],
+  "u": "Commissioner là viên chức được bổ nhiệm để đứng đầu một cơ quan nhà nước hoặc giám sát một lĩnh vực công. Các chức danh gồm police commissioner và, ở EU, trade commissioner. Trong thể thao, commissioner điều hành một giải đấu. Đây là chức danh chính thức nên viết hoa trước tên: Commissioner Lee. Động từ commission nghĩa là đặt hàng hoặc ủy quyền, ví dụ một báo cáo hay bức tranh."
+ },
+ "confrontation": {
+  "mis": [
+   {
+    "w": "They had a confrontation to each other.",
+    "r": "They had a confrontation with each other.",
+    "why": "Confrontation đi với with, không phải to."
+   },
+   {
+    "w": "He confrontation his boss yesterday.",
+    "r": "He confronted his boss yesterday.",
+    "why": "Confrontation là danh từ; động từ là confront."
+   }
+  ],
+  "u": "Confrontation là cuộc đối đầu công khai, thường căng thẳng, giữa những người hoặc nhóm có quan điểm trái ngược, đôi khi gần như đánh nhau. Nó có thể bằng lời nói, chính trị hoặc quân sự: a confrontation between police and protesters. Vì hàm ý căng thẳng nên người ta tránh confrontation ở nơi làm việc. Bất đồng có thể êm dịu, còn confrontation thường thì không. Động từ confront nghĩa là đối mặt trực tiếp với người hay vấn đề."
+ },
+ "constitutional": {
+  "mis": [
+   {
+    "w": "The constitutional of Vietnam is old.",
+    "r": "The constitution of Vietnam is old.",
+    "why": "Constitutional là tính từ; danh từ cần dùng là constitution."
+   },
+   {
+    "w": "This is against the constitutional.",
+    "r": "This is against the constitution.",
+    "why": "Sau the cần danh từ. Constitutional không đứng một mình như danh từ."
+   }
+  ],
+  "u": "Constitutional mô tả mọi thứ liên quan đến hiến pháp của một quốc gia, những luật cơ bản lập nên chính quyền: a constitutional right, a constitutional court. Constitutional monarchy là chế độ quân chủ mà quyền lực của vua bị luật giới hạn. Nó không giống legal vốn rộng hơn; một việc có thể hợp pháp nhưng không hợp hiến. Danh từ là constitution, còn unconstitutional nghĩa là vi hiến."
+ },
+ "contributor": {
+  "mis": [
+   {
+    "w": "Smoking is a contributor of lung disease.",
+    "r": "Smoking is a contributor to lung disease.",
+    "why": "Contributor đi với to cho điều được góp phần hoặc gây ra."
+   },
+   {
+    "w": "He is a contribution to the magazine.",
+    "r": "He is a contributor to the magazine.",
+    "why": "Người là contributor; contribution là thứ được đóng góp."
+   }
+  ],
+  "u": "Contributor là người đóng góp tiền, ý tưởng, bài viết hoặc công sức cho một việc, như regular contributor cho một tạp chí. Nó cũng có thể là yếu tố góp phần gây ra kết quả, nhất là vấn đề: traffic is a major contributor to air pollution. Theo sau là to. Donor hẹp hơn, chủ yếu cho tiền hoặc nội tạng; contributor rộng hơn và gồm cả viết bài lẫn nguyên nhân."
+ },
+ "conviction": {
+  "mis": [
+   {
+    "w": "He has a conviction of theft.",
+    "r": "He has a conviction for theft.",
+    "why": "Danh từ conviction đi với for và tội danh, còn động từ convict đi với of."
+   },
+   {
+    "w": "He was convicted for murder.",
+    "r": "He was convicted of murder.",
+    "why": "Convict đi với of, không dùng for, để nêu tội danh."
+   }
+  ],
+  "u": "Conviction có hai nghĩa chính. Một là niềm tin hoặc nguyên tắc vững chắc: he spoke with great conviction, hoặc những người có political convictions mạnh. Nghĩa kia là phán quyết pháp lý rằng ai đó có tội, như a conviction for fraud. A previous conviction là bản án có tội trước đó. Động từ liên quan là convict, đi với of trước tội danh, còn người bị kết án là a convict."
+ },
+ "cooperative": {
+  "mis": [
+   {
+    "w": "He is very cooperate with the police.",
+    "r": "He is very cooperative with the police.",
+    "why": "Cooperate là động từ; tính từ là cooperative."
+   },
+   {
+    "w": "They are cooperative to us.",
+    "r": "They are cooperative with us.",
+    "why": "Dùng cooperative with, không phải to, cho người bạn làm việc cùng."
+   }
+  ],
+  "u": "Là tính từ, cooperative nghĩa là sẵn lòng giúp đỡ và làm việc cùng người khác: a cooperative witness. Nó cũng mô tả tổ chức do các thành viên sở hữu và điều hành, như cooperative bank. Là danh từ, a cooperative là doanh nghiệp kiểu đó, như a farmers' cooperative. Cả cooperative lẫn co-operative đều gặp; tiếng Anh Mỹ ưa dạng đầu. Theo sau dùng with."
+ },
+ "copper": {
+  "mis": [
+   {
+    "w": "Copper are used for wires.",
+    "r": "Copper is used for wires.",
+    "why": "Copper là vật liệu không đếm được nên đi với động từ số ít."
+   },
+   {
+    "w": "I need a copper for the wires.",
+    "r": "I need some copper for the wires.",
+    "why": "Với chất liệu không đếm được dùng some hoặc a piece of, không dùng a."
+   }
+  ],
+  "u": "Copper là kim loại màu nâu đỏ dẫn nhiệt và điện tốt nên dùng trong dây điện, ống nước và điện tử. Là vật liệu nó không đếm được: some copper, a piece of copper. Đây cũng là màu nâu đỏ, và trong tiếng lóng Anh Anh a copper là cảnh sát. Bronze và brass là hợp kim khác, vì chúng chứa copper."
+ },
+ "counterpart": {
+  "mis": [
+   {
+    "w": "He met his counterpart of France.",
+    "r": "He met his counterpart in France.",
+    "why": "Counterpart đi với in hoặc from chỉ nơi chốn, không dùng of."
+   },
+   {
+    "w": "She met her counterpart from the French.",
+    "r": "She met her French counterpart.",
+    "why": "Dùng tính từ French trước counterpart, không dùng from the French."
+   }
+  ],
+  "u": "Counterpart nghĩa là người hoặc vật có cùng vị trí hay chức năng ở nơi, nhóm hoặc hệ thống khác: the prime minister spoke with his Canadian counterpart. Từ này trung tính, hơi trang trọng, phổ biến trong tin tức và kinh doanh. Counterpart không phải đối thủ; nó chỉ đảm nhiệm vai trò tương ứng. Trong hợp đồng, nó cũng có thể là một trong hai bản sao của văn bản."
+ },
+ "declaration": {
+  "mis": [
+   {
+    "w": "The country made a declaration independence.",
+    "r": "The country made a declaration of independence.",
+    "why": "Danh từ declaration cần of trước điều được tuyên bố."
+   },
+   {
+    "w": "I have nothing to declaration.",
+    "r": "I have nothing to declare.",
+    "why": "Sau to dùng động từ declare, không dùng danh từ."
+   }
+  ],
+  "u": "Declaration là tuyên bố chính thức hoặc công khai, như Declaration of Independence hay declaration of war. Đó cũng là tờ khai bạn ghi thông tin cho cơ quan chức năng, ví dụ customs declaration hay tax declaration. Từ này mang tính chính thức hơn statement. Động từ là declare, tính từ là declared và số nhiều là declarations."
+ },
+ "deliberate": {
+  "mis": [
+   {
+    "w": "She did it deliberate.",
+    "r": "She did it deliberately.",
+    "why": "Sau động từ hoặc tân ngữ phải dùng trạng từ deliberately, không dùng tính từ."
+   },
+   {
+    "w": "The deliberate was a surprise.",
+    "r": "The deliberate decision was a surprise.",
+    "why": "Deliberate là tính từ và cần danh từ đi sau."
+   }
+  ],
+  "u": "Deliberate là tính từ nghĩa là cố ý và được tính toán kỹ: a deliberate insult, a deliberate delay. Nó còn mô tả cử động hoặc lời nói chậm rãi, thận trọng: she walked with deliberate steps. Trạng từ là deliberately. Lưu ý động từ deliberate, nghĩa là cân nhắc kỹ, đọc với âm -ate rõ ràng /dɪˈlɪbəreɪt/, khác với tính từ."
+ },
+ "denominate": {
+  "mis": [
+   {
+    "w": "The loan is denominated by dollars.",
+    "r": "The loan is denominated in dollars.",
+    "why": "Dùng in với loại tiền dùng để biểu thị giá trị."
+   },
+   {
+    "w": "Prices are denominate in euros.",
+    "r": "Prices are denominated in euros.",
+    "why": "Câu bị động cần quá khứ phân từ denominated."
+   }
+  ],
+  "u": "Denominate nghĩa là nêu hoặc ấn định giá trị bằng một loại tiền hay đơn vị nhất định, hầu như luôn dùng dạng bị động: a loan denominated in dollars. Từ thuộc lĩnh vực tài chính và luật nên hiếm trong lời nói hằng ngày. Danh từ là denomination, nghĩa là mệnh giá của đồng tiền hoặc một giáo phái. Trong nói thường, dùng is priced in hoặc quoted in."
+ },
+ "denounce": {
+  "mis": [
+   {
+    "w": "The minister denounced about the plan.",
+    "r": "The minister denounced the plan.",
+    "why": "Denounce là ngoại động từ nên đi thẳng với tân ngữ, không có about."
+   },
+   {
+    "w": "He was denounced to be a spy.",
+    "r": "He was denounced as a spy.",
+    "why": "Dùng as để nói ai bị tố cáo là gì."
+   }
+  ],
+  "u": "Denounce là chỉ trích mạnh mẽ ai hoặc điều gì trước công chúng, cho rằng nó sai trái hoặc xấu xa: leaders denounced the attack. Từ mạnh và trang trọng hơn criticise, gần với condemn. Nó cũng có thể nghĩa là tố cáo ai với nhà chức trách. Người bị denounced as một điều gì đó, như a traitor. Danh từ là denunciation."
+ },
+ "disastrous": {
+  "mis": [
+   {
+    "w": "The result was disaster.",
+    "r": "The result was disastrous.",
+    "why": "Sau was dùng tính từ disastrous để miêu tả; disaster là danh từ."
+   },
+   {
+    "w": "It was a disasterous decision.",
+    "r": "It was a disastrous decision.",
+    "why": "Tính từ bỏ chữ e: disastrous, không phải disasterous."
+   }
+  ],
+  "u": "Disastrous mô tả điều gây thiệt hại, thất bại hoặc đau khổ lớn: a disastrous harvest, a disastrous mistake. Mạnh hơn bad và dùng cho kết quả hơn là cho người. Trong lời nói hằng ngày đôi khi hơi phóng đại, như the party was a disaster. Trạng từ là disastrously. Mẫu hay gặp là prove disastrous, hoặc have disastrous consequences for something."
+ },
+ "disclose": {
+  "mis": [
+   {
+    "w": "The firm did not disclose me the price.",
+    "r": "The firm did not disclose the price to me.",
+    "why": "Disclose đi thẳng với điều được tiết lộ và dùng to cho người được báo."
+   },
+   {
+    "w": "He disclosed about his illness.",
+    "r": "He disclosed his illness.",
+    "why": "Disclose là ngoại động từ và không đi với about."
+   }
+  ],
+  "u": "Disclose là làm cho điều gì được biết đến, nhất là thông tin riêng tư hoặc bí mật: the bank must disclose its fees. Từ trang trọng, phổ biến trong luật, tài chính và tin tức, trong khi reveal kịch tính hơn. Bạn disclose something to someone. Công ty disclose lợi nhuận và người ta disclose xung đột lợi ích. Danh từ là disclosure, từ trái nghĩa là conceal."
+ },
+ "disclosure": {
+  "mis": [
+   {
+    "w": "The firm made a disclose of its profits.",
+    "r": "The firm made a disclosure of its profits.",
+    "why": "Disclose là động từ; danh từ sau a là disclosure."
+   },
+   {
+    "w": "There were many disclosure in the report.",
+    "r": "There were many disclosures in the report.",
+    "why": "Khi chỉ từng điều tiết lộ riêng lẻ, disclosure đếm được."
+   }
+  ],
+  "u": "Disclosure là hành động công bố sự thật, hoặc chính sự thật được tiết lộ. Trong kinh doanh nó thường chỉ nghĩa vụ pháp lý phải chia sẻ thông tin, như financial disclosure hay disclosure of conflicts of interest. Có thể không đếm được (full disclosure is required) hoặc đếm được (a shocking disclosure about the minister). Động từ là disclose."
+ },
+ "discourage": {
+  "mis": [
+   {
+    "w": "The fee discourages people to use it.",
+    "r": "The fee discourages people from using it.",
+    "why": "Discourage đi với from và dạng -ing."
+   },
+   {
+    "w": "I was discouraging by the result.",
+    "r": "I was discouraged by the result.",
+    "why": "Dùng dạng -ed cho người cảm thấy nản lòng."
+   }
+  ],
+  "u": "Discourage nghĩa là làm ai ít có khả năng làm gì, hoặc làm họ mất tự tin: high prices discourage buyers. Mẫu câu là discourage somebody from doing something. Từ trái nghĩa là encourage. Discouraged mô tả cảm giác của người, còn discouraging mô tả nguyên nhân: a discouraging result. Nhẹ hơn forbid vì chỉ làm giảm mong muốn hành động."
+ },
+ "discretion": {
+  "mis": [
+   {
+    "w": "It is up to your discretions.",
+    "r": "It is at your discretion.",
+    "why": "Discretion ở đây không đếm được, và cụm cố định là at your discretion."
+   },
+   {
+    "w": "Please use discreet when you share this.",
+    "r": "Please use discretion when you share this.",
+    "why": "Sau use cần danh từ nên dùng discretion, không dùng discreet."
+   }
+  ],
+  "u": "Discretion có hai nghĩa. Đó là quyền tự quyết định làm gì: the manager has discretion over bonuses, hoặc it is at your discretion. Đó cũng là sự khéo léo, kín đáo về chuyện riêng tư: please handle this with discretion. Từ không đếm được và hơi trang trọng. Tính từ discreet nghĩa là cẩn trọng lời nói; đừng nhầm với discrete nghĩa là riêng biệt."
+ },
+ "divert": {
+  "mis": [
+   {
+    "w": "Traffic was diverted at the side road.",
+    "r": "Traffic was diverted onto the side road.",
+    "why": "Dùng onto hoặc to cho tuyến mới, không dùng at."
+   },
+   {
+    "w": "They diverted their attention at the problem.",
+    "r": "They diverted their attention from the problem.",
+    "why": "Dùng from cho điều bạn quay đi khỏi; at là sai ở đây."
+   }
+  ],
+  "u": "Divert nghĩa là đổi hướng hoặc mục đích của thứ gì, như giao thông, chuyến bay, tiền bạc hay sự chú ý: the airline diverted the plane to Paris. Divert funds có thể nghe thiếu trung thực vì thường là dùng tiền cho mục đích khác. Trong tiếng Anh Anh, nó còn có thể nghĩa là giải trí, với tính từ diverting. Dùng from cho nơi rời đi và to cho đích mới."
+ },
+ "dot": {
+  "mis": [
+   {
+    "w": "My email is lexkite at gmail point com.",
+    "r": "My email is lexkite at gmail dot com.",
+    "why": "Trong địa chỉ email và web, nói dot chứ không nói point."
+   },
+   {
+    "w": "The train left at 8 dot.",
+    "r": "The train left at 8 on the dot.",
+    "why": "Thành ngữ nghĩa là đúng giờ là on the dot."
+   }
+  ],
+  "u": "Dot là dấu hoặc chấm tròn nhỏ, như dấu chấm trên chữ i hay một chấm trên bản đồ. Trong địa chỉ web nó được đọc thành lời: lexkite dot com. Thành ngữ on the dot nghĩa là đúng giờ đã nói, còn connect the dots nghĩa là thấy các dữ kiện rời rạc liên kết với nhau. Point dùng cho số thập phân trong toán, còn dot dùng trên mạng."
+ },
+ "embody": {
+  "mis": [
+   {
+    "w": "She embodies of the company's values.",
+    "r": "She embodies the company's values.",
+    "why": "Embody là ngoại động từ và không đi với giới từ."
+   },
+   {
+    "w": "He is embodiment the idea.",
+    "r": "He embodies the idea.",
+    "why": "Embodiment là danh từ; sau chủ ngữ dùng động từ embody."
+   }
+  ],
+  "u": "Embody là hiện thân rõ ràng của một ý tưởng hay phẩm chất, hoặc cho nó một hình thức nhìn thấy được: the athlete embodies determination. Embody mạnh hơn represent vì người hay vật dường như chính là ý tưởng đó. Từ trang trọng và thường tích cực. Danh từ là embodiment, như she is the embodiment of kindness."
+ },
+ "empower": {
+  "mis": [
+   {
+    "w": "The course empowers students become independent.",
+    "r": "The course empowers students to become independent.",
+    "why": "Empower đi với tân ngữ và động từ nguyên mẫu có to."
+   },
+   {
+    "w": "They were empowering to make decisions.",
+    "r": "They were empowered to make decisions.",
+    "why": "Dùng bị động empowered cho người được trao quyền."
+   }
+  ],
+  "u": "Empower là trao cho ai quyền lực, thẩm quyền hoặc sự tự tin để làm gì hoặc tự làm chủ cuộc sống: the programme empowers young people. Từ phổ biến trong kinh doanh và chính sách xã hội, đôi khi nghe như từ thời thượng. Mẫu câu là empower somebody to do something. Danh từ là empowerment, và người được empowered bởi luật là người được phép hành động chính thức."
+ },
+ "endless": {
+  "mis": [
+   {
+    "w": "The list is endlessly.",
+    "r": "The list is endless.",
+    "why": "Sau be dùng tính từ endless, không dùng trạng từ endlessly."
+   },
+   {
+    "w": "He had a endless patience.",
+    "r": "He had endless patience.",
+    "why": "Patience không đếm được nên không cần mạo từ khi có endless."
+   }
+  ],
+  "u": "Endless nghĩa là không có điểm kết thúc, hoặc dường như vậy: an endless queue, endless possibilities. Trong lời nói hằng ngày nó thường là cách nói phóng đại thể hiện sự khó chịu, như endless meetings. Infinite mang tính toán học hơn, còn limitless gợi không có giới hạn chứ không phải không có điểm cuối. Trạng từ là endlessly, danh từ là endlessness. Thường đứng trước danh từ."
+ },
+ "endure": {
+  "mis": [
+   {
+    "w": "She endured from a long illness.",
+    "r": "She endured a long illness.",
+    "why": "Endure là ngoại động từ và không đi với from."
+   },
+   {
+    "w": "The old bridge endured for centuries ago.",
+    "r": "The old bridge has endured for centuries.",
+    "why": "Endure trong một quãng thời gian cần thì hiện tại hoàn thành, không dùng ago."
+   }
+  ],
+  "u": "Endure là chịu đựng hoặc ở trong hoàn cảnh khó khăn lâu dài mà không bỏ cuộc: the villagers endured a harsh winter. Nó cũng có thể nghĩa là tồn tại lâu dài, như memories that endure. Từ mạnh và trang trọng hơn bear hay put up with. Tính từ là enduring, danh từ là endurance, và trong câu phủ định thể hiện ghét: I cannot endure noise."
+ },
+ "exile": {
+  "mis": [
+   {
+    "w": "He lived in the exile for ten years.",
+    "r": "He lived in exile for ten years.",
+    "why": "In exile là cụm cố định không có the."
+   },
+   {
+    "w": "They exiled from their country.",
+    "r": "They were exiled from their country.",
+    "why": "Động từ exile cần dạng bị động khi chủ ngữ là người bị đày đi."
+   }
+  ],
+  "u": "Exile là tình trạng bị buộc sống ngoài đất nước mình, thường vì lý do chính trị, hoặc một người ở hoàn cảnh đó. Cụm là in exile, và người ta go into exile hoặc bị sent into exile. Là động từ nó hầu như luôn bị động: he was exiled for his views. Cũng có thể là self-imposed, khi ai đó tự rời đi để tránh nguy hiểm. Khác với emigrate vốn là tự nguyện."
+ },
+ "explosive": {
+  "mis": [
+   {
+    "w": "The company had an explosive of growth.",
+    "r": "The company had explosive growth.",
+    "why": "Explosive là tính từ nên phải đứng trước danh từ."
+   },
+   {
+    "w": "It is a very explosion topic.",
+    "r": "It is a very explosive topic.",
+    "why": "Dùng tính từ explosive; explosion là danh từ."
+   }
+  ],
+  "u": "Explosive mô tả thứ có thể nổ, như an explosive device, hoặc thứ dễ gây phản ứng mạnh đột ngột: an explosive debate, explosive growth. Người có thể có tính nóng nổ (explosive temper). Là danh từ, explosive nghĩa là chất gây nổ, thường ở số nhiều, như plastic explosives. Nghe mạnh hơn volatile, vốn gợi sự thay đổi thất thường hơn là bạo lực."
+ },
+ "fierce": {
+  "mis": [
+   {
+    "w": "The competition is fiercely.",
+    "r": "The competition is fierce.",
+    "why": "Sau be dùng tính từ fierce, không dùng trạng từ."
+   },
+   {
+    "w": "It was a fierse storm.",
+    "r": "It was a fierce storm.",
+    "why": "Chính tả là fierce, không phải fierse."
+   }
+  ],
+  "u": "Fierce mô tả điều hung dữ, mạnh hoặc cực kỳ dữ dội: a fierce dog, fierce competition, a fierce storm. Người ta fiercely proud hoặc loyal, dùng trạng từ. Với động vật gợi sự nguy hiểm, với cạnh tranh nghĩa là quyết tâm mạnh. Cảm xúc hơn intense, và trong tiếng lóng a fierce outfit có thể là bộ đồ ấn tượng. Danh từ là fierceness."
+ },
+ "flourish": {
+  "mis": [
+   {
+    "w": "The plants flourish good in the sun.",
+    "r": "The plants flourish in the sun.",
+    "why": "Flourish là nội động từ và không cần trạng từ good ở đây."
+   },
+   {
+    "w": "Her career is flourishing very much.",
+    "r": "Her career is flourishing.",
+    "why": "Flourish đã mang nghĩa mạnh nên không cần very much."
+   }
+  ],
+  "u": "Flourish là phát triển khỏe mạnh và thành công: plants flourish in warm soil, và các công ty nhỏ có thể flourish khi được hỗ trợ. Từ trang trọng, tích cực và dùng cho người, ý tưởng và doanh nghiệp. Thrive rất gần nhưng đời thường hơn. Là danh từ, a flourish là cử chỉ hay nét trang trí đầy phô trương, như she signed with a flourish."
+ },
+ "formerly": {
+  "mis": [
+   {
+    "w": "The hotel is formerly a bank.",
+    "r": "The hotel was formerly a bank.",
+    "why": "Formerly nói về quá khứ nên động từ phải ở thì quá khứ."
+   },
+   {
+    "w": "He formerly is a manager.",
+    "r": "He was formerly a manager.",
+    "why": "Trạng từ đứng sau be: was formerly."
+   }
+  ],
+  "u": "Formerly nghĩa là trước đây, dùng để so sánh quá khứ với hiện tại: the company, formerly known as Apex, changed its name. Từ trang trọng, phổ biến trong văn viết và tên công ty. Nó đi với was hoặc were, và đứng trước danh từ. Đừng nhầm với formally nghĩa là một cách chính thức. Previously và once gần nghĩa, nhưng once ít trang trọng hơn."
+ },
+ "formulate": {
+  "mis": [
+   {
+    "w": "They formulate a plan yesterday.",
+    "r": "They formulated a plan yesterday.",
+    "why": "Yesterday cần thì quá khứ formulated."
+   },
+   {
+    "w": "She formulated about a new policy.",
+    "r": "She formulated a new policy.",
+    "why": "Formulate là ngoại động từ và không đi với about."
+   }
+  ],
+  "u": "Formulate là chuẩn bị hoặc diễn đạt điều gì cẩn thận và chi tiết, như kế hoạch, chính sách, lý thuyết hay câu trả lời: the committee formulated a strategy. Gợi sự suy nghĩ và sắp xếp trước khi trình bày kết quả. Trong khoa học nó còn là tạo công thức hoặc hỗn hợp, như thuốc formulated cho trẻ em. Danh từ là formulation."
+ },
+ "genuinely": {
+  "mis": [
+   {
+    "w": "She is genuine interested in art.",
+    "r": "She is genuinely interested in art.",
+    "why": "Dùng trạng từ genuinely để bổ nghĩa cho tính từ interested."
+   },
+   {
+    "w": "She genuinely surprised by the news.",
+    "r": "She was genuinely surprised by the news.",
+    "why": "Câu cần động từ be trước tính từ surprised."
+   }
+  ],
+  "u": "Genuinely nghĩa là thật sự và chân thành, thêm sức nhấn cho cảm xúc hoặc sự thật: I am genuinely grateful. Thường cho thấy bạn không chỉ xã giao. Tính từ genuine cũng mô tả đồ thật, như a genuine leather bag. Nó đứng trước tính từ hoặc động từ. Honestly có thể thân mật hơn một chút, và really dùng nhiều hơn trong lời nói."
+ },
+ "governance": {
+  "mis": [
+   {
+    "w": "Good governances is vital.",
+    "r": "Good governance is vital.",
+    "why": "Governance không đếm được nên không có số nhiều và đi với động từ số ít."
+   },
+   {
+    "w": "The governor of the company is weak.",
+    "r": "The governance of the company is weak.",
+    "why": "Governor là người; governance là hệ thống quản lý."
+   }
+  ],
+  "u": "Governance là hệ thống và quy trình mà một tổ chức hoặc quốc gia được điều hành, kiểm soát và chịu trách nhiệm. Đây là từ trang trọng dùng trong kinh doanh, chính trị và khu vực công: corporate governance, global governance. Nó tập trung vào quy tắc, giám sát và ra quyết định, còn government thường chỉ những người nắm quyền. Thường không đếm được."
+ },
+ "halt": {
+  "mis": [
+   {
+    "w": "The factory was halted for production.",
+    "r": "Production was halted at the factory.",
+    "why": "Halt đi với production làm tân ngữ; chủ ngữ bị động là thứ bị dừng."
+   },
+   {
+    "w": "Traffic came to halt.",
+    "r": "Traffic came to a halt.",
+    "why": "Thành ngữ cần mạo từ a: come to a halt."
+   }
+  ],
+  "u": "Halt nghĩa là dừng lại, hoặc làm cho thứ gì dừng, trang trọng hơn stop: authorities halted the construction. Phổ biến trong tin tức và nói về quy trình, phương tiện hoặc tiến độ. Là danh từ, nó xuất hiện trong come to a halt và grind to a halt, miêu tả quá trình chậm dần tới khi dừng. Call a halt to something nghĩa là quyết định phải chấm dứt."
+ },
+ "handful": {
+  "mis": [
+   {
+    "w": "A handful of student came.",
+    "r": "A handful of students came.",
+    "why": "Sau a handful of dùng danh từ số nhiều."
+   },
+   {
+    "w": "A handful people came.",
+    "r": "A handful of people came.",
+    "why": "Handful cần of trước danh từ."
+   }
+  ],
+  "u": "Handful là lượng bạn cầm được trong một bàn tay, nhưng thường nghĩa là một số ít người hoặc vật: only a handful of fans came. Theo sau là of và danh từ số nhiều hoặc không đếm được. Động từ hòa hợp với danh từ sau of, nên a handful of people were present. Nó còn dùng cho đứa trẻ khó trông: that boy is a real handful."
+ },
+ "harsh": {
+  "mis": [
+   {
+    "w": "The teacher spoke harsh to him.",
+    "r": "The teacher spoke harshly to him.",
+    "why": "Sau động từ dùng trạng từ harshly."
+   },
+   {
+    "w": "The winter was harshly.",
+    "r": "The winter was harsh.",
+    "why": "Sau be dùng tính từ harsh, không dùng trạng từ."
+   }
+  ],
+  "u": "Harsh mô tả điều khắc nghiệt khó chịu, dù là thời tiết, điều kiện, ánh sáng, âm thanh hay lời nói: a harsh winter, harsh criticism. Gợi sự thiếu dịu dàng. Có thể nghe không công bằng, như a harsh sentence. Strict nói về quy tắc, còn harsh nói về cảm giác khắc nghiệt của tác động. Trạng từ là harshly, danh từ là harshness."
+ },
+ "icon": {
+  "mis": [
+   {
+    "w": "Click on the icone.",
+    "r": "Click on the icon.",
+    "why": "Chính tả là icon, không có e cuối."
+   },
+   {
+    "w": "He is an icon in fashion world.",
+    "r": "He is an icon of the fashion world.",
+    "why": "Dùng icon of cho lĩnh vực người đó đại diện, và có mạo từ the."
+   }
+  ],
+  "u": "Icon là hình nhỏ trên màn hình mà bạn nhấp để mở thứ gì. Nó cũng chỉ người hoặc vật được ngưỡng mộ như biểu tượng của một lĩnh vực hay thời đại: a style icon, a cultural icon. Trong tôn giáo, đó là bức tranh vẽ một nhân vật thiêng liêng. Icon thường dùng cho người nổi tiếng, còn idol gợi sự sùng bái của người hâm mộ."
+ },
+ "inadequate": {
+  "mis": [
+   {
+    "w": "The supply is inadequate of demand.",
+    "r": "The supply is inadequate for demand.",
+    "why": "Dùng inadequate for hoặc to meet; of là sai."
+   },
+   {
+    "w": "The inadequate of the service is clear.",
+    "r": "The inadequacy of the service is clear.",
+    "why": "Inadequate là tính từ; danh từ là inadequacy."
+   }
+  ],
+  "u": "Inadequate nghĩa là không đủ về số lượng hoặc không đủ tốt về chất lượng: inadequate funding, an inadequate response. Mạnh hơn limited và phổ biến trong báo cáo và lời chê. Người cũng có thể feel inadequate, nghĩa là cảm thấy mình không đủ giỏi, mang tính cảm xúc. Mẫu câu là inadequate for something hoặc inadequate to do something. Danh từ là inadequacy."
+ },
+ "intensify": {
+  "mis": [
+   {
+    "w": "The competition is intensify.",
+    "r": "The competition is intensifying.",
+    "why": "Sau is dùng dạng -ing hoặc quá khứ phân từ, không dùng nguyên mẫu."
+   },
+   {
+    "w": "They intensified to their efforts.",
+    "r": "They intensified their efforts.",
+    "why": "Intensify là ngoại động từ nên không có giới từ."
+   }
+  ],
+  "u": "Intensify có thể nghĩa là trở nên mạnh hơn hoặc cực đoan hơn, hoặc làm cho thứ gì như vậy: the fighting intensified, the company intensified its marketing. Gợi sự tăng dần về sức mạnh hay mức độ, trang trọng hơn increase. Dùng với pressure, competition, efforts và cảm xúc. Danh từ là intensification và tính từ là intense."
+ },
+ "interference": {
+  "mis": [
+   {
+    "w": "Their interference of my work annoyed me.",
+    "r": "Their interference in my work annoyed me.",
+    "why": "Interference đi với in hoặc with, không dùng of."
+   },
+   {
+    "w": "They had no interferences.",
+    "r": "They had no interference.",
+    "why": "Interference không đếm được và không có số nhiều ở đây."
+   }
+  ],
+  "u": "Interference là hành động xen vào việc không phải của mình, hoặc điều cản trở, làm nhiễu: government interference, radio interference. Thường mang nghĩa tiêu cực, như political interference. Động từ là interfere, đi với with hoặc in. Intervention trung tính hơn và có thể có ích, còn interference là điều không mong muốn."
+ },
+ "interim": {
+  "mis": [
+   {
+    "w": "He is the interim of the team.",
+    "r": "He is the interim leader of the team.",
+    "why": "Interim là tính từ và cần danh từ, như leader."
+   },
+   {
+    "w": "In interim, we will work from home.",
+    "r": "In the interim, we will work from home.",
+    "why": "Cụm cố định là in the interim, có the."
+   }
+  ],
+  "u": "Interim mô tả điều tạm thời kéo dài cho đến khi có sắp xếp lâu dài: an interim CEO, interim results. Từ trang trọng, phổ biến trong kinh doanh, chính trị và tài chính. Là danh từ, in the interim nghĩa là trong khoảng giữa hai sự kiện. Acting gần nghĩa cho chức vụ, còn provisional gợi kế hoạch có thể thay đổi. Hiếm khi dùng cho đồ vật hằng ngày."
+ }
+}

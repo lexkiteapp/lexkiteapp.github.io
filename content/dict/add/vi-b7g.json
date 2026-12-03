@@ -1,0 +1,752 @@
+{
+ "cigar": {
+  "mis": [
+   {
+    "w": "My grandfather likes to eat a cigar after dinner.",
+    "r": "My grandfather likes to smoke a cigar after dinner.",
+    "why": "Xì gà được hút chứ không được ăn, nên động từ phải là smoke."
+   },
+   {
+    "w": "He bought a pack of cigars at the kiosk.",
+    "r": "He bought a box of cigars at the kiosk.",
+    "why": "Xì gà được bán theo hộp, còn pack dùng cho thuốc lá điếu."
+   }
+  ],
+  "u": "Xì gà là người anh em to và chậm của thuốc lá điếu: thuốc lá cuộn bằng lá chứ không phải giấy, thường chỉ ngậm khói chứ không hít sâu. Các động từ hay gặp là smoke, light và puff on, phần còn lại gọi là butt hoặc stub. Từ này hay gợi sự ăn mừng hay địa vị, như phát xì gà khi có em bé chào đời. Đây là danh từ đếm được bình thường."
+ },
+ "cloak": {
+  "mis": [
+   {
+    "w": "He escaped under the cloak of the dark.",
+    "r": "He escaped under the cloak of darkness.",
+    "why": "Trong cụm này cloak of phải đi với danh từ darkness chứ không phải tính từ dark."
+   },
+   {
+    "w": "The mountains were cloak in mist.",
+    "r": "The mountains were cloaked in mist.",
+    "why": "Trong câu bị động động từ phải ở dạng quá khứ phân từ cloaked."
+   }
+  ],
+  "u": "Danh từ cloak chỉ áo choàng rộng không tay, thường có mũ trùm, hay gặp trong truyện lịch sử. Nghĩa bóng là thứ che giấu: under the cloak of secrecy, a cloak of fog. Động từ cloak thường ở dạng bị động: cloaked in mystery. Cloak-and-dagger chỉ hoạt động bí mật kiểu điệp viên. Cape ngắn hơn cloak."
+ },
+ "coastline": {
+  "mis": [
+   {
+    "w": "The coastline of the lake is beautiful.",
+    "r": "The shoreline of the lake is beautiful.",
+    "why": "Coastline dùng cho nơi đất liền gặp biển; hồ thì có shoreline."
+   },
+   {
+    "w": "We walked on the coastline all afternoon.",
+    "r": "We walked along the coastline all afternoon.",
+    "why": "Coastline là đường bạn đi dọc theo, nên dùng along chứ không dùng on."
+   }
+  ],
+  "u": "Dùng coastline cho hình dạng hay chiều dài của rìa nơi đất liền gặp biển, thường để đo hoặc mô tả: a rugged coastline, 3,000 km of coastline. Coast là vùng rộng gần biển, còn shoreline dùng được cả cho hồ và sông. Khi nói về chiều dài thì coastline không đếm được, nhưng có thể đếm được khi nói đường bờ biển của các nước khác nhau."
+ },
+ "coconut": {
+  "mis": [
+   {
+    "w": "The curry tastes coconuts.",
+    "r": "The curry tastes of coconut.",
+    "why": "Sau taste dùng of với danh từ không đếm được; coconuts không phải tính từ."
+   },
+   {
+    "w": "She cut the coconut open and ate the water inside.",
+    "r": "She cut the coconut open and drank the water inside.",
+    "why": "Chất lỏng thì được uống chứ không được ăn."
+   }
+  ],
+  "u": "Coconut có thể là cả quả (đếm được, bạn bổ ra) hoặc phần cơm trắng dùng nấu ăn (không đếm được): add some coconut. Các sản phẩm có tên cố định: coconut milk ép từ cơm dừa, coconut water là nước trong ruột quả, desiccated coconut là cơm dừa sấy khô. Khi đứng trước danh từ khác thì không thêm s."
+ },
+ "col": {
+  "mis": [
+   {
+    "w": "The col is the highest point between two peaks.",
+    "r": "The col is the lowest point between two peaks.",
+    "why": "Col là chỗ trũng, điểm thấp nhất trên sống núi giữa hai đỉnh."
+   },
+   {
+    "w": "We climbed the col to reach the top of the mountain.",
+    "r": "We climbed to the col and then followed the ridge to the summit.",
+    "why": "Col là đèo giữa các đỉnh chứ không phải đỉnh núi."
+   }
+  ],
+  "u": "Col là thuật ngữ leo núi và địa lý chỉ điểm thấp nhất trên sống núi nối hai đỉnh cao hơn, thường là nơi người leo núi đi qua. Nó gần với pass, nhưng col nhấn vào chỗ trũng ngay trên đường sống núi. Động từ hay đi kèm là cross, reach và descend to. Đây là danh từ đếm được và hiếm gặp ngoài ngữ cảnh núi non."
+ },
+ "collaborator": {
+  "mis": [
+   {
+    "w": "She is my collaborator at the office; our desks are next to each other.",
+    "r": "She is my colleague at the office; our desks are next to each other.",
+    "why": "Collaborator là người cùng làm một dự án với bạn; người ngồi gần bạn là colleague."
+   },
+   {
+    "w": "He was my collaborator to the book.",
+    "r": "He was my collaborator on the book.",
+    "why": "Collaborator đi với on cho dự án và with cho người."
+   }
+  ],
+  "u": "Collaborator là người cùng bạn thực hiện một công việc cụ thể, thường mang tính sáng tạo hay khoa học: a research collaborator, a frequent collaborator of the director. Giới từ là on cho dự án và with cho người. Lưu ý: trong bối cảnh chiến tranh, từ này có thể chỉ kẻ giúp địch nên mang nghĩa tiêu cực. Với đồng nghiệp bình thường, dùng colleague an toàn hơn."
+ },
+ "collusion": {
+  "mis": [
+   {
+    "w": "The two firms made a collusion to fix prices.",
+    "r": "The two firms were in collusion to fix prices.",
+    "why": "Collusion thường là danh từ không đếm được, nên tránh a; nói in collusion hoặc colluded."
+   },
+   {
+    "w": "He acted in collusion to the police.",
+    "r": "He acted in collusion with the police.",
+    "why": "Cụm cố định là in collusion with."
+   }
+  ],
+  "u": "Collusion là thỏa thuận bí mật, thường nhằm gian lận hay vi phạm luật, nhất là giữa các bên lẽ ra phải cạnh tranh hoặc độc lập. Từ trang trọng và tiêu cực, gặp trong kinh doanh, chính trị và thể thao. Mẫu câu: collusion between A and B, in collusion with someone, evidence of collusion. Thường không đếm được. Động từ liên quan là collude, tính từ là collusive."
+ },
+ "congenital": {
+  "mis": [
+   {
+    "w": "She has a congenital smile and is easy to talk to.",
+    "r": "She has a congenial smile and is easy to talk to.",
+    "why": "Congenital nghĩa là có từ lúc sinh ra, còn congenial nghĩa là dễ chịu, thân thiện."
+   },
+   {
+    "w": "He is congenital shy.",
+    "r": "He is congenitally shy.",
+    "why": "Để bổ nghĩa cho tính từ cần trạng từ congenitally."
+   }
+  ],
+  "u": "Congenital mô tả tình trạng tồn tại từ khi sinh ra, thường là y khoa: a congenital heart defect, congenital deafness. Nó không có nghĩa là di truyền; em bé có thể sinh ra với vấn đề do điều gì đó trong thai kỳ. Từ dùng cho tình trạng thể chất. Với tính cách hay tài năng, innate hoặc inborn tự nhiên hơn, còn trạng từ là congenitally."
+ },
+ "conical": {
+  "mis": [
+   {
+    "w": "They live in houses with conically roofs.",
+    "r": "They live in houses with conical roofs.",
+    "why": "Trước danh từ phải dùng tính từ conical chứ không phải trạng từ."
+   },
+   {
+    "w": "The hat is a conical.",
+    "r": "The hat is conical.",
+    "why": "Conical là tính từ nên ở đây không có mạo từ."
+   }
+  ],
+  "u": "Conical là tính từ chỉ vật có hình nón: rộng ở đáy và thu nhỏ dần về đỉnh. Từ này gặp khi mô tả mũ, mái nhà, bình thí nghiệm hay ngọn đồi. Nghe hơi kỹ thuật; trong lời nói thường ngày người ta hay nói cone-shaped. Danh từ là cone, còn conic chủ yếu dùng trong toán học, ví dụ conic section."
+ },
+ "consultative": {
+  "mis": [
+   {
+    "w": "She works as a consultative for a bank.",
+    "r": "She works as a consultant for a bank.",
+    "why": "Consultative là tính từ; người đưa ra lời khuyên chuyên môn là consultant."
+   },
+   {
+    "w": "He gave me a consultative about my project.",
+    "r": "He gave me a consultation about my project.",
+    "why": "Consultative là tính từ; danh từ cần dùng là consultation."
+   }
+  ],
+  "u": "Consultative có hai cách dùng phổ biến. Thứ nhất, mô tả nhóm chỉ tư vấn mà không quyết định: a consultative committee. Thứ hai, mô tả phong cách hỏi ý kiến mọi người trước khi hành động: a consultative approach to management. Từ trang trọng và thường đứng trước danh từ. Các danh từ liên quan là consultation và consultant."
+ },
+ "corridor": {
+  "mis": [
+   {
+    "w": "Please walk along the corridor between the seats on the plane.",
+    "r": "Please walk along the aisle between the seats on the plane.",
+    "why": "Lối đi giữa các hàng ghế là aisle; corridor ở trong tòa nhà hoặc tàu hỏa."
+   },
+   {
+    "w": "The classrooms are on the both sides of the corridor.",
+    "r": "The classrooms are on both sides of the corridor.",
+    "why": "Không dùng the trước both sau on."
+   }
+  ],
+  "u": "Corridor là lối đi dài và hẹp bên trong tòa nhà, các phòng mở ra từ đó, và từ này cũng dùng cho tàu hỏa. Người ta đi down hoặc along nó. Hallway phổ biến hơn trong nhà ở, nhất là khu vực gần cửa chính. Từ còn có nghĩa rộng hơn: hành lang xanh cho động vật hoang dã hoặc hành lang giao thông giữa các thành phố."
+ },
+ "courthouse": {
+  "mis": [
+   {
+    "w": "He was waiting at courthouse.",
+    "r": "He was waiting at the courthouse.",
+    "why": "Danh từ đếm được số ít cần có mạo từ."
+   },
+   {
+    "w": "The courthouse decided that he was guilty.",
+    "r": "The court decided that he was guilty.",
+    "why": "Courthouse là tòa nhà; court mới là cơ quan ra phán quyết."
+   }
+  ],
+  "u": "Courthouse là tòa nhà nơi các vụ án được xét xử, phổ biến trong tiếng Anh Mỹ và thường là điểm nhấn ở trung tâm thị trấn. Nó chỉ địa điểm chứ không phải cơ quan: bạn đến hoặc đợi ngoài courthouse, còn court mới ra phán quyết. Tiếng Anh Anh hay nói the law courts hoặc the court hơn. Phóng viên thích cụm on the courthouse steps."
+ },
+ "courtyard": {
+  "mis": [
+   {
+    "w": "The children are playing at the courtyard.",
+    "r": "The children are playing in the courtyard.",
+    "why": "Không gian khép kín đi với in chứ không phải at."
+   },
+   {
+    "w": "We have a courtyard in front of our house, outside the gate.",
+    "r": "We have a front yard in front of our house, outside the gate.",
+    "why": "Courtyard được tường hoặc nhà bao quanh; khoảng trống mở phía trước là front yard."
+   }
+  ],
+  "u": "Courtyard là khoảng không gian ngoài trời có tường hoặc tòa nhà bao quanh, thấy ở lâu đài, trường học, khách sạn và nhà truyền thống. Vì khép kín nên người ta ở trong hoặc băng qua nó: in the courtyard, across the courtyard. Vườn hay sân gắn với nhà thường mở ít nhất một phía. Ở Anh, sân trường có thể gọi là quad."
+ },
+ "criterion": {
+  "mis": [
+   {
+    "w": "The main criteria is price.",
+    "r": "The main criterion is price.",
+    "why": "Criteria là số nhiều; số ít là criterion."
+   },
+   {
+    "w": "These criterions are important.",
+    "r": "These criteria are important.",
+    "why": "Số nhiều của criterion là dạng bất quy tắc criteria."
+   }
+  ],
+  "u": "Criterion là tiêu chuẩn dùng để đánh giá hoặc lựa chọn, số nhiều là criteria theo kiểu Hy Lạp. Nhầm hai dạng là lỗi kinh điển: one criterion is, several criteria are. Mẫu thường gặp: meet the criteria, criteria for admission và the key criterion. Từ khá trang trọng, nên khi nói thường nhiều người chỉ dùng requirement hoặc standard."
+ },
+ "curfew": {
+  "mis": [
+   {
+    "w": "My parents put me a curfew.",
+    "r": "My parents put a curfew on me.",
+    "why": "Put cần on me; hoặc nói they gave me a curfew."
+   },
+   {
+    "w": "The city is under the curfew since Monday.",
+    "r": "The city has been under curfew since Monday.",
+    "why": "Dùng hiện tại hoàn thành với since và không có mạo từ sau under curfew."
+   }
+  ],
+  "u": "Curfew là quy định yêu cầu mọi người phải ở trong nhà, hoặc không ra đường, sau một giờ nhất định. Nó có thể do chính quyền đặt ra khi bất ổn hay dịch bệnh, hoặc do cha mẹ đặt cho thanh thiếu niên. Động từ thường gặp là impose, enforce, lift và break. Nói under curfew, không có mạo từ. Đây là danh từ đếm được: a ten o'clock curfew."
+ },
+ "cyclist": {
+  "mis": [
+   {
+    "w": "My brother is a cycler.",
+    "r": "My brother is a cyclist.",
+    "why": "Danh từ chuẩn chỉ người đi xe đạp là cyclist."
+   },
+   {
+    "w": "The cyclist drove too fast down the hill.",
+    "r": "The cyclist rode too fast down the hill.",
+    "why": "Người đi xe đạp ride; drive dùng cho ô tô."
+   }
+  ],
+  "u": "Cyclist là người đi xe đạp, dù để thể thao, đi lại hay giải trí. Đây là từ trung tính trong tin tức và văn bản về an toàn giao thông: cyclists and pedestrians. Dùng ride, không dùng drive. Biker dễ gây hiểu lầm vì thường chỉ người đi mô tô, nên hãy chọn cyclist trừ khi ngữ cảnh rõ ràng. Động từ liên quan là cycle, còn môn này gọi là cycling."
+ },
+ "dashboard": {
+  "mis": [
+   {
+    "w": "Open the dashboard in your laptop to see the numbers.",
+    "r": "Open the dashboard on your laptop to see the numbers.",
+    "why": "Thiết bị đi với on chứ không phải in."
+   },
+   {
+    "w": "Our dashboard has many informations about sales.",
+    "r": "Our dashboard has a lot of information about sales.",
+    "why": "Information không đếm được và không có số nhiều."
+   }
+  ],
+  "u": "Dashboard có hai nghĩa chính. Trong ô tô, đó là bảng phía sau vô lăng, có đồng hồ tốc độ và các nút điều khiển. Trong phần mềm và kinh doanh, đó là màn hình gom các số liệu chính để xem nhanh, như doanh số hay lưu lượng truy cập. Bạn open, check hoặc build một dashboard, và nó show hoặc display dữ liệu. Nói on a screen nhưng in the dashboard of a car."
+ },
+ "decidedly": {
+  "mis": [
+   {
+    "w": "The film was decidedly enjoy.",
+    "r": "The film was decidedly enjoyable.",
+    "why": "Decidedly bổ nghĩa cho tính từ, nên enjoy phải là enjoyable."
+   },
+   {
+    "w": "The new menu is decidedly good than the old one.",
+    "r": "The new menu is decidedly better than the old one.",
+    "why": "Với than cần dạng so sánh better."
+   }
+  ],
+  "u": "Decidedly là trạng từ chỉ mức độ, nghĩa là rõ ràng, không còn nghi ngờ, và thường đứng trước tính từ hoặc dạng so sánh: decidedly different, decidedly better. Từ hơi trang trọng và thường thêm sắc thái khô khan hoặc nói giảm cho nhận xét tiêu cực: decidedly unimpressed. Đừng nhầm với decisively, chỉ cách hành động dứt khoát và nhanh."
+ },
+ "denture": {
+  "mis": [
+   {
+    "w": "My grandmother puts her denture every morning.",
+    "r": "My grandmother puts in her dentures every morning.",
+    "why": "Cụm động từ là put in, và dentures thường ở số nhiều cho cả bộ."
+   },
+   {
+    "w": "He works as a denture and makes false teeth.",
+    "r": "He works as a denturist and makes false teeth.",
+    "why": "Denture là vật; người làm ra nó là denturist."
+   }
+  ],
+  "u": "Dentures là răng giả dùng thay cho răng thật bị mất, và số nhiều là dạng bình thường khi nói về cả bộ: she wears dentures. Số ít denture xuất hiện trong ngữ cảnh chuyên môn, như partial denture cho vài chiếc răng. Bạn put in, take out, clean và fit dentures. Plate là cách nói cũ, thân mật."
+ },
+ "detriment": {
+  "mis": [
+   {
+    "w": "Smoking is detriment to your health.",
+    "r": "Smoking is detrimental to your health.",
+    "why": "Tính từ là detrimental; detriment là danh từ."
+   },
+   {
+    "w": "He studied hard in the detriment of his health.",
+    "r": "He studied hard to the detriment of his health.",
+    "why": "Cụm cố định là to the detriment of."
+   }
+  ],
+  "u": "Detriment là danh từ trang trọng chỉ tác hại hay bất lợi, chủ yếu dùng trong cụm cố định. To the detriment of nghĩa là gây ảnh hưởng xấu tới: he worked late, to the detriment of his health. Without detriment to là cách nói pháp lý hoặc hành chính cho không gây hại cho. Tính từ là detrimental, còn trong lời nói thường ngày người ta hay dùng harm hoặc damage."
+ },
+ "eagle": {
+  "mis": [
+   {
+    "w": "Eagle is a symbol of freedom in the USA.",
+    "r": "The eagle is a symbol of freedom in the USA.",
+    "why": "Danh từ đếm được số ít cần mạo từ, ở đây là the cho cả loài."
+   },
+   {
+    "w": "He has an eagle's eyes.",
+    "r": "He has eagle eyes.",
+    "why": "Thành ngữ là eagle eyes, với eagle làm từ bổ nghĩa."
+   }
+  ],
+  "u": "Eagle là loài chim săn mồi lớn với đôi cánh khỏe, thị lực sắc bén và mỏ cong. Ngoài con vật, từ này xuất hiện trong biểu tượng quốc gia, như đại bàng đầu trắng của Hoa Kỳ. Thành ngữ dùng nó cho thị lực tinh: have eagle eyes, watch like an eagle. Trong golf, eagle nghĩa là dưới chuẩn hai gậy trên một lỗ."
+ },
+ "earnings": {
+  "mis": [
+   {
+    "w": "My earning is not enough to live in this city.",
+    "r": "My earnings are not enough to live in this city.",
+    "why": "Earnings là danh từ số nhiều nên động từ là are."
+   },
+   {
+    "w": "She spends all her earnings for food.",
+    "r": "She spends all her earnings on food.",
+    "why": "Động từ spend đi với giới từ on."
+   }
+  ],
+  "u": "Earnings là số tiền một người hay công ty kiếm được, và hầu như luôn ở số nhiều: her earnings, company earnings. Trong tài chính nó chỉ lợi nhuận, như earnings report. So với salary là khoản trả cố định của chủ, earnings rộng hơn và gồm cả thưởng lẫn thu nhập tự do. Dùng động từ số nhiều: my earnings have fallen."
+ },
+ "electromagnetic": {
+  "mis": [
+   {
+    "w": "Light is an electromagnetic.",
+    "r": "Light is an electromagnetic wave.",
+    "why": "Electromagnetic là tính từ và cần danh từ đi sau."
+   },
+   {
+    "w": "Radio signals are electro-magnetics waves.",
+    "r": "Radio signals are electromagnetic waves.",
+    "why": "Viết liền một từ, và tính từ không thêm s số nhiều."
+   }
+  ],
+  "u": "Electromagnetic mô tả những thứ liên quan đồng thời đến điện và từ, là tính từ chuẩn trong khoa học. Phần lớn cách dùng nằm trong các cặp cố định: electromagnetic wave, radiation, field, spectrum, force. Ánh sáng, sóng radio và tia X đều là dạng bức xạ điện từ. Viết liền một từ, và dạng rút gọn EM xuất hiện trong văn bản kỹ thuật."
+ },
+ "electrostatic": {
+  "mis": [
+   {
+    "w": "Rubbing a balloon creates an electrostatic.",
+    "r": "Rubbing a balloon creates an electrostatic charge.",
+    "why": "Electrostatic là tính từ và cần danh từ đi sau."
+   },
+   {
+    "w": "Electrostatic is caused by electrons moving through a wire.",
+    "r": "Electric current is caused by electrons moving through a wire.",
+    "why": "Electrostatic mô tả điện tích đứng yên chứ không phải dòng điện chạy."
+   }
+  ],
+  "u": "Electrostatic là tính từ vật lý chỉ hiệu ứng của điện tích đứng yên, như cú giật từ tay nắm cửa hay tóc dựng lên gần quả bóng bay. Từ đi với charge, field, force và discharge. Đừng dùng cho dòng điện chạy trong dây dẫn, loại đó chỉ gọi là electric. Trong lời nói thường ngày nó được rút gọn thành static."
+ },
+ "epilepsy": {
+  "mis": [
+   {
+    "w": "He has an epilepsy.",
+    "r": "He has epilepsy.",
+    "why": "Epilepsy là danh từ không đếm được và không có mạo từ."
+   },
+   {
+    "w": "She is epilepsy.",
+    "r": "She has epilepsy.",
+    "why": "Epilepsy là danh từ chỉ bệnh; dùng has hoặc is epileptic."
+   }
+  ],
+  "u": "Epilepsy là bệnh lâu dài của não gây các cơn co giật lặp lại. Dùng have, suffer from hoặc be diagnosed with epilepsy, không có mạo từ. Tính từ là epileptic, và trong văn viết cẩn trọng hiện nay người ta nói a person with epilepsy thay vì an epileptic. Một cơn là seizure hoặc fit, và điều trị thường bằng thuốc chống co giật."
+ },
+ "eruption": {
+  "mis": [
+   {
+    "w": "There was an erupt of the volcano.",
+    "r": "There was an eruption of the volcano.",
+    "why": "Eruption là danh từ; erupt là động từ."
+   },
+   {
+    "w": "The eruption of Mount Etna was happened in 2001.",
+    "r": "The eruption of Mount Etna happened in 2001.",
+    "why": "Happen là nội động từ nên không dùng bị động."
+   }
+  ],
+  "u": "Eruption là danh từ chỉ sự phun trào bất ngờ, thường là dung nham, tro và khí từ núi lửa. Nó cũng mô tả cơn bùng phát cảm xúc hoặc bạo lực: an eruption of anger, an eruption of laughter. Trong y học, nó chỉ phát ban nổi trên da. Động từ là erupt, và danh từ đếm được: three eruptions in a decade."
+ },
+ "espionage": {
+  "mis": [
+   {
+    "w": "He was arrested for an espionage.",
+    "r": "He was arrested for espionage.",
+    "why": "Espionage là danh từ không đếm được và không có mạo từ."
+   },
+   {
+    "w": "The company hired an espionage to steal our designs.",
+    "r": "The company hired a spy to steal our designs.",
+    "why": "Espionage là hoạt động; người thực hiện là spy."
+   }
+  ],
+  "u": "Espionage là hoạt động bí mật thu thập thông tin mật, thường cho một chính phủ hoặc công ty đối thủ. Từ trang trọng và không đếm được: commit, engage in hoặc be charged with espionage. Bạn thường gặp trong các cụm như industrial espionage và cyber espionage. Người thực hiện là spy hoặc agent, không bao giờ là an espionage."
+ },
+ "evidently": {
+  "mis": [
+   {
+    "w": "It was evidently for everyone that he was lying.",
+    "r": "It was evident to everyone that he was lying.",
+    "why": "Sau was dùng tính từ evident đi với to, không dùng trạng từ."
+   },
+   {
+    "w": "Evidently, I think the plan will fail, but I am not sure.",
+    "r": "Perhaps the plan will fail, but I am not sure.",
+    "why": "Evidently nghĩa là rõ qua bằng chứng nên không dùng cho phỏng đoán không chắc."
+   }
+  ],
+  "u": "Evidently nghĩa là theo cách có thể thấy từ sự việc, nên nó nêu kết luận mà bằng chứng đã làm rõ: she had evidently been crying. Từ thường đứng đầu mệnh đề hoặc trước tính từ. So với apparently có thể gợi sự nghi ngờ, evidently nghe chắc chắn hơn. Tính từ là evident, như trong it is evident that."
+ },
+ "financially": {
+  "mis": [
+   {
+    "w": "The company is in a bad financially situation.",
+    "r": "The company is in a bad financial situation.",
+    "why": "Trước danh từ dùng tính từ financial, không dùng trạng từ."
+   },
+   {
+    "w": "My parents support me in financial.",
+    "r": "My parents support me financially.",
+    "why": "Trạng từ financially đứng sau động từ; financial là tính từ."
+   }
+  ],
+  "u": "Financially là trạng từ nghĩa là xét về tiền bạc. Nó bổ nghĩa cho tính từ hoặc động từ: financially secure, to support someone financially, financially viable. Cũng có thể đứng đầu câu: financially, the project makes sense. Đừng dùng trước danh từ, ở đó cần financial. Fiscally hẹp hơn và gắn với ngân sách và thuế của nhà nước."
+ },
+ "fingerprint": {
+  "mis": [
+   {
+    "w": "The police found his fingerprints in the knife.",
+    "r": "The police found his fingerprints on the knife.",
+    "why": "Dấu trên bề mặt đi với on chứ không phải in."
+   },
+   {
+    "w": "The fingerprint of every person is different with others.",
+    "r": "Every person's fingerprint is different from everyone else's.",
+    "why": "Different đi với from chứ không phải with."
+   }
+  ],
+  "u": "Fingerprint là hoa văn các đường vân trên đầu ngón tay, riêng biệt cho từng người nên dùng để nhận dạng trong công tác điều tra và trên điện thoại. Động từ hay gặp là leave, take, dust for và match. Dấu vân tay để lại on đồ vật. Từ cũng dùng nghĩa bóng cho mọi dấu hiệu riêng biệt, như digital fingerprint, và làm động từ: they fingerprinted the suspect."
+ },
+ "fluidity": {
+  "mis": [
+   {
+    "w": "Cash fluidity is important for a company.",
+    "r": "Cash liquidity is important for a company.",
+    "why": "Tiền sẵn có gọi là liquidity; fluidity nói về dòng chảy hoặc dễ thay đổi."
+   },
+   {
+    "w": "The dancer moved with great fluidness.",
+    "r": "The dancer moved with great fluidity.",
+    "why": "Danh từ là fluidity; fluidness không chuẩn."
+   }
+  ],
+  "u": "Fluidity là tính chất chảy dễ dàng, dù của chất lỏng, một chuyển động hay một ý tưởng. Nó có nghĩa vật lý trong khoa học, như membrane fluidity, và nghĩa trừu tượng: the fluidity of identity or language. Tính từ là fluid. Với tiền có thể đổi nhanh thành tiền mặt, hãy dùng liquidity."
+ },
+ "foreseeable": {
+  "mis": [
+   {
+    "w": "I will stay here in foreseeable future.",
+    "r": "I will stay here for the foreseeable future.",
+    "why": "Cụm cố định là for the foreseeable future."
+   },
+   {
+    "w": "The accident was not foreseeing.",
+    "r": "The accident was not foreseeable.",
+    "why": "Đuôi -able nghĩa là có thể lường trước; -ing sẽ nghĩa là đang lường trước."
+   }
+  ],
+  "u": "Foreseeable mô tả điều có thể dự đoán là có khả năng xảy ra. Cách dùng phổ biến nhất là cụm cố định for the foreseeable future, nghĩa là chừng nào ta còn có thể lập kế hoạch hợp lý. Trong luật nó xuất hiện ở foreseeable harm: người bình thường lẽ ra đã lường trước. Trái nghĩa là unforeseeable, và động từ là foresee."
+ },
+ "fortress": {
+  "mis": [
+   {
+    "w": "The fortress was built for protected the city.",
+    "r": "The fortress was built to protect the city.",
+    "why": "Mục đích dùng to + động từ nguyên mẫu, không dùng for + động từ."
+   },
+   {
+    "w": "He built a sand fortress in the beach.",
+    "r": "He built a sand fortress on the beach.",
+    "why": "Giới từ đi với beach là on."
+   }
+  ],
+  "u": "Fortress là công trình quân sự lớn, xây kiên cố để chống lại tấn công, thường là cả một quần thể có tường bao. Fort nhỏ hơn hoặc đơn giản hơn. Từ phổ biến trong sách lịch sử: a medieval fortress, to besiege hoặc capture a fortress. Nghĩa bóng là nơi rất an toàn: my home is my fortress, hoặc a fortress of tradition."
+ },
+ "fox": {
+  "mis": [
+   {
+    "w": "The foxs were hiding behind the tree.",
+    "r": "The foxes were hiding behind the tree.",
+    "why": "Danh từ tận cùng bằng x thêm -es ở số nhiều."
+   },
+   {
+    "w": "She is as sly as fox.",
+    "r": "She is as sly as a fox.",
+    "why": "Danh từ đếm được số ít cần mạo từ a."
+   }
+  ],
+  "u": "Fox là loài thú hoang nhỏ, đuôi xù và mõm nhọn. Trong truyện và thành ngữ, nó tượng trưng cho sự khôn ngoan và mưu mẹo: as cunning as a fox, to outfox someone. Con cái là vixen và con non là cub. Trong văn hóa Anh, săn cáo gây tranh cãi. Thân mật, gọi ai đó là fox có thể có nghĩa hấp dẫn."
+ },
+ "genesis": {
+  "mis": [
+   {
+    "w": "She explained the genesis from the project.",
+    "r": "She explained the genesis of the project.",
+    "why": "Danh từ genesis đi với of."
+   },
+   {
+    "w": "They compared the two genesises of the movement.",
+    "r": "They compared the two geneses of the movement.",
+    "why": "Số nhiều của genesis là geneses."
+   }
+  ],
+  "u": "Genesis nghĩa là nguồn gốc hay cách một thứ bắt đầu, trang trọng và có chiều sâu hơn start. Mẫu thường dùng là the genesis of an idea, a project hoặc a movement. Viết hoa, Genesis là sách đầu tiên của Kinh Thánh. Số nhiều là geneses. Từ thường đi với trace hoặc explain, như tracing the genesis of a theory."
+ },
+ "genome": {
+  "mis": [
+   {
+    "w": "Genome is the study of genes.",
+    "r": "Genomics is the study of genes.",
+    "why": "Ngành nghiên cứu là genomics; genome là bản thân vật chất di truyền."
+   },
+   {
+    "w": "Each gene has a whole genome.",
+    "r": "Each genome contains many genes.",
+    "why": "Genome là toàn bộ bộ gen nên một gen đơn lẻ không thể chứa nó."
+   }
+  ],
+  "u": "Genome là toàn bộ vật chất di truyền trong một sinh vật, gồm tất cả các gen. Các nhà khoa học sequence, map hoặc edit một genome, và Dự án Bộ gen người đã lập bản đồ bộ gen của chúng ta. Gen là một phần của genome, còn ngành nghiên cứu nó là genomics. Virus hay vi khuẩn cũng có genome. Là danh từ đếm được: the genomes of two species."
+ },
+ "geometry": {
+  "mis": [
+   {
+    "w": "Geometries are my favorite subject.",
+    "r": "Geometry is my favorite subject.",
+    "why": "Geometry là danh từ số ít không đếm được chỉ môn học."
+   },
+   {
+    "w": "She is good at the geometry.",
+    "r": "She is good at geometry.",
+    "why": "Môn học nói chung không dùng mạo từ."
+   }
+  ],
+  "u": "Geometry là ngành toán học về hình dạng, góc, đường thẳng và không gian. Là môn học thì không đếm được và đi với động từ số ít, dù kết thúc bằng s: geometry is hard. Các loại thường gặp là plane, solid và Euclidean geometry. Nghĩa bóng có thể chỉ bố cục của vật, như the geometry of a building."
+ },
+ "glare": {
+  "mis": [
+   {
+    "w": "The sun glare is too strong, so I wore anti-glares glasses.",
+    "r": "The sun glare is too strong, so I wore anti-glare glasses.",
+    "why": "Danh từ làm từ bổ nghĩa giữ nguyên số ít."
+   },
+   {
+    "w": "He gave me an angry glare at me.",
+    "r": "He gave me an angry glare.",
+    "why": "Với danh từ glare dùng gave me; at me thuộc về động từ glared."
+   }
+  ],
+  "u": "Glare có hai nghĩa. Là danh từ, nó là ánh sáng chói gắt gây khó chịu, như the glare of the sun on water, và tài xế có thể bị lóa vì glare. Nó cũng là cái nhìn giận dữ kéo dài: she gave him a glare. Động từ glare đi với at: she glared at him. In the glare of publicity nghĩa là dưới sự chú ý gay gắt của công chúng."
+ },
+ "grading": {
+  "mis": [
+   {
+    "w": "The gradings of this teacher is strict.",
+    "r": "This teacher's grading is strict.",
+    "why": "Grading không đếm được và ở đây không thêm s số nhiều."
+   },
+   {
+    "w": "Grading papers takes much times.",
+    "r": "Grading papers takes a lot of time.",
+    "why": "Time không đếm được nên không có số nhiều."
+   }
+  ],
+  "u": "Grading là quá trình cho điểm hoặc xếp loại bằng chữ cái cho bài làm của học sinh: grading essays, a grading scale. Từ phổ biến trong tiếng Anh Mỹ, còn trường học ở Anh thường nói marking. Nó cũng có thể là phân loại theo chất lượng, như grading of eggs. Grading không đếm được, và grade là kết quả cuối cùng."
+ },
+ "gravel": {
+  "mis": [
+   {
+    "w": "There are many gravels on the road.",
+    "r": "There is a lot of gravel on the road.",
+    "why": "Gravel không đếm được và ở đây không có số nhiều."
+   },
+   {
+    "w": "The driveway is covered by gravel.",
+    "r": "The driveway is covered with gravel.",
+    "why": "Cover đi với with cho chất liệu phủ."
+   }
+  ],
+  "u": "Gravel là hỗn hợp rời gồm đá nhỏ dùng cho lối đi, đường vào nhà và mặt đường. Từ không đếm được: some gravel, a load of gravel, a tonne of gravel, nên cần từ chỉ lượng khi nói số lượng. Nó cũng làm từ bổ nghĩa: a gravel path. Gravel to hơn cát nhưng nhỏ hơn đá tảng, và tiếng kêu khi bước lên là tiếng lạo xạo."
+ },
+ "heartbreaking": {
+  "mis": [
+   {
+    "w": "I was heartbreaking when I heard the news.",
+    "r": "I was heartbroken when I heard the news.",
+    "why": "-ing mô tả nguyên nhân gây cảm xúc; heartbroken mô tả người cảm thấy."
+   },
+   {
+    "w": "It is heart break to see her cry.",
+    "r": "It is heartbreaking to see her cry.",
+    "why": "Sau is cần tính từ; heartbreaking là tính từ."
+   }
+  ],
+  "u": "Heartbreaking mô tả điều gây nỗi buồn sâu sắc, như tin tức, câu chuyện, cảnh tượng hay quyết định. Nó mô tả nguyên nhân, còn heartbroken mô tả người đang buồn. Dùng với từ nhấn như absolutely hoặc truly. Vì mang nghĩa mạnh, nên để dành cho tình huống nghiêm trọng và dùng sad cho chuyện nhỏ hơn."
+ },
+ "heatwave": {
+  "mis": [
+   {
+    "w": "The heatwave lasts since Monday.",
+    "r": "The heatwave has lasted since Monday.",
+    "why": "Since cần thì hiện tại hoàn thành, không dùng hiện tại đơn."
+   },
+   {
+    "w": "There was a hot wave in July.",
+    "r": "There was a heatwave in July.",
+    "why": "Từ chuẩn là heatwave, không phải hot wave."
+   }
+  ],
+  "u": "Heatwave là đợt thời tiết nóng bất thường kéo dài, thường vài ngày trở lên và hay kèm cảnh báo chính thức. Động từ thường gặp là hit, sweep across và last. Ta nói during a heatwave hoặc in the middle of a heatwave. Cả heatwave lẫn heat wave đều gặp, nhưng dạng một từ phổ biến hơn trong tiếng Anh Anh."
+ },
+ "helper": {
+  "mis": [
+   {
+    "w": "He is very helper.",
+    "r": "He is very helpful.",
+    "why": "Sau very dùng tính từ helpful; helper là danh từ chỉ người."
+   },
+   {
+    "w": "The helper in the shop asked what I wanted.",
+    "r": "The shop assistant asked what I wanted.",
+    "why": "Người phục vụ khách trong cửa hàng gọi là shop assistant, không phải helper."
+   }
+  ],
+  "u": "Helper là người giúp làm một việc, thường không chính thức hoặc không có nhiều quyền hạn: a kitchen helper, a little helper. Từ mang sắc thái ấm áp, giản dị, hay dùng cho trẻ em hoặc tình nguyện viên. Với vai trò chính thức hoặc chuyên môn, assistant hay aide nghe chuyên nghiệp hơn. Tính từ là helpful, và nhầm hai từ này là lỗi thường gặp."
+ },
+ "herd": {
+  "mis": [
+   {
+    "w": "A herd of birds flew over the lake.",
+    "r": "A flock of birds flew over the lake.",
+    "why": "Chim đi theo flock; herd dành cho gia súc, voi và các loài tương tự."
+   },
+   {
+    "w": "A herd of cow ran across the field.",
+    "r": "A herd of cows ran across the field.",
+    "why": "Sau a herd of dùng danh từ số nhiều."
+   }
+  ],
+  "u": "Herd là nhóm lớn động vật cùng loài sống hoặc di chuyển cùng nhau, nhất là gia súc, voi, hươu và ngựa. Dùng flock cho chim và cừu, pack cho chó hoặc sói. Động từ herd nghĩa là lùa người hay vật lại cùng nhau. Nghĩa bóng, herd mentality là tâm lý chạy theo đám đông mà không suy nghĩ."
+ },
+ "imaginative": {
+  "mis": [
+   {
+    "w": "She has a very imaginary mind and writes wonderful stories.",
+    "r": "She has a very imaginative mind and writes wonderful stories.",
+    "why": "Imaginary nghĩa là không có thật; imaginative nghĩa là giỏi tạo ra ý tưởng."
+   },
+   {
+    "w": "The teacher praised the imaginative of my story.",
+    "r": "The teacher praised the imagination in my story.",
+    "why": "Sau the cần danh từ: imagination, không phải tính từ."
+   }
+  ],
+  "u": "Imaginative mô tả người hoặc tác phẩm thể hiện tư duy sáng tạo, độc đáo: an imaginative child, an imaginative solution. Cẩn thận đừng nhầm với imaginary, nghĩa là chỉ tồn tại trong tâm trí, như bạn tưởng tượng. Imagined cũng khác, nghĩa là không có thật. Danh từ là imagination, và trạng từ là imaginatively."
+ },
+ "infirmary": {
+  "mis": [
+   {
+    "w": "He was sent to infirmary at school.",
+    "r": "He was sent to the infirmary at school.",
+    "why": "Danh từ đếm được số ít cần mạo từ."
+   },
+   {
+    "w": "Old age brings infirmary and weakness.",
+    "r": "Old age brings infirmity and weakness.",
+    "why": "Infirmary là nơi chăm sóc người ốm; infirmity là tình trạng yếu ớt về thể chất."
+   }
+  ],
+  "u": "Infirmary là nơi chữa bệnh hoặc chấn thương nhẹ bên trong một cơ sở như trường học, nhà tù, tu viện hay căn cứ quân sự. Nó nhỏ và đơn giản hơn bệnh viện. Ở Anh, một số bệnh viện cũ vẫn giữ từ này trong tên, như Royal Infirmary. Từ hơi cổ, và sickbay là lựa chọn phổ biến ở trường học và trên tàu."
+ },
+ "inflow": {
+  "mis": [
+   {
+    "w": "There is a big inflow to foreign money into the economy.",
+    "r": "There is a big inflow of foreign money into the economy.",
+    "why": "Inflow đi với of cho thứ chảy vào."
+   },
+   {
+    "w": "Cash inflow means money that the company spends.",
+    "r": "Cash inflow means money that the company receives.",
+    "why": "Inflow là tiền đi vào; tiền đi ra là outflow."
+   }
+  ],
+  "u": "Inflow là sự chuyển động của thứ gì đó vào một nơi, như nước vào bể hay tiền vào doanh nghiệp. Trong tài chính xuất hiện ở cash inflow hoặc capital inflow, thường đi cặp với outflow. Dùng inflow of cho thứ chảy vào và into cho nơi đến: an inflow of funds into the bank. Influx thường gợi dòng người ào vào với số lượng lớn."
+ },
+ "jasmine": {
+  "mis": [
+   {
+    "w": "I like jasmines tea.",
+    "r": "I like jasmine tea.",
+    "why": "Danh từ làm từ bổ nghĩa giữ nguyên số ít."
+   },
+   {
+    "w": "The jasmine smells sweetly.",
+    "r": "The jasmine smells sweet.",
+    "why": "Sau smell dùng tính từ, không dùng trạng từ."
+   }
+  ],
+  "u": "Jasmine là cây bụi leo có hoa nhỏ màu trắng hoặc vàng, thơm, và cũng là mùi hương hay trà làm từ hoa. Là cây thì đếm được, nhưng là hương vị hay nước hoa thì không đếm được: the smell of jasmine. Nó làm từ bổ nghĩa trong jasmine tea và jasmine rice, một loại gạo hạt dài thơm. Jasmine cũng là tên con gái."
+ },
+ "larceny": {
+  "mis": [
+   {
+    "w": "The larceny took my wallet on the bus.",
+    "r": "The thief took my wallet on the bus.",
+    "why": "Larceny là tội; người phạm tội là thief."
+   },
+   {
+    "w": "He did a larceny in the shop.",
+    "r": "He committed larceny in the shop.",
+    "why": "Tội phạm được commit nên dùng commit thay vì do."
+   }
+  ],
+  "u": "Larceny là thuật ngữ pháp lý chỉ việc lấy tài sản của người khác khi chưa được phép và có ý chiếm giữ. Từ dùng trong ngữ cảnh luật Mỹ và một số hệ thống luật Anh, mang tính trang trọng. Có các loại petty hoặc grand larceny tùy giá trị. Trong đời thường người ta nói theft hoặc stealing. Ta nói commit larceny hoặc be charged with larceny."
+ },
+ "lastly": {
+  "mis": [
+   {
+    "w": "At lastly, I want to thank everyone.",
+    "r": "Lastly, I want to thank everyone.",
+    "why": "Không thêm at trước lastly; at last là cụm khác."
+   },
+   {
+    "w": "Lastly I arrived home after a long journey.",
+    "r": "At last I arrived home after a long journey.",
+    "why": "Lastly đánh dấu mục cuối trong danh sách; at last nghĩa là sau thời gian dài chờ đợi."
+   }
+  ],
+  "u": "Lastly là trạng từ liên kết dùng để giới thiệu ý cuối cùng trong bài nói, bài viết hay danh sách, thường sau firstly hoặc secondly: and lastly, I would like to thank you. Nó đứng đầu câu và theo sau là dấu phẩy. Không dùng với nghĩa sau thời gian chờ lâu, trường hợp đó dùng at last. Finally và last of all là các lựa chọn gần nghĩa."
+ }
+}

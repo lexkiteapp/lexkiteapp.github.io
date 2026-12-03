@@ -1,0 +1,198 @@
+{
+ "_doc": "Tab Thi thử (#/tests) – d do web/js/tests-hub.js dựng từ dữ liệu thật: chip kỳ thi · thẻ sẵn sàng (điểm dự đoán, mục tiêu, 4 kỹ năng) · giáo viên + mẹo · thi thử đầy đủ · kiểm tra nhanh · lối vào khác (CBT + mọi đề cũ) · lịch sử điểm. Đầu trang + thanh tab = shell chung.",
+ "remove": [
+  ":scope > main > header",
+  ":scope > main > nav"
+ ],
+ "swap": {
+  "max-w-[390px]": "",
+  "min-h-screen": "min-h-0",
+  "pb-28": "pb-24",
+  "border-dashed": "border-transparent"
+ },
+ "i18n": {
+  "Estimated Readiness": "Điểm dự đoán",
+  "Preparedness Index": "Chỉ số sẵn sàng",
+  "15-Minute Diagnostic": "Chẩn đoán nhanh"
+ },
+ "text": {
+  "Tests Hub": "d.title",
+  "Exam Simulation & Diagnostic Practice": "d.sub",
+  "Quick Skills Calibration": "d.q.title",
+  "+50 XP": "d.q.pill",
+  "15 mixed exam questions to refresh score prediction and streak": "d.q.desc",
+  "Start Quick Test (15 min)": "d.q.cta",
+  "Official IELTS Academic": "d.hero.name",
+  "2h 45m": "d.hero.total",
+  "Recent Mock Scores": "d.histTitle",
+  "Last 30 days": "d.histNote",
+  "View score history and analytics": "d.histCta",
+  "Band 6.5": "d.est",
+  "Target: 7.0": "d.target",
+  "+0.5 needed": "d.need",
+  "85%": "d.pct + '%'",
+  "Target Band 7.0 within reach • 12 days to projected exam ready": "d.note",
+  "Focus on Reading Passage 3 and Writing Task 2 coherence to bridge the final 0.5 band gap.": "d.coach",
+  "Focus Strategy": "d.coachLabel",
+  "Full Mock Exam Simulation": "d.hero.label",
+  "Start Full Mock": "d.hero.cta"
+ },
+ "html": {
+  ":scope > main > div > section:nth-child(4) > div:nth-child(1)": "d.teacher"
+ },
+ "attr": {
+  ":scope > main > div > section:nth-child(2)": {
+   "aria-label": "d.examAria"
+  },
+  ":scope > main > div > section:nth-child(3) > div:nth-child(2) > div:nth-child(2)": {
+   "role": "'progressbar'",
+   "aria-valuemin": "0",
+   "aria-valuemax": "100",
+   "aria-valuenow": "d.pct",
+   "aria-label": "t('Chỉ số sẵn sàng')"
+  },
+  ":scope > main > div > section:nth-child(3) > div:nth-child(2) > div:nth-child(2) > div": {
+   "style": "'width:' + d.pct + '%'"
+  },
+  ":scope > main > div > section:nth-child(5) > button": {
+   "data-href": "d.hero.href"
+  },
+  ":scope > main > div > section:nth-child(6) > button": {
+   "data-href": "d.q.href"
+  },
+  ":scope > main > div > section:last-child > button": {
+   "data-href": "d.histHref"
+  },
+  ":scope > main > div > section:nth-child(4) > div:nth-child(1)": {
+   "aria-label": "d.coachName"
+  }
+ },
+ "repeat": [
+  {
+   "list": "d.exams",
+   "as": "c",
+   "variants": {
+    "on": ":scope > main > div > section:nth-child(2) > button:nth-child(1)",
+    "off": ":scope > main > div > section:nth-child(2) > button:nth-child(2)"
+   },
+   "samples": ":scope > main > div > section:nth-child(2) > button",
+   "pick": "c.on ? 'on' : 'off'",
+   "bind": {
+    "on": {
+     "html": {
+      ":scope": "e(c.name)"
+     },
+     "attr": {
+      ":scope": {
+       "data-exam-set": "c.k"
+      }
+     }
+    },
+    "off": {
+     "html": {
+      ":scope": "e(c.name)"
+     },
+     "attr": {
+      ":scope": {
+       "data-exam-set": "c.k"
+      }
+     }
+    }
+   }
+  },
+  {
+   "list": "d.skills",
+   "as": "r",
+   "variants": {
+    "c1": ":scope > main > div > section:nth-child(3) > div:nth-child(3) > div:nth-child(1)"
+   },
+   "samples": ":scope > main > div > section:nth-child(3) > div:nth-child(3) > div",
+   "pick": "'c1'",
+   "bind": {
+    "c1": {
+     "html": {
+      ":scope > span:nth-child(1)": "e(r.name)",
+      ":scope > span:nth-child(2)": "e(r.val)"
+     }
+    }
+   }
+  },
+  {
+   "list": "d.mods",
+   "as": "r",
+   "variants": {
+    "c1": ":scope > main > div > section:nth-child(5) > div:nth-child(2) > div:nth-child(1)"
+   },
+   "samples": ":scope > main > div > section:nth-child(5) > div:nth-child(2) > div",
+   "pick": "'c1'",
+   "bind": {
+    "c1": {
+     "html": {
+      ":scope > div > span:nth-child(1)": "e(r.name)",
+      ":scope > div > span:nth-child(2)": "e(r.sub)",
+      ":scope > span": "r.icon"
+     }
+    }
+   }
+  },
+  {
+   "list": "d.more",
+   "as": "r",
+   "variants": {
+    "c1": ":scope > main > div > section:nth-child(7)"
+   },
+   "samples": ":scope > main > div > section:nth-child(7)",
+   "pick": "'c1'",
+   "bind": {
+    "c1": {
+     "tag": {
+      ":scope": {
+       "to": "a"
+      }
+     },
+     "attr": {
+      ":scope": {
+       "href": "r.href"
+      }
+     },
+     "html": {
+      ":scope > div:nth-child(1) > div:nth-child(2) > h4": "e(r.name)",
+      ":scope > div:nth-child(1) > div:nth-child(2) > p": "e(r.note)",
+      ":scope > div:nth-child(1) > div:nth-child(1) > span": "r.icon"
+     }
+    }
+   }
+  },
+  {
+   "list": "d.rows",
+   "as": "r",
+   "variants": {
+    "hi": ":scope > main > div > section:last-child > div:nth-child(2) > div:nth-child(1)",
+    "lo": ":scope > main > div > section:last-child > div:nth-child(2) > div:nth-child(2)"
+   },
+   "samples": ":scope > main > div > section:last-child > div:nth-child(2) > div",
+   "pick": "r.hi ? 'hi' : 'lo'",
+   "bind": {
+    "hi": {
+     "html": {
+      ":scope > div > div:nth-child(1)": "e(r.score)",
+      ":scope > div > div:nth-child(2) > span:nth-child(1)": "e(r.name)",
+      ":scope > div > div:nth-child(2) > span:nth-child(2)": "e(r.when)"
+     }
+    },
+    "lo": {
+     "html": {
+      ":scope > div > div:nth-child(1)": "e(r.score)",
+      ":scope > div > div:nth-child(2) > span:nth-child(1)": "e(r.name)",
+      ":scope > div > div:nth-child(2) > span:nth-child(2)": "e(r.when)"
+     }
+    }
+   }
+  }
+ ],
+ "cls": {
+  ":scope": {
+   "justify-center": "'flex-col'"
+  }
+ }
+}

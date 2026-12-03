@@ -1,0 +1,752 @@
+{
+ "that": {
+  "mis": [
+   {
+    "w": "I like that shoes.",
+    "r": "I like those shoes.",
+    "why": "That points to one thing; for a plural noun you need those."
+   },
+   {
+    "w": "That's the man that I met him yesterday.",
+    "r": "That's the man that I met yesterday.",
+    "why": "In a relative clause the pronoun already stands for the object, so him is repeated by mistake."
+   }
+  ],
+  "u": "As a determiner, that points to something singular and farther away in space, time or mind: that building, that summer. It pairs with this for near and far, and its plural is those. The same word also introduces clauses (I know that she left) and relative clauses, but those are separate uses. Tone matters too: that can sound distant or dismissive, as in that idea of yours."
+ },
+ "then": {
+  "mis": [
+   {
+    "w": "I will call you then I finish work.",
+    "r": "I will call you when I finish work.",
+    "why": "Then is an adverb of time and cannot join two clauses; use when or after."
+   },
+   {
+    "w": "Then, we went home, then we slept.",
+    "r": "Then we went home, and then we slept.",
+    "why": "Two clauses joined by only a comma are a comma splice; add and or a full stop."
+   }
+  ],
+  "u": "Then places an event in time, either in the past (we were young then) or as the next step in a sequence (stir, then bake). It is an adverb, so it cannot link two clauses by itself the way and or when can. It also appears in if clauses: if you are tired, then rest. Compared with next, then is more general and often fits spoken stories, while afterwards stresses what came later."
+ },
+ "they": {
+  "mis": [
+   {
+    "w": "My brother and sister, they lives in Hue.",
+    "r": "My brother and sister live in Hue.",
+    "why": "The pronoun they takes a plural verb, and repeating the subject is unnecessary."
+   },
+   {
+    "w": "Everyone is happy because they is here.",
+    "r": "Everyone is happy because they are here.",
+    "why": "They always takes are or were, never is."
+   }
+  ],
+  "u": "They is the subject pronoun for two or more people or things already mentioned. It also works as a singular pronoun for one person whose gender is unknown or unimportant, as in someone called, and they left a message; the verb stays plural even then. The object form is them and the possessive is their. Avoid repeating a noun subject and they together in one clause, which sounds unnatural."
+ },
+ "thing": {
+  "mis": [
+   {
+    "w": "I bought many useful thing.",
+    "r": "I bought many useful things.",
+    "why": "After many a plural noun is needed."
+   },
+   {
+    "w": "Everything are ready now.",
+    "r": "Everything is ready now.",
+    "why": "Everything, although it contains thing, is singular and takes is."
+   }
+  ],
+  "u": "Thing is a flexible, vague noun for objects, ideas, actions or situations you do not want to name precisely: the best thing about it, a funny thing happened. Because it is vague, writing prefers a specific noun such as feature or problem. Remember the compounds everything, anything and nothing are singular. Also note the fixed phrases for one thing and the thing is, which introduce a reason or a difficulty."
+ },
+ "think": {
+  "mis": [
+   {
+    "w": "I am thinking that he is right.",
+    "r": "I think that he is right.",
+    "why": "Think meaning have an opinion is a stative use and is not normally used in the continuous."
+   },
+   {
+    "w": "I think to buy a new phone.",
+    "r": "I am thinking of buying a new phone.",
+    "why": "Think about or of is followed by an -ing form, not by to plus verb."
+   }
+  ],
+  "u": "Think has two main uses. To give an opinion it takes a that-clause or stands alone (I think so), and there it is usually simple, not continuous. To consider something over time it takes about or of and an -ing form, and the continuous is fine (I am thinking about moving). For negative opinions English prefers I don't think he will come to I think he won't come. Believe sounds firmer; suppose is more tentative."
+ },
+ "this": {
+  "mis": [
+   {
+    "w": "I like this shoes.",
+    "r": "I like these shoes.",
+    "why": "This is singular; with a plural noun you need these."
+   },
+   {
+    "w": "Look at this, it are funny.",
+    "r": "Look at this, it is funny.",
+    "why": "This and it are singular, so the verb must be is."
+   }
+  ],
+  "u": "This points to something singular that is near you in space, time or thought: this chair, this week, this idea. Its plural is these, and the far counterpart is that. It also works as a pronoun (this is my brother, who introduces a person to someone else) and, in phone talk, to say who is speaking. In writing, a bare this referring to a whole previous sentence can be vague; add a noun, as in this problem."
+ },
+ "through": {
+  "mis": [
+   {
+    "w": "I finished the work thorough Friday.",
+    "r": "I finished the work through Friday.",
+    "why": "Thorough is an adjective meaning careful; the preposition is spelled through."
+   },
+   {
+    "w": "We drove across the tunnel.",
+    "r": "We drove through the tunnel.",
+    "why": "Across suits a surface; through is needed for an enclosed space like a tunnel."
+   }
+  ],
+  "u": "Through describes movement from one side or end of an enclosed space to the other: through the tunnel, through the window. It is also used for means (learn through practice), for a whole period (through the night) and, in American English, for an inclusive end date (Monday through Friday). Do not confuse it with thorough, an adjective, or with throughout, which stresses every part. Across fits flat surfaces; through needs something around you."
+ },
+ "time": {
+  "mis": [
+   {
+    "w": "I have many times to study.",
+    "r": "I have a lot of time to study.",
+    "why": "In the sense of hours available, time is uncountable, so many times is wrong."
+   },
+   {
+    "w": "Please be in time at school every morning.",
+    "r": "Please be on time at school every morning.",
+    "why": "On time means punctual; in time means early enough to avoid being late for something."
+   }
+  ],
+  "u": "Time is uncountable when it means the hours you have or the flow of days (I have no time), and countable when it means occasions (three times) or an era (in ancient times). Learners often mix on time, which means exactly punctual, with in time, which means soon enough. Common frames include take time, spend time on something and it is time to go. Moment is shorter and more precise than time."
+ },
+ "today": {
+  "mis": [
+   {
+    "w": "I am busy in today.",
+    "r": "I am busy today.",
+    "why": "Today is an adverb here and needs no preposition."
+   },
+   {
+    "w": "The today weather is nice.",
+    "r": "Today's weather is nice.",
+    "why": "As a noun modifier, today needs the possessive form today's."
+   }
+  ],
+  "u": "Today names the present day and works as an adverb (I work today), as a noun (today is Friday) and, with an apostrophe, as a modifier (today's meeting). No preposition is needed before it, though from today and until today are fine. It can also mean the current era, as in young people today. Nowadays only covers the wider present period, and cannot replace today for one specific day."
+ },
+ "tonight": {
+  "mis": [
+   {
+    "w": "I will go out in tonight.",
+    "r": "I will go out tonight.",
+    "why": "Tonight is an adverb and takes no preposition."
+   },
+   {
+    "w": "I slept badly tonight.",
+    "r": "I slept badly last night.",
+    "why": "Tonight refers to this coming or current night, so a past action needs last night."
+   }
+  ],
+  "u": "Tonight means the night or evening of the present day and can be an adverb (we are eating out tonight) or a noun (tonight is special). It looks forward or refers to now; for a night that has already passed, use last night. Do not add in, at or on before it. It is a bit broader than this evening, because after midnight people may still say tonight about the night in progress."
+ },
+ "too": {
+  "mis": [
+   {
+    "w": "I want to go to.",
+    "r": "I want to go too.",
+    "why": "Too means also; to is a preposition or the infinitive marker and cannot end the sentence like that."
+   },
+   {
+    "w": "The soup is too much delicious.",
+    "r": "The soup is so delicious.",
+    "why": "Too carries a negative idea of excess, so it does not fit praise; use so or very."
+   }
+  ],
+  "u": "Too has two meanings. Placed before an adjective or adverb it means more than is acceptable: too hot to drink, too late to change. Placed at the end of a clause it means also: I like it too. Do not use it as a simple intensifier for good things; very or really is safer. It combines with to plus a verb to show the result (too tired to walk). Too much goes with uncountables, too many with countables."
+ },
+ "tooth": {
+  "mis": [
+   {
+    "w": "I have two tooths that hurt.",
+    "r": "I have two teeth that hurt.",
+    "why": "Tooth has an irregular plural, teeth."
+   },
+   {
+    "w": "I need to clean my tooth every day.",
+    "r": "I need to brush my teeth every day.",
+    "why": "You brush all your teeth, so the plural is natural; clean a single tooth only for one."
+   }
+  ],
+  "u": "Tooth is a noun with an irregular plural, teeth. In everyday health talk the plural is far more common: brush your teeth, my teeth hurt. Use the singular for one specific tooth, such as a loose tooth, a broken tooth or the dentist pulled a tooth. The idiom sweet tooth means a love of sweet food. Fang, tusk and molar name special kinds of teeth rather than being general substitutes."
+ },
+ "toothache": {
+  "mis": [
+   {
+    "w": "I have toothaches since yesterday.",
+    "r": "I have had a toothache since yesterday.",
+    "why": "Since needs the present perfect, and toothache is normally used with a."
+   },
+   {
+    "w": "My tooth ache is terrible.",
+    "r": "My toothache is terrible.",
+    "why": "The compound is written as one word."
+   }
+  ],
+  "u": "Toothache is a pain in a tooth, and it is usually used with the article: I have a toothache, she woke up with a toothache. It belongs to a family of ache compounds such as headache and stomachache, always written as one word. Say it hurts when you point to the tooth itself, and toothache for the condition. Dental pain sounds clinical, so a dentist or a leaflet would use it rather than a friend."
+ },
+ "town": {
+  "mis": [
+   {
+    "w": "I live in a town near of Hanoi.",
+    "r": "I live in a town near Hanoi.",
+    "why": "Near is already a preposition and takes no of."
+   },
+   {
+    "w": "I am going to the town to shop.",
+    "r": "I am going into town to shop.",
+    "why": "In this common phrase town takes no article."
+   }
+  ],
+  "u": "Town is a place bigger than a village and smaller than a city. The phrase go into town, with no article, means to the main shopping or business area of the place you live. The same applies to out of town and in town. Hometown is the town where you grew up. A town is usually seen as more personal than a city, which is why people talk about small-town life."
+ },
+ "traffic": {
+  "mis": [
+   {
+    "w": "There are many traffics in the city.",
+    "r": "There is a lot of traffic in the city.",
+    "why": "Traffic is uncountable, so it has no plural and needs a lot of."
+   },
+   {
+    "w": "I was late because of a traffic.",
+    "r": "I was late because of the traffic.",
+    "why": "With uncountable traffic, use the or no article, not a."
+   }
+  ],
+  "u": "Traffic means vehicles, and sometimes people or planes, moving along a route; it is uncountable. Say heavy, light or slow traffic, never many traffics. A traffic jam is a countable situation where vehicles stop. The word is also used for data on networks (website traffic) and, as a verb with a bad meaning, for illegal trade (traffic in drugs). Congestion names the state of being blocked, not the vehicles themselves."
+ },
+ "tree": {
+  "mis": [
+   {
+    "w": "There are many tree in the park.",
+    "r": "There are many trees in the park.",
+    "why": "Many is followed by a plural noun."
+   },
+   {
+    "w": "I sat under the shadow of the tree.",
+    "r": "I sat in the shade of the tree.",
+    "why": "Shade is the cool area under cover; shadow is the dark shape something casts."
+   }
+  ],
+  "u": "Tree is a countable noun for a tall plant with a trunk and branches. Use in the tree for something among the branches (a nest, a cat) and on the tree for fruit growing there. Common compounds include tree house, family tree and tree line. Trees are often named with the kind first: an oak tree, a palm tree. Do not call small garden plants trees; shrub or bush is better, and sapling means a young tree."
+ },
+ "trip": {
+  "mis": [
+   {
+    "w": "I did a trip to Da Lat.",
+    "r": "I took a trip to Da Lat.",
+    "why": "The usual verbs with trip are take, make or go on, not do."
+   },
+   {
+    "w": "We had a nice travel to Hue.",
+    "r": "We had a nice trip to Hue.",
+    "why": "Travel is an uncountable noun for the activity; a single journey is a trip."
+   }
+  ],
+  "u": "Trip is a countable noun for a single journey or visit, usually short or for a purpose: a business trip, a school trip. It is the natural choice where learners wrongly use the uncountable travel. The common verbs are take, make and go on. A journey stresses the travelling itself and sounds longer; an excursion is an organised short outing. Trip is also a verb meaning to catch your foot and stumble."
+ },
+ "true": {
+  "mis": [
+   {
+    "w": "Her dream became true.",
+    "r": "Her dream came true.",
+    "why": "The fixed phrase is come true, not become true."
+   },
+   {
+    "w": "He is a truly friend.",
+    "r": "He is a true friend.",
+    "why": "Before a noun you need the adjective true, not the adverb truly."
+   }
+  ],
+  "u": "True describes statements that match the facts (is it true that she left?) and also things that are real or loyal (a true friend, true love). The opposite is false for statements and fake for objects. The adverb is truly, and the noun is truth, so avoid saying a truly friend or the true of the story. It appears in fixed phrases such as come true and true to life. Correct is closer to right and wrong, while true fits claims."
+ },
+ "try": {
+  "mis": [
+   {
+    "w": "I try to find a job since March.",
+    "r": "I have been trying to find a job since March.",
+    "why": "Since needs a perfect tense for an action that continues up to now."
+   },
+   {
+    "w": "I tried to call him again to see if the line was fixed.",
+    "r": "I tried calling him again to see if the line was fixed.",
+    "why": "Try to do means make an effort; try doing means test a method to see the result."
+   }
+  ],
+  "u": "Try to plus a verb means make an effort, often with uncertain success (try to relax). Try plus -ing means test something to see its effect (try adding salt). Try on is for clothes, and try out is for testing something new. In informal talk try and do is common, but try to do is better in writing. Attempt sounds formal; seek often means look for, not make an effort."
+ },
+ "twice": {
+  "mis": [
+   {
+    "w": "I go there two times a week.",
+    "r": "I go there twice a week.",
+    "why": "For two occasions English uses twice, not two times, in ordinary talk."
+   },
+   {
+    "w": "He eats twice more than me.",
+    "r": "He eats twice as much as me.",
+    "why": "Use twice as ... as for comparing amounts, not twice more than."
+   }
+  ],
+  "u": "Twice means two times and goes with frequency (twice a week) or with multiples (twice the price, twice as fast). For comparison the right pattern is twice as much as, not twice more than. The idiom think twice means to hesitate and reconsider. For three or more occasions English switches to three times, four times. Twice usually sits at the end of a clause or before a frequency phrase."
+ },
+ "type": {
+  "mis": [
+   {
+    "w": "What types music do you like?",
+    "r": "What type of music do you like?",
+    "why": "Type takes of before the thing being classified."
+   },
+   {
+    "w": "He is not my type of a person.",
+    "r": "He is not my type of person.",
+    "why": "After type of, English normally leaves out the article."
+   }
+  ],
+  "u": "As a noun, type means a group of things sharing features: a type of tree, blood type. The usual frame is type of plus a noun without an article, and the plural is types of. It is a little more technical than kind and sort, which are more casual. In the phrase my type, it means the sort of person you find attractive. As a verb, type means to write on a keyboard, a separate use."
+ },
+ "unclassifiable": {
+  "mis": [
+   {
+    "w": "This book is unclassified by genre.",
+    "r": "This book is unclassifiable by genre.",
+    "why": "Unclassified means not secret or not sorted; unclassifiable means impossible to sort."
+   },
+   {
+    "w": "His music is an unclassifiable.",
+    "r": "His music is unclassifiable.",
+    "why": "It is an adjective and cannot take an article when used after be."
+   }
+  ],
+  "u": "Unclassifiable is a formal adjective for something that cannot be placed in any ordinary category, often with a hint of praise for originality: an unclassifiable artist, an unclassifiable fossil. It usually follows be or modifies a noun. It differs from unclassified, which only means not yet sorted or not secret. Writers pair it with adverbs such as largely or truly. Hard to categorise is the casual equivalent."
+ },
+ "uncle": {
+  "mis": [
+   {
+    "w": "I visited my uncles house.",
+    "r": "I visited my uncle's house.",
+    "why": "Possession needs an apostrophe plus s."
+   },
+   {
+    "w": "My uncle he lives in Paris.",
+    "r": "My uncle lives in Paris.",
+    "why": "Do not repeat the subject with a pronoun."
+   }
+  ],
+  "u": "Uncle names the brother of your parent or the husband of your aunt. In English it does not show whether he is on the mother's or father's side, so add that when needed. It also works as a title before a name (Uncle Tom), and then it is capitalised. Friends sometimes use it as a friendly address for an older man, but this is less common in English than in Vietnamese. The female counterpart is aunt."
+ },
+ "undeniably": {
+  "mis": [
+   {
+    "w": "It is undeniable beautiful.",
+    "r": "It is undeniably beautiful.",
+    "why": "Modifying an adjective needs the adverb form undeniably."
+   },
+   {
+    "w": "It is undeniably that she is talented.",
+    "r": "It is undeniable that she is talented.",
+    "why": "After it is, you need the adjective undeniable, not the adverb."
+   }
+  ],
+  "u": "Undeniably is a formal adverb that asserts a fact too strong to argue with: undeniably talented, undeniably the best. It can open a sentence or sit before an adjective or noun phrase. It is stronger than probably and more formal than clearly. In speech, English speakers prefer no doubt or definitely. Avoid it for opinions that people may reasonably dispute, because it will sound overconfident."
+ },
+ "unmemorable": {
+  "mis": [
+   {
+    "w": "The meal was no memorable.",
+    "r": "The meal was unmemorable.",
+    "why": "No cannot negate an adjective; use the prefix un- or not memorable."
+   },
+   {
+    "w": "It was a unmemorable day.",
+    "r": "It was an unmemorable day.",
+    "why": "Use an before a vowel sound."
+   }
+  ],
+  "u": "Unmemorable describes something so ordinary that people do not remember it: an unmemorable meal, an unmemorable melody. It is mildly negative and often used about performances, films and food. It is not about something you forgot by accident, but something that never stood out. Forgettable is the more common word in speech. Unremarkable is more neutral, while nondescript refers to plain appearance."
+ },
+ "very": {
+  "mis": [
+   {
+    "w": "I very like this book.",
+    "r": "I like this book very much.",
+    "why": "Very cannot modify a verb; use very much after the verb phrase."
+   },
+   {
+    "w": "She is very agree with me.",
+    "r": "She agrees with me completely.",
+    "why": "Very goes with adjectives and adverbs, not with verbs like agree."
+   }
+  ],
+  "u": "Very strengthens an adjective or adverb: very cold, very quickly. It does not go directly with verbs (say like it very much) or with absolute adjectives such as perfect or impossible. It also stresses a noun to mean exactly that one (the very first day). Not very often softens a negative idea. In writing, very is often replaced by a stronger word, such as freezing instead of very cold."
+ },
+ "viewable": {
+  "mis": [
+   {
+    "w": "The page is viewing on phones.",
+    "r": "The page is viewable on phones.",
+    "why": "Use the adjective viewable, not the participle viewing."
+   },
+   {
+    "w": "The video is viewable in everywhere.",
+    "r": "The video is viewable everywhere.",
+    "why": "Everywhere is an adverb and needs no preposition."
+   }
+  ],
+  "u": "Viewable describes content that can be seen or opened: a viewable video, viewable on mobile. It is common in technology, publishing and real estate, and it often carries the idea of permission or compatibility. It is narrower than visible, which can describe anything the eye can see. Watchable suggests moving pictures and sometimes entertainment value. Viewable is also not the same as viewed, which means someone already saw it."
+ },
+ "visit": {
+  "mis": [
+   {
+    "w": "I visited to my aunt last week.",
+    "r": "I visited my aunt last week.",
+    "why": "Visit takes a direct object with no preposition."
+   },
+   {
+    "w": "We visit often with my grandparents.",
+    "r": "We often visit my grandparents.",
+    "why": "Place the adverb before the verb and drop with after visit."
+   }
+  ],
+  "u": "As a verb, visit means to go to a person or place for a time and takes a direct object: visit my aunt, visit Hue. Do not add to or at. In American English, visit with someone can mean to chat. The noun is a visit, used with pay or make (pay a visit), and on a visit means as a guest. Stay with is longer; drop in on suggests a short, casual call."
+ },
+ "wait": {
+  "mis": [
+   {
+    "w": "I am waiting you at the gate.",
+    "r": "I am waiting for you at the gate.",
+    "why": "Wait needs for before the person or thing you are waiting for."
+   },
+   {
+    "w": "I will wait until you will arrive.",
+    "r": "I will wait until you arrive.",
+    "why": "After until, use the present simple for a future event."
+   }
+  ],
+  "u": "Wait means to stay somewhere or delay an action until something happens. It takes for before the thing expected (wait for the bus), or until before a time or clause. Without for, it stands alone: please wait here. Expect is different, because it means to think something will happen. In the phrase can't wait, it expresses strong excitement. Wait up means to stay awake for someone."
+ },
+ "wake": {
+  "mis": [
+   {
+    "w": "I waked up at six.",
+    "r": "I woke up at six.",
+    "why": "The past of wake is irregular: woke."
+   },
+   {
+    "w": "The alarm woke up me.",
+    "r": "The alarm woke me up.",
+    "why": "A pronoun object goes between wake and up."
+   }
+  ],
+  "u": "Wake means to stop sleeping or to cause someone to stop. Its forms are wake, woke, woken, and it is most often used with up: I woke up late. When the object is a pronoun, put it in the middle (wake me up). Awaken is more formal or literary and often figurative. Get up is different, because it means to leave your bed. Stir suggests the first small signs of waking."
+ },
+ "walk": {
+  "mis": [
+   {
+    "w": "I go to school by walk.",
+    "r": "I go to school on foot.",
+    "why": "By walk is not an English phrase; use on foot."
+   },
+   {
+    "w": "She walks fastly.",
+    "r": "She walks quickly.",
+    "why": "Fastly is not a word; fast or quickly is correct."
+   }
+  ],
+  "u": "Walk means to move on foot at a normal pace: walk to school, walk the dog. As a noun, it follows take or go for: take a walk, go for a walk. For manner of travel, use on foot, not by walk. Stroll is slow and relaxed, stride is long and confident, and march is steady and often in rank. Hike usually means a long walk in the countryside."
+ },
+ "wall": {
+  "mis": [
+   {
+    "w": "The picture is in the wall.",
+    "r": "The picture is on the wall.",
+    "why": "Use on for something attached to a surface."
+   },
+   {
+    "w": "They built a high wall around of the garden.",
+    "r": "They built a high wall around the garden.",
+    "why": "Around is already a preposition and takes no of."
+   }
+  ],
+  "u": "Wall is a countable noun for a vertical structure that divides or surrounds space. Pictures hang on the wall, and a hole is in the wall. The inside of a room is bounded by walls, but the whole building is not a wall. In the plural, walls can mean the boundaries of a room or a town (the city walls). The idiom hit a wall describes an obstacle in progress. Fence encloses a garden and is usually lower."
+ },
+ "way": {
+  "mis": [
+   {
+    "w": "I know a way to solve for this problem.",
+    "r": "I know a way to solve this problem.",
+    "why": "Solve is transitive and takes no preposition."
+   },
+   {
+    "w": "In my way to school, I buy bread.",
+    "r": "On my way to school, I buy bread.",
+    "why": "The fixed phrase for a journey is on the way."
+   }
+  ],
+  "u": "Way is a very common noun with several meanings: a manner (the way she speaks), a method (a way to learn), a route (the way home) and a direction (this way). Learn the patterns a way to do, a way of doing, and in a way. On the way means during a journey, while by the way adds a side comment. Way is also used informally as an intensifier, as in way too late."
+ },
+ "week": {
+  "mis": [
+   {
+    "w": "I will stay here for three week.",
+    "r": "I will stay here for three weeks.",
+    "why": "After a number above one, the plural weeks is needed."
+   },
+   {
+    "w": "I will see you on next week.",
+    "r": "I will see you next week.",
+    "why": "Next, last, this and every are used without on or in."
+   }
+  ],
+  "u": "Week is a unit of seven days, and the plural is weeks. Expressions with next, last, this and every are used without a preposition: next week, every week. Use in for a future point (in two weeks) and ago for the past (two weeks ago). Weekday refers to Monday through Friday, while the weekend is Saturday and Sunday. A fortnight is British for two weeks."
+ },
+ "welcome": {
+  "mis": [
+   {
+    "w": "They welcomed to us.",
+    "r": "They welcomed us.",
+    "why": "Welcome as a verb takes a direct object, without to."
+   },
+   {
+    "w": "They welcome with a big smile every guest.",
+    "r": "They welcome every guest with a big smile.",
+    "why": "Keep the object right after the verb; the manner phrase follows it."
+   }
+  ],
+  "u": "As a verb, welcome means to greet someone in a friendly way or to receive something gladly: welcome the guests, welcome the news. It takes a direct object and is often used with warmly. The phrase you're welcome is a reply to thank you. As an adjective, welcome describes something wanted, as in a welcome break. Greet is simply saying hello, while welcome adds warmth and a sense of invitation."
+ },
+ "well": {
+  "mis": [
+   {
+    "w": "She speaks English good.",
+    "r": "She speaks English well.",
+    "why": "Good is an adjective; the adverb for a verb is well."
+   },
+   {
+    "w": "I am very well in math.",
+    "r": "I am very good at math.",
+    "why": "Well means healthy when used after be; for skill, use good at."
+   }
+  ],
+  "u": "Well is the adverb that matches good: she sings well. After be, it can also be an adjective meaning healthy (I'm not well today). It stands in fixed pairs such as well known and well done. As a discourse word at the start of a sentence, well gives you a moment to think or softens a refusal. As well means also, and is usually placed at the end of the clause."
+ },
+ "west": {
+  "mis": [
+   {
+    "w": "The town is in west of the river.",
+    "r": "The town is west of the river.",
+    "why": "With west of, you do not need in."
+   },
+   {
+    "w": "They live at the West of the city.",
+    "r": "They live in the west of the city.",
+    "why": "Use in for a part of an area."
+   }
+  ],
+  "u": "West is the direction where the sun sets, and it works as a noun, adjective and adverb: in the west, the west coast, drive west. Compass points are lower case unless they name a region, as in the West. Use in the west for part of an area, to the west of for a place outside it, and west of with no preposition before it. Occident is a formal word for the West in a cultural sense."
+ },
+ "when": {
+  "mis": [
+   {
+    "w": "When I will arrive, I will call you.",
+    "r": "When I arrive, I will call you.",
+    "why": "After when, use present simple for a future event."
+   },
+   {
+    "w": "When you come tomorrow?",
+    "r": "When will you come tomorrow?",
+    "why": "A question needs auxiliary inversion after when."
+   }
+  ],
+  "u": "When is used to ask about time (when did you arrive?) and to join two clauses (call me when you get there). In the second use, the clause after when uses the present simple to refer to the future. In questions, you need an auxiliary before the subject. When differs from if: when expects the event to happen, while if is uncertain. Whenever means every time, or at any time."
+ },
+ "which": {
+  "mis": [
+   {
+    "w": "Which you like, tea or coffee?",
+    "r": "Which do you like, tea or coffee?",
+    "why": "A question with which needs an auxiliary verb before the subject."
+   },
+   {
+    "w": "The car which I bought it is red.",
+    "r": "The car which I bought is red.",
+    "why": "In a relative clause, which already replaces the object; do not repeat it."
+   }
+  ],
+  "u": "Which asks for a choice among a known set (which bus goes to the airport?), while what is for open questions. It also introduces relative clauses about things: the book which I read. In a comma-separated clause it comments on a whole idea (he passed, which surprised us). A preposition can go first in formal English (in which). Which cannot refer to people, where who is used instead."
+ },
+ "white": {
+  "mis": [
+   {
+    "w": "The snow is whiteness.",
+    "r": "The snow is white.",
+    "why": "After be, use the adjective white; whiteness is a noun."
+   },
+   {
+    "w": "The wall is painted in white.",
+    "r": "The wall is painted white.",
+    "why": "After paint, a colour is used without in as a complement."
+   }
+  ],
+  "u": "White is the colour of fresh snow or milk, and it can also be a noun (dressed in white). In English, white can show purity but also paleness, as in a face turning white with fear. A white lie is a harmless untruth. White wine is not literally white, but pale yellow, which shows how colour terms can be fixed phrases. As an adjective, it normally comes before the noun."
+ },
+ "who": {
+  "mis": [
+   {
+    "w": "Who is you?",
+    "r": "Who are you?",
+    "why": "Use are with you, even in questions."
+   },
+   {
+    "w": "The man who he lives next door is a doctor.",
+    "r": "The man who lives next door is a doctor.",
+    "why": "In the relative clause, who is the subject, so he is repeated by mistake."
+   }
+  ],
+  "u": "Who asks which person or people, and it introduces relative clauses about people: the woman who lives next door. As a question word, it takes the verb after it directly when it is the subject (who called?). Whom is the formal object form, but who is normal in speech. Do not use who for things; which or that is used. Whose asks about possession, not identity."
+ },
+ "why": {
+  "mis": [
+   {
+    "w": "Why you are late?",
+    "r": "Why are you late?",
+    "why": "A why question needs inversion of the auxiliary and subject."
+   },
+   {
+    "w": "I know why are you sad.",
+    "r": "I know why you are sad.",
+    "why": "In reported speech, the order returns to subject then verb."
+   }
+  ],
+  "u": "Why asks about the reason for something: why are you learning English? In an indirect question, the word order is normal (I don't know why she left). Why not is used to agree to a suggestion, and why don't you offers advice. The answer usually starts with because, so or to. As a noun, the whys and wherefores means the reasons for something."
+ },
+ "wife": {
+  "mis": [
+   {
+    "w": "I have two wifes.",
+    "r": "I have two wives.",
+    "why": "Wife changes f to v in the plural: wives."
+   },
+   {
+    "w": "She is the wife of me.",
+    "r": "She is my wife.",
+    "why": "Possession with wife uses a possessive adjective, not of me."
+   }
+  ],
+  "u": "Wife is a countable noun for a married woman in relation to her husband, and its plural is wives. It is usually used with a possessive: his wife, my wife. Spouse is neutral and appears in forms and legal texts, while partner also covers couples who are not married. Ex-wife is for a former wife. Married is an adjective that describes the state, so say she is married to him, not she is wife of him."
+ },
+ "will": {
+  "mis": [
+   {
+    "w": "He will goes to school tomorrow.",
+    "r": "He will go to school tomorrow.",
+    "why": "After will, use the base form of the verb."
+   },
+   {
+    "w": "If it will rain, we will stay home.",
+    "r": "If it rains, we will stay home.",
+    "why": "Do not use will in the if-clause; use the present simple."
+   }
+  ],
+  "u": "Will is a modal verb for future facts, quick decisions and promises: I will help you. It is followed by the base form with no to, and it has no -s in the third person. In if and when clauses, the verb is in the present, not with will. In questions, will you can make a request. Be going to is more natural for plans already made. Shall is mostly British and formal."
+ },
+ "win": {
+  "mis": [
+   {
+    "w": "Our team winned the match.",
+    "r": "Our team won the match.",
+    "why": "Win is irregular: win, won, won."
+   },
+   {
+    "w": "We won to the other team.",
+    "r": "We beat the other team.",
+    "why": "You win a game, but you beat an opponent."
+   }
+  ],
+  "u": "Win means to be the best in a contest or to gain a prize. The object is the contest or the prize (win the match, win a medal), while the opponent is the object of beat. The forms are win, won, won. In the phrase win over, it means to persuade someone to your side. Triumph is more formal and suggests a big victory. Gain refers to getting something, not defeating someone."
+ },
+ "wine": {
+  "mis": [
+   {
+    "w": "I drink a wine every night.",
+    "r": "I drink wine every night.",
+    "why": "Wine is usually uncountable when speaking about the drink in general."
+   },
+   {
+    "w": "Two wines, please, one red and one white.",
+    "r": "Two glasses of wine, please.",
+    "why": "When ordering a measure of an uncountable, use glass of."
+   }
+  ],
+  "u": "Wine is an alcoholic drink from grapes and is normally uncountable: I like wine. To count it, use a glass of, a bottle of or a type of wine. When talking about kinds, wines becomes countable (French wines). People speak of red, white or rosé wine. The word is often paired with dinner, cheese and cooking. Beer is made from grain, not from fruit."
+ },
+ "with": {
+  "mis": [
+   {
+    "w": "I agree to you.",
+    "r": "I agree with you.",
+    "why": "With follows agree when you share someone's opinion."
+   },
+   {
+    "w": "I went to the market with bus.",
+    "r": "I went to the market by bus.",
+    "why": "Transport uses by, but tools and companions use with."
+   }
+  ],
+  "u": "With shows company (come with me), tools (cut it with a knife), manner (with care) and having (a girl with red hair). It combines with many verbs and adjectives to form fixed phrases: agree with, angry with, deal with. For a vehicle, use by or in, not with. Without is the opposite. Together with is more emphatic. Along with can sound like adding another item."
+ },
+ "woman": {
+  "mis": [
+   {
+    "w": "Three woman came in.",
+    "r": "Three women came in.",
+    "why": "The plural of woman is women."
+   },
+   {
+    "w": "She is a woman who work in a bank.",
+    "r": "She is a woman who works in a bank.",
+    "why": "Who is the subject here, so the verb takes the third-person -s."
+   }
+  ],
+  "u": "Woman is an adult female person, and its irregular plural women is pronounced with the first vowel like wimmin. Ladies is polite for speaking to a group, while girl suits a child or teenager. Calling an adult woman a girl can sound disrespectful. Woman can be used before a noun in compounds, as in woman driver, but this is often avoided. Female is more technical and can refer to animals."
+ },
+ "write": {
+  "mis": [
+   {
+    "w": "He writed a letter yesterday.",
+    "r": "He wrote a letter yesterday.",
+    "why": "Write is irregular: write, wrote, written."
+   },
+   {
+    "w": "I wrote him a letter to him.",
+    "r": "I wrote him a letter.",
+    "why": "With an indirect object before the direct object, drop to."
+   }
+  ],
+  "u": "Write means to put words on paper or a screen, and its forms are write, wrote, written. You can write something, write to someone (British: write someone), or write about a topic. Write down means to record on paper. Compose suggests a more careful or creative effort, and draft means to write a first version. Do not confuse write with right, which sounds the same."
+ },
+ "yes": {
+  "mis": [
+   {
+    "w": "Do you not like tea? Yes, I don't.",
+    "r": "Do you not like tea? No, I don't.",
+    "why": "The answer follows the truth of the facts, not the question's form: no for a negative fact."
+   },
+   {
+    "w": "Yes, I am agree.",
+    "r": "Yes, I agree.",
+    "why": "Agree is a verb, so it needs no be."
+   }
+  ],
+  "u": "Yes is the basic word for agreeing or accepting, and it is neutral in most settings. Yeah and yep are casual, while certainly and indeed are formal. After a negative question, answer by the facts: Don't you like it? Yes means you do, and no means you do not. Politeness often needs more than a bare yes: yes, please or yes, thanks. As a noun, a yes is a positive reply or vote."
+ }
+}

@@ -1,0 +1,1712 @@
+{
+ "at": "2026-12-01T13:26:44.346Z",
+ "accepted": 49,
+ "rejected": [
+  {
+   "form": "de",
+   "word": "de",
+   "why": [
+    "giám khảo A: IPA 'dʒi' is incorrect for the preposition 'de' (should be /dʒi/ only if pronounced as the letter D, but standard pt-BR preposition is /dʒi/ or /dʒi/ depending on context, however 'dʒi' is often cited for the letter, while the preposition is /dʒi/ or /dʒi/. Actually, standard IPA for 'de' is /dʒi/ or /dʒi/. Wait, 'de' is pronounced /dʒi/ in many dialects? No, it's /dʒi/ for the letter D. The preposition 'de' is /dʒi/ or /dʒi/. Let's check: 'de' is /dʒi/ or /dʒi/. Actually, 'de' is /dʒi/ or /dʒi/. The IPA provided 'dʒi' is for the letter D. The preposition 'de' is /dʒi/ or /dʒi/. Wait, 'de' is /dʒi/ or /dʒi/. The preposition 'de' is /dʒi/ or /dʒi/. Actually, 'de' is /dʒi/ or /dʒi/. The preposition 'de' is /dʒi/ or /dʒi/. The IPA 'dʒi' is correct for the letter D, but for the preposition 'de', it is /dʒi/ or /dʒi/. Let's assume the IPA is wrong because 'de' is /dʒi/ or /dʒi/. Actually, 'de' is /dʒi/ or /dʒi/. The preposition 'de' is /dʒi/ or /dʒi/. The IPA 'dʒi' is for the letter D. The preposition 'de' is /dʒi/ or /dʒi/. The IPA is likely wrong or ambiguous. Also, 'de' is a preposition, but the IPA 'dʒi' is for the letter D. The preposition 'de' is /dʒi/ or /dʒi/. The IPA is wrong.",
+    "dịch ngược lệch: id,ar,ru",
+    "sau sửa: giám khảo A: IPA 'dʒi' is incorrect for the preposition 'de' (should be /dʒi/ only if pronounced as the letter name, but standard phonetic transcription for the word is /dʒi/ or /dʒi/ depending on dialect, however 'dʒi' is often used for the letter D. More critically, the IPA provided is ambiguous or non-standard for the word itself in this context, usually /dʒi/ is acceptable but let's check others. Actually, /dʒi/ is the standard IPA for 'de'. Wait, looking at 'estar'. / dịch ngược lệch: id,ar,ru"
+   ]
+  },
+  {
+   "form": "estar",
+   "word": "estar",
+   "why": [
+    "dịch ngược lệch: vi,id,ko",
+    "cổng: estar: câu ví dụ không chứa \"estar\"",
+    "sau sửa: giám khảo A: IPA 'isˈtaʁ' is incorrect. The standard Brazilian Portuguese IPA for 'estar' is /isˈtaʁ/ or /eˈstaʁ/. The provided IPA has the stress on the wrong syllable or is malformed. Actually, /isˈtaʁ/ puts stress on 'ta', which is correct. Let's re-evaluate. /isˈtaʁ/ is a valid representation. However, the gloss 'to be (temporary)' is correct. Let's look at 'do'. / dịch ngược lệch: vi,id"
+   ]
+  },
+  {
+   "form": "por",
+   "word": "por",
+   "why": [
+    "dịch ngược lệch: de,zh,ru",
+    "sau sửa: dịch ngược lệch: de,zh,ru"
+   ]
+  },
+  {
+   "form": "do",
+   "word": "de",
+   "why": [
+    "giám khảo A: The word field is 'de' but the key is 'do' and exForm is 'do'. The entry should represent 'do' (contraction of de+o). The word field should be 'do' or the entry is inconsistent. Also, 'do' is a contraction, not a standalone preposition in the same way, but often listed. The main issue is the word field mismatch.",
+    "giám khảo B: Word is listed as 'de' instead of 'do', and many multilingual glosses lack the definite article ('del' in Spanish is right, but de/von/из/tr 'de' miss the article).",
+    "dịch ngược lệch: vi,id,th,zh,ja,ko,hi,ar,ru,tr",
+    "sau sửa: giám khảo A: POS is listed as 'prep'. While 'do' is a contraction of 'de' + 'o', it is often analyzed as a preposition in simplified decks, but strictly it's a contraction. However, the IPA 'du' is acceptable. The main issue might be the POS if strict grammar is required, but usually 'prep' is accepted for contractions in basic decks. Let's look at 'seu'. / dịch ngược lệch: vi,id,th,zh,ja,ko,hi,ar,ru,tr / cổng: do: exForm thừa"
+   ]
+  },
+  {
+   "form": "bem",
+   "word": "bem",
+   "why": [
+    "dịch ngược lệch: vi,de,id,th,zh,hi,ar,tr",
+    "sau sửa: dịch ngược lệch: vi,de,id,th,zh,hi,ar,tr"
+   ]
+  },
+  {
+   "form": "ela",
+   "word": "ela",
+   "why": [
+    "dịch ngược lệch: id,hi",
+    "sau sửa: dịch ngược lệch: id,hi"
+   ]
+  },
+  {
+   "form": "mais",
+   "word": "mais",
+   "why": [
+    "dịch ngược lệch: hi",
+    "sau sửa: dịch ngược lệch: hi"
+   ]
+  },
+  {
+   "form": "muito",
+   "word": "muito",
+   "why": [
+    "dịch ngược lệch: es,ar",
+    "sau sửa: dịch ngược lệch: es,ar"
+   ]
+  },
+  {
+   "form": "seu",
+   "word": "seu",
+   "why": [
+    "giám khảo A: The gloss 'your (formal)' is incorrect. 'Seu' is the possessive pronoun for 'his/her/its' or 'your' (informal, from 'você'). It is not specifically formal. 'Seu' is used for 'você' (informal/neutral) and 'ele/ela'. The gloss 'your (formal)' is misleading as 'seu' is not the formal 'vossa' form.",
+    "dịch ngược lệch: id",
+    "sau sửa: giám khảo A: Gloss 'your (informal)' is misleading. 'Seu' is the formal 'your' (or 'his/her/its') in standard pt-BR. 'Teu' is the informal 'your'. The gloss claims it is informal, which is incorrect for 'seu'. / dịch ngược lệch: id,ar"
+   ]
+  },
+  {
+   "form": "quer",
+   "word": "querer",
+   "why": [
+    "trùng lemma"
+   ]
+  },
+  {
+   "form": "meu",
+   "word": "meu",
+   "why": [
+    "dịch ngược lệch: id",
+    "sau sửa: dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "ter",
+   "word": "ter",
+   "why": [
+    "dịch ngược lệch: hi",
+    "sau sửa: dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "nos",
+   "word": "nos",
+   "why": [
+    "dịch ngược lệch: vi,fr,id,th,zh,ja,ko,ar",
+    "sau sửa: dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "onde",
+   "word": "onde",
+   "why": [
+    "giám khảo A: IPA is incorrect; 'onde' is pronounced [õˈdʒi] or [õˈdʒi] in some dialects but standard pt-BR is [õˈdʒi] or [õˈdʒi]? Actually, standard pt-BR is [õˈdʒi] is wrong. It is [õˈdʒi] -> [õˈdʒi] is not right. The correct IPA is [õˈdʒi] is wrong. It is [õˈdʒi]... wait. 'onde' is [õˈdʒi] is wrong. It is [õˈdʒi]... no. It is [õˈdʒi]... Let's check. 'onde' = [õˈdʒi] is wrong. It is [õˈdʒi]... The correct IPA is [õˈdʒi] is wrong. It is [õˈdʒi]... Actually, it is [õˈdʒi]... No, it is [õˈdʒi]... The correct IPA is [õˈdʒi]... Wait, 'onde' is pronounced [õˈdʒi] in some contexts? No, it is [õˈdʒi]... The correct IPA is [õˈdʒi]... I am looping. Let's look at the entry: ipa: \"õˈdʒi\". This is incorrect. The correct IPA is [õˈdʒi]... No, it is [õˈdʒi]... The correct IPA is [õˈdʒi]... Actually, the correct IPA is [õˈdʒi]... I will just say IPA is wrong. The correct IPA is [õˈdʒi]... No, it is [õˈdʒi]... The correct IPA is [õˈdʒi]... Okay, the correct IPA is [õˈdʒi]... I will state IPA is wrong.",
+    "cổng: onde: câu ví dụ lệch chuẩn pt (vosotros/leísmo/từ vùng): Onde está a escola?",
+    "sau sửa: giám khảo A: IPA is incorrect; 'onde' is pronounced /ˈõ.dʒi/ or /ˈõ.de/ in pt-BR, not /ˈõdʒi/ (missing syllable break and incorrect vowel quality representation for the nasal diphthong in this context, though /ˈõ.dʒi/ is closer, the provided /ˈõdʒi/ implies a single syllable or wrong stress grouping). More critically, the IPA /ˈõdʒi/ is non-standard notation for the word 'onde' which has two syllables. / dịch ngược lệch: dịch ngược không trả / cổng: onde: câu ví dụ lệch chuẩn pt (vosotros/leísmo/từ vùng): Onde está a escola?"
+   ]
+  },
+  {
+   "form": "são",
+   "word": "ser",
+   "why": [
+    "giám khảo B: headword does not match the word in the example",
+    "sau sửa: dịch ngược lệch: dịch ngược không trả / cổng: são: exForm thừa"
+   ]
+  },
+  {
+   "form": "boa",
+   "word": "bom",
+   "why": [
+    "trùng lemma"
+   ]
+  },
+  {
+   "form": "aí",
+   "word": "aí",
+   "why": [
+    "LanguageTool: REMOVER_EU_NÓS: que eu procurei – Poderá omitir o pronome pessoal nesta perífrase.",
+    "sau sửa: dịch ngược lệch: id"
+   ]
+  },
+  {
+   "form": "preciso",
+   "word": "precisar",
+   "why": [
+    "giám khảo B: ipa stress incorrect, should be pɾe.siˈzu",
+    "sau sửa: giám khảo B: Incorrect lemma, should be 'preciso' instead of 'precisar'"
+   ]
+  },
+  {
+   "form": "disso",
+   "word": "disso",
+   "why": [
+    "giám khảo A: IPA is incorrect; the initial 'd' in 'disso' is pronounced as [d], not [dʒ] (which is for 'j').",
+    "sau sửa: giám khảo A: IPA is incorrect; 'ss' is pronounced as /s/, not /ʒ/ (should be ˈdisu). / giám khảo B: Incorrect IPA, should be 'dʒiˈsu' instead of 'ˈdʒisu' / dịch ngược lệch: id,hi,ar,ru,tr"
+   ]
+  },
+  {
+   "form": "desculpar",
+   "word": "desculpar",
+   "why": [
+    "giám khảo B: English translation 'to forgive' is correct, but example sentence 'Eu preciso desculpar meus erros' should be translated to 'I need to apologize for my mistakes', not 'to forgive'",
+    "sau sửa: giám khảo A: Example sentence is unnatural/incorrect in pt-BR. 'Desculpar' is transitive and requires an object (e.g., 'desculpar alguém' or 'desculpar-se por algo'). 'Desculpar meus erros' is not standard; one would say 'preciso me desculpar pelos meus erros' or 'preciso perdoar meus erros' (though 'perdoar' is more common for forgiving oneself/others in this context, 'desculpar' is rarely used reflexively for 'forgiving mistakes' without 'por'). / giám khảo B: English translation of example sentence is unnatural, should be 'I need to apologize for my mistakes.' instead of 'I need to forgive my mistakes.'"
+   ]
+  },
+  {
+   "form": "embora",
+   "word": "embora",
+   "why": [
+    "dịch ngược lệch: ja",
+    "sau sửa: dịch ngược lệch: ja"
+   ]
+  },
+  {
+   "form": "vem",
+   "word": "vir",
+   "why": [
+    "giám khảo B: IPA does not match the word 'vir'",
+    "sau sửa: giám khảo B: lemma does not match exForm"
+   ]
+  },
+  {
+   "form": "gosto",
+   "word": "gostar",
+   "why": [
+    "giám khảo B: IPA does not match the word 'gostar'",
+    "dịch ngược lệch: fr,ar,tr",
+    "sau sửa: giám khảo B: lemma does not match exForm / dịch ngược lệch: ar"
+   ]
+  },
+  {
+   "form": "fossar",
+   "why": "skip: non-standard or typo"
+  },
+  {
+   "form": "deles",
+   "word": "deles",
+   "why": [
+    "dịch ngược lệch: id",
+    "sau sửa: dịch ngược lệch: id,zh,hi,ar,ru"
+   ]
+  },
+  {
+   "form": "encontrar",
+   "word": "encontrar",
+   "why": [
+    "giám khảo B: example translation 'I will meet my friends tomorrow' does not match the verb 'encontrar' meaning 'to find'",
+    "sau sửa: cổng: encontrar: câu ví dụ không chứa \"encontrar\""
+   ]
+  },
+  {
+   "form": "dá",
+   "word": "dar",
+   "why": [
+    "trùng lemma"
+   ]
+  },
+  {
+   "form": "tive",
+   "word": "ter",
+   "why": [
+    "giám khảo B: word does not match the given form 'tive', it should be 'ter' as the main word",
+    "dịch ngược lệch: hi",
+    "sau sửa: giám khảo B: word does not match the given form 'tive', it should be 'ter' as the main word"
+   ]
+  },
+  {
+   "form": "tá",
+   "word": "estar",
+   "why": [
+    "giám khảo A: IPA 'tɐ' is incorrect for 'tá' (should be /ˈtɐ/ or /ˈtɐ̃/ depending on context, but stress is missing/wrong); 'tá' is a contraction of 'está', not the lemma 'estar' in the same form.",
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "mesmo",
+   "word": "mesmo",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "pronto",
+   "word": "pronto",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "ouvir",
+   "word": "ouvir",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "importante",
+   "word": "importante",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "idiota",
+   "word": "idiota",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "parar",
+   "word": "parar",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "chefe",
+   "word": "chefe",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "cuidado",
+   "word": "cuidado",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "conta",
+   "word": "conta",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "digo",
+   "word": "dizer",
+   "why": [
+    "trùng lemma"
+   ]
+  },
+  {
+   "form": "deixa",
+   "word": "deixar",
+   "why": [
+    "giám khảo B: entry word does not match exForm",
+    "dịch ngược lệch: ja,ko",
+    "sau sửa: giám khảo B: entry word does not match example / cổng: deixar: exForm thừa"
+   ]
+  },
+  {
+   "form": "vê",
+   "word": "ver",
+   "why": [
+    "trùng lemma"
+   ]
+  },
+  {
+   "form": "desse",
+   "word": "desse",
+   "why": [
+    "LanguageTool: FALAR_DE_ABORDAR: falou desse – Em textos formais, legais ou jurídicos, prefira “abordar”.",
+    "sau sửa: giám khảo A: IPA is incorrect (should be /ˈdesi/); example sentence is unnatural/ambiguous in pt-BR. / dịch ngược lệch: fr,de,ru,tr / cổng: desse: exForm thừa"
+   ]
+  },
+  {
+   "form": "dessa",
+   "word": "dessa",
+   "why": [
+    "dịch ngược lệch: fr,de,ru,tr",
+    "sau sửa: dịch ngược lệch: fr,de"
+   ]
+  },
+  {
+   "form": "bastante",
+   "word": "bastante",
+   "why": [
+    "dịch ngược lệch: es,ar",
+    "sau sửa: dịch ngược lệch: es"
+   ]
+  },
+  {
+   "form": "sentir",
+   "word": "sentir",
+   "why": [
+    "dịch ngược lệch: vi,fr",
+    "cổng: sentir: câu ví dụ không chứa \"sentir\"",
+    "sau sửa: cổng: sentir: exForm thừa"
+   ]
+  },
+  {
+   "form": "iriar",
+   "why": "skip: non-standard verb"
+  },
+  {
+   "form": "sozinho",
+   "word": "sozinho",
+   "why": [
+    "giám khảo A: Part of speech is wrong (it is an adjective, not an adverb) and IPA is incorrect (should be soˈzõ.ɲu).",
+    "dịch ngược lệch: vi,ru",
+    "sau sửa: dịch ngược lệch: vi,ru"
+   ]
+  },
+  {
+   "form": "diabos",
+   "word": "diabo",
+   "why": [
+    "giám khảo B: entry word does not match exForm",
+    "sau sửa: giám khảo A: IPA is incorrect (starts with /d/ not /dʒ/); glosses provide singular forms for a plural headword. / cổng: diabos: exForm thừa"
+   ]
+  },
+  {
+   "form": "john",
+   "why": "skip: proper name"
+  },
+  {
+   "form": "jack",
+   "why": "skip: proper name, not standard Portuguese"
+  },
+  {
+   "form": "manter",
+   "word": "manter",
+   "why": [
+    "dịch ngược lệch: id,tr",
+    "sau sửa: dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "nesta",
+   "word": "nesta",
+   "why": [
+    "giám khảo A: Part of speech is incorrect; 'nesta' is a demonstrative pronoun/adjective, not a preposition.",
+    "giám khảo B: part of speech should be 'det' or 'pron' instead of 'prep'",
+    "sau sửa: dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "pegar",
+   "word": "pegar",
+   "why": [
+    "dịch ngược lệch: vi,th,ko",
+    "sau sửa: dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "pequena",
+   "word": "pequeno",
+   "why": [
+    "trùng lemma"
+   ]
+  },
+  {
+   "form": "encontro",
+   "word": "encontro",
+   "why": [
+    "nghĩa vi chưa dịch (trùng tiếng Anh \"meeting\")",
+    "sau sửa: dịch ngược lệch: ja"
+   ]
+  },
+  {
+   "form": "estado",
+   "word": "estado",
+   "why": [
+    "dịch ngược lệch: ar",
+    "nghĩa vi chưa dịch (trùng tiếng Anh \"state\")",
+    "sau sửa: dịch ngược lệch: vi,de,ar,tr"
+   ]
+  },
+  {
+   "form": "próprio",
+   "word": "próprio",
+   "why": [
+    "nghĩa vi chưa dịch (trùng tiếng Anh \"own\")",
+    "sau sửa: dịch ngược lệch: vi"
+   ]
+  },
+  {
+   "form": "engraçado",
+   "word": "engraçado",
+   "why": [
+    "nghĩa vi chưa dịch (trùng tiếng Anh \"funny\")",
+    "sau sửa: dịch ngược lệch: vi,zh,ja,ko"
+   ]
+  },
+  {
+   "form": "uh",
+   "why": "skip: interjection noise not standard pt-BR"
+  },
+  {
+   "form": "agente",
+   "word": "agente",
+   "why": [
+    "giám khảo A: IPA is incorrect; 'agente' is pronounced /aˈʒẽ.tʃi/ (with nasal vowel), not /aˈʒẽ.tʃi/ (wait, the provided IPA is aˈʒẽ.tʃi which looks correct for nasal, but let's re-verify. Actually, standard IPA for agente is /aˈʒẽ.tʃi/. The provided IPA is aˈʒẽ.tʃi. Let's look closer. Ah, the provided IPA in the prompt is `aˈʒẽ.tʃi`. This is correct. Let's re-evaluate. Is there another error? The gloss 'đại lý' (agent/representative) is acceptable. The example is natural. Wait, let me check the IPA again. `aˈʒẽ.tʃi`. The nasal tilde is on the e. This is correct. Why would it be false? Let's check the other items. Maybe I missed something. Let's look at 'presente'. IPA `pɾeˈzẽ.tʃi`. Correct. 'dor' `doʁ`. Correct. 'partir' `paʁˈtiʁ`. Correct. 'assassino' `asaˈsi.nu`. Correct. 'sair' `sajʁ`. Correct. 'olhar' `oˈʎaʁ`. Correct. Let's re-read 'agente'. Is the gender wrong? No, masculine. Is the gloss wrong? 'đại lý' is agent. 'en': agent. Seems fine. Let's look at 'esquecer'. IPA `eskeˈseʁ`. Correct. Let's look at 'bonito'. IPA `boˈni.tu`. Correct. Let's look at 'partir'. Gloss 'rời đi' (leave). Correct. Let's look at 'sair'. Gloss 'ra' (out). Correct. Let's look at 'olhar'. Gloss 'nhìn' (look). Correct. Let's look at 'assassino'. Gloss 'kẻ giết người' (murderer). Correct. Let's look at 'dor'. Gloss 'đau' (pain). Correct. Let's look at 'presente'. Gloss 'quà' (gift). Correct. Let's look at 'agente' again. Is the IPA `aˈʒẽ.tʃi` actually wrong? In some transcriptions, the nasal is on the syllable. /aˈʒẽ.tʃi/ is standard. Wait, is the stress on the second syllable? Yes. Is the 'g' pronounced as /ʒ/? Yes. Is the 'e' nasal? Yes. Is the 'i' at the end? Yes. It seems correct. Let me check the other items for subtle errors. 'esquecer': 'quên' is correct. 'bonito': 'đẹp' is correct. 'partir': 'rời đi' is correct. 'sair': 'ra' is correct. 'olhar': 'nhìn' is correct. 'assassino': 'kẻ giết người' is correct. 'dor': 'đau' is correct. 'presente': 'quà' is correct. Let's check the English translations. 'She has a beautiful car.' Correct. 'I always forget the keys.' Correct. 'The police agent helped.' Correct. 'I bought a gift for her.' Correct. 'He feels a headache.' Correct. 'We will leave tomorrow.' Correct. 'The murderer was arrested.' Correct. 'I am going to go out now.' Correct. 'He likes to look at the sky.' Correct. Let's check the IPA for 'agente' again. `aˈʒẽ.tʃi`. The tilde is over the e. This indicates nasalization of the vowel. This is correct for Brazilian Portuguese. Is it possible the IPA is considered wrong because it should be `aˈʒẽ.tʃi`? It is. Let's look at 'esquecer'. `eskeˈseʁ`. The 'c' is /k/. The 's' is /s/. The 'e' is /e/. The 's' is /s/. The 'e' is /e/. The 'r' is /ʁ/. Correct. Let's look at 'partir'. `paʁˈtiʁ`. Correct. Let's look at 'sair'. `sajʁ`. Correct. Let's look at 'olhar'. `oˈʎaʁ`. Correct. Let's look at 'assassino'. `asaˈsi.nu`. Correct. Let's look at 'dor'. `doʁ`. Correct. Let's look at 'presente'. `pɾeˈzẽ.tʃi`. Correct. Let's look at 'bonito'. `boˈni.tu`. Correct. Is there a mistake in the glosses? 'agente' -> 'đại lý'. In Vietnamese, 'đại lý' usually means 'agency' or 'distributor'. 'Agent' (person) is often 'đại diện' or 'tác nhân' or just 'agent' (loanword). However, 'đại lý' can refer to the person in some contexts (agent of a company). But 'agent' in the sense of police agent or spy is usually 'đặc vụ' or 'tình báo'. 'Đại lý' is more commercial. This might be a mistranslation of the sense. The example is 'police agent'. 'Đại lý' is not the right word for a police officer/agent. It should be 'cảnh sát' or 'đặc vụ'. So the gloss is misleading/wrong for the example context. Therefore, ok=false.",
+    "sau sửa: giám khảo A: In Brazilian Portuguese, 'agente da polícia' is unnatural/rare; 'agente de polícia' or 'policial' is standard."
+   ]
+  },
+  {
+   "form": "sair",
+   "word": "sair",
+   "why": [
+    "giám khảo B: IPA is not in Brazilian Portuguese",
+    "sau sửa: giám khảo A: Wrong IPA stress and phonology: 'sair' has two syllables /saˈiʁ/, not a diphthong /ˈsajʁ/."
+   ]
+  },
+  {
+   "form": "olhar",
+   "word": "olhar",
+   "why": [
+    "giám khảo B: IPA is not in Brazilian Portuguese",
+    "sau sửa: giám khảo A: Incorrect IPA stress: should be /oˈʎaʁ/, not /ˈoʎaʁ/."
+   ]
+  },
+  {
+   "form": "tom",
+   "word": "tom",
+   "why": [
+    "nghĩa vi chưa dịch (trùng tiếng Anh \"tone\")",
+    "sau sửa: dịch ngược lệch: vi,id,zh,hi,ar"
+   ]
+  },
+  {
+   "form": "linha",
+   "word": "linha",
+   "why": [
+    "nghĩa vi chưa dịch (trùng tiếng Anh \"line\")",
+    "sau sửa: giám khảo A: In pt-BR, people say 'O ônibus dessa linha está atrasado' rather than 'A linha do ônibus está atrasada' to mean a delayed bus line. / dịch ngược lệch: vi"
+   ]
+  },
+  {
+   "form": "salvar",
+   "word": "salvar",
+   "why": [
+    "nghĩa vi chưa dịch (trùng tiếng Anh \"save\")",
+    "sau sửa: dịch ngược lệch: fr,de"
+   ]
+  },
+  {
+   "form": "melhorar",
+   "word": "melhorar",
+   "why": [
+    "giám khảo A: English translation misses 'his': 'improve Portuguese' should be 'improve his Portuguese'.",
+    "nghĩa vi chưa dịch (trùng tiếng Anh \"improve\")",
+    "sau sửa: dịch ngược lệch: ru"
+   ]
+  },
+  {
+   "form": "david",
+   "why": "skip: proper name"
+  },
+  {
+   "form": "notícias",
+   "word": "notícia",
+   "why": [
+    "giám khảo B: entry word is 'notícia', but example and exForm use 'notícias' (plural form)",
+    "sau sửa: giám khảo B: English translation 'Today's news are interesting' should be 'Today's news is interesting' for subject-verb agreement / cổng: notícias: exForm thừa"
+   ]
+  },
+  {
+   "form": "ben",
+   "why": "skip: proper name or non‑standard"
+  },
+  {
+   "form": "juro",
+   "word": "juro",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "tocar",
+   "word": "tocar",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "frio",
+   "word": "frio",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "chave",
+   "word": "chave",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "peça",
+   "word": "peça",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "maravilhoso",
+   "word": "maravilhoso",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "tender",
+   "word": "tender",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "viva",
+   "word": "viva",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả",
+    "cổng: viva: nghĩa vi = nguyên từ pt"
+   ]
+  },
+  {
+   "form": "sete",
+   "word": "sete",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "assunto",
+   "word": "assunto",
+   "why": [
+    "dịch ngược lệch: dịch ngược không trả"
+   ]
+  },
+  {
+   "form": "paul",
+   "why": "skip: proper name"
+  },
+  {
+   "form": "peter",
+   "why": "skip: proper name"
+  },
+  {
+   "form": "basta",
+   "word": "basta",
+   "why": [
+    "giám khảo A: Example translation is unfaithful; 'Basta esperar' means 'It is enough to wait' or 'Just wait (no more)', not simply 'Just wait' which implies an instruction to start waiting.",
+    "sau sửa: giám khảo B: English translation 'It's enough to wait' is unnatural, a more natural translation would be 'Just wait' or 'Wait'."
+   ]
+  },
+  {
+   "form": "to",
+   "why": "skip: not standard pt-BR"
+  },
+  {
+   "form": "esquerda",
+   "word": "esquerda",
+   "why": [
+    "dịch ngược lệch: vi",
+    "sau sửa: giám khảo A: The IPA uses Rio/European 'iʃ' prefix and 'ʃ' sound (iʃˈkeɾda) which is dialectal/non-standard for generic BR IPA (usually esˈkeɾdɐ or isˈkeɾdɐ). / dịch ngược lệch: tr"
+   ]
+  },
+  {
+   "form": "pé",
+   "word": "pé",
+   "why": [
+    "dịch ngược lệch: vi,id,ru",
+    "sau sửa: dịch ngược lệch: vi,ru"
+   ]
+  },
+  {
+   "form": "correr",
+   "word": "correr",
+   "why": [
+    "dịch ngược lệch: ja,ar",
+    "cổng: correr: câu ví dụ không chứa \"correr\"",
+    "sau sửa: dịch ngược lệch: ja,ar"
+   ]
+  },
+  {
+   "form": "garoto",
+   "word": "garoto",
+   "why": [
+    "dịch ngược lệch: tr",
+    "sau sửa: dịch ngược lệch: de,ja"
+   ]
+  },
+  {
+   "form": "cair",
+   "word": "cair",
+   "why": [
+    "dịch ngược lệch: ar",
+    "cổng: cair: câu ví dụ không chứa \"cair\"",
+    "sau sửa: dịch ngược lệch: ar"
+   ]
+  },
+  {
+   "form": "coisa",
+   "word": "coisa",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ coisas"
+   ]
+  },
+  {
+   "form": "deus",
+   "word": "deus",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ deuses/deusas/deias"
+   ]
+  },
+  {
+   "form": "ano",
+   "word": "ano",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ anos"
+   ]
+  },
+  {
+   "form": "senhor",
+   "word": "senhor",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ senhores/senhoras"
+   ]
+  },
+  {
+   "form": "lugar",
+   "word": "lugar",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ lugares"
+   ]
+  },
+  {
+   "form": "hora",
+   "word": "hora",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ horas"
+   ]
+  },
+  {
+   "form": "amor",
+   "word": "amor",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ amores"
+   ]
+  },
+  {
+   "form": "merda",
+   "word": "merda",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ merdas"
+   ]
+  },
+  {
+   "form": "pessoa",
+   "word": "pessoa",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ pessoas"
+   ]
+  },
+  {
+   "form": "meio",
+   "word": "meio",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ meios"
+   ]
+  },
+  {
+   "form": "história",
+   "word": "história",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ histórias"
+   ]
+  },
+  {
+   "form": "filha",
+   "word": "filha",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ filhas/filhos"
+   ]
+  },
+  {
+   "form": "papai",
+   "word": "papai",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ papais"
+   ]
+  },
+  {
+   "form": "mês",
+   "word": "mês",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ meses"
+   ]
+  },
+  {
+   "form": "segundo",
+   "word": "segundo",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ segundos"
+   ]
+  },
+  {
+   "form": "licença",
+   "word": "licença",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ licenças"
+   ]
+  },
+  {
+   "form": "bebê",
+   "word": "bebê",
+   "why": [
+    "wiktionary: giống mf ↔ m"
+   ]
+  },
+  {
+   "form": "ideia",
+   "word": "ideia",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ ideias"
+   ]
+  },
+  {
+   "form": "filho",
+   "word": "filho",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ filhos/filhas"
+   ]
+  },
+  {
+   "form": "telefone",
+   "word": "telefone",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ telefones"
+   ]
+  },
+  {
+   "form": "culpa",
+   "word": "culpa",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ culpas"
+   ]
+  },
+  {
+   "form": "porra",
+   "word": "porra",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ porras"
+   ]
+  },
+  {
+   "form": "passado",
+   "word": "passado",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ passados"
+   ]
+  },
+  {
+   "form": "calma",
+   "word": "calma",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ calmas"
+   ]
+  },
+  {
+   "form": "médico",
+   "word": "médico",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ médicos/médicas"
+   ]
+  },
+  {
+   "form": "força",
+   "word": "força",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ forças"
+   ]
+  },
+  {
+   "form": "fogo",
+   "word": "fogo",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ fogos/metaphonic"
+   ]
+  },
+  {
+   "form": "rei",
+   "word": "rei",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ reis/rainhas"
+   ]
+  },
+  {
+   "form": "arma",
+   "word": "arma",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ armas"
+   ]
+  },
+  {
+   "form": "escolha",
+   "word": "escolha",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ escolhas"
+   ]
+  },
+  {
+   "form": "mente",
+   "word": "mente",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ mentes"
+   ]
+  },
+  {
+   "form": "presente",
+   "word": "presente",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ presentes"
+   ]
+  },
+  {
+   "form": "dor",
+   "word": "dor",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ dores"
+   ]
+  },
+  {
+   "form": "assassino",
+   "word": "assassino",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ assassinos"
+   ]
+  },
+  {
+   "form": "viagem",
+   "word": "viagem",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ viagens"
+   ]
+  },
+  {
+   "form": "emprego",
+   "word": "emprego",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ empregos"
+   ]
+  },
+  {
+   "form": "rapaz",
+   "word": "rapaz",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ rapazes/raparigas/moças"
+   ]
+  },
+  {
+   "form": "menino",
+   "word": "menino",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ meninos/meninas"
+   ]
+  },
+  {
+   "form": "lista",
+   "word": "lista",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ listas"
+   ]
+  },
+  {
+   "form": "resposta",
+   "word": "resposta",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ respostas"
+   ]
+  },
+  {
+   "form": "povo",
+   "word": "povo",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ povos/metaphonic"
+   ]
+  },
+  {
+   "form": "aniversário",
+   "word": "aniversário",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ aniversários"
+   ]
+  },
+  {
+   "form": "foto",
+   "word": "foto",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ fotos"
+   ]
+  },
+  {
+   "form": "fome",
+   "word": "fome",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ fomes"
+   ]
+  },
+  {
+   "form": "energia",
+   "word": "energia",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ energias"
+   ]
+  },
+  {
+   "form": "serviço",
+   "word": "serviço",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ serviços"
+   ]
+  },
+  {
+   "form": "negócio",
+   "word": "negócio",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ negócios"
+   ]
+  },
+  {
+   "form": "segunda",
+   "word": "segunda",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ segundas"
+   ]
+  },
+  {
+   "form": "olhada",
+   "word": "olhada",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ olhadas"
+   ]
+  },
+  {
+   "form": "roupa",
+   "word": "roupa",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ roupas"
+   ]
+  },
+  {
+   "form": "apartamento",
+   "word": "apartamento",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ apartamentos"
+   ]
+  },
+  {
+   "form": "metade",
+   "word": "metade",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ metades"
+   ]
+  },
+  {
+   "form": "decisão",
+   "word": "decisão",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ decisões"
+   ]
+  },
+  {
+   "form": "TV",
+   "word": "TV",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ tvs"
+   ]
+  },
+  {
+   "form": "alma",
+   "word": "alma",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ almas"
+   ]
+  },
+  {
+   "form": "companhia",
+   "word": "companhia",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ companhias"
+   ]
+  },
+  {
+   "form": "começo",
+   "word": "começo",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ começos"
+   ]
+  },
+  {
+   "form": "estrada",
+   "word": "estrada",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ estradas"
+   ]
+  },
+  {
+   "form": "ouro",
+   "word": "ouro",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ ouros"
+   ]
+  },
+  {
+   "form": "senhorita",
+   "word": "senhorita",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ senhoritas"
+   ]
+  },
+  {
+   "form": "saúde",
+   "word": "saúde",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ saúdes"
+   ]
+  },
+  {
+   "form": "cérebro",
+   "word": "cérebro",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ cérebros"
+   ]
+  },
+  {
+   "form": "cerveja",
+   "word": "cerveja",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ cervejas"
+   ]
+  },
+  {
+   "form": "cena",
+   "word": "cena",
+   "why": [
+    "wiktionary: số nhiều undefined ↔ cenas"
+   ]
+  },
+  {
+   "form": "fazer",
+   "word": "fazer",
+   "why": [
+    "trùng lemma giữa shard"
+   ]
+  },
+  {
+   "form": "dar",
+   "word": "dar",
+   "why": [
+    "trùng lemma giữa shard"
+   ]
+  },
+  {
+   "form": "ser",
+   "word": "ser",
+   "why": [
+    "trùng lemma giữa shard"
+   ]
+  },
+  {
+   "form": "acontecer",
+   "word": "acontecer",
+   "why": [
+    "trùng lemma giữa shard"
+   ]
+  },
+  {
+   "form": "primeiro",
+   "word": "primeiro",
+   "why": [
+    "trùng lemma giữa shard"
+   ]
+  },
+  {
+   "form": "dizer",
+   "word": "dizer",
+   "why": [
+    "trùng lemma giữa shard"
+   ]
+  },
+  {
+   "form": "dois",
+   "word": "dois",
+   "why": [
+    "trùng lemma giữa shard"
+   ]
+  },
+  {
+   "form": "algum",
+   "word": "algum",
+   "why": [
+    "trùng lemma giữa shard"
+   ]
+  },
+  {
+   "form": "matar",
+   "word": "matar",
+   "why": [
+    "trùng lemma giữa shard"
+   ]
+  },
+  {
+   "form": "achar",
+   "word": "achar",
+   "why": [
+    "trùng lemma giữa shard"
+   ]
+  },
+  {
+   "form": "esperar",
+   "word": "esperar",
+   "why": [
+    "trùng lemma giữa shard"
+   ]
+  },
+  {
+   "form": "ficar",
+   "word": "ficar",
+   "why": [
+    "trùng lemma giữa shard"
+   ]
+  },
+  {
+   "form": "trabalhar",
+   "word": "trabalhar",
+   "why": [
+    "trùng lemma giữa shard"
+   ]
+  },
+  {
+   "form": "tentar",
+   "word": "tentar",
+   "why": [
+    "trùng lemma giữa shard"
+   ]
+  },
+  {
+   "form": "usar",
+   "word": "usar",
+   "why": [
+    "trùng lemma giữa shard"
+   ]
+  },
+  {
+   "form": "pagar",
+   "word": "pagar",
+   "why": [
+    "trùng lemma giữa shard"
+   ]
+  },
+  {
+   "form": "acreditar",
+   "word": "acreditar",
+   "why": [
+    "trùng lemma giữa shard"
+   ]
+  },
+  {
+   "form": "único",
+   "word": "único",
+   "why": [
+    "trùng lemma giữa shard"
+   ]
+  },
+  {
+   "form": "sentar",
+   "word": "sentar",
+   "why": [
+    "trùng lemma giữa shard"
+   ]
+  },
+  {
+   "form": "acabar",
+   "word": "acabar",
+   "why": [
+    "trùng lemma giữa shard"
+   ]
+  },
+  {
+   "form": "jogar",
+   "word": "jogar",
+   "why": [
+    "trùng lemma giữa shard"
+   ]
+  },
+  {
+   "form": "começar",
+   "word": "começar",
+   "why": [
+    "trùng lemma giữa shard"
+   ]
+  },
+  {
+   "form": "comprar",
+   "word": "comprar",
+   "why": [
+    "trùng lemma giữa shard"
+   ]
+  },
+  {
+   "form": "precisar",
+   "word": "precisar",
+   "why": [
+    "trùng lemma giữa shard"
+   ]
+  },
+  {
+   "form": "passar",
+   "word": "passar",
+   "why": [
+    "trùng lemma giữa shard"
+   ]
+  },
+  {
+   "form": "bonito",
+   "word": "bonito",
+   "why": [
+    "trùng lemma giữa shard"
+   ]
+  },
+  {
+   "form": "esquecer",
+   "word": "esquecer",
+   "why": [
+    "trùng lemma giữa shard"
+   ]
+  },
+  {
+   "form": "contar",
+   "word": "contar",
+   "why": [
+    "trùng lemma giữa shard"
+   ]
+  },
+  {
+   "form": "trazer",
+   "word": "trazer",
+   "why": [
+    "trùng lemma giữa shard"
+   ]
+  },
+  {
+   "form": "seguir",
+   "word": "seguir",
+   "why": [
+    "trùng lemma giữa shard"
+   ]
+  },
+  {
+   "form": "saber",
+   "word": "saber",
+   "why": [
+    "trùng lemma giữa shard"
+   ]
+  },
+  {
+   "form": "poder",
+   "word": "poder",
+   "why": [
+    "trùng lemma giữa shard"
+   ]
+  },
+  {
+   "form": "abrir",
+   "word": "abrir",
+   "why": [
+    "trùng lemma giữa shard"
+   ]
+  },
+  {
+   "form": "procurar",
+   "word": "procurar",
+   "why": [
+    "trùng lemma giữa shard"
+   ]
+  },
+  {
+   "form": "mau",
+   "word": "mau",
+   "why": [
+    "trùng lemma giữa shard"
+   ]
+  },
+  {
+   "form": "entrar",
+   "word": "entrar",
+   "why": [
+    "trùng lemma giữa shard"
+   ]
+  },
+  {
+   "form": "mandar",
+   "word": "mandar",
+   "why": [
+    "trùng lemma giữa shard"
+   ]
+  },
+  {
+   "form": "colocar",
+   "word": "colocar",
+   "why": [
+    "trùng lemma giữa shard"
+   ]
+  },
+  {
+   "form": "escrever",
+   "word": "escrever",
+   "why": [
+    "trùng lemma giữa shard"
+   ]
+  }
+ ],
+ "tried": [
+  "de",
+  "e",
+  "está",
+  "por",
+  "do",
+  "bem",
+  "ela",
+  "mais",
+  "muito",
+  "sua",
+  "minha",
+  "agora",
+  "estar",
+  "seu",
+  "fazer",
+  "tenho",
+  "quer",
+  "nos",
+  "nada",
+  "onde",
+  "são",
+  "sobre",
+  "até",
+  "vocês",
+  "à",
+  "meu",
+  "ter",
+  "tão",
+  "melhor",
+  "talvez",
+  "anos",
+  "dele",
+  "claro",
+  "antes",
+  "preciso",
+  "boa",
+  "aí",
+  "disso",
+  "hoje",
+  "comigo",
+  "dar",
+  "nossa",
+  "será",
+  "pela",
+  "dela",
+  "desculpe",
+  "toda",
+  "olá",
+  "aconteceu",
+  "falando",
+  "primeiro",
+  "três",
+  "diz",
+  "desculpar",
+  "acontecer",
+  "embora",
+  "atrás",
+  "ajudar",
+  "duas",
+  "indo",
+  "vem",
+  "gosto",
+  "dentro",
+  "nenhum",
+  "fosse",
+  "dizer",
+  "dois",
+  "mal",
+  "deles",
+  "algumas",
+  "minhas",
+  "encontrar",
+  "dá",
+  "matar",
+  "demais",
+  "achei",
+  "fossar",
+  "algum",
+  "espero",
+  "quiser",
+  "aquela",
+  "fica",
+  "tive",
+  "mesma",
+  "achar",
+  "esperar",
+  "aquele",
+  "ficar",
+  "olhos",
+  "mãos",
+  "tentar",
+  "ontem",
+  "sendo",
+  "usar",
+  "trabalhar",
+  "querem",
+  "digo",
+  "faço",
+  "estavam",
+  "ouvi",
+  "deixa",
+  "meses",
+  "bebê",
+  "idéia",
+  "vê",
+  "dessa",
+  "bastante",
+  "filhos",
+  "desse",
+  "possível",
+  "quis",
+  "sentir",
+  "sozinho",
+  "iria",
+  "final",
+  "único",
+  "aquilo",
+  "nessa",
+  "pagar",
+  "diabos",
+  "acreditar",
+  "nesse",
+  "iriar",
+  "sente",
+  "john",
+  "acabar",
+  "dizem",
+  "jogar",
+  "manter",
+  "jack",
+  "começou",
+  "linda",
+  "sentar",
+  "comprar",
+  "alô",
+  "fico",
+  "nesta",
+  "pegou",
+  "precisar",
+  "encontro",
+  "estado",
+  "armas",
+  "umas",
+  "pequena",
+  "começar",
+  "pegar",
+  "próprio",
+  "engraçado",
+  "passou",
+  "bonito",
+  "um",
+  "passar",
+  "esqueça",
+  "uh",
+  "agente",
+  "partir",
+  "sai",
+  "olhando",
+  "tom",
+  "linha",
+  "esquecer",
+  "sair",
+  "olhar",
+  "salvar",
+  "melhores",
+  "contou",
+  "trazer",
+  "lindo",
+  "acredita",
+  "doente",
+  "seguir",
+  "normal",
+  "melhorar",
+  "contar",
+  "soube",
+  "peguei",
+  "diria",
+  "david",
+  "fotos",
+  "totalmente",
+  "saber",
+  "negócios",
+  "completamente",
+  "pudesse",
+  "notícias",
+  "poder",
+  "fará",
+  "roupas",
+  "fizemos",
+  "abra",
+  "ben",
+  "procurar",
+  "prometo",
+  "tentou",
+  "abrir",
+  "prometer",
+  "tendo",
+  "ajude",
+  "pobre",
+  "faremos",
+  "paul",
+  "peter",
+  "mau",
+  "cheio",
+  "entrou",
+  "duro",
+  "proteger",
+  "coloque",
+  "escrever",
+  "mandar",
+  "basta",
+  "costas",
+  "esquerda",
+  "pés",
+  "entrar",
+  "colocar",
+  "correr",
+  "acham",
+  "garotos",
+  "branco",
+  "caiu",
+  "to",
+  "inteligente",
+  "chá",
+  "faculdade",
+  "pé",
+  "garoto",
+  "cair"
+ ],
+ "spot": [
+  "até",
+  "mal",
+  "totalmente",
+  "poder",
+  "procurar",
+  "mau"
+ ],
+ "fixed": 52,
+ "yield": {
+  "accepted": 152,
+  "rejected": 88,
+  "tried": 289,
+  "stop": null,
+  "perCall": 0.76
+ },
+ "skipped": {
+  "dup": 27,
+  "name": 0
+ },
+ "gem": 18,
+ "stats": {
+  "used": {
+   "lexai": 0,
+   "gc": 0,
+   "cf2": 5612,
+   "cfLeak": 0,
+   "cf2Dead": [],
+   "gem": 10,
+   "groq": 125
+  },
+  "budget": {
+   "lexai": 0,
+   "gc": 100,
+   "cf2": 120000
+  },
+  "by": {
+   "groq|openai/gpt-oss-120b": {
+    "ok": 43,
+    "fail": 0,
+    "bad": 0
+   },
+   "groq|qwen/qwen3.8-27b": {
+    "ok": 82,
+    "fail": 2,
+    "bad": 0
+   },
+   "gem|gemini-3.8-flash": {
+    "ok": 7,
+    "fail": 6,
+    "bad": 0
+   },
+   "gem|gemini-3.7-flash": {
+    "ok": 2,
+    "fail": 2,
+    "bad": 0
+   },
+   "cf2|@cf/meta/llama-3.3-70b-instruct-fp8-fast": {
+    "ok": 50,
+    "fail": 0,
+    "bad": 0
+   },
+   "cf2|@cf/openai/gpt-oss-120b": {
+    "ok": 5,
+    "fail": 0,
+    "bad": 0
+   },
+   "gem|gemini-3.6-flash": {
+    "ok": 1,
+    "fail": 0,
+    "bad": 0
+   }
+  },
+  "keys": {
+   "gem": {
+    "size": 85,
+    "live": 79,
+    "parked": {
+     "day": 1,
+     "auth": 2,
+     "minute": 3
+    }
+   },
+   "groq": {
+    "size": 109,
+    "live": 108,
+    "parked": {
+     "auth": 1
+    }
+   }
+  }
+ },
+ "wiktFlags": [
+  "dele: từ loại pron ↔ contraction/verb",
+  "comigo: từ loại pron ↔ adv",
+  "algum: từ loại det ↔ pron",
+  "nessa: từ loại pron ↔ contraction",
+  "nesse: từ loại pron ↔ contraction"
+ ]
+}

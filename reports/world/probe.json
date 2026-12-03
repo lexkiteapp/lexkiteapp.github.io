@@ -1,0 +1,31 @@
+{
+ "at": "2026-12-03T13:25:38.933Z",
+ "lang": "en",
+ "device": "Pixel 7",
+ "firstRun": {
+  "ok": true,
+  "seconds": 6,
+  "taps": 9,
+  "trail": [
+   "[data-cta=start], .ctas a.btn.lg",
+   "[data-track]",
+   "#obNext",
+   "#obNext",
+   "#obNext",
+   "#obNext",
+   "#go",
+   "#view button.btn.primary",
+   ".option[data-k]:not([data-k=\"-1\"])"
+  ]
+ },
+ "today": {
+  "ok": true,
+  "taps": 1,
+  "trail": [
+   "#view [data-cont][data-href]"
+  ],
+  "at": ".study-wrap",
+  "route": "/app/?sandbox=1&hl=en#/placement"
+ },
+ "errors": []
+}

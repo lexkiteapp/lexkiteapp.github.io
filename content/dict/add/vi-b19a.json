@@ -1,0 +1,752 @@
+{
+ "prosperous": {
+  "mis": [
+   {
+    "w": "The company became prosperity last year.",
+    "r": "The company became prosperous last year.",
+    "why": "Prosperity là danh từ; sau became cần tính từ prosperous."
+   },
+   {
+    "w": "We wish you a prosperous and happiness new year.",
+    "r": "We wish you a prosperous and happy new year.",
+    "why": "Các tính từ trong một chuỗi phải cùng loại, mà happiness là danh từ chứ không phải tính từ."
+   }
+  ],
+  "u": "Prosperous mô tả người, nơi chốn hoặc giai đoạn làm ăn khấm khá về tài chính, thường là bền lâu chứ không chỉ nhất thời. Từ này hợp với gia đình, công ty và vùng miền: a prosperous town. Nó trang trọng hơn rich và gợi sự tăng trưởng đều đặn, còn wealthy nhấn vào việc sở hữu nhiều tiền. Danh từ là prosperity, động từ là prosper; a prosperous new year là lời chúc quen thuộc."
+ },
+ "proxy": {
+  "mis": [
+   {
+    "w": "He voted with proxy.",
+    "r": "He voted by proxy.",
+    "why": "Cụm cố định dùng by, không dùng with."
+   },
+   {
+    "w": "The manager appointed a proxy to vote on behalf of him.",
+    "r": "The manager appointed a proxy to vote on his behalf.",
+    "why": "Thành ngữ đúng là on his behalf, dùng sở hữu cách, không phải on behalf of him."
+   }
+  ],
+  "u": "Proxy là người bạn ủy quyền hành động hoặc bỏ phiếu thay mình, còn cụm cố định by proxy nghĩa là làm thông qua người đó. Cổ đông thường cử một proxy đến cuộc họp mà họ không dự được. Từ này cũng xuất hiện trong công nghệ, như a proxy server, và trong chính trị, như a proxy war do các bên khác đánh thay các cường quốc. Đây là danh từ đếm được."
+ },
+ "quantify": {
+  "mis": [
+   {
+    "w": "It is hard to quantity the benefits.",
+    "r": "It is hard to quantify the benefits.",
+    "why": "Quantity là danh từ; động từ mang nghĩa đo lường là quantify."
+   },
+   {
+    "w": "We quantified about the risk.",
+    "r": "We quantified the risk.",
+    "why": "Quantify là ngoại động từ, đi thẳng với tân ngữ, không cần giới từ."
+   }
+  ],
+  "u": "Quantify nghĩa là diễn đạt một điều gì đó bằng con số, thường là thứ mơ hồ như rủi ro, tác động hay giá trị. Từ này hay gặp trong kinh doanh và nghiên cứu, nhất là mẫu hard to quantify. Khác với measure có thể là hành động đo thực tế bằng dụng cụ, quantify gợi ý biến một ý niệm thành con số. Nó đi với tân ngữ trực tiếp, và danh từ là quantification."
+ },
+ "ratify": {
+  "mis": [
+   {
+    "w": "The senate ratified for the treaty.",
+    "r": "The senate ratified the treaty.",
+    "why": "Ratify là ngoại động từ nên tân ngữ theo sau trực tiếp, không có for."
+   },
+   {
+    "w": "The treaty was ratify by all members.",
+    "r": "The treaty was ratified by all members.",
+    "why": "Câu bị động cần quá khứ phân từ ratified."
+   }
+  ],
+  "u": "Ratify là từ trang trọng chỉ việc cho một thỏa thuận sự phê chuẩn chính thức cuối cùng, thường bằng biểu quyết hoặc chữ ký của quốc hội, hội đồng hay các nước thành viên. Nó dùng cho hiệp ước, hợp đồng, hiến pháp chứ không phải kế hoạch thường ngày, khi đó bạn chỉ cần nói approve. Bên phê chuẩn thường là cơ quan cao hơn bên đã đàm phán văn bản. Danh từ là ratification."
+ },
+ "realizable": {
+  "mis": [
+   {
+    "w": "The goal is realizeable.",
+    "r": "The goal is realizable.",
+    "why": "Bỏ chữ e trước -able: realize thành realizable."
+   },
+   {
+    "w": "The plan is realizable to achieve.",
+    "r": "The plan is realizable.",
+    "why": "Realizable đã có nghĩa là có thể đạt được nên thêm to achieve là lặp ý."
+   }
+  ],
+  "u": "Realizable có hai cách dùng. Trong tiếng Anh thường ngày nó nghĩa là có thể đạt được, như a realizable goal. Trong tài chính nó nghĩa là có thể chuyển thành tiền mặt, như realizable assets hay realizable value. Đây là từ khá trang trọng; trong hội thoại người ta thường nói achievable hoặc feasible. Viết realizable theo Anh-Mỹ và realisable theo Anh-Anh."
+ },
+ "rebound": {
+  "mis": [
+   {
+    "w": "There was a rebound of sales.",
+    "r": "There was a rebound in sales.",
+    "why": "Sau rebound, dùng in cho chỉ số đang phục hồi."
+   },
+   {
+    "w": "He is on rebound after the breakup.",
+    "r": "He is on the rebound after the breakup.",
+    "why": "Cụm cố định cần the: on the rebound."
+   }
+  ],
+  "u": "Là danh từ, rebound nghĩa là sự phục hồi sau khi giảm, thường nói về giá, doanh số hay niềm tin: a sharp rebound in share prices. Nó còn chỉ quả bóng nảy lại, và cụm on the rebound nói về người vừa chia tay rồi nhanh chóng bắt đầu mối quan hệ mới. So với recovery, rebound gợi một cú bật lên nhanh và đột ngột hơn. Động từ tương ứng có cùng cách viết."
+ },
+ "reconciliation": {
+  "mis": [
+   {
+    "w": "The reconcilation of the accounts took two days.",
+    "r": "The reconciliation of the accounts took two days.",
+    "why": "Chính tả có -ciliation, có chữ i sau chữ l."
+   },
+   {
+    "w": "They sought a reconciliation between him with his wife.",
+    "r": "They sought a reconciliation between him and his wife.",
+    "why": "Between nối hai bên bằng and, không dùng with."
+   }
+  ],
+  "u": "Reconciliation có hai nghĩa chính. Trong kế toán, đó là quá trình đối chiếu để hai bộ sổ khớp nhau, như bank reconciliation. Trong nghĩa chung, nó là chấm dứt xung đột và trở lại thân thiện, giữa cá nhân hay cả nhóm người, như national reconciliation. Động từ là reconcile, giới từ là between hoặc with một người. Từ này trang trọng hơn cụm making up."
+ },
+ "redemption": {
+  "mis": [
+   {
+    "w": "You can redemption your points here.",
+    "r": "You can redeem your points here.",
+    "why": "Redemption là danh từ; động từ cần dùng sau can là redeem."
+   },
+   {
+    "w": "The redemption on bonds happens in 2030.",
+    "r": "The redemption of bonds happens in 2030.",
+    "why": "Dùng of sau redemption để nêu thứ được chuộc hoặc đổi."
+   }
+  ],
+  "u": "Trong tài chính và mua sắm, redemption là việc đổi một thứ như phiếu quà tặng hay trái phiếu lấy tiền hoặc hàng, hoặc việc trả hết một khoản nợ. Trái phiếu đến redemption date khi bên phát hành hoàn trả. Nghĩa rộng hơn là được cứu khỏi tình huống tồi tệ, nên beyond redemption chỉ thứ quá tệ không thể cải thiện. Động từ là redeem."
+ },
+ "remarkably": {
+  "mis": [
+   {
+    "w": "The team performed remarkable well.",
+    "r": "The team performed remarkably well.",
+    "why": "Cần một trạng từ để bổ nghĩa cho trạng từ well, nên dùng remarkably."
+   },
+   {
+    "w": "It was remarkably that nobody was hurt.",
+    "r": "It was remarkable that nobody was hurt.",
+    "why": "Sau was cần tính từ remarkable, không phải trạng từ."
+   }
+  ],
+  "u": "Remarkably là trạng từ nhấn mạnh điều gì đó khác thường hoặc ấn tượng, đặt trước tính từ hay trạng từ mà nó làm mạnh thêm: remarkably well, remarkably similar. Nó cũng có thể đứng đầu câu như lời nhận xét: Remarkably, nobody was hurt. Từ này mạnh hơn quite và ấm hơn unusually, vì mang sắc thái ngưỡng mộ hoặc ngạc nhiên."
+ },
+ "repay": {
+  "mis": [
+   {
+    "w": "I repaid back the loan.",
+    "r": "I repaid the loan.",
+    "why": "Repay đã có ý back (trả lại) nên back là thừa."
+   },
+   {
+    "w": "She repaid to me the money.",
+    "r": "She repaid me the money.",
+    "why": "Đặt người nhận ngay sau repay mà không có to, hoặc nói repaid the money to me."
+   }
+  ],
+  "u": "Repay nghĩa là trả lại khoản tiền đã vay, một lần hoặc theo từng kỳ: repay a loan, repay the debt. Bạn có thể repay một người hoặc repay số tiền, và cũng có thể repay một ân huệ hay lòng tốt. Dạng quá khứ là repaid. Reimburse hơi khác vì nó nghĩa là hoàn lại tiền người khác đã chi thay bạn, chẳng hạn chi phí đi lại."
+ },
+ "reprint": {
+  "mis": [
+   {
+    "w": "The book is out of reprint.",
+    "r": "The book is out of print.",
+    "why": "Cụm out of print nghĩa là không còn được in; reprint là một đợt in lại."
+   },
+   {
+    "w": "The magazine sold many reprint.",
+    "r": "The magazine sold many reprints.",
+    "why": "Reprint đếm được nên cần dạng số nhiều sau many."
+   }
+  ],
+  "u": "Reprint là một lần in mới của sách hoặc tài liệu mà không thay đổi đáng kể, thường được đặt vì bản đầu đã bán hết. Nó khác với new edition vốn có sửa đổi hoặc bổ sung nội dung. Nhà xuất bản nói a second reprint hoặc a reprint of the 2010 text. Cần cẩn thận với thành ngữ out of print, chỉ cuốn sách không còn được sản xuất nữa."
+ },
+ "restructure": {
+  "mis": [
+   {
+    "w": "The company restructure last year.",
+    "r": "The company restructured last year.",
+    "why": "Last year báo hiệu thì quá khứ nên cần thêm -ed."
+   },
+   {
+    "w": "They restructured of the debt.",
+    "r": "They restructured the debt.",
+    "why": "Restructure là ngoại động từ, tân ngữ theo sau không cần of."
+   }
+  ],
+  "u": "Restructure nghĩa là thay đổi cách tổ chức một công ty, khoản nợ hay hệ thống, thường để giảm chi phí hoặc vận hành tốt hơn. Trong kinh doanh, nó hay đi kèm sa thải nên có thể là cách nói nhẹ cho việc cắt giảm việc làm. Restructuring debt nghĩa là thỏa thuận điều khoản trả nợ mới với bên cho vay. Nó cụ thể hơn change và mạnh hơn adjust vì tác động đến toàn bộ khuôn khổ."
+ },
+ "retention": {
+  "mis": [
+   {
+    "w": "We need to improve the retention staff.",
+    "r": "We need to improve staff retention.",
+    "why": "Danh từ retention đứng cuối, còn staff bổ nghĩa đứng trước."
+   },
+   {
+    "w": "The company has a high retain rate.",
+    "r": "The company has a high retention rate.",
+    "why": "Retain là động từ; trước rate cần danh từ retention."
+   }
+  ],
+  "u": "Retention là khả năng hoặc hành động giữ lại một thứ, đặc biệt là nhân viên, khách hàng hay thông tin. Các nhóm kinh doanh theo dõi retention rate để biết bao nhiêu người ở lại. Đây là danh từ không đếm được, thường đứng sau một danh từ bổ nghĩa như staff retention, hoặc dùng of như retention of talent. Động từ là retain. Trong y tế, nó còn xuất hiện ở water retention."
+ },
+ "reversal": {
+  "mis": [
+   {
+    "w": "There was a reversal on the policy.",
+    "r": "There was a reversal of the policy.",
+    "why": "Reversal đi với of cho thứ bị đảo ngược."
+   },
+   {
+    "w": "They played a role reversion.",
+    "r": "They played a role reversal.",
+    "why": "Reversion nghĩa là quay về trạng thái cũ; thay đổi sang điều ngược lại là reversal."
+   }
+  ],
+  "u": "Reversal là sự thay đổi sang hướng, vị trí hay kết quả ngược lại: a reversal of policy, a role reversal, a reversal of fortune. Báo chí dùng nó cho những chuyển biến đột ngột của thị trường hay quyết định. U-turn thân mật hơn và chủ yếu nói về chính trị gia đổi ý. Setback thì khác, vì chỉ nói về sự chậm trễ hay trục trặc chứ không phải đảo ngược hoàn toàn."
+ },
+ "salvage": {
+  "mis": [
+   {
+    "w": "The salvage of the old ship were difficult.",
+    "r": "The salvage of the old ship was difficult.",
+    "why": "Chủ ngữ là salvage số ít nên động từ là was."
+   },
+   {
+    "w": "Divers recovered many salvages from the wreck.",
+    "r": "Divers recovered a lot of salvage from the wreck.",
+    "why": "Với nghĩa này salvage là danh từ không đếm được, không có số nhiều."
+   }
+  ],
+  "u": "Là danh từ, salvage là hành động cứu tài sản khỏi hư hại hoặc mất mát, chẳng hạn tàu, hàng hóa hay tòa nhà sau hỏa hoạn. Nó cũng chỉ số hàng hóa được cứu và không đếm được, nên nói some salvage chứ không nói a salvage. Công ty bảo hiểm trả tiền cho salvage operations, còn salvage yard bán phụ tùng từ xe hỏng. Động từ salvage cũng có nghĩa bóng: to salvage a deal."
+ },
+ "saver": {
+  "mis": [
+   {
+    "w": "My father is a good saving.",
+    "r": "My father is a good saver.",
+    "why": "Từ chỉ người là saver; saving chỉ hành động."
+   },
+   {
+    "w": "Savers should keep his money safe.",
+    "r": "Savers should keep their money safe.",
+    "why": "Chủ ngữ số nhiều cần đại từ số nhiều their."
+   }
+  ],
+  "u": "Saver là người để dành tiền, thường gửi vào ngân hàng hoặc tài khoản tiết kiệm thay vì tiêu. Tin tức về lãi suất hay đối lập savers với borrowers. Đừng nhầm với investor, người chấp nhận rủi ro hơn để có lợi nhuận cao hơn. Đuôi -saver còn tạo từ ghép như time-saver, nghĩa là thứ giúp tiết kiệm thời gian."
+ },
+ "simplicity": {
+  "mis": [
+   {
+    "w": "I like the simply of this design.",
+    "r": "I like the simplicity of this design.",
+    "why": "Sau the cần danh từ; simply là trạng từ."
+   },
+   {
+    "w": "In the sake of simplicity, we use one colour.",
+    "r": "For the sake of simplicity, we use one colour.",
+    "why": "Cụm cố định là for the sake of."
+   }
+  ],
+  "u": "Simplicity là tính chất dễ hiểu hoặc dễ dùng, và thường là lời khen: the simplicity of the design. Cụm simplicity itself chỉ thứ cực kỳ dễ. For simplicity có thể mở đầu một cách rút gọn có chủ ý, như For simplicity, we ignore taxes. Đừng nhầm với simplification, là hành động làm cho điều gì đó đơn giản hơn."
+ },
+ "skeptical": {
+  "mis": [
+   {
+    "w": "I am skeptical to his claim.",
+    "r": "I am skeptical about his claim.",
+    "why": "Skeptical đi với about hoặc of, không dùng to."
+   },
+   {
+    "w": "Many people are skepticism about the plan.",
+    "r": "Many people are skeptical about the plan.",
+    "why": "Skepticism là danh từ; sau are cần tính từ skeptical."
+   }
+  ],
+  "u": "Skeptical mô tả người nghi ngờ một tuyên bố cho đến khi thấy bằng chứng. Nó đi với about hoặc of: skeptical about the results. Từ này nhẹ hơn cynical, vốn gợi việc luôn mong điều tồi tệ ở người khác, và có thể là phẩm chất tốt của nhà khoa học hay nhà báo. Danh từ là skepticism, viết scepticism theo Anh-Anh, còn người như vậy là skeptic."
+ },
+ "slowdown": {
+  "mis": [
+   {
+    "w": "The economy slowdown last quarter.",
+    "r": "The economy slowed down last quarter.",
+    "why": "Slowdown là danh từ; động từ gồm hai từ, slow down."
+   },
+   {
+    "w": "There is a slow down in sales.",
+    "r": "There is a slowdown in sales.",
+    "why": "Danh từ được viết liền thành một từ, slowdown."
+   }
+  ],
+  "u": "Slowdown là danh từ chỉ sự giảm tốc độ hoặc hoạt động, thường dùng cho nền kinh tế, thị trường hay tăng trưởng. Nó nhẹ hơn recession, vì hoạt động vẫn tăng nhưng chậm hơn. Viết liền một từ khi là danh từ, và viết hai từ slow down khi là động từ. Các khung quen thuộc là a slowdown in demand hoặc signs of a slowdown."
+ },
+ "smuggle": {
+  "mis": [
+   {
+    "w": "The gang smuggle drugs last year.",
+    "r": "The gang smuggled drugs last year.",
+    "why": "Last year cần thì quá khứ smuggled."
+   },
+   {
+    "w": "He smuggled some jewellery to the country.",
+    "r": "He smuggled some jewellery into the country.",
+    "why": "Để chỉ việc đưa vào trái phép, dùng into the country chứ không dùng to."
+   }
+  ],
+  "u": "Smuggle nghĩa là đưa hàng hóa hoặc người qua biên giới, hay vào một nơi, một cách bất hợp pháp và lén lút, thường để trốn thuế hoặc lệnh cấm. Mẫu thường dùng là smuggle something into hoặc out of a place. Nó cũng dùng nhẹ nhàng, như smuggling snacks into a cinema. Smuggler là người làm việc đó, và smuggling là tội danh. Từ này cụ thể hơn steal hay bring."
+ },
+ "sovereign": {
+  "mis": [
+   {
+    "w": "Sovereignty countries have their own laws.",
+    "r": "Sovereign countries have their own laws.",
+    "why": "Sovereignty là danh từ; trước danh từ cần tính từ sovereign."
+   },
+   {
+    "w": "Greece had a sovereign debts of billions.",
+    "r": "Greece had sovereign debt of billions.",
+    "why": "Với nghĩa này debt không đếm được nên không có a hay số nhiều."
+   }
+  ],
+  "u": "Sovereign mô tả một quốc gia có toàn quyền và độc lập để tự cai quản: a sovereign nation. Trong tài chính, nó liên quan đến chính phủ, nên sovereign debt và sovereign bonds là tiền một nước đi vay. Sovereign wealth fund đầu tư khoản tiết kiệm của nhà nước. Nó thường đứng trước danh từ. Danh từ gồm sovereignty chỉ quyền lực và sovereign chỉ vị quân chủ."
+ },
+ "spark": {
+  "mis": [
+   {
+    "w": "A spark of idea came to me.",
+    "r": "A spark of an idea came to me.",
+    "why": "Danh từ đếm được số ít sau of cần mạo từ: an idea."
+   },
+   {
+    "w": "The speech was the sparks of the protest.",
+    "r": "The speech was the spark of the protest.",
+    "why": "Một nguyên nhân là số ít nên dùng the spark, không phải sparks."
+   }
+  ],
+  "u": "Spark chỉ một thứ nhỏ làm khởi động điều lớn hơn, như một cuộc biểu tình, dự án hay cảm xúc. A spark of hope hay genius là một dấu vết nhỏ nhưng có thật. Từ giữ hình ảnh lửa theo nghĩa đen nên a spark that ignites nghe rất tự nhiên. Nó sinh động hơn cause và thường dùng số ít. Động từ spark rất hay gặp trên các tiêu đề báo."
+ },
+ "speculator": {
+  "mis": [
+   {
+    "w": "He is a speculate in oil.",
+    "r": "He is a speculator in oil.",
+    "why": "Speculate là động từ; người là speculator."
+   },
+   {
+    "w": "Speculators buys currency.",
+    "r": "Speculators buy currency.",
+    "why": "Chủ ngữ số nhiều đi với dạng gốc buy."
+   }
+  ],
+  "u": "Speculator là người mua bán tài sản như tiền tệ, đất hay cổ phiếu với hy vọng kiếm lời nhanh từ biến động giá, thay vì để dùng hoặc giữ lâu. Từ này thường mang ý rủi ro và có thể tiêu cực trong tin tức về khủng hoảng thị trường. Investor thường được xem là kiên nhẫn hơn. Động từ là speculate, danh từ là speculation."
+ },
+ "spur": {
+  "mis": [
+   {
+    "w": "The decision was made in the spur of the moment.",
+    "r": "The decision was made on the spur of the moment.",
+    "why": "Thành ngữ dùng on, không dùng in."
+   },
+   {
+    "w": "It acted as a spur of innovation.",
+    "r": "It acted as a spur to innovation.",
+    "why": "Spur đi với to cho thứ mà nó thúc đẩy."
+   }
+  ],
+  "u": "Spur là thứ thúc đẩy người ta hành động hay phát triển, như a spur to investment. Từ này bắt nguồn từ cái cựa nhọn ở giày người cưỡi ngựa nên gợi sự khẩn trương. Cụm on the spur of the moment nghĩa là đột ngột, không có kế hoạch. Nó mạnh hơn encouragement và tích cực hơn pressure, và đi với to."
+ },
+ "statutory": {
+  "mis": [
+   {
+    "w": "Statute rights protect workers.",
+    "r": "Statutory rights protect workers.",
+    "why": "Statute là danh từ; tính từ đứng trước rights là statutory."
+   },
+   {
+    "w": "It is a statutory to give notice.",
+    "r": "It is a statutory requirement to give notice.",
+    "why": "Statutory là tính từ nên cần một danh từ theo sau."
+   }
+  ],
+  "u": "Statutory nghĩa là do luật quy định, cụ thể là do đạo luật (statute) mà cơ quan lập pháp thông qua, nên statutory minimum hay statutory holiday pay không thể bị hợp đồng giảm bớt. Đây là tính từ đứng trước danh từ như rights, duty, requirement. Nó hẹp hơn legal, vốn bao quát mọi điều luật cho phép. Nguồn thường gặp là các đạo luật của quốc hội."
+ },
+ "stochastic": {
+  "mis": [
+   {
+    "w": "We built a stochastically model.",
+    "r": "We built a stochastic model.",
+    "why": "Trước danh từ model cần tính từ, không phải trạng từ."
+   },
+   {
+    "w": "The process is stochastic of nature.",
+    "r": "The process is stochastic in nature.",
+    "why": "Cụm cố định là in nature."
+   }
+  ],
+  "u": "Stochastic là từ kỹ thuật của toán và thống kê. Một quá trình stochastic có yếu tố ngẫu nhiên nên kết quả chỉ mô tả được bằng xác suất chứ không dự đoán chính xác. Nó trái nghĩa với deterministic. Bạn sẽ gặp từ này trong tài chính, vật lý và học máy, ví dụ stochastic gradient descent. Trong lời nói thường ngày, random đơn giản hơn."
+ },
+ "supervisory": {
+  "mis": [
+   {
+    "w": "She holds a supervision role.",
+    "r": "She holds a supervisory role.",
+    "why": "Supervision là danh từ; tính từ cần dùng ở đây là supervisory."
+   },
+   {
+    "w": "The supervisory is responsible for the shift.",
+    "r": "The supervisor is responsible for the shift.",
+    "why": "Supervisory là tính từ; người là supervisor."
+   }
+  ],
+  "u": "Supervisory mô tả công việc, nhiệm vụ hay cơ quan có nhiệm vụ giám sát người hoặc công việc để bảo đảm tuân thủ quy định: a supervisory role, a supervisory board. Nó luôn là tính từ đứng trước danh từ. Nó hẹp hơn managerial, vốn gồm cả ngân sách và chiến lược. Từ chỉ người liên quan là supervisor, và động từ là supervise."
+ },
+ "synergy": {
+  "mis": [
+   {
+    "w": "The two departments have a good synergies.",
+    "r": "The two departments have good synergy.",
+    "why": "Sau a good dùng số ít, hoặc bỏ a và dùng good synergy như danh từ không đếm được."
+   },
+   {
+    "w": "There is synergy between of the two firms.",
+    "r": "There is synergy between the two firms.",
+    "why": "Between không đi với of."
+   }
+  ],
+  "u": "Synergy là lợi ích thêm xuất hiện khi hai nhóm kết hợp và đạt được nhiều hơn khi làm riêng. Đây là từ ưa thích của giới kinh doanh, dùng cho sáp nhập và làm việc nhóm: cost synergies, team synergy. Cooperation chỉ nói người ta làm việc cùng nhau, còn synergy khẳng định kết quả lớn hơn tổng các phần. Dùng quá nhiều dễ nghe như biệt ngữ, nên hãy kèm ví dụ cụ thể."
+ },
+ "taxable": {
+  "mis": [
+   {
+    "w": "This income is taxable for 20 percent.",
+    "r": "This income is taxable at 20 percent.",
+    "why": "Mức thuế được dẫn bằng at."
+   },
+   {
+    "w": "Your bonus is taxation.",
+    "r": "Your bonus is taxable.",
+    "why": "Taxation là hệ thống thuế; taxable mô tả thứ có thể bị đánh thuế."
+   }
+  ],
+  "u": "Taxable mô tả thu nhập, hàng hóa hay khoản lãi phải nộp thuế. Nó hay gặp trong cụm taxable income và taxable benefit, dùng cho cả cá nhân lẫn công ty. Từ trái nghĩa là tax-free hoặc non-taxable. Tiền thưởng thường chịu thuế, còn một số quà tặng thì không. Động từ liên quan là tax."
+ },
+ "telecom": {
+  "mis": [
+   {
+    "w": "My uncle works in telecom company.",
+    "r": "My uncle works in a telecom company.",
+    "why": "Danh từ đếm được số ít như company cần mạo từ."
+   },
+   {
+    "w": "The telecom industry have grown fast.",
+    "r": "The telecom industry has grown fast.",
+    "why": "Industry là số ít nên dùng has."
+   }
+  ],
+  "u": "Telecom là dạng rút gọn của telecommunications, bao gồm dịch vụ điện thoại, internet và di động. Nó thường hoạt động như tính từ trước các danh từ như company, sector hay operator. Anh-Anh còn dùng telecoms. Từ này ít trang trọng hơn telecommunications và là cách nói thường gặp trong tin kinh doanh."
+ },
+ "template": {
+  "mis": [
+   {
+    "w": "Use the templete below.",
+    "r": "Use the template below.",
+    "why": "Chính tả là template, kết thúc bằng -ate."
+   },
+   {
+    "w": "I used a template of a report.",
+    "r": "I used a template for a report.",
+    "why": "Template được làm cho một mục đích nên dùng for."
+   }
+  ],
+  "u": "Template là tài liệu hay mẫu làm sẵn để bạn sao chép và chỉnh sửa tạo ra nhiều bản tương tự: a resume template, an email template. Nó tiết kiệm thời gian và giữ phong cách nhất quán. Template cho thấy cấu trúc, còn sample hay example cho thấy một sản phẩm hoàn chỉnh. Trong phần mềm, bạn cũng dùng template cho trang web. Nó đi với for trước thứ bạn tạo ra."
+ },
+ "tier": {
+  "mis": [
+   {
+    "w": "It is a three-tiers system.",
+    "r": "It is a three-tier system.",
+    "why": "Từ ghép làm bổ nghĩa trước danh từ giữ số ít."
+   },
+   {
+    "w": "Customers in the tire one get free delivery.",
+    "r": "Customers in tier one get free delivery.",
+    "why": "Tier nghĩa là một cấp; tire là từ khác chỉ lốp xe."
+   }
+  ],
+  "u": "Tier là một trong nhiều cấp trong một hệ thống, xếp chồng lên nhau: three tiers of membership, the top tier of a league. Nó có thể mô tả hàng ghế sân vận động, một chiếc bánh nhiều tầng, hay các công ty xếp hạng theo chất lượng. Tier phát âm giống tear (nước mắt). Khi làm bổ nghĩa, nó giữ số ít, như a two-tier system."
+ },
+ "tort": {
+  "mis": [
+   {
+    "w": "He was sent to prison for committing a tort.",
+    "r": "He was ordered to pay damages for committing a tort.",
+    "why": "Tort là hành vi sai trái dân sự dẫn đến bồi thường, không phải tội hình sự bị tù."
+   },
+   {
+    "w": "She did a tort against her neighbour.",
+    "r": "She committed a tort against her neighbour.",
+    "why": "Động từ thường dùng với tort là commit."
+   }
+  ],
+  "u": "Tort là hành vi sai trái dân sự, không phải vi phạm hợp đồng, mà người bị hại có thể kiện và đòi bồi thường. Sơ suất, phỉ báng và gây phiền nhiễu là các ví dụ phổ biến. Luật tort tách biệt với luật hình sự, nơi nhà nước truy tố. Đây là thuật ngữ pháp lý chuyên môn và thường không đếm được trong cụm law of tort. Người ta commit a tort."
+ },
+ "trader": {
+  "mis": [
+   {
+    "w": "He works as a trade in London.",
+    "r": "He works as a trader in London.",
+    "why": "Người là trader; trade là hoạt động."
+   },
+   {
+    "w": "The traders was busy this morning.",
+    "r": "The traders were busy this morning.",
+    "why": "Chủ ngữ số nhiều đi với were."
+   }
+  ],
+  "u": "Trader là người mua bán hàng hóa, cổ phiếu hay tiền tệ, thường là nghề nghiệp. Loại hình được thể hiện bằng từ đứng trước: a currency trader, a street trader. Day trader đóng vị thế trong cùng một ngày. Trader gợi sự giao dịch tích cực, còn merchant thường bán hàng hóa, và broker làm môi giới cho người khác."
+ },
+ "turmoil": {
+  "mis": [
+   {
+    "w": "The country was in a turmoil.",
+    "r": "The country was in turmoil.",
+    "why": "Turmoil ở đây không đếm được và không dùng mạo từ."
+   },
+   {
+    "w": "The news turmoiled the markets.",
+    "r": "The news threw the markets into turmoil.",
+    "why": "Turmoil chỉ là danh từ nên cần một động từ như threw into."
+   }
+  ],
+  "u": "Turmoil là trạng thái rất hỗn loạn, rối ren hoặc bất ổn, ở một quốc gia, thị trường hay con người: political turmoil, emotional turmoil. Đây là danh từ không đếm được, thường xuất hiện trong in turmoil hoặc throw into turmoil. Nó gợi sự xáo động ồn ào, còn confusion có thể lặng lẽ. Nó mạnh hơn trouble và gần với chaos, nhưng hàm ý thay đổi chứ không chỉ là bừa bộn."
+ },
+ "uncertain": {
+  "mis": [
+   {
+    "w": "The result is uncertainty.",
+    "r": "The result is uncertain.",
+    "why": "Sau is cần tính từ uncertain, không phải danh từ."
+   },
+   {
+    "w": "I am uncertain to go.",
+    "r": "I am uncertain about going.",
+    "why": "Uncertain đi với about hoặc whether, không đi thẳng với to nguyên mẫu."
+   }
+  ],
+  "u": "Uncertain nghĩa là chưa biết, chưa chắc chắn hoặc không tự tin. Nó mô tả tình huống, như an uncertain future, hoặc con người, như uncertain about the date. Từ này trang trọng hơn unsure và hay dùng cho kết quả. Thêm whether hoặc about khi muốn nói điều không chắc là gì. Danh từ là uncertainty, số nhiều uncertainties."
+ },
+ "unchanged": {
+  "mis": [
+   {
+    "w": "Prices stayed unchange.",
+    "r": "Prices stayed unchanged.",
+    "why": "Tính từ kết thúc bằng -ed: unchanged."
+   },
+   {
+    "w": "The rate is unchanged to last year.",
+    "r": "The rate is unchanged from last year.",
+    "why": "Unchanged đi với from hoặc since, không dùng to."
+   }
+  ],
+  "u": "Unchanged nghĩa là giữ nguyên hoàn toàn như trước. Từ này phổ biến trong báo cáo về lãi suất, giá cả và chính sách: the central bank left rates unchanged. Nó theo sau các động từ như remain, stay và leave. Dùng from hoặc since để chỉ mốc so sánh trước đó. Nó trung tính, còn stable gợi sự vững vàng và constant gợi mức cố định."
+ },
+ "uncover": {
+  "mis": [
+   {
+    "w": "Investigators uncovered out the fraud.",
+    "r": "Investigators uncovered the fraud.",
+    "why": "Uncover đi thẳng với tân ngữ và không cần tiểu từ."
+   },
+   {
+    "w": "The error was uncover by the audit.",
+    "r": "The error was uncovered by the audit.",
+    "why": "Câu bị động cần quá khứ phân từ uncovered."
+   }
+  ],
+  "u": "Uncover nghĩa là phát hiện điều từng bị che giấu, bí mật hoặc chưa ai biết, như gian lận, bằng chứng hay sự thật. Theo nghĩa đen là gỡ tấm che ra. Điều tra viên, kiểm toán viên và nhà báo uncover sự thật. Nó nghe chủ động hơn find, và ít kịch tính hơn expose vốn hàm ý bêu xấu. Dạng quá khứ là uncovered."
+ },
+ "undervalue": {
+  "mis": [
+   {
+    "w": "The shares are undervalue.",
+    "r": "The shares are undervalued.",
+    "why": "Sau are cần quá khứ phân từ undervalued."
+   },
+   {
+    "w": "Do not undervalue to your staff.",
+    "r": "Do not undervalue your staff.",
+    "why": "Undervalue là ngoại động từ và không đi với to."
+   }
+  ],
+  "u": "Undervalue nghĩa là nghĩ hoặc nói rằng điều gì đó có giá trị thấp hơn thực tế. Từ này dùng cho tài sản, cổ phiếu, tiền tệ và con người: undervalue staff. Trên thị trường, cổ phiếu undervalued là cổ phiếu có giá thấp hơn giá trị có thể, thu hút người mua. Underestimate tương tự nhưng thiên về kích cỡ hoặc năng lực hơn giá. Từ trái nghĩa là overvalue."
+ },
+ "underwrite": {
+  "mis": [
+   {
+    "w": "The bank underwrited the issue.",
+    "r": "The bank underwrote the issue.",
+    "why": "Underwrite là động từ bất quy tắc: underwrote, underwritten."
+   },
+   {
+    "w": "The bank underwrote for the shares.",
+    "r": "The bank underwrote the shares.",
+    "why": "Động từ đi thẳng với tân ngữ, không có giới từ."
+   }
+  ],
+  "u": "Underwrite nghĩa là đồng ý bù đắp các khoản lỗ có thể xảy ra hoặc bảo lãnh một giao dịch tài chính. Công ty bảo hiểm underwrite hợp đồng bằng cách nhận rủi ro, còn ngân hàng underwrite đợt phát hành cổ phiếu bằng cách hứa mua phần chưa bán hết. Nó cũng có thể nghĩa là hỗ trợ bằng tiền, như chính phủ underwrite một dự án. Các dạng là underwrote và underwritten."
+ },
+ "unexpectedly": {
+  "mis": [
+   {
+    "w": "The rain came unexpected.",
+    "r": "The rain came unexpectedly.",
+    "why": "Dùng trạng từ unexpectedly để bổ nghĩa cho động từ came."
+   },
+   {
+    "w": "Unexpectedly, was he late.",
+    "r": "Unexpectedly, he was late.",
+    "why": "Câu kể giữ trật tự từ bình thường, không đảo ngữ."
+   }
+  ],
+  "u": "Unexpectedly là trạng từ nghĩa là theo cách không được dự đoán. Nó bổ nghĩa cho động từ hay tính từ: sales rose unexpectedly, unexpectedly high. Nó có thể đứng đầu câu như lời nhận xét, theo sau là dấu phẩy. Suddenly nhấn mạnh tốc độ, còn unexpectedly nhấn mạnh việc không ai dự đoán. So với surprisingly, vốn mô tả phản ứng của người nói."
+ },
+ "unfair": {
+  "mis": [
+   {
+    "w": "The teacher is unfair with students.",
+    "r": "The teacher is unfair to students.",
+    "why": "Unfair đi với to trước người bị đối xử không công bằng."
+   },
+   {
+    "w": "That is a unfair decision.",
+    "r": "That is an unfair decision.",
+    "why": "Dùng an trước âm nguyên âm: an unfair."
+   }
+  ],
+  "u": "Unfair mô tả cách đối xử hoặc tình huống không bình đẳng hay không hợp lý. Bạn nói unfair to someone, unfair that something happened hoặc an unfair advantage. Nó chung chung hơn unjust, vốn mang sắc thái pháp lý hoặc đạo đức. Unfair dismissal là thuật ngữ pháp lý chỉ việc sa thải không có lý do chính đáng. Danh từ là unfairness, từ trái nghĩa là fair."
+ },
+ "unwilling": {
+  "mis": [
+   {
+    "w": "He is unwilling pay.",
+    "r": "He is unwilling to pay.",
+    "why": "Unwilling theo sau là to cộng động từ nguyên mẫu."
+   },
+   {
+    "w": "The unwilling of the bank surprised me.",
+    "r": "The bank's unwillingness surprised me.",
+    "why": "Unwilling là tính từ; danh từ là unwillingness."
+   }
+  ],
+  "u": "Unwilling nghĩa là không muốn làm điều gì và theo sau là to cộng động từ: unwilling to pay. Nó mô tả sự từ chối dứt khoát hơn reluctant, có thể chỉ là ngần ngại nhưng vẫn đồng ý. An unwilling participant là người bị ép tham gia. Từ này có thể nghe tiêu cực trong báo cáo kinh doanh về ngân hàng hay người mua. Danh từ là unwillingness."
+ },
+ "viewer": {
+  "mis": [
+   {
+    "w": "The show attracts millions of view.",
+    "r": "The show attracts millions of viewers.",
+    "why": "Người xem là viewer, và sau millions of cần danh từ số nhiều."
+   },
+   {
+    "w": "The number of viewers are growing.",
+    "r": "The number of viewers is growing.",
+    "why": "Chủ ngữ là the number, số ít."
+   }
+  ],
+  "u": "Viewer là người xem truyền hình, video hoặc màn hình. Đài truyền hình đếm viewers để đo lượng khán giả, còn website đếm lượt viewers của một video. Viewer có thể ở nhà, còn spectator tham dự một sự kiện trực tiếp. Trong phần mềm, viewer còn là chương trình hiển thị tập tin. Động từ là view."
+ },
+ "volatile": {
+  "mis": [
+   {
+    "w": "The market is volatility.",
+    "r": "The market is volatile.",
+    "why": "Sau is cần tính từ volatile, không phải danh từ volatility."
+   },
+   {
+    "w": "The market stayed volatile, so prices barely moved.",
+    "r": "The market stayed stable, so prices barely moved.",
+    "why": "Volatile nghĩa là thay đổi nhanh, mâu thuẫn với barely moved."
+   }
+  ],
+  "u": "Volatile mô tả thứ dễ thay đổi đột ngột và bất ngờ, như giá cả, thị trường hay tâm trạng. Nó trung lập về hướng: giá có thể lên hoặc xuống. Con người cũng có thể volatile, nghĩa là dễ nổi nóng. Đây là từ chuẩn trong tài chính và báo chí. Một tình huống volatile có thể trở nên nguy hiểm. Danh từ là volatility."
+ },
+ "volatility": {
+  "mis": [
+   {
+    "w": "The volatile of prices worries me.",
+    "r": "The volatility of prices worries me.",
+    "why": "Sau the cần danh từ volatility."
+   },
+   {
+    "w": "There are many volatilities in the market.",
+    "r": "There is a lot of volatility in the market.",
+    "why": "Volatility thường không đếm được nên không có số nhiều."
+   }
+  ],
+  "u": "Volatility là xu hướng thay đổi đột ngột và khó đoán của một thứ, đặc biệt là giá. Nhà đầu tư đo nó bằng chỉ số biến động. Thường không đếm được: high volatility, volatility in oil markets. Nó chỉ độ lớn của các dao động chứ không chỉ hướng, nên volatility có thể đi cùng cả tăng lẫn giảm. Từ này mang tính kỹ thuật hơn instability."
+ },
+ "wary": {
+  "mis": [
+   {
+    "w": "I am wary to strangers.",
+    "r": "I am wary of strangers.",
+    "why": "Wary đi với of hoặc about, không dùng to."
+   },
+   {
+    "w": "She gave a warily look.",
+    "r": "She gave a wary look.",
+    "why": "Trước danh từ look cần tính từ wary."
+   }
+  ],
+  "u": "Wary nghĩa là thận trọng vì nghĩ rằng có thể có vấn đề hoặc nguy hiểm. Nó theo sau là of hoặc about: wary of strangers. Từ này nằm giữa careful và afraid, vì gợi sự nghi ngại cảnh giác. Một nhà đầu tư wary sẽ chờ đến khi rủi ro rõ ràng. Trạng từ là warily và danh từ là wariness."
+ },
+ "withhold": {
+  "mis": [
+   {
+    "w": "He withholded the payment.",
+    "r": "He withheld the payment.",
+    "why": "Withhold là động từ bất quy tắc: withheld."
+   },
+   {
+    "w": "They withheld us the information.",
+    "r": "They withheld the information from us.",
+    "why": "Withhold cần from trước người bị giữ lại thông tin."
+   }
+  ],
+  "u": "Withhold nghĩa là từ chối đưa thứ gì, hoặc giữ lại một phần. Nhà tuyển dụng withhold thuế từ lương, còn khách hàng withhold khoản thanh toán cho đến khi công việc xong. Nó cũng dùng cho thông tin, sự đồng ý và bằng chứng. Cấu trúc là withhold something from someone. Cả hai dạng quá khứ đều là withheld. Từ này trang trọng và mang tính cố ý."
+ },
+ "woe": {
+  "mis": [
+   {
+    "w": "The company has many financial woe.",
+    "r": "The company has many financial woes.",
+    "why": "Sau many dùng số nhiều woes."
+   },
+   {
+    "w": "He is woe about his job.",
+    "r": "He is worried about his job.",
+    "why": "Woe là danh từ nên không mô tả người được; dùng tính từ như worried."
+   }
+  ],
+  "u": "Woe nghĩa là các vấn đề hay rắc rối. Trong tin tức hiện đại, nó chủ yếu ở dạng số nhiều, financial woes, và hơi kịch tính, như airline woes. Ở nghĩa cũ số ít, nó là nỗi buồn lớn, gặp trong woe is me hay a tale of woe. Nó mạnh hơn worry. Đừng dùng nó như tính từ."
+ },
+ "ability": {
+  "mis": [
+   {
+    "w": "She has ability speak French.",
+    "r": "She has the ability to speak French.",
+    "why": "Ability theo sau là to cộng động từ nguyên mẫu và thường cần the."
+   },
+   {
+    "w": "She is ability to swim.",
+    "r": "She is able to swim.",
+    "why": "Ability là danh từ; tính từ là able."
+   }
+  ],
+  "u": "Ability là năng lực hoặc kỹ năng làm điều gì: the ability to explain ideas. Nó có thể bẩm sinh hoặc học được, và theo sau là to cộng động từ, không dùng -ing. Số nhiều abilities chỉ một tập các tài năng. Skill được rèn luyện, còn ability có thể là bẩm sinh. To the best of my ability nghĩa là hết sức mình."
+ }
+}

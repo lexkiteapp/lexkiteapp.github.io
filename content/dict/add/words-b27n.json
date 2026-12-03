@@ -1,0 +1,853 @@
+{
+ "recycling": {
+  "ipaUS": "/ˌriːˈsaɪklɪŋ/",
+  "col": [
+   "recycling bin",
+   "recycling rate",
+   "recycling plant",
+   "recycling scheme",
+   "sort your recycling",
+   "take out the recycling"
+  ],
+  "syn": [
+   "reuse",
+   "reprocessing",
+   "reclamation"
+  ]
+ },
+ "robot": {
+  "ipaUS": "/ˈroʊbɑːt/",
+  "col": [
+   "industrial robot",
+   "robot arm",
+   "robot vacuum",
+   "build a robot",
+   "program a robot",
+   "humanoid robot"
+  ],
+  "syn": [
+   "automaton",
+   "android",
+   "machine",
+   "bot"
+  ]
+ },
+ "alliance": {
+  "ipaUS": "/əˈlaɪəns/",
+  "col": [
+   "form an alliance",
+   "military alliance",
+   "strategic alliance",
+   "alliance with",
+   "alliance between",
+   "enter into an alliance",
+   "fragile alliance"
+  ],
+  "syn": [
+   "coalition",
+   "union",
+   "partnership",
+   "league",
+   "pact"
+  ]
+ },
+ "bouquet": {
+  "ipaUS": "/boʊˈkeɪ/",
+  "col": [
+   "bouquet of flowers",
+   "wedding bouquet",
+   "bridal bouquet",
+   "bouquet of roses",
+   "toss the bouquet",
+   "send a bouquet"
+  ],
+  "syn": [
+   "posy",
+   "nosegay",
+   "spray",
+   "bunch"
+  ]
+ },
+ "colitis": {
+  "ipaUS": "/koʊˈlaɪtɪs/",
+  "col": [
+   "ulcerative colitis",
+   "microscopic colitis",
+   "chronic colitis",
+   "suffer from colitis",
+   "diagnosed with colitis",
+   "colitis symptoms"
+  ],
+  "syn": [
+   "colonitis",
+   "colonic inflammation"
+  ]
+ },
+ "countdown": {
+  "ipaUS": "/ˈkaʊntdaʊn/",
+  "col": [
+   "final countdown",
+   "countdown clock",
+   "start the countdown",
+   "countdown to",
+   "countdown timer",
+   "the countdown begins"
+  ],
+  "syn": [
+   "run-up",
+   "lead-up",
+   "count"
+  ]
+ },
+ "dense": {
+  "ipaUS": "/dens/",
+  "col": [
+   "dense forest",
+   "dense population",
+   "dense fog",
+   "dense smoke",
+   "densely populated",
+   "dense traffic"
+  ],
+  "syn": [
+   "thick",
+   "crowded",
+   "compact",
+   "packed",
+   "impenetrable"
+  ]
+ },
+ "drain": {
+  "ipaUS": "/dreɪn/",
+  "col": [
+   "a blocked drain",
+   "clear the drain",
+   "a storm drain",
+   "down the drain",
+   "drain cover",
+   "unblock a drain"
+  ],
+  "syn": [
+   "sewer",
+   "gutter",
+   "culvert",
+   "pipe",
+   "outlet"
+  ]
+ },
+ "elite": {
+  "ipaUS": "/ɪˈliːt/",
+  "col": [
+   "the political elite",
+   "a ruling elite",
+   "the global elite",
+   "elite athletes",
+   "the business elite",
+   "an educated elite"
+  ],
+  "syn": [
+   "establishment",
+   "aristocracy",
+   "upper crust",
+   "cream"
+  ]
+ },
+ "essence": {
+  "ipaUS": "/ˈesns/",
+  "col": [
+   "in essence",
+   "the very essence",
+   "capture the essence",
+   "the essence of",
+   "of the essence",
+   "vanilla essence"
+  ],
+  "syn": [
+   "core",
+   "heart",
+   "substance",
+   "crux",
+   "nature"
+  ]
+ },
+ "flux": {
+  "ipaUS": "/flʌks/",
+  "col": [
+   "in a state of flux",
+   "constant flux",
+   "in flux",
+   "period of flux",
+   "magnetic flux",
+   "remain in flux"
+  ],
+  "syn": [
+   "change",
+   "instability",
+   "fluctuation",
+   "upheaval",
+   "uncertainty"
+  ]
+ },
+ "idol": {
+  "ipaUS": "/ˈaɪdl/",
+  "col": [
+   "idol worship",
+   "golden idol",
+   "stone idol",
+   "worship an idol",
+   "carved idol",
+   "pagan idol"
+  ],
+  "syn": [
+   "image",
+   "icon",
+   "effigy",
+   "statue",
+   "god"
+  ]
+ },
+ "illusion": {
+  "ipaUS": "/ɪˈluːʒn/",
+  "col": [
+   "optical illusion",
+   "an illusion of",
+   "under the illusion",
+   "create the illusion",
+   "no illusions about",
+   "the illusion of control"
+  ],
+  "syn": [
+   "delusion",
+   "fantasy",
+   "misconception",
+   "mirage",
+   "deception"
+  ]
+ },
+ "innocence": {
+  "ipaUS": "/ˈɪnəsəns/",
+  "col": [
+   "prove his innocence",
+   "maintain innocence",
+   "protest your innocence",
+   "loss of innocence",
+   "presumption of innocence",
+   "childlike innocence"
+  ],
+  "syn": [
+   "blamelessness",
+   "guiltlessness",
+   "purity"
+  ]
+ },
+ "matrix": {
+  "ipaUS": "/ˈmeɪtrɪks/",
+  "col": [
+   "a matrix of numbers",
+   "matrix algebra",
+   "inverse matrix",
+   "matrix multiplication",
+   "a decision matrix",
+   "identity matrix"
+  ],
+  "syn": [
+   "grid",
+   "array",
+   "table",
+   "framework"
+  ]
+ },
+ "membrane": {
+  "ipaUS": "/ˈmembreɪn/",
+  "col": [
+   "cell membrane",
+   "thin membrane",
+   "membrane protein",
+   "mucous membrane",
+   "waterproof membrane",
+   "plasma membrane"
+  ],
+  "syn": [
+   "film",
+   "layer",
+   "sheet",
+   "skin",
+   "lining"
+  ]
+ },
+ "metadata": {
+  "ipaUS": "/ˈmetəˌdeɪtə/",
+  "col": [
+   "file metadata",
+   "metadata tag",
+   "add metadata",
+   "edit the metadata",
+   "photo metadata",
+   "metadata field"
+  ],
+  "syn": [
+   "tags",
+   "descriptors"
+  ]
+ },
+ "minus": {
+  "ipaUS": "/ˈmaɪnəs/",
+  "col": [
+   "five minus three",
+   "minus sign",
+   "minus two",
+   "minus ten degrees",
+   "a minus figure",
+   "plus or minus"
+  ],
+  "syn": [
+   "minus sign",
+   "subtraction"
+  ]
+ },
+ "missive": {
+  "ipaUS": "/ˈmɪsɪv/",
+  "col": [
+   "official missive",
+   "handwritten missive",
+   "send a missive",
+   "a lengthy missive",
+   "an angry missive",
+   "receive a missive"
+  ],
+  "syn": [
+   "letter",
+   "note",
+   "message",
+   "memo",
+   "epistle"
+  ]
+ },
+ "nest": {
+  "ipaUS": "/nest/",
+  "col": [
+   "build a nest",
+   "bird's nest",
+   "a nest of",
+   "leave the nest",
+   "empty nest",
+   "make a nest"
+  ],
+  "syn": [
+   "roost",
+   "eyrie",
+   "nesting site"
+  ]
+ },
+ "pancreatitis": {
+  "ipaUS": "/ˌpæŋkriəˈtaɪtɪs/",
+  "col": [
+   "chronic pancreatitis",
+   "acute pancreatitis",
+   "develop pancreatitis",
+   "severe pancreatitis",
+   "attack of pancreatitis",
+   "pancreatitis symptoms"
+  ],
+  "syn": [
+   "pancreatic inflammation",
+   "inflamed pancreas"
+  ]
+ },
+ "prestige": {
+  "ipaUS": "/preˈstiːʒ/",
+  "col": [
+   "great prestige",
+   "gain prestige",
+   "social prestige",
+   "prestige project",
+   "enjoy prestige",
+   "national prestige"
+  ],
+  "syn": [
+   "status",
+   "standing",
+   "reputation",
+   "renown",
+   "kudos"
+  ]
+ },
+ "progression": {
+  "ipaUS": "/prəˈɡreʃn/",
+  "col": [
+   "natural progression",
+   "disease progression",
+   "career progression",
+   "logical progression",
+   "rapid progression",
+   "slow progression"
+  ],
+  "syn": [
+   "advance",
+   "development",
+   "progress",
+   "evolution",
+   "sequence"
+  ]
+ },
+ "quiz": {
+  "ipaUS": "/kwɪz/",
+  "col": [
+   "pub quiz",
+   "take a quiz",
+   "quiz show",
+   "quiz night",
+   "pop quiz",
+   "general knowledge quiz"
+  ],
+  "syn": [
+   "test",
+   "exam",
+   "questionnaire"
+  ]
+ },
+ "radius": {
+  "ipaUS": "/ˈreɪdiəs/",
+  "col": [
+   "within a radius",
+   "radius of a circle",
+   "a five-mile radius",
+   "blast radius",
+   "search radius",
+   "turning radius"
+  ],
+  "syn": [
+   "range",
+   "reach",
+   "distance",
+   "span"
+  ]
+ },
+ "terrain": {
+  "ipaUS": "/təˈreɪn/",
+  "col": [
+   "rough terrain",
+   "mountainous terrain",
+   "difficult terrain",
+   "rugged terrain",
+   "uneven terrain",
+   "all-terrain vehicle"
+  ],
+  "syn": [
+   "landscape",
+   "ground",
+   "topography",
+   "land",
+   "country"
+  ]
+ },
+ "transliteration": {
+  "ipaUS": "/ˌtrænzlɪtəˈreɪʃn/",
+  "col": [
+   "direct transliteration",
+   "transliteration system",
+   "Latin transliteration",
+   "standard transliteration",
+   "phonetic transliteration",
+   "transliteration of names"
+  ],
+  "syn": [
+   "romanization",
+   "transcription",
+   "rendering"
+  ]
+ },
+ "trauma": {
+  "ipaUS": "/ˈtraʊmə/",
+  "col": [
+   "emotional trauma",
+   "head trauma",
+   "childhood trauma",
+   "psychological trauma",
+   "suffer trauma",
+   "trauma centre"
+  ],
+  "syn": [
+   "shock",
+   "injury",
+   "wound",
+   "distress",
+   "damage"
+  ]
+ },
+ "trivial": {
+  "ipaUS": "/ˈtrɪviəl/",
+  "col": [
+   "trivial matter",
+   "trivial detail",
+   "trivial issue",
+   "seem trivial",
+   "far from trivial",
+   "trivial amount"
+  ],
+  "syn": [
+   "minor",
+   "petty",
+   "insignificant",
+   "unimportant",
+   "trifling"
+  ]
+ },
+ "vague": {
+  "ipaUS": "/veɪɡ/",
+  "col": [
+   "vague idea",
+   "vague memory",
+   "vague answer",
+   "vague feeling",
+   "vague promise",
+   "remain vague"
+  ],
+  "syn": [
+   "unclear",
+   "imprecise",
+   "hazy",
+   "fuzzy",
+   "obscure"
+  ]
+ },
+ "admiral": {
+  "ipaUS": "/ˈædmərəl/",
+  "col": [
+   "full admiral",
+   "rear admiral",
+   "vice admiral",
+   "fleet admiral",
+   "promoted to admiral",
+   "the admiral's flagship"
+  ],
+  "syn": [
+   "naval commander",
+   "flag officer",
+   "fleet commander"
+  ]
+ },
+ "adverb": {
+  "ipaUS": "/ˈædvərb/",
+  "col": [
+   "an adverb of",
+   "adverb of frequency",
+   "adverb phrase",
+   "adverb of manner",
+   "use an adverb",
+   "sentence adverb"
+  ],
+  "syn": [
+   "modifier",
+   "adverbial"
+  ]
+ },
+ "allusion": {
+  "ipaUS": "/əˈluːʒn/",
+  "col": [
+   "an allusion to",
+   "literary allusion",
+   "make an allusion",
+   "biblical allusion",
+   "veiled allusion",
+   "a clear allusion"
+  ],
+  "syn": [
+   "reference",
+   "hint",
+   "mention",
+   "suggestion",
+   "insinuation"
+  ]
+ },
+ "anterior": {
+  "ipaUS": "/ænˈtɪriər/",
+  "col": [
+   "anterior root",
+   "anterior horn",
+   "anterior facial vein",
+   "anterior cruciate ligament",
+   "anterior surface",
+   "anterior chamber"
+  ],
+  "syn": [
+   "front",
+   "forward",
+   "frontal",
+   "ventral"
+  ]
+ },
+ "aspiration": {
+  "ipaUS": "/ˌæspəˈreɪʃn/",
+  "col": [
+   "career aspirations",
+   "high aspirations",
+   "lofty aspirations",
+   "aspirations for the future",
+   "fulfil your aspirations",
+   "political aspirations"
+  ],
+  "syn": [
+   "ambition",
+   "dream",
+   "goal",
+   "hope",
+   "aim"
+  ]
+ },
+ "audible": {
+  "ipaUS": "/ˈɑːdəbl/",
+  "col": [
+   "audible sound",
+   "barely audible",
+   "clearly audible",
+   "audible gasp",
+   "audible sigh",
+   "audible to the audience"
+  ],
+  "syn": [
+   "hearable",
+   "perceptible",
+   "discernible",
+   "distinct",
+   "detectable"
+  ]
+ },
+ "conscience": {
+  "ipaUS": "/ˈkɑːnʃəns/",
+  "col": [
+   "guilty conscience",
+   "clear conscience",
+   "good conscience",
+   "in all conscience",
+   "pricked her conscience",
+   "matter of conscience"
+  ],
+  "syn": [
+   "morals",
+   "scruples",
+   "principles",
+   "moral sense"
+  ]
+ },
+ "expulsion": {
+  "ipaUS": "/ɪkˈspʌlʃn/",
+  "col": [
+   "expulsion from school",
+   "the expulsion of",
+   "mass expulsion",
+   "face expulsion",
+   "threat of expulsion",
+   "expulsion order"
+  ],
+  "syn": [
+   "ejection",
+   "exclusion",
+   "removal",
+   "banishment",
+   "eviction"
+  ]
+ },
+ "humble": {
+  "ipaUS": "/ˈhʌmbl/",
+  "col": [
+   "humble person",
+   "humble background",
+   "humble beginnings",
+   "humble opinion",
+   "remain humble",
+   "humble home"
+  ],
+  "syn": [
+   "modest",
+   "meek",
+   "unassuming",
+   "unpretentious"
+  ]
+ },
+ "illustrator": {
+  "ipaUS": "/ˈɪləstreɪtər/",
+  "col": [
+   "freelance illustrator",
+   "children's book illustrator",
+   "medical illustrator",
+   "fashion illustrator",
+   "a talented illustrator",
+   "author and illustrator"
+  ],
+  "syn": [
+   "artist",
+   "draftsman",
+   "cartoonist",
+   "graphic artist"
+  ]
+ },
+ "incurable": {
+  "ipaUS": "/ɪnˈkjʊrəbl/",
+  "col": [
+   "incurable disease",
+   "incurable illness",
+   "incurable romantic",
+   "incurable optimist",
+   "incurable cancer",
+   "currently incurable"
+  ],
+  "syn": [
+   "terminal",
+   "untreatable",
+   "irremediable",
+   "hopeless"
+  ]
+ },
+ "inexplicable": {
+  "ipaUS": "/ˌɪnɪkˈsplɪkəbl/",
+  "col": [
+   "an inexplicable feeling",
+   "inexplicable behavior",
+   "for some inexplicable reason",
+   "strangely inexplicable",
+   "inexplicable delay",
+   "remain inexplicable"
+  ],
+  "syn": [
+   "incomprehensible",
+   "unaccountable",
+   "mysterious",
+   "baffling",
+   "puzzling"
+  ]
+ },
+ "invisible": {
+  "ipaUS": "/ɪnˈvɪzəbl/",
+  "col": [
+   "invisible man",
+   "invisible ink",
+   "invisible to the naked eye",
+   "become invisible",
+   "invisible barrier",
+   "feel invisible"
+  ],
+  "syn": [
+   "unseen",
+   "hidden",
+   "imperceptible",
+   "concealed"
+  ]
+ },
+ "otter": {
+  "ipaUS": "/ˈɑːtər/",
+  "col": [
+   "river otter",
+   "sea otter",
+   "Eurasian otter",
+   "otter cub",
+   "otter population",
+   "giant otter"
+  ],
+  "syn": [
+   "mustelid",
+   "Lutra"
+  ]
+ },
+ "pastor": {
+  "ipaUS": "/ˈpæstər/",
+  "col": [
+   "church pastor",
+   "senior pastor",
+   "youth pastor",
+   "lead pastor",
+   "the local pastor",
+   "become a pastor"
+  ],
+  "syn": [
+   "minister",
+   "preacher",
+   "clergyman",
+   "parson",
+   "vicar"
+  ]
+ },
+ "perfection": {
+  "ipaUS": "/pərˈfekʃn/",
+  "col": [
+   "to perfection",
+   "expect perfection",
+   "strive for perfection",
+   "pursuit of perfection",
+   "near perfection",
+   "cooked to perfection"
+  ],
+  "syn": [
+   "flawlessness",
+   "excellence",
+   "faultlessness",
+   "ideal"
+  ]
+ },
+ "phytoplankton": {
+  "ipaUS": "/ˌfaɪtoʊˈplæŋktən/",
+  "col": [
+   "phytoplankton bloom",
+   "marine phytoplankton",
+   "phytoplankton growth",
+   "freshwater phytoplankton",
+   "phytoplankton species",
+   "phytoplankton biomass"
+  ],
+  "syn": [
+   "microalgae",
+   "algae",
+   "plankton"
+  ]
+ },
+ "pleura": {
+  "ipaUS": "/ˈplʊrə/",
+  "col": [
+   "parietal pleura",
+   "visceral pleura",
+   "inflamed pleura",
+   "the pleura of the lung",
+   "thickened pleura",
+   "pleural cavity"
+  ],
+  "syn": [
+   "pleural membrane",
+   "pleural lining"
+  ]
+ },
+ "procrastination": {
+  "ipaUS": "/prəˌkræstəˈneɪʃn/",
+  "col": [
+   "avoid procrastination",
+   "chronic procrastination",
+   "overcome procrastination",
+   "beat procrastination",
+   "a habit of procrastination",
+   "procrastination and delay"
+  ],
+  "syn": [
+   "delay",
+   "stalling",
+   "dawdling",
+   "dithering",
+   "postponement"
+  ]
+ },
+ "propaganda": {
+  "ipaUS": "/ˌprɑːpəˈɡændə/",
+  "col": [
+   "political propaganda",
+   "spread propaganda",
+   "war propaganda",
+   "propaganda campaign",
+   "propaganda machine",
+   "state propaganda"
+  ],
+  "syn": [
+   "spin",
+   "disinformation",
+   "indoctrination",
+   "misinformation"
+  ]
+ }
+}

@@ -1,0 +1,1861 @@
+{
+ "v": 1,
+ "tl": "es",
+ "variant": "es-419",
+ "status": "reviewed",
+ "source": {
+  "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 es_50k",
+  "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/es/es_50k.txt",
+  "license": "CC BY-SA 4.0 (dữ liệu) – chỉ dùng thứ hạng để chọn từ; ghi công trong spec"
+ },
+ "words": [
+  {
+   "word": "inmunidad",
+   "pos": "n",
+   "gender": "f",
+   "plural": "inmunidades",
+   "ipa": "inmuniˈðad",
+   "gl": {
+    "en": "immunity",
+    "es": "inmunidad",
+    "pt": "imunidade",
+    "fr": "immunité",
+    "de": "Immunität",
+    "vi": "miễn dịch",
+    "id": "kekebalan",
+    "th": "ภูมิคุ้มกัน",
+    "zh": "免疫",
+    "ja": "免疫",
+    "ko": "면역",
+    "hi": "प्रतिरक्षा",
+    "ar": "مناعة",
+    "ru": "иммунитет",
+    "tr": "bağışıklık"
+   },
+   "ex": {
+    "es": "La vacuna da inmunidad contra la gripe.",
+    "en": "The vaccine gives immunity against the flu."
+   },
+   "rank": 3810,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "ipaAi": "i.mu.niˈðað",
+    "spot": true
+   }
+  },
+  {
+   "word": "auxilio",
+   "pos": "n",
+   "gender": "m",
+   "plural": "auxilios",
+   "ipa": "awkˈsiljo",
+   "gl": {
+    "en": "help",
+    "es": "auxilio",
+    "pt": "auxílio",
+    "fr": "aide",
+    "de": "Hilfe",
+    "vi": "sự giúp đỡ",
+    "id": "bantuan",
+    "th": "ความช่วยเหลือ",
+    "zh": "帮助",
+    "ja": "援助",
+    "ko": "도움",
+    "hi": "सहायता",
+    "ar": "مساعدة",
+    "ru": "помощь",
+    "tr": "yardım"
+   },
+   "ex": {
+    "es": "Pedí auxilio a la policía.",
+    "en": "I asked for help from the police."
+   },
+   "rank": 4221,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "ipaAi": "awˈksi.ljo"
+   }
+  },
+  {
+   "word": "juzgado",
+   "pos": "n",
+   "gender": "m",
+   "plural": "juzgados",
+   "ipa": "xusˈɣaðo",
+   "gl": {
+    "en": "court",
+    "es": "juzgado",
+    "pt": "tribunal",
+    "fr": "tribunal",
+    "de": "Gericht",
+    "vi": "tòa án",
+    "id": "pengadilan",
+    "th": "ศาล",
+    "zh": "法院",
+    "ja": "裁判所",
+    "ko": "법원",
+    "hi": "अदालत",
+    "ar": "محكمة",
+    "ru": "суд",
+    "tr": "mahkeme"
+   },
+   "ex": {
+    "es": "El caso se presentó en el juzgado.",
+    "en": "The case was filed in the court."
+   },
+   "rank": 4547,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "ipaAi": "xuˈsa.ðo"
+   }
+  },
+  {
+   "word": "vela",
+   "pos": "n",
+   "gender": "f",
+   "plural": "velas",
+   "ipa": "ˈbela",
+   "gl": {
+    "en": "candle",
+    "es": "vela",
+    "pt": "vela",
+    "fr": "bougie",
+    "de": "Kerze",
+    "vi": "nến",
+    "id": "lilin",
+    "th": "เทียน",
+    "zh": "蜡烛",
+    "ja": "ろうそく",
+    "ko": "양초",
+    "hi": "मोमबत्ती",
+    "ar": "شمعة",
+    "ru": "свеча",
+    "tr": "mum"
+   },
+   "ex": {
+    "es": "Encendí una vela para la cena.",
+    "en": "I lit a candle for dinner."
+   },
+   "rank": 4728,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "spot": true
+   }
+  },
+  {
+   "word": "conducta",
+   "pos": "n",
+   "gender": "f",
+   "plural": "conductas",
+   "ipa": "konˈdukta",
+   "gl": {
+    "en": "behavior",
+    "es": "conducta",
+    "pt": "conduta",
+    "fr": "comportement",
+    "de": "Verhalten",
+    "vi": "hành vi",
+    "id": "perilaku",
+    "th": "พฤติกรรม",
+    "zh": "行为",
+    "ja": "行動",
+    "ko": "행동",
+    "hi": "व्यवहार",
+    "ar": "سلوك",
+    "ru": "поведение",
+    "tr": "davranış"
+   },
+   "ex": {
+    "es": "Su conducta fue ejemplar.",
+    "en": "His behavior was exemplary."
+   },
+   "rank": 4429,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "préstamo",
+   "pos": "n",
+   "gender": "m",
+   "plural": "préstamos",
+   "ipa": "ˈpɾestamo",
+   "gl": {
+    "en": "loan",
+    "es": "préstamo",
+    "pt": "empréstimo",
+    "fr": "prêt",
+    "de": "Darlehen",
+    "vi": "cho vay",
+    "id": "pinjaman",
+    "th": "เงินกู้",
+    "zh": "贷款",
+    "ja": "貸し付け",
+    "ko": "대출",
+    "hi": "ऋण",
+    "ar": "قرض",
+    "ru": "кредит",
+    "tr": "kredi"
+   },
+   "ex": {
+    "es": "Solicité un préstamo para comprar un auto.",
+    "en": "I applied for a loan to buy a car."
+   },
+   "rank": 4771,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "propietario",
+   "pos": "n",
+   "gender": "m",
+   "plural": "propietarios",
+   "ipa": "pɾopjeˈtaɾjo",
+   "gl": {
+    "es": "propietario",
+    "en": "owner",
+    "vi": "chủ sở hữu",
+    "pt": "proprietário",
+    "fr": "propriétaire",
+    "de": "Eigentümer",
+    "id": "pemilik",
+    "th": "เจ้าของ",
+    "zh": "所有者",
+    "ja": "所有者",
+    "ko": "소유자",
+    "hi": "मालिक",
+    "ar": "مالك",
+    "ru": "владелец",
+    "tr": "sahibi"
+   },
+   "ex": {
+    "es": "El propietario de la casa me recibió.",
+    "en": "The owner of the house welcomed me."
+   },
+   "rank": 4779,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "ipaAi": "pɾopeɾˈtjaɾjo"
+   }
+  },
+  {
+   "word": "representante",
+   "pos": "n",
+   "gender": "m",
+   "plural": "representantes",
+   "ipa": "repɾesenˈtante",
+   "gl": {
+    "es": "representante",
+    "en": "representative",
+    "vi": "đại diện",
+    "pt": "representante",
+    "fr": "représentant",
+    "de": "Vertreter",
+    "id": "perwakilan",
+    "th": "ตัวแทน",
+    "zh": "代表",
+    "ja": "代表者",
+    "ko": "대표자",
+    "hi": "प्रतिनिधि",
+    "ar": "ممثل",
+    "ru": "представитель",
+    "tr": "temsilci"
+   },
+   "ex": {
+    "es": "El representante habló con los clientes.",
+    "en": "The representative spoke with the customers."
+   },
+   "rank": 4795,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "actualmente",
+   "pos": "adv",
+   "ipa": "aktwalˈmente",
+   "gl": {
+    "es": "actualmente",
+    "en": "currently",
+    "vi": "hiện tại",
+    "pt": "atualmente",
+    "fr": "actuellement",
+    "de": "derzeit",
+    "id": "saat ini",
+    "th": "ในปัจจุบัน",
+    "zh": "目前",
+    "ja": "現在",
+    "ko": "현재",
+    "hi": "वर्तमान में",
+    "ar": "حاليًا",
+    "ru": "в настоящее время",
+    "tr": "şu anda"
+   },
+   "ex": {
+    "es": "Actualmente estudio español.",
+    "en": "I currently study Spanish."
+   },
+   "rank": 4811,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "ipaAi": "aktʃwalˈmente"
+   }
+  },
+  {
+   "word": "infeliz",
+   "pos": "adj",
+   "ipa": "infeˈlis",
+   "gl": {
+    "es": "infeliz",
+    "en": "unhappy",
+    "vi": "không hạnh phúc",
+    "pt": "infeliz",
+    "fr": "malheureux",
+    "de": "unglücklich",
+    "id": "tidak bahagia",
+    "th": "ไม่มีความสุข",
+    "zh": "不快",
+    "ja": "不幸な",
+    "ko": "불행한",
+    "hi": "दुःखी",
+    "ar": "غير سعيد",
+    "ru": "несчастный",
+    "tr": "mutsuz"
+   },
+   "ex": {
+    "es": "Estoy infeliz con el resultado.",
+    "en": "I am unhappy with the result."
+   },
+   "rank": 4803,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b",
+    "spot": true
+   }
+  },
+  {
+   "word": "escuadrón",
+   "pos": "n",
+   "gender": "m",
+   "plural": "escuadrones",
+   "ipa": "eskwaˈðɾon",
+   "gl": {
+    "es": "escuadrón",
+    "en": "squadron",
+    "vi": "đội bay",
+    "pt": "esquadrão",
+    "fr": "escadron",
+    "de": "Geschwader",
+    "id": "eskadron",
+    "th": "กองบิน",
+    "zh": "中队",
+    "ja": "飛行隊",
+    "ko": "편대",
+    "hi": "विमान दल",
+    "ar": "سرية جوية",
+    "ru": "эскадрилья",
+    "tr": "filo"
+   },
+   "ex": {
+    "es": "El escuadrón aterrizó en la base.",
+    "en": "The squadron landed at the base."
+   },
+   "rank": 4819,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b",
+    "ipaAi": "es.kwaˈɾon"
+   }
+  },
+  {
+   "word": "combinación",
+   "pos": "n",
+   "gender": "f",
+   "plural": "combinaciones",
+   "ipa": "kombinaˈsjon",
+   "gl": {
+    "es": "combinación",
+    "en": "combination",
+    "fr": "combinaison",
+    "de": "Kombination",
+    "pt": "combinação",
+    "vi": "sự kết hợp",
+    "id": "kombinasi",
+    "th": "การผสมผสาน",
+    "zh": "组合",
+    "ja": "組み合わせ",
+    "ko": "조합",
+    "hi": "संयोजन",
+    "ar": "تركيبة",
+    "ru": "комбинация",
+    "tr": "kombinasyon"
+   },
+   "ex": {
+    "es": "La combinación de colores es muy atractiva.",
+    "en": "The color combination is very attractive."
+   },
+   "rank": 4929,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "posesión",
+   "pos": "n",
+   "gender": "f",
+   "plural": "posesiones",
+   "ipa": "poseˈsjon",
+   "gl": {
+    "es": "posesión",
+    "en": "possession",
+    "fr": "possession",
+    "de": "Besitz",
+    "pt": "posse",
+    "vi": "sở hữu",
+    "id": "kepemilikan",
+    "th": "การครอบครอง",
+    "zh": "所有权",
+    "ja": "所有",
+    "ko": "소유",
+    "hi": "स्वामित्व",
+    "ar": "ملكية",
+    "ru": "владение",
+    "tr": "sahiplik"
+   },
+   "ex": {
+    "es": "La posesión de la casa le dio tranquilidad.",
+    "en": "Owning the house gave him peace."
+   },
+   "rank": 4937,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "radiación",
+   "pos": "n",
+   "gender": "f",
+   "plural": "radiaciones",
+   "ipa": "raðjaˈsjon",
+   "gl": {
+    "es": "radiación",
+    "en": "radiation",
+    "fr": "radiation",
+    "de": "Strahlung",
+    "pt": "radiação",
+    "vi": "bức xạ",
+    "id": "radiasi",
+    "th": "รังสี",
+    "zh": "辐射",
+    "ja": "放射線",
+    "ko": "방사선",
+    "hi": "विकिरण",
+    "ar": "إشعاع",
+    "ru": "излучение",
+    "tr": "radyasyon"
+   },
+   "ex": {
+    "es": "La radiación solar es vital para la vida.",
+    "en": "Solar radiation is vital for life."
+   },
+   "rank": 4987,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "pasear",
+   "pos": "v",
+   "ipa": "paseˈaɾ",
+   "gl": {
+    "vi": "đi dạo",
+    "en": "to walk",
+    "es": "pasear",
+    "pt": "passear",
+    "fr": "se promener",
+    "de": "spazieren gehen",
+    "id": "berjalan-jalan",
+    "th": "เดินเล่น",
+    "zh": "散步",
+    "ja": "散歩する",
+    "ko": "산책하다",
+    "hi": "चलना",
+    "ar": "يتجول",
+    "ru": "гулять",
+    "tr": "yürümek"
+   },
+   "ex": {
+    "es": "Vamos a pasear por el parque.",
+    "en": "We are going to walk in the park."
+   },
+   "rank": 5019,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "gemini-3.7-flash"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "mancha",
+   "pos": "n",
+   "gender": "f",
+   "plural": "manchas",
+   "ipa": "ˈmantʃa",
+   "gl": {
+    "vi": "vết bẩn",
+    "en": "stain",
+    "es": "mancha",
+    "pt": "mancha",
+    "fr": "tache",
+    "de": "Fleck",
+    "id": "noda",
+    "th": "คราบ",
+    "zh": "污渍",
+    "ja": "シミ",
+    "ko": "얼룩",
+    "hi": "दाग",
+    "ar": "بقعة",
+    "ru": "пятно",
+    "tr": "lek"
+   },
+   "ex": {
+    "es": "Hay una mancha en la camisa.",
+    "en": "There is a stain on the shirt."
+   },
+   "rank": 5043,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "gemini-3.7-flash"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "pegado",
+   "pos": "adj",
+   "ipa": "peˈɣaðo",
+   "gl": {
+    "vi": "dính",
+    "en": "stuck",
+    "es": "pegado",
+    "pt": "grudado",
+    "fr": "collé",
+    "de": "festgeklebt",
+    "id": "menempel",
+    "th": "ติด",
+    "zh": "粘住",
+    "ja": "くっついた",
+    "ko": "붙어 있다",
+    "hi": "चिपका हुआ",
+    "ar": "ملتصق",
+    "ru": "прилипший",
+    "tr": "yapışık"
+   },
+   "ex": {
+    "es": "El papel está pegado al libro.",
+    "en": "The paper is stuck to the book."
+   },
+   "rank": 5051,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "gemini-3.7-flash"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "selva",
+   "pos": "n",
+   "gender": "f",
+   "plural": "selvas",
+   "ipa": "ˈselβa",
+   "gl": {
+    "vi": "rừng rậm",
+    "en": "jungle",
+    "es": "selva",
+    "pt": "selva",
+    "fr": "jungle",
+    "de": "Dschungel",
+    "id": "hutan hujan",
+    "th": "ป่าไม้",
+    "zh": "丛林",
+    "ja": "ジャングル",
+    "ko": "정글",
+    "hi": "जंगल",
+    "ar": "غابة",
+    "ru": "джунгли",
+    "tr": "orman"
+   },
+   "ex": {
+    "es": "La selva amazónica es muy densa.",
+    "en": "The Amazon jungle is very dense."
+   },
+   "rank": 5059,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "gemini-3.7-flash"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "presentimiento",
+   "pos": "n",
+   "gender": "m",
+   "plural": "presentimientos",
+   "ipa": "pɾesentiˈmjento",
+   "gl": {
+    "vi": "điềm cảm",
+    "en": "premonition",
+    "es": "presentimiento",
+    "pt": "pressentimento",
+    "fr": "présentiment",
+    "de": "Vorahnung",
+    "id": "firasa",
+    "th": "สัญญาณล่วงหน้า",
+    "zh": "预感",
+    "ja": "予感",
+    "ko": "예감",
+    "hi": "पूर्वाभास",
+    "ar": "شعور مسبق",
+    "ru": "предчувствие",
+    "tr": "sezgi"
+   },
+   "ex": {
+    "es": "Tuve un presentimiento de que algo malo pasaría.",
+    "en": "I had a premonition that something bad would happen."
+   },
+   "rank": 5067,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "gemini-3.7-flash"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "digno",
+   "pos": "adj",
+   "ipa": "ˈdiɣno",
+   "gl": {
+    "vi": "đáng",
+    "en": "worthy",
+    "es": "digno",
+    "pt": "digno",
+    "fr": "digne",
+    "de": "würdig",
+    "id": "layak",
+    "th": "สมควร",
+    "zh": "值得",
+    "ja": "価値がある",
+    "ko": "가치 있는",
+    "hi": "योग्य",
+    "ar": "جدير",
+    "ru": "достойный",
+    "tr": "değerli"
+   },
+   "ex": {
+    "es": "Él es un hombre digno de respeto.",
+    "en": "He is a man worthy of respect."
+   },
+   "rank": 5075,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b",
+    "ipaAi": "ˈdiɣ.no",
+    "ipaEs": "ˈdiɡno"
+   }
+  },
+  {
+   "word": "candidato",
+   "pos": "n",
+   "gender": "m",
+   "plural": "candidatos",
+   "ipa": "kandiˈðato",
+   "gl": {
+    "es": "candidato",
+    "en": "candidate",
+    "pt": "candidato",
+    "fr": "candidat",
+    "de": "Kandidat",
+    "vi": "ứng cử",
+    "id": "kandidat",
+    "th": "ผู้สมัคร",
+    "zh": "候选人",
+    "ja": "候補者",
+    "ko": "후보자",
+    "hi": "उम्मीदवार",
+    "ar": "مرشح",
+    "ru": "кандидат",
+    "tr": "aday"
+   },
+   "ex": {
+    "es": "El candidato ganó las elecciones.",
+    "en": "The candidate won the election."
+   },
+   "rank": 5115,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "rabia",
+   "pos": "n",
+   "gender": "f",
+   "plural": "rabias",
+   "ipa": "ˈraβja",
+   "gl": {
+    "es": "rabia",
+    "en": "anger",
+    "pt": "raiva",
+    "fr": "colère",
+    "de": "Wut",
+    "vi": "giận dữ",
+    "id": "kemarahan",
+    "th": "ความโกรธ",
+    "zh": "愤怒",
+    "ja": "怒り",
+    "ko": "분노",
+    "hi": "क्रोध",
+    "ar": "غضب",
+    "ru": "ярость",
+    "tr": "öfke"
+   },
+   "ex": {
+    "es": "Sentí rabia al ver la injusticia.",
+    "en": "I felt anger when I saw the injustice."
+   },
+   "rank": 5123,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "colonia",
+   "pos": "n",
+   "gender": "f",
+   "plural": "colonias",
+   "ipa": "koˈlonja",
+   "gl": {
+    "es": "colonia",
+    "en": "colony",
+    "pt": "colônia",
+    "fr": "colonie",
+    "de": "Kolonie",
+    "vi": "thuộc địa",
+    "id": "koloni",
+    "th": "อาณานิคม",
+    "zh": "殖民地",
+    "ja": "植民地",
+    "ko": "식민지",
+    "hi": "उपनिवेश",
+    "ar": "مستعمرة",
+    "ru": "колония",
+    "tr": "koloni"
+   },
+   "ex": {
+    "es": "Visitaron una colonia histórica en la ciudad.",
+    "en": "They visited a historic colony in the city."
+   },
+   "rank": 5139,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "creído",
+   "pos": "adj",
+   "ipa": "kɾeˈiðo",
+   "gl": {
+    "es": "creído",
+    "en": "conceited",
+    "pt": "presunçoso",
+    "fr": "prétentieux",
+    "de": "eingebildet",
+    "vi": "kiêu ngạo",
+    "id": "sombong",
+    "th": "หยิ่ง",
+    "zh": "自负的",
+    "ja": "うぬぼれた",
+    "ko": "거만한",
+    "hi": "अहंकारी",
+    "ar": "متكبر",
+    "ru": "самодовольный",
+    "tr": "kibirli"
+   },
+   "ex": {
+    "es": "Es muy creído y nunca admite sus errores.",
+    "en": "He is very conceited and never admits his mistakes."
+   },
+   "rank": 5147,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "ipaAi": "kreˈiðo"
+   }
+  },
+  {
+   "word": "grasa",
+   "pos": "n",
+   "gender": "f",
+   "plural": "grasas",
+   "ipa": "ˈɡɾasa",
+   "gl": {
+    "es": "grasa",
+    "en": "fat",
+    "pt": "gordura",
+    "fr": "graisse",
+    "de": "Fett",
+    "vi": "mỡ",
+    "id": "lemak",
+    "th": "ไขมัน",
+    "zh": "脂肪",
+    "ja": "脂肪",
+    "ko": "지방",
+    "hi": "वसा",
+    "ar": "دهن",
+    "ru": "жир",
+    "tr": "yağ"
+   },
+   "ex": {
+    "es": "La grasa de la carne se derrite al cocinarla.",
+    "en": "The fat from the meat melts when cooking it."
+   },
+   "rank": 5180,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "quema",
+   "pos": "n",
+   "gender": "f",
+   "plural": "quemas",
+   "ipa": "ˈkema",
+   "gl": {
+    "vi": "đốt",
+    "en": "burning",
+    "es": "quema",
+    "pt": "queima",
+    "fr": "brûlage",
+    "de": "Verbrennung",
+    "id": "pembakaran",
+    "th": "การเผา",
+    "zh": "燃烧",
+    "ja": "燃焼",
+    "ko": "연소",
+    "hi": "जलना",
+    "ar": "حرق",
+    "ru": "сжигание",
+    "tr": "yanma"
+   },
+   "ex": {
+    "es": "La quema de basura es un problema.",
+    "en": "The burning of garbage is a problem."
+   },
+   "rank": 5220,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "decepcionado",
+   "pos": "adj",
+   "ipa": "desepsjoˈnaðo",
+   "gl": {
+    "vi": "thất vọng",
+    "en": "disappointed",
+    "es": "decepcionado",
+    "pt": "decepcionado",
+    "fr": "déçu",
+    "de": "enttäuscht",
+    "id": "kecewa",
+    "th": "ผิดหวัง",
+    "zh": "失望的",
+    "ja": "がっかりした",
+    "ko": "실망한",
+    "hi": "निराश",
+    "ar": "محبط",
+    "ru": "разочарованный",
+    "tr": "hayal kırıklığına uğramış"
+   },
+   "ex": {
+    "es": "Estoy decepcionado con el resultado.",
+    "en": "I am disappointed with the result."
+   },
+   "rank": 5253,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "pensión",
+   "pos": "n",
+   "gender": "f",
+   "plural": "pensiones",
+   "ipa": "penˈsjon",
+   "gl": {
+    "vi": "lương hưu",
+    "en": "pension",
+    "es": "pensión",
+    "pt": "pensão",
+    "fr": "pension",
+    "de": "Rente",
+    "id": "pensiun",
+    "th": "บำนาญ",
+    "zh": "养老金",
+    "ja": "年金",
+    "ko": "연금",
+    "hi": "पेंशन",
+    "ar": "معاش",
+    "ru": "пенсия",
+    "tr": "emeklilik maaşı"
+   },
+   "ex": {
+    "es": "Mi abuelo recibe una pensión del gobierno.",
+    "en": "My grandfather receives a government pension."
+   },
+   "rank": 5286,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "cuerdo",
+   "pos": "adj",
+   "ipa": "ˈkweɾðo",
+   "gl": {
+    "vi": "có lý trí",
+    "en": "sane",
+    "es": "cuerdo",
+    "pt": "são",
+    "fr": "sain",
+    "de": "vernünftig",
+    "id": "waras",
+    "th": "มีสติ",
+    "zh": "理智的",
+    "ja": "正気の",
+    "ko": "정신이 온전한",
+    "hi": "समझदार",
+    "ar": "عاقل",
+    "ru": "разумный",
+    "tr": "akıllı"
+   },
+   "ex": {
+    "es": "Es un hombre muy cuerdo.",
+    "en": "He is a very sensible man."
+   },
+   "rank": 5303,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "estatua",
+   "pos": "n",
+   "gender": "f",
+   "plural": "estatuas",
+   "ipa": "esˈtatwa",
+   "gl": {
+    "vi": "tượng",
+    "en": "statue",
+    "es": "estatua",
+    "pt": "estátua",
+    "fr": "statue",
+    "de": "Statue",
+    "id": "patung",
+    "th": "รูปปั้น",
+    "zh": "雕像",
+    "ja": "像",
+    "ko": "동상",
+    "hi": "प्रतिमा",
+    "ar": "تمثال",
+    "ru": "статуя",
+    "tr": "heykel"
+   },
+   "ex": {
+    "es": "La estatua está en el parque.",
+    "en": "The statue is in the park."
+   },
+   "rank": 5329,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "licor",
+   "pos": "n",
+   "gender": "m",
+   "plural": "licores",
+   "ipa": "liˈkoɾ",
+   "gl": {
+    "vi": "rượu mạnh",
+    "en": "liquor",
+    "es": "licor",
+    "pt": "licor",
+    "fr": "alcool fort",
+    "de": "Likör",
+    "id": "minuman keras",
+    "th": "สุรา",
+    "zh": "烈酒",
+    "ja": "リキュール",
+    "ko": "주류",
+    "hi": "शराब",
+    "ar": "مشروب كحولي",
+    "ru": "ликёр",
+    "tr": "alkol"
+   },
+   "ex": {
+    "es": "El licor se sirve en copas pequeñas.",
+    "en": "The liquor is served in small glasses."
+   },
+   "rank": 5634,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "@cf/openai/gpt-oss-120b",
+    "ipaAi": "liˈkor"
+   }
+  },
+  {
+   "word": "galaxia",
+   "pos": "n",
+   "gender": "f",
+   "plural": "galaxias",
+   "ipa": "ɡaˈlaksja",
+   "gl": {
+    "vi": "thiên hà",
+    "en": "galaxy",
+    "es": "galaxia",
+    "pt": "galáxia",
+    "fr": "galaxie",
+    "de": "Galaxie",
+    "id": "galaksi",
+    "th": "กาแล็กซี่",
+    "zh": "星系",
+    "ja": "銀河",
+    "ko": "은하",
+    "hi": "आकाशगंगा",
+    "ar": "مجرة",
+    "ru": "галактика",
+    "tr": "galaksi"
+   },
+   "ex": {
+    "es": "La Vía Láctea es una galaxia.",
+    "en": "The Milky Way is a galaxy."
+   },
+   "rank": 5651,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "@cf/openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "tejido",
+   "pos": "n",
+   "gender": "m",
+   "plural": "tejidos",
+   "ipa": "teˈxiðo",
+   "gl": {
+    "vi": "vải",
+    "en": "fabric",
+    "es": "tejido",
+    "pt": "tecido",
+    "fr": "tissu",
+    "de": "Stoff",
+    "id": "kain",
+    "th": "ผ้า",
+    "zh": "织物",
+    "ja": "織物",
+    "ko": "직물",
+    "hi": "कपड़ा",
+    "ar": "قماش",
+    "ru": "ткань",
+    "tr": "dokuma"
+   },
+   "ex": {
+    "es": "El tejido de la camisa es de algodón.",
+    "en": "The shirt's fabric is cotton."
+   },
+   "rank": 5659,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "@cf/openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "moderno",
+   "pos": "adj",
+   "ipa": "moˈðeɾno",
+   "gl": {
+    "vi": "hiện đại",
+    "en": "modern",
+    "es": "moderno",
+    "pt": "moderno",
+    "fr": "moderne",
+    "de": "modern",
+    "id": "modern",
+    "th": "สมัยใหม่",
+    "zh": "现代",
+    "ja": "現代的",
+    "ko": "현대적인",
+    "hi": "आधुनिक",
+    "ar": "حديث",
+    "ru": "современный",
+    "tr": "modern"
+   },
+   "ex": {
+    "es": "Este edificio es muy moderno.",
+    "en": "This building is very modern."
+   },
+   "rank": 5675,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "@cf/openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "bondad",
+   "pos": "n",
+   "gender": "f",
+   "plural": "bondades",
+   "ipa": "bonˈdad",
+   "gl": {
+    "vi": "lòng tốt",
+    "en": "goodness",
+    "es": "bondad",
+    "pt": "bondade",
+    "fr": "bonté",
+    "de": "Güte",
+    "id": "kebaikan",
+    "th": "ความดี",
+    "zh": "善良",
+    "ja": "善良",
+    "ko": "선함",
+    "hi": "भलाई",
+    "ar": "الطيبة",
+    "ru": "доброта",
+    "tr": "iyilik"
+   },
+   "ex": {
+    "es": "Su bondad es conocida por todos.",
+    "en": "His/her kindness is known by everyone."
+   },
+   "rank": 5708,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+     "qwen/qwen3.8-27b"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "ipaAi": "bonˈdað"
+   }
+  },
+  {
+   "word": "patria",
+   "pos": "n",
+   "gender": "f",
+   "plural": "patrias",
+   "ipa": "ˈpatɾja",
+   "gl": {
+    "vi": "quê hương",
+    "en": "homeland",
+    "es": "patria",
+    "pt": "pátria",
+    "fr": "patrie",
+    "de": "Heimat",
+    "id": "tanah air",
+    "th": "แผ่นดิน",
+    "zh": "祖国",
+    "ja": "祖国",
+    "ko": "조국",
+    "hi": "देश",
+    "ar": "الوطن",
+    "ru": "родина",
+    "tr": "vatan"
+   },
+   "ex": {
+    "es": "Luchó por la libertad de su patria.",
+    "en": "He fought for his homeland's freedom."
+   },
+   "rank": 5724,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+     "qwen/qwen3.8-27b"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "ipaEs": "ˈpatɾia"
+   }
+  },
+  {
+   "word": "visual",
+   "pos": "adj",
+   "ipa": "biˈswal",
+   "gl": {
+    "vi": "hình ảnh",
+    "en": "visual",
+    "es": "visual",
+    "pt": "visual",
+    "fr": "visuel",
+    "de": "visuell",
+    "id": "visual",
+    "th": "ภาพ",
+    "zh": "视觉的",
+    "ja": "視覚的",
+    "ko": "시각적인",
+    "hi": "दृश्य",
+    "ar": "بصري",
+    "ru": "визуальный",
+    "tr": "görsel"
+   },
+   "ex": {
+    "es": "El arte visual es muy expresivo.",
+    "en": "Visual art is very expressive."
+   },
+   "rank": 5796,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+     "qwen/qwen3.8-27b"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "ajá",
+   "pos": "interj",
+   "ipa": "aˈxa",
+   "gl": {
+    "vi": "ừ, tôi hiểu",
+    "en": "uh-huh, I understand",
+    "es": "ajá",
+    "pt": "ah, entendi",
+    "fr": "ah, je comprends",
+    "de": "ah, ich verstehe",
+    "id": "ah, saya mengerti",
+    "th": "อ่า, เข้าใจแล้ว",
+    "zh": "嗯，我明白",
+    "ja": "うん、わかる",
+    "ko": "응, 이해했어",
+    "hi": "हूँ, मैं समझता हूँ",
+    "ar": "نعم أفهم",
+    "ru": "да, понимаю",
+    "tr": "evet, anladım"
+   },
+   "ex": {
+    "es": "—¿Vendrás mañana? —Ajá.",
+    "en": "—Will you come tomorrow? —Uh-huh."
+   },
+   "rank": 5692,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "injusto",
+   "pos": "adj",
+   "ipa": "inˈxusto",
+   "gl": {
+    "vi": "bất công",
+    "en": "unfair",
+    "es": "injusto",
+    "pt": "injusto",
+    "fr": "injuste",
+    "de": "ungerecht",
+    "id": "tidak adil",
+    "th": "ไม่ยุติธรรม",
+    "zh": "不公平",
+    "ja": "不公平",
+    "ko": "불공정한",
+    "hi": "अन्यायपूर्ण",
+    "ar": "ظالم",
+    "ru": "несправедливый",
+    "tr": "adaletsiz"
+   },
+   "ex": {
+    "es": "Ese trato es injusto.",
+    "en": "That treatment is unfair."
+   },
+   "rank": 5732,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b",
+    "ipaAi": "inˈxus.to"
+   }
+  },
+  {
+   "word": "competir",
+   "pos": "v",
+   "ipa": "kompeˈtiɾ",
+   "gl": {
+    "vi": "cạnh tranh",
+    "en": "to compete",
+    "es": "competir",
+    "pt": "competir",
+    "fr": "concourir",
+    "de": "wettbewerben",
+    "id": "bersaing",
+    "th": "แข่งขัน",
+    "zh": "竞争",
+    "ja": "競争する",
+    "ko": "경쟁하다",
+    "hi": "प्रतिस्पर्धा करना",
+    "ar": "يتنافس",
+    "ru": "соревноваться",
+    "tr": "yarışmak"
+   },
+   "ex": {
+    "es": "Los atletas deben competir en los Juegos Olímpicos.",
+    "en": "The athletes must compete in the Olympic Games."
+   },
+   "rank": 5780,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "probar",
+   "pos": "v",
+   "ipa": "pɾoˈβaɾ",
+   "gl": {
+    "vi": "thử",
+    "en": "to try",
+    "es": "probar",
+    "pt": "experimentar",
+    "fr": "essayer",
+    "de": "probieren",
+    "id": "mencoba",
+    "th": "ลอง",
+    "zh": "尝试",
+    "ja": "試す",
+    "ko": "시도하다",
+    "hi": "कोशिश करना",
+    "ar": "تجربة",
+    "ru": "попробовать",
+    "tr": "denemek"
+   },
+   "ex": {
+    "es": "Estoy probando la sopa.",
+    "en": "I am trying the soup."
+   },
+   "exForm": "probando",
+   "rank": 5804,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "mansión",
+   "pos": "n",
+   "gender": "f",
+   "plural": "mansiones",
+   "ipa": "manˈsjon",
+   "gl": {
+    "vi": "biệt thự",
+    "en": "mansion",
+    "es": "mansión",
+    "pt": "mansão",
+    "fr": "manoir",
+    "de": "Villa",
+    "id": "mansion",
+    "th": "คฤหาสน์",
+    "zh": "豪宅",
+    "ja": "邸宅",
+    "ko": "대저택",
+    "hi": "महल",
+    "ar": "قصر",
+    "ru": "особняк",
+    "tr": "köşk"
+   },
+   "ex": {
+    "es": "Compraron una mansión en la ciudad.",
+    "en": "They bought a mansion in the city."
+   },
+   "rank": 5836,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "calcetín",
+   "pos": "n",
+   "gender": "m",
+   "plural": "calcetines",
+   "ipa": "kalseˈtin",
+   "gl": {
+    "vi": "vớ",
+    "en": "sock",
+    "es": "calcetín",
+    "pt": "meia",
+    "fr": "chaussette",
+    "de": "Socke",
+    "id": "kaus kaki",
+    "th": "ถุงเท้า",
+    "zh": "袜子",
+    "ja": "靴下",
+    "ko": "양말",
+    "hi": "मोज़ा",
+    "ar": "جورب",
+    "ru": "носки",
+    "tr": "çorap"
+   },
+   "ex": {
+    "es": "Me compré un calcetín nuevo.",
+    "en": "I bought a new sock."
+   },
+   "rank": 5870,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "ipaAi": "kalkeˈtin"
+   }
+  },
+  {
+   "word": "balón",
+   "pos": "n",
+   "gender": "m",
+   "plural": "balones",
+   "ipa": "baˈlon",
+   "gl": {
+    "vi": "bóng",
+    "en": "ball",
+    "es": "balón",
+    "pt": "bola",
+    "fr": "ballon",
+    "de": "Ball",
+    "id": "bola",
+    "th": "ลูกบอล",
+    "zh": "球",
+    "ja": "ボール",
+    "ko": "공",
+    "hi": "गेंद",
+    "ar": "كرة",
+    "ru": "мяч",
+    "tr": "top"
+   },
+   "ex": {
+    "es": "El balón está inflado.",
+    "en": "The ball is inflated."
+   },
+   "rank": 5879,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "cortesía",
+   "pos": "n",
+   "gender": "f",
+   "plural": "cortesías",
+   "ipa": "koɾteˈsia",
+   "gl": {
+    "vi": "lịch sự",
+    "en": "courtesy",
+    "es": "cortesía",
+    "pt": "cortesia",
+    "fr": "courtoisie",
+    "de": "Höflichkeit",
+    "id": "kesopanan",
+    "th": "มารยาท",
+    "zh": "礼貌",
+    "ja": "礼儀",
+    "ko": "예의",
+    "hi": "विनम्रता",
+    "ar": "مجاملة",
+    "ru": "вежливость",
+    "tr": "nezaket"
+   },
+   "ex": {
+    "es": "Gracias por su cortesía.",
+    "en": "Thank you for your courtesy."
+   },
+   "rank": 5895,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "ipaAi": "koɾˈte.sja"
+   }
+  }
+ ]
+}

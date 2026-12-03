@@ -1,0 +1,449 @@
+{
+  "_note": "Tiêu đề/mô tả viết tay theo truy vấn GSC thật cho trang từ hạng 8–12 hiển thị cao, CTR 0 (22/11). Đo lại sau 2–4 tuần (reports/seo/gsc-*.json): CTR tăng → giữ; không → xoá mục. Dùng bởi scripts/build-seo-pages.mjs; cổng scripts/test/serp-overrides.mjs.",
+  "pages": {
+    "/th/words/detect": {
+      "t": "Detect แปลว่า ตรวจจับ, สืบหา พร้อมคำอ่านและตัวอย่าง",
+      "d": "Detect แปลว่า ตรวจจับ, สืบหา ฟังเสียงอ่านแบบอังกฤษและอเมริกัน พร้อม IPA ดูตัวอย่างประโยค คำที่ใช้คู่กัน คำพ้องความหมาย และแบบทดสอบสั้น ๆ",
+      "base": {
+        "impr": 82,
+        "clicks": 0,
+        "pos": 8.8,
+        "q": "detect แปลว่า",
+        "date": "2026-11-22",
+        "src": "reports/seo/gsc-2026-11-22.json"
+      }
+    },
+    "/th/words/criteria": {
+      "t": "Criteria แปลว่า เกณฑ์ วิธีอ่านและตัวอย่างประโยค",
+      "d": "Criteria แปลว่า เกณฑ์ ดูวิธีอ่านทั้งสำเนียงอังกฤษและอเมริกัน (IPA) พร้อมเสียง มีตัวอย่างประโยค คำที่มักใช้คู่กัน คำพ้องความหมาย และแบบทดสอบสั้น ๆ",
+      "base": {
+        "impr": 81,
+        "clicks": 0,
+        "pos": 8.3,
+        "q": "criteria แปล",
+        "date": "2026-11-22",
+        "src": "reports/seo/gsc-2026-11-22.json"
+      }
+    },
+    "/th/words/mode": {
+      "t": "Mode แปลว่า โหมด คำอ่านและตัวอย่างประโยค",
+      "d": "Mode แปลว่า โหมด ฟังเสียงอ่าน UK และ US พร้อมสัญลักษณ์ IPA อ่านตัวอย่างประโยค คำที่ใช้คู่กัน คำพ้องความหมาย แล้วลองทำแบบทดสอบสั้น ๆ",
+      "base": {
+        "impr": 74,
+        "clicks": 0,
+        "pos": 11.6,
+        "q": "mode แปลว่า",
+        "date": "2026-11-22",
+        "src": "reports/seo/gsc-2026-11-22.json"
+      }
+    },
+    "/th/words/secure": {
+      "t": "Secure แปลว่า ปลอดภัย ฟังเสียงอ่านและตัวอย่าง",
+      "d": "Secure แปลว่า ปลอดภัย เรียนรู้คำอ่านแบบอังกฤษและอเมริกัน (IPA) พร้อมเสียง ตัวอย่างประโยค คำที่ใช้คู่กัน คำพ้องความหมาย และแบบทดสอบสั้น ๆ ท้ายบทความ",
+      "base": {
+        "impr": 57,
+        "clicks": 0,
+        "pos": 9.6,
+        "q": "secure แปลว่า",
+        "date": "2026-11-22",
+        "src": "reports/seo/gsc-2026-11-22.json"
+      }
+    },
+    "/th/words/volume": {
+      "t": "Volume แปลว่า ปริมาณ คำอ่านและตัวอย่างประโยค",
+      "d": "Volume แปลว่า ปริมาณ ฟังเสียงอ่านสองสำเนียง UK/US พร้อม IPA ดูตัวอย่างประโยค คำที่ใช้คู่กัน คำพ้องความหมาย และแบบทดสอบสั้น ๆ",
+      "base": {
+        "impr": 55,
+        "clicks": 0,
+        "pos": 10.2,
+        "q": "volume แปลว่า",
+        "date": "2026-11-22",
+        "src": "reports/seo/gsc-2026-11-22.json"
+      }
+    },
+    "/th/words/status": {
+      "t": "Status แปลว่า สถานะ วิธีอ่านและตัวอย่างประโยค",
+      "d": "Status แปลว่า สถานะ ดูวิธีออกเสียงแบบอังกฤษและอเมริกัน (IPA) พร้อมเสียง มีตัวอย่างประโยค คำที่ใช้คู่กัน คำพ้องความหมาย และแบบทดสอบสั้น ๆ",
+      "base": {
+        "impr": 44,
+        "clicks": 0,
+        "pos": 8.3,
+        "q": "status แปลว่า",
+        "date": "2026-11-22",
+        "src": "reports/seo/gsc-2026-11-22.json"
+      }
+    },
+    "/th/words/visual": {
+      "t": "Visual แปลว่า เกี่ยวกับสายตา พร้อมคำอ่าน",
+      "d": "Visual แปลว่า เกี่ยวกับสายตา, เห็นได้ ฟังเสียงอ่านแบบอังกฤษและอเมริกัน พร้อม IPA ดูตัวอย่างประโยค คำที่ใช้คู่กัน คำพ้องความหมาย และแบบทดสอบสั้น ๆ",
+      "base": {
+        "impr": 44,
+        "clicks": 0,
+        "pos": 9.3,
+        "q": "visual แปล",
+        "date": "2026-11-22",
+        "src": "reports/seo/gsc-2026-11-22.json"
+      }
+    },
+    "/th/words/stable": {
+      "t": "Stable แปลว่า มั่นคง ฟังเสียงอ่านและตัวอย่าง",
+      "d": "Stable แปลว่า มั่นคง เรียนรู้คำอ่านสำเนียง UK และ US (IPA) พร้อมเสียง ตัวอย่างประโยค คำที่มักใช้คู่กัน คำพ้องความหมาย และแบบทดสอบสั้น ๆ",
+      "base": {
+        "impr": 37,
+        "clicks": 0,
+        "pos": 10.6,
+        "q": "stable แปล",
+        "date": "2026-11-22",
+        "src": "reports/seo/gsc-2026-11-22.json"
+      }
+    },
+    "/th/words/vision": {
+      "t": "Vision แปลว่า วิสัยทัศน์, สายตา พร้อมคำอ่าน",
+      "d": "Vision แปลว่า วิสัยทัศน์, สายตา ฟังเสียงอ่านทั้ง UK และ US พร้อม IPA ดูตัวอย่างประโยค คำที่ใช้คู่กัน คำพ้องความหมาย และแบบทดสอบสั้น ๆ เพื่อทบทวน",
+      "base": {
+        "impr": 36,
+        "clicks": 0,
+        "pos": 11,
+        "q": "vision แปลว่า",
+        "date": "2026-11-22",
+        "src": "reports/seo/gsc-2026-11-22.json"
+      }
+    },
+    "/th/words/relevant": {
+      "t": "Relevant แปลว่า เข้าเรื่อง พร้อมคำอ่านและตัวอย่าง",
+      "d": "Relevant แปลว่า เข้าเรื่อง, สัมพันธ์กัน ดูวิธีอ่านแบบอังกฤษและอเมริกัน (IPA) พร้อมเสียง มีตัวอย่างประโยค คำที่ใช้คู่กัน คำพ้องความหมาย และแบบทดสอบสั้น ๆ",
+      "base": {
+        "impr": 32,
+        "clicks": 0,
+        "pos": 11.4,
+        "q": "relevant",
+        "date": "2026-11-22",
+        "src": "reports/seo/gsc-2026-11-22.json"
+      }
+    },
+    "/th/words/regime": {
+      "t": "Regime แปลว่า ระบบการปกครอง คำอ่านและตัวอย่างประโยค",
+      "d": "Regime แปลว่า ระบบการปกครอง ฟังเสียงอ่านสำเนียง UK/US พร้อม IPA ดูตัวอย่างประโยค คำที่ใช้คู่กัน คำพ้องความหมาย และแบบทดสอบสั้น ๆ",
+      "base": {
+        "impr": 28,
+        "clicks": 0,
+        "pos": 10.7,
+        "q": "regime แปลว่า",
+        "date": "2026-11-22",
+        "src": "reports/seo/gsc-2026-11-22.json"
+      }
+    },
+    "/ar/words/infer": {
+      "t": "Infer معنى: استنتج، استدل مع النطق والأمثلة",
+      "d": "معنى Infer: استنتج، استدل. استمع إلى النطق البريطاني والأمريكي (IPA) بالصوت، مع أمثلة في جمل وكلمات تُستخدم معها والمرادفات واختبار قصير.",
+      "base": {
+        "impr": 55,
+        "clicks": 0,
+        "pos": 9.9,
+        "q": "infer معنى",
+        "date": "2026-11-22",
+        "src": "reports/seo/gsc-2026-11-22.json"
+      }
+    },
+    "/ar/words/found": {
+      "t": "Found معنى: أسّس مع النطق والأمثلة",
+      "d": "معنى Found: أسّس. تعرّف على النطق البريطاني والأمريكي (IPA) بالصوت، واقرأ جملاً توضيحية والتعبيرات المصاحبة والمرادفات، ثم جرّب اختباراً قصيراً.",
+      "base": {
+        "impr": 46,
+        "clicks": 0,
+        "pos": 9.9,
+        "q": "معنى found",
+        "date": "2026-11-22",
+        "src": "reports/seo/gsc-2026-11-22.json"
+      }
+    },
+    "/ar/words/relevant": {
+      "t": "Relevant معنى: ذو صلة مع النطق والأمثلة",
+      "d": "معنى Relevant: ذو صلة. استمع إلى النطق بلكنتين بريطانية وأمريكية (IPA) مع جمل للأمثلة والكلمات المصاحبة والمرادفات واختبار قصير.",
+      "base": {
+        "impr": 42,
+        "clicks": 0,
+        "pos": 10.3,
+        "q": "relevant معنى",
+        "date": "2026-11-22",
+        "src": "reports/seo/gsc-2026-11-22.json"
+      }
+    },
+    "/ar/words/integrity": {
+      "t": "Integrity معنى: نزاهة، سلامة مع النطق والأمثلة",
+      "d": "معنى Integrity: نزاهة، سلامة. استمع إلى النطق البريطاني والأمريكي (IPA) بالصوت، مع أمثلة في جمل وكلمات تُستخدم معها والمرادفات واختبار قصير.",
+      "base": {
+        "impr": 38,
+        "clicks": 0,
+        "pos": 10,
+        "q": "integrity معنى",
+        "date": "2026-11-22",
+        "src": "reports/seo/gsc-2026-11-22.json"
+      }
+    },
+    "/ar/words/status": {
+      "t": "Status معنى: حالة، وضع مع النطق والأمثلة",
+      "d": "معنى Status: حالة، وضع. تعرّف على النطق البريطاني والأمريكي (IPA) بالصوت، واقرأ جملاً توضيحية والتعبيرات المصاحبة والمرادفات، ثم جرّب اختباراً قصيراً.",
+      "base": {
+        "impr": 30,
+        "clicks": 0,
+        "pos": 9,
+        "q": "status معنى",
+        "date": "2026-11-22",
+        "src": "reports/seo/gsc-2026-11-22.json"
+      }
+    },
+    "/ar/words/seek": {
+      "t": "Seek معنى: طلب، سعى مع النطق والأمثلة",
+      "d": "معنى Seek: طلب، سعى. استمع إلى النطق بلكنتين بريطانية وأمريكية (IPA) مع جمل للأمثلة والكلمات المصاحبة والمرادفات واختبار قصير.",
+      "base": {
+        "impr": 29,
+        "clicks": 0,
+        "pos": 11.2,
+        "q": "seek معنى",
+        "date": "2026-11-22",
+        "src": "reports/seo/gsc-2026-11-22.json"
+      }
+    },
+    "/ar/words/circumstance": {
+      "t": "Circumstance معنى: ظرف مع النطق والأمثلة",
+      "d": "معنى Circumstance: ظرف. استمع إلى النطق البريطاني والأمريكي (IPA) بالصوت، مع أمثلة في جمل وكلمات تُستخدم معها والمرادفات واختبار قصير.",
+      "base": {
+        "impr": 28,
+        "clicks": 0,
+        "pos": 9.8,
+        "q": "circumstances معنى",
+        "date": "2026-11-22",
+        "src": "reports/seo/gsc-2026-11-22.json"
+      }
+    },
+    "/ar/words/guarantee": {
+      "t": "Guarantee معنى: ضمان مع النطق والأمثلة",
+      "d": "معنى Guarantee: ضمان. تعرّف على النطق البريطاني والأمريكي (IPA) بالصوت، واقرأ جملاً توضيحية والتعبيرات المصاحبة والمرادفات، ثم جرّب اختباراً قصيراً.",
+      "base": {
+        "impr": 26,
+        "clicks": 0,
+        "pos": 9.5,
+        "q": "guarantee معنى",
+        "date": "2026-11-22",
+        "src": "reports/seo/gsc-2026-11-22.json"
+      }
+    },
+    "/vi/words/this-is-because": {
+      "t": "This is because là gì? Dịch nghĩa và cách dùng",
+      "d": "This is because nghĩa là \"đó là vì\", dùng để nêu nguyên nhân. Xem phát âm UK/US (IPA) có audio, câu ví dụ, collocation, từ đồng nghĩa và quiz ngắn.",
+      "base": {
+        "impr": 34,
+        "clicks": 0,
+        "pos": 9.2,
+        "q": "this is because,",
+        "date": "2026-11-22",
+        "src": "reports/seo/gsc-2026-11-22.json"
+      }
+    },
+    "/th/words/prime": {
+      "t": "Prime แปลว่า หลัก, จำนวนเฉพาะ พร้อมคำอ่าน",
+      "d": "Prime แปลว่า หลัก, สำคัญที่สุด, จำนวนเฉพาะ ฟังเสียงอ่าน UK/US พร้อม IPA ดูประโยคตัวอย่าง คำที่ใช้คู่กัน คำพ้องความหมาย และควิซสั้น ๆ",
+      "base": {
+        "impr": 33,
+        "clicks": 0,
+        "pos": 11.6,
+        "q": "prime แปลว่า",
+        "date": "2026-11-22",
+        "src": "reports/seo/gsc-2026-11-22.json"
+      }
+    },
+    "/th/words/voluntary": {
+      "t": "Voluntary แปลว่า สมัครใจ ฟังเสียงอ่านและตัวอย่าง",
+      "d": "Voluntary แปลว่า สมัครใจ เรียนคำอ่านสองสำเนียง UK/US พร้อม IPA และเสียง มีประโยคตัวอย่าง คำที่ใช้คู่กัน คำพ้องความหมาย และควิซสั้น ๆ",
+      "base": {
+        "impr": 31,
+        "clicks": 0,
+        "pos": 10,
+        "q": "voluntary แปลว่า",
+        "date": "2026-11-22",
+        "src": "reports/seo/gsc-2026-11-22.json"
+      }
+    },
+    "/th/words/academy": {
+      "t": "Academy แปลว่า สถาบัน, โรงเรียนเฉพาะทาง และวิธีอ่าน",
+      "d": "Academy แปลว่า สถาบัน, โรงเรียนเฉพาะทาง ฟังเสียงอ่านแบบอังกฤษและอเมริกัน (IPA) อ่านประโยคตัวอย่าง คำที่ใช้คู่กัน คำพ้องความหมาย และแบบทดสอบสั้น ๆ",
+      "base": {
+        "impr": 26,
+        "clicks": 0,
+        "pos": 11.2,
+        "q": "academy แปลว่า",
+        "date": "2026-11-22",
+        "src": "reports/seo/gsc-2026-11-22.json"
+      }
+    },
+    "/th/words/valid": {
+      "t": "Valid แปลว่า ใช้ได้, ถูกต้อง คำอ่านและตัวอย่างประโยค",
+      "d": "Valid แปลว่า ใช้ได้, ถูกต้อง, มีผลตามกฎ ดูวิธีออกเสียง UK/US พร้อม IPA และเสียง ประโยคตัวอย่าง คำที่ใช้คู่กัน คำพ้องความหมาย และควิซสั้น ๆ",
+      "base": {
+        "impr": 26,
+        "clicks": 0,
+        "pos": 10.7,
+        "q": "valid แปลว่า",
+        "date": "2026-11-22",
+        "src": "reports/seo/gsc-2026-11-22.json"
+      }
+    },
+    "/th/words/scope": {
+      "t": "Scope แปลว่า ขอบเขต ฟังคำอ่านและดูตัวอย่างประโยค",
+      "d": "Scope แปลว่า ขอบเขต, ขอบข่าย ฟังเสียงอ่านสองสำเนียงพร้อมสัญลักษณ์ IPA อ่านประโยคตัวอย่าง คำที่ใช้บ่อยคู่กัน คำพ้องความหมาย และทำควิซสั้น ๆ",
+      "base": {
+        "impr": 25,
+        "clicks": 0,
+        "pos": 9.9,
+        "q": "scope แปลว่า",
+        "date": "2026-11-22",
+        "src": "reports/seo/gsc-2026-11-22.json"
+      }
+    },
+    "/th/words/sequence": {
+      "t": "Sequence แปลว่า ลำดับ วิธีอ่านและตัวอย่างประโยค",
+      "d": "Sequence แปลว่า ลำดับ, ชุดต่อเนื่อง เรียนวิธีอ่านแบบอังกฤษและอเมริกัน (IPA) พร้อมเสียง มีประโยคตัวอย่าง คำที่ใช้คู่กัน คำพ้องความหมาย และแบบทดสอบ",
+      "base": {
+        "impr": 24,
+        "clicks": 0,
+        "pos": 8.8,
+        "q": "sequence แปลว่า",
+        "date": "2026-11-22",
+        "src": "reports/seo/gsc-2026-11-22.json"
+      }
+    },
+    "/th/words/terminate": {
+      "t": "Terminate แปลว่า ยุติ, สิ้นสุด คำอ่านและตัวอย่าง",
+      "d": "Terminate แปลว่า ยุติ, ทำให้สิ้นสุด ฟังเสียงอ่าน UK/US พร้อม IPA ดูประโยคตัวอย่าง คำที่ใช้ร่วมกัน คำพ้องความหมาย และแบบทดสอบสั้น ๆ ท้ายหน้า",
+      "base": {
+        "impr": 24,
+        "clicks": 0,
+        "pos": 10.3,
+        "q": "terminate แปลว่า",
+        "date": "2026-11-22",
+        "src": "reports/seo/gsc-2026-11-22.json"
+      }
+    },
+    "/ar/words/fee": {
+      "t": "Fee معنى: رسوم، أتعاب مع النطق والأمثلة",
+      "d": "معنى Fee: رسوم، أتعاب. تعرّف على النطق البريطاني والأمريكي (IPA) بالصوت، مع جمل توضيحية والكلمات المصاحبة والمرادفات وأخطاء شائعة.",
+      "base": {
+        "impr": 44,
+        "clicks": 0,
+        "pos": 8.5,
+        "q": "fees معنى",
+        "date": "2026-11-22",
+        "src": "reports/seo/gsc-2026-11-22.json"
+      }
+    },
+    "/ar/words/revolution": {
+      "t": "Revolution معنى: ثورة، دوران مع النطق والأمثلة",
+      "d": "معنى Revolution: ثورة، دوران. استمع إلى النطق بلكنتين بريطانية وأمريكية (IPA) واقرأ أمثلة في جمل والتعبيرات المصاحبة والمرادفات.",
+      "base": {
+        "impr": 31,
+        "clicks": 0,
+        "pos": 7.5,
+        "q": "معنى revolution",
+        "date": "2026-11-22",
+        "src": "reports/seo/gsc-2026-11-22.json"
+      }
+    },
+    "/ar/words/convert": {
+      "t": "Convert معنى: حوّل، تحويل مع النطق والأمثلة",
+      "d": "معنى Convert: حوّل، تحويل. اطّلع على النطق البريطاني والأمريكي (IPA) بالصوت، مع أمثلة في جمل والكلمات التي ترافقه والمرادفات وأخطاء شائعة.",
+      "base": {
+        "impr": 28,
+        "clicks": 0,
+        "pos": 8.9,
+        "q": "معنى convert",
+        "date": "2026-11-22",
+        "src": "reports/seo/gsc-2026-11-22.json"
+      }
+    },
+    "/ar/words/accurate": {
+      "t": "Accurate معنى: دقيق، صحيح مع النطق والأمثلة",
+      "d": "معنى Accurate: دقيق، صحيح. استمع للنطق البريطاني والأمريكي (IPA) بالصوت، واقرأ جملاً تطبيقية مع المرادفات والكلمات المصاحبة واختبار قصير.",
+      "base": {
+        "impr": 26,
+        "clicks": 0,
+        "pos": 10.1,
+        "q": "accurate معنى",
+        "date": "2026-11-22",
+        "src": "reports/seo/gsc-2026-11-22.json"
+      }
+    },
+    "/ar/words/inspect": {
+      "t": "Inspect معنى: فحص، تفقّد مع النطق والأمثلة",
+      "d": "معنى Inspect: فحص، تفقّد. تعرّف إلى النطق بلكنتين بريطانية وأمريكية (IPA) مع الصوت، وتابع جمل الأمثلة والكلمات المصاحبة والمرادفات.",
+      "base": {
+        "impr": 26,
+        "clicks": 0,
+        "pos": 8.4,
+        "q": "معنى inspect",
+        "date": "2026-11-22",
+        "src": "reports/seo/gsc-2026-11-22.json"
+      }
+    },
+    "/ar/words/prior": {
+      "t": "Prior معنى: سابق، مسبق مع النطق والأمثلة",
+      "d": "معنى Prior: سابق، مسبق. استمع إلى النطق البريطاني والأمريكي (IPA) وتعلّم من جمل الأمثلة والتعبيرات المصاحبة والمرادفات، ثم جرّب اختباراً قصيراً.",
+      "base": {
+        "impr": 25,
+        "clicks": 0,
+        "pos": 9.2,
+        "q": "معنى prior",
+        "date": "2026-11-22",
+        "src": "reports/seo/gsc-2026-11-22.json"
+      }
+    },
+    "/ar/words/reverse": {
+      "t": "Reverse معنى: عكس، تراجع مع النطق والأمثلة",
+      "d": "معنى Reverse: عكس، تراجع. اسمع النطق بلكنتين (IPA) بالصوت، واقرأ أمثلة في جمل مع الكلمات المصاحبة والمرادفات وتنبيهات لأخطاء شائعة.",
+      "base": {
+        "impr": 25,
+        "clicks": 0,
+        "pos": 8.5,
+        "q": "معنى reverse",
+        "date": "2026-11-22",
+        "src": "reports/seo/gsc-2026-11-22.json"
+      }
+    },
+    "/de/words/outcome": {
+      "t": "Outcome Bedeutung: Ergebnis, Ausgang mit Aussprache",
+      "d": "Outcome auf Deutsch: Ergebnis, Ausgang. UK- und US-Aussprache (IPA) zum Anhören, Beispielsätze, Kollokationen, Synonyme und ein Kurzquiz.",
+      "base": {
+        "impr": 30,
+        "clicks": 0,
+        "pos": 14.1,
+        "q": "outcome deutsch",
+        "date": "2026-11-22",
+        "src": "reports/seo/gsc-2026-11-22.json"
+      }
+    },
+    "/en/words/artificial": {
+      "t": "Artificial meaning: made by people, not natural",
+      "d": "Artificial means made by people rather than found in nature, or not genuine. UK and US IPA with audio, examples, collocations, synonyms and a short quiz.",
+      "base": {
+        "impr": 30,
+        "clicks": 0,
+        "pos": 12.4,
+        "q": "artificial meaning",
+        "date": "2026-11-22",
+        "src": "reports/seo/gsc-2026-11-22.json"
+      }
+    },
+    "/en/words/rake-leaves": {
+      "t": "Rake leaves meaning: gather fallen leaves in a pile",
+      "d": "Rake leaves means to pull fallen autumn leaves together with a rake. UK and US IPA with audio, example sentences, collocations, synonyms and common mistakes.",
+      "base": {
+        "impr": 28,
+        "clicks": 0,
+        "pos": 7,
+        "q": "rake leaves meaning",
+        "date": "2026-11-22",
+        "src": "reports/seo/gsc-2026-11-22.json"
+      }
+    }
+  }
+}

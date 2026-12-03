@@ -1,0 +1,527 @@
+{
+ "_note": "Nghĩa cảnh đã thử đủ biến thể mà không ảnh nào qua giám khảo cảnh – fill bỏ qua tới khi sửa thẻ (vimg-scenes.json) / prompt rồi xoá mục khỏi đây (scene-publish.mjs).",
+ "items": {
+  "actual#adj": {
+   "at": "2026-12-03",
+   "tries": 100,
+   "why": "vision: no (real apple and plain surface)",
+   "b": "47000139198"
+  },
+  "again#adv": {
+   "at": "2026-12-03",
+   "tries": 100,
+   "why": "vision: no (second tap and left hand)",
+   "b": "47000139198"
+  },
+  "alphabet#n": {
+   "at": "2026-12-03",
+   "tries": 100,
+   "why": "vision: no (too few blocks)",
+   "b": "47000139198"
+  },
+  "antiproton#n": {
+   "at": "2026-12-03",
+   "tries": 40,
+   "why": "meaning check: no (Is there a tiny particle shown as the opposite of )",
+   "b": "47000139198"
+  },
+  "apply#v": {
+   "at": "2026-12-03",
+   "tries": 106,
+   "why": "meaning check: no (Is the man formally requesting a job by handing a )",
+   "b": "47000139198"
+  },
+  "arbitration#n": {
+   "at": "2026-12-02",
+   "tries": 88,
+   "why": "meaning check: no (Are the two people using a balanced scale to help )",
+   "b": "46877363148"
+  },
+  "average daily rate#n": {
+   "at": "2026-12-03",
+   "tries": 100,
+   "why": "vision: no (no gold coins, no hotel manager uniform)",
+   "b": "47000139198"
+  },
+  "besiege#v": {
+   "at": "2026-12-02",
+   "tries": 88,
+   "why": "meaning check: no (Is the person trying to surround the city to force)",
+   "b": "46877363148"
+  },
+  "bullet#n": {
+   "at": "2026-12-03",
+   "tries": 94,
+   "why": "api: unsafe",
+   "b": "47000139198"
+  },
+  "burial#n": {
+   "at": "2026-12-02",
+   "tries": 88,
+   "why": "vision: no (coffin not being lowered into hole)",
+   "b": "46877363148"
+  },
+  "business registration certificate#n": {
+   "at": "2026-12-02",
+   "tries": 88,
+   "why": "meaning check: no (Is there a blank paper with an official seal confi)",
+   "b": "46877363148"
+  },
+  "circumspect#adj": {
+   "at": "2026-12-02",
+   "tries": 70,
+   "why": "meaning check: no (Is the person carefully looking both ways before c)",
+   "b": "46877363148"
+  },
+  "collateral#n": {
+   "at": "2026-12-03",
+   "tries": 100,
+   "why": "meaning check: no (Is the property being given as security for a loan)",
+   "b": "47000139198"
+  },
+  "compensation#n": {
+   "at": "2026-12-03",
+   "tries": 106,
+   "why": "meaning check: no (Is the person being given money as payment for a l)",
+   "b": "47000139198"
+  },
+  "convention#n": {
+   "at": "2026-12-03",
+   "tries": 106,
+   "why": "meaning check: no (Is a person speaking to a large group of seated li)",
+   "b": "47000139198"
+  },
+  "convict#v": {
+   "at": "2026-12-02",
+   "tries": 88,
+   "why": "vision description-sentence sim 0.1797",
+   "b": "46877363148"
+  },
+  "corporate income tax#n": {
+   "at": "2026-12-03",
+   "tries": 94,
+   "why": "meaning check: no (Is a bag of money being taken from a company as a )",
+   "b": "47000139198"
+  },
+  "course registration#n": {
+   "at": "2026-12-02",
+   "tries": 88,
+   "why": "meaning check: no (Is a person completing the process of signing up f)",
+   "b": "46877363148"
+  },
+  "cyanobacteria#n": {
+   "at": "2026-12-02",
+   "tries": 40,
+   "why": "clip-sentence sim 0.2014; vision description-sentence sim 0.2689",
+   "b": "46877363148"
+  },
+  "dadaism#n": {
+   "at": "2026-12-03",
+   "tries": 6,
+   "why": "size > 6 KB",
+   "b": "47000139198"
+  },
+  "demand forecasting#n": {
+   "at": "2026-12-02",
+   "tries": 88,
+   "why": "meaning check: no (Is a person adding a big box to an empty shelf to )",
+   "b": "46877363148"
+  },
+  "deputy#n": {
+   "at": "2026-12-02",
+   "tries": 88,
+   "why": "meaning check: no (Is the person leading the meeting in place of a hi)",
+   "b": "46877363148"
+  },
+  "dexterity#n": {
+   "at": "2026-12-03",
+   "tries": 94,
+   "why": "vision: no (one ball and quick hands)",
+   "b": "47000139198"
+  },
+  "dictatorship#n": {
+   "at": "2026-12-03",
+   "tries": 94,
+   "why": "meaning check: no (Is there a single ruler being obeyed by many peopl)",
+   "b": "47000139198"
+  },
+  "dispute resolution#n": {
+   "at": "2026-12-02",
+   "tries": 88,
+   "why": "meaning check: no (Are the two people agreeing to settle a disagreeme)",
+   "b": "46877363148"
+  },
+  "ebony#n": {
+   "at": "2026-12-02",
+   "tries": 70,
+   "why": "meaning check: no (Is there a piece of very hard dark wood shown?)",
+   "b": "46877363148"
+  },
+  "elect#v": {
+   "at": "2026-12-03",
+   "tries": 100,
+   "why": "meaning check: no (Is a person casting a vote while a chosen winner s)",
+   "b": "47000139198"
+  },
+  "email#n": {
+   "at": "2026-10-26",
+   "tries": 4,
+   "why": "clip-sentence sim 0.195",
+   "b": "40276144478"
+  },
+  "email#v": {
+   "at": "2026-12-03",
+   "tries": 34,
+   "why": "meaning check: no (Is the person sending a message using electronic m)",
+   "b": "47000139198"
+  },
+  "embalmer#n": {
+   "at": "2026-12-03",
+   "tries": 40,
+   "why": "meaning check: no (Is there a person applying preservative liquid to )",
+   "b": "47000139198"
+  },
+  "embassy#n": {
+   "at": "2026-12-03",
+   "tries": 94,
+   "why": "meaning check: no (Is there a large stone building with tall columns )",
+   "b": "47000139198"
+  },
+  "emissary#n": {
+   "at": "2026-12-02",
+   "tries": 70,
+   "why": "meaning check: no (Is the person delivering something between two sep)",
+   "b": "46877363148"
+  },
+  "extension of stay#n": {
+   "at": "2026-12-02",
+   "tries": 88,
+   "why": "meaning check: no (Is the visitor receiving another key to stay longe)",
+   "b": "46877363148"
+  },
+  "fiend#n": {
+   "at": "2026-12-02",
+   "tries": 76,
+   "why": "api: unsafe",
+   "b": "46877363148"
+  },
+  "fine#n": {
+   "at": "2026-12-03",
+   "tries": 106,
+   "why": "text: Ti",
+   "b": "47000139198"
+  },
+  "fiscal year#n": {
+   "at": "2026-12-03",
+   "tries": 100,
+   "why": "vision: no (no office, not twelve circles)",
+   "b": "47000139198"
+  },
+  "genocide#n": {
+   "at": "2026-12-03",
+   "tries": 94,
+   "why": "meaning check: no (Are some people being marked for death by a big re)",
+   "b": "47000139198"
+  },
+  "government#n": {
+   "at": "2026-12-02",
+   "tries": 88,
+   "why": "meaning check: no (Is there a large building with columns and a dome )",
+   "b": "46877363148"
+  },
+  "gravitational pull#n": {
+   "at": "2026-12-02",
+   "tries": 88,
+   "why": "meaning check: no (Is the large sphere pulling the smaller ball towar)",
+   "b": "46877363148"
+  },
+  "hemorrhage#n": {
+   "at": "2026-12-03",
+   "tries": 94,
+   "why": "meaning check: no (Is there a large loss of red fluid from a wound?)",
+   "b": "47000139198"
+  },
+  "homestay#n": {
+   "at": "2026-12-03",
+   "tries": 100,
+   "why": "vision: text",
+   "b": "47000139198"
+  },
+  "household registration#n": {
+   "at": "2026-12-03",
+   "tries": 94,
+   "why": "vision: no (clerk, open filing cabinet)",
+   "b": "47000139198"
+  },
+  "hysteresis#n": {
+   "at": "2026-12-02",
+   "tries": 40,
+   "why": "vision description-sentence sim 0.198",
+   "b": "46877363148"
+  },
+  "ideology#n": {
+   "at": "2026-12-03",
+   "tries": 94,
+   "why": "meaning check: no (Is one person expressing political beliefs to anot)",
+   "b": "47000139198"
+  },
+  "immunology#n": {
+   "at": "2026-12-02",
+   "tries": 76,
+   "why": "duplicate (pHash)",
+   "b": "46877363148"
+  },
+  "incidental charges#n": {
+   "at": "2026-12-03",
+   "tries": 68,
+   "why": "vision: text",
+   "b": "47000139198"
+  },
+  "infallible#adj": {
+   "at": "2026-12-02",
+   "tries": 88,
+   "why": "size > 6 KB",
+   "b": "46877363148"
+  },
+  "initial public offering#n": {
+   "at": "2026-12-03",
+   "tries": 100,
+   "why": "meaning check: no (Is a person giving a bag of coins to another perso)",
+   "b": "47000139198"
+  },
+  "insurgency#n": {
+   "at": "2026-12-02",
+   "tries": 88,
+   "why": "meaning check: no (Are the two people engaged in a secret plan to opp)",
+   "b": "46877363148"
+  },
+  "interferometer#n": {
+   "at": "2026-12-02",
+   "tries": 58,
+   "why": "text: MIRROED ARM DETECTOR",
+   "b": "46877363148"
+  },
+  "invasive species#n": {
+   "at": "2026-12-02",
+   "tries": 88,
+   "why": "text: CA",
+   "b": "46877363148"
+  },
+  "lawfulness#n": {
+   "at": "2026-12-03",
+   "tries": 28,
+   "why": "meaning check: no (Is the driver stopping because of the police offic)",
+   "b": "47000139198"
+  },
+  "leatherback#n": {
+   "at": "2026-12-03",
+   "tries": 70,
+   "why": "vision: no (leatherback, massive, ocean surface)",
+   "b": "47000139198"
+  },
+  "maximize#v": {
+   "at": "2026-12-02",
+   "tries": 88,
+   "why": "clip-sentence sim 0.1921; vision description-sentence sim 0.2467",
+   "b": "46877363148"
+  },
+  "metaphorical#adj": {
+   "at": "2026-12-02",
+   "tries": 76,
+   "why": "vision description-sentence sim 0.1857",
+   "b": "46877363148"
+  },
+  "midterm#n": {
+   "at": "2026-12-02",
+   "tries": 70,
+   "why": "vision: no (test booklet not clearly shown)",
+   "b": "46877363148"
+  },
+  "minimize#v": {
+   "at": "2026-12-02",
+   "tries": 88,
+   "why": "vision: no (balloon not being pressed)",
+   "b": "46877363148"
+  },
+  "monopolistic#adj": {
+   "at": "2026-12-02",
+   "tries": 76,
+   "why": "vision: no (empty shelf for woman)",
+   "b": "46877363148"
+  },
+  "multilingual#adj": {
+   "at": "2026-12-02",
+   "tries": 88,
+   "why": "meaning check: no (Are the two people happily conversing, suggesting )",
+   "b": "46877363148"
+  },
+  "murderer#n": {
+   "at": "2026-12-03",
+   "tries": 100,
+   "why": "api: unsafe",
+   "b": "47000139198"
+  },
+  "nod#v": {
+   "at": "2026-12-02",
+   "tries": 88,
+   "why": "vision: no (eyes are closed)",
+   "b": "46877363148"
+  },
+  "patois#n": {
+   "at": "2026-12-02",
+   "tries": 70,
+   "why": "vision description-sentence sim 0.2874",
+   "b": "46877363148"
+  },
+  "petition#n": {
+   "at": "2026-12-03",
+   "tries": 94,
+   "why": "meaning check: no (Are many people putting their marks on a blank she)",
+   "b": "47000139198"
+  },
+  "primary#n": {
+   "at": "2026-12-02",
+   "tries": 70,
+   "why": "vision: no (adults, determined faces)",
+   "b": "46877363148"
+  },
+  "recalculation#n": {
+   "at": "2026-12-02",
+   "tries": 18,
+   "why": "vision description-sentence sim 0.2979",
+   "b": "46877363148"
+  },
+  "recruiter#n": {
+   "at": "2026-12-03",
+   "tries": 100,
+   "why": "meaning check: no (Is there a person using a megaphone to announce jo)",
+   "b": "47000139198"
+  },
+  "registrar#n": {
+   "at": "2026-12-03",
+   "tries": 100,
+   "why": "vision description-sentence sim 0.2404",
+   "b": "47000139198"
+  },
+  "research proposal#n": {
+   "at": "2026-12-02",
+   "tries": 88,
+   "why": "meaning check: no (Is there a paper that explains a planned experimen)",
+   "b": "46877363148"
+  },
+  "return ticket#n": {
+   "at": "2026-12-03",
+   "tries": 106,
+   "why": "vision: text",
+   "b": "47000139198"
+  },
+  "reverse logistics#n": {
+   "at": "2026-12-03",
+   "tries": 94,
+   "why": "meaning check: no (Is the box being taken from the customer back to t)",
+   "b": "47000139198"
+  },
+  "rock#v": {
+   "at": "2026-12-03",
+   "tries": 100,
+   "why": "vision: no (boat not tilting, no waves)",
+   "b": "47000139198"
+  },
+  "scam#n": {
+   "at": "2026-12-02",
+   "tries": 52,
+   "why": "vision: text; api: unsafe",
+   "b": "46877363148"
+  },
+  "slanderous#adj": {
+   "at": "2026-12-03",
+   "tries": 16,
+   "why": "api: unsafe",
+   "b": "47000139198"
+  },
+  "sometimes#adv": {
+   "at": "2026-12-03",
+   "tries": 100,
+   "why": "vision: no (no coffee cup, unclear look)",
+   "b": "47000139198"
+  },
+  "source code#n": {
+   "at": "2026-12-03",
+   "tries": 100,
+   "why": "meaning check: no (Is the person creating instructions for the robot?)",
+   "b": "47000139198"
+  },
+  "stanza#n": {
+   "at": "2026-12-02",
+   "tries": 70,
+   "why": "meaning check: no (Is there a separated block of poem lines shown?)",
+   "b": "46877363148"
+  },
+  "statutory rights#n": {
+   "at": "2026-12-03",
+   "tries": 100,
+   "why": "vision: text",
+   "b": "47000139198"
+  },
+  "subsidise#v": {
+   "at": "2026-12-03",
+   "tries": 94,
+   "why": "meaning check: no (Is the woman giving money to lower the cost of the)",
+   "b": "47000139198"
+  },
+  "succinctly#adv": {
+   "at": "2026-12-02",
+   "tries": 82,
+   "why": "meaning check: no (Is the person giving a brief and clear explanation)",
+   "b": "46877363148"
+  },
+  "synagogue#n": {
+   "at": "2026-12-02",
+   "tries": 88,
+   "why": "meaning check: no (Is there a building with a tall arched doorway use)",
+   "b": "46877363148"
+  },
+  "tenure#n": {
+   "at": "2026-12-03",
+   "tries": 88,
+   "why": "meaning check: no (Is the professor being given a permanent position )",
+   "b": "47000139198"
+  },
+  "tidal#adj": {
+   "at": "2026-12-02",
+   "tries": 76,
+   "why": "vision: no (water level not shown)",
+   "b": "46877363148"
+  },
+  "time sheet#n": {
+   "at": "2026-12-03",
+   "tries": 106,
+   "why": "size > 6 KB",
+   "b": "47000139198"
+  },
+  "tonsillectomy#n": {
+   "at": "2026-12-03",
+   "tries": 70,
+   "why": "meaning check: no (Is a small pink tissue being surgically removed fr)",
+   "b": "47000139198"
+  },
+  "unipolar#adj": {
+   "at": "2026-12-02",
+   "tries": 40,
+   "why": "meaning check: no (Is there a magnet that attracts metal on only one )",
+   "b": "46877363148"
+  },
+  "variate#n": {
+   "at": "2026-12-03",
+   "tries": 40,
+   "why": "meaning check: no (Is there a quantity shown that changes unpredictab)",
+   "b": "47000139198"
+  },
+  "website#n": {
+   "at": "2026-12-03",
+   "tries": 22,
+   "why": "vision: text",
+   "b": "47000139198"
+  }
+ }
+}

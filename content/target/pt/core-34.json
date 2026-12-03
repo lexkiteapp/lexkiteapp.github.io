@@ -1,0 +1,733 @@
+{
+ "v": 1,
+ "tl": "pt",
+ "variant": "pt-BR",
+ "status": "reviewed",
+ "source": {
+  "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 pt_br_50k",
+  "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/pt_br/pt_br_50k.txt",
+  "license": "CC BY-SA 4.0 (dữ liệu) – chỉ dùng thứ hạng để chọn từ; ghi công trong spec"
+ },
+ "words": [
+  {
+   "word": "gripe",
+   "pos": "n",
+   "gender": "f",
+   "ipa": "ˈɡɾipi",
+   "gl": {
+    "vi": "cúm",
+    "en": "flu",
+    "es": "gripe",
+    "pt": "gripe",
+    "fr": "grippe",
+    "de": "Grippe",
+    "id": "flu",
+    "th": "ไข้หวัดใหญ่",
+    "zh": "流感",
+    "ja": "インフルエンザ",
+    "ko": "독감",
+    "hi": "फ़्लू",
+    "ar": "إنفلونزا",
+    "ru": "грипп",
+    "tr": "grip"
+   },
+   "ex": {
+    "pt": "Ele ficou em casa devido à gripe.",
+    "en": "He stayed home because of the flu."
+   },
+   "rank": 5931,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "vigia",
+   "pos": "n",
+   "gender": "m",
+   "ipa": "viˈʒiɐ",
+   "gl": {
+    "vi": "người canh gác",
+    "en": "watchman",
+    "es": "guardia",
+    "pt": "vigia",
+    "fr": "gardien",
+    "de": "Wächter",
+    "id": "penjaga",
+    "th": "ผู้เฝ้าระวัง",
+    "zh": "守望者",
+    "ja": "見張り",
+    "ko": "감시자",
+    "hi": "रक्षक",
+    "ar": "حارس",
+    "ru": "сторож",
+    "tr": "bekçi"
+   },
+   "ex": {
+    "pt": "O vigia avisa quando o ônibus chega.",
+    "en": "The watchman warns when the bus arrives."
+   },
+   "rank": 6521,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "benefício",
+   "pos": "n",
+   "gender": "m",
+   "ipa": "beneˈfisju",
+   "gl": {
+    "vi": "lợi ích",
+    "en": "benefit",
+    "es": "beneficio",
+    "pt": "benefício",
+    "fr": "avantage",
+    "de": "Vorteil",
+    "id": "manfaat",
+    "th": "ประโยชน์",
+    "zh": "好处",
+    "ja": "利益",
+    "ko": "이익",
+    "hi": "लाभ",
+    "ar": "فائدة",
+    "ru": "выгода",
+    "tr": "yarar"
+   },
+   "ex": {
+    "pt": "O benefício do plano é barato.",
+    "en": "The benefit of the plan is cheap."
+   },
+   "rank": 6871,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "elenco",
+   "pos": "n",
+   "gender": "m",
+   "ipa": "eˈlẽsu",
+   "gl": {
+    "vi": "dàn diễn viên",
+    "en": "cast",
+    "es": "elenco",
+    "pt": "elenco",
+    "fr": "distribution",
+    "de": "Besetzung",
+    "id": "pemeran",
+    "th": "นักแสดง",
+    "zh": "演员阵容",
+    "ja": "キャスト",
+    "ko": "배역",
+    "hi": "कलाकार समूह",
+    "ar": "طاقم تمثيلي",
+    "ru": "актерский состав",
+    "tr": "oyuncu kadrosu"
+   },
+   "ex": {
+    "pt": "O elenco do filme é famoso.",
+    "en": "The film's cast is famous."
+   },
+   "rank": 7191,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "zelador",
+   "pos": "n",
+   "gender": "m",
+   "ipa": "zelaˈdoʁ",
+   "gl": {
+    "vi": "người quản lý",
+    "en": "caretaker",
+    "es": "zelador",
+    "pt": "zelador",
+    "fr": "concierge",
+    "de": "Hausmeister",
+    "id": "penjaga",
+    "th": "ผู้ดูแล",
+    "zh": "看护人",
+    "ja": "管理人",
+    "ko": "관리인",
+    "hi": "देखभाल करने वाला",
+    "ar": "حارس",
+    "ru": "домоуправитель",
+    "tr": "bakıcı"
+   },
+   "ex": {
+    "pt": "O zelador limpa o prédio.",
+    "en": "The caretaker cleans the building."
+   },
+   "rank": 7238,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "pipoca",
+   "pos": "n",
+   "gender": "f",
+   "ipa": "piˈpɔkɐ",
+   "gl": {
+    "vi": "bắp rang",
+    "en": "popcorn",
+    "es": "palomitas",
+    "pt": "pipoca",
+    "fr": "pop-corn",
+    "de": "Popcorn",
+    "id": "popcorn",
+    "th": "ป๊อปคอร์น",
+    "zh": "爆米花",
+    "ja": "ポップコーン",
+    "ko": "팝콘",
+    "hi": "पॉपकॉर्न",
+    "ar": "فشار",
+    "ru": "попкорн",
+    "tr": "patlamış mısır"
+   },
+   "ex": {
+    "pt": "Eu comprei pipoca para o filme.",
+    "en": "I bought popcorn for the movie."
+   },
+   "rank": 7408,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "acampar",
+   "pos": "v",
+   "ipa": "akɐ̃ˈpaʁ",
+   "gl": {
+    "vi": "cắm trại",
+    "en": "to camp",
+    "es": "acampar",
+    "pt": "acampar",
+    "fr": "camper",
+    "de": "zelten",
+    "id": "berkemah",
+    "th": "ตั้งแคมป์",
+    "zh": "露营",
+    "ja": "キャンプする",
+    "ko": "캠핑하다",
+    "hi": "शिबिर लगाना",
+    "ar": "يتخيّم",
+    "ru": "кемпинговать",
+    "tr": "kamp yapmak"
+   },
+   "ex": {
+    "pt": "Vamos acampar no fim de semana.",
+    "en": "We will go camping on the weekend."
+   },
+   "rank": 7743,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "tumba",
+   "pos": "n",
+   "gender": "f",
+   "ipa": "ˈtũbɐ",
+   "gl": {
+    "vi": "tổ mộ",
+    "en": "tomb",
+    "es": "tumba",
+    "pt": "tumba",
+    "fr": "tombe",
+    "de": "Grab",
+    "id": "makam",
+    "th": "หลุมศพ",
+    "zh": "墓穴",
+    "ja": "墓",
+    "ko": "무덤",
+    "hi": "कब्र",
+    "ar": "قبر",
+    "ru": "могила",
+    "tr": "mezar"
+   },
+   "ex": {
+    "pt": "Ele visitou a tumba do avô.",
+    "en": "He visited his grandfather's tomb."
+   },
+   "rank": 7777,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "bombeiro",
+   "pos": "n",
+   "gender": "m",
+   "ipa": "bõˈbejɾu",
+   "gl": {
+    "vi": "lính cứu hỏa",
+    "en": "firefighter",
+    "es": "bombero",
+    "pt": "bombeiro",
+    "fr": "pompier",
+    "de": "Feuerwehrmann",
+    "id": "pemadam kebakaran",
+    "th": "นักดับเพลิง",
+    "zh": "消防员",
+    "ja": "消防士",
+    "ko": "소방관",
+    "hi": "अग्निशामक",
+    "ar": "رجل إطفاء",
+    "ru": "пожарный",
+    "tr": "itfaiyeci"
+   },
+   "ex": {
+    "pt": "O bombeiro apagou o fogo.",
+    "en": "The firefighter put out the fire."
+   },
+   "rank": 7966,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "balé",
+   "pos": "n",
+   "gender": "m",
+   "ipa": "baˈle",
+   "gl": {
+    "vi": "vũ đạo ba lê",
+    "en": "ballet",
+    "es": "balé",
+    "pt": "balé",
+    "fr": "ballet",
+    "de": "Ballett",
+    "id": "balet",
+    "th": "บัลเลต์",
+    "zh": "芭蕾舞",
+    "ja": "バレエ",
+    "ko": "발레",
+    "hi": "बैले",
+    "ar": "الباليه",
+    "ru": "балет",
+    "tr": "bale"
+   },
+   "ex": {
+    "pt": "Ela dança balé na escola.",
+    "en": "She dances ballet at school."
+   },
+   "rank": 8129,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "sacanagem",
+   "pos": "n",
+   "gender": "f",
+   "ipa": "sakanaˈʒẽj̃",
+   "gl": {
+    "vi": "trò đùa",
+    "en": "prank",
+    "es": "broma",
+    "pt": "sacanagem",
+    "fr": "farce",
+    "de": "Streich",
+    "id": "lelucon",
+    "th": "การล้อเล่น",
+    "zh": "恶作剧",
+    "ja": "いたずら",
+    "ko": "장난",
+    "hi": "शरारत",
+    "ar": "مزحة",
+    "ru": "шутка",
+    "tr": "şaka"
+   },
+   "ex": {
+    "pt": "Foi só uma sacanagem.",
+    "en": "It was just a prank."
+   },
+   "rank": 8176,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "ocorrido",
+   "pos": "n",
+   "gender": "m",
+   "ipa": "okoˈɾidu",
+   "gl": {
+    "vi": "sự cố",
+    "en": "incident",
+    "es": "incidente",
+    "pt": "ocorrido",
+    "fr": "incident",
+    "de": "Vorfall",
+    "id": "insiden",
+    "th": "เหตุการณ์",
+    "zh": "事件",
+    "ja": "出来事",
+    "ko": "사건",
+    "hi": "घटना",
+    "ar": "حادثة",
+    "ru": "инцидент",
+    "tr": "olay"
+   },
+   "ex": {
+    "pt": "O ocorrido foi inesperado.",
+    "en": "The incident was unexpected."
+   },
+   "rank": 8197,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "lixeira",
+   "pos": "n",
+   "gender": "f",
+   "ipa": "liˈʃeɾa",
+   "gl": {
+    "vi": "thùng rác",
+    "en": "trash can",
+    "es": "basurero",
+    "pt": "lixeira",
+    "fr": "poubelle",
+    "de": "Mülleimer",
+    "id": "tempat sampah",
+    "th": "ถังขยะ",
+    "zh": "垃圾箱",
+    "ja": "ごみ箱",
+    "ko": "쓰레기통",
+    "hi": "कचरा डिब्बा",
+    "ar": "سلة مهملات",
+    "ru": "мусорное ведро",
+    "tr": "çöp kutusu"
+   },
+   "ex": {
+    "pt": "Jogue o lixo na lixeira.",
+    "en": "Throw the trash in the trash can."
+   },
+   "rank": 8220,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "íris",
+   "pos": "n",
+   "gender": "f",
+   "ipa": "ˈiɾis",
+   "gl": {
+    "vi": "hoa iris, mắt",
+    "en": "iris (flower or eye part)",
+    "es": "íris",
+    "pt": "íris",
+    "fr": "iris",
+    "de": "Iris",
+    "id": "iris",
+    "th": "ดอกไอริส",
+    "zh": "虹膜",
+    "ja": "アイリス",
+    "ko": "아이리스",
+    "hi": "आइरिस",
+    "ar": "قزحية",
+    "ru": "ирис",
+    "tr": "iris"
+   },
+   "ex": {
+    "pt": "A íris da flor é vermelha.",
+    "en": "The iris of the flower is red."
+   },
+   "rank": 8450,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "spot": true
+   }
+  },
+  {
+   "word": "áudio",
+   "pos": "n",
+   "gender": "m",
+   "ipa": "ˈawdiu",
+   "gl": {
+    "vi": "âm thanh",
+    "en": "audio",
+    "es": "audio",
+    "pt": "áudio",
+    "fr": "audio",
+    "de": "Audio",
+    "id": "audio",
+    "th": "เสียง",
+    "zh": "音频",
+    "ja": "オーディオ",
+    "ko": "오디오",
+    "hi": "ऑडियो",
+    "ar": "صوت",
+    "ru": "аудио",
+    "tr": "ses"
+   },
+   "ex": {
+    "pt": "O áudio do vídeo está claro.",
+    "en": "The audio of the video is clear."
+   },
+   "rank": 8470,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "evacuação",
+   "pos": "n",
+   "gender": "f",
+   "ipa": "evakuˈasɐ̃w",
+   "gl": {
+    "vi": "di tản, sơ tán",
+    "en": "evacuation",
+    "es": "evacuación",
+    "pt": "evacuação",
+    "fr": "évacuation",
+    "de": "Evakuierung",
+    "id": "evakuasi",
+    "th": "การอพยพ",
+    "zh": "疏散",
+    "ja": "避難",
+    "ko": "대피",
+    "hi": "निर्वासन",
+    "ar": "إخلاء",
+    "ru": "эвакуация",
+    "tr": "tahliye"
+   },
+   "ex": {
+    "pt": "A evacuação do prédio foi rápida.",
+    "en": "The evacuation of the building was quick."
+   },
+   "rank": 8507,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "congelar",
+   "pos": "v",
+   "ipa": "kõʒeˈlaʁ",
+   "gl": {
+    "vi": "đông lạnh",
+    "en": "to freeze",
+    "es": "congelar",
+    "pt": "congelar",
+    "fr": "geler",
+    "de": "einfrieren",
+    "id": "membekukan",
+    "th": "แช่แข็ง",
+    "zh": "冻结",
+    "ja": "凍らせる",
+    "ko": "얼리다",
+    "hi": "जमाना",
+    "ar": "يتجمد",
+    "ru": "замораживать",
+    "tr": "dondurmak"
+   },
+   "ex": {
+    "pt": "Vamos congelar a água.",
+    "en": "We will freeze the water."
+   },
+   "rank": 8808,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "açougueiro",
+   "pos": "n",
+   "gender": "m",
+   "ipa": "asoˈɡejɾu",
+   "gl": {
+    "vi": "thợ thịt",
+    "en": "butcher",
+    "es": "carnicero",
+    "pt": "açougueiro",
+    "fr": "boucher",
+    "de": "Metzger",
+    "id": "tukang daging",
+    "th": "คนขายเนื้อ",
+    "zh": "屠夫",
+    "ja": "肉屋",
+    "ko": "정육점 주인",
+    "hi": "कसाई",
+    "ar": "جزار",
+    "ru": "мясник",
+    "tr": "kasap"
+   },
+   "ex": {
+    "pt": "O açougueiro corta a carne.",
+    "en": "The butcher cuts the meat."
+   },
+   "rank": 9095,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  }
+ ]
+}

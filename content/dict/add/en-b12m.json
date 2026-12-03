@@ -1,0 +1,752 @@
+{
+ "fertility": {
+  "mis": [
+   {
+    "w": "The fertility rate are falling in many countries.",
+    "r": "The fertility rate is falling in many countries.",
+    "why": "The subject is the singular noun rate, so the verb must be is."
+   },
+   {
+    "w": "The soil is very fertility.",
+    "r": "The soil is very fertile.",
+    "why": "After be and very you need the adjective fertile; fertility is a noun."
+   }
+  ],
+  "u": "Fertility is the ability of a woman, an animal or the land to produce young or crops. It is uncountable and appears in medical, farming and population contexts: fertility treatment, the fertility rate, soil fertility. The adjective is fertile, and the opposite noun is infertility. Fertility rate means the average number of children per woman, so it is a statistic rather than a feeling. It is also used for ancient symbols and festivals."
+ },
+ "fiber": {
+  "mis": [
+   {
+    "w": "Oats contain many fibers.",
+    "r": "Oats contain a lot of fiber.",
+    "why": "In the food sense, fiber is uncountable and cannot take a plural."
+   },
+   {
+    "w": "I eat more fiber to help my digest.",
+    "r": "I eat more fiber to help my digestion.",
+    "why": "After my you need the noun digestion; digest is a verb."
+   }
+  ],
+  "u": "Fiber has two main meanings. In food it is the uncountable part of plants that your body cannot digest but needs for a healthy gut: whole grains are high in fiber. It can also be a thin thread of material, as in cotton, wool or glass fibers, and then it is countable. Fiber optic cables carry internet signals. British spelling is fibre, and in diet talk, roughage is an older word."
+ },
+ "fluid": {
+  "mis": [
+   {
+    "w": "Fluids is important when you are ill.",
+    "r": "Fluids are important when you are ill.",
+    "why": "Fluids is plural here, so the verb must be are."
+   },
+   {
+    "w": "He speaks fluid English.",
+    "r": "He speaks fluent English.",
+    "why": "Fluid describes liquids or smooth movement; for language ability use fluent."
+   }
+  ],
+  "u": "Fluid as a noun means any substance that flows, which includes liquids and gases, though in daily speech people mostly mean liquids. It is common in medicine and engineering: body fluids, brake fluid, intravenous fluids. Use it countably for kinds of fluid, and uncountably in phrases like retain fluid. It is more technical than liquid. As an adjective, fluid also describes smooth movement or changeable plans."
+ },
+ "flywheel": {
+  "mis": [
+   {
+    "w": "The engine uses a fly wheel to run smoothly.",
+    "r": "The engine uses a flywheel to run smoothly.",
+    "why": "Flywheel is written as one word."
+   },
+   {
+    "w": "A flywheel store energy as it spins.",
+    "r": "A flywheel stores energy as it spins.",
+    "why": "The singular subject needs the verb ending -s."
+   }
+  ],
+  "u": "A flywheel is a heavy wheel on a shaft whose rotation stores energy and keeps a machine running at an even speed, even when the power input changes. It is found in car engines, presses and some energy storage systems. The mass is on the rim, so it resists changes in speed. In business writing, the flywheel effect describes momentum that builds as growth feeds more growth."
+ },
+ "folktale": {
+  "mis": [
+   {
+    "w": "My grandmother told me many folktale.",
+    "r": "My grandmother told me many folktales.",
+    "why": "Folktale is countable and needs -s after many."
+   },
+   {
+    "w": "This folktale is based of a true story.",
+    "r": "This folktale is based on a true story.",
+    "why": "Based takes on, not of."
+   }
+  ],
+  "u": "A folktale is a traditional story passed from person to person by speech before it was written down, often with simple characters, a lesson or magic. Its author is unknown and many versions exist. It is broader than a fairy tale, which usually has magic and a happy ending, and a fable, which uses animals to teach a moral. Folktale can be written folk tale, and you tell or retell one."
+ },
+ "footnote": {
+  "mis": [
+   {
+    "w": "See the footnote in page 5.",
+    "r": "See the footnote on page 5.",
+    "why": "With a page number use on, not in."
+   },
+   {
+    "w": "Please give the source on a foot note.",
+    "r": "Please give the source in a footnote.",
+    "why": "Footnote is one word, and a source is given in a footnote."
+   }
+  ],
+  "u": "A footnote is a short note at the bottom of a page that adds information or gives a source, usually linked by a small number in the text. If notes are collected at the end of a chapter or book, they are endnotes. It is common in academic writing. Figuratively, a footnote to history is a minor event of little importance that is only remembered briefly. It is also a verb, though rarely."
+ },
+ "forestry": {
+  "mis": [
+   {
+    "w": "My brother works in a forestry.",
+    "r": "My brother works in forestry.",
+    "why": "Forestry is an uncountable field and takes no article."
+   },
+   {
+    "w": "She studies the forestry of this region.",
+    "r": "She studies the forests of this region.",
+    "why": "Forestry is the science or industry, not the trees themselves."
+   }
+  ],
+  "u": "Forestry is the science, practice and business of planting, managing and caring for forests, often to produce timber. It is uncountable and names a field of work: she has a degree in forestry. It is not the same as forest, which is the area of trees. Modern forestry also covers sustainability and wildlife. Silviculture is a narrower technical term that focuses on growing the trees."
+ },
+ "garish": {
+  "mis": [
+   {
+    "w": "The room has a garishly decor.",
+    "r": "The room has a garish decor.",
+    "why": "Before a noun you need the adjective garish, not the adverb garishly."
+   },
+   {
+    "w": "She wore a garrish red dress.",
+    "r": "She wore a garish red dress.",
+    "why": "Garish is spelled with one r."
+   }
+  ],
+  "u": "Garish means unpleasantly bright, showy or colourful in a way that looks cheap. It is critical: the speaker is saying that the colours or decoration are too much and lack taste. It is stronger than bright and a little more formal than flashy. Gaudy is almost the same. A garish tie, wallpaper or neon sign are typical examples. The adverb is garishly and the noun is garishness."
+ },
+ "generalize": {
+  "mis": [
+   {
+    "w": "It is not good to generalize on a few cases.",
+    "r": "It is not good to generalize from a few cases.",
+    "why": "You generalize from evidence; on is not used here."
+   },
+   {
+    "w": "People often generalizing about teenagers.",
+    "r": "People often generalize about teenagers.",
+    "why": "After often, a present simple verb is needed, not -ing."
+   }
+  ],
+  "u": "To generalize is to draw a broad statement from a few examples, which can be useful or unfair. The common pattern is generalize from some evidence to a wider group, or generalize about a topic: it is wrong to generalize about all teenagers. In research, results generalize when they apply beyond the sample. Overgeneralize implies the claim is too broad. British spelling is generalise, and the noun is generalization."
+ },
+ "geophysical": {
+  "mis": [
+   {
+    "w": "They did a geophysics survey.",
+    "r": "They did a geophysical survey.",
+    "why": "Before a noun you need the adjective geophysical, not the noun geophysics."
+   },
+   {
+    "w": "They made a geophysical map of the country's rivers and cities.",
+    "r": "They made a geographical map of the country's rivers and cities.",
+    "why": "Geophysical relates to the physics of the Earth; geographical relates to places and maps."
+   }
+  ],
+  "u": "Geophysical is an adjective for anything connected with geophysics, the physics of the Earth, such as earthquakes, magnetism, gravity and the structure of rock. It is a technical word used in science and engineering, as in a geophysical survey that locates oil, water or buried remains without digging. It is not the same as geographical, which concerns places and maps. The noun is geophysics."
+ },
+ "glasshouse": {
+  "mis": [
+   {
+    "w": "People who live in glass house should not throw stones.",
+    "r": "People who live in glass houses should not throw stones.",
+    "why": "The proverb uses glass houses in the plural."
+   },
+   {
+    "w": "We grow tomatoes at the glasshouse in winter.",
+    "r": "We grow tomatoes in a glasshouse in winter.",
+    "why": "Use in for plants growing inside a building."
+   }
+  ],
+  "u": "A glasshouse is a building made mostly of glass in which plants are grown in controlled warmth. In British English it is often a synonym of greenhouse, though it may suggest a larger or commercial structure. Glasshouse crops include tomatoes and flowers. A conservatory is attached to a home and used as a room. It sounds more technical or horticultural than greenhouse in everyday speech."
+ },
+ "globalization": {
+  "mis": [
+   {
+    "w": "The globalization make jobs move abroad.",
+    "r": "Globalization makes jobs move abroad.",
+    "why": "It is an uncountable subject with no article and takes a singular verb with -s."
+   },
+   {
+    "w": "Many companies benefit from the globalize.",
+    "r": "Many companies benefit from globalization.",
+    "why": "After the preposition from, you need the noun globalization."
+   }
+  ],
+  "u": "Globalization is the process by which trade, technology, ideas and culture connect countries, so that local events affect the whole world. It is uncountable and appears in economics and politics: the effects of globalization, globalization and inequality. It is not a simple good or bad word; writers use it to praise open markets or to warn about job losses. British spelling is globalisation, and the verb is globalize."
+ },
+ "glossary": {
+  "mis": [
+   {
+    "w": "The book has a glossary in the end.",
+    "r": "The book has a glossary at the end.",
+    "why": "The fixed phrase is at the end."
+   },
+   {
+    "w": "Look up in the glossary the word.",
+    "r": "Look the word up in the glossary.",
+    "why": "The word must come between look and up, or after up as look up the word."
+   }
+  ],
+  "u": "A glossary is an alphabetical list of specialised or difficult words with short explanations, usually at the end of a book, report or website. It is narrower than a dictionary, which covers a whole language, because it deals only with one text or subject. Readers consult a glossary when they meet unfamiliar technical terms. The plural is glossaries, and the related word gloss means a brief explanation of a single term."
+ },
+ "goat": {
+  "mis": [
+   {
+    "w": "We bought two goat.",
+    "r": "We bought two goats.",
+    "why": "A plural count noun needs -s."
+   },
+   {
+    "w": "The goat give us milk every day.",
+    "r": "The goat gives us milk every day.",
+    "why": "A singular subject needs the verb ending -s."
+   }
+  ],
+  "u": "A goat is a hardy farm animal with horns that is kept for its milk, meat and wool, and it is known for climbing and eating almost anything. A male is a billy goat and a female is a nanny goat; a young one is a kid. Goat is also the meat, as in goat curry, which is uncountable. In sport, GOAT is slang for the greatest of all time."
+ },
+ "grasp": {
+  "mis": [
+   {
+    "w": "I cannot grasp to the meaning of this word.",
+    "r": "I cannot grasp the meaning of this word.",
+    "why": "Grasp takes a direct object, with no to."
+   },
+   {
+    "w": "She grasped the rope tightly and understanding the idea.",
+    "r": "She grasped the rope tightly and understood the idea.",
+    "why": "Parallel verbs need the same past tense form."
+   }
+  ],
+  "u": "Grasp means to take hold of something firmly, and in the second sense to understand it, especially an idea that is not easy. It is more formal than get, and slightly stronger than understand because it suggests catching the main point. It collocates with concept, idea and situation. As a noun, a firm grasp of grammar means a secure understanding, and beyond my grasp means too hard for me."
+ },
+ "gross": {
+  "mis": [
+   {
+    "w": "My gross salary is 3,000 after tax is taken out.",
+    "r": "My net salary is 3,000 after tax is taken out.",
+    "why": "Gross is the amount before tax; net is what remains after tax."
+   },
+   {
+    "w": "The company reported a gross of profit.",
+    "r": "The company reported a gross profit.",
+    "why": "Gross is an adjective and sits before the noun."
+   }
+  ],
+  "u": "As a business adjective, gross means total before deductions, such as tax or costs, as in gross income and gross profit. Its opposite is net. It also appears in gross domestic product and gross weight, which includes packaging. In casual speech, gross means disgusting, as in that smell is gross. In law, gross negligence is very serious carelessness. Context decides the meaning."
+ },
+ "haggle": {
+  "mis": [
+   {
+    "w": "She haggled the seller about the price.",
+    "r": "She haggled with the seller over the price.",
+    "why": "Haggle takes with for the person and over or about for the matter."
+   },
+   {
+    "w": "It is rude to haggling in a supermarket.",
+    "r": "It is rude to haggle in a supermarket.",
+    "why": "After to the verb stays in base form."
+   }
+  ],
+  "u": "To haggle is to argue about a price or terms, usually in a market or with a seller, until both sides accept a deal. It is common in street markets and when buying second-hand items. It can sound slightly negative when it means arguing over small amounts. Bargain is nearly the same in this sense, while negotiate is more formal and fits business or politics."
+ },
+ "halfway": {
+  "mis": [
+   {
+    "w": "We stopped at the halfway of the road.",
+    "r": "We stopped halfway along the road.",
+    "why": "Halfway here is an adverb with no article."
+   },
+   {
+    "w": "She left the film in halfway.",
+    "r": "She left the film halfway through.",
+    "why": "The expression is halfway through, with no in."
+   }
+  ],
+  "u": "Halfway means at the middle point between two places, times or stages: halfway to the coast, halfway through the film. It is an adverb, and also an adjective before a noun, as in a halfway house. Meet someone halfway means to compromise. Midway is more formal and often used in writing, and partway means some of the distance only. It has no article."
+ },
+ "hallucinogenic": {
+  "mis": [
+   {
+    "w": "The doctor warned about the hallucinogen effects.",
+    "r": "The doctor warned about the hallucinogenic effects.",
+    "why": "Before a noun you need the adjective hallucinogenic."
+   },
+   {
+    "w": "They sell a halucinogenic drug.",
+    "r": "They sell a hallucinogenic drug.",
+    "why": "Hallucinogenic has a double l."
+   }
+  ],
+  "u": "Hallucinogenic describes a substance that makes people see, hear or feel things that are not really there, such as certain mushrooms or drugs. It is used mainly in medical, legal and scientific contexts and is neutral rather than judgemental. The noun is hallucinogen, and a hallucination is the experience itself. Psychedelic is close but often refers to the altered state or to culture linked with it."
+ },
+ "hedgehog": {
+  "mis": [
+   {
+    "w": "I saw two hedgehogs. They are a nocturnal animals.",
+    "r": "I saw two hedgehogs. They are nocturnal animals.",
+    "why": "A plural noun takes no article before nocturnal."
+   },
+   {
+    "w": "A hedgehog protect itself by curling up.",
+    "r": "A hedgehog protects itself by curling up.",
+    "why": "The singular subject needs the verb ending -s."
+   }
+  ],
+  "u": "A hedgehog is a small nocturnal mammal covered with sharp spines, which rolls into a ball when threatened. It eats insects, worms and slugs and is often welcomed in gardens. The plural is hedgehogs. It is not a porcupine, which is a larger rodent with longer quills. Hedgehogs hibernate in cold regions. Some people keep a smaller African species as a pet."
+ },
+ "hemorrhoid": {
+  "mis": [
+   {
+    "w": "He has a hemorrhoids.",
+    "r": "He has hemorrhoids.",
+    "why": "The condition is normally named in the plural, with no article."
+   },
+   {
+    "w": "He suffers hemorrhoids since last year.",
+    "r": "He has suffered from hemorrhoids since last year.",
+    "why": "Suffer needs from, and since needs a perfect tense."
+   }
+  ],
+  "u": "Hemorrhoids are swollen veins in or around the anus that can itch, hurt or bleed, often linked with constipation, straining or pregnancy. The word is usually plural, though a single swollen vein can be called a hemorrhoid. British spelling is haemorrhoid, and in everyday British speech people say piles. It is a medical term, so it is used by doctors, in pharmacies and in health advice."
+ },
+ "heraldic": {
+  "mis": [
+   {
+    "w": "The castle has many heraldry symbols.",
+    "r": "The castle has many heraldic symbols.",
+    "why": "Before a noun use the adjective heraldic, not heraldry."
+   },
+   {
+    "w": "He studies heraldric symbols.",
+    "r": "He studies heraldic symbols.",
+    "why": "There is no r before ic in heraldic."
+   }
+  ],
+  "u": "Heraldic is an adjective describing anything connected with heraldry, the system of coats of arms, shields, crests and symbols used by families, cities and institutions. You find it in history, art and design: a heraldic lion, heraldic colours. It is a specialist, formal word. The noun is heraldry, and a person who studies or designs arms is a herald or heraldist."
+ },
+ "historically": {
+  "mis": [
+   {
+    "w": "Historical, the town depended on fishing.",
+    "r": "Historically, the town depended on fishing.",
+    "why": "A sentence adverb needs the -ly form, not the adjective."
+   },
+   {
+    "w": "It was a historically accuracy film.",
+    "r": "It was a historically accurate film.",
+    "why": "Before the adjective accurate you need an adverb, and accuracy is a noun."
+   }
+  ],
+  "u": "Historically is an adverb with two uses: looking at the past, as in historically, the region exported wool, and in a historical way, as in a historically accurate film. It often opens a sentence to introduce a pattern that may have changed. It also means in the whole of recorded history: historically low rates. Do not confuse it with historic, which means important in history."
+ },
+ "horsepower": {
+  "mis": [
+   {
+    "w": "The car has 200 horsepowers.",
+    "r": "The car has 200 horsepower.",
+    "why": "Horsepower does not change in the plural after a number."
+   },
+   {
+    "w": "It is a 200-horsepowers engine.",
+    "r": "It is a 200-horsepower engine.",
+    "why": "A compound modifier before a noun stays singular."
+   }
+  ],
+  "u": "Horsepower is a unit that measures the power of an engine, equal to about 746 watts in the mechanical sense. It stays the same in the plural: a 300 horsepower engine. The abbreviation hp is common in car and machine specifications. It is used loosely for power in general, as in the brain horsepower of a team. Brake horsepower is measured at the engine shaft."
+ },
+ "humanitarianism": {
+  "mis": [
+   {
+    "w": "He is a famous humanitarianism.",
+    "r": "He is a famous humanitarian.",
+    "why": "The person is a humanitarian; humanitarianism is the belief."
+   },
+   {
+    "w": "The humanitarianism aid arrived yesterday.",
+    "r": "The humanitarian aid arrived yesterday.",
+    "why": "Before aid use the adjective humanitarian."
+   }
+  ],
+  "u": "Humanitarianism is the belief that people should work to improve the welfare of others and reduce suffering, especially in disasters, wars and poverty. It names the principle or movement, so it is uncountable. A person who acts on it is a humanitarian, and the adjective humanitarian describes aid or a crisis. It is broader and more organised than charity, and differs from humanism, a philosophy."
+ },
+ "hurriedly": {
+  "mis": [
+   {
+    "w": "He did his homework hurried.",
+    "r": "He did his homework hurriedly.",
+    "why": "To describe how an action is done, use the adverb hurriedly."
+   },
+   {
+    "w": "She hurry packed her bags.",
+    "r": "She hurriedly packed her bags.",
+    "why": "Before a verb you need an adverb, ending in -ly."
+   }
+  ],
+  "u": "Hurriedly means in a hurry, with fast and sometimes careless movement, and it often suggests the action was not done carefully: a hurriedly written note. It goes before the verb or at the end of a clause. Hastily is more formal and stresses a lack of thought, while quickly is neutral. The adjective is hurried, and the spelling changes y to i, so hurry becomes hurriedly."
+ },
+ "hypocrisy": {
+  "mis": [
+   {
+    "w": "It was a hypocrisy to criticize others.",
+    "r": "It was hypocrisy to criticize others.",
+    "why": "Hypocrisy is normally uncountable and has no article."
+   },
+   {
+    "w": "He is full of hypocrite.",
+    "r": "He is full of hypocrisy.",
+    "why": "After full of use the noun hypocrisy; a hypocrite is the person."
+   }
+  ],
+  "u": "Hypocrisy is saying you hold certain values or standards while behaving in the opposite way, such as a politician who condemns waste but spends public money freely. It is uncountable and strongly critical. The person is a hypocrite and the adjective is hypocritical. It is not merely lying: it involves claiming moral superiority. Accuse someone of hypocrisy is a common pattern."
+ },
+ "hypocritical": {
+  "mis": [
+   {
+    "w": "You are hypocrisy when you say that.",
+    "r": "You are hypocritical when you say that.",
+    "why": "After be use the adjective hypocritical."
+   },
+   {
+    "w": "It is hypocritical for him criticize me.",
+    "r": "It is hypocritical of him to criticize me.",
+    "why": "With adjectives of character, use of him to do."
+   }
+  ],
+  "u": "Hypocritical describes a person or behavior that claims one set of standards but follows another, so it is a strong criticism. The pattern it is hypocritical of someone to do something is common, and you can say that something sounds hypocritical when words and actions do not match. It is stronger than inconsistent, because it suggests a lack of honesty. The noun is hypocrisy."
+ },
+ "imaginary": {
+  "mis": [
+   {
+    "w": "She has an imagination friend.",
+    "r": "She has an imaginary friend.",
+    "why": "Before friend you need the adjective imaginary."
+   },
+   {
+    "w": "The danger was imaginative, not real.",
+    "r": "The danger was imaginary, not real.",
+    "why": "Imaginative means creative, while imaginary means unreal."
+   }
+  ],
+  "u": "Imaginary describes something that exists only in the mind, not in reality: an imaginary friend, an imaginary line. It is neutral and may be used for harmless fantasy or, with a critical tone, for fears that have no basis. Do not confuse it with imaginative, which means full of creative ideas, or imagined. In maths, imaginary numbers are square roots of negative numbers."
+ },
+ "immunodeficiency": {
+  "mis": [
+   {
+    "w": "He suffers from immunodeficient.",
+    "r": "He suffers from immunodeficiency.",
+    "why": "After from you need the noun immunodeficiency, not the adjective."
+   },
+   {
+    "w": "People with immunodeficiency are easy infectious.",
+    "r": "People with immunodeficiency are prone to infections.",
+    "why": "Prone to takes a noun; infectious describes a disease that spreads."
+   }
+  ],
+  "u": "Immunodeficiency is a medical condition in which the immune system is weak or missing, so the body has difficulty fighting infections. It may be present from birth, called primary, or caused by disease or drugs, called secondary. HIV leads to the acquired form. It is a technical term in medicine and biology, and the adjective immunodeficient describes patients. Immunocompromised is also common."
+ },
+ "immunological": {
+  "mis": [
+   {
+    "w": "The immunology response was strong.",
+    "r": "The immunological response was strong.",
+    "why": "Before a noun use the adjective immunological, not the field name."
+   },
+   {
+    "w": "He works in immunological at the hospital.",
+    "r": "He works in immunology at the hospital.",
+    "why": "The field of study is the noun immunology."
+   }
+  ],
+  "u": "Immunological is an adjective meaning connected with immunology, the study of the immune system and how the body defends itself. It is used in medicine and biology for terms such as immunological response, immunological memory and immunological tests. It is a formal, technical word. The noun is immunology and a specialist is an immunologist. The shorter immune is used for people or cells."
+ },
+ "importantly": {
+  "mis": [
+   {
+    "w": "The plan is cheap. Importantly than that, it is safe.",
+    "r": "The plan is cheap. More importantly, it is safe.",
+    "why": "The set phrase needs more or most before importantly."
+   },
+   {
+    "w": "It is importantly to check the date.",
+    "r": "It is important to check the date.",
+    "why": "After be use the adjective important, not the adverb."
+   }
+  ],
+  "u": "Importantly is mostly used as a sentence adverb to highlight a key point: more importantly, most importantly. It works like a signpost that moves a reader from a minor point to a major one. Some style guides prefer more important at the start of a sentence, but both are accepted. As a manner adverb it can mean pompously, as in he walked importantly into the room."
+ },
+ "impulse": {
+  "mis": [
+   {
+    "w": "I bought it by impulse.",
+    "r": "I bought it on impulse.",
+    "why": "The fixed phrase is on impulse."
+   },
+   {
+    "w": "She had an impulse of laughing.",
+    "r": "She had an impulse to laugh.",
+    "why": "Impulse takes to plus the base verb."
+   }
+  ],
+  "u": "An impulse is a sudden strong urge to do something without thinking. It is countable: resist the impulse, act on impulse. In shopping, an impulse buy is an unplanned purchase. It is stronger and more sudden than desire. In science, an impulse is also a short electrical signal travelling along a nerve. It sounds neutral, though people usually warn against acting on impulse."
+ },
+ "incestuous": {
+  "mis": [
+   {
+    "w": "The law bans incest marriages.",
+    "r": "The law bans incestuous marriages.",
+    "why": "Before a noun use the adjective incestuous, not the noun incest."
+   },
+   {
+    "w": "It was an incestious relationship.",
+    "r": "It was an incestuous relationship.",
+    "why": "The adjective is spelled incestuous."
+   }
+  ],
+  "u": "Incestuous describes sexual relations between close relatives, which is illegal and taboo in most societies, and it appears in legal, historical and clinical writing. Figuratively it criticises a group that is too closely connected, such as an incestuous business world where the same people always help each other. The noun is incest. It is a heavy word that should be used with care."
+ },
+ "incomprehensible": {
+  "mis": [
+   {
+    "w": "The instructions were incomprehensible for me.",
+    "r": "The instructions were incomprehensible to me.",
+    "why": "Incomprehensible takes to for the person who cannot understand."
+   },
+   {
+    "w": "It was a very incomprehension speech.",
+    "r": "It was a very incomprehensible speech.",
+    "why": "After very you need the adjective."
+   }
+  ],
+  "u": "Incomprehensible means impossible or extremely hard to understand, whether because it is too complex, badly expressed or foreign: an incomprehensible set of instructions. The common pattern is incomprehensible to someone. It is stronger than confusing and is typically used with absolutely or utterly. Unintelligible mainly concerns speech or writing that cannot be made out. The noun is incomprehension."
+ },
+ "inconceivable": {
+  "mis": [
+   {
+    "w": "It is inconceivable that he is lying yesterday.",
+    "r": "It is inconceivable that he lied yesterday.",
+    "why": "Keep the tense consistent with the time word."
+   },
+   {
+    "w": "It is inconceivable to think that she lied.",
+    "r": "It is inconceivable that she lied.",
+    "why": "Inconceivable is followed by a that clause; do not add to think."
+   }
+  ],
+  "u": "Inconceivable means so unlikely or strange that you cannot imagine or believe it: it is inconceivable that she lied. It is stronger than unlikely and works with a that clause or with to someone. It is formal and sometimes dramatic. Unthinkable has a similar sense and often suggests something too shocking to consider. The opposite is conceivable, which means possible to imagine."
+ },
+ "incumbent": {
+  "mis": [
+   {
+    "w": "The incumbent was lost the election.",
+    "r": "The incumbent lost the election.",
+    "why": "Use a simple past verb, not was plus the base."
+   },
+   {
+    "w": "It is incumbent to you to report it.",
+    "r": "It is incumbent on you to report it.",
+    "why": "The correct preposition is on."
+   }
+  ],
+  "u": "As a noun, an incumbent is the person who currently holds an office, usually in an election: the incumbent senator seeking re-election. Incumbents often have an advantage because they are known. As a formal adjective it means necessary as a duty: it is incumbent on you to report it. It is the opposite of challenger. A company already leading its market can also be called an incumbent."
+ },
+ "indifference": {
+  "mis": [
+   {
+    "w": "His indifference about the problem was clear.",
+    "r": "His indifference to the problem was clear.",
+    "why": "The usual preposition is to."
+   },
+   {
+    "w": "She answered with an indifference.",
+    "r": "She answered with indifference.",
+    "why": "It is uncountable and takes no article."
+   }
+  ],
+  "u": "Indifference is a lack of interest, concern or reaction, as when someone sees a problem and does nothing. It is uncountable and normally takes to: indifference to suffering. It is more neutral than apathy, which suggests a long-term lack of energy, and often sounds critical when it ignores other people. The adjective is indifferent. It does not mean difference."
+ },
+ "industrialization": {
+  "mis": [
+   {
+    "w": "The industrialization are changing the economy.",
+    "r": "Industrialization is changing the economy.",
+    "why": "The uncountable noun is singular and needs is."
+   },
+   {
+    "w": "Industry replaced farming after the industrialize.",
+    "r": "Industry replaced farming after industrialization.",
+    "why": "After a preposition use the noun industrialization."
+   }
+  ],
+  "u": "Industrialization is the process by which a country or region moves from mainly farming to factories and manufacturing, often with large changes in work, cities and pollution. It is uncountable: rapid industrialization, the industrialization of Europe. It is broader than industry and more specific than modernization. British spelling is industrialisation. The verb is industrialize and the adjective is industrial."
+ },
+ "inevitably": {
+  "mis": [
+   {
+    "w": "Inevitable, prices will rise.",
+    "r": "Inevitably, prices will rise.",
+    "why": "Use the adverb form for a comment on the whole sentence."
+   },
+   {
+    "w": "Change is inevitably.",
+    "r": "Change is inevitable.",
+    "why": "After be you need the adjective inevitable."
+   }
+  ],
+  "u": "Inevitably means in a way that cannot be avoided, so the result is certain given the circumstances: when costs rise, prices inevitably follow. It often introduces a predictable consequence at the start of a clause or before a verb. It sounds a little resigned. It is stronger than probably and more formal than naturally. The adjective is inevitable and the noun is inevitability."
+ },
+ "inexperienced": {
+  "mis": [
+   {
+    "w": "He is inexperience in cooking.",
+    "r": "He is inexperienced in cooking.",
+    "why": "After be and before in, you need the adjective."
+   },
+   {
+    "w": "The team is inexperienced of this work.",
+    "r": "The team is inexperienced in this work.",
+    "why": "The usual preposition is in or at."
+   }
+  ],
+  "u": "Inexperienced describes someone who has little practical knowledge or time spent doing something: an inexperienced teacher. It is milder than unskilled, because the person may learn quickly, and it is not insulting like amateur. It is often used with young, relatively or still. The preposition in introduces the field: inexperienced in management. The opposite is experienced and the noun is inexperience."
+ },
+ "infinite": {
+  "mis": [
+   {
+    "w": "The universe is infinitely.",
+    "r": "The universe is infinite.",
+    "why": "After be use the adjective infinite."
+   },
+   {
+    "w": "There are infinites ways to cook rice.",
+    "r": "There are infinite ways to cook rice.",
+    "why": "Adjectives do not take a plural -s."
+   }
+  ],
+  "u": "Infinite means without limits in size, number or time: infinite space, an infinite number of stars. In daily speech it is also used loosely for very great: infinite patience. The strict meaning is mathematical and absolute, so scientists use it with care. It is not the same as indefinite, which only means not fixed. The noun is infinity and the adverb is infinitely."
+ },
+ "inflationary": {
+  "mis": [
+   {
+    "w": "The inflation pressure is rising.",
+    "r": "The inflationary pressure is rising.",
+    "why": "Before pressure use the adjective inflationary."
+   },
+   {
+    "w": "An inflationery spiral worries economists.",
+    "r": "An inflationary spiral worries economists.",
+    "why": "The word ends in -ary."
+   }
+  ],
+  "u": "Inflationary is an economic adjective describing something that causes or is likely to cause inflation, a general rise in prices: inflationary pressures, an inflationary policy. It is used in finance and news reports. It does not describe prices already rising; that is inflation. The opposite is deflationary. It is also used to describe a cycle, such as an inflationary spiral where prices and wages chase each other."
+ },
+ "inorganic": {
+  "mis": [
+   {
+    "w": "Rocks are inorganics substances.",
+    "r": "Rocks are inorganic substances.",
+    "why": "Adjectives have no plural -s."
+   },
+   {
+    "w": "We buy inorganic vegetables because they have no pesticides.",
+    "r": "We buy organic vegetables because they have no pesticides.",
+    "why": "Inorganic means not from living things; vegetables grown without chemicals are organic."
+   }
+  ],
+  "u": "In chemistry, inorganic means not coming from living things and generally not containing carbon bonded to hydrogen, as in salt, metals and minerals. Inorganic chemistry is the study of such substances. In farming, inorganic fertilizer is man-made rather than natural. It is not the same as non-organic food, a phrase used in shopping. The opposite is organic. A few carbon compounds, like carbon dioxide, count as inorganic."
+ },
+ "inscrutable": {
+  "mis": [
+   {
+    "w": "His motives were inscrutable for me.",
+    "r": "His motives were inscrutable to me.",
+    "why": "The preposition is to."
+   },
+   {
+    "w": "She gave an inscrutably smile.",
+    "r": "She gave an inscrutable smile.",
+    "why": "Before the noun smile you need the adjective."
+   }
+  ],
+  "u": "Inscrutable describes a person, face or event that is impossible to read or understand because it shows no feeling or gives no clue. Typical nouns are face, expression, smile and ways: the judge remained inscrutable. It is literary and carries a sense of mystery. It is different from incomprehensible, which means too complex to understand. The adverb is inscrutably. It takes to for the observer."
+ },
+ "insightful": {
+  "mis": [
+   {
+    "w": "She gave an insight comment.",
+    "r": "She gave an insightful comment.",
+    "why": "Before comment you need the adjective insightful."
+   },
+   {
+    "w": "His speech was full of insightful.",
+    "r": "His speech was full of insight.",
+    "why": "After full of use the noun insight."
+   }
+  ],
+  "u": "Insightful describes a comment, article or person that shows a clear, deep understanding of a situation and notices what others miss. It is a clear compliment, common in reviews and feedback: an insightful analysis. It is warmer than clever and more specific than smart. The noun is insight, which may be countable in phrases such as valuable insights. The adverb is insightfully."
+ },
+ "instability": {
+  "mis": [
+   {
+    "w": "The country suffers from a political instable.",
+    "r": "The country suffers from political instability.",
+    "why": "After political you need the noun instability."
+   },
+   {
+    "w": "The instability are growing.",
+    "r": "The instability is growing.",
+    "why": "Uncountable nouns take a singular verb."
+   }
+  ],
+  "u": "Instability is a situation in which things are likely to change suddenly or collapse, such as a government, a market, a structure or a person's mood. It is mostly uncountable: political instability, economic instability, emotional instability. It is more general than unrest, which implies protests or violence. It is the noun for unstable and the opposite of stability."
+ },
+ "instantaneous": {
+  "mis": [
+   {
+    "w": "The result was instantaneously.",
+    "r": "The result was instantaneous.",
+    "why": "After be use the adjective."
+   },
+   {
+    "w": "I drink instantaneous coffee in the morning.",
+    "r": "I drink instant coffee in the morning.",
+    "why": "The product word is instant, not instantaneous."
+   }
+  ],
+  "u": "Instantaneous describes something that happens at once, with no noticeable delay: an instantaneous reaction. It is more technical than instant and often appears in physics and engineering, where instantaneous speed is speed at one moment. Instant is the ordinary word and also describes products such as instant coffee. The adverb is instantaneously. Nothing in physics is truly instantaneous, but the word suits almost immediate effects."
+ },
+ "instantaneously": {
+  "mis": [
+   {
+    "w": "The light travels instantaneous.",
+    "r": "The light travels instantaneously.",
+    "why": "A verb needs the adverb form."
+   },
+   {
+    "w": "He reacted instantaneous to the news.",
+    "r": "He reacted instantaneously to the news.",
+    "why": "Use the adverb with the verb reacted."
+   }
+  ],
+  "u": "Instantaneously means at the very same moment, without any delay: the message arrived instantaneously. It is longer and more technical than instantly and suits science, technology or dramatic descriptions. It modifies verbs, often respond, react or die. It is slightly formal and in everyday speech people prefer instantly or right away. The adjective is instantaneous."
+ },
+ "intensity": {
+  "mis": [
+   {
+    "w": "The storm lost its intense.",
+    "r": "The storm lost its intensity.",
+    "why": "After its you need the noun intensity."
+   },
+   {
+    "w": "The intensity of the colors are very strong.",
+    "r": "The intensity of the colors is very strong.",
+    "why": "The verb agrees with intensity, not with colors."
+   }
+  ],
+  "u": "Intensity is the quality of being very strong, deep or extreme: the intensity of the heat, a look of great intensity. It also names a measurable amount of light, sound or force. It is mostly uncountable and takes of for the thing measured, with adjectives like high, low or sudden. Strength is more general, and the adjective is intense. It can describe emotion as well as exercise."
+ }
+}

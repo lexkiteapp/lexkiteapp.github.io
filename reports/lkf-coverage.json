@@ -1,0 +1,110 @@
+{
+ "objectives": 585,
+ "cells": 36,
+ "cellsOk": 36,
+ "minCell": 16,
+ "objectivesUsed": 205,
+ "coverage": {
+  "grammar": {
+   "items": 112,
+   "tagged": 112,
+   "pct": 100
+  },
+  "reading": {
+   "items": 109,
+   "tagged": 105,
+   "pct": 96.3
+  },
+  "ielts-reading": {
+   "items": 22,
+   "tagged": 22,
+   "pct": 100
+  },
+  "ielts-listening": {
+   "items": 80,
+   "tagged": 80,
+   "pct": 100
+  },
+  "toeic-reading": {
+   "items": 30,
+   "tagged": 30,
+   "pct": 100
+  },
+  "toeic-listening": {
+   "items": 40,
+   "tagged": 40,
+   "pct": 100
+  },
+  "toeic-sw": {
+   "items": 190,
+   "tagged": 190,
+   "pct": 100
+  },
+  "toefl": {
+   "items": 322,
+   "tagged": 322,
+   "pct": 100
+  },
+  "writing-model": {
+   "items": 220,
+   "tagged": 220,
+   "pct": 100
+  },
+  "gt-letter": {
+   "items": 24,
+   "tagged": 24,
+   "pct": 100
+  },
+  "task1": {
+   "items": 60,
+   "tagged": 60,
+   "pct": 100
+  },
+  "writing-prompt": {
+   "items": 98,
+   "tagged": 98,
+   "pct": 100
+  },
+  "speaking": {
+   "items": 70,
+   "tagged": 70,
+   "pct": 100
+  },
+  "ideas": {
+   "items": 15,
+   "tagged": 15,
+   "pct": 100
+  },
+  "story": {
+   "items": 5,
+   "tagged": 5,
+   "pct": 100
+  },
+  "situation": {
+   "items": 40,
+   "tagged": 40,
+   "pct": 100
+  },
+  "call": {
+   "items": 60,
+   "tagged": 60,
+   "pct": 100
+  },
+  "roleplay": {
+   "items": 60,
+   "tagged": 60,
+   "pct": 100
+  },
+  "vocab": {
+   "items": 10662,
+   "tagged": 10662,
+   "pct": 100
+  }
+ },
+ "total": {
+  "items": 12219,
+  "tagged": 12215,
+  "pct": 100
+ },
+ "errors": 0
+}

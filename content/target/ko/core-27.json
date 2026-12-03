@@ -1,0 +1,355 @@
+{
+  "v": 1,
+  "tl": "ko",
+  "variant": "ko-KR",
+  "status": "reviewed",
+  "source": {
+    "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 ko_full",
+    "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/ko/ko_full.txt",
+    "license": "CC BY-SA 4.0 (dữ liệu) – chỉ dùng thứ hạng để chọn từ; ghi công trong spec"
+  },
+  "words": [
+    {
+      "word": "인터뷰",
+      "pos": "n",
+      "pron": "인터뷰",
+      "romaja": "inteobyu",
+      "topik": 2,
+      "ipa": "intʰʌbju",
+      "gl": {
+        "vi": "phỏng vấn",
+        "en": "interview",
+        "es": "entrevista",
+        "pt": "entrevista",
+        "fr": "entretien",
+        "de": "Interview",
+        "id": "wawancara",
+        "th": "สัมภาษณ์",
+        "zh": "采访",
+        "ja": "インタビュー",
+        "ko": "인터뷰",
+        "hi": "साक्षात्कार",
+        "ar": "مقابلة",
+        "ru": "интервью",
+        "tr": "röportaj"
+      },
+      "ex": {
+        "ko": "오늘 인터뷰를 했어요.",
+        "en": "I had an interview today."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "spot": true
+      },
+      "rank": 4428
+    },
+    {
+      "word": "동무",
+      "pos": "n",
+      "pron": "동무",
+      "romaja": "dongmu",
+      "topik": 3,
+      "hanja": "同務",
+      "ipa": "toŋmu",
+      "gl": {
+        "en": "friend; comrade",
+        "es": "amigo; camarada",
+        "pt": "amigo; camarada",
+        "fr": "ami; camarade",
+        "de": "Freund; Kamerad",
+        "vi": "bạn; đồng chí",
+        "id": "teman; rekan",
+        "th": "เพื่อน; เพื่อนร่วมงาน",
+        "zh": "同志",
+        "ja": "友達; 同志",
+        "ko": "동무",
+        "hi": "मित्र; साथी",
+        "ar": "صديق; رفيق",
+        "ru": "друг; товарищ",
+        "tr": "arkadaş; yoldaş"
+      },
+      "ex": {
+        "ko": "동무와 같이 갔어요.",
+        "en": "I went together with my friend."
+      },
+      "rank": 8068,
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "word": "처음",
+      "pos": "n",
+      "pron": "처음",
+      "romaja": "cheoeum",
+      "topik": 1,
+      "ipa": "tɕʰʌɯm",
+      "gl": {
+        "vi": "đầu tiên",
+        "en": "first",
+        "es": "primero",
+        "pt": "primeiro",
+        "fr": "premier",
+        "de": "erste",
+        "id": "pertama",
+        "th": "แรก",
+        "zh": "第一次",
+        "ja": "最初",
+        "ko": "처음",
+        "hi": "पहला",
+        "ar": "أول",
+        "ru": "первый",
+        "tr": "ilk"
+      },
+      "ex": {
+        "ko": "처음이에요.",
+        "en": "It's my first time."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 8822
+    },
+    {
+      "word": "마구",
+      "pos": "adv",
+      "pron": "마구",
+      "romaja": "magu",
+      "topik": 2,
+      "ipa": "maɡu",
+      "gl": {
+        "vi": "bừa bãi; tùy tiện",
+        "en": "recklessly",
+        "es": "desenfrenadamente",
+        "pt": "desenfreado",
+        "fr": "à tout va",
+        "de": "rücksichtslos",
+        "id": "secara liar",
+        "th": "อย่างรุนแรง",
+        "zh": "胡乱",
+        "ja": "むやみに",
+        "ko": "마구",
+        "hi": "बेतहाशा",
+        "ar": "بشكل متهور",
+        "ru": "безрассудно",
+        "tr": "deli bir şekilde"
+      },
+      "ex": {
+        "ko": "그는 마구 웃었어요.",
+        "en": "He laughed uncontrollably."
+      },
+      "rank": 9482,
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "word": "취향",
+      "pos": "n",
+      "pron": "취향",
+      "romaja": "chwihyang",
+      "topik": 2,
+      "hanja": "嗜好",
+      "ipa": "tɕʰɥihjaŋ",
+      "gl": {
+        "vi": "sở thích",
+        "en": "taste",
+        "es": "gusto",
+        "pt": "gosto",
+        "fr": "goût",
+        "de": "Geschmack",
+        "id": "selera",
+        "th": "รสนิยม",
+        "zh": "口味",
+        "ja": "嗜好",
+        "ko": "취향",
+        "hi": "रुचि",
+        "ar": "ذوق",
+        "ru": "вкус",
+        "tr": "zevk"
+      },
+      "ex": {
+        "ko": "그 사람은 음악 취향이 달라요.",
+        "en": "That person's music taste is different."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 9692
+    },
+    {
+      "word": "시내",
+      "pos": "n",
+      "pron": "시내",
+      "romaja": "sinae",
+      "topik": 2,
+      "hanja": "市內",
+      "ipa": "ɕinɛ",
+      "gl": {
+        "vi": "trung tâm thành phố",
+        "en": "downtown",
+        "es": "centro",
+        "pt": "centro",
+        "fr": "centre-ville",
+        "de": "Innenstadt",
+        "id": "pusat kota",
+        "th": "ใจกลางเมือง",
+        "zh": "市内",
+        "ja": "市内",
+        "ko": "시내",
+        "hi": "शहर का केंद्र",
+        "ar": "وسط المدينة",
+        "ru": "центр города",
+        "tr": "şehir merkezi"
+      },
+      "ex": {
+        "ko": "우리는 시내에 갔어요.",
+        "en": "We went downtown."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 9725
+    },
+    {
+      "word": "현금",
+      "pos": "n",
+      "pron": "현금",
+      "romaja": "hyeongeum",
+      "topik": 2,
+      "hanja": "現金",
+      "ipa": "hjʌnɡɯm",
+      "gl": {
+        "vi": "tiền mặt",
+        "en": "cash",
+        "es": "efectivo",
+        "pt": "dinheiro",
+        "fr": "argent liquide",
+        "de": "Bargeld",
+        "id": "uang tunai",
+        "th": "เงินสด",
+        "zh": "现金",
+        "ja": "現金",
+        "ko": "현금",
+        "hi": "नकद",
+        "ar": "نقد",
+        "ru": "наличные",
+        "tr": "nakit"
+      },
+      "ex": {
+        "ko": "그는 현금을 많이 가지고 있어요.",
+        "en": "He has a lot of cash."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 9740
+    },
+    {
+      "word": "애완동물",
+      "pos": "n",
+      "pron": "애완동물",
+      "romaja": "aewandongmul",
+      "topik": 2,
+      "ipa": "ɛwandoŋmul",
+      "gl": {
+        "ko": "애완동물",
+        "en": "pet",
+        "es": "mascota",
+        "pt": "animal de estimação",
+        "fr": "animal de compagnie",
+        "de": "Haustier",
+        "id": "peliharaan",
+        "th": "สัตว์เลี้ยง",
+        "zh": "宠物",
+        "ja": "ペット",
+        "hi": "पालतू जानवर",
+        "ar": "حيوان أليف",
+        "ru": "домашнее животное",
+        "tr": "evcil hayvan",
+        "vi": "động vật nuôi"
+      },
+      "ex": {
+        "ko": "우리 집에 애완동물이 있어요.",
+        "en": "We have a pet at home."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "fixed": "openai/gpt-oss-120b"
+      },
+      "rank": 10425
+    }
+  ]
+}
