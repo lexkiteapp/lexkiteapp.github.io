@@ -1,0 +1,149 @@
+{
+ "_doc": "Luyện Reading theo dạng câu hỏi (#/rtype, cờ ux1) – d do web/js/rtype-hub.js dựng từ window.READTESTS (đếm câu/nhóm theo dạng) + state.game.rtype (tỉ lệ đúng): lời khuyên thứ tự luyện + liên kết #/qstats, mỗi dạng một thẻ (đã đạt 75% · gợi ý tiếp theo · chưa làm · đang luyện) → #/rtype/<dạng>. Thẻ khóa của mẫu (app không khóa dạng) + dòng nhịp đọc (không có số liệu) bỏ; đầu trang Stitch = thanh trên chung.",
+ "remove": [
+  ":scope > main > div:nth-child(2) > footer",
+  ":scope > main > header"
+ ],
+ "swap": {
+  "max-w-[390px]": "",
+  "min-h-screen": "min-h-0",
+  "border-dashed": "border-transparent",
+  "fill-icon": ""
+ },
+ "cls": {
+  ":scope": {
+   "justify-center": "'flex-col'"
+  }
+ },
+ "text": {
+  "Strategic study order": "d.orderL",
+  "Focus on one type until your accuracy reaches 70–80% before moving on. Suggested order: Completion, True/False/Not Given, Multiple choice, Matching.": "d.sub",
+  "See progress by skill and type": "d.statsL",
+  "5 question categories": "d.count",
+  "IELTS Academic": "d.exam"
+ },
+ "attr": {
+  ":scope > main > div:nth-child(2) > section > div:nth-child(2) > a": {
+   "href": "'#/qstats'"
+  }
+ },
+ "repeat": [
+  {
+   "list": "d.cards",
+   "as": "r",
+   "variants": {
+    "done": ":scope > main > div:nth-child(2) > div:nth-child(3) > article:nth-child(1)",
+    "rec": ":scope > main > div:nth-child(2) > div:nth-child(3) > article:nth-child(2)",
+    "new": ":scope > main > div:nth-child(2) > div:nth-child(3) > article:nth-child(3)",
+    "low": ":scope > main > div:nth-child(2) > div:nth-child(3) > article:nth-child(4)"
+   },
+   "samples": ":scope > main > div:nth-child(2) > div:nth-child(3) > article",
+   "pick": "r.v",
+   "bind": {
+    "done": {
+     "html": {
+      ":scope > div:nth-child(1) > div > div:nth-child(1) > span": "r.icon",
+      ":scope > div:nth-child(1) > div > div:nth-child(2) > h2": "e(r.name)",
+      ":scope > div:nth-child(1) > div > div:nth-child(2) > p": "e(r.meta)",
+      ":scope > div:nth-child(1) > div:nth-child(2) > span:nth-child(2)": "e(r.chip)",
+      ":scope > div:nth-child(2) > div:nth-child(2) > p": "e(r.goal)",
+      ":scope > button > span:nth-child(1)": "e(r.cta)"
+     },
+     "attr": {
+      ":scope > div:nth-child(2) > div:nth-child(1) > div": {
+       "style": "'width:' + r.pct + '%'"
+      },
+      ":scope > div:nth-child(2) > div:nth-child(1)": {
+       "role": "'progressbar'",
+       "aria-valuemin": "0",
+       "aria-valuemax": "100",
+       "aria-valuenow": "r.pct",
+       "aria-label": "r.name"
+      },
+      ":scope > button": {
+       "data-href": "r.href"
+      }
+     }
+    },
+    "rec": {
+     "html": {
+      ":scope > div:nth-child(2) > div > div:nth-child(1) > span": "r.icon",
+      ":scope > div:nth-child(2) > div > div:nth-child(2) > h2": "e(r.name)",
+      ":scope > div:nth-child(2) > div > div:nth-child(2) > p": "e(r.meta)",
+      ":scope > div:nth-child(2) > div:nth-child(2) > span": "e(r.chip)",
+      ":scope > button > span:nth-child(2)": "e(r.cta)",
+      ":scope > div:nth-child(3) > div:nth-child(2) > p": "e(r.goal)",
+      ":scope > div:nth-child(3) > div:nth-child(2) > span": "e(r.gap)",
+      ":scope > div:nth-child(1) > span": "e(r.recL)"
+     },
+     "attr": {
+      ":scope > div:nth-child(3) > div:nth-child(1) > div": {
+       "style": "'width:' + r.pct + '%'"
+      },
+      ":scope > div:nth-child(3) > div:nth-child(1)": {
+       "role": "'progressbar'",
+       "aria-valuemin": "0",
+       "aria-valuemax": "100",
+       "aria-valuenow": "r.pct",
+       "aria-label": "r.name"
+      },
+      ":scope > button": {
+       "data-href": "r.href"
+      }
+     }
+    },
+    "new": {
+     "html": {
+      ":scope > div:nth-child(1) > div > div:nth-child(1) > span": "r.icon",
+      ":scope > div:nth-child(1) > div > div:nth-child(2) > h2": "e(r.name)",
+      ":scope > div:nth-child(1) > div > div:nth-child(2) > p": "e(r.meta)",
+      ":scope > div:nth-child(1) > div:nth-child(2) > span": "e(r.chip)",
+      ":scope > button > span:nth-child(2)": "e(r.cta)",
+      ":scope > div:nth-child(2) > p": "e(r.goal)"
+     },
+     "attr": {
+      ":scope > div:nth-child(2) > div:nth-child(1) > div": {
+       "style": "'width:' + r.pct + '%'"
+      },
+      ":scope > div:nth-child(2) > div:nth-child(1)": {
+       "role": "'progressbar'",
+       "aria-valuemin": "0",
+       "aria-valuemax": "100",
+       "aria-valuenow": "r.pct",
+       "aria-label": "r.name"
+      },
+      ":scope > button": {
+       "data-href": "r.href"
+      }
+     }
+    },
+    "low": {
+     "html": {
+      ":scope > div:nth-child(1) > div > div:nth-child(1) > span": "r.icon",
+      ":scope > div:nth-child(1) > div > div:nth-child(2) > h2": "e(r.name)",
+      ":scope > div:nth-child(1) > div > div:nth-child(2) > p": "e(r.meta)",
+      ":scope > div:nth-child(1) > div:nth-child(2) > span": "e(r.chip)",
+      ":scope > button > span:nth-child(2)": "e(r.cta)",
+      ":scope > div:nth-child(2) > div:nth-child(2) > p": "e(r.goal)",
+      ":scope > div:nth-child(2) > div:nth-child(2) > span": "e(r.gap)"
+     },
+     "attr": {
+      ":scope > div:nth-child(2) > div:nth-child(1) > div": {
+       "style": "'width:' + r.pct + '%'"
+      },
+      ":scope > div:nth-child(2) > div:nth-child(1)": {
+       "role": "'progressbar'",
+       "aria-valuemin": "0",
+       "aria-valuemax": "100",
+       "aria-valuenow": "r.pct",
+       "aria-label": "r.name"
+      },
+      ":scope > button": {
+       "data-href": "r.href"
+      }
+     }
+    }
+   }
+  }
+ ]
+}
