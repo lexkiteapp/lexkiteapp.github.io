@@ -63,18 +63,18 @@
   const saveSettings = async o => { await Store.set('settingsAt', Date.now()); const r = await Store.set('settings', state.settings); if (window.VBNative && VBNative.scheduleReminder) VBNative.scheduleReminder({ ask: !!(o && o.ask === true && state.settings.onboarded) }); return r; }; // app gốc: đặt lại giờ nhắc học; chỉ xin quyền khi người dùng tự bật nhắc học (saveSettings({ ask: true }))
 
   // Ngày có học = có ôn thẻ hoặc có XP
-  function activeDays() {
-    const set = new Set(Object.keys(state.stats.days).filter(k => state.stats.days[k] > 0));
-    for (const [k, v] of Object.entries(state.game.days || {})) if (v.xp > 0) set.add(k);
-    Object.keys(state.game.frozen || {}).forEach(k => set.add(k)); // ngày được "đóng băng" vẫn tính vào chuỗi
-    return set;
-  }
-  // 🧊 Đóng băng chuỗi: lỡ 1 ngày mà còn lượt → tự dùng; 7 ngày liên tiếp +1 lượt (≤ 2)
+  function activeDays() { return Core.Streak.active(state.stats, state.game); } // khóa ngày địa phương; ngày "đóng băng" vẫn tính vào chuỗi
+  // 🧊 Đóng băng chuỗi: lỡ 1 ngày mà còn lượt → tự dùng; 7 ngày liên tiếp +1 lượt (≤ 2).
+  // Chạy lúc mở app, khi quay lại app (PWA để nền qua đêm không nạp lại), sau mỗi lần gộp đồng bộ (máy này có thể còn dữ liệu cũ lúc mở)
+  // và trước lần thưởng đầu tiên của mỗi ngày (tab để mở qua nửa đêm) – lũy đẳng: đã đóng băng thì hôm qua đã "có học".
+  let freezeChecked = '';
   async function applyFreeze() {
-    const g = state.game, days = activeDays(), d = new Date(); d.setDate(d.getDate() - 1);
-    const y = todayKey(d); d.setDate(d.getDate() - 1); const y2 = todayKey(d);
-    if ((g.freezes || 0) > 0 && !days.has(y) && days.has(y2)) {
-      state.game = await Game.mutate(gs => { gs.frozen = { ...(gs.frozen || {}), [y]: 1 }; gs.freezes = (gs.freezes || 0) - 1; gs.freezeSaved = todayKey(); const ks = Object.keys(gs.frozen).sort(); while (ks.length > 30) delete gs.frozen[ks.shift()]; });
+    if (!state.game || !state.stats) return;
+    freezeChecked = todayKey();
+    const y = Core.Streak.freezeDay(state.game, activeDays());
+    if (y) {
+      state.game = await Game.mutate(gs => { if ((gs.freezes || 0) < 1 || (gs.frozen || {})[y]) return; gs.frozen = { ...(gs.frozen || {}), [y]: 1 }; gs.freezes = (gs.freezes || 0) - 1; gs.freezeSaved = todayKey(); const ks = Object.keys(gs.frozen).sort(); while (ks.length > 30) delete gs.frozen[ks.shift()]; });
+      updateChrome();
       if (!window.StreakUI) setTimeout(() => toast(`🧊 ${t('Hôm qua bạn lỡ học – đã tự dùng 1 lượt đóng băng, chuỗi 🔥{n} ngày vẫn được giữ!', { n: streak() })}`, 4500), 1200); // có streak-ui → màn "đã cứu chuỗi" thay toast
     }
   }
@@ -107,13 +107,7 @@
       toast(`🎉 ${t('Chuỗi ngày học đã được giải cứu thành công!')}`, 4000);
     };
   }
-  function streak() {
-    const days = activeDays();
-    let n = 0; const d = new Date();
-    if (!days.has(todayKey(d))) d.setDate(d.getDate() - 1);
-    while (days.has(todayKey(d))) { n++; d.setDate(d.getDate() - 1); }
-    return n;
-  }
+  function streak() { return Core.Streak.count(activeDays()); }
   // lỡ chuỗi (hôm nay + hôm qua trống, trước đó ≥ 2 ngày) → số ngày cũ, không thì 0 – giáo viên an ủi (TeacherMood)
   function streakLost() { const days = activeDays(), d = new Date(); if (days.has(todayKey(d))) return 0; d.setDate(d.getDate() - 1); if (days.has(todayKey(d))) return 0; let n = 0; d.setDate(d.getDate() - 1); while (days.has(todayKey(d))) { n++; d.setDate(d.getDate() - 1); } return n >= 2 ? n : 0; }
   const masteredCount = () => Object.values(state.cards).filter(c => SRS.mastery(c.srs) === 3).length;
@@ -180,12 +174,13 @@
 
   // ---------- Thưởng XP / nhiệm vụ / huy hiệu ----------
   async function reward(delta, el) {
+    if (freezeChecked !== todayKey()) await applyFreeze().catch(() => {}); // tab mở qua nửa đêm: cứu hôm qua TRƯỚC khi ghi hôm nay
     const ctx = { cards: Object.keys(state.cards).length, mastered: masteredCount(), streak: streak() + ((state.game.days[todayKey()] || {}).xp ? 0 : 1) };
     const r = await Game.track(delta, ctx);
     state.game = r.state;
     const st = streak();
-    if (st && st % 7 === 0 && (state.game.freezes || 0) < 2 && state.game.freezeAt !== st) {
-      state.game = await Game.mutate(gs => { gs.freezes = Math.min(2, (gs.freezes || 0) + 1); gs.freezeAt = st; });
+    if (Core.Streak.grantDue(state.game, st)) {
+      state.game = await Game.mutate(gs => { gs.freezes = Math.min(2, (gs.freezes || 0) + 1); gs.freezeAt = st; gs.freezeOn = todayKey(); });
       setTimeout(() => toast(`🧊 ${t('Chuỗi {n} ngày! Bạn nhận 1 lượt đóng băng – lỡ 1 ngày chuỗi vẫn được giữ (đang có {k})', { n: st, k: state.game.freezes })}`, 4500), 900);
     }
     if (delta.xp) xpFloat(delta.xp, el);
@@ -240,7 +235,7 @@
 
   // ---------- Router ----------
   const routes = {};
-  const App = { enrichLater, ORIGINS, origin, forgetting, state, routes, load, reward, addWord, inDeck, allWords, topicOf, updateChrome, saveSettings, streak, streakLost, activeDays, masteredCount, masteryDots, view, avatarInner }; // avatarInner: stats-page.js (gói lười statsp)
+  const App = { enrichLater, ORIGINS, origin, forgetting, state, routes, load, reward, addWord, inDeck, allWords, topicOf, updateChrome, saveSettings, streak, streakLost, activeDays, applyFreeze, masteredCount, masteryDots, view, avatarInner }; // avatarInner: stats-page.js (gói lười statsp)
   window.App = App;
   // Menu tài khoản MỘT bản (đầu trang Stitch điện thoại + avatar thanh trên): đủ mục mà thanh trên hẹp phải ẩn (sáng/tối, kỳ thi, XP) – không mất chức năng ở bất kỳ độ rộng/zoom nào
   App.accountMenu = () => {
@@ -1535,7 +1530,7 @@ App.frPx = { en: 'cpack/fr/px-en.js', vi: 'cpack/fr/px-vi.js', es: 'cpack/fr/px-
     // Bàn phím ảo "resizes-visual" (iOS WKWebView, Chrome Android): --kb = cao bàn phím → html thêm đệm đáy (style.css), ô #ans không bị che
     if (window.visualViewport) { const vv = window.visualViewport, root = document.documentElement, kb = () => { const h = Math.max(0, Math.round(innerHeight - vv.height - vv.offsetTop)); root.style.setProperty('--kb', (h > 80 ? h : 0) + 'px'); }; vv.addEventListener('resize', kb); vv.addEventListener('scroll', kb); }
     netState(); setTimeout(showInstallBtn, 1500);
-    document.addEventListener('visibilitychange', async () => { if (!document.hidden) { state.cards = await Cards.mine(); state.stats = await Stats.get(); state.game = await Game.get(); updateChrome(); } });
+    document.addEventListener('visibilitychange', async () => { if (!document.hidden) { state.cards = await Cards.mine(); state.stats = await Stats.get(); state.game = await Game.get(); updateChrome(); applyFreeze().catch(() => {}); } });
     setTimeout(() => idle(() => App.isAdmin().catch(() => {})), 3000);
     window.addEventListener('lk:tl', async () => { state.cards = await Cards.mine(); updateChrome(); }); // đổi ngôn ngữ đích (Cài đặt) → Sổ từ/Ôn theo ngôn ngữ mới
   })();
