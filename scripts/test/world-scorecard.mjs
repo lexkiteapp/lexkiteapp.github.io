@@ -24,6 +24,8 @@ ok(checkFloors({ a: 60, d: 5 }, rows).length === 2 && !checkFloors({ a: 50 }, ro
 { const { medianRun, summarize } = await import('../world/lh-local.mjs'); // #2328: trung vị 5 lần (median-run), chẵn → lần thấp hơn ở giữa
   ok(medianRun([95, 99, 97, 94, 98].map(score => ({ score }))).score === 97 && medianRun([90, 96].map(score => ({ score }))).score === 90 && medianRun([]) === null, 'medianRun');
   const d = summarize({ finalDisplayedUrl: 'u', fetchTime: 't', categories: { performance: { score: 0.974 } }, audits: Object.fromEntries(['first-contentful-paint', 'largest-contentful-paint', 'total-blocking-time', 'cumulative-layout-shift', 'speed-index'].map(k => [k, { displayValue: '1 s' }])) }, 5);
+  const src = fs.readFileSync('scripts/world/lh-local.mjs', 'utf8'); // #2921: spawnSync lighthouse chặn serve() cùng tiến trình → treo tới hết giờ
+  ok(!/spawnSync\([^)]*lighthouse.*--output/.test(src) && /detached: true/.test(src) && /process\.kill\(-p\.pid/.test(src), 'lh-local: lighthouse chạy bất đồng bộ, nhóm tiến trình riêng, hết giờ giết cả nhóm');
   ok(d.scores.performance === 97 && d.runs === 5 && d.metrics['largest-contentful-paint'] === '1 s', 'summarize: cùng dạng reports/lighthouse.json'); }
 // trục hợp lệ
 const A = JSON.parse(fs.readFileSync(AXES, 'utf8'));
