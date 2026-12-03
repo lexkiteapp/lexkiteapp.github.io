@@ -50,6 +50,6 @@ try {
   ok(y.includes('scripts/ops/flag.mjs backup_code') && /failure\(\)/.test(y), 'code-mirror.yml: bước failure() đặt cờ backup_code');
   ok(/MIRROR_GIT_URL/.test(y) && !/echo[^\n]*\$\{?MIRROR_GIT_URL/.test(y), 'code-mirror.yml: gương git ngoài tuỳ chọn, không in URL');
   ok(/'code-inc'/.test(fs.readFileSync('scripts/ops/fetch-backup.mjs', 'utf8')), 'fetch-backup.mjs: tải được bản code-inc');
-} finally { fs.rmSync(T, { recursive: true, force: true }); }
+} finally { fs.rmSync(T, { recursive: true, force: true, maxRetries: 10, retryDelay: 200 }); }
 console.log(bad ? `✗ code-mirror: ${bad}/${n} lỗi` : `✓ code-mirror: ${n} kiểm tra`);
 process.exit(bad ? 1 : 0);
