@@ -1312,6 +1312,23 @@
    "lease": true
   },
   {
+   "id": "code-mirror",
+   "workflow": "code-mirror.yml",
+   "cron": [
+    "41 9 * * *"
+   ],
+   "priority": "archive",
+   "resources": [
+    "gh_minutes"
+   ],
+   "minutes": 10,
+   "est": {
+    "drive_calls": 6
+   },
+   "lease": false,
+   "_note": "3/12: bundle tăng dần main sau mỗi lần đẩy (giãn cách 60') + hằng ngày → Kho Drive 2 bản (file nhỏ, ~6 lượt gọi; không thuê drive_pool để không bị việc footage chặn RPO). docs/BACKUP.md"
+  },
+  {
    "id": "quality-sweep",
    "workflow": "quality-sweep.yml",
    "cron": [
