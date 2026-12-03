@@ -1,0 +1,1231 @@
+{
+ "v": 1,
+ "exam": "TOPIK II",
+ "set": 2,
+ "items": [
+  {
+   "id": "ko2-2-L01",
+   "section": "listen",
+   "level": 3,
+   "type": "action",
+   "script": [
+    {
+     "s": "A",
+     "t": "손님, 이 노트북은 화면만 고치면 되는데 부품이 내일 들어옵니다."
+    },
+    {
+     "s": "B",
+     "t": "그럼 오늘은 안에 있는 자료만 먼저 옮겨 놓고 맡길게요."
+    }
+   ],
+   "q": "B가 이어서 할 행동으로 알맞은 것을 고르십시오.",
+   "options": [
+    "새 노트북을 구입한다.",
+    "부품을 직접 주문한다.",
+    "노트북의 자료를 옮긴다.",
+    "화면을 스스로 교체한다."
+   ],
+   "answer": 2,
+   "evidence": "자료만 먼저 옮겨 놓고 맡길게요",
+   "why": {
+    "en": "“자료만 먼저 옮겨 놓고 맡길게요” – B will move the files first, then leave the laptop.",
+    "vi": "“자료만 먼저 옮겨 놓고 맡길게요” – B sẽ chuyển dữ liệu trước rồi gửi máy.",
+    "es": "“자료만 먼저 옮겨 놓고 맡길게요” – B pasará primero los archivos y después dejará el portátil.",
+    "pt": "“자료만 먼저 옮겨 놓고 맡길게요” – B vai transferir os arquivos primeiro e depois deixar o notebook.",
+    "fr": "“자료만 먼저 옮겨 놓고 맡길게요” – B transférera d'abord les fichiers, puis déposera l'ordinateur portable.",
+    "de": "“자료만 먼저 옮겨 놓고 맡길게요” – B überträgt zuerst die Dateien und gibt dann den Laptop ab.",
+    "id": "“자료만 먼저 옮겨 놓고 맡길게요” – B akan memindahkan berkasnya dulu, lalu menitipkan laptopnya.",
+    "th": "“자료만 먼저 옮겨 놓고 맡길게요” – B จะย้ายข้อมูลก่อน แล้วจึงฝากแล็ปท็อปไว้",
+    "zh": "“자료만 먼저 옮겨 놓고 맡길게요”——B 会先把资料转移好，再把笔记本电脑交过去。",
+    "ja": "“자료만 먼저 옮겨 놓고 맡길게요” – Bはまず資料を移してから、ノートパソコンを預けます。",
+    "ko": "“자료만 먼저 옮겨 놓고 맡길게요” – B는 자료를 먼저 옮긴 다음에 노트북을 맡길 거예요.",
+    "hi": "“자료만 먼저 옮겨 놓고 맡길게요” – B पहले फ़ाइलें स्थानांतरित करेगा, फिर लैपटॉप सौंपेगा।",
+    "ar": "“자료만 먼저 옮겨 놓고 맡길게요” – سينقل B الملفات أولًا ثم يترك الحاسوب المحمول.",
+    "ru": "“자료만 먼저 옮겨 놓고 맡길게요” – B сначала перенесёт файлы, а потом оставит ноутбук.",
+    "tr": "“자료만 먼저 옮겨 놓고 맡길게요” – B önce dosyaları taşıyacak, sonra dizüstü bilgisayarı bırakacak."
+   }
+  },
+  {
+   "id": "ko2-2-L02",
+   "section": "listen",
+   "level": 3,
+   "type": "detail",
+   "script": [
+    {
+     "s": "A",
+     "t": "동네 수영장 새벽반에 등록했다면서요?"
+    },
+    {
+     "s": "B",
+     "t": "네, 여섯 시에 시작하는데 샤워 시설이 새로 바뀌어서 바로 출근해도 괜찮아요."
+    }
+   ],
+   "q": "들은 내용과 같은 것을 고르십시오.",
+   "options": [
+    "B는 새벽 수업을 신청했다.",
+    "수영장은 샤워 시설이 낡았다.",
+    "수업은 퇴근한 뒤에 시작한다.",
+    "B는 수영 후에 집에 가야 한다."
+   ],
+   "answer": 0,
+   "evidence": "새벽반에 등록했다면서요?",
+   "why": {
+    "en": "“새벽반에 등록했다면서요?” – B confirms signing up for the dawn class.",
+    "vi": "“새벽반에 등록했다면서요?” – B xác nhận đã đăng ký lớp sáng sớm.",
+    "es": "“새벽반에 등록했다면서요?” – B confirma que se apuntó a la clase de madrugada.",
+    "pt": "“새벽반에 등록했다면서요?” – B confirma que se matriculou na turma da madrugada.",
+    "fr": "“새벽반에 등록했다면서요?” – B confirme son inscription au cours de l'aube.",
+    "de": "“새벽반에 등록했다면서요?” – B bestätigt die Anmeldung zum Kurs am frühen Morgen.",
+    "id": "“새벽반에 등록했다면서요?” – B membenarkan bahwa ia mendaftar kelas subuh.",
+    "th": "“새벽반에 등록했다면서요?” – B ยืนยันว่าได้สมัครเรียนรอบเช้ามืด",
+    "zh": "“새벽반에 등록했다면서요?”——B 确认自己报了清晨班。",
+    "ja": "“새벽반에 등록했다면서요?”で、Bは早朝クラスに登録したことを認めています。",
+    "ko": "“새벽반에 등록했다면서요?”라고 묻자 B는 새벽반에 등록한 것이 맞다고 해요.",
+    "hi": "“새벽반에 등록했다면서요?”: B पुष्टि करता है कि उसने भोर की कक्षा में नाम लिखाया है।",
+    "ar": "“새벽반에 등록했다면서요?” – يؤكد B تسجيله في حصة الفجر.",
+    "ru": "“새벽반에 등록했다면서요?” – B подтверждает запись в ранние утренние занятия.",
+    "tr": "“새벽반에 등록했다면서요?” – B sabahın erken saatindeki derse kaydolduğunu doğruluyor."
+   }
+  },
+  {
+   "id": "ko2-2-L03",
+   "section": "listen",
+   "level": 3,
+   "type": "main-idea",
+   "script": [
+    {
+     "s": "A",
+     "t": "회의가 또 한 시간을 넘겼네요."
+    },
+    {
+     "s": "B",
+     "t": "시작하기 전에 결정할 것 하나만 정해 두면 훨씬 짧아질 거예요."
+    }
+   ],
+   "q": "B의 중심 생각을 고르십시오.",
+   "options": [
+    "회의는 한 시간 넘게 해야 한다.",
+    "결정은 회의 뒤에 혼자 해야 한다.",
+    "회의 전에 목표를 분명히 해야 한다.",
+    "회의 참석자를 더 늘려야 한다."
+   ],
+   "answer": 2,
+   "evidence": "결정할 것 하나만 정해 두면",
+   "why": {
+    "en": "“결정할 것 하나만 정해 두면” – setting the decision beforehand shortens meetings.",
+    "vi": "“결정할 것 하나만 정해 두면” – định trước việc cần quyết giúp họp ngắn.",
+    "es": "“결정할 것 하나만 정해 두면” – fijar de antemano la decisión acorta las reuniones.",
+    "pt": "“결정할 것 하나만 정해 두면” – definir antes o que decidir encurta as reuniões.",
+    "fr": "“결정할 것 하나만 정해 두면” – fixer à l'avance la décision à prendre raccourcit les réunions.",
+    "de": "“결정할 것 하나만 정해 두면” – vorab festzulegen, was entschieden wird, verkürzt Besprechungen.",
+    "id": "“결정할 것 하나만 정해 두면” – menetapkan hal yang akan diputuskan sejak awal mempersingkat rapat.",
+    "th": "“결정할 것 하나만 정해 두면” – การกำหนดเรื่องที่จะตัดสินใจไว้ล่วงหน้าทำให้ประชุมสั้นลง",
+    "zh": "“결정할 것 하나만 정해 두면”——事先定好要决定的事项能缩短会议。",
+    "ja": "“결정할 것 하나만 정해 두면”は、決める事項を事前に定めると会議が短くなるという意味です。",
+    "ko": "“결정할 것 하나만 정해 두면”라는 것은 결정할 일을 미리 정하면 회의가 짧아진다는 뜻이에요.",
+    "hi": "“결정할 것 하나만 정해 두면”: निर्णय का विषय पहले तय कर लेने से बैठक छोटी होती है।",
+    "ar": "“결정할 것 하나만 정해 두면” – تحديد ما يجب البت فيه مسبقًا يقصّر الاجتماعات.",
+    "ru": "“결정할 것 하나만 정해 두면” – если заранее определить вопрос для решения, совещания становятся короче.",
+    "tr": "“결정할 것 하나만 정해 두면” – karar verilecek konuyu önceden belirlemek toplantıları kısaltır."
+   }
+  },
+  {
+   "id": "ko2-2-L04",
+   "section": "listen",
+   "level": 3,
+   "type": "intent",
+   "script": [
+    {
+     "s": "A",
+     "t": "위층인데요, 저희가 토요일에 가구를 옮기게 돼서 좀 시끄러울 수 있어 미리 말씀드려요."
+    },
+    {
+     "s": "B",
+     "t": "알려 주셔서 고마워요."
+    }
+   ],
+   "q": "A의 말의 의도로 알맞은 것을 고르십시오.",
+   "options": [
+    "소음에 대해 미리 양해를 구하려고",
+    "가구 옮기는 일을 부탁하려고",
+    "아래층 소음을 항의하려고",
+    "토요일 모임에 초대하려고"
+   ],
+   "answer": 0,
+   "evidence": "좀 시끄러울 수 있어 미리 말씀드려요",
+   "why": {
+    "en": "“좀 시끄러울 수 있어 미리 말씀드려요” – A gives advance notice of noise.",
+    "vi": "“좀 시끄러울 수 있어 미리 말씀드려요” – A báo trước tiếng ồn để xin thông cảm.",
+    "es": "“좀 시끄러울 수 있어 미리 말씀드려요” – A avisa con antelación de que habrá ruido.",
+    "pt": "“좀 시끄러울 수 있어 미리 말씀드려요” – A avisa com antecedência sobre o barulho.",
+    "fr": "“좀 시끄러울 수 있어 미리 말씀드려요” – A prévient à l'avance qu'il y aura du bruit.",
+    "de": "“좀 시끄러울 수 있어 미리 말씀드려요” – A kündigt den Lärm im Voraus an.",
+    "id": "“좀 시끄러울 수 있어 미리 말씀드려요” – A memberi tahu lebih dulu soal kebisingan.",
+    "th": "“좀 시끄러울 수 있어 미리 말씀드려요” – A แจ้งล่วงหน้าเรื่องเสียงดัง",
+    "zh": "“좀 시끄러울 수 있어 미리 말씀드려요”——A 提前告知可能会有噪音。",
+    "ja": "“좀 시끄러울 수 있어 미리 말씀드려요”で、Aは騒音について前もって知らせています。",
+    "ko": "“좀 시끄러울 수 있어 미리 말씀드려요”라고 하며 A는 시끄러울 수 있다고 미리 알려요.",
+    "hi": "“좀 시끄러울 수 있어 미리 말씀드려요”: A शोर के बारे में पहले से सूचना देता है।",
+    "ar": "“좀 시끄러울 수 있어 미리 말씀드려요” – ينبّه A مسبقًا إلى وجود ضجيج.",
+    "ru": "“좀 시끄러울 수 있어 미리 말씀드려요” – A заранее предупреждает о шуме.",
+    "tr": "“좀 시끄러울 수 있어 미리 말씀드려요” – A gürültü olabileceğini önceden haber veriyor."
+   }
+  },
+  {
+   "id": "ko2-2-L05",
+   "section": "listen",
+   "level": 4,
+   "type": "main-idea",
+   "script": [
+    {
+     "s": "A",
+     "t": "아이 방에 장난감을 많이 사 주는 게 좋지 않을까요?"
+    },
+    {
+     "s": "B",
+     "t": "너무 많으면 하나를 오래 가지고 놀지 않더라고요. 몇 개씩 돌려 가며 꺼내 주는 게 나았어요."
+    }
+   ],
+   "q": "B의 중심 생각을 고르십시오.",
+   "options": [
+    "장난감은 많을수록 아이에게 좋다.",
+    "장난감은 한 번 쓰고 버려야 한다.",
+    "아이가 직접 장난감을 사야 한다.",
+    "장난감은 적게 내놓는 것이 효과적이다."
+   ],
+   "answer": 3,
+   "evidence": "몇 개씩 돌려 가며 꺼내 주는 게 나았어요",
+   "why": {
+    "en": "“몇 개씩 돌려 가며 꺼내 주는 게 나았어요” – rotating a few toys works better.",
+    "vi": "“몇 개씩 돌려 가며 꺼내 주는 게 나았어요” – luân phiên vài món thì tốt hơn.",
+    "es": "“몇 개씩 돌려 가며 꺼내 주는 게 나았어요” – alternar unos pocos juguetes funciona mejor.",
+    "pt": "“몇 개씩 돌려 가며 꺼내 주는 게 나았어요” – fazer rodízio de poucos brinquedos funciona melhor.",
+    "fr": "“몇 개씩 돌려 가며 꺼내 주는 게 나았어요” – faire tourner quelques jouets fonctionne mieux.",
+    "de": "“몇 개씩 돌려 가며 꺼내 주는 게 나았어요” – wenige Spielzeuge im Wechsel anzubieten funktioniert besser.",
+    "id": "“몇 개씩 돌려 가며 꺼내 주는 게 나았어요” – mengeluarkan beberapa mainan secara bergiliran lebih efektif.",
+    "th": "“몇 개씩 돌려 가며 꺼내 주는 게 나았어요” – การหมุนเวียนหยิบของเล่นออกมาทีละไม่กี่ชิ้นได้ผลดีกว่า",
+    "zh": "“몇 개씩 돌려 가며 꺼내 주는 게 나았어요”——每次轮换拿出几个玩具效果更好。",
+    "ja": "“몇 개씩 돌려 가며 꺼내 주는 게 나았어요”とあるように、少数のおもちゃを順に出すほうが効果的でした。",
+    "ko": "“몇 개씩 돌려 가며 꺼내 주는 게 나았어요”라고 했으니 장난감을 몇 개씩 바꿔 주는 것이 더 좋았어요.",
+    "hi": "“몇 개씩 돌려 가며 꺼내 주는 게 나았어요”: कुछ-कुछ खिलौने बारी-बारी से देना बेहतर रहा।",
+    "ar": "“몇 개씩 돌려 가며 꺼내 주는 게 나았어요” – إخراج بضع ألعاب بالتناوب أفضل.",
+    "ru": "“몇 개씩 돌려 가며 꺼내 주는 게 나았어요” – лучше выдавать по несколько игрушек по очереди.",
+    "tr": "“몇 개씩 돌려 가며 꺼내 주는 게 나았어요” – birkaç oyuncağı dönüşümlü çıkarmak daha iyi sonuç veriyor."
+   }
+  },
+  {
+   "id": "ko2-2-L06",
+   "section": "listen",
+   "level": 4,
+   "type": "detail",
+   "script": [
+    {
+     "s": "A",
+     "t": "이 식당은 남는 음식이 거의 없다고 들었습니다."
+    },
+    {
+     "s": "B",
+     "t": "손님이 밥의 양을 고르게 하고, 그날 남은 채소는 다음 날 쓰지 않고 이웃 농장에 거름용으로 보냅니다."
+    }
+   ],
+   "q": "들은 내용과 같은 것을 고르십시오.",
+   "options": [
+    "남은 채소는 다음 날 반찬이 된다.",
+    "손님은 밥의 양을 바꿀 수 없다.",
+    "식당이 직접 농장을 운영한다.",
+    "남은 채소는 농장의 거름으로 쓰인다."
+   ],
+   "answer": 3,
+   "evidence": "이웃 농장에 거름용으로 보냅니다",
+   "why": {
+    "en": "“이웃 농장에 거름용으로 보냅니다” – leftover vegetables go to a farm as compost.",
+    "vi": "“이웃 농장에 거름용으로 보냅니다” – rau thừa gửi trang trại làm phân.",
+    "es": "“이웃 농장에 거름용으로 보냅니다” – las verduras sobrantes van a una granja como abono.",
+    "pt": "“이웃 농장에 거름용으로 보냅니다” – as verduras que sobram vão para uma fazenda como adubo.",
+    "fr": "“이웃 농장에 거름용으로 보냅니다” – les légumes restants partent dans une ferme comme compost.",
+    "de": "“이웃 농장에 거름용으로 보냅니다” – übrig gebliebenes Gemüse geht als Kompost an einen Bauernhof.",
+    "id": "“이웃 농장에 거름용으로 보냅니다” – sisa sayuran dikirim ke sebuah pertanian sebagai pupuk.",
+    "th": "“이웃 농장에 거름용으로 보냅니다” – ผักที่เหลือถูกส่งไปทำปุ๋ยที่ฟาร์ม",
+    "zh": "“이웃 농장에 거름용으로 보냅니다”——剩下的蔬菜送到农场做肥料。",
+    "ja": "“이웃 농장에 거름용으로 보냅니다”とあるように、残った野菜は堆肥用に農場へ送られます。",
+    "ko": "“이웃 농장에 거름용으로 보냅니다”라고 했으니 남은 채소는 거름으로 쓰도록 농장에 보내요.",
+    "hi": "“이웃 농장에 거름용으로 보냅니다”: बची सब्ज़ियाँ खाद के लिए खेत में भेजी जाती हैं।",
+    "ar": "“이웃 농장에 거름용으로 보냅니다” – تُرسل بقايا الخضار إلى مزرعة لتكون سمادًا.",
+    "ru": "“이웃 농장에 거름용으로 보냅니다” – остатки овощей отправляют на ферму как компост.",
+    "tr": "“이웃 농장에 거름용으로 보냅니다” – artan sebzeler gübre olarak bir çiftliğe gönderiliyor."
+   }
+  },
+  {
+   "id": "ko2-2-L07",
+   "section": "listen",
+   "level": 4,
+   "type": "reason",
+   "script": [
+    {
+     "s": "A",
+     "t": "사진을 전공하지도 않았는데 왜 전시회를 열게 됐어요?"
+    },
+    {
+     "s": "B",
+     "t": "매일 같은 골목을 찍어 올렸는데, 그걸 본 주민 센터에서 먼저 제안했어요."
+    }
+   ],
+   "q": "B가 전시회를 열게 된 이유를 고르십시오.",
+   "options": [
+    "대학에서 사진을 전공해서",
+    "사진을 본 기관에서 제안해서",
+    "골목 주민에게 사진을 팔려고",
+    "직접 센터에 전시를 신청해서"
+   ],
+   "answer": 1,
+   "evidence": "주민 센터에서 먼저 제안했어요",
+   "why": {
+    "en": "“주민 센터에서 먼저 제안했어요” – the community centre made the offer.",
+    "vi": "“주민 센터에서 먼저 제안했어요” – trung tâm cộng đồng chủ động đề nghị.",
+    "es": "“주민 센터에서 먼저 제안했어요” – el centro comunitario hizo la propuesta.",
+    "pt": "“주민 센터에서 먼저 제안했어요” – o centro comunitário fez a proposta.",
+    "fr": "“주민 센터에서 먼저 제안했어요” – c'est le centre de quartier qui a fait la proposition.",
+    "de": "“주민 센터에서 먼저 제안했어요” – das Angebot kam vom Bürgerzentrum.",
+    "id": "“주민 센터에서 먼저 제안했어요” – pusat layanan warga yang lebih dulu menawarkan.",
+    "th": "“주민 센터에서 먼저 제안했어요” – ศูนย์บริการชุมชนเป็นฝ่ายเสนอก่อน",
+    "zh": "“주민 센터에서 먼저 제안했어요”——是居民中心先提出来的。",
+    "ja": "“주민 센터에서 먼저 제안했어요”とあるように、住民センターが先に提案しました。",
+    "ko": "“주민 센터에서 먼저 제안했어요”라고 했으니 주민 센터가 먼저 제안했어요.",
+    "hi": "“주민 센터에서 먼저 제안했어요”: प्रस्ताव पहले सामुदायिक केंद्र ने दिया था।",
+    "ar": "“주민 센터에서 먼저 제안했어요” – جاء العرض من مركز الحي.",
+    "ru": "“주민 센터에서 먼저 제안했어요” – предложение исходило от общественного центра.",
+    "tr": "“주민 센터에서 먼저 제안했어요” – teklif mahalle merkezinden geldi."
+   }
+  },
+  {
+   "id": "ko2-2-L08",
+   "section": "listen",
+   "level": 4,
+   "type": "topic",
+   "script": [
+    {
+     "s": "A",
+     "t": "장마철에는 신발에 신문지를 넣어 두면 습기를 빨아들입니다. 젖은 신발을 난로 가까이에서 말리면 모양이 변할 수 있으니 그늘에서 말리세요."
+    }
+   ],
+   "q": "무엇에 대한 내용인지 고르십시오.",
+   "options": [
+    "신문지를 재활용하는 이유",
+    "젖은 신발을 관리하는 방법",
+    "장마철 난로의 안전 수칙",
+    "비 오는 날 신발 고르는 법"
+   ],
+   "answer": 1,
+   "evidence": "습기를 빨아들입니다",
+   "why": {
+    "en": "“습기를 빨아들입니다” – it explains drying and caring for wet shoes.",
+    "vi": "“습기를 빨아들입니다” – hướng dẫn chăm sóc giày ướt.",
+    "es": "“습기를 빨아들입니다” – explica cómo secar y cuidar los zapatos mojados.",
+    "pt": "“습기를 빨아들입니다” – explica como secar e cuidar de sapatos molhados.",
+    "fr": "“습기를 빨아들입니다” – on explique comment sécher et entretenir des chaussures mouillées.",
+    "de": "“습기를 빨아들입니다” – es wird erklärt, wie man nasse Schuhe trocknet und pflegt.",
+    "id": "“습기를 빨아들입니다” – ini menjelaskan cara mengeringkan dan merawat sepatu basah.",
+    "th": "“습기를 빨아들입니다” – เป็นการอธิบายวิธีทำให้แห้งและดูแลรองเท้าที่เปียก",
+    "zh": "“습기를 빨아들입니다”——这是在讲解如何晾干和保养湿鞋子。",
+    "ja": "“습기를 빨아들입니다”は、ぬれた靴の乾かし方と手入れを説明しています。",
+    "ko": "“습기를 빨아들입니다”는 젖은 신발을 말리고 관리하는 방법을 설명해요.",
+    "hi": "“습기를 빨아들입니다” गीले जूतों को सुखाने और उनकी देखभाल का तरीका बताता है।",
+    "ar": "“습기를 빨아들입니다” – شرح لتجفيف الأحذية المبللة والعناية بها.",
+    "ru": "“습기를 빨아들입니다” – объясняется, как сушить мокрую обувь и ухаживать за ней.",
+    "tr": "“습기를 빨아들입니다” – ıslak ayakkabıların kurutulması ve bakımı anlatılıyor."
+   }
+  },
+  {
+   "id": "ko2-2-L09",
+   "section": "listen",
+   "level": 5,
+   "type": "main-idea",
+   "script": [
+    {
+     "s": "A",
+     "t": "어르신 대상 키오스크 교육이 효과가 있을까요?"
+    },
+    {
+     "s": "B",
+     "t": "교육도 필요하지만, 배워야만 쓸 수 있는 화면이라면 설계부터 다시 봐야 합니다. 책임을 사용자에게만 돌려서는 안 됩니다."
+    }
+   ],
+   "q": "B의 중심 생각을 고르십시오.",
+   "options": [
+    "교육만 늘리면 문제가 모두 풀린다.",
+    "어르신은 키오스크를 쓰지 말아야 한다.",
+    "기기 설계 자체를 쉽게 바꾸어야 한다.",
+    "사용자가 더 많이 노력해야 한다."
+   ],
+   "answer": 2,
+   "evidence": "설계부터 다시 봐야 합니다",
+   "why": {
+    "en": "“설계부터 다시 봐야 합니다” – B puts responsibility on the design.",
+    "vi": "“설계부터 다시 봐야 합니다” – B cho rằng phải xem lại thiết kế.",
+    "es": "“설계부터 다시 봐야 합니다” – B atribuye la responsabilidad al diseño.",
+    "pt": "“설계부터 다시 봐야 합니다” – B atribui a responsabilidade ao projeto.",
+    "fr": "“설계부터 다시 봐야 합니다” – B met la responsabilité sur la conception.",
+    "de": "“설계부터 다시 봐야 합니다” – B sieht die Verantwortung beim Design.",
+    "id": "“설계부터 다시 봐야 합니다” – B menilai tanggung jawabnya ada pada desain.",
+    "th": "“설계부터 다시 봐야 합니다” – B เห็นว่าความรับผิดชอบอยู่ที่การออกแบบ",
+    "zh": "“설계부터 다시 봐야 합니다”——B 认为责任在设计上。",
+    "ja": "“설계부터 다시 봐야 합니다”で、Bは責任が設計にあると考えています。",
+    "ko": "“설계부터 다시 봐야 합니다”라고 하며 B는 설계에 책임이 있다고 봐요.",
+    "hi": "“설계부터 다시 봐야 합니다”: B ज़िम्मेदारी डिज़ाइन पर डालता है।",
+    "ar": "“설계부터 다시 봐야 합니다” – يحمّل B التصميم المسؤولية.",
+    "ru": "“설계부터 다시 봐야 합니다” – B возлагает ответственность на проект.",
+    "tr": "“설계부터 다시 봐야 합니다” – B sorumluluğu tasarımda görüyor."
+   }
+  },
+  {
+   "id": "ko2-2-L10",
+   "section": "listen",
+   "level": 5,
+   "type": "attitude",
+   "script": [
+    {
+     "s": "A",
+     "t": "재택근무를 완전히 없애자는 의견이 있는데요."
+    },
+    {
+     "s": "B",
+     "t": "글쎄요, 협업에 어려움이 있다는 건 알지만 자료를 보지도 않고 결론부터 내리는 건 성급해 보입니다."
+    }
+   ],
+   "q": "B의 태도로 가장 알맞은 것을 고르십시오.",
+   "options": [
+    "폐지 의견에 적극적으로 찬성한다.",
+    "협업 문제는 전혀 없다고 부정한다.",
+    "근거 없는 성급한 결정을 경계한다.",
+    "결정을 상대에게 모두 맡기려 한다."
+   ],
+   "answer": 2,
+   "evidence": "결론부터 내리는 건 성급해 보입니다",
+   "why": {
+    "en": "“결론부터 내리는 건 성급해 보입니다” – B warns against deciding without data.",
+    "vi": "“결론부터 내리는 건 성급해 보입니다” – B cảnh báo việc kết luận vội khi chưa xem dữ liệu.",
+    "es": "“결론부터 내리는 건 성급해 보입니다” – B advierte contra decidir sin datos.",
+    "pt": "“결론부터 내리는 건 성급해 보입니다” – B alerta contra decidir sem dados.",
+    "fr": "“결론부터 내리는 건 성급해 보입니다” – B met en garde contre une décision sans données.",
+    "de": "“결론부터 내리는 건 성급해 보입니다” – B warnt davor, ohne Daten zu entscheiden.",
+    "id": "“결론부터 내리는 건 성급해 보입니다” – B memperingatkan agar tidak memutuskan tanpa data.",
+    "th": "“결론부터 내리는 건 성급해 보입니다” – B เตือนว่าไม่ควรตัดสินโดยไม่มีข้อมูล",
+    "zh": "“결론부터 내리는 건 성급해 보입니다”——B 提醒不要在没有数据时就下结论。",
+    "ja": "“결론부터 내리는 건 성급해 보입니다”で、Bはデータなしに結論を出すことを戒めています。",
+    "ko": "“결론부터 내리는 건 성급해 보입니다”라고 하며 B는 자료 없이 결정하는 것을 조심하라고 해요.",
+    "hi": "“결론부터 내리는 건 성급해 보입니다”: B आँकड़ों के बिना फ़ैसला करने के प्रति सावधान करता है।",
+    "ar": "“결론부터 내리는 건 성급해 보입니다” – يحذّر B من اتخاذ قرار دون بيانات.",
+    "ru": "“결론부터 내리는 건 성급해 보입니다” – B предостерегает от решений без данных.",
+    "tr": "“결론부터 내리는 건 성급해 보입니다” – B veri olmadan karar vermeye karşı uyarıyor."
+   }
+  },
+  {
+   "id": "ko2-2-L11",
+   "section": "listen",
+   "level": 5,
+   "type": "detail",
+   "script": [
+    {
+     "s": "A",
+     "t": "도시의 밤이 밝아지면서 일부 새들은 새벽이 아닌 한밤중에 지저귀기 시작했습니다. 쉬는 시간이 줄면 번식에도 영향을 줄 수 있어, 연구자들은 조명의 방향과 시간을 조절하자고 제안합니다."
+    }
+   ],
+   "q": "들은 내용과 같은 것을 고르십시오.",
+   "options": [
+    "밤이 밝아져 새들이 더 오래 쉬게 되었다.",
+    "인공조명이 새의 활동 시간을 바꾸고 있다.",
+    "연구자들은 모든 조명을 없애자고 한다.",
+    "조명은 새의 번식과 아무 관계가 없다."
+   ],
+   "answer": 1,
+   "evidence": "일부 새들은 새벽이 아닌 한밤중에 지저귀기 시작했습니다",
+   "why": {
+    "en": "“일부 새들은 새벽이 아닌 한밤중에 지저귀기 시작했습니다” – city light has shifted when some birds sing.",
+    "vi": "“일부 새들은 새벽이 아닌 한밤중에 지저귀기 시작했습니다” – ánh sáng làm một số chim hót giữa đêm.",
+    "es": "“일부 새들은 새벽이 아닌 한밤중에 지저귀기 시작했습니다” – la luz urbana ha cambiado la hora a la que cantan algunas aves.",
+    "pt": "“일부 새들은 새벽이 아닌 한밤중에 지저귀기 시작했습니다” – a luz da cidade mudou o horário em que algumas aves cantam.",
+    "fr": "“일부 새들은 새벽이 아닌 한밤중에 지저귀기 시작했습니다” – l'éclairage urbain a décalé l'heure du chant de certains oiseaux.",
+    "de": "“일부 새들은 새벽이 아닌 한밤중에 지저귀기 시작했습니다” – das Stadtlicht hat verschoben, wann manche Vögel singen.",
+    "id": "“일부 새들은 새벽이 아닌 한밤중에 지저귀기 시작했습니다” – cahaya kota telah menggeser waktu berkicau sebagian burung.",
+    "th": "“일부 새들은 새벽이 아닌 한밤중에 지저귀기 시작했습니다” – แสงไฟเมืองทำให้เวลาที่นกบางชนิดร้องเปลี่ยนไป",
+    "zh": "“일부 새들은 새벽이 아닌 한밤중에 지저귀기 시작했습니다”——城市灯光改变了一些鸟类鸣叫的时间。",
+    "ja": "“일부 새들은 새벽이 아닌 한밤중에 지저귀기 시작했습니다”とあるように、都市の光で一部の鳥が鳴く時間が変わりました。",
+    "ko": "“일부 새들은 새벽이 아닌 한밤중에 지저귀기 시작했습니다”라고 했으니 도시의 불빛 때문에 일부 새가 우는 시간이 바뀌었어요.",
+    "hi": "“일부 새들은 새벽이 아닌 한밤중에 지저귀기 시작했습니다”: शहर की रोशनी से कुछ पक्षियों के चहचहाने का समय बदल गया है।",
+    "ar": "“일부 새들은 새벽이 아닌 한밤중에 지저귀기 시작했습니다” – غيّرت أضواء المدينة وقت تغريد بعض الطيور.",
+    "ru": "“일부 새들은 새벽이 아닌 한밤중에 지저귀기 시작했습니다” – городской свет изменил время пения некоторых птиц.",
+    "tr": "“일부 새들은 새벽이 아닌 한밤중에 지저귀기 시작했습니다” – şehir ışıkları bazı kuşların ötme saatini değiştirdi."
+   }
+  },
+  {
+   "id": "ko2-2-L12",
+   "section": "listen",
+   "level": 5,
+   "type": "intent",
+   "script": [
+    {
+     "s": "A",
+     "t": "여러분, 헌 옷을 기부함에 넣으면 좋은 일을 했다고 생각하시죠? 하지만 입기 어려운 옷은 결국 폐기물이 됩니다. 넣기 전에 내가 받아도 괜찮을지 한 번 생각해 주십시오."
+    }
+   ],
+   "q": "말하는 사람의 의도를 고르십시오.",
+   "options": [
+    "쓸 만한 옷만 기부하도록 당부하려고",
+    "옷 기부를 아예 그만두라고 하려고",
+    "새 옷을 사서 기부하라고 권하려고",
+    "기부함의 위치를 안내하려고"
+   ],
+   "answer": 0,
+   "evidence": "내가 받아도 괜찮을지 한 번 생각해 주십시오",
+   "why": {
+    "en": "“내가 받아도 괜찮을지 한 번 생각해 주십시오” – donors are asked to give only usable clothes.",
+    "vi": "“내가 받아도 괜찮을지 한 번 생각해 주십시오” – đề nghị chỉ quyên đồ còn dùng được.",
+    "es": "“내가 받아도 괜찮을지 한 번 생각해 주십시오” – se pide a los donantes que den solo ropa utilizable.",
+    "pt": "“내가 받아도 괜찮을지 한 번 생각해 주십시오” – pede-se aos doadores que entreguem apenas roupas em condições de uso.",
+    "fr": "“내가 받아도 괜찮을지 한 번 생각해 주십시오” – on demande aux donateurs de ne donner que des vêtements utilisables.",
+    "de": "“내가 받아도 괜찮을지 한 번 생각해 주십시오” – Spender werden gebeten, nur noch tragbare Kleidung abzugeben.",
+    "id": "“내가 받아도 괜찮을지 한 번 생각해 주십시오” – penyumbang diminta hanya memberikan pakaian yang masih layak pakai.",
+    "th": "“내가 받아도 괜찮을지 한 번 생각해 주십시오” – ขอให้ผู้บริจาคให้เฉพาะเสื้อผ้าที่ยังใช้ได้",
+    "zh": "“내가 받아도 괜찮을지 한 번 생각해 주십시오”——请捐赠者只捐还能穿的衣服。",
+    "ja": "“내가 받아도 괜찮을지 한 번 생각해 주십시오”は、寄付する人に使える服だけを出すよう求めています。",
+    "ko": "“내가 받아도 괜찮을지 한 번 생각해 주십시오”는 기부하는 사람에게 입을 만한 옷만 내 달라는 말이에요.",
+    "hi": "“내가 받아도 괜찮을지 한 번 생각해 주십시오”: दान करने वालों से केवल पहनने लायक कपड़े देने को कहा गया है।",
+    "ar": "“내가 받아도 괜찮을지 한 번 생각해 주십시오” – يُطلب من المتبرعين تقديم الملابس الصالحة للاستعمال فقط.",
+    "ru": "“내가 받아도 괜찮을지 한 번 생각해 주십시오” – дарителей просят отдавать только пригодную одежду.",
+    "tr": "“내가 받아도 괜찮을지 한 번 생각해 주십시오” – bağışçılardan yalnızca kullanılabilir giysiler vermeleri isteniyor."
+   }
+  },
+  {
+   "id": "ko2-2-L13",
+   "section": "listen",
+   "level": 6,
+   "type": "main-idea",
+   "script": [
+    {
+     "s": "A",
+     "t": "우리는 합의를 모두가 만족한 상태로 오해하곤 합니다. 실제의 합의는 각자 불만이 조금 남아도 결정 과정을 받아들일 수 있는 상태에 가깝습니다. 그래서 결과만큼 절차의 공정함이 중요합니다."
+    }
+   ],
+   "q": "강연의 중심 생각을 고르십시오.",
+   "options": [
+    "합의란 모든 사람의 불만이 사라진 상태이다.",
+    "결과만 좋으면 절차는 중요하지 않다.",
+    "불만이 남는 결정은 합의라고 할 수 없다.",
+    "합의에는 받아들일 만한 공정한 절차가 핵심이다."
+   ],
+   "answer": 3,
+   "evidence": "결과만큼 절차의 공정함이 중요합니다",
+   "why": {
+    "en": "“결과만큼 절차의 공정함이 중요합니다” – fair procedure is central to consensus.",
+    "vi": "“결과만큼 절차의 공정함이 중요합니다” – thủ tục công bằng là cốt lõi của đồng thuận.",
+    "es": "“결과만큼 절차의 공정함이 중요합니다” – un procedimiento justo es clave para el consenso.",
+    "pt": "“결과만큼 절차의 공정함이 중요합니다” – um procedimento justo é central para o consenso.",
+    "fr": "“결과만큼 절차의 공정함이 중요합니다” – une procédure équitable est essentielle au consensus.",
+    "de": "“결과만큼 절차의 공정함이 중요합니다” – ein faires Verfahren ist zentral für den Konsens.",
+    "id": "“결과만큼 절차의 공정함이 중요합니다” – prosedur yang adil merupakan inti dari kesepakatan.",
+    "th": "“결과만큼 절차의 공정함이 중요합니다” – กระบวนการที่เป็นธรรมคือหัวใจของฉันทามติ",
+    "zh": "“결과만큼 절차의 공정함이 중요합니다”——程序公正是达成共识的核心。",
+    "ja": "“결과만큼 절차의 공정함이 중요합니다”は、合意には公正な手続きが欠かせないという意味です。",
+    "ko": "“결과만큼 절차의 공정함이 중요합니다”라는 것은 합의에는 공정한 절차가 핵심이라는 뜻이에요.",
+    "hi": "“결과만큼 절차의 공정함이 중요합니다”: सहमति के लिए निष्पक्ष प्रक्रिया बहुत ज़रूरी है।",
+    "ar": "“결과만큼 절차의 공정함이 중요합니다” – عدالة الإجراءات أساسية للوصول إلى التوافق.",
+    "ru": "“결과만큼 절차의 공정함이 중요합니다” – честная процедура играет главную роль в достижении согласия.",
+    "tr": "“결과만큼 절차의 공정함이 중요합니다” – uzlaşmanın merkezinde adil süreç vardır."
+   }
+  },
+  {
+   "id": "ko2-2-L14",
+   "section": "listen",
+   "level": 6,
+   "type": "inference",
+   "script": [
+    {
+     "s": "A",
+     "t": "요즘은 지도를 보지 않고 안내 음성만 따라가요."
+    },
+    {
+     "s": "B",
+     "t": "저도 편해서 그러는데, 같은 길을 열 번 가고도 혼자서는 못 가겠더군요."
+    }
+   ],
+   "q": "B의 말에서 알 수 있는 것을 고르십시오.",
+   "options": [
+    "안내 음성은 자주 틀린 길을 알려 준다.",
+    "같은 길을 가면 누구나 저절로 외우게 된다.",
+    "B는 안내 음성을 한 번도 써 보지 않았다.",
+    "안내에 의존하면 길이 잘 기억되지 않을 수 있다."
+   ],
+   "answer": 3,
+   "evidence": "열 번 가고도 혼자서는 못 가겠더군요",
+   "why": {
+    "en": "“열 번 가고도 혼자서는 못 가겠더군요” – relying on guidance hindered memorising the route.",
+    "vi": "“열 번 가고도 혼자서는 못 가겠더군요” – dựa vào chỉ đường nên không nhớ lối.",
+    "es": "“열 번 가고도 혼자서는 못 가겠더군요” – depender de la guía impidió memorizar el camino.",
+    "pt": "“열 번 가고도 혼자서는 못 가겠더군요” – depender da orientação atrapalhou a memorização do caminho.",
+    "fr": "“열 번 가고도 혼자서는 못 가겠더군요” – se fier au guidage a empêché de mémoriser le trajet.",
+    "de": "“열 번 가고도 혼자서는 못 가겠더군요” – das Verlassen auf die Navigation verhinderte, sich den Weg zu merken.",
+    "id": "“열 번 가고도 혼자서는 못 가겠더군요” – bergantung pada panduan menghambat penghafalan rute.",
+    "th": "“열 번 가고도 혼자서는 못 가겠더군요” – การพึ่งการนำทางทำให้จำเส้นทางได้ยาก",
+    "zh": "“열 번 가고도 혼자서는 못 가겠더군요”——依赖导航妨碍了记住路线。",
+    "ja": "“열 번 가고도 혼자서는 못 가겠더군요”のように、案内に頼ったため道を覚えられませんでした。",
+    "ko": "“열 번 가고도 혼자서는 못 가겠더군요”처럼 안내에 의지해서 길을 외우지 못했어요.",
+    "hi": "“열 번 가고도 혼자서는 못 가겠더군요”: निर्देशन पर निर्भर रहने से रास्ता याद नहीं हुआ।",
+    "ar": "“열 번 가고도 혼자서는 못 가겠더군요” – الاعتماد على الإرشاد أعاق حفظ الطريق.",
+    "ru": "“열 번 가고도 혼자서는 못 가겠더군요” – зависимость от подсказок мешала запомнить маршрут.",
+    "tr": "“열 번 가고도 혼자서는 못 가겠더군요” – yönlendirmeye bağımlılık yolu ezberlemeyi engelledi."
+   }
+  },
+  {
+   "id": "ko2-2-L15",
+   "section": "listen",
+   "level": 6,
+   "type": "detail",
+   "script": [
+    {
+     "s": "A",
+     "t": "옛 건축물을 복원할 때 새로 넣은 부재를 일부러 구별되게 만드는 원칙이 있습니다. 후대 사람이 원래 것과 고친 것을 혼동하지 않게 하기 위해서입니다. 겉보기의 완벽함보다 기록의 정직함을 앞세우는 셈입니다."
+    }
+   ],
+   "q": "들은 내용과 같은 것을 고르십시오.",
+   "options": [
+    "새 부재는 원래 것과 똑같이 보이게 감춘다.",
+    "복원에서는 겉모습의 완벽함이 가장 우선이다.",
+    "새로 넣은 부분은 원래 것과 구별되게 한다.",
+    "후대 사람이 구별하지 못해야 좋은 복원이다."
+   ],
+   "answer": 2,
+   "evidence": "새로 넣은 부재를 일부러 구별되게 만드는 원칙",
+   "why": {
+    "en": "“새로 넣은 부재를 일부러 구별되게 만드는 원칙” – new parts are deliberately distinguishable.",
+    "vi": "“새로 넣은 부재를 일부러 구별되게 만드는 원칙” – phần mới được làm cho phân biệt được.",
+    "es": "“새로 넣은 부재를 일부러 구별되게 만드는 원칙” – las piezas nuevas se hacen distinguibles a propósito.",
+    "pt": "“새로 넣은 부재를 일부러 구별되게 만드는 원칙” – as peças novas são feitas propositalmente distinguíveis.",
+    "fr": "“새로 넣은 부재를 일부러 구별되게 만드는 원칙” – les pièces neuves sont volontairement rendues reconnaissables.",
+    "de": "“새로 넣은 부재를 일부러 구별되게 만드는 원칙” – neue Bauteile werden bewusst erkennbar gemacht.",
+    "id": "“새로 넣은 부재를 일부러 구별되게 만드는 원칙” – bagian baru sengaja dibuat agar bisa dibedakan.",
+    "th": "“새로 넣은 부재를 일부러 구별되게 만드는 원칙” – ชิ้นส่วนใหม่ถูกทำให้แยกแยะได้โดยตั้งใจ",
+    "zh": "“새로 넣은 부재를 일부러 구별되게 만드는 원칙”——新添的构件特意做得可以区分。",
+    "ja": "“새로 넣은 부재를 일부러 구별되게 만드는 원칙”は、新しい部材をわざと見分けられるようにする原則です。",
+    "ko": "“새로 넣은 부재를 일부러 구별되게 만드는 원칙”은 새 부재를 일부러 알아볼 수 있게 만든다는 말이에요.",
+    "hi": "“새로 넣은 부재를 일부러 구별되게 만드는 원칙”: नए हिस्से जान-बूझकर पहचानने लायक बनाए जाते हैं।",
+    "ar": "“새로 넣은 부재를 일부러 구별되게 만드는 원칙” – تُصنع الأجزاء الجديدة عمدًا بحيث يمكن تمييزها.",
+    "ru": "“새로 넣은 부재를 일부러 구별되게 만드는 원칙” – новые детали намеренно делают отличимыми.",
+    "tr": "“새로 넣은 부재를 일부러 구별되게 만드는 원칙” – yeni parçalar bilerek ayırt edilebilir yapılıyor."
+   }
+  },
+  {
+   "id": "ko2-2-R01",
+   "section": "read",
+   "level": 3,
+   "type": "grammar",
+   "passage": "일찍 (  ) 기차를 놓칠 뻔했다.",
+   "q": "(  )에 들어갈 가장 알맞은 것을 고르십시오.",
+   "options": [
+    "나오지 않으려고",
+    "나오지 않았으면",
+    "나오지 않을수록",
+    "나오지 않다시피"
+   ],
+   "answer": 1,
+   "evidence": "놓칠 뻔했다",
+   "why": {
+    "en": "“놓칠 뻔했다” – a counterfactual condition pairs with -ㄹ 뻔했다.",
+    "vi": "“놓칠 뻔했다” – điều kiện giả định đi với -ㄹ 뻔했다.",
+    "es": "“놓칠 뻔했다” – una condición contrafactual se combina con -ㄹ 뻔했다.",
+    "pt": "“놓칠 뻔했다” – uma condição contrafactual combina com -ㄹ 뻔했다.",
+    "fr": "“놓칠 뻔했다” – une condition irréelle s'associe à -ㄹ 뻔했다.",
+    "de": "“놓칠 뻔했다” – eine irreale Bedingung steht zusammen mit -ㄹ 뻔했다.",
+    "id": "“놓칠 뻔했다” – kondisi pengandaian berpasangan dengan -ㄹ 뻔했다.",
+    "th": "“놓칠 뻔했다” – เงื่อนไขที่ตรงข้ามกับความจริงใช้คู่กับ -ㄹ 뻔했다",
+    "zh": "“놓칠 뻔했다”——与事实相反的条件常和 -ㄹ 뻔했다 搭配。",
+    "ja": "“놓칠 뻔했다”の、実現しなかった条件には-ㄹ 뻔했다が呼応します。",
+    "ko": "“놓칠 뻔했다”처럼 일어나지 않은 일을 가정할 때는 -ㄹ 뻔했다가 어울려요.",
+    "hi": "“놓칠 뻔했다”: न घटी घटना वाली शर्त के साथ -ㄹ 뻔했다 आता है।",
+    "ar": "“놓칠 뻔했다” – الشرط المخالف للواقع يقترن بالصيغة -ㄹ 뻔했다.",
+    "ru": "“놓칠 뻔했다” – нереализованное условие сочетается с -ㄹ 뻔했다.",
+    "tr": "“놓칠 뻔했다” – gerçekleşmemiş koşul -ㄹ 뻔했다 ile eşleşir."
+   }
+  },
+  {
+   "id": "ko2-2-R02",
+   "section": "read",
+   "level": 3,
+   "type": "synonym",
+   "passage": "그 친구는 아무리 <u>바빠도</u> 내 부탁을 들어준다.",
+   "q": "밑줄 친 부분과 의미가 가장 비슷한 것을 고르십시오.",
+   "options": [
+    "바쁘길래",
+    "바쁠지라도",
+    "바쁘더니",
+    "바쁜 탓에"
+   ],
+   "answer": 1,
+   "evidence": "<u>바빠도</u>",
+   "why": {
+    "en": "“바빠도” – -아/어도 and -(으)ㄹ지라도 both mean “even if”.",
+    "vi": "“바빠도” – -아/어도 và -(으)ㄹ지라도 đều mang nghĩa “dù có… đi nữa”.",
+    "es": "“바빠도” – -아/어도 y -(으)ㄹ지라도 significan «aunque».",
+    "pt": "“바빠도” – -아/어도 e -(으)ㄹ지라도 significam “mesmo que”.",
+    "fr": "“바빠도” – -아/어도 et -(으)ㄹ지라도 signifient tous deux « même si ».",
+    "de": "“바빠도” – -아/어도 und -(으)ㄹ지라도 bedeuten beide „selbst wenn“.",
+    "id": "“바빠도” – -아/어도 dan -(으)ㄹ지라도 sama-sama berarti “sekalipun”.",
+    "th": "“바빠도” – -아/어도 และ -(으)ㄹ지라도 ต่างหมายถึง “ถึงแม้ว่า”",
+    "zh": "“바빠도”——-아/어도 和 -(으)ㄹ지라도 都表示“即使”。",
+    "ja": "“바빠도”の-아/어도と-(으)ㄹ지라도は、どちらも「たとえ～ても」を意味します。",
+    "ko": "“바빠도”의 -아/어도와 -(으)ㄹ지라도는 둘 다 가정해서 양보하는 뜻이에요.",
+    "hi": "“바빠도”: -아/어도 और -(으)ㄹ지라도 दोनों का अर्थ “भले ही” है।",
+    "ar": "“바빠도” – كل من -아/어도 و -(으)ㄹ지라도 تعني «حتى لو».",
+    "ru": "“바빠도” – и -아/어도, и -(으)ㄹ지라도 означают «даже если».",
+    "tr": "“바빠도” – -아/어도 ve -(으)ㄹ지라도 ikisi de “olsa bile” anlamına gelir."
+   }
+  },
+  {
+   "id": "ko2-2-R03",
+   "section": "read",
+   "level": 3,
+   "type": "notice",
+   "passage": "주말 나눔 장터 안내\n- 일시: 5월 둘째 토요일 11시~15시\n- 장소: 구청 앞 광장 (비가 오면 구청 1층)\n- 판매 희망자는 사전 신청, 구경은 누구나",
+   "q": "내용과 같은 것을 고르십시오.",
+   "options": [
+    "구경하려면 미리 신청해야 한다.",
+    "비가 와도 장터는 열린다.",
+    "장터는 매주 토요일에 열린다.",
+    "판매는 당일 아무나 할 수 있다."
+   ],
+   "answer": 1,
+   "evidence": "비가 오면 구청 1층",
+   "why": {
+    "en": "“비가 오면 구청 1층” – it moves indoors if it rains.",
+    "vi": "“비가 오면 구청 1층” – trời mưa thì chuyển vào tầng 1.",
+    "es": "“비가 오면 구청 1층” – si llueve, se traslada al interior.",
+    "pt": "“비가 오면 구청 1층” – se chover, passa para um local coberto.",
+    "fr": "“비가 오면 구청 1층” – en cas de pluie, cela a lieu à l'intérieur.",
+    "de": "“비가 오면 구청 1층” – bei Regen wird es nach drinnen verlegt.",
+    "id": "“비가 오면 구청 1층” – jika hujan, acaranya dipindahkan ke dalam ruangan.",
+    "th": "“비가 오면 구청 1층” – หากฝนตกจะย้ายเข้าไปจัดในอาคาร",
+    "zh": "“비가 오면 구청 1층”——下雨的话改到室内举行。",
+    "ja": "“비가 오면 구청 1층”とあるように、雨の場合は屋内に移ります。",
+    "ko": "“비가 오면 구청 1층”이라고 했으니 비가 오면 실내에서 해요.",
+    "hi": "“비가 오면 구청 1층”: बारिश होने पर आयोजन अंदर होगा।",
+    "ar": "“비가 오면 구청 1층” – يُنقل الحدث إلى الداخل إذا هطل المطر.",
+    "ru": "“비가 오면 구청 1층” – в случае дождя мероприятие переносят в помещение.",
+    "tr": "“비가 오면 구청 1층” – yağmur yağarsa etkinlik kapalı alana alınıyor."
+   }
+  },
+  {
+   "id": "ko2-2-R04",
+   "section": "read",
+   "level": 3,
+   "type": "cloze",
+   "passage": "식물에 물을 줄 때는 날짜를 정해 두기보다 흙을 만져 보는 것이 좋다. 계절과 장소에 따라 흙이 (  ) 때문이다.",
+   "q": "(  )에 들어갈 가장 알맞은 것을 고르십시오.",
+   "options": [
+    "색깔이 모두 같아지기",
+    "마르는 속도가 다르기",
+    "화분보다 무거워지기",
+    "냄새가 전혀 없기"
+   ],
+   "answer": 1,
+   "evidence": "계절과 장소에 따라",
+   "why": {
+    "en": "“계절과 장소에 따라” – drying speed varies with season and place.",
+    "vi": "“계절과 장소에 따라” – tốc độ khô khác theo mùa và nơi.",
+    "es": "“계절과 장소에 따라” – la velocidad de secado varía según la estación y el lugar.",
+    "pt": "“계절과 장소에 따라” – a velocidade de secagem varia conforme a estação e o lugar.",
+    "fr": "“계절과 장소에 따라” – la vitesse de séchage varie selon la saison et le lieu.",
+    "de": "“계절과 장소에 따라” – die Trocknungsgeschwindigkeit hängt von Jahreszeit und Ort ab.",
+    "id": "“계절과 장소에 따라” – kecepatan mengering berbeda menurut musim dan tempat.",
+    "th": "“계절과 장소에 따라” – ความเร็วในการแห้งต่างกันตามฤดูกาลและสถานที่",
+    "zh": "“계절과 장소에 따라”——晾干速度因季节和地点而异。",
+    "ja": "“계절과 장소에 따라”とあるように、乾く速さは季節と場所で変わります。",
+    "ko": "“계절과 장소에 따라”라고 했으니 마르는 속도는 계절과 장소마다 달라요.",
+    "hi": "“계절과 장소에 따라”: सूखने की गति मौसम और जगह के अनुसार बदलती है।",
+    "ar": "“계절과 장소에 따라” – تختلف سرعة الجفاف باختلاف الفصل والمكان.",
+    "ru": "“계절과 장소에 따라” – скорость высыхания зависит от сезона и места.",
+    "tr": "“계절과 장소에 따라” – kuruma hızı mevsime ve yere göre değişir."
+   }
+  },
+  {
+   "id": "ko2-2-R05",
+   "section": "read",
+   "level": 4,
+   "type": "same",
+   "passage": "어느 마을에서는 빈 버스 정류장 벽에 작은 책장을 설치했다. 누구나 책을 가져가 읽을 수 있고 돌려주는 기한은 없다. 책장 관리는 주민들이 번갈아 맡는다.",
+   "q": "내용과 같은 것을 고르십시오.",
+   "options": [
+    "책은 일주일 안에 반납해야 한다.",
+    "주민들이 돌아가며 책장을 관리한다.",
+    "책장은 도서관 직원이 관리한다.",
+    "마을 회원만 책을 읽을 수 있다."
+   ],
+   "answer": 1,
+   "evidence": "책장 관리는 주민들이 번갈아 맡는다",
+   "why": {
+    "en": "“책장 관리는 주민들이 번갈아 맡는다” – residents take turns managing the shelf.",
+    "vi": "“책장 관리는 주민들이 번갈아 맡는다” – cư dân luân phiên quản lý kệ sách.",
+    "es": "“책장 관리는 주민들이 번갈아 맡는다” – los vecinos se turnan para cuidar la estantería.",
+    "pt": "“책장 관리는 주민들이 번갈아 맡는다” – os moradores se revezam para cuidar da estante.",
+    "fr": "“책장 관리는 주민들이 번갈아 맡는다” – les habitants s'occupent à tour de rôle de l'étagère.",
+    "de": "“책장 관리는 주민들이 번갈아 맡는다” – die Anwohner betreuen das Regal abwechselnd.",
+    "id": "“책장 관리는 주민들이 번갈아 맡는다” – warga bergiliran mengurus rak buku.",
+    "th": "“책장 관리는 주민들이 번갈아 맡는다” – ชาวบ้านผลัดกันดูแลชั้นหนังสือ",
+    "zh": "“책장 관리는 주민들이 번갈아 맡는다”——居民轮流管理书架。",
+    "ja": "“책장 관리는 주민들이 번갈아 맡는다”とあるように、住民が交代で本棚を管理します。",
+    "ko": "“책장 관리는 주민들이 번갈아 맡는다”라고 했으니 주민들이 돌아가며 책장을 관리해요.",
+    "hi": "“책장 관리는 주민들이 번갈아 맡는다”: निवासी बारी-बारी से किताबों की अलमारी सँभालते हैं।",
+    "ar": "“책장 관리는 주민들이 번갈아 맡는다” – يتناوب السكان على إدارة رف الكتب.",
+    "ru": "“책장 관리는 주민들이 번갈아 맡는다” – жильцы по очереди следят за книжной полкой.",
+    "tr": "“책장 관리는 주민들이 번갈아 맡는다” – mahalle sakinleri kitaplığı sırayla yönetiyor."
+   }
+  },
+  {
+   "id": "ko2-2-R06",
+   "section": "read",
+   "level": 4,
+   "type": "order",
+   "passage": "(가) 이럴 때는 목표를 아주 작게 나누는 것이 좋다.\n(나) 큰 계획을 세우고도 시작하지 못하는 경우가 많다.\n(다) 작은 일을 끝냈다는 느낌이 다음 행동을 끌어내기 때문이다.\n(라) 해야 할 일이 막막하게 느껴지는 탓이다.",
+   "q": "순서대로 맞게 배열한 것을 고르십시오.",
+   "options": [
+    "(가)-(나)-(다)-(라)",
+    "(나)-(다)-(라)-(가)",
+    "(라)-(가)-(나)-(다)",
+    "(나)-(라)-(가)-(다)"
+   ],
+   "answer": 3,
+   "evidence": "해야 할 일이 막막하게 느껴지는 탓이다",
+   "why": {
+    "en": "“해야 할 일이 막막하게 느껴지는 탓이다” – problem, cause, solution, reason.",
+    "vi": "“해야 할 일이 막막하게 느껴지는 탓이다” – vấn đề, nguyên nhân, giải pháp, lý do.",
+    "es": "“해야 할 일이 막막하게 느껴지는 탓이다” – problema, causa, solución y razón.",
+    "pt": "“해야 할 일이 막막하게 느껴지는 탓이다” – problema, causa, solução, razão.",
+    "fr": "“해야 할 일이 막막하게 느껴지는 탓이다” – problème, cause, solution, justification.",
+    "de": "“해야 할 일이 막막하게 느껴지는 탓이다” – Problem, Ursache, Lösung, Begründung.",
+    "id": "“해야 할 일이 막막하게 느껴지는 탓이다” – urutannya: masalah, penyebab, solusi, alasan.",
+    "th": "“해야 할 일이 막막하게 느껴지는 탓이다” – ลำดับคือ ปัญหา สาเหตุ ทางแก้ และเหตุผล",
+    "zh": "“해야 할 일이 막막하게 느껴지는 탓이다”——顺序是：问题、原因、解决办法、理由。",
+    "ja": "“해야 할 일이 막막하게 느껴지는 탓이다”の流れは、問題、原因、解決策、理由です。",
+    "ko": "“해야 할 일이 막막하게 느껴지는 탓이다”를 보면 문제, 원인, 해결 방법, 이유의 순서예요.",
+    "hi": "“해야 할 일이 막막하게 느껴지는 탓이다”: क्रम है समस्या, कारण, समाधान, तर्क।",
+    "ar": "“해야 할 일이 막막하게 느껴지는 탓이다” – مشكلة، ثم سبب، ثم حل، ثم تعليل.",
+    "ru": "“해야 할 일이 막막하게 느껴지는 탓이다” – проблема, причина, решение, обоснование.",
+    "tr": "“해야 할 일이 막막하게 느껴지는 탓이다” – sorun, neden, çözüm, gerekçe."
+   }
+  },
+  {
+   "id": "ko2-2-R07",
+   "section": "read",
+   "level": 4,
+   "type": "main-idea",
+   "passage": "잠을 줄여 공부 시간을 늘리는 학생이 있다. 그러나 배운 내용은 자는 동안 정리되어 오래 남는다. 책상 앞 시간만 늘리는 것은 모래 위에 쌓는 것과 같다.",
+   "q": "글의 중심 생각을 고르십시오.",
+   "options": [
+    "공부 시간은 길수록 효과적이다.",
+    "시험 전에는 잠을 줄여야 한다.",
+    "책상은 편안한 것을 써야 한다.",
+    "충분한 잠이 학습에 필요하다."
+   ],
+   "answer": 3,
+   "evidence": "배운 내용은 자는 동안 정리되어 오래 남는다",
+   "why": {
+    "en": "“배운 내용은 자는 동안 정리되어 오래 남는다” – sleep consolidates what is learned.",
+    "vi": "“배운 내용은 자는 동안 정리되어 오래 남는다” – giấc ngủ củng cố kiến thức.",
+    "es": "“배운 내용은 자는 동안 정리되어 오래 남는다” – el sueño consolida lo aprendido.",
+    "pt": "“배운 내용은 자는 동안 정리되어 오래 남는다” – o sono consolida o que foi aprendido.",
+    "fr": "“배운 내용은 자는 동안 정리되어 오래 남는다” – le sommeil consolide les apprentissages.",
+    "de": "“배운 내용은 자는 동안 정리되어 오래 남는다” – Schlaf festigt das Gelernte.",
+    "id": "“배운 내용은 자는 동안 정리되어 오래 남는다” – tidur memantapkan apa yang telah dipelajari.",
+    "th": "“배운 내용은 자는 동안 정리되어 오래 남는다” – การนอนหลับช่วยตอกย้ำสิ่งที่ได้เรียนรู้",
+    "zh": "“배운 내용은 자는 동안 정리되어 오래 남는다”——睡眠能巩固所学内容。",
+    "ja": "“배운 내용은 자는 동안 정리되어 오래 남는다”は、睡眠が学んだことを定着させるという意味です。",
+    "ko": "“배운 내용은 자는 동안 정리되어 오래 남는다”는 자는 동안 배운 것이 단단히 기억된다는 뜻이에요.",
+    "hi": "“배운 내용은 자는 동안 정리되어 오래 남는다”: नींद सीखी हुई बातों को पक्का करती है।",
+    "ar": "“배운 내용은 자는 동안 정리되어 오래 남는다” – النوم يرسّخ ما تم تعلمه.",
+    "ru": "“배운 내용은 자는 동안 정리되어 오래 남는다” – сон закрепляет выученное.",
+    "tr": "“배운 내용은 자는 동안 정리되어 오래 남는다” – uyku öğrenilenleri pekiştirir."
+   }
+  },
+  {
+   "id": "ko2-2-R08",
+   "section": "read",
+   "level": 4,
+   "type": "insert",
+   "passage": "손 글씨는 느리다. (㉠) 그래서 모든 말을 받아 적을 수 없다. (㉡) 자연히 중요한 것을 골라 자기 말로 바꾸게 된다. (㉢)\n<보기> 이 과정에서 내용을 한 번 더 생각하게 된다.",
+   "q": "<보기>의 문장이 들어갈 곳을 고르십시오.",
+   "options": [
+    "㉠",
+    "㉡",
+    "㉢",
+    "글의 맨 앞"
+   ],
+   "answer": 2,
+   "evidence": "중요한 것을 골라 자기 말로 바꾸게 된다",
+   "why": {
+    "en": "“중요한 것을 골라 자기 말로 바꾸게 된다” – “this process” refers to selecting and rephrasing.",
+    "vi": "“중요한 것을 골라 자기 말로 바꾸게 된다” – “quá trình này” chỉ việc chọn lọc, diễn đạt lại.",
+    "es": "“중요한 것을 골라 자기 말로 바꾸게 된다” – «este proceso» se refiere a seleccionar y reformular.",
+    "pt": "“중요한 것을 골라 자기 말로 바꾸게 된다” – “esse processo” se refere a selecionar e reformular.",
+    "fr": "“중요한 것을 골라 자기 말로 바꾸게 된다” – « ce processus » renvoie au fait de sélectionner et de reformuler.",
+    "de": "“중요한 것을 골라 자기 말로 바꾸게 된다” – „dieser Vorgang“ bezieht sich auf das Auswählen und Umformulieren.",
+    "id": "“중요한 것을 골라 자기 말로 바꾸게 된다” – “proses ini” merujuk pada memilih dan merumuskan ulang.",
+    "th": "“중요한 것을 골라 자기 말로 바꾸게 된다” – “กระบวนการนี้” หมายถึงการคัดเลือกและเรียบเรียงใหม่",
+    "zh": "“중요한 것을 골라 자기 말로 바꾸게 된다”——“这个过程”指挑选内容并用自己的话重述。",
+    "ja": "“중요한 것을 골라 자기 말로 바꾸게 된다”の「この過程」は、大事な点を選んで言い換えることを指します。",
+    "ko": "“중요한 것을 골라 자기 말로 바꾸게 된다”에서 “이 과정”은 중요한 것을 골라 바꿔 말하는 일을 가리켜요.",
+    "hi": "“중요한 것을 골라 자기 말로 바꾸게 된다”: “यह प्रक्रिया” ज़रूरी बातें चुनकर अपने शब्दों में कहने को बताती है।",
+    "ar": "“중요한 것을 골라 자기 말로 바꾸게 된다” – تشير «هذه العملية» إلى الانتقاء وإعادة الصياغة.",
+    "ru": "“중요한 것을 골라 자기 말로 바꾸게 된다” – «этот процесс» означает отбор и пересказ своими словами.",
+    "tr": "“중요한 것을 골라 자기 말로 바꾸게 된다” – “bu süreç”, seçip kendi sözleriyle ifade etmeyi anlatır."
+   }
+  },
+  {
+   "id": "ko2-2-R09",
+   "section": "read",
+   "level": 5,
+   "type": "cloze",
+   "passage": "회의에서 침묵은 흔히 동의로 받아들여진다. 그러나 반대 의견을 내면 불이익이 있으리라 여기는 곳에서 침묵은 (  ) 신호일 수 있다.",
+   "q": "(  )에 들어갈 가장 알맞은 것을 고르십시오.",
+   "options": [
+    "말하기를 포기했다는",
+    "모두가 만족하고 있다는",
+    "토론이 충분히 끝났다는",
+    "새 의견이 곧 나온다는"
+   ],
+   "answer": 0,
+   "evidence": "불이익이 있으리라 여기는 곳에서",
+   "why": {
+    "en": "“불이익이 있으리라 여기는 곳에서” – where dissent is risky, silence means giving up speaking.",
+    "vi": "“불이익이 있으리라 여기는 곳에서” – nơi phản đối bị thiệt, im lặng là bỏ cuộc.",
+    "es": "“불이익이 있으리라 여기는 곳에서” – donde disentir es arriesgado, callar significa renunciar a hablar.",
+    "pt": "“불이익이 있으리라 여기는 곳에서” – onde discordar é arriscado, o silêncio significa desistir de falar.",
+    "fr": "“불이익이 있으리라 여기는 곳에서” – là où contester est risqué, se taire revient à renoncer à parler.",
+    "de": "“불이익이 있으리라 여기는 곳에서” – wo Widerspruch riskant ist, heißt Schweigen, auf das Reden zu verzichten.",
+    "id": "“불이익이 있으리라 여기는 곳에서” – jika berbeda pendapat itu berisiko, diam berarti melepaskan hak bicara.",
+    "th": "“불이익이 있으리라 여기는 곳에서” – ในที่ที่การเห็นต่างมีความเสี่ยง การเงียบคือการสละสิทธิ์พูด",
+    "zh": "“불이익이 있으리라 여기는 곳에서”——当提出异议有风险时，沉默就等于放弃发言。",
+    "ja": "“불이익이 있으리라 여기는 곳에서”のように反対が危険な場では、沈黙は発言をあきらめることを意味します。",
+    "ko": "“불이익이 있으리라 여기는 곳에서”처럼 반대하기 위험한 곳에서 침묵은 말하기를 포기한 것이에요.",
+    "hi": "“불이익이 있으리라 여기는 곳에서”: जहाँ असहमति जोखिम भरी हो, वहाँ चुप्पी का मतलब बोलना छोड़ देना है।",
+    "ar": "“불이익이 있으리라 여기는 곳에서” – حيث تكون المخالفة محفوفة بالمخاطر يعني الصمت التخلي عن الكلام.",
+    "ru": "“불이익이 있으리라 여기는 곳에서” – там, где несогласие рискованно, молчание означает отказ от высказывания.",
+    "tr": "“불이익이 있으리라 여기는 곳에서” – karşı çıkmanın riskli olduğu yerde susmak, konuşmaktan vazgeçmek demektir."
+   }
+  },
+  {
+   "id": "ko2-2-R10",
+   "section": "read",
+   "level": 5,
+   "type": "main-idea",
+   "passage": "빈 땅이 생기면 서둘러 시설을 채우려 한다. 하지만 용도를 정하지 않은 공간에서 아이는 놀이를 만들고 이웃은 우연히 마주친다. 도시에는 아무것도 정해 주지 않는 자리도 필요하다.",
+   "q": "필자의 주장으로 가장 알맞은 것을 고르십시오.",
+   "options": [
+    "도시에는 용도가 정해지지 않은 공간도 있어야 한다.",
+    "빈 땅은 가능한 한 빨리 시설로 채워야 한다.",
+    "아이들의 놀이터에는 기구를 더 설치해야 한다.",
+    "이웃과 마주치지 않도록 공간을 나눠야 한다."
+   ],
+   "answer": 0,
+   "evidence": "아무것도 정해 주지 않는 자리도 필요하다",
+   "why": {
+    "en": "“아무것도 정해 주지 않는 자리도 필요하다” – the writer argues for open, undefined space.",
+    "vi": "“아무것도 정해 주지 않는 자리도 필요하다” – tác giả ủng hộ không gian để ngỏ.",
+    "es": "“아무것도 정해 주지 않는 자리도 필요하다” – el autor defiende los espacios abiertos y sin definir.",
+    "pt": "“아무것도 정해 주지 않는 자리도 필요하다” – o autor defende espaços abertos e sem definição.",
+    "fr": "“아무것도 정해 주지 않는 자리도 필요하다” – l'auteur plaide pour des espaces ouverts et sans usage défini.",
+    "de": "“아무것도 정해 주지 않는 자리도 필요하다” – die Autorin oder der Autor plädiert für offene, unbestimmte Räume.",
+    "id": "“아무것도 정해 주지 않는 자리도 필요하다” – penulis berpendapat perlunya ruang terbuka yang tidak ditentukan.",
+    "th": "“아무것도 정해 주지 않는 자리도 필요하다” – ผู้เขียนสนับสนุนให้มีพื้นที่เปิดที่ไม่กำหนดอะไรไว้",
+    "zh": "“아무것도 정해 주지 않는 자리도 필요하다”——作者主张也需要开放、不作规定的空间。",
+    "ja": "“아무것도 정해 주지 않는 자리도 필요하다”で、筆者は用途を決めない自由な空間を主張しています。",
+    "ko": "“아무것도 정해 주지 않는 자리도 필요하다”라고 하며 글쓴이는 쓰임이 정해지지 않은 공간이 필요하다고 주장해요.",
+    "hi": "“아무것도 정해 주지 않는 자리도 필요하다”: लेखक खुली, बिना तय उपयोग वाली जगह के पक्ष में है।",
+    "ar": "“아무것도 정해 주지 않는 자리도 필요하다” – يدافع الكاتب عن مساحة مفتوحة غير محددة الغرض.",
+    "ru": "“아무것도 정해 주지 않는 자리도 필요하다” – автор выступает за открытое пространство без заданного назначения.",
+    "tr": "“아무것도 정해 주지 않는 자리도 필요하다” – yazar açık ve tanımlanmamış alanları savunuyor."
+   }
+  },
+  {
+   "id": "ko2-2-R11",
+   "section": "read",
+   "level": 5,
+   "type": "attitude",
+   "passage": "편리하다는 이유로 포장이 한 겹씩 늘었다. 상자를 열면 또 상자다. 이것을 정성이라 부른다면, 쌓여 가는 쓰레기 앞에서 참 염치없는 정성이다.",
+   "q": "필자의 태도로 알맞은 것을 고르십시오.",
+   "options": [
+    "과한 포장을 비꼬며 비판한다.",
+    "정성스러운 포장에 감탄한다.",
+    "포장 기술의 발전을 기대한다.",
+    "쓰레기 문제를 대수롭지 않게 본다."
+   ],
+   "answer": 0,
+   "evidence": "참 염치없는 정성이다",
+   "why": {
+    "en": "“참 염치없는 정성이다” – the ironic phrase criticises over-packaging.",
+    "vi": "“참 염치없는 정성이다” – cụm mỉa mai phê phán bao bì quá mức.",
+    "es": "“참 염치없는 정성이다” – la expresión irónica critica el exceso de embalaje.",
+    "pt": "“참 염치없는 정성이다” – a expressão irônica critica o excesso de embalagem.",
+    "fr": "“참 염치없는 정성이다” – l'expression ironique critique le suremballage.",
+    "de": "“참 염치없는 정성이다” – die ironische Wendung kritisiert übermäßige Verpackung.",
+    "id": "“참 염치없는 정성이다” – ungkapan ironis ini mengkritik pengemasan berlebihan.",
+    "th": "“참 염치없는 정성이다” – สำนวนประชดนี้วิจารณ์การบรรจุหีบห่อเกินจำเป็น",
+    "zh": "“참 염치없는 정성이다”——这个反讽说法批评了过度包装。",
+    "ja": "“참 염치없는 정성이다”という皮肉な表現は、過剰包装を批判しています。",
+    "ko": "“참 염치없는 정성이다”라는 반어적인 표현으로 지나친 포장을 비판해요.",
+    "hi": "“참 염치없는 정성이다”: यह व्यंग्यात्मक वाक्यांश ज़रूरत से ज़्यादा पैकेजिंग की आलोचना करता है।",
+    "ar": "“참 염치없는 정성이다” – هذه العبارة الساخرة تنتقد الإفراط في التغليف.",
+    "ru": "“참 염치없는 정성이다” – эта ироничная фраза критикует избыточную упаковку.",
+    "tr": "“참 염치없는 정성이다” – bu ironik ifade aşırı paketlemeyi eleştiriyor."
+   }
+  },
+  {
+   "id": "ko2-2-R12",
+   "section": "read",
+   "level": 5,
+   "type": "idiom",
+   "passage": "새로 온 직원은 어느 부서에나 아는 사람이 있어 일을 쉽게 풀어 간다. 한마디로 (  ).",
+   "q": "(  )에 들어갈 가장 알맞은 것을 고르십시오.",
+   "options": [
+    "귀가 얇다",
+    "입이 무겁다",
+    "손이 맵다",
+    "발이 넓다"
+   ],
+   "answer": 3,
+   "evidence": "어느 부서에나 아는 사람이 있어",
+   "why": {
+    "en": "“어느 부서에나 아는 사람이 있어” – 발이 넓다 means having many acquaintances.",
+    "vi": "“어느 부서에나 아는 사람이 있어” – 발이 넓다 là quen biết rộng.",
+    "es": "“어느 부서에나 아는 사람이 있어” – 발이 넓다 significa tener muchos conocidos.",
+    "pt": "“어느 부서에나 아는 사람이 있어” – 발이 넓다 significa ter muitos conhecidos.",
+    "fr": "“어느 부서에나 아는 사람이 있어” – 발이 넓다 signifie avoir de nombreuses connaissances.",
+    "de": "“어느 부서에나 아는 사람이 있어” – 발이 넓다 bedeutet, viele Bekannte zu haben.",
+    "id": "“어느 부서에나 아는 사람이 있어” – 발이 넓다 berarti punya banyak kenalan.",
+    "th": "“어느 부서에나 아는 사람이 있어” – 발이 넓다 หมายถึงมีคนรู้จักมาก",
+    "zh": "“어느 부서에나 아는 사람이 있어”——발이 넓다 指交际广、熟人多。",
+    "ja": "“어느 부서에나 아는 사람이 있어”に関して、발이 넓다は知り合いが多いという意味です。",
+    "ko": "“어느 부서에나 아는 사람이 있어”에서 발이 넓다는 아는 사람이 많다는 뜻이에요.",
+    "hi": "“어느 부서에나 아는 사람이 있어”: 발이 넓다 का अर्थ है बहुत लोगों से जान-पहचान होना।",
+    "ar": "“어느 부서에나 아는 사람이 있어” – يعني 발이 넓다 كثرة المعارف.",
+    "ru": "“어느 부서에나 아는 사람이 있어” – 발이 넓다 означает «иметь много знакомых».",
+    "tr": "“어느 부서에나 아는 사람이 있어” – 발이 넓다, çok tanıdığı olmak demektir."
+   }
+  },
+  {
+   "id": "ko2-2-R13",
+   "section": "read",
+   "level": 6,
+   "type": "cloze",
+   "passage": "평균은 편리하지만 때로 아무도 설명하지 못한다. 절반은 아주 춥고 절반은 아주 더운 방의 평균 온도가 알맞게 나올 수 있기 때문이다. 따라서 평균을 볼 때는 (  ) 함께 살펴야 한다.",
+   "q": "(  )에 들어갈 가장 알맞은 것을 고르십시오.",
+   "options": [
+    "숫자를 적은 사람이 누구인지를",
+    "계산에 걸린 시간이 얼마인지를",
+    "값들이 얼마나 흩어져 있는지를",
+    "평균이 예전보다 보기 좋은지를"
+   ],
+   "answer": 2,
+   "evidence": "절반은 아주 춥고 절반은 아주 더운 방",
+   "why": {
+    "en": "“절반은 아주 춥고 절반은 아주 더운 방” – spread must be checked besides the mean.",
+    "vi": "“절반은 아주 춥고 절반은 아주 더운 방” – phải xem độ phân tán cùng trung bình.",
+    "es": "“절반은 아주 춥고 절반은 아주 더운 방” – además de la media hay que revisar la dispersión.",
+    "pt": "“절반은 아주 춥고 절반은 아주 더운 방” – além da média, é preciso verificar a dispersão.",
+    "fr": "“절반은 아주 춥고 절반은 아주 더운 방” – outre la moyenne, il faut vérifier la dispersion.",
+    "de": "“절반은 아주 춥고 절반은 아주 더운 방” – neben dem Mittelwert muss man die Streuung prüfen.",
+    "id": "“절반은 아주 춥고 절반은 아주 더운 방” – selain rata-rata, sebaran juga harus diperiksa.",
+    "th": "“절반은 아주 춥고 절반은 아주 더운 방” – นอกจากค่าเฉลี่ยแล้วต้องตรวจดูการกระจายด้วย",
+    "zh": "“절반은 아주 춥고 절반은 아주 더운 방”——除了平均值，还必须查看离散程度。",
+    "ja": "“절반은 아주 춥고 절반은 아주 더운 방”のように、平均だけでなく散らばりも確認する必要があります。",
+    "ko": "“절반은 아주 춥고 절반은 아주 더운 방”처럼 평균뿐 아니라 흩어진 정도도 확인해야 해요.",
+    "hi": "“절반은 아주 춥고 절반은 아주 더운 방”: औसत के साथ आँकड़ों का फैलाव भी जाँचना चाहिए।",
+    "ar": "“절반은 아주 춥고 절반은 아주 더운 방” – يجب فحص التشتت إلى جانب المتوسط.",
+    "ru": "“절반은 아주 춥고 절반은 아주 더운 방” – кроме среднего нужно проверять разброс.",
+    "tr": "“절반은 아주 춥고 절반은 아주 더운 방” – ortalamanın yanında dağılıma da bakılmalı."
+   }
+  },
+  {
+   "id": "ko2-2-R14",
+   "section": "read",
+   "level": 6,
+   "type": "main-idea",
+   "passage": "관용은 모든 것을 좋다고 말하는 태도가 아니다. 동의하지 않으면서도 상대가 말할 자리를 지켜 주는 데에 그 뜻이 있다. 그러니 이견이 없는 곳에서는 관용을 시험할 일조차 없다.",
+   "q": "글의 중심 생각을 고르십시오.",
+   "options": [
+    "관용은 의견이 달라도 상대의 발언을 보장하는 것이다.",
+    "관용은 상대의 모든 의견에 찬성하는 것이다.",
+    "이견이 없는 사회일수록 관용이 크게 드러난다.",
+    "동의하지 않는 말은 막는 것이 관용이다."
+   ],
+   "answer": 0,
+   "evidence": "상대가 말할 자리를 지켜 주는 데에 그 뜻이 있다",
+   "why": {
+    "en": "“상대가 말할 자리를 지켜 주는 데에 그 뜻이 있다” – tolerance protects speech despite disagreement.",
+    "vi": "“상대가 말할 자리를 지켜 주는 데에 그 뜻이 있다” – khoan dung là bảo vệ quyền nói dù bất đồng.",
+    "es": "“상대가 말할 자리를 지켜 주는 데에 그 뜻이 있다” – la tolerancia protege la palabra pese al desacuerdo.",
+    "pt": "“상대가 말할 자리를 지켜 주는 데에 그 뜻이 있다” – a tolerância protege a fala apesar da discordância.",
+    "fr": "“상대가 말할 자리를 지켜 주는 데에 그 뜻이 있다” – la tolérance protège la parole malgré le désaccord.",
+    "de": "“상대가 말할 자리를 지켜 주는 데에 그 뜻이 있다” – Toleranz schützt das Rederecht trotz Uneinigkeit.",
+    "id": "“상대가 말할 자리를 지켜 주는 데에 그 뜻이 있다” – toleransi melindungi kesempatan berbicara meskipun ada perbedaan pendapat.",
+    "th": "“상대가 말할 자리를 지켜 주는 데에 그 뜻이 있다” – ความใจกว้างคือการปกป้องการพูดของอีกฝ่ายแม้เห็นต่าง",
+    "zh": "“상대가 말할 자리를 지켜 주는 데에 그 뜻이 있다”——宽容的意义在于即使意见不同也保护对方发言。",
+    "ja": "“상대가 말할 자리를 지켜 주는 데에 그 뜻이 있다”は、寛容とは意見が違っても相手の発言の場を守ることだという意味です。",
+    "ko": "“상대가 말할 자리를 지켜 주는 데에 그 뜻이 있다”라는 것은 생각이 달라도 상대가 말할 수 있게 해 주는 것이 관용이라는 뜻이에요.",
+    "hi": "“상대가 말할 자리를 지켜 주는 데에 그 뜻이 있다”: सहिष्णुता असहमति के बावजूद दूसरे के बोलने की जगह बचाती है।",
+    "ar": "“상대가 말할 자리를 지켜 주는 데에 그 뜻이 있다” – التسامح يحمي حق الكلام رغم الخلاف.",
+    "ru": "“상대가 말할 자리를 지켜 주는 데에 그 뜻이 있다” – терпимость защищает право высказаться несмотря на разногласия.",
+    "tr": "“상대가 말할 자리를 지켜 주는 데에 그 뜻이 있다” – hoşgörü, anlaşmazlığa rağmen söz hakkını korur."
+   }
+  },
+  {
+   "id": "ko2-2-R15",
+   "section": "read",
+   "level": 6,
+   "type": "inference",
+   "passage": "측정할 수 있는 것을 목표로 삼으면 사람들은 곧 숫자를 올리는 법을 익힌다. 상담 건수를 평가하자 상담 시간이 짧아졌다는 식이다. 지표는 거울이어야지 과녁이 되는 순간 흐려진다.",
+   "q": "글에서 추론할 수 있는 것을 고르십시오.",
+   "options": [
+    "지표를 목표로 삼으면 본래 가치를 해칠 수 있다.",
+    "상담 건수가 늘면 상담의 질도 함께 높아진다.",
+    "측정할 수 있는 것은 모두 목표로 삼아야 한다.",
+    "지표는 사람의 행동에 영향을 주지 않는다."
+   ],
+   "answer": 0,
+   "evidence": "과녁이 되는 순간 흐려진다",
+   "why": {
+    "en": "“과녁이 되는 순간 흐려진다” – targeting a metric distorts what it measured.",
+    "vi": "“과녁이 되는 순간 흐려진다” – biến chỉ số thành đích làm méo giá trị.",
+    "es": "“과녁이 되는 순간 흐려진다” – convertir un indicador en objetivo distorsiona lo que medía.",
+    "pt": "“과녁이 되는 순간 흐려진다” – transformar um indicador em alvo distorce o que ele media.",
+    "fr": "“과녁이 되는 순간 흐려진다” – faire d'un indicateur une cible fausse ce qu'il mesurait.",
+    "de": "“과녁이 되는 순간 흐려진다” – wird eine Kennzahl zum Ziel, verzerrt das, was sie gemessen hat.",
+    "id": "“과녁이 되는 순간 흐려진다” – menjadikan suatu indikator sebagai target mendistorsi apa yang diukurnya.",
+    "th": "“과녁이 되는 순간 흐려진다” – เมื่อตัวชี้วัดกลายเป็นเป้า สิ่งที่มันเคยวัดก็บิดเบือน",
+    "zh": "“과녁이 되는 순간 흐려진다”——一旦把指标当作目标，它所衡量的东西就会失真。",
+    "ja": "“과녁이 되는 순간 흐려진다”とあるように、指標が目標になると本来測っていたものがゆがみます。",
+    "ko": "“과녁이 되는 순간 흐려진다”라고 했으니 지표가 목표가 되면 원래 재던 것이 왜곡돼요.",
+    "hi": "“과녁이 되는 순간 흐려진다”: किसी पैमाने को लक्ष्य बना देने पर वह जो मापता था, वह विकृत हो जाता है।",
+    "ar": "“과녁이 되는 순간 흐려진다” – تحويل المقياس إلى هدف يشوّه ما كان يقيسه.",
+    "ru": "“과녁이 되는 순간 흐려진다” – превращение показателя в цель искажает то, что он измерял.",
+    "tr": "“과녁이 되는 순간 흐려진다” – bir ölçütü hedefe dönüştürmek ölçtüğü şeyi çarpıtır."
+   }
+  }
+ ],
+ "writing": [
+  {
+   "n": 51,
+   "prompt": "㉠과 ㉡에 알맞은 말을 각각 한 문장으로 쓰십시오.\n[이메일] 선생님, 안녕하세요. 제가 갑자기 병원에 가야 해서 내일 수업에 ( ㉠ ). 혹시 수업 자료를 ( ㉡ )?",
+   "min": 15,
+   "max": 80,
+   "keyPoints": [
+    "㉠[^㉡]*(못|어려|힘들|힘든|없|빠지|빠져|빠질|결석|불참)",
+    "㉡.*(수 있|수 없|주시|주실|주세|주겠|될까|부탁)"
+   ],
+   "sample": "㉠ 참석하지 못할 것 같습니다 ㉡ 이메일로 보내 주실 수 있을까요",
+   "why": {
+    "en": "㉠ politely says you cannot attend; ㉡ asks for the materials with an honorific request.",
+    "vi": "㉠ lịch sự báo vắng; ㉡ xin tài liệu bằng câu đề nghị kính ngữ.",
+    "es": "㉠ dice cortésmente que no se puede asistir; ㉡ pide los materiales con una petición honorífica.",
+    "pt": "㉠ diz educadamente que não poderá comparecer; ㉡ pede os materiais com um pedido honorífico.",
+    "fr": "㉠ dit poliment qu'on ne peut pas assister ; ㉡ demande les documents avec une formule honorifique.",
+    "de": "㉠ sagt höflich ab; ㉡ bittet in der Höflichkeitsform um die Unterlagen.",
+    "id": "㉠ dengan sopan menyatakan bahwa Anda tidak bisa hadir; ㉡ meminta materinya dengan permohonan bentuk hormat.",
+    "th": "㉠ บอกอย่างสุภาพว่าไม่สามารถเข้าร่วมได้ ㉡ ขอเอกสารด้วยคำขอแบบยกย่อง",
+    "zh": "㉠ 礼貌地说明自己无法出席；㉡ 用敬语请求索取资料。",
+    "ja": "㉠は出席できないことを丁寧に伝え、㉡は敬語を使って資料をお願いします。",
+    "ko": "㉠에는 참석할 수 없다는 말을 공손하게, ㉡에는 자료를 부탁하는 높임 표현을 써요.",
+    "hi": "㉠ में विनम्रता से कहें कि आप शामिल नहीं हो सकते; ㉡ में आदरसूचक भाषा में सामग्री माँगें।",
+    "ar": "تعتذر ㉠ بأدب عن عدم القدرة على الحضور، وتطلب ㉡ المواد بصيغة طلب تفيد الاحترام.",
+    "ru": "㉠ вежливо сообщает, что вы не сможете прийти; ㉡ просит материалы в уважительной форме.",
+    "tr": "㉠ katılamayacağınızı kibarca bildirir; ㉡ saygı ifadeli bir ricayla materyalleri ister."
+   }
+  },
+  {
+   "n": 52,
+   "prompt": "㉠과 ㉡에 알맞은 말을 각각 쓰십시오.\n흔히 목이 마를 때만 물을 마시면 된다고 생각한다. 그러나 목이 마르다고 느낄 때는 이미 몸에 물이 ( ㉠ ). 그러므로 갈증을 느끼기 전에 ( ㉡ ).",
+   "min": 10,
+   "max": 80,
+   "keyPoints": [
+    "㉠[^㉡]*(부족|모자|모자라|줄어|빠져|필요)",
+    "㉡.*(마시|마셔|마실|마신|섭취)"
+   ],
+   "sample": "㉠ 부족한 상태이다 ㉡ 조금씩 자주 마시는 것이 좋다",
+   "why": {
+    "en": "㉠ says the body already lacks water; ㉡ advises drinking before feeling thirsty.",
+    "vi": "㉠ nêu cơ thể đã thiếu nước; ㉡ khuyên uống trước khi khát.",
+    "es": "㉠ dice que al cuerpo ya le falta agua; ㉡ aconseja beber antes de sentir sed.",
+    "pt": "㉠ diz que o corpo já está sem água suficiente; ㉡ aconselha beber antes de sentir sede.",
+    "fr": "㉠ indique que le corps manque déjà d'eau ; ㉡ conseille de boire avant d'avoir soif.",
+    "de": "㉠ sagt, dass dem Körper bereits Wasser fehlt; ㉡ rät, zu trinken, bevor man Durst verspürt.",
+    "id": "㉠ menyatakan bahwa tubuh sudah kekurangan air; ㉡ menyarankan minum sebelum merasa haus.",
+    "th": "㉠ บอกว่าร่างกายขาดน้ำอยู่แล้ว ㉡ แนะนำให้ดื่มก่อนจะรู้สึกกระหาย",
+    "zh": "㉠ 说明身体已经缺水；㉡ 建议在感到口渴之前就喝水。",
+    "ja": "㉠は体がすでに水分不足であることを述べ、㉡はのどが渇く前に飲むよう勧めます。",
+    "ko": "㉠에는 몸에 이미 물이 부족하다는 말을, ㉡에는 목마르기 전에 마시라는 조언을 써요.",
+    "hi": "㉠ बताता है कि शरीर में पहले से पानी की कमी है; ㉡ प्यास लगने से पहले पीने की सलाह देता है।",
+    "ar": "تقول ㉠ إن الجسم يعاني نقص الماء بالفعل، وتنصح ㉡ بالشرب قبل الشعور بالعطش.",
+    "ru": "㉠ говорит, что организму уже не хватает воды; ㉡ советует пить до появления жажды.",
+    "tr": "㉠ vücudun zaten susuz kaldığını söyler; ㉡ susamadan önce içmeyi önerir."
+   }
+  },
+  {
+   "n": 53,
+   "prompt": "다음 자료를 보고 \"한 지역의 전자책 이용 변화\"에 대한 글을 200~300자로 쓰십시오. (가상 자료)\n- 이용률: 2019년 15% → 2024년 40%\n- 증가 원인: 휴대하기 편리함, 도서관의 전자책 대여 확대\n- 전망: 2028년 55%",
+   "min": 200,
+   "max": 300,
+   "keyPoints": [
+    "15",
+    "40",
+    "휴대|편리",
+    "도서관",
+    "55"
+   ],
+   "sample": "한 지역의 전자책 이용 변화를 살펴보면, 전자책 이용률은 2019년에 15%에 불과했으나 2024년에는 40%로 크게 증가하였다. 오 년 만에 두 배가 훨씬 넘게 늘어난 것이다. 이와 같은 증가의 원인은 크게 두 가지이다. 첫째, 전자책은 기기 하나에 여러 권을 담을 수 있어 휴대하기가 편리하다. 둘째, 도서관에서 전자책 대여를 확대하면서 비용을 들이지 않고 읽을 기회가 많아졌다. 이러한 추세가 계속된다면 2028년에는 이용률이 55%에 이를 것으로 전망된다.",
+   "why": {
+    "en": "A strong answer reports 15%→40%, both causes (portability, library lending) and the 55% forecast objectively.",
+    "vi": "Bài tốt nêu 15%→40%, hai nguyên nhân (tiện mang, thư viện cho mượn) và dự báo 55% một cách khách quan.",
+    "es": "Una buena respuesta expone con objetividad 15%→40%, ambas causas (portabilidad, préstamo en bibliotecas) y la previsión del 55%.",
+    "pt": "Uma boa resposta relata com objetividade 15%→40%, as duas causas (portabilidade, empréstimo em bibliotecas) e a previsão de 55%.",
+    "fr": "Une bonne réponse rapporte objectivement 15%→40%, les deux causes (portabilité, prêt en bibliothèque) et la prévision de 55%.",
+    "de": "Eine starke Antwort berichtet sachlich 15%→40%, beide Ursachen (Tragbarkeit, Verleih durch Bibliotheken) und die Prognose von 55%.",
+    "id": "Jawaban yang kuat melaporkan 15%→40%, kedua penyebab (kemudahan dibawa, peminjaman perpustakaan), dan perkiraan 55% secara objektif.",
+    "th": "คำตอบที่ดีต้องรายงาน 15%→40% สาเหตุทั้งสอง (พกพาสะดวก การให้ยืมของห้องสมุด) และการคาดการณ์ 55% อย่างเป็นกลาง",
+    "zh": "优秀答案应客观陈述 15%→40%、两个原因（便于携带、图书馆借阅）以及 55% 的预测。",
+    "ja": "よい解答は、15%→40%の増加、二つの原因(携帯性、図書館の貸し出し)、55%の予測を客観的に伝えます。",
+    "ko": "좋은 답은 15%→40%의 증가, 두 가지 원인(휴대성, 도서관 대출), 55% 전망을 객관적으로 전해요.",
+    "hi": "अच्छे उत्तर में 15%→40% की वृद्धि, दोनों कारण (साथ ले जाने में आसानी, पुस्तकालय से उधार) और 55% का पूर्वानुमान वस्तुनिष्ठ ढंग से होते हैं।",
+    "ar": "الإجابة القوية تنقل بموضوعية الارتفاع 15%→40% والسببين (سهولة الحمل، إعارة المكتبات) وتوقع 55%.",
+    "ru": "Хороший ответ объективно сообщает о росте 15%→40%, обеих причинах (портативность, выдача в библиотеках) и прогнозе 55%.",
+    "tr": "Güçlü bir yanıt 15%→40% artışını, iki nedeni (taşınabilirlik, kütüphaneden ödünç verme) ve 55% tahminini nesnel biçimde aktarır."
+   }
+  },
+  {
+   "n": 54,
+   "prompt": "다음을 주제로 자신의 생각을 600~700자로 쓰십시오.\n\"지역 사회에서 이웃 사이의 교류가 줄어들고 있습니다. 아래 내용을 중심으로 쓰십시오.\"\n- 교류가 줄어든 원인은 무엇입니까?\n- 이웃 간 교류는 왜 필요합니까?\n- 교류를 늘리려면 어떻게 해야 합니까?",
+   "min": 600,
+   "max": 700,
+   "keyPoints": [
+    "원인|때문|이유|탓",
+    "이웃",
+    "필요|중요",
+    "방법|려면|위해|위해서|해야"
+   ],
+   "sample": "예전에는 이웃끼리 음식을 나누고 서로의 집안일을 아는 것이 자연스러웠다. 그러나 오늘날에는 옆집에 누가 사는지도 모르는 경우가 적지 않다.\n이렇게 교류가 줄어든 원인은 여러 가지이다. 우선 일과 공부로 바빠 집에 머무는 시간이 짧아졌다. 또한 이사가 잦아 한곳에서 오래 관계를 쌓기가 어렵고, 필요한 것을 대부분 인터넷으로 해결할 수 있어 이웃에게 도움을 청할 일도 줄었다. 사생활을 중시하는 분위기 역시 먼저 말을 거는 것을 조심스럽게 만든다.\n그럼에도 이웃 간의 교류는 여전히 필요하다. 갑자기 아프거나 재난이 일어났을 때 가장 빨리 도울 수 있는 사람은 가까이에 사는 이웃이기 때문이다. 혼자 사는 사람에게는 짧은 인사 한마디가 외로움을 덜어 주기도 한다. 서로를 알면 소음이나 주차 같은 갈등도 대화로 풀기 쉬워진다.\n교류를 늘리려면 부담 없는 만남의 기회를 만들어야 한다. 마을 텃밭이나 나눔 장터처럼 함께할 일이 있으면 대화가 자연스럽게 시작된다. 지역 기관은 누구나 쓸 수 있는 공간을 마련하고, 개인은 승강기에서 먼저 인사하는 작은 일부터 꾸준히 실천하면 좋겠다. 가까운 관계를 억지로 요구하기보다 서로의 안부를 살피는 느슨한 연결을 이어 가는 것이 중요하다.",
+   "why": {
+    "en": "Cover causes, why neighbourly contact matters and concrete ways to increase it, in formal written style within 600–700 characters.",
+    "vi": "Nêu nguyên nhân, lý do cần giao lưu và cách làm cụ thể, văn viết trang trọng, 600–700 ký tự.",
+    "es": "Trata las causas, por qué importa el trato entre vecinos y formas concretas de aumentarlo, en estilo escrito formal y en 600–700 caracteres.",
+    "pt": "Aborde as causas, por que o contato entre vizinhos importa e formas concretas de ampliá-lo, em estilo escrito formal e com 600–700 caracteres.",
+    "fr": "Traitez les causes, l'importance des relations de voisinage et des moyens concrets de les développer, dans un style écrit formel de 600–700 caractères.",
+    "de": "Behandeln Sie Ursachen, die Bedeutung nachbarschaftlicher Kontakte und konkrete Wege, sie zu stärken, im formellen Schriftstil mit 600–700 Zeichen.",
+    "id": "Bahas penyebab, mengapa hubungan antartetangga penting, dan cara konkret meningkatkannya, dalam gaya tulis formal sepanjang 600–700 karakter.",
+    "th": "กล่าวถึงสาเหตุ เหตุผลที่การคบหาเพื่อนบ้านสำคัญ และวิธีเพิ่มการติดต่อที่เป็นรูปธรรม ใช้ภาษาเขียนทางการ ความยาว 600–700 ตัวอักษร",
+    "zh": "论述原因、邻里往来为何重要以及增进往来的具体方法，使用正式书面语，篇幅 600–700 字。",
+    "ja": "原因、近所付き合いが大切な理由、それを増やす具体策を、600～700字の改まった書き言葉で書きます。",
+    "ko": "원인, 이웃과의 교류가 중요한 이유, 교류를 늘리는 구체적인 방법을 600~700자의 격식 있는 글말로 쓰세요.",
+    "hi": "कारण, पड़ोसियों से संपर्क का महत्व और उसे बढ़ाने के ठोस तरीके 600–700 अक्षरों में औपचारिक लिखित शैली में लिखें।",
+    "ar": "تناول الأسباب وأهمية التواصل بين الجيران وطرقًا ملموسة لزيادته بأسلوب كتابي رسمي في حدود 600–700 حرف.",
+    "ru": "Раскройте причины, значение общения между соседями и конкретные способы его расширить в официальном письменном стиле, 600–700 знаков.",
+    "tr": "Nedenleri, komşuluk ilişkisinin önemini ve onu artırmanın somut yollarını resmî yazı diliyle 600–700 karakter içinde ele alın."
+   }
+  }
+ ]
+}
