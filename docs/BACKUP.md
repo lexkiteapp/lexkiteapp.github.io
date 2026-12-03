@@ -13,7 +13,7 @@ RPO = tối đa bao nhiêu dữ liệu mới nhất có thể mất. RTO = thờ
 
 | Loại | Nguồn gốc | Bản sao lưu hiện có | Diễn tập | RPO / RTO | Lỗ hổng → cách đóng |
 |---|---|---|---|---|---|
-| **Mã + nội dung repo** (bài học `content/lesson`, SEO/blog `content/{blog,seo,seo-en,dict,authority,explain}`, i18n `content/i18n`, `i18n/ui`, `web/i18n`) | GitHub `lexkiteapp/lexkiteapp.github.io` | ① `code-bundle.yml` CN 12:00: bundle **đầy đủ** mọi nhánh + tag → Drive 2 bản, giữ 2 tuần · ② **`code-mirror.yml` (mới)**: bundle **tăng dần** main sau mỗi lần đẩy (giãn cách 60′) + 09:41 hằng ngày → Drive 2 bản, giữ 6 · ③ gương git ngoài GitHub (tuỳ chọn, §3) | ① mỗi lượt: verify + fetch mọi ref + fsck + tải lại Drive · ② mỗi lượt: verify + list-heads + tải lại kiểm sha256 | main ≤ ~1 giờ (trước: 7 ngày); nhánh PR/tag 7 ngày · RTO ~30′ | Đóng ở PR này. Gương ngoài cần chủ tạo tài khoản (§3) |
+| **Mã + nội dung repo** (bài học `content/lesson`, SEO/blog `content/{blog,seo,seo-en,dict,authority,explain}`, i18n `content/i18n`, `i18n/ui`, `web/i18n`) | GitHub `lexkiteapp/lexkiteapp.github.io` | ① `code-bundle.yml` CN 12:00: bundle **đầy đủ** mọi nhánh + tag → Drive 2 bản, giữ 2 tuần · ② **`code-mirror.yml` (mới)**: bundle **tăng dần** main sau mỗi lần đẩy (giãn cách 60′) + 09:41 hằng ngày → Drive 2 bản, giữ 6 · ③ gương git ngoài GitHub (tuỳ chọn, §3) | ① mỗi lượt: verify + fetch mọi ref + fsck + tải lại Drive · ② mỗi lượt: verify + list-heads + tải lại kiểm sha256 | main ≤ ~1 giờ trên Drive, **tức thời** trên GitLab private (trước: 7 ngày); nhánh PR/tag 7 ngày · RTO ~30′ (GitLab: clone ngay) | Đóng. Bản thứ ba: GitLab + Hugging Face (§3) |
 | **D1 chính `lexkite-sync`** (users, docs = tiến độ/đồng bộ, league, class, notices, reports, config, quota, api_keys) | Cloudflare D1 | ① Time Travel (từng phút, 30 ngày – gói Paid từ 3/11) · ② `d1-backup.yml` **hằng ngày** 00:15: xuất mã hoá AES-256-GCM trong Worker → Drive 2 bản, giữ 14 ngày + 8 tuần, sổ `infra/backups/d1-main.json` (~1.300 dòng/lượt ≪ 1 % hạn mức đọc; lease `archive` bỏ qua khi D1 ≥ 50 %) | ② sau mỗi bản + hằng tháng (`backup-health`): tải lại, giải mã, nạp Miniflare, đối chiếu số dòng | Trong CF: 1′ · Ngoài CF: **24 giờ** (trước: 7 ngày) · RTO 5–30′ | Đóng (PR-2). Hằng giờ không chọn: Time Travel đã cho 1′ trong CF; 24 lần/ngày chồng lịch Kho Drive (`drive_pool` độc quyền) + 24 commit sổ/ngày |
 | **D1 nội bộ `lexkite-internal`** (drive*, job_leases) | D1 tài khoản CF 2 | Time Travel; bảng Kho Drive dựng lại được từ chính Drive (`repair`/`verify`) | – | 1′ / 10′ | Chấp nhận (dữ liệu dựng lại được) |
 | **Âm thanh** (`audio/l` 25,7k mp3, `audio/w`; ~1,3 GB / 68k file) | repo `lexkite-media-2` (GitHub Pages) qua Worker `lexkite-audio` (`audio.lexkite.com`); gốc cũ `lexkiteapp.github.io/audio` đóng băng làm dự phòng R2 `lexkite-audio-cdn` – đóng băng, không ghi · **`media-archive.yml` (T4 11:30)**: bundle đầy đủ kho m2 khi main đổi → Drive 2 bản; sổ `infra/backups/media.json` (head, tree, số file, sha256) | mỗi lượt: verify + fetch mọi ref + fsck + clone + tải lại Drive; hằng tháng: khôi phục → main/tree khớp sổ | ≤ 7 ngày / ~1 giờ (tải 2 GB + đẩy repo mới) | Đóng (PR-3) |
@@ -22,6 +22,7 @@ RPO = tối đa bao nhiêu dữ liệu mới nhất có thể mất. RTO = thờ
 | **GitHub Releases khác** (`wv-<id>` video web, `ota-*`, `vimg-masters`, model phát âm `pron-*`) | Releases repo chính | `media-archive.yml`: từng asset → Drive 2 bản + sha256 (`ota-*` 2 bản mới nhất + `ota-manifest`, `pron-model-*`, `vimg-masters`, `social-*`) | hằng tháng: tải 1 asset/tag, kiểm sha256 | ≤ 7 ngày / phút | Đóng (PR-3). Cố ý không sao lưu: `wv-*` (dựng lại từ công thức, VIDEO-STORAGE.md), `android-latest` (build lại), `pron-distill-*` (2,1 GB dữ liệu huấn luyện sinh lại bằng `scripts/pron/distill`) |
 | **Footage giáo viên / thư viện cine** | repo `lexkite-footage`, Kho Drive | `footage-archive.yml` → Drive 2 bản, sổ `brand/library/cine/archive-manifest.json` | `footage-verify.yml` T2 hằng tuần | 1 ngày / giờ | Đủ |
 | **Shorts** | công thức `lexkite-shorts` + master mp4 trên Drive | đã duyệt 2 bản, còn lại 1 bản (dựng lại từ công thức) | `shorts-rebuild.yml` | – | Đủ (theo VIDEO-STORAGE.md) |
+| **Bản sao thứ ba (ngoài GitHub + Google)** | – | GitLab private (mã, mỗi lần đẩy) + Hugging Face dataset private (D1 mã hoá, mã, media, bản phát hành – hằng ngày) | hằng tháng tải lại từ HF kiểm sha256 | ≤ 1 ngày | Chờ chủ thêm 2 token (§3) |
 | **Ghi âm người dùng** | **Không lưu** (MediaRecorder chỉ trong bộ nhớ trình duyệt – CONFIDENCE.md) | – | – | – | Không có dữ liệu để sao lưu |
 | **Firebase Auth** (đăng nhập Google, project `lexkite-app`) | Firebase | **Không** | – | – | Mất project = uid mới → dữ liệu D1 (khoá theo uid) mồ côi. **Bước của chủ** §4 rồi PR xuất `auth:export` mã hoá |
 | **Bí mật** (55 tên secret GitHub + secret Pages/Workers) | GitHub Secrets, Cloudflare dashboard | Danh sách TÊN: `docs/ACCOUNTS-LEDGER.md` (test `accounts.mjs` gác) | – | – | Giá trị chỉ chủ giữ (két mật khẩu) – **bắt buộc** có `DRIVE_ENC_KEY`, `KEYS_ENC_KEY` ngoài Cloudflare (§4) |
@@ -51,12 +52,20 @@ git log -1 main                                                   # = trường 
 Bản tăng dần ghi trường `baseName` = bản đầy đủ nó dựa vào; tải đúng cặp đó (`fetch-backup.mjs code --index N`). Pages hỏng → tải tay theo tên file trong sổ từ
 thư mục `backups/code` và `backups/code-inc` trên Drive. Đẩy lại lên kho mới: xem ROLLBACK.md §2.
 
-**Gương git ngoài GitHub (tuỳ chọn, $0) – bước của chủ, ~5 phút:**
-1. Tạo tài khoản GitLab miễn phí (hoặc Codeberg) → **New project › Create blank** `lexkite-mirror`, Visibility **Private**, bỏ README.
-2. Project › Settings › Access tokens → tên `ci-mirror`, role **Maintainer**, scope **write_repository**, hạn 1 năm → sao token.
-3. GitHub `lexkiteapp/lexkiteapp.github.io` › Settings › Secrets › Actions › **New secret** `MIRROR_GIT_URL` =
-   `https://oauth2:<token>@gitlab.com/<tên-tài-khoản>/lexkite-mirror.git` (Codeberg: `https://<user>:<token>@codeberg.org/<user>/lexkite-mirror.git`).
-4. Actions › code-mirror › Run workflow. Từ đó mỗi ngày CI đẩy `main` sang đó (log che URL). Không có secret → bước tự bỏ qua.
+**Ngoài GitHub + ngoài Google (tài khoản chủ đã có sẵn, $0):**
+- **GitLab private** `<user>/lexkite-mirror`: `code-mirror.yml` → `scripts/ops/gitlab-mirror.mjs` đẩy main sau **mỗi lần main đổi** (lấy nông 3 ngày, GitLab thiếu gốc
+  thì đẩy đủ lịch sử; project tự tạo PRIVATE khi push lần đầu), kiểm `ls-remote` khớp, ghi `infra/backups/code-mirror.json › gitlab`. Khôi phục: `git clone https://gitlab.com/<user>/lexkite-mirror.git`.
+- **Hugging Face dataset private** `<user>/lexkite-backup`: `offsite-sync.yml` (01:05 hằng ngày) → `scripts/ops/offsite-hf.mjs` chép bản MỚI NHẤT đã kiểm sha256 trên Drive:
+  `d1/` (bản MÃ HOÁ), `code/full.bundle` + `code/main-inc.bundle`, `media/<m1|m2|m4>.bundle` (âm thanh, ảnh), `releases/…` (AAB/IPA/zip, asset Release). Đường dẫn cố định,
+  gộp lịch sử sau mỗi lần đổi → dung lượng ≈ 1 ảnh chụp (~6 GB, trong hạn mức miễn phí). Sổ `infra/backups/offsite.json`.
+  Khôi phục: `HF_TOKEN=… python3 scripts/ops/hf_put.py get <user>/lexkite-backup media/m2.bundle out/` rồi như §6.
+- **Gác**: `backup-health` – GitLab trễ > 1 ngày, HF > 2 ngày → cờ + đỏ (ân hạn tới 17/12 để chủ thêm token); diễn tập tháng tải lại D1 + mã tăng dần + media m4 từ HF, kiểm sha256.
+
+**Bước của chủ (~3 phút, chỉ chủ làm vì là tạo khoá truy cập):**
+1. GitLab (đang đăng nhập) › Avatar › Edit profile › **Access tokens** › Add new token: tên `lexkite-ci-mirror`, hạn 1 năm, scope **write_repository** + **read_user** → Create → sao token.
+2. Hugging Face (đang đăng nhập) › Settings › **Access Tokens** › Create new token › **Fine-grained**: tên `lexkite-ci-backup`, quyền *Repositories: Write access to contents/settings of all repos under your personal namespace* (+ *Create repos*) → sao token.
+3. GitHub `lexkiteapp/lexkiteapp.github.io` › Settings › Secrets and variables › Actions › New repository secret: `GITLAB_TOKEN` = token GitLab; `HF_TOKEN` = token HF.
+4. Báo Claude "đã thêm token" → Claude chạy tay `code-mirror` + `offsite-sync` + `backup-health` (drill) và ghi tên khoá/tài khoản vào `ACCOUNTS.local.md`.
 
 ## 4. Việc chỉ chủ làm được
 
