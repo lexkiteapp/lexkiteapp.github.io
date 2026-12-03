@@ -30,7 +30,7 @@ const FR_TN = { pres: 'présent', impf: 'imparfait', ps: 'passé simple', fut: '
 const frPron = (i, ans) => (i === 0 && /^[aeiouyéèêâîôœh]/i.test(ans) && !/^ha[ïrs]/i.test(ans) ? "j'" : ['je ', 'tu ', 'il ', 'nous ', 'vous ', 'ils '][i]);
 export const TLP = {
   es: { tl: 'es', path: true, D: 'content/target/es/', OUT: 'web/cpack/es/', G: 'ESX', C: ES, n: 5, px: true, VERBAL: new Set(['verb', 'mood', 'sereestar', 'modal', 'cond']), VERBS, TN, PRON: i => PRON[i] + ' ', IMPP, extra: true },
-  fr: { tl: 'fr', path: true, D: 'content/target/fr/', OUT: 'web/cpack/fr/', G: 'FRX', C: FR, n: 6, px: true, VERBAL: new Set(['verb', 'mood', 'etreavoir', 'modal', 'cond', 'passive']),
+  fr: { tl: 'fr', path: true, split: ['C1', 'C2'], D: 'content/target/fr/', OUT: 'web/cpack/fr/', G: 'FRX', C: FR, n: 6, px: true, VERBAL: new Set(['verb', 'mood', 'etreavoir', 'modal', 'cond', 'passive']),
     VERBS: { A1: 'être avoir aller faire parler aimer habiter manger finir prendre venir vouloir pouvoir voir'.split(' '),
       A2: 'partir sortir dormir savoir mettre dire lire écrire boire choisir attendre appeler acheter commencer'.split(' '),
       B1: 'connaître recevoir devoir croire vivre suivre ouvrir conduire peindre envoyer préférer réussir'.split(' ') },
@@ -65,11 +65,17 @@ export function build(tl = 'es') {
   const lvs = levelsOf(inv, cloze), pts = inv.filter(p => lvs.includes(p.level)), c = conjItems(inv, T, lvs), dr = Object.fromEntries(lvs.map(l => [l, []]));
   for (const p of pts) for (const it of cloze[p.id] || []) dr[p.level].push(['g', p.id, it.s, it.a, it.o, it.en]);
   for (const l of lvs) dr[l].push(...c[l]);
-  files['dr.js'] = `self.${X}=self.${X}||{};${X}.dr=${JSON.stringify(dr)};\n`;
+  // split = cấp phát hành ngoài cpack (trần web/cpack): câu → web/packs/<tl>/dr2.js, giải thích → gx2-<ngôn ngữ>.js (bundles.js nạp sau gói gốc; LK_GX2 cho espr/day-ui)
+  const far = lvs.filter(l => (T.split || []).includes(l)), pick = ls => Object.fromEntries(ls.map(l => [l, dr[l]]));
+  files['dr.js'] = `self.${X}=self.${X}||{};${X}.dr=${JSON.stringify(pick(lvs.filter(l => !far.includes(l))))};\n`;
+  if (far.length) files['@packs/dr2.js'] = `self.${X}=self.${X}||{};Object.assign(${X}.dr=${X}.dr||{},${JSON.stringify(pick(far))});\n`;
   for (const l of GX_LANGS) {
-    const src = readJSON(`${D}gx/${l}.json`), o = {};
-    for (const p of pts) if (src[p.id]) o[p.id] = [src[p.id].t, src[p.id].x];
-    files[`gx-${l}.js`] = `self.${X}=self.${X}||{};(${X}.gx=${X}.gx||{})[${JSON.stringify(l)}]=${JSON.stringify(o)};\n`;
+    const src = readJSON(`${D}gx/${l}.json`);
+    for (const [name, key, inFar] of [[`gx-${l}.js`, 'gx', false], ...(far.length ? [[`@packs/gx2-${l}.js`, 'gx2', true]] : [])]) {
+      const o = {};
+      for (const p of pts) if (far.includes(p.level) === inFar && src[p.id]) o[p.id] = [src[p.id].t, src[p.id].x];
+      files[name] = `self.${X}=self.${X}||{};(${X}.${key}=${X}.${key}||{})[${JSON.stringify(l)}]=${JSON.stringify(o)};\n`;
+    }
   }
   const px = T.px ? buildPx(tl) : null; // W3: gói phát âm của tl (px.js + px-<ngôn ngữ>.js), chủ đề dùng cho bước phát âm của lộ trình
   if (px && !T.noCl) Object.assign(files, px.files); // ja: px đã có ở web/packs/tl/ja (px-pack), không ghi trùng

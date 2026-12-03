@@ -7,7 +7,7 @@
   // Bảng theo ngôn ngữ đích: gx = gói giải thích theo ngôn ngữ người học (khai ở app.js – đường dẫn nguyên văn để build-cpack đặt tên băm), G = biến toàn cục gói, data = gói câu hỏi (bundle), acc = nhắc thiếu dấu
   const TLC = {
     es: { gx: App.esGx, G: 'ESX', data: 'espr', day: 'esday', lv: ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'], get title() { return t('Luyện tiếng Tây Ban Nha'); }, acc: a => t('Cẩn thận dấu (tilde): {a}', { a }) },
-    fr: { G: 'FRX', data: 'frpr', day: 'frday', get title() { return t('Luyện tiếng Pháp'); }, acc: a => t('Cẩn thận dấu (é, è, ç…): {a}', { a }), gx: App.frGx },
+    fr: { G: 'FRX', data: 'frpr', day: 'frday', lv: ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'], get title() { return t('Luyện tiếng Pháp'); }, acc: a => t('Cẩn thận dấu (é, è, ç…): {a}', { a }), gx: App.frGx },
     ja: { G: 'JAX', data: 'japr', get title() { return t('Luyện tiếng Nhật'); }, acc: () => '', gx: App.jaGx, lv: ['A1', 'A2', 'B1', 'B2', 'C1'] }, // N5→N1 (điểm N2 = B2, N1 = C1); chỉ điền từ (không bài chia)
     pt: { G: 'PTX', data: 'ptpr', day: 'ptday', get title() { return t('Luyện tiếng Bồ Đào Nha'); }, acc: a => t('Cẩn thận dấu (ã, ç, é…): {a}', { a }), gx: App.ptGx, lv: ['A1', 'A2', 'B1', 'B2'] }, // pt-BR: gói có thêm B2
   };
@@ -16,6 +16,7 @@
   const noAcc = s => String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
   let S = null, tpl = null;
   const lang = () => { const l = window.I18N && I18N.learnLang ? I18N.learnLang() : 'en'; return GX()[l] ? l : 'en'; };
+  const gxFiles = l => [GX()[l]].concat((self.LK_GX2 || {})[TL] ? [self.LK_GX2[TL] + l + '.js'] : []); // gói gốc + gói cấp ngoài cpack (bundles.js)
   const X = () => (self[C().G] = self[C().G] || {});
   const speak = x => { try { UI.tts(x, window.Target ? Target.speechLang(TL) : 'es-419', 0.95); } catch (e) { /* không có giọng */ } };
 
@@ -30,7 +31,7 @@
     }
     return out;
   }
-  const gx = pid => { const D = (X().gx || {}), r = (D[lang()] || {})[pid] || (D.en || {})[pid]; return r ? { t: r[0], x: r[1] } : { t: '', x: '' }; };
+  const gx = pid => { const at = l => ((X().gx || {})[l] || {})[pid] || ((X().gx2 || {})[l] || {})[pid], r = at(lang()) || at('en'); return r ? { t: r[0], x: r[1] } : { t: '', x: '' }; };
   const split = s => { const i = s.indexOf('___'); return [s.slice(0, i), s.slice(i + 3)]; };
 
   App.espr = async function (arg, pid, tl) { // gọi từ #/practice/<tl>?lv=A1&p=<điểm ngữ pháp> (study.js MODES.es / MODES.fr)
@@ -38,7 +39,7 @@
     const lv = LVS().includes(arg) ? arg : LVS().includes(ls(KEY())) ? ls(KEY()) : 'A1';
     ls(KEY(), lv); const tok = App.routeToken();
     view.innerHTML = UI.skelPage(t('Đang tải…')); // hiện ngay khi gói còn đang về (mạng chậm)
-    try { await Promise.all([App.need('espr'), App.need(C().data), App.loadScript(GX()[lang()]), lang() === 'en' ? 0 : App.loadScript(GX().en)]); } catch (e) { if (App.routeStale(tok)) return; view.innerHTML = `<div class="card">${esc(t('Không tải được bài. Kiểm tra mạng rồi thử lại.'))}</div>`; return; }
+    try { await Promise.all([App.need('espr'), App.need(C().data), ...gxFiles(lang()).concat(lang() === 'en' ? [] : gxFiles('en')).map(f => App.loadScript(f))]); } catch (e) { if (App.routeStale(tok)) return; view.innerHTML = `<div class="card">${esc(t('Không tải được bài. Kiểm tra mạng rồi thử lại.'))}</div>`; return; }
     if (App.routeStale(tok)) return; // đã sang trang khác trong lúc nạp gói → không vẽ đè
     if (!(window.ST2 && ST2['lesson-question'] && ST2['feedback-correct'] && ST2['feedback-wrong'] && ST2['lesson-complete'] && window.QE && X().dr && X().dr[lv])) { view.innerHTML = `<div class="card">${esc(t('Không tải được bài. Kiểm tra mạng rồi thử lại.'))}</div>`; return; } // thiếu khung/dữ liệu (gói chưa về): báo, không ném lỗi
     const items = pick(lv, pid);

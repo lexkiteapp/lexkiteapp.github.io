@@ -670,5 +670,265 @@
  "a-regard-pronoms-lequel": {
   "t": "Вопросительное lequel",
   "x": "\"Lequel\" спрашивает о выборе среди известных вещей и согласуется с ними: \"Lequel de ces chemins ?\", \"Laquelle de tes amies ?\". С \"à\" или \"de\" оно сливается: \"Auquel de ces clients as-tu téléphoné ?\", \"Duquel parles-tu ?\". \"quel\" используют только непосредственно перед существительным."
+ },
+ "subj-imparfait-recognition": {
+  "t": "Узнаём imparfait du subjonctif",
+  "x": "В официальной и литературной письменной речи после главного глагола в прошедшем времени может стоять imparfait du subjonctif: \"qu'il fût\", \"qu'elle eût\", \"qu'ils vinssent\". Главное — узнавать эти формы. В повседневном французском вместо них берут настоящее время subjonctif: \"Il fallait qu'elle parte\" вместо \"Il fallait qu'elle partît\"."
+ },
+ "subj-concordance-temps": {
+  "t": "Subjonctif présent или passé",
+  "x": "Время subjonctif зависит от соотношения действий. Для одновременного или будущего действия нужен présent: \"Je doute qu'il vienne demain\". Для уже завершённого действия нужен passé: \"Je doute qu'il ait compris\", \"Je regrette qu'elle soit partie hier\"."
+ },
+ "subj-apres-superlatifs-seul": {
+  "t": "Subjonctif после seul и превосходной степени",
+  "x": "После \"le seul\", \"l'unique\", \"le premier\", \"le dernier\" или превосходной степени в придаточном определительном обычно стоит subjonctif, так как оно выражает оценку: \"C'est le seul qui puisse nous aider\", \"C'est le plus beau film que j'aie vu\"."
+ },
+ "subj-soit-que": {
+  "t": "Soit que ... soit que",
+  "x": "\"soit que ... soit que ...\" называет две возможные причины, не выбирая между ними; оба глагола стоят в subjonctif: \"Soit qu'il ait oublié, soit qu'il soit malade, il n'est pas venu\". Вторую часть можно ввести и с помощью \"ou que\"."
+ },
+ "subj-quelque-quel-que": {
+  "t": "Quel que, quelque ... que, si ... que",
+  "x": "Для уступки перед \"être\" ставят \"quel que\" (два слова); \"quel\" согласуется с подлежащим: \"quelles que soient vos raisons\". Прилагательное обрамляют \"quelque ... que\" или \"si ... que\": \"si riche qu'il soit\". Эти конструкции требуют subjonctif."
+ },
+ "subj-en-attendant-que": {
+  "t": "En attendant que, de peur que, sans que",
+  "x": "Некоторые союзы всегда требуют subjonctif: \"en attendant que\" (пока не), \"de peur que\" и \"de crainte que\" (из страха, что), \"sans que\" (без того чтобы). В тщательной речи после \"de peur que\" часто стоит эксплетивное, не отрицающее \"ne\": \"de peur qu'il ne tombe\"."
+ },
+ "subj-independent-souhait": {
+  "t": "Самостоятельный subjonctif",
+  "x": "Subjonctif может стоять в независимом предложении и выражать пожелание, приказ третьему лицу или уступку: \"Que personne ne sorte !\", \"Qu'il entre !\", \"Vive les vacances !\". В некоторых устойчивых выражениях \"que\" опускается: \"Puisse-t-il réussir !\", \"Soit !\"."
+ },
+ "plus-que-parfait-valeurs": {
+  "t": "Значения plus-que-parfait",
+  "x": "\"plus-que-parfait\" помещает действие раньше другого прошедшего: \"Il avait déjà mangé quand je suis arrivé\". Он также выражает сожаление (\"Si seulement j'avais su !\"), смягчает просьбу (\"J'étais venu vous demander un conseil\") и встречается в косвенной речи: \"Elle a dit qu'elle avait fini\"."
+ },
+ "cond-valeurs-nuances": {
+  "t": "Оттенки conditionnel",
+  "x": "Conditionnel выражает не только предположения. Он делает просьбу вежливой (\"Pourriez-vous m'aider ?\"), даёт совет (\"Vous devriez vous reposer\") и передаёт непроверенные сведения, как это делают журналисты: \"Le ministre démissionnerait demain\" означает, что министр, по некоторым данным, уходит в отставку."
+ },
+ "si-variantes-hypothese": {
+  "t": "Условие без si",
+  "x": "Кроме \"si\", условие можно выразить так: \"en cas de\" с существительным, \"sauf si\" с изъявительным наклонением, \"pour peu que\" и \"à condition que\" с subjonctif или \"dans l'hypothèse où\" и \"au cas où\" с conditionnel: \"Au cas où il pleuvrait, prenez un parapluie\"."
+ },
+ "passe-simple-reconnaissance": {
+  "t": "Passé simple в повествовании",
+  "x": "\"passé simple\" передаёт завершённые события в романах, исторических текстах и сказках; в устной речи его заменяет \"passé composé\". Научитесь узнавать частые формы: \"il fut\" (être), \"il eut\" (avoir), \"il fit\" (faire), \"il vit\" (voir), \"ils vinrent\" (venir), \"il entra\" (entrer)."
+ },
+ "passe-anterieur": {
+  "t": "Passé antérieur",
+  "x": "\"passé antérieur\" (passé simple от \"avoir\" или \"être\" плюс причастие прошедшего времени) обозначает действие, завершившееся непосредственно перед действием в passé simple, после \"quand\", \"lorsque\", \"dès que\" или \"aussitôt que\": \"Dès qu'il eut fini, il sortit\". Это форма письменного повествования."
+ },
+ "participe-compose-absolu": {
+  "t": "Сложное причастие и абсолютные обороты",
+  "x": "\"ayant fait\" и \"étant parti\" показывают действие, завершённое до главного: \"Ayant fini son travail, il est parti\". У абсолютного оборота своё подлежащее: \"La nuit étant tombée, nous sommes rentrés\". С \"être\" причастие согласуется: \"étant arrivées\"."
+ },
+ "adjectif-verbal-participe": {
+  "t": "Отглагольное прилагательное или причастие",
+  "x": "Participe présent не изменяется и сохраняет глагольные дополнения; отглагольное прилагательное согласуется и описывает. Их написание может различаться: \"fatiguant\" / \"fatigant\", \"provoquant\" / \"provocant\", \"différant\" / \"différent\", \"négligeant\" / \"négligent\". Сравните \"des journées fatigantes\" и \"un travail fatiguant tout le monde\"."
+ },
+ "passif-se-voir-se-faire": {
+  "t": "Se voir, se faire, se laisser + инфинитив",
+  "x": "Чтобы избежать тяжёлого пассива, используют \"se voir\", \"se faire\" или \"se laisser\" с инфинитивом: \"Il s'est vu refuser l'accès\", \"Elle s'est fait voler son sac\", \"Il s'est laissé convaincre\". В \"s'est fait\" причастие \"fait\" перед инфинитивом никогда не согласуется."
+ },
+ "relatives-prepositions-lequel": {
+  "t": "Предлог + lequel",
+  "x": "После предлога, когда речь о предмете, ставят \"lequel\", \"laquelle\", \"lesquels\" или \"lesquelles\": \"la table sur laquelle j'écris\". С \"à\" и \"de\" они сливаются: \"auquel\", \"duquel\". После сложного предлога на \"de\" говорят \"à côté duquel\", \"au cours de laquelle\"."
+ },
+ "relatif-ce-a-quoi": {
+  "t": "Ce à quoi, ce dont, tout ce qui",
+  "x": "Чтобы сослаться на идею, перед относительным местоимением ставят \"ce\": \"ce qui\" (подлежащее), \"ce que\" (дополнение), \"ce dont\" (с \"de\"), \"ce à quoi\" (с \"à\"), \"ce sur quoi\" (с \"sur\"). Для значения «всё» добавьте \"tout\": \"tout ce qui brille\", \"tout ce que je sais\"."
+ },
+ "mise-en-relief-ce-qui": {
+  "t": "Ce qui ... c'est",
+  "x": "Чтобы выделить элемент, расчлените предложение: \"Ce qui me plaît, c'est le calme\", \"Ce que je veux, c'est dormir\", \"Ce dont j'ai peur, c'est l'échec\". Перед придаточным берут \"c'est que\", после выражения чувства часто с subjonctif: \"Ce qui m'étonne, c'est qu'il soit venu\"."
+ },
+ "detachement-reprise": {
+  "t": "Вынесение с местоименным повтором",
+  "x": "Разговорный и живой французский часто выносит элемент в начало или конец и дублирует его местоимением: \"Ce film, je l'ai adoré\", \"Les risques, nous les connaissons\", \"Elle est géniale, ton idée\". С \"à\" используют \"y\" или \"lui\", с \"de\" — \"en\": \"Des soucis, j'en ai\"."
+ },
+ "inversion-stylistique": {
+  "t": "Стилистическая инверсия",
+  "x": "В тщательной письменной речи подлежащее-существительное может идти после глагола после \"que\" или \"où\" (\"le livre qu'a écrit mon père\", \"la ville où est né Victor Hugo\") и в словах автора: \"« Non », répondit le directeur\". Местоимение-подлежащее в словах автора пишется через дефис: \"dit-il\"."
+ },
+ "ne-seul-litteraire": {
+  "t": "Ne без pas",
+  "x": "В тщательной речи одно \"ne\" может отрицать \"oser\", \"cesser\", \"pouvoir\" и \"savoir\" перед инфинитивом: \"Je n'ose le croire\", \"Il ne cesse de pleuvoir\", \"Je ne saurais vous le dire\". В повседневной речи вы добавили бы \"pas\"."
+ },
+ "negation-restrictive-ne-que": {
+  "t": "Ne ... que, ne ... guère",
+  "x": "\"ne ... que\" значит «только» и обрамляет глагол, причём \"que\" стоит перед ограничиваемым элементом: \"Je n'ai que dix euros\". \"ne ... guère\" значит «почти не», а \"ne ... point\" — книжное «не». После \"ne ... que\" артикли не заменяются на \"de\": \"Il ne boit que de l'eau\"."
+ },
+ "adjectif-sens-position": {
+  "t": "Место меняет значение",
+  "x": "У некоторых прилагательных значение зависит от места. \"un grand homme\" — великий человек, \"un homme grand\" — высокий. \"mon ancien patron\" — мой бывший начальник, \"un meuble ancien\" — старинная мебель. Сравните также \"ma propre chambre\" (собственная) и \"ma chambre propre\" (чистая), \"un pauvre enfant\" (несчастный) и \"un enfant pauvre\" (бедный)."
+ },
+ "articles-omission": {
+  "t": "Опущение артикля",
+  "x": "Артикль не ставится после \"en\" (\"en avion\"), после \"sans\" и \"avec\" с отвлечёнными существительными (\"sans peine\", \"avec soin\"), перед профессией после \"être\" или \"devenir\" (\"Elle est médecin\") и часто в перечислениях, пословицах и заголовках: \"Pierre qui roule n'amasse pas mousse\"."
+ },
+ "indefinis-n-importe": {
+  "t": "N'importe qui, quoi, où, quand, comment",
+  "x": "\"n'importe\" с вопросительным словом значит «... угодно»: \"n'importe qui\" (кто угодно), \"n'importe quoi\" (что угодно или чепуха), \"n'importe où\", \"n'importe quand\", \"n'importe comment\" (кое-как). \"n'importe quel\" согласуется с существительным: \"n'importe quelle heure\"."
+ },
+ "pronoms-indefinis-quiconque": {
+  "t": "Quiconque, nul, autrui",
+  "x": "В тщательной письменной речи встречаются \"quiconque\" (всякий, кто), \"nul ... ne\" (никто) и \"autrui\" (другие люди, чаще после предлога): \"Quiconque ment sera puni\", \"Nul n'est censé ignorer la loi\", \"le respect d'autrui\". \"chacun\" значит «каждый», \"certains\" — «некоторые»."
+ },
+ "articulateurs-argumentation": {
+  "t": "Построение аргументации",
+  "x": "Организуйте мысли с помощью связок: \"d'abord\", \"ensuite\", \"enfin\" для порядка; \"d'une part ... d'autre part\" для двух сторон; \"en outre\" и \"de plus\" для добавления; \"en revanche\" для противопоставления; \"par conséquent\" для следствия; \"en somme\" для вывода."
+ },
+ "lettre-formelle": {
+  "t": "Официальные письма",
+  "x": "Официальное письмо начинается с \"Madame, Monsieur,\" и обращения на \"vous\". Типичные просьбы: \"Je vous prie de bien vouloir ...\", \"Je vous serais reconnaissant de ...\". Вложения: \"Veuillez trouver ci-joint ...\". Заканчивается оно устойчивой формулой, например \"Veuillez agréer, Madame, Monsieur, l'expression de mes salutations distinguées\"."
+ },
+ "registre-courant-soutenu": {
+  "t": "Нейтральный и официальный регистр",
+  "x": "Официальный французский выбирает другие слова и конструкции: \"demeurer\" вместо \"habiter\", \"solliciter\" вместо \"demander\", \"nous vous prions de patienter\" вместо \"attendez\", \"toutefois\" вместо \"mais\", инверсию в вопросах: \"Souhaitez-vous un reçu ?\". Подбирайте регистр по ситуации."
+ },
+ "euphonie": {
+  "t": "L'on, -t- и элизия",
+  "x": "Французский избегает неблагозвучных стыков. Вставляйте \"-t-\", когда глагол на гласную стоит перед \"il\", \"elle\" или \"on\": \"Va-t-il venir ?\". В тщательном стиле после \"que\", \"si\" или \"et\" пишут \"l'on\". \"ma\", \"ta\", \"sa\" перед гласным заменяются на \"mon\", \"ton\", \"son\": \"mon amie\"."
+ },
+ "concession-quoique-malgre": {
+  "t": "Quoique, malgré, en dépit de",
+  "x": "\"quoique\" и \"bien que\" требуют subjonctif: \"Quoiqu'il soit tard\". После \"malgré\" и \"en dépit de\" стоит существительное: \"malgré la pluie\". \"tandis que\" и \"alors que\" требуют изъявительного наклонения и противопоставляют два факта: \"Il dort tandis que je travaille\"."
+ },
+ "but-cause-gerundif-participe": {
+  "t": "Gérondif и причастие: причина и способ",
+  "x": "У gérondif (\"en\" плюс participe présent) то же подлежащее, что у главного глагола; он выражает время, способ или условие: \"En lisant, on apprend\". Одно причастие часто указывает на причину: \"Sachant qu'il pleuvrait, j'ai pris un parapluie\". \"tout en\" отмечает два одновременных или противоположных действия."
+ },
+ "proportion-plus-moins": {
+  "t": "Plus ... plus, d'autant plus que",
+  "x": "Для пропорционального изменения \"plus\", \"moins\" или \"mieux\" ставят в начале обеих частей без \"que\": \"Plus on lit, plus on comprend\". \"d'autant plus ... que\" значит «тем более ..., что»: \"Je suis d'autant plus content que je ne m'y attendais pas\"."
+ },
+ "hypotheses-discours-indirect": {
+  "t": "Косвенная речь с оттенками",
+  "x": "Выбирайте глагол речи, показывающий отношение: \"annoncer\" (объявлять), \"prétendre\" (утверждать, что сомнительно), \"soutenir\" (настаивать), \"reconnaître\" (признавать). После утвердительного глагола нужно изъявительное наклонение; отрицаемый глагол мнения или \"nier\" часто требуют subjonctif: \"Il nie qu'il soit coupable\". Глагол речи в прошедшем времени сдвигает времена."
+ },
+ "passe-simple-subjonctif-imparfait": {
+  "t": "Imparfait и plus-que-parfait du subjonctif",
+  "x": "В классической прозе встречаются imparfait du subjonctif (\"qu'il parlât\", \"qu'on entendît\") и plus-que-parfait du subjonctif (\"qu'il eût parlé\", \"qu'elle fût venue\"). Аксан сирконфлекс отличает \"il eût\" и \"il fût\" от passé simple \"il eut\", \"il fut\". Научитесь их читать."
+ },
+ "conditionnel-passe-2e-forme": {
+  "t": "Вторая форма conditionnel passé",
+  "x": "В литературном французском вместо conditionnel passé может стоять форма, совпадающая с plus-que-parfait du subjonctif: \"j'eusse aimé\" значит \"j'aurais aimé\", \"il fût venu\" значит \"il serait venu\". Она может быть в обеих частях: \"S'il eût su, il fût resté\"."
+ },
+ "inversion-hypothese-litteraire": {
+  "t": "Инверсия для выражения гипотезы",
+  "x": "В высоком стиле инверсия глагола и подлежащего может значить «даже если»: \"fût-il malade\" (будь он даже болен), \"dût-il en souffrir\" (пусть бы ему пришлось страдать), \"eût-il raison\" (будь он даже прав). Затем идёт главное предложение, обычно в conditionnel или будущем времени."
+ },
+ "subj-valeurs-hypothese-sans-si": {
+  "t": "Гипотеза и уступка без si",
+  "x": "\"que\" с subjonctif может заменять \"si\" или передавать варианты: \"Qu'il vienne, et je lui dirai tout\", \"Qu'il pleuve ou qu'il vente, nous partirons\". Напротив, \"sans doute que\" и \"peut-être que\" вводят предположение с изъявительным наклонением или conditionnel."
+ },
+ "ps-succession-recits": {
+  "t": "Passé simple и imparfait в рассказе",
+  "x": "В письменном повествовании \"imparfait\" рисует обстановку и привычки, а \"passé simple\" даёт последовательные события, движущие сюжет: \"Le soleil brillait ; soudain, un cri retentit\". Держитесь одной логики: фон против первого плана."
+ },
+ "present-historique": {
+  "t": "Настоящее историческое и повествовательное",
+  "x": "Настоящее время может рассказывать о прошлом, делая его живым, в исторических текстах и рассказах: \"En 1969, un homme marche sur la Lune\". Выбрав его, ведите повествование в настоящем последовательно; более позднее событие может стоять в будущем: \"Il ignore qu'il deviendra célèbre\"."
+ },
+ "futur-valeurs-modales": {
+  "t": "Модальные значения будущего времени",
+  "x": "Будущее время выражает не только время: догадку (\"On sonne : ce sera le facteur\"), вежливый или твёрдый приказ (\"Vous voudrez bien signer ici\"), смягчение (\"Je vous avouerai que j'hésite\"). Futur antérieur может выражать догадку о прошлом: \"Il aura oublié\"."
+ },
+ "imparfait-valeurs-stylistiques": {
+  "t": "Стилистические значения imparfait",
+  "x": "Imparfait может описывать то, что чуть не случилось (\"Un pas de plus et je tombais\"), смягчать просьбу (\"Je voulais vous demander un service\"), предлагать после \"si\" (\"Si on sortait ?\") или с литературным эффектом сообщать о конкретном событии: \"Deux ans plus tard, il mourait\"."
+ },
+ "infinitif-narration-exclamation": {
+  "t": "Повествовательный и восклицательный инфинитив",
+  "x": "В живом рассказе конструкция \"et\", подлежащее, \"de\" и инфинитив заменяет глагол в прошедшем времени: \"Et lui de répondre qu'il n'en savait rien\". Инфинитив может выражать и удивление или возмущение: \"Moi, mentir ! Jamais !\", \"Dire qu'il était si jeune !\"."
+ },
+ "apposition-detachement": {
+  "t": "Обособленные определения и приложения",
+  "x": "Обособленное прилагательное, причастие или существительное добавляет сведения о подлежащем и согласуется с ним: \"Ravie, elle accepta\", \"Paris, capitale de la France, attire les foules\". Обособленный элемент должен относиться к подлежащему предложения."
+ },
+ "phrases-nominales": {
+  "t": "Назывные предложения",
+  "x": "В назывном предложении нет спрягаемого глагола. Оно создаёт ритм, эффект моментального снимка или газетного заголовка: \"Nuit noire. Pas un bruit.\", \"Hausse des prix en mars\". Действия становятся существительными: от \"arriver\" — \"arrivée\", от \"partir\" — \"départ\", от \"baisser\" — \"baisse\"."
+ },
+ "chiasme-parallelisme": {
+  "t": "Параллелизм и хиазм",
+  "x": "Параллелизм повторяет одну структуру ради равновесия: \"Tel père, tel fils\". Хиазм отражает её зеркально, ABBA: \"Il faut manger pour vivre et non vivre pour manger\". Оба приёма делают формулировку запоминающейся в речах и эссе."
+ },
+ "concession-litteraire-si-que": {
+  "t": "Si ... que, tout ... que",
+  "x": "\"si\" с прилагательным и \"que\" требует subjonctif: \"si riche qu'il soit\". \"tout\" с прилагательным или существительным и \"que\" обычно берёт изъявительное наклонение: \"tout savant qu'il est\". Обе конструкции значат «каким бы ... ни». Перед прилагательным женского рода на согласную \"tout\" согласуется: \"toute puissante qu'elle est\"."
+ },
+ "proposition-participiale": {
+  "t": "Причастные обороты с подлежащим",
+  "x": "У такого причастного оборота своё подлежащее, отличное от подлежащего главного предложения: \"Le repas terminé, ils sortirent\", \"La pluie ayant cessé, on reprit la route\". Некоторые устойчивы: \"cela dit\", \"ce point réglé\", \"toutes choses égales\". Причастие согласуется со своим подлежащим."
+ },
+ "pronoms-demonstratifs-litteraires": {
+  "t": "Celui, celle, ceux",
+  "x": "\"celui\", \"celle\", \"ceux\", \"celles\" заменяют существительное и требуют дополнения: \"de\", \"qui\", \"que\", \"dont\". Без него они получают \"-ci\" или \"-là\". В письменной речи \"celui-ci\" отсылает к названному последним («последний»), а \"celui-là\" — к названному первым («первый»)."
+ },
+ "pronom-neutre-le-attribut": {
+  "t": "Нейтральное le",
+  "x": "Неизменяемое \"le\" может заменять прилагательное, существительное без артикля или целую мысль независимо от рода и числа: \"Êtes-vous satisfaite ? Je le suis\", \"Ils sont prudents et le resteront\", \"Elle viendra, je le sais\"."
+ },
+ "possessif-article-parties-corps": {
+  "t": "Артикль с частями тела",
+  "x": "С частями тела французский обычно использует определённый артикль, а обладателя часто показывает возвратное местоимение или местоимение в роли косвенного дополнения: \"Je me brosse les dents\", \"Il lui a pris la main\", \"Elle a les yeux bleus\". В \"Elle s'est lavé les mains\" причастие не согласуется."
+ },
+ "accord-participe-fait-laisse": {
+  "t": "Согласование: fait, laissé, безличные глаголы",
+  "x": "\"fait\" перед инфинитивом никогда не согласуется: \"la maison qu'il a fait construire\". Орфографическая реформа 1990 года допускает неизменяемое \"laissé\" перед инфинитивом. Причастие безличного глагола не изменяется: \"les chaleurs qu'il a fait\", \"les efforts qu'il a fallu\"."
+ },
+ "accord-participe-coute-vecu": {
+  "t": "Согласование coûté, valu, vécu, couru",
+  "x": "Когда дополнение обозначает цену, срок или расстояние, причастие не изменяется: \"les cent euros que ce livre a coûté\", \"les années qu'il a vécu ailleurs\". В переносном значении, где есть настоящее прямое дополнение, оно согласуется: \"les efforts que cela m'a coûtés\", \"les épreuves qu'il a vécues\", \"les risques courus\"."
+ },
+ "accord-adjectifs-couleur": {
+  "t": "Прилагательные цвета и сложные",
+  "x": "Составные обозначения цвета не изменяются (\"des yeux bleu clair\"), как и цвета, образованные от существительных (\"des gants marron\", \"orange\"), кроме \"rose\", \"mauve\" и некоторых других, которые согласуются. \"demi\" перед существительным не изменяется (\"une demi-heure\"), после него согласуется в роде (\"une heure et demie\")."
+ },
+ "accord-sujet-collectif": {
+  "t": "Согласование с собирательным подлежащим",
+  "x": "После \"la plupart des\" и \"beaucoup de\" с существительным во множественном числе глагол стоит во множественном. После собирательного вроде \"une foule de\" или \"un groupe de\" он согласуется с тем словом, которое вы выделяете. \"plus d'un\" требует единственного числа, а \"moins de deux\" — множественного."
+ },
+ "quelque-quel-que-orthographe": {
+  "t": "Quelque, quelques, quel que",
+  "x": "Перед \"être\" пишите \"quel que\" в два слова и согласуйте \"quel\" с подлежащим (\"quelle que soit la raison\"). \"quelque(s)\" перед существительным значит «несколько»: \"quelques jours\". Перед числом \"quelque\" значит «около» и не изменяется: \"quelque deux cents personnes\"."
+ },
+ "registre-litteraire-vocabulaire": {
+  "t": "Книжная лексика",
+  "x": "В эссе и речах предпочитают точные слова: \"demeurer\" вместо \"rester\", \"néanmoins\" вместо \"mais\", \"s'avérer\" — оказаться, \"susciter\" — вызывать. \"voire\" значит «и даже», а \"d'ailleurs\" — «впрочем, к тому же». Точность важнее редких слов."
+ },
+ "ironie-litote": {
+  "t": "Литота, эвфемизм и ирония",
+  "x": "Литота говорит меньше, чтобы сказать больше, часто отрицая противоположное: \"Ce n'est pas mauvais\" значит, что это очень хорошо. Эвфемизм смягчает (\"il nous a quittés\" вместо «он умер»). Ирония говорит обратное тому, что имеется в виду: \"Bravo, quelle réussite !\" после неудачи."
+ },
+ "cohesion-anaphores": {
+  "t": "Связность через анафорические существительные",
+  "x": "Чтобы связать предложения, повторите мысль указательным прилагательным с обобщающим существительным: \"Les prix montent. Cette hausse inquiète\". Подберите слово, подходящее к мысли: \"ce phénomène\", \"cette mesure\", \"cette décision\", \"ces propos\". Так вы избежите повтора и покажете свою точку зрения."
+ },
+ "prepositions-locutions-formelles": {
+  "t": "Официальные предложные обороты",
+  "x": "В официальном французском используют \"au regard de\" (в свете), \"eu égard à\" (принимая во внимание), \"en vertu de\" (в силу), \"quant à\" (что касается), \"à l'encontre de\" (против), \"faute de\" (за неимением). \"à\" и \"de\" сливаются с \"le\" и \"les\": \"quant aux résultats\"."
+ },
+ "de-vs-des-pluriel": {
+  "t": "De или des перед прилагательным",
+  "x": "В тщательной речи \"des\" заменяется на \"de\" перед прилагательным во множественном числе, стоящим перед существительным: \"de belles fleurs\", \"d'autres idées\". \"des\" сохраняется, если прилагательное идёт после (\"des fleurs rouges\"), и в устойчивых сочетаниях вроде \"des petits pois\" или \"des jeunes gens\"."
+ },
+ "pronom-on-valeurs": {
+  "t": "Значения on",
+  "x": "\"on\" может значить «мы» (разговорное), «люди» или «кто-то». Глагол всегда в 3-м лице единственного числа, но когда \"on\" значит «мы», прилагательные и причастия с \"être\" могут согласоваться с теми, о ком речь: \"Mon frère et moi, on est partis\". Притяжательное для обобщённого \"on\" — \"son\"."
+ },
+ "emphase-pronoms-toniques": {
+  "t": "Ударные местоимения",
+  "x": "Ударные местоимения (moi, toi, lui, elle, nous, vous, eux, elles) служат для выделения и сравнения: \"Moi, je reste\", \"plus grand que lui\". «Я тоже» и «я тоже нет» — это \"moi aussi\" и \"moi non plus\". \"soi\" относится к неопределённому подлежащему: \"Chacun pour soi\"."
+ },
+ "question-inversion-complexe": {
+  "t": "Сложные официальные вопросы",
+  "x": "Если подлежащее — существительное, в официальном вопросе оно остаётся перед глаголом и повторяется местоимением: \"Pourquoi le train est-il en retard ?\", \"La directrice viendra-t-elle ?\". Местоимение согласуется с существительным, а \"-t-\" разделяет две гласные."
+ },
+ "style-direct-libre": {
+  "t": "Несобственно-прямая речь",
+  "x": "Несобственно-прямая речь передаёт мысли без глагола речи и без \"que\": времена сдвигаются, как в косвенной речи (imparfait, conditionnel), но вопросы и восклицания сохраняют форму: \"Il hésita. Que ferait-il sans elle ?\". Голос рассказчика сливается с мыслью персонажа."
  }
 }
