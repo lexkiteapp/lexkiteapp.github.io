@@ -15,8 +15,8 @@ ok(/const rtlFix\b/.test(ui) && /documentElement\.dir !== 'rtl'/.test(ui) && /cr
 ok(new RegExp(dir || '$^').test('chevron_right'), 'DIRI thiếu chevron_right (Material)');
 ok(/bdi\[dir="ltr"\]\s*\{[^}]*unicode-bidi:\s*isolate/.test(css), 'style.css thiếu bdi[dir="ltr"] { unicode-bidi: isolate }');
 
-const idx = rd('../../web/app/index.html'), stc = rd('../../web/css/st-home.css');
-ok(/font-display:\s*block/.test(stc.match(/@font-face\{[^}]*Material Symbols Outlined[^}]*\}/)?.[0] || ''), 'st-home.css: @font-face Material Symbols Outlined phải font-display:block');
+const idx = rd('../../web/app/index.html'), stc = rd('../../web/css/st-v2-ux1-pre.css');
+ok(/font-display:\s*block/.test(stc.match(/@font-face\{[^}]*Material Symbols Outlined[^}]*\}/)?.[0] || ''), 'st-v2-ux1-pre.css: @font-face Material Symbols Outlined phải font-display:block');
 ok(/const SKIP = [^\n]*\.material-symbols-outlined,\.material-symbols-rounded,/.test(ui), 'ui.js SKIP phải bỏ qua cả .material-symbols-outlined và .material-symbols-rounded (bọc tên ligature trong <bdi> làm icon lệch/tràn nút ở RTL)');
 ok(!/fonts\.check\(/.test(ui), 'ui.js rtlFix không được phụ thuộc fonts.check (icon có hướng luôn gắn .i-dir)');
 
