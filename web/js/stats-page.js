@@ -107,7 +107,7 @@
         <div class="card stat"><div class="em">🃏</div><div><b>${tl.reviews.toLocaleString(I18N.lang())}</b><span class="muted small">${t('Lượt ôn')}</span></div></div>
         <div class="card stat"><div class="em">🎯</div><div><b>${tl.quizzes}</b><span class="muted small">${t('Bài luyện tập')}</span></div></div>
         <div class="card stat"><div class="em">🎙️</div><div><b>${tl.spoken}</b><span class="muted small">${t('Từ phát âm đúng')}</span></div></div>
-        <div class="card stat"><div class="em">📖</div><div><b>${tl.readings}</b><span class="muted small">${t('Bài đọc')}</span></div></div>
+        <div class="card stat"><div class="em">📖</div><div><b>${tl.readings}</b><span class="muted small">${t('Bài đọc')}</span><span class="muted tiny">🎧 ${t('Phần nghe: {n}', { n: tl.listens || 0 })}</span></div></div>
       </div>
 
       <div class="card" style="margin-top:1rem">

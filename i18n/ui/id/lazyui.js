@@ -574,6 +574,7 @@
 "Phản ánh với quản lý phòng gym về lớp tập bị hủy":"Keluhan kepada manajer pusat kebugaran tentang kelas yang dibatalkan",
 "Phản đối":"Menolak",
 "Phần nghe":"Bagian Listening",
+"Phần nghe: {n}":"Bagian Listening: {n}",
 "Phần quảng cáo chưa tải xong – thử lại sau vài giây.":"Setelan iklan masih dimuat – coba lagi dalam beberapa detik.",
 "Phỏng vấn Senior Developer":"Wawancara Senior Developer",
 "Phỏng vấn vị trí Marketing":"Wawancara posisi pemasaran",

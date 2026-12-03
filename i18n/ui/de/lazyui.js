@@ -574,6 +574,7 @@
 "Phản ánh với quản lý phòng gym về lớp tập bị hủy":"Beschwerde beim Fitnessstudio-Leiter über einen ausgefallenen Kurs",
 "Phản đối":"Dagegen",
 "Phần nghe":"Hörteile",
+"Phần nghe: {n}":"Hörteile: {n}",
 "Phần quảng cáo chưa tải xong – thử lại sau vài giây.":"Die Anzeigeneinstellungen werden noch geladen. Versuchen Sie es in ein paar Sekunden noch einmal.",
 "Phỏng vấn Senior Developer":"Vorstellungsgespräch als Senior Developer",
 "Phỏng vấn vị trí Marketing":"Vorstellungsgespräch im Marketing",

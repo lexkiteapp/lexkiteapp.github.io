@@ -92,7 +92,7 @@
       g: gold(),
       lvT: t('Cấp độ nhớ'), lvSubH, lvls,
       wkT: t('Tuần này của bạn'), wkSub: t('so với cả tuần trước'), wk: week(),
-      tl: [[t('Lượt ôn'), g.total.reviews], [t('Bài luyện tập'), g.total.quizzes], [t('Từ phát âm đúng'), g.total.spoken], [t('Bài đọc'), g.total.readings]].map(([l, n]) => ({ l, n: num(n) })),
+      tl: [[t('Lượt ôn'), g.total.reviews], [t('Bài luyện tập'), g.total.quizzes], [t('Từ phát âm đúng'), g.total.spoken], [t('Bài đọc'), g.total.readings, t('Phần nghe: {n}', { n: num(g.total.listens || 0) })]].map(([l, n, s]) => ({ l, n: num(n), s: s || '' })), // s: dòng phụ ô Bài đọc (khe chữ phụ có sẵn trong mẫu Stitch) = số phần nghe đã nộp
       hm: { t: t('Lịch học 6 tháng'), sub: `${t('{n} ngày học', { n: activeN })} · ${t('Chuỗi {n} ngày', { n: st })}`, mon, cells, less: t('Ít'), more: `${t('Nhiều')} · 🧊 ${t('Đóng băng')}`, frzL: t('Đóng băng') },
       pa: { t: t('Lượt ôn 14 ngày qua'), sum: t('{n} lượt ôn', { n: num(past.reduce((a, x) => a + x.n, 0)) }), from: dfmt(past[0].d), to: t('Nay'),
         bars: past.map((x, i) => ({ v: i === 13 ? 'c' : 't', h: h(x.n, pmax), l: `${todayKey(x.d)}: ${x.n}` })) },

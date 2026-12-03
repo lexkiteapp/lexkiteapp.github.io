@@ -574,6 +574,7 @@
 "Phản ánh với quản lý phòng gym về lớp tập bị hủy":"İptal edilen ders için spor salonu müdürüne şikâyet",
 "Phản đối":"Aleyhte",
 "Phần nghe":"Dinleme bölümleri",
+"Phần nghe: {n}":"Dinleme bölümleri: {n}",
 "Phần quảng cáo chưa tải xong – thử lại sau vài giây.":"Reklam ayarları hâlâ yükleniyor; birkaç saniye sonra tekrar deneyin.",
 "Phỏng vấn Senior Developer":"Senior Developer mülakatı",
 "Phỏng vấn vị trí Marketing":"Pazarlama pozisyonu mülakatı",

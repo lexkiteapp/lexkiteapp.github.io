@@ -574,6 +574,7 @@
 "Phản ánh với quản lý phòng gym về lớp tập bị hủy":"ร้องเรียนผู้จัดการฟิตเนสเรื่องคลาสที่ถูกยกเลิก",
 "Phản đối":"ไม่เห็นด้วย",
 "Phần nghe":"พาร์ตการฟัง",
+"Phần nghe: {n}":"พาร์ตการฟัง: {n}",
 "Phần quảng cáo chưa tải xong – thử lại sau vài giây.":"การตั้งค่าโฆษณายังคงโหลดอยู่ โปรดลองอีกครั้งในอีกไม่กี่วินาที",
 "Phỏng vấn Senior Developer":"สัมภาษณ์งานตำแหน่ง Senior Developer",
 "Phỏng vấn vị trí Marketing":"สัมภาษณ์งานตำแหน่งการตลาด",

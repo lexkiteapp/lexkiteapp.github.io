@@ -574,6 +574,7 @@
 "Phản ánh với quản lý phòng gym về lớp tập bị hủy":"Жалоба менеджеру спортзала на отменённое занятие",
 "Phản đối":"Против",
 "Phần nghe":"Части аудирования",
+"Phần nghe: {n}":"Части аудирования: {n}",
 "Phần quảng cáo chưa tải xong – thử lại sau vài giây.":"Настройки рекламы все еще загружаются. Повторите попытку через несколько секунд.",
 "Phỏng vấn Senior Developer":"Собеседование на Senior Developer",
 "Phỏng vấn vị trí Marketing":"Собеседование на должность в маркетинге",

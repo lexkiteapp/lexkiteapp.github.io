@@ -574,6 +574,7 @@
 "Phản ánh với quản lý phòng gym về lớp tập bị hủy":"Réclamation auprès du responsable de la salle de sport pour un cours annulé",
 "Phản đối":"Contre",
 "Phần nghe":"Parties de Listening",
+"Phần nghe: {n}":"Parties de Listening : {n}",
 "Phần quảng cáo chưa tải xong – thử lại sau vài giây.":"Les paramètres des annonces sont toujours en cours de chargement : réessayez dans quelques secondes.",
 "Phỏng vấn Senior Developer":"Entretien pour un poste de Senior Developer",
 "Phỏng vấn vị trí Marketing":"Entretien pour un poste en marketing",

@@ -574,6 +574,7 @@
 "Phản ánh với quản lý phòng gym về lớp tập bị hủy":"Queja al gerente del gimnasio por una clase cancelada",
 "Phản đối":"En contra",
 "Phần nghe":"Partes de Listening",
+"Phần nghe: {n}":"Partes de Listening: {n}",
 "Phần quảng cáo chưa tải xong – thử lại sau vài giây.":"La configuración de anuncios aún se está cargando; inténtalo de nuevo en unos segundos.",
 "Phỏng vấn Senior Developer":"Entrevista para Senior Developer",
 "Phỏng vấn vị trí Marketing":"Entrevista para un puesto de marketing",

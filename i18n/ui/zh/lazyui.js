@@ -574,6 +574,7 @@
 "Phản ánh với quản lý phòng gym về lớp tập bị hủy":"向健身房经理投诉课程被取消",
 "Phản đối":"反对",
 "Phần nghe":"听力部分",
+"Phần nghe: {n}":"听力部分：{n}",
 "Phần quảng cáo chưa tải xong – thử lại sau vài giây.":"广告设置仍在加载 - 几秒钟后重试。",
 "Phỏng vấn Senior Developer":"Senior Developer 面试",
 "Phỏng vấn vị trí Marketing":"市场营销岗位面试",

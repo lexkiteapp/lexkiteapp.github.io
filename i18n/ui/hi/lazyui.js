@@ -574,6 +574,7 @@
 "Phản ánh với quản lý phòng gym về lớp tập bị hủy":"रद्द की गई कक्षा पर जिम मैनेजर से शिकायत",
 "Phản đối":"विपक्ष में",
 "Phần nghe":"लिसनिंग भाग",
+"Phần nghe: {n}":"लिसनिंग भाग: {n}",
 "Phần quảng cáo chưa tải xong – thử lại sau vài giây.":"विज्ञापन सेटिंग अभी भी लोड हो रही हैं - कुछ सेकंड में पुनः प्रयास करें।",
 "Phỏng vấn Senior Developer":"Senior Developer इंटरव्यू",
 "Phỏng vấn vị trí Marketing":"मार्केटिंग पद के लिए इंटरव्यू",
