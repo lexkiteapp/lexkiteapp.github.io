@@ -96,6 +96,11 @@ Rules: stay in character; speak natural spoken English at ${lvOf(s)[L]} level ($
   routes.roleplay = function (arg) {
     css();
     const list = all();
+    if (App.ux1On && App.ux1On()) { // Stitch v2 (gói lười roleplayv2: danh sách + brief); hội thoại chat vẫn bản cũ; lỗi nạp → trang cũ
+      App.rp = { nm, level, setLevel: v => store('level', v), LV, lvOf, daily, signedIn, GUEST_AI, chat: (s, L) => chat(s, L) };
+      if (App.roleplayV2 && self.ST2 && ST2['roleplay-list'] && ST2['roleplay-brief']) return App.roleplayV2(arg, list);
+      if (!App.rpTry) { App.rpTry = 1; return App.need('roleplayv2').catch(() => 0).then(() => routes.roleplay(arg)); }
+    }
     if (arg && list.find(x => x.id === arg)) return brief(list.find(x => x.id === arg));
     const L = level();
     view.innerHTML = `<div class="page-head"><div><h1>🎭 ${t('Hội thoại đóng vai')}</h1><p class="muted">${t('Đóng vai hội thoại với AI – từ tình huống hằng ngày (A1–A2) đến công sở: nói bằng micro hoặc gõ phím, nhận điểm và câu viết lại hay hơn.')}</p></div></div>

@@ -14,6 +14,7 @@
     if (!lv) { try { lv = localStorage.getItem('vb.readLv') || 'all'; } catch (e) { lv = 'all'; } }
     if (lv !== 'all' && !lvs.includes(lv)) lv = 'all';
     try { localStorage.setItem('vb.readLv', lv); } catch (e) { /* bỏ qua */ }
+    if (App.ux1On && App.ux1On()) { if (App.readingV2 && self.ST2 && ST2['reading-list']) return App.readingV2({ all: R(), lvs, lv, done }); if (!App.readingTry) { App.readingTry = 1; return App.need('readingv2').catch(() => 0).then(() => routes.reading(arg, query)); } } // Stitch v2 (gói lười readingv2); lỗi nạp → trang cũ
     const list = R().filter(r => lv === 'all' || r.level === lv);
     const tab = (k, label, n) => `<a class="${k === lv ? 'on' : ''}" href="#/reading?lv=${k}" style="padding:.45rem .8rem;border-radius:10px;font-weight:700;text-decoration:none;color:inherit;${k === lv ? 'background:var(--surface);box-shadow:var(--shadow-sm)' : ''}">${label} <span class="tiny muted">${n}</span></a>`;
     const tabs = lvs.length > 1 ? `<div class="tabs" style="display:inline-flex;flex-wrap:wrap;margin-bottom:1rem">${tab('all', t('Tất cả'), R().length)}${lvs.map(k => tab(k, k, R().filter(r => r.level === k).length)).join('')}</div>` : '';

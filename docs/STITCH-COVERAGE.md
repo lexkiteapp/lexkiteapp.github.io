@@ -43,7 +43,7 @@ Chuẩn: Lexkite Kit (assets/1b7a8a3d3d52404bb332d9ba3f783547), cách port [STIT
 |---|---|---|
 | A1 Học: biến thể + vào học | Học: dạng nối/gõ/nói/nghe/đúng-sai · Thoát giữa chừng · gợi ý · hết giờ · lên cấp · Kiểm tra trình độ · Lộ trình từ vựng / phần thưởng | có screen Kit, chưa port, đang làm |
 | A3 Từ điển & tra | Động từ + bảng chữ · Cách dùng / kết hợp từ | có screen Kit, chưa port |
-| A4 Luyện kỹ năng | Nghe (hub, chép chính tả, rảnh tay) · Đọc · Viết (editor, task1, sửa văn) · Nói + nhập vai | có screen Kit, chưa port |
+| A4 Luyện kỹ năng | Nghe (hub, chép chính tả, rảnh tay) · Đọc · Viết (editor, task1, sửa văn) · Nói + nhập vai | có screen Kit, chưa port, đang làm |
 | A5 Game · thống kê · ngữ pháp · lớp | Trò chơi từ vựng · Độ tự tin · Khóa học + lớp | đang làm, có screen Kit, chưa port |
 | A6 Thi + trang thông tin | Thi thử IELTS / quick · TOEIC · TOEFL · Thi trên máy (CBT) · Tài nguyên · phương pháp · liên hệ · ý tưởng | có screen Kit, chưa port |
 | A7 Cài đặt & tài khoản | Tài khoản / đồng bộ (sheet) · Đăng xuất · xóa tài khoản · Bàn giao đăng nhập add-on · Báo lỗi / góp ý | có screen Kit, chưa port |

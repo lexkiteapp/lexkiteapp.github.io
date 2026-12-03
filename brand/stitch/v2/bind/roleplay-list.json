@@ -1,0 +1,147 @@
+{
+ "_doc": "Hội thoại đóng vai (#/roleplay, cờ ux1) – d do web/js/roleplay-hub.js dựng từ window.ROLEPLAY: trình độ A1/A2/B1 (nhớ ở localStorage vb.rp.level, nút data-lv + aria-pressed), 'Tình huống hằng ngày' (lưới 2 cột) và 'Công sở' (hàng), mỗi thẻ → #/roleplay/<id>, ghi chú AI + nút 'Luyện nhanh' (tình huống ngẫu nhiên). Đầu trang Stitch = thanh trên chung của app; nút mic/cài đặt không có.",
+ "remove": [
+  ":scope > main > header"
+ ],
+ "swap": {
+  "max-w-[390px]": "",
+  "min-h-screen": "min-h-0",
+  "pb-28": "pb-24",
+  "fixed": "relative",
+  "bottom-0": "",
+  "left-0": "",
+  "right-0": "",
+  "sm:absolute": "",
+  "border-dashed": "border-transparent"
+ },
+ "cls": {
+  ":scope": {
+   "justify-center": "'flex-col'"
+  }
+ },
+ "text": {
+  "Interactive Stage": "d.title",
+  "Ama (Teacher AI) active": "d.pill",
+  "Role-play with AI, from everyday situations to the workplace: speak or type, get scored and better phrasings.": "d.sub",
+  "Everyday situations": "d.h1",
+  "A1 – B1": "d.l1",
+  "4 scenarios": "d.n1",
+  "Workplace": "d.h2",
+  "B1 – C1": "d.l2",
+  "2 scenarios": "d.n2",
+  "On-device AI (Chrome) or Lexkite free AI plays the role. When AI turns run out a scripted dialogue is used.": "d.note",
+  "Quick practice (Random scenario)": "d.quick"
+ },
+ "attr": {
+  ":scope > main > div:nth-child(2) > nav": {
+   "aria-label": "d.lvL"
+  },
+  ":scope > main > div:nth-child(2) > section:nth-child(3)": {
+   "style": "d.daily.length ? '' : 'display:none'"
+  },
+  ":scope > main > div:nth-child(2) > section:nth-child(4)": {
+   "style": "d.work.length ? '' : 'display:none'"
+  },
+  ":scope > main > div:nth-child(3) > button": {
+   "data-href": "d.quickHref"
+  }
+ },
+ "repeat": [
+  {
+   "list": "d.lvs",
+   "as": "r",
+   "variants": {
+    "on": ":scope > main > div:nth-child(2) > nav > div > button:nth-child(2)",
+    "off": ":scope > main > div:nth-child(2) > nav > div > button:nth-child(1)"
+   },
+   "samples": ":scope > main > div:nth-child(2) > nav > div > button",
+   "pick": "r.on ? 'on' : 'off'",
+   "bind": {
+    "on": {
+     "html": {
+      ":scope > span": "e(r.name)"
+     },
+     "attr": {
+      ":scope": {
+       "data-lv": "r.i",
+       "aria-pressed": "r.on ? 'true' : 'false'"
+      }
+     }
+    },
+    "off": {
+     "html": {
+      ":scope > span": "e(r.name)"
+     },
+     "attr": {
+      ":scope": {
+       "data-lv": "r.i",
+       "aria-pressed": "r.on ? 'true' : 'false'"
+      }
+     }
+    }
+   }
+  },
+  {
+   "list": "d.daily",
+   "as": "r",
+   "variants": {
+    "c1": ":scope > main > div:nth-child(2) > section:nth-child(3) > div:nth-child(2) > article:nth-child(1)"
+   },
+   "samples": ":scope > main > div:nth-child(2) > section:nth-child(3) > div:nth-child(2) > article",
+   "pick": "'c1'",
+   "bind": {
+    "c1": {
+     "text": {
+      "6 turns": "r.turns"
+     },
+     "html": {
+      ":scope > div:nth-child(1) > div:nth-child(1) > span:nth-child(1)": "e(r.em)",
+      ":scope > div:nth-child(1) > div:nth-child(1) > span:nth-child(2)": "e(r.lv)",
+      ":scope > div:nth-child(1) > h3": "e(r.name)",
+      ":scope > div:nth-child(1) > p": "e(r.title)"
+     },
+     "attr": {
+      ":scope > div:nth-child(2) > button": {
+       "data-href": "r.href",
+       "aria-label": "r.startL"
+      },
+      ":scope > div:nth-child(1) > div:nth-child(1) > span:nth-child(1)": {
+       "aria-label": "r.name"
+      }
+     }
+    }
+   }
+  },
+  {
+   "list": "d.work",
+   "as": "r",
+   "variants": {
+    "c1": ":scope > main > div:nth-child(2) > section:nth-child(4) > div:nth-child(2) > article:nth-child(1)"
+   },
+   "samples": ":scope > main > div:nth-child(2) > section:nth-child(4) > div:nth-child(2) > article",
+   "pick": "'c1'",
+   "bind": {
+    "c1": {
+     "text": {
+      "8 turns": "r.turns"
+     },
+     "html": {
+      ":scope > div:nth-child(1) > div:nth-child(1) > span": "e(r.em)",
+      ":scope > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > span:nth-child(1)": "e(r.lv)",
+      ":scope > div:nth-child(1) > div:nth-child(2) > h3": "e(r.name)",
+      ":scope > div:nth-child(1) > div:nth-child(2) > p": "e(r.title)"
+     },
+     "attr": {
+      ":scope > button": {
+       "data-href": "r.href",
+       "aria-label": "r.startL"
+      },
+      ":scope > div:nth-child(1) > div:nth-child(1) > span": {
+       "aria-label": "r.name"
+      }
+     }
+    }
+   }
+  }
+ ]
+}

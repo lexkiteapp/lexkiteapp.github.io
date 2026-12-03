@@ -1007,6 +1007,11 @@ Khóa khung app cần ngay → để ở nhóm gốc hoặc en/xcore.js; scripts
 'Thêm vào sổ': 'Add to notebook',
 'Sẵn sàng ôn 2 phút?': 'Ready for a 2-minute review?',
 'Nhớ lại các cụm đã lưu theo nhịp 3 bước': 'Recall your saved phrases in 3 steps',
+'Chạm vào bất kỳ từ nào trong bài để tra nghĩa và lưu kèm câu gốc.': 'Tap any word in the passage to look it up and save it with its sentence.',
+'Đọc': 'Read',
+'{n} tình huống': '{n} scenarios',
+'Luyện nhanh (tình huống ngẫu nhiên)': 'Quick practice (random scenario)',
+'Bấm để lưu': 'Tap to save',
 'Gợi ý tiếp theo': 'Recommended next',
 '{n} dạng câu hỏi': '{n} question types',
 }); })(typeof self !== 'undefined' ? self : this);

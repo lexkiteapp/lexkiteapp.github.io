@@ -1,0 +1,124 @@
+{
+ "_doc": "Bài đọc IELTS (#/reading, cờ ux1) – d do web/js/reading-hub.js dựng từ window.READINGS + state.game.readDone: lời dẫn, lọc trình độ (Tất cả/A2…C1, giữ lựa chọn ở localStorage vb.readLv), danh sách bài (emoji, trình độ, tóm tắt, phút đọc, số câu hỏi, điểm đã làm) + giáo viên. Đầu trang + tìm kiếm của mẫu = shell chung (ô tìm chưa có tính năng → bỏ).",
+ "remove": [
+  ":scope > div > header"
+ ],
+ "swap": {
+  "max-w-[390px]": "",
+  "min-h-screen": "min-h-0",
+  "pb-10": "pb-24",
+  "border-dashed": "border-transparent"
+ },
+ "cls": {
+  ":scope": {
+   "justify-center": "'flex-col'"
+  }
+ },
+ "text": {
+  "Read in IELTS Academic style — tap any word to look it up and save it with its sentence.": "d.sub",
+  "IELTS Academic texts updated weekly. Tap underlined collocations to practice active recall.": "d.note"
+ },
+ "html": {
+  ":scope > div > div:nth-child(5) > div > div:nth-child(1)": "d.teacher"
+ },
+ "attr": {
+  ":scope > div > section": {
+   "aria-label": "d.lvL"
+  },
+  ":scope > div > div:nth-child(5) > div > div:nth-child(1)": {
+   "aria-label": "d.coachName"
+  }
+ },
+ "repeat": [
+  {
+   "list": "d.tabs",
+   "as": "r",
+   "variants": {
+    "on": ":scope > div > section > div > button:nth-child(3)",
+    "off": ":scope > div > section > div > button:nth-child(1)"
+   },
+   "samples": ":scope > div > section > div > button",
+   "pick": "r.on ? 'on' : 'off'",
+   "bind": {
+    "on": {
+     "tag": {
+      ":scope": {
+       "to": "a"
+      }
+     },
+     "attr": {
+      ":scope": {
+       "href": "r.href"
+      }
+     },
+     "html": {
+      ":scope > span:nth-child(1)": "e(r.name)",
+      ":scope > span:nth-child(2)": "e(r.n)"
+     }
+    },
+    "off": {
+     "tag": {
+      ":scope": {
+       "to": "a"
+      }
+     },
+     "attr": {
+      ":scope": {
+       "href": "r.href"
+      }
+     },
+     "html": {
+      ":scope > span:nth-child(1)": "e(r.name)",
+      ":scope > span:nth-child(2)": "e(r.n)"
+     }
+    }
+   }
+  },
+  {
+   "list": "d.cards",
+   "as": "r",
+   "variants": {
+    "c1": ":scope > div > main > article:nth-child(1)",
+    "c2": ":scope > div > main > article:nth-child(2)"
+   },
+   "samples": ":scope > div > main > article",
+   "pick": "r.done ? 'c1' : 'c2'",
+   "bind": {
+    "c1": {
+     "html": {
+      ":scope > div:nth-child(1) > div:nth-child(1)": "e(r.emoji)",
+      ":scope > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > span:nth-child(1)": "e(r.level)",
+      ":scope > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > span:nth-child(2) > span:nth-child(2)": "e(r.score)",
+      ":scope > div:nth-child(1) > div:nth-child(2) > h2": "e(r.title)",
+      ":scope > p": "r.sum",
+      ":scope > div:nth-child(3) > div > span:nth-child(1) > span:nth-child(2)": "e(r.min)",
+      ":scope > div:nth-child(3) > div > span:nth-child(2) > span:nth-child(2)": "e(r.q)",
+      ":scope > div:nth-child(3) > button > span:nth-child(1)": "e(r.cta)"
+     },
+     "attr": {
+      ":scope > div:nth-child(3) > button": {
+       "data-href": "r.href"
+      }
+     }
+    },
+    "c2": {
+     "html": {
+      ":scope > div:nth-child(1) > div:nth-child(1)": "e(r.emoji)",
+      ":scope > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > span:nth-child(1)": "e(r.level)",
+      ":scope > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > span:nth-child(2)": "e(r.newL)",
+      ":scope > div:nth-child(1) > div:nth-child(2) > h2": "e(r.title)",
+      ":scope > p": "r.sum",
+      ":scope > div:nth-child(3) > div > span:nth-child(1) > span:nth-child(2)": "e(r.min)",
+      ":scope > div:nth-child(3) > div > span:nth-child(2) > span:nth-child(2)": "e(r.q)",
+      ":scope > div:nth-child(3) > button > span:nth-child(1)": "e(r.cta)"
+     },
+     "attr": {
+      ":scope > div:nth-child(3) > button": {
+       "data-href": "r.href"
+      }
+     }
+    }
+   }
+  }
+ ]
+}
