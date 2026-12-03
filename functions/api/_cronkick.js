@@ -6,8 +6,12 @@ export const REPO = 'lexkiteapp/lexkiteapp.github.io';
 export const SKEW_MS = 5 * 60e3, BACKFILL_MAX = 5, HOURLY_MAX = 4, BODY_MAX = 1024, SECRET_MIN = 32;
 /** Danh sách cho phép CỐ ĐỊNH: workflow → khoảng lịch dài nhất (phút) – test đối chiếu với cron thật trong .github/workflows. Thứ tự = ưu tiên bù:
  *  free-tier-guard (gỡ lệnh dừng) → required-gate (chuỗi canh + cron-watch) → ci-triage. */
-export const ALLOW = { 'free-tier-guard.yml': 60, 'required-gate.yml': 30, 'ci-triage.yml': 10 };
+export const ALLOW = { 'free-tier-guard.yml': 60, 'required-gate.yml': 30, 'ci-triage.yml': 10, 'social-auto.yml': 120 };
 export const ORDER = Object.keys(ALLOW);
+/** 03/12 (social-auto 0 lượt schedule từ 02/12 16:27Z – GitHub chỉ chạy ~33 lượt schedule/20 giờ cho CẢ repo): việc ĐĂNG BÀI có ngưỡng riêng ngắn hơn limitMin (360 phút)
+ *  và luôn được xét trong mọi lượt kích hợp lệ – Worker đã deploy (gửi danh sách cũ 3 workflow) không cần deploy lại. Máy gác báo động > 4 giờ: scripts/ci/cron-watch.mjs PUBLISH_MAX_MIN. */
+export const OVERDUE = { 'social-auto.yml': 150 }, ALWAYS = ['social-auto.yml'];
+export const limitOf = f => (has(OVERDUE, f) ? OVERDUE[f] : limitMin(ALLOW[f]));
 const has = (o, k) => Object.prototype.hasOwnProperty.call(o, k);   // AUDIT C2: không bao giờ tra bảng bằng o[k] với khoá từ bên ngoài
 export const isAllowed = f => typeof f === 'string' && has(ALLOW, f);
 // ngưỡng quá hạn (phút) – y hệt cron-watch.limitMin
@@ -34,14 +38,14 @@ export function parseWfs(text) {
   if (b.wfs === undefined) return [...ORDER];
   if (!Array.isArray(b.wfs) || b.wfs.length < 1 || b.wfs.length > ORDER.length) throw { code: 'bad-body' };
   if (!b.wfs.every(isAllowed)) throw { code: 'not-allowed' };
-  return ORDER.filter(f => b.wfs.includes(f));
+  return ORDER.filter(f => b.wfs.includes(f) || ALWAYS.includes(f));
 }
 /** Quyết định (thuần). last = lượt chạy mới nhất BẤT KỲ sự kiện ({status, created_at}) | null. Chống trùng: bỏ qua khi đang chờ/chạy hoặc đã có lượt trong ngưỡng quá hạn.
  *  → [{ file, act: 'dispatch' | 'skip', why }]; ≤ BACKFILL_MAX dispatch mỗi lần. */
 export function plan(wfs, lastByFile, now = Date.now()) {
   let used = 0;
   return ORDER.filter(f => wfs.includes(f)).map(file => {
-    const last = has(lastByFile, file) ? lastByFile[file] : null, lim = limitMin(ALLOW[file]);
+    const last = has(lastByFile, file) ? lastByFile[file] : null, lim = limitOf(file);
     if (last && last.error) return { file, act: 'skip', why: 'github-error' };
     const age = last ? (now - Date.parse(last.created_at)) / 6e4 : Infinity;
     // queued quá hạn = lượt zombie không bao giờ chạy (khớp scripts/ci/zombie.mjs: 2 giờ, required-gate 15 phút vì bộ canh chết thì không PR nào có status) – không để nó chặn lượt kích

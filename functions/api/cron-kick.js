@@ -1,6 +1,6 @@
 /* ⏰ POST /api/cron-kick – nguồn kích cron ngoài GitHub (Worker lexkite-cronkick mỗi 30 phút gọi vào đây; mô-đun thuần: _cronkick.js, docs/JOBS.md).
  * Chỉ nhận khi chữ ký HMAC(ts + "." + body) đúng khoá CRON_KICK_SECRET và ts trong ±5 phút; mỗi chữ ký dùng 1 lần; ≤ 4 lượt/giờ (Cache API, như sync.js limit).
- * Chỉ đụng 3 workflow trong danh sách cố định; chỉ dispatch khi lượt mới nhất của workflow đã quá ngưỡng cron-watch và không có lượt đang chờ/chạy.
+ * Chỉ đụng các workflow trong danh sách cố định (_cronkick.ALLOW: 3 workflow canh CI + social-auto); chỉ dispatch khi lượt mới nhất của workflow đã quá ngưỡng cron-watch và không có lượt đang chờ/chạy.
  * Bí mật (không bao giờ trả về/ghi log): CRON_KICK_SECRET, GH_DISPATCH_TOKEN (PAT Actions RW – đã có cho Video Studio). */
 import { REPO, BODY_MAX, HOURLY_MAX, verify, parseWfs, plan } from './_cronkick.js';
 import { readText, bodyFail } from './_body.js';

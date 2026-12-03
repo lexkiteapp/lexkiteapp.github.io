@@ -1,0 +1,682 @@
+{
+ "copula-ida": {
+  "t": "N이에요 / N예요 – 'bin, bist, ist'",
+  "x": "Diese höfliche Endung sagt, was oder wer etwas ist. Sie hängt direkt am Nomen: 이에요 nach Endkonsonant, 예요 nach Vokal: \"저는 학생이에요.\" (Ich bin Student.) \"제 친구는 가수예요.\" (Mein Freund ist Sänger.) Die Frage hat dieselbe Form mit steigender Intonation: \"이거 책이에요?\" (Ist das ein Buch?) Nicht für Ort oder Vorhandensein verwenden; dafür dient 있어요. Die Verneinung ist nicht 안 이에요, sondern 이 / 가 아니에요."
+ },
+ "topic-eun-neun": {
+  "t": "은 / 는 – Themapartikel",
+  "x": "Sie zeigt, worum es im Satz geht, etwa 'was ... betrifft'. 은 nach Konsonant, 는 nach Vokal: \"저는 한국 사람이에요.\" (Ich bin Koreaner.) \"오늘은 바빠요.\" (Heute bin ich beschäftigt.) Sie drückt auch Kontrast aus: \"커피는 좋아해요. 차는 안 좋아해요.\" (Kaffee mag ich. Tee nicht.) Sie kann 이 / 가 und 을 / 를 ersetzen, steht aber zusätzlich nach 에 oder 에서. Nicht direkt nach einem Fragewort: Man fragt mit 누가, nie 누구는."
+ },
+ "subject-i-ga": {
+  "t": "이 / 가 – Subjektpartikel",
+  "x": "Sie markiert das Subjekt, oft neue Information oder die Antwort auf 'wer' oder 'welcher'. 이 nach Konsonant, 가 nach Vokal: \"비가 와요.\" (Es regnet.) \"날씨가 좋아요.\" (Das Wetter ist schön.) Manche Wörter ändern sich: 저 wird 제가, 나 wird 내가, 누구 wird 누가: \"누가 왔어요?\" (Wer ist gekommen?) \"제가 했어요.\" (Ich habe es getan.) Anders als 은 / 는, das ein Thema setzt, zeigt 이 / 가 genau, wer oder was gemeint ist."
+ },
+ "object-eul-reul": {
+  "t": "을 / 를 – Objektpartikel",
+  "x": "Sie markiert, was die Handlung betrifft. 을 nach Konsonant, 를 nach Vokal: \"저는 물을 마셔요.\" (Ich trinke Wasser.) \"영화를 봐요.\" (Ich sehe einen Film.) Bei 하다-Verben kann man das Nomen abtrennen: \"운동을 해요.\" (Ich treibe Sport.) Umgangssprachlich fällt die Partikel oft weg. Häufiger Fehler: 좋아하다 verlangt 을 / 를, das Adjektiv 좋다 aber 이 / 가: \"저는 개를 좋아해요.\" (Ich mag Hunde.)"
+ },
+ "place-e": {
+  "t": "에 – Ort, Zeit, Ziel",
+  "x": "Eine Form für alle Nomen, mit oder ohne Endkonsonant. Sie zeigt, wo etwas ist, wohin man geht und wann etwas geschieht: \"저는 서울에 살아요.\" (Ich wohne in Seoul.) \"학교에 가요.\" (Ich gehe zur Schule.) \"세 시에 만나요.\" (Treffen wir uns um drei.) Die Zeitwörter 오늘, 어제, 내일, 지금 und 언제 bekommen nie 에: \"내일 가요.\" (Ich gehe morgen.) Für den Ort einer Tätigkeit nimmt man 에서."
+ },
+ "place-eseo": {
+  "t": "에서 – Ort einer Handlung, 'aus'",
+  "x": "Sie markiert den Ort, an dem jemand etwas tut, und den Ausgangspunkt einer Bewegung. Die Form bleibt immer gleich: \"도서관에서 공부해요.\" (Ich lerne in der Bibliothek.) \"식당에서 점심을 먹어요.\" (Ich esse im Restaurant zu Mittag.) \"베트남에서 왔어요.\" (Ich komme aus Vietnam.) Dagegen steht 에 bei 있어요, 없어요, 가요, 와요: \"지금 집에 있어요.\" (Ich bin jetzt zu Hause.) Bei 살다 hört man sowohl 에 als auch 에서."
+ },
+ "exist-itda-eopda": {
+  "t": "있어요 / 없어요 – es gibt / gibt nicht",
+  "x": "있어요 sagt, dass etwas existiert oder irgendwo ist; 없어요 verneint das. Die Sache bekommt 이 / 가, der Ort 에: \"집에 고양이가 있어요.\" (Zu Hause ist eine Katze.) \"교실에 학생이 없어요.\" (Im Klassenzimmer sind keine Schüler.) Man fragt auch, wo etwas ist: \"화장실이 어디에 있어요?\" (Wo ist die Toilette?) Nicht mit 이에요 verwechseln, das sagt, was etwas ist. Die Verneinung von 있어요 ist 없어요, nicht 안 있어요."
+ },
+ "have-itda": {
+  "t": "N이 / 가 있어요 – haben",
+  "x": "'Haben' drückt man meist mit 있어요 aus: Der Besitzer bekommt 은 / 는, der Besitz 이 / 가 (이 nach Konsonant, 가 nach Vokal). \"저는 언니가 있어요.\" (Ich habe eine ältere Schwester.) \"저는 시간이 있어요.\" (Ich habe Zeit.) \"우산이 없어요.\" (Ich habe keinen Schirm.) Häufiger Fehler: 을 / 를 am Besitz. Hat eine Respektsperson etwas, sagt man 있으세요, nicht 계세요."
+ },
+ "polite-ayo-eoyo": {
+  "t": "-아요 / -어요 – höfliches Präsens",
+  "x": "Der höfliche Alltagsstil (해요체). 다 weglassen, dann 아요, wenn der letzte Stammvokal ㅏ oder ㅗ ist, sonst 어요; 하다 wird 해요. Vokale verschmelzen oft: 가다 → 가요, 오다 → 와요, 마시다 → 마셔요. \"지금 커피를 마셔요.\" (Ich trinke gerade Kaffee.) \"아침에 빵을 먹어요.\" (Morgens esse ich Brot.) \"주말에 친구를 만나요.\" (Am Wochenende treffe ich Freunde.) Dieselbe Form dient für Aussagen, Fragen und sanfte Vorschläge; die Intonation entscheidet."
+ },
+ "hada-haeyo": {
+  "t": "하다 → 해요 – -하다-Verben",
+  "x": "Viele Wörter sind Nomen plus 하다, etwa 공부하다, 일하다, 요리하다. Höflich wird 하다 immer zu 해요, nie 하아요: \"저는 한국어를 공부해요.\" (Ich lerne Koreanisch.) \"아버지는 은행에서 일해요.\" (Mein Vater arbeitet bei einer Bank.) \"주말에 뭐 해요?\" (Was machst du am Wochenende?) Bei Nomen + 하다 steht 안 dazwischen: 공부 안 해요. Beschreibende Wörter folgen derselben Regel: 조용하다 → 조용해요."
+ },
+ "negation-an": {
+  "t": "안 + Verb – 'nicht'",
+  "x": "안 steht direkt vor einem Verb oder Adjektiv und verneint es. Die Endung bleibt, und es ist sehr häufig in der Umgangssprache: \"저는 커피를 안 마셔요.\" (Ich trinke keinen Kaffee.) \"오늘은 안 추워요.\" (Heute ist es nicht kalt.) Bei Nomen + 하다 steht 안 in der Mitte: \"주말에는 일 안 해요.\" (Am Wochenende arbeite ich nicht.) 좋아하다 bleibt ganz: 안 좋아해요. 안 nicht mit 있다, 알다 oder 이다 verwenden; dafür 없다, 모르다, 아니다."
+ },
+ "negation-ji-anayo": {
+  "t": "-지 않아요 – lange Verneinung",
+  "x": "지 않아요 an den Stamm jedes Verbs oder Adjektivs hängen, mit oder ohne Endkonsonant: 먹다 → 먹지 않아요, 가다 → 가지 않아요. \"저는 고기를 먹지 않아요.\" (Ich esse kein Fleisch.) \"이 가방은 비싸지 않아요.\" (Diese Tasche ist nicht teuer.) \"별로 어렵지 않아요.\" (Es ist nicht besonders schwer.) Die Bedeutung gleicht 안, klingt aber etwas sorgfältiger und schriftlicher und passt gut zu langen Wörtern. Die Zeitform steht an 않: 가지 않았어요."
+ },
+ "negation-mot": {
+  "t": "못 + Verb – nicht können",
+  "x": "못 vor einem Verb heißt, dass man es wegen fehlender Fähigkeit oder der Umstände nicht kann: \"저는 수영을 못 해요.\" (Ich kann nicht schwimmen.) \"어제는 잠을 못 잤어요.\" (Gestern konnte ich nicht schlafen.) Bei Nomen + 하다 steht es in der Mitte: 운전 못 해요. Anders bei 안: Man tut es nicht oder will es nicht: \"술은 안 마셔요.\" (Alkohol trinke ich nicht.) 못 wird nicht mit Adjektiven verwendet. Die lange Form ist -지 못해요."
+ },
+ "question-yo": {
+  "t": "…요? – Ja/Nein-Fragen per Intonation",
+  "x": "Im höflichen 해요-Stil wird eine Aussage zur Frage, indem man am Ende die Stimme hebt. Keine zusätzliche Partikel, keine andere Wortstellung: \"학생이에요?\" (Bist du Student?) \"지금 시간 있어요?\" (Hast du jetzt Zeit?) \"김치를 좋아해요?\" (Magst du Kimchi?) Man antwortet mit 네 oder 아니요. Nach einer verneinten Frage bestätigt 네 die Frage selbst: Auf 'Du gehst nicht?' heißt 네 'Stimmt, ich gehe nicht'."
+ },
+ "wh-words": {
+  "t": "뭐, 어디, 누구, 언제 – Fragewörter",
+  "x": "뭐 heißt 'was', 어디 'wo', 누구 'wer', 언제 'wann'. Anders als im Deutschen steht das Fragewort dort, wo die Antwort stünde: \"이름이 뭐예요?\" (Wie heißt du?) \"어디에 가요?\" (Wohin gehst du?) \"이 사람은 누구예요?\" (Wer ist diese Person?) \"생일이 언제예요?\" (Wann hast du Geburtstag?) Als Subjekt wird 누구 mit 가 zu 누가. Vor 예요 nimmt man 뭐, also 뭐예요, nicht 뭐이에요."
+ },
+ "wh-words-2": {
+  "t": "왜, 어떻게, 얼마 – warum, wie, wie viel",
+  "x": "왜 fragt nach dem Grund, 어떻게 nach Art und Weise, 얼마 nach einem Betrag, meist dem Preis. \"왜 한국어를 공부해요?\" (Warum lernst du Koreanisch?) \"집에 어떻게 가요?\" (Wie kommst du nach Hause?) \"이거 얼마예요?\" (Wie viel kostet das?) Antworten auf 왜 nutzen oft -아서 / -어서. 어떻게 (wie) nicht mit 어때요 verwechseln, das nach einer Meinung fragt: \"이 옷 어때요?\" (Wie findest du diese Kleidung?)"
+ },
+ "sino-numbers": {
+  "t": "일, 이, 삼 – sinokoreanische Zahlen",
+  "x": "일, 이, 삼, 사, 오, 육, 칠, 팔, 구, 십 sind 1 bis 10; 백 ist 100, 천 1.000, 만 10.000. Größere Zahlen werden gestapelt: 이십오 ist 25. Man nutzt sie für Stockwerke, Datum, Geld, Minuten, Telefon- und Zimmernummern: \"저는 이 층에 살아요.\" (Ich wohne im zweiten Stock.) \"버스는 삼십 번이에요.\" (Es ist Bus Nummer dreißig.) \"십 분 기다렸어요.\" (Ich habe zehn Minuten gewartet.) Zum Zählen von Dingen und für die Stunde nimmt man die koreanischen Zahlen. Man sagt 만, nicht 일만."
+ },
+ "native-numbers": {
+  "t": "하나, 둘, 셋 – rein koreanische Zahlen",
+  "x": "하나, 둘, 셋, 넷, 다섯, 여섯, 일곱, 여덟, 아홉, 열 sind 1 bis 10; 스물 ist 20. Sie zählen Dinge, Personen, Alter und Stunden. Vor Zählwörtern verkürzen sich fünf Formen: 하나 → 한, 둘 → 두, 셋 → 세, 넷 → 네, 스물 → 스무. \"사과가 세 개 있어요.\" (Es gibt drei Äpfel.) \"저는 스무 살이에요.\" (Ich bin zwanzig.) \"커피 한 잔 주세요.\" (Eine Tasse Kaffee, bitte.) Ab 100 nutzt man nur sinokoreanische Zahlen."
+ },
+ "counters-gae-myeong": {
+  "t": "개, 명, 마리, 잔 – Zählwörter",
+  "x": "Die Reihenfolge ist Nomen, koreanische Zahl, Zählwort. 개 zählt Dinge, 명 Personen, 마리 Tiere, 잔 Tassen oder Gläser: \"학생이 세 명 있어요.\" (Es sind drei Schüler da.) \"고양이 두 마리를 키워요.\" (Ich habe zwei Katzen.) \"빵 한 개 주세요.\" (Ein Brötchen, bitte.) \"물을 네 잔 마셨어요.\" (Ich habe vier Gläser Wasser getrunken.) Vor Zählwörtern 한, 두, 세, 네, nie 하나 개. Für geehrte Personen 분 statt 명."
+ },
+ "clock-time": {
+  "t": "시 / 분 – Uhrzeit",
+  "x": "Stunden nimmt man mit rein koreanischen Zahlen und 시, Minuten mit sinokoreanischen und 분: \"지금 세 시 삼십 분이에요.\" (Es ist jetzt 3:30.) 반 heißt halb nach: \"일곱 시 반에 일어나요.\" (Ich stehe um halb acht auf.) 오전 oder 오후 steht vor der Stunde: \"오후 두 시에 만나요.\" (Treffen wir uns um 14 Uhr.) Man fragt 몇 시예요? Typischer Fehler ist 삼 시; richtig ist 세 시. Für eine Dauer in Stunden nimmt man 시간, etwa 두 시간."
+ },
+ "dates-days": {
+  "t": "월 / 일 / 요일 – Datum und Wochentage",
+  "x": "Datumsangaben gehen von groß zu klein: Jahr 년, Monat 월, Tag 일, alle sinokoreanisch: \"오늘은 삼월 오 일이에요.\" (Heute ist der 5. März.) Juni und Oktober verlieren einen Konsonanten: 유월, 시월. Die Wochentage sind 월요일, 화요일, 수요일, 목요일, 금요일, 토요일, 일요일 (Montag bis Sonntag): \"금요일에 시험이 있어요.\" (Am Freitag ist eine Prüfung.) Man fragt 며칠 nach dem Datum und 무슨 요일 nach dem Wochentag: \"오늘 무슨 요일이에요?\" (Welcher Wochentag ist heute?)"
+ },
+ "price-won": {
+  "t": "원 – Preise und Geld",
+  "x": "Koreanisches Geld zählt man in 원 mit sinokoreanischen Zahlen: \"이 빵은 이천 원이에요.\" (Dieses Brot kostet 2.000 Won.) Einheiten sind 백 (100), 천 (1.000), 만 (10.000). Große Beträge gruppiert man in Zehntausendern, 25.000 ist 이만 오천 원: \"모두 이만 오천 원이에요.\" (Zusammen macht das 25.000 Won.) Nach dem Preis fragt man mit 얼마: \"사과는 얼마예요?\" (Wie viel kosten die Äpfel?) Man sagt 천 원 und 만 원, ohne 일 davor."
+ },
+ "demonstratives": {
+  "t": "이 / 그 / 저 – dies, das, jenes",
+  "x": "이 ist nah beim Sprecher, 그 nah beim Hörer oder schon erwähnt, 저 weit von beiden. Sie stehen vor einem Nomen: \"이 사람은 제 친구예요.\" (Diese Person ist mein Freund.) \"그 책은 재미있어요.\" (Das Buch ist interessant.) Für 'Ding' nimmt man 이것, 그것, 저것, oft 이거, 그거, 저거: \"저거 뭐예요?\" (Was ist das dort drüben?) 이, 그, 저 stehen nie allein; sie brauchen ein Nomen oder 것."
+ },
+ "here-there": {
+  "t": "여기 / 거기 / 저기 – hier, dort",
+  "x": "Diese Ortswörter entsprechen 이, 그, 저: 여기 bei mir, 거기 bei dir oder an einem schon erwähnten Ort, 저기 dort drüben. \"여기에 앉으세요.\" (Bitte setzen Sie sich hierher.) \"저기에 은행이 있어요.\" (Da drüben ist eine Bank.) \"거기에서 뭐 해요?\" (Was machst du dort?) 에 für Lage oder Ziel, 에서 für Handlungen. Zu einem Kellner heißt 저기요 'Entschuldigung'. Für einen nur besprochenen Ort wählt man 거기, nicht 저기."
+ },
+ "adjectives-haeyo": {
+  "t": "형용사 + 아요 / 어요 – beschreiben",
+  "x": "Koreanische Adjektive werden wie Verben konjugiert, ein 'sein' kommt nicht dazu. 아요 nach ㅏ oder ㅗ, sonst 어요; 하다-Adjektive werden 해요. \"이 집은 커요.\" (Dieses Haus ist groß.) \"날씨가 좋아요.\" (Das Wetter ist schön.) \"방이 조용해요.\" (Das Zimmer ist ruhig.) 크다 verliert ㅡ und wird 커요. Nie 커 이에요 sagen. Vor einem Nomen wird die Form zu -(으)ㄴ, etwa 큰 집, nicht 커요 집."
+ },
+ "and-wa-gwa-hago": {
+  "t": "와 / 과 / 하고 – 'und, mit' bei Nomen",
+  "x": "Sie verbinden Nomen. 과 folgt auf Konsonant, 와 auf Vokal (umgekehrt wie bei vielen Partikeln); 하고 passt zu jedem Nomen und ist gesprochener. \"저는 빵과 우유를 먹어요.\" (Ich esse Brot und trinke Milch.) \"개와 고양이를 좋아해요.\" (Ich mag Hunde und Katzen.) \"친구하고 영화를 봐요.\" (Ich sehe mit einem Freund einen Film.) Verben oder Sätze verbinden sie nicht; dafür -고 oder 그리고."
+ },
+ "connector-go": {
+  "t": "-고 – und, und dann",
+  "x": "고 an den Verb- oder Adjektivstamm hängen, egal ob mit Endkonsonant: 먹고, 가고, 싸고. Es reiht Fakten oder Handlungen: \"저는 밥을 먹고 공부해요.\" (Ich esse und lerne dann.) \"이 식당은 싸고 맛있어요.\" (Dieses Restaurant ist günstig und lecker.) \"어제는 청소하고 빨래했어요.\" (Gestern habe ich geputzt und gewaschen.) Meist trägt nur das letzte Verb die Zeitform. Nomen verbindet man mit 하고 oder 와 / 과, nicht mit -고."
+ },
+ "past-asseo-eosseoyo": {
+  "t": "-았어요 / -었어요 – Vergangenheit",
+  "x": "았어요 nach Stammvokal ㅏ oder ㅗ, sonst 었어요; 하다 wird 했어요. Vokale verschmelzen: 가다 → 갔어요, 오다 → 왔어요, 보다 → 봤어요, 마시다 → 마셨어요. \"어제 영화를 봤어요.\" (Gestern habe ich einen Film gesehen.) \"아침에 빵을 먹었어요.\" (Morgens habe ich Brot gegessen.) \"주말에 청소했어요.\" (Am Wochenende habe ich geputzt.) Auch unregelmäßige Stämme ändern sich: 춥다 → 추웠어요. Bei Nomen: 이었어요 / 였어요."
+ },
+ "future-l-geoyeyo": {
+  "t": "-(으)ㄹ 거예요 – werden",
+  "x": "Drückt Pläne oder Vermutungen aus. Nach Vokal ㄹ 거예요 (가다 → 갈 거예요), nach Konsonant 을 거예요 (먹다 → 먹을 거예요); ㄹ-Stämme bekommen nur 거예요 (살 거예요). \"내일 친구를 만날 거예요.\" (Morgen treffe ich einen Freund.) \"저녁에 책을 읽을 거예요.\" (Abends werde ich lesen.) \"내일은 추울 거예요.\" (Morgen wird es wohl kalt.) Für ein Versprechen an den Hörer passt -(으)ㄹ게요 besser."
+ },
+ "progressive-go-itda": {
+  "t": "-고 있어요 – gerade tun",
+  "x": "고 있어요 an den Verbstamm hängen für eine laufende oder in letzter Zeit wiederholte Handlung. Endkonsonanten ändern nichts: \"지금 책을 읽고 있어요.\" (Ich lese gerade ein Buch.) \"동생은 자고 있어요.\" (Mein jüngeres Geschwister schläft gerade.) \"요즘 요리를 배우고 있어요.\" (Zurzeit lerne ich kochen.) Nicht mit Adjektiven verwenden. Für einen Ergebniszustand wie sitzen oder offen sein nimmt Koreanisch -아 / -어 있어요."
+ },
+ "want-go-sipda": {
+  "t": "-고 싶어요 – möchten",
+  "x": "고 싶어요 an den Verbstamm hängen, um zu sagen, was man tun will. Die Form ist nach Vokal und Konsonant gleich: \"저는 한국에 가고 싶어요.\" (Ich möchte nach Korea reisen.) \"떡볶이를 먹고 싶어요.\" (Ich möchte Tteokbokki essen.) \"뭐 하고 싶어요?\" (Was möchtest du machen?) Gilt für den Sprecher oder in Fragen für den Hörer; für Dritte -고 싶어 해요: \"동생은 자고 싶어 해요.\" (Mein Geschwister will schlafen.) Auch beim Wunsch nach einer Sache nimmt man ein Verb."
+ },
+ "please-juseyo": {
+  "t": "-아 / -어 주세요 – bitte tun",
+  "x": "Damit bittet man jemanden, etwas für einen zu tun. Die -아 / -어-Form des Verbs bilden, dann 주세요: 말하다 → 말해 주세요, 돕다 → 도와 주세요. \"천천히 말해 주세요.\" (Bitte sprechen Sie langsam.) \"여기에 이름을 써 주세요.\" (Bitte schreiben Sie hier Ihren Namen.) \"사진 좀 찍어 주세요.\" (Bitte machen Sie ein Foto für mich.) 좀 macht es weicher. Um eine Sache zu bitten: Nomen + 주세요: \"물 주세요.\" (Wasser, bitte.)"
+ },
+ "honorific-euseyo": {
+  "t": "-(으)세요 – höfliche Bitte, Ehrform",
+  "x": "Nach Vokal 세요 (가다 → 가세요), nach Konsonant 으세요 (앉다 → 앉으세요); ㄹ-Stämme verlieren ㄹ (만들다 → 만드세요). Als Aufforderung ein höfliches 'bitte': \"여기 앉으세요.\" (Bitte setzen Sie sich.) In Aussage oder Frage ehrt es das Subjekt: \"어머니는 책을 읽으세요.\" (Meine Mutter liest.) \"어디 가세요?\" (Wohin gehen Sie?) Nie über sich selbst verwenden. 먹다 hat die Sonderform 드세요."
+ },
+ "lets-ayo-eulkkayo": {
+  "t": "-(으)ㄹ까요? – wollen wir?",
+  "x": "Schlägt eine Handlung vor oder fragt nach der Ansicht des Hörers. Nach Vokal ㄹ까요 (가다 → 갈까요), nach Konsonant 을까요 (먹다 → 먹을까요); ㄹ-Stämme bekommen 까요 (만들까요). \"같이 밥 먹을까요?\" (Wollen wir zusammen essen?) \"창문을 열까요?\" (Soll ich das Fenster öffnen?) \"내일 날씨가 좋을까요?\" (Ob das Wetter morgen schön wird?) Auf Vorschläge antwortet man mit -아요 / -어요 oder -(으)ㅂ시다, nicht mit -(으)ㄹ까요."
+ },
+ "also-do": {
+  "t": "도 – auch",
+  "x": "도 an ein Nomen hängen für 'auch'. Es hat nur eine Form und ersetzt 은 / 는, 이 / 가 und 을 / 를: \"친구가 학생이에요. 저도 학생이에요.\" (Mein Freund ist Student. Ich auch.) \"빵을 먹어요. 우유도 마셔요.\" (Ich esse Brot. Ich trinke auch Milch.) Andere Partikeln bleiben davor, wie in 에도 und 에서도: \"주말에도 일해요.\" (Ich arbeite auch am Wochenende.) 도 steht direkt hinter dem Hinzugefügten; 저는도 ist falsch."
+ },
+ "possessive-eui": {
+  "t": "의 / 제 / 내 – Besitz",
+  "x": "의 verbindet Besitzer und Sache: Besitzer + 의 + Sache. Als Partikel wird es meist wie 에 ausgesprochen. \"이것은 선생님의 책이에요.\" (Das ist das Buch des Lehrers.) 저의 wird zu 제 (höflich), 나의 zu 내 (locker): \"제 이름은 민아예요.\" (Ich heiße Mina.) Gesprochen fällt 의 zwischen Nomen oft weg: \"친구 집에 가요.\" (Ich gehe zum Haus eines Freundes.) Bei Familie, Heim und Schule sagt man oft 우리, 'unser', wo man auf Deutsch 'mein' sagt."
+ },
+ "direction-ro": {
+  "t": "(으)로 – Richtung; Mittel",
+  "x": "로 nach Vokal oder ㄹ (지하철로), 으로 nach anderen Konsonanten (손으로). Zeigt Richtung, Werkzeug, Mittel oder Material: \"지하철로 가요.\" (Ich fahre mit der U-Bahn.) \"오른쪽으로 가세요.\" (Gehen Sie nach rechts.) \"한국어로 말해요.\" (Ich spreche auf Koreanisch.) Im Vergleich: 에 nennt das Ziel selbst, (으)로 betont die Richtung. Zu Fuß heißt nicht 발로, sondern 걸어서. Häufiger Fehler ist 지하철으로; nach ㄹ gilt 로."
+ },
+ "to-ege-hante": {
+  "t": "에게 / 한테 – an eine Person",
+  "x": "Markieren die Person oder das Tier, das etwas empfängt. Beide haben eine Form für alle Nomen; 한테 ist gesprochen, 에게 schriftlicher: \"친구에게 선물을 줘요.\" (Ich gebe einem Freund ein Geschenk.) \"동생한테 전화했어요.\" (Ich habe mein jüngeres Geschwister angerufen.) Für Respektspersonen 께: \"선생님께 편지를 써요.\" (Ich schreibe dem Lehrer einen Brief.) Orte und Dinge bekommen 에: \"회사에 전화해요.\" (Ich rufe in der Firma an.) 'Von jemandem' ist 에게서 oder 한테서."
+ },
+ "from-until": {
+  "t": "부터 / 까지 – von, bis",
+  "x": "부터 markiert den Anfang, 까지 das Ende; beide ändern sich nicht nach Endkonsonanten: \"아홉 시부터 여섯 시까지 일해요.\" (Ich arbeite von neun bis sechs.) \"내일부터 운동할 거예요.\" (Ab morgen mache ich Sport.) Für die Strecke zwischen Orten 에서 … 까지: \"집에서 학교까지 걸어가요.\" (Ich gehe von zu Hause zur Schule.) 부터 gilt vor allem für Zeit oder Reihenfolge. 까지 heißt sowohl 'durchgehend bis' als auch eine Frist: \"금요일까지 보내 주세요.\" (Bitte bis Freitag schicken.)"
+ },
+ "more-than-boda": {
+  "t": "보다 – als (Vergleich)",
+  "x": "보다 an das hängen, womit man vergleicht; es hat nur eine Form. Oft kommt 더 (mehr) oder 덜 (weniger) dazu: \"오늘이 어제보다 더 추워요.\" (Heute ist es kälter als gestern.) \"버스보다 지하철이 빨라요.\" (Die U-Bahn ist schneller als der Bus.) \"저는 여름보다 겨울이 좋아요.\" (Ich mag den Winter lieber als den Sommer.) 더 ist optional. Auf die Stellung achten: 보다 folgt dem Vergleichsmaßstab, A보다 B heißt also, B ist mehr als A."
+ },
+ "formal-nida": {
+  "t": "-ㅂ니다 / -습니다 – förmlich-höflich",
+  "x": "Der förmliche Stil in Nachrichten, Reden, Geschäft und Militär. Nach Vokal ㅂ니다 (가다 → 갑니다), nach Konsonant 습니다 (먹다 → 먹습니다); ㄹ-Stämme verlieren ㄹ (살다 → 삽니다). Fragen enden auf -ㅂ니까 / -습니까. \"감사합니다.\" (Vielen Dank.) \"저는 회사원입니다.\" (Ich bin Angestellter.) \"지금 시작하겠습니다.\" (Wir beginnen jetzt.) Im Alltag spricht man meist 해요체; beides in einem Gespräch zu mischen ist normal, aber nicht in einem Teilsatz."
+ },
+ "batchim-reading": {
+  "t": "받침 – Endkonsonanten",
+  "x": "받침 ist der Konsonant unten im Silbenblock. Am Wortende oder vor einem Konsonanten hört man nur sieben Laute: ㄱ, ㄴ, ㄷ, ㄹ, ㅁ, ㅂ, ㅇ. ㅅ, ㅈ, ㅊ, ㅌ, ㅎ am Ende klingen also wie ㄷ, ㅍ wie ㅂ: 옷 liest man 옫, 앞 liest man 압. Verschlusslaute werden nicht gelöst. Auch Partikeln hängen davon ab. Übung: \"저는 한국어를 공부해요.\" (Ich lerne Koreanisch.) \"꽃 옆에 앉아요.\" (Ich sitze neben den Blumen.)"
+ },
+ "liaison-yeoneum": {
+  "t": "연음 – Lautbindung",
+  "x": "Endet eine Silbe auf Konsonant und beginnt die nächste mit stummem ㅇ, rückt der Konsonant hinüber. 한국어 klingt wie 한구거, 음악 wie 으막. Partikeln und Endungen lösen das aus: \"'꽃이'는 꼬치라고 읽어요.\" ('꽃이' liest man 꼬치.) \"옷을 입어요.\" (Ich ziehe mich an.) Hier kehrt der ursprüngliche Konsonant zurück, nicht der Auslaut: 옷이 ist 오시. Auslautendes ㅇ wandert nicht, und vor einem eigenen Inhaltswort wird der Laut erst neutralisiert: 옷 안 ist 오단."
+ },
+ "past-negative": {
+  "t": "안 …았어요, -지 않았어요 – nicht getan",
+  "x": "Die Vergangenheit verneint man auf zwei Arten: 안 vor dem Vergangenheitsverb oder Stamm + 지 않았어요. Die Zeitform steht am letzten Verb, 지 bleibt unverändert. \"어제는 학교에 안 갔어요.\" (Gestern war ich nicht in der Schule.) \"아침을 먹지 않았어요.\" (Ich habe nicht gefrühstückt.) \"숙제를 안 했어요.\" (Ich habe die Hausaufgaben nicht gemacht.) Die lange Form ist etwas förmlicher. Wollte oder versuchte man es, konnte aber nicht, nimmt man 못: \"표가 없어서 못 봤어요.\" (Keine Karten, also konnte ich es nicht sehen.)"
+ },
+ "past-copula": {
+  "t": "이었어요 / 였어요 – war, waren",
+  "x": "Die Vergangenheit von 이에요 / 예요. 이었어요 nach Endkonsonant, 였어요 nach Vokal: \"어제는 제 생일이었어요.\" (Gestern war mein Geburtstag.) \"아버지는 요리사였어요.\" (Mein Vater war Koch.) \"첫 수업은 월요일이었어요.\" (Die erste Stunde war am Montag.) Verneint 이 / 가 아니었어요: \"제 실수가 아니었어요.\" (Es war nicht mein Fehler.) Hier nicht 있었어요 verwenden, das 'es gab' heißt."
+ },
+ "reason-aseo-eoseo": {
+  "t": "-아서 / -어서 – weil, deshalb",
+  "x": "아서 nach ㅏ oder ㅗ, sonst 어서; 하다 wird 해서. Nennt Grund oder Ursache des Folgenden: \"비가 와서 집에 있었어요.\" (Es regnete, also blieb ich zu Hause.) \"길이 복잡해서 늦었어요.\" (Die Straßen waren voll, daher kam ich spät.) \"만나서 반가워요.\" (Freut mich.) Davor nie 았 / 었: Man sagt 먹어서, nicht 먹었어서. Der Folgesatz darf kein Befehl oder Vorschlag sein; dafür dient -(으)니까."
+ },
+ "reason-eunikka": {
+  "t": "-(으)니까 – da, weil",
+  "x": "Nach Vokal 니까 (가니까), nach Konsonant 으니까 (없으니까); ㄹ-Stämme verlieren ㄹ (사니까), 춥다 wird 추우니까. Nennt einen Grund, auf den sich der Sprecher stützt, oft vor Rat, Bitte oder Vorschlag: \"시간이 없으니까 택시를 타요.\" (Keine Zeit, nehmen wir ein Taxi.) \"추우니까 창문을 닫아 주세요.\" (Es ist kalt, bitte Fenster zu.) Anders als -아서 kann es der Vergangenheit folgen: 갔으니까. Nicht für Entschuldigung oder Dank; man sagt 늦어서 미안해요."
+ },
+ "contrast-jiman": {
+  "t": "-지만 – aber",
+  "x": "지만 an jeden Verb- oder Adjektivstamm hängen, ohne Änderung bei Endkonsonanten. Verbindet zwei Gegensätze: \"김치는 맵지만 맛있어요.\" (Kimchi ist scharf, aber lecker.) \"한국어는 어렵지만 재미있어요.\" (Koreanisch ist schwer, aber spannend.) Vergangenheitsformen stehen davor: \"어제는 바빴지만 오늘은 한가해요.\" (Gestern war ich beschäftigt, heute habe ich frei.) Bei Nomen 이지만 oder 지만: 학생이지만. Am Satzanfang 하지만 oder 그렇지만, nicht bloßes 지만."
+ },
+ "condition-eumyeon": {
+  "t": "-(으)면 – wenn, falls",
+  "x": "Nach Vokal oder ㄹ 면 (가면, 살면), nach anderen Konsonanten 으면 (있으면); ㅂ-Stämme ändern sich, wie in 추우면. Setzt eine Bedingung oder ein allgemeines 'immer wenn': \"시간이 있으면 같이 가요.\" (Wenn du Zeit hast, gehen wir zusammen.) \"봄이 되면 꽃이 펴요.\" (Im Frühling blühen die Blumen.) \"모르면 물어보세요.\" (Wenn Sie es nicht wissen, fragen Sie.) Für ein einmaliges Ereignis der Vergangenheit ('als') nicht 면, sondern -(으)ㄹ 때 oder -았더니."
+ },
+ "ability-l-su-itda": {
+  "t": "-(으)ㄹ 수 있어요 / 없어요 – können",
+  "x": "Nach Vokal ㄹ 수 있어요 (할 수 있어요), nach Konsonant 을 수 있어요 (읽을 수 있어요); ㄹ-Stämme brauchen nur 수 (놀 수 있어요). Fähigkeit oder Möglichkeit: \"저는 한국어를 말할 수 있어요.\" (Ich kann Koreanisch sprechen.) \"오늘은 갈 수 없어요.\" (Heute kann ich nicht gehen.) \"여기에서 표를 살 수 있어요?\" (Kann ich hier eine Karte kaufen?) 수 ist ein eigenes Wort, also mit Leerzeichen. Für Erlaubnis klingt -아도 돼요 oft natürlicher."
+ },
+ "obligation-eoya-hae": {
+  "t": "-아야 / -어야 해요 – müssen",
+  "x": "아야 nach ㅏ oder ㅗ, sonst 어야; 하다 wird 해야. Dann 해요 oder umgangssprachlich 돼요: \"내일 일찍 일어나야 해요.\" (Morgen muss ich früh aufstehen.) \"약을 먹어야 돼요.\" (Du musst Medizin nehmen.) \"여권이 있어야 해요.\" (Man braucht einen Pass.) Vergangenheit: 해야 했어요. Für 'nicht müssen' nicht mit 안 해야 해요 verneinen, sondern -지 않아도 돼요: \"안 와도 돼요.\" (Du musst nicht kommen.)"
+ },
+ "permission-eodo-dwae": {
+  "t": "-아도 / -어도 돼요 – dürfen",
+  "x": "Die -아 / -어-Form bilden (아 nach ㅏ oder ㅗ, sonst 어, 해 bei 하다) und 도 돼요 anfügen, wörtlich 'auch wenn man es tut, ist es gut'. \"여기에 앉아도 돼요?\" (Darf ich hier sitzen?) \"사진을 찍어도 돼요.\" (Sie dürfen fotografieren.) \"내일 전화해도 돼요?\" (Darf ich morgen anrufen?) Zustimmen: 네, 돼요; höflich ablehnen mit -(으)면 안 돼요. Schreibweise 돼요 (aus 되어요); 되요 ist falsch. 괜찮아요 kann 돼요 ersetzen."
+ },
+ "prohibition-myeon-an-dwae": {
+  "t": "-(으)면 안 돼요 – nicht dürfen",
+  "x": "Nach Vokal oder ㄹ 면 안 돼요, nach anderen Konsonanten 으면 안 돼요. Wörtlich 'wenn man es tut, geht das nicht': \"여기서 담배를 피우면 안 돼요.\" (Hier darf man nicht rauchen.) \"박물관에서 음식을 먹으면 안 돼요.\" (Im Museum darf man nicht essen.) \"수업에 늦으면 안 돼요.\" (Man darf nicht zu spät zum Unterricht kommen.) Es kann streng klingen; bei Fremden ist -지 마세요 sanfter: \"들어가지 마세요.\" (Bitte nicht eintreten.)"
+ },
+ "intention-ryeogo": {
+  "t": "-(으)려고 해요 – vorhaben",
+  "x": "Nach Vokal oder ㄹ 려고 (가려고, 만들려고), nach anderen Konsonanten 으려고 (먹으려고). Mit 해요 nennt es einen noch nicht ausgeführten Plan: \"저는 내년에 한국에 가려고 해요.\" (Ich habe vor, nächstes Jahr nach Korea zu reisen.) \"저녁에는 김밥을 만들려고 해요.\" (Heute Abend will ich Gimbap machen.) 하려고 했는데 heißt 'ich wollte, aber'. Ohne 해요 verbindet -(으)려고 Zweck und Handlung: \"살을 빼려고 운동해요.\" (Ich treibe Sport, um abzunehmen.)"
+ },
+ "experience-eun-jeok": {
+  "t": "-(으)ㄴ 적이 있어요 – schon einmal",
+  "x": "Nach Vokal ㄴ 적 (간 적), nach Konsonant 은 적 (먹은 적); ㄹ-Stämme verlieren ㄹ (산 적). 있어요 für 'schon einmal', 없어요 für 'noch nie': \"저는 한국에 간 적이 있어요.\" (Ich war schon einmal in Korea.) \"홍어를 먹은 적이 없어요.\" (Ich habe noch nie Rochen gegessen.) \"한복을 입어 본 적이 있어요?\" (Hast du schon mal Hanbok getragen?) Für besondere Erlebnisse, nicht für Alltägliches wie das gestrige Frühstück."
+ },
+ "try-eo-bwayo": {
+  "t": "-아 / -어 보세요 – ausprobieren",
+  "x": "Die -아 / -어-Form plus 보다 ('sehen') heißt etwas ausprobieren, um zu erfahren, wie es ist: 먹어 보세요, 가 보세요, 해 보세요. \"이 음식을 먹어 보세요.\" (Probieren Sie dieses Essen.) \"이 신발을 신어 보세요.\" (Probieren Sie diese Schuhe an.) In der Vergangenheit heißt es oft 'schon einmal getan': \"제주도에 가 봤어요.\" (Ich war schon auf Jeju.) Nicht mit -고 보니 verwechseln, das 'nachdem ich es tat, merkte ich' heißt."
+ },
+ "purpose-eureo": {
+  "t": "-(으)러 가요 – gehen, um zu",
+  "x": "Nach Vokal oder ㄹ 러 (사러, 놀러), nach anderen Konsonanten 으러 (먹으러). Nennt den Zweck einer Bewegung und verlangt danach 가다, 오다, 다니다 o. Ä.: \"저는 책을 사러 가요.\" (Ich gehe ein Buch kaufen.) \"점심 먹으러 갑시다.\" (Gehen wir zu Mittag essen.) \"친구가 놀러 왔어요.\" (Ein Freund kam zu Besuch.) Mit anderen Verben nimmt man -(으)려고 oder -기 위해서. Die Zeitform trägt das Bewegungsverb, nicht der Zweck."
+ },
+ "while-eumyeonseo": {
+  "t": "-(으)면서 – während",
+  "x": "Nach Vokal oder ㄹ 면서 (보면서, 만들면서), nach anderen Konsonanten 으면서 (먹으면서); 듣다 wird 들으면서. Beide Handlungen laufen gleichzeitig mit demselben Subjekt: \"음악을 들으면서 공부해요.\" (Ich lerne und höre dabei Musik.) \"걸으면서 전화하지 마세요.\" (Bitte nicht beim Gehen telefonieren.) Es verbindet auch zwei Eigenschaften: \"싸면서 맛있어요.\" (Es ist billig und zugleich lecker.) Bei verschiedenen Subjekten 는 동안 verwenden."
+ },
+ "before-gi-jeone": {
+  "t": "-기 전에 – bevor",
+  "x": "기 전에 an den Verbstamm hängen, ohne Änderung bei Endkonsonanten: 자기 전에, 먹기 전에. \"자기 전에 이를 닦아요.\" (Vor dem Schlafen putze ich die Zähne.) \"먹기 전에 손을 씻으세요.\" (Waschen Sie vor dem Essen die Hände.) \"출발하기 전에 전화했어요.\" (Ich habe vor der Abfahrt angerufen.) Der Stamm vor 기 hat nie 았 / 었, auch in der Vergangenheit. Bei Nomen nur 전에: \"식사 전에 약을 드세요.\" (Nehmen Sie die Medizin vor dem Essen.)"
+ },
+ "after-eun-hue": {
+  "t": "-(으)ㄴ 후에 / -고 나서 – nachdem",
+  "x": "-(으)ㄴ 후에: ㄴ nach Vokal (본 후에), 은 nach Konsonant (먹은 후에); ㄹ-Stämme verlieren ㄹ (만든 후에). -고 나서 passt an jeden Verbstamm und betont, dass eine Handlung zuerst abgeschlossen ist. \"밥을 먹은 후에 커피를 마셔요.\" (Nach dem Essen trinke ich Kaffee.) \"숙제를 하고 나서 놀아요.\" (Nach den Hausaufgaben spiele ich.) 다음에 und 뒤에 wirken wie 후에. Bei Nomen nur 후에: 수업 후에. Nie 먹었은 후에."
+ },
+ "adnominal-adj": {
+  "t": "형용사 + -(으)ㄴ + Nomen",
+  "x": "Vor einem Nomen bekommt das Adjektiv ㄴ nach Vokal (예쁘다 → 예쁜), 은 nach Konsonant (작다 → 작은). \"예쁜 꽃을 샀어요.\" (Ich habe hübsche Blumen gekauft.) \"작은 방에 살아요.\" (Ich wohne in einem kleinen Zimmer.) ㅂ-unregelmäßige geben 운 (춥다 → 추운), ㄹ-Stämme verlieren ㄹ (길다 → 긴). Adjektive mit 있다 / 없다 nehmen 는: \"재미있는 책이에요.\" (Es ist ein interessantes Buch.) Nie die 해요-Form vor ein Nomen setzen."
+ },
+ "adnominal-present": {
+  "t": "동사 + -는 + Nomen",
+  "x": "Beschreibt eine gegenwärtige oder gewohnte Handlung ein Nomen, kommt 는 an den Verbstamm, egal wie er endet: 먹는, 가는. ㄹ-Stämme verlieren ㄹ (살다 → 사는). Der Teilsatz steht vor dem Nomen, wie ein Relativsatz. \"지금 먹는 음식이 맛있어요.\" (Das Essen, das ich gerade esse, ist lecker.) \"서울에 사는 친구가 있어요.\" (Ich habe einen Freund, der in Seoul wohnt.) \"자주 가는 카페예요.\" (Ein Café, in das ich oft gehe.) Adjektive nehmen -(으)ㄴ, also nie 예쁘는."
+ },
+ "adnominal-past": {
+  "t": "동사 + -(으)ㄴ + Nomen – Vergangenheit",
+  "x": "Für eine abgeschlossene Handlung, die ein Nomen beschreibt: ㄴ nach Vokal (보다 → 본), 은 nach Konsonant (먹다 → 먹은). ㄹ-Stämme verlieren ㄹ (만들다 → 만든); 듣다 wird 들은. \"어제 본 영화가 재미있었어요.\" (Der Film, den ich gestern sah, war gut.) \"아침에 먹은 빵이 맛있었어요.\" (Das Brot vom Frühstück war lecker.) Dieselbe Form ist bei Adjektiven Präsens (작은), bei Verben Vergangenheit. Davor kein 았 / 었."
+ },
+ "adnominal-future": {
+  "t": "동사 + -(으)ㄹ + Nomen – noch zu tun",
+  "x": "Für noch nicht Getanes ㄹ nach Vokal (할), 을 nach Konsonant (먹을); ㄹ-Stämme bleiben (살 집). \"내일 먹을 음식을 준비해요.\" (Ich bereite das Essen für morgen vor.) \"오늘은 할 일이 많아요.\" (Heute habe ich viel zu tun.) \"마실 물 있어요?\" (Gibt es Wasser zum Trinken?) Es heißt oft 'zu tun' oder 'zum Tun', nicht streng Zukunft. Vergleiche 먹는 (gerade essen) und 먹은 (gegessen)."
+ },
+ "nominalizer-gi": {
+  "t": "-기 – Verben zu Nomen",
+  "x": "기 an jeden Stamm macht ein Nomen: 읽기, 걷기, 말하기. Es benennt Tätigkeiten oft als allgemeine Begriffe, Hobbys oder Listenpunkte und nimmt Partikeln: \"저는 책 읽기를 좋아해요.\" (Ich lese gern Bücher.) \"한국어 말하기가 어려워요.\" (Koreanisch sprechen ist schwer.) \"요리하기를 배워요.\" (Ich lerne kochen.) Es steht in festen Mustern wie -기 전에, -기 때문에, -기로 하다. -는 것 ist für konkrete, erlebte Handlungen meist sicherer."
+ },
+ "nominalizer-neun-geot": {
+  "t": "-는 것 – das Tun",
+  "x": "는 것 an den Verbstamm hängen (ㄹ-Stämme verlieren ㄹ: 만드는 것). So wird ein ganzer Teilsatz zum Nomen: \"저는 책을 읽는 것을 좋아해요.\" (Ich lese gern Bücher.) \"아침에 일어나는 것이 힘들어요.\" (Morgens aufzustehen ist hart.) Gesprochen verkürzt: 것이 → 게, 것을 → 걸, 것은 → 건. \"노래하는 게 재미있어요.\" (Singen macht Spaß.) 것 heißt auch 'Ding', daher kann 먹는 것 'Essen' bedeuten; der Kontext entscheidet."
+ },
+ "adverb-ge": {
+  "t": "-게 – Adverbform",
+  "x": "게 an den Adjektivstamm hängen, ohne Änderung bei Endkonsonanten: 맛있게, 크게, 예쁘게. Beschreibt, wie etwas getan wird: \"음식을 맛있게 먹었어요.\" (Das Essen hat geschmeckt.) \"크게 말해 주세요.\" (Bitte sprechen Sie laut.) \"방을 깨끗하게 청소했어요.\" (Ich habe das Zimmer gründlich geputzt.) Manche Wörter haben ein eigenes Adverb, das man lernen muss: 많이, 빨리, 일찍 und 잘 für 'gut'. Also 빨리 가요 für 'schnell gehen'."
+ },
+ "superlative-jeil": {
+  "t": "더 / 가장 / 제일 – mehr, am meisten",
+  "x": "더 heißt 'mehr'; 가장 und 제일 'am meisten'. Sie stehen vor Adjektiv, Adverb oder Verbgruppe und ändern sich nie: \"저는 겨울을 제일 좋아해요.\" (Den Winter mag ich am liebsten.) \"이게 더 싸요.\" (Dies ist billiger.) \"한국에서 가장 높은 산이에요.\" (Es ist der höchste Berg Koreas.) 제일 ist etwas gesprochener, 가장 etwas schriftlicher. 더 nicht für 'am meisten'. Den Bereich nennt 중에서: \"과일 중에서 뭐가 제일 좋아요?\" (Welches Obst magst du am liebsten?)"
+ },
+ "frequency-adverbs": {
+  "t": "자주 / 가끔 / 항상 – wie oft",
+  "x": "항상 und 늘 heißen 'immer', 자주 'oft', 가끔 'manchmal', 별로 und 전혀 'nicht oft' und 'nie'. Sie stehen meist vor dem Verb: \"저는 매일 운동해요.\" (Ich treibe jeden Tag Sport.) \"주말에는 자주 산에 가요.\" (Am Wochenende wandere ich oft.) \"가끔 혼자 영화를 봐요.\" (Manchmal sehe ich allein Filme.) 별로 und 전혀 brauchen eine Verneinung: \"술은 전혀 안 마셔요.\" (Ich trinke nie Alkohol.) Für die Häufigkeit nimmt man 번: 일주일에 두 번."
+ },
+ "degree-adverbs": {
+  "t": "아주 / 너무 / 조금 – Grad",
+  "x": "아주 und 정말 heißen 'sehr, wirklich', 너무 'zu' (locker auch 'so'), 조금 oder 좀 'ein bisschen'. Sie stehen vor dem Wort, das sie näher bestimmen: \"이 음식은 아주 맛있어요.\" (Dieses Essen ist sehr lecker.) \"가방이 너무 무거워요.\" (Die Tasche ist zu schwer.) \"조금 피곤해요.\" (Ich bin etwas müde.) 좀 macht auch Bitten weicher, wie in 이것 좀 보세요. Bei Tätigkeitsverben heißt 'viel' 많이, nicht 아주: \"비가 많이 와요.\" (Es regnet stark.)"
+ },
+ "connectors-adverbs": {
+  "t": "그리고 / 그래서 / 그런데 / 하지만",
+  "x": "Sie beginnen einen neuen Satz. 그리고 'und', 그래서 'deshalb', 그런데 'aber, übrigens', 하지만 'jedoch'. \"비가 왔어요. 그래서 집에 있었어요.\" (Es regnete. Deshalb blieb ich zu Hause.) \"밥을 먹었어요. 그리고 산책했어요.\" (Ich habe gegessen. Und ging spazieren.) \"가고 싶어요. 하지만 시간이 없어요.\" (Ich möchte gehen. Aber ich habe keine Zeit.) 그런데 kann auch das Thema wechseln. 그래서 leitet keinen Befehl ein; dafür 그러니까. Innerhalb eines Satzes -고, -아서 oder -지만."
+ },
+ "only-man": {
+  "t": "만 – nur",
+  "x": "만 an ein Nomen hängen, um es zu begrenzen; es hat eine Form. Meist ersetzt es 이 / 가 und 을 / 를, folgt aber auf 에 oder 에서: \"저는 물만 마셔요.\" (Ich trinke nur Wasser.) \"한 시간만 기다려 주세요.\" (Bitte warten Sie nur eine Stunde.) \"주말에만 요리해요.\" (Ich koche nur am Wochenende.) Das Verb bleibt bejaht. 밖에 bedeutet dasselbe, verlangt aber ein verneintes Verb und klingt nach 'zu wenig': \"물밖에 없어요.\" (Es gibt nichts außer Wasser.)"
+ },
+ "every-mada": {
+  "t": "마다 – jeder",
+  "x": "마다 an ein Nomen hängen, mit oder ohne Endkonsonant, für 'jeder': \"날마다 운동해요.\" (Ich trainiere jeden Tag.) \"주말마다 부모님께 전화해요.\" (Jedes Wochenende rufe ich meine Eltern an.) \"사람마다 생각이 달라요.\" (Jeder denkt anders.) 날마다 entspricht etwa 매일. Bei 매-Wörtern nicht zusätzlich 마다: 매주 oder 주마다, nicht 매주마다. Nach Zeitwörtern ersetzt es 에, in manchen Wendungen kann 에 folgen."
+ },
+ "like-cheoreom": {
+  "t": "처럼 / 같이 – wie",
+  "x": "처럼 oder 같이 an ein Nomen hängen, um Art oder Aussehen zu vergleichen; beide haben eine Form: \"엄마처럼 요리하고 싶어요.\" (Ich will wie meine Mutter kochen.) \"눈같이 하얘요.\" (Weiß wie Schnee.) \"가수처럼 노래해요.\" (Du singst wie ein Sänger.) Zusammengeschrieben ist 같이 Partikel; getrennt heißt es 'zusammen': \"친구와 같이 가요.\" (Ich gehe mit einem Freund.) Vor einem Nomen nimmt man 같은: 가수 같은 목소리."
+ },
+ "lets-biida": {
+  "t": "-(으)ㅂ시다 / -자 – lasst uns",
+  "x": "-(으)ㅂ시다 ist ein förmlicher Vorschlag: ㅂ시다 nach Vokal (갑시다), 읍시다 nach Konsonant (먹읍시다); ㄹ-Stämme verlieren ㄹ (만듭시다). -자 ist locker und passt an jeden Stamm (가자, 먹자). \"같이 갑시다.\" (Gehen wir zusammen.) \"잠깐 쉽시다.\" (Machen wir kurz Pause.) \"내일 또 만나자.\" (Treffen wir uns morgen wieder.) -(으)ㅂ시다 nicht zu Älteren oder Vorgesetzten sagen; lieber 같이 가실래요?"
+ },
+ "honorific-verbs": {
+  "t": "드시다 / 주무시다 / 계시다 – Ehrenverben",
+  "x": "Manche Verben haben ein eigenes Respektwort für das Subjekt: 먹다 / 마시다 → 드시다, 자다 → 주무시다, 있다 (irgendwo sein) → 계시다. Höflich: 드세요, 주무세요, 계세요. \"할아버지는 방에 계세요.\" (Großvater ist in seinem Zimmer.) \"할머니가 주무세요.\" (Großmutter schläft.) \"많이 드세요.\" (Lassen Sie es sich schmecken.) Nie für sich selbst verwenden. Hat eine Respektsperson etwas, heißt es 있으시다, nicht 계시다."
+ },
+ "humble-deurida": {
+  "t": "드리다 / 께 – demütig geben",
+  "x": "Gibt man einer Respektsperson etwas, nimmt man 드리다 statt 주다 und 께 statt 에게 / 한테. So wird der Geber erniedrigt und der Empfänger geehrt: \"할머니께 선물을 드렸어요.\" (Ich habe Großmutter ein Geschenk gegeben.) \"선생님께 말씀드렸어요.\" (Ich habe es dem Lehrer gesagt.) \"차 한 잔 드릴게요.\" (Ich bringe Ihnen eine Tasse Tee.) 드리다 (geben, demütig) nicht mit 드시다 (essen, trinken, ehrend) verwechseln. Gibt die Respektsperson Ihnen etwas, sagt man 주시다."
+ },
+ "informal-banmal": {
+  "t": "반말 – lockere Sprache",
+  "x": "Im 반말 lässt man meist nur 요 weg: 먹어요 → 먹어, 가요 → 가. 이에요 / 예요 wird 이야 / 야, 저 wird 나. Man nutzt es mit gleichaltrigen Freunden, Jüngeren und Kindern: \"밥 먹어?\" (Isst du gerade?) \"이건 내 가방이야.\" (Das ist meine Tasche.) \"내일 보자.\" (Bis morgen.) Das lockere 'ja' ist 응, nicht 네. 반말 ohne Einverständnis gegenüber Fremden oder Älteren wirkt unhöflich."
+ },
+ "request-julrae": {
+  "t": "-아 / -어 줄래요? – würdest du?",
+  "x": "Die -아 / -어-Form plus 줄래요 fragt, ob der Hörer etwas für einen tun will: 닫아 줄래요, 도와 줄래요, 해 줄래요. \"문 좀 닫아 줄래요?\" (Würdest du die Tür schließen?) \"이것 좀 도와 줄래요?\" (Könntest du mir dabei helfen?) Freundlich und höflich, passend zu Gleichaltrigen oder Jüngeren. Bei Älteren oder Kunden nimmt man das ehrerbietigere -아 / -어 주시겠어요. 좀 macht es weicher."
+ },
+ "soft-neunde": {
+  "t": "-는데요 / -(으)ㄴ데요 – sanfte Endung",
+  "x": "Verben, 있다, 없다 und Vergangenheitsformen nehmen 는데요; Adjektive ㄴ데요 oder 은데요; Nomen 인데요. Der Satz bleibt offen, gibt Hintergrund und wartet auf Reaktion, sodass Absage oder Fakt sanft klingen: \"지금 바쁜데요.\" (Ich bin gerade beschäftigt, also...) \"저는 잘 모르는데요.\" (Ich weiß es nicht so genau...) \"여보세요, 민수 씨 있는데요.\" (Hallo, Minsu ist da, aber...) Nicht 바쁘는데요: 바쁘다 ist ein Adjektiv."
+ },
+ "surprise-neyo": {
+  "t": "-네요 – Bemerken, Staunen",
+  "x": "네요 an jeden Stamm hängen, wenn man gerade etwas bemerkt und darauf reagiert. ㄹ-Stämme verlieren ㄹ (멀다 → 머네요); Vergangenheit -았네요 / -었네요. \"한국어를 잘하시네요.\" (Oh, Sie sprechen gut Koreanisch!) \"밖에 눈이 오네요.\" (Schau, es schneit.) \"벌써 열두 시네요.\" (Schon zwölf Uhr.) Für das, was man gerade erlebt, nicht für lange Bekanntes und nicht für eigene Pläne."
+ },
+ "guess-l-geot-gata": {
+  "t": "-(으)ㄹ 것 같아요 – wahrscheinlich",
+  "x": "Nach Vokal ㄹ 것 같아요 (올 것 같아요), nach Konsonant 을 것 같아요 (좋을 것 같아요); ㅂ-unregelmäßige: 추울 것 같아요. Eine Vermutung, oft über die Zukunft, die auch Meinungen abschwächt. \"내일 비가 올 것 같아요.\" (Ich glaube, morgen regnet es.) \"오늘은 좀 늦을 것 같아요.\" (Ich komme heute wohl etwas später.) Beruht die Vermutung auf dem, was man jetzt sieht, ist -는 것 같아요 besser."
+ },
+ "state-eo-itda": {
+  "t": "-아 / -어 있어요 – Ergebniszustand",
+  "x": "An die -아 / -어-Form eines intransitiven oder Passivverbs 있어요 hängen: Das Ergebnis einer Veränderung bleibt: \"문이 열려 있어요.\" (Die Tür steht offen.) \"할머니가 의자에 앉아 있어요.\" (Oma sitzt auf dem Stuhl.) \"벽에 사진이 붙어 있어요.\" (Ein Foto hängt an der Wand.) Nicht mit transitiven Verben mit 을 / 를. Vergleiche 앉고 있어요, die Bewegung des Hinsetzens. Für Kleidung tragen sagt man 입고 있어요."
+ },
+ "irregular-b": {
+  "t": "ㅂ-unregelmäßig – 춥다 → 추워요",
+  "x": "In vielen Stämmen auf ㅂ wird ㅂ vor Vokal zu 우: 춥다 → 추워요, 덥다 → 더워요, 맵다 → 매워요. Nur 돕다 und 곱다 nehmen 오: 도와요. Vor Konsonant bleibt es: 춥고. \"오늘은 추워요.\" (Heute ist es kalt.) \"김치가 매워요.\" (Das Kimchi ist scharf.) \"친구를 도와요.\" (Ich helfe einem Freund.) Manche Wörter sind regelmäßig und behalten ㅂ, etwa 입다 → 입어요, 좁다 → 좁아요, 잡다 → 잡아요."
+ },
+ "irregular-d": {
+  "t": "ㄷ-unregelmäßig – 듣다 → 들어요",
+  "x": "Bei manchen Verben wird das auslautende ㄷ vor Vokal zu ㄹ: 듣다 → 들어요, 걷다 (gehen) → 걸어요, 묻다 (fragen) → 물어요. Vor Konsonant bleibt es: 듣고, 걷지만. \"저는 음악을 들어요.\" (Ich höre Musik.) \"공원에서 걸었어요.\" (Ich bin im Park spaziert.) \"선생님께 물어보세요.\" (Fragen Sie den Lehrer.) Andere sind regelmäßig: 받다 → 받아요, 닫다 → 닫아요, und 묻다 'vergraben' → 묻어요."
+ },
+ "irregular-eu": {
+  "t": "으-Ausfall – 바쁘다 → 바빠요",
+  "x": "Trifft ein Stamm auf ㅡ auf 아 / 어, fällt ㅡ weg. Der Vokal der Silbe davor entscheidet: ㅏ oder ㅗ gibt ㅏ (바쁘다 → 바빠요, 아프다 → 아파요), sonst ㅓ (예쁘다 → 예뻐요). Einsilbige Stämme nehmen ㅓ: 쓰다 → 써요, 크다 → 커요. \"요즘 너무 바빠요.\" (Ich bin zurzeit sehr beschäftigt.) \"머리가 아파요.\" (Ich habe Kopfweh.) \"편지를 써요.\" (Ich schreibe einen Brief.) 르-Stämme folgen meist einer anderen Regel."
+ },
+ "irregular-reu": {
+  "t": "르-unregelmäßig – 모르다 → 몰라요",
+  "x": "Bei den meisten Stämmen auf 르 fällt vor 아 / 어 das ㅡ weg und die Silbe davor bekommt ein zusätzliches ㄹ: 모르다 → 몰라요, 부르다 → 불러요, 빠르다 → 빨라요. Der Vokal vor 르 wählt 라 (ㅏ, ㅗ) oder 러. \"저는 그 사람을 몰라요.\" (Ich kenne die Person nicht.) \"지하철이 더 빨라요.\" (Die U-Bahn ist schneller.) \"노래를 불렀어요.\" (Ich habe ein Lied gesungen.) Einige wie 따르다 verlieren nur ㅡ: 따라요."
+ },
+ "quote-indirect-dago": {
+  "t": "-(ㄴ/는)다고 해요 – indirekte Aussage",
+  "x": "Gibt wieder, was jemand sagt. Verben: ㄴ다고 nach Vokal (온다고), 는다고 nach Konsonant (먹는다고). Adjektive, 있다 und Vergangenheit: 다고 (춥다고, 갔다고). Nomen: (이)라고. \"친구가 내일 온다고 해요.\" (Mein Freund sagt, er kommt morgen.) \"그 식당이 맛있다고 해요.\" (Das Restaurant soll gut sein.) \"동생은 학생이라고 해요.\" (Er sagt, sein Bruder ist Student.) ㄹ-Verben verlieren ㄹ: 산다고. Gesprochen kürzt es zu -대요."
+ },
+ "quote-indirect-question": {
+  "t": "-(느)냐고 물어봤어요 – indirekte Frage",
+  "x": "Gibt eine Frage wieder. Heute hängt 냐고 an die meisten Stämme: 가냐고, 먹냐고, 춥냐고; die Lehrbuchformen -느냐고 (Verben) und -(으)냐고 (Adjektive) gibt es auch. Nomen: (이)냐고; Vergangenheit -았냐고 / -었냐고. \"동생이 어디에 가느냐고 물어봤어요.\" (Mein Geschwister fragte, wohin ich gehe.) \"친구가 밥 먹었냐고 했어요.\" (Mein Freund fragte, ob ich gegessen habe.) Das 요 der Frage entfällt. Gesprochen -냬요."
+ },
+ "quote-indirect-command": {
+  "t": "-(으)라고 해요 – indirekter Befehl",
+  "x": "Gibt Befehl oder Bitte wieder: 라고 nach Vokal oder ㄹ (가라고, 만들라고), 으라고 nach anderen Konsonanten (읽으라고). \"선생님이 책을 읽으라고 하셨어요.\" (Der Lehrer sagte, wir sollen das Buch lesen.) \"엄마가 일찍 오라고 했어요.\" (Mama sagte, ich soll früh kommen.) Verneint -지 말라고: \"의사가 술을 마시지 말라고 했어요.\" (Der Arzt sagte, ich soll nicht trinken.) Bittet der Sprecher um etwas für sich selbst, wird 주다 zu 달라고."
+ },
+ "quote-indirect-suggest": {
+  "t": "-자고 해요 – indirekter Vorschlag",
+  "x": "Gibt ein 'lass uns' wieder. 자고 an jeden Verbstamm, ohne Änderung bei Endkonsonanten: 가자고, 먹자고, 만들자고. \"친구가 같이 영화를 보자고 했어요.\" (Mein Freund schlug vor, zusammen einen Film zu sehen.) \"동료가 점심을 먹자고 해요.\" (Mein Kollege schlägt Mittagessen vor.) \"동생이 놀러 가지 말자고 했어요.\" (Mein Geschwister schlug vor, nicht auszugehen.) Verneint -지 말자고. Nicht mit -(으)라고 verwechseln, das eine Anweisung an andere wiedergibt."
+ },
+ "seems-neun-geot-gata": {
+  "t": "-(으)ㄴ / 는 것 같아요 – es scheint",
+  "x": "Vermutung aus gegenwärtigen oder vergangenen Hinweisen. Verben: 는 것 같아요 jetzt, (으)ㄴ 것 같아요 Vergangenheit. Adjektive: (으)ㄴ 것 같아요 jetzt. 있다 / 없다 nehmen 는; Nomen 인 것 같아요. \"비가 오는 것 같아요.\" (Es scheint zu regnen.) \"친구가 벌써 간 것 같아요.\" (Mein Freund ist wohl schon weg.) \"이 옷은 좀 작은 것 같아요.\" (Das wirkt etwas klein.) Für die Zukunft -(으)ㄹ 것 같아요."
+ },
+ "even-if-eodo": {
+  "t": "-아도 / -어도 – selbst wenn",
+  "x": "아도 nach ㅏ oder ㅗ, sonst 어도; 하다 wird 해도; Nomen 이어도 / 여도 oder 이라도 / 라도. Das Ergebnis gilt unabhängig von der Bedingung. \"비가 와도 갈 거예요.\" (Ich gehe, selbst wenn es regnet.) \"아무리 바빠도 아침은 먹어요.\" (Egal wie beschäftigt, ich frühstücke.) \"설명을 들어도 모르겠어요.\" (Auch nach der Erklärung verstehe ich es nicht.) 아무리 verstärkt oft. Anders -(으)면, wo das Ergebnis von der Bedingung abhängt."
+ },
+ "even-though-neundedo": {
+  "t": "-는데도 / -(으)ㄴ데도 – obwohl",
+  "x": "Verben und 있다 / 없다: 는데도, Adjektive (으)ㄴ데도, Nomen 인데도. Nennt eine Tatsache, auf die ein überraschendes oder ärgerliches Ergebnis folgt: \"아픈데도 학교에 갔어요.\" (Obwohl ich krank war, ging ich zur Schule.) \"많이 먹는데도 살이 안 쪄요.\" (Ich esse viel und nehme trotzdem nicht zu.) \"주말인데도 일해요.\" (Ich arbeite, obwohl Wochenende ist.) Der zweite Teilsatz darf kein Befehl sein. -아도 ist 'selbst wenn'; dies betrifft Fakten."
+ },
+ "background-neunde": {
+  "t": "-(으)ㄴ / 는데 – Hintergrund, Kontrast",
+  "x": "Verben, 있다 / 없다 und Vergangenheit: 는데; Adjektive (으)ㄴ데; Nomen 인데. Der erste Teilsatz bereitet Frage, Bitte oder Kontrast vor: \"한국어를 공부하는데 너무 어려워요.\" (Ich lerne Koreanisch, und es ist so schwer.) \"날씨가 좋은데 산책할까요?\" (Schönes Wetter, gehen wir spazieren?) \"어제 전화했는데 안 받았어요.\" (Ich rief gestern an, aber du nahmst nicht ab.) Anders als -지만 ist der Kontrast mild und nicht immer da. Nur 데 im Sinn von 'Ort' wird getrennt."
+ },
+ "because-gi-ttaemune": {
+  "t": "-기 때문에 – wegen, weil",
+  "x": "기 때문에 an Verb- oder Adjektivstamm; Vergangenheit -았기 / -었기 때문에; Nomen 때문에 oder 이기 때문에. Nennt eine klare, eher förmliche Ursache: \"비가 오기 때문에 못 갔어요.\" (Ich konnte wegen des Regens nicht gehen.) \"시험 때문에 바빠요.\" (Ich bin wegen der Prüfung beschäftigt.) \"학생이기 때문에 할인을 받아요.\" (Ich bekomme Rabatt, weil ich Student bin.) 학생 때문에 heißt 'wegen eines Studenten'. Nicht vor Befehlen oder Vorschlägen."
+ },
+ "become-ge-doeda": {
+  "t": "-게 되다 – dazu kommen",
+  "x": "게 되다 an den Verbstamm, ohne Änderung bei Endkonsonanten. Zeigt eine durch Umstände, nicht allein durch eigenen Willen bewirkte Veränderung: \"한국에서 일하게 됐어요.\" (Es hat sich ergeben, dass ich in Korea arbeite.) \"매운 음식을 좋아하게 됐어요.\" (Ich mag inzwischen scharfes Essen.) \"그 사람을 알게 됐어요.\" (Ich habe die Person kennengelernt.) Auch eine bescheidene Art, Neuigkeiten zu melden. Schreibweise 됐어요 (aus 되었어요). Bei Adjektiven -아지다 / -어지다."
+ },
+ "become-eojida": {
+  "t": "-아지다 / -어지다 – werden",
+  "x": "An Adjektivstämme: 아지다 nach ㅏ oder ㅗ, sonst 어지다, bei 하다 해지다. Zeigt eine allmähliche Zustandsänderung: \"날씨가 따뜻해졌어요.\" (Es ist warm geworden.) \"한국어가 점점 쉬워져요.\" (Koreanisch wird immer leichter.) \"머리가 많이 길어졌어요.\" (Deine Haare sind viel länger geworden.) Bei gewöhnlichen Handlungsverben kann dieselbe Endung ein Passiv bilden. Ändert sich, was jemand tut, sagt man -게 되다."
+ },
+ "decide-gi-ro-hada": {
+  "t": "-기로 하다 – beschließen",
+  "x": "기로 하다 an den Verbstamm. Meldet eine Entscheidung oder Vereinbarung; meist in der Vergangenheit 했어요: \"내년에 한국에 가기로 했어요.\" (Ich habe beschlossen, nächstes Jahr nach Korea zu gehen.) \"친구와 주말에 만나기로 했어요.\" (Ich habe mich mit einem Freund fürs Wochenende verabredet.) \"오늘부터 담배를 끊기로 해요.\" (Hören wir ab heute mit dem Rauchen auf.) 결정하다 oder 약속하다 können 하다 ersetzen. Verneint -지 않기로 oder 안 …기로. Eine flüchtige Absicht ist -(으)려고 해요."
+ },
+ "consider-eulkka-hada": {
+  "t": "-(으)ㄹ까 하다 – überlegen",
+  "x": "Nach Vokal ㄹ까 해요 (갈까), nach Konsonant 을까 해요 (먹을까); ㄹ-Stämme 까 (만들까). Ein vorläufiger, noch änderbarer Plan, nur vom Sprecher (oder als Frage an den Hörer): \"주말에 여행을 갈까 해요.\" (Ich überlege, am Wochenende zu verreisen.) \"저녁에는 국수를 먹을까 해요.\" (Ich denke an Nudeln heute Abend.) \"이사를 할까 생각 중이에요.\" (Ich überlege umzuziehen.) Schwächer als -기로 했어요, wo die Entscheidung gefallen ist."
+ },
+ "hope-eosseumyeon-jokesseoyo": {
+  "t": "-았/었으면 좋겠어요 – ich wünschte",
+  "x": "았으면 oder 었으면 좋겠어요 (했으면 bei 하다). Die Vergangenheitsform meint hier keine Vergangenheit, sondern einen Wunsch: \"비가 그쳤으면 좋겠어요.\" (Hoffentlich hört der Regen auf.) \"방학이 더 길었으면 좋겠어요.\" (Wenn die Ferien nur länger wären.) \"시험에 합격했으면 좋겠어요.\" (Ich hoffe, ich bestehe die Prüfung.) Auch -(으)면 좋겠어요 geht und klingt etwas schlichter. Für eigenes Tunwollen ist -고 싶어요 direkter."
+ },
+ "switch-daga": {
+  "t": "-다가 – mittendrin, dann Wechsel",
+  "x": "다가 an den Verbstamm. Eine Handlung wird unterbrochen, oder währenddessen geschieht etwas: \"길을 걷다가 친구를 만났어요.\" (Beim Spazieren traf ich einen Freund.) \"공부하다가 잠이 들었어요.\" (Beim Lernen schlief ich ein.) \"비가 오다가 그쳤어요.\" (Es regnete und hörte dann auf.) Meist dasselbe Subjekt in beiden Teilsätzen. -았다가 / -었다가 heißt, die erste Handlung war vollendet, ehe sie umgekehrt wird: 갔다가 왔어요, 'hin und zurück'."
+ },
+ "finish-eo-beorida": {
+  "t": "-아 / -어 버리다 – völlig getan",
+  "x": "버리다 an die -아 / -어-Form. Betont, dass eine Handlung ganz abgeschlossen ist, mit Erleichterung oder Bedauern: \"케이크를 다 먹어 버렸어요.\" (Ich habe den ganzen Kuchen aufgegessen.) \"지갑을 잃어 버렸어요.\" (Ich habe mein Portemonnaie verloren.) \"숙제를 다 해 버려서 시원해요.\" (Hausaufgaben erledigt, welche Erleichterung.) 잃어버리다 steht in Wörterbüchern meist zusammen. Nicht bei neutralen Handlungen ohne Gefühl."
+ },
+ "offer-eo-deurilkkayo": {
+  "t": "-아 / -어 드릴까요? – soll ich für Sie?",
+  "x": "Die -아 / -어-Form plus 드릴까요, die demütige Form von 주다: ein höfliches Angebot, etwas für den Hörer zu tun. \"제가 도와 드릴까요?\" (Soll ich Ihnen helfen?) \"사진 찍어 드릴까요?\" (Soll ich ein Foto für Sie machen?) \"짐을 들어 드릴까요?\" (Darf ich Ihre Tasche tragen?) Der Sprecher handelt. Bittet man den anderen, nimmt man -아 / -어 주시겠어요; Verwechseln kehrt um, wer wem hilft."
+ },
+ "worry-eulkka-bwa": {
+  "t": "-(으)ㄹ까 봐 – aus Angst, dass",
+  "x": "Nach Vokal ㄹ까 봐 (갈까 봐), nach Konsonant 을까 봐 (먹을까 봐); ㄹ-Stämme 까 봐. Der erste Teilsatz ist die Sorge, der zweite, was man deshalb tut oder fühlt: \"늦을까 봐 택시를 탔어요.\" (Aus Angst, zu spät zu kommen, nahm ich ein Taxi.) \"아이가 깰까 봐 조용히 말했어요.\" (Ich sprach leise, damit das Kind nicht aufwacht.) \"비가 올까 봐 우산을 가져왔어요.\" (Für den Fall, dass es regnet, brachte ich einen Schirm mit.) Nur für Unerwünschtes."
+ },
+ "in-order-to-gi-wihae": {
+  "t": "-기 위해서 – um zu",
+  "x": "기 위해(서) an den Verbstamm; bei Nomen 을 / 를 위해(서), 'für'. Nennt ein Ziel eher förmlich: \"건강해지기 위해서 운동해요.\" (Ich treibe Sport, um gesund zu werden.) \"집을 사기 위해 돈을 모아요.\" (Ich spare für ein Haus.) \"가족을 위해 요리해요.\" (Ich koche für meine Familie.) Mit Handlungsverben; Adjektive bekommen erst -아지다, wie in 건강해지다. Anders als bei -(으)러 muss kein Bewegungsverb folgen."
+ },
+ "so-that-dorok": {
+  "t": "-도록 – damit; bis",
+  "x": "도록 an jeden Stamm, ohne Änderung bei Endkonsonanten. Nennt das angestrebte Ergebnis oder wie weit etwas geht: \"잘 들리도록 크게 말해 주세요.\" (Sprechen Sie laut, damit man Sie hört.) \"늦지 않도록 일찍 출발해요.\" (Brechen wir früh auf, um nicht zu spät zu kommen.) \"밤이 새도록 이야기했어요.\" (Wir redeten bis zum Morgengrauen.) Die Teilsätze dürfen verschiedene Subjekte haben. Ähnlich -게; -(으)려고 drückt die eigene Absicht aus."
+ },
+ "when-eul-ttae": {
+  "t": "-(으)ㄹ 때 – wenn, als",
+  "x": "Nach Vokal ㄹ 때 (갈 때), nach Konsonant 을 때 (먹을 때); ㄹ-Stämme 때 (살 때). Markiert die Zeit einer Handlung oder eines Zustands: \"밥을 먹을 때 텔레비전을 봐요.\" (Beim Essen sehe ich fern.) \"어릴 때 부산에 살았어요.\" (Als Kind lebte ich in Busan.) \"학교에 갔을 때 비가 왔어요.\" (Als ich in der Schule ankam, regnete es.) 갈 때 ist unterwegs, 갔을 때 nach der Ankunft. Bei Nomen 때: 방학 때."
+ },
+ "during-neun-dongan": {
+  "t": "-는 동안 – während",
+  "x": "는 동안 an den Verbstamm (ㄹ-Stämme verlieren ㄹ); bei Nomen 동안: 방학 동안. Eine Zeitspanne, in der etwas anderes geschieht; die Subjekte dürfen verschieden sein: \"제가 자는 동안 비가 왔어요.\" (Während ich schlief, regnete es.) \"기다리는 동안 책을 읽었어요.\" (Beim Warten las ich ein Buch.) \"한 달 동안 여행했어요.\" (Ich bin einen Monat gereist.) -(으)면서 braucht dasselbe Subjekt und wirklich gleichzeitige Handlungen."
+ },
+ "know-how-eul-jul-alda": {
+  "t": "-(으)ㄹ 줄 알다 / 모르다 – können",
+  "x": "Nach Vokal ㄹ 줄 (할 줄), nach Konsonant 을 줄 (읽을 줄); ㄹ-Stämme 줄 (만들 줄). 알아요: man kann es, 몰라요: man kann es nicht: \"저는 김치를 만들 줄 알아요.\" (Ich weiß, wie man Kimchi macht.) \"저는 운전할 줄 몰라요.\" (Ich kann nicht Auto fahren.) \"자전거를 탈 줄 알아요?\" (Kannst du Fahrrad fahren?) Es geht um erlernte Fertigkeit; -(으)ㄹ 수 있다 umfasst auch Umstände."
+ },
+ "probably-eul-tende": {
+  "t": "-(으)ㄹ 텐데 – bestimmt ..., also",
+  "x": "Nach Vokal ㄹ 텐데 (올 텐데), nach Konsonant 을 텐데 (좋을 텐데); ㄹ-Stämme 텐데. Eine starke Vermutung als Hintergrund für Frage, Vorschlag oder Sorge: \"지금 바쁠 텐데 괜찮아요?\" (Du hast sicher zu tun, geht das?) \"배고플 텐데 먼저 드세요.\" (Sie haben bestimmt Hunger, essen Sie zuerst.) \"길이 막힐 텐데 지하철을 탑시다.\" (Die Straßen sind sicher voll, nehmen wir die U-Bahn.) Vergangene Vermutung: -았을 / -었을 텐데."
+ },
+ "you-know-janayo": {
+  "t": "-잖아요 – wie du weißt",
+  "x": "잖아요 an den Stamm; Vergangenheit -았잖아요 / -었잖아요; Nomen (이)잖아요. Erinnert an etwas, das beide wissen, oder weist auf Offensichtliches hin: \"어제 말했잖아요.\" (Ich habe es doch gestern gesagt.) \"오늘은 일요일이잖아요.\" (Heute ist doch Sonntag.) \"그 식당은 비싸잖아요.\" (Das Restaurant ist doch teuer.) Kann vorwurfsvoll klingen, bei Älteren vorsichtig. Nicht für Neues, das der Hörer nicht wissen kann; dann -거든요."
+ },
+ "reason-geodeunyo": {
+  "t": "-거든요 – nämlich",
+  "x": "거든요 an den Stamm; Vergangenheit -았거든요 / -었거든요; Nomen (이)거든요. Nennt einen Grund, den der Hörer nicht kennt, meist als eigener Satz nach der Aussage: \"저는 지금 바빠요. 일이 많거든요.\" (Ich bin beschäftigt. Ich habe nämlich viel Arbeit.) \"못 갔어요. 감기에 걸렸거든요.\" (Ich konnte nicht kommen. Ich war nämlich erkältet.) Gesprochen, locker-höflich; nicht in förmlicher Schrift oder als Erklärung gegenüber Vorgesetzten."
+ },
+ "promise-eulgeyo": {
+  "t": "-(으)ㄹ게요 – ich werde",
+  "x": "Nach Vokal ㄹ게요 (할게요), nach Konsonant 을게요 (먹을게요); ㄹ-Stämme 게요 (만들게요). Ein Versprechen oder Entschluss mit Blick auf den Hörer, nur für 'ich' oder 'wir': \"제가 할게요.\" (Ich mache das.) \"내일 다시 전화할게요.\" (Ich rufe morgen wieder an.) \"잘 먹을게요.\" (Ich lasse es mir schmecken.) Man spricht 할께요, schreibt aber 게. Nicht in Fragen; dafür -(으)ㄹ까요 oder -(으)ㄹ래요."
+ },
+ "want-eulraeyo": {
+  "t": "-(으)ㄹ래요 – ich möchte; magst du?",
+  "x": "Nach Vokal ㄹ래요 (갈래요), nach Konsonant 을래요 (먹을래요); ㄹ-Stämme 래요 (살래요). In Aussagen die eigene Wahl, in Fragen der Wunsch des Hörers: \"저는 커피 마실래요.\" (Ich nehme Kaffee.) \"같이 산책할래요?\" (Willst du mit spazieren gehen?) \"저는 집에 있을래요.\" (Ich bleibe lieber zu Hause.) Locker-höflich; bei Älteren -(으)실래요 oder -(으)시겠어요. Nie für eine dritte Person."
+ },
+ "seems-eun-ga-boda": {
+  "t": "-(으)ㄴ가 보다 / -나 보다 – anscheinend",
+  "x": "Schluss aus Beobachtetem. Adjektive (으)ㄴ가 봐요 (바쁜가 봐요), Nomen 인가 봐요; Verben, 있다 / 없다 und Vergangenheit meist 나 봐요 (가나 봐요). Man hört auch -는가 봐요. Beispiele: \"비가 오나 봐요.\" (Anscheinend regnet es.) \"민수 씨가 많이 바쁜가 봐요.\" (Minsu hat wohl viel zu tun.) \"벌써 갔나 봐요.\" (Sie sind wohl schon weg.) Nicht über sich selbst oder direkt Gesehenes."
+ },
+ "the-more-eulsurok": {
+  "t": "-(으)ㄹ수록 – je ..., desto",
+  "x": "Nach Vokal oder ㄹ-Stamm ㄹ수록 (갈수록, 살수록), nach anderen Konsonanten 을수록 (많을수록). Eines wächst mit dem anderen: \"한국어는 공부할수록 재미있어요.\" (Je mehr man Koreanisch lernt, desto mehr Spaß macht es.) \"많을수록 좋아요.\" (Je mehr, desto besser.) \"그 노래는 들을수록 좋아요.\" (Je öfter ich das Lied höre, desto besser gefällt es mir.) Zur Betonung -(으)면 voran: 보면 볼수록. Ein Muster deckt beide Hälften ab."
+ },
+ "or-ina": {
+  "t": "(이)나 – oder; sogar so viel",
+  "x": "이나 nach Konsonant, 나 nach Vokal. Zwischen Nomen 'oder': \"커피나 차를 마실래요?\" (Möchtest du Kaffee oder Tee?) Nach Mengen drückt es Staunen über die Höhe aus: \"사과를 열 개나 먹었어요.\" (Ich habe ganze zehn Äpfel gegessen.) Am Ende kann es beiläufig vorschlagen: \"영화나 볼까요?\" (Sehen wir vielleicht einen Film?) Für 'oder' zwischen Verben -거나. Vergleiche 밖에, das 'zu wenig' markiert."
+ },
+ "even-ilado": {
+  "t": "(이)라도 – wenigstens, sogar",
+  "x": "이라도 nach Konsonant, 라도 nach Vokal. Bietet die zweitbeste Wahl, wenn die ideale nicht geht: \"바쁘면 전화라도 해 주세요.\" (Wenn du beschäftigt bist, ruf wenigstens an.) \"밥이 없으면 빵이라도 먹어요.\" (Ohne Reis essen wir wenigstens Brot.) \"잠깐이라도 쉬세요.\" (Ruhen Sie sich wenigstens kurz aus.) Mit Fragewörtern 'irgend-': 언제라도 'jederzeit'. 도 allein heißt nur 'auch', ohne 'sich begnügen'."
+ },
+ "nothing-but-bakke": {
+  "t": "밖에 – nur (mit Verneinung)",
+  "x": "밖에 an Nomen oder Menge; eine Form, immer mit verneintem Verb: 없다, 안, 못, 모르다. Betont, dass wenig da ist: \"돈이 천 원밖에 없어요.\" (Ich habe nur 1.000 Won.) \"한 시간밖에 못 잤어요.\" (Ich habe nur eine Stunde geschlafen.) \"한국어는 조금밖에 몰라요.\" (Ich kann nur wenig Koreanisch.) Ein bejahtes Verb ist falsch. 만 heißt auch 'nur', ist aber neutral und kann bejaht stehen. Getrennt heißt 밖에 'draußen'."
+ },
+ "passive-i-hi-li-gi": {
+  "t": "-이/히/리/기- – Passivverben",
+  "x": "Manche transitive Verben bilden das Passiv mit Suffix: 보다 → 보이다, 닫다 → 닫히다, 열다 → 열리다, 안다 → 안기다. Das Suffix muss man auswendig lernen. Das Betroffene bekommt 이 / 가, nicht 을 / 를: \"문이 열렸어요.\" (Die Tür ging auf.) \"산이 잘 보여요.\" (Der Berg ist gut zu sehen.) \"도둑이 경찰에게 잡혔어요.\" (Der Dieb wurde von der Polizei gefasst.) Der Täter bekommt 에게 oder 에. 하다-Verben nehmen 되다."
+ },
+ "causative-i-hi-gi": {
+  "t": "-이/히/리/기/우- – Kausativverben",
+  "x": "Ein Suffix macht aus dem Verb 'jemanden tun lassen': 먹다 → 먹이다, 입다 → 입히다, 알다 → 알리다, 웃다 → 웃기다, 자다 → 재우다. Jedes Paar muss man lernen. Die betroffene Person bekommt 에게 / 한테 oder 을 / 를: \"엄마가 아이에게 밥을 먹여요.\" (Die Mutter füttert das Kind.) \"아빠가 아기를 재워요.\" (Papa bringt das Baby zum Schlafen.) \"친구가 저를 웃겼어요.\" (Mein Freund brachte mich zum Lachen.) Allgemein für Befehlen oder Erlauben: -게 하다."
+ },
+ "irregular-s": {
+  "t": "ㅅ-unregelmäßig – 낫다 → 나아요",
+  "x": "Bei manchen Stämmen auf ㅅ fällt ㅅ vor Vokal weg, die beiden Vokale verschmelzen nicht: 낫다 → 나아요, 짓다 → 지어요, 붓다 → 부어요. Vor Konsonant bleibt es: 낫고. \"감기가 나았어요.\" (Die Erkältung ist weg.) \"할아버지가 집을 지었어요.\" (Großvater hat ein Haus gebaut.) \"컵에 물을 부어 주세요.\" (Gießen Sie bitte Wasser in die Tasse.) Regelmäßige behalten ㅅ: 웃다 → 웃어요, 씻다 → 씻어요, 벗다 → 벗어요. 나아요 nicht zu 나요 kürzen."
+ },
+ "irregular-h": {
+  "t": "ㅎ-unregelmäßig – 그렇다 → 그래요",
+  "x": "Die meisten Adjektive auf ㅎ verlieren es. Vor 아 / 어 wird der Vokal zu ㅐ: 그렇다 → 그래요, 파랗다 → 파래요, 어떻다 → 어때요; 하얗다 → 하얘요. Vor -(으)ㄴ fällt ㅎ einfach weg: 그런, 파란, 노란. \"네, 그래요.\" (Ja, genau.) \"하늘이 파래요.\" (Der Himmel ist blau.) \"노란 우산을 샀어요.\" (Ich habe einen gelben Schirm gekauft.) 좋다 ist regelmäßig: 좋아요, 좋은. Ebenso Verben wie 놓다 und 넣다."
+ },
+ "irregular-l": {
+  "t": "ㄹ-Ausfall – 살다 → 사세요",
+  "x": "Stämme auf ㄹ verlieren es vor ㄴ, ㅂ, ㅅ und vor dem End-ㄹ der -(으)ㄹ-Formen: 살다 → 사는, 삽니다, 사세요, 살 거예요. Sie nehmen auch nie das 으 von -으면 oder -으세요: 살면. \"어디에 사세요?\" (Wo wohnen Sie?) \"저는 빵을 만드는 사람이에요.\" (Ich bin jemand, der Brot backt.) \"학교가 머니까 버스를 타요.\" (Die Schule ist weit, also nehme ich den Bus.) Vor ㅇ oder ㄱ bleibt es: 살아요, 살고."
+ },
+ "tend-to-eun-pyeonida": {
+  "t": "-(으)ㄴ / 는 편이에요 – eher",
+  "x": "Adjektive: (으)ㄴ 편이에요, Verben: 는 편이에요, meist mit Adverb. Eine abgeschwächte, relative Beschreibung, 'eher': \"저는 말이 많은 편이에요.\" (Ich bin eher gesprächig.) \"저는 일찍 일어나는 편이에요.\" (Ich stehe eher früh auf.) \"이 동네는 조용한 편이에요.\" (Dieses Viertel ist ziemlich ruhig.) Klingt bescheiden und weniger absolut. Nicht für ein einzelnes Ereignis wie die heutige Verspätung; es beschreibt eine allgemeine Neigung."
+ },
+ "in-the-middle-neun-jung": {
+  "t": "-는 중이에요 – gerade dabei",
+  "x": "는 중이에요 an den Verbstamm (ㄹ-Stämme verlieren ㄹ); viele Handlungsnomen nehmen direkt 중: 회의 중, 수업 중. Betont, dass man genau jetzt dabei ist: \"지금 밥을 먹는 중이에요.\" (Ich bin gerade beim Essen.) \"집에 가는 중이에요.\" (Ich bin auf dem Heimweg.) \"지금은 회의 중이에요.\" (Ich bin gerade in einer Besprechung.) Ähnlich -고 있어요, aber nicht bei Adjektiven, Zuständen wie 알다 oder ungeplanten Ereignissen wie Regen."
+ },
+ "sequence-aseo": {
+  "t": "-아서 / -어서 – und dann",
+  "x": "Außer Grund verbindet -아서 / -어서 zwei Handlungen, wobei die zweite auf der ersten aufbaut, oft am selben Ort oder mit demselben Objekt: \"집에 가서 쉬었어요.\" (Ich ging heim und ruhte mich aus.) \"친구를 만나서 밥을 먹었어요.\" (Ich traf einen Freund, und wir aßen.) \"사과를 씻어서 먹어요.\" (Ich wasche den Apfel und esse ihn.) Davor keine Zeitform, gleiches Subjekt. Für unverbundene Handlungen -고: 씻고 자요, nicht 씻어서 자요."
+ },
+ "if-you-intend-eulyeomyeon": {
+  "t": "-(으)려면 – wenn man will",
+  "x": "Nach Vokal oder ㄹ 려면 (가려면, 만들려면), nach anderen Konsonanten 으려면 (먹으려면). Nennt, was für ein Ziel nötig ist, daher folgt meist -아야 해요, 필요하다 oder ein Rat: \"한국에 가려면 비자가 필요해요.\" (Um nach Korea zu reisen, braucht man ein Visum.) \"표를 사려면 줄을 서야 해요.\" (Wer eine Karte will, muss anstehen.) Kurzform von -(으)려고 하면. Bloßes -(으)면 nennt eine Bedingung ohne Absicht."
+ },
+ "worth-eulmanhada": {
+  "t": "-(으)ㄹ 만하다 – lohnenswert",
+  "x": "Nach Vokal ㄹ 만해요 (갈 만해요), nach Konsonant 을 만해요 (먹을 만해요); ㄹ-Stämme 만해요 (살 만해요). Empfiehlt etwas oder nennt es ganz annehmbar: \"이 영화는 볼 만해요.\" (Der Film ist sehenswert.) \"부산은 가 볼 만해요.\" (Busan ist eine Reise wert.) \"음식이 먹을 만해요.\" (Das Essen ist ganz ordentlich.) Letzteres ist nur mildes Lob. Nicht mit -(으)ㄹ 만큼 verwechseln, 'in dem Maße, dass'."
+ },
+ "leave-as-is-eo-nota": {
+  "t": "-아 / -어 놓다 – tun und so lassen",
+  "x": "놓다 an die -아 / -어-Form eines transitiven Verbs. Die Handlung ist abgeschlossen und das Ergebnis bleibt, oft als Vorbereitung: \"창문을 열어 놓았어요.\" (Ich habe das Fenster geöffnet und offen gelassen.) \"저녁을 만들어 놓았어요.\" (Ich habe das Abendessen vorgekocht.) \"전화번호를 적어 놓으세요.\" (Notieren Sie sich die Nummer.) 두다 funktioniert ähnlich. Anders als -아 있다 für intransitive Zustände: 창문이 열려 있어요 'das Fenster ist offen'."
+ },
+ "because-neun-baram-e": {
+  "t": "-는 바람에 – weil (schlecht)",
+  "x": "는 바람에 an den Verbstamm (ㄹ-Stämme verlieren ㄹ). Ein unerwartetes Ereignis führt zu einem meist ungewollten Ergebnis, in der Vergangenheit erzählt: \"길이 막히는 바람에 늦었어요.\" (Wegen Stau kam ich zu spät.) \"갑자기 비가 오는 바람에 옷이 젖었어요.\" (Plötzlicher Regen durchnässte meine Kleidung.) \"휴대폰이 꺼지는 바람에 연락을 못 했어요.\" (Mein Handy ging aus, ich konnte mich nicht melden.) Vor 는 keine Vergangenheit, danach keine Befehle oder Pläne."
+ },
+ "thanks-to-deokbune": {
+  "t": "-(으)ㄴ 덕분에 – dank",
+  "x": "Verben meist (으)ㄴ 덕분에 für Getanes oder 는 덕분에 für Andauerndes; Nomen 덕분에. Schreibt ein gutes Ergebnis einer Ursache zu: \"선생님이 도와주신 덕분에 합격했어요.\" (Dank der Hilfe des Lehrers habe ich bestanden.) \"덕분에 잘 지내요.\" (Danke, mir geht es gut.) \"날씨가 좋은 덕분에 즐겁게 여행했어요.\" (Dank des schönen Wetters war die Reise toll.) Für schlechte Ergebnisse -(으)ㄴ 탓에; 덕분에 klingt dann sarkastisch."
+ },
+ "blame-eun-tase": {
+  "t": "-(으)ㄴ / 는 탓에 – wegen (Schuld)",
+  "x": "Vergangene Verben und Adjektive (으)ㄴ 탓에, Verben im Präsens 는 탓에, Nomen 탓에. Nennt die Ursache eines schlechten Ergebnisses mit Schuldzuweisung: \"잠을 못 잔 탓에 하루 종일 피곤해요.\" (Weil ich nicht geschlafen habe, bin ich den ganzen Tag müde.) \"성격이 급한 탓에 자주 실수해요.\" (Weil ich ungeduldig bin, mache ich oft Fehler.) \"비 탓에 행사가 취소됐어요.\" (Wegen Regen fiel die Veranstaltung aus.) Für Gutes 덕분에. 탓하다 heißt jemandem die Schuld geben."
+ },
+ "almost-eul-ppeonhada": {
+  "t": "-(으)ㄹ 뻔했다 – beinahe",
+  "x": "Nach Vokal ㄹ 뻔했어요 (갈 뻔), nach Konsonant 을 뻔했어요 (죽을 뻔); ㄹ-Stämme 뻔했어요 (넘어질 뻔, 만들 뻔). Etwas wäre fast passiert, ist es aber nicht. Immer Vergangenheit: \"버스를 놓칠 뻔했어요.\" (Ich hätte fast den Bus verpasst.) \"계단에서 넘어질 뻔했어요.\" (Ich wäre fast auf der Treppe gestürzt.) \"약속을 잊을 뻔했어요.\" (Ich hätte beinahe den Termin vergessen.) Oft steht 하마터면 davor. Nicht für Geschehenes, auch nicht teilweise."
+ },
+ "not-only-eul-ppunman-anira": {
+  "t": "-(으)ㄹ 뿐만 아니라 – nicht nur ... sondern",
+  "x": "Nach Vokal ㄹ 뿐만 아니라, nach Konsonant 을 뿐만 아니라; ㄹ-Stämme 뿐만 아니라; Nomen 뿐만 아니라. Der zweite Teil fügt Gleichartiges hinzu, oft mit 도: \"이 식당은 맛있을 뿐만 아니라 싸요.\" (Das Restaurant ist nicht nur lecker, sondern auch günstig.) \"한국어뿐만 아니라 중국어도 해요.\" (Ich spreche nicht nur Koreanisch, sondern auch Chinesisch.) Beide Teile sollten gleich bewertet sein. Nach Nomen ohne Leerzeichen vor 뿐."
+ },
+ "on-top-of-neun-deda-ga": {
+  "t": "-(으)ㄴ / 는 데다가 – obendrein",
+  "x": "Adjektive (으)ㄴ 데다가, Verben im Präsens 는 데다가, Nomen 인 데다가. Häuft eine zweite gleichgerichtete Tatsache auf die erste; 가 entfällt oft: \"이 집은 넓은 데다가 깨끗해요.\" (Das Haus ist geräumig und obendrein sauber.) \"비가 오는 데다가 바람도 불어요.\" (Es regnet, und windig ist es auch noch.) \"늦은 데다 길까지 몰랐어요.\" (Ich war spät und kannte nicht einmal den Weg.) Nicht Gutes mit Schlechtem verbinden; dafür -지만."
+ },
+ "in-state-eun-chaero": {
+  "t": "-(으)ㄴ 채(로) – in dem Zustand",
+  "x": "Nach Vokal ㄴ 채로, nach Konsonant 은 채로. Eine zweite Handlung geschieht, während das Ergebnis der ersten unverändert bleibt, oft ungewöhnlich: \"불을 켜 놓은 채로 잠들었어요.\" (Ich schlief bei eingeschaltetem Licht ein.) \"신발을 신은 채 들어오지 마세요.\" (Bitte nicht mit Schuhen hereinkommen.) \"안경을 쓴 채로 세수했어요.\" (Ich wusch mein Gesicht mit Brille.) Nicht für zwei laufende Handlungen, dafür -(으)면서. 가다 und 오다 meist nicht."
+ },
+ "also-eul-gyeom": {
+  "t": "-(으)ㄹ 겸 – auch gleich",
+  "x": "Nach Vokal ㄹ 겸, nach Konsonant 을 겸; ㄹ-Stämme 겸. Eine Handlung dient zwei oder mehr Zwecken: \"운동도 할 겸 걸어서 가요.\" (Ich gehe zu Fuß, auch um mich zu bewegen.) \"바람도 쐴 겸 공원에 갔어요.\" (Ich ging in den Park, auch um frische Luft zu schnappen.) \"친구도 만날 겸 책도 살 겸 시내에 나갔어요.\" (Ich ging in die Stadt, um einen Freund zu treffen und ein Buch zu kaufen.) Zwischen Nomen heißt 겸 'zugleich': 거실 겸 침실."
+ },
+ "while-at-it-neun-gime": {
+  "t": "-는 김에 – bei der Gelegenheit",
+  "x": "Verben: 는 김에, während die erste Handlung läuft, oder (으)ㄴ 김에, wenn sie fertig ist. Man nutzt die Gelegenheit für Zusätzliches: \"시장에 가는 김에 과일도 사 왔어요.\" (Auf dem Markt habe ich gleich Obst mitgebracht.) \"청소하는 김에 창문도 닦았어요.\" (Beim Putzen habe ich auch die Fenster geputzt.) \"서울에 온 김에 친구를 만났어요.\" (Da ich schon in Seoul war, traf ich einen Freund.) Die zweite Handlung war nicht das Ziel."
+ },
+ "only-eul-ppunida": {
+  "t": "-(으)ㄹ 뿐이다 – nur, sonst nichts",
+  "x": "Nach Vokal ㄹ 뿐, nach Konsonant 을 뿐; Vergangenheit -았을 / -었을 뿐; Nomen direkt 뿐. Begrenzt eine Aussage, oft um etwas herunterzuspielen: \"저는 시키는 대로 했을 뿐이에요.\" (Ich habe nur getan, was man mir sagte.) \"그냥 궁금할 뿐이에요.\" (Ich bin nur neugierig.) \"남은 것은 기다림뿐이에요.\" (Es bleibt nur das Warten.) Nach Verbendung getrennt (할 뿐), nach Nomen zusammen (너뿐). 만 beschränkt nur; 뿐이다 fügt 'mehr nicht' hinzu."
+ },
+ "pretend-neun-cheokhada": {
+  "t": "-(으)ㄴ / 는 척하다 – so tun als ob",
+  "x": "Verben im Präsens 는 척해요, Vergangenheit und Adjektive (으)ㄴ 척해요, Nomen 인 척해요. Man verhält sich, wie es nicht stimmt: \"저는 자는 척했어요.\" (Ich tat, als schliefe ich.) \"알면서 모르는 척하지 마세요.\" (Tun Sie nicht so, als wüssten Sie es nicht.) \"괜찮은 척 웃었어요.\" (Ich lächelte und tat, als ginge es mir gut.) 체하다 bedeutet dasselbe. Für bloßen Anschein, der wahr sein kann, -(으)ㄴ / 는 것 같아요."
+ },
+ "no-way-eul-riga-eopda": {
+  "t": "-(으)ㄹ 리가 없다 – unmöglich",
+  "x": "Nach Vokal ㄹ 리가 없어요, nach Konsonant 을 리가 없어요; ㄹ-Stämme 리가 없어요; Vergangenheit -았을 / -었을 리가 없어요. Weist etwas aufgrund des Wissens als unmöglich zurück: \"그 사람이 거짓말을 할 리가 없어요.\" (Er würde niemals lügen.) \"벌써 끝났을 리가 없어요.\" (Es kann noch nicht vorbei sein.) Die Frage -(으)ㄹ 리가 있어요? verneint ebenso. Es geht um Wahrscheinlichkeit, nicht Fähigkeit (-(으)ㄹ 수 없다)."
+ },
+ "no-choice-eul-subakke-eopda": {
+  "t": "-(으)ㄹ 수밖에 없다 – keine Wahl",
+  "x": "Nach Vokal ㄹ 수밖에 없어요, nach Konsonant 을 수밖에 없어요; ㄹ-Stämme 수밖에. Es gibt nur eine mögliche Handlung oder Folge: \"비가 와서 취소할 수밖에 없어요.\" (Es regnet, wir müssen absagen.) \"막차가 끊겨서 걸을 수밖에 없었어요.\" (Der letzte Bus war weg, ich musste laufen.) \"그렇게 연습하니 잘할 수밖에 없어요.\" (Bei so viel Übung muss man ja gut sein.) Nicht mit -(으)ㄹ 수 없다 'nicht können' verwechseln."
+ },
+ "cannot-help-ji-aneul-su-eopda": {
+  "t": "-지 않을 수 없다 – nicht umhinkönnen",
+  "x": "지 않을 수 없다 an den Stamm, ohne Änderung bei Endkonsonanten. Die doppelte Verneinung bedeutet 'nicht anders können', häufig in Schrift und förmlicher Rede: \"그 소식에 놀라지 않을 수 없었어요.\" (Ich konnte nicht anders, als überrascht zu sein.) \"그의 노력을 칭찬하지 않을 수 없어요.\" (Man muss seinen Einsatz loben.) \"다시 생각하지 않을 수 없었어요.\" (Ich musste noch einmal nachdenken.) Alltags eher -(으)ㄹ 수밖에 없다. Zeitform an 없다."
+ },
+ "as-eun-daero": {
+  "t": "-(으)ㄴ / 는 대로 – wie; sobald",
+  "x": "Mit Vergangenheit (으)ㄴ 대로 oder Präsens 는 대로 heißt es 'so wie': \"제가 말한 대로 하세요.\" (Tun Sie, wie ich sagte.) \"보는 대로 그려 보세요.\" (Zeichnen Sie es, wie Sie es sehen.) 는 대로 kann auch 'sobald' heißen, bezogen auf die Zukunft: \"도착하는 대로 전화할게요.\" (Ich rufe an, sobald ich ankomme.) Nomen direkt: 계획대로, 'planmäßig'. Im Sinn 'sobald' kein 았 / 었 vor 는 대로."
+ },
+ "as-much-as-eun-mankeum": {
+  "t": "-(으)ㄴ / 는 만큼 – so viel wie",
+  "x": "Vergangenheit und Adjektive (으)ㄴ 만큼, Verben im Präsens 는 만큼, Nomen 만큼. Das Ergebnis entspricht dem Maß des ersten Teils: \"노력한 만큼 결과가 나와요.\" (Das Ergebnis entspricht dem Einsatz.) \"먹는 만큼 운동해야 해요.\" (Man sollte so viel Sport treiben, wie man isst.) Auch 'da', als Begründung: \"비싼 만큼 품질이 좋아요.\" (Teuer, dafür entsprechend gut.) Nach Nomen zusammen: 너만큼, 'so wie du'."
+ },
+ "enough-to-eul-mankeum": {
+  "t": "-(으)ㄹ 만큼 – so sehr, dass",
+  "x": "Nach Vokal ㄹ 만큼, nach Konsonant 을 만큼; ㄹ-Stämme 만큼. Beschreibt das Ausmaß durch die mögliche Wirkung: \"눈물이 날 만큼 웃었어요.\" (Ich lachte, bis mir die Tränen kamen.) \"혼자 살 수 있을 만큼 벌어요.\" (Ich verdiene genug, um allein zu leben.) \"놀랄 만큼 조용했어요.\" (Es war überraschend still.) -(으)ㄹ 정도로 ist ähnlich. Vergleiche -(으)ㄴ 만큼, das an tatsächlich Geschehenem misst."
+ },
+ "retrospective-deora": {
+  "t": "-더라 – ich habe gesehen",
+  "x": "더라 an den Stamm; Nomen (이)더라. Lockere Sprache (반말), die selbst Erlebtes oder Entdecktes berichtet, oft mit frischem Staunen: \"어제 보니까 그 사람이 참 친절하더라.\" (Gestern sah ich, er ist echt nett.) \"그 영화 정말 재미있더라.\" (Der Film war echt gut.) \"밖에 눈이 오더라.\" (Draußen hat es geschneit, hab ich gesehen.) Meist nicht für eigene absichtliche Handlungen. Höflich: -더라고요."
+ },
+ "retrospective-deon": {
+  "t": "-던 – früher; war dabei",
+  "x": "던 an den Stamm vor einem Nomen. Erinnert an eine wiederholte oder unvollendete vergangene Handlung: \"제가 어릴 때 살던 집이에요.\" (In diesem Haus wohnte ich als Kind.) \"아까 마시던 커피가 어디 있어요?\" (Wo ist der Kaffee, den ich vorhin trank?) \"자주 가던 식당이 없어졌어요.\" (Das Stammrestaurant gibt es nicht mehr.) Dagegen -(으)ㄴ: abgeschlossen, 마신 커피 ist ausgetrunken. -았던 / -었던 erinnert an Vergangenes, das nicht mehr so ist."
+ },
+ "found-out-eossdeoni": {
+  "t": "-았/었더니 – tat es und merkte",
+  "x": "았더니 oder 었더니 (했더니). Der Sprecher tat etwas und entdeckte dann ein Ergebnis oder bekam eine Reaktion; das erste Subjekt ist meist 'ich', das zweite jemand oder etwas anderes: \"집에 왔더니 아무도 없었어요.\" (Als ich heimkam, war niemand da.) \"창문을 열었더니 바람이 들어왔어요.\" (Ich öffnete das Fenster, und Wind kam herein.) \"물어봤더니 모른다고 했어요.\" (Ich fragte und hörte, sie wüssten es nicht.) Das Ergebnis darf kein Plan oder Befehl sein."
+ },
+ "regret-eul-geol-geuraetda": {
+  "t": "-(으)ㄹ 걸 그랬다 – hätte ich nur",
+  "x": "Nach Vokal ㄹ 걸 그랬어요, nach Konsonant 을 걸 그랬어요; ㄹ-Stämme 걸. Bedauern des Sprechers, etwas nicht getan zu haben: \"일찍 올 걸 그랬어요.\" (Ich hätte früher kommen sollen.) \"우산을 가져올 걸 그랬어요.\" (Ich hätte einen Schirm mitbringen sollen.) Für Bedauern über Getanes -지 말 걸 그랬어요: \"그 말은 하지 말 걸 그랬어요.\" (Das hätte ich nicht sagen sollen.) Nur über sich selbst; für Ratschläge an andere -지 그랬어요."
+ },
+ "if-had-eossdeollamyeon": {
+  "t": "-았/었더라면 – wenn ... gewesen wäre",
+  "x": "았더라면 oder 었더라면 (했더라면). Stellt sich eine andere Vergangenheit vor; der zweite Teilsatz hat meist -았을 / -었을 거예요 oder -았을 텐데: \"일찍 갔더라면 만났을 거예요.\" (Wäre ich früh gegangen, hätte ich sie getroffen.) \"조금만 더 공부했더라면 합격했을 텐데.\" (Hätte ich etwas mehr gelernt, hätte ich bestanden.) -았으면 sagt Ähnliches, aber 더라면 markiert klar 'ist nicht geschehen'. Nicht für reale Zukunftsbedingungen."
+ },
+ "supposing-neundamyeon": {
+  "t": "-(ㄴ/는)다면 – angenommen",
+  "x": "Verben: ㄴ다면 nach Vokal (간다면), 는다면 nach Konsonant (먹는다면). Adjektive und Vergangenheit 다면; Nomen (이)라면. Stellt eine oft unwahrscheinliche oder gedachte Annahme auf: \"제가 부자라면 집을 살 거예요.\" (Wäre ich reich, würde ich ein Haus kaufen.) \"시간이 있다면 세계 여행을 하고 싶어요.\" (Hätte ich Zeit, würde ich um die Welt reisen.) \"내일 지구가 멈춘다면 뭐 할래요?\" (Was würdest du tun, wenn die Erde morgen stillstünde?) -(으)면 klingt alltäglicher und wahrscheinlicher."
+ },
+ "might-eul-jido-moreuda": {
+  "t": "-(으)ㄹ지도 모르다 – vielleicht",
+  "x": "Nach Vokal ㄹ지도 몰라요, nach Konsonant 을지도 몰라요; ㄹ-Stämme 지도 (살지도); Vergangenheit -았을지도 / -었을지도. Zeigt eine unsichere Möglichkeit: \"내일 비가 올지도 몰라요.\" (Morgen könnte es regnen.) \"벌써 도착했을지도 몰라요.\" (Vielleicht sind sie schon da.) \"제가 틀렸을지도 몰라요.\" (Ich könnte mich irren.) Schwächer als -(으)ㄹ 것 같아요. 모르다 heißt zwar 'nicht wissen', bedeutet hier aber keine Unkenntnis des Themas."
+ },
+ "whether-eun-ji": {
+  "t": "-(으)ㄴ / 는지 – ob, was",
+  "x": "Macht aus einer Frage einen Satzteil vor 알다, 모르다, 궁금하다 oder 물어보다. Verben und 있다 / 없다 는지, Adjektive (으)ㄴ지, Nomen 인지, Vergangenheit -았는지 / -었는지, Vermutung -(으)ㄹ지. \"어디에 가는지 몰라요.\" (Ich weiß nicht, wohin sie gehen.) \"얼마나 비싼지 알아요?\" (Weißt du, wie teuer es ist?) \"밥을 먹었는지 물어보세요.\" (Fragen Sie, ob sie gegessen haben.) Nicht das 지 für 'seit': 온 지 mit Leerzeichen."
+ },
+ "concession-gineun-hajiman": {
+  "t": "-기는 하지만 – zwar, aber",
+  "x": "기는 하지만 an den Stamm; statt 하다 kann man das Wort wiederholen (맛있기는 맛있지만). Man gibt etwas zu und schränkt es ein: \"맛있기는 하지만 비싸요.\" (Es ist zwar lecker, aber teuer.) \"가고 싶기는 하지만 시간이 없어요.\" (Ich will zwar gehen, habe aber keine Zeit.) Vergangenheit an 하다: 좋기는 했지만. Gesprochen -긴 하지만. Bloßes -지만 stellt ohne dieses Zugeständnis gegenüber."
+ },
+ "whereas-eun-banmyeone": {
+  "t": "-(으)ㄴ / 는 반면에 – während hingegen",
+  "x": "Adjektive und Vergangenheit (으)ㄴ 반면에, Verben im Präsens 는 반면에, Nomen 인 반면에. Stellt zwei gegensätzliche Seiten nebeneinander, eher förmlich: \"형은 조용한 반면에 동생은 활발해요.\" (Der ältere Bruder ist ruhig, der jüngere hingegen lebhaft.) \"월급은 많은 반면에 일이 힘들어요.\" (Das Gehalt ist gut, dafür ist die Arbeit hart.) Beide Seiten sollten vergleichbar sein. Nicht für bloß Unerwartetes; dafür -는데도."
+ },
+ "despite-eumedo-bulguhago": {
+  "t": "-(으)ㅁ에도 / -는데도 불구하고 – trotz",
+  "x": "Förmliches 'trotz'. Nach Stämmen (으)ㅁ에도 불구하고 (감에도, 있음에도) oder ebenso oft 는데도 / (으)ㄴ데도 불구하고; Nomen 에도 불구하고. \"비가 많이 왔음에도 불구하고 사람들이 많이 왔어요.\" (Trotz starken Regens kamen viele Leute.) \"바쁜 일정에도 불구하고 참석해 주셔서 감사합니다.\" (Danke, dass Sie trotz vollen Terminplans teilnehmen.) 불구하고 kann entfallen. Im lockeren Gespräch steif; dort -는데도."
+ },
+ "as-long-as-neun-han": {
+  "t": "-(으)ㄴ / 는 한 – solange",
+  "x": "Verben und 있다 / 없다 는 한, Adjektive (으)ㄴ 한. Nennt eine Bedingung, unter der das Ergebnis gilt: \"제가 살아 있는 한 도와줄게요.\" (Solange ich lebe, helfe ich dir.) \"포기하지 않는 한 기회는 있어요.\" (Solange man nicht aufgibt, gibt es eine Chance.) \"특별한 일이 없는 한 갈게요.\" (Wenn nichts Besonderes dazwischenkommt, komme ich.) Mit 않는 oder 없는 übersetzt man oft 'sofern nicht'. 한 hat hier nichts mit der Zahl 'eins' zu tun."
+ },
+ "in-case-eul-gyeongu": {
+  "t": "-(으)ㄹ 경우에 – im Fall",
+  "x": "Nach Vokal ㄹ 경우에, nach Konsonant 을 경우에; ㄹ-Stämme 경우에; Nomen 의 경우 oder 경우. Förmliche Bedingung in Hinweisen, Regeln und Anleitungen: \"문제가 생길 경우에 연락하세요.\" (Falls ein Problem auftritt, melden Sie sich.) \"비가 올 경우에는 행사를 실내에서 해요.\" (Bei Regen findet die Veranstaltung drinnen statt.) Für bereits Geschehenes 은 경우. Im Alltag klingt -(으)면 natürlicher."
+ },
+ "need-eul-piryoga-itda": {
+  "t": "-(으)ㄹ 필요가 있다 – nötig sein",
+  "x": "Nach Vokal ㄹ 필요가 있어요, nach Konsonant 을 필요가 있어요; ㄹ-Stämme 필요가. Empfiehlt etwas als nötig, objektiver als -아야 해요: \"이 일은 다시 확인할 필요가 있어요.\" (Das muss noch einmal geprüft werden.) \"충분히 쉴 필요가 있어요.\" (Man muss sich richtig ausruhen.) Verneint -(으)ㄹ 필요가 없어요, 'nicht nötig': \"걱정할 필요 없어요.\" (Keine Sorge nötig.) Anders als -(으)면 안 돼요, das verbietet."
+ },
+ "causative-ge-hada": {
+  "t": "-게 하다 – veranlassen, lassen",
+  "x": "게 하다 an den Stamm, ohne Änderung bei Endkonsonanten. Jemand veranlasst oder erlaubt, dass ein anderer etwas tut. Diese Person bekommt 이 / 가, 에게 oder 을 / 를: \"선생님이 학생들에게 책을 읽게 하셨어요.\" (Der Lehrer ließ die Schüler ein Buch lesen.) \"엄마가 아이를 일찍 자게 해요.\" (Mama bringt das Kind früh ins Bett.) \"그 소식이 저를 기쁘게 했어요.\" (Die Nachricht machte mich froh.) -지 못하게 하다 heißt 'verbieten'. Suffix-Kausative wie 먹이다 deuten auf direktes Tun."
+ },
+ "taking-eo-gajigo": {
+  "t": "-아 / -어 가지고 – so; und damit",
+  "x": "Die -아 / -어-Form plus 가지고. Umgangssprachlich für -아서 / -어서, als Grund oder um etwas zu tun und das Ergebnis zu nutzen: \"너무 피곤해 가지고 쓰러졌어요.\" (Ich war so müde, dass ich umkippte.) \"돈을 모아 가지고 여행 갈 거예요.\" (Ich spare und reise dann damit.) \"늦게 일어나 가지고 지각했어요.\" (Ich stand spät auf und kam zu spät.) Nur im Gespräch, nicht in Aufsätzen oder förmlicher Rede. Davor keine Vergangenheit."
+ },
+ "looks-as-if-eun-deushada": {
+  "t": "-(으)ㄴ / 는 듯하다 – es sieht aus, als",
+  "x": "Adjektive und Vergangenheit (으)ㄴ 듯해요, Verben im Präsens 는 듯해요, Vermutung (으)ㄹ 듯해요. Vermutung nach Anschein, förmlicher und literarischer als -것 같아요: \"그 사람은 화가 난 듯해요.\" (Er sieht verärgert aus.) \"밖에 비가 오는 듯해요.\" (Draußen scheint es zu regnen.) \"내일은 좀 추울 듯해요.\" (Morgen wird es wohl kalt.) -듯이 bedeutet 'wie, so wie' und ist ein anderer Gebrauch."
+ },
+ "plain-form-handa": {
+  "t": "-ㄴ다 / -는다 – Schriftstil",
+  "x": "In Tagebüchern, Artikeln, Aufsätzen und Schildern. Verben: ㄴ다 nach Vokal (간다), 는다 nach Konsonant (먹는다); ㄹ-Stämme verlieren ㄹ (산다). Adjektive, 있다 und 없다 behalten die Grundform (작다); Nomen (이)다. \"나는 매일 아침 운동한다.\" (Ich treibe jeden Morgen Sport.) \"겨울은 춥다.\" (Der Winter ist kalt.) \"오늘은 월요일이다.\" (Heute ist Montag.) Nicht 예쁜다 schreiben. Zu Personen gesprochen klingt es schroff oder wie Selbstgespräch."
+ },
+ "plain-past-eossda": {
+  "t": "-았다 / -었다 – Schrift-Vergangenheit",
+  "x": "Die Vergangenheit des Schriftstils: 았다 nach ㅏ oder ㅗ, sonst 었다, 했다 bei 하다; Nomen 이었다 / 였다. Verben und Adjektive verhalten sich gleich. \"나는 어제 영화를 봤다.\" (Gestern sah ich einen Film.) \"날씨가 정말 좋았다.\" (Das Wetter war wirklich schön.) \"그곳은 작은 마을이었다.\" (Es war ein kleines Dorf.) Zukunft oder Vermutung: -(으)ㄹ 것이다. Einen Stil durchhalten und keine -어요-Endungen einstreuen."
+ },
+ "as-euroseo": {
+  "t": "(으)로서 / (으)로써 – als; mittels",
+  "x": "으로 nach Konsonant außer ㄹ, 로 nach Vokal oder ㄹ. 로서 markiert Rolle oder Status, 로써 Mittel oder Werkzeug, oft mit Abstraktem oder -(으)ㅁ: \"저는 학생으로서 최선을 다해요.\" (Als Student gebe ich mein Bestes.) \"부모로서 걱정이 돼요.\" (Als Elternteil mache ich mir Sorgen.) \"대화로써 문제를 해결해요.\" (Wir lösen Probleme durch Gespräche.) Typischer Fehler ist, 서 und 써 zu vertauschen; passt 'mittels', nimm 써."
+ },
+ "about-e-daehaeseo": {
+  "t": "에 대해서 / 에 관해서 – über",
+  "x": "Hängt an ein Nomen, Form bleibt gleich. Nennt das Thema von Gespräch, Nachdenken oder Studium: \"한국 문화에 대해서 이야기했어요.\" (Wir sprachen über koreanische Kultur.) \"환경 문제에 관해서 발표해요.\" (Ich halte ein Referat über Umweltprobleme.) \"그 사람에 대해 잘 몰라요.\" (Ich weiß wenig über ihn.) 서 kann entfallen. 관해서 ist förmlicher. Vor Nomen 에 대한 oder 에 관한: 역사에 대한 책, nicht 대해서 책."
+ },
+ "negation-ani": {
+  "t": "N이 / 가 아니에요 – ist nicht",
+  "x": "Die Verneinung von 이에요 / 예요. Das Nomen bekommt 이 nach Konsonant, 가 nach Vokal, dann 아니에요: \"저는 학생이 아니에요.\" (Ich bin kein Student.) \"이건 제 가방이 아니에요.\" (Das ist nicht meine Tasche.) \"저 사람은 의사가 아니에요.\" (Die Person dort ist kein Arzt.) Zum Korrigieren 아니라: \"커피가 아니라 차예요.\" (Kein Kaffee, sondern Tee.) Nie 안 이에요. Schreibweise 아니에요, nicht 아니예요."
+ }
+}
