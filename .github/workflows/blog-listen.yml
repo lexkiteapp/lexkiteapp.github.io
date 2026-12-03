@@ -89,7 +89,7 @@ jobs:
         env: { GH_TOKEN: '${{ github.token }}', GITHUB_TOKEN: '${{ github.token }}', TODO: '${{ needs.plan.outputs.todo }}', SHARDS: '${{ needs.plan.outputs.shards }}' }
         run: |
           done_n=$(node -e 'console.log(JSON.parse(process.env.SHARDS).reduce((s,x)=>s+x.slugs.split(",").length,0))')
-          [ "$TODO" -gt "$done_n" ] && gh workflow run blog-listen.yml -f lang="$LANG_" || echo "hết bài"
+          if [ "$TODO" -gt "$done_n" ]; then bash scripts/ci/gh-retry.sh gh workflow run blog-listen.yml -f lang="$LANG_"; else echo "hết bài"; fi
   e2e:
     needs: publish
     if: ${{ !cancelled() && needs.publish.result == 'success' }}
