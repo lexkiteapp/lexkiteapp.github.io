@@ -148,6 +148,7 @@ const mk = { ...MQ, seeds: () => [mseed] };
 
 // ---------- đường dẫn `git add` / push-main của bước gom phải tồn tại (01–03/12: 'android' không có → exit 128, mất cả lô đêm) ----------
 {
+  const root = new URL('../../', import.meta.url).pathname.replace(/%20/g, ' ');
   const src = ['scripts/factory/open-pr.sh', '.github/workflows/content-factory.yml'].map(f => fs.readFileSync(root + f, 'utf8')).join('\n');
   const L = [...src.matchAll(/(?:git add -A|push-main\.sh "[^"]*") ([a-z0-9 /_-]+)/g)].flatMap(x => x[1].trim().split(/ +/));
   t(L.length >= 8, 'gom lô: không đọc được danh sách git add');
