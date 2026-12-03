@@ -7,7 +7,7 @@ Tra json: `node -e "const g=require('./docs/codemap.json');console.log(g.nodes['
 
 ## Khu vực
 - `web/` (3882 file): App (SPA) + landing: shell web/app/index.html nạp web/js/*.js bằng <script> (toàn cục App/UI/Chars, KHÔNG import); lazy: BUNDLES ở web/js/bundles.js; css web/css; trang tĩnh sinh bởi scripts/build-*.mjs → dist
-- `extension/` (2652 file): Add-on Chrome/Edge (background/content/popup/newtab). extension/app là BẢN SAO dựng từ web/ (scripts/build-extension.sh) – KHÔNG sửa tay, bị bỏ khỏi map
+- `extension/` (2654 file): Add-on Chrome/Edge (background/content/popup/newtab). extension/app là BẢN SAO dựng từ web/ (scripts/build-extension.sh) – KHÔNG sửa tay, bị bỏ khỏi map
 - `functions/` (120 file): Cloudflare Pages Functions = backend /api/* (file _*.js là helper dùng chung)
 - `workers/` (19 file): Cloudflare Workers riêng: audio, dict, gemini (AI), mail, media; workers/lib dùng chung
 - `scripts/` (1797 file): Công cụ build/gen/ops (mjs); scripts/test = chuỗi `npm test`; thư mục con theo mảng (video, lexicon, dict, ops, jobs, ci, social, seo…)
@@ -122,7 +122,7 @@ Tra: `node -e "const g=require('./docs/codemap.json');console.log(g.tests.filter
 - `scripts/` build-blog.mjs: toApp,_LK_QZ_S →blog-check.mjs,links.mjs,ads-static.mjs ←1 (surfaces.mjs) · build-landing.mjs: storeHref,LANGS,copyOf,pageUrl,ROUTE_JS… →home.js,_geo.gen.js,_install_links.js ←3 (build-seo.mjs,build-stitch-css.mjs,content-registry.mjs) · build-lexicon.mjs →lib.mjs,img.mjs,ipa.mjs ←4 (content-score.mjs,publish-free.mjs,publish.mjs) · build-stitch-css.mjs: default,logical →chrome.js,build-landing.mjs,samples-ui.mjs ←2 (fmt-registry.mjs,pr-unconflict.mjs) · content-score.mjs →build-lexicon.mjs,bank-audit.mjs,grammar-map-check.mjs ←2 (merge.mjs,promote.mjs) · i18n-english.mjs: VI_ALL,has,isEnglishKey,englishSegments,missingSegments… →- ←6 (build.mjs,gen-i18n.mjs,i18n-qa.mjs) · pr-unconflict.mjs: TAKE_MAIN,LEGAL_PAGE,NATIVE_GEN,REGEN,UNION… →build-legal.mjs,build-stitch-css.mjs,build-tokens.mjs ←2 (autopilot.mjs,regen-conflicts.mjs) · world-scorecard.mjs: AXES,UXB,NOISE,parseTotal,shellScore… →content.js,i18n-qa.mjs,floor-seen.mjs ←2 (score.mjs,duolingo-lh.mjs)
 - `scripts/cdn/` hosts.mjs: ACCOUNT,YEAR,IMMUTABLE,LIBRARY_CC,TYPES… →media-repos.mjs ←5 (creds.mjs,cutover.mjs,kokoro-model.mjs)
 - `scripts/ci/` gh-api.mjs: FLOOR,REPO,isRateLimited,waitSeconds,ghApi →- ←10 (busy-gate.mjs,flake-tracker.mjs,prwatch.mjs) · zombie.mjs: ZOMBIE_MIN,t0,isZombie,MAX_PAGES,listRuns… →- ←5 (busy-gate.mjs,cron-watch.mjs,dispatch-once.mjs)
-- `scripts/content-qa/` gate.mjs →report.js,lib.mjs,lib.mjs ←0 · lib.mjs: CE,VI,SCRIPT,norm,lvOk… →ai-pool.mjs ←6 (gate.mjs,build.mjs,grammar.mjs)
+- `scripts/content-qa/` gate.mjs →report.js,lib.mjs,lib.mjs ←0 · lib.mjs: CE,VI,SCRIPT,norm,lvOk… →ai-pool.mjs ←7 (gate.mjs,build.mjs,grammar.mjs)
 - `scripts/dict/` build.mjs: QUALITY_MIN,POOL,loadSources,dictPool,enrich… →content.js,lib.mjs,shards.mjs ←4 (build-seo-pages.mjs,links.mjs,metrics.mjs)
 - `scripts/factory/` lib.mjs: STATE,rd,wj,h8,words… →ai-pool.mjs ←7 (bank-rewrite.mjs,judge-bank.mjs,comm.mjs)
 - `scripts/footage/` lib.mjs: ROOT,DEFAULT_ROOT,MANIFEST_NAME,WANT,mimeOf… →library.mjs ←7 (archive.mjs,fetch.mjs,repo-size.mjs)
