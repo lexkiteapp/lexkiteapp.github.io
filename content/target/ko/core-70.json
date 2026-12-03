@@ -1,0 +1,144 @@
+{
+  "v": 1,
+  "tl": "ko",
+  "variant": "ko-KR",
+  "status": "reviewed",
+  "source": {
+    "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 ko_full",
+    "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/ko/ko_full.txt",
+    "license": "CC BY-SA 4.0 (dữ liệu) – chỉ dùng thứ hạng để chọn từ; ghi công trong spec"
+  },
+  "words": [
+    {
+      "word": "권",
+      "pos": "n",
+      "pron": "권",
+      "romaja": "gwon",
+      "topik": 2,
+      "hanja": "卷",
+      "ipa": "kwʌn",
+      "gl": {
+        "en": "volume (of a book)",
+        "es": "volumen (de un libro)",
+        "pt": "volume (de um livro)",
+        "fr": "volume (d'un livre)",
+        "de": "Band (Buch)",
+        "vi": "tập (sách)",
+        "id": "volume (buku)",
+        "th": "เล่ม (หนังสือ)",
+        "zh": "卷 (书的册数)",
+        "ja": "巻 (本の冊数)",
+        "ko": "권",
+        "hi": "खंड (पुस्तक)",
+        "ar": "مجلد (كتاب)",
+        "ru": "том (книга)",
+        "tr": "cilt (kitap)"
+      },
+      "ex": {
+        "ko": "이 책은 두 권이에요.",
+        "en": "This book has two volumes."
+      },
+      "qa": {
+        "gen": "@cf/openai/gpt-oss-120b",
+        "judges": [
+          "gemini-3.6-flash",
+          "qwen/qwen3.8-27b"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 16440
+    },
+    {
+      "word": "주민",
+      "pos": "n",
+      "pron": "주민",
+      "romaja": "jumin",
+      "topik": 2,
+      "hanja": "住民",
+      "ipa": "tɕumin",
+      "gl": {
+        "vi": "cư dân",
+        "en": "resident",
+        "es": "residente",
+        "pt": "residente",
+        "fr": "résident",
+        "de": "Einwohner",
+        "id": "penduduk",
+        "th": "ผู้อยู่อาศัย",
+        "zh": "居民",
+        "ja": "住民",
+        "ko": "주민",
+        "hi": "निवासी",
+        "ar": "سكان",
+        "ru": "житель",
+        "tr": "sakin"
+      },
+      "ex": {
+        "ko": "이 동네의 주민들은 친절해요.",
+        "en": "The residents of this neighborhood are friendly."
+      },
+      "rank": 18586,
+      "qa": {
+        "gen": "@cf/openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "fixed": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "word": "원자력",
+      "pos": "n",
+      "pron": "원자력",
+      "romaja": "wonjaryeok",
+      "topik": 4,
+      "hanja": "原子力",
+      "ipa": "wʌndʑaɾjʌk̚",
+      "gl": {
+        "vi": "năng lượng hạt nhân",
+        "en": "nuclear power",
+        "es": "energía nuclear",
+        "pt": "energia nuclear",
+        "fr": "énergie nucléaire",
+        "de": "Kernenergie",
+        "id": "tenaga nuklir",
+        "th": "พลังงานนิวเคลียร์",
+        "zh": "核能",
+        "ja": "原子力",
+        "ko": "원자력",
+        "hi": "परमाणु ऊर्जा",
+        "ar": "الطاقة النووية",
+        "ru": "ядерная энергия",
+        "tr": "nükleer enerji"
+      },
+      "ex": {
+        "ko": "원자력은 청정 에너지로 평가받고 있어요.",
+        "en": "Nuclear power is regarded as clean energy."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "spot": true
+      },
+      "rank": 19708
+    }
+  ]
+}
