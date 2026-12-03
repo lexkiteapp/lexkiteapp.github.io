@@ -17,7 +17,7 @@ concurrency: { group: seo-indexnow, cancel-in-progress: false }
 jobs:
   ping:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
         with: { ssh-key: '${{ secrets.BOT_DEPLOY_KEY }}', fetch-depth: 0 } # khoá deploy (ruleset chặn GITHUB_TOKEN đẩy main); fetch-depth 0: gitDate() = ngày dự phòng cho URL chưa có trong sổ
@@ -27,6 +27,8 @@ jobs:
         run: SEO_DIST="$RUNNER_TEMP/seo" LASTMOD_WRITE=1 node scripts/build-seo-pages.mjs && mv .seo-urls.txt "$RUNNER_TEMP/now.txt"
       - name: Sổ lastmod trang bài học tĩnh (ngữ pháp, phát âm, IELTS Writing – build-samples-en.mjs; sitemap-index chỉ đọc sổ này)
         run: mkdir -p dist && cp web/sitemap.xml dist/ && node scripts/build-samples.mjs && LASTMOD_WRITE=1 node scripts/build-samples-en.mjs
+      - name: Sổ lastmod cho trang tĩnh còn lại (/vi/tu-vung, ngu-phap, phat-am, viet-thu, trang chủ, privacy…) – build đầy đủ + sitemap-index ghi sổ
+        run: LASTMOD_WRITE=1 bash scripts/build-web.sh >/dev/null   # build-sitemap-index.mjs là nơi duy nhất băm các trang này; trước đây không chạy ở đây nên ~450 URL không bao giờ vào sổ (sitemap bỏ lastmod)
       - name: Ghi sổ lastmod (ngày sửa nội dung thật theo URL – scripts/lib/lastmod.mjs)
         run: |
           git diff --quiet -- content/seo/lastmod.json 2>/dev/null && [ -z "$(git status --porcelain content/seo)" ] && { echo "sổ lastmod không đổi"; exit 0; }
