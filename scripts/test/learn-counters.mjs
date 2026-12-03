@@ -49,7 +49,7 @@ ok(/readings: rs\.length/.test(src('cbt.js')), 'cbt.js (đề đọc trên máy)
 
 // ---- 3) đồng bộ → admin → trang thống kê ----
 const api = rd('functions/api/admin.js');
-const m = api.match(/listens: (tot\.listens != null \? .*?\.reduce\(.*?, 0\)), spoken/);
+const m = api.match(/learn\.listens = (tot\.listens != null \? .*?\.reduce\(.*?, 0\));/);
 ok(m, 'functions/api/admin.js: learn có listens (fallback cộng từ days)');
 if (m) {
   const f = new Function('tot', 'g', 'return ' + m[1]);
