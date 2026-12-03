@@ -1,0 +1,183 @@
+{
+  "v": 1,
+  "tl": "ko",
+  "variant": "ko-KR",
+  "status": "reviewed",
+  "source": {
+    "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 ko_full",
+    "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/ko/ko_full.txt",
+    "license": "CC BY-SA 4.0 (dữ liệu) – chỉ dùng thứ hạng để chọn từ; ghi công trong spec"
+  },
+  "words": [
+    {
+      "word": "그냥",
+      "pos": "adv",
+      "pron": "그냥",
+      "romaja": "geunyang",
+      "topik": 1,
+      "ipa": "kɯnjaŋ",
+      "gl": {
+        "vi": "cứ; chỉ (là); cứ thế",
+        "en": "just",
+        "es": "simplemente",
+        "pt": "simplesmente",
+        "fr": "simplement",
+        "de": "einfach",
+        "id": "hanya",
+        "th": "แค่",
+        "zh": "只是",
+        "ja": "ただ",
+        "ko": "그냥",
+        "hi": "सिर्फ",
+        "ar": "فقط",
+        "ru": "просто",
+        "tr": "sadece"
+      },
+      "ex": {
+        "ko": "그냥 해요.",
+        "en": "Just do it."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "spot": true
+      },
+      "rank": 24
+    },
+    {
+      "word": "로켓",
+      "pos": "n",
+      "pron": "로켇",
+      "romaja": "roket",
+      "topik": 4,
+      "ipa": "ɾokʰet̚",
+      "gl": {
+        "vi": "tên lửa",
+        "en": "rocket",
+        "es": "cohete",
+        "pt": "foguete",
+        "fr": "fusée",
+        "de": "Rakete",
+        "id": "roket",
+        "th": "จรวด",
+        "zh": "火箭",
+        "ja": "ロケット",
+        "ko": "로켓",
+        "hi": "रॉकेट",
+        "ar": "صاروخ",
+        "ru": "ракета",
+        "tr": "roket"
+      },
+      "ex": {
+        "ko": "로켓이 발사됐어요.",
+        "en": "The rocket was launched."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 7987
+    },
+    {
+      "word": "캔디",
+      "pos": "n",
+      "pron": "캔디",
+      "romaja": "kaendi",
+      "topik": 2,
+      "ipa": "kʰɛndi",
+      "gl": {
+        "vi": "kẹo",
+        "en": "candy",
+        "es": "dulce",
+        "pt": "doce",
+        "fr": "bonbon",
+        "de": "Süßigkeit",
+        "id": "permen",
+        "th": "ขนมหวาน",
+        "zh": "糖果",
+        "ja": "キャンディ",
+        "ko": "캔디",
+        "hi": "कैंडी",
+        "ar": "حلوى",
+        "ru": "конфета",
+        "tr": "şeker"
+      },
+      "ex": {
+        "ko": "이 캔디를 주세요.",
+        "en": "Please give me this candy."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 20057
+    },
+    {
+      "word": "전면",
+      "pos": "n",
+      "pron": "전면",
+      "romaja": "jeonmyeon",
+      "topik": 2,
+      "hanja": "全面",
+      "ipa": "tɕʌnmjʌn",
+      "gl": {
+        "vi": "mặt trước; toàn diện",
+        "en": "front side; full; total",
+        "es": "frente; completo",
+        "pt": "frente; completo",
+        "fr": "face avant; complet",
+        "de": "Vorderseite; vollständig",
+        "id": "bagian depan; penuh",
+        "th": "ด้านหน้า; เต็ม",
+        "zh": "前面；全部",
+        "ja": "前面；全体",
+        "ko": "전면",
+        "hi": "सामना; पूर्ण",
+        "ar": "الواجهة الأمامية؛ كامل",
+        "ru": "лицевая сторона; полный",
+        "tr": "ön yüz; tam"
+      },
+      "ex": {
+        "ko": "전면에 광고가 붙어 있어요.",
+        "en": "There is an advertisement on the front side."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 22423
+    }
+  ]
+}

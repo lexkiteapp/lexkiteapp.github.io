@@ -1,0 +1,360 @@
+{
+  "v": 1,
+  "tl": "ko",
+  "variant": "ko-KR",
+  "status": "reviewed",
+  "source": {
+    "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 ko_full",
+    "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/ko/ko_full.txt",
+    "license": "CC BY-SA 4.0 (dữ liệu) – chỉ dùng thứ hạng để chọn từ; ghi công trong spec"
+  },
+  "words": [
+    {
+      "word": "어울리다",
+      "pos": "v",
+      "pron": "어울리다",
+      "romaja": "eoullida",
+      "topik": 2,
+      "conj": "reg",
+      "ipa": "ʌullida",
+      "gl": {
+        "vi": "hợp với; hòa đồng với",
+        "en": "to suit; to get along with",
+        "es": "combinar",
+        "pt": "combinar",
+        "fr": "correspondre",
+        "de": "passen",
+        "id": "cocok",
+        "th": "เข้ากัน",
+        "zh": "相配",
+        "ja": "合う",
+        "ko": "어울리다",
+        "hi": "मेल खाना",
+        "ar": "يتطابق",
+        "ru": "соответствовать",
+        "tr": "uygun olmak"
+      },
+      "ex": {
+        "ko": "그는 우리와 어울리는 사람이에요.",
+        "en": "He is a person who gets along with us."
+      },
+      "exForm": "어울리는",
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 4714
+    },
+    {
+      "word": "준비하다",
+      "pos": "v",
+      "pron": "준비하다",
+      "romaja": "junbihada",
+      "topik": 2,
+      "conj": "하",
+      "ipa": "tɕunbihada",
+      "gl": {
+        "vi": "chuẩn bị",
+        "en": "to prepare",
+        "es": "preparar",
+        "pt": "preparar",
+        "fr": "préparer",
+        "de": "vorbereiten",
+        "id": "menyiapkan",
+        "th": "เตรียม",
+        "zh": "准备",
+        "ja": "準備する",
+        "ko": "준비하다",
+        "hi": "तैयार करना",
+        "ar": "يجهز",
+        "ru": "готовить",
+        "tr": "hazırlamak"
+      },
+      "ex": {
+        "ko": "내일 시험을 위해 준비할 거예요.",
+        "en": "I will prepare for tomorrow's exam."
+      },
+      "exForm": "준비할",
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "spot": true
+      },
+      "rank": 8606
+    },
+    {
+      "word": "항공",
+      "pos": "n",
+      "pron": "항공",
+      "romaja": "hanggong",
+      "topik": 3,
+      "hanja": "航空",
+      "ipa": "haŋɡoŋ",
+      "gl": {
+        "en": "aviation",
+        "es": "aviación",
+        "pt": "aviação",
+        "fr": "aviation",
+        "de": "Luftfahrt",
+        "vi": "hàng không",
+        "id": "penerbangan",
+        "th": "การบิน",
+        "zh": "航空",
+        "ja": "航空",
+        "ko": "항공",
+        "hi": "विमानन",
+        "ar": "طيران",
+        "ru": "авиация",
+        "tr": "havacılık"
+      },
+      "ex": {
+        "ko": "항공편이 지연됐어요.",
+        "en": "The flight was delayed."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 11481
+    },
+    {
+      "word": "머무르다",
+      "pos": "v",
+      "pron": "머무르다",
+      "romaja": "meomureuda",
+      "topik": 3,
+      "conj": "르",
+      "ipa": "mʌmuɾɯda",
+      "gl": {
+        "en": "stay",
+        "es": "quedarse",
+        "pt": "ficar",
+        "fr": "rester",
+        "de": "bleiben",
+        "vi": "ở lại",
+        "id": "tinggal",
+        "th": "อยู่ต่อ",
+        "zh": "停留",
+        "ja": "滞在する",
+        "ko": "머무르다",
+        "hi": "रहना",
+        "ar": "يبقى",
+        "ru": "оставаться",
+        "tr": "kalmak"
+      },
+      "ex": {
+        "ko": "그는 그곳에 머무를 거예요.",
+        "en": "He will stay there."
+      },
+      "exForm": "머무를 거예요",
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 11661
+    },
+    {
+      "word": "오리지널",
+      "pos": "n",
+      "pron": "오리지널",
+      "romaja": "orijineol",
+      "topik": 3,
+      "ipa": "oɾidʑinʌl",
+      "gl": {
+        "vi": "nguyên bản",
+        "en": "original",
+        "es": "original",
+        "pt": "original",
+        "fr": "original",
+        "de": "original",
+        "id": "asli",
+        "th": "ต้นฉบับ",
+        "zh": "原版",
+        "ja": "オリジナル",
+        "ko": "오리지널",
+        "hi": "मूल",
+        "ar": "أصلي",
+        "ru": "оригинальный",
+        "tr": "orijinal"
+      },
+      "ex": {
+        "ko": "이 제품은 오리지널 디자인이에요.",
+        "en": "This product has an original design."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 13612
+    },
+    {
+      "word": "무지개",
+      "pos": "n",
+      "pron": "무지개",
+      "romaja": "mujigae",
+      "topik": 2,
+      "ipa": "mudʑiɡɛ",
+      "gl": {
+        "vi": "cầu vồng",
+        "en": "rainbow",
+        "es": "arcoíris",
+        "pt": "arco-íris",
+        "fr": "arc-en-ciel",
+        "de": "Regenbogen",
+        "id": "pelangi",
+        "th": "รุ้ง",
+        "zh": "彩虹",
+        "ja": "虹",
+        "ko": "무지개",
+        "hi": "इंद्रधनुष",
+        "ar": "قوس قزح",
+        "ru": "радуга",
+        "tr": "gökkuşağı"
+      },
+      "ex": {
+        "ko": "무지개가 아름다워요.",
+        "en": "The rainbow is beautiful."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 14040
+    },
+    {
+      "word": "설사",
+      "pos": "n",
+      "pron": "설사",
+      "romaja": "seolsa",
+      "topik": 2,
+      "hanja": "泄瀉",
+      "ipa": "sʌlsa",
+      "gl": {
+        "vi": "tiêu chảy",
+        "en": "diarrhea",
+        "es": "diarrea",
+        "pt": "diarreia",
+        "fr": "diarrhée",
+        "de": "Durchfall",
+        "id": "diare",
+        "th": "อุจจาระร่วง",
+        "zh": "腹泻",
+        "ja": "下痢",
+        "ko": "설사",
+        "hi": "दस्त",
+        "ar": "إسهال",
+        "ru": "понос",
+        "tr": "ishal"
+      },
+      "ex": {
+        "ko": "그는 설사 때문에 힘들어요.",
+        "en": "He is having trouble because of diarrhea."
+      },
+      "qa": {
+        "gen": "@cf/openai/gpt-oss-120b",
+        "judges": [
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+          "qwen/qwen3.8-27b"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 14678
+    },
+    {
+      "word": "따분하다",
+      "pos": "adj",
+      "pron": "따분하다",
+      "romaja": "ttabunhada",
+      "topik": 2,
+      "conj": "하",
+      "ipa": "t͈abunhada",
+      "gl": {
+        "vi": "buồn chán",
+        "en": "boring",
+        "es": "aburrido",
+        "pt": "entediante",
+        "fr": "ennuyeux",
+        "de": "langweilig",
+        "id": "membosankan",
+        "th": "น่าเบื่อ",
+        "zh": "无聊",
+        "ja": "退屈",
+        "ko": "지루함",
+        "hi": "उबाऊ",
+        "ar": "ممل",
+        "ru": "скучный",
+        "tr": "sıkıcı"
+      },
+      "ex": {
+        "ko": "오늘 수업이 너무 따분해요.",
+        "en": "Today's class is very boring."
+      },
+      "exForm": "따분해요",
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 15670
+    }
+  ]
+}
