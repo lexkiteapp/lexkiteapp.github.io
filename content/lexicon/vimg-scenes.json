@@ -2366,6 +2366,18 @@
    "v": "e6",
    "by": "@cf/openai/gpt-oss-120b"
   },
+  "aesthetical#adj": {
+   "ex": "There are modern underground facilities for aesthetical reasons.",
+   "ps": "a woman gazes happily at a colorful painting while a plain white wall stands beside it",
+   "sc": "a woman gazes happily at a colorful painting while a plain white wall stands beside it",
+   "check": "Is someone admiring a visually pleasing artwork?",
+   "cap": "a person admiring a bright painting next to a blank wall",
+   "key": "colorful painting with vivid shapes; plain white wall",
+   "who": 1,
+   "draw": 4,
+   "v": "e6",
+   "by": "openai/gpt-oss-120b"
+  },
   "affair#n": {
    "ex": "The wedding was a small family affair.",
    "ps": "a man and a woman sit at a small table with a cake, smiling together",
@@ -5543,6 +5555,18 @@
    "by": "@cf/openai/gpt-oss-120b",
    "tries": 3,
    "refix": 2
+  },
+  "archeological#adj": {
+   "ex": "The state has a number of archeological sites.",
+   "ps": "an ancient clay pot half buried in earth next to a shiny plastic cup on a plain surface",
+   "sc": "an ancient clay pot half buried in earth next to a shiny plastic cup on a plain surface",
+   "check": "Is there an old earthen vessel that looks like it belongs in a dig site?",
+   "cap": "ancient pot beside modern cup on a simple table",
+   "key": "ancient clay pot half buried in earth; shiny plastic cup",
+   "who": 0,
+   "draw": 4,
+   "v": "e6",
+   "by": "openai/gpt-oss-120b"
   },
   "archeologist#n": {
    "ex": "He works as an archeologist.",
@@ -22565,6 +22589,19 @@
    "who": 1,
    "by": "openai/gpt-oss-120b"
   },
+  "dadaism#n": {
+   "ex": "Dadaism began in central Europe, in Berlin and Zurich.",
+   "ps": "a man paints a large canvas with chaotic colorful scribbles while a woman watches puzzled",
+   "sc": "a man paints a large canvas with chaotic colorful scribbles while a woman watches puzzled",
+   "check": "Is the artwork shown intentionally chaotic and lacking traditional beauty?",
+   "cap": "a painter creates a chaotic artwork as a viewer looks confused",
+   "key": "a canvas covered with random mismatched shapes and colors; the painter's playful expression",
+   "who": 2,
+   "draw": 4,
+   "v": "e6",
+   "by": "openai/gpt-oss-120b",
+   "tries": 2
+  },
   "daddy#n": {
    "ex": "I don't have a daddy.",
    "ps": "a man sits on a couch holding a small child on his lap, smiling",
@@ -33246,6 +33283,18 @@
    "by": "@cf/openai/gpt-oss-120b",
    "up": "e4"
   },
+  "evenhanded#adj": {
+   "ex": "We expect an evenhanded decision from the referee.",
+   "ps": "a man with a blindfold holds a wooden gavel upright, standing alone",
+   "sc": "a man with a blindfold holds a wooden gavel upright, standing alone",
+   "check": "Is the person blindfolded, suggesting they are treating everyone without bias?",
+   "cap": "a blindfolded man holding a wooden gavel",
+   "key": "a blindfold covering the eyes; a wooden gavel held upright",
+   "who": 1,
+   "draw": 4,
+   "v": "e6",
+   "by": "openai/gpt-oss-120b"
+  },
   "evening class#n": {
    "ex": "She is taking an evening class in Spanish at the local college.",
    "ps": "a man and a woman sit at desks in a room while a starry sky is visible through a window",
@@ -36492,6 +36541,18 @@
    "draw": 4,
    "v": "e6",
    "by": "@cf/openai/gpt-oss-120b"
+  },
+  "firebrick#n": {
+   "ex": "A small forge can even be carved out of a single soft firebrick.",
+   "ps": "a red rectangular firebrick sits inside a glowing orange furnace, flames licking its sides",
+   "sc": "a red rectangular firebrick sits inside a glowing orange furnace, flames licking its sides",
+   "check": "Is the brick staying intact while surrounded by intense flames?",
+   "cap": "a red brick unchanged inside a glowing furnace",
+   "key": "a red rectangular brick; surrounding orange flames in a furnace",
+   "who": 0,
+   "draw": 5,
+   "v": "e6",
+   "by": "openai/gpt-oss-120b"
   },
   "firehouse#n": {
    "ex": "There are three separate firehouses.",
@@ -65834,6 +65895,18 @@
    "tries": 3,
    "refix": 2
   },
+  "pathogenic#adj": {
+   "ex": "Some can be pathogenic for fish.",
+   "ps": "a small gray fish with many red spots swims next to a clear healthy fish",
+   "sc": "a small gray fish with many red spots swims next to a clear healthy fish",
+   "check": "Is one fish covered in red spots while the other looks healthy?",
+   "cap": "two fish side by side, one with red spots, one without",
+   "key": "a fish covered in many red spots; a fish with smooth clear skin",
+   "who": 0,
+   "draw": 5,
+   "v": "e6",
+   "by": "openai/gpt-oss-120b"
+  },
   "pathology#n": {
    "ex": "The pathology report confirmed the diagnosis of early stage cancer.",
    "ps": "a man peers into a microscope at a slide showing strange cells",
@@ -84561,15 +84634,17 @@
   },
   "slanderous#adj": {
    "ex": "Yet, slanderous talk took place.",
-   "ps": "a man with a megaphone shouts angrily at a woman who looks upset",
-   "sc": "a man with a megaphone shouts angrily at a woman who looks upset",
-   "check": "Is one person saying false harmful words to the other?",
-   "cap": "a man with a megaphone shouting at an upset woman",
-   "key": "a megaphone in the man's hand; the woman's upset facial expression",
+   "ps": "a man with an angry face points at a sad woman while shouting",
+   "sc": "a man with an angry face points at a sad woman while shouting",
+   "check": "Is a person speaking false and harmful words about another person?",
+   "cap": "an angry man pointing at a distressed woman",
+   "key": "an angry man pointing at a sad woman; the man's shouting posture",
    "who": 2,
    "draw": 4,
    "v": "e6",
-   "by": "openai/gpt-oss-120b"
+   "by": "openai/gpt-oss-120b",
+   "tries": 3,
+   "refix": 2
   },
   "slang#n": {
    "ex": "What's your favorite slang expression?",

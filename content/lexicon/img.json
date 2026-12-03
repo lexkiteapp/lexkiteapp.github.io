@@ -5019,6 +5019,32 @@
    "b": "41884971574",
    "repo": "m4"
   },
+  "aesthetical#adj": {
+   "h": "6bedef8f65874195",
+   "url": "https://media.lexkite.com/vimg/6bedef8f65874195.webp",
+   "alt": "aesthetical",
+   "sv": "s1",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "kind": "scene",
+   "src": {
+    "tier": "ai",
+    "lic": "own",
+    "by": "Lexkite"
+   },
+   "q": {
+    "score": 0.347,
+    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "conf": 90,
+    "tries": 1
+   },
+   "ph": "9e9fe1d0c64a682d",
+   "at": "2026-12-03",
+   "b": "47000139198",
+   "repo": "m4"
+  },
   "affair#n": {
    "h": "ed4c2068ed39715a",
    "url": "https://media.lexkite.com/vimg/ed4c2068ed39715a.webp",
@@ -11832,6 +11858,33 @@
    "ph": "b496c9d9c3d8c171",
    "at": "2026-11-06",
    "b": "42129689900",
+   "repo": "m4"
+  },
+  "archeological#adj": {
+   "h": "51d46d09b30b1667",
+   "url": "https://media.lexkite.com/vimg/51d46d09b30b1667.webp",
+   "alt": "archeological",
+   "sv": "s1",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "kind": "scene",
+   "bg": "alpha",
+   "src": {
+    "tier": "ai",
+    "lic": "own",
+    "by": "Lexkite"
+   },
+   "q": {
+    "score": 0.318,
+    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "conf": 100,
+    "tries": 1
+   },
+   "ph": "bbb8c4c7c66a6898",
+   "at": "2026-12-03",
+   "b": "47000139198",
    "repo": "m4"
   },
   "archeologist#n": {
@@ -73388,6 +73441,32 @@
    "b": "41348854493",
    "repo": "m4"
   },
+  "evenhanded#adj": {
+   "h": "4a68c4c19f2431eb",
+   "url": "https://media.lexkite.com/vimg/4a68c4c19f2431eb.webp",
+   "alt": "evenhanded",
+   "sv": "s1",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "kind": "scene",
+   "src": {
+    "tier": "ai",
+    "lic": "own",
+    "by": "Lexkite"
+   },
+   "q": {
+    "score": 0.336,
+    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "conf": 100,
+    "tries": 1
+   },
+   "ph": "afe5d894c299199c",
+   "at": "2026-12-03",
+   "b": "47000139198",
+   "repo": "m4"
+  },
   "evening class#n": {
    "h": "2d4215afbca278f4",
    "url": "https://media.lexkite.com/vimg/2d4215afbca278f4.webp",
@@ -80759,6 +80838,32 @@
    },
    "at": "2026-10-24",
    "b": "40077252813"
+  },
+  "firebrick#n": {
+   "h": "dbfdd2fd59098f67",
+   "url": "https://media.lexkite.com/vimg/dbfdd2fd59098f67.webp",
+   "alt": "firebrick",
+   "sv": "s1",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "kind": "scene",
+   "src": {
+    "tier": "ai",
+    "lic": "own",
+    "by": "Lexkite"
+   },
+   "q": {
+    "score": 0.326,
+    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "conf": 80,
+    "tries": 1
+   },
+   "ph": "afc3901a1ccc6df1",
+   "at": "2026-12-03",
+   "b": "47000139198",
+   "repo": "m4"
   },
   "firefighter#n": {
    "h": "a86bf01943268a44",
@@ -109902,6 +110007,32 @@
    "ph": "b90446489bd8f8fb",
    "at": "2026-11-04",
    "b": "41775450761",
+   "repo": "m4"
+  },
+  "invent#v": {
+   "h": "775282c53d35b491",
+   "url": "https://media.lexkite.com/vimg/775282c53d35b491.webp",
+   "alt": "invent",
+   "sv": "s1",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "kind": "scene",
+   "src": {
+    "tier": "ai",
+    "lic": "own",
+    "by": "Lexkite"
+   },
+   "q": {
+    "score": 0.371,
+    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "conf": 90,
+    "tries": 2
+   },
+   "ph": "ac9d9a7e2d04e4c3",
+   "at": "2026-12-03",
+   "b": "47000139198",
    "repo": "m4"
   },
   "invention#n": {
@@ -141138,6 +141269,32 @@
    "b": "43135969681",
    "repo": "m4"
   },
+  "outdistance#v": {
+   "h": "52cfdb7668b9381e",
+   "url": "https://media.lexkite.com/vimg/52cfdb7668b9381e.webp",
+   "alt": "outdistance",
+   "sv": "s1",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "kind": "scene",
+   "src": {
+    "tier": "ai",
+    "lic": "own",
+    "by": "Lexkite"
+   },
+   "q": {
+    "score": 0.298,
+    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "conf": 100,
+    "tries": 4
+   },
+   "ph": "b8b8c7473cb02778",
+   "at": "2026-12-03",
+   "b": "47000139198",
+   "repo": "m4"
+  },
   "outdoor#adj": {
    "h": "2c2d81f5a427a238",
    "url": "https://media.lexkite.com/vimg/2c2d81f5a427a238.webp",
@@ -145753,6 +145910,33 @@
    "ph": "e131336692ceced8",
    "at": "2026-11-04",
    "b": "41775450761",
+   "repo": "m4"
+  },
+  "pathogenic#adj": {
+   "h": "6c18408a4d8b9b4d",
+   "url": "https://media.lexkite.com/vimg/6c18408a4d8b9b4d.webp",
+   "alt": "pathogenic",
+   "sv": "s1",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "kind": "scene",
+   "bg": "alpha",
+   "src": {
+    "tier": "ai",
+    "lic": "own",
+    "by": "Lexkite"
+   },
+   "q": {
+    "score": 0.301,
+    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "conf": 100,
+    "tries": 1
+   },
+   "ph": "b8c6c73b3ac4c133",
+   "at": "2026-12-03",
+   "b": "47000139198",
    "repo": "m4"
   },
   "pathology#n": {
@@ -158748,6 +158932,32 @@
    "ph": "e1929acc9a33ce69",
    "at": "2026-11-04",
    "b": "41821221567",
+   "repo": "m4"
+  },
+  "productivity#n": {
+   "h": "a2590c5b1475d154",
+   "url": "https://media.lexkite.com/vimg/a2590c5b1475d154.webp",
+   "alt": "productivity",
+   "sv": "s1",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "kind": "scene",
+   "src": {
+    "tier": "ai",
+    "lic": "own",
+    "by": "Lexkite"
+   },
+   "q": {
+    "score": 0.342,
+    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "conf": 90,
+    "tries": 1
+   },
+   "ph": "bec09489b1c3c3cf",
+   "at": "2026-12-03",
+   "b": "47000139198",
    "repo": "m4"
   },
   "profession#n": {
@@ -219804,6 +220014,32 @@
    "ph": "bfb0c2b2c383ccc9",
    "at": "2026-11-03",
    "b": "41615420488",
+   "repo": "m4"
+  },
+  "vital signs#n": {
+   "h": "7dfee7a54a026c7e",
+   "url": "https://media.lexkite.com/vimg/7dfee7a54a026c7e.webp",
+   "alt": "vital signs",
+   "sv": "s1",
+   "fmt": [
+    "webp",
+    "avif"
+   ],
+   "kind": "scene",
+   "src": {
+    "tier": "ai",
+    "lic": "own",
+    "by": "Lexkite"
+   },
+   "q": {
+    "score": 0.281,
+    "vision": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "conf": 90,
+    "tries": 1
+   },
+   "ph": "bab16052adc6c68f",
+   "at": "2026-12-03",
+   "b": "47000139198",
    "repo": "m4"
   },
   "vital#adj": {
