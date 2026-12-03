@@ -74,7 +74,7 @@
     },
     async set(key, value) {
       if (hasChrome) return chrome.storage.local.set({ [key]: value });
-      if (key === 'cards') try { localStorage.setItem(PREFIX + 'nc', Object.keys(value || {}).length); } catch (e) { /* route-skel.mjs */ }
+      if (key === 'cards') try { localStorage.setItem(PREFIX + 'nc', '' + Object.keys(value || {}).length); } catch (e) { /* route-skel.mjs */ }
       if (isBig(key)) { try { await idbDo('readwrite', st => st.put(value, PREFIX + key)); localStorage.removeItem(PREFIX + key); return; } catch (e) { /* không có IndexedDB → localStorage */ } }
       try { localStorage.setItem(PREFIX + key, JSON.stringify(value)); }
       catch (e) {

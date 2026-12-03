@@ -74,7 +74,7 @@ if (!/!document\.querySelector\('#lkHero,#lkPath,#lkDict,#lkMe,#lkRv'\)\) skel/.
   { const w = page('m-en.js', '#/me', { 'lk.ux1': '0', 'lk.cfg': '{}' }); await wait(); if (w.document.querySelector('#lkMe') || w.__lkSk) bad.push('me: ux1 tắt → không khung'); }
   { const w = page('r-en.js', '#/review', {}, '<main id="view"><div class="study-top lk-exitbar" data-lkph>x</div><div class="skel-page lk-ph"></div></main>'), d = w.document;
     if (!d.querySelector('[data-lkph]') || d.querySelector('.lk-ph') || !d.querySelector('#lkRv')) bad.push('review: giữ thanh thoát data-lkph, thay khung chờ .lk-ph bằng thẻ'); }
-  { const st = rd('web/js/core.js'); if (!st.includes("if (key === 'cards') try { localStorage.setItem(PREFIX + 'nc'")) bad.push('core.js Store.set phải ghi gợi ý số thẻ <tiền tố>nc'); }
+  { const st = rd('web/js/core.js'); if (!st.includes("if (key === 'cards') try { localStorage.setItem(PREFIX + 'nc', '' +")) bad.push('core.js Store.set phải ghi gợi ý số thẻ <tiền tố>nc'); }
   const dm = html.match(/<script>\/\* #\/dict\[\/từ\] mở thẳng[\s\S]*?<\/script>/);
   if (dm) { const ld = url => { const w = new jsdom.JSDOM('<head></head><body><main id="view"></main></body>', { url, runScripts: 'outside-only' }).window; const wr = []; w.document.write = x => wr.push(x); w.eval(dm[0].replace(/^<script>/, '').replace(/<\/script>$/, '')); return wr.map(x => (x.match(/src=([^>\s]+)/) || [])[1]).filter(Boolean); };
     const eq = (a, b, m) => { if (JSON.stringify(a) !== JSON.stringify(b)) bad.push(`route-skel nạp ${m}: ${JSON.stringify(a)} ≠ ${JSON.stringify(b)}`); };
