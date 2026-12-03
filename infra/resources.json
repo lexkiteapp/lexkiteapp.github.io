@@ -1259,6 +1259,8 @@
         "d1-backup.yml",
         "code-bundle.yml",
         "release-archive.yml",
+        "code-mirror.yml",
+        "gitlab.com",
         "scripts/ops/rollback-pages.sh",
         "scripts/ops/pages-rollback.mjs",
         "scripts/ops/smoke.mjs",
