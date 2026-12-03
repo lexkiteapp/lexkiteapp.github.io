@@ -1,4 +1,4 @@
-/* 🇪🇸🇫🇷 Luyện định dạng DELE/SIELE (#/practice/esx, spanish-exam-w5.md) · DELF/DALF (#/practice/frx, french-course.md W5): MỘT engine, bảng TX theo tl: 6 cấp (A1–C2) × 2 đề × 4 phần: Đọc & dùng ngôn ngữ (điền từ), Nghe (chép), Viết, Nói.
+/* 🇪🇸🇫🇷🇧🇷 Luyện định dạng DELE/SIELE (#/practice/esx, spanish-exam-w5.md) · DELF/DALF (#/practice/frx, french-course.md W5) · Celpe-Bras (#/practice/ptx, portuguese-course.md): MỘT engine, bảng TX theo tl: 6 cấp (A1–C2) × 2 đề × 4 phần: Đọc & dùng ngôn ngữ (điền từ), Nghe (chép), Viết, Nói.
  * Câu của người viết thật từ Tatoeba (CC BY 2.0 FR, ghi công từng câu); consigna + rubric tự viết. KHÔNG phải đề thi chính thức; điểm là ước lượng luyện tập.
  * Khung Stitch có sẵn dùng chung với js/espr.js qua App.esQ / esFoot / esEnd (không CSS mới). Dữ liệu tải lười: cpack/<tl>/x-<cấp>.js + x-ui-<ngôn ngữ>.js (scripts/target/exam-es-lib.mjs, bảng EXT). */
 (function () {
@@ -14,6 +14,11 @@
       note: a => t('Cẩn thận dấu (é, è, ç…): {a}', { a }), name: () => t('Luyện định dạng DELF/DALF'),
       score: (d, p, pct) => d.rl ? { n: Math.round(pct * d.rl.partMax / 100), b: '' } : null, // mỗi phần /25 (quy tắc chung DELF/DALF), ước lượng từ %
       groups: r => PARTS.map(p => r[p]), pass: (d, g) => { const r = d.rl; if (!r) return null; const n = g.map(x => x * r.partMax / 100); return n.reduce((a, b) => a + b, 0) >= r.passTotal && n.every(x => x >= r.partMin); } },
+    // pt (portuguese-course.md W5/W7): định dạng tham chiếu Celpe-Bras pt-BR, gói ngoài cpack (App.ptX → web/packs/tl/pt/drill); sp = { written, oral } và thang/quy tắc chưa xác minh (rl null) → không phán đạt, chỉ %
+    pt: { key: 'lk.pt.x', route: '#/practice/ptx', G: 'PTX', lang: 'pt', acc: 'pt-BR', xp: () => App.ptX, XL: {}, rub: /[^a-z' -]+/g, dict: /[^a-z' -]+/g,
+      note: a => t('Cẩn thận dấu (ã, ç, é…): {a}', { a }), name: () => t('Luyện định dạng Celpe-Bras'),
+      score: (d, p, pct) => d.rl ? { n: Math.round(pct * d.rl.partMax / 100), b: '' } : null,
+      groups: r => [(r.rd + r.ls + r.wr) / 3, r.sp], pass: () => null }, // Celpe-Bras: phần viết/đọc/nghe tích hợp + phần nói
   };
   let C = TX.es, XP = null;
   const ls = (k, v) => { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { /* riêng tư */ } return null; };
@@ -43,7 +48,7 @@
     const st = stats();
     view.innerHTML = `<div class="page-head"><div><h1>${esc(u('ti'))}</h1><p class="muted" dir="auto">${esc(u('sub'))}</p></div></div>` + AV().map(lv => {
       const d = dat(lv), sp = d.sp, au = [...new Set(d.e.flatMap(e => e.c.map(x => x[4]).concat(e.l.map(x => x[2]))))].join(', ');
-      const fmt = [['rd', 'read'], ['wr', 'write'], ['ls', 'listen'], ['sp', 'speak']].map(([p, k]) => `${u(p)}${sp[k].min ? ' ' + u('mn', { n: sp[k].min }) : ''}${sp[k].tareas ? ' (' + u('tk', { n: sp[k].tareas }) + ')' : ''}`).join(' · ');
+      const fmt = [['rd', 'read'], ['wr', 'write'], ['ls', 'listen'], ['sp', 'speak']].map(([p, k]) => { const q = sp[k] || {}; return `${u(p)}${q.min ? ' ' + u('mn', { n: q.min }) : ''}${q.tareas ? ' (' + u('tk', { n: q.tareas }) + ')' : ''}`; }).join(' · '); // pt: sp chia written/oral, không có read/… → chỉ tên phần
       return `<section class="card" id="x-${lv}"><div class="row between"><h3 style="margin:0">${lv}</h3><span class="chip">${esc(u('pr'))}</span></div><p class="small muted" dir="auto">${esc(fmt)}</p>` + d.e.map((ex, i) => {
         const r = (st[lv] || {})[i + 1] || {};
         return `<div style="margin-top:.6rem"><b>${esc(u('ex', { n: i + 1 }))}</b><div class="row">${PARTS.map(p => `<a class="btn ${typeof r[p] === 'number' ? '' : 'primary'}" href="${href(lv, i + 1, p)}">${esc(u(p))}${typeof r[p] === 'number' ? ` · ${r[p]}%` : ''}</a>`).join('')}</div>${summary(lv, i + 1, d)}</div>`;
@@ -125,7 +130,7 @@
   }
 
   const AV = () => LVS.filter(l => XP.lv[l] || C.XL[l]); // cấp đã có gói đề (fr: chỉ sau khi CI dựng nguồn Tatoeba và thêm dòng vào App.frX)
-  App.esexam = async function (lv, e, p, tl) { // #/practice/esx|frx[?lv=A1&e=1&p=rd|ls|wr|sp] (study.js MODES.esx / MODES.frx); không có lv → danh sách đề
+  App.esexam = async function (lv, e, p, tl) { // #/practice/esx|frx|ptx[?lv=A1&e=1&p=rd|ls|wr|sp] (study.js MODES.esx / MODES.frx); không có lv → danh sách đề
     C = TX[tl] || TX.es; XP = C.xp(); const tok = App.routeToken(), av = AV();
     view.innerHTML = `<div class="card" role="status">${esc(t('Đang tải…'))}</div>`;
     const bad = () => { view.innerHTML = `<div class="card">${esc(t('Không tải được bài. Kiểm tra mạng rồi thử lại.'))}</div>`; };

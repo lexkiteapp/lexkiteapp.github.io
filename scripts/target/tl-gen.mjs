@@ -22,6 +22,16 @@ export async function jlptCands(get = u => fetch(u).then(r => { if (!r.ok) throw
   }
   return out;
 }
+// Danh sách 5 800 từ cơ bản tiếng Hàn (Wiktionary ko, phụ lục 자주 쓰이는 한국어 낱말 5800 – lấy từ 국립국어원 한국어 학습용 어휘 목록), theo tần suất giảm dần;
+// đã là mục từ (động/tính từ dạng …다) → ứng viên đứng TRƯỚC FrequencyWords (phụ đề tách theo 어절, quy lemma kém: run 12×300 bỏ sót 오다/먹다/집/학교).
+const KO_BASIC = { name: 'Wiktionary (ko) – 부록:자주 쓰이는 한국어 낱말 5800 (국립국어원 한국어 학습용 어휘) + FrequencyWords ko_full', url: 'https://ko.wiktionary.org/w/index.php?title=' + encodeURIComponent('부록:자주_쓰이는_한국어_낱말_5800') + '&action=raw', license: 'CC BY-SA 4.0 (Wiktionary) – chỉ dùng danh sách/thứ hạng để chọn từ; ghi công trong spec' };
+/** [{ form, rank, lemma? }] – 5 800 từ cơ bản trước (lemma: true → gen.mjs không bóc tiểu từ/không tra kaikki), rồi FrequencyWords ko_full; trùng chữ → giữ lần đầu. */
+export async function koCands(get = u => fetch(u).then(r => { if (!r.ok) throw new Error('ko cands ' + r.status + ' ' + u); return r.text(); })) {
+  const out = [], seen = new Set(), push = (form, lemma) => { if (!form || seen.has(form)) return; seen.add(form); out.push({ form, rank: out.length + 1, ...(lemma ? { lemma: true } : {}) }); };
+  for (const m of (await get(KO_BASIC.url)).matchAll(/^:\s*\[\[([^\]|#]+)/gm)) push(m[1].trim(), true);
+  for (const l of (await get(FW('ko', 'ko_full').url)).split('\n')) push(l.split(' ')[0].trim(), false);
+  return out;
+}
 export const TL_GEN = {
   pt: {
     variant: 'pt-BR', lang: 'Brazilian Portuguese', short: 'Portuguese', exLevel: 'A1–A2 (B1 only if the word itself is B1+)', level: 'A1–B2 (CAPLE)', source: FW('pt_br', 'pt_br_50k'), kaikki: 'Portuguese', one: /^[aeéoà]$/, lt: 'pt-BR',
@@ -60,7 +70,7 @@ export const TL_GEN = {
   // Ứng viên W1 = danh sách từ học tiếng Hàn của Viện Quốc ngữ (국립국어원 한국어 학습용 어휘 목록, cấp A/B/C – chỉ đối chiếu cấp) + FrequencyWords ko làm thứ hạng phụ
   // (OpenSubtitles tách theo 어절 → 책을/먹었어요 quy về lemma bằng kaikki trước khi tốn ai-pool); one = từ 1 âm tiết (집, 물, 책…) hợp lệ.
   ko: {
-    variant: 'ko-KR', lang: 'standard Seoul Korean (pyojuneo)', short: 'Korean', exLevel: 'TOPIK I (levels 1–2; higher only if the word itself is higher), polite 해요체 ending in 요', level: 'TOPIK 1–6 (A1–C2)', source: FW('ko', 'ko_full'), kaikki: 'Korean', one: /^[\uac00-\ud7a3]$/u,
+    variant: 'ko-KR', lang: 'standard Seoul Korean (pyojuneo)', short: 'Korean', exLevel: 'TOPIK I (levels 1–2; higher only if the word itself is higher), polite 해요체 ending in 요', level: 'TOPIK 1–6 (A1–C2)', source: KO_BASIC, cands: koCands, kaikki: 'Korean', one: /^[\uac00-\ud7a3]$/u,
     // strip: tiểu từ dính sau danh từ (우리가 → 우리, 학교에서 → 학교) – gen.mjs chỉ bóc khi GỐC cũng là dạng đứng riêng trong 50k dạng đầu (không cắt nhầm 고양이 → 고양, 아이 → 아)
     strip: /(이|가|은|는|을|를|에|에서|에게|한테|께|의|도|만|와|과|랑|이랑|하고|로|으로|부터|까지|처럼|보다)$/u,
     ipa: 'broad Seoul IPA of the STANDARD pronunciation (pyojun bareum, after liaison/nasalisation/tensing): plain stops k t p tɕ (voiced ɡ d b dʑ between voiced sounds), tense k͈ t͈ p͈ s͈ t͈ɕ, aspirated kʰ tʰ pʰ tɕʰ, ㅅ before i/y = ɕ, ㄹ = ɾ (l in coda or doubled), unreleased codas k̚ t̚ p̚, vowels a ɛ ʌ e o u ɯ i, ㅚ = we, ㅟ = ɥi, ㅢ = ɰi, no syllable dots',
