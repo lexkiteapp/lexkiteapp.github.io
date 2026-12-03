@@ -85,6 +85,7 @@ ok(hash() === '#/welcome/setup?s=goal' && $('[data-track=toeic]:is([aria-pressed
 click($('#obNext')); await tick();
 w.document.dispatchEvent(new w.KeyboardEvent('keydown', { key: 'Escape', bubbles: true })); await until(() => /s=goal/.test(hash())); await tick();
 ok(/s=goal/.test(hash()) && $('[role=progressbar][aria-valuenow="1"]'), 'Esc lùi 1 bước');
+await go('#/welcome/setup?s=level'); await until(() => $('[data-lv]'));
 ok($('#go') && !$('#obNext') && /5/.test($('#go').textContent) && $('[role=progressbar][aria-valuenow="2"][aria-valuemax="2"]'), 'P1-11: trình độ = bước cuối luồng đầu (2/2), nút chính #go (chưa chọn trình độ → kiểm tra 5 phút)');
 await go('#/welcome/setup?s=target'); ok($('#bandT') && $('[role=progressbar][aria-valuenow="1"][aria-valuemax="3"]'), 'vào thẳng ?s=target: đúng bước (đoạn chỉnh kế hoạch 1/3), không khung chờ');
 click($('#bandT [data-v="900+"]')); await tick();
@@ -161,19 +162,22 @@ S.settings.onboarded = true; delete S.settings.placement; w.sessionStorage.remov
 
 // ---- P1-11: không bài thử trước thiết lập; mục tiêu + cường độ hỏi lại ĐÚNG 1 lần ở Hôm nay sau bài đầu, luồng chỉnh chỉ lưu 2 ô đó ----
 ok(!/FirstLesson\.run\(view/.test(app), 'không còn bài thử 60 giây trước thiết lập (không chồng 2 bài thử trên đường tới Bài 1)');
-{ const tr0 = JSON.stringify(S.settings.tracks); S.settings.onboarded = true; S.settings.planAsk = 1; S.game.xp = 0; await go('#/tests', 200); await go('#/home', 600);
-  ok($('#modal').hidden && S.settings.planAsk === 1, 'chưa có XP (chưa xong bài đầu): chưa hỏi');
-  S.game.xp = 15; await go('#/tests', 200); await go('#/home', 600);
-  ok(!$('#modal').hidden && $('#paGo') && $('#paLater') && !S.settings.planAsk, 'có XP: hỏi lại 1 lần, gỡ cờ planAsk');
+{ const mt = () => ($('#modal').hidden ? '' : $('#modalBox').textContent.trim().slice(0, 80)), shut = () => { if (!$('#modal').hidden) w.UI.closeModal(); };
+  S.settings.onboarded = true; S.settings.planAsk = 1; S.game.xp = 0; shut(); await go('#/tests', 200); await go('#/home', 1500);
+  ok(!$('#paGo') && S.settings.planAsk === 1, 'chưa có XP (chưa xong bài đầu): chưa hỏi – ' + mt());
+  shut(); S.game.xp = 15; w.UI.modal('<p>hộp khác</p>'); await go('#/tests', 200); await go('#/home', 1500);
+  ok(!$('#paGo') && S.settings.planAsk === 1, 'đang có hộp thoại khác: không chen, giữ cờ để hỏi lần sau – ' + mt());
+  shut(); await go('#/tests', 200); await go('#/home', 1500);
+  ok($('#paGo') && $('#paLater') && !S.settings.planAsk, 'có XP: hỏi lại 1 lần, gỡ cờ planAsk – ' + mt());
   click($('#paLater')); await tick(); ok($('#modal').hidden, 'Để sau: đóng hộp');
-  await go('#/tests', 200); await go('#/home', 600); ok($('#modal').hidden, 'không hỏi lần 2');
-  S.settings.exam = 'toeic'; S.settings.examTarget = '650'; S.settings.pace = 20;
+  await go('#/tests', 200); await go('#/home', 1500); ok(!$('#paGo'), 'không hỏi lần 2 – ' + mt()); shut();
+  S.settings.exam = 'toeic'; S.settings.examTarget = '650'; S.settings.pace = 20; S.settings.dailyNew = 10; const tr0 = JSON.stringify(S.settings.tracks);
   await go('#/welcome/setup?s=target', 900); await until(() => $('#bandT'));
   ok(/s=target/.test(hash()) && $('[role=progressbar][aria-valuenow="1"][aria-valuemax="3"]'), 'đã thiết lập: ?s=target mở luồng chỉnh kế hoạch, không bị đẩy về Hôm nay: ' + hash());
   click($('#bandT [data-v="850"]')); await tick(); click($('#obNext')); await tick(); click($('[data-pace="40"]')); await tick(); click($('#obNext')); await tick();
   ok($('#go') && /Lưu/.test($('#go').textContent), 'màn tóm tắt (đã thiết lập): nút Lưu');
   click($('#go')); await until(() => hash() === '#/home', 3000); await tick(300);
-  ok(hash() === '#/home' && S.settings.examTarget === '850' && S.settings.pace === 40 && S.settings.dailyNew === 20 && JSON.stringify(S.settings.tracks) === tr0 && !w.sessionStorage.getItem('lk.onbPick'), 'Lưu: chỉ đổi mục tiêu + cường độ, giữ gói/trình độ, về Hôm nay: ' + hash());
+  ok(hash() === '#/home' && S.settings.examTarget === '850' && S.settings.pace === 40 && S.settings.dailyNew === 20 && JSON.stringify(S.settings.tracks) === tr0 && !w.sessionStorage.getItem('lk.onbPick'), 'Lưu: chỉ đổi mục tiêu + cường độ, giữ gói/trình độ, về Hôm nay: ' + JSON.stringify([hash(), S.settings.exam, S.settings.examTarget, S.settings.pace, S.settings.dailyNew, JSON.stringify(S.settings.tracks) === tr0, w.sessionStorage.getItem('lk.onbPick')]));
   await go('#/welcome/setup?s=goal', 300); ok(hash() === '#/home', 'đã thiết lập: bước luồng đầu vẫn bị chuyển về Hôm nay');
 }
 
