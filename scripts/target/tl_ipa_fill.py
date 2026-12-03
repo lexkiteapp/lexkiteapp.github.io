@@ -85,8 +85,18 @@ def ipa(words):
 # g → ɡ (U+0261), y trước nguyên âm → ɥ (bán nguyên âm; espeak đôi khi in y). Lệch = ĐỎ: sửa bảng theo espeak khi espeak đúng.
 if '--pron' in sys.argv:
     PV = 'aeiouɛɔəøœɑ'
+    # pt-br: espeak in phiên âm riêng (a cuối nhẹ = æ, rr = x, i/u cuối nhẹ = y/ʊ, nguyên âm mũi = V+ŋ, lh = lj, r cụm/cuối = r, ə chêm);
+    # bảng soạn tay theo IPA chuẩn Brasil (ɐ, ʁ, i, u, Ṽ, ʎ, ɾ) → quy CẢ HAI phía về một dạng trước khi so (vẫn giữ đối lập ɾ ⟂ ʁ, ɛ ⟂ e, ɔ ⟂ o, mũi ⟂ miệng)
+    PT = [('ʎ', 'lj'), ('æ', 'ɐ'), ('[xhʁ]', 'ʁ'), ('r', 'ɾ'), ('ə', ''), ('ʊ', 'u'), ('ɪ', 'i'), ('y', 'i'), ('w', 'u'), ('j', 'i'),
+          ('([aeiouɐɛɔ]\u0303?)([iu]?)ŋ', lambda m: m.group(1) + ('' if '\u0303' in m.group(1) else '\u0303') + (m.group(2) + '\u0303' if m.group(2) else '')),
+          ('(?<=[aeiouɐɛɔ]\u0303)([iu])\u0303', '\\1'), ('(?<=[aeiouɐɛɔ])([iu])\u0303', '\\1')]
     def pn(s):
-        s = nrm(s).replace('g', 'ɡ'); return re.sub('y(?=[' + PV + '])', 'ɥ', s)
+        s = nrm(s).replace('g', 'ɡ')
+        if TL == 'pt':
+            s = unicodedata.normalize('NFD', s)
+            for a, b in PT: s = re.sub(a, b, s)
+            return s
+        return re.sub('y(?=[' + PV + '])', 'ɥ', s)
     P = json.load(open(os.path.join(ROOT, 'content', 'target', TL, 'pron.json')))['ipa']; ws = list(P)
     # Ngoại lệ ghi tay CÓ LÝ DO (như EXCEPT của conj-check): chỉ miễn khi espeak in ĐÚNG dạng sai đã ghi – espeak đổi thì lại đỏ để xem lại
     EXCEPT = {'fr': {'jeune': ('ʒøn', 'espeak-ng fr-fr đọc /ø/; chuẩn Pháp /ʒœn/ (Wiktionary fr: ʒœn) – cặp jeu/jeune là đúng đối lập ø ⟂ œ của bài'),
@@ -94,7 +104,10 @@ if '--pron' in sys.argv:
         'agneau': ('anjo', 'espeak /nj/; chuẩn /aɲo/ (Wiktionary fr)'), 'gagner': ('ɡanje', 'espeak /nj/; chuẩn /ɡaɲe/ (Wiktionary fr)'),
         'compagnie': ('kɔ̃pani', 'espeak mất /ɲ/; chuẩn /kɔ̃paɲi/ (Wiktionary fr)'), 'champignon': ('ʃɑ̃pinjɔ̃', 'espeak /nj/; chuẩn /ʃɑ̃piɲɔ̃/ (Wiktionary fr)'),
         'fils': ('fil', 'espeak nhầm với fil (sợi chỉ); fils (con trai) chuẩn /fis/ (Wiktionary fr) – cặp fils/fil của bài phụ âm cuối'),
-        'le hall': ('lə(en)hɔːl(fr)', 'espeak đổi sang tiếng Anh; chuẩn Pháp /lə ol/, h aspiré không lược âm (Wiktionary fr: hall /ol/)')}}.get(TL, {})
+        'le hall': ('lə(en)hɔːl(fr)', 'espeak đổi sang tiếng Anh; chuẩn Pháp /lə ol/, h aspiré không lược âm (Wiktionary fr: hall /ol/)')},
+        'pt': {'sol': ('sˈɔl', 'espeak pt-br không vocal hoá l cuối ở "sol" (nhưng có ở Brasil/final/azul); chuẩn Brasil /sɔw/ – đúng chủ đề final-l'),
+        'anel': ('ɐ̃nˈɛʊ', 'espeak mũi hoá a trước n+nguyên âm; chuẩn /aˈnɛw/ (Wiktionary pt) – chủ đề final-l'),
+        'olho': ('ˈɔljʊ', 'espeak đọc như động từ (eu) olho /ˈɔʎu/; danh từ olho = /ˈoʎu/ (Wiktionary pt) – chủ đề lh-nh dùng danh từ')}}.get(TL, {})
     gs = be.phonemize(ws, strip=True); bad = [(w, P[w], g) for w, g in zip(ws, gs) if pn(P[w]) != pn(g) and not (w in EXCEPT and pn(g) == pn(EXCEPT[w][0]))]
     for w in EXCEPT: print(f'⚑ ngoại lệ {w}: {EXCEPT[w][1]}')
     out = f'## IPA bài phát âm {TL} ↔ espeak-ng {C["espeak"]}: {len(ws) - len(bad)}/{len(ws)} khớp'

@@ -11,6 +11,8 @@ const strict = tl => src => x => { if (!src.ipa || !src.ipa[x]) throw new Error(
 export const TLX = {
   es: { D: 'content/target/es/', G: 'ESX', topics: PX_TOPICS, ipa: () => ipaText },
   fr: { D: 'content/target/fr/', G: 'FRX', topics: ['nasal', 'uou', 'r', 'emuet', 'eai', 'eu', 'liaison', 'semi', 'h', 'gn', 'enchain', 'final'], ipa: strict('fr') },
+  // pt (portuguese-course.md W3): bảng 'ipa' trong pron.json (soạn tay theo espeak-ng pt-br, CI đối chiếu tl_ipa_fill.py --pron); gói ra web/packs (ngoài cpack)
+  pt: { D: 'content/target/pt/', G: 'PTX', out: 'web/packs/tl/pt/', topics: ['vowels-nasal', 'open-closed', 'lh-nh', 'r-rr', 'ti-di', 'final-l', 'stress', 's-z-sound'], ipa: strict('pt') },
   // ja (japanese-course.md §4 W3): read = {chữ: [kana, cao độ NHK]} → "kana có dấu hạ ꜜ · IPA" SINH bằng ja-kana.mjs (không gõ tay); gói ra web/packs (out), không vào cpack
   ja: { D: 'content/target/ja/', G: 'JAX', out: 'web/packs/tl/ja/', topics: ['vow', 'long', 'sokuon', 'nn', 'yoon', 'pitch', 'devoice', 'tsu'],
     ipa: src => x => { const r = src.read && src.read[x]; if (!r) throw new Error(`px ja: thiếu read cho "${x}" (content/target/ja/pron.json → read)`); return `${accentKana(r[0], r[1])} · ${jaIpa(r[0])}`; } },
