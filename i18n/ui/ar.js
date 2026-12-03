@@ -572,6 +572,7 @@
 "Luyện tập":"تدريب",
 "Luyện từng kỹ năng theo đúng dạng bài của kỳ thi bạn chọn.":"تدرب على كل مهارة باستخدام أنواع المهام الحقيقية في امتحانك.",
 "Luyện viết":"تدرّب على الكتابة",
+"Luyện định dạng Celpe-Bras":"تدريب بصيغة Celpe-Bras",
 "Luyện định dạng DELE/SIELE":"تدريب بصيغة DELE/SIELE",
 "Luyện định dạng DELF/DALF":"تدريب بصيغة DELF/DALF",
 "Luôn có":"متاح دائمًا",

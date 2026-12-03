@@ -572,6 +572,7 @@
 "Luyện tập":"ฝึกฝน",
 "Luyện từng kỹ năng theo đúng dạng bài của kỳ thi bạn chọn.":"ฝึกฝนแต่ละทักษะกับประเภทงานจริงของการสอบของคุณ",
 "Luyện viết":"ฝึกเขียน",
+"Luyện định dạng Celpe-Bras":"ฝึกรูปแบบ Celpe-Bras",
 "Luyện định dạng DELE/SIELE":"ฝึกรูปแบบ DELE/SIELE",
 "Luyện định dạng DELF/DALF":"ฝึกรูปแบบ DELF/DALF",
 "Luôn có":"ใช้ได้เสมอ",

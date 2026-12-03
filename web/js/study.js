@@ -424,6 +424,7 @@
     frx: { em: '🇫🇷', get name() { return t('Luyện định dạng DELF/DALF'); }, run: (src, q) => App.need('esx').then(() => App.esexam && App.esexam(q.get('lv'), q.get('e'), q.get('p'), 'fr')) }, // luyện định dạng DELF/DALF W5 (cùng cpack/es-app/exam-ui.js, bảng TX theo tl)
     ja: { em: '🇯🇵', get name() { return t('Luyện tiếng Nhật'); }, run: (src, q) => App.need('espr').then(() => App.espr && App.espr(q.get('lv'), q.get('p'), 'ja')) }, // luyện tiếng Nhật W2b (cùng js/espr.js, bảng TLC.ja; cờ ja_course ở lối vào)
     jax: { em: '🇯🇵', get name() { return t('Luyện theo định dạng JLPT'); }, run: (src, q) => App.need('esx').then(() => App.esexam && App.esexam(q.get('lv'), q.get('e'), q.get('p'), 'ja')) }, // luyện theo định dạng JLPT N5–N1 W5 (cùng cpack/es-app/exam-ui.js, bảng TX.ja)
+    ptx: { em: '🇧🇷', get name() { return t('Luyện định dạng Celpe-Bras'); }, run: (src, q) => App.need('esx').then(() => App.esexam && App.esexam(q.get('lv'), q.get('e'), q.get('p'), 'pt')) }, // luyện định dạng Celpe-Bras pt-BR (cùng exam-ui.js, bảng TX.pt; gói web/packs/tl/pt/drill)
   };
 
   routes.practice = function (mode, query) {

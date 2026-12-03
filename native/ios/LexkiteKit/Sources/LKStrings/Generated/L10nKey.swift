@@ -1211,6 +1211,7 @@ public enum L10nKey: String, CaseIterable, Sendable {
     case revFrenchExam = "rev.frenchExam"
     case revPractiseJapanese = "rev.practiseJapanese"
     case revJapaneseExam = "rev.japaneseExam"
+    case revPortugueseExam = "rev.portugueseExam"
     case revSpanishExamHint = "rev.spanishExamHint"
     case skillListenMoTaTranh = "skill.listen.moTaTranh"
     case skillListenHoiDap = "skill.listen.hoiDap"

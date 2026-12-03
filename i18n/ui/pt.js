@@ -572,6 +572,7 @@
 "Luyện tập":"Praticar",
 "Luyện từng kỹ năng theo đúng dạng bài của kỳ thi bạn chọn.":"Pratique cada habilidade com os tipos de tarefas reais do seu exame.",
 "Luyện viết":"Praticar escrita",
+"Luyện định dạng Celpe-Bras":"Prática no formato Celpe-Bras",
 "Luyện định dạng DELE/SIELE":"Prática no formato DELE/SIELE",
 "Luyện định dạng DELF/DALF":"Prática no formato DELF/DALF",
 "Luôn có":"Sempre disponível",
