@@ -575,6 +575,7 @@
 "Luyện tập":"Alıştırma",
 "Luyện từng kỹ năng theo đúng dạng bài của kỳ thi bạn chọn.":"Sınavınızın gerçek görev türleriyle her beceriyi uygulayın.",
 "Luyện viết":"Yazma pratiği",
+"Luyện định dạng Celpe-Bras":"Celpe-Bras biçimi",
 "Luyện định dạng DELE/SIELE":"DELE/SIELE biçimi",
 "Luyện định dạng DELF/DALF":"DELF/DALF biçimi",
 "Luôn có":"Her zaman açık",

@@ -575,6 +575,7 @@
 "Luyện tập":"Üben",
 "Luyện từng kỹ năng theo đúng dạng bài của kỳ thi bạn chọn.":"Üben Sie jede Fertigkeit mit den echten Aufgabentypen Ihrer Prüfung.",
 "Luyện viết":"Schreiben üben",
+"Luyện định dạng Celpe-Bras":"Celpe-Bras-Format",
 "Luyện định dạng DELE/SIELE":"DELE/SIELE-Format",
 "Luyện định dạng DELF/DALF":"DELF/DALF-Format",
 "Luôn có":"Immer verfügbar",
