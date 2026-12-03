@@ -199,7 +199,7 @@ ${ctaBox(href, '🧠 Learn this lesson with visuals and exercises (free)', 'Open
 ${bl.map((b, i) => (i === fm ? '<h2>Common mistakes</h2>' : '') + blk(b)).join('\n')}
 ${quizHtml(l.quiz.slice(0, 3), t)}
 ${ctaBox(href, `✏️ Practise ${esc(l.en)}: ${l.quiz.length} more questions`, 'Practise in the app')}
-<nav class="pager" aria-label="Previous / next lesson">${prev ? `<a rel="prev" href="/en/grammar/${prev.id}">← ${esc(prev.en)}</a>` : '<span></span>'}${next ? `<a rel="next" href="/en/grammar/${next.id}">${esc(next.en)} →</a>` : ''}</nav>
+<nav class="pager" data-lmx aria-label="Previous / next lesson">${prev ? `<a rel="prev" href="/en/grammar/${prev.id}">← ${esc(prev.en)}</a>` : '<span></span>'}${next ? `<a rel="next" href="/en/grammar/${next.id}">${esc(next.en)} →</a>` : ''}</nav>
 ${related(relatedOf(G, l, y => y.unit === l.unit, 4), gCard)}
 ${extBox('en', 'grammar')}
 ${pwaBox('en', 'grammar')}</article>`;
@@ -243,7 +243,7 @@ ${pairs.length ? `<h2>Minimal pairs</h2><p>Each pair differs by one sound only �
 ${(x.sentences || []).length ? `<h2>Practice sentences</h2><ul class="uses">${x.sentences.map(z => `<li lang="en">${esc(t(z))}</li>`).join('')}</ul>` : ''}
 ${quizHtml((x.quiz || []).slice(0, 3), t)}
 ${ctaBox(href, `🗣️ Record yourself saying ${esc(x.ipa)} words`, 'Practise in the app')}
-<nav class="pager" aria-label="Previous / next sound">${prev ? `<a rel="prev" href="/en/pronunciation/${slugP(prev)}">← ${esc(nameP(prev))}</a>` : '<span></span>'}${next ? `<a rel="next" href="/en/pronunciation/${slugP(next)}">${esc(nameP(next))} →</a>` : ''}</nav>
+<nav class="pager" data-lmx aria-label="Previous / next sound">${prev ? `<a rel="prev" href="/en/pronunciation/${slugP(prev)}">← ${esc(nameP(prev))}</a>` : '<span></span>'}${next ? `<a rel="next" href="/en/pronunciation/${slugP(next)}">${esc(nameP(next))} →</a>` : ''}</nav>
 ${related(relatedPron(P, x), pCard)}
 ${extBox('en', 'pron')}
 ${pwaBox('en', 'pron')}</article>`;
