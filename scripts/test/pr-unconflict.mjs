@@ -7,7 +7,8 @@
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
 import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path';
-import { holdForQueue, QUEUE_PAUSE, plan, dedupeLines, pick, MAX, mergeEntries, regenCmds, merge3, retryable, rateWait } from '../pr-unconflict.mjs';
+import { holdForQueue, QUEUE_PAUSE, plan, dedupeLines, pick, MAX, mergeEntries, mergeArrayLine, regenCmds, merge3, retryable, rateWait } from '../pr-unconflict.mjs';
+import { formatRegistry, REGISTRIES } from '../lib/fmt-registry.mjs';
 // 12/11: một lần GitHub 503 từng làm chết cả lượt (không PR nào được gỡ) → 5xx/429 thử lại, 4xx ném ngay.
 assert.ok(retryable(503) && retryable(502) && retryable(429), '5xx/429 phải thử lại');
 assert.ok(!retryable(404) && !retryable(422) && !retryable(401), '4xx không thử lại');
@@ -23,6 +24,21 @@ assert.equal(plan(['web/js/i18n/en.js']), null);
 assert.equal(mergeEntries('a\n<<<<<<< HEAD\n"x":"1",\n=======\n"y":"2",\n"x":"1",\n>>>>>>> m\nz'), 'a\n"x":"1",\n"y":"2",\nz', 'giữ mục cả hai phía, bỏ dòng trùng');
 assert.equal(mergeEntries('<<<<<<< HEAD\n    call: \'call\', // gọi\n||||||| base\n=======\n    // dẫn\n    say: [\'say\'],\n>>>>>>> m'), "    call: 'call', // gọi\n    // dẫn\n    say: ['say'],", 'registry + diff3');
 assert.equal(mergeEntries('<<<<<<< HEAD\n  const x = 1;\n=======\n  y: 2,\n>>>>>>> m'), null, 'khối có mã thường → người gỡ');
+// 3/12 (#2859): hai PR cùng thêm tệp vào MỘT mục bundles.js → trước đây sinh 2 dòng `writing:` (fmt-stable ném "trùng khóa"). Giờ gộp phần tử, một dòng.
+{ const W = a => `    writing: [${a.map(x => `'${x}'`).join(', ')}],`;
+  const base = W(['a.js', 'm6.js', 't1.js', 'x10.js', 'g.js']), pr = W(['a.js', 'm6.js', 'm7.js', 't1.js', 'x10.js', 'x11.js', 'g.js']), main = W(['a.js', 'm6.js', 't1.js', 't1b.js', 'x10.js', 'g.js']);
+  const want = W(['a.js', 'm6.js', 'm7.js', 't1.js', 't1b.js', 'x10.js', 'x11.js', 'g.js']);
+  assert.equal(mergeArrayLine(pr, main, base), want, 'mảng: main + phần PR thêm, đúng vị trí');
+  assert.equal(mergeArrayLine(W(['a.js']), W(['a.js', 'b.js', 'c.js']), W(['a.js', 'b.js'])), W(['a.js', 'c.js']), 'PR xoá phần tử so với gốc → bỏ');
+  assert.equal(mergeArrayLine("    x: 'a',", "    x: 'b',", "    x: 'c',"), null, 'không phải mảng → người gỡ');
+  const conflict = `self.g = 1;\ng.LK_BUNDLES = {\n    mock: ['m.js'],\n<<<<<<< HEAD\n${pr}\n||||||| base\n${base}\n=======\n${main}\n>>>>>>> real/main\n    zz: ['z.js'],\n};`;
+  const got = mergeEntries(conflict);
+  assert.equal((got.match(/^\s*writing:/gm) || []).length, 1, 'một dòng writing: duy nhất');
+  assert.ok(got.includes(want), 'dòng writing: đã gộp đủ phần tử hai phía');
+  const reg = REGISTRIES.find(r => r.file === 'web/js/bundles.js');
+  assert.doesNotThrow(() => formatRegistry(got, reg), 'fmt-stable (formatRegistry) không còn ném trùng khóa');
+  assert.equal(mergeEntries(`<<<<<<< HEAD\n    w: 'a',\n=======\n    w: 'b',\n>>>>>>> m`), null, 'cùng khóa, giá trị không phải mảng → người gỡ, không nhân đôi');
+}
 assert.deepEqual(merge3({ a: 1, b: 2, c: 3 }, { a: 1, b: 9, d: 4 }, { a: 7, b: 2, c: 3, e: 5 }), { a: 7, b: 9, e: 5, d: 4 }, 'dịch: main + thay đổi của PR (sửa b, xoá c, thêm d)');
 assert.equal(merge3({ a: 1 }, { a: 2 }, { a: 3 }), null, 'hai phía sửa cùng khóa khác giá trị → người gỡ');
 assert.deepEqual(merge3({ a: 1 }, { a: 2 }, { a: 2 }), { a: 2 }, 'cùng sửa giống nhau → nhận');
