@@ -12,7 +12,7 @@
 .pr-stats{display:flex;gap:.5rem;flex-wrap:wrap;justify-content:center;margin-bottom:.8rem}.pr-stats span{padding:.35rem .75rem;border-radius:999px;background:var(--surface-2);font-weight:700}
 .pr-steps{list-style:none;padding:0;margin:0 0 .9rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:.4rem}
 .pr-steps a{display:flex;gap:.4rem;align-items:center;min-height:44px;padding:.4rem .6rem;border:1px solid var(--line);border-radius:12px;color:var(--text);text-decoration:none;font-size:.9rem}
-.pr-steps a.ok{border-color:var(--good);background:var(--good-soft,transparent)}.pr-rem{margin-top:.8rem;padding:.7rem .8rem;border-radius:12px;background:var(--surface-2);display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}
+.pr-next .pr-nxn{display:block;font-weight:600;opacity:.9;margin-top:.15rem}.pr-steps a.ok{border-color:var(--good);background:var(--good-soft,transparent)}.pr-rem{margin-top:.8rem;padding:.7rem .8rem;border-radius:12px;background:var(--surface-2);display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}
 .pr-rem p{margin:0;flex:1 1 180px}.pr-rem .btn{min-height:44px}
 .pr-save{margin-top:.9rem;padding:.9rem;border-radius:16px;border:2px solid var(--primary);background:var(--primary-soft);display:flex;gap:.7rem;align-items:center;flex-wrap:wrap}
 .pr-save svg{flex:none}.pr-save>div{flex:1 1 200px}.pr-save p{margin:.2rem 0 0}.pr-save .row{flex:1 1 100%;gap:.5rem}.pr-save .btn{min-height:44px}`;
@@ -54,7 +54,7 @@
       const nx = App.pathCurrent(), stName = m => (P.STEPS().find(x => x[0] === m) || [])[2];
       this.show({ unit: u,
         steps: P.STEPS().map(([m, em, name]) => ({ m, em, name, ok: P.stepDone(u, m), href: P.stepHref(id, m) })),
-        next: u.status === 'done' ? nx && nx.topic.id !== id && { name: nx.topic.name, emoji: nx.topic.emoji, href: P.stepHref(nx.topic.id, P.nextStep(nx)) }
+        next: u.status === 'done' ? nx && nx.topic.id !== id && { name: nx.topic.name, emoji: nx.topic.emoji, href: P.stepHref(nx.topic.id, P.nextStep(nx)), open: 1 }
           : { name: stName(P.nextStep(u)), href: P.stepHref(id, P.nextStep(u)), same: 1 } });
     },
     show(c) {
@@ -69,7 +69,7 @@
       sec.innerHTML = `<div class="pr-stats">${sk ? `<span>🔥 ${t('{n} ngày liên tiếp', { n: sk })}</span>` : ''}<span>⚡ ${t('+{xp} XP hôm nay', { xp })}</span><span>${c.unit.topic.emoji} ${t('{done}/{total} bước', { done: nOk, total: c.steps.length })}</span></div>
         ${c.title ? `<h2 style="margin:.2rem 0 .3rem;text-align:center">${esc(c.title)}</h2>` : ''}<h3 style="margin:.2rem 0 .5rem">${esc(c.unit.topic.name)}</h3>
         <ol class="pr-steps">${c.steps.map(x => `<li><a class="${x.ok ? 'ok' : ''}" href="${x.href}"><span aria-hidden="true">${x.ok ? '✅' : x.em}</span>${esc(x.name)}${x.ok ? `<span class="sr-only"> – ${t('Đã hoàn thành')}</span>` : ''}</a></li>`).join('')}</ol>
-        ${nx ? `<a class="btn primary lg block" href="${nx.href}">${nx.same ? t('Bước tiếp theo: {step}', { step: esc(nx.name) }) : `${nx.emoji} ${t('Bài mới đã mở: {name}', { name: esc(nx.name) })}`} →</a>` : `<p class="center">🏆 ${t('Bạn đã hoàn thành toàn bộ lộ trình!')}</p>`}
+        ${nx ? `<a class="btn primary lg block pr-next" href="${nx.href}">${nx.same ? `${t('Bước tiếp theo: {step}', { step: esc(nx.name) })} →` : nx.end ? `${nx.emoji} ${esc(nx.name)} →` : `${t('Bài tiếp theo')} →<span class="small pr-nxn">${nx.emoji} ${nx.open ? t('Bài mới đã mở: {name}', { name: esc(nx.name) }) : esc(nx.name)}</span>`}</a>` : `<p class="center">🏆 ${t('Bạn đã hoàn thành toàn bộ lộ trình!')}</p>`}
         ${saveNudge(c) || remNudge()}`;
       card.appendChild(sec);
       const sv = sec.querySelector('#prSaveNo'); if (sv) sv.onclick = () => { ls('saveNudge', Date.now()); sec.querySelector('#prSave').remove(); };

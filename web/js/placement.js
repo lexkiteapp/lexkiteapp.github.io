@@ -160,14 +160,15 @@
         <p>${t('Điểm cần ưu tiên: <b>{weak}</b>. Kế hoạch hôm nay trên trang chủ đã được điều chỉnh theo kết quả này.', { weak })}</p>
         <p class="small muted">${t('Gợi ý bắt đầu lộ trình từ <b>{stage}</b>.', { stage: STG[E.stage] })}</p>${added ? `<p class="small muted">${t('Đã thêm {n} từ hợp trình độ {cefr} vào bộ thẻ.', { n: added, cefr: E.vocab.cefr })}</p>` : ''}
         <p class="small muted pl-how">${t('Ước tính từ {n} câu thích ứng: câu khó dần khi bạn trả lời đúng, dễ dần khi bạn sai. Khoảng điểm cho biết độ chắc chắn – làm lại sau vài tuần để cập nhật.', { n: E.n })} ${t('Kết quả chỉ để tham khảo, không thay thế bài thi thật.')}</p>
-        <div class="pl-cta">${state.settings.onboarded ? `<a class="btn primary lg block" href="#/home">${t('Xem kế hoạch hôm nay →')}</a>` : `<a class="btn primary lg block" href="#/welcome/setup">${t('Tiếp tục thiết lập lộ trình →')}</a>`}<a class="btn block" href="#/path">🗺️ ${t('Lộ trình')}</a><a class="btn block" href="#/outcome">📈 ${t('Đo nói + viết (12 phút)')}</a></div></div></div>`;
+        <div class="pl-cta">${state.settings.onboarded ? `<a class="btn primary lg block" href="#/day/go" id="plStart" data-lk-primary>${t('Bắt đầu học')} →</a><a class="btn block" href="#/home">${t('Xem kế hoạch hôm nay →')}</a>` : `<a class="btn primary lg block" href="#/welcome/setup">${t('Tiếp tục thiết lập lộ trình →')}</a>`}<a class="btn block" href="#/path">🗺️ ${t('Lộ trình')}</a><a class="btn block" href="#/outcome">📈 ${t('Đo nói + viết (12 phút)')}</a></div></div></div>`;
+      { const ps = $('#plStart'); if (ps) try { ps.focus({ preventScroll: true }); } catch (e) { /* bỏ qua */ } } // nút chính: vào thẳng bài 1 (Enter là học)
     };
     const kit = inv && g.Chars && Chars.slot ? Chars.slot('ama', { pose: 'point', size: 'm' }) : '';
     view.innerHTML = `<div class="study-wrap pl-wrap"><div class="card pl-result">${inv ? `<div class="pl-inv">${kit}<p class="pl-say" aria-live="polite">${t('Làm bài 5 phút để mình xếp bạn vào đúng chặng và chọn bộ từ vừa sức nhé!')}</p></div>` : '<div class="pl-em" aria-hidden="true">🧭</div>'}<h2 class="pl-h">${t('Kiểm tra đầu vào (5 phút)')}</h2>
       <p>${t('20 câu từ vựng và ngữ pháp từ A2 đến C1. Lexkite dùng kết quả để <b>ước tính band</b>, tìm <b>điểm yếu</b> và cá nhân hóa kế hoạch học mỗi ngày.')}</p>
       <p class="small muted">${t('Không biết thì chọn “Tôi không biết” – đừng đoán, kết quả sẽ chính xác hơn.')}</p>
       <div class="pl-cta"><button class="btn primary lg block" id="go" data-lk-primary>${t('Bắt đầu →')}</button>${inv ? `<button type="button" class="btn block" id="plSkip">${t('Bỏ qua')}</button><p class="small muted">${t('Bỏ qua thì bạn học từ chặng đầu – làm bài sau ở Hôm nay cũng được.')}</p>` : ''}</div></div></div>`;
-    if (inv) $('#plSkip').onclick = () => { endInv(); App.replaceHash('#/home'); }; // bỏ qua → mặc định
+    if (inv) $('#plSkip').onclick = () => { endInv(); App.replaceHash('#/day/go'); }; // bỏ qua → vào thẳng bài 1 của chặng đầu (path-day.js go)
     const warm = () => (App.need ? App.need('words', 'grammar') : Promise.resolve());
     (App.calm || (f => setTimeout(f, 600)))(() => warm().catch(() => {})); // nạp kho câu hỏi nền khi người dùng đọc phần giới thiệu
     $('#go').onclick = async () => {

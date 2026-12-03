@@ -6,6 +6,7 @@
 "Bài mới đã mở: {name}":"新课程已解锁：{name}",
 "Bài ngữ pháp hôm nay":"今日语法",
 "Bài phát âm hôm nay":"今日发音",
+"Bài tiếp theo":"下一课",
 "Bước tiếp theo: {step}":"下一步：{step}",
 "Bạn đã hoàn thành toàn bộ lộ trình!":"你已完成整个学习路径！",
 "Bắt đầu Ngày {n}":"开始第 {n} 天",
