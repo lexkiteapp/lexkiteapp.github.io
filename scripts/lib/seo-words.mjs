@@ -119,6 +119,8 @@ const MORE_EX = (() => {
 })();
 const okL = (l, s) => !!s && !(l !== 'vi' && VI_RE.test(s)); // chữ Việt không lọt trang ngôn ngữ khác
 const tx = (l, s) => (l === 'vi' || l === 'en' ? esc(s) : en(s)); // giải thích: vi/en đúng ngôn ngữ trang; 13 ngôn ngữ còn lại là chữ tiếng Anh gốc → lang="en"
+// data-lmx: khối dẫn xuất từ trang khác – không tính vào băm lastmod (scripts/lib/lastmod.mjs v2)
+const lmx = h => h.replace(/^<(section|nav)\b/, '<$1 data-lmx');
 const sec = (id, d, h, inner) => `<section aria-labelledby="h-${id}"${d ? ` data-d="${d}"` : ''}><h2 id="h-${id}">${esc(h)}</h2>${inner}</section>`;
 // Khối dạng động từ (nguyên mẫu, -s, quá khứ, phân từ, -ing) cho mục từ loại động từ một chữ – dữ liệu từ LK_VERBS.forms (quy tắc + bảng bất quy tắc của app, không viết thêm nội dung)
 const verbForms = (t, w, e) => {
@@ -146,7 +148,7 @@ const quizOf = (l, e, m, list, g0, exs, k) => {
     if (ds.length === 3) { const o = [...ds]; o.splice(hash(w + 'b') % 4, 0, form); items.push([q[3], gap[0].replace(gap[1][0], '_____'), o, o.indexOf(form), true]); } }
   if (!items.length) return '';
   const L = 'ABCD';
-  return `<section class="qz" aria-labelledby="h-qz"><h2 id="h-qz">${esc(q[0])}</h2><ol>${items.map(([qq, sent, o, a, enO]) => `<li><p><b>${esc(qq)}</b></p>${sent ? `<p lang="en" dir="ltr"><i>${esc(sent)}</i></p>` : ''}<ul class="opts">${o.map((x, i) => `<li>${L[i]}. ${enO ? `<span lang="en" dir="ltr">${esc(x)}</span>` : esc(x)}</li>`).join('')}</ul><details><summary>${esc(q[1])}</summary><p><b>${L[a]}.</b> ${enO ? `<span lang="en" dir="ltr">${esc(o[a])}</span>` : esc(o[a])}</p></details></li>`).join('')}</ol></section>`;
+  return `<section class="qz" data-lmx aria-labelledby="h-qz"><h2 id="h-qz">${esc(q[0])}</h2><ol>${items.map(([qq, sent, o, a, enO]) => `<li><p><b>${esc(qq)}</b></p>${sent ? `<p lang="en" dir="ltr"><i>${esc(sent)}</i></p>` : ''}<ul class="opts">${o.map((x, i) => `<li>${L[i]}. ${enO ? `<span lang="en" dir="ltr">${esc(x)}</span>` : esc(x)}</li>`).join('')}</ul><details><summary>${esc(q[1])}</summary><p><b>${L[a]}.</b> ${enO ? `<span lang="en" dir="ltr">${esc(o[a])}</span>` : esc(o[a])}</p></details></li>`).join('')}</ol></section>`;
 };
 // Câu trả lời ngắn (~40 chữ) ngay dưới tiêu đề – nhắm đoạn trích nổi bật + speakable (docs/SEO-DICT-PAGES.md §Chiến lược). Không phải <section data-d> → không tính vào độ dày.
 // Chỉ dùng dữ liệu đã hiện trên trang: nghĩa theo ngôn ngữ trang + định nghĩa tiếng Anh dễ hiểu (en: chỉ định nghĩa) + IPA Anh.
@@ -212,7 +214,7 @@ ${quizOf(l, e, m, list, g, exs, k)}
 ${faq.length >= 2 ? sec('q', 'faq', t.fq, faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')) : ''}
 ${cta(fill(t.ctaW, { w }), t.ctaWn, appLink(l, 'dict/' + encodeURIComponent(w)), t.ctaB)}${goLine(l, 'word')}
 ${tools.length ? sec('t', '', t.tools, `<ul>${tools.map(([h, x]) => `<li><a href="${h}">${esc(x)}</a></li>`).join('')}</ul>`) : ''}
-${dx.blogs.length ? sec('b', '', t.blog, `<ul>${dx.blogs.map(b => `<li><a href="${b.href}">${esc(b.t)}</a></li>`).join('')}</ul>`) : ''}
+${dx.blogs.length ? lmx(sec('b', '', t.blog, `<ul>${dx.blogs.map(b => `<li><a href="${b.href}">${esc(b.t)}</a></li>`).join('')}</ul>`)) : ''}
 \u0000L\u0000
 </article>`.replace(/\n{2,}/g, '\n');
     const r = { body, faq: faq.length >= 2 ? faq : null, m }; c.set(e, r); return r;
@@ -231,8 +233,8 @@ const linksOf = (l, e) => {
   const near = [...rel];
   for (let d = 1; near.length < 8 && (i - d >= 0 || i + d < list.length); d++) for (const x of [list[i - d], list[i + d]]) if (x && near.length < 8 && ok(x) && !near.includes(x)) near.push(x);
   let pv = null, nx = null; for (let j = i - 1; j >= 0 && !pv; j--) if (ok(list[j])) pv = list[j]; for (let j = i + 1; j < list.length && !nx; j++) if (ok(list[j])) nx = list[j];
-  return `${near.length ? sec('r', '', t.rel, `<p class="chips">${near.map(x => `<a href="${wPath(l, x)}" lang="en" dir="ltr">${esc(x.word)}</a>`).join('')}</p>`) : ''}
-<nav class="pager" aria-label="${esc(t.words)}">${pv ? `<a href="${wPath(l, pv)}" rel="prev" lang="en" dir="ltr">← ${esc(pv.word)}</a>` : '<span></span>'}${nx ? `<a href="${wPath(l, nx)}" rel="next" lang="en" dir="ltr">${esc(nx.word)} →</a>` : ''}</nav>`;
+  return `${near.length ? lmx(sec('r', '', t.rel, `<p class="chips">${near.map(x => `<a href="${wPath(l, x)}" lang="en" dir="ltr">${esc(x.word)}</a>`).join('')}</p>`)) : ''}
+<nav class="pager" data-lmx aria-label="${esc(t.words)}">${pv ? `<a href="${wPath(l, pv)}" rel="prev" lang="en" dir="ltr">← ${esc(pv.word)}</a>` : '<span></span>'}${nx ? `<a href="${wPath(l, nx)}" rel="next" lang="en" dir="ltr">${esc(nx.word)} →</a>` : ''}</nav>`;
 };
 const full = {};
 export function bodyOf(l, e) {

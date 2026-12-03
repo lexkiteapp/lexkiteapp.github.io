@@ -405,6 +405,8 @@ w.location.hash = '#/lesson/go?demo=1'; await App.routes.lesson('go'); await tic
 }
 // 🧩 Stitch v2.1 story-duo (cờ ux1): Truyện/Radio trên khung mới – Ama trái + Carlos phải (Chars/LessonTeacher) SAU khung chat đục; mỗi câu thoại đúng giọng người nói; bài kiểm giữa truyện = khung lesson-question
 ok(w.ST2['story-duo'], 'story-duo: khung nạp được');
+{ const ui = fs.readFileSync(path.join(WEB, 'js/lesson/ui.js'), 'utf8'), m = (ui.match(/chat\.querySelectorAll\('\.lsn-ln button'\)\.forEach\([^\n]+/) || [''])[0]; // lỗi production #/lesson "n.log[h].sent" undefined (5×)
+  ok(/const ln = L\.log\[i\]; if \(ln\) b\.onclick = \(\) => say\(ln\.sent, false, ln\.who\)/.test(m) && !/onclick = \(\) => say\(L\.log\[i\]/.test(m), 'story-duo: nút Nghe lại của từng câu giữ câu lúc gắn (không tra L.log[i] lúc bấm – L.log đổi/L = null từng ném)'); }
 { const h = w.ST2['story-duo']({ log: [], opts: [{ v: 'on', o: 'x', k: 'A', t: 'x' }] }).main, tp = w.document.createElement('template'); tp.innerHTML = h; const ic = tp.content.querySelector('#lsnBody .lsn-opt > div:last-child .material-symbols-outlined'); ok(ic && ic.textContent.trim() === 'check', `story-duo: đáp án đang chọn có dấu ✓ ở góc phải, không phải chữ cái (${ic && ic.textContent})`); }
 // khung chat = MẶT riêng: nền lt:/dk: của khung khác nền trang (main) ở CẢ hai giao diện (so màu thật theo bảng, không dò một hex cố định)
 const chatSurface = ch => { const bg = (el, v) => ((el && el.className.match(new RegExp(`\\b${v}:bg-\\[(#[0-9A-Fa-f]{6})\\]`))) || [])[1], m = ch.closest('main');

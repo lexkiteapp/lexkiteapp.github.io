@@ -2,7 +2,8 @@
 // Chạy: node scripts/test/yt-fill.mjs
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { fillPick, videoResource, PRIVACY, QUOTA, SCOPE, scopeFor, canManage } from '../../functions/api/youtube.js';
+import { fillPick, videoResource, PRIVACY, QUOTA, SCOPE, scopeFor, canManage, retimePlan } from '../../functions/api/youtube.js';
+import { peakOk, localDate } from '../../functions/api/_distribution.js';
 let n = 0; const ok = (c, m) => { assert.ok(c, m); n++; };
 const it = (id, lang, o = {}) => ({ id, lang, title: 't ' + id, qa: { status: 'pass' }, drive: { video: { fileId: 'f' } }, ...o });
 const items = [it('de-aaa', 'de'), it('de-bbb', 'de'), it('de-rej', 'de', { rejected: true }), it('de-qa', 'de', { qa: { status: 'fail' } }), it('de-pause', 'de', { paused: true }), it('de-notitle', 'de', { title: '' }), it('de-nomaster', 'de', { drive: null }), it('de-retired', 'de', { drive: { video: { retired: true } } }), it('vi-aaa', 'vi'), it('en-aaa', undefined), it('de-held', 'de'), it('de-used', 'de'), it('bad id!', 'de')];
@@ -40,7 +41,7 @@ ok(/approved_by = 'probe', approved_at = 1/.test(yt), 'probe có approved_at nh�
   ok(/clipLang\(items\.get\(r\.clip\)/.test(body2) && /cfg\.lang/.test(body2) && /status = 'done'/.test(body2), 'wronglive: video đã lên mà clip khác ngôn ngữ kênh');
   ok(/privacyStatus: 'private'/.test(body2) && !/privateStatus: 'public'|deleteVideo|method: 'DELETE'/.test(body2) && /wrong-lang-hidden/.test(body2) && /apply = b\.apply === true/.test(body2), 'wronglive: chỉ chuyển PRIVATE (không xoá), ghi sổ, mặc định chỉ liệt kê'); }
 { const rt = yt.slice(yt.indexOf('async retime(')); const body = rt.slice(0, rt.indexOf('async sync('));
-  ok(/'uploading', 'done'/.test(body) && /peakOk\(ms, tz\)/.test(body) && /peakSlot\(/.test(body), 'retime: chỉ hàng đã tải lên có giờ lệch giờ cao điểm → xếp lại vào giờ cao điểm thị trường');
+  ok(/'uploading', 'done'/.test(body) && /retimePlan\(/.test(body) && /peakOk\(x\.ms, tz\)/.test(String(retimePlan)) && /peakSlot\(/.test(String(retimePlan)), 'retime: chỉ hàng đã tải lên có giờ lệch giờ cao điểm → xếp lại vào giờ cao điểm thị trường');
   ok(/cur\.privacyStatus !== 'private'/.test(body) && /not-scheduled/.test(body) && /\.\.\.cur, privacyStatus: 'private', publishAt: to/.test(body), 'retime: chỉ video còn private + publishAt tương lai, giữ nguyên các trường status khác (không công khai)');
   ok(/QUOTA\.update \+ QUOTA\.reserve/.test(body) && /apply = b\.apply === true/.test(body) && /'retime'/.test(yt) && QUOTA.update === 50, 'retime: đếm hạn mức 50/lần + chừa dự trữ, mặc định chỉ liệt kê (apply mới ghi), nằm trong WRITE (ký HMAC)'); }
 ok(/CLI_OPS\.retime = ADMIN_OPS\.retime; CLI_OPS\.wronglive = ADMIN_OPS\.wronglive/.test(yt), 'retime/wronglive gọi được bằng CLI ký HMAC (không chỉ phiên admin)');
@@ -51,4 +52,12 @@ ok(/scope = excluded\.scope/.test(yt) && /ALTER TABLE yt_channel ADD COLUMN scop
 const av = fs.readFileSync(new URL('../../web/js/admin-video.js', import.meta.url), 'utf8');
 ok(/x\.manage === false/.test(av) && /V\('Quyền cũ'\)/.test(av) && /V\('Nối lại'\)/.test(av) && /'Nối lại': 'Reconnect'/.test(av), 'admin: kênh quyền cũ hiện huy hiệu + nút Nối lại (data-connect), có bản EN');
 ok((yt.match(/need_scope = 'youtube\.force-ssl/g) || []).length === 2, 'retime/wronglive: 403 từ videos.update (thiếu scope) → dừng ngay, không đốt hạn mức');
+// 03/12 retime: 2 video ko cùng ngày Seoul lúc 02:09 + 08:01 (giờ New York cũ) → cả hai vào giờ cao điểm Seoul, KHÁC ngày (kênh bản ngữ 1/ngày), không trùng phút; video đúng giờ giữ nguyên
+{ const tz = 'Asia/Seoul', now = Date.parse('2026-12-03T12:00:00Z'), row = (clip, iso) => ({ clip, publish_at: iso });
+  const list = [row('ko-tohome', '2026-12-05T17:09:00.000Z'), row('ko-mistake', '2026-12-05T23:01:00.000Z'), row('ko-good', '2026-12-08T11:00:00.000Z')], sk = [];
+  const plan = retimePlan(list, { tz, lang: 'ko', daily_cap: 2, now, ch: 'UCko', skipped: sk }), days = plan.map(p => localDate(p.np, tz));
+  ok(plan.length === 2 && plan.every(p => peakOk(p.np, tz, 0)) && new Set(days).size === 2 && !days.includes(localDate(Date.parse('2026-12-08T11:00:00Z'), tz)) && !sk.length, `retime: lệch giờ → giờ cao điểm địa phương, mỗi ngày 1 video (${days})`);
+  const en = retimePlan([row('a', '2026-12-05T07:00:00.000Z'), row('b', '2026-12-05T08:00:00.000Z')], { tz: 'America/New_York', lang: 'en', daily_cap: 2, now, ch: 'UCen' });
+  ok(en.length === 2 && Math.abs(en[0].np - en[1].np) >= 4 * 36e5 && en.every(p => peakOk(p.np, 'America/New_York', 0)), 'retime kênh chính: ≤ 2/ngày, cách ≥ 4 giờ, giờ cao điểm');
+  ok(!retimePlan([row('x', '2026-12-05T11:00:00.000Z')], { tz, lang: 'ko', now, ch: 'UCko' }).length, 'video đã đúng giờ → không đổi'); }
 console.log(`✓ yt-fill: ${n} kiểm`);

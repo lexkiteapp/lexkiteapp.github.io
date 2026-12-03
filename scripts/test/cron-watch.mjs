@@ -1,7 +1,7 @@
 // cron-watch (scripts/ci/cron-watch.mjs, ci-triage sweep mỗi giờ): báo đỏ workflow có cron mà > 3 khoảng lịch không chạy hoặc bị tắt ngoài ý muốn.
 // Hồi quy 02/11: ci-filler bật lại 03:47Z nhưng 0 lượt schedule → phải đỏ sau ≤ 60 phút. Không gọi mạng (gh giả).
 import assert from 'node:assert/strict'; import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path';
-import { maxGap, limitMin, cronsOf, verdict, cronWatch, syncIssue, OFF_OK, FLOOR_MIN, MARK, BACKFILL_MAX, dispatchable, backfillOrder, KICK_SETTLE_MS, KICK_EVERY_MS } from '../ci/cron-watch.mjs';
+import { maxGap, limitMin, cronsOf, verdict, cronWatch, syncIssue, OFF_OK, FLOOR_MIN, MARK, BACKFILL_MAX, dispatchable, backfillOrder, KICK_SETTLE_MS, KICK_EVERY_MS, publishVerdict, PUBLISH_MAX_MIN } from '../ci/cron-watch.mjs';
 import { isZombie, zombieRuns, stuckJobs } from '../ci/zombie.mjs'; import { activeWorkflows } from '../ci/filler.mjs';
 
 assert.equal(maxGap(['4-59/10 * * * *']), 10); assert.equal(maxGap(['17 * * * *']), 60); assert.equal(maxGap(['35 1 * * *', '17 * * * *']), 60);
@@ -129,4 +129,12 @@ assert.ok(isZombie({ status: 'queued', path: '.github/workflows/required-gate.ym
     return { calls, r: await cronWatch(gh, { now, wfDir: wf, root: wf, sleep: async () => {} }) }; };
   const a = await go(new Date(now - 6e5).toISOString()); assert.ok(a.r.bad[0].kind === 'never' && /CHƯA TỪNG/.test(a.r.md), 'vừa đá vẫn báo'); assert.ok(!a.calls.some(c => c.endsWith('/disable')), 'đá trong 24 giờ: không đá lại'); assert.ok(a.calls.some(c => c.endsWith('/dispatches')), 'vẫn dispatch bù');
   const b = await go(new Date(now - KICK_EVERY_MS - 6e4).toISOString()); assert.ok(b.calls.some(c => c.endsWith('/disable')), 'quá 24 giờ: đá lại'); }
+// 03/12: máy gác đăng bài – social-auto > 4 giờ không có lượt NÀO (kể cả dispatch) → báo động; lượt dispatch gần đây (Worker/tay) → im
+{ const now = Date.parse('2026-12-03T12:00:00Z'), ago = m => ({ created_at: new Date(now - m * 6e4).toISOString() });
+  assert.equal(PUBLISH_MAX_MIN['social-auto.yml'], 240); assert.equal(publishVerdict('social-auto.yml', ago(200), now), null); assert.equal(publishVerdict('social-auto.yml', ago(241), now).kind, 'publish-stale');
+  assert.equal(publishVerdict('social-auto.yml', undefined, now).kind, 'publish-stale'); assert.equal(publishVerdict('ci-filler.yml', ago(9999), now), null); assert.equal(publishVerdict('constructor', ago(9999), now), null);
+  const d3 = fs.mkdtempSync(path.join(os.tmpdir(), 'cw3-')); fs.writeFileSync(path.join(d3, 'social-auto.yml'), "on:\n  workflow_dispatch:\n  schedule:\n    - cron: '52 */2 * * *'\n");
+  const run3 = async last => { const gh = async p => p.startsWith('/actions/workflows?') ? { workflows: [{ id: 7, path: '.github/workflows/social-auto.yml', state: 'active', updated_at: '2026-12-03T11:00:00Z' }] } : p.startsWith('/actions/workflows/7/runs') ? { workflow_runs: p.includes('event=schedule') ? [ago(1200)] : [last] } : p.startsWith('/actions/runs') ? { workflow_runs: [] } : {}; return cronWatch(gh, { now, wfDir: d3, root: d3, kick: false }); };
+  const s1 = await run3(ago(300)); assert.ok(s1.bad.some(b => b.kind === 'publish-stale') && /đăng bài social đứng/.test(s1.md), 'social-auto 5 giờ không chạy → báo động trong issue');
+  const s2 = await run3(ago(60)); assert.ok(!s2.bad.some(b => b.kind === 'publish-stale'), 'có lượt dispatch 1 giờ trước → không báo'); }
 console.log('✓ cron-watch: khoảng lịch, quá hạn 3× (sàn 60 phút), tắt ngoài ý muốn, đá lại lịch, issue mở/đóng, lượt zombie (huỷ → force-cancel → DELETE sau 24 giờ), job xếp hàng > 3 giờ');

@@ -1,0 +1,534 @@
+{
+ "v": 1,
+ "tl": "ko",
+ "variant": "ko-KR",
+ "status": "reviewed",
+ "source": {
+  "name": "Wiktionary (ko) – 부록:자주 쓰이는 한국어 낱말 5800 (국립국어원 한국어 학습용 어휘) + FrequencyWords ko_full",
+  "url": "https://ko.wiktionary.org/w/index.php?title=%EB%B6%80%EB%A1%9D%3A%EC%9E%90%EC%A3%BC_%EC%93%B0%EC%9D%B4%EB%8A%94_%ED%95%9C%EA%B5%AD%EC%96%B4_%EB%82%B1%EB%A7%90_5800&action=raw",
+  "license": "CC BY-SA 4.0 (Wiktionary) – chỉ dùng danh sách/thứ hạng để chọn từ; ghi công trong spec"
+ },
+ "words": [
+  {
+   "word": "경향",
+   "pos": "n",
+   "pron": "경향",
+   "romaja": "gyeonghyang",
+   "topik": 3,
+   "hanja": "傾向",
+   "ipa": "kjʌŋhjaŋ",
+   "gl": {
+    "vi": "xu hướng",
+    "en": "tendency",
+    "es": "tendencia",
+    "pt": "tendência",
+    "fr": "tendance",
+    "de": "Tendenz",
+    "id": "kecenderungan",
+    "th": "แนวโน้ม",
+    "zh": "倾向",
+    "ja": "傾向",
+    "ko": "경향",
+    "hi": "रुझान",
+    "ar": "ميل",
+    "ru": "тенденция",
+    "tr": "eğilim"
+   },
+   "ex": {
+    "ko": "요즘은 집에서 일하는 경향이 있어요.",
+    "en": "These days there is a tendency to work from home."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 979
+  },
+  {
+   "word": "청소년",
+   "pos": "n",
+   "pron": "청소년",
+   "romaja": "cheongsonyeon",
+   "topik": 3,
+   "hanja": "靑少年",
+   "ipa": "tɕʰʌŋsonjʌn",
+   "gl": {
+    "vi": "thiếu niên",
+    "en": "teenager; youth",
+    "es": "adolescente",
+    "pt": "adolescente",
+    "fr": "adolescent",
+    "de": "Jugendlicher",
+    "id": "remaja",
+    "th": "เยาวชน",
+    "zh": "青少年",
+    "ja": "青少年",
+    "ko": "청소년",
+    "hi": "युवा",
+    "ar": "شباب",
+    "ru": "молодёжь",
+    "tr": "genç; ergen"
+   },
+   "ex": {
+    "ko": "청소년은 잠을 충분히 자야 해요.",
+    "en": "Teenagers need to get enough sleep."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 994
+  },
+  {
+   "word": "업체",
+   "pos": "n",
+   "pron": "업체",
+   "romaja": "eopche",
+   "topik": 3,
+   "hanja": "業體",
+   "ipa": "ʌp̚tɕʰe",
+   "gl": {
+    "vi": "công ty",
+    "en": "company",
+    "es": "empresa",
+    "pt": "empresa",
+    "fr": "entreprise",
+    "de": "Firma",
+    "id": "perusahaan",
+    "th": "บริษัท",
+    "zh": "企业",
+    "ja": "企業",
+    "ko": "업체",
+    "hi": "कंपनी",
+    "ar": "شركة",
+    "ru": "компания",
+    "tr": "şirket"
+   },
+   "ex": {
+    "ko": "우리 업체는 서비스를 제공해요.",
+    "en": "Our company provides services."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 1005
+  },
+  {
+   "word": "위원",
+   "pos": "n",
+   "pron": "위원",
+   "romaja": "wiwon",
+   "topik": 3,
+   "hanja": "委員",
+   "ipa": "ɥiwʌn",
+   "gl": {
+    "vi": "ủy viên",
+    "en": "committee member",
+    "es": "miembro del comité",
+    "pt": "membro do comitê",
+    "fr": "membre du comité",
+    "de": "Kommissionsmitglied",
+    "id": "anggota komite",
+    "th": "สมาชิกคณะกรรมการ",
+    "zh": "委员",
+    "ja": "委員",
+    "ko": "위원",
+    "hi": "सदस्य",
+    "ar": "عضو لجنة",
+    "ru": "член комиссии",
+    "tr": "komite üyesi"
+   },
+   "ex": {
+    "ko": "그는 위원회의 위원이에요.",
+    "en": "He is a member of the committee."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 1081
+  },
+  {
+   "word": "시각",
+   "pos": "n",
+   "pron": "시각",
+   "romaja": "sigak",
+   "topik": 3,
+   "hanja": "時刻",
+   "ipa": "ɕiɡak̚",
+   "gl": {
+    "vi": "thời điểm; giờ",
+    "en": "time (of day)",
+    "es": "hora",
+    "pt": "hora; horário",
+    "fr": "heure",
+    "de": "Uhrzeit",
+    "id": "waktu; jam",
+    "th": "เวลา",
+    "zh": "时刻",
+    "ja": "時刻",
+    "ko": "시각",
+    "hi": "समय",
+    "ar": "الوقت",
+    "ru": "время",
+    "tr": "saat; zaman"
+   },
+   "ex": {
+    "ko": "지금 시각은 오후 세 시예요.",
+    "en": "The time now is three in the afternoon."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "@cf/openai/gpt-oss-120b",
+    "spot": true
+   },
+   "rank": 1119
+  },
+  {
+   "word": "급",
+   "pos": "n",
+   "pron": "급",
+   "romaja": "geup",
+   "topik": 4,
+   "hanja": "級",
+   "ipa": "kɯp̚",
+   "gl": {
+    "vi": "cấp",
+    "en": "grade; level",
+    "es": "grado; nivel",
+    "pt": "grau; nível",
+    "fr": "grade; niveau",
+    "de": "Klasse; Niveau",
+    "id": "tingkat",
+    "th": "ระดับ",
+    "zh": "级别",
+    "ja": "級",
+    "ko": "급",
+    "hi": "ग्रेड; स्तर",
+    "ar": "درجة",
+    "ru": "уровень",
+    "tr": "seviye"
+   },
+   "ex": {
+    "ko": "이 자격증은 삼 급이에요.",
+    "en": "This certificate is level three."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "@cf/openai/gpt-oss-120b"
+   },
+   "rank": 1140
+  },
+  {
+   "word": "비판",
+   "pos": "n",
+   "pron": "비판",
+   "romaja": "bipan",
+   "topik": 3,
+   "hanja": "批判",
+   "ipa": "pipʰan",
+   "gl": {
+    "vi": "phê bình",
+    "en": "criticism",
+    "es": "crítica",
+    "pt": "crítica",
+    "fr": "critique",
+    "de": "Kritik",
+    "id": "kritik",
+    "th": "การวิจารณ์",
+    "zh": "批评",
+    "ja": "批判",
+    "ko": "비판",
+    "hi": "आलोचना",
+    "ar": "نقد",
+    "ru": "критика",
+    "tr": "eleştiri"
+   },
+   "ex": {
+    "ko": "그는 비판을 받아요.",
+    "en": "He receives criticism."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "@cf/openai/gpt-oss-120b"
+   },
+   "rank": 1163
+  },
+  {
+   "word": "쓰이다",
+   "pos": "v",
+   "pron": "쓰이다",
+   "romaja": "sseuida",
+   "topik": 3,
+   "conj": "reg",
+   "ipa": "s͈ɯida",
+   "gl": {
+    "vi": "được dùng",
+    "en": "to be used",
+    "es": "ser usado",
+    "pt": "ser usado",
+    "fr": "être utilisé",
+    "de": "verwendet werden",
+    "id": "digunakan",
+    "th": "ถูกใช้",
+    "zh": "被使用",
+    "ja": "使われる",
+    "ko": "쓰이다",
+    "hi": "उपयोग किया जाना",
+    "ar": "يُستَخدم",
+    "ru": "использоваться",
+    "tr": "kullanılmak"
+   },
+   "ex": {
+    "ko": "이 펜은 많이 쓰여요.",
+    "en": "This pen is used a lot."
+   },
+   "exForm": "쓰여요",
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "@cf/openai/gpt-oss-120b"
+   },
+   "rank": 1203
+  },
+  {
+   "word": "땀",
+   "pos": "n",
+   "pron": "땀",
+   "romaja": "ttam",
+   "topik": 1,
+   "ipa": "t͈am",
+   "gl": {
+    "vi": "mồ hôi",
+    "en": "sweat",
+    "es": "sudor",
+    "pt": "suor",
+    "fr": "sueur",
+    "de": "Schweiß",
+    "id": "keringat",
+    "th": "เหงื่อ",
+    "zh": "汗",
+    "ja": "汗",
+    "ko": "땀",
+    "hi": "पसीना",
+    "ar": "عرق",
+    "ru": "пот",
+    "tr": "ter"
+   },
+   "ex": {
+    "ko": "운동을 하면 땀이 많이 나요.",
+    "en": "When I exercise, I sweat a lot."
+   },
+   "rank": 1243,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+     "qwen/qwen3.8-27b"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "논문",
+   "pos": "n",
+   "pron": "논문",
+   "romaja": "nonmun",
+   "topik": 3,
+   "hanja": "論文",
+   "ipa": "nonmun",
+   "gl": {
+    "vi": "luận văn; bài nghiên cứu",
+    "en": "thesis; academic paper",
+    "es": "tesis",
+    "pt": "tese",
+    "fr": "thèse",
+    "de": "wissenschaftliche Arbeit",
+    "id": "tesis",
+    "th": "วิทยานิพนธ์",
+    "zh": "论文",
+    "ja": "論文",
+    "ko": "논문",
+    "hi": "प्रबंध",
+    "ar": "رسالة علمية",
+    "ru": "диссертация",
+    "tr": "tez"
+   },
+   "ex": {
+    "ko": "그는 새로운 논문을 발표했어요.",
+    "en": "He presented a new paper."
+   },
+   "rank": 1259,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+     "qwen/qwen3.8-27b"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "물체",
+   "pos": "n",
+   "pron": "물체",
+   "romaja": "mulche",
+   "topik": 4,
+   "hanja": "物體",
+   "ipa": "multɕʰe",
+   "gl": {
+    "vi": "vật thể",
+    "en": "object (physical)",
+    "es": "objeto",
+    "pt": "objeto",
+    "fr": "objet",
+    "de": "Objekt",
+    "id": "benda",
+    "th": "วัตถุ",
+    "zh": "物体",
+    "ja": "物体",
+    "ko": "물체",
+    "hi": "वस्तु",
+    "ar": "جسم",
+    "ru": "объект",
+    "tr": "nesne"
+   },
+   "ex": {
+    "ko": "이 물체는 무게가 무거워요.",
+    "en": "This object is heavy."
+   },
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+     "qwen/qwen3.8-27b"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 1298
+  },
+  {
+   "word": "전망",
+   "pos": "n",
+   "pron": "전망",
+   "romaja": "jeonmang",
+   "topik": 3,
+   "hanja": "展望",
+   "ipa": "tɕʌnmaŋ",
+   "gl": {
+    "vi": "triển vọng",
+    "en": "outlook; view",
+    "es": "perspectiva",
+    "pt": "perspectiva",
+    "fr": "perspective",
+    "de": "Aussicht",
+    "id": "pandangan",
+    "th": "มุมมอง",
+    "zh": "展望",
+    "ja": "展望",
+    "ko": "전망",
+    "hi": "दृष्टिकोण",
+    "ar": "آفاق",
+    "ru": "перспектива",
+    "tr": "görünüm; manzara"
+   },
+   "ex": {
+    "ko": "앞날의 전망이 밝아요.",
+    "en": "The future outlook is bright."
+   },
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+     "qwen/qwen3.8-27b"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 1334
+  }
+ ]
+}
