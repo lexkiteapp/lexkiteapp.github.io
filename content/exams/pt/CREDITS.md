@@ -17,7 +17,7 @@ Câu tiếng Bồ Đào Nha (pt-BR) lấy từ Tatoeba (https://tatoeba.org), gi
 | 956339 | alexmarcelo | C1 |
 | 977545 | alexmarcelo | C1 |
 | 990774 | alexmarcelo | C1 |
-| 994866 | alexmarcelo | A2 |
+| 994866 | alexmarcelo | A1 |
 | 996929 | alexmarcelo | C2 |
 | 1007265 | alexmarcelo | C2 |
 | 1047478 | brauliobezerra | C1 |
@@ -27,9 +27,9 @@ Câu tiếng Bồ Đào Nha (pt-BR) lấy từ Tatoeba (https://tatoeba.org), gi
 | 1139748 | vekiano | A2 |
 | 1160920 | tulio | B2 |
 | 1162106 | tulio | C2 |
-| 1175170 | alexmarcelo | A2 |
+| 1175170 | alexmarcelo | A1 |
 | 1203806 | alexmarcelo | B2 |
-| 1246658 | alexmarcelo | A2 |
+| 1246658 | alexmarcelo | A1 |
 | 1276967 | alexmarcelo | A1 |
 | 1292848 | alexmarcelo | C1 |
 | 1377366 | tulio | B1 |
@@ -41,12 +41,11 @@ Câu tiếng Bồ Đào Nha (pt-BR) lấy từ Tatoeba (https://tatoeba.org), gi
 | 1536998 | alexmarcelo | B2 |
 | 1554633 | alexmarcelo | C2 |
 | 1571200 | alexmarcelo | A1 |
-| 1576978 | alexmarcelo | A1 |
+| 1571878 | paula_guisard | A2 |
+| 1603051 | alexmarcelo | A2 |
 | 1630111 | alexmarcelo | B1 |
 | 1653600 | alexmarcelo | B2 |
-| 1732264 | alexmarcelo | A1 |
 | 1775726 | alexmarcelo | A2 |
-| 1869682 | alexmarcelo | A2 |
 | 1917291 | alexmarcelo | B1 |
 | 2033372 | marcelostockle | A2 |
 | 2053879 | alexmarcelo | A2 |
@@ -54,7 +53,6 @@ Câu tiếng Bồ Đào Nha (pt-BR) lấy từ Tatoeba (https://tatoeba.org), gi
 | 2133627 | alexmarcelo | B2 |
 | 2154888 | MarlonX19 | C2 |
 | 2175793 | alexmarcelo | B1 |
-| 2182291 | alexmarcelo | A2 |
 | 2422116 | carlosalberto | A1 |
 | 2554366 | alexmarcelo | C2 |
 | 2595189 | alexmarcelo | C2 |
@@ -67,10 +65,8 @@ Câu tiếng Bồ Đào Nha (pt-BR) lấy từ Tatoeba (https://tatoeba.org), gi
 | 2857050 | MarlonX19 | B2 |
 | 3017847 | carlosalberto | C1 |
 | 3081062 | ruj | C1 |
-| 3097629 | carlosalberto | A2 |
 | 3170337 | carlosalberto | C2 |
 | 3210372 | carlosalberto | C1 |
-| 3216438 | Ricardo14 | A1 |
 | 3365357 | carlosalberto | C2 |
 | 3381594 | Ricardo14 | B1 |
 | 3401745 | carlosalberto | B2 |
@@ -91,6 +87,7 @@ Câu tiếng Bồ Đào Nha (pt-BR) lấy từ Tatoeba (https://tatoeba.org), gi
 | 4270249 | carlosalberto | B1 |
 | 4279043 | carlosalberto | C2 |
 | 4284766 | carlosalberto | C1 |
+| 4570726 | carlosalberto | A1 |
 | 4775184 | KimiP | A2 |
 | 4793251 | anthrax26 | A2 |
 | 4825877 | ianna | C1 |
@@ -103,6 +100,7 @@ Câu tiếng Bồ Đào Nha (pt-BR) lấy từ Tatoeba (https://tatoeba.org), gi
 | 5265691 | Vitie | B2 |
 | 5306582 | carlosalberto | B2 |
 | 5363163 | carlosalberto | A1 |
+| 5373931 | ToinhoAlam | A2 |
 | 5577292 | Ricardo14 | A2 |
 | 5708466 | Ricardo14 | A2 |
 | 6137724 | carlosalberto | C2 |
@@ -110,13 +108,12 @@ Câu tiếng Bồ Đào Nha (pt-BR) lấy từ Tatoeba (https://tatoeba.org), gi
 | 6201413 | carlosalberto | A1 |
 | 6218315 | ianna | B1 |
 | 6382107 | carlosalberto | C1 |
-| 6391532 | carlosalberto | A2 |
+| 6391532 | carlosalberto | A1 |
 | 6449168 | heo598 | B1 |
 | 6776540 | ska2 | C2 |
 | 6776561 | ska2 | C1 |
 | 6966036 | Ricardo14 | B2 |
 | 6983548 | Eccles17 | A1 |
-| 6999230 | iart61 | A1 |
 | 7002068 | iart61 | C1 |
 | 7053693 | iart61 | A1 |
 | 7054824 | iart61 | B1 |
@@ -132,6 +129,7 @@ Câu tiếng Bồ Đào Nha (pt-BR) lấy từ Tatoeba (https://tatoeba.org), gi
 | 7488860 | Ricardo14 | C1 |
 | 7760193 | pedrolima | B2 |
 | 7788960 | carlosalberto | C1 |
+| 7903745 | lucasmg123 | A2 |
 | 7927399 | Ricardo14 | A2 |
 | 7959572 | lucasmg123 | B1 |
 | 8092178 | carlosalberto | C2 |
@@ -144,6 +142,7 @@ Câu tiếng Bồ Đào Nha (pt-BR) lấy từ Tatoeba (https://tatoeba.org), gi
 | 8544988 | adl | B1 |
 | 8629362 | Ricardo14 | A1 |
 | 8662200 | bill | A1 |
+| 8775841 | carlosalberto | A2 |
 | 8798953 | Brasiliense | B2 |
 | 8838357 | carlosalberto | B1 |
 | 8864019 | Ricardo14 | B2 |
@@ -155,7 +154,6 @@ Câu tiếng Bồ Đào Nha (pt-BR) lấy từ Tatoeba (https://tatoeba.org), gi
 | 9134852 | thiago_nascimentodf | B1 |
 | 9446508 | Ricardo14 | A2 |
 | 9494795 | carlosalberto | A2 |
-| 9501238 | Ricardo14 | A2 |
 | 9675620 | Ricardo14 | A2 |
 | 9936871 | Ricardo14 | A1 |
 | 10039566 | rekoowa | B2 |
@@ -166,6 +164,7 @@ Câu tiếng Bồ Đào Nha (pt-BR) lấy từ Tatoeba (https://tatoeba.org), gi
 | 10539257 | muitoazul | C1 |
 | 10577894 | Ricardo14 | B1 |
 | 10639978 | Luciferous | C2 |
+| 10888597 | carlosalberto | A2 |
 | 10971141 | Cangarejo | C2 |
 | 11076708 | sacredceltic | C1 |
 | 11276676 | carlosalberto | B2 |
@@ -177,10 +176,12 @@ Câu tiếng Bồ Đào Nha (pt-BR) lấy từ Tatoeba (https://tatoeba.org), gi
 | 11794298 | Cangarejo | C2 |
 | 11917055 | Cangarejo | C2 |
 | 12017145 | Cangarejo | C2 |
+| 12553321 | laetitiamg | A2 |
 | 12783585 | Advanced | B2 |
 | 13567173 | carlosalberto | B1 |
 | 13772906 | carlosalberto | C1 |
 | 13856416 | carlosalberto | C2 |
+| 13915725 | carlosalberto | A2 |
 | 13979804 | Castro5432 | A2 |
 | 14047721 | Castro5432 | C1 |
 | 14081313 | kitler | C2 |
