@@ -24,12 +24,17 @@ def heard(text, whisper):   # share of the script letters found in what whisper 
     if r >= 0.9: return r
     try: return max(r, _ratio(a, ''.join(homophones(text, whisper.split()))))
     except Exception: return r
+def keep_speed(ep):
+    """Slang reels: voice at the spec speeds (SLANG_SPEED / SLANG_HOOK_SPEED). news_voice's caption reading-speed redo (~15 chars/s -> 0.7-0.8x) is for
+    lesson captions: on a 7-13 s reel it undid the fast hook (spoken by 2.4-2.6 s, gate 2.2) and added 1.4-1.9 s (gate 13 s). Pace stays gated by TARGET / qc.py."""
+    return ep.get('template') == 'slang'
+def respeed(speed, r): return max(0.6, speed * TARGET / r)   # scale from the speed the line was REALLY voiced at (a 1.4x hook must not drop to the episode default)
 def rate(words): return round(sum(syl(w['w']) for w in words) / max(0.3, words[-1]['e'] - words[0]['s']), 2)
 if __name__ == '__main__':
     src, vo = sys.argv[1], sys.argv[2]; J = json.load(open(src)); n = 0
     for l in J['lines']:
         wj = json.load(open(f"{vo}/vis3/{l['id']}.words.json")); ws = wj['words']; r = rate(ws); sp = l.get('speed') or J['speed']
-        if len(ws) >= 5 and r > TARGET: new, why = max(0.6, min(sp, J['speed']) * TARGET / r), f'{r} syl/s'
+        if len(ws) >= 5 and r > TARGET: new, why = respeed(sp if J.get('keep') else min(sp, J['speed']), r), f'{r} syl/s'
         elif heard(l['text'], wj.get('whisper', '')) < 0.9 or wj.get('interpolated', 0) > 2: new, why = max(0.6, sp * 0.96), f"clock heard {heard(l['text'], wj.get('whisper', ''))} interp {wj.get('interpolated')}"
         else: continue
         l['speed'] = round(new, 3); n += 1
