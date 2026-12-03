@@ -1,7 +1,7 @@
 // Test máy gác đúng page · ngôn ngữ · giờ (functions/api/_social_audit.js, chủ 23/11). Chạy: node scripts/test/social-audit.mjs
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { auditPosts, postViolation, clipLang, purgeWrongLang, healChanCfg, dedupePlan } from '../../functions/api/_social_audit.js';
+import { auditPosts, postViolation, clipLang, purgeWrongLang, healChanCfg, dedupePlan, dedupeYt } from '../../functions/api/_social_audit.js';
 import { peakOk, peakSlot, zonedToMs, LANG_TZ, schedule, capCfg, normCfg } from '../../functions/api/_distribution.js';
 import { slotAt, YT_SLOTS, MAIN_SLOTS } from '../../functions/api/youtube.js';
 let n = 0; const ok = (c, m) => { assert.ok(c, m); n++; };
@@ -82,4 +82,16 @@ ok(/state NOT IN \('failed', 'cancelled', 'skipped'\)/.test(fs.readFileSync('fun
   ok((await healChanCfg(db, true)).fixed === 0, 'heal chạy lại → 0 (idempotent)'); }
 { const ch = (id, plat, title) => [id, { platform: plat, title, cfg: { lang: 'en', tz: 'America/New_York' } }], xa = auditPosts({ now, chans: new Map([ch('UC1', 'youtube', 'Lexkite English'), ch('gc-youtube-25', 'youtube', 'Lexkite English'), ch('UC2', 'youtube', 'Lexkite app')]), clips: new Map(), posts: [{ channel_id: 'UC1', clip: 'y1', ms: at('2026-12-02', '19:40') }, { channel_id: 'gc-youtube-25', clip: 'y1', ms: at('2026-12-02', '19:40') }, { channel_id: 'UC1', clip: 'y2', ms: at('2026-12-02', '19:40') }, { channel_id: 'UC2', clip: 'y2', ms: at('2026-12-03', '19:40') }] });
   ok(xa.xchan_n === 1 && xa.xchan[0].clip === 'y2', 'trùng chéo kênh gộp bí danh: UC… và gc-youtube-N cùng tên = MỘT kênh thật (y1 không tính), y2 trên 2 kênh thật (tính)'); }
+// 03/12: reup YouTube (cine-news-library/living-room/supermarket trên 2–3 kênh) – giữ 1 bản: đã tải lên > đã gửi GrabCast > queued > kế hoạch > planned sớm nhất; chỉ gỡ bản TƯƠNG LAI
+{ const { DatabaseSync } = await import('node:sqlite'), sql = new DatabaseSync(':memory:'), db = { prepare: q => { const st = sql.prepare(q); return { bind: (...p) => ({ all: async () => ({ results: st.all(...p) }), run: async () => st.run(...p), first: async () => st.get(...p) }) }; } };
+  sql.exec("CREATE TABLE dist_social (clip TEXT, channel_id TEXT, platform TEXT, slot_ms INTEGER, source TEXT, rule INTEGER, state TEXT, err TEXT, updated INTEGER, PRIMARY KEY (clip, channel_id)); CREATE TABLE yt_plan (clip TEXT PRIMARY KEY, channel_id TEXT, slot_ms INTEGER, source TEXT); CREATE TABLE yt_queue (clip TEXT PRIMARY KEY, channel_id TEXT, status TEXT, video_id TEXT, publish_at TEXT)");
+  const nowY = Date.parse('2026-12-03T12:00:00Z'), H = 36e5, ds = sql.prepare("INSERT INTO dist_social (clip, channel_id, platform, slot_ms, source, rule, state, updated) VALUES (?, ?, 'youtube', ?, 'auto', 0, ?, 1)");
+  sql.prepare("INSERT INTO yt_queue VALUES ('lib', 'UCen', 'done', 'kGBZ2WISKwM', '2026-11-28T17:12:00.000Z')").run(); ds.run('lib', 'gc-youtube-25', nowY + 72 * H, 'planned'); ds.run('lib', 'gc-youtube-26', nowY + 48 * H, 'planned');
+  ds.run('sup', 'gc-youtube-25', nowY + 10 * H, 'pushed'); ds.run('sup', 'gc-youtube-26', nowY + 5 * H, 'planned'); ds.run('sup', 'gc-youtube-30', nowY + 5 * 60e3, 'planned');   // bản đã gửi GrabCast thắng; bản sắp tới < 15 phút không đụng
+  ds.run('ok1', 'gc-youtube-25', nowY + 24 * H, 'planned'); sql.prepare("INSERT INTO yt_plan VALUES ('ok1', 'gc-youtube-25', ?, 'auto')").run(nowY + 24 * H);   // cùng kênh = một bài, không phải reup
+  ds.run('pl', 'gc-youtube-26', nowY + 30 * H, 'planned'); sql.prepare("INSERT INTO yt_plan VALUES ('pl', 'UCen', ?, 'auto')").run(nowY + 20 * H);
+  const dry = await dedupeYt(db, nowY, false); ok(dry.clips === 3 && dry.cancelled_social === 4 && dry.removed_plan === 0 && dry.kept_live === 1 && sql.prepare("SELECT COUNT(*) n FROM dist_social WHERE state = 'skipped'").get().n === 0, `reup dry-run: 3 clip, 4 bài tương lai sẽ gỡ, 1 bản không gỡ được, không ghi (${JSON.stringify(dry)})`);
+  await dedupeYt(db, nowY, true); const st = (c, ch) => sql.prepare('SELECT state, err FROM dist_social WHERE clip = ? AND channel_id = ?').get(c, ch);
+  ok(st('lib', 'gc-youtube-25').err === 'reup-yt' && st('lib', 'gc-youtube-26').state === 'skipped' && st('sup', 'gc-youtube-25').state === 'pushed' && st('sup', 'gc-youtube-26').state === 'skipped' && st('sup', 'gc-youtube-30').state === 'planned' && st('ok1', 'gc-youtube-25').state === 'planned' && st('pl', 'gc-youtube-26').state === 'skipped' && sql.prepare("SELECT COUNT(*) n FROM yt_plan WHERE clip = 'pl'").get().n === 1, 'reup apply: giữ bản đã tải/gửi/kế hoạch, gỡ bản GrabCast YouTube tương lai, cùng kênh không tính');
+  ok((await dedupeYt(db, nowY, true)).cancelled_social === 0, 'reup chạy lại → 0 (idempotent)'); }
 console.log(`✓ social-audit: ${n} kiểm`);
