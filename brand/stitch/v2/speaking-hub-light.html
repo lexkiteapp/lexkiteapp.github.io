@@ -7,7 +7,7 @@
   <!-- Plus Jakarta Sans & Material Symbols Rounded -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,400..700,0..1,-50..200" />
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
@@ -43,7 +43,7 @@
           },
           fontFamily: {
             sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
-            mono: ['"JetBrains Mono"', 'monospace'],
+            mono: ['"ui-monospace"', 'monospace'],
           },
           boxShadow: {
             'tactile-coral': '0 4px 0 #C93E20',
@@ -141,7 +141,7 @@
       </section>
 
       <!-- Teacher Slot Placeholder (As specified: empty rounded placeholder labelled "teacher-slot", no human photos or drawn people) -->
-      <div class="relative bg-gradient-to-b from-[#F2EEE6] to-[#EAE3D6] border-2 border-dashed border-[#D2C7B6] rounded-2xl p-3.5 flex items-center gap-3.5 shadow-sm" data-slot="teacher-slot">
+      <div class="relative bg-gradient-to-b from-[#F5EFE6] to-[#ECE4D7] border-2 border-dashed border-[#E6DCCB] rounded-2xl p-3.5 flex items-center gap-3.5 shadow-sm" data-slot="teacher-slot">
         <div class="w-12 h-12 rounded-xl bg-white border border-[#E6DCCB] flex items-center justify-center text-brand flex-shrink-0 shadow-sm">
           <span class="material-symbols-outline text-[24px]">support_agent</span>
         </div>
@@ -158,7 +158,7 @@
       <section aria-labelledby="question-heading" class="bg-white rounded-2xl p-4 border border-[#E6DCCB] shadow-tactile-card space-y-3.5">
         <!-- Top Chip and Counter -->
         <div class="flex items-start justify-between gap-2 flex-wrap">
-          <div class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#F8F4EC] text-brand border border-[#CDE3E1]">
+          <div class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#F8F4EC] text-brand border border-[#E6DCCB]">
             <span class="material-symbols-rounded text-[16px] text-brand">info</span>
             <span class="text-[12px] font-bold leading-normal">Short questions about you</span>
           </div>
@@ -197,10 +197,10 @@
       </section>
 
       <!-- Recording Section: Centerpiece Microphone with Calm Timer & Visual Anchor -->
-      <section aria-label="Recording controls" class="bg-gradient-to-b from-white to-[#FDF8F0] rounded-2xl p-5 border border-[#E6DCCB] shadow-tactile-card flex flex-col items-center text-center">
+      <section aria-label="Recording controls" class="bg-gradient-to-b from-white to-[#FBF7F1] rounded-2xl p-5 border border-[#E6DCCB] shadow-tactile-card flex flex-col items-center text-center">
         <!-- Calm Timer Display -->
         <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#F8F4EC] border border-[#E6DCCB] mb-3">
-          <span class="w-2.5 h-2.5 rounded-full bg-[#107C41]"></span>
+          <span class="w-2.5 h-2.5 rounded-full bg-[#15803D]"></span>
           <span class="font-mono text-[22px] font-bold tracking-wider text-ink-primary">00:00</span>
           <span class="text-[11px] font-bold uppercase text-ink-muted tracking-wider">Ready</span>
         </div>
@@ -225,13 +225,13 @@
 
         <!-- Waveform standby indicator -->
         <div class="flex items-center gap-1 mt-3.5 h-4 px-3 py-1 rounded-full bg-[#F8F4EC]" aria-hidden="true">
-          <span class="w-1 h-2 rounded-full bg-[#B8ABA0]"></span>
-          <span class="w-1 h-3 rounded-full bg-[#A8988D]"></span>
-          <span class="w-1 h-1.5 rounded-full bg-[#B8ABA0]"></span>
+          <span class="w-1 h-2 rounded-full bg-[#A3B9B7]"></span>
+          <span class="w-1 h-3 rounded-full bg-[#7E9599]"></span>
+          <span class="w-1 h-1.5 rounded-full bg-[#A3B9B7]"></span>
           <span class="w-1 h-3.5 rounded-full bg-brand"></span>
-          <span class="w-1 h-2 rounded-full bg-[#B8ABA0]"></span>
-          <span class="w-1 h-3 rounded-full bg-[#A8988D]"></span>
-          <span class="w-1 h-1.5 rounded-full bg-[#B8ABA0]"></span>
+          <span class="w-1 h-2 rounded-full bg-[#A3B9B7]"></span>
+          <span class="w-1 h-3 rounded-full bg-[#7E9599]"></span>
+          <span class="w-1 h-1.5 rounded-full bg-[#A3B9B7]"></span>
         </div>
       </section>
 
@@ -245,7 +245,7 @@
           <span class="text-[11px] font-bold text-brand bg-brand-surface px-2 py-0.5 rounded-md">Band 7.0+</span>
         </div>
 
-        <ul class="divide-y divide-[#F4EFE6] space-y-1">
+        <ul class="divide-y divide-[#F5EFE6] space-y-1">
           <!-- Word 1 -->
           <li class="pt-2 first:pt-0 pb-2 flex items-center justify-between gap-3">
             <div class="min-w-0 flex-1">
@@ -347,7 +347,7 @@
       <!-- Bottom Audio Check & Examiner Room Footer Note (Comfortable reassurance) -->
       <div class="pt-2 pb-4 text-center">
         <div class="inline-flex items-center gap-1.5 text-[12px] font-semibold text-ink-muted">
-          <span class="material-symbols-rounded text-[16px] text-[#107C41]">check_circle</span>
+          <span class="material-symbols-rounded text-[16px] text-[#15803D]">check_circle</span>
           <span>Microphone active & calibrated</span>
         </div>
         <p class="text-[11px] text-ink-muted mt-1">Take a breath — you can pause and re-record anytime before submitting.</p>
