@@ -329,13 +329,14 @@
     }
     $('#genSave').onclick = async ev => {
       ev.stopPropagation();
+      const btn = ev.currentTarget; // giữ nút ngay lúc bấm (sự kiện phát xong thì currentTarget thành null – lỗi #/review 'setting textContent' 150+ lượt)
       const text = $('#genTxt').value.trim();
       if (!text) return;
       if (!UI.wordRegex(c.word).test(text)) return toast(t('Câu cần có từ “{word}” nhé', { word: c.word }));
       c.contexts = [{ text, title: 'Câu của tôi', at: Date.now() }, ...c.contexts].slice(0, 5);
       await Cards.update(c); state.cards[key] = c;
-      App.reward({ xp: Game.xpFor('answer', { mode: 'write' }) }, ev.currentTarget); Sfx.correct();
-      ev.currentTarget.textContent = '✓ ' + t('Đã lưu'); ev.currentTarget.disabled = true;
+      App.reward({ xp: Game.xpFor('answer', { mode: 'write' }) }, btn.isConnected ? btn : null); Sfx.correct();
+      btn.textContent = '✓ ' + t('Đã lưu'); btn.disabled = true;
     };
     $('#flipBtn').onclick = flip;
     $('#toggleRev').onclick = () => { session.reverse = !session.reverse; showCard(); };
