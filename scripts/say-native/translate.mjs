@@ -83,7 +83,8 @@ async function runLines() {   // after the meanings (every L1 row needs its mean
         const { a, b } = await AI.judgePair({ mode: 'judge', lang, items: cand });
         for (const x of cand) {
           const slangKept = x.tr.toLowerCase().includes(x.k.split('|')[0].split(' ')[0]) || x.k.endsWith('|hook');   // the example must keep the English slang
-          const ok = score(a, x.k) >= 4 && score(b, x.k) >= 4 && slangKept;
+          const oneLine = !x.tr.includes(';') || x.w.includes(';');   // một câu, không phải danh sách phương án
+          const ok = score(a, x.k) >= 4 && score(b, x.k) >= 4 && slangKept && oneLine;
           if (ok) { (LN[x.k] = LN[x.k] || {})[lang] = x.tr; kept++; }
           if (!ok) (REJ[lang + '|' + x.k] = REJ[lang + '|' + x.k] || []).push(x.tr);
           console.log(`lines ${lang} ${ok ? '✓' : '✗'} ${x.w} → ${x.tr}  [${a && a.model}:${score(a, x.k)} ${b && b.model}:${score(b, x.k)}${slangKept ? '' : ' slang-lost'}]`);
