@@ -429,7 +429,7 @@
     if (cur < pickTime(state.stats, s) || inQuiet(cur, s) || ((state.stats.days[todayKey()] || 0) > 0 && !(it0 && it0.type === 'goal'))) return;
     if (await Store.get('lastNotified', '') === todayKey()) return;
     await Store.set('lastNotified', todayKey());
-    const c = await caches.open('lk-meta').catch(() => null), r = c && await c.match('/__meta'); // SW đã nhắc hôm nay (push) → thôi
+    const c = await caches.open('lk-meta').catch(() => null), r = c && await c.match('/__meta').catch(() => null); // SW đã nhắc hôm nay (push) → thôi
     if (r) { const m = await r.json().catch(() => ({})); if (m.notified === new Date().toISOString().slice(0, 10)) return; }
     const it = p.find(x => x.day === todayKey()) || { ...generic(tr).gen, url: '#/review' };
     notify(false, it);
