@@ -25,7 +25,7 @@ Tần suất FrequencyWords `pt_br` (CC BY-SA, chỉ thứ hạng); Wiktionary/k
 | W4 | Lộ trình ngày (`path-ui.json`, #2818), gọi AI | path-ui xong; gọi AI bổ sung |
 | W5 | Đề luyện định dạng Celpe-Bras + A1–C2, nguồn Tatoeba | engine #2796; nguồn 6 cấp #2827 |
 | W6 | Add-on nhận câu pt (không quyền mới) | chưa |
-| W7 | Bật `ready:true` ở `web/js/target.js`, giao diện web (`exam-ui.js` TX.pt, `App.ptX`) | chờ W1–W5 |
+| W7 | Bật `ready:true` ở `web/js/target.js`, giao diện web (`exam-ui.js` TX.pt, `App.ptX`) | lộ trình ngày `ptd` + cuộc gọi + Target (cờ `pt_course`/`pt_course_pct`/`pt_kill`, mặc định TẮT; `pt_pilot` không còn mở khóa); bật cờ: chờ |
 
 ## 5. Rủi ro
 Giọng pt-BR duy nhất (Kokoro `pf_dora`) – kiểm trước khi bật; ngân sách byte web/js, web/cpack gần đầy → gói pt đi `web/packs`; chép đề Celpe-Bras thật bị cấm (chỉ định dạng, tự soạn).

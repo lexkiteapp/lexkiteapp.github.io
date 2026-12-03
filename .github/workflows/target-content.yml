@@ -99,6 +99,9 @@ jobs:
       - name: IPA bài phát âm pt (W3) – bảng 'ipa' của pron.json khớp espeak-ng pt-br + gói px web/packs/tl/pt khớp nguồn
         if: ${{ matrix.tl == 'pt' }}
         run: pip install -q "phonemizer-fork==3.3.2" "espeakng-loader==0.2.4" && TL=pt python3 scripts/target/tl_ipa_fill.py --pron && node scripts/target/px-pack.mjs pt --check
+      - name: Lộ trình ngày + cuộc gọi AI pt (W4) – gói khớp nguồn, LanguageTool pt-BR 0 lỗi trên câu điền từ + lời cuộc gọi
+        if: ${{ matrix.tl == 'pt' }}
+        run: node scripts/target/drill-pack.mjs --tl pt --check --lt && node scripts/target/calls-check.mjs --tl pt --lt && node scripts/target/calls-pack.mjs pt --check
       - name: IPA bài phát âm fr (W3) – bảng 'ipa' của pron.json khớp espeak-ng fr-fr (lệch = đỏ, in từng mục)
         if: ${{ matrix.tl == 'fr' }}
         run: TL=fr python3 scripts/target/tl_ipa_fill.py --pron
