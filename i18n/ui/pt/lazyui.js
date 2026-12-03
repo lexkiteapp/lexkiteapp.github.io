@@ -552,6 +552,7 @@
 "Nói hoặc viết":"Falar ou escrever",
 "Nói vào micro, AI nhận dạng giọng và chấm điểm ngay":"Fale no microfone e obtenha pontuação instantânea de IA",
 "Nói, viết, tự đặt câu":"Falando, escrevendo, fazendo suas próprias frases",
+"Nếu bạn lỡ học 1–2 ngày, hệ thống sẽ tự động dùng lượt đóng băng (1 lượt mỗi ngày) để giữ chuỗi ngày liên tiếp.":"Se você faltar 1–2 dias, um congelamento de sequência é usado automaticamente (1 por dia) para manter sua sequência.",
 "Nếu bạn lỡ quên học 1 ngày, hệ thống sẽ tự động dùng 1 lượt đóng băng để giữ chuỗi ngày liên tiếp.":"Se você faltar um dia de estudo, 1 congelamento de sequência é usado automaticamente para proteger sua sequência.",
 "Nếu ngừng ôn <b id=\"mDays\">7</b> ngày → còn nhớ khoảng <b id=\"mPct\"></b>":"Pare de revisar por <b id=\"mDays\">7</b> dias → você ainda se lembraria de cerca de <b id=\"mPct\"></b>",
 "Nền tảng (band < 4.5)":"Fundação (banda <4,5)",

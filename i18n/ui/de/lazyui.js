@@ -552,6 +552,7 @@
 "Nói hoặc viết":"Sprechen oder schreiben",
 "Nói vào micro, AI nhận dạng giọng và chấm điểm ngay":"Sprechen Sie in das Mikrofon und erhalten Sie sofort eine KI-Bewertung",
 "Nói, viết, tự đặt câu":"Sprechen, schreiben, eigene Sätze bilden",
+"Nếu bạn lỡ học 1–2 ngày, hệ thống sẽ tự động dùng lượt đóng băng (1 lượt mỗi ngày) để giữ chuỗi ngày liên tiếp.":"Wenn Sie 1–2 Tage verpassen, wird automatisch Serienschutz verwendet (1 pro Tag), damit Ihre Serie bestehen bleibt.",
 "Nếu bạn lỡ quên học 1 ngày, hệ thống sẽ tự động dùng 1 lượt đóng băng để giữ chuỗi ngày liên tiếp.":"Wenn Sie einen Lerntag verpassen, wird automatisch 1 Serienschutz verwendet, um Ihre Serie zu bewahren.",
 "Nếu ngừng ôn <b id=\"mDays\">7</b> ngày → còn nhớ khoảng <b id=\"mPct\"></b>":"Hören Sie <b id=\"mDays\">7</b> Tage lang auf zu rezensieren → Sie erinnern sich noch an <b id=\"mPct\"></b>",
 "Nền tảng (band < 4.5)":"Grundlage (Band < 4,5)",

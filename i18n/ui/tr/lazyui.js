@@ -552,6 +552,7 @@
 "Nói hoặc viết":"Konuş veya yaz",
 "Nói vào micro, AI nhận dạng giọng và chấm điểm ngay":"Mikrofona konuşun ve anında AI puanlaması alın",
 "Nói, viết, tự đặt câu":"Konuşmak, yazmak, kendi cümlelerinizi kurmak",
+"Nếu bạn lỡ học 1–2 ngày, hệ thống sẽ tự động dùng lượt đóng băng (1 lượt mỗi ngày) để giữ chuỗi ngày liên tiếp.":"1–2 gün kaçırırsanız serinizi korumak için seri dondurma otomatik olarak kullanılır (günde 1).",
 "Nếu bạn lỡ quên học 1 ngày, hệ thống sẽ tự động dùng 1 lượt đóng băng để giữ chuỗi ngày liên tiếp.":"Bir günlük çalışmayı kaçırırsanız, serinizi korumak için otomatik olarak 1 seri dondurma kullanılır.",
 "Nếu ngừng ôn <b id=\"mDays\">7</b> ngày → còn nhớ khoảng <b id=\"mPct\"></b>":"<b id=\"mDays\">7</b> gün boyunca incelemeyi bırakın → <b id=\"mPct\"></b> hakkında hâlâ hatırlanırsınız",
 "Nền tảng (band < 4.5)":"Temel (bant < 4,5)",

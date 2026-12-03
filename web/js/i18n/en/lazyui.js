@@ -1017,4 +1017,5 @@ Khóa khung app cần ngay → để ở nhóm gốc hoặc en/xcore.js; scripts
 '{n} dạng câu hỏi': '{n} question types',
 'Luyện từng phần': 'Practice by part',
 '{n} phần': '{n} parts',
+"Nếu bạn lỡ học 1–2 ngày, hệ thống sẽ tự động dùng lượt đóng băng (1 lượt mỗi ngày) để giữ chuỗi ngày liên tiếp.": "If you miss 1–2 days, a streak freeze is used automatically (1 per day) to keep your streak going.",
 }); })(typeof self !== 'undefined' ? self : this);
