@@ -6,7 +6,7 @@
 import fs from 'node:fs'; import path from 'node:path'; import { execFileSync } from 'node:child_process'; import { createRequire } from 'node:module';
 import { JSDOM } from 'jsdom';
 import { PILOT, VOICE, SEL, norm, key, sentences, textHash, audioUrl, jsonPath } from './lib.mjs';
-import { loadKokoro, SR } from '../word-audio/kokoro.mjs';
+import { loadKokoro, SR } from '../word-audio/kokoro.mjs'; import { isMain } from '../lib/is-main.mjs';
 
 const args = process.argv.slice(2), oi = args.indexOf('--out'), OUTA = oi >= 0 ? args.splice(oi, 2)[1] : '.listen-out';
 const LANG = args[0] || 'en', SLUGS = (args[1] || PILOT[LANG].join(',')).split(',').filter(Boolean), DIST = process.env.BLOG_OUT || 'dist';
@@ -82,4 +82,4 @@ async function main() {
   if (failed.length) console.error(`::error::${failed.length} bài lỗi: ${failed.join(' | ')}`); // bài khác vẫn phát hành; chạy lại → băm bỏ qua bài đã xong
   if (failed.length && !done.length) process.exit(1);
 }
-if (import.meta.url === `file://${process.argv[1]}`) await main();
+if (isMain(import.meta.url)) await main();
