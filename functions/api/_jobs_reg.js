@@ -1362,6 +1362,59 @@ export const REG = {
    "_note": "3/12: bundle tăng dần main sau mỗi lần đẩy (giãn cách 60') + hằng ngày → Kho Drive 2 bản (file nhỏ, ~6 lượt gọi; không thuê drive_pool để không bị việc footage chặn RPO). docs/BACKUP.md"
   },
   {
+   "id": "media-archive",
+   "workflow": "media-archive.yml",
+   "cron": [
+    "30 11 * * 3"
+   ],
+   "priority": "archive",
+   "resources": [
+    "drive_pool",
+    "gh_minutes"
+   ],
+   "minutes": 90,
+   "est": {
+    "drive_calls": 60
+   },
+   "lease": true,
+   "_note": "3/12: bản thứ hai ngoài GitHub cho kho media m1/m2/m4 (bundle khi main đổi) + Release không dựng lại được; R2 đóng băng. docs/BACKUP.md"
+  },
+  {
+   "id": "backup-health",
+   "workflow": "backup-health.yml",
+   "cron": [
+    "50 7 * * *",
+    "20 9 1 * *"
+   ],
+   "priority": "reports",
+   "resources": [
+    "gh_minutes"
+   ],
+   "minutes": 90,
+   "est": {
+    "drive_calls": 30
+   },
+   "lease": false,
+   "_note": "3/12: tuổi sổ sao lưu hằng ngày (1 phút, không gọi Drive) + diễn tập khôi phục mọi loại ngày 1 hằng tháng (chỉ TẢI từ Drive). docs/BACKUP.md §2"
+  },
+  {
+   "id": "offsite-sync",
+   "workflow": "offsite-sync.yml",
+   "cron": [
+    "5 1 * * *"
+   ],
+   "priority": "archive",
+   "resources": [
+    "gh_minutes"
+   ],
+   "minutes": 40,
+   "est": {
+    "drive_calls": 20
+   },
+   "lease": false,
+   "_note": "3/12: bản sao thứ ba ngoài GitHub + Google → Hugging Face dataset private (chỉ TẢI từ Drive bản đã kiểm sha256; D1 vốn mã hoá). docs/BACKUP.md"
+  },
+  {
    "id": "quality-sweep",
    "workflow": "quality-sweep.yml",
    "cron": [

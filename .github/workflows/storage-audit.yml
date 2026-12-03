@@ -56,8 +56,10 @@ jobs:
         run: |
           git fetch -q --depth 1 origin main && git worktree add -q ../base FETCH_HEAD
           # mỗi bản dựng ~9 phút: chạy SONG SONG (hai thư mục độc lập), nối tiếp thì vượt 14 phút
-          (npm ci --no-audit --no-fund >/dev/null && bash scripts/build-web.sh >/dev/null) & A=$!
-          (cd ../base && npm ci --no-audit --no-fund >/dev/null && bash scripts/build-web.sh >/dev/null) & B=$!
+          # TMPDIR riêng: build-web.sh đặt cache npm ở $TMPDIR/lexkite-npm-cache, dùng chung khi chạy song song → npx cài đè nhau
+          mkdir -p "$RUNNER_TEMP/a" "$RUNNER_TEMP/b"
+          (export TMPDIR="$RUNNER_TEMP/a"; npm ci --no-audit --no-fund >/dev/null && bash scripts/build-web.sh >/dev/null) & A=$!
+          (export TMPDIR="$RUNNER_TEMP/b"; cd ../base && npm ci --no-audit --no-fund >/dev/null && bash scripts/build-web.sh >/dev/null) & B=$!
           wait $A; wait $B
       - uses: ./.github/actions/playwright-cache
         with: { browsers: '--with-deps chromium' }
