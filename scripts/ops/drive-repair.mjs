@@ -15,11 +15,18 @@ export function largePlan(plan, { large = LARGE, maxFiles = CI_MAX_FILES, maxByt
   for (const g of plan || []) { if (+g.size <= large || !g.to || +g.copies >= +g.want || out.length >= maxFiles || bytes + +g.size > maxBytes) continue; out.push(g); bytes += +g.size; }
   return out;
 }
+/** Lời gọi chỉ đọc (kế hoạch dry_run, health): Worker chậm → thử lại; hết lượt vẫn ném lỗi (đỏ). */
+export async function retryRead(fn, { tries = 3, wait = 20000 } = {}) {
+  for (let i = 1; ; i++) {
+    try { return await fn(); }
+    catch (e) { if (i >= tries || !(e.status >= 500 || e.name === 'TimeoutError')) throw e; console.error(`::warning::${e.status || e.name} – thử lại ${i}/${tries - 1}`); await new Promise(res => setTimeout(res, wait * i)); }
+  }
+}
 /** Chép bù file lớn qua CI. Bản tải về sai sha256 thì không tải lên. → { done, failed } */
 export async function ciRepair(deps = {}, opts = {}) {
   const api = deps.api || driveApi, download = deps.download || downloadCopy, upload = deps.upload || driveUpload, dir = deps.dir || fs.mkdtempSync(path.join(os.tmpdir(), 'drive-repair-'));
   let done = 0, failed = 0;
-  for (const g of largePlan((await api('repair', { dry_run: true })).plan, opts)) {
+  for (const g of largePlan((await retryRead(() => api('repair', { dry_run: true }))).plan, opts)) {
     const file = path.join(dir, g.sha);
     try {
       const row = ((await api('where', { q: g.sha, gstate: 'ok' })).copies || []).find(c => c.sha256 === g.sha && c.file_id);
@@ -46,7 +53,7 @@ async function main() {
       await new Promise(res => setTimeout(res, 1500));
     }
     const ci = await ciRepair(); done += ci.done; failed += ci.failed;
-    const h = await driveApi('health', {});
+    const h = await retryRead(() => driveApi('health', {}));
     summary(`### drive-repair\n- chép bù ${done} file (qua CI ${ci.done}) · lỗi ${failed} · còn thiếu ${left ?? 0}\n- sau health: thiếu ${h.under_replicated} · chỉ 1 bản ${h.single} · chỉ còn trên Drive mất kết nối ${h.lost_only}`);
     process.exit(h.single > 0 && failed > 0 ? 1 : 0);
   } catch (e) {
