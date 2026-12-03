@@ -11,6 +11,7 @@ import { channelData } from './_funnel.js';
 import { tierShare, landStats } from './_cpm.js';
 import { loadDays, merge, top, distinctBy, sumOf, freqOf, perDay, unkey, vidsHash } from './_rollup.js';
 import { purgeNotices } from './notices.js';
+import { learnSummary } from './_streak.js';
 import { purgeConfig, ADS_PUBLIC } from './config.js';
 import { stats as adsStatsOf, guardOf, revPack as adsRevPack } from './_ads.js';
 import { SEL as ADS_REV_SEL } from './ads-report.js';
@@ -464,10 +465,9 @@ export const OPS = {
     if (m.body) {
       const top = (() => { try { return JSON.parse(m.body); } catch (e) { return {}; } })(), d = await docJson(m.body);
       if (d) {
-        const days = Object.keys((d.stats && d.stats.days) || {}).sort(), g = d.game || {}, tot = g.total || {};
-        let streak = 0; const set = new Set(days), t = new Date(); if (!set.has(t.toISOString().slice(0, 10))) t.setUTCDate(t.getUTCDate() - 1);
-        while (set.has(t.toISOString().slice(0, 10)) && streak < 400) { streak++; t.setUTCDate(t.getUTCDate() - 1); }
-        learn = { xp: g.xp || 0, studyDays: days.length, lastStudy: days[days.length - 1] || '', streak, reviews: tot.reviews || 0, newWords: tot.newWords || 0, quizzes: tot.quizzes || 0, readings: tot.readings || 0, spoken: tot.spoken || 0, badges: Object.keys(g.badges || {}).length, chunks: top.chunks || 0 };
+        const g = d.game || {}, tot = g.total || {}, ls = learnSummary(d); // ngày học = stats ∪ game.days (khóa ngày địa phương), chuỗi tính cả ngày đóng băng – functions/api/_streak.js
+        const { studyDays, lastStudy, streak } = ls;
+        learn = { xp: g.xp || 0, studyDays, lastStudy, streak, reviews: tot.reviews || 0, newWords: tot.newWords || 0, quizzes: tot.quizzes || 0, readings: tot.readings || 0, spoken: tot.spoken || 0, badges: Object.keys(g.badges || {}).length, chunks: top.chunks || 0 };
       }
     }
     // Ngăn chi tiết: quyền AI, báo lỗi người này gửi, thông báo đã đọc, dòng thời gian (gộp từ các mốc sẵn có – không đọc bảng lớn)
