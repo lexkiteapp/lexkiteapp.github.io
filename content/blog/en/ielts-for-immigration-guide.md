@@ -81,6 +81,8 @@ The full chart, from CLB 4 to CLB 10, is in our [IELTS to CLB conversion](/en/bl
 
 The [GOV.UK Skilled Worker English page](https://www.gov.uk/skilled-worker-visa/knowledge-of-english) says you must prove English to at least CEFR level **B2** in reading, writing, speaking and listening. The exception noted on the page covers people who held the visa before 8 January 2026 and are extending or updating it, who need B1. You can prove English through a UK school qualification, a degree taught in English with the right assessment, or a Secure English Language Test. Nationals of a list of majority English-speaking countries, which includes Canada, Australia, New Zealand and the USA, are exempt. Doctors, dentists, nurses, midwives and vets who have passed an assessment accepted by their professional body do not need to prove it again.
 
+If you are a nurse deciding which test to take for registration, our comparison of [OET vs IELTS for nurses](/en/blog/oet-vs-ielts-for-nurses/) sets out the regulators' score tables.
+
 The [SELT guidance](https://www.gov.uk/guidance/prove-your-english-language-abilities-with-a-secure-english-language-test-selt) names **IELTS for UKVI** as an approved test, says you can only take it with an approved provider at an approved centre, and says results are valid for two years from the award date. The level and the version (Academic or General Training) depend on your route, so open the guidance for your visa and the approved-tests list. Partner, parent, settlement and citizenship applications need a test of Speaking and Listening only, which changes which test you book.
 
 ### Australia: levels by skill

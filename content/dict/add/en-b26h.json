@@ -1,0 +1,752 @@
+{
+ "vassal": {
+  "mis": [
+   {
+    "w": "The vassals were paying homage for the king.",
+    "r": "The vassals were paying homage to the king.",
+    "why": "Homage is paid to a lord, so the correct preposition is to."
+   },
+   {
+    "w": "He was a vassal from the duke.",
+    "r": "He was a vassal of the duke.",
+    "why": "A vassal belongs to a lord, and this relationship is shown with of."
+   }
+  ],
+  "u": "Vassal is a term from medieval history for someone who received land from a lord and owed him loyalty, military service or payments in return. Today it also appears figuratively, as in a vassal state, a country controlled by a stronger power. Compare serf, who worked the land without noble status, and subject, which is much broader."
+ },
+ "zebra": {
+  "mis": [
+   {
+    "w": "Zebra is running across the plain.",
+    "r": "A zebra is running across the plain.",
+    "why": "Singular countable nouns like zebra need an article such as a or the."
+   },
+   {
+    "w": "Cross the road at the zebra.",
+    "r": "Cross the road at the zebra crossing.",
+    "why": "In British English the striped pedestrian path is a zebra crossing; zebra alone means the animal."
+   }
+  ],
+  "u": "Zebra is a countable noun for the striped wild animal of Africa, closely related to horses and donkeys. In British English, zebra crossing names a street crossing painted with black and white stripes; Americans usually say crosswalk. Pronunciation differs: Americans say ZEE-bra, while many British speakers say ZEB-ra. Calling a zebra a striped horse suits children's talk, not science."
+ },
+ "zombie": {
+  "mis": [
+   {
+    "w": "I feel like zombie this morning.",
+    "r": "I feel like a zombie this morning.",
+    "why": "Zombie is a countable noun, so it needs an article after like."
+   },
+   {
+    "w": "There are many zombie in the movie.",
+    "r": "There are many zombies in the movie.",
+    "why": "After many, a countable noun must be plural."
+   }
+  ],
+  "u": "Zombie began as a figure from Haitian folklore and became famous through horror films about the walking dead. In everyday speech it is often figurative: someone who is exhausted or acting without thinking may say they feel like a zombie. It also works before nouns, as in zombie movie or zombie company, a business that survives only on debt."
+ },
+ "zone": {
+  "mis": [
+   {
+    "w": "We live on a different time zone.",
+    "r": "We live in a different time zone.",
+    "why": "A zone is an area, so we say in a zone, not on."
+   },
+   {
+    "w": "You need to step out of your comfortable zone.",
+    "r": "You need to step out of your comfort zone.",
+    "why": "The fixed phrase is comfort zone, using the noun comfort, not the adjective comfortable."
+   }
+  ],
+  "u": "Zone suggests an area marked out for a special purpose or with its own rules, such as a parking zone, a war zone or a time zone. It sounds more official than area and more specific than region. Many fixed phrases use it: comfort zone, danger zone, and in the zone, meaning fully focused while playing or working."
+ },
+ "bioaccumulation": {
+  "mis": [
+   {
+    "w": "Mercury bioaccumulations in fish are dangerous.",
+    "r": "Mercury bioaccumulation in fish is dangerous.",
+    "why": "Bioaccumulation is an uncountable process noun, so it is not normally made plural."
+   },
+   {
+    "w": "Bioaccumulation means toxins increase from one level of the food chain to the next.",
+    "r": "Biomagnification means toxins increase from one level of the food chain to the next.",
+    "why": "Bioaccumulation happens inside one organism; the increase across food chain levels is biomagnification."
+   }
+  ],
+  "u": "Bioaccumulation is a technical term in ecology and toxicology for the gradual build-up of a substance, such as mercury or pesticides, inside one organism because it is absorbed faster than it is removed. Students often confuse it with biomagnification, which describes concentrations rising up a food chain. It is uncountable and usually followed by of plus the substance."
+ },
+ "metastasis": {
+  "mis": [
+   {
+    "w": "The doctors found several metastasis in the liver.",
+    "r": "The doctors found several metastases in the liver.",
+    "why": "The plural of metastasis is metastases, following the Greek pattern of analysis and analyses."
+   },
+   {
+    "w": "The cancer has metastasis to the bones.",
+    "r": "The cancer has metastasized to the bones.",
+    "why": "Metastasis is a noun; the verb form is metastasize."
+   }
+  ],
+  "u": "Metastasis is a medical noun for the spread of cancer from where it started to other parts of the body, and also for a new tumour formed this way. Its plural is metastases, and the related verb is metastasize. In everyday conversation people simply say the cancer has spread; metastasis sounds clinical and appears in reports and research."
+ },
+ "absence": {
+  "mis": [
+   {
+    "w": "Please excuse my absent yesterday.",
+    "r": "Please excuse my absence yesterday.",
+    "why": "After my you need the noun absence; absent is an adjective."
+   },
+   {
+    "w": "He was punished for his absence in class.",
+    "r": "He was punished for his absence from class.",
+    "why": "Absence is followed by from when naming the place you did not go to."
+   }
+  ],
+  "u": "Absence is the noun form of absent and can be countable, as in frequent absences, or uncountable in general statements. Use absence from for the place you missed, and in the absence of to mean without something, a formal phrase common in reports. Leave of absence refers to official permission to be away from work for a period."
+ },
+ "blind": {
+  "mis": [
+   {
+    "w": "He is blind of one eye.",
+    "r": "He is blind in one eye.",
+    "why": "The fixed pattern for one eye is blind in, not blind of."
+   },
+   {
+    "w": "The blinds people need guide dogs.",
+    "r": "Blind people need guide dogs.",
+    "why": "Adjectives in English never take a plural -s, even before plural nouns."
+   }
+  ],
+  "u": "Blind describes a person or animal that cannot see, either completely or partly. Common patterns are go blind for losing sight and blind in one eye. The blind can refer to blind people as a group, but many now prefer blind people or visually impaired people, which sound more respectful. Figuratively, blind to means unable to notice something."
+ },
+ "boom": {
+  "mis": [
+   {
+    "w": "There has been a boom of online shopping.",
+    "r": "There has been a boom in online shopping.",
+    "why": "Boom takes the preposition in before the area that is growing."
+   },
+   {
+    "w": "The economy had a big booming.",
+    "r": "The economy had a big boom.",
+    "why": "Booming is an adjective or verb form; after a big you need the noun boom."
+   }
+  ],
+  "u": "As a noun meaning a sudden rise, boom is used for business, prices, population or popularity, usually with in: a boom in tourism. It suggests rapid, exciting growth that may not last, which is why it often pairs with bust. Growth is neutral and steady, while boom is dramatic. The adjective booming describes the thriving thing itself."
+ },
+ "consultant": {
+  "mis": [
+   {
+    "w": "She works as management consultant.",
+    "r": "She works as a management consultant.",
+    "why": "After work as, a singular job noun needs the article a."
+   },
+   {
+    "w": "We hired a consulter to improve our sales.",
+    "r": "We hired a consultant to improve our sales.",
+    "why": "The noun for a paid expert adviser is consultant; consulter is rarely used."
+   }
+  ],
+  "u": "A consultant is an expert paid to give professional advice, usually from outside the organisation, in fields like management, IT or engineering. It sounds more formal and business-like than adviser. In British hospitals, consultant also means a senior specialist doctor. You work as a consultant, act as a consultant to a company, or hire one for a project."
+ },
+ "crew": {
+  "mis": [
+   {
+    "w": "Three crews were injured in the accident.",
+    "r": "Three crew members were injured in the accident.",
+    "why": "Crew means the whole group; to count individual people, say crew members."
+   },
+   {
+    "w": "On our flight, the cabin crews served drinks.",
+    "r": "On our flight, the cabin crew served drinks.",
+    "why": "One plane has one crew, so singular crew already refers to all the staff."
+   }
+  ],
+  "u": "Crew is a collective noun for all the people working together on a ship, plane, train or film set, and in casual speech for any group of workers or friends. In British English it often takes a plural verb (the crew are tired); American English prefers singular. For one person, say a crew member, since a crew never means an individual."
+ },
+ "cuisine": {
+  "mis": [
+   {
+    "w": "I love Vietnam cuisine.",
+    "r": "I love Vietnamese cuisine.",
+    "why": "Cuisine is described with the nationality adjective, not the country name."
+   },
+   {
+    "w": "This restaurant served me a delicious cuisine.",
+    "r": "This restaurant served me a delicious meal.",
+    "why": "Cuisine means a style of cooking, not a single meal on your plate."
+   }
+  ],
+  "u": "Cuisine refers to a style of cooking, especially one linked to a country, region or chef, and it sounds more formal than food. Use it with adjectives like French, local or traditional, not to talk about one dish. It is pronounced kwih-ZEEN, borrowed from French. In ordinary conversation, people more often say Thai food than Thai cuisine."
+ },
+ "division": {
+  "mis": [
+   {
+    "w": "There is a clear division among work and free time.",
+    "r": "There is a clear division between work and free time.",
+    "why": "When two things are separated, division is followed by between."
+   },
+   {
+    "w": "The cake was division into four parts.",
+    "r": "The cake was divided into four parts.",
+    "why": "Division is a noun; for the action in a passive sentence, use the verb divided."
+   }
+  ],
+  "u": "Division covers both the act of splitting something and the result: a part of an organisation, a disagreement within a group, or in maths the opposite of multiplication. Use division of to name what is split and division between for two sides. Deep divisions describes serious disagreement, a more formal option than split, which also sounds more sudden."
+ },
+ "exception": {
+  "mis": [
+   {
+    "w": "Everyone came with exception of Tom.",
+    "r": "Everyone came with the exception of Tom.",
+    "why": "The fixed phrase needs the article: with the exception of."
+   },
+   {
+    "w": "This is an exception of the rule.",
+    "r": "This is an exception to the rule.",
+    "why": "Exception takes to before the rule or pattern it breaks."
+   }
+  ],
+  "u": "An exception is something that does not follow a rule or pattern. Key phrases are make an exception, meaning to allow special treatment, with the exception of, a formal way to say except, and without exception, meaning in every case. To take exception to something means to feel offended by it, an idiom unrelated to rules."
+ },
+ "excuse": {
+  "mis": [
+   {
+    "w": "He always says excuses for being late.",
+    "r": "He always makes excuses for being late.",
+    "why": "The natural verb with excuse is make, not say."
+   },
+   {
+    "w": "She has an excuse about missing the meeting.",
+    "r": "She has an excuse for missing the meeting.",
+    "why": "Excuse is followed by for plus the -ing form of the action being explained."
+   }
+  ],
+  "u": "As a noun, excuse ends with an s sound, while the verb ends with a z sound. An excuse can be a true reason, but it often hints that the reason is weak or invented; reason itself is neutral. People make excuses or offer one, and say there is no excuse for something to criticise it strongly."
+ },
+ "extension": {
+  "mis": [
+   {
+    "w": "The teacher gave me an extend on my essay.",
+    "r": "The teacher gave me an extension on my essay.",
+    "why": "Extend is the verb; after an you need the noun extension."
+   },
+   {
+    "w": "They built an extension at the house.",
+    "r": "They built an extension to the house.",
+    "why": "A part added to a building is an extension to it, not at it."
+   }
+  ],
+  "u": "Extension has two common everyday meanings in this sense: a room or section added to a building, and extra time allowed to finish a task. You build an extension to a house, and you ask for, get or grant an extension, often on a deadline or visa. In offices, extension also means an internal phone number."
+ },
+ "fallout": {
+  "mis": [
+   {
+    "w": "The fallouts spread over Europe.",
+    "r": "The fallout spread over Europe.",
+    "why": "Fallout is uncountable, so it is not used in the plural."
+   },
+   {
+    "w": "The two friends had a fallout.",
+    "r": "The two friends had a falling-out.",
+    "why": "A quarrel is a falling-out; fallout means radioactive dust or the bad results of an event."
+   }
+  ],
+  "u": "Fallout first means the radioactive dust that settles after a nuclear explosion or accident, and it is uncountable. From this, it gained a common figurative use for the unpleasant consequences of an event, as in the political fallout from a scandal. Do not confuse it with the verb fall out, meaning to argue, or the noun falling-out."
+ },
+ "fragment": {
+  "mis": [
+   {
+    "w": "The vase broke in fragments.",
+    "r": "The vase broke into fragments.",
+    "why": "For breaking into pieces, English uses into, not in."
+   },
+   {
+    "w": "A fragment glass cut my hand.",
+    "r": "A fragment of glass cut my hand.",
+    "why": "Fragment needs of before the material it comes from."
+   }
+  ],
+  "u": "A fragment is a small piece broken off something larger, and it suggests the original object is incomplete or damaged. It is more formal than bit or piece and common in archaeology, medicine and news reports. It can also describe a short part of a text, song or memory. As a noun the stress falls on FRAG; the verb is stressed on the second syllable."
+ },
+ "gay": {
+  "mis": [
+   {
+    "w": "He is a gay.",
+    "r": "He is gay.",
+    "why": "Using gay as a noun with an article can sound offensive; use it as an adjective."
+   },
+   {
+    "w": "My sister came out to be gay.",
+    "r": "My sister came out as gay.",
+    "why": "The phrase for telling others about your sexuality is come out as, not come out to be."
+   }
+  ],
+  "u": "Gay is the usual, respectful adjective for people attracted to the same sex, and it can describe men or women, though women often prefer lesbian. Use it as an adjective: a gay man, openly gay. Homosexual sounds clinical or dated in everyday talk. Using gay to mean bad or stupid is offensive, and its old meaning of cheerful survives mostly in older literature."
+ },
+ "gene": {
+  "mis": [
+   {
+    "w": "She has the gene of blue eyes.",
+    "r": "She has the gene for blue eyes.",
+    "why": "A gene is linked to a trait with for, not of."
+   },
+   {
+    "w": "This disease is gene.",
+    "r": "This disease is genetic.",
+    "why": "Gene is a noun; to describe something caused by genes, use the adjective genetic."
+   }
+  ],
+  "u": "A gene is a unit inside cells that carries information passed from parents to children and helps decide traits such as eye colour or the risk of some diseases. It is countable and often follows verbs like carry, inherit and pass on. Do not confuse it with the adjective genetic. In casual speech, it's in her genes means a quality runs in the family."
+ },
+ "ignorance": {
+  "mis": [
+   {
+    "w": "Ignorance in the law is no excuse.",
+    "r": "Ignorance of the law is no excuse.",
+    "why": "Ignorance is followed by of before the thing a person does not know."
+   },
+   {
+    "w": "He ignored the facts because of his ignorant.",
+    "r": "He ignored the facts because of his ignorance.",
+    "why": "After his you need the noun ignorance; ignorant is an adjective."
+   }
+  ],
+  "u": "Ignorance means lacking knowledge or information, and it is uncountable. It can sound critical, especially in sheer ignorance, but it is neutral in phrases like ignorance of the law. Note that the verb ignore does not mean to be ignorant: ignoring is choosing not to pay attention, while ignorance is simply not knowing."
+ },
+ "inductance": {
+  "mis": [
+   {
+    "w": "Solder the inductance onto the circuit board.",
+    "r": "Solder the inductor onto the circuit board.",
+    "why": "An inductor is the physical component; inductance is the property it has."
+   },
+   {
+    "w": "Inductance cooktops heat pans quickly.",
+    "r": "Induction cooktops heat pans quickly.",
+    "why": "Induction is the process, so appliances are named after induction, not the measured property inductance."
+   }
+  ],
+  "u": "Inductance is a technical term in physics and electrical engineering for the property of a conductor or coil that resists changes in current by producing a voltage. It is measured in henries. Keep three related words apart: induction is the process, an inductor is the component, and inductance is the measurable quantity. It is usually uncountable."
+ },
+ "industrial": {
+  "mis": [
+   {
+    "w": "My classmates are very industrial and study every day.",
+    "r": "My classmates are very industrious and study every day.",
+    "why": "Industrious means hardworking; industrial relates to factories and industry."
+   },
+   {
+    "w": "The industry area is near the port.",
+    "r": "The industrial area is near the port.",
+    "why": "Before area, use the adjective industrial, not the noun industry."
+   }
+  ],
+  "u": "Industrial describes things connected with industry, factories and large-scale production, as in industrial waste or an industrial city. It is a classifying adjective, so it is rarely used with very. Learners often mix it up with industrious, which describes hardworking people. In British English, industrial action means a strike or other protest by workers."
+ },
+ "initiative": {
+  "mis": [
+   {
+    "w": "He did it on his own initiatives.",
+    "r": "He did it on his own initiative.",
+    "why": "In this sense initiative is uncountable, so it has no plural."
+   },
+   {
+    "w": "You should make the initiative.",
+    "r": "You should take the initiative.",
+    "why": "The natural verb in this phrase is take, not make."
+   }
+  ],
+  "u": "In the sense of personal ability, initiative is uncountable and means acting on your own judgement without being told. Employers praise people who show initiative or use their initiative. Take the initiative means to act first before others do. As a countable noun, an initiative is a new plan or programme, like a government initiative."
+ },
+ "leukemia": {
+  "mis": [
+   {
+    "w": "She was diagnosed of leukemia.",
+    "r": "She was diagnosed with leukemia.",
+    "why": "Diagnosed is followed by with before the name of the disease."
+   },
+   {
+    "w": "He has a leukemia.",
+    "r": "He has leukemia.",
+    "why": "Disease names like leukemia are normally uncountable and take no article."
+   }
+  ],
+  "u": "Leukemia is a cancer of the blood and bone marrow in which abnormal white blood cells multiply. The spelling leukemia is American; British English writes leukaemia. Like most disease names it is uncountable, though types are countable in medical writing, as in acute leukemias. People are diagnosed with it, treated for it, or die of it."
+ },
+ "migraine": {
+  "mis": [
+   {
+    "w": "She suffers of migraines.",
+    "r": "She suffers from migraines.",
+    "why": "Suffer is followed by from before an illness."
+   },
+   {
+    "w": "My head is migraine today.",
+    "r": "I have a migraine today.",
+    "why": "Migraine is a noun for the illness, so you have or get one; it does not describe your head."
+   }
+  ],
+  "u": "A migraine is not just a strong headache: it is a recurring condition that often brings nausea and sensitivity to light. You get, have or suffer from migraines. It can be countable (I had a migraine last night) or uncountable when naming the condition. British speakers often say MEE-graine, while Americans usually say MY-graine."
+ },
+ "patronage": {
+  "mis": [
+   {
+    "w": "The festival is under patronage of the queen.",
+    "r": "The festival is under the patronage of the queen.",
+    "why": "The fixed phrase is under the patronage of, with the."
+   },
+   {
+    "w": "Thank you for your patronages.",
+    "r": "Thank you for your patronage.",
+    "why": "Patronage is uncountable, so it has no plural form."
+   }
+  ],
+  "u": "Patronage is the formal support, often financial, that a powerful person or organisation gives to an artist, charity or cause. In business it also means a customer's regular custom, as in thank you for your patronage. In politics it can be negative, meaning the power to give jobs to supporters. Sponsorship sounds more commercial than patronage."
+ },
+ "pension": {
+  "mis": [
+   {
+    "w": "My grandfather lives with a small pension.",
+    "r": "My grandfather lives on a small pension.",
+    "why": "To say money is your means of support, English uses live on."
+   },
+   {
+    "w": "He gets pension every month.",
+    "r": "He gets a pension every month.",
+    "why": "Pension is countable here, so in the singular it needs an article."
+   }
+  ],
+  "u": "A pension is a regular payment made to someone after retirement, from the government, an employer or a private plan. People receive, draw or live on a pension, and pensioners are the people who get one. In British English pension fund and pension scheme are common; Americans often say retirement plan. In Europe, pension can also mean a small guesthouse."
+ },
+ "pirate": {
+  "mis": [
+   {
+    "w": "The ship was attacked from pirates.",
+    "r": "The ship was attacked by pirates.",
+    "why": "In the passive, the doer of the action is introduced with by."
+   },
+   {
+    "w": "Pirate attacked the boat last night.",
+    "r": "A pirate attacked the boat last night.",
+    "why": "Pirate is a singular countable noun here, so it needs an article."
+   }
+  ],
+  "u": "A pirate is a criminal who attacks and robs ships at sea, a figure from history and adventure stories but also a real modern problem in some waters. By extension, the word describes people who illegally copy films, music or software. Buccaneer and corsair sound historical, while pirate is the everyday word. The related noun piracy names the crime."
+ },
+ "protection": {
+  "mis": [
+   {
+    "w": "Wear a hat for protect from the sun.",
+    "r": "Wear a hat for protection from the sun.",
+    "why": "After for you need a noun, so use protection, not the verb protect."
+   },
+   {
+    "w": "This cream gives protection of sunburn.",
+    "r": "This cream gives protection against sunburn.",
+    "why": "The danger you are kept safe from follows from or against, not of."
+   }
+  ],
+  "u": "Protection is usually uncountable and names the state of being kept safe or the thing that keeps you safe. Use protection from or against for the danger, and protection of for what is being protected, as in protection of wildlife. It is common in fixed areas such as data protection, consumer protection and witness protection."
+ },
+ "rail": {
+  "mis": [
+   {
+    "w": "We travelled by the rail.",
+    "r": "We travelled by rail.",
+    "why": "With by for transport, rail takes no article, like by bus or by car."
+   },
+   {
+    "w": "The train went out of the rails.",
+    "r": "The train went off the rails.",
+    "why": "The fixed phrase is off the rails, also used figuratively for things going wrong."
+   }
+  ],
+  "u": "A rail is a long bar, usually metal, fixed in place to hold onto, hang things on, or guide trains. In the plural, rails are the tracks a train runs on, and rail alone can mean the railway system, as in rail travel. Go off the rails is a common idiom meaning to start behaving badly or lose control."
+ },
+ "rat": {
+  "mis": [
+   {
+    "w": "There are many rat in the basement.",
+    "r": "There are many rats in the basement.",
+    "why": "After many, a countable noun like rat must be plural."
+   },
+   {
+    "w": "Rats is dangerous to health.",
+    "r": "Rats are dangerous to health.",
+    "why": "Rats is plural, so it takes the plural verb are."
+   }
+  ],
+  "u": "A rat is a rodent like a mouse but larger, with a long tail, and it is often linked to dirt and disease. English speakers do not use rat and mouse interchangeably: size matters. Figuratively, calling someone a rat means they are disloyal, and smell a rat means to suspect something is wrong. Lab rat can describe a person used for testing."
+ },
+ "rebellion": {
+  "mis": [
+   {
+    "w": "The people started a rebellion to the king.",
+    "r": "The people started a rebellion against the king.",
+    "why": "Rebellion is followed by against for the ruler or authority being opposed."
+   },
+   {
+    "w": "The rebellion was put out quickly.",
+    "r": "The rebellion was put down quickly.",
+    "why": "The phrasal verb for ending a rebellion by force is put down; put out is used for fires."
+   }
+  ],
+  "u": "Rebellion means organised, often violent resistance to a government or ruler, and it also describes a young person's refusal to obey parents or rules, as in teenage rebellion. Revolt is similar but often shorter, while revolution implies the system actually changes. Rebellions are led, crushed or put down, and people rise in rebellion against authority."
+ },
+ "reflex": {
+  "mis": [
+   {
+    "w": "He has good reflex.",
+    "r": "He has good reflexes.",
+    "why": "When talking about how fast someone reacts, reflexes is normally plural."
+   },
+   {
+    "w": "The goalkeeper has amazing reflections.",
+    "r": "The goalkeeper has amazing reflexes.",
+    "why": "Reflection means an image in a mirror or careful thought; quick reactions are reflexes."
+   }
+  ],
+  "u": "A reflex is a reaction your body makes automatically, such as blinking or pulling your hand away from heat, without conscious thought. In sports and driving, people talk about quick or sharp reflexes, usually in the plural. Doctors test reflexes by tapping the knee. Do not confuse it with reflection, which involves light or careful thinking."
+ },
+ "regent": {
+  "mis": [
+   {
+    "w": "His uncle became the regent of the young king.",
+    "r": "His uncle became regent for the young king.",
+    "why": "A regent rules for or on behalf of a monarch, so for is the natural preposition."
+   },
+   {
+    "w": "The regent queen ruled until her son was eighteen.",
+    "r": "The queen regent ruled until her son was eighteen.",
+    "why": "In this title regent comes after the noun, as in queen regent and prince regent."
+   }
+  ],
+  "u": "A regent governs a country temporarily because the real monarch is a child, ill or away, so the word belongs mainly to history and royal news. It often follows a title, as in prince regent or queen regent. You act as regent or rule as regent, and the period of rule is a regency. It does not mean an ordinary king or queen."
+ },
+ "silence": {
+  "mis": [
+   {
+    "w": "We ate our dinner in the silence.",
+    "r": "We ate our dinner in silence.",
+    "why": "In silence is a fixed phrase with no article."
+   },
+   {
+    "w": "The room was silence.",
+    "r": "The room was silent.",
+    "why": "After be, use the adjective silent; silence is a noun."
+   }
+  ],
+  "u": "Silence means a complete absence of sound, and also not speaking or not giving information. It is usually uncountable but can be countable for a particular period, as in long or awkward silences. Silence often feels heavier than quiet, which can just mean low noise. Common phrases include break the silence, in silence and a minute's silence for the dead."
+ },
+ "slang": {
+  "mis": [
+   {
+    "w": "He taught me some new slangs.",
+    "r": "He taught me some new slang words.",
+    "why": "Slang is usually uncountable, so for individual items say slang words or terms."
+   },
+   {
+    "w": "In slang language, cool means good.",
+    "r": "In slang, cool means good.",
+    "why": "Slang already means a type of language, so adding language is redundant."
+   }
+  ],
+  "u": "Slang is very informal language, often used by a particular group such as teenagers or gamers, and it changes quickly. It is normally uncountable: use slang words or a slang expression for single items. Slang differs from jargon, which is the technical vocabulary of a profession, and from colloquial language, which is informal but widely accepted in everyday speech."
+ },
+ "strict": {
+  "mis": [
+   {
+    "w": "My teacher is very strict to us.",
+    "r": "My teacher is very strict with us.",
+    "why": "For people, strict is followed by with."
+   },
+   {
+    "w": "Smoking is strict forbidden here.",
+    "r": "Smoking is strictly forbidden here.",
+    "why": "To modify the adjective forbidden, you need the adverb strictly."
+   }
+  ],
+  "u": "Strict describes people who demand that rules are obeyed, and rules or limits that must be followed exactly. Use strict with for people and strict about for the area of behaviour: strict with students, strict about homework. Strict is often neutral or even positive, while harsh suggests unfairness and stern describes a serious, unsmiling manner."
+ },
+ "style": {
+  "mis": [
+   {
+    "w": "I like his style of teach.",
+    "r": "I like his style of teaching.",
+    "why": "After the preposition of, a verb must take the -ing form."
+   },
+   {
+    "w": "This dress is very style.",
+    "r": "This dress is very stylish.",
+    "why": "Style is a noun; to describe something fashionable, use the adjective stylish."
+   }
+  ],
+  "u": "Style is a characteristic way of doing something, such as writing, teaching, leading or dressing. It is often combined with another noun, as in learning style or leadership style, or followed by of plus -ing. Way is more neutral and everyday, while style implies a recognisable personal or typical pattern. In style means fashionable or elegant."
+ },
+ "tank": {
+  "mis": [
+   {
+    "w": "Fill the tank by water.",
+    "r": "Fill the tank with water.",
+    "why": "The substance that goes into a container follows with, not by."
+   },
+   {
+    "w": "I need to clean my fishes tank.",
+    "r": "I need to clean my fish tank.",
+    "why": "In compound nouns the first noun is usually singular, so it is fish tank."
+   }
+  ],
+  "u": "A tank is a large container for liquid or gas, and it often appears in compound nouns that name the contents or use: fish tank, fuel tank, water tank. In American English a gas tank holds fuel; British speakers say petrol tank. Tank also means an armoured military vehicle, and a think tank is a group of experts who advise governments."
+ },
+ "team": {
+  "mis": [
+   {
+    "w": "We work like a team.",
+    "r": "We work as a team.",
+    "why": "To describe the role you function in, use as, not like."
+   },
+   {
+    "w": "He is a team of our project.",
+    "r": "He is a team member on our project.",
+    "why": "Team means the whole group; one person is a team member."
+   }
+  ],
+  "u": "A team is a group of people who work or play together toward a shared goal, from a research team to a football team. In British English it can take a plural verb when you think of the members (the team are celebrating). For one person, say team member or teammate. Team is more purposeful than group, which can be any collection."
+ },
+ "terrorist": {
+  "mis": [
+   {
+    "w": "The terrorism planted a bomb.",
+    "r": "The terrorist planted a bomb.",
+    "why": "Terrorism is the activity; a person who does it is a terrorist."
+   },
+   {
+    "w": "The police arrested two terrorist.",
+    "r": "The police arrested two terrorists.",
+    "why": "After a number greater than one, the countable noun must be plural."
+   }
+  ],
+  "u": "A terrorist uses violence or threats against ordinary people to frighten a population and achieve political aims. The word is also common as a modifier, as in terrorist attack or terrorist group. It is a strong, judgemental label, so news writers sometimes prefer militant or attacker when facts are unclear. Terrorism names the activity itself."
+ },
+ "text": {
+  "mis": [
+   {
+    "w": "There are a lot of texts on this page.",
+    "r": "There is a lot of text on this page.",
+    "why": "For the amount of written words in general, text is uncountable."
+   },
+   {
+    "w": "I sent him a message text.",
+    "r": "I sent him a text message.",
+    "why": "The compound is text message, with text first as the modifier."
+   }
+  ],
+  "u": "Text has two main noun uses: the written words of a book, article or document, often uncountable, and a short message sent by phone, which is countable. In study and exams, the text usually means the passage you must read or analyse. Text is broader than passage, which is a short extract, and more neutral than document, which suggests an official file."
+ },
+ "vice": {
+  "mis": [
+   {
+    "w": "Laziness is his worst virtue.",
+    "r": "Laziness is his worst vice.",
+    "why": "A virtue is a good quality; a bad habit or moral weakness is a vice."
+   },
+   {
+    "w": "She is the vice of the company president.",
+    "r": "She is the vice president of the company.",
+    "why": "As a prefix, vice means deputy and must attach to a title such as president."
+   }
+  ],
+  "u": "As a noun, vice means a moral fault or a bad habit, from serious wickedness to something small like eating too much chocolate, which people often mention humorously. It is the opposite of virtue. In crime reporting, vice refers to illegal activities such as prostitution and gambling, as in vice squad. Do not confuse it with the prefix vice-, meaning deputy."
+ },
+ "violence": {
+  "mis": [
+   {
+    "w": "There were many violences in the city.",
+    "r": "There was a lot of violence in the city.",
+    "why": "Violence is uncountable, so it has no plural and takes a lot of, not many."
+   },
+   {
+    "w": "He became violence when he was drunk.",
+    "r": "He became violent when he was drunk.",
+    "why": "After become, use the adjective violent, not the noun."
+   }
+  ],
+  "u": "Violence is uncountable and means the use of physical force to hurt people or damage things; in a wider sense it can describe extreme force, as in the violence of a storm. Common patterns include violence against someone and resort to violence. Aggression can be only threatening behaviour, while violence involves actual harm. The adjective is violent."
+ },
+ "zinc": {
+  "mis": [
+   {
+    "w": "This cereal contains a zinc.",
+    "r": "This cereal contains zinc.",
+    "why": "Zinc is an uncountable substance, so it takes no article."
+   },
+   {
+    "w": "The roof is made of zincs sheets.",
+    "r": "The roof is made of zinc sheets.",
+    "why": "When used before another noun, zinc stays singular."
+   }
+  ],
+  "u": "Zinc is a bluish-silver metal, chemical symbol Zn, and as a substance noun it is uncountable. It is widely used to coat steel against rust, a process called galvanizing, and in alloys such as brass. In health contexts it is an essential mineral found in meat and nuts, so you see zinc supplements and zinc deficiency."
+ },
+ "addition": {
+  "mis": [
+   {
+    "w": "In addition of English, she speaks French.",
+    "r": "In addition to English, she speaks French.",
+    "why": "The phrase is in addition to, not in addition of."
+   },
+   {
+    "w": "She speaks English. In addition, she also speaks French.",
+    "r": "She speaks English. In addition, she speaks French.",
+    "why": "In addition already means also, so using both is redundant."
+   }
+  ],
+  "u": "Addition means adding something or the thing that is added. A welcome or useful addition to a team, collection or building is a new part that improves it. In writing, in addition introduces an extra point and in addition to means as well as; both sound more formal than also or besides. In maths, addition is the operation of adding numbers."
+ },
+ "alcohol": {
+  "mis": [
+   {
+    "w": "He drinks too many alcohol.",
+    "r": "He drinks too much alcohol.",
+    "why": "Alcohol is uncountable, so use much, not many."
+   },
+   {
+    "w": "Alcohol drinks are not allowed.",
+    "r": "Alcoholic drinks are not allowed.",
+    "why": "Before drinks, use the adjective alcoholic, not the noun alcohol."
+   }
+  ],
+  "u": "Alcohol is uncountable when it means drinks such as wine, beer and spirits, and it sounds neutral and fairly formal compared with drink or the casual booze. Use alcoholic for drinks that contain it, and alcoholic as a noun for a person addicted to it. Typical phrases are drink alcohol, alcohol consumption and under the influence of alcohol."
+ },
+ "alphabet": {
+  "mis": [
+   {
+    "w": "Z is the last alphabet in English.",
+    "r": "Z is the last letter of the English alphabet.",
+    "why": "An alphabet is the whole set; a single symbol is a letter."
+   },
+   {
+    "w": "Put the names in alphabet order.",
+    "r": "Put the names in alphabetical order.",
+    "why": "Before order, use the adjective alphabetical, not the noun alphabet."
+   }
+  ],
+  "u": "An alphabet is the complete set of letters used to write a language, arranged in a fixed order, such as the Latin or Cyrillic alphabet. Learners often use alphabet for a single letter, but one symbol is a letter. Not every writing system is an alphabet: Chinese uses characters, and Japanese kana are syllabaries. The adjective is alphabetical."
+ },
+ "arrogant": {
+  "mis": [
+   {
+    "w": "He is arrogant with his money.",
+    "r": "He is arrogant about his money.",
+    "why": "Arrogant is followed by about when naming what someone is proud of."
+   },
+   {
+    "w": "His arrogant made everyone angry.",
+    "r": "His arrogance made everyone angry.",
+    "why": "After his, you need the noun arrogance, not the adjective."
+   }
+  ],
+  "u": "Arrogant describes someone who behaves as if they are more important, clever or skilled than others, and it is clearly negative. Confident is positive, while arrogant suggests rudeness and contempt. Proud can be good or bad, but arrogant is always bad. Its noun is arrogance, and it commonly describes attitudes, behaviour or tone, not only people."
+ }
+}

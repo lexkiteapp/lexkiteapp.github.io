@@ -1,0 +1,445 @@
+{
+  "v": 1,
+  "tl": "ko",
+  "variant": "ko-KR",
+  "status": "reviewed",
+  "source": {
+    "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 ko_full",
+    "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/ko/ko_full.txt",
+    "license": "CC BY-SA 4.0 (dữ liệu) – chỉ dùng thứ hạng để chọn từ; ghi công trong spec"
+  },
+  "words": [
+    {
+      "word": "판막",
+      "pos": "n",
+      "pron": "판막",
+      "romaja": "panmak",
+      "topik": 4,
+      "hanja": "板膜",
+      "ipa": "pʰanmak̚",
+      "gl": {
+        "vi": "van",
+        "en": "valve",
+        "es": "válvula",
+        "pt": "válvula",
+        "fr": "valve",
+        "de": "Ventil",
+        "id": "katup",
+        "th": "วาล์ว",
+        "zh": "瓣膜",
+        "ja": "弁膜",
+        "ko": "판막",
+        "hi": "वाल्व",
+        "ar": "صمام",
+        "ru": "клапан",
+        "tr": "valf"
+      },
+      "ex": {
+        "ko": "심장의 판막이 손상됐어요.",
+        "en": "The heart's valve is damaged."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 16321
+    },
+    {
+      "word": "우회전",
+      "pos": "n",
+      "pron": "우회전",
+      "romaja": "uhoejeon",
+      "topik": 2,
+      "hanja": "右回轉",
+      "ipa": "uhwedʑʌn",
+      "gl": {
+        "vi": "rẽ phải",
+        "en": "right turn",
+        "es": "giro a la derecha",
+        "pt": "virar à direita",
+        "fr": "tourner à droite",
+        "de": "Rechtsabbiegen",
+        "id": "belok kanan",
+        "th": "เลี้ยวขวา",
+        "zh": "右转",
+        "ja": "右折",
+        "ko": "우회전",
+        "hi": "दायां मुड़ना",
+        "ar": "انعطاف يمين",
+        "ru": "поворот направо",
+        "tr": "sağa dönüş"
+      },
+      "ex": {
+        "ko": "다음 교차로에서 우회전하세요.",
+        "en": "Turn right at the next intersection."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 16598
+    },
+    {
+      "word": "보장",
+      "pos": "n",
+      "pron": "보장",
+      "romaja": "bojang",
+      "topik": 3,
+      "hanja": "保障",
+      "ipa": "podʑaŋ",
+      "gl": {
+        "en": "guarantee",
+        "ko": "보장",
+        "es": "garantía",
+        "fr": "garantie",
+        "de": "Garantie",
+        "vi": "bảo đảm",
+        "pt": "garantia",
+        "id": "jaminan",
+        "th": "การรับประกัน",
+        "zh": "保证",
+        "ja": "保証",
+        "hi": "गारंटी",
+        "ar": "ضمان",
+        "ru": "гарантия",
+        "tr": "garanti"
+      },
+      "ex": {
+        "ko": "그는 내 안전을 보장해요.",
+        "en": "He guarantees my safety."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 19683
+    },
+    {
+      "word": "완성",
+      "pos": "n",
+      "pron": "완성",
+      "romaja": "wanseong",
+      "topik": 3,
+      "hanja": "完成",
+      "ipa": "wansʌŋ",
+      "gl": {
+        "en": "completion",
+        "ko": "완성",
+        "es": "completación",
+        "fr": "achèvement",
+        "de": "Vollendung",
+        "vi": "hoàn thành",
+        "pt": "conclusão",
+        "id": "penyelesaian",
+        "th": "การสำเร็จ",
+        "zh": "完成",
+        "ja": "完成",
+        "hi": "समाप्ति",
+        "ar": "اكتمال",
+        "ru": "завершение",
+        "tr": "tamamlama"
+      },
+      "ex": {
+        "ko": "프로젝트가 완성됐어요.",
+        "en": "The project has been completed."
+      },
+      "rank": 19731,
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "word": "지위",
+      "pos": "n",
+      "pron": "지위",
+      "romaja": "jiwi",
+      "topik": 3,
+      "hanja": "地位",
+      "ipa": "tɕiɥi",
+      "gl": {
+        "vi": "địa vị",
+        "en": "position",
+        "es": "posición",
+        "pt": "posição",
+        "fr": "position",
+        "de": "Position",
+        "id": "posisi",
+        "th": "ตำแหน่ง",
+        "zh": "地位",
+        "ja": "地位",
+        "ko": "지위",
+        "hi": "स्थिति",
+        "ar": "موقع",
+        "ru": "позиция",
+        "tr": "konum"
+      },
+      "ex": {
+        "ko": "그는 높은 지위를 가지고 있어요.",
+        "en": "He holds a high position."
+      },
+      "exForm": "지위를",
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 23036
+    },
+    {
+      "word": "이자",
+      "pos": "n",
+      "pron": "이자",
+      "romaja": "ija",
+      "topik": 2,
+      "hanja": "利子",
+      "ipa": "idʑa",
+      "gl": {
+        "vi": "tiền lãi",
+        "en": "interest",
+        "es": "interés",
+        "pt": "juros",
+        "fr": "intérêt",
+        "de": "Zins",
+        "id": "bunga",
+        "th": "ดอกเบี้ย",
+        "zh": "利子",
+        "ja": "利子",
+        "ko": "이자",
+        "hi": "ब्याज",
+        "ar": "فائدة",
+        "ru": "процент",
+        "tr": "faiz"
+      },
+      "ex": {
+        "ko": "은행에서 이자를 받았어요.",
+        "en": "I received interest from the bank."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 23077
+    },
+    {
+      "word": "라이벌",
+      "pos": "n",
+      "pron": "라이벌",
+      "romaja": "raibeol",
+      "topik": 3,
+      "ipa": "ɾaibʌl",
+      "gl": {
+        "vi": "đối thủ",
+        "en": "rival",
+        "es": "rival",
+        "pt": "rival",
+        "fr": "rival",
+        "de": "Rivale",
+        "id": "rival",
+        "th": "คู่แข่ง",
+        "zh": "竞争对手",
+        "ja": "ライバル",
+        "ko": "라이벌",
+        "hi": "प्रतिद्वंद्वी",
+        "ar": "منافس",
+        "ru": "соперник",
+        "tr": "rakip"
+      },
+      "ex": {
+        "ko": "그는 나의 가장 큰 라이벌이에요.",
+        "en": "He is my biggest rival."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "spot": true
+      },
+      "rank": 23096
+    },
+    {
+      "word": "쟤네",
+      "pos": "pron",
+      "pron": "쟤네",
+      "romaja": "jyaene",
+      "topik": 3,
+      "ipa": "tɕjɛne",
+      "gl": {
+        "vi": "mấy đứa kia; bọn nó",
+        "en": "those (people)",
+        "es": "ellos",
+        "pt": "eles",
+        "fr": "ils",
+        "de": "sie",
+        "id": "mereka",
+        "th": "พวกเขา",
+        "zh": "他们",
+        "ja": "彼ら",
+        "ko": "쟤네들",
+        "hi": "वे",
+        "ar": "هم",
+        "ru": "они",
+        "tr": "onlar"
+      },
+      "ex": {
+        "ko": "쟤네 정말 친절해요.",
+        "en": "They are really kind."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 24471
+    },
+    {
+      "word": "사적",
+      "pos": "n",
+      "pron": "사적",
+      "romaja": "sajeok",
+      "topik": 3,
+      "hanja": "私的",
+      "ipa": "sadʑʌk̚",
+      "gl": {
+        "vi": "(thuộc) riêng tư; cá nhân",
+        "en": "private; personal",
+        "es": "privado",
+        "pt": "privado",
+        "fr": "privé",
+        "de": "privat",
+        "id": "pribadi",
+        "th": "ส่วนตัว",
+        "zh": "私人的",
+        "ja": "私的な",
+        "ko": "사적",
+        "hi": "निजी",
+        "ar": "خاص",
+        "ru": "частный",
+        "tr": "özel"
+      },
+      "ex": {
+        "ko": "그건 사적인 문제예요.",
+        "en": "That is a private matter."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 24619,
+      "exForm": "사적인"
+    },
+    {
+      "word": "설명하다",
+      "pos": "v",
+      "pron": "설명하다",
+      "romaja": "seolmyeonghada",
+      "topik": 3,
+      "conj": "하",
+      "ipa": "sʌlmjʌŋhada",
+      "gl": {
+        "vi": "giải thích",
+        "en": "to explain",
+        "es": "explicar",
+        "pt": "explicar",
+        "fr": "expliquer",
+        "de": "erklären",
+        "id": "menjelaskan",
+        "th": "อธิบาย",
+        "zh": "解释",
+        "ja": "説明する",
+        "ko": "설명하다",
+        "hi": "समझाना",
+        "ar": "شرح",
+        "ru": "объяснять",
+        "tr": "açıklamak"
+      },
+      "ex": {
+        "ko": "선생님이 설명하는 것이 이해돼요.",
+        "en": "I understand what the teacher is explaining."
+      },
+      "exForm": "설명하는",
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 25339
+    }
+  ]
+}

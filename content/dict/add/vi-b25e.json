@@ -1,0 +1,752 @@
+{
+ "vaccination": {
+  "mis": [
+   {
+    "w": "Children must make vaccination before school.",
+    "r": "Children must have their vaccinations before school.",
+    "why": "Vaccination không đi với make; hãy nói have hoặc get a vaccination, hoặc dùng be vaccinated."
+   },
+   {
+    "w": "The doctor injected the vaccination into my arm.",
+    "r": "The doctor injected the vaccine into my arm.",
+    "why": "Vaccine là chất được tiêm; vaccination là hành động tiêm chất đó."
+   }
+  ],
+  "u": "Vaccination chỉ hành động hay quá trình tiêm vắc-xin, còn vaccine là chính chất được tiêm. Từ này đếm được khi nói từng mũi (two vaccinations) và không đếm được khi nói chung về việc tiêm chủng (support for vaccination). Động từ hay đi kèm là have, get, receive và give, còn against dẫn ra tên bệnh. Immunization là thuật ngữ y khoa rộng hơn; jab và shot mang tính thân mật."
+ },
+ "amnesia": {
+  "mis": [
+   {
+    "w": "He has an amnesia after the crash.",
+    "r": "He has amnesia after the crash.",
+    "why": "Khi chỉ tình trạng bệnh, amnesia không đếm được nên không dùng mạo từ."
+   },
+   {
+    "w": "She is amnesia and cannot remember her name.",
+    "r": "She has amnesia and cannot remember her name.",
+    "why": "Amnesia là danh từ; hãy dùng have hoặc suffer from, hoặc tính từ amnesiac."
+   }
+  ],
+  "u": "Amnesia là từ mang tính y khoa hoặc kịch tính để chỉ việc mất trí nhớ, thường sau chấn thương, bệnh tật hay cú sốc. Từ này thường không đếm được và đi sau have, suffer from hoặc develop. Forgetfulness tả những lần quên vặt hằng ngày như quên chìa khóa, nên đừng dùng amnesia cho chuyện đó trừ khi nói đùa. Selective amnesia hay được dùng theo nghĩa bóng cho người cố tình quên những sự thật khó xử."
+ },
+ "campus": {
+  "mis": [
+   {
+    "w": "Students live in campus.",
+    "r": "Students live on campus.",
+    "why": "Giới từ cố định là on campus, không dùng in campus."
+   },
+   {
+    "w": "There are many campus in this city.",
+    "r": "There are many campuses in this city.",
+    "why": "Số nhiều của campus là campuses, thêm đuôi -es theo quy tắc."
+   }
+  ],
+  "u": "Campus thường chỉ khu đất và các tòa nhà của một trường đại học, dù các công ty lớn như hãng công nghệ cũng nói corporate campus. Trong cụm cố định on campus và off campus không có mạo từ. Từ này cũng làm bổ ngữ: campus life, campus security. Premises trang trọng và mang tính pháp lý hơn, còn grounds nhấn vào khoảng đất trống quanh các tòa nhà."
+ },
+ "client": {
+  "mis": [
+   {
+    "w": "The bakery had many clients buying bread today.",
+    "r": "The bakery had many customers buying bread today.",
+    "why": "Client dành cho người trả tiền cho dịch vụ chuyên môn; người mua hàng trong cửa hàng là customers."
+   },
+   {
+    "w": "She is client of our bank.",
+    "r": "She is a client of our bank.",
+    "why": "Client là danh từ đếm được nên ở số ít cần có mạo từ."
+   }
+  ],
+  "u": "Client dùng cho người hoặc công ty trả tiền cho một dịch vụ chuyên môn, như luật sư, kế toán, công ty quảng cáo hay ngân hàng, còn customer hợp với cửa hàng và việc mua bán thường ngày. Patron là khách quen ủng hộ nhà hàng, thư viện hay nghệ sĩ. Trong kinh doanh, account có thể chỉ chính công ty khách hàng. Client đếm được, nên nói a client, our clients, và dùng cụm như client meeting hay client list."
+ },
+ "diagram": {
+  "mis": [
+   {
+    "w": "The diagram is on the page five.",
+    "r": "The diagram is on page five.",
+    "why": "Khi có số trang sau page thì không dùng mạo từ."
+   },
+   {
+    "w": "Look at the diagram in the left.",
+    "r": "Look at the diagram on the left.",
+    "why": "Vị trí trên trang dùng on the left hoặc on the right, không dùng in."
+   }
+  ],
+  "u": "Diagram là hình vẽ đơn giản giải thích cách một thứ vận hành hoặc các bộ phận nối với nhau, như wiring diagram hay flow diagram. Chart hoặc graph thường biểu diễn số liệu, còn sketch là bản vẽ phác nhanh. Trong báo cáo, ta nói the diagram shows hoặc illustrates điều gì đó, và hướng người đọc tới hình bằng see the diagram below hoặc as shown in the diagram."
+ },
+ "drum": {
+  "mis": [
+   {
+    "w": "He plays drum in a band.",
+    "r": "He plays the drums in a band.",
+    "why": "Với nhạc cụ, play thường đi với the, và cả bộ trống được gọi là the drums."
+   },
+   {
+    "w": "They store water in big drum.",
+    "r": "They store water in big drums.",
+    "why": "Drum là danh từ đếm được nên cần dạng số nhiều hoặc mạo từ."
+   }
+  ],
+  "u": "Drum có hai nghĩa thông dụng: một nhạc cụ gõ và một thùng hình trụ lớn đựng dầu, hóa chất hay nước. Với cả bộ trống của nhạc công, tiếng Anh nói the drums hoặc a drum kit, còn người chơi là drummer. So với barrel, vốn gợi thùng gỗ hay thùng bia, drum thường lớn hơn và bằng kim loại. Thành ngữ beat the drum for một ý tưởng nghĩa là cổ vũ nó rầm rộ."
+ },
+ "pollution": {
+  "mis": [
+   {
+    "w": "There are many pollutions in the city.",
+    "r": "There is a lot of pollution in the city.",
+    "why": "Pollution không đếm được nên đi với a lot of và động từ số ít."
+   },
+   {
+    "w": "Factories pollution the river.",
+    "r": "Factories pollute the river.",
+    "why": "Pollution là danh từ; động từ là pollute."
+   }
+  ],
+  "u": "Pollution không đếm được, nên tránh nói a pollution hay pollutions; với từng chất gây hại cụ thể hãy dùng pollutants. Từ này ghép với thứ bị ảnh hưởng: air, water, soil, noise hoặc light pollution. Contamination hẹp hơn, thường chỉ một chất nguy hiểm cụ thể lọt vào thực phẩm, nước hay mẫu thử. Động từ hay đi kèm là reduce, cut, cause, tackle và combat pollution."
+ },
+ "sauna": {
+  "mis": [
+   {
+    "w": "I went to sauna after the gym.",
+    "r": "I went to the sauna after the gym.",
+    "why": "Ở đây sauna là danh từ đếm được nên cần mạo từ the."
+   },
+   {
+    "w": "We did sauna at the hotel.",
+    "r": "We had a sauna at the hotel.",
+    "why": "Trong tiếng Anh, ta have hoặc take a sauna, không dùng do."
+   }
+  ],
+  "u": "Sauna có thể chỉ phòng gỗ nóng hoặc buổi xông trong đó, nên có thể nói sit in the sauna hoặc have a sauna. Nói chính xác, sauna dùng hơi nóng khô, còn steam room ẩm, dù nhiều người hay lẫn hai thứ. Trong mô tả khách sạn và phòng gym, từ này hay xuất hiện trong danh sách như pool, sauna and spa. Người ta cũng nói it is like a sauna để chỉ căn phòng rất nóng."
+ },
+ "statue": {
+  "mis": [
+   {
+    "w": "There is a statue about Lincoln in the park.",
+    "r": "There is a statue of Lincoln in the park.",
+    "why": "Tượng mô tả một người, nên dùng of chứ không dùng about."
+   },
+   {
+    "w": "He is a man of great statue.",
+    "r": "He is a man of great stature.",
+    "why": "Stature nghĩa là tầm vóc hay uy tín; statue là bức tượng."
+   }
+  ],
+  "u": "Statue là hình người hoặc con vật được tạc hay đúc, thường bằng hoặc lớn hơn người thật và hay đặt ở quảng trường. Sculpture rộng hơn, bao gồm cả tác phẩm trừu tượng và chính bộ môn điêu khắc. Tượng được put up, erected, unveiled hoặc toppled, và làm bằng đồng, cẩm thạch hay đá. Đừng nhầm statue với stature hay statute, những từ trông khá giống."
+ },
+ "tradition": {
+  "mis": [
+   {
+    "w": "In my country we have many traditional.",
+    "r": "In my country we have many traditions.",
+    "why": "Traditional là tính từ; danh từ đếm được là tradition."
+   },
+   {
+    "w": "We follow the tradition of give gifts.",
+    "r": "We follow the tradition of giving gifts.",
+    "why": "Sau giới từ of phải dùng động từ dạng -ing."
+   }
+  ],
+  "u": "Tradition có thể đếm được khi chỉ một phong tục cụ thể (a family tradition) hoặc không đếm được khi nói chung về lối sống được kế thừa (bound by tradition). Từ này gợi điều được truyền lại qua nhiều thế hệ, còn custom nhấn vào điều người ta thường làm, và convention là quy tắc xã hội được chấp nhận. Mẫu câu hữu ích là the tradition of doing something, it is a tradition to và by tradition."
+ },
+ "vengeance": {
+  "mis": [
+   {
+    "w": "He took vengeance to his enemy.",
+    "r": "He took vengeance on his enemy.",
+    "why": "Take vengeance dùng on trước người bị trừng phạt."
+   },
+   {
+    "w": "She vengeanced her father's death.",
+    "r": "She avenged her father's death.",
+    "why": "Vengeance chỉ là danh từ; động từ là avenge."
+   }
+  ],
+  "u": "Vengeance là từ trang trọng, khá văn chương để chỉ việc trừng phạt người đã làm hại mình, thường gặp trong truyện, phim và văn bản tôn giáo. Revenge là từ tương đương thường ngày và còn làm động từ được, điều vengeance không làm được. Thành ngữ with a vengeance chẳng liên quan đến trừng phạt mà nghĩa là rất mạnh mẽ, như trong the rain returned with a vengeance."
+ },
+ "bloc": {
+  "mis": [
+   {
+    "w": "The European Union is a big trading block.",
+    "r": "The European Union is a big trading bloc.",
+    "why": "Nhóm chính trị được viết là bloc; block nghĩa là khối đặc hoặc một dãy phố."
+   },
+   {
+    "w": "The country joined to the bloc in 2004.",
+    "r": "The country joined the bloc in 2004.",
+    "why": "Join là ngoại động từ, đi thẳng với tân ngữ mà không cần to."
+   }
+  ],
+  "u": "Bloc là từ khá trang trọng dùng trong chính trị và kinh tế để chỉ các nước, đảng phái hay cử tri hành động cùng nhau, như trading bloc hay voting bloc. Người học hay nhầm nó với block, từ phát âm giống hệt. Alliance thường gợi một thỏa thuận chính thức, nhất là quân sự, còn coalition hay dùng cho các đảng cùng lập chính phủ. Eastern bloc chỉ các nước từng là đồng minh của Liên Xô."
+ },
+ "coma": {
+  "mis": [
+   {
+    "w": "He has been in coma for a week.",
+    "r": "He has been in a coma for a week.",
+    "why": "Cụm thông dụng là in a coma, có mạo từ a."
+   },
+   {
+    "w": "She woke from the comma yesterday.",
+    "r": "She woke from the coma yesterday.",
+    "why": "Comma là dấu phẩy; coma, viết một chữ m, mới là trạng thái hôn mê."
+   }
+  ],
+  "u": "Coma là trạng thái hôn mê sâu và kéo dài, người bệnh không thể bị đánh thức, thường sau chấn thương hay bệnh nặng. Người ta go into, fall into, slip into hoặc come out of a coma, và bác sĩ có thể cho bệnh nhân vào induced coma. Ngất xỉu thì ngắn, còn stupor nhẹ hơn. Trong văn nói, người ta nói quá là food coma sau bữa ăn quá no."
+ },
+ "exorbitant": {
+  "mis": [
+   {
+    "w": "The hotel was very exorbitant.",
+    "r": "The hotel's prices were exorbitant.",
+    "why": "Exorbitant mô tả giá, chi phí hay yêu cầu, không mô tả chính nơi chốn hay sản phẩm."
+   },
+   {
+    "w": "The rent is too exorbitant for students.",
+    "r": "The rent is exorbitant for students.",
+    "why": "Exorbitant đã mang nghĩa quá cao, nên thêm too là thừa."
+   }
+  ],
+  "u": "Exorbitant là tính từ mạnh, trang trọng dùng cho giá, phí, tiền thuê hay yêu cầu cao một cách vô lý. Từ này áp dụng cho khoản tiền chứ không phải cửa hàng hay sản phẩm, nên nói exorbitant prices chứ không nói an exorbitant hotel. Vì bản thân nó đã mang nghĩa quá mức, hãy tránh nói too exorbitant. Extortionate nghe còn bức xúc hơn, còn steep thân mật hơn."
+ },
+ "inexorable": {
+  "mis": [
+   {
+    "w": "Prices rose inexorable.",
+    "r": "Prices rose inexorably.",
+    "why": "Để bổ nghĩa cho động từ cần dùng trạng từ inexorably."
+   },
+   {
+    "w": "The decline was inexorable, but we stopped it.",
+    "r": "The decline seemed inexorable, but we stopped it.",
+    "why": "Inexorable nghĩa là không thể ngăn lại, nên nói nó đã bị chặn là mâu thuẫn; hãy dùng seemed."
+   }
+  ],
+  "u": "Inexorable là tính từ trang trọng chỉ những quá trình tiến lên đều đặn và không thể ngăn lại, như the inexorable rise of prices hay the inexorable march of technology. Từ này thường mô tả xu hướng, sức mạnh hay thời gian hơn là con người. Relentless có thể tả người quyết tâm, còn inevitable nhấn vào kết quả hơn là sự chuyển động đều đặn. Trạng từ inexorably rất thông dụng."
+ },
+ "insatiable": {
+  "mis": [
+   {
+    "w": "She has an insatiable appetite of knowledge.",
+    "r": "She has an insatiable appetite for knowledge.",
+    "why": "Appetite đi với for trước thứ được khao khát."
+   },
+   {
+    "w": "He is unsatiable when it comes to praise.",
+    "r": "He is insatiable when it comes to praise.",
+    "why": "Tiền tố phủ định là in-; unsatiable không phải tiếng Anh chuẩn."
+   }
+  ],
+  "u": "Insatiable mô tả một khao khát không bao giờ được thỏa mãn hoàn toàn, và hay đi trước appetite, demand, curiosity hoặc thirst. Từ này có thể trung tính hoặc mang ý khen (an insatiable curiosity) hay chê (insatiable greed). Voracious nhấn vào việc ăn hoặc đọc rất nhiều, còn greedy thì rõ ràng tiêu cực. Hãy nhớ cách viết với tiền tố in- và âm sh ở giữa từ."
+ },
+ "irrevocable": {
+  "mis": [
+   {
+    "w": "The damage was unrevocable.",
+    "r": "The damage was irrevocable.",
+    "why": "Tiền tố phủ định ở đây là ir-, không phải un-."
+   },
+   {
+    "w": "Once signed, the contract becomes irrevocably.",
+    "r": "Once signed, the contract becomes irrevocable.",
+    "why": "Sau become cần dùng tính từ, không dùng trạng từ."
+   }
+  ],
+  "u": "Irrevocable nghĩa là không thể thay đổi hay rút lại, và hay xuất hiện trong ngôn ngữ pháp lý, tài chính, như an irrevocable trust hoặc offer. Trong đời thường, từ này tả những quyết định hay mất mát nghiêm trọng. Irreversible thông dụng hơn cho các quá trình vật lý như tổn hại hay bệnh tật, còn irrevocable hợp với lựa chọn và cam kết. Trọng âm rơi vào âm tiết thứ hai: ir-REV-ocable."
+ },
+ "nuance": {
+  "mis": [
+   {
+    "w": "This translation loses many nuance.",
+    "r": "This translation loses many nuances.",
+    "why": "Ở đây nuance đếm được, nên many cần đi với dạng số nhiều."
+   },
+   {
+    "w": "His speech was very nuance.",
+    "r": "His speech was very nuanced.",
+    "why": "Nuance là danh từ; dùng tính từ nuanced để mô tả bài phát biểu."
+   }
+  ],
+  "u": "Nuance là một khác biệt tinh tế về nghĩa, giọng điệu, màu sắc hay cảm xúc mà người nghe cẩn thận mới nhận ra. Từ này đếm được (cultural nuances) và cũng không đếm được khi chỉ sự tinh tế nói chung (a debate lacking nuance). Tính từ nuanced dùng để khen lối nghĩ tránh nhìn mọi thứ trắng đen đơn giản. Subtlety rộng hơn, còn shade hay xuất hiện trong shades of meaning."
+ },
+ "prose": {
+  "mis": [
+   {
+    "w": "She wrote a beautiful prose about the sea.",
+    "r": "She wrote a beautiful piece of prose about the sea.",
+    "why": "Prose không đếm được, nên dùng a piece of prose hoặc a passage."
+   },
+   {
+    "w": "This book is written by prose.",
+    "r": "This book is written in prose.",
+    "why": "Hình thức viết được dẫn bằng in, như in prose hay in verse."
+   }
+  ],
+  "u": "Prose là văn viết thông thường gồm câu và đoạn, đối lập với thơ hay văn vần. Từ này không đếm được, nên hãy nói a piece hoặc passage of prose. Giới phê bình khen văn xuôi clear, crisp hay elegant và chê purple prose vì quá hoa mỹ. Tính từ liên quan prosaic đã chuyển nghĩa thành tẻ nhạt, tầm thường, nên không chỉ đơn giản nói về văn xuôi."
+ },
+ "radiation": {
+  "mis": [
+   {
+    "w": "The workers were exposed with radiation.",
+    "r": "The workers were exposed to radiation.",
+    "why": "Exposed đi với to, không đi với with."
+   },
+   {
+    "w": "Phones give out radiations.",
+    "r": "Phones give out radiation.",
+    "why": "Radiation thường không đếm được nên không có dạng số nhiều."
+   }
+  ],
+  "u": "Radiation chỉ năng lượng truyền đi dưới dạng sóng hoặc hạt, từ ánh nắng, nhiệt tới tia X và phân rã hạt nhân. Trong lời nói thường ngày, từ này hay gợi sự nguy hiểm, nhưng giới khoa học dùng nó một cách trung tính. Từ này thường không đếm được và đi với exposure, levels, dose và protection. Radioactivity hẹp hơn: tính chất của nguyên tử không bền phát ra bức xạ. Radiation therapy dùng để chữa ung thư."
+ },
+ "sprint": {
+  "mis": [
+   {
+    "w": "We will finish this feature in next sprint.",
+    "r": "We will finish this feature in the next sprint.",
+    "why": "Sprint đếm được, nên in next sprint cần thêm mạo từ the."
+   },
+   {
+    "w": "The sprint lasts during two weeks.",
+    "r": "The sprint lasts two weeks.",
+    "why": "Last đi thẳng với khoảng thời gian, không cần during."
+   }
+  ],
+  "u": "Trong agile và Scrum, sprint là một khoảng thời gian ngắn cố định, thường một đến bốn tuần, trong đó nhóm hoàn thành một khối việc đã thống nhất. Các nhóm nói về sprint planning, sprint goal, sprint backlog và sprint review. Iteration là thuật ngữ agile chung hơn. Ngoài lĩnh vực phần mềm, sprint vẫn nghĩa là chạy nước rút ngắn, nên cần dựa vào ngữ cảnh."
+ },
+ "telegram": {
+  "mis": [
+   {
+    "w": "She sent a telegram for him to say she was safe.",
+    "r": "She sent him a telegram to say she was safe.",
+    "why": "Send nhận người nhận làm tân ngữ gián tiếp hoặc đặt sau to; for nghĩa là gửi thay cho ai."
+   },
+   {
+    "w": "Telegram is arrived.",
+    "r": "The telegram has arrived.",
+    "why": "Arrive là nội động từ nên thì hoàn thành dùng has chứ không dùng is, và danh từ cần có mạo từ."
+   }
+  ],
+  "u": "Telegram là bức điện ngắn gửi bằng máy điện báo và giao tận tay trên giấy, nổi tiếng với lối viết cộc lốc bỏ các từ nhỏ. Ngày nay từ này chủ yếu mang tính lịch sử, xuất hiện trong truyện, phim cũ và lời chúc trang trọng. Wire và cable là những tên gọi thân mật phổ biến. Đừng nhầm nó với Telegram, ứng dụng nhắn tin hiện đại, vốn viết hoa vì là tên thương hiệu."
+ },
+ "tornado": {
+  "mis": [
+   {
+    "w": "A tornado happened the town last night.",
+    "r": "A tornado hit the town last night.",
+    "why": "Happen là nội động từ; dùng hit hoặc strike khi cơn lốc tàn phá một nơi."
+   },
+   {
+    "w": "The town was destroyed from a tornado.",
+    "r": "The town was destroyed by a tornado.",
+    "why": "Trong câu bị động, tác nhân được dẫn bằng by chứ không dùng from."
+   }
+  ],
+  "u": "Tornado là cột không khí hẹp xoáy dữ dội, vươn xuống từ đám mây bão và chạm mặt đất, thường chỉ kéo dài vài phút. Nó khác hurricane, một cơn bão khổng lồ trên biển kéo dài nhiều ngày. Tornado hit, strike, touch down hoặc tear through các nơi, và cơ quan dự báo phát tornado watch hay tornado warning khẩn cấp hơn. Twister là cách nói thân mật của tiếng Anh Mỹ."
+ },
+ "ware": {
+  "mis": [
+   {
+    "w": "The farmer sells his ware at the market.",
+    "r": "The farmer sells his wares at the market.",
+    "why": "Với nghĩa hàng hóa đem bán, ware được dùng ở dạng số nhiều wares."
+   },
+   {
+    "w": "The merchants showed their wears to tourists.",
+    "r": "The merchants showed their wares to tourists.",
+    "why": "Wears là dạng của động từ wear; hàng hóa được viết là wares."
+   }
+  ],
+  "u": "Với nghĩa hàng hóa đem bán, ware hầu như luôn ở số nhiều và hơi cổ hoặc giàu hình ảnh: người bán rong display, hawk hoặc peddle their wares. Ở số ít, nó chủ yếu còn trong các từ ghép chỉ loại đồ vật, như kitchenware, glassware, hardware và software. Merchandise và goods là những từ trung tính trong kinh doanh."
+ },
+ "win-win": {
+  "mis": [
+   {
+    "w": "We need a win to win solution.",
+    "r": "We need a win-win solution.",
+    "why": "Từ ghép cố định là win-win, nối bằng dấu gạch ngang."
+   },
+   {
+    "w": "Both companies are win-win.",
+    "r": "The deal is win-win for both companies.",
+    "why": "Win-win mô tả tình huống hay thỏa thuận, không mô tả những người tham gia."
+   }
+  ],
+  "u": "Win-win mô tả một tình huống, thỏa thuận hay giải pháp mà mọi bên đều được lợi, trái với trường hợp phải có người thua. Từ này hay đứng trước danh từ như situation, solution và outcome, nhưng cũng có thể đứng sau be (the plan is win-win) hoặc làm danh từ (it's a win-win). Sắc thái là tiếng Anh kinh doanh thân mật; mutually beneficial nghe trang trọng hơn."
+ },
+ "hashtag": {
+  "mis": [
+   {
+    "w": "Please put hashtag in your post.",
+    "r": "Please put a hashtag in your post.",
+    "why": "Hashtag là danh từ đếm được nên ở số ít cần có mạo từ."
+   },
+   {
+    "w": "Add the hashtag #summer sale.",
+    "r": "Add the hashtag #SummerSale.",
+    "why": "Hashtag không được có dấu cách, nên các từ được viết liền, thường viết hoa chữ đầu."
+   }
+  ],
+  "u": "Hashtag là một từ hoặc cụm từ đặt sau ký hiệu # để gom các bài đăng liên quan trên mạng xã hội. Các từ được viết liền không có dấu cách, và viết hoa chữ đầu mỗi từ giúp dễ đọc và dễ tiếp cận hơn. Người dùng use, add, create hoặc follow hashtag, và một hashtag thành công sẽ trend hoặc go viral. Trong lời nói, hashtag đôi khi được đọc đùa trước một cụm từ để nhấn mạnh hài hước."
+ },
+ "influencer": {
+  "mis": [
+   {
+    "w": "She is an influence with a million followers.",
+    "r": "She is an influencer with a million followers.",
+    "why": "Influence là chính sự ảnh hưởng; người có sức ảnh hưởng là influencer."
+   },
+   {
+    "w": "We paid an influencer to promote for our product.",
+    "r": "We paid an influencer to promote our product.",
+    "why": "Promote là ngoại động từ, đi thẳng với sản phẩm mà không cần for."
+   }
+  ],
+  "u": "Influencer là người có lượng người theo dõi lớn trên mạng, có thể định hướng điều người theo dõi mua hoặc suy nghĩ, thường được các nhãn hàng trả tiền đăng bài tài trợ. Từ này gắn chặt với tiếp thị, nên các cụm như influencer marketing và micro-influencer rất thông dụng. Content creator trung tính hơn và nhấn vào việc làm video hay bài đăng. Trong trò chuyện, từ này đôi khi mang ý hơi chế giễu."
+ },
+ "minibar": {
+  "mis": [
+   {
+    "w": "I took a soda in the minibar.",
+    "r": "I took a soda from the minibar.",
+    "why": "Lấy thứ gì ra thì dùng from, không dùng in."
+   },
+   {
+    "w": "Is the minibar include in the price?",
+    "r": "Is the minibar included in the price?",
+    "why": "Câu hỏi bị động này cần quá khứ phân từ included."
+   }
+  ],
+  "u": "Minibar là tủ lạnh nhỏ trong phòng khách sạn, chứa sẵn đồ uống và đồ ăn vặt thường được tính vào hóa đơn. Nhân viên restock nó, còn khách help themselves to it hoặc được nhắc về minibar charges khi trả phòng. Mini-fridge có thể để trống cho đồ ăn riêng của bạn, còn honor bar là quầy tự phục vụ không người trông. Giá đồ trong minibar nổi tiếng là đắt."
+ },
+ "webinar": {
+  "mis": [
+   {
+    "w": "I will join to the webinar tomorrow.",
+    "r": "I will join the webinar tomorrow.",
+    "why": "Join là ngoại động từ nên không đi với to."
+   },
+   {
+    "w": "The webinar will be held at Zoom.",
+    "r": "The webinar will be held on Zoom.",
+    "why": "Các nền tảng trực tuyến đi với on, không dùng at."
+   }
+  ],
+  "u": "Webinar là một buổi hội thảo, bài giảng hay workshop trực tiếp qua internet, thường có slide và phần hỏi đáp. Các công ty host, run hoặc give webinar, còn người tham dự register for, attend hoặc join. Nó có cấu trúc rõ hơn và mang tính một người nói, nhiều người nghe hơn so với video call hay cuộc họp trực tuyến. Bản ghi thường được chia sẻ sau đó cho người lỡ buổi trực tiếp."
+ },
+ "ambivalent": {
+  "mis": [
+   {
+    "w": "I am ambivalent with the plan.",
+    "r": "I am ambivalent about the plan.",
+    "why": "Ambivalent đi với about hoặc toward, không đi với with."
+   },
+   {
+    "w": "She is ambivalent; she doesn't care at all.",
+    "r": "She is indifferent; she doesn't care at all.",
+    "why": "Ambivalent nghĩa là có cảm xúc lẫn lộn, không phải không có cảm xúc, vốn là indifferent."
+   }
+  ],
+  "u": "Ambivalent nghĩa là cùng lúc có hai cảm xúc trái ngược, chẳng hạn vừa muốn vừa không muốn một điều gì. Từ này hay bị nhầm với indifferent, nghĩa là không quan tâm, trong khi người ambivalent có thể rất quan tâm. Nó thường đứng sau be hoặc feel và đi với about. Undecided nhấn vào việc chưa chọn, còn torn nghe giàu cảm xúc và thân mật hơn."
+ },
+ "detective": {
+  "mis": [
+   {
+    "w": "My father works as detective.",
+    "r": "My father works as a detective.",
+    "why": "Sau work as, chức danh số ít cần có mạo từ."
+   },
+   {
+    "w": "The detective investigated about the murder.",
+    "r": "The detective investigated the murder.",
+    "why": "Investigate là ngoại động từ, đi thẳng với tân ngữ mà không cần about."
+   }
+  ],
+  "u": "Detective thường là cảnh sát có nhiệm vụ điều tra tội phạm, dù private detective là thám tử do cá nhân thuê. Detective còn là chức danh, như Detective Smith. Investigator rộng hơn, bao cả lĩnh vực bảo hiểm hay báo chí, còn sleuth thân mật và mang tính đùa. Detective story và detective novel là tên một thể loại phổ biến, trong đó một thám tử thông minh phá giải bí ẩn."
+ },
+ "incessant": {
+  "mis": [
+   {
+    "w": "The baby cried incessant all night.",
+    "r": "The baby cried incessantly all night.",
+    "why": "Để bổ nghĩa cho động từ cried cần dùng trạng từ incessantly."
+   },
+   {
+    "w": "We enjoyed the incessant sunshine of our holiday.",
+    "r": "We enjoyed the constant sunshine of our holiday.",
+    "why": "Incessant thường gợi điều gây khó chịu; với điều dễ chịu hãy dùng constant hoặc endless."
+   }
+  ],
+  "u": "Incessant mô tả điều gì đó kéo dài không ngừng, và hầu như luôn gợi sự khó chịu, như incessant noise, rain hay complaints. Sắc thái tiêu cực đó làm nó khác constant, từ có thể trung tính hoặc tích cực. Continual thường nghĩa là lặp đi lặp lại có ngắt quãng, còn incessant ngụ ý không hề ngắt. Trạng từ incessantly hay đi với động từ như talk, cry và bark."
+ },
+ "rampant": {
+  "mis": [
+   {
+    "w": "The disease ran rampantly through the village.",
+    "r": "The disease ran rampant through the village.",
+    "why": "Trong thành ngữ run rampant, dùng tính từ rampant chứ không dùng trạng từ."
+   },
+   {
+    "w": "The new phone was a rampant success.",
+    "r": "The new phone was a huge success.",
+    "why": "Rampant mô tả điều xấu lan rộng mất kiểm soát, nên không hợp với kết quả tích cực."
+   }
+  ],
+  "u": "Rampant mô tả điều xấu lan rộng hoặc phát triển không kiểm soát, như lạm phát, tội phạm, tham nhũng, dịch bệnh hay cỏ dại. Từ này mang nghĩa tiêu cực nên không hợp với thành công hay xu hướng tốt. Nó thường đứng sau be (crime is rampant) hoặc xuất hiện trong thành ngữ run rampant. Widespread trung tính về mặt kiểm soát, còn rife tương tự nhưng thường đứng sau be."
+ },
+ "succinct": {
+  "mis": [
+   {
+    "w": "Please answer succinct.",
+    "r": "Please answer succinctly.",
+    "why": "Để bổ nghĩa cho động từ, dùng trạng từ succinctly."
+   },
+   {
+    "w": "His report was succinct and very long.",
+    "r": "His report was succinct and very clear.",
+    "why": "Succinct đã mang nghĩa ngắn gọn, nên đi cùng long là mâu thuẫn."
+   }
+  ],
+  "u": "Succinct dùng để khen lời nói hay bài viết diễn đạt điều cần thiết rõ ràng bằng ít chữ. Từ này mang nghĩa tích cực, khác terse vốn có thể nghe cộc lốc hay lạnh lùng, và gần nghĩa với concise. Nó thường tả bản tóm tắt, câu trả lời, lời giải thích hay văn phong hơn là con người. Hai chữ c đọc là k cộng s: suk-SINKT. Trạng từ succinctly hay có trong cụm to put it succinctly."
+ },
+ "acceptable": {
+  "mis": [
+   {
+    "w": "This price is not acceptable for us.",
+    "r": "This price is not acceptable to us.",
+    "why": "Người chấp nhận được dẫn bằng to."
+   },
+   {
+    "w": "Your work is acceptably.",
+    "r": "Your work is acceptable.",
+    "why": "Sau be cần dùng tính từ, không dùng trạng từ."
+   }
+  ],
+  "u": "Acceptable nghĩa là đủ tốt hoặc được phép, nhưng hiếm khi nghĩa là xuất sắc; khen bài làm là acceptable có thể nghe như khen cho có. Từ này hay nói về quy tắc và chuẩn mực, như socially acceptable hay an acceptable level of risk. Satisfactory nghe chính thức hơn, adequate nhấn vào việc đạt mức tối thiểu, còn passable thì yếu hơn nữa. Từ trái nghĩa unacceptable thường thể hiện sự phản đối mạnh mẽ."
+ },
+ "acne": {
+  "mis": [
+   {
+    "w": "I have many acnes on my face.",
+    "r": "I have a lot of acne on my face.",
+    "why": "Acne không đếm được; muốn nói từng nốt thì dùng pimples."
+   },
+   {
+    "w": "My acne are getting worse.",
+    "r": "My acne is getting worse.",
+    "why": "Acne không đếm được nên đi với động từ số ít."
+   }
+  ],
+  "u": "Acne là tên một bệnh về da nên không đếm được: bạn have acne, suffer from acne hoặc get acne, còn từng nốt đỏ là pimples, spots trong tiếng Anh Anh, hay zits khi nói thân mật. Bệnh này gắn với tuổi teen nhưng người lớn cũng bị. Các kết hợp điển hình là treat acne, acne scars và severe acne. Bác sĩ dùng acne vulgaris làm tên y khoa."
+ },
+ "acquisition": {
+  "mis": [
+   {
+    "w": "The acquisition about new skills takes time.",
+    "r": "The acquisition of new skills takes time.",
+    "why": "Acquisition đi với of trước thứ đạt được."
+   },
+   {
+    "w": "Children acquisition language quickly.",
+    "r": "Children acquire language quickly.",
+    "why": "Acquisition là danh từ; động từ là acquire."
+   }
+  ],
+  "u": "Acquisition là danh từ trang trọng chỉ hành động có được thứ gì đó, nhất là nhờ nỗ lực, học tập hay mua bán. Trong ngôn ngữ học, language acquisition là việc tiếp thu ngôn ngữ một cách tự nhiên, còn trong kinh doanh, acquisition là việc một công ty mua lại công ty khác. Từ này còn chỉ chính thứ có được, như the museum's latest acquisition. Khi nói chuyện thường ngày, getting hay buying tự nhiên hơn."
+ },
+ "administration": {
+  "mis": [
+   {
+    "w": "She studies business administrations.",
+    "r": "She studies business administration.",
+    "why": "Khi chỉ một lĩnh vực hay hoạt động, administration không đếm được."
+   },
+   {
+    "w": "He works in the administrator department.",
+    "r": "He works in the administration department.",
+    "why": "Administrator là người làm việc; phòng ban được gọi bằng administration."
+   }
+  ],
+  "u": "Administration là công việc tổ chức và điều hành một doanh nghiệp, trường học hay cơ quan, và cũng có thể chỉ những người làm việc đó, như the school administration. Trong tiếng Anh Mỹ, the Administration chỉ chính phủ của một tổng thống cụ thể. Management thường gợi việc ra quyết định và lãnh đạo, còn administration nghiêng về giấy tờ và thủ tục. Admin là dạng rút gọn thân mật phổ biến."
+ },
+ "angle": {
+  "mis": [
+   {
+    "w": "The two walls meet in a right angle.",
+    "r": "The two walls meet at a right angle.",
+    "why": "Góc được mô tả bằng at: at a right angle, at an angle of 45 degrees."
+   },
+   {
+    "w": "Take the photo from another angel.",
+    "r": "Take the photo from another angle.",
+    "why": "Angel là thiên thần; angle, viết đuôi -gle, mới là từ chỉ góc hay góc nhìn."
+   }
+  ],
+  "u": "Trong hình học, angle là khoảng giữa hai đường hoặc hai mặt gặp nhau, đo bằng độ: a right angle, an acute angle. Corner chỉ chỗ các cạnh gặp nhau trên thực tế, còn angle nhấn vào số đo hay độ nghiêng. Từ này mở rộng sang góc nhìn: from a different angle, a new angle on a story. Cẩn thận chính tả, vì người học hay viết thành angel."
+ },
+ "association": {
+  "mis": [
+   {
+    "w": "She is a member in the teachers' association.",
+    "r": "She is a member of the teachers' association.",
+    "why": "Member đi với of, không đi với in."
+   },
+   {
+    "w": "They made an association to protect the lake.",
+    "r": "They formed an association to protect the lake.",
+    "why": "Động từ tự nhiên để lập một tổ chức là form, set up hoặc found."
+   }
+  ],
+  "u": "Association là nhóm chính thức gồm những người hoặc tổ chức có chung mối quan tâm, nghề nghiệp hay mục tiêu, như trade association hay residents' association. Từ này thường nghe trang trọng và hay có trong tên riêng. Society hợp với các nhóm học thuật hay từ thiện, còn club gợi hoạt động giải trí. Association còn có nghĩa là mối liên tưởng hay liên kết, như trong in association with, nên ngữ cảnh sẽ quyết định nghĩa."
+ },
+ "atom": {
+  "mis": [
+   {
+    "w": "A water atom is made of hydrogen and oxygen.",
+    "r": "A water molecule is made of hydrogen and oxygen.",
+    "why": "Nước là hợp chất, nên đơn vị nhỏ nhất của nó là phân tử, gồm nhiều nguyên tử."
+   },
+   {
+    "w": "An atom of carbon have six protons.",
+    "r": "An atom of carbon has six protons.",
+    "why": "Chủ ngữ là atom số ít, nên động từ là has."
+   }
+  ],
+  "u": "Atom là đơn vị nhỏ nhất của một nguyên tố hóa học còn giữ nguyên tính chất hóa học, gồm hạt nhân và các electron. Đừng nhầm nó với molecule, là hai hay nhiều nguyên tử liên kết với nhau, như a water molecule. Trong tiếng Anh thường ngày, not an atom of something nghĩa là không chút nào, nhưng cách dùng này khá hiếm và mang tính văn chương."
+ },
+ "ballet": {
+  "mis": [
+   {
+    "w": "I play ballet on weekends.",
+    "r": "I do ballet on weekends.",
+    "why": "Với các loại hình múa, tiếng Anh dùng do chứ không dùng play."
+   },
+   {
+    "w": "She is a ballet.",
+    "r": "She is a ballet dancer.",
+    "why": "Ballet là bộ môn hoặc vở diễn; người múa là ballet dancer hoặc ballerina."
+   }
+  ],
+  "u": "Ballet vừa là bộ môn múa cổ điển vừa là một vở diễn cụ thể, như trong Swan Lake is a famous ballet. Bạn do ballet hoặc take ballet classes, và go to the ballet để xem biểu diễn. Chữ t cuối không đọc; người Mỹ nhấn âm tiết thứ hai. Vũ công nữ có thể gọi là ballerina, nhưng ballet dancer dùng được cho mọi người."
+ },
+ "barometer": {
+  "mis": [
+   {
+    "w": "The barometer shows it is 30 degrees today.",
+    "r": "The thermometer shows it is 30 degrees today.",
+    "why": "Barometer đo áp suất không khí; nhiệt độ được đo bằng thermometer."
+   },
+   {
+    "w": "The barometer is rising, so rain is coming.",
+    "r": "The barometer is falling, so rain is coming.",
+    "why": "Áp suất giảm thường báo thời tiết xấu, còn áp suất tăng gợi thời tiết đẹp."
+   }
+  ],
+  "u": "Barometer đo áp suất không khí, giúp dự báo thời tiết: áp suất giảm thường báo hiệu bão. Số đo được nói là rise, fall hoặc drop. Từ này hay được dùng theo nghĩa bóng cho bất cứ thứ gì cho thấy tình hình đang thay đổi ra sao, như a barometer of public opinion hay of the economy. Đừng nhầm nó với thermometer, dụng cụ đo nhiệt độ."
+ },
+ "blockade": {
+  "mis": [
+   {
+    "w": "The navy made a blockade on the port.",
+    "r": "The navy imposed a blockade on the port.",
+    "why": "Blockade thường đi với impose, set up hoặc enforce, không dùng make."
+   },
+   {
+    "w": "The blockade was opened after six months.",
+    "r": "The blockade was lifted after six months.",
+    "why": "Chấm dứt phong tỏa được diễn đạt bằng lift hoặc end, không dùng open."
+   }
+  ],
+  "u": "Blockade là một nỗ lực có tổ chức, thường là quân sự, nhằm ngăn người hoặc hàng hóa ra vào một nơi, nhất là cảng hay một quốc gia. Động từ điển hình là impose, enforce, run (để vượt qua) và lift. Siege là bao vây và tấn công một thị trấn, còn embargo là lệnh cấm thương mại bằng pháp luật mà không chặn bằng vật lý. Blockage chỉ thứ bị tắc trong ống."
+ },
+ "cable": {
+  "mis": [
+   {
+    "w": "I forgot the cable of my charger.",
+    "r": "I forgot my charger cable.",
+    "why": "Tiếng Anh thường gọi dây bằng danh từ ghép, không dùng of."
+   },
+   {
+    "w": "Connect the cable in the TV.",
+    "r": "Connect the cable to the TV.",
+    "why": "Connect đi với to trước thiết bị, không dùng in."
+   }
+  ],
+  "u": "Cable là dây điện dày hoặc bó dây, thường có lớp cách điện, dùng cho điện, dữ liệu hay điện thoại, và cũng là dây thừng chắc làm từ thép xoắn. Khi nói về đồ công nghệ, người ta dùng charging cable hay USB cable; cord phổ biến trong tiếng Anh Mỹ cho đồ gia dụng, còn lead dùng trong tiếng Anh Anh. Riêng cable còn có thể chỉ truyền hình cáp, như we don't have cable."
+ },
+ "cancer": {
+  "mis": [
+   {
+    "w": "My uncle got a cancer last year.",
+    "r": "My uncle got cancer last year.",
+    "why": "Khi chỉ căn bệnh nói chung, cancer không đếm được và không dùng mạo từ."
+   },
+   {
+    "w": "She was diagnosed cancer.",
+    "r": "She was diagnosed with cancer.",
+    "why": "Bệnh nhân được chẩn đoán mắc bệnh với cấu trúc diagnosed with, nên bắt buộc có with."
+   }
+  ],
+  "u": "Cancer thường không đếm được khi chỉ căn bệnh nói chung (he has cancer), nhưng đếm được khi nói các loại cụ thể (rare cancers). Từ này hay đứng sau tên cơ quan bị bệnh, như lung hay skin cancer. Tumor là một khối u có thể ác tính hoặc không, còn malignancy là thuật ngữ y khoa trang trọng. Theo nghĩa bóng, cancer chỉ điều gì đó có hại đang lan rộng trong một tập thể."
+ },
+ "cardiovascular": {
+  "mis": [
+   {
+    "w": "He does cardiovascular every morning.",
+    "r": "He does cardiovascular exercise every morning.",
+    "why": "Cardiovascular là tính từ nên cần có danh từ đi kèm; danh từ thân mật là cardio."
+   },
+   {
+    "w": "He had a cardiovascular arrest.",
+    "r": "He had a cardiac arrest.",
+    "why": "Thuật ngữ y khoa cố định cho tình trạng tim ngừng đập là cardiac arrest, vì nó chỉ liên quan đến tim."
+   }
+  ],
+  "u": "Cardiovascular là tính từ chuyên môn chỉ tim và mạch máu nói chung, thông dụng trong các bài viết về sức khỏe, y học và thể hình. Nó gần như luôn đứng trước danh từ: cardiovascular disease, health hoặc exercise. Cardiac chỉ riêng tim, nên các cơn đau tim là cardiac events. Ở phòng gym, danh từ ngắn cardio chỉ bài tập làm tăng nhịp tim như chạy bộ hay đạp xe."
+ },
+ "combustion": {
+  "mis": [
+   {
+    "w": "Wood combustions easily.",
+    "r": "Wood burns easily.",
+    "why": "Combustion là danh từ; hãy dùng động từ burn, hoặc động từ kỹ thuật combust."
+   },
+   {
+    "w": "The combustion of fuel produce carbon dioxide.",
+    "r": "The combustion of fuel produces carbon dioxide.",
+    "why": "Danh từ chính combustion ở số ít, nên động từ phải thêm -s."
+   }
+  ],
+  "u": "Combustion là thuật ngữ kỹ thuật chỉ sự cháy, phản ứng hóa học trong đó nhiên liệu kết hợp với oxy và tỏa ra nhiệt và ánh sáng. Từ này thuộc khoa học và kỹ thuật, như combustion engine hay combustion chamber; trong lời nói hằng ngày, burning tự nhiên hơn. Nó không đếm được. Spontaneous combustion là tự bốc cháy mà không cần ngọn lửa bên ngoài. Động từ liên quan combust chủ yếu dùng trong kỹ thuật."
+ },
+ "composition": {
+  "mis": [
+   {
+    "w": "The composition from the team has changed.",
+    "r": "The composition of the team has changed.",
+    "why": "Composition đi với of trước nhóm hoặc chất được mô tả."
+   },
+   {
+    "w": "Scientists studied the compose of the soil.",
+    "r": "Scientists studied the composition of the soil.",
+    "why": "Compose là động từ; danh từ chỉ thành phần cấu tạo là composition."
+   }
+  ],
+  "u": "Với nghĩa này, composition là cách một thứ được tạo thành từ các phần khác nhau, như the chemical composition of a rock hay the composition of a committee. Từ này thường đi với of. Makeup là từ tương đương thân mật hơn, còn structure nhấn vào cách các phần được sắp xếp. Composition còn có nghĩa khác, như một tác phẩm âm nhạc hay một bài luận ở trường."
+ },
+ "concentration": {
+  "mis": [
+   {
+    "w": "I can't concentration on my work.",
+    "r": "I can't concentrate on my work.",
+    "why": "Concentration là danh từ; động từ là concentrate."
+   },
+   {
+    "w": "This job needs many concentrations.",
+    "r": "This job needs a lot of concentration.",
+    "why": "Với nghĩa sự tập trung tinh thần, concentration không đếm được."
+   }
+  ],
+  "u": "Với nghĩa này, concentration là nỗ lực tinh thần để giữ sự chú ý vào một việc, và từ này không đếm được. Người ta lose, break, disturb hoặc improve concentration của mình, còn học sinh giỏi có powers of concentration mạnh. Focus là từ gần nghĩa thân mật hơn và cũng có thể làm động từ. Trong khoa học, concentration có một nghĩa riêng đếm được: lượng chất có trong một dung dịch."
+ }
+}

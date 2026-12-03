@@ -67,6 +67,19 @@ for (const [key, l] of paras) if (l.length > 1 && l.some(isT)) {
   errors.push(`${names[0]}: [đoạn-lặp] đoạn ${key.split(' ').length} từ lặp ${l.length} lần${names.length > 1 ? ' (cả ở ' + names.slice(1).join(', ') + ')' : ' trong cùng bài'}: "${key.slice(0, 60)}…"`);
 }
 
+// Trùng Ý ĐỊNH TÌM KIẾM (03/12): 2 bài cùng ngôn ngữ có từ khóa chính chỉ khác thứ tự/số nhiều/hư từ ("common phrasal verbs" ~ "common phrasal
+// verbs in english") tranh nhau cùng truy vấn → lỗi khi viết bài mới. Cặp có sẵn trước cổng ghi ở INTENT_KNOWN (chờ gộp/canonical, không xoá bài).
+const STOPK = new Set('a an the in on at for of to and or vs with how what is are your you english'.split(' '));
+export const intentKey = k => [...new Set(tokens(String(k || '')).filter(w => !STOPK.has(w)).map(w => w.replace(/ies$/, 'y').replace(/(?<=\p{L}{3})s$/u, '')))].sort().join(' ');
+const INTENT_KNOWN = new Set(['hi/english-phrasal-verbs-in-hindi', 'en/common-phrasal-verbs', 'en/conditional-sentences-in-english', 'th/phrasal-verbs-thi-chai-boi-phasa-angkrit',
+  'hi/phrasal-verbs-in-hindi', 'en/common-phrasal-verbs-in-english', 'en/conditional-sentences-in-english-rules-and-examples', 'th/phrasal-verb-thi-chai-boi']);
+const intents = new Map();
+for (const p of posts) { const k = intentKey(p.keyword); if (!k) continue; const kk = `${p.lang}\u0000${k}`, l = intents.get(kk); l ? l.push(p) : intents.set(kk, [p]); }
+for (const l of intents.values()) if (l.length > 1) for (const p of l.slice(1)) {
+  if (!isT(p) || INTENT_KNOWN.has(`${p.lang}/${path.basename(p.file, '.md')}`)) continue;
+  errors.push(`${rel(p.file)}: [trùng-ý-định] từ khóa "${p.keyword}" cùng ý định tìm kiếm với ${rel(l[0].file)} ("${l[0].keyword}") – đổi góc/từ khóa hoặc làm bài cũ tốt hơn`);
+}
+
 for (const e of errors) console.log(`✗ ${e}`);
 const top = pairs.sort((a, b) => b.r - a.r)[0];
 console.log(`${errors.length ? '✗' : '✓'} blog-dupes: ${targets.size}/${posts.length} bài, corpus ${cf} file (${corpus.size} shingle), ${errors.length} lỗi` +

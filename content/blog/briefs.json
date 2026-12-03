@@ -20975,6 +20975,311 @@
    "role": "spoke",
    "translationKey": "ielts-new-zealand-skilled-migrant",
    "pillar": "ielts-for-immigration-guide"
+  },
+  {
+   "lang": "en",
+   "slug": "pte-academic-vocabulary-list",
+   "keyword": "pte academic vocabulary",
+   "topic": "PTE Academic vocabulary: high-frequency academic words with collocations and how PTE tests them",
+   "category": "ky-nang",
+   "tags": [
+    "pte",
+    "vocabulary",
+    "academic-words"
+   ],
+   "shots": [
+    "dict",
+    "vocab"
+   ],
+   "routes": [
+    "/#/dict",
+    "/#/vocab"
+   ],
+   "angle": "SEO 12/2026 CPM cao: Spoke PTE: từ vựng học thuật (AWL/Coxhead) theo dạng bài PTE (Read Aloud, Write Essay, Summarize Written Text); nguồn pearsonpte.com + AWL Coxhead. Liên kết kho từ /#/dict/<từ>. Không hứa kết quả/visa, không tư vấn pháp lý/y khoa/tài chính; kiểm số liệu TẠI NGUỒN CHÍNH THỨC lúc viết, ghi ngày kiểm; ví dụ người viết, không bịa trích dẫn.",
+   "intent": "informational",
+   "cluster": "pte-vs-ielts",
+   "role": "spoke",
+   "translationKey": "pte-academic-vocabulary-list",
+   "pillar": "pte-vs-ielts-australia"
+  },
+  {
+   "lang": "en",
+   "slug": "duolingo-english-test-vs-ielts",
+   "keyword": "duolingo english test vs ielts",
+   "topic": "Duolingo English Test vs IELTS: format, cost, acceptance and which to take",
+   "category": "ky-nang",
+   "tags": [
+    "duolingo-english-test",
+    "ielts",
+    "comparison"
+   ],
+   "shots": [
+    "goal",
+    "placement"
+   ],
+   "routes": [
+    "/#/goal",
+    "/#/placement"
+   ],
+   "angle": "SEO 12/2026 CPM cao: So sánh DET và IELTS: định dạng, lệ phí, thời gian có kết quả, trường/visa chấp nhận (DET không dùng cho phần lớn visa). Nguồn englishtest.duolingo.com, ielts.org, trang tuyển sinh. Không hứa kết quả/visa, không tư vấn pháp lý/y khoa/tài chính; kiểm số liệu TẠI NGUỒN CHÍNH THỨC lúc viết, ghi ngày kiểm; ví dụ người viết, không bịa trích dẫn.",
+   "intent": "informational",
+   "cluster": "test-choice",
+   "role": "pillar",
+   "translationKey": "duolingo-english-test-vs-ielts"
+  },
+  {
+   "lang": "en",
+   "slug": "toefl-vs-ielts",
+   "keyword": "toefl vs ielts",
+   "topic": "TOEFL vs IELTS: which English test should you take?",
+   "category": "ky-nang",
+   "tags": [
+    "toefl",
+    "ielts",
+    "comparison"
+   ],
+   "shots": [
+    "goal",
+    "placement"
+   ],
+   "routes": [
+    "/#/goal",
+    "/#/placement"
+   ],
+   "angle": "SEO 12/2026 CPM cao: So sánh TOEFL iBT (định dạng mới 2026) với IELTS theo mục tiêu (du học Mỹ/UK/Úc, visa). Nguồn ets.org, ielts.org; liên kết bài new toefl format 2026. Không hứa kết quả/visa, không tư vấn pháp lý/y khoa/tài chính; kiểm số liệu TẠI NGUỒN CHÍNH THỨC lúc viết, ghi ngày kiểm; ví dụ người viết, không bịa trích dẫn.",
+   "intent": "informational",
+   "cluster": "test-choice",
+   "role": "spoke",
+   "translationKey": "toefl-vs-ielts",
+   "pillar": "duolingo-english-test-vs-ielts"
+  },
+  {
+   "lang": "en",
+   "slug": "oet-vs-ielts-for-nurses",
+   "keyword": "oet vs ielts for nurses",
+   "topic": "OET vs IELTS for nurses: scores regulators accept and how to choose",
+   "category": "ky-nang",
+   "tags": [
+    "oet",
+    "ielts",
+    "nurses",
+    "healthcare"
+   ],
+   "shots": [
+    "goal",
+    "placement"
+   ],
+   "routes": [
+    "/#/goal",
+    "/#/placement"
+   ],
+   "angle": "SEO 12/2026 CPM cao: Điều dưỡng chọn OET hay IELTS: yêu cầu NMC (UK), AHPRA/NMBA (Úc), NCNZ; điểm B / 7.0. Nguồn nmc.org.uk, nursingmidwiferyboard.gov.au, occupationalenglishtest.org. Không hứa kết quả/visa, không tư vấn pháp lý/y khoa/tài chính; kiểm số liệu TẠI NGUỒN CHÍNH THỨC lúc viết, ghi ngày kiểm; ví dụ người viết, không bịa trích dẫn.",
+   "intent": "informational",
+   "cluster": "healthcare-english",
+   "role": "pillar",
+   "translationKey": "oet-vs-ielts-for-nurses"
+  },
+  {
+   "lang": "en",
+   "slug": "medical-english-vocabulary-for-nurses",
+   "keyword": "medical english vocabulary for nurses",
+   "topic": "Medical English vocabulary for nurses: ward words and patient phrases",
+   "category": "tu-vung",
+   "tags": [
+    "medical-english",
+    "nurses",
+    "vocabulary"
+   ],
+   "shots": [
+    "dict",
+    "vocab"
+   ],
+   "routes": [
+    "/#/dict",
+    "/#/vocab"
+   ],
+   "angle": "SEO 12/2026 CPM cao: Từ vựng điều dưỡng theo tình huống (bàn giao ca, đánh giá đau, thuốc); câu mẫu do người viết; không phải lời khuyên y khoa. Liên kết kho từ. Không hứa kết quả/visa, không tư vấn pháp lý/y khoa/tài chính; kiểm số liệu TẠI NGUỒN CHÍNH THỨC lúc viết, ghi ngày kiểm; ví dụ người viết, không bịa trích dẫn.",
+   "intent": "informational",
+   "cluster": "healthcare-english",
+   "role": "spoke",
+   "translationKey": "medical-english-vocabulary-for-nurses",
+   "pillar": "oet-vs-ielts-for-nurses"
+  },
+  {
+   "lang": "en",
+   "slug": "customer-service-english-phrases",
+   "keyword": "customer service english phrases",
+   "topic": "Customer service English phrases for calls, chat and complaints",
+   "category": "ky-nang",
+   "tags": [
+    "customer-service",
+    "business-english",
+    "phrases"
+   ],
+   "shots": [
+    "dict",
+    "vocab"
+   ],
+   "routes": [
+    "/#/dict",
+    "/#/vocab"
+   ],
+   "angle": "SEO 12/2026 CPM cao: Câu dùng cho chăm sóc khách hàng: chào, xác minh, xin lỗi đúng mực, xử lý khiếu nại, chuyển tiếp; khác bài business phone calls (góc khách hàng/khiếu nại). Không hứa kết quả/visa, không tư vấn pháp lý/y khoa/tài chính; kiểm số liệu TẠI NGUỒN CHÍNH THỨC lúc viết, ghi ngày kiểm; ví dụ người viết, không bịa trích dẫn.",
+   "intent": "informational",
+   "cluster": "work-english",
+   "role": "spoke",
+   "translationKey": "customer-service-english-phrases"
+  },
+  {
+   "lang": "en",
+   "slug": "accounting-english-vocabulary",
+   "keyword": "accounting english vocabulary",
+   "topic": "Accounting English vocabulary: key terms for finance and bookkeeping jobs",
+   "category": "tu-vung",
+   "tags": [
+    "accounting",
+    "finance",
+    "vocabulary"
+   ],
+   "shots": [
+    "dict",
+    "vocab"
+   ],
+   "routes": [
+    "/#/dict",
+    "/#/vocab"
+   ],
+   "angle": "SEO 12/2026 CPM cao: Thuật ngữ kế toán (accrual, ledger, reconcile, P&L) kèm câu ví dụ công việc; nguồn IFRS Foundation glossary; không tư vấn tài chính. Liên kết kho từ. Không hứa kết quả/visa, không tư vấn pháp lý/y khoa/tài chính; kiểm số liệu TẠI NGUỒN CHÍNH THỨC lúc viết, ghi ngày kiểm; ví dụ người viết, không bịa trích dẫn.",
+   "intent": "informational",
+   "cluster": "work-english",
+   "role": "spoke",
+   "translationKey": "accounting-english-vocabulary"
+  },
+  {
+   "lang": "en",
+   "slug": "legal-english-vocabulary",
+   "keyword": "legal english vocabulary",
+   "topic": "Legal English vocabulary: contract and court words explained simply",
+   "category": "tu-vung",
+   "tags": [
+    "legal-english",
+    "vocabulary",
+    "contracts"
+   ],
+   "shots": [
+    "dict",
+    "vocab"
+   ],
+   "routes": [
+    "/#/dict",
+    "/#/vocab"
+   ],
+   "angle": "SEO 12/2026 CPM cao: Từ pháp lý cơ bản (clause, liability, breach, indemnify) với nghĩa thường vs nghĩa pháp lý; không tư vấn pháp lý; nguồn từ điển pháp lý mở (LII Wex). Không hứa kết quả/visa, không tư vấn pháp lý/y khoa/tài chính; kiểm số liệu TẠI NGUỒN CHÍNH THỨC lúc viết, ghi ngày kiểm; ví dụ người viết, không bịa trích dẫn.",
+   "intent": "informational",
+   "cluster": "work-english",
+   "role": "spoke",
+   "translationKey": "legal-english-vocabulary"
+  },
+  {
+   "lang": "en",
+   "slug": "how-to-write-a-cover-letter-in-english",
+   "keyword": "how to write a cover letter in english",
+   "topic": "How to write a cover letter in English (structure and examples)",
+   "category": "ky-nang",
+   "tags": [
+    "cover-letter",
+    "job-search",
+    "writing"
+   ],
+   "shots": [
+    "write"
+   ],
+   "routes": [
+    "/#/write"
+   ],
+   "angle": "SEO 12/2026 CPM cao: Cấu trúc thư xin việc tiếng Anh cho người không bản ngữ: mở bài, bằng chứng, kết; khác bài ATS resume. Ví dụ người viết. Không hứa kết quả/visa, không tư vấn pháp lý/y khoa/tài chính; kiểm số liệu TẠI NGUỒN CHÍNH THỨC lúc viết, ghi ngày kiểm; ví dụ người viết, không bịa trích dẫn.",
+   "intent": "informational",
+   "cluster": "job-search",
+   "role": "spoke",
+   "translationKey": "how-to-write-a-cover-letter-in-english",
+   "pillar": "job-interview-english-newcomers"
+  },
+  {
+   "lang": "en",
+   "slug": "us-citizenship-test-english",
+   "keyword": "us citizenship test english",
+   "topic": "US citizenship test English: reading, writing and speaking explained",
+   "category": "ky-nang",
+   "tags": [
+    "us-citizenship",
+    "naturalization",
+    "immigration"
+   ],
+   "shots": [
+    "goal",
+    "placement"
+   ],
+   "routes": [
+    "/#/goal",
+    "/#/placement"
+   ],
+   "angle": "SEO 12/2026 CPM cao: Phần tiếng Anh của phỏng vấn nhập tịch Mỹ (USCIS): đọc, viết, nói; danh sách từ vựng đọc/viết chính thức. Nguồn uscis.gov. Không tư vấn di trú. Không hứa kết quả/visa, không tư vấn pháp lý/y khoa/tài chính; kiểm số liệu TẠI NGUỒN CHÍNH THỨC lúc viết, ghi ngày kiểm; ví dụ người viết, không bịa trích dẫn.",
+   "intent": "informational",
+   "cluster": "newcomer-english",
+   "role": "spoke",
+   "translationKey": "us-citizenship-test-english",
+   "pillar": "english-for-newcomers-renting"
+  },
+  {
+   "lang": "en",
+   "slug": "tech-interview-english-for-software-engineers",
+   "keyword": "tech interview english",
+   "topic": "Tech interview English for software engineers: phrases for coding and system design",
+   "category": "ky-nang",
+   "tags": [
+    "tech-interview",
+    "software-engineers",
+    "job-interview"
+   ],
+   "shots": [
+    "dict",
+    "vocab"
+   ],
+   "routes": [
+    "/#/dict",
+    "/#/vocab"
+   ],
+   "angle": "SEO 12/2026 CPM cao: Câu nói khi phỏng vấn kỹ thuật: suy nghĩ thành lời, hỏi làm rõ, giải thích độ phức tạp, system design; khác bài job interview questions chung. Không hứa kết quả/visa, không tư vấn pháp lý/y khoa/tài chính; kiểm số liệu TẠI NGUỒN CHÍNH THỨC lúc viết, ghi ngày kiểm; ví dụ người viết, không bịa trích dẫn.",
+   "intent": "informational",
+   "cluster": "job-search",
+   "role": "spoke",
+   "translationKey": "tech-interview-english-for-software-engineers",
+   "pillar": "job-interview-english-newcomers"
+  },
+  {
+   "lang": "en",
+   "slug": "project-management-english-vocabulary",
+   "keyword": "project management english vocabulary",
+   "topic": "Project management English vocabulary: words for plans, risks and status updates",
+   "category": "tu-vung",
+   "tags": [
+    "project-management",
+    "business-english",
+    "vocabulary"
+   ],
+   "shots": [
+    "dict",
+    "vocab"
+   ],
+   "routes": [
+    "/#/dict",
+    "/#/vocab"
+   ],
+   "angle": "SEO 12/2026 CPM cao: Từ vựng quản lý dự án (scope, milestone, stakeholder, blocker) + câu báo cáo tiến độ; nguồn PMI glossary. Liên kết kho từ. Không hứa kết quả/visa, không tư vấn pháp lý/y khoa/tài chính; kiểm số liệu TẠI NGUỒN CHÍNH THỨC lúc viết, ghi ngày kiểm; ví dụ người viết, không bịa trích dẫn.",
+   "intent": "informational",
+   "cluster": "work-english",
+   "role": "spoke",
+   "translationKey": "project-management-english-vocabulary"
   }
  ]
 }

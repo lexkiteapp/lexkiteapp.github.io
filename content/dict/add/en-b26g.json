@@ -1,0 +1,752 @@
+{
+ "motor": {
+  "mis": [
+   {
+    "w": "The fan has a motor small.",
+    "r": "The fan has a small motor.",
+    "why": "In English the adjective comes before the noun it describes."
+   },
+   {
+    "w": "The motor of my car broke on the motorway.",
+    "r": "My car's engine broke down on the motorway.",
+    "why": "For cars, native speakers usually say engine, and a machine breaks down rather than simply breaks."
+   }
+  ],
+  "u": "A motor is usually electric and turns energy into movement: a fan motor, a washing machine motor, an electric motor in a toy. Engine is the more natural word for cars, ships and planes that burn fuel, although American English also says motor for small boat engines. As a noun modifier, motor means relating to cars: motor vehicle, motor racing."
+ },
+ "multiple": {
+  "mis": [
+   {
+    "w": "She speaks multiple language.",
+    "r": "She speaks multiple languages.",
+    "why": "Multiple means more than one, so the noun after it must be plural."
+   },
+   {
+    "w": "I have called him multiple.",
+    "r": "I have called him multiple times.",
+    "why": "Multiple is an adjective and needs a noun after it; it cannot stand alone like an adverb."
+   }
+  ],
+  "u": "Multiple stresses that there is more than one of something, often in different forms or from different places: multiple sources, multiple injuries. It sounds more formal and technical than many, so it is common in reports, medicine and computing. Unlike several, it gives no idea of the number. In a multiple-choice test you choose from several given answers."
+ },
+ "obligation": {
+  "mis": [
+   {
+    "w": "You have no obligation for buying anything.",
+    "r": "You are under no obligation to buy anything.",
+    "why": "Obligation is followed by to plus a verb, and the fixed phrase is under no obligation."
+   },
+   {
+    "w": "He did it by obligation.",
+    "r": "He did it out of obligation.",
+    "why": "The usual phrase for a reason is out of obligation, not by obligation."
+   }
+  ],
+  "u": "Obligation is a formal word for something you must do because of a law, contract or moral rule. You have, feel or meet an obligation, and you are under an obligation to do something. Compared with duty, it often sounds more legal or contractual. In shops, no obligation means you can try something without having to buy."
+ },
+ "observable": {
+  "mis": [
+   {
+    "w": "The change was observable for everyone.",
+    "r": "The change was observable to everyone.",
+    "why": "Adjectives of perception like observable take to before the person who notices."
+   },
+   {
+    "w": "We observabled a small difference.",
+    "r": "We observed a small difference.",
+    "why": "Observable is an adjective; the verb is observe."
+   }
+  ],
+  "u": "Observable belongs to scientific and academic writing: it describes something that can be seen, measured or recorded, not just guessed. Researchers talk about observable behaviour or observable effects to separate facts from theory. In everyday speech, noticeable or visible sounds more natural. Adverbs such as directly, clearly and readily often come before it."
+ },
+ "observation": {
+  "mis": [
+   {
+    "w": "The patient is in observation.",
+    "r": "The patient is under observation.",
+    "why": "The fixed phrase is under observation, meaning being watched carefully."
+   },
+   {
+    "w": "She did an interesting observation.",
+    "r": "She made an interesting observation.",
+    "why": "With the meaning of a comment, observation goes with make, not do."
+   }
+  ],
+  "u": "Observation has two main uses. As uncountable, it means watching carefully over time, as in under observation or powers of observation. As countable, it is a comment based on what you noticed: make an observation about something. Do not confuse it with observance, which means following a law or religious custom."
+ },
+ "opera": {
+  "mis": [
+   {
+    "w": "We watched an opera in the opera house last night and it sang beautifully.",
+    "r": "We saw an opera at the opera house last night, and the singers were beautiful.",
+    "why": "An opera does not sing; the singers do, and you usually see an opera at an opera house."
+   },
+   {
+    "w": "I love operas music.",
+    "r": "I love opera music.",
+    "why": "When opera describes another noun it stays singular, like a modifier."
+   }
+  ],
+  "u": "Opera can be countable for one work (a Verdi opera) or uncountable for the art form (she loves opera). People go to the opera, meaning to a performance. Its plural is operas; the plural of the Latin word opus is also opera, but that use is rare. A musical differs because it mixes spoken dialogue with songs."
+ },
+ "opium": {
+  "mis": [
+   {
+    "w": "He was addicted with opium.",
+    "r": "He was addicted to opium.",
+    "why": "The adjective addicted is followed by to, not with."
+   },
+   {
+    "w": "The police found three opiums in his bag.",
+    "r": "The police found three kilos of opium in his bag.",
+    "why": "Opium is uncountable, so you measure it with units like kilos or a quantity of."
+   }
+  ],
+  "u": "Opium is an uncountable noun for the raw drug made from poppy juice, the source of morphine and heroin. It appears mostly in history, medicine and crime reports: the opium trade, an opium den. Opiate is the wider term for drugs made from it. Karl Marx famously called religion the opium of the people, meaning something that dulls pain."
+ },
+ "opposition": {
+  "mis": [
+   {
+    "w": "There was strong opposition against the new law.",
+    "r": "There was strong opposition to the new law.",
+    "why": "Opposition normally takes the preposition to before the thing people oppose."
+   },
+   {
+    "w": "The plan met many oppositions.",
+    "r": "The plan met a lot of opposition.",
+    "why": "In this sense opposition is uncountable, so it has no plural."
+   }
+  ],
+  "u": "Opposition is the noun form of oppose, and it usually works as an uncountable noun: strong, fierce or growing opposition to a plan. With the, it often means the main political parties not in government, or a rival team. The phrase in opposition to means against. Resistance suggests more active effort to stop something."
+ },
+ "oscilloscope": {
+  "mis": [
+   {
+    "w": "We measured the voltage by an oscilloscope.",
+    "r": "We measured the voltage with an oscilloscope.",
+    "why": "Use with for the instrument you measure something with."
+   },
+   {
+    "w": "The signal appears in the oscilloscope.",
+    "r": "The signal appears on the oscilloscope.",
+    "why": "Images and readings appear on a screen, so we say on the oscilloscope."
+   }
+  ],
+  "u": "Oscilloscope is a technical word used by engineers, physics students and repair technicians. It shows how a voltage changes over time as a wave on a screen, so people talk about seeing or viewing a signal on an oscilloscope. In the lab it is often shortened to scope. A multimeter only gives a number, not a moving picture."
+ },
+ "oxidation": {
+  "mis": [
+   {
+    "w": "The metal was oxidationed by the air.",
+    "r": "The metal was oxidized by the air.",
+    "why": "Oxidation is a noun; the verb form is oxidize (oxidise in British English)."
+   },
+   {
+    "w": "Iron reacts with oxygen and makes an oxidation.",
+    "r": "Iron reacts with oxygen and undergoes oxidation.",
+    "why": "Oxidation is a process and is normally uncountable; things undergo oxidation."
+   }
+  ],
+  "u": "Oxidation is mainly a chemistry term, usually uncountable, for a reaction in which a substance combines with oxygen or loses electrons. It is often paired with reduction, as in redox reactions. In everyday contexts it explains rust, cut apples turning brown, or wine going bad. Rusting is the common word when the metal is iron."
+ },
+ "participant": {
+  "mis": [
+   {
+    "w": "Every participant of the survey got a gift.",
+    "r": "Every participant in the survey got a gift.",
+    "why": "Participant is usually followed by in before the event or activity."
+   },
+   {
+    "w": "She participanted in the race.",
+    "r": "She participated in the race.",
+    "why": "Participant is the noun for the person; the verb is participate."
+   }
+  ],
+  "u": "Participant is a neutral, slightly formal word for anyone who takes part in an event, study, course or discussion. It is very common in research, where people in an experiment are called participants rather than subjects. Active and willing are frequent adjectives before it. For a race or competition, entrant or competitor can be more specific."
+ },
+ "participation": {
+  "mis": [
+   {
+    "w": "Participation to the meeting is required.",
+    "r": "Participation in the meeting is required.",
+    "why": "Like the verb participate, participation is followed by in."
+   },
+   {
+    "w": "Thank you for your participations.",
+    "r": "Thank you for your participation.",
+    "why": "Participation is uncountable, so it is not normally made plural."
+   }
+  ],
+  "u": "Participation is an uncountable noun meaning the act of taking part, and it focuses on the fact of joining rather than on the people themselves. Teachers grade class participation, governments encourage public participation, and surveys measure participation rates. Involvement is close but can be passive or emotional, while participation suggests actually doing something."
+ },
+ "partner": {
+  "mis": [
+   {
+    "w": "He is my partner of business.",
+    "r": "He is my business partner.",
+    "why": "English uses business partner as a compound noun rather than partner of business."
+   },
+   {
+    "w": "Work in partner and discuss the question.",
+    "r": "Work with a partner and discuss the question.",
+    "why": "Partner is countable, so it needs an article; the classroom phrase is work with a partner or work in pairs."
+   }
+  ],
+  "u": "Partner covers several relationships: a company or country you do business with, a person you share a task or dance with, and a person you live with or love, regardless of marriage or gender. Context usually makes the meaning clear. In law firms, a partner is a co-owner. Ally suggests support in a conflict, while associate is more formal."
+ },
+ "passage": {
+  "mis": [
+   {
+    "w": "Read the passage below and answer to the questions.",
+    "r": "Read the passage below and answer the questions.",
+    "why": "Answer is a transitive verb, so it takes the questions directly without to."
+   },
+   {
+    "w": "I found this passage at page 20.",
+    "r": "I found this passage on page 20.",
+    "why": "Text is on a page, so use on, not at."
+   }
+  ],
+  "u": "In exams and textbooks, a passage is a section of text chosen for reading practice. It can also be a narrow way through a building or between places, similar to corridor. In formal writing, the passage of time or of a law means its passing. An extract or excerpt is taken from a longer work, which passage may also be."
+ },
+ "pedal": {
+  "mis": [
+   {
+    "w": "Push your foot on the pedal of brake.",
+    "r": "Put your foot on the brake pedal.",
+    "why": "English uses the compound noun brake pedal, with the type of pedal first."
+   },
+   {
+    "w": "He forgot to brake and pressed the peddle.",
+    "r": "He forgot to brake and pressed the pedal.",
+    "why": "Peddle is a different verb meaning to sell; the foot lever is spelled pedal."
+   }
+  ],
+  "u": "A pedal is a lever you push with your foot, found on bicycles, cars, pianos and sewing machines. People press, push or step on a pedal, and drivers put their foot down on the gas pedal to speed up. Pedal is also a verb meaning to ride a bicycle. Do not mix it up with petal, part of a flower."
+ },
+ "peer": {
+  "mis": [
+   {
+    "w": "He felt pressure of his peers to smoke.",
+    "r": "He felt pressure from his peers to smoke.",
+    "why": "Pressure comes from people, so use from; the common phrase is peer pressure."
+   },
+   {
+    "w": "Children learn a lot from their peer.",
+    "r": "Children learn a lot from their peers.",
+    "why": "Peers is usually plural when talking about a person's group of equals."
+   }
+  ],
+  "u": "Peer usually appears in the plural to talk about people of the same age, rank or ability as someone. It is very common in education and psychology: peer pressure, peer group, peer feedback. Peer review is the checking of research by other experts. In Britain, a peer is also a member of the nobility. As a verb, peer means to look closely."
+ },
+ "perception": {
+  "mis": [
+   {
+    "w": "My perception about him has changed.",
+    "r": "My perception of him has changed.",
+    "why": "Perception is normally followed by of, not about."
+   },
+   {
+    "w": "There is a perception the economy is weak.",
+    "r": "There is a perception that the economy is weak.",
+    "why": "When perception introduces a clause, that is normally kept."
+   }
+  ],
+  "u": "Perception refers both to the way your senses take in information, as in visual perception, and to the beliefs people form about something. In the second sense it often hints that the belief may not match reality: the public perception of crime. Impression is lighter and more personal, while perception suggests a shared or lasting view."
+ },
+ "permanent": {
+  "mis": [
+   {
+    "w": "She got a permanant contract.",
+    "r": "She got a permanent contract.",
+    "why": "The ending is spelled -ent, not -ant."
+   },
+   {
+    "w": "He lives here permanent.",
+    "r": "He lives here permanently.",
+    "why": "To describe how someone lives, you need the adverb permanently."
+   }
+  ],
+  "u": "Permanent describes something meant to last for a very long time or forever, as opposed to temporary. A permanent job has no end date, and permanent damage cannot be repaired. It does not always mean literally forever; a permanent exhibition simply stays in the museum. Lasting is less absolute and often used for feelings or effects."
+ },
+ "personnel": {
+  "mis": [
+   {
+    "w": "Only authorized personal may enter.",
+    "r": "Only authorized personnel may enter.",
+    "why": "Personal is an adjective meaning private; the noun for staff is personnel."
+   },
+   {
+    "w": "Three personnels were injured.",
+    "r": "Three members of staff were injured.",
+    "why": "Personnel is a collective noun with no plural form, so you cannot count it with numbers."
+   }
+  ],
+  "u": "Personnel is a formal collective noun for the people employed by an organization, especially the army, police, hospitals or airlines. It takes a plural verb in most uses: personnel are required to wear badges. Staff is the everyday word. Note the stress on the last syllable, which helps tell it apart from personal."
+ },
+ "pigeon": {
+  "mis": [
+   {
+    "w": "There were many pigeon in the square.",
+    "r": "There were many pigeons in the square.",
+    "why": "Pigeon is a countable noun, so it needs the plural after many."
+   },
+   {
+    "w": "We gave food for the pigeons.",
+    "r": "We fed the pigeons.",
+    "why": "The natural verb is feed, or give food to, not give food for."
+   }
+  ],
+  "u": "Pigeon is the everyday name for the grey birds found in city squares and on roofs. Dove belongs to the same family but usually refers to smaller, often white birds and is used as a symbol of peace. Trained pigeons that find their way home are homing or carrier pigeons. Young pigeons eaten as food are called squab."
+ },
+ "plumage": {
+  "mis": [
+   {
+    "w": "The peacock has beautiful plumages.",
+    "r": "The peacock has beautiful plumage.",
+    "why": "Plumage is an uncountable noun for all of a bird's feathers, so it has no plural."
+   },
+   {
+    "w": "The bird lost a plumage.",
+    "r": "The bird lost a feather.",
+    "why": "Plumage refers to the whole covering; one single item is a feather."
+   }
+  ],
+  "u": "Plumage is a descriptive, somewhat literary word for the full set of feathers on a bird, especially their colour and pattern. Birdwatchers use it to compare males and females or seasons: breeding plumage, winter plumage. For a single feather, use feather. Writers sometimes use plumage humorously for showy clothes, but that use is rare."
+ },
+ "proclamation": {
+  "mis": [
+   {
+    "w": "The king made a proclamation about that all taxes would rise.",
+    "r": "The king issued a proclamation that all taxes would rise.",
+    "why": "A that clause follows proclamation directly, without about, and the usual verb is issue."
+   },
+   {
+    "w": "The president proclamationed a holiday.",
+    "r": "The president proclaimed a holiday.",
+    "why": "Proclamation is a noun; the verb is proclaim."
+   }
+  ],
+  "u": "A proclamation is an official public statement from a ruler, government or leader, often marking an important event such as independence, a holiday or a state of emergency. It sounds formal and historical. Leaders issue or sign proclamations. Announcement is the everyday word, while decree adds the sense of a legal order that must be obeyed."
+ },
+ "prostate": {
+  "mis": [
+   {
+    "w": "He has prostrate cancer.",
+    "r": "He has prostate cancer.",
+    "why": "Prostrate means lying face down; the gland is spelled prostate, with no second r."
+   },
+   {
+    "w": "She went for a prostate check.",
+    "r": "He went for a prostate check.",
+    "why": "Only men have a prostate, so the subject must be male."
+   }
+  ],
+  "u": "Prostate is a medical word for a gland found only in men, below the bladder. It appears mainly in health contexts, almost always as a modifier: prostate cancer, prostate exam, an enlarged prostate. Many native speakers mistakenly say prostrate, which actually means lying flat on the ground, so careful speakers avoid that slip."
+ },
+ "protagonist": {
+  "mis": [
+   {
+    "w": "The protagonist in the novel is a young doctor.",
+    "r": "The protagonist of the novel is a young doctor.",
+    "why": "Protagonist is usually followed by of before the book, film or play."
+   },
+   {
+    "w": "The villain is the protagonist who fights the hero.",
+    "r": "The villain is the antagonist who fights the hero.",
+    "why": "The character who opposes the main character is the antagonist, not the protagonist."
+   }
+  ],
+  "u": "Protagonist is the literary term for the central character of a story, the one whose goals drive the plot. Unlike hero, it does not suggest the character is good or brave; a protagonist can be flawed or even criminal. Main protagonist is common but some editors call it redundant. In news writing, protagonists can also mean leading figures in a dispute."
+ },
+ "protein": {
+  "mis": [
+   {
+    "w": "Eggs contain a lot of proteins for breakfast.",
+    "r": "Eggs contain a lot of protein.",
+    "why": "When talking about food and diet, protein is normally uncountable."
+   },
+   {
+    "w": "This bar is rich of protein.",
+    "r": "This bar is rich in protein.",
+    "why": "The adjective rich takes in when describing what something contains."
+   }
+  ],
+  "u": "In everyday talk about food, protein is uncountable: meat, eggs and beans are good sources of protein, and athletes watch their protein intake. In biology it becomes countable, because there are many different proteins, each with its own job in the body. Pronunciation has two syllables in American English, with the stress on the first."
+ },
+ "province": {
+  "mis": [
+   {
+    "w": "Da Lat is the province capital of Lam Dong.",
+    "r": "Da Lat is the provincial capital of Lam Dong.",
+    "why": "Before capital, English uses the adjective provincial rather than the noun province."
+   },
+   {
+    "w": "He lives at the province.",
+    "r": "He lives in the provinces.",
+    "why": "We live in a region, and the provinces in plural means areas away from the capital."
+   }
+  ],
+  "u": "A province is a major administrative area of a country, used for places like Canada, China, Vietnam or South Africa, while the United States uses state. When naming one, put Province after the name or say the province of. In British English the provinces, plural, means everywhere outside the capital, sometimes with a slightly dismissive tone."
+ },
+ "provisional": {
+  "mis": [
+   {
+    "w": "The date is provisional to change.",
+    "r": "The date is provisional and subject to change.",
+    "why": "Provisional is not followed by to plus a verb; use and subject to change to add this idea."
+   },
+   {
+    "w": "We booked the hall provisional.",
+    "r": "We booked the hall provisionally.",
+    "why": "To modify the verb booked, use the adverb provisionally."
+   }
+  ],
+  "u": "Provisional describes something arranged for now that may be confirmed or changed later, such as provisional results, dates or bookings. It is common in official and business language. A provisional government rules until elections are held. Temporary stresses a short time, while provisional stresses that a final decision is still to come. British learners hold a provisional driving licence."
+ },
+ "python": {
+  "mis": [
+   {
+    "w": "The python bit him with poison.",
+    "r": "The python squeezed him tightly.",
+    "why": "Pythons are not venomous; they kill by squeezing, so poison is wrong here."
+   },
+   {
+    "w": "I saw two python at the zoo.",
+    "r": "I saw two pythons at the zoo.",
+    "why": "Python is countable, so after two it must be plural."
+   }
+  ],
+  "u": "A python is a large snake that kills by wrapping around its prey and squeezing, so it belongs to the group called constrictors. Pythons live in Africa, Asia and Australia; the similar boa is found mainly in the Americas. With a capital P, Python is also the name of a programming language, so context matters in technical writing."
+ },
+ "racial": {
+  "mis": [
+   {
+    "w": "He was a victim of racial.",
+    "r": "He was a victim of racism.",
+    "why": "Racial is an adjective; the noun for unfair treatment because of race is racism."
+   },
+   {
+    "w": "The new manager is very racial.",
+    "r": "The new manager is very racist.",
+    "why": "Racial only means connected with race; a person with prejudice is racist."
+   }
+  ],
+  "u": "Racial is a neutral adjective meaning connected with race. It usually comes before a noun: racial equality, racial tension, racial diversity. It does not describe a person's attitude, which is racist. Ethnic focuses more on culture, language and origin, while racial focuses on physical features. Because the topic is sensitive, choose words carefully."
+ },
+ "regional": {
+  "mis": [
+   {
+    "w": "She speaks with a regionally accent.",
+    "r": "She speaks with a regional accent.",
+    "why": "Before a noun you need the adjective regional, not the adverb."
+   },
+   {
+    "w": "This dish is regional of the north.",
+    "r": "This dish is typical of the north.",
+    "why": "Regional is not followed by of; use typical of or say a northern regional dish."
+   }
+  ],
+  "u": "Regional describes things that belong to or happen in one part of a country or the world, such as a regional accent, regional news or regional food. It usually comes before a noun. In business, a regional manager oversees several local branches. Local refers to a smaller area like a town, while national covers the whole country."
+ },
+ "restriction": {
+  "mis": [
+   {
+    "w": "There are restrictions about smoking here.",
+    "r": "There are restrictions on smoking here.",
+    "why": "Restriction is followed by on before the thing that is limited."
+   },
+   {
+    "w": "The government removed the restrict on imports.",
+    "r": "The government removed the restriction on imports.",
+    "why": "Restrict is the verb; after the you need the noun restriction."
+   }
+  ],
+  "u": "Restriction is usually countable and often plural when talking about official rules: travel restrictions, restrictions on imports. Authorities impose, place or introduce restrictions and later ease or lift them. Limit often names a specific number, such as a speed limit, while restriction describes a rule that stops people from doing something freely."
+ },
+ "rival": {
+  "mis": [
+   {
+    "w": "Real Madrid is the biggest rival with Barcelona.",
+    "r": "Real Madrid is Barcelona's biggest rival.",
+    "why": "Rival is used with a possessive or with of, not with."
+   },
+   {
+    "w": "They have been rivals since years.",
+    "r": "They have been rivals for years.",
+    "why": "With a length of time, use for, not since."
+   }
+  ],
+  "u": "A rival competes with you for the same goal, prize or market, and the word often suggests a long or personal competition. It is common in sport, business and politics: bitter rivals, a political rival. Rival can also act as an adjective before a noun, as in rival gangs. Competitor is more neutral and businesslike, while enemy implies hatred."
+ },
+ "rose": {
+  "mis": [
+   {
+    "w": "He gave her a bouquet of rose.",
+    "r": "He gave her a bouquet of roses.",
+    "why": "Rose is countable, so after a bouquet of it must be plural."
+   },
+   {
+    "w": "The prices have rosen this year.",
+    "r": "The prices have risen this year.",
+    "why": "Rose is also the past tense of rise, but the past participle is risen."
+   }
+  ],
+  "u": "As a flower, rose is countable and appears in many fixed expressions: a dozen red roses, a bed of roses for an easy life, and every rose has its thorn. The same word is the past tense of rise, so learners should watch the context. Rose can also be a pinkish colour, and rosé is a pink wine."
+ },
+ "rural": {
+  "mis": [
+   {
+    "w": "He grew up in a rural.",
+    "r": "He grew up in a rural area.",
+    "why": "Rural is an adjective, so it needs a noun such as area after it."
+   },
+   {
+    "w": "Life in rural is quiet.",
+    "r": "Life in the countryside is quiet.",
+    "why": "Rural cannot be used as a place noun; the noun is the countryside."
+   }
+  ],
+  "u": "Rural is a fairly formal adjective, opposite to urban, used in reports and news about areas outside towns: rural development, rural schools, the rural population. It nearly always comes before a noun. In everyday speech, people more often say the countryside or in the country. Rustic adds a charming, simple feeling that rural does not have."
+ },
+ "sabotage": {
+  "mis": [
+   {
+    "w": "The fire was a sabotage.",
+    "r": "The fire was an act of sabotage.",
+    "why": "Sabotage as a noun is uncountable, so we say an act of sabotage."
+   },
+   {
+    "w": "Police think somebody did sabotage to the engine.",
+    "r": "Police think somebody sabotaged the engine.",
+    "why": "The natural way to say this uses sabotage as a verb with a direct object."
+   }
+  ],
+  "u": "Sabotage is the deliberate damaging of machines, systems or plans, usually secretly, to stop an enemy or rival from succeeding. As a noun it is uncountable: suspect sabotage, an act of sabotage. It is also a common verb, often used figuratively: she sabotaged her own chances. Vandalism is damage for no purpose, while sabotage always has a goal."
+ },
+ "sanction": {
+  "mis": [
+   {
+    "w": "The UN put sanctions to the country.",
+    "r": "The UN imposed sanctions on the country.",
+    "why": "The usual verb is impose, and the preposition before the target is on or against."
+   },
+   {
+    "w": "The country faces a sanction from many nations.",
+    "r": "The country faces sanctions from many nations.",
+    "why": "In politics sanctions is almost always plural."
+   }
+  ],
+  "u": "In international politics, sanctions are usually plural and mean penalties such as trade bans used to pressure a country. Governments impose, tighten or lift sanctions. Careful: in formal language, sanction can also mean official approval, so the word has two nearly opposite meanings. Context, and especially the plural, normally shows that the punishment sense is meant."
+ },
+ "satisfaction": {
+  "mis": [
+   {
+    "w": "I was full of satisfaction for my results.",
+    "r": "I felt great satisfaction with my results.",
+    "why": "Satisfaction is followed by with or at, not for, when naming the cause."
+   },
+   {
+    "w": "The service was satisfaction.",
+    "r": "The service was satisfactory.",
+    "why": "After was you need an adjective; satisfactory means good enough."
+   }
+  ],
+  "u": "Satisfaction is usually uncountable and describes the pleasant feeling of having got what you wanted or done something well. It is common in work and business: job satisfaction, customer satisfaction surveys. To your satisfaction means in a way that pleases you. Do not confuse the noun with the adjectives satisfied, for people, and satisfactory, for results."
+ },
+ "segment": {
+  "mis": [
+   {
+    "w": "Young people are an important segment in the market.",
+    "r": "Young people are an important segment of the market.",
+    "why": "Segment is normally followed by of before the whole it belongs to."
+   },
+   {
+    "w": "Cut the orange into segment.",
+    "r": "Cut the orange into segments.",
+    "why": "Segment is countable, so after into it should be plural."
+   }
+  ],
+  "u": "Segment means one of the parts that something is divided into, often with clear borders. In business it refers to groups of customers, as in market segments; in TV and radio, a short part of a programme; in maths, part of a line. Section is the general word, while segment suggests natural or deliberate divisions, like those of an orange."
+ },
+ "semiconductor": {
+  "mis": [
+   {
+    "w": "Silicon is a semi conductor.",
+    "r": "Silicon is a semiconductor.",
+    "why": "The word is written as one word without a space."
+   },
+   {
+    "w": "The factory produces semiconductor for phones.",
+    "r": "The factory produces semiconductors for phones.",
+    "why": "Semiconductor is countable, so it needs a plural or an article here."
+   }
+  ],
+  "u": "In physics, a semiconductor is a material such as silicon that conducts electricity better than an insulator but worse than a metal. In business and news, semiconductors often simply means computer chips, as in the semiconductor industry or a global semiconductor shortage. It is frequently used before another noun. The everyday word chip is less technical."
+ },
+ "session": {
+  "mis": [
+   {
+    "w": "We had a session of training yesterday.",
+    "r": "We had a training session yesterday.",
+    "why": "English usually puts the activity before session as a compound noun."
+   },
+   {
+    "w": "Parliament is on session now.",
+    "r": "Parliament is in session now.",
+    "why": "The fixed phrase for an official body meeting is in session."
+   }
+  ],
+  "u": "A session is a period of time spent on one activity, usually organised and with a clear start and end: a training session, a therapy session, a recording session. Formal bodies like courts and parliaments are in session when they meet. In computing, a session is the time you are logged in. Meeting focuses on people gathering, session on the activity."
+ },
+ "similar": {
+  "mis": [
+   {
+    "w": "My bag is similar with yours.",
+    "r": "My bag is similar to yours.",
+    "why": "Similar is followed by to, not with."
+   },
+   {
+    "w": "The two brothers look very similar to.",
+    "r": "The two brothers look very similar.",
+    "why": "When the things compared are both in the subject, similar needs no preposition after it."
+   }
+  ],
+  "u": "Similar means alike but not identical, and it is one of the most common words for comparison in academic writing. Use similar to before the thing compared, or similar in before the feature: similar in size. Alike usually comes after a verb (they look alike), while similar can go before a noun. Same means identical and needs the."
+ },
+ "skipper": {
+  "mis": [
+   {
+    "w": "The skipper of ship gave the order.",
+    "r": "The skipper of the ship gave the order.",
+    "why": "Ship is countable, so it needs an article after of."
+   },
+   {
+    "w": "He is skipper of the boat for two years.",
+    "r": "He has been the skipper of the boat for two years.",
+    "why": "With for and a period up to now, use the present perfect."
+   }
+  ],
+  "u": "Skipper is an informal word for the captain of a small ship, fishing boat or yacht. Crew members may also address the captain directly as skipper. In British sports journalism, the skipper is the captain of a team, especially in cricket and football. Captain is the general, more formal word, while master is the official title on merchant ships."
+ },
+ "stock": {
+  "mis": [
+   {
+    "w": "This shoe is out of the stock.",
+    "r": "This shoe is out of stock.",
+    "why": "The fixed phrases are in stock and out of stock, with no article."
+   },
+   {
+    "w": "He bought many stock of Apple.",
+    "r": "He bought a lot of Apple stock.",
+    "why": "For shares, stock is often uncountable, or you can say many Apple shares."
+   }
+  ],
+  "u": "Stock has two main uses. In shops it means the goods available to sell, with fixed phrases in stock and out of stock. In finance it means shares in a company; American English often uses stocks for the general idea, while British English prefers shares. Stock can also mean a supply kept for later, as in stock up on food."
+ },
+ "synonym": {
+  "mis": [
+   {
+    "w": "Big is a synonym with large.",
+    "r": "Big is a synonym for large.",
+    "why": "Synonym is usually followed by for or of, not with."
+   },
+   {
+    "w": "Hot and cold are synonyms.",
+    "r": "Hot and cold are antonyms.",
+    "why": "Words with opposite meanings are antonyms; synonyms have the same meaning."
+   }
+  ],
+  "u": "A synonym is a word with the same or nearly the same meaning as another. Most synonyms are not perfect swaps, because they differ in formality, tone or collocation; big and large are close, but we say a big mistake, not usually a large one. Figuratively, a name can become a synonym for a quality, as in a brand synonymous with quality."
+ },
+ "telegraph": {
+  "mis": [
+   {
+    "w": "They sent the news with telegraph.",
+    "r": "They sent the news by telegraph.",
+    "why": "For a means of communication, use by with no article."
+   },
+   {
+    "w": "She received a telegraph from her brother.",
+    "r": "She received a telegram from her brother.",
+    "why": "The message is a telegram; the telegraph is the system or device that sends it."
+   }
+  ],
+  "u": "The telegraph was the system for sending messages over wires as electrical signals, usually in Morse code, before telephones were common. It appears mainly in historical writing: telegraph poles, the telegraph office. A message sent this way is a telegram, which learners often confuse with telegraph. As a verb, telegraph can figuratively mean to make your intentions obvious."
+ },
+ "thermometer": {
+  "mis": [
+   {
+    "w": "The temperature in the thermometer is thirty degrees.",
+    "r": "The thermometer reads thirty degrees.",
+    "why": "English usually makes the thermometer the subject and uses reads or shows."
+   },
+   {
+    "w": "The nurse measured my temperature with a thermometer.",
+    "r": "The nurse took my temperature with a thermometer.",
+    "why": "The natural collocation for checking body temperature is take someone's temperature."
+   }
+  ],
+  "u": "A thermometer measures temperature, either of the air, the body, food or an oven. People say the thermometer reads, shows or says a number, and nurses take your temperature with one. In news, the thermometer hit forty degrees means the weather became very hot. The stress falls on the second syllable, which learners often get wrong."
+ },
+ "torso": {
+  "mis": [
+   {
+    "w": "He had tattoos on all his torso.",
+    "r": "He had tattoos all over his torso.",
+    "why": "To express covering a whole area, English uses all over."
+   },
+   {
+    "w": "Both soldiers were hit in their torsoes.",
+    "r": "Both soldiers were hit in the torso.",
+    "why": "The plural is torsos, and for body parts English often uses the with a singular noun."
+   }
+  ],
+  "u": "Torso is a fairly neutral, slightly technical word for the human body without the head, arms and legs. It is common in fitness, medicine, art and crime reports: rotate your torso, a muscular torso, the statue's torso. In casual speech people say chest, stomach or upper body instead. Trunk is a more scientific synonym."
+ },
+ "transition": {
+  "mis": [
+   {
+    "w": "The transition of school to work can be hard.",
+    "r": "The transition from school to work can be hard.",
+    "why": "Transition uses from before the starting point and to before the end point."
+   },
+   {
+    "w": "The country is on transition.",
+    "r": "The country is in transition.",
+    "why": "The fixed phrase for a state of change is in transition."
+   }
+  ],
+  "u": "Transition describes the process of moving from one state or stage to another, usually over time rather than suddenly. It is common in politics, business, education and writing, where transition words link ideas. People make the transition from one thing to another, and a smooth transition is the goal. Change is the general word; transition stresses the period between."
+ },
+ "universal": {
+  "mis": [
+   {
+    "w": "Healthcare in that country is universe.",
+    "r": "Healthcare in that country is universal.",
+    "why": "Universe is the noun for all of space; the adjective is universal."
+   },
+   {
+    "w": "Smartphones are very universal now.",
+    "r": "Smartphones are almost universal now.",
+    "why": "Universal is close to absolute, so it goes with almost or nearly rather than very."
+   }
+  ],
+  "u": "Universal means true for, done by or available to everyone, with no exceptions. It is used for rights and services (universal healthcare, universal suffrage) and for experiences shared by all people. Because the idea is absolute, it combines with almost or nearly rather than very. Global refers to the whole world, while universal refers to every person."
+ },
+ "variation": {
+  "mis": [
+   {
+    "w": "There is a lot of variation of prices.",
+    "r": "There is a lot of variation in prices.",
+    "why": "Variation is followed by in before the thing that changes."
+   },
+   {
+    "w": "This song is a variation of the old one.",
+    "r": "This song is a variation on the old one.",
+    "why": "When it means a new version of something, the usual phrase is a variation on."
+   }
+  ],
+  "u": "Variation can be uncountable for the amount of change or difference within something, as in variation in prices or temperature. As a countable noun it is a slightly different form of something: a variation on a classic recipe. It is common in science and statistics. Variety suggests many different types, while variation stresses differences within one thing."
+ }
+}

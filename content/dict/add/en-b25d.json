@@ -1,0 +1,752 @@
+{
+ "indirect": {
+  "mis": [
+   {
+    "w": "The road to the village is very undirect.",
+    "r": "The road to the village is very indirect.",
+    "why": "The negative prefix used with direct is in-, not un-."
+   },
+   {
+    "w": "She answered indirect to avoid the question.",
+    "r": "She answered indirectly to avoid the question.",
+    "why": "To modify the verb answered you need the adverb indirectly."
+   }
+  ],
+  "u": "Indirect describes something that reaches its goal by a detour: an indirect route, an indirect answer, an indirect cause. In business English, indirect costs are overheads like rent that are not tied to one product. In grammar, indirect speech means reported speech. Compared with roundabout, indirect is neutral; roundabout often suggests wasted time, while oblique hints that the speaker is deliberately vague."
+ },
+ "intersection": {
+  "mis": [
+   {
+    "w": "Turn left in the next intersection.",
+    "r": "Turn left at the next intersection.",
+    "why": "We use at for a point on a route, such as an intersection."
+   },
+   {
+    "w": "The accident happened at the cross of two roads.",
+    "r": "The accident happened at the intersection of two roads.",
+    "why": "Cross is not used as a noun for the place where roads meet; use intersection or crossroads."
+   }
+  ],
+  "u": "Intersection is the usual American word for the place where two or more roads meet; British speakers more often say junction or crossroads. Use at for location (wait at the intersection) and of to name the roads (the intersection of Fifth and Main). Directions often combine it with ordinal words, such as the second intersection, and traffic lights or stop signs usually control it."
+ },
+ "microphone": {
+  "mis": [
+   {
+    "w": "Please speak to the microphone.",
+    "r": "Please speak into the microphone.",
+    "why": "English uses into with microphone when you talk directly toward it."
+   },
+   {
+    "w": "Can you open the microphone?",
+    "r": "Can you turn on the microphone?",
+    "why": "Devices are turned on or switched on, not opened."
+   }
+  ],
+  "u": "Microphone is the full, slightly formal name; in everyday talk people say mic, and older texts spell it mike. You speak into a microphone, turn it on or off, and mute or unmute it on video calls. A lapel or clip-on microphone attaches to clothing, while a handheld one is passed around at meetings and events so that everyone can be heard."
+ },
+ "microscope": {
+  "mis": [
+   {
+    "w": "We saw the cells in the microscope.",
+    "r": "We saw the cells under the microscope.",
+    "why": "Things examined with a microscope are under it, not in it."
+   },
+   {
+    "w": "The bacteria are too small to see without microscope.",
+    "r": "The bacteria are too small to see without a microscope.",
+    "why": "Microscope is a countable noun, so it needs an article."
+   }
+  ],
+  "u": "Use microscope for the laboratory instrument that magnifies tiny objects; a magnifying glass is the simple handheld lens. You place a slide under the microscope and look through the eyepiece. Scientists distinguish a light microscope, which uses lenses, from an electron microscope, which shows far smaller details. The related adjective microscopic means so small that a microscope is needed to see it."
+ },
+ "modem": {
+  "mis": [
+   {
+    "w": "Plug the cable in the modem.",
+    "r": "Plug the cable into the modem.",
+    "why": "When you connect something to a device, use plug something into it."
+   },
+   {
+    "w": "The modem doesn't work since this morning.",
+    "r": "The modem hasn't worked since this morning.",
+    "why": "With since and a situation that continues now, use the present perfect."
+   }
+  ],
+  "u": "A modem connects your home or office to the internet provider's line, while a router shares that connection among devices. Many households have one box that does both, so people often mix up the two words. Typical troubleshooting language includes restart, reset or unplug the modem and check whether its lights are blinking. Technicians may still call it a gateway."
+ },
+ "moustache": {
+  "mis": [
+   {
+    "w": "He has a moustache on his chin.",
+    "r": "He has a beard on his chin.",
+    "why": "A moustache grows on the upper lip; hair on the chin is a beard."
+   },
+   {
+    "w": "He is growing moustache.",
+    "r": "He is growing a moustache.",
+    "why": "Moustache is countable, so it needs a or a possessive such as his."
+   }
+  ],
+  "u": "Moustache is the British spelling; American English prefers mustache, and in the US both are stressed on the first syllable. A man grows, has, wears, trims or shaves off a moustache. It covers only the upper lip, whereas a beard grows on the chin and cheeks. Mustachio is a playful or old-fashioned word for a large, showy one, and tash is casual British slang."
+ },
+ "oval": {
+  "mis": [
+   {
+    "w": "We sat around a oval table.",
+    "r": "We sat around an oval table.",
+    "why": "Oval begins with a vowel sound, so use an, not a."
+   },
+   {
+    "w": "Her face is oval-shape.",
+    "r": "Her face is oval-shaped.",
+    "why": "The compound adjective is oval-shaped, and oval alone is already an adjective."
+   }
+  ],
+  "u": "Oval describes a rounded shape that is longer than it is wide, like an egg or a running track. It is common with furniture, mirrors, faces, frames and windows. Elliptical is more technical and mathematical, while egg-shaped is the plain everyday choice. Unlike round, oval never means perfectly circular, so a round table and an oval table are different shapes in a catalogue."
+ },
+ "pistol": {
+  "mis": [
+   {
+    "w": "He shot with a pistol to the target.",
+    "r": "He fired a pistol at the target.",
+    "why": "You fire or aim a weapon at a target; to sounds wrong here."
+   },
+   {
+    "w": "The police found two pistol in the car.",
+    "r": "The police found two pistols in the car.",
+    "why": "After a number above one, pistol must be plural."
+   }
+  ],
+  "u": "A pistol is a handgun, a gun fired with one hand, and the word appears mostly in news, crime fiction, sport and military contexts. Gun is the general everyday word; firearm is formal and legal. Strictly, a revolver has a rotating cylinder, while many speakers use pistol for semi-automatic handguns. A starting pistol fires blanks to begin a race."
+ },
+ "postal": {
+  "mis": [
+   {
+    "w": "Please send the documents by postal.",
+    "r": "Please send the documents by mail.",
+    "why": "Postal is an adjective and needs a noun; say by mail or by post."
+   },
+   {
+    "w": "What is your postage code?",
+    "r": "What is your postal code?",
+    "why": "Postage is the fee for sending mail; the address number is a postal code."
+   }
+  ],
+  "u": "Postal is a formal adjective for anything connected with sending letters and parcels: postal service, postal address, postal workers. It comes before a noun and is not used alone after be. Americans more often say mail, as in mail carrier or ZIP code, while postal code is standard in Canada and on international forms. Do not confuse it with postage, the price of sending something."
+ },
+ "rumor": {
+  "mis": [
+   {
+    "w": "I heard a rumor about the company will merge.",
+    "r": "I heard a rumor that the company will merge.",
+    "why": "A full clause after rumor is introduced by that; about is followed by a noun."
+   },
+   {
+    "w": "The rumor was spread very fast.",
+    "r": "The rumor spread very fast.",
+    "why": "Here spread is an intransitive verb; the rumor itself does the spreading."
+   }
+  ],
+  "u": "Rumor is the American spelling; British English uses rumour. It is countable, so we say a rumor or rumors, while gossip is usually uncountable and focuses on private, often personal talk. People spread, start, hear, deny or confirm a rumor. The fixed phrase rumor has it that signals unverified news, and in business news it often concerns mergers or layoffs."
+ },
+ "salon": {
+  "mis": [
+   {
+    "w": "I go to salon every month.",
+    "r": "I go to the salon every month.",
+    "why": "Salon is countable and needs an article such as the."
+   },
+   {
+    "w": "I cut my hair at the salon yesterday.",
+    "r": "I had my hair cut at the salon yesterday.",
+    "why": "When a professional does the work for you, use have or get something done."
+   }
+  ],
+  "u": "Salon names a business offering hair, nail or beauty services, usually in compounds such as hair salon or nail salon. You book an appointment at a salon and have your hair done there. Hairdresser's is common in British speech, and barbershop is used for traditional men's cuts. Salon sounds a little more stylish than parlor, which can feel old-fashioned today."
+ },
+ "semester": {
+  "mis": [
+   {
+    "w": "I will study abroad in next semester.",
+    "r": "I will study abroad next semester.",
+    "why": "No preposition is used before next, this or last with time words."
+   },
+   {
+    "w": "Our university has two semester a year.",
+    "r": "Our university has two semesters a year.",
+    "why": "After two, a countable noun must be plural."
+   }
+  ],
+  "u": "Semester is the usual word in American colleges and many Asian universities for one of the two main parts of the academic year; British schools more often say term, which may mean a third of the year. Use in or during for the period, as in in the fall semester, but no preposition before this, next or last. Fees and courses are often counted per semester."
+ },
+ "serpent": {
+  "mis": [
+   {
+    "w": "The serpent was walking across the path.",
+    "r": "The serpent was slithering across the path.",
+    "why": "Snakes have no legs, so they slither or glide rather than walk."
+   },
+   {
+    "w": "I saw a serpent at the zoo yesterday.",
+    "r": "I saw a snake at the zoo yesterday.",
+    "why": "Serpent is literary; for ordinary animals in daily life use snake."
+   }
+  ],
+  "u": "Serpent is a literary or old-fashioned word for a snake, used in myths, religious texts, poetry and fantasy stories. It often carries a sense of danger, temptation or ancient power, as in the serpent in the Garden of Eden or a sea serpent. In everyday conversation and in science, snake is the natural choice, so serpent can sound dramatic in ordinary speech."
+ },
+ "stakeholder": {
+  "mis": [
+   {
+    "w": "Only stakeholders can vote at the annual general meeting.",
+    "r": "Only shareholders can vote at the annual general meeting.",
+    "why": "Shareholders own shares; stakeholders are anyone affected, such as staff or customers."
+   },
+   {
+    "w": "We need to discuss with stakeholders.",
+    "r": "We need to discuss this with stakeholders.",
+    "why": "Discuss is transitive, so it needs an object; otherwise say talk with."
+   }
+  ],
+  "u": "Stakeholder is project and management vocabulary for any person or group affected by a decision or interested in its outcome: employees, customers, suppliers, local communities or investors. It is broader than shareholder, which means an owner of shares. Typical verbs are engage, consult, inform and align stakeholders, and reports often separate internal stakeholders from external ones."
+ },
+ "timer": {
+  "mis": [
+   {
+    "w": "I put a timer for ten minutes.",
+    "r": "I set a timer for ten minutes.",
+    "why": "The natural verb with timer is set, not put."
+   },
+   {
+    "w": "The timer rang off after ten minutes.",
+    "r": "The timer went off after ten minutes.",
+    "why": "When a timer sounds, we say it goes off."
+   }
+  ],
+  "u": "A timer counts down from a set time and signals when it ends, while a stopwatch counts up to measure how long something takes. You set or start a timer, and it goes off or beeps. In meetings and exams, a facilitator may run a timer to keep speakers on schedule. Timers are also built into ovens, phones and lighting systems."
+ },
+ "toner": {
+  "mis": [
+   {
+    "w": "The printer is out of toners.",
+    "r": "The printer is out of toner.",
+    "why": "Toner is normally uncountable; count cartridges instead."
+   },
+   {
+    "w": "Please change the ink in the laser printer.",
+    "r": "Please replace the toner in the laser printer.",
+    "why": "Laser printers and copiers use toner powder, while inkjet printers use liquid ink."
+   }
+  ],
+  "u": "In offices, toner is the dry powder used by laser printers and photocopiers, sold in a toner cartridge. Because it is uncountable, say some toner or a new toner cartridge rather than a toner. Inkjet printers use ink instead, so mixing the two words marks a non-specialist. Common workplace phrases include out of toner, low on toner and toner smudges on the page."
+ },
+ "vapor": {
+  "mis": [
+   {
+    "w": "The kettle is making a lot of vapors.",
+    "r": "The kettle is making a lot of steam.",
+    "why": "For boiling water in daily life, the natural word is steam."
+   },
+   {
+    "w": "The chemicals vapor quickly in the heat.",
+    "r": "The chemicals evaporate quickly in the heat.",
+    "why": "Vapor is a noun; the verb is evaporate or vaporize."
+   }
+  ],
+  "u": "Vapor is the American spelling of vapour and refers to a substance in gas form, often visible or harmful: water vapor, mercury vapor, chemical vapors. It is more scientific than steam, which mainly means hot water vapor, and more neutral than fumes, which suggests unpleasant or dangerous gases. It is usually uncountable, but vapors appears when several substances are involved."
+ },
+ "ventilation": {
+  "mis": [
+   {
+    "w": "This room has a bad ventilation.",
+    "r": "This room has poor ventilation.",
+    "why": "Ventilation is uncountable, so it takes no a, and poor is the usual adjective."
+   },
+   {
+    "w": "Please ventilation the room before the meeting.",
+    "r": "Please ventilate the room before the meeting.",
+    "why": "Ventilation is a noun; the verb is ventilate."
+   }
+  ],
+  "u": "Ventilation is the movement of fresh air into a space and stale air out of it. It is uncountable and appears in building, health and safety contexts: poor ventilation, adequate ventilation, a mechanical ventilation system. Natural ventilation relies on windows and vents, while air conditioning mainly cools air and may not replace it. Airing is the everyday word for simply opening windows."
+ },
+ "adaptation": {
+  "mis": [
+   {
+    "w": "Farmers need adaptation with the new climate.",
+    "r": "Farmers need to adapt to the new climate.",
+    "why": "Adapt and adaptation take to, not with, and the verb is often more natural here."
+   },
+   {
+    "w": "The adoption of coastal cities to rising seas is urgent.",
+    "r": "The adaptation of coastal cities to rising seas is urgent.",
+    "why": "Adoption means choosing to take something up; adaptation means adjusting to new conditions."
+   }
+  ],
+  "u": "In climate and environmental writing, adaptation means adjusting to the effects of change, such as building sea walls or planting drought-resistant crops. It is often paired with mitigation, which means reducing the cause: mitigation cuts emissions, while adaptation copes with impacts. Use adaptation to something, and do not confuse it with adoption, which means choosing to use something new."
+ },
+ "asthma": {
+  "mis": [
+   {
+    "w": "He has an asthma.",
+    "r": "He has asthma.",
+    "why": "Asthma is an uncountable condition and takes no article."
+   },
+   {
+    "w": "She is asthma since childhood.",
+    "r": "She has had asthma since childhood.",
+    "why": "People have asthma; the adjective for the person is asthmatic."
+   }
+  ],
+  "u": "Asthma is a long-term condition in which the airways narrow, causing wheezing, coughing and shortness of breath. It is uncountable: you have or suffer from asthma, and a sudden episode is an asthma attack. Note the silent th; in American English it sounds like AZ-muh. Health reports often mention triggers such as pollen, smoke, exercise or air pollution."
+ },
+ "biodegradable": {
+  "mis": [
+   {
+    "w": "This bag is biodegrade.",
+    "r": "This bag is biodegradable.",
+    "why": "Biodegrade is the verb; after be you need the adjective."
+   },
+   {
+    "w": "Plastic is not biodegradable easily.",
+    "r": "Plastic does not biodegrade easily.",
+    "why": "Easily modifies a verb, so use biodegrade; biodegradable is a yes-or-no quality."
+   }
+  ],
+  "u": "Biodegradable describes material that bacteria and other organisms can break down into natural substances. It is common on packaging and in environmental news. It is not the same as compostable, a stricter label for items that break down quickly in compost, or recyclable, which means the material can be processed and reused. Products may claim to be fully or partly biodegradable."
+ },
+ "compost": {
+  "mis": [
+   {
+    "w": "We make composts from dry leaves.",
+    "r": "We make compost from dry leaves.",
+    "why": "As a material, compost is uncountable."
+   },
+   {
+    "w": "Kitchen scraps change to compost after a few months.",
+    "r": "Kitchen scraps turn into compost after a few months.",
+    "why": "The natural phrase for this process is turn into, not change to."
+   }
+  ],
+  "u": "Compost is decayed plant and food material that gardeners mix into soil to make it richer. As a material it is uncountable, so say some compost or a bag of compost. You keep it in a compost heap or compost bin and turn it regularly so air can reach it. Mulch is spread on top of soil, and fertilizer may be chemical, whereas compost is organic."
+ },
+ "compressor": {
+  "mis": [
+   {
+    "w": "The compressor makes the air more press.",
+    "r": "The compressor raises the air pressure.",
+    "why": "Press is a verb; the noun you need is pressure."
+   },
+   {
+    "w": "The compresser in the fridge is broken.",
+    "r": "The compressor in the fridge is broken.",
+    "why": "This word ends in -or, not -er."
+   }
+  ],
+  "u": "A compressor is a machine that squeezes gas, usually air or refrigerant, into a smaller volume to raise its pressure. It powers air tools in workshops, inflates tires and sits at the heart of refrigerators and air conditioners. Technicians talk about compressor failure, noise or overheating. A pump moves liquids or gases more generally, while a compressor specifically raises gas pressure."
+ },
+ "configuration": {
+  "mis": [
+   {
+    "w": "I changed the configurations of my phone to dark mode.",
+    "r": "I changed the settings on my phone to dark mode.",
+    "why": "For personal devices, everyday English says settings; configuration sounds technical."
+   },
+   {
+    "w": "Please configuration the server first.",
+    "r": "Please configure the server first.",
+    "why": "Configuration is a noun; the verb is configure."
+   }
+  ],
+  "u": "Configuration describes how a system, device or piece of software is set up: which options are chosen and how the parts are arranged. It is common in IT, where a configuration file stores settings and an administrator may restore the default configuration. Everyday users say settings or setup instead. The verb is configure, and a misconfiguration is a wrong setup that causes errors."
+ },
+ "consolidation": {
+  "mis": [
+   {
+    "w": "We consolidation the orders every Friday.",
+    "r": "We consolidate the orders every Friday.",
+    "why": "Consolidation is a noun; the verb is consolidate."
+   },
+   {
+    "w": "Consolidation for five shipments saved us money.",
+    "r": "Consolidation of five shipments saved us money.",
+    "why": "The items being combined follow of."
+   }
+  ],
+  "u": "In logistics, consolidation means grouping several small shipments, often from different suppliers, into one larger load so that freight cost per unit falls. A forwarder may offer a consolidation service, and the result is a consolidated shipment. The word is uncountable when it describes the process. The opposite step at the destination is deconsolidation, when the goods are separated again."
+ },
+ "contamination": {
+  "mis": [
+   {
+    "w": "There are many contaminations in the water.",
+    "r": "There is a lot of contamination in the water.",
+    "why": "Contamination is usually uncountable."
+   },
+   {
+    "w": "The well was contaminated of arsenic.",
+    "r": "The well was contaminated with arsenic.",
+    "why": "The verb contaminate takes with or by, not of."
+   }
+  ],
+  "u": "Contamination means that a harmful substance has entered something that should be clean or pure, such as water, soil, food or a laboratory sample. It is more specific than pollution, which usually describes large-scale damage to air, water or land. In kitchens and hospitals, cross-contamination is the spread of germs from one surface or food to another."
+ },
+ "contractual": {
+  "mis": [
+   {
+    "w": "This payment is contract.",
+    "r": "This payment is contractual.",
+    "why": "Contract is a noun; to describe something required by a contract, use contractual."
+   },
+   {
+    "w": "We have a contractual with the supplier.",
+    "r": "We have a contract with the supplier.",
+    "why": "Contractual is an adjective and cannot stand alone as a noun."
+   }
+  ],
+  "u": "Contractual is a formal adjective for anything that comes from or is set out in a contract: contractual obligations, contractual rights, a contractual dispute. It usually comes before a noun and belongs to legal, HR and business writing. Binding stresses that something must be obeyed, while contractual shows where the duty comes from. The adverb contractually appears in phrases like contractually required."
+ },
+ "corrosion": {
+  "mis": [
+   {
+    "w": "The pipe was corrosioned by salt water.",
+    "r": "The pipe was corroded by salt water.",
+    "why": "Corrosion is a noun; the verb is corrode."
+   },
+   {
+    "w": "Stainless steel resists rust and corrosive.",
+    "r": "Stainless steel resists rust and corrosion.",
+    "why": "Corrosive is an adjective; as an object here you need the noun corrosion."
+   }
+  ],
+  "u": "Corrosion is the slow chemical destruction of metal, usually by moisture, salt or acids. Rust is the common type that affects iron and steel, so all rust is corrosion but not all corrosion is rust. Engineers speak of corrosion resistance, coatings that prevent corrosion and inspections for signs of corrosion. The verb is corrode, and the adjective is corrosive."
+ },
+ "dissertation": {
+  "mis": [
+   {
+    "w": "She made her dissertation on bilingual teenagers.",
+    "r": "She wrote her dissertation on bilingual teenagers.",
+    "why": "You write or complete a dissertation; make is not used."
+   },
+   {
+    "w": "He wrote a dissertation for his master.",
+    "r": "He wrote a dissertation for his master's degree.",
+    "why": "Master alone means a person; the degree is a master's or master's degree."
+   }
+  ],
+  "u": "A dissertation is the long, original piece of research a student writes to complete a degree. In the US it usually means a PhD project, while a master's project is called a thesis; in the UK the use is often reversed, with dissertation for undergraduate or master's work. You write, submit and sometimes defend a dissertation, usually guided by a supervisor or advisor."
+ },
+ "diversification": {
+  "mis": [
+   {
+    "w": "The group decided on diversification to tourism.",
+    "r": "The group decided on diversification into tourism.",
+    "why": "Diversification takes into when naming a new area of business."
+   },
+   {
+    "w": "Investors should diversification their portfolios.",
+    "r": "Investors should diversify their portfolios.",
+    "why": "Diversification is a noun; the verb is diversify."
+   }
+  ],
+  "u": "Diversification means spreading money or business activities across different areas so that a loss in one does not ruin everything. Investors talk about portfolio diversification; companies talk about diversification into new products or markets. It contrasts with specialization or concentration. The verb diversify is often more direct in speech, as in we need to diversify our suppliers."
+ },
+ "dossier": {
+  "mis": [
+   {
+    "w": "The dossier are incomplete.",
+    "r": "The dossier is incomplete.",
+    "why": "Dossier is a singular countable noun, even though it contains many documents."
+   },
+   {
+    "w": "The police have a dossier of him.",
+    "r": "The police have a dossier on him.",
+    "why": "A dossier about a person or subject uses on."
+   }
+  ],
+  "u": "A dossier is a collection of documents about one person, case or application, such as a visa dossier or a tender dossier. It is formal and common in law, government and journalism; in everyday office talk people simply say file. You compile, submit or review a dossier, and a dossier on someone suggests detailed, sometimes secret information. The word comes from French and ends with an ay sound."
+ },
+ "firewall": {
+  "mis": [
+   {
+    "w": "The firewall blocked to the website.",
+    "r": "The firewall blocked the website.",
+    "why": "Block is transitive and takes a direct object without to."
+   },
+   {
+    "w": "Our server is inside the firewall.",
+    "r": "Our server is behind the firewall.",
+    "why": "The standard phrase for protected systems is behind a firewall."
+   }
+  ],
+  "u": "In computing, a firewall is hardware or software that filters network traffic according to rules, allowing safe connections and blocking suspicious ones. Administrators configure, update or disable a firewall and add firewall rules for specific ports. Systems protected this way are behind the firewall. It is not antivirus software, which scans files; a firewall controls traffic between networks."
+ },
+ "fracture": {
+  "mis": [
+   {
+    "w": "The X-ray showed that his arm was fracture.",
+    "r": "The X-ray showed that his arm was fractured.",
+    "why": "After was, use the past participle fractured; fracture here would be a noun."
+   },
+   {
+    "w": "She broke a fracture in her leg.",
+    "r": "She suffered a fracture in her leg.",
+    "why": "A fracture is the break itself, so you suffer or have one rather than break it."
+   }
+  ],
+  "u": "Fracture is the medical word for a broken bone, used by doctors, X-ray reports and news stories. In conversation people usually just say break or broken, as in a broken arm. Fractures are described by place and type: a hip fracture, a skull fracture, a hairline fracture or a stress fracture caused by overuse. Patients suffer or sustain a fracture, which heals over weeks."
+ },
+ "glacier": {
+  "mis": [
+   {
+    "w": "We walked on an iceberg high in the mountains.",
+    "r": "We walked on a glacier high in the mountains.",
+    "why": "An iceberg floats in the sea; a glacier is ice that moves over land."
+   },
+   {
+    "w": "The glacier is melting by global warming.",
+    "r": "The glacier is melting because of global warming.",
+    "why": "In an active sentence, the cause is introduced by because of or due to, not by."
+   }
+  ],
+  "u": "A glacier is a huge, slow-moving mass of ice formed from compacted snow on mountains or near the poles. It moves over land, whereas an iceberg is a piece that has broken off and floats in the sea. In climate reporting, glaciers retreat, shrink or melt, and glacier retreat is a key sign of warming. American English pronounces it GLAY-sher."
+ },
+ "hormone": {
+  "mis": [
+   {
+    "w": "Stress makes the body produce more hormone of cortisol.",
+    "r": "Stress makes the body produce more of the hormone cortisol.",
+    "why": "The name of a specific hormone follows the hormone directly, without of."
+   },
+   {
+    "w": "Teenagers go through many hormone changes.",
+    "r": "Teenagers go through many hormonal changes.",
+    "why": "Before changes, the usual form is the adjective hormonal."
+   }
+  ],
+  "u": "A hormone is a chemical produced by a gland and carried in the blood to control processes such as growth, sleep, stress and blood sugar. Common examples are insulin, adrenaline and cortisol. Use hormonal as the adjective: hormonal changes, hormonal imbalance. In medicine you will also meet hormone therapy and hormone levels, which doctors measure through blood tests."
+ },
+ "hypertension": {
+  "mis": [
+   {
+    "w": "My father is hypertension.",
+    "r": "My father has hypertension.",
+    "why": "A person has a condition; the adjective for the patient is hypertensive."
+   },
+   {
+    "w": "Before the exam I had hypertension and could not sleep.",
+    "r": "Before the exam I felt very tense and could not sleep.",
+    "why": "Despite the word tension, hypertension is a blood pressure condition, not emotional stress."
+   }
+  ],
+  "u": "Hypertension is the medical term for persistently high blood pressure; patients and the public more often say high blood pressure. It is uncountable and appears with verbs like treat, control, diagnose and manage. Its opposite is hypotension, low blood pressure. Health texts link uncontrolled hypertension to stroke and heart disease, and the adjective hypertensive describes patients or drugs."
+ },
+ "inflammation": {
+  "mis": [
+   {
+    "w": "Ice can reduce the inflammate around the joint.",
+    "r": "Ice can reduce the inflammation around the joint.",
+    "why": "Inflammate is not a word; the noun is inflammation and the verb is inflame."
+   },
+   {
+    "w": "My knee is inflammation after the run.",
+    "r": "My knee is inflamed after the run.",
+    "why": "After be, use the adjective inflamed to describe the body part."
+   }
+  ],
+  "u": "Inflammation is the body's response to injury or infection, shown by swelling, redness, heat and pain. It can be acute, lasting a short time, or chronic, continuing for months. Doctors and drug labels talk about reducing inflammation, and many medical terms ending in -itis name it, such as tonsillitis. Describe the affected area with the adjective inflamed."
+ },
+ "insulin": {
+  "mis": [
+   {
+    "w": "She needs to take an insulin every day.",
+    "r": "She needs to take insulin every day.",
+    "why": "Insulin is uncountable when it refers to the substance."
+   },
+   {
+    "w": "He drinks insulin to control his diabetes.",
+    "r": "He injects insulin to control his diabetes.",
+    "why": "Insulin is given by injection or pump, not swallowed."
+   }
+  ],
+  "u": "Insulin is the hormone that lets the body move sugar from the blood into cells. People with type 1 diabetes, and some with type 2, inject insulin or use an insulin pump. It is uncountable, though doses are counted in units. Insulin resistance means cells respond poorly to it, a key idea in discussions of diabetes, weight and diet."
+ },
+ "interface": {
+  "mis": [
+   {
+    "w": "The app has a very friendly interface for user.",
+    "r": "The app has a very user-friendly interface.",
+    "why": "The fixed adjective is user-friendly."
+   },
+   {
+    "w": "The interface of the two systems is slow.",
+    "r": "The interface between the two systems is slow.",
+    "why": "When two systems meet, interface takes between."
+   }
+  ],
+  "u": "Interface means the point where two systems, or a person and a machine, meet and exchange information. In software, the user interface is the screens and controls people use, and developers also speak of a programming interface. Use interface between for two sides and interface with for one side connecting to another. Adjectives like intuitive, clean and cluttered often describe it."
+ },
+ "pixel": {
+  "mis": [
+   {
+    "w": "This photo has 12 millions pixels.",
+    "r": "This photo has 12 million pixels.",
+    "why": "After a number, million takes no -s."
+   },
+   {
+    "w": "The picture looks pixel because it was enlarged.",
+    "r": "The picture looks pixelated because it was enlarged.",
+    "why": "To describe a blurry, blocky image, use the adjective pixelated."
+   }
+  ],
+  "u": "A pixel is the smallest point of color on a digital screen or image, and many pixels together form what you see. Screen quality is described by resolution, such as 1920 by 1080 pixels, and by pixel density. When an image is enlarged too much, individual squares appear and it looks pixelated. A megapixel means one million pixels in camera specifications."
+ },
+ "placebo": {
+  "mis": [
+   {
+    "w": "Half of the patients took placebo.",
+    "r": "Half of the patients took a placebo.",
+    "why": "Placebo is countable here, so it needs an article."
+   },
+   {
+    "w": "The researchers gave out placebos pills.",
+    "r": "The researchers gave out placebo pills.",
+    "why": "Used before another noun, placebo stays singular, like an adjective."
+   }
+  ],
+  "u": "A placebo is a pill or treatment with no active medical ingredient, used in trials to compare against a real drug. A placebo-controlled trial gives one group the real drug and another the placebo, often without telling them which. The placebo effect is the real improvement some patients feel simply because they expect to get better. The plural is placebos."
+ },
+ "pneumonia": {
+  "mis": [
+   {
+    "w": "He got a pneumonia last winter.",
+    "r": "He got pneumonia last winter.",
+    "why": "Pneumonia is normally uncountable, so it takes no a."
+   },
+   {
+    "w": "The doctor said he had pneumonia disease.",
+    "r": "The doctor said he had pneumonia.",
+    "why": "Pneumonia already names a disease, so adding disease is redundant."
+   }
+  ],
+  "u": "Pneumonia is an infection that fills the air sacs of the lungs with fluid, causing cough, fever and difficulty breathing. Note the silent p: in American English it sounds like noo-MOH-nyuh. People catch, develop or have pneumonia. It can be bacterial or viral, and health advice often warns that older adults and young children face the greatest risk."
+ },
+ "prototype": {
+  "mis": [
+   {
+    "w": "The prototype was tested on extreme heat.",
+    "r": "The prototype was tested in extreme heat.",
+    "why": "Conditions such as heat or cold take in."
+   },
+   {
+    "w": "The final prototype will be sold in shops next month.",
+    "r": "The final product will be sold in shops next month.",
+    "why": "A prototype is an early test model, not the finished item for sale."
+   }
+  ],
+  "u": "A prototype is an early working version of a product, built to test a design before full production. Engineers and designers build, test and refine prototypes, often going through several rounds. A mock-up usually shows appearance only and may not work, while a prototype at least partly functions. Startups often use a quick, rough prototype to collect user feedback before investing heavily."
+ },
+ "segmentation": {
+  "mis": [
+   {
+    "w": "We segmentation our customers by age.",
+    "r": "We segment our customers by age.",
+    "why": "Segmentation is a noun; the verb is segment."
+   },
+   {
+    "w": "We divided the market into three segmentations.",
+    "r": "We divided the market into three segments.",
+    "why": "The groups are segments; segmentation is the process of creating them."
+   }
+  ],
+  "u": "In marketing, segmentation means dividing a broad market into smaller groups of customers who share needs, behavior, age, location or income. Each group is a segment, and a company can then target one segment with a tailored offer. Segmentation is usually uncountable, and common types are demographic, geographic and behavioral segmentation. It is the first step before targeting and positioning."
+ },
+ "sensor": {
+  "mis": [
+   {
+    "w": "The censor stopped the machine when it overheated.",
+    "r": "The sensor stopped the machine when it overheated.",
+    "why": "A censor removes or controls content; a sensor is a detecting device, though the words sound alike."
+   },
+   {
+    "w": "The light turns on when the sensor feels movement.",
+    "r": "The light turns on when the sensor detects movement.",
+    "why": "Machines detect things; feel is used for people and animals."
+   }
+  ],
+  "u": "A sensor is a device that detects a change, such as heat, light, motion, pressure or sound, and sends a signal. It appears in factories, cars, phones and smart homes. Sensors detect or measure things, and technicians install, calibrate or replace a faulty sensor. Do not confuse it with censor, which means controlling or removing content. Detector is similar but often names a whole alarm unit."
+ },
+ "simulation": {
+  "mis": [
+   {
+    "w": "We simulationed the traffic flow.",
+    "r": "We simulated the traffic flow.",
+    "why": "Simulation is a noun; the verb is simulate."
+   },
+   {
+    "w": "We made a simulation about the bridge.",
+    "r": "We ran a simulation of the bridge.",
+    "why": "Simulations are usually run, and the system being modeled follows of."
+   }
+  ],
+  "u": "A simulation is a computer model that imitates a real system so that engineers or scientists can test it safely. You run a simulation, adjust its parameters and analyze the results. Flight simulations train pilots, and climate simulations project future temperatures. Strictly, a model is the mathematical description, while the simulation is running that model over time to see what happens."
+ },
+ "smog": {
+  "mis": [
+   {
+    "w": "There are many smogs in the city today.",
+    "r": "There is a lot of smog in the city today.",
+    "why": "Smog is uncountable."
+   },
+   {
+    "w": "Because of the fog from factories, the air is very polluted.",
+    "r": "Because of the smog from factories, the air is very polluted.",
+    "why": "Fog is natural water droplets; smog is the polluted mixture."
+   }
+  ],
+  "u": "Smog blends smoke and fog and names the dirty, hazy air found over polluted cities, especially in winter or still weather. It is uncountable: heavy smog, thick smog, a smog alert. Fog is natural and harmless water vapor, while haze can come from light pollution, dust or heat. News reports often link smog to traffic, coal burning and breathing problems."
+ },
+ "tuberculosis": {
+  "mis": [
+   {
+    "w": "He was infected tuberculosis.",
+    "r": "He was infected with tuberculosis.",
+    "why": "Infected takes with before the name of the disease."
+   },
+   {
+    "w": "Tuberculosis are spreading in crowded prisons.",
+    "r": "Tuberculosis is spreading in crowded prisons.",
+    "why": "Although it ends in -s, tuberculosis is a singular uncountable noun."
+   }
+  ],
+  "u": "Tuberculosis is a serious bacterial disease that usually attacks the lungs and spreads through the air when infected people cough. It is often shortened to TB in speech, news and health campaigns. People contract or are diagnosed with tuberculosis, and treatment means taking antibiotics for several months. Consumption is an old name you may meet in nineteenth-century novels."
+ },
+ "turbine": {
+  "mis": [
+   {
+    "w": "The turbine produces electric for the whole town.",
+    "r": "The turbine produces electricity for the whole town.",
+    "why": "Electric is an adjective; the noun is electricity."
+   },
+   {
+    "w": "The turbine's wings turn slowly in the wind.",
+    "r": "The turbine's blades turn slowly in the wind.",
+    "why": "The turning parts of a turbine are called blades, not wings."
+   }
+  ],
+  "u": "A turbine is a machine whose blades are turned by moving water, steam, gas or wind, converting that motion into power, usually electricity. Wind turbines stand on tall towers, steam turbines run in power stations, and gas turbines also drive jet engines. A windmill is the traditional version that grinds grain or pumps water, while turbine is the modern technical word."
+ },
+ "tutorial": {
+  "mis": [
+   {
+    "w": "I joined to a tutorial on Monday.",
+    "r": "I attended a tutorial on Monday.",
+    "why": "Attend takes a direct object, and join does not need to either."
+   },
+   {
+    "w": "Three hundred students attended the tutorial in the main hall.",
+    "r": "Three hundred students attended the lecture in the main hall.",
+    "why": "A tutorial is a small group; a large audience listens to a lecture."
+   }
+  ],
+  "u": "In universities, especially in British and Australian systems, a tutorial is a small class in which a few students discuss their work with a tutor, alongside large lectures. You attend a tutorial, prepare readings for it and may present in it. A seminar is similar but often a little larger. Participation in tutorials is sometimes counted towards the final grade."
+ }
+}

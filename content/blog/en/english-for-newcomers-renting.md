@@ -192,9 +192,13 @@ For more everyday scripts, see [daily English conversation sentences](/en/blog/d
 5. *The heating hasn't been working since Sunday.* Use the present perfect with *since*; *It has been off since Sunday* also works.
 6. The building superintendent: the person who looks after the building and handles day-to-day repairs.
 
+Before you sign, our guide to [legal English vocabulary](/en/blog/legal-english-vocabulary/) explains contract words such as clause, breach and liability in plain language.
+
 ## Practise before the real conversation
 
 Reading is not the same as speaking under pressure. Open the [renting lesson](/app/#/confidence/renting) in Lexkite and read the landlord dialogue aloud, then try the lines without looking. Then save the polite openers you want to remember, such as *Could you…?* and *Would it be possible to…?*, in your [phrase notebook](/app/#/phrases).
+
+If you plan to apply for citizenship one day, our guide to [US citizenship test English](/en/blog/us-citizenship-test-english/) explains the speaking, reading and writing parts.
 
 {{cta: /app/#/confidence/renting | Practise a real renting conversation, out loud, before the viewing}}
 

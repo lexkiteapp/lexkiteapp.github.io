@@ -168,3 +168,5 @@ You cannot skip the skills a level describes, but you can move quickly through a
 ### Do CEFR certificates expire?
 
 The CEFR itself does not expire, but exam results often have a validity period set by the receiving institution. IELTS and TOEFL scores, for example, are usually accepted for two years after the test date.
+
+Not sure which exam to sit? Our comparison of the [Duolingo English Test vs IELTS](/en/blog/duolingo-english-test-vs-ielts/) explains how the two differ in format and acceptance.

@@ -173,6 +173,8 @@ Open the [bank lesson](/app/#/confidence/bank) in Lexkite and read the teller di
 
 Browse the [English vocabulary lists](/en/vocabulary/) for related everyday words.
 
+Preparing for naturalization in the US? Our guide to [US citizenship test English](/en/blog/us-citizenship-test-english/) covers the reading and writing sentences.
+
 {{cta: /app/#/confidence/bank | Practise a bank visit out loud before the real one}}
 
 {{youtube: | Suggested video: a role-play of opening an account and reporting a strange charge}}

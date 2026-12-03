@@ -1,0 +1,752 @@
+{
+ "confusion": {
+  "mis": [
+   {
+    "w": "There were many confusions about the rules.",
+    "r": "There was a lot of confusion about the rules.",
+    "why": "Confusion theo nghĩa này thường không đếm được, nên dùng a lot of hoặc some thay cho dạng số nhiều."
+   },
+   {
+    "w": "I was in confuse when I read the email.",
+    "r": "I was confused when I read the email.",
+    "why": "Confuse là động từ nên không đứng sau in; muốn tả cảm giác của mình thì dùng tính từ confused."
+   }
+  ],
+  "u": "Confusion chỉ trạng thái đầu óc rối bời hoặc tình huống lộn xộn và thường không đếm được: there was some confusion. Dùng about hoặc over cho chủ đề, between khi hai thứ bị nhầm lẫn với nhau. Để tả cảm giác của một người, tính từ confused thường tự nhiên hơn in confusion, cách nói khá trang trọng."
+ },
+ "contribution": {
+  "mis": [
+   {
+    "w": "She made a big contribution for the project.",
+    "r": "She made a big contribution to the project.",
+    "why": "Contribution đi với giới từ to trước mục đích, dự án hay kết quả mà nó giúp vào."
+   },
+   {
+    "w": "He did an important contribution to science.",
+    "r": "He made an important contribution to science.",
+    "why": "Động từ thường đi với contribution là make, không phải do."
+   }
+  ],
+  "u": "Contribution là phần bạn góp vào một mục tiêu chung: tiền cho quỹ từ thiện, ý kiến cho cuộc họp, công sức cho nhóm. Từ này đếm được, đi với make và giới từ to. So với donation, gần như luôn là tiền hoặc hiện vật, contribution còn bao gồm công sức và ý tưởng, nên hợp với lời khen như a major contribution to medicine."
+ },
+ "crisis": {
+  "mis": [
+   {
+    "w": "The country has faced many crisis in recent years.",
+    "r": "The country has faced many crises in recent years.",
+    "why": "Số nhiều của crisis là crises, đọc với âm cuối /siːz/, không phải crisis hay crisises."
+   },
+   {
+    "w": "The hospital is on crisis.",
+    "r": "The hospital is in crisis.",
+    "why": "Ta nói một người hay một tổ chức is in crisis, không nói on crisis."
+   }
+  ],
+  "u": "Crisis chỉ thời điểm mọi thứ trở nên nguy hiểm hoặc bất ổn, cần quyết định hay hành động gấp. Từ này hay đứng sau một danh từ chỉ lĩnh vực: an energy crisis, a climate crisis. Số nhiều là crises. Emergency xảy ra đột ngột và ngắn hơn, còn crisis có thể kéo dài hàng tháng hay hàng năm. Một bước ngoặt khó khăn trong đời người có thể gọi là a personal crisis."
+ },
+ "crocodile": {
+  "mis": [
+   {
+    "w": "Look, there is a crocodile in the river who is sleeping.",
+    "r": "Look, there is a crocodile in the river that is sleeping.",
+    "why": "Với con vật, tiếng Anh thường dùng that hoặc which, không dùng who, trừ khi đó là thú cưng có tên."
+   },
+   {
+    "w": "He cried crocodile's tears when he lost.",
+    "r": "He cried crocodile tears when he lost.",
+    "why": "Thành ngữ cố định là crocodile tears, crocodile đóng vai như tính từ, không dùng dạng sở hữu."
+   }
+  ],
+  "u": "Dùng crocodile cho loài bò sát lớn có mõm dài và hẹp; nhiều người học nhầm với alligator, loài có mõm rộng và tròn hơn, sống chủ yếu ở Mỹ và Trung Quốc. Dạng nói tắt thân mật là croc. Thành ngữ crocodile tears nghĩa là nỗi buồn giả vờ, như she shed crocodile tears over his failure."
+ },
+ "culture": {
+  "mis": [
+   {
+    "w": "I want to learn about the culture of the Japan.",
+    "r": "I want to learn about the culture of Japan.",
+    "why": "Phần lớn tên nước không dùng mạo từ, nên nói the culture of Japan hoặc đơn giản là Japanese culture."
+   },
+   {
+    "w": "She had a big culture shocking in London.",
+    "r": "She had a big culture shock in London.",
+    "why": "Cụm danh từ cố định là culture shock; shocking là tính từ và không hợp ở đây."
+   }
+  ],
+  "u": "Culture không đếm được khi chỉ lối sống chung của một nhóm (respect for culture) và đếm được khi so sánh các nhóm (many different cultures). Từ này còn chỉ nghệ thuật nói chung, như a city full of culture. Người học hay nói the culture of Vietnamese; hãy dùng Vietnamese culture hoặc the culture of Vietnam. Civilization gợi cả một xã hội trải dài qua lịch sử."
+ },
+ "cursor": {
+  "mis": [
+   {
+    "w": "Put the cursor in the link and click.",
+    "r": "Put the cursor on the link and click.",
+    "why": "Con trỏ nằm on hoặc over một mục trên màn hình; in chỉ dùng cho ô nhập chữ hoặc trường văn bản."
+   },
+   {
+    "w": "Move the cursor at the top of the page.",
+    "r": "Move the cursor to the top of the page.",
+    "why": "Với move, điểm đến đi với to, không dùng at."
+   }
+  ],
+  "u": "Cursor là mũi tên, vạch hay hình nhỏ cho biết thao tác tiếp theo sẽ diễn ra ở đâu trên màn hình. Trong ô nhập chữ, nó thường là vạch nhấp nháy, đôi khi gọi là caret; khi đặt trên biểu tượng hay liên kết, nó là mũi tên hoặc bàn tay, còn gọi là pointer. Động từ hay đi kèm là move, place, hover và drag."
+ },
+ "depression": {
+  "mis": [
+   {
+    "w": "He has a depression since last year.",
+    "r": "He has had depression since last year.",
+    "why": "Với since phải dùng thì hiện tại hoàn thành; khi là bệnh, depression thường không đếm được, không đi với a."
+   },
+   {
+    "w": "She felt very depression after the exam.",
+    "r": "She felt very depressed after the exam.",
+    "why": "Sau felt cần một tính từ, nên dùng depressed, không dùng danh từ depression."
+   }
+  ],
+  "u": "Depression có thể là nỗi buồn sâu sắc, kéo dài hoặc một chứng bệnh cần điều trị, nên tránh dùng cho tâm trạng xấu thông thường; feel down hay feel low nghe nhẹ hơn. Người cảm thấy như vậy là depressed, còn điều gây ra cảm giác đó là depressing. Khi là bệnh, từ này thường không đếm được: suffer from depression, be treated for depression."
+ },
+ "destruction": {
+  "mis": [
+   {
+    "w": "The storm caused a lot of destructions.",
+    "r": "The storm caused a lot of destruction.",
+    "why": "Destruction không đếm được nên không có dạng số nhiều."
+   },
+   {
+    "w": "The war destructed many villages.",
+    "r": "The war destroyed many villages.",
+    "why": "Động từ là destroy; destruct chỉ có trong cụm kỹ thuật như self-destruct."
+   }
+  ],
+  "u": "Destruction là danh từ chỉ việc phá hủy thứ gì đó đến mức không thể sửa được. Từ này không đếm được và hay đứng sau cause, bring hoặc lead to, với of nêu đối tượng bị phá: the destruction of the rainforest. Damage nhẹ hơn và có thể sửa; devastation nhấn mạnh cú sốc trên diện rộng. Weapons of mass destruction là cụm cố định hay gặp trên báo."
+ },
+ "distinction": {
+  "mis": [
+   {
+    "w": "There is a clear distinction of the two plans.",
+    "r": "There is a clear distinction between the two plans.",
+    "why": "Khi so sánh hai thứ, distinction đi với between, không đi với of."
+   },
+   {
+    "w": "We should do a distinction between facts and opinions.",
+    "r": "We should make a distinction between facts and opinions.",
+    "why": "Động từ tự nhiên là make hoặc draw a distinction, không dùng do."
+   }
+  ],
+  "u": "Dùng distinction khi chỉ ra một khác biệt quan trọng để hiểu hoặc đánh giá điều gì, hay gặp trong văn học thuật hoặc pháp lý. Difference chung chung và đời thường hơn. Nghĩa thứ hai là sự xuất sắc, vinh dự: ai đó có thể tốt nghiệp with distinction hoặc là a scientist of distinction. Đừng nhầm với distinctive, tính từ nghĩa là dễ nhận ra."
+ },
+ "divorce": {
+  "mis": [
+   {
+    "w": "She divorced with her husband in 2019.",
+    "r": "She divorced her husband in 2019.",
+    "why": "Khi là động từ, divorce đi thẳng với tân ngữ, không cần giới từ."
+   },
+   {
+    "w": "They made a divorce last year.",
+    "r": "They got a divorce last year.",
+    "why": "Các động từ thường đi với danh từ divorce là get, ask for và file for, không dùng make."
+   }
+  ],
+  "u": "Divorce là việc chấm dứt hôn nhân về mặt pháp lý, vừa là danh từ vừa là động từ. Khi là danh từ, nó đi với get, want hoặc file for; khi là động từ, nó cần tân ngữ trực tiếp: he divorced her. Để nói về tình trạng, hãy dùng they are divorced hoặc they got divorced. Separation có thể chỉ tạm thời, còn divorce là dứt khoát."
+ },
+ "emotional": {
+  "mis": [
+   {
+    "w": "The film was very emotion.",
+    "r": "The film was very emotional.",
+    "why": "Emotion là danh từ; sau very cần tính từ emotional."
+   },
+   {
+    "w": "He got emotional at seeing his family again.",
+    "r": "He got emotional when he saw his family again.",
+    "why": "Get emotional thường đi với mệnh đề when hoặc about, không đi với at cộng dạng -ing."
+   }
+  ],
+  "u": "Emotional mô tả điều liên quan đến cảm xúc (emotional health) và cả người hay khoảnh khắc đầy xúc động (an emotional goodbye). Get emotional thường nghĩa là sắp khóc. Emotive dùng cho chủ đề hay từ ngữ khơi gợi cảm xúc mạnh ở người khác, còn sentimental gợi tình cảm dịu dàng, đôi khi quá mức, về quá khứ. Nói ai đó too emotional có thể nghe như chê."
+ },
+ "empire": {
+  "mis": [
+   {
+    "w": "The Roman empire were very powerful.",
+    "r": "The Roman Empire was very powerful.",
+    "why": "Empire là danh từ số ít nên dùng was; trong tên riêng như the Roman Empire thì phải viết hoa."
+   },
+   {
+    "w": "He built an empire of business from nothing.",
+    "r": "He built a business empire from nothing.",
+    "why": "Tiếng Anh đặt loại hình trước empire làm bổ ngữ danh từ: a business empire, a media empire."
+   }
+  ],
+  "u": "Empire là nhóm nhiều nước hoặc vùng đất do một hoàng đế hay một chính quyền hùng mạnh cai trị. Viết hoa khi nằm trong tên như the Ottoman Empire. Từ này còn dùng theo nghĩa bóng cho một tập đoàn lớn do một người điều hành, như a fashion empire. Kingdom do vua hoặc nữ hoàng trị vì và thường chỉ là một quốc gia."
+ },
+ "envelope": {
+  "mis": [
+   {
+    "w": "I wrote the address in the envelope.",
+    "r": "I wrote the address on the envelope.",
+    "why": "Địa chỉ được viết trên mặt ngoài nên dùng on; in nghĩa là ở bên trong."
+   },
+   {
+    "w": "Please send me an envelop with the forms.",
+    "r": "Please send me an envelope with the forms.",
+    "why": "Danh từ viết là envelope có e ở cuối; envelop là một động từ khác, nghĩa là bao trùm hoàn toàn."
+   }
+  ],
+  "u": "Envelope là bìa giấy dẹt để đựng thư hoặc thiệp. Ta bỏ thư in an envelope nhưng viết địa chỉ on it. Trong tiếng Anh Mỹ, âm tiết đầu thường đọc là en, dù cũng có người đọc ahn. Thành ngữ push the envelope nghĩa là vượt qua giới hạn thông thường, còn a back-of-the-envelope calculation là phép tính nhanh, ước chừng."
+ },
+ "era": {
+  "mis": [
+   {
+    "w": "We live in the digital's era.",
+    "r": "We live in the digital era.",
+    "why": "Đặt tính từ hoặc danh từ ngay trước era; không cần dạng sở hữu."
+   },
+   {
+    "w": "This invention started an era new in medicine.",
+    "r": "This invention started a new era in medicine.",
+    "why": "Trong tiếng Anh tính từ đứng trước danh từ, nên nói a new era."
+   }
+  ],
+  "u": "Era là một giai đoạn lịch sử dài mang đặc điểm, sự kiện hay người trị vì nổi bật, như the post-war era hay the Meiji era. Từ này trang trọng hơn time và cụ thể hơn period. Cụm the end of an era nói về sự kết thúc của một thời kỳ quen thuộc, kể cả trong thể thao hay kinh doanh."
+ },
+ "existence": {
+  "mis": [
+   {
+    "w": "Scientists doubt about the existence of life there.",
+    "r": "Scientists doubt the existence of life there.",
+    "why": "Khi là động từ, doubt đi thẳng với tân ngữ; doubt about chỉ dùng với danh từ doubt."
+   },
+   {
+    "w": "This law has been in existance for 50 years.",
+    "r": "This law has been in existence for 50 years.",
+    "why": "Cách viết đúng kết thúc bằng -ence, không phải -ance."
+   }
+  ],
+  "u": "Existence nghĩa là việc có thật hoặc hiện diện, thường đi với of: the existence of ghosts. Các mẫu hay gặp là come into existence, be in existence và the oldest building in existence. Từ này còn chỉ một cách sống, thường là vất vả, như a lonely existence. Khi nói về cuộc sống hằng ngày, life đời thường hơn."
+ },
+ "experimental": {
+  "mis": [
+   {
+    "w": "This medicine is still experiment.",
+    "r": "This medicine is still experimental.",
+    "why": "Experiment là danh từ hoặc động từ; sau is still cần tính từ experimental."
+   },
+   {
+    "w": "They tested the drug in an experimental.",
+    "r": "They tested the drug in an experiment.",
+    "why": "Experimental là tính từ nên cần danh từ đi sau; muốn gọi tên cuộc thử nghiệm thì dùng experiment."
+   }
+  ],
+  "u": "Experimental có hai cách dùng phổ biến. Trong khoa học, nó nghĩa là liên quan đến thí nghiệm (experimental data). Trong lời nói hằng ngày, nó mô tả điều mới mẻ, chưa được chứng minh, như an experimental treatment, có thể có rủi ro. Trong nghệ thuật, nó khen hoặc lưu ý về tác phẩm phá cách, như experimental jazz. Innovative nghe tích cực hơn experimental."
+ },
+ "fabrication": {
+  "mis": [
+   {
+    "w": "The factory does the fabrications of steel parts.",
+    "r": "The factory does the fabrication of steel parts.",
+    "why": "Theo nghĩa sản xuất, fabrication thường không đếm được."
+   },
+   {
+    "w": "They fabricationed the frame in one week.",
+    "r": "They fabricated the frame in one week.",
+    "why": "Fabrication là danh từ; dạng động từ là fabricate."
+   }
+  ],
+  "u": "Trong công nghiệp, fabrication là việc chế tạo sản phẩm, nhất là kết cấu kim loại, bằng cách cắt, uốn và ghép vật liệu. Từ này mang tính kỹ thuật hơn making và hay xuất hiện trong cụm như metal fabrication shop. Cần chú ý ngữ cảnh: trong lời nói hằng ngày hoặc pháp lý, fabrication thường là lời bịa đặt, nên a complete fabrication là chuyện sai sự thật."
+ },
+ "filter": {
+  "mis": [
+   {
+    "w": "You should change the filter of air every month.",
+    "r": "You should change the air filter every month.",
+    "why": "Tiếng Anh thường đặt chất liệu hoặc chất cần lọc trước filter làm bổ ngữ danh từ."
+   },
+   {
+    "w": "This filter removes the dirts from water.",
+    "r": "This filter removes dirt from water.",
+    "why": "Dirt không đếm được nên không có số nhiều, và ở đây không cần mạo từ."
+   }
+  ],
+  "u": "Filter là thiết bị có lỗ rất nhỏ hoặc vật liệu đặc biệt, cho chất lỏng, không khí hay ánh sáng đi qua nhưng giữ lại thứ không mong muốn. Nó thường có danh từ đứng trước chỉ thứ được lọc hoặc vị trí lắp: a water filter, a cooker hood filter. Sieve hay strainer là dụng cụ bếp có lỗ nhìn thấy được, còn filter có thể lọc rất mịn hoặc bằng hóa chất."
+ },
+ "fortune": {
+  "mis": [
+   {
+    "w": "He made a fortune with selling software.",
+    "r": "He made a fortune selling software.",
+    "why": "Make a fortune đi thẳng với dạng -ing hoặc from, không đi với with cộng -ing."
+   },
+   {
+    "w": "We had a good fortune to meet her.",
+    "r": "We had the good fortune to meet her.",
+    "why": "Mẫu cố định là have the good fortune to do something, có the."
+   }
+  ],
+  "u": "Fortune có hai nghĩa. Đếm được, nó là một khoản tiền rất lớn: that car cost a fortune. Không đếm được, nó là may mắn hay vận may: by good fortune, nobody was hurt. Fortunes ở số nhiều có thể chỉ sự thăng trầm của một người hay công ty theo thời gian. Wealth trang trọng và bền vững hơn, còn fortune hay gợi tiền kiếm được nhanh."
+ },
+ "golden": {
+  "mis": [
+   {
+    "w": "She wore a golden ring made of real golden.",
+    "r": "She wore a gold ring made of real gold.",
+    "why": "Với kim loại thì dùng danh từ gold; gold cũng được ưu tiên làm bổ ngữ cho đồ làm bằng vàng thật."
+   },
+   {
+    "w": "Fry the onions until they are gold brown.",
+    "r": "Fry the onions until they are golden brown.",
+    "why": "Cụm cố định trong nấu ăn là golden brown, mô tả màu sắc."
+   }
+  ],
+  "u": "Golden chủ yếu mô tả màu vàng ấm của vàng: golden hair, golden light lúc hoàng hôn. Với đồ thật sự làm bằng vàng, gold phổ biến hơn (a gold watch), còn golden nghe như văn thơ. Từ này còn được dùng theo nghĩa bóng cho điều rất quý giá hoặc thành công, như a golden opportunity, a golden age hay the golden rule."
+ },
+ "gourmet": {
+  "mis": [
+   {
+    "w": "He is a gourmand who only eats small, elegant dishes.",
+    "r": "He is a gourmet who only eats small, elegant dishes.",
+    "why": "Gourmand là người thích ăn nhiều; gourmet là người coi trọng chất lượng và khẩu vị tinh tế."
+   },
+   {
+    "w": "She is very gourmet about wine.",
+    "r": "She is a real gourmet when it comes to wine.",
+    "why": "Gourmet là danh từ hoặc bổ ngữ danh từ, không phải tính từ có mức độ, nên không đứng sau very."
+   }
+  ],
+  "u": "Gourmet là người am hiểu tinh tế về đồ ăn thức uống ngon. Từ này còn đứng trước danh từ với nghĩa chất lượng cao và thường đắt tiền: gourmet burgers, gourmet coffee. Chữ t cuối không đọc. Foodie thân mật và hiện đại hơn, còn gourmand ban đầu chỉ người ăn quá nhiều. Epicure nghe mang tính văn chương."
+ },
+ "hammer": {
+  "mis": [
+   {
+    "w": "He hit the nail by a hammer.",
+    "r": "He hit the nail with a hammer.",
+    "why": "Để nêu dụng cụ dùng cho một hành động, tiếng Anh dùng with, không dùng by."
+   },
+   {
+    "w": "I need a hammer for hit this nail.",
+    "r": "I need a hammer to hit this nail.",
+    "why": "Để diễn đạt mục đích bằng động từ, dùng to cộng động từ nguyên mẫu, không dùng for cộng động từ nguyên mẫu."
+   }
+  ],
+  "u": "Hammer là dụng cụ có đầu kim loại nặng gắn vào cán, dùng để đóng đinh hoặc đập vỡ đồ vật. Ta hit something with a hammer, và hammer cũng là động từ: hammer a nail into the wall. Mallet có đầu bằng gỗ hoặc cao su để gõ nhẹ hơn. Thành ngữ go under the hammer nghĩa là được đem bán đấu giá."
+ },
+ "honor": {
+  "mis": [
+   {
+    "w": "It is a honor to be here.",
+    "r": "It is an honor to be here.",
+    "why": "Chữ h trong honor câm, nên từ này bắt đầu bằng nguyên âm và đi với an."
+   },
+   {
+    "w": "They held a party in honor for the teacher.",
+    "r": "They held a party in honor of the teacher.",
+    "why": "Cụm cố định là in honor of, không phải in honor for."
+   }
+  ],
+  "u": "Honor nghĩa là sự kính trọng lớn, một vinh dự khiến bạn tự hào, hoặc ý thức mạnh mẽ về lẽ phải. Từ này viết honor trong tiếng Anh Mỹ và honour trong tiếng Anh Anh, chữ h luôn câm. Các mẫu thường gặp là it is an honor to, in honor of someone và on my honor. Respect rộng hơn và ít trang trọng hơn."
+ },
+ "hunger": {
+  "mis": [
+   {
+    "w": "I have hunger, let's eat.",
+    "r": "I'm hungry, let's eat.",
+    "why": "Để nói cảm giác của mình, tiếng Anh dùng be cộng tính từ hungry, không nói have hunger."
+   },
+   {
+    "w": "Many children died because of hungry.",
+    "r": "Many children died of hunger.",
+    "why": "Sau giới từ cần danh từ hunger; hungry là tính từ, và die of là mẫu thường dùng."
+   }
+  ],
+  "u": "Hunger là danh từ chỉ cảm giác cần ăn và cả tình trạng thiếu lương thực của một cộng đồng, như fighting world hunger. Với cảm giác của chính mình lúc này, hãy nói I'm hungry thay vì I have hunger. Starvation nặng hơn và có thể dẫn đến tử vong, còn appetite là mong muốn được ăn. Theo nghĩa bóng, a hunger for success là khát khao mãnh liệt."
+ },
+ "hypocrite": {
+  "mis": [
+   {
+    "w": "He is very hypocrite.",
+    "r": "He is very hypocritical.",
+    "why": "Hypocrite là danh từ; sau very cần tính từ hypocritical, hoặc nói he is a hypocrite."
+   },
+   {
+    "w": "She talks about saving money but she is a hypocrisy.",
+    "r": "She talks about saving money but she is a hypocrite.",
+    "why": "Hypocrisy là hành vi đạo đức giả; người có hành vi đó mới là a hypocrite."
+   }
+  ],
+  "u": "Hypocrite là người nói một đằng làm một nẻo, nhất là khi phê phán người khác về lỗi mà chính mình cũng mắc. Đây là lời chỉ trích nặng, hay đi với such a hoặc complete. Hãy phân biệt các dạng: hypocrite chỉ người, hypocrisy chỉ hành vi, hypocritical là tính từ. Nói I feel like a hypocrite là tự thừa nhận mình thiếu nhất quán."
+ },
+ "illustration": {
+  "mis": [
+   {
+    "w": "The book has many beautiful illustration.",
+    "r": "The book has many beautiful illustrations.",
+    "why": "Illustration theo nghĩa hình ảnh là danh từ đếm được, nên sau many phải ở số nhiều."
+   },
+   {
+    "w": "This is a good illustration for the problem.",
+    "r": "This is a good illustration of the problem.",
+    "why": "Khi nghĩa là ví dụ để giải thích điều gì, illustration đi với of."
+   }
+  ],
+  "u": "Illustration là hình vẽ hoặc tranh minh họa trong sách, bài báo hay áp phích, giúp giải thích hoặc trang trí cho nội dung. Nó còn có nghĩa là một ví dụ làm rõ ý tưởng, như a perfect illustration of the danger. Trong văn học thuật, figure dùng cho biểu đồ và sơ đồ được đánh số, còn illustration thường gợi tranh vẽ tay."
+ },
+ "imagination": {
+  "mis": [
+   {
+    "w": "She has a lot of imaginations.",
+    "r": "She has a lot of imagination.",
+    "why": "Imagination thường không đếm được khi chỉ khả năng nghĩ ra ý tưởng."
+   },
+   {
+    "w": "It's only in your imagine.",
+    "r": "It's only in your imagination.",
+    "why": "Imagine là động từ; sau your cần danh từ imagination."
+   }
+  ],
+  "u": "Imagination là khả năng hình dung sự vật hoặc nghĩ ra ý tưởng mới. Từ này phần lớn không đếm được, nhưng a vivid hay an active imagination thì có mạo từ. Use your imagination là lời mời sáng tạo, còn it's just your imagination nói với ai đó rằng nỗi lo của họ không có thật. Creativity tập trung vào việc tạo ra sản phẩm, còn fantasy gợi điều thiếu thực tế."
+ },
+ "implication": {
+  "mis": [
+   {
+    "w": "The new law has big implications to small businesses.",
+    "r": "The new law has big implications for small businesses.",
+    "why": "Khi nêu đối tượng bị ảnh hưởng, implications đi với for."
+   },
+   {
+    "w": "What is the implication of this decision on jobs?",
+    "r": "What are the implications of this decision for jobs?",
+    "why": "Theo nghĩa này implication thường ở số nhiều, và lĩnh vực bị ảnh hưởng đi sau for, không phải on."
+   }
+  ],
+  "u": "Theo nghĩa này, implication là ảnh hưởng có thể xảy ra trong tương lai của một hành động hay quyết định, và thường dùng ở số nhiều: the implications of climate change. Have implications for và consider the implications là các mẫu điển hình. Consequence nghe chắc chắn hơn, còn implication gợi những tác động cần suy tính trước. Nghĩa thứ hai là điều được ngụ ý chứ không nói thẳng."
+ },
+ "incident": {
+  "mis": [
+   {
+    "w": "The accident happened without any incidents.",
+    "r": "The trip passed without incident.",
+    "why": "Cụm cố định là without incident, ở số ít và không có mạo từ."
+   },
+   {
+    "w": "Police are investigating an incidence at the station.",
+    "r": "Police are investigating an incident at the station.",
+    "why": "Incidence nghĩa là tỷ lệ xảy ra của điều gì; một sự việc đơn lẻ là an incident."
+   }
+  ],
+  "u": "Incident là một sự việc đơn lẻ, thường khó chịu, bất thường hoặc liên quan đến cảnh sát hay nhà chức trách: a violent incident, a minor incident at the border. Từ này trung tính và mang tính chính thức hơn accident, vốn gợi thương tích hay hư hại do tình cờ. Đừng nhầm với incidence, nghĩa là tần suất xảy ra, như the incidence of a disease."
+ },
+ "indication": {
+  "mis": [
+   {
+    "w": "There is no indication about rain today.",
+    "r": "There is no indication of rain today.",
+    "why": "Indication đi với of hoặc mệnh đề that, không đi với about."
+   },
+   {
+    "w": "He gave us an indicate that he was unhappy.",
+    "r": "He gave us an indication that he was unhappy.",
+    "why": "Indicate là động từ; sau an cần danh từ indication."
+   }
+  ],
+  "u": "Indication là dấu hiệu cho thấy điều gì có thật hoặc có khả năng xảy ra, hay dùng trong báo cáo và tin tức: all the indications are that prices will rise. Từ này trang trọng hơn sign. Give an indication of còn có nghĩa là cho biết sơ bộ, như can you give me an indication of the cost? Trong y khoa, nó là lý do để dùng một phương pháp điều trị."
+ },
+ "infection": {
+  "mis": [
+   {
+    "w": "My ear has infection.",
+    "r": "I have an ear infection.",
+    "why": "Khi chỉ một bệnh cụ thể, infection đếm được và cần an, và bộ phận cơ thể thường đứng trước nó."
+   },
+   {
+    "w": "The wound got infection.",
+    "r": "The wound got infected.",
+    "why": "Sau got cần tính từ hoặc phân từ infected; infection là danh từ."
+   }
+  ],
+  "u": "Infection là bệnh do vi trùng xâm nhập vào cơ thể, có thể là một bệnh đếm được (a chest infection) hoặc một quá trình không đếm được (the risk of infection). Bộ phận cơ thể thường đứng trước: throat infection, skin infection. Vết thương becomes infected, còn người thì catches hoặc picks up an infection. Contagion nhấn mạnh sự lây lan từ người sang người."
+ },
+ "inhalation": {
+  "mis": [
+   {
+    "w": "He was injured by inhaling of smoke.",
+    "r": "He was injured by smoke inhalation.",
+    "why": "Hãy dùng cụm danh từ smoke inhalation hoặc danh động từ inhaling smoke, không nói inhaling of."
+   },
+   {
+    "w": "Take a deep inhalation and hold it.",
+    "r": "Take a deep breath and hold it.",
+    "why": "Trong lời hướng dẫn hằng ngày, người ta nói take a breath; inhalation là danh từ chuyên môn hoặc y khoa."
+   }
+  ],
+  "u": "Inhalation là danh từ trang trọng hoặc y khoa chỉ việc hít không khí, khói hay thuốc vào phổi. Từ này xuất hiện trong báo cáo y tế (died of smoke inhalation) và hướng dẫn dùng thuốc (for inhalation only). Trong lời nói hằng ngày, breathe in hoặc take a breath tự nhiên hơn. Từ trái nghĩa là exhalation, còn dụng cụ đưa thuốc vào theo cách này là inhaler."
+ },
+ "inhibitor": {
+  "mis": [
+   {
+    "w": "This drug is an inhibitor for the enzyme.",
+    "r": "This drug is an inhibitor of the enzyme.",
+    "why": "Thứ bị làm chậm hoặc bị chặn đứng sau of."
+   },
+   {
+    "w": "The chemical inhibitors the reaction.",
+    "r": "The chemical inhibits the reaction.",
+    "why": "Inhibitor là danh từ; động từ nghĩa là làm chậm hay ức chế là inhibit."
+   }
+  ],
+  "u": "Inhibitor là chất làm chậm hoặc ngăn chặn một phản ứng hóa học hay một quá trình sinh học. Đây là từ chuyên môn trong hóa học, y học và công nghiệp, thường có danh từ đứng trước chỉ đối tượng: protease inhibitor, rust inhibitor. Blocker là thuật ngữ y khoa tương tự. Khi nói về cảm xúc hằng ngày, danh từ liên quan là inhibition, không phải inhibitor."
+ },
+ "interaction": {
+  "mis": [
+   {
+    "w": "There is not enough interaction among teacher and students.",
+    "r": "There is not enough interaction between the teacher and students.",
+    "why": "Với hai phía, interaction thường đi với between; among dùng cho nhiều thành viên trong một nhóm."
+   },
+   {
+    "w": "Children need to interact each other.",
+    "r": "Children need to interact with each other.",
+    "why": "Động từ interact cần with trước tân ngữ."
+   }
+  ],
+  "u": "Interaction là cách người hoặc vật tác động lẫn nhau, như trò chuyện, cùng làm việc hay ảnh hưởng đến một kết quả. Từ này có thể không đếm được (social interaction) hoặc đếm được (each interaction with a customer). Dùng with cho phía bên kia và between cho cả hai phía. Trong y khoa, drug interactions là tác dụng có hại khi uống hai loại thuốc cùng lúc."
+ },
+ "interior": {
+  "mis": [
+   {
+    "w": "The car has an interior very modern.",
+    "r": "The car has a very modern interior.",
+    "why": "Các tính từ như modern đứng trước danh từ interior."
+   },
+   {
+    "w": "The interior walls is painted white.",
+    "r": "The interior walls are painted white.",
+    "why": "Walls ở số nhiều nên động từ phải là are."
+   }
+  ],
+  "u": "Khi là tính từ, interior mô tả phần bên trong của tòa nhà, xe cộ hay đồ vật: interior walls, interior lighting. Nó chủ yếu đứng trước danh từ, không đứng sau be. Internal rộng hơn, dùng cho tổ chức và cơ thể (internal affairs, internal organs), còn inner nghe riêng tư hoặc nên thơ hơn. Từ trái nghĩa là exterior."
+ },
+ "interruption": {
+  "mis": [
+   {
+    "w": "I worked five hours without interruptions of anyone.",
+    "r": "I worked five hours without interruption.",
+    "why": "Without interruption là cụm cố định, thường ở số ít và không đi với of."
+   },
+   {
+    "w": "Sorry for interrupt you.",
+    "r": "Sorry for interrupting you.",
+    "why": "Sau giới từ for, động từ phải ở dạng -ing."
+   }
+  ],
+  "u": "Interruption là điều làm gián đoạn một hoạt động hay cuộc trò chuyện trong thời gian ngắn: một cuộc gọi, tiếng ồn, mất điện. Từ này có thể đếm được (frequent interruptions) hoặc dùng trong cụm cố định without interruption. Dùng to hoặc in cho hoạt động bị gián đoạn, như an interruption to the supply. Disruption gợi sự xáo trộn nghiêm trọng hơn."
+ },
+ "intervention": {
+  "mis": [
+   {
+    "w": "The government made an intervention to the market.",
+    "r": "The government intervened in the market.",
+    "why": "Intervention và intervene thường đi với in, không đi với to; ở đây dùng động từ nghe tự nhiên hơn."
+   },
+   {
+    "w": "Without the doctor's intervene, he would have died.",
+    "r": "Without the doctor's intervention, he would have died.",
+    "why": "Sau dạng sở hữu cần danh từ intervention; intervene là động từ."
+   }
+  ],
+  "u": "Intervention là việc can thiệp vào một tình huống để thay đổi diễn biến, thường để ngăn nó trở nên tệ hơn. Từ này phổ biến trong chính trị (military intervention), kinh tế (state intervention in markets) và y tế (early intervention). Interference mang nghĩa tiêu cực, gợi sự xen vào không mong muốn, còn intervention có thể trung tính hoặc tích cực. Dùng in cho tình huống bị can thiệp."
+ },
+ "investor": {
+  "mis": [
+   {
+    "w": "Many investors invested to the new company.",
+    "r": "Many investors invested in the new company.",
+    "why": "Invest đi với in trước công ty, dự án hay tài sản."
+   },
+   {
+    "w": "He is an investment in that startup.",
+    "r": "He is an investor in that startup.",
+    "why": "Investment là khoản tiền hoặc hành động đầu tư; người đầu tư là an investor."
+   }
+  ],
+  "u": "Investor là người bỏ tiền vào doanh nghiệp, bất động sản hay cổ phiếu với hy vọng sinh lời sau này. Từ này thường có từ chỉ loại hoặc nguồn gốc đứng trước: foreign, private, angel investor. Dùng in cho doanh nghiệp. Backer hỗ trợ một dự án và có thể không cần lợi nhuận, còn shareholder sở hữu một phần công ty. Investor confidence chỉ mức độ sẵn sàng đầu tư của mọi người."
+ },
+ "jury": {
+  "mis": [
+   {
+    "w": "He was a jury in the trial last year.",
+    "r": "He was a juror in the trial last year.",
+    "why": "Jury là cả nhóm; một thành viên là a juror."
+   },
+   {
+    "w": "The jury have decided him guilty.",
+    "r": "The jury found him guilty.",
+    "why": "Động từ thường dùng cho quyết định của bồi thẩm đoàn là find someone guilty hoặc not guilty."
+   }
+  ],
+  "u": "Jury là nhóm công dân bình thường được chọn để xác định sự việc trong một vụ xử và đưa ra phán quyết. Một người trong nhóm là a juror. Trong tiếng Anh Mỹ, jury thường đi với động từ số ít; tiếng Anh Anh cũng cho phép dùng số nhiều. Thành ngữ the jury is still out nghĩa là mọi người vẫn chưa quyết định về điều gì đó."
+ },
+ "justice": {
+  "mis": [
+   {
+    "w": "The victims want a justice.",
+    "r": "The victims want justice.",
+    "why": "Justice theo nghĩa này không đếm được nên không đi với mạo từ."
+   },
+   {
+    "w": "They brought the criminal into justice.",
+    "r": "They brought the criminal to justice.",
+    "why": "Cụm cố định là bring someone to justice."
+   }
+  ],
+  "u": "Justice nghĩa là sự công bằng trong cách đối xử với con người, và cũng chỉ hệ thống pháp luật trừng trị tội phạm. Từ này không đếm được: fight for justice, justice for the victims. Bring someone to justice nghĩa là đưa ai ra xét xử. Fairness đời thường và mang tính cá nhân hơn, còn justice hay gắn với luật pháp hoặc xã hội. Justice viết hoa có thể là danh xưng của thẩm phán."
+ },
+ "leopard": {
+  "mis": [
+   {
+    "w": "We saw two leopard in the park.",
+    "r": "We saw two leopards in the park.",
+    "why": "Leopard là danh từ đếm được theo quy tắc, nên số nhiều thêm -s."
+   },
+   {
+    "w": "A leopard cannot change its spot.",
+    "r": "A leopard cannot change its spots.",
+    "why": "Câu tục ngữ dùng số nhiều spots, vì con báo có rất nhiều đốm."
+   }
+  ],
+  "u": "Leopard là loài mèo lớn hoang dã có bộ lông vàng phủ đầy đốm hoa thị sẫm màu. Nó sống ở châu Phi và châu Á, thường kéo con mồi lên cây. Người học hay nhầm với cheetah, loài thon hơn và chạy nhanh hơn, và jaguar, loài sống ở châu Mỹ. Leopard print là họa tiết thời trang, còn câu tục ngữ nói rằng con người không thay đổi bản tính."
+ },
+ "literal": {
+  "mis": [
+   {
+    "w": "Don't take his words so literal.",
+    "r": "Don't take his words so literally.",
+    "why": "Take something literally cần trạng từ, vì nó mô tả cách bạn hiểu lời nói."
+   },
+   {
+    "w": "A literally translation sounds strange in English.",
+    "r": "A literal translation sounds strange in English.",
+    "why": "Trước danh từ cần tính từ literal, không dùng trạng từ literally."
+   }
+  ],
+  "u": "Literal mô tả nghĩa cơ bản, chính xác của từ ngữ, không ẩn dụ hay phóng đại. A literal translation bám sát nguyên văn từng chữ và có thể nghe thiếu tự nhiên. Trạng từ literally thường được dùng thân mật chỉ để nhấn mạnh, điều mà người viết cẩn thận tránh. Đừng nhầm literal với literary, liên quan đến văn học, hay littoral, vùng ven biển."
+ },
+ "locomotive": {
+  "mis": [
+   {
+    "w": "The locomotive was pulling a long line of freights.",
+    "r": "The locomotive was pulling a long line of freight cars.",
+    "why": "Freight không đếm được; muốn đếm toa xe thì nói freight cars hoặc wagons."
+   },
+   {
+    "w": "The train locomotive stopped on the station.",
+    "r": "The locomotive stopped at the station.",
+    "why": "Dùng at khi dừng ở một nhà ga; riêng locomotive đã có nghĩa là đầu máy của tàu."
+   }
+  ],
+  "u": "Locomotive là phương tiện có động cơ kéo cả đoàn tàu, khác với các toa hành khách hay toa hàng được kéo phía sau. Đây là từ khá chuyên môn hoặc mang màu sắc lịch sử; trong lời nói hằng ngày người ta nói engine hoặc đơn giản là train. Nó thường được mô tả theo nguồn năng lượng: steam, diesel hoặc electric locomotive. Theo nghĩa bóng, a locomotive of growth là động lực kéo nền kinh tế đi lên."
+ },
+ "malaria": {
+  "mis": [
+   {
+    "w": "He got a malaria during his trip.",
+    "r": "He got malaria during his trip.",
+    "why": "Tên bệnh như malaria không đếm được và không đi với mạo từ."
+   },
+   {
+    "w": "Malaria is spread by mosquitos bite.",
+    "r": "Malaria is spread by mosquito bites.",
+    "why": "Dùng cụm danh từ mosquito bites, với mosquito làm bổ ngữ và bites ở số nhiều."
+   }
+  ],
+  "u": "Malaria là bệnh nhiệt đới nghiêm trọng do ký sinh trùng gây ra và lây qua vết muỗi đốt. Từ này không đếm được và thường đi với các động từ như catch, get, have hoặc die of. Ngữ cảnh hay gặp gồm phòng bệnh, màn, vắc-xin và lời khuyên sức khỏe khi đi du lịch. Ague và marsh fever là tên cũ, paludism là thuật ngữ y khoa, nên ngày nay hiếm dùng."
+ },
+ "manifesto": {
+  "mis": [
+   {
+    "w": "The party published its manifest before the election.",
+    "r": "The party published its manifesto before the election.",
+    "why": "Manifest là danh sách hàng hóa hoặc hành khách; văn bản nêu mục tiêu chính trị là manifesto."
+   },
+   {
+    "w": "They wrote many manifestoes and manifestes.",
+    "r": "They wrote many manifestos.",
+    "why": "Số nhiều thường dùng là manifestos; manifestoes có tồn tại nhưng ít gặp hơn, còn manifestes là sai."
+   }
+  ],
+  "u": "Manifesto là bản tuyên bố công khai bằng văn bản về mục tiêu và niềm tin của một đảng chính trị, phong trào hay nghệ sĩ. Trong chính trị Anh, đó là tài liệu các đảng công bố trước bầu cử; người Mỹ thường nói platform. Từ này nghe trang trọng và nghiêm túc, nên gọi một bài đăng cá nhân dài là manifesto có thể mang ý hài hước hoặc chỉ trích."
+ },
+ "massacre": {
+  "mis": [
+   {
+    "w": "Many people were massacre in the village.",
+    "r": "Many people were massacred in the village.",
+    "why": "Ở thể bị động, động từ massacre cần dạng quá khứ phân từ massacred."
+   },
+   {
+    "w": "They did a massacre in the town.",
+    "r": "They carried out a massacre in the town.",
+    "why": "Động từ tự nhiên là carry out hoặc commit a massacre, không dùng do."
+   }
+  ],
+  "u": "Massacre là việc cố ý giết hại nhiều người không có khả năng tự vệ, thường là dân thường, bởi một nhóm có vũ trang. Đây là từ mạnh, giàu cảm xúc, dùng trong lịch sử và tin tức. Slaughter và carnage gần nghĩa, nhưng carnage nhấn mạnh cảnh đẫm máu. Trong bài viết thể thao, massacre được dùng thân mật cho một trận thua rất đậm, như the final was a massacre."
+ },
+ "maximum": {
+  "mis": [
+   {
+    "w": "The room holds maximum 20 people.",
+    "r": "The room holds a maximum of 20 people.",
+    "why": "Khi là danh từ đứng trước một con số, hãy dùng mẫu a maximum of."
+   },
+   {
+    "w": "Please turn the volume to the most maximum.",
+    "r": "Please turn the volume to the maximum.",
+    "why": "Maximum đã có nghĩa là cao nhất, nên không dùng với most."
+   }
+  ],
+  "u": "Khi là danh từ, maximum là lượng hoặc mức cao nhất được phép hay có thể: a maximum of three bags. Từ này còn đứng trước danh từ (maximum speed) và làm trạng từ trong lời nói thân mật (two hours maximum). Số nhiều là maximums hoặc maxima trong khoa học. Peak gợi điểm cao nhất đạt được theo thời gian, còn limit là ranh giới không được vượt qua."
+ },
+ "minister": {
+  "mis": [
+   {
+    "w": "He is the minister of the health.",
+    "r": "He is the minister of health.",
+    "why": "Tên bộ sau minister of thường không có mạo từ."
+   },
+   {
+    "w": "She was chosen to minister of finance.",
+    "r": "She was appointed minister of finance.",
+    "why": "Dùng appoint hoặc name someone minister, không có to; chức danh theo ngay sau."
+   }
+  ],
+  "u": "Minister là chính trị gia cấp cao đứng đầu một bộ trong chính phủ, như the foreign minister hay the minister for education. Ở Mỹ thường gọi chức vụ này là secretary, nên minister hợp với nhiều nước khác. Viết hoa khi đứng trước tên người. Ở một số giáo hội, minister còn là mục sư, nên ngữ cảnh quyết định nghĩa của từ."
+ },
+ "module": {
+  "mis": [
+   {
+    "w": "I have passed three modules of exam this term.",
+    "r": "I have passed three exam modules this term.",
+    "why": "Đặt danh từ exam trước modules làm bổ ngữ thay vì dùng of."
+   },
+   {
+    "w": "Our course divides into six modules.",
+    "r": "Our course is divided into six modules.",
+    "why": "Khóa học không tự chia ra, nên dùng bị động be divided into."
+   }
+  ],
+  "u": "Module là một đơn vị riêng biệt, cùng với các phần khác tạo thành một tổng thể lớn hơn. Trong giáo dục, đó là một phần độc lập của khóa học; trong phần mềm và kỹ thuật, đó là bộ phận có thể thêm vào hoặc thay thế. Unit là từ đồng nghĩa gần, chung chung hơn. Take, study, pass hoặc complete a module là các động từ điển hình ở đại học."
+ },
+ "motivation": {
+  "mis": [
+   {
+    "w": "I don't have motivation for study.",
+    "r": "I don't have the motivation to study.",
+    "why": "Motivation đi với động từ nguyên mẫu có to cho hành động, hoặc for cộng danh từ."
+   },
+   {
+    "w": "Her motivate is very high.",
+    "r": "Her motivation is very high.",
+    "why": "Motivate là động từ; sau her cần danh từ motivation."
+   }
+  ],
+  "u": "Motivation là mong muốn hoặc lý do khiến bạn muốn làm điều gì và tiếp tục làm nó. Từ này thường không đếm được: lack of motivation, high motivation. Dùng to cộng động từ cho hành động và behind cho lý do: the motivation behind the attack. Incentive là phần thưởng từ bên ngoài, còn drive là năng lượng bên trong. Motivated là tính từ mô tả người."
+ }
+}
