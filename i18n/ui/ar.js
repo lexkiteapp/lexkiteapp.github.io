@@ -564,6 +564,7 @@
 "Luyện thi B2 First – cụm động từ thường gặp":"B2 First – أفعال مركّبة شائعة",
 "Luyện thi C1 Advanced – từ vựng nâng cao":"C1 Advanced – مفردات متقدمة",
 "Luyện thêm kỹ năng":"تدرّب أكثر",
+"Luyện tiếng Bồ Đào Nha":"تدريب على البرتغالية",
 "Luyện tiếng Pháp":"تدريب على الفرنسية",
 "Luyện tiếng Tây Ban Nha":"تدرّب على الإسبانية",
 "Luyện tiếp":"تابع التدريب",
