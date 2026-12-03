@@ -76,9 +76,8 @@
       if (l.say && opts.skipNarrator) { next(); return; }
       const key = hqKey(l);
       if (key) {
-        const url = aUrl(key);
-        el = window.LKAudio && LKAudio.el ? LKAudio.el() : new Audio(); el.src = url; el.preservesPitch = true; el.playbackRate = l.say ? 1 : Math.min(1.3, Math.max(0.6, rate() / 0.95)); // phần tử đã mồi trong cú chạm đầu: iOS cho phát câu kế sau setTimeout
-        const me = el; let ok = false;
+        el = window.LKAudio && LKAudio.el ? LKAudio.el() : new Audio(); el.src = aUrl(key); el.preservesPitch = true; el.playbackRate = l.say ? 1 : Math.min(1.3, Math.max(0.6, rate() / 0.95)); // phần tử đã mồi trong cú chạm đầu: iOS cho phát câu kế sau setTimeout
+        const me = el, url = el.src; let ok = false;
         const mine = () => my === seq && el === me && (me.currentSrc || me.src || '').endsWith(url.replace(/^https?:\/\/[^/]+/, ''));
         // đồng hồ canh: chưa phát sau 8 s → giọng máy cho câu này; đang phát mà đứng yên 6 s → câu kế. Phần tử đã bị trang khác lấy → coi như tạm dừng.
         const arm = ms => { clearTimeout(wd); wd = setTimeout(() => {
