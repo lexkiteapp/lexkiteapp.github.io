@@ -11,7 +11,7 @@ import { buildPath } from './path-lib.mjs';
 
 export const D = 'content/target/es/', LV = ['A1', 'A2', 'B1'];
 // Cấp mở cho người học: A1–B1 luôn có; B2 (và các cấp sau) mở khi MỌI điểm ngữ pháp của cấp đó đã có câu điền từ (drills.json) – dữ liệu tl nào sẵn sàng thì cấp đó tự hiện (khung chung, không cờ riêng)
-export const levelsOf = (inv, cloze) => [...LV, ...['B2'].filter(l => { const ps = inv.filter(p => p.level === l); return ps.length && ps.every(p => (cloze[p.id] || []).length); })];
+export const levelsOf = (inv, cloze) => [...LV, ...['B2', 'C1'].filter(l => { const ps = inv.filter(p => p.level === l); return ps.length && ps.every(p => (cloze[p.id] || []).length); })];
 export const GX_LANGS = ['en', 'vi', 'es', 'pt', 'fr', 'de', 'id', 'th', 'zh', 'ja', 'ko', 'hi', 'ar', 'ru', 'tr'];
 const VERBAL = new Set(['verb', 'mood', 'sereestar', 'modal', 'cond']);
 const VERBS = {
