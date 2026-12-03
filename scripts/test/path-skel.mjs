@@ -1,9 +1,9 @@
 #!/usr/bin/env node
 // Khung #/path vẽ ngay (scripts/lib/path-skel.mjs sinh từ nguồn; app-loader ghi vào dist/js/path-skel): (1) app-loader ghi đủ 15 tệp; (2) DOM khung dùng đúng class/thuộc tính của DayPath.map (path-day.js);
 // (3) script nạp trong web/app/index.html: người dùng mặc định IELTS/chưa có cài đặt → nạp đúng ngôn ngữ, track khác → không nạp; (4) route() không đè khung bằng khung chờ.
-import fs from 'node:fs'; import path from 'node:path'; import os from 'node:os'; import { execFileSync } from 'node:child_process'; import jsdom from 'jsdom'; import { buildSkeletons } from '../lib/path-skel.mjs';
+import fs from 'node:fs'; import path from 'node:path'; import os from 'node:os'; import { execFileSync } from 'node:child_process'; import jsdom from 'jsdom'; import { buildSkeletons } from '../lib/path-skel.mjs'; import { buildRouteSkeletons } from '../lib/route-skel.mjs';
 const rd = f => fs.readFileSync(f, 'utf8'), bad = [], LANGS = ['vi', 'en', 'ar', 'de', 'es', 'fr', 'hi', 'id', 'ja', 'ko', 'pt', 'ru', 'th', 'tr', 'zh'];
-const SK = buildSkeletons(); // tệp khung KHÔNG commit: app-loader sinh vào dist/js/path-skel lúc dựng (ngoài ngân sách byte người học)
+const SK = { ...buildSkeletons(), ...await buildRouteSkeletons() }; // tệp khung KHÔNG commit: app-loader sinh vào dist/js/path-skel lúc dựng (ngoài ngân sách byte người học)
 { // app-loader ghi tệp khung cạnh js/ của bản dựng (không commit trong web/js)
   const d = fs.mkdtempSync(path.join(os.tmpdir(), 'pskel-')); fs.mkdirSync(path.join(d, 'app')); fs.mkdirSync(path.join(d, 'js'));
   const idx = rd('web/app/index.html').replace(/(<\/body>)/, '<noscript><nav></nav></noscript>\n$1'); fs.writeFileSync(path.join(d, 'app/index.html'), idx);
@@ -46,7 +46,7 @@ if (!m) bad.push('index.html thiếu script nạp khung #/path'); else {
   eq(loads('http://localhost/app/#/path?x=1', {}), ['js/path-skel/en.js'], '#/path?query');
 }
 if (!html.includes('window.__lkSk=1;') || !/__lkSk\)\{try\{new P\(function\(q,o2\)/.test(rd('scripts/app-loader.mjs'))) bad.push('JS khung #/path phải chờ LCP rơi vào #lkPath – app-loader + script nạp + khung');
-if (!/!document\.getElementById\('lkHero'\) && !document\.getElementById\('lkPath'\) && !document\.getElementById\('lkDict'\)\) skel/.test(rd('web/js/app.js'))) bad.push('route() phải không thay khung #lkPath bằng khung chờ');
+if (!/!document\.querySelector\('#lkHero,#lkPath,#lkDict,#lkMe,#lkRv'\)\) skel/.test(rd('web/js/app.js'))) bad.push('route() phải không thay khung #lkPath bằng khung chờ');
 { // khung #/dict: đoạn mô tả đầu trang đúng chuỗi dịch của dict-page.js, 15 ngôn ngữ; chỉ vẽ ở #/dict; script nạp khớp ngôn ngữ; JS khung chờ LCP trong #lkDict
   const SUBK = 'Định nghĩa Oxford Languages · phiên âm UK/US · câu song ngữ · collocation · từ liên quan', seen = new Set();
   const runD = (l, hash = '#/dict/hello') => { const w = new jsdom.JSDOM('<body><main id="view"></main></body>', { url: 'http://localhost/app/' + hash, runScripts: 'outside-only', pretendToBeVisual: true }).window; w.eval(SK[`d-${l}.js`]); w.document.dispatchEvent(new w.Event('DOMContentLoaded')); return w.document; };
@@ -57,7 +57,28 @@ if (!/!document\.getElementById\('lkHero'\) && !document\.getElementById\('lkPat
   if (!dm) bad.push('index.html thiếu script nạp khung #/dict'); else { const ld = (url, lang = 'en-US') => { const w = new jsdom.JSDOM('<head></head><body><main id="view"></main></body>', { url, runScripts: 'outside-only' }).window; Object.defineProperty(w.navigator, 'languages', { value: [lang] }); const wr = []; w.document.write = x => wr.push(x); w.eval(dm[0].replace(/^<script>/, '').replace(/<\/script>$/, '')); return wr.map(x => (x.match(/src=([^>\s]+)/) || [])[1]).filter(Boolean); };
     const eq = (a, b, m) => { if (JSON.stringify(a) !== JSON.stringify(b)) bad.push(`dict ${m}: ${JSON.stringify(a)} ≠ ${JSON.stringify(b)}`); };
     eq(ld('http://localhost/app/#/dict/hello'), ['js/path-skel/d-en.js'], 'en'); eq(ld('http://localhost/app/#/dict', 'vi-VN'), ['js/path-skel/d-vi.js'], 'vi'); eq(ld('http://localhost/app/?hl=ja#/dict?x=1'), ['js/path-skel/d-ja.js'], '?hl'); eq(ld('http://localhost/app/#/path'), [], 'path không nạp khung dict'); eq(ld('http://localhost/app/#/dictx'), [], '#/dictx'); }
-  if (!/__lkSk&&\["#\/review","#\/dict","#\/me"\]/.test(rd('scripts/app-loader.mjs')) || !rd('scripts/app-loader.mjs').includes("closest('#lkPath,#lkDict')")) bad.push('app-loader: có khung tĩnh thì #/dict không nạp JS ngay – chờ LCP rơi vào #lkDict');
+  if (!/__lkSk&&\["#\/review","#\/dict","#\/me"\]/.test(rd('scripts/app-loader.mjs')) || !rd('scripts/app-loader.mjs').includes("closest('#lkPath,#lkDict,#lkMe,#lkRv')")) bad.push('app-loader: có khung tĩnh thì #/dict không nạp JS ngay – chờ LCP rơi vào #lkDict');
+}
+{ // #/me, #/review (scripts/lib/route-skel.mjs): chỉ người mới; me = DOM Stitch thật (Ux1Me.build + ST2.mount), review = thẻ "chưa có flashcard" của study.js; giữ thanh thoát [data-lkph]
+  const page = (file, hash, store = {}, body = '<main id="view"></main>') => { const dom = new jsdom.JSDOM(`<head></head><body class="ux1">${body}</body>`, { url: 'http://localhost/app/' + hash, runScripts: 'outside-only', pretendToBeVisual: true }), w = dom.window;
+    for (const [k, v] of Object.entries(store)) w.localStorage.setItem(k, v); w.document.write = () => {}; w.document.documentElement.classList.add('lk-sk'); w.__lkSk = 1; w.eval(SK[file]); w.document.dispatchEvent(new w.Event('DOMContentLoaded')); return w; };
+  const wait = () => new Promise(r => setTimeout(r, 30));
+  for (const l of LANGS) { const w = page(`m-${l}.js`, '#/me'); await wait(); const d = w.document, me = d.querySelector('#view > #lkMe.v2s-me');
+    if (!me || !me.querySelector('header.hb') || !me.querySelector('nav') || !me.querySelector('main')) bad.push(`me ${l}: khung phải là trang Tôi Stitch (thanh hub + main + thanh tab)`);
+    if (d.documentElement.classList.contains('lk-sk') || !w.__lkSk) bad.push(`me ${l}: vẽ xong phải gỡ lk-sk, giữ __lkSk`);
+    if (l !== 'vi' && /Chế độ màu|Ngôn ngữ|Tùy chọn/.test(d.getElementById('view').textContent)) bad.push(`me ${l}: chữ chưa dịch`);
+    const r = page(`r-${l}.js`, '#/review').document; if (!r.querySelector('#lkRv .card.empty h1')?.textContent.trim() || !r.querySelectorAll('#lkRv a.btn').length) bad.push(`review ${l}: thiếu thẻ chưa có flashcard`);
+    if (l !== 'vi' && /Chưa có flashcard/.test(r.getElementById('view').textContent)) bad.push(`review ${l}: chữ chưa dịch`); }
+  for (const [f, h] of [['m-en.js', '#/me'], ['r-en.js', '#/review']]) for (const st of [{ 'ielts.game': '{"xp":5}' }, { 'ielts.stats': '{}' }, { 'ielts.nc': '3' }]) { const w = page(f, h, st); await wait();
+    if (w.document.querySelector('#lkMe,#lkRv') || w.__lkSk || w.document.documentElement.classList.contains('lk-sk')) bad.push(`${f}: người cũ ${Object.keys(st)[0]} → không khung, __lkSk=0, gỡ lk-sk`); }
+  { const w = page('m-en.js', '#/me', { 'lk.ux1': '0', 'lk.cfg': '{}' }); await wait(); if (w.document.querySelector('#lkMe') || w.__lkSk) bad.push('me: ux1 tắt → không khung'); }
+  { const w = page('r-en.js', '#/review', {}, '<main id="view"><div class="study-top lk-exitbar" data-lkph>x</div><div class="skel-page lk-ph"></div></main>'), d = w.document;
+    if (!d.querySelector('[data-lkph]') || d.querySelector('.lk-ph') || !d.querySelector('#lkRv')) bad.push('review: giữ thanh thoát data-lkph, thay khung chờ .lk-ph bằng thẻ'); }
+  { const st = rd('web/js/core.js'); if (!st.includes("if (key === 'cards') try { localStorage.setItem(PREFIX + 'nc'")) bad.push('core.js Store.set phải ghi gợi ý số thẻ <tiền tố>nc'); }
+  const dm = html.match(/<script>\/\* #\/dict\[\/từ\] mở thẳng[\s\S]*?<\/script>/);
+  if (dm) { const ld = url => { const w = new jsdom.JSDOM('<head></head><body><main id="view"></main></body>', { url, runScripts: 'outside-only' }).window; const wr = []; w.document.write = x => wr.push(x); w.eval(dm[0].replace(/^<script>/, '').replace(/<\/script>$/, '')); return wr.map(x => (x.match(/src=([^>\s]+)/) || [])[1]).filter(Boolean); };
+    const eq = (a, b, m) => { if (JSON.stringify(a) !== JSON.stringify(b)) bad.push(`route-skel nạp ${m}: ${JSON.stringify(a)} ≠ ${JSON.stringify(b)}`); };
+    eq(ld('http://localhost/app/?hl=en#/me'), ['js/path-skel/m-en.js'], 'me'); eq(ld('http://localhost/app/?hl=de#/review'), ['js/path-skel/r-de.js'], 'review'); eq(ld('http://localhost/app/?hl=en#/review?hub=1'), [], 'review hub'); eq(ld('http://localhost/app/?hl=en#/meet'), [], '#/meet'); }
 }
 if (bad.length) { console.error('✗ path-skel:\n- ' + bad.join('\n- ')); process.exit(1); }
 console.log(`✓ path-skel: ${LANGS.length} ngôn ngữ · DOM khớp path-day.js · script nạp đúng điều kiện`);
