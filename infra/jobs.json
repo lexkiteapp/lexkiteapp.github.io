@@ -1360,6 +1360,27 @@
    "_note": "3/12: bản thứ hai ngoài GitHub cho kho media m1/m2/m4 (bundle khi main đổi) + Release không dựng lại được; R2 đóng băng. docs/BACKUP.md"
   },
   {
+
+  },
+  {
+   "id": "backup-health",
+   "workflow": "backup-health.yml",
+   "cron": [
+    "50 7 * * *",
+    "20 9 1 * *"
+   ],
+   "priority": "reports",
+   "resources": [
+    "gh_minutes"
+   ],
+   "minutes": 90,
+   "est": {
+    "drive_calls": 30
+   },
+   "lease": false,
+   "_note": "3/12: tuổi sổ sao lưu hằng ngày (1 phút, không gọi Drive) + diễn tập khôi phục mọi loại ngày 1 hằng tháng (chỉ TẢI từ Drive). docs/BACKUP.md §2"
+  },
+  {
    "id": "quality-sweep",
    "workflow": "quality-sweep.yml",
    "cron": [

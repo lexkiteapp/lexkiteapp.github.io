@@ -1,0 +1,35 @@
+# Gác sao lưu (docs/BACKUP.md §2): hằng ngày kiểm TUỔI mọi sổ infra/backups/*.json; ngày 1 hằng tháng DIỄN TẬP KHÔI PHỤC từng loại
+# (mã nguồn đầy đủ + tăng dần → repo trống; D1 giải mã → Miniflare + đối chiếu số dòng; kho media → main/tree; bản phát hành → sha256).
+# Quá hạn/lỗi → cờ Quản trị › Kho Drive (backup_code|backup_d1|backup_rel) + workflow đỏ (ci-triage mở issue). Chỉ đọc Drive, không ghi.
+name: backup-health
+on:
+  workflow_dispatch:
+    inputs:
+      drill: { description: 'Chạy cả diễn tập khôi phục (tải ~6 GB từ Drive)', type: boolean, default: false }
+  schedule:
+    - cron: '50 7 * * *'
+    - cron: '20 9 1 * *'
+concurrency: { group: backup-health, cancel-in-progress: false }
+permissions: { contents: read }
+jobs:
+  health:
+    if: ${{ github.repository == 'lexkiteapp/lexkiteapp.github.io' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      LEXKITE_DRIVE_CLI_KEY: '${{ secrets.LEXKITE_DRIVE_CLI_KEY }}'
+      LX_DRILL: ${{ github.event.schedule == '20 9 1 * *' || github.event.inputs.drill == 'true' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24 }
+      - name: Kiểm tuổi bản sao lưu (mọi sổ)
+        run: node scripts/ops/backup-health.mjs --stale
+      - name: Diễn tập khôi phục mã nguồn + kho media + bản phát hành
+        if: ${{ !cancelled() && env.LX_DRILL == 'true' }}
+        run: node scripts/ops/backup-health.mjs --drill
+      - name: Diễn tập khôi phục D1 (bản mới nhất → Miniflare, đối chiếu số dòng)
+        if: ${{ !cancelled() && env.LX_DRILL == 'true' }}
+        run: |
+          npm i --no-save --no-audit --no-fund miniflare@4.20260730.0
+          node scripts/ops/d1-restore.mjs --latest --api --drill --engine miniflare

@@ -1,0 +1,94 @@
+// Gác sao lưu (docs/BACKUP.md §2): KIỂM TUỔI SỔ hằng ngày + DIỄN TẬP KHÔI PHỤC hằng tháng cho từng loại – lỗi/quá hạn thì KÊU TO:
+// cờ Quản trị › Kho Drive (backup_code | backup_d1 | backup_rel) + workflow đỏ (ci-triage mở issue ci-failure).
+//   node scripts/ops/backup-health.mjs --stale                     ← tuổi mục mới nhất của mọi sổ infra/backups/*.json so với hạn (STALE)
+//   node scripts/ops/backup-health.mjs --drill [--only code,media,rel] [--out out/backup-drill]
+//        code : bản đầy đủ + bản tăng dần mới nhất (tải từ Drive, kiểm sha256) → repo trống → main = sổ code-mirror
+//        media: mỗi kho media: bundle mới nhất → repo trống → main + tree = sổ media.json
+//        rel  : bản mới nhất mỗi loại release-archive + 1 asset mỗi tag media.json › releases → tải, kiểm sha256
+//        (D1: d1-restore.mjs --latest --api --drill chạy trong workflow – giải mã + Miniflare + đối chiếu số dòng)
+import fs from 'fs';
+import path from 'path';
+import { execFileSync } from 'child_process';
+import { arg, loadJson, summary, alert, downloadCopy } from './lib.mjs';
+import { restoreChain } from './code-mirror.mjs';
+
+const DAY = 864e5;
+/** Hạn tuổi mỗi sổ (ngày) = chu kỳ chạy + 1 ngày dư. Sổ chưa có file: chỉ báo sau `grace` (workflow mới chưa kịp chạy lần đầu). */
+export const STALE = [
+  { file: 'infra/backups/code-bundle.json', kind: 'backup_code', label: 'Mã nguồn – bundle đầy đủ (code-bundle, hằng tuần)', maxDays: 8, at: m => m.items && m.items[0] && m.items[0].at },
+  { file: 'infra/backups/code-mirror.json', kind: 'backup_code', label: 'Mã nguồn – bundle tăng dần (code-mirror, hằng ngày)', maxDays: 2, at: m => m.items && m.items[0] && m.items[0].at, grace: '2026-12-10' },
+  { file: 'infra/backups/d1-main.json', kind: 'backup_d1', label: 'D1 ngoài Cloudflare (d1-backup, hằng ngày)', maxDays: 2, at: m => m.items && m.items[0] && m.items[0].at },
+  { file: 'infra/backups/releases.json', kind: 'backup_rel', label: 'Bản phát hành đã ký (release-archive, hằng tuần)', maxDays: 8, at: m => m.updated },
+  { file: 'infra/backups/media.json', kind: 'backup_rel', label: 'Kho media + GitHub Releases (media-archive, hằng tuần)', maxDays: 8, at: m => m.updated, grace: '2026-12-17' },
+];
+/** Kiểm tuổi (thuần): load(file) → đối tượng | null. → [{ file, kind, label, ok, days, why }]. */
+export function staleness(load, now = Date.now(), rules = STALE) {
+  return rules.map(r => {
+    const m = load(r.file), at = m && r.at(m), days = at ? (now - Date.parse(at)) / DAY : null;
+    if (!m || !at) return { ...r, ok: !!(r.grace && now < Date.parse(r.grace)), days: null, why: m ? 'sổ chưa có bản nào' : 'chưa có sổ' };
+    return { ...r, ok: days <= r.maxDays, days, why: days <= r.maxDays ? '' : `bản mới nhất đã ${days.toFixed(1)} ngày (hạn ${r.maxDays})` };
+  });
+}
+
+const git = (args, o = {}) => execFileSync('git', args, { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'], maxBuffer: 1 << 28, ...o }).trim();
+async function fetchItem(it, dir) {
+  const dest = path.join(dir, it.name);
+  for (const c of it.copies || []) { try { const r = await downloadCopy(c.fileId, dest); if (r.sha256 === it.sha256 && r.size === it.size) return dest; } catch { /* thử bản sao kế */ } }
+  throw new Error(`${it.name}: không bản sao Drive nào tải được/khớp sha256`);
+}
+
+async function drillCode(OUT) {
+  const inc = (loadJson('infra/backups/code-mirror.json', { items: [] }).items || [])[0], fulls = loadJson('infra/backups/code-bundle.json', { items: [] }).items || [];
+  const full = inc ? fulls.find(x => x.name === inc.baseName) : fulls[0];
+  if (!full) throw new Error('không có bản đầy đủ' + (inc ? ' ' + inc.baseName : '') + ' trong sổ code-bundle');
+  const f = await fetchItem(full, OUT), i = inc ? await fetchItem(inc, OUT) : null;
+  const bad = restoreChain(f, i, inc ? inc.main : full.main, OUT); fs.rmSync(f, { force: true }); if (i) fs.rmSync(i, { force: true });
+  if (bad.length) throw new Error(bad.join('; '));
+  return `bản đầy đủ ${full.name}${inc ? ' + tăng dần ' + inc.name : ''} → main ${(inc ? inc.main : full.main).slice(0, 7)} ✓`;
+}
+async function drillMedia(OUT) {
+  const repos = loadJson('infra/backups/media.json', { repos: {} }).repos || {}, out = [];
+  for (const [id, items] of Object.entries(repos)) {
+    const it = items[0]; if (!it) continue;
+    const f = await fetchItem(it, OUT), d = path.join(OUT, 'm-' + id);
+    try {
+      git(['init', '-q', '--bare', d]); git(['-C', d, 'fetch', '-q', f, '+refs/heads/main:refs/heads/main']);
+      const head = git(['-C', d, 'rev-parse', 'refs/heads/main']), tree = git(['-C', d, 'rev-parse', 'refs/heads/main^{tree}']);
+      if (head !== it.head || (it.tree && tree !== it.tree)) throw new Error(`${id}: main/tree sau khôi phục khác sổ`);
+      git(['-C', d, 'fsck', '--connectivity-only', '--no-dangling']); out.push(`${id} ✓`);
+    } finally { fs.rmSync(d, { recursive: true, force: true }); fs.rmSync(f, { force: true }); }
+  }
+  return out.length ? out.join(' · ') : 'chưa có kho media trong sổ';
+}
+async function drillRel(OUT) {
+  const kinds = loadJson('infra/backups/releases.json', { kinds: {} }).kinds || {}, gh = loadJson('infra/backups/media.json', { releases: {} }).releases || {}, out = [];
+  const picks = [...Object.entries(kinds).map(([k, l]) => [k, l[0]]), ...Object.entries(gh).map(([t, l]) => ['gh-' + t, l[0]])].filter(([, it]) => it);
+  for (const [k, it] of picks) { const f = await fetchItem(it, OUT); fs.rmSync(f, { force: true }); out.push(k); }
+  return `${out.length} bản sha256 khớp (${out.slice(0, 8).join(', ')}${out.length > 8 ? '…' : ''})`;
+}
+
+async function main() {
+  const A = process.argv.slice(2), lines = [], fails = [];
+  if (A.includes('--stale')) {
+    for (const r of staleness(f => loadJson(f, null))) {
+      lines.push(`| ${r.ok ? '✓' : '✗'} | ${r.label} | ${r.days == null ? '–' : r.days.toFixed(1) + ' ngày'} | ${r.maxDays} | ${r.why || ''} |`);
+      if (!r.ok) fails.push([r.kind, `${r.label}: ${r.why}`]);
+    }
+    summary('### Tuổi bản sao lưu\n| | Loại | Tuổi | Hạn (ngày) | |\n|---|---|---|---|---|\n' + lines.join('\n'));
+  }
+  if (A.includes('--drill')) {
+    const OUT = path.resolve(arg(A, 'out', 'out/backup-drill')), only = arg(A, 'only', '') ? new Set(arg(A, 'only').split(',')) : null;
+    fs.rmSync(OUT, { recursive: true, force: true }); fs.mkdirSync(OUT, { recursive: true });
+    for (const [k, kind, fn] of [['code', 'backup_code', drillCode], ['media', 'backup_rel', drillMedia], ['rel', 'backup_rel', drillRel]]) {
+      if (only && !only.has(k)) continue;
+      try { lines.push(`- ✓ ${k}: ${await fn(OUT)}`); } catch (e) { lines.push(`- ✗ ${k}: ${String(e.stderr || e.message).slice(0, 240)}`); fails.push([kind, `Diễn tập khôi phục ${k} lỗi: ${String(e.message).slice(0, 200)}`]); }
+    }
+    fs.rmSync(OUT, { recursive: true, force: true });
+    summary('### Diễn tập khôi phục hằng tháng\n' + lines.filter(l => l.startsWith('- ')).join('\n'));
+  }
+  for (const [kind, msg] of fails) await alert(kind, false, msg);
+  if (fails.length) { console.error('✗ backup-health: ' + fails.map(x => x[1]).join(' | ')); return 1; }
+  console.log('✓ backup-health: mọi bản sao lưu còn mới' + (A.includes('--drill') ? ' + diễn tập khôi phục đạt' : ''));
+  return 0;
+}
+if (process.argv[1] && process.argv[1].endsWith(path.join('ops', 'backup-health.mjs'))) main().then(c => process.exit(c)).catch(e => { console.error('✗ ' + e.message); process.exit(1); });

@@ -14,12 +14,12 @@ RPO = tối đa bao nhiêu dữ liệu mới nhất có thể mất. RTO = thờ
 | Loại | Nguồn gốc | Bản sao lưu hiện có | Diễn tập | RPO / RTO | Lỗ hổng → cách đóng |
 |---|---|---|---|---|---|
 | **Mã + nội dung repo** (bài học `content/lesson`, SEO/blog `content/{blog,seo,seo-en,dict,authority,explain}`, i18n `content/i18n`, `i18n/ui`, `web/i18n`) | GitHub `lexkiteapp/lexkiteapp.github.io` | ① `code-bundle.yml` CN 12:00: bundle **đầy đủ** mọi nhánh + tag → Drive 2 bản, giữ 2 tuần · ② **`code-mirror.yml` (mới)**: bundle **tăng dần** main sau mỗi lần đẩy (giãn cách 60′) + 09:41 hằng ngày → Drive 2 bản, giữ 6 · ③ gương git ngoài GitHub (tuỳ chọn, §3) | ① mỗi lượt: verify + fetch mọi ref + fsck + tải lại Drive · ② mỗi lượt: verify + list-heads + tải lại kiểm sha256 | main ≤ ~1 giờ (trước: 7 ngày); nhánh PR/tag 7 ngày · RTO ~30′ | Đóng ở PR này. Gương ngoài cần chủ tạo tài khoản (§3) |
-| **D1 chính `lexkite-sync`** (users, docs = tiến độ/đồng bộ, league, class, notices, reports, config, quota, api_keys) | Cloudflare D1 | ① Time Travel (từng phút, 30 ngày – gói Paid từ 3/11) · ② `d1-backup.yml` T2 00:15: xuất mã hoá AES-256-GCM trong Worker → Drive 2 bản, giữ 8 tuần, sổ `infra/backups/d1-main.json` | ② sau mỗi bản: tải lại, giải mã, nạp Miniflare, đối chiếu số dòng | Trong CF: 1′ · Ngoài CF: **7 ngày** · RTO 5–30′ | Ngoài-CF chỉ hằng tuần → **PR-2**: hằng ngày (dưới ngưỡng đọc, lease `archive` ≤ 50 %) |
+| **D1 chính `lexkite-sync`** (users, docs = tiến độ/đồng bộ, league, class, notices, reports, config, quota, api_keys) | Cloudflare D1 | ① Time Travel (từng phút, 30 ngày – gói Paid từ 3/11) · ② `d1-backup.yml` **hằng ngày** 00:15: xuất mã hoá AES-256-GCM trong Worker → Drive 2 bản, giữ 14 ngày + 8 tuần, sổ `infra/backups/d1-main.json` (~1.300 dòng/lượt ≪ 1 % hạn mức đọc; lease `archive` bỏ qua khi D1 ≥ 50 %) | ② sau mỗi bản + hằng tháng (`backup-health`): tải lại, giải mã, nạp Miniflare, đối chiếu số dòng | Trong CF: 1′ · Ngoài CF: **24 giờ** (trước: 7 ngày) · RTO 5–30′ | Đóng (PR-2). Hằng giờ không chọn: Time Travel đã cho 1′ trong CF; 24 lần/ngày chồng lịch Kho Drive (`drive_pool` độc quyền) + 24 commit sổ/ngày |
 | **D1 nội bộ `lexkite-internal`** (drive*, job_leases) | D1 tài khoản CF 2 | Time Travel; bảng Kho Drive dựng lại được từ chính Drive (`repair`/`verify`) | – | 1′ / 10′ | Chấp nhận (dữ liệu dựng lại được) |
-| **Âm thanh** (`audio/l` 25,7k mp3, `audio/w`; ~1,3 GB / 68k file) | repo `lexkite-media-2` (GitHub Pages) qua Worker `lexkite-audio` (`audio.lexkite.com`); gốc cũ `lexkiteapp.github.io/audio` đóng băng làm dự phòng | R2 `lexkite-audio-cdn` (`cdn-mirror.yml`) – **ĐÓNG BĂNG**, không ghi | – | **Không có bản thứ 2 ngoài GitHub** cho file mới sau khi R2 đóng băng | **PR-3**: sổ sha256 + bundle git của repo media → Drive (2 bản) + script khôi phục |
-| **Ảnh** (vocab `lexkite-media-4` 64 MB/12,8k file; `lexkite-media` m1 797 MB; ảnh blog) | repo media m1/m4 (GitHub Pages); `content/lexicon/img.json` trong repo chính | R2 `lexkite-media-cdn` – đóng băng | – | Như âm thanh | **PR-3** (cùng cơ chế) |
+| **Âm thanh** (`audio/l` 25,7k mp3, `audio/w`; ~1,3 GB / 68k file) | repo `lexkite-media-2` (GitHub Pages) qua Worker `lexkite-audio` (`audio.lexkite.com`); gốc cũ `lexkiteapp.github.io/audio` đóng băng làm dự phòng R2 `lexkite-audio-cdn` – đóng băng, không ghi · **`media-archive.yml` (T4 11:30)**: bundle đầy đủ kho m2 khi main đổi → Drive 2 bản; sổ `infra/backups/media.json` (head, tree, số file, sha256) | mỗi lượt: verify + fetch mọi ref + fsck + clone + tải lại Drive; hằng tháng: khôi phục → main/tree khớp sổ | ≤ 7 ngày / ~1 giờ (tải 2 GB + đẩy repo mới) | Đóng (PR-3) |
+| **Ảnh** (vocab `lexkite-media-4` 64 MB/12,8k file; `lexkite-media` m1 797 MB; ảnh blog) | repo media m1/m4 (GitHub Pages); `content/lexicon/img.json` trong repo chính R2 `lexkite-media-cdn` – đóng băng · `media-archive.yml`: bundle m1 + m4 như âm thanh | như âm thanh | ≤ 7 ngày / ~1 giờ | Đóng (PR-3) |
 | **Bản phát hành đã ký** (AAB, IPA, zip add-on) | artifact GitHub Actions (hết hạn 30–90 ngày) | `release-archive.yml` sau mỗi build + T7: 3 bản/loại → Drive 2 bản, sổ `infra/backups/releases.json` | kiểm sha256 khi tải | 0 / 15′ | Đủ |
-| **GitHub Releases khác** (`wv-<id>` video web, `ota-*`, `vimg-masters`, model phát âm `pron-*`) | Releases repo chính | Không (bundle git không chứa asset Release) | – | – | **PR-3**: sổ sha256 định kỳ + bản sao Drive cho loại không dựng lại được (`ota-*`, `pron-*`, `vimg-masters`); `wv-*` dựng lại từ công thức (VIDEO-STORAGE.md) |
+| **GitHub Releases khác** (`wv-<id>` video web, `ota-*`, `vimg-masters`, model phát âm `pron-*`) | Releases repo chính | `media-archive.yml`: từng asset → Drive 2 bản + sha256 (`ota-*` 2 bản mới nhất + `ota-manifest`, `pron-model-*`, `vimg-masters`, `social-*`) | hằng tháng: tải 1 asset/tag, kiểm sha256 | ≤ 7 ngày / phút | Đóng (PR-3). Cố ý không sao lưu: `wv-*` (dựng lại từ công thức, VIDEO-STORAGE.md), `android-latest` (build lại), `pron-distill-*` (2,1 GB dữ liệu huấn luyện sinh lại bằng `scripts/pron/distill`) |
 | **Footage giáo viên / thư viện cine** | repo `lexkite-footage`, Kho Drive | `footage-archive.yml` → Drive 2 bản, sổ `brand/library/cine/archive-manifest.json` | `footage-verify.yml` T2 hằng tuần | 1 ngày / giờ | Đủ |
 | **Shorts** | công thức `lexkite-shorts` + master mp4 trên Drive | đã duyệt 2 bản, còn lại 1 bản (dựng lại từ công thức) | `shorts-rebuild.yml` | – | Đủ (theo VIDEO-STORAGE.md) |
 | **Ghi âm người dùng** | **Không lưu** (MediaRecorder chỉ trong bộ nhớ trình duyệt – CONFIDENCE.md) | – | – | – | Không có dữ liệu để sao lưu |
@@ -27,11 +27,16 @@ RPO = tối đa bao nhiêu dữ liệu mới nhất có thể mất. RTO = thờ
 | **Bí mật** (55 tên secret GitHub + secret Pages/Workers) | GitHub Secrets, Cloudflare dashboard | Danh sách TÊN: `docs/ACCOUNTS-LEDGER.md` (test `accounts.mjs` gác) | – | – | Giá trị chỉ chủ giữ (két mật khẩu) – **bắt buộc** có `DRIVE_ENC_KEY`, `KEYS_ENC_KEY` ngoài Cloudflare (§4) |
 | **Cấu hình Cloudflare** | `wrangler.toml` + `workers/*/wrangler.toml` (trong git) · dashboard: DNS, biến môi trường Pages, Cache/Origin Rules | phần trong git theo bundle; dashboard **không** | – | – | **PR-5**: xuất hằng tuần DNS + tên biến Pages + rules (không giá trị) vào `infra/cloudflare/` |
 
-## 2. Giám sát "bản sao lưu cũ" (stale)
+## 2. Giám sát "bản sao lưu cũ" + diễn tập khôi phục hằng tháng
 
-Hiện có: mỗi workflow sao lưu đặt cờ Quản trị › Kho Drive (`backup_code`, `backup_d1`, `backup_rel`) khi lỗi; `health-board.yml` bắt workflow **không chạy đúng lịch**.
-Chưa có: kiểm **tuổi sổ** `infra/backups/*.json` (lượt xanh nhưng không ghi bản mới vẫn lọt). → **PR-4**: `backup-drill.yml` hằng tháng diễn tập khôi phục
-từng loại (bundle đầy đủ + tăng dần → repo trống; D1 → Miniflare; mẫu media → sha256) + kiểm tuổi sổ hằng ngày → cờ + issue khi quá hạn.
+`backup-health.yml` (`scripts/ops/backup-health.mjs`):
+- **Hằng ngày 07:50 UTC – tuổi sổ**: mục mới nhất của MỌI sổ `infra/backups/*.json` so với hạn (code-bundle 8 ngày, code-mirror 2, d1-main 2, releases 8,
+  media 8; test bắt buộc sổ mới phải được thêm vào danh sách gác). Quá hạn → cờ Quản trị › Kho Drive (`backup_code|backup_d1|backup_rel`) + workflow đỏ →
+  `ci-triage` mở issue `ci-failure`. Bắt được cả lượt "xanh nhưng không ghi bản mới" mà `health-board` (chỉ xem workflow chạy đúng lịch) bỏ lọt.
+- **Ngày 1 hằng tháng 09:20 UTC – diễn tập khôi phục từng loại** (chỉ TẢI từ Drive, không ghi): mã nguồn (bản đầy đủ + tăng dần → repo trống → main = sổ),
+  D1 (giải mã → Miniflare → đối chiếu số dòng), kho media (bundle → main + tree = sổ), bản phát hành + asset Release (sha256). Lỗi → cờ + đỏ như trên.
+- Chạy tay: Actions › backup-health › Run workflow (`drill` = có diễn tập). Cục bộ: `node scripts/ops/backup-health.mjs --stale`.
+- Cờ chỉ được GỠ bởi lượt sao lưu xanh kế tiếp của chính loại đó (không tự gỡ khi chỉ hết quá hạn).
 
 ## 3. Mã nguồn – bundle tăng dần & gương git ngoài GitHub
 
@@ -64,8 +69,21 @@ thư mục `backups/code` và `backups/code-inc` trên Drive. Đẩy lại lên 
 
 | PR | Nội dung | Trạng thái |
 |---|---|---|
-| PR-1 | `code-mirror.yml` bundle tăng dần + gương ngoài tuỳ chọn + file này | PR này |
-| PR-2 | D1 ngoài-CF hằng ngày (từ tuần), cùng ngân sách đọc/lease | kế tiếp |
-| PR-3 | Repo media m1/m2/m4 + Releases không dựng lại được → sổ sha256 + Drive 2 bản + `media-restore` | kế tiếp |
-| PR-4 | `backup-drill.yml` diễn tập hằng tháng mọi loại + kiểm tuổi sổ hằng ngày → cờ/issue | kế tiếp |
+| PR-1 | `code-mirror.yml` bundle tăng dần + gương ngoài tuỳ chọn + file này | xong |
+| PR-2 | D1 ngoài-CF hằng ngày (từ tuần), giữ 14 ngày + 8 tuần | xong |
+| PR-3 | `media-archive.yml`: kho media m1/m2/m4 + Releases không dựng lại được → Drive 2 bản + sổ sha256 | xong |
+| PR-4 | `backup-health.yml`: tuổi sổ hằng ngày + diễn tập khôi phục hằng tháng mọi loại → cờ/issue | xong |
 | PR-5 | Xuất cấu hình Cloudflare (DNS, tên biến Pages, rules) hằng tuần | chờ quyền token |
+
+## 6. Khôi phục kho media & asset Release
+
+```bash
+node scripts/ops/fetch-backup.mjs --list                                  # mọi bản: d1, code, code-inc, media-<id>, gh-<tag>, bản phát hành
+node scripts/ops/fetch-backup.mjs media-m2 --out out/restore              # bundle kho âm thanh mới nhất (kiểm sha256)
+git clone out/restore/lexkite-media-2-*.bundle lexkite-media-2 && cd lexkite-media-2
+git rev-parse HEAD^{tree}                                                 # = "tree" của mục đầu media.json › repos.m2
+git push --mirror https://x-access-token:$(gh auth token --user lexkiteapp)@github.com/lexkiteapp/lexkite-media-2.git   # CHỈ khi repo đích trống/đã mất; rồi bật GitHub Pages
+node scripts/ops/fetch-backup.mjs gh-ota-manifest --out out/restore       # asset Release (mỗi asset 1 mục; --index N chọn asset khác)
+```
+Asset Release khôi phục: tạo lại release cùng tag trong repo chính rồi tải file lên (Releases › Draft new release). Worker `lexkite-audio`/`media` không cần đổi
+khi repo media được dựng lại đúng tên (URL Pages giữ nguyên).
