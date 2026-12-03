@@ -29,7 +29,8 @@ for (const lv of ['A1', 'B2']) {
   rewards.length = 0; spoken.length = 0; accents.length = 0;
   await App.espr(lv, undefined, 'pt'); await tick(60);
   ok(w.PTX && w.PTX.dr && w.PTX.dr[lv] && $('#lsn.lsn-v2') && $('#lsnBub') && $('#lsnCheck'), `${lv}: gói câu pt + khung Stitch lesson-question`);
-  const DR = w.PTX.dr[lv], find = () => { const txt = $('#lsnBub').textContent.replace(/\s+/g, ' '); return DR.find(it => { const [a, b] = it[2].split('___'); return txt.includes(a.trim()) && txt.includes(b.trim()); }); };
+  // khớp CẢ câu (vế trước rồi vế sau ___) + đúng bộ phương án đang hiện: có câu khuyết ở đầu/cuối (vế rỗng khớp mọi câu) và câu cùng khung khác đáp án ("São ___ horas.")
+  const DR = w.PTX.dr[lv], sq = x => x.replace(/\s+/g, ''), find = () => { const txt = sq($('#lsnBub').textContent), shown = $$('#lsnBody .lsn-opt').map(o => o.dataset.o).sort().join('|'); return DR.find(it => { const [a, b] = it[2].split('___'), i = txt.indexOf(sq(a)); return i >= 0 && txt.indexOf(sq(b), i + sq(a).length) >= 0 && [...it[4]].sort().join('|') === shown; }); };
   let wrongSeen = false, whySeen = false;
   for (let q = 0; q < 10; q++) {
     const it = find(); ok(!!it, `${lv} câu ${q + 1}: tìm thấy trong dữ liệu`); if (!it) break;
