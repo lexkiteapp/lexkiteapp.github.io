@@ -1625,7 +1625,10 @@ App.ptGx = {}; App.ptPx = {}; for (const l of 'en vi es pt fr de id th zh ja ko 
     document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') flush(); else since = Date.now(); });
     addEventListener('pagehide', () => flush(true));
     // Bỏ nhiễu ngoài tầm sửa: add-on trình duyệt (chrome-extension://…), lỗi nội bộ Firebase Auth (popup 'Pending promise', IndexedDB getAll của bộ lưu phiên trên Safari)
-    const err = (msg, src, line) => { if (!msg || /ResizeObserver loop|^Script error\.?$|^INTERNAL ASSERTION FAILED: Pending promise|records from database without an in-progress/.test(msg) || /-extension:\/\//.test(src) || ++errs > 5) return; send({ t: 'e', msg: String(msg), src: String(src || '').replace(location.origin, ''), line, path: (location.hash.match(/^#\/([a-z-]+)/) || [, ''])[1] }); };
+    // ver = nền tảng + mã băm bản dựng của app.js (/h/js/app.<băm>.js – build-hash.mjs; app gốc/add-on không băm → 'src'): bảng errors tách được lỗi của BẢN CŨ còn chạy
+    // (bộ nhớ đệm, app di động chưa cập nhật) với bản đang live – 04/12: lỗi #/review sau bản sửa #2882 đều từ mã cũ nhưng cột ver trống nên không chứng minh được
+    let ver = ''; const verOf = () => { const u = [...document.scripts].map(x => x.src || '').find(x => /\/h\/js\/app\.[0-9a-f]{6,}\.js/.test(x)) || ''; return (plat + ':' + ((u.match(/app\.([0-9a-f]{6,})\.js/) || [])[1] || 'src')).slice(0, 30); };
+    const err = (msg, src, line) => { if (!msg || /ResizeObserver loop|^Script error\.?$|^INTERNAL ASSERTION FAILED: Pending promise|records from database without an in-progress/.test(msg) || /-extension:\/\//.test(src) || ++errs > 5) return; send({ t: 'e', msg: String(msg), src: String(src || '').replace(location.origin, ''), line, path: (location.hash.match(/^#\/([a-z-]+)/) || [, ''])[1], ver: ver || (ver = verOf()) }); };
     addEventListener('error', e => err(e.message, e.filename, e.lineno));
     addEventListener('unhandledrejection', e => { const r = e.reason; err(r && (r.message || String(r)), r && r.stack && (r.stack.split('\n')[1] || '').trim(), 0); });
     // Cấu hình công khai: đệm 1 giờ trên máy (mỗi lần mở trang không gọi Functions)
