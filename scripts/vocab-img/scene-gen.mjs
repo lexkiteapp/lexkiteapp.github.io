@@ -45,7 +45,7 @@ export function buildTargets(keys, ctx) {
   for (const k of keys) {
     if (/^(topic|conf):/.test(k)) { const t = lessonTarget(k, topics, conf); if (t && ATT > 1) t.prompt = t.prompt.replace(SCENE_STYLE, RETRY_SCENE + ' ' + SCENE_STYLE); if (t) T[k] = { ...t, sib: keys.filter(x => x !== k && x.slice(0, 5) === k.slice(0, 5)) }; continue; }
     const e = lex[k]; if (!e) continue;
-    const kd = kind(k, e, (sel[k] || [])[1], cards[k]);
+    const kd = kind(k, e, (sel[k] || [])[1], scenes[k] && scenes[k].ps && !scenes[k].skip ? scenes[k] : cards[k]);
     const sib = [...new Set((e.sets || []).flatMap(s => setOf[s] || []))].filter(x => x !== k && x.split('#')[0] !== e.w).sort((a, b) => fnv(k + a) - fnv(k + b)).slice(0, 12);
     if (kd === 'concept') { T[k] = { kind: 'concept', fam: familyOf(e.w), h: conceptHash(e.w), target: e.def }; continue; }
     if (kd === 'object') { const c = cards[k]; T[k] = { kind: 'object', target: `an illustration of ${e.w}: ${String(e.def || '').slice(0, 120)}`, caption_ref: [e.w, ...((c && c.s) || []), String(e.def || '')], sib, ...(c && !c.skip ? { prompt: promptFromCard(k, c, ATT) } : {}) }; continue; }
