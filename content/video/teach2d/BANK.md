@@ -1734,7 +1734,7 @@
 | t2s_myfault | 100.0 | 100.0 | banked | 46810590831 |
 | t2s_myplateisfull | 100.0 | 100.0 | banked | 46816745209 |
 | t2s_mytreat | 100.0 | 100.0 | banked | 46589877978 |
-| t2s_nailedit | – | – | red ×1: short: no render; wide: no render | 47125646454 |
+| t2s_nailedit | – | – | red ×2: short: no render; wide: no render | 47125646454 |
 | t2s_ngl | – | – | red ×2: short: no render; wide: no render | 46487390408 |
 | t2s_nightowl | 100.0 | 100.0 | banked | 46882152201 |
 | t2s_nobigdeal | 100.0 | 100.0 | banked | 46838984422 |
@@ -1745,7 +1745,7 @@
 | t2s_norush | 100.0 | 100.0 | banked | 46838984422 |
 | t2s_nostringsattached | 100.0 | 100.0 | banked | 46838984422 |
 | t2s_noworries | 100.0 | 100.0 | banked | 46873636249 |
-| t2s_npc | – | 100.0 | red ×1: short: no render | 47125646454 |
+| t2s_npc | – | 100.0 | red ×2: short: no render | 47125646454 |
 | t2s_offtherecord | 100.0 | 100.0 | banked | 46865066774 |
 | t2s_onthefence | 100.0 | 100.0 | banked | 46873636249 |
 | t2s_onthehouse | – | – | red ×2: short: no render; wide: no render | 46851122162 |
@@ -1765,7 +1765,7 @@
 | t2s_rockit | 100.0 | 100.0 | banked | 46535785554 |
 | t2s_salty | 100.0 | 100.0 | banked | 46280020668 |
 | t2s_scorcher | – | – | red ×2: short: no render; wide: no render | 46542181541 |
-| t2s_sketchy | – | – | red ×1: short: no render; wide: no render | 47125646454 |
+| t2s_sketchy | – | – | red ×2: short: no render; wide: no render | 47125646454 |
 | t2s_slipup | 100.0 | 100.0 | banked | 47125646454 |
 | t2s_spillthetea | 100.0 | 100.0 | banked | 46816745209 |
 | t2s_splurge | 100.0 | 100.0 | banked | 47125646454 |
