@@ -1,0 +1,814 @@
+{
+ "profession": {
+  "ipaUS": "/prəˈfeʃn/",
+  "col": [
+   "enter a profession",
+   "the medical profession",
+   "the legal profession",
+   "by profession",
+   "a caring profession",
+   "the teaching profession"
+  ],
+  "syn": [
+   "occupation",
+   "career",
+   "vocation",
+   "trade"
+  ]
+ },
+ "proletariat": {
+  "ipaUS": "/ˌproʊləˈteriət/",
+  "col": [
+   "the industrial proletariat",
+   "the urban proletariat",
+   "dictatorship of the proletariat",
+   "the rural proletariat",
+   "rise of the proletariat"
+  ],
+  "syn": [
+   "working class",
+   "workers",
+   "labor",
+   "masses"
+  ]
+ },
+ "protest": {
+  "ipaUS": "/ˈproʊtest/",
+  "col": [
+   "a peaceful protest",
+   "join a protest",
+   "protest against",
+   "in protest",
+   "a mass protest",
+   "street protests"
+  ],
+  "syn": [
+   "demonstration",
+   "rally",
+   "march",
+   "objection"
+  ]
+ },
+ "qualification": {
+  "ipaUS": "/ˌkwɑːləfəˈkeɪʃn/",
+  "col": [
+   "a teaching qualification",
+   "professional qualifications",
+   "academic qualifications",
+   "gain a qualification",
+   "the right qualifications",
+   "entry qualifications"
+  ],
+  "syn": [
+   "certificate",
+   "credential",
+   "diploma",
+   "certification"
+  ]
+ },
+ "rare": {
+  "ipaUS": "/rer/",
+  "col": [
+   "a rare disease",
+   "a rare species",
+   "extremely rare",
+   "a rare opportunity",
+   "rare earth",
+   "it is rare for"
+  ],
+  "syn": [
+   "uncommon",
+   "unusual",
+   "scarce",
+   "infrequent"
+  ]
+ },
+ "religion": {
+  "ipaUS": "/rɪˈlɪdʒn/",
+  "col": [
+   "practice a religion",
+   "organized religion",
+   "world religions",
+   "freedom of religion",
+   "convert to a religion",
+   "religion and politics"
+  ],
+  "syn": [
+   "faith",
+   "belief",
+   "creed",
+   "denomination"
+  ]
+ },
+ "rifle": {
+  "ipaUS": "/ˈraɪfl/",
+  "col": [
+   "load a rifle",
+   "fire a rifle",
+   "an air rifle",
+   "a hunting rifle",
+   "rifle range",
+   "an assault rifle"
+  ],
+  "syn": [
+   "firearm",
+   "gun",
+   "carbine"
+  ]
+ },
+ "server": {
+  "ipaUS": "/ˈsɜːrvər/",
+  "col": [
+   "a web server",
+   "the server is down",
+   "a mail server",
+   "server room",
+   "a dedicated server",
+   "our server tonight"
+  ],
+  "syn": [
+   "host",
+   "waiter",
+   "waitress"
+  ]
+ },
+ "signal": {
+  "ipaUS": "/ˈsɪɡnl/",
+  "col": [
+   "a strong signal",
+   "no phone signal",
+   "send a signal",
+   "a warning signal",
+   "give the signal",
+   "traffic signals"
+  ],
+  "syn": [
+   "sign",
+   "cue",
+   "indication",
+   "reception"
+  ]
+ },
+ "skateboard": {
+  "ipaUS": "/ˈskeɪtbɔːrd/",
+  "col": [
+   "ride a skateboard",
+   "a skateboard park",
+   "skateboard tricks",
+   "fall off a skateboard",
+   "an electric skateboard"
+  ],
+  "syn": [
+   "board",
+   "deck"
+  ]
+ },
+ "smartphone": {
+  "ipaUS": "/ˈsmɑːrtfoʊn/",
+  "col": [
+   "a smartphone app",
+   "use a smartphone",
+   "smartphone users",
+   "a new smartphone",
+   "smartphone screen",
+   "on your smartphone"
+  ],
+  "syn": [
+   "mobile phone",
+   "cell phone",
+   "mobile",
+   "handset"
+  ]
+ },
+ "software": {
+  "ipaUS": "/ˈsɔːftwer/",
+  "col": [
+   "install software",
+   "update the software",
+   "software developer",
+   "software package",
+   "free software",
+   "antivirus software"
+  ],
+  "syn": [
+   "program",
+   "application",
+   "app",
+   "code"
+  ]
+ },
+ "standard": {
+  "ipaUS": "/ˈstændərd/",
+  "col": [
+   "a high standard",
+   "standard of living",
+   "meet the standards",
+   "safety standards",
+   "raise standards",
+   "industry standard"
+  ],
+  "syn": [
+   "level",
+   "benchmark",
+   "norm",
+   "criterion",
+   "quality"
+  ]
+ },
+ "surface": {
+  "ipaUS": "/ˈsɜːrfəs/",
+  "col": [
+   "a smooth surface",
+   "the surface of the water",
+   "road surface",
+   "work surface",
+   "rise to the surface",
+   "on the surface"
+  ],
+  "syn": [
+   "exterior",
+   "outside",
+   "top",
+   "face"
+  ]
+ },
+ "synagogue": {
+  "ipaUS": "/ˈsɪnəɡɔːɡ/",
+  "col": [
+   "go to synagogue",
+   "the local synagogue",
+   "an old synagogue",
+   "synagogue services",
+   "build a synagogue"
+  ],
+  "syn": [
+   "temple",
+   "shul",
+   "tabernacle"
+  ]
+ },
+ "trainer": {
+  "ipaUS": "/ˈtreɪnər/",
+  "col": [
+   "a personal trainer",
+   "a fitness trainer",
+   "a corporate trainer",
+   "an animal trainer",
+   "work as a trainer"
+  ],
+  "syn": [
+   "coach",
+   "instructor",
+   "teacher"
+  ]
+ },
+ "tube": {
+  "ipaUS": "/tuːb/",
+  "col": [
+   "a tube of toothpaste",
+   "a rubber tube",
+   "a test tube",
+   "a feeding tube",
+   "squeeze the tube",
+   "an inner tube"
+  ],
+  "syn": [
+   "pipe",
+   "tubing",
+   "cylinder",
+   "hose"
+  ]
+ },
+ "vampire": {
+  "ipaUS": "/ˈvæmpaɪr/",
+  "col": [
+   "a vampire movie",
+   "a vampire bat",
+   "vampire legends",
+   "vampire novel",
+   "become a vampire"
+  ],
+  "syn": [
+   "bloodsucker",
+   "undead",
+   "nosferatu"
+  ]
+ },
+ "vase": {
+  "ipaUS": "/veɪs/",
+  "col": [
+   "a glass vase",
+   "a vase of flowers",
+   "a flower vase",
+   "a crystal vase",
+   "an antique vase",
+   "put flowers in a vase"
+  ],
+  "syn": [
+   "urn",
+   "jar",
+   "vessel"
+  ]
+ },
+ "volleyball": {
+  "ipaUS": "/ˈvɑːlibɔːl/",
+  "col": [
+   "play volleyball",
+   "beach volleyball",
+   "a volleyball team",
+   "volleyball court",
+   "volleyball match",
+   "a volleyball player"
+  ],
+  "syn": [
+   "volley ball",
+   "v-ball"
+  ]
+ },
+ "yoga": {
+  "ipaUS": "/ˈjoʊɡə/",
+  "col": [
+   "do yoga",
+   "practise yoga",
+   "a yoga class",
+   "yoga mat",
+   "hot yoga",
+   "yoga teacher"
+  ],
+  "syn": [
+   "asana practice",
+   "yogic exercise"
+  ]
+ },
+ "agent": {
+  "ipaUS": "/ˈeɪdʒənt/",
+  "col": [
+   "a travel agent",
+   "an estate agent",
+   "a real estate agent",
+   "a secret agent",
+   "act as an agent",
+   "sports agent"
+  ],
+  "syn": [
+   "representative",
+   "broker",
+   "rep",
+   "intermediary"
+  ]
+ },
+ "album": {
+  "ipaUS": "/ˈælbəm/",
+  "col": [
+   "a photo album",
+   "release an album",
+   "a debut album",
+   "a new album",
+   "a wedding album",
+   "album cover"
+  ],
+  "syn": [
+   "scrapbook",
+   "record",
+   "LP",
+   "collection"
+  ]
+ },
+ "antonym": {
+  "ipaUS": "/ˈæntənɪm/",
+  "col": [
+   "the antonym of",
+   "an antonym for",
+   "synonyms and antonyms",
+   "a direct antonym",
+   "find an antonym"
+  ],
+  "syn": [
+   "opposite",
+   "contrary"
+  ]
+ },
+ "attraction": {
+  "ipaUS": "/əˈtrækʃn/",
+  "col": [
+   "a tourist attraction",
+   "the main attraction",
+   "a major attraction",
+   "local attractions",
+   "attraction to someone",
+   "the star attraction"
+  ],
+  "syn": [
+   "sight",
+   "landmark",
+   "draw",
+   "highlight"
+  ]
+ },
+ "base": {
+  "ipaUS": "/beɪs/",
+  "col": [
+   "a military base",
+   "an operating base",
+   "based in",
+   "customer base",
+   "home base",
+   "a solid base"
+  ],
+  "syn": [
+   "headquarters",
+   "home",
+   "hub",
+   "center"
+  ]
+ },
+ "cage": {
+  "ipaUS": "/keɪdʒ/",
+  "col": [
+   "a bird cage",
+   "in a cage",
+   "a wire cage",
+   "escape from a cage",
+   "a rib cage",
+   "keep animals in cages"
+  ],
+  "syn": [
+   "enclosure",
+   "pen",
+   "coop",
+   "hutch"
+  ]
+ },
+ "canal": {
+  "ipaUS": "/kəˈnæl/",
+  "col": [
+   "a canal boat",
+   "the Panama Canal",
+   "a ship canal",
+   "along the canal",
+   "an irrigation canal",
+   "dig a canal"
+  ],
+  "syn": [
+   "waterway",
+   "channel",
+   "watercourse"
+  ]
+ },
+ "champion": {
+  "ipaUS": "/ˈtʃæmpiən/",
+  "col": [
+   "world champion",
+   "national champion",
+   "defending champion",
+   "reigning champion",
+   "a champion of human rights",
+   "Olympic champion"
+  ],
+  "syn": [
+   "winner",
+   "titleholder",
+   "victor",
+   "advocate",
+   "defender"
+  ]
+ },
+ "disk": {
+  "ipaUS": "/dɪsk/",
+  "col": [
+   "hard disk",
+   "an external disk",
+   "disk space",
+   "save to disk",
+   "floppy disk",
+   "disk drive"
+  ],
+  "syn": [
+   "disc",
+   "drive",
+   "platter"
+  ]
+ },
+ "flu": {
+  "ipaUS": "/fluː/",
+  "col": [
+   "have the flu",
+   "catch the flu",
+   "flu shot",
+   "flu season",
+   "a flu outbreak",
+   "bird flu"
+  ],
+  "syn": [
+   "influenza",
+   "grippe"
+  ]
+ },
+ "gorilla": {
+  "ipaUS": "/ɡəˈrɪlə/",
+  "col": [
+   "a mountain gorilla",
+   "a silverback gorilla",
+   "gorilla population",
+   "a baby gorilla",
+   "wild gorillas"
+  ],
+  "syn": [
+   "great ape",
+   "ape"
+  ]
+ },
+ "grain": {
+  "ipaUS": "/ɡreɪn/",
+  "col": [
+   "whole grain",
+   "grain harvest",
+   "a grain of rice",
+   "a grain of sand",
+   "grain prices",
+   "grow grain"
+  ],
+  "syn": [
+   "cereal",
+   "corn",
+   "seed"
+  ]
+ },
+ "gram": {
+  "ipaUS": "/ɡræm/",
+  "col": [
+   "500 grams of",
+   "per gram",
+   "a few grams",
+   "grams of protein",
+   "weigh 200 grams"
+  ],
+  "syn": [
+   "gramme",
+   "g"
+  ]
+ },
+ "impression": {
+  "ipaUS": "/ɪmˈpreʃn/",
+  "col": [
+   "make a good impression",
+   "first impression",
+   "give the impression",
+   "under the impression",
+   "a lasting impression",
+   "overall impression"
+  ],
+  "syn": [
+   "feeling",
+   "sense",
+   "idea",
+   "notion"
+  ]
+ },
+ "innocent": {
+  "ipaUS": "/ˈɪnəsnt/",
+  "col": [
+   "innocent people",
+   "innocent victims",
+   "plead innocent",
+   "an innocent mistake",
+   "innocent of the crime",
+   "prove someone innocent"
+  ],
+  "syn": [
+   "blameless",
+   "guiltless",
+   "faultless"
+  ]
+ },
+ "kilogram": {
+  "ipaUS": "/ˈkɪləɡræm/",
+  "col": [
+   "per kilogram",
+   "kilograms of",
+   "weigh 70 kilograms",
+   "a kilogram of rice",
+   "lose five kilograms"
+  ],
+  "syn": [
+   "kilo",
+   "kg"
+  ]
+ },
+ "patriot": {
+  "ipaUS": "/ˈpeɪtriət/",
+  "col": [
+   "a true patriot",
+   "a loyal patriot",
+   "a great patriot",
+   "patriot act",
+   "consider oneself a patriot"
+  ],
+  "syn": [
+   "nationalist",
+   "loyalist"
+  ]
+ },
+ "production": {
+  "ipaUS": "/prəˈdʌkʃn/",
+  "col": [
+   "mass production",
+   "increase production",
+   "food production",
+   "production line",
+   "oil production",
+   "production costs"
+  ],
+  "syn": [
+   "manufacture",
+   "manufacturing",
+   "output",
+   "making"
+  ]
+ },
+ "respect": {
+  "ipaUS": "/rɪˈspekt/",
+  "col": [
+   "show respect",
+   "earn respect",
+   "with respect",
+   "respect for others",
+   "mutual respect",
+   "lose respect"
+  ],
+  "syn": [
+   "esteem",
+   "regard",
+   "admiration",
+   "deference"
+  ]
+ },
+ "risk": {
+  "ipaUS": "/rɪsk/",
+  "col": [
+   "take a risk",
+   "at risk",
+   "risk of",
+   "high risk",
+   "reduce the risk",
+   "run the risk"
+  ],
+  "syn": [
+   "hazard",
+   "danger",
+   "chance",
+   "threat"
+  ]
+ },
+ "royal": {
+  "ipaUS": "/ˈrɔɪəl/",
+  "col": [
+   "the royal family",
+   "a royal palace",
+   "royal wedding",
+   "royal visit",
+   "by royal appointment",
+   "Royal Navy"
+  ],
+  "syn": [
+   "regal",
+   "kingly",
+   "queenly",
+   "monarchical"
+  ]
+ },
+ "sand": {
+  "ipaUS": "/sænd/",
+  "col": [
+   "white sand",
+   "sand dunes",
+   "a grain of sand",
+   "sand castle",
+   "in the sand",
+   "soft sand"
+  ],
+  "syn": [
+   "grit",
+   "sands"
+  ]
+ },
+ "sexual": {
+  "ipaUS": "/ˈsekʃuəl/",
+  "col": [
+   "sexual harassment",
+   "sexual health",
+   "sexual orientation",
+   "sexual behavior",
+   "sexual reproduction",
+   "sexual relationship"
+  ],
+  "syn": [
+   "sex-related",
+   "carnal",
+   "erotic",
+   "intimate"
+  ]
+ },
+ "snack": {
+  "ipaUS": "/snæk/",
+  "col": [
+   "a light snack",
+   "snack bar",
+   "a healthy snack",
+   "have a snack",
+   "snack food",
+   "a quick snack"
+  ],
+  "syn": [
+   "bite",
+   "nibble",
+   "refreshment",
+   "treat"
+  ]
+ },
+ "substance": {
+  "ipaUS": "/ˈsʌbstəns/",
+  "col": [
+   "a toxic substance",
+   "a chemical substance",
+   "illegal substances",
+   "a sticky substance",
+   "harmful substances",
+   "substance abuse"
+  ],
+  "syn": [
+   "material",
+   "matter",
+   "stuff",
+   "compound"
+  ]
+ },
+ "talent": {
+  "ipaUS": "/ˈtælənt/",
+  "col": [
+   "a talent for",
+   "natural talent",
+   "talent show",
+   "hidden talent",
+   "young talent",
+   "a man of many talents"
+  ],
+  "syn": [
+   "gift",
+   "flair",
+   "aptitude",
+   "ability"
+  ]
+ },
+ "trick": {
+  "ipaUS": "/trɪk/",
+  "col": [
+   "a card trick",
+   "a magic trick",
+   "play a trick on",
+   "a dirty trick",
+   "do the trick",
+   "learn a trick"
+  ],
+  "syn": [
+   "ruse",
+   "ploy",
+   "stunt",
+   "prank"
+  ]
+ },
+ "union": {
+  "ipaUS": "/ˈjuːnjən/",
+  "col": [
+   "a trade union",
+   "a labor union",
+   "join a union",
+   "union members",
+   "union leaders",
+   "the European Union"
+  ],
+  "syn": [
+   "guild",
+   "association",
+   "federation",
+   "league"
+  ]
+ },
+ "violent": {
+  "ipaUS": "/ˈvaɪələnt/",
+  "col": [
+   "violent crime",
+   "a violent attack",
+   "violent protests",
+   "a violent storm",
+   "become violent",
+   "violent behavior"
+  ],
+  "syn": [
+   "brutal",
+   "aggressive",
+   "vicious",
+   "savage"
+  ]
+ }
+}

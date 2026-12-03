@@ -1,0 +1,829 @@
+{
+ "error": {
+  "ipaUS": "/ˈerər/",
+  "col": [
+   "human error",
+   "margin of error",
+   "make an error",
+   "spelling error",
+   "error message",
+   "in error"
+  ],
+  "syn": [
+   "mistake",
+   "fault",
+   "slip",
+   "inaccuracy"
+  ]
+ },
+ "expert": {
+  "ipaUS": "/ˈekspərt/",
+  "col": [
+   "leading expert",
+   "expert opinion",
+   "expert in",
+   "medical expert",
+   "independent expert",
+   "expert advice"
+  ],
+  "syn": [
+   "specialist",
+   "authority",
+   "professional"
+  ]
+ },
+ "expiration": {
+  "ipaUS": "/ˌekspəˈreɪʃn/",
+  "col": [
+   "expiration date",
+   "before expiration",
+   "upon expiration",
+   "expiration of the contract",
+   "past the expiration date"
+  ],
+  "syn": [
+   "expiry",
+   "termination",
+   "end",
+   "lapse"
+  ]
+ },
+ "factor": {
+  "ipaUS": "/ˈfæktər/",
+  "col": [
+   "key factor",
+   "contributing factor",
+   "risk factor",
+   "major factor",
+   "a factor in",
+   "decisive factor"
+  ],
+  "syn": [
+   "element",
+   "cause",
+   "component",
+   "consideration"
+  ]
+ },
+ "factual": {
+  "ipaUS": "/ˈfæktʃuəl/",
+  "col": [
+   "factual information",
+   "factual error",
+   "factual accuracy",
+   "factual account",
+   "purely factual",
+   "factual basis"
+  ],
+  "syn": [
+   "accurate",
+   "true",
+   "objective",
+   "verifiable"
+  ]
+ },
+ "fibre": {
+  "ipaUS": "/ˈfaɪbər/",
+  "col": [
+   "natural fibre",
+   "synthetic fibre",
+   "glass fibre",
+   "cotton fibre",
+   "wool fibre",
+   "fibre content"
+  ],
+  "syn": [
+   "fiber",
+   "thread",
+   "filament",
+   "strand"
+  ]
+ },
+ "generator": {
+  "ipaUS": "/ˈdʒenəreɪtər/",
+  "col": [
+   "backup generator",
+   "diesel generator",
+   "power generator",
+   "portable generator",
+   "run a generator",
+   "the generator kicks in"
+  ],
+  "syn": [
+   "dynamo",
+   "alternator"
+  ]
+ },
+ "habitual": {
+  "ipaUS": "/həˈbɪtʃuəl/",
+  "col": [
+   "habitual behaviour",
+   "habitual offender",
+   "habitual user",
+   "habitual liar",
+   "habitual smoker"
+  ],
+  "syn": [
+   "customary",
+   "regular",
+   "usual",
+   "chronic",
+   "routine"
+  ]
+ },
+ "hardware": {
+  "ipaUS": "/ˈhɑːrdwer/",
+  "col": [
+   "computer hardware",
+   "hardware store",
+   "hardware and software",
+   "hardware upgrade",
+   "hardware failure"
+  ],
+  "syn": [
+   "equipment",
+   "tools",
+   "ironmongery"
+  ]
+ },
+ "hygiene": {
+  "ipaUS": "/ˈhaɪdʒiːn/",
+  "col": [
+   "personal hygiene",
+   "food hygiene",
+   "oral hygiene",
+   "good hygiene",
+   "poor hygiene",
+   "hygiene standards"
+  ],
+  "syn": [
+   "cleanliness",
+   "sanitation"
+  ]
+ },
+ "identification": {
+  "ipaUS": "/aɪˌdentəfəˈkeɪʃn/",
+  "col": [
+   "photo identification",
+   "form of identification",
+   "proof of identification",
+   "valid identification",
+   "show identification",
+   "identification card"
+  ],
+  "syn": [
+   "ID",
+   "identity card",
+   "papers",
+   "credentials"
+  ]
+ },
+ "image": {
+  "ipaUS": "/ˈɪmədʒ/",
+  "col": [
+   "public image",
+   "body image",
+   "brand image",
+   "clear image",
+   "image of",
+   "improve its image"
+  ],
+  "syn": [
+   "picture",
+   "reputation",
+   "impression",
+   "likeness"
+  ]
+ },
+ "inspector": {
+  "ipaUS": "/ɪnˈspektər/",
+  "col": [
+   "health inspector",
+   "building inspector",
+   "school inspector",
+   "tax inspector",
+   "safety inspector",
+   "ticket inspector"
+  ],
+  "syn": [
+   "examiner",
+   "checker",
+   "auditor"
+  ]
+ },
+ "inspiration": {
+  "ipaUS": "/ˌɪnspəˈreɪʃn/",
+  "col": [
+   "source of inspiration",
+   "draw inspiration from",
+   "a great inspiration",
+   "find inspiration",
+   "sudden inspiration",
+   "the inspiration behind"
+  ],
+  "syn": [
+   "motivation",
+   "stimulus",
+   "influence",
+   "spark"
+  ]
+ },
+ "installation": {
+  "ipaUS": "/ˌɪnstəˈleɪʃn/",
+  "col": [
+   "installation fee",
+   "software installation",
+   "free installation",
+   "installation process",
+   "during installation",
+   "installation instructions"
+  ],
+  "syn": [
+   "fitting",
+   "setup",
+   "placement"
+  ]
+ },
+ "intonation": {
+  "ipaUS": "/ˌɪntəˈneɪʃn/",
+  "col": [
+   "rising intonation",
+   "falling intonation",
+   "intonation pattern",
+   "question intonation",
+   "flat intonation",
+   "English intonation"
+  ],
+  "syn": [
+   "pitch",
+   "inflection",
+   "tone",
+   "cadence"
+  ]
+ },
+ "irregular": {
+  "ipaUS": "/ɪˈreɡjələr/",
+  "col": [
+   "irregular hours",
+   "irregular heartbeat",
+   "irregular verbs",
+   "irregular payments",
+   "at irregular intervals"
+  ],
+  "syn": [
+   "uneven",
+   "erratic",
+   "abnormal",
+   "inconsistent"
+  ]
+ },
+ "lobby": {
+  "ipaUS": "/ˈlɑːbi/",
+  "col": [
+   "hotel lobby",
+   "main lobby",
+   "in the lobby",
+   "lobby area",
+   "wait in the lobby",
+   "entrance lobby"
+  ],
+  "syn": [
+   "foyer",
+   "hall",
+   "entrance hall",
+   "reception"
+  ]
+ },
+ "logo": {
+  "ipaUS": "/ˈloʊɡoʊ/",
+  "col": [
+   "company logo",
+   "design a logo",
+   "brand logo",
+   "official logo",
+   "logo design",
+   "new logo"
+  ],
+  "syn": [
+   "emblem",
+   "symbol",
+   "trademark",
+   "badge"
+  ]
+ },
+ "mentor": {
+  "ipaUS": "/ˈmentɔːr/",
+  "col": [
+   "assign a mentor",
+   "mentor programme",
+   "act as a mentor",
+   "trusted mentor",
+   "a mentor to",
+   "find a mentor"
+  ],
+  "syn": [
+   "adviser",
+   "guide",
+   "coach",
+   "tutor"
+  ]
+ },
+ "mineral": {
+  "ipaUS": "/ˈmɪnərəl/",
+  "col": [
+   "mineral water",
+   "mineral resources",
+   "mineral deposits",
+   "rare minerals",
+   "rich in minerals",
+   "extract minerals"
+  ],
+  "syn": [
+   "ore",
+   "inorganic substance"
+  ]
+ },
+ "modification": {
+  "ipaUS": "/ˌmɑːdəfəˈkeɪʃn/",
+  "col": [
+   "make modifications",
+   "minor modification",
+   "slight modification",
+   "modification to",
+   "require modification",
+   "with some modifications"
+  ],
+  "syn": [
+   "change",
+   "alteration",
+   "adjustment",
+   "revision"
+  ]
+ },
+ "monarch": {
+  "ipaUS": "/ˈmɑːnɑːrk/",
+  "col": [
+   "reigning monarch",
+   "constitutional monarch",
+   "absolute monarch",
+   "the British monarch",
+   "former monarch"
+  ],
+  "syn": [
+   "sovereign",
+   "ruler",
+   "crowned head"
+  ]
+ },
+ "monument": {
+  "ipaUS": "/ˈmɑːnjuːmənt/",
+  "col": [
+   "national monument",
+   "historic monument",
+   "ancient monument",
+   "war monument",
+   "erect a monument",
+   "monument to"
+  ],
+  "syn": [
+   "memorial",
+   "statue",
+   "landmark"
+  ]
+ },
+ "nomination": {
+  "ipaUS": "/ˌnɑːməˈneɪʃn/",
+  "col": [
+   "receive a nomination",
+   "nomination for",
+   "Oscar nomination",
+   "presidential nomination",
+   "accept the nomination",
+   "earn a nomination"
+  ],
+  "syn": [
+   "proposal",
+   "candidacy",
+   "selection"
+  ]
+ },
+ "normal": {
+  "ipaUS": "/ˈnɔːrməl/",
+  "col": [
+   "perfectly normal",
+   "return to normal",
+   "back to normal",
+   "normal life",
+   "above normal",
+   "normal practice"
+  ],
+  "syn": [
+   "usual",
+   "standard",
+   "typical",
+   "ordinary",
+   "regular"
+  ]
+ },
+ "occupant": {
+  "ipaUS": "/ˈɑːkjəpənt/",
+  "col": [
+   "building occupants",
+   "previous occupant",
+   "current occupant",
+   "sole occupant",
+   "the occupants of"
+  ],
+  "syn": [
+   "resident",
+   "tenant",
+   "inhabitant",
+   "occupier"
+  ]
+ },
+ "option": {
+  "ipaUS": "/ˈɑːpʃn/",
+  "col": [
+   "viable option",
+   "have no option",
+   "the only option",
+   "keep your options open",
+   "the option of",
+   "best option"
+  ],
+  "syn": [
+   "choice",
+   "alternative",
+   "possibility"
+  ]
+ },
+ "patent": {
+  "ipaUS": "/ˈpætənt/",
+  "col": [
+   "apply for a patent",
+   "patent law",
+   "hold a patent",
+   "grant a patent",
+   "patent application",
+   "patent infringement"
+  ],
+  "syn": [
+   "letters patent",
+   "exclusive right",
+   "intellectual property right"
+  ]
+ },
+ "petition": {
+  "ipaUS": "/pəˈtɪʃn/",
+  "col": [
+   "sign a petition",
+   "online petition",
+   "launch a petition",
+   "petition against",
+   "petition calling for",
+   "present a petition"
+  ],
+  "syn": [
+   "appeal",
+   "request",
+   "plea"
+  ]
+ },
+ "plausible": {
+  "ipaUS": "/ˈplɔːzəbl/",
+  "col": [
+   "plausible explanation",
+   "plausible reason",
+   "plausible excuse",
+   "seem plausible",
+   "highly plausible",
+   "perfectly plausible"
+  ],
+  "syn": [
+   "believable",
+   "credible",
+   "convincing",
+   "reasonable"
+  ]
+ },
+ "probable": {
+  "ipaUS": "/ˈprɑːbəbl/",
+  "col": [
+   "probable cause",
+   "highly probable",
+   "most probable",
+   "probable outcome",
+   "it is probable that",
+   "probable reason"
+  ],
+  "syn": [
+   "likely",
+   "expected",
+   "presumable"
+  ]
+ },
+ "prominent": {
+  "ipaUS": "/ˈprɑːmənənt/",
+  "col": [
+   "prominent figure",
+   "prominent position",
+   "prominent role",
+   "play a prominent part",
+   "prominent member",
+   "prominent feature"
+  ],
+  "syn": [
+   "eminent",
+   "leading",
+   "noticeable",
+   "conspicuous",
+   "well-known"
+  ]
+ },
+ "puzzle": {
+  "ipaUS": "/ˈpʌzl/",
+  "col": [
+   "solve a puzzle",
+   "crossword puzzle",
+   "jigsaw puzzle",
+   "piece of the puzzle",
+   "logic puzzle",
+   "do a puzzle"
+  ],
+  "syn": [
+   "riddle",
+   "enigma",
+   "brainteaser",
+   "mystery"
+  ]
+ },
+ "questionnaire": {
+  "ipaUS": "/ˌkwestʃəˈner/",
+  "col": [
+   "fill out a questionnaire",
+   "complete a questionnaire",
+   "online questionnaire",
+   "send out a questionnaire",
+   "respond to a questionnaire",
+   "design a questionnaire"
+  ],
+  "syn": [
+   "survey",
+   "form",
+   "poll"
+  ]
+ },
+ "region": {
+  "ipaUS": "/ˈriːdʒən/",
+  "col": [
+   "coastal region",
+   "in the region of",
+   "northern region",
+   "border region",
+   "remote region",
+   "the whole region"
+  ],
+  "syn": [
+   "area",
+   "zone",
+   "district",
+   "territory"
+  ]
+ },
+ "serial": {
+  "ipaUS": "/ˈsɪriəl/",
+  "col": [
+   "serial number",
+   "serial killer",
+   "serial offender",
+   "serial entrepreneur",
+   "serial port",
+   "in serial form"
+  ],
+  "syn": [
+   "sequential",
+   "successive",
+   "consecutive",
+   "repeated"
+  ]
+ },
+ "signature": {
+  "ipaUS": "/ˈsɪɡnətʃər/",
+  "col": [
+   "electronic signature",
+   "digital signature",
+   "add your signature",
+   "forge a signature",
+   "signature required",
+   "collect signatures"
+  ],
+  "syn": [
+   "autograph",
+   "initials",
+   "mark"
+  ]
+ },
+ "source": {
+  "ipaUS": "/sɔːrs/",
+  "col": [
+   "energy source",
+   "reliable source",
+   "source of income",
+   "main source",
+   "source of information",
+   "renewable source"
+  ],
+  "syn": [
+   "origin",
+   "supply",
+   "root",
+   "cause"
+  ]
+ },
+ "structure": {
+  "ipaUS": "/ˈstrʌktʃər/",
+  "col": [
+   "social structure",
+   "basic structure",
+   "sentence structure",
+   "organisational structure",
+   "the structure of",
+   "complex structure"
+  ],
+  "syn": [
+   "framework",
+   "organisation",
+   "arrangement",
+   "makeup"
+  ]
+ },
+ "superior": {
+  "ipaUS": "/suːˈpɪriər/",
+  "col": [
+   "superior quality",
+   "far superior",
+   "superior to",
+   "vastly superior",
+   "superior performance",
+   "superior officer"
+  ],
+  "syn": [
+   "better",
+   "higher",
+   "finer",
+   "greater"
+  ]
+ },
+ "supervisor": {
+  "ipaUS": "/ˈsuːpərvaɪzər/",
+  "col": [
+   "shift supervisor",
+   "report to a supervisor",
+   "direct supervisor",
+   "thesis supervisor",
+   "immediate supervisor",
+   "line supervisor"
+  ],
+  "syn": [
+   "manager",
+   "overseer",
+   "foreman",
+   "boss"
+  ]
+ },
+ "terminal": {
+  "ipaUS": "/ˈtɜːrmənl/",
+  "col": [
+   "airport terminal",
+   "bus terminal",
+   "ferry terminal",
+   "terminal building",
+   "departure terminal",
+   "arrive at the terminal"
+  ],
+  "syn": [
+   "station",
+   "terminus",
+   "depot"
+  ]
+ },
+ "torture": {
+  "ipaUS": "/ˈtɔːrtʃər/",
+  "col": [
+   "torture chamber",
+   "instrument of torture",
+   "use torture",
+   "victims of torture",
+   "under torture",
+   "methods of torture"
+  ],
+  "syn": [
+   "torment",
+   "agony",
+   "abuse",
+   "cruelty"
+  ]
+ },
+ "trainee": {
+  "ipaUS": "/ˌtreɪˈniː/",
+  "col": [
+   "management trainee",
+   "new trainee",
+   "trainee teacher",
+   "graduate trainee",
+   "trainee programme",
+   "trainee nurse"
+  ],
+  "syn": [
+   "apprentice",
+   "intern",
+   "learner",
+   "cadet"
+  ]
+ },
+ "transmission": {
+  "ipaUS": "/trænˈsmɪʃn/",
+  "col": [
+   "data transmission",
+   "automatic transmission",
+   "manual transmission",
+   "live transmission",
+   "radio transmission",
+   "transmission of signals"
+  ],
+  "syn": [
+   "broadcast",
+   "transfer",
+   "gearbox",
+   "conveyance"
+  ]
+ },
+ "transport": {
+  "ipaUS": "/ˈtrænspɔːrt/",
+  "col": [
+   "public transport",
+   "transport system",
+   "means of transport",
+   "mode of transport",
+   "transport links",
+   "road transport"
+  ],
+  "syn": [
+   "transportation",
+   "transit",
+   "haulage",
+   "shipping"
+  ]
+ },
+ "tropical": {
+  "ipaUS": "/ˈtrɑːpɪkl/",
+  "col": [
+   "tropical climate",
+   "tropical fruit",
+   "tropical storm",
+   "tropical rainforest",
+   "tropical island",
+   "tropical disease"
+  ],
+  "syn": [
+   "equatorial",
+   "hot",
+   "humid",
+   "sultry"
+  ]
+ },
+ "tunnel": {
+  "ipaUS": "/ˈtʌnl/",
+  "col": [
+   "tunnel entrance",
+   "go through a tunnel",
+   "dig a tunnel",
+   "railway tunnel",
+   "underground tunnel",
+   "tunnel under"
+  ],
+  "syn": [
+   "underpass",
+   "passage",
+   "subway",
+   "shaft"
+  ]
+ },
+ "urgent": {
+  "ipaUS": "/ˈɜːrdʒənt/",
+  "col": [
+   "urgent matter",
+   "urgent request",
+   "urgent need",
+   "urgent action",
+   "urgent care",
+   "extremely urgent"
+  ],
+  "syn": [
+   "pressing",
+   "critical",
+   "acute",
+   "immediate"
+  ]
+ }
+}

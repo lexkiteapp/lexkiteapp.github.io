@@ -1,0 +1,752 @@
+{
+ "sheriff": {
+  "mis": [
+   {
+    "w": "He was elected as sheriff of the county last year.",
+    "r": "He was elected sheriff of the county last year.",
+    "why": "After elect, a job title usually takes no article and needs no as."
+   },
+   {
+    "w": "The sheriff's office are investigating the theft.",
+    "r": "The sheriff's office is investigating the theft.",
+    "why": "Office is a singular noun here, so it takes a singular verb."
+   }
+  ],
+  "u": "In the US, a sheriff is usually an elected official who runs law enforcement for a county, while police chiefs serve cities. Westerns made the word famous, so it can sound old-fashioned or cinematic. Use a sheriff's deputy for the officers who work under the sheriff. In England, the title is mostly ceremonial today."
+ },
+ "stimulant": {
+  "mis": [
+   {
+    "w": "Coffee is a stimulate that keeps me awake.",
+    "r": "Coffee is a stimulant that keeps me awake.",
+    "why": "Stimulate is the verb; the noun for the substance is stimulant."
+   },
+   {
+    "w": "Doctors warned him not to take stimulant.",
+    "r": "Doctors warned him not to take stimulants.",
+    "why": "Stimulant is countable, so use a plural or an article."
+   }
+  ],
+  "u": "Stimulant is the neutral, scientific word for anything that speeds up the nervous system, from coffee to prescription medicine. In everyday talk people say upper or pick-me-up instead. It can also be used figuratively, as in a stimulant to the economy, though stimulus is more common in that sense. The opposite is a depressant or sedative."
+ },
+ "violet": {
+  "mis": [
+   {
+    "w": "She wore a violet colour dress.",
+    "r": "She wore a violet dress.",
+    "why": "Violet is already a colour adjective, so adding colour is redundant."
+   },
+   {
+    "w": "The sky turned into violet at sunset.",
+    "r": "The sky turned violet at sunset.",
+    "why": "With turn and a colour adjective, no preposition is used."
+   }
+  ],
+  "u": "Violet describes a bluish purple, lighter and cooler than plain purple. It appears in science as the shortest wavelength we can see, which is why we say ultraviolet for light just beyond it. In fashion and poetry violet sounds softer and more elegant than purple. Lavender and lilac are paler shades."
+ },
+ "accusation": {
+  "mis": [
+   {
+    "w": "She made an accusation to him of lying.",
+    "r": "She made an accusation against him of lying.",
+    "why": "We make an accusation against someone, not to them."
+   },
+   {
+    "w": "He faced accusations for stealing money.",
+    "r": "He faced accusations of stealing money.",
+    "why": "The wrongdoing after accusation is introduced by of."
+   }
+  ],
+  "u": "An accusation is a statement that someone did something wrong, whether or not it is proven. Use accusation against a person and accusation of a crime or fault. Allegation sounds more formal and legal, while charge is an official accusation by police or a court. Common verbs are make, deny, face and level."
+ },
+ "adoption": {
+  "mis": [
+   {
+    "w": "The adoption new software took months.",
+    "r": "The adoption of the new software took months.",
+    "why": "Adoption needs of before the thing being adopted."
+   },
+   {
+    "w": "The company adoptioned a new policy.",
+    "r": "The company adopted a new policy.",
+    "why": "Adoption is a noun; the verb form is adopt."
+   }
+  ],
+  "u": "In this sense adoption means starting to use a new idea, method or product, and it is common in business and technology writing. Pair it with of, as in the adoption of cloud tools. Uptake is a close informal alternative. Be aware that adoption also means legally taking a child into your family, so context decides the meaning."
+ },
+ "bitter": {
+  "mis": [
+   {
+    "w": "He is still bitter with losing his job.",
+    "r": "He is still bitter about losing his job.",
+    "why": "Bitter takes about before the cause of resentment."
+   },
+   {
+    "w": "It was a very bitterly dispute.",
+    "r": "It was a very bitter dispute.",
+    "why": "Before a noun you need the adjective bitter, not the adverb."
+   }
+  ],
+  "u": "Beyond taste, bitter describes people who feel angry and hurt because they were treated unfairly, often for a long time. It also describes conflicts that are fierce and full of hatred, like a bitter divorce. Resentful focuses on the feeling inside, while acrimonious describes the angry words exchanged. Use bitter about something and bitter toward someone."
+ },
+ "casino": {
+  "mis": [
+   {
+    "w": "We played in casino last night.",
+    "r": "We played at the casino last night.",
+    "why": "Casino is countable, so it needs an article, and at is the usual preposition."
+   },
+   {
+    "w": "He won much money on the casino.",
+    "r": "He won a lot of money at the casino.",
+    "why": "Use at for the place, and a lot of sounds natural in positive sentences."
+   }
+  ],
+  "u": "A casino is a building or company where people gamble on games such as poker, roulette and slot machines. The industry prefers the softer word gaming to gambling. Casinos are often part of a hotel or resort, so casino resort is common. In Italian the word once meant a small house, and that sense is now rare."
+ },
+ "chaos": {
+  "mis": [
+   {
+    "w": "There was a chaos at the station.",
+    "r": "There was chaos at the station.",
+    "why": "Chaos is uncountable, so it does not take a or an."
+   },
+   {
+    "w": "The meeting was very chaos.",
+    "r": "The meeting was very chaotic.",
+    "why": "After very you need the adjective chaotic, not the noun."
+   }
+  ],
+  "u": "Chaos means a complete lack of order, where nobody seems to be in control. It is uncountable and often appears with verbs like cause, create and descend into. The adjective is chaotic. Pandemonium adds noise and panic, and mayhem suggests violence or damage. Note the pronunciation: the ch sounds like k."
+ },
+ "coalition": {
+  "mis": [
+   {
+    "w": "The two parties formed a coalition together with each other.",
+    "r": "The two parties formed a coalition.",
+    "why": "Coalition already means joining together, so together with each other is redundant."
+   },
+   {
+    "w": "A coalition from charities asked for more funding.",
+    "r": "A coalition of charities asked for more funding.",
+    "why": "The members of a coalition are introduced with of."
+   }
+  ],
+  "u": "A coalition is a temporary union of groups that keep their own identity but work toward a shared goal. In politics it often means parties sharing power after no one wins a majority. Alliance sounds more lasting and is common for countries. You form, build or lead a coalition, and it can collapse or break up."
+ },
+ "congressional": {
+  "mis": [
+   {
+    "w": "The plan needs congress approval.",
+    "r": "The plan needs congressional approval.",
+    "why": "Before approval, use the adjective congressional rather than the noun congress."
+   },
+   {
+    "w": "He gave evidence at a congressional hearing to the bank.",
+    "r": "He gave evidence at a congressional hearing on the bank.",
+    "why": "A hearing about a topic takes on or into, not to."
+   }
+  ],
+  "u": "Congressional almost always refers to the United States Congress, so it is typical of American news about laws, budgets and investigations. It is used only before a noun, as in a congressional report. For other countries, parliamentary or legislative is usually the natural choice. It is often written in lowercase even when Congress has a capital letter."
+ },
+ "conversion": {
+  "mis": [
+   {
+    "w": "The conversion of the barn to a house cost a lot.",
+    "r": "The conversion of the barn into a house cost a lot.",
+    "why": "The usual pattern is conversion of something into something else."
+   },
+   {
+    "w": "They plan to conversion the office into flats.",
+    "r": "They plan to convert the office into flats.",
+    "why": "After to you need the verb convert, not the noun."
+   }
+  ],
+  "u": "Conversion stresses a change of form or purpose while the thing stays recognisable, like turning a garage into a bedroom or dollars into euros. Transformation suggests a deeper, more dramatic change. In marketing, conversion means a visitor taking a desired action, so conversion rate is common online. Religious conversion is another frequent use."
+ },
+ "delegation": {
+  "mis": [
+   {
+    "w": "A delegation of officials are visiting the factory today.",
+    "r": "A delegation of officials is visiting the factory today.",
+    "why": "The subject is delegation, so a singular verb is standard, especially in American English."
+   },
+   {
+    "w": "The minister led a delegate to Tokyo.",
+    "r": "The minister led a delegation to Tokyo.",
+    "why": "A delegate is one person; the group is a delegation."
+   }
+  ],
+  "u": "A delegation is a group chosen to represent a country, company or organisation, usually at talks, visits or conferences. Each member is a delegate. You send, lead or receive a delegation, and it travels to a place. Do not confuse it with the other meaning, giving tasks to someone else, as in delegation of authority."
+ },
+ "doctrine": {
+  "mis": [
+   {
+    "w": "They believe on the doctrine of free trade.",
+    "r": "They believe in the doctrine of free trade.",
+    "why": "The verb believe takes in before an idea or principle."
+   },
+   {
+    "w": "Many people still follow this doctrines.",
+    "r": "Many people still follow this doctrine.",
+    "why": "This goes with a singular noun; use these with doctrines."
+   }
+  ],
+  "u": "A doctrine is a set of beliefs taught and accepted by a group, such as a church, army, political party or court of law. It sounds formal and official. Dogma is stronger and suggests beliefs that must not be questioned, while philosophy is broader and more personal. In foreign policy, a doctrine is often named after a leader."
+ },
+ "echo": {
+  "mis": [
+   {
+    "w": "We heard our echos in the cave.",
+    "r": "We heard our echoes in the cave.",
+    "why": "The plural of echo is spelled echoes."
+   },
+   {
+    "w": "His speech was an echo from the earlier report.",
+    "r": "His speech was an echo of the earlier report.",
+    "why": "An echo of something is the usual pattern for a repeated idea."
+   }
+  ],
+  "u": "Literally, an echo is a sound that bounces back from a wall or mountain. Figuratively, it is an idea, style or feeling that repeats or reminds you of something earlier, as in echoes of the 1970s. Reverberation is more technical and refers to sound only. The verb echo is also very common in news: the minister echoed these concerns."
+ },
+ "electoral": {
+  "mis": [
+   {
+    "w": "The party won a big election victory and electoral.",
+    "r": "The party won a big electoral victory.",
+    "why": "Electoral is an adjective that goes before the noun it describes."
+   },
+   {
+    "w": "Electoral is held every four years.",
+    "r": "The election is held every four years.",
+    "why": "Electoral is only an adjective; the event itself is an election."
+   }
+  ],
+  "u": "Electoral describes things connected with elections and voting systems, like reform, law, fraud or success. It almost always comes before a noun. Election is the noun, and it can also work as a modifier, as in election day, but electoral sounds more formal and institutional. In the US, the Electoral College chooses the president."
+ },
+ "exclusion": {
+  "mis": [
+   {
+    "w": "They complained about the exclusion of women of the club.",
+    "r": "They complained about the exclusion of women from the club.",
+    "why": "You are excluded from a group or place, so use from."
+   },
+   {
+    "w": "She felt excluding from the team.",
+    "r": "She felt excluded from the team.",
+    "why": "To describe how someone feels, use the past participle excluded."
+   }
+  ],
+  "u": "Exclusion is the act or state of being kept out of something, from a group to a contract. In social policy, social exclusion means people cut off from work, services or community life. In insurance, exclusions are things a policy does not cover. The phrase to the exclusion of means focusing on one thing so much that others are ignored."
+ },
+ "faction": {
+  "mis": [
+   {
+    "w": "There are two factions inside of the party.",
+    "r": "There are two factions within the party.",
+    "why": "Within is the natural choice for groups inside an organisation; inside of is informal."
+   },
+   {
+    "w": "The book is based on faction events.",
+    "r": "The book is based on factual events.",
+    "why": "Faction is a noun for a group; the adjective meaning based on facts is factual."
+   }
+  ],
+  "u": "A faction is a smaller group inside a party, government or organisation that disagrees with the rest and pushes its own views. The word usually suggests conflict or division, so it sounds more negative than wing or camp. Warring factions implies open fighting. The adjective factional often appears in phrases like factional disputes."
+ },
+ "frustration": {
+  "mis": [
+   {
+    "w": "I felt a lot of frustrations about the delay.",
+    "r": "I felt a lot of frustration about the delay.",
+    "why": "As a feeling, frustration is usually uncountable."
+   },
+   {
+    "w": "He shouted of frustration.",
+    "r": "He shouted in frustration.",
+    "why": "The fixed phrase for an action caused by this feeling is in frustration."
+   }
+  ],
+  "u": "Frustration is the annoyed, helpless feeling you get when something keeps stopping you from reaching a goal. Use frustration with or at a situation or person, and do something in frustration. Annoyance is milder and can come from small things, while exasperation suggests your patience is almost gone. The countable plural frustrations means specific causes."
+ },
+ "hostile": {
+  "mis": [
+   {
+    "w": "The board was hostile with the proposal.",
+    "r": "The board was hostile to the proposal.",
+    "why": "Hostile takes to or toward before the thing opposed."
+   },
+   {
+    "w": "They acted hostile against the new manager.",
+    "r": "They acted with hostility toward the new manager.",
+    "why": "The noun hostility fits after with, and toward is the natural preposition."
+   }
+  ],
+  "u": "Hostile describes people, reactions or places that are unfriendly and ready to fight or oppose. In business, a hostile takeover is a purchase the target company's board does not want. Aggressive focuses on actions, while hostile can describe attitude alone. A hostile environment can also mean harsh physical conditions, like deserts or deep space."
+ },
+ "imminent": {
+  "mis": [
+   {
+    "w": "The storm is imminent to arrive.",
+    "r": "The storm is about to arrive.",
+    "why": "Imminent is not followed by an infinitive; use about to for that idea."
+   },
+   {
+    "w": "The minister is an eminent danger to the economy.",
+    "r": "The minister poses an imminent danger to the economy.",
+    "why": "Eminent means famous; imminent means about to happen."
+   }
+  ],
+  "u": "Imminent means something, usually unpleasant or important, is going to happen very soon. It is common with danger, threat, attack and collapse, but can also describe news, as in an imminent announcement. Impending is similar but less urgent, and looming adds a sense of fear. Do not confuse it with eminent, which means respected and well known."
+ },
+ "insider": {
+  "mis": [
+   {
+    "w": "An inside revealed the details to reporters.",
+    "r": "An insider revealed the details to reporters.",
+    "why": "The person is an insider; inside is an adverb, preposition or noun for the inner part."
+   },
+   {
+    "w": "He was jailed for insider trade.",
+    "r": "He was jailed for insider trading.",
+    "why": "The fixed term for the crime is insider trading."
+   }
+  ],
+  "u": "An insider is someone inside a group, company or field who knows things outsiders do not. News reports often quote anonymous insiders as sources. In finance, insider trading means illegally using secret company information to buy or sell shares. The opposite is outsider, and an insider's view means a picture of how things really work."
+ },
+ "laser": {
+  "mis": [
+   {
+    "w": "The doctor used a lazer to remove the mark.",
+    "r": "The doctor used a laser to remove the mark.",
+    "why": "The correct spelling is laser, from an acronym."
+   },
+   {
+    "w": "She had a laser on her eyes last year.",
+    "r": "She had laser surgery on her eyes last year.",
+    "why": "The treatment is laser surgery; a laser is the device itself."
+   }
+  ],
+  "u": "Laser began as an acronym for light amplification by stimulated emission of radiation, but it is now written in lowercase as an ordinary noun. It often works as a modifier, as in laser printer or laser surgery. Laser-focused is a popular informal expression for intense concentration. The plural is lasers."
+ },
+ "municipal": {
+  "mis": [
+   {
+    "w": "He works for the municipality council.",
+    "r": "He works for the municipal council.",
+    "why": "Before council, use the adjective municipal, not the noun municipality."
+   },
+   {
+    "w": "The library is very municipal.",
+    "r": "The library is run by the city.",
+    "why": "Municipal is a classifying adjective, so it is not used with very or after be in this way."
+   }
+  ],
+  "u": "Municipal describes things run by or belonging to a town or city government, such as libraries, pools, elections and bonds. It sounds official and is common in news and public documents. In daily speech people often say city or local instead. It is a classifying adjective, so it normally goes before a noun and has no comparative form."
+ },
+ "notable": {
+  "mis": [
+   {
+    "w": "The town is notable of its old bridge.",
+    "r": "The town is notable for its old bridge.",
+    "why": "Notable takes for before the reason something is known."
+   },
+   {
+    "w": "It is notable that sales rose, notably.",
+    "r": "It is notable that sales rose.",
+    "why": "Using both notable and notably repeats the same idea."
+   }
+  ],
+  "u": "Notable means worth noticing because it is important, unusual or impressive. It is slightly formal and common in reports, as in a notable exception or a notable increase. Remarkable is more emotional and suggests surprise. Notable can also be a noun for an important person, though notable figure is more common. The adverb notably often introduces an example."
+ },
+ "obstacle": {
+  "mis": [
+   {
+    "w": "Money is the main obstacle for success.",
+    "r": "Money is the main obstacle to success.",
+    "why": "The standard preposition after obstacle is to."
+   },
+   {
+    "w": "We need to overcome many obstacle.",
+    "r": "We need to overcome many obstacles.",
+    "why": "Obstacle is countable, so after many it must be plural."
+   }
+  ],
+  "u": "An obstacle is anything, physical or abstract, that blocks progress, from a fallen tree to a lack of money. You face, meet, overcome or remove obstacles. Hurdle suggests a problem that can be jumped over with effort, while barrier often feels more permanent. Use obstacle to something, often followed by a noun or a gerund."
+ },
+ "provincial": {
+  "mis": [
+   {
+    "w": "The province government approved the plan.",
+    "r": "The provincial government approved the plan.",
+    "why": "Before government, use the adjective provincial, not the noun province."
+   },
+   {
+    "w": "He moved to a provincial in the north.",
+    "r": "He moved to a province in the north.",
+    "why": "Provincial is the adjective; the area itself is a province."
+   }
+  ],
+  "u": "Provincial refers to a province or to regions outside the capital, as in provincial authorities or a provincial hospital. Be careful: when describing people or tastes, it can sound negative, meaning narrow-minded or unsophisticated. Regional is a safer neutral choice when you only mean location. In Canada and China, provincial is the normal official term."
+ },
+ "reconstruction": {
+  "mis": [
+   {
+    "w": "The reconstruction for the bridge took two years.",
+    "r": "The reconstruction of the bridge took two years.",
+    "why": "The thing being rebuilt follows of."
+   },
+   {
+    "w": "The city was reconstruction after the war.",
+    "r": "The city was reconstructed after the war.",
+    "why": "In a passive sentence you need the past participle reconstructed."
+   }
+  ],
+  "u": "Reconstruction means building something again after it has been damaged or destroyed, and it often refers to whole cities, economies or countries after a war or disaster. It can also mean recreating past events from evidence, as in a crime reconstruction. Renovation is smaller and improves something old, while restoration aims to return it to its original state."
+ },
+ "regulator": {
+  "mis": [
+   {
+    "w": "The regulator fined to the bank.",
+    "r": "The regulator fined the bank.",
+    "why": "Fine is transitive and takes a direct object without to."
+   },
+   {
+    "w": "The regulators has approved the deal.",
+    "r": "The regulators have approved the deal.",
+    "why": "Regulators is plural, so the verb must be have."
+   }
+  ],
+  "u": "A regulator is an official body that sets and enforces rules for an industry, such as banking, energy or telecoms. News stories often call it a watchdog, especially when it protects consumers. Regulators approve, fine, investigate and warn companies. In technical contexts, a regulator can also be a device that controls pressure or temperature."
+ },
+ "sacrifice": {
+  "mis": [
+   {
+    "w": "She did many sacrifices for her children.",
+    "r": "She made many sacrifices for her children.",
+    "why": "The verb that collocates with sacrifice is make, not do."
+   },
+   {
+    "w": "He gave up his weekends as a sacrifice to the business.",
+    "r": "He gave up his weekends as a sacrifice for the business.",
+    "why": "You make a sacrifice for a goal or person you want to help."
+   }
+  ],
+  "u": "In everyday English, a sacrifice is something valuable you choose to give up, such as time, money or comfort, to achieve something more important. We usually make sacrifices for someone or something. The ultimate sacrifice means dying for a cause. In religious contexts, a sacrifice is an offering to a god, which is the older meaning."
+ },
+ "secular": {
+  "mis": [
+   {
+    "w": "He attends a secularly school.",
+    "r": "He attends a secular school.",
+    "why": "Before a noun you need the adjective secular, not the adverb."
+   },
+   {
+    "w": "She is secular person who never goes to church.",
+    "r": "She is a secular person who never goes to church.",
+    "why": "A singular countable noun like person needs an article."
+   }
+  ],
+  "u": "Secular describes things not connected with religion, such as a state, school, law or holiday. A secular state keeps government and religion separate, but it does not necessarily oppose religion. Atheist is about personal belief, while secular is about institutions and public life. In economics, a secular trend is a long-term one, which is a separate meaning."
+ },
+ "senator": {
+  "mis": [
+   {
+    "w": "She is a senator of California.",
+    "r": "She is a senator from California.",
+    "why": "American English says a senator from a state."
+   },
+   {
+    "w": "The senators voted at the bill.",
+    "r": "The senators voted on the bill.",
+    "why": "You vote on a proposal or law."
+   }
+  ],
+  "u": "A senator is a member of a senate, the upper house of a parliament in countries such as the United States, Australia and Italy. Each US state has two senators, who serve six-year terms. Before a name it is capitalised, as in Senator Lee. Lawmaker is a broader word that also covers members of the lower house."
+ },
+ "succession": {
+  "mis": [
+   {
+    "w": "He won three titles in a succession.",
+    "r": "He won three titles in succession.",
+    "why": "The fixed phrase in succession takes no article."
+   },
+   {
+    "w": "The company has no plan for successful when the director leaves.",
+    "r": "The company has no plan for succession when the director leaves.",
+    "why": "Successful is an adjective about achievement; succession is taking over a role."
+   }
+  ],
+  "u": "Succession means one person taking over a role or position after another, such as a monarch, chief executive or family business owner. Succession planning is a common business term for preparing future leaders. The word also means a series of similar things, as in a succession of failures. Do not confuse it with success, which means achievement."
+ },
+ "transparent": {
+  "mis": [
+   {
+    "w": "The company should be transparent on its fees.",
+    "r": "The company should be transparent about its fees.",
+    "why": "Transparent takes about before the subject being made clear."
+   },
+   {
+    "w": "We value transparent in all our work.",
+    "r": "We value transparency in all our work.",
+    "why": "After value you need the noun transparency."
+   }
+  ],
+  "u": "In business and politics, transparent means open about decisions, costs and processes so others can see and check them. It is a positive word in corporate and government communication. Frank and candid describe how a person speaks, while transparent usually describes systems and organisations. Its literal meaning is see-through, like glass, and a transparent lie is one that is obvious."
+ },
+ "tribal": {
+  "mis": [
+   {
+    "w": "The tribe leaders met the minister.",
+    "r": "The tribal leaders met the minister.",
+    "why": "Before leaders, the adjective tribal is the natural form."
+   },
+   {
+    "w": "He studied tribal customs of the region.",
+    "r": "He studied the tribal customs of the region.",
+    "why": "Customs made specific by of the region need the."
+   }
+  ],
+  "u": "Tribal describes things that belong to or relate to a tribe, such as land, leaders, customs or art. In the US, tribal is the standard legal term for Native American nations and governments. Used about modern politics or sports fans, it suggests strong group loyalty and hostility to outsiders. Use it respectfully, as some readers find it stereotyping."
+ },
+ "tribunal": {
+  "mis": [
+   {
+    "w": "She brought her case in an employment tribunal.",
+    "r": "She brought her case before an employment tribunal.",
+    "why": "A case is brought before or taken to a tribunal."
+   },
+   {
+    "w": "The tribunal decided in favour to the worker.",
+    "r": "The tribunal decided in favour of the worker.",
+    "why": "The fixed phrase is in favour of."
+   }
+  ],
+  "u": "A tribunal is a body with the power to judge a particular type of dispute, such as employment, tax or immigration cases. It is usually less formal than a full court. International tribunals deal with war crimes. In British English, employment tribunal is a common phrase for workplace disputes, while American English often uses board or commission."
+ },
+ "triumph": {
+  "mis": [
+   {
+    "w": "It was a triumphant for the team.",
+    "r": "It was a triumph for the team.",
+    "why": "After a you need the noun triumph; triumphant is an adjective."
+   },
+   {
+    "w": "Their win was a triumph against cancer.",
+    "r": "Their win was a triumph over cancer.",
+    "why": "You have a triumph over a difficulty or opponent."
+   }
+  ],
+  "u": "A triumph is a great victory or success, often one that brings strong pride or joy. It sounds more emotional and dramatic than success. A triumph over something means beating a difficulty or enemy. A triumph of something means an excellent example of it, as in a triumph of engineering. The adjective is triumphant."
+ },
+ "abdomen": {
+  "mis": [
+   {
+    "w": "I have a pain on my abdomen.",
+    "r": "I have a pain in my abdomen.",
+    "why": "Pain inside a body part takes in, not on."
+   },
+   {
+    "w": "The doctor examined his abdomens.",
+    "r": "The doctor examined his abdomen.",
+    "why": "Each person has one abdomen, so the singular is used."
+   }
+  ],
+  "u": "Abdomen is the formal, medical word for the part of the body between the chest and the hips, which contains the stomach and intestines. Doctors and nurses use it, while most people simply say stomach or belly, and children say tummy. The adjective abdominal is common in phrases like abdominal pain. In insects, the abdomen is the rear section."
+ },
+ "bagasse": {
+  "mis": [
+   {
+    "w": "The mill produces many bagasses every day.",
+    "r": "The mill produces a lot of bagasse every day.",
+    "why": "Bagasse is an uncountable mass noun, so it has no plural and uses a lot of."
+   },
+   {
+    "w": "Bagasse is made of sugar after cooking.",
+    "r": "Bagasse is left over after juice is extracted from sugar cane.",
+    "why": "Bagasse is the fibrous waste, not a product made from sugar."
+   }
+  ],
+  "u": "Bagasse is the dry, fibrous material left after sugar cane or a similar plant has been crushed to extract its juice. It is a technical word used in agriculture, energy and packaging. Sugar mills often burn it as fuel, and it is also turned into paper, boards and disposable food containers marketed as eco-friendly. It is uncountable."
+ },
+ "grenade": {
+  "mis": [
+   {
+    "w": "The soldier threw a grenade to the enemy trench.",
+    "r": "The soldier threw a grenade into the enemy trench.",
+    "why": "When something lands inside a space, use into."
+   },
+   {
+    "w": "Police fired a grenade of smoke.",
+    "r": "Police fired a smoke grenade.",
+    "why": "The type of grenade comes before the noun, as in smoke grenade."
+   }
+  ],
+  "u": "A grenade is a small explosive device that is thrown by hand or fired from a launcher. Military and news reports often specify the type, such as hand, smoke or stun grenade. Bomb is a broader word for any explosive device. You throw, lob or detonate a grenade, and pulling the pin arms it."
+ },
+ "massif": {
+  "mis": [
+   {
+    "w": "They climbed the massive in the Alps.",
+    "r": "They climbed the massif in the Alps.",
+    "why": "Massive is an adjective meaning very large; massif is the geological noun."
+   },
+   {
+    "w": "The massif are very old.",
+    "r": "The massif is very old.",
+    "why": "A single massif takes a singular verb."
+   }
+  ],
+  "u": "A massif is a compact group of mountains or a large block of the earth's crust that stands out from the land around it. It is a technical word from geology and geography, borrowed from French, and is often part of a proper name. Range suggests a long chain of mountains, while a massif is more like a solid cluster."
+ },
+ "panorama": {
+  "mis": [
+   {
+    "w": "From the hill there is a panorama on the whole city.",
+    "r": "From the hill there is a panorama of the whole city.",
+    "why": "The place you see is introduced with of."
+   },
+   {
+    "w": "The view was very panorama.",
+    "r": "The view was very panoramic.",
+    "why": "After very you need the adjective panoramic."
+   }
+  ],
+  "u": "A panorama is a wide, uninterrupted view of a large area, often from a high point. It can also mean a broad survey of a subject, as in a panorama of modern art. View is the everyday word, and vista suggests a long, beautiful view framed by surroundings. In photography, a panorama is a very wide image made from several shots."
+ },
+ "preeclampsia": {
+  "mis": [
+   {
+    "w": "She got a preeclampsia during her second pregnancy.",
+    "r": "She developed preeclampsia during her second pregnancy.",
+    "why": "Preeclampsia is an uncountable condition, and develop is the natural verb."
+   },
+   {
+    "w": "Preeclampsia happens before 20 weeks of pregnancy.",
+    "r": "Preeclampsia usually appears after 20 weeks of pregnancy.",
+    "why": "The condition is defined by onset after the twentieth week."
+   }
+  ],
+  "u": "Preeclampsia is a medical term for a serious condition in pregnancy, marked by high blood pressure and signs of organ strain, such as protein in the urine. British English often spells it pre-eclampsia. Patients are diagnosed with it or develop it. Without care it can lead to eclampsia, which involves seizures. Toxemia is an older name."
+ },
+ "satrap": {
+  "mis": [
+   {
+    "w": "The king made him satrap for Lydia.",
+    "r": "The king made him satrap of Lydia.",
+    "why": "The province a satrap governs follows of."
+   },
+   {
+    "w": "The satrapy ruled the province harshly.",
+    "r": "The satrap ruled the province harshly.",
+    "why": "The satrap is the governor; the satrapy is the province itself."
+   }
+  ],
+  "u": "A satrap was a governor of a province in the ancient Persian Empire, and the word appears mainly in history books. The province itself was a satrapy. In modern writing it is sometimes used disapprovingly for a local ruler or official who serves a more powerful leader. Governor is the neutral everyday equivalent."
+ },
+ "suffix": {
+  "mis": [
+   {
+    "w": "Happy becomes happiness when you add the prefix -ness.",
+    "r": "Happy becomes happiness when you add the suffix -ness.",
+    "why": "A prefix goes at the start of a word; a suffix goes at the end."
+   },
+   {
+    "w": "You add a suffix in the word to make a noun.",
+    "r": "You add a suffix to the word to make a noun.",
+    "why": "You add something to a word, not in it."
+   }
+  ],
+  "u": "A suffix is a letter or group of letters added to the end of a word to make a new word or change its grammar, like -ful in hopeful or -ed in played. Affix is the general term that covers both prefixes and suffixes. Learning common suffixes helps you guess the part of speech of unfamiliar words."
+ },
+ "vasoconstriction": {
+  "mis": [
+   {
+    "w": "Cold weather causes vasodilation in the fingers.",
+    "r": "Cold weather causes vasoconstriction in the fingers.",
+    "why": "Vasodilation is widening; cold makes vessels narrow, which is vasoconstriction."
+   },
+   {
+    "w": "The drug vasoconstrictions the blood vessels.",
+    "r": "The drug constricts the blood vessels.",
+    "why": "Vasoconstriction is a noun; use the verb constrict for the action."
+   }
+  ],
+  "u": "Vasoconstriction is the medical term for the narrowing of blood vessels, which raises blood pressure and reduces blood flow to an area. It is used in physiology and pharmacology, for example when describing the effects of cold, caffeine or some drugs. Its opposite is vasodilation. In everyday speech people say the blood vessels tighten or narrow."
+ },
+ "accident": {
+  "mis": [
+   {
+    "w": "I broke the vase by an accident.",
+    "r": "I broke the vase by accident.",
+    "why": "The fixed phrase by accident has no article."
+   },
+   {
+    "w": "He made an accident on the motorway.",
+    "r": "He had an accident on the motorway.",
+    "why": "In English you have or are in an accident, not make one."
+   }
+  ],
+  "u": "An accident is an unplanned event that causes damage or injury, especially on the road or at work. We have, are in or are involved in an accident. By accident means without intending to, and its opposite is on purpose. Crash and collision are more specific to vehicles, while mishap suggests a small, minor accident."
+ },
+ "adsorption": {
+  "mis": [
+   {
+    "w": "A sponge works by adsorption of water into its holes.",
+    "r": "A sponge works by absorption of water into its holes.",
+    "why": "Absorption means taking a substance inside; adsorption means sticking to a surface."
+   },
+   {
+    "w": "The gas adsorption in the carbon surface.",
+    "r": "The gas is adsorbed onto the carbon surface.",
+    "why": "Adsorption is a noun; the verb is adsorb, and the usual preposition is onto."
+   }
+  ],
+  "u": "Adsorption is a scientific term for molecules of a gas or liquid sticking to the surface of a solid and forming a thin layer. It is essential in chemistry, filtration and industry, for example in activated carbon filters. Learners often confuse it with absorption, where a substance soaks into the whole material. Sorption covers both processes."
+ },
+ "allergen": {
+  "mis": [
+   {
+    "w": "Peanuts are a common allergy for children.",
+    "r": "Peanuts are a common allergen for children.",
+    "why": "An allergy is the reaction; an allergen is the substance that causes it."
+   },
+   {
+    "w": "This product contains allergen.",
+    "r": "This product contains allergens.",
+    "why": "Allergen is countable, so it needs a plural or an article."
+   }
+  ],
+  "u": "An allergen is any substance, such as pollen, dust mites, nuts or pet hair, that causes an allergic reaction in some people. It is common on food labels, which list allergens in bold. Keep the word family clear: allergen is the cause, allergy is the condition, and allergic is the adjective. Irritant is broader and can affect anyone."
+ },
+ "ambulance": {
+  "mis": [
+   {
+    "w": "He was taken to hospital by an ambulance.",
+    "r": "He was taken to hospital by ambulance.",
+    "why": "After by for means of transport, no article is used."
+   },
+   {
+    "w": "Quick, call ambulance!",
+    "r": "Quick, call an ambulance!",
+    "why": "Ambulance is countable, so it needs an article."
+   }
+  ],
+  "u": "An ambulance is a vehicle that carries sick or injured people to hospital, staffed by paramedics. You call or send for an ambulance, and patients are taken to hospital by ambulance or in an ambulance. In British English the ambulance service is the public organisation. Ambulance chaser is an insulting term for a lawyer seeking accident victims."
+ },
+ "angioedema": {
+  "mis": [
+   {
+    "w": "She had an angioedema after eating shrimp.",
+    "r": "She had angioedema after eating shrimp.",
+    "why": "As a medical condition, angioedema is normally uncountable."
+   },
+   {
+    "w": "Angioedema is a swelling on the surface of the skin.",
+    "r": "Angioedema is swelling in the deeper layers of the skin.",
+    "why": "Surface swelling is hives; angioedema affects deeper tissue."
+   }
+  ],
+  "u": "Angioedema is a medical term for rapid swelling under the skin, often around the eyes, lips, tongue or throat. It can be allergic, caused by medicines, or hereditary. It often appears together with hives, which affect the skin surface. Swelling of the throat is an emergency because it can block breathing. British English spells it angioedema too, sometimes angio-oedema."
+ }
+}
