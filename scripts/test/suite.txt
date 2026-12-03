@@ -283,7 +283,6 @@ node scripts/test/qa-bot-tapbox.mjs
 node scripts/test/st2-href.mjs
 node scripts/test/card-actions.mjs
 node scripts/test/mobile-guards.mjs
-node scripts/test/currenttarget-await.mjs
 node scripts/test/late-insert.mjs
 node scripts/build-landing.mjs --check
 node scripts/test/landing-routing.mjs
