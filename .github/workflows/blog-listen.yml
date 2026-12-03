@@ -16,7 +16,7 @@ on:
   schedule:
     - cron: '23 */6 * * *'   # bài hẹn giờ vừa đăng; không còn gì → chỉ job plan (~2 phút)
 permissions: { contents: read }
-concurrency: { group: "blog-listen-${{ inputs.lang || 'all' }}", cancel-in-progress: false }
+concurrency: { group: blog-listen, cancel-in-progress: false }   # một lượt một lúc: hai lượt song song sẽ dựng trùng cùng bài
 env: { QUEUE: "${{ inputs.lang || '' }}", SLUGS: "${{ inputs.slugs || '' }}" }
 jobs:
   plan:
