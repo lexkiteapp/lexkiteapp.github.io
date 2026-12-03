@@ -1,5 +1,7 @@
 # Clip Meta Muse → đăng tự động (bán tự động)
 
+> TL;DR: chủ tạo clip trong app Meta AI và thả `<lang>-<chủ đề>.mp4` + `.txt` vào `lexkite-shorts/inbox/`; `muse-intake.yml` chấm QC ≥95 (định dạng, trùng, metadata, chính sách, nhãn AI), đạt thì vào kho shorts và autopilot tự đăng, không đạt thì vào `inbox/_rejected/` kèm lý do.
+
 Trạng thái: tự duyệt 03/12/2026 (phiên điều phối giao, chủ đã duyệt hướng). Code: `scripts/video/muse/intake.py`, `.github/workflows/muse-intake.yml`, test `scripts/test/muse-intake.py`.
 
 ## 1. Vì sao bán tự động
