@@ -48,7 +48,11 @@ try {
   ok(/branches:\s*\[\s*main\s*\]/.test(y) && /schedule:/.test(y), 'code-mirror.yml: chạy khi đẩy main + hằng ngày');
   ok(/concurrency:\s*{\s*group:\s*code-mirror/.test(y), 'code-mirror.yml: gộp lượt đẩy dồn dập (1 chạy + 1 chờ)');
   ok(y.includes('scripts/ops/flag.mjs backup_code') && /failure\(\)/.test(y), 'code-mirror.yml: bước failure() đặt cờ backup_code');
-  ok(/MIRROR_GIT_URL/.test(y) && !/echo[^\n]*\$\{?MIRROR_GIT_URL/.test(y), 'code-mirror.yml: gương git ngoài tuỳ chọn, không in URL');
+  ok(/gitlab-mirror\.mjs/.test(y) && y.indexOf('gitlab-mirror.mjs') < y.indexOf('ledger-push.mjs') && !/if:[^\n]*!= 'push'[^\n]*\n[^\n]*GITLAB/.test(y), 'code-mirror.yml: gương GitLab chạy MỌI lượt (cả push), trước khi ghi sổ');
+  { const { authEnv, projectUrl, needsFullHistory } = await import('../ops/gitlab-mirror.mjs'), e = authEnv('glpat-SECRET');
+    ok(!Object.values(e).some(v => v.includes('glpat-SECRET')) && /^Authorization: Basic /.test(e.GIT_CONFIG_VALUE_0) && e.GIT_CONFIG_KEY_0 === 'http.https://gitlab.com/.extraheader', 'gitlab-mirror: token chỉ trong header Basic qua biến môi trường, không lộ nguyên văn');
+    ok(projectUrl('lk') === 'https://gitlab.com/lk/lexkite-mirror.git' && !projectUrl('lk').includes('@'), 'gitlab-mirror: URL không chứa token');
+    ok(needsFullHistory('! [remote rejected] main -> main (shallow update not allowed)') && !needsFullHistory('HTTP 403'), 'gitlab-mirror: nhận diện lỗi đẩy nông → lấy đủ lịch sử'); }
   ok(/'code-inc'/.test(fs.readFileSync('scripts/ops/fetch-backup.mjs', 'utf8')), 'fetch-backup.mjs: tải được bản code-inc');
 } finally { fs.rmSync(T, { recursive: true, force: true, maxRetries: 10, retryDelay: 200 }); }
 console.log(bad ? `✗ code-mirror: ${bad}/${n} lỗi` : `✓ code-mirror: ${n} kiểm tra`);
