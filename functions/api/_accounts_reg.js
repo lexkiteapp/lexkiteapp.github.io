@@ -249,6 +249,19 @@ export const ROWS = [
   "note": "Tạo 3/11/2026. Xoay vòng: tạo token mới cùng scope → cập nhật secret → xóa token cũ."
  },
  {
+  "id": "git-mirror",
+  "service": "Gương git ngoài GitHub (GitLab/Codeberg miễn phí) – sao lưu mã nguồn",
+  "account": "GitLab hoặc Codeberg (owner) – chưa tạo",
+  "store": "github",
+  "names": [
+   "MIRROR_GIT_URL"
+  ],
+  "scope": "write_repository trên 1 repo private lexkite-mirror – code-mirror.yml đẩy main hằng ngày (docs/BACKUP.md §3); thiếu secret → bước tự bỏ qua",
+  "manage": "https://gitlab.com/-/user_settings/personal_access_tokens",
+  "expires": "",
+  "note": "Tuỳ chọn. Dạng URL (có token) ở docs/BACKUP.md §3. Xoay vòng hằng năm."
+ },
+ {
   "id": "gh-deploy-keys",
   "service": "Khóa deploy kho media (CI)",
   "account": "GitHub · lexkiteapp",

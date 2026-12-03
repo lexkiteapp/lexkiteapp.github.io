@@ -1,0 +1,58 @@
+// 🎧 "Nghe bài viết" (blog) – kiểm không cần mạng/mô hình: chia câu + khóa, chọn khối trên trang build thật, gọt lặng/fade,
+// nút + loader chỉ ở bài có tiếng (0 byte bài khác), nhãn đủ 15 ngôn ngữ, CSP cho Release, trình phát không bao giờ dùng giọng máy mặc định.
+// e2e có tiếng thật (WebKit/iPhone/Pixel): scripts/test/blog-listen-e2e.mjs trong blog-listen.yml. Chạy: node scripts/test/blog-listen.mjs
+import fs from 'node:fs'; import vm from 'node:vm'; import assert from 'node:assert/strict';
+import { sentences, key, norm, textHash, listenOf, labels, I18N, SEL, PILOT, LISTEN_LOADER, audioUrl, jsonPath } from '../blog-listen/lib.mjs';
+import { blocksOfHtml, trimPcm } from '../blog-listen/render.mjs';
+import { SR } from '../word-audio/kokoro.mjs';
+
+// chia câu: vị trí ký tự trên chữ đã chuẩn hoá, câu dài cắt ≤ 280
+const t = 'Hello   there. Is it "OK"? Yes… fine';
+assert.deepEqual(sentences(t).map(([a, b]) => norm(t).slice(a, b)), ['Hello there.', 'Is it "OK"?', 'Yes…', 'fine']);
+const long = ('word '.repeat(120) + 'end.').trim();
+assert.ok(sentences(long).every(([a, b]) => b - a <= 280) && sentences(long).length >= 2, 'câu dài phải cắt ≤ 280 ký tự');
+assert.equal(key(' A, an​ & The! '), 'aanthe'); // bỏ dấu, khoảng trắng, ký tự ẩn (dấu bản quyền)
+assert.notEqual(textHash('en', ['a']), textHash('en', ['b'])); assert.equal(textHash('en', ['a  b']), textHash('en', ['a b']));
+
+// khối đọc = con trực tiếp của article.post (bỏ meta, mục lục, hộp, bản quyền, nút nghe)
+const html = `<main><article class="post"><h1>Title here</h1><div class="meta">Grammar · 5 min</div><button data-listen>Listen</button>
+<details class="toc"><summary>Contents</summary><ol><li>x</li></ol></details><p>First para. Second sentence!</p><h2>Part</h2><ul><li>One item</li></ul>
+<section class="trybox"><h2>Try</h2><p>CTA</p></section><p class="copy">© 2026</p></article><aside><p>side</p></aside></main>`;
+assert.deepEqual(blocksOfHtml(html).map(b => b.text), ['Title here', 'First para. Second sentence!', 'Part', 'One item']);
+assert.equal(blocksOfHtml(html)[1].s.length, 2);
+
+// gọt lặng + fade: bỏ lặng đầu/cuối, mẫu đầu/cuối ≈ 0 (không lách cách khi nối)
+const pcm = new Float32Array(SR * 2); for (let i = SR * 0.5; i < SR * 1.5; i++) pcm[i] = 0.5 * Math.sin(i / 5);
+const tr = trimPcm(pcm);
+assert.ok(tr.length < SR * 1.2 && tr.length > SR * 0.95, `gọt lặng: ${tr.length / SR}s`);
+assert.ok(Math.abs(tr[0]) < 1e-3 && Math.abs(tr[tr.length - 1]) < 1e-3, 'fade đầu/cuối');
+
+// nút chỉ ở bài có tiếng; thời lượng "~N min"; nhãn đúng ngôn ngữ; loader tạo <audio> trong cú chạm
+assert.equal(listenOf({ lang: 'en', slug: 'x' }, () => null), null, 'bài chưa có tiếng → không có nút');
+const doc = JSON.stringify({ v: 1, src: audioUrl('en', 'x'), dur: 437, b: [] }), ls = listenOf({ lang: 'vi', slug: 'x' }, () => doc);
+assert.match(ls.button, /data-listen/); assert.match(ls.button, /~7 phút/); assert.match(ls.button, /Nghe bài viết/);
+assert.match(ls.button, /data-src="https:\/\/github\.com\/lexkiteapp\/lexkiteapp\.github\.io\/releases\/download\/listen-en\/x\.m4a"/);
+assert.ok(ls.button.includes(`data-sel="${SEL.replace(/>/g, '&gt;').replace(/&gt;/g, '>')}"`) || ls.button.includes('data-sel="article.post>h1'), 'bộ chọn khối truyền cho trình phát');
+assert.match(LISTEN_LOADER, /new Audio\(\)/); assert.match(LISTEN_LOADER, /\.play\(\)/); assert.match(LISTEN_LOADER, /blog-listen\.js/);
+assert.ok(LISTEN_LOADER.indexOf('.play()') < LISTEN_LOADER.indexOf('createElement'), 'play() trước khi nạp script (iOS: trong cú chạm)');
+const LANGS = ['vi', 'en', 'es', 'pt', 'fr', 'de', 'id', 'th', 'zh', 'ja', 'ko', 'hi', 'ar', 'ru', 'tr'];
+for (const l of LANGS) for (const k of Object.keys(I18N.en)) assert.ok(I18N[l] && I18N[l][k], `thiếu nhãn ${l}.${k}`);
+assert.equal(labels('xx').listen, 'Listen');
+
+// build-blog nối đủ: nút, CSS, loader, chép listen.json
+const bb = fs.readFileSync('scripts/build-blog.mjs', 'utf8');
+for (const s of ['listenOf(p)', "listen ? listen.button : ''", 'LISTEN_CSS', 'LISTEN_LOADER', "'listen.json'"]) assert.ok(bb.includes(s), `build-blog thiếu ${s}`);
+for (const s of PILOT.en) assert.ok(fs.existsSync(`content/blog/en/${s}.md`), `bài thử nghiệm không tồn tại: ${s}`);
+assert.equal(jsonPath('en', 'a'), 'content/blog/listen/en/a.json');
+
+// CSP: Release (302 → release-assets) được phép phát; mốc câu cùng gốc
+const csp = fs.readFileSync('web/_headers', 'utf8').match(/media-src[^;]*/)[0];
+for (const h of ['https://github.com', 'https://release-assets.githubusercontent.com']) assert.ok(csp.split(/\s+/).includes(h), `media-src thiếu ${h}`);
+
+// trình phát: không giọng máy mặc định (chỉ giọng tên Natural/Neural/Premium/Enhanced), giữ cao độ, nhớ vị trí, giữ tham chiếu utterance
+const pj = fs.readFileSync('web/js/blog-listen.js', 'utf8');
+new vm.Script(pj); // cú pháp
+assert.match(pj, /NAT = \/natural\|neural\|premium\|enhanced\/i/); assert.match(pj, /NAT\.test\(v\.name\)/);
+assert.match(pj, /L\.soon/); assert.match(pj, /preservesPitch = /); assert.match(pj, /localStorage/); assert.match(pj, /utt = new SpeechSynthesisUtterance/);
+assert.ok(!/speechSynthesis\.speak\(new SpeechSynthesisUtterance/.test(pj), 'không đọc bằng giọng mặc định');
+console.log(`✓ blog-listen: chia câu/khóa/băm, chọn khối trang build, gọt lặng + fade, nút chỉ ở bài có tiếng, ${LANGS.length} ngôn ngữ nhãn, CSP Release, không giọng máy mặc định`);

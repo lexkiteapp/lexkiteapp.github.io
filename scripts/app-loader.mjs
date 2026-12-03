@@ -38,7 +38,7 @@ S.forEach(function(u){var s=d.createElement('script');s.src=u;s.async=false;s.on
 w.addEventListener('load',function(){w.__lkLoaded=1});
 var h=w.location.hash;if(!w.__lkSk&&["#/review","#/dict","#/me"].some(function(p){return h.indexOf(p)===0&&(h.length===p.length||"/?".indexOf(h.charAt(p.length))>=0)})){go();return}
 var P=w.PerformanceObserver,fcp=P&&P.supportedEntryTypes&&P.supportedEntryTypes.indexOf('paint')>=0;
-if(fcp){try{new P(function(l,o){if(l.getEntriesByName('first-contentful-paint').length){o.disconnect();if(w.__lkSk){try{new P(function(q,o2){q.getEntries().forEach(function(e){if(e.element&&e.element.closest&&e.element.closest('#lkPath,#lkDict')){o2.disconnect();setTimeout(go,0)}})}).observe({type:'largest-contentful-paint',buffered:true})}catch(e){setTimeout(go,0)}}else setTimeout(go,0)}}).observe({type:'paint',buffered:true})}catch(e){fcp=0}}
+if(fcp){try{new P(function(l,o){if(l.getEntriesByName('first-contentful-paint').length){o.disconnect();if(w.__lkSk){try{new P(function(q,o2){q.getEntries().forEach(function(e){if(e.element&&e.element.closest&&e.element.closest('#lkPath,#lkDict,#lkMe,#lkRv')){o2.disconnect();setTimeout(go,0)}})}).observe({type:'largest-contentful-paint',buffered:true})}catch(e){setTimeout(go,0)}}else setTimeout(go,0)}}).observe({type:'paint',buffered:true})}catch(e){fcp=0}}
 if(!fcp&&w.requestAnimationFrame)requestAnimationFrame(function(){setTimeout(go,0)});setTimeout(go,fcp?3000:300)})()</script>
 `;
 if (!html.includes('</body>')) { console.error('✗ app-loader: thiếu </body>'); process.exit(1); }
@@ -46,6 +46,7 @@ html = html.replace(/(<noscript><nav[\s\S]*?<\/noscript>\n)?<\/body>/, m => boot
 fs.writeFileSync(f, html);
 { // khung tĩnh #/path (scripts/lib/path-skel.mjs): sinh lúc dựng bản phát hành, ghi cạnh js/ của bản dựng – KHÔNG nằm trong web/js (ngân sách byte người học)
   const { buildSkeletons } = await import('./lib/path-skel.mjs'), d = path.join(path.dirname(f), '..', 'js', 'path-skel'); fs.mkdirSync(d, { recursive: true });
-  for (const [n, c] of Object.entries(buildSkeletons())) fs.writeFileSync(path.join(d, n), c);
+  const { buildRouteSkeletons } = await import('./lib/route-skel.mjs'); // #/me, #/review (người mới)
+  for (const [n, c] of Object.entries({ ...buildSkeletons(), ...await buildRouteSkeletons() })) fs.writeFileSync(path.join(d, n), c);
 }
 console.log('✓ app-loader: ' + order.length + ' file JS (+ font) nạp sau lần vẽ đầu → ' + f);

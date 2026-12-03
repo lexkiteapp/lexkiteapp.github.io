@@ -1,13 +1,14 @@
-# Sao lưu D1 chính (bảng người dùng) ra Kho Drive: 2 bản / 2 Drive, MÃ HOÁ trong Worker (DRIVE_ENC_KEY). Chạy ngay SAU mốc đặt lại hạn mức D1 00:00 UTC (thứ Hai; thứ Ba = lượt tiếp tục nếu hôm trước chạm cầu dao).
+# Sao lưu D1 chính (bảng người dùng) ra Kho Drive HẰNG NGÀY: 2 bản / 2 Drive, MÃ HOÁ trong Worker (DRIVE_ENC_KEY). Chạy ngay SAU mốc đặt lại hạn mức D1 00:00 UTC (lượt chạm cầu dao được tiếp tục hôm sau).
+# Giữ 14 bản ngày + 8 bản tuần. RPO ngoài Cloudflare 24 giờ; trong Cloudflare D1 Time Travel 1 phút (docs/BACKUP.md).
 # Tiếp tục được (state.json qua actions/cache), trần dòng/lượt gọi, dừng êm khi cầu dao D1 (429). Sau khi xong: DIỄN TẬP khôi phục vào D1 cục bộ (Miniflare) + đối chiếu số dòng.
 # Điều phối: infra/jobs.json (lease d1-backup). Sổ: infra/backups/d1-main.json. Tài liệu: docs/ROLLBACK.md §Dữ liệu. Secret: LEXKITE_DRIVE_CLI_KEY.
 name: d1-backup
 on:
   workflow_dispatch:
     inputs:
-      force: { description: 'Làm lại dù tuần này đã có bản', type: boolean, default: false }
+      force: { description: 'Làm lại dù hôm nay đã có bản', type: boolean, default: false }
   schedule:
-    - cron: '15 0 * * 1,2'
+    - cron: '15 0 * * *'
 concurrency: { group: d1-backup, cancel-in-progress: false }
 permissions: { contents: write }
 jobs:
