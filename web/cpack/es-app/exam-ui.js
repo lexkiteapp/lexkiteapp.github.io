@@ -46,7 +46,7 @@
 
   function hub() {
     const st = stats();
-    view.innerHTML = `<div class="page-head"><div><h1>${esc(u('ti'))}</h1><p class="muted" dir="auto">${esc(u('sub'))}</p></div></div>` + AV().map(lv => {
+    view.innerHTML = `<div class="page-head"><div><h1>${esc(u('ti'))}</h1><p class="muted" dir="auto">${esc(u('sub'))}</p></div></div>` + AV().filter(dat).map(lv => { // chỉ cấp đã nạp gói (nạp lỗi → bỏ cấp đó, không ném)
       const d = dat(lv), sp = d.sp, au = [...new Set(d.e.flatMap(e => e.c.map(x => x[4]).concat(e.l.map(x => x[2]))))].join(', ');
       const fmt = [['rd', 'read'], ['wr', 'write'], ['ls', 'listen'], ['sp', 'speak']].map(([p, k]) => { const q = sp[k] || {}; return `${u(p)}${q.min ? ' ' + u('mn', { n: q.min }) : ''}${q.tareas ? ' (' + u('tk', { n: q.tareas }) + ')' : ''}`; }).join(' · '); // pt: sp chia written/oral, không có read/… → chỉ tên phần
       return `<section class="card" id="x-${lv}"><div class="row between"><h3 style="margin:0">${lv}</h3><span class="chip">${esc(u('pr'))}</span></div><p class="small muted" dir="auto">${esc(fmt)}</p>` + d.e.map((ex, i) => {
@@ -139,7 +139,10 @@
     try { await Promise.all([App.need('espr'), ...want.map(l => App.loadScript(XP.lv[l] || C.XL[l])), App.loadScript(XP.ui[lang()]), lang() === 'en' ? 0 : App.loadScript(XP.ui.en)]); } catch (er) { if (!App.routeStale(tok)) bad(); return; }
     if (App.routeStale(tok)) return;
     if (!(X().xl && X().xl[lang()] && want.every(dat))) return bad();
-    if (!av.includes(lv) || !PARTS.includes(p) || !(+e >= 1 && +e <= dat(lv).e.length)) return hub();
+    if (!av.includes(lv) || !PARTS.includes(p) || !(+e >= 1 && +e <= dat(lv).e.length)) { // link lv hợp lệ nhưng e/p sai → danh sách đề cần gói MỌI cấp (trước chỉ nạp cấp lv → hub đọc dat(cấp khác).sp ném 'reading sp')
+      const miss = av.filter(l => !dat(l)); if (miss.length) { await Promise.all(miss.map(l => App.loadScript(XP.lv[l] || C.XL[l]))).catch(() => {}); if (App.routeStale(tok)) return; }
+      return hub();
+    }
     S = { lv, e: +e, p, i: 0, ok: 0, best: 0, run: 0 };
     if (p === 'wr' || p === 'sp') return freeform();
     if (!(window.ST2 && ST2['lesson-question'] && ST2['feedback-correct'] && ST2['feedback-wrong'] && ST2['lesson-complete'] && window.QE && App.esQ)) return bad();
