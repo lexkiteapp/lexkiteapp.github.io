@@ -54,6 +54,8 @@ expect('ja: bản thật xanh', run(JA, TGT, 'ja'), true);
 { const i = clone(JA); delete i.points[2].example_en; expect('ja: thiếu example_en', run(i, TGT, 'ja'), false, /thiếu example_en/); }
 { const i = clone(JA); i.points = i.points.slice(0, 150); expect('ja: cắt dưới 200 điểm', run(i, TGT, 'ja'), false, /< 200/); }
 { const r = spawnSync('node', ['scripts/content-qa/grammar-map-check.mjs', '--tl', 'es', '--report', path.join(dir, 'r.json')], { encoding: 'utf8', env: { ...process.env, CI: 'true', LT_URL: '' } }); expect('es: CI thiếu LanguageTool', r, false, /thiếu LT_URL/); }
+// ko gx (giải thích ngữ pháp): đủ 170 điểm × 14 ngôn ngữ dịch từ en, giữ nguyên ví dụ tiếng Hàn
+for (const l of ['vi', 'es', 'pt', 'fr', 'de', 'id', 'th', 'zh', 'ja', 'ko', 'hi', 'ar', 'ru', 'tr']) expect(`ko: gx/${l}`, spawnSync('node', ['scripts/target/ja-gx-check.mjs', l, '--tl', 'ko'], { encoding: 'utf8' }), true);
 fs.rmSync(dir, { recursive: true, force: true });
 if (bad) { console.log(`✗ grammar-inventory test: ${bad} ca sai`); process.exit(1); }
 console.log(`✓ grammar-inventory test: cổng bắt đủ ${n} kiểu hỏng`);

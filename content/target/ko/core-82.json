@@ -1,0 +1,360 @@
+{
+ "v": 1,
+ "tl": "ko",
+ "variant": "ko-KR",
+ "status": "reviewed",
+ "source": {
+  "name": "Wiktionary (ko) – 부록:자주 쓰이는 한국어 낱말 5800 (국립국어원 한국어 학습용 어휘) + FrequencyWords ko_full",
+  "url": "https://ko.wiktionary.org/w/index.php?title=%EB%B6%80%EB%A1%9D%3A%EC%9E%90%EC%A3%BC_%EC%93%B0%EC%9D%B4%EB%8A%94_%ED%95%9C%EA%B5%AD%EC%96%B4_%EB%82%B1%EB%A7%90_5800&action=raw",
+  "license": "CC BY-SA 4.0 (Wiktionary) – chỉ dùng danh sách/thứ hạng để chọn từ; ghi công trong spec"
+ },
+ "words": [
+  {
+   "word": "정치",
+   "pos": "n",
+   "pron": "정치",
+   "romaja": "jeongchi",
+   "topik": 2,
+   "hanja": "政治",
+   "ipa": "tɕʌŋtɕʰi",
+   "gl": {
+    "vi": "chính trị",
+    "en": "politics",
+    "es": "política",
+    "pt": "política",
+    "fr": "politique",
+    "de": "Politik",
+    "id": "politik",
+    "th": "การเมือง",
+    "zh": "政治",
+    "ja": "政治",
+    "ko": "정치",
+    "hi": "राजनीति",
+    "ar": "سياسة",
+    "ru": "политика",
+    "tr": "siyaset"
+   },
+   "ex": {
+    "ko": "그는 정치에 관심이 많아요.",
+    "en": "He is interested in politics."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 219
+  },
+  {
+   "word": "민족",
+   "pos": "n",
+   "pron": "민족",
+   "romaja": "minjok",
+   "topik": 3,
+   "hanja": "民族",
+   "ipa": "mindʑok̚",
+   "gl": {
+    "vi": "dân tộc",
+    "en": "nation; ethnic group",
+    "es": "nación; grupo étnico",
+    "pt": "nação; grupo étnico",
+    "fr": "nation; groupe ethnique",
+    "de": "Nation; ethnische Gruppe",
+    "id": "bangsa; kelompok etnis",
+    "th": "ชาติ; กลุ่มชาติพันธุ์",
+    "zh": "民族",
+    "ja": "民族",
+    "ko": "민족",
+    "hi": "राष्ट्र; जातीय समूह",
+    "ar": "أمة؛ مجموعة عرقية",
+    "ru": "нация; этническая группа",
+    "tr": "ulus; etnik grup"
+   },
+   "ex": {
+    "ko": "세계에는 많은 민족이 있어요.",
+    "en": "There are many ethnic groups in the world."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 316
+  },
+  {
+   "word": "그럼",
+   "pos": "adv",
+   "pron": "그럼",
+   "romaja": "geureom",
+   "topik": 1,
+   "ipa": "kɯɾʌm",
+   "gl": {
+    "vi": "vậy thì",
+    "en": "then; in that case",
+    "es": "entonces",
+    "pt": "então",
+    "fr": "alors",
+    "de": "dann",
+    "id": "maka",
+    "th": "ถ้างั้น",
+    "zh": "那么",
+    "ja": "それなら",
+    "ko": "그럼",
+    "hi": "तो",
+    "ar": "إذن",
+    "ru": "тогда",
+    "tr": "o zaman"
+   },
+   "ex": {
+    "ko": "그럼, 시작해요.",
+    "en": "Then, let's start."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 423
+  },
+  {
+   "word": "퍼센트",
+   "pos": "n",
+   "pron": "퍼센트",
+   "romaja": "peosenteu",
+   "topik": 2,
+   "ipa": "pʰʌsentʰɯ",
+   "gl": {
+    "vi": "phần trăm",
+    "en": "percent",
+    "es": "porcentaje",
+    "pt": "porcentagem",
+    "fr": "pourcentage",
+    "de": "Prozent",
+    "id": "persen",
+    "th": "เปอร์เซ็นต์",
+    "zh": "百分比",
+    "ja": "パーセント",
+    "ko": "퍼센트",
+    "hi": "प्रतिशत",
+    "ar": "نسبة مئوية",
+    "ru": "процент",
+    "tr": "yüzde"
+   },
+   "ex": {
+    "ko": "이 물건은 이십 퍼센트 할인돼요.",
+    "en": "This item is twenty percent off."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   },
+   "rank": 115
+  },
+  {
+   "word": "돌리다",
+   "pos": "v",
+   "pron": "돌리다",
+   "romaja": "dollida",
+   "topik": 2,
+   "conj": "reg",
+   "ipa": "tollida",
+   "gl": {
+    "vi": "quay; xoay",
+    "en": "to turn; to spin",
+    "es": "girar",
+    "pt": "girar",
+    "fr": "faire tourner",
+    "de": "drehen",
+    "id": "memutar",
+    "th": "หมุน",
+    "zh": "转动",
+    "ja": "回す",
+    "ko": "돌리다",
+    "hi": "घुमाना",
+    "ar": "يدير",
+    "ru": "вращать",
+    "tr": "döndürmek"
+   },
+   "ex": {
+    "ko": "그는 바퀴를 돌렸어요.",
+    "en": "He turned the wheel."
+   },
+   "exForm": "돌렸어요",
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b",
+    "spot": true
+   },
+   "rank": 467
+  },
+  {
+   "word": "생산",
+   "pos": "n",
+   "pron": "생산",
+   "romaja": "saengsan",
+   "topik": 2,
+   "hanja": "生産",
+   "ipa": "sɛŋsan",
+   "gl": {
+    "vi": "sản xuất",
+    "en": "production",
+    "es": "producción",
+    "pt": "produção",
+    "fr": "production",
+    "de": "Produktion",
+    "id": "produksi",
+    "th": "การผลิต",
+    "zh": "生产",
+    "ja": "生産",
+    "ko": "생산",
+    "hi": "उत्पादन",
+    "ar": "إنتاج",
+    "ru": "производство",
+    "tr": "üretim"
+   },
+   "ex": {
+    "ko": "이 공장은 매일 많은 제품을 생산해요.",
+    "en": "This factory produces many products daily."
+   },
+   "rank": 532,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "소비자",
+   "pos": "n",
+   "pron": "소비자",
+   "romaja": "sobija",
+   "topik": 2,
+   "hanja": "消費者",
+   "ipa": "sobidʑa",
+   "gl": {
+    "vi": "người tiêu dùng",
+    "en": "consumer",
+    "es": "consumidor",
+    "pt": "consumidor",
+    "fr": "consommateur",
+    "de": "Verbraucher",
+    "id": "konsumen",
+    "th": "ผู้บริโภค",
+    "zh": "消费者",
+    "ja": "消費者",
+    "ko": "소비자",
+    "hi": "उपभोक्ता",
+    "ar": "مستهلك",
+    "ru": "потребитель",
+    "tr": "tüketici"
+   },
+   "ex": {
+    "ko": "소비자는 제품을 선택해요.",
+    "en": "Consumers choose products."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 712
+  },
+  {
+   "word": "외치다",
+   "pos": "v",
+   "pron": "외치다",
+   "romaja": "oechida",
+   "topik": 2,
+   "conj": "reg",
+   "ipa": "wetɕʰida",
+   "gl": {
+    "vi": "hét lên",
+    "en": "to shout",
+    "es": "gritar",
+    "pt": "gritar",
+    "fr": "crier",
+    "de": "schreien",
+    "id": "berteriak",
+    "th": "ตะโกน",
+    "zh": "喊叫",
+    "ja": "叫ぶ",
+    "ko": "외치다",
+    "hi": "चिल्लाना",
+    "ar": "يصرخ",
+    "ru": "кричать",
+    "tr": "bağırmak"
+   },
+   "ex": {
+    "ko": "그는 크게 외쳐요.",
+    "en": "He shouts loudly."
+   },
+   "exForm": "외쳐요",
+   "qa": {
+    "gen": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "judges": [
+     "@cf/openai/gpt-oss-120b",
+     "qwen/qwen3.8-27b"
+    ],
+    "bt": "openai/gpt-oss-120b",
+    "scores": [
+     5,
+     4
+    ]
+   },
+   "rank": 1285
+  }
+ ]
+}
