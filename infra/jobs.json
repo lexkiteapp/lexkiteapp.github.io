@@ -1342,6 +1342,24 @@
    "_note": "3/12: bundle tăng dần main sau mỗi lần đẩy (giãn cách 60') + hằng ngày → Kho Drive 2 bản (file nhỏ, ~6 lượt gọi; không thuê drive_pool để không bị việc footage chặn RPO). docs/BACKUP.md"
   },
   {
+   "id": "media-archive",
+   "workflow": "media-archive.yml",
+   "cron": [
+    "30 11 * * 3"
+   ],
+   "priority": "archive",
+   "resources": [
+    "drive_pool",
+    "gh_minutes"
+   ],
+   "minutes": 90,
+   "est": {
+    "drive_calls": 60
+   },
+   "lease": true,
+   "_note": "3/12: bản thứ hai ngoài GitHub cho kho media m1/m2/m4 (bundle khi main đổi) + Release không dựng lại được; R2 đóng băng. docs/BACKUP.md"
+  },
+  {
    "id": "quality-sweep",
    "workflow": "quality-sweep.yml",
    "cron": [
