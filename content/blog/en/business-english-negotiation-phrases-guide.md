@@ -104,6 +104,8 @@ You can hone your spontaneous conversational agility in [/#/speaking](/#/speakin
 2. **Harness the Power of the Strategic Pause:** When presented with an unreasonable proposal, pause silently for three to five seconds before replying. Thoughtful silence creates subtle psychological momentum that frequently prompts the counterparty to elaborate or soften their stance unprompted.
 3. **Separate People from the Operational Problem:** Maintain warm, collaborative interpersonal respect toward your counterparts while remaining uncompromising on your company's fiscal boundaries and technical standards.
 
+When a negotiation turns into a written agreement, our guide to [legal English vocabulary](/en/blog/legal-english-vocabulary/) helps you read terms such as indemnify, warranty and termination.
+
 ## Frequently Asked Questions (FAQ)
 
 ### How should I respond if a client aggressively demands an immediate discount?

@@ -184,3 +184,5 @@ Use the most likely stress pattern and say it smoothly. Practise by looking up u
 Yes. Record yourself, listen back, compare with a model, and fix one thing at a time. Shadowing recordings of clear speakers helps rhythm and stress.
 
 Lexkite is an independent practice tool and is not connected with Pearson or any test provider.
+
+To learn the long academic words that often appear in Read Aloud texts, see our [PTE Academic vocabulary guide](/en/blog/pte-academic-vocabulary-list/).

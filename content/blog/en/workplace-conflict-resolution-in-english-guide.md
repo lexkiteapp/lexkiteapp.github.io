@@ -76,7 +76,7 @@ When emotional tempers flare and cognitive fatigue compromises rational judgment
 
 ## Diplomatic De-escalation Phrases for Professional Disagreements
 
-Employing diplomatic hedging, validating the other party's constraints, and pivoting toward future action are essential skills for navigating interpersonal friction.
+Employing diplomatic hedging, validating the other party's constraints, and pivoting toward future action are essential skills for navigating interpersonal friction. The same moves work with unhappy clients, as our guide to [customer service English phrases](/en/blog/customer-service-english-phrases/) shows.
 
 | Strategic Communication Objective | Recommended Diplomatic English Phrasing | Professional Context |
 | :--- | :--- | :--- |

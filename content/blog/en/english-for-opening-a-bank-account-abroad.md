@@ -200,6 +200,8 @@ For broader practice, look at our [guide to forming questions in English](/en/bl
 5. *I'd like to open an account.* Use *I'd like to* plus the base verb, and *an* before a vowel sound.
 6. It has not been completed yet. The money may still be reserved but the payment is not final.
 
+If your job involves money too, continue with our guide to [accounting English vocabulary](/en/blog/accounting-english-vocabulary/) for workplace terms such as invoice, ledger and reconcile.
+
 ## Practise in Lexkite
 
 Reading a script is not the same as saying it. Open the [bank lesson](/app/#/confidence/bank) in Lexkite, read the customer lines aloud, then try them without looking. Add the phrases you want ready, such as *I'd like to open…* and *Could you explain this fee?*, to your [phrase notebook](/app/#/phrases).

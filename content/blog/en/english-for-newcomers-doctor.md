@@ -111,7 +111,7 @@ Doctors often ask for a number: *On a scale of one to ten, how bad is the pain?*
 
 ## Questions the doctor may ask
 
-You do not need to understand every medical word if you recognise the question type.
+You do not need to understand every medical word if you recognise the question type. Nurses use many of the same questions, as our list of [medical English vocabulary for nurses](/en/blog/medical-english-vocabulary-for-nurses/) shows.
 
 - *What seems to be the problem?* / *What brings you in today?* (Why did you come?)
 - *How long have you had this?*
@@ -173,6 +173,8 @@ Reading is easy; speaking under stress is harder. Open the [doctor lesson](/app/
 ![Lexkite phrase notebook screen for saving useful phrases](media:@s2 "The phrase notebook is where you save useful phrases and sentence structures to reuse, such as I'm allergic to followed by the substance")
 
 For an index of everyday English words, see the [English vocabulary lists](/en/vocabulary/).
+
+Later on, if you apply to become a US citizen, see our guide to [US citizenship test English](/en/blog/us-citizenship-test-english/) for the interview language.
 
 {{cta: /app/#/confidence/doctor | Practise a doctor visit out loud, then try it without looking}}
 
