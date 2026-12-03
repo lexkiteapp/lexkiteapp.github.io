@@ -49,6 +49,7 @@ const V2DATA = {
   practice: ['web/js/ux1.js'],
   'pron-hub': ['web/js/pron.js'],
   review: ['web/js/ux1.js'],
+  'rtype-hub': ['web/js/rtype-hub.js'],
   'say-back': ['web/js/say.js'],
   'say-front': ['web/js/say.js'],
   settings: ['web/js/settings.js'],
