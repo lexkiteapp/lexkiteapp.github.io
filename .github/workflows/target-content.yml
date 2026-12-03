@@ -78,9 +78,9 @@ jobs:
       - name: LanguageTool tự chạy (pt-BR) – consigne đề luyện định dạng
         if: ${{ matrix.tl == 'pt' }}
         run: bash scripts/ci/lt-up.sh pt-BR
-      - name: Đề luyện định dạng Celpe-Bras (W5) – spec không đoán số, nhãn 15 ngôn ngữ, LanguageTool 0 lỗi trên consigne (chưa --require-src, nguồn Tatoeba pt dựng sau bởi exam-es-build tl=pt)
+      - name: Đề luyện định dạng Celpe-Bras (W5) – spec không đoán số, nhãn 15 ngôn ngữ, LanguageTool 0 lỗi trên consigne (--require-src, nguồn Tatoeba pt từ exam-es-build tl=pt)
         if: ${{ matrix.tl == 'pt' }}
-        run: node scripts/target/exam-es-check.mjs --tl pt --lt
+        run: node scripts/target/exam-es-check.mjs --tl pt --lt --require-src
       - name: Chia động từ ↔ Wiktionary (fr, khớp 100 % + trợ avoir/être)
         if: ${{ matrix.tl == 'fr' }}
         run: node scripts/target/conj-check.mjs --tl fr
@@ -96,6 +96,9 @@ jobs:
       - name: Đề luyện định dạng DELF/DALF (W5) – nguồn Tatoeba fr bắt buộc có (dựng bởi exam-es-build tl=fr), spec không đoán số, LanguageTool fr 0 lỗi trên consigne
         if: ${{ matrix.tl == 'fr' }}
         run: node scripts/target/exam-es-check.mjs --tl fr --lt --require-src
+      - name: IPA bài phát âm pt (W3) – bảng 'ipa' của pron.json khớp espeak-ng pt-br + gói px web/packs/tl/pt khớp nguồn
+        if: ${{ matrix.tl == 'pt' }}
+        run: pip install -q "phonemizer-fork==3.3.2" "espeakng-loader==0.2.4" && TL=pt python3 scripts/target/tl_ipa_fill.py --pron && node scripts/target/px-pack.mjs pt --check
       - name: IPA bài phát âm fr (W3) – bảng 'ipa' của pron.json khớp espeak-ng fr-fr (lệch = đỏ, in từng mục)
         if: ${{ matrix.tl == 'fr' }}
         run: TL=fr python3 scripts/target/tl_ipa_fill.py --pron
