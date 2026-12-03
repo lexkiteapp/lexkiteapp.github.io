@@ -1,10 +1,10 @@
 {
- "total": 87.1,
+ "total": 87.2,
  "areas": {
   "vocab": {
    "name": "Kho từ",
-   "score": 66.5,
-   "coverage": 66.5,
+   "score": 66.6,
+   "coverage": 66.6,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -45,7 +45,7 @@
     },
     {
      "k": "ảnh theo nghĩa",
-     "have": 8620,
+     "have": 8629,
      "std": 20000,
      "w": 15,
      "future": false
@@ -191,8 +191,8 @@
   },
   "skills": {
    "name": "4 kỹ năng",
-   "score": 97.7,
-   "coverage": 97.7,
+   "score": 98.5,
+   "coverage": 98.5,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -268,7 +268,7 @@
     },
     {
      "k": "Viết: bài mẫu",
-     "have": 354,
+     "have": 370,
      "std": 400,
      "w": 18,
      "future": false
@@ -284,8 +284,8 @@
   },
   "exam": {
    "name": "Đề thi",
-   "score": 92.2,
-   "coverage": 92.2,
+   "score": 92.7,
+   "coverage": 92.7,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -298,7 +298,7 @@
     },
     {
      "k": "IELTS Reading AC",
-     "have": 480,
+     "have": 560,
      "std": 800,
      "w": 5,
      "future": false
@@ -433,7 +433,7 @@
     },
     {
      "k": "lời giải riêng từng câu (rập khuôn ≤ 2 %)",
-     "have": 94.9,
+     "have": 95,
      "std": 100,
      "w": 15,
      "future": false
@@ -477,8 +477,8 @@
     },
     {
      "k": "nội dung có lo hợp lệ",
-     "have": 12164,
-     "std": 12168,
+     "have": 12182,
+     "std": 12186,
      "w": 35,
      "future": false
     },
@@ -521,7 +521,7 @@
     },
     {
      "k": "Kỹ năng",
-     "have": 95.9,
+     "have": 96,
      "std": 100,
      "w": 25,
      "future": false
@@ -704,7 +704,7 @@
     },
     {
      "k": "câu điền từ (3/điểm)",
-     "have": 561,
+     "have": 906,
      "std": 495,
      "w": 15,
      "future": true
@@ -741,14 +741,14 @@
   },
   "target:ko": {
    "name": "Đích ko",
-   "score": 85.6,
-   "coverage": 85.6,
+   "score": 86.3,
+   "coverage": 86.3,
    "pass": 100,
    "errors": 0,
    "parts": [
     {
      "k": "từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4)",
-     "have": 1732,
+     "have": 1792,
      "std": 3000,
      "w": 30,
      "future": true
@@ -806,7 +806,7 @@
    "parts": [
     {
      "k": "từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4)",
-     "have": 3995,
+     "have": 4569,
      "std": 3000,
      "w": 30,
      "future": true
@@ -857,7 +857,7 @@
   },
   "target": {
    "name": "Ngôn ngữ đích",
-   "score": 97.1,
+   "score": 97.3,
    "coverage": 0,
    "pass": 100,
    "errors": 0,

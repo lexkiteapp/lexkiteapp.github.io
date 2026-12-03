@@ -117,6 +117,8 @@ To guarantee flawless readability across legacy and modern screening software al
 
 Turn your resume into a spoken story with [Tell me about yourself](/en/blog/tell-me-about-yourself-answer-in-english/).
 
+Once your resume is ready, pair it with a tailored letter using our guide on [how to write a cover letter in English](/en/blog/how-to-write-a-cover-letter-in-english/).
+
 ## Frequently Asked Questions (FAQ)
 
 ### Should I submit my resume in PDF or Word format?

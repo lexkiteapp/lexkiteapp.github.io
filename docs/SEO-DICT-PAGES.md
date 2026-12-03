@@ -218,3 +218,6 @@ Trước: en 148/200, vi 180/200 đạt ngưỡng (điểm ≥ 70 và ≥ 150 ch
 
 ## 21. Lô b22–b24 (+719 từ, 3/12/2026)
 `ext-queue.mjs 750` chỉ còn 721 từ chưa dùng (bỏ make, see: đã có trang top-N, thêm đồng nghĩa làm trang vi vượt 16 KB gzip trên Node 22) (kho xếp hạng cạn) → `words/en/vi-b{22,23,24}[a-o].json` (15 phần: 14×50 + 21, agent soạn + tự rà, `check.py` OK 15/15). **Số đo (build-web.sh thật):** sitemap words en 3.029 → 3.370, vi 3.119 → 3.464; pool-ext 5.250 → 5.969 từ; dist 15.483 → 16.209 file (trần 18.000, còn 1.791). Kho từ đã hết: lô kế tiếp cần nguồn từ mới (mở rộng lexicon) trước khi soạn.
+
+## 22. Lô b25–b27 (+750 từ, 3/12/2026)
+Nguồn mới: cổng từ đồng gốc (docs/SEO-ARCH.md §4c, `content/dict/add/cognates.json`) mở hàng đợi ext 2 → 1.042 từ. `words/en/vi-b{25,26,27}[a-o].json` (15 × 50, agent soạn + tự rà, `check.py` OK 15/15). **Số đo (build-web.sh thật):** sitemap words en 3.370 → 3.790, vi 3.464 → 3.934; pool-ext 5.969 → 6.719; dist 16.209 → 16.988 file (trần 18.000, còn 1.012 → đây là lô cuối trước ngưỡng headroom 1.000; lô sau cần chuyển en sang R2 như vi, §13).

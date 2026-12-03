@@ -161,3 +161,5 @@ That depends entirely on the university, employer or agency receiving your score
 
 ### Are old TOEFL prep books still useful?
 Partly. Academic vocabulary and general reading and listening skills remain valuable. But the structure, task types and timing have changed, so you need practice with the new tasks as well.
+
+If you are deciding between this test and IELTS, read our comparison of [TOEFL vs IELTS](/en/blog/toefl-vs-ielts/).

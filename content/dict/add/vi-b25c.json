@@ -1,0 +1,752 @@
+{
+ "usage": {
+  "mis": [
+   {
+    "w": "We need to reduce the usages of water.",
+    "r": "We need to reduce water usage.",
+    "why": "Với nghĩa lượng được dùng, usage không đếm được nên không có dạng số nhiều."
+   },
+   {
+    "w": "The usage of a dictionary helps you learn new words.",
+    "r": "The use of a dictionary helps you learn new words.",
+    "why": "Để nói hành động dùng một vật, tiếng Anh ưu tiên use; usage gợi ý về lượng hoặc cách dùng theo thói quen."
+   }
+  ],
+  "u": "Usage mang sắc thái kỹ thuật, thường chỉ lượng thứ gì đó được tiêu thụ (data usage, fuel usage) hoặc cách một thứ thường được dùng. Với hành động dùng một vật thông thường, use tự nhiên hơn: the use of phones in class, không phải the usage. Từ này thường không đếm được và hay đứng sau trong danh từ ghép."
+ },
+ "verbal": {
+  "mis": [
+   {
+    "w": "He gave me a verbally warning.",
+    "r": "He gave me a verbal warning.",
+    "why": "Trước danh từ phải dùng tính từ verbal, không dùng trạng từ verbally."
+   },
+   {
+    "w": "We only have verbal agreement.",
+    "r": "We only have a verbal agreement.",
+    "why": "Ở đây agreement là danh từ đếm được nên dạng số ít cần có mạo từ."
+   }
+  ],
+  "u": "Trong tiếng Anh thương mại thường ngày, verbal thường có nghĩa là nói miệng chứ không viết: a verbal agreement là thỏa thuận không có hợp đồng ký kết, nên có thể khó chứng minh. Oral là lựa chọn chặt chẽ hơn khi chỉ muốn nói bằng miệng, như an oral exam. Ở nơi làm việc, verbal warning thường là bước đầu trước khi có cảnh cáo bằng văn bản."
+ },
+ "vitamin": {
+  "mis": [
+   {
+    "w": "Fresh fruit contains many vitamin.",
+    "r": "Fresh fruit contains many vitamins.",
+    "why": "Vitamin là danh từ đếm được nên sau many phải ở dạng số nhiều."
+   },
+   {
+    "w": "Carrots are rich of vitamin A.",
+    "r": "Carrots are rich in vitamin A.",
+    "why": "Tính từ rich đi với giới từ in khi nói một thứ chứa nhiều chất gì."
+   }
+  ],
+  "u": "Vitamin đếm được khi nói về viên uống hoặc các loại (take your vitamins, several vitamins), nhưng tên một loại cụ thể như vitamin C lại dùng như danh từ không đếm được, không có mạo từ: get enough vitamin D. Chữ cái đứng sau từ và viết hoa. Người Mỹ đọc âm đầu giống vie, còn người Anh thường đọc là vit."
+ },
+ "wellness": {
+  "mis": [
+   {
+    "w": "The company cares about our wellnesses.",
+    "r": "The company cares about our wellness.",
+    "why": "Wellness là danh từ không đếm được nên không có dạng số nhiều."
+   },
+   {
+    "w": "After the holiday I feel wellness.",
+    "r": "After the holiday I feel well.",
+    "why": "Wellness là danh từ; sau feel phải dùng tính từ well."
+   }
+  ],
+  "u": "Wellness là từ khá hiện đại, gắn với nơi làm việc, quảng cáo và ngành sức khỏe, nên thường đứng trước một danh từ khác: wellness program, wellness app. Từ này gợi ý nỗ lực chủ động để giữ cơ thể và tinh thần khỏe mạnh, trong khi health là từ trung tính hằng ngày còn well-being thiên về hạnh phúc và sự dễ chịu."
+ },
+ "admission": {
+  "mis": [
+   {
+    "w": "Admission for the museum is free on Sundays.",
+    "r": "Admission to the museum is free on Sundays.",
+    "why": "Admission đi với giới từ to trước nơi được vào."
+   },
+   {
+    "w": "We paid an admission of ten dollars.",
+    "r": "We paid an admission fee of ten dollars.",
+    "why": "Với nghĩa giá vé, admission không đếm được; thêm fee hoặc charge để nói một khoản tiền cụ thể."
+   }
+  ],
+  "u": "Admission bao gồm cả quyền được vào và số tiền phải trả cho việc đó, nên biển báo ghi Admission: $10 hoặc Free admission. Entrance mang tính vật lý hơn, chỉ cửa ra vào hoặc hành động bước vào, còn admittance trang trọng và chủ yếu xuất hiện trên biển No Admittance. Với nghĩa này admission thường không đếm được."
+ },
+ "audit": {
+  "mis": [
+   {
+    "w": "The auditors will make an audit next week.",
+    "r": "The auditors will carry out an audit next week.",
+    "why": "Audit kết hợp với carry out, conduct hoặc do, không dùng make."
+   },
+   {
+    "w": "The audit of the accounts are finished.",
+    "r": "The audit of the accounts is finished.",
+    "why": "Chủ ngữ là danh từ số ít audit nên động từ chia số ít, không theo accounts."
+   }
+  ],
+  "u": "Audit là cuộc kiểm tra chính thức, có hệ thống, thường do kiểm toán viên có chuyên môn thực hiện theo quy định, nên nghe nghiêm trọng hơn review hay check. Nó có thể là nội bộ, do nhân viên công ty làm, hoặc độc lập, do một công ty bên ngoài làm. Trong tiếng Anh Mỹ, bị audited thường có nghĩa là cơ quan thuế đang xem xét tờ khai của bạn."
+ },
+ "contraction": {
+  "mis": [
+   {
+    "w": "There was a contraction of 5% on sales.",
+    "r": "There was a contraction of 5% in sales.",
+    "why": "Dùng in để chỉ lĩnh vực bị thu hẹp; of dùng trước con số."
+   },
+   {
+    "w": "The economy contractioned last year.",
+    "r": "The economy contracted last year.",
+    "why": "Contraction là danh từ; dạng động từ là contract."
+   }
+  ],
+  "u": "Trong tin kinh tế, contraction là từ trang trọng trái nghĩa với expansion, mô tả một nền kinh tế, thị trường hay ngành thu hẹp lại trong một giai đoạn. Từ này nghe chuyên môn hơn decline hay drop, và giới kinh tế thường dùng kèm số liệu tăng trưởng hoặc theo quý. Hãy dùng nó cho sự thu hẹp dần được đo bằng con số, không dùng cho sự sụp đổ đột ngột."
+ },
+ "couple": {
+  "mis": [
+   {
+    "w": "I have couple of questions.",
+    "r": "I have a couple of questions.",
+    "why": "Cụm chỉ số lượng này cần mạo từ: a couple of."
+   },
+   {
+    "w": "A couple of students was late.",
+    "r": "A couple of students were late.",
+    "why": "Động từ chia theo danh từ số nhiều students, không theo couple."
+   }
+  ],
+  "u": "Khi nói về người, couple là hai người trong một mối quan hệ tình cảm; với hai vật đi cùng nhau, pair hợp hơn (a pair of shoes). Trong lời nói hằng ngày, a couple of có nghĩa là hai hoặc vài, nên cố ý mơ hồ. Trong tiếng Anh Anh, the couple có thể đi với động từ số nhiều, như the couple are moving abroad."
+ },
+ "cycle": {
+  "mis": [
+   {
+    "w": "The water cycle start with evaporation.",
+    "r": "The water cycle starts with evaporation.",
+    "why": "Cycle là chủ ngữ số ít nên động từ ở hiện tại cần thêm -s."
+   },
+   {
+    "w": "Many families are trapped in a cycle poverty.",
+    "r": "Many families are trapped in a cycle of poverty.",
+    "why": "Cycle cần giới từ of trước thứ được lặp lại."
+   }
+  ],
+  "u": "Cycle nhấn mạnh rằng các sự việc quay về điểm xuất phát rồi bắt đầu lại, vì vậy nó hợp với tự nhiên, kinh tế và thói quen. A vicious cycle, tiếng Anh Anh gọi là vicious circle, là tình huống xấu cứ tự nuôi dưỡng chính nó. Pattern chỉ có nghĩa là sự sắp xếp lặp lại, còn stage hay phase chỉ một phần của chu kỳ."
+ },
+ "data": {
+  "mis": [
+   {
+    "w": "We need more datas for the report.",
+    "r": "We need more data for the report.",
+    "why": "Data không bao giờ thêm -s; về gốc nó vốn đã là số nhiều."
+   },
+   {
+    "w": "I found an interesting data about sales.",
+    "r": "I found an interesting piece of data about sales.",
+    "why": "Data không đi với a hoặc an; hãy nói a piece of data hoặc a figure."
+   }
+  ],
+  "u": "Data có gốc là dạng số nhiều trong tiếng Latin, nên văn bản học thuật thường dùng động từ số nhiều (the data suggest), còn tiếng Anh hằng ngày và thương mại phần lớn coi nó là không đếm được với động từ số ít (the data shows). Cả hai đều được chấp nhận; chỉ cần nhất quán. Dạng số ít datum hiếm gặp ngoài khoa học, và information là từ đời thường đơn giản hơn."
+ },
+ "deck": {
+  "mis": [
+   {
+    "w": "We sat in the deck and watched the sea.",
+    "r": "We sat on the deck and watched the sea.",
+    "why": "Deck là một bề mặt nên tiếng Anh dùng on, không dùng in."
+   },
+   {
+    "w": "The passengers went to the downstairs deck.",
+    "r": "The passengers went down to the lower deck.",
+    "why": "Downstairs không dùng trước danh từ ở đây; các tầng trên tàu gọi là upper deck và lower deck."
+   }
+  ],
+  "u": "Trên tàu, deck chỉ từng tầng sàn, và người ta nói on deck cho tầng trên cùng ngoài trời, below deck cho bên trong. Ở nhà ở, nhất là tại Bắc Mỹ, deck là sàn gỗ nâng cao ngoài trời để thư giãn, còn patio thường lát đá hoặc bê tông sát mặt đất. Cả hai nghĩa đều đi với on."
+ },
+ "drama": {
+  "mis": [
+   {
+    "w": "She studies dramas at university.",
+    "r": "She studies drama at university.",
+    "why": "Khi là môn học hoặc loại hình nghệ thuật, drama không đếm được."
+   },
+   {
+    "w": "The ending of the film was very drama.",
+    "r": "The ending of the film was very dramatic.",
+    "why": "Drama là danh từ; sau very phải dùng tính từ dramatic."
+   }
+  ],
+  "u": "Drama không đếm được khi chỉ loại hình nghệ thuật hoặc môn học (study drama) và đếm được khi chỉ từng tác phẩm, nhất là trên truyền hình (a hospital drama). Trong văn nói, nó còn chỉ những sự việc kịch tính hoặc nhiều cảm xúc, thường mang sắc thái tiêu cực: there was a lot of drama at work. Play là một vở cụ thể diễn trên sân khấu, còn drama là phạm trù rộng hơn."
+ },
+ "elegant": {
+  "mis": [
+   {
+    "w": "She always dresses very elegant.",
+    "r": "She always dresses very elegantly.",
+    "why": "Để mô tả cách ai đó ăn mặc, phải dùng trạng từ elegantly."
+   },
+   {
+    "w": "The hotel has an elegance lobby.",
+    "r": "The hotel has an elegant lobby.",
+    "why": "Elegance là danh từ; trước danh từ phải dùng tính từ elegant."
+   }
+  ],
+  "u": "Elegant khen vẻ đẹp đến từ sự giản dị, gu thẩm mỹ và tỉ lệ hài hòa chứ không phải trang trí, nên hợp với quần áo, căn phòng, chữ viết và cả ý tưởng, như an elegant solution. Từ này tinh tế hơn pretty và điềm đạm hơn glamorous, vốn gợi sự lấp lánh. Fashionable nghĩa là đang thịnh hành, còn elegant gợi phong cách bền lâu."
+ },
+ "excellence": {
+  "mis": [
+   {
+    "w": "The hotel is known for its excellences in service.",
+    "r": "The hotel is known for its excellence in service.",
+    "why": "Excellence là danh từ không đếm được nên không có dạng số nhiều."
+   },
+   {
+    "w": "The food at the reception was excellence.",
+    "r": "The food at the reception was excellent.",
+    "why": "Sau was phải dùng tính từ excellent, không dùng danh từ."
+   }
+  ],
+  "u": "Excellence là danh từ trừu tượng, trang trọng, dùng trong tuyên bố sứ mệnh, giải thưởng và bối cảnh học thuật: a commitment to excellence, an award for excellence in teaching. Nó thường đi với in để nêu lĩnh vực. Trong lời nói thân mật, người ta khen một thứ cụ thể bằng excellent hoặc great thay vì danh từ, vốn có thể nghe như ngôn ngữ doanh nghiệp."
+ },
+ "fatigue": {
+  "mis": [
+   {
+    "w": "Many workers have a fatigue after night shifts.",
+    "r": "Many workers experience fatigue after night shifts.",
+    "why": "Fatigue không đếm được nên không đi với a."
+   },
+   {
+    "w": "I am very fatigue today.",
+    "r": "I am very fatigued today.",
+    "why": "Fatigue là danh từ; để tả cảm giác của mình hãy dùng tính từ fatigued hoặc đơn giản là tired."
+   }
+  ],
+  "u": "Fatigue trang trọng và mang màu sắc y khoa hơn tiredness, thường mô tả sự mệt mỏi sâu và kéo dài do làm việc nhiều giờ, bệnh tật hoặc thiếu ngủ. Biển báo an toàn cảnh báo về driver fatigue, và bác sĩ hỏi về fatigue như một triệu chứng. Trong trò chuyện, phần lớn mọi người chỉ nói họ exhausted hoặc worn out."
+ },
+ "franchise": {
+  "mis": [
+   {
+    "w": "He opened a franchise of coffee last year.",
+    "r": "He opened a coffee franchise last year.",
+    "why": "Tên thương hiệu hoặc loại sản phẩm thường đứng trước franchise để bổ nghĩa."
+   },
+   {
+    "w": "The franchise pays the parent company a monthly fee.",
+    "r": "The franchisee pays the parent company a monthly fee.",
+    "why": "Người mua quyền là franchisee; franchise là chính quyền kinh doanh hoặc cơ sở đó."
+   }
+  ],
+  "u": "Franchise vừa là quyền kinh doanh dưới một thương hiệu nổi tiếng vừa là từng cửa hàng tạo ra từ quyền đó, nên một thành phố có thể có hàng chục franchise của cùng một chuỗi. Công ty cấp quyền là franchisor còn người mua là franchisee. Khác với một giấy phép đơn thuần, nó thường kèm đào tạo, quy định thương hiệu và phí định kỳ."
+ },
+ "gallon": {
+  "mis": [
+   {
+    "w": "The tank holds twenty gallon of fuel.",
+    "r": "The tank holds twenty gallons of fuel.",
+    "why": "Sau số lớn hơn một, gallon phải thêm -s số nhiều."
+   },
+   {
+    "w": "Gas costs four dollars a gallons.",
+    "r": "Gas costs four dollars a gallon.",
+    "why": "Trong cách nói giá theo đơn vị với a hoặc per, đơn vị giữ dạng số ít."
+   }
+  ],
+  "u": "Gallon là đơn vị chuẩn cho xăng và sữa ở Mỹ, bằng khoảng 3,8 lít; gallon Anh lớn hơn, khoảng 4,5 lít, nên số liệu không thay thế cho nhau được. Ở Mỹ, mức tiêu hao nhiên liệu tính bằng miles per gallon, viết tắt mpg. Phần lớn các nước khác dùng lít, nên khách du lịch thường phải quy đổi."
+ },
+ "impatient": {
+  "mis": [
+   {
+    "w": "She is impatient for start her new job.",
+    "r": "She is impatient to start her new job.",
+    "why": "Trước động từ, impatient đi với to cộng động từ nguyên mẫu; impatient for chỉ đi với danh từ."
+   },
+   {
+    "w": "Don't be unpatient with the new staff.",
+    "r": "Don't be impatient with the new staff.",
+    "why": "Tiền tố phủ định của patient là im-, không phải un-."
+   }
+  ],
+  "u": "Impatient mô tả sự bực bội khi phải chờ hoặc với người chậm chạp, và thường mang ý chê nhẹ: he is impatient with beginners. Dùng with cho người hoặc tình huống, for cộng danh từ cho thứ mình muốn, và to cộng động từ cho việc mình muốn làm. Eager mang nghĩa tích cực, nhấn vào mong muốn, còn restless gợi việc không thể ngồi yên."
+ },
+ "induction": {
+  "mis": [
+   {
+    "w": "We will induction the new staff on Monday.",
+    "r": "We will induct the new staff on Monday.",
+    "why": "Induction là danh từ; động từ là induct."
+   },
+   {
+    "w": "Every new employee has to do an induction training.",
+    "r": "Every new employee has to do induction training.",
+    "why": "Training không đếm được nên induction training không đi với a."
+   }
+  ],
+  "u": "Induction là thuật ngữ quen dùng ở Anh và các nước Khối thịnh vượng chung cho quy trình đón nhân viên mới và giới thiệu công ty, quy định và đồng nghiệp. Nơi làm việc ở Mỹ thường nói orientation, còn công ty công nghệ nói onboarding. Nó thường diễn ra trong những ngày đầu và hay dùng để bổ nghĩa: induction pack, induction day."
+ },
+ "inspection": {
+  "mis": [
+   {
+    "w": "The officer made an inspection to the factory.",
+    "r": "The officer carried out an inspection of the factory.",
+    "why": "Inspection đi với of trước thứ được kiểm tra, và động từ quen dùng là carry out."
+   },
+   {
+    "w": "The building failed the inspect.",
+    "r": "The building failed the inspection.",
+    "why": "Inspect là động từ; sau mạo từ phải dùng danh từ inspection."
+   }
+  ],
+  "u": "Inspection là cuộc kiểm tra chính thức, thường theo lịch, do người có thẩm quyền thực hiện để xem các tiêu chuẩn có được đáp ứng không, như kiểm tra phòng cháy hay vệ sinh. Từ này trang trọng hơn check và ít liên quan tài chính hơn audit. Cụm on closer inspection nghĩa là khi xem xét kỹ hơn, và thường dẫn tới một chi tiết bất ngờ."
+ },
+ "item": {
+  "mis": [
+   {
+    "w": "I bought three items of furnitures.",
+    "r": "I bought three items of furniture.",
+    "why": "Furniture không đếm được; item of dùng để đếm nó nên furniture giữ dạng số ít."
+   },
+   {
+    "w": "The first item in the agenda is the budget.",
+    "r": "The first item on the agenda is the budget.",
+    "why": "Các mục trong chương trình họp hay danh sách dùng on, không dùng in."
+   }
+  ],
+  "u": "Item là từ trung tính, hơi trang trọng, chỉ một thứ trong một nhóm hoặc danh sách, nên hay xuất hiện ở cửa hàng, ngân sách và cuộc họp. Nó đặc biệt hữu ích để đếm danh từ không đếm được: an item of clothing, an item of news. Trong trò chuyện, thing tự nhiên hơn, còn article là từ trang trọng ở cửa hàng và entry chỉ một dòng trong danh sách hay sổ sách."
+ },
+ "memorandum": {
+  "mis": [
+   {
+    "w": "The director sent two memorandum yesterday.",
+    "r": "The director sent two memoranda yesterday.",
+    "why": "Dạng số nhiều là memoranda hoặc memorandums, không giữ dạng số ít."
+   },
+   {
+    "w": "The memorandum was sent for all staff.",
+    "r": "The memorandum was sent to all staff.",
+    "why": "Dùng to trước những người nhận."
+   }
+  ],
+  "u": "Memorandum là dạng đầy đủ, trang trọng của memo và nay chủ yếu xuất hiện trong văn bản pháp lý, chính phủ và ngoại giao, như a memorandum of understanding giữa hai tổ chức. Trong văn phòng hằng ngày người ta chỉ nói memo, và nhiều memo đã được thay bằng email. Cả hai dạng số nhiều memoranda và memorandums đều đúng; memoranda nghe trang trọng hơn."
+ },
+ "parade": {
+  "mis": [
+   {
+    "w": "The parade will pass at Main Street.",
+    "r": "The parade will pass along Main Street.",
+    "why": "Sự di chuyển dọc một tuyến đường dùng along hoặc through, không dùng at."
+   },
+   {
+    "w": "Thousands of people participated the parade.",
+    "r": "Thousands of people participated in the parade.",
+    "why": "Participate cần giới từ in trước sự kiện."
+   }
+  ],
+  "u": "Parade là sự kiện công cộng có kế hoạch, trong đó người, ban nhạc hoặc xe cộ di chuyển theo một tuyến đường trong khi đám đông đứng xem, thường để mừng ngày lễ, chiến thắng hay cộng đồng. Procession trang trọng và thường nghiêm trang hơn, như ở đám tang hay lễ tôn giáo, còn march có thể gợi một cuộc biểu tình. Đường phố thường bị chặn, nên thông báo hay nhắc đến parade route."
+ },
+ "patience": {
+  "mis": [
+   {
+    "w": "Thank you for your patients.",
+    "r": "Thank you for your patience.",
+    "why": "Patients là bệnh nhân; phẩm chất kiên nhẫn chờ đợi là patience."
+   },
+   {
+    "w": "He has no patience to children.",
+    "r": "He has no patience with children.",
+    "why": "Patience đi với with trước người."
+   }
+  ],
+  "u": "Patience không đếm được, mô tả sự bình thản chấp nhận việc chờ đợi, chậm trễ hay khó khăn. Trong chăm sóc khách hàng, đây là câu lịch sự được ưa chuộng: thank you for your patience nghe nhã nhặn hơn sorry for the wait. Nói patience with với người và patience for với công việc. Các động từ hay gặp là lose, run out of và test, như the delays tested our patience."
+ },
+ "projection": {
+  "mis": [
+   {
+    "w": "Our sales projection for next year are strong.",
+    "r": "Our sales projections for next year are strong.",
+    "why": "Projection đếm được, nên đi với động từ số nhiều are thì nó cũng phải ở số nhiều."
+   },
+   {
+    "w": "The projections of next quarter look good.",
+    "r": "The projections for next quarter look good.",
+    "why": "Dùng for để nêu khoảng thời gian mà ước tính hướng tới."
+   }
+  ],
+  "u": "Trong kinh doanh, projection là ước tính được tính toán về số liệu tương lai dựa trên dữ liệu và giả định hiện có, nên nghe chuyên môn hơn một lời đoán. Forecast rất gần nghĩa và phổ biến trong kinh tế; prediction rộng hơn và có thể dựa vào trực giác. Báo cáo thường dùng số nhiều, và kết quả có thể meet, exceed hoặc fall short of projections."
+ },
+ "route": {
+  "mis": [
+   {
+    "w": "Which route should I take for the airport?",
+    "r": "Which route should I take to the airport?",
+    "why": "Route đi với to trước điểm đến."
+   },
+   {
+    "w": "There are many route into teaching.",
+    "r": "There are many routes into teaching.",
+    "why": "Route đếm được nên sau many phải ở dạng số nhiều."
+   }
+  ],
+  "u": "Route là đường đi có kế hoạch hoặc cố định từ nơi này đến nơi khác, như tuyến xe buýt hay tuyến giao hàng, và theo nghĩa bóng là cách đạt một mục tiêu, như a route into a career. Từ này mang tính kế hoạch hơn way và cụ thể hơn path. Trong tiếng Anh Mỹ route có thể đọc vần với root hoặc out; người Anh đọc là root."
+ },
+ "site": {
+  "mis": [
+   {
+    "w": "The workers are in the building site.",
+    "r": "The workers are on the building site.",
+    "why": "Site thường đi với on, như on site và on the building site."
+   },
+   {
+    "w": "We visited the historic sight of the battle.",
+    "r": "We visited the historic site of the battle.",
+    "why": "Sight liên quan đến việc nhìn; nơi một sự việc đã xảy ra là site."
+   }
+  ],
+  "u": "Site là từ hơi trang trọng chỉ đúng nơi một thứ được xây dựng, đã xảy ra hoặc sẽ xảy ra, nên hợp với xây dựng, lịch sử và quy hoạch. Đừng nhầm với sight, liên quan đến việc nhìn, hay cite, nghĩa là trích dẫn. Location là từ thay thế chung chung, nhưng site gợi một khu vực được chọn hoặc dùng cho một mục đích cụ thể."
+ },
+ "stimulus": {
+  "mis": [
+   {
+    "w": "The two programs were important stimulus for growth.",
+    "r": "The two programs were important stimuli for growth.",
+    "why": "Dạng số nhiều của stimulus là stimuli."
+   },
+   {
+    "w": "The new policy will stimulus growth.",
+    "r": "The new policy will stimulate growth.",
+    "why": "Stimulus là danh từ; động từ là stimulate."
+   }
+  ],
+  "u": "Trong kinh tế, stimulus thường chỉ chi tiêu chính phủ hoặc giảm thuế nhằm thúc đẩy hoạt động khi kinh tế chững lại, và thường không đếm được: more stimulus is needed. Rộng hơn, stimulus là bất cứ thứ gì thúc đẩy hành động hay tăng trưởng. Incentive nhấn vào phần thưởng tạo động lực cho con người, còn boost là từ tương đương thân mật hằng ngày."
+ },
+ "stress": {
+  "mis": [
+   {
+    "w": "I have many stresses at work.",
+    "r": "I have a lot of stress at work.",
+    "why": "Với nghĩa áp lực tinh thần, stress thường không đếm được."
+   },
+   {
+    "w": "I am very stress about the exam.",
+    "r": "I am very stressed about the exam.",
+    "why": "Để tả cảm giác của mình, hãy dùng tính từ stressed."
+   }
+  ],
+  "u": "Stress thường không đếm được, mô tả áp lực tinh thần từ công việc, tiền bạc hay các mối quan hệ; ta nói under stress hoặc suffer from stress. Dùng stressed cho cảm giác và stressful cho tình huống gây ra nó. Nghĩa thứ hai, sự nhấn mạnh tầm quan trọng, xuất hiện trong cụm như place stress on safety và trong phát âm, khi trọng âm rơi vào một âm tiết."
+ },
+ "suite": {
+  "mis": [
+   {
+    "w": "We stayed in a sweet on the top floor.",
+    "r": "We stayed in a suite on the top floor.",
+    "why": "Suite đọc giống sweet nhưng viết khác và có nghĩa là một dãy phòng."
+   },
+   {
+    "w": "The company rents a suit on the fifth floor.",
+    "r": "The company rents a suite on the fifth floor.",
+    "why": "Suit là bộ quần áo; một dãy văn phòng liền nhau là suite."
+   }
+  ],
+  "u": "Suite là một dãy phòng liền nhau dùng như một đơn vị, như hotel suite có phòng ngủ và phòng khách, hoặc a suite of offices trong một tòa nhà văn phòng. Từ này nghe sang trọng hơn room. Hãy nhớ suite đọc y hệt sweet, còn suit, bộ quần áo, đọc giống soot hoặc với âm u dài."
+ },
+ "symbol": {
+  "mis": [
+   {
+    "w": "The tower has become symbol of the city.",
+    "r": "The tower has become a symbol of the city.",
+    "why": "Symbol đếm được nên dạng số ít cần mạo từ."
+   },
+   {
+    "w": "In many cultures, the lion symbols courage.",
+    "r": "In many cultures, the lion symbolizes courage.",
+    "why": "Symbol là danh từ; động từ là symbolize."
+   }
+  ],
+  "u": "Symbol đại diện cho một ý niệm lớn hơn chính nó, như lá cờ cho một quốc gia hay chiếc xe đắt tiền là status symbol. Sign rộng hơn và thường mang thông tin thực tế, như biển báo giao thông. Emblem thường chỉ một hình thiết kế chính thức, còn icon có thể là hình ảnh hoặc người nổi tiếng đại diện cho điều gì đó. Dùng of trước thứ được đại diện."
+ },
+ "ton": {
+  "mis": [
+   {
+    "w": "The ship can carry 500 ton of cargo.",
+    "r": "The ship can carry 500 tons of cargo.",
+    "why": "Sau số lớn hơn một, ton phải thêm -s."
+   },
+   {
+    "w": "Steel now costs $800 per tons.",
+    "r": "Steel now costs $800 per ton.",
+    "why": "Sau per đơn vị giữ dạng số ít."
+   }
+  ],
+  "u": "Ton dễ gây nhầm vì nó chỉ nhiều mức trọng lượng khác nhau: ở Mỹ short ton là 2.000 pound, long ton của Anh là 2.240 pound, còn metric ton, thường viết là tonne, bằng 1.000 kilôgam. Trong vận tải và thương mại, hãy nói rõ loại nào. Trong văn nói, weigh a ton là cách nói phóng đại độ nặng, như this suitcase weighs a ton."
+ },
+ "visa": {
+  "mis": [
+   {
+    "w": "I applied a visa last month.",
+    "r": "I applied for a visa last month.",
+    "why": "Apply cần giới từ for trước thứ mình xin."
+   },
+   {
+    "w": "You need a visa for enter the country.",
+    "r": "You need a visa to enter the country.",
+    "why": "Dùng to cộng động từ nguyên mẫu để chỉ mục đích, không dùng for."
+   }
+  ],
+  "u": "Visa là sự cho phép chính thức, đóng dấu vào hộ chiếu hoặc cấp điện tử, để bạn nhập cảnh hay lưu trú ở một nước với mục đích và thời hạn nhất định. Bạn apply for a visa, được cấp hoặc bị từ chối, và visa có thể hết hạn hoặc được gia hạn. Đừng nhầm với passport, giấy tờ chứng minh danh tính và quốc tịch."
+ },
+ "adapter": {
+  "mis": [
+   {
+    "w": "I forgot the adapter of my laptop.",
+    "r": "I forgot the adapter for my laptop.",
+    "why": "Dùng for để chỉ adapter dành cho thiết bị nào."
+   },
+   {
+    "w": "I need an adopter for my phone charger.",
+    "r": "I need an adapter for my phone charger.",
+    "why": "Adopter là người nhận nuôi trẻ em hoặc thú cưng; thiết bị là adapter."
+   }
+  ],
+  "u": "Adapter giúp hai thiết bị vốn không khớp nhau hoạt động cùng nhau, như travel adapter cho ổ cắm nước ngoài hay USB-C adapter. Một plug adapter đơn giản chỉ đổi hình dạng chỗ cắm; muốn đổi điện áp thì cần converter hoặc transformer. Adaptor là cách viết được chấp nhận trong tiếng Anh Anh, nhưng adapter phổ biến hơn."
+ },
+ "antique": {
+  "mis": [
+   {
+    "w": "My grandmother collects antics.",
+    "r": "My grandmother collects antiques.",
+    "why": "Antics là hành vi ngớ ngẩn, buồn cười; đồ cổ có giá trị là antiques."
+   },
+   {
+    "w": "This chair is very antique of the 1800s.",
+    "r": "This chair is an antique from the 1800s.",
+    "why": "Ở đây antique là danh từ đếm được cần mạo từ, và from dùng trước thời kỳ."
+   }
+  ],
+  "u": "Antique là đồ vật cũ, thường từ một trăm năm trở lên, được quý vì tuổi đời, vẻ đẹp hoặc tay nghề chế tác. Vintage dùng cho đồ ít tuổi hơn, thường là quần áo hoặc rượu. Là danh từ, nó đếm được (a shop full of antiques), và cũng có thể đứng trước danh từ khác: antique furniture. Trọng âm rơi vào âm tiết thứ hai."
+ },
+ "assassin": {
+  "mis": [
+   {
+    "w": "The assasin was arrested near the palace.",
+    "r": "The assassin was arrested near the palace.",
+    "why": "Từ này có hai lần chữ s kép: a-ss-a-ss-in."
+   },
+   {
+    "w": "The president was assassin by a gunman.",
+    "r": "The president was assassinated by a gunman.",
+    "why": "Assassin là người; động từ là assassinate."
+   }
+  ],
+  "u": "Assassin là kẻ giết một người cụ thể, thường là nhân vật công chúng như tổng thống, vì lý do chính trị, tôn giáo hoặc được thuê, nên từ này gợi sự lên kế hoạch và mục tiêu nổi bật. Murderer có thể giết bất kỳ ai vì bất kỳ lý do gì, còn hitman là từ thân mật chỉ kẻ giết thuê. Báo chí dùng would-be assassin cho kẻ đã thử nhưng thất bại."
+ },
+ "automobile": {
+  "mis": [
+   {
+    "w": "He works in automobile industry.",
+    "r": "He works in the automobile industry.",
+    "why": "Tên một ngành gọi theo cách này cần mạo từ xác định the."
+   },
+   {
+    "w": "Let's take my automobile to the beach.",
+    "r": "Let's take my car to the beach.",
+    "why": "Automobile nghe trang trọng hoặc cổ trong lời nói thân mật; car là lựa chọn tự nhiên."
+   }
+  ],
+  "u": "Automobile là từ trang trọng, chủ yếu của người Mỹ, để chỉ xe hơi, và ngày nay chủ yếu xuất hiện trong ngôn ngữ ngành công nghiệp, bảo hiểm và pháp lý hơn là trò chuyện. Người Mỹ còn rút gọn thành auto, như auto parts. Trong tiếng Anh Anh, motorcar đã cũ và car được dùng gần như mọi nơi. Vehicle rộng hơn, bao gồm cả xe tải, xe buýt và xe máy."
+ },
+ "brochure": {
+  "mis": [
+   {
+    "w": "Can I take a brochure of your hotel?",
+    "r": "Can I take a brochure about your hotel?",
+    "why": "Dùng about hoặc for để chỉ brochure giới thiệu về cái gì."
+   },
+   {
+    "w": "She handed me a brochure with just one page.",
+    "r": "She handed me a leaflet.",
+    "why": "Một tờ in đơn là leaflet hoặc flyer; brochure có nhiều trang."
+   }
+  ],
+  "u": "Brochure là cuốn sách nhỏ, thường in giấy bóng, quảng bá một sản phẩm, địa điểm hay dịch vụ bằng ảnh và mô tả ngắn. Nó chủ yếu dùng để tiếp thị, trong khi pamphlet thường mỏng hơn và thiên về thông tin, còn leaflet hay flyer chỉ là một tờ. Nhiều brochure nay ở dạng PDF. Trong tiếng Anh Mỹ trọng âm thường rơi vào âm tiết thứ hai."
+ },
+ "buffet": {
+  "mis": [
+   {
+    "w": "We had buffet for lunch.",
+    "r": "We had a buffet lunch.",
+    "why": "Buffet đếm được nên cần mạo từ hoặc đứng trước lunch để bổ nghĩa."
+   },
+   {
+    "w": "Breakfast buffet serves from six to ten.",
+    "r": "The breakfast buffet is served from six to ten.",
+    "why": "Buffet không tự phục vụ ai; nó được phục vụ, nên phải dùng bị động."
+   }
+  ],
+  "u": "Buffet là bữa ăn mà các món được bày trên bàn và khách tự lấy, phổ biến ở khách sạn, đám cưới và hội nghị. All-you-can-eat buffet tính một giá cho ăn không giới hạn. Với nghĩa này, chữ t cuối không đọc, và người Mỹ thường nhấn âm tiết thứ hai. Nó cũng có thể đứng trước danh từ: buffet breakfast, buffet table."
+ },
+ "carton": {
+  "mis": [
+   {
+    "w": "Could you buy a carton milk on your way home?",
+    "r": "Could you buy a carton of milk on your way home?",
+    "why": "Dùng of giữa vật chứa và thứ bên trong."
+   },
+   {
+    "w": "Please recycle the cartoon after use.",
+    "r": "Please recycle the carton after use.",
+    "why": "Cartoon là tranh vẽ hoặc phim hoạt hình; hộp các-tông là carton."
+   }
+  ],
+  "u": "Carton là hộp làm bằng bìa các-tông hoặc giấy tráng, dùng để đóng hàng vận chuyển hoặc bán chất lỏng và thực phẩm, như a carton of juice hay eggs. Nó nhẹ hơn crate và cụ thể hơn box. Trong chứng từ vận chuyển, carton được đếm như đơn vị hàng. Đừng nhầm với cartoon, có thêm một chữ o."
+ },
+ "compliment": {
+  "mis": [
+   {
+    "w": "Thank you for the complement on my presentation.",
+    "r": "Thank you for the compliment on my presentation.",
+    "why": "Complement viết với e nghĩa là thứ bổ sung cho đủ; lời khen là compliment viết với i."
+   },
+   {
+    "w": "She said me a nice compliment.",
+    "r": "She paid me a nice compliment.",
+    "why": "Động từ tự nhiên là pay hoặc give, và say không nhận người làm tân ngữ trực tiếp."
+   }
+  ],
+  "u": "Compliment là một lời khen cụ thể dành cho ai đó, như về công việc hay ngoại hình. Người ta pay hoặc give compliments và receive hoặc accept chúng, và mẫu thường gặp là compliments on something. Compliments of the chef nghĩa là được tặng miễn phí. Praise không đếm được và chung chung hơn, còn flattery gợi lời khen không thật lòng để lấy lòng."
+ },
+ "concierge": {
+  "mis": [
+   {
+    "w": "Ask to the concierge for a taxi.",
+    "r": "Ask the concierge for a taxi.",
+    "why": "Ask nhận người trực tiếp làm tân ngữ, không cần to."
+   },
+   {
+    "w": "Please contact with the concierge if you need a taxi.",
+    "r": "Please contact the concierge if you need a taxi.",
+    "why": "Contact là ngoại động từ nên nhận the concierge trực tiếp, không cần with."
+   }
+  ],
+  "u": "Concierge là nhân viên khách sạn có công việc vượt ra ngoài thủ tục nhận phòng: đặt nhà hàng, taxi, tour và vé, cũng như tư vấn về địa phương. Receptionist chủ yếu lo việc nhận phòng, trả phòng và thanh toán. Từ này gốc tiếng Pháp và giữ cách đọc kiểu Pháp. Khách sạn đặt concierge desk ở sảnh, thường gần lối vào chính."
+ },
+ "conductor": {
+  "mis": [
+   {
+    "w": "The conductor controlled our tickets.",
+    "r": "The conductor checked our tickets.",
+    "why": "Control không có nghĩa là kiểm tra vé trong tiếng Anh; đây là từ dễ nhầm phổ biến."
+   },
+   {
+    "w": "The conductor directed to the orchestra.",
+    "r": "The conductor directed the orchestra.",
+    "why": "Direct và conduct nhận the orchestra làm tân ngữ trực tiếp, không cần to."
+   }
+  ],
+  "u": "Conductor có hai nghĩa thông dụng được phân biệt nhờ ngữ cảnh: người chỉ huy dàn nhạc bằng đũa chỉ huy, và nhân viên soát vé trên tàu hoặc xe buýt. Trên tàu ở Anh, vai trò thứ hai còn gọi là guard hoặc ticket inspector, còn đường sắt Mỹ nói conductor. Maestro là danh xưng tôn kính chỉ dùng cho nhạc trưởng xuất sắc."
+ },
+ "costume": {
+  "mis": [
+   {
+    "w": "He wore a costume of Superman to the party.",
+    "r": "He wore a Superman costume to the party.",
+    "why": "Tên nhân vật thường đứng trước costume để bổ nghĩa."
+   },
+   {
+    "w": "Men must wear a costume to the business meeting.",
+    "r": "Men must wear a suit to the business meeting.",
+    "why": "Costume là để hóa trang thành người khác; trang phục công sở trang trọng là suit."
+   }
+  ],
+  "u": "Costume là trang phục mặc để trông giống người hoặc vật khác, như dịp Halloween, tiệc theo chủ đề hay trong một vở kịch. Nó không dùng cho quần áo trang trọng bình thường, vốn là suit hoặc outfit. Tiếng Anh Anh thường nói fancy dress cho đồ hóa trang dự tiệc. Trong sân khấu và điện ảnh, costume bao gồm toàn bộ trang phục diễn viên mặc khi diễn."
+ },
+ "digital": {
+  "mis": [
+   {
+    "w": "Many bank services are now digitally.",
+    "r": "Many bank services are now digital.",
+    "why": "Sau be phải dùng tính từ digital, không dùng trạng từ."
+   },
+   {
+    "w": "The digital is changing education.",
+    "r": "Digital technology is changing education.",
+    "why": "Digital là tính từ nên cần một danh từ theo sau."
+   }
+  ],
+  "u": "Digital mô tả bất cứ thứ gì lưu trữ hoặc xử lý thông tin dưới dạng số, mà ngày nay chủ yếu là máy tính, điện thoại và internet. Nó đối lập với analog, như đồng hồ digital so với analog. Online chỉ riêng việc kết nối internet, còn electronic đơn giản là chạy bằng điện. Những cụm như the digital age mô tả công nghệ hiện đại nói chung."
+ },
+ "diploma": {
+  "mis": [
+   {
+    "w": "She has a diploma of accounting.",
+    "r": "She has a diploma in accounting.",
+    "why": "Dùng in trước ngành học."
+   },
+   {
+    "w": "He has a diploma of bachelor in law.",
+    "r": "He has a bachelor's degree in law.",
+    "why": "Bằng cử nhân đại học gọi là degree, không gọi là diploma."
+   }
+  ],
+  "u": "Diploma là giấy tờ hoặc văn bằng chính thức bạn nhận sau khi hoàn thành một khóa học. Ở Mỹ nó thường chỉ tấm bằng trao trong lễ tốt nghiệp, nhất là high school diploma. Ở Anh và nhiều nước khác, diploma thường là văn bằng thấp hơn bằng đại học, hay tập trung vào kỹ năng thực hành hoặc nghề."
+ },
+ "exterior": {
+  "mis": [
+   {
+    "w": "The house looks old in the exterior.",
+    "r": "The house looks old on the exterior.",
+    "why": "Giống on the outside, hãy dùng on the exterior, không dùng in."
+   },
+   {
+    "w": "We need to paint the exteriors walls.",
+    "r": "We need to paint the exterior walls.",
+    "why": "Trước danh từ, exterior đóng vai bổ nghĩa nên không thêm -s số nhiều."
+   }
+  ],
+  "u": "Exterior là từ trang trọng hơn để chỉ mặt ngoài của một vật, hay gặp khi mô tả kiến trúc, bất động sản và ô tô: the exterior of the hotel, a sleek exterior. Từ trái nghĩa là interior. Trong lời nói hằng ngày, outside tự nhiên hơn. Theo nghĩa bóng, exterior của một người là vẻ bề ngoài họ thể hiện, như a calm exterior che giấu sự lo lắng."
+ },
+ "garage": {
+  "mis": [
+   {
+    "w": "I parked the car in garage.",
+    "r": "I parked the car in the garage.",
+    "why": "Garage là danh từ đếm được nên cần mạo từ."
+   },
+   {
+    "w": "I need to take my car to the garage to fix.",
+    "r": "I need to take my car to the garage to be fixed.",
+    "why": "Chiếc xe không tự sửa; nó được thợ sửa, nên dùng động từ nguyên mẫu bị động."
+   }
+  ],
+  "u": "Garage có hai nghĩa chính: nhà để xe ở nhà riêng, và cơ sở sửa xe, mà người Mỹ thường gọi là repair shop hoặc auto shop. Parking garage là bãi đỗ xe công cộng nhiều tầng. Người Mỹ nhấn âm tiết thứ hai, còn người Anh thường nhấn âm tiết đầu. Garage sale là buổi bán đồ gia dụng cũ tại nhà."
+ },
+ "graduation": {
+  "mis": [
+   {
+    "w": "I will graduation next year.",
+    "r": "I will graduate next year.",
+    "why": "Graduation là danh từ; động từ là graduate."
+   },
+   {
+    "w": "She found a job after her graduation of university.",
+    "r": "She found a job after her graduation from university.",
+    "why": "Graduation đi với from trước tên trường."
+   }
+  ],
+  "u": "Graduation vừa là việc hoàn thành khóa học ở trường phổ thông hoặc đại học, vừa là buổi lễ trao bằng. Người Mỹ còn dùng nó cho việc học xong trung học, còn ở Anh nó chủ yếu nói về đại học. Commencement là tên gọi trang trọng của buổi lễ ở Mỹ. Trong cụm chỉ thời gian, after graduation và upon graduation thường không có mạo từ."
+ },
+ "gravitation": {
+  "mis": [
+   {
+    "w": "The gravitation pull of the moon causes tides.",
+    "r": "The gravitational pull of the moon causes tides.",
+    "why": "Trước pull hoặc force phải dùng tính từ gravitational."
+   },
+   {
+    "w": "Gravitations hold the planets in orbit.",
+    "r": "Gravitation holds the planets in orbit.",
+    "why": "Gravitation không đếm được và đi với động từ số ít."
+   }
+  ],
+  "u": "Gravitation là thuật ngữ khoa học chỉ lực hút giữa mọi khối lượng, nổi tiếng nhất qua định luật vạn vật hấp dẫn của Newton. Trong tiếng Anh hằng ngày và phần lớn môn khoa học ở trường, gravity là từ thông dụng và thường chỉ lực hút của Trái Đất. Gravitation nghe chuyên môn và lý thuyết hơn, nên hợp với sách và bài giảng vật lý hơn là trò chuyện."
+ }
+}
