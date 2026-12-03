@@ -15,6 +15,9 @@ export function largePlan(plan, { large = LARGE, maxFiles = CI_MAX_FILES, maxByt
   for (const g of plan || []) { if (+g.size <= large || !g.to || +g.copies >= +g.want || out.length >= maxFiles || bytes + +g.size > maxBytes) continue; out.push(g); bytes += +g.size; }
   return out;
 }
+// Kế hoạch dry_run / health quét toàn kho: Worker trả lời lâu hơn hạn 60 s mặc định (4/12: quá giờ cả 3 lượt) → 240 s riêng cho hai lời gọi đọc này.
+export const READ_MS = 240e3;
+const readApi = (op, body) => driveApi(op, body, { timeoutMs: READ_MS });
 /** Lời gọi chỉ đọc (kế hoạch dry_run, health): Worker chậm → thử lại; hết lượt vẫn ném lỗi (đỏ). */
 export async function retryRead(fn, { tries = 3, wait = 20000 } = {}) {
   for (let i = 1; ; i++) {
@@ -26,7 +29,7 @@ export async function retryRead(fn, { tries = 3, wait = 20000 } = {}) {
 export async function ciRepair(deps = {}, opts = {}) {
   const api = deps.api || driveApi, download = deps.download || downloadCopy, upload = deps.upload || driveUpload, dir = deps.dir || fs.mkdtempSync(path.join(os.tmpdir(), 'drive-repair-'));
   let done = 0, failed = 0;
-  for (const g of largePlan((await retryRead(() => api('repair', { dry_run: true }))).plan, opts)) {
+  for (const g of largePlan((await retryRead(() => (deps.api || readApi)('repair', { dry_run: true }))).plan, opts)) {
     const file = path.join(dir, g.sha);
     try {
       const row = ((await api('where', { q: g.sha, gstate: 'ok' })).copies || []).find(c => c.sha256 === g.sha && c.file_id);
@@ -53,7 +56,7 @@ async function main() {
       await new Promise(res => setTimeout(res, 1500));
     }
     const ci = await ciRepair(); done += ci.done; failed += ci.failed;
-    const h = await retryRead(() => driveApi('health', {}));
+    const h = await retryRead(() => readApi('health', {}));
     summary(`### drive-repair\n- chép bù ${done} file (qua CI ${ci.done}) · lỗi ${failed} · còn thiếu ${left ?? 0}\n- sau health: thiếu ${h.under_replicated} · chỉ 1 bản ${h.single} · chỉ còn trên Drive mất kết nối ${h.lost_only}`);
     process.exit(h.single > 0 && failed > 0 ? 1 : 0);
   } catch (e) {
