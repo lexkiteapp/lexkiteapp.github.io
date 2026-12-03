@@ -12,7 +12,7 @@
   {
    "id": "h",
    "text": "Interview day. Suit and tie!",
-   "pause": 0.55,
+   "pause": 1.25,
    "speed": 1.4
   },
   {
@@ -27,7 +27,7 @@
   },
   {
    "id": "e",
-   "text": "He's dressed to impress for the interview.",
+   "text": "He came dressed to impress.",
    "pause": 2.2,
    "quiz": true
   },
@@ -38,6 +38,10 @@
   }
  ],
  "expr": "proud",
+ "pose": {
+  "clip": "thumbs_up",
+  "after": "h"
+ },
  "data": {
   "key": "dressed to impress",
   "forms": [
@@ -54,7 +58,7 @@
   "theme": "fashion",
   "example": {
    "ctx": "Before a big event",
-   "text": "He's dressed to impress for the interview."
+   "text": "He came dressed to impress."
   },
   "variant": "quiz",
   "quiz": {
@@ -71,13 +75,13 @@
   },
   "l1": "멋내게 차려입다",
   "l1_hook": "면접 날. 정장과 넥타이, 'dressed to impress'!",
-  "l1_ex": "그는 면접을 위해 'dressed to impress'하게 옷을 입었어.",
+  "l1_ex": "그는 눈에 띄게 멋지게 차려입고 왔어. \"dressed to impress\"",
   "right": "dressed to impress",
   "native": {
    "hook": "“dressed to impress” 무슨 뜻일까요?",
-   "tip": "“dressed to impress” = 멋내게 차려입다. 예문: “He's dressed to impress for the interview.”",
-   "caption": "“dressed to impress” 무슨 뜻일까요?\n“dressed to impress” = 멋내게 차려입다.\n예문: “He's dressed to impress for the interview.” (그는 면접을 위해 'dressed to impress'하게 옷을 입었어.)\nLexkite에서 영어 슬랭을 무료로 배워 보세요.",
-   "comment": "정답: “dressed to impress” = 멋내게 차려입다. “He's dressed to impress for the interview.” 무료로 더 연습하기: {link}",
+   "tip": "“dressed to impress” = 멋내게 차려입다. 예문: “He came dressed to impress.”",
+   "caption": "“dressed to impress” 무슨 뜻일까요?\n“dressed to impress” = 멋내게 차려입다.\n예문: “He came dressed to impress.” (그는 눈에 띄게 멋지게 차려입고 왔어. \"dressed to impress\")\nLexkite에서 영어 슬랭을 무료로 배워 보세요.",
+   "comment": "정답: “dressed to impress” = 멋내게 차려입다. “He came dressed to impress.” 무료로 더 연습하기: {link}",
    "hashtags": [
     "#영어공부",
     "#영어회화",
@@ -101,14 +105,14 @@
  },
  "lang": "ko",
  "est": {
-  "words": 21,
+  "words": 19,
   "seconds": 11.2,
-  "wpm": 113
+  "wpm": 102
  },
  "publish": {
   "title": "“dressed to impress” 무슨 뜻일까요?",
   "keyword": "dressed to impress",
-  "value": "“dressed to impress” = 멋내게 차려입다. 예문: “He's dressed to impress for the interview.”",
+  "value": "“dressed to impress” = 멋내게 차려입다. 예문: “He came dressed to impress.”",
   "hashtags": [
    "#영어공부",
    "#영어회화",
@@ -120,7 +124,7 @@
   "platforms": {
    "youtube": {
     "title": "“dressed to impress” 무슨 뜻일까요?",
-    "description": "“dressed to impress” = 멋내게 차려입다. 예문: “He's dressed to impress for the interview.”\n\n“dressed to impress” 무슨 뜻일까요?\n“dressed to impress” = 멋내게 차려입다.\n예문: “He's dressed to impress for the interview.” (그는 면접을 위해 'dressed to impress'하게 옷을 입었어.)\nLexkite에서 영어 슬랭을 무료로 배워 보세요.\n\nhttps://lexkite.com/app/#/phrases\n\n#영어공부 #영어회화 #영어독학 #lexkite",
+    "description": "“dressed to impress” = 멋내게 차려입다. 예문: “He came dressed to impress.”\n\n“dressed to impress” 무슨 뜻일까요?\n“dressed to impress” = 멋내게 차려입다.\n예문: “He came dressed to impress.” (그는 눈에 띄게 멋지게 차려입고 왔어. \"dressed to impress\")\nLexkite에서 영어 슬랭을 무료로 배워 보세요.\n\nhttps://lexkite.com/app/#/phrases\n\n#영어공부 #영어회화 #영어독학 #lexkite",
     "tags": [
      "dressed to impress",
      "learn english",
@@ -128,10 +132,10 @@
     ]
    },
    "facebook": {
-    "text": "“dressed to impress” 무슨 뜻일까요?\n“dressed to impress” = 멋내게 차려입다.\n예문: “He's dressed to impress for the interview.” (그는 면접을 위해 'dressed to impress'하게 옷을 입었어.)\nLexkite에서 영어 슬랭을 무료로 배워 보세요.\n\nhttps://lexkite.com/app/#/phrases"
+    "text": "“dressed to impress” 무슨 뜻일까요?\n“dressed to impress” = 멋내게 차려입다.\n예문: “He came dressed to impress.” (그는 눈에 띄게 멋지게 차려입고 왔어. \"dressed to impress\")\nLexkite에서 영어 슬랭을 무료로 배워 보세요.\n\nhttps://lexkite.com/app/#/phrases"
    },
    "instagram": {
-    "caption": "“dressed to impress” 무슨 뜻일까요?\n\n“dressed to impress” = 멋내게 차려입다. 예문: “He's dressed to impress for the interview.”\n\nlexkite.com",
+    "caption": "“dressed to impress” 무슨 뜻일까요?\n\n“dressed to impress” = 멋내게 차려입다. 예문: “He came dressed to impress.”\n\nlexkite.com",
     "hashtags": [
      "#영어공부",
      "#영어회화",
@@ -140,10 +144,10 @@
     ]
    },
    "tiktok": {
-    "caption": "“dressed to impress” 무슨 뜻일까요? “dressed to impress” = 멋내게 차려입다. 예문: “He's dressed to impress for the interview.” #영어공부 #영어회화 #영어독학"
+    "caption": "“dressed to impress” 무슨 뜻일까요? “dressed to impress” = 멋내게 차려입다. 예문: “He came dressed to impress.” #영어공부 #영어회화 #영어독학"
    }
   },
-  "first_comment": "정답: “dressed to impress” = 멋내게 차려입다. “He's dressed to impress for the interview.” 무료로 더 연습하기: {link}",
+  "first_comment": "정답: “dressed to impress” = 멋내게 차려입다. “He came dressed to impress.” 무료로 더 연습하기: {link}",
   "lang": "ko"
  }
 }

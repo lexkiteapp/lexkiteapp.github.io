@@ -11,7 +11,7 @@
  "lines": [
   {
    "id": "h",
-   "text": "Party ended at eight. Seriously?",
+   "text": "The party ended at eight?",
    "pause": 0.55,
    "speed": 1.4
   },
@@ -68,7 +68,7 @@
    "why": "It sounds hurtful."
   },
   "l1": "น่าเบื่อ",
-  "l1_hook": "งานเลี้ยงจบตอนแปดโมงแล้ว จริงเหรอ?",
+  "l1_hook": "งานเลี้ยงจบแค่แปดโมง? น่า \"lame\" จริงๆ.",
   "l1_ex": "งานปาร์ตี้นั้น \"lame\" ครับ.",
   "right": "lame",
   "native": {
@@ -92,7 +92,7 @@
  },
  "hook": {
   "line": "h",
-  "text": "Party ended at eight. Seriously?"
+  "text": "The party ended at eight?"
  },
  "src": {
   "slang": "lame"

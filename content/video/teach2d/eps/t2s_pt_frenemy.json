@@ -11,8 +11,8 @@
  "lines": [
   {
    "id": "h",
-   "text": "We smile, but we compete!",
-   "pause": 0.55,
+   "text": "We're friends, but we compete!",
+   "pause": 1.25,
    "speed": 1.4
   },
   {
@@ -22,12 +22,12 @@
   },
   {
    "id": "m",
-   "text": "A friend who is also a rival.",
+   "text": "A friend and a rival.",
    "pause": 0.2
   },
   {
    "id": "e",
-   "text": "She's my frenemy, always competing with me.",
+   "text": "She's my frenemy at school.",
    "pause": 2.4,
    "quiz": true
   },
@@ -38,13 +38,17 @@
   }
  ],
  "expr": "confused",
+ "pose": {
+  "clip": "thinking",
+  "after": "h"
+ },
  "data": {
   "key": "frenemy",
   "forms": [
    "frenemies"
   ],
   "ipa": "/ˈfrenəmi/",
-  "mean": "A friend who is also a rival.",
+  "mean": "A friend and a rival.",
   "define": "Someone who acts friendly but competes with you.",
   "vi": "Bạn mà như đối thủ",
   "reg": "casual",
@@ -54,7 +58,7 @@
   "theme": "drama",
   "example": {
    "ctx": "Talking about a classmate",
-   "text": "She's my frenemy, always competing with me."
+   "text": "She's my frenemy at school."
   },
   "variant": "misuse",
   "quiz": {
@@ -70,14 +74,14 @@
    "why": "It suggests you secretly dislike her."
   },
   "l1": "rival amigável",
-  "l1_hook": "Nós sorrimos, mas competimos!",
-  "l1_ex": "Ela é minha \"frenemy\", sempre competindo comigo.",
+  "l1_hook": "Somos 'frenemy', mas competimos!",
+  "l1_ex": "Ela é minha 'frenemy' na escola.",
   "right": "frenemy",
   "native": {
    "hook": "O que significa “frenemy”?",
-   "tip": "“frenemy” = rival amigável. Exemplo: “She's my frenemy, always competing with me.”",
-   "caption": "O que significa “frenemy”?\n“frenemy” = rival amigável.\nExemplo: “She's my frenemy, always competing with me.” (Ela é minha \"frenemy\", sempre competindo comigo.)\nAprenda gírias em inglês de graça no Lexkite.",
-   "comment": "Resposta: “frenemy” = rival amigável. “She's my frenemy, always competing with me.” Pratique mais de graça: {link}",
+   "tip": "“frenemy” = rival amigável. Exemplo: “She's my frenemy at school.”",
+   "caption": "O que significa “frenemy”?\n“frenemy” = rival amigável.\nExemplo: “She's my frenemy at school.” (Ela é minha 'frenemy' na escola.)\nAprenda gírias em inglês de graça no Lexkite.",
+   "comment": "Resposta: “frenemy” = rival amigável. “She's my frenemy at school.” Pratique mais de graça: {link}",
    "hashtags": [
     "#aprenderingles",
     "#inglesfacil",
@@ -94,21 +98,21 @@
  },
  "hook": {
   "line": "h",
-  "text": "We smile, but we compete!"
+  "text": "We're friends, but we compete!"
  },
  "src": {
   "slang": "frenemy"
  },
  "lang": "pt",
  "est": {
-  "words": 22,
-  "seconds": 11.7,
-  "wpm": 112
+  "words": 18,
+  "seconds": 11.0,
+  "wpm": 98
  },
  "publish": {
   "title": "O que significa “frenemy”?",
   "keyword": "frenemy",
-  "value": "“frenemy” = rival amigável. Exemplo: “She's my frenemy, always competing with me.”",
+  "value": "“frenemy” = rival amigável. Exemplo: “She's my frenemy at school.”",
   "hashtags": [
    "#aprenderingles",
    "#inglesfacil",
@@ -116,11 +120,11 @@
    "#lexkite"
   ],
   "link": "https://lexkite.com/app/#/phrases",
-  "script_words": 14,
+  "script_words": 12,
   "platforms": {
    "youtube": {
     "title": "O que significa “frenemy”?",
-    "description": "“frenemy” = rival amigável. Exemplo: “She's my frenemy, always competing with me.”\n\nO que significa “frenemy”?\n“frenemy” = rival amigável.\nExemplo: “She's my frenemy, always competing with me.” (Ela é minha \"frenemy\", sempre competindo comigo.)\nAprenda gírias em inglês de graça no Lexkite.\n\nhttps://lexkite.com/app/#/phrases\n\n#aprenderingles #inglesfacil #inglesonline #lexkite",
+    "description": "“frenemy” = rival amigável. Exemplo: “She's my frenemy at school.”\n\nO que significa “frenemy”?\n“frenemy” = rival amigável.\nExemplo: “She's my frenemy at school.” (Ela é minha 'frenemy' na escola.)\nAprenda gírias em inglês de graça no Lexkite.\n\nhttps://lexkite.com/app/#/phrases\n\n#aprenderingles #inglesfacil #inglesonline #lexkite",
     "tags": [
      "frenemy",
      "learn english",
@@ -128,10 +132,10 @@
     ]
    },
    "facebook": {
-    "text": "O que significa “frenemy”?\n“frenemy” = rival amigável.\nExemplo: “She's my frenemy, always competing with me.” (Ela é minha \"frenemy\", sempre competindo comigo.)\nAprenda gírias em inglês de graça no Lexkite.\n\nhttps://lexkite.com/app/#/phrases"
+    "text": "O que significa “frenemy”?\n“frenemy” = rival amigável.\nExemplo: “She's my frenemy at school.” (Ela é minha 'frenemy' na escola.)\nAprenda gírias em inglês de graça no Lexkite.\n\nhttps://lexkite.com/app/#/phrases"
    },
    "instagram": {
-    "caption": "O que significa “frenemy”?\n\n“frenemy” = rival amigável. Exemplo: “She's my frenemy, always competing with me.”\n\nlexkite.com",
+    "caption": "O que significa “frenemy”?\n\n“frenemy” = rival amigável. Exemplo: “She's my frenemy at school.”\n\nlexkite.com",
     "hashtags": [
      "#aprenderingles",
      "#inglesfacil",
@@ -140,10 +144,10 @@
     ]
    },
    "tiktok": {
-    "caption": "O que significa “frenemy”? “frenemy” = rival amigável. Exemplo: “She's my frenemy, always competing with m… #aprenderingles #inglesfacil #inglesonline"
+    "caption": "O que significa “frenemy”? “frenemy” = rival amigável. Exemplo: “She's my frenemy at school.” #aprenderingles #inglesfacil #inglesonline"
    }
   },
-  "first_comment": "Resposta: “frenemy” = rival amigável. “She's my frenemy, always competing with me.” Pratique mais de graça: {link}",
+  "first_comment": "Resposta: “frenemy” = rival amigável. “She's my frenemy at school.” Pratique mais de graça: {link}",
   "lang": "pt"
  }
 }

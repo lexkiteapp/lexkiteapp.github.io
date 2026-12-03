@@ -11,9 +11,8 @@
  "lines": [
   {
    "id": "h",
-   "text": "I replayed this song twenty times!",
-   "pause": 1.25,
-   "speed": 1.4
+   "text": "This song, on repeat!",
+   "pause": 1.25
   },
   {
    "id": "k",
@@ -80,15 +79,15 @@
  },
  "hook": {
   "line": "h",
-  "text": "I replayed this song twenty times!"
+  "text": "This song, on repeat!"
  },
  "src": {
   "slang": "obsessed"
  },
  "est": {
-  "words": 19,
-  "seconds": 11.2,
-  "wpm": 102
+  "words": 17,
+  "seconds": 10.5,
+  "wpm": 98
  },
  "publish": {
   "title": "What does \"obsessed\" mean?",
@@ -102,7 +101,7 @@
    "#englishtips"
   ],
   "link": "https://lexkite.com/app/#/phrases",
-  "script_words": 12,
+  "script_words": 10,
   "platforms": {
    "youtube": {
     "title": "What does \"obsessed\" mean?",

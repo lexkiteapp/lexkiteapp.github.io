@@ -11,8 +11,8 @@
  "lines": [
   {
    "id": "h",
-   "text": "We smile, but we compete!",
-   "pause": 0.55,
+   "text": "We're friends, but we compete!",
+   "pause": 1.25,
    "speed": 1.4
   },
   {
@@ -22,12 +22,12 @@
   },
   {
    "id": "m",
-   "text": "A friend who is also a rival.",
+   "text": "A friend and a rival.",
    "pause": 0.2
   },
   {
    "id": "e",
-   "text": "She's my frenemy, always competing with me.",
+   "text": "She's my frenemy at school.",
    "pause": 2.4,
    "quiz": true
   },
@@ -38,13 +38,17 @@
   }
  ],
  "expr": "confused",
+ "pose": {
+  "clip": "thinking",
+  "after": "h"
+ },
  "data": {
   "key": "frenemy",
   "forms": [
    "frenemies"
   ],
   "ipa": "/ˈfrenəmi/",
-  "mean": "A friend who is also a rival.",
+  "mean": "A friend and a rival.",
   "define": "Someone who acts friendly but competes with you.",
   "vi": "Bạn mà như đối thủ",
   "reg": "casual",
@@ -54,7 +58,7 @@
   "theme": "drama",
   "example": {
    "ctx": "Talking about a classmate",
-   "text": "She's my frenemy, always competing with me."
+   "text": "She's my frenemy at school."
   },
   "variant": "misuse",
   "quiz": {
@@ -70,14 +74,14 @@
    "why": "It suggests you secretly dislike her."
   },
   "l1": "เพื่อนคู่แข่ง",
-  "l1_hook": "เรายิ้มกัน แต่ก็แข่งขันกัน!",
-  "l1_ex": "เธอเป็น \"frenemy\" ของฉัน, มักจะแข่งขันกับฉันเสมอ.",
+  "l1_hook": "เราเป็นเพื่อนกัน แต่ก็ต้องแข่งขันกัน \"frenemy\"!",
+  "l1_ex": "เธอเป็น \"frenemy\" ของฉันที่โรงเรียน.",
   "right": "frenemy",
   "native": {
    "hook": "“frenemy” แปลว่าอะไร?",
-   "tip": "“frenemy” = เพื่อนคู่แข่ง. ตัวอย่าง: “She's my frenemy, always competing with me.”",
-   "caption": "“frenemy” แปลว่าอะไร?\n“frenemy” = เพื่อนคู่แข่ง.\nตัวอย่าง: “She's my frenemy, always competing with me.” (เธอเป็น \"frenemy\" ของฉัน, มักจะแข่งขันกับฉันเสมอ.)\nเรียนสแลงภาษาอังกฤษฟรีกับ Lexkite",
-   "comment": "คำตอบ: “frenemy” = เพื่อนคู่แข่ง. “She's my frenemy, always competing with me.” ฝึกเพิ่มฟรี: {link}",
+   "tip": "“frenemy” = เพื่อนคู่แข่ง. ตัวอย่าง: “She's my frenemy at school.”",
+   "caption": "“frenemy” แปลว่าอะไร?\n“frenemy” = เพื่อนคู่แข่ง.\nตัวอย่าง: “She's my frenemy at school.” (เธอเป็น \"frenemy\" ของฉันที่โรงเรียน.)\nเรียนสแลงภาษาอังกฤษฟรีกับ Lexkite",
+   "comment": "คำตอบ: “frenemy” = เพื่อนคู่แข่ง. “She's my frenemy at school.” ฝึกเพิ่มฟรี: {link}",
    "hashtags": [
     "#เรียนภาษาอังกฤษ",
     "#ภาษาอังกฤษ",
@@ -94,21 +98,21 @@
  },
  "hook": {
   "line": "h",
-  "text": "We smile, but we compete!"
+  "text": "We're friends, but we compete!"
  },
  "src": {
   "slang": "frenemy"
  },
  "lang": "th",
  "est": {
-  "words": 22,
-  "seconds": 11.7,
-  "wpm": 112
+  "words": 18,
+  "seconds": 11.0,
+  "wpm": 98
  },
  "publish": {
   "title": "“frenemy” แปลว่าอะไร?",
   "keyword": "frenemy",
-  "value": "“frenemy” = เพื่อนคู่แข่ง. ตัวอย่าง: “She's my frenemy, always competing with me.”",
+  "value": "“frenemy” = เพื่อนคู่แข่ง. ตัวอย่าง: “She's my frenemy at school.”",
   "hashtags": [
    "#เรียนภาษาอังกฤษ",
    "#ภาษาอังกฤษ",
@@ -116,11 +120,11 @@
    "#lexkite"
   ],
   "link": "https://lexkite.com/app/#/phrases",
-  "script_words": 14,
+  "script_words": 12,
   "platforms": {
    "youtube": {
     "title": "“frenemy” แปลว่าอะไร?",
-    "description": "“frenemy” = เพื่อนคู่แข่ง. ตัวอย่าง: “She's my frenemy, always competing with me.”\n\n“frenemy” แปลว่าอะไร?\n“frenemy” = เพื่อนคู่แข่ง.\nตัวอย่าง: “She's my frenemy, always competing with me.” (เธอเป็น \"frenemy\" ของฉัน, มักจะแข่งขันกับฉันเสมอ.)\nเรียนสแลงภาษาอังกฤษฟรีกับ Lexkite\n\nhttps://lexkite.com/app/#/phrases\n\n#เรียนภาษาอังกฤษ #ภาษาอังกฤษ #พูดอังกฤษ #lexkite",
+    "description": "“frenemy” = เพื่อนคู่แข่ง. ตัวอย่าง: “She's my frenemy at school.”\n\n“frenemy” แปลว่าอะไร?\n“frenemy” = เพื่อนคู่แข่ง.\nตัวอย่าง: “She's my frenemy at school.” (เธอเป็น \"frenemy\" ของฉันที่โรงเรียน.)\nเรียนสแลงภาษาอังกฤษฟรีกับ Lexkite\n\nhttps://lexkite.com/app/#/phrases\n\n#เรียนภาษาอังกฤษ #ภาษาอังกฤษ #พูดอังกฤษ #lexkite",
     "tags": [
      "frenemy",
      "learn english",
@@ -128,10 +132,10 @@
     ]
    },
    "facebook": {
-    "text": "“frenemy” แปลว่าอะไร?\n“frenemy” = เพื่อนคู่แข่ง.\nตัวอย่าง: “She's my frenemy, always competing with me.” (เธอเป็น \"frenemy\" ของฉัน, มักจะแข่งขันกับฉันเสมอ.)\nเรียนสแลงภาษาอังกฤษฟรีกับ Lexkite\n\nhttps://lexkite.com/app/#/phrases"
+    "text": "“frenemy” แปลว่าอะไร?\n“frenemy” = เพื่อนคู่แข่ง.\nตัวอย่าง: “She's my frenemy at school.” (เธอเป็น \"frenemy\" ของฉันที่โรงเรียน.)\nเรียนสแลงภาษาอังกฤษฟรีกับ Lexkite\n\nhttps://lexkite.com/app/#/phrases"
    },
    "instagram": {
-    "caption": "“frenemy” แปลว่าอะไร?\n\n“frenemy” = เพื่อนคู่แข่ง. ตัวอย่าง: “She's my frenemy, always competing with me.”\n\nlexkite.com",
+    "caption": "“frenemy” แปลว่าอะไร?\n\n“frenemy” = เพื่อนคู่แข่ง. ตัวอย่าง: “She's my frenemy at school.”\n\nlexkite.com",
     "hashtags": [
      "#เรียนภาษาอังกฤษ",
      "#ภาษาอังกฤษ",
@@ -140,10 +144,10 @@
     ]
    },
    "tiktok": {
-    "caption": "“frenemy” แปลว่าอะไร? “frenemy” = เพื่อนคู่แข่ง. ตัวอย่าง: “She's my frenemy, always competing with me.” #เรียนภาษาอังกฤษ #ภาษาอังกฤษ #พูดอังกฤษ"
+    "caption": "“frenemy” แปลว่าอะไร? “frenemy” = เพื่อนคู่แข่ง. ตัวอย่าง: “She's my frenemy at school.” #เรียนภาษาอังกฤษ #ภาษาอังกฤษ #พูดอังกฤษ"
    }
   },
-  "first_comment": "คำตอบ: “frenemy” = เพื่อนคู่แข่ง. “She's my frenemy, always competing with me.” ฝึกเพิ่มฟรี: {link}",
+  "first_comment": "คำตอบ: “frenemy” = เพื่อนคู่แข่ง. “She's my frenemy at school.” ฝึกเพิ่มฟรี: {link}",
   "lang": "th"
  }
 }

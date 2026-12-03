@@ -11,8 +11,8 @@
  "lines": [
   {
    "id": "h",
-   "text": "We smile, but we compete!",
-   "pause": 0.55,
+   "text": "We're friends, but we compete!",
+   "pause": 1.25,
    "speed": 1.4
   },
   {
@@ -22,12 +22,12 @@
   },
   {
    "id": "m",
-   "text": "A friend who is also a rival.",
+   "text": "A friend and a rival.",
    "pause": 0.2
   },
   {
    "id": "e",
-   "text": "She's my frenemy, always competing with me.",
+   "text": "She's my frenemy at school.",
    "pause": 2.4,
    "quiz": true
   },
@@ -38,13 +38,17 @@
   }
  ],
  "expr": "confused",
+ "pose": {
+  "clip": "thinking",
+  "after": "h"
+ },
  "data": {
   "key": "frenemy",
   "forms": [
    "frenemies"
   ],
   "ipa": "/ˈfrenəmi/",
-  "mean": "A friend who is also a rival.",
+  "mean": "A friend and a rival.",
   "define": "Someone who acts friendly but competes with you.",
   "vi": "Bạn mà như đối thủ",
   "reg": "casual",
@@ -54,7 +58,7 @@
   "theme": "drama",
   "example": {
    "ctx": "Talking about a classmate",
-   "text": "She's my frenemy, always competing with me."
+   "text": "She's my frenemy at school."
   },
   "variant": "misuse",
   "quiz": {
@@ -70,14 +74,14 @@
    "why": "It suggests you secretly dislike her."
   },
   "l1": "صديق عدائي",
-  "l1_hook": "نبتسم، لكننا نتنافس!",
-  "l1_ex": "إنها \"frenemy\" بالنسبة لي، وتتنافس معي دائماً.",
+  "l1_hook": "نحن أصدقاء، لكننا نتنافس!",
+  "l1_ex": "إنها \"frenemy\" لي في المدرسة.",
   "right": "frenemy",
   "native": {
    "hook": "ما معنى “frenemy”؟",
-   "tip": "“frenemy” = صديق عدائي. مثال: “She's my frenemy, always competing with me.”",
-   "caption": "ما معنى “frenemy”؟\n“frenemy” = صديق عدائي.\nمثال: “She's my frenemy, always competing with me.” (إنها \"frenemy\" بالنسبة لي، وتتنافس معي دائماً.)\nتعلّم العامية الإنجليزية مجانًا مع Lexkite.",
-   "comment": "الإجابة: “frenemy” = صديق عدائي. “She's my frenemy, always competing with me.” تدرّب أكثر مجانًا: {link}",
+   "tip": "“frenemy” = صديق عدائي. مثال: “She's my frenemy at school.”",
+   "caption": "ما معنى “frenemy”؟\n“frenemy” = صديق عدائي.\nمثال: “She's my frenemy at school.” (إنها \"frenemy\" لي في المدرسة.)\nتعلّم العامية الإنجليزية مجانًا مع Lexkite.",
+   "comment": "الإجابة: “frenemy” = صديق عدائي. “She's my frenemy at school.” تدرّب أكثر مجانًا: {link}",
    "hashtags": [
     "#تعلم_الانجليزية",
     "#اللغة_الانجليزية",
@@ -94,21 +98,21 @@
  },
  "hook": {
   "line": "h",
-  "text": "We smile, but we compete!"
+  "text": "We're friends, but we compete!"
  },
  "src": {
   "slang": "frenemy"
  },
  "lang": "ar",
  "est": {
-  "words": 22,
-  "seconds": 11.7,
-  "wpm": 112
+  "words": 18,
+  "seconds": 11.0,
+  "wpm": 98
  },
  "publish": {
   "title": "ما معنى “frenemy”؟",
   "keyword": "frenemy",
-  "value": "“frenemy” = صديق عدائي. مثال: “She's my frenemy, always competing with me.”",
+  "value": "“frenemy” = صديق عدائي. مثال: “She's my frenemy at school.”",
   "hashtags": [
    "#تعلم_الانجليزية",
    "#اللغة_الانجليزية",
@@ -116,11 +120,11 @@
    "#lexkite"
   ],
   "link": "https://lexkite.com/app/#/phrases",
-  "script_words": 14,
+  "script_words": 12,
   "platforms": {
    "youtube": {
     "title": "ما معنى “frenemy”؟",
-    "description": "“frenemy” = صديق عدائي. مثال: “She's my frenemy, always competing with me.”\n\nما معنى “frenemy”؟\n“frenemy” = صديق عدائي.\nمثال: “She's my frenemy, always competing with me.” (إنها \"frenemy\" بالنسبة لي، وتتنافس معي دائماً.)\nتعلّم العامية الإنجليزية مجانًا مع Lexkite.\n\nhttps://lexkite.com/app/#/phrases\n\n#تعلم_الانجليزية #اللغة_الانجليزية #englishlearning #lexkite",
+    "description": "“frenemy” = صديق عدائي. مثال: “She's my frenemy at school.”\n\nما معنى “frenemy”؟\n“frenemy” = صديق عدائي.\nمثال: “She's my frenemy at school.” (إنها \"frenemy\" لي في المدرسة.)\nتعلّم العامية الإنجليزية مجانًا مع Lexkite.\n\nhttps://lexkite.com/app/#/phrases\n\n#تعلم_الانجليزية #اللغة_الانجليزية #englishlearning #lexkite",
     "tags": [
      "frenemy",
      "learn english",
@@ -128,10 +132,10 @@
     ]
    },
    "facebook": {
-    "text": "ما معنى “frenemy”؟\n“frenemy” = صديق عدائي.\nمثال: “She's my frenemy, always competing with me.” (إنها \"frenemy\" بالنسبة لي، وتتنافس معي دائماً.)\nتعلّم العامية الإنجليزية مجانًا مع Lexkite.\n\nhttps://lexkite.com/app/#/phrases"
+    "text": "ما معنى “frenemy”؟\n“frenemy” = صديق عدائي.\nمثال: “She's my frenemy at school.” (إنها \"frenemy\" لي في المدرسة.)\nتعلّم العامية الإنجليزية مجانًا مع Lexkite.\n\nhttps://lexkite.com/app/#/phrases"
    },
    "instagram": {
-    "caption": "ما معنى “frenemy”؟\n\n“frenemy” = صديق عدائي. مثال: “She's my frenemy, always competing with me.”\n\nlexkite.com",
+    "caption": "ما معنى “frenemy”؟\n\n“frenemy” = صديق عدائي. مثال: “She's my frenemy at school.”\n\nlexkite.com",
     "hashtags": [
      "#تعلم_الانجليزية",
      "#اللغة_الانجليزية",
@@ -140,10 +144,10 @@
     ]
    },
    "tiktok": {
-    "caption": "ما معنى “frenemy”؟ “frenemy” = صديق عدائي. مثال: “She's my frenemy, always competing with me.” #تعلم_الانجليزية #اللغة_الانجليزية #englishlearning"
+    "caption": "ما معنى “frenemy”؟ “frenemy” = صديق عدائي. مثال: “She's my frenemy at school.” #تعلم_الانجليزية #اللغة_الانجليزية #englishlearning"
    }
   },
-  "first_comment": "الإجابة: “frenemy” = صديق عدائي. “She's my frenemy, always competing with me.” تدرّب أكثر مجانًا: {link}",
+  "first_comment": "الإجابة: “frenemy” = صديق عدائي. “She's my frenemy at school.” تدرّب أكثر مجانًا: {link}",
   "lang": "ar"
  }
 }

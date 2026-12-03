@@ -11,8 +11,8 @@
  "lines": [
   {
    "id": "h",
-   "text": "We smile, but we compete!",
-   "pause": 0.55,
+   "text": "We're friends, but we compete!",
+   "pause": 1.25,
    "speed": 1.4
   },
   {
@@ -22,12 +22,12 @@
   },
   {
    "id": "m",
-   "text": "A friend who is also a rival.",
+   "text": "A friend and a rival.",
    "pause": 0.2
   },
   {
    "id": "e",
-   "text": "She's my frenemy, always competing with me.",
+   "text": "She's my frenemy at school.",
    "pause": 2.4,
    "quiz": true
   },
@@ -38,13 +38,17 @@
   }
  ],
  "expr": "confused",
+ "pose": {
+  "clip": "thinking",
+  "after": "h"
+ },
  "data": {
   "key": "frenemy",
   "forms": [
    "frenemies"
   ],
   "ipa": "/ˈfrenəmi/",
-  "mean": "A friend who is also a rival.",
+  "mean": "A friend and a rival.",
   "define": "Someone who acts friendly but competes with you.",
   "vi": "Bạn mà như đối thủ",
   "reg": "casual",
@@ -54,7 +58,7 @@
   "theme": "drama",
   "example": {
    "ctx": "Talking about a classmate",
-   "text": "She's my frenemy, always competing with me."
+   "text": "She's my frenemy at school."
   },
   "variant": "misuse",
   "quiz": {
@@ -70,14 +74,14 @@
    "why": "It suggests you secretly dislike her."
   },
   "l1": "フレネミー",
-  "l1_hook": "「We smile, but we compete!」と聞かれたら、\"frenemy\" と言ってみよう。",
-  "l1_ex": "彼女は私の \"frenemy\" で、いつも私と競い合っている。",
+  "l1_hook": "私たちは友達だけど、競い合ってる。\"frenemy\"だね。",
+  "l1_ex": "彼女は学校での私のfrenemyです。",
   "right": "frenemy",
   "native": {
    "hook": "「frenemy」ってどういう意味？",
-   "tip": "“frenemy” = フレネミー. 例文: “She's my frenemy, always competing with me.”",
-   "caption": "「frenemy」ってどういう意味？\n“frenemy” = フレネミー.\n例文: “She's my frenemy, always competing with me.” (彼女は私の \"frenemy\" で、いつも私と競い合っている。)\nLexkiteで英語のスラングを無料で学ぼう。",
-   "comment": "答え: “frenemy” = フレネミー. “She's my frenemy, always competing with me.” 無料でもっと練習: {link}",
+   "tip": "“frenemy” = フレネミー. 例文: “She's my frenemy at school.”",
+   "caption": "「frenemy」ってどういう意味？\n“frenemy” = フレネミー.\n例文: “She's my frenemy at school.” (彼女は学校での私のfrenemyです。)\nLexkiteで英語のスラングを無料で学ぼう。",
+   "comment": "答え: “frenemy” = フレネミー. “She's my frenemy at school.” 無料でもっと練習: {link}",
    "hashtags": [
     "#英語学習",
     "#英会話",
@@ -94,21 +98,21 @@
  },
  "hook": {
   "line": "h",
-  "text": "We smile, but we compete!"
+  "text": "We're friends, but we compete!"
  },
  "src": {
   "slang": "frenemy"
  },
  "lang": "ja",
  "est": {
-  "words": 22,
-  "seconds": 11.7,
-  "wpm": 112
+  "words": 18,
+  "seconds": 11.0,
+  "wpm": 98
  },
  "publish": {
   "title": "「frenemy」ってどういう意味？",
   "keyword": "frenemy",
-  "value": "“frenemy” = フレネミー. 例文: “She's my frenemy, always competing with me.”",
+  "value": "“frenemy” = フレネミー. 例文: “She's my frenemy at school.”",
   "hashtags": [
    "#英語学習",
    "#英会話",
@@ -116,11 +120,11 @@
    "#lexkite"
   ],
   "link": "https://lexkite.com/app/#/phrases",
-  "script_words": 14,
+  "script_words": 12,
   "platforms": {
    "youtube": {
     "title": "「frenemy」ってどういう意味？",
-    "description": "“frenemy” = フレネミー. 例文: “She's my frenemy, always competing with me.”\n\n「frenemy」ってどういう意味？\n“frenemy” = フレネミー.\n例文: “She's my frenemy, always competing with me.” (彼女は私の \"frenemy\" で、いつも私と競い合っている。)\nLexkiteで英語のスラングを無料で学ぼう。\n\nhttps://lexkite.com/app/#/phrases\n\n#英語学習 #英会話 #英語勉強 #lexkite",
+    "description": "“frenemy” = フレネミー. 例文: “She's my frenemy at school.”\n\n「frenemy」ってどういう意味？\n“frenemy” = フレネミー.\n例文: “She's my frenemy at school.” (彼女は学校での私のfrenemyです。)\nLexkiteで英語のスラングを無料で学ぼう。\n\nhttps://lexkite.com/app/#/phrases\n\n#英語学習 #英会話 #英語勉強 #lexkite",
     "tags": [
      "frenemy",
      "learn english",
@@ -128,10 +132,10 @@
     ]
    },
    "facebook": {
-    "text": "「frenemy」ってどういう意味？\n“frenemy” = フレネミー.\n例文: “She's my frenemy, always competing with me.” (彼女は私の \"frenemy\" で、いつも私と競い合っている。)\nLexkiteで英語のスラングを無料で学ぼう。\n\nhttps://lexkite.com/app/#/phrases"
+    "text": "「frenemy」ってどういう意味？\n“frenemy” = フレネミー.\n例文: “She's my frenemy at school.” (彼女は学校での私のfrenemyです。)\nLexkiteで英語のスラングを無料で学ぼう。\n\nhttps://lexkite.com/app/#/phrases"
    },
    "instagram": {
-    "caption": "「frenemy」ってどういう意味？\n\n“frenemy” = フレネミー. 例文: “She's my frenemy, always competing with me.”\n\nlexkite.com",
+    "caption": "「frenemy」ってどういう意味？\n\n“frenemy” = フレネミー. 例文: “She's my frenemy at school.”\n\nlexkite.com",
     "hashtags": [
      "#英語学習",
      "#英会話",
@@ -140,10 +144,10 @@
     ]
    },
    "tiktok": {
-    "caption": "「frenemy」ってどういう意味？ “frenemy” = フレネミー. 例文: “She's my frenemy, always competing with me.” #英語学習 #英会話 #英語勉強"
+    "caption": "「frenemy」ってどういう意味？ “frenemy” = フレネミー. 例文: “She's my frenemy at school.” #英語学習 #英会話 #英語勉強"
    }
   },
-  "first_comment": "答え: “frenemy” = フレネミー. “She's my frenemy, always competing with me.” 無料でもっと練習: {link}",
+  "first_comment": "答え: “frenemy” = フレネミー. “She's my frenemy at school.” 無料でもっと練習: {link}",
   "lang": "ja"
  }
 }

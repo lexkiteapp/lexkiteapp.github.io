@@ -11,7 +11,7 @@
  "lines": [
   {
    "id": "h",
-   "text": "Exam tomorrow. I haven't studied!",
+   "text": "Math test! I didn't study!",
    "pause": 1.25,
    "speed": 1.4
   },
@@ -27,7 +27,7 @@
   },
   {
    "id": "e",
-   "text": "I must cram for math.",
+   "text": "I have to cram for math.",
    "pause": 2.4,
    "quiz": true
   },
@@ -59,7 +59,7 @@
   "theme": "school",
   "example": {
    "ctx": "Waiting outside class",
-   "text": "I must cram for math."
+   "text": "I have to cram for math."
   },
   "variant": "misuse",
   "quiz": {
@@ -75,14 +75,14 @@
    "why": "Cramming only works for short tests."
   },
   "l1": "bûcher",
-  "l1_hook": "Examen demain. Je n'ai pas étudié ! Il faut « cram ».",
+  "l1_hook": "Test de maths ! Je n’ai pas étudié !",
   "l1_ex": "Je dois \"cram\" pour les maths.",
   "right": "cram",
   "native": {
    "hook": "Que veut dire « cram » ?",
-   "tip": "“cram” = bûcher. Exemple: “I must cram for math.”",
-   "caption": "Que veut dire « cram » ?\n“cram” = bûcher.\nExemple: “I must cram for math.” (Je dois \"cram\" pour les maths.)\nApprends l'argot anglais gratuitement avec Lexkite.",
-   "comment": "Réponse: “cram” = bûcher. “I must cram for math.” Entraîne-toi gratuitement: {link}",
+   "tip": "“cram” = bûcher. Exemple: “I have to cram for math.”",
+   "caption": "Que veut dire « cram » ?\n“cram” = bûcher.\nExemple: “I have to cram for math.” (Je dois \"cram\" pour les maths.)\nApprends l'argot anglais gratuitement avec Lexkite.",
+   "comment": "Réponse: “cram” = bûcher. “I have to cram for math.” Entraîne-toi gratuitement: {link}",
    "hashtags": [
     "#apprendrelanglais",
     "#anglaisfacile",
@@ -99,21 +99,21 @@
  },
  "hook": {
   "line": "h",
-  "text": "Exam tomorrow. I haven't studied!"
+  "text": "Math test! I didn't study!"
  },
  "src": {
   "slang": "cram"
  },
  "lang": "fr",
  "est": {
-  "words": 18,
-  "seconds": 11.0,
-  "wpm": 98
+  "words": 19,
+  "seconds": 11.4,
+  "wpm": 100
  },
  "publish": {
   "title": "Que veut dire « cram » ?",
   "keyword": "cram",
-  "value": "“cram” = bûcher. Exemple: “I must cram for math.”",
+  "value": "“cram” = bûcher. Exemple: “I have to cram for math.”",
   "hashtags": [
    "#apprendrelanglais",
    "#anglaisfacile",
@@ -125,7 +125,7 @@
   "platforms": {
    "youtube": {
     "title": "Que veut dire « cram » ?",
-    "description": "“cram” = bûcher. Exemple: “I must cram for math.”\n\nQue veut dire « cram » ?\n“cram” = bûcher.\nExemple: “I must cram for math.” (Je dois \"cram\" pour les maths.)\nApprends l'argot anglais gratuitement avec Lexkite.\n\nhttps://lexkite.com/app/#/phrases\n\n#apprendrelanglais #anglaisfacile #coursdanglais #lexkite",
+    "description": "“cram” = bûcher. Exemple: “I have to cram for math.”\n\nQue veut dire « cram » ?\n“cram” = bûcher.\nExemple: “I have to cram for math.” (Je dois \"cram\" pour les maths.)\nApprends l'argot anglais gratuitement avec Lexkite.\n\nhttps://lexkite.com/app/#/phrases\n\n#apprendrelanglais #anglaisfacile #coursdanglais #lexkite",
     "tags": [
      "cram",
      "learn english",
@@ -133,10 +133,10 @@
     ]
    },
    "facebook": {
-    "text": "Que veut dire « cram » ?\n“cram” = bûcher.\nExemple: “I must cram for math.” (Je dois \"cram\" pour les maths.)\nApprends l'argot anglais gratuitement avec Lexkite.\n\nhttps://lexkite.com/app/#/phrases"
+    "text": "Que veut dire « cram » ?\n“cram” = bûcher.\nExemple: “I have to cram for math.” (Je dois \"cram\" pour les maths.)\nApprends l'argot anglais gratuitement avec Lexkite.\n\nhttps://lexkite.com/app/#/phrases"
    },
    "instagram": {
-    "caption": "Que veut dire « cram » ?\n\n“cram” = bûcher. Exemple: “I must cram for math.”\n\nlexkite.com",
+    "caption": "Que veut dire « cram » ?\n\n“cram” = bûcher. Exemple: “I have to cram for math.”\n\nlexkite.com",
     "hashtags": [
      "#apprendrelanglais",
      "#anglaisfacile",
@@ -145,10 +145,10 @@
     ]
    },
    "tiktok": {
-    "caption": "Que veut dire « cram » ? “cram” = bûcher. Exemple: “I must cram for math.” #apprendrelanglais #anglaisfacile #coursdanglais"
+    "caption": "Que veut dire « cram » ? “cram” = bûcher. Exemple: “I have to cram for math.” #apprendrelanglais #anglaisfacile #coursdanglais"
    }
   },
-  "first_comment": "Réponse: “cram” = bûcher. “I must cram for math.” Entraîne-toi gratuitement: {link}",
+  "first_comment": "Réponse: “cram” = bûcher. “I have to cram for math.” Entraîne-toi gratuitement: {link}",
   "lang": "fr"
  }
 }

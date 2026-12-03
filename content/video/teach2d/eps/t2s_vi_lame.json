@@ -11,7 +11,7 @@
  "lines": [
   {
    "id": "h",
-   "text": "Party ended at eight. Seriously?",
+   "text": "The party ended at eight?",
    "pause": 0.55,
    "speed": 1.4
   },
@@ -68,7 +68,7 @@
    "why": "It sounds hurtful."
   },
   "l1": "Nhạt, dở ẹc",
-  "l1_hook": "Tiệc tan lúc tám giờ. Thiệt hả?",
+  "l1_hook": "Tiệc tám giờ đã tan rồi à?",
   "l1_ex": "Bữa tiệc đó hơi lame á.",
   "right": "lame",
   "native": {
@@ -92,7 +92,7 @@
  },
  "hook": {
   "line": "h",
-  "text": "Party ended at eight. Seriously?"
+  "text": "The party ended at eight?"
  },
  "src": {
   "slang": "lame"

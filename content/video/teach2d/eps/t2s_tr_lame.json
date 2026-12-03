@@ -11,7 +11,7 @@
  "lines": [
   {
    "id": "h",
-   "text": "Party ended at eight. Seriously?",
+   "text": "The party ended at eight?",
    "pause": 0.55,
    "speed": 1.4
   },
@@ -68,7 +68,7 @@
    "why": "It sounds hurtful."
   },
   "l1": "sıkıcı",
-  "l1_hook": "Parti saat sekizde bitti. Ciddi misin? (\"lame\")",
+  "l1_hook": "Parti saat sekizde mi bitti? Çok 'lame'!",
   "l1_ex": "O parti biraz \"lame\" idi.",
   "right": "lame",
   "native": {
@@ -92,7 +92,7 @@
  },
  "hook": {
   "line": "h",
-  "text": "Party ended at eight. Seriously?"
+  "text": "The party ended at eight?"
  },
  "src": {
   "slang": "lame"

@@ -11,9 +11,8 @@
  "lines": [
   {
    "id": "h",
-   "text": "My cake collapsed. Everyone watched!",
-   "pause": 0.55,
-   "speed": 1.4
+   "text": "My cake just fell!",
+   "pause": 1.25
   },
   {
    "id": "k",
@@ -38,6 +37,10 @@
   }
  ],
  "expr": "laugh",
+ "pose": {
+  "clip": "laugh",
+  "after": "h"
+ },
  "data": {
   "key": "epic fail",
   "forms": [],
@@ -68,7 +71,7 @@
    "why": "It sounds like mocking them."
   },
   "l1": "kegagalan besar",
-  "l1_hook": "Kueku runtuh. Semua orang menonton! \"epic fail\"",
+  "l1_hook": "Kue saya baru saja jatuh! \"epic fail\"",
   "l1_ex": "Kuenya datar. Total epic fail!",
   "right": "epic fail",
   "native": {
@@ -92,16 +95,16 @@
  },
  "hook": {
   "line": "h",
-  "text": "My cake collapsed. Everyone watched!"
+  "text": "My cake just fell!"
  },
  "src": {
   "slang": "epic fail"
  },
  "lang": "id",
  "est": {
-  "words": 20,
-  "seconds": 11.0,
-  "wpm": 109
+  "words": 19,
+  "seconds": 11.4,
+  "wpm": 100
  },
  "publish": {
   "title": "Apa arti “epic fail”?",
@@ -114,7 +117,7 @@
    "#lexkite"
   ],
   "link": "https://lexkite.com/app/#/phrases",
-  "script_words": 12,
+  "script_words": 11,
   "platforms": {
    "youtube": {
     "title": "Apa arti “epic fail”?",

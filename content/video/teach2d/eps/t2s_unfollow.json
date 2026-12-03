@@ -11,7 +11,7 @@
  "lines": [
   {
    "id": "h",
-   "text": "His posts are all complaints!",
+   "text": "All he posts is complaints!",
    "pause": 0.55,
    "speed": 1.4
   },
@@ -27,7 +27,7 @@
   },
   {
    "id": "e",
-   "text": "I unfollowed him after too many posts.",
+   "text": "I had to unfollow him.",
    "pause": 2.4,
    "quiz": true
   },
@@ -54,7 +54,7 @@
   "theme": "social-media",
   "example": {
    "ctx": "Cleaning your feed",
-   "text": "I unfollowed him after too many posts."
+   "text": "I had to unfollow him."
   },
   "variant": "misuse",
   "quiz": {
@@ -78,20 +78,20 @@
  },
  "hook": {
   "line": "h",
-  "text": "His posts are all complaints!"
+  "text": "All he posts is complaints!"
  },
  "src": {
   "slang": "unfollow"
  },
  "est": {
-  "words": 19,
-  "seconds": 10.7,
-  "wpm": 107
+  "words": 17,
+  "seconds": 10.0,
+  "wpm": 102
  },
  "publish": {
   "title": "What does \"unfollow\" mean?",
   "keyword": "unfollow",
-  "value": "Unfollow = Stop following someone online. Example: \"I unfollowed him after too many posts.\" (casual English).",
+  "value": "Unfollow = Stop following someone online. Example: \"I had to unfollow him.\" (casual English).",
   "hashtags": [
    "#englishslang",
    "#learnenglish",
@@ -104,7 +104,7 @@
   "platforms": {
    "youtube": {
     "title": "What does \"unfollow\" mean?",
-    "description": "Unfollow = Stop following someone online. Example: \"I unfollowed him after too many posts.\" (casual English).\n\nLearn real slang free, free: https://lexkite.com/app/#/phrases\n\nSeries: Slang Card · Teacher: Ama\n\n#englishslang #learnenglish #slang #speakenglish #englishtips",
+    "description": "Unfollow = Stop following someone online. Example: \"I had to unfollow him.\" (casual English).\n\nLearn real slang free, free: https://lexkite.com/app/#/phrases\n\nSeries: Slang Card · Teacher: Ama\n\n#englishslang #learnenglish #slang #speakenglish #englishtips",
     "tags": [
      "unfollow",
      "Slang Card",
@@ -113,10 +113,10 @@
     ]
    },
    "facebook": {
-    "text": "What does \"unfollow\" mean?\n\nUnfollow = Stop following someone online. Example: \"I unfollowed him after too many posts.\" (casual English).\n\nLearn real slang free, free: https://lexkite.com/app/#/phrases"
+    "text": "What does \"unfollow\" mean?\n\nUnfollow = Stop following someone online. Example: \"I had to unfollow him.\" (casual English).\n\nLearn real slang free, free: https://lexkite.com/app/#/phrases"
    },
    "instagram": {
-    "caption": "What does \"unfollow\" mean?\n\nUnfollow = Stop following someone online. Example: \"I unfollowed him after too many posts.\" (casual English).\n\nLearn real slang free: link in bio.",
+    "caption": "What does \"unfollow\" mean?\n\nUnfollow = Stop following someone online. Example: \"I had to unfollow him.\" (casual English).\n\nLearn real slang free: link in bio.",
     "hashtags": [
      "#englishslang",
      "#learnenglish",
@@ -129,6 +129,6 @@
     "caption": "What does \"unfollow\" mean? #englishslang #learnenglish #slang"
    }
   },
-  "first_comment": "Don't announce you 'unfollowed' your friend publicly. It can hurt their feelings. Real example: \"I unfollowed him after too many posts.\" More real English slang, free: {link}"
+  "first_comment": "Don't announce you 'unfollowed' your friend publicly. It can hurt their feelings. Real example: \"I had to unfollow him.\" More real English slang, free: {link}"
  }
 }

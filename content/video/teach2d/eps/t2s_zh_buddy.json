@@ -11,9 +11,8 @@
  "lines": [
   {
    "id": "h",
-   "text": "Who studies with you every night?",
-   "pause": 1.25,
-   "speed": 1.4
+   "text": "Who studies with you?",
+   "pause": 1.25
   },
   {
    "id": "k",
@@ -74,7 +73,7 @@
    "why": "It sounds sarcastic, not friendly."
   },
   "l1": "朋友",
-  "l1_hook": "每晚和你一起学习的'buddy'是谁？",
+  "l1_hook": "谁和你一起学习，buddy？",
   "l1_ex": "他是我的学习 buddy。",
   "right": "buddy",
   "native": {
@@ -98,16 +97,16 @@
  },
  "hook": {
   "line": "h",
-  "text": "Who studies with you every night?"
+  "text": "Who studies with you?"
  },
  "src": {
   "slang": "buddy"
  },
  "lang": "zh",
  "est": {
-  "words": 16,
-  "seconds": 10.3,
-  "wpm": 93
+  "words": 14,
+  "seconds": 9.6,
+  "wpm": 88
  },
  "publish": {
   "title": "“buddy”是什么意思？",
@@ -120,7 +119,7 @@
    "#lexkite"
   ],
   "link": "https://lexkite.com/app/#/phrases",
-  "script_words": 11,
+  "script_words": 9,
   "platforms": {
    "youtube": {
     "title": "“buddy”是什么意思？",

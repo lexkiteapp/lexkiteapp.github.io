@@ -12,7 +12,7 @@
   {
    "id": "h",
    "text": "Interview day. Suit and tie!",
-   "pause": 0.55,
+   "pause": 1.25,
    "speed": 1.4
   },
   {
@@ -27,7 +27,7 @@
   },
   {
    "id": "e",
-   "text": "He's dressed to impress for the interview.",
+   "text": "He came dressed to impress.",
    "pause": 2.2,
    "quiz": true
   },
@@ -38,6 +38,10 @@
   }
  ],
  "expr": "proud",
+ "pose": {
+  "clip": "thumbs_up",
+  "after": "h"
+ },
  "data": {
   "key": "dressed to impress",
   "forms": [
@@ -54,7 +58,7 @@
   "theme": "fashion",
   "example": {
    "ctx": "Before a big event",
-   "text": "He's dressed to impress for the interview."
+   "text": "He came dressed to impress."
   },
   "variant": "quiz",
   "quiz": {
@@ -71,13 +75,13 @@
   },
   "l1": "Ăn diện thật đẹp",
   "l1_hook": "Ngày phỏng vấn. Vest cà vạt đầy đủ!",
-  "l1_ex": "Ổng dressed to impress cho buổi phỏng vấn.",
+  "l1_ex": "Anh ấy tới, dressed to impress luôn.",
   "right": "dressed to impress",
   "native": {
    "hook": "“dressed to impress” nghĩa là gì?",
-   "tip": "“dressed to impress” = Ăn diện thật đẹp. Ví dụ: “He's dressed to impress for the interview.”",
-   "caption": "“dressed to impress” nghĩa là gì?\n“dressed to impress” = Ăn diện thật đẹp.\nVí dụ: “He's dressed to impress for the interview.” (Ổng dressed to impress cho buổi phỏng vấn.)\nHọc tiếng lóng tiếng Anh miễn phí trên Lexkite.",
-   "comment": "Đáp án: “dressed to impress” = Ăn diện thật đẹp. “He's dressed to impress for the interview.” Luyện thêm miễn phí: {link}",
+   "tip": "“dressed to impress” = Ăn diện thật đẹp. Ví dụ: “He came dressed to impress.”",
+   "caption": "“dressed to impress” nghĩa là gì?\n“dressed to impress” = Ăn diện thật đẹp.\nVí dụ: “He came dressed to impress.” (Anh ấy tới, dressed to impress luôn.)\nHọc tiếng lóng tiếng Anh miễn phí trên Lexkite.",
+   "comment": "Đáp án: “dressed to impress” = Ăn diện thật đẹp. “He came dressed to impress.” Luyện thêm miễn phí: {link}",
    "hashtags": [
     "#hoctienganh",
     "#tienganhgiaotiep",
@@ -101,14 +105,14 @@
  },
  "lang": "vi",
  "est": {
-  "words": 21,
+  "words": 19,
   "seconds": 11.2,
-  "wpm": 113
+  "wpm": 102
  },
  "publish": {
   "title": "“dressed to impress” nghĩa là gì?",
   "keyword": "dressed to impress",
-  "value": "“dressed to impress” = Ăn diện thật đẹp. Ví dụ: “He's dressed to impress for the interview.”",
+  "value": "“dressed to impress” = Ăn diện thật đẹp. Ví dụ: “He came dressed to impress.”",
   "hashtags": [
    "#hoctienganh",
    "#tienganhgiaotiep",
@@ -120,7 +124,7 @@
   "platforms": {
    "youtube": {
     "title": "“dressed to impress” nghĩa là gì?",
-    "description": "“dressed to impress” = Ăn diện thật đẹp. Ví dụ: “He's dressed to impress for the interview.”\n\n“dressed to impress” nghĩa là gì?\n“dressed to impress” = Ăn diện thật đẹp.\nVí dụ: “He's dressed to impress for the interview.” (Ổng dressed to impress cho buổi phỏng vấn.)\nHọc tiếng lóng tiếng Anh miễn phí trên Lexkite.\n\nhttps://lexkite.com/app/#/phrases\n\n#hoctienganh #tienganhgiaotiep #tienglong #lexkite",
+    "description": "“dressed to impress” = Ăn diện thật đẹp. Ví dụ: “He came dressed to impress.”\n\n“dressed to impress” nghĩa là gì?\n“dressed to impress” = Ăn diện thật đẹp.\nVí dụ: “He came dressed to impress.” (Anh ấy tới, dressed to impress luôn.)\nHọc tiếng lóng tiếng Anh miễn phí trên Lexkite.\n\nhttps://lexkite.com/app/#/phrases\n\n#hoctienganh #tienganhgiaotiep #tienglong #lexkite",
     "tags": [
      "dressed to impress",
      "learn english",
@@ -128,10 +132,10 @@
     ]
    },
    "facebook": {
-    "text": "“dressed to impress” nghĩa là gì?\n“dressed to impress” = Ăn diện thật đẹp.\nVí dụ: “He's dressed to impress for the interview.” (Ổng dressed to impress cho buổi phỏng vấn.)\nHọc tiếng lóng tiếng Anh miễn phí trên Lexkite.\n\nhttps://lexkite.com/app/#/phrases"
+    "text": "“dressed to impress” nghĩa là gì?\n“dressed to impress” = Ăn diện thật đẹp.\nVí dụ: “He came dressed to impress.” (Anh ấy tới, dressed to impress luôn.)\nHọc tiếng lóng tiếng Anh miễn phí trên Lexkite.\n\nhttps://lexkite.com/app/#/phrases"
    },
    "instagram": {
-    "caption": "“dressed to impress” nghĩa là gì?\n\n“dressed to impress” = Ăn diện thật đẹp. Ví dụ: “He's dressed to impress for the interview.”\n\nlexkite.com",
+    "caption": "“dressed to impress” nghĩa là gì?\n\n“dressed to impress” = Ăn diện thật đẹp. Ví dụ: “He came dressed to impress.”\n\nlexkite.com",
     "hashtags": [
      "#hoctienganh",
      "#tienganhgiaotiep",
@@ -140,10 +144,10 @@
     ]
    },
    "tiktok": {
-    "caption": "“dressed to impress” nghĩa là gì? “dressed to impress” = Ăn diện thật đẹp. Ví dụ: “He's dressed to impress… #hoctienganh #tienganhgiaotiep #tienglong"
+    "caption": "“dressed to impress” nghĩa là gì? “dressed to impress” = Ăn diện thật đẹp. Ví dụ: “He came dressed to impre… #hoctienganh #tienganhgiaotiep #tienglong"
    }
   },
-  "first_comment": "Đáp án: “dressed to impress” = Ăn diện thật đẹp. “He's dressed to impress for the interview.” Luyện thêm miễn phí: {link}",
+  "first_comment": "Đáp án: “dressed to impress” = Ăn diện thật đẹp. “He came dressed to impress.” Luyện thêm miễn phí: {link}",
   "lang": "vi"
  }
 }

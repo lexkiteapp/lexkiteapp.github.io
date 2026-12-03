@@ -11,7 +11,7 @@
  "lines": [
   {
    "id": "h",
-   "text": "Sleepy cat. Exactly my feelings!",
+   "text": "That sleepy cat is me!",
    "pause": 0.55,
    "speed": 1.4
   },
@@ -68,7 +68,7 @@
    "why": "It sounds careless and dismissive."
   },
   "l1": "เข้าใจเลย",
-  "l1_hook": "แมวนอนหลับ เหมือนความรู้สึกของฉันเลย!",
+  "l1_hook": "แมวนอนขี้เกียจนั้นคือฉันเลย \"big mood\"",
   "l1_ex": "แมวนอนหลับนั้นเป็น \"big mood\".",
   "right": "big mood",
   "native": {
@@ -92,7 +92,7 @@
  },
  "hook": {
   "line": "h",
-  "text": "Sleepy cat. Exactly my feelings!"
+  "text": "That sleepy cat is me!"
  },
  "src": {
   "slang": "big mood"

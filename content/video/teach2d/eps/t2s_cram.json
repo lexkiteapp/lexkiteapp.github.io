@@ -11,7 +11,7 @@
  "lines": [
   {
    "id": "h",
-   "text": "Exam tomorrow. I haven't studied!",
+   "text": "Math test! I didn't study!",
    "pause": 1.25,
    "speed": 1.4
   },
@@ -27,7 +27,7 @@
   },
   {
    "id": "e",
-   "text": "I must cram for math.",
+   "text": "I have to cram for math.",
    "pause": 2.4,
    "quiz": true
   },
@@ -59,7 +59,7 @@
   "theme": "school",
   "example": {
    "ctx": "Waiting outside class",
-   "text": "I must cram for math."
+   "text": "I have to cram for math."
   },
   "variant": "misuse",
   "quiz": {
@@ -83,20 +83,20 @@
  },
  "hook": {
   "line": "h",
-  "text": "Exam tomorrow. I haven't studied!"
+  "text": "Math test! I didn't study!"
  },
  "src": {
   "slang": "cram"
  },
  "est": {
-  "words": 18,
-  "seconds": 11.0,
-  "wpm": 98
+  "words": 19,
+  "seconds": 11.4,
+  "wpm": 100
  },
  "publish": {
   "title": "What does \"cram\" mean?",
   "keyword": "cram",
-  "value": "Cram = Study at the last minute. Example: \"I must cram for math.\" (casual English).",
+  "value": "Cram = Study at the last minute. Example: \"I have to cram for math.\" (casual English).",
   "hashtags": [
    "#englishslang",
    "#learnenglish",
@@ -109,7 +109,7 @@
   "platforms": {
    "youtube": {
     "title": "What does \"cram\" mean?",
-    "description": "Cram = Study at the last minute. Example: \"I must cram for math.\" (casual English).\n\nLearn real slang free, free: https://lexkite.com/app/#/phrases\n\nSeries: Slang Card · Teacher: Carlos\n\n#englishslang #learnenglish #slang #speakenglish #englishtips",
+    "description": "Cram = Study at the last minute. Example: \"I have to cram for math.\" (casual English).\n\nLearn real slang free, free: https://lexkite.com/app/#/phrases\n\nSeries: Slang Card · Teacher: Carlos\n\n#englishslang #learnenglish #slang #speakenglish #englishtips",
     "tags": [
      "cram",
      "Slang Card",
@@ -118,10 +118,10 @@
     ]
    },
    "facebook": {
-    "text": "What does \"cram\" mean?\n\nCram = Study at the last minute. Example: \"I must cram for math.\" (casual English).\n\nLearn real slang free, free: https://lexkite.com/app/#/phrases"
+    "text": "What does \"cram\" mean?\n\nCram = Study at the last minute. Example: \"I have to cram for math.\" (casual English).\n\nLearn real slang free, free: https://lexkite.com/app/#/phrases"
    },
    "instagram": {
-    "caption": "What does \"cram\" mean?\n\nCram = Study at the last minute. Example: \"I must cram for math.\" (casual English).\n\nLearn real slang free: link in bio.",
+    "caption": "What does \"cram\" mean?\n\nCram = Study at the last minute. Example: \"I have to cram for math.\" (casual English).\n\nLearn real slang free: link in bio.",
     "hashtags": [
      "#englishslang",
      "#learnenglish",
@@ -134,6 +134,6 @@
     "caption": "What does \"cram\" mean? #englishslang #learnenglish #slang"
    }
   },
-  "first_comment": "Don't 'cram' for a three-year course. Cramming only works for short tests. Real example: \"I must cram for math.\" More real English slang, free: {link}"
+  "first_comment": "Don't 'cram' for a three-year course. Cramming only works for short tests. Real example: \"I have to cram for math.\" More real English slang, free: {link}"
  }
 }

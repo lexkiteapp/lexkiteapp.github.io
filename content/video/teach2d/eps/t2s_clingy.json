@@ -11,9 +11,8 @@
  "lines": [
   {
    "id": "h",
-   "text": "She texts me every five minutes!",
-   "pause": 0.55,
-   "speed": 1.4
+   "text": "She texts me nonstop!",
+   "pause": 0.55
   },
   {
    "id": "k",
@@ -76,15 +75,15 @@
  },
  "hook": {
   "line": "h",
-  "text": "She texts me every five minutes!"
+  "text": "She texts me nonstop!"
  },
  "src": {
   "slang": "clingy"
  },
  "est": {
-  "words": 19,
-  "seconds": 10.5,
-  "wpm": 109
+  "words": 17,
+  "seconds": 9.8,
+  "wpm": 105
  },
  "publish": {
   "title": "What does \"clingy\" mean?",
@@ -98,7 +97,7 @@
    "#englishtips"
   ],
   "link": "https://lexkite.com/app/#/phrases",
-  "script_words": 13,
+  "script_words": 11,
   "platforms": {
    "youtube": {
     "title": "What does \"clingy\" mean?",

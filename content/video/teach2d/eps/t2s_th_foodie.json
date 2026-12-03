@@ -11,9 +11,8 @@
  "lines": [
   {
    "id": "h",
-   "text": "She reviews every restaurant in town!",
-   "pause": 0.55,
-   "speed": 1.4
+   "text": "She knows every café!",
+   "pause": 1.25
   },
   {
    "id": "k",
@@ -22,12 +21,12 @@
   },
   {
    "id": "m",
-   "text": "A person who loves good food.",
+   "text": "A person who loves food.",
    "pause": 0.2
   },
   {
    "id": "e",
-   "text": "My sister is a total foodie.",
+   "text": "My sister is a foodie.",
    "pause": 2.4,
    "quiz": true
   },
@@ -38,11 +37,15 @@
   }
  ],
  "expr": "love",
+ "pose": {
+  "clip": "clap",
+  "after": "h"
+ },
  "data": {
   "key": "foodie",
   "forms": [],
   "ipa": "/ˈfuːdi/",
-  "mean": "A person who loves good food.",
+  "mean": "A person who loves food.",
   "define": "Someone who enjoys trying and talking about food.",
   "vi": "Người mê ẩm thực",
   "reg": "casual",
@@ -52,7 +55,7 @@
   "theme": "food",
   "example": {
    "ctx": "Talking about a new spot",
-   "text": "My sister is a total foodie."
+   "text": "My sister is a foodie."
   },
   "variant": "misuse",
   "quiz": {
@@ -68,14 +71,14 @@
    "why": "A chef cooks; a foodie loves eating."
   },
   "l1": "คนรักอาหาร",
-  "l1_hook": "เธอรีวิวทุกร้านอาหารในเมือง! เธอเป็น \"foodie\"",
-  "l1_ex": "พี่สาวของฉันเป็น \"foodie\" อย่างเต็มที่.",
+  "l1_hook": "เธอรู้จักคาเฟ่ทุกแห่ง! \"foodie\"",
+  "l1_ex": "พี่สาวของฉันเป็น \"foodie\".",
   "right": "foodie",
   "native": {
    "hook": "“foodie” แปลว่าอะไร?",
-   "tip": "“foodie” = คนรักอาหาร. ตัวอย่าง: “My sister is a total foodie.”",
-   "caption": "“foodie” แปลว่าอะไร?\n“foodie” = คนรักอาหาร.\nตัวอย่าง: “My sister is a total foodie.” (พี่สาวของฉันเป็น \"foodie\" อย่างเต็มที่.)\nเรียนสแลงภาษาอังกฤษฟรีกับ Lexkite",
-   "comment": "คำตอบ: “foodie” = คนรักอาหาร. “My sister is a total foodie.” ฝึกเพิ่มฟรี: {link}",
+   "tip": "“foodie” = คนรักอาหาร. ตัวอย่าง: “My sister is a foodie.”",
+   "caption": "“foodie” แปลว่าอะไร?\n“foodie” = คนรักอาหาร.\nตัวอย่าง: “My sister is a foodie.” (พี่สาวของฉันเป็น \"foodie\".)\nเรียนสแลงภาษาอังกฤษฟรีกับ Lexkite",
+   "comment": "คำตอบ: “foodie” = คนรักอาหาร. “My sister is a foodie.” ฝึกเพิ่มฟรี: {link}",
    "hashtags": [
     "#เรียนภาษาอังกฤษ",
     "#ภาษาอังกฤษ",
@@ -92,21 +95,21 @@
  },
  "hook": {
   "line": "h",
-  "text": "She reviews every restaurant in town!"
+  "text": "She knows every café!"
  },
  "src": {
   "slang": "foodie"
  },
  "lang": "th",
  "est": {
-  "words": 21,
-  "seconds": 11.4,
-  "wpm": 111
+  "words": 17,
+  "seconds": 10.7,
+  "wpm": 96
  },
  "publish": {
   "title": "“foodie” แปลว่าอะไร?",
   "keyword": "foodie",
-  "value": "“foodie” = คนรักอาหาร. ตัวอย่าง: “My sister is a total foodie.”",
+  "value": "“foodie” = คนรักอาหาร. ตัวอย่าง: “My sister is a foodie.”",
   "hashtags": [
    "#เรียนภาษาอังกฤษ",
    "#ภาษาอังกฤษ",
@@ -114,11 +117,11 @@
    "#lexkite"
   ],
   "link": "https://lexkite.com/app/#/phrases",
-  "script_words": 14,
+  "script_words": 11,
   "platforms": {
    "youtube": {
     "title": "“foodie” แปลว่าอะไร?",
-    "description": "“foodie” = คนรักอาหาร. ตัวอย่าง: “My sister is a total foodie.”\n\n“foodie” แปลว่าอะไร?\n“foodie” = คนรักอาหาร.\nตัวอย่าง: “My sister is a total foodie.” (พี่สาวของฉันเป็น \"foodie\" อย่างเต็มที่.)\nเรียนสแลงภาษาอังกฤษฟรีกับ Lexkite\n\nhttps://lexkite.com/app/#/phrases\n\n#เรียนภาษาอังกฤษ #ภาษาอังกฤษ #พูดอังกฤษ #lexkite",
+    "description": "“foodie” = คนรักอาหาร. ตัวอย่าง: “My sister is a foodie.”\n\n“foodie” แปลว่าอะไร?\n“foodie” = คนรักอาหาร.\nตัวอย่าง: “My sister is a foodie.” (พี่สาวของฉันเป็น \"foodie\".)\nเรียนสแลงภาษาอังกฤษฟรีกับ Lexkite\n\nhttps://lexkite.com/app/#/phrases\n\n#เรียนภาษาอังกฤษ #ภาษาอังกฤษ #พูดอังกฤษ #lexkite",
     "tags": [
      "foodie",
      "learn english",
@@ -126,10 +129,10 @@
     ]
    },
    "facebook": {
-    "text": "“foodie” แปลว่าอะไร?\n“foodie” = คนรักอาหาร.\nตัวอย่าง: “My sister is a total foodie.” (พี่สาวของฉันเป็น \"foodie\" อย่างเต็มที่.)\nเรียนสแลงภาษาอังกฤษฟรีกับ Lexkite\n\nhttps://lexkite.com/app/#/phrases"
+    "text": "“foodie” แปลว่าอะไร?\n“foodie” = คนรักอาหาร.\nตัวอย่าง: “My sister is a foodie.” (พี่สาวของฉันเป็น \"foodie\".)\nเรียนสแลงภาษาอังกฤษฟรีกับ Lexkite\n\nhttps://lexkite.com/app/#/phrases"
    },
    "instagram": {
-    "caption": "“foodie” แปลว่าอะไร?\n\n“foodie” = คนรักอาหาร. ตัวอย่าง: “My sister is a total foodie.”\n\nlexkite.com",
+    "caption": "“foodie” แปลว่าอะไร?\n\n“foodie” = คนรักอาหาร. ตัวอย่าง: “My sister is a foodie.”\n\nlexkite.com",
     "hashtags": [
      "#เรียนภาษาอังกฤษ",
      "#ภาษาอังกฤษ",
@@ -138,10 +141,10 @@
     ]
    },
    "tiktok": {
-    "caption": "“foodie” แปลว่าอะไร? “foodie” = คนรักอาหาร. ตัวอย่าง: “My sister is a total foodie.” #เรียนภาษาอังกฤษ #ภาษาอังกฤษ #พูดอังกฤษ"
+    "caption": "“foodie” แปลว่าอะไร? “foodie” = คนรักอาหาร. ตัวอย่าง: “My sister is a foodie.” #เรียนภาษาอังกฤษ #ภาษาอังกฤษ #พูดอังกฤษ"
    }
   },
-  "first_comment": "คำตอบ: “foodie” = คนรักอาหาร. “My sister is a total foodie.” ฝึกเพิ่มฟรี: {link}",
+  "first_comment": "คำตอบ: “foodie” = คนรักอาหาร. “My sister is a foodie.” ฝึกเพิ่มฟรี: {link}",
   "lang": "th"
  }
 }

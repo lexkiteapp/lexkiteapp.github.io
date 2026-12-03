@@ -12,7 +12,7 @@
   {
    "id": "h",
    "text": "Interview day. Suit and tie!",
-   "pause": 0.55,
+   "pause": 1.25,
    "speed": 1.4
   },
   {
@@ -27,7 +27,7 @@
   },
   {
    "id": "e",
-   "text": "He's dressed to impress for the interview.",
+   "text": "He came dressed to impress.",
    "pause": 2.2,
    "quiz": true
   },
@@ -38,6 +38,10 @@
   }
  ],
  "expr": "proud",
+ "pose": {
+  "clip": "thumbs_up",
+  "after": "h"
+ },
  "data": {
   "key": "dressed to impress",
   "forms": [
@@ -54,7 +58,7 @@
   "theme": "fashion",
   "example": {
    "ctx": "Before a big event",
-   "text": "He's dressed to impress for the interview."
+   "text": "He came dressed to impress."
   },
   "variant": "quiz",
   "quiz": {
@@ -71,13 +75,13 @@
   },
   "l1": "प्रभावशाली पोशाक पहने",
   "l1_hook": "इंटरव्यू का दिन। सूट और टाई, 'dressed to impress'!",
-  "l1_ex": "वह इंटरव्यू के लिए \"dressed to impress\" कपड़े पहने है।",
+  "l1_ex": "वह 'dressed to impress' लिबास में आया।",
   "right": "dressed to impress",
   "native": {
    "hook": "“dressed…” का मतलब क्या है?",
-   "tip": "“dressed to impress” = प्रभावशाली पोशाक पहने. उदाहरण: “He's dressed to impress for the interview.”",
-   "caption": "“dressed…” का मतलब क्या है?\n“dressed to impress” = प्रभावशाली पोशाक पहने.\nउदाहरण: “He's dressed to impress for the interview.” (वह इंटरव्यू के लिए \"dressed to impress\" कपड़े पहने है।)\nLexkite पर अंग्रेज़ी स्लैंग मुफ़्त सीखें।",
-   "comment": "उत्तर: “dressed to impress” = प्रभावशाली पोशाक पहने. “He's dressed to impress for the interview.” मुफ़्त में और अभ्यास करें: {link}",
+   "tip": "“dressed to impress” = प्रभावशाली पोशाक पहने. उदाहरण: “He came dressed to impress.”",
+   "caption": "“dressed…” का मतलब क्या है?\n“dressed to impress” = प्रभावशाली पोशाक पहने.\nउदाहरण: “He came dressed to impress.” (वह 'dressed to impress' लिबास में आया।)\nLexkite पर अंग्रेज़ी स्लैंग मुफ़्त सीखें।",
+   "comment": "उत्तर: “dressed to impress” = प्रभावशाली पोशाक पहने. “He came dressed to impress.” मुफ़्त में और अभ्यास करें: {link}",
    "hashtags": [
     "#अंग्रेजीसीखें",
     "#englishspeaking",
@@ -101,14 +105,14 @@
  },
  "lang": "hi",
  "est": {
-  "words": 21,
+  "words": 19,
   "seconds": 11.2,
-  "wpm": 113
+  "wpm": 102
  },
  "publish": {
   "title": "“dressed…” का मतलब क्या है?",
   "keyword": "dressed to impress",
-  "value": "“dressed to impress” = प्रभावशाली पोशाक पहने. उदाहरण: “He's dressed to impress for the interview.”",
+  "value": "“dressed to impress” = प्रभावशाली पोशाक पहने. उदाहरण: “He came dressed to impress.”",
   "hashtags": [
    "#अंग्रेजीसीखें",
    "#englishspeaking",
@@ -120,7 +124,7 @@
   "platforms": {
    "youtube": {
     "title": "“dressed…” का मतलब क्या है?",
-    "description": "“dressed to impress” = प्रभावशाली पोशाक पहने. उदाहरण: “He's dressed to impress for the interview.”\n\n“dressed…” का मतलब क्या है?\n“dressed to impress” = प्रभावशाली पोशाक पहने.\nउदाहरण: “He's dressed to impress for the interview.” (वह इंटरव्यू के लिए \"dressed to impress\" कपड़े पहने है।)\nLexkite पर अंग्रेज़ी स्लैंग मुफ़्त सीखें।\n\nhttps://lexkite.com/app/#/phrases\n\n#अंग्रेजीसीखें #englishspeaking #learnenglish #lexkite",
+    "description": "“dressed to impress” = प्रभावशाली पोशाक पहने. उदाहरण: “He came dressed to impress.”\n\n“dressed…” का मतलब क्या है?\n“dressed to impress” = प्रभावशाली पोशाक पहने.\nउदाहरण: “He came dressed to impress.” (वह 'dressed to impress' लिबास में आया।)\nLexkite पर अंग्रेज़ी स्लैंग मुफ़्त सीखें।\n\nhttps://lexkite.com/app/#/phrases\n\n#अंग्रेजीसीखें #englishspeaking #learnenglish #lexkite",
     "tags": [
      "dressed to impress",
      "learn english",
@@ -128,10 +132,10 @@
     ]
    },
    "facebook": {
-    "text": "“dressed…” का मतलब क्या है?\n“dressed to impress” = प्रभावशाली पोशाक पहने.\nउदाहरण: “He's dressed to impress for the interview.” (वह इंटरव्यू के लिए \"dressed to impress\" कपड़े पहने है।)\nLexkite पर अंग्रेज़ी स्लैंग मुफ़्त सीखें।\n\nhttps://lexkite.com/app/#/phrases"
+    "text": "“dressed…” का मतलब क्या है?\n“dressed to impress” = प्रभावशाली पोशाक पहने.\nउदाहरण: “He came dressed to impress.” (वह 'dressed to impress' लिबास में आया।)\nLexkite पर अंग्रेज़ी स्लैंग मुफ़्त सीखें।\n\nhttps://lexkite.com/app/#/phrases"
    },
    "instagram": {
-    "caption": "“dressed…” का मतलब क्या है?\n\n“dressed to impress” = प्रभावशाली पोशाक पहने. उदाहरण: “He's dressed to impress for the interview.”\n\nlexkite.com",
+    "caption": "“dressed…” का मतलब क्या है?\n\n“dressed to impress” = प्रभावशाली पोशाक पहने. उदाहरण: “He came dressed to impress.”\n\nlexkite.com",
     "hashtags": [
      "#अंग्रेजीसीखें",
      "#englishspeaking",
@@ -140,10 +144,10 @@
     ]
    },
    "tiktok": {
-    "caption": "“dressed…” का मतलब क्या है? “dressed to impress” = प्रभावशाली पोशाक पहने. उदाहरण: “He's dressed to impr… #अंग्रेजीसीखें #englishspeaking #learnenglish"
+    "caption": "“dressed…” का मतलब क्या है? “dressed to impress” = प्रभावशाली पोशाक पहने. उदाहरण: “He came dressed to i… #अंग्रेजीसीखें #englishspeaking #learnenglish"
    }
   },
-  "first_comment": "उत्तर: “dressed to impress” = प्रभावशाली पोशाक पहने. “He's dressed to impress for the interview.” मुफ़्त में और अभ्यास करें: {link}",
+  "first_comment": "उत्तर: “dressed to impress” = प्रभावशाली पोशाक पहने. “He came dressed to impress.” मुफ़्त में और अभ्यास करें: {link}",
   "lang": "hi"
  }
 }

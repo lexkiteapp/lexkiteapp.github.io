@@ -11,9 +11,8 @@
  "lines": [
   {
    "id": "h",
-   "text": "That sword beats every other one!",
-   "pause": 0.55,
-   "speed": 1.4
+   "text": "That sword always wins!",
+   "pause": 1.25
   },
   {
    "id": "k",
@@ -38,6 +37,10 @@
   }
  ],
  "expr": "shock",
+ "pose": {
+  "clip": "surprise",
+  "after": "h"
+ },
  "data": {
   "key": "OP",
   "forms": [
@@ -78,15 +81,15 @@
  },
  "hook": {
   "line": "h",
-  "text": "That sword beats every other one!"
+  "text": "That sword always wins!"
  },
  "src": {
   "slang": "OP"
  },
  "est": {
-  "words": 20,
+  "words": 18,
   "seconds": 10.8,
-  "wpm": 111
+  "wpm": 100
  },
  "publish": {
   "title": "What does \"OP\" mean?",
@@ -100,7 +103,7 @@
    "#englishtips"
   ],
   "link": "https://lexkite.com/app/#/phrases",
-  "script_words": 13,
+  "script_words": 11,
   "platforms": {
    "youtube": {
     "title": "What does \"OP\" mean?",

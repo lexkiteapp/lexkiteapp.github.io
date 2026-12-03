@@ -11,7 +11,7 @@
  "lines": [
   {
    "id": "h",
-   "text": "Honest opinion about that movie?",
+   "text": "Did you like the movie?",
    "pause": 0.55,
    "speed": 1.4
   },
@@ -70,7 +70,7 @@
    "why": "Texting shorthand looks unprofessional."
   },
   "l1": "sem mentira",
-  "l1_hook": "Opinião sincera sobre esse filme? \"ngl\"",
+  "l1_hook": "ngl, você gostou do filme?",
   "l1_ex": "\"Ngl\", eu amei aquele filme.",
   "right": "ngl",
   "native": {
@@ -94,7 +94,7 @@
  },
  "hook": {
   "line": "h",
-  "text": "Honest opinion about that movie?"
+  "text": "Did you like the movie?"
  },
  "src": {
   "slang": "ngl"

@@ -11,8 +11,8 @@
  "lines": [
   {
    "id": "h",
-   "text": "We smile, but we compete!",
-   "pause": 0.55,
+   "text": "We're friends, but we compete!",
+   "pause": 1.25,
    "speed": 1.4
   },
   {
@@ -22,12 +22,12 @@
   },
   {
    "id": "m",
-   "text": "A friend who is also a rival.",
+   "text": "A friend and a rival.",
    "pause": 0.2
   },
   {
    "id": "e",
-   "text": "She's my frenemy, always competing with me.",
+   "text": "She's my frenemy at school.",
    "pause": 2.4,
    "quiz": true
   },
@@ -38,13 +38,17 @@
   }
  ],
  "expr": "confused",
+ "pose": {
+  "clip": "thinking",
+  "after": "h"
+ },
  "data": {
   "key": "frenemy",
   "forms": [
    "frenemies"
   ],
   "ipa": "/ˈfrenəmi/",
-  "mean": "A friend who is also a rival.",
+  "mean": "A friend and a rival.",
   "define": "Someone who acts friendly but competes with you.",
   "vi": "Bạn mà như đối thủ",
   "reg": "casual",
@@ -54,7 +58,7 @@
   "theme": "drama",
   "example": {
    "ctx": "Talking about a classmate",
-   "text": "She's my frenemy, always competing with me."
+   "text": "She's my frenemy at school."
   },
   "variant": "misuse",
   "quiz": {
@@ -70,14 +74,14 @@
    "why": "It suggests you secretly dislike her."
   },
   "l1": "düşman dost",
-  "l1_hook": "Gülümseriz ama rekabet ederiz! (\"frenemy\")",
-  "l1_ex": "O benim \"frenemy\"im, her zaman benimle rekabet ediyor.",
+  "l1_hook": "Biz arkadaşız, ama rekabet ediyoruz; tam bir 'frenemy'!",
+  "l1_ex": "Okulda benim 'frenemy'im.",
   "right": "frenemy",
   "native": {
    "hook": "“frenemy” ne demek?",
-   "tip": "“frenemy” = düşman dost. Örnek: “She's my frenemy, always competing with me.”",
-   "caption": "“frenemy” ne demek?\n“frenemy” = düşman dost.\nÖrnek: “She's my frenemy, always competing with me.” (O benim \"frenemy\"im, her zaman benimle rekabet ediyor.)\nLexkite ile İngilizce argoyu ücretsiz öğren.",
-   "comment": "Cevap: “frenemy” = düşman dost. “She's my frenemy, always competing with me.” Ücretsiz daha fazla pratik: {link}",
+   "tip": "“frenemy” = düşman dost. Örnek: “She's my frenemy at school.”",
+   "caption": "“frenemy” ne demek?\n“frenemy” = düşman dost.\nÖrnek: “She's my frenemy at school.” (Okulda benim 'frenemy'im.)\nLexkite ile İngilizce argoyu ücretsiz öğren.",
+   "comment": "Cevap: “frenemy” = düşman dost. “She's my frenemy at school.” Ücretsiz daha fazla pratik: {link}",
    "hashtags": [
     "#ingilizceöğren",
     "#ingilizcekonuşma",
@@ -94,21 +98,21 @@
  },
  "hook": {
   "line": "h",
-  "text": "We smile, but we compete!"
+  "text": "We're friends, but we compete!"
  },
  "src": {
   "slang": "frenemy"
  },
  "lang": "tr",
  "est": {
-  "words": 22,
-  "seconds": 11.7,
-  "wpm": 112
+  "words": 18,
+  "seconds": 11.0,
+  "wpm": 98
  },
  "publish": {
   "title": "“frenemy” ne demek?",
   "keyword": "frenemy",
-  "value": "“frenemy” = düşman dost. Örnek: “She's my frenemy, always competing with me.”",
+  "value": "“frenemy” = düşman dost. Örnek: “She's my frenemy at school.”",
   "hashtags": [
    "#ingilizceöğren",
    "#ingilizcekonuşma",
@@ -116,11 +120,11 @@
    "#lexkite"
   ],
   "link": "https://lexkite.com/app/#/phrases",
-  "script_words": 14,
+  "script_words": 12,
   "platforms": {
    "youtube": {
     "title": "“frenemy” ne demek?",
-    "description": "“frenemy” = düşman dost. Örnek: “She's my frenemy, always competing with me.”\n\n“frenemy” ne demek?\n“frenemy” = düşman dost.\nÖrnek: “She's my frenemy, always competing with me.” (O benim \"frenemy\"im, her zaman benimle rekabet ediyor.)\nLexkite ile İngilizce argoyu ücretsiz öğren.\n\nhttps://lexkite.com/app/#/phrases\n\n#ingilizceöğren #ingilizcekonuşma #ingilizce #lexkite",
+    "description": "“frenemy” = düşman dost. Örnek: “She's my frenemy at school.”\n\n“frenemy” ne demek?\n“frenemy” = düşman dost.\nÖrnek: “She's my frenemy at school.” (Okulda benim 'frenemy'im.)\nLexkite ile İngilizce argoyu ücretsiz öğren.\n\nhttps://lexkite.com/app/#/phrases\n\n#ingilizceöğren #ingilizcekonuşma #ingilizce #lexkite",
     "tags": [
      "frenemy",
      "learn english",
@@ -128,10 +132,10 @@
     ]
    },
    "facebook": {
-    "text": "“frenemy” ne demek?\n“frenemy” = düşman dost.\nÖrnek: “She's my frenemy, always competing with me.” (O benim \"frenemy\"im, her zaman benimle rekabet ediyor.)\nLexkite ile İngilizce argoyu ücretsiz öğren.\n\nhttps://lexkite.com/app/#/phrases"
+    "text": "“frenemy” ne demek?\n“frenemy” = düşman dost.\nÖrnek: “She's my frenemy at school.” (Okulda benim 'frenemy'im.)\nLexkite ile İngilizce argoyu ücretsiz öğren.\n\nhttps://lexkite.com/app/#/phrases"
    },
    "instagram": {
-    "caption": "“frenemy” ne demek?\n\n“frenemy” = düşman dost. Örnek: “She's my frenemy, always competing with me.”\n\nlexkite.com",
+    "caption": "“frenemy” ne demek?\n\n“frenemy” = düşman dost. Örnek: “She's my frenemy at school.”\n\nlexkite.com",
     "hashtags": [
      "#ingilizceöğren",
      "#ingilizcekonuşma",
@@ -140,10 +144,10 @@
     ]
    },
    "tiktok": {
-    "caption": "“frenemy” ne demek? “frenemy” = düşman dost. Örnek: “She's my frenemy, always competing with me.” #ingilizceöğren #ingilizcekonuşma #ingilizce"
+    "caption": "“frenemy” ne demek? “frenemy” = düşman dost. Örnek: “She's my frenemy at school.” #ingilizceöğren #ingilizcekonuşma #ingilizce"
    }
   },
-  "first_comment": "Cevap: “frenemy” = düşman dost. “She's my frenemy, always competing with me.” Ücretsiz daha fazla pratik: {link}",
+  "first_comment": "Cevap: “frenemy” = düşman dost. “She's my frenemy at school.” Ücretsiz daha fazla pratik: {link}",
   "lang": "tr"
  }
 }

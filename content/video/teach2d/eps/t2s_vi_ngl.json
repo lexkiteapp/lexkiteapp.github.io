@@ -11,7 +11,7 @@
  "lines": [
   {
    "id": "h",
-   "text": "Honest opinion about that movie?",
+   "text": "Did you like the movie?",
    "pause": 0.55,
    "speed": 1.4
   },
@@ -70,7 +70,7 @@
    "why": "Texting shorthand looks unprofessional."
   },
   "l1": "Nói thật nha",
-  "l1_hook": "Nói thiệt phim đó sao?",
+  "l1_hook": "Phim đó bạn thích không?",
   "l1_ex": "Ngl, tui mê phim đó lắm.",
   "right": "ngl",
   "native": {
@@ -94,7 +94,7 @@
  },
  "hook": {
   "line": "h",
-  "text": "Honest opinion about that movie?"
+  "text": "Did you like the movie?"
  },
  "src": {
   "slang": "ngl"

@@ -11,7 +11,7 @@
  "lines": [
   {
    "id": "h",
-   "text": "He posts silly comments to annoy!",
+   "text": "He comments just to annoy!",
    "pause": 0.55,
    "speed": 1.4
   },
@@ -78,15 +78,15 @@
  },
  "hook": {
   "line": "h",
-  "text": "He posts silly comments to annoy!"
+  "text": "He comments just to annoy!"
  },
  "src": {
   "slang": "troll"
  },
  "est": {
-  "words": 19,
-  "seconds": 10.5,
-  "wpm": 109
+  "words": 18,
+  "seconds": 10.1,
+  "wpm": 107
  },
  "publish": {
   "title": "What does \"troll\" mean?",
@@ -100,7 +100,7 @@
    "#englishtips"
   ],
   "link": "https://lexkite.com/app/#/phrases",
-  "script_words": 13,
+  "script_words": 12,
   "platforms": {
    "youtube": {
     "title": "What does \"troll\" mean?",

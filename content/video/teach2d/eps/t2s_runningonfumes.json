@@ -11,9 +11,8 @@
  "lines": [
   {
    "id": "h",
-   "text": "Finals week. Barely any sleep!",
-   "pause": 0.55,
-   "speed": 1.4
+   "text": "Finals week. No sleep!",
+   "pause": 1.25
   },
   {
    "id": "k",
@@ -22,12 +21,12 @@
   },
   {
    "id": "m",
-   "text": "Almost no energy left.",
+   "text": "No energy left.",
    "pause": 0.2
   },
   {
    "id": "e",
-   "text": "I'm running on fumes after finals week.",
+   "text": "I'm running on fumes today.",
    "pause": 2.4,
    "quiz": true
   },
@@ -38,13 +37,17 @@
   }
  ],
  "expr": "panic",
+ "pose": {
+  "clip": "concern",
+  "after": "h"
+ },
  "data": {
   "key": "running on fumes",
   "forms": [
    "run on fumes"
   ],
   "ipa": "/ˈrʌnɪŋ ɑːn ˈfjuːmz/",
-  "mean": "Almost no energy left.",
+  "mean": "No energy left.",
   "define": "Used when you keep going even though you are almost empty of energy.",
   "vi": "Cạn sạch pin rồi",
   "reg": "casual",
@@ -54,7 +57,7 @@
   "theme": "tired-busy",
   "example": {
    "ctx": "Talking to a coworker",
-   "text": "I'm running on fumes after finals week."
+   "text": "I'm running on fumes today."
   },
   "variant": "misuse",
   "quiz": {
@@ -78,20 +81,20 @@
  },
  "hook": {
   "line": "h",
-  "text": "Finals week. Barely any sleep!"
+  "text": "Finals week. No sleep!"
  },
  "src": {
   "slang": "running on fumes"
  },
  "est": {
-  "words": 21,
-  "seconds": 11.4,
-  "wpm": 111
+  "words": 17,
+  "seconds": 10.7,
+  "wpm": 96
  },
  "publish": {
   "title": "What does \"running on fumes\" mean?",
   "keyword": "running on fumes",
-  "value": "Running on fumes = Almost no energy left. Example: \"I'm running on fumes after finals week.\" (casual English).",
+  "value": "Running on fumes = No energy left. Example: \"I'm running on fumes today.\" (casual English).",
   "hashtags": [
    "#englishslang",
    "#learnenglish",
@@ -100,11 +103,11 @@
    "#englishtips"
   ],
   "link": "https://lexkite.com/app/#/phrases",
-  "script_words": 13,
+  "script_words": 11,
   "platforms": {
    "youtube": {
     "title": "What does \"running on fumes\" mean?",
-    "description": "Running on fumes = Almost no energy left. Example: \"I'm running on fumes after finals week.\" (casual English).\n\nLearn real slang free, free: https://lexkite.com/app/#/phrases\n\nSeries: Slang Card · Teacher: Carlos\n\n#englishslang #learnenglish #slang #speakenglish #englishtips",
+    "description": "Running on fumes = No energy left. Example: \"I'm running on fumes today.\" (casual English).\n\nLearn real slang free, free: https://lexkite.com/app/#/phrases\n\nSeries: Slang Card · Teacher: Carlos\n\n#englishslang #learnenglish #slang #speakenglish #englishtips",
     "tags": [
      "running on fumes",
      "Slang Card",
@@ -113,10 +116,10 @@
     ]
    },
    "facebook": {
-    "text": "What does \"running on fumes\" mean?\n\nRunning on fumes = Almost no energy left. Example: \"I'm running on fumes after finals week.\" (casual English).\n\nLearn real slang free, free: https://lexkite.com/app/#/phrases"
+    "text": "What does \"running on fumes\" mean?\n\nRunning on fumes = No energy left. Example: \"I'm running on fumes today.\" (casual English).\n\nLearn real slang free, free: https://lexkite.com/app/#/phrases"
    },
    "instagram": {
-    "caption": "What does \"running on fumes\" mean?\n\nRunning on fumes = Almost no energy left. Example: \"I'm running on fumes after finals week.\" (casual English).\n\nLearn real slang free: link in bio.",
+    "caption": "What does \"running on fumes\" mean?\n\nRunning on fumes = No energy left. Example: \"I'm running on fumes today.\" (casual English).\n\nLearn real slang free: link in bio.",
     "hashtags": [
      "#englishslang",
      "#learnenglish",
@@ -129,6 +132,6 @@
     "caption": "What does \"running on fumes\" mean? #englishslang #learnenglish #slang"
    }
   },
-  "first_comment": "Don't say 'running on fumes' when fully rested. It means almost no energy. Real example: \"I'm running on fumes after finals week.\" More real English slang, free: {link}"
+  "first_comment": "Don't say 'running on fumes' when fully rested. It means almost no energy. Real example: \"I'm running on fumes today.\" More real English slang, free: {link}"
  }
 }

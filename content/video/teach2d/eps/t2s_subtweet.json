@@ -11,7 +11,7 @@
  "lines": [
   {
    "id": "h",
-   "text": "A post that's clearly about me?",
+   "text": "Is that post about me?",
    "pause": 0.55,
    "speed": 1.4
   },
@@ -22,12 +22,12 @@
   },
   {
    "id": "m",
-   "text": "A post about someone without naming them.",
+   "text": "A post that hints at someone.",
    "pause": 0.2
   },
   {
    "id": "e",
-   "text": "That's a subtweet about our club.",
+   "text": "That's a subtweet about us.",
    "pause": 2.2,
    "quiz": true
   },
@@ -44,7 +44,7 @@
    "subtweeting"
   ],
   "ipa": "/ˈsʌbˌtwiːt/",
-  "mean": "A post about someone without naming them.",
+  "mean": "A post that hints at someone.",
   "define": "A hint-filled post about someone that doesn't use their name.",
   "vi": "Bóng gió trên mạng",
   "reg": "very-casual",
@@ -54,7 +54,7 @@
   "theme": "social-media",
   "example": {
    "ctx": "Reading a post",
-   "text": "That's a subtweet about our club."
+   "text": "That's a subtweet about us."
   },
   "variant": "quiz",
   "quiz": {
@@ -78,20 +78,20 @@
  },
  "hook": {
   "line": "h",
-  "text": "A post that's clearly about me?"
+  "text": "Is that post about me?"
  },
  "src": {
   "slang": "subtweet"
  },
  "est": {
-  "words": 22,
-  "seconds": 11.5,
-  "wpm": 114
+  "words": 19,
+  "seconds": 10.5,
+  "wpm": 109
  },
  "publish": {
   "title": "What does \"subtweet\" mean?",
   "keyword": "subtweet",
-  "value": "Subtweet = A post about someone without naming them. Example: \"That's a subtweet about our club.\" (very casual English, US).",
+  "value": "Subtweet = A post that hints at someone. Example: \"That's a subtweet about us.\" (very casual English, US).",
   "hashtags": [
    "#englishslang",
    "#learnenglish",
@@ -100,11 +100,11 @@
    "#englishtips"
   ],
   "link": "https://lexkite.com/app/#/phrases",
-  "script_words": 15,
+  "script_words": 13,
   "platforms": {
    "youtube": {
     "title": "What does \"subtweet\" mean?",
-    "description": "Subtweet = A post about someone without naming them. Example: \"That's a subtweet about our club.\" (very casual English, US).\n\nLearn real slang free, free: https://lexkite.com/app/#/phrases\n\nSeries: Slang Card · Teacher: Ama\n\n#englishslang #learnenglish #slang #speakenglish #englishtips",
+    "description": "Subtweet = A post that hints at someone. Example: \"That's a subtweet about us.\" (very casual English, US).\n\nLearn real slang free, free: https://lexkite.com/app/#/phrases\n\nSeries: Slang Card · Teacher: Ama\n\n#englishslang #learnenglish #slang #speakenglish #englishtips",
     "tags": [
      "subtweet",
      "Slang Card",
@@ -113,10 +113,10 @@
     ]
    },
    "facebook": {
-    "text": "What does \"subtweet\" mean?\n\nSubtweet = A post about someone without naming them. Example: \"That's a subtweet about our club.\" (very casual English, US).\n\nLearn real slang free, free: https://lexkite.com/app/#/phrases"
+    "text": "What does \"subtweet\" mean?\n\nSubtweet = A post that hints at someone. Example: \"That's a subtweet about us.\" (very casual English, US).\n\nLearn real slang free, free: https://lexkite.com/app/#/phrases"
    },
    "instagram": {
-    "caption": "What does \"subtweet\" mean?\n\nSubtweet = A post about someone without naming them. Example: \"That's a subtweet about our club.\" (very casual English, US).\n\nLearn real slang free: link in bio.",
+    "caption": "What does \"subtweet\" mean?\n\nSubtweet = A post that hints at someone. Example: \"That's a subtweet about us.\" (very casual English, US).\n\nLearn real slang free: link in bio.",
     "hashtags": [
      "#englishslang",
      "#learnenglish",
@@ -129,6 +129,6 @@
     "caption": "What does \"subtweet\" mean? #englishslang #learnenglish #slang"
    }
   },
-  "first_comment": "Quiz answer: an indirect post. \"That's a subtweet about our club.\" More real English slang, free: {link}"
+  "first_comment": "Quiz answer: an indirect post. \"That's a subtweet about us.\" More real English slang, free: {link}"
  }
 }

@@ -11,9 +11,8 @@
  "lines": [
   {
    "id": "h",
-   "text": "She reviews every restaurant in town!",
-   "pause": 0.55,
-   "speed": 1.4
+   "text": "She knows every café!",
+   "pause": 1.25
   },
   {
    "id": "k",
@@ -22,12 +21,12 @@
   },
   {
    "id": "m",
-   "text": "A person who loves good food.",
+   "text": "A person who loves food.",
    "pause": 0.2
   },
   {
    "id": "e",
-   "text": "My sister is a total foodie.",
+   "text": "My sister is a foodie.",
    "pause": 2.4,
    "quiz": true
   },
@@ -38,11 +37,15 @@
   }
  ],
  "expr": "love",
+ "pose": {
+  "clip": "clap",
+  "after": "h"
+ },
  "data": {
   "key": "foodie",
   "forms": [],
   "ipa": "/ˈfuːdi/",
-  "mean": "A person who loves good food.",
+  "mean": "A person who loves food.",
   "define": "Someone who enjoys trying and talking about food.",
   "vi": "Người mê ẩm thực",
   "reg": "casual",
@@ -52,7 +55,7 @@
   "theme": "food",
   "example": {
    "ctx": "Talking about a new spot",
-   "text": "My sister is a total foodie."
+   "text": "My sister is a foodie."
   },
   "variant": "misuse",
   "quiz": {
@@ -68,14 +71,14 @@
    "why": "A chef cooks; a foodie loves eating."
   },
   "l1": "グルメ",
-  "l1_hook": "彼女は街のすべてのレストランをレビューする「foodie」だ。",
-  "l1_ex": "私の妹は完全な「foodie」だ。",
+  "l1_hook": "彼女はすべてのカフェを知っている、まさに「foodie」だね！",
+  "l1_ex": "私の妹は「foodie」だ。",
   "right": "foodie",
   "native": {
    "hook": "「foodie」ってどういう意味？",
-   "tip": "“foodie” = グルメ. 例文: “My sister is a total foodie.”",
-   "caption": "「foodie」ってどういう意味？\n“foodie” = グルメ.\n例文: “My sister is a total foodie.” (私の妹は完全な「foodie」だ。)\nLexkiteで英語のスラングを無料で学ぼう。",
-   "comment": "答え: “foodie” = グルメ. “My sister is a total foodie.” 無料でもっと練習: {link}",
+   "tip": "“foodie” = グルメ. 例文: “My sister is a foodie.”",
+   "caption": "「foodie」ってどういう意味？\n“foodie” = グルメ.\n例文: “My sister is a foodie.” (私の妹は「foodie」だ。)\nLexkiteで英語のスラングを無料で学ぼう。",
+   "comment": "答え: “foodie” = グルメ. “My sister is a foodie.” 無料でもっと練習: {link}",
    "hashtags": [
     "#英語学習",
     "#英会話",
@@ -92,21 +95,21 @@
  },
  "hook": {
   "line": "h",
-  "text": "She reviews every restaurant in town!"
+  "text": "She knows every café!"
  },
  "src": {
   "slang": "foodie"
  },
  "lang": "ja",
  "est": {
-  "words": 21,
-  "seconds": 11.4,
-  "wpm": 111
+  "words": 17,
+  "seconds": 10.7,
+  "wpm": 96
  },
  "publish": {
   "title": "「foodie」ってどういう意味？",
   "keyword": "foodie",
-  "value": "“foodie” = グルメ. 例文: “My sister is a total foodie.”",
+  "value": "“foodie” = グルメ. 例文: “My sister is a foodie.”",
   "hashtags": [
    "#英語学習",
    "#英会話",
@@ -114,11 +117,11 @@
    "#lexkite"
   ],
   "link": "https://lexkite.com/app/#/phrases",
-  "script_words": 14,
+  "script_words": 11,
   "platforms": {
    "youtube": {
     "title": "「foodie」ってどういう意味？",
-    "description": "“foodie” = グルメ. 例文: “My sister is a total foodie.”\n\n「foodie」ってどういう意味？\n“foodie” = グルメ.\n例文: “My sister is a total foodie.” (私の妹は完全な「foodie」だ。)\nLexkiteで英語のスラングを無料で学ぼう。\n\nhttps://lexkite.com/app/#/phrases\n\n#英語学習 #英会話 #英語勉強 #lexkite",
+    "description": "“foodie” = グルメ. 例文: “My sister is a foodie.”\n\n「foodie」ってどういう意味？\n“foodie” = グルメ.\n例文: “My sister is a foodie.” (私の妹は「foodie」だ。)\nLexkiteで英語のスラングを無料で学ぼう。\n\nhttps://lexkite.com/app/#/phrases\n\n#英語学習 #英会話 #英語勉強 #lexkite",
     "tags": [
      "foodie",
      "learn english",
@@ -126,10 +129,10 @@
     ]
    },
    "facebook": {
-    "text": "「foodie」ってどういう意味？\n“foodie” = グルメ.\n例文: “My sister is a total foodie.” (私の妹は完全な「foodie」だ。)\nLexkiteで英語のスラングを無料で学ぼう。\n\nhttps://lexkite.com/app/#/phrases"
+    "text": "「foodie」ってどういう意味？\n“foodie” = グルメ.\n例文: “My sister is a foodie.” (私の妹は「foodie」だ。)\nLexkiteで英語のスラングを無料で学ぼう。\n\nhttps://lexkite.com/app/#/phrases"
    },
    "instagram": {
-    "caption": "「foodie」ってどういう意味？\n\n“foodie” = グルメ. 例文: “My sister is a total foodie.”\n\nlexkite.com",
+    "caption": "「foodie」ってどういう意味？\n\n“foodie” = グルメ. 例文: “My sister is a foodie.”\n\nlexkite.com",
     "hashtags": [
      "#英語学習",
      "#英会話",
@@ -138,10 +141,10 @@
     ]
    },
    "tiktok": {
-    "caption": "「foodie」ってどういう意味？ “foodie” = グルメ. 例文: “My sister is a total foodie.” #英語学習 #英会話 #英語勉強"
+    "caption": "「foodie」ってどういう意味？ “foodie” = グルメ. 例文: “My sister is a foodie.” #英語学習 #英会話 #英語勉強"
    }
   },
-  "first_comment": "答え: “foodie” = グルメ. “My sister is a total foodie.” 無料でもっと練習: {link}",
+  "first_comment": "答え: “foodie” = グルメ. “My sister is a foodie.” 無料でもっと練習: {link}",
   "lang": "ja"
  }
 }

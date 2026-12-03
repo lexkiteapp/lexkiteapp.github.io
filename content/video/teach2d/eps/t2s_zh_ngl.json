@@ -11,7 +11,7 @@
  "lines": [
   {
    "id": "h",
-   "text": "Honest opinion about that movie?",
+   "text": "Did you like the movie?",
    "pause": 0.55,
    "speed": 1.4
   },
@@ -70,7 +70,7 @@
    "why": "Texting shorthand looks unprofessional."
   },
   "l1": "说实话",
-  "l1_hook": "说实话（\"ngl\"），那部电影你怎么看？",
+  "l1_hook": "你喜欢这部电影吗？ngl。",
   "l1_ex": "\"ngl\"，我真的很喜欢那部电影。",
   "right": "ngl",
   "native": {
@@ -94,7 +94,7 @@
  },
  "hook": {
   "line": "h",
-  "text": "Honest opinion about that movie?"
+  "text": "Did you like the movie?"
  },
  "src": {
   "slang": "ngl"

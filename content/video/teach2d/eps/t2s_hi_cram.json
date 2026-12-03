@@ -11,7 +11,7 @@
  "lines": [
   {
    "id": "h",
-   "text": "Exam tomorrow. I haven't studied!",
+   "text": "Math test! I didn't study!",
    "pause": 1.25,
    "speed": 1.4
   },
@@ -27,7 +27,7 @@
   },
   {
    "id": "e",
-   "text": "I must cram for math.",
+   "text": "I have to cram for math.",
    "pause": 2.4,
    "quiz": true
   },
@@ -59,7 +59,7 @@
   "theme": "school",
   "example": {
    "ctx": "Waiting outside class",
-   "text": "I must cram for math."
+   "text": "I have to cram for math."
   },
   "variant": "misuse",
   "quiz": {
@@ -75,14 +75,14 @@
    "why": "Cramming only works for short tests."
   },
   "l1": "रट्टा मारना",
-  "l1_hook": "कल परीक्षा है, मैंने अभी तक पढ़ाई नहीं की! \"cram\" करो!",
-  "l1_ex": "मुझे गणित के लिए \"cram\" करना है।",
+  "l1_hook": "गणित की परीक्षा! मैंने पढ़ाई नहीं की, cram!",
+  "l1_ex": "मुझे गणित के लिए cram करना है।",
   "right": "cram",
   "native": {
    "hook": "“cram” का मतलब क्या है?",
-   "tip": "“cram” = रट्टा मारना. उदाहरण: “I must cram for math.”",
-   "caption": "“cram” का मतलब क्या है?\n“cram” = रट्टा मारना.\nउदाहरण: “I must cram for math.” (मुझे गणित के लिए \"cram\" करना है।)\nLexkite पर अंग्रेज़ी स्लैंग मुफ़्त सीखें।",
-   "comment": "उत्तर: “cram” = रट्टा मारना. “I must cram for math.” मुफ़्त में और अभ्यास करें: {link}",
+   "tip": "“cram” = रट्टा मारना. उदाहरण: “I have to cram for math.”",
+   "caption": "“cram” का मतलब क्या है?\n“cram” = रट्टा मारना.\nउदाहरण: “I have to cram for math.” (मुझे गणित के लिए cram करना है।)\nLexkite पर अंग्रेज़ी स्लैंग मुफ़्त सीखें।",
+   "comment": "उत्तर: “cram” = रट्टा मारना. “I have to cram for math.” मुफ़्त में और अभ्यास करें: {link}",
    "hashtags": [
     "#अंग्रेजीसीखें",
     "#englishspeaking",
@@ -99,21 +99,21 @@
  },
  "hook": {
   "line": "h",
-  "text": "Exam tomorrow. I haven't studied!"
+  "text": "Math test! I didn't study!"
  },
  "src": {
   "slang": "cram"
  },
  "lang": "hi",
  "est": {
-  "words": 18,
-  "seconds": 11.0,
-  "wpm": 98
+  "words": 19,
+  "seconds": 11.4,
+  "wpm": 100
  },
  "publish": {
   "title": "“cram” का मतलब क्या है?",
   "keyword": "cram",
-  "value": "“cram” = रट्टा मारना. उदाहरण: “I must cram for math.”",
+  "value": "“cram” = रट्टा मारना. उदाहरण: “I have to cram for math.”",
   "hashtags": [
    "#अंग्रेजीसीखें",
    "#englishspeaking",
@@ -125,7 +125,7 @@
   "platforms": {
    "youtube": {
     "title": "“cram” का मतलब क्या है?",
-    "description": "“cram” = रट्टा मारना. उदाहरण: “I must cram for math.”\n\n“cram” का मतलब क्या है?\n“cram” = रट्टा मारना.\nउदाहरण: “I must cram for math.” (मुझे गणित के लिए \"cram\" करना है।)\nLexkite पर अंग्रेज़ी स्लैंग मुफ़्त सीखें।\n\nhttps://lexkite.com/app/#/phrases\n\n#अंग्रेजीसीखें #englishspeaking #learnenglish #lexkite",
+    "description": "“cram” = रट्टा मारना. उदाहरण: “I have to cram for math.”\n\n“cram” का मतलब क्या है?\n“cram” = रट्टा मारना.\nउदाहरण: “I have to cram for math.” (मुझे गणित के लिए cram करना है।)\nLexkite पर अंग्रेज़ी स्लैंग मुफ़्त सीखें।\n\nhttps://lexkite.com/app/#/phrases\n\n#अंग्रेजीसीखें #englishspeaking #learnenglish #lexkite",
     "tags": [
      "cram",
      "learn english",
@@ -133,10 +133,10 @@
     ]
    },
    "facebook": {
-    "text": "“cram” का मतलब क्या है?\n“cram” = रट्टा मारना.\nउदाहरण: “I must cram for math.” (मुझे गणित के लिए \"cram\" करना है।)\nLexkite पर अंग्रेज़ी स्लैंग मुफ़्त सीखें।\n\nhttps://lexkite.com/app/#/phrases"
+    "text": "“cram” का मतलब क्या है?\n“cram” = रट्टा मारना.\nउदाहरण: “I have to cram for math.” (मुझे गणित के लिए cram करना है।)\nLexkite पर अंग्रेज़ी स्लैंग मुफ़्त सीखें।\n\nhttps://lexkite.com/app/#/phrases"
    },
    "instagram": {
-    "caption": "“cram” का मतलब क्या है?\n\n“cram” = रट्टा मारना. उदाहरण: “I must cram for math.”\n\nlexkite.com",
+    "caption": "“cram” का मतलब क्या है?\n\n“cram” = रट्टा मारना. उदाहरण: “I have to cram for math.”\n\nlexkite.com",
     "hashtags": [
      "#अंग्रेजीसीखें",
      "#englishspeaking",
@@ -145,10 +145,10 @@
     ]
    },
    "tiktok": {
-    "caption": "“cram” का मतलब क्या है? “cram” = रट्टा मारना. उदाहरण: “I must cram for math.” #अंग्रेजीसीखें #englishspeaking #learnenglish"
+    "caption": "“cram” का मतलब क्या है? “cram” = रट्टा मारना. उदाहरण: “I have to cram for math.” #अंग्रेजीसीखें #englishspeaking #learnenglish"
    }
   },
-  "first_comment": "उत्तर: “cram” = रट्टा मारना. “I must cram for math.” मुफ़्त में और अभ्यास करें: {link}",
+  "first_comment": "उत्तर: “cram” = रट्टा मारना. “I have to cram for math.” मुफ़्त में और अभ्यास करें: {link}",
   "lang": "hi"
  }
 }

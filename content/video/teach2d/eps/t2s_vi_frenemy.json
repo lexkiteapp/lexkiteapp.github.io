@@ -11,8 +11,8 @@
  "lines": [
   {
    "id": "h",
-   "text": "We smile, but we compete!",
-   "pause": 0.55,
+   "text": "We're friends, but we compete!",
+   "pause": 1.25,
    "speed": 1.4
   },
   {
@@ -22,12 +22,12 @@
   },
   {
    "id": "m",
-   "text": "A friend who is also a rival.",
+   "text": "A friend and a rival.",
    "pause": 0.2
   },
   {
    "id": "e",
-   "text": "She's my frenemy, always competing with me.",
+   "text": "She's my frenemy at school.",
    "pause": 2.4,
    "quiz": true
   },
@@ -38,13 +38,17 @@
   }
  ],
  "expr": "confused",
+ "pose": {
+  "clip": "thinking",
+  "after": "h"
+ },
  "data": {
   "key": "frenemy",
   "forms": [
    "frenemies"
   ],
   "ipa": "/ˈfrenəmi/",
-  "mean": "A friend who is also a rival.",
+  "mean": "A friend and a rival.",
   "define": "Someone who acts friendly but competes with you.",
   "vi": "Bạn mà như đối thủ",
   "reg": "casual",
@@ -54,7 +58,7 @@
   "theme": "drama",
   "example": {
    "ctx": "Talking about a classmate",
-   "text": "She's my frenemy, always competing with me."
+   "text": "She's my frenemy at school."
   },
   "variant": "misuse",
   "quiz": {
@@ -70,14 +74,14 @@
    "why": "It suggests you secretly dislike her."
   },
   "l1": "Bạn mà như đối thủ",
-  "l1_hook": "Cười với nhau mà ngầm đua nhau!",
-  "l1_ex": "Nó là frenemy của tui, lúc nào cũng đua với tui.",
+  "l1_hook": "Bạn thân mà vẫn đua nhau!",
+  "l1_ex": "Nó là frenemy của tui ở trường.",
   "right": "frenemy",
   "native": {
    "hook": "“frenemy” nghĩa là gì?",
-   "tip": "“frenemy” = Bạn mà như đối thủ. Ví dụ: “She's my frenemy, always competing with me.”",
-   "caption": "“frenemy” nghĩa là gì?\n“frenemy” = Bạn mà như đối thủ.\nVí dụ: “She's my frenemy, always competing with me.” (Nó là frenemy của tui, lúc nào cũng đua với tui.)\nHọc tiếng lóng tiếng Anh miễn phí trên Lexkite.",
-   "comment": "Đáp án: “frenemy” = Bạn mà như đối thủ. “She's my frenemy, always competing with me.” Luyện thêm miễn phí: {link}",
+   "tip": "“frenemy” = Bạn mà như đối thủ. Ví dụ: “She's my frenemy at school.”",
+   "caption": "“frenemy” nghĩa là gì?\n“frenemy” = Bạn mà như đối thủ.\nVí dụ: “She's my frenemy at school.” (Nó là frenemy của tui ở trường.)\nHọc tiếng lóng tiếng Anh miễn phí trên Lexkite.",
+   "comment": "Đáp án: “frenemy” = Bạn mà như đối thủ. “She's my frenemy at school.” Luyện thêm miễn phí: {link}",
    "hashtags": [
     "#hoctienganh",
     "#tienganhgiaotiep",
@@ -94,21 +98,21 @@
  },
  "hook": {
   "line": "h",
-  "text": "We smile, but we compete!"
+  "text": "We're friends, but we compete!"
  },
  "src": {
   "slang": "frenemy"
  },
  "lang": "vi",
  "est": {
-  "words": 22,
-  "seconds": 11.7,
-  "wpm": 112
+  "words": 18,
+  "seconds": 11.0,
+  "wpm": 98
  },
  "publish": {
   "title": "“frenemy” nghĩa là gì?",
   "keyword": "frenemy",
-  "value": "“frenemy” = Bạn mà như đối thủ. Ví dụ: “She's my frenemy, always competing with me.”",
+  "value": "“frenemy” = Bạn mà như đối thủ. Ví dụ: “She's my frenemy at school.”",
   "hashtags": [
    "#hoctienganh",
    "#tienganhgiaotiep",
@@ -116,11 +120,11 @@
    "#lexkite"
   ],
   "link": "https://lexkite.com/app/#/phrases",
-  "script_words": 14,
+  "script_words": 12,
   "platforms": {
    "youtube": {
     "title": "“frenemy” nghĩa là gì?",
-    "description": "“frenemy” = Bạn mà như đối thủ. Ví dụ: “She's my frenemy, always competing with me.”\n\n“frenemy” nghĩa là gì?\n“frenemy” = Bạn mà như đối thủ.\nVí dụ: “She's my frenemy, always competing with me.” (Nó là frenemy của tui, lúc nào cũng đua với tui.)\nHọc tiếng lóng tiếng Anh miễn phí trên Lexkite.\n\nhttps://lexkite.com/app/#/phrases\n\n#hoctienganh #tienganhgiaotiep #tienglong #lexkite",
+    "description": "“frenemy” = Bạn mà như đối thủ. Ví dụ: “She's my frenemy at school.”\n\n“frenemy” nghĩa là gì?\n“frenemy” = Bạn mà như đối thủ.\nVí dụ: “She's my frenemy at school.” (Nó là frenemy của tui ở trường.)\nHọc tiếng lóng tiếng Anh miễn phí trên Lexkite.\n\nhttps://lexkite.com/app/#/phrases\n\n#hoctienganh #tienganhgiaotiep #tienglong #lexkite",
     "tags": [
      "frenemy",
      "learn english",
@@ -128,10 +132,10 @@
     ]
    },
    "facebook": {
-    "text": "“frenemy” nghĩa là gì?\n“frenemy” = Bạn mà như đối thủ.\nVí dụ: “She's my frenemy, always competing with me.” (Nó là frenemy của tui, lúc nào cũng đua với tui.)\nHọc tiếng lóng tiếng Anh miễn phí trên Lexkite.\n\nhttps://lexkite.com/app/#/phrases"
+    "text": "“frenemy” nghĩa là gì?\n“frenemy” = Bạn mà như đối thủ.\nVí dụ: “She's my frenemy at school.” (Nó là frenemy của tui ở trường.)\nHọc tiếng lóng tiếng Anh miễn phí trên Lexkite.\n\nhttps://lexkite.com/app/#/phrases"
    },
    "instagram": {
-    "caption": "“frenemy” nghĩa là gì?\n\n“frenemy” = Bạn mà như đối thủ. Ví dụ: “She's my frenemy, always competing with me.”\n\nlexkite.com",
+    "caption": "“frenemy” nghĩa là gì?\n\n“frenemy” = Bạn mà như đối thủ. Ví dụ: “She's my frenemy at school.”\n\nlexkite.com",
     "hashtags": [
      "#hoctienganh",
      "#tienganhgiaotiep",
@@ -140,10 +144,10 @@
     ]
    },
    "tiktok": {
-    "caption": "“frenemy” nghĩa là gì? “frenemy” = Bạn mà như đối thủ. Ví dụ: “She's my frenemy, always competing with me.” #hoctienganh #tienganhgiaotiep #tienglong"
+    "caption": "“frenemy” nghĩa là gì? “frenemy” = Bạn mà như đối thủ. Ví dụ: “She's my frenemy at school.” #hoctienganh #tienganhgiaotiep #tienglong"
    }
   },
-  "first_comment": "Đáp án: “frenemy” = Bạn mà như đối thủ. “She's my frenemy, always competing with me.” Luyện thêm miễn phí: {link}",
+  "first_comment": "Đáp án: “frenemy” = Bạn mà như đối thủ. “She's my frenemy at school.” Luyện thêm miễn phí: {link}",
   "lang": "vi"
  }
 }

@@ -11,7 +11,7 @@
  "lines": [
   {
    "id": "h",
-   "text": "Honest opinion about that movie?",
+   "text": "Did you like the movie?",
    "pause": 0.55,
    "speed": 1.4
   },
@@ -70,7 +70,7 @@
    "why": "Texting shorthand looks unprofessional."
   },
   "l1": "บอกตามตรงเลยนะ",
-  "l1_hook": "พูดตรงๆ เกี่ยวกับหนังเรื่องนั้น? \"ngl\"",
+  "l1_hook": "คุณชอบหนังไหม? \"ngl\"",
   "l1_ex": "\"Ngl\", ฉันชอบหนังเรื่องนั้นมาก!",
   "right": "ngl",
   "native": {
@@ -94,7 +94,7 @@
  },
  "hook": {
   "line": "h",
-  "text": "Honest opinion about that movie?"
+  "text": "Did you like the movie?"
  },
  "src": {
   "slang": "ngl"

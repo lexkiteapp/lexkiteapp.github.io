@@ -11,7 +11,7 @@
  "lines": [
   {
    "id": "h",
-   "text": "Backpacks packed. Everyone ready?",
+   "text": "Bags packed. Ready?",
    "pause": 1.25
   },
   {
@@ -81,15 +81,15 @@
  },
  "hook": {
   "line": "h",
-  "text": "Backpacks packed. Everyone ready?"
+  "text": "Bags packed. Ready?"
  },
  "src": {
   "slang": "let's roll"
  },
  "est": {
-  "words": 15,
-  "seconds": 9.9,
-  "wpm": 90
+  "words": 14,
+  "seconds": 9.6,
+  "wpm": 88
  },
  "publish": {
   "title": "What does \"let's roll\" mean?",
@@ -103,7 +103,7 @@
    "#englishtips"
   ],
   "link": "https://lexkite.com/app/#/phrases",
-  "script_words": 10,
+  "script_words": 9,
   "platforms": {
    "youtube": {
     "title": "What does \"let's roll\" mean?",

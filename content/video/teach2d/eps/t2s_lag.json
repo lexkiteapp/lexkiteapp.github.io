@@ -11,9 +11,8 @@
  "lines": [
   {
    "id": "h",
-   "text": "My game freezes every second!",
-   "pause": 0.55,
-   "speed": 1.4
+   "text": "My game keeps freezing!",
+   "pause": 0.55
   },
   {
    "id": "k",
@@ -78,15 +77,15 @@
  },
  "hook": {
   "line": "h",
-  "text": "My game freezes every second!"
+  "text": "My game keeps freezing!"
  },
  "src": {
   "slang": "lag"
  },
  "est": {
-  "words": 19,
-  "seconds": 10.7,
-  "wpm": 107
+  "words": 18,
+  "seconds": 10.3,
+  "wpm": 105
  },
  "publish": {
   "title": "What does \"lag\" mean?",
@@ -100,7 +99,7 @@
    "#englishtips"
   ],
   "link": "https://lexkite.com/app/#/phrases",
-  "script_words": 11,
+  "script_words": 10,
   "platforms": {
    "youtube": {
     "title": "What does \"lag\" mean?",

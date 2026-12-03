@@ -11,9 +11,8 @@
  "lines": [
   {
    "id": "h",
-   "text": "I ran a marathon yesterday!",
-   "pause": 0.55,
-   "speed": 1.4
+   "text": "I ran twenty miles!",
+   "pause": 0.55
   },
   {
    "id": "k",
@@ -27,7 +26,7 @@
   },
   {
    "id": "e",
-   "text": "You ran a marathon yesterday? That's cap.",
+   "text": "Twenty miles? That's cap.",
    "pause": 2.2,
    "quiz": true
   },
@@ -54,7 +53,7 @@
   "theme": "honesty",
   "example": {
    "ctx": "Chatting with a friend at school",
-   "text": "You ran a marathon yesterday? That's cap."
+   "text": "Twenty miles? That's cap."
   },
   "variant": "quiz",
   "quiz": {
@@ -78,20 +77,20 @@
  },
  "hook": {
   "line": "h",
-  "text": "I ran a marathon yesterday!"
+  "text": "I ran twenty miles!"
  },
  "src": {
   "slang": "that's cap"
  },
  "est": {
-  "words": 20,
-  "seconds": 10.8,
-  "wpm": 111
+  "words": 16,
+  "seconds": 9.4,
+  "wpm": 102
  },
  "publish": {
   "title": "What does \"that's cap\" mean?",
   "keyword": "that's cap",
-  "value": "That's cap = That is not true. Example: \"You ran a marathon yesterday? That's cap.\" (very casual English, US).",
+  "value": "That's cap = That is not true. Example: \"Twenty miles? That's cap.\" (very casual English, US).",
   "hashtags": [
    "#englishslang",
    "#learnenglish",
@@ -100,11 +99,11 @@
    "#englishtips"
   ],
   "link": "https://lexkite.com/app/#/phrases",
-  "script_words": 12,
+  "script_words": 11,
   "platforms": {
    "youtube": {
     "title": "What does \"that's cap\" mean?",
-    "description": "That's cap = That is not true. Example: \"You ran a marathon yesterday? That's cap.\" (very casual English, US).\n\nLearn real slang free, free: https://lexkite.com/app/#/phrases\n\nSeries: Slang Card · Teacher: Ama\n\n#englishslang #learnenglish #slang #speakenglish #englishtips",
+    "description": "That's cap = That is not true. Example: \"Twenty miles? That's cap.\" (very casual English, US).\n\nLearn real slang free, free: https://lexkite.com/app/#/phrases\n\nSeries: Slang Card · Teacher: Ama\n\n#englishslang #learnenglish #slang #speakenglish #englishtips",
     "tags": [
      "that's cap",
      "Slang Card",
@@ -113,10 +112,10 @@
     ]
    },
    "facebook": {
-    "text": "What does \"that's cap\" mean?\n\nThat's cap = That is not true. Example: \"You ran a marathon yesterday? That's cap.\" (very casual English, US).\n\nLearn real slang free, free: https://lexkite.com/app/#/phrases"
+    "text": "What does \"that's cap\" mean?\n\nThat's cap = That is not true. Example: \"Twenty miles? That's cap.\" (very casual English, US).\n\nLearn real slang free, free: https://lexkite.com/app/#/phrases"
    },
    "instagram": {
-    "caption": "What does \"that's cap\" mean?\n\nThat's cap = That is not true. Example: \"You ran a marathon yesterday? That's cap.\" (very casual English, US).\n\nLearn real slang free: link in bio.",
+    "caption": "What does \"that's cap\" mean?\n\nThat's cap = That is not true. Example: \"Twenty miles? That's cap.\" (very casual English, US).\n\nLearn real slang free: link in bio.",
     "hashtags": [
      "#englishslang",
      "#learnenglish",
@@ -129,6 +128,6 @@
     "caption": "What does \"that's cap\" mean? #englishslang #learnenglish #slang"
    }
   },
-  "first_comment": "Quiz answer: That is a lie. \"You ran a marathon yesterday? That's cap.\" More real English slang, free: {link}"
+  "first_comment": "Quiz answer: That is a lie. \"Twenty miles? That's cap.\" More real English slang, free: {link}"
  }
 }

@@ -11,7 +11,7 @@
  "lines": [
   {
    "id": "h",
-   "text": "Exam tomorrow. I haven't studied!",
+   "text": "Math test! I didn't study!",
    "pause": 1.25,
    "speed": 1.4
   },
@@ -27,7 +27,7 @@
   },
   {
    "id": "e",
-   "text": "I must cram for math.",
+   "text": "I have to cram for math.",
    "pause": 2.4,
    "quiz": true
   },
@@ -59,7 +59,7 @@
   "theme": "school",
   "example": {
    "ctx": "Waiting outside class",
-   "text": "I must cram for math."
+   "text": "I have to cram for math."
   },
   "variant": "misuse",
   "quiz": {
@@ -75,14 +75,14 @@
    "why": "Cramming only works for short tests."
   },
   "l1": "büffeln",
-  "l1_hook": "Morgen Prüfung, ich habe nicht gelernt – ich muss 'cram'!",
+  "l1_hook": "Mathetest! Ich habe nicht gelernt! \"cram\"",
   "l1_ex": "Ich muss für Mathe \"cram\".",
   "right": "cram",
   "native": {
    "hook": "Was heißt “cram”?",
-   "tip": "“cram” = büffeln. Beispiel: “I must cram for math.”",
-   "caption": "Was heißt “cram”?\n“cram” = büffeln.\nBeispiel: “I must cram for math.” (Ich muss für Mathe \"cram\".)\nLerne englischen Slang kostenlos mit Lexkite.",
-   "comment": "Antwort: “cram” = büffeln. “I must cram for math.” Kostenlos weiterüben: {link}",
+   "tip": "“cram” = büffeln. Beispiel: “I have to cram for math.”",
+   "caption": "Was heißt “cram”?\n“cram” = büffeln.\nBeispiel: “I have to cram for math.” (Ich muss für Mathe \"cram\".)\nLerne englischen Slang kostenlos mit Lexkite.",
+   "comment": "Antwort: “cram” = büffeln. “I have to cram for math.” Kostenlos weiterüben: {link}",
    "hashtags": [
     "#englischlernen",
     "#englischtipps",
@@ -99,21 +99,21 @@
  },
  "hook": {
   "line": "h",
-  "text": "Exam tomorrow. I haven't studied!"
+  "text": "Math test! I didn't study!"
  },
  "src": {
   "slang": "cram"
  },
  "lang": "de",
  "est": {
-  "words": 18,
-  "seconds": 11.0,
-  "wpm": 98
+  "words": 19,
+  "seconds": 11.4,
+  "wpm": 100
  },
  "publish": {
   "title": "Was heißt “cram”?",
   "keyword": "cram",
-  "value": "“cram” = büffeln. Beispiel: “I must cram for math.”",
+  "value": "“cram” = büffeln. Beispiel: “I have to cram for math.”",
   "hashtags": [
    "#englischlernen",
    "#englischtipps",
@@ -125,7 +125,7 @@
   "platforms": {
    "youtube": {
     "title": "Was heißt “cram”?",
-    "description": "“cram” = büffeln. Beispiel: “I must cram for math.”\n\nWas heißt “cram”?\n“cram” = büffeln.\nBeispiel: “I must cram for math.” (Ich muss für Mathe \"cram\".)\nLerne englischen Slang kostenlos mit Lexkite.\n\nhttps://lexkite.com/app/#/phrases\n\n#englischlernen #englischtipps #sprachenlernen #lexkite",
+    "description": "“cram” = büffeln. Beispiel: “I have to cram for math.”\n\nWas heißt “cram”?\n“cram” = büffeln.\nBeispiel: “I have to cram for math.” (Ich muss für Mathe \"cram\".)\nLerne englischen Slang kostenlos mit Lexkite.\n\nhttps://lexkite.com/app/#/phrases\n\n#englischlernen #englischtipps #sprachenlernen #lexkite",
     "tags": [
      "cram",
      "learn english",
@@ -133,10 +133,10 @@
     ]
    },
    "facebook": {
-    "text": "Was heißt “cram”?\n“cram” = büffeln.\nBeispiel: “I must cram for math.” (Ich muss für Mathe \"cram\".)\nLerne englischen Slang kostenlos mit Lexkite.\n\nhttps://lexkite.com/app/#/phrases"
+    "text": "Was heißt “cram”?\n“cram” = büffeln.\nBeispiel: “I have to cram for math.” (Ich muss für Mathe \"cram\".)\nLerne englischen Slang kostenlos mit Lexkite.\n\nhttps://lexkite.com/app/#/phrases"
    },
    "instagram": {
-    "caption": "Was heißt “cram”?\n\n“cram” = büffeln. Beispiel: “I must cram for math.”\n\nlexkite.com",
+    "caption": "Was heißt “cram”?\n\n“cram” = büffeln. Beispiel: “I have to cram for math.”\n\nlexkite.com",
     "hashtags": [
      "#englischlernen",
      "#englischtipps",
@@ -145,10 +145,10 @@
     ]
    },
    "tiktok": {
-    "caption": "Was heißt “cram”? “cram” = büffeln. Beispiel: “I must cram for math.” #englischlernen #englischtipps #sprachenlernen"
+    "caption": "Was heißt “cram”? “cram” = büffeln. Beispiel: “I have to cram for math.” #englischlernen #englischtipps #sprachenlernen"
    }
   },
-  "first_comment": "Antwort: “cram” = büffeln. “I must cram for math.” Kostenlos weiterüben: {link}",
+  "first_comment": "Antwort: “cram” = büffeln. “I have to cram for math.” Kostenlos weiterüben: {link}",
   "lang": "de"
  }
 }

@@ -11,7 +11,7 @@
  "lines": [
   {
    "id": "h",
-   "text": "Exam tomorrow. I haven't studied!",
+   "text": "Math test! I didn't study!",
    "pause": 1.25,
    "speed": 1.4
   },
@@ -27,7 +27,7 @@
   },
   {
    "id": "e",
-   "text": "I must cram for math.",
+   "text": "I have to cram for math.",
    "pause": 2.4,
    "quiz": true
   },
@@ -59,7 +59,7 @@
   "theme": "school",
   "example": {
    "ctx": "Waiting outside class",
-   "text": "I must cram for math."
+   "text": "I have to cram for math."
   },
   "variant": "misuse",
   "quiz": {
@@ -75,14 +75,14 @@
    "why": "Cramming only works for short tests."
   },
   "l1": "estudar de última hora",
-  "l1_hook": "Prova amanhã. Ainda não estudei! Preciso \"cram\".",
-  "l1_ex": "Preciso \"cram\" para matemática.",
+  "l1_hook": "Prova de matemática! Eu não estudei!",
+  "l1_ex": "Preciso 'cram' para matemática.",
   "right": "cram",
   "native": {
    "hook": "O que significa “cram”?",
-   "tip": "“cram” = estudar de última hora. Exemplo: “I must cram for math.”",
-   "caption": "O que significa “cram”?\n“cram” = estudar de última hora.\nExemplo: “I must cram for math.” (Preciso \"cram\" para matemática.)\nAprenda gírias em inglês de graça no Lexkite.",
-   "comment": "Resposta: “cram” = estudar de última hora. “I must cram for math.” Pratique mais de graça: {link}",
+   "tip": "“cram” = estudar de última hora. Exemplo: “I have to cram for math.”",
+   "caption": "O que significa “cram”?\n“cram” = estudar de última hora.\nExemplo: “I have to cram for math.” (Preciso 'cram' para matemática.)\nAprenda gírias em inglês de graça no Lexkite.",
+   "comment": "Resposta: “cram” = estudar de última hora. “I have to cram for math.” Pratique mais de graça: {link}",
    "hashtags": [
     "#aprenderingles",
     "#inglesfacil",
@@ -99,21 +99,21 @@
  },
  "hook": {
   "line": "h",
-  "text": "Exam tomorrow. I haven't studied!"
+  "text": "Math test! I didn't study!"
  },
  "src": {
   "slang": "cram"
  },
  "lang": "pt",
  "est": {
-  "words": 18,
-  "seconds": 11.0,
-  "wpm": 98
+  "words": 19,
+  "seconds": 11.4,
+  "wpm": 100
  },
  "publish": {
   "title": "O que significa “cram”?",
   "keyword": "cram",
-  "value": "“cram” = estudar de última hora. Exemplo: “I must cram for math.”",
+  "value": "“cram” = estudar de última hora. Exemplo: “I have to cram for math.”",
   "hashtags": [
    "#aprenderingles",
    "#inglesfacil",
@@ -125,7 +125,7 @@
   "platforms": {
    "youtube": {
     "title": "O que significa “cram”?",
-    "description": "“cram” = estudar de última hora. Exemplo: “I must cram for math.”\n\nO que significa “cram”?\n“cram” = estudar de última hora.\nExemplo: “I must cram for math.” (Preciso \"cram\" para matemática.)\nAprenda gírias em inglês de graça no Lexkite.\n\nhttps://lexkite.com/app/#/phrases\n\n#aprenderingles #inglesfacil #inglesonline #lexkite",
+    "description": "“cram” = estudar de última hora. Exemplo: “I have to cram for math.”\n\nO que significa “cram”?\n“cram” = estudar de última hora.\nExemplo: “I have to cram for math.” (Preciso 'cram' para matemática.)\nAprenda gírias em inglês de graça no Lexkite.\n\nhttps://lexkite.com/app/#/phrases\n\n#aprenderingles #inglesfacil #inglesonline #lexkite",
     "tags": [
      "cram",
      "learn english",
@@ -133,10 +133,10 @@
     ]
    },
    "facebook": {
-    "text": "O que significa “cram”?\n“cram” = estudar de última hora.\nExemplo: “I must cram for math.” (Preciso \"cram\" para matemática.)\nAprenda gírias em inglês de graça no Lexkite.\n\nhttps://lexkite.com/app/#/phrases"
+    "text": "O que significa “cram”?\n“cram” = estudar de última hora.\nExemplo: “I have to cram for math.” (Preciso 'cram' para matemática.)\nAprenda gírias em inglês de graça no Lexkite.\n\nhttps://lexkite.com/app/#/phrases"
    },
    "instagram": {
-    "caption": "O que significa “cram”?\n\n“cram” = estudar de última hora. Exemplo: “I must cram for math.”\n\nlexkite.com",
+    "caption": "O que significa “cram”?\n\n“cram” = estudar de última hora. Exemplo: “I have to cram for math.”\n\nlexkite.com",
     "hashtags": [
      "#aprenderingles",
      "#inglesfacil",
@@ -145,10 +145,10 @@
     ]
    },
    "tiktok": {
-    "caption": "O que significa “cram”? “cram” = estudar de última hora. Exemplo: “I must cram for math.” #aprenderingles #inglesfacil #inglesonline"
+    "caption": "O que significa “cram”? “cram” = estudar de última hora. Exemplo: “I have to cram for math.” #aprenderingles #inglesfacil #inglesonline"
    }
   },
-  "first_comment": "Resposta: “cram” = estudar de última hora. “I must cram for math.” Pratique mais de graça: {link}",
+  "first_comment": "Resposta: “cram” = estudar de última hora. “I have to cram for math.” Pratique mais de graça: {link}",
   "lang": "pt"
  }
 }

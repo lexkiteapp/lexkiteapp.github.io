@@ -11,7 +11,7 @@
  "lines": [
   {
    "id": "h",
-   "text": "I read everything but never post!",
+   "text": "I read but never post!",
    "pause": 0.55,
    "speed": 1.4
   },
@@ -79,15 +79,15 @@
  },
  "hook": {
   "line": "h",
-  "text": "I read everything but never post!"
+  "text": "I read but never post!"
  },
  "src": {
   "slang": "lurk"
  },
  "est": {
-  "words": 20,
-  "seconds": 11.0,
-  "wpm": 109
+  "words": 19,
+  "seconds": 10.7,
+  "wpm": 107
  },
  "publish": {
   "title": "What does \"lurk\" mean?",
@@ -101,7 +101,7 @@
    "#englishtips"
   ],
   "link": "https://lexkite.com/app/#/phrases",
-  "script_words": 12,
+  "script_words": 11,
   "platforms": {
    "youtube": {
     "title": "What does \"lurk\" mean?",

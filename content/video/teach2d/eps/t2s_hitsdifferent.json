@@ -11,9 +11,8 @@
  "lines": [
   {
    "id": "h",
-   "text": "Why is pizza better after soccer?",
-   "pause": 0.55,
-   "speed": 1.4
+   "text": "Pizza after soccer? Wow!",
+   "pause": 1.25
   },
   {
    "id": "k",
@@ -22,12 +21,12 @@
   },
   {
    "id": "m",
-   "text": "It feels extra special.",
+   "text": "Feels extra special.",
    "pause": 0.2
   },
   {
    "id": "e",
-   "text": "Pizza hits different after a long soccer game.",
+   "text": "Pizza hits different after soccer.",
    "pause": 2.4,
    "quiz": true
   },
@@ -38,13 +37,17 @@
   }
  ],
  "expr": "love",
+ "pose": {
+  "clip": "clap",
+  "after": "h"
+ },
  "data": {
   "key": "hits different",
   "forms": [
    "hit different"
   ],
   "ipa": "/ˈhɪts ˈdɪfərənt/",
-  "mean": "It feels extra special.",
+  "mean": "Feels extra special.",
   "define": "Used when something feels better or more emotional than usual.",
   "vi": "Cảm giác khác hẳn luôn",
   "reg": "very-casual",
@@ -54,7 +57,7 @@
   "theme": "feelings",
   "example": {
    "ctx": "Eating with friends after a game",
-   "text": "Pizza hits different after a long soccer game."
+   "text": "Pizza hits different after soccer."
   },
   "variant": "misuse",
   "quiz": {
@@ -78,20 +81,20 @@
  },
  "hook": {
   "line": "h",
-  "text": "Why is pizza better after soccer?"
+  "text": "Pizza after soccer? Wow!"
  },
  "src": {
   "slang": "hits different"
  },
  "est": {
-  "words": 22,
-  "seconds": 11.7,
-  "wpm": 112
+  "words": 16,
+  "seconds": 10.3,
+  "wpm": 93
  },
  "publish": {
   "title": "What does \"hits different\" mean?",
   "keyword": "hits different",
-  "value": "Hits different = It feels extra special. Example: \"Pizza hits different after a long soccer game.\" (very casual English, US).",
+  "value": "Hits different = Feels extra special. Example: \"Pizza hits different after soccer.\" (very casual English, US).",
   "hashtags": [
    "#englishslang",
    "#learnenglish",
@@ -100,11 +103,11 @@
    "#englishtips"
   ],
   "link": "https://lexkite.com/app/#/phrases",
-  "script_words": 13,
+  "script_words": 10,
   "platforms": {
    "youtube": {
     "title": "What does \"hits different\" mean?",
-    "description": "Hits different = It feels extra special. Example: \"Pizza hits different after a long soccer game.\" (very casual English, US).\n\nLearn real slang free, free: https://lexkite.com/app/#/phrases\n\nSeries: Slang Card · Teacher: Ama\n\n#englishslang #learnenglish #slang #speakenglish #englishtips",
+    "description": "Hits different = Feels extra special. Example: \"Pizza hits different after soccer.\" (very casual English, US).\n\nLearn real slang free, free: https://lexkite.com/app/#/phrases\n\nSeries: Slang Card · Teacher: Ama\n\n#englishslang #learnenglish #slang #speakenglish #englishtips",
     "tags": [
      "hits different",
      "Slang Card",
@@ -113,10 +116,10 @@
     ]
    },
    "facebook": {
-    "text": "What does \"hits different\" mean?\n\nHits different = It feels extra special. Example: \"Pizza hits different after a long soccer game.\" (very casual English, US).\n\nLearn real slang free, free: https://lexkite.com/app/#/phrases"
+    "text": "What does \"hits different\" mean?\n\nHits different = Feels extra special. Example: \"Pizza hits different after soccer.\" (very casual English, US).\n\nLearn real slang free, free: https://lexkite.com/app/#/phrases"
    },
    "instagram": {
-    "caption": "What does \"hits different\" mean?\n\nHits different = It feels extra special. Example: \"Pizza hits different after a long soccer game.\" (very casual English, US).\n\nLearn real slang free: link in bio.",
+    "caption": "What does \"hits different\" mean?\n\nHits different = Feels extra special. Example: \"Pizza hits different after soccer.\" (very casual English, US).\n\nLearn real slang free: link in bio.",
     "hashtags": [
      "#englishslang",
      "#learnenglish",
@@ -129,6 +132,6 @@
     "caption": "What does \"hits different\" mean? #englishslang #learnenglish #slang"
    }
   },
-  "first_comment": "Don't say 'hits different' in a school essay. It's casual slang, not formal. Real example: \"Pizza hits different after a long soccer game.\" More real English slang, free: {link}"
+  "first_comment": "Don't say 'hits different' in a school essay. It's casual slang, not formal. Real example: \"Pizza hits different after soccer.\" More real English slang, free: {link}"
  }
 }

@@ -11,7 +11,7 @@
  "lines": [
   {
    "id": "h",
-   "text": "Exam tomorrow. I haven't studied!",
+   "text": "Math test! I didn't study!",
    "pause": 1.25,
    "speed": 1.4
   },
@@ -27,7 +27,7 @@
   },
   {
    "id": "e",
-   "text": "I must cram for math.",
+   "text": "I have to cram for math.",
    "pause": 2.4,
    "quiz": true
   },
@@ -59,7 +59,7 @@
   "theme": "school",
   "example": {
    "ctx": "Waiting outside class",
-   "text": "I must cram for math."
+   "text": "I have to cram for math."
   },
   "variant": "misuse",
   "quiz": {
@@ -75,14 +75,14 @@
    "why": "Cramming only works for short tests."
   },
   "l1": "يذاكر على السريع",
-  "l1_hook": "الامتحان غداً. لم أدرس بعد!",
-  "l1_ex": "يجب أن أقوم بـ \"cram\" لمادة الرياضيات.",
+  "l1_hook": "اختبار الرياضيات! لم أدرس!",
+  "l1_ex": "عليّ أن \"cram\" للرياضيات.",
   "right": "cram",
   "native": {
    "hook": "ما معنى “cram”؟",
-   "tip": "“cram” = يذاكر على السريع. مثال: “I must cram for math.”",
-   "caption": "ما معنى “cram”؟\n“cram” = يذاكر على السريع.\nمثال: “I must cram for math.” (يجب أن أقوم بـ \"cram\" لمادة الرياضيات.)\nتعلّم العامية الإنجليزية مجانًا مع Lexkite.",
-   "comment": "الإجابة: “cram” = يذاكر على السريع. “I must cram for math.” تدرّب أكثر مجانًا: {link}",
+   "tip": "“cram” = يذاكر على السريع. مثال: “I have to cram for math.”",
+   "caption": "ما معنى “cram”؟\n“cram” = يذاكر على السريع.\nمثال: “I have to cram for math.” (عليّ أن \"cram\" للرياضيات.)\nتعلّم العامية الإنجليزية مجانًا مع Lexkite.",
+   "comment": "الإجابة: “cram” = يذاكر على السريع. “I have to cram for math.” تدرّب أكثر مجانًا: {link}",
    "hashtags": [
     "#تعلم_الانجليزية",
     "#اللغة_الانجليزية",
@@ -99,21 +99,21 @@
  },
  "hook": {
   "line": "h",
-  "text": "Exam tomorrow. I haven't studied!"
+  "text": "Math test! I didn't study!"
  },
  "src": {
   "slang": "cram"
  },
  "lang": "ar",
  "est": {
-  "words": 18,
-  "seconds": 11.0,
-  "wpm": 98
+  "words": 19,
+  "seconds": 11.4,
+  "wpm": 100
  },
  "publish": {
   "title": "ما معنى “cram”؟",
   "keyword": "cram",
-  "value": "“cram” = يذاكر على السريع. مثال: “I must cram for math.”",
+  "value": "“cram” = يذاكر على السريع. مثال: “I have to cram for math.”",
   "hashtags": [
    "#تعلم_الانجليزية",
    "#اللغة_الانجليزية",
@@ -125,7 +125,7 @@
   "platforms": {
    "youtube": {
     "title": "ما معنى “cram”؟",
-    "description": "“cram” = يذاكر على السريع. مثال: “I must cram for math.”\n\nما معنى “cram”؟\n“cram” = يذاكر على السريع.\nمثال: “I must cram for math.” (يجب أن أقوم بـ \"cram\" لمادة الرياضيات.)\nتعلّم العامية الإنجليزية مجانًا مع Lexkite.\n\nhttps://lexkite.com/app/#/phrases\n\n#تعلم_الانجليزية #اللغة_الانجليزية #englishlearning #lexkite",
+    "description": "“cram” = يذاكر على السريع. مثال: “I have to cram for math.”\n\nما معنى “cram”؟\n“cram” = يذاكر على السريع.\nمثال: “I have to cram for math.” (عليّ أن \"cram\" للرياضيات.)\nتعلّم العامية الإنجليزية مجانًا مع Lexkite.\n\nhttps://lexkite.com/app/#/phrases\n\n#تعلم_الانجليزية #اللغة_الانجليزية #englishlearning #lexkite",
     "tags": [
      "cram",
      "learn english",
@@ -133,10 +133,10 @@
     ]
    },
    "facebook": {
-    "text": "ما معنى “cram”؟\n“cram” = يذاكر على السريع.\nمثال: “I must cram for math.” (يجب أن أقوم بـ \"cram\" لمادة الرياضيات.)\nتعلّم العامية الإنجليزية مجانًا مع Lexkite.\n\nhttps://lexkite.com/app/#/phrases"
+    "text": "ما معنى “cram”؟\n“cram” = يذاكر على السريع.\nمثال: “I have to cram for math.” (عليّ أن \"cram\" للرياضيات.)\nتعلّم العامية الإنجليزية مجانًا مع Lexkite.\n\nhttps://lexkite.com/app/#/phrases"
    },
    "instagram": {
-    "caption": "ما معنى “cram”؟\n\n“cram” = يذاكر على السريع. مثال: “I must cram for math.”\n\nlexkite.com",
+    "caption": "ما معنى “cram”؟\n\n“cram” = يذاكر على السريع. مثال: “I have to cram for math.”\n\nlexkite.com",
     "hashtags": [
      "#تعلم_الانجليزية",
      "#اللغة_الانجليزية",
@@ -145,10 +145,10 @@
     ]
    },
    "tiktok": {
-    "caption": "ما معنى “cram”؟ “cram” = يذاكر على السريع. مثال: “I must cram for math.” #تعلم_الانجليزية #اللغة_الانجليزية #englishlearning"
+    "caption": "ما معنى “cram”؟ “cram” = يذاكر على السريع. مثال: “I have to cram for math.” #تعلم_الانجليزية #اللغة_الانجليزية #englishlearning"
    }
   },
-  "first_comment": "الإجابة: “cram” = يذاكر على السريع. “I must cram for math.” تدرّب أكثر مجانًا: {link}",
+  "first_comment": "الإجابة: “cram” = يذاكر على السريع. “I have to cram for math.” تدرّب أكثر مجانًا: {link}",
   "lang": "ar"
  }
 }
