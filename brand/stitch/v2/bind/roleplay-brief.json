@@ -40,7 +40,8 @@
  },
  "attr": {
   ":scope > main > footer > button:nth-child(1)": {
-   "id": "'rpGo'"
+   "id": "'rpGo'",
+   "data-lk-primary": "''"
   },
   ":scope > main > footer > button:nth-child(2)": {
    "data-href": "'#/roleplay'"
