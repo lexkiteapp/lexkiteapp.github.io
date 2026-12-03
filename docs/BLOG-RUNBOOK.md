@@ -8,7 +8,7 @@ Cập nhật 15/10/2026. Không chứa mật khẩu/khóa bí mật. Chi tiết 
 ## Repo & dịch vụ
 | Thứ | Ở đâu | Dùng để |
 |---|---|---|
-| Mã nguồn + bài viết | GitHub `lexkiteapp/lexkiteapp.github.io` (nhánh `main`; local `lexkite-main`) | Markdown bài ở `content/blog/<lang>/`, engine `scripts/build-blog.mjs` |
+| Mã nguồn + bài viết | GitHub `lexkiteapp/lexkiteapp.github.io` (nhánh `main`; làm trong clone riêng – METHODS §2) | Markdown bài ở `content/blog/<lang>/`, engine `scripts/build-blog.mjs` |
 | Website | Cloudflare Pages dự án `lexkite` (tài khoản vintagezulilyjewelry@gmail.com) → https://lexkite.com | Tự build `bash scripts/build-web.sh` → `dist/` mỗi lần push |
 | Deploy hook | Cloudflare Pages → lexkite → Settings → Builds → Deploy hooks → `blog-cron` (nhánh main) | Cron GitHub gọi để đăng bài đúng giờ |
 | Secret | GitHub repo trên → Settings → Secrets → Actions → `CF_PAGES_DEPLOY_HOOK` | URL deploy hook (không commit) |

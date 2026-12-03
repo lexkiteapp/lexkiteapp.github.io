@@ -6,7 +6,7 @@ import fs from 'node:fs';
 import { ascJwt, createAsc, ascErrorText } from '../lib/asc-api.mjs';
 import { parseVer, bumpVer, nextVersion, nextBuild, versionsFromTags, maxVer, FLOORS } from '../store/version.mjs';
 import { planFrom, P, noteLang, whatsNewFor } from '../store/asc-submit.mjs';
-import { serviceJwt, releaseNotes, productionTrack, nextRollout, rolloutDecision, usedFromTracks, noteLangPlay, STEPS } from '../store/play-api.mjs';
+import { serviceJwt, releaseNotes, productionTrack, nextRollout, rolloutReleases, rolloutDecision, usedFromTracks, noteLangPlay, STEPS } from '../store/play-api.mjs';
 import { classify, compose, buildNotes, loadCfg, loadDicts, lastTag, parseLog, LIMITS, ALL_LANGS, tr } from '../store/release-notes.mjs';
 
 let n = 0; const ps = [];
@@ -186,6 +186,13 @@ t('workflow store-submit dùng workflow tái dùng, không chép bước build',
   const tf = fs.readFileSync(new URL('../../.github/workflows/ios-testflight.yml', import.meta.url), 'utf8');
   assert.match(tf, /uses: \.\/\.github\/workflows\/store-build-ios\.yml/);
 });
+
+{
+  const old = { name: 'a', status: 'completed' }, cur = { name: 'b', status: 'inProgress', userFraction: 0.5 }, done = { name: 'b', status: 'completed' };
+  assert.deepEqual(rolloutReleases([cur, old], cur, done), [done], '100 % thay bản completed cũ');
+  const step = { ...cur, userFraction: 0.2 };
+  assert.deepEqual(rolloutReleases([cur, old], cur, step), [step, old], 'chưa 100 % → giữ bản cũ');
+}
 
 await Promise.all(ps);
 console.log(`✓ store-submit: ${n} test`);

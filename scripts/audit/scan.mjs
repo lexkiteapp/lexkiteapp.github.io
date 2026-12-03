@@ -7,7 +7,7 @@ import path from 'node:path';
 import { createRequire } from 'node:module';
 import { serve } from '../quality/serve.mjs';
 import { noProd } from '../test/lib/no-prod.mjs';
-import { HUBS } from '../test/lib/learn-samples.mjs';
+import { HUBS, sampleLink } from '../test/lib/learn-samples.mjs';
 import { LEARNER, EMPTY, NEWBIE, seedOf } from '../test/lib/seeds.mjs';
 import { appItems, pageItems, extItems, shardOf } from './items.mjs';
 
@@ -63,7 +63,7 @@ async function resolveHash(item) { // route cần tham số: lấy bài đầu t
   try {
     for (const hub of HUBS[item.route]) {
       await go(page, appUrl('/' + hub)); await ready(page);
-      const h = await page.evaluate(r => { const a = document.querySelector(`#view a[href^="#/${r}/"]`); return a && a.getAttribute('href').slice(1); }, item.route);
+      const h = await page.evaluate(sampleLink, item.route);
       if (h) return h;
     }
   } catch { /* */ } finally { await ctx.close(); }
