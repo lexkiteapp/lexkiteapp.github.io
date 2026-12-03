@@ -8,7 +8,7 @@
 Quy trình (2 chiều):
 - Anh Quyền giao **Claude** → Claude thêm thẻ TODO (`@antigravity`/`@claude`), duyệt, commit.
 - Anh Quyền giao **Antigravity** → ghi thẻ **HỎI CLAUDE** (yêu cầu + kế hoạch + file) rồi commit; Claude trả lời trong thẻ (✅/✏️/⚠️). Việc nhỏ trong vùng Antigravity → cứ làm, ghi CHỜ DUYỆT.
-1. **Antigravity**: `git pull` → nhận thẻ `@antigravity` đầu TODO → **ĐANG LÀM** (commit) → làm trong worktree `../lexkite-ag` (COORDINATION quy tắc 0) → **CHỜ DUYỆT** + *Báo cáo* (commit, file, lệnh kiểm + kết quả) → push.
+1. **Antigravity** (từ 30/11 chỉ UI, `GEMINI.md`): fetch `main` mới nhất → nhận thẻ UI `@antigravity` đầu TODO → **ĐANG LÀM** (commit) → làm trong worktree/clone riêng (COORDINATION quy tắc 0) → mở PR → **CHỜ DUYỆT** + *Báo cáo* (PR, file, lệnh kiểm + kết quả). Quy trình chuẩn: `docs/PIPELINE.md`.
 2. **Claude** mỗi vòng: kiểm CHỜ DUYỆT (diff, `npm test`, live) → chuyển BOARD-ARCHIVE (nhận xét) hoặc trả TODO + *Cần sửa*.
 3. Chỉ sửa/`git add` file của thẻ. Antigravity chỉ sửa trạng thái + Báo cáo. Không ghi khóa/bí mật.
 
