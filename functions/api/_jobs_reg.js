@@ -336,6 +336,20 @@ export const REG = {
    "lease": false
   },
   {
+   "id": "words-r2-present",
+   "workflow": "words-r2-present.yml",
+   "cron": [
+    "50 4 * * *"
+   ],
+   "priority": "reports",
+   "resources": [
+    "gh_minutes"
+   ],
+   "minutes": 2,
+   "est": {},
+   "lease": false
+  },
+  {
    "id": "pr-unconflict",
    "workflow": "pr-unconflict.yml",
    "cron": [
