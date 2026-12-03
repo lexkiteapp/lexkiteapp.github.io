@@ -97,17 +97,38 @@ export function merge3Fixed(base, ours, theirs) {
   return out;
 }
 
-/** Gỡ khối xung đột của tệp "mỗi mục một dòng": giữ dòng của cả hai phía (bỏ dòng trùng y hệt). null nếu có khối chứa dòng không phải mục. Thuần. */
+// 3/12 (#2859): hai PR cùng thêm tệp vào MỘT mục registry (bundles.js `writing: [...]`) → giữ "dòng của cả hai phía" sinh 2 dòng `writing:`
+// (fmt-stable ném lỗi trùng khóa, mọi phiên gỡ tay). Giờ: cùng khóa, giá trị là mảng chuỗi → gộp 3 bên phần tử (main + phần PR thêm/bỏ so với gốc), một dòng.
+const ARR_LINE = /^(\s*("(?:[^"\\]|\\.)*"|'(?:[^'\\]|\\.)*'|[A-Za-z_$][\w$]*)\s*:\s*\[)(.*)(\],(?:\s*\/\/.*)?)$/;
+const entryKey = l => { const m = /^\s*("(?:[^"\\]|\\.)*"|'(?:[^'\\]|\\.)*'|[A-Za-z_$][\w$]*)\s*:/.exec(l); return m && !/^\s*\/\//.test(l) ? m[1].replace(/^["']|["']$/g, '') : null; };
+const arrItems = body => { const it = [], re = /'((?:[^'\\]|\\.)*)'|"((?:[^"\\]|\\.)*)"/g; let m; while ((m = re.exec(body))) it.push(m[1] ?? m[2]); return body.replace(re, '').replace(/[\s,]/g, '') ? null : it; };
+/** Gộp 3 bên một dòng mục mảng chuỗi: lấy main (t), chèn phần tử PR (o) thêm sau phần tử đứng trước nó, bỏ phần tử PR đã xoá so với gốc (b). null nếu không phải mảng chuỗi. Thuần. */
+export function mergeArrayLine(o, t, b) {
+  const [mo, mt] = [ARR_LINE.exec(o), ARR_LINE.exec(t)], mb = b && ARR_LINE.exec(b);
+  if (!mo || !mt) return null;
+  const [io, it] = [arrItems(mo[3]), arrItems(mt[3])], ib = mb ? arrItems(mb[3]) : [];
+  if (!io || !it || !ib) return null;
+  const res = it.filter(x => !(ib.includes(x) && !io.includes(x)));
+  io.forEach((x, k) => { if (res.includes(x) || ib.includes(x)) return; const prev = io.slice(0, k).reverse().find(p => res.includes(p)); res.splice(prev === undefined ? 0 : res.indexOf(prev) + 1, 0, x); });
+  const q = /"/.test(mt[3] || mo[3]) && !/'/.test(mt[3] || mo[3]) ? '"' : "'"; // giữ kiểu ngoặc của main
+  return mt[1] + res.map(x => q + x + q).join(', ') + mt[4];
+}
+
+/** Gỡ khối xung đột của tệp "mỗi mục một dòng": giữ dòng của cả hai phía (bỏ dòng trùng y hệt); cùng khóa khác giá trị → gộp mảng chuỗi (mergeArrayLine) hoặc null (người gỡ). null nếu có khối chứa dòng không phải mục. Thuần. */
 export function mergeEntries(text) {
   const lines = text.split('\n'), out = [];
   for (let i = 0; i < lines.length; i++) {
     if (!lines[i].startsWith('<<<<<<< ')) { out.push(lines[i]); continue; }
-    const block = []; let side = 'o';
+    const S = { o: [], b: [], t: [] }; let side = 'o';
     for (i++; i < lines.length && !lines[i].startsWith('>>>>>>> '); i++) {
-      if (lines[i].startsWith('||||||| ')) side = 'b'; else if (lines[i] === '=======') side = 't'; else if (side !== 'b') block.push(lines[i]);
+      if (lines[i].startsWith('||||||| ')) side = 'b'; else if (lines[i] === '=======') side = 't'; else S[side].push(lines[i]);
     }
+    const block = [...S.o, ...S.t];
     if (i >= lines.length || block.some(l => l.trim() && !ENTRY_LINE.test(l))) return null;
-    const seen = new Set(); for (const l of block) if (!l.trim() || !seen.has(l)) { seen.add(l); out.push(l); }
+    const byKey = side => new Map(S[side].map(l => [entryKey(l), l]).filter(([k]) => k !== null));
+    const [ko, kt, kb] = [byKey('o'), byKey('t'), byKey('b')], merged = new Map(), drop = new Set();
+    for (const [k, lo] of ko) { const lt = kt.get(k); if (lt === undefined || lt === lo) continue; const m = mergeArrayLine(lo, lt, kb.get(k)); if (m === null) return null; merged.set(lo, m); drop.add(lt); }
+    const seen = new Set(); for (const l0 of block) { if (drop.has(l0)) continue; const l = merged.get(l0) ?? l0; if (!l.trim() || !seen.has(l)) { seen.add(l); out.push(l); } }
   }
   return out.join('\n');
 }
