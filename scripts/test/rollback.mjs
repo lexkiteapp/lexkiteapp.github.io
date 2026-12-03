@@ -97,18 +97,28 @@ ok(!/rollback-pages\.sh[^\n]*\n[^\n]*(run:|POST)/.test(pr) && !/pages-rollback/.
 ok(fs.statSync('scripts/ops/rollback-pages.sh').mode & 0o111, 'rollback-pages.sh chạy được (+x)');
 try { execFileSync('bash', ['-n', 'scripts/ops/rollback-pages.sh']); ok(true); } catch { ok(false, 'bash -n rollback-pages.sh'); }
 const reg = JSON.parse(fs.readFileSync('infra/jobs.json', 'utf8')); ok(['d1-backup', 'code-bundle', 'release-archive'].every(id => reg.jobs.some(j => j.id === id && j.lease)), 'jobs.json có d1-backup, code-bundle, release-archive (lease)');
-const back = wf('d1-backup.yml'); ok(/cron: '15 0 \* \* 1,2'/.test(back) && /d1-restore\.mjs --latest --api --drill/.test(back) && /actions\/cache\/save/.test(back), 'd1-backup.yml: 00:15 UTC sau mốc đặt lại, có diễn tập + cache tiếp tục');
+const back = wf('d1-backup.yml'); ok(/cron: '15 0 \* \* \*'/.test(back) && /d1-restore\.mjs --latest --api --drill/.test(back) && /actions\/cache\/save/.test(back), 'd1-backup.yml: 00:15 UTC sau mốc đặt lại, có diễn tập + cache tiếp tục');
+// d1-backup hằng ngày (3/12): giữ theo tầng 14 ngày + mới nhất mỗi tuần × 8 (lib.mjs tiered)
+{
+  const { tiered } = await import('../ops/lib.mjs');
+  const items = Array.from({ length: 70 }, (_, i) => ({ name: 'd' + i, at: new Date(Date.UTC(2026, 11, 3) - i * 864e5).toISOString() }));
+  const t = tiered(items, { daily: 14, weekly: 8 }), kept = t.order.slice(0, t.kept);
+  ok(kept.slice(0, 14).every((x, i) => x.name === 'd' + i), 'tiered: giữ đủ 14 bản ngày mới nhất');
+  ok(t.kept >= 14 && t.kept <= 22 && new Set(kept.map(x => x.name)).size === t.kept, 'tiered: tổng 14 ngày + ≤ 8 tuần, không trùng');
+  ok(kept.some(x => Date.parse(x.at) < Date.UTC(2026, 11, 3) - 40 * 864e5), 'tiered: còn bản tuần cũ hơn 40 ngày');
+  ok(t.order.length === items.length, 'tiered: phần bỏ nằm sau phần giữ (pruneOld retire đúng)');
+}
 // Hồi quy 1/11: cờ backup_* phải TỰ GỠ. Script ops đặt alert(kind, false) thì cũng phải có alert(kind, true|!…) trên đường xanh,
 // và mỗi workflow sao lưu có bước `if: failure()` đặt cờ (giám sát không mù khi workflow chết ngoài script) + sổ đẩy qua ledger-push.
 {
   const rd = f => fs.readFileSync(f, 'utf8');
-  const sc = { backup_code: ['scripts/ops/code-bundle.mjs'], backup_d1: ['scripts/ops/d1-backup.mjs', 'scripts/ops/d1-restore.mjs'], backup_rel: ['scripts/ops/release-archive.mjs'] };
+  const sc = { backup_code: ['scripts/ops/code-bundle.mjs', 'scripts/ops/code-mirror.mjs'], backup_d1: ['scripts/ops/d1-backup.mjs', 'scripts/ops/d1-restore.mjs'], backup_rel: ['scripts/ops/release-archive.mjs', 'scripts/ops/media-archive.mjs'] };
   for (const [k, fl] of Object.entries(sc)) {
     const src = fl.map(rd).join('\n');
     ok(new RegExp("alert\\('" + k + "', false").test(src), k + ': có đặt cờ khi lỗi');
     ok(new RegExp("alert\\('" + k + "', (true|!)").test(src), k + ': có GỠ cờ khi xanh');
   }
-  for (const [w, k] of [['code-bundle', 'backup_code'], ['d1-backup', 'backup_d1'], ['release-archive', 'backup_rel']]) {
+  for (const [w, k] of [['code-bundle', 'backup_code'], ['code-mirror', 'backup_code'], ['d1-backup', 'backup_d1'], ['release-archive', 'backup_rel'], ['media-archive', 'backup_rel']]) {
     const y = wf(w + '.yml');
     ok(y.includes('scripts/ops/flag.mjs ' + k) && /failure\(\)/.test(y), w + '.yml: bước failure() đặt cờ ' + k);
     ok(y.includes('scripts/ops/ledger-push.mjs'), w + '.yml: sổ đẩy qua ledger-push (gộp khi xung đột)');

@@ -1,13 +1,7 @@
 /* Lexkite v2 – khung ứng dụng: router, trạng thái, trang chủ, thư viện, từ điển, sổ từ, tiến độ, cài đặt. */
 (function () {
   const { Store, SRS, Cards, Stats, Golden, DEFAULT_SETTINGS, todayKey, endOfToday, DAY } = Core;
-  // Icon-flash: mạng chậm thì font-display:block lộ chữ "dark_mode" → ẩn ligature tới khi FontFace 'loaded'.
-  (function iconGuard() {
-    const F = document.fonts, h = document.documentElement; if (!F || !F.addEventListener) return;
-    const fam = { o: 'Material Symbols Outlined', r: 'Material Symbols Rounded' }; h.classList.add('ic-wait-o', 'ic-wait-r');
-    const chk = () => { for (const k in fam) if (h.classList.contains('ic-wait-' + k)) F.forEach(ff => { if (ff.status === 'loaded' && ff.family.replace(/"/g, '') === fam[k]) h.classList.remove('ic-wait-' + k); }); };
-    F.addEventListener('loadingdone', chk); chk();
-  })();
+  document.documentElement.classList.add('ic-wait-o', 'ic-wait-r'); // icon Material chờ đường SVG của ms-icons.js, không tải phông (CSS-NOTES §44)
   const { TOPICS, INDEX, GROUPS } = IELTS_DATA;
   const { $, $$, esc, highlight, toast, modal, closeModal, speak, pic, levelChip, posChip, ring, download, xpFloat } = UI;
   const view = $('#view');
@@ -63,18 +57,18 @@
   const saveSettings = async o => { await Store.set('settingsAt', Date.now()); const r = await Store.set('settings', state.settings); if (window.VBNative && VBNative.scheduleReminder) VBNative.scheduleReminder({ ask: !!(o && o.ask === true && state.settings.onboarded) }); return r; }; // app gốc: đặt lại giờ nhắc học; chỉ xin quyền khi người dùng tự bật nhắc học (saveSettings({ ask: true }))
 
   // Ngày có học = có ôn thẻ hoặc có XP
-  function activeDays() {
-    const set = new Set(Object.keys(state.stats.days).filter(k => state.stats.days[k] > 0));
-    for (const [k, v] of Object.entries(state.game.days || {})) if (v.xp > 0) set.add(k);
-    Object.keys(state.game.frozen || {}).forEach(k => set.add(k)); // ngày được "đóng băng" vẫn tính vào chuỗi
-    return set;
-  }
-  // 🧊 Đóng băng chuỗi: lỡ 1 ngày mà còn lượt → tự dùng; 7 ngày liên tiếp +1 lượt (≤ 2)
+  function activeDays() { return Core.Streak.active(state.stats, state.game); } // khóa ngày địa phương; ngày "đóng băng" vẫn tính vào chuỗi
+  // 🧊 Đóng băng chuỗi: lỡ 1 ngày mà còn lượt → tự dùng; 7 ngày liên tiếp +1 lượt (≤ 2).
+  // Chạy lúc mở app, khi quay lại app (PWA để nền qua đêm không nạp lại), sau mỗi lần gộp đồng bộ (máy này có thể còn dữ liệu cũ lúc mở)
+  // và trước lần thưởng đầu tiên của mỗi ngày (tab để mở qua nửa đêm) – lũy đẳng: đã đóng băng thì hôm qua đã "có học".
+  let freezeChecked = '';
   async function applyFreeze() {
-    const g = state.game, days = activeDays(), d = new Date(); d.setDate(d.getDate() - 1);
-    const y = todayKey(d); d.setDate(d.getDate() - 1); const y2 = todayKey(d);
-    if ((g.freezes || 0) > 0 && !days.has(y) && days.has(y2)) {
-      state.game = await Game.mutate(gs => { gs.frozen = { ...(gs.frozen || {}), [y]: 1 }; gs.freezes = (gs.freezes || 0) - 1; gs.freezeSaved = todayKey(); const ks = Object.keys(gs.frozen).sort(); while (ks.length > 30) delete gs.frozen[ks.shift()]; });
+    if (!state.game || !state.stats) return;
+    freezeChecked = todayKey();
+    const y = Core.Streak.freezeDay(state.game, activeDays());
+    if (y) {
+      state.game = await Game.mutate(gs => { if ((gs.freezes || 0) < 1 || (gs.frozen || {})[y]) return; gs.frozen = { ...(gs.frozen || {}), [y]: 1 }; gs.freezes = (gs.freezes || 0) - 1; gs.freezeSaved = todayKey(); const ks = Object.keys(gs.frozen).sort(); while (ks.length > 30) delete gs.frozen[ks.shift()]; });
+      updateChrome();
       if (!window.StreakUI) setTimeout(() => toast(`🧊 ${t('Hôm qua bạn lỡ học – đã tự dùng 1 lượt đóng băng, chuỗi 🔥{n} ngày vẫn được giữ!', { n: streak() })}`, 4500), 1200); // có streak-ui → màn "đã cứu chuỗi" thay toast
     }
   }
@@ -107,13 +101,7 @@
       toast(`🎉 ${t('Chuỗi ngày học đã được giải cứu thành công!')}`, 4000);
     };
   }
-  function streak() {
-    const days = activeDays();
-    let n = 0; const d = new Date();
-    if (!days.has(todayKey(d))) d.setDate(d.getDate() - 1);
-    while (days.has(todayKey(d))) { n++; d.setDate(d.getDate() - 1); }
-    return n;
-  }
+  function streak() { return Core.Streak.count(activeDays()); }
   // lỡ chuỗi (hôm nay + hôm qua trống, trước đó ≥ 2 ngày) → số ngày cũ, không thì 0 – giáo viên an ủi (TeacherMood)
   function streakLost() { const days = activeDays(), d = new Date(); if (days.has(todayKey(d))) return 0; d.setDate(d.getDate() - 1); if (days.has(todayKey(d))) return 0; let n = 0; d.setDate(d.getDate() - 1); while (days.has(todayKey(d))) { n++; d.setDate(d.getDate() - 1); } return n >= 2 ? n : 0; }
   const masteredCount = () => Object.values(state.cards).filter(c => SRS.mastery(c.srs) === 3).length;
@@ -180,12 +168,13 @@
 
   // ---------- Thưởng XP / nhiệm vụ / huy hiệu ----------
   async function reward(delta, el) {
+    if (freezeChecked !== todayKey()) await applyFreeze().catch(() => {}); // tab mở qua nửa đêm: cứu hôm qua TRƯỚC khi ghi hôm nay
     const ctx = { cards: Object.keys(state.cards).length, mastered: masteredCount(), streak: streak() + ((state.game.days[todayKey()] || {}).xp ? 0 : 1) };
     const r = await Game.track(delta, ctx);
     state.game = r.state;
     const st = streak();
-    if (st && st % 7 === 0 && (state.game.freezes || 0) < 2 && state.game.freezeAt !== st) {
-      state.game = await Game.mutate(gs => { gs.freezes = Math.min(2, (gs.freezes || 0) + 1); gs.freezeAt = st; });
+    if (Core.Streak.grantDue(state.game, st)) {
+      state.game = await Game.mutate(gs => { gs.freezes = Math.min(2, (gs.freezes || 0) + 1); gs.freezeAt = st; gs.freezeOn = todayKey(); });
       setTimeout(() => toast(`🧊 ${t('Chuỗi {n} ngày! Bạn nhận 1 lượt đóng băng – lỡ 1 ngày chuỗi vẫn được giữ (đang có {k})', { n: st, k: state.game.freezes })}`, 4500), 900);
     }
     if (delta.xp) xpFloat(delta.xp, el);
@@ -240,7 +229,7 @@
 
   // ---------- Router ----------
   const routes = {};
-  const App = { enrichLater, ORIGINS, origin, forgetting, state, routes, load, reward, addWord, inDeck, allWords, topicOf, updateChrome, saveSettings, streak, streakLost, activeDays, masteredCount, masteryDots, view, avatarInner }; // avatarInner: stats-page.js (gói lười statsp)
+  const App = { enrichLater, ORIGINS, origin, forgetting, state, routes, load, reward, addWord, inDeck, allWords, topicOf, updateChrome, saveSettings, streak, streakLost, activeDays, applyFreeze, masteredCount, masteryDots, view, avatarInner }; // avatarInner: stats-page.js (gói lười statsp)
   window.App = App;
   // Menu tài khoản MỘT bản (đầu trang Stitch điện thoại + avatar thanh trên): đủ mục mà thanh trên hẹp phải ẩn (sáng/tối, kỳ thi, XP) – không mất chức năng ở bất kỳ độ rộng/zoom nào
   App.accountMenu = () => {
@@ -274,7 +263,7 @@
   const manifest = () => manP || (manP = loadScript('js/bundles.js').then(() => {
     const B = window.LK_BUNDLES; if (!B) { manP = null; throw new Error('bundles'); }
     BUNDLES = B; if (Store.isExtension) EXT_NO.forEach(n => { BUNDLES[n] = []; }); return B; }));
-  const EXT_NO = ['callja']; // callja: add-on không có web/packs/tl/ja (pt có: build-extension.sh chép web/packs/tl/pt) (áp ở manifest() khi nạp js/bundles.js)  gói mà build-extension.sh loại khỏi add-on (CWS cấm mã tải từ xa; klocal đã chạy được qua khung lexkite.com/kl.html) → không nạp, khỏi 404 + nạp lại. Test: ext-bundles
+  const EXT_NO = ['callja', 'japr', 'jakana']; // callja/japr/jakana: add-on không có web/packs/tl/ja (pt có: build-extension.sh chép web/packs/tl/pt) (áp ở manifest() khi nạp js/bundles.js)  gói mà build-extension.sh loại khỏi add-on (CWS cấm mã tải từ xa; klocal đã chạy được qua khung lexkite.com/kl.html) → không nạp, khỏi 404 + nạp lại. Test: ext-bundles
   const PAINT_FIRST = new Set(['home', 'review']), PAINT_LATE = new Set(['words']); // route vẽ trước khi có kho từ (mọi chỗ dùng kho đều có dự phòng: study.js libNorm/distractors, ux1 units = data.js)
 App.pathnPack = { es: 'cpack/lesson/pn-es.js', pt: 'cpack/lesson/pn-pt.js', fr: 'cpack/lesson/pn-fr.js', de: 'cpack/lesson/pn-de.js', id: 'cpack/lesson/pn-id.js', th: 'cpack/lesson/pn-th.js', zh: 'cpack/lesson/pn-zh.js', ja: 'cpack/lesson/pn-ja.js', ko: 'cpack/lesson/pn-ko.js', hi: 'cpack/lesson/pn-hi.js', ar: 'cpack/lesson/pn-ar.js', ru: 'cpack/lesson/pn-ru.js', tr: 'cpack/lesson/pn-tr.js' }; // bản dịch nội dung nút Lộ trình (nhóm i18n pathn, scripts/lib/i18n-pack.mjs), nạp cùng dữ liệu nút
 App.cpackI18n = { criteria: { es: 'cpack/i18n/criteria-es.js', pt: 'cpack/i18n/criteria-pt.js', fr: 'cpack/i18n/criteria-fr.js', de: 'cpack/i18n/criteria-de.js', id: 'cpack/i18n/criteria-id.js', th: 'cpack/i18n/criteria-th.js', zh: 'cpack/i18n/criteria-zh.js', ja: 'cpack/i18n/criteria-ja.js', ko: 'cpack/i18n/criteria-ko.js', hi: 'cpack/i18n/criteria-hi.js', ar: 'cpack/i18n/criteria-ar.js', ru: 'cpack/i18n/criteria-ru.js', tr: 'cpack/i18n/criteria-tr.js' }, confidence: { es: 'cpack/i18n/confidence-es.js', pt: 'cpack/i18n/confidence-pt.js', fr: 'cpack/i18n/confidence-fr.js', de: 'cpack/i18n/confidence-de.js', id: 'cpack/i18n/confidence-id.js', th: 'cpack/i18n/confidence-th.js', zh: 'cpack/i18n/confidence-zh.js', ja: 'cpack/i18n/confidence-ja.js', ko: 'cpack/i18n/confidence-ko.js', hi: 'cpack/i18n/confidence-hi.js', ar: 'cpack/i18n/confidence-ar.js', ru: 'cpack/i18n/confidence-ru.js', tr: 'cpack/i18n/confidence-tr.js' } }; // bản dịch nhóm criteria/confidence nằm ở web/cpack (scripts/lib/i18n-pack.mjs CPACK_I18N); build-cpack chỉ băm đường dẫn viết đủ chữ
@@ -287,6 +276,9 @@ App.esGx = { en: 'cpack/es/gx-en.js', vi: 'cpack/es/gx-vi.js', es: 'cpack/es/gx-
 App.frGx = { en: 'cpack/fr/gx-en.js', vi: 'cpack/fr/gx-vi.js', es: 'cpack/fr/gx-es.js', pt: 'cpack/fr/gx-pt.js', fr: 'cpack/fr/gx-fr.js', de: 'cpack/fr/gx-de.js', id: 'cpack/fr/gx-id.js', th: 'cpack/fr/gx-th.js', zh: 'cpack/fr/gx-zh.js', ja: 'cpack/fr/gx-ja.js', ko: 'cpack/fr/gx-ko.js', hi: 'cpack/fr/gx-hi.js', ar: 'cpack/fr/gx-ar.js', ru: 'cpack/fr/gx-ru.js', tr: 'cpack/fr/gx-tr.js' }; // giải thích ngữ pháp tiếng Pháp theo ngôn ngữ người học (js/espr.js TLC.fr, french-course.md W2)
 App.esX = { lv: { A1: 'cpack/es/x-A1.js', A2: 'cpack/es/x-A2.js', B1: 'cpack/es/x-B1.js' }, ui: { en: 'cpack/es/x-ui-en.js', vi: 'cpack/es/x-ui-vi.js', es: 'cpack/es/x-ui-es.js', pt: 'cpack/es/x-ui-pt.js', fr: 'cpack/es/x-ui-fr.js', de: 'cpack/es/x-ui-de.js', id: 'cpack/es/x-ui-id.js', th: 'cpack/es/x-ui-th.js', zh: 'cpack/es/x-ui-zh.js', ja: 'cpack/es/x-ui-ja.js', ko: 'cpack/es/x-ui-ko.js', hi: 'cpack/es/x-ui-hi.js', ar: 'cpack/es/x-ui-ar.js', ru: 'cpack/es/x-ui-ru.js', tr: 'cpack/es/x-ui-tr.js' } }; // luyện định dạng DELE/SIELE W5 (cpack/es-app/exam-ui.js): đề theo cấp + nhãn theo ngôn ngữ người học, tải lười
 App.frX = { lv: { A1: 'cpack/fr/x-A1.js', A2: 'cpack/fr/x-A2.js', B1: 'cpack/fr/x-B1.js', B2: 'cpack/fr/x-B2.js', C1: 'cpack/fr/x-C1.js', C2: 'cpack/fr/x-C2.js' }, ui: { en: 'cpack/fr/x-ui-en.js', vi: 'cpack/fr/x-ui-vi.js', es: 'cpack/fr/x-ui-es.js', pt: 'cpack/fr/x-ui-pt.js', fr: 'cpack/fr/x-ui-fr.js', de: 'cpack/fr/x-ui-de.js', id: 'cpack/fr/x-ui-id.js', th: 'cpack/fr/x-ui-th.js', zh: 'cpack/fr/x-ui-zh.js', ja: 'cpack/fr/x-ui-ja.js', ko: 'cpack/fr/x-ui-ko.js', hi: 'cpack/fr/x-ui-hi.js', ar: 'cpack/fr/x-ui-ar.js', ru: 'cpack/fr/x-ui-ru.js', tr: 'cpack/fr/x-ui-tr.js' } }; // luyện định dạng DELF/DALF W5 (cpack/es-app/exam-ui.js TX.fr): đề theo cấp (nguồn Tatoeba dựng trên CI, exam-es-build tl=fr) + nhãn theo ngôn ngữ người học, tải lười
+App.jaGx = { en: 'packs/tl/ja/drill/gx-en.js', vi: 'packs/tl/ja/drill/gx-vi.js', es: 'packs/tl/ja/drill/gx-es.js', pt: 'packs/tl/ja/drill/gx-pt.js', fr: 'packs/tl/ja/drill/gx-fr.js', de: 'packs/tl/ja/drill/gx-de.js', id: 'packs/tl/ja/drill/gx-id.js', th: 'packs/tl/ja/drill/gx-th.js', zh: 'packs/tl/ja/drill/gx-zh.js', ja: 'packs/tl/ja/drill/gx-ja.js', ko: 'packs/tl/ja/drill/gx-ko.js', hi: 'packs/tl/ja/drill/gx-hi.js', ar: 'packs/tl/ja/drill/gx-ar.js', ru: 'packs/tl/ja/drill/gx-ru.js', tr: 'packs/tl/ja/drill/gx-tr.js' }; // luyện tiếng Nhật (js/espr.js, TLC.ja; gói ngoài cpack: scripts/target/drill-pack.mjs --tl ja)
+App.jaKana = 'packs/tl/ja/kana.js'; // nét KanjiVG + romaji/IPA của 92 kana (scripts/target/ja-kanji.mjs), tải lười ở packs/tl/ja/kana-ui.js
+App.jaX = { lv: { N5: 'packs/tl/ja/drill/x-N5.js', N4: 'packs/tl/ja/drill/x-N4.js', N3: 'packs/tl/ja/drill/x-N3.js', N2: 'packs/tl/ja/drill/x-N2.js', N1: 'packs/tl/ja/drill/x-N1.js' }, ui: { en: 'packs/tl/ja/drill/x-ui-en.js', vi: 'packs/tl/ja/drill/x-ui-vi.js', es: 'packs/tl/ja/drill/x-ui-es.js', pt: 'packs/tl/ja/drill/x-ui-pt.js', fr: 'packs/tl/ja/drill/x-ui-fr.js', de: 'packs/tl/ja/drill/x-ui-de.js', id: 'packs/tl/ja/drill/x-ui-id.js', th: 'packs/tl/ja/drill/x-ui-th.js', zh: 'packs/tl/ja/drill/x-ui-zh.js', ja: 'packs/tl/ja/drill/x-ui-ja.js', ko: 'packs/tl/ja/drill/x-ui-ko.js', hi: 'packs/tl/ja/drill/x-ui-hi.js', ar: 'packs/tl/ja/drill/x-ui-ar.js', ru: 'packs/tl/ja/drill/x-ui-ru.js', tr: 'packs/tl/ja/drill/x-ui-tr.js' } }; // luyện theo định dạng JLPT N5–N1 (cpack/es-app/exam-ui.js, TX.ja; japanese-exam-w5.md)
 App.ptX = { lv: { A1: 'packs/tl/pt/drill/x-A1.js', A2: 'packs/tl/pt/drill/x-A2.js', B1: 'packs/tl/pt/drill/x-B1.js', B2: 'packs/tl/pt/drill/x-B2.js', C1: 'packs/tl/pt/drill/x-C1.js', C2: 'packs/tl/pt/drill/x-C2.js' }, ui: { en: 'packs/tl/pt/drill/x-ui-en.js', vi: 'packs/tl/pt/drill/x-ui-vi.js', es: 'packs/tl/pt/drill/x-ui-es.js', pt: 'packs/tl/pt/drill/x-ui-pt.js', fr: 'packs/tl/pt/drill/x-ui-fr.js', de: 'packs/tl/pt/drill/x-ui-de.js', id: 'packs/tl/pt/drill/x-ui-id.js', th: 'packs/tl/pt/drill/x-ui-th.js', zh: 'packs/tl/pt/drill/x-ui-zh.js', ja: 'packs/tl/pt/drill/x-ui-ja.js', ko: 'packs/tl/pt/drill/x-ui-ko.js', hi: 'packs/tl/pt/drill/x-ui-hi.js', ar: 'packs/tl/pt/drill/x-ui-ar.js', ru: 'packs/tl/pt/drill/x-ui-ru.js', tr: 'packs/tl/pt/drill/x-ui-tr.js' } }; // đề luyện định dạng Celpe-Bras pt-BR (portuguese-course.md W5/W7): gói ở web/packs/tl/pt/drill (ngoài cpack, ngân sách byte), exam-ui.js TX.pt
 App.esPx = { en: 'cpack/es/px-en.js', vi: 'cpack/es/px-vi.js', es: 'cpack/es/px-es.js', pt: 'cpack/es/px-pt.js', fr: 'cpack/es/px-fr.js', de: 'cpack/es/px-de.js', id: 'cpack/es/px-id.js', th: 'cpack/es/px-th.js', zh: 'cpack/es/px-zh.js', ja: 'cpack/es/px-ja.js', ko: 'cpack/es/px-ko.js', hi: 'cpack/es/px-hi.js', ar: 'cpack/es/px-ar.js', ru: 'cpack/es/px-ru.js', tr: 'cpack/es/px-tr.js' }; // gói phát âm TBN W3 theo ngôn ngữ người học (js/espr-pron.js): nhãn giao diện + giải thích 8 chủ đề
   const ROUTE_UX1 = { topic: 'utopic', deck: 'udeck', mistakes: 'umist', stats: 'ustat' };
@@ -595,7 +587,7 @@ App.ptGx = {}; App.ptPx = {}; for (const l of 'en vi es pt fr de id th zh ja ko 
     if (name !== 'welcome') document.body.classList.remove('bare'); // thanh trên hiện ngay lúc chạm (CLS #/home)
     // Khung chờ (skeleton) chỉ hiện khi tải lâu hơn 150 ms → không nháy màn hình khi tải nhanh
     let skel = null;
-    if (b.some(x => !App.loaded(x)) && !document.getElementById('lkHero') && !document.getElementById('lkPath') && !document.getElementById('lkDict')) skel = setTimeout(() => { // khung chào #lkHero đang hiện (LCP): không thay bằng khung chờ
+    if (b.some(x => !App.loaded(x)) && !document.querySelector('#lkHero,#lkPath,#lkDict,#lkMe,#lkRv')) skel = setTimeout(() => { // khung chào #lkHero đang hiện (LCP): không thay bằng khung chờ
       const skelReview = `<div class="study-wrap skel-study" aria-busy="true" aria-label="${t('Đang tải…')}"><div class="study-top"><div class="skel" style="width:32px;height:32px;border-radius:50%"></div><div class="skel" style="flex:1;height:12px;border-radius:6px"></div><div class="skel" style="width:70px;height:14px;border-radius:4px"></div></div><div class="skel-card-body"><div class="skel" style="width:45%;height:2.4rem;border-radius:10px"></div><div class="skel" style="width:30%;height:1.2rem;border-radius:6px"></div><div class="skel" style="width:75%;height:1.2rem;border-radius:6px;margin-top:.4rem"></div><div class="skel" style="width:85%;height:1rem;border-radius:6px"></div><div class="row center" style="gap:.8rem;width:100%;max-width:320px;margin-top:1.2rem"><div class="skel" style="height:44px;flex:1;border-radius:999px"></div><div class="skel" style="height:44px;flex:1;border-radius:999px"></div></div></div></div>`;
       const skelHome = `<div class="skel-page skel-home" aria-busy="true" aria-label="${t('Đang tải…')}"><div class="today-head"><div class="skel" style="width:52px;height:52px;border-radius:50%;flex:none"></div><div class="grow" style="display:grid;gap:.5rem"><div class="skel skel-h" style="width:40%;height:1rem"></div><div class="skel skel-l" style="width:75%;height:1.3rem"></div></div><div class="skel" style="width:88px;height:34px;border-radius:999px;flex:none"></div></div><div class="skel" style="height:110px;border-radius:18px"></div><div class="skel" style="height:150px;border-radius:18px"></div><div class="skel" style="height:130px;border-radius:18px"></div></div>`;
       const skelDefault = `<div class="skel-page" aria-busy="true" aria-label="${t('Đang tải…')}"><div class="skel skel-h"></div><div class="skel skel-l"></div><div class="skel-grid">${'<div class="skel skel-card"></div>'.repeat(4)}</div></div>`;
@@ -1013,6 +1005,7 @@ App.ptGx = {}; App.ptPx = {}; for (const l of 'en vi es pt fr de id th zh ja ko 
       ['speaking', '🗣️', t('Phòng Speaking'), t('Part 1–3, ghi âm, chấm từ vựng'), 'var(--good-soft)'],
       ...(window.Target && Target.enabled('es') ? [['es', '🇪🇸', t('Luyện tiếng Tây Ban Nha'), t('Chia động từ và ngữ pháp, giải thích bằng ngôn ngữ của bạn'), 'var(--gold-soft)'], ['esp', '🇪🇸', t('Luyện phát âm'), t('Nói vào micro, chấm điểm ngay'), 'var(--primary-soft)'], ['esx', '🇪🇸', t('Luyện định dạng DELE/SIELE'), t('Đọc, nghe, viết, nói theo cấu trúc đề thi'), 'var(--gold-soft)']] : []),
       ...(window.Target && Target.enabled('fr') ? [['frd', '📅', t('Lộ trình'), t('Từ mới, ngữ pháp và cuộc gọi AI mỗi ngày'), 'var(--primary-soft)'], ['fr', '🇫🇷', t('Luyện tiếng Pháp'), t('Chia động từ và ngữ pháp, giải thích bằng ngôn ngữ của bạn'), 'var(--gold-soft)'], ['frp', '🇫🇷', t('Luyện phát âm'), t('Nói vào micro, chấm điểm ngay'), 'var(--primary-soft)'], ...(Object.keys(App.frX.lv).length ? [['frx', '🇫🇷', t('Luyện định dạng DELF/DALF'), t('Đọc, nghe, viết, nói theo cấu trúc đề thi'), 'var(--gold-soft)']] : [])] : []),
+      ...(window.Target && Target.enabled('ja') ? [['jak', '🇯🇵', t('Chữ cái tiếng Nhật'), t('Hiragana và katakana: nhận diện, nghe, viết nét'), 'var(--primary-soft)'], ['ja', '🇯🇵', t('Luyện tiếng Nhật'), t('Chia động từ và ngữ pháp, giải thích bằng ngôn ngữ của bạn'), 'var(--gold-soft)'], ['jax', '🇯🇵', t('Luyện theo định dạng JLPT'), t('Đọc, nghe, viết, nói theo cấu trúc đề thi'), 'var(--primary-soft)']] : []),
       ...(window.Target && Target.enabled('pt') ? [['pt', '🇧🇷', t('Luyện tiếng Bồ Đào Nha'), t('Chia động từ và ngữ pháp, giải thích bằng ngôn ngữ của bạn'), 'var(--gold-soft)'], ['ptp', '🇧🇷', t('Luyện phát âm'), t('Nói vào micro, chấm điểm ngay'), 'var(--primary-soft)'], ...(Object.keys(App.ptX.lv).length ? [['ptx', '🇧🇷', t('Luyện định dạng Celpe-Bras'), t('Đọc, nghe, viết, nói theo cấu trúc đề thi'), 'var(--gold-soft)']] : [])] : []),
     ].map(([id, em, name, desc, bg]) => `<a class="mode" href="${id === 'write' || id === 'speaking' || id === 'handsfree' || id === 'reflex' ? '#/' + id : '#/practice/' + id}"><span class="em" style="background:${bg}">${UI.glyph(em)}</span><b>${name}</b><span class="muted small">${desc}</span></a>`);
   }
@@ -1536,7 +1529,7 @@ App.ptGx = {}; App.ptPx = {}; for (const l of 'en vi es pt fr de id th zh ja ko 
     // Bàn phím ảo "resizes-visual" (iOS WKWebView, Chrome Android): --kb = cao bàn phím → html thêm đệm đáy (style.css), ô #ans không bị che
     if (window.visualViewport) { const vv = window.visualViewport, root = document.documentElement, kb = () => { const h = Math.max(0, Math.round(innerHeight - vv.height - vv.offsetTop)); root.style.setProperty('--kb', (h > 80 ? h : 0) + 'px'); }; vv.addEventListener('resize', kb); vv.addEventListener('scroll', kb); }
     netState(); setTimeout(showInstallBtn, 1500);
-    document.addEventListener('visibilitychange', async () => { if (!document.hidden) { state.cards = await Cards.mine(); state.stats = await Stats.get(); state.game = await Game.get(); updateChrome(); } });
+    document.addEventListener('visibilitychange', async () => { if (!document.hidden) { state.cards = await Cards.mine(); state.stats = await Stats.get(); state.game = await Game.get(); updateChrome(); applyFreeze().catch(() => {}); } });
     setTimeout(() => idle(() => App.isAdmin().catch(() => {})), 3000);
     window.addEventListener('lk:tl', async () => { state.cards = await Cards.mine(); updateChrome(); }); // đổi ngôn ngữ đích (Cài đặt) → Sổ từ/Ôn theo ngôn ngữ mới
   })();

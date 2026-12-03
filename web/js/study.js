@@ -426,6 +426,9 @@
     pt: { em: '🇧🇷', get name() { return t('Luyện tiếng Bồ Đào Nha'); }, run: (src, q) => App.need('espr').then(() => App.espr && App.espr(q.get('lv'), q.get('p'), 'pt')) }, // luyện ngữ pháp pt-BR A1–B2 (cùng js/espr.js, bảng TLC.pt; gói web/packs/tl/pt/drill)
     ptp: { em: '🇧🇷', get name() { return t('Luyện phát âm'); }, run: (src, q) => App.need('espr').then(() => App.espron && App.espron(q.get('tp'), q.get('m'), 'pt')) }, // phát âm pt-BR (cùng cpack/es-app/pron-ui.js, bảng TLX.pt)
     frx: { em: '🇫🇷', get name() { return t('Luyện định dạng DELF/DALF'); }, run: (src, q) => App.need('esx').then(() => App.esexam && App.esexam(q.get('lv'), q.get('e'), q.get('p'), 'fr')) }, // luyện định dạng DELF/DALF W5 (cùng cpack/es-app/exam-ui.js, bảng TX theo tl)
+    ja: { em: '🇯🇵', get name() { return t('Luyện tiếng Nhật'); }, run: (src, q) => App.need('espr').then(() => App.espr && App.espr(q.get('lv'), q.get('p'), 'ja')) }, // luyện tiếng Nhật W2b (cùng js/espr.js, bảng TLC.ja; cờ ja_course ở lối vào)
+    jak: { em: '🇯🇵', get name() { return t('Chữ cái tiếng Nhật'); }, run: (src, q) => App.need('espr').then(() => App.need('jakana')).then(() => App.jakana && App.jakana(q.get('sc'), q.get('r'), q.get('m'))) }, // bài chữ cái W1a (packs/tl/ja/kana-ui.js; không có m → bảng theo hàng)
+    jax: { em: '🇯🇵', get name() { return t('Luyện theo định dạng JLPT'); }, run: (src, q) => App.need('esx').then(() => App.esexam && App.esexam(q.get('lv'), q.get('e'), q.get('p'), 'ja')) }, // luyện theo định dạng JLPT N5–N1 W5 (cùng cpack/es-app/exam-ui.js, bảng TX.ja)
     ptx: { em: '🇧🇷', get name() { return t('Luyện định dạng Celpe-Bras'); }, run: (src, q) => App.need('esx').then(() => App.esexam && App.esexam(q.get('lv'), q.get('e'), q.get('p'), 'pt')) }, // luyện định dạng Celpe-Bras pt-BR (cùng exam-ui.js, bảng TX.pt; gói web/packs/tl/pt/drill)
   };
 

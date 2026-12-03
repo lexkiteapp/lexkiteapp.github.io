@@ -15,6 +15,7 @@ import { adEnd, adHold, withMid, AD_JS as AD_STATIC_JS } from '../workers/lib/ad
 import { blogToolBox, TOOL_BOX_CSS } from './lib/tools-links.mjs';
 import { blogDictBox } from './dict/links.mjs'; // blog → trang từ điển (docs/SEO-DICT-PAGES.md §3b)
 import { blogWordsBox, loadBlogWords } from './lib/blog-words.mjs'; // blog → trang từ /<lang>/words/ cho 13 ngôn ngữ còn lại (docs/specs/seo-words-depth.md §3)
+import { listenOf, LISTEN_LOADER, LISTEN_CSS } from './blog-listen/lib.mjs'; // 🎧 Nghe bài viết (thử nghiệm 3 bài en, docs/specs/blog-listen.md)
 import { editorialNode, blogByline } from './lib/authority-links.mjs'; // tác giả = Lexkite Editorial Team + trang hồ sơ đội (docs/SEO-AUTHORITY.md) // hộp liên kết công cụ miễn phí cùng chủ đề (docs/SEO-TOOLS.md)
 // 💰 Ô quảng cáo (docs/ADS.md §1) – CHỈ khi web/js/ads/config.js bật + có mã ô; mặc định tắt → 0 byte thêm vào trang.
 // 'blog' = cuối bài · 'blog_mid' = 1 ô giữa bài (bài ≥ 1200 từ, sau đoạn văn ở 40–50 %) → tối đa 2 ô / bài
@@ -334,7 +335,9 @@ LIVE = new Set(posts.map(postUrl));
 const TAGN = new Map(); for (const p of posts) for (const g of p.tags || []) TAGN.set(`${p.lang}/${g}`, (TAGN.get(`${p.lang}/${g}`) || 0) + 1); // thẻ < 2 bài → không có trang thẻ
 const byKey = new Map(); for (const p of posts) (byKey.get(p.translationKey || p.slug) || byKey.set(p.translationKey || p.slug, []).get(p.translationKey || p.slug)).push(p);
 // x-default: bản tiếng Anh (khách quốc tế) nếu có, không thì ngôn ngữ phổ biến nhất trong cụm (khớp cổng seo-pages)
-const alts = p => { const g = byKey.get(p.translationKey || p.slug) || [p]; if (g.length < 2) return []; const a = g.map(x => ({ lang: x.lang, url: postUrl(x) })); const d = ['en', 'es', 'pt', 'fr', 'de', 'id', 'ru', 'tr', 'ja', 'ko', 'zh', 'th', 'ar', 'hi', 'vi'].map(l => g.find(x => x.lang === l)).find(Boolean) || g[0]; /* cùng thứ tự XD với cổng seo-pages */ /* luôn có x-default (cổng seo-pages) */ return d ? [...a, { lang: 'x-default', url: postUrl(d) }] : a; };
+// Một bản/ngôn ngữ trong cụm (P1-7: 2 bài ko cùng translationKey → hreflang ko lặp): giữ bài đăng sớm nhất (hoà → slug); bài trùng còn lại đứng ngoài cụm (không hreflang) để cụm vẫn hai chiều.
+const oneEach = g => { const m = new Map(); for (const x of [...g].sort((a, b) => when(a) - when(b) || (a.slug < b.slug ? -1 : a.slug > b.slug ? 1 : 0))) if (!m.has(x.lang)) m.set(x.lang, x); return [...m.values()]; };
+const alts = p => { const g0 = byKey.get(p.translationKey || p.slug) || [p], g = oneEach(g0); if (g.length < 2 || !g.includes(p)) return []; const a = g.map(x => ({ lang: x.lang, url: postUrl(x) })); const d = ['en', 'es', 'pt', 'fr', 'de', 'id', 'ru', 'tr', 'ja', 'ko', 'zh', 'th', 'ar', 'hi', 'vi'].map(l => g.find(x => x.lang === l)).find(Boolean) || g[0]; /* cùng thứ tự XD với cổng seo-pages */ /* luôn có x-default (cổng seo-pages) */ return d ? [...a, { lang: 'x-default', url: postUrl(d) }] : a; };
 
 // Bài viết
 for (const p of posts) {
@@ -354,12 +357,14 @@ for (const p of posts) {
     ...(faq.length >= 2 ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }] : []),
   ];
   const quizHtml = p.quiz ? quizBlock(p) : '';
+  const listen = listenOf(p); // null khi bài chưa có tiếng → 0 byte
   const topId = topicOf(p);
   const topicAction = topId ? `<a class="btn" href="${appHref(p.lang)}#/topic/${topId}" data-hit="cta_topic_click" data-page="blog">${t.saveTopic} ${t.dir === 'rtl' ? '←' : '→'}</a>` : '';
   const body = `${crumbsHtml(crumbs)}
 <article class="post">
 <h1>${esc(p.title)}</h1>
 <div class="meta"><a class="chip" href="${b}${sg.cat}/${p.category}/">${esc(cat)}</a><span><time datetime="${iso(pub)}">${fmtDate(pub, p.lang)}</time></span>${upd > pub + 864e5 ? `<span>${t.updated} <time datetime="${iso(upd)}">${fmtDate(upd, p.lang)}</time></span>` : ''}<span>${mins} ${t.min}</span>${blogByline(p.lang, p.factChecked, x => fmtDate(x, p.lang))}</div>
+${listen ? listen.button : ''}
 <figure class="cover">${picture(cv.id, cv.alt, { eager: true })}</figure>
 ${toc.length >= 3 ? `<details class="toc" open><summary>${t.toc}</summary><ol>${toc.map(h => `<li><a href="#${h.id}">${inline(h.txt)}</a></li>`).join('')}</ol></details>` : ''}
 ${html}
@@ -371,8 +376,9 @@ ${pwaBox(p.lang)}
 </article>
 ${adSlot(p.lang)}${related.length ? `<section aria-labelledby="rel"><h2 id="rel">${t.related}</h2><div class="grid">${(u => related.map(x => card(x, 'h3', false, u)))(new Set()).join('')}</div></section>` : ''}`;
   write(postUrl(p), layout({ lang: p.lang, title: `${p.title} | Lexkite`, desc: p.description, url: postUrl(p), alt: alts(p), img: imgUrl(cv.id), imgAlt: cv.alt, type: 'article', body, jsonld,
-    extraHead: `<meta property="article:published_time" content="${iso(pub)}">\n<meta property="article:modified_time" content="${iso(upd)}">\n<meta property="article:section" content="${esc(cat)}">\n${(p.tags || []).map(g => `<meta property="article:tag" content="${esc(g)}">`).join('\n')}\n`,
-    script: (videos.length ? YT_JS : '') + (p.quiz ? QUIZ_JS : '') + copyJs(p.lang) + `<script>${EXT_JS}</script>` + SMART_CTA_JS + AD_JS }));
+    extraHead: (listen ? LISTEN_CSS : '') + `<meta property="article:published_time" content="${iso(pub)}">\n<meta property="article:modified_time" content="${iso(upd)}">\n<meta property="article:section" content="${esc(cat)}">\n${(p.tags || []).map(g => `<meta property="article:tag" content="${esc(g)}">`).join('\n')}\n`,
+    script: (videos.length ? YT_JS : '') + (p.quiz ? QUIZ_JS : '') + copyJs(p.lang) + `<script>${EXT_JS}</script>` + SMART_CTA_JS + AD_JS + (listen ? LISTEN_LOADER : '') }));
+  if (listen) fs.writeFileSync(path.join(OUT, postUrl(p), 'listen.json'), listen.json); // mốc câu: cùng gốc, chỉ tải khi bấm nghe
   sm.push({ loc: postUrl(p), lastmod: iso(upd), alt: alts(p) });
 }
 CURP = null;

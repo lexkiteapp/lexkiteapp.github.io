@@ -1,0 +1,843 @@
+{
+ "v": 1,
+ "tl": "ko",
+ "variant": "ko-KR",
+ "status": "reviewed",
+ "source": {
+  "name": "Wiktionary (ko) – 부록:자주 쓰이는 한국어 낱말 5800 (국립국어원 한국어 학습용 어휘) + FrequencyWords ko_full",
+  "url": "https://ko.wiktionary.org/w/index.php?title=%EB%B6%80%EB%A1%9D%3A%EC%9E%90%EC%A3%BC_%EC%93%B0%EC%9D%B4%EB%8A%94_%ED%95%9C%EA%B5%AD%EC%96%B4_%EB%82%B1%EB%A7%90_5800&action=raw",
+  "license": "CC BY-SA 4.0 (Wiktionary) – chỉ dùng danh sách/thứ hạng để chọn từ; ghi công trong spec"
+ },
+ "words": [
+  {
+   "word": "년대",
+   "pos": "n",
+   "pron": "년대",
+   "romaja": "nyeondae",
+   "topik": 2,
+   "hanja": "年代",
+   "ipa": "njʌndɛ",
+   "gl": {
+    "ko": "년대",
+    "en": "decade; era",
+    "vi": "thập kỷ; thời đại",
+    "es": "década; era",
+    "pt": "década; era",
+    "fr": "décennie; ère",
+    "de": "Jahrzehnt; Ära",
+    "id": "dekade; era",
+    "th": "ทศวรรษ; ยุค",
+    "zh": "年代",
+    "ja": "年代",
+    "hi": "दशक; युग",
+    "ar": "عقد; عصر",
+    "ru": "десятилетие; эпоха",
+    "tr": "on yıl; dönem"
+   },
+   "ex": {
+    "ko": "그는 구십 년대에 태어났어요.",
+    "en": "He was born in the nineties."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 326
+  },
+  {
+   "word": "기능",
+   "pos": "n",
+   "pron": "기능",
+   "romaja": "gineung",
+   "topik": 2,
+   "hanja": "機能",
+   "ipa": "kinɯŋ",
+   "gl": {
+    "vi": "chức năng",
+    "en": "function",
+    "es": "función",
+    "pt": "função",
+    "fr": "fonction",
+    "de": "Funktion",
+    "id": "fungsi",
+    "th": "ฟังก์ชัน",
+    "zh": "功能",
+    "ja": "機能",
+    "ko": "기능",
+    "hi": "कार्य",
+    "ar": "وظيفة",
+    "ru": "функция",
+    "tr": "işlev"
+   },
+   "ex": {
+    "ko": "이 스마트폰에는 다양한 기능이 있어요.",
+    "en": "This smartphone has various functions."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 490
+  },
+  {
+   "word": "강하다",
+   "pos": "adj",
+   "pron": "강하다",
+   "romaja": "ganghada",
+   "topik": 2,
+   "conj": "하",
+   "ipa": "kaŋhada",
+   "gl": {
+    "vi": "mạnh",
+    "en": "strong",
+    "es": "fuerte",
+    "pt": "forte",
+    "fr": "fort",
+    "de": "stark",
+    "id": "kuat",
+    "th": "แข็งแรง",
+    "zh": "强大",
+    "ja": "強い",
+    "ko": "강하다",
+    "hi": "मजबूत",
+    "ar": "قوي",
+    "ru": "сильный",
+    "tr": "güçlü"
+   },
+   "ex": {
+    "ko": "그는 몸이 아주 강해요.",
+    "en": "He is very strong."
+   },
+   "exForm": "강해요",
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 534
+  },
+  {
+   "word": "마치다",
+   "pos": "v",
+   "pron": "마치다",
+   "romaja": "machida",
+   "topik": 3,
+   "conj": "reg",
+   "ipa": "matɕʰida",
+   "gl": {
+    "vi": "hoàn thành",
+    "en": "to finish",
+    "es": "terminar",
+    "pt": "terminar",
+    "fr": "finir",
+    "de": "beenden",
+    "id": "menyelesaikan",
+    "th": "เสร็จ",
+    "zh": "完成",
+    "ja": "終える",
+    "ko": "마치다",
+    "hi": "समाप्त करना",
+    "ar": "ينهي",
+    "ru": "завершать",
+    "tr": "bitirmek"
+   },
+   "ex": {
+    "ko": "숙제를 다 마쳤어요.",
+    "en": "I finished all the homework."
+   },
+   "exForm": "마쳤어요",
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 652
+  },
+  {
+   "word": "바뀌다",
+   "pos": "v",
+   "pron": "바뀌다",
+   "romaja": "bakkwida",
+   "topik": 3,
+   "conj": "reg",
+   "ipa": "pak͈ɥida",
+   "gl": {
+    "vi": "thay đổi",
+    "en": "to change",
+    "es": "cambiar",
+    "pt": "mudar",
+    "fr": "changer",
+    "de": "ändern",
+    "id": "berubah",
+    "th": "เปลี่ยน",
+    "zh": "改变",
+    "ja": "変わる",
+    "ko": "바뀌다",
+    "hi": "बदलना",
+    "ar": "يتغير",
+    "ru": "менять",
+    "tr": "değişmek"
+   },
+   "ex": {
+    "ko": "날씨가 금방 바뀌었어요.",
+    "en": "The weather changed quickly."
+   },
+   "exForm": "바뀌었어요",
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "spot": true
+   },
+   "rank": 697
+  },
+  {
+   "word": "규모",
+   "pos": "n",
+   "pron": "규모",
+   "romaja": "gyumo",
+   "topik": 3,
+   "hanja": "規模",
+   "ipa": "kjumo",
+   "gl": {
+    "vi": "quy mô",
+    "en": "scale",
+    "es": "escala",
+    "pt": "escala",
+    "fr": "échelle",
+    "de": "Umfang",
+    "id": "skala",
+    "th": "ขนาด",
+    "zh": "规模",
+    "ja": "規模",
+    "ko": "규모",
+    "hi": "पैमाना",
+    "ar": "نطاق",
+    "ru": "масштаб",
+    "tr": "ölçek"
+   },
+   "ex": {
+    "ko": "그 회사는 규모가 커요.",
+    "en": "The company is large in scale."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 714
+  },
+  {
+   "word": "사월",
+   "pos": "n",
+   "pron": "사월",
+   "romaja": "sawol",
+   "topik": 1,
+   "hanja": "四月",
+   "ipa": "sawʌl",
+   "gl": {
+    "vi": "tháng tư",
+    "en": "April",
+    "es": "abril",
+    "pt": "abril",
+    "fr": "avril",
+    "de": "April",
+    "id": "April",
+    "th": "เมษายน",
+    "zh": "四月",
+    "ja": "四月",
+    "ko": "사월",
+    "hi": "अप्रैल",
+    "ar": "أبريل",
+    "ru": "апрель",
+    "tr": "Nisan"
+   },
+   "ex": {
+    "ko": "사월에는 꽃이 많이 피어요.",
+    "en": "Many flowers bloom in April."
+   },
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+     "qwen/qwen3.8-27b"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 905
+  },
+  {
+   "word": "서양",
+   "pos": "n",
+   "pron": "서양",
+   "romaja": "seoyang",
+   "topik": 2,
+   "hanja": "西洋",
+   "ipa": "sʌjaŋ",
+   "gl": {
+    "vi": "phương Tây",
+    "en": "the West",
+    "es": "occidente",
+    "pt": "ocidente",
+    "fr": "l'Occident",
+    "de": "der Westen",
+    "id": "Barat",
+    "th": "ตะวันตก",
+    "zh": "西方",
+    "ja": "西洋",
+    "ko": "서양",
+    "hi": "पश्चिम",
+    "ar": "الغرب",
+    "ru": "запад",
+    "tr": "Batı"
+   },
+   "ex": {
+    "ko": "저는 서양 음식을 좋아해요.",
+    "en": "I like Western food."
+   },
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+     "qwen/qwen3.8-27b"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 947
+  },
+  {
+   "word": "공업",
+   "pos": "n",
+   "pron": "공업",
+   "romaja": "gongeop",
+   "topik": 4,
+   "hanja": "工業",
+   "ipa": "koŋʌp̚",
+   "gl": {
+    "vi": "công nghiệp",
+    "en": "industry",
+    "es": "industria",
+    "pt": "indústria",
+    "fr": "industrie",
+    "de": "Industrie",
+    "id": "industri",
+    "th": "อุตสาหกรรม",
+    "zh": "工业",
+    "ja": "工業",
+    "ko": "공업",
+    "hi": "उद्योग",
+    "ar": "صناعة",
+    "ru": "промышленность",
+    "tr": "sanayi"
+   },
+   "ex": {
+    "ko": "그 도시는 공업이 발달했어요.",
+    "en": "The city has developed industry."
+   },
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+     "qwen/qwen3.8-27b"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 971
+  },
+  {
+   "word": "다루다",
+   "pos": "v",
+   "pron": "다루다",
+   "romaja": "daruda",
+   "topik": 3,
+   "conj": "reg",
+   "ipa": "taɾuda",
+   "gl": {
+    "vi": "xử lý",
+    "en": "to handle",
+    "es": "manejar",
+    "pt": "lidar com",
+    "fr": "manipuler",
+    "de": "handhaben",
+    "id": "menangani",
+    "th": "จัดการ",
+    "zh": "处理",
+    "ja": "扱う",
+    "ko": "다루다",
+    "hi": "सामना करना",
+    "ar": "يتعامل مع",
+    "ru": "обращаться с",
+    "tr": "ele almak"
+   },
+   "ex": {
+    "ko": "그는 어려운 문제를 잘 다뤄요.",
+    "en": "He handles difficult problems well."
+   },
+   "exForm": "다뤄요",
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+     "qwen/qwen3.8-27b"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 1000
+  },
+  {
+   "word": "수출",
+   "pos": "n",
+   "pron": "수출",
+   "romaja": "suchul",
+   "topik": 4,
+   "hanja": "輸出",
+   "ipa": "sutɕʰul",
+   "gl": {
+    "vi": "xuất khẩu",
+    "en": "export",
+    "es": "exportación",
+    "pt": "exportação",
+    "fr": "exportation",
+    "de": "Export",
+    "id": "ekspor",
+    "th": "การส่งออก",
+    "zh": "出口",
+    "ja": "輸出",
+    "ko": "수출",
+    "hi": "निर्यात",
+    "ar": "تصدير",
+    "ru": "экспорт",
+    "tr": "ihracat"
+   },
+   "ex": {
+    "ko": "우리 회사는 자동차를 수출해요.",
+    "en": "Our company exports cars."
+   },
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+     "qwen/qwen3.8-27b"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 1038
+  },
+  {
+   "word": "무역",
+   "pos": "n",
+   "pron": "무역",
+   "romaja": "muyeok",
+   "topik": 4,
+   "hanja": "貿易",
+   "ipa": "mujʌk̚",
+   "gl": {
+    "vi": "thương mại",
+    "en": "trade",
+    "es": "comercio",
+    "pt": "comércio",
+    "fr": "commerce",
+    "de": "Handel",
+    "id": "perdagangan",
+    "th": "การค้า",
+    "zh": "贸易",
+    "ja": "貿易",
+    "ko": "무역",
+    "hi": "व्यापार",
+    "ar": "تجارة",
+    "ru": "торговля",
+    "tr": "ticaret"
+   },
+   "ex": {
+    "ko": "한국은 무역이 활발해요.",
+    "en": "Korea has active trade."
+   },
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+     "qwen/qwen3.8-27b"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 1073
+  },
+  {
+   "word": "벗다",
+   "pos": "v",
+   "pron": "벋따",
+   "romaja": "beotda",
+   "topik": 1,
+   "conj": "reg",
+   "ipa": "pʌt̚t͈a",
+   "gl": {
+    "vi": "cởi (quần áo)",
+    "en": "to take off (clothes)",
+    "es": "quitarse (ropa)",
+    "pt": "tirar (roupa)",
+    "fr": "enlever (vêtements)",
+    "de": "ausziehen",
+    "id": "melepas (pakaian)",
+    "th": "ถอด (เสื้อผ้า)",
+    "zh": "脱下",
+    "ja": "脱ぐ",
+    "ko": "벗다",
+    "hi": "उतारना (कपड़े)",
+    "ar": "خلع (ملابس)",
+    "ru": "снимать (одежду)",
+    "tr": "çıkarmak (giysi)"
+   },
+   "ex": {
+    "ko": "외투를 벗고 방에 들어갔어요.",
+    "en": "I took off my coat and entered the room."
+   },
+   "exForm": "벗고",
+   "rank": 990,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "쥐다",
+   "pos": "v",
+   "pron": "쥐다",
+   "romaja": "jwida",
+   "topik": 2,
+   "conj": "reg",
+   "ipa": "tɕɥida",
+   "gl": {
+    "vi": "bắt, nắm chặt",
+    "en": "to grip; to hold",
+    "es": "agarrar; sujetar",
+    "pt": "agarrar; segurar",
+    "fr": "saisir; tenir",
+    "de": "greifen; halten",
+    "id": "menggenggam",
+    "th": "จับ",
+    "zh": "抓住",
+    "ja": "握る",
+    "ko": "쥐다",
+    "hi": "पकड़ना",
+    "ar": "يمسك",
+    "ru": "хватать",
+    "tr": "tutmak"
+   },
+   "ex": {
+    "ko": "그는 손에 펜을 쥐어요.",
+    "en": "He holds a pen in his hand."
+   },
+   "exForm": "쥐어요",
+   "rank": 1256,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "시월",
+   "pos": "n",
+   "pron": "시월",
+   "romaja": "siwol",
+   "topik": 2,
+   "hanja": "十月",
+   "ipa": "ɕiwʌl",
+   "gl": {
+    "vi": "tháng Mười",
+    "en": "October",
+    "es": "octubre",
+    "pt": "outubro",
+    "fr": "octobre",
+    "de": "Oktober",
+    "id": "Oktober",
+    "th": "ตุลาคม",
+    "zh": "十月",
+    "ja": "10月",
+    "ko": "시월",
+    "hi": "अक्टूबर",
+    "ar": "أكتوبر",
+    "ru": "октябрь",
+    "tr": "Ekim"
+   },
+   "ex": {
+    "ko": "시월에는 단풍이 아름다워요.",
+    "en": "The autumn leaves are beautiful in October."
+   },
+   "rank": 1342,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "순서",
+   "pos": "n",
+   "pron": "순서",
+   "romaja": "sunseo",
+   "topik": 1,
+   "ipa": "sunsʌ",
+   "gl": {
+    "ko": "순서",
+    "en": "order",
+    "es": "orden",
+    "pt": "ordem",
+    "fr": "ordre",
+    "de": "Reihenfolge",
+    "id": "urutan",
+    "th": "ลำดับ",
+    "zh": "顺序",
+    "ja": "順序",
+    "hi": "क्रम",
+    "ar": "ترتيب",
+    "ru": "порядок",
+    "tr": "sıra",
+    "vi": "thứ tự"
+   },
+   "ex": {
+    "ko": "먼저 순서를 정해요.",
+    "en": "First, we set the order."
+   },
+   "rank": 1704,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+     "qwen/qwen3.8-27b"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "@cf/openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "빠져나가다",
+   "pos": "v",
+   "pron": "빠저나가다",
+   "romaja": "ppajyeonagada",
+   "topik": 3,
+   "conj": "reg",
+   "ipa": "p͈adʑʌnaɡada",
+   "gl": {
+    "ko": "빠져나가다",
+    "en": "to get out",
+    "es": "salir",
+    "pt": "sair",
+    "fr": "sortir",
+    "de": "hinausgehen",
+    "id": "keluar",
+    "th": "ออกไป",
+    "zh": "离开",
+    "ja": "抜け出す",
+    "hi": "बाहर निकलना",
+    "ar": "يخرج",
+    "ru": "выходить",
+    "tr": "çıkmak",
+    "vi": "ra ngoài"
+   },
+   "ex": {
+    "ko": "그는 방에서 빠져나가요.",
+    "en": "He gets out of the room."
+   },
+   "exForm": "빠져나가요",
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+     "qwen/qwen3.8-27b"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "@cf/openai/gpt-oss-120b"
+   },
+   "rank": 1731
+  },
+  {
+   "word": "화제",
+   "pos": "n",
+   "pron": "화제",
+   "romaja": "hwaje",
+   "topik": 4,
+   "hanja": "話題",
+   "ipa": "hwadʑe",
+   "gl": {
+    "ko": "화제",
+    "en": "topic",
+    "es": "tema",
+    "pt": "tópico",
+    "fr": "sujet",
+    "de": "Thema",
+    "id": "topik",
+    "th": "หัวข้อ",
+    "zh": "话题",
+    "ja": "話題",
+    "hi": "विषय",
+    "ar": "موضوع",
+    "ru": "тема",
+    "tr": "konu",
+    "vi": "chủ đề"
+   },
+   "ex": {
+    "ko": "그 이야기는 화제예요.",
+    "en": "That story is a hot topic."
+   },
+   "rank": 1738,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+     "qwen/qwen3.8-27b"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "@cf/openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "킬로미터",
+   "pos": "n",
+   "pron": "킬로미터",
+   "romaja": "killomiteo",
+   "topik": 2,
+   "ipa": "kʰillomitʰʌ",
+   "gl": {
+    "ko": "킬로미터",
+    "en": "kilometer",
+    "es": "kilómetro",
+    "pt": "quilômetro",
+    "fr": "kilomètre",
+    "de": "Kilometer",
+    "id": "kilometer",
+    "th": "กิโลเมตร",
+    "zh": "公里",
+    "ja": "キロメートル",
+    "hi": "किलोमीटर",
+    "ar": "كيلومتر",
+    "ru": "километр",
+    "tr": "kilometre",
+    "vi": "kilômét"
+   },
+   "ex": {
+    "ko": "집까지는 오 킬로미터예요.",
+    "en": "It's five kilometers to the house."
+   },
+   "rank": 1749,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+     "qwen/qwen3.8-27b"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "@cf/openai/gpt-oss-120b"
+   }
+  }
+ ]
+}

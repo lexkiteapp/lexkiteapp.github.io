@@ -362,6 +362,8 @@ IMG = []
 for k, (pth, a, b, st) in enumerate(ovs):
     im = Image.open(pth); bb = im.getbbox() or (0, 0, 1, 1); arr = np.asarray(im.crop(bb)).astype(np.float32) / 255
     dx_, dy_ = OFF.get(k, (0, 0)); bb = (bb[0] + dx_, bb[1] + dy_, bb[2] + dx_, bb[3] + dy_)   # placer shift
+    cl = (max(bb[0], 0), max(bb[1], 0), min(bb[2], 1080), min(bb[3], 1920))   # a shift can push the card past the frame: clip, else numpy shape mismatch
+    arr = arr[cl[1] - bb[1]:cl[3] - bb[1], cl[0] - bb[0]:cl[2] - bb[0]]; bb = cl
     fd = (3 / FPS if st in ('Sub', 'Karaoke', 'Cap', 'Ring', 'Gap', 'Strike') else 0.16)   # captions: fade <= 4 frames (owner 22/10: ghost caption frames after the line)
     IMG.append((bb, arr, int(round(a * FPS)), int(round(b * FPS)), fd if k in FIN else 0, fd if k in FOUT else 0))
 pl = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', '1080x1920', '-r', str(FPS), '-i', '-', '-c:v', 'qtrle', LAY], stdin=subprocess.PIPE)

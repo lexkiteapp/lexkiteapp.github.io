@@ -25,6 +25,14 @@ ok(sum.urls === 1000, 'tổng URL');
 ok(sum.sampled + checked.filter(c => c.error).length === s.length, 'lỗi không tính vào mẫu');
 ok(sum.groups['words-th'].estIndexed > 300 && sum.groups['words-th'].estIndexed < 600, `ước tính words-th ${sum.groups['words-th'].estIndexed}`);
 ok(sum.states['Discovered - currently not indexed'] > 0, 'đếm trạng thái');
+ok(I.weekOf('2026-10-24T14:17:10Z') === '2026-10-19' && I.weekOf('2026-10-19') === '2026-10-19', 'tuần thứ Hai UTC');
+{ const cs = [{ url: `${O}/th/words/x`, group: 'words-th', result: { coverageState: 'Crawled - currently not indexed', lastCrawlTime: '2026-10-24T14:00:00Z', pageFetchState: 'SUCCESSFUL' } }, { url: `${O}/th/words/x`, group: 'words-th', result: { coverageState: 'Crawled - currently not indexed', lastCrawlTime: '2026-10-25T01:00:00Z', pageFetchState: 'SUCCESSFUL' } },
+    { url: `${O}/th/words/x`, group: 'words-th', result: { coverageState: 'Submitted and indexed', lastCrawlTime: '2026-11-26T01:00:00Z', pageFetchState: 'SUCCESSFUL' } }, { url: `${O}/th/words/x`, group: 'words-th', result: { coverageState: 'URL is unknown to Google', pageFetchState: 'PAGE_FETCH_STATE_UNSPECIFIED' } }];
+  const sm = I.summarize(maps, cs), cd = I.crawlDemand('2026-11-30', sm.crawl);
+  ok(sm.crawl['2026-10-19'] === 2 && sm.crawl['2026-11-23'] === 1 && sm.crawl['chưa từng'] === 1 && sm.fetch.SUCCESSFUL === 3 && !sm.fetch.PAGE_FETCH_STATE_UNSPECIFIED, 'đếm lần thu thập theo tuần + trạng thái tải');
+  ok(cd.seen === 3 && cd.stale === 2 && cd.never === 1 && Math.abs(cd.staleShare - 2 / 3) < 1e-9, 'nhu cầu crawl: 2/3 URL lần cuối > 21 ngày');
+  const md0 = I.markdown({ date: '2026-11-30', summary: sm, checked: cs, alerts: [], sitemaps: [] });
+  ok(/Google thu thập lần cuối/.test(md0) && /⚠ 2\/3 URL/.test(md0) && /không phải lỗi kỹ thuật/.test(md0), 'markdown: bảng tuần + chẩn đoán nhu cầu crawl'); }
 ok(I.isIndexed({ coverageState: 'Indexed, not submitted in sitemap' }) && !I.isIndexed({ verdict: 'NEUTRAL', coverageState: 'Crawled - currently not indexed' }), 'isIndexed');
 
 // máy gác

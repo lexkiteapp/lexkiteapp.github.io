@@ -8,6 +8,7 @@
   const TLC = {
     es: { gx: App.esGx, G: 'ESX', data: 'espr', day: 'esday', get title() { return t('Luyện tiếng Tây Ban Nha'); }, acc: a => t('Cẩn thận dấu (tilde): {a}', { a }) },
     fr: { G: 'FRX', data: 'frpr', day: 'frday', get title() { return t('Luyện tiếng Pháp'); }, acc: a => t('Cẩn thận dấu (é, è, ç…): {a}', { a }), gx: App.frGx },
+    ja: { G: 'JAX', data: 'japr', get title() { return t('Luyện tiếng Nhật'); }, acc: () => '', gx: App.jaGx, lv: ['A1', 'A2', 'B1', 'B2', 'C1'] }, // N5→N1 (điểm N2 = B2, N1 = C1); chỉ điền từ (không bài chia)
     pt: { G: 'PTX', data: 'ptpr', day: 'ptday', get title() { return t('Luyện tiếng Bồ Đào Nha'); }, acc: a => t('Cẩn thận dấu (ã, ç, é…): {a}', { a }), gx: App.ptGx, lv: ['A1', 'A2', 'B1', 'B2'] }, // pt-BR: gói có thêm B2
   };
   let TL = 'es'; const C = () => TLC[TL], LVS = () => C().lv || LV, GX = () => C().gx, KEY = () => 'lk.' + TL + '.lv';
