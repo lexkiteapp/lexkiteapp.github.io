@@ -1,4 +1,4 @@
-// Audit 3/12: (P1-3) service worker không bao giờ cất/đưa phản hồi /api/* hoặc request có Authorization từ cache (lộ dữ liệu người đăng nhập
+// Audit 3/12: (P1-3) service worker không bao giờ cất/đưa phản hồi của request có Authorization từ cache (lộ dữ liệu người đăng nhập
 // trên máy dùng chung); (P1-6) /api/i18nfix công khai được đệm ở biên → 1000 lượt gọi dồn chỉ đọc D1 1 lần/TTL.
 import fs from 'node:fs';
 import vm from 'node:vm';
@@ -17,10 +17,10 @@ const tick = () => new Promise(r => setImmediate(r));
   const get = async (url, headers) => { let used = false; const ps = []; const ev = { request: { url: new URL(url, O).href, method: 'GET', mode: 'cors', headers: new Headers(headers || {}) }, waitUntil: p => ps.push(p), respondWith: () => { used = true; } }; h.fetch(ev); await Promise.all(ps); for (let i = 0; i < 10; i++) await tick(); return used; };
   const cached = () => [...store.values()].some(m => [...m.keys()].some(u => /\/api\//.test(u)));
   ok(!(await get('/api/notices?lang=vi', { Authorization: 'Bearer A' })), 'SW không chặn /api/notices có Authorization (trình duyệt tự đi mạng)');
-  ok(!(await get('/api/push?op=cfg')), 'SW không chặn /api/push?op=cfg');
-  ok(!(await get('https://lexkite.com/api/ref')), 'SW không chặn /api/* khác nguồn (app/add-on gọi lexkite.com)');
+  ok(!(await get('https://lexkite.com/api/ref', { Authorization: 'Bearer A' })), 'SW không chặn /api/* khác nguồn có Authorization (app/add-on gọi lexkite.com)');
   ok(!(await get('/data/x.json', { Authorization: 'Bearer A' })), 'SW không chặn request mang Authorization dù không phải /api/');
-  ok(!cached(), 'không có phản hồi /api/* nào nằm trong cache SW');
+  ok(!cached(), 'không có phản hồi /api/* có Authorization nào nằm trong cache SW');
+  ok(await get('https://lexkite.com/api/notices?lang=vi'), '/api/* công khai (không Authorization) vẫn qua SW → offline có cache/503 (hồi quy mobile-qa, landing-routing)');
   ok(await get('/js/app.js'), 'file tĩnh vẫn qua SW (cache offline giữ nguyên)');
   netUp = false;
 }
