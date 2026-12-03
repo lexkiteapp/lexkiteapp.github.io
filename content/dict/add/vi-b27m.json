@@ -1,0 +1,752 @@
+{
+ "neuron": {
+  "mis": [
+   {
+    "w": "The brain has billions of neuron.",
+    "r": "The brain has billions of neurons.",
+    "why": "Neuron là danh từ đếm được, nên sau billions of phải dùng số nhiều."
+   },
+   {
+    "w": "I cut my finger and damaged a neuron.",
+    "r": "I cut my finger and damaged a nerve.",
+    "why": "Nerve (dây thần kinh) là bó gồm nhiều sợi neuron, và là từ thường dùng khi nói về chấn thương."
+   }
+  ],
+  "u": "Neuron là từ khoa học chuẩn chỉ tế bào thần kinh; văn bản Anh đôi khi viết neurone. Đây là danh từ đếm được: one neuron, billions of neurons. Đừng dùng nó cho các dây thần kinh ở tay hay chân: đó là nerves, mỗi dây gồm nhiều sợi neuron. Các kết hợp thường gặp: motor, sensory và mirror neurons."
+ },
+ "nitrogen": {
+  "mis": [
+   {
+    "w": "The air contains a nitrogen.",
+    "r": "The air contains nitrogen.",
+    "why": "Là tên một nguyên tố hoá học, nitrogen không đếm được và không đi với mạo từ a."
+   },
+   {
+    "w": "This soil is rich of nitrogen.",
+    "r": "This soil is rich in nitrogen.",
+    "why": "Tính từ rich đi với giới từ in khi mang nghĩa chứa nhiều thứ gì đó."
+   }
+  ],
+  "u": "Nitrogen là tên một nguyên tố hoá học, ký hiệu N, nên không đếm được: nói nitrogen, không nói a nitrogen. Nó chiếm khoảng 78 phần trăm không khí, điều khiến người học bất ngờ vì tưởng oxy nhiều nhất. Trong nông nghiệp và làm vườn, nitrogen thường chỉ chất dinh dưỡng trong đất hoặc phân bón; trong phòng thí nghiệm, nitrogen lỏng dùng để đông lạnh mẫu thật nhanh."
+ },
+ "noble": {
+  "mis": [
+   {
+    "w": "It was a very noble of you to help.",
+    "r": "It was very noble of you to help.",
+    "why": "Trong cấu trúc it is + tính từ + of you, không có mạo từ đứng trước tính từ."
+   },
+   {
+    "w": "He comes from a noble's family.",
+    "r": "He comes from a noble family.",
+    "why": "Ở đây noble là tính từ bổ nghĩa cho family, không phải danh từ sở hữu."
+   }
+  ],
+  "u": "Noble có hai nghĩa: cao thượng về đạo đức, như a noble cause hay a noble act, và thuộc tầng lớp quý tộc, như a noble family. Nghĩa đạo đức hơi trang trọng và thường ca ngợi sự hy sinh; với lòng tốt thường ngày, nice hay generous tự nhiên hơn. So với honourable, vốn nhấn mạnh việc giữ lời và tuân thủ quy tắc, noble nhấn mạnh tâm hồn cao cả."
+ },
+ "omniscient": {
+  "mis": [
+   {
+    "w": "God is omniscient about everything.",
+    "r": "God is omniscient.",
+    "why": "Omniscient đã có nghĩa là biết mọi thứ, nên thêm about everything là thừa."
+   },
+   {
+    "w": "The omniscience narrator reveals every thought.",
+    "r": "The omniscient narrator reveals every thought.",
+    "why": "Omniscience là danh từ; trước một danh từ cần dùng tính từ omniscient."
+   }
+  ],
+  "u": "Omniscient là từ trang trọng, chủ yếu dùng trong thần học và phê bình văn học. Trong tiểu thuyết, người kể chuyện omniscient có thể đi vào tâm trí mọi nhân vật, khác với người kể ngôi thứ nhất. Trong lời nói hằng ngày, từ này thường mang ý mỉa mai: một ông sếp có vẻ omniscient dường như biết hết mọi chuyện. Danh từ là omniscience, còn all-knowing là cách nói đơn giản hơn."
+ },
+ "oral": {
+  "mis": [
+   {
+    "w": "The listening part is an oral test.",
+    "r": "The listening part is an aural test.",
+    "why": "Aural liên quan đến việc nghe, còn oral liên quan đến việc nói hoặc miệng."
+   },
+   {
+    "w": "We had an orally exam today.",
+    "r": "We had an oral exam today.",
+    "why": "Danh từ phải được bổ nghĩa bằng tính từ oral, không phải trạng từ orally."
+   }
+  ],
+  "u": "Oral có nghĩa là bằng lời nói, như oral exam hay oral history, hoặc liên quan đến miệng, như oral hygiene. Từ này trang trọng hơn spoken. So với verbal, vốn chỉ mọi thứ diễn đạt bằng lời, dù verbal agreement thường là thoả thuận không viết thành văn. Đừng nhầm oral với aural, liên quan đến việc nghe; hai từ phát âm giống nhau trong tiếng Anh Anh."
+ },
+ "organ": {
+  "mis": [
+   {
+    "w": "The heart is the most important organ of body.",
+    "r": "The heart is the most important organ in the body.",
+    "why": "Ta nói an organ in the body, và body cần mạo từ the."
+   },
+   {
+    "w": "Bacteria are tiny organs that can cause disease.",
+    "r": "Bacteria are tiny organisms that can cause disease.",
+    "why": "Organism là cả một sinh vật sống, còn organ chỉ là một bộ phận của cơ thể."
+   }
+  ],
+  "u": "Theo nghĩa này, organ là danh từ đếm được chỉ bộ phận cơ thể có chức năng riêng, như tim, gan hay phổi. Vital organs là những cơ quan không thể thiếu để sống, và người hiến tạng trao chúng cho bệnh nhân sau khi qua đời. Tránh nhầm với organism, tức cả một sinh vật sống. Cùng từ này còn chỉ một loại đàn phím lớn, nên cần dựa vào ngữ cảnh."
+ },
+ "oscillation": {
+  "mis": [
+   {
+    "w": "The pendulum oscillation slowly.",
+    "r": "The pendulum oscillates slowly.",
+    "why": "Oscillation là danh từ; ở đây cần động từ oscillate."
+   },
+   {
+    "w": "We measured the oscillation from the bridge.",
+    "r": "We measured the oscillation of the bridge.",
+    "why": "Vật đang dao động được đưa vào bằng of, không phải from."
+   }
+  ],
+  "u": "Oscillation là danh từ kỹ thuật chỉ chuyển động qua lại đều đặn, như con lắc, lò xo hay tín hiệu điện. Từ này có thể đếm được, như small oscillations, hoặc không đếm được. Theo nghĩa bóng, nó mô tả sự dao động lặp lại giữa các ý kiến hay mức giá. Vibration gợi sự rung nhanh và nhỏ, còn oscillation tập trung vào chính quy luật lặp lại."
+ },
+ "paradox": {
+  "mis": [
+   {
+    "w": "It is paradox that rich countries have hungry people.",
+    "r": "It is a paradox that rich countries have hungry people.",
+    "why": "Paradox là danh từ đếm được, nên dạng số ít cần mạo từ a."
+   },
+   {
+    "w": "His paradox answers confused everyone.",
+    "r": "His paradoxical answers confused everyone.",
+    "why": "Trước danh từ cần dùng tính từ paradoxical, không phải danh từ paradox."
+   }
+  ],
+  "u": "Paradox không chỉ đơn thuần là mâu thuẫn hay sai sót; đó là một nhận định hoặc tình huống tưởng như vô lý nhưng hoá ra đúng hoặc gợi mở, như less is more. Các mẫu thường gặp là it is a paradox that và the paradox of. Tính từ là paradoxical, còn trạng từ paradoxically thường mở đầu cho một kết quả bất ngờ."
+ },
+ "parental": {
+  "mis": [
+   {
+    "w": "My parental are very strict.",
+    "r": "My parents are very strict.",
+    "why": "Parental là tính từ; danh từ chỉ cha mẹ là parents."
+   },
+   {
+    "w": "The school needs parents permission.",
+    "r": "The school needs parental permission.",
+    "why": "Hãy dùng tính từ parental, hoặc dạng sở hữu parents' có dấu nháy."
+   }
+  ],
+  "u": "Parental là tính từ hầu như luôn đứng trước danh từ: parental leave, parental consent, parental controls trên điện thoại. Từ này trang trọng hơn parents' và thường gặp trong luật, thư của nhà trường và nghiên cứu. Hiếm khi nói the decision was parental; thay vào đó hãy nói the decision was made by the parents."
+ },
+ "partition": {
+  "mis": [
+   {
+    "w": "We put a partition among the two desks.",
+    "r": "We put a partition between the two desks.",
+    "why": "Between dùng cho hai vật; among dùng cho ba vật trở lên."
+   },
+   {
+    "w": "The partition of the country to two states caused violence.",
+    "r": "The partition of the country into two states caused violence.",
+    "why": "Khi chia một thứ thành nhiều phần, tiếng Anh dùng into, không dùng to."
+   }
+  ],
+  "u": "Partition có nghĩa vật lý là bức vách nhẹ hoặc tấm chắn chia không gian, và nghĩa chính trị hoặc kỹ thuật là sự chia một thứ thành nhiều phần, như sự chia cắt một đất nước hay phân vùng ổ cứng. Khác với bức tường thông thường, partition thường mỏng hoặc di chuyển được. Divider là từ thân mật hơn cho nghĩa vật lý."
+ },
+ "permutation": {
+  "mis": [
+   {
+    "w": "There are six permutation of the letters ABC.",
+    "r": "There are six permutations of the letters ABC.",
+    "why": "Permutation là danh từ đếm được, nên sau six phải ở số nhiều."
+   },
+   {
+    "w": "The order doesn't matter, so count the permutations.",
+    "r": "The order doesn't matter, so count the combinations.",
+    "why": "Trong toán học, permutations đếm các thứ tự khác nhau; khi không xét thứ tự thì dùng combinations."
+   }
+  ],
+  "u": "Trong toán học, permutation là một cách sắp xếp thứ tự của một tập hợp, nên ABC và CAB là hai hoán vị khác nhau. Ngoài toán học, từ này, thường ở số nhiều, chỉ các biến thể của một thứ: kế hoạch đã trải qua nhiều permutations. Nó khác với combination, nơi thứ tự không được xét. Động từ liên quan permute hiếm gặp."
+ },
+ "persuasion": {
+  "mis": [
+   {
+    "w": "She persuasion him to come.",
+    "r": "She persuaded him to come.",
+    "why": "Persuasion là danh từ; ở đây cần dạng quá khứ của động từ persuade."
+   },
+   {
+    "w": "It took a lot of persuasions to change his mind.",
+    "r": "It took a lot of persuasion to change his mind.",
+    "why": "Với nghĩa thuyết phục ai đó, persuasion là danh từ không đếm được."
+   }
+  ],
+  "u": "Persuasion thường không đếm được: it took some persuasion, the art of persuasion. Từ này gợi việc thuyết phục bằng lý lẽ hoặc sự cuốn hút chứ không bằng vũ lực, nên hay được đặt đối lập với coercion. Cũng có cách dùng đếm được, nghĩa là một hệ niềm tin, như people of all political persuasions. Động từ persuade đi với cấu trúc someone to do something."
+ },
+ "plantation": {
+  "mis": [
+   {
+    "w": "My uncle works in a coffee plantation.",
+    "r": "My uncle works on a coffee plantation.",
+    "why": "Farm và plantation thường đi với giới từ on."
+   },
+   {
+    "w": "We have a small plantation of tomatoes behind the house.",
+    "r": "We have a small vegetable garden behind the house.",
+    "why": "Plantation là đồn điền thương mại lớn trồng một loại cây, không phải mảnh vườn nhỏ tại nhà."
+   }
+  ],
+  "u": "Plantation là đồn điền lớn trồng một loại cây để bán, như chè, cà phê, cao su hay cọ dầu, thường ở vùng nhiệt đới. Từ này không dùng cho mảnh vườn nhỏ của gia đình hay trang trại trồng nhiều thứ. Trong lịch sử Mỹ, nó còn gợi đến các đồn điền dùng sức lao động nô lệ, nên trong bối cảnh đó có thể mang ý nghĩa đau thương."
+ },
+ "plural": {
+  "mis": [
+   {
+    "w": "The plural of child is childs.",
+    "r": "The plural of child is children.",
+    "why": "Child có dạng số nhiều bất quy tắc, không chỉ thêm -s."
+   },
+   {
+    "w": "The news are good.",
+    "r": "The news is good.",
+    "why": "News tận cùng bằng -s nhưng không đếm được, nên đi với động từ số ít."
+   }
+  ],
+  "u": "Plural vừa là tính từ, như a plural noun hay plural verbs, vừa là danh từ, như the plural of mouse is mice. Phần lớn danh từ tiếng Anh thêm -s hoặc -es ở số nhiều, nhưng nhiều từ thông dụng là bất quy tắc, như men, teeth và feet. Một số danh từ trông như số nhiều nhưng đi với động từ số ít, như news và mathematics, nên hãy kiểm tra trước khi viết."
+ },
+ "pneumothorax": {
+  "mis": [
+   {
+    "w": "He had pneumothorax in his left lung.",
+    "r": "He had a pneumothorax in his left lung.",
+    "why": "Khi nói về một lần mắc bệnh, bác sĩ dùng pneumothorax như danh từ đếm được với a."
+   },
+   {
+    "w": "She was treated for neumothorax.",
+    "r": "She was treated for pneumothorax.",
+    "why": "Chữ p câm nhưng vẫn phải viết, giống như pneumonia."
+   }
+  ],
+  "u": "Pneumothorax là thuật ngữ y khoa chỉ tình trạng không khí lọt vào khoang quanh phổi, làm phổi xẹp một phần hoặc hoàn toàn. Bệnh nhân và nhà báo thường nói collapsed lung. Chữ p câm, giống như pneumonia. Bác sĩ phân biệt spontaneous pneumothorax, xuất hiện không do chấn thương, với tension pneumothorax, một ca cấp cứu đe doạ tính mạng."
+ },
+ "prairie": {
+  "mis": [
+   {
+    "w": "We rode horses across the prairies of Mongolia.",
+    "r": "We rode horses across the steppes of Mongolia.",
+    "why": "Prairie chủ yếu chỉ đồng cỏ Bắc Mỹ; loại ở Trung Á được gọi là steppe."
+   },
+   {
+    "w": "Millions of bison lived in prairie.",
+    "r": "Millions of bison lived on the prairie.",
+    "why": "Ta thường nói on the prairie, có mạo từ the."
+   }
+  ],
+  "u": "Prairie chủ yếu chỉ những đồng cỏ rộng và bằng phẳng ở miền trung Bắc Mỹ, nên mang đậm sắc thái Mỹ hoặc Canada. Cảnh quan tương tự ở nơi khác có tên riêng: steppe ở Á Âu, savanna ở châu Phi và pampas ở Nam Mỹ. The Prairies, viết hoa, là tên gọi một vùng ở miền tây Canada. Người ta sống, cưỡi ngựa và đi lại on the prairie."
+ },
+ "proposition": {
+  "mis": [
+   {
+    "w": "In, on and at are propositions.",
+    "r": "In, on and at are prepositions.",
+    "why": "Preposition là thuật ngữ ngữ pháp (giới từ); proposition nghĩa là đề xuất hoặc mệnh đề."
+   },
+   {
+    "w": "I propositioned a new plan to my boss.",
+    "r": "I proposed a new plan to my boss.",
+    "why": "Động từ proposition thường nghĩa là gạ gẫm, thường mang ý tình dục; với kế hoạch hãy dùng propose."
+   }
+  ],
+  "u": "Proposition trang trọng hơn proposal. Trong kinh doanh, từ này thường chỉ một lời đề nghị được đánh giá theo giá trị hoặc độ khó: an attractive, expensive hay tough proposition. Trong logic, đó là mệnh đề có thể đúng hoặc sai. Khi là động từ, nó thường nghĩa là gạ gẫm ai đó một cách không đứng đắn, nên người học hãy dùng propose cho ý tưởng và kế hoạch."
+ },
+ "proton": {
+  "mis": [
+   {
+    "w": "The nucleus contains protons and electrons.",
+    "r": "The nucleus contains protons and neutrons.",
+    "why": "Neutron, chứ không phải electron, nằm cùng proton trong hạt nhân; electron chuyển động quanh nó."
+   },
+   {
+    "w": "A carbon atom has six proton.",
+    "r": "A carbon atom has six protons.",
+    "why": "Proton là danh từ đếm được, nên sau six phải ở số nhiều."
+   }
+  ],
+  "u": "Proton là thuật ngữ vật lý và hoá học chỉ hạt mang điện dương trong hạt nhân nguyên tử. Người học hay nhầm tên ba loại hạt: proton mang điện dương, electron mang điện âm, còn neutron không mang điện. Số proton, gọi là số hiệu nguyên tử, quyết định nguyên tử thuộc nguyên tố nào. Trong y học, proton therapy dùng chùm hạt để nhắm vào khối u."
+ },
+ "quantum": {
+  "mis": [
+   {
+    "w": "Energy is released in small quantums.",
+    "r": "Energy is released in small quanta.",
+    "why": "Quantum giữ dạng số nhiều gốc Latin là quanta."
+   },
+   {
+    "w": "The update was a small quantum leap.",
+    "r": "The update was a small improvement.",
+    "why": "Trong tiếng Anh thông thường, quantum leap là bước tiến lớn và đột ngột, nên small mâu thuẫn với nó."
+   }
+  ],
+  "u": "Là danh từ, quantum chỉ lượng năng lượng rời rạc nhỏ nhất trong vật lý, và số nhiều là quanta. Phần lớn người học gặp từ này ở vai trò bổ nghĩa: quantum physics, quantum computing. Trong tiếng Anh thông thường, quantum leap là bước tiến đột ngột và vượt bậc, dù bước nhảy vật lý thật ra rất nhỏ. Tránh dùng quantum tuỳ tiện chỉ để nghe có vẻ khoa học."
+ },
+ "radar": {
+  "mis": [
+   {
+    "w": "The plane disappeared from the radars.",
+    "r": "The plane disappeared from radar.",
+    "why": "Là hệ thống dò tìm, radar ở đây thường không đếm được."
+   },
+   {
+    "w": "The small company stayed over the radar for years.",
+    "r": "The small company stayed under the radar for years.",
+    "why": "Thành ngữ cố định chỉ việc không bị chú ý là under the radar."
+   }
+  ],
+  "u": "Radar vốn là một từ viết tắt, điều này lý giải vì sao trong phần lớn cách dùng nó không có số nhiều: the plane vanished from radar. Thành ngữ với từ này rất phổ biến: thứ gì under the radar thì không bị chú ý, còn thứ gì on your radar là điều bạn biết hoặc đang dự tính. Sonar là công nghệ dưới nước liên quan, dùng âm thanh thay cho sóng vô tuyến."
+ },
+ "ratification": {
+  "mis": [
+   {
+    "w": "The parliament ratification the treaty last year.",
+    "r": "The parliament ratified the treaty last year.",
+    "why": "Ratification là danh từ; câu này cần dạng quá khứ của động từ ratify."
+   },
+   {
+    "w": "The ratification for the treaty took two years.",
+    "r": "The ratification of the treaty took two years.",
+    "why": "Ratification đi với of trước điều được phê chuẩn."
+   }
+  ],
+  "u": "Ratification là từ trang trọng trong luật và chính trị. Nó chỉ sự phê chuẩn chính thức khiến một thoả thuận, như hiệp ước hay tu chính án, có hiệu lực pháp lý sau khi đã ký. Ký kết và phê chuẩn là hai bước riêng, đôi khi cách nhau nhiều năm. Từ này thường không đếm được và đi với of. Approval có nghĩa rộng hơn và dùng được trong ngữ cảnh hằng ngày."
+ },
+ "reactor": {
+  "mis": [
+   {
+    "w": "There is a nuclear reactors near the town.",
+    "r": "There is a nuclear reactor near the town.",
+    "why": "Sau mạo từ a, danh từ phải ở số ít."
+   },
+   {
+    "w": "The nuclear reactors inside the sun produce heat.",
+    "r": "The nuclear reactions inside the sun produce heat.",
+    "why": "Reactor là cỗ máy do con người xây dựng; quá trình tự nhiên trong mặt trời là reaction."
+   }
+  ],
+  "u": "Reactor là công trình hoặc cỗ máy nơi diễn ra một phản ứng có kiểm soát, thường là phân hạch hạt nhân tạo nhiệt để sản xuất điện. Kỹ sư cũng nói về chemical reactors trong nhà máy. Hãy phân biệt reactor, tức thiết bị, với reaction, tức quá trình. Tin tức thường nhắc đến reactor core, việc dừng lò phản ứng hoặc tháo dỡ các lò cũ."
+ },
+ "receptor": {
+  "mis": [
+   {
+    "w": "The drug binds with the receptor.",
+    "r": "The drug binds to the receptor.",
+    "why": "Trong sinh học, một chất bind to một thụ thể."
+   },
+   {
+    "w": "The hotel receptor gave us the key.",
+    "r": "The hotel receptionist gave us the key.",
+    "why": "Receptor là thuật ngữ sinh học; người làm ở quầy lễ tân là receptionist."
+   }
+  ],
+  "u": "Receptor thuộc lĩnh vực sinh học và y học. Từ này chỉ một tế bào hoặc phân tử phát hiện kích thích, như ánh sáng, cơn đau hay hormone, rồi kích hoạt phản ứng. Nhà khoa học nói một chất binds to a receptor hoặc chặn nó. Người nói tiếng Tây Ban Nha hay Bồ Đào Nha đôi khi dùng từ này cho nhân viên lễ tân, nhưng tiếng Anh dùng receptionist."
+ },
+ "rectangular": {
+  "mis": [
+   {
+    "w": "The table is rectangle.",
+    "r": "The table is rectangular.",
+    "why": "Rectangle là danh từ; sau is cần dùng tính từ rectangular."
+   },
+   {
+    "w": "The box is rectangular shape.",
+    "r": "The box is rectangular in shape.",
+    "why": "Hãy dùng rectangular in shape hoặc has a rectangular shape, không dùng rectangular shape đứng sau is."
+   }
+  ],
+  "u": "Rectangular là tính từ của rectangle, mô tả vật có bốn cạnh thẳng và bốn góc vuông, thường dài hơn rộng. Trong tiếng Anh Anh, oblong là từ thay thế phổ biến hằng ngày. Nói chặt chẽ thì hình vuông cũng là rectangular, nhưng đa số người nói dùng từ này cho những hình rõ ràng dài hơn theo một chiều."
+ },
+ "repertoire": {
+  "mis": [
+   {
+    "w": "The singer has a huge repertoir.",
+    "r": "The singer has a huge repertoire.",
+    "why": "Từ này gốc tiếng Pháp và tận cùng bằng -oire."
+   },
+   {
+    "w": "She has a big repertoire in jazz songs.",
+    "r": "She has a big repertoire of jazz songs.",
+    "why": "Repertoire đi với of trước những thứ nó bao gồm."
+   }
+  ],
+  "u": "Repertoire gốc tiếng Pháp, và cách viết -oire hay gây lỗi chính tả. Ban đầu từ này chỉ những tác phẩm mà một nhạc công hoặc đoàn kịch có thể biểu diễn, nhưng nay mở rộng sang mọi tập hợp kỹ năng hay hành vi: vốn từ của một đứa trẻ, các món sở trường của đầu bếp. Nó gợi điều đã học và luyện tập, chứ không chỉ là thứ sở hữu."
+ },
+ "reproduction": {
+  "mis": [
+   {
+    "w": "Bacteria use reproduction asexual.",
+    "r": "Bacteria use asexual reproduction.",
+    "why": "Trong tiếng Anh, tính từ asexual đứng trước danh từ."
+   },
+   {
+    "w": "This painting is a reproduction from a Van Gogh.",
+    "r": "This painting is a reproduction of a Van Gogh.",
+    "why": "Bản sao là reproduction of bản gốc, không dùng from."
+   }
+  ],
+  "u": "Reproduction có hai nghĩa chính. Trong sinh học, từ này không đếm được và nghĩa là sinh sản: plant reproduction, sexual reproduction. Trong nghệ thuật và thiết kế, nó đếm được và nghĩa là bản sao, nhất là của tranh hay đồ nội thất cổ; reproduction không phải đồ giả, vì nó không được giới thiệu là bản gốc. Động từ là reproduce."
+ },
+ "reservoir": {
+  "mis": [
+   {
+    "w": "The water level in the reservior is low.",
+    "r": "The water level in the reservoir is low.",
+    "why": "Từ này tận cùng bằng -voir, gốc tiếng Pháp."
+   },
+   {
+    "w": "The city gets its water from a reservation.",
+    "r": "The city gets its water from a reservoir.",
+    "why": "Reservation là sự đặt chỗ; reservoir là nơi chứa nước."
+   }
+  ],
+  "u": "Reservoir thường là một hồ lớn, tự nhiên hoặc nhân tạo, dùng để trữ nước cho thành phố hoặc cho thuỷ điện. Mở rộng ra, nó có thể là bất kỳ nơi chứa chất lỏng nào, như mỏ dầu dưới lòng đất hay ống mực của cây bút. Theo nghĩa bóng, a reservoir of talent hay goodwill là nguồn dự trữ có thể dùng đến sau này."
+ },
+ "rotation": {
+  "mis": [
+   {
+    "w": "The Earth's rotation around the Sun takes a year.",
+    "r": "The Earth's orbit around the Sun takes a year.",
+    "why": "Rotation là quay quanh trục của chính nó; chuyển động quanh một thiên thể khác là orbit."
+   },
+   {
+    "w": "The team members work in rotate.",
+    "r": "The team members work in rotation.",
+    "why": "Sau in cần danh từ rotation, không dùng động từ rotate."
+   }
+  ],
+  "u": "Rotation nghĩa là quay quanh một điểm hoặc trục, nên sự tự quay của Trái Đất tạo ra ngày và đêm, còn quỹ đạo của nó tạo ra năm. Từ này cũng có nghĩa là luân phiên theo thứ tự cố định: nhân viên làm việc in rotation, và nông dân dùng crop rotation để giữ đất màu mỡ. Spin là từ thân mật hằng ngày cho nghĩa thứ nhất."
+ },
+ "sensation": {
+  "mis": [
+   {
+    "w": "I have a sensation that he is lying.",
+    "r": "I have a feeling that he is lying.",
+    "why": "Sensation là cảm giác thể chất hoặc sự náo động, không phải linh cảm hay ý kiến."
+   },
+   {
+    "w": "There is no sensation on my fingers.",
+    "r": "There is no sensation in my fingers.",
+    "why": "Cảm giác bên trong một bộ phận cơ thể được diễn tả bằng in."
+   }
+  ],
+  "u": "Sensation chủ yếu là cảm giác thể chất mà cơ thể nhận biết: cảm giác ngứa ran, bỏng rát hay lạ lùng. Khác với feeling, từ này thường không dùng cho ý kiến hay linh cảm. Nghĩa thứ hai là sự náo động lớn trong công chúng; một người hay sự kiện cause a sensation có thể trở thành overnight sensation. Tính từ sensational nghĩa là gây hứng thú hoặc giật gân, không liên quan đến cơ thể."
+ },
+ "singular": {
+  "mis": [
+   {
+    "w": "Everyone have finished the test.",
+    "r": "Everyone has finished the test.",
+    "why": "Everyone về ngữ pháp là số ít, nên đi với động từ số ít."
+   },
+   {
+    "w": "Data is the singular of datum.",
+    "r": "Datum is the singular of data.",
+    "why": "Datum là dạng số ít; data theo truyền thống là dạng số nhiều của nó."
+   }
+  ],
+  "u": "Trong ngữ pháp, singular chỉ dạng từ dùng cho một người hoặc một vật, đối lập với plural. Người học cần chú ý sự hoà hợp chủ ngữ và động từ: các chủ ngữ như everyone, each và nobody đi với động từ số ít. Một số cặp gốc Latin dễ gây nhầm: datum và criterion là số ít, còn data và criteria là số nhiều, dù data nay thường được coi là số ít."
+ },
+ "soluble": {
+  "mis": [
+   {
+    "w": "Salt is soluble on water.",
+    "r": "Salt is soluble in water.",
+    "why": "Soluble đi với in trước tên chất lỏng."
+   },
+   {
+    "w": "Oil is unsoluble in water.",
+    "r": "Oil is insoluble in water.",
+    "why": "Dạng phủ định của soluble dùng tiền tố in-, không dùng un-."
+   }
+  ],
+  "u": "Soluble chủ yếu mô tả chất có thể hoà tan trong chất lỏng, và đi với in: soluble in water, soluble in alcohol. Từ trái nghĩa là insoluble, không bao giờ là unsoluble. Các từ ghép như water-soluble và fat-soluble thường thấy trên nhãn dinh dưỡng. Nghĩa có thể giải được vẫn tồn tại nhưng trang trọng; với vấn đề, solvable nghe tự nhiên hơn."
+ },
+ "spatial": {
+  "mis": [
+   {
+    "w": "Pilots need good space awareness.",
+    "r": "Pilots need good spatial awareness.",
+    "why": "Thuật ngữ chuẩn dùng tính từ spatial, không dùng danh từ space."
+   },
+   {
+    "w": "This game improves the spatial of children.",
+    "r": "This game improves children's spatial skills.",
+    "why": "Spatial là tính từ và cần một danh từ đi sau."
+   }
+  ],
+  "u": "Spatial là tính từ trang trọng hoặc kỹ thuật, liên quan đến không gian, vị trí và cách sắp xếp sự vật. Nó hầu như luôn đứng trước danh từ: spatial awareness, spatial data, spatial reasoning. Phi công, kiến trúc sư và người chơi cờ cần kỹ năng không gian tốt. Từ này hay đi cặp với temporal, liên quan đến thời gian. Dù danh từ là space, cách viết chuẩn dùng chữ t."
+ },
+ "sperm": {
+  "mis": [
+   {
+    "w": "Millions of sperms are produced every day.",
+    "r": "Millions of sperm are produced every day.",
+    "why": "Số nhiều thường vẫn là sperm hoặc sperm cells; sperms hiếm dùng."
+   },
+   {
+    "w": "A sperm fertilises with the egg.",
+    "r": "A sperm fertilises the egg.",
+    "why": "Fertilise là ngoại động từ, nên đi thẳng với tân ngữ, không cần with."
+   }
+  ],
+  "u": "Sperm chỉ tế bào sinh sản của giống đực, và số nhiều thường vẫn là sperm, như millions of sperm. Từ này khác với semen, tức chất dịch mang các tế bào đó, dù lời nói hằng ngày hay lẫn lộn hai từ. Đây là từ khoa học trung tính, phù hợp cho bài học sinh học và ngữ cảnh y khoa, như sperm count hay sperm donor."
+ },
+ "spore": {
+  "mis": [
+   {
+    "w": "Mushrooms grow from seeds.",
+    "r": "Mushrooms grow from spores.",
+    "why": "Nấm không tạo hạt; chúng sinh sản bằng bào tử (spores)."
+   },
+   {
+    "w": "The fern released many spore.",
+    "r": "The fern released many spores.",
+    "why": "Spore là danh từ đếm được, nên sau many phải ở số nhiều."
+   }
+  ],
+  "u": "Spore là đơn vị sinh sản rất nhỏ do nấm, dương xỉ, rêu, tảo và một số vi khuẩn tạo ra. Khác với hạt, nó không chứa chất dinh dưỡng dự trữ hay phôi, vì thế bào tử có thể được phát tán với số lượng khổng lồ và bay rất xa theo gió. Người bị dị ứng thường phản ứng với bào tử nấm mốc trong không khí, nhất là ở phòng ẩm."
+ },
+ "statuette": {
+  "mis": [
+   {
+    "w": "She bought a little small statuette.",
+    "r": "She bought a statuette.",
+    "why": "Statuette đã có nghĩa là bức tượng nhỏ, nên little small là thừa."
+   },
+   {
+    "w": "He won a golden statuete.",
+    "r": "He won a golden statuette.",
+    "why": "Hậu tố gốc Pháp -ette được viết với hai chữ t."
+   }
+  ],
+  "u": "Statuette thêm hậu tố chỉ sự nhỏ bé -ette của tiếng Pháp vào statue, nên đã có nghĩa là tượng nhỏ, và a big statuette nghe mâu thuẫn. Từ này gợi một tác phẩm nghệ thuật hoặc giải thưởng, như tượng Oscar, làm bằng đồng, cẩm thạch hay sứ. Figurine tương tự nhưng thường chỉ đồ trang trí bằng sứ hoặc nhựa đặt trên kệ."
+ },
+ "suicide": {
+  "mis": [
+   {
+    "w": "He suicided last year.",
+    "r": "He took his own life last year.",
+    "why": "Trong tiếng Anh chuẩn, suicide thường không được dùng như động từ."
+   },
+   {
+    "w": "She did suicide.",
+    "r": "She died by suicide.",
+    "why": "Suicide đi với commit hoặc, trong văn viết cẩn trọng, die by, không đi với do."
+   }
+  ],
+  "u": "Suicide là chủ đề nghiêm túc, nên cách dùng từ cần cẩn trọng. Nhiều tổ chức y tế nay ưu tiên died by suicide thay vì committed suicide, vì commit gợi ý đến tội phạm. Trong tiếng Anh chuẩn, suicide không dùng làm động từ. Theo nghĩa bóng, political suicide hay career suicide chỉ quyết định tự huỷ hoại vị thế của mình. Hầu hết các nước đều có dịch vụ và đường dây nóng phòng chống tự tử."
+ },
+ "super": {
+  "mis": [
+   {
+    "w": "The party was very super.",
+    "r": "The party was super.",
+    "why": "Super đã diễn tả mức độ cao, nên very là không cần thiết."
+   },
+   {
+    "w": "The results of the experiment were super.",
+    "r": "The results of the experiment were excellent.",
+    "why": "Super mang tính thân mật, nên văn viết học thuật hay trang trọng cần tính từ trung tính."
+   }
+  ],
+  "u": "Super là từ thân mật, gần gũi. Khi là tính từ, nó nghĩa là rất tốt, như that's super, còn khi đứng trước tính từ khác thì có vai trò nhấn mạnh, nghĩa là cực kỳ: super easy, super tired. Từ này phổ biến trong lời nói, tin nhắn và quảng cáo nhưng quá suồng sã cho bài luận hay báo cáo. Một số người Anh thấy nó hơi cổ khi dùng riêng như lời khen."
+ },
+ "supposition": {
+  "mis": [
+   {
+    "w": "We acted in the supposition that he was honest.",
+    "r": "We acted on the supposition that he was honest.",
+    "why": "Cụm cố định là on the supposition that."
+   },
+   {
+    "w": "I have a supposition: let's go to the beach.",
+    "r": "I have a suggestion: let's go to the beach.",
+    "why": "Supposition là sự giả định, không phải lời đề xuất hành động."
+   }
+  ],
+  "u": "Supposition là danh từ trang trọng chỉ một ý được cho là đúng mà không có bằng chứng. Từ này thường mang sắc thái phê phán: lập luận based on mere supposition là thiếu căn cứ. Cụm cố định là on the supposition that. So với assumption, supposition nghe dè dặt và mang tính phỏng đoán hơn, còn hypothesis là từ khoa học chỉ ý tưởng có thể kiểm chứng."
+ },
+ "syndrome": {
+  "mis": [
+   {
+    "w": "He suffers of a rare syndrome.",
+    "r": "He suffers from a rare syndrome.",
+    "why": "Động từ suffer đi với from trước tên bệnh."
+   },
+   {
+    "w": "She was diagnosed with a rare syndrom.",
+    "r": "She was diagnosed with a rare syndrome.",
+    "why": "Cách viết tiếng Anh tận cùng bằng -ome, khác với syndrom trong một số ngôn ngữ khác."
+   }
+  ],
+  "u": "Syndrome là tập hợp triệu chứng được công nhận, xuất hiện cùng nhau, ngay cả khi nguyên nhân chưa được hiểu rõ; còn disease thường có nguyên nhân đã biết. Nhiều hội chứng mang tên người hoặc địa danh, như Down syndrome. Trong ngôn ngữ hằng ngày, từ này được dùng lỏng hơn cho các kiểu hành vi điển hình, như imposter syndrome hay empty nest syndrome."
+ },
+ "temporal": {
+  "mis": [
+   {
+    "w": "This is only a temporal job.",
+    "r": "This is only a temporary job.",
+    "why": "Temporary nghĩa là tạm thời; temporal nghĩa là liên quan đến thời gian."
+   },
+   {
+    "w": "The study looked at the temporal of rainfall.",
+    "r": "The study looked at the temporal patterns of rainfall.",
+    "why": "Temporal là tính từ và cần một danh từ đi sau."
+   }
+  ],
+  "u": "Temporal là tính từ học thuật nghĩa là liên quan đến thời gian, và thường đi cặp với spatial: temporal and spatial patterns. Nó thường đứng ngay trước danh từ. Người nói tiếng Tây Ban Nha hay tiếng Ý hay nhầm nó với temporary, nghĩa là không kéo dài lâu. Trong giải phẫu học, temporal lobe là phần não nằm gần thái dương."
+ },
+ "termite": {
+  "mis": [
+   {
+    "w": "Ants have eaten the wooden beams of our house.",
+    "r": "Termites have eaten the wooden beams of our house.",
+    "why": "Kiến không ăn gỗ; mối mới là loài côn trùng phá hoại gỗ."
+   },
+   {
+    "w": "Our house has termites problem.",
+    "r": "Our house has a termite problem.",
+    "why": "Danh từ dùng để bổ nghĩa thường ở số ít, và problem cần mạo từ a."
+   }
+  ],
+  "u": "Termite là loài côn trùng nhỏ, màu nhạt, sống thành đàn lớn và ăn gỗ, nên là loài gây hại nghiêm trọng cho nhà cửa. Đôi khi chúng được gọi là white ants, nhưng về sinh học chúng gần với gián hơn. Các cụm điển hình gồm termite damage, termite infestation và termite mound, tức tổ đất cao thường thấy ở châu Phi và Úc."
+ },
+ "toxin": {
+  "mis": [
+   {
+    "w": "This mushroom is toxin.",
+    "r": "This mushroom is toxic.",
+    "why": "Toxin là danh từ; sau is cần tính từ toxic."
+   },
+   {
+    "w": "The factory released toxins into the river.",
+    "r": "The factory released toxic chemicals into the river.",
+    "why": "Nói chính xác, toxin do sinh vật sống tạo ra; chất độc công nghiệp là toxic chemicals hoặc pollutants."
+   }
+  ],
+  "u": "Trong khoa học, toxin là chất độc do sinh vật sống tạo ra, như vi khuẩn, thực vật hay rắn; chất độc nhân tạo nên gọi là toxic chemicals hoặc pollutants. Các bài viết sức khoẻ phổ thông dùng toxins lỏng lẻo cho mọi thứ có hại, như trong sản phẩm detox, cách dùng bị nhiều nhà khoa học phê phán. Toxin là danh từ đếm được và thường ở số nhiều. Tính từ là toxic."
+ },
+ "transcription": {
+  "mis": [
+   {
+    "w": "Please send me the transcription from the meeting.",
+    "r": "Please send me the transcription of the meeting.",
+    "why": "Transcription đi với of trước bản ghi hoặc sự kiện được chép lại."
+   },
+   {
+    "w": "I transcription the interview last night.",
+    "r": "I transcribed the interview last night.",
+    "why": "Transcription là danh từ; động từ là transcribe."
+   }
+  ],
+  "u": "Transcription có thể chỉ cả quá trình chuyển lời nói thành chữ viết lẫn văn bản thu được, dù transcript phổ biến hơn cho tài liệu hoàn chỉnh, nhất là ở toà án và phỏng vấn. Trong việc học ngôn ngữ, phonetic transcription dùng ký hiệu như IPA để thể hiện phát âm. Từ này đếm được khi chỉ một văn bản cụ thể và không đếm được khi chỉ hoạt động."
+ },
+ "transformation": {
+  "mis": [
+   {
+    "w": "The city made a big transformation.",
+    "r": "The city underwent a big transformation.",
+    "why": "Ta nói một thứ undergoes hoặc goes through a transformation, không dùng make."
+   },
+   {
+    "w": "We studied the transformation of a caterpillar to a butterfly.",
+    "r": "We studied the transformation of a caterpillar into a butterfly.",
+    "why": "Transformation dùng into trước hình thái cuối cùng."
+   }
+  ],
+  "u": "Transformation mạnh hơn change: nó gợi sự thay đổi sâu sắc, thường là toàn diện, về hình dạng, tính cách hay chức năng. Nơi chốn, công ty và con người undergo hoặc go through a transformation; hiếm khi nói make. Văn phong kinh doanh rất chuộng digital transformation, nghe có thể giống biệt ngữ. Với sự thay đổi diện mạo nhanh, makeover nhẹ nhàng và thân mật hơn."
+ },
+ "trematode": {
+  "mis": [
+   {
+    "w": "Trematode are common parasites of fish.",
+    "r": "Trematodes are common parasites of fish.",
+    "why": "Trematode là danh từ đếm được, nên số nhiều cần thêm -s."
+   },
+   {
+    "w": "A trematode is a kind of roundworm.",
+    "r": "A trematode is a kind of flatworm.",
+    "why": "Trematode là giun dẹp; giun tròn thuộc một nhóm khác là nematodes."
+   }
+  ],
+  "u": "Trematode là thuật ngữ động vật học và y học chỉ một nhóm giun dẹp ký sinh; tên thường gọi là fluke, như liver fluke hay blood fluke. Phần lớn trematode có vòng đời phức tạp, đi qua ốc rồi đến một vật chủ khác, đôi khi là con người. Từ này chủ yếu xuất hiện trong sách giáo khoa, báo cáo thú y và nghiên cứu y tế công cộng."
+ },
+ "triangle": {
+  "mis": [
+   {
+    "w": "This triangle has three sides equal.",
+    "r": "This triangle has three equal sides.",
+    "why": "Trong tiếng Anh, tính từ equal đứng trước danh từ sides."
+   },
+   {
+    "w": "The roof has a triangle shape.",
+    "r": "The roof has a triangular shape.",
+    "why": "Tính từ triangular nghe tự nhiên và chính xác hơn khi đứng trước shape."
+   }
+  ],
+  "u": "Triangle là danh từ cơ bản chỉ hình phẳng có ba cạnh thẳng và ba góc. Tiếng Anh Mỹ nói right triangle, còn tiếng Anh Anh chuộng right-angled triangle. Các loại gồm tam giác đều, cân và thường: equilateral, isosceles và scalene triangles. Khi mô tả đồ vật, tính từ triangular nghe chính xác hơn so với dùng triangle để bổ nghĩa."
+ },
+ "urine": {
+  "mis": [
+   {
+    "w": "The doctor needs some urines.",
+    "r": "The doctor needs a urine sample.",
+    "why": "Urine là danh từ không đếm được, nên không có dạng số nhiều."
+   },
+   {
+    "w": "Please bring an urine sample.",
+    "r": "Please bring a urine sample.",
+    "why": "Urine bắt đầu bằng âm /j/, nên đi với a, không đi với an."
+   }
+  ],
+  "u": "Urine là từ y khoa trung tính, phù hợp với bác sĩ, y tá và bài học khoa học. Trong lời nói hằng ngày, người ta nói pee, hoặc wee trong tiếng Anh Anh, nghe thân mật hoặc trẻ con. Urine không đếm được, nên hãy nói a urine sample thay vì a urine. Trong tiếng Anh y khoa trang trọng, bệnh nhân pass urine, và động từ urinate cũng được dùng."
+ },
+ "variance": {
+  "mis": [
+   {
+    "w": "His words are at variance to his actions.",
+    "r": "His words are at variance with his actions.",
+    "why": "Cụm cố định là at variance with."
+   },
+   {
+    "w": "The shop has a large variance of colours.",
+    "r": "The shop has a large variety of colours.",
+    "why": "Variety nghĩa là nhiều loại khác nhau; variance là mức chênh lệch được đo lường."
+   }
+  ],
+  "u": "Variance là từ trang trọng, xuất hiện chủ yếu trong thống kê, tài chính và luật. Trong thống kê, nó đo mức độ các giá trị phân tán quanh giá trị trung bình. Trong lập ngân sách, đó là khoảng chênh giữa số dự kiến và số thực tế. Thành ngữ at variance with nghĩa là mâu thuẫn với. Với những khác biệt thông thường, variation hay difference tự nhiên hơn variance trong tiếng Anh hằng ngày."
+ },
+ "vegetation": {
+  "mis": [
+   {
+    "w": "There are many vegetations on the island.",
+    "r": "There is a lot of vegetation on the island.",
+    "why": "Vegetation không đếm được, nên đi với động từ số ít và a lot of."
+   },
+   {
+    "w": "We bought fresh vegetation at the market.",
+    "r": "We bought fresh vegetables at the market.",
+    "why": "Vegetation là toàn bộ thực vật trong một vùng; loại cây dùng làm thức ăn là vegetables."
+   }
+  ],
+  "u": "Vegetation là danh từ không đếm được chỉ toàn bộ thực vật mọc ở một nơi, xét như một tổng thể. Từ này phổ biến trong địa lý, sinh thái học và văn viết du lịch: dense, sparse hay tropical vegetation. Nó nghe mang tính chuyên môn hơn plants hay greenery. Đừng nhầm với vegetables, tức rau củ để ăn, dù hai từ cùng gốc."
+ },
+ "vertical": {
+  "mis": [
+   {
+    "w": "The rocket rose vertical into the sky.",
+    "r": "The rocket rose vertically into the sky.",
+    "why": "Để mô tả hành động diễn ra thế nào, hãy dùng trạng từ vertically."
+   },
+   {
+    "w": "The horizon looks like a vertical line.",
+    "r": "The horizon looks like a horizontal line.",
+    "why": "Horizontal nghĩa là nằm ngang; vertical nghĩa là thẳng đứng."
+   }
+  ],
+  "u": "Vertical mô tả vật đứng hoặc hướng thẳng lên, vuông góc với mặt đất, và từ trái nghĩa là horizontal. Hãy dùng trạng từ vertically sau động từ chỉ hành động. Trên đồ thị, vertical axis thường là trục y. Perpendicular mang tính kỹ thuật hơn và chỉ đơn giản nghĩa là vuông góc với một đường khác, không nhất thiết là mặt đất."
+ }
+}

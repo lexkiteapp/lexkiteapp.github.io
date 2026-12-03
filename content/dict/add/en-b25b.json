@@ -1,0 +1,752 @@
+{
+ "error": {
+  "mis": [
+   {
+    "w": "He did an error in the report.",
+    "r": "He made an error in the report.",
+    "why": "Error collocates with make, not do."
+   },
+   {
+    "w": "The bill was sent to me by error.",
+    "r": "The bill was sent to me in error.",
+    "why": "The fixed phrase is in error (or by mistake), not by error."
+   }
+  ],
+  "u": "Error is more formal than mistake and is common in technical, legal and scientific writing: a system error, an error of judgment, human error. In everyday speech people usually say mistake. Error can be countable (two errors) or uncountable in phrases like human error and trial and error. Use in error to say something happened wrongly, as in a payment sent in error."
+ },
+ "expert": {
+  "mis": [
+   {
+    "w": "She is an expert of tax law.",
+    "r": "She is an expert in tax law.",
+    "why": "Expert is followed by in or on a subject, not of."
+   },
+   {
+    "w": "Many expert say the plan will fail.",
+    "r": "Many experts say the plan will fail.",
+    "why": "After many you need the plural countable noun experts."
+   }
+  ],
+  "u": "An expert has deep, tested knowledge, usually gained from years of study or practice. Say an expert in economics or an expert on Roman history; on is common for topics, in for fields. Expert also works before another noun (expert advice, expert witness). Compared with specialist, expert stresses skill and authority, while specialist stresses a narrow area of work, especially in medicine."
+ },
+ "expiration": {
+  "mis": [
+   {
+    "w": "My passport has expiration next month.",
+    "r": "My passport expires next month.",
+    "why": "Use the verb expire for the event; expiration is a noun and cannot follow has like this."
+   },
+   {
+    "w": "Check the expiring date on the box.",
+    "r": "Check the expiration date on the box.",
+    "why": "The fixed compound is expiration date (expiry date in British English), not expiring date."
+   }
+  ],
+  "u": "Expiration is the usual American word for the moment when a document, contract or product stops being valid; British English prefers expiry. It appears most often in expiration date and in formal phrases like upon expiration of the lease. For the action itself, the verb expire sounds more natural: the offer expires on Friday. Termination suggests that someone actively ends an agreement, whereas expiration happens simply because time runs out."
+ },
+ "factor": {
+  "mis": [
+   {
+    "w": "Price is an important factor for choose a phone.",
+    "r": "Price is an important factor in choosing a phone.",
+    "why": "Use factor in + -ing or a noun; for cannot be followed by a bare verb."
+   },
+   {
+    "w": "There are many factor that affect sleep.",
+    "r": "There are many factors that affect sleep.",
+    "why": "Factor is countable, so many needs the plural factors."
+   }
+  ],
+  "u": "A factor is one of several things that together produce a result, so the word implies there are others: cost was one factor, but timing mattered more. It is common in analytical writing with adjectives like key, major, decisive or contributing, and in fixed terms such as risk factor. Unlike cause, factor does not claim to be the whole reason; it only shares in it."
+ },
+ "factual": {
+  "mis": [
+   {
+    "w": "The report is completely factually.",
+    "r": "The report is completely factual.",
+    "why": "After be you need the adjective factual; factually is an adverb."
+   },
+   {
+    "w": "He gave a factual of the accident.",
+    "r": "He gave a factual account of the accident.",
+    "why": "Factual is an adjective and needs a noun such as account or report after it."
+   }
+  ],
+  "u": "Factual describes content that deals with facts rather than opinion or imagination: a factual report, factual information. A factual error is a mistake about facts, which is why careful editors check factual accuracy. Compare true, which judges whether something is correct, and objective, which judges the writer's attitude. The word is neutral in tone and fits news, reports, essays and legal statements."
+ },
+ "fibre": {
+  "mis": [
+   {
+    "w": "The fabric is made from a natural fibres.",
+    "r": "The fabric is made from natural fibres.",
+    "why": "Do not use a with a plural noun; natural fibres needs no article here."
+   },
+   {
+    "w": "The carpet is made by wool fibre.",
+    "r": "The carpet is made of wool fibre.",
+    "why": "Use made of or made from for materials; made by names the maker."
+   }
+  ],
+  "u": "Fibre is the British spelling; American English writes fiber with the same meaning. As a material, it is countable for single strands (the fibres of a rope) and uncountable for the substance (cotton fibre, glass fibre). Thread is spun from many fibres, so a fibre is the smaller, rawer unit. Clothing labels often state fibre content, such as 80% wool and 20% nylon."
+ },
+ "generator": {
+  "mis": [
+   {
+    "w": "We opened the generator when the power went out.",
+    "r": "We started the generator when the power went out.",
+    "why": "Machines are started or turned on, not opened."
+   },
+   {
+    "w": "The generator makes electric.",
+    "r": "The generator makes electricity.",
+    "why": "Electric is an adjective; the noun for the energy is electricity."
+   }
+  ],
+  "u": "A generator turns motion, usually from a fuel engine, into electricity. In daily life it often means a backup machine used during power cuts, so sentences like the generator kicked in are common. Dynamo is an older word, often for a small device, while an alternator is the generating part inside a car. In technical contexts, a generator can be enormous, as in a power station."
+ },
+ "habitual": {
+  "mis": [
+   {
+    "w": "He is a habitually smoker.",
+    "r": "He is a habitual smoker.",
+    "why": "Before a noun use the adjective habitual, not the adverb habitually."
+   },
+   {
+    "w": "Running is my habitual every morning.",
+    "r": "Running is my habit every morning.",
+    "why": "Habitual is an adjective; the noun meaning a regular practice is habit."
+   }
+  ],
+  "u": "Habitual means done so often that it has become a habit, and it usually goes before a noun: a habitual liar, his habitual silence. When it describes people, it often has a negative tone, especially in legal phrases such as habitual offender. Customary is more neutral and refers to social practice, while chronic suggests a long-lasting problem. In grammar, habitual past actions are often expressed with used to or would."
+ },
+ "hardware": {
+  "mis": [
+   {
+    "w": "I bought two new hardwares for my PC.",
+    "r": "I bought two new pieces of hardware for my PC.",
+    "why": "Hardware is uncountable, so use pieces of hardware or name the items."
+   },
+   {
+    "w": "Windows is my favourite hardware.",
+    "r": "Windows is my favourite software.",
+    "why": "Hardware means physical equipment; programs such as Windows are software."
+   }
+  ],
+  "u": "Hardware is always uncountable. In computing it means the physical parts you can touch, such as the screen, chips and cables, in contrast to the software that runs on them. In shops it refers to tools, nails, locks and building supplies, so a hardware store sells these goods; British speakers may call this ironmongery. A hardware upgrade means replacing or adding physical parts."
+ },
+ "hygiene": {
+  "mis": [
+   {
+    "w": "Please keep a good hygiene in the kitchen.",
+    "r": "Please keep good hygiene in the kitchen.",
+    "why": "Hygiene is uncountable, so it does not take a."
+   },
+   {
+    "w": "Washing your hands is very hygiene.",
+    "r": "Washing your hands is very hygienic.",
+    "why": "After be you need the adjective hygienic; hygiene is a noun."
+   }
+  ],
+  "u": "Hygiene refers to habits and conditions that stop germs from spreading, so it is linked to health more than to appearance. Cleanliness simply means being clean, while sanitation usually refers to public systems like drains and waste removal. Use hygiene with personal, oral or food to name the area concerned. The adjective is hygienic, and a place with poor hygiene is unhygienic."
+ },
+ "identification": {
+  "mis": [
+   {
+    "w": "Please show me your identify.",
+    "r": "Please show me your identification.",
+    "why": "Identify is a verb; the noun for the document is identification (or ID)."
+   },
+   {
+    "w": "I forgot my identifications at home.",
+    "r": "I forgot my identification at home.",
+    "why": "In this sense identification is usually uncountable, so it has no plural."
+   }
+  ],
+  "u": "In this sense identification is a formal word for documents that prove who you are, such as a passport or driving licence. In speech people usually shorten it to ID. It is normally uncountable: bring some identification, two forms of identification. Officials, banks and airports use it in instructions. An identity card names one specific document, while identification covers any accepted proof."
+ },
+ "image": {
+  "mis": [
+   {
+    "w": "The company wants to change its imagine.",
+    "r": "The company wants to change its image.",
+    "why": "Imagine is a verb meaning to form a picture in the mind; the noun is image."
+   },
+   {
+    "w": "She has a good image about her school.",
+    "r": "She has a good image of her school.",
+    "why": "Image takes of, not about, before the thing it shows or describes."
+   }
+  ],
+  "u": "Image covers two related ideas: a visual picture, such as an image on a screen, and the impression the public has of a person or organisation. In the second sense it pairs with verbs like improve, damage or protect. A reputation is built from actions over time, while an image can be shaped by marketing. Picture is the more everyday word for photos and drawings."
+ },
+ "inspector": {
+  "mis": [
+   {
+    "w": "The inspector inspected at the restaurant yesterday.",
+    "r": "The inspector inspected the restaurant yesterday.",
+    "why": "Inspect is transitive, so it takes a direct object without at."
+   },
+   {
+    "w": "My father works as inspection for the city.",
+    "r": "My father works as an inspector for the city.",
+    "why": "Inspection is the activity; the person who does it is an inspector, and a job after as needs an article."
+   }
+  ],
+  "u": "An inspector is an official whose job is to visit places and check that standards or laws are being followed. The field usually comes first: a fire inspector, a food safety inspector. In Britain, ticket inspectors check passengers' tickets on trains. An auditor is narrower and deals with financial records, while an examiner often marks tests. An inspector's visit can lead to a report, a fine or closure."
+ },
+ "inspiration": {
+  "mis": [
+   {
+    "w": "This book gave me many inspirations.",
+    "r": "This book gave me a lot of inspiration.",
+    "why": "In this sense inspiration is mostly uncountable, so use a lot of rather than a plural."
+   },
+   {
+    "w": "She took inspiration of nature for her designs.",
+    "r": "She took inspiration from nature for her designs.",
+    "why": "People draw or take inspiration from a source, not of it."
+   }
+  ],
+  "u": "Inspiration is the spark that gives you a new idea or the desire to create something. It is usually uncountable, though a person can be an inspiration to others. Motivation is about the reason to keep working, while inspiration is about the original idea or feeling that starts the work. The phrase the inspiration behind introduces where a song, book or design came from."
+ },
+ "installation": {
+  "mis": [
+   {
+    "w": "The installment of solar panels took two days.",
+    "r": "The installation of solar panels took two days.",
+    "why": "An installment is a part payment; installation is the act of putting equipment in place."
+   },
+   {
+    "w": "I did the installation the printer myself.",
+    "r": "I did the installation of the printer myself.",
+    "why": "Installation is a noun, so it needs of before the thing being installed."
+   }
+  ],
+  "u": "Installation names the process of fitting equipment or putting software onto a device, and it is common in manuals, quotes and receipts. It can be uncountable (installation is free) or countable for a single job. In everyday speech people often prefer the verb: we installed it yesterday. Fitting is more British and physical, as with kitchens, while setup suggests configuring something once it is in place."
+ },
+ "intonation": {
+  "mis": [
+   {
+    "w": "He has a strong intonation from Texas.",
+    "r": "He has a strong accent from Texas.",
+    "why": "The way people from a region pronounce words is an accent; intonation is only the rise and fall of the voice."
+   },
+   {
+    "w": "You should intonation the question upward.",
+    "r": "You should use rising intonation for the question.",
+    "why": "Intonation is a noun, not a verb; the verb intone exists but means to speak in a chanting way."
+   }
+  ],
+  "u": "Intonation is the melody of speech: how the voice rises and falls across a whole phrase. It signals questions, surprise, doubt or politeness, so the wrong intonation can sound rude even when the words are correct. Do not confuse it with stress, which is the force on one syllable, or with accent, which describes regional pronunciation. Pitch is the technical term for how high or low a single sound is."
+ },
+ "irregular": {
+  "mis": [
+   {
+    "w": "She works irregular.",
+    "r": "She works irregularly.",
+    "why": "To describe how someone works, use the adverb irregularly."
+   },
+   {
+    "w": "This verb is unregular.",
+    "r": "This verb is irregular.",
+    "why": "The negative prefix for regular is ir-, so the word is irregular."
+   }
+  ],
+  "u": "Irregular can describe timing with no fixed pattern (irregular meals, an irregular heartbeat) or something that breaks a usual rule (an irregular verb). In formal or official language it may hint at wrongdoing, as in irregular payments. Erratic suggests unpredictable behaviour, while uneven usually describes surfaces or quality. Note the double r: the prefix ir- comes before words starting with r."
+ },
+ "lobby": {
+  "mis": [
+   {
+    "w": "Let's meet at lobby at nine.",
+    "r": "Let's meet in the lobby at nine.",
+    "why": "Lobby needs the article the, and we usually say in the lobby."
+   },
+   {
+    "w": "I'll wait you in the lobby.",
+    "r": "I'll wait for you in the lobby.",
+    "why": "Wait needs for before the person you are waiting for."
+   }
+  ],
+  "u": "A lobby is the open area just inside the main entrance of a hotel, office block or theatre, where people wait, meet or check in. Foyer is common for theatres and sounds slightly more formal; reception usually means the desk itself rather than the whole space. In American English lobby is the everyday word, and meeting someone in the lobby is a standard arrangement."
+ },
+ "logo": {
+  "mis": [
+   {
+    "w": "The shirt has the logo of Nike company.",
+    "r": "The shirt has the Nike logo.",
+    "why": "English usually puts the brand name before logo instead of using of ... company."
+   },
+   {
+    "w": "They printed their logos on each cups.",
+    "r": "They printed their logo on each cup.",
+    "why": "Each takes a singular noun, and one company usually has a single logo."
+   }
+  ],
+  "u": "A logo is a visual mark, often a small image with or without letters, that makes a company or product easy to recognise. Designers speak of creating, refreshing or redesigning a logo. A trademark is the legally registered sign, while an emblem has a more traditional or official feel, such as a national emblem. The plural is simply logos."
+ },
+ "mentor": {
+  "mis": [
+   {
+    "w": "I want to find a mentoring.",
+    "r": "I want to find a mentor.",
+    "why": "Mentoring is the activity; the person is a mentor."
+   },
+   {
+    "w": "He is my mentee and gives me advice.",
+    "r": "He is my mentor and gives me advice.",
+    "why": "The mentor gives guidance; the mentee is the person who receives it."
+   }
+  ],
+  "u": "A mentor is a trusted, more experienced person who guides someone over a long period, often in a career or course of study. The relationship is personal and usually voluntary, unlike that with a teacher, who follows a syllabus, or a coach, who trains specific skills. Say a mentor to someone or someone's mentor. Many companies now run formal schemes that pair new staff with mentors."
+ },
+ "mineral": {
+  "mis": [
+   {
+    "w": "The region is rich of minerals.",
+    "r": "The region is rich in minerals.",
+    "why": "The phrase is rich in, not rich of."
+   },
+   {
+    "w": "I'd like a bottle of mineral.",
+    "r": "I'd like a bottle of mineral water.",
+    "why": "Mineral on its own means the substance; the drink is mineral water."
+   }
+  ],
+  "u": "A mineral is a solid substance formed naturally in the earth, such as quartz, salt or iron ore. Geologists use the word precisely, but in everyday talk it also appears in phrases like mineral water. Ore is rock from which a useful mineral, usually a metal, can be extracted. Countries with large mineral resources often build their economies on mining and exports."
+ },
+ "modification": {
+  "mis": [
+   {
+    "w": "We did several modifications to the car.",
+    "r": "We made several modifications to the car.",
+    "why": "Modification goes with make, not do."
+   },
+   {
+    "w": "The plan needs a modification on the budget.",
+    "r": "The plan needs a modification to the budget.",
+    "why": "The preposition after modification is to, not on."
+   }
+  ],
+  "u": "Modification usually means a limited change that improves or adapts something without replacing it, such as a modification to a law, a machine or a recipe. It sounds more formal and technical than change and is frequent in engineering and policy documents. Alteration is close but often refers to clothing or buildings. The verb modify is common too: the design was modified twice."
+ },
+ "monarch": {
+  "mis": [
+   {
+    "w": "The monarchy visited the city.",
+    "r": "The monarch visited the city.",
+    "why": "The monarchy is the system or institution; the person is the monarch."
+   },
+   {
+    "w": "She was monarch longest in British history.",
+    "r": "She was the longest-reigning monarch in British history.",
+    "why": "A superlative needs the and comes before the noun."
+   }
+  ],
+  "u": "Monarch is a gender-neutral word for a king, queen, emperor or similar ruler who usually inherits the position. Today it often appears in discussions of constitutional monarchies, where the monarch has a mostly ceremonial role. It is more formal than king or queen and is useful when the ruler's sex does not matter. Sovereign is even more formal and stresses supreme authority."
+ },
+ "monument": {
+  "mis": [
+   {
+    "w": "They built a monument for the soldiers.",
+    "r": "They built a monument to the soldiers.",
+    "why": "A monument honours someone, and the usual preposition is to."
+   },
+   {
+    "w": "The pyramids are monumental of Egypt.",
+    "r": "The pyramids are monuments of Egypt.",
+    "why": "Monumental is an adjective meaning very large; the noun is monument."
+   }
+  ],
+  "u": "A monument is built to keep the memory of a person or event alive, so it usually stands in a public place: a statue, column, arch or tomb. Say a monument to someone. Memorial is very close but often suggests mourning, as in a war memorial. In wider use, monument also describes very old protected buildings and sites, such as an ancient monument."
+ },
+ "nomination": {
+  "mis": [
+   {
+    "w": "She got a nomination to best actress.",
+    "r": "She got a nomination for best actress.",
+    "why": "Nomination for introduces the award or post."
+   },
+   {
+    "w": "The committee nominationed three candidates.",
+    "r": "The committee nominated three candidates.",
+    "why": "Nomination is a noun; the verb is nominate."
+   }
+  ],
+  "u": "A nomination is the formal act of putting someone forward for a job, election or prize, and also the resulting status: three nominations, an Oscar nomination. Being nominated does not mean winning; it only means being on the shortlist. The person chosen is a nominee. Proposal is more general, while candidacy describes the state of running for a position."
+ },
+ "normal": {
+  "mis": [
+   {
+    "w": "Things are back to the normal.",
+    "r": "Things are back to normal.",
+    "why": "In this fixed phrase normal acts as a noun without the."
+   },
+   {
+    "w": "He speaks normal, not loudly.",
+    "r": "He speaks normally, not loudly.",
+    "why": "Use the adverb normally to describe the way someone does something."
+   }
+  ],
+  "u": "Normal describes what is typical or expected, often in contrast to something worrying: a normal temperature, perfectly normal behaviour. In conversation it reassures: don't worry, that's normal. Usual stresses what happens most often for a particular person, while ordinary suggests nothing special. Be careful when calling people not normal, which can sound offensive; different or unusual is kinder."
+ },
+ "occupant": {
+  "mis": [
+   {
+    "w": "The occupants of the house is away.",
+    "r": "The occupants of the house are away.",
+    "why": "The subject is plural occupants, so use are."
+   },
+   {
+    "w": "The occupation of the flat moved out.",
+    "r": "The occupant of the flat moved out.",
+    "why": "Occupation means a job or the act of occupying; the person is the occupant."
+   }
+  ],
+  "u": "Occupant is a formal, neutral word for whoever is in a place at a given time, so it appears in leases, police reports and safety notices. Letters addressed to The Occupant are sent when the person's name is unknown. Resident suggests living somewhere long-term, and tenant means someone who pays rent. Occupant itself says nothing about ownership or how long someone stays."
+ },
+ "option": {
+  "mis": [
+   {
+    "w": "I had no option except accept the offer.",
+    "r": "I had no option but to accept the offer.",
+    "why": "The fixed pattern is have no option but to + verb."
+   },
+   {
+    "w": "Students can option for online classes.",
+    "r": "Students can opt for online classes.",
+    "why": "Option is a noun; the related verb is opt."
+   }
+  ],
+  "u": "An option is one of the possibilities you can choose from, and it often appears in official or practical contexts: payment options, the default option. Choice can mean the act of choosing as well as the thing chosen, while option focuses on what is available. Use the option of + noun or -ing, or the option to + verb. Keep your options open means avoid deciding too soon."
+ },
+ "patent": {
+  "mis": [
+   {
+    "w": "She has a patent of a new battery.",
+    "r": "She has a patent on a new battery.",
+    "why": "People hold a patent on or for an invention, not of."
+   },
+   {
+    "w": "The company bought the copyright for the new engine.",
+    "r": "The company bought the patent for the new engine.",
+    "why": "Inventions are protected by patents; copyright protects creative works such as books and music."
+   }
+  ],
+  "u": "A patent gives an inventor the legal right to stop others from making, using or selling an invention for a set number of years. Companies file or apply for patents, and a patent can expire or be infringed. It differs from copyright, which covers creative works, and from a trademark, which covers brand names and logos. In American English the first vowel usually sounds as in cat."
+ },
+ "petition": {
+  "mis": [
+   {
+    "w": "Over 5,000 people signed on the petition.",
+    "r": "Over 5,000 people signed the petition.",
+    "why": "Sign is transitive here, so no on is needed."
+   },
+   {
+    "w": "They started a petition for stop the factory.",
+    "r": "They started a petition to stop the factory.",
+    "why": "Use to + verb for the purpose; for needs a noun or -ing."
+   }
+  ],
+  "u": "A petition is a written request, usually to an authority such as a government or school, supported by many signatures. People start, launch, sign and deliver petitions, and today most are online. A petition against something opposes it, while one calling for something demands it. Compared with request, petition stresses collective public pressure rather than one person asking."
+ },
+ "plausible": {
+  "mis": [
+   {
+    "w": "His story sounds plausibly.",
+    "r": "His story sounds plausible.",
+    "why": "After linking verbs like sound or seem, use the adjective, not the adverb."
+   },
+   {
+    "w": "Rain is plausible tomorrow.",
+    "r": "Rain is likely tomorrow.",
+    "why": "Plausible means believable as an explanation or claim, not likely to happen."
+   }
+  ],
+  "u": "Plausible describes an explanation, story or argument that seems reasonable and could well be true. It often carries a slight note of caution: a plausible excuse may still be a lie. This makes it different from probable, which estimates likelihood, and from credible, which focuses on whether a person or source deserves trust. The opposite is implausible."
+ },
+ "probable": {
+  "mis": [
+   {
+    "w": "It is probable to rain this afternoon.",
+    "r": "It is likely to rain this afternoon.",
+    "why": "Probable cannot be followed by to + verb; use likely, or it is probable that it will rain."
+   },
+   {
+    "w": "He will probable arrive late.",
+    "r": "He will probably arrive late.",
+    "why": "To modify a verb, use the adverb probably."
+   }
+  ],
+  "u": "Probable means more likely than not, so it is stronger than possible but weaker than certain. It is more formal than likely and common in legal, medical and news contexts: the probable cause of death. Grammatically, use it is probable that + clause; unlike likely, it does not take a personal subject with to. In conversation, the adverb probably is far more frequent."
+ },
+ "prominent": {
+  "mis": [
+   {
+    "w": "He is prominent for his research.",
+    "r": "He is well known for his research.",
+    "why": "Prominent is not normally followed by for; use well known for, or prominent in a field."
+   },
+   {
+    "w": "The sign was placed in a prominence position.",
+    "r": "The sign was placed in a prominent position.",
+    "why": "Prominence is the noun; before position you need the adjective prominent."
+   }
+  ],
+  "u": "Prominent has two related senses: important and widely known (a prominent lawyer), or easy to notice because it stands out physically (a prominent nose, a prominent position on the page). For people it suggests public visibility rather than greatness; eminent is more respectful and academic. Conspicuous also means easy to see, but it can imply that something attracts unwanted attention."
+ },
+ "puzzle": {
+  "mis": [
+   {
+    "w": "I like to play puzzles on Sundays.",
+    "r": "I like to do puzzles on Sundays.",
+    "why": "In English you usually do, solve or complete a puzzle, not play it."
+   },
+   {
+    "w": "I am puzzle about his answer.",
+    "r": "I am puzzled about his answer.",
+    "why": "To describe how someone feels, use the adjective puzzled."
+   }
+  ],
+  "u": "A puzzle can be a game made for fun, like a jigsaw or crossword, or a real problem that is hard to understand: the cause of the illness remains a puzzle. A riddle is a question with a clever trick answer, while an enigma is a mysterious person or thing. The phrase the missing piece of the puzzle means the last fact needed to understand something."
+ },
+ "questionnaire": {
+  "mis": [
+   {
+    "w": "Please fill the questionnaire.",
+    "r": "Please fill out the questionnaire.",
+    "why": "Use fill out or fill in for forms; fill alone means put something inside a container."
+   },
+   {
+    "w": "Please return the questionaire by Friday.",
+    "r": "Please return the questionnaire by Friday.",
+    "why": "The word is spelled with a double n."
+   }
+  ],
+  "u": "A questionnaire is the set of printed or online questions itself, while a survey is the wider study that may use one. Researchers design, send out and analyse questionnaires; participants complete or fill them out. The word is fairly formal, so in casual talk people may simply say a form. Remember the double n, which comes from the French spelling."
+ },
+ "region": {
+  "mis": [
+   {
+    "w": "She comes from north region of Vietnam.",
+    "r": "She comes from the northern region of Vietnam.",
+    "why": "Use the article the and the adjective northern before region."
+   },
+   {
+    "w": "The price was in the region from $500.",
+    "r": "The price was in the region of $500.",
+    "why": "The idiom meaning about is in the region of."
+   }
+  ],
+  "u": "Region is a larger and often more formal unit than area, used for parts of a country or the world with shared features: the Arctic region, a wine-growing region. District usually has official borders inside a city or county. In the region of is a set phrase meaning approximately, as in costs in the region of a million dollars. The adjective is regional."
+ },
+ "serial": {
+  "mis": [
+   {
+    "w": "Please write the serie number on the form.",
+    "r": "Please write the serial number on the form.",
+    "why": "The adjective is serial; serie is not an English word, and series is the noun."
+   },
+   {
+    "w": "Check the cereal number on the device.",
+    "r": "Check the serial number on the device.",
+    "why": "Cereal is breakfast food; it only sounds the same as serial."
+   }
+  ],
+  "u": "Serial describes things that happen or are arranged one after another in a series. It mostly appears before nouns: a serial number identifies one item in a production run, and a serial offender commits the same crime repeatedly. Serial entrepreneur, a person who starts business after business, shows a more positive use. Consecutive stresses an unbroken order, such as three consecutive days."
+ },
+ "signature": {
+  "mis": [
+   {
+    "w": "Please put your sign at the bottom.",
+    "r": "Please put your signature at the bottom.",
+    "why": "As a noun, sign means a notice or symbol; the name you write is a signature."
+   },
+   {
+    "w": "Can I have your signature on my poster? I'm a big fan!",
+    "r": "Can I have your autograph on my poster? I'm a big fan!",
+    "why": "A famous person's name written for a fan is an autograph; signature is used for documents."
+   }
+  ],
+  "u": "A signature is your name written in your personal style to show that you agree to or approve a document. You sign a contract and put your signature on it; forging someone's signature is a crime. Autograph is the word for a celebrity's signature collected as a souvenir. Online, an electronic signature has the same legal value as a handwritten one in many countries."
+ },
+ "source": {
+  "mis": [
+   {
+    "w": "Vegetables are a good source for vitamins.",
+    "r": "Vegetables are a good source of vitamins.",
+    "why": "Source is followed by of before what it provides."
+   },
+   {
+    "w": "The resource of the river is in the mountains.",
+    "r": "The source of the river is in the mountains.",
+    "why": "The starting point of a river is its source; resources are useful supplies like oil or money."
+   }
+  ],
+  "u": "Source names where something starts or comes from, whether a river, an energy supply or a piece of information. Journalists protect their sources, and students must cite sources in essays. Origin stresses the beginning in history, while supply focuses on the amount available. A reliable or trusted source is one you can believe; anonymous sources are common in news reporting."
+ },
+ "structure": {
+  "mis": [
+   {
+    "w": "The structure of this essay are clear.",
+    "r": "The structure of this essay is clear.",
+    "why": "The subject is structure, which is singular, so use is."
+   },
+   {
+    "w": "My essay has no structural.",
+    "r": "My essay has no structure.",
+    "why": "Structural is an adjective; after no you need the noun structure."
+   }
+  ],
+  "u": "Structure refers to how the parts of something are arranged and connected, whether in a sentence, an organisation, a molecule or a building. Teachers often comment on the structure of an essay, meaning its order and logic. Framework suggests a basic supporting outline still to be filled in, while organisation stresses how parts are coordinated. The adjective is structural."
+ },
+ "superior": {
+  "mis": [
+   {
+    "w": "This model is superior than the old one.",
+    "r": "This model is superior to the old one.",
+    "why": "Superior is followed by to, not than."
+   },
+   {
+    "w": "This phone is more superior to that one.",
+    "r": "This phone is superior to that one.",
+    "why": "Superior already expresses comparison, so do not add more."
+   }
+  ],
+  "u": "Superior means better in quality or higher in rank, and it already contains the idea of comparison, so it takes to rather than than. It is formal and common in advertising (superior comfort) and in military or work contexts (a superior officer). To intensify it, use far or vastly rather than very much more. Its opposite is inferior, which follows the same grammar."
+ },
+ "supervisor": {
+  "mis": [
+   {
+    "w": "I need to ask permission to my supervisor.",
+    "r": "I need to ask my supervisor for permission.",
+    "why": "The pattern is ask someone for something."
+   },
+   {
+    "w": "She supervisors twenty workers.",
+    "r": "She supervises twenty workers.",
+    "why": "Supervisor is the person; the verb is supervise."
+   }
+  ],
+  "u": "A supervisor directly oversees the daily work of a group of people, often in shops, factories or call centres, and usually ranks below a manager. In universities, a supervisor guides a student's research project or thesis. Foreman is older and used for manual teams on building sites; boss is informal and can mean anyone above you. Employees report to their supervisor."
+ },
+ "terminal": {
+  "mis": [
+   {
+    "w": "We arrived to the terminal early.",
+    "r": "We arrived at the terminal early.",
+    "why": "Arrive takes at for a building or point, never to."
+   },
+   {
+    "w": "The bus stops at the terminate.",
+    "r": "The bus stops at the terminal.",
+    "why": "Terminate is a verb meaning to end; the place is a terminal."
+   }
+  ],
+  "u": "A terminal is a large building where passengers begin or end a journey and transfer between services, especially at airports, ports and bus stations. Big airports number their terminals, so travellers check which terminal their flight uses. Terminus stresses the end of a line, often for trains or buses, while a depot is usually where vehicles are kept. Freight terminals handle goods rather than people."
+ },
+ "torture": {
+  "mis": [
+   {
+    "w": "He confessed under the torture.",
+    "r": "He confessed under torture.",
+    "why": "The fixed phrase under torture has no article."
+   },
+   {
+    "w": "International law forbids to torture prisoners.",
+    "r": "International law forbids the torture of prisoners.",
+    "why": "Forbid takes a noun or -ing here, so use the torture of prisoners."
+   }
+  ],
+  "u": "Torture is the deliberate infliction of severe pain, usually by officials, to force a confession or information or to punish. It is banned under international law, and reports often mention victims of torture or methods of torture. As a noun it is normally uncountable. Torment is more literary and can describe long mental suffering, while abuse is a much broader term for harmful treatment."
+ },
+ "trainee": {
+  "mis": [
+   {
+    "w": "She is a trainer at the bank and is still learning.",
+    "r": "She is a trainee at the bank and is still learning.",
+    "why": "A trainee receives training; a trainer gives it."
+   },
+   {
+    "w": "Five new trainee joined us today.",
+    "r": "Five new trainees joined us today.",
+    "why": "After a number like five, the countable noun trainee must be plural."
+   }
+  ],
+  "u": "A trainee is someone being taught the skills of a specific job, usually while employed and paid, often in a structured scheme. It works well before another noun: trainee teacher, trainee pilot. An apprentice learns a trade over years, often for a qualification, while an intern is usually a student on a short placement. The -ee ending marks the person receiving the action, as in employee."
+ },
+ "transmission": {
+  "mis": [
+   {
+    "w": "My car has an automatic transmit.",
+    "r": "My car has an automatic transmission.",
+    "why": "Transmit is a verb; the gearbox system is a transmission."
+   },
+   {
+    "w": "There was a problem with the data transmissions speed.",
+    "r": "There was a problem with the data transmission speed.",
+    "why": "When a noun modifies another noun, it usually stays singular."
+   }
+  ],
+  "u": "Transmission has two main senses: sending signals or data from one place to another, and the part of a vehicle that passes power from the engine to the wheels. Context decides which is meant: data transmission versus a car with a manual transmission. British drivers often say gearbox for the second sense. Broadcast is narrower, used for radio and television programmes sent to the public."
+ },
+ "transport": {
+  "mis": [
+   {
+    "w": "There are many transports in the city.",
+    "r": "There are many types of transport in the city.",
+    "why": "Transport is uncountable in this sense, so count it with types or means."
+   },
+   {
+    "w": "I prefer travelling by the public transport.",
+    "r": "I prefer travelling by public transport.",
+    "why": "After by, means of travel take no article."
+   }
+  ],
+  "u": "Transport is the usual British word for the system or business of moving people and goods, while American English prefers transportation. It is normally uncountable: public transport, good transport links. When counting, say a means or mode of transport. Haulage refers only to moving goods, usually by road, and transit is common in American English for city buses and trains."
+ },
+ "tropical": {
+  "mis": [
+   {
+    "w": "Vietnam has a tropic climate.",
+    "r": "Vietnam has a tropical climate.",
+    "why": "Tropic is a noun; before climate you need the adjective tropical."
+   },
+   {
+    "w": "Mangoes grow well in tropical.",
+    "r": "Mangoes grow well in the tropics.",
+    "why": "Tropical is an adjective and needs a noun; otherwise say in the tropics."
+   }
+  ],
+  "u": "Tropical relates to the zone between the Tropic of Cancer and the Tropic of Capricorn, where it is hot all year and often very wet. It describes climate, plants, animals, weather and diseases typical of that zone. As a classifying adjective it is rarely used with very. Equatorial is narrower, meaning right at the equator, and humid or sultry only describe the air, not the place."
+ },
+ "tunnel": {
+  "mis": [
+   {
+    "w": "The train went across the tunnel.",
+    "r": "The train went through the tunnel.",
+    "why": "For movement inside an enclosed space from one end to the other, use through."
+   },
+   {
+    "w": "They digged a tunnel under the wall.",
+    "r": "They dug a tunnel under the wall.",
+    "why": "The past tense of dig is irregular: dug."
+   }
+  ],
+  "u": "A tunnel is an enclosed passage built underground, through a hill or under water, for roads, railways or pipes. Vehicles go through a tunnel, and workers dig or bore it. An underpass is a short road or path under another road, and in British English a subway is a pedestrian underpass. The image of light at the end of the tunnel means hope after a long difficulty."
+ },
+ "urgent": {
+  "mis": [
+   {
+    "w": "This is very urgency.",
+    "r": "This is very urgent.",
+    "why": "Urgency is the noun; after be you need the adjective urgent."
+   },
+   {
+    "w": "I have an urgent to tell you.",
+    "r": "I have something urgent to tell you.",
+    "why": "Urgent is an adjective, so it needs a noun or a pronoun such as something."
+   }
+  ],
+  "u": "Urgent describes something that must be dealt with immediately because delay could cause harm. Emails marked urgent signal priority, and doctors talk about urgent care for problems that are serious but not emergencies. Pressing is slightly more formal and often describes problems or concerns, while critical implies that the outcome depends heavily on the action. The noun is urgency, as in a matter of urgency."
+ }
+}
