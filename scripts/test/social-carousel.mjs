@@ -192,6 +192,13 @@ ok(reels().length === 1 && !feeds().length && !MG.calls.some(c => c.p === '12345
   const chs = sql.prepare('SELECT DISTINCT channel_id AS c FROM dist_social WHERE clip = ?').all(CID).map(x => x.c), rch = sql.prepare('SELECT DISTINCT channel_id AS c FROM dist_social WHERE clip = ?').all(PLAIN.id).map(x => x.c);
   ok(chs.length > 0 && chs.every(c => /^gc-(facebook_page|instagram)-/.test(c)), `plan_run: carousel chỉ FB/IG (${chs})`);
   ok(rch.includes('gc-tiktok-9'), `tập thường vẫn được xếp TikTok như cũ (${rch})`);
+  // 03/12 chống reup YouTube: clip đã lên một kênh YouTube (yt_queue có video_id) → không xếp thêm kênh GrabCast YouTube; clip chưa lên YouTube vẫn được xếp
+  ext.run('gc-youtube-25', 'youtube', '25', 'Lexkite English', 'ok', now); ext.run('gc-youtube-26', 'youtube', '26', 'Lexkite app', 'ok', now);
+  sql.prepare("UPDATE yt_queue SET channel_id = 'UCen', video_id = 'kGBZ2WISKwM', status = 'done' WHERE clip = ?").run(PLAIN.id);
+  sql.exec('DELETE FROM dist_social; DELETE FROM yt_plan'); const pr = await D.DIST.plan_run(DB, {}, ENV);
+  const ytOf = id => sql.prepare("SELECT channel_id AS c FROM dist_social WHERE clip = ? AND platform = 'youtube'").all(id).map(x => x.c);
+  ok(!ytOf(PLAIN.id).length && pr.skipped.some(x => x.id === PLAIN.id && x.why === 'yt-reup') && sql.prepare("SELECT COUNT(*) n FROM dist_social WHERE clip = ? AND platform = 'tiktok'").get(PLAIN.id).n === 1, `plan_run: clip đã có trên YouTube → không reup sang kênh YouTube GrabCast, TikTok vẫn xếp (${ytOf(PLAIN.id)})`);
+  ok(sql.prepare("SELECT clip, COUNT(DISTINCT channel_id) n FROM dist_social WHERE platform = 'youtube' GROUP BY clip HAVING n > 1").all().length === 0, 'mỗi clip ≤ 1 kênh YouTube');
 }
 
 // 2i) CHỐNG TRÙNG khi lượt chết giữa chừng (như onStart của fbReel): id ảnh/container lưu ngay vào soc_lock.parts; lượt sau dùng lại và tra bài có sẵn trước khi gọi feed

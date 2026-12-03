@@ -29,6 +29,13 @@ export async function uploadTwoCopies(file, { name, folder, mimeType = 'applicat
   if (distinctDrives({ copies }) < 2) throw Object.assign(new Error(`${name}: chỉ ${distinctDrives({ copies })}/2 Drive`), { code: 'short-copies' });
   return copies;
 }
+/** Giữ theo tầng (thuần): `daily` mục mới nhất + mục MỚI NHẤT của mỗi tuần ISO cho `weekly` tuần gần nhất (mảng mới → cũ).
+ *  → mảng đã xếp lại: [giữ…, bỏ…] + số mục giữ, để gọi pruneOld(order, kept). d1-backup hằng ngày: 14 ngày + 8 tuần. */
+export function tiered(items, { daily = 14, weekly = 8 } = {}) {
+  const keep = new Set(items.slice(0, daily)), weeks = new Set();
+  for (const x of items) { const w = x.week || isoWeek(new Date(x.at)); if (weeks.has(w)) continue; if (weeks.size >= weekly) break; weeks.add(w); keep.add(x); }
+  const kept = items.filter(x => keep.has(x)); return { order: [...kept, ...items.filter(x => !keep.has(x))], kept: kept.length };
+}
 /** Giữ `keep` mục mới nhất (mảng đã xếp mới → cũ); phần cũ: retire bản Drive (vào thùng rác Drive, không xoá cứng). → mục bị bỏ. Chỉ retire sha không còn được mục giữ lại dùng. */
 export async function pruneOld(items, keep, retire = true) {
   const kept = items.slice(0, keep), drop = items.slice(keep), live = new Set(kept.map(x => x.sha256));
