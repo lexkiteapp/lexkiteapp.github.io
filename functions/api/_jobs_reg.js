@@ -138,6 +138,20 @@ export const REG = {
    "lease": false
   },
   {
+   "id": "blog-listen",
+   "workflow": "blog-listen.yml",
+   "cron": [
+    "23 */6 * * *"
+   ],
+   "priority": "render",
+   "resources": [
+    "gh_minutes"
+   ],
+   "minutes": 5,
+   "est": {},
+   "lease": false
+  },
+  {
    "id": "blog-publish",
    "workflow": "blog-publish.yml",
    "cron": [

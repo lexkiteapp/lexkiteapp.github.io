@@ -1,71 +1,105 @@
 # 🎧 "Nghe bài viết" (blog) – dựng tiếng Kokoro trên CI (không chạy trên máy cá nhân), phát hành, rồi kiểm trên 3 máy thật của Playwright.
-# Thử nghiệm 3/12: 3 bài tiếng Anh (scripts/blog-listen/lib.mjs PILOT). Đặc tả + bàn giao: docs/specs/blog-listen.md.
-#  render: build blog → Kokoro-82M (Apache-2.0, một giọng) từng câu → một tệp .m4a/bài → GitHub Release "listen-<lang>" (0 byte trong site)
-#          + mốc câu content/blog/listen/<lang>/<slug>.json → main (scripts/ci/push-main.sh). Băm nội dung: bài không đổi chữ → bỏ qua.
-#  e2e:    build lại blog CÓ nút nghe → WebKit desktop, iPhone 13, Pixel 7 phát tệp thật từ Release: có tiếng, tua 60 %, lần phát đầu < 1,5 s, 0 lỗi console.
+# Đặc tả: docs/specs/blog-listen.md. MỌI bài đã đăng (publishAt ≤ giờ chạy); bài hẹn giờ tự dựng ở lượt cron sau khi đăng.
+#  plan:    build blog → bài chưa có tiếng / chữ đã đổi (băm) → chia ≤8 shard, luôn chừa ≥16 runner cho PR (scripts/blog-listen/plan.mjs)
+#  render:  Kokoro-82M (Apache-2.0, một giọng) từng câu → một tệp .m4a/bài → tải ngay lên Release "listen-<lang>[-n]" (0 byte trong site)
+#  publish: mốc câu content/blog/listen/<lang>/<slug>.json → main (scripts/ci/push-main.sh); còn bài → tự gọi lượt kế
+#  e2e:     build lại blog CÓ nút nghe → WebKit desktop, iPhone 13, Pixel 7 phát tệp thật từ Release: có tiếng, tua 60 %, phát đầu < 1,5 s, 0 lỗi console.
 name: Nghe bài viết (blog)
 on:
   workflow_dispatch:
     inputs:
-      lang: { description: 'ngôn ngữ (thử nghiệm: en)', default: 'en' }
-      slugs: { description: 'slug cách nhau dấu phẩy; trống = danh sách PILOT', default: '' }
+      lang: { description: 'ngôn ngữ (en)', default: 'en' }
+      slugs: { description: 'slug cách nhau dấu phẩy; trống = mọi bài cần dựng', default: '' }
   push:
     branches: [main]
-    paths: ['scripts/blog-listen/**', '.github/workflows/blog-listen.yml']
+    paths: ['scripts/blog-listen/**', '.github/workflows/blog-listen.yml', 'content/blog/en/*.md']
+  schedule:
+    - cron: '23 */6 * * *'   # bài hẹn giờ vừa đăng; không còn gì → chỉ job plan (~2 phút)
 permissions: { contents: read }
-concurrency: { group: blog-listen, cancel-in-progress: false }
+concurrency: { group: "blog-listen-${{ inputs.lang || 'en' }}", cancel-in-progress: false }
+env: { LANG_: "${{ inputs.lang || 'en' }}", SLUGS: "${{ inputs.slugs || '' }}" }
 jobs:
-  render:
+  plan:
     runs-on: ubuntu-latest
-    timeout-minutes: 75
-    permissions: { contents: write }
-    env: { LANG_: "${{ inputs.lang || 'en' }}", SLUGS: "${{ inputs.slugs || '' }}" }
+    timeout-minutes: 15
+    permissions: { contents: write, actions: read }   # contents: tạo Release trước khi các shard tải lên
+    outputs: { shards: "${{ steps.p.outputs.shards }}", release: "${{ steps.p.outputs.release }}", todo: "${{ steps.p.outputs.todo }}" }
     steps:
-      - uses: actions/checkout@v4   # khoá deploy: ruleset main chặn GITHUB_TOKEN đẩy (scripts/test/bot-push-key.mjs)
-        with: { ssh-key: '${{ secrets.BOT_DEPLOY_KEY }}' }
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: bash scripts/ci/npm-retry.sh i --no-save --no-audit --no-fund jsdom@25.0.1
+        timeout-minutes: 6
+      - name: Build blog (đọc đúng chữ của trang)
+        run: |
+          [[ "$LANG_" =~ ^[a-z]{2}$ ]] && [[ "$SLUGS" =~ ^[a-z0-9,-]*$ ]] || { echo "::error::lang/slugs không hợp lệ"; exit 2; }
+          BLOG_OUT=.blog-dist node scripts/build-blog.mjs
+      - id: p
+        env: { GH_TOKEN: '${{ github.token }}', GITHUB_TOKEN: '${{ github.token }}' }
+        run: BLOG_OUT=.blog-dist node scripts/blog-listen/plan.mjs "$LANG_" "$SLUGS"
+  render:
+    needs: plan
+    if: needs.plan.outputs.shards != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    permissions: { contents: write }
+    strategy:
+      fail-fast: false
+      matrix: { include: "${{ fromJSON(needs.plan.outputs.shards) }}" }
+    steps:
+      - uses: actions/checkout@v4
       - uses: ./.github/actions/setup-ffmpeg
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - name: Cài kokoro-js + jsdom
         timeout-minutes: 10
         run: |
-          [[ "$LANG_" =~ ^[a-z]{2}$ ]] && [[ "$SLUGS" =~ ^[a-z0-9,-]*$ ]] || { echo "::error::lang/slugs không hợp lệ"; exit 2; }
           bash scripts/ci/npm-retry.sh i --no-save --no-audit --no-fund --prefix /tmp/kk kokoro-js@1
           bash scripts/ci/npm-retry.sh i --no-save --no-audit --no-fund jsdom@25.0.1
       - name: Đệm mô hình Kokoro (fp32 ~330 MB)
         uses: actions/cache@v4
         with: { path: /tmp/kk/node_modules/@huggingface/transformers/.cache, key: kokoro-82m-v1-fp32-listen }
-      - name: Build blog (đọc đúng chữ của trang)
+      - name: Build blog
         run: BLOG_OUT=.blog-dist node scripts/build-blog.mjs
-      - name: Dựng tiếng
-        run: NODE_PATH=/tmp/kk/node_modules BLOG_OUT=.blog-dist node scripts/blog-listen/render.mjs "$LANG_" "$SLUGS" --out .listen-out
-      - name: Phát hành Release "listen-${{ env.LANG_ }}" (thử lại có giãn cách)
-        env: { GH_TOKEN: '${{ github.token }}' }
-        run: |
-          ls .listen-out/*.m4a >/dev/null 2>&1 || { echo "không có tệp mới (chữ không đổi)"; exit 0; }
-          R="listen-$LANG_"
-          gh release view "$R" >/dev/null 2>&1 || gh release create "$R" --title "Listen audio ($LANG_)" --latest=false \
-            --notes "Tiếng 'Nghe bài viết' của blog ($LANG_), dựng bởi .github/workflows/blog-listen.yml (Kokoro-82M, Apache-2.0). Không sửa tay."
-          for f in .listen-out/*.m4a; do
-            for i in 1 2 3 4; do gh release upload "$R" "$f" --clobber && break; [ $i = 4 ] && exit 1; sleep $((i * 15)); done
-          done
-          ls -la .listen-out
+      - name: Dựng + tải lên Release
+        env: { GH_TOKEN: '${{ github.token }}', LIST: '${{ matrix.slugs }}', REL: '${{ needs.plan.outputs.release }}', LISTEN_BUDGET_MIN: '140' }
+        run: NODE_PATH=/tmp/kk/node_modules BLOG_OUT=.blog-dist node scripts/blog-listen/render.mjs "$LANG_" "$LIST" --out .listen-out --release "$REL"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "blog-listen-json-${{ matrix.shard }}", path: content/blog/listen, retention-days: 7, if-no-files-found: ignore }
+  publish:
+    needs: [plan, render]
+    if: ${{ !cancelled() && needs.render.result != 'skipped' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions: { contents: write, actions: write }
+    steps:
+      - uses: actions/checkout@v4   # khoá deploy: ruleset main chặn GITHUB_TOKEN đẩy (scripts/test/bot-push-key.mjs)
+        with: { ssh-key: '${{ secrets.BOT_DEPLOY_KEY }}' }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/download-artifact@v4
+        with: { pattern: blog-listen-json-*, path: content/blog/listen, merge-multiple: true }
       - name: Mốc câu → main
         run: |
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           bash scripts/ci/push-main.sh "Nghe bài viết: mốc câu $LANG_ (run ${{ github.run_id }})" content/blog/listen
-      - uses: actions/upload-artifact@v4
-        with: { name: blog-listen-json, path: content/blog/listen, retention-days: 7 }
+      - name: Còn bài → gọi lượt kế (chỉ khi mọi shard xanh – không lặp vô hạn khi lỗi)
+        if: needs.render.result == 'success' && inputs.slugs == ''
+        env: { GH_TOKEN: '${{ github.token }}', GITHUB_TOKEN: '${{ github.token }}', TODO: '${{ needs.plan.outputs.todo }}', SHARDS: '${{ needs.plan.outputs.shards }}' }
+        run: |
+          done_n=$(node -e 'console.log(JSON.parse(process.env.SHARDS).reduce((s,x)=>s+x.slugs.split(",").length,0))')
+          [ "$TODO" -gt "$done_n" ] && gh workflow run blog-listen.yml -f lang="$LANG_" || echo "hết bài"
   e2e:
-    needs: render
+    needs: publish
+    if: ${{ !cancelled() && needs.publish.result == 'success' }}
     runs-on: ${{ vars.PW_RUNNER || 'ubuntu-24.04' }}
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
+        with: { ref: main }
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
-      - uses: actions/download-artifact@v4
-        with: { name: blog-listen-json, path: content/blog/listen }
       - uses: ./.github/actions/playwright-cache
         with: { browsers: '--with-deps webkit chromium' }
       - name: Cài Playwright
