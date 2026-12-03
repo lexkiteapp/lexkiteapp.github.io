@@ -36,7 +36,7 @@ export function platform(sb, opt = {}) {
   const log = []; let hold = null, gen = 0, nT = 0, played = 0; const pending = new Set(); const preload = [];
   const ctl = { log, preload, long: [], longMs: 0, failSrc: new Set(), notAllowed: false, hold: n => { hold = n == null ? null : played + n; }, release: () => { hold = null; } };
   const held = () => hold != null && played >= hold;
-  sb.setTimeout = (f, ms) => { const id = ++nT; log.push(['wait', ms]); if (ms >= 15000) { ctl.long.push(f); ctl.longMs = ms; return id; } pending.add(id); setImmediate(() => { if (pending.delete(id)) f(); }); return id; };
+  sb.setTimeout = (f, ms) => { const id = ++nT; if (String(f).includes("'listen-wd'")) return id; /* đồng hồ canh LX-1014: lưới an toàn khi câu bị treo, không phải nhịp phát (test riêng scripts/test/listen-player.mjs) → không ghi, không bắn */ log.push(['wait', ms]); if (ms >= 15000) { ctl.long.push(f); ctl.longMs = ms; return id; } pending.add(id); setImmediate(() => { if (pending.delete(id)) f(); }); return id; };
   sb.clearTimeout = id => { pending.delete(id); };
   sb.setInterval = (f, ms) => { (sb._intervals ||= []).push({ f, ms }); return sb._intervals.length; };
   sb.clearInterval = () => {};
