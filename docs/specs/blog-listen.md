@@ -1,0 +1,27 @@
+# 🎧 Nghe bài viết (blog) – thử nghiệm
+
+> TL;DR: nút "Listen · ~N min" trên bài blog phát MỘT tệp .m4a liền mạch (Kokoro-82M, Apache-2.0, một giọng/bài) dựng trên CI,
+> lưu ở GitHub Release `listen-<lang>` (0 byte trong site), mốc câu nhỏ đi cùng trang và chỉ tải khi bấm. Thử nghiệm 3/12/2026: 3 bài tiếng Anh.
+> Mã: `scripts/blog-listen/` · `web/js/blog-listen.js` · `.github/workflows/blog-listen.yml` · test `scripts/test/blog-listen*.mjs`.
+
+## Luồng
+1. `blog-listen.yml` (push main đổi `scripts/blog-listen/**` hoặc chạy tay) → build blog → `render.mjs`: đọc trang ĐÃ build theo bộ chọn `SEL`
+   (con trực tiếp của `article.post`: h1–h3, p, blockquote, li) → Kokoro `af_heart` từng câu (câu ≤ 280 ký tự) → gọt lặng (−45 dB), fade 8/12 ms,
+   nghỉ 0,22 s giữa câu, 0,45 s giữa khối → một WAV → `loudnorm` −16 LUFS một lượt → AAC 32 kbps mono 24 kHz, `+faststart`.
+   Kokoro lỗi → thử lại 2/5/15 s; một bài lỗi không chặn bài khác.
+2. Băm (`RENDER_VER` + giọng + chữ từng khối) trùng JSON cũ → bỏ qua. Đổi cách dựng → tăng `RENDER_VER`.
+3. Tệp → Release `listen-<lang>` (`gh release upload --clobber`, thử lại 4 lần). Mốc → `content/blog/listen/<lang>/<slug>.json` → main (`push-main.sh`).
+   JSON: `{v,h,lang,voice,codec,dur,src,b:[[khóa khối,[[a,b,t0,t1],…]],…]}` – a/b = vị trí ký tự trong chữ đã chuẩn hoá của khối, t = 1/100 s.
+4. `build-blog.mjs`: bài có JSON → nút + CSS + loader nhỏ, chép JSON thành `/<lang>/blog/<slug>/listen.json`. Bài không có → 0 byte.
+5. Bấm nút: loader tạo `<audio>` và `play()` NGAY trong cú chạm (iOS), rồi nạp `/js/blog-listen.js`: thanh tua, tốc độ (giữ cao độ),
+   tô câu bằng CSS Custom Highlight (trình duyệt cũ: tô cả khối), nhớ vị trí (`localStorage lk.listen:<path>`).
+   Tệp lỗi → chỉ giọng tự nhiên của máy (tên Natural/Neural/Premium/Enhanced), không có → "Audio coming soon". Không dùng giọng máy mặc định.
+6. Job `e2e`: WebKit desktop, iPhone 13, Pixel 7 (Chrome thật) phát tệp thật: có tiếng, tua 60 %, lần phát đầu < 1,5 s, tô sáng, 0 lỗi console.
+
+## Lựa chọn khác brief (đã đo)
+- **Mốc câu không qua jsDelivr**: repo chính 1,6 GB, jsDelivr trả 403 "Package size exceeded the configured limit of 50 MB" → mốc đi cùng trang (cùng gốc, tải lười).
+- **AAC-LC thay HE-AAC**: ffmpeg tĩnh của CI (BtbN, GPL) không có `libfdk_aac` (nonfree); `render.mjs` tự dùng HE-AAC nếu bộ mã hoá có.
+- **CSP**: `media-src` thêm `https://github.com` + `https://release-assets.githubusercontent.com` (Release chuyển hướng 302 sang đó); `connect-src` đã có `cdn.jsdelivr.net`.
+
+## Việc tiếp
+Xem `~/.config/lexkite/handoffs/listen.md` (vi bằng VieNeu, 13 ngôn ngữ khác, phân tầng hàng nghìn bài, giới hạn 1000 tệp/Release).
