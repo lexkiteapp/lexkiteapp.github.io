@@ -10,7 +10,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 | Ngữ pháp | **80.9** | 80.9 | 80.9% | 100% | 0 |
 | Giao tiếp | **89.7** | 89.7 | 89.7% | 100% | 0 |
 | 4 kỹ năng | **99.8** | 99.8 | 99.8% | 100% | 0 |
-| Đề thi | **95.3** | 94.1 | 95.3% | 100% | 0 |
+| Đề thi | **95.3** | 95.3 | 95.3% | 100% | 0 |
 | Chất lượng đề | **96.6** | 96.6 | 96.6% | 100% | 0 |
 | Khung Can-do | **82.9** | 82.9 | 82.9% | 100% | 0 |
 | Dễ học – dễ nhớ | **94** | 94 | 94% | 100% | 0 |
@@ -18,9 +18,9 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 | Đích es | **100** | 100 | 100% | 100% | 0 |
 | Đích fr | **100** | 100 | 100% | 100% | 0 |
 | Đích ja | **100** | 100 | 100% | 100% | 0 |
-| Đích ko | **89.8** | 87.4 | 89.8% | 100% | 0 |
+| Đích ko | **89.8** | 89.8 | 89.8% | 100% | 0 |
 | Đích pt | **100** | 100 | 100% | 100% | 0 |
-| Ngôn ngữ đích | **98** | 97.5 | 0% | 100% | 0 |
+| Ngôn ngữ đích | **98** | 98 | 0% | 100% | 0 |
 
 ## Kho từ
 
@@ -133,7 +133,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 |---|---|---|---|
 | ngôn ngữ đạt i18n-qa | 13 / 13 | 100% | 45 |
 | nhãn ngắn dịch tay | 12.3 / 13 | 95% | 10 |
-| gói nghĩa từ theo ngôn ngữ | 6.7 / 13 | 52% | 20 |
+| gói nghĩa từ theo ngôn ngữ | 6.8 / 13 | 52% | 20 |
 | điểm bản xứ (native-score/5) (chưa làm) | 3.7 / 5 | 74% | 25 |
 
 ## Đích es
