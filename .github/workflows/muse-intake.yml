@@ -30,11 +30,13 @@ jobs:
           n=$(ls /tmp/shorts/inbox/*.mp4 2>/dev/null | wc -l); echo "n=$n" >> "$GITHUB_OUTPUT"; echo "inbox: $n clip"
       - uses: actions/checkout@v4
         if: ${{ steps.inbox.outputs.n != '0' }}
-        with: { sparse-checkout: "scripts\ncontent/video/cine/publish", sparse-checkout-cone-mode: true }
-      - name: ffmpeg + numpy
+        with: { sparse-checkout: "scripts\ncontent/video/cine/publish\n.github/actions", sparse-checkout-cone-mode: true }
+      - uses: ./.github/actions/setup-ffmpeg
         if: ${{ steps.inbox.outputs.n != '0' }}
-        timeout-minutes: 6
-        run: sudo apt-get install -y -qq ffmpeg >/dev/null && pip install -q numpy pillow
+      - name: numpy + pillow
+        if: ${{ steps.inbox.outputs.n != '0' }}
+        timeout-minutes: 4
+        run: pip install -q numpy pillow
       - name: Kiểm luật nhận clip
         if: ${{ steps.inbox.outputs.n != '0' }}
         run: python3 scripts/test/muse-intake.py
