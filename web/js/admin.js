@@ -1060,6 +1060,7 @@
           ${fact('UID', copyBtn(u.uid || uid))}
           ${fact(L('Nền tảng'), `${platIcon(u.plat)} ${esc(platName(u.plat))}`)}
           ${fact(L('Quốc gia'), u.cc ? `${esc(FLAG(u.cc))} · ${esc(cname(u.cc))}` : `<span class="muted">${L('Chưa rõ')}</span>`)}
+          ${fact(L('Ngôn ngữ'), u.lang ? `${esc((() => { try { return new Intl.DisplayNames([LANG], { type: 'language' }).of(u.lang) || u.lang; } catch (e) { return u.lang; } })())} <span class="small muted">${esc(u.lang)}</span>` : `<span class="muted">${L('Chưa rõ')}</span>`)}
           ${fact(L('Ngày tạo'), rel(u.created))}
           ${fact(L('Hoạt động gần nhất'), rel(u.seen))}
           ${fact(L('Số lần vào (đồng bộ)'), num(u.n))}

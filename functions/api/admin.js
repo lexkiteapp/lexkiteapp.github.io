@@ -88,6 +88,8 @@ async function setup(db) {
   await db.prepare('ALTER TABLE users ADD COLUMN notes TEXT').run().catch(() => {});
   await db.prepare('ALTER TABLE users ADD COLUMN cc TEXT').run().catch(() => {}); // quốc gia lần đồng bộ gần nhất (sync.js)
   await db.prepare('CREATE INDEX IF NOT EXISTS idx_users_cc ON users (cc)').run().catch(() => {});
+  await db.prepare('ALTER TABLE users ADD COLUMN lang TEXT').run().catch(() => {}); // ngôn ngữ giao diện lần đồng bộ gần nhất (sync.js userMeta)
+  await db.prepare('CREATE INDEX IF NOT EXISTS idx_users_lang ON users (lang)').run().catch(() => {});
   // Xóa mềm (thao tác hàng loạt): deleted = lúc xóa; sau 30 ngày purgeDeleted() xóa thật (deleteUserData). blocked = 2 = khóa vì đang chờ xóa (sync.js chặn mọi blocked ≠ 0)
   await db.prepare('ALTER TABLE users ADD COLUMN deleted INTEGER').run().catch(() => {});
   await db.prepare('CREATE INDEX IF NOT EXISTS idx_users_del ON users (deleted)').run().catch(() => {});
@@ -157,6 +159,8 @@ function userWhere(b, env) {
   if (/^(web|ios|android|ext|app)$/.test(b.plat || '')) { a.push(b.plat); w.push('plat = ?' + a.length); }
   if (b.cc === '??') w.push('cc IS NULL'); // chưa rõ quốc gia (tài khoản chưa đồng bộ lại từ khi có cột cc)
   else if (/^[A-Z][A-Z1-9]$/.test(b.cc || '')) { a.push(b.cc); w.push('cc = ?' + a.length); }
+  if (b.lang === '??') w.push('lang IS NULL'); // chưa rõ ngôn ngữ (chưa đồng bộ lại từ khi có cột lang)
+  else if (/^[a-z]{2,3}(-[A-Za-z0-9]{2,8})?$/.test(b.lang || '')) { a.push(b.lang); w.push('lang = ?' + a.length); }
   // Ngày tham gia (YYYY-MM-DD, giờ Việt Nam như biểu đồ đăng ký): từ ngày … đến hết ngày …
   const day = (x, end) => /^\d{4}-\d{2}-\d{2}$/.test(x || '') ? Date.parse(x + 'T00:00:00+07:00') + (end ? DAY : 0) : NaN;
   const from = day(b.from), to = day(b.to, 1);
@@ -175,7 +179,7 @@ function userWhere(b, env) {
   return { sql: ' WHERE ' + w.join(' AND '), args: a, order: orderOf(b.sort, b.dir), admins };
 }
 // Sắp xếp theo cột (danh sách trắng – không bao giờ ghép chuỗi máy khách vào SQL); sort cũ new/old/n giữ nguyên nghĩa
-const SORT_COLS = { seen: 'seen', created: 'created', n: 'n', email: "lower(COALESCE(email, ''))", name: "lower(COALESCE(name, ''))", plat: "COALESCE(plat, '')", cc: "COALESCE(cc, '')", deleted: 'deleted' };
+const SORT_COLS = { seen: 'seen', created: 'created', n: 'n', email: "lower(COALESCE(email, ''))", name: "lower(COALESCE(name, ''))", plat: "COALESCE(plat, '')", cc: "COALESCE(cc, '')", lang: "COALESCE(lang, '')", deleted: 'deleted' };
 function orderOf(sort, dir) {
   if (sort === 'new') return 'created DESC'; if (sort === 'old') return 'created ASC'; if (sort === 'n' && !dir) return 'n DESC, seen DESC';
   const c = SORT_COLS[sort] || 'seen', d = dir === 'asc' ? 'ASC' : 'DESC';
@@ -387,14 +391,15 @@ export const OPS = {
     await purgeDeleted(db).catch(() => {}); // xóa thật các tài khoản đã xóa mềm > 30 ngày (≤ 25/lượt, đọc chỉ mục idx_users_del – không có việc nền)
     const f = userWhere(b, env), off = Math.max(0, Math.floor(+b.offset || 0)), now = Date.now(), lim = [25, 50, 100, 200].includes(+b.limit) ? +b.limit : 50;
     const [rows, cnt, k, plats] = await Promise.all([
-      all(db, `SELECT uid, email, name, created, seen, plat, n, COALESCE(blocked, 0) AS blocked, tags, cc, deleted, EXISTS (SELECT 1 FROM quota_allow q WHERE q.id = 'u:' || users.uid) AS ai FROM users${f.sql} ORDER BY ${f.order} LIMIT ${lim} OFFSET ${off}`, ...f.args),
+      all(db, `SELECT uid, email, name, created, seen, plat, n, COALESCE(blocked, 0) AS blocked, tags, cc, lang, deleted, EXISTS (SELECT 1 FROM quota_allow q WHERE q.id = 'u:' || users.uid) AS ai FROM users${f.sql} ORDER BY ${f.order} LIMIT ${lim} OFFSET ${off}`, ...f.args),
       one(db, `SELECT COUNT(*) AS n FROM users${f.sql}`, ...f.args),
       one(db, 'SELECT SUM(deleted IS NULL) AS total, SUM(deleted IS NULL AND seen > ?1) AS act1, SUM(deleted IS NULL AND seen > ?2) AS act7, SUM(deleted IS NULL AND seen > ?3) AS act30, SUM(deleted IS NULL AND created > ?2) AS new7, SUM(deleted IS NOT NULL) AS trash, SUM(deleted IS NULL AND COALESCE(blocked, 0) = 1) AS blocked FROM users', now - DAY, now - 7 * DAY, now - 30 * DAY),
       all(db, "SELECT COALESCE(plat, '') AS k, COUNT(*) AS n FROM users WHERE deleted IS NULL GROUP BY k ORDER BY n DESC"),
     ]);
     // Người dùng theo quốc gia (chỉ đọc chỉ mục idx_users_cc; đệm 5 phút ở Cache API – trang quản trị lọc/lật trang không đọc lại D1)
     const countries = await cached('admin-users-cc', 300, () => all(db, "SELECT COALESCE(cc, '') AS k, COUNT(*) AS n FROM users GROUP BY cc ORDER BY n DESC LIMIT 250")).catch(() => []);
-    return { rows: rows.map(r => ({ ...r, ai: +r.ai ? 1 : 0, isAdmin: isAdm(f.admins, r.email) })), filtered: cnt.n || 0, total: k.total || 0, kpi: k, plats, countries, offset: off, limit: lim };
+    const langs = await cached('admin-users-lang', 300, () => all(db, "SELECT COALESCE(lang, '') AS k, COUNT(*) AS n FROM users WHERE deleted IS NULL GROUP BY lang ORDER BY n DESC LIMIT 100")).catch(() => []); // ngôn ngữ giao diện (chỉ mục idx_users_lang)
+    return { rows: rows.map(r => ({ ...r, ai: +r.ai ? 1 : 0, isAdmin: isAdm(f.admins, r.email) })), filtered: cnt.n || 0, total: k.total || 0, kpi: k, plats, countries, langs, offset: off, limit: lim };
   },
   // Biểu đồ tab Người dùng (đệm 10 phút): đăng ký 90 ngày (giờ VN), giữ chân theo nhóm tuần đăng ký, phễu kích hoạt, nhãn hay dùng.
   // Chỉ dùng cột sẵn có của users (created, seen, n): "giữ chân D1/D7/D30" = tỉ lệ người trong nhóm còn quay lại ít nhất 1/7/30 ngày sau khi đăng ký.
@@ -450,7 +455,7 @@ export const OPS = {
   },
   async usersExport(db, b, who, env) {
     const f = userWhere(b, env);
-    const rows = await all(db, `SELECT uid, email, name, plat, created, seen, n, COALESCE(blocked, 0) AS blocked, tags, cc, EXISTS (SELECT 1 FROM quota_allow q WHERE q.id = 'u:' || users.uid) AS ai FROM users${f.sql} ORDER BY ${f.order} LIMIT 5000`, ...f.args);
+    const rows = await all(db, `SELECT uid, email, name, plat, lang, created, seen, n, COALESCE(blocked, 0) AS blocked, tags, cc, EXISTS (SELECT 1 FROM quota_allow q WHERE q.id = 'u:' || users.uid) AS ai FROM users${f.sql} ORDER BY ${f.order} LIMIT 5000`, ...f.args);
     return { rows: rows.map(r => ({ ...r, ai: +r.ai ? 1 : 0, isAdmin: isAdm(f.admins, r.email) })) };
   },
   async user(db, b, who, env) {

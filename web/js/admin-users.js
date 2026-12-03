@@ -58,9 +58,10 @@
   };
   const NORMAL = ['tagAdd', 'tagRemove', 'aiGrant', 'aiRevoke', 'block', 'unblock', 'delete'], TRASH = ['restore', 'purge'];
   const COLW = { ck: 2.75, user: 13.5, role: 6.5, status: 7.5, plat: 6.5, cc: 7.75, created: 6.5, seen: 7.25, n: 4, act: matchMedia('(pointer: coarse)').matches ? 11.5 : 10.5 }; // rem; cột Người dùng lấy phần dư, tối thiểu user
-  const COLS = [['role', 'Vai trò'], ['status', 'Trạng thái'], ['plat', 'Nền tảng'], ['cc', 'Quốc gia'], ['created', 'Ngày tạo'], ['seen', 'Hoạt động gần nhất'], ['n', 'Số lần vào']];
-  const FKEYS = ['q', 'role', 'status', 'plat', 'cc', 'from', 'to', 'tag', 'perk', 'blocked', 'seen', 'nMin', 'trash'];
+  const COLS = [['role', 'Vai trò'], ['status', 'Trạng thái'], ['plat', 'Nền tảng'], ['cc', 'Quốc gia'], ['lang', 'Ngôn ngữ'], ['created', 'Ngày tạo'], ['seen', 'Hoạt động gần nhất'], ['n', 'Số lần vào']];
+  const FKEYS = ['q', 'role', 'status', 'plat', 'cc', 'lang', 'from', 'to', 'tag', 'perk', 'blocked', 'seen', 'nMin', 'trash'];
   const BLANK = { q: '', role: '', status: '', plat: '', cc: '', from: '', to: '', tag: '', perk: '', blocked: '', seen: '', nMin: '', trash: '', sort: 'seen', dir: '', offset: 0, limit: 50 };
+  COLW.lang = 7; BLANK.lang = ''; // cột/bộ lọc Ngôn ngữ giao diện (users.lang)
   const VIEWS = [ // chế độ xem có sẵn
     ['all', 'Tất cả người dùng', {}], ['new', 'Mới 7 ngày', { status: 'new7', sort: 'created', dir: 'desc' }],
     ['risk', 'Có nguy cơ rời bỏ', { seen: 'out30', nMin: '3', sort: 'n', dir: 'desc' }], ['ai', 'Có quyền AI', { perk: 'ai' }],
@@ -79,6 +80,9 @@
     const flagOf = x => c.realCC(x) ? String.fromCodePoint(...[...x].map(ch => 127397 + ch.charCodeAt(0))) : x === 'T1' ? '🧅' : '🌐';
     const ccName = x => (x ? c.cname(x) : T('Chưa rõ quốc gia'));
     const ccCell = x => `<span aria-hidden="true">${flagOf(x)}</span> ${x ? esc(ccName(x)) : `<span class="muted">${T('Chưa rõ')}</span>`}`;
+    // Ngôn ngữ giao diện (users.lang, máy gửi lúc đồng bộ): tên theo ngôn ngữ trang quản trị + mã
+    const lgName = x => { if (!x || x === '??') return T('Chưa rõ'); try { return new Intl.DisplayNames([c.LOC()], { type: 'language' }).of(x) || x; } catch (e) { return x; } };
+    const lgCell = x => x ? `${esc(lgName(x))} <span class="small muted">${esc(x)}</span>` : `<span class="muted">${T('Chưa rõ')}</span>`;
     const mask = s => { s = String(s || ''); if (!priv) return s; const [a, b] = s.split('@'); return b ? a.charAt(0) + '•••@' + b.charAt(0) + '•••' : s.charAt(0) + '•••'; };
     const tagsOf = u => Array.isArray(u.tags) ? u.tags : (() => { try { const t = JSON.parse(u.tags || '[]'); return Array.isArray(t) ? t : []; } catch (e) { return []; } })();
     const badges = u => {
@@ -113,6 +117,7 @@
           ${opt('fstatus', 'Trạng thái', [['', 'Tất cả'], ['active7', 'Hoạt động 7 ngày'], ['dormant', 'Ngủ đông >30 ngày'], ['new7', 'Mới 7 ngày']], 'status')}
           ${opt('fplat', 'Nền tảng', [['', 'Tất cả'], ['web', 'Web'], ['ios', 'iOS'], ['android', 'Android'], ['ext', 'Add-on Chrome'], ['app', 'App (cũ)']], 'plat')}
           <label class="u-sel"><span>${T('Quốc gia')}</span><select id="fcc"><option value="">${T('Tất cả')}</option>${f.cc ? `<option value="${esc(f.cc)}" selected>${esc(f.cc === '??' ? T('Chưa rõ quốc gia') : ccName(f.cc))}</option>` : ''}</select></label>
+          <label class="u-sel"><span>${T('Ngôn ngữ')}</span><select id="flang"><option value="">${T('Tất cả')}</option>${f.lang ? `<option value="${esc(f.lang)}" selected>${esc(lgName(f.lang))}</option>` : ''}</select></label>
           ${opt('fseen', 'Hoạt động gần nhất@@filter', [['', 'Mọi lúc'], ['in1', 'Trong 24 giờ'], ['in7', 'Trong 7 ngày'], ['in30', 'Trong 30 ngày'], ['out30', 'Im lặng > 30 ngày'], ['out90', 'Im lặng > 90 ngày']], 'seen')}
           <label class="u-sel"><span>${T('Số lần vào')}</span><select id="fn">${[['', T('Bất kỳ')], ...[2, 5, 10, 20].map(n => [String(n), T('≥ {n} lần', { n })])].map(([v, t]) => `<option value="${v}" ${String(f.nMin) === v ? 'selected' : ''}>${esc(t)}</option>`).join('')}</select></label>
           <label class="u-sel"><span>${T('Nhãn')}</span><select id="ftag"><option value="">${T('Mọi nhãn')}</option>${f.tag ? `<option value="${esc(f.tag)}" selected>${esc(f.tag)}</option>` : ''}</select></label>
@@ -184,11 +189,11 @@
     // ---------- Bộ lọc ----------
     const syncInputs = () => {
       $('#uq').value = f.q; [['#frole', 'role'], ['#fstatus', 'status'], ['#fplat', 'plat'], ['#fseen', 'seen'], ['#fn', 'nMin'], ['#fperk', 'perk'], ['#fblk', 'blocked'], ['#ffrom', 'from'], ['#fto', 'to'], ['#fsort', 'sort']].forEach(([id, k]) => { const el = $(id); if (el) el.value = f[k] ?? ''; });
-      ensure($('#fcc'), f.cc, f.cc === '??' ? T('Chưa rõ quốc gia') : ccName(f.cc)); ensure($('#ftag'), f.tag, f.tag);
+      ensure($('#fcc'), f.cc, f.cc === '??' ? T('Chưa rõ quốc gia') : ccName(f.cc)); ensure($('#ftag'), f.tag, f.tag); ensure($('#flang'), f.lang, lgName(f.lang));
     };
     const ensure = (s, v, label) => { if (v && ![...s.options].some(o => o.value === v)) s.insertAdjacentHTML('beforeend', `<option value="${esc(v)}">${esc(label)}</option>`); s.value = v || ''; };
     let deb; $('#uq').oninput = () => { clearTimeout(deb); deb = setTimeout(() => { f.q = $('#uq').value.trim(); f.offset = 0; clearSel(); load(); }, 250); };
-    [['#frole', 'role'], ['#fstatus', 'status'], ['#fplat', 'plat'], ['#fcc', 'cc'], ['#ffrom', 'from'], ['#fto', 'to'], ['#fseen', 'seen'], ['#fn', 'nMin'], ['#ftag', 'tag'], ['#fperk', 'perk'], ['#fblk', 'blocked']].forEach(([id, k]) => { $(id).onchange = () => { f[k] = $(id).value; f.offset = 0; clearSel(); load(); }; });
+    [['#frole', 'role'], ['#fstatus', 'status'], ['#fplat', 'plat'], ['#fcc', 'cc'], ['#flang', 'lang'], ['#ffrom', 'from'], ['#fto', 'to'], ['#fseen', 'seen'], ['#fn', 'nMin'], ['#ftag', 'tag'], ['#fperk', 'perk'], ['#fblk', 'blocked']].forEach(([id, k]) => { $(id).onchange = () => { f[k] = $(id).value; f.offset = 0; clearSel(); load(); }; });
     $('#fsort').onchange = () => { f.sort = $('#fsort').value; f.dir = ''; f.offset = 0; load(); };
     $('#uclr').onclick = () => applyF({ sort: f.sort, dir: f.dir });
 
@@ -269,7 +274,7 @@
         const r = await api('usersExport', onlySel && !allMode ? { uids: [...sel], sort: f.sort, dir: f.dir } : { ...query(), offset: 0 });
         const cell = v => { let x = String(v == null ? '' : v); if (/^[=+\-@\t\r]/.test(x)) x = "'" + x; return /[",\n\r;]/.test(x) ? '"' + x.replace(/"/g, '""') + '"' : x; };
         const iso = t => t ? new Date(t).toISOString() : '';
-        const lines = [['uid', 'email', 'name', 'role', 'plat', 'country', 'created', 'seen', 'n', 'tags', 'blocked', 'ai'], ...r.rows.map(u => [u.uid, u.email, u.name, u.isAdmin ? 'admin' : 'learner', u.plat, u.cc || '', iso(u.created), iso(u.seen), u.n, tagsOf(u).join('|'), u.blocked ? 1 : 0, u.ai ? 1 : 0])].map(x => x.map(cell).join(','));
+        const lines = [['uid', 'email', 'name', 'role', 'plat', 'country', 'lang', 'created', 'seen', 'n', 'tags', 'blocked', 'ai'], ...r.rows.map(u => [u.uid, u.email, u.name, u.isAdmin ? 'admin' : 'learner', u.plat, u.cc || '', u.lang || '', iso(u.created), iso(u.seen), u.n, tagsOf(u).join('|'), u.blocked ? 1 : 0, u.ai ? 1 : 0])].map(x => x.map(cell).join(','));
         const url = URL.createObjectURL(new Blob(['﻿' + lines.join('\r\n')], { type: 'text/csv;charset=utf-8' }));
         const a = document.createElement('a'); a.href = url; a.download = `lexkite-users-${new Date().toISOString().slice(0, 10)}.csv`; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(url), 1000);
         toast(T('Đã xuất {n} dòng', { n: num(r.rows.length) }));
@@ -279,7 +284,7 @@
     $('#ucsv').onclick = () => csv(false);
 
     // ---------- Bảng ----------
-    const SORTABLE = { user: 'name', plat: 'plat', cc: 'cc', created: 'created', seen: 'seen', n: 'n' };
+    const SORTABLE = { user: 'name', plat: 'plat', cc: 'cc', lang: 'lang', created: 'created', seen: 'seen', n: 'n' };
     const curSort = () => ({ new: ['created', 'desc'], old: ['created', 'asc'] }[f.sort] || [f.sort, f.dir || 'desc']);
     const th = (k, label, cls = '') => {
       const s = SORTABLE[k]; if (!s) return `<th scope="col" class="${cls}">${label}</th>`;
@@ -289,13 +294,13 @@
     function drawTable() {
       const show = k => cols.includes(k);
       $('#uTable').setAttribute('aria-busy', 'false');
-      $('#uTable').innerHTML = `<table class="tbl u-tbl" data-cards><thead><tr><th scope="col" class="u-ckc"><label class="u-ckh"><input type="checkbox" id="uAll" aria-label="${esc(T('Chọn tất cả trên trang'))}"><span class="u-all-t" aria-hidden="true">${T('Chọn tất cả')}</span></label></th>${th('user', T('Người dùng'))}${show('role') ? th('role', T('Vai trò')) : ''}${show('status') ? th('status', T('Trạng thái')) : ''}${show('plat') ? th('plat', T('Nền tảng')) : ''}${show('cc') ? th('cc', T('Quốc gia')) : ''}${show('created') ? th('created', T('Ngày tạo')) : ''}${show('seen') ? th('seen', T('Hoạt động gần nhất')) : ''}${show('n') ? th('n', T('Lần vào'), 'num') : ''}<th scope="col"><span class="sr-only">${T('Thao tác')}</span></th></tr></thead><tbody>
+      $('#uTable').innerHTML = `<table class="tbl u-tbl" data-cards><thead><tr><th scope="col" class="u-ckc"><label class="u-ckh"><input type="checkbox" id="uAll" aria-label="${esc(T('Chọn tất cả trên trang'))}"><span class="u-all-t" aria-hidden="true">${T('Chọn tất cả')}</span></label></th>${th('user', T('Người dùng'))}${show('role') ? th('role', T('Vai trò')) : ''}${show('status') ? th('status', T('Trạng thái')) : ''}${show('plat') ? th('plat', T('Nền tảng')) : ''}${show('cc') ? th('cc', T('Quốc gia')) : ''}${show('lang') ? th('lang', T('Ngôn ngữ')) : ''}${show('created') ? th('created', T('Ngày tạo')) : ''}${show('seen') ? th('seen', T('Hoạt động gần nhất')) : ''}${show('n') ? th('n', T('Lần vào'), 'num') : ''}<th scope="col"><span class="sr-only">${T('Thao tác')}</span></th></tr></thead><tbody>
         ${rows.map((u, i) => {
           const tg = tagsOf(u), nm = u.name || T('(không tên)');
           return `<tr data-i="${i}" data-row="${esc(u.uid)}" tabindex="-1"><td class="u-ckc" data-label=""><label class="u-ckh"><input type="checkbox" class="u-ck" data-ck="${esc(u.uid)}" aria-label="${esc(T('Chọn {e}', { e: mask(u.email || u.name || u.uid) }))}"></label></td>
           <td class="u-c-who" data-label=""><div class="u-who"><span class="u-av" aria-hidden="true">${esc((u.name || u.email || '?').trim().charAt(0).toUpperCase())}</span><span class="u-who-t"><b class="u-nm ${priv ? 'u-pii' : ''}" title="${esc(mask(nm))}">${esc(mask(nm))}</b> ${!show('status') && u.blocked ? `<span class="chip bad sm">⛔ ${T('Bị khóa')}</span>` : ''}<span class="small muted u-em ${priv ? 'u-pii' : ''}" title="${esc(mask(u.email || u.uid))}">${esc(mask(u.email || u.uid))}</span>${tg.length ? `<div class="u-tags">${tg.map(t => `<button type="button" class="chip sm" data-tagf="${esc(t)}">${esc(t)}</button>`).join('')}</div>` : ''}</span></div></td>
           ${show('role') ? `<td>${c.rolePill(u.isAdmin)}</td>` : ''}${show('status') ? `<td class="u-badges"><div class="u-bw">${badges(u)}</div></td>` : ''}
-          ${show('plat') ? `<td class="nowrap u-clip" title="${esc(c.platName(u.plat))}">${c.platIcon(u.plat)} ${esc(c.platName(u.plat))}</td>` : ''}${show('cc') ? `<td class="nowrap u-clip" title="${esc(u.cc ? ccName(u.cc) : T('Chưa rõ'))}">${ccCell(u.cc)}</td>` : ''}${show('created') ? `<td class="small nowrap">${rel(u.created)}</td>` : ''}
+          ${show('plat') ? `<td class="nowrap u-clip" title="${esc(c.platName(u.plat))}">${c.platIcon(u.plat)} ${esc(c.platName(u.plat))}</td>` : ''}${show('cc') ? `<td class="nowrap u-clip" title="${esc(u.cc ? ccName(u.cc) : T('Chưa rõ'))}">${ccCell(u.cc)}</td>` : ''}${show('lang') ? `<td class="nowrap u-clip" title="${esc(lgName(u.lang))}">${lgCell(u.lang)}</td>` : ''}${show('created') ? `<td class="small nowrap">${rel(u.created)}</td>` : ''}
           ${show('seen') ? `<td class="small nowrap"><span class="dot ${Date.now() - u.seen < 7 * 864e5 ? 'ok' : Date.now() - u.seen > 30 * 864e5 ? '' : 'warn'}"></span>${rel(u.seen)}</td>` : ''}${show('n') ? `<td class="num">${num(u.n)}</td>` : ''}
           <td class="nowrap u-c-act" data-label=""><button type="button" class="btn ghost sm" data-uid="${esc(u.uid)}">${T('Chi tiết')}</button>${u.deleted ? '' : ` <button type="button" class="btn ghost sm" data-notif="${esc(u.uid)}" data-em="${esc(u.email || u.name || '')}" title="${esc(T('Gửi thông báo'))}" aria-label="${esc(T('Gửi thông báo'))}"><span aria-hidden="true">📣</span><span class="u-bl"> ${T('Gửi')}</span></button> <button type="button" class="btn ghost sm danger" data-del="${esc(u.uid)}" data-em="${esc(u.email || '')}" title="${esc(T('Xóa dữ liệu'))}" aria-label="${esc(T('Xóa dữ liệu'))}"><span aria-hidden="true">🗑</span><span class="u-bl"> ${T('Xóa dữ liệu')}</span></button>`}</td></tr>`;
         }).join('') || `<tr><td colspan="${3 + cols.length}">${f.trash ? emptyState(T('Không có người dùng trong Thùng rác'), T('Người bị xóa mềm nằm đây 30 ngày trước khi bị xóa vĩnh viễn.'), '🗑') : emptyState(T('Không có người dùng khớp bộ lọc'), T('Thử bỏ bớt bộ lọc hoặc từ khóa.'))}${anyF() ? `<p class="center"><button type="button" class="btn sm" data-clrf>${T('Bỏ lọc')}</button></p>` : ''}</td></tr>`}</tbody></table>`;
@@ -357,6 +362,9 @@
       const ccs = r.countries || [], known = ccs.filter(x => x.k), top = known.slice(0, 15), unk = (ccs.find(x => !x.k) || {}).n || 0;
       const fcc = $('#fcc'); fcc.innerHTML = `<option value="">${T('Tất cả')}</option>${[...known].sort((a, b) => ccName(a.k).localeCompare(ccName(b.k), c.LOC())).map(x => `<option value="${esc(x.k)}">${flagOf(x.k)} ${esc(ccName(x.k))} (${num(x.n)})</option>`).join('')}${unk ? `<option value="??">${esc(T('Chưa rõ quốc gia'))} (${num(unk)})</option>` : ''}`;
       ensure(fcc, f.cc, ccName(f.cc));
+      const lgs = r.langs || [], lgUnk = (lgs.find(x => !x.k) || {}).n || 0, flang = $('#flang'); // bộ lọc ngôn ngữ giao diện (đếm từ máy chủ)
+      flang.innerHTML = `<option value="">${T('Tất cả')}</option>${lgs.filter(x => x.k).map(x => `<option value="${esc(x.k)}">${esc(lgName(x.k))} · ${esc(x.k)} (${num(x.n)})</option>`).join('')}${lgUnk ? `<option value="??">${esc(T('Chưa rõ'))} (${num(lgUnk)})</option>` : ''}`;
+      ensure(flang, f.lang, lgName(f.lang));
       const max = Math.max(1, ...ccs.map(x => x.n)), sum = ccs.reduce((t, x) => t + x.n, 0) || 1;
       const ccRow = (x, lbl) => `<button type="button" class="row2 u-ccrow" data-cc="${esc(x.k || '??')}" aria-pressed="${f.cc === (x.k || '??')}"><span class="k">${lbl}</span><span class="track"><i style="width:${x.n / max * 100}%"></i></span><span class="v">${num(x.n)}<small> · ${Math.round(x.n / sum * 100)}%</small></span></button>`;
       $('#uCc').innerHTML = ccs.length ? `<div class="hbars u-cc">${top.map(x => ccRow(x, ccCell(x.k))).join('')}${unk ? ccRow({ k: '', n: unk }, `<span aria-hidden="true">🌐</span> <span class="muted">${T('Chưa rõ quốc gia')}</span>`) : ''}</div>
