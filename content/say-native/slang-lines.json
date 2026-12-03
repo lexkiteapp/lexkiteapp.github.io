@@ -328,36 +328,6 @@
   "tr": "Bu şarkıyı daha yüksek sesle çal, 'banger'!",
   "zh": "把这首歌放响一点！这是一首 banger！"
  },
- "basic|ex": {
-  "ar": "خطتي لنهاية الأسبوع \"basic\": بيتزا وفيلم.",
-  "de": "Mein Wochenendplan ist „basic“: Pizza und ein Film.",
-  "es": "Mi plan de fin de semana es \"basic\": pizza y una película.",
-  "fr": "Mon plan de week‑end est \"basic\" : pizza et un film.",
-  "hi": "मेरी वीकेंड योजना basic है: पिज़्ज़ा और फ़िल्म।",
-  "id": "Rencana akhir pekan saya \"basic\": pizza dan film.",
-  "ja": "私の週末の予定は「basic」だ：ピザと映画。",
-  "ko": "내 주말 계획은 basic: 피자와 영화야.",
-  "pt": "Meu plano de fim de semana é \"basic\": pizza e filme.",
-  "ru": "Мой план на выходные \"basic\": пицца и фильм.",
-  "th": "แผนวันหยุดของฉัน \"basic\": พิซซ่าและหนัง",
-  "tr": "Hafta sonu planım \"basic\": pizza ve film.",
-  "zh": "我的周末计划很 basic：pizza 和电影。"
- },
- "basic|hook": {
-  "ar": "بيتزا وفيلم مجدداً؟ \"basic\"",
-  "de": "Schon wieder Pizza und ein Film?",
-  "es": "¿Otra vez pizza y película? Tan \"basic\".",
-  "fr": "Pizza et un film encore ? C’est tellement \"basic\".",
-  "hi": "फिर पिज़्ज़ा और फिल्म, basic?",
-  "id": "Pizza dan film lagi? \"basic\".",
-  "ja": "またピザと映画か？",
-  "ko": "피자와 영화를 또? 'basic'이야.",
-  "pt": "Pizza e filme de novo? \"basic\"",
-  "ru": "Опять пицца и фильм?",
-  "th": "พิซซ่าและหนังอีกแล้ว?",
-  "tr": "Yine pizza ve film mi?",
-  "zh": "又是 pizza 和电影？太 basic 了。"
- },
  "beats me|ex": {
   "ar": "أين المفتاح؟ \"Beats me\".",
   "de": "Wo ist der Schlüssel? „Beats me“.",
@@ -492,21 +462,6 @@
   "th": "แมวนอนหลับนั้นเป็น \"big mood\".",
   "tr": "O uykulu kedi tam bir \"big mood\".",
   "zh": "那只困倦的猫简直是\"big mood\"。"
- },
- "big mood|hook": {
-  "ar": "قطة نعسانة. شعوري بالضبط!",
-  "de": "Schläfriger Kater. Genau mein „big mood“.",
-  "es": "Gato soñoliento. ¡big mood!",
-  "fr": "Chat endormi. Exactement mon « big mood » !",
-  "hi": "नींद वाली बिल्ली—बिल्कुल मेरा \"big mood\"!",
-  "id": "Kucing mengantuk. Itu 'big mood'.",
-  "ja": "眠そうな猫。big moodだね。",
-  "ko": "잠자는 고양이. 바로 내 기분! \"big mood\"",
-  "pt": "Gato sonolento. Exatamente como me sinto!",
-  "ru": "Сонный кот. Точно мои чувства!",
-  "th": "แมวนอนหลับ เหมือนความรู้สึกของฉันเลย!",
-  "tr": "Uykulu kedi. Tam da hislerim. \"big mood\"",
-  "zh": "困倦的猫。完全是我的感受！\"big mood\""
  },
  "big w|ex": {
   "ar": "هل اجتزت الاختبار؟ هذا \"big W\"!",
@@ -845,21 +800,6 @@
   "tr": "\"Bruh\", ödevini yine unuttun mu?",
   "zh": "\"Bruh\"，你又忘记作业了？"
  },
- "bruh|hook": {
-  "ar": "نسيت واجبك المنزلي مجدداً؟ \"bruh\"!",
-  "de": "Du hast deine Hausaufgaben schon wieder vergessen, \"bruh\"?",
-  "es": "¿Olvidaste la tarea otra vez? ¡'Bruh'!",
-  "fr": "Tu as encore oublié tes devoirs ? \"bruh\" !",
-  "hi": "Bruh, तुमने फिर से अपना होमवर्क भूल गया?",
-  "id": "Kamu lupa PR lagi?",
-  "ja": "\"bruh\"、また宿題を忘れたの？",
-  "ko": "\"bruh\" 숙제를 또 잊었어?",
-  "pt": "\"bruh\", você esqueceu a lição de casa de novo?",
-  "ru": "Ты опять забыл домашнее задание? («bruh»)",
-  "th": "bruh, ทำการบ้านลืมอีกแล้วหรือ?",
-  "tr": "\"Bruh\", ödevini yine unuttun mu?",
-  "zh": "你又忘记作业了？"
- },
  "buddy|ex": {
   "ar": "إنه الـ \"buddy\" الخاص بي في الدراسة.",
   "de": "Er ist mein Lern-buddy.",
@@ -875,20 +815,6 @@
   "tr": "O benim ders \"buddy\"'ım.",
   "zh": "他是我的学习 buddy。"
  },
- "buddy|hook": {
-  "ar": "من يدرس معك كل ليلة؟",
-  "de": "Wer ist dein nächtlicher Lern-'buddy'?",
-  "es": "¿Quién estudia contigo cada noche, \"buddy\"?",
-  "fr": "Qui est ton \"buddy\" qui étudie avec toi chaque nuit ?",
-  "hi": "रात‑रात तुम्हारे साथ पढ़ने वाला \"buddy\" कौन है?",
-  "id": "Siapa yang belajar bersamamu setiap malam? \"buddy\".",
-  "ja": "毎晩一緒に勉強してくれるのは誰？'buddy'は誰？",
-  "ko": "매일 밤 당신과 함께 공부하는 사람은 누구인가요?",
-  "pt": "Quem estuda com você todas as noites? \"buddy\"",
-  "ru": "Кто твой «buddy», который учится с тобой каждую ночь?",
-  "th": "ใครเรียนกับคุณทุกคืน?",
-  "zh": "每晚和你一起学习的'buddy'是谁？"
- },
  "bummed out|ex": {
   "ar": "أنا \"bummed out\" بشأن الرحلة.",
   "de": "Ich bin \"bummed out\" wegen der Reise.",
@@ -903,20 +829,6 @@
   "th": "ฉันรู้สึก \"bummed out\" เกี่ยวกับทริปนี้.",
   "tr": "Gezi hakkında \"bummed out\" hissediyorum.",
   "zh": "我对这次旅行感到 \"bummed out\"。"
- },
- "bummed out|hook": {
-  "ar": "تم إلغاء الرحلة. الجميع حزين! \"bummed out\"",
-  "de": "Reise abgesagt. Alle sind traurig!",
-  "es": "Viaje cancelado. Todos están \"bummed out\".",
-  "fr": "Voyage annulé. Tout le monde est triste !",
-  "hi": "यात्रा रद्द हो गई। सब 'bummed out' हैं।",
-  "id": "Perjalanan dibatalkan. Semua orang \"bummed out\"!",
-  "ja": "旅行が中止。みんなガッカリ… 「bummed out」を使ってみよう。",
-  "ko": "여행이 취소됐어. 모두 \"bummed out\" 했어.",
-  "pt": "Viagem cancelada. Todo mundo está 'bummed out'!",
-  "th": "ทริปถูกยกเลิก ทุกคนเศร้า \"bummed out\"!",
-  "tr": "Gezi iptal edildi. Herkes üzgün! \"bummed out\"",
-  "zh": "旅行取消了，大家都很 \"bummed out\"。"
  },
  "bummer|ex": {
   "ar": "هل أُلغيت الرحلة؟ يا له من أمر \"bummer\".",
@@ -1045,21 +957,6 @@
   "th": "พาสต้าแม่ \"bussin\" คืนนี้",
   "tr": "Annemin makarnası bu gece \"bussin\".",
   "zh": "妈妈今晚的意面太 bussin 了。"
- },
- "bussin|hook": {
-  "ar": "معكرونة أمي بطعم \"bussin\" الليلة!",
-  "de": "Mamas Pasta schmeckt heute Abend unglaublich!",
-  "es": "¡La pasta de mamá está increíble esta noche! Está \"bussin\".",
-  "fr": "Les pâtes de maman sont « bussin » ce soir !",
-  "hi": "माँ की पास्ता आज रात \"bussin\" है!",
-  "id": "Pasta buatan ibu terasa luar biasa malam ini! \"bussin\".",
-  "ja": "ママのパスタ、今夜はとても美味しいね！",
-  "ko": "엄마의 파스타가 오늘 밤에 정말 'bussin'해!",
-  "pt": "A massa da mãe está incrível esta noite! \"bussin\"",
-  "ru": "Паста мамы сегодня просто нереальная!",
-  "th": "พาสต้าแม่อร่อยเกินจริงคืนนี้!",
-  "tr": "Annemin makarnası bu gece inanılmaz lezzetli!",
-  "zh": "妈妈今晚的意面味道简直 unreal，太 bussin 了。"
  },
  "busy as a bee|ex": {
   "ar": "أنا \"busy as a bee\" هذا الأسبوع.",
@@ -1903,19 +1800,6 @@
   "th": "ฉันต้อง \"cram\" วิชาคณิตศาสตร์",
   "tr": "Matematik için \"cram\" yapmalıyım."
  },
- "cram|hook": {
-  "ar": "الامتحان غداً. لم أدرس بعد!",
-  "de": "Morgen Prüfung, ich habe nicht gelernt – ich muss 'cram'!",
-  "es": "Examen mañana. ¡No he estudiado, \"cram\"!",
-  "fr": "Examen demain. Je n'ai pas étudié ! Il faut « cram ».",
-  "hi": "कल परीक्षा है, मैंने अभी तक पढ़ाई नहीं की! \"cram\" करो!",
-  "id": "Ujian besok. Aku belum belajar! \"cram\"",
-  "ja": "明日試験なのに、まだ cram していない！",
-  "ko": "‘cram’, 내일 시험인데 아직 공부를 못 했어!",
-  "pt": "Prova amanhã. Ainda não estudei! Preciso \"cram\".",
-  "tr": "Yarın sınav. Henüz çalışmadım, cram yapmam gerekiyor!",
-  "zh": "明天考试，我还没复习，得 cram！"
- },
  "cranky|ex": {
   "ar": "أكون \"cranky\" (نزقاً / سيئ المزاج) قبل تناول الإفطار.",
   "de": "Ich bin \"cranky\" vor dem Frühstück.",
@@ -2117,21 +2001,6 @@
   "tr": "Grup sohbeti hiçbir şey yüzünden patladı! \"drama\"",
   "zh": "群聊因为一点小事就炸开了，简直是'drama'。"
  },
- "dressed to impress|ex": {
-  "ar": "إنه \"dressed to impress\" من أجل المقابلة.",
-  "de": "Er ist für das Vorstellungsgespräch „dressed to impress“ gekleidet.",
-  "es": "Él está \"dressed to impress\" para la entrevista.",
-  "fr": "Il est \"dressed to impress\" pour l'entretien.",
-  "hi": "वह इंटरव्यू के लिए \"dressed to impress\" कपड़े पहने है।",
-  "id": "Dia \"dressed to impress\" untuk wawancara.",
-  "ja": "彼は面接のために「dressed to impress」な服装だ。",
-  "ko": "그는 면접을 위해 'dressed to impress'하게 옷을 입었어.",
-  "pt": "Ele está \"dressed to impress\" para a entrevista.",
-  "ru": "Он \"dressed to impress\" для интервью.",
-  "th": "เขา 'dressed to impress' สำหรับการสัมภาษณ์",
-  "tr": "Mülakat için \"dressed to impress\" giyinmiş.",
-  "zh": "他 \"dressed to impress\" 去参加面试。"
- },
  "dressed to impress|hook": {
   "ar": "يوم المقابلة. \"dressed to impress\" بدلة وربطة عنق!",
   "de": "Interview‑Tag. Anzug und Krawatte – „dressed to impress“.",
@@ -2161,20 +2030,6 @@
   "th": "แจ็คเก็ตดีนะ, วันนี้เธอมี \"drip\" เลย.",
   "tr": "Güzel ceket, bugün \"drip\" var.",
   "zh": "好夹克，你今天真有 \"drip\"。"
- },
- "drip|hook": {
-  "ar": "سترة جديدة، أحذية جديدة، ثقة جديدة! \"drip\"",
-  "de": "Neue Jacke, neue Schuhe, neues Selbstbewusstsein!",
-  "es": "¡Nueva chaqueta, nuevos zapatos, nueva confianza! \"drip\"",
-  "fr": "Nouvelle veste, nouvelles chaussures, nouvelle confiance !",
-  "hi": "नई जैकेट, नए जूते, नया आत्मविश्वास! \"drip\"",
-  "id": "Jaket baru, sepatu baru, percaya diri baru! \"drip\"",
-  "ja": "新しいジャケットに新しい靴、そして新しい自信！'drip'だね。",
-  "ko": "새 재킷, 새 신발, 새 자신감! \"drip\".",
-  "pt": "Nova jaqueta, novos sapatos, nova confiança! 'drip'",
-  "th": "แจ็คเก็ตใหม่ รองเท้าใหม่ ความมั่นใจใหม่ \"drip\"!",
-  "tr": "Yeni ceket, yeni ayakkabılar, yeni özgüven! \"drip\"",
-  "zh": "新夹克，新鞋子，新自信！\"drip\"。"
  },
  "drop by|ex": {
   "ar": "لا تتردد في أن تمر علينا (\"drop by\") في أي وقت.",
@@ -2247,20 +2102,6 @@
   "th": "เค้กของฉันแบนลง, \"epic fail\" อย่างเต็มที่!",
   "tr": "Kekim düştü. Tam bir \"epic fail!\"",
   "zh": "我的蛋糕塌了，简直是\"epic fail\"！"
- },
- "epic fail|hook": {
-  "ar": "لقد انهارت كعكتي، وشاهدني الجميع! هذا \"epic fail\".",
-  "de": "Mein Kuchen ist zusammengefallen. Alle haben zugesehen! \"epic fail\"",
-  "es": "¡Mi pastel se derrumbó! Todos lo vieron.",
-  "fr": "Mon gâteau s’est effondré. Tout le monde a regardé ! « epic fail »",
-  "hi": "केक गिर गया। सब देख रहे थे! \"epic fail\"",
-  "id": "Kueku runtuh. Semua orang menonton! \"epic fail\"",
-  "ja": "ケーキが崩れた。みんな見てたよ、\"epic fail\"",
-  "ko": "내 케이크가 무너졌어. 모두가 봤어!",
-  "pt": "Meu bolo desabou. Todos assistiram! \"epic fail\"",
-  "th": "เค้กของฉันพังลง ทุกคนดู! \"epic fail\"",
-  "tr": "Kekim çöktü. Herkes izledi!",
-  "zh": "我的蛋糕塌了，大家都在围观，这真是\"epic fail\"！"
  },
  "epic win|ex": {
   "ar": "سجلنا في الثانية الأخيرة. \"Epic win\"!",
@@ -2511,36 +2352,6 @@
   "tr": "Sürekli ayakkabılarını gösteriyor! \"flex\"",
   "zh": "他一直在 flex 他的新运动鞋！"
  },
- "foodie|ex": {
-  "ar": "أختي \"foodie\" (محبة وشغوفة بالطعامات) للغاية.",
-  "de": "Meine Schwester ist ein totaler \"foodie\".",
-  "es": "Mi hermana es una total \"foodie\".",
-  "fr": "Ma sœur est une vraie « foodie ».",
-  "hi": "मेरी बहन पूरी तरह एक \"foodie\" है।",
-  "id": "Saudariku total \"foodie\".",
-  "ja": "私の妹は完全な「foodie」だ。",
-  "ko": "내 여동생은 완전 'foodie'예요.",
-  "pt": "Minha irmã é uma total \"foodie\".",
-  "ru": "Моя сестра — абсолютная «foodie».",
-  "th": "พี่สาวของฉันเป็น \"foodie\" อย่างเต็มที่.",
-  "tr": "Kız kardeşim tam bir \"foodie\".",
-  "zh": "我姐姐是个彻底的 \"foodie\"。"
- },
- "foodie|hook": {
-  "ar": "إنها تقيم كل مطعم في المدينة!",
-  "de": "\"foodie\": Sie bewertet jedes Restaurant in der Stadt!",
-  "es": "¡Ella reseña cada restaurante de la ciudad! Es una \"foodie\".",
-  "fr": "Elle passe en revue chaque restaurant de la ville, c’est une vraie « foodie » !",
-  "hi": "वह एक \"foodie\" है और शहर के हर रेस्तरां की समीक्षा करती है!",
-  "id": "Dia meninjau semua restoran di kota, dia seorang \"foodie\"!",
-  "ja": "彼女は街のすべてのレストランをレビューする「foodie」だ。",
-  "ko": "그녀는 동네 모든 식당을 리뷰해! \"foodie\".",
-  "pt": "Ela faz resenha de todos os restaurantes da cidade!",
-  "ru": "Она «foodie», она пробует каждый ресторан в городе!",
-  "th": "เธอรีวิวทุกร้านอาหารในเมือง! เธอเป็น \"foodie\"",
-  "tr": "Şehirdeki her restoranı inceliyor! 'Foodie'.",
-  "zh": "她点评镇上所有餐馆，简直是个 \"foodie\"。"
- },
  "for sure|ex": {
   "ar": "بيتزا الليلة؟ \"For sure\"!",
   "de": "Pizza heute Abend? \"for sure\"!",
@@ -2569,35 +2380,6 @@
   "th": "ฉันสามารถพึ่งพาเธอได้ไหม?",
   "tr": "Sana güvenebilir miyim? (\"for sure\")",
   "zh": "我能指望你吗？（\"for sure\"）"
- },
- "frenemy|ex": {
-  "ar": "إنها \"frenemy\" بالنسبة لي، وتتنافس معي دائماً.",
-  "de": "Sie ist meine \"frenemy\", immer im Wettbewerb mit mir.",
-  "es": "Ella es mi \"frenemy\", siempre compitiendo conmigo.",
-  "fr": "C’est ma \"frenemy\", toujours en compétition avec moi.",
-  "hi": "वह मेरी \"frenemy\" है, हमेशा मेरे साथ प्रतिस्पर्धा करती है।",
-  "id": "Dia adalah \"frenemy\" ku, selalu bersaing denganku.",
-  "ja": "彼女は私の \"frenemy\" で、いつも私と競い合っている。",
-  "ko": "그녀는 내 \"frenemy\"이고, 항상 나와 경쟁해.",
-  "pt": "Ela é minha \"frenemy\", sempre competindo comigo.",
-  "ru": "Она моя «frenemy», постоянно со мной соревнуется.",
-  "th": "เธอเป็น \"frenemy\" ของฉัน, มักจะแข่งขันกับฉันเสมอ.",
-  "tr": "O benim \"frenemy\"im, her zaman benimle rekabet ediyor.",
-  "zh": "她是我的\"frenemy\"，总是和我竞争。"
- },
- "frenemy|hook": {
-  "ar": "نبتسم، لكننا نتنافس!",
-  "de": "Wir lächeln, aber wir sind 'frenemy'!",
-  "es": "Sonreímos, pero competimos, como un \"frenemy\".",
-  "fr": "On sourit, mais on se fait concurrence, comme des \"frenemy\" !",
-  "hi": "हम मुस्कुराते हैं, लेकिन प्रतिस्पर्धा करते हैं!",
-  "id": "Kita tersenyum, tapi bersaing! \"Frenemy\".",
-  "ja": "「We smile, but we compete!」と聞かれたら、\"frenemy\" と言ってみよう。",
-  "ko": "우리는 웃지만 경쟁해! \"frenemy\"",
-  "pt": "Nós sorrimos, mas competimos!",
-  "th": "เรายิ้มกัน แต่ก็แข่งขันกัน!",
-  "tr": "Gülümseriz ama rekabet ederiz! (\"frenemy\")",
-  "zh": "我们笑着，却在竞争，简直是 \"frenemy\"。"
  },
  "fyi|ex": {
   "ar": "\"FYI\"، المحل يغلق في الخامسة.",
@@ -2853,21 +2635,6 @@
   "pt": "Provas finais semana que vem. Hora de \"hit the books\"!",
   "tr": "Gelecek hafta finaller. \"Hit the books\" zamanı!"
  },
- "hot take|ex": {
-  "ar": "إليك الـ \"hot take\" الخاص بي: الأناناس مكانه على البيتزا.",
-  "de": "Hier ist mein \"hot take\": Ananas gehört auf Pizza.",
-  "es": "Aquí va mi hot take: la piña pertenece a la pizza.",
-  "fr": "Voici mon « hot take » : l'ananas appartient à la pizza.",
-  "hi": "यहाँ मेरा \"hot take\": पाइनएप्पल पिज़्ज़ा पर होना चाहिए।",
-  "id": "Ini \"hot take\"-ku: nanas pantas ada di pizza.",
-  "ja": "これが私のhot takeです：パイナップルはピザに合うべきだ。",
-  "ko": "내 \"hot take\": 파인애플은 피자에 들어가야 해.",
-  "pt": "Aqui vai meu \"hot take\": abacaxi combina com pizza.",
-  "ru": "Вот мой «hot take»: ананас должен быть на пицце.",
-  "th": "นี่คือ \"hot take\" ของฉัน: สับปะรดควรอยู่บนพิซซ่า.",
-  "tr": "İşte benim \"hot take\": ananas pizzada olmalı.",
-  "zh": "这是我的hot take：菠萝应该放在披萨上。"
- },
  "hot take|hook": {
   "ar": "بيتزا بالأناناس هي الأفضل! \"hot take\"",
   "de": "Ananaspizza ist das Beste! \"hot take\"",
@@ -3087,20 +2854,6 @@
   "tr": "O parti biraz \"lame\" idi.",
   "zh": "那个派对有点 \"lame\"。"
  },
- "lame|hook": {
-  "ar": "انتهت الحفلة في الثامنة. أحقاً؟",
-  "de": "Die Party endete um acht. Ernsthaft? \"lame\".",
-  "es": "La fiesta terminó a las ocho. ¡Qué \"lame\"!",
-  "fr": "La fête s'est terminée à huit heures. Sérieusement, c'est \"lame\".",
-  "hi": "पार्टी आठ बजे खत्म हो गई। सच में?",
-  "id": "Pesta selesai jam delapan. Serius? \"Lame\".",
-  "ja": "「Party ended at eight. Seriously?」と聞かれたら、\"lame\" と言ってみよう。",
-  "ko": "파티가 8시에 끝났어. 진짜? 완전 'lame'이야.",
-  "pt": "A festa acabou às oito. É sério?",
-  "th": "งานเลี้ยงจบตอนแปดโมงแล้ว จริงเหรอ?",
-  "tr": "Parti saat sekizde bitti. Ciddi misin? (\"lame\")",
-  "zh": "派对八点就结束了，真是 \"lame\"。"
- },
  "legit|ex": {
   "ar": "هذا المتجر \"legit\"، أختي اشترت أحذية من هناك.",
   "de": "Dieser Laden ist \"legit\", meine Schwester hat dort Schuhe gekauft.",
@@ -3232,19 +2985,6 @@
   "tr": "\"Ngl\", o filmi çok sevdim.",
   "zh": "\"ngl\"，我真的很喜欢那部电影。"
  },
- "ngl|hook": {
-  "ar": "ما رأيك الصادق حول ذلك الفيلم؟",
-  "de": "Ehrliche Meinung zu dem Film? \"ngl\"",
-  "es": "¿Opinión honesta sobre esa película? \"ngl\"",
-  "fr": "Quel est ton avis honnête sur ce film ? « ngl »",
-  "hi": "उस फिल्म के बारे में ईमानदार राय? \"ngl\"",
-  "id": "Pendapat jujur tentang film itu? \"ngl\"",
-  "ko": "그 영화에 대한 솔직한 의견이 뭐야?",
-  "pt": "Opinião sincera sobre esse filme? \"ngl\"",
-  "th": "พูดตรงๆ เกี่ยวกับหนังเรื่องนั้น? \"ngl\"",
-  "tr": "O film hakkında dürüst bir görüş?",
-  "zh": "说实话（\"ngl\"），那部电影你怎么看？"
- },
  "no cap|ex": {
   "ar": "هذه البيتزا هي الأفضل في المدينة، 'no cap'.",
   "de": "Diese Pizza ist die beste der Stadt, „no cap“.",
@@ -3274,34 +3014,6 @@
   "th": "พิซซ่าอร่อยที่สุดในเมืองเลย เชื่อฉันนะ no cap",
   "tr": "Şehrin en iyi pizzası. İnan bana, \"no cap\".",
   "zh": "全城最好的披萨，真的，\"no cap\"。"
- },
- "petty|ex": {
-  "ar": "عدُّ كل كعكة أمر \"petty\"، ألا تعتقد ذلك؟",
-  "de": "Jedes Kekszählen ist petty, findest du nicht?",
-  "es": "Contar cada galleta es \"petty\", ¿no crees?",
-  "fr": "Compter chaque biscuit, c'est petty, non ?",
-  "hi": "हर कुकी गिनना 'petty' है, नहीं लगता?",
-  "id": "Menghitung setiap kue itu petty, bukan?",
-  "ja": "クッキーを一つ一つ数えるのは「petty」だと思わない？",
-  "ko": "모든 쿠키를 하나하나 세는 건 \"petty\"야, 그렇지?",
-  "pt": "Contar cada biscoito é \"petty\", não acha?",
-  "ru": "Считать каждое печенье petty, не так ли?",
-  "th": "การนับคุกกี้ทุกอันเป็นเรื่อง \"petty\" ไม่ใช่หรือ?",
-  "tr": "Her kurabiyeyi saymak \"petty\", sence de öyle değil mi?",
-  "zh": "数每块饼干是\"petty\"，你不觉得吗？"
- },
- "petty|hook": {
-  "ar": "يريد استعادة كعكته؟ قبل أن تتعلم صفة \"petty\"",
-  "de": "Er will seinen Keks zurück? – \"petty\".",
-  "es": "¿Quiere su galleta de vuelta? \"petty\"",
-  "fr": "Il veut récupérer son biscuit ?",
-  "hi": "वह अपनी कुकी वापस चाहता है? यह 'petty' है।",
-  "id": "Dia mau kue-nya kembali?",
-  "ja": "彼はクッキーを取り戻したがっている？「petty」",
-  "ru": "Он хочет вернуть своё печенье?",
-  "th": "เขาต้องการคุกกี้ของเขากลับมาหรือ? นั่นมัน 'petty' มากเลย!",
-  "tr": "O, kurabiyesini geri istiyor mu? \"petty\"",
-  "zh": "他想要把饼干要回来吗？"
  },
  "pig out|ex": {
   "ar": "لقد قمنا بـ 'pig out' على البيتزا ليلة أمس.",

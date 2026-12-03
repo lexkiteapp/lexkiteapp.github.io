@@ -251,7 +251,7 @@
    "mean": "Yes, I'll join.",
    "def": "A short way to say you agree to join.",
    "vi": "Tui vô, tham gia nè",
-   "hook": "Surprise trip this weekend, interested?",
+   "hook": "Weekend trip. Join us?",
    "example": {
     "ctx": "Replying in a group chat",
     "text": "Pizza night? I'm in!"
@@ -274,7 +274,7 @@
    "era": "evergreen",
    "expr": "hype",
    "theme": "agreement",
-   "vi_hook": "Cuối tuần đi chơi bất ngờ, hứng không?",
+   "vi_hook": "Cuối tuần đi chơi, đi không?",
    "vi_ex": "Tối pizza hả? I'm in!"
   },
   {
@@ -391,7 +391,7 @@
    "mean": "Me too.",
    "def": "A short way to say you feel or do the same.",
    "vi": "Tui cũng vậy",
-   "hook": "Monday again. Tired already?",
+   "hook": "Monday again. So tired!",
    "example": {
     "ctx": "Replying to a friend",
     "text": "Tired already? Same."
@@ -414,7 +414,7 @@
    "era": "modern",
    "expr": "shrug",
    "theme": "agreement",
-   "vi_hook": "Lại thứ Hai nữa. Mệt rồi hả?",
+   "vi_hook": "Lại thứ Hai. Mệt quá!",
    "vi_ex": "Mệt rồi hả? Same."
   },
   {
@@ -598,7 +598,7 @@
    "hook": "Pizza and a movie again?",
    "example": {
     "ctx": "Planning a weekend with friends",
-    "text": "My weekend plan is basic: pizza and a movie."
+    "text": "My plan is so basic."
    },
    "quiz": {
     "ask": "\"Basic\" in slang means…",
@@ -619,7 +619,7 @@
    "expr": "deadpan",
    "theme": "criticism",
    "vi_hook": "Lại pizza với phim nữa hả?",
-   "vi_ex": "Kế hoạch cuối tuần của tui basic lắm: pizza với phim."
+   "vi_ex": "Kế hoạch của tui basic quá."
   },
   {
    "key": "cheap",
@@ -731,7 +731,7 @@
    "mean": "Boring or disappointing.",
    "def": "Used for things that are dull or not cool.",
    "vi": "Nhạt, dở ẹc",
-   "hook": "Party ended at eight. Seriously?",
+   "hook": "It ended at eight?",
    "example": {
     "ctx": "Leaving a party",
     "text": "That party was kind of lame."
@@ -754,7 +754,7 @@
    "era": "evergreen",
    "expr": "deadpan",
    "theme": "criticism",
-   "vi_hook": "Tiệc tan lúc tám giờ. Thiệt hả?",
+   "vi_hook": "Tám giờ đã tan rồi à?",
    "vi_ex": "Bữa tiệc đó hơi lame á."
   },
   {
@@ -1116,13 +1116,13 @@
    ],
    "pos": "noun",
    "ipa": "/ˈfrenəmi/",
-   "mean": "A friend who is also a rival.",
+   "mean": "A friend and a rival.",
    "def": "Someone who acts friendly but competes with you.",
    "vi": "Bạn mà như đối thủ",
-   "hook": "We smile, but we compete!",
+   "hook": "Smiles, but we compete!",
    "example": {
     "ctx": "Talking about a classmate",
-    "text": "She's my frenemy, always competing with me."
+    "text": "She's my frenemy at school."
    },
    "quiz": {
     "ask": "A \"frenemy\" is…",
@@ -1142,8 +1142,8 @@
    "era": "modern",
    "expr": "confused",
    "theme": "drama",
-   "vi_hook": "Cười với nhau mà ngầm đua nhau!",
-   "vi_ex": "Nó là frenemy của tui, lúc nào cũng đua với tui."
+   "vi_hook": "Cười đó, nhưng vẫn đua nhau!",
+   "vi_ex": "Nó là frenemy của tui ở trường."
   },
   {
    "key": "low blow",
@@ -1184,13 +1184,13 @@
    "forms": [],
    "pos": "adj",
    "ipa": "/ˈpeti/",
-   "mean": "Upset about tiny, unimportant things.",
+   "mean": "Upset about tiny things.",
    "def": "Used for someone who makes a big deal out of small things.",
    "vi": "Nhỏ nhen, chấp nhặt",
    "hook": "He wants his cookie back?",
    "example": {
     "ctx": "Talking about a classmate",
-    "text": "Counting every cookie is petty, don't you think?"
+    "text": "Counting cookies is so petty."
    },
    "quiz": {
     "ask": "\"Petty\" means worried about…",
@@ -1211,7 +1211,7 @@
    "expr": "deadpan",
    "theme": "drama",
    "vi_hook": "Đòi lại cái bánh quy luôn hả?",
-   "vi_ex": "Đếm từng cái bánh quy là petty quá, bạn thấy không?"
+   "vi_ex": "Đếm từng cái bánh thì petty quá."
   },
   {
    "key": "red flag",
@@ -1297,7 +1297,7 @@
    "mean": "Say something a little rude.",
    "def": "To insult someone in a sneaky, indirect way.",
    "vi": "Nói xéo, mỉa mai",
-   "hook": "She smiled, then insulted my hat!",
+   "hook": "She just mocked my hat!",
    "example": {
     "ctx": "Talking about a classmate",
     "text": "She threw shade at my new hat."
@@ -1320,7 +1320,7 @@
    "era": "modern",
    "expr": "smirk",
    "theme": "drama",
-   "vi_hook": "Cổ cười rồi khịa cái nón của tui!",
+   "vi_hook": "Nó vừa chê cái mũ của tui!",
    "vi_ex": "Cổ threw shade vào cái nón mới của tui."
   },
   {
@@ -1404,7 +1404,7 @@
    "hook": "Interview day. Suit and tie!",
    "example": {
     "ctx": "Before a big event",
-    "text": "He's dressed to impress for the interview."
+    "text": "He came dressed to impress."
    },
    "quiz": {
     "ask": "It means wearing…",
@@ -1425,7 +1425,7 @@
    "expr": "proud",
    "theme": "fashion",
    "vi_hook": "Ngày phỏng vấn. Vest cà vạt đầy đủ!",
-   "vi_ex": "Ổng dressed to impress cho buổi phỏng vấn."
+   "vi_ex": "Anh ấy tới, dressed to impress luôn."
   },
   {
    "key": "drip",
@@ -1435,7 +1435,7 @@
    "mean": "Very stylish clothes.",
    "def": "Slang for cool clothes and a stylish look.",
    "vi": "Phong cách chất lừ",
-   "hook": "New jacket, new shoes, new confidence!",
+   "hook": "New shoes! So cool!",
    "example": {
     "ctx": "Seeing a friend's outfit",
     "text": "Nice jacket, you've got drip today."
@@ -1458,7 +1458,7 @@
    "era": "gen-z",
    "expr": "love",
    "theme": "fashion",
-   "vi_hook": "Áo mới, giày mới, tự tin mới!",
+   "vi_hook": "Giày mới! Ngầu quá!",
    "vi_ex": "Áo khoác xịn quá, hôm nay bạn có drip nha."
   },
   {
@@ -1718,7 +1718,7 @@
    "mean": "Sad and a little disappointed.",
    "def": "Used when something small has let you down.",
    "vi": "Buồn buồn, hụt hẫng",
-   "hook": "Trip canceled. Everyone is sad!",
+   "hook": "Trip canceled. So sad!",
    "example": {
     "ctx": "After a cancellation",
     "text": "I'm bummed out about the trip."
@@ -1741,7 +1741,7 @@
    "era": "evergreen",
    "expr": "sad",
    "theme": "feelings",
-   "vi_hook": "Chuyến đi bị hủy. Ai cũng buồn!",
+   "vi_hook": "Hủy chuyến rồi. Buồn ghê!",
    "vi_ex": "Tui bummed out vì chuyến đi bị hủy."
   },
   {
@@ -2000,10 +2000,10 @@
    "mean": "Fear of missing out.",
    "def": "The worry that others are having fun or doing something great without you.",
    "vi": "Sợ bỏ lỡ mọi thứ",
-   "hook": "Everyone's at the party except me!",
+   "hook": "They party without me!",
    "example": {
     "ctx": "Scrolling photos at home",
-    "text": "I have serious FOMO when I see party photos."
+    "text": "I get FOMO from party photos."
    },
    "quiz": {
     "ask": "FOMO is the fear of…",
@@ -2023,8 +2023,8 @@
    "era": "modern",
    "expr": "panic",
    "theme": "feelings",
-   "vi_hook": "Ai cũng đi tiệc, trừ tui!",
-   "vi_ex": "Thấy hình đi tiệc là tui bị FOMO nặng."
+   "vi_hook": "Tụi nó đi tiệc, bỏ tui!",
+   "vi_ex": "Xem hình tiệc là tui bị FOMO."
   },
   {
    "key": "get on my nerves",
@@ -2243,13 +2243,13 @@
    ],
    "pos": "phrase",
    "ipa": "/ˈhɪts ˈdɪfərənt/",
-   "mean": "It feels extra special.",
+   "mean": "Feels extra special.",
    "def": "Used when something feels better or more emotional than usual.",
    "vi": "Cảm giác khác hẳn luôn",
-   "hook": "Why is pizza better after soccer?",
+   "hook": "Why is this pizza so good?",
    "example": {
     "ctx": "Eating with friends after a game",
-    "text": "Pizza hits different after a long soccer game."
+    "text": "Pizza hits different after soccer."
    },
    "quiz": {
     "ask": "\"Hits different\" means it feels…",
@@ -2269,8 +2269,8 @@
    "era": "gen-z",
    "expr": "love",
    "theme": "feelings",
-   "vi_hook": "Sao pizza sau khi đá banh lại ngon hơn vậy?",
-   "vi_ex": "Pizza hits different sau trận bóng dài."
+   "vi_hook": "Sao pizza này ngon dữ vậy?",
+   "vi_ex": "Đá banh xong thì pizza hits different."
   },
   {
    "key": "I'm over it",
@@ -2282,7 +2282,7 @@
    "mean": "I'm tired of this.",
    "def": "Used when you no longer care or enjoy something.",
    "vi": "Chán rồi, hết hứng",
-   "hook": "Everyone still talks about that trend!",
+   "hook": "That old trend again?",
    "example": {
     "ctx": "Talking about a trend",
     "text": "That trend is old. I'm over it."
@@ -2305,7 +2305,7 @@
    "era": "evergreen",
    "expr": "deadpan",
    "theme": "feelings",
-   "vi_hook": "Ai cũng còn nói về trend đó!",
+   "vi_hook": "Lại cái trend cũ đó hả?",
    "vi_ex": "Trend đó cũ rồi. I'm over it."
   },
   {
@@ -2460,7 +2460,7 @@
    "mean": "Loving something a lot.",
    "def": "Used when you love something very much.",
    "vi": "Mê mệt",
-   "hook": "I replayed this song twenty times!",
+   "hook": "This song, on repeat!",
    "example": {
     "ctx": "Talking about music",
     "text": "I'm obsessed with this new song."
@@ -2483,7 +2483,7 @@
    "era": "modern",
    "expr": "love",
    "theme": "feelings",
-   "vi_hook": "Tui nghe bài này lặp lại hai chục lần rồi!",
+   "vi_hook": "Bài này nghe hoài luôn!",
    "vi_ex": "Tui obsessed với bài hát mới này luôn."
   },
   {
@@ -2562,7 +2562,7 @@
    "mean": "Super excited.",
    "def": "Used when you feel excited and full of energy.",
    "vi": "Hào hứng quá",
-   "hook": "Concert tonight! Can you believe it?",
+   "hook": "Concert tonight! Yes!",
    "example": {
     "ctx": "Talking about a concert",
     "text": "I'm so pumped for the concert!"
@@ -2585,7 +2585,7 @@
    "era": "evergreen",
    "expr": "hype",
    "theme": "feelings",
-   "vi_hook": "Tối nay có concert! Tin nổi không?",
+   "vi_hook": "Tối nay đi concert! Đã quá!",
    "vi_ex": "Tui pumped cho buổi concert lắm!"
   },
   {
@@ -2772,7 +2772,7 @@
    "mean": "That food is really delicious.",
    "def": "Slang for food that tastes amazing.",
    "vi": "Ngon đỉnh",
-   "hook": "Mom's pasta tastes unreal tonight!",
+   "hook": "Mom's pasta tastes so good!",
    "example": {
     "ctx": "At a family dinner",
     "text": "Mom's pasta is bussin tonight."
@@ -2795,7 +2795,7 @@
    "era": "gen-z",
    "expr": "love",
    "theme": "food",
-   "vi_hook": "Mì Ý của mẹ tối nay ngon dữ!",
+   "vi_hook": "Mì Ý mẹ nấu ngon quá!",
    "vi_ex": "Mì Ý của mẹ tối nay bussin luôn."
   },
   {
@@ -2943,13 +2943,13 @@
    "forms": [],
    "pos": "noun",
    "ipa": "/ˈfuːdi/",
-   "mean": "A person who loves good food.",
+   "mean": "A person who loves food.",
    "def": "Someone who enjoys trying and talking about food.",
    "vi": "Người mê ẩm thực",
-   "hook": "She reviews every restaurant in town!",
+   "hook": "She knows every café!",
    "example": {
     "ctx": "Talking about a new spot",
-    "text": "My sister is a total foodie."
+    "text": "My sister is a foodie."
    },
    "quiz": {
     "ask": "A \"foodie\" is…",
@@ -2969,8 +2969,8 @@
    "era": "modern",
    "expr": "love",
    "theme": "food",
-   "vi_hook": "Cổ review hết quán trong thành phố!",
-   "vi_ex": "Chị tui là foodie chính hiệu."
+   "vi_hook": "Quán nào nó cũng biết!",
+   "vi_ex": "Chị tui là một foodie."
   },
   {
    "key": "grab a bite",
@@ -3264,7 +3264,7 @@
    "mean": "A close friend.",
    "def": "A friendly word for a friend.",
    "vi": "Bạn thân, anh bạn",
-   "hook": "Who studies with you every night?",
+   "hook": "Who studies with you?",
    "example": {
     "ctx": "Introducing a friend",
     "text": "He's my study buddy."
@@ -3287,7 +3287,7 @@
    "era": "evergreen",
    "expr": "love",
    "theme": "friends",
-   "vi_hook": "Ai học chung với bạn mỗi tối?",
+   "vi_hook": "Ai học chung với bạn vậy?",
    "vi_ex": "Ổng là study buddy của tui."
   },
   {
@@ -3404,7 +3404,7 @@
    "mean": "Too needy and always near.",
    "def": "Describes someone who wants too much attention.",
    "vi": "Hay bám người",
-   "hook": "She texts me every five minutes!",
+   "hook": "She texts me nonstop!",
    "example": {
     "ctx": "Talking about a friend",
     "text": "My puppy is so clingy."
@@ -3427,7 +3427,7 @@
    "era": "modern",
    "expr": "smirk",
    "theme": "friends",
-   "vi_hook": "Cổ nhắn tui mỗi năm phút!",
+   "vi_hook": "Nó nhắn tin cho tui hoài!",
    "vi_ex": "Con cún của tui clingy ghê."
   },
   {
@@ -3647,13 +3647,13 @@
    "forms": [],
    "pos": "noun",
    "ipa": "/ˈmɪkst ˈsɪɡnəlz/",
-   "mean": "Confusing messages from someone.",
+   "mean": "Confusing messages.",
    "def": "When someone's words and actions don't match.",
    "vi": "Tín hiệu lẫn lộn",
-   "hook": "He likes me? He ignores me?",
+   "hook": "Does he like me or not?",
    "example": {
     "ctx": "Talking about a friend",
-    "text": "He sends mixed signals about the trip."
+    "text": "He sends me mixed signals."
    },
    "quiz": {
     "ask": "\"Mixed signals\" are…",
@@ -3673,8 +3673,8 @@
    "era": "evergreen",
    "expr": "confused",
    "theme": "friends",
-   "vi_hook": "Ổng thích tui? Ổng lơ tui?",
-   "vi_ex": "Ổng gửi mixed signals về chuyến đi."
+   "vi_hook": "Ảnh có thích tui không ta?",
+   "vi_ex": "Ảnh toàn gửi mixed signals."
   },
   {
    "key": "my pleasure",
@@ -3788,7 +3788,7 @@
    "mean": "Notice how others feel.",
    "def": "To sense the mood and act wisely.",
    "vi": "Biết nhìn tình huống",
-   "hook": "Everyone's sad, and he jokes!",
+   "hook": "We're sad. He jokes?",
    "example": {
     "ctx": "Talking about manners",
     "text": "Read the room before telling that joke."
@@ -3811,7 +3811,7 @@
    "era": "modern",
    "expr": "deadpan",
    "theme": "friends",
-   "vi_hook": "Ai cũng buồn mà ổng cứ đùa!",
+   "vi_hook": "Đang buồn mà nó giỡn?",
    "vi_ex": "Read the room trước khi kể chuyện đó nha."
   },
   {
@@ -3824,7 +3824,7 @@
    "mean": "Tease someone in a funny way.",
    "def": "To joke about someone's flaws, often as a game.",
    "vi": "Chọc cho vui",
-   "hook": "My friends mocked my hat. Lovingly!",
+   "hook": "They joked about my hat!",
    "example": {
     "ctx": "At a party",
     "text": "My friends roasted my hat."
@@ -3847,7 +3847,7 @@
    "era": "modern",
    "expr": "laugh",
    "theme": "friends",
-   "vi_hook": "Tụi bạn chọc cái nón tui. Thương thôi!",
+   "vi_hook": "Tụi nó chọc cái mũ của tui!",
    "vi_ex": "Tụi bạn roasted cái nón của tui."
   },
   {
@@ -4068,7 +4068,7 @@
    "mean": "You can do it!",
    "def": "A way to encourage someone.",
    "vi": "Bạn làm được mà",
-   "hook": "Big exam tomorrow. I'm scared!",
+   "hook": "Big test. I'm scared!",
    "example": {
     "ctx": "Cheering a friend",
     "text": "Deep breath, you've got this!"
@@ -4091,7 +4091,7 @@
    "era": "evergreen",
    "expr": "proud",
    "theme": "friends",
-   "vi_hook": "Mai thi lớn. Tui sợ quá!",
+   "vi_hook": "Thi lớn rồi. Tui sợ quá!",
    "vi_ex": "Hít thở sâu, you've got this!"
   },
   {
@@ -4353,7 +4353,7 @@
    "mean": "Slow and delayed connection.",
    "def": "A delay between what you do and what happens on screen.",
    "vi": "Bị giật, trễ",
-   "hook": "My game freezes every second!",
+   "hook": "My game keeps freezing!",
    "example": {
     "ctx": "Playing online",
     "text": "There's too much lag, I can't play."
@@ -4376,7 +4376,7 @@
    "era": "modern",
    "expr": "furious",
    "theme": "gaming",
-   "vi_hook": "Game của tui đơ mỗi giây!",
+   "vi_hook": "Game cứ đứng hình hoài!",
    "vi_ex": "Lag quá trời, tui chơi không nổi."
   },
   {
@@ -4425,7 +4425,7 @@
    "mean": "A beginner who is still learning.",
    "def": "A person new to a game or skill.",
    "vi": "Gà mờ",
-   "hook": "He's new and presses everything!",
+   "hook": "He presses everything!",
    "example": {
     "ctx": "Playing with friends",
     "text": "I'm a noob, so please be patient."
@@ -4448,7 +4448,7 @@
    "era": "modern",
    "expr": "cringe",
    "theme": "gaming",
-   "vi_hook": "Nó mới chơi, bấm lung tung!",
+   "vi_hook": "Nó bấm lung tung hết!",
    "vi_ex": "Tui là noob, nên làm ơn kiên nhẫn nha."
   },
   {
@@ -4497,7 +4497,7 @@
    "mean": "Too powerful in a game.",
    "def": "Short for overpowered; used when something is unfairly strong.",
    "vi": "Mạnh bất thường",
-   "hook": "That sword beats every other one!",
+   "hook": "That sword always wins!",
    "example": {
     "ctx": "Talking about a game",
     "text": "That new sword is totally OP."
@@ -4520,7 +4520,7 @@
    "era": "modern",
    "expr": "shock",
    "theme": "gaming",
-   "vi_hook": "Cây kiếm đó mạnh hơn mọi cây khác!",
+   "vi_hook": "Cây kiếm đó đánh đâu thắng đó!",
    "vi_ex": "Cây kiếm mới đó OP thật sự."
   },
   {
@@ -4534,7 +4534,7 @@
    "mean": "Leave a game in anger.",
    "def": "To stop playing suddenly because you are upset.",
    "vi": "Giận quá thoát game",
-   "hook": "He lost, then closed everything!",
+   "hook": "He lost and just left!",
    "example": {
     "ctx": "Playing online",
     "text": "He rage quit after he lost."
@@ -4557,7 +4557,7 @@
    "era": "modern",
    "expr": "furious",
    "theme": "gaming",
-   "vi_hook": "Ổng thua rồi tắt hết luôn!",
+   "vi_hook": "Thua cái là nó thoát luôn!",
    "vi_ex": "Ổng rage quit sau khi thua."
   },
   {
@@ -4677,7 +4677,7 @@
    "hook": "Pineapple pizza is the best!",
    "example": {
     "ctx": "Chatting about food",
-    "text": "Here's my hot take: pineapple belongs on pizza."
+    "text": "Hot take: pineapple on pizza wins."
    },
    "quiz": {
     "ask": "A \"hot take\" is…",
@@ -4698,7 +4698,7 @@
    "expr": "smirk",
    "theme": "honesty",
    "vi_hook": "Pizza dứa là ngon nhất!",
-   "vi_ex": "Hot take nè: dứa hợp với pizza đó."
+   "vi_ex": "Hot take: pizza thơm là số một."
   },
   {
    "key": "just kidding",
@@ -4780,7 +4780,7 @@
    "mean": "Not gonna lie.",
    "def": "Short for \"not gonna lie\", before an honest opinion.",
    "vi": "Nói thật nha",
-   "hook": "Honest opinion about that movie?",
+   "hook": "Did you like the movie?",
    "example": {
     "ctx": "Texting",
     "text": "Ngl, I loved that movie."
@@ -4803,7 +4803,7 @@
    "era": "gen-z",
    "expr": "smirk",
    "theme": "honesty",
-   "vi_hook": "Nói thiệt phim đó sao?",
+   "vi_hook": "Phim đó bạn thích không?",
    "vi_ex": "Ngl, tui mê phim đó lắm."
   },
   {
@@ -5020,10 +5020,10 @@
    "mean": "That is not true.",
    "def": "Used to say that someone is lying or exaggerating.",
    "vi": "Xạo quá, không đúng đâu",
-   "hook": "I ran a marathon yesterday!",
+   "hook": "I ran twenty miles!",
    "example": {
     "ctx": "Chatting with a friend at school",
-    "text": "You ran a marathon yesterday? That's cap."
+    "text": "Twenty miles? That's cap."
    },
    "quiz": {
     "ask": "\"That's cap\" means…",
@@ -5043,8 +5043,8 @@
    "era": "gen-z",
    "expr": "smirk",
    "theme": "honesty",
-   "vi_hook": "Hôm qua tui chạy marathon đó!",
-   "vi_ex": "Hôm qua bạn chạy marathon á? That's cap."
+   "vi_hook": "Tui chạy ba chục cây số đó!",
+   "vi_ex": "Ba chục cây số? That's cap."
   },
   {
    "key": "the real deal",
@@ -5123,10 +5123,10 @@
    ],
    "pos": "noun",
    "ipa": "/ˌʌnˈpɑːpjələr əˈpɪnjən/",
-   "mean": "A view most people disagree with.",
+   "mean": "A view few people share.",
    "def": "An opinion many people may not share.",
    "vi": "Ý kiến ít ai đồng tình",
-   "hook": "Everyone hates Mondays. Do you?",
+   "hook": "You hate Mondays too?",
    "example": {
     "ctx": "Chatting with friends",
     "text": "Unpopular opinion: Mondays are fine."
@@ -5149,7 +5149,7 @@
    "era": "modern",
    "expr": "smirk",
    "theme": "honesty",
-   "vi_hook": "Ai cũng ghét thứ Hai. Bạn thì sao?",
+   "vi_hook": "Bạn cũng ghét thứ Hai hả?",
    "vi_ex": "Unpopular opinion: thứ Hai cũng ổn mà."
   },
   {
@@ -5303,7 +5303,7 @@
    "mean": "A big, funny failure.",
    "def": "A mistake or failure that is so big it is almost funny.",
    "vi": "Thất bại hoành tráng",
-   "hook": "My cake collapsed. Everyone watched!",
+   "hook": "My cake just fell!",
    "example": {
     "ctx": "Looking at a kitchen mess",
     "text": "My cake fell flat. Total epic fail!"
@@ -5326,7 +5326,7 @@
    "era": "modern",
    "expr": "laugh",
    "theme": "mistakes",
-   "vi_hook": "Bánh của tui xẹp. Ai cũng thấy!",
+   "vi_hook": "Bánh của tui sập rồi!",
    "vi_ex": "Bánh tui xẹp lép. Epic fail thiệt sự!"
   },
   {
@@ -5829,7 +5829,7 @@
    "mean": "It's free, from the owner.",
    "def": "Used when a restaurant gives you something for free.",
    "vi": "Quán tặng, miễn phí",
-   "hook": "Surprise! Dessert costs nothing today!",
+   "hook": "Free dessert today? Really?",
    "example": {
     "ctx": "At a small café",
     "text": "Dessert is on the house today!"
@@ -5852,7 +5852,7 @@
    "era": "evergreen",
    "expr": "love",
    "theme": "money",
-   "vi_hook": "Bất ngờ chưa! Hôm nay tráng miệng miễn phí!",
+   "vi_hook": "Hôm nay tráng miệng miễn phí thiệt hả?",
    "vi_ex": "Hôm nay món tráng miệng on the house nha!"
   },
   {
@@ -5868,7 +5868,7 @@
    "hook": "He counts every coin twice!",
    "example": {
     "ctx": "Joking about a friend",
-    "text": "My dad is a penny-pincher."
+    "text": "My dad's a penny-pincher."
    },
    "quiz": {
     "ask": "A \"penny-pincher\" is…",
@@ -5889,7 +5889,7 @@
    "expr": "smirk",
    "theme": "money",
    "vi_hook": "Ổng đếm từng đồng hai lần!",
-   "vi_ex": "Ba tui là penny-pincher chính hiệu."
+   "vi_ex": "Ba tui là một penny-pincher."
   },
   {
    "key": "splurge",
@@ -6249,7 +6249,7 @@
    "mean": "Let's get started.",
    "def": "Used to say it's time to start or leave.",
    "vi": "Đi thôi nào",
-   "hook": "Backpacks packed. Everyone ready?",
+   "hook": "Bags packed. Ready?",
    "example": {
     "ctx": "Leaving for a trip",
     "text": "Backpacks on, let's roll!"
@@ -6272,7 +6272,7 @@
    "era": "evergreen",
    "expr": "hype",
    "theme": "plans",
-   "vi_hook": "Balo đeo rồi. Ai sẵn sàng chưa?",
+   "vi_hook": "Xếp đồ xong chưa?",
    "vi_ex": "Balo lên vai, let's roll!"
   },
   {
@@ -6806,7 +6806,7 @@
    "mean": "Unforgettable and amazing.",
    "def": "Describes something so famous or stylish that people remember it forever.",
    "vi": "Quá kinh điển, huyền thoại",
-   "hook": "Everyone remembers that red jacket!",
+   "hook": "Remember that red coat?",
    "example": {
     "ctx": "Looking at party photos",
     "text": "That red jacket is truly iconic."
@@ -6829,7 +6829,7 @@
    "era": "modern",
    "expr": "love",
    "theme": "praise",
-   "vi_hook": "Ai cũng nhớ cái áo khoác đỏ đó!",
+   "vi_hook": "Nhớ cái áo khoác đỏ đó không?",
    "vi_ex": "Cái áo khoác đỏ đó iconic thiệt sự."
   },
   {
@@ -6873,13 +6873,13 @@
    "forms": [],
    "pos": "noun",
    "ipa": "/ˌmeɪn ˈkærəktɚ ˈenɚdʒi/",
-   "mean": "Acting like the movie's star.",
+   "mean": "Acting like a star.",
    "def": "The confident feeling of someone who acts like the hero of their own story.",
    "vi": "Tự tin như nhân vật chính",
-   "hook": "She walks in like a star!",
+   "hook": "She walks like a star!",
    "example": {
     "ctx": "Walking into a party",
-    "text": "She entered with main character energy."
+    "text": "She has main character energy."
    },
    "quiz": {
     "ask": "\"Main character energy\" is…",
@@ -6899,8 +6899,8 @@
    "era": "gen-z",
    "expr": "proud",
    "theme": "praise",
-   "vi_hook": "Cổ bước vô như ngôi sao!",
-   "vi_ex": "Cổ bước vào với main character energy."
+   "vi_hook": "Nó đi như ngôi sao vậy!",
+   "vi_ex": "Nó đúng kiểu main character energy."
   },
   {
    "key": "nailed it",
@@ -6913,7 +6913,7 @@
    "mean": "I did it perfectly.",
    "def": "Used when you did something exactly right.",
    "vi": "Làm quá chuẩn",
-   "hook": "My speech got a standing ovation!",
+   "hook": "My speech went so well!",
    "example": {
     "ctx": "After a performance",
     "text": "I nailed it! The teacher clapped."
@@ -6936,7 +6936,7 @@
    "era": "evergreen",
    "expr": "proud",
    "theme": "praise",
-   "vi_hook": "Bài phát biểu của tui được vỗ tay đứng!",
+   "vi_hook": "Bài nói của tui ổn quá!",
    "vi_ex": "I nailed it! Cô giáo vỗ tay luôn."
   },
   {
@@ -7155,13 +7155,13 @@
    ],
    "pos": "phrase",
    "ipa": "/ˌʌndɚˈstʊd ði əˈsaɪnmənt/",
-   "mean": "Did it perfectly.",
+   "mean": "Did it just right.",
    "def": "Used to praise someone who did exactly what was needed, with style.",
    "vi": "Làm quá chuẩn, hiểu bài",
-   "hook": "Movie party. Full pirate costume!",
+   "hook": "A full pirate costume!",
    "example": {
     "ctx": "After a themed party",
-    "text": "Pirate costume? She understood the assignment."
+    "text": "She understood the assignment."
    },
    "quiz": {
     "ask": "It praises someone who…",
@@ -7181,8 +7181,8 @@
    "era": "gen-z",
    "expr": "proud",
    "theme": "praise",
-   "vi_hook": "Tiệc phim. Hóa trang cướp biển full bộ!",
-   "vi_ex": "Hóa trang cướp biển hả? Cổ understood the assignment."
+   "vi_hook": "Hóa trang cướp biển đủ bộ!",
+   "vi_ex": "Nó understood the assignment luôn."
   },
   {
    "key": "big mood",
@@ -7192,7 +7192,7 @@
    "mean": "That's exactly how I feel.",
    "def": "Used when something matches your feeling perfectly.",
    "vi": "Đúng tâm trạng luôn",
-   "hook": "Sleepy cat. Exactly my feelings!",
+   "hook": "That sleepy cat is me!",
    "example": {
     "ctx": "Seeing a funny meme",
     "text": "That sleepy cat is a big mood."
@@ -7215,7 +7215,7 @@
    "era": "gen-z",
    "expr": "laugh",
    "theme": "reactions",
-   "vi_hook": "Mèo ngủ gật. Y chang tâm trạng tui!",
+   "vi_hook": "Con mèo ngủ gật đó là tui!",
    "vi_ex": "Con mèo buồn ngủ đó là big mood."
   },
   {
@@ -7264,7 +7264,7 @@
    "mean": "I can't believe it.",
    "def": "A short reaction to something silly or unbelievable.",
    "vi": "Trời ơi, thiệt hả bro",
-   "hook": "You forgot your homework again?",
+   "hook": "No homework again?",
    "example": {
     "ctx": "Reacting to a mistake",
     "text": "Bruh, you forgot your homework again?"
@@ -7287,7 +7287,7 @@
    "era": "gen-z",
    "expr": "deadpan",
    "theme": "reactions",
-   "vi_hook": "Bạn lại quên bài tập nữa hả?",
+   "vi_hook": "Lại quên bài tập hả?",
    "vi_ex": "Bruh, bạn lại quên bài tập nữa hả?"
   },
   {
@@ -7573,7 +7573,7 @@
    "mean": "A person or thing in chaos.",
    "def": "Used for someone or something very messy.",
    "vi": "Hỗn loạn",
-   "hook": "Late, lost, and unprepared today!",
+   "hook": "I'm late and so lost!",
    "example": {
     "ctx": "Talking about a bad day",
     "text": "Today I'm a total hot mess."
@@ -7596,7 +7596,7 @@
    "era": "modern",
    "expr": "cringe",
    "theme": "reactions",
-   "vi_hook": "Hôm nay trễ giờ, lạc đường, chưa chuẩn bị!",
+   "vi_hook": "Tui vừa trễ vừa rối!",
    "vi_ex": "Hôm nay tui đúng là hot mess."
   },
   {
@@ -8057,7 +8057,7 @@
    "mean": "A look that says you are not sure.",
    "def": "A look from the corner of your eye showing doubt.",
    "vi": "Liếc xéo nghi ngờ",
-   "hook": "She looked at me sideways. Why?",
+   "hook": "Why that look at me?",
    "example": {
     "ctx": "Hearing a silly claim",
     "text": "She gave me the side-eye."
@@ -8080,7 +8080,7 @@
    "era": "modern",
    "expr": "smirk",
    "theme": "reactions",
-   "vi_hook": "Cổ liếc xéo tui. Sao vậy?",
+   "vi_hook": "Sao nhìn tui kiểu đó?",
    "vi_ex": "Cổ liếc tui một cái side-eye."
   },
   {
@@ -8229,7 +8229,7 @@
    "mean": "I'm confused and surprised.",
    "def": "Used when you didn't understand or can't believe something.",
    "vi": "Khoan, cái gì?",
-   "hook": "The party's tomorrow? Not today?",
+   "hook": "The party's today?",
    "example": {
     "ctx": "Chatting with a friend",
     "text": "Wait, what? The party is tomorrow?"
@@ -8252,7 +8252,7 @@
    "era": "evergreen",
    "expr": "confused",
    "theme": "reactions",
-   "vi_hook": "Mai mới tiệc? Không phải hôm nay hả?",
+   "vi_hook": "Tiệc là hôm nay hả?",
    "vi_ex": "Wait, what? Tiệc là ngày mai hả?"
   },
   {
@@ -8409,7 +8409,7 @@
    "mean": "Study at the last minute.",
    "def": "To study many things quickly just before a test.",
    "vi": "Học nhồi nhét",
-   "hook": "Exam tomorrow. I haven't studied!",
+   "hook": "Test today. No study!",
    "example": {
     "ctx": "Waiting outside class",
     "text": "I must cram for math."
@@ -8432,7 +8432,7 @@
    "era": "evergreen",
    "expr": "panic",
    "theme": "school",
-   "vi_hook": "Mai thi rồi. Tui chưa học gì hết!",
+   "vi_hook": "Nay thi mà chưa học!",
    "vi_ex": "Tui phải cram môn toán."
   },
   {
@@ -8728,7 +8728,7 @@
    "mean": "The teacher's favorite student.",
    "def": "A student who gets special favor from the teacher.",
    "vi": "Học trò cưng của cô",
-   "hook": "She always sits front, always smiles!",
+   "hook": "She always sits in front!",
    "example": {
     "ctx": "Joking in class",
     "text": "Sam is the teacher's pet."
@@ -8751,7 +8751,7 @@
    "era": "evergreen",
    "expr": "smirk",
    "theme": "school",
-   "vi_hook": "Cổ luôn ngồi bàn đầu, luôn cười!",
+   "vi_hook": "Nó lúc nào cũng ngồi bàn đầu!",
    "vi_ex": "Sam là teacher's pet."
   },
   {
@@ -8984,7 +8984,7 @@
    "mean": "Big excitement about something.",
    "def": "Strong excitement from many people.",
    "vi": "Cơn sốt",
-   "hook": "Everyone's excited for this movie!",
+   "hook": "Why is it so famous?",
    "example": {
     "ctx": "Talking about a movie",
     "text": "Is the movie worth the hype?"
@@ -9007,7 +9007,7 @@
    "era": "modern",
    "expr": "hype",
    "theme": "social-media",
-   "vi_hook": "Ai cũng háo hức xem phim này!",
+   "vi_hook": "Sao ai cũng nhắc nó vậy?",
    "vi_ex": "Phim này có xứng với hype không?"
   },
   {
@@ -9053,13 +9053,13 @@
    ],
    "pos": "noun",
    "ipa": "/ˈɪnfluənsɚ/",
-   "mean": "A person with many online followers.",
+   "mean": "A person with many fans.",
    "def": "Someone who shapes what others buy or like online.",
    "vi": "Người có sức ảnh hưởng",
-   "hook": "She has a million followers!",
+   "hook": "So many followers!",
    "example": {
     "ctx": "Talking about a famous user",
-    "text": "My cousin wants to be an influencer."
+    "text": "She wants to be an influencer."
    },
    "quiz": {
     "ask": "An \"influencer\" has…",
@@ -9079,8 +9079,8 @@
    "era": "modern",
    "expr": "smug",
    "theme": "social-media",
-   "vi_hook": "Cổ có một triệu người theo dõi!",
-   "vi_ex": "Em họ tui muốn làm influencer."
+   "vi_hook": "Nhiều người theo dõi quá!",
+   "vi_ex": "Nó muốn làm influencer."
   },
   {
    "key": "IRL",
@@ -9092,7 +9092,7 @@
    "mean": "In real life.",
    "def": "Short for \"in real life\", used to compare with online.",
    "vi": "Ngoài đời thật",
-   "hook": "We only chatted online before!",
+   "hook": "We only chatted online!",
    "example": {
     "ctx": "Chatting online",
     "text": "I met her IRL last week."
@@ -9115,7 +9115,7 @@
    "era": "modern",
    "expr": "love",
    "theme": "social-media",
-   "vi_hook": "Trước giờ tụi tui chỉ chat online!",
+   "vi_hook": "Tụi mình mới chỉ chat trên mạng!",
    "vi_ex": "Tuần trước tui gặp cổ IRL."
   },
   {
@@ -9165,7 +9165,7 @@
    "mean": "Read online without posting.",
    "def": "To read posts in a group without joining in.",
    "vi": "Lướt xem không bình luận",
-   "hook": "I read everything but never post!",
+   "hook": "I read but never post!",
    "example": {
     "ctx": "Talking about a group chat",
     "text": "I just lurk in that group chat."
@@ -9188,7 +9188,7 @@
    "era": "modern",
    "expr": "smirk",
    "theme": "social-media",
-   "vi_hook": "Tui đọc hết mà không bao giờ đăng!",
+   "vi_hook": "Tui đọc mà không bao giờ đăng!",
    "vi_ex": "Tui chỉ lurk trong group chat đó thôi."
   },
   {
@@ -9201,7 +9201,7 @@
    "mean": "A funny image or joke online.",
    "def": "A popular joke or image shared online.",
    "vi": "Ảnh chế vui",
-   "hook": "A funny picture is everywhere!",
+   "hook": "This picture is everywhere!",
    "example": {
     "ctx": "Chatting online",
     "text": "She sent me a funny meme."
@@ -9224,7 +9224,7 @@
    "era": "modern",
    "expr": "laugh",
    "theme": "social-media",
-   "vi_hook": "Một tấm hình hài lan khắp nơi!",
+   "vi_hook": "Hình này lan khắp nơi!",
    "vi_ex": "Cổ gửi tui một cái meme hài."
   },
   {
@@ -9379,13 +9379,13 @@
    ],
    "pos": "noun",
    "ipa": "/ˈsʌbˌtwiːt/",
-   "mean": "A post about someone without naming them.",
+   "mean": "A post that hints at someone.",
    "def": "A hint-filled post about someone that doesn't use their name.",
    "vi": "Bóng gió trên mạng",
-   "hook": "A post that's clearly about me?",
+   "hook": "Is that post about me?",
    "example": {
     "ctx": "Reading a post",
-    "text": "That's a subtweet about our club."
+    "text": "That's a subtweet about us."
    },
    "quiz": {
     "ask": "A \"subtweet\" is…",
@@ -9405,8 +9405,8 @@
    "era": "modern",
    "expr": "smirk",
    "theme": "social-media",
-   "vi_hook": "Bài đăng rõ ràng là nói tui?",
-   "vi_ex": "Đó là subtweet về câu lạc bộ tụi mình."
+   "vi_hook": "Bài đó nói tui hả?",
+   "vi_ex": "Đó là subtweet về tụi mình."
   },
   {
    "key": "touch grass",
@@ -9454,7 +9454,7 @@
    "mean": "Tease online to annoy people.",
    "def": "To post things to upset or tease others.",
    "vi": "Chọc ghẹo trên mạng",
-   "hook": "He posts silly comments to annoy!",
+   "hook": "He just wants a fight!",
    "example": {
     "ctx": "Reading comments",
     "text": "Ignore him, he's just trolling."
@@ -9477,7 +9477,7 @@
    "era": "modern",
    "expr": "smirk",
    "theme": "social-media",
-   "vi_hook": "Ổng đăng bình luận nhảm để chọc người ta!",
+   "vi_hook": "Nó chỉ muốn gây sự thôi!",
    "vi_ex": "Kệ ổng đi, ổng chỉ đang trolling thôi."
   },
   {
@@ -9490,10 +9490,10 @@
    "mean": "Stop following someone online.",
    "def": "To stop seeing someone's posts.",
    "vi": "Bỏ theo dõi",
-   "hook": "His posts are all complaints!",
+   "hook": "All he posts is complaints!",
    "example": {
     "ctx": "Cleaning your feed",
-    "text": "I unfollowed him after too many posts."
+    "text": "I had to unfollow him."
    },
    "quiz": {
     "ask": "To \"unfollow\" is to…",
@@ -9513,8 +9513,8 @@
    "era": "modern",
    "expr": "deadpan",
    "theme": "social-media",
-   "vi_hook": "Bài của ổng toàn than phiền!",
-   "vi_ex": "Tui unfollowed ổng sau khi thấy quá nhiều bài."
+   "vi_hook": "Nó đăng toàn than phiền!",
+   "vi_ex": "Tui phải unfollow nó."
   },
   {
    "key": "burned out",
@@ -9949,13 +9949,13 @@
    ],
    "pos": "phrase",
    "ipa": "/ˈrʌnɪŋ ɑːn ˈfjuːmz/",
-   "mean": "Almost no energy left.",
+   "mean": "No energy left.",
    "def": "Used when you keep going even though you are almost empty of energy.",
    "vi": "Cạn sạch pin rồi",
-   "hook": "Finals week. Barely any sleep!",
+   "hook": "Finals week. No sleep!",
    "example": {
     "ctx": "Talking to a coworker",
-    "text": "I'm running on fumes after finals week."
+    "text": "I'm running on fumes today."
    },
    "quiz": {
     "ask": "\"Running on fumes\" means…",
@@ -9975,8 +9975,8 @@
    "era": "evergreen",
    "expr": "panic",
    "theme": "tired-busy",
-   "vi_hook": "Tuần thi cuối kỳ. Gần như không ngủ!",
-   "vi_ex": "Sau tuần thi, tui đang running on fumes."
+   "vi_hook": "Tuần thi, không ngủ!",
+   "vi_ex": "Hôm nay tui running on fumes."
   },
   {
    "key": "wiped out",
@@ -9985,13 +9985,13 @@
    ],
    "pos": "adj",
    "ipa": "/ˈwaɪpt ˈaʊt/",
-   "mean": "Completely out of energy.",
+   "mean": "Totally out of energy.",
    "def": "Used when you feel totally exhausted.",
    "vi": "Kiệt sức hoàn toàn",
-   "hook": "Movie tonight? I can't move!",
+   "hook": "Movie night? I can't!",
    "example": {
     "ctx": "After a busy day",
-    "text": "I'm wiped out, so no movie tonight."
+    "text": "I'm wiped out tonight."
    },
    "quiz": {
     "ask": "\"Wiped out\" means…",
@@ -10011,8 +10011,8 @@
    "era": "evergreen",
    "expr": "sad",
    "theme": "tired-busy",
-   "vi_hook": "Tối nay xem phim hông? Tui đứng không nổi!",
-   "vi_ex": "Tui wiped out rồi, tối nay không xem phim đâu."
+   "vi_hook": "Xem phim hả? Thôi chịu!",
+   "vi_ex": "Tối nay tui wiped out rồi."
   },
   {
    "key": "zonked",
