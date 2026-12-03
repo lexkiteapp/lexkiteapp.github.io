@@ -48,9 +48,13 @@ export const EXT = {
     vTrap: () => null,
     pack: (spec, lv) => ({ sp: spec.pt[lv], rl: spec.rule }),
     credit: 'Câu tiếng Bồ Đào Nha (pt-BR)', head: '# Ghi công câu Tatoeba (đề luyện định dạng Celpe-Bras, W5 tiếng Bồ Đào Nha)' },
+  // ja (japanese-exam-w5.md): nguồn N5–N1 dựng bằng scripts/target/exam-ja.mjs (không có khoảng trắng → không dùng build() của bảng này); kiểm bằng exam-ja.mjs --check; ở đây chỉ đóng gói x-N<k>.js + x-ui-<ngôn ngữ>.js
+  ja: { iso3: 'jpn', D: 'content/exams/ja/', G: 'JAX', LV: ['N5', 'N4', 'N3', 'N2', 'N1'], title: 'JLPT', lang: 'tiếng Nhật', check: 'exam-ja.mjs --check',
+    pack: (spec, lv) => ({ sp: spec.jlpt[lv], rl: spec.rule }), credit: 'Câu tiếng Nhật', head: '# Ghi công câu Tatoeba (đề luyện theo định dạng JLPT, W5 tiếng Nhật)' },
 };
 export const SRC = (lv, tl = 'es') => `${EXT[tl].D}src/tatoeba-${lv}.json`;
-export const hasSrc = (tl = 'es') => EX_LV.filter(lv => fs.existsSync(SRC(lv, tl)));
+export const lvsOf = (tl = 'es') => EXT[tl].LV || EX_LV; // ja: N5–N1 (nguồn dựng bằng exam-ja.mjs, chỉ dùng phần đóng gói của engine)
+export const hasSrc = (tl = 'es') => lvsOf(tl).filter(lv => fs.existsSync(SRC(lv, tl)));
 
 export function build(tsv, freqTxt, tl = 'es') {
   const T = EXT[tl], { BAN } = T, rk = (rank, w) => rank.get(w) || (T.clit.has(w) ? 1 : 99999);
