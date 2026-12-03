@@ -11,9 +11,8 @@
  "lines": [
   {
    "id": "h",
-   "text": "New jacket, new shoes, new confidence!",
-   "pause": 1.25,
-   "speed": 1.4
+   "text": "New jacket! So cool!",
+   "pause": 1.25
   },
   {
    "id": "k",
@@ -72,7 +71,7 @@
    "why": "It's too slangy for formal settings."
   },
   "l1": "estilo",
-  "l1_hook": "Nova jaqueta, novos sapatos, nova confiança! 'drip'",
+  "l1_hook": "Jaqueta nova! Tão \"drip\"!",
   "l1_ex": "Jaqueta legal, você está com \"drip\" hoje.",
   "right": "drip",
   "native": {
@@ -96,16 +95,16 @@
  },
  "hook": {
   "line": "h",
-  "text": "New jacket, new shoes, new confidence!"
+  "text": "New jacket! So cool!"
  },
  "src": {
   "slang": "drip"
  },
  "lang": "pt",
  "est": {
-  "words": 18,
-  "seconds": 11.0,
-  "wpm": 98
+  "words": 16,
+  "seconds": 10.3,
+  "wpm": 93
  },
  "publish": {
   "title": "O que significa “drip”?",
@@ -118,7 +117,7 @@
    "#lexkite"
   ],
   "link": "https://lexkite.com/app/#/phrases",
-  "script_words": 11,
+  "script_words": 9,
   "platforms": {
    "youtube": {
     "title": "O que significa “drip”?",

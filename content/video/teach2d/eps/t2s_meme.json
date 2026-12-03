@@ -11,9 +11,8 @@
  "lines": [
   {
    "id": "h",
-   "text": "A funny picture is everywhere!",
-   "pause": 0.55,
-   "speed": 1.4
+   "text": "This picture is everywhere!",
+   "pause": 1.25
   },
   {
    "id": "k",
@@ -38,6 +37,10 @@
   }
  ],
  "expr": "laugh",
+ "pose": {
+  "clip": "laugh",
+  "after": "h"
+ },
  "data": {
   "key": "meme",
   "forms": [
@@ -78,15 +81,15 @@
  },
  "hook": {
   "line": "h",
-  "text": "A funny picture is everywhere!"
+  "text": "This picture is everywhere!"
  },
  "src": {
   "slang": "meme"
  },
  "est": {
-  "words": 20,
-  "seconds": 11.0,
-  "wpm": 109
+  "words": 19,
+  "seconds": 11.4,
+  "wpm": 100
  },
  "publish": {
   "title": "What does \"meme\" mean?",
@@ -100,7 +103,7 @@
    "#englishtips"
   ],
   "link": "https://lexkite.com/app/#/phrases",
-  "script_words": 13,
+  "script_words": 12,
   "platforms": {
    "youtube": {
     "title": "What does \"meme\" mean?",

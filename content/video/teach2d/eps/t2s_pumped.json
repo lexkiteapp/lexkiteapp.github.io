@@ -11,9 +11,8 @@
  "lines": [
   {
    "id": "h",
-   "text": "Concert tonight! Can you believe it?",
-   "pause": 1.25,
-   "speed": 1.4
+   "text": "Concert tonight! Yes!",
+   "pause": 1.25
   },
   {
    "id": "k",
@@ -80,15 +79,15 @@
  },
  "hook": {
   "line": "h",
-  "text": "Concert tonight! Can you believe it?"
+  "text": "Concert tonight! Yes!"
  },
  "src": {
   "slang": "pumped"
  },
  "est": {
-  "words": 17,
-  "seconds": 10.7,
-  "wpm": 96
+  "words": 14,
+  "seconds": 9.6,
+  "wpm": 88
  },
  "publish": {
   "title": "What does \"pumped\" mean?",
@@ -102,7 +101,7 @@
    "#englishtips"
   ],
   "link": "https://lexkite.com/app/#/phrases",
-  "script_words": 10,
+  "script_words": 7,
   "platforms": {
    "youtube": {
     "title": "What does \"pumped\" mean?",

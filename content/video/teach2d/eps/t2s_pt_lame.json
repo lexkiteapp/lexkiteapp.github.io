@@ -11,7 +11,7 @@
  "lines": [
   {
    "id": "h",
-   "text": "Party ended at eight. Seriously?",
+   "text": "The party ended at eight?",
    "pause": 0.55,
    "speed": 1.4
   },
@@ -68,7 +68,7 @@
    "why": "It sounds hurtful."
   },
   "l1": "sem graça",
-  "l1_hook": "A festa acabou às oito. É sério?",
+  "l1_hook": "A festa acabou às oito? Que 'lame'!",
   "l1_ex": "Aquela festa foi meio \"lame\".",
   "right": "lame",
   "native": {
@@ -92,7 +92,7 @@
  },
  "hook": {
   "line": "h",
-  "text": "Party ended at eight. Seriously?"
+  "text": "The party ended at eight?"
  },
  "src": {
   "slang": "lame"

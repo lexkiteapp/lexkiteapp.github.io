@@ -11,9 +11,8 @@
  "lines": [
   {
    "id": "h",
-   "text": "She reviews every restaurant in town!",
-   "pause": 0.55,
-   "speed": 1.4
+   "text": "She knows every café!",
+   "pause": 1.25
   },
   {
    "id": "k",
@@ -22,12 +21,12 @@
   },
   {
    "id": "m",
-   "text": "A person who loves good food.",
+   "text": "A person who loves food.",
    "pause": 0.2
   },
   {
    "id": "e",
-   "text": "My sister is a total foodie.",
+   "text": "My sister is a foodie.",
    "pause": 2.4,
    "quiz": true
   },
@@ -38,11 +37,15 @@
   }
  ],
  "expr": "love",
+ "pose": {
+  "clip": "clap",
+  "after": "h"
+ },
  "data": {
   "key": "foodie",
   "forms": [],
   "ipa": "/ˈfuːdi/",
-  "mean": "A person who loves good food.",
+  "mean": "A person who loves food.",
   "define": "Someone who enjoys trying and talking about food.",
   "vi": "Người mê ẩm thực",
   "reg": "casual",
@@ -52,7 +55,7 @@
   "theme": "food",
   "example": {
    "ctx": "Talking about a new spot",
-   "text": "My sister is a total foodie."
+   "text": "My sister is a foodie."
   },
   "variant": "misuse",
   "quiz": {
@@ -68,14 +71,14 @@
    "why": "A chef cooks; a foodie loves eating."
   },
   "l1": "гурман",
-  "l1_hook": "Она «foodie», она пробует каждый ресторан в городе!",
-  "l1_ex": "Моя сестра — абсолютная «foodie».",
+  "l1_hook": "Она — настоящий foodie, знает каждое кафе!",
+  "l1_ex": "Моя сестра — foodie.",
   "right": "foodie",
   "native": {
    "hook": "Что значит «foodie»?",
-   "tip": "“foodie” = гурман. Пример: “My sister is a total foodie.”",
-   "caption": "Что значит «foodie»?\n“foodie” = гурман.\nПример: “My sister is a total foodie.” (Моя сестра — абсолютная «foodie».)\nУчи английский сленг бесплатно в Lexkite.",
-   "comment": "Ответ: “foodie” = гурман. “My sister is a total foodie.” Больше практики бесплатно: {link}",
+   "tip": "“foodie” = гурман. Пример: “My sister is a foodie.”",
+   "caption": "Что значит «foodie»?\n“foodie” = гурман.\nПример: “My sister is a foodie.” (Моя сестра — foodie.)\nУчи английский сленг бесплатно в Lexkite.",
+   "comment": "Ответ: “foodie” = гурман. “My sister is a foodie.” Больше практики бесплатно: {link}",
    "hashtags": [
     "#английскийязык",
     "#английский",
@@ -92,21 +95,21 @@
  },
  "hook": {
   "line": "h",
-  "text": "She reviews every restaurant in town!"
+  "text": "She knows every café!"
  },
  "src": {
   "slang": "foodie"
  },
  "lang": "ru",
  "est": {
-  "words": 21,
-  "seconds": 11.4,
-  "wpm": 111
+  "words": 17,
+  "seconds": 10.7,
+  "wpm": 96
  },
  "publish": {
   "title": "Что значит «foodie»?",
   "keyword": "foodie",
-  "value": "“foodie” = гурман. Пример: “My sister is a total foodie.”",
+  "value": "“foodie” = гурман. Пример: “My sister is a foodie.”",
   "hashtags": [
    "#английскийязык",
    "#английский",
@@ -114,11 +117,11 @@
    "#lexkite"
   ],
   "link": "https://lexkite.com/app/#/phrases",
-  "script_words": 14,
+  "script_words": 11,
   "platforms": {
    "youtube": {
     "title": "Что значит «foodie»?",
-    "description": "“foodie” = гурман. Пример: “My sister is a total foodie.”\n\nЧто значит «foodie»?\n“foodie” = гурман.\nПример: “My sister is a total foodie.” (Моя сестра — абсолютная «foodie».)\nУчи английский сленг бесплатно в Lexkite.\n\nhttps://lexkite.com/app/#/phrases\n\n#английскийязык #английский #учуанглийский #lexkite",
+    "description": "“foodie” = гурман. Пример: “My sister is a foodie.”\n\nЧто значит «foodie»?\n“foodie” = гурман.\nПример: “My sister is a foodie.” (Моя сестра — foodie.)\nУчи английский сленг бесплатно в Lexkite.\n\nhttps://lexkite.com/app/#/phrases\n\n#английскийязык #английский #учуанглийский #lexkite",
     "tags": [
      "foodie",
      "learn english",
@@ -126,10 +129,10 @@
     ]
    },
    "facebook": {
-    "text": "Что значит «foodie»?\n“foodie” = гурман.\nПример: “My sister is a total foodie.” (Моя сестра — абсолютная «foodie».)\nУчи английский сленг бесплатно в Lexkite.\n\nhttps://lexkite.com/app/#/phrases"
+    "text": "Что значит «foodie»?\n“foodie” = гурман.\nПример: “My sister is a foodie.” (Моя сестра — foodie.)\nУчи английский сленг бесплатно в Lexkite.\n\nhttps://lexkite.com/app/#/phrases"
    },
    "instagram": {
-    "caption": "Что значит «foodie»?\n\n“foodie” = гурман. Пример: “My sister is a total foodie.”\n\nlexkite.com",
+    "caption": "Что значит «foodie»?\n\n“foodie” = гурман. Пример: “My sister is a foodie.”\n\nlexkite.com",
     "hashtags": [
      "#английскийязык",
      "#английский",
@@ -138,10 +141,10 @@
     ]
    },
    "tiktok": {
-    "caption": "Что значит «foodie»? “foodie” = гурман. Пример: “My sister is a total foodie.” #английскийязык #английский #учуанглийский"
+    "caption": "Что значит «foodie»? “foodie” = гурман. Пример: “My sister is a foodie.” #английскийязык #английский #учуанглийский"
    }
   },
-  "first_comment": "Ответ: “foodie” = гурман. “My sister is a total foodie.” Больше практики бесплатно: {link}",
+  "first_comment": "Ответ: “foodie” = гурман. “My sister is a foodie.” Больше практики бесплатно: {link}",
   "lang": "ru"
  }
 }

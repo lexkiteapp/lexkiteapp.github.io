@@ -11,9 +11,8 @@
  "lines": [
   {
    "id": "h",
-   "text": "She reviews every restaurant in town!",
-   "pause": 0.55,
-   "speed": 1.4
+   "text": "She knows every café!",
+   "pause": 1.25
   },
   {
    "id": "k",
@@ -22,12 +21,12 @@
   },
   {
    "id": "m",
-   "text": "A person who loves good food.",
+   "text": "A person who loves food.",
    "pause": 0.2
   },
   {
    "id": "e",
-   "text": "My sister is a total foodie.",
+   "text": "My sister is a foodie.",
    "pause": 2.4,
    "quiz": true
   },
@@ -38,11 +37,15 @@
   }
  ],
  "expr": "love",
+ "pose": {
+  "clip": "clap",
+  "after": "h"
+ },
  "data": {
   "key": "foodie",
   "forms": [],
   "ipa": "/ˈfuːdi/",
-  "mean": "A person who loves good food.",
+  "mean": "A person who loves food.",
   "define": "Someone who enjoys trying and talking about food.",
   "vi": "Người mê ẩm thực",
   "reg": "casual",
@@ -52,7 +55,7 @@
   "theme": "food",
   "example": {
    "ctx": "Talking about a new spot",
-   "text": "My sister is a total foodie."
+   "text": "My sister is a foodie."
   },
   "variant": "misuse",
   "quiz": {
@@ -68,14 +71,14 @@
    "why": "A chef cooks; a foodie loves eating."
   },
   "l1": "美食家",
-  "l1_hook": "她点评镇上所有餐馆，简直是个 \"foodie\"。",
-  "l1_ex": "我姐姐是个彻底的 \"foodie\"。",
+  "l1_hook": "她是个 foodie，知道每一家咖啡馆！",
+  "l1_ex": "我姐姐是个 foodie。",
   "right": "foodie",
   "native": {
    "hook": "“foodie”是什么意思？",
-   "tip": "“foodie” = 美食家. 例句: “My sister is a total foodie.”",
-   "caption": "“foodie”是什么意思？\n“foodie” = 美食家.\n例句: “My sister is a total foodie.” (我姐姐是个彻底的 \"foodie\"。)\n在 Lexkite 免费学英语俚语。",
-   "comment": "答案: “foodie” = 美食家. “My sister is a total foodie.” 免费多练习: {link}",
+   "tip": "“foodie” = 美食家. 例句: “My sister is a foodie.”",
+   "caption": "“foodie”是什么意思？\n“foodie” = 美食家.\n例句: “My sister is a foodie.” (我姐姐是个 foodie。)\n在 Lexkite 免费学英语俚语。",
+   "comment": "答案: “foodie” = 美食家. “My sister is a foodie.” 免费多练习: {link}",
    "hashtags": [
     "#学英语",
     "#英语口语",
@@ -92,21 +95,21 @@
  },
  "hook": {
   "line": "h",
-  "text": "She reviews every restaurant in town!"
+  "text": "She knows every café!"
  },
  "src": {
   "slang": "foodie"
  },
  "lang": "zh",
  "est": {
-  "words": 21,
-  "seconds": 11.4,
-  "wpm": 111
+  "words": 17,
+  "seconds": 10.7,
+  "wpm": 96
  },
  "publish": {
   "title": "“foodie”是什么意思？",
   "keyword": "foodie",
-  "value": "“foodie” = 美食家. 例句: “My sister is a total foodie.”",
+  "value": "“foodie” = 美食家. 例句: “My sister is a foodie.”",
   "hashtags": [
    "#学英语",
    "#英语口语",
@@ -114,11 +117,11 @@
    "#lexkite"
   ],
   "link": "https://lexkite.com/app/#/phrases",
-  "script_words": 14,
+  "script_words": 11,
   "platforms": {
    "youtube": {
     "title": "“foodie”是什么意思？",
-    "description": "“foodie” = 美食家. 例句: “My sister is a total foodie.”\n\n“foodie”是什么意思？\n“foodie” = 美食家.\n例句: “My sister is a total foodie.” (我姐姐是个彻底的 \"foodie\"。)\n在 Lexkite 免费学英语俚语。\n\nhttps://lexkite.com/app/#/phrases\n\n#学英语 #英语口语 #英语学习 #lexkite",
+    "description": "“foodie” = 美食家. 例句: “My sister is a foodie.”\n\n“foodie”是什么意思？\n“foodie” = 美食家.\n例句: “My sister is a foodie.” (我姐姐是个 foodie。)\n在 Lexkite 免费学英语俚语。\n\nhttps://lexkite.com/app/#/phrases\n\n#学英语 #英语口语 #英语学习 #lexkite",
     "tags": [
      "foodie",
      "learn english",
@@ -126,10 +129,10 @@
     ]
    },
    "facebook": {
-    "text": "“foodie”是什么意思？\n“foodie” = 美食家.\n例句: “My sister is a total foodie.” (我姐姐是个彻底的 \"foodie\"。)\n在 Lexkite 免费学英语俚语。\n\nhttps://lexkite.com/app/#/phrases"
+    "text": "“foodie”是什么意思？\n“foodie” = 美食家.\n例句: “My sister is a foodie.” (我姐姐是个 foodie。)\n在 Lexkite 免费学英语俚语。\n\nhttps://lexkite.com/app/#/phrases"
    },
    "instagram": {
-    "caption": "“foodie”是什么意思？\n\n“foodie” = 美食家. 例句: “My sister is a total foodie.”\n\nlexkite.com",
+    "caption": "“foodie”是什么意思？\n\n“foodie” = 美食家. 例句: “My sister is a foodie.”\n\nlexkite.com",
     "hashtags": [
      "#学英语",
      "#英语口语",
@@ -138,10 +141,10 @@
     ]
    },
    "tiktok": {
-    "caption": "“foodie”是什么意思？ “foodie” = 美食家. 例句: “My sister is a total foodie.” #学英语 #英语口语 #英语学习"
+    "caption": "“foodie”是什么意思？ “foodie” = 美食家. 例句: “My sister is a foodie.” #学英语 #英语口语 #英语学习"
    }
   },
-  "first_comment": "答案: “foodie” = 美食家. “My sister is a total foodie.” 免费多练习: {link}",
+  "first_comment": "答案: “foodie” = 美食家. “My sister is a foodie.” 免费多练习: {link}",
   "lang": "zh"
  }
 }

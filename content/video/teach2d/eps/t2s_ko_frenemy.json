@@ -11,8 +11,8 @@
  "lines": [
   {
    "id": "h",
-   "text": "We smile, but we compete!",
-   "pause": 0.55,
+   "text": "We're friends, but we compete!",
+   "pause": 1.25,
    "speed": 1.4
   },
   {
@@ -22,12 +22,12 @@
   },
   {
    "id": "m",
-   "text": "A friend who is also a rival.",
+   "text": "A friend and a rival.",
    "pause": 0.2
   },
   {
    "id": "e",
-   "text": "She's my frenemy, always competing with me.",
+   "text": "She's my frenemy at school.",
    "pause": 2.4,
    "quiz": true
   },
@@ -38,13 +38,17 @@
   }
  ],
  "expr": "confused",
+ "pose": {
+  "clip": "thinking",
+  "after": "h"
+ },
  "data": {
   "key": "frenemy",
   "forms": [
    "frenemies"
   ],
   "ipa": "/ˈfrenəmi/",
-  "mean": "A friend who is also a rival.",
+  "mean": "A friend and a rival.",
   "define": "Someone who acts friendly but competes with you.",
   "vi": "Bạn mà như đối thủ",
   "reg": "casual",
@@ -54,7 +58,7 @@
   "theme": "drama",
   "example": {
    "ctx": "Talking about a classmate",
-   "text": "She's my frenemy, always competing with me."
+   "text": "She's my frenemy at school."
   },
   "variant": "misuse",
   "quiz": {
@@ -70,14 +74,14 @@
    "why": "It suggests you secretly dislike her."
   },
   "l1": "친구이면서 경쟁자",
-  "l1_hook": "우리는 웃지만 경쟁해! \"frenemy\"",
-  "l1_ex": "그녀는 내 \"frenemy\"이고, 항상 나와 경쟁해.",
+  "l1_hook": "우리는 친구이지만 경쟁해. \"frenemy\"",
+  "l1_ex": "그녀는 학교에서 내 'frenemy'야.",
   "right": "frenemy",
   "native": {
    "hook": "“frenemy” 무슨 뜻일까요?",
-   "tip": "“frenemy” = 친구이면서 경쟁자. 예문: “She's my frenemy, always competing with me.”",
-   "caption": "“frenemy” 무슨 뜻일까요?\n“frenemy” = 친구이면서 경쟁자.\n예문: “She's my frenemy, always competing with me.” (그녀는 내 \"frenemy\"이고, 항상 나와 경쟁해.)\nLexkite에서 영어 슬랭을 무료로 배워 보세요.",
-   "comment": "정답: “frenemy” = 친구이면서 경쟁자. “She's my frenemy, always competing with me.” 무료로 더 연습하기: {link}",
+   "tip": "“frenemy” = 친구이면서 경쟁자. 예문: “She's my frenemy at school.”",
+   "caption": "“frenemy” 무슨 뜻일까요?\n“frenemy” = 친구이면서 경쟁자.\n예문: “She's my frenemy at school.” (그녀는 학교에서 내 'frenemy'야.)\nLexkite에서 영어 슬랭을 무료로 배워 보세요.",
+   "comment": "정답: “frenemy” = 친구이면서 경쟁자. “She's my frenemy at school.” 무료로 더 연습하기: {link}",
    "hashtags": [
     "#영어공부",
     "#영어회화",
@@ -94,21 +98,21 @@
  },
  "hook": {
   "line": "h",
-  "text": "We smile, but we compete!"
+  "text": "We're friends, but we compete!"
  },
  "src": {
   "slang": "frenemy"
  },
  "lang": "ko",
  "est": {
-  "words": 22,
-  "seconds": 11.7,
-  "wpm": 112
+  "words": 18,
+  "seconds": 11.0,
+  "wpm": 98
  },
  "publish": {
   "title": "“frenemy” 무슨 뜻일까요?",
   "keyword": "frenemy",
-  "value": "“frenemy” = 친구이면서 경쟁자. 예문: “She's my frenemy, always competing with me.”",
+  "value": "“frenemy” = 친구이면서 경쟁자. 예문: “She's my frenemy at school.”",
   "hashtags": [
    "#영어공부",
    "#영어회화",
@@ -116,11 +120,11 @@
    "#lexkite"
   ],
   "link": "https://lexkite.com/app/#/phrases",
-  "script_words": 14,
+  "script_words": 12,
   "platforms": {
    "youtube": {
     "title": "“frenemy” 무슨 뜻일까요?",
-    "description": "“frenemy” = 친구이면서 경쟁자. 예문: “She's my frenemy, always competing with me.”\n\n“frenemy” 무슨 뜻일까요?\n“frenemy” = 친구이면서 경쟁자.\n예문: “She's my frenemy, always competing with me.” (그녀는 내 \"frenemy\"이고, 항상 나와 경쟁해.)\nLexkite에서 영어 슬랭을 무료로 배워 보세요.\n\nhttps://lexkite.com/app/#/phrases\n\n#영어공부 #영어회화 #영어독학 #lexkite",
+    "description": "“frenemy” = 친구이면서 경쟁자. 예문: “She's my frenemy at school.”\n\n“frenemy” 무슨 뜻일까요?\n“frenemy” = 친구이면서 경쟁자.\n예문: “She's my frenemy at school.” (그녀는 학교에서 내 'frenemy'야.)\nLexkite에서 영어 슬랭을 무료로 배워 보세요.\n\nhttps://lexkite.com/app/#/phrases\n\n#영어공부 #영어회화 #영어독학 #lexkite",
     "tags": [
      "frenemy",
      "learn english",
@@ -128,10 +132,10 @@
     ]
    },
    "facebook": {
-    "text": "“frenemy” 무슨 뜻일까요?\n“frenemy” = 친구이면서 경쟁자.\n예문: “She's my frenemy, always competing with me.” (그녀는 내 \"frenemy\"이고, 항상 나와 경쟁해.)\nLexkite에서 영어 슬랭을 무료로 배워 보세요.\n\nhttps://lexkite.com/app/#/phrases"
+    "text": "“frenemy” 무슨 뜻일까요?\n“frenemy” = 친구이면서 경쟁자.\n예문: “She's my frenemy at school.” (그녀는 학교에서 내 'frenemy'야.)\nLexkite에서 영어 슬랭을 무료로 배워 보세요.\n\nhttps://lexkite.com/app/#/phrases"
    },
    "instagram": {
-    "caption": "“frenemy” 무슨 뜻일까요?\n\n“frenemy” = 친구이면서 경쟁자. 예문: “She's my frenemy, always competing with me.”\n\nlexkite.com",
+    "caption": "“frenemy” 무슨 뜻일까요?\n\n“frenemy” = 친구이면서 경쟁자. 예문: “She's my frenemy at school.”\n\nlexkite.com",
     "hashtags": [
      "#영어공부",
      "#영어회화",
@@ -140,10 +144,10 @@
     ]
    },
    "tiktok": {
-    "caption": "“frenemy” 무슨 뜻일까요? “frenemy” = 친구이면서 경쟁자. 예문: “She's my frenemy, always competing with me.” #영어공부 #영어회화 #영어독학"
+    "caption": "“frenemy” 무슨 뜻일까요? “frenemy” = 친구이면서 경쟁자. 예문: “She's my frenemy at school.” #영어공부 #영어회화 #영어독학"
    }
   },
-  "first_comment": "정답: “frenemy” = 친구이면서 경쟁자. “She's my frenemy, always competing with me.” 무료로 더 연습하기: {link}",
+  "first_comment": "정답: “frenemy” = 친구이면서 경쟁자. “She's my frenemy at school.” 무료로 더 연습하기: {link}",
   "lang": "ko"
  }
 }

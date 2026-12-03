@@ -11,8 +11,8 @@
  "lines": [
   {
    "id": "h",
-   "text": "She walks in like a star!",
-   "pause": 0.55,
+   "text": "She walks like a star!",
+   "pause": 1.25,
    "speed": 1.4
   },
   {
@@ -22,12 +22,12 @@
   },
   {
    "id": "m",
-   "text": "Acting like the movie's star.",
+   "text": "Acting like a star.",
    "pause": 0.2
   },
   {
    "id": "e",
-   "text": "She entered with main character energy.",
+   "text": "She has main character energy.",
    "pause": 2.2,
    "quiz": true
   },
@@ -38,11 +38,15 @@
   }
  ],
  "expr": "proud",
+ "pose": {
+  "clip": "thumbs_up",
+  "after": "h"
+ },
  "data": {
   "key": "main character energy",
   "forms": [],
   "ipa": "/ˌmeɪn ˈkærəktɚ ˈenɚdʒi/",
-  "mean": "Acting like the movie's star.",
+  "mean": "Acting like a star.",
   "define": "The confident feeling of someone who acts like the hero of their own story.",
   "vi": "Tự tin như nhân vật chính",
   "reg": "very-casual",
@@ -52,7 +56,7 @@
   "theme": "praise",
   "example": {
    "ctx": "Walking into a party",
-   "text": "She entered with main character energy."
+   "text": "She has main character energy."
   },
   "variant": "quiz",
   "quiz": {
@@ -76,20 +80,20 @@
  },
  "hook": {
   "line": "h",
-  "text": "She walks in like a star!"
+  "text": "She walks like a star!"
  },
  "src": {
   "slang": "main character energy"
  },
  "est": {
-  "words": 22,
-  "seconds": 11.5,
-  "wpm": 114
+  "words": 19,
+  "seconds": 11.2,
+  "wpm": 102
  },
  "publish": {
   "title": "What does \"main character energy\" mean?",
   "keyword": "main character energy",
-  "value": "Main character energy = Acting like the movie's star. Example: \"She entered with main character energy.\" (very casual English, US).",
+  "value": "Main character energy = Acting like a star. Example: \"She has main character energy.\" (very casual English, US).",
   "hashtags": [
    "#englishslang",
    "#learnenglish",
@@ -98,11 +102,11 @@
    "#englishtips"
   ],
   "link": "https://lexkite.com/app/#/phrases",
-  "script_words": 15,
+  "script_words": 13,
   "platforms": {
    "youtube": {
     "title": "What does \"main character energy\" mean?",
-    "description": "Main character energy = Acting like the movie's star. Example: \"She entered with main character energy.\" (very casual English, US).\n\nLearn real slang free, free: https://lexkite.com/app/#/phrases\n\nSeries: Slang Card · Teacher: Carlos\n\n#englishslang #learnenglish #slang #speakenglish #englishtips",
+    "description": "Main character energy = Acting like a star. Example: \"She has main character energy.\" (very casual English, US).\n\nLearn real slang free, free: https://lexkite.com/app/#/phrases\n\nSeries: Slang Card · Teacher: Carlos\n\n#englishslang #learnenglish #slang #speakenglish #englishtips",
     "tags": [
      "main character energy",
      "Slang Card",
@@ -111,10 +115,10 @@
     ]
    },
    "facebook": {
-    "text": "What does \"main character energy\" mean?\n\nMain character energy = Acting like the movie's star. Example: \"She entered with main character energy.\" (very casual English, US).\n\nLearn real slang free, free: https://lexkite.com/app/#/phrases"
+    "text": "What does \"main character energy\" mean?\n\nMain character energy = Acting like a star. Example: \"She has main character energy.\" (very casual English, US).\n\nLearn real slang free, free: https://lexkite.com/app/#/phrases"
    },
    "instagram": {
-    "caption": "What does \"main character energy\" mean?\n\nMain character energy = Acting like the movie's star. Example: \"She entered with main character energy.\" (very casual English, US).\n\nLearn real slang free: link in bio.",
+    "caption": "What does \"main character energy\" mean?\n\nMain character energy = Acting like a star. Example: \"She has main character energy.\" (very casual English, US).\n\nLearn real slang free: link in bio.",
     "hashtags": [
      "#englishslang",
      "#learnenglish",
@@ -127,6 +131,6 @@
     "caption": "What does \"main character energy\" mean? #englishslang #learnenglish #slang"
    }
   },
-  "first_comment": "Quiz answer: big confidence. \"She entered with main character energy.\" More real English slang, free: {link}"
+  "first_comment": "Quiz answer: big confidence. \"She has main character energy.\" More real English slang, free: {link}"
  }
 }

@@ -11,9 +11,8 @@
  "lines": [
   {
    "id": "h",
-   "text": "She has a million followers!",
-   "pause": 0.55,
-   "speed": 1.4
+   "text": "So many followers!",
+   "pause": 0.55
   },
   {
    "id": "k",
@@ -22,12 +21,12 @@
   },
   {
    "id": "m",
-   "text": "A person with many online followers.",
+   "text": "A person with many fans.",
    "pause": 0.2
   },
   {
    "id": "e",
-   "text": "My cousin wants to be an influencer.",
+   "text": "She wants to be an influencer.",
    "pause": 2.2,
    "quiz": true
   },
@@ -44,7 +43,7 @@
    "influencers"
   ],
   "ipa": "/ˈɪnfluənsɚ/",
-  "mean": "A person with many online followers.",
+  "mean": "A person with many fans.",
   "define": "Someone who shapes what others buy or like online.",
   "vi": "Người có sức ảnh hưởng",
   "reg": "casual",
@@ -54,7 +53,7 @@
   "theme": "social-media",
   "example": {
    "ctx": "Talking about a famous user",
-   "text": "My cousin wants to be an influencer."
+   "text": "She wants to be an influencer."
   },
   "variant": "quiz",
   "quiz": {
@@ -78,20 +77,20 @@
  },
  "hook": {
   "line": "h",
-  "text": "She has a million followers!"
+  "text": "So many followers!"
  },
  "src": {
   "slang": "influencer"
  },
  "est": {
-  "words": 21,
-  "seconds": 11.2,
-  "wpm": 113
+  "words": 17,
+  "seconds": 9.8,
+  "wpm": 105
  },
  "publish": {
   "title": "What does \"influencer\" mean?",
   "keyword": "influencer",
-  "value": "Influencer = A person with many online followers. Example: \"My cousin wants to be an influencer.\" (casual English).",
+  "value": "Influencer = A person with many fans. Example: \"She wants to be an influencer.\" (casual English).",
   "hashtags": [
    "#englishslang",
    "#learnenglish",
@@ -100,11 +99,11 @@
    "#englishtips"
   ],
   "link": "https://lexkite.com/app/#/phrases",
-  "script_words": 13,
+  "script_words": 10,
   "platforms": {
    "youtube": {
     "title": "What does \"influencer\" mean?",
-    "description": "Influencer = A person with many online followers. Example: \"My cousin wants to be an influencer.\" (casual English).\n\nLearn real slang free, free: https://lexkite.com/app/#/phrases\n\nSeries: Slang Card · Teacher: Carlos\n\n#englishslang #learnenglish #slang #speakenglish #englishtips",
+    "description": "Influencer = A person with many fans. Example: \"She wants to be an influencer.\" (casual English).\n\nLearn real slang free, free: https://lexkite.com/app/#/phrases\n\nSeries: Slang Card · Teacher: Carlos\n\n#englishslang #learnenglish #slang #speakenglish #englishtips",
     "tags": [
      "influencer",
      "Slang Card",
@@ -113,10 +112,10 @@
     ]
    },
    "facebook": {
-    "text": "What does \"influencer\" mean?\n\nInfluencer = A person with many online followers. Example: \"My cousin wants to be an influencer.\" (casual English).\n\nLearn real slang free, free: https://lexkite.com/app/#/phrases"
+    "text": "What does \"influencer\" mean?\n\nInfluencer = A person with many fans. Example: \"She wants to be an influencer.\" (casual English).\n\nLearn real slang free, free: https://lexkite.com/app/#/phrases"
    },
    "instagram": {
-    "caption": "What does \"influencer\" mean?\n\nInfluencer = A person with many online followers. Example: \"My cousin wants to be an influencer.\" (casual English).\n\nLearn real slang free: link in bio.",
+    "caption": "What does \"influencer\" mean?\n\nInfluencer = A person with many fans. Example: \"She wants to be an influencer.\" (casual English).\n\nLearn real slang free: link in bio.",
     "hashtags": [
      "#englishslang",
      "#learnenglish",
@@ -129,6 +128,6 @@
     "caption": "What does \"influencer\" mean? #englishslang #learnenglish #slang"
    }
   },
-  "first_comment": "Quiz answer: many followers. \"My cousin wants to be an influencer.\" More real English slang, free: {link}"
+  "first_comment": "Quiz answer: many followers. \"She wants to be an influencer.\" More real English slang, free: {link}"
  }
 }

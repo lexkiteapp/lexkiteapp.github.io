@@ -11,9 +11,8 @@
  "lines": [
   {
    "id": "h",
-   "text": "She looked at me sideways. Why?",
-   "pause": 0.55,
-   "speed": 1.4
+   "text": "Why's she looking sideways?",
+   "pause": 0.55
   },
   {
    "id": "k",
@@ -78,15 +77,15 @@
  },
  "hook": {
   "line": "h",
-  "text": "She looked at me sideways. Why?"
+  "text": "Why's she looking sideways?"
  },
  "src": {
   "slang": "side-eye"
  },
  "est": {
-  "words": 22,
-  "seconds": 11.7,
-  "wpm": 112
+  "words": 20,
+  "seconds": 11.0,
+  "wpm": 109
  },
  "publish": {
   "title": "What does \"side-eye\" mean?",
@@ -100,7 +99,7 @@
    "#englishtips"
   ],
   "link": "https://lexkite.com/app/#/phrases",
-  "script_words": 16,
+  "script_words": 14,
   "platforms": {
    "youtube": {
     "title": "What does \"side-eye\" mean?",

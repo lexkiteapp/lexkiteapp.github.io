@@ -11,9 +11,8 @@
  "lines": [
   {
    "id": "h",
-   "text": "She reviews every restaurant in town!",
-   "pause": 0.55,
-   "speed": 1.4
+   "text": "She knows every café!",
+   "pause": 1.25
   },
   {
    "id": "k",
@@ -22,12 +21,12 @@
   },
   {
    "id": "m",
-   "text": "A person who loves good food.",
+   "text": "A person who loves food.",
    "pause": 0.2
   },
   {
    "id": "e",
-   "text": "My sister is a total foodie.",
+   "text": "My sister is a foodie.",
    "pause": 2.4,
    "quiz": true
   },
@@ -38,11 +37,15 @@
   }
  ],
  "expr": "love",
+ "pose": {
+  "clip": "clap",
+  "after": "h"
+ },
  "data": {
   "key": "foodie",
   "forms": [],
   "ipa": "/ˈfuːdi/",
-  "mean": "A person who loves good food.",
+  "mean": "A person who loves food.",
   "define": "Someone who enjoys trying and talking about food.",
   "vi": "Người mê ẩm thực",
   "reg": "casual",
@@ -52,7 +55,7 @@
   "theme": "food",
   "example": {
    "ctx": "Talking about a new spot",
-   "text": "My sister is a total foodie."
+   "text": "My sister is a foodie."
   },
   "variant": "misuse",
   "quiz": {
@@ -76,20 +79,20 @@
  },
  "hook": {
   "line": "h",
-  "text": "She reviews every restaurant in town!"
+  "text": "She knows every café!"
  },
  "src": {
   "slang": "foodie"
  },
  "est": {
-  "words": 21,
-  "seconds": 11.4,
-  "wpm": 111
+  "words": 17,
+  "seconds": 10.7,
+  "wpm": 96
  },
  "publish": {
   "title": "What does \"foodie\" mean?",
   "keyword": "foodie",
-  "value": "Foodie = A person who loves good food. Example: \"My sister is a total foodie.\" (casual English).",
+  "value": "Foodie = A person who loves food. Example: \"My sister is a foodie.\" (casual English).",
   "hashtags": [
    "#englishslang",
    "#learnenglish",
@@ -98,11 +101,11 @@
    "#englishtips"
   ],
   "link": "https://lexkite.com/app/#/phrases",
-  "script_words": 14,
+  "script_words": 11,
   "platforms": {
    "youtube": {
     "title": "What does \"foodie\" mean?",
-    "description": "Foodie = A person who loves good food. Example: \"My sister is a total foodie.\" (casual English).\n\nLearn real slang free, free: https://lexkite.com/app/#/phrases\n\nSeries: Slang Card · Teacher: Ama\n\n#englishslang #learnenglish #slang #speakenglish #englishtips",
+    "description": "Foodie = A person who loves food. Example: \"My sister is a foodie.\" (casual English).\n\nLearn real slang free, free: https://lexkite.com/app/#/phrases\n\nSeries: Slang Card · Teacher: Ama\n\n#englishslang #learnenglish #slang #speakenglish #englishtips",
     "tags": [
      "foodie",
      "Slang Card",
@@ -111,10 +114,10 @@
     ]
    },
    "facebook": {
-    "text": "What does \"foodie\" mean?\n\nFoodie = A person who loves good food. Example: \"My sister is a total foodie.\" (casual English).\n\nLearn real slang free, free: https://lexkite.com/app/#/phrases"
+    "text": "What does \"foodie\" mean?\n\nFoodie = A person who loves food. Example: \"My sister is a foodie.\" (casual English).\n\nLearn real slang free, free: https://lexkite.com/app/#/phrases"
    },
    "instagram": {
-    "caption": "What does \"foodie\" mean?\n\nFoodie = A person who loves good food. Example: \"My sister is a total foodie.\" (casual English).\n\nLearn real slang free: link in bio.",
+    "caption": "What does \"foodie\" mean?\n\nFoodie = A person who loves food. Example: \"My sister is a foodie.\" (casual English).\n\nLearn real slang free: link in bio.",
     "hashtags": [
      "#englishslang",
      "#learnenglish",
@@ -127,6 +130,6 @@
     "caption": "What does \"foodie\" mean? #englishslang #learnenglish #slang"
    }
   },
-  "first_comment": "Don't call a chef a 'foodie'. A chef cooks; a foodie loves eating. Real example: \"My sister is a total foodie.\" More real English slang, free: {link}"
+  "first_comment": "Don't call a chef a 'foodie'. A chef cooks; a foodie loves eating. Real example: \"My sister is a foodie.\" More real English slang, free: {link}"
  }
 }

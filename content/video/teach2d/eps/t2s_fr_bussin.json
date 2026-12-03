@@ -11,7 +11,7 @@
  "lines": [
   {
    "id": "h",
-   "text": "Mom's pasta tastes unreal tonight!",
+   "text": "Mom's pasta tastes so good!",
    "pause": 1.25,
    "speed": 1.4
   },
@@ -72,7 +72,7 @@
    "why": "It means really delicious food."
   },
   "l1": "délicieux",
-  "l1_hook": "Les pâtes de maman sont « bussin » ce soir !",
+  "l1_hook": "Les pâtes de maman sont tellement bonnes, c’est \"bussin\".",
   "l1_ex": "Les pâtes de maman sont \"bussin\" ce soir.",
   "right": "bussin",
   "native": {
@@ -96,7 +96,7 @@
  },
  "hook": {
   "line": "h",
-  "text": "Mom's pasta tastes unreal tonight!"
+  "text": "Mom's pasta tastes so good!"
  },
  "src": {
   "slang": "bussin"

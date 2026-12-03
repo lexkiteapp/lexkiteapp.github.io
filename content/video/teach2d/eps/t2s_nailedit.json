@@ -11,8 +11,8 @@
  "lines": [
   {
    "id": "h",
-   "text": "My speech got a standing ovation!",
-   "pause": 0.55,
+   "text": "My speech went so well!",
+   "pause": 1.25,
    "speed": 1.4
   },
   {
@@ -38,6 +38,10 @@
   }
  ],
  "expr": "proud",
+ "pose": {
+  "clip": "thumbs_up",
+  "after": "h"
+ },
  "data": {
   "key": "nailed it",
   "forms": [
@@ -79,15 +83,15 @@
  },
  "hook": {
   "line": "h",
-  "text": "My speech got a standing ovation!"
+  "text": "My speech went so well!"
  },
  "src": {
   "slang": "nailed it"
  },
  "est": {
-  "words": 20,
-  "seconds": 11.0,
-  "wpm": 109
+  "words": 19,
+  "seconds": 11.4,
+  "wpm": 100
  },
  "publish": {
   "title": "What does \"nailed it\" mean?",
@@ -101,7 +105,7 @@
    "#englishtips"
   ],
   "link": "https://lexkite.com/app/#/phrases",
-  "script_words": 13,
+  "script_words": 12,
   "platforms": {
    "youtube": {
     "title": "What does \"nailed it\" mean?",

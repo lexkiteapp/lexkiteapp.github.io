@@ -11,7 +11,7 @@
  "lines": [
   {
    "id": "h",
-   "text": "Mom's pasta tastes unreal tonight!",
+   "text": "Mom's pasta tastes so good!",
    "pause": 1.25,
    "speed": 1.4
   },
@@ -72,7 +72,7 @@
    "why": "It means really delicious food."
   },
   "l1": "超うまい",
-  "l1_hook": "ママのパスタ、今夜はとても美味しいね！",
+  "l1_hook": "ママのパスタ、めっちゃ \"bussin\" だね！",
   "l1_ex": "ママのパスタは今夜「bussin」だね。",
   "right": "bussin",
   "native": {
@@ -96,7 +96,7 @@
  },
  "hook": {
   "line": "h",
-  "text": "Mom's pasta tastes unreal tonight!"
+  "text": "Mom's pasta tastes so good!"
  },
  "src": {
   "slang": "bussin"

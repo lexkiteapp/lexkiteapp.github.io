@@ -48,6 +48,8 @@
 - Kling only ADDS a new kind of piece (a new approved gesture image → it enters the gesture lists automatically via `characters.json`); never per clip. Look stays `dusk` (owner pick); dark/light are an axis only after the owner says so.
 
 ## QC gates (`qc.py`, all must pass, weighted score ≥ 90)
+Slang voice clock: the voice job keeps the spec speeds (`pace.keep_speed` → `NV_KEEP_SPEED=1`) – the ~15 chars/s caption redo of `news_voice.py` made reels miss `hook` and `duration`; `pace.py` still slows lines > 4.6 syl/s.
+
 voice_teacher · pace ≤ 150 wpm · caption_sync (caption == script == whisper) · lipsync_rig (rig host: every Rhubarb cue ≥ 50 ms on screen within ±33 ms, X in silences > 0.35 s, no pose over the mouth while the voice is on, frame count; `lipsync_gate.py`) · mouth (registry host: talk only while speaking, closed-mouth listen in pauses > 0.35 s) · hook · cue_timing ±80 ms ·
 layout (text in SAFE, no overlap, nothing on the head, caption off the face, nothing under the ring) · contrast (≥ 4.5:1, ≥ 56 px ≥ 3:1, real fill) · min_text (40 / 34 px) ·
 ipa (== audited bank, stress dot == IPA mark) · cta (lexkite.com/app deep link) · duration 18–42 s · file (30 fps, AAC, −16 LUFS ±1.5) · frames (teacher visible every second, no blank frame).

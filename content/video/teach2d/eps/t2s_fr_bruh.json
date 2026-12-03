@@ -11,9 +11,8 @@
  "lines": [
   {
    "id": "h",
-   "text": "You forgot your homework again?",
-   "pause": 0.55,
-   "speed": 1.4
+   "text": "No homework done again?!",
+   "pause": 0.55
   },
   {
    "id": "k",
@@ -70,7 +69,7 @@
    "why": "It sounds disrespectful."
   },
   "l1": "sérieux",
-  "l1_hook": "Tu as encore oublié tes devoirs ? \"bruh\" !",
+  "l1_hook": "Pas de devoirs faits encore ?! C’est bruh.",
   "l1_ex": "\"Bruh\", tu as encore oublié tes devoirs ?",
   "right": "bruh",
   "native": {
@@ -94,16 +93,16 @@
  },
  "hook": {
   "line": "h",
-  "text": "You forgot your homework again?"
+  "text": "No homework done again?!"
  },
  "src": {
   "slang": "bruh"
  },
  "lang": "fr",
  "est": {
-  "words": 18,
-  "seconds": 10.3,
-  "wpm": 105
+  "words": 17,
+  "seconds": 10.0,
+  "wpm": 102
  },
  "publish": {
   "title": "Que veut dire « bruh » ?",
@@ -116,7 +115,7 @@
    "#lexkite"
   ],
   "link": "https://lexkite.com/app/#/phrases",
-  "script_words": 11,
+  "script_words": 10,
   "platforms": {
    "youtube": {
     "title": "Que veut dire « bruh » ?",

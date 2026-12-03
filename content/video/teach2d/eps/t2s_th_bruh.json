@@ -11,9 +11,8 @@
  "lines": [
   {
    "id": "h",
-   "text": "You forgot your homework again?",
-   "pause": 0.55,
-   "speed": 1.4
+   "text": "No homework done again?!",
+   "pause": 0.55
   },
   {
    "id": "k",
@@ -70,7 +69,7 @@
    "why": "It sounds disrespectful."
   },
   "l1": "โธ่เอ๊ย",
-  "l1_hook": "bruh, ทำการบ้านลืมอีกแล้วหรือ?",
+  "l1_hook": "ทำการบ้านไม่เสร็จอีกแล้ว?! “bruh”",
   "l1_ex": "Bruh, คุณลืมการบ้านอีกแล้วหรือ?",
   "right": "bruh",
   "native": {
@@ -94,16 +93,16 @@
  },
  "hook": {
   "line": "h",
-  "text": "You forgot your homework again?"
+  "text": "No homework done again?!"
  },
  "src": {
   "slang": "bruh"
  },
  "lang": "th",
  "est": {
-  "words": 18,
-  "seconds": 10.3,
-  "wpm": 105
+  "words": 17,
+  "seconds": 10.0,
+  "wpm": 102
  },
  "publish": {
   "title": "“bruh” แปลว่าอะไร?",
@@ -116,7 +115,7 @@
    "#lexkite"
   ],
   "link": "https://lexkite.com/app/#/phrases",
-  "script_words": 11,
+  "script_words": 10,
   "platforms": {
    "youtube": {
     "title": "“bruh” แปลว่าอะไร?",

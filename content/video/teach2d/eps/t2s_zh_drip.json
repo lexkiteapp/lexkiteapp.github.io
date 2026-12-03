@@ -11,9 +11,8 @@
  "lines": [
   {
    "id": "h",
-   "text": "New jacket, new shoes, new confidence!",
-   "pause": 1.25,
-   "speed": 1.4
+   "text": "New jacket! So cool!",
+   "pause": 1.25
   },
   {
    "id": "k",
@@ -72,7 +71,7 @@
    "why": "It's too slangy for formal settings."
   },
   "l1": "酷炫穿搭",
-  "l1_hook": "新夹克，新鞋子，新自信！\"drip\"。",
+  "l1_hook": "新外套，真是drip！",
   "l1_ex": "好夹克，你今天真有 \"drip\"。",
   "right": "drip",
   "native": {
@@ -96,16 +95,16 @@
  },
  "hook": {
   "line": "h",
-  "text": "New jacket, new shoes, new confidence!"
+  "text": "New jacket! So cool!"
  },
  "src": {
   "slang": "drip"
  },
  "lang": "zh",
  "est": {
-  "words": 18,
-  "seconds": 11.0,
-  "wpm": 98
+  "words": 16,
+  "seconds": 10.3,
+  "wpm": 93
  },
  "publish": {
   "title": "“drip”是什么意思？",
@@ -118,7 +117,7 @@
    "#lexkite"
   ],
   "link": "https://lexkite.com/app/#/phrases",
-  "script_words": 11,
+  "script_words": 9,
   "platforms": {
    "youtube": {
     "title": "“drip”是什么意思？",

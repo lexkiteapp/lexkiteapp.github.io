@@ -14035,7 +14035,7 @@
     "hook": "Pizza and a movie again?",
     "example": {
      "ctx": "Planning a weekend with friends",
-     "text": "My weekend plan is basic: pizza and a movie."
+     "text": "My plan is so basic."
     },
     "quiz": {
      "ask": "\"Basic\" in slang means…",
@@ -14214,7 +14214,7 @@
     "ipa": "/ˈbʌsɪn/",
     "mean": "That food is really delicious.",
     "def": "Slang for food that tastes amazing.",
-    "hook": "Mom's pasta tastes unreal tonight!",
+    "hook": "Mom's pasta tastes so good!",
     "example": {
      "ctx": "At a family dinner",
      "text": "Mom's pasta is bussin tonight."
@@ -14578,7 +14578,7 @@
     "ipa": "/ˈbɪɡ ˈmuːd/",
     "mean": "That's exactly how I feel.",
     "def": "Used when something matches your feeling perfectly.",
-    "hook": "Sleepy cat. Exactly my feelings!",
+    "hook": "That sleepy cat is me!",
     "example": {
      "ctx": "Seeing a funny meme",
      "text": "That sleepy cat is a big mood."
@@ -14993,7 +14993,7 @@
     "hook": "Interview day. Suit and tie!",
     "example": {
      "ctx": "Before a big event",
-     "text": "He's dressed to impress for the interview."
+     "text": "He came dressed to impress."
     },
     "quiz": {
      "ask": "It means wearing…",
@@ -15221,7 +15221,7 @@
     "hook": "Pineapple pizza is the best!",
     "example": {
      "ctx": "Chatting about food",
-     "text": "Here's my hot take: pineapple belongs on pizza."
+     "text": "Hot take: pineapple on pizza wins."
     },
     "quiz": {
      "ask": "A \"hot take\" is…",
@@ -15856,7 +15856,7 @@
     "ipa": "/ˈdrɪp/",
     "mean": "Very stylish clothes.",
     "def": "Slang for cool clothes and a stylish look.",
-    "hook": "New jacket, new shoes, new confidence!",
+    "hook": "New jacket! So cool!",
     "example": {
      "ctx": "Seeing a friend's outfit",
      "text": "Nice jacket, you've got drip today."
@@ -15902,7 +15902,7 @@
     "ipa": "/ˈbʌmd ˈaʊt/",
     "mean": "Sad and a little disappointed.",
     "def": "Used when something small has let you down.",
-    "hook": "Trip canceled. Everyone is sad!",
+    "hook": "Trip canceled. So sad!",
     "example": {
      "ctx": "After a cancellation",
      "text": "I'm bummed out about the trip."
@@ -16312,7 +16312,7 @@
     "ipa": "/ˈbrʌ/",
     "mean": "I can't believe it.",
     "def": "A short reaction to something silly or unbelievable.",
-    "hook": "You forgot your homework again?",
+    "hook": "No homework done again?!",
     "example": {
      "ctx": "Reacting to a mistake",
      "text": "Bruh, you forgot your homework again?"
@@ -16862,7 +16862,7 @@
     "ipa": "/ˈbʌdi/",
     "mean": "A close friend.",
     "def": "A friendly word for a friend.",
-    "hook": "Who studies with you every night?",
+    "hook": "Who studies with you?",
     "example": {
      "ctx": "Introducing a friend",
      "text": "He's my study buddy."
@@ -17229,10 +17229,10 @@
     "ipa": "/ˈkræm/",
     "mean": "Study at the last minute.",
     "def": "To study many things quickly just before a test.",
-    "hook": "Exam tomorrow. I haven't studied!",
+    "hook": "Math test! I didn't study!",
     "example": {
      "ctx": "Waiting outside class",
-     "text": "I must cram for math."
+     "text": "I have to cram for math."
     },
     "quiz": {
      "ask": "To \"cram\" is to…",
@@ -17503,7 +17503,7 @@
     "ipa": "/ˈleɪm/",
     "mean": "Boring or disappointing.",
     "def": "Used for things that are dull or not cool.",
-    "hook": "Party ended at eight. Seriously?",
+    "hook": "The party ended at eight?",
     "example": {
      "ctx": "Leaving a party",
      "text": "That party was kind of lame."
@@ -17547,12 +17547,12 @@
    "facts": {
     "key": "frenemy",
     "ipa": "/ˈfrenəmi/",
-    "mean": "A friend who is also a rival.",
+    "mean": "A friend and a rival.",
     "def": "Someone who acts friendly but competes with you.",
-    "hook": "We smile, but we compete!",
+    "hook": "We're friends, but we compete!",
     "example": {
      "ctx": "Talking about a classmate",
-     "text": "She's my frenemy, always competing with me."
+     "text": "She's my frenemy at school."
     },
     "quiz": {
      "ask": "A \"frenemy\" is…",
@@ -17822,7 +17822,7 @@
     "ipa": "/ˌen dʒiː ˈel/",
     "mean": "Not gonna lie.",
     "def": "Short for \"not gonna lie\", before an honest opinion.",
-    "hook": "Honest opinion about that movie?",
+    "hook": "Did you like the movie?",
     "example": {
      "ctx": "Texting",
      "text": "Ngl, I loved that movie."
@@ -17867,7 +17867,7 @@
     "ipa": "/ˌepɪk ˈfeɪl/",
     "mean": "A big, funny failure.",
     "def": "A mistake or failure that is so big it is almost funny.",
-    "hook": "My cake collapsed. Everyone watched!",
+    "hook": "My cake just fell!",
     "example": {
      "ctx": "Looking at a kitchen mess",
      "text": "My cake fell flat. Total epic fail!"
@@ -18546,12 +18546,12 @@
    "facts": {
     "key": "foodie",
     "ipa": "/ˈfuːdi/",
-    "mean": "A person who loves good food.",
+    "mean": "A person who loves food.",
     "def": "Someone who enjoys trying and talking about food.",
-    "hook": "She reviews every restaurant in town!",
+    "hook": "She knows every café!",
     "example": {
      "ctx": "Talking about a new spot",
-     "text": "My sister is a total foodie."
+     "text": "My sister is a foodie."
     },
     "quiz": {
      "ask": "A \"foodie\" is…",
@@ -19232,12 +19232,12 @@
    "facts": {
     "key": "petty",
     "ipa": "/ˈpeti/",
-    "mean": "Upset about tiny, unimportant things.",
+    "mean": "Upset about tiny things.",
     "def": "Used for someone who makes a big deal out of small things.",
     "hook": "He wants his cookie back?",
     "example": {
      "ctx": "Talking about a classmate",
-     "text": "Counting every cookie is petty, don't you think?"
+     "text": "Counting cookies is so petty."
     },
     "quiz": {
      "ask": "\"Petty\" means worried about…",
@@ -19828,7 +19828,7 @@
     "ipa": "/ˈhaɪp/",
     "mean": "Big excitement about something.",
     "def": "Strong excitement from many people.",
-    "hook": "Everyone's excited for this movie!",
+    "hook": "Why is it so famous?",
     "example": {
      "ctx": "Talking about a movie",
      "text": "Is the movie worth the hype?"
@@ -20011,7 +20011,7 @@
     "ipa": "/aɪm ˈɪn/",
     "mean": "Yes, I'll join.",
     "def": "A short way to say you agree to join.",
-    "hook": "Surprise trip this weekend, interested?",
+    "hook": "Weekend trip. Join us?",
     "example": {
      "ctx": "Replying in a group chat",
      "text": "Pizza night? I'm in!"
@@ -20285,7 +20285,7 @@
     "ipa": "/ˈklɪŋi/",
     "mean": "Too needy and always near.",
     "def": "Describes someone who wants too much attention.",
-    "hook": "She texts me every five minutes!",
+    "hook": "She texts me nonstop!",
     "example": {
      "ctx": "Talking about a friend",
      "text": "My puppy is so clingy."
@@ -20331,7 +20331,7 @@
     "ipa": "/ˈlæɡ/",
     "mean": "Slow and delayed connection.",
     "def": "A delay between what you do and what happens on screen.",
-    "hook": "My game freezes every second!",
+    "hook": "My game keeps freezing!",
     "example": {
      "ctx": "Playing online",
      "text": "There's too much lag, I can't play."
@@ -20512,7 +20512,7 @@
     "ipa": "/ˈlets ˈroʊl/",
     "mean": "Let's get started.",
     "def": "Used to say it's time to start or leave.",
-    "hook": "Backpacks packed. Everyone ready?",
+    "hook": "Bags packed. Ready?",
     "example": {
      "ctx": "Leaving for a trip",
      "text": "Backpacks on, let's roll!"
@@ -20557,7 +20557,7 @@
     "ipa": "/aɪˈkɑːnɪk/",
     "mean": "Unforgettable and amazing.",
     "def": "Describes something so famous or stylish that people remember it forever.",
-    "hook": "Everyone remembers that red jacket!",
+    "hook": "Remember that red jacket?",
     "example": {
      "ctx": "Looking at party photos",
      "text": "That red jacket is truly iconic."
@@ -21285,7 +21285,7 @@
     "ipa": "/ɑːn ðə ˈhaʊs/",
     "mean": "It's free, from the owner.",
     "def": "Used when a restaurant gives you something for free.",
-    "hook": "Surprise! Dessert costs nothing today!",
+    "hook": "Free dessert today? Really?",
     "example": {
      "ctx": "At a small café",
      "text": "Dessert is on the house today!"
@@ -21511,12 +21511,12 @@
    "facts": {
     "key": "influencer",
     "ipa": "/ˈɪnfluənsɚ/",
-    "mean": "A person with many online followers.",
+    "mean": "A person with many fans.",
     "def": "Someone who shapes what others buy or like online.",
-    "hook": "She has a million followers!",
+    "hook": "So many followers!",
     "example": {
      "ctx": "Talking about a famous user",
-     "text": "My cousin wants to be an influencer."
+     "text": "She wants to be an influencer."
     },
     "quiz": {
      "ask": "An \"influencer\" has…",
@@ -21742,7 +21742,7 @@
     "ipa": "/ˈθroʊ ˈʃeɪd/",
     "mean": "Say something a little rude.",
     "def": "To insult someone in a sneaky, indirect way.",
-    "hook": "She smiled, then insulted my hat!",
+    "hook": "Cute hat… for a kid?",
     "example": {
      "ctx": "Talking about a classmate",
      "text": "She threw shade at my new hat."
@@ -21924,7 +21924,7 @@
     "ipa": "/ˈnuːb/",
     "mean": "A beginner who is still learning.",
     "def": "A person new to a game or skill.",
-    "hook": "He's new and presses everything!",
+    "hook": "He presses everything!",
     "example": {
      "ctx": "Playing with friends",
      "text": "I'm a noob, so please be patient."
@@ -22063,7 +22063,7 @@
     "hook": "He counts every coin twice!",
     "example": {
      "ctx": "Joking about a friend",
-     "text": "My dad is a penny-pincher."
+     "text": "My dad's a penny-pincher."
     },
     "quiz": {
      "ask": "A \"penny-pincher\" is…",
@@ -22148,12 +22148,12 @@
    "facts": {
     "key": "main character energy",
     "ipa": "/ˌmeɪn ˈkærəktɚ ˈenɚdʒi/",
-    "mean": "Acting like the movie's star.",
+    "mean": "Acting like a star.",
     "def": "The confident feeling of someone who acts like the hero of their own story.",
-    "hook": "She walks in like a star!",
+    "hook": "She walks like a star!",
     "example": {
      "ctx": "Walking into a party",
-     "text": "She entered with main character energy."
+     "text": "She has main character energy."
     },
     "quiz": {
      "ask": "\"Main character energy\" is…",
@@ -22286,7 +22286,7 @@
     "ipa": "/ˌaɪ ˌɑːr ˈel/",
     "mean": "In real life.",
     "def": "Short for \"in real life\", used to compare with online.",
-    "hook": "We only chatted online before!",
+    "hook": "We only chatted online!",
     "example": {
      "ctx": "Chatting online",
      "text": "I met her IRL last week."
@@ -22562,10 +22562,10 @@
     "ipa": "/ˈfoʊmoʊ/",
     "mean": "Fear of missing out.",
     "def": "The worry that others are having fun or doing something great without you.",
-    "hook": "Everyone's at the party except me!",
+    "hook": "They party without me!",
     "example": {
      "ctx": "Scrolling photos at home",
-     "text": "I have serious FOMO when I see party photos."
+     "text": "I get FOMO from party photos."
     },
     "quiz": {
      "ask": "FOMO is the fear of…",
@@ -22884,7 +22884,7 @@
     "ipa": "/ˈneɪld ɪt/",
     "mean": "I did it perfectly.",
     "def": "Used when you did something exactly right.",
-    "hook": "My speech got a standing ovation!",
+    "hook": "My speech went so well!",
     "example": {
      "ctx": "After a performance",
      "text": "I nailed it! The teacher clapped."
@@ -23112,7 +23112,7 @@
     "ipa": "/ˈseɪm/",
     "mean": "Me too.",
     "def": "A short way to say you feel or do the same.",
-    "hook": "Monday again. Tired already?",
+    "hook": "Monday again. So tired!",
     "example": {
      "ctx": "Replying to a friend",
      "text": "Tired already? Same."
@@ -23251,7 +23251,7 @@
     "ipa": "/ˌoʊ ˈpiː/",
     "mean": "Too powerful in a game.",
     "def": "Short for overpowered; used when something is unfairly strong.",
-    "hook": "That sword beats every other one!",
+    "hook": "That sword always wins!",
     "example": {
      "ctx": "Talking about a game",
      "text": "That new sword is totally OP."
@@ -23297,10 +23297,10 @@
     "ipa": "/ðæts ˈkæp/",
     "mean": "That is not true.",
     "def": "Used to say that someone is lying or exaggerating.",
-    "hook": "I ran a marathon yesterday!",
+    "hook": "I ran twenty miles!",
     "example": {
      "ctx": "Chatting with a friend at school",
-     "text": "You ran a marathon yesterday? That's cap."
+     "text": "Twenty miles? That's cap."
     },
     "quiz": {
      "ask": "\"That's cap\" means…",
@@ -23479,7 +23479,7 @@
     "ipa": "/ˈhɑːt ˈmes/",
     "mean": "A person or thing in chaos.",
     "def": "Used for someone or something very messy.",
-    "hook": "Late, lost, and unprepared today!",
+    "hook": "I'm late and so lost!",
     "example": {
      "ctx": "Talking about a bad day",
      "text": "Today I'm a total hot mess."
@@ -23572,7 +23572,7 @@
     "ipa": "/ˈlɝːk/",
     "mean": "Read online without posting.",
     "def": "To read posts in a group without joining in.",
-    "hook": "I read everything but never post!",
+    "hook": "I read but never post!",
     "example": {
      "ctx": "Talking about a group chat",
      "text": "I just lurk in that group chat."
@@ -23800,7 +23800,7 @@
     "ipa": "/ˈreɪdʒ ˈkwɪt/",
     "mean": "Leave a game in anger.",
     "def": "To stop playing suddenly because you are upset.",
-    "hook": "He lost, then closed everything!",
+    "hook": "He lost and just left!",
     "example": {
      "ctx": "Playing online",
      "text": "He rage quit after he lost."
@@ -24072,7 +24072,7 @@
     "ipa": "/ˈtiːtʃɚz ˈpet/",
     "mean": "The teacher's favorite student.",
     "def": "A student who gets special favor from the teacher.",
-    "hook": "She always sits front, always smiles!",
+    "hook": "She always gets the gold star!",
     "example": {
      "ctx": "Joking in class",
      "text": "Sam is the teacher's pet."
@@ -24118,7 +24118,7 @@
     "ipa": "/ˈmiːm/",
     "mean": "A funny image or joke online.",
     "def": "A popular joke or image shared online.",
-    "hook": "A funny picture is everywhere!",
+    "hook": "This picture is everywhere!",
     "example": {
      "ctx": "Chatting online",
      "text": "She sent me a funny meme."
@@ -24162,12 +24162,12 @@
    "facts": {
     "key": "running on fumes",
     "ipa": "/ˈrʌnɪŋ ɑːn ˈfjuːmz/",
-    "mean": "Almost no energy left.",
+    "mean": "No energy left.",
     "def": "Used when you keep going even though you are almost empty of energy.",
-    "hook": "Finals week. Barely any sleep!",
+    "hook": "Finals week. No sleep!",
     "example": {
      "ctx": "Talking to a coworker",
-     "text": "I'm running on fumes after finals week."
+     "text": "I'm running on fumes today."
     },
     "quiz": {
      "ask": "\"Running on fumes\" means…",
@@ -24572,12 +24572,12 @@
    "facts": {
     "key": "wiped out",
     "ipa": "/ˈwaɪpt ˈaʊt/",
-    "mean": "Completely out of energy.",
+    "mean": "Totally out of energy.",
     "def": "Used when you feel totally exhausted.",
-    "hook": "Movie tonight? I can't move!",
+    "hook": "Movie night? Too tired!",
     "example": {
      "ctx": "After a busy day",
-     "text": "I'm wiped out, so no movie tonight."
+     "text": "I'm wiped out tonight."
     },
     "quiz": {
      "ask": "\"Wiped out\" means…",
@@ -24707,12 +24707,12 @@
    "facts": {
     "key": "mixed signals",
     "ipa": "/ˈmɪkst ˈsɪɡnəlz/",
-    "mean": "Confusing messages from someone.",
+    "mean": "Confusing messages.",
     "def": "When someone's words and actions don't match.",
-    "hook": "He likes me? He ignores me?",
+    "hook": "Does he like me or not?",
     "example": {
      "ctx": "Talking about a friend",
-     "text": "He sends mixed signals about the trip."
+     "text": "He sends me mixed signals."
     },
     "quiz": {
      "ask": "\"Mixed signals\" are…",
@@ -24799,9 +24799,9 @@
    "facts": {
     "key": "unpopular opinion",
     "ipa": "/ˌʌnˈpɑːpjələr əˈpɪnjən/",
-    "mean": "A view most people disagree with.",
+    "mean": "A view few people share.",
     "def": "An opinion many people may not share.",
-    "hook": "Everyone hates Mondays. Do you?",
+    "hook": "You hate Mondays too?",
     "example": {
      "ctx": "Chatting with friends",
      "text": "Unpopular opinion: Mondays are fine."
@@ -25663,12 +25663,12 @@
    "facts": {
     "key": "hits different",
     "ipa": "/ˈhɪts ˈdɪfərənt/",
-    "mean": "It feels extra special.",
+    "mean": "Feels extra special.",
     "def": "Used when something feels better or more emotional than usual.",
-    "hook": "Why is pizza better after soccer?",
+    "hook": "Pizza after soccer? Wow!",
     "example": {
      "ctx": "Eating with friends after a game",
-     "text": "Pizza hits different after a long soccer game."
+     "text": "Pizza hits different after soccer."
     },
     "quiz": {
      "ask": "\"Hits different\" means it feels…",
@@ -25755,12 +25755,12 @@
    "facts": {
     "key": "understood the assignment",
     "ipa": "/ˌʌndɚˈstʊd ði əˈsaɪnmənt/",
-    "mean": "Did it perfectly.",
+    "mean": "Did it just right.",
     "def": "Used to praise someone who did exactly what was needed, with style.",
-    "hook": "Movie party. Full pirate costume!",
+    "hook": "Pirate party? Full costume!",
     "example": {
      "ctx": "After a themed party",
-     "text": "Pirate costume? She understood the assignment."
+     "text": "She understood the assignment."
     },
     "quiz": {
      "ask": "It praises someone who…",
@@ -25846,12 +25846,12 @@
    "facts": {
     "key": "subtweet",
     "ipa": "/ˈsʌbˌtwiːt/",
-    "mean": "A post about someone without naming them.",
+    "mean": "A post that hints at someone.",
     "def": "A hint-filled post about someone that doesn't use their name.",
-    "hook": "A post that's clearly about me?",
+    "hook": "Is that post about me?",
     "example": {
      "ctx": "Reading a post",
-     "text": "That's a subtweet about our club."
+     "text": "That's a subtweet about us."
     },
     "quiz": {
      "ask": "A \"subtweet\" is…",
@@ -25894,7 +25894,7 @@
     "ipa": "/aɪm ˈoʊvɚ ɪt/",
     "mean": "I'm tired of this.",
     "def": "Used when you no longer care or enjoy something.",
-    "hook": "Everyone still talks about that trend!",
+    "hook": "That old trend again?",
     "example": {
      "ctx": "Talking about a trend",
      "text": "That trend is old. I'm over it."
@@ -25939,7 +25939,7 @@
     "ipa": "/ˈriːd ðə ˈruːm/",
     "mean": "Notice how others feel.",
     "def": "To sense the mood and act wisely.",
-    "hook": "Everyone's sad, and he jokes!",
+    "hook": "We're sad. He jokes?",
     "example": {
      "ctx": "Talking about manners",
      "text": "Read the room before telling that joke."
@@ -26122,7 +26122,7 @@
     "ipa": "/ˈroʊst/",
     "mean": "Tease someone in a funny way.",
     "def": "To joke about someone's flaws, often as a game.",
-    "hook": "My friends mocked my hat. Lovingly!",
+    "hook": "They joked about my hat!",
     "example": {
      "ctx": "At a party",
      "text": "My friends roasted my hat."
@@ -26213,7 +26213,7 @@
     "ipa": "/ˈtroʊl/",
     "mean": "Tease online to annoy people.",
     "def": "To post things to upset or tease others.",
-    "hook": "He posts silly comments to annoy!",
+    "hook": "He comments just to annoy!",
     "example": {
      "ctx": "Reading comments",
      "text": "Ignore him, he's just trolling."
@@ -26395,10 +26395,10 @@
     "ipa": "/ʌnˈfɑːloʊ/",
     "mean": "Stop following someone online.",
     "def": "To stop seeing someone's posts.",
-    "hook": "His posts are all complaints!",
+    "hook": "All he posts is complaints!",
     "example": {
      "ctx": "Cleaning your feed",
-     "text": "I unfollowed him after too many posts."
+     "text": "I had to unfollow him."
     },
     "quiz": {
      "ask": "To \"unfollow\" is to…",
@@ -26714,7 +26714,7 @@
     "ipa": "/əbˈsest/",
     "mean": "Loving something a lot.",
     "def": "Used when you love something very much.",
-    "hook": "I replayed this song twenty times!",
+    "hook": "This song, on repeat!",
     "example": {
      "ctx": "Talking about music",
      "text": "I'm obsessed with this new song."
@@ -27077,7 +27077,7 @@
     "ipa": "/ˈsaɪd aɪ/",
     "mean": "A look that says you are not sure.",
     "def": "A look from the corner of your eye showing doubt.",
-    "hook": "She looked at me sideways. Why?",
+    "hook": "Why's she looking sideways?",
     "example": {
      "ctx": "Hearing a silly claim",
      "text": "She gave me the side-eye."
@@ -27122,7 +27122,7 @@
     "ipa": "/ˈpʌmpt/",
     "mean": "Super excited.",
     "def": "Used when you feel excited and full of energy.",
-    "hook": "Concert tonight! Can you believe it?",
+    "hook": "Concert tonight! Yes!",
     "example": {
      "ctx": "Talking about a concert",
      "text": "I'm so pumped for the concert!"
@@ -27167,7 +27167,7 @@
     "ipa": "/juv ˈɡɑːt ðɪs/",
     "mean": "You can do it!",
     "def": "A way to encourage someone.",
-    "hook": "Big exam tomorrow. I'm scared!",
+    "hook": "Big test. I'm scared!",
     "example": {
      "ctx": "Cheering a friend",
      "text": "Deep breath, you've got this!"
@@ -27530,7 +27530,7 @@
     "ipa": "/ˈweɪt ˈwʌt/",
     "mean": "I'm confused and surprised.",
     "def": "Used when you didn't understand or can't believe something.",
-    "hook": "The party's tomorrow? Not today?",
+    "hook": "Party's moved to tomorrow!",
     "example": {
      "ctx": "Chatting with a friend",
      "text": "Wait, what? The party is tomorrow?"
@@ -27933,7 +27933,7 @@
     "hook": "Pizza and a movie again?",
     "example": {
      "ctx": "Planning a weekend with friends",
-     "text": "My weekend plan is basic: pizza and a movie."
+     "text": "My plan is so basic."
     },
     "quiz": {
      "ask": "\"Basic\" in slang means…",
@@ -27953,7 +27953,7 @@
     "l1": {
      "m": "Quá bình thường, đại trà",
      "hook": "Lại pizza với phim nữa hả?",
-     "ex": "Kế hoạch cuối tuần của tui basic lắm: pizza với phim."
+     "ex": "Kế hoạch của tui basic quá."
     }
    },
    "in": {
@@ -28140,7 +28140,7 @@
     "ipa": "/ˈbʌsɪn/",
     "mean": "That food is really delicious.",
     "def": "Slang for food that tastes amazing.",
-    "hook": "Mom's pasta tastes unreal tonight!",
+    "hook": "Mom's pasta tastes so good!",
     "example": {
      "ctx": "At a family dinner",
      "text": "Mom's pasta is bussin tonight."
@@ -28162,7 +28162,7 @@
     "region": "US",
     "l1": {
      "m": "Ngon đỉnh",
-     "hook": "Mì Ý của mẹ tối nay ngon dữ!",
+     "hook": "Mì Ý mẹ nấu ngon quá!",
      "ex": "Mì Ý của mẹ tối nay bussin luôn."
     }
    },
@@ -28560,7 +28560,7 @@
     "ipa": "/ˈbɪɡ ˈmuːd/",
     "mean": "That's exactly how I feel.",
     "def": "Used when something matches your feeling perfectly.",
-    "hook": "Sleepy cat. Exactly my feelings!",
+    "hook": "That sleepy cat is me!",
     "example": {
      "ctx": "Seeing a funny meme",
      "text": "That sleepy cat is a big mood."
@@ -28582,7 +28582,7 @@
     "region": "US",
     "l1": {
      "m": "Đúng tâm trạng luôn",
-     "hook": "Mèo ngủ gật. Y chang tâm trạng tui!",
+     "hook": "Con mèo ngủ gật đó là tui!",
      "ex": "Con mèo buồn ngủ đó là big mood."
     }
    },
@@ -29038,7 +29038,7 @@
     "hook": "Interview day. Suit and tie!",
     "example": {
      "ctx": "Before a big event",
-     "text": "He's dressed to impress for the interview."
+     "text": "He came dressed to impress."
     },
     "quiz": {
      "ask": "It means wearing…",
@@ -29058,7 +29058,7 @@
     "l1": {
      "m": "Ăn diện thật đẹp",
      "hook": "Ngày phỏng vấn. Vest cà vạt đầy đủ!",
-     "ex": "Ổng dressed to impress cho buổi phỏng vấn."
+     "ex": "Anh ấy tới, dressed to impress luôn."
     }
    },
    "in": {
@@ -29301,7 +29301,7 @@
     "hook": "Pineapple pizza is the best!",
     "example": {
      "ctx": "Chatting about food",
-     "text": "Here's my hot take: pineapple belongs on pizza."
+     "text": "Hot take: pineapple on pizza wins."
     },
     "quiz": {
      "ask": "A \"hot take\" is…",
@@ -29321,7 +29321,7 @@
     "l1": {
      "m": "Quan điểm gây tranh cãi",
      "hook": "Pizza dứa là ngon nhất!",
-     "ex": "Hot take nè: dứa hợp với pizza đó."
+     "ex": "Hot take: pizza dứa là số một."
     }
    },
    "in": {
@@ -30034,7 +30034,7 @@
     "ipa": "/ˈdrɪp/",
     "mean": "Very stylish clothes.",
     "def": "Slang for cool clothes and a stylish look.",
-    "hook": "New jacket, new shoes, new confidence!",
+    "hook": "New jacket! So cool!",
     "example": {
      "ctx": "Seeing a friend's outfit",
      "text": "Nice jacket, you've got drip today."
@@ -30056,7 +30056,7 @@
     "region": "US",
     "l1": {
      "m": "Phong cách chất lừ",
-     "hook": "Áo mới, giày mới, tự tin mới!",
+     "hook": "Áo khoác mới! Ngầu quá!",
      "ex": "Áo khoác xịn quá, hôm nay bạn có drip nha."
     }
    },
@@ -30087,7 +30087,7 @@
     "ipa": "/ˈbʌmd ˈaʊt/",
     "mean": "Sad and a little disappointed.",
     "def": "Used when something small has let you down.",
-    "hook": "Trip canceled. Everyone is sad!",
+    "hook": "Trip canceled. So sad!",
     "example": {
      "ctx": "After a cancellation",
      "text": "I'm bummed out about the trip."
@@ -30109,7 +30109,7 @@
     "region": "US",
     "l1": {
      "m": "Buồn buồn, hụt hẫng",
-     "hook": "Chuyến đi bị hủy. Ai cũng buồn!",
+     "hook": "Hủy chuyến rồi. Buồn ghê!",
      "ex": "Tui bummed out vì chuyến đi bị hủy."
     }
    },
@@ -30560,7 +30560,7 @@
     "ipa": "/ˈbrʌ/",
     "mean": "I can't believe it.",
     "def": "A short reaction to something silly or unbelievable.",
-    "hook": "You forgot your homework again?",
+    "hook": "No homework done again?!",
     "example": {
      "ctx": "Reacting to a mistake",
      "text": "Bruh, you forgot your homework again?"
@@ -30582,7 +30582,7 @@
     "region": "US",
     "l1": {
      "m": "Trời ơi, thiệt hả bro",
-     "hook": "Bạn lại quên bài tập nữa hả?",
+     "hook": "Lại chưa làm bài tập hả?!",
      "ex": "Bruh, bạn lại quên bài tập nữa hả?"
     }
    },
@@ -31194,7 +31194,7 @@
     "ipa": "/ˈbʌdi/",
     "mean": "A close friend.",
     "def": "A friendly word for a friend.",
-    "hook": "Who studies with you every night?",
+    "hook": "Who studies with you?",
     "example": {
      "ctx": "Introducing a friend",
      "text": "He's my study buddy."
@@ -31216,7 +31216,7 @@
     "region": "global",
     "l1": {
      "m": "Bạn thân, anh bạn",
-     "hook": "Ai học chung với bạn mỗi tối?",
+     "hook": "Ai học chung với bạn vậy?",
      "ex": "Ổng là study buddy của tui."
     }
    },
@@ -31617,10 +31617,10 @@
     "ipa": "/ˈkræm/",
     "mean": "Study at the last minute.",
     "def": "To study many things quickly just before a test.",
-    "hook": "Exam tomorrow. I haven't studied!",
+    "hook": "Math test! I didn't study!",
     "example": {
      "ctx": "Waiting outside class",
-     "text": "I must cram for math."
+     "text": "I have to cram for math."
     },
     "quiz": {
      "ask": "To \"cram\" is to…",
@@ -31639,7 +31639,7 @@
     "region": "global",
     "l1": {
      "m": "Học nhồi nhét",
-     "hook": "Mai thi rồi. Tui chưa học gì hết!",
+     "hook": "Thi toán mà chưa học!",
      "ex": "Tui phải cram môn toán."
     }
    },
@@ -31933,7 +31933,7 @@
     "ipa": "/ˈleɪm/",
     "mean": "Boring or disappointing.",
     "def": "Used for things that are dull or not cool.",
-    "hook": "Party ended at eight. Seriously?",
+    "hook": "The party ended at eight?",
     "example": {
      "ctx": "Leaving a party",
      "text": "That party was kind of lame."
@@ -31955,7 +31955,7 @@
     "region": "US",
     "l1": {
      "m": "Nhạt, dở ẹc",
-     "hook": "Tiệc tan lúc tám giờ. Thiệt hả?",
+     "hook": "Tiệc tám giờ đã tan rồi à?",
      "ex": "Bữa tiệc đó hơi lame á."
     }
    },
@@ -31984,12 +31984,12 @@
    "facts": {
     "key": "frenemy",
     "ipa": "/ˈfrenəmi/",
-    "mean": "A friend who is also a rival.",
+    "mean": "A friend and a rival.",
     "def": "Someone who acts friendly but competes with you.",
-    "hook": "We smile, but we compete!",
+    "hook": "We're friends, but we compete!",
     "example": {
      "ctx": "Talking about a classmate",
-     "text": "She's my frenemy, always competing with me."
+     "text": "She's my frenemy at school."
     },
     "quiz": {
      "ask": "A \"frenemy\" is…",
@@ -32008,8 +32008,8 @@
     "region": "global",
     "l1": {
      "m": "Bạn mà như đối thủ",
-     "hook": "Cười với nhau mà ngầm đua nhau!",
-     "ex": "Nó là frenemy của tui, lúc nào cũng đua với tui."
+     "hook": "Bạn thân mà vẫn đua nhau!",
+     "ex": "Nó là frenemy của tui ở trường."
     }
    },
    "in": {
@@ -32301,7 +32301,7 @@
     "ipa": "/ˌen dʒiː ˈel/",
     "mean": "Not gonna lie.",
     "def": "Short for \"not gonna lie\", before an honest opinion.",
-    "hook": "Honest opinion about that movie?",
+    "hook": "Did you like the movie?",
     "example": {
      "ctx": "Texting",
      "text": "Ngl, I loved that movie."
@@ -32323,7 +32323,7 @@
     "region": "US",
     "l1": {
      "m": "Nói thật nha",
-     "hook": "Nói thiệt phim đó sao?",
+     "hook": "Phim đó bạn thích không?",
      "ex": "Ngl, tui mê phim đó lắm."
     }
    },
@@ -32353,7 +32353,7 @@
     "ipa": "/ˌepɪk ˈfeɪl/",
     "mean": "A big, funny failure.",
     "def": "A mistake or failure that is so big it is almost funny.",
-    "hook": "My cake collapsed. Everyone watched!",
+    "hook": "My cake just fell!",
     "example": {
      "ctx": "Looking at a kitchen mess",
      "text": "My cake fell flat. Total epic fail!"
@@ -32375,7 +32375,7 @@
     "region": "global",
     "l1": {
      "m": "Thất bại hoành tráng",
-     "hook": "Bánh của tui xẹp. Ai cũng thấy!",
+     "hook": "Bánh của tui sập rồi!",
      "ex": "Bánh tui xẹp lép. Epic fail thiệt sự!"
     }
    },
@@ -33196,7 +33196,7 @@
     "hook": "Pizza and a movie again?",
     "example": {
      "ctx": "Planning a weekend with friends",
-     "text": "My weekend plan is basic: pizza and a movie."
+     "text": "My plan is so basic."
     },
     "quiz": {
      "ask": "\"Basic\" in slang means…",
@@ -33215,8 +33215,8 @@
     "region": "US",
     "l1": {
      "m": "عادي",
-     "hook": "بيتزا وفيلم مجدداً؟ \"basic\"",
-     "ex": "خطتي لنهاية الأسبوع \"basic\": بيتزا وفيلم."
+     "hook": "بيتزا وفيلم مرة أخرى؟ هذا basic",
+     "ex": "خطتي \"basic\"."
     }
    },
    "in": {
@@ -33403,7 +33403,7 @@
     "ipa": "/ˈbʌsɪn/",
     "mean": "That food is really delicious.",
     "def": "Slang for food that tastes amazing.",
-    "hook": "Mom's pasta tastes unreal tonight!",
+    "hook": "Mom's pasta tastes so good!",
     "example": {
      "ctx": "At a family dinner",
      "text": "Mom's pasta is bussin tonight."
@@ -33425,7 +33425,7 @@
     "region": "US",
     "l1": {
      "m": "لذيذ جدًا",
-     "hook": "معكرونة أمي بطعم \"bussin\" الليلة!",
+     "hook": "معكرونة أمي طعمها bussin",
      "ex": "معكرونة أمي \"bussin\" الليلة."
     }
    },
@@ -33823,7 +33823,7 @@
     "ipa": "/ˈbɪɡ ˈmuːd/",
     "mean": "That's exactly how I feel.",
     "def": "Used when something matches your feeling perfectly.",
-    "hook": "Sleepy cat. Exactly my feelings!",
+    "hook": "That sleepy cat is me!",
     "example": {
      "ctx": "Seeing a funny meme",
      "text": "That sleepy cat is a big mood."
@@ -33845,7 +33845,7 @@
     "region": "US",
     "l1": {
      "m": "شعور يمثلني جداً",
-     "hook": "قطة نعسانة. شعوري بالضبط!",
+     "hook": "هذا القط النعسان يعبر عني، big mood",
      "ex": "تلك القطة النعسانة تمثل \"big mood\"."
     }
    },
@@ -34301,7 +34301,7 @@
     "hook": "Interview day. Suit and tie!",
     "example": {
      "ctx": "Before a big event",
-     "text": "He's dressed to impress for the interview."
+     "text": "He came dressed to impress."
     },
     "quiz": {
      "ask": "It means wearing…",
@@ -34321,7 +34321,7 @@
     "l1": {
      "m": "مُرتدٍ بأناقة",
      "hook": "يوم المقابلة. \"dressed to impress\" بدلة وربطة عنق!",
-     "ex": "إنه \"dressed to impress\" من أجل المقابلة."
+     "ex": "هو جاء \"dressed to impress\"."
     }
    },
    "in": {
@@ -34564,7 +34564,7 @@
     "hook": "Pineapple pizza is the best!",
     "example": {
      "ctx": "Chatting about food",
-     "text": "Here's my hot take: pineapple belongs on pizza."
+     "text": "Hot take: pineapple on pizza wins."
     },
     "quiz": {
      "ask": "A \"hot take\" is…",
@@ -34584,7 +34584,7 @@
     "l1": {
      "m": "رأي مثير للجدل",
      "hook": "بيتزا بالأناناس هي الأفضل! \"hot take\"",
-     "ex": "إليك الـ \"hot take\" الخاص بي: الأناناس مكانه على البيتزا."
+     "ex": "Hot take: الأناناس على البيتزا فائز."
     }
    },
    "in": {
@@ -35297,7 +35297,7 @@
     "ipa": "/ˈdrɪp/",
     "mean": "Very stylish clothes.",
     "def": "Slang for cool clothes and a stylish look.",
-    "hook": "New jacket, new shoes, new confidence!",
+    "hook": "New jacket! So cool!",
     "example": {
      "ctx": "Seeing a friend's outfit",
      "text": "Nice jacket, you've got drip today."
@@ -35319,7 +35319,7 @@
     "region": "US",
     "l1": {
      "m": "ستايل",
-     "hook": "سترة جديدة، أحذية جديدة، ثقة جديدة! \"drip\"",
+     "hook": "سترة جديدة! إنها drip",
      "ex": "سترة جميلة، لديك \"drip\" اليوم."
     }
    },
@@ -35350,7 +35350,7 @@
     "ipa": "/ˈbʌmd ˈaʊt/",
     "mean": "Sad and a little disappointed.",
     "def": "Used when something small has let you down.",
-    "hook": "Trip canceled. Everyone is sad!",
+    "hook": "Trip canceled. So sad!",
     "example": {
      "ctx": "After a cancellation",
      "text": "I'm bummed out about the trip."
@@ -35372,7 +35372,7 @@
     "region": "US",
     "l1": {
      "m": "محبط",
-     "hook": "تم إلغاء الرحلة. الجميع حزين! \"bummed out\"",
+     "hook": "تم إلغاء الرحلة، أنا bummed out",
      "ex": "أنا \"bummed out\" بشأن الرحلة."
     }
    },
@@ -35823,7 +35823,7 @@
     "ipa": "/ˈbrʌ/",
     "mean": "I can't believe it.",
     "def": "A short reaction to something silly or unbelievable.",
-    "hook": "You forgot your homework again?",
+    "hook": "No homework done again?!",
     "example": {
      "ctx": "Reacting to a mistake",
      "text": "Bruh, you forgot your homework again?"
@@ -35845,7 +35845,7 @@
     "region": "US",
     "l1": {
      "m": "يا رجل!",
-     "hook": "نسيت واجبك المنزلي مجدداً؟ \"bruh\"!",
+     "hook": "ما في واجب مرة ثانية؟ bruh",
      "ex": "\"Bruh\"، هل نسيت واجبك المنزلي مجدداً؟"
     }
    },
@@ -36457,7 +36457,7 @@
     "ipa": "/ˈbʌdi/",
     "mean": "A close friend.",
     "def": "A friendly word for a friend.",
-    "hook": "Who studies with you every night?",
+    "hook": "Who studies with you?",
     "example": {
      "ctx": "Introducing a friend",
      "text": "He's my study buddy."
@@ -36479,7 +36479,7 @@
     "region": "global",
     "l1": {
      "m": "رفيق",
-     "hook": "من يدرس معك كل ليلة؟",
+     "hook": "من يدرس معك، buddy؟",
      "ex": "إنه الـ \"buddy\" الخاص بي في الدراسة."
     }
    },
@@ -36880,10 +36880,10 @@
     "ipa": "/ˈkræm/",
     "mean": "Study at the last minute.",
     "def": "To study many things quickly just before a test.",
-    "hook": "Exam tomorrow. I haven't studied!",
+    "hook": "Math test! I didn't study!",
     "example": {
      "ctx": "Waiting outside class",
-     "text": "I must cram for math."
+     "text": "I have to cram for math."
     },
     "quiz": {
      "ask": "To \"cram\" is to…",
@@ -36902,8 +36902,8 @@
     "region": "global",
     "l1": {
      "m": "يذاكر على السريع",
-     "hook": "الامتحان غداً. لم أدرس بعد!",
-     "ex": "يجب أن أقوم بـ \"cram\" لمادة الرياضيات."
+     "hook": "اختبار الرياضيات! لم أدرس!",
+     "ex": "عليّ أن \"cram\" للرياضيات."
     }
    },
    "in": {
@@ -37196,7 +37196,7 @@
     "ipa": "/ˈleɪm/",
     "mean": "Boring or disappointing.",
     "def": "Used for things that are dull or not cool.",
-    "hook": "Party ended at eight. Seriously?",
+    "hook": "The party ended at eight?",
     "example": {
      "ctx": "Leaving a party",
      "text": "That party was kind of lame."
@@ -37218,7 +37218,7 @@
     "region": "US",
     "l1": {
      "m": "ممل",
-     "hook": "انتهت الحفلة في الثامنة. أحقاً؟",
+     "hook": "انتهت الحفلة في الثامنة؟",
      "ex": "تلك الحفلة كانت نوعاً ما \"lame\"."
     }
    },
@@ -37247,12 +37247,12 @@
    "facts": {
     "key": "frenemy",
     "ipa": "/ˈfrenəmi/",
-    "mean": "A friend who is also a rival.",
+    "mean": "A friend and a rival.",
     "def": "Someone who acts friendly but competes with you.",
-    "hook": "We smile, but we compete!",
+    "hook": "We're friends, but we compete!",
     "example": {
      "ctx": "Talking about a classmate",
-     "text": "She's my frenemy, always competing with me."
+     "text": "She's my frenemy at school."
     },
     "quiz": {
      "ask": "A \"frenemy\" is…",
@@ -37271,8 +37271,8 @@
     "region": "global",
     "l1": {
      "m": "صديق عدائي",
-     "hook": "نبتسم، لكننا نتنافس!",
-     "ex": "إنها \"frenemy\" بالنسبة لي، وتتنافس معي دائماً."
+     "hook": "نحن أصدقاء، لكننا نتنافس!",
+     "ex": "إنها \"frenemy\" لي في المدرسة."
     }
    },
    "in": {
@@ -37564,7 +37564,7 @@
     "ipa": "/ˌen dʒiː ˈel/",
     "mean": "Not gonna lie.",
     "def": "Short for \"not gonna lie\", before an honest opinion.",
-    "hook": "Honest opinion about that movie?",
+    "hook": "Did you like the movie?",
     "example": {
      "ctx": "Texting",
      "text": "Ngl, I loved that movie."
@@ -37586,7 +37586,7 @@
     "region": "US",
     "l1": {
      "m": "صراحة",
-     "hook": "ما رأيك الصادق حول ذلك الفيلم؟",
+     "hook": "هل أعجبك الفيلم؟",
      "ex": "\"Ngl\"، لقد أحببت ذلك الفيلم."
     }
    },
@@ -37616,7 +37616,7 @@
     "ipa": "/ˌepɪk ˈfeɪl/",
     "mean": "A big, funny failure.",
     "def": "A mistake or failure that is so big it is almost funny.",
-    "hook": "My cake collapsed. Everyone watched!",
+    "hook": "My cake just fell!",
     "example": {
      "ctx": "Looking at a kitchen mess",
      "text": "My cake fell flat. Total epic fail!"
@@ -37638,7 +37638,7 @@
     "region": "global",
     "l1": {
      "m": "فشل ذريع",
-     "hook": "لقد انهارت كعكتي، وشاهدني الجميع! هذا \"epic fail\".",
+     "hook": "سقطت كعكتي للتو!",
      "ex": "هبطت كعكتي تماماً. \"Epic fail\" تام!"
     }
    },
@@ -38459,7 +38459,7 @@
     "hook": "Pizza and a movie again?",
     "example": {
      "ctx": "Planning a weekend with friends",
-     "text": "My weekend plan is basic: pizza and a movie."
+     "text": "My plan is so basic."
     },
     "quiz": {
      "ask": "\"Basic\" in slang means…",
@@ -38478,8 +38478,8 @@
     "region": "US",
     "l1": {
      "m": "gewöhnlich",
-     "hook": "Schon wieder Pizza und ein Film?",
-     "ex": "Mein Wochenendplan ist „basic“: Pizza und ein Film."
+     "hook": "\"basic\" – wieder Pizza und ein Film?",
+     "ex": "Mein Plan ist so \"basic\"."
     }
    },
    "in": {
@@ -38666,7 +38666,7 @@
     "ipa": "/ˈbʌsɪn/",
     "mean": "That food is really delicious.",
     "def": "Slang for food that tastes amazing.",
-    "hook": "Mom's pasta tastes unreal tonight!",
+    "hook": "Mom's pasta tastes so good!",
     "example": {
      "ctx": "At a family dinner",
      "text": "Mom's pasta is bussin tonight."
@@ -38688,7 +38688,7 @@
     "region": "US",
     "l1": {
      "m": "mega lecker",
-     "hook": "Mamas Pasta schmeckt heute Abend unglaublich!",
+     "hook": "Mamas Pasta schmeckt so gut, das ist \"bussin\".",
      "ex": "Mamas Pasta ist heute Abend „bussin“."
     }
    },
@@ -39086,7 +39086,7 @@
     "ipa": "/ˈbɪɡ ˈmuːd/",
     "mean": "That's exactly how I feel.",
     "def": "Used when something matches your feeling perfectly.",
-    "hook": "Sleepy cat. Exactly my feelings!",
+    "hook": "That sleepy cat is me!",
     "example": {
      "ctx": "Seeing a funny meme",
      "text": "That sleepy cat is a big mood."
@@ -39108,7 +39108,7 @@
     "region": "US",
     "l1": {
      "m": "passt genau",
-     "hook": "Schläfriger Kater. Genau mein „big mood“.",
+     "hook": "Das schläfrige Kätzchen bin ich, das ist \"big mood\".",
      "ex": "Diese müde Katze ist ein 'big mood'."
     }
    },
@@ -39564,7 +39564,7 @@
     "hook": "Interview day. Suit and tie!",
     "example": {
      "ctx": "Before a big event",
-     "text": "He's dressed to impress for the interview."
+     "text": "He came dressed to impress."
     },
     "quiz": {
      "ask": "It means wearing…",
@@ -39584,7 +39584,7 @@
     "l1": {
      "m": "gut gekleidet, um zu beeindrucken",
      "hook": "Interview‑Tag. Anzug und Krawatte – „dressed to impress“.",
-     "ex": "Er ist für das Vorstellungsgespräch „dressed to impress“ gekleidet."
+     "ex": "Er kam \"dressed to impress\"."
     }
    },
    "in": {
@@ -39827,7 +39827,7 @@
     "hook": "Pineapple pizza is the best!",
     "example": {
      "ctx": "Chatting about food",
-     "text": "Here's my hot take: pineapple belongs on pizza."
+     "text": "Hot take: pineapple on pizza wins."
     },
     "quiz": {
      "ask": "A \"hot take\" is…",
@@ -39847,7 +39847,7 @@
     "l1": {
      "m": "heißer Kommentar",
      "hook": "Ananaspizza ist das Beste! \"hot take\"",
-     "ex": "Hier ist mein \"hot take\": Ananas gehört auf Pizza."
+     "ex": "\"hot take\": Ananas auf Pizza gewinnt."
     }
    },
    "in": {
@@ -40560,7 +40560,7 @@
     "ipa": "/ˈdrɪp/",
     "mean": "Very stylish clothes.",
     "def": "Slang for cool clothes and a stylish look.",
-    "hook": "New jacket, new shoes, new confidence!",
+    "hook": "New jacket! So cool!",
     "example": {
      "ctx": "Seeing a friend's outfit",
      "text": "Nice jacket, you've got drip today."
@@ -40582,7 +40582,7 @@
     "region": "US",
     "l1": {
      "m": "stylishe Klamotten",
-     "hook": "Neue Jacke, neue Schuhe, neues Selbstbewusstsein!",
+     "hook": "Neue Jacke! So cool, das ist \"drip\".",
      "ex": "Schicke Jacke, du hast heute \"drip\"."
     }
    },
@@ -40613,7 +40613,7 @@
     "ipa": "/ˈbʌmd ˈaʊt/",
     "mean": "Sad and a little disappointed.",
     "def": "Used when something small has let you down.",
-    "hook": "Trip canceled. Everyone is sad!",
+    "hook": "Trip canceled. So sad!",
     "example": {
      "ctx": "After a cancellation",
      "text": "I'm bummed out about the trip."
@@ -40635,7 +40635,7 @@
     "region": "US",
     "l1": {
      "m": "enttäuscht",
-     "hook": "Reise abgesagt. Alle sind traurig!",
+     "hook": "Reise abgesagt. So traurig, ich bin \"bummed out\".",
      "ex": "Ich bin \"bummed out\" wegen der Reise."
     }
    },
@@ -41086,7 +41086,7 @@
     "ipa": "/ˈbrʌ/",
     "mean": "I can't believe it.",
     "def": "A short reaction to something silly or unbelievable.",
-    "hook": "You forgot your homework again?",
+    "hook": "No homework done again?!",
     "example": {
      "ctx": "Reacting to a mistake",
      "text": "Bruh, you forgot your homework again?"
@@ -41108,7 +41108,7 @@
     "region": "US",
     "l1": {
      "m": "Alter",
-     "hook": "Du hast deine Hausaufgaben schon wieder vergessen, \"bruh\"?",
+     "hook": "Wieder keine Hausaufgaben erledigt? \"bruh\"!",
      "ex": "\"Bruh\", du hast deine Hausaufgaben schon wieder vergessen?"
     }
    },
@@ -41720,7 +41720,7 @@
     "ipa": "/ˈbʌdi/",
     "mean": "A close friend.",
     "def": "A friendly word for a friend.",
-    "hook": "Who studies with you every night?",
+    "hook": "Who studies with you?",
     "example": {
      "ctx": "Introducing a friend",
      "text": "He's my study buddy."
@@ -41742,7 +41742,7 @@
     "region": "global",
     "l1": {
      "m": "Kumpel",
-     "hook": "Wer ist dein nächtlicher Lern-'buddy'?",
+     "hook": "Wer lernt mit dir, buddy?",
      "ex": "Er ist mein Lern-buddy."
     }
    },
@@ -42143,10 +42143,10 @@
     "ipa": "/ˈkræm/",
     "mean": "Study at the last minute.",
     "def": "To study many things quickly just before a test.",
-    "hook": "Exam tomorrow. I haven't studied!",
+    "hook": "Math test! I didn't study!",
     "example": {
      "ctx": "Waiting outside class",
-     "text": "I must cram for math."
+     "text": "I have to cram for math."
     },
     "quiz": {
      "ask": "To \"cram\" is to…",
@@ -42165,7 +42165,7 @@
     "region": "global",
     "l1": {
      "m": "büffeln",
-     "hook": "Morgen Prüfung, ich habe nicht gelernt – ich muss 'cram'!",
+     "hook": "Mathetest! Ich habe nicht gelernt! \"cram\"",
      "ex": "Ich muss für Mathe \"cram\"."
     }
    },
@@ -42459,7 +42459,7 @@
     "ipa": "/ˈleɪm/",
     "mean": "Boring or disappointing.",
     "def": "Used for things that are dull or not cool.",
-    "hook": "Party ended at eight. Seriously?",
+    "hook": "The party ended at eight?",
     "example": {
      "ctx": "Leaving a party",
      "text": "That party was kind of lame."
@@ -42481,7 +42481,7 @@
     "region": "US",
     "l1": {
      "m": "öde",
-     "hook": "Die Party endete um acht. Ernsthaft? \"lame\".",
+     "hook": "Die Party endete um acht? So lame.",
      "ex": "Die Party war irgendwie \"lame\"."
     }
    },
@@ -42510,12 +42510,12 @@
    "facts": {
     "key": "frenemy",
     "ipa": "/ˈfrenəmi/",
-    "mean": "A friend who is also a rival.",
+    "mean": "A friend and a rival.",
     "def": "Someone who acts friendly but competes with you.",
-    "hook": "We smile, but we compete!",
+    "hook": "We're friends, but we compete!",
     "example": {
      "ctx": "Talking about a classmate",
-     "text": "She's my frenemy, always competing with me."
+     "text": "She's my frenemy at school."
     },
     "quiz": {
      "ask": "A \"frenemy\" is…",
@@ -42534,8 +42534,8 @@
     "region": "global",
     "l1": {
      "m": "Frenemy",
-     "hook": "Wir lächeln, aber wir sind 'frenemy'!",
-     "ex": "Sie ist meine \"frenemy\", immer im Wettbewerb mit mir."
+     "hook": "Wir sind Freunde, aber wir konkurrieren – das ist ein frenemy.",
+     "ex": "Sie ist meine \"frenemy\" in der Schule."
     }
    },
    "in": {
@@ -42827,7 +42827,7 @@
     "ipa": "/ˌen dʒiː ˈel/",
     "mean": "Not gonna lie.",
     "def": "Short for \"not gonna lie\", before an honest opinion.",
-    "hook": "Honest opinion about that movie?",
+    "hook": "Did you like the movie?",
     "example": {
      "ctx": "Texting",
      "text": "Ngl, I loved that movie."
@@ -42849,7 +42849,7 @@
     "region": "US",
     "l1": {
      "m": "ehrlich gesagt",
-     "hook": "Ehrliche Meinung zu dem Film? \"ngl\"",
+     "hook": "ngl, hat dir der Film gefallen?",
      "ex": "\"ngl\", ich habe den Film geliebt."
     }
    },
@@ -42879,7 +42879,7 @@
     "ipa": "/ˌepɪk ˈfeɪl/",
     "mean": "A big, funny failure.",
     "def": "A mistake or failure that is so big it is almost funny.",
-    "hook": "My cake collapsed. Everyone watched!",
+    "hook": "My cake just fell!",
     "example": {
      "ctx": "Looking at a kitchen mess",
      "text": "My cake fell flat. Total epic fail!"
@@ -42901,7 +42901,7 @@
     "region": "global",
     "l1": {
      "m": "großer Reinfall",
-     "hook": "Mein Kuchen ist zusammengefallen. Alle haben zugesehen! \"epic fail\"",
+     "hook": "Mein Kuchen ist gerade runtergefallen, epic fail!",
      "ex": "Mein Kuchen ist flach geworden. Total \"epic fail\"!"
     }
    },
@@ -43722,7 +43722,7 @@
     "hook": "Pizza and a movie again?",
     "example": {
      "ctx": "Planning a weekend with friends",
-     "text": "My weekend plan is basic: pizza and a movie."
+     "text": "My plan is so basic."
     },
     "quiz": {
      "ask": "\"Basic\" in slang means…",
@@ -43741,8 +43741,8 @@
     "region": "US",
     "l1": {
      "m": "básico",
-     "hook": "¿Otra vez pizza y película? Tan \"basic\".",
-     "ex": "Mi plan de fin de semana es \"basic\": pizza y una película."
+     "hook": "¿Pizza y película otra vez? Eso es basic.",
+     "ex": "Mi plan es tan \"basic\"."
     }
    },
    "in": {
@@ -43929,7 +43929,7 @@
     "ipa": "/ˈbʌsɪn/",
     "mean": "That food is really delicious.",
     "def": "Slang for food that tastes amazing.",
-    "hook": "Mom's pasta tastes unreal tonight!",
+    "hook": "Mom's pasta tastes so good!",
     "example": {
      "ctx": "At a family dinner",
      "text": "Mom's pasta is bussin tonight."
@@ -43951,7 +43951,7 @@
     "region": "US",
     "l1": {
      "m": "riquísimo",
-     "hook": "¡La pasta de mamá está increíble esta noche! Está \"bussin\".",
+     "hook": "La pasta de mamá está bussin.",
      "ex": "La pasta de mamá está \"bussin\" esta noche."
     }
    },
@@ -44349,7 +44349,7 @@
     "ipa": "/ˈbɪɡ ˈmuːd/",
     "mean": "That's exactly how I feel.",
     "def": "Used when something matches your feeling perfectly.",
-    "hook": "Sleepy cat. Exactly my feelings!",
+    "hook": "That sleepy cat is me!",
     "example": {
      "ctx": "Seeing a funny meme",
      "text": "That sleepy cat is a big mood."
@@ -44371,7 +44371,7 @@
     "region": "US",
     "l1": {
      "m": "es todo un mood",
-     "hook": "Gato soñoliento. ¡big mood!",
+     "hook": "Ese gato soñoliento es big mood.",
      "ex": "Ese gato soñoliento es un big mood."
     }
    },
@@ -44721,7 +44721,7 @@
     "hook": "Interview day. Suit and tie!",
     "example": {
      "ctx": "Before a big event",
-     "text": "He's dressed to impress for the interview."
+     "text": "He came dressed to impress."
     },
     "quiz": {
      "ask": "It means wearing…",
@@ -44741,7 +44741,7 @@
     "l1": {
      "m": "bien vestido",
      "hook": "Día de entrevista. ¡Traje y corbata para ir \"dressed to impress\"!",
-     "ex": "Él está \"dressed to impress\" para la entrevista."
+     "ex": "Él llegó \"dressed to impress\"."
     }
    },
    "in": {
@@ -44984,7 +44984,7 @@
     "hook": "Pineapple pizza is the best!",
     "example": {
      "ctx": "Chatting about food",
-     "text": "Here's my hot take: pineapple belongs on pizza."
+     "text": "Hot take: pineapple on pizza wins."
     },
     "quiz": {
      "ask": "A \"hot take\" is…",
@@ -45004,7 +45004,7 @@
     "l1": {
      "m": "opinión polémica",
      "hook": "¡hot take! La pizza con piña es la mejor.",
-     "ex": "Aquí va mi hot take: la piña pertenece a la pizza."
+     "ex": "\"Hot take\": la piña en la pizza gana."
     }
    },
    "in": {
@@ -45717,7 +45717,7 @@
     "ipa": "/ˈdrɪp/",
     "mean": "Very stylish clothes.",
     "def": "Slang for cool clothes and a stylish look.",
-    "hook": "New jacket, new shoes, new confidence!",
+    "hook": "New jacket! So cool!",
     "example": {
      "ctx": "Seeing a friend's outfit",
      "text": "Nice jacket, you've got drip today."
@@ -45739,7 +45739,7 @@
     "region": "US",
     "l1": {
      "m": "estilo",
-     "hook": "¡Nueva chaqueta, nuevos zapatos, nueva confianza! \"drip\"",
+     "hook": "¡Nueva chaqueta! Está drip.",
      "ex": "Buena chaqueta, hoy tienes \"drip\"."
     }
    },
@@ -45770,7 +45770,7 @@
     "ipa": "/ˈbʌmd ˈaʊt/",
     "mean": "Sad and a little disappointed.",
     "def": "Used when something small has let you down.",
-    "hook": "Trip canceled. Everyone is sad!",
+    "hook": "Trip canceled. So sad!",
     "example": {
      "ctx": "After a cancellation",
      "text": "I'm bummed out about the trip."
@@ -45792,7 +45792,7 @@
     "region": "US",
     "l1": {
      "m": "decepcionado",
-     "hook": "Viaje cancelado. Todos están \"bummed out\".",
+     "hook": "Viaje cancelado. Estoy bummed out.",
      "ex": "Estoy \"bummed out\" por el viaje."
     }
    },
@@ -46243,7 +46243,7 @@
     "ipa": "/ˈbrʌ/",
     "mean": "I can't believe it.",
     "def": "A short reaction to something silly or unbelievable.",
-    "hook": "You forgot your homework again?",
+    "hook": "No homework done again?!",
     "example": {
      "ctx": "Reacting to a mistake",
      "text": "Bruh, you forgot your homework again?"
@@ -46265,7 +46265,7 @@
     "region": "US",
     "l1": {
      "m": "¡no manches!",
-     "hook": "¿Olvidaste la tarea otra vez? ¡'Bruh'!",
+     "hook": "¿Otra vez sin tarea? ¡bruh!",
      "ex": "\"Bruh\", ¿olvidaste la tarea otra vez?"
     }
    },
@@ -46769,7 +46769,7 @@
     "ipa": "/ˈbʌdi/",
     "mean": "A close friend.",
     "def": "A friendly word for a friend.",
-    "hook": "Who studies with you every night?",
+    "hook": "Who studies with you?",
     "example": {
      "ctx": "Introducing a friend",
      "text": "He's my study buddy."
@@ -46791,7 +46791,7 @@
     "region": "global",
     "l1": {
      "m": "compañero",
-     "hook": "¿Quién estudia contigo cada noche, \"buddy\"?",
+     "hook": "¿Quién estudia contigo, buddy?",
      "ex": "Él es mi \"buddy\" de estudio."
     }
    },
@@ -47192,10 +47192,10 @@
     "ipa": "/ˈkræm/",
     "mean": "Study at the last minute.",
     "def": "To study many things quickly just before a test.",
-    "hook": "Exam tomorrow. I haven't studied!",
+    "hook": "Math test! I didn't study!",
     "example": {
      "ctx": "Waiting outside class",
-     "text": "I must cram for math."
+     "text": "I have to cram for math."
     },
     "quiz": {
      "ask": "To \"cram\" is to…",
@@ -47214,8 +47214,8 @@
     "region": "global",
     "l1": {
      "m": "estudiar a última hora",
-     "hook": "Examen mañana. ¡No he estudiado, \"cram\"!",
-     "ex": "Tengo que \"cram\" para matemáticas."
+     "hook": "¡Examen de matemáticas! No estudié, tengo que 'cram'.",
+     "ex": "Tengo que 'cram' para matemáticas."
     }
    },
    "in": {
@@ -47508,7 +47508,7 @@
     "ipa": "/ˈleɪm/",
     "mean": "Boring or disappointing.",
     "def": "Used for things that are dull or not cool.",
-    "hook": "Party ended at eight. Seriously?",
+    "hook": "The party ended at eight?",
     "example": {
      "ctx": "Leaving a party",
      "text": "That party was kind of lame."
@@ -47530,7 +47530,7 @@
     "region": "US",
     "l1": {
      "m": "aburrido",
-     "hook": "La fiesta terminó a las ocho. ¡Qué \"lame\"!",
+     "hook": "¿La fiesta terminó a las ocho? ¡Qué 'lame'!",
      "ex": "Esa fiesta fue un poco \"lame\"."
     }
    },
@@ -47559,12 +47559,12 @@
    "facts": {
     "key": "frenemy",
     "ipa": "/ˈfrenəmi/",
-    "mean": "A friend who is also a rival.",
+    "mean": "A friend and a rival.",
     "def": "Someone who acts friendly but competes with you.",
-    "hook": "We smile, but we compete!",
+    "hook": "We're friends, but we compete!",
     "example": {
      "ctx": "Talking about a classmate",
-     "text": "She's my frenemy, always competing with me."
+     "text": "She's my frenemy at school."
     },
     "quiz": {
      "ask": "A \"frenemy\" is…",
@@ -47583,8 +47583,8 @@
     "region": "global",
     "l1": {
      "m": "amigo-enemigo",
-     "hook": "Sonreímos, pero competimos, como un \"frenemy\".",
-     "ex": "Ella es mi \"frenemy\", siempre compitiendo conmigo."
+     "hook": "Somos amigos, pero competimos, somos 'frenemy'.",
+     "ex": "Ella es mi 'frenemy' en la escuela."
     }
    },
    "in": {
@@ -47876,7 +47876,7 @@
     "ipa": "/ˌen dʒiː ˈel/",
     "mean": "Not gonna lie.",
     "def": "Short for \"not gonna lie\", before an honest opinion.",
-    "hook": "Honest opinion about that movie?",
+    "hook": "Did you like the movie?",
     "example": {
      "ctx": "Texting",
      "text": "Ngl, I loved that movie."
@@ -47898,7 +47898,7 @@
     "region": "US",
     "l1": {
      "m": "no voy a mentir",
-     "hook": "¿Opinión honesta sobre esa película? \"ngl\"",
+     "hook": "¿Te gustó la película? ngl.",
      "ex": "\"Ngl\", me encantó esa película."
     }
    },
@@ -47928,7 +47928,7 @@
     "ipa": "/ˌepɪk ˈfeɪl/",
     "mean": "A big, funny failure.",
     "def": "A mistake or failure that is so big it is almost funny.",
-    "hook": "My cake collapsed. Everyone watched!",
+    "hook": "My cake just fell!",
     "example": {
      "ctx": "Looking at a kitchen mess",
      "text": "My cake fell flat. Total epic fail!"
@@ -47950,7 +47950,7 @@
     "region": "global",
     "l1": {
      "m": "fracaso épico",
-     "hook": "¡Mi pastel se derrumbó! Todos lo vieron.",
+     "hook": "Mi pastel se cayó, ¡qué \"epic fail\"!",
      "ex": "Mi pastel quedó plano. ¡Total \"epic fail\"!"
     }
    },
@@ -48979,7 +48979,7 @@
     "hook": "Pizza and a movie again?",
     "example": {
      "ctx": "Planning a weekend with friends",
-     "text": "My weekend plan is basic: pizza and a movie."
+     "text": "My plan is so basic."
     },
     "quiz": {
      "ask": "\"Basic\" in slang means…",
@@ -48998,8 +48998,8 @@
     "region": "US",
     "l1": {
      "m": "banal",
-     "hook": "Pizza et un film encore ? C’est tellement \"basic\".",
-     "ex": "Mon plan de week‑end est \"basic\" : pizza et un film."
+     "hook": "Pizza et un film encore ? C’est trop \"basic\".",
+     "ex": "Mon plan est tellement \"basic\"."
     }
    },
    "in": {
@@ -49186,7 +49186,7 @@
     "ipa": "/ˈbʌsɪn/",
     "mean": "That food is really delicious.",
     "def": "Slang for food that tastes amazing.",
-    "hook": "Mom's pasta tastes unreal tonight!",
+    "hook": "Mom's pasta tastes so good!",
     "example": {
      "ctx": "At a family dinner",
      "text": "Mom's pasta is bussin tonight."
@@ -49208,7 +49208,7 @@
     "region": "US",
     "l1": {
      "m": "délicieux",
-     "hook": "Les pâtes de maman sont « bussin » ce soir !",
+     "hook": "Les pâtes de maman sont tellement bonnes, c’est \"bussin\".",
      "ex": "Les pâtes de maman sont \"bussin\" ce soir."
     }
    },
@@ -49606,7 +49606,7 @@
     "ipa": "/ˈbɪɡ ˈmuːd/",
     "mean": "That's exactly how I feel.",
     "def": "Used when something matches your feeling perfectly.",
-    "hook": "Sleepy cat. Exactly my feelings!",
+    "hook": "That sleepy cat is me!",
     "example": {
      "ctx": "Seeing a funny meme",
      "text": "That sleepy cat is a big mood."
@@ -49628,7 +49628,7 @@
     "region": "US",
     "l1": {
      "m": "c'est trop moi",
-     "hook": "Chat endormi. Exactement mon « big mood » !",
+     "hook": "Ce chat endormi, c’est moi, c’est \"big mood\".",
      "ex": "Ce chat endormi est un « big mood »."
     }
    },
@@ -50084,7 +50084,7 @@
     "hook": "Interview day. Suit and tie!",
     "example": {
      "ctx": "Before a big event",
-     "text": "He's dressed to impress for the interview."
+     "text": "He came dressed to impress."
     },
     "quiz": {
      "ask": "It means wearing…",
@@ -50104,7 +50104,7 @@
     "l1": {
      "m": "habillé pour impressionner",
      "hook": "Jour d'entretien. Costume et cravate ! \"dressed to impress\"",
-     "ex": "Il est \"dressed to impress\" pour l'entretien."
+     "ex": "Il est venu \"dressed to impress\"."
     }
    },
    "in": {
@@ -50347,7 +50347,7 @@
     "hook": "Pineapple pizza is the best!",
     "example": {
      "ctx": "Chatting about food",
-     "text": "Here's my hot take: pineapple belongs on pizza."
+     "text": "Hot take: pineapple on pizza wins."
     },
     "quiz": {
      "ask": "A \"hot take\" is…",
@@ -50367,7 +50367,7 @@
     "l1": {
      "m": "opinion controversée",
      "hook": "La pizza à l'ananas est la meilleure ! « hot take ».",
-     "ex": "Voici mon « hot take » : l'ananas appartient à la pizza."
+     "ex": "\"Hot take\" : l’ananas sur la pizza, c’est le meilleur."
     }
    },
    "in": {
@@ -51080,7 +51080,7 @@
     "ipa": "/ˈdrɪp/",
     "mean": "Very stylish clothes.",
     "def": "Slang for cool clothes and a stylish look.",
-    "hook": "New jacket, new shoes, new confidence!",
+    "hook": "New jacket! So cool!",
     "example": {
      "ctx": "Seeing a friend's outfit",
      "text": "Nice jacket, you've got drip today."
@@ -51102,7 +51102,7 @@
     "region": "US",
     "l1": {
      "m": "look stylé",
-     "hook": "Nouvelle veste, nouvelles chaussures, nouvelle confiance !",
+     "hook": "Nouvelle veste ! Trop stylée, c’est \"drip\".",
      "ex": "Belle veste, tu as du « drip » aujourd'hui."
     }
    },
@@ -51133,7 +51133,7 @@
     "ipa": "/ˈbʌmd ˈaʊt/",
     "mean": "Sad and a little disappointed.",
     "def": "Used when something small has let you down.",
-    "hook": "Trip canceled. Everyone is sad!",
+    "hook": "Trip canceled. So sad!",
     "example": {
      "ctx": "After a cancellation",
      "text": "I'm bummed out about the trip."
@@ -51155,7 +51155,7 @@
     "region": "US",
     "l1": {
      "m": "déprimé",
-     "hook": "Voyage annulé. Tout le monde est triste !",
+     "hook": "Voyage annulé. Je suis bummed out.",
      "ex": "Je suis « bummed out » à propos du voyage."
     }
    },
@@ -51606,7 +51606,7 @@
     "ipa": "/ˈbrʌ/",
     "mean": "I can't believe it.",
     "def": "A short reaction to something silly or unbelievable.",
-    "hook": "You forgot your homework again?",
+    "hook": "No homework done again?!",
     "example": {
      "ctx": "Reacting to a mistake",
      "text": "Bruh, you forgot your homework again?"
@@ -51628,7 +51628,7 @@
     "region": "US",
     "l1": {
      "m": "sérieux",
-     "hook": "Tu as encore oublié tes devoirs ? \"bruh\" !",
+     "hook": "Pas de devoirs faits encore ?! C’est bruh.",
      "ex": "\"Bruh\", tu as encore oublié tes devoirs ?"
     }
    },
@@ -52240,7 +52240,7 @@
     "ipa": "/ˈbʌdi/",
     "mean": "A close friend.",
     "def": "A friendly word for a friend.",
-    "hook": "Who studies with you every night?",
+    "hook": "Who studies with you?",
     "example": {
      "ctx": "Introducing a friend",
      "text": "He's my study buddy."
@@ -52262,7 +52262,7 @@
     "region": "global",
     "l1": {
      "m": "copain",
-     "hook": "Qui est ton \"buddy\" qui étudie avec toi chaque nuit ?",
+     "hook": "Qui étudie avec toi, buddy ?",
      "ex": "C’est mon \"buddy\" d’études."
     }
    },
@@ -52663,10 +52663,10 @@
     "ipa": "/ˈkræm/",
     "mean": "Study at the last minute.",
     "def": "To study many things quickly just before a test.",
-    "hook": "Exam tomorrow. I haven't studied!",
+    "hook": "Math test! I didn't study!",
     "example": {
      "ctx": "Waiting outside class",
-     "text": "I must cram for math."
+     "text": "I have to cram for math."
     },
     "quiz": {
      "ask": "To \"cram\" is to…",
@@ -52685,7 +52685,7 @@
     "region": "global",
     "l1": {
      "m": "bûcher",
-     "hook": "Examen demain. Je n'ai pas étudié ! Il faut « cram ».",
+     "hook": "Test de maths ! Je n’ai pas étudié !",
      "ex": "Je dois \"cram\" pour les maths."
     }
    },
@@ -52979,7 +52979,7 @@
     "ipa": "/ˈleɪm/",
     "mean": "Boring or disappointing.",
     "def": "Used for things that are dull or not cool.",
-    "hook": "Party ended at eight. Seriously?",
+    "hook": "The party ended at eight?",
     "example": {
      "ctx": "Leaving a party",
      "text": "That party was kind of lame."
@@ -53001,7 +53001,7 @@
     "region": "US",
     "l1": {
      "m": "décevant",
-     "hook": "La fête s'est terminée à huit heures. Sérieusement, c'est \"lame\".",
+     "hook": "La fête s’est terminée à huit ?",
      "ex": "Cette fête était un peu \"lame\"."
     }
    },
@@ -53030,12 +53030,12 @@
    "facts": {
     "key": "frenemy",
     "ipa": "/ˈfrenəmi/",
-    "mean": "A friend who is also a rival.",
+    "mean": "A friend and a rival.",
     "def": "Someone who acts friendly but competes with you.",
-    "hook": "We smile, but we compete!",
+    "hook": "We're friends, but we compete!",
     "example": {
      "ctx": "Talking about a classmate",
-     "text": "She's my frenemy, always competing with me."
+     "text": "She's my frenemy at school."
     },
     "quiz": {
      "ask": "A \"frenemy\" is…",
@@ -53054,8 +53054,8 @@
     "region": "global",
     "l1": {
      "m": "ami(e) ennemi(e)",
-     "hook": "On sourit, mais on se fait concurrence, comme des \"frenemy\" !",
-     "ex": "C’est ma \"frenemy\", toujours en compétition avec moi."
+     "hook": "Nous sommes amis, mais nous nous faisons concurrence !",
+     "ex": "Elle est ma \"frenemy\" à l’école."
     }
    },
    "in": {
@@ -53347,7 +53347,7 @@
     "ipa": "/ˌen dʒiː ˈel/",
     "mean": "Not gonna lie.",
     "def": "Short for \"not gonna lie\", before an honest opinion.",
-    "hook": "Honest opinion about that movie?",
+    "hook": "Did you like the movie?",
     "example": {
      "ctx": "Texting",
      "text": "Ngl, I loved that movie."
@@ -53369,7 +53369,7 @@
     "region": "US",
     "l1": {
      "m": "honnêtement",
-     "hook": "Quel est ton avis honnête sur ce film ? « ngl »",
+     "hook": "As‑tu aimé le film ?",
      "ex": "« ngl », j’ai adoré ce film."
     }
    },
@@ -53399,7 +53399,7 @@
     "ipa": "/ˌepɪk ˈfeɪl/",
     "mean": "A big, funny failure.",
     "def": "A mistake or failure that is so big it is almost funny.",
-    "hook": "My cake collapsed. Everyone watched!",
+    "hook": "My cake just fell!",
     "example": {
      "ctx": "Looking at a kitchen mess",
      "text": "My cake fell flat. Total epic fail!"
@@ -53421,7 +53421,7 @@
     "region": "global",
     "l1": {
      "m": "fail épique",
-     "hook": "Mon gâteau s’est effondré. Tout le monde a regardé ! « epic fail »",
+     "hook": "Mon gâteau vient de s’effondrer !",
      "ex": "Mon gâteau est tombé à plat. Total « epic fail » !"
     }
    },
@@ -54242,7 +54242,7 @@
     "hook": "Pizza and a movie again?",
     "example": {
      "ctx": "Planning a weekend with friends",
-     "text": "My weekend plan is basic: pizza and a movie."
+     "text": "My plan is so basic."
     },
     "quiz": {
      "ask": "\"Basic\" in slang means…",
@@ -54261,8 +54261,8 @@
     "region": "US",
     "l1": {
      "m": "मामूली",
-     "hook": "फिर पिज़्ज़ा और फिल्म, basic?",
-     "ex": "मेरी वीकेंड योजना basic है: पिज़्ज़ा और फ़िल्म।"
+     "hook": "फिर से पिज़्ज़ा और फिल्म? कितना 'basic' है!",
+     "ex": "मेरी योजना बहुत 'basic' है।"
     }
    },
    "in": {
@@ -54449,7 +54449,7 @@
     "ipa": "/ˈbʌsɪn/",
     "mean": "That food is really delicious.",
     "def": "Slang for food that tastes amazing.",
-    "hook": "Mom's pasta tastes unreal tonight!",
+    "hook": "Mom's pasta tastes so good!",
     "example": {
      "ctx": "At a family dinner",
      "text": "Mom's pasta is bussin tonight."
@@ -54471,7 +54471,7 @@
     "region": "US",
     "l1": {
      "m": "बेहद स्वादिष्ट",
-     "hook": "माँ की पास्ता आज रात \"bussin\" है!",
+     "hook": "माँ की पास्ता बहुत 'bussin' है!",
      "ex": "माँ की पास्ता आज रात bussin है।"
     }
    },
@@ -54869,7 +54869,7 @@
     "ipa": "/ˈbɪɡ ˈmuːd/",
     "mean": "That's exactly how I feel.",
     "def": "Used when something matches your feeling perfectly.",
-    "hook": "Sleepy cat. Exactly my feelings!",
+    "hook": "That sleepy cat is me!",
     "example": {
      "ctx": "Seeing a funny meme",
      "text": "That sleepy cat is a big mood."
@@ -54891,7 +54891,7 @@
     "region": "US",
     "l1": {
      "m": "बिल्कुल दिल की बात",
-     "hook": "नींद वाली बिल्ली—बिल्कुल मेरा \"big mood\"!",
+     "hook": "वो नींद वाली बिल्ली मेरे जैसा है, बिल्कुल 'big mood'!",
      "ex": "वह नींद वाली बिल्ली एक big mood है।"
     }
    },
@@ -55347,7 +55347,7 @@
     "hook": "Interview day. Suit and tie!",
     "example": {
      "ctx": "Before a big event",
-     "text": "He's dressed to impress for the interview."
+     "text": "He came dressed to impress."
     },
     "quiz": {
      "ask": "It means wearing…",
@@ -55367,7 +55367,7 @@
     "l1": {
      "m": "प्रभावशाली पोशाक पहने",
      "hook": "इंटरव्यू का दिन। सूट और टाई, 'dressed to impress'!",
-     "ex": "वह इंटरव्यू के लिए \"dressed to impress\" कपड़े पहने है।"
+     "ex": "वह 'dressed to impress' लिबास में आया।"
     }
    },
    "in": {
@@ -55610,7 +55610,7 @@
     "hook": "Pineapple pizza is the best!",
     "example": {
      "ctx": "Chatting about food",
-     "text": "Here's my hot take: pineapple belongs on pizza."
+     "text": "Hot take: pineapple on pizza wins."
     },
     "quiz": {
      "ask": "A \"hot take\" is…",
@@ -55630,7 +55630,7 @@
     "l1": {
      "m": "विवादित राय",
      "hook": "अनानास पिज़्ज़ा सबसे अच्छा है! यह एक 'hot take' है!",
-     "ex": "यहाँ मेरा \"hot take\": पाइनएप्पल पिज़्ज़ा पर होना चाहिए।"
+     "ex": "'Hot take': पिज़्ज़ा पर अनानास सबसे अच्छा है।"
     }
    },
    "in": {
@@ -56343,7 +56343,7 @@
     "ipa": "/ˈdrɪp/",
     "mean": "Very stylish clothes.",
     "def": "Slang for cool clothes and a stylish look.",
-    "hook": "New jacket, new shoes, new confidence!",
+    "hook": "New jacket! So cool!",
     "example": {
      "ctx": "Seeing a friend's outfit",
      "text": "Nice jacket, you've got drip today."
@@ -56365,7 +56365,7 @@
     "region": "US",
     "l1": {
      "m": "शानदार स्टाइल",
-     "hook": "नई जैकेट, नए जूते, नया आत्मविश्वास! \"drip\"",
+     "hook": "नई जैकेट! कितना 'drip'!",
      "ex": "अच्छी जैकेट, आज तुम्हारे पास 'drip' है।"
     }
    },
@@ -56396,7 +56396,7 @@
     "ipa": "/ˈbʌmd ˈaʊt/",
     "mean": "Sad and a little disappointed.",
     "def": "Used when something small has let you down.",
-    "hook": "Trip canceled. Everyone is sad!",
+    "hook": "Trip canceled. So sad!",
     "example": {
      "ctx": "After a cancellation",
      "text": "I'm bummed out about the trip."
@@ -56418,7 +56418,7 @@
     "region": "US",
     "l1": {
      "m": "उदास",
-     "hook": "यात्रा रद्द हो गई। सब 'bummed out' हैं।",
+     "hook": "ट्रिप कैंसिल हो गया, मैं बहुत 'bummed out' हूँ।",
      "ex": "मैं यात्रा के बारे में 'bummed out' हूँ।"
     }
    },
@@ -56869,7 +56869,7 @@
     "ipa": "/ˈbrʌ/",
     "mean": "I can't believe it.",
     "def": "A short reaction to something silly or unbelievable.",
-    "hook": "You forgot your homework again?",
+    "hook": "No homework done again?!",
     "example": {
      "ctx": "Reacting to a mistake",
      "text": "Bruh, you forgot your homework again?"
@@ -56891,7 +56891,7 @@
     "region": "US",
     "l1": {
      "m": "अरे यार",
-     "hook": "Bruh, तुमने फिर से अपना होमवर्क भूल गया?",
+     "hook": "फिर से कोई होमवर्क नहीं किया?! 'bruh'!",
      "ex": "Bruh, तुमने फिर से अपना होमवर्क भूल गया?"
     }
    },
@@ -57449,7 +57449,7 @@
     "ipa": "/ˈbʌdi/",
     "mean": "A close friend.",
     "def": "A friendly word for a friend.",
-    "hook": "Who studies with you every night?",
+    "hook": "Who studies with you?",
     "example": {
      "ctx": "Introducing a friend",
      "text": "He's my study buddy."
@@ -57471,7 +57471,7 @@
     "region": "global",
     "l1": {
      "m": "दोस्त",
-     "hook": "रात‑रात तुम्हारे साथ पढ़ने वाला \"buddy\" कौन है?",
+     "hook": "तुम्हारे साथ कौन पढ़ता है, buddy?",
      "ex": "वह मेरा पढ़ाई का \"buddy\" है।"
     }
    },
@@ -57872,10 +57872,10 @@
     "ipa": "/ˈkræm/",
     "mean": "Study at the last minute.",
     "def": "To study many things quickly just before a test.",
-    "hook": "Exam tomorrow. I haven't studied!",
+    "hook": "Math test! I didn't study!",
     "example": {
      "ctx": "Waiting outside class",
-     "text": "I must cram for math."
+     "text": "I have to cram for math."
     },
     "quiz": {
      "ask": "To \"cram\" is to…",
@@ -57894,8 +57894,8 @@
     "region": "global",
     "l1": {
      "m": "रट्टा मारना",
-     "hook": "कल परीक्षा है, मैंने अभी तक पढ़ाई नहीं की! \"cram\" करो!",
-     "ex": "मुझे गणित के लिए \"cram\" करना है।"
+     "hook": "गणित की परीक्षा! मैंने पढ़ाई नहीं की, cram!",
+     "ex": "मुझे गणित के लिए cram करना है।"
     }
    },
    "in": {
@@ -58188,7 +58188,7 @@
     "ipa": "/ˈleɪm/",
     "mean": "Boring or disappointing.",
     "def": "Used for things that are dull or not cool.",
-    "hook": "Party ended at eight. Seriously?",
+    "hook": "The party ended at eight?",
     "example": {
      "ctx": "Leaving a party",
      "text": "That party was kind of lame."
@@ -58210,7 +58210,7 @@
     "region": "US",
     "l1": {
      "m": "बेकार",
-     "hook": "पार्टी आठ बजे खत्म हो गई। सच में?",
+     "hook": "पार्टी आठ बजे खत्म हो गई? lame!",
      "ex": "वो पार्टी थोड़ी \"lame\" थी।"
     }
    },
@@ -58239,12 +58239,12 @@
    "facts": {
     "key": "frenemy",
     "ipa": "/ˈfrenəmi/",
-    "mean": "A friend who is also a rival.",
+    "mean": "A friend and a rival.",
     "def": "Someone who acts friendly but competes with you.",
-    "hook": "We smile, but we compete!",
+    "hook": "We're friends, but we compete!",
     "example": {
      "ctx": "Talking about a classmate",
-     "text": "She's my frenemy, always competing with me."
+     "text": "She's my frenemy at school."
     },
     "quiz": {
      "ask": "A \"frenemy\" is…",
@@ -58263,8 +58263,8 @@
     "region": "global",
     "l1": {
      "m": "कपटी मित्र",
-     "hook": "हम मुस्कुराते हैं, लेकिन प्रतिस्पर्धा करते हैं!",
-     "ex": "वह मेरी \"frenemy\" है, हमेशा मेरे साथ प्रतिस्पर्धा करती है।"
+     "hook": "हम दोस्त हैं, लेकिन हम एक-दूसरे से प्रतिस्पर्धा करते हैं, frenemy!",
+     "ex": "वह स्कूल में मेरी frenemy है।"
     }
    },
    "in": {
@@ -58556,7 +58556,7 @@
     "ipa": "/ˌen dʒiː ˈel/",
     "mean": "Not gonna lie.",
     "def": "Short for \"not gonna lie\", before an honest opinion.",
-    "hook": "Honest opinion about that movie?",
+    "hook": "Did you like the movie?",
     "example": {
      "ctx": "Texting",
      "text": "Ngl, I loved that movie."
@@ -58578,7 +58578,7 @@
     "region": "US",
     "l1": {
      "m": "सच कहूँ तो",
-     "hook": "उस फिल्म के बारे में ईमानदार राय? \"ngl\"",
+     "hook": "क्या तुम्हें फिल्म पसंद आई? ngl",
      "ex": "\"ngl\", मुझे वह फिल्म बहुत पसंद आई।"
     }
    },
@@ -58608,7 +58608,7 @@
     "ipa": "/ˌepɪk ˈfeɪl/",
     "mean": "A big, funny failure.",
     "def": "A mistake or failure that is so big it is almost funny.",
-    "hook": "My cake collapsed. Everyone watched!",
+    "hook": "My cake just fell!",
     "example": {
      "ctx": "Looking at a kitchen mess",
      "text": "My cake fell flat. Total epic fail!"
@@ -58630,7 +58630,7 @@
     "region": "global",
     "l1": {
      "m": "भारी विफलता",
-     "hook": "केक गिर गया। सब देख रहे थे! \"epic fail\"",
+     "hook": "मेरी केक गिर गई! epic fail",
      "ex": "केक फट गया। पूरी तरह \"epic fail\"!"
     }
    },
@@ -59502,7 +59502,7 @@
     "hook": "Pizza and a movie again?",
     "example": {
      "ctx": "Planning a weekend with friends",
-     "text": "My weekend plan is basic: pizza and a movie."
+     "text": "My plan is so basic."
     },
     "quiz": {
      "ask": "\"Basic\" in slang means…",
@@ -59521,8 +59521,8 @@
     "region": "US",
     "l1": {
      "m": "pasaran",
-     "hook": "Pizza dan film lagi? \"basic\".",
-     "ex": "Rencana akhir pekan saya \"basic\": pizza dan film."
+     "hook": "Pizza dan nonton film lagi? Itu 'basic'.",
+     "ex": "Rencanaku begitu 'basic'."
     }
    },
    "in": {
@@ -59709,7 +59709,7 @@
     "ipa": "/ˈbʌsɪn/",
     "mean": "That food is really delicious.",
     "def": "Slang for food that tastes amazing.",
-    "hook": "Mom's pasta tastes unreal tonight!",
+    "hook": "Mom's pasta tastes so good!",
     "example": {
      "ctx": "At a family dinner",
      "text": "Mom's pasta is bussin tonight."
@@ -59731,7 +59731,7 @@
     "region": "US",
     "l1": {
      "m": "enak banget",
-     "hook": "Pasta buatan ibu terasa luar biasa malam ini! \"bussin\".",
+     "hook": "Pasta buatan ibu rasanya 'bussin'.",
      "ex": "Pasta buatan ibu \"bussin\" malam ini."
     }
    },
@@ -60129,7 +60129,7 @@
     "ipa": "/ˈbɪɡ ˈmuːd/",
     "mean": "That's exactly how I feel.",
     "def": "Used when something matches your feeling perfectly.",
-    "hook": "Sleepy cat. Exactly my feelings!",
+    "hook": "That sleepy cat is me!",
     "example": {
      "ctx": "Seeing a funny meme",
      "text": "That sleepy cat is a big mood."
@@ -60151,7 +60151,7 @@
     "region": "US",
     "l1": {
      "m": "bener banget",
-     "hook": "Kucing mengantuk. Itu 'big mood'.",
+     "hook": "Kucing mengantuk itu aku! Itu 'big mood'.",
      "ex": "Kucing mengantuk itu \"big mood\"."
     }
    },
@@ -60607,7 +60607,7 @@
     "hook": "Interview day. Suit and tie!",
     "example": {
      "ctx": "Before a big event",
-     "text": "He's dressed to impress for the interview."
+     "text": "He came dressed to impress."
     },
     "quiz": {
      "ask": "It means wearing…",
@@ -60627,7 +60627,7 @@
     "l1": {
      "m": "berpakaian sangat rapi",
      "hook": "Hari wawancara. Aku 'dressed to impress' dengan setelan jas dan dasi!",
-     "ex": "Dia \"dressed to impress\" untuk wawancara."
+     "ex": "Dia datang 'dressed to impress'."
     }
    },
    "in": {
@@ -60870,7 +60870,7 @@
     "hook": "Pineapple pizza is the best!",
     "example": {
      "ctx": "Chatting about food",
-     "text": "Here's my hot take: pineapple belongs on pizza."
+     "text": "Hot take: pineapple on pizza wins."
     },
     "quiz": {
      "ask": "A \"hot take\" is…",
@@ -60890,7 +60890,7 @@
     "l1": {
      "m": "pendapat kontroversial",
      "hook": "Pizza nanas adalah yang terbaik! \"hot take\"",
-     "ex": "Ini \"hot take\"-ku: nanas pantas ada di pizza."
+     "ex": "'Hot take': nanas di pizza memang enak."
     }
    },
    "in": {
@@ -61603,7 +61603,7 @@
     "ipa": "/ˈdrɪp/",
     "mean": "Very stylish clothes.",
     "def": "Slang for cool clothes and a stylish look.",
-    "hook": "New jacket, new shoes, new confidence!",
+    "hook": "New jacket! So cool!",
     "example": {
      "ctx": "Seeing a friend's outfit",
      "text": "Nice jacket, you've got drip today."
@@ -61625,7 +61625,7 @@
     "region": "US",
     "l1": {
      "m": "gaya busana keren",
-     "hook": "Jaket baru, sepatu baru, percaya diri baru! \"drip\"",
+     "hook": "Jaket baru! Keren, 'drip'.",
      "ex": "Jaketnya bagus, kamu punya \"drip\" hari ini."
     }
    },
@@ -61656,7 +61656,7 @@
     "ipa": "/ˈbʌmd ˈaʊt/",
     "mean": "Sad and a little disappointed.",
     "def": "Used when something small has let you down.",
-    "hook": "Trip canceled. Everyone is sad!",
+    "hook": "Trip canceled. So sad!",
     "example": {
      "ctx": "After a cancellation",
      "text": "I'm bummed out about the trip."
@@ -61678,7 +61678,7 @@
     "region": "US",
     "l1": {
      "m": "kecewa",
-     "hook": "Perjalanan dibatalkan. Semua orang \"bummed out\"!",
+     "hook": "Perjalanan dibatalkan. Aku 'bummed out'.",
      "ex": "Aku \"bummed out\" tentang perjalanan ini."
     }
    },
@@ -62129,7 +62129,7 @@
     "ipa": "/ˈbrʌ/",
     "mean": "I can't believe it.",
     "def": "A short reaction to something silly or unbelievable.",
-    "hook": "You forgot your homework again?",
+    "hook": "No homework done again?!",
     "example": {
      "ctx": "Reacting to a mistake",
      "text": "Bruh, you forgot your homework again?"
@@ -62151,7 +62151,7 @@
     "region": "US",
     "l1": {
      "m": "bro",
-     "hook": "Kamu lupa PR lagi?",
+     "hook": "Tidak ada PR lagi?! 'bruh'.",
      "ex": "\"Bruh\", kamu lupa PR lagi?"
     }
    },
@@ -62763,7 +62763,7 @@
     "ipa": "/ˈbʌdi/",
     "mean": "A close friend.",
     "def": "A friendly word for a friend.",
-    "hook": "Who studies with you every night?",
+    "hook": "Who studies with you?",
     "example": {
      "ctx": "Introducing a friend",
      "text": "He's my study buddy."
@@ -62785,7 +62785,7 @@
     "region": "global",
     "l1": {
      "m": "teman",
-     "hook": "Siapa yang belajar bersamamu setiap malam? \"buddy\".",
+     "hook": "Siapa yang belajar bersamamu, buddy?",
      "ex": "Dia itu teman belajar (\"buddy\") aku."
     }
    },
@@ -63186,10 +63186,10 @@
     "ipa": "/ˈkræm/",
     "mean": "Study at the last minute.",
     "def": "To study many things quickly just before a test.",
-    "hook": "Exam tomorrow. I haven't studied!",
+    "hook": "Math test! I didn't study!",
     "example": {
      "ctx": "Waiting outside class",
-     "text": "I must cram for math."
+     "text": "I have to cram for math."
     },
     "quiz": {
      "ask": "To \"cram\" is to…",
@@ -63208,7 +63208,7 @@
     "region": "global",
     "l1": {
      "m": "belajar mendadak",
-     "hook": "Ujian besok. Aku belum belajar! \"cram\"",
+     "hook": "Ujian matematika! Aku belum \"cram\"!",
      "ex": "Aku harus \"cram\" untuk matematika."
     }
    },
@@ -63502,7 +63502,7 @@
     "ipa": "/ˈleɪm/",
     "mean": "Boring or disappointing.",
     "def": "Used for things that are dull or not cool.",
-    "hook": "Party ended at eight. Seriously?",
+    "hook": "The party ended at eight?",
     "example": {
      "ctx": "Leaving a party",
      "text": "That party was kind of lame."
@@ -63524,7 +63524,7 @@
     "region": "US",
     "l1": {
      "m": "garing",
-     "hook": "Pesta selesai jam delapan. Serius? \"Lame\".",
+     "hook": "Pesta selesai jam delapan? Gak seru, lame.",
      "ex": "Pesta itu agak \"lame\"."
     }
    },
@@ -63553,12 +63553,12 @@
    "facts": {
     "key": "frenemy",
     "ipa": "/ˈfrenəmi/",
-    "mean": "A friend who is also a rival.",
+    "mean": "A friend and a rival.",
     "def": "Someone who acts friendly but competes with you.",
-    "hook": "We smile, but we compete!",
+    "hook": "We're friends, but we compete!",
     "example": {
      "ctx": "Talking about a classmate",
-     "text": "She's my frenemy, always competing with me."
+     "text": "She's my frenemy at school."
     },
     "quiz": {
      "ask": "A \"frenemy\" is…",
@@ -63577,8 +63577,8 @@
     "region": "global",
     "l1": {
      "m": "teman tapi musuh",
-     "hook": "Kita tersenyum, tapi bersaing! \"Frenemy\".",
-     "ex": "Dia adalah \"frenemy\" ku, selalu bersaing denganku."
+     "hook": "Kami teman, tapi kami bersaing! \"frenemy\"",
+     "ex": "Dia adalah \"frenemy\" saya di sekolah."
     }
    },
    "in": {
@@ -63870,7 +63870,7 @@
     "ipa": "/ˌen dʒiː ˈel/",
     "mean": "Not gonna lie.",
     "def": "Short for \"not gonna lie\", before an honest opinion.",
-    "hook": "Honest opinion about that movie?",
+    "hook": "Did you like the movie?",
     "example": {
      "ctx": "Texting",
      "text": "Ngl, I loved that movie."
@@ -63892,7 +63892,7 @@
     "region": "US",
     "l1": {
      "m": "jujur aja",
-     "hook": "Pendapat jujur tentang film itu? \"ngl\"",
+     "hook": "ngl, kamu suka filmnya?",
      "ex": "Ngl, aku suka film itu."
     }
    },
@@ -63922,7 +63922,7 @@
     "ipa": "/ˌepɪk ˈfeɪl/",
     "mean": "A big, funny failure.",
     "def": "A mistake or failure that is so big it is almost funny.",
-    "hook": "My cake collapsed. Everyone watched!",
+    "hook": "My cake just fell!",
     "example": {
      "ctx": "Looking at a kitchen mess",
      "text": "My cake fell flat. Total epic fail!"
@@ -63944,7 +63944,7 @@
     "region": "global",
     "l1": {
      "m": "kegagalan besar",
-     "hook": "Kueku runtuh. Semua orang menonton! \"epic fail\"",
+     "hook": "Kue saya baru saja jatuh! \"epic fail\"",
      "ex": "Kuenya datar. Total epic fail!"
     }
    },
@@ -64764,7 +64764,7 @@
     "hook": "Pizza and a movie again?",
     "example": {
      "ctx": "Planning a weekend with friends",
-     "text": "My weekend plan is basic: pizza and a movie."
+     "text": "My plan is so basic."
     },
     "quiz": {
      "ask": "\"Basic\" in slang means…",
@@ -64783,8 +64783,8 @@
     "region": "US",
     "l1": {
      "m": "ありきたりな",
-     "hook": "またピザと映画か？",
-     "ex": "私の週末の予定は「basic」だ：ピザと映画。"
+     "hook": "またピザと映画か、\"basic\" だね。",
+     "ex": "私の計画はとても \"basic\" だ。"
     }
    },
    "in": {
@@ -64971,7 +64971,7 @@
     "ipa": "/ˈbʌsɪn/",
     "mean": "That food is really delicious.",
     "def": "Slang for food that tastes amazing.",
-    "hook": "Mom's pasta tastes unreal tonight!",
+    "hook": "Mom's pasta tastes so good!",
     "example": {
      "ctx": "At a family dinner",
      "text": "Mom's pasta is bussin tonight."
@@ -64993,7 +64993,7 @@
     "region": "US",
     "l1": {
      "m": "超うまい",
-     "hook": "ママのパスタ、今夜はとても美味しいね！",
+     "hook": "ママのパスタ、めっちゃ \"bussin\" だね！",
      "ex": "ママのパスタは今夜「bussin」だね。"
     }
    },
@@ -65391,7 +65391,7 @@
     "ipa": "/ˈbɪɡ ˈmuːd/",
     "mean": "That's exactly how I feel.",
     "def": "Used when something matches your feeling perfectly.",
-    "hook": "Sleepy cat. Exactly my feelings!",
+    "hook": "That sleepy cat is me!",
     "example": {
      "ctx": "Seeing a funny meme",
      "text": "That sleepy cat is a big mood."
@@ -65413,7 +65413,7 @@
     "region": "US",
     "l1": {
      "m": "あるある",
-     "hook": "眠そうな猫。big moodだね。",
+     "hook": "あの眠そうな猫、まさに \"big mood\" だね！",
      "ex": "あの眠そうな猫はbig moodだ。"
     }
    },
@@ -65869,7 +65869,7 @@
     "hook": "Interview day. Suit and tie!",
     "example": {
      "ctx": "Before a big event",
-     "text": "He's dressed to impress for the interview."
+     "text": "He came dressed to impress."
     },
     "quiz": {
      "ask": "It means wearing…",
@@ -65889,7 +65889,7 @@
     "l1": {
      "m": "目立つように着飾る",
      "hook": "面接の日。スーツにネクタイ！『dressed to impress』",
-     "ex": "彼は面接のために「dressed to impress」な服装だ。"
+     "ex": "彼は \"dressed to impress\" な格好で来た。"
     }
    },
    "in": {
@@ -66132,7 +66132,7 @@
     "hook": "Pineapple pizza is the best!",
     "example": {
      "ctx": "Chatting about food",
-     "text": "Here's my hot take: pineapple belongs on pizza."
+     "text": "Hot take: pineapple on pizza wins."
     },
     "quiz": {
      "ask": "A \"hot take\" is…",
@@ -66152,7 +66152,7 @@
     "l1": {
      "m": "過激な意見",
      "hook": "パイナップルピザが最高だ！『hot take』",
-     "ex": "これが私のhot takeです：パイナップルはピザに合うべきだ。"
+     "ex": "\"Hot take\": パイナップルのピザが最高だ。"
     }
    },
    "in": {
@@ -66865,7 +66865,7 @@
     "ipa": "/ˈdrɪp/",
     "mean": "Very stylish clothes.",
     "def": "Slang for cool clothes and a stylish look.",
-    "hook": "New jacket, new shoes, new confidence!",
+    "hook": "New jacket! So cool!",
     "example": {
      "ctx": "Seeing a friend's outfit",
      "text": "Nice jacket, you've got drip today."
@@ -66887,7 +66887,7 @@
     "region": "US",
     "l1": {
      "m": "イケてる服",
-     "hook": "新しいジャケットに新しい靴、そして新しい自信！'drip'だね。",
+     "hook": "新しいジャケット、めっちゃ \"drip\" だね！",
      "ex": "いいジャケットだね、今日は「drip」だね。"
     }
    },
@@ -66918,7 +66918,7 @@
     "ipa": "/ˈbʌmd ˈaʊt/",
     "mean": "Sad and a little disappointed.",
     "def": "Used when something small has let you down.",
-    "hook": "Trip canceled. Everyone is sad!",
+    "hook": "Trip canceled. So sad!",
     "example": {
      "ctx": "After a cancellation",
      "text": "I'm bummed out about the trip."
@@ -66940,7 +66940,7 @@
     "region": "US",
     "l1": {
      "m": "がっかりした",
-     "hook": "旅行が中止。みんなガッカリ… 「bummed out」を使ってみよう。",
+     "hook": "旅行がキャンセルになっちゃった、\"bummed out\" だね。",
      "ex": "旅行のことがあって、僕は「bummed out」だ。"
     }
    },
@@ -67391,7 +67391,7 @@
     "ipa": "/ˈbrʌ/",
     "mean": "I can't believe it.",
     "def": "A short reaction to something silly or unbelievable.",
-    "hook": "You forgot your homework again?",
+    "hook": "No homework done again?!",
     "example": {
      "ctx": "Reacting to a mistake",
      "text": "Bruh, you forgot your homework again?"
@@ -67413,7 +67413,7 @@
     "region": "US",
     "l1": {
      "m": "マジで",
-     "hook": "\"bruh\"、また宿題を忘れたの？",
+     "hook": "また宿題が全然できてないの？ \"bruh\" だね。",
      "ex": "\"Bruh\"、また宿題を忘れたの？"
     }
    },
@@ -68025,7 +68025,7 @@
     "ipa": "/ˈbʌdi/",
     "mean": "A close friend.",
     "def": "A friendly word for a friend.",
-    "hook": "Who studies with you every night?",
+    "hook": "Who studies with you?",
     "example": {
      "ctx": "Introducing a friend",
      "text": "He's my study buddy."
@@ -68047,7 +68047,7 @@
     "region": "global",
     "l1": {
      "m": "相棒",
-     "hook": "毎晩一緒に勉強してくれるのは誰？'buddy'は誰？",
+     "hook": "誰があなたと勉強するの？\"buddy\"",
      "ex": "彼は私の勉強 \"buddy\" です。"
     }
    },
@@ -68395,10 +68395,10 @@
     "ipa": "/ˈkræm/",
     "mean": "Study at the last minute.",
     "def": "To study many things quickly just before a test.",
-    "hook": "Exam tomorrow. I haven't studied!",
+    "hook": "Math test! I didn't study!",
     "example": {
      "ctx": "Waiting outside class",
-     "text": "I must cram for math."
+     "text": "I have to cram for math."
     },
     "quiz": {
      "ask": "To \"cram\" is to…",
@@ -68417,8 +68417,8 @@
     "region": "global",
     "l1": {
      "m": "詰め込む",
-     "hook": "明日試験なのに、まだ cram していない！",
-     "ex": "数学のために \"cram\" しなきゃ。"
+     "hook": "数学のテスト！勉強しなかったから、\"cram\"しなきゃ！",
+     "ex": "数学のために、\"cram\"しなきゃ。"
     }
    },
    "in": {
@@ -68711,7 +68711,7 @@
     "ipa": "/ˈleɪm/",
     "mean": "Boring or disappointing.",
     "def": "Used for things that are dull or not cool.",
-    "hook": "Party ended at eight. Seriously?",
+    "hook": "The party ended at eight?",
     "example": {
      "ctx": "Leaving a party",
      "text": "That party was kind of lame."
@@ -68733,7 +68733,7 @@
     "region": "US",
     "l1": {
      "m": "つまらない",
-     "hook": "「Party ended at eight. Seriously?」と聞かれたら、\"lame\" と言ってみよう。",
+     "hook": "パーティーが8時に終わったの？\"lame\"だね。",
      "ex": "あのパーティーはちょっと \"lame\" だった。"
     }
    },
@@ -68762,12 +68762,12 @@
    "facts": {
     "key": "frenemy",
     "ipa": "/ˈfrenəmi/",
-    "mean": "A friend who is also a rival.",
+    "mean": "A friend and a rival.",
     "def": "Someone who acts friendly but competes with you.",
-    "hook": "We smile, but we compete!",
+    "hook": "We're friends, but we compete!",
     "example": {
      "ctx": "Talking about a classmate",
-     "text": "She's my frenemy, always competing with me."
+     "text": "She's my frenemy at school."
     },
     "quiz": {
      "ask": "A \"frenemy\" is…",
@@ -68786,8 +68786,8 @@
     "region": "global",
     "l1": {
      "m": "フレネミー",
-     "hook": "「We smile, but we compete!」と聞かれたら、\"frenemy\" と言ってみよう。",
-     "ex": "彼女は私の \"frenemy\" で、いつも私と競い合っている。"
+     "hook": "私たちは友達だけど、競い合ってる。\"frenemy\"だね。",
+     "ex": "彼女は学校での私のfrenemyです。"
     }
    },
    "in": {
@@ -69078,7 +69078,7 @@
     "ipa": "/ˌepɪk ˈfeɪl/",
     "mean": "A big, funny failure.",
     "def": "A mistake or failure that is so big it is almost funny.",
-    "hook": "My cake collapsed. Everyone watched!",
+    "hook": "My cake just fell!",
     "example": {
      "ctx": "Looking at a kitchen mess",
      "text": "My cake fell flat. Total epic fail!"
@@ -69100,7 +69100,7 @@
     "region": "global",
     "l1": {
      "m": "大失敗",
-     "hook": "ケーキが崩れた。みんな見てたよ、\"epic fail\"",
+     "hook": "ケーキが崩れちゃった！\"epic fail\"だね。",
      "ex": "ケーキが失敗した。完全に「epic fail」だ！"
     }
    },
@@ -69651,12 +69651,12 @@
    "facts": {
     "key": "foodie",
     "ipa": "/ˈfuːdi/",
-    "mean": "A person who loves good food.",
+    "mean": "A person who loves food.",
     "def": "Someone who enjoys trying and talking about food.",
-    "hook": "She reviews every restaurant in town!",
+    "hook": "She knows every café!",
     "example": {
      "ctx": "Talking about a new spot",
-     "text": "My sister is a total foodie."
+     "text": "My sister is a foodie."
     },
     "quiz": {
      "ask": "A \"foodie\" is…",
@@ -69675,8 +69675,8 @@
     "region": "global",
     "l1": {
      "m": "グルメ",
-     "hook": "彼女は街のすべてのレストランをレビューする「foodie」だ。",
-     "ex": "私の妹は完全な「foodie」だ。"
+     "hook": "彼女はすべてのカフェを知っている、まさに「foodie」だね！",
+     "ex": "私の妹は「foodie」だ。"
     }
    },
    "in": {
@@ -70023,7 +70023,7 @@
     "hook": "Pizza and a movie again?",
     "example": {
      "ctx": "Planning a weekend with friends",
-     "text": "My weekend plan is basic: pizza and a movie."
+     "text": "My plan is so basic."
     },
     "quiz": {
      "ask": "\"Basic\" in slang means…",
@@ -70042,8 +70042,8 @@
     "region": "US",
     "l1": {
      "m": "기본",
-     "hook": "피자와 영화를 또? 'basic'이야.",
-     "ex": "내 주말 계획은 basic: 피자와 영화야."
+     "hook": "피자랑 영화 또? basic이네.",
+     "ex": "내 계획이 너무 \"basic\"."
     }
    },
    "in": {
@@ -70230,7 +70230,7 @@
     "ipa": "/ˈbʌsɪn/",
     "mean": "That food is really delicious.",
     "def": "Slang for food that tastes amazing.",
-    "hook": "Mom's pasta tastes unreal tonight!",
+    "hook": "Mom's pasta tastes so good!",
     "example": {
      "ctx": "At a family dinner",
      "text": "Mom's pasta is bussin tonight."
@@ -70252,7 +70252,7 @@
     "region": "US",
     "l1": {
      "m": "존맛인",
-     "hook": "엄마의 파스타가 오늘 밤에 정말 'bussin'해!",
+     "hook": "엄마 파스타 진짜 bussin!",
      "ex": "엄마 파스타가 오늘 밤에 bussin이야."
     }
    },
@@ -70650,7 +70650,7 @@
     "ipa": "/ˈbɪɡ ˈmuːd/",
     "mean": "That's exactly how I feel.",
     "def": "Used when something matches your feeling perfectly.",
-    "hook": "Sleepy cat. Exactly my feelings!",
+    "hook": "That sleepy cat is me!",
     "example": {
      "ctx": "Seeing a funny meme",
      "text": "That sleepy cat is a big mood."
@@ -70672,7 +70672,7 @@
     "region": "US",
     "l1": {
      "m": "격하게 공감함",
-     "hook": "잠자는 고양이. 바로 내 기분! \"big mood\"",
+     "hook": "그 졸린 고양이가 바로 나야. \"big mood\"",
      "ex": "그 잠자는 고양이는 \"big mood\"."
     }
    },
@@ -71128,7 +71128,7 @@
     "hook": "Interview day. Suit and tie!",
     "example": {
      "ctx": "Before a big event",
-     "text": "He's dressed to impress for the interview."
+     "text": "He came dressed to impress."
     },
     "quiz": {
      "ask": "It means wearing…",
@@ -71148,7 +71148,7 @@
     "l1": {
      "m": "멋내게 차려입다",
      "hook": "면접 날. 정장과 넥타이, 'dressed to impress'!",
-     "ex": "그는 면접을 위해 'dressed to impress'하게 옷을 입었어."
+     "ex": "그는 눈에 띄게 멋지게 차려입고 왔어. \"dressed to impress\""
     }
    },
    "in": {
@@ -71391,7 +71391,7 @@
     "hook": "Pineapple pizza is the best!",
     "example": {
      "ctx": "Chatting about food",
-     "text": "Here's my hot take: pineapple belongs on pizza."
+     "text": "Hot take: pineapple on pizza wins."
     },
     "quiz": {
      "ask": "A \"hot take\" is…",
@@ -71411,7 +71411,7 @@
     "l1": {
      "m": "파격적인 의견",
      "hook": "\"hot take\" 파인애플 피자가 최고야!",
-     "ex": "내 \"hot take\": 파인애플은 피자에 들어가야 해."
+     "ex": "\"hot take\": 파인애플 피자가 최고야."
     }
    },
    "in": {
@@ -72124,7 +72124,7 @@
     "ipa": "/ˈdrɪp/",
     "mean": "Very stylish clothes.",
     "def": "Slang for cool clothes and a stylish look.",
-    "hook": "New jacket, new shoes, new confidence!",
+    "hook": "New jacket! So cool!",
     "example": {
      "ctx": "Seeing a friend's outfit",
      "text": "Nice jacket, you've got drip today."
@@ -72146,7 +72146,7 @@
     "region": "US",
     "l1": {
      "m": "멋",
-     "hook": "새 재킷, 새 신발, 새 자신감! \"drip\".",
+     "hook": "새 자켓! 완전 drip이다.",
      "ex": "멋진 재킷이네, 오늘 'drip' 좀 있는데."
     }
    },
@@ -72177,7 +72177,7 @@
     "ipa": "/ˈbʌmd ˈaʊt/",
     "mean": "Sad and a little disappointed.",
     "def": "Used when something small has let you down.",
-    "hook": "Trip canceled. Everyone is sad!",
+    "hook": "Trip canceled. So sad!",
     "example": {
      "ctx": "After a cancellation",
      "text": "I'm bummed out about the trip."
@@ -72199,7 +72199,7 @@
     "region": "US",
     "l1": {
      "m": "우울한",
-     "hook": "여행이 취소됐어. 모두 \"bummed out\" 했어.",
+     "hook": "여행 취소됐어. 완전 bummed out.",
      "ex": "나 이번 여행 취소되어서 완전히 'bummed out' 상태야."
     }
    },
@@ -72650,7 +72650,7 @@
     "ipa": "/ˈbrʌ/",
     "mean": "I can't believe it.",
     "def": "A short reaction to something silly or unbelievable.",
-    "hook": "You forgot your homework again?",
+    "hook": "No homework done again?!",
     "example": {
      "ctx": "Reacting to a mistake",
      "text": "Bruh, you forgot your homework again?"
@@ -72672,7 +72672,7 @@
     "region": "US",
     "l1": {
      "m": "헐",
-     "hook": "\"bruh\" 숙제를 또 잊었어?",
+     "hook": "또 숙제 안 했어? bruh.",
      "ex": "\"Bruh\", 너 숙제 또 까먹었어?"
     }
    },
@@ -73284,7 +73284,7 @@
     "ipa": "/ˈbʌdi/",
     "mean": "A close friend.",
     "def": "A friendly word for a friend.",
-    "hook": "Who studies with you every night?",
+    "hook": "Who studies with you?",
     "example": {
      "ctx": "Introducing a friend",
      "text": "He's my study buddy."
@@ -73306,7 +73306,7 @@
     "region": "global",
     "l1": {
      "m": "친구",
-     "hook": "매일 밤 당신과 함께 공부하는 사람은 누구인가요?",
+     "hook": "누가 너랑 공부해, buddy?",
      "ex": "그는 제 스터디 \"buddy\"예요."
     }
    },
@@ -73707,10 +73707,10 @@
     "ipa": "/ˈkræm/",
     "mean": "Study at the last minute.",
     "def": "To study many things quickly just before a test.",
-    "hook": "Exam tomorrow. I haven't studied!",
+    "hook": "Math test! I didn't study!",
     "example": {
      "ctx": "Waiting outside class",
-     "text": "I must cram for math."
+     "text": "I have to cram for math."
     },
     "quiz": {
      "ask": "To \"cram\" is to…",
@@ -73729,7 +73729,7 @@
     "region": "global",
     "l1": {
      "m": "벼락치기하다",
-     "hook": "‘cram’, 내일 시험인데 아직 공부를 못 했어!",
+     "hook": "수학 시험! 공부 안 했어, 이제 cram 해야겠어.",
      "ex": "수학을 위해 'cram' 해야 해."
     }
    },
@@ -74023,7 +74023,7 @@
     "ipa": "/ˈleɪm/",
     "mean": "Boring or disappointing.",
     "def": "Used for things that are dull or not cool.",
-    "hook": "Party ended at eight. Seriously?",
+    "hook": "The party ended at eight?",
     "example": {
      "ctx": "Leaving a party",
      "text": "That party was kind of lame."
@@ -74045,7 +74045,7 @@
     "region": "US",
     "l1": {
      "m": "시시한",
-     "hook": "파티가 8시에 끝났어. 진짜? 완전 'lame'이야.",
+     "hook": "파티가 8시에 끝났다고? 완전 lame.",
      "ex": "그 파티는 좀 \"lame\"."
     }
    },
@@ -74074,12 +74074,12 @@
    "facts": {
     "key": "frenemy",
     "ipa": "/ˈfrenəmi/",
-    "mean": "A friend who is also a rival.",
+    "mean": "A friend and a rival.",
     "def": "Someone who acts friendly but competes with you.",
-    "hook": "We smile, but we compete!",
+    "hook": "We're friends, but we compete!",
     "example": {
      "ctx": "Talking about a classmate",
-     "text": "She's my frenemy, always competing with me."
+     "text": "She's my frenemy at school."
     },
     "quiz": {
      "ask": "A \"frenemy\" is…",
@@ -74098,8 +74098,8 @@
     "region": "global",
     "l1": {
      "m": "친구이면서 경쟁자",
-     "hook": "우리는 웃지만 경쟁해! \"frenemy\"",
-     "ex": "그녀는 내 \"frenemy\"이고, 항상 나와 경쟁해."
+     "hook": "우리는 친구이지만 경쟁해. \"frenemy\"",
+     "ex": "그녀는 학교에서 내 'frenemy'야."
     }
    },
    "in": {
@@ -74391,7 +74391,7 @@
     "ipa": "/ˌen dʒiː ˈel/",
     "mean": "Not gonna lie.",
     "def": "Short for \"not gonna lie\", before an honest opinion.",
-    "hook": "Honest opinion about that movie?",
+    "hook": "Did you like the movie?",
     "example": {
      "ctx": "Texting",
      "text": "Ngl, I loved that movie."
@@ -74413,7 +74413,7 @@
     "region": "US",
     "l1": {
      "m": "솔직히 말해서",
-     "hook": "그 영화에 대한 솔직한 의견이 뭐야?",
+     "hook": "ngl, 영화 어땠어?",
      "ex": "'ngl', 그 영화 정말 좋았어."
     }
    },
@@ -74443,7 +74443,7 @@
     "ipa": "/ˌepɪk ˈfeɪl/",
     "mean": "A big, funny failure.",
     "def": "A mistake or failure that is so big it is almost funny.",
-    "hook": "My cake collapsed. Everyone watched!",
+    "hook": "My cake just fell!",
     "example": {
      "ctx": "Looking at a kitchen mess",
      "text": "My cake fell flat. Total epic fail!"
@@ -74465,7 +74465,7 @@
     "region": "global",
     "l1": {
      "m": "폭망",
-     "hook": "내 케이크가 무너졌어. 모두가 봤어!",
+     "hook": "내 케이크가 막 무너졌어! \"epic fail\"",
      "ex": "내 케이크가 납작해졌어. 완전 'epic fail'이야!"
     }
    },
@@ -75284,7 +75284,7 @@
     "hook": "Pizza and a movie again?",
     "example": {
      "ctx": "Planning a weekend with friends",
-     "text": "My weekend plan is basic: pizza and a movie."
+     "text": "My plan is so basic."
     },
     "quiz": {
      "ask": "\"Basic\" in slang means…",
@@ -75303,8 +75303,8 @@
     "region": "US",
     "l1": {
      "m": "básico",
-     "hook": "Pizza e filme de novo? \"basic\"",
-     "ex": "Meu plano de fim de semana é \"basic\": pizza e filme."
+     "hook": "Pizza e filme de novo? Basic.",
+     "ex": "Meu plano é tão \"basic\"."
     }
    },
    "in": {
@@ -75438,7 +75438,7 @@
     "ipa": "/ˈbʌsɪn/",
     "mean": "That food is really delicious.",
     "def": "Slang for food that tastes amazing.",
-    "hook": "Mom's pasta tastes unreal tonight!",
+    "hook": "Mom's pasta tastes so good!",
     "example": {
      "ctx": "At a family dinner",
      "text": "Mom's pasta is bussin tonight."
@@ -75460,7 +75460,7 @@
     "region": "US",
     "l1": {
      "m": "delícia",
-     "hook": "A massa da mãe está incrível esta noite! \"bussin\"",
+     "hook": "A massa da mamãe está \"bussin\"!",
      "ex": "A massa da mãe está \"bussin\" hoje à noite."
     }
    },
@@ -75858,7 +75858,7 @@
     "ipa": "/ˈbɪɡ ˈmuːd/",
     "mean": "That's exactly how I feel.",
     "def": "Used when something matches your feeling perfectly.",
-    "hook": "Sleepy cat. Exactly my feelings!",
+    "hook": "That sleepy cat is me!",
     "example": {
      "ctx": "Seeing a funny meme",
      "text": "That sleepy cat is a big mood."
@@ -75880,7 +75880,7 @@
     "region": "US",
     "l1": {
      "m": "é muito a minha cara",
-     "hook": "Gato sonolento. Exatamente como me sinto!",
+     "hook": "Esse gato sonolento sou eu! \"big mood\"",
      "ex": "Aquele gato sonolento é um \"big mood\"."
     }
    },
@@ -76336,7 +76336,7 @@
     "hook": "Interview day. Suit and tie!",
     "example": {
      "ctx": "Before a big event",
-     "text": "He's dressed to impress for the interview."
+     "text": "He came dressed to impress."
     },
     "quiz": {
      "ask": "It means wearing…",
@@ -76356,7 +76356,7 @@
     "l1": {
      "m": "arrasando no visual",
      "hook": "Dia de entrevista. Terno e gravata! \"dressed to impress\"",
-     "ex": "Ele está \"dressed to impress\" para a entrevista."
+     "ex": "Ele chegou \"dressed to impress\"."
     }
    },
    "in": {
@@ -76599,7 +76599,7 @@
     "hook": "Pineapple pizza is the best!",
     "example": {
      "ctx": "Chatting about food",
-     "text": "Here's my hot take: pineapple belongs on pizza."
+     "text": "Hot take: pineapple on pizza wins."
     },
     "quiz": {
      "ask": "A \"hot take\" is…",
@@ -76619,7 +76619,7 @@
     "l1": {
      "m": "opinião polêmica",
      "hook": "Pizza com abacaxi é a melhor! \"hot take\"",
-     "ex": "Aqui vai meu \"hot take\": abacaxi combina com pizza."
+     "ex": "\"Hot take\": abacaxi na pizza ganha."
     }
    },
    "in": {
@@ -77278,7 +77278,7 @@
     "ipa": "/ˈdrɪp/",
     "mean": "Very stylish clothes.",
     "def": "Slang for cool clothes and a stylish look.",
-    "hook": "New jacket, new shoes, new confidence!",
+    "hook": "New jacket! So cool!",
     "example": {
      "ctx": "Seeing a friend's outfit",
      "text": "Nice jacket, you've got drip today."
@@ -77300,7 +77300,7 @@
     "region": "US",
     "l1": {
      "m": "estilo",
-     "hook": "Nova jaqueta, novos sapatos, nova confiança! 'drip'",
+     "hook": "Jaqueta nova! Tão \"drip\"!",
      "ex": "Jaqueta legal, você está com \"drip\" hoje."
     }
    },
@@ -77331,7 +77331,7 @@
     "ipa": "/ˈbʌmd ˈaʊt/",
     "mean": "Sad and a little disappointed.",
     "def": "Used when something small has let you down.",
-    "hook": "Trip canceled. Everyone is sad!",
+    "hook": "Trip canceled. So sad!",
     "example": {
      "ctx": "After a cancellation",
      "text": "I'm bummed out about the trip."
@@ -77353,7 +77353,7 @@
     "region": "US",
     "l1": {
      "m": "decepcionado",
-     "hook": "Viagem cancelada. Todo mundo está 'bummed out'!",
+     "hook": "Viagem cancelada. Tô \"bummed out\"!",
      "ex": "Estou \"bummed out\" com a viagem."
     }
    },
@@ -77750,7 +77750,7 @@
     "ipa": "/ˈbrʌ/",
     "mean": "I can't believe it.",
     "def": "A short reaction to something silly or unbelievable.",
-    "hook": "You forgot your homework again?",
+    "hook": "No homework done again?!",
     "example": {
      "ctx": "Reacting to a mistake",
      "text": "Bruh, you forgot your homework again?"
@@ -77772,7 +77772,7 @@
     "region": "US",
     "l1": {
      "m": "pô",
-     "hook": "\"bruh\", você esqueceu a lição de casa de novo?",
+     "hook": "Bruh, nenhuma lição feita de novo?!",
      "ex": "Bruh, você esqueceu a lição de casa de novo?"
     }
    },
@@ -77962,7 +77962,7 @@
     "ipa": "/ˈbʌdi/",
     "mean": "A close friend.",
     "def": "A friendly word for a friend.",
-    "hook": "Who studies with you every night?",
+    "hook": "Who studies with you?",
     "example": {
      "ctx": "Introducing a friend",
      "text": "He's my study buddy."
@@ -77984,7 +77984,7 @@
     "region": "global",
     "l1": {
      "m": "camarada",
-     "hook": "Quem estuda com você todas as noites? \"buddy\"",
+     "hook": "Quem é seu 'buddy' que estuda com você?",
      "ex": "Ele é meu \"buddy\" de estudo."
     }
    },
@@ -78385,10 +78385,10 @@
     "ipa": "/ˈkræm/",
     "mean": "Study at the last minute.",
     "def": "To study many things quickly just before a test.",
-    "hook": "Exam tomorrow. I haven't studied!",
+    "hook": "Math test! I didn't study!",
     "example": {
      "ctx": "Waiting outside class",
-     "text": "I must cram for math."
+     "text": "I have to cram for math."
     },
     "quiz": {
      "ask": "To \"cram\" is to…",
@@ -78407,8 +78407,8 @@
     "region": "global",
     "l1": {
      "m": "estudar de última hora",
-     "hook": "Prova amanhã. Ainda não estudei! Preciso \"cram\".",
-     "ex": "Preciso \"cram\" para matemática."
+     "hook": "Prova de matemática! Eu não estudei!",
+     "ex": "Preciso 'cram' para matemática."
     }
    },
    "in": {
@@ -78647,7 +78647,7 @@
     "ipa": "/ˈleɪm/",
     "mean": "Boring or disappointing.",
     "def": "Used for things that are dull or not cool.",
-    "hook": "Party ended at eight. Seriously?",
+    "hook": "The party ended at eight?",
     "example": {
      "ctx": "Leaving a party",
      "text": "That party was kind of lame."
@@ -78669,7 +78669,7 @@
     "region": "US",
     "l1": {
      "m": "sem graça",
-     "hook": "A festa acabou às oito. É sério?",
+     "hook": "A festa acabou às oito? Que 'lame'!",
      "ex": "Aquela festa foi meio \"lame\"."
     }
    },
@@ -78698,12 +78698,12 @@
    "facts": {
     "key": "frenemy",
     "ipa": "/ˈfrenəmi/",
-    "mean": "A friend who is also a rival.",
+    "mean": "A friend and a rival.",
     "def": "Someone who acts friendly but competes with you.",
-    "hook": "We smile, but we compete!",
+    "hook": "We're friends, but we compete!",
     "example": {
      "ctx": "Talking about a classmate",
-     "text": "She's my frenemy, always competing with me."
+     "text": "She's my frenemy at school."
     },
     "quiz": {
      "ask": "A \"frenemy\" is…",
@@ -78722,8 +78722,8 @@
     "region": "global",
     "l1": {
      "m": "rival amigável",
-     "hook": "Nós sorrimos, mas competimos!",
-     "ex": "Ela é minha \"frenemy\", sempre competindo comigo."
+     "hook": "Somos 'frenemy', mas competimos!",
+     "ex": "Ela é minha 'frenemy' na escola."
     }
    },
    "in": {
@@ -78962,7 +78962,7 @@
     "ipa": "/ˌen dʒiː ˈel/",
     "mean": "Not gonna lie.",
     "def": "Short for \"not gonna lie\", before an honest opinion.",
-    "hook": "Honest opinion about that movie?",
+    "hook": "Did you like the movie?",
     "example": {
      "ctx": "Texting",
      "text": "Ngl, I loved that movie."
@@ -78984,7 +78984,7 @@
     "region": "US",
     "l1": {
      "m": "sem mentira",
-     "hook": "Opinião sincera sobre esse filme? \"ngl\"",
+     "hook": "ngl, você gostou do filme?",
      "ex": "\"Ngl\", eu amei aquele filme."
     }
    },
@@ -79014,7 +79014,7 @@
     "ipa": "/ˌepɪk ˈfeɪl/",
     "mean": "A big, funny failure.",
     "def": "A mistake or failure that is so big it is almost funny.",
-    "hook": "My cake collapsed. Everyone watched!",
+    "hook": "My cake just fell!",
     "example": {
      "ctx": "Looking at a kitchen mess",
      "text": "My cake fell flat. Total epic fail!"
@@ -79036,7 +79036,7 @@
     "region": "global",
     "l1": {
      "m": "mico histórico",
-     "hook": "Meu bolo desabou. Todos assistiram! \"epic fail\"",
+     "hook": "Meu bolo acabou de cair, epic fail.",
      "ex": "Meu bolo solou. Um verdadeiro \"epic fail\"!"
     }
    },
@@ -79745,12 +79745,12 @@
    "facts": {
     "key": "foodie",
     "ipa": "/ˈfuːdi/",
-    "mean": "A person who loves good food.",
+    "mean": "A person who loves food.",
     "def": "Someone who enjoys trying and talking about food.",
-    "hook": "She reviews every restaurant in town!",
+    "hook": "She knows every café!",
     "example": {
      "ctx": "Talking about a new spot",
-     "text": "My sister is a total foodie."
+     "text": "My sister is a foodie."
     },
     "quiz": {
      "ask": "A \"foodie\" is…",
@@ -79769,8 +79769,8 @@
     "region": "global",
     "l1": {
      "m": "foodie",
-     "hook": "Ela faz resenha de todos os restaurantes da cidade!",
-     "ex": "Minha irmã é uma total \"foodie\"."
+     "hook": "Ela conhece todos os cafés, foodie.",
+     "ex": "Minha irmã é uma foodie."
     }
    },
    "in": {
@@ -80328,7 +80328,7 @@
     "hook": "Pizza and a movie again?",
     "example": {
      "ctx": "Planning a weekend with friends",
-     "text": "My weekend plan is basic: pizza and a movie."
+     "text": "My plan is so basic."
     },
     "quiz": {
      "ask": "\"Basic\" in slang means…",
@@ -80347,8 +80347,8 @@
     "region": "US",
     "l1": {
      "m": "обычный",
-     "hook": "Опять пицца и фильм?",
-     "ex": "Мой план на выходные \"basic\": пицца и фильм."
+     "hook": "Опять пицца и фильм? Это так basic.",
+     "ex": "Мой план такой «basic»."
     }
    },
    "in": {
@@ -80535,7 +80535,7 @@
     "ipa": "/ˈbʌsɪn/",
     "mean": "That food is really delicious.",
     "def": "Slang for food that tastes amazing.",
-    "hook": "Mom's pasta tastes unreal tonight!",
+    "hook": "Mom's pasta tastes so good!",
     "example": {
      "ctx": "At a family dinner",
      "text": "Mom's pasta is bussin tonight."
@@ -80557,7 +80557,7 @@
     "region": "US",
     "l1": {
      "m": "вкусный",
-     "hook": "Паста мамы сегодня просто нереальная!",
+     "hook": "Паста мамы просто bussin!",
      "ex": "Паста мамы \"bussin\" сегодня."
     }
    },
@@ -80955,7 +80955,7 @@
     "ipa": "/ˈbɪɡ ˈmuːd/",
     "mean": "That's exactly how I feel.",
     "def": "Used when something matches your feeling perfectly.",
-    "hook": "Sleepy cat. Exactly my feelings!",
+    "hook": "That sleepy cat is me!",
     "example": {
      "ctx": "Seeing a funny meme",
      "text": "That sleepy cat is a big mood."
@@ -80977,7 +80977,7 @@
     "region": "US",
     "l1": {
      "m": "полностью в тему",
-     "hook": "Сонный кот. Точно мои чувства!",
+     "hook": "Эта сонная кошка — это я, big mood.",
      "ex": "Тот сонный кот — это «big mood»."
     }
    },
@@ -81433,7 +81433,7 @@
     "hook": "Interview day. Suit and tie!",
     "example": {
      "ctx": "Before a big event",
-     "text": "He's dressed to impress for the interview."
+     "text": "He came dressed to impress."
     },
     "quiz": {
      "ask": "It means wearing…",
@@ -81453,7 +81453,7 @@
     "l1": {
      "m": "одетый, чтобы впечатлить",
      "hook": "День интервью. Костюм и галстук — «dressed to impress».",
-     "ex": "Он \"dressed to impress\" для интервью."
+     "ex": "Он пришёл, одетый «dressed to impress»."
     }
    },
    "in": {
@@ -81696,7 +81696,7 @@
     "hook": "Pineapple pizza is the best!",
     "example": {
      "ctx": "Chatting about food",
-     "text": "Here's my hot take: pineapple belongs on pizza."
+     "text": "Hot take: pineapple on pizza wins."
     },
     "quiz": {
      "ask": "A \"hot take\" is…",
@@ -81716,7 +81716,7 @@
     "l1": {
      "m": "смелое мнение",
      "hook": "«hot take» — ананасовая пицца лучшая!",
-     "ex": "Вот мой «hot take»: ананас должен быть на пицце."
+     "ex": "«Hot take»: ананас на пицце — победитель."
     }
    },
    "in": {
@@ -82009,7 +82009,7 @@
     "ipa": "/ˈbrʌ/",
     "mean": "I can't believe it.",
     "def": "A short reaction to something silly or unbelievable.",
-    "hook": "You forgot your homework again?",
+    "hook": "No homework done again?!",
     "example": {
      "ctx": "Reacting to a mistake",
      "text": "Bruh, you forgot your homework again?"
@@ -82031,7 +82031,7 @@
     "region": "US",
     "l1": {
      "m": "брат",
-     "hook": "Ты опять забыл домашнее задание? («bruh»)",
+     "hook": "Снова не сделано домашнее задание?! «bruh».",
      "ex": "«Bruh», ты снова забыл домашку?"
     }
    },
@@ -82589,7 +82589,7 @@
     "ipa": "/ˈbʌdi/",
     "mean": "A close friend.",
     "def": "A friendly word for a friend.",
-    "hook": "Who studies with you every night?",
+    "hook": "Who studies with you?",
     "example": {
      "ctx": "Introducing a friend",
      "text": "He's my study buddy."
@@ -82611,7 +82611,7 @@
     "region": "global",
     "l1": {
      "m": "приятель",
-     "hook": "Кто твой «buddy», который учится с тобой каждую ночь?",
+     "hook": "Кто учится с тобой? «buddy».",
      "ex": "Он мой учебный «buddy»."
     }
    },
@@ -83215,12 +83215,12 @@
    "facts": {
     "key": "foodie",
     "ipa": "/ˈfuːdi/",
-    "mean": "A person who loves good food.",
+    "mean": "A person who loves food.",
     "def": "Someone who enjoys trying and talking about food.",
-    "hook": "She reviews every restaurant in town!",
+    "hook": "She knows every café!",
     "example": {
      "ctx": "Talking about a new spot",
-     "text": "My sister is a total foodie."
+     "text": "My sister is a foodie."
     },
     "quiz": {
      "ask": "A \"foodie\" is…",
@@ -83239,8 +83239,8 @@
     "region": "global",
     "l1": {
      "m": "гурман",
-     "hook": "Она «foodie», она пробует каждый ресторан в городе!",
-     "ex": "Моя сестра — абсолютная «foodie»."
+     "hook": "Она — настоящий foodie, знает каждое кафе!",
+     "ex": "Моя сестра — foodie."
     }
    },
    "in": {
@@ -84006,12 +84006,12 @@
    "facts": {
     "key": "petty",
     "ipa": "/ˈpeti/",
-    "mean": "Upset about tiny, unimportant things.",
+    "mean": "Upset about tiny things.",
     "def": "Used for someone who makes a big deal out of small things.",
     "hook": "He wants his cookie back?",
     "example": {
      "ctx": "Talking about a classmate",
-     "text": "Counting every cookie is petty, don't you think?"
+     "text": "Counting cookies is so petty."
     },
     "quiz": {
      "ask": "\"Petty\" means worried about…",
@@ -84030,8 +84030,8 @@
     "region": "global",
     "l1": {
      "m": "мелочный",
-     "hook": "Он хочет вернуть своё печенье?",
-     "ex": "Считать каждое печенье petty, не так ли?"
+     "hook": "Он хочет вернуть своё печенье? Это petty.",
+     "ex": "Подсчёт печений — это так petty."
     }
    },
    "in": {
@@ -84325,7 +84325,7 @@
     "hook": "Pizza and a movie again?",
     "example": {
      "ctx": "Planning a weekend with friends",
-     "text": "My weekend plan is basic: pizza and a movie."
+     "text": "My plan is so basic."
     },
     "quiz": {
      "ask": "\"Basic\" in slang means…",
@@ -84344,8 +84344,8 @@
     "region": "US",
     "l1": {
      "m": "ธรรมดา",
-     "hook": "พิซซ่าและหนังอีกแล้ว?",
-     "ex": "แผนวันหยุดของฉัน \"basic\": พิซซ่าและหนัง"
+     "hook": "พิซซ่าและหนังอีกแล้ว? \"basic\"",
+     "ex": "แผนของฉันมัน \"basic\" มาก"
     }
    },
    "in": {
@@ -84532,7 +84532,7 @@
     "ipa": "/ˈbʌsɪn/",
     "mean": "That food is really delicious.",
     "def": "Slang for food that tastes amazing.",
-    "hook": "Mom's pasta tastes unreal tonight!",
+    "hook": "Mom's pasta tastes so good!",
     "example": {
      "ctx": "At a family dinner",
      "text": "Mom's pasta is bussin tonight."
@@ -84554,7 +84554,7 @@
     "region": "US",
     "l1": {
      "m": "อร่อยจัด",
-     "hook": "พาสต้าแม่อร่อยเกินจริงคืนนี้!",
+     "hook": "พาสต้าแม่อร่อยสุด \"bussin\"!",
      "ex": "พาสต้าแม่ \"bussin\" คืนนี้"
     }
    },
@@ -84952,7 +84952,7 @@
     "ipa": "/ˈbɪɡ ˈmuːd/",
     "mean": "That's exactly how I feel.",
     "def": "Used when something matches your feeling perfectly.",
-    "hook": "Sleepy cat. Exactly my feelings!",
+    "hook": "That sleepy cat is me!",
     "example": {
      "ctx": "Seeing a funny meme",
      "text": "That sleepy cat is a big mood."
@@ -84974,7 +84974,7 @@
     "region": "US",
     "l1": {
      "m": "เข้าใจเลย",
-     "hook": "แมวนอนหลับ เหมือนความรู้สึกของฉันเลย!",
+     "hook": "แมวนอนขี้เกียจนั้นคือฉันเลย \"big mood\"",
      "ex": "แมวนอนหลับนั้นเป็น \"big mood\"."
     }
    },
@@ -85430,7 +85430,7 @@
     "hook": "Interview day. Suit and tie!",
     "example": {
      "ctx": "Before a big event",
-     "text": "He's dressed to impress for the interview."
+     "text": "He came dressed to impress."
     },
     "quiz": {
      "ask": "It means wearing…",
@@ -85450,7 +85450,7 @@
     "l1": {
      "m": "แต่งตัวให้ดูดี",
      "hook": "วันสัมภาษณ์ 'dressed to impress' ใส่สูทและเนคไท!",
-     "ex": "เขา 'dressed to impress' สำหรับการสัมภาษณ์"
+     "ex": "เขามา dressed to impress."
     }
    },
    "in": {
@@ -85693,7 +85693,7 @@
     "hook": "Pineapple pizza is the best!",
     "example": {
      "ctx": "Chatting about food",
-     "text": "Here's my hot take: pineapple belongs on pizza."
+     "text": "Hot take: pineapple on pizza wins."
     },
     "quiz": {
      "ask": "A \"hot take\" is…",
@@ -85713,7 +85713,7 @@
     "l1": {
      "m": "มุมมองสุดโดดเด่น",
      "hook": "พิซซ่าใส่สับปะรดอร่อยที่สุด \"hot take\"!",
-     "ex": "นี่คือ \"hot take\" ของฉัน: สับปะรดควรอยู่บนพิซซ่า."
+     "ex": "Hot take: สับปะรดบนพิซซ่าอร่อยที่สุด"
     }
    },
    "in": {
@@ -86322,7 +86322,7 @@
     "ipa": "/ˈdrɪp/",
     "mean": "Very stylish clothes.",
     "def": "Slang for cool clothes and a stylish look.",
-    "hook": "New jacket, new shoes, new confidence!",
+    "hook": "New jacket! So cool!",
     "example": {
      "ctx": "Seeing a friend's outfit",
      "text": "Nice jacket, you've got drip today."
@@ -86344,7 +86344,7 @@
     "region": "US",
     "l1": {
      "m": "เท่เก๋",
-     "hook": "แจ็คเก็ตใหม่ รองเท้าใหม่ ความมั่นใจใหม่ \"drip\"!",
+     "hook": "แจ็คเก็ตใหม่! เท่สุด \"drip\"",
      "ex": "แจ็คเก็ตดีนะ, วันนี้เธอมี \"drip\" เลย."
     }
    },
@@ -86375,7 +86375,7 @@
     "ipa": "/ˈbʌmd ˈaʊt/",
     "mean": "Sad and a little disappointed.",
     "def": "Used when something small has let you down.",
-    "hook": "Trip canceled. Everyone is sad!",
+    "hook": "Trip canceled. So sad!",
     "example": {
      "ctx": "After a cancellation",
      "text": "I'm bummed out about the trip."
@@ -86397,7 +86397,7 @@
     "region": "US",
     "l1": {
      "m": "เสียใจ",
-     "hook": "ทริปถูกยกเลิก ทุกคนเศร้า \"bummed out\"!",
+     "hook": "ทริปถูกยกเลิก. เสียใจสุด \"bummed out\"",
      "ex": "ฉันรู้สึก \"bummed out\" เกี่ยวกับทริปนี้."
     }
    },
@@ -86794,7 +86794,7 @@
     "ipa": "/ˈbrʌ/",
     "mean": "I can't believe it.",
     "def": "A short reaction to something silly or unbelievable.",
-    "hook": "You forgot your homework again?",
+    "hook": "No homework done again?!",
     "example": {
      "ctx": "Reacting to a mistake",
      "text": "Bruh, you forgot your homework again?"
@@ -86816,7 +86816,7 @@
     "region": "US",
     "l1": {
      "m": "โธ่เอ๊ย",
-     "hook": "bruh, ทำการบ้านลืมอีกแล้วหรือ?",
+     "hook": "ทำการบ้านไม่เสร็จอีกแล้ว?! “bruh”",
      "ex": "Bruh, คุณลืมการบ้านอีกแล้วหรือ?"
     }
    },
@@ -87110,7 +87110,7 @@
     "ipa": "/ˈbʌdi/",
     "mean": "A close friend.",
     "def": "A friendly word for a friend.",
-    "hook": "Who studies with you every night?",
+    "hook": "Who studies with you?",
     "example": {
      "ctx": "Introducing a friend",
      "text": "He's my study buddy."
@@ -87132,7 +87132,7 @@
     "region": "global",
     "l1": {
      "m": "เพื่อน",
-     "hook": "ใครเรียนกับคุณทุกคืน?",
+     "hook": "ใครเรียนกับคุณ? “buddy”",
      "ex": "เขาเป็น \"buddy\" ของฉันในการเรียน."
     }
    },
@@ -87689,7 +87689,7 @@
     "ipa": "/ˈleɪm/",
     "mean": "Boring or disappointing.",
     "def": "Used for things that are dull or not cool.",
-    "hook": "Party ended at eight. Seriously?",
+    "hook": "The party ended at eight?",
     "example": {
      "ctx": "Leaving a party",
      "text": "That party was kind of lame."
@@ -87711,7 +87711,7 @@
     "region": "US",
     "l1": {
      "m": "น่าเบื่อ",
-     "hook": "งานเลี้ยงจบตอนแปดโมงแล้ว จริงเหรอ?",
+     "hook": "งานเลี้ยงจบแค่แปดโมง? น่า \"lame\" จริงๆ.",
      "ex": "งานปาร์ตี้นั้น \"lame\" ครับ."
     }
    },
@@ -87740,12 +87740,12 @@
    "facts": {
     "key": "frenemy",
     "ipa": "/ˈfrenəmi/",
-    "mean": "A friend who is also a rival.",
+    "mean": "A friend and a rival.",
     "def": "Someone who acts friendly but competes with you.",
-    "hook": "We smile, but we compete!",
+    "hook": "We're friends, but we compete!",
     "example": {
      "ctx": "Talking about a classmate",
-     "text": "She's my frenemy, always competing with me."
+     "text": "She's my frenemy at school."
     },
     "quiz": {
      "ask": "A \"frenemy\" is…",
@@ -87764,8 +87764,8 @@
     "region": "global",
     "l1": {
      "m": "เพื่อนคู่แข่ง",
-     "hook": "เรายิ้มกัน แต่ก็แข่งขันกัน!",
-     "ex": "เธอเป็น \"frenemy\" ของฉัน, มักจะแข่งขันกับฉันเสมอ."
+     "hook": "เราเป็นเพื่อนกัน แต่ก็ต้องแข่งขันกัน \"frenemy\"!",
+     "ex": "เธอเป็น \"frenemy\" ของฉันที่โรงเรียน."
     }
    },
    "in": {
@@ -88057,7 +88057,7 @@
     "ipa": "/ˌen dʒiː ˈel/",
     "mean": "Not gonna lie.",
     "def": "Short for \"not gonna lie\", before an honest opinion.",
-    "hook": "Honest opinion about that movie?",
+    "hook": "Did you like the movie?",
     "example": {
      "ctx": "Texting",
      "text": "Ngl, I loved that movie."
@@ -88079,7 +88079,7 @@
     "region": "US",
     "l1": {
      "m": "บอกตามตรงเลยนะ",
-     "hook": "พูดตรงๆ เกี่ยวกับหนังเรื่องนั้น? \"ngl\"",
+     "hook": "คุณชอบหนังไหม? \"ngl\"",
      "ex": "\"Ngl\", ฉันชอบหนังเรื่องนั้นมาก!"
     }
    },
@@ -88109,7 +88109,7 @@
     "ipa": "/ˌepɪk ˈfeɪl/",
     "mean": "A big, funny failure.",
     "def": "A mistake or failure that is so big it is almost funny.",
-    "hook": "My cake collapsed. Everyone watched!",
+    "hook": "My cake just fell!",
     "example": {
      "ctx": "Looking at a kitchen mess",
      "text": "My cake fell flat. Total epic fail!"
@@ -88131,7 +88131,7 @@
     "region": "global",
     "l1": {
      "m": "พังพินาศ",
-     "hook": "เค้กของฉันพังลง ทุกคนดู! \"epic fail\"",
+     "hook": "เค้กของฉันพังเลย! นี่คือ \"epic fail\"!",
      "ex": "เค้กของฉันแบนลง, \"epic fail\" อย่างเต็มที่!"
     }
    },
@@ -88579,12 +88579,12 @@
    "facts": {
     "key": "foodie",
     "ipa": "/ˈfuːdi/",
-    "mean": "A person who loves good food.",
+    "mean": "A person who loves food.",
     "def": "Someone who enjoys trying and talking about food.",
-    "hook": "She reviews every restaurant in town!",
+    "hook": "She knows every café!",
     "example": {
      "ctx": "Talking about a new spot",
-     "text": "My sister is a total foodie."
+     "text": "My sister is a foodie."
     },
     "quiz": {
      "ask": "A \"foodie\" is…",
@@ -88603,8 +88603,8 @@
     "region": "global",
     "l1": {
      "m": "คนรักอาหาร",
-     "hook": "เธอรีวิวทุกร้านอาหารในเมือง! เธอเป็น \"foodie\"",
-     "ex": "พี่สาวของฉันเป็น \"foodie\" อย่างเต็มที่."
+     "hook": "เธอรู้จักคาเฟ่ทุกแห่ง! \"foodie\"",
+     "ex": "พี่สาวของฉันเป็น \"foodie\"."
     }
    },
    "in": {
@@ -88944,12 +88944,12 @@
    "facts": {
     "key": "petty",
     "ipa": "/ˈpeti/",
-    "mean": "Upset about tiny, unimportant things.",
+    "mean": "Upset about tiny things.",
     "def": "Used for someone who makes a big deal out of small things.",
     "hook": "He wants his cookie back?",
     "example": {
      "ctx": "Talking about a classmate",
-     "text": "Counting every cookie is petty, don't you think?"
+     "text": "Counting cookies is so petty."
     },
     "quiz": {
      "ask": "\"Petty\" means worried about…",
@@ -88968,8 +88968,8 @@
     "region": "global",
     "l1": {
      "m": "ช่างขี้เครียดเรื่องเล็ก",
-     "hook": "เขาต้องการคุกกี้ของเขากลับมาหรือ? นั่นมัน 'petty' มากเลย!",
-     "ex": "การนับคุกกี้ทุกอันเป็นเรื่อง \"petty\" ไม่ใช่หรือ?"
+     "hook": "เขาต้องการคุกกี้ของเขากลับมาหรือ? petty",
+     "ex": "การนับคุกกี้มัน \"petty\""
     }
    },
    "in": {
@@ -89263,7 +89263,7 @@
     "hook": "Pizza and a movie again?",
     "example": {
      "ctx": "Planning a weekend with friends",
-     "text": "My weekend plan is basic: pizza and a movie."
+     "text": "My plan is so basic."
     },
     "quiz": {
      "ask": "\"Basic\" in slang means…",
@@ -89282,8 +89282,8 @@
     "region": "US",
     "l1": {
      "m": "sıradan",
-     "hook": "Yine pizza ve film mi?",
-     "ex": "Hafta sonu planım \"basic\": pizza ve film."
+     "hook": "Pizza ve film yine mi? Basic!",
+     "ex": "Planım çok \"basic\"."
     }
    },
    "in": {
@@ -89470,7 +89470,7 @@
     "ipa": "/ˈbʌsɪn/",
     "mean": "That food is really delicious.",
     "def": "Slang for food that tastes amazing.",
-    "hook": "Mom's pasta tastes unreal tonight!",
+    "hook": "Mom's pasta tastes so good!",
     "example": {
      "ctx": "At a family dinner",
      "text": "Mom's pasta is bussin tonight."
@@ -89492,7 +89492,7 @@
     "region": "US",
     "l1": {
      "m": "çok lezzetli",
-     "hook": "Annemin makarnası bu gece inanılmaz lezzetli!",
+     "hook": "Annemin makarnası çok bussin!",
      "ex": "Annemin makarnası bu gece \"bussin\"."
     }
    },
@@ -89890,7 +89890,7 @@
     "ipa": "/ˈbɪɡ ˈmuːd/",
     "mean": "That's exactly how I feel.",
     "def": "Used when something matches your feeling perfectly.",
-    "hook": "Sleepy cat. Exactly my feelings!",
+    "hook": "That sleepy cat is me!",
     "example": {
      "ctx": "Seeing a funny meme",
      "text": "That sleepy cat is a big mood."
@@ -89912,7 +89912,7 @@
     "region": "US",
     "l1": {
      "m": "tam his",
-     "hook": "Uykulu kedi. Tam da hislerim. \"big mood\"",
+     "hook": "O uykucu kedi tam big mood!",
      "ex": "O uykulu kedi tam bir \"big mood\"."
     }
    },
@@ -90368,7 +90368,7 @@
     "hook": "Interview day. Suit and tie!",
     "example": {
      "ctx": "Before a big event",
-     "text": "He's dressed to impress for the interview."
+     "text": "He came dressed to impress."
     },
     "quiz": {
      "ask": "It means wearing…",
@@ -90388,7 +90388,7 @@
     "l1": {
      "m": "gösterişli giyinmek",
      "hook": "Mülakat günü. Takım elbise ve kravat! \"dressed to impress\".",
-     "ex": "Mülakat için \"dressed to impress\" giyinmiş."
+     "ex": "O, dressed to impress geldi."
     }
    },
    "in": {
@@ -90631,7 +90631,7 @@
     "hook": "Pineapple pizza is the best!",
     "example": {
      "ctx": "Chatting about food",
-     "text": "Here's my hot take: pineapple belongs on pizza."
+     "text": "Hot take: pineapple on pizza wins."
     },
     "quiz": {
      "ask": "A \"hot take\" is…",
@@ -90651,7 +90651,7 @@
     "l1": {
      "m": "iddialı yorum",
      "hook": "Ananas pizza en iyisi! \"hot take\"",
-     "ex": "İşte benim \"hot take\": ananas pizzada olmalı."
+     "ex": "\"hot take\": pizza üzerindeki ananas kazanıyor."
     }
    },
    "in": {
@@ -91364,7 +91364,7 @@
     "ipa": "/ˈdrɪp/",
     "mean": "Very stylish clothes.",
     "def": "Slang for cool clothes and a stylish look.",
-    "hook": "New jacket, new shoes, new confidence!",
+    "hook": "New jacket! So cool!",
     "example": {
      "ctx": "Seeing a friend's outfit",
      "text": "Nice jacket, you've got drip today."
@@ -91386,7 +91386,7 @@
     "region": "US",
     "l1": {
      "m": "havalı kıyafet",
-     "hook": "Yeni ceket, yeni ayakkabılar, yeni özgüven! \"drip\"",
+     "hook": "Yeni ceket! Çok drip!",
      "ex": "Güzel ceket, bugün \"drip\" var."
     }
    },
@@ -91417,7 +91417,7 @@
     "ipa": "/ˈbʌmd ˈaʊt/",
     "mean": "Sad and a little disappointed.",
     "def": "Used when something small has let you down.",
-    "hook": "Trip canceled. Everyone is sad!",
+    "hook": "Trip canceled. So sad!",
     "example": {
      "ctx": "After a cancellation",
      "text": "I'm bummed out about the trip."
@@ -91439,7 +91439,7 @@
     "region": "US",
     "l1": {
      "m": "keyfi kaçmış",
-     "hook": "Gezi iptal edildi. Herkes üzgün! \"bummed out\"",
+     "hook": "Gezi iptal edildi. Çok bummed out!",
      "ex": "Gezi hakkında \"bummed out\" hissediyorum."
     }
    },
@@ -91890,7 +91890,7 @@
     "ipa": "/ˈbrʌ/",
     "mean": "I can't believe it.",
     "def": "A short reaction to something silly or unbelievable.",
-    "hook": "You forgot your homework again?",
+    "hook": "No homework done again?!",
     "example": {
      "ctx": "Reacting to a mistake",
      "text": "Bruh, you forgot your homework again?"
@@ -91912,7 +91912,7 @@
     "region": "US",
     "l1": {
      "m": "ya",
-     "hook": "\"Bruh\", ödevini yine unuttun mu?",
+     "hook": "Yine ödev yapılmadı mı? bruh!",
      "ex": "\"Bruh\", ödevini yine unuttun mu?"
     }
    },
@@ -92365,10 +92365,10 @@
     "ipa": "/ˈkræm/",
     "mean": "Study at the last minute.",
     "def": "To study many things quickly just before a test.",
-    "hook": "Exam tomorrow. I haven't studied!",
+    "hook": "Math test! I didn't study!",
     "example": {
      "ctx": "Waiting outside class",
-     "text": "I must cram for math."
+     "text": "I have to cram for math."
     },
     "quiz": {
      "ask": "To \"cram\" is to…",
@@ -92387,8 +92387,8 @@
     "region": "global",
     "l1": {
      "m": "son anda çalışmak",
-     "hook": "Yarın sınav. Henüz çalışmadım, cram yapmam gerekiyor!",
-     "ex": "Matematik için \"cram\" yapmalıyım."
+     "hook": "Matematik sınavı! 'cram' etmedim.",
+     "ex": "Matematik için 'cram' yapmam gerekiyor."
     }
    },
    "in": {
@@ -92576,7 +92576,7 @@
     "ipa": "/ˈleɪm/",
     "mean": "Boring or disappointing.",
     "def": "Used for things that are dull or not cool.",
-    "hook": "Party ended at eight. Seriously?",
+    "hook": "The party ended at eight?",
     "example": {
      "ctx": "Leaving a party",
      "text": "That party was kind of lame."
@@ -92598,7 +92598,7 @@
     "region": "US",
     "l1": {
      "m": "sıkıcı",
-     "hook": "Parti saat sekizde bitti. Ciddi misin? (\"lame\")",
+     "hook": "Parti saat sekizde mi bitti? Çok 'lame'!",
      "ex": "O parti biraz \"lame\" idi."
     }
    },
@@ -92627,12 +92627,12 @@
    "facts": {
     "key": "frenemy",
     "ipa": "/ˈfrenəmi/",
-    "mean": "A friend who is also a rival.",
+    "mean": "A friend and a rival.",
     "def": "Someone who acts friendly but competes with you.",
-    "hook": "We smile, but we compete!",
+    "hook": "We're friends, but we compete!",
     "example": {
      "ctx": "Talking about a classmate",
-     "text": "She's my frenemy, always competing with me."
+     "text": "She's my frenemy at school."
     },
     "quiz": {
      "ask": "A \"frenemy\" is…",
@@ -92651,8 +92651,8 @@
     "region": "global",
     "l1": {
      "m": "düşman dost",
-     "hook": "Gülümseriz ama rekabet ederiz! (\"frenemy\")",
-     "ex": "O benim \"frenemy\"im, her zaman benimle rekabet ediyor."
+     "hook": "Biz arkadaşız, ama rekabet ediyoruz; tam bir 'frenemy'!",
+     "ex": "Okulda benim 'frenemy'im."
     }
    },
    "in": {
@@ -92944,7 +92944,7 @@
     "ipa": "/ˌen dʒiː ˈel/",
     "mean": "Not gonna lie.",
     "def": "Short for \"not gonna lie\", before an honest opinion.",
-    "hook": "Honest opinion about that movie?",
+    "hook": "Did you like the movie?",
     "example": {
      "ctx": "Texting",
      "text": "Ngl, I loved that movie."
@@ -92966,7 +92966,7 @@
     "region": "US",
     "l1": {
      "m": "doğrusunu söylemek gerekirse",
-     "hook": "O film hakkında dürüst bir görüş?",
+     "hook": "Filmi beğendin mi? ngl",
      "ex": "\"Ngl\", o filmi çok sevdim."
     }
    },
@@ -92996,7 +92996,7 @@
     "ipa": "/ˌepɪk ˈfeɪl/",
     "mean": "A big, funny failure.",
     "def": "A mistake or failure that is so big it is almost funny.",
-    "hook": "My cake collapsed. Everyone watched!",
+    "hook": "My cake just fell!",
     "example": {
      "ctx": "Looking at a kitchen mess",
      "text": "My cake fell flat. Total epic fail!"
@@ -93018,7 +93018,7 @@
     "region": "global",
     "l1": {
      "m": "büyük başarısızlık",
-     "hook": "Kekim çöktü. Herkes izledi!",
+     "hook": "Kekim şimdi düştü! Tam bir 'epic fail'.",
      "ex": "Kekim düştü. Tam bir \"epic fail!\""
     }
    },
@@ -93622,12 +93622,12 @@
    "facts": {
     "key": "foodie",
     "ipa": "/ˈfuːdi/",
-    "mean": "A person who loves good food.",
+    "mean": "A person who loves food.",
     "def": "Someone who enjoys trying and talking about food.",
-    "hook": "She reviews every restaurant in town!",
+    "hook": "She knows every café!",
     "example": {
      "ctx": "Talking about a new spot",
-     "text": "My sister is a total foodie."
+     "text": "My sister is a foodie."
     },
     "quiz": {
      "ask": "A \"foodie\" is…",
@@ -93646,8 +93646,8 @@
     "region": "global",
     "l1": {
      "m": "yemek meraklısı",
-     "hook": "Şehirdeki her restoranı inceliyor! 'Foodie'.",
-     "ex": "Kız kardeşim tam bir \"foodie\"."
+     "hook": "O bir \"foodie\" ve her kafeyi biliyor!",
+     "ex": "Kız kardeşim bir \"foodie\"."
     }
    },
    "in": {
@@ -94521,7 +94521,7 @@
     "hook": "Pizza and a movie again?",
     "example": {
      "ctx": "Planning a weekend with friends",
-     "text": "My weekend plan is basic: pizza and a movie."
+     "text": "My plan is so basic."
     },
     "quiz": {
      "ask": "\"Basic\" in slang means…",
@@ -94540,8 +94540,8 @@
     "region": "US",
     "l1": {
      "m": "俗气的",
-     "hook": "又是 pizza 和电影？太 basic 了。",
-     "ex": "我的周末计划很 basic：pizza 和电影。"
+     "hook": "又是披萨和电影吗？真是basic。",
+     "ex": "我的计划太 basic 了。"
     }
    },
    "in": {
@@ -94728,7 +94728,7 @@
     "ipa": "/ˈbʌsɪn/",
     "mean": "That food is really delicious.",
     "def": "Slang for food that tastes amazing.",
-    "hook": "Mom's pasta tastes unreal tonight!",
+    "hook": "Mom's pasta tastes so good!",
     "example": {
      "ctx": "At a family dinner",
      "text": "Mom's pasta is bussin tonight."
@@ -94750,7 +94750,7 @@
     "region": "US",
     "l1": {
      "m": "绝味的",
-     "hook": "妈妈今晚的意面味道简直 unreal，太 bussin 了。",
+     "hook": "妈妈的意面简直bussin！",
      "ex": "妈妈今晚的意面太 bussin 了。"
     }
    },
@@ -94991,7 +94991,7 @@
     "ipa": "/ˈbɪɡ ˈmuːd/",
     "mean": "That's exactly how I feel.",
     "def": "Used when something matches your feeling perfectly.",
-    "hook": "Sleepy cat. Exactly my feelings!",
+    "hook": "That sleepy cat is me!",
     "example": {
      "ctx": "Seeing a funny meme",
      "text": "That sleepy cat is a big mood."
@@ -95013,7 +95013,7 @@
     "region": "US",
     "l1": {
      "m": "太有感觉了",
-     "hook": "困倦的猫。完全是我的感受！\"big mood\"",
+     "hook": "那只困倦的猫，我的big mood。",
      "ex": "那只困倦的猫简直是\"big mood\"。"
     }
    },
@@ -95625,7 +95625,7 @@
     "hook": "Pineapple pizza is the best!",
     "example": {
      "ctx": "Chatting about food",
-     "text": "Here's my hot take: pineapple belongs on pizza."
+     "text": "Hot take: pineapple on pizza wins."
     },
     "quiz": {
      "ask": "A \"hot take\" is…",
@@ -95645,7 +95645,7 @@
     "l1": {
      "m": "热议观点",
      "hook": "菠萝披萨是最棒的！hot take",
-     "ex": "这是我的hot take：菠萝应该放在披萨上。"
+     "ex": "\"Hot take\"：菠萝披萨最赞。"
     }
    },
    "in": {
@@ -96202,7 +96202,7 @@
     "ipa": "/ˈdrɪp/",
     "mean": "Very stylish clothes.",
     "def": "Slang for cool clothes and a stylish look.",
-    "hook": "New jacket, new shoes, new confidence!",
+    "hook": "New jacket! So cool!",
     "example": {
      "ctx": "Seeing a friend's outfit",
      "text": "Nice jacket, you've got drip today."
@@ -96224,7 +96224,7 @@
     "region": "US",
     "l1": {
      "m": "酷炫穿搭",
-     "hook": "新夹克，新鞋子，新自信！\"drip\"。",
+     "hook": "新外套，真是drip！",
      "ex": "好夹克，你今天真有 \"drip\"。"
     }
    },
@@ -96255,7 +96255,7 @@
     "ipa": "/ˈbʌmd ˈaʊt/",
     "mean": "Sad and a little disappointed.",
     "def": "Used when something small has let you down.",
-    "hook": "Trip canceled. Everyone is sad!",
+    "hook": "Trip canceled. So sad!",
     "example": {
      "ctx": "After a cancellation",
      "text": "I'm bummed out about the trip."
@@ -96277,7 +96277,7 @@
     "region": "US",
     "l1": {
      "m": "沮丧的",
-     "hook": "旅行取消了，大家都很 \"bummed out\"。",
+     "hook": "旅行被取消了，真是 \"bummed out\"。",
      "ex": "我对这次旅行感到 \"bummed out\"。"
     }
    },
@@ -96622,7 +96622,7 @@
     "ipa": "/ˈbrʌ/",
     "mean": "I can't believe it.",
     "def": "A short reaction to something silly or unbelievable.",
-    "hook": "You forgot your homework again?",
+    "hook": "No homework done again?!",
     "example": {
      "ctx": "Reacting to a mistake",
      "text": "Bruh, you forgot your homework again?"
@@ -96644,7 +96644,7 @@
     "region": "US",
     "l1": {
      "m": "我靠",
-     "hook": "你又忘记作业了？",
+     "hook": "又没做作业？bruh。",
      "ex": "\"Bruh\"，你又忘记作业了？"
     }
    },
@@ -97256,7 +97256,7 @@
     "ipa": "/ˈbʌdi/",
     "mean": "A close friend.",
     "def": "A friendly word for a friend.",
-    "hook": "Who studies with you every night?",
+    "hook": "Who studies with you?",
     "example": {
      "ctx": "Introducing a friend",
      "text": "He's my study buddy."
@@ -97278,7 +97278,7 @@
     "region": "global",
     "l1": {
      "m": "朋友",
-     "hook": "每晚和你一起学习的'buddy'是谁？",
+     "hook": "谁和你一起学习，buddy？",
      "ex": "他是我的学习 buddy。"
     }
    },
@@ -97888,7 +97888,7 @@
     "ipa": "/ˈleɪm/",
     "mean": "Boring or disappointing.",
     "def": "Used for things that are dull or not cool.",
-    "hook": "Party ended at eight. Seriously?",
+    "hook": "The party ended at eight?",
     "example": {
      "ctx": "Leaving a party",
      "text": "That party was kind of lame."
@@ -97910,7 +97910,7 @@
     "region": "US",
     "l1": {
      "m": "差劲的",
-     "hook": "派对八点就结束了，真是 \"lame\"。",
+     "hook": "派对八点就结束？真 \"lame\"。",
      "ex": "那个派对有点 \"lame\"。"
     }
    },
@@ -97939,12 +97939,12 @@
    "facts": {
     "key": "frenemy",
     "ipa": "/ˈfrenəmi/",
-    "mean": "A friend who is also a rival.",
+    "mean": "A friend and a rival.",
     "def": "Someone who acts friendly but competes with you.",
-    "hook": "We smile, but we compete!",
+    "hook": "We're friends, but we compete!",
     "example": {
      "ctx": "Talking about a classmate",
-     "text": "She's my frenemy, always competing with me."
+     "text": "She's my frenemy at school."
     },
     "quiz": {
      "ask": "A \"frenemy\" is…",
@@ -97963,8 +97963,8 @@
     "region": "global",
     "l1": {
      "m": "亦敌亦友的人",
-     "hook": "我们笑着，却在竞争，简直是 \"frenemy\"。",
-     "ex": "她是我的\"frenemy\"，总是和我竞争。"
+     "hook": "我们是朋友，但也竞争，\"frenemy\"。",
+     "ex": "她是我在学校的“frenemy”。"
     }
    },
    "in": {
@@ -98256,7 +98256,7 @@
     "ipa": "/ˌen dʒiː ˈel/",
     "mean": "Not gonna lie.",
     "def": "Short for \"not gonna lie\", before an honest opinion.",
-    "hook": "Honest opinion about that movie?",
+    "hook": "Did you like the movie?",
     "example": {
      "ctx": "Texting",
      "text": "Ngl, I loved that movie."
@@ -98278,7 +98278,7 @@
     "region": "US",
     "l1": {
      "m": "说实话",
-     "hook": "说实话（\"ngl\"），那部电影你怎么看？",
+     "hook": "你喜欢这部电影吗？ngl。",
      "ex": "\"ngl\"，我真的很喜欢那部电影。"
     }
    },
@@ -98308,7 +98308,7 @@
     "ipa": "/ˌepɪk ˈfeɪl/",
     "mean": "A big, funny failure.",
     "def": "A mistake or failure that is so big it is almost funny.",
-    "hook": "My cake collapsed. Everyone watched!",
+    "hook": "My cake just fell!",
     "example": {
      "ctx": "Looking at a kitchen mess",
      "text": "My cake fell flat. Total epic fail!"
@@ -98330,7 +98330,7 @@
     "region": "global",
     "l1": {
      "m": "大失败",
-     "hook": "我的蛋糕塌了，大家都在围观，这真是\"epic fail\"！",
+     "hook": "我的蛋糕刚塌了，真是epic fail。",
      "ex": "我的蛋糕塌了，简直是\"epic fail\"！"
     }
    },
@@ -98775,12 +98775,12 @@
    "facts": {
     "key": "foodie",
     "ipa": "/ˈfuːdi/",
-    "mean": "A person who loves good food.",
+    "mean": "A person who loves food.",
     "def": "Someone who enjoys trying and talking about food.",
-    "hook": "She reviews every restaurant in town!",
+    "hook": "She knows every café!",
     "example": {
      "ctx": "Talking about a new spot",
-     "text": "My sister is a total foodie."
+     "text": "My sister is a foodie."
     },
     "quiz": {
      "ask": "A \"foodie\" is…",
@@ -98799,8 +98799,8 @@
     "region": "global",
     "l1": {
      "m": "美食家",
-     "hook": "她点评镇上所有餐馆，简直是个 \"foodie\"。",
-     "ex": "我姐姐是个彻底的 \"foodie\"。"
+     "hook": "她是个 foodie，知道每一家咖啡馆！",
+     "ex": "我姐姐是个 foodie。"
     }
    },
    "in": {

@@ -11,9 +11,8 @@
  "lines": [
   {
    "id": "h",
-   "text": "Everyone remembers that red jacket!",
-   "pause": 1.25,
-   "speed": 1.4
+   "text": "Remember that red jacket?",
+   "pause": 1.25
   },
   {
    "id": "k",
@@ -80,15 +79,15 @@
  },
  "hook": {
   "line": "h",
-  "text": "Everyone remembers that red jacket!"
+  "text": "Remember that red jacket?"
  },
  "src": {
   "slang": "iconic"
  },
  "est": {
-  "words": 17,
-  "seconds": 10.7,
-  "wpm": 96
+  "words": 16,
+  "seconds": 10.3,
+  "wpm": 93
  },
  "publish": {
   "title": "What does \"iconic\" mean?",
@@ -102,7 +101,7 @@
    "#englishtips"
   ],
   "link": "https://lexkite.com/app/#/phrases",
-  "script_words": 10,
+  "script_words": 9,
   "platforms": {
    "youtube": {
     "title": "What does \"iconic\" mean?",

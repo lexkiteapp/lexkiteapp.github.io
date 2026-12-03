@@ -11,9 +11,8 @@
  "lines": [
   {
    "id": "h",
-   "text": "Everyone still talks about that trend!",
-   "pause": 0.55,
-   "speed": 1.4
+   "text": "That old trend again?",
+   "pause": 0.55
   },
   {
    "id": "k",
@@ -78,15 +77,15 @@
  },
  "hook": {
   "line": "h",
-  "text": "Everyone still talks about that trend!"
+  "text": "That old trend again?"
  },
  "src": {
   "slang": "I'm over it"
  },
  "est": {
-  "words": 22,
-  "seconds": 11.7,
-  "wpm": 112
+  "words": 20,
+  "seconds": 11.0,
+  "wpm": 109
  },
  "publish": {
   "title": "What does \"I'm over it\" mean?",
@@ -100,7 +99,7 @@
    "#englishtips"
   ],
   "link": "https://lexkite.com/app/#/phrases",
-  "script_words": 14,
+  "script_words": 12,
   "platforms": {
    "youtube": {
     "title": "What does \"I'm over it\" mean?",

@@ -11,7 +11,7 @@
  "lines": [
   {
    "id": "h",
-   "text": "Party ended at eight. Seriously?",
+   "text": "The party ended at eight?",
    "pause": 0.55,
    "speed": 1.4
   },
@@ -68,7 +68,7 @@
    "why": "It sounds hurtful."
   },
   "l1": "つまらない",
-  "l1_hook": "「Party ended at eight. Seriously?」と聞かれたら、\"lame\" と言ってみよう。",
+  "l1_hook": "パーティーが8時に終わったの？\"lame\"だね。",
   "l1_ex": "あのパーティーはちょっと \"lame\" だった。",
   "right": "lame",
   "native": {
@@ -92,7 +92,7 @@
  },
  "hook": {
   "line": "h",
-  "text": "Party ended at eight. Seriously?"
+  "text": "The party ended at eight?"
  },
  "src": {
   "slang": "lame"

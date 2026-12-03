@@ -11,8 +11,8 @@
  "lines": [
   {
    "id": "h",
-   "text": "We smile, but we compete!",
-   "pause": 0.55,
+   "text": "We're friends, but we compete!",
+   "pause": 1.25,
    "speed": 1.4
   },
   {
@@ -22,12 +22,12 @@
   },
   {
    "id": "m",
-   "text": "A friend who is also a rival.",
+   "text": "A friend and a rival.",
    "pause": 0.2
   },
   {
    "id": "e",
-   "text": "She's my frenemy, always competing with me.",
+   "text": "She's my frenemy at school.",
    "pause": 2.4,
    "quiz": true
   },
@@ -38,13 +38,17 @@
   }
  ],
  "expr": "confused",
+ "pose": {
+  "clip": "thinking",
+  "after": "h"
+ },
  "data": {
   "key": "frenemy",
   "forms": [
    "frenemies"
   ],
   "ipa": "/ˈfrenəmi/",
-  "mean": "A friend who is also a rival.",
+  "mean": "A friend and a rival.",
   "define": "Someone who acts friendly but competes with you.",
   "vi": "Bạn mà như đối thủ",
   "reg": "casual",
@@ -54,7 +58,7 @@
   "theme": "drama",
   "example": {
    "ctx": "Talking about a classmate",
-   "text": "She's my frenemy, always competing with me."
+   "text": "She's my frenemy at school."
   },
   "variant": "misuse",
   "quiz": {
@@ -70,14 +74,14 @@
    "why": "It suggests you secretly dislike her."
   },
   "l1": "亦敌亦友的人",
-  "l1_hook": "我们笑着，却在竞争，简直是 \"frenemy\"。",
-  "l1_ex": "她是我的\"frenemy\"，总是和我竞争。",
+  "l1_hook": "我们是朋友，但也竞争，\"frenemy\"。",
+  "l1_ex": "她是我在学校的“frenemy”。",
   "right": "frenemy",
   "native": {
    "hook": "“frenemy”是什么意思？",
-   "tip": "“frenemy” = 亦敌亦友的人. 例句: “She's my frenemy, always competing with me.”",
-   "caption": "“frenemy”是什么意思？\n“frenemy” = 亦敌亦友的人.\n例句: “She's my frenemy, always competing with me.” (她是我的\"frenemy\"，总是和我竞争。)\n在 Lexkite 免费学英语俚语。",
-   "comment": "答案: “frenemy” = 亦敌亦友的人. “She's my frenemy, always competing with me.” 免费多练习: {link}",
+   "tip": "“frenemy” = 亦敌亦友的人. 例句: “She's my frenemy at school.”",
+   "caption": "“frenemy”是什么意思？\n“frenemy” = 亦敌亦友的人.\n例句: “She's my frenemy at school.” (她是我在学校的“frenemy”。)\n在 Lexkite 免费学英语俚语。",
+   "comment": "答案: “frenemy” = 亦敌亦友的人. “She's my frenemy at school.” 免费多练习: {link}",
    "hashtags": [
     "#学英语",
     "#英语口语",
@@ -94,21 +98,21 @@
  },
  "hook": {
   "line": "h",
-  "text": "We smile, but we compete!"
+  "text": "We're friends, but we compete!"
  },
  "src": {
   "slang": "frenemy"
  },
  "lang": "zh",
  "est": {
-  "words": 22,
-  "seconds": 11.7,
-  "wpm": 112
+  "words": 18,
+  "seconds": 11.0,
+  "wpm": 98
  },
  "publish": {
   "title": "“frenemy”是什么意思？",
   "keyword": "frenemy",
-  "value": "“frenemy” = 亦敌亦友的人. 例句: “She's my frenemy, always competing with me.”",
+  "value": "“frenemy” = 亦敌亦友的人. 例句: “She's my frenemy at school.”",
   "hashtags": [
    "#学英语",
    "#英语口语",
@@ -116,11 +120,11 @@
    "#lexkite"
   ],
   "link": "https://lexkite.com/app/#/phrases",
-  "script_words": 14,
+  "script_words": 12,
   "platforms": {
    "youtube": {
     "title": "“frenemy”是什么意思？",
-    "description": "“frenemy” = 亦敌亦友的人. 例句: “She's my frenemy, always competing with me.”\n\n“frenemy”是什么意思？\n“frenemy” = 亦敌亦友的人.\n例句: “She's my frenemy, always competing with me.” (她是我的\"frenemy\"，总是和我竞争。)\n在 Lexkite 免费学英语俚语。\n\nhttps://lexkite.com/app/#/phrases\n\n#学英语 #英语口语 #英语学习 #lexkite",
+    "description": "“frenemy” = 亦敌亦友的人. 例句: “She's my frenemy at school.”\n\n“frenemy”是什么意思？\n“frenemy” = 亦敌亦友的人.\n例句: “She's my frenemy at school.” (她是我在学校的“frenemy”。)\n在 Lexkite 免费学英语俚语。\n\nhttps://lexkite.com/app/#/phrases\n\n#学英语 #英语口语 #英语学习 #lexkite",
     "tags": [
      "frenemy",
      "learn english",
@@ -128,10 +132,10 @@
     ]
    },
    "facebook": {
-    "text": "“frenemy”是什么意思？\n“frenemy” = 亦敌亦友的人.\n例句: “She's my frenemy, always competing with me.” (她是我的\"frenemy\"，总是和我竞争。)\n在 Lexkite 免费学英语俚语。\n\nhttps://lexkite.com/app/#/phrases"
+    "text": "“frenemy”是什么意思？\n“frenemy” = 亦敌亦友的人.\n例句: “She's my frenemy at school.” (她是我在学校的“frenemy”。)\n在 Lexkite 免费学英语俚语。\n\nhttps://lexkite.com/app/#/phrases"
    },
    "instagram": {
-    "caption": "“frenemy”是什么意思？\n\n“frenemy” = 亦敌亦友的人. 例句: “She's my frenemy, always competing with me.”\n\nlexkite.com",
+    "caption": "“frenemy”是什么意思？\n\n“frenemy” = 亦敌亦友的人. 例句: “She's my frenemy at school.”\n\nlexkite.com",
     "hashtags": [
      "#学英语",
      "#英语口语",
@@ -140,10 +144,10 @@
     ]
    },
    "tiktok": {
-    "caption": "“frenemy”是什么意思？ “frenemy” = 亦敌亦友的人. 例句: “She's my frenemy, always competing with me.” #学英语 #英语口语 #英语学习"
+    "caption": "“frenemy”是什么意思？ “frenemy” = 亦敌亦友的人. 例句: “She's my frenemy at school.” #学英语 #英语口语 #英语学习"
    }
   },
-  "first_comment": "答案: “frenemy” = 亦敌亦友的人. “She's my frenemy, always competing with me.” 免费多练习: {link}",
+  "first_comment": "答案: “frenemy” = 亦敌亦友的人. “She's my frenemy at school.” 免费多练习: {link}",
   "lang": "zh"
  }
 }

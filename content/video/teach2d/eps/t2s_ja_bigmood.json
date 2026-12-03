@@ -11,7 +11,7 @@
  "lines": [
   {
    "id": "h",
-   "text": "Sleepy cat. Exactly my feelings!",
+   "text": "That sleepy cat is me!",
    "pause": 0.55,
    "speed": 1.4
   },
@@ -68,7 +68,7 @@
    "why": "It sounds careless and dismissive."
   },
   "l1": "あるある",
-  "l1_hook": "眠そうな猫。big moodだね。",
+  "l1_hook": "あの眠そうな猫、まさに \"big mood\" だね！",
   "l1_ex": "あの眠そうな猫はbig moodだ。",
   "right": "big mood",
   "native": {
@@ -92,7 +92,7 @@
  },
  "hook": {
   "line": "h",
-  "text": "Sleepy cat. Exactly my feelings!"
+  "text": "That sleepy cat is me!"
  },
  "src": {
   "slang": "big mood"

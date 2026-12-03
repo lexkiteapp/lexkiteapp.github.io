@@ -11,8 +11,8 @@
  "lines": [
   {
    "id": "h",
-   "text": "We smile, but we compete!",
-   "pause": 0.55,
+   "text": "We're friends, but we compete!",
+   "pause": 1.25,
    "speed": 1.4
   },
   {
@@ -22,12 +22,12 @@
   },
   {
    "id": "m",
-   "text": "A friend who is also a rival.",
+   "text": "A friend and a rival.",
    "pause": 0.2
   },
   {
    "id": "e",
-   "text": "She's my frenemy, always competing with me.",
+   "text": "She's my frenemy at school.",
    "pause": 2.4,
    "quiz": true
   },
@@ -38,13 +38,17 @@
   }
  ],
  "expr": "confused",
+ "pose": {
+  "clip": "thinking",
+  "after": "h"
+ },
  "data": {
   "key": "frenemy",
   "forms": [
    "frenemies"
   ],
   "ipa": "/ˈfrenəmi/",
-  "mean": "A friend who is also a rival.",
+  "mean": "A friend and a rival.",
   "define": "Someone who acts friendly but competes with you.",
   "vi": "Bạn mà như đối thủ",
   "reg": "casual",
@@ -54,7 +58,7 @@
   "theme": "drama",
   "example": {
    "ctx": "Talking about a classmate",
-   "text": "She's my frenemy, always competing with me."
+   "text": "She's my frenemy at school."
   },
   "variant": "misuse",
   "quiz": {
@@ -70,14 +74,14 @@
    "why": "It suggests you secretly dislike her."
   },
   "l1": "Frenemy",
-  "l1_hook": "Wir lächeln, aber wir sind 'frenemy'!",
-  "l1_ex": "Sie ist meine \"frenemy\", immer im Wettbewerb mit mir.",
+  "l1_hook": "Wir sind Freunde, aber wir konkurrieren – das ist ein frenemy.",
+  "l1_ex": "Sie ist meine \"frenemy\" in der Schule.",
   "right": "frenemy",
   "native": {
    "hook": "Was heißt “frenemy”?",
-   "tip": "“frenemy” = Frenemy. Beispiel: “She's my frenemy, always competing with me.”",
-   "caption": "Was heißt “frenemy”?\n“frenemy” = Frenemy.\nBeispiel: “She's my frenemy, always competing with me.” (Sie ist meine \"frenemy\", immer im Wettbewerb mit mir.)\nLerne englischen Slang kostenlos mit Lexkite.",
-   "comment": "Antwort: “frenemy” = Frenemy. “She's my frenemy, always competing with me.” Kostenlos weiterüben: {link}",
+   "tip": "“frenemy” = Frenemy. Beispiel: “She's my frenemy at school.”",
+   "caption": "Was heißt “frenemy”?\n“frenemy” = Frenemy.\nBeispiel: “She's my frenemy at school.” (Sie ist meine \"frenemy\" in der Schule.)\nLerne englischen Slang kostenlos mit Lexkite.",
+   "comment": "Antwort: “frenemy” = Frenemy. “She's my frenemy at school.” Kostenlos weiterüben: {link}",
    "hashtags": [
     "#englischlernen",
     "#englischtipps",
@@ -94,21 +98,21 @@
  },
  "hook": {
   "line": "h",
-  "text": "We smile, but we compete!"
+  "text": "We're friends, but we compete!"
  },
  "src": {
   "slang": "frenemy"
  },
  "lang": "de",
  "est": {
-  "words": 22,
-  "seconds": 11.7,
-  "wpm": 112
+  "words": 18,
+  "seconds": 11.0,
+  "wpm": 98
  },
  "publish": {
   "title": "Was heißt “frenemy”?",
   "keyword": "frenemy",
-  "value": "“frenemy” = Frenemy. Beispiel: “She's my frenemy, always competing with me.”",
+  "value": "“frenemy” = Frenemy. Beispiel: “She's my frenemy at school.”",
   "hashtags": [
    "#englischlernen",
    "#englischtipps",
@@ -116,11 +120,11 @@
    "#lexkite"
   ],
   "link": "https://lexkite.com/app/#/phrases",
-  "script_words": 14,
+  "script_words": 12,
   "platforms": {
    "youtube": {
     "title": "Was heißt “frenemy”?",
-    "description": "“frenemy” = Frenemy. Beispiel: “She's my frenemy, always competing with me.”\n\nWas heißt “frenemy”?\n“frenemy” = Frenemy.\nBeispiel: “She's my frenemy, always competing with me.” (Sie ist meine \"frenemy\", immer im Wettbewerb mit mir.)\nLerne englischen Slang kostenlos mit Lexkite.\n\nhttps://lexkite.com/app/#/phrases\n\n#englischlernen #englischtipps #sprachenlernen #lexkite",
+    "description": "“frenemy” = Frenemy. Beispiel: “She's my frenemy at school.”\n\nWas heißt “frenemy”?\n“frenemy” = Frenemy.\nBeispiel: “She's my frenemy at school.” (Sie ist meine \"frenemy\" in der Schule.)\nLerne englischen Slang kostenlos mit Lexkite.\n\nhttps://lexkite.com/app/#/phrases\n\n#englischlernen #englischtipps #sprachenlernen #lexkite",
     "tags": [
      "frenemy",
      "learn english",
@@ -128,10 +132,10 @@
     ]
    },
    "facebook": {
-    "text": "Was heißt “frenemy”?\n“frenemy” = Frenemy.\nBeispiel: “She's my frenemy, always competing with me.” (Sie ist meine \"frenemy\", immer im Wettbewerb mit mir.)\nLerne englischen Slang kostenlos mit Lexkite.\n\nhttps://lexkite.com/app/#/phrases"
+    "text": "Was heißt “frenemy”?\n“frenemy” = Frenemy.\nBeispiel: “She's my frenemy at school.” (Sie ist meine \"frenemy\" in der Schule.)\nLerne englischen Slang kostenlos mit Lexkite.\n\nhttps://lexkite.com/app/#/phrases"
    },
    "instagram": {
-    "caption": "Was heißt “frenemy”?\n\n“frenemy” = Frenemy. Beispiel: “She's my frenemy, always competing with me.”\n\nlexkite.com",
+    "caption": "Was heißt “frenemy”?\n\n“frenemy” = Frenemy. Beispiel: “She's my frenemy at school.”\n\nlexkite.com",
     "hashtags": [
      "#englischlernen",
      "#englischtipps",
@@ -140,10 +144,10 @@
     ]
    },
    "tiktok": {
-    "caption": "Was heißt “frenemy”? “frenemy” = Frenemy. Beispiel: “She's my frenemy, always competing with me.” #englischlernen #englischtipps #sprachenlernen"
+    "caption": "Was heißt “frenemy”? “frenemy” = Frenemy. Beispiel: “She's my frenemy at school.” #englischlernen #englischtipps #sprachenlernen"
    }
   },
-  "first_comment": "Antwort: “frenemy” = Frenemy. “She's my frenemy, always competing with me.” Kostenlos weiterüben: {link}",
+  "first_comment": "Antwort: “frenemy” = Frenemy. “She's my frenemy at school.” Kostenlos weiterüben: {link}",
   "lang": "de"
  }
 }

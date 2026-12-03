@@ -11,7 +11,7 @@
  "lines": [
   {
    "id": "h",
-   "text": "Party ended at eight. Seriously?",
+   "text": "The party ended at eight?",
    "pause": 0.55,
    "speed": 1.4
   },
@@ -68,7 +68,7 @@
    "why": "It sounds hurtful."
   },
   "l1": "बेकार",
-  "l1_hook": "पार्टी आठ बजे खत्म हो गई। सच में?",
+  "l1_hook": "पार्टी आठ बजे खत्म हो गई? lame!",
   "l1_ex": "वो पार्टी थोड़ी \"lame\" थी।",
   "right": "lame",
   "native": {
@@ -92,7 +92,7 @@
  },
  "hook": {
   "line": "h",
-  "text": "Party ended at eight. Seriously?"
+  "text": "The party ended at eight?"
  },
  "src": {
   "slang": "lame"

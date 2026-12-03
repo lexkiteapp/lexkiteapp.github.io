@@ -11,9 +11,8 @@
  "lines": [
   {
    "id": "h",
-   "text": "You forgot your homework again?",
-   "pause": 0.55,
-   "speed": 1.4
+   "text": "No homework done again?!",
+   "pause": 0.55
   },
   {
    "id": "k",
@@ -70,7 +69,7 @@
    "why": "It sounds disrespectful."
   },
   "l1": "Trời ơi, thiệt hả bro",
-  "l1_hook": "Bạn lại quên bài tập nữa hả?",
+  "l1_hook": "Lại chưa làm bài tập hả?!",
   "l1_ex": "Bruh, bạn lại quên bài tập nữa hả?",
   "right": "bruh",
   "native": {
@@ -94,16 +93,16 @@
  },
  "hook": {
   "line": "h",
-  "text": "You forgot your homework again?"
+  "text": "No homework done again?!"
  },
  "src": {
   "slang": "bruh"
  },
  "lang": "vi",
  "est": {
-  "words": 18,
-  "seconds": 10.3,
-  "wpm": 105
+  "words": 17,
+  "seconds": 10.0,
+  "wpm": 102
  },
  "publish": {
   "title": "“bruh” nghĩa là gì?",
@@ -116,7 +115,7 @@
    "#lexkite"
   ],
   "link": "https://lexkite.com/app/#/phrases",
-  "script_words": 11,
+  "script_words": 10,
   "platforms": {
    "youtube": {
     "title": "“bruh” nghĩa là gì?",

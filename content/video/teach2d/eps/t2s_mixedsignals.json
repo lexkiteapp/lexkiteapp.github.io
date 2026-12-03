@@ -11,8 +11,8 @@
  "lines": [
   {
    "id": "h",
-   "text": "He likes me? He ignores me?",
-   "pause": 0.55,
+   "text": "Does he like me or not?",
+   "pause": 1.25,
    "speed": 1.4
   },
   {
@@ -22,12 +22,12 @@
   },
   {
    "id": "m",
-   "text": "Confusing messages from someone.",
+   "text": "Confusing messages.",
    "pause": 0.2
   },
   {
    "id": "e",
-   "text": "He sends mixed signals about the trip.",
+   "text": "He sends me mixed signals.",
    "pause": 2.4,
    "quiz": true
   },
@@ -38,11 +38,15 @@
   }
  ],
  "expr": "confused",
+ "pose": {
+  "clip": "thinking",
+  "after": "h"
+ },
  "data": {
   "key": "mixed signals",
   "forms": [],
   "ipa": "/ˈmɪkst ˈsɪɡnəlz/",
-  "mean": "Confusing messages from someone.",
+  "mean": "Confusing messages.",
   "define": "When someone's words and actions don't match.",
   "vi": "Tín hiệu lẫn lộn",
   "reg": "casual",
@@ -52,7 +56,7 @@
   "theme": "friends",
   "example": {
    "ctx": "Talking about a friend",
-   "text": "He sends mixed signals about the trip."
+   "text": "He sends me mixed signals."
   },
   "variant": "misuse",
   "quiz": {
@@ -76,20 +80,20 @@
  },
  "hook": {
   "line": "h",
-  "text": "He likes me? He ignores me?"
+  "text": "Does he like me or not?"
  },
  "src": {
   "slang": "mixed signals"
  },
  "est": {
-  "words": 21,
-  "seconds": 11.4,
-  "wpm": 111
+  "words": 17,
+  "seconds": 10.7,
+  "wpm": 96
  },
  "publish": {
   "title": "What does \"mixed signals\" mean?",
   "keyword": "mixed signals",
-  "value": "Mixed signals = Confusing messages from someone. Example: \"He sends mixed signals about the trip.\" (casual English).",
+  "value": "Mixed signals = Confusing messages. Example: \"He sends me mixed signals.\" (casual English).",
   "hashtags": [
    "#englishslang",
    "#learnenglish",
@@ -98,11 +102,11 @@
    "#englishtips"
   ],
   "link": "https://lexkite.com/app/#/phrases",
-  "script_words": 13,
+  "script_words": 11,
   "platforms": {
    "youtube": {
     "title": "What does \"mixed signals\" mean?",
-    "description": "Mixed signals = Confusing messages from someone. Example: \"He sends mixed signals about the trip.\" (casual English).\n\nLearn real slang free, free: https://lexkite.com/app/#/phrases\n\nSeries: Slang Card · Teacher: Carlos\n\n#englishslang #learnenglish #slang #speakenglish #englishtips",
+    "description": "Mixed signals = Confusing messages. Example: \"He sends me mixed signals.\" (casual English).\n\nLearn real slang free, free: https://lexkite.com/app/#/phrases\n\nSeries: Slang Card · Teacher: Carlos\n\n#englishslang #learnenglish #slang #speakenglish #englishtips",
     "tags": [
      "mixed signals",
      "Slang Card",
@@ -111,10 +115,10 @@
     ]
    },
    "facebook": {
-    "text": "What does \"mixed signals\" mean?\n\nMixed signals = Confusing messages from someone. Example: \"He sends mixed signals about the trip.\" (casual English).\n\nLearn real slang free, free: https://lexkite.com/app/#/phrases"
+    "text": "What does \"mixed signals\" mean?\n\nMixed signals = Confusing messages. Example: \"He sends me mixed signals.\" (casual English).\n\nLearn real slang free, free: https://lexkite.com/app/#/phrases"
    },
    "instagram": {
-    "caption": "What does \"mixed signals\" mean?\n\nMixed signals = Confusing messages from someone. Example: \"He sends mixed signals about the trip.\" (casual English).\n\nLearn real slang free: link in bio.",
+    "caption": "What does \"mixed signals\" mean?\n\nMixed signals = Confusing messages. Example: \"He sends me mixed signals.\" (casual English).\n\nLearn real slang free: link in bio.",
     "hashtags": [
      "#englishslang",
      "#learnenglish",
@@ -127,6 +131,6 @@
     "caption": "What does \"mixed signals\" mean? #englishslang #learnenglish #slang"
    }
   },
-  "first_comment": "Don't call clear instructions 'mixed signals'. It means unclear, confusing behavior. Real example: \"He sends mixed signals about the trip.\" More real English slang, free: {link}"
+  "first_comment": "Don't call clear instructions 'mixed signals'. It means unclear, confusing behavior. Real example: \"He sends me mixed signals.\" More real English slang, free: {link}"
  }
 }

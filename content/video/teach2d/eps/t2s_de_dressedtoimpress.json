@@ -12,7 +12,7 @@
   {
    "id": "h",
    "text": "Interview day. Suit and tie!",
-   "pause": 0.55,
+   "pause": 1.25,
    "speed": 1.4
   },
   {
@@ -27,7 +27,7 @@
   },
   {
    "id": "e",
-   "text": "He's dressed to impress for the interview.",
+   "text": "He came dressed to impress.",
    "pause": 2.2,
    "quiz": true
   },
@@ -38,6 +38,10 @@
   }
  ],
  "expr": "proud",
+ "pose": {
+  "clip": "thumbs_up",
+  "after": "h"
+ },
  "data": {
   "key": "dressed to impress",
   "forms": [
@@ -54,7 +58,7 @@
   "theme": "fashion",
   "example": {
    "ctx": "Before a big event",
-   "text": "He's dressed to impress for the interview."
+   "text": "He came dressed to impress."
   },
   "variant": "quiz",
   "quiz": {
@@ -71,13 +75,13 @@
   },
   "l1": "gut gekleidet, um zu beeindrucken",
   "l1_hook": "Interview‑Tag. Anzug und Krawatte – „dressed to impress“.",
-  "l1_ex": "Er ist für das Vorstellungsgespräch „dressed to impress“ gekleidet.",
+  "l1_ex": "Er kam \"dressed to impress\".",
   "right": "dressed to impress",
   "native": {
    "hook": "Was heißt “dressed to impress”?",
-   "tip": "“dressed to impress” = gut gekleidet, um zu beeindrucken. Beispiel: “He's dressed to impress for the interview.”",
-   "caption": "Was heißt “dressed to impress”?\n“dressed to impress” = gut gekleidet, um zu beeindrucken.\nBeispiel: “He's dressed to impress for the interview.” (Er ist für das Vorstellungsgespräch „dressed to impress“ gekleidet.)\nLerne englischen Slang kostenlos mit Lexkite.",
-   "comment": "Antwort: “dressed to impress” = gut gekleidet, um zu beeindrucken. “He's dressed to impress for the interview.” Kostenlos weiterüben: {link}",
+   "tip": "“dressed to impress” = gut gekleidet, um zu beeindrucken. Beispiel: “He came dressed to impress.”",
+   "caption": "Was heißt “dressed to impress”?\n“dressed to impress” = gut gekleidet, um zu beeindrucken.\nBeispiel: “He came dressed to impress.” (Er kam \"dressed to impress\".)\nLerne englischen Slang kostenlos mit Lexkite.",
+   "comment": "Antwort: “dressed to impress” = gut gekleidet, um zu beeindrucken. “He came dressed to impress.” Kostenlos weiterüben: {link}",
    "hashtags": [
     "#englischlernen",
     "#englischtipps",
@@ -101,14 +105,14 @@
  },
  "lang": "de",
  "est": {
-  "words": 21,
+  "words": 19,
   "seconds": 11.2,
-  "wpm": 113
+  "wpm": 102
  },
  "publish": {
   "title": "Was heißt “dressed to impress”?",
   "keyword": "dressed to impress",
-  "value": "“dressed to impress” = gut gekleidet, um zu beeindrucken. Beispiel: “He's dressed to impress for the interview.”",
+  "value": "“dressed to impress” = gut gekleidet, um zu beeindrucken. Beispiel: “He came dressed to impress.”",
   "hashtags": [
    "#englischlernen",
    "#englischtipps",
@@ -120,7 +124,7 @@
   "platforms": {
    "youtube": {
     "title": "Was heißt “dressed to impress”?",
-    "description": "“dressed to impress” = gut gekleidet, um zu beeindrucken. Beispiel: “He's dressed to impress for the interview.”\n\nWas heißt “dressed to impress”?\n“dressed to impress” = gut gekleidet, um zu beeindrucken.\nBeispiel: “He's dressed to impress for the interview.” (Er ist für das Vorstellungsgespräch „dressed to impress“ gekleidet.)\nLerne englischen Slang kostenlos mit Lexkite.\n\nhttps://lexkite.com/app/#/phrases\n\n#englischlernen #englischtipps #sprachenlernen #lexkite",
+    "description": "“dressed to impress” = gut gekleidet, um zu beeindrucken. Beispiel: “He came dressed to impress.”\n\nWas heißt “dressed to impress”?\n“dressed to impress” = gut gekleidet, um zu beeindrucken.\nBeispiel: “He came dressed to impress.” (Er kam \"dressed to impress\".)\nLerne englischen Slang kostenlos mit Lexkite.\n\nhttps://lexkite.com/app/#/phrases\n\n#englischlernen #englischtipps #sprachenlernen #lexkite",
     "tags": [
      "dressed to impress",
      "learn english",
@@ -128,10 +132,10 @@
     ]
    },
    "facebook": {
-    "text": "Was heißt “dressed to impress”?\n“dressed to impress” = gut gekleidet, um zu beeindrucken.\nBeispiel: “He's dressed to impress for the interview.” (Er ist für das Vorstellungsgespräch „dressed to impress“ gekleidet.)\nLerne englischen Slang kostenlos mit Lexkite.\n\nhttps://lexkite.com/app/#/phrases"
+    "text": "Was heißt “dressed to impress”?\n“dressed to impress” = gut gekleidet, um zu beeindrucken.\nBeispiel: “He came dressed to impress.” (Er kam \"dressed to impress\".)\nLerne englischen Slang kostenlos mit Lexkite.\n\nhttps://lexkite.com/app/#/phrases"
    },
    "instagram": {
-    "caption": "Was heißt “dressed to impress”?\n\n“dressed to impress” = gut gekleidet, um zu beeindrucken. Beispiel: “He's dressed to impress for the interview.”\n\nlexkite.com",
+    "caption": "Was heißt “dressed to impress”?\n\n“dressed to impress” = gut gekleidet, um zu beeindrucken. Beispiel: “He came dressed to impress.”\n\nlexkite.com",
     "hashtags": [
      "#englischlernen",
      "#englischtipps",
@@ -143,7 +147,7 @@
     "caption": "Was heißt “dressed to impress”? “dressed to impress” = gut gekleidet, um zu beeindrucken. Beispiel: “H… #englischlernen #englischtipps #sprachenlernen"
    }
   },
-  "first_comment": "Antwort: “dressed to impress” = gut gekleidet, um zu beeindrucken. “He's dressed to impress for the interview.” Kostenlos weiterüben: {link}",
+  "first_comment": "Antwort: “dressed to impress” = gut gekleidet, um zu beeindrucken. “He came dressed to impress.” Kostenlos weiterüben: {link}",
   "lang": "de"
  }
 }

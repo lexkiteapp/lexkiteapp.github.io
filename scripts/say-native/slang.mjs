@@ -16,7 +16,9 @@ export const ENUM = {
   // expression set = TeacherRig.EXPR (web/js/teacher-rig.js, one source with the app + video rig): one strong face per card (docs/CHARACTERS.md "Biểu cảm mạnh")
   expr: Object.keys(createRequire(import.meta.url)('../../web/js/teacher-rig.js').EXPR),
 };
-export const MIN_ITEMS = 300, SPOKEN_MAX = 20;
+export const MIN_ITEMS = 300, SPOKEN_MAX = 20, HOOK_SYL = 8, SPOKEN_SYL = 28;   // syllables: the voice is capped at 4.6-5 syl/s (teach2d pace.py), so a longer card misses 'spoken by 2.2 s' / 13 s whatever its word count
+export const syl = s => String(s).split(/\s+/).map(w => w.toLowerCase().replace(/[^a-z0-9']/g, '')).filter(Boolean)
+  .reduce((n, w) => n + Math.max(1, (w.replace(/(?<=[^aeiou])e$/, '').match(/[aeiouy]+/g) || []).length), 0);   // = pace.py syl()
 export const slug = s => s.toLowerCase().replace(/[’']/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const W = s => (String(s).match(/[A-Za-z0-9'’-]+/g) || []);
 const VI = /[ăâđêôơưàáạảãằắặẳẵầấậẩẫèéẹẻẽềếệểễìíịỉĩòóọỏõồốộổỗờớợởỡùúụủũừứựửữỳýỵỷỹ]/i;
@@ -58,6 +60,9 @@ export async function check(B = load(), lex = null) {
       if (W(ex.text).length > 14) e(`example <= 14 words: ${ex.text}`);
       if (W(ex.ctx).length > 10) e(`example ctx <= 10 words`);
       const spoken = W(it.hook).length + W(k).length + W(it.mean).length + W(ex.text).length;   // the 7-12 s clip speaks hook + key + mean + example (≤ 150 wpm with the silences)
+      if (syl(it.hook) > HOOK_SYL) e(`hook <= ${HOOK_SYL} syllables: ${it.hook}`);
+      const sy = syl(it.hook) + syl(k) + syl(it.mean) + syl(ex.text);
+      if (sy > SPOKEN_SYL) e(`clip budget: hook + key + mean + example = ${sy} syllables > ${SPOKEN_SYL}`);
       if (spoken > SPOKEN_MAX) e(`clip budget: hook + key + mean + example = ${spoken} words > ${SPOKEN_MAX}`);
     }
     if (it.vi_hook != null && (!VI.test(it.vi_hook) || it.vi_hook.length > 60 || !/[?!…]$/.test(it.vi_hook))) e(`vi_hook: Vietnamese, <= 60 chars, ends ?/!: ${it.vi_hook}`);   // Vietnamese page lines (hand)

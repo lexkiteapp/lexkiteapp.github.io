@@ -11,9 +11,8 @@
  "lines": [
   {
    "id": "h",
-   "text": "She reviews every restaurant in town!",
-   "pause": 0.55,
-   "speed": 1.4
+   "text": "She knows every café!",
+   "pause": 1.25
   },
   {
    "id": "k",
@@ -22,12 +21,12 @@
   },
   {
    "id": "m",
-   "text": "A person who loves good food.",
+   "text": "A person who loves food.",
    "pause": 0.2
   },
   {
    "id": "e",
-   "text": "My sister is a total foodie.",
+   "text": "My sister is a foodie.",
    "pause": 2.4,
    "quiz": true
   },
@@ -38,11 +37,15 @@
   }
  ],
  "expr": "love",
+ "pose": {
+  "clip": "clap",
+  "after": "h"
+ },
  "data": {
   "key": "foodie",
   "forms": [],
   "ipa": "/ˈfuːdi/",
-  "mean": "A person who loves good food.",
+  "mean": "A person who loves food.",
   "define": "Someone who enjoys trying and talking about food.",
   "vi": "Người mê ẩm thực",
   "reg": "casual",
@@ -52,7 +55,7 @@
   "theme": "food",
   "example": {
    "ctx": "Talking about a new spot",
-   "text": "My sister is a total foodie."
+   "text": "My sister is a foodie."
   },
   "variant": "misuse",
   "quiz": {
@@ -68,14 +71,14 @@
    "why": "A chef cooks; a foodie loves eating."
   },
   "l1": "foodie",
-  "l1_hook": "Ela faz resenha de todos os restaurantes da cidade!",
-  "l1_ex": "Minha irmã é uma total \"foodie\".",
+  "l1_hook": "Ela conhece todos os cafés, foodie.",
+  "l1_ex": "Minha irmã é uma foodie.",
   "right": "foodie",
   "native": {
    "hook": "O que significa “foodie”?",
-   "tip": "“foodie” = foodie. Exemplo: “My sister is a total foodie.”",
-   "caption": "O que significa “foodie”?\n“foodie” = foodie.\nExemplo: “My sister is a total foodie.” (Minha irmã é uma total \"foodie\".)\nAprenda gírias em inglês de graça no Lexkite.",
-   "comment": "Resposta: “foodie” = foodie. “My sister is a total foodie.” Pratique mais de graça: {link}",
+   "tip": "“foodie” = foodie. Exemplo: “My sister is a foodie.”",
+   "caption": "O que significa “foodie”?\n“foodie” = foodie.\nExemplo: “My sister is a foodie.” (Minha irmã é uma foodie.)\nAprenda gírias em inglês de graça no Lexkite.",
+   "comment": "Resposta: “foodie” = foodie. “My sister is a foodie.” Pratique mais de graça: {link}",
    "hashtags": [
     "#aprenderingles",
     "#inglesfacil",
@@ -92,21 +95,21 @@
  },
  "hook": {
   "line": "h",
-  "text": "She reviews every restaurant in town!"
+  "text": "She knows every café!"
  },
  "src": {
   "slang": "foodie"
  },
  "lang": "pt",
  "est": {
-  "words": 21,
-  "seconds": 11.4,
-  "wpm": 111
+  "words": 17,
+  "seconds": 10.7,
+  "wpm": 96
  },
  "publish": {
   "title": "O que significa “foodie”?",
   "keyword": "foodie",
-  "value": "“foodie” = foodie. Exemplo: “My sister is a total foodie.”",
+  "value": "“foodie” = foodie. Exemplo: “My sister is a foodie.”",
   "hashtags": [
    "#aprenderingles",
    "#inglesfacil",
@@ -114,11 +117,11 @@
    "#lexkite"
   ],
   "link": "https://lexkite.com/app/#/phrases",
-  "script_words": 14,
+  "script_words": 11,
   "platforms": {
    "youtube": {
     "title": "O que significa “foodie”?",
-    "description": "“foodie” = foodie. Exemplo: “My sister is a total foodie.”\n\nO que significa “foodie”?\n“foodie” = foodie.\nExemplo: “My sister is a total foodie.” (Minha irmã é uma total \"foodie\".)\nAprenda gírias em inglês de graça no Lexkite.\n\nhttps://lexkite.com/app/#/phrases\n\n#aprenderingles #inglesfacil #inglesonline #lexkite",
+    "description": "“foodie” = foodie. Exemplo: “My sister is a foodie.”\n\nO que significa “foodie”?\n“foodie” = foodie.\nExemplo: “My sister is a foodie.” (Minha irmã é uma foodie.)\nAprenda gírias em inglês de graça no Lexkite.\n\nhttps://lexkite.com/app/#/phrases\n\n#aprenderingles #inglesfacil #inglesonline #lexkite",
     "tags": [
      "foodie",
      "learn english",
@@ -126,10 +129,10 @@
     ]
    },
    "facebook": {
-    "text": "O que significa “foodie”?\n“foodie” = foodie.\nExemplo: “My sister is a total foodie.” (Minha irmã é uma total \"foodie\".)\nAprenda gírias em inglês de graça no Lexkite.\n\nhttps://lexkite.com/app/#/phrases"
+    "text": "O que significa “foodie”?\n“foodie” = foodie.\nExemplo: “My sister is a foodie.” (Minha irmã é uma foodie.)\nAprenda gírias em inglês de graça no Lexkite.\n\nhttps://lexkite.com/app/#/phrases"
    },
    "instagram": {
-    "caption": "O que significa “foodie”?\n\n“foodie” = foodie. Exemplo: “My sister is a total foodie.”\n\nlexkite.com",
+    "caption": "O que significa “foodie”?\n\n“foodie” = foodie. Exemplo: “My sister is a foodie.”\n\nlexkite.com",
     "hashtags": [
      "#aprenderingles",
      "#inglesfacil",
@@ -138,10 +141,10 @@
     ]
    },
    "tiktok": {
-    "caption": "O que significa “foodie”? “foodie” = foodie. Exemplo: “My sister is a total foodie.” #aprenderingles #inglesfacil #inglesonline"
+    "caption": "O que significa “foodie”? “foodie” = foodie. Exemplo: “My sister is a foodie.” #aprenderingles #inglesfacil #inglesonline"
    }
   },
-  "first_comment": "Resposta: “foodie” = foodie. “My sister is a total foodie.” Pratique mais de graça: {link}",
+  "first_comment": "Resposta: “foodie” = foodie. “My sister is a foodie.” Pratique mais de graça: {link}",
   "lang": "pt"
  }
 }

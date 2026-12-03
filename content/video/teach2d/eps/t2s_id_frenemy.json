@@ -11,8 +11,8 @@
  "lines": [
   {
    "id": "h",
-   "text": "We smile, but we compete!",
-   "pause": 0.55,
+   "text": "We're friends, but we compete!",
+   "pause": 1.25,
    "speed": 1.4
   },
   {
@@ -22,12 +22,12 @@
   },
   {
    "id": "m",
-   "text": "A friend who is also a rival.",
+   "text": "A friend and a rival.",
    "pause": 0.2
   },
   {
    "id": "e",
-   "text": "She's my frenemy, always competing with me.",
+   "text": "She's my frenemy at school.",
    "pause": 2.4,
    "quiz": true
   },
@@ -38,13 +38,17 @@
   }
  ],
  "expr": "confused",
+ "pose": {
+  "clip": "thinking",
+  "after": "h"
+ },
  "data": {
   "key": "frenemy",
   "forms": [
    "frenemies"
   ],
   "ipa": "/ˈfrenəmi/",
-  "mean": "A friend who is also a rival.",
+  "mean": "A friend and a rival.",
   "define": "Someone who acts friendly but competes with you.",
   "vi": "Bạn mà như đối thủ",
   "reg": "casual",
@@ -54,7 +58,7 @@
   "theme": "drama",
   "example": {
    "ctx": "Talking about a classmate",
-   "text": "She's my frenemy, always competing with me."
+   "text": "She's my frenemy at school."
   },
   "variant": "misuse",
   "quiz": {
@@ -70,14 +74,14 @@
    "why": "It suggests you secretly dislike her."
   },
   "l1": "teman tapi musuh",
-  "l1_hook": "Kita tersenyum, tapi bersaing! \"Frenemy\".",
-  "l1_ex": "Dia adalah \"frenemy\" ku, selalu bersaing denganku.",
+  "l1_hook": "Kami teman, tapi kami bersaing! \"frenemy\"",
+  "l1_ex": "Dia adalah \"frenemy\" saya di sekolah.",
   "right": "frenemy",
   "native": {
    "hook": "Apa arti “frenemy”?",
-   "tip": "“frenemy” = teman tapi musuh. Contoh: “She's my frenemy, always competing with me.”",
-   "caption": "Apa arti “frenemy”?\n“frenemy” = teman tapi musuh.\nContoh: “She's my frenemy, always competing with me.” (Dia adalah \"frenemy\" ku, selalu bersaing denganku.)\nBelajar slang bahasa Inggris gratis di Lexkite.",
-   "comment": "Jawaban: “frenemy” = teman tapi musuh. “She's my frenemy, always competing with me.” Latihan lagi gratis: {link}",
+   "tip": "“frenemy” = teman tapi musuh. Contoh: “She's my frenemy at school.”",
+   "caption": "Apa arti “frenemy”?\n“frenemy” = teman tapi musuh.\nContoh: “She's my frenemy at school.” (Dia adalah \"frenemy\" saya di sekolah.)\nBelajar slang bahasa Inggris gratis di Lexkite.",
+   "comment": "Jawaban: “frenemy” = teman tapi musuh. “She's my frenemy at school.” Latihan lagi gratis: {link}",
    "hashtags": [
     "#belajarbahasainggris",
     "#bahasainggris",
@@ -94,21 +98,21 @@
  },
  "hook": {
   "line": "h",
-  "text": "We smile, but we compete!"
+  "text": "We're friends, but we compete!"
  },
  "src": {
   "slang": "frenemy"
  },
  "lang": "id",
  "est": {
-  "words": 22,
-  "seconds": 11.7,
-  "wpm": 112
+  "words": 18,
+  "seconds": 11.0,
+  "wpm": 98
  },
  "publish": {
   "title": "Apa arti “frenemy”?",
   "keyword": "frenemy",
-  "value": "“frenemy” = teman tapi musuh. Contoh: “She's my frenemy, always competing with me.”",
+  "value": "“frenemy” = teman tapi musuh. Contoh: “She's my frenemy at school.”",
   "hashtags": [
    "#belajarbahasainggris",
    "#bahasainggris",
@@ -116,11 +120,11 @@
    "#lexkite"
   ],
   "link": "https://lexkite.com/app/#/phrases",
-  "script_words": 14,
+  "script_words": 12,
   "platforms": {
    "youtube": {
     "title": "Apa arti “frenemy”?",
-    "description": "“frenemy” = teman tapi musuh. Contoh: “She's my frenemy, always competing with me.”\n\nApa arti “frenemy”?\n“frenemy” = teman tapi musuh.\nContoh: “She's my frenemy, always competing with me.” (Dia adalah \"frenemy\" ku, selalu bersaing denganku.)\nBelajar slang bahasa Inggris gratis di Lexkite.\n\nhttps://lexkite.com/app/#/phrases\n\n#belajarbahasainggris #bahasainggris #kosakata #lexkite",
+    "description": "“frenemy” = teman tapi musuh. Contoh: “She's my frenemy at school.”\n\nApa arti “frenemy”?\n“frenemy” = teman tapi musuh.\nContoh: “She's my frenemy at school.” (Dia adalah \"frenemy\" saya di sekolah.)\nBelajar slang bahasa Inggris gratis di Lexkite.\n\nhttps://lexkite.com/app/#/phrases\n\n#belajarbahasainggris #bahasainggris #kosakata #lexkite",
     "tags": [
      "frenemy",
      "learn english",
@@ -128,10 +132,10 @@
     ]
    },
    "facebook": {
-    "text": "Apa arti “frenemy”?\n“frenemy” = teman tapi musuh.\nContoh: “She's my frenemy, always competing with me.” (Dia adalah \"frenemy\" ku, selalu bersaing denganku.)\nBelajar slang bahasa Inggris gratis di Lexkite.\n\nhttps://lexkite.com/app/#/phrases"
+    "text": "Apa arti “frenemy”?\n“frenemy” = teman tapi musuh.\nContoh: “She's my frenemy at school.” (Dia adalah \"frenemy\" saya di sekolah.)\nBelajar slang bahasa Inggris gratis di Lexkite.\n\nhttps://lexkite.com/app/#/phrases"
    },
    "instagram": {
-    "caption": "Apa arti “frenemy”?\n\n“frenemy” = teman tapi musuh. Contoh: “She's my frenemy, always competing with me.”\n\nlexkite.com",
+    "caption": "Apa arti “frenemy”?\n\n“frenemy” = teman tapi musuh. Contoh: “She's my frenemy at school.”\n\nlexkite.com",
     "hashtags": [
      "#belajarbahasainggris",
      "#bahasainggris",
@@ -140,10 +144,10 @@
     ]
    },
    "tiktok": {
-    "caption": "Apa arti “frenemy”? “frenemy” = teman tapi musuh. Contoh: “She's my frenemy, always competing with me.” #belajarbahasainggris #bahasainggris #kosakata"
+    "caption": "Apa arti “frenemy”? “frenemy” = teman tapi musuh. Contoh: “She's my frenemy at school.” #belajarbahasainggris #bahasainggris #kosakata"
    }
   },
-  "first_comment": "Jawaban: “frenemy” = teman tapi musuh. “She's my frenemy, always competing with me.” Latihan lagi gratis: {link}",
+  "first_comment": "Jawaban: “frenemy” = teman tapi musuh. “She's my frenemy at school.” Latihan lagi gratis: {link}",
   "lang": "id"
  }
 }

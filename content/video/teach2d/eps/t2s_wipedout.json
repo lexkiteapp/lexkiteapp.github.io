@@ -11,9 +11,8 @@
  "lines": [
   {
    "id": "h",
-   "text": "Movie tonight? I can't move!",
-   "pause": 0.55,
-   "speed": 1.4
+   "text": "Movie night? Too tired!",
+   "pause": 1.25
   },
   {
    "id": "k",
@@ -22,12 +21,12 @@
   },
   {
    "id": "m",
-   "text": "Completely out of energy.",
+   "text": "Totally out of energy.",
    "pause": 0.2
   },
   {
    "id": "e",
-   "text": "I'm wiped out, so no movie tonight.",
+   "text": "I'm wiped out tonight.",
    "pause": 2.4,
    "quiz": true
   },
@@ -38,13 +37,17 @@
   }
  ],
  "expr": "sad",
+ "pose": {
+  "clip": "empathy",
+  "after": "h"
+ },
  "data": {
   "key": "wiped out",
   "forms": [
    "wipe out"
   ],
   "ipa": "/ˈwaɪpt ˈaʊt/",
-  "mean": "Completely out of energy.",
+  "mean": "Totally out of energy.",
   "define": "Used when you feel totally exhausted.",
   "vi": "Kiệt sức hoàn toàn",
   "reg": "casual",
@@ -54,7 +57,7 @@
   "theme": "tired-busy",
   "example": {
    "ctx": "After a busy day",
-   "text": "I'm wiped out, so no movie tonight."
+   "text": "I'm wiped out tonight."
   },
   "variant": "misuse",
   "quiz": {
@@ -78,20 +81,20 @@
  },
  "hook": {
   "line": "h",
-  "text": "Movie tonight? I can't move!"
+  "text": "Movie night? Too tired!"
  },
  "src": {
   "slang": "wiped out"
  },
  "est": {
-  "words": 20,
-  "seconds": 11.0,
-  "wpm": 109
+  "words": 16,
+  "seconds": 10.3,
+  "wpm": 93
  },
  "publish": {
   "title": "What does \"wiped out\" mean?",
   "keyword": "wiped out",
-  "value": "Wiped out = Completely out of energy. Example: \"I'm wiped out, so no movie tonight.\" (casual English, US).",
+  "value": "Wiped out = Totally out of energy. Example: \"I'm wiped out tonight.\" (casual English, US).",
   "hashtags": [
    "#englishslang",
    "#learnenglish",
@@ -100,11 +103,11 @@
    "#englishtips"
   ],
   "link": "https://lexkite.com/app/#/phrases",
-  "script_words": 12,
+  "script_words": 11,
   "platforms": {
    "youtube": {
     "title": "What does \"wiped out\" mean?",
-    "description": "Wiped out = Completely out of energy. Example: \"I'm wiped out, so no movie tonight.\" (casual English, US).\n\nLearn real slang free, free: https://lexkite.com/app/#/phrases\n\nSeries: Slang Card · Teacher: Ama\n\n#englishslang #learnenglish #slang #speakenglish #englishtips",
+    "description": "Wiped out = Totally out of energy. Example: \"I'm wiped out tonight.\" (casual English, US).\n\nLearn real slang free, free: https://lexkite.com/app/#/phrases\n\nSeries: Slang Card · Teacher: Ama\n\n#englishslang #learnenglish #slang #speakenglish #englishtips",
     "tags": [
      "wiped out",
      "Slang Card",
@@ -113,10 +116,10 @@
     ]
    },
    "facebook": {
-    "text": "What does \"wiped out\" mean?\n\nWiped out = Completely out of energy. Example: \"I'm wiped out, so no movie tonight.\" (casual English, US).\n\nLearn real slang free, free: https://lexkite.com/app/#/phrases"
+    "text": "What does \"wiped out\" mean?\n\nWiped out = Totally out of energy. Example: \"I'm wiped out tonight.\" (casual English, US).\n\nLearn real slang free, free: https://lexkite.com/app/#/phrases"
    },
    "instagram": {
-    "caption": "What does \"wiped out\" mean?\n\nWiped out = Completely out of energy. Example: \"I'm wiped out, so no movie tonight.\" (casual English, US).\n\nLearn real slang free: link in bio.",
+    "caption": "What does \"wiped out\" mean?\n\nWiped out = Totally out of energy. Example: \"I'm wiped out tonight.\" (casual English, US).\n\nLearn real slang free: link in bio.",
     "hashtags": [
      "#englishslang",
      "#learnenglish",
@@ -129,6 +132,6 @@
     "caption": "What does \"wiped out\" mean? #englishslang #learnenglish #slang"
    }
   },
-  "first_comment": "Don't say 'wiped out' about cleaning a table. It means completely tired. Real example: \"I'm wiped out, so no movie tonight.\" More real English slang, free: {link}"
+  "first_comment": "Don't say 'wiped out' about cleaning a table. It means completely tired. Real example: \"I'm wiped out tonight.\" More real English slang, free: {link}"
  }
 }

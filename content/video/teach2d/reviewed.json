@@ -36781,7 +36781,7 @@
     "h": "Pizza and a movie again?",
     "k": "Basic!",
     "m": "Too ordinary, like everyone else.",
-    "e": "My weekend plan is basic: pizza and a movie.",
+    "e": "My plan is so basic.",
     "c": "lexkite.com"
    }
   },
@@ -36853,7 +36853,7 @@
   },
   "t2s_bussin": {
    "template": "slang",
-   "hook": "Mom's pasta tastes unreal tonight!",
+   "hook": "Mom's pasta tastes so good!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths)",
@@ -36866,7 +36866,7 @@
    },
    "hash": "ede966e2d031",
    "script": {
-    "h": "Mom's pasta tastes unreal tonight!",
+    "h": "Mom's pasta tastes so good!",
     "k": "Bussin!",
     "m": "That food is really delicious.",
     "e": "Mom's pasta is bussin tonight.",
@@ -37029,7 +37029,7 @@
   },
   "t2s_bigmood": {
    "template": "slang",
-   "hook": "Sleepy cat. Exactly my feelings!",
+   "hook": "That sleepy cat is me!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths)",
@@ -37042,7 +37042,7 @@
    },
    "hash": "777a415d30ae",
    "script": {
-    "h": "Sleepy cat. Exactly my feelings!",
+    "h": "That sleepy cat is me!",
     "k": "Big mood!",
     "m": "That's exactly how I feel.",
     "e": "That sleepy cat is a big mood.",
@@ -37243,7 +37243,7 @@
     "h": "Interview day. Suit and tie!",
     "k": "Dressed to impress!",
     "m": "Wearing your best outfit.",
-    "e": "He's dressed to impress for the interview.",
+    "e": "He came dressed to impress.",
     "c": "lexkite.com"
    }
   },
@@ -37353,7 +37353,7 @@
     "h": "Pineapple pizza is the best!",
     "k": "Hot take!",
     "m": "A strong, surprising opinion.",
-    "e": "Here's my hot take: pineapple belongs on pizza.",
+    "e": "Hot take: pineapple on pizza wins.",
     "c": "lexkite.com"
    }
   },
@@ -37645,7 +37645,7 @@
   },
   "t2s_drip": {
    "template": "slang",
-   "hook": "New jacket, new shoes, new confidence!",
+   "hook": "New jacket! So cool!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths)",
@@ -37658,7 +37658,7 @@
    },
    "hash": "26dfcd267b6b",
    "script": {
-    "h": "New jacket, new shoes, new confidence!",
+    "h": "New jacket! So cool!",
     "k": "Drip!",
     "m": "Very stylish clothes.",
     "e": "Nice jacket, you've got drip today.",
@@ -37667,7 +37667,7 @@
   },
   "t2s_bummedout": {
    "template": "slang",
-   "hook": "Trip canceled. Everyone is sad!",
+   "hook": "Trip canceled. So sad!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths)",
@@ -37680,7 +37680,7 @@
    },
    "hash": "9ede7cddcfad",
    "script": {
-    "h": "Trip canceled. Everyone is sad!",
+    "h": "Trip canceled. So sad!",
     "k": "Bummed out!",
     "m": "Sad and a little disappointed.",
     "e": "I'm bummed out about the trip.",
@@ -37865,7 +37865,7 @@
   },
   "t2s_bruh": {
    "template": "slang",
-   "hook": "You forgot your homework again?",
+   "hook": "No homework done again?!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths)",
@@ -37878,7 +37878,7 @@
    },
    "hash": "f264aceeb932",
    "script": {
-    "h": "You forgot your homework again?",
+    "h": "No homework done again?!",
     "k": "Bruh!",
     "m": "I can't believe it.",
     "e": "Bruh, you forgot your homework again?",
@@ -38129,7 +38129,7 @@
   },
   "t2s_buddy": {
    "template": "slang",
-   "hook": "Who studies with you every night?",
+   "hook": "Who studies with you?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths)",
@@ -38142,7 +38142,7 @@
    },
    "hash": "1066a28c3ae9",
    "script": {
-    "h": "Who studies with you every night?",
+    "h": "Who studies with you?",
     "k": "Buddy!",
     "m": "A close friend.",
     "e": "He's my study buddy.",
@@ -38305,7 +38305,7 @@
   },
   "t2s_cram": {
    "template": "slang",
-   "hook": "Exam tomorrow. I haven't studied!",
+   "hook": "Math test! I didn't study!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths)",
@@ -38318,10 +38318,10 @@
    },
    "hash": "7f04b3c4257c",
    "script": {
-    "h": "Exam tomorrow. I haven't studied!",
+    "h": "Math test! I didn't study!",
     "k": "Cram!",
     "m": "Study at the last minute.",
-    "e": "I must cram for math.",
+    "e": "I have to cram for math.",
     "c": "lexkite.com"
    }
   },
@@ -38437,7 +38437,7 @@
   },
   "t2s_lame": {
    "template": "slang",
-   "hook": "Party ended at eight. Seriously?",
+   "hook": "The party ended at eight?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths)",
@@ -38450,7 +38450,7 @@
    },
    "hash": "b983eddf330e",
    "script": {
-    "h": "Party ended at eight. Seriously?",
+    "h": "The party ended at eight?",
     "k": "Lame!",
     "m": "Boring or disappointing.",
     "e": "That party was kind of lame.",
@@ -38459,7 +38459,7 @@
   },
   "t2s_frenemy": {
    "template": "slang",
-   "hook": "We smile, but we compete!",
+   "hook": "We're friends, but we compete!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths)",
@@ -38472,10 +38472,10 @@
    },
    "hash": "5eec70d6c02c",
    "script": {
-    "h": "We smile, but we compete!",
+    "h": "We're friends, but we compete!",
     "k": "Frenemy!",
-    "m": "A friend who is also a rival.",
-    "e": "She's my frenemy, always competing with me.",
+    "m": "A friend and a rival.",
+    "e": "She's my frenemy at school.",
     "c": "lexkite.com"
    }
   },
@@ -38591,7 +38591,7 @@
   },
   "t2s_ngl": {
    "template": "slang",
-   "hook": "Honest opinion about that movie?",
+   "hook": "Did you like the movie?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths)",
@@ -38604,7 +38604,7 @@
    },
    "hash": "bcc1dc39d847",
    "script": {
-    "h": "Honest opinion about that movie?",
+    "h": "Did you like the movie?",
     "k": "Ngl!",
     "m": "Not gonna lie.",
     "e": "Ngl, I loved that movie.",
@@ -38613,7 +38613,7 @@
   },
   "t2s_epicfail": {
    "template": "slang",
-   "hook": "My cake collapsed. Everyone watched!",
+   "hook": "My cake just fell!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths)",
@@ -38626,7 +38626,7 @@
    },
    "hash": "35b7f95f6f9d",
    "script": {
-    "h": "My cake collapsed. Everyone watched!",
+    "h": "My cake just fell!",
     "k": "Epic fail!",
     "m": "A big, funny failure.",
     "e": "My cake fell flat. Total epic fail!",
@@ -38943,7 +38943,7 @@
   },
   "t2s_foodie": {
    "template": "slang",
-   "hook": "She reviews every restaurant in town!",
+   "hook": "She knows every café!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths)",
@@ -38956,10 +38956,10 @@
    },
    "hash": "c744d9f67cb8",
    "script": {
-    "h": "She reviews every restaurant in town!",
+    "h": "She knows every café!",
     "k": "Foodie!",
-    "m": "A person who loves good food.",
-    "e": "My sister is a total foodie.",
+    "m": "A person who loves food.",
+    "e": "My sister is a foodie.",
     "c": "lexkite.com"
    }
   },
@@ -39288,8 +39288,8 @@
    "script": {
     "h": "He wants his cookie back?",
     "k": "Petty!",
-    "m": "Upset about tiny, unimportant things.",
-    "e": "Counting every cookie is petty, don't you think?",
+    "m": "Upset about tiny things.",
+    "e": "Counting cookies is so petty.",
     "c": "lexkite.com"
    }
   },
@@ -39559,7 +39559,7 @@
   },
   "t2s_hype": {
    "template": "slang",
-   "hook": "Everyone's excited for this movie!",
+   "hook": "Why is it so famous?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths)",
@@ -39572,7 +39572,7 @@
    },
    "hash": "8a5ead3ac20c",
    "script": {
-    "h": "Everyone's excited for this movie!",
+    "h": "Why is it so famous?",
     "k": "Hype!",
     "m": "Big excitement about something.",
     "e": "Is the movie worth the hype?",
@@ -39647,7 +39647,7 @@
   },
   "t2s_imin": {
    "template": "slang",
-   "hook": "Surprise trip this weekend, interested?",
+   "hook": "Weekend trip. Join us?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths)",
@@ -39660,7 +39660,7 @@
    },
    "hash": "f1f354028f6c",
    "script": {
-    "h": "Surprise trip this weekend, interested?",
+    "h": "Weekend trip. Join us?",
     "k": "I'm in!",
     "m": "Yes, I'll join.",
     "e": "Pizza night? I'm in!",
@@ -39779,7 +39779,7 @@
   },
   "t2s_clingy": {
    "template": "slang",
-   "hook": "She texts me every five minutes!",
+   "hook": "She texts me nonstop!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths)",
@@ -39792,7 +39792,7 @@
    },
    "hash": "10721fe6395a",
    "script": {
-    "h": "She texts me every five minutes!",
+    "h": "She texts me nonstop!",
     "k": "Clingy!",
     "m": "Too needy and always near.",
     "e": "My puppy is so clingy.",
@@ -39801,7 +39801,7 @@
   },
   "t2s_lag": {
    "template": "slang",
-   "hook": "My game freezes every second!",
+   "hook": "My game keeps freezing!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths)",
@@ -39814,7 +39814,7 @@
    },
    "hash": "7535051b9c91",
    "script": {
-    "h": "My game freezes every second!",
+    "h": "My game keeps freezing!",
     "k": "Lag!",
     "m": "Slow and delayed connection.",
     "e": "There's too much lag, I can't play.",
@@ -39889,7 +39889,7 @@
   },
   "t2s_letsroll": {
    "template": "slang",
-   "hook": "Backpacks packed. Everyone ready?",
+   "hook": "Bags packed. Ready?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths)",
@@ -39902,7 +39902,7 @@
    },
    "hash": "71f32917a41a",
    "script": {
-    "h": "Backpacks packed. Everyone ready?",
+    "h": "Bags packed. Ready?",
     "k": "Let's roll!",
     "m": "Let's get started.",
     "e": "Backpacks on, let's roll!",
@@ -39911,7 +39911,7 @@
   },
   "t2s_iconic": {
    "template": "slang",
-   "hook": "Everyone remembers that red jacket!",
+   "hook": "Remember that red jacket?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths)",
@@ -39924,7 +39924,7 @@
    },
    "hash": "2746e13b06d3",
    "script": {
-    "h": "Everyone remembers that red jacket!",
+    "h": "Remember that red jacket?",
     "k": "Iconic!",
     "m": "Unforgettable and amazing.",
     "e": "That red jacket is truly iconic.",
@@ -40263,7 +40263,7 @@
   },
   "t2s_onthehouse": {
    "template": "slang",
-   "hook": "Surprise! Dessert costs nothing today!",
+   "hook": "Free dessert today? Really?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths)",
@@ -40276,7 +40276,7 @@
    },
    "hash": "79353d110dfa",
    "script": {
-    "h": "Surprise! Dessert costs nothing today!",
+    "h": "Free dessert today? Really?",
     "k": "On the house!",
     "m": "It's free, from the owner.",
     "e": "Dessert is on the house today!",
@@ -40373,7 +40373,7 @@
   },
   "t2s_influencer": {
    "template": "slang",
-   "hook": "She has a million followers!",
+   "hook": "So many followers!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths)",
@@ -40386,10 +40386,10 @@
    },
    "hash": "cb25fad9b73a",
    "script": {
-    "h": "She has a million followers!",
+    "h": "So many followers!",
     "k": "Influencer!",
-    "m": "A person with many online followers.",
-    "e": "My cousin wants to be an influencer.",
+    "m": "A person with many fans.",
+    "e": "She wants to be an influencer.",
     "c": "lexkite.com"
    }
   },
@@ -40483,7 +40483,7 @@
   },
   "t2s_throwshade": {
    "template": "slang",
-   "hook": "She smiled, then insulted my hat!",
+   "hook": "Cute hat… for a kid?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths)",
@@ -40496,7 +40496,7 @@
    },
    "hash": "9ba48caf0b09",
    "script": {
-    "h": "She smiled, then insulted my hat!",
+    "h": "Cute hat… for a kid?",
     "k": "Throw shade!",
     "m": "Say something a little rude.",
     "e": "She threw shade at my new hat.",
@@ -40571,7 +40571,7 @@
   },
   "t2s_noob": {
    "template": "slang",
-   "hook": "He's new and presses everything!",
+   "hook": "He presses everything!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths)",
@@ -40584,7 +40584,7 @@
    },
    "hash": "92559d2fc044",
    "script": {
-    "h": "He's new and presses everything!",
+    "h": "He presses everything!",
     "k": "Noob!",
     "m": "A beginner who is still learning.",
     "e": "I'm a noob, so please be patient.",
@@ -40653,7 +40653,7 @@
     "h": "He counts every coin twice!",
     "k": "Penny-pincher!",
     "m": "A person who saves every cent.",
-    "e": "My dad is a penny-pincher.",
+    "e": "My dad's a penny-pincher.",
     "c": "lexkite.com"
    }
   },
@@ -40681,7 +40681,7 @@
   },
   "t2s_maincharacterenergy": {
    "template": "slang",
-   "hook": "She walks in like a star!",
+   "hook": "She walks like a star!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths)",
@@ -40694,10 +40694,10 @@
    },
    "hash": "fc7787407d71",
    "script": {
-    "h": "She walks in like a star!",
+    "h": "She walks like a star!",
     "k": "Main character energy!",
-    "m": "Acting like the movie's star.",
-    "e": "She entered with main character energy.",
+    "m": "Acting like a star.",
+    "e": "She has main character energy.",
     "c": "lexkite.com"
    }
   },
@@ -40747,7 +40747,7 @@
   },
   "t2s_irl": {
    "template": "slang",
-   "hook": "We only chatted online before!",
+   "hook": "We only chatted online!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths)",
@@ -40760,7 +40760,7 @@
    },
    "hash": "363a0340d8a2",
    "script": {
-    "h": "We only chatted online before!",
+    "h": "We only chatted online!",
     "k": "IRL!",
     "m": "In real life.",
     "e": "I met her IRL last week.",
@@ -40879,7 +40879,7 @@
   },
   "t2s_fomo": {
    "template": "slang",
-   "hook": "Everyone's at the party except me!",
+   "hook": "They party without me!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths)",
@@ -40892,10 +40892,10 @@
    },
    "hash": "f12cb66a2521",
    "script": {
-    "h": "Everyone's at the party except me!",
+    "h": "They party without me!",
     "k": "FOMO!",
     "m": "Fear of missing out.",
-    "e": "I have serious FOMO when I see party photos.",
+    "e": "I get FOMO from party photos.",
     "c": "lexkite.com"
    }
   },
@@ -41033,7 +41033,7 @@
   },
   "t2s_nailedit": {
    "template": "slang",
-   "hook": "My speech got a standing ovation!",
+   "hook": "My speech went so well!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths)",
@@ -41046,7 +41046,7 @@
    },
    "hash": "d9672eb7d561",
    "script": {
-    "h": "My speech got a standing ovation!",
+    "h": "My speech went so well!",
     "k": "Nailed it!",
     "m": "I did it perfectly.",
     "e": "I nailed it! The teacher clapped.",
@@ -41143,7 +41143,7 @@
   },
   "t2s_same": {
    "template": "slang",
-   "hook": "Monday again. Tired already?",
+   "hook": "Monday again. So tired!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths)",
@@ -41156,7 +41156,7 @@
    },
    "hash": "6d1835b588ba",
    "script": {
-    "h": "Monday again. Tired already?",
+    "h": "Monday again. So tired!",
     "k": "Same!",
     "m": "Me too.",
     "e": "Tired already? Same.",
@@ -41209,7 +41209,7 @@
   },
   "t2s_op": {
    "template": "slang",
-   "hook": "That sword beats every other one!",
+   "hook": "That sword always wins!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths)",
@@ -41222,7 +41222,7 @@
    },
    "hash": "0dc88eaa2a5b",
    "script": {
-    "h": "That sword beats every other one!",
+    "h": "That sword always wins!",
     "k": "OP!",
     "m": "Too powerful in a game.",
     "e": "That new sword is totally OP.",
@@ -41231,7 +41231,7 @@
   },
   "t2s_thatscap": {
    "template": "slang",
-   "hook": "I ran a marathon yesterday!",
+   "hook": "I ran twenty miles!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths)",
@@ -41244,10 +41244,10 @@
    },
    "hash": "ae412e30d6ac",
    "script": {
-    "h": "I ran a marathon yesterday!",
+    "h": "I ran twenty miles!",
     "k": "That's cap!",
     "m": "That is not true.",
-    "e": "You ran a marathon yesterday? That's cap.",
+    "e": "Twenty miles? That's cap.",
     "c": "lexkite.com"
    }
   },
@@ -41319,7 +41319,7 @@
   },
   "t2s_hotmess": {
    "template": "slang",
-   "hook": "Late, lost, and unprepared today!",
+   "hook": "I'm late and so lost!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths)",
@@ -41332,7 +41332,7 @@
    },
    "hash": "e698819d3771",
    "script": {
-    "h": "Late, lost, and unprepared today!",
+    "h": "I'm late and so lost!",
     "k": "Hot mess!",
     "m": "A person or thing in chaos.",
     "e": "Today I'm a total hot mess.",
@@ -41363,7 +41363,7 @@
   },
   "t2s_lurk": {
    "template": "slang",
-   "hook": "I read everything but never post!",
+   "hook": "I read but never post!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths)",
@@ -41376,7 +41376,7 @@
    },
    "hash": "5801dd24310b",
    "script": {
-    "h": "I read everything but never post!",
+    "h": "I read but never post!",
     "k": "Lurk!",
     "m": "Read online without posting.",
     "e": "I just lurk in that group chat.",
@@ -41473,7 +41473,7 @@
   },
   "t2s_ragequit": {
    "template": "slang",
-   "hook": "He lost, then closed everything!",
+   "hook": "He lost and just left!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths)",
@@ -41486,7 +41486,7 @@
    },
    "hash": "78a20184fa03",
    "script": {
-    "h": "He lost, then closed everything!",
+    "h": "He lost and just left!",
     "k": "Rage quit!",
     "m": "Leave a game in anger.",
     "e": "He rage quit after he lost.",
@@ -41605,7 +41605,7 @@
   },
   "t2s_teacherspet": {
    "template": "slang",
-   "hook": "She always sits front, always smiles!",
+   "hook": "She always gets the gold star!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths)",
@@ -41618,7 +41618,7 @@
    },
    "hash": "09686c6103cc",
    "script": {
-    "h": "She always sits front, always smiles!",
+    "h": "She always gets the gold star!",
     "k": "Teacher's pet!",
     "m": "The teacher's favorite student.",
     "e": "Sam is the teacher's pet.",
@@ -41627,7 +41627,7 @@
   },
   "t2s_meme": {
    "template": "slang",
-   "hook": "A funny picture is everywhere!",
+   "hook": "This picture is everywhere!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths)",
@@ -41640,7 +41640,7 @@
    },
    "hash": "00154fadec63",
    "script": {
-    "h": "A funny picture is everywhere!",
+    "h": "This picture is everywhere!",
     "k": "Meme!",
     "m": "A funny image or joke online.",
     "e": "She sent me a funny meme.",
@@ -41649,7 +41649,7 @@
   },
   "t2s_runningonfumes": {
    "template": "slang",
-   "hook": "Finals week. Barely any sleep!",
+   "hook": "Finals week. No sleep!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths)",
@@ -41662,10 +41662,10 @@
    },
    "hash": "10df0184e8f6",
    "script": {
-    "h": "Finals week. Barely any sleep!",
+    "h": "Finals week. No sleep!",
     "k": "Running on fumes!",
-    "m": "Almost no energy left.",
-    "e": "I'm running on fumes after finals week.",
+    "m": "No energy left.",
+    "e": "I'm running on fumes today.",
     "c": "lexkite.com"
    }
   },
@@ -41847,7 +41847,7 @@
   },
   "t2s_wipedout": {
    "template": "slang",
-   "hook": "Movie tonight? I can't move!",
+   "hook": "Movie night? Too tired!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths)",
@@ -41860,10 +41860,10 @@
    },
    "hash": "e5f1e2d0ef10",
    "script": {
-    "h": "Movie tonight? I can't move!",
+    "h": "Movie night? Too tired!",
     "k": "Wiped out!",
-    "m": "Completely out of energy.",
-    "e": "I'm wiped out, so no movie tonight.",
+    "m": "Totally out of energy.",
+    "e": "I'm wiped out tonight.",
     "c": "lexkite.com"
    }
   },
@@ -41913,7 +41913,7 @@
   },
   "t2s_mixedsignals": {
    "template": "slang",
-   "hook": "He likes me? He ignores me?",
+   "hook": "Does he like me or not?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths)",
@@ -41926,10 +41926,10 @@
    },
    "hash": "2eea46ffb2e1",
    "script": {
-    "h": "He likes me? He ignores me?",
+    "h": "Does he like me or not?",
     "k": "Mixed signals!",
-    "m": "Confusing messages from someone.",
-    "e": "He sends mixed signals about the trip.",
+    "m": "Confusing messages.",
+    "e": "He sends me mixed signals.",
     "c": "lexkite.com"
    }
   },
@@ -41957,7 +41957,7 @@
   },
   "t2s_unpopularopinion": {
    "template": "slang",
-   "hook": "Everyone hates Mondays. Do you?",
+   "hook": "You hate Mondays too?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths)",
@@ -41970,9 +41970,9 @@
    },
    "hash": "c30d32ec3c8e",
    "script": {
-    "h": "Everyone hates Mondays. Do you?",
+    "h": "You hate Mondays too?",
     "k": "Unpopular opinion!",
-    "m": "A view most people disagree with.",
+    "m": "A view few people share.",
     "e": "Unpopular opinion: Mondays are fine.",
     "c": "lexkite.com"
    }
@@ -42375,7 +42375,7 @@
   },
   "t2s_hitsdifferent": {
    "template": "slang",
-   "hook": "Why is pizza better after soccer?",
+   "hook": "Pizza after soccer? Wow!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths)",
@@ -42388,10 +42388,10 @@
    },
    "hash": "f548a319233f",
    "script": {
-    "h": "Why is pizza better after soccer?",
+    "h": "Pizza after soccer? Wow!",
     "k": "Hits different!",
-    "m": "It feels extra special.",
-    "e": "Pizza hits different after a long soccer game.",
+    "m": "Feels extra special.",
+    "e": "Pizza hits different after soccer.",
     "c": "lexkite.com"
    }
   },
@@ -42419,7 +42419,7 @@
   },
   "t2s_understoodtheassignment": {
    "template": "slang",
-   "hook": "Movie party. Full pirate costume!",
+   "hook": "Pirate party? Full costume!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths)",
@@ -42432,10 +42432,10 @@
    },
    "hash": "0a9bfc6d460d",
    "script": {
-    "h": "Movie party. Full pirate costume!",
+    "h": "Pirate party? Full costume!",
     "k": "Understood the assignment!",
-    "m": "Did it perfectly.",
-    "e": "Pirate costume? She understood the assignment.",
+    "m": "Did it just right.",
+    "e": "She understood the assignment.",
     "c": "lexkite.com"
    }
   },
@@ -42463,7 +42463,7 @@
   },
   "t2s_subtweet": {
    "template": "slang",
-   "hook": "A post that's clearly about me?",
+   "hook": "Is that post about me?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths)",
@@ -42476,16 +42476,16 @@
    },
    "hash": "6ed1842e932b",
    "script": {
-    "h": "A post that's clearly about me?",
+    "h": "Is that post about me?",
     "k": "Subtweet!",
-    "m": "A post about someone without naming them.",
-    "e": "That's a subtweet about our club.",
+    "m": "A post that hints at someone.",
+    "e": "That's a subtweet about us.",
     "c": "lexkite.com"
    }
   },
   "t2s_imoverit": {
    "template": "slang",
-   "hook": "Everyone still talks about that trend!",
+   "hook": "That old trend again?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths)",
@@ -42498,7 +42498,7 @@
    },
    "hash": "049669ce72c7",
    "script": {
-    "h": "Everyone still talks about that trend!",
+    "h": "That old trend again?",
     "k": "I'm over it!",
     "m": "I'm tired of this.",
     "e": "That trend is old. I'm over it.",
@@ -42507,7 +42507,7 @@
   },
   "t2s_readtheroom": {
    "template": "slang",
-   "hook": "Everyone's sad, and he jokes!",
+   "hook": "We're sad. He jokes?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths)",
@@ -42520,7 +42520,7 @@
    },
    "hash": "9b6f01ab4d0f",
    "script": {
-    "h": "Everyone's sad, and he jokes!",
+    "h": "We're sad. He jokes?",
     "k": "Read the room!",
     "m": "Notice how others feel.",
     "e": "Read the room before telling that joke.",
@@ -42595,7 +42595,7 @@
   },
   "t2s_roast": {
    "template": "slang",
-   "hook": "My friends mocked my hat. Lovingly!",
+   "hook": "They joked about my hat!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths)",
@@ -42608,7 +42608,7 @@
    },
    "hash": "7c983fd63c6f",
    "script": {
-    "h": "My friends mocked my hat. Lovingly!",
+    "h": "They joked about my hat!",
     "k": "Roast!",
     "m": "Tease someone in a funny way.",
     "e": "My friends roasted my hat.",
@@ -42639,7 +42639,7 @@
   },
   "t2s_troll": {
    "template": "slang",
-   "hook": "He posts silly comments to annoy!",
+   "hook": "He comments just to annoy!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths)",
@@ -42652,7 +42652,7 @@
    },
    "hash": "31169757388e",
    "script": {
-    "h": "He posts silly comments to annoy!",
+    "h": "He comments just to annoy!",
     "k": "Troll!",
     "m": "Tease online to annoy people.",
     "e": "Ignore him, he's just trolling.",
@@ -42727,7 +42727,7 @@
   },
   "t2s_unfollow": {
    "template": "slang",
-   "hook": "His posts are all complaints!",
+   "hook": "All he posts is complaints!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths)",
@@ -42740,10 +42740,10 @@
    },
    "hash": "fa3435c9749e",
    "script": {
-    "h": "His posts are all complaints!",
+    "h": "All he posts is complaints!",
     "k": "Unfollow!",
     "m": "Stop following someone online.",
-    "e": "I unfollowed him after too many posts.",
+    "e": "I had to unfollow him.",
     "c": "lexkite.com"
    }
   },
@@ -42881,7 +42881,7 @@
   },
   "t2s_obsessed": {
    "template": "slang",
-   "hook": "I replayed this song twenty times!",
+   "hook": "This song, on repeat!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths)",
@@ -42894,7 +42894,7 @@
    },
    "hash": "ce48c9f9d331",
    "script": {
-    "h": "I replayed this song twenty times!",
+    "h": "This song, on repeat!",
     "k": "Obsessed!",
     "m": "Loving something a lot.",
     "e": "I'm obsessed with this new song.",
@@ -43057,7 +43057,7 @@
   },
   "t2s_sideeye": {
    "template": "slang",
-   "hook": "She looked at me sideways. Why?",
+   "hook": "Why's she looking sideways?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths)",
@@ -43070,7 +43070,7 @@
    },
    "hash": "4539f280802f",
    "script": {
-    "h": "She looked at me sideways. Why?",
+    "h": "Why's she looking sideways?",
     "k": "Side-eye!",
     "m": "A look that says you are not sure.",
     "e": "She gave me the side-eye.",
@@ -43079,7 +43079,7 @@
   },
   "t2s_pumped": {
    "template": "slang",
-   "hook": "Concert tonight! Can you believe it?",
+   "hook": "Concert tonight! Yes!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths)",
@@ -43092,7 +43092,7 @@
    },
    "hash": "4c783199d892",
    "script": {
-    "h": "Concert tonight! Can you believe it?",
+    "h": "Concert tonight! Yes!",
     "k": "Pumped!",
     "m": "Super excited.",
     "e": "I'm so pumped for the concert!",
@@ -43101,7 +43101,7 @@
   },
   "t2s_youvegotthis": {
    "template": "slang",
-   "hook": "Big exam tomorrow. I'm scared!",
+   "hook": "Big test. I'm scared!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths)",
@@ -43114,7 +43114,7 @@
    },
    "hash": "e701ee7f75e5",
    "script": {
-    "h": "Big exam tomorrow. I'm scared!",
+    "h": "Big test. I'm scared!",
     "k": "You've got this!",
     "m": "You can do it!",
     "e": "Deep breath, you've got this!",
@@ -43277,7 +43277,7 @@
   },
   "t2s_waitwhat": {
    "template": "slang",
-   "hook": "The party's tomorrow? Not today?",
+   "hook": "Party's moved to tomorrow!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths)",
@@ -43290,7 +43290,7 @@
    },
    "hash": "7d289f8c8529",
    "script": {
-    "h": "The party's tomorrow? Not today?",
+    "h": "Party's moved to tomorrow!",
     "k": "Wait, what!",
     "m": "I'm confused and surprised.",
     "e": "Wait, what? The party is tomorrow?",
@@ -43469,7 +43469,7 @@
     "h": "Pizza and a movie again?",
     "k": "Basic!",
     "m": "Too ordinary, like everyone else.",
-    "e": "My weekend plan is basic: pizza and a movie.",
+    "e": "My plan is so basic.",
     "c": "lexkite.com"
    }
   },
@@ -43541,7 +43541,7 @@
   },
   "t2s_vi_bussin": {
    "template": "slang",
-   "hook": "Mom's pasta tastes unreal tonight!",
+   "hook": "Mom's pasta tastes so good!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -43554,7 +43554,7 @@
    },
    "hash": "4fa6aa79e336",
    "script": {
-    "h": "Mom's pasta tastes unreal tonight!",
+    "h": "Mom's pasta tastes so good!",
     "k": "Bussin!",
     "m": "That food is really delicious.",
     "e": "Mom's pasta is bussin tonight.",
@@ -43717,7 +43717,7 @@
   },
   "t2s_vi_bigmood": {
    "template": "slang",
-   "hook": "Sleepy cat. Exactly my feelings!",
+   "hook": "That sleepy cat is me!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -43730,7 +43730,7 @@
    },
    "hash": "5b9fd26882ba",
    "script": {
-    "h": "Sleepy cat. Exactly my feelings!",
+    "h": "That sleepy cat is me!",
     "k": "Big mood!",
     "m": "That's exactly how I feel.",
     "e": "That sleepy cat is a big mood.",
@@ -43931,7 +43931,7 @@
     "h": "Interview day. Suit and tie!",
     "k": "Dressed to impress!",
     "m": "Wearing your best outfit.",
-    "e": "He's dressed to impress for the interview.",
+    "e": "He came dressed to impress.",
     "c": "lexkite.com"
    }
   },
@@ -44041,7 +44041,7 @@
     "h": "Pineapple pizza is the best!",
     "k": "Hot take!",
     "m": "A strong, surprising opinion.",
-    "e": "Here's my hot take: pineapple belongs on pizza.",
+    "e": "Hot take: pineapple on pizza wins.",
     "c": "lexkite.com"
    }
   },
@@ -44333,7 +44333,7 @@
   },
   "t2s_vi_drip": {
    "template": "slang",
-   "hook": "New jacket, new shoes, new confidence!",
+   "hook": "New jacket! So cool!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -44346,7 +44346,7 @@
    },
    "hash": "a3537aaeeed8",
    "script": {
-    "h": "New jacket, new shoes, new confidence!",
+    "h": "New jacket! So cool!",
     "k": "Drip!",
     "m": "Very stylish clothes.",
     "e": "Nice jacket, you've got drip today.",
@@ -44355,7 +44355,7 @@
   },
   "t2s_vi_bummedout": {
    "template": "slang",
-   "hook": "Trip canceled. Everyone is sad!",
+   "hook": "Trip canceled. So sad!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -44368,7 +44368,7 @@
    },
    "hash": "f9ea28fdb846",
    "script": {
-    "h": "Trip canceled. Everyone is sad!",
+    "h": "Trip canceled. So sad!",
     "k": "Bummed out!",
     "m": "Sad and a little disappointed.",
     "e": "I'm bummed out about the trip.",
@@ -44553,7 +44553,7 @@
   },
   "t2s_vi_bruh": {
    "template": "slang",
-   "hook": "You forgot your homework again?",
+   "hook": "No homework done again?!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -44566,7 +44566,7 @@
    },
    "hash": "d90e609ff29c",
    "script": {
-    "h": "You forgot your homework again?",
+    "h": "No homework done again?!",
     "k": "Bruh!",
     "m": "I can't believe it.",
     "e": "Bruh, you forgot your homework again?",
@@ -44817,7 +44817,7 @@
   },
   "t2s_vi_buddy": {
    "template": "slang",
-   "hook": "Who studies with you every night?",
+   "hook": "Who studies with you?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -44830,7 +44830,7 @@
    },
    "hash": "167c19a878fe",
    "script": {
-    "h": "Who studies with you every night?",
+    "h": "Who studies with you?",
     "k": "Buddy!",
     "m": "A close friend.",
     "e": "He's my study buddy.",
@@ -44993,7 +44993,7 @@
   },
   "t2s_vi_cram": {
    "template": "slang",
-   "hook": "Exam tomorrow. I haven't studied!",
+   "hook": "Math test! I didn't study!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -45006,10 +45006,10 @@
    },
    "hash": "de92d88cd91b",
    "script": {
-    "h": "Exam tomorrow. I haven't studied!",
+    "h": "Math test! I didn't study!",
     "k": "Cram!",
     "m": "Study at the last minute.",
-    "e": "I must cram for math.",
+    "e": "I have to cram for math.",
     "c": "lexkite.com"
    }
   },
@@ -45125,7 +45125,7 @@
   },
   "t2s_vi_lame": {
    "template": "slang",
-   "hook": "Party ended at eight. Seriously?",
+   "hook": "The party ended at eight?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -45138,7 +45138,7 @@
    },
    "hash": "80ab45634f44",
    "script": {
-    "h": "Party ended at eight. Seriously?",
+    "h": "The party ended at eight?",
     "k": "Lame!",
     "m": "Boring or disappointing.",
     "e": "That party was kind of lame.",
@@ -45147,7 +45147,7 @@
   },
   "t2s_vi_frenemy": {
    "template": "slang",
-   "hook": "We smile, but we compete!",
+   "hook": "We're friends, but we compete!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -45160,10 +45160,10 @@
    },
    "hash": "ce6179db2a12",
    "script": {
-    "h": "We smile, but we compete!",
+    "h": "We're friends, but we compete!",
     "k": "Frenemy!",
-    "m": "A friend who is also a rival.",
-    "e": "She's my frenemy, always competing with me.",
+    "m": "A friend and a rival.",
+    "e": "She's my frenemy at school.",
     "c": "lexkite.com"
    }
   },
@@ -45279,7 +45279,7 @@
   },
   "t2s_vi_ngl": {
    "template": "slang",
-   "hook": "Honest opinion about that movie?",
+   "hook": "Did you like the movie?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -45292,7 +45292,7 @@
    },
    "hash": "645c3ed310cf",
    "script": {
-    "h": "Honest opinion about that movie?",
+    "h": "Did you like the movie?",
     "k": "Ngl!",
     "m": "Not gonna lie.",
     "e": "Ngl, I loved that movie.",
@@ -45301,7 +45301,7 @@
   },
   "t2s_vi_epicfail": {
    "template": "slang",
-   "hook": "My cake collapsed. Everyone watched!",
+   "hook": "My cake just fell!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -45314,7 +45314,7 @@
    },
    "hash": "fd0cc1b25eeb",
    "script": {
-    "h": "My cake collapsed. Everyone watched!",
+    "h": "My cake just fell!",
     "k": "Epic fail!",
     "m": "A big, funny failure.",
     "e": "My cake fell flat. Total epic fail!",
@@ -45669,7 +45669,7 @@
     "h": "Pizza and a movie again?",
     "k": "Basic!",
     "m": "Too ordinary, like everyone else.",
-    "e": "My weekend plan is basic: pizza and a movie.",
+    "e": "My plan is so basic.",
     "c": "lexkite.com"
    }
   },
@@ -45741,7 +45741,7 @@
   },
   "t2s_ar_bussin": {
    "template": "slang",
-   "hook": "Mom's pasta tastes unreal tonight!",
+   "hook": "Mom's pasta tastes so good!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -45754,7 +45754,7 @@
    },
    "hash": "9ae46d107a1e",
    "script": {
-    "h": "Mom's pasta tastes unreal tonight!",
+    "h": "Mom's pasta tastes so good!",
     "k": "Bussin!",
     "m": "That food is really delicious.",
     "e": "Mom's pasta is bussin tonight.",
@@ -45917,7 +45917,7 @@
   },
   "t2s_ar_bigmood": {
    "template": "slang",
-   "hook": "Sleepy cat. Exactly my feelings!",
+   "hook": "That sleepy cat is me!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -45930,7 +45930,7 @@
    },
    "hash": "4de8ac0a861c",
    "script": {
-    "h": "Sleepy cat. Exactly my feelings!",
+    "h": "That sleepy cat is me!",
     "k": "Big mood!",
     "m": "That's exactly how I feel.",
     "e": "That sleepy cat is a big mood.",
@@ -46131,7 +46131,7 @@
     "h": "Interview day. Suit and tie!",
     "k": "Dressed to impress!",
     "m": "Wearing your best outfit.",
-    "e": "He's dressed to impress for the interview.",
+    "e": "He came dressed to impress.",
     "c": "lexkite.com"
    }
   },
@@ -46241,7 +46241,7 @@
     "h": "Pineapple pizza is the best!",
     "k": "Hot take!",
     "m": "A strong, surprising opinion.",
-    "e": "Here's my hot take: pineapple belongs on pizza.",
+    "e": "Hot take: pineapple on pizza wins.",
     "c": "lexkite.com"
    }
   },
@@ -46533,7 +46533,7 @@
   },
   "t2s_ar_drip": {
    "template": "slang",
-   "hook": "New jacket, new shoes, new confidence!",
+   "hook": "New jacket! So cool!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -46546,7 +46546,7 @@
    },
    "hash": "ae70de7da867",
    "script": {
-    "h": "New jacket, new shoes, new confidence!",
+    "h": "New jacket! So cool!",
     "k": "Drip!",
     "m": "Very stylish clothes.",
     "e": "Nice jacket, you've got drip today.",
@@ -46555,7 +46555,7 @@
   },
   "t2s_ar_bummedout": {
    "template": "slang",
-   "hook": "Trip canceled. Everyone is sad!",
+   "hook": "Trip canceled. So sad!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -46568,7 +46568,7 @@
    },
    "hash": "9c4e9122a6aa",
    "script": {
-    "h": "Trip canceled. Everyone is sad!",
+    "h": "Trip canceled. So sad!",
     "k": "Bummed out!",
     "m": "Sad and a little disappointed.",
     "e": "I'm bummed out about the trip.",
@@ -46753,7 +46753,7 @@
   },
   "t2s_ar_bruh": {
    "template": "slang",
-   "hook": "You forgot your homework again?",
+   "hook": "No homework done again?!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -46766,7 +46766,7 @@
    },
    "hash": "4c88923065d8",
    "script": {
-    "h": "You forgot your homework again?",
+    "h": "No homework done again?!",
     "k": "Bruh!",
     "m": "I can't believe it.",
     "e": "Bruh, you forgot your homework again?",
@@ -47017,7 +47017,7 @@
   },
   "t2s_ar_buddy": {
    "template": "slang",
-   "hook": "Who studies with you every night?",
+   "hook": "Who studies with you?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -47030,7 +47030,7 @@
    },
    "hash": "d85786e2ff26",
    "script": {
-    "h": "Who studies with you every night?",
+    "h": "Who studies with you?",
     "k": "Buddy!",
     "m": "A close friend.",
     "e": "He's my study buddy.",
@@ -47193,7 +47193,7 @@
   },
   "t2s_ar_cram": {
    "template": "slang",
-   "hook": "Exam tomorrow. I haven't studied!",
+   "hook": "Math test! I didn't study!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -47206,10 +47206,10 @@
    },
    "hash": "9d966b7e3e88",
    "script": {
-    "h": "Exam tomorrow. I haven't studied!",
+    "h": "Math test! I didn't study!",
     "k": "Cram!",
     "m": "Study at the last minute.",
-    "e": "I must cram for math.",
+    "e": "I have to cram for math.",
     "c": "lexkite.com"
    }
   },
@@ -47325,7 +47325,7 @@
   },
   "t2s_ar_lame": {
    "template": "slang",
-   "hook": "Party ended at eight. Seriously?",
+   "hook": "The party ended at eight?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -47338,7 +47338,7 @@
    },
    "hash": "6a7711389a8a",
    "script": {
-    "h": "Party ended at eight. Seriously?",
+    "h": "The party ended at eight?",
     "k": "Lame!",
     "m": "Boring or disappointing.",
     "e": "That party was kind of lame.",
@@ -47347,7 +47347,7 @@
   },
   "t2s_ar_frenemy": {
    "template": "slang",
-   "hook": "We smile, but we compete!",
+   "hook": "We're friends, but we compete!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -47360,10 +47360,10 @@
    },
    "hash": "4986fe5886bc",
    "script": {
-    "h": "We smile, but we compete!",
+    "h": "We're friends, but we compete!",
     "k": "Frenemy!",
-    "m": "A friend who is also a rival.",
-    "e": "She's my frenemy, always competing with me.",
+    "m": "A friend and a rival.",
+    "e": "She's my frenemy at school.",
     "c": "lexkite.com"
    }
   },
@@ -47479,7 +47479,7 @@
   },
   "t2s_ar_ngl": {
    "template": "slang",
-   "hook": "Honest opinion about that movie?",
+   "hook": "Did you like the movie?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -47492,7 +47492,7 @@
    },
    "hash": "0935b925fc02",
    "script": {
-    "h": "Honest opinion about that movie?",
+    "h": "Did you like the movie?",
     "k": "Ngl!",
     "m": "Not gonna lie.",
     "e": "Ngl, I loved that movie.",
@@ -47501,7 +47501,7 @@
   },
   "t2s_ar_epicfail": {
    "template": "slang",
-   "hook": "My cake collapsed. Everyone watched!",
+   "hook": "My cake just fell!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -47514,7 +47514,7 @@
    },
    "hash": "e26f9fb548e6",
    "script": {
-    "h": "My cake collapsed. Everyone watched!",
+    "h": "My cake just fell!",
     "k": "Epic fail!",
     "m": "A big, funny failure.",
     "e": "My cake fell flat. Total epic fail!",
@@ -47869,7 +47869,7 @@
     "h": "Pizza and a movie again?",
     "k": "Basic!",
     "m": "Too ordinary, like everyone else.",
-    "e": "My weekend plan is basic: pizza and a movie.",
+    "e": "My plan is so basic.",
     "c": "lexkite.com"
    }
   },
@@ -47941,7 +47941,7 @@
   },
   "t2s_de_bussin": {
    "template": "slang",
-   "hook": "Mom's pasta tastes unreal tonight!",
+   "hook": "Mom's pasta tastes so good!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -47954,7 +47954,7 @@
    },
    "hash": "1e37820abe9c",
    "script": {
-    "h": "Mom's pasta tastes unreal tonight!",
+    "h": "Mom's pasta tastes so good!",
     "k": "Bussin!",
     "m": "That food is really delicious.",
     "e": "Mom's pasta is bussin tonight.",
@@ -48117,7 +48117,7 @@
   },
   "t2s_de_bigmood": {
    "template": "slang",
-   "hook": "Sleepy cat. Exactly my feelings!",
+   "hook": "That sleepy cat is me!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -48130,7 +48130,7 @@
    },
    "hash": "ea7d8f275387",
    "script": {
-    "h": "Sleepy cat. Exactly my feelings!",
+    "h": "That sleepy cat is me!",
     "k": "Big mood!",
     "m": "That's exactly how I feel.",
     "e": "That sleepy cat is a big mood.",
@@ -48331,7 +48331,7 @@
     "h": "Interview day. Suit and tie!",
     "k": "Dressed to impress!",
     "m": "Wearing your best outfit.",
-    "e": "He's dressed to impress for the interview.",
+    "e": "He came dressed to impress.",
     "c": "lexkite.com"
    }
   },
@@ -48441,7 +48441,7 @@
     "h": "Pineapple pizza is the best!",
     "k": "Hot take!",
     "m": "A strong, surprising opinion.",
-    "e": "Here's my hot take: pineapple belongs on pizza.",
+    "e": "Hot take: pineapple on pizza wins.",
     "c": "lexkite.com"
    }
   },
@@ -48733,7 +48733,7 @@
   },
   "t2s_de_drip": {
    "template": "slang",
-   "hook": "New jacket, new shoes, new confidence!",
+   "hook": "New jacket! So cool!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -48746,7 +48746,7 @@
    },
    "hash": "f5aedffbf917",
    "script": {
-    "h": "New jacket, new shoes, new confidence!",
+    "h": "New jacket! So cool!",
     "k": "Drip!",
     "m": "Very stylish clothes.",
     "e": "Nice jacket, you've got drip today.",
@@ -48755,7 +48755,7 @@
   },
   "t2s_de_bummedout": {
    "template": "slang",
-   "hook": "Trip canceled. Everyone is sad!",
+   "hook": "Trip canceled. So sad!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -48768,7 +48768,7 @@
    },
    "hash": "55aa63076d6e",
    "script": {
-    "h": "Trip canceled. Everyone is sad!",
+    "h": "Trip canceled. So sad!",
     "k": "Bummed out!",
     "m": "Sad and a little disappointed.",
     "e": "I'm bummed out about the trip.",
@@ -48953,7 +48953,7 @@
   },
   "t2s_de_bruh": {
    "template": "slang",
-   "hook": "You forgot your homework again?",
+   "hook": "No homework done again?!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -48966,7 +48966,7 @@
    },
    "hash": "9f35910b922a",
    "script": {
-    "h": "You forgot your homework again?",
+    "h": "No homework done again?!",
     "k": "Bruh!",
     "m": "I can't believe it.",
     "e": "Bruh, you forgot your homework again?",
@@ -49217,7 +49217,7 @@
   },
   "t2s_de_buddy": {
    "template": "slang",
-   "hook": "Who studies with you every night?",
+   "hook": "Who studies with you?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -49230,7 +49230,7 @@
    },
    "hash": "0c577a022222",
    "script": {
-    "h": "Who studies with you every night?",
+    "h": "Who studies with you?",
     "k": "Buddy!",
     "m": "A close friend.",
     "e": "He's my study buddy.",
@@ -49393,7 +49393,7 @@
   },
   "t2s_de_cram": {
    "template": "slang",
-   "hook": "Exam tomorrow. I haven't studied!",
+   "hook": "Math test! I didn't study!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -49406,10 +49406,10 @@
    },
    "hash": "c1aef76b381c",
    "script": {
-    "h": "Exam tomorrow. I haven't studied!",
+    "h": "Math test! I didn't study!",
     "k": "Cram!",
     "m": "Study at the last minute.",
-    "e": "I must cram for math.",
+    "e": "I have to cram for math.",
     "c": "lexkite.com"
    }
   },
@@ -49525,7 +49525,7 @@
   },
   "t2s_de_lame": {
    "template": "slang",
-   "hook": "Party ended at eight. Seriously?",
+   "hook": "The party ended at eight?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -49538,7 +49538,7 @@
    },
    "hash": "8aea60772f2d",
    "script": {
-    "h": "Party ended at eight. Seriously?",
+    "h": "The party ended at eight?",
     "k": "Lame!",
     "m": "Boring or disappointing.",
     "e": "That party was kind of lame.",
@@ -49547,7 +49547,7 @@
   },
   "t2s_de_frenemy": {
    "template": "slang",
-   "hook": "We smile, but we compete!",
+   "hook": "We're friends, but we compete!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -49560,10 +49560,10 @@
    },
    "hash": "99c4f80c391b",
    "script": {
-    "h": "We smile, but we compete!",
+    "h": "We're friends, but we compete!",
     "k": "Frenemy!",
-    "m": "A friend who is also a rival.",
-    "e": "She's my frenemy, always competing with me.",
+    "m": "A friend and a rival.",
+    "e": "She's my frenemy at school.",
     "c": "lexkite.com"
    }
   },
@@ -49679,7 +49679,7 @@
   },
   "t2s_de_ngl": {
    "template": "slang",
-   "hook": "Honest opinion about that movie?",
+   "hook": "Did you like the movie?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -49692,7 +49692,7 @@
    },
    "hash": "d54515cfd0b8",
    "script": {
-    "h": "Honest opinion about that movie?",
+    "h": "Did you like the movie?",
     "k": "Ngl!",
     "m": "Not gonna lie.",
     "e": "Ngl, I loved that movie.",
@@ -49701,7 +49701,7 @@
   },
   "t2s_de_epicfail": {
    "template": "slang",
-   "hook": "My cake collapsed. Everyone watched!",
+   "hook": "My cake just fell!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -49714,7 +49714,7 @@
    },
    "hash": "d95c1ac14292",
    "script": {
-    "h": "My cake collapsed. Everyone watched!",
+    "h": "My cake just fell!",
     "k": "Epic fail!",
     "m": "A big, funny failure.",
     "e": "My cake fell flat. Total epic fail!",
@@ -50069,7 +50069,7 @@
     "h": "Pizza and a movie again?",
     "k": "Basic!",
     "m": "Too ordinary, like everyone else.",
-    "e": "My weekend plan is basic: pizza and a movie.",
+    "e": "My plan is so basic.",
     "c": "lexkite.com"
    }
   },
@@ -50141,7 +50141,7 @@
   },
   "t2s_es_bussin": {
    "template": "slang",
-   "hook": "Mom's pasta tastes unreal tonight!",
+   "hook": "Mom's pasta tastes so good!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -50154,7 +50154,7 @@
    },
    "hash": "23f604be04a1",
    "script": {
-    "h": "Mom's pasta tastes unreal tonight!",
+    "h": "Mom's pasta tastes so good!",
     "k": "Bussin!",
     "m": "That food is really delicious.",
     "e": "Mom's pasta is bussin tonight.",
@@ -50317,7 +50317,7 @@
   },
   "t2s_es_bigmood": {
    "template": "slang",
-   "hook": "Sleepy cat. Exactly my feelings!",
+   "hook": "That sleepy cat is me!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -50330,7 +50330,7 @@
    },
    "hash": "9abf5cb5c5e3",
    "script": {
-    "h": "Sleepy cat. Exactly my feelings!",
+    "h": "That sleepy cat is me!",
     "k": "Big mood!",
     "m": "That's exactly how I feel.",
     "e": "That sleepy cat is a big mood.",
@@ -50487,7 +50487,7 @@
     "h": "Interview day. Suit and tie!",
     "k": "Dressed to impress!",
     "m": "Wearing your best outfit.",
-    "e": "He's dressed to impress for the interview.",
+    "e": "He came dressed to impress.",
     "c": "lexkite.com"
    }
   },
@@ -50597,7 +50597,7 @@
     "h": "Pineapple pizza is the best!",
     "k": "Hot take!",
     "m": "A strong, surprising opinion.",
-    "e": "Here's my hot take: pineapple belongs on pizza.",
+    "e": "Hot take: pineapple on pizza wins.",
     "c": "lexkite.com"
    }
   },
@@ -50889,7 +50889,7 @@
   },
   "t2s_es_drip": {
    "template": "slang",
-   "hook": "New jacket, new shoes, new confidence!",
+   "hook": "New jacket! So cool!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -50902,7 +50902,7 @@
    },
    "hash": "740d3633904b",
    "script": {
-    "h": "New jacket, new shoes, new confidence!",
+    "h": "New jacket! So cool!",
     "k": "Drip!",
     "m": "Very stylish clothes.",
     "e": "Nice jacket, you've got drip today.",
@@ -50911,7 +50911,7 @@
   },
   "t2s_es_bummedout": {
    "template": "slang",
-   "hook": "Trip canceled. Everyone is sad!",
+   "hook": "Trip canceled. So sad!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -50924,7 +50924,7 @@
    },
    "hash": "86c4d48dfb91",
    "script": {
-    "h": "Trip canceled. Everyone is sad!",
+    "h": "Trip canceled. So sad!",
     "k": "Bummed out!",
     "m": "Sad and a little disappointed.",
     "e": "I'm bummed out about the trip.",
@@ -51109,7 +51109,7 @@
   },
   "t2s_es_bruh": {
    "template": "slang",
-   "hook": "You forgot your homework again?",
+   "hook": "No homework done again?!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -51122,7 +51122,7 @@
    },
    "hash": "30335a5ab431",
    "script": {
-    "h": "You forgot your homework again?",
+    "h": "No homework done again?!",
     "k": "Bruh!",
     "m": "I can't believe it.",
     "e": "Bruh, you forgot your homework again?",
@@ -51329,7 +51329,7 @@
   },
   "t2s_es_buddy": {
    "template": "slang",
-   "hook": "Who studies with you every night?",
+   "hook": "Who studies with you?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -51342,7 +51342,7 @@
    },
    "hash": "eab49b6a1e2d",
    "script": {
-    "h": "Who studies with you every night?",
+    "h": "Who studies with you?",
     "k": "Buddy!",
     "m": "A close friend.",
     "e": "He's my study buddy.",
@@ -51505,7 +51505,7 @@
   },
   "t2s_es_cram": {
    "template": "slang",
-   "hook": "Exam tomorrow. I haven't studied!",
+   "hook": "Math test! I didn't study!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -51518,10 +51518,10 @@
    },
    "hash": "885a942a5c37",
    "script": {
-    "h": "Exam tomorrow. I haven't studied!",
+    "h": "Math test! I didn't study!",
     "k": "Cram!",
     "m": "Study at the last minute.",
-    "e": "I must cram for math.",
+    "e": "I have to cram for math.",
     "c": "lexkite.com"
    }
   },
@@ -51637,7 +51637,7 @@
   },
   "t2s_es_lame": {
    "template": "slang",
-   "hook": "Party ended at eight. Seriously?",
+   "hook": "The party ended at eight?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -51650,7 +51650,7 @@
    },
    "hash": "dfccb944d23d",
    "script": {
-    "h": "Party ended at eight. Seriously?",
+    "h": "The party ended at eight?",
     "k": "Lame!",
     "m": "Boring or disappointing.",
     "e": "That party was kind of lame.",
@@ -51659,7 +51659,7 @@
   },
   "t2s_es_frenemy": {
    "template": "slang",
-   "hook": "We smile, but we compete!",
+   "hook": "We're friends, but we compete!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -51672,10 +51672,10 @@
    },
    "hash": "ce92e12a0123",
    "script": {
-    "h": "We smile, but we compete!",
+    "h": "We're friends, but we compete!",
     "k": "Frenemy!",
-    "m": "A friend who is also a rival.",
-    "e": "She's my frenemy, always competing with me.",
+    "m": "A friend and a rival.",
+    "e": "She's my frenemy at school.",
     "c": "lexkite.com"
    }
   },
@@ -51791,7 +51791,7 @@
   },
   "t2s_es_ngl": {
    "template": "slang",
-   "hook": "Honest opinion about that movie?",
+   "hook": "Did you like the movie?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -51804,7 +51804,7 @@
    },
    "hash": "d16794b9bafe",
    "script": {
-    "h": "Honest opinion about that movie?",
+    "h": "Did you like the movie?",
     "k": "Ngl!",
     "m": "Not gonna lie.",
     "e": "Ngl, I loved that movie.",
@@ -51813,7 +51813,7 @@
   },
   "t2s_es_epicfail": {
    "template": "slang",
-   "hook": "My cake collapsed. Everyone watched!",
+   "hook": "My cake just fell!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -51826,7 +51826,7 @@
    },
    "hash": "c72fb2273bb5",
    "script": {
-    "h": "My cake collapsed. Everyone watched!",
+    "h": "My cake just fell!",
     "k": "Epic fail!",
     "m": "A big, funny failure.",
     "e": "My cake fell flat. Total epic fail!",
@@ -52269,7 +52269,7 @@
     "h": "Pizza and a movie again?",
     "k": "Basic!",
     "m": "Too ordinary, like everyone else.",
-    "e": "My weekend plan is basic: pizza and a movie.",
+    "e": "My plan is so basic.",
     "c": "lexkite.com"
    }
   },
@@ -52341,7 +52341,7 @@
   },
   "t2s_fr_bussin": {
    "template": "slang",
-   "hook": "Mom's pasta tastes unreal tonight!",
+   "hook": "Mom's pasta tastes so good!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -52354,7 +52354,7 @@
    },
    "hash": "af3cab02fd0c",
    "script": {
-    "h": "Mom's pasta tastes unreal tonight!",
+    "h": "Mom's pasta tastes so good!",
     "k": "Bussin!",
     "m": "That food is really delicious.",
     "e": "Mom's pasta is bussin tonight.",
@@ -52517,7 +52517,7 @@
   },
   "t2s_fr_bigmood": {
    "template": "slang",
-   "hook": "Sleepy cat. Exactly my feelings!",
+   "hook": "That sleepy cat is me!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -52530,7 +52530,7 @@
    },
    "hash": "5df16a513202",
    "script": {
-    "h": "Sleepy cat. Exactly my feelings!",
+    "h": "That sleepy cat is me!",
     "k": "Big mood!",
     "m": "That's exactly how I feel.",
     "e": "That sleepy cat is a big mood.",
@@ -52731,7 +52731,7 @@
     "h": "Interview day. Suit and tie!",
     "k": "Dressed to impress!",
     "m": "Wearing your best outfit.",
-    "e": "He's dressed to impress for the interview.",
+    "e": "He came dressed to impress.",
     "c": "lexkite.com"
    }
   },
@@ -52841,7 +52841,7 @@
     "h": "Pineapple pizza is the best!",
     "k": "Hot take!",
     "m": "A strong, surprising opinion.",
-    "e": "Here's my hot take: pineapple belongs on pizza.",
+    "e": "Hot take: pineapple on pizza wins.",
     "c": "lexkite.com"
    }
   },
@@ -53133,7 +53133,7 @@
   },
   "t2s_fr_drip": {
    "template": "slang",
-   "hook": "New jacket, new shoes, new confidence!",
+   "hook": "New jacket! So cool!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -53146,7 +53146,7 @@
    },
    "hash": "95bf31daa57f",
    "script": {
-    "h": "New jacket, new shoes, new confidence!",
+    "h": "New jacket! So cool!",
     "k": "Drip!",
     "m": "Very stylish clothes.",
     "e": "Nice jacket, you've got drip today.",
@@ -53155,7 +53155,7 @@
   },
   "t2s_fr_bummedout": {
    "template": "slang",
-   "hook": "Trip canceled. Everyone is sad!",
+   "hook": "Trip canceled. So sad!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -53168,7 +53168,7 @@
    },
    "hash": "b6de394128eb",
    "script": {
-    "h": "Trip canceled. Everyone is sad!",
+    "h": "Trip canceled. So sad!",
     "k": "Bummed out!",
     "m": "Sad and a little disappointed.",
     "e": "I'm bummed out about the trip.",
@@ -53353,7 +53353,7 @@
   },
   "t2s_fr_bruh": {
    "template": "slang",
-   "hook": "You forgot your homework again?",
+   "hook": "No homework done again?!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -53366,7 +53366,7 @@
    },
    "hash": "d8757fc35b5e",
    "script": {
-    "h": "You forgot your homework again?",
+    "h": "No homework done again?!",
     "k": "Bruh!",
     "m": "I can't believe it.",
     "e": "Bruh, you forgot your homework again?",
@@ -53617,7 +53617,7 @@
   },
   "t2s_fr_buddy": {
    "template": "slang",
-   "hook": "Who studies with you every night?",
+   "hook": "Who studies with you?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -53630,7 +53630,7 @@
    },
    "hash": "8dfe25442e47",
    "script": {
-    "h": "Who studies with you every night?",
+    "h": "Who studies with you?",
     "k": "Buddy!",
     "m": "A close friend.",
     "e": "He's my study buddy.",
@@ -53793,7 +53793,7 @@
   },
   "t2s_fr_cram": {
    "template": "slang",
-   "hook": "Exam tomorrow. I haven't studied!",
+   "hook": "Math test! I didn't study!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -53806,10 +53806,10 @@
    },
    "hash": "2f88840afb1b",
    "script": {
-    "h": "Exam tomorrow. I haven't studied!",
+    "h": "Math test! I didn't study!",
     "k": "Cram!",
     "m": "Study at the last minute.",
-    "e": "I must cram for math.",
+    "e": "I have to cram for math.",
     "c": "lexkite.com"
    }
   },
@@ -53925,7 +53925,7 @@
   },
   "t2s_fr_lame": {
    "template": "slang",
-   "hook": "Party ended at eight. Seriously?",
+   "hook": "The party ended at eight?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -53938,7 +53938,7 @@
    },
    "hash": "28e563725f18",
    "script": {
-    "h": "Party ended at eight. Seriously?",
+    "h": "The party ended at eight?",
     "k": "Lame!",
     "m": "Boring or disappointing.",
     "e": "That party was kind of lame.",
@@ -53947,7 +53947,7 @@
   },
   "t2s_fr_frenemy": {
    "template": "slang",
-   "hook": "We smile, but we compete!",
+   "hook": "We're friends, but we compete!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -53960,10 +53960,10 @@
    },
    "hash": "9b83b0440acc",
    "script": {
-    "h": "We smile, but we compete!",
+    "h": "We're friends, but we compete!",
     "k": "Frenemy!",
-    "m": "A friend who is also a rival.",
-    "e": "She's my frenemy, always competing with me.",
+    "m": "A friend and a rival.",
+    "e": "She's my frenemy at school.",
     "c": "lexkite.com"
    }
   },
@@ -54079,7 +54079,7 @@
   },
   "t2s_fr_ngl": {
    "template": "slang",
-   "hook": "Honest opinion about that movie?",
+   "hook": "Did you like the movie?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -54092,7 +54092,7 @@
    },
    "hash": "71d6404ad73b",
    "script": {
-    "h": "Honest opinion about that movie?",
+    "h": "Did you like the movie?",
     "k": "Ngl!",
     "m": "Not gonna lie.",
     "e": "Ngl, I loved that movie.",
@@ -54101,7 +54101,7 @@
   },
   "t2s_fr_epicfail": {
    "template": "slang",
-   "hook": "My cake collapsed. Everyone watched!",
+   "hook": "My cake just fell!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -54114,7 +54114,7 @@
    },
    "hash": "57a713ed996e",
    "script": {
-    "h": "My cake collapsed. Everyone watched!",
+    "h": "My cake just fell!",
     "k": "Epic fail!",
     "m": "A big, funny failure.",
     "e": "My cake fell flat. Total epic fail!",
@@ -54469,7 +54469,7 @@
     "h": "Pizza and a movie again?",
     "k": "Basic!",
     "m": "Too ordinary, like everyone else.",
-    "e": "My weekend plan is basic: pizza and a movie.",
+    "e": "My plan is so basic.",
     "c": "lexkite.com"
    }
   },
@@ -54541,7 +54541,7 @@
   },
   "t2s_hi_bussin": {
    "template": "slang",
-   "hook": "Mom's pasta tastes unreal tonight!",
+   "hook": "Mom's pasta tastes so good!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -54554,7 +54554,7 @@
    },
    "hash": "f8664ba90c31",
    "script": {
-    "h": "Mom's pasta tastes unreal tonight!",
+    "h": "Mom's pasta tastes so good!",
     "k": "Bussin!",
     "m": "That food is really delicious.",
     "e": "Mom's pasta is bussin tonight.",
@@ -54717,7 +54717,7 @@
   },
   "t2s_hi_bigmood": {
    "template": "slang",
-   "hook": "Sleepy cat. Exactly my feelings!",
+   "hook": "That sleepy cat is me!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -54730,7 +54730,7 @@
    },
    "hash": "25d58d935ad0",
    "script": {
-    "h": "Sleepy cat. Exactly my feelings!",
+    "h": "That sleepy cat is me!",
     "k": "Big mood!",
     "m": "That's exactly how I feel.",
     "e": "That sleepy cat is a big mood.",
@@ -54931,7 +54931,7 @@
     "h": "Interview day. Suit and tie!",
     "k": "Dressed to impress!",
     "m": "Wearing your best outfit.",
-    "e": "He's dressed to impress for the interview.",
+    "e": "He came dressed to impress.",
     "c": "lexkite.com"
    }
   },
@@ -55041,7 +55041,7 @@
     "h": "Pineapple pizza is the best!",
     "k": "Hot take!",
     "m": "A strong, surprising opinion.",
-    "e": "Here's my hot take: pineapple belongs on pizza.",
+    "e": "Hot take: pineapple on pizza wins.",
     "c": "lexkite.com"
    }
   },
@@ -55333,7 +55333,7 @@
   },
   "t2s_hi_drip": {
    "template": "slang",
-   "hook": "New jacket, new shoes, new confidence!",
+   "hook": "New jacket! So cool!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -55346,7 +55346,7 @@
    },
    "hash": "1a573fb4e5be",
    "script": {
-    "h": "New jacket, new shoes, new confidence!",
+    "h": "New jacket! So cool!",
     "k": "Drip!",
     "m": "Very stylish clothes.",
     "e": "Nice jacket, you've got drip today.",
@@ -55355,7 +55355,7 @@
   },
   "t2s_hi_bummedout": {
    "template": "slang",
-   "hook": "Trip canceled. Everyone is sad!",
+   "hook": "Trip canceled. So sad!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -55368,7 +55368,7 @@
    },
    "hash": "a0b8b0e190ae",
    "script": {
-    "h": "Trip canceled. Everyone is sad!",
+    "h": "Trip canceled. So sad!",
     "k": "Bummed out!",
     "m": "Sad and a little disappointed.",
     "e": "I'm bummed out about the trip.",
@@ -55553,7 +55553,7 @@
   },
   "t2s_hi_bruh": {
    "template": "slang",
-   "hook": "You forgot your homework again?",
+   "hook": "No homework done again?!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -55566,7 +55566,7 @@
    },
    "hash": "e0f82e532bcc",
    "script": {
-    "h": "You forgot your homework again?",
+    "h": "No homework done again?!",
     "k": "Bruh!",
     "m": "I can't believe it.",
     "e": "Bruh, you forgot your homework again?",
@@ -55795,7 +55795,7 @@
   },
   "t2s_hi_buddy": {
    "template": "slang",
-   "hook": "Who studies with you every night?",
+   "hook": "Who studies with you?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -55808,7 +55808,7 @@
    },
    "hash": "ace093940d25",
    "script": {
-    "h": "Who studies with you every night?",
+    "h": "Who studies with you?",
     "k": "Buddy!",
     "m": "A close friend.",
     "e": "He's my study buddy.",
@@ -55971,7 +55971,7 @@
   },
   "t2s_hi_cram": {
    "template": "slang",
-   "hook": "Exam tomorrow. I haven't studied!",
+   "hook": "Math test! I didn't study!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -55984,10 +55984,10 @@
    },
    "hash": "7153fdbfeef3",
    "script": {
-    "h": "Exam tomorrow. I haven't studied!",
+    "h": "Math test! I didn't study!",
     "k": "Cram!",
     "m": "Study at the last minute.",
-    "e": "I must cram for math.",
+    "e": "I have to cram for math.",
     "c": "lexkite.com"
    }
   },
@@ -56103,7 +56103,7 @@
   },
   "t2s_hi_lame": {
    "template": "slang",
-   "hook": "Party ended at eight. Seriously?",
+   "hook": "The party ended at eight?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -56116,7 +56116,7 @@
    },
    "hash": "0992730e0538",
    "script": {
-    "h": "Party ended at eight. Seriously?",
+    "h": "The party ended at eight?",
     "k": "Lame!",
     "m": "Boring or disappointing.",
     "e": "That party was kind of lame.",
@@ -56125,7 +56125,7 @@
   },
   "t2s_hi_frenemy": {
    "template": "slang",
-   "hook": "We smile, but we compete!",
+   "hook": "We're friends, but we compete!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -56138,10 +56138,10 @@
    },
    "hash": "7fc75710a5f8",
    "script": {
-    "h": "We smile, but we compete!",
+    "h": "We're friends, but we compete!",
     "k": "Frenemy!",
-    "m": "A friend who is also a rival.",
-    "e": "She's my frenemy, always competing with me.",
+    "m": "A friend and a rival.",
+    "e": "She's my frenemy at school.",
     "c": "lexkite.com"
    }
   },
@@ -56257,7 +56257,7 @@
   },
   "t2s_hi_ngl": {
    "template": "slang",
-   "hook": "Honest opinion about that movie?",
+   "hook": "Did you like the movie?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -56270,7 +56270,7 @@
    },
    "hash": "1a60854f3461",
    "script": {
-    "h": "Honest opinion about that movie?",
+    "h": "Did you like the movie?",
     "k": "Ngl!",
     "m": "Not gonna lie.",
     "e": "Ngl, I loved that movie.",
@@ -56279,7 +56279,7 @@
   },
   "t2s_hi_epicfail": {
    "template": "slang",
-   "hook": "My cake collapsed. Everyone watched!",
+   "hook": "My cake just fell!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -56292,7 +56292,7 @@
    },
    "hash": "80d9d70fe7ad",
    "script": {
-    "h": "My cake collapsed. Everyone watched!",
+    "h": "My cake just fell!",
     "k": "Epic fail!",
     "m": "A big, funny failure.",
     "e": "My cake fell flat. Total epic fail!",
@@ -56669,7 +56669,7 @@
     "h": "Pizza and a movie again?",
     "k": "Basic!",
     "m": "Too ordinary, like everyone else.",
-    "e": "My weekend plan is basic: pizza and a movie.",
+    "e": "My plan is so basic.",
     "c": "lexkite.com"
    }
   },
@@ -56741,7 +56741,7 @@
   },
   "t2s_id_bussin": {
    "template": "slang",
-   "hook": "Mom's pasta tastes unreal tonight!",
+   "hook": "Mom's pasta tastes so good!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -56754,7 +56754,7 @@
    },
    "hash": "90d7d096fe91",
    "script": {
-    "h": "Mom's pasta tastes unreal tonight!",
+    "h": "Mom's pasta tastes so good!",
     "k": "Bussin!",
     "m": "That food is really delicious.",
     "e": "Mom's pasta is bussin tonight.",
@@ -56917,7 +56917,7 @@
   },
   "t2s_id_bigmood": {
    "template": "slang",
-   "hook": "Sleepy cat. Exactly my feelings!",
+   "hook": "That sleepy cat is me!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -56930,7 +56930,7 @@
    },
    "hash": "a3dc975de8cb",
    "script": {
-    "h": "Sleepy cat. Exactly my feelings!",
+    "h": "That sleepy cat is me!",
     "k": "Big mood!",
     "m": "That's exactly how I feel.",
     "e": "That sleepy cat is a big mood.",
@@ -57131,7 +57131,7 @@
     "h": "Interview day. Suit and tie!",
     "k": "Dressed to impress!",
     "m": "Wearing your best outfit.",
-    "e": "He's dressed to impress for the interview.",
+    "e": "He came dressed to impress.",
     "c": "lexkite.com"
    }
   },
@@ -57241,7 +57241,7 @@
     "h": "Pineapple pizza is the best!",
     "k": "Hot take!",
     "m": "A strong, surprising opinion.",
-    "e": "Here's my hot take: pineapple belongs on pizza.",
+    "e": "Hot take: pineapple on pizza wins.",
     "c": "lexkite.com"
    }
   },
@@ -57533,7 +57533,7 @@
   },
   "t2s_id_drip": {
    "template": "slang",
-   "hook": "New jacket, new shoes, new confidence!",
+   "hook": "New jacket! So cool!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -57546,7 +57546,7 @@
    },
    "hash": "e91c627ad03e",
    "script": {
-    "h": "New jacket, new shoes, new confidence!",
+    "h": "New jacket! So cool!",
     "k": "Drip!",
     "m": "Very stylish clothes.",
     "e": "Nice jacket, you've got drip today.",
@@ -57555,7 +57555,7 @@
   },
   "t2s_id_bummedout": {
    "template": "slang",
-   "hook": "Trip canceled. Everyone is sad!",
+   "hook": "Trip canceled. So sad!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -57568,7 +57568,7 @@
    },
    "hash": "2cbea19a7e3c",
    "script": {
-    "h": "Trip canceled. Everyone is sad!",
+    "h": "Trip canceled. So sad!",
     "k": "Bummed out!",
     "m": "Sad and a little disappointed.",
     "e": "I'm bummed out about the trip.",
@@ -57753,7 +57753,7 @@
   },
   "t2s_id_bruh": {
    "template": "slang",
-   "hook": "You forgot your homework again?",
+   "hook": "No homework done again?!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -57766,7 +57766,7 @@
    },
    "hash": "1f650acac877",
    "script": {
-    "h": "You forgot your homework again?",
+    "h": "No homework done again?!",
     "k": "Bruh!",
     "m": "I can't believe it.",
     "e": "Bruh, you forgot your homework again?",
@@ -58017,7 +58017,7 @@
   },
   "t2s_id_buddy": {
    "template": "slang",
-   "hook": "Who studies with you every night?",
+   "hook": "Who studies with you?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -58030,7 +58030,7 @@
    },
    "hash": "4b2c955ba46e",
    "script": {
-    "h": "Who studies with you every night?",
+    "h": "Who studies with you?",
     "k": "Buddy!",
     "m": "A close friend.",
     "e": "He's my study buddy.",
@@ -58193,7 +58193,7 @@
   },
   "t2s_id_cram": {
    "template": "slang",
-   "hook": "Exam tomorrow. I haven't studied!",
+   "hook": "Math test! I didn't study!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -58206,10 +58206,10 @@
    },
    "hash": "a8daf1a684f4",
    "script": {
-    "h": "Exam tomorrow. I haven't studied!",
+    "h": "Math test! I didn't study!",
     "k": "Cram!",
     "m": "Study at the last minute.",
-    "e": "I must cram for math.",
+    "e": "I have to cram for math.",
     "c": "lexkite.com"
    }
   },
@@ -58325,7 +58325,7 @@
   },
   "t2s_id_lame": {
    "template": "slang",
-   "hook": "Party ended at eight. Seriously?",
+   "hook": "The party ended at eight?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -58338,7 +58338,7 @@
    },
    "hash": "8547614d6632",
    "script": {
-    "h": "Party ended at eight. Seriously?",
+    "h": "The party ended at eight?",
     "k": "Lame!",
     "m": "Boring or disappointing.",
     "e": "That party was kind of lame.",
@@ -58347,7 +58347,7 @@
   },
   "t2s_id_frenemy": {
    "template": "slang",
-   "hook": "We smile, but we compete!",
+   "hook": "We're friends, but we compete!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -58360,10 +58360,10 @@
    },
    "hash": "1864a0c0bad2",
    "script": {
-    "h": "We smile, but we compete!",
+    "h": "We're friends, but we compete!",
     "k": "Frenemy!",
-    "m": "A friend who is also a rival.",
-    "e": "She's my frenemy, always competing with me.",
+    "m": "A friend and a rival.",
+    "e": "She's my frenemy at school.",
     "c": "lexkite.com"
    }
   },
@@ -58479,7 +58479,7 @@
   },
   "t2s_id_ngl": {
    "template": "slang",
-   "hook": "Honest opinion about that movie?",
+   "hook": "Did you like the movie?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -58492,7 +58492,7 @@
    },
    "hash": "7ec733e1a3f9",
    "script": {
-    "h": "Honest opinion about that movie?",
+    "h": "Did you like the movie?",
     "k": "Ngl!",
     "m": "Not gonna lie.",
     "e": "Ngl, I loved that movie.",
@@ -58501,7 +58501,7 @@
   },
   "t2s_id_epicfail": {
    "template": "slang",
-   "hook": "My cake collapsed. Everyone watched!",
+   "hook": "My cake just fell!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -58514,7 +58514,7 @@
    },
    "hash": "30f422dd8a0e",
    "script": {
-    "h": "My cake collapsed. Everyone watched!",
+    "h": "My cake just fell!",
     "k": "Epic fail!",
     "m": "A big, funny failure.",
     "e": "My cake fell flat. Total epic fail!",
@@ -58869,7 +58869,7 @@
     "h": "Pizza and a movie again?",
     "k": "Basic!",
     "m": "Too ordinary, like everyone else.",
-    "e": "My weekend plan is basic: pizza and a movie.",
+    "e": "My plan is so basic.",
     "c": "lexkite.com"
    }
   },
@@ -58941,7 +58941,7 @@
   },
   "t2s_ja_bussin": {
    "template": "slang",
-   "hook": "Mom's pasta tastes unreal tonight!",
+   "hook": "Mom's pasta tastes so good!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -58954,7 +58954,7 @@
    },
    "hash": "a5587d257630",
    "script": {
-    "h": "Mom's pasta tastes unreal tonight!",
+    "h": "Mom's pasta tastes so good!",
     "k": "Bussin!",
     "m": "That food is really delicious.",
     "e": "Mom's pasta is bussin tonight.",
@@ -59117,7 +59117,7 @@
   },
   "t2s_ja_bigmood": {
    "template": "slang",
-   "hook": "Sleepy cat. Exactly my feelings!",
+   "hook": "That sleepy cat is me!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -59130,7 +59130,7 @@
    },
    "hash": "4fe246b74e1a",
    "script": {
-    "h": "Sleepy cat. Exactly my feelings!",
+    "h": "That sleepy cat is me!",
     "k": "Big mood!",
     "m": "That's exactly how I feel.",
     "e": "That sleepy cat is a big mood.",
@@ -59331,7 +59331,7 @@
     "h": "Interview day. Suit and tie!",
     "k": "Dressed to impress!",
     "m": "Wearing your best outfit.",
-    "e": "He's dressed to impress for the interview.",
+    "e": "He came dressed to impress.",
     "c": "lexkite.com"
    }
   },
@@ -59441,7 +59441,7 @@
     "h": "Pineapple pizza is the best!",
     "k": "Hot take!",
     "m": "A strong, surprising opinion.",
-    "e": "Here's my hot take: pineapple belongs on pizza.",
+    "e": "Hot take: pineapple on pizza wins.",
     "c": "lexkite.com"
    }
   },
@@ -59733,7 +59733,7 @@
   },
   "t2s_ja_drip": {
    "template": "slang",
-   "hook": "New jacket, new shoes, new confidence!",
+   "hook": "New jacket! So cool!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -59746,7 +59746,7 @@
    },
    "hash": "80c7a6e06944",
    "script": {
-    "h": "New jacket, new shoes, new confidence!",
+    "h": "New jacket! So cool!",
     "k": "Drip!",
     "m": "Very stylish clothes.",
     "e": "Nice jacket, you've got drip today.",
@@ -59755,7 +59755,7 @@
   },
   "t2s_ja_bummedout": {
    "template": "slang",
-   "hook": "Trip canceled. Everyone is sad!",
+   "hook": "Trip canceled. So sad!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -59768,7 +59768,7 @@
    },
    "hash": "3656c86672af",
    "script": {
-    "h": "Trip canceled. Everyone is sad!",
+    "h": "Trip canceled. So sad!",
     "k": "Bummed out!",
     "m": "Sad and a little disappointed.",
     "e": "I'm bummed out about the trip.",
@@ -59953,7 +59953,7 @@
   },
   "t2s_ja_bruh": {
    "template": "slang",
-   "hook": "You forgot your homework again?",
+   "hook": "No homework done again?!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -59966,7 +59966,7 @@
    },
    "hash": "bfb39bc60821",
    "script": {
-    "h": "You forgot your homework again?",
+    "h": "No homework done again?!",
     "k": "Bruh!",
     "m": "I can't believe it.",
     "e": "Bruh, you forgot your homework again?",
@@ -60217,7 +60217,7 @@
   },
   "t2s_ja_buddy": {
    "template": "slang",
-   "hook": "Who studies with you every night?",
+   "hook": "Who studies with you?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -60230,7 +60230,7 @@
    },
    "hash": "00a8a755df1b",
    "script": {
-    "h": "Who studies with you every night?",
+    "h": "Who studies with you?",
     "k": "Buddy!",
     "m": "A close friend.",
     "e": "He's my study buddy.",
@@ -60371,7 +60371,7 @@
   },
   "t2s_ja_cram": {
    "template": "slang",
-   "hook": "Exam tomorrow. I haven't studied!",
+   "hook": "Math test! I didn't study!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -60384,10 +60384,10 @@
    },
    "hash": "80a04865c188",
    "script": {
-    "h": "Exam tomorrow. I haven't studied!",
+    "h": "Math test! I didn't study!",
     "k": "Cram!",
     "m": "Study at the last minute.",
-    "e": "I must cram for math.",
+    "e": "I have to cram for math.",
     "c": "lexkite.com"
    }
   },
@@ -60503,7 +60503,7 @@
   },
   "t2s_ja_lame": {
    "template": "slang",
-   "hook": "Party ended at eight. Seriously?",
+   "hook": "The party ended at eight?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -60516,7 +60516,7 @@
    },
    "hash": "c133b928f641",
    "script": {
-    "h": "Party ended at eight. Seriously?",
+    "h": "The party ended at eight?",
     "k": "Lame!",
     "m": "Boring or disappointing.",
     "e": "That party was kind of lame.",
@@ -60525,7 +60525,7 @@
   },
   "t2s_ja_frenemy": {
    "template": "slang",
-   "hook": "We smile, but we compete!",
+   "hook": "We're friends, but we compete!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -60538,10 +60538,10 @@
    },
    "hash": "9f37e302c417",
    "script": {
-    "h": "We smile, but we compete!",
+    "h": "We're friends, but we compete!",
     "k": "Frenemy!",
-    "m": "A friend who is also a rival.",
-    "e": "She's my frenemy, always competing with me.",
+    "m": "A friend and a rival.",
+    "e": "She's my frenemy at school.",
     "c": "lexkite.com"
    }
   },
@@ -60657,7 +60657,7 @@
   },
   "t2s_ja_epicfail": {
    "template": "slang",
-   "hook": "My cake collapsed. Everyone watched!",
+   "hook": "My cake just fell!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -60670,7 +60670,7 @@
    },
    "hash": "caffb6bb2231",
    "script": {
-    "h": "My cake collapsed. Everyone watched!",
+    "h": "My cake just fell!",
     "k": "Epic fail!",
     "m": "A big, funny failure.",
     "e": "My cake fell flat. Total epic fail!",
@@ -60899,7 +60899,7 @@
   },
   "t2s_ja_foodie": {
    "template": "slang",
-   "hook": "She reviews every restaurant in town!",
+   "hook": "She knows every café!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -60912,10 +60912,10 @@
    },
    "hash": "c4df5f0951bd",
    "script": {
-    "h": "She reviews every restaurant in town!",
+    "h": "She knows every café!",
     "k": "Foodie!",
-    "m": "A person who loves good food.",
-    "e": "My sister is a total foodie.",
+    "m": "A person who loves food.",
+    "e": "My sister is a foodie.",
     "c": "lexkite.com"
    }
   },
@@ -61069,7 +61069,7 @@
     "h": "Pizza and a movie again?",
     "k": "Basic!",
     "m": "Too ordinary, like everyone else.",
-    "e": "My weekend plan is basic: pizza and a movie.",
+    "e": "My plan is so basic.",
     "c": "lexkite.com"
    }
   },
@@ -61141,7 +61141,7 @@
   },
   "t2s_ko_bussin": {
    "template": "slang",
-   "hook": "Mom's pasta tastes unreal tonight!",
+   "hook": "Mom's pasta tastes so good!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -61154,7 +61154,7 @@
    },
    "hash": "b66c70ad2296",
    "script": {
-    "h": "Mom's pasta tastes unreal tonight!",
+    "h": "Mom's pasta tastes so good!",
     "k": "Bussin!",
     "m": "That food is really delicious.",
     "e": "Mom's pasta is bussin tonight.",
@@ -61317,7 +61317,7 @@
   },
   "t2s_ko_bigmood": {
    "template": "slang",
-   "hook": "Sleepy cat. Exactly my feelings!",
+   "hook": "That sleepy cat is me!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -61330,7 +61330,7 @@
    },
    "hash": "ae19a3d42654",
    "script": {
-    "h": "Sleepy cat. Exactly my feelings!",
+    "h": "That sleepy cat is me!",
     "k": "Big mood!",
     "m": "That's exactly how I feel.",
     "e": "That sleepy cat is a big mood.",
@@ -61531,7 +61531,7 @@
     "h": "Interview day. Suit and tie!",
     "k": "Dressed to impress!",
     "m": "Wearing your best outfit.",
-    "e": "He's dressed to impress for the interview.",
+    "e": "He came dressed to impress.",
     "c": "lexkite.com"
    }
   },
@@ -61641,7 +61641,7 @@
     "h": "Pineapple pizza is the best!",
     "k": "Hot take!",
     "m": "A strong, surprising opinion.",
-    "e": "Here's my hot take: pineapple belongs on pizza.",
+    "e": "Hot take: pineapple on pizza wins.",
     "c": "lexkite.com"
    }
   },
@@ -61933,7 +61933,7 @@
   },
   "t2s_ko_drip": {
    "template": "slang",
-   "hook": "New jacket, new shoes, new confidence!",
+   "hook": "New jacket! So cool!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -61946,7 +61946,7 @@
    },
    "hash": "a4c3909a215b",
    "script": {
-    "h": "New jacket, new shoes, new confidence!",
+    "h": "New jacket! So cool!",
     "k": "Drip!",
     "m": "Very stylish clothes.",
     "e": "Nice jacket, you've got drip today.",
@@ -61955,7 +61955,7 @@
   },
   "t2s_ko_bummedout": {
    "template": "slang",
-   "hook": "Trip canceled. Everyone is sad!",
+   "hook": "Trip canceled. So sad!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -61968,7 +61968,7 @@
    },
    "hash": "ecaee71544c8",
    "script": {
-    "h": "Trip canceled. Everyone is sad!",
+    "h": "Trip canceled. So sad!",
     "k": "Bummed out!",
     "m": "Sad and a little disappointed.",
     "e": "I'm bummed out about the trip.",
@@ -62153,7 +62153,7 @@
   },
   "t2s_ko_bruh": {
    "template": "slang",
-   "hook": "You forgot your homework again?",
+   "hook": "No homework done again?!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -62166,7 +62166,7 @@
    },
    "hash": "41eb08432ebd",
    "script": {
-    "h": "You forgot your homework again?",
+    "h": "No homework done again?!",
     "k": "Bruh!",
     "m": "I can't believe it.",
     "e": "Bruh, you forgot your homework again?",
@@ -62417,7 +62417,7 @@
   },
   "t2s_ko_buddy": {
    "template": "slang",
-   "hook": "Who studies with you every night?",
+   "hook": "Who studies with you?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -62430,7 +62430,7 @@
    },
    "hash": "08a0b3ee7c1e",
    "script": {
-    "h": "Who studies with you every night?",
+    "h": "Who studies with you?",
     "k": "Buddy!",
     "m": "A close friend.",
     "e": "He's my study buddy.",
@@ -62593,7 +62593,7 @@
   },
   "t2s_ko_cram": {
    "template": "slang",
-   "hook": "Exam tomorrow. I haven't studied!",
+   "hook": "Math test! I didn't study!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -62606,10 +62606,10 @@
    },
    "hash": "c70a49d2d908",
    "script": {
-    "h": "Exam tomorrow. I haven't studied!",
+    "h": "Math test! I didn't study!",
     "k": "Cram!",
     "m": "Study at the last minute.",
-    "e": "I must cram for math.",
+    "e": "I have to cram for math.",
     "c": "lexkite.com"
    }
   },
@@ -62725,7 +62725,7 @@
   },
   "t2s_ko_lame": {
    "template": "slang",
-   "hook": "Party ended at eight. Seriously?",
+   "hook": "The party ended at eight?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -62738,7 +62738,7 @@
    },
    "hash": "9d58b72469c3",
    "script": {
-    "h": "Party ended at eight. Seriously?",
+    "h": "The party ended at eight?",
     "k": "Lame!",
     "m": "Boring or disappointing.",
     "e": "That party was kind of lame.",
@@ -62747,7 +62747,7 @@
   },
   "t2s_ko_frenemy": {
    "template": "slang",
-   "hook": "We smile, but we compete!",
+   "hook": "We're friends, but we compete!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -62760,10 +62760,10 @@
    },
    "hash": "a93a5e63c581",
    "script": {
-    "h": "We smile, but we compete!",
+    "h": "We're friends, but we compete!",
     "k": "Frenemy!",
-    "m": "A friend who is also a rival.",
-    "e": "She's my frenemy, always competing with me.",
+    "m": "A friend and a rival.",
+    "e": "She's my frenemy at school.",
     "c": "lexkite.com"
    }
   },
@@ -62879,7 +62879,7 @@
   },
   "t2s_ko_ngl": {
    "template": "slang",
-   "hook": "Honest opinion about that movie?",
+   "hook": "Did you like the movie?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -62892,7 +62892,7 @@
    },
    "hash": "27a6765c7ba3",
    "script": {
-    "h": "Honest opinion about that movie?",
+    "h": "Did you like the movie?",
     "k": "Ngl!",
     "m": "Not gonna lie.",
     "e": "Ngl, I loved that movie.",
@@ -62901,7 +62901,7 @@
   },
   "t2s_ko_epicfail": {
    "template": "slang",
-   "hook": "My cake collapsed. Everyone watched!",
+   "hook": "My cake just fell!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -62914,7 +62914,7 @@
    },
    "hash": "86c13ad6012c",
    "script": {
-    "h": "My cake collapsed. Everyone watched!",
+    "h": "My cake just fell!",
     "k": "Epic fail!",
     "m": "A big, funny failure.",
     "e": "My cake fell flat. Total epic fail!",
@@ -63269,7 +63269,7 @@
     "h": "Pizza and a movie again?",
     "k": "Basic!",
     "m": "Too ordinary, like everyone else.",
-    "e": "My weekend plan is basic: pizza and a movie.",
+    "e": "My plan is so basic.",
     "c": "lexkite.com"
    }
   },
@@ -63319,7 +63319,7 @@
   },
   "t2s_pt_bussin": {
    "template": "slang",
-   "hook": "Mom's pasta tastes unreal tonight!",
+   "hook": "Mom's pasta tastes so good!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -63332,7 +63332,7 @@
    },
    "hash": "b22c8f30a8ce",
    "script": {
-    "h": "Mom's pasta tastes unreal tonight!",
+    "h": "Mom's pasta tastes so good!",
     "k": "Bussin!",
     "m": "That food is really delicious.",
     "e": "Mom's pasta is bussin tonight.",
@@ -63495,7 +63495,7 @@
   },
   "t2s_pt_bigmood": {
    "template": "slang",
-   "hook": "Sleepy cat. Exactly my feelings!",
+   "hook": "That sleepy cat is me!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -63508,7 +63508,7 @@
    },
    "hash": "020482df0bfa",
    "script": {
-    "h": "Sleepy cat. Exactly my feelings!",
+    "h": "That sleepy cat is me!",
     "k": "Big mood!",
     "m": "That's exactly how I feel.",
     "e": "That sleepy cat is a big mood.",
@@ -63709,7 +63709,7 @@
     "h": "Interview day. Suit and tie!",
     "k": "Dressed to impress!",
     "m": "Wearing your best outfit.",
-    "e": "He's dressed to impress for the interview.",
+    "e": "He came dressed to impress.",
     "c": "lexkite.com"
    }
   },
@@ -63819,7 +63819,7 @@
     "h": "Pineapple pizza is the best!",
     "k": "Hot take!",
     "m": "A strong, surprising opinion.",
-    "e": "Here's my hot take: pineapple belongs on pizza.",
+    "e": "Hot take: pineapple on pizza wins.",
     "c": "lexkite.com"
    }
   },
@@ -64089,7 +64089,7 @@
   },
   "t2s_pt_drip": {
    "template": "slang",
-   "hook": "New jacket, new shoes, new confidence!",
+   "hook": "New jacket! So cool!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -64102,7 +64102,7 @@
    },
    "hash": "33def2b6875e",
    "script": {
-    "h": "New jacket, new shoes, new confidence!",
+    "h": "New jacket! So cool!",
     "k": "Drip!",
     "m": "Very stylish clothes.",
     "e": "Nice jacket, you've got drip today.",
@@ -64111,7 +64111,7 @@
   },
   "t2s_pt_bummedout": {
    "template": "slang",
-   "hook": "Trip canceled. Everyone is sad!",
+   "hook": "Trip canceled. So sad!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -64124,7 +64124,7 @@
    },
    "hash": "54edc75822ce",
    "script": {
-    "h": "Trip canceled. Everyone is sad!",
+    "h": "Trip canceled. So sad!",
     "k": "Bummed out!",
     "m": "Sad and a little disappointed.",
     "e": "I'm bummed out about the trip.",
@@ -64287,7 +64287,7 @@
   },
   "t2s_pt_bruh": {
    "template": "slang",
-   "hook": "You forgot your homework again?",
+   "hook": "No homework done again?!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -64300,7 +64300,7 @@
    },
    "hash": "c517722177be",
    "script": {
-    "h": "You forgot your homework again?",
+    "h": "No homework done again?!",
     "k": "Bruh!",
     "m": "I can't believe it.",
     "e": "Bruh, you forgot your homework again?",
@@ -64375,7 +64375,7 @@
   },
   "t2s_pt_buddy": {
    "template": "slang",
-   "hook": "Who studies with you every night?",
+   "hook": "Who studies with you?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -64388,7 +64388,7 @@
    },
    "hash": "7c5d731f2cd2",
    "script": {
-    "h": "Who studies with you every night?",
+    "h": "Who studies with you?",
     "k": "Buddy!",
     "m": "A close friend.",
     "e": "He's my study buddy.",
@@ -64551,7 +64551,7 @@
   },
   "t2s_pt_cram": {
    "template": "slang",
-   "hook": "Exam tomorrow. I haven't studied!",
+   "hook": "Math test! I didn't study!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -64564,10 +64564,10 @@
    },
    "hash": "26933accb40f",
    "script": {
-    "h": "Exam tomorrow. I haven't studied!",
+    "h": "Math test! I didn't study!",
     "k": "Cram!",
     "m": "Study at the last minute.",
-    "e": "I must cram for math.",
+    "e": "I have to cram for math.",
     "c": "lexkite.com"
    }
   },
@@ -64661,7 +64661,7 @@
   },
   "t2s_pt_lame": {
    "template": "slang",
-   "hook": "Party ended at eight. Seriously?",
+   "hook": "The party ended at eight?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -64674,7 +64674,7 @@
    },
    "hash": "a0df997c84d8",
    "script": {
-    "h": "Party ended at eight. Seriously?",
+    "h": "The party ended at eight?",
     "k": "Lame!",
     "m": "Boring or disappointing.",
     "e": "That party was kind of lame.",
@@ -64683,7 +64683,7 @@
   },
   "t2s_pt_frenemy": {
    "template": "slang",
-   "hook": "We smile, but we compete!",
+   "hook": "We're friends, but we compete!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -64696,10 +64696,10 @@
    },
    "hash": "6cca5346fbf4",
    "script": {
-    "h": "We smile, but we compete!",
+    "h": "We're friends, but we compete!",
     "k": "Frenemy!",
-    "m": "A friend who is also a rival.",
-    "e": "She's my frenemy, always competing with me.",
+    "m": "A friend and a rival.",
+    "e": "She's my frenemy at school.",
     "c": "lexkite.com"
    }
   },
@@ -64793,7 +64793,7 @@
   },
   "t2s_pt_ngl": {
    "template": "slang",
-   "hook": "Honest opinion about that movie?",
+   "hook": "Did you like the movie?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -64806,7 +64806,7 @@
    },
    "hash": "447c16f89d69",
    "script": {
-    "h": "Honest opinion about that movie?",
+    "h": "Did you like the movie?",
     "k": "Ngl!",
     "m": "Not gonna lie.",
     "e": "Ngl, I loved that movie.",
@@ -64815,7 +64815,7 @@
   },
   "t2s_pt_epicfail": {
    "template": "slang",
-   "hook": "My cake collapsed. Everyone watched!",
+   "hook": "My cake just fell!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -64828,7 +64828,7 @@
    },
    "hash": "684ef90ff78e",
    "script": {
-    "h": "My cake collapsed. Everyone watched!",
+    "h": "My cake just fell!",
     "k": "Epic fail!",
     "m": "A big, funny failure.",
     "e": "My cake fell flat. Total epic fail!",
@@ -65123,7 +65123,7 @@
   },
   "t2s_pt_foodie": {
    "template": "slang",
-   "hook": "She reviews every restaurant in town!",
+   "hook": "She knows every café!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -65136,10 +65136,10 @@
    },
    "hash": "baea8482b090",
    "script": {
-    "h": "She reviews every restaurant in town!",
+    "h": "She knows every café!",
     "k": "Foodie!",
-    "m": "A person who loves good food.",
-    "e": "My sister is a total foodie.",
+    "m": "A person who loves food.",
+    "e": "My sister is a foodie.",
     "c": "lexkite.com"
    }
   },
@@ -65381,7 +65381,7 @@
     "h": "Pizza and a movie again?",
     "k": "Basic!",
     "m": "Too ordinary, like everyone else.",
-    "e": "My weekend plan is basic: pizza and a movie.",
+    "e": "My plan is so basic.",
     "c": "lexkite.com"
    }
   },
@@ -65453,7 +65453,7 @@
   },
   "t2s_ru_bussin": {
    "template": "slang",
-   "hook": "Mom's pasta tastes unreal tonight!",
+   "hook": "Mom's pasta tastes so good!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -65466,7 +65466,7 @@
    },
    "hash": "dad151131b09",
    "script": {
-    "h": "Mom's pasta tastes unreal tonight!",
+    "h": "Mom's pasta tastes so good!",
     "k": "Bussin!",
     "m": "That food is really delicious.",
     "e": "Mom's pasta is bussin tonight.",
@@ -65629,7 +65629,7 @@
   },
   "t2s_ru_bigmood": {
    "template": "slang",
-   "hook": "Sleepy cat. Exactly my feelings!",
+   "hook": "That sleepy cat is me!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -65642,7 +65642,7 @@
    },
    "hash": "0d912a2b05f8",
    "script": {
-    "h": "Sleepy cat. Exactly my feelings!",
+    "h": "That sleepy cat is me!",
     "k": "Big mood!",
     "m": "That's exactly how I feel.",
     "e": "That sleepy cat is a big mood.",
@@ -65843,7 +65843,7 @@
     "h": "Interview day. Suit and tie!",
     "k": "Dressed to impress!",
     "m": "Wearing your best outfit.",
-    "e": "He's dressed to impress for the interview.",
+    "e": "He came dressed to impress.",
     "c": "lexkite.com"
    }
   },
@@ -65953,7 +65953,7 @@
     "h": "Pineapple pizza is the best!",
     "k": "Hot take!",
     "m": "A strong, surprising opinion.",
-    "e": "Here's my hot take: pineapple belongs on pizza.",
+    "e": "Hot take: pineapple on pizza wins.",
     "c": "lexkite.com"
    }
   },
@@ -66069,7 +66069,7 @@
   },
   "t2s_ru_bruh": {
    "template": "slang",
-   "hook": "You forgot your homework again?",
+   "hook": "No homework done again?!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -66082,7 +66082,7 @@
    },
    "hash": "2628c0fdfee2",
    "script": {
-    "h": "You forgot your homework again?",
+    "h": "No homework done again?!",
     "k": "Bruh!",
     "m": "I can't believe it.",
     "e": "Bruh, you forgot your homework again?",
@@ -66311,7 +66311,7 @@
   },
   "t2s_ru_buddy": {
    "template": "slang",
-   "hook": "Who studies with you every night?",
+   "hook": "Who studies with you?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -66324,7 +66324,7 @@
    },
    "hash": "6f99c2090caa",
    "script": {
-    "h": "Who studies with you every night?",
+    "h": "Who studies with you?",
     "k": "Buddy!",
     "m": "A close friend.",
     "e": "He's my study buddy.",
@@ -66575,7 +66575,7 @@
   },
   "t2s_ru_foodie": {
    "template": "slang",
-   "hook": "She reviews every restaurant in town!",
+   "hook": "She knows every café!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -66588,10 +66588,10 @@
    },
    "hash": "efa0d847655b",
    "script": {
-    "h": "She reviews every restaurant in town!",
+    "h": "She knows every café!",
     "k": "Foodie!",
-    "m": "A person who loves good food.",
-    "e": "My sister is a total foodie.",
+    "m": "A person who loves food.",
+    "e": "My sister is a foodie.",
     "c": "lexkite.com"
    }
   },
@@ -66920,8 +66920,8 @@
    "script": {
     "h": "He wants his cookie back?",
     "k": "Petty!",
-    "m": "Upset about tiny, unimportant things.",
-    "e": "Counting every cookie is petty, don't you think?",
+    "m": "Upset about tiny things.",
+    "e": "Counting cookies is so petty.",
     "c": "lexkite.com"
    }
   },
@@ -67053,7 +67053,7 @@
     "h": "Pizza and a movie again?",
     "k": "Basic!",
     "m": "Too ordinary, like everyone else.",
-    "e": "My weekend plan is basic: pizza and a movie.",
+    "e": "My plan is so basic.",
     "c": "lexkite.com"
    }
   },
@@ -67125,7 +67125,7 @@
   },
   "t2s_th_bussin": {
    "template": "slang",
-   "hook": "Mom's pasta tastes unreal tonight!",
+   "hook": "Mom's pasta tastes so good!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -67138,7 +67138,7 @@
    },
    "hash": "823992747272",
    "script": {
-    "h": "Mom's pasta tastes unreal tonight!",
+    "h": "Mom's pasta tastes so good!",
     "k": "Bussin!",
     "m": "That food is really delicious.",
     "e": "Mom's pasta is bussin tonight.",
@@ -67301,7 +67301,7 @@
   },
   "t2s_th_bigmood": {
    "template": "slang",
-   "hook": "Sleepy cat. Exactly my feelings!",
+   "hook": "That sleepy cat is me!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -67314,7 +67314,7 @@
    },
    "hash": "7f465bc7f009",
    "script": {
-    "h": "Sleepy cat. Exactly my feelings!",
+    "h": "That sleepy cat is me!",
     "k": "Big mood!",
     "m": "That's exactly how I feel.",
     "e": "That sleepy cat is a big mood.",
@@ -67515,7 +67515,7 @@
     "h": "Interview day. Suit and tie!",
     "k": "Dressed to impress!",
     "m": "Wearing your best outfit.",
-    "e": "He's dressed to impress for the interview.",
+    "e": "He came dressed to impress.",
     "c": "lexkite.com"
    }
   },
@@ -67625,7 +67625,7 @@
     "h": "Pineapple pizza is the best!",
     "k": "Hot take!",
     "m": "A strong, surprising opinion.",
-    "e": "Here's my hot take: pineapple belongs on pizza.",
+    "e": "Hot take: pineapple on pizza wins.",
     "c": "lexkite.com"
    }
   },
@@ -67873,7 +67873,7 @@
   },
   "t2s_th_drip": {
    "template": "slang",
-   "hook": "New jacket, new shoes, new confidence!",
+   "hook": "New jacket! So cool!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -67886,7 +67886,7 @@
    },
    "hash": "c52685714652",
    "script": {
-    "h": "New jacket, new shoes, new confidence!",
+    "h": "New jacket! So cool!",
     "k": "Drip!",
     "m": "Very stylish clothes.",
     "e": "Nice jacket, you've got drip today.",
@@ -67895,7 +67895,7 @@
   },
   "t2s_th_bummedout": {
    "template": "slang",
-   "hook": "Trip canceled. Everyone is sad!",
+   "hook": "Trip canceled. So sad!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -67908,7 +67908,7 @@
    },
    "hash": "f8dea08ae8fa",
    "script": {
-    "h": "Trip canceled. Everyone is sad!",
+    "h": "Trip canceled. So sad!",
     "k": "Bummed out!",
     "m": "Sad and a little disappointed.",
     "e": "I'm bummed out about the trip.",
@@ -68071,7 +68071,7 @@
   },
   "t2s_th_bruh": {
    "template": "slang",
-   "hook": "You forgot your homework again?",
+   "hook": "No homework done again?!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -68084,7 +68084,7 @@
    },
    "hash": "a78f44ab1cbc",
    "script": {
-    "h": "You forgot your homework again?",
+    "h": "No homework done again?!",
     "k": "Bruh!",
     "m": "I can't believe it.",
     "e": "Bruh, you forgot your homework again?",
@@ -68203,7 +68203,7 @@
   },
   "t2s_th_buddy": {
    "template": "slang",
-   "hook": "Who studies with you every night?",
+   "hook": "Who studies with you?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -68216,7 +68216,7 @@
    },
    "hash": "ddeade7a2548",
    "script": {
-    "h": "Who studies with you every night?",
+    "h": "Who studies with you?",
     "k": "Buddy!",
     "m": "A close friend.",
     "e": "He's my study buddy.",
@@ -68445,7 +68445,7 @@
   },
   "t2s_th_lame": {
    "template": "slang",
-   "hook": "Party ended at eight. Seriously?",
+   "hook": "The party ended at eight?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -68458,7 +68458,7 @@
    },
    "hash": "945a637852e7",
    "script": {
-    "h": "Party ended at eight. Seriously?",
+    "h": "The party ended at eight?",
     "k": "Lame!",
     "m": "Boring or disappointing.",
     "e": "That party was kind of lame.",
@@ -68467,7 +68467,7 @@
   },
   "t2s_th_frenemy": {
    "template": "slang",
-   "hook": "We smile, but we compete!",
+   "hook": "We're friends, but we compete!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -68480,10 +68480,10 @@
    },
    "hash": "9934f9d4ffe5",
    "script": {
-    "h": "We smile, but we compete!",
+    "h": "We're friends, but we compete!",
     "k": "Frenemy!",
-    "m": "A friend who is also a rival.",
-    "e": "She's my frenemy, always competing with me.",
+    "m": "A friend and a rival.",
+    "e": "She's my frenemy at school.",
     "c": "lexkite.com"
    }
   },
@@ -68599,7 +68599,7 @@
   },
   "t2s_th_ngl": {
    "template": "slang",
-   "hook": "Honest opinion about that movie?",
+   "hook": "Did you like the movie?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -68612,7 +68612,7 @@
    },
    "hash": "afc0472c545e",
    "script": {
-    "h": "Honest opinion about that movie?",
+    "h": "Did you like the movie?",
     "k": "Ngl!",
     "m": "Not gonna lie.",
     "e": "Ngl, I loved that movie.",
@@ -68621,7 +68621,7 @@
   },
   "t2s_th_epicfail": {
    "template": "slang",
-   "hook": "My cake collapsed. Everyone watched!",
+   "hook": "My cake just fell!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -68634,7 +68634,7 @@
    },
    "hash": "ae91e1ff8d11",
    "script": {
-    "h": "My cake collapsed. Everyone watched!",
+    "h": "My cake just fell!",
     "k": "Epic fail!",
     "m": "A big, funny failure.",
     "e": "My cake fell flat. Total epic fail!",
@@ -68819,7 +68819,7 @@
   },
   "t2s_th_foodie": {
    "template": "slang",
-   "hook": "She reviews every restaurant in town!",
+   "hook": "She knows every café!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -68832,10 +68832,10 @@
    },
    "hash": "3412fdca3ab0",
    "script": {
-    "h": "She reviews every restaurant in town!",
+    "h": "She knows every café!",
     "k": "Foodie!",
-    "m": "A person who loves good food.",
-    "e": "My sister is a total foodie.",
+    "m": "A person who loves food.",
+    "e": "My sister is a foodie.",
     "c": "lexkite.com"
    }
   },
@@ -68988,8 +68988,8 @@
    "script": {
     "h": "He wants his cookie back?",
     "k": "Petty!",
-    "m": "Upset about tiny, unimportant things.",
-    "e": "Counting every cookie is petty, don't you think?",
+    "m": "Upset about tiny things.",
+    "e": "Counting cookies is so petty.",
     "c": "lexkite.com"
    }
   },
@@ -69121,7 +69121,7 @@
     "h": "Pizza and a movie again?",
     "k": "Basic!",
     "m": "Too ordinary, like everyone else.",
-    "e": "My weekend plan is basic: pizza and a movie.",
+    "e": "My plan is so basic.",
     "c": "lexkite.com"
    }
   },
@@ -69193,7 +69193,7 @@
   },
   "t2s_tr_bussin": {
    "template": "slang",
-   "hook": "Mom's pasta tastes unreal tonight!",
+   "hook": "Mom's pasta tastes so good!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -69206,7 +69206,7 @@
    },
    "hash": "45fc4dd87bc2",
    "script": {
-    "h": "Mom's pasta tastes unreal tonight!",
+    "h": "Mom's pasta tastes so good!",
     "k": "Bussin!",
     "m": "That food is really delicious.",
     "e": "Mom's pasta is bussin tonight.",
@@ -69369,7 +69369,7 @@
   },
   "t2s_tr_bigmood": {
    "template": "slang",
-   "hook": "Sleepy cat. Exactly my feelings!",
+   "hook": "That sleepy cat is me!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -69382,7 +69382,7 @@
    },
    "hash": "6d9192469dd9",
    "script": {
-    "h": "Sleepy cat. Exactly my feelings!",
+    "h": "That sleepy cat is me!",
     "k": "Big mood!",
     "m": "That's exactly how I feel.",
     "e": "That sleepy cat is a big mood.",
@@ -69583,7 +69583,7 @@
     "h": "Interview day. Suit and tie!",
     "k": "Dressed to impress!",
     "m": "Wearing your best outfit.",
-    "e": "He's dressed to impress for the interview.",
+    "e": "He came dressed to impress.",
     "c": "lexkite.com"
    }
   },
@@ -69693,7 +69693,7 @@
     "h": "Pineapple pizza is the best!",
     "k": "Hot take!",
     "m": "A strong, surprising opinion.",
-    "e": "Here's my hot take: pineapple belongs on pizza.",
+    "e": "Hot take: pineapple on pizza wins.",
     "c": "lexkite.com"
    }
   },
@@ -69985,7 +69985,7 @@
   },
   "t2s_tr_drip": {
    "template": "slang",
-   "hook": "New jacket, new shoes, new confidence!",
+   "hook": "New jacket! So cool!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -69998,7 +69998,7 @@
    },
    "hash": "0b17bf2a2e6b",
    "script": {
-    "h": "New jacket, new shoes, new confidence!",
+    "h": "New jacket! So cool!",
     "k": "Drip!",
     "m": "Very stylish clothes.",
     "e": "Nice jacket, you've got drip today.",
@@ -70007,7 +70007,7 @@
   },
   "t2s_tr_bummedout": {
    "template": "slang",
-   "hook": "Trip canceled. Everyone is sad!",
+   "hook": "Trip canceled. So sad!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -70020,7 +70020,7 @@
    },
    "hash": "08497df209e8",
    "script": {
-    "h": "Trip canceled. Everyone is sad!",
+    "h": "Trip canceled. So sad!",
     "k": "Bummed out!",
     "m": "Sad and a little disappointed.",
     "e": "I'm bummed out about the trip.",
@@ -70205,7 +70205,7 @@
   },
   "t2s_tr_bruh": {
    "template": "slang",
-   "hook": "You forgot your homework again?",
+   "hook": "No homework done again?!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -70218,7 +70218,7 @@
    },
    "hash": "ff693c4846d8",
    "script": {
-    "h": "You forgot your homework again?",
+    "h": "No homework done again?!",
     "k": "Bruh!",
     "m": "I can't believe it.",
     "e": "Bruh, you forgot your homework again?",
@@ -70403,7 +70403,7 @@
   },
   "t2s_tr_cram": {
    "template": "slang",
-   "hook": "Exam tomorrow. I haven't studied!",
+   "hook": "Math test! I didn't study!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -70416,10 +70416,10 @@
    },
    "hash": "6256ea8c6548",
    "script": {
-    "h": "Exam tomorrow. I haven't studied!",
+    "h": "Math test! I didn't study!",
     "k": "Cram!",
     "m": "Study at the last minute.",
-    "e": "I must cram for math.",
+    "e": "I have to cram for math.",
     "c": "lexkite.com"
    }
   },
@@ -70491,7 +70491,7 @@
   },
   "t2s_tr_lame": {
    "template": "slang",
-   "hook": "Party ended at eight. Seriously?",
+   "hook": "The party ended at eight?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -70504,7 +70504,7 @@
    },
    "hash": "bf9ded20cd85",
    "script": {
-    "h": "Party ended at eight. Seriously?",
+    "h": "The party ended at eight?",
     "k": "Lame!",
     "m": "Boring or disappointing.",
     "e": "That party was kind of lame.",
@@ -70513,7 +70513,7 @@
   },
   "t2s_tr_frenemy": {
    "template": "slang",
-   "hook": "We smile, but we compete!",
+   "hook": "We're friends, but we compete!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -70526,10 +70526,10 @@
    },
    "hash": "fc93456fec53",
    "script": {
-    "h": "We smile, but we compete!",
+    "h": "We're friends, but we compete!",
     "k": "Frenemy!",
-    "m": "A friend who is also a rival.",
-    "e": "She's my frenemy, always competing with me.",
+    "m": "A friend and a rival.",
+    "e": "She's my frenemy at school.",
     "c": "lexkite.com"
    }
   },
@@ -70645,7 +70645,7 @@
   },
   "t2s_tr_ngl": {
    "template": "slang",
-   "hook": "Honest opinion about that movie?",
+   "hook": "Did you like the movie?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -70658,7 +70658,7 @@
    },
    "hash": "679ff9fc11c4",
    "script": {
-    "h": "Honest opinion about that movie?",
+    "h": "Did you like the movie?",
     "k": "Ngl!",
     "m": "Not gonna lie.",
     "e": "Ngl, I loved that movie.",
@@ -70667,7 +70667,7 @@
   },
   "t2s_tr_epicfail": {
    "template": "slang",
-   "hook": "My cake collapsed. Everyone watched!",
+   "hook": "My cake just fell!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -70680,7 +70680,7 @@
    },
    "hash": "1dc2847ed965",
    "script": {
-    "h": "My cake collapsed. Everyone watched!",
+    "h": "My cake just fell!",
     "k": "Epic fail!",
     "m": "A big, funny failure.",
     "e": "My cake fell flat. Total epic fail!",
@@ -70931,7 +70931,7 @@
   },
   "t2s_tr_foodie": {
    "template": "slang",
-   "hook": "She reviews every restaurant in town!",
+   "hook": "She knows every café!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -70944,10 +70944,10 @@
    },
    "hash": "e3576e76e0d8",
    "script": {
-    "h": "She reviews every restaurant in town!",
+    "h": "She knows every café!",
     "k": "Foodie!",
-    "m": "A person who loves good food.",
-    "e": "My sister is a total foodie.",
+    "m": "A person who loves food.",
+    "e": "My sister is a foodie.",
     "c": "lexkite.com"
    }
   },
@@ -71321,7 +71321,7 @@
     "h": "Pizza and a movie again?",
     "k": "Basic!",
     "m": "Too ordinary, like everyone else.",
-    "e": "My weekend plan is basic: pizza and a movie.",
+    "e": "My plan is so basic.",
     "c": "lexkite.com"
    }
   },
@@ -71393,7 +71393,7 @@
   },
   "t2s_zh_bussin": {
    "template": "slang",
-   "hook": "Mom's pasta tastes unreal tonight!",
+   "hook": "Mom's pasta tastes so good!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -71406,7 +71406,7 @@
    },
    "hash": "fdf9ccb02a4d",
    "script": {
-    "h": "Mom's pasta tastes unreal tonight!",
+    "h": "Mom's pasta tastes so good!",
     "k": "Bussin!",
     "m": "That food is really delicious.",
     "e": "Mom's pasta is bussin tonight.",
@@ -71503,7 +71503,7 @@
   },
   "t2s_zh_bigmood": {
    "template": "slang",
-   "hook": "Sleepy cat. Exactly my feelings!",
+   "hook": "That sleepy cat is me!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -71516,7 +71516,7 @@
    },
    "hash": "d1d0e9231a45",
    "script": {
-    "h": "Sleepy cat. Exactly my feelings!",
+    "h": "That sleepy cat is me!",
     "k": "Big mood!",
     "m": "That's exactly how I feel.",
     "e": "That sleepy cat is a big mood.",
@@ -71783,7 +71783,7 @@
     "h": "Pineapple pizza is the best!",
     "k": "Hot take!",
     "m": "A strong, surprising opinion.",
-    "e": "Here's my hot take: pineapple belongs on pizza.",
+    "e": "Hot take: pineapple on pizza wins.",
     "c": "lexkite.com"
    }
   },
@@ -72009,7 +72009,7 @@
   },
   "t2s_zh_drip": {
    "template": "slang",
-   "hook": "New jacket, new shoes, new confidence!",
+   "hook": "New jacket! So cool!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -72022,7 +72022,7 @@
    },
    "hash": "97d684e59ffe",
    "script": {
-    "h": "New jacket, new shoes, new confidence!",
+    "h": "New jacket! So cool!",
     "k": "Drip!",
     "m": "Very stylish clothes.",
     "e": "Nice jacket, you've got drip today.",
@@ -72031,7 +72031,7 @@
   },
   "t2s_zh_bummedout": {
    "template": "slang",
-   "hook": "Trip canceled. Everyone is sad!",
+   "hook": "Trip canceled. So sad!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -72044,7 +72044,7 @@
    },
    "hash": "c1b1b3993581",
    "script": {
-    "h": "Trip canceled. Everyone is sad!",
+    "h": "Trip canceled. So sad!",
     "k": "Bummed out!",
     "m": "Sad and a little disappointed.",
     "e": "I'm bummed out about the trip.",
@@ -72185,7 +72185,7 @@
   },
   "t2s_zh_bruh": {
    "template": "slang",
-   "hook": "You forgot your homework again?",
+   "hook": "No homework done again?!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -72198,7 +72198,7 @@
    },
    "hash": "7e351fe86bfe",
    "script": {
-    "h": "You forgot your homework again?",
+    "h": "No homework done again?!",
     "k": "Bruh!",
     "m": "I can't believe it.",
     "e": "Bruh, you forgot your homework again?",
@@ -72449,7 +72449,7 @@
   },
   "t2s_zh_buddy": {
    "template": "slang",
-   "hook": "Who studies with you every night?",
+   "hook": "Who studies with you?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -72462,7 +72462,7 @@
    },
    "hash": "89ccbd2a2a6d",
    "script": {
-    "h": "Who studies with you every night?",
+    "h": "Who studies with you?",
     "k": "Buddy!",
     "m": "A close friend.",
     "e": "He's my study buddy.",
@@ -72713,7 +72713,7 @@
   },
   "t2s_zh_lame": {
    "template": "slang",
-   "hook": "Party ended at eight. Seriously?",
+   "hook": "The party ended at eight?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -72726,7 +72726,7 @@
    },
    "hash": "d936daed1d9f",
    "script": {
-    "h": "Party ended at eight. Seriously?",
+    "h": "The party ended at eight?",
     "k": "Lame!",
     "m": "Boring or disappointing.",
     "e": "That party was kind of lame.",
@@ -72735,7 +72735,7 @@
   },
   "t2s_zh_frenemy": {
    "template": "slang",
-   "hook": "We smile, but we compete!",
+   "hook": "We're friends, but we compete!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -72748,10 +72748,10 @@
    },
    "hash": "48d33e3d0e1d",
    "script": {
-    "h": "We smile, but we compete!",
+    "h": "We're friends, but we compete!",
     "k": "Frenemy!",
-    "m": "A friend who is also a rival.",
-    "e": "She's my frenemy, always competing with me.",
+    "m": "A friend and a rival.",
+    "e": "She's my frenemy at school.",
     "c": "lexkite.com"
    }
   },
@@ -72867,7 +72867,7 @@
   },
   "t2s_zh_ngl": {
    "template": "slang",
-   "hook": "Honest opinion about that movie?",
+   "hook": "Did you like the movie?",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -72880,7 +72880,7 @@
    },
    "hash": "518fdba77a49",
    "script": {
-    "h": "Honest opinion about that movie?",
+    "h": "Did you like the movie?",
     "k": "Ngl!",
     "m": "Not gonna lie.",
     "e": "Ngl, I loved that movie.",
@@ -72889,7 +72889,7 @@
   },
   "t2s_zh_epicfail": {
    "template": "slang",
-   "hook": "My cake collapsed. Everyone watched!",
+   "hook": "My cake just fell!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -72902,7 +72902,7 @@
    },
    "hash": "bc2e039c1305",
    "script": {
-    "h": "My cake collapsed. Everyone watched!",
+    "h": "My cake just fell!",
     "k": "Epic fail!",
     "m": "A big, funny failure.",
     "e": "My cake fell flat. Total epic fail!",
@@ -73087,7 +73087,7 @@
   },
   "t2s_zh_foodie": {
    "template": "slang",
-   "hook": "She reviews every restaurant in town!",
+   "hook": "She knows every café!",
    "hook_true": true,
    "script_reviewed": true,
    "reviewer": "gen.py slang gates v1 (data == slang.json card · level <= B1 NGSL except the slang + its forms · hook = the card situation <= 6 words · one card = one episode per language · 7-12 s) + slang.mjs bank gates (ad-safety, IPA, lengths) · L1: page-language texts = 2-judge translations (say-native translate.mjs) + hand frames (slang-l1-frames.json), native-qa.mjs",
@@ -73100,10 +73100,10 @@
    },
    "hash": "180d50bdf1ea",
    "script": {
-    "h": "She reviews every restaurant in town!",
+    "h": "She knows every café!",
     "k": "Foodie!",
-    "m": "A person who loves good food.",
-    "e": "My sister is a total foodie.",
+    "m": "A person who loves food.",
+    "e": "My sister is a foodie.",
     "c": "lexkite.com"
    }
   },

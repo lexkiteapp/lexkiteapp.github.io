@@ -11,9 +11,8 @@
  "lines": [
   {
    "id": "h",
-   "text": "Who studies with you every night?",
-   "pause": 1.25,
-   "speed": 1.4
+   "text": "Who studies with you?",
+   "pause": 1.25
   },
   {
    "id": "k",
@@ -82,15 +81,15 @@
  },
  "hook": {
   "line": "h",
-  "text": "Who studies with you every night?"
+  "text": "Who studies with you?"
  },
  "src": {
   "slang": "buddy"
  },
  "est": {
-  "words": 16,
-  "seconds": 10.3,
-  "wpm": 93
+  "words": 14,
+  "seconds": 9.6,
+  "wpm": 88
  },
  "publish": {
   "title": "What does \"buddy\" mean?",
@@ -104,7 +103,7 @@
    "#englishtips"
   ],
   "link": "https://lexkite.com/app/#/phrases",
-  "script_words": 11,
+  "script_words": 9,
   "platforms": {
    "youtube": {
     "title": "What does \"buddy\" mean?",

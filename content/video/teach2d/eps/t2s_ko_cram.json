@@ -11,7 +11,7 @@
  "lines": [
   {
    "id": "h",
-   "text": "Exam tomorrow. I haven't studied!",
+   "text": "Math test! I didn't study!",
    "pause": 1.25,
    "speed": 1.4
   },
@@ -27,7 +27,7 @@
   },
   {
    "id": "e",
-   "text": "I must cram for math.",
+   "text": "I have to cram for math.",
    "pause": 2.4,
    "quiz": true
   },
@@ -59,7 +59,7 @@
   "theme": "school",
   "example": {
    "ctx": "Waiting outside class",
-   "text": "I must cram for math."
+   "text": "I have to cram for math."
   },
   "variant": "misuse",
   "quiz": {
@@ -75,14 +75,14 @@
    "why": "Cramming only works for short tests."
   },
   "l1": "벼락치기하다",
-  "l1_hook": "‘cram’, 내일 시험인데 아직 공부를 못 했어!",
+  "l1_hook": "수학 시험! 공부 안 했어, 이제 cram 해야겠어.",
   "l1_ex": "수학을 위해 'cram' 해야 해.",
   "right": "cram",
   "native": {
    "hook": "“cram” 무슨 뜻일까요?",
-   "tip": "“cram” = 벼락치기하다. 예문: “I must cram for math.”",
-   "caption": "“cram” 무슨 뜻일까요?\n“cram” = 벼락치기하다.\n예문: “I must cram for math.” (수학을 위해 'cram' 해야 해.)\nLexkite에서 영어 슬랭을 무료로 배워 보세요.",
-   "comment": "정답: “cram” = 벼락치기하다. “I must cram for math.” 무료로 더 연습하기: {link}",
+   "tip": "“cram” = 벼락치기하다. 예문: “I have to cram for math.”",
+   "caption": "“cram” 무슨 뜻일까요?\n“cram” = 벼락치기하다.\n예문: “I have to cram for math.” (수학을 위해 'cram' 해야 해.)\nLexkite에서 영어 슬랭을 무료로 배워 보세요.",
+   "comment": "정답: “cram” = 벼락치기하다. “I have to cram for math.” 무료로 더 연습하기: {link}",
    "hashtags": [
     "#영어공부",
     "#영어회화",
@@ -99,21 +99,21 @@
  },
  "hook": {
   "line": "h",
-  "text": "Exam tomorrow. I haven't studied!"
+  "text": "Math test! I didn't study!"
  },
  "src": {
   "slang": "cram"
  },
  "lang": "ko",
  "est": {
-  "words": 18,
-  "seconds": 11.0,
-  "wpm": 98
+  "words": 19,
+  "seconds": 11.4,
+  "wpm": 100
  },
  "publish": {
   "title": "“cram” 무슨 뜻일까요?",
   "keyword": "cram",
-  "value": "“cram” = 벼락치기하다. 예문: “I must cram for math.”",
+  "value": "“cram” = 벼락치기하다. 예문: “I have to cram for math.”",
   "hashtags": [
    "#영어공부",
    "#영어회화",
@@ -125,7 +125,7 @@
   "platforms": {
    "youtube": {
     "title": "“cram” 무슨 뜻일까요?",
-    "description": "“cram” = 벼락치기하다. 예문: “I must cram for math.”\n\n“cram” 무슨 뜻일까요?\n“cram” = 벼락치기하다.\n예문: “I must cram for math.” (수학을 위해 'cram' 해야 해.)\nLexkite에서 영어 슬랭을 무료로 배워 보세요.\n\nhttps://lexkite.com/app/#/phrases\n\n#영어공부 #영어회화 #영어독학 #lexkite",
+    "description": "“cram” = 벼락치기하다. 예문: “I have to cram for math.”\n\n“cram” 무슨 뜻일까요?\n“cram” = 벼락치기하다.\n예문: “I have to cram for math.” (수학을 위해 'cram' 해야 해.)\nLexkite에서 영어 슬랭을 무료로 배워 보세요.\n\nhttps://lexkite.com/app/#/phrases\n\n#영어공부 #영어회화 #영어독학 #lexkite",
     "tags": [
      "cram",
      "learn english",
@@ -133,10 +133,10 @@
     ]
    },
    "facebook": {
-    "text": "“cram” 무슨 뜻일까요?\n“cram” = 벼락치기하다.\n예문: “I must cram for math.” (수학을 위해 'cram' 해야 해.)\nLexkite에서 영어 슬랭을 무료로 배워 보세요.\n\nhttps://lexkite.com/app/#/phrases"
+    "text": "“cram” 무슨 뜻일까요?\n“cram” = 벼락치기하다.\n예문: “I have to cram for math.” (수학을 위해 'cram' 해야 해.)\nLexkite에서 영어 슬랭을 무료로 배워 보세요.\n\nhttps://lexkite.com/app/#/phrases"
    },
    "instagram": {
-    "caption": "“cram” 무슨 뜻일까요?\n\n“cram” = 벼락치기하다. 예문: “I must cram for math.”\n\nlexkite.com",
+    "caption": "“cram” 무슨 뜻일까요?\n\n“cram” = 벼락치기하다. 예문: “I have to cram for math.”\n\nlexkite.com",
     "hashtags": [
      "#영어공부",
      "#영어회화",
@@ -145,10 +145,10 @@
     ]
    },
    "tiktok": {
-    "caption": "“cram” 무슨 뜻일까요? “cram” = 벼락치기하다. 예문: “I must cram for math.” #영어공부 #영어회화 #영어독학"
+    "caption": "“cram” 무슨 뜻일까요? “cram” = 벼락치기하다. 예문: “I have to cram for math.” #영어공부 #영어회화 #영어독학"
    }
   },
-  "first_comment": "정답: “cram” = 벼락치기하다. “I must cram for math.” 무료로 더 연습하기: {link}",
+  "first_comment": "정답: “cram” = 벼락치기하다. “I have to cram for math.” 무료로 더 연습하기: {link}",
   "lang": "ko"
  }
 }

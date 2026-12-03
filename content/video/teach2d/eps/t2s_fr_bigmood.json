@@ -11,7 +11,7 @@
  "lines": [
   {
    "id": "h",
-   "text": "Sleepy cat. Exactly my feelings!",
+   "text": "That sleepy cat is me!",
    "pause": 0.55,
    "speed": 1.4
   },
@@ -68,7 +68,7 @@
    "why": "It sounds careless and dismissive."
   },
   "l1": "c'est trop moi",
-  "l1_hook": "Chat endormi. Exactement mon « big mood » !",
+  "l1_hook": "Ce chat endormi, c’est moi, c’est \"big mood\".",
   "l1_ex": "Ce chat endormi est un « big mood ».",
   "right": "big mood",
   "native": {
@@ -92,7 +92,7 @@
  },
  "hook": {
   "line": "h",
-  "text": "Sleepy cat. Exactly my feelings!"
+  "text": "That sleepy cat is me!"
  },
  "src": {
   "slang": "big mood"

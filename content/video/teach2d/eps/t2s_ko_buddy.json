@@ -11,9 +11,8 @@
  "lines": [
   {
    "id": "h",
-   "text": "Who studies with you every night?",
-   "pause": 1.25,
-   "speed": 1.4
+   "text": "Who studies with you?",
+   "pause": 1.25
   },
   {
    "id": "k",
@@ -74,7 +73,7 @@
    "why": "It sounds sarcastic, not friendly."
   },
   "l1": "친구",
-  "l1_hook": "매일 밤 당신과 함께 공부하는 사람은 누구인가요?",
+  "l1_hook": "누가 너랑 공부해, buddy?",
   "l1_ex": "그는 제 스터디 \"buddy\"예요.",
   "right": "buddy",
   "native": {
@@ -98,16 +97,16 @@
  },
  "hook": {
   "line": "h",
-  "text": "Who studies with you every night?"
+  "text": "Who studies with you?"
  },
  "src": {
   "slang": "buddy"
  },
  "lang": "ko",
  "est": {
-  "words": 16,
-  "seconds": 10.3,
-  "wpm": 93
+  "words": 14,
+  "seconds": 9.6,
+  "wpm": 88
  },
  "publish": {
   "title": "“buddy” 무슨 뜻일까요?",
@@ -120,7 +119,7 @@
    "#lexkite"
   ],
   "link": "https://lexkite.com/app/#/phrases",
-  "script_words": 11,
+  "script_words": 9,
   "platforms": {
    "youtube": {
     "title": "“buddy” 무슨 뜻일까요?",

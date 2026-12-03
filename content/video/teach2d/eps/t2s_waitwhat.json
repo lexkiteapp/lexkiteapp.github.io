@@ -11,9 +11,8 @@
  "lines": [
   {
    "id": "h",
-   "text": "The party's tomorrow? Not today?",
-   "pause": 1.25,
-   "speed": 1.4
+   "text": "Party's moved to tomorrow!",
+   "pause": 1.25
   },
   {
    "id": "k",
@@ -80,15 +79,15 @@
  },
  "hook": {
   "line": "h",
-  "text": "The party's tomorrow? Not today?"
+  "text": "Party's moved to tomorrow!"
  },
  "src": {
   "slang": "wait, what"
  },
  "est": {
-  "words": 19,
-  "seconds": 11.2,
-  "wpm": 102
+  "words": 18,
+  "seconds": 10.8,
+  "wpm": 100
  },
  "publish": {
   "title": "What does \"wait, what\" mean?",
@@ -102,7 +101,7 @@
    "#englishtips"
   ],
   "link": "https://lexkite.com/app/#/phrases",
-  "script_words": 12,
+  "script_words": 11,
   "platforms": {
    "youtube": {
     "title": "What does \"wait, what\" mean?",

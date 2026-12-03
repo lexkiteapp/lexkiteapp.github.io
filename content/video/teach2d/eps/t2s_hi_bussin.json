@@ -11,7 +11,7 @@
  "lines": [
   {
    "id": "h",
-   "text": "Mom's pasta tastes unreal tonight!",
+   "text": "Mom's pasta tastes so good!",
    "pause": 1.25,
    "speed": 1.4
   },
@@ -72,7 +72,7 @@
    "why": "It means really delicious food."
   },
   "l1": "बेहद स्वादिष्ट",
-  "l1_hook": "माँ की पास्ता आज रात \"bussin\" है!",
+  "l1_hook": "माँ की पास्ता बहुत 'bussin' है!",
   "l1_ex": "माँ की पास्ता आज रात bussin है।",
   "right": "bussin",
   "native": {
@@ -96,7 +96,7 @@
  },
  "hook": {
   "line": "h",
-  "text": "Mom's pasta tastes unreal tonight!"
+  "text": "Mom's pasta tastes so good!"
  },
  "src": {
   "slang": "bussin"

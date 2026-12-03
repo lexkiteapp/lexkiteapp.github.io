@@ -11,9 +11,8 @@
  "lines": [
   {
    "id": "h",
-   "text": "Who studies with you every night?",
-   "pause": 1.25,
-   "speed": 1.4
+   "text": "Who studies with you?",
+   "pause": 1.25
   },
   {
    "id": "k",
@@ -74,7 +73,7 @@
    "why": "It sounds sarcastic, not friendly."
   },
   "l1": "camarada",
-  "l1_hook": "Quem estuda com você todas as noites? \"buddy\"",
+  "l1_hook": "Quem é seu 'buddy' que estuda com você?",
   "l1_ex": "Ele é meu \"buddy\" de estudo.",
   "right": "buddy",
   "native": {
@@ -98,16 +97,16 @@
  },
  "hook": {
   "line": "h",
-  "text": "Who studies with you every night?"
+  "text": "Who studies with you?"
  },
  "src": {
   "slang": "buddy"
  },
  "lang": "pt",
  "est": {
-  "words": 16,
-  "seconds": 10.3,
-  "wpm": 93
+  "words": 14,
+  "seconds": 9.6,
+  "wpm": 88
  },
  "publish": {
   "title": "O que significa “buddy”?",
@@ -120,7 +119,7 @@
    "#lexkite"
   ],
   "link": "https://lexkite.com/app/#/phrases",
-  "script_words": 11,
+  "script_words": 9,
   "platforms": {
    "youtube": {
     "title": "O que significa “buddy”?",

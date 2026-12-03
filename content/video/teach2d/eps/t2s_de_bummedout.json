@@ -11,9 +11,8 @@
  "lines": [
   {
    "id": "h",
-   "text": "Trip canceled. Everyone is sad!",
-   "pause": 0.55,
-   "speed": 1.4
+   "text": "Trip canceled. So sad!",
+   "pause": 1.25
   },
   {
    "id": "k",
@@ -38,6 +37,10 @@
   }
  ],
  "expr": "sad",
+ "pose": {
+  "clip": "empathy",
+  "after": "h"
+ },
  "data": {
   "key": "bummed out",
   "forms": [
@@ -70,7 +73,7 @@
    "why": "It's too light for deep grief."
   },
   "l1": "enttäuscht",
-  "l1_hook": "Reise abgesagt. Alle sind traurig!",
+  "l1_hook": "Reise abgesagt. So traurig, ich bin \"bummed out\".",
   "l1_ex": "Ich bin \"bummed out\" wegen der Reise.",
   "right": "bummed out",
   "native": {
@@ -94,16 +97,16 @@
  },
  "hook": {
   "line": "h",
-  "text": "Trip canceled. Everyone is sad!"
+  "text": "Trip canceled. So sad!"
  },
  "src": {
   "slang": "bummed out"
  },
  "lang": "de",
  "est": {
-  "words": 20,
-  "seconds": 10.8,
-  "wpm": 111
+  "words": 19,
+  "seconds": 11.2,
+  "wpm": 102
  },
  "publish": {
   "title": "Was heißt “bummed out”?",
@@ -116,7 +119,7 @@
    "#lexkite"
   ],
   "link": "https://lexkite.com/app/#/phrases",
-  "script_words": 13,
+  "script_words": 12,
   "platforms": {
    "youtube": {
     "title": "Was heißt “bummed out”?",

@@ -44,7 +44,7 @@ for (const lang of (process.argv.includes('--lines-only') ? [] : want)) {
       if (late()) break;
       const part = todo.slice(i, i + 12).map(x => withAvoid(x, lang)), g = await AI.gen({ mode: 'translate', lang, items: part });
       if (!g || !g.out) continue;
-      const cand = part.filter(x => typeof g.out[x.k] === 'string' && g.out[x.k].trim()).map(x => ({ ...unAvoid(x), tr: g.out[x.k].trim() }));
+      const cand = part.filter(x => typeof g.out[x.k] === 'string' && g.out[x.k].trim()).map(x => ({ ...unAvoid(x), tr: g.out[x.k].trim().replace(/\\(["'])/g, '$1') }));
       if (!cand.length) continue;
       const { a, b } = await AI.judgePair({ mode: 'judge', lang, items: cand });
       for (const x of cand) {
@@ -79,7 +79,7 @@ async function runLines() {   // after the meanings (every L1 row needs its mean
       for (let i = 0; i < todo.length; i += 10) {
         if (late()) break;
         const part = todo.slice(i, i + 10).map(x => withAvoid(x, lang)), g = await AI.gen({ mode: 'translate', lang, items: part }); if (!g || !g.out) continue;
-        const cand = part.filter(x => typeof g.out[x.k] === 'string' && g.out[x.k].trim()).map(x => ({ ...unAvoid(x), tr: g.out[x.k].trim() })); if (!cand.length) continue;
+        const cand = part.filter(x => typeof g.out[x.k] === 'string' && g.out[x.k].trim()).map(x => ({ ...unAvoid(x), tr: g.out[x.k].trim().replace(/\\(["'])/g, '$1') })); if (!cand.length) continue;
         const { a, b } = await AI.judgePair({ mode: 'judge', lang, items: cand });
         for (const x of cand) {
           const slangKept = x.tr.toLowerCase().includes(x.k.split('|')[0].split(' ')[0]) || x.k.endsWith('|hook');   // the example must keep the English slang

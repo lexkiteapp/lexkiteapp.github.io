@@ -11,9 +11,8 @@
  "lines": [
   {
    "id": "h",
-   "text": "Big exam tomorrow. I'm scared!",
-   "pause": 1.25,
-   "speed": 1.4
+   "text": "Big test. I'm scared!",
+   "pause": 1.25
   },
   {
    "id": "k",
@@ -80,15 +79,15 @@
  },
  "hook": {
   "line": "h",
-  "text": "Big exam tomorrow. I'm scared!"
+  "text": "Big test. I'm scared!"
  },
  "src": {
   "slang": "you've got this"
  },
  "est": {
-  "words": 19,
-  "seconds": 11.4,
-  "wpm": 100
+  "words": 18,
+  "seconds": 11.0,
+  "wpm": 98
  },
  "publish": {
   "title": "What does \"you've got this\" mean?",
@@ -102,7 +101,7 @@
    "#englishtips"
   ],
   "link": "https://lexkite.com/app/#/phrases",
-  "script_words": 13,
+  "script_words": 12,
   "platforms": {
    "youtube": {
     "title": "What does \"you've got this\" mean?",

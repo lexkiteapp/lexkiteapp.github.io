@@ -11,9 +11,8 @@
  "lines": [
   {
    "id": "h",
-   "text": "Everyone's sad, and he jokes!",
-   "pause": 0.55,
-   "speed": 1.4
+   "text": "We're sad. He jokes?",
+   "pause": 0.55
   },
   {
    "id": "k",
@@ -76,15 +75,15 @@
  },
  "hook": {
   "line": "h",
-  "text": "Everyone's sad, and he jokes!"
+  "text": "We're sad. He jokes?"
  },
  "src": {
   "slang": "read the room"
  },
  "est": {
-  "words": 21,
-  "seconds": 11.4,
-  "wpm": 111
+  "words": 20,
+  "seconds": 11.0,
+  "wpm": 109
  },
  "publish": {
   "title": "What does \"read the room\" mean?",
@@ -98,7 +97,7 @@
    "#englishtips"
   ],
   "link": "https://lexkite.com/app/#/phrases",
-  "script_words": 13,
+  "script_words": 12,
   "platforms": {
    "youtube": {
     "title": "What does \"read the room\" mean?",

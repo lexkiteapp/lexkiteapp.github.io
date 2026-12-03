@@ -11,9 +11,8 @@
  "lines": [
   {
    "id": "h",
-   "text": "You forgot your homework again?",
-   "pause": 0.55,
-   "speed": 1.4
+   "text": "No homework done again?!",
+   "pause": 0.55
   },
   {
    "id": "k",
@@ -70,7 +69,7 @@
    "why": "It sounds disrespectful."
   },
   "l1": "Alter",
-  "l1_hook": "Du hast deine Hausaufgaben schon wieder vergessen, \"bruh\"?",
+  "l1_hook": "Wieder keine Hausaufgaben erledigt? \"bruh\"!",
   "l1_ex": "\"Bruh\", du hast deine Hausaufgaben schon wieder vergessen?",
   "right": "bruh",
   "native": {
@@ -94,16 +93,16 @@
  },
  "hook": {
   "line": "h",
-  "text": "You forgot your homework again?"
+  "text": "No homework done again?!"
  },
  "src": {
   "slang": "bruh"
  },
  "lang": "de",
  "est": {
-  "words": 18,
-  "seconds": 10.3,
-  "wpm": 105
+  "words": 17,
+  "seconds": 10.0,
+  "wpm": 102
  },
  "publish": {
   "title": "Was heißt “bruh”?",
@@ -116,7 +115,7 @@
    "#lexkite"
   ],
   "link": "https://lexkite.com/app/#/phrases",
-  "script_words": 11,
+  "script_words": 10,
   "platforms": {
    "youtube": {
     "title": "Was heißt “bruh”?",

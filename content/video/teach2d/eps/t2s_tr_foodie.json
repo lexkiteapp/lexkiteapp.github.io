@@ -11,9 +11,8 @@
  "lines": [
   {
    "id": "h",
-   "text": "She reviews every restaurant in town!",
-   "pause": 0.55,
-   "speed": 1.4
+   "text": "She knows every café!",
+   "pause": 1.25
   },
   {
    "id": "k",
@@ -22,12 +21,12 @@
   },
   {
    "id": "m",
-   "text": "A person who loves good food.",
+   "text": "A person who loves food.",
    "pause": 0.2
   },
   {
    "id": "e",
-   "text": "My sister is a total foodie.",
+   "text": "My sister is a foodie.",
    "pause": 2.4,
    "quiz": true
   },
@@ -38,11 +37,15 @@
   }
  ],
  "expr": "love",
+ "pose": {
+  "clip": "clap",
+  "after": "h"
+ },
  "data": {
   "key": "foodie",
   "forms": [],
   "ipa": "/ˈfuːdi/",
-  "mean": "A person who loves good food.",
+  "mean": "A person who loves food.",
   "define": "Someone who enjoys trying and talking about food.",
   "vi": "Người mê ẩm thực",
   "reg": "casual",
@@ -52,7 +55,7 @@
   "theme": "food",
   "example": {
    "ctx": "Talking about a new spot",
-   "text": "My sister is a total foodie."
+   "text": "My sister is a foodie."
   },
   "variant": "misuse",
   "quiz": {
@@ -68,14 +71,14 @@
    "why": "A chef cooks; a foodie loves eating."
   },
   "l1": "yemek meraklısı",
-  "l1_hook": "Şehirdeki her restoranı inceliyor! 'Foodie'.",
-  "l1_ex": "Kız kardeşim tam bir \"foodie\".",
+  "l1_hook": "O bir \"foodie\" ve her kafeyi biliyor!",
+  "l1_ex": "Kız kardeşim bir \"foodie\".",
   "right": "foodie",
   "native": {
    "hook": "“foodie” ne demek?",
-   "tip": "“foodie” = yemek meraklısı. Örnek: “My sister is a total foodie.”",
-   "caption": "“foodie” ne demek?\n“foodie” = yemek meraklısı.\nÖrnek: “My sister is a total foodie.” (Kız kardeşim tam bir \"foodie\".)\nLexkite ile İngilizce argoyu ücretsiz öğren.",
-   "comment": "Cevap: “foodie” = yemek meraklısı. “My sister is a total foodie.” Ücretsiz daha fazla pratik: {link}",
+   "tip": "“foodie” = yemek meraklısı. Örnek: “My sister is a foodie.”",
+   "caption": "“foodie” ne demek?\n“foodie” = yemek meraklısı.\nÖrnek: “My sister is a foodie.” (Kız kardeşim bir \"foodie\".)\nLexkite ile İngilizce argoyu ücretsiz öğren.",
+   "comment": "Cevap: “foodie” = yemek meraklısı. “My sister is a foodie.” Ücretsiz daha fazla pratik: {link}",
    "hashtags": [
     "#ingilizceöğren",
     "#ingilizcekonuşma",
@@ -92,21 +95,21 @@
  },
  "hook": {
   "line": "h",
-  "text": "She reviews every restaurant in town!"
+  "text": "She knows every café!"
  },
  "src": {
   "slang": "foodie"
  },
  "lang": "tr",
  "est": {
-  "words": 21,
-  "seconds": 11.4,
-  "wpm": 111
+  "words": 17,
+  "seconds": 10.7,
+  "wpm": 96
  },
  "publish": {
   "title": "“foodie” ne demek?",
   "keyword": "foodie",
-  "value": "“foodie” = yemek meraklısı. Örnek: “My sister is a total foodie.”",
+  "value": "“foodie” = yemek meraklısı. Örnek: “My sister is a foodie.”",
   "hashtags": [
    "#ingilizceöğren",
    "#ingilizcekonuşma",
@@ -114,11 +117,11 @@
    "#lexkite"
   ],
   "link": "https://lexkite.com/app/#/phrases",
-  "script_words": 14,
+  "script_words": 11,
   "platforms": {
    "youtube": {
     "title": "“foodie” ne demek?",
-    "description": "“foodie” = yemek meraklısı. Örnek: “My sister is a total foodie.”\n\n“foodie” ne demek?\n“foodie” = yemek meraklısı.\nÖrnek: “My sister is a total foodie.” (Kız kardeşim tam bir \"foodie\".)\nLexkite ile İngilizce argoyu ücretsiz öğren.\n\nhttps://lexkite.com/app/#/phrases\n\n#ingilizceöğren #ingilizcekonuşma #ingilizce #lexkite",
+    "description": "“foodie” = yemek meraklısı. Örnek: “My sister is a foodie.”\n\n“foodie” ne demek?\n“foodie” = yemek meraklısı.\nÖrnek: “My sister is a foodie.” (Kız kardeşim bir \"foodie\".)\nLexkite ile İngilizce argoyu ücretsiz öğren.\n\nhttps://lexkite.com/app/#/phrases\n\n#ingilizceöğren #ingilizcekonuşma #ingilizce #lexkite",
     "tags": [
      "foodie",
      "learn english",
@@ -126,10 +129,10 @@
     ]
    },
    "facebook": {
-    "text": "“foodie” ne demek?\n“foodie” = yemek meraklısı.\nÖrnek: “My sister is a total foodie.” (Kız kardeşim tam bir \"foodie\".)\nLexkite ile İngilizce argoyu ücretsiz öğren.\n\nhttps://lexkite.com/app/#/phrases"
+    "text": "“foodie” ne demek?\n“foodie” = yemek meraklısı.\nÖrnek: “My sister is a foodie.” (Kız kardeşim bir \"foodie\".)\nLexkite ile İngilizce argoyu ücretsiz öğren.\n\nhttps://lexkite.com/app/#/phrases"
    },
    "instagram": {
-    "caption": "“foodie” ne demek?\n\n“foodie” = yemek meraklısı. Örnek: “My sister is a total foodie.”\n\nlexkite.com",
+    "caption": "“foodie” ne demek?\n\n“foodie” = yemek meraklısı. Örnek: “My sister is a foodie.”\n\nlexkite.com",
     "hashtags": [
      "#ingilizceöğren",
      "#ingilizcekonuşma",
@@ -138,10 +141,10 @@
     ]
    },
    "tiktok": {
-    "caption": "“foodie” ne demek? “foodie” = yemek meraklısı. Örnek: “My sister is a total foodie.” #ingilizceöğren #ingilizcekonuşma #ingilizce"
+    "caption": "“foodie” ne demek? “foodie” = yemek meraklısı. Örnek: “My sister is a foodie.” #ingilizceöğren #ingilizcekonuşma #ingilizce"
    }
   },
-  "first_comment": "Cevap: “foodie” = yemek meraklısı. “My sister is a total foodie.” Ücretsiz daha fazla pratik: {link}",
+  "first_comment": "Cevap: “foodie” = yemek meraklısı. “My sister is a foodie.” Ücretsiz daha fazla pratik: {link}",
   "lang": "tr"
  }
 }

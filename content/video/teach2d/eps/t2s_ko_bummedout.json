@@ -11,9 +11,8 @@
  "lines": [
   {
    "id": "h",
-   "text": "Trip canceled. Everyone is sad!",
-   "pause": 0.55,
-   "speed": 1.4
+   "text": "Trip canceled. So sad!",
+   "pause": 1.25
   },
   {
    "id": "k",
@@ -38,6 +37,10 @@
   }
  ],
  "expr": "sad",
+ "pose": {
+  "clip": "empathy",
+  "after": "h"
+ },
  "data": {
   "key": "bummed out",
   "forms": [
@@ -70,7 +73,7 @@
    "why": "It's too light for deep grief."
   },
   "l1": "우울한",
-  "l1_hook": "여행이 취소됐어. 모두 \"bummed out\" 했어.",
+  "l1_hook": "여행 취소됐어. 완전 bummed out.",
   "l1_ex": "나 이번 여행 취소되어서 완전히 'bummed out' 상태야.",
   "right": "bummed out",
   "native": {
@@ -94,16 +97,16 @@
  },
  "hook": {
   "line": "h",
-  "text": "Trip canceled. Everyone is sad!"
+  "text": "Trip canceled. So sad!"
  },
  "src": {
   "slang": "bummed out"
  },
  "lang": "ko",
  "est": {
-  "words": 20,
-  "seconds": 10.8,
-  "wpm": 111
+  "words": 19,
+  "seconds": 11.2,
+  "wpm": 102
  },
  "publish": {
   "title": "“bummed out” 무슨 뜻일까요?",
@@ -116,7 +119,7 @@
    "#lexkite"
   ],
   "link": "https://lexkite.com/app/#/phrases",
-  "script_words": 13,
+  "script_words": 12,
   "platforms": {
    "youtube": {
     "title": "“bummed out” 무슨 뜻일까요?",

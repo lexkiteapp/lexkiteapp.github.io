@@ -11,9 +11,8 @@
  "lines": [
   {
    "id": "h",
-   "text": "Surprise! Dessert costs nothing today!",
-   "pause": 0.55,
-   "speed": 1.4
+   "text": "Free dessert today? Really?",
+   "pause": 0.55
   },
   {
    "id": "k",
@@ -76,15 +75,15 @@
  },
  "hook": {
   "line": "h",
-  "text": "Surprise! Dessert costs nothing today!"
+  "text": "Free dessert today? Really?"
  },
  "src": {
   "slang": "on the house"
  },
  "est": {
-  "words": 21,
-  "seconds": 11.4,
-  "wpm": 111
+  "words": 20,
+  "seconds": 11.0,
+  "wpm": 109
  },
  "publish": {
   "title": "What does \"on the house\" mean?",
@@ -98,7 +97,7 @@
    "#englishtips"
   ],
   "link": "https://lexkite.com/app/#/phrases",
-  "script_words": 14,
+  "script_words": 13,
   "platforms": {
    "youtube": {
     "title": "What does \"on the house\" mean?",

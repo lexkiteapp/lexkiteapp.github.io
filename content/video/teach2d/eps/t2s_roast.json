@@ -11,8 +11,8 @@
  "lines": [
   {
    "id": "h",
-   "text": "My friends mocked my hat. Lovingly!",
-   "pause": 0.55,
+   "text": "They joked about my hat!",
+   "pause": 1.25,
    "speed": 1.4
   },
   {
@@ -38,6 +38,10 @@
   }
  ],
  "expr": "laugh",
+ "pose": {
+  "clip": "laugh",
+  "after": "h"
+ },
  "data": {
   "key": "roast",
   "forms": [
@@ -78,15 +82,15 @@
  },
  "hook": {
   "line": "h",
-  "text": "My friends mocked my hat. Lovingly!"
+  "text": "They joked about my hat!"
  },
  "src": {
   "slang": "roast"
  },
  "est": {
-  "words": 20,
-  "seconds": 11.0,
-  "wpm": 109
+  "words": 19,
+  "seconds": 11.4,
+  "wpm": 100
  },
  "publish": {
   "title": "What does \"roast\" mean?",
@@ -100,7 +104,7 @@
    "#englishtips"
   ],
   "link": "https://lexkite.com/app/#/phrases",
-  "script_words": 14,
+  "script_words": 13,
   "platforms": {
    "youtube": {
     "title": "What does \"roast\" mean?",

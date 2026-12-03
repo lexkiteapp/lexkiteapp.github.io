@@ -24,6 +24,16 @@ for r in gen.load_auto()['rows']:
     if r['template'] == 'slang': assert not gen.data_gate(r), (r['id'], gen.data_gate(r))
 print('✓ teach2d-slang')
 
+# voice clock (CI runs 46589877978..46882152201: hook spoken by 2.4-2.6 s, reels 13.0-14.4 s): a slang reel is voiced at the spec speeds, never re-slowed to caption cps
+import pace  # noqa: E402
+assert pace.keep_speed(dict(template='slang')) and not pace.keep_speed(dict(template='usuk'))
+assert abs(pace.respeed(1.4, 5.6) - 1.15) < 1e-9 and pace.respeed(0.7, 9) == 0.6   # a fast hook is scaled from 1.4, not from the 1.1 default
+assert abs(pace.fit(1.4, 3.65, 5, True) - 1.4 * pace.UP / 3.65) < 1e-9 and pace.fit(1.4, 3.65, 5, False) is None and pace.fit(1.1, 4.5, 9, True) is None and pace.fit(1.4, 3.0, 2, True) is None and pace.fit(1.8, 3.0, 5, True) == pace.FAST
+assert pace.UP < pace.TARGET and pace.HOOK_AT < 2.2 and pace.REEL_AT < 13
+_W = open(f'{ROOT}/.github/workflows/teach-video.yml').read()
+assert 'keep=pace.keep_speed(e)' in _W and _W.index('export NV_KEEP_SPEED=') < _W.index('pilot5_voice.py lines.json vo   #'), 'voice job must keep the slang spec speeds'
+assert "os.environ.get('NV_KEEP_SPEED')" in open(f'{ROOT}/scripts/cine/news_voice.py').read()
+
 # L1 pages: with page-language texts present, every language builds a valid clip whose post copy is in that language (publish_meta + build_l1)
 SAMPLE = dict(vi=('Nói thật đó', 'Ngon nhất phố, tin không?', 'Pizza này ngon nhất phố, no cap.'), ar=('أنا لا أكذب', 'أفضل بيتزا؟ صدقني!', 'هذه البيتزا الأفضل، no cap.'),
               de=('Ich lüge nicht', 'Beste Pizza der Stadt?', 'Diese Pizza ist die beste, no cap.'), es=('No miento', '¿La mejor pizza?', 'Esta pizza es la mejor, no cap.'),

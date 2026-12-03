@@ -11,8 +11,8 @@
  "lines": [
   {
    "id": "h",
-   "text": "We smile, but we compete!",
-   "pause": 0.55,
+   "text": "We're friends, but we compete!",
+   "pause": 1.25,
    "speed": 1.4
   },
   {
@@ -22,12 +22,12 @@
   },
   {
    "id": "m",
-   "text": "A friend who is also a rival.",
+   "text": "A friend and a rival.",
    "pause": 0.2
   },
   {
    "id": "e",
-   "text": "She's my frenemy, always competing with me.",
+   "text": "She's my frenemy at school.",
    "pause": 2.4,
    "quiz": true
   },
@@ -38,13 +38,17 @@
   }
  ],
  "expr": "confused",
+ "pose": {
+  "clip": "thinking",
+  "after": "h"
+ },
  "data": {
   "key": "frenemy",
   "forms": [
    "frenemies"
   ],
   "ipa": "/ˈfrenəmi/",
-  "mean": "A friend who is also a rival.",
+  "mean": "A friend and a rival.",
   "define": "Someone who acts friendly but competes with you.",
   "vi": "Bạn mà như đối thủ",
   "reg": "casual",
@@ -54,7 +58,7 @@
   "theme": "drama",
   "example": {
    "ctx": "Talking about a classmate",
-   "text": "She's my frenemy, always competing with me."
+   "text": "She's my frenemy at school."
   },
   "variant": "misuse",
   "quiz": {
@@ -78,20 +82,20 @@
  },
  "hook": {
   "line": "h",
-  "text": "We smile, but we compete!"
+  "text": "We're friends, but we compete!"
  },
  "src": {
   "slang": "frenemy"
  },
  "est": {
-  "words": 22,
-  "seconds": 11.7,
-  "wpm": 112
+  "words": 18,
+  "seconds": 11.0,
+  "wpm": 98
  },
  "publish": {
   "title": "What does \"frenemy\" mean?",
   "keyword": "frenemy",
-  "value": "Frenemy = A friend who is also a rival. Example: \"She's my frenemy, always competing with me.\" (casual English).",
+  "value": "Frenemy = A friend and a rival. Example: \"She's my frenemy at school.\" (casual English).",
   "hashtags": [
    "#englishslang",
    "#learnenglish",
@@ -100,11 +104,11 @@
    "#englishtips"
   ],
   "link": "https://lexkite.com/app/#/phrases",
-  "script_words": 14,
+  "script_words": 12,
   "platforms": {
    "youtube": {
     "title": "What does \"frenemy\" mean?",
-    "description": "Frenemy = A friend who is also a rival. Example: \"She's my frenemy, always competing with me.\" (casual English).\n\nLearn real slang free, free: https://lexkite.com/app/#/phrases\n\nSeries: Slang Card · Teacher: Ama\n\n#englishslang #learnenglish #slang #speakenglish #englishtips",
+    "description": "Frenemy = A friend and a rival. Example: \"She's my frenemy at school.\" (casual English).\n\nLearn real slang free, free: https://lexkite.com/app/#/phrases\n\nSeries: Slang Card · Teacher: Ama\n\n#englishslang #learnenglish #slang #speakenglish #englishtips",
     "tags": [
      "frenemy",
      "Slang Card",
@@ -113,10 +117,10 @@
     ]
    },
    "facebook": {
-    "text": "What does \"frenemy\" mean?\n\nFrenemy = A friend who is also a rival. Example: \"She's my frenemy, always competing with me.\" (casual English).\n\nLearn real slang free, free: https://lexkite.com/app/#/phrases"
+    "text": "What does \"frenemy\" mean?\n\nFrenemy = A friend and a rival. Example: \"She's my frenemy at school.\" (casual English).\n\nLearn real slang free, free: https://lexkite.com/app/#/phrases"
    },
    "instagram": {
-    "caption": "What does \"frenemy\" mean?\n\nFrenemy = A friend who is also a rival. Example: \"She's my frenemy, always competing with me.\" (casual English).\n\nLearn real slang free: link in bio.",
+    "caption": "What does \"frenemy\" mean?\n\nFrenemy = A friend and a rival. Example: \"She's my frenemy at school.\" (casual English).\n\nLearn real slang free: link in bio.",
     "hashtags": [
      "#englishslang",
      "#learnenglish",
@@ -129,6 +133,6 @@
     "caption": "What does \"frenemy\" mean? #englishslang #learnenglish #slang"
    }
   },
-  "first_comment": "Don't call your best friend your 'frenemy'. It suggests you secretly dislike her. Real example: \"She's my frenemy, always competing with me.\" More real English slang, free: {link}"
+  "first_comment": "Don't call your best friend your 'frenemy'. It suggests you secretly dislike her. Real example: \"She's my frenemy at school.\" More real English slang, free: {link}"
  }
 }

@@ -11,7 +11,7 @@
  "lines": [
   {
    "id": "h",
-   "text": "Honest opinion about that movie?",
+   "text": "Did you like the movie?",
    "pause": 0.55,
    "speed": 1.4
   },
@@ -70,7 +70,7 @@
    "why": "Texting shorthand looks unprofessional."
   },
   "l1": "솔직히 말해서",
-  "l1_hook": "그 영화에 대한 솔직한 의견이 뭐야?",
+  "l1_hook": "ngl, 영화 어땠어?",
   "l1_ex": "'ngl', 그 영화 정말 좋았어.",
   "right": "ngl",
   "native": {
@@ -94,7 +94,7 @@
  },
  "hook": {
   "line": "h",
-  "text": "Honest opinion about that movie?"
+  "text": "Did you like the movie?"
  },
  "src": {
   "slang": "ngl"
