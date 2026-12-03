@@ -1014,4 +1014,6 @@ Khóa khung app cần ngay → để ở nhóm gốc hoặc en/xcore.js; scripts
 'Bấm để lưu': 'Tap to save',
 'Gợi ý tiếp theo': 'Recommended next',
 '{n} dạng câu hỏi': '{n} question types',
+'Luyện từng phần': 'Practice by part',
+'{n} phần': '{n} parts',
 }); })(typeof self !== 'undefined' ? self : this);

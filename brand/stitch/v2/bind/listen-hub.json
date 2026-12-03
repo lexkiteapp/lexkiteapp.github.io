@@ -1,0 +1,217 @@
+{
+ "_doc": "Luyện nghe IELTS (#/listening, cờ ux1) – d do web/js/listen-hub.js dựng từ window.LISTENING + state.game.listenDone/listenBest: hàng tab đề (Test n, ✓ khi đã có band, giữ đề ở localStorage vb.listenT), thẻ đề (thi thử 40 câu → #/listen-test/n, band tốt nhất), mỗi phần một thẻ (người nói + giọng, điểm/10, Luyện tập · Nghe 1 lần · Chép chính tả), giáo viên + mẹo giọng đọc, 5 mẹo làm bài. Đầu trang + chân của mẫu = thanh trên chung.",
+ "remove": [
+  ":scope > main > div:nth-child(2) > footer",
+  ":scope > main > header"
+ ],
+ "swap": {
+  "max-w-[390px]": "",
+  "min-h-screen": "min-h-0",
+  "border-dashed": "border-transparent",
+  "fill-icon": ""
+ },
+ "cls": {
+  ":scope": {
+   "justify-center": "'flex-col'"
+  }
+ },
+ "text": {
+  "Listening exam tips": "d.tipsT",
+  "IELTS Audio Strategist": "d.coachName"
+ },
+ "html": {
+  ":scope > main > div:nth-child(2) > section:nth-child(2) > div:nth-child(2) > div:nth-child(1) > span": "e(d.num)",
+  ":scope > main > div:nth-child(2) > section:nth-child(2) > div:nth-child(2) > div:nth-child(1) > div > h2": "e(d.testT)",
+  ":scope > main > div:nth-child(2) > section:nth-child(2) > div:nth-child(2) > div:nth-child(1) > div > p": "e(d.desc)",
+  ":scope > main > div:nth-child(2) > section:nth-child(2) > div:nth-child(2) > div:nth-child(2) > span:nth-child(1)": "e(d.bandL)",
+  ":scope > main > div:nth-child(2) > section:nth-child(2) > div:nth-child(2) > div:nth-child(2) > span:nth-child(2)": "e(d.band)",
+  ":scope > main > div:nth-child(2) > section:nth-child(2) > div:nth-child(3) > div:nth-child(1) > span:nth-child(2)": "e(d.mins)",
+  ":scope > main > div:nth-child(2) > section:nth-child(2) > div:nth-child(3) > div:nth-child(2) > span:nth-child(2)": "e(d.items)",
+  ":scope > main > div:nth-child(2) > section:nth-child(2) > div:nth-child(3) > div:nth-child(3) > span:nth-child(2)": "e(d.once)",
+  ":scope > main > div:nth-child(2) > section:nth-child(2) > button > span:nth-child(2)": "e(d.fullL)",
+  ":scope > main > div:nth-child(2) > div:nth-child(3) > h3": "e(d.partsT)",
+  ":scope > main > div:nth-child(2) > div:nth-child(3) > span": "e(d.partsN)",
+  ":scope > main > div:nth-child(2) > section:nth-child(4) > div:nth-child(2) > div:nth-child(1)": "d.teacher",
+  ":scope > main > div:nth-child(2) > section:nth-child(4) > div:nth-child(2) > div:nth-child(2) > span": "e(d.coachT)",
+  ":scope > main > div:nth-child(2) > section:nth-child(4) > div:nth-child(2) > div:nth-child(2) > p": "d.coach",
+  ":scope > main > div:nth-child(2) > section:nth-child(5) > ol > li:nth-child(1) > p": "d.tips[0]",
+  ":scope > main > div:nth-child(2) > section:nth-child(5) > ol > li:nth-child(2) > p": "d.tips[1]",
+  ":scope > main > div:nth-child(2) > section:nth-child(5) > ol > li:nth-child(3) > p": "d.tips[2]",
+  ":scope > main > div:nth-child(2) > section:nth-child(5) > ol > li:nth-child(4) > p": "d.tips[3]",
+  ":scope > main > div:nth-child(2) > section:nth-child(5) > ol > li:nth-child(5) > p": "d.tips[4]"
+ },
+ "attr": {
+  ":scope > main > div:nth-child(2) > section:nth-child(1)": {
+   "aria-label": "d.testsL"
+  },
+  ":scope > main > div:nth-child(2) > section:nth-child(2) > button": {
+   "data-href": "d.fullHref"
+  },
+  ":scope > main > div:nth-child(2) > section:nth-child(4) > div:nth-child(2) > div:nth-child(1)": {
+   "aria-label": "d.coachName"
+  }
+ },
+ "repeat": [
+  {
+   "list": "d.tabs",
+   "as": "r",
+   "variants": {
+    "onok": ":scope > main > div:nth-child(2) > section:nth-child(1) > div > button:nth-child(1)",
+    "on": ":scope > main > div:nth-child(2) > section:nth-child(1) > div > button:nth-child(1)",
+    "off": ":scope > main > div:nth-child(2) > section:nth-child(1) > div > button:nth-child(2)"
+   },
+   "samples": ":scope > main > div:nth-child(2) > section:nth-child(1) > div > button",
+   "pick": "r.on ? (r.ok ? 'onok' : 'on') : 'off'",
+   "bind": {
+    "onok": {
+     "tag": {
+      ":scope": {
+       "to": "a"
+      }
+     },
+     "attr": {
+      ":scope": {
+       "href": "r.href",
+       "aria-current": "'page'"
+      }
+     },
+     "html": {
+      ":scope > span:nth-child(1)": "e(r.name)"
+     }
+    },
+    "on": {
+     "tag": {
+      ":scope": {
+       "to": "a"
+      }
+     },
+     "attr": {
+      ":scope": {
+       "href": "r.href",
+       "aria-current": "'page'"
+      }
+     },
+     "html": {
+      ":scope > span:nth-child(1)": "e(r.name)"
+     },
+     "remove": [
+      ":scope > span:nth-child(2)"
+     ]
+    },
+    "off": {
+     "tag": {
+      ":scope": {
+       "to": "a"
+      }
+     },
+     "attr": {
+      ":scope": {
+       "href": "r.href"
+      }
+     },
+     "html": {
+      ":scope": "e(r.name + (r.ok ? ' ✓' : ''))"
+     }
+    }
+   }
+  },
+  {
+   "list": "d.parts",
+   "as": "r",
+   "variants": {
+    "done": ":scope > main > div:nth-child(2) > article:nth-child(4)",
+    "new": ":scope > main > div:nth-child(2) > article:nth-child(6)"
+   },
+   "samples": ":scope > main > div:nth-child(2) > article",
+   "pick": "r.v",
+   "bind": {
+    "done": {
+     "html": {
+      ":scope > div:nth-child(1) > span:nth-child(1)": "e(r.part)",
+      ":scope > div:nth-child(2) > h4": "e(r.title)",
+      ":scope > div:nth-child(2) > p": "e(r.topic)",
+      ":scope > div:nth-child(4) > button:nth-child(1) > span:nth-child(2)": "e(r.pL)",
+      ":scope > div:nth-child(4) > button:nth-child(2)": "e(r.onceL)",
+      ":scope > div:nth-child(4) > button:nth-child(3)": "e(r.dictL)"
+     },
+     "text": {
+      "8/10": "r.score"
+     },
+     "attr": {
+      ":scope > div:nth-child(4) > button:nth-child(1)": {
+       "data-href": "r.href"
+      },
+      ":scope > div:nth-child(4) > button:nth-child(2)": {
+       "data-href": "r.href + '?mode=exam'"
+      },
+      ":scope > div:nth-child(4) > button:nth-child(3)": {
+       "data-href": "r.dict"
+      }
+     },
+     "repeat": [
+      {
+       "list": "r.spk",
+       "as": "s",
+       "variants": {
+        "one": ":scope > div:nth-child(3) > span:nth-child(1)"
+       },
+       "samples": ":scope > div:nth-child(3) > span",
+       "bind": {
+        "one": {
+         "html": {
+          ":scope > span": "e(s.flag)"
+         },
+         "text": {
+          "Daniel (Enquiry officer)": "s.name"
+         }
+        }
+       }
+      }
+     ]
+    },
+    "new": {
+     "html": {
+      ":scope > div:nth-child(1) > span:nth-child(1)": "e(r.part)",
+      ":scope > div:nth-child(1) > span:nth-child(2)": "e(r.newL)",
+      ":scope > div:nth-child(2) > h4": "e(r.title)",
+      ":scope > div:nth-child(2) > p": "e(r.topic)",
+      ":scope > div:nth-child(4) > button:nth-child(1) > span:nth-child(2)": "e(r.pL)",
+      ":scope > div:nth-child(4) > button:nth-child(2)": "e(r.onceL)",
+      ":scope > div:nth-child(4) > button:nth-child(3)": "e(r.dictL)"
+     },
+     "attr": {
+      ":scope > div:nth-child(4) > button:nth-child(1)": {
+       "data-href": "r.href"
+      },
+      ":scope > div:nth-child(4) > button:nth-child(2)": {
+       "data-href": "r.href + '?mode=exam'"
+      },
+      ":scope > div:nth-child(4) > button:nth-child(3)": {
+       "data-href": "r.dict"
+      }
+     },
+     "repeat": [
+      {
+       "list": "r.spk",
+       "as": "s",
+       "variants": {
+        "one": ":scope > div:nth-child(3) > span:nth-child(1)"
+       },
+       "samples": ":scope > div:nth-child(3) > span",
+       "bind": {
+        "one": {
+         "html": {
+          ":scope > span": "e(s.flag)"
+         },
+         "text": {
+          "Dr. Evans (Tutor)": "s.name"
+         }
+        }
+       }
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

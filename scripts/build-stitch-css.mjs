@@ -33,6 +33,7 @@ const V2DATA = {
   'lesson-complete': ['web/js/lesson/ui.js'],
   'lesson-question': ['web/js/lesson/ui.js'],
   library: ['web/js/ux1-lib.js'],
+  'listen-hub': ['web/js/listen-hub.js'],
   'lsn-levelup': ['web/js/lesson/ui.js'],
   me: ['web/js/ux1-me.js'],
   mistakes: ['web/cpack/ux1/mistakes.js'],
