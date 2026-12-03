@@ -1,0 +1,59 @@
+{
+  "v": 1,
+  "tl": "ko",
+  "variant": "ko-KR",
+  "status": "reviewed",
+  "source": {
+    "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 ko_full",
+    "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/ko/ko_full.txt",
+    "license": "CC BY-SA 4.0 (dữ liệu) – chỉ dùng thứ hạng để chọn từ; ghi công trong spec"
+  },
+  "words": [
+    {
+      "word": "최선",
+      "pos": "n",
+      "pron": "최선",
+      "romaja": "choeseon",
+      "topik": 2,
+      "hanja": "最善",
+      "ipa": "tɕʰwesʌn",
+      "gl": {
+        "vi": "tốt nhất",
+        "en": "the best",
+        "es": "lo mejor",
+        "pt": "o melhor",
+        "fr": "le meilleur",
+        "de": "das Beste",
+        "id": "yang terbaik",
+        "th": "ที่ดีที่สุด",
+        "zh": "最佳",
+        "ja": "最善",
+        "ko": "최선",
+        "hi": "सबसे अच्छा",
+        "ar": "الأفضل",
+        "ru": "лучшее",
+        "tr": "en iyisi"
+      },
+      "ex": {
+        "ko": "그게 최선이에요.",
+        "en": "That's the best."
+      },
+      "exForm": "최선이에요",
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+        "scores": [
+          5,
+          5
+        ],
+        "fixed": "openai/gpt-oss-120b",
+        "spot": true
+      },
+      "rank": 13632
+    }
+  ]
+}
