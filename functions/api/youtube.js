@@ -18,7 +18,7 @@
  *   matches the description marker "lk:<clip>", checks unlisted/public + processing done + duration → status 'done' → op ids → web manifest
  *   embeds YouTube exactly like an API upload. 'api': the resumable upload path above (needs youtube.upload). Never browser bots / cookies. */
 import { isD1Limit, D1_LIMIT_BODY } from './_d1limit.js';
-import { healthVerdict, localDate, localHM, normCfg, capCfg, pickEmbed, validTz, LANG_TZ, zonedToMs, peakOk, peakSlot } from './_distribution.js';
+import { healthVerdict, localDate, localHM, normCfg, capCfg, pickEmbed, validTz, LANG_TZ, zonedToMs, peakOk, peakSlot, dayCapOf, gapOf } from './_distribution.js';
 import { guardBg } from './_d1guard.js';
 import { clipLang } from './_social_audit.js';
 import { adminGate, adminAudit, adminCors } from './admin.js';
@@ -441,12 +441,8 @@ const ADMIN_OPS = {
     if ((await modeOf(db, env)) !== 'api') return { status: 409, error: 'mode-manual' };
     const now = Date.now(), apply = b.apply === true, max = Math.min(40, Math.max(1, +b.max || 20)), out = { apply, candidates: 0, changed: [], skipped: [], quota_left: null };
     const rows = await all(db, "SELECT clip, channel_id, video_id, publish_at, status FROM yt_queue WHERE status IN ('uploading', 'done') AND video_id IS NOT NULL AND channel_id IS NOT NULL AND publish_at > ? ORDER BY publish_at", new Date(now + 36e5).toISOString());
-    const todo = [];
-    for (const r of rows) {
-      const x = await chanCfg(db, r.channel_id), tz = x.cfg.tz, ms = Date.parse(r.publish_at); if (!tz || !ms || peakOk(ms, tz)) continue;
-      const np = peakSlot(localDate(ms, tz), tz, r.channel_id, [], 0); if (np == null || np <= now + 36e5) { out.skipped.push({ clip: r.clip, why: 'no-slot' }); continue; }
-      todo.push({ r, np });
-    }
+    const todo = [], byCh = new Map(); for (const r of rows) (byCh.get(r.channel_id) || byCh.set(r.channel_id, []).get(r.channel_id)).push(r);
+    for (const [ch, list] of byCh) { const x = await chanCfg(db, ch); todo.push(...retimePlan(list, { tz: x.cfg.tz, lang: x.cfg.lang, daily_cap: x.cfg.daily_cap, now, ch, skipped: out.skipped })); }
     out.candidates = todo.length;
     for (const { r, np } of todo.slice(0, max)) {
       const to = new Date(np).toISOString(), item = { clip: r.clip, channel_id: r.channel_id, video_id: r.video_id, from: r.publish_at, to };
@@ -512,6 +508,24 @@ export async function chanForLang(db, lang) {
 export function fillPick(items, lang, taken, held, need) {
   return (items || []).filter(it => it && String(it.lang || 'en').toLowerCase() === lang && it.qa && it.qa.status === 'pass' && !it.rejected && !it.paused && it.drive && it.drive.video && !it.drive.video.retired && !taken.has(it.id) && CLIP.test(String(it.id)) && (it.title || it.point)
     && !(held.get(it.id) && (held.get(it.id).deleted || ['rejected', 'paused'].includes(held.get(it.id).state)))).slice(0, Math.min(Math.max(0, need), 100)).map(it => ({ id: it.id, lang }));
+}
+/** Kế hoạch đổi giờ (thuần, test: scripts/test/yt-fill.mjs) cho hàng của MỘT kênh: video lệch giờ cao điểm địa phương HOẶC dư trên ngày đã đủ trần (kênh bản ngữ 1/ngày)
+ *  → giờ cao điểm của ngày đó, hoặc ngày kế tiếp còn chỗ (≤ 30 ngày); không trùng phút với video khác của kênh (cách ≥ giãn cách kênh, sàn 60 phút).
+ *  03/12: bản cũ gọi peakSlot(…, [], 0) cho từng video → 2 video ko cùng ngày nhận CÙNG phút 09:10Z (over-day vẫn còn). → [{ r, np }]. */
+export function retimePlan(list, { tz, lang, daily_cap, now, ch, skipped = [] }) {
+  if (!tz) return [];
+  const cap = dayCapOf(lang, daily_cap), gap = Math.max(60, gapOf(lang, 0)) * 6e4, day = ms => localDate(ms, tz), next = d => day(zonedToMs(d, '12:00', tz) + 864e5);
+  const rows = list.map(r => ({ r, ms: Date.parse(r.publish_at) })).filter(x => x.ms).sort((a, b) => a.ms - b.ms), cnt = {}, times = rows.map(x => x.ms), out = [];
+  for (const x of rows) cnt[day(x.ms)] = (cnt[day(x.ms)] || 0) + 1;
+  for (const x of rows) {
+    let d = day(x.ms); if (peakOk(x.ms, tz) && cnt[d] <= cap) continue;
+    cnt[d]--; times.splice(times.indexOf(x.ms), 1);
+    let k = 0; while ((cnt[d] || 0) >= cap && k < 30) { d = next(d); k++; }
+    const np = (cnt[d] || 0) < cap ? peakSlot(d, tz, ch, times, gap) : null;
+    if (np == null || np <= now + 36e5) { skipped.push({ clip: x.r.clip, why: 'no-slot' }); cnt[day(x.ms)]++; times.push(x.ms); continue; }
+    cnt[d] = (cnt[d] || 0) + 1; times.push(np); out.push({ r: x.r, np });
+  }
+  return out;
 }
 const CLI_OPS = {
   /** approved/uploaded ids (shorts-archive.mjs keeps 2 copies of these; web-rendition.mjs adds youtube_id when the video is watchable). */

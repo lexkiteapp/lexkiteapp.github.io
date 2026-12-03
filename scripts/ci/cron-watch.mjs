@@ -44,6 +44,14 @@ export function backfillOrder(files, jobs = new Set()) {
   return [...files].sort((a, b) => rank(a) - rank(b) || a.localeCompare(b));
 }
 export const MARK = '<!-- ci-triage:cron -->', TITLE = 'Lịch CI không chạy (cron)';
+/** 03/12 (social-auto 0 lượt schedule từ 02/12 16:27Z, TikTok/IG/YouTube đứng ~20 giờ mà không ai biết): việc ĐĂNG BÀI báo động khi > N phút không có lượt NÀO (mọi sự kiện:
+ *  schedule, dispatch tay, Worker lexkite-cronkick dispatch sau 150 phút – functions/api/_cronkick.js OVERDUE). Ngưỡng 4 giờ = 2 khoảng lịch. */
+export const PUBLISH_MAX_MIN = { 'social-auto.yml': 240 };
+export function publishVerdict(file, lastAny, now) {
+  if (!Object.prototype.hasOwnProperty.call(PUBLISH_MAX_MIN, file)) return null;
+  const lim = PUBLISH_MAX_MIN[file], age = lastAny ? (now - Date.parse(lastAny.created_at)) / 6e4 : Infinity;
+  return age > lim ? { file, kind: 'publish-stale', why: `${Number.isFinite(age) ? Math.round(age) + ' phút' : 'chưa từng'} không có lượt nào (mọi sự kiện) – đăng bài social đứng (ngưỡng ${lim} phút; Worker lexkite-cronkick lẽ ra đã dispatch sau 150 phút → kiểm CRON_KICK_SECRET / GH_DISPATCH_TOKEN trên Pages)` } : null;
+}
 
 /** Khoảng lịch dài nhất (phút) giữa 2 lượt liên tiếp của mọi dòng cron (vòng tuần). */
 export function maxGap(crons) {
@@ -91,6 +99,8 @@ export async function cronWatch(gh, { now = Date.now(), wfDir = '.github/workflo
     if (dead) stale.push({ v, w, file, yml: fs.readFileSync(f, 'utf8'), lim: Math.max(FLOOR_MIN, TIMES * maxGap(crons)) });
     bad.push(v);
   }
+  for (const w of list) { const file = w.path.split('/').pop(); if (!PUBLISH_MAX_MIN[file] || w.state !== 'active') continue;   // máy gác đăng bài: mọi sự kiện, không chỉ schedule
+    const pv = publishVerdict(file, ((((await gh(`/actions/workflows/${w.id}/runs?per_page=1`)) || {}).workflow_runs) || [])[0], now); if (pv) bad.push(pv); }
   if (kick) {   // bù lượt: chống trùng = bỏ qua nếu đang có lượt chờ/chạy hoặc đã có lượt (bất kỳ sự kiện) trong 1 khoảng lịch; concurrency của workflow lo phần còn lại
     let used = 0; const jobs = new Set(); try { for (const j of JSON.parse(fs.readFileSync(`${root}/infra/jobs.json`, 'utf8')).jobs) if (j.workflow) jobs.add(j.workflow); } catch (e) { /* bỏ qua */ }
     const byFile = new Map(stale.map(x => [x.file, x]));

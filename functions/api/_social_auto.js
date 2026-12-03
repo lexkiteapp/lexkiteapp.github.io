@@ -75,13 +75,12 @@ export function pickDue(rows, cfg, now) {
  *  Bài ĐÃ đăng/gửi GrabCast giữ nguyên; bài 'planned' vượt trần → dời sang ngày trống gần nhất của CHÍNH kênh đó (giữ giờ trong ngày, cách bài khác ≥ gap, không xóa clip).
  *  Trả số bài đã dời. Chỉ D1, 0 lượt GrabCast. capOver: chỉ test. */
 export async function rebalanceDays(db, now, capOver = 0, horizonDays = 120, stop = () => false) {
-  const rows = await all(db, 'SELECT s.clip, s.channel_id, s.slot_ms, s.state, e.title FROM dist_social s LEFT JOIN dist_ext e ON e.channel_id = s.channel_id WHERE s.slot_ms > ? AND s.slot_ms IS NOT NULL ORDER BY s.slot_ms', now - 36e5 * 36);
+  const rows = await all(db, 'SELECT s.clip, s.channel_id, s.slot_ms, s.state, s.source, e.title FROM dist_social s LEFT JOIN dist_ext e ON e.channel_id = s.channel_id WHERE s.slot_ms > ? AND s.slot_ms IS NOT NULL ORDER BY s.slot_ms', now - 36e5 * 36);
   const by = new Map(); for (const r of rows) (by.get(r.channel_id) || by.set(r.channel_id, []).get(r.channel_id)).push(r);
   let moved = 0;
   for (const [ch, list] of by) {
     if (stop()) break; // hết ngân sách thời gian lượt: phần còn lại để lượt sau (không 524)
-    const x = (await chanCfg(db, ch).catch(() => ({ cfg: {} }))).cfg, auto = langOfChannel(list[0].title || ''), lang = (x.lang || auto || '').toLowerCase();
-    const cap = capOver || dayCapOf(lang, x.daily_cap), gap = capOver ? 0 : gapOf(lang, x.min_gap_min) * 6e4, tz = (x.tz && x.tz !== 'America/New_York' ? x.tz : LANG_TZ[lang || 'en']) || 'America/New_York';
+    const { cap, gap, tz } = await chanCtx(db, ch, list[0].title, capOver);
     const day = ms => localDate(ms, tz), cnt = {}, times = list.filter(r => r.state !== 'planned').map(r => r.slot_ms), fixed = r => r.state !== 'planned'; // đã gửi/đăng/lỗi: không đụng
     for (const r of list) if (fixed(r)) cnt[day(r.slot_ms)] = (cnt[day(r.slot_ms)] || 0) + 1;
     for (const r of list) {
@@ -89,17 +88,52 @@ export async function rebalanceDays(db, now, capOver = 0, horizonDays = 120, sto
       const d = day(r.slot_ms), clash = ms => times.some(t => Math.abs(t - ms) < gap);
       if ((cnt[d] || 0) < cap && !clash(r.slot_ms)) {
         let ms = r.slot_ms;
-        if (!capOver && !peakOk(ms, tz)) { const np = peakSlot(d, tz, ch, times, gap); if (np != null && np > now + 15 * 6e4) { await run(db, "UPDATE dist_social SET slot_ms = ?, updated = ? WHERE clip = ? AND channel_id = ? AND state = 'planned'", np, now, r.clip, r.channel_id); ms = np; moved++; } } // 23/11: bài đã xếp lệch giờ → dời vào giờ cao điểm địa phương CÙNG ngày
+        if (!capOver && !peakOk(ms, tz)) { const np = peakSlot(d, tz, ch, times, gap); if (np != null && np > now + 15 * 6e4) { await run(db, "UPDATE dist_social SET slot_ms = ?, updated = ? WHERE clip = ? AND channel_id = ? AND state = 'planned'", np, now, r.clip, r.channel_id); ms = np; r.slot_ms = np; moved++; } } // 23/11: bài đã xếp lệch giờ → dời vào giờ cao điểm địa phương CÙNG ngày
         cnt[d] = (cnt[d] || 0) + 1; times.push(ms); continue;
       }
       let ms = r.slot_ms, k = 0; do { ms += 864e5; k++; } while (k <= horizonDays && ((cnt[day(ms)] || 0) >= cap || clash(ms)));
       if (k > horizonDays) continue;
       if (!capOver && !peakOk(ms, tz)) { const np = peakSlot(day(ms), tz, ch, times, gap); if (np != null) ms = np; }
       await run(db, "UPDATE dist_social SET slot_ms = ?, updated = ? WHERE clip = ? AND channel_id = ? AND state = 'planned'", ms, now, r.clip, r.channel_id);
-      times.push(ms); cnt[day(ms)] = (cnt[day(ms)] || 0) + 1; moved++;
+      times.push(ms); cnt[day(ms)] = (cnt[day(ms)] || 0) + 1; r.slot_ms = ms; moved++;
     }
   }
   return moved;
+}
+/** Trần/ngày, giãn cách (ms), múi giờ THỊ TRƯỜNG của một kênh social – một nguồn cho rebalanceDays + fillGaps (ngôn ngữ: cấu hình > tên kênh; múi giờ ngôn ngữ thắng cfg.tz như capCfg / audit). */
+async function chanCtx(db, ch, title, capOver = 0) {
+  const x = (await chanCfg(db, ch).catch(() => ({ cfg: {} }))).cfg, lang = (x.lang || langOfChannel(title || '') || '').toLowerCase();
+  return { cap: capOver || dayCapOf(lang, x.daily_cap), gap: capOver ? 0 : gapOf(lang, x.min_gap_min) * 6e4, tz: LANG_TZ[lang || 'en'] || x.tz || 'America/New_York' };
+}
+/** 03/12 (TikTok + IG 0 bài từ 02/12): purge sai ngôn ngữ 25/11 gỡ ~230 bài/kênh nhưng bài đúng ngôn ngữ còn lại đã xếp ở 01–04/2027 → 5 tuần trống, rebalanceDays chỉ biết đẩy LÙI.
+ *  Ngày địa phương còn TRỐNG (0 bài) trong PULL_DAYS ngày tới ← kéo bài 'planned' tự động SỚM NHẤT nằm sau ngày đó về giờ cao điểm của ngày trống (giữ thứ tự, giữ giãn cách, không lặp clip).
+ *  ≤ PULL_MAX lần ghi D1 mỗi lượt (phần còn lại lượt sau). Chỉ D1, 0 lượt GrabCast. Trả số bài đã kéo. */
+export const PULL_DAYS = 30, PULL_MAX = 60;
+export async function fillGaps(db, now, stop = () => false) {
+  const rows = await all(db, 'SELECT s.clip, s.channel_id, s.slot_ms, s.state, s.source, e.title FROM dist_social s LEFT JOIN dist_ext e ON e.channel_id = s.channel_id WHERE s.slot_ms > ? AND s.slot_ms IS NOT NULL ORDER BY s.slot_ms', now - 864e5);
+  const by = new Map(); for (const r of rows) (by.get(r.channel_id) || by.set(r.channel_id, []).get(r.channel_id)).push(r);
+  let n = 0;
+  for (const [ch, list] of by) {
+    if (stop() || n >= PULL_MAX) break;
+    const { gap, tz } = await chanCtx(db, ch, list[0].title), cnt = {}, times = [];
+    for (const r of list) if (r.state !== 'cancelled' && r.state !== 'skipped' && r.state !== 'failed') { const d = localDate(r.slot_ms, tz); cnt[d] = (cnt[d] || 0) + 1; times.push(r.slot_ms); }
+    n += await pullForward(db, list, { now, tz, gap, cnt, times, ch, left: PULL_MAX - n, stop });
+  }
+  return n;
+}
+async function pullForward(db, list, { now, tz, gap, cnt, times, ch, left, stop }) {
+  let n = 0; const day = ms => localDate(ms, tz), lead = now + 30 * 6e4;
+  for (let k = 0; k <= PULL_DAYS && n < left && !stop(); k++) {
+    const d = day(lead + k * 864e5); if (cnt[d]) continue;
+    const r = list.filter(x => x.state === 'planned' && x.source === 'auto' && x.slot_ms > lead && day(x.slot_ms) > d).sort((a, b) => a.slot_ms - b.slot_ms)[0];
+    if (!r) break;
+    const others = times.filter(t => t !== r.slot_ms), np = peakSlot(d, tz, ch, others, gap);
+    if (np == null || np <= lead) continue;
+    await run(db, "UPDATE dist_social SET slot_ms = ?, updated = ? WHERE clip = ? AND channel_id = ? AND state = 'planned'", np, now, r.clip, r.channel_id);
+    const od = day(r.slot_ms); cnt[od] = Math.max(0, (cnt[od] || 0) - 1); cnt[d] = (cnt[d] || 0) + 1;
+    const i = times.indexOf(r.slot_ms); if (i >= 0) times.splice(i, 1); times.push(np); r.slot_ms = np; n++;
+  }
+  return n;
 }
 const hex = async s => [...new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(s)))].map(b => b.toString(16).padStart(2, '0')).join('');
 /** Idempotency-Key ổn định theo clip + kênh + bước ('c' tạo bài · 's' lên lịch) – chạy lại/CI trùng lượt không tạo bài thứ 2. */
@@ -338,6 +372,7 @@ export async function autoFill(env, now = Date.now()) {
   out.queued = await autoQueue(env, db, cfg, now, 150).catch(() => 0);
   const p = await DIST.plan_run(db, {}, env); out.planned = (p && p.social) || 0; for (const x of (p && p.skipped) || []) out.skipped[x.why] = (out.skipped[x.why] || 0) + 1;
   out.rebalanced = await rebalanceDays(db, now, 0, 120, outOfTime).catch(() => 0);
+  out.pulled = await fillGaps(db, now, outOfTime).catch(() => 0); // ngày trống phía trước ← bài đã xếp xa (03/12: TikTok/IG trống tới 01/2027)
   return out;
 }
 /** Sức khỏe cả chuỗi (CI xanh mà không đăng được gì là mù): kênh đã nối? có clip đã duyệt? có lịch sắp tới? → cảnh báo + rec.health. Chỉ đọc theo khóa/chỉ mục, LIMIT 1. */
@@ -389,7 +424,7 @@ export async function runAuto(env, { src = 'cron', now = Date.now(), fetcher = f
   };
   if (!cfg.on) { rec.stop = 'off'; return save(); }
   { const yc = await all(db, "SELECT channel_id FROM dist_ext WHERE platform = 'youtube' AND status = 'ok' LIMIT 5").catch(() => []); if (ytViaGc(cfg, yc)) { Object.assign(cfg, effPlats(cfg, yc)); rec.yt_via_gc = 1; } }
-  const planNow = async () => { try { await ytSetup(db); await run(db, "DELETE FROM dist_social WHERE state = 'planned' AND source = 'auto' AND slot_ms BETWEEN ? AND ?", now - 90 * 864e5, now - MAX_LATE_MS); rec.rebalanced = (rec.rebalanced || 0) + await rebalanceDays(db, now, dayCap, 120, outOfTime); const p = await DIST.plan_run(db, {}, env); rec.rebalanced += await rebalanceDays(db, now, dayCap, 120, outOfTime); st.last_plan = now; rec.planned = (p && p.social) || 0; } catch (e) { rec.skipped.push({ why: 'plan-error', err: String(e && e.message).slice(0, 120) }); } }; // chỉ D1, 0 lượt GrabCast. Slot đã lỡ quá 12 giờ (GrabCast sập, lịch CI trễ) → xóa để xếp lại, không kẹt 'planned' mãi
+  const planNow = async () => { try { await ytSetup(db); await run(db, "DELETE FROM dist_social WHERE state = 'planned' AND source = 'auto' AND slot_ms BETWEEN ? AND ?", now - 90 * 864e5, now - MAX_LATE_MS); rec.rebalanced = (rec.rebalanced || 0) + await rebalanceDays(db, now, dayCap, 120, outOfTime); const p = await DIST.plan_run(db, {}, env); rec.rebalanced += await rebalanceDays(db, now, dayCap, 120, outOfTime); if (!dayCap) rec.pulled = await fillGaps(db, now, outOfTime); st.last_plan = now; rec.planned = (p && p.social) || 0; } catch (e) { rec.skipped.push({ why: 'plan-error', err: String(e && e.message).slice(0, 120) }); } }; // chỉ D1, 0 lượt GrabCast. Slot đã lỡ quá 12 giờ (GrabCast sập, lịch CI trễ) → xóa để xếp lại, không kẹt 'planned' mãi
   const queuedNew = await ytSetup(db).then(() => autoQueue(env, db, cfg, now)).catch(() => { rec.skipped.push({ why: 'auto-queue-error' }); return 0; }); rec.auto_queued = queuedNew;
   if (cfg.plan_daily && !outOfTime() && (queuedNew || now - (+st.last_plan || 0) > 20 * 36e5)) await planNow();
 
@@ -449,8 +484,10 @@ export async function runAuto(env, { src = 'cron', now = Date.now(), fetcher = f
       try { await gcPass(); gcRan = true; st.gc_err_runs = 0; st.routes = routeRecord(st.routes, 'grabcast', { ok: true }, now); }
       catch (e) { if (!e.stop) throw e; gcStop(e); st.routes = routeRecord(st.routes, 'grabcast', { ok: false, code: e.code || e.status }, now); const w = gcDownWhy(env, st, now) || (immediateDown(e.status) ? 'down-' + (e.status === 504 ? 'timeout' : e.status) : ''); if (w) prov = decideProvider({ mode: cfg.provider, gcWhy: w, metaOk }); }
     }
-  } else if (cfg.provider !== 'meta' && gcUsable()) {
-    // FB/IG đi qua Meta (GrabCast trễ) – GrabCast vẫn lo nền tảng khác + hủy bài treo
+  } else if (gcUsable()) {
+    // FB/IG đi qua Meta (GrabCast trễ HOẶC chủ chọn tay 'meta') – GrabCast vẫn lo nền tảng khác (TikTok, YouTube GC) + hủy bài treo.
+    // 03/12: trước đây chế độ tay 'meta' bỏ hẳn lượt GrabCast → TikTok + YouTube GC 0 bài từ 02/12 ("lượt GrabCast 0 · đường FB/IG meta (manual)").
+    // 'meta' chỉ nghĩa là FB/IG đăng thẳng Graph API, không phải tắt GrabCast.
     try { await gcPass(META_PLATS); } catch (e) { if (!e.stop) throw e; gcStop(e); }
   }
   { const nf = noFallbackText(prov, cfg); if (nf) pushAlert(st, 'no-fallback:' + dayOf(now), nf, now); }

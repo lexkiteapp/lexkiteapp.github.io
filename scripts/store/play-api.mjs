@@ -61,6 +61,10 @@ export function nextRollout(release) {
   const { userFraction, ...rest } = release; // eslint-disable-line no-unused-vars
   return nxt >= 1 ? { ...rest, status: 'completed' } : { ...rest, userFraction: nxt };
 }
+/** releases gửi lên khi tăng bậc (thuần): bản lên 100 % (completed) THAY bản completed cũ – Play chỉ nhận một (400 "Only one completed release is allowed"). */
+export function rolloutReleases(releases, rel, nxt) {
+  return (releases || []).filter(r => r === rel || !(nxt.status === 'completed' && r.status === 'completed')).map(r => (r === rel ? nxt : r));
+}
 /** Có được tăng bậc không (thuần). vitals = { crash, anr } (tỉ lệ 0–1) hoặc null (API không truy cập được). */
 export function rolloutDecision({ vitals, hoursSinceLast, minHours = 24 }) {
   if (hoursSinceLast != null && hoursSinceLast < minHours) return { go: false, why: `mới ${hoursSinceLast.toFixed(1)} giờ từ bậc trước (< ${minHours})` };
@@ -170,7 +174,7 @@ async function main() {
       console.log(`  ${DRY ? '[dry-run] ' : ''}${rel.name}: ${Math.round(rel.userFraction * 100)} % → ${pct} % (${d.why})`);
       out('name', rel.name); out('pct', pct);
       if (DRY) { out('advanced', 'no'); return; }
-      await G.updateTrack(id, 'production', { track: 'production', releases: (t.releases || []).map(r => (r === rel ? nxt : r)) });
+      await G.updateTrack(id, 'production', { track: 'production', releases: rolloutReleases(t.releases, rel, nxt) });
       await G.commit(id); committed = true; out('advanced', 'yes');
     } finally { if (!committed) await G.deleteEdit(id); }
     return;

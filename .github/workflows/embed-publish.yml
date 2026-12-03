@@ -18,6 +18,7 @@ jobs:
         with: { ssh-key: '${{ secrets.BOT_DEPLOY_KEY }}' }
       - uses: actions/setup-node@v4
         with: { node-version: 20 }
+      - uses: ./.github/actions/setup-ffmpeg   # runner không cài sẵn ffprobe (spawnSync ffprobe ENOENT)
       - name: Lấy artifact wide của các lượt
         env: { GH_TOKEN: '${{ github.token }}', RUNS: '${{ inputs.run_ids }}' }
         run: |
