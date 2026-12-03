@@ -5,6 +5,7 @@
 "Chưa có dữ liệu. Làm một bài luyện Listening/Reading (IELTS, TOEIC hoặc TOEFL) để bắt đầu theo dõi.":"まだデータがありません。追跡を開始するには、リスニングまたはリーディングの練習テスト (IELTS、TOEIC、または TOEFL) を実施してください。",
 "Chọn đủ 2 đáp án (thứ tự không quan trọng, mỗi đáp án đúng được 1 điểm). Đọc kỹ cả 5 phương án; loại phương án được nhắc tới nhưng bị phủ định hoặc thuộc về người/đối tượng khác.":"正確に 2 つの答えを選択してください (順序は関係ありません。正解ごとに 1 マークが加算されます)。 5 つの選択肢すべてを注意深く読み、言及されているが拒否されている選択肢、または別の人や物に属する選択肢を除外してください。",
 "Cách làm":"解き方",
+"Câu hỏi tiếp":"次の問題",
 "Câu hỏi về quan điểm của tác giả, không phải sự thật chung. YES: tác giả đồng ý; NO: tác giả phản đối; NOT GIVEN: tác giả không nêu ý kiến về điều đó. Để ý từ thể hiện thái độ (argue, claim, unfortunately…). Đáp án theo thứ tự trong bài.":"これらの質問は、一般的な事実ではなく、筆者の見解について尋ねています。はい: 筆者も同意します。いいえ: 筆者は同意しません。 NOT GIVEN: 筆者はそれについて何も意見を述べていません。態度に関する単語 (argue, claim, unfortunately…) を探します。答えは文章の順序に従います。",
 "Còn {n} phút":"残り {n} 分",
 "Dùng thời gian trước khi nghe để đọc câu hỏi và đoán loại thông tin cần điền (tên, số, ngày, giá…). Người nói hay tự sửa (“…no, sorry, it’s 15”) – ghi thông tin cuối cùng. Viết đúng chính tả và không vượt giới hạn số từ; đáp án theo thứ tự bài nghe.":"録音前の時間を利用して質問を読み、必要な情報の種類 (名前、番号、日付、価格など) を予測します。講演者はしばしば自分自身を修正します (「…no, sorry, it’s 15」) - 最終情報を書きます。スペルを正しく入力し、文字数制限内に収めてください。回答は録音の順序に従います。",

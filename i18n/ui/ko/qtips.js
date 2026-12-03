@@ -5,6 +5,7 @@
 "Chưa có dữ liệu. Làm một bài luyện Listening/Reading (IELTS, TOEIC hoặc TOEFL) để bắt đầu theo dõi.":"아직 데이터가 없습니다. 추적을 시작하려면 듣기 또는 읽기 연습 시험(IELTS, TOEIC 또는 TOEFL)을 수행하십시오.",
 "Chọn đủ 2 đáp án (thứ tự không quan trọng, mỗi đáp án đúng được 1 điểm). Đọc kỹ cả 5 phương án; loại phương án được nhắc tới nhưng bị phủ định hoặc thuộc về người/đối tượng khác.":"정확히 2개의 답을 선택하십시오(순서는 중요하지 않습니다. 각 정답은 1점을 얻습니다). 5가지 옵션을 모두 주의 깊게 읽고 언급되었으나 거부된 옵션이나 다른 사람이나 사물에 속한 옵션을 제외하세요.",
 "Cách làm":"푸는 방법",
+"Câu hỏi tiếp":"다음 문제",
 "Câu hỏi về quan điểm của tác giả, không phải sự thật chung. YES: tác giả đồng ý; NO: tác giả phản đối; NOT GIVEN: tác giả không nêu ý kiến về điều đó. Để ý từ thể hiện thái độ (argue, claim, unfortunately…). Đáp án theo thứ tự trong bài.":"이러한 질문은 일반적인 사실이 아닌 작가의 견해에 대해 묻는 것입니다. 예: 작가도 동의합니다. 아니오: 작가는 동의하지 않습니다. NOT GIVEN: 작가는 이에 대해 아무런 의견도 제시하지 않습니다. 태도 단어(argue, claim, unfortunately…)를 찾으세요. 답변은 지문 순서를 따릅니다.",
 "Còn {n} phút":"{n}분 남음",
 "Dùng thời gian trước khi nghe để đọc câu hỏi và đoán loại thông tin cần điền (tên, số, ngày, giá…). Người nói hay tự sửa (“…no, sorry, it’s 15”) – ghi thông tin cuối cùng. Viết đúng chính tả và không vượt giới hạn số từ; đáp án theo thứ tự bài nghe.":"녹음 전 시간을 활용하여 질문을 읽고 필요한 정보 유형(이름, 번호, 날짜, 가격…)을 예측하세요. 화자는 종종 스스로 교정합니다(“…no, sorry, it’s 15”) – 최종 정보를 작성합니다. 철자를 정확하게 입력하고 단어 제한을 준수하세요. 답변은 녹음 순서를 따릅니다.",
