@@ -1,0 +1,55 @@
+# ci-policy: queue – nhận clip Meta Muse tuần tự (2 lượt song song có thể cùng nhận một file trong inbox)
+# Clip chủ tạo trong app Meta AI (không có API) → thả vào lexkiteapp/lexkite-shorts/inbox/ → QC + chống trùng + metadata + nhãn AI
+# (scripts/video/muse/intake.py, docs/specs/muse-intake.md) → kho shorts + shorts/index.json → drive-shorts.yml → autopilot social.
+# Inbox rỗng → dừng sau bước sparse clone (~20 s). Secrets: SHORTS_DEPLOY_KEY (deploy key ghi lexkite-shorts).
+name: muse-intake
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run: { description: 'Chỉ chấm QC, không chuyển file', type: boolean, default: false }
+  schedule:
+    - cron: '17 * * * *'
+concurrency: { group: muse-intake, cancel-in-progress: false }
+permissions: { contents: read }
+jobs:
+  intake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Inbox lexkite-shorts (sparse)
+        id: inbox
+        env: { KEY: '${{ secrets.SHORTS_DEPLOY_KEY }}' }
+        run: |
+          [ -n "$KEY" ] || { echo "::error::thiếu secret SHORTS_DEPLOY_KEY"; exit 1; }
+          mkdir -p ~/.ssh && chmod 700 ~/.ssh; printf '%s\n' "$KEY" > ~/.ssh/shorts && chmod 600 ~/.ssh/shorts
+          ssh-keyscan -t ed25519 github.com >> ~/.ssh/known_hosts 2>/dev/null
+          export GIT_SSH_COMMAND="ssh -i ~/.ssh/shorts -o IdentitiesOnly=yes"
+          git clone -q --depth 1 --filter=blob:none --no-checkout git@github.com:lexkiteapp/lexkite-shorts.git /tmp/shorts
+          git -C /tmp/shorts sparse-checkout set --no-cone '/inbox/*' '/shorts/index.json' '/shorts/muse/'
+          git -C /tmp/shorts checkout -q
+          n=$(ls /tmp/shorts/inbox/*.mp4 2>/dev/null | wc -l); echo "n=$n" >> "$GITHUB_OUTPUT"; echo "inbox: $n clip"
+      - uses: actions/checkout@v4
+        if: ${{ steps.inbox.outputs.n != '0' }}
+        with: { sparse-checkout: "scripts\ncontent/video/cine/publish\n.github/actions", sparse-checkout-cone-mode: true }
+      - uses: ./.github/actions/setup-ffmpeg
+        if: ${{ steps.inbox.outputs.n != '0' }}
+      - name: numpy + pillow
+        if: ${{ steps.inbox.outputs.n != '0' }}
+        timeout-minutes: 4
+        run: pip install -q numpy pillow
+      - name: Kiểm luật nhận clip
+        if: ${{ steps.inbox.outputs.n != '0' }}
+        run: python3 scripts/test/muse-intake.py
+      - name: Chấm QC (chạy thử, không chuyển file)
+        if: ${{ steps.inbox.outputs.n != '0' && inputs.dry_run == true }}
+        run: python3 scripts/video/muse/intake.py /tmp/shorts "${{ github.run_number }}" --dry-run | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: QC + nhận vào kho + đẩy (push-main sinh lại trên main mới nhất – intake idempotent theo sha)
+        if: ${{ steps.inbox.outputs.n != '0' && inputs.dry_run != true }}
+        env: { GIT_SSH_COMMAND: 'ssh -i ~/.ssh/shorts -o IdentitiesOnly=yes', GIT_AUTHOR_NAME: 'Lexkite CI', GIT_AUTHOR_EMAIL: 'lexkiteapp@users.noreply.github.com', GIT_COMMITTER_NAME: 'Lexkite CI', GIT_COMMITTER_EMAIL: 'lexkiteapp@users.noreply.github.com' }
+        run: |
+          W="$GITHUB_WORKSPACE"; cd /tmp/shorts
+          PUSH_MAIN_REGEN="python3 '$W/scripts/video/muse/intake.py' /tmp/shorts '${{ github.run_number }}' | tee -a '$GITHUB_STEP_SUMMARY'" \
+            bash "$W/scripts/ci/push-main.sh" "muse-intake #${{ github.run_number }}: nhận clip Meta Muse" inbox shorts
+      - name: Dọn khoá
+        if: ${{ always() }}
+        run: rm -f ~/.ssh/shorts
