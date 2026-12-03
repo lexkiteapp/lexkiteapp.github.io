@@ -24,6 +24,8 @@ const loaded = []; App.loadScript = async src => { loaded.push(src); w.eval(fs.r
 const spoken = [], rewards = []; UI.tts = t => { spoken.push(t); }; App.reward = async d => { rewards.push(d); };
 ok(typeof App.esexam === 'function' && App.esX && App.esQ && App.esFoot && App.esEnd, 'App.esexam + phần dùng chung với espr.js có');
 
+{ let thrown = ''; try { await App.esexam('A1', 99, 'rd'); await tick(60); } catch (e) { thrown = e.message; } // lỗi production #/practice 'reading sp' (6×): lần đầu mở link cấp đúng + đề sai → chỉ nạp gói A1 rồi về danh sách
+  ok(!thrown && $$('section.card').length === 6, 'link ?lv=A1&e=99 lần đầu: danh sách đề nạp đủ gói 6 cấp, không ném' + (thrown ? ': ' + thrown : '')); }
 await App.esexam(); await tick(60);
 ok($$('section.card').length === 6 && $$('a.btn[href*="p=rd"]').length === 12 && $$('a.btn[href*="p=sp"]').length === 12, 'danh sách: 6 cấp × 2 đề × 4 phần');
 ok(/Tatoeba/.test($('#x-A1').textContent) && /45/.test($('#x-A1').textContent), 'có dòng ghi công Tatoeba + định dạng chính thức đã xác minh (A1 đọc 45′)');
