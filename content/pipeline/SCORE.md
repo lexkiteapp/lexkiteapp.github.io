@@ -2,7 +2,7 @@
 
 Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipeline/score.budget.json` · kế hoạch `docs/CONTENT-WORLD-PLAN.md` §3.5. Điểm = độ phủ so với chuẩn × tỉ lệ qua cổng.
 
-**Tổng: 86.6 / 100**
+**Tổng: 87.1 / 100**
 
 | Mảng | Điểm | Sàn | Độ phủ | Qua cổng | Lỗi |
 |---|---|---|---|---|---|
@@ -10,17 +10,17 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 | Ngữ pháp | **80.9** | 80.9 | 80.9% | 100% | 0 |
 | Giao tiếp | **89.7** | 89.7 | 89.7% | 100% | 0 |
 | 4 kỹ năng | **97.7** | 97.7 | 97.7% | 100% | 0 |
-| Đề thi | **88.2** | 84.2 | 88.2% | 100% | 0 |
-| Chất lượng đề | **96.6** | 96.5 | 96.6% | 100% | 0 |
+| Đề thi | **92.2** | 88.2 | 92.2% | 100% | 0 |
+| Chất lượng đề | **96.6** | 96.6 | 96.6% | 100% | 0 |
 | Khung Can-do | **82.9** | 82.9 | 82.9% | 100% | 0 |
 | Dễ học – dễ nhớ | **94** | 94 | 94% | 100% | 0 |
 | i18n | **83.2** | 83.2 | 83.2% | 100% | 0 |
 | Đích es | **100** | 100 | 100% | 100% | 0 |
 | Đích fr | **100** | 100 | 100% | 100% | 0 |
 | Đích ja | **100** | 100 | 100% | 100% | 0 |
-| Đích ko | **84.8** | 83.9 | 84.8% | 100% | 0 |
+| Đích ko | **85.6** | 84.8 | 85.6% | 100% | 0 |
 | Đích pt | **100** | 100 | 100% | 100% | 0 |
-| Ngôn ngữ đích | **97** | 96.8 | 0% | 100% | 0 |
+| Ngôn ngữ đích | **97.1** | 97 | 0% | 100% | 0 |
 
 ## Kho từ
 
@@ -97,7 +97,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 | Cambridge B1 (chưa làm) | 6 / 6 | 100% | 8 |
 | Cambridge B2 (chưa làm) | 6 / 6 | 100% | 8 |
 | Cambridge C1 (chưa làm) | 6 / 6 | 100% | 8 |
-| Cambridge C2 (chưa làm) | 3 / 6 | 50% | 8 |
+| Cambridge C2 (chưa làm) | 6 / 6 | 100% | 8 |
 
 ## Chất lượng đề
 
@@ -105,8 +105,8 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 |---|---|---|---|
 | đáp án cân bằng vị trí (lệch ≤ 3 %) | 100 / 100 | 100% | 15 |
 | đáp án đúng không lộ qua độ dài (≤ 10 %) | 100 / 100 | 100% | 20 |
-| lời giải riêng từng câu (rập khuôn ≤ 2 %) | 94.7 / 100 | 95% | 15 |
-| không trùng câu / đáp án nhiễu trùng | 95.3 / 100 | 95% | 15 |
+| lời giải riêng từng câu (rập khuôn ≤ 2 %) | 94.9 / 100 | 95% | 15 |
+| không trùng câu / đáp án nhiễu trùng | 95.4 / 100 | 95% | 15 |
 | qua giám khảo LLM (mẫu ≥ 1.500) (chưa làm) | 94.4 / 100 | 94% | 35 |
 
 ## Khung Can-do
@@ -176,7 +176,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 
 | Thành phần | Có / chuẩn | % | Trọng số |
 |---|---|---|---|
-| từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4) (chưa làm) | 1661 / 3000 | 55% | 30 |
+| từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4) (chưa làm) | 1732 / 3000 | 58% | 30 |
 | điểm ngữ pháp A1–B2 (chưa làm) | 170 / 165 | 100% | 10 |
 | câu điền từ (3/điểm) (chưa làm) | 510 / 495 | 100% | 15 |
 | mục Can-do (15 ngôn ngữ) (chưa làm) | 170 / 150 | 100% | 10 |

@@ -1,5 +1,5 @@
 {
- "total": 86.6,
+ "total": 87.1,
  "areas": {
   "vocab": {
    "name": "Kho từ",
@@ -284,8 +284,8 @@
   },
   "exam": {
    "name": "Đề thi",
-   "score": 88.2,
-   "coverage": 88.2,
+   "score": 92.2,
+   "coverage": 92.2,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -403,7 +403,7 @@
     },
     {
      "k": "Cambridge C2",
-     "have": 3,
+     "have": 6,
      "std": 6,
      "w": 8,
      "future": true
@@ -433,14 +433,14 @@
     },
     {
      "k": "lời giải riêng từng câu (rập khuôn ≤ 2 %)",
-     "have": 94.7,
+     "have": 94.9,
      "std": 100,
      "w": 15,
      "future": false
     },
     {
      "k": "không trùng câu / đáp án nhiễu trùng",
-     "have": 95.3,
+     "have": 95.4,
      "std": 100,
      "w": 15,
      "future": false
@@ -741,14 +741,14 @@
   },
   "target:ko": {
    "name": "Đích ko",
-   "score": 84.8,
-   "coverage": 84.8,
+   "score": 85.6,
+   "coverage": 85.6,
    "pass": 100,
    "errors": 0,
    "parts": [
     {
      "k": "từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4)",
-     "have": 1661,
+     "have": 1732,
      "std": 3000,
      "w": 30,
      "future": true
@@ -857,7 +857,7 @@
   },
   "target": {
    "name": "Ngôn ngữ đích",
-   "score": 97,
+   "score": 97.1,
    "coverage": 0,
    "pass": 100,
    "errors": 0,
