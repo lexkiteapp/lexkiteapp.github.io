@@ -139,6 +139,7 @@
     i18nl: ['verbs', 'exams', 'skills', 'lazyui'].map(n => `js/i18n/en/${n}.js`), // chuỗi Chia động từ/Sửa ngữ pháp, đề thi, Ngữ pháp/Speaking/Phát âm (ra khỏi en.js 27/10; add-on không cần nên tách khỏi i18nx)
     readingv2: ['js/i18n/en/lazyui.js', 'js/st/v2/reading-list.js', 'js/reading-hub.js'], // 📖 Bài đọc IELTS (Stitch v2), nạp khi vào #/reading
     roleplayv2: ['js/i18n/en/lazyui.js', 'js/st/v2/roleplay-list.js', 'js/st/v2/roleplay-brief.js', 'js/roleplay-hub.js'], // 🎭 Hội thoại đóng vai (Stitch v2: danh sách + brief), nạp khi vào #/roleplay
+    listenv2: ['js/i18n/en/lazyui.js', 'js/st/v2/listen-hub.js', 'js/listen-hub.js'], // 🎧 Luyện nghe IELTS (Stitch v2), nạp khi vào #/listening
     rtypev2: ['js/i18n/en/lazyui.js', 'js/st/v2/rtype-hub.js', 'js/rtype-hub.js'], // 🎯 Reading theo dạng câu hỏi (Stitch v2), nạp khi vào #/rtype
     phrasesv2: ['js/i18n/en/lazyui.js', 'js/st/v2/phrases.js', 'js/phrases-hub.js'], // 🧩 Sổ cụm từ (Stitch v2), nạp cùng gói writing
     testsv2: ['js/i18n/en/lesson.js', 'js/i18n/en/qtips.js', 'js/i18n/en/usage.js', 'js/st/v2/tests.js', 'js/tests-hub.js'], // 🏁 tab Thi thử (Stitch v2), ngoài khung app
