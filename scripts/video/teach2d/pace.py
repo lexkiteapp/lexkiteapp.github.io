@@ -29,14 +29,30 @@ def keep_speed(ep):
     lesson captions: on a 7-13 s reel it undid the fast hook (spoken by 2.4-2.6 s, gate 2.2) and added 1.4-1.9 s (gate 13 s). Pace stays gated by TARGET / qc.py."""
     return ep.get('template') == 'slang'
 def respeed(speed, r): return max(0.6, speed * TARGET / r)   # scale from the speed the line was REALLY voiced at (a 1.4x hook must not drop to the episode default)
+HOOK_AT, REEL_AT, UP, FAST = 2.15, 12.7, 4.45, 1.9   # slang fit: act just under the qc gates (hook 2.2 s, 13 s), speed up to <= UP syl/s (below TARGET), speed cap
+def fit(sp, r, nwords, late):
+    """New speed for a slang line that is slower than needed while the hook is late / the reel is long (Kokoro 'speed' is not linear: a 1.4x hook can still run at 3.6 syl/s). None = keep."""
+    if not late or nwords < 3 or r >= 4.2: return None
+    new = min(FAST, sp * UP / r)
+    return new if new > sp + 0.02 else None
 def rate(words): return round(sum(syl(w['w']) for w in words) / max(0.3, words[-1]['e'] - words[0]['s']), 2)
 if __name__ == '__main__':
     src, vo = sys.argv[1], sys.argv[2]; J = json.load(open(src)); n = 0
-    for l in J['lines']:
+    keep = J.get('keep'); late_hook = late_reel = False
+    if keep:   # same clock as build.py: 0.1 + every line (file + pause) + 0.6
+        import wave
+        def secs(i):
+            with wave.open(f"{vo}/vis3/{i}.wav") as w: return w.getnframes() / w.getframerate()
+        late_reel = 0.7 + sum(secs(l['id']) + l['pause'] for l in J['lines']) > REEL_AT
+        late_hook = 0.1 + json.load(open(f"{vo}/vis3/{J['lines'][0]['id']}.words.json"))['words'][-1]['e'] > HOOK_AT
+    for i, l in enumerate(J['lines']):
         wj = json.load(open(f"{vo}/vis3/{l['id']}.words.json")); ws = wj['words']; r = rate(ws); sp = l.get('speed') or J['speed']
         if len(ws) >= 5 and r > TARGET: new, why = respeed(sp if J.get('keep') else min(sp, J['speed']), r), f'{r} syl/s'
         elif heard(l['text'], wj.get('whisper', '')) < 0.9 or wj.get('interpolated', 0) > 2: new, why = max(0.6, sp * 0.96), f"clock heard {heard(l['text'], wj.get('whisper', ''))} interp {wj.get('interpolated')}"
-        else: continue
+        else:
+            new = fit(sp, r, len(ws), late_reel or (late_hook and i == 0)) if keep else None
+            if new is None: continue
+            why = f'slang fit {r} syl/s'
         l['speed'] = round(new, 3); n += 1
         for ext in ('wav', 'json', 'words.json'):
             f = f"{vo}/vis3/{l['id']}.{ext}"

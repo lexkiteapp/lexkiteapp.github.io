@@ -123,12 +123,12 @@ jobs:
       - name: Voice (Kokoro teacher voice from the registry -> Rhubarb -> whisper word clock)
         run: |
           E=content/video/teach2d/eps/${{ matrix.ep }}.json
-          python3 -c "import json;e=json.load(open('$E'));import sys;sys.path.insert(0,'scripts/video/teach2d');import pace;json.dump(dict(voices={e['teacher']:e['voice']},speed=e['speed'],keep=pace.keep_speed(e),lines=[dict(id=l['id'],who=e['teacher'],text=l['text'],**({'speed':l['speed']} if 'speed' in l else {})) for l in e['lines']]),open('lines.json','w'),indent=1)"
+          python3 -c "import json;e=json.load(open('$E'));import sys;sys.path.insert(0,'scripts/video/teach2d');import pace;json.dump(dict(voices={e['teacher']:e['voice']},speed=e['speed'],keep=pace.keep_speed(e),lines=[dict(id=l['id'],who=e['teacher'],text=l['text'],pause=l['pause'],**({'speed':l['speed']} if 'speed' in l else {})) for l in e['lines']]),open('lines.json','w'),indent=1)"
           # slang reels keep the spec speeds (pace.keep_speed); NV_KEEP_SPEED='' = off
           export NV_KEEP_SPEED=$(python3 -c "import json;print('1' if json.load(open('lines.json'))['keep'] else '')")
           python3 scripts/video/tpl/pilot5_voice.py lines.json vo   # lines faster than ~15 chars/s are re-synthesised slower (news_voice.py, floor 0.7)
           # learner pace (> 4.6 syllables/s) or a bad whisper clock -> voice that line again (max 2 rounds); qc.py gates the result
-          for r in 1 2; do python3 scripts/video/teach2d/pace.py lines.json vo || break; NV_KEEP_SPEED=1 python3 scripts/video/tpl/pilot5_voice.py lines.json vo; done
+          for r in 1 2 3; do python3 scripts/video/teach2d/pace.py lines.json vo || break; NV_KEEP_SPEED=1 python3 scripts/video/tpl/pilot5_voice.py lines.json vo; done
           n=$(ls vo/vis3/*.words.json | wc -l); want=$(python3 -c "import json;print(len(json.load(open('$E'))['lines']))"); echo "$n / $want lines voiced"; [ "$n" -ge "$want" ] && [ "$n" -ge 5 ] || { echo "::error::no voice"; exit 1; }   # every line of the episode voiced (slang reels have 5 lines)
       - uses: actions/upload-artifact@v4
         with: { name: 'tvo-${{ matrix.ep }}-${{ github.run_id }}', path: 'vo/vis3/', retention-days: 3 }

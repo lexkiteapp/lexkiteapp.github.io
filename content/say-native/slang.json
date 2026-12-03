@@ -731,7 +731,7 @@
    "mean": "Boring or disappointing.",
    "def": "Used for things that are dull or not cool.",
    "vi": "Nhạt, dở ẹc",
-   "hook": "It ended at eight?",
+   "hook": "The party ended at eight?",
    "example": {
     "ctx": "Leaving a party",
     "text": "That party was kind of lame."
@@ -754,7 +754,7 @@
    "era": "evergreen",
    "expr": "deadpan",
    "theme": "criticism",
-   "vi_hook": "Tám giờ đã tan rồi à?",
+   "vi_hook": "Tiệc tám giờ đã tan rồi à?",
    "vi_ex": "Bữa tiệc đó hơi lame á."
   },
   {
@@ -1119,7 +1119,7 @@
    "mean": "A friend and a rival.",
    "def": "Someone who acts friendly but competes with you.",
    "vi": "Bạn mà như đối thủ",
-   "hook": "Smiles, but we compete!",
+   "hook": "We're friends, but we compete!",
    "example": {
     "ctx": "Talking about a classmate",
     "text": "She's my frenemy at school."
@@ -1142,7 +1142,7 @@
    "era": "modern",
    "expr": "confused",
    "theme": "drama",
-   "vi_hook": "Cười đó, nhưng vẫn đua nhau!",
+   "vi_hook": "Bạn thân mà vẫn đua nhau!",
    "vi_ex": "Nó là frenemy của tui ở trường."
   },
   {
@@ -1297,7 +1297,7 @@
    "mean": "Say something a little rude.",
    "def": "To insult someone in a sneaky, indirect way.",
    "vi": "Nói xéo, mỉa mai",
-   "hook": "She just mocked my hat!",
+   "hook": "Cute hat… for a kid.",
    "example": {
     "ctx": "Talking about a classmate",
     "text": "She threw shade at my new hat."
@@ -1320,7 +1320,7 @@
    "era": "modern",
    "expr": "smirk",
    "theme": "drama",
-   "vi_hook": "Nó vừa chê cái mũ của tui!",
+   "vi_hook": "Nón xinh ghê… cho con nít.",
    "vi_ex": "Cổ threw shade vào cái nón mới của tui."
   },
   {
@@ -1435,7 +1435,7 @@
    "mean": "Very stylish clothes.",
    "def": "Slang for cool clothes and a stylish look.",
    "vi": "Phong cách chất lừ",
-   "hook": "New shoes! So cool!",
+   "hook": "New jacket! So cool!",
    "example": {
     "ctx": "Seeing a friend's outfit",
     "text": "Nice jacket, you've got drip today."
@@ -1458,7 +1458,7 @@
    "era": "gen-z",
    "expr": "love",
    "theme": "fashion",
-   "vi_hook": "Giày mới! Ngầu quá!",
+   "vi_hook": "Áo khoác mới! Ngầu quá!",
    "vi_ex": "Áo khoác xịn quá, hôm nay bạn có drip nha."
   },
   {
@@ -2246,7 +2246,7 @@
    "mean": "Feels extra special.",
    "def": "Used when something feels better or more emotional than usual.",
    "vi": "Cảm giác khác hẳn luôn",
-   "hook": "Why is this pizza so good?",
+   "hook": "Pizza after soccer? Wow!",
    "example": {
     "ctx": "Eating with friends after a game",
     "text": "Pizza hits different after soccer."
@@ -2269,7 +2269,7 @@
    "era": "gen-z",
    "expr": "love",
    "theme": "feelings",
-   "vi_hook": "Sao pizza này ngon dữ vậy?",
+   "vi_hook": "Đá banh xong ăn pizza? Đỉnh!",
    "vi_ex": "Đá banh xong thì pizza hits different."
   },
   {
@@ -4698,7 +4698,7 @@
    "expr": "smirk",
    "theme": "honesty",
    "vi_hook": "Pizza dứa là ngon nhất!",
-   "vi_ex": "Hot take: pizza thơm là số một."
+   "vi_ex": "Hot take: pizza dứa là số một."
   },
   {
    "key": "just kidding",
@@ -6272,7 +6272,7 @@
    "era": "evergreen",
    "expr": "hype",
    "theme": "plans",
-   "vi_hook": "Xếp đồ xong chưa?",
+   "vi_hook": "Xếp đồ xong rồi. Đi chưa?",
    "vi_ex": "Balo lên vai, let's roll!"
   },
   {
@@ -6806,7 +6806,7 @@
    "mean": "Unforgettable and amazing.",
    "def": "Describes something so famous or stylish that people remember it forever.",
    "vi": "Quá kinh điển, huyền thoại",
-   "hook": "Remember that red coat?",
+   "hook": "Remember that red jacket?",
    "example": {
     "ctx": "Looking at party photos",
     "text": "That red jacket is truly iconic."
@@ -7158,7 +7158,7 @@
    "mean": "Did it just right.",
    "def": "Used to praise someone who did exactly what was needed, with style.",
    "vi": "Làm quá chuẩn, hiểu bài",
-   "hook": "A full pirate costume!",
+   "hook": "Pirate party? Full costume!",
    "example": {
     "ctx": "After a themed party",
     "text": "She understood the assignment."
@@ -7181,7 +7181,7 @@
    "era": "gen-z",
    "expr": "proud",
    "theme": "praise",
-   "vi_hook": "Hóa trang cướp biển đủ bộ!",
+   "vi_hook": "Tiệc cướp biển? Đủ bộ luôn!",
    "vi_ex": "Nó understood the assignment luôn."
   },
   {
@@ -7264,7 +7264,7 @@
    "mean": "I can't believe it.",
    "def": "A short reaction to something silly or unbelievable.",
    "vi": "Trời ơi, thiệt hả bro",
-   "hook": "No homework again?",
+   "hook": "Homework? Forgot it. Again.",
    "example": {
     "ctx": "Reacting to a mistake",
     "text": "Bruh, you forgot your homework again?"
@@ -7287,7 +7287,7 @@
    "era": "gen-z",
    "expr": "deadpan",
    "theme": "reactions",
-   "vi_hook": "Lại quên bài tập hả?",
+   "vi_hook": "Bài tập hả? Quên nữa rồi.",
    "vi_ex": "Bruh, bạn lại quên bài tập nữa hả?"
   },
   {
@@ -8057,7 +8057,7 @@
    "mean": "A look that says you are not sure.",
    "def": "A look from the corner of your eye showing doubt.",
    "vi": "Liếc xéo nghi ngờ",
-   "hook": "Why that look at me?",
+   "hook": "She looked at me sideways.",
    "example": {
     "ctx": "Hearing a silly claim",
     "text": "She gave me the side-eye."
@@ -8080,7 +8080,7 @@
    "era": "modern",
    "expr": "smirk",
    "theme": "reactions",
-   "vi_hook": "Sao nhìn tui kiểu đó?",
+   "vi_hook": "Cổ liếc xéo tui.",
    "vi_ex": "Cổ liếc tui một cái side-eye."
   },
   {
@@ -8229,7 +8229,7 @@
    "mean": "I'm confused and surprised.",
    "def": "Used when you didn't understand or can't believe something.",
    "vi": "Khoan, cái gì?",
-   "hook": "The party's today?",
+   "hook": "Party's moved to tomorrow!",
    "example": {
     "ctx": "Chatting with a friend",
     "text": "Wait, what? The party is tomorrow?"
@@ -8252,7 +8252,7 @@
    "era": "evergreen",
    "expr": "confused",
    "theme": "reactions",
-   "vi_hook": "Tiệc là hôm nay hả?",
+   "vi_hook": "Tiệc dời qua mai rồi!",
    "vi_ex": "Wait, what? Tiệc là ngày mai hả?"
   },
   {
@@ -8409,10 +8409,10 @@
    "mean": "Study at the last minute.",
    "def": "To study many things quickly just before a test.",
    "vi": "Học nhồi nhét",
-   "hook": "Test today. No study!",
+   "hook": "Math test! I didn't study!",
    "example": {
     "ctx": "Waiting outside class",
-    "text": "I must cram for math."
+    "text": "I have to cram for math."
    },
    "quiz": {
     "ask": "To \"cram\" is to…",
@@ -8432,7 +8432,7 @@
    "era": "evergreen",
    "expr": "panic",
    "theme": "school",
-   "vi_hook": "Nay thi mà chưa học!",
+   "vi_hook": "Thi toán mà chưa học!",
    "vi_ex": "Tui phải cram môn toán."
   },
   {
@@ -8728,7 +8728,7 @@
    "mean": "The teacher's favorite student.",
    "def": "A student who gets special favor from the teacher.",
    "vi": "Học trò cưng của cô",
-   "hook": "She always sits in front!",
+   "hook": "She always gets the gold star!",
    "example": {
     "ctx": "Joking in class",
     "text": "Sam is the teacher's pet."
@@ -8751,7 +8751,7 @@
    "era": "evergreen",
    "expr": "smirk",
    "theme": "school",
-   "vi_hook": "Nó lúc nào cũng ngồi bàn đầu!",
+   "vi_hook": "Lúc nào nó cũng được sao vàng!",
    "vi_ex": "Sam là teacher's pet."
   },
   {
@@ -9454,7 +9454,7 @@
    "mean": "Tease online to annoy people.",
    "def": "To post things to upset or tease others.",
    "vi": "Chọc ghẹo trên mạng",
-   "hook": "He just wants a fight!",
+   "hook": "He comments just to annoy!",
    "example": {
     "ctx": "Reading comments",
     "text": "Ignore him, he's just trolling."
@@ -9477,7 +9477,7 @@
    "era": "modern",
    "expr": "smirk",
    "theme": "social-media",
-   "vi_hook": "Nó chỉ muốn gây sự thôi!",
+   "vi_hook": "Nó bình luận chỉ để chọc tức!",
    "vi_ex": "Kệ ổng đi, ổng chỉ đang trolling thôi."
   },
   {
@@ -9988,7 +9988,7 @@
    "mean": "Totally out of energy.",
    "def": "Used when you feel totally exhausted.",
    "vi": "Kiệt sức hoàn toàn",
-   "hook": "Movie night? I can't!",
+   "hook": "Movie night? Too tired!",
    "example": {
     "ctx": "After a busy day",
     "text": "I'm wiped out tonight."
@@ -10011,7 +10011,7 @@
    "era": "evergreen",
    "expr": "sad",
    "theme": "tired-busy",
-   "vi_hook": "Xem phim hả? Thôi chịu!",
+   "vi_hook": "Xem phim hả? Mệt quá rồi!",
    "vi_ex": "Tối nay tui wiped out rồi."
   },
   {
