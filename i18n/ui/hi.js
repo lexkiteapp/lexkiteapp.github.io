@@ -564,6 +564,7 @@
 "Luyện thi B2 First – cụm động từ thường gặp":"B2 First – आम फ़्रेज़ल वर्ब",
 "Luyện thi C1 Advanced – từ vựng nâng cao":"C1 Advanced – उन्नत शब्दावली",
 "Luyện thêm kỹ năng":"और कौशल अभ्यास",
+"Luyện tiếng Bồ Đào Nha":"पुर्तगाली अभ्यास",
 "Luyện tiếng Pháp":"फ़्रेंच अभ्यास",
 "Luyện tiếng Tây Ban Nha":"स्पेनिश अभ्यास",
 "Luyện tiếp":"अभ्यास जारी रखें",

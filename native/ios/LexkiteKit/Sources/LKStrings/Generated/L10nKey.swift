@@ -1198,6 +1198,7 @@ public enum L10nKey: String, CaseIterable, Sendable {
     case revRhythm = "rev.rhythm"
     case revPractiseSpanish = "rev.practiseSpanish"
     case revPractiseFrench = "rev.practiseFrench"
+    case revPractisePortuguese = "rev.practisePortuguese"
     case revDailyPath = "rev.dailyPath"
     case revDailyPathHint = "rev.dailyPathHint"
     case revTestHint = "rev.testHint"
