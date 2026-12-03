@@ -183,5 +183,5 @@ Thanh tab Stitch (điện thoại < 1024 px): icon SVG cùng nét với menu tr�
 
 ## §44 – `html.ic-wait-o .material-symbols-outlined,html.ic-wait-r .material-symbols-rounded`
 
-icon-flash: chữ ligature chưa có phông → trong suốt, rộng 1em (lớp do iconGuard trong js/app.js gắn/gỡ theo họ phông)
+icon-flash: icon chưa có đường SVG (ms-icons.js) → trong suốt, rộng 1em, `font-family:serif` để KHÔNG tải msym*.woff2 (54–72 KB, từng nằm trước LCP #/me, #/review). js/app.js gắn lớp; ms-icons.js gỡ lớp của họ phông chỉ khi gặp tên icon không có đường SVG → phông Material tải làm dự phòng (font-display:block).
 
