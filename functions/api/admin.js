@@ -466,7 +466,8 @@ export const OPS = {
       const top = (() => { try { return JSON.parse(m.body); } catch (e) { return {}; } })(), d = await docJson(m.body);
       if (d) {
         const g = d.game || {}, tot = g.total || {}, ls = learnSummary(d); // ngày học = stats ∪ game.days (khóa ngày địa phương), chuỗi tính cả ngày đóng băng – functions/api/_streak.js
-        learn = { xp: g.xp || 0, studyDays: ls.studyDays, lastStudy: ls.lastStudy, streak: ls.streak, reviews: tot.reviews || 0, newWords: tot.newWords || 0, quizzes: tot.quizzes || 0, readings: tot.readings || 0, spoken: tot.spoken || 0, badges: Object.keys(g.badges || {}).length, chunks: top.chunks || 0 };
+        const { studyDays, lastStudy, streak } = ls;
+        learn = { xp: g.xp || 0, studyDays, lastStudy, streak, reviews: tot.reviews || 0, newWords: tot.newWords || 0, quizzes: tot.quizzes || 0, readings: tot.readings || 0, spoken: tot.spoken || 0, badges: Object.keys(g.badges || {}).length, chunks: top.chunks || 0 };
       }
     }
     // Ngăn chi tiết: quyền AI, báo lỗi người này gửi, thông báo đã đọc, dòng thời gian (gộp từ các mốc sẵn có – không đọc bảng lớn)
