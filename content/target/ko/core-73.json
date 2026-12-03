@@ -1,0 +1,143 @@
+{
+  "v": 1,
+  "tl": "ko",
+  "variant": "ko-KR",
+  "status": "reviewed",
+  "source": {
+    "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 ko_full",
+    "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/ko/ko_full.txt",
+    "license": "CC BY-SA 4.0 (dữ liệu) – chỉ dùng thứ hạng để chọn từ; ghi công trong spec"
+  },
+  "words": [
+    {
+      "word": "캔",
+      "pos": "n",
+      "pron": "캔",
+      "romaja": "kaen",
+      "topik": 2,
+      "ipa": "kʰɛn",
+      "gl": {
+        "vi": "lon",
+        "en": "can (container)",
+        "es": "lata",
+        "pt": "lata",
+        "fr": "boîte",
+        "de": "Dose",
+        "id": "kaleng",
+        "th": "กระป๋อง",
+        "zh": "罐子",
+        "ja": "缶",
+        "ko": "캔",
+        "hi": "डिब्बा",
+        "ar": "علبة",
+        "ru": "банка",
+        "tr": "kutu"
+      },
+      "ex": {
+        "ko": "캔을 따서 마셨어요.",
+        "en": "I opened the can and drank it."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 17957,
+      "exForm": "캔을"
+    },
+    {
+      "word": "루비",
+      "pos": "n",
+      "pron": "루비",
+      "romaja": "rubi",
+      "topik": 4,
+      "ipa": "ɾubi",
+      "gl": {
+        "vi": "hồng ngọc",
+        "en": "ruby (gemstone)",
+        "es": "rubí",
+        "pt": "rubi",
+        "fr": "rubis",
+        "de": "Rubin",
+        "id": "ruby",
+        "th": "รูบี้",
+        "zh": "红宝石",
+        "ja": "ルビー",
+        "ko": "루비",
+        "hi": "रूबी",
+        "ar": "روبي",
+        "ru": "рубин",
+        "tr": "yakut"
+      },
+      "ex": {
+        "ko": "그 목걸이에는 루비가 달려 있어요.",
+        "en": "The necklace has a ruby on it."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 18204,
+      "exForm": "루비가"
+    },
+    {
+      "word": "배경",
+      "pos": "n",
+      "pron": "배경",
+      "romaja": "baegyeong",
+      "topik": 2,
+      "hanja": "背景",
+      "ipa": "pɛɡjʌŋ",
+      "gl": {
+        "vi": "bối cảnh",
+        "en": "background",
+        "es": "fondo",
+        "pt": "fundo",
+        "fr": "arrière‑plan",
+        "de": "Hintergrund",
+        "id": "latar belakang",
+        "th": "พื้นหลัง",
+        "zh": "背景",
+        "ja": "背景",
+        "ko": "배경",
+        "hi": "पृष्ठभूमि",
+        "ar": "خلفية",
+        "ru": "фон",
+        "tr": "arkaplan"
+      },
+      "ex": {
+        "ko": "그 그림의 배경이 아름다워요.",
+        "en": "The background of the picture is beautiful."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+        "scores": [
+          5,
+          5
+        ],
+        "spot": true
+      },
+      "rank": 20662
+    }
+  ]
+}

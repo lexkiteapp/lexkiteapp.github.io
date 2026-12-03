@@ -1,5 +1,5 @@
 {
- "total": 87.2,
+ "total": 87.5,
  "areas": {
   "vocab": {
    "name": "Kho từ",
@@ -191,8 +191,8 @@
   },
   "skills": {
    "name": "4 kỹ năng",
-   "score": 98.5,
-   "coverage": 98.5,
+   "score": 99.8,
+   "coverage": 99.8,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -268,7 +268,7 @@
     },
     {
      "k": "Viết: bài mẫu",
-     "have": 370,
+     "have": 402,
      "std": 400,
      "w": 18,
      "future": false
@@ -284,8 +284,8 @@
   },
   "exam": {
    "name": "Đề thi",
-   "score": 92.7,
-   "coverage": 92.7,
+   "score": 94.1,
+   "coverage": 94.1,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -298,7 +298,7 @@
     },
     {
      "k": "IELTS Reading AC",
-     "have": 560,
+     "have": 600,
      "std": 800,
      "w": 5,
      "future": false
@@ -312,14 +312,14 @@
     },
     {
      "k": "IELTS Writing Task 2",
-     "have": 100,
+     "have": 108,
      "std": 200,
      "w": 5,
      "future": false
     },
     {
      "k": "IELTS Writing Task 1 Academic",
-     "have": 52,
+     "have": 68,
      "std": 80,
      "w": 5,
      "future": false
@@ -477,8 +477,8 @@
     },
     {
      "k": "nội dung có lo hợp lệ",
-     "have": 12182,
-     "std": 12186,
+     "have": 12215,
+     "std": 12219,
      "w": 35,
      "future": false
     },
@@ -521,7 +521,7 @@
     },
     {
      "k": "Kỹ năng",
-     "have": 96,
+     "have": 96.1,
      "std": 100,
      "w": 25,
      "future": false
@@ -741,14 +741,14 @@
   },
   "target:ko": {
    "name": "Đích ko",
-   "score": 86.3,
-   "coverage": 86.3,
+   "score": 87.4,
+   "coverage": 87.4,
    "pass": 100,
    "errors": 0,
    "parts": [
     {
      "k": "từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4)",
-     "have": 1792,
+     "have": 1887,
      "std": 3000,
      "w": 30,
      "future": true
@@ -857,7 +857,7 @@
   },
   "target": {
    "name": "Ngôn ngữ đích",
-   "score": 97.3,
+   "score": 97.5,
    "coverage": 0,
    "pass": 100,
    "errors": 0,
