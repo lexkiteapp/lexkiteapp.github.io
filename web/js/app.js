@@ -1621,7 +1621,8 @@ App.ptGx = {}; App.ptPx = {}; for (const l of 'en vi es pt fr de id th zh ja ko 
     if (inSample) { setTimeout(() => document.visibilityState === 'visible' && flush(true), 15000); setInterval(() => { if (document.visibilityState === 'visible') flush(true, 1); }, 180000); }
     document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') flush(); else since = Date.now(); });
     addEventListener('pagehide', () => flush(true));
-    const err = (msg, src, line) => { if (++errs > 5 || !msg || /ResizeObserver loop|^Script error\.?$/.test(msg)) return; send({ t: 'e', msg: String(msg), src: String(src || '').replace(location.origin, ''), line, path: (location.hash.match(/^#\/([a-z-]+)/) || [, ''])[1] }); };
+    // Bỏ nhiễu ngoài tầm sửa: add-on trình duyệt (chrome-extension://…), lỗi nội bộ Firebase Auth (popup 'Pending promise', IndexedDB getAll của bộ lưu phiên trên Safari)
+    const err = (msg, src, line) => { if (!msg || /ResizeObserver loop|^Script error\.?$|^INTERNAL ASSERTION FAILED: Pending promise|records from database without an in-progress/.test(msg) || /-extension:\/\//.test(src) || ++errs > 5) return; send({ t: 'e', msg: String(msg), src: String(src || '').replace(location.origin, ''), line, path: (location.hash.match(/^#\/([a-z-]+)/) || [, ''])[1] }); };
     addEventListener('error', e => err(e.message, e.filename, e.lineno));
     addEventListener('unhandledrejection', e => { const r = e.reason; err(r && (r.message || String(r)), r && r.stack && (r.stack.split('\n')[1] || '').trim(), 0); });
     // Cấu hình công khai: đệm 1 giờ trên máy (mỗi lần mở trang không gọi Functions)

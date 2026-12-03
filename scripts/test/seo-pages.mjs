@@ -1,7 +1,7 @@
 // Cổng SEO toàn site trên dist/ (docs/SEO-ARCH.md §4) – chặn cả LOẠI lỗi, không riêng trang mới:
 //  1) mọi trang HTML index được (không noindex) có <link rel=canonical> tuyệt đối https://lexkite.com/…
 //  2) trang tự-canonical: <title> và meta description không trùng nhau toàn site
-//  3) hreflang: có chính nó + x-default, và hai chiều (A → B thì B → A, cùng cụm); trang Từ điển/Giao tiếp bắt buộc có hreflang
+//  3) hreflang: có chính nó + x-default, mỗi ngôn ngữ đúng 1 URL, và hai chiều (A → B thì B → A, cùng cụm); trang Từ điển/Giao tiếp bắt buộc có hreflang
 //  4) không mồ côi: trang tự-canonical phải có ≥ 1 liên kết vào từ trang khác (trừ trang gốc ngôn ngữ /, /<lang>/)
 //  5) trang noindex không nằm trong sitemap; dist < 18.000 file (trần Cloudflare Pages 20.000)
 //  6) chuỗi trang tĩnh đủ 15 ngôn ngữ (scripts/lib/seo-pages-i18n.mjs)
@@ -85,6 +85,7 @@ for (const [u, p] of pages) {
   if (p.alts.length) {
     if (!p.alts.some(([, h]) => h === u)) B(`${p.f}: hreflang không chứa chính nó`);
     if (!p.alts.some(([l]) => l === 'x-default')) B(`${p.f}: hreflang thiếu x-default`);
+    { const seen = new Set(), dup = [...new Set(p.alts.map(([l]) => l).filter(l => seen.has(l) || !seen.add(l)))]; if (dup.length) B(`${p.f}: hreflang lặp ngôn ngữ ${dup.join(', ')} (mỗi ngôn ngữ đúng 1 URL – PROJECT_STATUS P1-7)`); }
     { const xd = (p.alts.find(([l]) => l === 'x-default') || [])[1], XD = ['en', 'es', 'pt', 'fr', 'de', 'id', 'ru', 'tr', 'ja', 'ko', 'zh', 'th', 'ar', 'hi', 'vi'], first = XD.map(x => p.alts.find(([l]) => l === x)).find(Boolean);
       if (xd && first && xd !== first[1]) B(`${p.f}: x-default ${xd} phải là bản ${first[0]} (en nếu có, không thì ngôn ngữ phổ biến nhất trong cụm)`); }
     for (const [l, h] of p.alts) { if (l === 'x-default' || h === u) continue; const q = pages.get(h); if (!q) { B(`${p.f}: hreflang ${l} → ${h} không có trang`); continue; } if (q.noindex) B(`${p.f}: hreflang ${l} → trang noindex ${q.f}`); else if (!q.alts.some(([, x]) => x === u)) B(`${p.f}: hreflang ${l} → ${q.f} không trỏ ngược lại`); }

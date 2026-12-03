@@ -383,6 +383,15 @@ ok(S.key && S.webhook && S.cfg.daily_calls === 10 && S.budget_left === 2 && S.up
     ok(await A.rebalanceDays(DB, now) === 1 && D.peakOk(get('gc-instagram-8').find(r => r.clip === 'late-night').slot_ms, MXZ, 0), '23/11: bài planned lúc 03:00 giờ địa phương → dời vào giờ cao điểm CÙNG ngày');
     sql.prepare("DELETE FROM dist_social WHERE clip = 'late-night'").run();
     ok(await A.rebalanceDays(DB, now) === 0, 'chạy lại không dời nữa (idempotent)');
+    // 03/12: TikTok/IG trống 5 tuần vì bài còn lại xếp ở 01/2027 → fillGaps kéo bài SỚM NHẤT về ngày trống phía trước (giờ cao điểm địa phương, giữ thứ tự, không đụng bài đã gửi/tay)
+    sql.exec('DELETE FROM dist_social;');
+    const far = d => D.zonedToMs(new Date(now + d * 864e5).toISOString().slice(0, 10), '13:00', NYZ);
+    ins('f1', 'gc-instagram-9', 'planned', far(40)); ins('f2', 'gc-instagram-9', 'planned', far(41)); ins('f3', 'gc-instagram-9', 'planned', far(42)); ins('fp', 'gc-instagram-9', 'pushed', far(43));
+    sql.prepare("INSERT INTO dist_social (clip, channel_id, platform, slot_ms, source, rule, state, updated) VALUES ('fm', 'gc-instagram-9', 'instagram', ?, 'manual', -2, 'planned', 1)").run(far(44));
+    const pulledN = await A.fillGaps(DB, now), g = get('gc-instagram-9'), at = c => g.find(r => r.clip === c).slot_ms;
+    ok(pulledN === 3 && at('f1') < at('f2') && at('f2') < at('f3') && at('f3') < now + 4 * 864e5 && at('f1') > now + 30 * 6e4 && ['f1', 'f2', 'f3'].every(c => D.peakOk(at(c), NYZ, 0)) && new Set(['f1', 'f2', 'f3'].map(c => lday(at(c), NY))).size === 3, 'fillGaps: bài xa kéo về 3 ngày trống đầu tiên, giờ cao điểm, mỗi ngày 1 bài, giữ thứ tự');
+    ok(at('fp') === far(43) && at('fm') === far(44), 'fillGaps: bài đã gửi GrabCast và bài xếp tay giữ nguyên');
+    ok(await A.fillGaps(DB, now) === 0, 'fillGaps: chạy lại không kéo nữa khi không còn bài tự động nào phía sau ngày trống');
   }
   // Xếp lịch tự động: slot lỡ quá 12 giờ được xếp lại, clip đã lên YouTube vẫn lên social
   reset({ plan_daily: true });

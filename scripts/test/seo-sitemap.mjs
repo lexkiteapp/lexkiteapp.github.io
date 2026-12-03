@@ -25,6 +25,8 @@ for (const b of urls) {
   if (!c) bad.push(`${u}: thiếu canonical`); else if (c !== u) bad.push(`${u}: canonical lệch → ${c}`);
   const alts = [...b.matchAll(/hreflang="[^"]+" href="([^"]+)"/g)].map(m => m[1]);
   if (alts.length && !alts.includes(u)) bad.push(`${u}: hreflang không chứa chính nó`);
+  if (alts.includes(ORIGIN + '/')) bad.push(`${u}: hreflang trỏ "/" (302 theo nước) – x-default phải là /en/ (P1-9)`);
+  { const hl = [...b.matchAll(/hreflang="([^"]+)"/g)].map(m => m[1]), d = hl.filter((x, i) => hl.indexOf(x) !== i); if (d.length) bad.push(`${u}: hreflang lặp ngôn ngữ ${[...new Set(d)]} (P1-7)`); }
 }
 const dup = urls.map(b => locs(b)[0]).filter((u, i, a) => a.indexOf(u) !== i); if (dup.length) bad.push(`trùng URL trong sitemap: ${[...new Set(dup)].slice(0, 5)}`);
 if (bad.length) { console.log(`✗ seo-sitemap: ${bad.length} lỗi / ${n} URL`); bad.slice(0, 30).forEach(x => console.log('  ' + x)); process.exit(1); }
