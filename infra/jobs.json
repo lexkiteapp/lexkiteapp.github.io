@@ -1246,7 +1246,7 @@
    "id": "d1-backup",
    "workflow": "d1-backup.yml",
    "cron": [
-    "15 0 * * 1,2"
+    "15 0 * * *"
    ],
    "priority": "archive",
    "resources": [
