@@ -17,7 +17,7 @@ const toolLine = l => { const s = toolStrings(l); return s ? `<p><a href="${tool
 
 if (process.env.SEO_PAGES === '0') { console.log('· SEO pages: tắt (SEO_PAGES=0)'); process.exit(0); }
 const SITE = 'https://lexkite.com', D = process.env.SEO_DIST || 'dist';
-const { r2Langs, WORDS_DIR } = await import('./lib/words-r2.mjs'), R2L = new Set(r2Langs()); // trang /<lang>/words/** của các ngôn ngữ này ghi ra dist-words/ (đồng bộ R2, Function đọc ra)
+const { r2Langs, WORDS_DIR, loadPresent, missingOnR2, r2Key } = await import('./lib/words-r2.mjs'), R2L = new Set(r2Langs()), PRESENT = loadPresent(); // trang /<lang>/words/** của các ngôn ngữ này ghi ra dist-words/ (đồng bộ R2, Function đọc ra)
 // Chọn trang + nội dung trang từ: scripts/lib/seo-words.mjs (dùng chung với hộp từ của build-blog.mjs) – nạp sau công tắc SEO_PAGES
 const { J, RTL, cap, setOf, idxW, slug, gloss, wPath, bodyOf, imgOf, en, appLink, cta, goLine } = await import('./lib/seo-words.mjs');
 const { topicPages, topicPath } = await import('./lib/seo-topics.mjs'); // trang chủ đề 13 ngôn ngữ (docs/specs/seo-topic-hubs.md)
@@ -65,11 +65,12 @@ const crumbsLd = items => ({ '@context': 'https://schema.org', '@type': 'Breadcr
 const lmW = gitDate('web/js/data.js', 'web/js/lib', 'web/cpack/lib', 'web/packs', 'web/js/notes', 'web/js/usage', 'content/dict/wordnet.json', 'web/cpack/write/models.js', 'web/cpack/speak/samples.js', 'scripts/dict/build.mjs', 'scripts/build-seo-pages.mjs', 'scripts/lib/seo-words.mjs', 'scripts/lib/seo-pages-i18n.mjs', 'scripts/lib/word-depth.mjs');
 const twins = { v: 1, w: {}, c: {}, t: {} };
 const built = {}; // l → Map(mục → { body, faq, m }) – dựng ở scripts/lib/seo-words.mjs (bodyOf), cùng nguồn với hộp từ của blog
-let nW = 0, nWthin = 0, nWshallow = 0, nTopic = 0;
+let nW = 0, nWthin = 0, nWshallow = 0, nWr2miss = 0, nTopic = 0;
 for (const l of LANGS) {
   built[l] = new Map();
   for (const e of setOf[l]) {
     const b = bodyOf(l, e);
+    if (idxW[l].has(e) && missingOnR2(PRESENT, R2L, l, wPath(l, e))) { idxW[l].delete(e); nWr2miss++; } // chưa có trên R2 (R2 đóng băng) → noindex, ngoài sitemap/hreflang (§4d)
     if (idxW[l].has(e) && !deep(measure(b.body))) { idxW[l].delete(e); nWshallow++; } // dưới ngưỡng độ dày → noindex (trước khi dựng hreflang của mọi ngôn ngữ) – y hệt indexable() của lib
     built[l].set(e, b);
   }
@@ -172,6 +173,8 @@ fs.writeFileSync(path.join(D, 'data/seo-twins.json'), JSON.stringify(twins));
 // ---------- Sitemap theo loại × ngôn ngữ ----------
 const xl = alts => alts.map(([l, p]) => `<xhtml:link rel="alternate" hreflang="${l}" href="${url(p)}"/>`).join('');
 const sm = (f, list) => fs.writeFileSync(path.join(D, f), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${list.map(([u, lm, alts, , , im]) => `  <url><loc>${u}</loc><lastmod>${lm}</lastmod>${xl(alts)}${im ? `<image:image><image:loc>${esc(im.url)}</image:loc></image:image>` : ''}</url>`).join('\n')}\n</urlset>\n`);
+// Cổng: mọi URL words của ngôn ngữ R2 trong sitemap phải có file trên R2 (theo sổ) – không bao giờ liệt kê URL 404 (§4d)
+if (PRESENT) { const bad = urls.filter(u => u[3] === 'words' && R2L.has(u[4]) && missingOnR2(PRESENT, R2L, u[4], new URL(u[0]).pathname)); if (bad.length) throw new Error(`build-seo-pages: ${bad.length} URL sitemap words không có trên R2 (vd ${bad[0][0]})`); if (nWr2miss) console.log(`· words R2: ${nWr2miss} trang chưa có trên R2 → noindex, ngoài sitemap (content/seo/words-r2-present.json)`); }
 for (const l of LANGS) sm(`sitemap-words-${l}.xml`, urls.filter(u => u[3] === 'words' && u[4] === l));
 sm('sitemap-conversations.xml', urls.filter(u => u[3] === 'conversations'));
 // + trang bài học tiếng Anh (build-samples-en.mjs: ngữ pháp, phát âm, IELTS Writing) → cùng một danh sách IndexNow
