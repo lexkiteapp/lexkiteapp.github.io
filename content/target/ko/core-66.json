@@ -1,0 +1,526 @@
+{
+  "v": 1,
+  "tl": "ko",
+  "variant": "ko-KR",
+  "status": "reviewed",
+  "source": {
+    "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 ko_full",
+    "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/ko/ko_full.txt",
+    "license": "CC BY-SA 4.0 (dữ liệu) – chỉ dùng thứ hạng để chọn từ; ghi công trong spec"
+  },
+  "words": [
+    {
+      "word": "평균",
+      "pos": "n",
+      "pron": "평균",
+      "romaja": "pyeonggyun",
+      "topik": 2,
+      "hanja": "平均",
+      "ipa": "pʰjʌŋɡjun",
+      "gl": {
+        "vi": "trung bình",
+        "en": "average",
+        "es": "promedio",
+        "pt": "média",
+        "fr": "moyenne",
+        "de": "Durchschnitt",
+        "id": "rata-rata",
+        "th": "ค่าเฉลี่ย",
+        "zh": "平均",
+        "ja": "平均",
+        "ko": "평균",
+        "hi": "औसत",
+        "ar": "متوسط",
+        "ru": "среднее",
+        "tr": "ortalama"
+      },
+      "ex": {
+        "ko": "평균은 20점이에요.",
+        "en": "The average is 20 points."
+      },
+      "rank": 11761,
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "spot": true
+      }
+    },
+    {
+      "word": "수리",
+      "pos": "n",
+      "pron": "수리",
+      "romaja": "suri",
+      "topik": 2,
+      "hanja": "修理",
+      "ipa": "suɾi",
+      "gl": {
+        "vi": "sửa chữa",
+        "en": "repair",
+        "es": "reparación",
+        "pt": "reparo",
+        "fr": "réparation",
+        "de": "Reparatur",
+        "id": "perbaikan",
+        "th": "การซ่อมแซม",
+        "zh": "修理",
+        "ja": "修理",
+        "ko": "수리",
+        "hi": "मरम्मत",
+        "ar": "إصلاح",
+        "ru": "ремонт",
+        "tr": "tamir"
+      },
+      "ex": {
+        "ko": "컴퓨터를 수리했어요.",
+        "en": "I repaired the computer."
+      },
+      "rank": 12017,
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "word": "돌격",
+      "pos": "n",
+      "pron": "돌격",
+      "romaja": "dolgyeok",
+      "topik": 3,
+      "hanja": "突擊",
+      "ipa": "tolɡjʌk̚",
+      "gl": {
+        "vi": "xung phong; đột kích",
+        "en": "charge",
+        "es": "carga",
+        "pt": "carga",
+        "fr": "charge",
+        "de": "Sturmangriff",
+        "id": "serangan",
+        "th": "การบุก",
+        "zh": "突击",
+        "ja": "突撃",
+        "ko": "돌격",
+        "hi": "आक्रमण",
+        "ar": "هجوم",
+        "ru": "штурм",
+        "tr": "saldırı"
+      },
+      "ex": {
+        "ko": "군인들이 돌격했어요.",
+        "en": "The soldiers charged."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 12857
+    },
+    {
+      "word": "가위",
+      "pos": "n",
+      "pron": "가위",
+      "romaja": "gawi",
+      "topik": 1,
+      "ipa": "kaɥi",
+      "gl": {
+        "vi": "kéo",
+        "en": "scissors",
+        "es": "tijeras",
+        "pt": "tesoura",
+        "fr": "ciseaux",
+        "de": "Schere",
+        "id": "gunting",
+        "th": "กรรไกร",
+        "zh": "剪刀",
+        "ja": "はさみ",
+        "ko": "가위",
+        "hi": "कैंची",
+        "ar": "مقص",
+        "ru": "ножницы",
+        "tr": "makas"
+      },
+      "ex": {
+        "ko": "가위를 사용해요.",
+        "en": "I use scissors."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 12991
+    },
+    {
+      "word": "쇼핑",
+      "pos": "n",
+      "pron": "쇼핑",
+      "romaja": "syoping",
+      "topik": 2,
+      "ipa": "ɕjopʰiŋ",
+      "gl": {
+        "vi": "mua sắm",
+        "en": "shopping",
+        "es": "compras",
+        "pt": "compras",
+        "fr": "shopping",
+        "de": "Einkaufen",
+        "id": "belanja",
+        "th": "การช้อปปิ้ง",
+        "zh": "购物",
+        "ja": "ショッピング",
+        "ko": "쇼핑",
+        "hi": "खरीदारी",
+        "ar": "تسوق",
+        "ru": "шоппинг",
+        "tr": "alışveriş"
+      },
+      "ex": {
+        "ko": "주말에 쇼핑을 해요.",
+        "en": "I shop on weekends."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 13534
+    },
+    {
+      "word": "이내",
+      "pos": "adv",
+      "pron": "이내",
+      "romaja": "inae",
+      "topik": 3,
+      "ipa": "inɛ",
+      "gl": {
+        "vi": "chẳng mấy chốc; ngay sau đó",
+        "en": "soon; shortly",
+        "es": "pronto; dentro de",
+        "pt": "logo; dentro de",
+        "fr": "bientôt; dans",
+        "de": "bald; innerhalb",
+        "id": "segera; dalam",
+        "th": "เร็ว ๆ นี้; ภายใน",
+        "zh": "很快; 在…之内",
+        "ja": "すぐに; 以内に",
+        "ko": "이내",
+        "hi": "जल्द ही; के भीतर",
+        "ar": "قريبًا؛ داخل",
+        "ru": "скоро; в течение",
+        "tr": "yakında; içinde"
+      },
+      "ex": {
+        "ko": "그는 이내 돌아왔어요.",
+        "en": "He returned soon."
+      },
+      "qa": {
+        "gen": "@cf/openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 17689
+    },
+    {
+      "word": "임자",
+      "pos": "n",
+      "pron": "임자",
+      "romaja": "imja",
+      "topik": 4,
+      "hanja": "任者",
+      "ipa": "imdʑa",
+      "gl": {
+        "vi": "chủ sở hữu",
+        "en": "owner; holder",
+        "es": "propietario; titular",
+        "pt": "proprietário; titular",
+        "fr": "propriétaire; titulaire",
+        "de": "Besitzer; Inhaber",
+        "id": "pemilik; pemegang",
+        "th": "เจ้าของ; ผู้ถือ",
+        "zh": "所有者; 持有人",
+        "ja": "所有者; 保有者",
+        "ko": "임자",
+        "hi": "मालिक; धारक",
+        "ar": "مالك؛ حامل",
+        "ru": "владелец; держатель",
+        "tr": "sahip; tutucu"
+      },
+      "ex": {
+        "ko": "그는 그 땅의 임자였어요.",
+        "en": "He was the owner of that land."
+      },
+      "qa": {
+        "gen": "@cf/openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 17770
+    },
+    {
+      "word": "오류",
+      "pos": "n",
+      "pron": "오류",
+      "romaja": "oryu",
+      "topik": 3,
+      "hanja": "錯誤",
+      "ipa": "oɾju",
+      "gl": {
+        "vi": "lỗi",
+        "en": "error; mistake",
+        "es": "error",
+        "pt": "erro",
+        "fr": "erreur",
+        "de": "Fehler",
+        "id": "kesalahan",
+        "th": "ข้อผิดพลาด",
+        "zh": "错误",
+        "ja": "エラー",
+        "ko": "오류",
+        "hi": "त्रुटि",
+        "ar": "خطأ",
+        "ru": "ошибка",
+        "tr": "hata"
+      },
+      "ex": {
+        "ko": "프로그램에 오류가 있어요.",
+        "en": "There is an error in the program."
+      },
+      "qa": {
+        "gen": "@cf/openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 18054
+    },
+    {
+      "word": "돌고래",
+      "pos": "n",
+      "pron": "돌고래",
+      "romaja": "dolgorae",
+      "topik": 2,
+      "ipa": "tolɡoɾɛ",
+      "gl": {
+        "vi": "cá heo",
+        "en": "dolphin",
+        "es": "delfín",
+        "pt": "golfinho",
+        "fr": "dauphin",
+        "de": "Delfin",
+        "id": "lumba-lumba",
+        "th": "โลมา",
+        "zh": "海豚",
+        "ja": "イルカ",
+        "ko": "돌고래",
+        "hi": "डॉल्फ़िन",
+        "ar": "دلفين",
+        "ru": "дельфин",
+        "tr": "yunus"
+      },
+      "ex": {
+        "ko": "바다에서 돌고래를 봤어요.",
+        "en": "I saw a dolphin in the sea."
+      },
+      "qa": {
+        "gen": "@cf/openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 18494
+    },
+    {
+      "word": "설정",
+      "pos": "n",
+      "pron": "설정",
+      "romaja": "seoljeong",
+      "topik": 3,
+      "hanja": "設定",
+      "ipa": "sʌldʑʌŋ",
+      "gl": {
+        "vi": "cài đặt",
+        "en": "setting (configuration)",
+        "es": "configuración",
+        "pt": "configuração",
+        "fr": "paramètre",
+        "de": "Einstellung",
+        "id": "pengaturan",
+        "th": "การตั้งค่า",
+        "zh": "设置",
+        "ja": "設定",
+        "ko": "설정",
+        "hi": "सेटिंग",
+        "ar": "إعداد",
+        "ru": "настройка",
+        "tr": "ayar"
+      },
+      "ex": {
+        "ko": "컴퓨터의 설정을 바꿨어요.",
+        "en": "I changed the computer's settings."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 18708
+    },
+    {
+      "word": "빙빙",
+      "pos": "adv",
+      "pron": "빙빙",
+      "romaja": "bingbing",
+      "topik": 3,
+      "ipa": "piŋbiŋ",
+      "gl": {
+        "vi": "vòng vòng; quay tít",
+        "en": "spinning, round",
+        "es": "girando",
+        "pt": "girando",
+        "fr": "en tournant",
+        "de": "dreht sich",
+        "id": "berputar",
+        "th": "หมุนวน",
+        "zh": "旋转",
+        "ja": "くるくる",
+        "ko": "빙빙",
+        "hi": "घूमते हुए",
+        "ar": "يدور",
+        "ru": "крутится",
+        "tr": "dönerek"
+      },
+      "ex": {
+        "ko": "빙빙 돌고 있어요.",
+        "en": "It is spinning round."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "wikt": "từ loại adv ↔ noun"
+      },
+      "rank": 18867
+    },
+    {
+      "word": "소방관",
+      "pos": "n",
+      "pron": "소방관",
+      "romaja": "sobanggwan",
+      "topik": 3,
+      "hanja": "消防官",
+      "ipa": "sobaŋɡwan",
+      "gl": {
+        "en": "firefighter",
+        "es": "bombero",
+        "pt": "bombeiro",
+        "fr": "pompier",
+        "de": "Feuerwehrmann",
+        "id": "pemadam kebakaran",
+        "th": "นักดับเพลิง",
+        "zh": "消防员",
+        "ja": "消防士",
+        "ko": "소방관",
+        "hi": "फ़ायरफ़ाइटर",
+        "ar": "رجل إطفاء",
+        "ru": "пожарный",
+        "tr": "itfaiyeci",
+        "vi": "lính cứu hỏa"
+      },
+      "ex": {
+        "ko": "우리 동네에 소방관이 많이 있어요.",
+        "en": "There are many firefighters in our neighborhood."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 19550
+    }
+  ]
+}

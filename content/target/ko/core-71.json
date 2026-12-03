@@ -1,0 +1,710 @@
+{
+  "v": 1,
+  "tl": "ko",
+  "variant": "ko-KR",
+  "status": "reviewed",
+  "source": {
+    "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 ko_full",
+    "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/ko/ko_full.txt",
+    "license": "CC BY-SA 4.0 (dữ liệu) – chỉ dùng thứ hạng để chọn từ; ghi công trong spec"
+  },
+  "words": [
+    {
+      "word": "난쟁이",
+      "pos": "n",
+      "pron": "난쟁이",
+      "romaja": "nanjaengi",
+      "topik": 4,
+      "ipa": "nandʑɛŋi",
+      "gl": {
+        "vi": "chú lùn",
+        "en": "dwarf",
+        "es": "enano",
+        "pt": "anão",
+        "fr": "nain",
+        "de": "Zwerg",
+        "id": "kurcaci",
+        "th": "คนแคระ",
+        "zh": "矮人",
+        "ja": "小人",
+        "ko": "난쟁이",
+        "hi": "बौना",
+        "ar": "قزم",
+        "ru": "карлик",
+        "tr": "cüce"
+      },
+      "ex": {
+        "ko": "백설공주와 일곱 난쟁이 이야기를 읽었어요.",
+        "en": "I read the story of Snow White and the Seven Dwarfs."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 14155
+    },
+    {
+      "word": "자아",
+      "pos": "n",
+      "pron": "자아",
+      "romaja": "jaa",
+      "topik": 4,
+      "hanja": "自我",
+      "ipa": "tɕaa",
+      "gl": {
+        "vi": "cái tôi",
+        "en": "self",
+        "es": "yo",
+        "pt": "eu",
+        "fr": "soi",
+        "de": "Selbst",
+        "id": "diri",
+        "th": "ตัวเอง",
+        "zh": "自我",
+        "ja": "自我",
+        "ko": "자아",
+        "hi": "स्व",
+        "ar": "الذات",
+        "ru": "я",
+        "tr": "ben"
+      },
+      "ex": {
+        "ko": "자아를 찾는 것이 중요해요.",
+        "en": "Finding the self is important."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "spot": true
+      },
+      "rank": 14401
+    },
+    {
+      "word": "올리브",
+      "pos": "n",
+      "pron": "올리브",
+      "romaja": "ollibeu",
+      "topik": 3,
+      "ipa": "ollibɯ",
+      "gl": {
+        "vi": "ô liu",
+        "en": "olive",
+        "es": "aceituna",
+        "pt": "azeitona",
+        "fr": "olive",
+        "de": "Olive",
+        "id": "zaitun",
+        "th": "มะกอก",
+        "zh": "橄榄",
+        "ja": "オリーブ",
+        "ko": "올리브",
+        "hi": "जैतून",
+        "ar": "زيتون",
+        "ru": "оливка",
+        "tr": "zeytin"
+      },
+      "ex": {
+        "ko": "올리브 오일을 샀어요.",
+        "en": "I bought olive oil."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 17061
+    },
+    {
+      "word": "없어지다",
+      "pos": "v",
+      "pron": "업써지다",
+      "romaja": "eopseojida",
+      "topik": 3,
+      "conj": "reg",
+      "ipa": "ʌp̚s͈ʌdʑida",
+      "gl": {
+        "vi": "biến mất; mất",
+        "en": "to disappear",
+        "es": "desaparecer",
+        "pt": "desaparecer",
+        "fr": "disparaître",
+        "de": "verschwinden",
+        "id": "menghilang",
+        "th": "หายไป",
+        "zh": "消失",
+        "ja": "消える",
+        "ko": "없어지다",
+        "hi": "गायब होना",
+        "ar": "اختفى",
+        "ru": "исчезать",
+        "tr": "kaybolmak"
+      },
+      "ex": {
+        "ko": "지갑이 없어졌어요.",
+        "en": "My wallet has disappeared."
+      },
+      "exForm": "없어졌어요",
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 19235
+    },
+    {
+      "word": "무도회",
+      "pos": "n",
+      "pron": "무도회",
+      "romaja": "mudohoe",
+      "topik": 4,
+      "hanja": "舞蹈會",
+      "ipa": "mudohwe",
+      "gl": {
+        "vi": "đêm khiêu vũ",
+        "en": "ball (dance party)",
+        "es": "baile de gala",
+        "pt": "baile",
+        "fr": "bal",
+        "de": "Ball",
+        "id": "pesta dansa",
+        "th": "งานเต้นรำ",
+        "zh": "舞会",
+        "ja": "舞踏会",
+        "ko": "무도회",
+        "hi": "नृत्य सभा",
+        "ar": "حفل رقص",
+        "ru": "бал",
+        "tr": "bal"
+      },
+      "ex": {
+        "ko": "무도회에 가요.",
+        "en": "I go to the ball."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 19442
+    },
+    {
+      "word": "돌아보다",
+      "pos": "v",
+      "pron": "도라보다",
+      "romaja": "doraboda",
+      "topik": 2,
+      "conj": "reg",
+      "ipa": "toɾaboda",
+      "gl": {
+        "vi": "nhìn lại; ngoảnh lại",
+        "en": "to look back",
+        "es": "mirar atrás",
+        "pt": "olhar para trás",
+        "fr": "regarder en arrière",
+        "de": "zurückblicken",
+        "id": "melihat kembali",
+        "th": "มองย้อนกลับ",
+        "zh": "回顾",
+        "ja": "振り返る",
+        "ko": "돌아보다",
+        "hi": "पीछे देखना",
+        "ar": "ينظر إلى الوراء",
+        "ru": "оглядываться",
+        "tr": "geriye bakmak"
+      },
+      "ex": {
+        "ko": "과거를 돌아봐요.",
+        "en": "I look back at the past."
+      },
+      "exForm": "돌아봐요",
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 21039
+    },
+    {
+      "word": "셀카",
+      "pos": "n",
+      "pron": "셀카",
+      "romaja": "selka",
+      "topik": 2,
+      "ipa": "selkʰa",
+      "gl": {
+        "en": "selfie",
+        "ko": "셀카",
+        "vi": "tự sướng",
+        "es": "selfie",
+        "pt": "selfie",
+        "fr": "selfie",
+        "de": "Selfie",
+        "id": "selfie",
+        "th": "เซลฟี่",
+        "zh": "自拍",
+        "ja": "セルフィー",
+        "hi": "सेल्फी",
+        "ar": "سيلفي",
+        "ru": "селфи",
+        "tr": "selfie"
+      },
+      "ex": {
+        "ko": "친구와 셀카를 찍었어요.",
+        "en": "I took a selfie with my friend."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 22796
+    },
+    {
+      "word": "혼",
+      "pos": "n",
+      "pron": "혼",
+      "romaja": "hon",
+      "topik": 4,
+      "hanja": "魂",
+      "ipa": "hon",
+      "gl": {
+        "en": "soul",
+        "ko": "혼",
+        "vi": "linh hồn",
+        "es": "alma",
+        "pt": "alma",
+        "fr": "âme",
+        "de": "Seele",
+        "id": "jiwa",
+        "th": "วิญญาณ",
+        "zh": "灵魂",
+        "ja": "魂",
+        "hi": "आत्मा",
+        "ar": "روح",
+        "ru": "душа",
+        "tr": "ruh"
+      },
+      "ex": {
+        "ko": "그 작품에는 작가의 혼이 담겨 있어요.",
+        "en": "The artist's soul is in that work."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 22908,
+      "exForm": "혼이"
+    },
+    {
+      "word": "세척",
+      "pos": "n",
+      "pron": "세척",
+      "romaja": "secheok",
+      "topik": 2,
+      "hanja": "洗浄",
+      "ipa": "setɕʰʌk̚",
+      "gl": {
+        "vi": "rửa sạch",
+        "en": "cleaning",
+        "es": "limpieza",
+        "pt": "limpeza",
+        "fr": "nettoyage",
+        "de": "Reinigung",
+        "id": "pembersihan",
+        "th": "ทำความสะอาด",
+        "zh": "清洗",
+        "ja": "洗浄",
+        "ko": "세척",
+        "hi": "सफाई",
+        "ar": "تنظيف",
+        "ru": "чистка",
+        "tr": "temizleme"
+      },
+      "ex": {
+        "ko": "세척이 끝났어요.",
+        "en": "The cleaning is finished."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "spot": true
+      },
+      "rank": 24126
+    },
+    {
+      "word": "부상자",
+      "pos": "n",
+      "pron": "부상자",
+      "romaja": "busangja",
+      "topik": 2,
+      "hanja": "受傷者",
+      "ipa": "pusaŋdʑa",
+      "gl": {
+        "ko": "부상자",
+        "en": "injured person",
+        "es": "herido",
+        "pt": "ferido",
+        "fr": "blessé",
+        "de": "Verletzter",
+        "vi": "nạn nhân bị thương",
+        "id": "korban luka",
+        "th": "ผู้บาดเจ็บ",
+        "zh": "受伤者",
+        "ja": "負傷者",
+        "hi": "आघातग्रस्त व्यक्ति",
+        "ar": "مصاب",
+        "ru": "раненый",
+        "tr": "yaralı"
+      },
+      "ex": {
+        "ko": "부상자는 병원으로 옮겨졌어요.",
+        "en": "The injured person was taken to the hospital."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 25460
+    },
+    {
+      "word": "악기",
+      "pos": "n",
+      "pron": "악끼",
+      "romaja": "akgi",
+      "topik": 1,
+      "hanja": "樂器",
+      "ipa": "ak̚k͈i",
+      "gl": {
+        "vi": "nhạc cụ",
+        "en": "musical instrument",
+        "es": "instrumento musical",
+        "pt": "instrumento musical",
+        "fr": "instrument de musique",
+        "de": "Musikinstrument",
+        "id": "alat musik",
+        "th": "เครื่องดนตรี",
+        "zh": "乐器",
+        "ja": "楽器",
+        "ko": "악기",
+        "hi": "संगीत वाद्य",
+        "ar": "آلة موسيقية",
+        "ru": "музыкальный инструмент",
+        "tr": "müzik aleti"
+      },
+      "ex": {
+        "ko": "피아노는 악기 중 하나예요.",
+        "en": "The piano is one of the instruments."
+      },
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 27849
+    },
+    {
+      "word": "돌아다니다",
+      "pos": "v",
+      "pron": "도라다니다",
+      "romaja": "doradanida",
+      "topik": 2,
+      "conj": "reg",
+      "ipa": "toɾadanida",
+      "gl": {
+        "vi": "đi lang thang; đi khắp nơi",
+        "en": "to wander",
+        "es": "vagar",
+        "pt": "vaguear",
+        "fr": "errer",
+        "de": "herumgehen",
+        "id": "berkeliling",
+        "th": "เดินวน",
+        "zh": "徘徊",
+        "ja": "歩き回る",
+        "ko": "돌아다니다",
+        "hi": "घूमना",
+        "ar": "يتجول",
+        "ru": "блуждать",
+        "tr": "dolaşmak"
+      },
+      "ex": {
+        "ko": "그는 시내를 돌아다녔어요.",
+        "en": "He wandered around downtown."
+      },
+      "exForm": "돌아다녔어요",
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ]
+      },
+      "rank": 27937
+    },
+    {
+      "word": "배치",
+      "pos": "n",
+      "pron": "배치",
+      "romaja": "baechi",
+      "topik": 3,
+      "hanja": "配置",
+      "ipa": "pɛtɕʰi",
+      "gl": {
+        "ko": "배치",
+        "en": "arrangement; deployment",
+        "es": "disposición",
+        "pt": "disposição",
+        "fr": "disposition",
+        "de": "Anordnung",
+        "id": "penempatan",
+        "th": "การจัดวาง",
+        "zh": "部署",
+        "ja": "配置",
+        "hi": "व्यवस्था",
+        "ar": "ترتيب",
+        "ru": "размещение",
+        "tr": "yerleşim",
+        "vi": "sắp xếp; bố trí"
+      },
+      "ex": {
+        "ko": "배치를 바꿔요.",
+        "en": "I change the arrangement."
+      },
+      "rank": 29760,
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "fixed": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "word": "접선",
+      "pos": "n",
+      "pron": "접썬",
+      "romaja": "jeopseon",
+      "topik": 4,
+      "hanja": "接線",
+      "ipa": "tɕʌp̚s͈ʌn",
+      "gl": {
+        "ko": "접선",
+        "en": "tangent line",
+        "es": "línea tangente",
+        "pt": "reta tangente",
+        "fr": "ligne tangente",
+        "de": "Tangente",
+        "id": "garis singgung",
+        "th": "เส้นสัมผัส",
+        "zh": "切线",
+        "ja": "接線",
+        "hi": "स्पर्शरेखा",
+        "ar": "خط مماس",
+        "ru": "касательная",
+        "tr": "teğet çizgi",
+        "vi": "đường tiếp tuyến"
+      },
+      "ex": {
+        "ko": "접선은 원과 한 점에서 만나요.",
+        "en": "A tangent line meets the circle at one point."
+      },
+      "rank": 30409,
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "fixed": "openai/gpt-oss-120b"
+      },
+      "exForm": "접선은"
+    },
+    {
+      "word": "면허",
+      "pos": "n",
+      "pron": "면허",
+      "romaja": "myeonheo",
+      "topik": 2,
+      "hanja": "免許",
+      "ipa": "mjʌnhʌ",
+      "gl": {
+        "ko": "면허",
+        "en": "license",
+        "es": "licencia",
+        "pt": "licença",
+        "fr": "licence",
+        "de": "Lizenz",
+        "id": "lisensi",
+        "th": "ใบอนุญาต",
+        "zh": "许可证",
+        "ja": "許可証",
+        "hi": "लाइसेंस",
+        "ar": "رخصة",
+        "ru": "лицензия",
+        "tr": "lisans",
+        "vi": "giấy phép"
+      },
+      "ex": {
+        "ko": "운전 면허가 있어요.",
+        "en": "I have a driver's license."
+      },
+      "rank": 30444,
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "fixed": "openai/gpt-oss-120b"
+      }
+    },
+    {
+      "word": "터지다",
+      "pos": "v",
+      "pron": "터지다",
+      "romaja": "teojida",
+      "topik": 2,
+      "conj": "reg",
+      "ipa": "tʰʌdʑida",
+      "gl": {
+        "ko": "터지다",
+        "en": "to burst",
+        "es": "explotar",
+        "pt": "estourar",
+        "fr": "exploser",
+        "de": "platzen",
+        "id": "meletus",
+        "th": "ระเบิด",
+        "zh": "爆炸",
+        "ja": "爆発する",
+        "hi": "फूटना",
+        "ar": "ينفجر",
+        "ru": "взрываться",
+        "tr": "patlamak",
+        "vi": "nổ; vỡ"
+      },
+      "ex": {
+        "ko": "풍선이 터졌어요.",
+        "en": "The balloon burst."
+      },
+      "exForm": "터졌어요",
+      "rank": 30583,
+      "qa": {
+        "gen": "openai/gpt-oss-120b",
+        "judges": [
+          "qwen/qwen3.8-27b",
+          "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        ],
+        "bt": "qwen/qwen3.8-27b",
+        "scores": [
+          5,
+          5
+        ],
+        "fixed": "openai/gpt-oss-120b"
+      }
+    }
+  ]
+}
