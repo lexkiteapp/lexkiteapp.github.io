@@ -1,7 +1,7 @@
 // 🔒 CSP app /app/ không 'unsafe-inline' cho script (PROJECT_STATUS P1-5, 04/12).
 // dist/app/index.html có ~10 script nội tuyến (chống nháy theme, khung tĩnh, hero, lk-boot của app-loader…) bị biến đổi lúc build
 // → băm SHA-256 từng script nội tuyến chạy được + handler nội tuyến (onerror=… trong document.write) TRÊN BẢN DIST CUỐI, ghi vào dist/_headers.
-// Cách ghép: khối /* giữ CSP chung (có 'unsafe-inline', cho ~20k trang tĩnh); khối /app/ và /app/* THÊM một policy thứ hai chỉ gồm script-src
+// Cách ghép: khối /* giữ CSP chung (có 'unsafe-inline', cho ~20k trang tĩnh); khối /app/ và /app/* THÊM một policy thứ hai gồm script-src (+ worker-src chép từ CSP chung)
 // = cùng nguồn ngoài như CSP chung + các mã băm. Cloudflare Pages nối header trùng tên bằng dấu phẩy = HAI policy độc lập, trình duyệt áp CẢ HAI
 // → script nội tuyến phải khớp mã băm (policy 2), script ngoài vẫn theo danh sách host (cả hai). Dòng CSP chung đã ~1.900 ký tự, sát trần 2.000/dòng
 // của _headers → không nhồi mã băm vào đó. Có mã băm thì trình duyệt CSP2+ bỏ qua 'unsafe-inline' (giữ trong policy 1 cho trang tĩnh).
@@ -41,8 +41,11 @@ export function sources(globalCsp) {
 export function appPolicy(html, globalCsp) {
   const { scripts, handlers } = inlineCode(html);
   const hs = [...new Set(scripts.map(sha))], hh = [...new Set(handlers.map(sha))];
-  return `script-src ${[...sources(globalCsp), ...(hh.length ? ["'unsafe-hashes'"] : []), ...hs, ...hh].join(' ')}`;
+  // worker-src thiếu → rơi về script-src của CHÍNH policy này (không có blob:) → worker blob (pdf.js, transformers) bị chặn (csp-probe preview 04/12): chép nguyên từ CSP chung
+  const w = directive(globalCsp, 'worker-src');
+  return `script-src ${[...sources(globalCsp), ...(hh.length ? ["'unsafe-hashes'"] : []), ...hs, ...hh].join(' ')}${w ? `; ${w}` : ''}`;
 }
+export const directive = (csp, name) => csp.split(';').map(x => x.trim()).find(x => x.startsWith(name + ' ')) || '';
 
 /** Nội dung _headers + policy → _headers mới: chèn (hoặc thay) dòng CSP sau dòng `/app/` và `/app/*`. Thuần. */
 export function inject(headers, policy) {

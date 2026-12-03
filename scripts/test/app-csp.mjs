@@ -5,7 +5,7 @@ import os from 'os';
 import path from 'path';
 import { execFileSync } from 'child_process';
 import { fileURLToPath } from 'url';
-import { inlineCode, sources, appPolicy, inject, appCspLines, globalCspOf, sha, MARK } from '../build-csp.mjs';
+import { inlineCode, sources, appPolicy, inject, appCspLines, globalCspOf, sha, MARK, directive } from '../build-csp.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const errs = [], ok = (c, m) => { if (!c) errs.push(m); };
@@ -40,6 +40,7 @@ try {
   ok(v && !v.includes("'unsafe-inline'"), "/app/ policy 2 còn 'unsafe-inline'");
   ok(n.scripts.length >= 5 && n.scripts.every(s => v.includes(sha(s))), '/app/: có script nội tuyến chưa được băm');
   ok(sources(globalCspOf(hd)).every(s => v.split(/\s+/).includes(s)), '/app/: policy 2 thiếu nguồn ngoài của CSP chung (script ngoài sẽ bị chặn)');
+  ok(directive(v, 'worker-src') === directive(globalCspOf(hd), 'worker-src') && /blob:/.test(directive(v, 'worker-src')), '/app/: policy 2 thiếu worker-src của CSP chung (worker blob rơi về script-src → bị chặn)');
   ok(hd.split('\n').every(l => l.length <= 2000), 'dist/_headers có dòng > 2.000 ký tự (trần Cloudflare Pages)');
   ok(/node scripts\/build-csp\.mjs dist/.test(fs.readFileSync(path.join(ROOT, 'scripts/build-web.sh'), 'utf8')), 'build-web.sh không gọi build-csp');
 } catch (e) { errs.push('chạy build-csp lỗi: ' + String(e.stderr || e.message).slice(0, 300)); }
