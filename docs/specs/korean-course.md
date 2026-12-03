@@ -89,3 +89,25 @@ Như `spanish-course.md` §6 cho ko: mọi phần ở §1 đủ TOPIK 1→6, qua
 - **Lượt mẫu giọng W0** (22/11/2026, `word-audio-tl` tl=ko, 20 từ, Whisper large-v3-turbo): phát âm seed ↔ g2pk2 **30/30**. Lượt 45016117728 (chưa nén): F1 19/20, F2 17/20, M1 16/20 (nghe lại 20/20 nhưng 4 từ chỉ lên −17,7…−18,1 LUFS: chênh đỉnh/độ to ~21 dB, bộ giới hạn −1 dBTP kìm), M2 14/20. Sửa gốc ở khâu sản xuất (trường `af` theo nguồn: nén 3:1 rồi 6:1 tại −34 dB + giới hạn trước chuẩn hoá; cổng ±1 LU không đổi). Lượt 45023745965: **F1 20/20, M1 18/20**, F2 18/20, M2 18/20 (trượt còn lại: 부엌 → 부어/부업 ở 3 giọng, 집 → 짐, 책 → TAKE – âm cuối không bật khó nghe từ đơn). **Quyết định**: Ama = Supertonic 3 `F1`, Carlos = `M1` (`require` trong `tl-voices.json`); giọng dựng sẵn trên CI (Supertonic không chạy trong trình duyệt) → `Target.ko.voices`/`wordFiles` bật khi file từ dựng xong ở W1b; tới lúc đó giọng máy ko-KR. Ghi công Supertonic (Open RAIL-M) vào Quyền riêng tư §16 khi audio ship.
 - **W1a cần**: dữ liệu nét 40 jamo (tự soạn), màn bài Hangul (Stitch), chấm nét + ghép khối; **W1b**: ứng viên từ danh sách NIKL, `gen.mjs` SINH pron/RR/IPA từ chữ trước cổng, bước CI Kiwi + g2pk2 + krdict/kaikki.
 - **W5 nội dung** (03/12): 4 bộ đề TOPIK I/II tự soạn `content/exams/ko/sets/` (120 câu + 8 câu viết, giải thích 15 ngôn ngữ), cổng `exam-ko.mjs`; chưa đóng gói/UI (chờ khung `exam-ui` của PR 2840). Phần nghe chưa có audio.
+
+## 10. Ma trận còn thiếu ja/ko (03/12/2026)
+### Ma trận (đo trên main)
+| Mảng | Tiếng Anh (mốc) | ja | ko |
+|---|---|---|---|
+| Từ qua cổng | ~20.000 | 3.649 (đích đủ N5–N1 ~10.000) | 2.100 (sàn điểm 3.000; TOPIK II ~6.000) |
+| Điểm ngữ pháp | ~300 A1–C2 | 302 | 170 (A1–B2; spec ~240, thiếu C) |
+| Giải thích 15 ngôn ngữ | đủ | 302/302 | 170/170 (lô 1) |
+| Câu điền từ | 3.000 | 906 | 510 |
+| Cuộc gọi AI | 60 | 24 | 25 |
+| Phát âm / Can-do / placement | có | 8 / 187 / 40 | 8 / 170 / 40 |
+| Bài lộ trình + UI | có | UI ở #2840; đọc N2–N1 thiếu | chưa có (`ready: false`) |
+| Đề thi | nhiều loại | JLPT N5–N1: 2 đề/cấp | **TOPIK I–II: chưa có** |
+| Điểm "Đích" | – | 100 | 87,4 |
+
+### Thứ tự lô (tối đa 2 PR mở)
+1. ko: giải thích ngữ pháp 170 × 15 + cổng `gx-check`.
+2. ko: từ → ≥ 3.000 (artifact run 47045600211, rồi `target-content` tl=ko).
+3. ko: đề TOPIK I–II tự soạn (W5).
+4. ko: ngữ pháp TOPIK 5–6 (~70 điểm) + câu điền từ.
+5. ja: bài đọc N2–N1 + đề JLPT thêm + câu điền từ (sau khi #2840 gộp).
+6. ja/ko: mở rộng kho từ; ko UI/lộ trình (W4, W7).

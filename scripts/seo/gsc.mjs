@@ -297,12 +297,21 @@ export function visitsSummary(v) {
 // ---------- báo cáo ----------
 const pct = x => `${(x * 100).toFixed(1)} %`, short = u => String(u).replace(ORIGIN, '');
 const esc = s => String(s ?? '').replace(/\|/g, '\\|').replace(/\n/g, ' ');
+/** Gộp chuỗi ngày (dimension date) theo tuần thứ Hai UTC: [{ week, days, clicks, impressions, position }] – position là hạng TB có trọng số hiển thị. */
+export function weekly(daily = []) {
+  const m = new Map();
+  for (const r of daily) { const d = new Date(`${r.keys[0]}T00:00:00Z`); d.setUTCDate(d.getUTCDate() - ((d.getUTCDay() + 6) % 7)); const k = ymd(d);
+    const a = m.get(k) || { week: k, days: 0, clicks: 0, impressions: 0, pw: 0 }; a.days++; a.clicks += r.clicks || 0; a.impressions += r.impressions || 0; a.pw += (r.position || 0) * (r.impressions || 0); m.set(k, a); }
+  return [...m.values()].sort((a, b) => (a.week < b.week ? -1 : 1)).map(({ pw, ...a }) => ({ ...a, position: a.impressions ? r2(pw / a.impressions) : null }));
+}
 export function markdown(rep) {
   const { range, prevRange, totals: t } = rep, L = [];
   L.push(`# GSC hằng tuần – ${rep.date}`, '', `Thuộc tính \`${rep.site}\` · ${range.startDate} → ${range.endDate} (so với ${prevRange.startDate} → ${prevRange.endDate}).`, '',
     `| | Lượt bấm | Hiển thị | CTR | Hạng TB |`, `|---|---|---|---|---|`,
     `| 28 ngày này | ${t.current.clicks} | ${t.current.impressions} | ${pct(t.current.ctr)} | ${t.current.position} |`,
     `| 28 ngày trước | ${t.previous.clicks} | ${t.previous.impressions} | ${pct(t.previous.ctr)} | ${t.previous.position} |`, '',
+    ...(rep.weekly && rep.weekly.length ? ['### Theo tuần (56 ngày – thấy đúng mốc tăng/tụt, cửa sổ 28 ngày trượt không thấy)', '', '| Tuần (thứ Hai) | Số ngày | Lượt bấm | Hiển thị | Hạng TB |', '|---|---|---|---|---|',
+      ...rep.weekly.map(w => `| ${w.week} | ${w.days} | ${w.clicks} | ${w.impressions} | ${w.position ?? '–'} |`), ''] : []),
     `Ưu tiên mới cho lượt viết thứ Hai: \`content/blog/plan/gsc-priority.json\` (${rep.priority.length} mục, xếp theo điểm = ước tính thêm lượt bấm/28 ngày × (1 + tỉ lệ hiển thị từ nhóm CPM cao)). Không tự đổi lịch đăng – \`blog-schedule.mjs\` vẫn do người chạy.`, '');
   if (rep.cpm) {
     const { tiers, week, countries } = rep.cpm, TN = { high: 'Nhóm CPM cao', vn: 'Việt Nam', other: 'Nước khác' };
@@ -376,7 +385,9 @@ export async function pull(sa, date, fetchImpl = fetch) {
   const q = (dimensions, r = range) => queryAll(token, { startDate: r.startDate, endDate: r.endDate, dimensions }, fetchImpl);
   const [qpc, qp, pageCur, pagePrev] = [await q(['query', 'page', 'country']), await q(['query', 'page']), await q(['page']), await q(['page'], prevRange)];
   const [countryCur, countryWeek, countryPrevWeek] = [await q(['country']), await q(['country'], week), await q(['country'], prevWeek)];
-  return { qpc, qp, pageCur, pagePrev, countryCur, countryWeek, countryPrevWeek };
+  // Chuỗi theo ngày của cả 56 ngày (kỳ trước + kỳ này): cửa sổ 28 ngày trượt che mốc tụt (11/2026: 10.406 → 225 thực ra là 1 tuần đỉnh 24–30/10 trôi ra khỏi cửa sổ).
+  const daily = await q(['date'], { startDate: prevRange.startDate, endDate: range.endDate });
+  return { qpc, qp, pageCur, pagePrev, countryCur, countryWeek, countryPrevWeek, daily };
 }
 
 // ---------- ghi file ----------
@@ -440,7 +451,7 @@ async function main(argv) {
       if (!r.ok) throw new Error(`HTTP ${r.status}`); visits = visitsSummary(await r.json());
     } catch (e) { visitsError = e.message; console.warn(`⚠ seo-visits: ${e.message}`); }
   }
-  const rep = { date, site: SITE, range, prevRange, rows: { qpc: data.qpc.length, qp: (data.qp || []).length, pageCur: (data.pageCur || []).length, pagePrev: (data.pagePrev || []).length }, thresholds: T, ...analyze(data, loadContent(root)), visits, visitsError };
+  const rep = { date, site: SITE, range, prevRange, rows: { qpc: data.qpc.length, qp: (data.qp || []).length, pageCur: (data.pageCur || []).length, pagePrev: (data.pagePrev || []).length }, thresholds: T, ...analyze(data, loadContent(root)), weekly: weekly(data.daily), visits, visitsError };
   const { jf, mf } = write(root, date, rep);
   console.log(`✓ GSC ${range.startDate}→${range.endDate}: ${rep.rows.qpc} dòng · (a) ${rep.gaps.length} · (b) ${rep.striking.length} · (c) ${rep.cannibal.length} · (d) ${rep.declines.length} · ưu tiên ${rep.priority.length} → ${jf}`);
   if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `report=${mf}\n`);
