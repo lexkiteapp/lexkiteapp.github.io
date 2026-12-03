@@ -7,7 +7,10 @@ import crypto from 'node:crypto'; import fs from 'node:fs';
 
 export const REPO = 'lexkiteapp/lexkiteapp.github.io';
 export const PILOT = { en: ['active-recall-for-vocabulary', 'articles-a-an-the-rules'] }; // bài mẫu cho e2e (đã đăng)
-export const VOICE = { en: 'af_heart' }; // giọng Kokoro chính của app (scripts/word-audio/lib.mjs VOICES) – một giọng cho cả bài
+// một giọng cho cả bài. en: Kokoro-82M (giọng chính của app, scripts/word-audio/lib.mjs VOICES) · vi: VieNeu v3 Turbo "Hải Đăng"
+// (chủ đã chọn cho video; không dùng "Thiện Minh"). Thêm ngôn ngữ = thêm dòng ở đây (+ ENGINE).
+export const VOICE = { en: 'af_heart', vi: 'Hải Đăng' };
+export const ENGINE = { en: 'kokoro', vi: 'vieneu' };
 export const RENDER_VER = 'r1'; // đổi cách dựng (khoảng lặng, mã hoá…) → tăng để dựng lại mọi bài
 // GitHub giới hạn 1000 tệp/Release → đầy ~900 thì mở listen-<lang>-2, -3…; tên Release nằm trong JSON src (trình phát không cần biết)
 export const RELEASE_CAP = 900;

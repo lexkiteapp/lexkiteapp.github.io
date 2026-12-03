@@ -2,7 +2,7 @@
 // nút + loader chỉ ở bài có tiếng (0 byte bài khác), nhãn đủ 15 ngôn ngữ, CSP cho Release, trình phát không bao giờ dùng giọng máy mặc định.
 // e2e có tiếng thật (WebKit/iPhone/Pixel): scripts/test/blog-listen-e2e.mjs trong blog-listen.yml. Chạy: node scripts/test/blog-listen.mjs
 import fs from 'node:fs'; import vm from 'node:vm'; import assert from 'node:assert/strict';
-import { sentences, key, norm, textHash, listenOf, labels, I18N, SEL, PILOT, LISTEN_LOADER, audioUrl, jsonPath, release, releaseOfSrc } from '../blog-listen/lib.mjs';
+import { VOICE, ENGINE, sentences, key, norm, textHash, listenOf, labels, I18N, SEL, PILOT, LISTEN_LOADER, audioUrl, jsonPath, release, releaseOfSrc } from '../blog-listen/lib.mjs';
 import { blocksOfHtml, trimPcm } from '../blog-listen/render.mjs';
 import { pending, shardsFor, split, PER_SHARD } from '../blog-listen/plan.mjs';
 import { SR } from '../word-audio/kokoro.mjs';
@@ -39,6 +39,8 @@ assert.ok(LISTEN_LOADER.indexOf('.play()') < LISTEN_LOADER.indexOf('createElemen
 const LANGS = ['vi', 'en', 'es', 'pt', 'fr', 'de', 'id', 'th', 'zh', 'ja', 'ko', 'hi', 'ar', 'ru', 'tr'];
 for (const l of LANGS) for (const k of Object.keys(I18N.en)) assert.ok(I18N[l] && I18N[l][k], `thiếu nhãn ${l}.${k}`);
 assert.equal(labels('xx').listen, 'Listen');
+for (const l of Object.keys(VOICE)) assert.ok(ENGINE[l], `thiếu engine cho ${l}`);
+assert.equal(textHash('en', ['a']), '8a3423d65504142a', 'thêm ngôn ngữ không được làm dựng lại bài en');
 
 // build-blog nối đủ: nút, CSS, loader, chép listen.json
 const bb = fs.readFileSync('scripts/build-blog.mjs', 'utf8');

@@ -19,6 +19,11 @@
    Tệp lỗi → chỉ giọng tự nhiên của máy (tên Natural/Neural/Premium/Enhanced), không có → "Audio coming soon". Không dùng giọng máy mặc định.
 6. Job `e2e`: WebKit desktop, iPhone 13, Pixel 7 (Chrome thật) phát tệp thật: có tiếng, tua 60 %, lần phát đầu < 1,5 s, tô sáng, 0 lỗi console.
 
+## Ngôn ngữ và giấy phép
+- en: Kokoro-82M `af_heart` (Apache-2.0). vi: VieNeu-TTS **v3 Turbo** `Hải Đăng` (Apache-2.0; model card cho phép dùng thương mại giọng preset).
+  KHÔNG dùng VieNeu-TTS bản cũ/GGUF 0.3B (dữ liệu CC-BY-NC).
+- Hàng đợi: mỗi lượt một ngôn ngữ (≤8 shard cho cả hệ thống), xong thì tự gọi ngôn ngữ kế. Ngôn ngữ chưa có giọng: nút ẩn.
+
 ## Lựa chọn khác brief (đã đo)
 - **Mốc câu không qua jsDelivr**: repo chính 1,6 GB, jsDelivr trả 403 "Package size exceeded the configured limit of 50 MB" → mốc đi cùng trang (cùng gốc, tải lười).
 - **AAC-LC thay HE-AAC**: ffmpeg tĩnh của CI (BtbN, GPL) không có `libfdk_aac` (nonfree); `render.mjs` tự dùng HE-AAC nếu bộ mã hoá có.

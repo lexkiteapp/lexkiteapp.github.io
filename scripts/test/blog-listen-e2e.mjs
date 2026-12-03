@@ -8,7 +8,7 @@ import { PILOT, jsonPath } from '../blog-listen/lib.mjs';
 
 const ROOT = path.resolve(process.argv[2] || '.site'), OUT = 'out/blog-listen-e2e', FIRST_MS = 1500;
 const MACHINES = { 'webkit-desktop': [webkit, devices['Desktop Safari']], 'iphone-13': [webkit, devices['iPhone 13']], 'pixel-7': [chromium, devices['Pixel 7'], { channel: 'chrome' }] };
-const want = (process.argv[3] || Object.keys(MACHINES).join(',')).split(',');
+const want = (process.argv[3] || Object.keys(MACHINES).join(',')).split(','), LANG = process.argv[4] || 'en';
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.webp': 'image/webp', '.woff2': 'font/woff2' };
 const srv = http.createServer((q, r) => {
   if (q.url.startsWith('/api/')) { r.writeHead(204); return r.end(); } // máy di động gửi /api/hit (CTA cài app) – bản tĩnh không có Functions
@@ -18,8 +18,10 @@ const srv = http.createServer((q, r) => {
 }).listen(0);
 const base = `http://localhost:${srv.address().port}`;
 fs.mkdirSync(OUT, { recursive: true });
-const slugs = PILOT.en.filter(s => fs.existsSync(jsonPath('en', s)));
-if (!slugs.length) { console.error('✗ chưa có bài nào có tiếng (content/blog/listen/en/*.json)'); process.exit(1); }
+// bài mẫu: PILOT nếu có, không thì 2 bài đầu đã có tiếng của ngôn ngữ đó
+const dir = path.dirname(jsonPath(LANG, 'x')), have = fs.existsSync(dir) ? fs.readdirSync(dir).filter(f => f.endsWith('.json')).map(f => f.slice(0, -5)) : [];
+const pilot = (PILOT[LANG] || []).filter(s => have.includes(s)), slugs = pilot.length ? pilot : have.slice(0, 2);
+if (!slugs.length) { console.error('✗ chưa có bài nào có tiếng (content/blog/listen/<lang>/*.json)'); process.exit(1); }
 const rows = [], bad = [];
 for (const m of want) {
   const [type, dev, launch = {}] = MACHINES[m];
@@ -31,7 +33,7 @@ for (const m of want) {
     page.on('pageerror', e => errs.push(String(e)));
     const row = { machine: m, slug };
     try {
-      await page.goto(`${base}/en/blog/${slug}/`, { waitUntil: 'load' });
+      await page.goto(`${base}/${LANG}/blog/${slug}/`, { waitUntil: 'load' });
       const btn = page.locator('[data-listen]'); await btn.waitFor({ timeout: 10000 });
       row.label = (await btn.innerText()).replace(/\s+/g, ' ').trim();
       await btn.click();
