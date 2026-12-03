@@ -316,3 +316,5 @@
 (function (g) { Object.assign(g.I18N_DICT.en, {"Thử thách nói 30 giây": "30-second speaking challenge"}); })(typeof self !== 'undefined' ? self : this);
 /* Nhật ký giọng nói ngày 1 vs ngày 30 (lối vào ở Luyện/thẻ điểm 30 s/kết quả Nói; màn: web/cpack/diary-app) */
 (function (g) { Object.assign(g.I18N_DICT.en, {"Nhật ký giọng nói": "Voice diary"}); })(typeof self !== 'undefined' ? self : this);
+/* Thiết lập P1-11: hỏi lại mục tiêu + cường độ 1 lần ở Hôm nay sau bài đầu (app.js planAsk) */
+(function (g) { Object.assign(g.I18N_DICT.en, {"Chỉnh mục tiêu và cường độ học?": "Adjust your goal and study pace?", "Mình đang để mặc định: mục tiêu {t} · {m} phút/ngày. Chỉnh trong 20 giây, hoặc để sau – lúc nào cũng đổi được ở Cài đặt.": "We picked defaults for you: target {t} · {m} min/day. Adjust them in 20 seconds or later – you can always change them in Settings.", "Chỉnh ngay": "Adjust now"}); })(typeof self !== 'undefined' ? self : this);

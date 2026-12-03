@@ -1,12 +1,15 @@
 /* 🚀 Thiết lập lần đầu TỪNG BƯỚC (tải lười – gói 'onb', app.js setup() gọi): 1 câu hỏi/màn kiểu Duolingo/Busuu.
  * Thanh tiến độ + nút quay lại + Ama phản hồi từng lựa chọn. Mục tiêu (gói học – tracks.js) → trình độ / kiểm tra đầu vào 5 phút
- * → điểm mục tiêu → cường độ → sẵn sàng → vào thẳng Ngày 1 (đã chọn trình độ) hoặc lời mời bài đầu vào 5 phút, bỏ qua được (placement.js), KHÔNG cần tài khoản (mời lưu tiến độ sau khi xong Ngày 1 – path-reward.js).
+ * → nút chính (#go) của bước trình độ vào thẳng Ngày 1 (đã chọn trình độ) hoặc lời mời bài đầu vào 5 phút, bỏ qua được (placement.js), KHÔNG cần tài khoản (mời lưu tiến độ sau khi xong Ngày 1 – path-reward.js).
+ * P1-11 (04/12): Welcome → câu 1 của Bài 1 ≤ 5 chạm. Điểm mục tiêu → cường độ → tóm tắt = luồng "chỉnh kế hoạch": mặc định theo mục tiêu lúc thiết lập,
+ * hỏi lại 1 lần ở Hôm nay sau bài đầu (app.js planAsk); người mới mở thẳng ?s=target vẫn đi tiếp tới tóm tắt như cũ.
  * "Đã có tài khoản?" = liên kết nhỏ ở màn 1. Giữ nguyên mọi lựa chọn & cách lưu của bố cục cũ (id #go = nút bắt đầu ở màn cuối).
  * Mỗi bước 1 hash #/welcome/setup?s=<bước>: tiến = pushState (không chạy lại route, không nháy), Back/vuốt/Esc → hashchange → app.js setup() → Onboard.go chỉ vẽ lại.
  * Lựa chọn + bước ở sessionStorage lk.onbPick (qua được tải lại + I18N.set), xóa khi xong (finishOnboarding). Luật: docs/specs/welcome.md */
 (function (g) {
   const App = g.App, { state } = App, { esc } = UI;
-  const BASE = ['goal', 'level', 'target', 'pace', 'ready'], KEY = 'lk.onbPick'; // + 'lang' ở đầu khi có ≥ 2 ngôn ngữ chọn được (Target.avail, cờ W7)
+  const BASE = ['goal', 'level', 'target', 'pace', 'ready'], KEY = 'lk.onbPick'; // + 'lang' ở đầu khi có ≥ 2 ngôn ngữ chọn được (Target.avail, cờ W7) · luồng đầu tới 'level', target/pace/ready = chỉnh kế hoạch
+  const mainEnd = () => STEPS.indexOf('level') + 1, planMode = () => !!state.settings.onboarded; // đã thiết lập (vào từ thẻ hỏi lại ở Hôm nay): chỉ lưu mục tiêu + cường độ
   const readPick = () => { try { const p = JSON.parse(sessionStorage.getItem(KEY) || 'null'); return p && typeof p === 'object' ? p : null; } catch (e) { return null; } };
   const savePick = p => { try { sessionStorage.setItem(KEY, JSON.stringify({ exam: p.exam, target: p.target, pace: p.pace, topics: [...p.topics], v: p.v, lv: p.lv, track: p.track, step: p.step, sn: STEPS[p.step], tl: p.tl, said: p.said, w: p.w })); } catch (e) { /* riêng tư/đầy: vẫn học bình thường */ } };
   const hashOf = i => '#/welcome/setup?s=' + STEPS[i];
@@ -66,8 +69,10 @@
         : pick.lv === 'test' ? ['cheer', t('Lựa chọn thông minh! Bài kiểm tra chỉ mất khoảng 5 phút.')] : ['happy', t('Được rồi, mình bắt đầu từ {lv} nhé.', { lv: lvName() })];
       if (k === 'target') return fresh ? ['cheer', t('Mục tiêu {t} – mình sẽ cùng bạn chinh phục!', { t: pick.target })] : ['think', t('Đặt mục tiêu rõ ràng giúp mình chọn đúng độ khó.')];
       if (k === 'pace') return pick.pace === 10 ? ['happy', t('Từ từ mà chắc – 5 phút mỗi ngày cũng tạo khác biệt lớn.')] : pick.pace === 40 ? ['win', t('Tăng tốc nào! Mình sẽ nhắc bạn ôn đúng lúc.')] : ['cheer', t('Đều đặn mỗi ngày là bí quyết nhớ lâu!')];
+      if (planMode()) return ['cheer', t('Đều đặn mỗi ngày là bí quyết nhớ lâu!')]; // chỉnh kế hoạch (đã học): không mời "Ngày 1" lần nữa
       return ['win', pick.lv === 'test' ? t('Lộ trình đã sẵn sàng! Làm bài kiểm tra 5 phút rồi học Ngày 1 – không cần tài khoản.') : !pick.lv ? t('Lộ trình đã sẵn sàng! Bước cuối: bài kiểm tra 5 phút để xếp đúng chặng – bỏ qua cũng được.') : t('Lộ trình của bạn đã sẵn sàng! Học Ngày 1 ngay – không cần tài khoản.')];
     };
+    const goTxt = () => pick.lv === 'test' ? '🧭 ' + t('Làm bài kiểm tra đầu vào') : !pick.lv ? '🧭 ' + t('Kiểm tra đầu vào (5 phút)') : t('Bắt đầu Ngày {n}', { n: 1 });
     const canAcct = () => g.Sync && g.Sync.gBtn && g.Sync.can !== false && !state.user;
     // 🎨 Bước có khung Stitch (brand/stitch/v2/bind/onb-<bước>.json, web/js/st/v2/onb-<bước>.js) → ST2.mount; bước chưa port giữ khung cũ bên dưới
     const TPL = { comm: 'c4', ielts: 'c1', toeic: 'c2', toefl: 'c3', work: 'c2' };
@@ -76,7 +81,8 @@
     const bars = (i, n) => BARS[0].map((h, j) => `<span class="w-1.5 ${h} rounded-sm ${j < Math.ceil((i + 1) / n * 4) ? BARS[1] : BARS[2]}"></span>`).join('');
     const v2 = (k, say) => { // giáo viên qua Chars.slot, cỡ theo ô khung Stitch: target 56×64 → xs, goal 110×140 → m, còn lại 140×170 → l
       const n = pick.step, S = g.ST2, K = TK(), meta = n === 0 ? `<div class="onb-meta px-5 max-w-xl mx-auto w-full">${canAcct() ? `<button type="button" class="onb-acct" id="setupIn">${t('Đã có tài khoản?')} <b>${t('Đăng nhập')}</b></button>` : '<span></span>'}${App.langPicker ? App.langPicker() : ''}</div>` : '';
-      const d = { step: n + 1, steps: STEPS.length, stepTxt: `${n + 1} / ${STEPS.length}`, pct: Math.round((n + 1) / STEPS.length * 100), progAria: t('Tiến độ'), meta, say, foot: t('Miễn phí · Dữ liệu học thuộc về bạn'),
+      const m = mainEnd(), pl = n >= m, a = pl ? n - m + 1 : n + 1, L = pl ? STEPS.length - m : m; // thanh tiến độ theo đoạn: luồng đầu (… → trình độ) · chỉnh kế hoạch (mục tiêu → cường độ → tóm tắt)
+      const d = { step: a, steps: L, stepTxt: `${a} / ${L}`, pct: Math.round(a / L * 100), progAria: t('Tiến độ'), meta, say, foot: t('Miễn phí · Dữ liệu học thuộc về bạn'),
         kicker: g.Chars ? Chars.name('ama') : '', teacher: g.Chars ? Chars.slot('ama', { pose: pick.said === k ? 'cheer' : 'point', size: k === 'target' ? 'xs' : k === 'goal' ? 'm' : 'l' }) : '' };
       const tr = K && K.TR[pick.track], P = paces().find(x => x[0] === pick.pace) || paces()[1];
       if (k === 'lang') { const SUB = { en: t('IELTS, TOEIC và giao tiếp hằng ngày'), pt: t('Tiếng Bồ Đào Nha Brazil'), es: t('Tiếng TBN Mỹ Latinh · DELE/SIELE A1–C2') }, cur = pick.tl || Target.cur();
@@ -89,10 +95,12 @@
       if (k === 'target') Object.assign(d, { q: tLabel(), bands: TARGETS[pick.exam].map(v => ({ v, on: pick.target === v })) });
       if (k === 'pace') { const B = S.P['onb-pace'](t, esc); // phút khớp Tutor PACE · số từ mới = dailyNew: 1 chuỗi có sẵn, mẫu tách viên phút + dòng phụ
         Object.assign(d, { q: t('Bạn muốn học với cường độ nào?'), foot: t('Miễn phí · Dữ liệu học thuộc về bạn'), paces: paces().map(([v, ti, sub], i) => { const [m, w] = sub.split(' · '); return { v, on: pick.pace === v, ti, min: w ? m : '', sub: w || m, badge: B['b' + i]({}) }; }) }); }
-      if (k === 'ready') Object.assign(d, { q: t('Lộ trình của bạn'), goTxt: pick.lv === 'test' ? '🧭 ' + t('Làm bài kiểm tra đầu vào') : !pick.lv ? '🧭 ' + t('Kiểm tra đầu vào (5 phút)') : t('Bắt đầu Ngày {n}', { n: 1 }), sum: [
+      if (k === 'ready') Object.assign(d, { q: t('Lộ trình của bạn'), goTxt: planMode() ? t('Lưu') : goTxt(), sum: [
         { tpl: 'c1', ic: 'menu_book', k: t('Mục tiêu'), v: trName() }, { tpl: 'c1', ic: 'school', k: t('Trình độ'), v: pick.lv === 'test' ? '🧭 ' + t('Làm bài kiểm tra đầu vào') : lvName() || (K ? 'CEFR ' + K.TR[pick.track].stages[0].cefr : '') },
         { tpl: 'c2', ic: 'verified', k: tLabel().replace(/\?$/, ''), v: pick.target }, { tpl: 'c3', ic: 'local_fire_department', k: P[1], v: P[2] }] });
       S.mount(view, 'onb-' + k, d, null).classList.add('overflow-x-clip'); // giáo viên ở mép trái (px-5): canvas trong suốt của Chars.slot vượt mép màn 360/412 → cắt ở mép màn (phần nhìn thấy nằm trong màn), không cuộn ngang
+      // bước trình độ = bước cuối của luồng đầu: nút chính của khung thành #go ("Bắt đầu Ngày 1" / kiểm tra đầu vào) – bỏ màn mục tiêu/cường độ/tóm tắt khỏi đường tới bài 1
+      if (k === 'level') { const b = view.querySelector('#obNext'), sp = b && b.querySelector('span:not([data-icon])'); if (b) { b.id = 'go'; if (sp) sp.textContent = goTxt(); } }
       // thẻ gói = div role=radio của mẫu → bàn phím Enter/Space như bấm
       view.querySelectorAll('[role=radio][data-track]').forEach(c => c.onkeydown = ev => { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); c.click(); } });
     };
@@ -100,6 +108,7 @@
     // Lùi đúng 1 bước: mục lịch sử do mình đẩy → history.back (như Back hệ thống); vào thẳng (tải lại, link) → thay bằng bước trước. Bước đầu về Welcome.
     const back = () => {
       if (busy) return;
+      if (planMode() && pick.step === mainEnd()) { App.replaceHash('#/home'); return; } // chỉnh kế hoạch: bước đầu lùi về Hôm nay
       if (!pick.step) { if (fromW && !history.state) history.back(); else App.replaceHash('#/welcome'); return; }
       if (history.state && history.state.onb === pick.step) history.back(); else App.replaceHash(hashOf(pick.step - 1));
     };
@@ -133,6 +142,11 @@
       $$('#bandT button').forEach(b => b.onclick = () => { pick.target = b.dataset.v; pick.said = 'target'; draw(); });
       $$('[data-pace]').forEach(b => b.onclick = () => { pick.pace = +b.dataset.pace; pick.said = 'pace'; draw(); });
       const go = $('#go'); if (go) go.onclick = async () => {
+        if (busy) return;
+        if (planMode()) { busy = true; go.disabled = true; const tg = bare(pick.target); // chỉ mục tiêu + cường độ; giữ gói/trình độ/bộ thẻ đang học
+          Object.assign(state.settings, { exam: pick.exam, examTarget: tg, pace: pick.pace, dailyGoal: pick.pace, dailyNew: NEW_OF[pick.pace] }); if (/^ielts/.test(pick.exam)) state.settings.targetBand = tg; delete state.settings.planAsk;
+          try { await D.finish(false, '#/home'); g.UI && UI.toast('✓ ' + t('Đã lưu')); } finally { busy = false; } return; }
+        if (STEPS[pick.step] === 'level') state.settings.planAsk = 1; // bỏ qua mục tiêu/cường độ → hỏi lại 1 lần ở Hôm nay sau bài đầu
         go.disabled = true; go.textContent = '⏳ ' + t('Đang chuẩn bị bộ thẻ…');
         const tg = bare(pick.target); // không lưu dấu + (xem ghi chú TARGETS)
         Object.assign(state.settings, { exam: pick.exam, examTarget: tg, pace: pick.pace, dailyGoal: pick.pace, dailyNew: NEW_OF[pick.pace] });

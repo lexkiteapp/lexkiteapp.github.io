@@ -8,8 +8,8 @@ const A = process.argv.slice(2), ROOT = A.includes('--root') ? A[A.indexOf('--ro
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 let fails = 0, n = 0; const ok = (c, m) => { n++; console.log((c ? '✓ ' : '✗ ') + m); if (!c) fails++; };
 const browser = await chromium.launch();
-const open = async (hash, { q = Q, seed = {}, init } = {}) => {
-  const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, ignoreHTTPSErrors: true, serviceWorkers: 'block' });
+const open = async (hash, { q = Q, seed = {}, init, vp = { width: 390, height: 844 } } = {}) => {
+  const ctx = await browser.newContext({ viewport: vp, ignoreHTTPSErrors: true, serviceWorkers: 'block' });
   await serve(ctx, ROOT);
   await ctx.addInitScript(s => { try { if (!sessionStorage.getItem('__wj')) { sessionStorage.setItem('__wj', '1'); for (const k in s) localStorage.setItem(k, s[k]); } } catch (e) { /* bỏ qua */ } }, seed);
   if (init) await ctx.addInitScript(init);
@@ -178,6 +178,24 @@ for (const done of [false, true]) {
   ok(await P.page.locator('#view .err-state a[href="#/home"]').count() === 0, 'không có lối về vô dụng khi app chưa khởi động');
   await Promise.all([P.page.waitForNavigation({ waitUntil: 'load', timeout: 15000 }).catch(() => {}), P.page.click('[data-retry]')]);
   ok(await P.page.evaluate(() => performance.getEntriesByType('navigation')[0].type === 'reload'), 'Thử lại = tải lại trang');
+  await P.ctx.close();
+}
+// ---- 10. P1-11 (04/12): từ "Bắt đầu" ở Welcome tới câu hỏi đầu của Bài 1 ≤ 5 chạm – điện thoại + máy tính, đủ 15 ngôn ngữ; phễu onb_s_* vẫn đo ----
+for (const [li, hl] of ['vi', 'en', 'es', 'pt', 'fr', 'de', 'id', 'th', 'zh', 'ja', 'ko', 'hi', 'ar', 'ru', 'tr'].entries()) for (const dev of ['phone', 'desk']) {
+  const P = await open('', { q: `/app/?sandbox=1&hl=${hl}`, vp: dev === 'phone' ? { width: 390, height: 844 } : { width: 1280, height: 800 } }), pg = P.page, tag = `${hl}/${dev}`;
+  let taps = 0; const tap = async s => { await pg.locator(s).first().click(); taps++; await sleep(250); };
+  const vis = s => pg.locator(s).first().isVisible().catch(() => false);
+  if (!(await see(pg, 'a[href="#/welcome/setup"]:visible', 20000))) { ok(false, `${tag}: Welcome không có nút Bắt đầu`); await P.ctx.close(); continue; }
+  await P.ready(); await pg.evaluate(() => { const h0 = App.habTrack; window.__ev = []; App.habTrack = (e, ...a) => { window.__ev.push(e); return h0 ? h0(e, ...a) : undefined; }; });
+  await tap('a[href="#/welcome/setup"]:visible');
+  for (let i = 0; i < 10 && !/^#\/practice\//.test(await P.hash()); i++) { // đi đường ngắn nhất: giữ lựa chọn sẵn, Tiếp tục / nút chính / Bỏ qua lời mời kiểm tra
+    await sleep(300);
+    if (await vis('#obNext')) await tap('#obNext'); else if (await vis('#plSkip')) await tap('#plSkip'); else if (await vis('#go')) await tap('#go'); else await sleep(500);
+  }
+  const atQ = await hashIs(pg, /^#\/practice\//, 15000) && await see(pg, '.study-wrap', 15000);
+  ok(atQ && taps <= 5, `${tag}: Welcome → câu đầu Bài 1 trong ${taps} chạm (≤ 5): ${await P.hash()}`);
+  if (!li) { const ev = await pg.evaluate(() => window.__ev); ok(['onb_s_goal', 'onb_s_level', 'onb_done'].every(e => ev.includes(e)), `${tag}: phễu vẫn đo onb_s_goal/onb_s_level/onb_done: ${ev.join(',')}`); }
+  ok(!P.errs.length, `${tag}: không lỗi JS: ${P.errs.join(' | ')}`);
   await P.ctx.close();
 }
 await browser.close();

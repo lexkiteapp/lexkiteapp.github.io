@@ -85,7 +85,8 @@ ok(hash() === '#/welcome/setup?s=goal' && $('[data-track=toeic]:is([aria-pressed
 click($('#obNext')); await tick();
 w.document.dispatchEvent(new w.KeyboardEvent('keydown', { key: 'Escape', bubbles: true })); await until(() => /s=goal/.test(hash())); await tick();
 ok(/s=goal/.test(hash()) && $('[role=progressbar][aria-valuenow="1"]'), 'Esc lùi 1 bước');
-await go('#/welcome/setup?s=target'); ok($('#bandT') && $('[role=progressbar][aria-valuenow="3"]'), 'vào thẳng ?s=target: đúng bước, không khung chờ');
+ok($('#go') && !$('#obNext') && /5/.test($('#go').textContent) && $('[role=progressbar][aria-valuenow="2"][aria-valuemax="2"]'), 'P1-11: trình độ = bước cuối luồng đầu (2/2), nút chính #go (chưa chọn trình độ → kiểm tra 5 phút)');
+await go('#/welcome/setup?s=target'); ok($('#bandT') && $('[role=progressbar][aria-valuenow="1"][aria-valuemax="3"]'), 'vào thẳng ?s=target: đúng bước (đoạn chỉnh kế hoạch 1/3), không khung chờ');
 click($('#bandT [data-v="900+"]')); await tick();
 ok($('#bandT [data-v="900+"][aria-pressed=true]') && pickOf().target === '900+', 'nhãn 900+ để hiển thị');
 await go('#/welcome/setup?s=pace'); click($('[data-pace="40"]')); await tick();
@@ -141,7 +142,9 @@ const lvW = Object.values(S.cards).length - n0; ok(lvW >= 0 && lvW <= 10 && (!lv
 ok(!w.sessionStorage.getItem('lk.plInv'), 'xong: xóa lời mời');
 await go($('.pl-result a[href="#/home"]').getAttribute('href'), 500); ok(hash() === '#/home', 'làm xong → Hôm nay: ' + hash()); // jsdom bỏ khối <base> chặn link "#/…" → đi theo href (trình duyệt thật: welcome-journey)
 asNew(); await go('#/welcome/setup?s=level', 900); await until(() => $('[data-lv]')); click($('[data-lv]:not([data-lv="test"])')); await tick(); for (let i = 0; i < 8 && !$('#go'); i++) { click($('#obNext')); await tick(150); }
+ok(/Ngày 1/.test($('#go').textContent), 'đã chọn trình độ: nút chính "Bắt đầu Ngày 1" ngay ở bước trình độ');
 click($('#go')); await until(() => S.settings.onboarded && /^#\/practice\//.test(hash()), 15000); await tick(300);
+ok(S.settings.planAsk === 1 && S.settings.examTarget && S.settings.pace === 20 && S.settings.dailyNew === 10, 'bỏ qua mục tiêu/cường độ: mặc định theo mục tiêu (điểm mặc định, 10 phút) + cờ hỏi lại planAsk');
 ok(/^#\/practice\/[a-z]+\?src=topic%3A/.test(hash()) && !w.sessionStorage.getItem('lk.plInv'), 'đã chọn trình độ tay → vào THẲNG bài 1 (bước đầu Ngày 1), không mời, không dừng ở trang tổng: ' + hash());
 S.settings.onboarded = true;
 
@@ -155,6 +158,24 @@ ok($('[data-lv=s2][aria-checked=true]') && !$('[data-lv=s0][aria-checked=true]')
 ok(/bài kiểm tra/.test($('#onbSay').textContent), 'Ama nói rõ lấy từ bài kiểm tra');
 click($('[data-lv=s0]')); await tick(); ok($('[data-lv=s0][aria-checked=true]') && pickOf().lv === 's0', 'vẫn đổi được');
 S.settings.onboarded = true; delete S.settings.placement; w.sessionStorage.removeItem('lk.onbPick');
+
+// ---- P1-11: không bài thử trước thiết lập; mục tiêu + cường độ hỏi lại ĐÚNG 1 lần ở Hôm nay sau bài đầu, luồng chỉnh chỉ lưu 2 ô đó ----
+ok(!/FirstLesson\.run\(view/.test(app), 'không còn bài thử 60 giây trước thiết lập (không chồng 2 bài thử trên đường tới Bài 1)');
+{ const tr0 = JSON.stringify(S.settings.tracks); S.settings.onboarded = true; S.settings.planAsk = 1; S.game.xp = 0; await go('#/tests', 200); await go('#/home', 600);
+  ok($('#modal').hidden && S.settings.planAsk === 1, 'chưa có XP (chưa xong bài đầu): chưa hỏi');
+  S.game.xp = 15; await go('#/tests', 200); await go('#/home', 600);
+  ok(!$('#modal').hidden && $('#paGo') && $('#paLater') && !S.settings.planAsk, 'có XP: hỏi lại 1 lần, gỡ cờ planAsk');
+  click($('#paLater')); await tick(); ok($('#modal').hidden, 'Để sau: đóng hộp');
+  await go('#/tests', 200); await go('#/home', 600); ok($('#modal').hidden, 'không hỏi lần 2');
+  S.settings.exam = 'toeic'; S.settings.examTarget = '650'; S.settings.pace = 20;
+  await go('#/welcome/setup?s=target', 900); await until(() => $('#bandT'));
+  ok(/s=target/.test(hash()) && $('[role=progressbar][aria-valuenow="1"][aria-valuemax="3"]'), 'đã thiết lập: ?s=target mở luồng chỉnh kế hoạch, không bị đẩy về Hôm nay: ' + hash());
+  click($('#bandT [data-v="850"]')); await tick(); click($('#obNext')); await tick(); click($('[data-pace="40"]')); await tick(); click($('#obNext')); await tick();
+  ok($('#go') && /Lưu/.test($('#go').textContent), 'màn tóm tắt (đã thiết lập): nút Lưu');
+  click($('#go')); await until(() => hash() === '#/home', 3000); await tick(300);
+  ok(hash() === '#/home' && S.settings.examTarget === '850' && S.settings.pace === 40 && S.settings.dailyNew === 20 && JSON.stringify(S.settings.tracks) === tr0 && !w.sessionStorage.getItem('lk.onbPick'), 'Lưu: chỉ đổi mục tiêu + cường độ, giữ gói/trình độ, về Hôm nay: ' + hash());
+  await go('#/welcome/setup?s=goal', 300); ok(hash() === '#/home', 'đã thiết lập: bước luồng đầu vẫn bị chuyển về Hôm nay');
+}
 
 // ---- bước chọn ngôn ngữ học (W7): chỉ khi cờ TBN bật; chọn chỉ ghi vào pick, Target.set khi Tiếp tục; TBN → thẳng lộ trình ngày ----
 asNew(); await go('#/home', 300); await go('#/welcome/setup', 900); await until(() => $('#obNext'));

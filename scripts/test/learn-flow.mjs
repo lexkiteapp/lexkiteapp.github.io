@@ -350,7 +350,7 @@ ok((await w.App.todayPlan()).some(x => x.href === '#/placement') && w.App.pathCu
   click($('[data-lv=work2]')); await tick(100);
   ok($('[data-lv=work2][aria-checked=true]'), 'chọn trình độ chặng 2');
   for (let i = 0; i < 5 && !$('#go'); i++) { click($('#obNext')); await tick(100); }
-  ok($('#go') && /Day 1|Ngày 1/.test($('#go').textContent) && $('.v2s-onb-ready') && /Công sở|Work/i.test($('.v2s-onb-ready').textContent), 'chọn gói Công sở + trình độ → màn tóm tắt + nút Bắt đầu Ngày 1');
+  ok($('#go') && /Day 1|Ngày 1/.test($('#go').textContent) && $('.v2s-onb-level') && !$('#obNext') && $('[role=progressbar][aria-valuenow="2"][aria-valuemax="2"]'), 'chọn gói Công sở + trình độ → nút Bắt đầu Ngày 1 ngay ở màn trình độ (P1-11: bỏ mục tiêu/cường độ/tóm tắt khỏi đường tới bài 1)');
   S.cards = realData.cards; S.game.xp = realData.xp;
   click($('#go')); for (let i = 0; i < 30 && !/^#\/practice\//.test(w.location.hash); i++) await tick(100); await tick(300);
   ok(S.settings.tracks.cur === 'work' && S.settings.tracks.lv.work.s === 'work2' && S.settings.exam === 'general' && /^#\/practice\/[a-z]+\?src=topic%3A/.test(w.location.hash), 'thiết lập xong → gói Công sở, chặng 2, vào THẲNG bài đầu của gói (không dừng ở trang Ngày): ' + w.location.hash);
