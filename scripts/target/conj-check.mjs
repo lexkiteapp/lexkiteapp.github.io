@@ -26,6 +26,9 @@ export const EXCEPT = {
   '없다:plain': 'hạng 존재사 (없다)',
   // ko: cùng quy tắc ㅜ + ㅓ → ㅝ cho 도와주다 (…주다) và 멈추다 (…추다)
   '도와주다:past': 'rút ㅜ+ㅓ → ㅝ (chuẩn)',
+  '다루다:past': 'rút ㅜ+ㅓ → ㅝ (chuẩn: 다뤘어요)',
+  '다루다:plainPast': 'rút ㅜ+ㅓ → ㅝ (chuẩn: 다뤘어요)',
+  '다루다:pastFormal': 'rút ㅜ+ㅓ → ㅝ (chuẩn: 다뤘어요)',
   '도와주다:plainPast': 'rút ㅜ+ㅓ → ㅝ (chuẩn)',
   '도와주다:pastFormal': 'rút ㅜ+ㅓ → ㅝ (chuẩn)',
   '멈추다:past': 'rút ㅜ+ㅓ → ㅝ (chuẩn)',

@@ -80,10 +80,10 @@ npx wrangler d1 time-travel restore lexkite-internal --timestamp="2026-10-23T08:
 (DB nội bộ id `2cd585e3-f322-46d6-913e-9dd7139d583f`, chính `7ce39cd0-9333-4843-bd6f-5ccbefbde670`. Bảng Kho Drive còn dựng lại được từ chính Drive – `repair`/`verify`.)
 
 ### 3.2 Tuyến hai: bản xuất ngoài nền tảng (Kho Drive, mã hoá)
-- `d1-backup.yml`: **thứ Hai (và thứ Ba nếu hôm trước chạm cầu dao) 00:15 UTC** – ngay sau mốc đặt lại hạn mức D1 00:00 UTC. Bảng người dùng (`users, docs, league_*, class*, notice*, reports*, config, quota_*, api_keys` – danh sách ở `functions/api/_backup.js`; KHÔNG gồm `drive*`, thống kê phiên, bảng tạm).
+- `d1-backup.yml`: **hằng ngày 00:15 UTC** (lượt chạm cầu dao tiếp tục hôm sau, trong 36 giờ) – ngay sau mốc đặt lại hạn mức D1 00:00 UTC. Bảng người dùng (`users, docs, league_*, class*, notice*, reports*, config, quota_*, api_keys` – danh sách ở `functions/api/_backup.js`; KHÔNG gồm `drive*`, thống kê phiên, bảng tạm).
 - **Ngân sách đọc**: keyset theo khoá chính → mỗi dòng đọc đúng 1 lần (DB ≈ 8 MB ≈ vài chục nghìn dòng, ≪ 1 % hạn mức 5 M/ngày); trần `--max-rows 400000` / `--max-calls 2500`; thuê tài nguyên `d1-backup` trong `infra/jobs.json` (ưu tiên `archive`, bị bỏ qua khi D1 dùng ≥ 50 % hạn mức); **gặp 429 `quota-guard`/`d1-budget` → dừng êm, lưu `state.json` (actions/cache), lượt kế tiếp tục** (không thử lại, không đọc thêm).
 - **Mã hoá trong Worker**: nén gzip + AES-256-GCM, khoá suy ra bằng HKDF-SHA256 từ `DRIVE_ENC_KEY` (info `lexkite-backup-v1`, AAD `backup:<bảng>`) → CI và Drive chỉ thấy bản mã. **Chủ phải giữ bản sao `DRIVE_ENC_KEY` ngoài Cloudflare** (`~/.config/lexkite/drive-enc-key` + két mật khẩu) – mất khoá = mất khả năng đọc bản sao lưu *và* token Drive.
-- 2 bản trên 2 Drive khác nhau (thư mục `backups/d1`), giữ 8 tuần, sổ `infra/backups/d1-main.json` (sha256, số dòng từng bảng). Số dòng `users`/`docs` tụt > 30 % so với tuần trước → cảnh báo.
+- 2 bản trên 2 Drive khác nhau (thư mục `backups/d1`), giữ 14 bản ngày + bản mới nhất của 8 tuần (`tiered` trong `scripts/ops/lib.mjs`), sổ `infra/backups/d1-main.json` (sha256, số dòng từng bảng). Số dòng `users`/`docs` tụt > 30 % so với bản trước → cảnh báo.
 - Đây là **ảnh chụp theo từng bảng, không phải điểm thời gian duy nhất** (xuất vài giây–vài phút). Cần đúng một thời điểm → Time Travel.
 - **Khôi phục từ bản Drive** (Time Travel không đủ / DB hỏng hẳn):
 ```bash
@@ -142,12 +142,13 @@ sha256sum out/restore/<file>                               # tự đối chiếu
 | Việc | Khi nào (UTC) | Giữ | Sổ / cảnh báo |
 |---|---|---|---|
 | `prod-release` (tag + test + smoke) | mỗi push `main` | tag vô hạn | tag `prod-*`, `prod-good`; cảnh báo `deploy` |
-| `d1-backup` | T2 00:15 (+T3 tiếp tục) | 8 tuần | `infra/backups/d1-main.json`; `backup_d1` |
+| `d1-backup` | hằng ngày 00:15 | 14 ngày + 8 tuần | `infra/backups/d1-main.json`; `backup_d1` |
 | `code-bundle` | CN 12:00 | 2 tuần | `infra/backups/code-bundle.json`; `backup_code` |
+| `code-mirror` (bundle tăng dần main, docs/BACKUP.md §3) | mỗi lần đẩy main (giãn 60′) + 09:41 | 6 bản | `infra/backups/code-mirror.json`; `backup_code` |
 | `release-archive` | sau mỗi build + T7 11:30 | 3 bản/loại | `infra/backups/releases.json`; `backup_rel` |
 
 - Sổ việc nền `infra/jobs.json` (điều phối thuê tài nguyên, `docs/JOBS.md`); đăng ký tài nguyên `infra/resources.json` (mục `backup-rollback`). Chạy tay: Actions › workflow › *Run workflow* (`force` = làm lại dù tuần này đã có).
-- Dung lượng Kho Drive: bundle repo ≈ 0,9 GB × 2 bản × 2 tuần + D1 ≈ vài MB × 2 × 8 + bản phát hành (~vài chục MB × 3 × 3 loại × 2). Thiếu chỗ (< 1,2 × cần) → job dừng + cảnh báo thay vì làm đầy Drive; nối thêm Drive ở Quản trị › Kho Drive hoặc giảm `--keep`. Bản cũ vào *thùng rác Drive* (op `retire`, chỉ áp cho `backups/` và `releases/`), không xoá cứng.
+- Dung lượng Kho Drive: bundle repo ≈ 0,9 GB × 2 bản × 2 tuần + D1 ≈ vài MB × 2 × 22 + bản phát hành (~vài chục MB × 3 × 3 loại × 2). Thiếu chỗ (< 1,2 × cần) → job dừng + cảnh báo thay vì làm đầy Drive; nối thêm Drive ở Quản trị › Kho Drive hoặc giảm `--keep`. Bản cũ vào *thùng rác Drive* (op `retire`, chỉ áp cho `backups/` và `releases/`), không xoá cứng.
 - Phụ thuộc: sao lưu/diễn tập cần `lexkite.com/api/drive` đang chạy (HMAC `LEXKITE_DRIVE_CLI_KEY`); khôi phục ngoại tuyến D1 chỉ cần file `.bak.ndjson` + `DRIVE_ENC_KEY` + Node ≥ 22.
 
 ## Cờ đỏ Quản trị › Kho Drive (sửa gốc 3/11/2026)

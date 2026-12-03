@@ -25,8 +25,8 @@ export function envChannel(p, chans, map = {}) {
 }
 /** Danh sách kênh Meta dùng được (không có token bản rõ): D1 trước, env lấp chỗ trống. */
 export async function metaChannels(env, db, cfg = {}) {
-  const rows = await all(db, "SELECT channel_id, kind, target_id, name, last4, expires_at, refreshed_at, status, err, updated FROM soc_tokens WHERE channel_id NOT LIKE 'gc-tiktok-%' LIMIT 20");
-  const chans = await all(db, "SELECT channel_id, platform, title FROM dist_ext WHERE platform IN ('facebook_page', 'instagram') LIMIT 20");
+  const rows = await all(db, "SELECT channel_id, kind, target_id, name, last4, expires_at, refreshed_at, status, err, updated FROM soc_tokens WHERE channel_id NOT LIKE 'gc-tiktok-%' LIMIT 100");
+  const chans = await all(db, "SELECT channel_id, platform, title FROM dist_ext WHERE platform IN ('facebook_page', 'instagram') LIMIT 100");
   const out = rows.map(r => ({ ...r, platform: platOfCh(r.channel_id), src: 'd1', title: (chans.find(c => c.channel_id === r.channel_id) || {}).title || null }));
   const envs = [['facebook_page', env.META_PAGE_TOKEN, env.META_PAGE_ID], ['instagram', env.META_IG_TOKEN, env.META_IG_ID]];
   for (const [p, tok, id] of envs) {
