@@ -133,7 +133,7 @@ Tra: `node -e "const g=require('./docs/codemap.json');console.log(g.tests.filter
 - `scripts/quality/` serve.mjs: serve →- ←6 (scan.mjs,lh.mjs,profile.mjs)
 - `scripts/scriptbank/` lib.mjs: DIR,h8,TYPES,CAT,HOOK_TYPES… →lib.mjs,ipa.mjs,lib.mjs ←8 (build.mjs,build.mjs,slang.mjs)
 - `scripts/sentence-audio/` corpus.mjs: collect →lex-files.mjs,scan-roots.mjs,calls-lot3.js ←5 (coverage.mjs,gen-audio.mjs,merge.mjs) · lib.mjs: IDX,S2,SHARDS,idxFiles,shardOf… →keyset.mjs,audio-index.js ←9 (audio-cdn-check.mjs,coverage.mjs,learnability.mjs)
-- `scripts/target/` drill-lib.mjs: D,levelsOf,GX_LANGS,TLP,build… →conj-fr.mjs,conj-ja.mjs,conjugate.mjs ←3 (corpus-tl.mjs,drill-pack.mjs,path-lib.mjs) · tl-gen.mjs: csvRows,jlptCands,TL_GEN →- ←6 (grammar-map-check.mjs,calls-check.mjs,conj-check.mjs)
+- `scripts/target/` drill-lib.mjs: D,levelsOf,GX_LANGS,TLP,build… →conj-fr.mjs,conj-ja.mjs,conjugate.mjs ←3 (corpus-tl.mjs,drill-pack.mjs,path-lib.mjs) · tl-gen.mjs: csvRows,jlptCands,koCands,TL_GEN →- ←6 (grammar-map-check.mjs,calls-check.mjs,conj-check.mjs)
 - `scripts/video/` lib.mjs: tokens,norm,evenTiming,matchWords,layoutLines… →_install_links.js ←4 (motion.mjs,render.mjs,template.mjs)
 - `scripts/vocab-img/` gen.mjs: slug,NEURONS_PER_IMG,PROVIDERS,Safety,MODELS… →cf-paid-deny.mjs,cf-direct.mjs,strict.mjs ←4 (judge.mjs,photo.mjs,scene-gen.mjs) · strict.mjs: fnv,STRICT_V,COLORS,SHAPES,ICONIC… →style.mjs ←8 (cards.mjs,gen.mjs,icons.mjs) · style.mjs: STYLE,PEOPLE,fnv,promptFor,altFor… →- ←12 (cards.mjs,concept.mjs,gen.mjs)
 - `scripts/word-audio/` kokoro.mjs: SR,DTYPE,loadKokoro,clip,trim… →- ←7 (gen-word-audio.mjs,render-tl.mjs,render.mjs)
