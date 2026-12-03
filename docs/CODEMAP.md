@@ -17,7 +17,7 @@ Tra json: `node -e "const g=require('./docs/codemap.json');console.log(g.nodes['
 - `content/` (9545 file): Nội dung nguồn: blog, authority, dict, confidence, explain, brand (dữ liệu lớn – bỏ khỏi map)
 - `mobile/` (219 file): Capacitor iOS/Android (ios/ android/ bỏ khỏi map)
 - `store/` (47 file): Hồ sơ listing Chrome/Edge/Apple/Play
-- `docs/` (300 file): Luật + tài liệu chủ đề (README.md → INDEX.md); cũ: docs/archive
+- `docs/` (301 file): Luật + tài liệu chủ đề (README.md → INDEX.md); cũ: docs/archive
 - API `/api/*` (52): account,admin,admin-accounts,admin-clips,admin-prefs,admin-shared,admin-shorts,ads-report,ads-reward,ai,aiearn,backlinks,capacity,challenge…
 - Thư mục con (số file; js/=web/js, s/=scripts): js/i18n:818 s/test:796 s/video:136 s/stitch:98 s/lib:87 s/ci:65 js/col:64 js/vimg:64 s/cine:54 js/st:51 s/lexicon:42 s/native:35 s/target:34 s/vocab-img:33 js/notes:27 js/readtest:21 s/pron:20 s/content-qa:19 s/lesson:16 s/social:15 js/get-app:15 js/irv:15 s/ops:14 s/word-audio:14 js/call:14 js/listen:13 s/lipsync:12 s/sentence-audio:12 s/teach:12
 
