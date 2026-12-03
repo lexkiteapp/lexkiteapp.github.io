@@ -60,6 +60,7 @@ thư mục `backups/code` và `backups/code-inc` trên Drive. Đẩy lại lên 
 
 ## 4. Việc chỉ chủ làm được
 
+- **Sổ tài khoản riêng tư `ACCOUNTS.local.md`** (email chủ từng dịch vụ + TÊN khoá, không giá trị; git-ignored; bảng D1 `acct_ledger`/`services` = Quản trị › Tài khoản/Dịch vụ): sau mỗi lần sửa chạy `NODE_USE_ENV_PROXY=1 node scripts/ops/private-backup.mjs ACCOUNTS.local.md` → bản MÃ HOÁ (AES-256-GCM, khoá từ DRIVE_ENC_KEY) lên Kho Drive `backups/private` 2 bản; sổ bản mã ở `~/.config/lexkite/private-backups.json` (không vào repo). Giải mã: `node scripts/ops/private-backup.mjs --decrypt <file.enc.json>`.
 - **Giữ khoá ngoài Cloudflare**: `DRIVE_ENC_KEY` (giải mã sao lưu D1 + token Drive) và `KEYS_ENC_KEY` trong két mật khẩu + `~/.config/lexkite/`. Mất khoá = mất sao lưu.
 - **Firebase Auth export**: Google Cloud console › IAM (project `lexkite-app`) › tạo service account `auth-backup` role **Firebase Authentication Viewer** → khoá JSON → secret
   GitHub `FIREBASE_AUTH_SA`. Có secret là PR xuất `auth:export` mã hoá (cùng khoá với D1) → Drive được bật.
