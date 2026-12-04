@@ -432,7 +432,7 @@
   }
  ],
  "addClass": {
-  ":scope > div > header > div:nth-child(1) > button": "relative after:absolute after:-inset-2 after:content-[''] min-w-11 min-h-11 shrink-0",
+  ":scope > div > header > div:nth-child(1) > button": "relative after:absolute after:-inset-2 after:content-['']",
   ":scope > div > main > section:nth-child(2) > div > button:nth-child(1)": "relative after:absolute after:-inset-2 after:content-['']",
   ":scope > div > main > section:nth-child(2) > div > button:nth-child(2)": "relative after:absolute after:-inset-2 after:content-['']",
   ":scope > div > main > section:nth-child(1) > div:nth-child(2) > div:nth-child(1)": "rtl:rotate-[225deg]",

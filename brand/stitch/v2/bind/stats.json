@@ -167,12 +167,12 @@
   }
  },
  "addClass": {
-  ":scope > div > main > div:nth-child(1) > div > div:nth-child(1) > div:nth-child(2) > div:nth-child(2)": "relative after:absolute after:-inset-3 after:content-[''] min-h-11 items-center",
-  ":scope > div > main > div:nth-child(4) > div:nth-child(1) > a": "relative after:absolute after:-inset-3 after:content-[''] min-h-11 min-w-11 items-center",
+  ":scope > div > main > div:nth-child(1) > div > div:nth-child(1) > div:nth-child(2) > div:nth-child(2)": "relative after:absolute after:-inset-3 after:content-['']",
+  ":scope > div > main > div:nth-child(4) > div:nth-child(1) > a": "relative after:absolute after:-inset-3 after:content-['']",
   ":scope > div > main > div:nth-child(4) > div:nth-child(1) > a > span:nth-child(2)": "rtl:-scale-x-100",
   ":scope > div > main > div:nth-child(7) > div:nth-child(2) > div:nth-child(2)": "auto-cols-fr",
-  ":scope > div > header > div > button": "relative after:absolute after:-inset-x-3 after:-inset-y-1 after:content-[''] shrink-0",
-  ":scope > div > header > button": "relative after:absolute after:-inset-y-1.5 after:inset-x-0 after:content-[''] min-h-11",
+  ":scope > div > header > div > button": "relative after:absolute after:-inset-x-3 after:-inset-y-1 after:content-['']",
+  ":scope > div > header > button": "relative after:absolute after:-inset-y-1.5 after:inset-x-0 after:content-['']",
   ":scope > div > main > div:nth-child(10) > button": "relative after:absolute after:-inset-y-1 after:inset-x-0 after:content-['']"
  },
  "after": {
@@ -377,7 +377,7 @@
      "tag": {
       ":scope": {
        "to": "a",
-       "addClass": "block relative after:absolute after:-inset-y-2 after:inset-x-0 after:content-[''] min-h-11"
+       "addClass": "block relative after:absolute after:-inset-y-2 after:inset-x-0 after:content-['']"
       }
      },
      "attr": {
@@ -399,7 +399,7 @@
      "tag": {
       ":scope": {
        "to": "a",
-       "addClass": "block relative after:absolute after:-inset-y-2 after:inset-x-0 after:content-[''] min-h-11"
+       "addClass": "block relative after:absolute after:-inset-y-2 after:inset-x-0 after:content-['']"
       }
      },
      "attr": {
@@ -421,7 +421,7 @@
      "tag": {
       ":scope": {
        "to": "a",
-       "addClass": "block relative after:absolute after:-inset-y-2 after:inset-x-0 after:content-[''] min-h-11"
+       "addClass": "block relative after:absolute after:-inset-y-2 after:inset-x-0 after:content-['']"
       }
      },
      "attr": {
@@ -443,7 +443,7 @@
      "tag": {
       ":scope": {
        "to": "a",
-       "addClass": "block relative after:absolute after:-inset-y-2 after:inset-x-0 after:content-[''] min-h-11"
+       "addClass": "block relative after:absolute after:-inset-y-2 after:inset-x-0 after:content-['']"
       }
      },
      "attr": {
