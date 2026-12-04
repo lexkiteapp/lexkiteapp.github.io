@@ -2,7 +2,7 @@
 // nút + loader chỉ ở bài có tiếng (0 byte bài khác), nhãn đủ 15 ngôn ngữ, CSP cho Release, trình phát không bao giờ dùng giọng máy mặc định.
 // e2e có tiếng thật (WebKit/iPhone/Pixel): scripts/test/blog-listen-e2e.mjs trong blog-listen.yml. Chạy: node scripts/test/blog-listen.mjs
 import fs from 'node:fs'; import vm from 'node:vm'; import assert from 'node:assert/strict';
-import { VOICE, ENGINE, sentences, key, norm, textHash, listenOf, labels, I18N, SEL, PILOT, LISTEN_LOADER, audioUrl, jsonPath, release, releaseOfSrc } from '../blog-listen/lib.mjs';
+import { VOICE, VOICE_NAME, ENGINE, sentences, key, norm, textHash, listenOf, labels, I18N, SEL, PILOT, LISTEN_LOADER, audioUrl, jsonPath, release, releaseOfSrc } from '../blog-listen/lib.mjs';
 import { blocksOfHtml, trimPcm } from '../blog-listen/render.mjs';
 import { pending, shardsFor, split, PER_SHARD } from '../blog-listen/plan.mjs';
 import { SR } from '../word-audio/kokoro.mjs';
@@ -31,7 +31,7 @@ assert.ok(Math.abs(tr[0]) < 1e-3 && Math.abs(tr[tr.length - 1]) < 1e-3, 'fade đ
 // nút chỉ ở bài có tiếng; thời lượng "~N min"; nhãn đúng ngôn ngữ; loader tạo <audio> trong cú chạm
 assert.equal(listenOf({ lang: 'en', slug: 'x' }, () => null), null, 'bài chưa có tiếng → không có nút');
 const doc = JSON.stringify({ v: 1, src: audioUrl('en', 'x'), dur: 437, b: [] }), ls = listenOf({ lang: 'vi', slug: 'x' }, () => doc);
-assert.match(ls.button, /data-listen/); assert.match(ls.button, /~7 phút/); assert.match(ls.button, /Nghe bài viết/);
+assert.match(ls.button, /data-listen/); assert.match(ls.button, /~7 phút/); assert.match(ls.button, /Nghe bài/);
 assert.match(ls.button, /data-src="https:\/\/github\.com\/lexkiteapp\/lexkiteapp\.github\.io\/releases\/download\/listen-en\/x\.m4a"/);
 assert.ok(ls.button.includes(`data-sel="${SEL.replace(/>/g, '&gt;').replace(/&gt;/g, '>')}"`) || ls.button.includes('data-sel="article.post>h1'), 'bộ chọn khối truyền cho trình phát');
 assert.match(LISTEN_LOADER, /new Audio\(\)/); assert.match(LISTEN_LOADER, /\.play\(\)/); assert.match(LISTEN_LOADER, /blog-listen\.js/);
@@ -39,6 +39,9 @@ assert.ok(LISTEN_LOADER.indexOf('.play()') < LISTEN_LOADER.indexOf('createElemen
 const LANGS = ['vi', 'en', 'es', 'pt', 'fr', 'de', 'id', 'th', 'zh', 'ja', 'ko', 'hi', 'ar', 'ru', 'tr'];
 for (const l of LANGS) for (const k of Object.keys(I18N.en)) assert.ok(I18N[l] && I18N[l][k], `thiếu nhãn ${l}.${k}`);
 assert.equal(labels('xx').listen, 'Listen');
+for (const l of LANGS) assert.ok(I18N[l].left.includes('{t}') && I18N[l].voice.includes('{n}'), `nhãn ${l}: thiếu chỗ điền {t}/{n}`);
+for (const l of Object.keys(VOICE)) assert.ok(VOICE_NAME[l], `thiếu tên giọng hiển thị cho ${l}`);
+assert.ok(ls.button.includes('data-voice="Hải Đăng"'), 'trình phát hiện đúng tên giọng');
 for (const l of Object.keys(VOICE)) assert.ok(ENGINE[l], `thiếu engine cho ${l}`);
 assert.equal(textHash('en', ['a']), '8a3423d65504142a', 'thêm ngôn ngữ không được làm dựng lại bài en');
 

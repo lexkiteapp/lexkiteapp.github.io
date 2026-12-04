@@ -46,6 +46,14 @@ for (const m of want) {
       await page.waitForFunction(t => window.__lkListen.audio.currentTime > t + 0.5 && !window.__lkListen.audio.paused, at, { timeout: 15000 });
       row.seekAt = Math.round(at / row.dur * 100);
       await page.screenshot({ path: `${OUT}/${m}-${slug}.png` });
+      // thanh cố định: lùi/tới theo câu, dừng bằng nút tròn, đổi giao diện tối, đóng
+      const t0 = await page.evaluate(() => window.__lkListen.audio.currentTime);
+      await page.click('.lk-next'); await page.waitForFunction(t => window.__lkListen.audio.currentTime > t, t0, { timeout: 8000 });
+      await page.click('.lk-pp'); await page.waitForFunction(() => window.__lkListen.audio.paused, null, { timeout: 5000 });
+      const t1 = await page.evaluate(() => window.__lkListen.audio.currentTime);
+      await page.click('.lk-prev'); await page.waitForFunction(t => window.__lkListen.audio.currentTime < t, t1, { timeout: 8000 });
+      await page.emulateMedia({ colorScheme: 'dark' }); await page.screenshot({ path: `${OUT}/${m}-${slug}-dark.png` });
+      await page.click('.lk-x'); await page.waitForSelector('.lk-listen-bar', { state: 'detached', timeout: 5000 });
       if (!(row.firstPlayMs < FIRST_MS)) bad.push(`${m}/${slug}: lần phát đầu ${row.firstPlayMs} ms ≥ ${FIRST_MS}`);
       if (Math.abs(row.seekAt - 60) > 3) bad.push(`${m}/${slug}: tua tới ${row.seekAt}% (cần 60%)`);
       if (!row.highlight) bad.push(`${m}/${slug}: không tô sáng câu`);
