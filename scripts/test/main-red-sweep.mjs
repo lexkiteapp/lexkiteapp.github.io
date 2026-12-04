@@ -44,8 +44,10 @@ ok(/build-extension\.sh\s*\n\s+- name: Dựng lại dữ liệu native[^\n]*\n\s
 // vi-lint --fix chạy THẬT trong thư mục tạm: "constructor"/"toString" (khóa Object.prototype) không được bị thay bằng mã nguồn hàm (06/11: engine.js hỏng ở Xưởng nội dung); "hoá" → "hóa"
 { const { execFileSync } = await import('node:child_process'), os = await import('node:os'), path = await import('node:path'); const abs = path.resolve('scripts/vi-lint.mjs'), d = fs.mkdtempSync(path.join(os.tmpdir(), 'vilint-'));
   fs.mkdirSync(d + '/web/js', { recursive: true }); fs.copyFileSync('web/js/dictionary.js', d + '/web/js/dictionary.js');
+  fs.mkdirSync(d + '/content/factory', { recursive: true }); fs.writeFileSync(d + '/content/factory/grammar-quiz.json', '{"items":{"a":[{"explain":"hoá đơn"}]}}');
   fs.writeFileSync(d + '/web/js/x.js', "class A { constructor(a) {} toString() {} valueOf() {} }\n// hoá đơn, khoẻ\n");
   try { execFileSync('node', [abs, '--fix'], { cwd: d, stdio: 'pipe' }); } catch (e) { /* còn lỗi khác thì thôi – chỉ kiểm nội dung */ }
   const out = fs.readFileSync(d + '/web/js/x.js', 'utf8');
+  ok(fs.readFileSync(d + '/content/factory/grammar-quiz.json', 'utf8').includes('hóa đơn'), 'vi-lint --fix sửa cả nguồn của bank-gen.js (nếu không --check đỏ)');
   ok(out.includes('constructor(a)') && out.includes('toString()') && !out.includes('native code'), 'vi-lint --fix không phá constructor/toString'); ok(out.includes('hóa đơn') && out.includes('khỏe'), 'vi-lint --fix sửa hoá→hóa, khoẻ→khỏe'); }
 console.log(`main-red-sweep: ${n} kiểm tra PASS`);
