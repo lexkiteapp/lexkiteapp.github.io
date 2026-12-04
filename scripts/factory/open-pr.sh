@@ -8,7 +8,7 @@ test -n "$(git status --porcelain -- content web scripts/factory)" || { echo "x�
 br="bot/content-factory-$(date -u +%Y%m%d)-${GITHUB_RUN_ID:-local}"
 git config user.name "lexkite-bot"; git config user.email "lexkite-bot@users.noreply.github.com"
 git checkout -q -b "$br"
-git add -A content web extension native android ios
+git add -A content web extension native
 git commit -qm "Xưởng nội dung: lô đêm $(date -u +%F) [CF-Pages-Skip]"
 git push -q origin "HEAD:refs/heads/$br"
 repo="${GITHUB_REPOSITORY:-lexkiteapp/lexkiteapp.github.io}"
@@ -19,7 +19,7 @@ out=$(gh pr create --repo "$repo" --base main --head "$br" --title "Xưởng n�
   grep -q "not permitted to create or approve pull requests" <<<"$out" || exit 1
   echo "::warning::Actions không được tạo PR (cài đặt repo) – lô đã xanh npm test, đẩy thẳng main. Chủ bật lại: Settings › Actions › General › Allow GitHub Actions to create and approve pull requests"
   git push -q origin --delete "$br" || true
-  bash scripts/ci/push-main.sh "Xưởng nội dung: lô đêm $(date -u +%F)" content web extension
+  bash scripts/ci/push-main.sh "Xưởng nội dung: lô đêm $(date -u +%F)" content web extension native
   exit $?
 }
 num=$(grep -oE '[0-9]+$' <<<"$out")

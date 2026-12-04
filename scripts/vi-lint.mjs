@@ -10,7 +10,9 @@ const files = []; const walk = (d, ext) => { if (!fs.statSync(d, { throwIfNoEntr
 let n = 0;
 const NEWSTYLE = { oà: 'òa', oá: 'óa', oả: 'ỏa', oã: 'õa', oạ: 'ọa', oè: 'òe', oé: 'óe', oẻ: 'ỏe', oẽ: 'õe', oẹ: 'ọe', uỳ: 'ùy', uý: 'úy', uỷ: 'ủy', uỹ: 'ũy', uỵ: 'ụy' };
 const fixVi = s => s.replace(OLD, m => m.replace(/(oà|oá|oả|oã|oạ|oè|oé|oẻ|oẽ|oẹ|uỳ|uý|uỷ|uỹ|uỵ)$/iu, g => NEWSTYLE[g.toLowerCase()] || g)).replace(/[\p{L}]+/gu, w => { const t = Object.hasOwn(TYPO, w.toLowerCase()) ? TYPO[w.toLowerCase()] : undefined; return t === undefined ? w : (w[0] !== w[0].toLowerCase() ? t[0].toUpperCase() + t.slice(1) : t); });
-if (process.argv.includes('--fix')) for (const f of files) { const a = fs.readFileSync(f, 'utf8').normalize('NFC'), b = fixVi(a); if (a !== b) { fs.writeFileSync(f, b); console.log('đã sửa', f); } }
+// NGUỒN của tệp sinh (bank-gen.js ← grammar-quiz.json) phải sửa cùng lượt, nếu không `build-grammar-bank --check` đỏ (Xưởng nội dung 04/12)
+const SOURCES = ['content/factory/grammar-quiz.json'].filter(f => fs.existsSync(f));
+if (process.argv.includes('--fix')) for (const f of [...files, ...SOURCES]) { const a = fs.readFileSync(f, 'utf8').normalize('NFC'), b = fixVi(a); if (a !== b) { fs.writeFileSync(f, b); console.log('đã sửa', f); } }
 for (const f of files) {
   const s = fs.readFileSync(f, 'utf8').normalize('NFC');
   for (const m of s.matchAll(/[\p{L}]+/gu)) {
