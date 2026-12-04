@@ -14,9 +14,12 @@ import nltk
 
 ap = argparse.ArgumentParser()
 ap.add_argument('--words', required=True); ap.add_argument('--tatoeba', required=True); ap.add_argument('--bad'); ap.add_argument('--out', required=True)
+ap.add_argument('--store')  # 03/12 KHO CÂU TÍCH LUỸ: ghi câu đã chọn (TSV cùng dạng đầu vào, giữ id nguồn) → lượt sau nạp lại cùng các phần dump mới
 ap.add_argument('--per', type=int, default=10)  # 29/10: ví dụ chỉ từ người viết → nhiều ứng viên hơn cho giám khảo nguồn + trắc nghiệm nghĩa
 a = ap.parse_args()
 W = json.load(open(a.words))
+if isinstance(W, dict): W = W['items']   # candidates.json (pick_words.py)
+for x in W: x.setdefault('k', f"{x['w']}#{x['pos']}")
 WNP = {'n': wn.NOUN, 'v': wn.VERB, 'adj': wn.ADJ, 'adv': wn.ADV}
 TAG = {'n': ('NN',), 'v': ('VB',), 'adj': ('JJ',), 'adv': ('RB',)}
 want = defaultdict(set)  # pos → {w}
@@ -79,4 +82,8 @@ for x in W:
         seen.add(key); bags.append(bag); keep.append({'t': s, 'id': int(sid) if sid.isdigit() else sid, 'sc': round(sc, 2)})  # Tatoeba = số; Simple Wikipedia = sw<trang>.<n> (simplewiki.py)
     out[x['k']] = {'ex': keep, 'col': [c for c, n in col.most_common(6) if n >= 3][:4], 'n': len(hits.get(wp, []))}
 json.dump(out, open(a.out, 'w'), ensure_ascii=False)
+if a.store:
+    rows = {e['t']: e['id'] for v in out.values() for e in v['ex']}
+    open(a.store, 'w', encoding='utf-8').write(''.join(f'{i}\teng\t{t}\n' for t, i in rows.items()))
+    print(f'✓ kho câu tích luỹ: {len(rows)} câu')
 print(f"✓ examples: {sum(1 for v in out.values() if len(v['ex']) >= 2)}/{len(out)} có ≥ 2 câu Tatoeba · {sum(1 for v in out.values() if v['col'])} có cụm đồng xuất hiện")

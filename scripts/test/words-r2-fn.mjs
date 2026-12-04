@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // words-r2-fn: Pages Function trang từ R2 (functions/[lang]/words/[[path]].js, docs/specs/words-off-pages.md) – thiếu đối tượng/ngôn ngữ lạ/lỗi R2/timeout → next(), header đúng, cầu dao.
 import fs from 'node:fs';
-const { onRequest, keyOf, R2_LANGS, CACHE_CONTROL, SECURITY_HEADERS } = await import('../../functions/[lang]/words/[[path]].js');
+const { onRequest, keyOf, R2_LANGS, CACHE_CONTROL, SECURITY_HEADERS, addEnAlternate } = await import('../../functions/[lang]/words/[[path]].js');
 let bad = 0; const ok = (c, m) => { console.log(`${c ? '✓' : '✗'} words-r2-fn: ${m}`); if (!c) bad++; };
 const NEXT = new Response('static'), next = async () => NEXT;
 const r2 = objs => ({ get: async k => (k in objs ? { httpEtag: '"e1"', arrayBuffer: async () => new TextEncoder().encode(objs[k]).buffer } : null) });
@@ -27,6 +27,18 @@ ok(await call({ env: { ...env, WORDS_R2: '0' } }) === NEXT, 'cầu dao WORDS_R2=
 ok(await call({ env: { WORDS: { get: async () => { throw new Error('R2 down'); } } } }) === NEXT, 'R2 ném lỗi → next() (không 5xx)');
 ok(await call({ env: { WORDS: { get: async () => ({ arrayBuffer: async () => { throw new Error('body'); } }) } } }) === NEXT, 'đọc thân lỗi → next()');
 { const t0 = Date.now(); const s = await call({ env: { WORDS: { get: () => new Promise(() => {}) } } }); ok(s === NEXT && Date.now() - t0 < 4000, 'R2 treo → hết giờ → next()'); }
+{ // P1-8: bản R2 cũ thiếu hreflang en + x-default sai → thêm en khi trang en có thật; có en rồi/thiếu trang en/ASSETS lỗi → giữ nguyên
+  const L = (h, u) => `<link rel="alternate" hreflang="${h}" href="${u}">`, stale = `<head>${L('vi', 'https://lexkite.com/vi/words/consult')}\n${L('es', 'https://lexkite.com/es/words/consult')}\n${L('x-default', 'https://lexkite.com/es/words/consult')}</head>`;
+  const fixedHtml = addEnAlternate(stale, 'consult');
+  ok(fixedHtml && fixedHtml.includes(L('en', 'https://lexkite.com/en/words/consult')) && fixedHtml.includes(L('x-default', 'https://lexkite.com/en/words/consult')) && !fixedHtml.includes(L('x-default', 'https://lexkite.com/es/words/consult')) && fixedHtml.includes(L('es', 'https://lexkite.com/es/words/consult')), 'P1-8: thiếu en → thêm en, x-default về en, giữ link khác');
+  ok(addEnAlternate(fixedHtml, 'consult') === null && addEnAlternate('<html>no links</html>', 'x') === null, 'P1-8: đã có en / không có x-default → không đụng');
+  const seen = [], A = ok200 => ({ fetch: async rq => { seen.push([rq.method, new URL(rq.url).pathname]); return new Response(null, { status: ok200 ? 200 : 404 }); } });
+  const W = { WORDS: r2({ 'vi/words/consult.html': stale }) };
+  let rr = await call({ env: { ...W, ASSETS: A(true) }, url: 'https://lexkite.com/vi/words/consult' }); const tx = await rr.text();
+  ok(rr.status === 200 && tx === fixedHtml && !rr.headers.get('etag') && seen.length === 1 && seen[0][0] === 'HEAD' && seen[0][1] === '/en/words/consult', 'P1-8: Function sửa thân R2 khi /en/words/<slug> có thật (HEAD asset), bỏ etag cũ');
+  rr = await call({ env: { ...W, ASSETS: A(false) }, url: 'https://lexkite.com/vi/words/consult' }); ok((await rr.text()) === stale && rr.headers.get('etag') === '"e1"', 'P1-8: trang en không có → giữ nguyên');
+  rr = await call({ env: { ...W, ASSETS: { fetch: async () => { throw new Error('x'); } } }, url: 'https://lexkite.com/vi/words/consult' }); ok(rr.status === 200 && (await rr.text()) === stale, 'P1-8: ASSETS lỗi → giữ nguyên thân R2 (không 5xx)');
+}
 ok(keyOf('ko', ['x']) === 'ko/words/x.html' && keyOf('ko', []) === 'ko/words/index.html' && keyOf('en', ['x']) === null, 'keyOf');
 ok(R2_LANGS.length === 14 && !R2_LANGS.includes('en') && R2_LANGS.includes('vi'), '14 ngôn ngữ (có vi), không en');
 const routes = JSON.parse(fs.readFileSync('web/_routes.json', 'utf8')).include.filter(x => /\/words\/\*$/.test(x)).map(x => x.split('/')[1]);

@@ -25,7 +25,7 @@ export function mediaPath(p) {
 }
 export const audioPath = p => /^audio\/[a-z0-9/_-]+\.mp3$/i.test(p) && !p.includes('..');
 export const vimgPath = p => VIMG_RE.test(p);
-export const videoAsset = (tag, name) => /^wv-[a-z0-9_]{6,80}$/.test(tag) && /^[a-z0-9_-]{1,40}-[0-9a-f]{8}\.(mp4|webp|vtt)$/.test(name);
+export const videoAsset = (tag, name) => /^wv-[a-z0-9_]{6,80}$/.test(tag) && /^[a-z0-9_-]{1,40}-[0-9a-f]{8}\.(mp4|webp|jpg|vtt)$/.test(name);
 
 export const extOf = k => k.slice(k.lastIndexOf('.') + 1).toLowerCase();
 export const typeFor = k => TYPES[extOf(k)] || 'application/octet-stream';

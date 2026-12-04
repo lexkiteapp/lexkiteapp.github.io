@@ -64,7 +64,7 @@
       return {
         title: t('Sổ từ của bạn'), backL: t('Trở về trang trước'), findL: t('Tìm trong sổ từ'), mastL: t('Mức thuộc'),
         exam: se.goal && se.goal.exam && App.goalLabel ? `${ex.short} ${App.goalLabel(se.goal)}` : ex.short,
-        savedN: list.length ? t('{n} từ đã lưu', { n: list.length }) + ' ·' : '', mastN: list.length ? t('{n} đã thuộc', { n: mast }) : '', // sổ trống: không hiện dòng số 0 pct: list.length ? Math.round(mast / list.length * 100) : 0,
+        savedN: list.length ? t('{n} từ đã lưu', { n: list.length }) + ' ·' : '', mastN: list.length ? t('{n} đã thuộc', { n: mast }) : '', pct: list.length ? Math.round(mast / list.length * 100) : 0, // sổ trống: không hiện dòng số 0
         dueT: t('{n} đến hạn', { n: due }), testT: t('{n} từ', { n: list.length }),
         shareL: t('Chia sẻ bộ thẻ'), importL: t('Nhập'), ankiOutL: t('Xuất sang Anki'), ankiInL: t('Nhập từ Anki'),
         qPh: t('Tìm từ hoặc nghĩa…'), q, micL: t('Tìm bằng giọng nói'), filtL: t('Bộ lọc'), chips,
@@ -86,7 +86,7 @@
             chipC: CHIP[pr == null || pr >= 85 ? 'good' : pr >= 60 ? 'mid' : 'bad'], dueL: t('Đến hạn {date}', { date: new Date(c.srs.due).toLocaleDateString(lang) }),
           };
         }),
-        noteH: !rows.length ? `<div class="${EMPTY}" data-deck-empty><div class="text-[22px] pb-2" aria-hidden="true">📒</div>${list.length ? t('Không có từ phù hợp bộ lọc.') : t('Sổ từ đang trống. Hãy thêm từ từ <a href="#/library">thư viện</a> hoặc <a href="#/dict">tra từ</a>.')}</div>`
+        noteH: !rows.length ? `<div class="${EMPTY}" data-deck-empty><div class="text-[22px] pb-2" aria-hidden="true">📒</div>${list.length ? t('Không có từ phù hợp bộ lọc.') : t('Sổ từ đang trống. Hãy thêm từ từ <a href="#/library">thư viện</a> hoặc <a href="#/dict">tra từ</a>.').replace(/<a /g, '<a style="text-decoration:underline" ')}</div>`
           : rows.length > CAP ? `<p class="${NOTE}">${t('Hiển thị 400/{n} từ – dùng bộ lọc để thu hẹp.', { n: rows.length })}</p>` : '',
       };
     };
