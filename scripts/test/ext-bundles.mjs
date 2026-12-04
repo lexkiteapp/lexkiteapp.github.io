@@ -21,5 +21,5 @@ assert.deepStrictEqual(missing, [], 'gói lười trỏ tới file không có tr
 assert.deepStrictEqual(bundlesOf(fs.readFileSync('web/js/app.js', 'utf8'), fs.readFileSync('web/js/bundles.js', 'utf8'), false).klocal, ['js/klocal.js'], 'web vẫn nạp Kokoro trên máy');
 console.log(`✓ ext-bundles: ${Object.keys(B).length} gói, mọi file có trong extension/app`);
 // Add-on ngang web cho pt: gói ngữ pháp/phát âm/đề luyện có trong extension/app/packs/tl/pt và không bị EXT_NO tắt
-for (const n of ['ptpr', 'ptpx']) assert.ok(B[n] && B[n].length && B[n].every(f => fs.existsSync(`extension/app/${f}`)), `add-on có gói ${n} (web/packs/tl/pt)`);
+for (const n of ['ptpr', 'ptpx', 'ptday', 'callpt']) assert.ok(B[n] && B[n].length && B[n].every(f => fs.existsSync(`extension/app/${f}`)), `add-on có gói ${n} (web/packs/tl/pt)`);
 for (const f of fs.readdirSync('web/packs/tl/pt/drill')) assert.ok(fs.existsSync(`extension/app/packs/tl/pt/drill/${f}`), `add-on thiếu packs/tl/pt/drill/${f}`);
