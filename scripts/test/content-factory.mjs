@@ -2,6 +2,7 @@
 // Mỗi kind: mục hợp lệ → nhận · phạm luật → loại · điểm thấp → hàng duyệt · soát mẫu sai → loại cả lô · apply() ghi vào THƯ MỤC TẠM · pick() chia shard không trùng.
 // Không đụng tệp dữ liệu thật (apply nhận { root } trỏ tới thư mục tạm).
 import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { runBatch, pick, MAX_TRIES } from '../factory/lib.mjs';
 import { KINDS as COMM } from '../factory/comm.mjs';
 import { KINDS as GRAM } from '../factory/grammar.mjs';
@@ -144,6 +145,15 @@ const mk = { ...MQ, seeds: () => [mseed] };
   t(all.length === 60 && new Set(all).size === 60, 'pick: 4 shard phải chia rời nhau và đủ 60 hạt');
   st.done['fake:s0'] = 1; st.tries['fake:s1'] = MAX_TRIES;
   t(!pick(K, { n: 1e9, state: st }).some(x => x.k === 's0' || x.k === 's1'), 'pick: bỏ hạt đã xong / đã trượt đủ lần');
+}
+
+// ---------- đường dẫn `git add` / push-main của bước gom phải tồn tại (01–03/12: 'android' không có → exit 128, mất cả lô đêm) ----------
+{
+  const root = fileURLToPath(new URL('../../', import.meta.url));
+  const src = ['scripts/factory/open-pr.sh', '.github/workflows/content-factory.yml'].map(f => fs.readFileSync(root + f, 'utf8')).join('\n');
+  const L = [...src.matchAll(/(?:git add -A|push-main\.sh "[^"]*") ([a-z0-9 /_-]+)/g)].flatMap(x => x[1].trim().split(/ +/));
+  t(L.length >= 8, 'gom lô: không đọc được danh sách git add');
+  for (const d of new Set(L)) t(fs.existsSync(root + d), `gom lô: git add '${d}' không tồn tại`);
 }
 
 if (bad) { console.error(`✗ content-factory: ${bad} lỗi`); process.exit(1); }

@@ -1,5 +1,14 @@
 {
  "_doc": "Bài đọc IELTS (#/reading, cờ ux1) – d do web/js/reading-hub.js dựng từ window.READINGS + state.game.readDone: lời dẫn, lọc trình độ (Tất cả/A2…C1, giữ lựa chọn ở localStorage vb.readLv), danh sách bài (emoji, trình độ, tóm tắt, phút đọc, số câu hỏi, điểm đã làm) + giáo viên. Đầu trang + tìm kiếm của mẫu = shell chung (ô tìm chưa có tính năng → bỏ).",
+ "rootClass": "dk:text-[#EAF2F2]",
+ "recolor": {
+  "text-[#141819]": "lt:text-[#162124] dk:text-[#EAF2F2]",
+  "text-[#0F3D3E]": "lt:text-[#0F3D3E] dk:text-[#5FD0C4]",
+  "text-[#4A5558]": "lt:text-[#4A5558] dk:text-[#A3B9B7]",
+  "group-hover:text-[#0F3D3E]": "lt:group-hover:text-[#0F3D3E] dk:group-hover:text-[#5FD0C4]",
+  "bg-[#0F3D3E]": "lt:bg-[#0F3D3E] dk:bg-[#2BA39A]",
+  "bg-[#F2553B]": "lt:bg-[#C8432B] dk:bg-[#F2553B]"
+ },
  "remove": [
   ":scope > div > header"
  ],
@@ -120,5 +129,6 @@
     }
    }
   }
- ]
+ ],
+ "_contrast": "AA (4/12): nút Đọc bản sáng chữ trắng trên #C8432B; chữ phụ bản tối #A3B9B7."
 }

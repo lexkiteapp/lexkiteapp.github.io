@@ -8,6 +8,8 @@
   let sort = 'new';
   const rel = at => { if (!at) return ''; const n = Math.floor((Date.now() - at) / 864e5); return n <= 0 ? t('Hôm nay') : n === 1 ? t('Hôm qua') : n < 7 ? t('{n} ngày trước', { n }) : new Date(at).toLocaleDateString(I18N.lang()); };
   const hit = (txt, w) => { const i = txt.toLowerCase().indexOf(w.toLowerCase()); return i < 0 ? { pre: '“' + txt + '”', mid: '', post: '' } : { pre: '“' + txt.slice(0, i), mid: txt.slice(i, i + w.length), post: txt.slice(i + w.length) + '”' }; };
+  // nhãn nguồn lưu bằng khóa tiếng Việt → dịch lúc vẽ (cùng quy ước study.js ctxTitle)
+  const srcLabel = s => { const m = /^Bài mẫu Task (\d+)$/.exec(s), r = /^Bài đọc: ([\s\S]*)$/.exec(s); return m ? t('Bài mẫu Task {n}', { n: m[1] }) : r ? t('Bài đọc: {title}', { title: r[1] }) : s; };
   App.phrasesV2 = async ({ models }) => {
     const tok = location.hash; if (App.loadCss) await App.loadCss('css/st-v2-phrases.css'); if (location.hash !== tok) return; // CSS riêng của màn (≤ 10 KB gz) về rồi mới dựng: không nháy khung trần
     const all = Object.values(state.cards).filter(c => App.isPhrase(c));
@@ -18,11 +20,11 @@
     rows.sort(sort === 'used' ? (a, b) => b.u - a.u || b.c.added - a.c.added : sort === 'need' ? (a, b) => mas(a.c) - mas(b.c) || b.c.added - a.c.added : (a, b) => b.c.added - a.c.added);
     const cards = rows.map(({ c, u }) => {
       const ctx = c.contexts && c.contexts[0], ex = hit(ctx ? ctx.text.slice(0, 140) : c.ex || '', c.word);
-      return { coral: !!(ctx && ctx.title), badge: ctx && ctx.title ? ctx.title : t('Cụm từ'), when: rel(c.added), word: c.word, mean: App.meanOf(c), pre: ex.pre, hit: ex.mid || c.word, post: ex.post,
+      return { coral: !!(ctx && ctx.title), badge: ctx && ctx.title ? srcLabel(ctx.title) : t('Cụm từ'), when: rel(c.added), word: c.word, mean: App.meanOf(c), pre: ex.pre, hit: ex.mid || c.word, post: ex.post,
         note: c.note || t('Cụm từ'), essays: u ? t('Dùng trong {n} bài mẫu', { n: u }) : t('Xem bài mẫu band 8'), dots: App.masteryDots(c.srs), listen: t('Phát âm') + ' ' + c.word };
     });
-    const SORTS = [['new', t('Mới nhất')], ['used', t('Dùng nhiều trong bài mẫu')], ['need', t('Cần luyện thêm')]];
-    const empty = all.length ? '' : `<div class="empty" style="margin-top:1rem"><div class="em">🧩</div>${t('Chưa có cụm từ nào. Bôi đen một cụm trong bài đọc, bài mẫu hay ví dụ từ điển rồi bấm “🧩 Lưu cụm này”, hoặc thêm thủ công.')}</div>`;
+    const SORTS = [['new', t('Mới lưu gần đây')], ['used', t('Dùng nhiều trong bài mẫu')], ['need', t('Cần luyện thêm')]];
+    const empty = all.length ? '' : `<div class="empty" style="margin-top:1rem;color:#556B6D"><div class="em">🧩</div>${t('Chưa có cụm từ nào. Bôi đen một cụm trong bài đọc, bài mẫu hay ví dụ từ điển rồi bấm “🧩 Lưu cụm này”, hoặc thêm thủ công.')}</div>`;
     const extra = `<a class="card hover hub-card" href="#/models" style="margin-top:1rem"><span class="hub-ic" aria-hidden="true">${UI.icon('file-text')}</span><span class="hub-tx"><b>${t('Bài mẫu band 8 có đánh dấu cụm từ')}</b><small>${t('Đọc bài mẫu, bấm vào cụm hay để lưu vào sổ này')}</small></span><span class="hub-meta">${models.length ? t('{n} bài', { n: models.length }) : ''} ›</span></a>`
       + `<details class="card" id="pbook" style="margin-top:1rem"><summary><b>🗣️ ${t('Sổ mẫu câu theo chức năng')}</b><div class="muted small">${t('Biết nói gì khi gọi điện, nhờ giúp, xin lỗi… – 3 mức trang trọng, câu đáp, hội thoại mẫu.')}</div></summary><div id="pbHost" style="margin-top:.8rem"></div></details>`;
     const root = ST2.mount(App.view, 'phrases', {

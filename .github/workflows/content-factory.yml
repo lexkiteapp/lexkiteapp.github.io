@@ -99,7 +99,7 @@ jobs:
         run: npm ci --no-audit --no-fund && npm test
       - name: Bản vá lô (lượt thử PR – phiên chính áp vào PR, bot không đẩy vào nhánh PR)
         if: always()
-        run: git add -A content web extension native android ios && git diff --cached --binary > out/factory.patch || true
+        run: git add -A content web extension native && git diff --cached --binary > out/factory.patch || true
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: factory-merged, path: "out/factory-summary.md\nout/factory.patch", retention-days: 14 }

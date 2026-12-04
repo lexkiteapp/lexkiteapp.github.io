@@ -406,6 +406,22 @@ async function mirrorPublished(db, since) {
 }
 export const metaLeft = (st, cfg, now) => Math.max(0, cfg.meta_daily - (((st.meta || {}).calls || {}).day === dayOf(now) ? +st.meta.calls.n || 0 : 0));
 
+export const STALE_PER_SYNC = 8, STALE_RESERVE = 20; // đối soát bài cũ: ≤ 8 lượt GET/lần đồng bộ, chừa 20 lượt cho đăng bài
+/** GET posts?limit=100 chỉ trả bài mới nhất → bài cũ đã lên kênh nằm 'pushed' mãi (04/12: 92/108 bài YouTube đã công khai vẫn 'pushed'). Hỏi từng bài đã qua giờ, lâu chưa hỏi trước. */
+export async function reconcilePushed(db, { call, now, seen = new Set(), limit = STALE_PER_SYNC }) {
+  let n = 0, asked = 0;
+  const rows = await all(db, "SELECT clip, channel_id, post_id FROM dist_social WHERE slot_ms BETWEEN ? AND ? AND state = 'pushed' AND post_id IS NOT NULL AND substr(post_id, 1, 5) != 'meta_' ORDER BY updated LIMIT 60", now - 60 * 864e5, now - LATE_MS);
+  for (const r of rows) {
+    if (asked >= limit) break;
+    if (seen.has(r.post_id)) continue; // đã có trong danh sách vừa đồng bộ
+    asked++;
+    const g = await call('GET', 'posts/' + r.post_id), post = (g.data && (g.data.post || g.data)) || {};
+    if (g.status < 400 && post.status) await boardSync(db, [post]);
+    if (g.status < 400 && post.status === 'published') { await DIST.social_ack(db, { clip: r.clip, channel_id: r.channel_id, state: 'published', post_id: r.post_id }); n++; }
+    else await run(db, "UPDATE dist_social SET updated = ? WHERE clip = ? AND channel_id = ? AND state = 'pushed'", now, r.clip, r.channel_id); // xoay vòng: lượt sau hỏi bài khác
+  }
+  return n;
+}
 /** Một lượt autopilot. → bản ghi lượt (cũng lưu ở soc_meta 'auto_state'.last_run). */
 export async function runAuto(env, { src = 'cron', now = Date.now(), fetcher = fetch, origin = 'https://lexkite.com/api/social-auto', force_sync = false, sleep = ms => new Promise(r => setTimeout(r, ms)) } = {}) {
   const db = env.DB; await setupMgr(db); await setupDist(db); await setupLock(db, env);
@@ -548,7 +564,8 @@ export async function runAuto(env, { src = 'cron', now = Date.now(), fetcher = f
       if (pr.status < 400) await boardSync(db, (pr.data && pr.data.posts) || []);
       const pub = await mirrorPublished(db, (+(st.last_sync && st.last_sync.at) || 0) - 36e5);
       const syncSince = (+(st.last_sync && st.last_sync.at) || 0) - 36e5; await mirrorFailed(db, st, syncSince, now, async (pid, i) => { try { await call('POST', `posts/${pid}/retry`, {}, null, await idemKey(pid, 'retry', 'r' + i)); } catch (e) { if (e && (e.status === 409 || e.status === 422)) return; throw e; } });
-      st.last_sync = { at: now, posts: ((pr.data && pr.data.posts) || []).length, published: pub, channels: accs.length }; rec.synced = st.last_sync;
+      const old = left > STALE_RESERVE ? await reconcilePushed(db, { call, now, limit: Math.min(STALE_PER_SYNC, left - STALE_RESERVE), seen: new Set(((pr.data && pr.data.posts) || []).map(p => p && p.id)) }) : 0;
+      st.last_sync = { at: now, posts: ((pr.data && pr.data.posts) || []).length, published: pub + old, channels: accs.length }; rec.synced = st.last_sync;
       if (accs.length > hadCh) { const q = await autoQueue(env, db, cfg, now).catch(() => 0); rec.auto_queued = (rec.auto_queued || 0) + q; if (cfg.plan_daily) await planNow(); } // vừa nối kênh mới → duyệt clip đạt QC + xếp lịch ngay, không đợi hôm sau
     }
     // 2) Bài đến hạn (trước đó: trần cứng 1 bài/kênh/ngày – dời bài dư sang ngày trống của kênh)
