@@ -164,20 +164,20 @@ S.settings.onboarded = true; delete S.settings.placement; w.sessionStorage.remov
 ok(!/FirstLesson\.run\(view/.test(app), 'không còn bài thử 60 giây trước thiết lập (không chồng 2 bài thử trên đường tới Bài 1)');
 { const mt = () => ($('#modal').hidden ? '' : $('#modalBox').textContent.trim().slice(0, 80)), shut = () => { if (!$('#modal').hidden) w.UI.closeModal(); };
   S.settings.onboarded = true; S.settings.planAsk = 1; S.game.xp = 0; shut(); await go('#/tests', 200); await go('#/home', 1500);
-  ok(!$('#paGo') && S.settings.planAsk === 1, 'chưa có XP (chưa xong bài đầu): chưa hỏi – ' + mt());
+  ok(!$('#modal:not([hidden]) #paGo') && S.settings.planAsk === 1, 'chưa có XP (chưa xong bài đầu): chưa hỏi – ' + mt());
   shut(); S.game.xp = 15; w.UI.modal('<p>hộp khác</p>'); await go('#/tests', 200); await go('#/home', 1500);
-  ok(!$('#paGo') && S.settings.planAsk === 1, 'đang có hộp thoại khác: không chen, giữ cờ để hỏi lần sau – ' + mt());
+  ok(!$('#modal:not([hidden]) #paGo') && S.settings.planAsk === 1, 'đang có hộp thoại khác: không chen, giữ cờ để hỏi lần sau – ' + mt());
   shut(); await go('#/tests', 200); await go('#/home', 1500);
   ok($('#paGo') && $('#paLater') && !S.settings.planAsk, 'có XP: hỏi lại 1 lần, gỡ cờ planAsk – ' + mt());
   click($('#paLater')); await tick(); ok($('#modal').hidden, 'Để sau: đóng hộp');
-  await go('#/tests', 200); await go('#/home', 1500); ok(!$('#paGo'), 'không hỏi lần 2 – ' + mt()); shut();
-  S.settings.exam = 'toeic'; S.settings.examTarget = '650'; S.settings.pace = 20; S.settings.dailyNew = 10; const tr0 = JSON.stringify(S.settings.tracks);
+  await go('#/tests', 200); await go('#/home', 1500); ok(!$('#modal:not([hidden]) #paGo'), 'không hỏi lần 2 – ' + mt()); shut();
+  S.settings.exam = 'toeic'; S.settings.examTarget = '650'; S.settings.pace = 20; S.settings.dailyNew = 10; S.settings.tracks = { ...S.settings.tracks, cur: 'toeic' }; /* dữ liệu khớp nhau: gói đang học = toeic */ const tr0 = JSON.stringify(S.settings.tracks);
   await go('#/welcome/setup?s=target', 900); await until(() => $('#bandT'));
   ok(/s=target/.test(hash()) && $('[role=progressbar][aria-valuenow="1"][aria-valuemax="3"]'), 'đã thiết lập: ?s=target mở luồng chỉnh kế hoạch, không bị đẩy về Hôm nay: ' + hash());
   click($('#bandT [data-v="850"]')); await tick(); click($('#obNext')); await tick(); click($('[data-pace="40"]')); await tick(); click($('#obNext')); await tick();
   ok($('#go') && /Lưu/.test($('#go').textContent), 'màn tóm tắt (đã thiết lập): nút Lưu');
   click($('#go')); await until(() => hash() === '#/home', 3000); await tick(300);
-  ok(hash() === '#/home' && S.settings.examTarget === '850' && S.settings.pace === 40 && S.settings.dailyNew === 20 && JSON.stringify(S.settings.tracks) === tr0 && !w.sessionStorage.getItem('lk.onbPick'), 'Lưu: chỉ đổi mục tiêu + cường độ, giữ gói/trình độ, về Hôm nay: ' + JSON.stringify([hash(), S.settings.exam, S.settings.examTarget, S.settings.pace, S.settings.dailyNew, JSON.stringify(S.settings.tracks) === tr0, w.sessionStorage.getItem('lk.onbPick')]));
+  ok(hash() === '#/home' && S.settings.examTarget === '850' && S.settings.pace === 40 && S.settings.dailyNew === 20 && JSON.stringify(S.settings.tracks) === tr0 && !w.sessionStorage.getItem('lk.onbPick'), 'Lưu: chỉ đổi mục tiêu + cường độ, giữ gói/trình độ, về Hôm nay: ' + JSON.stringify([hash(), S.settings.exam, S.settings.examTarget, S.settings.pace, S.settings.dailyNew, tr0, JSON.stringify(S.settings.tracks), w.sessionStorage.getItem('lk.onbPick')]));
   await go('#/welcome/setup?s=goal', 300); ok(hash() === '#/home', 'đã thiết lập: bước luồng đầu vẫn bị chuyển về Hôm nay');
 }
 

@@ -144,7 +144,7 @@
       const go = $('#go'); if (go) go.onclick = async () => {
         if (busy) return;
         if (planMode()) { busy = true; go.disabled = true; const tg = bare(pick.target); // chỉ mục tiêu + cường độ; giữ gói/trình độ/bộ thẻ đang học
-          Object.assign(state.settings, { exam: pick.exam, examTarget: tg, pace: pick.pace, dailyGoal: pick.pace, dailyNew: NEW_OF[pick.pace] }); if (/^ielts/.test(pick.exam)) state.settings.targetBand = tg; delete state.settings.planAsk;
+          Object.assign(state.settings, { examTarget: tg, pace: pick.pace, dailyGoal: pick.pace, dailyNew: NEW_OF[pick.pace] }); if (/^ielts/.test(state.settings.exam)) state.settings.targetBand = tg; delete state.settings.planAsk; // không ghi exam: đổi exam kéo theo gói đang học (tracks.cur)
           try { await D.finish(false, '#/home'); g.UI && UI.toast('✓ ' + t('Đã lưu')); } finally { busy = false; } return; }
         if (STEPS[pick.step] === 'level') state.settings.planAsk = 1; // bỏ qua mục tiêu/cường độ → hỏi lại 1 lần ở Hôm nay sau bài đầu
         go.disabled = true; go.textContent = '⏳ ' + t('Đang chuẩn bị bộ thẻ…');
