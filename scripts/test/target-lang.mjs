@@ -327,6 +327,9 @@ const load = (sb, f) => vm.runInContext(rd(f), sb, { filename: f });
   ok(/supertonic/.test(rd('scripts/word-audio/tl_piper.py')) && /ipaCheck'\) == 'pron'/.test(rd('scripts/word-audio/tl_ipa.py')) && /!VOICES\.length/.test(rd('scripts/word-audio/tl-sample.mjs')), 'lượt mẫu: động cơ supertonic, kiểm pron g2pk2, bỏ Kokoro khi bảng không có giọng');
   ok(/word-audio-ko/.test(rd('.github/workflows/word-audio-tl.yml')) && /tl: \[pt, es, fr, ja, ko\]/.test(rd('.github/workflows/target-content.yml')), 'workflow: nhãn word-audio-ko + ma trận target-content có ko');
   const { TL_GEN } = await import('../target/tl-gen.mjs'); ok(TL_GEN.ko.variant === 'ko-KR' && TL_GEN.ko.kaikki === 'Korean' && /ko\.wiktionary\.org/.test(TL_GEN.ko.source.url) && /ko_full/.test(TL_GEN.ko.source.name) && TL_GEN.ko.one.test('집') && !TL_GEN.ko.one.test('ㄱ'), 'tl-gen.mjs: dòng ko');
+  { const { fetchRetry } = await import('../target/tl-gen.mjs'); const waits = [], st = [429, 503, 200], go = codes => fetchRetry('u', { fetchFn: async () => { const s = codes.shift(); return { ok: s === 200, status: s, headers: new Map(s === 429 ? [['retry-after', '7']] : []), text: async () => 'x' }; }, wait: async ms => waits.push(ms), tries: 3 });
+    ok(await go(st) === 'x' && waits.join() === '7000,10000', 'fetchRetry: 429 theo Retry-After, 5xx giãn dần, rồi trả nội dung');
+    ok(await go([429, 429, 429]).then(() => false, e => /429/.test(e.message)) && await go([404]).then(() => false, e => /404/.test(e.message)), 'fetchRetry: hết lượt hoặc 404 → ném lỗi'); }
   { const { koCands } = await import('../target/tl-gen.mjs'); const c = await koCands(u => Promise.resolve(/wiktionary/.test(u) ? ': [[것]]\n: [[오다]] (자동사)\n: [[오다]]\n' : '오다 9\n먹었어요 5\n'));
     ok(TL_GEN.ko.cands === koCands && c.map(x => x.form).join() === '것,오다,먹었어요' && c[1].lemma === true && !c[2].lemma && c[2].rank === 3, 'koCands: 5800 từ cơ bản (mục từ, đứng trước) rồi FrequencyWords, bỏ trùng'); }
 }
