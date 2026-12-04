@@ -24,10 +24,10 @@ async function vimg(req, url, ext) {
   return new Response('Not found', { status: 404, headers: { 'Cache-Control': 'public, max-age=60', 'Access-Control-Allow-Origin': '*' } });
 }
 const TYPES = { avif: 'image/avif', webp: 'image/webp', png: 'image/png', jpg: 'image/jpeg', jpeg: 'image/jpeg', svg: 'image/svg+xml', mp4: 'video/mp4', json: 'application/json' };
-// /video/<bài>/<tên>-<băm>.(mp4|webp|vtt): bản web của short bản tin (scripts/video/web-rendition.mjs) – gốc = GitHub Release 'wv-<bài>' của repo web.
+// /video/<bài>/<tên>-<băm>.(mp4|webp|jpg|vtt): bản web của short bản tin (scripts/video/web-rendition.mjs) – gốc = GitHub Release 'wv-<bài>' của repo web.
 // Tên theo mã băm → immutable 1 năm; MP4 chuyển tiếp Range (tua), VTT cho <track crossorigin>.
 const VIDEO_ORIGIN = 'https://github.com/lexkiteapp/lexkiteapp.github.io/releases/download/wv-';
-const VTYPES = { mp4: 'video/mp4', webp: 'image/webp', vtt: 'text/vtt; charset=utf-8' };
+const VTYPES = { mp4: 'video/mp4', webp: 'image/webp', jpg: 'image/jpeg', vtt: 'text/vtt; charset=utf-8' };
 // R2 trước (binding BLOG_MEDIA, khoá video/<bài>/<tên> – top ~3.000 clip theo lượt xem, docs/VIDEO-STORAGE.md), không thấy → GitHub Release cũ.
 export function parseRange(h, size) {
   const m = /^bytes=(\d*)-(\d*)$/.exec(String(h || '').trim()); if (!m || (!m[1] && !m[2])) return null;
@@ -45,7 +45,7 @@ async function videoR2(req, env, m) {
   return new Response(req.method === 'HEAD' ? null : obj.body, { status: rg ? 206 : 200, headers: h });
 }
 async function video(req, url, env = {}) {
-  const m = url.pathname.match(/^\/video\/([a-z0-9_]{6,80})\/([a-z0-9_-]{1,40}-[0-9a-f]{8}\.(mp4|webp|vtt))$/);
+  const m = url.pathname.match(/^\/video\/([a-z0-9_]{6,80})\/([a-z0-9_-]{1,40}-[0-9a-f]{8}\.(mp4|webp|jpg|vtt))$/);
   if (!m || !['GET', 'HEAD'].includes(req.method)) return new Response('Not found', { status: 404 });
   if (env.BLOG_MEDIA) { try { const r2 = await videoR2(req, env, m); if (r2) return r2; } catch (e) { /* R2 lỗi → Release */ } }
   const range = m[3] === 'mp4' ? req.headers.get('Range') : null;
