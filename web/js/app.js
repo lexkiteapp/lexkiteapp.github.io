@@ -425,7 +425,7 @@ App.ptGx = {}; App.ptPx = {}; for (const l of 'en vi es pt fr de id th zh ja ko 
     toefl: 'css/exam.css',
     toeic: 'css/exam.css',
     u1home: ['css/st-v2-path.css', 'css/st-v2-today.css'] /* Home lần đầu chỉ Lộ trình + Hôm nay – chỉ nạp cùng gói u1home; màn khác tải theo màn (st/v2/runtime.js LZ) */,
-    ux1: ['css/st-home.css', 'css/st-v2-ux1-pre.css'] /* lõi: thanh tab/khung chung */,
+    ux1: ['css/st-v2-ux1-pre.css', 'css/st-home.css'] /* lõi: thanh tab/khung chung */,
     vhub: 'css/st-v2-vocab-hub.css',
     watch: 'css/watch.css',
     welcome: self.matchMedia && matchMedia('(min-width:1024px)').matches ? 'css/st-v2-welcome-desk.css' : 'css/st-v2-welcome.css',

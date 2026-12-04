@@ -187,7 +187,10 @@
   ":scope > main > section:nth-child(3) > aside": "d.extra"
  },
  "recolor": {
-  "text-[#879799]": "text-[#556B6D]",
+  "lt:text-[#879799]": "lt:text-[#556B6D]",
+  "lt:text-[#F2553B]": "lt:text-[#B03718]",
+  "lt:text-[#2BA39A]": "lt:text-[#0D6964]",
+  "lt:hover:text-[#2BA39A]": "lt:hover:text-[#0D6964]",
   "min-h-[42px]": "min-h-11"
  },
  "_contrast": "AA (4/12): chữ phụ #879799→#556B6D; vùng chạm 44 px."
