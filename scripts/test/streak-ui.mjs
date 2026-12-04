@@ -51,7 +51,7 @@ const storeData = {};
 window.Core = {
   todayKey: (d = new Date()) => d.toISOString().slice(0, 10),
   Stats: {
-    freezeInfo(g) { g = g || {}; return { left: +g.freezes || 0, max: 2, used: Object.keys(g.frozen || {}).sort().slice(-7), lastSave: g.freezeSaved || '' }; }, // giống web/js/core.js
+    freezeInfo(g) { g = g || {}; return { left: +g.freezes || 0, max: 2, used: Object.keys(g.frozen || {}).sort().slice(-7), lastSave: g.freezeSaved || '', savedN: +g.freezeSavedN || 1 }; }, // giống web/js/core.js
     streak(s) {
       return 5;
     },
@@ -100,7 +100,7 @@ console.log('✓ badgeHtml: tạo markup chuẩn a11y với aria-label và title
 // 4. Kiểm tra openExplainer
 StreakUI.openExplainer(sampleStats);
 assert.ok(lastModalHtml.includes('Đóng băng chuỗi 🧊'), 'Modal explainer có tiêu đề');
-assert.ok(lastModalHtml.includes('Tự động bảo vệ:'), 'Có phần giải thích tự động bảo vệ');
+assert.ok(lastModalHtml.includes('Tự động bảo vệ:') && lastModalHtml.includes('lỡ học 1–2 ngày'), 'Có phần giải thích tự động bảo vệ (lỡ 1–2 ngày, P1-11)');
 assert.ok(lastModalHtml.includes('2/2 lượt khả dụng'), 'Hiển thị đúng 2/2 lượt khả dụng');
 console.log('✓ openExplainer: mở hộp thoại giải thích đầy đủ cơ chế');
 
@@ -123,6 +123,10 @@ lastModalHtml = '';
 await StreakUI.checkSavedNotice(savedStats);
 await new Promise(r => setTimeout(r, 900));
 assert.equal(lastModalHtml, '', 'Không hiện lại modal lần 2 trong cùng ngày');
+lastModalHtml = ''; StreakUI.showSavedModal({ ...savedStats, freezeSavedN: 2 });
+assert.ok(lastModalHtml.includes('Bạn lỡ học 2 ngày') && lastModalHtml.includes('dùng 2 lượt đóng băng'), 'Tự đóng băng 2 ngày → màn cứu chuỗi nói đúng 2 ngày / 2 lượt (P1-11)');
+lastModalHtml = ''; StreakUI.showSavedModal(savedStats);
+assert.ok(lastModalHtml.includes('Hôm qua bạn lỡ học'), '1 ngày → câu "Hôm qua" như cũ');
 console.log('✓ checkSavedNotice: chỉ hiện 1 lần trong ngày và nhớ cờ qua Store');
 
 // Mục tiêu XP/ngày (5/10/15 phút ≈ 50/100/150 XP): app.js xpGoal + dòng XP ở Hôm nay, settings.js chọn
