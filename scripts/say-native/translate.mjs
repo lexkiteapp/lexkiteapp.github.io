@@ -58,6 +58,7 @@ for (const lang of (process.argv.includes('--lines-only') ? [] : want)) {
   empty += items.filter(x => !(M[x.k] && M[x.k][lang])).length;
   saveM();   // saved after every language
 }
+await runOpeners();
 await runLines();
 const sorted = Object.fromEntries(Object.keys(M).sort().map(k => [k, Object.fromEntries(LANGS.filter(l => M[k][l]).map(l => [l, M[k][l]]))]));
 fs.writeFileSync(F, JSON.stringify(sorted, null, 1) + '\n');
@@ -95,4 +96,28 @@ async function runLines() {   // after the meanings (every L1 row needs its mean
     fs.writeFileSync(LF, JSON.stringify(sortOut(LN), null, 1) + '\n');   // saved after every language
   }
   fs.writeFileSync(LF, JSON.stringify(Object.fromEntries(Object.keys(LN).sort().map(k => [k, Object.fromEntries(LANGS.filter(l => LN[k][l]).map(l => [l, LN[k][l]]))])), null, 1) + '\n');
+}
+
+async function runOpeners() {   // situation openers (openers.json): the hook + the spoken phrase in the page language, same file and 2-judge rule; vi is hand-written on the card
+  const O = JSON.parse(fs.readFileSync(ROOT + 'content/say-native/openers.json', 'utf8')).series.flatMap(s => s.items);
+  const lines = O.flatMap(it => [{ k: `open:${it.key}|hook`, w: it.when, pos: 'sentence', def: `A short situation line before learning the phrase "${it.say}"`, ex: it.say },
+    { k: `open:${it.key}|say`, w: it.say, pos: 'sentence', def: `What a person says in this situation: ${it.when} Meaning: ${it.mean}`, ex: it.say }]);
+  for (const lang of want) {
+    if (late()) break;
+    for (let round = 0; round < 3 && !late(); round++) {
+      const todo = lines.filter(x => !(LN[x.k] && LN[x.k][lang])); if (!todo.length) break;
+      for (let i = 0; i < todo.length; i += 10) {
+        const part = todo.slice(i, i + 10).map(x => withAvoid(x, lang)), g = await AI.gen({ mode: 'translate', lang, items: part }); if (!g || !g.out) continue;
+        const cand = part.filter(x => typeof g.out[x.k] === 'string' && g.out[x.k].trim()).map(x => ({ ...unAvoid(x), tr: g.out[x.k].trim().replace(/\\(["'])/g, '$1') })); if (!cand.length) continue;
+        const { a, b } = await AI.judgePair({ mode: 'judge', lang, items: cand });
+        for (const x of cand) {
+          const ok = score(a, x.k) >= 4 && score(b, x.k) >= 4 && (!x.tr.includes(';') || x.w.includes(';'));
+          if (ok) { (LN[x.k] = LN[x.k] || {})[lang] = x.tr; kept++; } else (REJ[lang + '|' + x.k] = REJ[lang + '|' + x.k] || []).push(x.tr);
+          console.log(`openers ${lang} ${ok ? '✓' : '✗'} ${x.w} → ${x.tr}  [${a && a.model}:${score(a, x.k)} ${b && b.model}:${score(b, x.k)}]`);
+        }
+      }
+    }
+    empty += lines.filter(x => !(LN[x.k] && LN[x.k][lang])).length;
+    fs.writeFileSync(LF, JSON.stringify(sortOut(LN), null, 1) + '\n');
+  }
 }
