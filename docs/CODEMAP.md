@@ -10,11 +10,11 @@ Tra json: `node -e "const g=require('./docs/codemap.json');console.log(g.nodes['
 - `extension/` (2731 file): Add-on Chrome/Edge (background/content/popup/newtab). extension/app là BẢN SAO dựng từ web/ (scripts/build-extension.sh) – KHÔNG sửa tay, bị bỏ khỏi map
 - `functions/` (123 file): Cloudflare Pages Functions = backend /api/* (file _*.js là helper dùng chung)
 - `workers/` (19 file): Cloudflare Workers riêng: audio, dict, gemini (AI), mail, media; workers/lib dùng chung
-- `scripts/` (1831 file): Công cụ build/gen/ops (mjs); scripts/test = chuỗi `npm test`; thư mục con theo mảng (video, lexicon, dict, ops, jobs, ci, social, seo…)
+- `scripts/` (1832 file): Công cụ build/gen/ops (mjs); scripts/test = chuỗi `npm test`; thư mục con theo mảng (video, lexicon, dict, ops, jobs, ci, social, seo…)
 - `.github/workflows/` (277 file): CI/CD + việc nền theo lịch (xem mục Workflows)
 - `infra/` (18 file): Sổ hạ tầng JSON: resources, jobs (nguồn của docs/JOBS.md), media-repos, schema.lock
 - `brand/` (1898 file): tokens.json (màu), logo, stitch/ (ref + DTCG), library/ (kho cảnh/clip video)
-- `content/` (9677 file): Nội dung nguồn: blog, authority, dict, confidence, explain, brand (dữ liệu lớn – bỏ khỏi map)
+- `content/` (9678 file): Nội dung nguồn: blog, authority, dict, confidence, explain, brand (dữ liệu lớn – bỏ khỏi map)
 - `mobile/` (219 file): Capacitor iOS/Android (ios/ android/ bỏ khỏi map)
 - `store/` (47 file): Hồ sơ listing Chrome/Edge/Apple/Play
 - `docs/` (304 file): Luật + tài liệu chủ đề (README.md → INDEX.md); cũ: docs/archive
@@ -136,8 +136,8 @@ Tra: `node -e "const g=require('./docs/codemap.json');console.log(g.tests.filter
 - `scripts/target/` drill-lib.mjs: D,levelsOf,GX_LANGS,TLP,build… →conj-fr.mjs,conj-ja.mjs,conjugate.mjs ←3 (corpus-tl.mjs,drill-pack.mjs,path-lib.mjs) · tl-gen.mjs: csvRows,jlptCands,koCands,TL_GEN →- ←6 (grammar-map-check.mjs,calls-check.mjs,conj-check.mjs)
 - `scripts/video/` lib.mjs: tokens,norm,evenTiming,matchWords,layoutLines… →_install_links.js ←4 (motion.mjs,render.mjs,template.mjs)
 - `scripts/vocab-img/` gen.mjs: slug,NEURONS_PER_IMG,PROVIDERS,Safety,MODELS… →cf-paid-deny.mjs,cf-direct.mjs,strict.mjs ←4 (judge.mjs,photo.mjs,scene-gen.mjs) · strict.mjs: fnv,STRICT_V,COLORS,SHAPES,ICONIC… →style.mjs ←8 (cards.mjs,gen.mjs,icons.mjs) · style.mjs: STYLE,PEOPLE,fnv,promptFor,altFor… →- ←12 (cards.mjs,concept.mjs,gen.mjs)
-- `scripts/word-audio/` kokoro.mjs: SR,DTYPE,loadKokoro,clip,trim… →- ←8 (render.mjs,gen-word-audio.mjs,render-tl.mjs)
-- `web/` sw.js →ads.js,app.js,assist.js ←1 (world-scorecard.mjs)
+- `scripts/word-audio/` kokoro.mjs: SR,DTYPE,writeWav,loadKokoro,clip… →- ←8 (render.mjs,gen-word-audio.mjs,render-tl.mjs)
+- `web/` sw.js →ads.js,app.js,audio.js ←1 (world-scorecard.mjs)
 - `web/cpack/es-app/` day-ui.js: esDayMark,tlday,esday,frday,ptday →dy-ar.js,dy-de.js,dy-en.js ←1 (bundles.js)
 - `web/cpack/mediation/` index.js →m01.js,m02.js,m03.js ←1 (bundles.js)
 - `web/js/` admin-chart.js: AdminChart →- ←6 (admin.html,admin-ads.js,admin-growth.js) · admin-sync.js: AdminSync →- ←6 (admin-accounts.js,admin-clips.js,admin-drive.js) · admin.js: AdminSk,AdminUI →admin-accounts.js,admin-ads.js,admin-backlinks.js ←11 (admin.html,admin-backlinks.js,admin-dist.js) · bundles.js →calls-lot3.js,calls-lot4.js,t1.js ←5 (shards.mjs,bundles.mjs,fmt-registry.mjs) · core.js →app.js ←9 (content-pack.mjs,gen-lesson.mjs,gen-sync.mjs) · game.js →app.js ←5 (game-rules.mjs,route-skel.mjs,web-ref.mjs) · grammar.js: grammar →ar.js,de.js,es.js ←4 (build-icons.mjs,seo-data.mjs,gen-learn.mjs) · roleplay.js: RP,rp,rpTry,roleplay →app.js,sync.js ←5 (client.mjs,gen-speak.mjs,bundles.js) · speaking.js: SPEAK_MORE,speakBank,speakMerge,cleanup,speaking →app.js ←6 (build-samples-en.mjs,build-samples.mjs,seo-data.mjs) · task1.js: TASK1_MORE,task1,cleanup →app.js,assist.js ←5 (build-samples-en.mjs,seo-data.mjs,gen-vocab.mjs) · ui.js →app.js,human.js ←9 (ipa-audit.mjs,gen-audio.mjs,gen-call.mjs) · ux1.js: Ux1,teacherImg,navOf,crumb,afterRoute… →app.js,league.js,common.js ←7 (build-stitch-css.mjs,app.js,bundles.js) · write.js: WRITE_MORE,WRITE_PROMPTS,cleanup,write →app.js,assist.js ←6 (build-samples-en.mjs,build-samples.mjs,seo-data.mjs)

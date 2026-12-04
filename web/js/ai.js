@@ -212,7 +212,7 @@ Criteria to use: ${kind === 'task1' ? 'Task Achievement, Coherence and Cohesion,
     const basicHits = Object.keys(BASIC).filter(b => (lc.match(new RegExp('[^a-z]' + b + '[^a-z]', 'g')) || []).length);
     const basicCount = basicHits.reduce((a, b) => a + (lc.match(new RegExp('[^a-z]' + b + '[^a-z]', 'g')) || []).length, 0);
     const complex = sents.filter(x => x.match(COMPLEX)).length / Math.max(1, sents.length), avgLen = n / Math.max(1, sents.length);
-    let errs = []; try { if (window.Assist && Assist.check) errs = (await Assist.check(text)).filter(m => m.type !== 'style').slice(0, 12); } catch (e) { /* không có mạng → bỏ qua */ }
+    let errs = []; try { if (!window.Assist && window.App && App.need) await App.need('assist'); if (window.Assist && Assist.check) errs = (await Assist.check(text)).filter(m => m.type !== 'style').slice(0, 12); } catch (e) { /* không có mạng → bỏ qua */ }
     const errRate = errs.length / Math.max(1, n) * 100;
     const min = kind === 'task1' || kind === 'letter' ? 150 : kind === 'speaking' ? 0 : 250;
     const t1 = kind === 'task1', sp = kind === 'speaking';

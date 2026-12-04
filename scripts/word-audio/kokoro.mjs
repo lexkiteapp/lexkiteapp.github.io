@@ -5,6 +5,7 @@ import fs from 'node:fs';
 export const SR = 24000;
 // fp32 (lab 25/10: đạt nhiều hơn q8 và tạo nhanh hơn trên CPU CI). Khóa |s3 gắn với lựa chọn này – đổi thì đổi hậu tố WAV.
 export const DTYPE = process.env.KOKORO_DTYPE || 'fp32';
+export const writeWav = (f, pcm) => { const b = Buffer.alloc(44 + pcm.length * 2); b.write('RIFF', 0); b.writeUInt32LE(36 + pcm.length * 2, 4); b.write('WAVEfmt ', 8); b.writeUInt32LE(16, 16); b.writeUInt16LE(1, 20); b.writeUInt16LE(1, 22); b.writeUInt32LE(SR, 24); b.writeUInt32LE(SR * 2, 28); b.writeUInt16LE(2, 32); b.writeUInt16LE(16, 34); b.write('data', 36); b.writeUInt32LE(pcm.length * 2, 40); for (let i = 0; i < pcm.length; i++) b.writeInt16LE(Math.max(-32768, Math.min(32767, Math.round(pcm[i] * 32767))), 44 + i * 2); fs.writeFileSync(f, b); };
 export async function loadKokoro(require) {
   const { KokoroTTS } = require('kokoro-js'), { Tensor } = require('@huggingface/transformers');
   let tts = null;
@@ -23,7 +24,7 @@ export async function loadKokoro(require) {
     k.outNames = Object.keys(out).join(',');
     return { pcm: Float32Array.from(out.waveform.data), dur: out.durations ? Array.from(out.durations.data, Number) : null };
   };
-  k.wav = (f, pcm) => { const b = Buffer.alloc(44 + pcm.length * 2); b.write('RIFF', 0); b.writeUInt32LE(36 + pcm.length * 2, 4); b.write('WAVEfmt ', 8); b.writeUInt32LE(16, 16); b.writeUInt16LE(1, 20); b.writeUInt16LE(1, 22); b.writeUInt32LE(SR, 24); b.writeUInt32LE(SR * 2, 28); b.writeUInt16LE(2, 32); b.writeUInt16LE(16, 34); b.write('data', 36); b.writeUInt32LE(pcm.length * 2, 40); for (let i = 0; i < pcm.length; i++) b.writeInt16LE(Math.max(-32768, Math.min(32767, Math.round(pcm[i] * 32767))), 44 + i * 2); fs.writeFileSync(f, b); };
+  k.wav = writeWav;
   return k;
 }
 // Khung 10 ms → dB so với đỉnh

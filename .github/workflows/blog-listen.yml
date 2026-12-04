@@ -1,29 +1,29 @@
 # 🎧 "Nghe bài viết" (blog) – dựng tiếng Kokoro trên CI (không chạy trên máy cá nhân), phát hành, rồi kiểm trên 3 máy thật của Playwright.
 # Đặc tả: docs/specs/blog-listen.md. MỌI bài đã đăng (publishAt ≤ giờ chạy); bài hẹn giờ tự dựng ở lượt cron sau khi đăng.
 #  plan:    build blog → bài chưa có tiếng / chữ đã đổi (băm) → chia ≤8 shard, luôn chừa ≥16 runner cho PR (scripts/blog-listen/plan.mjs)
-#  render:  Kokoro-82M (Apache-2.0, một giọng) từng câu → một tệp .m4a/bài → tải ngay lên Release "listen-<lang>[-n]" (0 byte trong site)
+#  render:  Kokoro-82M (en) / VieNeu v3 Turbo (vi), Apache-2.0, một giọng, từng câu → một tệp .m4a/bài → tải ngay lên Release "listen-<lang>[-n]" (0 byte trong site)
 #  publish: mốc câu content/blog/listen/<lang>/<slug>.json → main (scripts/ci/push-main.sh); còn bài → tự gọi lượt kế
 #  e2e:     build lại blog CÓ nút nghe → WebKit desktop, iPhone 13, Pixel 7 phát tệp thật từ Release: có tiếng, tua 60 %, phát đầu < 1,5 s, 0 lỗi console.
 name: Nghe bài viết (blog)
 on:
   workflow_dispatch:
     inputs:
-      lang: { description: 'ngôn ngữ (en)', default: 'en' }
+      lang: { description: 'hàng đợi ngôn ngữ, vd en hoặc en,vi; trống = mọi ngôn ngữ có giọng', default: '' }
       slugs: { description: 'slug cách nhau dấu phẩy; trống = mọi bài cần dựng', default: '' }
   push:
     branches: [main]
-    paths: ['scripts/blog-listen/**', '.github/workflows/blog-listen.yml', 'content/blog/en/*.md']
+    paths: ['scripts/blog-listen/**', '.github/workflows/blog-listen.yml', 'content/blog/en/*.md', 'content/blog/vi/*.md']
   schedule:
     - cron: '23 */6 * * *'   # bài hẹn giờ vừa đăng; không còn gì → chỉ job plan (~2 phút)
 permissions: { contents: read }
-concurrency: { group: "blog-listen-${{ inputs.lang || 'en' }}", cancel-in-progress: false }
-env: { LANG_: "${{ inputs.lang || 'en' }}", SLUGS: "${{ inputs.slugs || '' }}" }
+concurrency: { group: blog-listen, cancel-in-progress: false }   # một lượt một lúc: hai lượt song song sẽ dựng trùng cùng bài
+env: { QUEUE: "${{ inputs.lang || '' }}", SLUGS: "${{ inputs.slugs || '' }}" }
 jobs:
   plan:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions: { contents: write, actions: read }   # contents: tạo Release trước khi các shard tải lên
-    outputs: { shards: "${{ steps.p.outputs.shards }}", release: "${{ steps.p.outputs.release }}", todo: "${{ steps.p.outputs.todo }}" }
+    outputs: { lang: "${{ steps.p.outputs.lang }}", rest: "${{ steps.p.outputs.rest }}", shards: "${{ steps.p.outputs.shards }}", release: "${{ steps.p.outputs.release }}", todo: "${{ steps.p.outputs.todo }}" }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -32,17 +32,18 @@ jobs:
         timeout-minutes: 6
       - name: Build blog (đọc đúng chữ của trang)
         run: |
-          [[ "$LANG_" =~ ^[a-z]{2}$ ]] && [[ "$SLUGS" =~ ^[a-z0-9,-]*$ ]] || { echo "::error::lang/slugs không hợp lệ"; exit 2; }
+          [[ "$QUEUE" =~ ^[a-z,]*$ ]] && [[ "$SLUGS" =~ ^[a-z0-9,-]*$ ]] || { echo "::error::lang/slugs không hợp lệ"; exit 2; }
           BLOG_OUT=.blog-dist node scripts/build-blog.mjs
       - id: p
         env: { GH_TOKEN: '${{ github.token }}', GITHUB_TOKEN: '${{ github.token }}' }
-        run: BLOG_OUT=.blog-dist node scripts/blog-listen/plan.mjs "$LANG_" "$SLUGS"
+        run: BLOG_OUT=.blog-dist node scripts/blog-listen/plan.mjs "$QUEUE" "$SLUGS"
   render:
     needs: plan
     if: needs.plan.outputs.shards != '[]'
     runs-on: ubuntu-latest
     timeout-minutes: 180
     permissions: { contents: write }
+    env: { LANG_: '${{ needs.plan.outputs.lang }}' }
     strategy:
       fail-fast: false
       matrix: { include: "${{ fromJSON(needs.plan.outputs.shards) }}" }
@@ -51,10 +52,21 @@ jobs:
       - uses: ./.github/actions/setup-ffmpeg
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
+      - uses: actions/setup-python@v5
+        if: needs.plan.outputs.lang == 'vi'
+        with: { python-version: '3.12' }
+      - name: Cài VieNeu (v3 Turbo, ONNX/CPU)
+        if: needs.plan.outputs.lang == 'vi'
+        timeout-minutes: 10
+        run: pip install --retries 5 vieneu==3.8.6
+      - name: Đệm mô hình VieNeu
+        if: needs.plan.outputs.lang == 'vi'
+        uses: actions/cache@v4
+        with: { path: ~/.cache/huggingface, key: vieneu-3.8.6-v3turbo }
       - name: Cài kokoro-js + jsdom
         timeout-minutes: 10
         run: |
-          bash scripts/ci/npm-retry.sh i --no-save --no-audit --no-fund --prefix /tmp/kk kokoro-js@1
+          bash scripts/ci/npm-retry.sh i --no-save --no-audit --no-fund --prefix /tmp/kk kokoro-js@1   # render.mjs nạp kokoro.mjs; vi không tải mô hình Kokoro
           bash scripts/ci/npm-retry.sh i --no-save --no-audit --no-fund jsdom@25.0.1
       - name: Đệm mô hình Kokoro (fp32 ~330 MB)
         uses: actions/cache@v4
@@ -73,6 +85,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     permissions: { contents: write, actions: write }
+    env: { LANG_: '${{ needs.plan.outputs.lang }}', REST: '${{ needs.plan.outputs.rest }}' }
     steps:
       - uses: actions/checkout@v4   # khoá deploy: ruleset main chặn GITHUB_TOKEN đẩy (scripts/test/bot-push-key.mjs)
         with: { ssh-key: '${{ secrets.BOT_DEPLOY_KEY }}' }
@@ -84,14 +97,15 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           bash scripts/ci/push-main.sh "Nghe bài viết: mốc câu $LANG_ (run ${{ github.run_id }})" content/blog/listen
-      - name: Còn bài → gọi lượt kế (chỉ khi mọi shard xanh – không lặp vô hạn khi lỗi)
+      - name: Còn bài / còn ngôn ngữ → gọi lượt kế (chỉ khi mọi shard xanh – không lặp vô hạn khi lỗi)
         if: needs.render.result == 'success' && inputs.slugs == ''
         env: { GH_TOKEN: '${{ github.token }}', GITHUB_TOKEN: '${{ github.token }}', TODO: '${{ needs.plan.outputs.todo }}', SHARDS: '${{ needs.plan.outputs.shards }}' }
         run: |
           done_n=$(node -e 'console.log(JSON.parse(process.env.SHARDS).reduce((s,x)=>s+x.slugs.split(",").length,0))')
-          if [ "$TODO" -gt "$done_n" ]; then bash scripts/ci/gh-retry.sh gh workflow run blog-listen.yml -f lang="$LANG_"; else echo "hết bài"; fi
+          if [ "$TODO" -gt "$done_n" ]; then next="$LANG_${REST:+,$REST}"; else next="$REST"; fi
+          if [ -n "$next" ]; then bash scripts/ci/gh-retry.sh gh workflow run blog-listen.yml -f lang="$next"; else echo "hết bài"; fi
   e2e:
-    needs: publish
+    needs: [plan, publish]
     if: ${{ !cancelled() && needs.publish.result == 'success' }}
     runs-on: ${{ vars.PW_RUNNER || 'ubuntu-24.04' }}
     timeout-minutes: 25
@@ -111,7 +125,7 @@ jobs:
         run: |
           BLOG_OUT=.blog-dist node scripts/build-blog.mjs
           mkdir -p .site && cp -R web/. .site/ && cp -R .blog-dist/. .site/
-          node scripts/test/blog-listen-e2e.mjs .site
+          node scripts/test/blog-listen-e2e.mjs .site '' ${{ needs.plan.outputs.lang }}
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: blog-listen-e2e, path: out/blog-listen-e2e, retention-days: 14 }
