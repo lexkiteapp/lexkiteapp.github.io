@@ -6,7 +6,7 @@
 import fs from 'node:fs';
 import { readJSON, TL_RULES } from './lib.mjs';
 
-export const D = 'content/exams/ja/', LV = ['N5', 'N4', 'N3', 'N2', 'N1'], N = 2, CLOZE = 10, LISTEN = 6;
+export const D = 'content/exams/ja/', LV = ['N5', 'N4', 'N3', 'N2', 'N1'], N = 4, CLOZE = 10, LISTEN = 6;
 const CAP = { N5: [24, 2], N4: [32, 3], N3: [40, 4], N2: [48, 4], N1: [60, 4] }; // [độ dài tối đa, số chữ Hán khác nhau tối thiểu để giữ cấp]
 const JL = { 5: 'N5', 4: 'N4', 3: 'N3', 2: 'N2', 1: 'N1' };
 const BAN = /(死|殺|セックス|性的|戦争|宗教|神|イエス|仏|警察|政治|大統領|癌|がん|自殺|麻薬|暴力|強姦|テロ|爆弾|銃|人種|差別|貴様|野郎|おまえ|お前|馬鹿|バカ|阿呆|アホ|クソ|くそ|糞|畜生|ちくしょう|トム|メアリー|ジョン|ボブ|ケン|ジム|[A-Za-z0-9０-９@:/"“”「」『』()（）])/;
@@ -23,7 +23,7 @@ export function deck() {
   return words;
 }
 
-export function build(tsv) {
+export function build(tsv, prev = {}) { // prev: nguồn đã commit – giữ nguyên câu cũ (đề 1, 2 không đổi), chỉ nối thêm
   const words = deck(), kj = new Map(); // chữ Hán → cấp dễ nhất (số JLPT lớn = dễ)
   for (const w of words) for (const c of new Set(w.word.match(KANJI) || [])) kj.set(c, Math.max(kj.get(c) || 0, w.jlpt));
   const rows = tsv.split('\n').map(l => l.split('\t')).filter(r => r[1] === 'jpn' && r[2] && r[3] && r[3] !== '\\N');
@@ -42,8 +42,11 @@ export function build(tsv) {
   const byWord = new Map(words.map(w => [w.word, w]));
   const out = {}, used = new Map(), kset = w => new Set(w.match(KANJI) || []);
   for (const lv of LV) {
-    const clz = [], lis = [], tgt = Number(Object.keys(JL).find(k => JL[k] === lv));
+    const old = prev[lv]?.items || [], clz = old.filter(i => i.k === 'c'), lis = old.filter(i => i.k === 'l'), seen = new Set(old.map(i => i.id)), tgt = Number(Object.keys(JL).find(k => JL[k] === lv));
+    for (const i of clz) for (const d of i.o) if (d !== i.a) used.set(d, (used.get(d) || 0) + 1);
     for (const x of byLv[lv]) {
+      if (clz.length >= N * CLOZE && lis.length >= N * LISTEN) break;
+      if (seen.has(x.id)) continue;
       if (clz.length < N * CLOZE) {
         const hits = [...new Set(words.filter(w => usable(w) && w.jlpt >= tgt && /[一-鿿]/.test(w.word) && w.word.length <= 4).map(w => w.word))].filter(w => x.s.includes(w) && x.s.split(w).length === 2);
         const a = hits.sort((p, q) => q.length - p.length)[0];
@@ -101,7 +104,8 @@ export function check() {
 if ((process.argv[1] || '').endsWith('exam-ja.mjs')) {
   if (process.argv.includes('--check')) { const e = check(); if (e.length) { console.error('✗ exam-ja:\n- ' + e.join('\n- ')); process.exit(1); } console.log('✓ exam-ja: nguồn N5–N1 đủ, ghi công khớp'); }
   else if (process.env.TATOEBA) {
-    const o = build(fs.readFileSync(process.env.TATOEBA, 'utf8')); fs.mkdirSync(D + 'src', { recursive: true });
+    const prev = Object.fromEntries(LV.filter(l => fs.existsSync(SRC(l))).map(l => [l, readJSON(SRC(l))]));
+    const o = build(fs.readFileSync(process.env.TATOEBA, 'utf8'), prev); fs.mkdirSync(D + 'src', { recursive: true });
     for (const lv of LV) { fs.writeFileSync(SRC(lv), JSON.stringify(o[lv], null, 1) + '\n'); console.log(lv, o[lv].items.filter(i => i.k === 'c').length, 'điền từ', o[lv].items.filter(i => i.k === 'l').length, 'nghe'); }
     fs.writeFileSync(D + 'CREDITS.md', credits(o));
   }

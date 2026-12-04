@@ -50,7 +50,7 @@ export const EXT = {
     pack: (spec, lv) => ({ sp: spec.pt[lv], rl: spec.rule }),
     credit: 'Câu tiếng Bồ Đào Nha (pt-BR)', head: '# Ghi công câu Tatoeba (đề luyện định dạng Celpe-Bras, W5 tiếng Bồ Đào Nha)' },
   // ja (japanese-exam-w5.md): nguồn N5–N1 dựng bằng scripts/target/exam-ja.mjs (không có khoảng trắng → không dùng build() của bảng này); kiểm bằng exam-ja.mjs --check; ở đây chỉ đóng gói x-N<k>.js + x-ui-<ngôn ngữ>.js
-  ja: { iso3: 'jpn', D: 'content/exams/ja/', G: 'JAX', LV: ['N5', 'N4', 'N3', 'N2', 'N1'], title: 'JLPT', lang: 'tiếng Nhật', check: 'exam-ja.mjs --check',
+  ja: { n: 4, iso3: 'jpn', D: 'content/exams/ja/', G: 'JAX', LV: ['N5', 'N4', 'N3', 'N2', 'N1'], title: 'JLPT', lang: 'tiếng Nhật', check: 'exam-ja.mjs --check',
     pack: (spec, lv) => ({ sp: spec.jlpt[lv], rl: spec.rule }), credit: 'Câu tiếng Nhật', head: '# Ghi công câu Tatoeba (đề luyện theo định dạng JLPT, W5 tiếng Nhật)' },
 };
 export const SRC = (lv, tl = 'es') => `${EXT[tl].D}src/tatoeba-${lv}.json`;
@@ -118,7 +118,7 @@ export function buildExam(tl = 'es') {
   const T = EXT[tl], D = T.D, G = T.G, spec = readJSON(D + 'spec.json'), tasks = readJSON(D + 'tasks.json'), ui = readJSON(D + 'ui.json'), files = {}, levels = {};
   for (const lv of hasSrc(tl)) {
     const src = readJSON(SRC(lv, tl)), cz = src.items.filter(i => i.k === 'c'), ls = src.items.filter(i => i.k === 'l'), exams = [];
-    for (let e = 0; e < EX_N; e++) exams.push({
+    for (let e = 0; e < (T.n || EX_N); e++) exams.push({
       c: cz.slice(e * EX_CLOZE, (e + 1) * EX_CLOZE).map(i => [i.s, i.a, i.o, i.id, i.au]),
       l: ls.slice(e * EX_LISTEN, (e + 1) * EX_LISTEN).map(i => [i.s, i.id, i.au]),
       w: tasks[lv].w[e], s: tasks[lv].s[e],
