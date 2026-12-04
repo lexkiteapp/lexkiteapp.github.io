@@ -655,7 +655,7 @@
 "Máy này đang có dữ liệu học của tài khoản khác.\n\nOK = gộp dữ liệu trên máy vào tài khoản này\nHủy = chỉ dùng dữ liệu của tài khoản này":"Dieses Gerät verfügt über Studiendaten von einem anderen Konto.  OK = die Daten dieses Geräts in diesem Konto zusammenführen. Abbrechen = nur die Daten dieses Kontos verwenden",
 "Máy thu được giọng bạn nhưng dịch vụ nhận dạng của trình duyệt không trả lời – bấm micro lần nữa để dùng nhận dạng trên máy.":"Wir haben Ihre Stimme aufgenommen, aber der Spracherkennungsdienst des Browsers hat nicht geantwortet – tippen Sie erneut auf das Mikrofon, um die Erkennung auf dem Gerät zu nutzen.",
 "Mình làm đúng":"Ich habe es richtig verstanden",
-"Mình đang để mặc định: mục tiêu {t} · {m} phút/ngày. Chỉnh trong 20 giây, hoặc để sau – lúc nào cũng đổi được ở Cài đặt.":"Wir haben Standardwerte gewählt: Ziel {t} · {m} Min./Tag. Passe sie in 20 Sekunden an oder später – in den Einstellungen jederzeit änderbar.",
+"Mình đang để mặc định: mục tiêu {t} · {m} phút/ngày. Chỉnh trong 20 giây, hoặc để sau – lúc nào cũng đổi được ở Cài đặt.":"Wir haben Standardwerte gewählt: Ziel {t} · {m} Min./Tag. Passen Sie sie in 20 Sekunden an oder später – in den Einstellungen jederzeit änderbar.",
 "Mình đã biết từ này":"Ich kenne dieses Wort bereits",
 "Mô hình":"Modell",
 "Mô tả số liệu, có bài mẫu":"Daten beschreiben – mit Musterantworten",
