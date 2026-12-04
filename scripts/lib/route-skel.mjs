@@ -52,9 +52,9 @@ const rfile = l => `/* SINH TỰ ĐỘNG bởi scripts/lib/route-skel.mjs – KH
   + `(function(){${RUN}function go(){var v=document.getElementById("view");if(!v||go.d)return;if(document.documentElement.classList.contains("lk-fo")&&!v.firstChild&&document.readyState==="loading"){var o=new MutationObserver(function(){if(v.firstChild){o.disconnect();go()}});o.observe(v,{childList:true});document.addEventListener("DOMContentLoaded",go);return}go.d=1;${NEW}var f=document.fonts,ok=function(){var p=v.querySelector(".lk-ph"),h=${JSON.stringify(reviewHtml(l))};if(p)p.outerHTML=h;else if(!v.firstChild)v.innerHTML=h;else return off();done()};if(f&&f.load)Promise.race([Promise.all([f.load('400 15px "Be Vietnam Pro"'),f.load('800 15px "Be Vietnam Pro"')]),new Promise(function(r){setTimeout(r,1200)})]).then(ok,ok);else ok()}at(go)})();\n`;
 
 // CSS của màn Tôi: cùng tệp app nạp (BCSS ux1 trong app.js + ST2 css('me')); 'me.css' tách chữ để build-hash KHÔNG đổi sang /h/ (runtime.js ghép động → app nạp tên gốc, dùng lại bộ đệm)
-const ME_CSS = ['css/st-home.css', 'css/st-v2-ux1-pre.css'];
+const ME_CSS = ['css/st-v2-ux1-pre.css', 'css/st-home.css'];
 const app = rd('web/js/app.js');
-if (!app.includes("ux1: ['css/st-home.css', 'css/st-v2-ux1-pre.css']")) { console.error('✗ route-skel: BCSS ux1 (app.js) đổi – cập nhật ME_CSS'); process.exit(1); }
+if (!app.includes("ux1: ['css/st-v2-ux1-pre.css', 'css/st-home.css']")) { console.error('✗ route-skel: BCSS ux1 (app.js) đổi – cập nhật ME_CSS'); process.exit(1); }
 const mfile = (l, r) => `/* SINH TỰ ĐỘNG bởi scripts/lib/route-skel.mjs – KHÔNG sửa tay. Khung #/me (${l}) người mới, Stitch v2: HTML dựng bằng Ux1Me.build + ST2.mount (vm); routes.me thay cả #view. */\n`
   + `(function(){${RUN}${NEW}var L=location;if(!(/[?&]ux1=1\\b/.test(L.search+L.hash)||sessionStorage.getItem('lk.ux1.pv')==='1'||s.getItem('lk.ux1')==='1'||s.getItem('lk.ux1c')==='1'||(s.getItem('lk.cfg')==null&&s.getItem('lk.ux1')!=='0')))return off();document.write(${JSON.stringify(ME_CSS.map(h => `<link rel="stylesheet" href="${h}">`).join(''))}+'<link rel="stylesheet" href="css/st-v2-'+'me.css">');`
   + `function paint(){var v=document.getElementById("view");if(!v||v.firstChild)return off();var c=document.createElement("style");c.textContent=${JSON.stringify(r.css)};document.head.appendChild(c);`

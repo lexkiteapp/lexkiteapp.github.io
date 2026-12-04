@@ -143,5 +143,12 @@
     }
    }
   }
- ]
+ ],
+ "addClass": {
+  ":scope > main > div:nth-child(3) > button": "px-4 py-2 !h-auto min-h-12 text-center"
+ },
+ "recolor": {
+  "tactile-coral-btn": "tactile-coral-btn bg-[#C8432B] shadow-[0_4px_0_#8F2A17]"
+ },
+ "_contrast": "AA (4/12): CTA chữ trắng có nền san hô #C8432B (class <style> của mẫu không vào app → trước đây không có nền)."
 }

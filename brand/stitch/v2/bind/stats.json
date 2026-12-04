@@ -1,4 +1,7 @@
 {
+ "swap": {
+  "overflow-x-hidden": "overflow-x-clip"
+ },
  "_doc": "Tiến độ & huy hiệu (#/stats, cờ ux1) – d do web/js/ux1-stats.js dựng từ dữ liệu thật (state.game / state.stats / state.cards, Game.levelOf/questsFor/BADGES, SRS, Golden). Giữ đủ ý 2 lớp routes.stats cũ (app.js): tiêu đề, [data-share] Khoe thành tích (nút 'Show off'), ảnh/chữ đầu avatar, Cấp n · danh hiệu, thanh XP (into/need XP tới cấp n+1), Tổng XP (chỗ 'Estimated'), 🔥 chuỗi ngày + 🧊×n đóng băng [data-streak-freeze] (chip 'Lexicon Elite'), mô tả cũ 'Theo dõi hành trình…' = lời thầy Carlos ở vùng giáo viên (Carlos encourage qua Chars thay chỗ giữ người Stitch), #quests Nhiệm vụ hôm nay (3 nhiệm vụ thật, tiến độ, +XP, ?s=quests cuộn tới), #goldenCard Thời điểm vàng (3 trạng thái cũ: đang vàng → Ôn n từ / sắp tới → còn h giờ m phút / chưa có lịch → Học n từ mới hoặc Chọn bộ từ + Thời điểm vàng là gì?; vẽ lại 30 giây/lần), Cấp độ nhớ 5 cấp (SRS.level5, mỗi cấp → #/practice/learn?src=level:n, Vì sao? → #/method, số từ chưa học) vào khuôn 'Memory Levels', #weekCard Tuần này so với cả tuần trước (Từ mới/Lượt ôn/Bài luyện/Ngày học ▲▼; ẩn khi 2 tuần đều 0 XP như cũ) vào khuôn 'Your Week vs Last Week', 4 ô tổng (Lượt ôn/Bài luyện tập/Từ phát âm đúng/Bài đọc), Lịch học 6 tháng (26 tuần × 7 ngày, ô theo mức hoạt động + ngày đóng băng 🧊, nhãn tháng thật, chú thích Ít/Nhiều/Đóng băng – ô co giãn auto-cols-fr để đủ 26 cột), Lượt ôn 14 ngày qua + Dự báo thẻ đến hạn 14 ngày (cột thật, title/aria ngày: số), Mức độ ghi nhớ (vòng 4 phần SRS.mastery + chú thích, giữa = tổng số từ), Huy hiệu thật Game.BADGES (đã mở/tổng, %, đã mở trước, 9 đầu + 'Xem cả n huy hiệu'). Ẩn (không có tính năng thật – A/B chủ): chip 'TOP 5%', 4 dòng phụ dưới ô tổng ('Cards flipped', 'Sprints finished', '88% Native cadence', 'Editorial passages'). Màu chữ nhỏ đạt AA: xem _contrast. Đầu trang: dùng đầu trang riêng của mẫu (quay lại #/me, tiêu đề, Khoe) – ux1-stats.js gỡ đầu trang shell cố định đang che nó. Thanh tab dưới = shell (tab Tôi).",
  "_contrast": "Chữ nhỏ san hô #F2553B (bản sáng) → #B53A22, bản tối → #FF7B54; teal #2BA39A chữ nhỏ bản sáng → #1F7A75; vàng #CFA130 → #8A5A00; xanh lá #2FBF71 chữ nhỏ bản sáng → #1E7F4B (màu có sẵn trong Stitch/bind me.json). Thẻ huy hiệu khóa: bỏ opacity-70, chữ #7E9698/#A9BFC1 → #4E6668 (bản sáng). | AA (31/10): +XP bản sáng #1D9250→#14753F (5.2); icon nhiệm vụ/ô số liệu bản sáng teal #2BA39A→#1F7A75 (4.6), vàng #FFB054→#8A5A00 (5.4); icon thẻ vàng bản sáng chữ #0B171A (11.9).",
  "pageCss": true,
@@ -96,7 +99,7 @@
    "style": "'display:none'"
   },
   ":scope > div > main > div:nth-child(6) > div:nth-child(4) > div:nth-child(2) > span": {
-   "style": "'display:none'"
+   "style": "d.tl[3].s ? '' : 'display:none'"
   },
   ":scope > div > main > div:nth-child(6)": {
    "id": "'stTotals'"
@@ -167,12 +170,12 @@
   }
  },
  "addClass": {
-  ":scope > div > main > div:nth-child(1) > div > div:nth-child(1) > div:nth-child(2) > div:nth-child(2)": "relative after:absolute after:-inset-3 after:content-['']",
-  ":scope > div > main > div:nth-child(4) > div:nth-child(1) > a": "relative after:absolute after:-inset-3 after:content-['']",
+  ":scope > div > main > div:nth-child(1) > div > div:nth-child(1) > div:nth-child(2) > div:nth-child(2)": "relative after:absolute after:-inset-3 after:content-[''] min-h-11 items-center",
+  ":scope > div > main > div:nth-child(4) > div:nth-child(1) > a": "relative after:absolute after:-inset-3 after:content-[''] min-h-11 min-w-11 items-center",
   ":scope > div > main > div:nth-child(4) > div:nth-child(1) > a > span:nth-child(2)": "rtl:-scale-x-100",
   ":scope > div > main > div:nth-child(7) > div:nth-child(2) > div:nth-child(2)": "auto-cols-fr",
-  ":scope > div > header > div > button": "relative after:absolute after:-inset-x-3 after:-inset-y-1 after:content-['']",
-  ":scope > div > header > button": "relative after:absolute after:-inset-y-1.5 after:inset-x-0 after:content-['']",
+  ":scope > div > header > div > button": "relative after:absolute after:-inset-x-3 after:-inset-y-1 after:content-[''] shrink-0",
+  ":scope > div > header > button": "relative after:absolute after:-inset-y-1.5 after:inset-x-0 after:content-[''] min-h-11",
   ":scope > div > main > div:nth-child(10) > button": "relative after:absolute after:-inset-y-1 after:inset-x-0 after:content-['']"
  },
  "after": {
@@ -215,7 +218,7 @@
   ":scope > div > main > div:nth-child(6) > div:nth-child(3) > div:nth-child(2) > span": "''",
   ":scope > div > main > div:nth-child(6) > div:nth-child(4) > div:nth-child(1) > span": "e(d.tl[3].l)",
   ":scope > div > main > div:nth-child(6) > div:nth-child(4) > div:nth-child(2) > div": "e(d.tl[3].n)",
-  ":scope > div > main > div:nth-child(6) > div:nth-child(4) > div:nth-child(2) > span": "''",
+  ":scope > div > main > div:nth-child(6) > div:nth-child(4) > div:nth-child(2) > span": "e(d.tl[3].s)",
   ":scope > div > main > div:nth-child(7) > div:nth-child(1) > div > h3": "e(d.hm.t)",
   ":scope > div > main > div:nth-child(7) > div:nth-child(1) > div > p": "e(d.hm.sub)",
   ":scope > div > main > div:nth-child(7) > div:nth-child(2) > div:nth-child(1) > span:nth-child(1)": "e(d.hm.mon[0])",
@@ -377,7 +380,7 @@
      "tag": {
       ":scope": {
        "to": "a",
-       "addClass": "block relative after:absolute after:-inset-y-2 after:inset-x-0 after:content-['']"
+       "addClass": "block relative after:absolute after:-inset-y-2 after:inset-x-0 after:content-[''] min-h-11"
       }
      },
      "attr": {
@@ -399,7 +402,7 @@
      "tag": {
       ":scope": {
        "to": "a",
-       "addClass": "block relative after:absolute after:-inset-y-2 after:inset-x-0 after:content-['']"
+       "addClass": "block relative after:absolute after:-inset-y-2 after:inset-x-0 after:content-[''] min-h-11"
       }
      },
      "attr": {
@@ -421,7 +424,7 @@
      "tag": {
       ":scope": {
        "to": "a",
-       "addClass": "block relative after:absolute after:-inset-y-2 after:inset-x-0 after:content-['']"
+       "addClass": "block relative after:absolute after:-inset-y-2 after:inset-x-0 after:content-[''] min-h-11"
       }
      },
      "attr": {
@@ -443,7 +446,7 @@
      "tag": {
       ":scope": {
        "to": "a",
-       "addClass": "block relative after:absolute after:-inset-y-2 after:inset-x-0 after:content-['']"
+       "addClass": "block relative after:absolute after:-inset-y-2 after:inset-x-0 after:content-[''] min-h-11"
       }
      },
      "attr": {

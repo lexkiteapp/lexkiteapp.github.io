@@ -137,7 +137,11 @@
 
   // ---------- Cầu nối với add-on Chrome (cùng máy) ----------
   let extReady = false;
-  window.addEventListener('message', e => { if (e.source === window && e.data && e.data.lkBridge === 'hello') { extReady = true; extCall('lang', { lang: I18N.lang() }); extPull(); } }); // add-on dùng cùng ngôn ngữ; sẵn sàng muộn vẫn kéo từ về // add-on dùng cùng ngôn ngữ giao diện với web
+  // Phân tích theo tài khoản (D1 users.lang / users.plat, trang quản trị): ngôn ngữ giao diện + 'ext' khi máy có add-on (cầu nối từng chào trên trình duyệt này).
+  // Add-on không tự đồng bộ (đi qua web) nên Origin luôn là web → máy chủ chỉ nhận gợi ý 'ext' khi Origin là web. Không gửi gì khác về máy/người dùng.
+  const EXT_SEEN = 'lk.extSeen';
+  const who = () => { const o = {}; try { if (window.I18N && I18N.lang) o.lang = String(I18N.lang()); } catch (e) { /* bỏ qua */ } let ext = extReady; try { ext = ext || localStorage.getItem(EXT_SEEN) === '1'; } catch (e) { /* riêng tư */ } if (ext) o.plat = 'ext'; return o; };
+  window.addEventListener('message', e => { if (e.source === window && e.data && e.data.lkBridge === 'hello') { extReady = true; try { localStorage.setItem(EXT_SEEN, '1'); } catch (x) { /* riêng tư */ } extCall('lang', { lang: I18N.lang() }); extPull(); } }); // add-on dùng cùng ngôn ngữ; sẵn sàng muộn vẫn kéo từ về // add-on dùng cùng ngôn ngữ giao diện với web
   const extCall = (op, data) => new Promise(res => {
     if (!extReady) return res(null);
     const id = Math.random().toString(36).slice(2);
@@ -248,7 +252,7 @@
       if (Date.now() < await Store.get('syncPausedUntil', 0)) return setStatus('ok', t('Đồng bộ tạm nghỉ – dữ liệu vẫn trên máy.'));
       const pulled = (await Store.get('pulledHashes', {}))[Sync.user.uid] || {};
       let vid = ''; try { const v = localStorage.getItem('lk.vid') || ''; if (/^[a-z0-9]{8,32}$/.test(v) && localStorage.getItem('lk.vidUid') !== Sync.user.uid) vid = v; } catch (e) { /* bỏ qua */ }
-      let docs = (await api(vid ? { op: 'pull', have: pulled, vid } : { op: 'pull', have: pulled })).docs || {};
+      let docs = (await api({ op: 'pull', have: pulled, ...(vid ? { vid } : {}), ...who() })).docs || {};
       if (vid) try { localStorage.setItem('lk.vidUid', Sync.user.uid); } catch (e) { /* bỏ qua */ }
       let hs = (docs.meta && docs.meta.hs) || {};
       // Đăng nhập tài khoản khác với lần trước → hỏi trước khi gộp dữ liệu trên máy vào

@@ -1,18 +1,21 @@
-/* 🇪🇸🇫🇷 Lộ trình ngày ngôn ngữ đích (#/practice/esd · #/practice/frd, spanish-course.md / french-course.md W4; MỘT engine, bảng TLD theo tl): mỗi ngày = từ mới + 1 điểm ngữ pháp + 1 chủ đề phát âm (nếu tl có) (+ cuộc gọi AI mỗi 5 ngày).
+/* 🇪🇸🇫🇷 Lộ trình ngày ngôn ngữ đích (#/practice/esd · frd · ptd, spanish-course.md / french-course.md W4; MỘT engine, bảng TLD theo tl): mỗi ngày = từ mới + 1 điểm ngữ pháp + 1 chủ đề phát âm (nếu tl có) (+ cuộc gọi AI mỗi 5 ngày).
  * Chỉ ĐIỀU HƯỚNG tới màn có sẵn (Target.table(tl).routes: luyện · phát âm · #/call/<id>) + bước "từ mới" tại chỗ; không khung/CSS mới (lớp card/chip/btn sẵn có).
  * Dữ liệu tải lười dựng bởi scripts/target/path-lib.mjs: cpack/<tl>/dy.js + dy-<ngôn ngữ>.js (nhãn); từ = packs/<tl>/wd.json + wd-<ngôn ngữ>.json (nghĩa) – tải như App.loadPack. Tiến độ: lk.<tl>.day = { "<ngày>": "wgpc" }.
- * Làm xong bước ở màn khác: nút bắt đầu ghi lk.<tl>.dayctx (sessionStorage); màn kết của luyện/phát âm/cuộc gọi gọi App.esDayMark(bước, tl) → đánh dấu bước. Tệp này nằm ở cả gói esday và frday: nạp lần hai bỏ qua. */
+ * Làm xong bước ở màn khác: nút bắt đầu ghi lk.<tl>.dayctx (sessionStorage); màn kết của luyện/phát âm/cuộc gọi gọi App.esDayMark(bước, tl) → đánh dấu bước. Tệp này nằm ở các gói esday, frday, ptday: nạp lần hai bỏ qua. */
 (function () {
   const { $, esc } = UI, App = window.App, view = App.view; if (App.tlday) return;
   // Bảng theo ngôn ngữ đích (đường dẫn cpack nguyên văn để build-cpack đặt tên băm): dy/wd = nhãn + nghĩa theo ngôn ngữ người học, G = biến toàn cục gói, call = gói cuộc gọi (bundles.js), acc = giọng đọc dự phòng,
   // gx = bảng gói giải thích ngữ pháp (app.js; lấy tên điểm), px = bảng gói phát âm theo ngôn ngữ người học + gói gốc (tl chưa có phát âm: bỏ bước p, không liên kết hỏng), art = mạo từ hiển thị trước danh từ (hàng wd.js: [từ, loại, IPA, ví dụ, giống?, số nhiều?, 'a' = h aspiré])
   const ES_ART = w => (w[1] !== 'n' || !w[4] ? '' : (w[4] === 'm' ? 'el' : w[4] === 'mf' ? 'el/la' : /^ˈa/.test(w[2]) ? 'el' : 'la') + ' '); // el trước a/ha nhấn ở âm đầu: el agua; IPA es-419 nhấn đầu từ = 'ˈa…'
   const FR_ART = w => (w[1] !== 'n' || !w[4] ? '' : /^[aeiouyàâäéèêëîïôöùûüœæh]/i.test(w[0]) && w[6] !== 'a' ? "l'" : (w[4] === 'mf' ? 'le/la' : w[4] === 'm' ? 'le' : 'la') + ' '); // l' trước nguyên âm/h câm; h aspiré (haricot) giữ le/la
+  const PT_ART = w => (w[1] !== 'n' || !w[4] ? '' : (w[4] === 'm' ? 'o' : w[4] === 'mf' ? 'o/a' : 'a') + ' ');
   const TLD = {
     es: { G: 'ESX', call: 'calles', acc: 'es-419', art: ES_ART, gx: () => App.esGx, px: () => ({ pxl: App.esPx, base: 'cpack/es/px.js' }),
       dy: { en: 'cpack/es/dy-en.js', vi: 'cpack/es/dy-vi.js', es: 'cpack/es/dy-es.js', pt: 'cpack/es/dy-pt.js', fr: 'cpack/es/dy-fr.js', de: 'cpack/es/dy-de.js', id: 'cpack/es/dy-id.js', th: 'cpack/es/dy-th.js', zh: 'cpack/es/dy-zh.js', ja: 'cpack/es/dy-ja.js', ko: 'cpack/es/dy-ko.js', hi: 'cpack/es/dy-hi.js', ar: 'cpack/es/dy-ar.js', ru: 'cpack/es/dy-ru.js', tr: 'cpack/es/dy-tr.js' } },
     fr: { G: 'FRX', call: 'callfr', acc: 'fr-FR', art: FR_ART, gx: () => App.frGx, px: () => (App.frPx ? { pxl: App.frPx, base: 'cpack/fr/px.js' } : null), // App.frPx do nhánh phát âm fr (W3) khai khi vào main
       dy: { en: 'cpack/fr/dy-en.js', vi: 'cpack/fr/dy-vi.js', es: 'cpack/fr/dy-es.js', pt: 'cpack/fr/dy-pt.js', fr: 'cpack/fr/dy-fr.js', de: 'cpack/fr/dy-de.js', id: 'cpack/fr/dy-id.js', th: 'cpack/fr/dy-th.js', zh: 'cpack/fr/dy-zh.js', ja: 'cpack/fr/dy-ja.js', ko: 'cpack/fr/dy-ko.js', hi: 'cpack/fr/dy-hi.js', ar: 'cpack/fr/dy-ar.js', ru: 'cpack/fr/dy-ru.js', tr: 'cpack/fr/dy-tr.js' } },
+    pt: { G: 'PTX', call: 'callpt', acc: 'pt-BR', art: PT_ART, gx: () => App.ptGx, px: () => ({ pxl: App.ptPx, base: 'packs/tl/pt/px.js' }), // gói ngoài cpack (web/packs/tl/pt)
+      dy: { en: 'packs/tl/pt/drill/dy-en.js', vi: 'packs/tl/pt/drill/dy-vi.js', es: 'packs/tl/pt/drill/dy-es.js', pt: 'packs/tl/pt/drill/dy-pt.js', fr: 'packs/tl/pt/drill/dy-fr.js', de: 'packs/tl/pt/drill/dy-de.js', id: 'packs/tl/pt/drill/dy-id.js', th: 'packs/tl/pt/drill/dy-th.js', zh: 'packs/tl/pt/drill/dy-zh.js', ja: 'packs/tl/pt/drill/dy-ja.js', ko: 'packs/tl/pt/drill/dy-ko.js', hi: 'packs/tl/pt/drill/dy-hi.js', ar: 'packs/tl/pt/drill/dy-ar.js', ru: 'packs/tl/pt/drill/dy-ru.js', tr: 'packs/tl/pt/drill/dy-tr.js' } },
   };
   let TL = 'es'; const C = () => TLD[TL], KEY = () => 'lk.' + TL + '.day', CTX = () => 'lk.' + TL + '.dayctx';
   const LABEL = 'ti sub dy w g p c go pr mk fin td sv wk mn ok lk rv rw cl cd sk wt nw xw xa xd sg1 sg2 sg3 sg4 sc1 sc2 sc3 sc4 sd sn sgo sh ob o1 o2 o3 stt stp stk rvn rv0 rvg'.split(' '); // thứ tự khớp path-lib.DAY_UI
@@ -82,7 +85,7 @@
     const D = DAYS = X().dy.g.map((g, i) => X().dyp(i, X().dy)), n = dq == null || dq === '' ? -1 : Math.max(0, Math.min(D.length - 1, parseInt(dq, 10) - 1 || 0));
     n < 0 ? hub(D) : day(n, D[n]);
   };
-  App.esday = dq => App.tlday('es', dq); App.frday = dq => App.tlday('fr', dq);
+  App.esday = dq => App.tlday('es', dq); App.frday = dq => App.tlday('fr', dq); App.ptday = dq => App.tlday('pt', dq);
 
   // ---- Hub (#/practice/esd · frd): hero + thẻ Hôm nay + tuần (chỉ tuần hiện tại mở; các tuần sau vẽ lười khi mở) ----
   const WK_N = 7, XP = 50, MIN = { w: 3, g: 4, p: 3, c: 5 }, ICON = { w: '🔤', g: '📘', p: '🎧', c: '📞' }, RING = 2 * Math.PI * 42;

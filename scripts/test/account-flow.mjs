@@ -13,13 +13,13 @@ const tick = () => new Promise(r => setImmediate(r));
 
 // ---------- máy chủ /api/sync giả: lưu tài liệu theo uid ----------
 function server() {
-  const rows = {}, hh = {}, len = {}; let calls = { pull: 0, push: 0 }, down = false, delay = null, shrinks = 0;
+  const rows = {}, hh = {}, len = {}; let calls = { pull: 0, push: 0 }, down = false, delay = null, shrinks = 0, lastPull = null;
   const fetch = async (url, init) => {
     if (down) throw new TypeError('Failed to fetch');
     const body = JSON.parse(init.body), uid = init.headers.Authorization.slice(7);
     if (delay) await delay();
     const docs = rows[uid] || (rows[uid] = {}), H = hh[uid] || (hh[uid] = {}), L = len[uid] || (len[uid] = {});
-    calls[body.op] = (calls[body.op] || 0) + 1;
+    calls[body.op] = (calls[body.op] || 0) + 1; if (body.op === 'pull') lastPull = body;
     if (body.op === 'push') {
       // như functions/api/sync.js: gói thẻ nhỏ đi hẳn (< ¼, gói cũ > 40 ký tự) → 409 shrink trừ khi force
       if (body.force !== true) for (const [k, d] of Object.entries(body.docs)) if (/^cards_/.test(k) && L[k] > 40 && d.body.length * 4 < L[k]) { shrinks++; return { ok: false, status: 409, json: async () => ({ error: 'shrink', k }) }; }
@@ -30,7 +30,7 @@ function server() {
     const out = body.op === 'pull' ? { docs: structuredClone(Object.fromEntries(Object.entries(docs).filter(([k]) => have[k] !== H[k]))) } : { ok: true };
     return { ok: true, status: 200, json: async () => out };
   };
-  return { rows, fetch, get calls() { return calls; }, get shrinks() { return shrinks; }, set down(v) { down = v; }, set delay(f) { delay = f; } };
+  return { rows, fetch, get calls() { return calls; }, get shrinks() { return shrinks; }, get lastPull() { return lastPull; }, set down(v) { down = v; }, set delay(f) { delay = f; } };
 }
 
 // ---------- 1 thiết bị = 1 vm với core + sync thật ----------
@@ -59,7 +59,7 @@ function device(srv, opt = {}) {
   vm.runInContext(SYNC, sb);
   const S = sb.Sync, C = sb.Core;
   return {
-    sb, S, C, mem, timers,
+    sb, S, C, mem, timers, ls,
     login(uid) { S.user = { uid, email: uid + '@test', displayName: uid, getIdToken: async () => uid }; S.mode = 'd1'; },
     async logout() { await S.now(); S.user = null; },
     sync: () => S.now(),
@@ -145,6 +145,15 @@ ok(J(M.game({ xp: 5, days: { d: { xp: 3 } }, total: {} }, { xp: 7, days: { d: { 
   const srv = server(), d = device(srv); d.login('u5');
   await Promise.all([d.sync(), d.sync()]);
   ok(srv.calls.pull === 1, `kéo đôi: chỉ 1 lượt kéo (${srv.calls.pull})`);
+}
+
+// ---------- 6b) lượt kéo gửi ngôn ngữ giao diện + 'ext' khi máy có add-on (D1 users.lang/plat – trang quản trị) ----------
+{
+  const srv = server(), d = device(srv); d.login('u5b'); await d.sync();
+  ok(srv.lastPull && srv.lastPull.lang === 'vi' && !('plat' in srv.lastPull), 'kéo: gửi lang giao diện, không có add-on → không gửi plat: ' + JSON.stringify(srv.lastPull && { lang: srv.lastPull.lang, plat: srv.lastPull.plat }));
+  ok(Object.keys(srv.lastPull).every(k => ['op', 'have', 'vid', 'lang', 'plat'].includes(k)), 'kéo: không gửi thêm dữ liệu máy/người dùng: ' + Object.keys(srv.lastPull).join(','));
+  const e = device(srv); e.ls['lk.extSeen'] = '1'; e.login('u5c'); await e.sync();
+  ok(srv.lastPull.plat === 'ext' && srv.lastPull.lang === 'vi', 'máy từng có cầu nối add-on → gửi plat ext');
 }
 
 // ---------- 7) đổi tài khoản: WebView chặn hộp thoại → không xóa; Hủy thật → có bản sao, khôi phục được ----------

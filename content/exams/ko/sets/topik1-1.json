@@ -1,0 +1,1116 @@
+{
+ "v": 1,
+ "exam": "TOPIK I",
+ "set": 1,
+ "items": [
+  {
+   "id": "ko1-1-L01",
+   "section": "listen",
+   "level": 1,
+   "type": "reply",
+   "script": [
+    {
+     "s": "A",
+     "t": "학생이에요?"
+    }
+   ],
+   "q": "다음에 이어질 대답으로 알맞은 것을 고르십시오.",
+   "options": [
+    "네, 학생이 아니에요.",
+    "아니요, 학생이에요.",
+    "네, 학생이 없어요.",
+    "네, 학생이에요."
+   ],
+   "answer": 3,
+   "evidence": "학생이에요?",
+   "why": {
+    "en": "“학생이에요?” – asking if someone is a student, so “yes, I am” fits.",
+    "vi": "“학생이에요?” – hỏi có phải học sinh không nên đáp “vâng, đúng”.",
+    "es": "“학생이에요?” – pregunta si alguien es estudiante, así que encaja «sí, lo soy».",
+    "pt": "“학생이에요?” – pergunta se a pessoa é estudante, então “sim, sou” se encaixa.",
+    "fr": "“학생이에요?” – on demande si la personne est étudiante, donc « oui, je le suis » convient.",
+    "de": "“학생이에요?” – man fragt, ob jemand Student ist, daher passt „Ja, bin ich“.",
+    "id": "“학생이에요?” – menanyakan apakah seseorang pelajar, jadi jawaban “ya, benar” cocok.",
+    "th": "“학생이에요?” – ถามว่าเป็นนักเรียนหรือไม่ จึงตอบว่า “ใช่ครับ/ค่ะ” ได้เหมาะสม",
+    "zh": "“학생이에요?”——询问对方是不是学生，所以回答“是的”最合适。",
+    "ja": "“학생이에요?”は学生かどうかを尋ねているので、「はい、そうです」が合います。",
+    "ko": "“학생이에요?”는 학생인지 묻는 말이므로 “네, 학생이에요”라는 대답이 맞아요.",
+    "hi": "“학생이에요?” में पूछा गया है कि क्या सामने वाला विद्यार्थी है, इसलिए “हाँ, हूँ” सही बैठता है।",
+    "ar": "“학생이에요?” – سؤال عمّا إذا كان الشخص طالبًا، لذا تناسبه الإجابة «نعم، أنا طالب».",
+    "ru": "“학생이에요?” – спрашивают, студент ли собеседник, поэтому подходит «да, я студент».",
+    "tr": "“학생이에요?” – birinin öğrenci olup olmadığı soruluyor; bu yüzden “evet, öğrenciyim” uygundur."
+   }
+  },
+  {
+   "id": "ko1-1-L02",
+   "section": "listen",
+   "level": 1,
+   "type": "reply",
+   "script": [
+    {
+     "s": "A",
+     "t": "우산이 있어요?"
+    }
+   ],
+   "q": "다음에 이어질 대답으로 알맞은 것을 고르십시오.",
+   "options": [
+    "아니요, 없어요.",
+    "아니요, 안 와요.",
+    "네, 우산이 아니에요.",
+    "네, 비가 좋아요."
+   ],
+   "answer": 0,
+   "evidence": "우산이 있어요?",
+   "why": {
+    "en": "“우산이 있어요?” – 있어요 asks about possession; 없어요 answers it.",
+    "vi": "“우산이 있어요?” – 있어요 hỏi sở hữu; trả lời bằng 없어요.",
+    "es": "“우산이 있어요?” – 있어요 pregunta por la posesión; 없어요 responde.",
+    "pt": "“우산이 있어요?” – 있어요 pergunta sobre posse; 없어요 é a resposta.",
+    "fr": "“우산이 있어요?” – 있어요 interroge sur la possession ; 없어요 y répond.",
+    "de": "“우산이 있어요?” – 있어요 fragt nach dem Besitz; 없어요 beantwortet das.",
+    "id": "“우산이 있어요?” – 있어요 menanyakan kepemilikan; 없어요 menjawabnya.",
+    "th": "“우산이 있어요?” – 있어요 ถามถึงการมีสิ่งของ และตอบด้วย 없어요",
+    "zh": "“우산이 있어요?”——있어요 询问是否拥有，用 없어요 回答。",
+    "ja": "“우산이 있어요?”の있어요は持っているかを尋ね、없어요で答えます。",
+    "ko": "“우산이 있어요?”의 있어요는 가지고 있는지 묻는 말이고, 없어요로 대답해요.",
+    "hi": "“우산이 있어요?” में 있어요 से पूछा जाता है कि चीज़ पास है या नहीं; जवाब में 없어요 आता है।",
+    "ar": "“우산이 있어요?” – تسأل 있어요 عن الملكية، وتأتي 없어요 جوابًا عنها.",
+    "ru": "“우산이 있어요?” – 있어요 спрашивает о наличии; 없어요 отвечает на этот вопрос.",
+    "tr": "“우산이 있어요?” – 있어요 sahip olup olmadığını sorar; 없어요 bu soruyu yanıtlar."
+   }
+  },
+  {
+   "id": "ko1-1-L03",
+   "section": "listen",
+   "level": 1,
+   "type": "reply",
+   "script": [
+    {
+     "s": "A",
+     "t": "지금 몇 시예요?"
+    }
+   ],
+   "q": "다음에 이어질 대답으로 알맞은 것을 고르십시오.",
+   "options": [
+    "세 명이에요.",
+    "세 시예요.",
+    "삼 일이에요.",
+    "세 개예요."
+   ],
+   "answer": 1,
+   "evidence": "몇 시예요?",
+   "why": {
+    "en": "“몇 시예요?” – it asks the clock time, answered with 시.",
+    "vi": "“몇 시예요?” – hỏi giờ nên đáp bằng 시.",
+    "es": "“몇 시예요?” – pregunta la hora, y se responde con 시.",
+    "pt": "“몇 시예요?” – pergunta as horas, e a resposta usa 시.",
+    "fr": "“몇 시예요?” – on demande l'heure, et la réponse emploie 시.",
+    "de": "“몇 시예요?” – es wird nach der Uhrzeit gefragt, geantwortet wird mit 시.",
+    "id": "“몇 시예요?” – ini menanyakan jam, dijawab dengan 시.",
+    "th": "“몇 시예요?” – เป็นการถามเวลา ซึ่งตอบโดยใช้ 시",
+    "zh": "“몇 시예요?”——询问几点钟，回答时用 시。",
+    "ja": "“몇 시예요?”は時刻を尋ねており、시を使って答えます。",
+    "ko": "“몇 시예요?”는 시각을 묻는 말이라서 시를 넣어 대답해요.",
+    "hi": "“몇 시예요?” में घड़ी का समय पूछा गया है, जिसका जवाब 시 के साथ दिया जाता है।",
+    "ar": "“몇 시예요?” – سؤال عن الوقت بالساعة، ويُجاب باستخدام 시.",
+    "ru": "“몇 시예요?” – спрашивают время на часах, в ответе используется 시.",
+    "tr": "“몇 시예요?” – saatin kaç olduğu soruluyor; yanıt 시 ile verilir."
+   }
+  },
+  {
+   "id": "ko1-1-L04",
+   "section": "listen",
+   "level": 1,
+   "type": "reply",
+   "script": [
+    {
+     "s": "A",
+     "t": "처음 뵙겠습니다."
+    }
+   ],
+   "q": "다음에 이어질 말로 알맞은 것을 고르십시오.",
+   "options": [
+    "만나서 반갑습니다.",
+    "안녕히 가십시오.",
+    "잘 먹겠습니다.",
+    "정말 미안합니다."
+   ],
+   "answer": 0,
+   "evidence": "처음 뵙겠습니다",
+   "why": {
+    "en": "“처음 뵙겠습니다” – a first-meeting greeting is answered with “nice to meet you”.",
+    "vi": "“처음 뵙겠습니다” – lời chào lần đầu gặp, đáp “rất vui được gặp”.",
+    "es": "“처음 뵙겠습니다” – al saludo de un primer encuentro se responde «encantado de conocerle».",
+    "pt": "“처음 뵙겠습니다” – a uma saudação de primeiro encontro responde-se “prazer em conhecer”.",
+    "fr": "“처음 뵙겠습니다” – à une salutation de première rencontre, on répond « enchanté ».",
+    "de": "“처음 뵙겠습니다” – auf den Gruß beim ersten Treffen antwortet man „Freut mich, Sie kennenzulernen“.",
+    "id": "“처음 뵙겠습니다” – salam perkenalan pertama dijawab dengan “senang bertemu Anda”.",
+    "th": "“처음 뵙겠습니다” – คำทักทายเมื่อพบกันครั้งแรกตอบด้วย “ยินดีที่ได้รู้จัก”",
+    "zh": "“처음 뵙겠습니다”——初次见面的问候，用“很高兴认识你”回应。",
+    "ja": "“처음 뵙겠습니다”は初対面のあいさつなので、「お会いできてうれしいです」と返します。",
+    "ko": "“처음 뵙겠습니다”는 처음 만날 때의 인사라서 “반갑습니다”로 대답해요.",
+    "hi": "“처음 뵙겠습니다” पहली मुलाक़ात का अभिवादन है, इसलिए जवाब “आपसे मिलकर खुशी हुई” होता है।",
+    "ar": "“처음 뵙겠습니다” – تُرد تحية اللقاء الأول بعبارة «سعدت بلقائك».",
+    "ru": "“처음 뵙겠습니다” – на приветствие при первой встрече отвечают «приятно познакомиться».",
+    "tr": "“처음 뵙겠습니다” – ilk tanışma selamına “tanıştığıma memnun oldum” diye karşılık verilir."
+   }
+  },
+  {
+   "id": "ko1-1-L05",
+   "section": "listen",
+   "level": 1,
+   "type": "place",
+   "script": [
+    {
+     "s": "A",
+     "t": "어서 오세요. 뭘 드릴까요?"
+    },
+    {
+     "s": "B",
+     "t": "김밥 한 줄하고 물 주세요."
+    }
+   ],
+   "q": "여기는 어디입니까?",
+   "options": [
+    "도서관",
+    "우체국",
+    "미용실",
+    "식당"
+   ],
+   "answer": 3,
+   "evidence": "김밥 한 줄하고 물 주세요",
+   "why": {
+    "en": "“김밥 한 줄하고 물 주세요” – ordering gimbap and water happens at a restaurant.",
+    "vi": "“김밥 한 줄하고 물 주세요” – gọi kimbap và nước là ở quán ăn.",
+    "es": "“김밥 한 줄하고 물 주세요” – pedir gimbap y agua ocurre en un restaurante.",
+    "pt": "“김밥 한 줄하고 물 주세요” – pedir gimbap e água acontece em um restaurante.",
+    "fr": "“김밥 한 줄하고 물 주세요” – commander un gimbap et de l'eau se fait au restaurant.",
+    "de": "“김밥 한 줄하고 물 주세요” – Gimbap und Wasser bestellt man im Restaurant.",
+    "id": "“김밥 한 줄하고 물 주세요” – memesan gimbap dan air terjadi di restoran.",
+    "th": "“김밥 한 줄하고 물 주세요” – การสั่งคิมบับกับน้ำเกิดขึ้นที่ร้านอาหาร",
+    "zh": "“김밥 한 줄하고 물 주세요”——点紫菜包饭和水是在餐馆里。",
+    "ja": "“김밥 한 줄하고 물 주세요”のようにキンパと水を注文するのは食堂です。",
+    "ko": "“김밥 한 줄하고 물 주세요”처럼 김밥과 물을 주문하는 곳은 식당이에요.",
+    "hi": "“김밥 한 줄하고 물 주세요”: किम्बाप और पानी का ऑर्डर रेस्तराँ में दिया जाता है।",
+    "ar": "“김밥 한 줄하고 물 주세요” – طلب الكيمباب والماء يحدث في مطعم.",
+    "ru": "“김밥 한 줄하고 물 주세요” – кимпаб и воду заказывают в ресторане.",
+    "tr": "“김밥 한 줄하고 물 주세요” – gimbap ve su siparişi restoranda verilir."
+   }
+  },
+  {
+   "id": "ko1-1-L06",
+   "section": "listen",
+   "level": 1,
+   "type": "place",
+   "script": [
+    {
+     "s": "A",
+     "t": "이 소포를 베트남에 보내고 싶어요."
+    },
+    {
+     "s": "B",
+     "t": "네, 여기에 올려 주세요."
+    }
+   ],
+   "q": "여기는 어디입니까?",
+   "options": [
+    "우체국",
+    "은행",
+    "서점",
+    "약국"
+   ],
+   "answer": 0,
+   "evidence": "소포를 베트남에 보내고 싶어요",
+   "why": {
+    "en": "“소포를 베트남에 보내고 싶어요” – sending a parcel abroad is done at a post office.",
+    "vi": "“소포를 베트남에 보내고 싶어요” – gửi bưu kiện ra nước ngoài là ở bưu điện.",
+    "es": "“소포를 베트남에 보내고 싶어요” – enviar un paquete al extranjero se hace en la oficina de correos.",
+    "pt": "“소포를 베트남에 보내고 싶어요” – enviar um pacote ao exterior se faz nos correios.",
+    "fr": "“소포를 베트남에 보내고 싶어요” – on envoie un colis à l'étranger à la poste.",
+    "de": "“소포를 베트남에 보내고 싶어요” – ein Paket ins Ausland schickt man bei der Post.",
+    "id": "“소포를 베트남에 보내고 싶어요” – mengirim paket ke luar negeri dilakukan di kantor pos.",
+    "th": "“소포를 베트남에 보내고 싶어요” – การส่งพัสดุไปต่างประเทศทำที่ไปรษณีย์",
+    "zh": "“소포를 베트남에 보내고 싶어요”——往国外寄包裹要去邮局。",
+    "ja": "“소포를 베트남에 보내고 싶어요”のように小包を海外へ送るのは郵便局です。",
+    "ko": "“소포를 베트남에 보내고 싶어요”처럼 외국으로 소포를 보내는 곳은 우체국이에요.",
+    "hi": "“소포를 베트남에 보내고 싶어요”: विदेश पार्सल डाकघर से भेजा जाता है।",
+    "ar": "“소포를 베트남에 보내고 싶어요” – إرسال طرد إلى الخارج يتم في مكتب البريد.",
+    "ru": "“소포를 베트남에 보내고 싶어요” – посылки за границу отправляют на почте.",
+    "tr": "“소포를 베트남에 보내고 싶어요” – yurt dışına koli postaneden gönderilir."
+   }
+  },
+  {
+   "id": "ko1-1-L07",
+   "section": "listen",
+   "level": 1,
+   "type": "topic",
+   "script": [
+    {
+     "s": "A",
+     "t": "저는 오빠가 한 명 있어요."
+    },
+    {
+     "s": "B",
+     "t": "저는 여동생이 두 명 있어요."
+    }
+   ],
+   "q": "두 사람은 무엇에 대해 이야기합니까?",
+   "options": [
+    "날씨",
+    "가족",
+    "음식",
+    "직업"
+   ],
+   "answer": 1,
+   "evidence": "오빠가 한 명 있어요",
+   "why": {
+    "en": "“오빠가 한 명 있어요” – siblings are family members.",
+    "vi": "“오빠가 한 명 있어요” – anh chị em là chủ đề gia đình.",
+    "es": "“오빠가 한 명 있어요” – los hermanos son miembros de la familia.",
+    "pt": "“오빠가 한 명 있어요” – irmãos são membros da família.",
+    "fr": "“오빠가 한 명 있어요” – les frères et sœurs sont des membres de la famille.",
+    "de": "“오빠가 한 명 있어요” – Geschwister sind Familienmitglieder.",
+    "id": "“오빠가 한 명 있어요” – saudara kandung adalah anggota keluarga.",
+    "th": "“오빠가 한 명 있어요” – พี่น้องคือสมาชิกในครอบครัว",
+    "zh": "“오빠가 한 명 있어요”——兄弟姐妹属于家庭成员。",
+    "ja": "“오빠가 한 명 있어요”の兄弟姉妹は家族です。",
+    "ko": "“오빠가 한 명 있어요”에 나온 형제자매는 가족이에요.",
+    "hi": "“오빠가 한 명 있어요”: भाई-बहन परिवार के सदस्य होते हैं।",
+    "ar": "“오빠가 한 명 있어요” – الإخوة من أفراد الأسرة.",
+    "ru": "“오빠가 한 명 있어요” – братья и сёстры – это члены семьи.",
+    "tr": "“오빠가 한 명 있어요” – kardeşler aile üyesidir."
+   }
+  },
+  {
+   "id": "ko1-1-L08",
+   "section": "listen",
+   "level": 1,
+   "type": "topic",
+   "script": [
+    {
+     "s": "A",
+     "t": "오늘은 정말 덥네요."
+    },
+    {
+     "s": "B",
+     "t": "네, 어제보다 더 더워요."
+    }
+   ],
+   "q": "두 사람은 무엇에 대해 이야기합니까?",
+   "options": [
+    "시간",
+    "여행",
+    "날씨",
+    "쇼핑"
+   ],
+   "answer": 2,
+   "evidence": "오늘은 정말 덥네요",
+   "why": {
+    "en": "“오늘은 정말 덥네요” – talking about heat means weather.",
+    "vi": "“오늘은 정말 덥네요” – nói về trời nóng là chủ đề thời tiết.",
+    "es": "“오늘은 정말 덥네요” – hablar del calor es hablar del tiempo.",
+    "pt": "“오늘은 정말 덥네요” – falar do calor é falar do tempo.",
+    "fr": "“오늘은 정말 덥네요” – parler de la chaleur, c'est parler de la météo.",
+    "de": "“오늘은 정말 덥네요” – wer über Hitze spricht, spricht über das Wetter.",
+    "id": "“오늘은 정말 덥네요” – membicarakan hawa panas berarti topiknya cuaca.",
+    "th": "“오늘은 정말 덥네요” – การพูดถึงความร้อนหมายถึงเรื่องสภาพอากาศ",
+    "zh": "“오늘은 정말 덥네요”——谈论炎热，说的就是天气。",
+    "ja": "“오늘은 정말 덥네요”は暑さの話なので、話題は天気です。",
+    "ko": "“오늘은 정말 덥네요”는 더위에 대한 말이므로 날씨 이야기예요.",
+    "hi": "“오늘은 정말 덥네요” में गर्मी की बात है, यानी विषय मौसम है।",
+    "ar": "“오늘은 정말 덥네요” – الحديث عن الحر يعني أن الموضوع هو الطقس.",
+    "ru": "“오늘은 정말 덥네요” – разговор о жаре означает, что тема – погода.",
+    "tr": "“오늘은 정말 덥네요” – sıcaktan söz edilmesi konunun hava durumu olduğunu gösterir."
+   }
+  },
+  {
+   "id": "ko1-1-L09",
+   "section": "listen",
+   "level": 2,
+   "type": "detail",
+   "script": [
+    {
+     "s": "A",
+     "t": "수진 씨, 주말에 뭐 했어요?"
+    },
+    {
+     "s": "B",
+     "t": "친구하고 산에 갔어요. 그런데 비가 와서 일찍 내려왔어요."
+    }
+   ],
+   "q": "들은 내용과 같은 것을 고르십시오.",
+   "options": [
+    "B는 혼자 산에 갔습니다.",
+    "B는 산에서 일찍 내려왔습니다.",
+    "B는 주말에 집에 있었습니다.",
+    "날씨가 좋아서 오래 걸었습니다."
+   ],
+   "answer": 1,
+   "evidence": "비가 와서 일찍 내려왔어요",
+   "why": {
+    "en": "“비가 와서 일찍 내려왔어요” – rain made B come down early.",
+    "vi": "“비가 와서 일찍 내려왔어요” – trời mưa nên B xuống núi sớm.",
+    "es": "“비가 와서 일찍 내려왔어요” – la lluvia hizo que B bajara antes.",
+    "pt": "“비가 와서 일찍 내려왔어요” – a chuva fez B descer mais cedo.",
+    "fr": "“비가 와서 일찍 내려왔어요” – la pluie a fait redescendre B plus tôt.",
+    "de": "“비가 와서 일찍 내려왔어요” – wegen des Regens kam B früher herunter.",
+    "id": "“비가 와서 일찍 내려왔어요” – hujan membuat B turun lebih awal.",
+    "th": "“비가 와서 일찍 내려왔어요” – ฝนทำให้ B ลงมาเร็ว",
+    "zh": "“비가 와서 일찍 내려왔어요”——因为下雨，B 提早下来了。",
+    "ja": "“비가 와서 일찍 내려왔어요”とあるように、雨のためBは早く下りてきました。",
+    "ko": "“비가 와서 일찍 내려왔어요”에서 알 수 있듯이 B는 비 때문에 일찍 내려왔어요.",
+    "hi": "“비가 와서 일찍 내려왔어요”: बारिश की वजह से B जल्दी नीचे आ गया।",
+    "ar": "“비가 와서 일찍 내려왔어요” – المطر جعل B ينزل مبكرًا.",
+    "ru": "“비가 와서 일찍 내려왔어요” – из-за дождя B спустился раньше.",
+    "tr": "“비가 와서 일찍 내려왔어요” – yağmur yüzünden B erken indi."
+   }
+  },
+  {
+   "id": "ko1-1-L10",
+   "section": "listen",
+   "level": 2,
+   "type": "reason",
+   "script": [
+    {
+     "s": "A",
+     "t": "왜 버스를 안 타고 걸어가요?"
+    },
+    {
+     "s": "B",
+     "t": "요즘 운동을 못 해서 좀 걸으려고요."
+    }
+   ],
+   "q": "B가 걸어가는 이유는 무엇입니까?",
+   "options": [
+    "버스가 오지 않아서",
+    "운동을 하고 싶어서",
+    "돈이 모자라서",
+    "길이 많이 막혀서"
+   ],
+   "answer": 1,
+   "evidence": "운동을 못 해서 좀 걸으려고요",
+   "why": {
+    "en": "“운동을 못 해서 좀 걸으려고요” – B walks to get some exercise.",
+    "vi": "“운동을 못 해서 좀 걸으려고요” – B đi bộ để vận động.",
+    "es": "“운동을 못 해서 좀 걸으려고요” – B camina para hacer algo de ejercicio.",
+    "pt": "“운동을 못 해서 좀 걸으려고요” – B caminha para fazer um pouco de exercício.",
+    "fr": "“운동을 못 해서 좀 걸으려고요” – B marche pour faire un peu d'exercice.",
+    "de": "“운동을 못 해서 좀 걸으려고요” – B geht zu Fuß, um sich etwas zu bewegen.",
+    "id": "“운동을 못 해서 좀 걸으려고요” – B berjalan kaki supaya bisa sedikit berolahraga.",
+    "th": "“운동을 못 해서 좀 걸으려고요” – B เดินเพื่อจะได้ออกกำลังกายบ้าง",
+    "zh": "“운동을 못 해서 좀 걸으려고요”——B 走路是为了锻炼一下身体。",
+    "ja": "“운동을 못 해서 좀 걸으려고요”とあるように、Bは運動のために歩こうとしています。",
+    "ko": "“운동을 못 해서 좀 걸으려고요”에서 알 수 있듯이 B는 운동 삼아 걸으려고 해요.",
+    "hi": "“운동을 못 해서 좀 걸으려고요”: B कुछ कसरत के लिए पैदल चलना चाहता है।",
+    "ar": "“운동을 못 해서 좀 걸으려고요” – يمشي B ليمارس بعض الرياضة.",
+    "ru": "“운동을 못 해서 좀 걸으려고요” – B идёт пешком, чтобы немного размяться.",
+    "tr": "“운동을 못 해서 좀 걸으려고요” – B biraz egzersiz yapmak için yürüyor."
+   }
+  },
+  {
+   "id": "ko1-1-L11",
+   "section": "listen",
+   "level": 2,
+   "type": "action",
+   "script": [
+    {
+     "s": "A",
+     "t": "민호 씨, 회의 자료는 다 만들었어요?"
+    },
+    {
+     "s": "B",
+     "t": "네, 이제 복사만 하면 돼요."
+    },
+    {
+     "s": "A",
+     "t": "그럼 제가 회의실 문을 열어 놓을게요."
+    }
+   ],
+   "q": "B가 이어서 할 행동은 무엇입니까?",
+   "options": [
+    "자료를 새로 쓴다.",
+    "회의실 문을 연다.",
+    "자료를 복사한다.",
+    "회의를 취소한다."
+   ],
+   "answer": 2,
+   "evidence": "이제 복사만 하면 돼요",
+   "why": {
+    "en": "“이제 복사만 하면 돼요” – only copying is left for B.",
+    "vi": "“이제 복사만 하면 돼요” – B chỉ còn việc photo.",
+    "es": "“이제 복사만 하면 돼요” – a B solo le queda hacer las copias.",
+    "pt": "“이제 복사만 하면 돼요” – só falta B fazer as cópias.",
+    "fr": "“이제 복사만 하면 돼요” – il ne reste à B qu'à faire les copies.",
+    "de": "“이제 복사만 하면 돼요” – für B bleibt nur noch das Kopieren.",
+    "id": "“이제 복사만 하면 돼요” – bagi B, yang tersisa hanya memfotokopi.",
+    "th": "“이제 복사만 하면 돼요” – สำหรับ B เหลือเพียงการถ่ายเอกสารเท่านั้น",
+    "zh": "“이제 복사만 하면 돼요”——B 只剩下复印这一步了。",
+    "ja": "“이제 복사만 하면 돼요”とあるように、Bに残っているのはコピーだけです。",
+    "ko": "“이제 복사만 하면 돼요”라고 했으니 B에게 남은 일은 복사뿐이에요.",
+    "hi": "“이제 복사만 하면 돼요”: B के लिए अब सिर्फ़ कॉपी करना बाकी है।",
+    "ar": "“이제 복사만 하면 돼요” – لم يبقَ على B سوى النسخ.",
+    "ru": "“이제 복사만 하면 돼요” – B осталось только сделать копии.",
+    "tr": "“이제 복사만 하면 돼요” – B için yalnızca fotokopi çekmek kaldı."
+   }
+  },
+  {
+   "id": "ko1-1-L12",
+   "section": "listen",
+   "level": 2,
+   "type": "intent",
+   "script": [
+    {
+     "s": "A",
+     "t": "여보세요, 내일 저녁 일곱 시에 네 명 자리가 있어요?"
+    },
+    {
+     "s": "B",
+     "t": "네, 있습니다. 성함을 말씀해 주세요."
+    }
+   ],
+   "q": "손님이 전화한 이유는 무엇입니까?",
+   "options": [
+    "음식을 배달시키려고",
+    "자리를 예약하려고",
+    "가게 위치를 물으려고",
+    "예약을 취소하려고"
+   ],
+   "answer": 1,
+   "evidence": "네 명 자리가 있어요",
+   "why": {
+    "en": "“네 명 자리가 있어요” – asking for a table for four is a reservation.",
+    "vi": "“네 명 자리가 있어요” – hỏi bàn cho bốn người là đặt chỗ.",
+    "es": "“네 명 자리가 있어요” – preguntar por una mesa para cuatro es hacer una reserva.",
+    "pt": "“네 명 자리가 있어요” – perguntar por uma mesa para quatro é fazer uma reserva.",
+    "fr": "“네 명 자리가 있어요” – demander une table pour quatre, c'est une réservation.",
+    "de": "“네 명 자리가 있어요” – nach einem Tisch für vier zu fragen ist eine Reservierung.",
+    "id": "“네 명 자리가 있어요” – meminta meja untuk empat orang adalah reservasi.",
+    "th": "“네 명 자리가 있어요” – การขอที่นั่งสำหรับสี่คนคือการจอง",
+    "zh": "“네 명 자리가 있어요”——要四个人的座位，就是在订位。",
+    "ja": "“네 명 자리가 있어요”のように4人分の席を頼むのは予約です。",
+    "ko": "“네 명 자리가 있어요”처럼 네 사람 자리를 부탁하는 것은 예약이에요.",
+    "hi": "“네 명 자리가 있어요”: चार लोगों के लिए मेज़ माँगना आरक्षण है।",
+    "ar": "“네 명 자리가 있어요” – طلب طاولة لأربعة أشخاص هو حجز.",
+    "ru": "“네 명 자리가 있어요” – просьба о столике на четверых – это бронирование.",
+    "tr": "“네 명 자리가 있어요” – dört kişilik masa istemek rezervasyondur."
+   }
+  },
+  {
+   "id": "ko1-1-L13",
+   "section": "listen",
+   "level": 2,
+   "type": "detail",
+   "script": [
+    {
+     "s": "A",
+     "t": "손님, 이 바지는 어떠세요?"
+    },
+    {
+     "s": "B",
+     "t": "색은 마음에 드는데 좀 길어요."
+    },
+    {
+     "s": "A",
+     "t": "수선해 드릴게요. 돈은 안 내셔도 됩니다."
+    }
+   ],
+   "q": "들은 내용과 같은 것을 고르십시오.",
+   "options": [
+    "바지 수선은 무료입니다.",
+    "손님은 색이 싫다고 했습니다.",
+    "바지가 조금 짧습니다.",
+    "손님은 치마를 입어 봤습니다."
+   ],
+   "answer": 0,
+   "evidence": "돈은 안 내셔도 됩니다",
+   "why": {
+    "en": "“돈은 안 내셔도 됩니다” – no payment is needed for the alteration.",
+    "vi": "“돈은 안 내셔도 됩니다” – không phải trả tiền sửa quần.",
+    "es": "“돈은 안 내셔도 됩니다” – no hace falta pagar por el arreglo.",
+    "pt": "“돈은 안 내셔도 됩니다” – não é preciso pagar pelo ajuste.",
+    "fr": "“돈은 안 내셔도 됩니다” – la retouche est gratuite.",
+    "de": "“돈은 안 내셔도 됩니다” – für die Änderung muss nichts bezahlt werden.",
+    "id": "“돈은 안 내셔도 됩니다” – perubahan ukuran itu tidak perlu dibayar.",
+    "th": "“돈은 안 내셔도 됩니다” – การแก้เสื้อผ้านี้ไม่ต้องจ่ายเงิน",
+    "zh": "“돈은 안 내셔도 됩니다”——修改衣服不需要付钱。",
+    "ja": "“돈은 안 내셔도 됩니다”とあるように、お直しの代金は必要ありません。",
+    "ko": "“돈은 안 내셔도 됩니다”라고 했으니 옷 수선 비용을 낼 필요가 없어요.",
+    "hi": "“돈은 안 내셔도 됩니다”: कपड़ा ठीक कराने के पैसे नहीं देने हैं।",
+    "ar": "“돈은 안 내셔도 됩니다” – لا يلزم دفع أي مبلغ مقابل التعديل.",
+    "ru": "“돈은 안 내셔도 됩니다” – за подгонку одежды платить не нужно.",
+    "tr": "“돈은 안 내셔도 됩니다” – tadilat için ödeme gerekmiyor."
+   }
+  },
+  {
+   "id": "ko1-1-L14",
+   "section": "listen",
+   "level": 2,
+   "type": "announcement",
+   "script": [
+    {
+     "s": "A",
+     "t": "도서관에서 알려 드립니다. 내일은 청소를 해야 해서 오후 두 시부터 문을 엽니다."
+    }
+   ],
+   "q": "무엇에 대한 안내입니까?",
+   "options": [
+    "여는 시간 변경",
+    "새 책 소개",
+    "책 반납 방법",
+    "청소 직원 모집"
+   ],
+   "answer": 0,
+   "evidence": "오후 두 시부터 문을 엽니다",
+   "why": {
+    "en": "“오후 두 시부터 문을 엽니다” – it announces a later opening time.",
+    "vi": "“오후 두 시부터 문을 엽니다” – thông báo đổi giờ mở cửa.",
+    "es": "“오후 두 시부터 문을 엽니다” – anuncia que se abrirá más tarde.",
+    "pt": "“오후 두 시부터 문을 엽니다” – anuncia um horário de abertura mais tarde.",
+    "fr": "“오후 두 시부터 문을 엽니다” – on annonce une ouverture plus tardive.",
+    "de": "“오후 두 시부터 문을 엽니다” – es wird eine spätere Öffnungszeit angekündigt.",
+    "id": "“오후 두 시부터 문을 엽니다” – ini mengumumkan jam buka yang lebih siang.",
+    "th": "“오후 두 시부터 문을 엽니다” – เป็นการประกาศเวลาเปิดที่เลื่อนช้าลง",
+    "zh": "“오후 두 시부터 문을 엽니다”——这是在通知推迟后的开门时间。",
+    "ja": "“오후 두 시부터 문을 엽니다”は、開館が遅くなることを知らせています。",
+    "ko": "“오후 두 시부터 문을 엽니다”는 문 여는 시간이 늦어진다고 알리는 말이에요.",
+    "hi": "“오후 두 시부터 문을 엽니다” बताता है कि दरवाज़े अब देर से खुलेंगे।",
+    "ar": "“오후 두 시부터 문을 엽니다” – إعلان عن موعد افتتاح متأخر عن المعتاد.",
+    "ru": "“오후 두 시부터 문을 엽니다” – объявляют о более позднем времени открытия.",
+    "tr": "“오후 두 시부터 문을 엽니다” – daha geç bir açılış saati duyuruluyor."
+   }
+  },
+  {
+   "id": "ko1-1-L15",
+   "section": "listen",
+   "level": 2,
+   "type": "main-idea",
+   "script": [
+    {
+     "s": "A",
+     "t": "저는 아침을 꼭 먹어요. 아침을 먹으면 일할 때 힘이 나요. 바빠도 우유라도 마시는 게 좋아요."
+    }
+   ],
+   "q": "말하는 사람의 중심 생각을 고르십시오.",
+   "options": [
+    "아침을 거르지 않는 것이 좋다.",
+    "아침에는 우유만 마셔야 한다.",
+    "바쁠 때는 일을 줄여야 한다.",
+    "저녁을 일찍 먹는 것이 좋다."
+   ],
+   "answer": 0,
+   "evidence": "바빠도 우유라도 마시는 게 좋아요",
+   "why": {
+    "en": "“바빠도 우유라도 마시는 게 좋아요” – even when busy one should have something for breakfast.",
+    "vi": "“바빠도 우유라도 마시는 게 좋아요” – dù bận cũng nên ăn sáng chút gì.",
+    "es": "“바빠도 우유라도 마시는 게 좋아요” – incluso con prisa conviene desayunar algo.",
+    "pt": "“바빠도 우유라도 마시는 게 좋아요” – mesmo com pressa, é bom tomar algo no café da manhã.",
+    "fr": "“바빠도 우유라도 마시는 게 좋아요” – même pressé, il vaut mieux prendre quelque chose au petit-déjeuner.",
+    "de": "“바빠도 우유라도 마시는 게 좋아요” – auch wenn man viel zu tun hat, sollte man etwas frühstücken.",
+    "id": "“바빠도 우유라도 마시는 게 좋아요” – sesibuk apa pun, sebaiknya tetap mengonsumsi sesuatu untuk sarapan.",
+    "th": "“바빠도 우유라도 마시는 게 좋아요” – แม้จะยุ่งก็ควรกินหรือดื่มอะไรเป็นอาหารเช้าบ้าง",
+    "zh": "“바빠도 우유라도 마시는 게 좋아요”——即使再忙，早餐也应该吃喝点东西。",
+    "ja": "“바빠도 우유라도 마시는 게 좋아요”は、忙しくても朝に何か口にしたほうがよいという意味です。",
+    "ko": "“바빠도 우유라도 마시는 게 좋아요”는 바빠도 아침에 무언가를 먹어야 한다는 뜻이에요.",
+    "hi": "“바빠도 우유라도 마시는 게 좋아요”: व्यस्त होने पर भी सुबह कुछ न कुछ लेना चाहिए।",
+    "ar": "“바빠도 우유라도 마시는 게 좋아요” – حتى مع الانشغال ينبغي تناول شيء على الفطور.",
+    "ru": "“바빠도 우유라도 마시는 게 좋아요” – даже при занятости стоит что-нибудь съесть или выпить на завтрак.",
+    "tr": "“바빠도 우유라도 마시는 게 좋아요” – meşgul olunsa bile kahvaltıda bir şeyler yenip içilmelidir."
+   }
+  },
+  {
+   "id": "ko1-1-R01",
+   "section": "read",
+   "level": 1,
+   "type": "topic",
+   "passage": "사과를 좋아합니다. 바나나도 좋아합니다.",
+   "q": "무엇에 대한 이야기입니까?",
+   "options": [
+    "과일",
+    "계절",
+    "운동",
+    "옷"
+   ],
+   "answer": 0,
+   "evidence": "사과를 좋아합니다",
+   "why": {
+    "en": "“사과를 좋아합니다” – apples and bananas are fruit.",
+    "vi": "“사과를 좋아합니다” – táo và chuối là trái cây.",
+    "es": "“사과를 좋아합니다” – las manzanas y los plátanos son frutas.",
+    "pt": "“사과를 좋아합니다” – maçãs e bananas são frutas.",
+    "fr": "“사과를 좋아합니다” – les pommes et les bananes sont des fruits.",
+    "de": "“사과를 좋아합니다” – Äpfel und Bananen sind Obst.",
+    "id": "“사과를 좋아합니다” – apel dan pisang adalah buah.",
+    "th": "“사과를 좋아합니다” – แอปเปิลและกล้วยเป็นผลไม้",
+    "zh": "“사과를 좋아합니다”——苹果和香蕉都是水果。",
+    "ja": "“사과를 좋아합니다”のりんごやバナナは果物です。",
+    "ko": "“사과를 좋아합니다”에 나오는 사과와 바나나는 과일이에요.",
+    "hi": "“사과를 좋아합니다”: सेब और केले फल हैं।",
+    "ar": "“사과를 좋아합니다” – التفاح والموز من الفواكه.",
+    "ru": "“사과를 좋아합니다” – яблоки и бананы – это фрукты.",
+    "tr": "“사과를 좋아합니다” – elma ve muz meyvedir."
+   }
+  },
+  {
+   "id": "ko1-1-R02",
+   "section": "read",
+   "level": 1,
+   "type": "topic",
+   "passage": "저는 은행에서 일합니다. 형은 의사입니다.",
+   "q": "무엇에 대한 이야기입니까?",
+   "options": [
+    "취미",
+    "나이",
+    "고향",
+    "직업"
+   ],
+   "answer": 3,
+   "evidence": "형은 의사입니다",
+   "why": {
+    "en": "“형은 의사입니다” – jobs are being described.",
+    "vi": "“형은 의사입니다” – đang nói về nghề nghiệp.",
+    "es": "“형은 의사입니다” – se están describiendo profesiones.",
+    "pt": "“형은 의사입니다” – estão sendo descritas profissões.",
+    "fr": "“형은 의사입니다” – il est question de métiers.",
+    "de": "“형은 의사입니다” – es werden Berufe beschrieben.",
+    "id": "“형은 의사입니다” – yang sedang dijelaskan adalah pekerjaan.",
+    "th": "“형은 의사입니다” – กำลังพูดถึงอาชีพ",
+    "zh": "“형은 의사입니다”——这里描述的是职业。",
+    "ja": "“형은 의사입니다”は職業について述べています。",
+    "ko": "“형은 의사입니다”처럼 직업을 설명하고 있어요.",
+    "hi": "“형은 의사입니다” में पेशों के बारे में बताया जा रहा है।",
+    "ar": "“형은 의사입니다” – النص يصف المهن.",
+    "ru": "“형은 의사입니다” – описываются профессии.",
+    "tr": "“형은 의사입니다” – meslekler anlatılıyor."
+   }
+  },
+  {
+   "id": "ko1-1-R03",
+   "section": "read",
+   "level": 1,
+   "type": "cloze",
+   "passage": "목이 마릅니다. 그래서 (  )을 마십니다.",
+   "q": "(  )에 들어갈 가장 알맞은 것을 고르십시오.",
+   "options": [
+    "밥",
+    "빵",
+    "물",
+    "옷"
+   ],
+   "answer": 2,
+   "evidence": "목이 마릅니다",
+   "why": {
+    "en": "“목이 마릅니다” – thirst leads to drinking water.",
+    "vi": "“목이 마릅니다” – khát nên uống nước.",
+    "es": "“목이 마릅니다” – la sed lleva a beber agua.",
+    "pt": "“목이 마릅니다” – a sede leva a beber água.",
+    "fr": "“목이 마릅니다” – la soif conduit à boire de l'eau.",
+    "de": "“목이 마릅니다” – wer Durst hat, trinkt Wasser.",
+    "id": "“목이 마릅니다” – rasa haus membuat orang minum air.",
+    "th": "“목이 마릅니다” – ความกระหายนำไปสู่การดื่มน้ำ",
+    "zh": "“목이 마릅니다”——口渴了就要喝水。",
+    "ja": "“목이 마릅니다”のように、のどが渇くと水を飲みます。",
+    "ko": "“목이 마릅니다”처럼 목이 마르면 물을 마셔요.",
+    "hi": "“목이 마릅니다”: प्यास लगने पर पानी पिया जाता है।",
+    "ar": "“목이 마릅니다” – العطش يدفع إلى شرب الماء.",
+    "ru": "“목이 마릅니다” – когда хочется пить, пьют воду.",
+    "tr": "“목이 마릅니다” – susayınca su içilir."
+   }
+  },
+  {
+   "id": "ko1-1-R04",
+   "section": "read",
+   "level": 1,
+   "type": "cloze",
+   "passage": "방이 어둡습니다. 불을 (  ).",
+   "q": "(  )에 들어갈 가장 알맞은 것을 고르십시오.",
+   "options": [
+    "끕니다",
+    "닫습니다",
+    "씻습니다",
+    "켭니다"
+   ],
+   "answer": 3,
+   "evidence": "방이 어둡습니다",
+   "why": {
+    "en": "“방이 어둡습니다” – in a dark room you turn the light on.",
+    "vi": "“방이 어둡습니다” – phòng tối thì bật đèn.",
+    "es": "“방이 어둡습니다” – en una habitación oscura se enciende la luz.",
+    "pt": "“방이 어둡습니다” – em um quarto escuro, acende-se a luz.",
+    "fr": "“방이 어둡습니다” – dans une pièce sombre, on allume la lumière.",
+    "de": "“방이 어둡습니다” – in einem dunklen Zimmer macht man das Licht an.",
+    "id": "“방이 어둡습니다” – di kamar yang gelap, kita menyalakan lampu.",
+    "th": "“방이 어둡습니다” – ในห้องมืดเราจะเปิดไฟ",
+    "zh": "“방이 어둡습니다”——房间暗了就要开灯。",
+    "ja": "“방이 어둡습니다”のように部屋が暗ければ、電気をつけます。",
+    "ko": "“방이 어둡습니다”처럼 방이 어두우면 불을 켜요.",
+    "hi": "“방이 어둡습니다”: अँधेरे कमरे में बत्ती जलाई जाती है।",
+    "ar": "“방이 어둡습니다” – في الغرفة المظلمة تُشعل الضوء.",
+    "ru": "“방이 어둡습니다” – в тёмной комнате включают свет.",
+    "tr": "“방이 어둡습니다” – karanlık odada ışık açılır."
+   }
+  },
+  {
+   "id": "ko1-1-R05",
+   "section": "read",
+   "level": 1,
+   "type": "cloze",
+   "passage": "저는 매일 아침 공원(  ) 운동을 합니다.",
+   "q": "(  )에 들어갈 가장 알맞은 것을 고르십시오.",
+   "options": [
+    "에게",
+    "에서",
+    "보다",
+    "부터"
+   ],
+   "answer": 1,
+   "evidence": "운동을 합니다",
+   "why": {
+    "en": "“운동을 합니다” – 에서 marks where an action happens.",
+    "vi": "“운동을 합니다” – 에서 chỉ nơi diễn ra hành động.",
+    "es": "“운동을 합니다” – 에서 indica el lugar donde ocurre una acción.",
+    "pt": "“운동을 합니다” – 에서 marca onde uma ação acontece.",
+    "fr": "“운동을 합니다” – 에서 indique le lieu où se déroule une action.",
+    "de": "“운동을 합니다” – 에서 markiert den Ort, an dem eine Handlung stattfindet.",
+    "id": "“운동을 합니다” – 에서 menandai tempat suatu tindakan berlangsung.",
+    "th": "“운동을 합니다” – 에서 บอกสถานที่ที่การกระทำเกิดขึ้น",
+    "zh": "“운동을 합니다”——에서 标示动作发生的地点。",
+    "ja": "“운동을 합니다”の에서は、動作が行われる場所を示します。",
+    "ko": "“운동을 합니다”의 에서는 행동이 일어나는 장소를 나타내요.",
+    "hi": "“운동을 합니다” में 에서 वह जगह बताता है जहाँ क्रिया होती है।",
+    "ar": "“운동을 합니다” – تحدد 에서 المكان الذي يقع فيه الفعل.",
+    "ru": "“운동을 합니다” – частица 에서 указывает на место действия.",
+    "tr": "“운동을 합니다” – 에서, eylemin gerçekleştiği yeri belirtir."
+   }
+  },
+  {
+   "id": "ko1-1-R06",
+   "section": "read",
+   "level": 1,
+   "type": "notice",
+   "passage": "행복 수영장\n여는 시간: 오전 9시 ~ 오후 8시\n쉬는 날: 월요일",
+   "q": "맞지 않는 것을 고르십시오.",
+   "options": [
+    "오전 아홉 시에 문을 엽니다.",
+    "저녁 여덟 시에 문을 닫습니다.",
+    "월요일에도 수영할 수 있습니다.",
+    "일주일에 하루 쉽니다."
+   ],
+   "answer": 2,
+   "evidence": "쉬는 날: 월요일",
+   "why": {
+    "en": "“쉬는 날: 월요일” – it is closed on Mondays, so that option is false.",
+    "vi": "“쉬는 날: 월요일” – thứ Hai nghỉ nên câu này sai.",
+    "es": "“쉬는 날: 월요일” – cierra los lunes, así que esa opción es falsa.",
+    "pt": "“쉬는 날: 월요일” – fecha às segundas, então essa opção é falsa.",
+    "fr": "“쉬는 날: 월요일” – c'est fermé le lundi, cette option est donc fausse.",
+    "de": "“쉬는 날: 월요일” – montags ist geschlossen, daher ist diese Option falsch.",
+    "id": "“쉬는 날: 월요일” – tempat itu tutup setiap Senin, jadi pilihan tersebut salah.",
+    "th": "“쉬는 날: 월요일” – ร้านปิดทุกวันจันทร์ ตัวเลือกนั้นจึงผิด",
+    "zh": "“쉬는 날: 월요일”——每周一休息，所以该选项是错的。",
+    "ja": "“쉬는 날: 월요일”とあり月曜日は休みなので、その選択肢は誤りです。",
+    "ko": "“쉬는 날: 월요일”이라서 월요일에는 문을 닫으므로 그 선택지는 틀려요.",
+    "hi": "“쉬는 날: 월요일”: सोमवार को बंद रहता है, इसलिए वह विकल्प गलत है।",
+    "ar": "“쉬는 날: 월요일” – المكان مغلق أيام الاثنين، لذا فهذا الخيار خاطئ.",
+    "ru": "“쉬는 날: 월요일” – по понедельникам закрыто, значит этот вариант неверен.",
+    "tr": "“쉬는 날: 월요일” – pazartesileri kapalı, bu yüzden o seçenek yanlıştır."
+   }
+  },
+  {
+   "id": "ko1-1-R07",
+   "section": "read",
+   "level": 1,
+   "type": "same",
+   "passage": "저는 주말에 요리를 배웁니다. 지난주에는 불고기를 만들었습니다. 가족들이 맛있게 먹었습니다.",
+   "q": "내용과 같은 것을 고르십시오.",
+   "options": [
+    "저는 평일에 요리를 배웁니다.",
+    "지난주에 불고기를 만들었습니다.",
+    "불고기는 가족이 만들었습니다.",
+    "가족들은 음식을 안 먹었습니다."
+   ],
+   "answer": 1,
+   "evidence": "지난주에는 불고기를 만들었습니다",
+   "why": {
+    "en": "“지난주에는 불고기를 만들었습니다” – the writer made bulgogi last week.",
+    "vi": "“지난주에는 불고기를 만들었습니다” – tuần trước người viết làm bulgogi.",
+    "es": "“지난주에는 불고기를 만들었습니다” – el autor preparó bulgogi la semana pasada.",
+    "pt": "“지난주에는 불고기를 만들었습니다” – quem escreve fez bulgogi na semana passada.",
+    "fr": "“지난주에는 불고기를 만들었습니다” – l'auteur a préparé du bulgogi la semaine dernière.",
+    "de": "“지난주에는 불고기를 만들었습니다” – die schreibende Person hat letzte Woche Bulgogi gemacht.",
+    "id": "“지난주에는 불고기를 만들었습니다” – penulis memasak bulgogi minggu lalu.",
+    "th": "“지난주에는 불고기를 만들었습니다” – ผู้เขียนทำพุลโกกิเมื่อสัปดาห์ที่แล้ว",
+    "zh": "“지난주에는 불고기를 만들었습니다”——作者上周做了烤肉。",
+    "ja": "“지난주에는 불고기를 만들었습니다”とあるように、筆者は先週プルコギを作りました。",
+    "ko": "“지난주에는 불고기를 만들었습니다”라고 했으니 글쓴이는 지난주에 불고기를 만들었어요.",
+    "hi": "“지난주에는 불고기를 만들었습니다”: लेखक ने पिछले हफ़्ते बुलगोगी बनाई थी।",
+    "ar": "“지난주에는 불고기를 만들었습니다” – أعدّ الكاتب البولغوغي في الأسبوع الماضي.",
+    "ru": "“지난주에는 불고기를 만들었습니다” – на прошлой неделе автор готовил пулькоги.",
+    "tr": "“지난주에는 불고기를 만들었습니다” – yazar geçen hafta bulgogi yaptı."
+   }
+  },
+  {
+   "id": "ko1-1-R08",
+   "section": "read",
+   "level": 1,
+   "type": "same",
+   "passage": "우리 교실에는 학생이 열 명 있습니다. 모두 다른 나라에서 왔습니다.",
+   "q": "내용과 같은 것을 고르십시오.",
+   "options": [
+    "교실에 선생님이 열 명입니다.",
+    "학생들은 같은 나라 사람입니다.",
+    "학생은 아홉 명만 있습니다.",
+    "학생들의 나라는 서로 다릅니다."
+   ],
+   "answer": 3,
+   "evidence": "모두 다른 나라에서 왔습니다",
+   "why": {
+    "en": "“모두 다른 나라에서 왔습니다” – each student is from a different country.",
+    "vi": "“모두 다른 나라에서 왔습니다” – mỗi học sinh đến từ một nước.",
+    "es": "“모두 다른 나라에서 왔습니다” – cada estudiante es de un país distinto.",
+    "pt": "“모두 다른 나라에서 왔습니다” – cada aluno é de um país diferente.",
+    "fr": "“모두 다른 나라에서 왔습니다” – chaque élève vient d'un pays différent.",
+    "de": "“모두 다른 나라에서 왔습니다” – alle Lernenden kommen aus verschiedenen Ländern.",
+    "id": "“모두 다른 나라에서 왔습니다” – setiap siswa berasal dari negara yang berbeda.",
+    "th": "“모두 다른 나라에서 왔습니다” – นักเรียนแต่ละคนมาจากคนละประเทศ",
+    "zh": "“모두 다른 나라에서 왔습니다”——每个学生都来自不同的国家。",
+    "ja": "“모두 다른 나라에서 왔습니다”とあるように、学生はそれぞれ違う国から来ました。",
+    "ko": "“모두 다른 나라에서 왔습니다”라고 했으니 학생마다 온 나라가 달라요.",
+    "hi": "“모두 다른 나라에서 왔습니다”: हर विद्यार्थी अलग देश से आया है।",
+    "ar": "“모두 다른 나라에서 왔습니다” – جاء كل طالب من بلد مختلف.",
+    "ru": "“모두 다른 나라에서 왔습니다” – все ученики приехали из разных стран.",
+    "tr": "“모두 다른 나라에서 왔습니다” – her öğrenci farklı bir ülkeden gelmiş."
+   }
+  },
+  {
+   "id": "ko1-1-R09",
+   "section": "read",
+   "level": 2,
+   "type": "cloze",
+   "passage": "감기에 걸렸습니다. 약을 먹고 푹 (  ) 괜찮아질 겁니다.",
+   "q": "(  )에 들어갈 가장 알맞은 것을 고르십시오.",
+   "options": [
+    "쉬지만",
+    "쉬러",
+    "쉬면",
+    "쉬거나"
+   ],
+   "answer": 2,
+   "evidence": "괜찮아질 겁니다",
+   "why": {
+    "en": "“괜찮아질 겁니다” – a condition (-면) leads to getting better.",
+    "vi": "“괜찮아질 겁니다” – điều kiện -면 thì sẽ đỡ.",
+    "es": "“괜찮아질 겁니다” – una condición (-면) lleva a mejorar.",
+    "pt": "“괜찮아질 겁니다” – uma condição (-면) leva à melhora.",
+    "fr": "“괜찮아질 겁니다” – une condition (-면) mène à une amélioration.",
+    "de": "“괜찮아질 겁니다” – eine Bedingung (-면) führt dazu, dass es besser wird.",
+    "id": "“괜찮아질 겁니다” – suatu syarat (-면) membawa pada keadaan yang membaik.",
+    "th": "“괜찮아질 겁니다” – เงื่อนไข (-면) นำไปสู่อาการที่ดีขึ้น",
+    "zh": "“괜찮아질 겁니다”——满足某个条件（-면）就会好转。",
+    "ja": "“괜찮아질 겁니다”は、条件(-면)が満たされればよくなるという意味です。",
+    "ko": "“괜찮아질 겁니다”는 조건(-면)이 맞으면 좋아진다는 뜻이에요.",
+    "hi": "“괜찮아질 겁니다”: शर्त (-면) पूरी होने पर हालत बेहतर होगी।",
+    "ar": "“괜찮아질 겁니다” – شرط (-면) يؤدي إلى التحسن.",
+    "ru": "“괜찮아질 겁니다” – условие (-면) ведёт к улучшению.",
+    "tr": "“괜찮아질 겁니다” – bir koşul (-면) iyileşmeye götürür."
+   }
+  },
+  {
+   "id": "ko1-1-R10",
+   "section": "read",
+   "level": 2,
+   "type": "main-idea",
+   "passage": "저는 요즘 자전거로 회사에 갑니다. 교통비도 안 들고 건강에도 좋습니다. 여러분도 한번 해 보세요.",
+   "q": "중심 생각을 고르십시오.",
+   "options": [
+    "회사는 집에서 가까워야 합니다.",
+    "교통비를 더 올려야 합니다.",
+    "자전거는 비싸서 사기 어렵습니다.",
+    "자전거 출근은 좋은 점이 많습니다."
+   ],
+   "answer": 3,
+   "evidence": "교통비도 안 들고 건강에도 좋습니다",
+   "why": {
+    "en": "“교통비도 안 들고 건강에도 좋습니다” – it lists benefits of cycling to work.",
+    "vi": "“교통비도 안 들고 건강에도 좋습니다” – nêu lợi ích của việc đạp xe đi làm.",
+    "es": "“교통비도 안 들고 건강에도 좋습니다” – enumera las ventajas de ir al trabajo en bicicleta.",
+    "pt": "“교통비도 안 들고 건강에도 좋습니다” – lista as vantagens de ir de bicicleta ao trabalho.",
+    "fr": "“교통비도 안 들고 건강에도 좋습니다” – le texte énumère les avantages d'aller au travail à vélo.",
+    "de": "“교통비도 안 들고 건강에도 좋습니다” – es werden Vorteile des Radfahrens zur Arbeit aufgezählt.",
+    "id": "“교통비도 안 들고 건강에도 좋습니다” – kalimat ini menyebutkan manfaat bersepeda ke tempat kerja.",
+    "th": "“교통비도 안 들고 건강에도 좋습니다” – ระบุข้อดีของการปั่นจักรยานไปทำงาน",
+    "zh": "“교통비도 안 들고 건강에도 좋습니다”——列举了骑车上班的好处。",
+    "ja": "“교통비도 안 들고 건강에도 좋습니다”は、自転車通勤の利点を挙げています。",
+    "ko": "“교통비도 안 들고 건강에도 좋습니다”는 자전거로 출근할 때의 좋은 점을 말해요.",
+    "hi": "“교통비도 안 들고 건강에도 좋습니다” साइकिल से दफ़्तर जाने के फ़ायदे गिनाता है।",
+    "ar": "“교통비도 안 들고 건강에도 좋습니다” – يعدد النص فوائد الذهاب إلى العمل بالدراجة.",
+    "ru": "“교통비도 안 들고 건강에도 좋습니다” – перечисляются преимущества поездок на работу на велосипеде.",
+    "tr": "“교통비도 안 들고 건강에도 좋습니다” – işe bisikletle gitmenin yararları sıralanıyor."
+   }
+  },
+  {
+   "id": "ko1-1-R11",
+   "section": "read",
+   "level": 2,
+   "type": "order",
+   "passage": "(가) 그래서 서점에 갔습니다.\n(나) 한국어 사전이 필요했습니다.\n(다) 하지만 사전이 다 팔리고 없었습니다.\n(라) 결국 인터넷으로 주문했습니다.",
+   "q": "순서대로 맞게 나열한 것을 고르십시오.",
+   "options": [
+    "(가)-(나)-(라)-(다)",
+    "(나)-(가)-(다)-(라)",
+    "(나)-(라)-(가)-(다)",
+    "(다)-(가)-(나)-(라)"
+   ],
+   "answer": 1,
+   "evidence": "그래서 서점에 갔습니다",
+   "why": {
+    "en": "“그래서 서점에 갔습니다” – need, then shop, sold out, then online order.",
+    "vi": "“그래서 서점에 갔습니다” – cần, ra hiệu sách, hết hàng, đặt mạng.",
+    "es": "“그래서 서점에 갔습니다” – necesidad, luego la librería, agotado y después pedido en línea.",
+    "pt": "“그래서 서점에 갔습니다” – necessidade, depois a livraria, esgotado e então pedido on-line.",
+    "fr": "“그래서 서점에 갔습니다” – besoin, puis librairie, rupture de stock, puis commande en ligne.",
+    "de": "“그래서 서점에 갔습니다” – Bedarf, dann Buchladen, ausverkauft, dann Online-Bestellung.",
+    "id": "“그래서 서점에 갔습니다” – urutannya: butuh, pergi ke toko, stok habis, lalu pesan daring.",
+    "th": "“그래서 서점에 갔습니다” – ลำดับคือ ต้องการ ไปร้านหนังสือ ของหมด แล้วสั่งออนไลน์",
+    "zh": "“그래서 서점에 갔습니다”——顺序是：需要、去书店、卖完了、网上订购。",
+    "ja": "“그래서 서점에 갔습니다”の順序は、必要になる、店へ行く、品切れ、ネット注文です。",
+    "ko": "“그래서 서점에 갔습니다”를 보면 필요함, 서점 방문, 품절, 인터넷 주문의 순서예요.",
+    "hi": "“그래서 서점에 갔습니다”: क्रम है ज़रूरत, दुकान जाना, किताब खत्म होना, फिर ऑनलाइन ऑर्डर।",
+    "ar": "“그래서 서점에 갔습니다” – حاجة، ثم المتجر، ثم نفاد الكمية، ثم الطلب عبر الإنترنت.",
+    "ru": "“그래서 서점에 갔습니다” – сначала потребность, затем магазин, всё распродано, потом заказ онлайн.",
+    "tr": "“그래서 서점에 갔습니다” – önce ihtiyaç, sonra dükkân, tükenmiş, ardından internetten sipariş."
+   }
+  },
+  {
+   "id": "ko1-1-R12",
+   "section": "read",
+   "level": 2,
+   "type": "message",
+   "passage": "지은 씨, 저 준호예요. 갑자기 일이 생겨서 약속 시간에 좀 늦을 것 같아요. 여섯 시 말고 일곱 시에 만나요.",
+   "q": "왜 이 글을 썼습니까?",
+   "options": [
+    "약속 장소를 알리려고",
+    "저녁 식사를 초대하려고",
+    "일을 부탁하려고",
+    "약속 시간을 바꾸려고"
+   ],
+   "answer": 3,
+   "evidence": "여섯 시 말고 일곱 시에 만나요",
+   "why": {
+    "en": "“여섯 시 말고 일곱 시에 만나요” – he moves the meeting from six to seven.",
+    "vi": "“여섯 시 말고 일곱 시에 만나요” – đổi giờ hẹn từ 6 sang 7 giờ.",
+    "es": "“여섯 시 말고 일곱 시에 만나요” – él cambia la cita de las seis a las siete.",
+    "pt": "“여섯 시 말고 일곱 시에 만나요” – ele muda o encontro das seis para as sete.",
+    "fr": "“여섯 시 말고 일곱 시에 만나요” – il déplace le rendez-vous de six heures à sept heures.",
+    "de": "“여섯 시 말고 일곱 시에 만나요” – er verlegt das Treffen von sechs auf sieben Uhr.",
+    "id": "“여섯 시 말고 일곱 시에 만나요” – ia memindahkan waktu pertemuan dari pukul enam ke pukul tujuh.",
+    "th": "“여섯 시 말고 일곱 시에 만나요” – เขาเลื่อนเวลานัดจากหกโมงเป็นเจ็ดโมง",
+    "zh": "“여섯 시 말고 일곱 시에 만나요”——他把见面时间从六点改到了七点。",
+    "ja": "“여섯 시 말고 일곱 시에 만나요”とあるように、彼は約束を6時から7時に変えています。",
+    "ko": "“여섯 시 말고 일곱 시에 만나요”라고 하며 약속 시간을 여섯 시에서 일곱 시로 바꿔요.",
+    "hi": "“여섯 시 말고 일곱 시에 만나요”: वह मिलने का समय छह से बदलकर सात बजे करता है।",
+    "ar": "“여섯 시 말고 일곱 시에 만나요” – يغيّر موعد اللقاء من السادسة إلى السابعة.",
+    "ru": "“여섯 시 말고 일곱 시에 만나요” – он переносит встречу с шести на семь.",
+    "tr": "“여섯 시 말고 일곱 시에 만나요” – buluşmayı altıdan yediye alıyor."
+   }
+  },
+  {
+   "id": "ko1-1-R13",
+   "section": "read",
+   "level": 2,
+   "type": "same",
+   "passage": "우리 동네 시장은 오전에는 조용하지만 저녁이 되면 사람이 많아집니다. 저녁에는 반찬 값을 깎아 주기 때문입니다.",
+   "q": "내용과 같은 것을 고르십시오.",
+   "options": [
+    "시장은 오전에 가장 복잡합니다.",
+    "저녁에는 반찬 가게가 쉽니다.",
+    "저녁에는 반찬을 더 싸게 살 수 있습니다.",
+    "오전에만 값을 깎아 줍니다."
+   ],
+   "answer": 2,
+   "evidence": "저녁에는 반찬 값을 깎아 주기 때문입니다",
+   "why": {
+    "en": "“저녁에는 반찬 값을 깎아 주기 때문입니다” – side dishes are discounted in the evening.",
+    "vi": "“저녁에는 반찬 값을 깎아 주기 때문입니다” – buổi tối món ăn kèm được giảm giá.",
+    "es": "“저녁에는 반찬 값을 깎아 주기 때문입니다” – por la tarde rebajan los acompañamientos.",
+    "pt": "“저녁에는 반찬 값을 깎아 주기 때문입니다” – à noite os acompanhamentos têm desconto.",
+    "fr": "“저녁에는 반찬 값을 깎아 주기 때문입니다” – les accompagnements sont moins chers le soir.",
+    "de": "“저녁에는 반찬 값을 깎아 주기 때문입니다” – abends gibt es Rabatt auf die Beilagen.",
+    "id": "“저녁에는 반찬 값을 깎아 주기 때문입니다” – lauk-pauk didiskon pada sore hari.",
+    "th": "“저녁에는 반찬 값을 깎아 주기 때문입니다” – เพราะช่วงเย็นมีการลดราคากับข้าว",
+    "zh": "“저녁에는 반찬 값을 깎아 주기 때문입니다”——因为晚上小菜打折。",
+    "ja": "“저녁에는 반찬 값을 깎아 주기 때문입니다”とあるように、夕方はおかずが値引きされます。",
+    "ko": "“저녁에는 반찬 값을 깎아 주기 때문입니다”라고 했으니 저녁에는 반찬을 싸게 팔아요.",
+    "hi": "“저녁에는 반찬 값을 깎아 주기 때문입니다”: शाम को साइड डिश पर छूट मिलती है।",
+    "ar": "“저녁에는 반찬 값을 깎아 주기 때문입니다” – تُخفَّض أسعار الأطباق الجانبية في المساء.",
+    "ru": "“저녁에는 반찬 값을 깎아 주기 때문입니다” – вечером на гарниры делают скидку.",
+    "tr": "“저녁에는 반찬 값을 깎아 주기 때문입니다” – akşamları garnitürlerde indirim yapılıyor."
+   }
+  },
+  {
+   "id": "ko1-1-R14",
+   "section": "read",
+   "level": 2,
+   "type": "insert",
+   "passage": "저는 작은 화분을 키웁니다. (㉠) 처음에는 잎이 두 개뿐이었습니다. (㉡) 지금은 잎이 열 개가 넘습니다.\n<보기> 저는 매일 물을 주고 햇빛도 보여 주었습니다.",
+   "q": "<보기>의 문장이 들어갈 곳을 고르십시오.",
+   "options": [
+    "㉠",
+    "글의 맨 앞",
+    "㉡",
+    "글의 맨 끝"
+   ],
+   "answer": 2,
+   "evidence": "처음에는 잎이 두 개뿐이었습니다",
+   "why": {
+    "en": "“처음에는 잎이 두 개뿐이었습니다” – the care comes between the start and the present state.",
+    "vi": "“처음에는 잎이 두 개뿐이었습니다” – việc chăm sóc nằm giữa lúc đầu và hiện tại.",
+    "es": "“처음에는 잎이 두 개뿐이었습니다” – los cuidados van entre el inicio y el estado actual.",
+    "pt": "“처음에는 잎이 두 개뿐이었습니다” – os cuidados vêm entre o começo e o estado atual.",
+    "fr": "“처음에는 잎이 두 개뿐이었습니다” – les soins se placent entre le début et l'état actuel.",
+    "de": "“처음에는 잎이 두 개뿐이었습니다” – die Pflege liegt zwischen dem Anfang und dem heutigen Zustand.",
+    "id": "“처음에는 잎이 두 개뿐이었습니다” – perawatan terjadi di antara keadaan awal dan keadaan sekarang.",
+    "th": "“처음에는 잎이 두 개뿐이었습니다” – การดูแลอยู่ระหว่างตอนเริ่มต้นกับสภาพในปัจจุบัน",
+    "zh": "“처음에는 잎이 두 개뿐이었습니다”——照料发生在最初状态和现在状态之间。",
+    "ja": "“처음에는 잎이 두 개뿐이었습니다”とあるので、世話の内容は最初の状態と今の状態の間に入ります。",
+    "ko": "“처음에는 잎이 두 개뿐이었습니다”라고 했으니 돌본 내용은 처음과 지금 상태 사이에 들어가요.",
+    "hi": "“처음에는 잎이 두 개뿐이었습니다”: देखभाल वाली बात शुरुआती हालत और अभी की हालत के बीच आती है।",
+    "ar": "“처음에는 잎이 두 개뿐이었습니다” – تأتي العناية بين الحالة الأولى والحالة الحالية.",
+    "ru": "“처음에는 잎이 두 개뿐이었습니다” – уход за растением идёт между начальным и нынешним состоянием.",
+    "tr": "“처음에는 잎이 두 개뿐이었습니다” – bakım, başlangıç ile şimdiki durum arasında yer alır."
+   }
+  },
+  {
+   "id": "ko1-1-R15",
+   "section": "read",
+   "level": 2,
+   "type": "inference",
+   "passage": "어렸을 때 저는 사람들 앞에서 말하는 것이 무서웠습니다. 그런데 연극반에 들어간 후에는 발표 시간이 기다려집니다.",
+   "q": "이 사람에 대해 알 수 있는 것은 무엇입니까?",
+   "options": [
+    "연극반 활동 뒤에 자신감이 생겼습니다.",
+    "지금도 발표를 아주 무서워합니다.",
+    "어릴 때부터 배우가 되고 싶었습니다.",
+    "연극반을 그만두고 싶어 합니다."
+   ],
+   "answer": 0,
+   "evidence": "연극반에 들어간 후에는 발표 시간이 기다려집니다",
+   "why": {
+    "en": "“연극반에 들어간 후에는 발표 시간이 기다려집니다” – now looking forward to presenting shows new confidence.",
+    "vi": "“연극반에 들어간 후에는 발표 시간이 기다려집니다” – giờ mong được thuyết trình, tức đã tự tin.",
+    "es": "“연극반에 들어간 후에는 발표 시간이 기다려집니다” – que ahora espere con ganas las presentaciones muestra una nueva confianza.",
+    "pt": "“연극반에 들어간 후에는 발표 시간이 기다려집니다” – agora esperar ansiosamente as apresentações mostra uma nova confiança.",
+    "fr": "“연극반에 들어간 후에는 발표 시간이 기다려집니다” – attendre désormais les exposés avec impatience montre une confiance nouvelle.",
+    "de": "“연극반에 들어간 후에는 발표 시간이 기다려집니다” – dass man sich nun auf Vorträge freut, zeigt neues Selbstvertrauen.",
+    "id": "“연극반에 들어간 후에는 발표 시간이 기다려집니다” – kini ia menantikan waktu presentasi, tanda kepercayaan diri yang baru.",
+    "th": "“연극반에 들어간 후에는 발표 시간이 기다려집니다” – การที่ตอนนี้รอคอยเวลานำเสนอแสดงถึงความมั่นใจที่เพิ่งมี",
+    "zh": "“연극반에 들어간 후에는 발표 시간이 기다려집니다”——现在期待发表时间，说明有了新的自信。",
+    "ja": "“연극반에 들어간 후에는 발표 시간이 기다려집니다”の、今では発表が楽しみだという内容は、自信がついたことを示します。",
+    "ko": "“연극반에 들어간 후에는 발표 시간이 기다려집니다”에서 이제 발표를 기다린다는 것은 자신감이 생겼다는 뜻이에요.",
+    "hi": "“연극반에 들어간 후에는 발표 시간이 기다려집니다”: अब प्रस्तुति का इंतज़ार रहना नया आत्मविश्वास दिखाता है।",
+    "ar": "“연극반에 들어간 후에는 발표 시간이 기다려집니다” – ترقّبه الآن لوقت العرض يدل على ثقة جديدة.",
+    "ru": "“연극반에 들어간 후에는 발표 시간이 기다려집니다” – то, что теперь выступлений ждут с нетерпением, показывает новую уверенность.",
+    "tr": "“연극반에 들어간 후에는 발표 시간이 기다려집니다” – artık sunumu iple çekmesi yeni kazandığı özgüveni gösteriyor."
+   }
+  }
+ ]
+}

@@ -34,7 +34,7 @@ export const ghApi = async (env, u, f = fetch) => {
 };
 // Quảng cáo (docs/ADS.md): cờ công khai + khóa chỉ quản trị (eCPM ước tính USD/1000 lượt, ngưỡng cổng giữ chân %, cỡ mẫu tối thiểu, checklist sẵn sàng)
 const ADS_KEYS = [...ADS_PUBLIC, 'ads_ecpm_web', 'ads_ecpm_android', 'ads_ecpm_ios', 'ads_guard_pct', 'ads_guard_min', 'ads_ready', 'ads_meta_capi']; // ads_meta_capi = '1' bật chuyển lượt cài/kích hoạt sang Meta CAPI (functions/api/_meta_capi.js; KHÔNG công khai ở /api/config) // ads_ready = JSON trạng thái nhập tay của thẻ "Sẵn sàng bật quảng cáo" (duyệt AdSense/AdMob, IRS, CMP…) – không phải cờ, không tới /api/config
-const CONFIG_KEYS = ['banner', 'banner_url', 'banner_level', 'ai_user', 'ai_anon', 'ai_global', 'alert_errors', 'note', 'hit_rate', 'vocab_img', 'vocab_img_pct', 'ret', 'ret_pct', 'ux1', 'ux1_pct', 'offline_pack', 'pt_pilot', 'es_course', 'es_course_pct', 'es_kill', 'fr_course', 'fr_course_pct', 'fr_kill', 'ja_course', 'ja_course_pct', 'ja_kill', 'ko_course', 'ko_course_pct', 'ko_kill', 'importdeck', 'rem_lsn', 'ret_tmr', ...ADS_KEYS];
+const CONFIG_KEYS = ['banner', 'banner_url', 'banner_level', 'ai_user', 'ai_anon', 'ai_global', 'alert_errors', 'note', 'hit_rate', 'vocab_img', 'vocab_img_pct', 'ret', 'ret_pct', 'ux1', 'ux1_pct', 'offline_pack', 'pt_pilot', 'pt_course', 'pt_course_pct', 'pt_kill', 'es_course', 'es_course_pct', 'es_kill', 'fr_course', 'fr_course_pct', 'fr_kill', 'ja_course', 'ja_course_pct', 'ja_kill', 'ko_course', 'ko_course_pct', 'ko_kill', 'importdeck', 'rem_lsn', 'ret_tmr', ...ADS_KEYS];
 const DAY = 86400e3;
 // Ngôn ngữ giao diện quản trị: máy khách gửi ui: 'vi' | 'en' (thiếu = 'vi', tương thích cũ) – chỉ áp cho vài câu hiển thị
 const tx = (b, vi, en) => (b && b.ui === 'en' ? en : vi);
@@ -88,6 +88,8 @@ async function setup(db) {
   await db.prepare('ALTER TABLE users ADD COLUMN notes TEXT').run().catch(() => {});
   await db.prepare('ALTER TABLE users ADD COLUMN cc TEXT').run().catch(() => {}); // quốc gia lần đồng bộ gần nhất (sync.js)
   await db.prepare('CREATE INDEX IF NOT EXISTS idx_users_cc ON users (cc)').run().catch(() => {});
+  await db.prepare('ALTER TABLE users ADD COLUMN lang TEXT').run().catch(() => {}); // ngôn ngữ giao diện lần đồng bộ gần nhất (sync.js userMeta)
+  await db.prepare('CREATE INDEX IF NOT EXISTS idx_users_lang ON users (lang)').run().catch(() => {});
   // Xóa mềm (thao tác hàng loạt): deleted = lúc xóa; sau 30 ngày purgeDeleted() xóa thật (deleteUserData). blocked = 2 = khóa vì đang chờ xóa (sync.js chặn mọi blocked ≠ 0)
   await db.prepare('ALTER TABLE users ADD COLUMN deleted INTEGER').run().catch(() => {});
   await db.prepare('CREATE INDEX IF NOT EXISTS idx_users_del ON users (deleted)').run().catch(() => {});
@@ -157,6 +159,8 @@ function userWhere(b, env) {
   if (/^(web|ios|android|ext|app)$/.test(b.plat || '')) { a.push(b.plat); w.push('plat = ?' + a.length); }
   if (b.cc === '??') w.push('cc IS NULL'); // chưa rõ quốc gia (tài khoản chưa đồng bộ lại từ khi có cột cc)
   else if (/^[A-Z][A-Z1-9]$/.test(b.cc || '')) { a.push(b.cc); w.push('cc = ?' + a.length); }
+  if (b.lang === '??') w.push('lang IS NULL'); // chưa rõ ngôn ngữ (chưa đồng bộ lại từ khi có cột lang)
+  else if (/^[a-z]{2,3}(-[A-Za-z0-9]{2,8})?$/.test(b.lang || '')) { a.push(b.lang); w.push('lang = ?' + a.length); }
   // Ngày tham gia (YYYY-MM-DD, giờ Việt Nam như biểu đồ đăng ký): từ ngày … đến hết ngày …
   const day = (x, end) => /^\d{4}-\d{2}-\d{2}$/.test(x || '') ? Date.parse(x + 'T00:00:00+07:00') + (end ? DAY : 0) : NaN;
   const from = day(b.from), to = day(b.to, 1);
@@ -175,7 +179,7 @@ function userWhere(b, env) {
   return { sql: ' WHERE ' + w.join(' AND '), args: a, order: orderOf(b.sort, b.dir), admins };
 }
 // Sắp xếp theo cột (danh sách trắng – không bao giờ ghép chuỗi máy khách vào SQL); sort cũ new/old/n giữ nguyên nghĩa
-const SORT_COLS = { seen: 'seen', created: 'created', n: 'n', email: "lower(COALESCE(email, ''))", name: "lower(COALESCE(name, ''))", plat: "COALESCE(plat, '')", cc: "COALESCE(cc, '')", deleted: 'deleted' };
+const SORT_COLS = { seen: 'seen', created: 'created', n: 'n', email: "lower(COALESCE(email, ''))", name: "lower(COALESCE(name, ''))", plat: "COALESCE(plat, '')", cc: "COALESCE(cc, '')", lang: "COALESCE(lang, '')", deleted: 'deleted' };
 function orderOf(sort, dir) {
   if (sort === 'new') return 'created DESC'; if (sort === 'old') return 'created ASC'; if (sort === 'n' && !dir) return 'n DESC, seen DESC';
   const c = SORT_COLS[sort] || 'seen', d = dir === 'asc' ? 'ASC' : 'DESC';
@@ -387,14 +391,15 @@ export const OPS = {
     await purgeDeleted(db).catch(() => {}); // xóa thật các tài khoản đã xóa mềm > 30 ngày (≤ 25/lượt, đọc chỉ mục idx_users_del – không có việc nền)
     const f = userWhere(b, env), off = Math.max(0, Math.floor(+b.offset || 0)), now = Date.now(), lim = [25, 50, 100, 200].includes(+b.limit) ? +b.limit : 50;
     const [rows, cnt, k, plats] = await Promise.all([
-      all(db, `SELECT uid, email, name, created, seen, plat, n, COALESCE(blocked, 0) AS blocked, tags, cc, deleted, EXISTS (SELECT 1 FROM quota_allow q WHERE q.id = 'u:' || users.uid) AS ai FROM users${f.sql} ORDER BY ${f.order} LIMIT ${lim} OFFSET ${off}`, ...f.args),
+      all(db, `SELECT uid, email, name, created, seen, plat, n, COALESCE(blocked, 0) AS blocked, tags, cc, lang, deleted, EXISTS (SELECT 1 FROM quota_allow q WHERE q.id = 'u:' || users.uid) AS ai FROM users${f.sql} ORDER BY ${f.order} LIMIT ${lim} OFFSET ${off}`, ...f.args),
       one(db, `SELECT COUNT(*) AS n FROM users${f.sql}`, ...f.args),
       one(db, 'SELECT SUM(deleted IS NULL) AS total, SUM(deleted IS NULL AND seen > ?1) AS act1, SUM(deleted IS NULL AND seen > ?2) AS act7, SUM(deleted IS NULL AND seen > ?3) AS act30, SUM(deleted IS NULL AND created > ?2) AS new7, SUM(deleted IS NOT NULL) AS trash, SUM(deleted IS NULL AND COALESCE(blocked, 0) = 1) AS blocked FROM users', now - DAY, now - 7 * DAY, now - 30 * DAY),
       all(db, "SELECT COALESCE(plat, '') AS k, COUNT(*) AS n FROM users WHERE deleted IS NULL GROUP BY k ORDER BY n DESC"),
     ]);
     // Người dùng theo quốc gia (chỉ đọc chỉ mục idx_users_cc; đệm 5 phút ở Cache API – trang quản trị lọc/lật trang không đọc lại D1)
     const countries = await cached('admin-users-cc', 300, () => all(db, "SELECT COALESCE(cc, '') AS k, COUNT(*) AS n FROM users GROUP BY cc ORDER BY n DESC LIMIT 250")).catch(() => []);
-    return { rows: rows.map(r => ({ ...r, ai: +r.ai ? 1 : 0, isAdmin: isAdm(f.admins, r.email) })), filtered: cnt.n || 0, total: k.total || 0, kpi: k, plats, countries, offset: off, limit: lim };
+    const langs = await cached('admin-users-lang', 300, () => all(db, "SELECT COALESCE(lang, '') AS k, COUNT(*) AS n FROM users WHERE deleted IS NULL GROUP BY lang ORDER BY n DESC LIMIT 100")).catch(() => []); // ngôn ngữ giao diện (chỉ mục idx_users_lang)
+    return { rows: rows.map(r => ({ ...r, ai: +r.ai ? 1 : 0, isAdmin: isAdm(f.admins, r.email) })), filtered: cnt.n || 0, total: k.total || 0, kpi: k, plats, countries, langs, offset: off, limit: lim };
   },
   // Biểu đồ tab Người dùng (đệm 10 phút): đăng ký 90 ngày (giờ VN), giữ chân theo nhóm tuần đăng ký, phễu kích hoạt, nhãn hay dùng.
   // Chỉ dùng cột sẵn có của users (created, seen, n): "giữ chân D1/D7/D30" = tỉ lệ người trong nhóm còn quay lại ít nhất 1/7/30 ngày sau khi đăng ký.
@@ -450,7 +455,7 @@ export const OPS = {
   },
   async usersExport(db, b, who, env) {
     const f = userWhere(b, env);
-    const rows = await all(db, `SELECT uid, email, name, plat, created, seen, n, COALESCE(blocked, 0) AS blocked, tags, cc, EXISTS (SELECT 1 FROM quota_allow q WHERE q.id = 'u:' || users.uid) AS ai FROM users${f.sql} ORDER BY ${f.order} LIMIT 5000`, ...f.args);
+    const rows = await all(db, `SELECT uid, email, name, plat, lang, created, seen, n, COALESCE(blocked, 0) AS blocked, tags, cc, EXISTS (SELECT 1 FROM quota_allow q WHERE q.id = 'u:' || users.uid) AS ai FROM users${f.sql} ORDER BY ${f.order} LIMIT 5000`, ...f.args);
     return { rows: rows.map(r => ({ ...r, ai: +r.ai ? 1 : 0, isAdmin: isAdm(f.admins, r.email) })) };
   },
   async user(db, b, who, env) {
@@ -468,6 +473,7 @@ export const OPS = {
         const g = d.game || {}, tot = g.total || {}, ls = learnSummary(d); // ngày học = stats ∪ game.days (khóa ngày địa phương), chuỗi tính cả ngày đóng băng – functions/api/_streak.js
         const { studyDays, lastStudy, streak } = ls;
         learn = { xp: g.xp || 0, studyDays, lastStudy, streak, reviews: tot.reviews || 0, newWords: tot.newWords || 0, quizzes: tot.quizzes || 0, readings: tot.readings || 0, spoken: tot.spoken || 0, badges: Object.keys(g.badges || {}).length, chunks: top.chunks || 0 };
+        learn.listens = tot.listens != null ? tot.listens || 0 : Object.values(g.days || {}).reduce((a, x) => a + (+(x && x.listens) || 0), 0); // phần nghe (bản cũ chưa có total.listens → cộng theo ngày)
       }
     }
     // Ngăn chi tiết: quyền AI, báo lỗi người này gửi, thông báo đã đọc, dòng thời gian (gộp từ các mốc sẵn có – không đọc bảng lớn)

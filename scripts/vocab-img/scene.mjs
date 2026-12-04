@@ -61,6 +61,7 @@ export const cardWins = (o, v) => !!v && (!o || (v.v === SCENE_V && o.v !== SCEN
 export function kind(k, e, lexname = '', card = null) {
   if (!e) return null;
   if (isFunction(k, e)) return 'concept';
+  if (card && card.ps && !card.skip) return 'scene';   // đã có thẻ cảnh (fill vẽ cả vật cụ thể theo câu ví dụ) → cùng giám khảo cảnh, đăng được
   if (ruleCheck(k, e, lexname).ok && !(card && card.skip)) return 'object';
   return 'scene';
 }
@@ -254,16 +255,17 @@ if (path.resolve(process.argv[1] || '') === path.resolve(fileURLToPath(new URL(i
   const QF = 'content/lexicon/vimg-scene-queue.json', SC = 'content/lexicon/vimg-scenes.json', cards = fs.existsSync(P(SC)) ? rd(SC) : { _note: 'Thẻ cảnh cho nghĩa trừu tượng (scene.mjs). ex = câu ví dụ của kho, sc = mô tả hình, cap = chú thích cho giám khảo.', v: SCENE_V, items: {} };
   const keysOf = () => { const f = arg('keys'); return f && fs.existsSync(f) ? (JSON.parse(fs.readFileSync(f, 'utf8')).scene || JSON.parse(fs.readFileSync(f, 'utf8')).items) : String(f || '').split(',').filter(Boolean); };
   if (arg('gaps')) {
-    // fill: nghĩa loại scene chưa có ảnh, không bị gỡ, không trong hàng chờ (26/10: hàng chờ thử lại sau VIMG_QUEUE_RETRY_DAYS=2 ngày, ảnh mới ngẫu nhiên), thẻ không skip; A1 trước, rồi tất định fnv; --shard i/n
+    // 03/12: MỌI nghĩa trừ hư từ (cả cụm từ/thành ngữ và vật cụ thể – trước đó ~1.100 nghĩa không việc nền nào vẽ: vocab-img đã tắt, bộ lọc chỉ n/v/adj/adv loại scene)
+    // fill: nghĩa chưa có ảnh, không bị gỡ, không trong hàng chờ (26/10: hàng chờ thử lại sau VIMG_QUEUE_RETRY_DAYS=2 ngày, ảnh mới ngẫu nhiên), thẻ không skip; A1 trước, rồi tất định fnv; --shard i/n
     const img = rd('content/lexicon/img.json'), q = fs.existsSync(P(QF)) ? rd(QF).items : {}, [SI, SN] = String(arg('shard') || '0/1').split('/').map(Number);
     const LV = { A1: 1, A2: 2, B1: 3, B2: 4, C1: 5, C2: 6 };
-    const ks = Object.entries(lex).filter(([k, e]) => e && e.ex && !(img.items[k] && img.items[k].h) && !img.rejected[k] && !(q[k] && (Date.now() - Date.parse(q[k].at || 0)) / 864e5 < +(process.env.VIMG_QUEUE_RETRY_DAYS ?? 2)) && !(cards.items[k] && cards.items[k].skip) && !cardResting(cards.items[k]) && (SN <= 1 || fnv(k) % SN === SI) && ['n', 'v', 'adj', 'adv'].includes(e.pos) && kind(k, e, (sel[k] || [])[1]) === 'scene')
+    const ks = Object.entries(lex).filter(([k, e]) => e && e.ex && !(img.items[k] && img.items[k].h) && !img.rejected[k] && !(q[k] && (Date.now() - Date.parse(q[k].at || 0)) / 864e5 < +(process.env.VIMG_QUEUE_RETRY_DAYS ?? 2)) && !(cards.items[k] && cards.items[k].skip) && !cardResting(cards.items[k]) && (SN <= 1 || fnv(k) % SN === SI) && kind(k, e, (sel[k] || [])[1]) !== 'concept')
       .map(([k]) => k).sort((a, b) => (LV[lex[a].level] || 9) - (LV[lex[b].level] || 9) || fnv('g|' + a) - fnv('g|' + b)).slice(0, +arg('gaps'));
     process.stdout.write(JSON.stringify({ items: ks, scene: ks }));
   } else if (process.argv.includes('--pilot')) { const fr = +(arg('from') || 0), pl = pilot(lex, sel, +(arg('n') || 60) + fr, +(arg('fn') || 20)); if (fr) { pl.scene = pl.scene.slice(fr); pl.items = [...pl.scene, ...pl.concept]; } process.stdout.write(JSON.stringify(pl, null, 1)); }
   else if (process.argv.includes('--prune')) {
     // fill: chỉ vẽ nghĩa cảnh đã có thẻ e4 (thẻ cũ e3 đạt 2–7 % – đốt neuron); vật/hư từ giữ nguyên
-    const f = arg('keys'), kj = JSON.parse(fs.readFileSync(f, 'utf8')), keep = k => { const c = cards.items[k]; return !lex[k] || kind(k, lex[k], (sel[k] || [])[1], c) !== 'scene' || !!(c && !c.skip && c.v === SCENE_V && c.ps && !sceneOk(lex[k], c)); };
+    const f = arg('keys'), kj = JSON.parse(fs.readFileSync(f, 'utf8')), keep = k => { const c = cards.items[k]; return !lex[k] || kind(k, lex[k], (sel[k] || [])[1], c) === 'concept' || !!(c && !c.skip && c.v === SCENE_V && c.ps && !sceneOk(lex[k], c)); };
     const n0 = kj.items.length; kj.items = kj.items.filter(keep); if (kj.scene) kj.scene = kj.scene.filter(keep);
     fs.writeFileSync(f, JSON.stringify(kj)); console.log(`nghĩa có thẻ ${SCENE_V} để vẽ: ${kj.items.length}/${n0}`);
   }

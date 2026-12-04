@@ -1,0 +1,9 @@
+{
+ "_note": "Cấu trúc công khai TOPIK I (듣기 + 읽기) và TOPIK II (듣기 + 쓰기 51–54 + 읽기). Chỉ mô tả định dạng, KHÔNG phải đề thật; không liên kết NIIED / Viện Giáo dục Quốc tế Quốc gia. Mọi số thời lượng/số câu/điểm/ngưỡng cấp CHƯA đối chiếu nguồn chính thức = null, cấm đoán số: UI chỉ báo phần trăm.",
+ "label": { "vi": "Luyện theo định dạng TOPIK", "en": "TOPIK format practice" },
+ "rule": null,
+ "topik": {
+  "TOPIK I": { "src": "topik.go.kr (mô tả công khai)", "levels": [1, 2], "blocks": ["listen", "read"], "listen": { "min": null, "items": null }, "read": { "min": null, "items": null }, "pass": null, "note": "Số chưa xác minh = null; chỉ báo phần trăm. Bộ luyện: 15 nghe + 15 đọc." },
+  "TOPIK II": { "src": "topik.go.kr (mô tả công khai)", "levels": [3, 4, 5, 6], "blocks": ["listen", "write", "read"], "listen": { "min": null, "items": null }, "write": { "min": null, "tasks": [51, 52, 53, 54] }, "read": { "min": null, "items": null }, "pass": null, "note": "Số chưa xác minh = null; chỉ báo phần trăm. Bộ luyện: 15 nghe + 15 đọc + 4 viết." }
+ }
+}

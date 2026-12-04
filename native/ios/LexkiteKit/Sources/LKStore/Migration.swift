@@ -18,7 +18,7 @@ public struct MigrationImport: Sendable, Equatable {
     /// Store keys that ARE the sync document / sync bookkeeping (core.js Store.get keys, without the 'ielts.' prefix)
     static let docKeys: Set<String> = ["cards", "stats", "game", "settings", "settingsAt", "deleted", "pulledHashes", "lastUid", "syncPausedUntil"]
     /// Game.get(): `{ ...EMPTY(), ...s, total: { ...EMPTY().total, ...s.total } }` (web/js/game.js)
-    public static let emptyGame: JSON = ["xp": 0, "days": [:], "total": ["reviews": 0, "newWords": 0, "quizzes": 0, "perfect": 0, "matches": 0, "spoken": 0, "readings": 0, "lookups": 0],
+    public static let emptyGame: JSON = ["xp": 0, "days": [:], "total": ["reviews": 0, "newWords": 0, "quizzes": 0, "perfect": 0, "matches": 0, "spoken": 0, "readings": 0, "listens": 0, "lookups": 0],
                                          "best": [:], "badges": [:], "questsDone": [:]]
 
     public init(export: JSON, now: Double) throws {
@@ -57,6 +57,12 @@ public struct MigrationImport: Sendable, Equatable {
         if let g, g.truthy {
             for (k, v) in JSON.spread(g) { game[k] = v }
             game["total"] = .object(JSON.spread(Self.emptyGame["total"]).merging(JSON.spread(g["total"])) { _, b in b })
+            // game.js totalOf(): total.listens missing (stored before 12/2026) → sum of days[*].listens
+            if g["total"]?["listens"] == nil || g["total"]?["listens"] == .null {
+                var tot = game["total"]?.object ?? [:]
+                tot["listens"] = .number((g["days"]?.object ?? [:]).values.reduce(0.0) { a, d in let x = JSON.orZero(d["listens"]); return a + (x.isNaN ? 0 : x) })
+                game["total"] = .object(tot)
+            }
         }
         game["questsDone"] = [:]   // snapLocal: { ...game, questsDone: {} }
         doc.game = .object(game)

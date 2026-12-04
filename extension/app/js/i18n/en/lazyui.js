@@ -288,6 +288,7 @@ Khóa khung app cần ngay → để ở nhóm gốc hoặc en/xcore.js; scripts
 '(≈{n}/{total} từ)': '(≈{n}/{total} words)',
 'Từ mới học': 'New words',
 'Phần nghe': 'Listening parts',
+'Phần nghe: {n}': 'Listening parts: {n}',
 'Lượt nói (điểm)': 'Speaking (points)',
 'Đặt mục tiêu điểm & ngày thi': 'Set your target score & exam date',
 'Lexkite sẽ chia kế hoạch học từng tuần cho bạn': 'Lexkite will break it down into a weekly study plan',
@@ -1014,4 +1015,9 @@ Khóa khung app cần ngay → để ở nhóm gốc hoặc en/xcore.js; scripts
 'Bấm để lưu': 'Tap to save',
 'Gợi ý tiếp theo': 'Recommended next',
 '{n} dạng câu hỏi': '{n} question types',
+'Luyện từng phần': 'Practice by part',
+'{n} phần': '{n} parts',
+"Mới lưu gần đây":"Recently saved",
+"Cần luyện thêm":"Needs practice",
+"Mới":"New",
 }); })(typeof self !== 'undefined' ? self : this);

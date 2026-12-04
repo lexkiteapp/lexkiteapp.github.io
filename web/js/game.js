@@ -81,12 +81,15 @@
   const runOf = (act, now, keyOf) => { let n = 0; const d = new Date(now); while (n < 4000 && (n === 0 || (act && act.has(keyOf(d))))) { n++; d.setDate(d.getDate() - 1); if (!(act && act.has(keyOf(d)))) break; } return n; };
   const repCut = (x, c) => (c >= 5 ? Math.min(x, XPR.step) : c >= 3 ? Math.round(x / 2) : x);
 
-  const EMPTY = () => ({ xp: 0, days: {}, total: { reviews: 0, newWords: 0, quizzes: 0, perfect: 0, matches: 0, spoken: 0, readings: 0, lookups: 0 }, best: {}, badges: {}, questsDone: {} });
+  const EMPTY = () => ({ xp: 0, days: {}, total: { reviews: 0, newWords: 0, quizzes: 0, perfect: 0, matches: 0, spoken: 0, readings: 0, listens: 0, lookups: 0 }, best: {}, badges: {}, questsDone: {} });
+
+  // total.listens có từ 12/2026: trước đó phần nghe chỉ ghi theo ngày (days[k].listens) → bản cũ thiếu khóa thì cộng lại từ ngày (≤400 ngày giữ lại)
+  const totalOf = s => { const t = { ...EMPTY().total, ...s.total }; if (!s.total || s.total.listens == null) t.listens = Object.values(s.days || {}).reduce((a, d) => a + (+(d && d.listens) || 0), 0); return t; };
 
   let gameLock = Promise.resolve();
   const Game = {
-    LEVEL_TITLES, BADGES, levelOf, questsFor, XPR, xpFor, repCut, weekDots, runOf,
-    async get() { const s = await Store.get('game', null); return s ? { ...EMPTY(), ...s, total: { ...EMPTY().total, ...s.total } } : EMPTY(); },
+    LEVEL_TITLES, BADGES, levelOf, questsFor, XPR, xpFor, repCut, weekDots, runOf, totalOf,
+    async get() { const s = await Store.get('game', null); return s ? { ...EMPTY(), ...s, total: totalOf(s) } : EMPTY(); },
 
     track(delta, ctx) { return (gameLock = gameLock.then(() => Game._track(delta, ctx), () => Game._track(delta, ctx))); },
     mutate(fn) { return (gameLock = gameLock.then(async () => { const s = await Game.get(); await fn(s); await Store.set('game', s); return s; })); },
