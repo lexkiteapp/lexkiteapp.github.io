@@ -258,6 +258,8 @@
     "quote": "It's my treat today!"
    }
   },
+  {"id": "t2_open_checkin", "template": "react", "teacher": "ama", "theme": "dusk", "speed": 0.95, "part": 1, "in": {"series": "open-travel", "key": "check in"}},
+  {"id": "t2_open_booked", "template": "react", "teacher": "carlos", "theme": "dusk", "speed": 0.95, "part": 1, "in": {"series": "open-stay", "key": "fully booked"}},
   {
    "id": "t2_react_calmdown",
    "template": "react",

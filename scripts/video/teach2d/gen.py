@@ -333,7 +333,7 @@ def say_mask(s): return re.sub(r'[A-Za-z]+', lambda m: m[0][0] + '•' * (len(m[
 
 
 def react(p):   # Say it like a native (content/say-native/series.json, docs/SAY-NATIVE.md): situation hook -> reaction pose -> the phrase -> repeat -> meaning -> swap / don't -> quiz
-    S_ = next(s for s in json.load(open(f'{ROOT}/content/say-native/series.json'))['series'] if s['id'] == p['series'])
+    S_ = next(s for f in ('series', 'openers') for s in json.load(open(f'{ROOT}/content/say-native/{f}.json'))['series'] if s['id'] == p['series'])   # openers = situation reels, never on #/say
     k_ = [i['key'] for i in S_['items']]; it = S_['items'][k_.index(p['key'])]
     ipa, dfn, _ = bank(it['key'].lower()); assert ipa and dfn, ('phrase not in the audited lexicon (IPA + definition)', it['key'])   # same row as build.mjs: r[10]||r[1], r[4]
     hook = (p.get('hook') or it['when']).rstrip('.!?') + '?'; wh = {w.lower() for w in words(it['when'])}
@@ -341,6 +341,7 @@ def react(p):   # Say it like a native (content/say-native/series.json, docs/SAY
     sw, dn, q = it['swap'], it.get('dont'), it['quiz']; right = q['options'][q['answer']]
     rude = bool(dn) and dn['reg'] == 'rude'; shown = dn and (say_mask(dn['text']) if rude else dn['text'])
     ans = right if right[0].isupper() else re.split(r'(?<=[.!?])\s+', q['ask'].rstrip('…').strip())[-1] + ' ' + right   # 'You are…' + 'over the moon.'
+    short = bool(S_.get('short'))   # situation openers (owner 04/12): <= 20 s – no repeat turn, no swap card
     lines = [
         L('h', hook, 1.2, pose=True),   # the silence after the hook = the teacher's reaction pose (host.py / build.py)
         L('p', it['say']),
@@ -350,12 +351,14 @@ def react(p):   # Say it like a native (content/say-native/series.json, docs/SAY
         L('q', f"Quick quiz! {q['ask']}", 2.6, quiz=True),
         L('a', ans),
         L('c', 'Save this. Free on lexkite.com.')]
+    if short: lines = [l for l in lines if l['id'] not in ('r', 's')]
+    assert not (short and dn), ('short react has no swap/dont card', it['key'])
     if dn:   # the don't line is shown, never voiced; a rude one is masked and never in the quiz
         bad = dn['text'].lower().rstrip('!.?')
         assert not any(bad in l['text'].lower() for l in lines), ('dont line would be voiced', dn['text'])
         assert not (rude and any(bad in o.lower() for o in q['options'])), ('rude line in the quiz', dn['text'])
     return dict(lines=lines, teacher=S_['teacher'], pose=dict(clip=it['pose'], after='h'),
-                data=dict(key=it['key'], say=it['say'], ipa=ipa, define=dfn, reg=it['reg'], mean=it['mean'], when=it['when'], swap=sw,
+                data=dict(**({'short': True} if short else {}), key=it['key'], say=it['say'], ipa=ipa, define=dfn, reg=it['reg'], mean=it['mean'], when=it['when'], swap=sw,
                           dont=dn and dict(text=shown, reg=dn['reg'], masked=rude), quiz=dict(stem=q['ask'], options=q['options'], answer=q['answer'])),
                 cta=cta('phrases', '#/phrases', 'Learn real phrases'), hook=dict(line='h', text=hook), src=dict(say=S_['id'], key=it['key'], item=k_.index(p['key'])))
 
