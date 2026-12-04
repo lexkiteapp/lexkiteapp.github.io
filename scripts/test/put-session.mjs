@@ -1,6 +1,9 @@
 // Hồi quy 1/11: code-bundle (~950 MB, ~120 khúc) hỏng vì 1 lần Google trả 502 ở khúc PUT. putSession phải tiếp tục phiên resumable.
 // Chạy: node scripts/test/put-session.mjs (không mạng)
-import { putSession } from '../video/library.mjs';
+import { putSession, fileView } from '../video/library.mjs';
+import fs from 'fs';
+import os from 'os';
+import path from 'path';
 let fails = 0, n = 0; const ok = (c, m) => { n++; if (!c) { fails++; console.log('✗', m); } };
 const URL_ = 'https://www.googleapis.com/upload/drive/v3/files?upload_id=x', wait = async () => {};
 const R = (status, headers = {}, body = {}) => ({ status, headers: { get: k => headers[k] ?? null }, json: async () => body });
@@ -38,5 +41,10 @@ ok(await putSession(async () => (++c2 < 3 ? R(503) : R(200, {}, { id: 'S' })), U
 ok(await putSession(async () => R(200, {}, { id: 'S' }), URL_, small, 'x', CH, { wait }) === 'S', 'file nhỏ xanh');
 err = ''; try { await putSession(fetch, 'https://evil.example/x', small, 'x', CH); } catch (e) { err = e.message; }
 ok(/phiên tải lên/.test(err), 'chặn URL lạ');
+// tệp > 2 GiB (media-archive m2): đọc từng khúc từ đĩa thay vì nạp cả vào bộ nhớ
+{ const d = fs.mkdtempSync(path.join(os.tmpdir(), 'fv-')), f = path.join(d, 'x'), data = Buffer.from('0123456789'); fs.writeFileSync(f, data);
+  const v = fileView(f);
+  ok(v.length === 10 && v.subarray(3, 7).equals(data.subarray(3, 7)) && v.subarray(8, 99).equals(data.subarray(8)), 'fileView: đúng độ dài + khúc');
+  fs.rmSync(d, { recursive: true, force: true }); }
 if (fails) { console.log(`✗ put-session: ${fails}/${n}`); process.exit(1); }
 console.log(`✓ put-session: ${n} kiểm`);
