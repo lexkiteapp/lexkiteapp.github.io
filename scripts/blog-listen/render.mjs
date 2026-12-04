@@ -14,7 +14,7 @@ const args = process.argv.slice(2);
 const opt = (name, d) => { const i = args.indexOf(name); return i >= 0 ? args.splice(i, 2)[1] : d; };
 const OUTA = opt('--out', '.listen-out'), REL = opt('--release', ''), BUDGET_MIN = +(process.env.LISTEN_BUDGET_MIN || 0);
 const CPS = [7, 25]; // ký tự/giây hợp lý của bản đọc; ngoài khoảng = nuốt chữ / lặp / lặng dài → không phát hành
-const LANG = args[0] || 'en', SLUGS = (args[1] || PILOT[LANG].join(',')).split(',').filter(Boolean), DIST = process.env.BLOG_OUT || 'dist';
+const LANG = args[0] || 'en', SLUGS = (args[1] || (PILOT[LANG] || []).join(',')).split(',').filter(Boolean), DIST = process.env.BLOG_OUT || 'dist';
 const SENT_GAP = 0.22, BLOCK_GAP = 0.45, FADE_IN = 0.008, FADE_OUT = 0.012, THR_DB = -45;
 const BACKOFF = [2, 5, 15]; // giây – lỗi sinh tiếng tạm thời (bộ nhớ ONNX…) thử lại, hết lượt thì bài đó lỗi, bài khác vẫn làm
 const sleep = s => new Promise(r => setTimeout(r, s * 1000));

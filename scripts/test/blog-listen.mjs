@@ -6,6 +6,9 @@ import { VOICE, VOICE_NAME, ENGINE, sentences, key, norm, textHash, listenOf, la
 import { blocksOfHtml, trimPcm } from '../blog-listen/render.mjs';
 import { pending, shardsFor, split, PER_SHARD } from '../blog-listen/plan.mjs';
 import { SR } from '../word-audio/kokoro.mjs';
+import { execFileSync } from 'node:child_process';
+// plan.mjs nạp render.mjs: tham số của plan (hàng đợi "vi", "en,vi") không được làm sập lúc nạp
+for (const a of ['vi', 'en,vi']) execFileSync(process.execPath, ['--input-type=module', '-e', "await import('./scripts/blog-listen/render.mjs')", '--', a], { stdio: 'pipe' });
 
 // chia câu: vị trí ký tự trên chữ đã chuẩn hoá, câu dài cắt ≤ 280
 const t = 'Hello   there. Is it "OK"? Yes… fine';
