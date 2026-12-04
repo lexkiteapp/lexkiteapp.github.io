@@ -80,11 +80,12 @@ for who, P in R['people'].items():
     CW, CX = (cx1 - cx0) // 2 * 2, cx0; SW = min(W, round(CW / s / 2) * 2); PX = min(W - SW, max(0, round((cx0 - X0) / s)))
     t0 = P['clips']['talk']['src']
     if CY < 0 or CY + CH > FH: errs.append(f'{who}: khung cao {CH}+{CY} ra ngoài clip {FW}x{FH}'); continue
-    crop = f'{CW}:{CH}:{CX}:{CY}'; SC = f'scale={SW}:{H}:flags=lanczos,pad={W}:{H}:{PX}:0:black'
+    crop = f'{CW}:{CH}:{CX}:{CY}'; SC = f'scale={SW}:{H}:flags=lanczos,pad={W}:{H}:{PX}:0:black,crop={W}:{H}:0:0'
+    # crop sau pad: ffmpeg n8.1 (CI 23/11, 04/12) ra 554×481 dù pad=554:480 → khung raw lệch cỡ, build chết; pad ở y=0 nên cắt từ đỉnh là đúng khung
     # alpha: vùng đệm = 0 TUYỆT ĐỐI (pad xám tô 16 = 'đen dải hẹp' → lộ khung mờ), mép dưới mờ dần
     FA = f"geq=lum='if(between(X,{PX},{PX + SW - 1})*gte(lum(X,Y),12),lum(X,Y),0)*min(1,(H-Y)/(H*0.10))'"
     # bản 2× (màn retina, chỗ lớn: ăn mừng, Call): cùng khung, gấp đôi điểm ảnh
-    SC2 = f'scale={SW * 2}:{H * 2}:flags=lanczos,pad={W * 2}:{H * 2}:{PX * 2}:0:black'
+    SC2 = f'scale={SW * 2}:{H * 2}:flags=lanczos,pad={W * 2}:{H * 2}:{PX * 2}:0:black,crop={W * 2}:{H * 2}:0:0'
     FA2 = f"geq=lum='if(between(X,{PX * 2},{PX * 2 + SW * 2 - 1})*gte(lum(X,Y),12),lum(X,Y),0)*min(1,(H-Y)/(H*0.10))'"
     still = lambda cf, cm, fr, sc, fa, out: run('ffmpeg', '-v', 'error', '-y', '-i', cf, '-i', cm, '-filter_complex',
         f'[1:v]select=eq(n\\,{fr}),setpts=0,format=gray,crop={crop},{sc},{fa}[a];[0:v]select=eq(n\\,{fr}),setpts=0,crop={crop},{sc}[c];[c][a]alphamerge', '-frames:v', '1', '-c:v', 'libwebp', '-q:v', '88', out)
