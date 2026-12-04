@@ -1,0 +1,200 @@
+/* Bảng bôi đen: tra nghĩa · dịch · lưu cụm – tách khỏi khung (gói 'selpop'); phần luôn cần (hộp thoại lưu, App.lemma) ở phrases.js */
+(function () {
+  const App = window.App;
+  const { $, $$, esc, toast, modal, closeModal } = UI;
+  const { state, routes } = App;
+  const view = App.view;
+  const cleanText = App.cleanText, savePhraseDialog = o => App.savePhraseDialog(o);
+
+  // ---------- Bôi đen bất kỳ đoạn nào trong app: 🔎 tra nghĩa · 🌐 dịch · 🧩 lưu cụm ----------
+  // (Trên trang Lexkite, tiện ích Chrome nhường phần này cho app để không hiện 2 bảng tra)
+  const bar = document.createElement('div');
+  bar.className = 'sel-bar'; bar.hidden = true;
+  document.body.appendChild(bar);
+  const pop = document.createElement('div');
+  pop.className = 'sel-pop card'; pop.hidden = true;
+  document.body.appendChild(pop);
+  let selInfo = null, popSeq = 0;
+  // Khung tạm (trình đọc màn hình: Đang dịch…)
+  const skel = () => `<span role="status" aria-label="${esc(t('Đang dịch…'))}" style="display:block"><span class="skel skel-l" style="display:block;height:.85rem;margin:.2rem 0 .4rem"></span><span class="skel skel-l" style="display:block;height:.85rem;width:62%"></span></span>`;
+  // Khung nghĩa khi bấm vào cụm từ/từ nối trong bài mẫu: nghĩa + nghe + lưu (điền sẵn) – không mở form trống
+  function phrasePop(el, info) {
+    bar.hidden = true; pop.hidden = false;
+    pop.innerHTML = `<div class="row between nowrap" style="gap:.6rem"><b>${esc(info.phrase)}</b><button class="icon-btn sm" data-x aria-label="${t('Đóng')}">✕</button></div>
+      <div class="vi" style="margin:.35rem 0 .6rem" aria-live="polite">${info.vi ? esc(info.vi) : skel()}</div>
+      <div class="row" style="gap:.4rem"><button class="btn sm" data-sp>🔊 ${t('Nghe')}</button><button class="btn sm primary" data-save>${App.inDeck && App.inDeck(info.phrase) ? t('✓ Đã lưu') : '＋ ' + t('Lưu vào Sổ cụm từ')}</button></div>`;
+    place(pop, el.getBoundingClientRect());
+    $('[data-x]', pop).onclick = () => closePop();
+    $('[data-sp]', pop).onclick = () => UI.speak(info.phrase, state.settings.accent);
+    $('[data-save]', pop).onclick = () => { pop.hidden = true; savePhraseDialog(info); };
+    if (!info.vi) { const seq = newSeq(), sg = trCtrl.signal; translateSafe(info.phrase, undefined, { signal: sg }).then(v => { if (seq !== popSeq) return; info.vi = v || ''; const d = $('.vi', pop); if (d && !pop.hidden) d.textContent = info.vi || t('Không dịch được – thử lại sau'); place(pop, el.getBoundingClientRect()); }); }
+  }
+  App.phrasePop = phrasePop; // dùng chung: chip cụm từ trên thẻ từ (app.js) – tra nghĩa tại chỗ, không rời phiên học
+  const NO_LOOKUP = 'input, textarea, select, .cbt, .mk-read, .mk-write, .mk-qs, .sel-pop, .sel-bar, .pop';
+  // Bảng đặt dưới vùng chọn (thiếu chỗ → lật lên), không tràn ngang ở 390 px
+  const place = (el, r, gap = 8) => {
+    const M = 8, vw = document.documentElement.clientWidth || innerWidth, vh = innerHeight;
+    el.style.maxHeight = ''; el.style.maxWidth = `calc(100vw - ${2 * M}px)`;
+    el.style.left = Math.max(M, Math.min(vw - el.offsetWidth - M, r.left + r.width / 2 - el.offsetWidth / 2)) + 'px';
+    const h = el.offsetHeight, above = r.top - gap - M, below = vh - r.bottom - gap - M;
+    let top;
+    if (h <= below) top = r.bottom + gap;
+    else if (h <= above) top = r.top - gap - h;
+    else if (above > below) { el.style.maxHeight = Math.max(80, above) + 'px'; top = r.top - gap - Math.min(h, Math.max(80, above)); }
+    else { el.style.maxHeight = Math.max(80, below) + 'px'; top = r.bottom + gap; }
+    el.style.top = Math.max(M, top) + 'px';
+  };
+  App.placeNear = place;
+  // MỘT đường dịch câu (cpack/tr-fast.js, tải lười); quá 2,5 s → { text:'', late }: nghĩa từng từ + Thử lại
+  const sleep = ms => new Promise(r => setTimeout(r, ms));
+  const timed = (p, ms) => Promise.race([Promise.resolve(p), sleep(ms).then(() => { throw new Error('timeout'); })]);
+  let trP = null, trCtrl = new AbortController();
+  // Nạp lười 1 script (1 lần/tệp, lỗi → thử lại sau); không dùng App.need('struct') (nằm trong chú thích app.js)
+  const JS = {};
+  const loadJs = (src, ok) => (ok() ? Promise.resolve(true) : JS[src] || (JS[src] = new Promise(res => {
+    const sc = document.createElement('script'); sc.src = src; sc.async = true;
+    sc.onload = () => res(!!ok()); sc.onerror = () => { delete JS[src]; res(false); };
+    document.head.appendChild(sc);
+  })));
+  const trLib = () => loadJs('cpack/tr-fast.js', () => window.TrFast && TrFast.get).then(v => (v ? TrFast : null));
+  const newSeq = () => { trCtrl.abort(); trCtrl = new AbortController(); return ++popSeq; }; // vùng chọn/bảng mới → hủy yêu cầu cũ
+  async function trFast(text, L = I18N.learnLang(), o = {}) {
+    const F = await timed(trLib(), 1500).catch(() => null);
+    if (F) return F.get(text, L, { budget: App.trBudgetMs || 2500, ...o });
+    const v = await timed(Dict.translateTo(text, L, 'en', o), App.trBudgetMs || 2500).catch(() => ''); // tr-fast.js không nạp được (mất mạng lần đầu)
+    return { text: String(v || '').trim(), src: v ? 'net' : 'timeout' };
+  }
+  // chờ cả bản đến muộn (≤ ~12 s), rồi ''
+  async function translateSafe(text, L = I18N.learnLang(), o = {}) {
+    const r = await trFast(text, L, o);
+    return r.text || (r.late ? await timed(r.late, 10000).catch(() => '') : '') || '';
+  }
+  App.translateSafe = translateSafe;
+  App.trFast = trFast;
+  // Dự phòng: nghĩa từng từ trên máy
+  const STOPW = new Set('the a an and or but of to in on at for with by from as is are was were be been it its this that i me my you your he she his her we our they them not no do does did have has had can will would so hi'.split(' '));
+  function wordGloss(text) {
+    const lem = w0 => (App.lemma && App.lemma(w0)) || w0, IX = (window.IELTS_DATA && IELTS_DATA.INDEX) || {};
+    const ws = [...new Set((text.match(/[A-Za-z][A-Za-z'-]+/g) || []).map(x => x.toLowerCase()).filter(x => !STOPW.has(x)))];
+    const out = [];
+    for (const w0 of ws) { const loc = IX[lem(w0)] || IX[w0]; const vi = loc && (App.meanOf ? App.meanOf(loc) : loc.vi); if (vi) out.push({ w: loc.word || w0, vi }); if (out.length >= 8) break; }
+    return out;
+  }
+  // Khối kết quả dịch
+  const glossHtml = g0 => g0.map(x => `<div class="small"><b lang="en">${esc(x.w)}</b> – ${esc(x.vi)}</div>`).join('');
+  const trHtml = (vi, text, busy) => {
+    if (vi) return `<div data-tr style="margin:.4rem 0;line-height:1.6">${esc(vi)}</div>`;
+    const g0 = wordGloss(text);
+    if (busy) return `<div data-tr data-busy aria-busy="true" style="margin:.4rem 0;line-height:1.6">${skel()}${g0.length ? `<div class="small muted" style="margin-top:.35rem">${t('Nghĩa từng từ (tạm):')}</div>${glossHtml(g0)}` : ''}</div>`;
+    return `<div data-tr data-fail role="alert" style="margin:.4rem 0;line-height:1.6">${g0.length ? `<div class="small muted">${t('Chưa dịch được cả câu – nghĩa từng từ:')}</div>${glossHtml(g0)}` : esc(t('Không dịch được – thử lại sau.'))}
+      <button type="button" class="btn sm" data-retry style="margin-top:.35rem">↻ ${t('Thử lại')}</button></div>`;
+  };
+  const readSel = () => {
+    const sel = getSelection();
+    if (!sel || sel.isCollapsed || !sel.rangeCount) return null;
+    const node = sel.anchorNode, el = node && (node.nodeType === 1 ? node : node.parentElement);
+    if (!el || !view.contains(el) || el.closest(NO_LOOKUP) || document.body.classList.contains('bare')) return null;
+    const t = cleanText(sel.getRangeAt(0).cloneContents());
+    if (!t || t.length > 600 || !/[A-Za-z]{2}/.test(t) || /[À-ỹ]/.test(t)) return null;
+    // Ngữ cảnh: ưu tiên câu có cấu trúc (data-sent: câu ví dụ/ngữ cảnh tiếng Anh của thẻ) – không cào chữ thẻ cha (tên từ, phiên âm, nhãn UK/US, "💬 Ví dụ")
+    const pick = (full, k) => { const sents = full.match(/[^.!?]+[.!?]+["”’)]*|[^.!?]+$/g) || [full]; return sents.find(x => x.toLowerCase().includes(k)); };
+    const key = t.toLowerCase().slice(0, 40), own = el.closest('[data-sent]');
+    let sentence = own && own.dataset.sent ? (pick(own.dataset.sent.replace(/\s+/g, ' ').trim(), key) || '').trim() : '';
+    if (!sentence) {
+      const block = el.closest('p, li, blockquote, figure, .say-tx, .example-box, .ex, .meaning, .sent, .tl, .lq-item, div');
+      const full = block ? UI.ttsClean(cleanText(block)) : t;
+      sentence = (pick(full, key) || full).trim();
+    }
+    if (sentence.length > 300) sentence = sentence.slice(0, 297) + '…';
+    return { text: t.replace(/^[^A-Za-z(]+|[^A-Za-z)]+$/g, ''), sentence, rect: sel.getRangeAt(0).getBoundingClientRect() };
+  };
+  const onSelect = () => setTimeout(() => {
+    const info = readSel();
+    if (!info) { bar.hidden = true; return; }
+    selInfo = info;
+    const n = info.text.split(/\s+/).length;
+    if (n > 4) trLib().then(F => F && F.warm(info.text, I18N.learnLang())); // nạp sẵn kho dịch + IDB trước khi bấm Dịch
+    bar.innerHTML = `${n <= 4 ? `<button data-act="look">${UI.icon('search')} ${t('Tra nghĩa')}</button>` : `<button data-act="tr">${UI.icon('globe')} ${t('Dịch')}</button>`}${n >= 2 && n <= 14 ? `<button data-act="save">${UI.icon('puzzle')} ${t('Lưu cụm')}</button>` : ''}${n <= 4 ? `<button data-act="say" title="${t('Nghe')}">🔊</button>` : ''}`;
+    bar.hidden = false; place(bar, info.rect);
+  }, 10);
+  document.addEventListener('mouseup', e => { if (!bar.contains(e.target) && !pop.contains(e.target)) onSelect(); });
+  document.addEventListener('touchend', e => { if (!bar.contains(e.target) && !pop.contains(e.target)) setTimeout(onSelect, 250); });
+  const closePop = () => { if (!pop.hidden) { pop.hidden = true; newSeq(); } }; // đóng bảng = hủy yêu cầu dịch đang chạy
+  document.addEventListener('mousedown', e => { if (!bar.contains(e.target)) bar.hidden = true; if (!pop.contains(e.target) && !bar.contains(e.target)) closePop(); });
+  document.addEventListener('touchstart', e => { if (!pop.hidden && !pop.contains(e.target) && !bar.contains(e.target)) closePop(); }, { passive: true }); // chạm ra ngoài (màn cảm ứng) cũng đóng
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') { bar.hidden = true; closePop(); } });
+  window.addEventListener('hashchange', () => { bar.hidden = true; closePop(); });
+  bar.addEventListener('mousedown', e => e.preventDefault()); // giữ nguyên vùng chọn khi bấm nút
+  bar.onclick = async e => {
+    const act = e.target.closest('[data-act]'); if (!act || !selInfo) return;
+    const info = selInfo, k = act.dataset.act;
+    if (k === 'say') return UI.speak(info.text, state.settings.accent);
+    bar.hidden = true;
+    if (k === 'save') { getSelection().removeAllRanges(); return savePhraseDialog({ phrase: info.text, sentence: info.sentence, title: t('Lưu từ Lexkite') }); }
+    const seq = newSeq(), sig = trCtrl.signal, stale = () => seq !== popSeq || pop.hidden;
+    const head = (title, ic) => `<div class="row between nowrap"><b class="small">${UI.icon(ic)} ${esc(title)}</b><button class="icon-btn sm" data-x aria-label="${t('Đóng')}">✕</button></div>`;
+    pop.hidden = false;
+    pop.innerHTML = k === 'look' ? `${head(info.text, 'search')}<div style="margin:.4rem 0">${skel()}</div>` : `${head(t('Bản dịch'), 'globe')}${trHtml('', info.text, true)}`;
+    place(pop, info.rect);
+    $('[data-x]', pop).onclick = closePop;
+    if (k === 'tr') {
+      const L = I18N.learnLang();
+      // structures.js tải lười
+      const stP = loadJs('js/structures.js', () => window.VBStruct);
+      const r0 = await trFast(info.text, L, { signal: sig });
+      if (stale()) return;
+      const vi = r0.text;
+      const stHtml = () => { let structs = []; try { structs = window.VBStruct ? VBStruct.analyze(info.text, 4) : []; } catch (e) { /* bỏ qua */ }
+        return structs.length ? `<div class="st-box"><b class="small">${UI.icon('puzzle')} ${t('Cấu trúc trong đoạn')}</b>${structs.map(x => `<div class="st-row"><b>${esc(t(x.name))}</b> <i class="muted">“${esc(x.match)}”</i><div class="small muted">${esc(t(x.vi))}</div><a class="small" href="#/grammar/${esc(x.lesson)}">${UI.icon('ruler')} ${t('Học bài này →')}</a></div>`).join('')}</div>` : ''; };
+      pop.innerHTML = `${head(t('Bản dịch'), 'globe')}${trHtml(vi, info.text)}
+        <div data-st>${stHtml()}</div>
+        <div data-aiout></div>
+        <div class="row" style="margin-top:.5rem"><button class="btn sm" data-sp>🔊 ${t('Nghe')}</button><button class="btn sm" data-sps>🐢</button><button class="btn sm primary" data-deep>🤖 ${t('Giải thích sâu')}</button></div>`;
+      // bản đến muộn thay nghĩa từng từ
+      const paintTr = (v, busy) => { const box0 = $('[data-tr]', pop); if (!box0) return; box0.outerHTML = trHtml(v, info.text, busy); const r2 = $('[data-retry]', pop); if (r2) r2.onclick = retry; place(pop, info.rect); };
+      const lateFill = r => r.late && r.late.then(v => { if (v && !stale()) paintTr(v); });
+      const retry = async ev => {
+        ev.stopPropagation(); paintTr('', true);
+        const r2 = await trFast(info.text, L, { signal: sig }); if (stale()) return;
+        paintTr(r2.text); lateFill(r2);
+      };
+      const rt = $('[data-retry]', pop); if (rt) rt.onclick = retry;
+      lateFill(r0);
+      if (!window.VBStruct) stP.then(() => { const box = $('[data-st]', pop); if (box && !stale() && window.VBStruct) { box.innerHTML = stHtml(); place(pop, info.rect); } });
+      $('[data-sp]', pop).onclick = () => UI.tts(info.text, state.settings.accent);
+      $('[data-sps]', pop).onclick = () => UI.tts(info.text, state.settings.accent, 0.65);
+      $('[data-deep]', pop).onclick = async ev => { const btn = ev.currentTarget; btn.disabled = true; const ok = await loadJs('js/phrases-deep.js', () => window.PhDeep); btn.disabled = false; if (ok) PhDeep(btn, { pop, info, L, place }); };
+    } else {
+      const w = info.text.toLowerCase();
+      // quick (máy) ∥ lookup (mạng); không thấy → TrFast
+      const L = I18N.learnLang(), full = timed(Dict.lookup(w, { examples: false, image: false }), 6000).catch(() => null);
+      const q = await timed(Dict.quick(w), 2500).catch(() => null);
+      const d = q && q.found ? q : (await full) || q;
+      if (stale()) return;
+      if (!d || !d.found) {
+        const vi = (d && (App.meanOf ? App.meanOf(d) : d.vi)) || (await translateSafe(info.text, L, { signal: sig }));
+        if (stale()) return;
+        pop.innerHTML = `<div class="row between nowrap"><b>${esc(info.text)}</b><button class="icon-btn sm" data-x aria-label="${t('Đóng')}">✕</button></div><div class="vi" style="margin:.3rem 0">${esc(vi || t('Không tìm thấy'))}</div>${info.text.includes(' ') ? `<button class="btn sm primary" data-ph>${UI.icon('puzzle')} ${t('Lưu cụm')}</button>` : ''}`;
+      } else {
+        const mText = App.meanOf ? App.meanOf(d) : d.vi;
+        pop.innerHTML = `<div class="row between nowrap"><div><b style="font-size:1.2rem">${esc(d.word)}</b> ${UI.posChip ? UI.posChip(d.pos) : ''}</div><button class="icon-btn sm" data-x aria-label="${t('Đóng')}">✕</button></div>
+          <div class="row" style="gap:.3rem">${UI.ipaHtml(d)}<button class="icon-btn sm" data-sp>🔊</button></div>
+          ${mText ? `<div class="vi" style="font-size:1.05rem;margin:.2rem 0">${esc(mText)}</div>` : ''}
+          ${d.def && d.def !== mText ? `<div class="small muted">${esc(d.def)}</div>` : ''}
+          ${info.sentence && info.sentence !== info.text ? UI.ctxBox(info.sentence, d.word) : ''}
+          <div class="row" style="margin-top:.6rem"><button class="btn sm primary" data-save>${App.inDeck(d.word) ? `+ ${t('Thêm ngữ cảnh')}` : `+ ${t('Lưu flashcard')}`}</button>${info.text.includes(' ') ? `<button class="btn sm" data-ph>${UI.icon('puzzle')} ${t('Lưu cụm')}</button>` : ''}<a class="btn sm ghost" href="#/dict/${encodeURIComponent(d.word)}">${t('Chi tiết')}</a></div>`;
+        $('[data-sp]', pop).onclick = () => UI.speak(d.word, state.settings.accent, UI.audioFor(d, state.settings.accent));
+        $('[data-save]', pop).onclick = async ev => {
+          const b = ev.currentTarget; b.disabled = true;
+          const vi = info.sentence ? await translateSafe(info.sentence, L) : '';
+          await App.addWord(d, info.sentence ? { text: info.sentence, vi, title: document.title.replace(/ – Lexkite$/, '') || 'Lexkite' } : null);
+          b.textContent = `✓ ${t('Đã lưu')}`;
+        };
+        if (state.settings.autoSpeak) UI.speak(d.word, state.settings.accent, UI.audioFor(d, state.settings.accent));
+      }
+      const ph = $('[data-ph]', pop); if (ph) ph.onclick = () => { pop.hidden = true; savePhraseDialog({ phrase: info.text, sentence: info.sentence, title: t('Lưu từ Lexkite') }); };
+    }
+    place(pop, info.rect);
+    $('[data-x]', pop).onclick = closePop;
+  };
+})();

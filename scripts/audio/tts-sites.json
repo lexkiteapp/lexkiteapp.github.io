@@ -36,7 +36,7 @@
   "web/js/toeic.js": { "groups": ["toeic-speaking", "ui-lines"] },
   "web/js/reading.js": { "groups": ["readings"] },
   "web/js/phrases-model.js": { "groups": ["models"] },
-  "web/js/phrases.js": { "groups": ["words-uk", "words-us"], "dynamic": "cụm từ / câu người học tự lưu" },
+  "web/js/sel-pop.js": { "groups": ["words-uk", "words-us"], "dynamic": "cụm từ / câu người học bôi đen" },
   "web/js/pron.js": { "groups": ["pron"] },
   "web/js/pron/rhythm.js": { "groups": ["pron"] },
   "web/js/pron/shadow.js": { "groups": ["pron"] },
