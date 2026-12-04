@@ -119,7 +119,9 @@ for (const [width, scheme, lang, only] of CONFIGS) {
     if (u.hostname === 'www.gstatic.com') return r.fulfill({ contentType: 'text/javascript', body: '' });
     if (u.hostname !== 'lk.test') return r.abort();
     if (u.pathname.startsWith('/api/')) { let b = {}; try { b = JSON.parse(req.postData() || '{}'); } catch (e) { /* bỏ qua */ } return r.fulfill({ contentType: 'application/json', body: JSON.stringify(J(api(u.pathname, b))) }); }
-    const f = path.join(WEB, decodeURIComponent(u.pathname)); return fs.existsSync(f) && fs.statSync(f).isFile() ? r.fulfill({ path: f }) : r.fulfill({ status: 404, body: '' });
+    const f = path.join(WEB, decodeURIComponent(u.pathname)); // Firebase GIẢ không thể khớp SRI của SDK thật (#3005) → bỏ integrity CHỈ ở bản phục vụ cho test; SRI thật do scripts/test/headers.mjs gác
+    if (u.pathname === '/admin.html' && fs.existsSync(f)) return r.fulfill({ contentType: 'text/html', body: fs.readFileSync(f, 'utf8').replace(/ integrity="[^"]*"/g, '') });
+    return fs.existsSync(f) && fs.statSync(f).isFile() ? r.fulfill({ path: f }) : r.fulfill({ status: 404, body: '' });
   });
   const page = await ctx.newPage(), tag = `${width}-${scheme}-${lang}`;
   let cur = 'overview'; page.on('pageerror', e => errs.push(`${tag} #${cur}: ${e.message}`));

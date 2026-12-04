@@ -18,7 +18,7 @@ async function open(scheme, ux1, { hangIdb = false, fresh = false } = {}) {
   const ctx = await browser.newContext({ viewport: { width: 375, height: 812 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true, userAgent: UA, colorScheme: scheme, locale: 'vi', reducedMotion: 'reduce' });
   await noProd(ctx); // CI: media/audio → GitHub, /api → offline (0 lượt prod)
   const page = await ctx.newPage(), errs = [];
-  page.on('pageerror', e => errs.push(String(e).slice(0, 300)));
+  page.on('pageerror', e => errs.push((String(e) + ' @ ' + String(e.stack || '').split('\n').slice(0, 4).join(' ← ') + ' · ' + page.url()).slice(0, 600))); // kèm stack: chỉ đúng lời gọi gây lỗi
   await page.addInitScript(({ ux1, hangIdb, fresh }) => {
     try {
       localStorage.setItem('lk.ux1', ux1 ? '1' : '0'); localStorage.setItem('vb.nudgeAt', String(Date.now()));
