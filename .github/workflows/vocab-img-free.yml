@@ -7,7 +7,7 @@ on:
     - cron: '40 4 * * 1'
   workflow_dispatch:
     inputs:
-      mode: { description: 'stage = chỉ vẽ + tờ soát · publish = vẽ + đăng', default: 'stage' }
+      mode: { description: 'map = sinh lại ánh xạ icon, chỉ in mục MỚI (soát tay rồi commit) · stage = chỉ vẽ + tờ soát · publish = vẽ + đăng', default: 'stage' }
 permissions:
   contents: write
 concurrency: { group: vocab-img-free, cancel-in-progress: false }
@@ -27,9 +27,20 @@ jobs:
       - run: pip install -q pillow==11.0.0 pillow-avif-plugin==1.4.6
       - name: Kho từ vựng
         run: node scripts/build-lexicon.mjs --write
+      # 05/12: kho từ lớn thêm sau 24/10 mà ánh xạ icon chưa sinh lại → tầng miễn phí 0 ảnh. Chỉ in mục mới, KHÔNG đăng (luật: soát tay trước khi commit ánh xạ)
+      - name: Ánh xạ icon – mục mới
+        if: env.MODE == 'map'
+        run: |
+          curl -fsSL https://unicode.org/Public/emoji/15.1/emoji-test.txt -o $RUNNER_TEMP/emoji-test.txt
+          curl -fsSL https://cdn.jsdelivr.net/npm/cldr-annotations-full@46.0.0/annotations/en/annotations.json -o $RUNNER_TEMP/cldr.json
+          cp content/lexicon/vimg-icons-lex.json $RUNNER_TEMP/old.json
+          node scripts/vocab-img/icons-lex.mjs --test $RUNNER_TEMP/emoji-test.txt --cldr $RUNNER_TEMP/cldr.json --write
+          node -e 'const fs=require("fs"),J=p=>JSON.parse(fs.readFileSync(p)),T=process.env.RUNNER_TEMP,o=J(T+"/old.json").items,n=J("content/lexicon/vimg-icons-lex.json").items,h=J("content/lexicon/img.json").items,L=J("dist/lexicon.json");for(const [k,v] of Object.entries(n))if(!o[k])console.log("NEW",JSON.stringify([k,v,String((L[k]||{}).def||"").slice(0,110),h[k]&&h[k].h?1:0]))'
       - name: Vẽ tầng miễn phí
+        if: env.MODE != 'map'
         run: mkdir -p out/free && python3 scripts/vocab-img/free_tier.py out/free --sheet out/free/sheet.jpg
       - uses: actions/upload-artifact@v4
+        if: env.MODE != 'map'
         with: { name: vocab-img-free, retention-days: 14, path: out/free/ }
       - name: Đăng (kho m4 media.lexkite.com/vimg + content/lexicon/img.json)
         if: env.MODE == 'publish'
