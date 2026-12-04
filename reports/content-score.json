@@ -551,7 +551,7 @@
     },
     {
      "k": "gói nghĩa từ theo ngôn ngữ",
-     "have": 6.7,
+     "have": 6.8,
      "std": 13,
      "w": 20,
      "future": false
@@ -741,14 +741,14 @@
   },
   "target:ko": {
    "name": "Đích ko",
-   "score": 89.8,
-   "coverage": 89.8,
+   "score": 94.6,
+   "coverage": 94.6,
    "pass": 100,
    "errors": 0,
    "parts": [
     {
      "k": "từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4)",
-     "have": 2100,
+     "have": 2529,
      "std": 3000,
      "w": 30,
      "future": true
@@ -857,7 +857,7 @@
   },
   "target": {
    "name": "Ngôn ngữ đích",
-   "score": 98,
+   "score": 98.9,
    "coverage": 0,
    "pass": 100,
    "errors": 0,
