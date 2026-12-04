@@ -4,10 +4,18 @@
 import { isMain } from '../lib/is-main.mjs';
 const arrow = (a, b) => (b > 0 ? (a >= b ? '▲' : '▼') + ' ' + Math.abs(Math.round(((a - b) / b) * 100)) + '%' : (a > 0 ? '▲ mới' : '–'));
 const pct = (a, b) => (b > 0 ? Math.round((a / b) * 1000) / 10 + '%' : '–');
+// Cổng tuần của kế hoạch 30 ngày (docs/GROWTH-1M.md §0) – đổi ngưỡng ở đây khi §0 đổi.
+export const GATE = { start: 40, fl: 20 }; // % làm quiz / xem /go · % xong bài đầu / máy mới vào app
+export function weekLine(w) {
+  if (!w) return '';
+  const ok = (a, b, min) => (b > 0 ? (a / b) * 100 >= min ? '✓' : '✗' : '–');
+  return `- 7 ngày từ ${w.from}: /go **${w.views}** → làm quiz **${w.starts}** (${pct(w.starts, w.views)} ${ok(w.starts, w.views, GATE.start)} cổng ≥ ${GATE.start}%) → mở app **${w.app}** → xong bài đầu **${w.fl}** (${pct(w.fl, w.app)} ${ok(w.fl, w.app, GATE.fl)} cổng ≥ ${GATE.fl}%)`;
+}
 export function format(d) {
   const L = [`**Phễu ${d.day}** (người thật, so với hôm trước)`, '',
     `- Xem trang /go: **${d.views}** ${arrow(d.views, d.prevViews)} · bấm tải: **${d.ctas}** ${arrow(d.ctas, d.prevCtas)} (${pct(d.ctas, d.views)})`,
     `- Mở app từ link kênh: **${d.app}** ${arrow(d.app, d.prevApp)} · xong bài đầu: **${d.fl}** ${arrow(d.fl, d.prevFl)} (${pct(d.fl, d.app)})`];
+  if (d.week) L.push(weekLine(d.week));
   if (d.install && d.install.length) L.push('', '| Cài app | xem lời mời | bấm | tỷ lệ | nút Tải |', '|---|--:|--:|--:|--:|', ...d.install.map(r => `| ${r.plat} | ${r.seen} | ${r.click} | ${r.clickPct == null ? '–' : r.clickPct + '%'} | ${r.btn} |`));
   if (d.share && d.share.open) L.push('', `Chia sẻ (7 ngày): mở thẻ **${d.share.open}** → gửi **${d.share.send}** (${d.share.sendPct == null ? '–' : d.share.sendPct + '%'}) · tải ảnh ${d.share.dl} · mời ${d.share.inv} · về /go từ share/QR/mời **${d.share.views}** → app ${d.share.app} → xong bài đầu ${d.share.fl}`);
   if (d.top && d.top.length) L.push('', 'Kênh/mã đứng đầu (7 ngày): ' + d.top.map(r => `${r.src || '?'}/${r.code || r.camp || '-'} (${r.views}→${r.app}→${r.fl})`).join(' · '));
