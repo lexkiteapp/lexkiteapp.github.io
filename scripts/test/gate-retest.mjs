@@ -1,5 +1,6 @@
 // gate-retest (scripts/ci/gate-retest.mjs + required-gate › api().retest): chạy lại test cổng đổi trên đầu PR thay vì bắt gộp main. Hàm thuần + api với fetch giả.
-import { retestPlan, verdict, tagOf, overlayFiles, MAX_CMDS } from '../ci/gate-retest.mjs';
+import { retestPlan, verdict, tagOf, overlayFiles, stillValid, mainTagOf, LEDGER_READERS, MAX_CMDS } from '../ci/gate-retest.mjs';
+import fsc from 'node:fs';
 import { api } from '../ci/required-gate.mjs';
 import fs from 'node:fs';
 let bad = 0; const ok = (c, m) => { if (!c) { bad++; console.error('✗ ' + m); } else console.log('✓ ' + m); };
@@ -21,6 +22,18 @@ ok(overlayFiles(['functions/api/youtube.js', 'infra/x.json', 'web/js/a.js', 'con
 ok(overlayFiles(['.github/workflows/a.yml', '.github/workflows/b.yml', 'scripts/ci/x.mjs'], ['.github/workflows/b.yml']).join() === '.github/workflows/a.yml,scripts/ci/x.mjs', 'ghi đè cả workflow main đổi (trừ workflow PR cũng đổi)');
 ok(!retestPlan([], SUITE).ok && !retestPlan(['scripts/test/learn-flow.mjs'], '').ok, 'rỗng / không có suite → cách cũ');
 ok(!retestPlan(Array.from({ length: MAX_CMDS + 1 }, (_, i) => `scripts/test/t${i}.mjs`), Array.from({ length: MAX_CMDS + 1 }, (_, i) => `node scripts/test/t${i}.mjs`).join('\n')).ok, `quá ${MAX_CMDS} test → cách cũ`);
+// dùng lại kết quả khi main chỉ đổi phần không liên quan
+{
+  const d = ['scripts/test/size.mjs'];
+  ok(stillValid(['infra/backups/code-mirror.json', 'docs/CODEMAP.md', 'web/js/app.js'], d), 'sổ bot + docs + web → còn dùng');
+  ok(['scripts/test/size.mjs', 'scripts/test/cpack-floor.json', 'scripts/lib/x.mjs', 'functions/api/a.js', '.github/workflows/a.yml', 'infra/resources.json'].every(f => !stillValid([f], d)), 'scripts/functions/workflow/infra đổi → chạy lại');
+  ok(!stillValid(null, d), 'không so được → chạy lại');
+  ok(!stillValid(['infra/backups/releases.json'], [LEDGER_READERS[1]]), 'test đọc sổ + sổ đổi → chạy lại');
+  const readers = fsc.readdirSync('scripts/test').filter(f => f.endsWith('.mjs') && /(readFileSync|readdirSync)\(\s*'infra\/backups/.test(fsc.readFileSync('scripts/test/' + f, 'utf8'))).map(f => 'scripts/test/' + f);
+  ok(readers.every(f => LEDGER_READERS.includes(f)), 'mọi test đọc sổ thật có trong LEDGER_READERS: ' + readers.join(' '));
+  const old = { state: 'success', description: 'main@deadbeef: 3 test đạt' };
+  ok(mainTagOf(old) === 'deadbeef' && verdict(old, 'f'.repeat(40), true) === 'clear' && verdict(old, 'f'.repeat(40)) === 'stale', 'carried → clear, không thì stale');
+}
 // verdict
 const M = 'abcdef0123456789', st = (state, d) => ({ state, description: d });
 ok(verdict(st('success', `main@${tagOf(M)}: 3 test đạt`), M) === 'clear', 'success đúng sha main → clear');

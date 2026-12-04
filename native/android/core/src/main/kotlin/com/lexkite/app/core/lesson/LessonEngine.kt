@@ -262,6 +262,7 @@ object LessonEngine {
     class LogEntry(val id: Int, val type: String, val word: String, val ok: Boolean?, val retry: Int?, val skip: Boolean = false)
 
     /** Queue + wrong-answer retries (max 2 per exercise) + combo + progress (only grows). */
+    const val SEEN_MAX = 3 // số lần tối đa một từ xuất hiện trong một bài (bài gốc + lỗi cũ)
     class Session(items: List<LItem>, maxRetry: Int? = null, val ease: Boolean = false) {
         val q = ArrayList(items); val total = items.size
         var solved = 0; private set
@@ -287,8 +288,14 @@ object LessonEngine {
             if (!ok && ease && miss >= 2 && q.size > 1 && q[0].hard) { val j = q.indexOfFirst { !it.hard && it.free != true }; if (j > 0) q.add(0, q.removeAt(j)) }
             if (ok) { solved++; combo++; best = max(best, combo); if (it.retry == 0) { ok1++; if (!wrong.containsKey(k)) firstOk.add(k) }; return AnswerRes(true, combo) }
             combo = 0; wrong[k] = (wrong[k] ?: 0) + 1; firstOk.remove(k)
-            if (it.retry < maxRetry) q.add(it.copy(retry = it.retry + 1)) else solved++
-            return AnswerRes(false, 0, requeued = it.retry < maxRetry)
+            // Lỗi cũ có giãn cách (LX-1015, như web/js/lesson/engine.js): không hỏi lại ngay cùng đề, không cạnh bài cùng từ, mỗi từ ≤ SEEN_MAX lần/bài
+            val w = norm(it.word)
+            fun sameW(x: LItem) = (if (x.card != null) norm(x.word) else "#" + norm(x.word)) == k
+            val seen = log.count { e -> norm(e.word) == w } + q.count { x -> sameW(x) }
+            var at = -1
+            if (it.retry < maxRetry && seen < SEEN_MAX) { var i = q.size; while (i >= 1) { if (!sameW(q[i - 1]) && (i == q.size || !sameW(q[i]))) { at = i; break }; i-- } }
+            if (at >= 0) q.add(at, it.copy(retry = it.retry + 1)) else solved++
+            return AnswerRes(false, 0, requeued = at >= 0)
         }
         fun skip() { if (q.isEmpty()) return; val it = q.removeAt(0); solved++; log.add(LogEntry(it.id, it.type, it.word, null, null, skip = true)) }
         fun replace(fn: (LItem) -> LItem) { for (i in q.indices) q[i] = fn(q[i]) }
