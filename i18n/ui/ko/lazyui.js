@@ -555,6 +555,7 @@
 "Nói hoặc viết":"말하기 또는 쓰기",
 "Nói vào micro, AI nhận dạng giọng và chấm điểm ngay":"마이크에 대고 말하고 즉시 AI 점수를 받으세요.",
 "Nói, viết, tự đặt câu":"말하기, 쓰기, 나만의 문장 만들기",
+"Nếu bạn lỡ học 1–2 ngày, hệ thống sẽ tự động dùng lượt đóng băng (1 lượt mỗi ngày) để giữ chuỗi ngày liên tiếp.":"1–2일 학습을 놓치면 연속 학습 보호가 자동으로 사용되어(하루 1회) 연속 기록이 이어져요.",
 "Nếu bạn lỡ quên học 1 ngày, hệ thống sẽ tự động dùng 1 lượt đóng băng để giữ chuỗi ngày liên tiếp.":"하루 학습을 놓치면 연속 학습 보호 1회가 자동으로 사용되어 연속 기록을 지켜 줘요.",
 "Nếu ngừng ôn <b id=\"mDays\">7</b> ngày → còn nhớ khoảng <b id=\"mPct\"></b>":"<b id=\"mDays\">7</b>일 동안 검토를 중지합니다. → <b id=\"mPct\"></b>에 대해 여전히 기억할 수 있습니다.",
 "Nền tảng (band < 4.5)":"파운데이션(밴드 < 4.5)",
