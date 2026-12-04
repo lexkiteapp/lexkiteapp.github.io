@@ -14,6 +14,9 @@ export function wordsOf(ep) {
 export const idOf = ep => ('t2e_' + String(ep).replace(/^t2_/, '')).toLowerCase().replace(/[^a-z0-9_]/g, '_').slice(0, 80);
 export const titleOf = ep => String((ep.hook && (ep.hook.text || ep.hook)) || (ep.lines && ep.lines[0] && ep.lines[0].text) || ep.id).replace(/[!?]+$/, '').slice(0, 120);
 
+/** Tên tệp trên Release: 'wide.poster.jpg' → 'wide-poster-<băm>.jpg' – CDN (workers/media, scripts/cdn/hosts.mjs videoAsset) không nhận dấu chấm giữa tên. */
+export const assetName = (f, hash) => f.replace(/\.([a-z0-9]+)$/, `-${hash}.$1`).replace(/\.(?=.*-)/g, '-');
+
 /** Mục `embeds[]` – `names.{mp4,poster,vtt}` = tên tệp (đã băm) trên Release wv-<id>. */
 export function embedEntry(ep, qc, names, duration) {
   const id = idOf(ep.id), U = n => `${CDN}${id}/${n}`;
