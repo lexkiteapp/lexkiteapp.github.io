@@ -3,7 +3,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path';
 import { execFileSync } from 'node:child_process';
-import { pickTests, ungated, run, MAP } from '../ci/bot-test-gate.mjs';
+import { pickTests, ungated, run, missingDeps, MAP } from '../ci/bot-test-gate.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '../..');
 // 1) chọn test theo đường dẫn
@@ -29,6 +29,8 @@ for (const r of JSON.parse(fs.readFileSync(path.join(ROOT, MAP), 'utf8')).rules)
   assert.ok(pickTests(['web/i18n/content/ar.json'], real).includes('node scripts/i18n-qa.mjs --strict'), 'web/i18n/** cũng được gác'); }
 { const real = JSON.parse(fs.readFileSync(path.join(ROOT, MAP), 'utf8')).rules;   // 25/11: bot wordlists ghi bsl/nawl vào web/js/lib (đã dời cpack) → +220 KB người học, main đỏ size-budget không ai chặn
   assert.ok(pickTests(['web/js/lib/nawl.js'], real).includes('node scripts/test/size-budget.mjs') && pickTests(['web/cpack/lib/bsl.js', 'web/packs/ko.json'], real).includes('node scripts/test/size-budget.mjs'), 'tệp web/js, web/cpack, web/packs đổi → size-budget trước khi bot đẩy'); }
+assert.ok(missingDeps("Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'jsdom' imported from /x.mjs"), 'thiếu gói → cài rồi chạy lại');
+assert.ok(!missingDeps("Cannot find module './x.mjs'") && !missingDeps('AssertionError'), 'thiếu tệp của repo / test đỏ thật: không cài');
 // 3) workflow [skip ci] phải qua máy gác
 assert.equal(ungated('run: git commit -m "x [skip ci]" && git push').length, 1, 'commit [skip ci] trần → vi phạm');
 assert.equal(ungated('run: git commit -m "x [skip ci]" && node scripts/ci/bot-test-gate.mjs --base HEAD~1 && git push').length, 0);
