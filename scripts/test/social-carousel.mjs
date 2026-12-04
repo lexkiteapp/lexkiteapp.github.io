@@ -199,6 +199,13 @@ ok(reels().length === 1 && !feeds().length && !MG.calls.some(c => c.p === '12345
   const ytOf = id => sql.prepare("SELECT channel_id AS c FROM dist_social WHERE clip = ? AND platform = 'youtube'").all(id).map(x => x.c);
   ok(!ytOf(PLAIN.id).length && pr.skipped.some(x => x.id === PLAIN.id && x.why === 'yt-reup') && sql.prepare("SELECT COUNT(*) n FROM dist_social WHERE clip = ? AND platform = 'tiktok'").get(PLAIN.id).n === 1, `plan_run: clip đã có trên YouTube → không reup sang kênh YouTube GrabCast, TikTok vẫn xếp (${ytOf(PLAIN.id)})`);
   ok(sql.prepare("SELECT clip, COUNT(DISTINCT channel_id) n FROM dist_social WHERE platform = 'youtube' GROUP BY clip HAVING n > 1").all().length === 0, 'mỗi clip ≤ 1 kênh YouTube');
+  // 04/12 (IG/TikTok tiếng Anh 0 bài): ~239 bài đã gỡ 'skipped' mỗi kênh không được tính là chiếm lịch – clip mới phải được xếp vào ngày gần nhất
+  sql.exec('DELETE FROM dist_social; DELETE FROM yt_plan');
+  const dead = sql.prepare("INSERT INTO dist_social (clip, channel_id, platform, slot_ms, source, rule, state, updated) VALUES (?, 'gc-tiktok-9', 'tiktok', ?, 'auto', -1, 'skipped', 0)");
+  for (let i = 0; i < 260; i++) dead.run('dead-' + i, Date.now() + Math.floor(i / 2) * 864e5 + (i % 2) * 6 * 36e5 + 36e5);
+  await D.DIST.plan_run(DB, {}, ENV);
+  const live = sql.prepare("SELECT slot_ms FROM dist_social WHERE clip = ? AND channel_id = 'gc-tiktok-9'").get(PLAIN.id);
+  ok(live && live.slot_ms - Date.now() < 3 * 864e5, `bài đã gỡ không chiếm lịch (${live && new Date(live.slot_ms).toISOString()})`);
 }
 
 // 2i) CHỐNG TRÙNG khi lượt chết giữa chừng (như onStart của fbReel): id ảnh/container lưu ngay vào soc_lock.parts; lượt sau dùng lại và tra bài có sẵn trước khi gọi feed

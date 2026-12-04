@@ -179,7 +179,7 @@ const OPS = {
         const iso = new Date(s.ms).toISOString(); await run(db, "UPDATE yt_queue SET publish_at = ? WHERE clip = ? AND status = 'queued' AND privacy = 'private'", iso, s.id); }
       for (const s of r.skipped) skipped.push({ id: s.id, why: s.why });
     }
-    const sExisting = {}; for (const p of await all(db, 'SELECT clip, channel_id, slot_ms FROM dist_social WHERE slot_ms > ?', now - 864e5)) { const it = by.get(p.clip) || {}; (sExisting[p.channel_id] = sExisting[p.channel_id] || []).push({ ms: p.slot_ms, title: isCardClip(p.clip) ? '' : it.title, template: it.template }); }  // carousel cùng tiêu đề với Reel: không tính vào chống trùng tiêu đề (schedule)
+    const sExisting = {}; for (const p of await all(db, "SELECT clip, channel_id, slot_ms FROM dist_social WHERE slot_ms > ? AND state NOT IN ('failed', 'cancelled', 'skipped')", now - 864e5)) { const it = by.get(p.clip) || {}; (sExisting[p.channel_id] = sExisting[p.channel_id] || []).push({ ms: p.slot_ms, title: isCardClip(p.clip) ? '' : it.title, template: it.template }); }  // carousel cùng tiêu đề với Reel: không tính vào chống trùng tiêu đề (schedule)
     let posts = 0;
     for (const [ch, r] of Object.entries(planAll({ routed: social, cfgs, existing: sExisting, now }))) for (const s of r.slots) { const so = sRows.get(s.id + '|' + ch); await run(db, "INSERT INTO dist_social (clip, channel_id, platform, slot_ms, source, rule, state, updated) VALUES (?, ?, ?, ?, 'auto', ?, 'planned', ?) ON CONFLICT(clip, channel_id) DO NOTHING", s.id, ch, platformOf(ch), s.ms, so ? so.rule : -1, now); posts++; }
     return { ok: true, planned: made.length, social: posts, skipped };

@@ -665,6 +665,48 @@
     "lang": "ru"
    },
    "lang": "ru"
+  },
+  {
+   "id": "t2o_pt_checkin",
+   "template": "react",
+   "teacher": "ama",
+   "theme": "dusk",
+   "speed": 0.95,
+   "part": 1,
+   "in": {
+    "series": "open-travel",
+    "key": "check in",
+    "lang": "pt"
+   },
+   "lang": "pt"
+  },
+  {
+   "id": "t2o_pt_fullybooked",
+   "template": "react",
+   "teacher": "carlos",
+   "theme": "dusk",
+   "speed": 0.95,
+   "part": 1,
+   "in": {
+    "series": "open-stay",
+    "key": "fully booked",
+    "lang": "pt"
+   },
+   "lang": "pt"
+  },
+  {
+   "id": "t2o_tr_fullybooked",
+   "template": "react",
+   "teacher": "carlos",
+   "theme": "dusk",
+   "speed": 0.95,
+   "part": 1,
+   "in": {
+    "series": "open-stay",
+    "key": "fully booked",
+    "lang": "tr"
+   },
+   "lang": "tr"
   }
  ]
 }

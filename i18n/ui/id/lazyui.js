@@ -555,6 +555,7 @@
 "Nói hoặc viết":"Bicara atau menulis",
 "Nói vào micro, AI nhận dạng giọng và chấm điểm ngay":"Bicaralah ke mikrofon dan dapatkan skor AI instan",
 "Nói, viết, tự đặt câu":"Berbicara, menulis, membuat kalimat sendiri",
+"Nếu bạn lỡ học 1–2 ngày, hệ thống sẽ tự động dùng lượt đóng băng (1 lượt mỗi ngày) để giữ chuỗi ngày liên tiếp.":"Jika kamu melewatkan 1–2 hari, pembeku rentetan dipakai otomatis (1 per hari) agar rentetanmu tetap berlanjut.",
 "Nếu bạn lỡ quên học 1 ngày, hệ thống sẽ tự động dùng 1 lượt đóng băng để giữ chuỗi ngày liên tiếp.":"Jika kamu melewatkan satu hari belajar, 1 pembeku rentetan otomatis dipakai untuk menjaga rentetan harianmu.",
 "Nếu ngừng ôn <b id=\"mDays\">7</b> ngày → còn nhớ khoảng <b id=\"mPct\"></b>":"Berhenti mengulas selama <b id=\"mDays\">7</b> hari → Anda masih ingat tentang <b id=\"mPct\"></b>",
 "Nền tảng (band < 4.5)":"Fondasi (pita <4.5)",

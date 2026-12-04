@@ -5,7 +5,7 @@
 // Dùng: node scripts/test/lesson-embed-e2e.mjs <web> <fixture-dir> [out]
 import fs from 'node:fs'; import path from 'node:path';
 import { chromium } from 'playwright';
-import { serve, scan, MIME } from './ux-guard-lib.mjs';
+import { serve, scan, settle, MIME } from './ux-guard-lib.mjs';
 const [ROOT = 'web', FIX = 'out/lv-fixture', OUT = 'out/lesson-embed'] = process.argv.slice(2);
 fs.mkdirSync(OUT, { recursive: true });
 const EMB = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/videos.json'), 'utf8')).embeds || [];
@@ -40,6 +40,7 @@ async function run(width, scheme, lang) {
   const bad = m => { errs.push(`${tag}: ${m}`); console.log(`✗ ${tag}: ${m}`); };
   const check = async step => {
     seen.push(`${tag} ${step}`);
+    await settle(page);
     const res = await page.evaluate(scan, OPT).catch(e => ({ err: [e.message] }));
     for (const [k, v] of Object.entries(res)) if (v.length) (found[k] ||= []).push(`${tag} ${step}: ${v.join(' | ')}`);
     await page.screenshot({ path: path.join(OUT, `${tag}-${step}.png`) });
