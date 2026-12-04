@@ -81,8 +81,8 @@ export async function rebalanceDays(db, now, capOver = 0, horizonDays = 120, sto
   for (const [ch, list] of by) {
     if (stop()) break; // hết ngân sách thời gian lượt: phần còn lại để lượt sau (không 524)
     const { cap, gap, tz } = await chanCtx(db, ch, list[0].title, capOver);
-    const day = ms => localDate(ms, tz), cnt = {}, times = list.filter(r => r.state !== 'planned').map(r => r.slot_ms), fixed = r => r.state !== 'planned'; // đã gửi/đăng/lỗi: không đụng
-    for (const r of list) if (fixed(r)) cnt[day(r.slot_ms)] = (cnt[day(r.slot_ms)] || 0) + 1;
+    const day = ms => localDate(ms, tz), cnt = {}, fixed = r => r.state !== 'planned', holds = r => fixed(r) && !['failed', 'cancelled', 'skipped'].includes(r.state), times = list.filter(holds).map(r => r.slot_ms); // đã gửi/đăng/lỗi: không đụng; bài đã gỡ/lỗi không chiếm ngày
+    for (const r of list) if (holds(r)) cnt[day(r.slot_ms)] = (cnt[day(r.slot_ms)] || 0) + 1;
     for (const r of list) {
       if (fixed(r) || r.slot_ms < now) continue;
       const d = day(r.slot_ms), clash = ms => times.some(t => Math.abs(t - ms) < gap);

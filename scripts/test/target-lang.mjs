@@ -476,5 +476,20 @@ const load = (sb, f) => vm.runInContext(rd(f), sb, { filename: f });
   ok(L('york', [{ pos: 'name', senses: [{ glosses: ['York'] }] }]).name === true, 'trang chỉ tên riêng → bỏ trước AI');
   ok(JSON.stringify(L('xyz', []).lemmas) === '["xyz"]', 'không có trang → vẫn gửi AI (cổng phía sau giữ nguyên)'); }
 
+// LanguageTool: cache chỉ nhớ câu sạch, câu lỗi vẫn đỏ ở mọi lượt; lùi dần có trần
+{ const { ltErrors, ltPrefetch } = await import('../target/lib.mjs');
+  const os = await import('node:os'), real = globalThis.fetch, was = process.env.LT_CACHE, dir = fs.mkdtempSync(path.join(os.tmpdir(), 'lt-'));
+  let calls = 0, fail = 1;
+  globalThis.fetch = async (u, o) => { calls++; if (fail-- > 0) return { ok: false, status: 503 }; const t = o.body.get('text'); return { ok: true, json: async () => ({ matches: t === 'sai' ? [{ rule: { id: 'R' }, offset: 0, length: 3, message: 'm' }] : [] }) }; };
+  process.env.LT_CACHE = dir;
+  ok((await ltErrors('u1', 'fr', 'bon', 1)).length === 0 && calls === 2, 'LT: 503 → hỏi lại rồi đạt');
+  await ltPrefetch('u1', 'fr', ['bon', 'sai', 'sai']);
+  ok(calls === 3 && (await ltErrors('u1', 'fr', 'sai', 1)).length === 1 && calls === 3, 'LT: mỗi câu hỏi một lần, lỗi vẫn được trả');
+  ok(fs.readFileSync(path.join(dir, 'clean.txt'), 'utf8').trim().split('\n').length === 1, 'LT: cache chỉ chứa câu sạch');
+  ok((await ltErrors('u2', 'fr', 'sai', 1)).length === 1 && calls === 4, 'LT: lượt khác vẫn hỏi lại câu lỗi');
+  fail = 99; const e = await ltErrors('u3', 'fr', 'moi', 1).then(() => null, x => x.message);
+  ok(e === 'LanguageTool 503' && calls === 9, 'LT: tối đa 5 lượt rồi đỏ, không bỏ cổng');
+  globalThis.fetch = real; if (was === undefined) delete process.env.LT_CACHE; else process.env.LT_CACHE = was; }
+
 console.log(fails ? `✗ target-lang: ${fails}/${n} lỗi` : `✓ target-lang: ${n}/${n} đạt`);
 process.exit(fails ? 1 : 0);

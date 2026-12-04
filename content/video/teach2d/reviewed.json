@@ -74662,6 +74662,72 @@
     "a": "It's fully booked.",
     "c": "Save this. Free on lexkite.com."
    }
+  },
+  "t2o_pt_checkin": {
+   "template": "react",
+   "hook": "Your first time at the airport?",
+   "hook_true": true,
+   "script_reviewed": true,
+   "machine": true,
+   "reviewer": "same English script as t2_open_checkin (reviewed) · L1: page-language texts = 2-judge translations (say-native translate.mjs), vi hand-written + hand frames, native-qa.mjs",
+   "gates": {
+    "data": true,
+    "level": true,
+    "hook": true,
+    "dup": true
+   },
+   "script": {
+    "h": "Your first time at the airport?",
+    "p": "Hi, I'd like to check in.",
+    "m": "I'm here for my flight.",
+    "q": "Quick quiz! At the desk, say…",
+    "a": "I'd like to check in.",
+    "c": "Save this. Free on lexkite.com."
+   }
+  },
+  "t2o_pt_fullybooked": {
+   "template": "react",
+   "hook": "No room at the hotel tonight?",
+   "hook_true": true,
+   "script_reviewed": true,
+   "machine": true,
+   "reviewer": "same English script as t2_open_booked (reviewed) · L1: page-language texts = 2-judge translations (say-native translate.mjs), vi hand-written + hand frames, native-qa.mjs",
+   "gates": {
+    "data": true,
+    "level": true,
+    "hook": true,
+    "dup": true
+   },
+   "script": {
+    "h": "No room at the hotel tonight?",
+    "p": "Sorry, we're fully booked.",
+    "m": "We have no rooms left tonight.",
+    "q": "Quick quiz! The hotel has no rooms. It's…",
+    "a": "It's fully booked.",
+    "c": "Save this. Free on lexkite.com."
+   }
+  },
+  "t2o_tr_fullybooked": {
+   "template": "react",
+   "hook": "No room at the hotel tonight?",
+   "hook_true": true,
+   "script_reviewed": true,
+   "machine": true,
+   "reviewer": "same English script as t2_open_booked (reviewed) · L1: page-language texts = 2-judge translations (say-native translate.mjs), vi hand-written + hand frames, native-qa.mjs",
+   "gates": {
+    "data": true,
+    "level": true,
+    "hook": true,
+    "dup": true
+   },
+   "script": {
+    "h": "No room at the hotel tonight?",
+    "p": "Sorry, we're fully booked.",
+    "m": "We have no rooms left tonight.",
+    "q": "Quick quiz! The hotel has no rooms. It's…",
+    "a": "It's fully booked.",
+    "c": "Save this. Free on lexkite.com."
+   }
   }
  }
 }
