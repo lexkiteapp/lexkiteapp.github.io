@@ -109,7 +109,7 @@
     const view = App.view; let all = false;
     const draw = () => {
       const root = ST2.mount(view, 'stats', build(all), 'me');
-      { const sh = root.querySelector(':scope > header'); if (sh && root.querySelector(':scope > div > header')) sh.remove(); } // mẫu có đầu trang riêng (quay lại + tiêu đề + Khoe) → bỏ đầu trang shell cố định đang che nó; thanh tab dưới giữ
+      if (root.querySelector(':scope > div > header')) root.querySelectorAll(':scope > header').forEach(h => h.remove()); // mẫu có đầu trang riêng (quay lại + tiêu đề + Khoe) → bỏ đầu trang shell cố định đang che nó; thanh tab dưới giữ
       const mb = root.querySelector('#stBadgeMore');
       if (mb) { mb.setAttribute('aria-expanded', String(all)); const ic = mb.querySelector('.material-symbols-rounded'); if (ic) ic.textContent = all ? 'expand_less' : 'expand_more';
         mb.onclick = () => { all = !all; const y = window.scrollY; draw(); window.scrollTo(0, y); const b = view.querySelector('#stBadgeMore'); if (b) b.focus({ preventScroll: true }); }; }

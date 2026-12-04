@@ -86,14 +86,14 @@
             chipC: CHIP[pr == null || pr >= 85 ? 'good' : pr >= 60 ? 'mid' : 'bad'], dueL: t('Đến hạn {date}', { date: new Date(c.srs.due).toLocaleDateString(lang) }),
           };
         }),
-        noteH: !rows.length ? `<div class="${EMPTY}" data-deck-empty><div class="text-[22px] pb-2" aria-hidden="true">📒</div>${list.length ? t('Không có từ phù hợp bộ lọc.') : t('Sổ từ đang trống. Hãy thêm từ từ <a href="#/library">thư viện</a> hoặc <a href="#/dict">tra từ</a>.')}</div>`
+        noteH: !rows.length ? `<div class="${EMPTY}" data-deck-empty><div class="text-[22px] pb-2" aria-hidden="true">📒</div>${list.length ? t('Không có từ phù hợp bộ lọc.') : t('Sổ từ đang trống. Hãy thêm từ từ <a href="#/library">thư viện</a> hoặc <a href="#/dict">tra từ</a>.').replace(/<a /g, '<a style="text-decoration:underline" ')}</div>`
           : rows.length > CAP ? `<p class="${NOTE}">${t('Hiển thị 400/{n} từ – dùng bộ lọc để thu hẹp.', { n: rows.length })}</p>` : '',
       };
     };
     const draw = focusId => {
       const fo = focusId && document.getElementById(focusId), caret = fo && fo.id === 'filterQ' ? [fo.selectionStart, fo.selectionEnd] : null;
       const root = ST2.mount(view, 'deck', data(), 'vocab'), $r = s => root.querySelector(s), $$r = s => [...root.querySelectorAll(s)];
-      const shH = root.querySelector(':scope > header'); if (shH) shH.remove(); // mẫu Sổ từ có đầu trang riêng (quay lại · tiêu đề · tìm · thanh % thuộc) → bỏ đầu trang chung của shell (cố định, che đầu trang Stitch); thanh tab dưới giữ
+      root.querySelectorAll(':scope > header').forEach(h => h.remove()); // mẫu Sổ từ có đầu trang riêng (quay lại · tiêu đề · tìm · thanh % thuộc) → bỏ đầu trang chung của shell (cố định, che đầu trang Stitch); thanh tab dưới giữ
       const qi = $r('#filterQ');
       qi.oninput = () => { q = qi.value; draw('filterQ'); };
       [['filterTopic', v => { tp = v; }], ['filterFrom', v => { fr = v; }], ['filterM', v => { m = v; }]].forEach(([id, set]) => { const s = $r('#' + id); s.onchange = () => { set(s.value); draw(id); }; });

@@ -120,5 +120,10 @@
     }
    }
   }
- ]
+ ],
+ "recolor": {
+  "bg-[#F2553B]": "lt:bg-[#C8432B] dk:bg-[#F2553B]",
+  "text-[#4A5558]": "lt:text-[#4A5558] dk:text-[#A3B9B7]"
+ },
+ "_contrast": "AA (4/12): nút Đọc bản sáng chữ trắng trên #C8432B; chữ phụ bản tối #A3B9B7."
 }

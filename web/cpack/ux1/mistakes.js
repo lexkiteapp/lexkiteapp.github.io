@@ -61,7 +61,7 @@
     const draw = () => {
       if (w.stale()) return;
       const root = ST2.mount(view, 'mistakes', data(), 'me'), $r = s => root.querySelector(s);
-      { const sh = root.querySelector(':scope > header'); if (sh && root.querySelector(':scope > div > header')) sh.remove(); } // mẫu có đầu trang riêng (quay lại + tiêu đề + chuỗi/XP) → bỏ đầu trang shell cố định đang che nó; thanh tab dưới giữ
+      if (root.querySelector(':scope > div > header')) root.querySelectorAll(':scope > header').forEach(h => h.remove()); // mẫu có đầu trang riêng (quay lại + tiêu đề + chuỗi/XP) → bỏ đầu trang shell cố định đang che nó; thanh tab dưới giữ
       $$('[data-qsay]', root).forEach(b => say(b, 'data-qsay'));
       $$('[data-asay]', root).forEach(b => say(b, 'data-asay'));
       $$('#mTabs [data-k]', root).forEach(b => b.onclick = () => { k = b.dataset.k; draw(); });
