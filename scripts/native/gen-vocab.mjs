@@ -233,7 +233,7 @@ async function mistakeCases() {
     const { app, state, routes } = mkApp(E, { cards: Object.create(null) });
     const rewards = []; app.reward = (r, el) => { rewards.push(r); };
     app.inDeck = w => false;
-    E.load('web/js/plan.js'); E.load('web/js/mistake-page.js');
+    E.load('web/js/plan.js');
     return { E, app, routes, rewards };
   };
   // ---- logMistake: dedupe key, n++, reopen, newest first, cap 300 ----

@@ -52,7 +52,7 @@ const store = { mistakes };
 window.Core = { Store: { get: async (k, d) => store[k] ?? d, set: async (k, v) => { store[k] = v; } }, Golden: {}, SRS: {}, Cards: {}, todayKey: () => '2026-10-28', DAY: 864e5 };
 const W = p => p;
 window.App = { state: { settings: { accent: 'en-GB' }, cards: {}, game: { days: {} }, stats: { days: {} } }, routes: {}, view: window.document.getElementById('view'), W, guard: fn => fn, bindCommon() {}, inDeck: () => false, reward() {}, lazy: async () => {} };
-window.eval(fs.readFileSync('web/js/plan.js', 'utf8')); window.eval(fs.readFileSync('web/js/mistake-page.js', 'utf8')); window.App.lazy = () => Promise.resolve(); // trang cổ điển tải lười (gói mpage)
+window.eval(fs.readFileSync('web/js/plan.js', 'utf8'));
 // 2a. Hàm thuần App.mistakeView
 const mv = window.App.mistakeView, [ma, mb, mc, md, me, mf] = mistakes.map(mv);
 assert.deepEqual([ma.qSay, ma.qIpa, ma.ans, ma.ansSay, ma.tip], ['compulsory', 'compulsory', 'bắt buộc', '', ''], '"Nghĩa của X?": X + IPA + loa ở đầu; đáp án = nghĩa; giải thích lặp → bỏ');
