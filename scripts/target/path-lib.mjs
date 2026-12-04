@@ -18,13 +18,13 @@ export function pathWords(T = ES) {
 }
 
 /** Kế hoạch một ngày – hàm thuần, MỘT nguồn: build dùng trực tiếp, trình duyệt nhận đúng mã này qua dy.js (Function.toString) → không lệch.
- *  D = { g: [điểm ngữ pháp theo ngày], l: [[cấp, số điểm]], t: [[chủ đề, 1 nếu có cặp tối thiểu]], n: số từ, c: [id cuộc gọi dễ→khó] }; trả [từ đầu, từ cuối, điểm, cấp, chủ đề, chế độ, id cuộc gọi?] */
+ *  D = { g: [điểm ngữ pháp theo ngày], l: [[cấp, số điểm]], t: [[chủ đề, 1 nếu có cặp tối thiểu]], n: số từ, c: [id cuộc gọi dễ→khó, '' = ô không gọi] }; trả [từ đầu, từ cuối, điểm, cấp, chủ đề, chế độ, id cuộc gọi?] */
 export function planDay(i, D) {
   const G = D.g.length, tp = D.t[i % D.t.length], ci = Math.floor(i / 5); let k = i, lv = '';
   for (const [l, c] of D.l) if (!lv) { if (k < c) lv = l; else k -= c; }
   const per = Math.min(D.k || 1e9, D.n / G); // D.k = trần từ mới/ngày (WORDS_MAX)
   const r = [Math.round(i * per), Math.round((i + 1) * per), D.g[i], lv, tp[0], i % 3 === 0 && tp[1] ? 'pp' : i % 2 ? 'sy' : 'dc'];
-  if (i % 5 === 4 && ci < D.c.length) r.push(D.c[ci]);
+  if (i % 5 === 4 && D.c[ci]) r.push(D.c[ci]);
   return r;
 }
 
@@ -34,7 +34,12 @@ export const wdRow = (w, tl = 'es') => { const r = [w.word, w.pos, w.ipa, w.ex[t
 export function buildPath(pts, px, T = ES) {
   const D = T.D, X = T.G, words = pathWords(T), calls = fs.readdirSync(D + 'calls').filter(f => /^calls-\d+\.json$/.test(f)).sort().flatMap(f => readJSON(D + 'calls/' + f)), files = {}, ui = readJSON(D + 'path-ui.json');
   const lvRank = { A1: 0, A2: 1, B1: 2, B2: 3, C1: 4, C2: 5 }, order = [...calls].sort((a, b) => lvRank[a.lv] - lvRank[b.lv]); // cuộc gọi dễ → khó theo ngày
-  const lvs = [...new Set(pts.map(p => p.level))], plan = { g: pts.map(p => p.id), l: lvs.map(l => [l, pts.filter(p => p.level === l).length]), t: (px && px.length ? px : [{ i: '', p: [] }]).map(t => [t.i, t.p.length ? 1 : 0]), n: words.length, k: WORDS_MAX, c: order.map(c => c.id) };
+  // Cuộc C2 vào đúng ngày cấp C2: thừa cuộc so với ô → C1 dư lùi xuống cuối (vẫn có ở danh sách cuộc gọi); thiếu cuộc → ô trống ('') trước C2
+  const slots = Math.floor(pts.length / CALL_EVERY), over = order.length - slots, c2 = order.findIndex(c => c.lv === 'C2');
+  if (over > 0 && c2 >= over) order.push(...order.splice(c2 - over, over));
+  const ids = order.map(c => c.id), at = order.findIndex(c => c.lv === 'C2'), gap = pts.findIndex((p, i) => i % CALL_EVERY === CALL_EVERY - 1 && p.level === 'C2');
+  if (at >= 0 && gap >= 0) ids.splice(at, 0, ...Array(Math.max(0, Math.min(Math.floor(gap / CALL_EVERY) - at, slots - ids.length))).fill(''));
+  const lvs = [...new Set(pts.map(p => p.level))], plan = { g: pts.map(p => p.id), l: lvs.map(l => [l, pts.filter(p => p.level === l).length]), t: (px && px.length ? px : [{ i: '', p: [] }]).map(t => [t.i, t.p.length ? 1 : 0]), n: words.length, k: WORDS_MAX, c: ids };
   const days = pts.map((p, i) => planDay(i, plan));
   // Từ của lộ trình (lớn dần tới 3.000 lemma/ngôn ngữ) = JSON ở web/packs/<tl>/ (khóa '@packs/'), tải như App.loadPack: cùng tên miền trên web,
   // https://lexkite.com ở add-on/app gốc – không nằm trong web/cpack (không nâng trần cpackTotal mỗi lô). <G>.wdv = băm nội dung (dy.js tên băm) → bỏ cache khi đổi.

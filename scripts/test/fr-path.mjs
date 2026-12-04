@@ -17,6 +17,7 @@ ok(HP ? P.days.every(d => P.plan.t.some(t => t[0] === d[4])) : (P.plan.t.length 
 const cids = P.days.map(d => d[6]).filter(Boolean);
 ok(new Set(cids).size === cids.length && cids.length === Math.min(P.calls.length, Math.floor(P.days.length / CALL_EVERY)) && cids.every(id => P.calls.some(c => c.id === id)) && P.days.every((d, n) => !!d[6] === (n % CALL_EVERY === 4 && n / CALL_EVERY < P.calls.length)), `cuộc gọi: ${cids.length} lần (5 ngày một cuộc), mỗi cuộc đúng 1 lần, id có thật`);
 const lvr = { A1: 0, A2: 1, B1: 2, B2: 3, C1: 4, C2: 5 }, order = cids.map(id => lvr[P.calls.find(c => c.id === id).lv]);
+{ const c2 = P.calls.filter(c => c.lv === 'C2').map(c => c.id); ok(c2.length >= 5 && c2.every(id => P.days.some(d => d[6] === id && d[3] === 'C2')), `${c2.length} cuộc gọi C2 đều nằm trong lộ trình, đúng ngày cấp C2`); }
 ok(order.every((v, i) => !i || v >= order[i - 1]), 'cuộc gọi đi từ dễ → khó theo ngày');
 { const slots = P.days.filter((d, n) => n % CALL_EVERY === 4), hi = slots.filter(d => lvr[P.calls.find(c => c.id === d[6])?.lv] > lvr[d[3]]).map(d => d[2]);
   ok(slots.every(d => d[6]) && !hi.length, `mọi ô gọi (${slots.length}, 5 ngày một cuộc) đều có cuộc gọi, cấp cuộc gọi ≤ cấp ngày` + (hi.length ? ': vượt cấp ở ' + hi.join(', ') : '')); }

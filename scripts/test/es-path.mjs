@@ -13,6 +13,7 @@ ok(P.days[0][0] === 0 && P.days.at(-1)[1] === Math.min(W.length, P.days.length *
 ok(P.days.length === P.plan.g.length && P.files['dy.js'].includes('ESX.dyp=function planDay'), 'dy.js mang đúng hàm planDay của path-lib (một nguồn, trình duyệt tính lại ngày)');
 const cids = P.days.map(d => d[6]).filter(Boolean);
 ok(new Set(cids).size === cids.length && cids.length === Math.min(P.calls.length, Math.floor(P.days.length / CALL_EVERY)) && cids.every(id => P.calls.some(c => c.id === id)), `cuộc gọi: ${cids.length} lần, mỗi cuộc đúng 1 lần, id có thật`);
+{ const c2 = P.calls.filter(c => c.lv === 'C2').map(c => c.id); ok(c2.length >= 5 && c2.every(id => P.days.some(d => d[6] === id && d[3] === 'C2')), `${c2.length} cuộc gọi C2 đều nằm trong lộ trình, đúng ngày cấp C2`); }
 ok(W.length >= 450, 'lộ trình dùng seed + lô đã duyệt (≥ 450 từ)');
 // (b) nhãn
 const ui = rj('content/target/es/path-ui.json'), VN = /[ơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹđă]/i, bad = [];
@@ -87,7 +88,7 @@ App.esDayMark('gp');
 ok(JSON.parse(w.localStorage.getItem('lk.es.day'))['0'] === 'wg' && !w.sessionStorage.getItem('lk.es.dayctx'), 'màn kết bài ngữ pháp đánh dấu g và xoá ngữ cảnh');
 await App.esday('5'); await tick(60);
 ok($('a[href="#/call/' + P.days[4][6] + '"]'), 'ngày 5 có cuộc gọi ' + P.days[4][6]);
-ok(w.CALLS.filter(c => c.tl === 'es').length === 24 && w.CALLS.every(c => (c.tl === 'es') === /^es-/.test(c.id)), 'gói cl.js: 24 cuộc gọi gắn tl:es, cuộc gọi tiếng Anh không có tl');
+ok(w.CALLS.filter(c => c.tl === 'es').length === P.calls.length && P.calls.length >= 29 && w.CALLS.every(c => (c.tl === 'es') === /^es-/.test(c.id)), `gói cl.js: ${P.calls.length} cuộc gọi gắn tl:es, cuộc gọi tiếng Anh không có tl`);
 try { App.routes.call('es-pasatiempos'); await tick(80); } catch (e) { errors.push('call: ' + e.message); }
 ok(!errors.length && /Hablemos de tus pasatiempos/.test(App.view.textContent) && !/IELTS|TOEIC/.test(App.view.textContent), 'mở #/call/es-pasatiempos: cuộc gọi es hiện đúng, không lẫn cuộc gọi tiếng Anh' + (errors.length ? ': ' + errors.join(' | ') : ''));
 if (fails) { console.error(`✗ ${fails} lỗi`); process.exit(1); }
