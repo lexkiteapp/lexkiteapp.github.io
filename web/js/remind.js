@@ -261,9 +261,10 @@
       plan: p.filter(x => x.d <= 7 && x.type !== 'save').map(({ day, title, body, url, tpl }) => ({ day, title, body, url: '/app/' + url, tpl })), ...gtx, title: (first || gtx.gen).title, body: (first || gtx.gen).body };
     m.save = p.find(x => x.type === 'save' && x.day === todayKey()) || null; if (m.save) m.save = { day: m.save.day, title: m.save.title, body: m.save.body, tpl: m.save.tpl, url: '/app/' + m.save.url };
     const k = JSON.stringify(m); if (k === metaKey) return; metaKey = k;
-    const c = await caches.open('lk-meta'), r = await c.match('/__meta'), prev = r ? await r.json().catch(() => ({})) : {};
+    const c = await caches.open('lk-meta').catch(() => null); if (!c) return; // WebKit: lỗi nội bộ Cache API
+    const r = await c.match('/__meta').catch(() => null), prev = r ? await r.json().catch(() => ({})) : {};
     for (const o of prev.op || []) noteOpen(o);
-    await c.put('/__meta', new Response(JSON.stringify({ ...m, notified: prev.notified || '', notified2: prev.notified2 || '', op: [] }), { headers: { 'Content-Type': 'application/json' } }));
+    await c.put('/__meta', new Response(JSON.stringify({ ...m, notified: prev.notified || '', notified2: prev.notified2 || '', op: [] }), { headers: { 'Content-Type': 'application/json' } })).catch(() => {});
     const reg = await navigator.serviceWorker.getRegistration();
     if (reg && reg.periodicSync && m.on && 'Notification' in g && Notification.permission === 'granted') {
       try { const ps = await navigator.permissions.query({ name: 'periodic-background-sync' }); if (ps.state === 'granted') await reg.periodicSync.register('vb-daily', { minInterval: 3 * 3600e3 }); } catch (e) { /* không hỗ trợ */ }
