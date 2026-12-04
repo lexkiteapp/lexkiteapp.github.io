@@ -10,6 +10,8 @@ export const D = 'content/exams/ja/', LV = ['N5', 'N4', 'N3', 'N2', 'N1'], N = 4
 const CAP = { N5: [24, 2], N4: [32, 3], N3: [40, 4], N2: [48, 4], N1: [60, 4] }; // [độ dài tối đa, số chữ Hán khác nhau tối thiểu để giữ cấp]
 const JL = { 5: 'N5', 4: 'N4', 3: 'N3', 2: 'N2', 1: 'N1' };
 const BAN = /(死|殺|セックス|性的|戦争|宗教|神|イエス|仏|警察|政治|大統領|癌|がん|自殺|麻薬|暴力|強姦|テロ|爆弾|銃|人種|差別|貴様|野郎|おまえ|お前|馬鹿|バカ|阿呆|アホ|クソ|くそ|糞|畜生|ちくしょう|トム|メアリー|ジョン|ボブ|ケン|ジム|[A-Za-z0-9０-９@:/"“”「」『』()（）])/;
+// câu bị người đọc soát loại (không phù hợp mọi lứa tuổi, bẫy cũng đúng, quá cấp)
+export const BLOCK = new Set([10690404, 13259054, 216336, 2110138, 11031848, 11623775, 223944, 1241456, 3957572, 1734026, 170201, 1614230, 10509634, 11211720, 75669, 218056, 1191517, 2305137, 1005990, 10746011, 898161, 194656, 10140753, 1031830, 234602, 142476]);
 const SRC = lv => `${D}src/tatoeba-${lv}.json`;
 const KANJI = /[一-鿿]/g;
 const hash = id => (id * 2654435761) % 4294967296;
@@ -42,11 +44,11 @@ export function build(tsv, prev = {}) { // prev: nguồn đã commit – giữ n
   const byWord = new Map(words.map(w => [w.word, w]));
   const out = {}, used = new Map(), kset = w => new Set(w.match(KANJI) || []);
   for (const lv of LV) {
-    const old = prev[lv]?.items || [], clz = old.filter(i => i.k === 'c'), lis = old.filter(i => i.k === 'l'), seen = new Set(old.map(i => i.id)), tgt = Number(Object.keys(JL).find(k => JL[k] === lv));
+    const old = (prev[lv]?.items || []).filter(i => !BLOCK.has(i.id)), clz = old.filter(i => i.k === 'c'), lis = old.filter(i => i.k === 'l'), seen = new Set(old.map(i => i.id)), tgt = Number(Object.keys(JL).find(k => JL[k] === lv));
     for (const i of clz) for (const d of i.o) if (d !== i.a) used.set(d, (used.get(d) || 0) + 1);
     for (const x of byLv[lv]) {
       if (clz.length >= N * CLOZE && lis.length >= N * LISTEN) break;
-      if (seen.has(x.id)) continue;
+      if (seen.has(x.id) || BLOCK.has(x.id)) continue;
       if (clz.length < N * CLOZE) {
         const hits = [...new Set(words.filter(w => usable(w) && w.jlpt >= tgt && /[一-鿿]/.test(w.word) && w.word.length <= 4).map(w => w.word))].filter(w => x.s.includes(w) && x.s.split(w).length === 2);
         const a = hits.sort((p, q) => q.length - p.length)[0];
@@ -84,6 +86,7 @@ export function check() {
     const src = readJSON(SRC(lv)), cz = src.items.filter(i => i.k === 'c'), ls = src.items.filter(i => i.k === 'l');
     if (cz.length < N * CLOZE || ls.length < N * LISTEN) err.push(`${lv}: thiếu câu (${cz.length}/${N * CLOZE} điền từ, ${ls.length}/${N * LISTEN} nghe)`);
     for (const i of src.items) {
+      if (BLOCK.has(i.id)) err.push(`${lv}: câu ${i.id} đã bị người đọc soát loại`);
       if (!i.id || !i.au) err.push(`${lv}: câu ${i.id} thiếu id/tác giả`);
       if (BAN.test(i.s) || lint.some(re => re.test(i.s))) err.push(`${lv}: câu ${i.id} vi phạm lint/danh sách cấm`);
       if (i.k === 'c') {
