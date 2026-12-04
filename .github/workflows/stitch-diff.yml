@@ -1,3 +1,4 @@
+# ci-policy: matrix – 5 shard: mỗi shard ~11–16 phút, gộp nối tiếp sẽ vượt trần 15 phút
 # ci-policy: no-gen – job tổng `diff` chỉ gộp artifact + đăng ảnh (stitch-shots.mjs), không đọc/serve web/; shard `diff-shard` có npm i trước khi đọc (luật 18)
 # ci-policy: heavy-gate – việc nặng trên PR chờ npm test xanh (job `gate`, luật 11)
 # 🎯 Bám mẫu Stitch: vẽ 4 màn (Học · Bài học · Phản hồi · Sẵn sàng thi) ở 390 px sáng/tối, so SSIM + nhịp hàng với brand/stitch/*.jpg,
@@ -60,7 +61,6 @@ jobs:
   # 19/11: một job "diff" 30 phút bị HUỶ (So với mẫu 1136 s + QC cuối 507 s + vẽ 74 s) → chia 4 shard theo màn (SHARD=i/4: scripts/test/stitch-screens.mjs, stitch-diff.mjs, final-qc.mjs),
   # mỗi shard ≤ 15 phút, đủ mọi màn + mọi ngưỡng SSIM (stitch-diff.json không đổi). Kết quả gộp ở job `diff` bên dưới (một check cho required-gate).
   # 04/12 (#2722): thêm màn → shard 1 vượt trần 15 phút (bị huỷ) → chia 5 shard; trần và ngưỡng giữ nguyên.
-  # ci-policy: matrix – 5 shard: mỗi shard ~11–16 phút, gộp nối tiếp sẽ vượt trần 15 phút
   diff-shard:
     name: diff-shard (${{ matrix.shard }})
     needs: gate
