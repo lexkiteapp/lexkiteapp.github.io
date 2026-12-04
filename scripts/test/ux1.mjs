@@ -453,6 +453,7 @@ const fx = JSON.parse(fs.readFileSync('scripts/i18n-fixed.json', 'utf8'));
   await go('#/deck', '.v2-deck');
   const R = $('.v2-deck'), row = wd => $$('#deckList [data-edit]').find(b => b.dataset.edit === wd);
   ok(R && $('#bnav a[data-tab="vocab"]').getAttribute('aria-current') === 'page' && R.textContent.includes(String(N)) && $('.v2-deck [data-href="#/train"]'), 'deck (v2): khung Stitch, tab Từ vựng, đầu trang n từ đã lưu + quay lại');
+  ok(!/undefined|NaN/.test(R.textContent), 'deck (v2): không lộ undefined/NaN (mức thuộc của sổ)');
   ok($('#dkLearn').getAttribute('data-href') === '#/practice/learn?src=deck' && $('#dkTest').getAttribute('data-href') === '#/practice/test?src=deck', 'deck (v2): Học / Kiểm tra ?src=deck');
   ok(['#shareBtn', '#exportBtn', '#importBtn', '#importFile', '#ankiOut', '#ankiIn', '#filterQ', '#filterTopic', '#filterFrom', '#filterM', '#deckList', '#dkFind', '#dkMic'].every(s => $(s)), 'deck (v2): đủ móc cũ (chia sẻ, xuất, nhập, Anki ×2, tìm, 3 bộ lọc, danh sách) + kính lúp + micro');
   ok($$('#deckList [data-edit]').length === N && $$('#deckList [data-speak]').length === N && $(`#deckList a[href="#/dict/zzalpha"]`) && R.textContent.includes(App.meanOf(App.state.cards.zzalpha)) && $('#deckList').innerHTML.includes('zzalpha</span> test sentence'), 'deck (v2): mỗi thẻ: từ → #/dict/…, nghĩa, ngữ cảnh tô từ, [data-speak], [data-edit]');
