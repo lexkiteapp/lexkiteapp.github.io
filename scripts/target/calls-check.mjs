@@ -3,8 +3,8 @@
 // Dùng: node scripts/target/calls-check.mjs [--tl fr] [--lt]  (--lt = bắt buộc có LT_URL: LanguageTool 0 lỗi trên từng câu nói/mẫu/phản hồi, bỏ cụm ngắn; CI target-content)
 import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath } from 'node:url'; import { TL_RULES, ltErrors, ltPrefetch } from './lib.mjs'; import { TL_GEN } from './tl-gen.mjs';
 const ti = process.argv.indexOf('--tl'), TL = ti > 0 ? process.argv[ti + 1] : 'es', CK = {
-  es: { name: 'es-419', extra: [/(^|[^\p{L}])(tío|tía|molar|guay|chaval|móvil|coche|patata|gilipollas)(?=$|[^\p{L}])/iu] },
-  fr: { name: 'fr', extra: [] },
+  es: { name: 'es-419', c2: true, extra: [/(^|[^\p{L}])(tío|tía|molar|guay|chaval|móvil|coche|patata|gilipollas)(?=$|[^\p{L}])/iu] },
+  fr: { name: 'fr', c2: true, extra: [] },
   pt: { name: 'pt-BR', extra: [] },
   // ko (korean-course.md §2): câu mẫu của người học ở thể lịch sự (해요체 …요 / 합쇼체 …니다 / …니까); số từ đếm theo 어절 (khoảng trắng)
   ko: { name: 'ko', extra: [], end: /(요|니다|니까|세요|까요)[.?!]$/u, words: t => String(t).trim().split(/\s+/).filter(Boolean).length },
@@ -17,6 +17,7 @@ if (!CK) { console.error(`✗ tl "${TL}" chưa có dòng CK (calls-check.mjs)`);
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..'), DIR = path.join(ROOT, `content/target/${TL}/calls`);
 const fold = s => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
 const LV = ['A1', 'A2', 'B1', 'B2', 'C1'], bad = [];
+if (CK.c2) LV.push('C2'); // es/fr có cuộc gọi C2: bắt buộc ≥ 5; tl khác chưa mở cấp này
 const lint = TL_RULES[TL].lint || [], extra = CK.extra, mix = TL_RULES[TL].mix;
 const fs_ = fs.readdirSync(DIR).filter(f => /^calls-\d+\.json$/.test(f)).sort(), all = [];
 for (const f of fs_) for (const c of JSON.parse(fs.readFileSync(path.join(DIR, f), 'utf8'))) all.push(c);
@@ -57,5 +58,6 @@ if (process.env.LT_URL || process.argv.includes('--lt')) {
 
 const byLv = {}; for (const c of all) byLv[c.lv] = (byLv[c.lv] || 0) + 1;
 if (all.length < 24) bad.push('cần ≥ 24 cuộc, có ' + all.length); for (const l of LV) if (!byLv[l]) bad.push('thiếu cấp ' + l);
+if (CK.c2 && !(byLv.C2 >= 5)) bad.push('cần ≥ 5 cuộc C2, có ' + (byLv.C2 || 0));
 if (bad.length) { console.error(bad.join('\n')); console.error(`✗ ${bad.length} lỗi`); process.exit(1); }
 console.log(`✓ ${all.length} cuộc gọi ${TL} OK`, JSON.stringify(byLv));
