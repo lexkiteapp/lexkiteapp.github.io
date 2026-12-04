@@ -34,6 +34,8 @@ async function run(width, scheme, lang) {
   const click = sel => page.evaluate(s => { const b = document.querySelector(s); if (b) b.click(); return !!b; }, sel);
   const check = async step => {
     seen.push(`${tag} ${step}`);
+    // đo sau khi font (kể cả icon) nạp xong: lúc còn ic-wait, tên ligature 'arrow_forward' làm Range rộng hơn nút → 'spill' giả; quá 8 s vẫn đo
+    await page.waitForFunction(() => document.fonts.status === 'loaded' && !/\bic-wait-/.test(document.documentElement.className), null, { timeout: 8000 }).catch(() => {});
     const res = await page.evaluate(scan, OPT).catch(e => ({ err: [e.message] }));
     let bad = false; for (const [k, v] of Object.entries(res)) if (v.length) { bad = true; (found[k] ||= []).push(`${tag} ${step}: ${v.join(' | ')}`); }
     if (bad || SHOTS) await page.screenshot({ path: path.join(OUT, `${tag}-${step.replace(/[/?=]/g, '_')}.jpg`), type: 'jpeg', quality: 60, fullPage: true });

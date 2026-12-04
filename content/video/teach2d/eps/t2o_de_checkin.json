@@ -1,0 +1,152 @@
+{
+ "id": "t2o_de_checkin",
+ "template": "react",
+ "series": "Say it like a native",
+ "part": 1,
+ "theme": "dusk",
+ "teacher": "ama",
+ "voice": "af_bella",
+ "speed": 0.95,
+ "area": "phrases",
+ "lines": [
+  {
+   "id": "h",
+   "text": "Your first time at the airport?",
+   "pause": 1.2,
+   "pose": true
+  },
+  {
+   "id": "p",
+   "text": "Hi, I'd like to check in.",
+   "pause": 2.2
+  },
+  {
+   "id": "m",
+   "text": "I'm here for my flight.",
+   "pause": 0.42
+  },
+  {
+   "id": "q",
+   "text": "Quick quiz! At the desk, say…",
+   "pause": 2.6,
+   "quiz": true
+  },
+  {
+   "id": "a",
+   "text": "I'd like to check in.",
+   "pause": 0.42
+  },
+  {
+   "id": "c",
+   "text": "Save this. Free on lexkite.com.",
+   "pause": 0.42
+  }
+ ],
+ "pose": {
+  "clip": "concern",
+  "after": "h"
+ },
+ "data": {
+  "short": true,
+  "key": "check in",
+  "say": "Hi, I'd like to check in.",
+  "ipa": "/ˌtʃek ˈɪn/",
+  "define": "to go to a desk at an airport or hotel to say you have arrived",
+  "reg": "polite",
+  "mean": "I'm here for my flight.",
+  "when": "Your first time at the airport?",
+  "swap": {
+   "text": "Can I check in here?",
+   "reg": "polite"
+  },
+  "dont": null,
+  "quiz": {
+   "stem": "At the desk, say…",
+   "options": [
+    "I'd like to check in.",
+    "I'd like to check up."
+   ],
+   "answer": 0
+  },
+  "l1": "Hallo, ich möchte einchecken.",
+  "l1_hook": "Erster Besuch am Flughafen?",
+  "right": "check in",
+  "example": {
+   "text": "Hi, I'd like to check in."
+  },
+  "native": {
+   "hook": "Was heißt “check in”?",
+   "tip": "“Hi, I'd like to check in.” = Hallo, ich möchte einchecken.",
+   "caption": "Erster Besuch am Flughafen?\n“Hi, I'd like to check in.” = Hallo, ich möchte einchecken.\nLerne Alltagsenglisch kostenlos mit Lexkite.",
+   "comment": "Antwort: “Hi, I'd like to check in.” = Hallo, ich möchte einchecken. Kostenlos weiterüben: {link}",
+   "hashtags": [
+    "#englischlernen",
+    "#englischtipps",
+    "#sprachenlernen",
+    "#lexkite"
+   ]
+  }
+ },
+ "cta": {
+  "area": "phrases",
+  "route": "#/phrases",
+  "link": "https://lexkite.com/app/#/phrases",
+  "say": "Learn real phrases"
+ },
+ "hook": {
+  "line": "h",
+  "text": "Your first time at the airport?"
+ },
+ "src": {
+  "say": "open-travel",
+  "key": "check in",
+  "item": 0
+ },
+ "lang": "de",
+ "est": {
+  "words": 34,
+  "seconds": 21.3,
+  "wpm": 96
+ },
+ "publish": {
+  "title": "Was heißt “check in”?",
+  "keyword": "check in",
+  "value": "“Hi, I'd like to check in.” = Hallo, ich möchte einchecken.",
+  "hashtags": [
+   "#englischlernen",
+   "#englischtipps",
+   "#sprachenlernen",
+   "#lexkite"
+  ],
+  "link": "https://lexkite.com/app/#/phrases",
+  "script_words": 27,
+  "platforms": {
+   "youtube": {
+    "title": "Was heißt “check in”?",
+    "description": "“Hi, I'd like to check in.” = Hallo, ich möchte einchecken.\n\nErster Besuch am Flughafen?\n“Hi, I'd like to check in.” = Hallo, ich möchte einchecken.\nLerne Alltagsenglisch kostenlos mit Lexkite.\n\nhttps://lexkite.com/app/#/phrases\n\n#englischlernen #englischtipps #sprachenlernen #lexkite",
+    "tags": [
+     "check in",
+     "learn english",
+     "de"
+    ]
+   },
+   "facebook": {
+    "text": "Erster Besuch am Flughafen?\n“Hi, I'd like to check in.” = Hallo, ich möchte einchecken.\nLerne Alltagsenglisch kostenlos mit Lexkite.\n\nhttps://lexkite.com/app/#/phrases"
+   },
+   "instagram": {
+    "caption": "Was heißt “check in”?\n\n“Hi, I'd like to check in.” = Hallo, ich möchte einchecken.\n\nlexkite.com",
+    "hashtags": [
+     "#englischlernen",
+     "#englischtipps",
+     "#sprachenlernen",
+     "#lexkite"
+    ]
+   },
+   "tiktok": {
+    "caption": "Was heißt “check in”? “Hi, I'd like to check in.” = Hallo, ich möchte einchecken. #englischlernen #englischtipps #sprachenlernen"
+   }
+  },
+  "first_comment": "Antwort: “Hi, I'd like to check in.” = Hallo, ich möchte einchecken. Kostenlos weiterüben: {link}",
+  "lang": "de"
+ }
+}

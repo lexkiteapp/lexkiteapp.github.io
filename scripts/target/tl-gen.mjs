@@ -26,7 +26,17 @@ export async function jlptCands(get = u => fetch(u).then(r => { if (!r.ok) throw
 // đã là mục từ (động/tính từ dạng …다) → ứng viên đứng TRƯỚC FrequencyWords (phụ đề tách theo 어절, quy lemma kém: run 12×300 bỏ sót 오다/먹다/집/학교).
 const KO_BASIC = { name: 'Wiktionary (ko) – 부록:자주 쓰이는 한국어 낱말 5800 (국립국어원 한국어 학습용 어휘) + FrequencyWords ko_full', url: 'https://ko.wiktionary.org/w/index.php?title=' + encodeURIComponent('부록:자주_쓰이는_한국어_낱말_5800') + '&action=raw', license: 'CC BY-SA 4.0 (Wiktionary) – chỉ dùng danh sách/thứ hạng để chọn từ; ghi công trong spec' };
 /** [{ form, rank, lemma? }] – 5 800 từ cơ bản trước (lemma: true → gen.mjs không bóc tiểu từ/không tra kaikki), rồi FrequencyWords ko_full; trùng chữ → giữ lần đầu. */
-export async function koCands(get = u => fetch(u).then(r => { if (!r.ok) throw new Error('ko cands ' + r.status + ' ' + u); return r.text(); })) {
+// ko.wiktionary hay trả 429 cho IP runner dùng chung (check (ko) đỏ #3063, #3128) → chờ theo Retry-After (hoặc giãn dần) rồi thử lại; hết lượt vẫn ném lỗi.
+export async function fetchRetry(u, { fetchFn = fetch, wait = ms => new Promise(r => setTimeout(r, ms)), tries = 6 } = {}) {
+  for (let i = 1; ; i++) {
+    const r = await fetchFn(u, { headers: { 'user-agent': 'LexKiteContentCheck/1.0 (https://lexkite.com)' } });
+    if (r.ok) return r.text();
+    if (i >= tries || (r.status !== 429 && r.status < 500)) throw new Error('ko cands ' + r.status + ' ' + u);
+    const after = Number(r.headers?.get('retry-after'));
+    await wait(after > 0 ? Math.min(after, 120) * 1000 : Math.min(5000 * 2 ** (i - 1), 60000));
+  }
+}
+export async function koCands(get = u => fetchRetry(u)) {
   const out = [], seen = new Set(), push = (form, lemma) => { if (!form || seen.has(form)) return; seen.add(form); out.push({ form, rank: out.length + 1, ...(lemma ? { lemma: true } : {}) }); };
   for (const m of (await get(KO_BASIC.url)).matchAll(/^:\s*\[\[([^\]|#]+)/gm)) push(m[1].trim(), true);
   for (const l of (await get(FW('ko', 'ko_full').url)).split('\n')) push(l.split(' ')[0].trim(), false);

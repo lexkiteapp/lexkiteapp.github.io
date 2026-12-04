@@ -1,0 +1,152 @@
+{
+ "id": "t2o_ko_fullybooked",
+ "template": "react",
+ "series": "Say it like a native",
+ "part": 1,
+ "theme": "dusk",
+ "teacher": "carlos",
+ "voice": "am_fenrir",
+ "speed": 0.95,
+ "area": "phrases",
+ "lines": [
+  {
+   "id": "h",
+   "text": "No room at the hotel tonight?",
+   "pause": 1.2,
+   "pose": true
+  },
+  {
+   "id": "p",
+   "text": "Sorry, we're fully booked.",
+   "pause": 2.2
+  },
+  {
+   "id": "m",
+   "text": "We have no rooms left tonight.",
+   "pause": 0.42
+  },
+  {
+   "id": "q",
+   "text": "Quick quiz! The hotel has no rooms. It's…",
+   "pause": 2.6,
+   "quiz": true
+  },
+  {
+   "id": "a",
+   "text": "It's fully booked.",
+   "pause": 0.42
+  },
+  {
+   "id": "c",
+   "text": "Save this. Free on lexkite.com.",
+   "pause": 0.42
+  }
+ ],
+ "pose": {
+  "clip": "surprise",
+  "after": "h"
+ },
+ "data": {
+  "short": true,
+  "key": "fully booked",
+  "say": "Sorry, we're fully booked.",
+  "ipa": "/ˈfʊli ˈbʊkt/",
+  "define": "having no places, rooms or tables left",
+  "reg": "polite",
+  "mean": "We have no rooms left tonight.",
+  "when": "No room at the hotel tonight?",
+  "swap": {
+   "text": "We have no vacancies.",
+   "reg": "neutral"
+  },
+  "dont": null,
+  "quiz": {
+   "stem": "The hotel has no rooms. It's…",
+   "options": [
+    "fully booked.",
+    "fully booking."
+   ],
+   "answer": 0
+  },
+  "l1": "죄송합니다, 예약이 모두 찼습니다.",
+  "l1_hook": "오늘 밤 호텔에 방이 없나요?",
+  "right": "fully booked",
+  "example": {
+   "text": "Sorry, we're fully booked."
+  },
+  "native": {
+   "hook": "“fully booked” 무슨 뜻일까요?",
+   "tip": "“Sorry, we're fully booked.” = 죄송합니다, 예약이 모두 찼습니다.",
+   "caption": "오늘 밤 호텔에 방이 없나요?\n“Sorry, we're fully booked.” = 죄송합니다, 예약이 모두 찼습니다.\nLexkite에서 실생활 영어를 무료로 배워요.",
+   "comment": "정답: “Sorry, we're fully booked.” = 죄송합니다, 예약이 모두 찼습니다. 무료로 더 연습하기: {link}",
+   "hashtags": [
+    "#영어공부",
+    "#영어회화",
+    "#영어독학",
+    "#lexkite"
+   ]
+  }
+ },
+ "cta": {
+  "area": "phrases",
+  "route": "#/phrases",
+  "link": "https://lexkite.com/app/#/phrases",
+  "say": "Learn real phrases"
+ },
+ "hook": {
+  "line": "h",
+  "text": "No room at the hotel tonight?"
+ },
+ "src": {
+  "say": "open-stay",
+  "key": "fully booked",
+  "item": 0
+ },
+ "lang": "ko",
+ "est": {
+  "words": 33,
+  "seconds": 20.9,
+  "wpm": 95
+ },
+ "publish": {
+  "title": "“fully booked” 무슨 뜻일까요?",
+  "keyword": "fully booked",
+  "value": "“Sorry, we're fully booked.” = 죄송합니다, 예약이 모두 찼습니다.",
+  "hashtags": [
+   "#영어공부",
+   "#영어회화",
+   "#영어독학",
+   "#lexkite"
+  ],
+  "link": "https://lexkite.com/app/#/phrases",
+  "script_words": 24,
+  "platforms": {
+   "youtube": {
+    "title": "“fully booked” 무슨 뜻일까요?",
+    "description": "“Sorry, we're fully booked.” = 죄송합니다, 예약이 모두 찼습니다.\n\n오늘 밤 호텔에 방이 없나요?\n“Sorry, we're fully booked.” = 죄송합니다, 예약이 모두 찼습니다.\nLexkite에서 실생활 영어를 무료로 배워요.\n\nhttps://lexkite.com/app/#/phrases\n\n#영어공부 #영어회화 #영어독학 #lexkite",
+    "tags": [
+     "fully booked",
+     "learn english",
+     "ko"
+    ]
+   },
+   "facebook": {
+    "text": "오늘 밤 호텔에 방이 없나요?\n“Sorry, we're fully booked.” = 죄송합니다, 예약이 모두 찼습니다.\nLexkite에서 실생활 영어를 무료로 배워요.\n\nhttps://lexkite.com/app/#/phrases"
+   },
+   "instagram": {
+    "caption": "“fully booked” 무슨 뜻일까요?\n\n“Sorry, we're fully booked.” = 죄송합니다, 예약이 모두 찼습니다.\n\nlexkite.com",
+    "hashtags": [
+     "#영어공부",
+     "#영어회화",
+     "#영어독학",
+     "#lexkite"
+    ]
+   },
+   "tiktok": {
+    "caption": "“fully booked” 무슨 뜻일까요? “Sorry, we're fully booked.” = 죄송합니다, 예약이 모두 찼습니다. #영어공부 #영어회화 #영어독학"
+   }
+  },
+  "first_comment": "정답: “Sorry, we're fully booked.” = 죄송합니다, 예약이 모두 찼습니다. 무료로 더 연습하기: {link}",
+  "lang": "ko"
+ }
+}

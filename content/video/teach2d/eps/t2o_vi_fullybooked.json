@@ -1,0 +1,152 @@
+{
+ "id": "t2o_vi_fullybooked",
+ "template": "react",
+ "series": "Say it like a native",
+ "part": 1,
+ "theme": "dusk",
+ "teacher": "carlos",
+ "voice": "am_fenrir",
+ "speed": 0.95,
+ "area": "phrases",
+ "lines": [
+  {
+   "id": "h",
+   "text": "No room at the hotel tonight?",
+   "pause": 1.2,
+   "pose": true
+  },
+  {
+   "id": "p",
+   "text": "Sorry, we're fully booked.",
+   "pause": 2.2
+  },
+  {
+   "id": "m",
+   "text": "We have no rooms left tonight.",
+   "pause": 0.42
+  },
+  {
+   "id": "q",
+   "text": "Quick quiz! The hotel has no rooms. It's…",
+   "pause": 2.6,
+   "quiz": true
+  },
+  {
+   "id": "a",
+   "text": "It's fully booked.",
+   "pause": 0.42
+  },
+  {
+   "id": "c",
+   "text": "Save this. Free on lexkite.com.",
+   "pause": 0.42
+  }
+ ],
+ "pose": {
+  "clip": "surprise",
+  "after": "h"
+ },
+ "data": {
+  "short": true,
+  "key": "fully booked",
+  "say": "Sorry, we're fully booked.",
+  "ipa": "/ˈfʊli ˈbʊkt/",
+  "define": "having no places, rooms or tables left",
+  "reg": "polite",
+  "mean": "We have no rooms left tonight.",
+  "when": "No room at the hotel tonight?",
+  "swap": {
+   "text": "We have no vacancies.",
+   "reg": "neutral"
+  },
+  "dont": null,
+  "quiz": {
+   "stem": "The hotel has no rooms. It's…",
+   "options": [
+    "fully booked.",
+    "fully booking."
+   ],
+   "answer": 0
+  },
+  "l1": "Xin lỗi, chúng tôi đã kín phòng.",
+  "l1_hook": "Tối nay khách sạn hết phòng?",
+  "right": "fully booked",
+  "example": {
+   "text": "Sorry, we're fully booked."
+  },
+  "native": {
+   "hook": "“fully booked” nghĩa là gì?",
+   "tip": "“Sorry, we're fully booked.” = Xin lỗi, chúng tôi đã kín phòng.",
+   "caption": "Tối nay khách sạn hết phòng?\n“Sorry, we're fully booked.” = Xin lỗi, chúng tôi đã kín phòng.\nHọc tiếng Anh đời thực miễn phí trên Lexkite.",
+   "comment": "Đáp án: “Sorry, we're fully booked.” = Xin lỗi, chúng tôi đã kín phòng. Luyện thêm miễn phí: {link}",
+   "hashtags": [
+    "#hoctienganh",
+    "#tienganhgiaotiep",
+    "#tienglong",
+    "#lexkite"
+   ]
+  }
+ },
+ "cta": {
+  "area": "phrases",
+  "route": "#/phrases",
+  "link": "https://lexkite.com/app/#/phrases",
+  "say": "Learn real phrases"
+ },
+ "hook": {
+  "line": "h",
+  "text": "No room at the hotel tonight?"
+ },
+ "src": {
+  "say": "open-stay",
+  "key": "fully booked",
+  "item": 0
+ },
+ "lang": "vi",
+ "est": {
+  "words": 33,
+  "seconds": 20.9,
+  "wpm": 95
+ },
+ "publish": {
+  "title": "“fully booked” nghĩa là gì?",
+  "keyword": "fully booked",
+  "value": "“Sorry, we're fully booked.” = Xin lỗi, chúng tôi đã kín phòng.",
+  "hashtags": [
+   "#hoctienganh",
+   "#tienganhgiaotiep",
+   "#tienglong",
+   "#lexkite"
+  ],
+  "link": "https://lexkite.com/app/#/phrases",
+  "script_words": 24,
+  "platforms": {
+   "youtube": {
+    "title": "“fully booked” nghĩa là gì?",
+    "description": "“Sorry, we're fully booked.” = Xin lỗi, chúng tôi đã kín phòng.\n\nTối nay khách sạn hết phòng?\n“Sorry, we're fully booked.” = Xin lỗi, chúng tôi đã kín phòng.\nHọc tiếng Anh đời thực miễn phí trên Lexkite.\n\nhttps://lexkite.com/app/#/phrases\n\n#hoctienganh #tienganhgiaotiep #tienglong #lexkite",
+    "tags": [
+     "fully booked",
+     "learn english",
+     "vi"
+    ]
+   },
+   "facebook": {
+    "text": "Tối nay khách sạn hết phòng?\n“Sorry, we're fully booked.” = Xin lỗi, chúng tôi đã kín phòng.\nHọc tiếng Anh đời thực miễn phí trên Lexkite.\n\nhttps://lexkite.com/app/#/phrases"
+   },
+   "instagram": {
+    "caption": "“fully booked” nghĩa là gì?\n\n“Sorry, we're fully booked.” = Xin lỗi, chúng tôi đã kín phòng.\n\nlexkite.com",
+    "hashtags": [
+     "#hoctienganh",
+     "#tienganhgiaotiep",
+     "#tienglong",
+     "#lexkite"
+    ]
+   },
+   "tiktok": {
+    "caption": "“fully booked” nghĩa là gì? “Sorry, we're fully booked.” = Xin lỗi, chúng tôi đã kín phòng. #hoctienganh #tienganhgiaotiep #tienglong"
+   }
+  },
+  "first_comment": "Đáp án: “Sorry, we're fully booked.” = Xin lỗi, chúng tôi đã kín phòng. Luyện thêm miễn phí: {link}",
+  "lang": "vi"
+ }
+}

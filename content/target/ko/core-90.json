@@ -1,0 +1,710 @@
+{
+ "v": 1,
+ "tl": "ko",
+ "variant": "ko-KR",
+ "status": "reviewed",
+ "source": {
+  "name": "Wiktionary (ko) – 부록:자주 쓰이는 한국어 낱말 5800 (국립국어원 한국어 학습용 어휘) + FrequencyWords ko_full",
+  "url": "https://ko.wiktionary.org/w/index.php?title=%EB%B6%80%EB%A1%9D%3A%EC%9E%90%EC%A3%BC_%EC%93%B0%EC%9D%B4%EB%8A%94_%ED%95%9C%EA%B5%AD%EC%96%B4_%EB%82%B1%EB%A7%90_5800&action=raw",
+  "license": "CC BY-SA 4.0 (Wiktionary) – chỉ dùng danh sách/thứ hạng để chọn từ; ghi công trong spec"
+ },
+ "words": [
+  {
+   "word": "터미널",
+   "pos": "n",
+   "pron": "터미널",
+   "romaja": "teomineol",
+   "topik": 4,
+   "ipa": "tʰʌminʌl",
+   "gl": {
+    "ko": "터미널",
+    "en": "terminal",
+    "es": "terminal",
+    "pt": "terminal",
+    "fr": "terminal",
+    "de": "Terminal",
+    "id": "terminal",
+    "th": "สถานีปลายทาง",
+    "zh": "终点站",
+    "ja": "ターミナル",
+    "hi": "टर्मिनल",
+    "ar": "محطة",
+    "ru": "терминал",
+    "tr": "terminal",
+    "vi": "trạm cuối"
+   },
+   "ex": {
+    "ko": "공항에 터미널이 있어요.",
+    "en": "There is a terminal at the airport."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 4860
+  },
+  {
+   "word": "양상추",
+   "pos": "n",
+   "pron": "양상추",
+   "romaja": "yangsangchu",
+   "topik": 4,
+   "ipa": "jaŋsaŋtɕʰu",
+   "gl": {
+    "ko": "양상추",
+    "en": "lettuce",
+    "es": "lechuga",
+    "pt": "alface",
+    "fr": "laitue",
+    "de": "Kopfsalat",
+    "id": "selada",
+    "th": "ผักกาดหอม",
+    "zh": "生菜",
+    "ja": "レタス",
+    "hi": "लेट्यूस",
+    "ar": "خس",
+    "ru": "салат-латук",
+    "tr": "marul",
+    "vi": "rau xà lách"
+   },
+   "ex": {
+    "ko": "샐러드에 양상추를 넣어요.",
+    "en": "I put lettuce in the salad."
+   },
+   "exForm": "양상추를",
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 4897
+  },
+  {
+   "word": "운반",
+   "pos": "n",
+   "pron": "운반",
+   "romaja": "unban",
+   "topik": 4,
+   "hanja": "運搬",
+   "ipa": "unban",
+   "gl": {
+    "ko": "운반",
+    "en": "transport",
+    "es": "transporte",
+    "pt": "transporte",
+    "fr": "transport",
+    "de": "Transport",
+    "id": "transportasi",
+    "th": "การขนส่ง",
+    "zh": "搬运",
+    "ja": "運搬",
+    "hi": "परिवहन",
+    "ar": "نقل",
+    "ru": "транспортировка",
+    "tr": "taşıma",
+    "vi": "vận chuyển"
+   },
+   "ex": {
+    "ko": "짐을 운반해요.",
+    "en": "I transport the luggage."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 4978
+  },
+  {
+   "word": "뛰어오다",
+   "pos": "v",
+   "pron": "뛰어오다",
+   "romaja": "ttwieooda",
+   "topik": 4,
+   "conj": "reg",
+   "ipa": "t͈ɥiʌoda",
+   "gl": {
+    "ko": "뛰어오다",
+    "en": "to come running",
+    "es": "venir corriendo",
+    "pt": "vir correndo",
+    "fr": "accourir",
+    "de": "angerannt kommen",
+    "id": "datang berlari",
+    "th": "วิ่งเข้ามา",
+    "zh": "跑过来",
+    "ja": "走ってくる",
+    "hi": "दौड़ते हुए आना",
+    "ar": "يأتي راكضًا",
+    "ru": "прибежать",
+    "tr": "koşarak gelmek",
+    "vi": "chạy đến"
+   },
+   "ex": {
+    "ko": "아이가 저한테 뛰어와요.",
+    "en": "The child comes running to me."
+   },
+   "exForm": "뛰어와요",
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "spot": true
+   },
+   "rank": 5097
+  },
+  {
+   "word": "보드",
+   "pos": "n",
+   "pron": "보드",
+   "romaja": "bodeu",
+   "topik": 2,
+   "ipa": "podɯ",
+   "gl": {
+    "en": "board",
+    "es": "tabla",
+    "pt": "prancha",
+    "fr": "planche",
+    "de": "Brett",
+    "id": "papan",
+    "th": "บอร์ด",
+    "zh": "板",
+    "ja": "ボード",
+    "ko": "보드",
+    "hi": "बोर्ड",
+    "ar": "لوح",
+    "ru": "доска",
+    "tr": "tahta",
+    "vi": "bảng"
+   },
+   "ex": {
+    "ko": "새 보드를 샀어요.",
+    "en": "I bought a new board."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 24326
+  },
+  {
+   "word": "방탄",
+   "pos": "n",
+   "pron": "방탄",
+   "romaja": "bangtan",
+   "topik": 4,
+   "hanja": "防彈",
+   "ipa": "paŋtʰan",
+   "gl": {
+    "vi": "chống đạn",
+    "en": "bulletproof",
+    "es": "a prueba de balas",
+    "pt": "à prova de balas",
+    "fr": "pare-balles",
+    "de": "kugelsicher",
+    "id": "anti peluru",
+    "th": "กันกระสุน",
+    "zh": "防弹",
+    "ja": "防弾",
+    "ko": "방탄",
+    "hi": "बुलेटप्रूफ",
+    "ar": "مضاد للرصاص",
+    "ru": "пуленепробиваемый",
+    "tr": "kurşun geçirmez"
+   },
+   "ex": {
+    "ko": "이 방탄 유리는 깨지지 않아요.",
+    "en": "This bulletproof glass does not break."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 26247
+  },
+  {
+   "word": "대부",
+   "pos": "n",
+   "pron": "대부",
+   "romaja": "daebu",
+   "topik": 4,
+   "hanja": "代父",
+   "ipa": "tɛbu",
+   "gl": {
+    "vi": "cha đỡ đầu",
+    "en": "godfather",
+    "es": "padrino",
+    "pt": "padrinho",
+    "fr": "parrain",
+    "de": "Pate",
+    "id": "ayah baptis",
+    "th": "พ่อทูนหัว",
+    "zh": "教父",
+    "ja": "名付け親",
+    "ko": "대부",
+    "hi": "गॉडफ़ादर",
+    "ar": "عرّاب",
+    "ru": "крёстный отец",
+    "tr": "vaftiz babası"
+   },
+   "ex": {
+    "ko": "그는 나의 대부예요.",
+    "en": "He is my godfather."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 29915
+  },
+  {
+   "word": "분수",
+   "pos": "n",
+   "pron": "분쑤",
+   "romaja": "bunsu",
+   "topik": 3,
+   "hanja": "分數",
+   "ipa": "puns͈u",
+   "gl": {
+    "vi": "phân số",
+    "en": "fraction",
+    "es": "fracción",
+    "pt": "fração",
+    "fr": "fraction",
+    "de": "Bruch",
+    "id": "pecahan",
+    "th": "เศษส่วน",
+    "zh": "分数",
+    "ja": "分数",
+    "ko": "분수",
+    "hi": "भिन्न",
+    "ar": "كسر",
+    "ru": "дробь",
+    "tr": "kesir"
+   },
+   "ex": {
+    "ko": "이 분수는 이분의 일이에요.",
+    "en": "This fraction is one half."
+   },
+   "rank": 37905,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "pronX": {
+    "tense": [
+     1
+    ]
+   }
+  },
+  {
+   "word": "병동",
+   "pos": "n",
+   "pron": "병동",
+   "romaja": "byeongdong",
+   "topik": 2,
+   "hanja": "病棟",
+   "ipa": "pjʌŋdoŋ",
+   "gl": {
+    "vi": "khu bệnh nhân",
+    "en": "ward",
+    "es": "sala de hospital",
+    "pt": "ala de hospital",
+    "fr": "service hospitalier",
+    "de": "Station",
+    "id": "bangsal rumah sakit",
+    "th": "หอผู้ป่วย",
+    "zh": "病房",
+    "ja": "病棟",
+    "ko": "병동",
+    "hi": "वॉर्ड",
+    "ar": "جناح المستشفى",
+    "ru": "больничное отделение",
+    "tr": "hastane servisi"
+   },
+   "ex": {
+    "ko": "그 환자는 병동에 있어요.",
+    "en": "The patient is in the ward."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 37913
+  },
+  {
+   "word": "얼마",
+   "pos": "n",
+   "pron": "얼마",
+   "romaja": "eolma",
+   "topik": 1,
+   "ipa": "ʌlma",
+   "gl": {
+    "en": "how much",
+    "es": "cuánto",
+    "pt": "quanto",
+    "fr": "combien",
+    "de": "wie viel",
+    "id": "berapa",
+    "th": "เท่าไหร่",
+    "zh": "多少",
+    "ja": "いくら",
+    "ko": "얼마",
+    "hi": "कितना",
+    "ar": "كم",
+    "ru": "сколько",
+    "tr": "ne kadar",
+    "vi": "bao nhiêu"
+   },
+   "ex": {
+    "ko": "얼마면 돼요?",
+    "en": "How much is it?"
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "wikt": "từ loại num ↔ noun"
+   },
+   "rank": 38124
+  },
+  {
+   "word": "우두머리",
+   "pos": "n",
+   "pron": "우두머리",
+   "romaja": "udumeori",
+   "topik": 3,
+   "ipa": "udumʌɾi",
+   "gl": {
+    "vi": "người đứng đầu",
+    "en": "leader",
+    "es": "líder",
+    "pt": "líder",
+    "fr": "chef",
+    "de": "Anführer",
+    "id": "pemimpin",
+    "th": "ผู้นำ",
+    "zh": "领袖",
+    "ja": "リーダー",
+    "ko": "우두머리",
+    "hi": "नेता",
+    "ar": "قائد",
+    "ru": "лидер",
+    "tr": "lider"
+   },
+   "ex": {
+    "ko": "그는 우리 팀의 우두머리예요.",
+    "en": "He is the leader of our team."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 38241
+  },
+  {
+   "word": "항암",
+   "pos": "n",
+   "pron": "항암",
+   "romaja": "hangam",
+   "topik": 3,
+   "hanja": "抗癌",
+   "ipa": "haŋam",
+   "gl": {
+    "ko": "항암",
+    "en": "anticancer",
+    "es": "anticancerígeno",
+    "pt": "anticancerígeno",
+    "fr": "anticancéreux",
+    "de": "Antikrebs-",
+    "id": "antikanker",
+    "th": "ต้านมะเร็ง",
+    "zh": "抗癌",
+    "ja": "抗がん",
+    "hi": "कैंसर-रोधी",
+    "ar": "مضاد للسرطان",
+    "ru": "противораковый",
+    "tr": "kanser karşıtı",
+    "vi": "chống ung thư"
+   },
+   "ex": {
+    "ko": "항암 치료를 받고 있어요.",
+    "en": "I am receiving anticancer treatment."
+   },
+   "rank": 38497,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "셰프",
+   "pos": "n",
+   "pron": "셰프",
+   "romaja": "syepeu",
+   "topik": 2,
+   "ipa": "ɕjepʰɯ",
+   "gl": {
+    "ko": "요리사",
+    "en": "chef",
+    "es": "chef",
+    "pt": "chef",
+    "fr": "chef",
+    "de": "Chefkoch",
+    "id": "koki",
+    "th": "เชฟ",
+    "zh": "厨师",
+    "ja": "シェフ",
+    "hi": "शेफ",
+    "ar": "طباخ",
+    "ru": "шеф-повар",
+    "tr": "şef",
+    "vi": "đầu bếp"
+   },
+   "ex": {
+    "ko": "그는 유명한 셰프예요.",
+    "en": "He is a famous chef."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   },
+   "rank": 40303
+  },
+  {
+   "word": "타투",
+   "pos": "n",
+   "pron": "타투",
+   "romaja": "tatu",
+   "topik": 4,
+   "ipa": "tʰatʰu",
+   "gl": {
+    "ko": "문신",
+    "en": "tattoo",
+    "es": "tatuaje",
+    "pt": "tatuagem",
+    "fr": "tatouage",
+    "de": "Tätowierung",
+    "id": "tato",
+    "th": "รอยสัก",
+    "zh": "纹身",
+    "ja": "タトゥー",
+    "hi": "टैटू",
+    "ar": "وشم",
+    "ru": "татуировка",
+    "tr": "dövme",
+    "vi": "hình xăm"
+   },
+   "ex": {
+    "ko": "그는 새 타투를 했어요.",
+    "en": "He got a new tattoo."
+   },
+   "rank": 40716,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b",
+    "spot": true
+   }
+  },
+  {
+   "word": "친근하다",
+   "pos": "adj",
+   "pron": "친근하다",
+   "romaja": "chingeunhada",
+   "topik": 2,
+   "conj": "하",
+   "ipa": "tɕʰinɡɯnhada",
+   "gl": {
+    "vi": "thân thiện",
+    "en": "friendly",
+    "es": "amistoso",
+    "pt": "amigável",
+    "fr": "amical",
+    "de": "freundlich",
+    "id": "ramah",
+    "th": "เป็นมิตร",
+    "zh": "亲切的",
+    "ja": "親しみやすい",
+    "ko": "친근한",
+    "hi": "मित्रवत",
+    "ar": "ودود",
+    "ru": "дружелюбный",
+    "tr": "samimi"
+   },
+   "ex": {
+    "ko": "그는 친근한 사람이에요.",
+    "en": "He is a friendly person."
+   },
+   "exForm": "친근한",
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   },
+   "rank": 41221
+  },
+  {
+   "word": "자격증",
+   "pos": "n",
+   "pron": "자격쯩",
+   "romaja": "jagyeokjeung",
+   "topik": 2,
+   "hanja": "資格證",
+   "ipa": "tɕaɡjʌk̚t͈ɕɯŋ",
+   "gl": {
+    "vi": "chứng chỉ",
+    "en": "certificate",
+    "es": "certificado",
+    "pt": "certificado",
+    "fr": "certificat",
+    "de": "Zertifikat",
+    "id": "sertifikat",
+    "th": "ใบรับรอง",
+    "zh": "证书",
+    "ja": "資格証",
+    "ko": "자격증",
+    "hi": "प्रमाणपत्र",
+    "ar": "شهادة",
+    "ru": "сертификат",
+    "tr": "sertifika"
+   },
+   "ex": {
+    "ko": "저는 자격증을 가지고 있어요.",
+    "en": "I have a certificate."
+   },
+   "exForm": "자격증을",
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 42179
+  }
+ ]
+}
