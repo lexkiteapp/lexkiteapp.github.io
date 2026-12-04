@@ -37,6 +37,10 @@ jobs:
         with: { node-version: 22 }
       - uses: actions/setup-python@v5
         with: { python-version: '3.11' }
+      # câu LanguageTool đã sạch (băm nội dung): lượt sau/chạy lại không hỏi lại; lưu cả khi đỏ hoặc bị huỷ giữa chừng
+      - uses: actions/cache/restore@v4
+        with: { path: .lt-cache, key: 'lt-${{ matrix.tl }}-${{ github.run_id }}-${{ github.run_attempt }}', restore-keys: 'lt-${{ matrix.tl }}-' }
+      - run: echo "LT_CACHE=$GITHUB_WORKSPACE/.lt-cache" >> "$GITHUB_ENV"
       - run: node scripts/target/build.mjs ${{ matrix.tl }} --check
       - run: node scripts/target/gen.mjs --tl ${{ matrix.tl }} --n 300 --dry
       - name: IPA espeak-ng tự kiểm trên seed (es, fr)
@@ -108,6 +112,9 @@ jobs:
       - name: Cuộc gọi AI fr (W4) – 24 cuộc A1–C1, một xưng hô tu|vous mỗi cuộc, LanguageTool 0 lỗi trên lời nói/câu mẫu/phản hồi
         if: ${{ matrix.tl == 'fr' }}
         run: node scripts/target/calls-check.mjs --tl fr --lt
+      - uses: actions/cache/save@v4
+        if: ${{ always() && hashFiles('.lt-cache/clean.txt') != '' }}
+        with: { path: .lt-cache, key: 'lt-${{ matrix.tl }}-${{ github.run_id }}-${{ github.run_attempt }}' }
   plan:
     if: ${{ github.event_name == 'workflow_dispatch' }}
     runs-on: ubuntu-latest

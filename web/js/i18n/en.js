@@ -378,23 +378,10 @@
 'Ngữ pháp': 'Grammar',
 'Dấu câu': 'Punctuation',
 'Văn phong': 'Style',
-'Lặp từ': 'Repetition',
-'Máy chủ kiểm tra đang bận – thử lại sau 1 phút.': 'The checking server is busy – try again in a minute.',
-'Không kiểm tra được lúc này.': 'Can’t check right now.',
-'Trợ lý viết': 'Writing assistant',
-'Kiểm tra ngữ pháp, chính tả, văn phong · bôi đen 1 câu để viết lại hay hơn': 'Check grammar, spelling and style · select a sentence to rewrite it better',
 'Kiểm tra ngữ pháp': 'Check grammar',
-'Viết lại câu đã chọn': 'Rewrite selected sentence',
-'Viết ít nhất 1–2 câu rồi kiểm tra nhé': 'Write at least a sentence or two before checking',
 'Đang kiểm tra…': 'Checking…',
 'Bỏ qua': 'Dismiss',
-'(xóa)': '(delete)',
-'Không có gợi ý – tự sửa lại câu': 'No suggestions – revise the sentence yourself',
-'Bôi đen 1 câu (≥ 4 từ) trong bài để viết lại': 'Select a sentence (4+ words) in your essay to rewrite it',
-'AI đang viết lại…': 'AI is rewriting…',
-'Dùng câu này': 'Use this sentence',
 'Không có kết quả.': 'No results.',
-'Đã thay câu': 'Sentence replaced',
 'Bật AI': 'Turn on AI',
 }); })(typeof self !== 'undefined' ? self : this);
 (function (g) { Object.assign(g.I18N_DICT.en, {
@@ -402,7 +389,7 @@
 'Tải AI của Chrome (~2GB, 1 lần)': 'Download Chrome’s AI (~2 GB, once)', 
 }); })(typeof self !== 'undefined' ? self : this);
 (function (g) { Object.assign(g.I18N_DICT.en, {"Chấm lại": "Re-grade"}); })(typeof self !== 'undefined' ? self : this);
-(function (g) { Object.assign(g.I18N_DICT.en, { 'Trang trọng, học thuật hơn': 'More formal and academic', 'Gọn hơn, bỏ ý thừa': 'More concise', 'Diễn đạt đầy đủ, nhiều cấu trúc hơn': 'Fuller, with richer structures', 'Gợi ý sửa từ AI trên máy': 'Suggestion from on-device AI' }); })(typeof self !== 'undefined' ? self : this);
+(function (g) { Object.assign(g.I18N_DICT.en, { }); })(typeof self !== 'undefined' ? self : this);
 (function (g) { Object.assign(g.I18N_DICT.en, { 'Luôn có': 'Always on', 'Không tải được – thử lại sau': 'Download failed – try again later',
 'Trang trọng': 'Formal', 'Bán trang trọng': 'Semi-formal', 'Thân mật': 'Informal',
 'Bạn bè, người thân: Dear/Hi + tên → Best wishes / Love / See you soon. Được dùng viết tắt (I\'m, can\'t) và câu cảm thán.': 'Friends and family: Dear/Hi + first name → Best wishes / Love / See you soon. Contractions (I\'m, can\'t) and exclamations are fine.',
@@ -482,7 +469,7 @@
 'Bấm để bỏ tô sáng': 'Tap to remove highlight',
 'Ghi chú': 'Note',
 'Đáp án:': 'Answer:',
-"Phần": "Section", "Thời gian": "Time", "Quản trị hệ thống": "System admin", "Quản trị": "Admin", "Người dùng": "Users", "Chỉ quản trị viên": "Admins only", "Phân tích": "Analytics", "Hộp thư": "Inbox", "Cảnh báo": "Alerts", "Chất lượng": "Quality", "Người dùng, hộp thư, phân tích, chất lượng, Gemini API": "Users, inbox, analytics, quality, Gemini API",
+"Phần": "Section", "Thời gian": "Time", "Quản trị": "Admin", "Người dùng": "Users", "Chỉ quản trị viên": "Admins only", "Phân tích": "Analytics", "Hộp thư": "Inbox", "Cảnh báo": "Alerts", "Chất lượng": "Quality", 
 "Chuẩn bị": "Preparation",
 // ---------- từ en/skills.js (khung app / add-on / trang tĩnh dùng) ----------
 'Dòng thời gian': 'Timeline',
@@ -540,7 +527,6 @@
 "Ô chữ mỗi ngày": "Daily crossword",
 "Từ của bạn đan thành ô chữ – mỗi ngày một ô mới": "Your own words woven into a crossword – a new one every day",
 'Luyện theo định dạng TOPIK': 'TOPIK-format practice', 'Đọc và viết theo cấu trúc đề thi': 'Reading and writing in the exam structure', 'Luyện tiếng Tây Ban Nha': 'Spanish practice', 'Luyện tiếng Pháp': 'French practice', 'Chữ cái tiếng Nhật': "Japanese alphabet", 'Hiragana và katakana: nhận diện, nghe, viết nét': "Hiragana and katakana: recognize, listen, write strokes", 'Nhìn chữ, chọn cách đọc': "See the character, pick the reading", 'Nghe, chọn chữ': "Listen, pick the character", 'Viết theo thứ tự nét': "Write in stroke order", 'Cặp dễ lẫn': "Easily confused pairs", 'Thứ tự nét': "Stroke order", 'Viết lại': "Write again", 'Đúng {n}/{m} nét': "{n}/{m} strokes correct", 'Luyện tiếng Nhật': 'Japanese practice', 'Luyện theo định dạng JLPT': 'JLPT-format practice', 'Từ mới, ngữ pháp và cuộc gọi AI mỗi ngày': 'New words, grammar and an AI call every day', 'Luyện định dạng DELE/SIELE': 'DELE/SIELE format practice', 'Luyện định dạng DELF/DALF': 'DELF/DALF format practice', 'Luyện định dạng Celpe-Bras': 'Celpe-Bras format practice', 'Đọc, nghe, viết, nói theo cấu trúc đề thi': 'Reading, listening, writing and speaking in the exam format', 'Chia động từ và ngữ pháp, giải thích bằng ngôn ngữ của bạn': 'Verb conjugation and grammar, explained in your language', 'Luyện tiếng Bồ Đào Nha': 'Portuguese practice',
-'Mini-test biến thể': 'Variant mini-test',
 'Ghép tranh': 'Picture match',
 'Nối 6 ảnh với đúng từ – nhìn là nhớ': 'Match 6 pictures to their words – see it, remember it',
 }); })(typeof self !== 'undefined' ? self : this);
@@ -666,7 +652,6 @@
 'Mọi câu bạn làm sai đều được ghi lại tự động. Ôn lại lỗi sai là cách tăng điểm nhanh nhất – xem lại vì sao sai rồi đánh dấu “Đã hiểu”.': 'Every question you get wrong is saved automatically. Reviewing mistakes is the fastest way to raise your score – see why you got it wrong, then mark it “Got it”.',
 'Ôn từ sắp quên': 'Review fading words',
 'Dọn lỗi đã sửa': 'Clear fixed mistakes',
-'Tất cả ({n})': 'All ({n})',
 'sai {n} lần': 'missed {n} times',
 'Đã hiểu': 'Got it',
 'Tra lại từ': 'Look up again',
@@ -759,14 +744,12 @@
 '1 bài ngữ pháp': '1 grammar lesson',
 'Nghe 1 phần': 'Listen to 1 part',
 'Luyện Speaking': 'Practice Speaking',
-'{n} từ đang sắp quên': '{n} words fading',
 
 'Luyện phát âm từ': 'Practice word pronunciation',
 'Thư viện phát âm': 'Pronunciation library',
 'Phòng Speaking': 'Speaking room',
 'Phòng viết': 'Writing room',
 'Sổ cụm từ': 'Phrasebook',
-'Chuỗi {n} ngày · {xp} XP': '{n}-day streak · {xp} XP',
 'Tiến độ & huy hiệu': 'Progress & badges',
 'Đọc 1 bài': 'Read 1 passage',
 'Ôn thẻ': 'Review cards',
@@ -1034,7 +1017,6 @@
 'Bắt đầu miễn phí →': 'Start for free →',
 'Tôi đã có tài khoản': 'I already have an account',
 'Chọn chủ đề muốn học trước': 'Pick topics to start with',
-'Bắt đầu học': 'Start learning',
 'Bộ thẻ đã sẵn sàng – bắt đầu bài ôn đầu tiên nhé!': 'Your deck is ready. Time for your first review!',
 'Đã thêm “{w}” vào flashcard': 'Added “{w}” to flashcards',
 
@@ -1134,7 +1116,7 @@
 /* Lời mời cài add-on (web/js/ext-cta.js) */
 (function (g) { Object.assign(g.I18N_DICT.en, {"Thêm vào Chrome": "Add to Chrome", }); })(typeof self !== 'undefined' ? self : this);
 /* Khóa của nhóm tải lười (toefl/league/call/handoff) mà khung app vẽ ngay (thẻ trang chủ, nút) – giữ trong en.js */
-(function (g) { Object.assign(g.I18N_DICT.en, {"Dừng": "Stop", "Bài mẫu": "Model answer", "Hoàn thành": "Finish", "Giải đấu tuần": "Weekly League", "Bảng xếp hạng 30 người học, thăng hạng mỗi tuần": "30-learner leaderboard, promote every week", "Bảng xếp hạng": "Leaderboard", "XP tuần": "Weekly XP", "Gọi Ama & Carlos": "Call Ama & Carlos", "Gọi lại": "Call again", "Cuộc gọi video luyện nói, sửa lỗi nhẹ nhàng": "Video-call speaking practice with gentle corrections", "Xong": "Done", "Chuyển dữ liệu": "Move data"}); })(typeof self !== 'undefined' ? self : this);
+(function (g) { Object.assign(g.I18N_DICT.en, {"Dừng": "Stop", "Bài mẫu": "Model answer", "Hoàn thành": "Finish", "Giải đấu tuần": "Weekly League", "Bảng xếp hạng": "Leaderboard", "XP tuần": "Weekly XP", "Gọi Ama & Carlos": "Call Ama & Carlos", "Gọi lại": "Call again", "Cuộc gọi video luyện nói, sửa lỗi nhẹ nhàng": "Video-call speaking practice with gentle corrections", "Xong": "Done", "Chuyển dữ liệu": "Move data"}); })(typeof self !== 'undefined' ? self : this);
 /* Trang chủ gọn (1 thẻ "Học tiếp" + khối phụ) · chấm tab Từ vựng */
 (function (g) { Object.assign(g.I18N_DICT.en, {"Thêm cho hôm nay": "More for today", "{n} thẻ cần ôn": "{n} cards to review"}); })(typeof self !== 'undefined' ? self : this);
 /* Bài học trộn (#/lesson) trên trang chủ – khi cờ lesson_mix bật */
@@ -1240,9 +1222,6 @@
 /* English UI strings – web/js/hubs.js (5 main sections, exam picker, hub pages, breadcrumbs) */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D.en = Object.assign(D.en || {}, {
 "Gói học": "Learning tracks",
-"Cần thêm {n}": "{n} to go",
-"Tập trung vào {s} để rút ngắn khoảng cách tới mục tiêu.": "Focus on {s} to close the gap to your target.",
-"Đổi gói hoặc học nhiều gói cùng lúc": "Switch tracks or follow several at once",
 'Hôm nay': 'Today',
 'Kỹ năng': 'Skills',
 'Thi thử': 'Tests',
@@ -1349,11 +1328,7 @@
 'Lịch sử điểm': 'Score history',
 'Chưa có bài thi nào. Làm bài kiểm tra trình độ 5 phút để bắt đầu.': 'No tests yet. Take the 5-minute level test to get started.',
 'Đăng nhập để sao lưu & đồng bộ': 'Sign in to back up & sync',
-'Kỳ thi, điểm mục tiêu, ngày thi': 'Exam, target score, test date',
 'Ứng dụng': 'App',
-'Việc học': 'Learning',
-'Tài khoản, nhắc học, âm thanh, giao diện': 'Account, reminders, sound, appearance',
-'Tìm hiểu thêm': 'Learn more',
 'Cách Lexkite giúp bạn nhớ lâu': 'How Lexkite helps you remember',
 'Không tìm thấy trang': 'Page not found',
 'Liên kết có thể đã cũ. Chọn một mục bên dưới để tiếp tục học.': 'The link may be out of date. Pick a section below to keep learning.',
@@ -1390,7 +1365,6 @@
 'Blog học tiếng Anh': 'English learning blog',
 'Xem cả {n} bộ': 'See all {n} sets',
 'Chủ đề': 'Topic',
-'Mẹo thi, từ vựng theo chủ đề, phương pháp học': 'Exam tips, topic vocabulary, study methods',
 'Tiếp tục bài đang học': 'Pick up where you left off',
 'Mở lại': 'Continue',
 'Bỏ qua tới nội dung chính': 'Skip to main content',
@@ -1466,13 +1440,8 @@
 "Nhận ra cách bài đọc diễn đạt lại từ khóa câu hỏi": "Spot how the passage rewords the question keywords",
 "Cách dùng từ": "Word usage",
 "Giới từ đi kèm, to-V/V-ing, trạng từ, từ dễ nhầm": "Dependent prepositions, to-V/V-ing, adverbs, confusing words",
-"Cần ôn hôm nay": "Due today",
-"Chưa có từ sắp quên": "No words fading yet",
-"Bắt đầu học {n} từ đầu tiên": "Start learning your first {n} words",
-"Lưu từ khi tra cứu hoặc học theo lộ trình – Lexkite nhắc bạn ôn đúng lúc sắp quên.": "Save words as you look them up or follow the learning path – Lexkite reminds you to review just before you forget.",
 "Khoe thành tích": "Share your progress",
 "Lớp học": "Classroom",
-"Giáo viên giao bài, học sinh nhập mã lớp": "Teachers assign work, students join with a class code",
 "Học qua video": "Learn with videos",
 "Video YouTube theo chủ đề, lặp đoạn, lưu từ": "YouTube videos by topic, loop parts, save words",
 'Đề A2 Key → C2 Proficiency: Đọc & Viết, Nghe, Nói': 'A2 Key → C2 Proficiency tests: Reading & Writing, Listening, Speaking',
