@@ -453,50 +453,6 @@
    }
   },
   {
-   "word": "노출되다",
-   "pos": "v",
-   "pron": "노출되다",
-   "romaja": "nochuldoeda",
-   "topik": 4,
-   "conj": "reg",
-   "ipa": "notɕʰuldweda",
-   "gl": {
-    "en": "to be exposed",
-    "es": "exponerse",
-    "pt": "expor-se",
-    "fr": "être exposé",
-    "de": "ausgesetzt sein",
-    "id": "terpapar",
-    "th": "ถูกเปิดเผย",
-    "zh": "暴露",
-    "ja": "露出する",
-    "ko": "노출되다",
-    "hi": "उजागर होना",
-    "ar": "يتعرض",
-    "ru": "быть подверженным",
-    "tr": "maruz kalmak",
-    "vi": "bị lộ"
-   },
-   "ex": {
-    "ko": "피부가 노출되면 안 돼요.",
-    "en": "Your skin shouldn't be exposed."
-   },
-   "exForm": "노출되면",
-   "qa": {
-    "gen": "openai/gpt-oss-120b",
-    "judges": [
-     "qwen/qwen3.8-27b",
-     "gemini-3.8-flash"
-    ],
-    "bt": "qwen/qwen3.8-27b",
-    "scores": [
-     5,
-     5
-    ]
-   },
-   "rank": 35161
-  },
-  {
    "word": "상냥하다",
    "pos": "adj",
    "pron": "상냥하다",
@@ -582,50 +538,6 @@
      5
     ]
    }
-  },
-  {
-   "word": "이겨내다",
-   "pos": "v",
-   "pron": "이겨내다",
-   "romaja": "igyeonaeda",
-   "topik": 4,
-   "conj": "reg",
-   "ipa": "iɡjʌnɛda",
-   "gl": {
-    "vi": "vượt qua; chịu đựng",
-    "en": "to overcome",
-    "es": "superar",
-    "pt": "superar",
-    "fr": "surmonter",
-    "de": "überwinden",
-    "id": "mengatasi",
-    "th": "เอาชนะ",
-    "zh": "克服",
-    "ja": "克服する",
-    "ko": "이겨내다",
-    "hi": "पार पाना",
-    "ar": "تغلب على",
-    "ru": "преодолевать",
-    "tr": "üstesinden gelmek"
-   },
-   "ex": {
-    "ko": "그는 어려움을 이겨내요.",
-    "en": "He overcomes difficulties."
-   },
-   "exForm": "이겨내요",
-   "qa": {
-    "gen": "openai/gpt-oss-120b",
-    "judges": [
-     "qwen/qwen3.8-27b",
-     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
-    ],
-    "bt": "qwen/qwen3.8-27b",
-    "scores": [
-     5,
-     5
-    ]
-   },
-   "rank": 36056
   },
   {
    "word": "고백",
