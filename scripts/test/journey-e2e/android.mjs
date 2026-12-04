@@ -111,6 +111,9 @@ for (const [route, css] of [['write', '#essay'], ['dict', '#q'], ['home', '#gq']
   await clearAnr();
   const pos = await ev(`location.hash = '#/${route}'; for (let i = 0; i < 20 && !document.querySelector(${JSON.stringify(css)}); i++) await new Promise(r => setTimeout(r, 400));
     const el = document.querySelector(${JSON.stringify(css)}); if (!el) return null;
+    // #gq có sẵn trong index.html: trên #/home phải chờ đầu trang Hôm nay (nút kính lúp) vẽ xong, hoặc chính ô hiện ra
+    for (let i = 0; el.id === 'gq' && i < 20 && el.getBoundingClientRect().width < 2 && !document.querySelector('[data-act="search"]'); i++) await new Promise(r => setTimeout(r, 400));
+    await new Promise(r => setTimeout(r, el.id === 'gq' ? 1500 : 0));
     // Hôm nay v2 trên điện thoại: ô #gq ẩn sau nút kính lúp → chạm nút đó như người dùng (ux1.js headBtns đưa focus vào #gq)
     const sb = el.id === 'gq' && [...document.querySelectorAll('[data-act="search"]')].find(x => x.getBoundingClientRect().width > 1);
     const tg = sb || el; if (tg.getBoundingClientRect().width < 2) return null; tg.scrollIntoView({ block: 'nearest' }); await new Promise(r => setTimeout(r, 300));
