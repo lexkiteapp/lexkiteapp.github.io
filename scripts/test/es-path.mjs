@@ -12,7 +12,7 @@ ok(P.days.length === pts.length && P.days.every((d, n) => d[2] === pts[n].id && 
 ok(P.days[0][0] === 0 && P.days.at(-1)[1] === Math.min(W.length, P.days.length * 8) && P.days.every((d, n) => n === 0 || (d[0] === P.days[n - 1][1] && d[1] > d[0])), `từ phủ liên tục ${P.days.at(-1)[1]}/${W.length} từ (≤ 8/ngày; phần sau vào Ôn tập qua "Từ mở rộng" của hub), ngày nào cũng có từ mới`);
 ok(P.days.length === P.plan.g.length && P.files['dy.js'].includes('ESX.dyp=function planDay'), 'dy.js mang đúng hàm planDay của path-lib (một nguồn, trình duyệt tính lại ngày)');
 const cids = P.days.map(d => d[6]).filter(Boolean);
-ok(new Set(cids).size === cids.length && cids.length === Math.min(P.calls.length, Math.floor(P.days.length / CALL_EVERY)) && cids.every(id => P.calls.some(c => c.id === id)), `cuộc gọi: ${cids.length} lần, mỗi cuộc đúng 1 lần, id có thật`);
+ok(new Set(cids).size === cids.length && cids.length === P.calls.length && P.calls.every(c => cids.includes(c.id)) && cids.every(id => P.calls.some(c => c.id === id)), `cuộc gọi: ${cids.length} lần, mỗi cuộc đúng 1 lần, id có thật`);
 { const c2 = P.calls.filter(c => c.lv === 'C2').map(c => c.id); ok(c2.length >= 5 && c2.every(id => P.days.some(d => d[6] === id && d[3] === 'C2')), `${c2.length} cuộc gọi C2 đều nằm trong lộ trình, đúng ngày cấp C2`); }
 ok(W.length >= 450, 'lộ trình dùng seed + lô đã duyệt (≥ 450 từ)');
 // (b) nhãn
