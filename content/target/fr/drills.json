@@ -5951,9 +5951,9 @@
     "a": "aie",
     "o": [
      "aie",
-     "ai",
-     "avais",
-     "aurai"
+     "ait",
+     "aies",
+     "ayant"
     ],
     "en": "It is the best cake I have ever eaten."
    },
@@ -5962,9 +5962,9 @@
     "a": "puisse",
     "o": [
      "puisse",
-     "peut",
-     "pourra",
-     "pouvait"
+     "puisses",
+     "pouvoir",
+     "pouvant"
     ],
     "en": "She is the only one who can solve this problem."
    },
@@ -5973,9 +5973,9 @@
     "a": "ait",
     "o": [
      "ait",
-     "a",
-     "avait",
-     "aura"
+     "aie",
+     "aient",
+     "ayant"
     ],
     "en": "He is the first candidate who has answered every question."
    }
@@ -6163,17 +6163,17 @@
      "fermerait",
      "fermait",
      "ferma",
-     "ferme-t"
+     "fermer"
     ],
     "en": "According to unconfirmed sources, the company may soon close."
    },
    {
-    "s": "___-vous avoir l'amabilité de me répondre ?",
+    "s": "___-vous l'amabilité de me répondre ?",
     "a": "Auriez",
     "o": [
      "Auriez",
-     "Aviez",
-     "Eûtes",
+     "Avoir",
+     "Ayant",
      "Ayez"
     ],
     "en": "Would you be so kind as to answer me?"
@@ -6231,7 +6231,7 @@
     "a": "mourut",
     "o": [
      "mourut",
-     "mourrait",
+     "mourir",
      "meure",
      "mourant"
     ],
@@ -6242,7 +6242,7 @@
     "a": "quittèrent",
     "o": [
      "quittèrent",
-     "quitteraient",
+     "quitter",
      "quittant",
      "quittassent"
     ],
@@ -6255,7 +6255,7 @@
      "entendit",
      "entendît",
      "entendant",
-     "entendrait"
+     "entendre"
     ],
     "en": "Suddenly he heard a loud noise in the courtyard."
    }
@@ -6358,7 +6358,7 @@
     "a": "différant",
     "o": [
      "différant",
-     "différentes",
+     "différent",
      "différents",
      "différantes"
     ],
@@ -6616,9 +6616,9 @@
     "a": "que",
     "o": [
      "que",
-     "pas",
-     "guère",
-     "point"
+     "qui",
+     "de",
+     "si"
     ],
     "en": "Only two days are left before the exam."
    },
@@ -6698,7 +6698,7 @@
     "o": [
      "aucune",
      "la",
-     "une",
+     "aucun",
      "de la"
     ],
     "en": "He succeeded without any difficulty."
@@ -7019,13 +7019,13 @@
     "en": "The less we sleep, the less focused we are."
    },
    {
-    "s": "Je suis d'autant plus surpris ___ il avait promis de venir.",
-    "a": "qu'",
+    "s": "Je suis d'autant plus surpris ___ avait promis de venir.",
+    "a": "qu'il",
     "o": [
-     "qu'",
-     "parce qu'",
-     "de ce qu'",
-     "comme"
+     "qu'il",
+     "parce qu'il",
+     "tant qu'il",
+     "comme il"
     ],
     "en": "I am all the more surprised because he had promised to come."
    }
@@ -7347,13 +7347,13 @@
   ],
   "infinitif-narration-exclamation": [
    {
-    "s": "Et la foule ___ applaudir.",
-    "a": "d'",
+    "s": "Et la foule ___.",
+    "a": "d'applaudir",
     "o": [
-     "d'",
-     "à",
-     "pour",
-     "en"
+     "d'applaudir",
+     "à applaudir",
+     "pour applaudir",
+     "en applaudir"
     ],
     "en": "And the crowd burst into applause."
    },
@@ -7977,13 +7977,13 @@
   ],
   "de-vs-des-pluriel": [
    {
-    "s": "Ils ont fait ___ énormes progrès.",
-    "a": "d'",
+    "s": "Ils ont fait ___ progrès.",
+    "a": "d'énormes",
     "o": [
-     "d'",
-     "des",
-     "de",
-     "les des"
+     "d'énormes",
+     "des énormes",
+     "de énormes",
+     "les énormes"
     ],
     "en": "They have made enormous progress."
    },
