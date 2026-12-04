@@ -1,5 +1,6 @@
 {
  "_doc": "Hội thoại đóng vai (#/roleplay, cờ ux1) – d do web/js/roleplay-hub.js dựng từ window.ROLEPLAY: trình độ A1/A2/B1 (nhớ ở localStorage vb.rp.level, nút data-lv + aria-pressed), 'Tình huống hằng ngày' (lưới 2 cột) và 'Công sở' (hàng), mỗi thẻ → #/roleplay/<id>, ghi chú AI + nút 'Luyện nhanh' (tình huống ngẫu nhiên). Đầu trang Stitch = thanh trên chung của app; nút mic/cài đặt không có.",
+ "styles": true,
  "remove": [
   ":scope > main > header"
  ],
@@ -12,7 +13,8 @@
   "left-0": "",
   "right-0": "",
   "sm:absolute": "",
-  "border-dashed": "border-transparent"
+  "border-dashed": "border-transparent",
+  "tactile-coral-btn": "tactile-coral-btn !text-[#2A0700]"
  },
  "cls": {
   ":scope": {

@@ -59,14 +59,15 @@ jobs:
           [ -z "$red" ] || exit 1
   # 19/11: một job "diff" 30 phút bị HUỶ (So với mẫu 1136 s + QC cuối 507 s + vẽ 74 s) → chia 4 shard theo màn (SHARD=i/4: scripts/test/stitch-screens.mjs, stitch-diff.mjs, final-qc.mjs),
   # mỗi shard ≤ 15 phút, đủ mọi màn + mọi ngưỡng SSIM (stitch-diff.json không đổi). Kết quả gộp ở job `diff` bên dưới (một check cho required-gate).
+  # 04/12 (#2722): thêm màn → shard 1 vượt trần 15 phút (bị huỷ) → chia 5 shard; trần và ngưỡng giữ nguyên.
   diff-shard:
     name: diff-shard (${{ matrix.shard }})
     needs: gate
     if: needs.gate.outputs.go == 'true'
     runs-on: ${{ vars.PW_RUNNER || 'ubuntu-24.04' }}
     timeout-minutes: 15
-    strategy: { fail-fast: false, matrix: { shard: [0, 1, 2, 3] } }
-    env: { SHARD: '${{ matrix.shard }}/4' }
+    strategy: { fail-fast: false, matrix: { shard: [0, 1, 2, 3, 4] } }
+    env: { SHARD: '${{ matrix.shard }}/5' }
     steps:
       - uses: actions/checkout@v4
       - if: github.event_name == 'pull_request'
