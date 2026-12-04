@@ -1,0 +1,1104 @@
+{
+ "date": "2026-12-03",
+ "site": "sc-domain:lexkite.com",
+ "range": {
+  "startDate": "2026-11-03",
+  "endDate": "2026-11-30"
+ },
+ "prevRange": {
+  "startDate": "2026-10-06",
+  "endDate": "2026-11-02"
+ },
+ "rows": {
+  "qpc": 48,
+  "qp": 14,
+  "pageCur": 30,
+  "pagePrev": 2876
+ },
+ "thresholds": {
+  "days": 28,
+  "lagDays": 3,
+  "rowLimit": 25000,
+  "maxPages": 20,
+  "gapMinImpr": 50,
+  "matchKw": 0.8,
+  "matchQ": 0.5,
+  "weakPos": 30,
+  "sdMin": 8,
+  "sdMax": 30,
+  "sdMinImpr": 100,
+  "lowCtrRatio": 0.75,
+  "canMinImpr": 50,
+  "canPageMin": 10,
+  "canPageShare": 0.1,
+  "decPrevMin": 100,
+  "decDrop": 0.4,
+  "decAbsMin": 50,
+  "keepDays": 182,
+  "titleMax": 60,
+  "titleMaxCjk": 32,
+  "descMin": 70,
+  "descMax": 160
+ },
+ "totals": {
+  "current": {
+   "clicks": 82,
+   "impressions": 220,
+   "ctr": 0.3727,
+   "position": 4.9
+  },
+  "previous": {
+   "clicks": 46,
+   "impressions": 10768,
+   "ctr": 0.0043,
+   "position": 34.1
+  }
+ },
+ "gaps": [],
+ "striking": [],
+ "cannibal": [],
+ "declines": [
+  {
+   "page": "https://lexkite.com/ar/words/circumstance",
+   "lang": "ar",
+   "slug": null,
+   "prevImpressions": 36,
+   "impressions": 0,
+   "change": -1,
+   "prevPosition": 9.1,
+   "position": 0,
+   "prevClicks": 0,
+   "clicks": 0,
+   "gain": 0,
+   "hint": "Mất hẳn hiển thị: kiểm trang còn 200/index được (URL Inspection), có bị noindex/301/canonical nhầm"
+  },
+  {
+   "page": "https://lexkite.com/ar/words/fee",
+   "lang": "ar",
+   "slug": null,
+   "prevImpressions": 44,
+   "impressions": 0,
+   "change": -1,
+   "prevPosition": 8.5,
+   "position": 0,
+   "prevClicks": 0,
+   "clicks": 0,
+   "gain": 0,
+   "hint": "Mất hẳn hiển thị: kiểm trang còn 200/index được (URL Inspection), có bị noindex/301/canonical nhầm"
+  },
+  {
+   "page": "https://lexkite.com/ar/words/found",
+   "lang": "ar",
+   "slug": null,
+   "prevImpressions": 62,
+   "impressions": 0,
+   "change": -1,
+   "prevPosition": 9.7,
+   "position": 0,
+   "prevClicks": 0,
+   "clicks": 0,
+   "gain": 0,
+   "hint": "Mất hẳn hiển thị: kiểm trang còn 200/index được (URL Inspection), có bị noindex/301/canonical nhầm"
+  },
+  {
+   "page": "https://lexkite.com/ar/words/guarantee",
+   "lang": "ar",
+   "slug": null,
+   "prevImpressions": 31,
+   "impressions": 0,
+   "change": -1,
+   "prevPosition": 9.8,
+   "position": 0,
+   "prevClicks": 0,
+   "clicks": 0,
+   "gain": 0,
+   "hint": "Mất hẳn hiển thị: kiểm trang còn 200/index được (URL Inspection), có bị noindex/301/canonical nhầm"
+  },
+  {
+   "page": "https://lexkite.com/ar/words/infer",
+   "lang": "ar",
+   "slug": null,
+   "prevImpressions": 66,
+   "impressions": 0,
+   "change": -1,
+   "prevPosition": 10,
+   "position": 0,
+   "prevClicks": 0,
+   "clicks": 0,
+   "gain": 0,
+   "hint": "Mất hẳn hiển thị: kiểm trang còn 200/index được (URL Inspection), có bị noindex/301/canonical nhầm"
+  },
+  {
+   "page": "https://lexkite.com/ar/words/integrity",
+   "lang": "ar",
+   "slug": null,
+   "prevImpressions": 45,
+   "impressions": 0,
+   "change": -1,
+   "prevPosition": 9.8,
+   "position": 0,
+   "prevClicks": 0,
+   "clicks": 0,
+   "gain": 0,
+   "hint": "Mất hẳn hiển thị: kiểm trang còn 200/index được (URL Inspection), có bị noindex/301/canonical nhầm"
+  },
+  {
+   "page": "https://lexkite.com/ar/words/relevant",
+   "lang": "ar",
+   "slug": null,
+   "prevImpressions": 46,
+   "impressions": 0,
+   "change": -1,
+   "prevPosition": 10,
+   "position": 0,
+   "prevClicks": 0,
+   "clicks": 0,
+   "gain": 0,
+   "hint": "Mất hẳn hiển thị: kiểm trang còn 200/index được (URL Inspection), có bị noindex/301/canonical nhầm"
+  },
+  {
+   "page": "https://lexkite.com/ar/words/revolution",
+   "lang": "ar",
+   "slug": null,
+   "prevImpressions": 31,
+   "impressions": 0,
+   "change": -1,
+   "prevPosition": 7.5,
+   "position": 0,
+   "prevClicks": 0,
+   "clicks": 0,
+   "gain": 0,
+   "hint": "Mất hẳn hiển thị: kiểm trang còn 200/index được (URL Inspection), có bị noindex/301/canonical nhầm"
+  },
+  {
+   "page": "https://lexkite.com/ar/words/seek",
+   "lang": "ar",
+   "slug": null,
+   "prevImpressions": 35,
+   "impressions": 0,
+   "change": -1,
+   "prevPosition": 11.6,
+   "position": 0,
+   "prevClicks": 0,
+   "clicks": 0,
+   "gain": 0,
+   "hint": "Mất hẳn hiển thị: kiểm trang còn 200/index được (URL Inspection), có bị noindex/301/canonical nhầm"
+  },
+  {
+   "page": "https://lexkite.com/ar/words/status",
+   "lang": "ar",
+   "slug": null,
+   "prevImpressions": 39,
+   "impressions": 0,
+   "change": -1,
+   "prevPosition": 8.9,
+   "position": 0,
+   "prevClicks": 0,
+   "clicks": 0,
+   "gain": 0,
+   "hint": "Mất hẳn hiển thị: kiểm trang còn 200/index được (URL Inspection), có bị noindex/301/canonical nhầm"
+  },
+  {
+   "page": "https://lexkite.com/de/words/outcome",
+   "lang": "de",
+   "slug": null,
+   "prevImpressions": 30,
+   "impressions": 0,
+   "change": -1,
+   "prevPosition": 14.1,
+   "position": 0,
+   "prevClicks": 0,
+   "clicks": 0,
+   "gain": 0,
+   "hint": "Mất hẳn hiển thị: kiểm trang còn 200/index được (URL Inspection), có bị noindex/301/canonical nhầm"
+  },
+  {
+   "page": "https://lexkite.com/en/blog/academic-word-list/",
+   "lang": "en",
+   "slug": "academic-word-list",
+   "prevImpressions": 36,
+   "impressions": 0,
+   "change": -1,
+   "prevPosition": 45.6,
+   "position": 0,
+   "prevClicks": 0,
+   "clicks": 0,
+   "gain": 0,
+   "hint": "Mất hẳn hiển thị: kiểm trang còn 200/index được (URL Inspection), có bị noindex/301/canonical nhầm"
+  },
+  {
+   "page": "https://lexkite.com/en/speaking/",
+   "lang": "en",
+   "slug": null,
+   "prevImpressions": 140,
+   "impressions": 0,
+   "change": -1,
+   "prevPosition": 63.7,
+   "position": 0,
+   "prevClicks": 0,
+   "clicks": 0,
+   "gain": 0,
+   "hint": "Mất hẳn hiển thị: kiểm trang còn 200/index được (URL Inspection), có bị noindex/301/canonical nhầm"
+  },
+  {
+   "page": "https://lexkite.com/en/words/artificial",
+   "lang": "en",
+   "slug": null,
+   "prevImpressions": 30,
+   "impressions": 0,
+   "change": -1,
+   "prevPosition": 12.4,
+   "position": 0,
+   "prevClicks": 0,
+   "clicks": 0,
+   "gain": 0,
+   "hint": "Mất hẳn hiển thị: kiểm trang còn 200/index được (URL Inspection), có bị noindex/301/canonical nhầm"
+  },
+  {
+   "page": "https://lexkite.com/en/words/restoration",
+   "lang": "en",
+   "slug": null,
+   "prevImpressions": 36,
+   "impressions": 0,
+   "change": -1,
+   "prevPosition": 78.6,
+   "position": 0,
+   "prevClicks": 0,
+   "clicks": 0,
+   "gain": 0,
+   "hint": "Mất hẳn hiển thị: kiểm trang còn 200/index được (URL Inspection), có bị noindex/301/canonical nhầm"
+  },
+  {
+   "page": "https://lexkite.com/en/words/rsvp",
+   "lang": "en",
+   "slug": null,
+   "prevImpressions": 34,
+   "impressions": 0,
+   "change": -1,
+   "prevPosition": 82.9,
+   "position": 0,
+   "prevClicks": 0,
+   "clicks": 0,
+   "gain": 0,
+   "hint": "Mất hẳn hiển thị: kiểm trang còn 200/index được (URL Inspection), có bị noindex/301/canonical nhầm"
+  },
+  {
+   "page": "https://lexkite.com/ja/blog/eitango-oboekata/",
+   "lang": "ja",
+   "slug": "eitango-oboekata",
+   "prevImpressions": 45,
+   "impressions": 0,
+   "change": -1,
+   "prevPosition": 40.8,
+   "position": 0,
+   "prevClicks": 0,
+   "clicks": 0,
+   "gain": 0,
+   "hint": "Mất hẳn hiển thị: kiểm trang còn 200/index được (URL Inspection), có bị noindex/301/canonical nhầm"
+  },
+  {
+   "page": "https://lexkite.com/th/words/criteria",
+   "lang": "th",
+   "slug": null,
+   "prevImpressions": 92,
+   "impressions": 0,
+   "change": -1,
+   "prevPosition": 9,
+   "position": 0,
+   "prevClicks": 0,
+   "clicks": 0,
+   "gain": 0,
+   "hint": "Mất hẳn hiển thị: kiểm trang còn 200/index được (URL Inspection), có bị noindex/301/canonical nhầm"
+  },
+  {
+   "page": "https://lexkite.com/th/words/detect",
+   "lang": "th",
+   "slug": null,
+   "prevImpressions": 84,
+   "impressions": 0,
+   "change": -1,
+   "prevPosition": 8.9,
+   "position": 0,
+   "prevClicks": 0,
+   "clicks": 0,
+   "gain": 0,
+   "hint": "Mất hẳn hiển thị: kiểm trang còn 200/index được (URL Inspection), có bị noindex/301/canonical nhầm"
+  },
+  {
+   "page": "https://lexkite.com/th/words/mode",
+   "lang": "th",
+   "slug": null,
+   "prevImpressions": 86,
+   "impressions": 0,
+   "change": -1,
+   "prevPosition": 11.2,
+   "position": 0,
+   "prevClicks": 0,
+   "clicks": 0,
+   "gain": 0,
+   "hint": "Mất hẳn hiển thị: kiểm trang còn 200/index được (URL Inspection), có bị noindex/301/canonical nhầm"
+  },
+  {
+   "page": "https://lexkite.com/th/words/prime",
+   "lang": "th",
+   "slug": null,
+   "prevImpressions": 33,
+   "impressions": 0,
+   "change": -1,
+   "prevPosition": 11.6,
+   "position": 0,
+   "prevClicks": 0,
+   "clicks": 0,
+   "gain": 0,
+   "hint": "Mất hẳn hiển thị: kiểm trang còn 200/index được (URL Inspection), có bị noindex/301/canonical nhầm"
+  },
+  {
+   "page": "https://lexkite.com/th/words/regime",
+   "lang": "th",
+   "slug": null,
+   "prevImpressions": 34,
+   "impressions": 0,
+   "change": -1,
+   "prevPosition": 10.3,
+   "position": 0,
+   "prevClicks": 0,
+   "clicks": 0,
+   "gain": 0,
+   "hint": "Mất hẳn hiển thị: kiểm trang còn 200/index được (URL Inspection), có bị noindex/301/canonical nhầm"
+  },
+  {
+   "page": "https://lexkite.com/th/words/relevant",
+   "lang": "th",
+   "slug": null,
+   "prevImpressions": 43,
+   "impressions": 0,
+   "change": -1,
+   "prevPosition": 11.1,
+   "position": 0,
+   "prevClicks": 0,
+   "clicks": 0,
+   "gain": 0,
+   "hint": "Mất hẳn hiển thị: kiểm trang còn 200/index được (URL Inspection), có bị noindex/301/canonical nhầm"
+  },
+  {
+   "page": "https://lexkite.com/th/words/secure",
+   "lang": "th",
+   "slug": null,
+   "prevImpressions": 67,
+   "impressions": 0,
+   "change": -1,
+   "prevPosition": 9.6,
+   "position": 0,
+   "prevClicks": 0,
+   "clicks": 0,
+   "gain": 0,
+   "hint": "Mất hẳn hiển thị: kiểm trang còn 200/index được (URL Inspection), có bị noindex/301/canonical nhầm"
+  },
+  {
+   "page": "https://lexkite.com/th/words/stable",
+   "lang": "th",
+   "slug": null,
+   "prevImpressions": 42,
+   "impressions": 0,
+   "change": -1,
+   "prevPosition": 11,
+   "position": 0,
+   "prevClicks": 0,
+   "clicks": 0,
+   "gain": 0,
+   "hint": "Mất hẳn hiển thị: kiểm trang còn 200/index được (URL Inspection), có bị noindex/301/canonical nhầm"
+  },
+  {
+   "page": "https://lexkite.com/th/words/status",
+   "lang": "th",
+   "slug": null,
+   "prevImpressions": 50,
+   "impressions": 0,
+   "change": -1,
+   "prevPosition": 8.9,
+   "position": 0,
+   "prevClicks": 0,
+   "clicks": 0,
+   "gain": 0,
+   "hint": "Mất hẳn hiển thị: kiểm trang còn 200/index được (URL Inspection), có bị noindex/301/canonical nhầm"
+  },
+  {
+   "page": "https://lexkite.com/th/words/vision",
+   "lang": "th",
+   "slug": null,
+   "prevImpressions": 49,
+   "impressions": 0,
+   "change": -1,
+   "prevPosition": 10.4,
+   "position": 0,
+   "prevClicks": 0,
+   "clicks": 0,
+   "gain": 0,
+   "hint": "Mất hẳn hiển thị: kiểm trang còn 200/index được (URL Inspection), có bị noindex/301/canonical nhầm"
+  },
+  {
+   "page": "https://lexkite.com/th/words/visual",
+   "lang": "th",
+   "slug": null,
+   "prevImpressions": 48,
+   "impressions": 0,
+   "change": -1,
+   "prevPosition": 10.2,
+   "position": 0,
+   "prevClicks": 0,
+   "clicks": 0,
+   "gain": 0,
+   "hint": "Mất hẳn hiển thị: kiểm trang còn 200/index được (URL Inspection), có bị noindex/301/canonical nhầm"
+  },
+  {
+   "page": "https://lexkite.com/th/words/volume",
+   "lang": "th",
+   "slug": null,
+   "prevImpressions": 58,
+   "impressions": 0,
+   "change": -1,
+   "prevPosition": 10.3,
+   "position": 0,
+   "prevClicks": 0,
+   "clicks": 0,
+   "gain": 0,
+   "hint": "Mất hẳn hiển thị: kiểm trang còn 200/index được (URL Inspection), có bị noindex/301/canonical nhầm"
+  },
+  {
+   "page": "https://lexkite.com/th/words/voluntary",
+   "lang": "th",
+   "slug": null,
+   "prevImpressions": 31,
+   "impressions": 0,
+   "change": -1,
+   "prevPosition": 10,
+   "position": 0,
+   "prevClicks": 0,
+   "clicks": 0,
+   "gain": 0,
+   "hint": "Mất hẳn hiển thị: kiểm trang còn 200/index được (URL Inspection), có bị noindex/301/canonical nhầm"
+  },
+  {
+   "page": "https://lexkite.com/vi/words/this-is-because",
+   "lang": "vi",
+   "slug": null,
+   "prevImpressions": 36,
+   "impressions": 0,
+   "change": -1,
+   "prevPosition": 9.1,
+   "position": 0,
+   "prevClicks": 0,
+   "clicks": 0,
+   "gain": 0,
+   "hint": "Mất hẳn hiển thị: kiểm trang còn 200/index được (URL Inspection), có bị noindex/301/canonical nhầm"
+  }
+ ],
+ "dictQueue": [
+  {
+   "term": "campaign",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    "campaign meaning in bengali"
+   ]
+  }
+ ],
+ "priority": [],
+ "pages": [
+  {
+   "page": "https://lexkite.com/",
+   "clicks": 73,
+   "impressions": 114,
+   "position": 3.5
+  },
+  {
+   "page": "https://lexkite.com/en/",
+   "clicks": 7,
+   "impressions": 37,
+   "position": 1.7
+  },
+  {
+   "page": "https://lexkite.com/fr/",
+   "clicks": 0,
+   "impressions": 18,
+   "position": 8.3
+  },
+  {
+   "page": "https://lexkite.com/en/blog/topic/tu-vung/",
+   "clicks": 0,
+   "impressions": 12,
+   "position": 1.8
+  },
+  {
+   "page": "https://lexkite.com/en/vocabulary/ex-toefl-lecture",
+   "clicks": 0,
+   "impressions": 6,
+   "position": 1.5
+  },
+  {
+   "page": "https://lexkite.com/ru/",
+   "clicks": 2,
+   "impressions": 3,
+   "position": 4
+  },
+  {
+   "page": "https://lexkite.com/en/blog/how-to-learn-ielts-vocabulary/",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 2.7
+  },
+  {
+   "page": "https://lexkite.com/ja/",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 52.3
+  },
+  {
+   "page": "https://lexkite.com/ko/",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 31
+  },
+  {
+   "page": "https://lexkite.com/vi/words/campaign",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 43
+  },
+  {
+   "page": "https://lexkite.com/de/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 4
+  },
+  {
+   "page": "https://lexkite.com/en/blog/linking-words-for-ielts-writing/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 1
+  },
+  {
+   "page": "https://lexkite.com/en/samples/p51",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 4
+  },
+  {
+   "page": "https://lexkite.com/en/speaking/am-nhac",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 7
+  },
+  {
+   "page": "https://lexkite.com/en/vocabulary/ex-ielts-gt-life",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 9
+  },
+  {
+   "page": "https://lexkite.com/en/vocabulary/ngsl2",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 5
+  },
+  {
+   "page": "https://lexkite.com/en/vocabulary/toeic1",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 5
+  },
+  {
+   "page": "https://lexkite.com/es/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 2
+  },
+  {
+   "page": "https://lexkite.com/fr/blog/apprendre-anglais-seul/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 4
+  },
+  {
+   "page": "https://lexkite.com/fr/blog/faux-amis-anglais-francais/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 7
+  },
+  {
+   "page": "https://lexkite.com/fr/blog/phrasal-verbs-anglais-essentiels/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 5
+  },
+  {
+   "page": "https://lexkite.com/hi/blog/daily-routine-english-sentences/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 2
+  },
+  {
+   "page": "https://lexkite.com/pt/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 5
+  },
+  {
+   "page": "https://lexkite.com/ru/words/relevant",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 6
+  },
+  {
+   "page": "https://lexkite.com/samples/p54",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 9
+  },
+  {
+   "page": "https://lexkite.com/tr/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 3
+  },
+  {
+   "page": "https://lexkite.com/tr/conversations/new-friends",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 8
+  },
+  {
+   "page": "https://lexkite.com/vi/blog/academic-word-list-awl/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 10
+  },
+  {
+   "page": "https://lexkite.com/vi/words/insight",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 3
+  },
+  {
+   "page": "https://lexkite.com/zh/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 9
+  }
+ ],
+ "cpm": {
+  "tiers": {
+   "high": {
+    "clicks": 33,
+    "impressions": 62,
+    "position": 5,
+    "clickShare": 0.4024,
+    "imprShare": 0.4336
+   },
+   "vn": {
+    "clicks": 30,
+    "impressions": 43,
+    "position": 1.6,
+    "clickShare": 0.3659,
+    "imprShare": 0.3007
+   },
+   "other": {
+    "clicks": 19,
+    "impressions": 38,
+    "position": 9.3,
+    "clickShare": 0.2317,
+    "imprShare": 0.2657
+   }
+  },
+  "week": {
+   "cur": {
+    "high": {
+     "clicks": 3,
+     "impressions": 7,
+     "position": 1,
+     "clickShare": 0.1875,
+     "imprShare": 0.2414
+    },
+    "vn": {
+     "clicks": 10,
+     "impressions": 13,
+     "position": 1.1,
+     "clickShare": 0.625,
+     "imprShare": 0.4483
+    },
+    "other": {
+     "clicks": 3,
+     "impressions": 9,
+     "position": 24.2,
+     "clickShare": 0.1875,
+     "imprShare": 0.3103
+    }
+   },
+   "prev": {
+    "high": {
+     "clicks": 22,
+     "impressions": 24,
+     "position": 1.5,
+     "clickShare": 0.6471,
+     "imprShare": 0.5455
+    },
+    "vn": {
+     "clicks": 3,
+     "impressions": 4,
+     "position": 1,
+     "clickShare": 0.0882,
+     "imprShare": 0.0909
+    },
+    "other": {
+     "clicks": 9,
+     "impressions": 16,
+     "position": 1.3,
+     "clickShare": 0.2647,
+     "imprShare": 0.3636
+    }
+   }
+  },
+  "countries": [
+   {
+    "country": "vnm",
+    "tier": "vn",
+    "clicks": 30,
+    "impressions": 43,
+    "position": 1.6
+   },
+   {
+    "country": "fra",
+    "tier": "high",
+    "clicks": 21,
+    "impressions": 22,
+    "position": 1.5
+   },
+   {
+    "country": "pak",
+    "tier": "other",
+    "clicks": 7,
+    "impressions": 11,
+    "position": 1
+   },
+   {
+    "country": "twn",
+    "tier": "high",
+    "clicks": 3,
+    "impressions": 7,
+    "position": 2
+   },
+   {
+    "country": "sgp",
+    "tier": "high",
+    "clicks": 3,
+    "impressions": 3,
+    "position": 1
+   },
+   {
+    "country": "gbr",
+    "tier": "high",
+    "clicks": 2,
+    "impressions": 3,
+    "position": 1
+   },
+   {
+    "country": "irn",
+    "tier": "other",
+    "clicks": 2,
+    "impressions": 2,
+    "position": 1
+   },
+   {
+    "country": "kaz",
+    "tier": "other",
+    "clicks": 2,
+    "impressions": 2,
+    "position": 2
+   },
+   {
+    "country": "usa",
+    "tier": "high",
+    "clicks": 1,
+    "impressions": 11,
+    "position": 2.4
+   },
+   {
+    "country": "jpn",
+    "tier": "high",
+    "clicks": 1,
+    "impressions": 5,
+    "position": 32
+   },
+   {
+    "country": "chn",
+    "tier": "other",
+    "clicks": 1,
+    "impressions": 3,
+    "position": 1.7
+   },
+   {
+    "country": "ind",
+    "tier": "other",
+    "clicks": 1,
+    "impressions": 3,
+    "position": 28
+   },
+   {
+    "country": "kor",
+    "tier": "high",
+    "clicks": 1,
+    "impressions": 2,
+    "position": 28
+   },
+   {
+    "country": "aus",
+    "tier": "high",
+    "clicks": 1,
+    "impressions": 1,
+    "position": 1
+   },
+   {
+    "country": "bhr",
+    "tier": "other",
+    "clicks": 1,
+    "impressions": 1,
+    "position": 1
+   },
+   {
+    "country": "egy",
+    "tier": "other",
+    "clicks": 1,
+    "impressions": 1,
+    "position": 1
+   },
+   {
+    "country": "eth",
+    "tier": "other",
+    "clicks": 1,
+    "impressions": 1,
+    "position": 1
+   },
+   {
+    "country": "lva",
+    "tier": "other",
+    "clicks": 1,
+    "impressions": 1,
+    "position": 1
+   },
+   {
+    "country": "mys",
+    "tier": "other",
+    "clicks": 1,
+    "impressions": 1,
+    "position": 1
+   },
+   {
+    "country": "omn",
+    "tier": "other",
+    "clicks": 1,
+    "impressions": 1,
+    "position": 1
+   },
+   {
+    "country": "sau",
+    "tier": "high",
+    "clicks": 0,
+    "impressions": 7,
+    "position": 1.3
+   },
+   {
+    "country": "hun",
+    "tier": "other",
+    "clicks": 0,
+    "impressions": 3,
+    "position": 2.7
+   },
+   {
+    "country": "bgd",
+    "tier": "other",
+    "clicks": 0,
+    "impressions": 2,
+    "position": 73
+   },
+   {
+    "country": "lby",
+    "tier": "other",
+    "clicks": 0,
+    "impressions": 2,
+    "position": 1
+   },
+   {
+    "country": "are",
+    "tier": "high",
+    "clicks": 0,
+    "impressions": 1,
+    "position": 5
+   },
+   {
+    "country": "col",
+    "tier": "other",
+    "clicks": 0,
+    "impressions": 1,
+    "position": 1
+   },
+   {
+    "country": "tun",
+    "tier": "other",
+    "clicks": 0,
+    "impressions": 1,
+    "position": 9
+   },
+   {
+    "country": "tur",
+    "tier": "other",
+    "clicks": 0,
+    "impressions": 1,
+    "position": 1
+   },
+   {
+    "country": "ukr",
+    "tier": "other",
+    "clicks": 0,
+    "impressions": 1,
+    "position": 73
+   }
+  ]
+ },
+ "thresholdsEffective": {
+  "scale": 0.2,
+  "gapMinImpr": 20,
+  "sdMinImpr": 20,
+  "canMinImpr": 20,
+  "canPageMin": 5,
+  "decPrevMin": 30,
+  "decAbsMin": 15
+ },
+ "noBaseline": false,
+ "weekly": [
+  {
+   "week": "2026-10-12",
+   "days": 5,
+   "clicks": 1,
+   "impressions": 92,
+   "position": 39.88
+  },
+  {
+   "week": "2026-10-19",
+   "days": 7,
+   "clicks": 19,
+   "impressions": 9962,
+   "position": 33.61
+  },
+  {
+   "week": "2026-10-26",
+   "days": 7,
+   "clicks": 17,
+   "impressions": 564,
+   "position": 48.42
+  },
+  {
+   "week": "2026-11-02",
+   "days": 7,
+   "clicks": 16,
+   "impressions": 26,
+   "position": 5.62
+  },
+  {
+   "week": "2026-11-09",
+   "days": 7,
+   "clicks": 16,
+   "impressions": 41,
+   "position": 8.9
+  },
+  {
+   "week": "2026-11-16",
+   "days": 7,
+   "clicks": 34,
+   "impressions": 45,
+   "position": 1.4
+  },
+  {
+   "week": "2026-11-23",
+   "days": 7,
+   "clicks": 17,
+   "impressions": 32,
+   "position": 3.75
+  },
+  {
+   "week": "2026-11-30",
+   "days": 1,
+   "clicks": 1,
+   "impressions": 3,
+   "position": 43.33
+  }
+ ],
+ "visits": {
+  "from": "2026-11-07",
+  "to": "2026-12-04",
+  "perDay28": {
+   "search": 9.9,
+   "google": 7,
+   "high": 6.8,
+   "vn": 1.1,
+   "other": 2
+  },
+  "perDay7": {
+   "search": 10.3,
+   "google": 5.1,
+   "high": 7.1,
+   "vn": 0.7,
+   "other": 2.4
+  },
+  "last7": [
+   {
+    "day": "2026-11-28",
+    "search": 10,
+    "google": 7,
+    "high": 8,
+    "vn": 2,
+    "other": 0
+   },
+   {
+    "day": "2026-11-29",
+    "search": 10,
+    "google": 7,
+    "high": 6,
+    "vn": 1,
+    "other": 3
+   },
+   {
+    "day": "2026-11-30",
+    "search": 19,
+    "google": 10,
+    "high": 15,
+    "vn": 0,
+    "other": 4
+   },
+   {
+    "day": "2026-12-01",
+    "search": 12,
+    "google": 5,
+    "high": 6,
+    "vn": 1,
+    "other": 5
+   },
+   {
+    "day": "2026-12-02",
+    "search": 10,
+    "google": 5,
+    "high": 8,
+    "vn": 1,
+    "other": 1
+   },
+   {
+    "day": "2026-12-03",
+    "search": 11,
+    "google": 2,
+    "high": 7,
+    "vn": 0,
+    "other": 4
+   }
+  ]
+ },
+ "visitsError": ""
+}

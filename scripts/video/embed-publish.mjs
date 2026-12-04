@@ -7,7 +7,7 @@
 //   manifest        : gộp vào web/data/videos.json embeds[] (validateEmbeds) + content/video/web/coverage.json
 import fs from 'node:fs'; import path from 'node:path'; import { execFileSync } from 'node:child_process';
 import { readJSON, sha, CDN, MANIFEST, verifyAssets } from '../lib/video-web.mjs';
-import { embedEntry, idOf, mergeEmbeds, coverage } from '../lib/embed-publish.mjs';
+import { assetName, embedEntry, idOf, mergeEmbeds, coverage } from '../lib/embed-publish.mjs';
 
 const [cmd, ART = 'art', N = '60'] = process.argv.slice(2), W = '.embedpub', EPS = 'content/video/teach2d/eps', COV = 'content/video/web/coverage.json';
 const REPO = process.env.GITHUB_REPOSITORY || 'lexkiteapp/lexkiteapp.github.io', GH = 'https://api.github.com/repos/' + REPO;
@@ -43,7 +43,7 @@ if (cmd === 'publish') {
   const T = { mp4: 'video/mp4', jpg: 'image/jpeg', vtt: 'text/vtt' };
   for (const id of fs.existsSync(W) ? fs.readdirSync(W).filter(x => fs.existsSync(`${W}/${x}/meta.json`)) : []) {
     const d = `${W}/${id}`, meta = readJSON(`${d}/meta.json`), tag = 'wv-' + id, names = {};
-    const files = [['wide.mp4', 'mp4'], ['wide.poster.jpg', 'poster'], ['wide.en.vtt', 'vtt']].map(([f, k]) => { const b = fs.readFileSync(`${d}/${f}`), ext = f.split('.').pop(); return { f, k, b, ext, name: `${f.replace(/\.[a-z0-9]+$/, '')}-${sha(b, 8)}.${ext}` }; });
+    const files = [['wide.mp4', 'mp4'], ['wide.poster.jpg', 'poster'], ['wide.en.vtt', 'vtt']].map(([f, k]) => { const b = fs.readFileSync(`${d}/${f}`), ext = f.split('.').pop(); return { f, k, b, ext, name: assetName(f, sha(b, 8)) }; });
     let rel = await gh('GET', `/releases/tags/${tag}`);
     if (!rel) rel = await gh('POST', '/releases', { tag_name: tag, target_commitish: process.env.GITHUB_SHA || 'main', name: `Lesson embed ${id}`, body: 'Video nhúng bài học từ kho Teach2D (scripts/video/embed-publish.mjs) – phục vụ qua https://media.lexkite.com/video/' + id + '/' });
     const have = new Set(((await gh('GET', `/releases/${rel.id}/assets?per_page=100`)) || []).map(a => a.name));

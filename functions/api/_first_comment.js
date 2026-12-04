@@ -81,10 +81,11 @@ export function parseGo(pathname, search = '') {
   return { plat: CODE_PLAT[m[1]], clip: bio ? '' : m[2], lang: LANDING_LANGS.includes(lang) ? lang : 'en' };
 }
 /** Trang đích (chỉ lexkite.com) + UTM chuẩn: source = nền tảng, medium = social, campaign = id clip (bio: 'bio'), content = first_comment | bio.
- *  slug có trang /video/<slug>/ → trang đó; không → /app/. Bio → landing nhẹ /<lang>/ (en: /en/). */
+ *  slug có trang /video/<slug>/ → trang đó; còn lại (bio, clip không có trang) → trang đáp nhẹ /go/<ngôn ngữ>/ (quiz 3 từ, đếm go_*). */
 export function goTarget({ plat, clip, lang = 'en' }, slug = '') {
-  const base = clip ? (slug && /^[a-z0-9-]{1,120}$/.test(slug) ? `${SITE}/video/${slug}/` : `${SITE}/app/`) : `${SITE}/${LANDING_LANGS.includes(lang) ? lang : 'en'}/`;
-  return `${base}?utm_source=${plat}&utm_medium=social&utm_campaign=${encodeURIComponent(clip || 'bio')}&utm_content=${clip ? 'first_comment' : 'bio'}&utm_term=${clip ? clipLang(clip) : (LANDING_LANGS.includes(lang) ? lang : 'en')}`;
+  const l = clip ? clipLang(clip) : (LANDING_LANGS.includes(lang) ? lang : 'en');
+  const base = clip && slug && /^[a-z0-9-]{1,120}$/.test(slug) ? `${SITE}/video/${slug}/` : `${SITE}/go/${l}/`;
+  return `${base}?utm_source=${plat}&utm_medium=social&utm_campaign=${encodeURIComponent(clip || 'bio')}&utm_content=${clip ? 'first_comment' : 'bio'}&utm_term=${l}`;
 }
 /** Khóa đếm ext_events (theo ngày): tổng theo nền tảng + loại · theo clip (chỉ bình luận). */
 export const clickKeys = ({ plat, clip }) => (clip ? [`soc:${plat}:fc`, `socc:${plat}:${clip}`] : [`soc:${plat}:bio`]);
