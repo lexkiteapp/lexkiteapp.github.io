@@ -93,17 +93,18 @@ for (const h of ['#/tests', '#/dict/hello']) {
   await see(P.page, '#obNext');
   await P.page.click('[data-track=toeic]'); await sleep(300);
   await P.page.click('#obNext'); await see(P.page, '[data-lv]');
+  // P1-11: luồng đầu chỉ goal + level (level là bước cuối, nút #go) → đổi ngôn ngữ ở level
   await P.page.click('[data-lv]:not([data-lv="test"])'); await sleep(150);
-  await P.page.click('#obNext'); await see(P.page, '#bandT');
-  await P.page.click('#bandT button:last-child'); await sleep(150);
+  ok(await see(P.page, '#go') && !(await P.page.$('#obNext')), 'level là bước cuối: nút Bắt đầu (#go)');
   const before = await P.page.evaluate(() => JSON.parse(sessionStorage.getItem('lk.onbPick')));
   await Promise.all([P.page.waitForNavigation({ waitUntil: 'load' }), P.page.evaluate(() => I18N.set('en'))]);
-  await see(P.page, '#bandT');
+  await see(P.page, '[data-lv]');
   const after = await P.page.evaluate(() => JSON.parse(sessionStorage.getItem('lk.onbPick')));
-  ok(/s=target/.test(await P.hash()) && await P.page.evaluate(() => I18N.lang()) === 'en', 'đổi ngôn ngữ: về đúng bước, đúng tiếng');
-  ok(after.track === 'toeic' && after.target === before.target && after.lv === before.lv, 'giữ đủ lựa chọn sau tải lại');
+  ok(/s=level/.test(await P.hash()) && await P.page.evaluate(() => I18N.lang()) === 'en', 'đổi ngôn ngữ: về đúng bước, đúng tiếng');
+  ok(after.track === 'toeic' && after.lv === before.lv && after.lv, 'giữ đủ lựa chọn sau tải lại');
   // Back hệ thống / Esc / nút lùi: mỗi lần đúng 1 bước. Tải lại làm history.state còn nguyên nên Back vẫn về bước trước
-  await P.page.goBack(); ok(await hashIs(P.page, /s=level/) && await see(P.page, '[data-lv]'), 'Back hệ thống lùi 1 bước');
+  await P.page.goBack(); ok(await hashIs(P.page, /s=goal/) && await see(P.page, '[data-track=toeic]'), 'Back hệ thống lùi 1 bước');
+  await P.page.click('#obNext'); await see(P.page, '[data-lv]');
   await P.page.keyboard.press('Escape'); ok(await hashIs(P.page, /s=goal/) && await see(P.page, '[data-track=toeic]'), 'Esc lùi 1 bước');
   await P.page.click('#onbBack'); ok(await hashIs(P.page, /^#\/welcome\/?(\?|$)/) && await see(P.page, '#wCard'), 'Back ở bước đầu → Welcome');
   await P.ctx.close();
@@ -125,7 +126,7 @@ for (const h of ['#/tests', '#/dict/hello']) {
   await P.page.click('#obNext'); await see(P.page, '[data-lv]');
   const stage = await P.page.evaluate(() => App.state.settings.placement.stage);
   ok(await P.page.locator(`[data-lv=${stage}][aria-checked=true]`).count() === 1, 'trình độ ghi sẵn từ kết quả: ' + stage);
-  await P.page.click('#obNext'); ok(await see(P.page, '#bandT'), 'không hỏi lại: Tiếp tục đi thẳng bước sau');
+  ok(await see(P.page, '#go') && !(await P.page.$('#obNext')), 'không hỏi thêm: trình độ đã chọn sẵn, nút Bắt đầu đi thẳng bài 1');
   await steps(P.page); await P.page.click('#go');
   ok(await hashIs(P.page, /^#\/practice\/[a-z]+\?src=topic%3A/, 15000), 'xong thiết lập → vào THẲNG bài 1 (bước đầu của Ngày 1), không dừng ở trang tổng: ' + await P.hash());
   ok(await P.page.evaluate(() => !!localStorage.getItem('vb.daySess')), 'giữ phiên buổi học (thanh Ngày 1 trên bài)');
