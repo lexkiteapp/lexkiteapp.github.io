@@ -52,6 +52,7 @@ for (const m of want) {
       await page.click('.lk-pp'); await page.waitForFunction(() => window.__lkListen.audio.paused, null, { timeout: 5000 });
       const t1 = await page.evaluate(() => window.__lkListen.audio.currentTime);
       await page.click('.lk-prev'); await page.waitForFunction(t => window.__lkListen.audio.currentTime < t, t1, { timeout: 8000 });
+      await page.click('.lk-restart'); await page.waitForFunction(() => { const a = window.__lkListen.audio; return !a.paused && a.currentTime < 5; }, null, { timeout: 8000 });
       await page.emulateMedia({ colorScheme: 'dark' }); await page.screenshot({ path: `${OUT}/${m}-${slug}-dark.png` });
       await page.click('.lk-x'); await page.waitForSelector('.lk-listen-bar', { state: 'detached', timeout: 5000 });
       if (!(row.firstPlayMs < FIRST_MS)) bad.push(`${m}/${slug}: lần phát đầu ${row.firstPlayMs} ms ≥ ${FIRST_MS}`);

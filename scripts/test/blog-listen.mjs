@@ -1,6 +1,7 @@
 // 🎧 "Nghe bài viết" (blog) – kiểm không cần mạng/mô hình: chia câu + khóa, chọn khối trên trang build thật, gọt lặng/fade,
 // nút + loader chỉ ở bài có tiếng (0 byte bài khác), nhãn đủ 15 ngôn ngữ, CSP cho Release, trình phát không bao giờ dùng giọng máy mặc định.
 // e2e có tiếng thật (WebKit/iPhone/Pixel): scripts/test/blog-listen-e2e.mjs trong blog-listen.yml. Chạy: node scripts/test/blog-listen.mjs
+import { JSDOM } from 'jsdom';
 import fs from 'node:fs'; import vm from 'node:vm'; import assert from 'node:assert/strict';
 import { VOICE, VOICE_NAME, ENGINE, sentences, key, norm, textHash, listenOf, labels, I18N, SEL, PILOT, LISTEN_LOADER, audioUrl, jsonPath, release, releaseOfSrc } from '../blog-listen/lib.mjs';
 import { blocksOfHtml, trimPcm } from '../blog-listen/render.mjs';
@@ -47,6 +48,26 @@ for (const l of Object.keys(VOICE)) assert.ok(VOICE_NAME[l], `thiếu tên giọ
 assert.ok(ls.button.includes('data-voice="Hải Đăng"'), 'trình phát hiện đúng tên giọng');
 for (const l of Object.keys(VOICE)) assert.ok(ENGINE[l], `thiếu engine cho ${l}`);
 assert.equal(textHash('en', ['a']), '8a3423d65504142a', 'thêm ngôn ngữ không được làm dựng lại bài en');
+
+// trình phát (jsdom + âm thanh giả): "Nghe lại từ đầu" về 0:00, xoá vị trí đã lưu, phát luôn; nghe hết rồi bấm play cũng từ đầu
+{
+  const dom = new JSDOM('<article class="post"><h1>Title here</h1></article><button data-listen data-sel="article.post>h1" data-lang="vi" data-json="listen.json"><span class="lk-lbl"></span></button>', { url: 'https://lexkite.com/vi/blog/x/', runScripts: 'outside-only' });
+  const w = dom.window; w.fetch = () => Promise.resolve({ ok: false });
+  w.eval(fs.readFileSync('web/js/blog-listen.js', 'utf8'));
+  const btn = w.document.querySelector('[data-listen]'), on = {};
+  let plays = 0;
+  const a = btn._a = { paused: false, ended: false, currentTime: 200, duration: 600, readyState: 0, addEventListener: (n, f) => { (on[n] ||= []).push(f); }, play() { plays++; this.paused = false; this.ended = false; return Promise.resolve(); }, pause() { this.paused = true; } };
+  btn.setAttribute('data-l', JSON.stringify(labels('vi')));
+  w.LKListen(btn);
+  const again = w.document.querySelector('.lk-restart');
+  assert.equal(again.getAttribute('aria-label'), 'Nghe lại từ đầu');
+  w.localStorage.setItem('lk.listen:/vi/blog/x/', '200'); a.paused = true;
+  again.click();
+  assert.deepEqual([a.currentTime, a.paused, plays, w.localStorage.getItem('lk.listen:/vi/blog/x/')], [0, false, 1, null]);
+  Object.assign(a, { paused: true, ended: true, currentTime: 600 });
+  w.document.querySelector('.lk-pp').click();
+  assert.deepEqual([a.currentTime, a.paused, plays], [0, false, 2], 'nghe hết → play phát lại từ đầu');
+}
 
 // build-blog nối đủ: nút, CSS, loader, chép listen.json
 const bb = fs.readFileSync('scripts/build-blog.mjs', 'utf8');

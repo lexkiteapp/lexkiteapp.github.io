@@ -31,14 +31,14 @@
     var L = JSON.parse(btn.getAttribute('data-l') || '{}'), lang = btn.getAttribute('data-lang') || 'en';
     var nodes = [].slice.call(document.querySelectorAll(btn.getAttribute('data-sel'))).filter(function (n) { return norm(n.textContent); });
     var svg = function (d) { return '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="' + d + '"/></svg>'; };
-    var ICON = { play: 'M8 5v14l11-7z', pause: 'M6 5h4v14H6zm8 0h4v14h-4z', prev: 'M6 6h2v12H6zm3.5 6 8.5 6V6z', next: 'M6 18l8.5-6L6 6zM16 6h2v12h-2z', close: 'M19 6.4 17.6 5 12 10.6 6.4 5 5 6.4 10.6 12 5 17.6 6.4 19 12 13.4 17.6 19 19 17.6 13.4 12z' };
+    var ICON = { restart: 'M12 5V1L7 6l5 5V7a6 6 0 1 1-6 6H4a8 8 0 1 0 8-8z', play: 'M8 5v14l11-7z', pause: 'M6 5h4v14H6zm8 0h4v14h-4z', prev: 'M6 6h2v12H6zm3.5 6 8.5 6V6z', next: 'M6 18l8.5-6L6 6zM16 6h2v12h-2z', close: 'M19 6.4 17.6 5 12 10.6 6.4 5 5 6.4 10.6 12 5 17.6 6.4 19 12 13.4 17.6 19 19 17.6 13.4 12z' };
     var ctl = function (cls, name, text) { return '<button type="button" class="' + cls + '" aria-label="' + text + '" title="' + text + '">' + svg(ICON[name]) + '</button>'; };
     var voice = btn.getAttribute('data-voice');
     var bar = document.createElement('div'); bar.className = 'lk-listen-bar'; bar.setAttribute('role', 'region'); bar.setAttribute('aria-label', L.listen);
     bar.innerHTML = '<input type="range" min="0" max="1000" value="0" aria-label="' + L.listen + '">' +
       '<div class="lk-info"><span class="lk-voice">' + (voice ? L.voice.replace('{n}', voice) : '') + '</span><span class="lk-lt"></span></div>' +
       '<div class="lk-ctl">' + '<select aria-label="' + L.speed + '">' + [0.8, 1, 1.15, 1.3, 1.5].map(function (v) { return '<option value="' + v + '"' + (v === 1 ? ' selected' : '') + '>' + v + '×</option>'; }).join('') + '</select>' +
-      ctl('lk-prev', 'prev', L.prev) + ctl('lk-pp', 'play', L.play) + ctl('lk-next', 'next', L.next) + ctl('lk-x', 'close', L.close) + '</div>';
+      ctl('lk-restart', 'restart', L.restart) + ctl('lk-prev', 'prev', L.prev) + ctl('lk-pp', 'play', L.play) + ctl('lk-next', 'next', L.next) + ctl('lk-x', 'close', L.close) + '</div>';
     var seek = bar.querySelector('input'), tl = bar.querySelector('.lk-lt'), sel = bar.querySelector('select'), pp = bar.querySelector('.lk-pp'), pad = '';
     // thanh cố định dưới màn hình; chừa chỗ cuối trang để không che chữ
     function show() { if (bar.isConnected) return; pad = document.body.style.paddingBottom; document.body.appendChild(bar); document.body.style.paddingBottom = bar.offsetHeight + 'px'; }
@@ -49,7 +49,7 @@
     var sents = [], hl = window.CSS && CSS.highlights && window.Highlight ? new Highlight() : null, curS = -1, curEl = null, failed = false;
     if (hl) CSS.highlights.set('lk-listen', hl);
     var label = function (on) { btn.setAttribute('aria-pressed', on ? 'true' : 'false'); var t = on ? L.pause : L.play; pp.innerHTML = svg(ICON[on ? 'pause' : 'play']); pp.setAttribute('aria-label', t); pp.title = t; };
-    var api = window.__lkListen = { audio: a, get firstPlayMs() { return btn._first == null ? null : btn._first; }, toggle: function () { if (failed) return; show(); if (a.paused) a.play().catch(fail); else a.pause(); } };
+    var api = window.__lkListen = { audio: a, get firstPlayMs() { return btn._first == null ? null : btn._first; }, toggle: function () { if (failed) return; show(); if (a.ended) a.currentTime = 0; if (a.paused) a.play().catch(fail); else a.pause(); } };
     btn._lk = api;
 
     fetch(btn.getAttribute('data-json')).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
@@ -85,6 +85,7 @@
       if (s) { var i = d < 0 && t - s.t0 > 2 ? curS : curS + d; to = sents[Math.max(0, Math.min(sents.length - 1, i))].t0; }
       a.currentTime = Math.max(0, Math.min(a.duration || to, to));
     }
+    bar.querySelector('.lk-restart').addEventListener('click', function () { ls(STORE, null); a.currentTime = 0; a.play().catch(fail); });
     pp.addEventListener('click', function () { api.toggle(); });
     bar.querySelector('.lk-prev').addEventListener('click', function () { step(-1); });
     bar.querySelector('.lk-next').addEventListener('click', function () { step(1); });

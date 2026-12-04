@@ -14,7 +14,7 @@
 3. Tệp → Release `listen-<lang>` ngay sau mỗi bài (`--clobber`, thử lại 4 lần; ≥900 tệp → `listen-<lang>-2`…). Job `publish` gộp mốc → `content/blog/listen/<lang>/<slug>.json` → main (`push-main.sh`).
    JSON: `{v,h,lang,voice,codec,dur,src,b:[[khóa khối,[[a,b,t0,t1],…]],…]}` – a/b = vị trí ký tự trong chữ đã chuẩn hoá của khối, t = 1/100 s.
 4. `build-blog.mjs`: bài có JSON → nút + CSS + loader nhỏ, chép JSON thành `/<lang>/blog/<slug>/listen.json`. Bài chưa có → nút tắt "Sắp có" (chỉ CSS nút, không script).
-5. Bấm nút: loader tạo `<audio>` và `play()` NGAY trong cú chạm (iOS), rồi nạp `/js/blog-listen.js`: thanh cố định dưới màn hình (lùi/tới theo câu, phát/dừng, tua, "còn m:ss", tốc độ giữ cao độ, tên "Giọng AI …" – mỗi ngôn ngữ một giọng nên không có danh sách chọn, nút đóng),
+5. Bấm nút: loader tạo `<audio>` và `play()` NGAY trong cú chạm (iOS), rồi nạp `/js/blog-listen.js`: thanh cố định dưới màn hình (lùi/tới theo câu, phát/dừng, tua, "còn m:ss", tốc độ giữ cao độ, nút "Nghe lại từ đầu" ⟲ (nghe hết rồi bấm phát cũng từ đầu), tên "Giọng AI …" – mỗi ngôn ngữ một giọng nên không có danh sách chọn, nút đóng),
    tô câu bằng CSS Custom Highlight (trình duyệt cũ: tô cả khối), nhớ vị trí (`localStorage lk.listen:<path>`).
    Tệp lỗi → chỉ giọng tự nhiên của máy (tên Natural/Neural/Premium/Enhanced), không có → "Audio coming soon". Không dùng giọng máy mặc định.
 6. Job `e2e`: WebKit desktop, iPhone 13, Pixel 7 (Chrome thật) phát tệp thật: có tiếng, tua 60 %, lần phát đầu < 1,5 s, tô sáng, 0 lỗi console.
