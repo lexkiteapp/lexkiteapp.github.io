@@ -40,10 +40,22 @@ export function retestPlan(drift = [], suiteText = '', prFiles = null) {
 
 export const tagOf = sha => String(sha || '').slice(0, 8);
 
-/** Hàm thuần: status `gate-retest` hiện có + sha main hiện tại → 'clear' | 'wait' | 'stale' | 'inconclusive'. */
-export function verdict(status, mainSha) {
+// Test cổng đọc sổ infra/backups thật: lượt retest có một trong các test này thì sổ đổi cũng phải chạy lại (scripts/test/gate-retest.mjs gác danh sách).
+export const LEDGER_READERS = ['scripts/test/backup-health.mjs', 'scripts/test/ext-version.mjs'];
+const LEDGER = /^infra\/backups\/[\w.-]+\.json$/;
+/** Hàm thuần: main đổi thêm các tệp `changed` sau lượt retest → kết quả cũ còn dùng được? Retest = head PR + ghi đè scripts/functions/infra/workflow của main,
+ *  nên chỉ tệp thuộc các vùng đó (và mọi tệp drift, đều nằm trong scripts/) mới đổi được kết quả. null = không so được → không dùng lại. */
+export function stillValid(changed, drift = []) {
+  if (!Array.isArray(changed)) return false;
+  const ledgerRead = drift.some(f => LEDGER_READERS.includes(f) || f === 'scripts/test/suite.txt');
+  return !overlayFiles(changed).some(f => ledgerRead || !LEDGER.test(f)) && !changed.some(f => drift.includes(f));
+}
+export const mainTagOf = status => (/main@([0-9a-f]{8})/.exec(String((status && status.description) || '')) || [])[1] || '';
+
+/** Hàm thuần: status `gate-retest` hiện có + sha main hiện tại → 'clear' | 'wait' | 'stale' | 'inconclusive'. carried = true: main mới không đổi gì liên quan (stillValid). */
+export function verdict(status, mainSha, carried = false) {
   const tag = tagOf(mainSha);
-  if (!status || !String(status.description || '').includes(`main@${tag}`)) return 'stale';       // chưa chạy cho main này
+  if (!status || (!carried && !String(status.description || '').includes(`main@${tag}`))) return 'stale';       // chưa chạy cho main này
   if (status.state === 'success') return 'clear';
   if (status.state === 'pending') return 'wait';
   return 'inconclusive';                                                                            // đỏ/lỗi: không tin → đòi gộp main như cũ
