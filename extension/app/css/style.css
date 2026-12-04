@@ -739,12 +739,6 @@ u.err-w { text-decoration: underline wavy #db2777; text-underline-offset: 4px; }
 .slot.ok { border-bottom-color: var(--good); color: var(--good-text); } .slot.no { border-bottom-color: var(--again); color: var(--again-text); }
 mark.uhl { background: #fde68a; color: inherit; border-radius: 3px; padding: 0 .1rem; }
 /* Trợ lý viết */
-.wa-box { margin-top: .8rem; }
-.wa-list { display: grid; gap: .5rem; max-height: 420px; overflow: auto; }
-.wa-it { border: 1px solid var(--line); border-radius: 12px; padding: .55rem .7rem; background: var(--surface); }
-.wa-tag { display: inline-block; color: #fff; font-size: .68rem; font-weight: 800; padding: .08rem .45rem; border-radius: 6px; text-transform: uppercase; letter-spacing: .03em; }
-.wa-bad { color: #e11d48; }
-.wa-rep { cursor: pointer; border: 1px solid #16a34a; color: var(--good-text); background: rgba(22, 163, 74, .08); }
 kbd { font-family: ui-monospace, Menlo, monospace; font-size: .75em; padding: .05rem .35rem; border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 5px; background: var(--surface); }
 .leech { margin-top: .8rem; padding: .7rem .8rem; border-radius: 12px; background: var(--again-soft); border: 1px solid color-mix(in srgb, var(--again) 35%, transparent); }
 .grades .suggest { outline: 3px solid var(--primary); outline-offset: 2px; }

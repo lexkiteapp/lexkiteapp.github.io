@@ -5,7 +5,7 @@
 //   git    (mặc định, hiện tại) – Cloudflare tự build mỗi push không có [CF-Pages-Skip]; ở đây chỉ bù cho commit máy đã skip (cron/dispatch) bằng deploy hook.
 //   hook   – chủ đã TẮT "automatic production deployments"; mọi deploy đi qua đây bằng deploy hook (vẫn tính build, nhưng gom + giãn cách).
 //   direct – như hook nhưng dựng trên GitHub Actions + `wrangler pages deploy` (Direct Upload: không dùng hệ build Cloudflare → không tính 500 build).
-// Gom: concurrency cancel-in-progress + chờ yên (quiet) trong workflow; ở đây thêm giãn cách tối thiểu giữa 2 build (minGap) trừ khi urgent.
+// Gom: chờ yên (quiet) + hàng đợi concurrency không huỷ lượt đang chạy trong workflow; ở đây thêm giãn cách tối thiểu giữa 2 build (minGap) trừ khi urgent.
 import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import { pathToFileURL } from 'node:url';
