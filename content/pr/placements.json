@@ -204,10 +204,10 @@
       "type": "listing",
       "url": "https://oercommons.org/courseware/lesson/148864/overview",
       "submittedAt": "2026-10-26",
-      "status": "live",
+      "status": "removed",
       "expectLink": "doi.org",
       "expectedRel": "unknown",
-      "notes": "CC BY worksheet (10 pairs + answer key) adapted from the dataset; source line links the Zenodo DOI. Published by owner after the form bug; anonymous curl gets 403 (bot protection or under review). APPROVED by OER Commons 27/10 (catalogued, shared site-wide)."
+      "notes": "CC BY worksheet (10 pairs + answer key) adapted from the dataset; source line links the Zenodo DOI. Published by owner after the form bug; anonymous curl gets 403 (bot protection or under review). APPROVED by OER Commons 27/10 (catalogued, shared site-wide). REMOVED: lesson returns HTTP 404 (owner confirmed in browser 04/12/2026). Replacement kit: content/pr/oer-worksheet-replacement.md (MERLOT / Tes, owner posts)."
     },
     {
       "id": "github-awesome-language-learning",
