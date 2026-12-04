@@ -436,7 +436,6 @@
 .ux1-tiles.big .ux1-tile{min-height:128px}.ux1-tiles.big .ux1-ti{background:var(--primary-soft);color:var(--primary-text);width:52px;height:52px}
 .ux1-tiles.big .ux1-tile b{font-size:var(--fs-md)}
 .ux1-rail{display:none}
-.st.shx{padding-top:calc(3.5rem + env(safe-area-inset-top,0px))}.st.shx>div>header{top:calc(3.5rem + env(safe-area-inset-top,0px))}
 @media (min-width:1024px){
   body.ux1 .v2s-today-desk main{margin-inline:auto}
   body.ux1:not(.focus):not(.bare) .ux1-rail{display:flex;flex-direction:column;gap:.8rem;position:sticky;top:0;height:100vh;overflow-y:auto;padding:1.2rem 1.2rem 1.2rem .4rem}

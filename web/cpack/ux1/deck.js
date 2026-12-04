@@ -93,7 +93,7 @@
     const draw = focusId => {
       const fo = focusId && document.getElementById(focusId), caret = fo && fo.id === 'filterQ' ? [fo.selectionStart, fo.selectionEnd] : null;
       const root = ST2.mount(view, 'deck', data(), 'vocab'), $r = s => root.querySelector(s), $$r = s => [...root.querySelectorAll(s)];
-      { const hb = root.querySelector(':scope > header.hb'); if (hb) { hb.remove(); root.classList.add('shx'); } } // giữ đầu trang chung cố định (IELTS · chuỗi · XP), bỏ thanh hub; .shx đẩy đầu trang riêng của màn xuống dưới (build-stitch-css) – không che nút
+      const shH = root.querySelector(':scope > header'); if (shH) shH.remove(); // mẫu Sổ từ có đầu trang riêng (quay lại · tiêu đề · tìm · thanh % thuộc) → bỏ đầu trang chung của shell (cố định, che đầu trang Stitch); thanh tab dưới giữ
       const qi = $r('#filterQ');
       qi.oninput = () => { q = qi.value; draw('filterQ'); };
       [['filterTopic', v => { tp = v; }], ['filterFrom', v => { fr = v; }], ['filterM', v => { m = v; }]].forEach(([id, set]) => { const s = $r('#' + id); s.onchange = () => { set(s.value); draw(id); }; });
