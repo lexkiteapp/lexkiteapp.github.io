@@ -38,7 +38,8 @@ export function classify({ wf, runs = [], cronList = [], floor, yieldRuns, off, 
   }
   const done = runs.filter(r => r.conclusion && r.conclusion !== 'cancelled' && r.conclusion !== 'skipped');
   const last3 = done.slice(0, 3), reds = last3.filter(r => FAIL.has(r.conclusion)).length;
-  if (done[0] && FAIL.has(done[0].conclusion)) {
+  // bảng không tự đếm lượt đỏ của chính nó: nó đỏ vì mục KHÁC đỏ, đếm lại thì không bao giờ xanh (#1631); chết vì lỗi mã vẫn có ci-triage báo
+  if (wf.file !== 'health-board.yml' && done[0] && FAIL.has(done[0].conclusion)) {
     push(reds === 3 ? 'critical' : reds >= 2 ? 'high' : 'warn', 'đỏ', `lượt gần nhất đỏ (${reds}/${last3.length} lượt gần đây đỏ, run ${done[0].id})`);
   }
   const period = minPeriod(cronList);
