@@ -1,6 +1,6 @@
 /* Link đếm click của bình luận đầu / link bio social (docs/DISTRIBUTION.md §6c, functions/api/_first_comment.js):
- *   GET /api/go/<fb|yt|th|x|ig|tt>/<clip>   → đếm ext_events 'soc:<nền tảng>:fc' + 'socc:<nền tảng>:<clip>' → 302 trang bài (/video/<slug>/ hoặc /app/) + UTM
- *   GET /api/go/<…>/bio[?l=<lang>]          → đếm 'soc:<nền tảng>:bio' → 302 landing nhẹ /<lang>/ + UTM
+ *   GET /api/go/<fb|yt|th|x|ig|tt>/<clip>   → đếm ext_events 'soc:<nền tảng>:fc' + 'socc:<nền tảng>:<clip>' → 302 trang bài (/video/<slug>/ hoặc /go/<lang>/) + UTM
+ *   GET /api/go/<…>/bio[?l=<lang>]          → đếm 'soc:<nền tảng>:bio' → 302 trang đáp /go/<lang>/ + UTM
  * Không lưu IP/URL/cookie; bot xem trước link (facebookexternalhit, Twitterbot…) và HEAD không đếm; ≤ 20 lượt đếm/IP/giờ; lỗi D1 vẫn chuyển hướng
  * (người bấm không bao giờ kẹt). Đích chỉ là lexkite.com (không mở chuyển hướng tùy ý). Số liệu: Quản trị › #social › Autopilot (autoStatus.clicks). */
 import { parseGo, goTarget, clickKeys, isBot } from '../_first_comment.js';

@@ -149,11 +149,15 @@ const C = {
   ok(s.combo === 3 && s.best === 3, 'Session: COMBO tăng khi đúng liên tiếp');
   ok(Math.abs(s.progress - 0.75) < 1e-9, 'Session: tiến độ chỉ tăng khi đúng');
   const r = s.answer(false);
-  ok(r.requeued && s.combo === 0 && s.cur.retry === 1 && s.cur.word === 'w4', 'Session: sai → COMBO về 0, câu quay lại cuối bài ("Lỗi cũ")');
-  ok(Math.abs(s.progress - 0.75) < 1e-9, 'Session: sai không tăng tiến độ');
-  s.answer(false); s.answer(false);
-  ok(s.done && s.progress === 1, 'Session: tối đa 2 lần gặp lại rồi kết thúc (không kẹt)');
-  ok(s.best === 3 && s.wrong.get('w4') === 3, 'Session: lưu kỷ lục COMBO + số lần sai');
+  ok(!r.requeued && s.combo === 0 && s.done, 'Session: sai câu cuối → COMBO về 0, KHÔNG hỏi lại ngay cùng đề (LX-1015), bài kết thúc');
+  ok(s.progress === 1, 'Session: hết chỗ giãn cách → vẫn tính xong (không kẹt)');
+  ok(s.best === 3 && s.wrong.get('w4') === 1, 'Session: lưu kỷ lục COMBO + số lần sai');
+  const s2 = new E.Session(items.map(x => Object.assign({}, x)));
+  const r2 = s2.answer(false);
+  ok(r2.requeued && s2.q[s2.q.length - 1].retry === 1 && s2.q[s2.q.length - 1].word === 'w1' && s2.cur.word === 'w2', 'Session: sai giữa bài → câu quay lại cuối bài ("Lỗi cũ"), không liền ngay');
+  ok(Math.abs(s2.progress) < 1e-9, 'Session: sai không tăng tiến độ');
+  s2.answer(true); s2.answer(true); s2.answer(true); s2.answer(false);
+  ok(s2.done && s2.progress === 1, 'Session: tối đa 2 lần gặp lại rồi kết thúc (không kẹt)');
 }
 {
   const a = Object.assign({}, C.due), b2 = Object.assign({}, C.later), cardsMap = { afraid: a, listen: b2 };

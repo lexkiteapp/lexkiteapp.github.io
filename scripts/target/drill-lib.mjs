@@ -35,8 +35,8 @@ export const TLP = {
       A2: 'partir sortir dormir savoir mettre dire lire écrire boire choisir attendre appeler acheter commencer'.split(' '),
       B1: 'connaître recevoir devoir croire vivre suivre ouvrir conduire peindre envoyer préférer réussir'.split(' ') },
     TN: FR_TN, PRON: frPron, IMPP: [['tu', 'tu'], ['nous', 'nous'], ['vous', 'vous']], imp: true, exam: true },
-  // pt (pt-BR): mới có đề luyện định dạng W5 (exam: true → gói x-*.js/x-ui-*.js khi nguồn Tatoeba đã dựng); chưa có bộ chia động từ → VERBAL rỗng (đáp án chia nằm trong drills.json), chưa bật path/px (thiếu dữ liệu lộ trình/phát âm)
-  pt: { tl: 'pt', D: 'content/target/pt/', OUT: 'web/packs/tl/pt/drill/', G: 'PTX', C: {}, n: 6, VERBAL: new Set(), VERBS: {}, TN: {}, PRON: () => '', IMPP: [], exam: true },
+  // pt (pt-BR): mới có đề luyện định dạng W5 (exam: true → gói x-*.js/x-ui-*.js khi nguồn Tatoeba đã dựng); chưa có bộ chia động từ → VERBAL rỗng (đáp án chia nằm trong drills.json); lộ trình ngày W4 (path: dy + web/packs/pt/wd*) như ja; px/cl nằm ở web/packs/tl/pt (px-pack, calls-pack)
+  pt: { tl: 'pt', path: true, px: true, noCl: true, D: 'content/target/pt/', OUT: 'web/packs/tl/pt/drill/', G: 'PTX', C: {}, n: 6, VERBAL: new Set(), VERBS: {}, TN: {}, PRON: () => '', IMPP: [], exam: true },
   // ja (japanese-course.md W2b-2/W4b): câu điền từ tự soạn (không sinh bài chia: VERBAL rỗng – đáp án chia nằm trong drills.json), gói ra web/packs/tl/ja (dr/gx/dy, ngoài cpack như px/cl) + web/packs/ja; đề luyện định dạng JLPT W5 (gói x-N<k>.js, nguồn exam-ja.mjs)
   ja: { tl: 'ja', path: true, D: 'content/target/ja/', OUT: 'web/packs/tl/ja/drill/', G: 'JAX', C: { ...JA, TENSES: JA.FORMS }, n: 1, px: true, VERBAL: new Set(), VERBS: {}, TN: {}, PRON: () => '', IMPP: [], noCl: true, exam: true },
 };

@@ -2312,7 +2312,7 @@
   ],
   "relative-que": [
    {
-    "s": "O livro ___ eu li é bom.",
+    "s": "O livro ___ comprei é bom.",
     "a": "que",
     "o": [
      "cujo",
@@ -2320,7 +2320,7 @@
      "quem",
      "que"
     ],
-    "en": "The book that I read is good."
+    "en": "The book that I bought is good."
    },
    {
     "s": "A casa ___ eles compraram é grande.",
@@ -2697,15 +2697,15 @@
   ],
   "pret-com-ser-estar": [
    {
-    "s": "O filme ___ muito bom.",
+    "s": "O show de ontem ___ excelente.",
     "a": "foi",
     "o": [
      "esteve a",
-     "era",
+     "foi de",
      "foi",
-     "é"
+     "seja"
     ],
-    "en": "The movie was very good."
+    "en": "Yesterday's show was excellent."
    },
    {
     "s": "Ontem ___ muito frio.",
@@ -3442,15 +3442,15 @@
     "en": "Since you're here, let's have dinner."
    },
    {
-    "s": "Ficamos em casa ___ da chuva.",
-    "a": "por causa",
+    "s": "Ficamos em casa ___ estava chovendo.",
+    "a": "porque",
     "o": [
      "para que",
      "apesar de",
      "embora",
-     "por causa"
+     "porque"
     ],
-    "en": "We stayed home because of the rain."
+    "en": "We stayed home because it was raining."
    },
    {
     "s": "___ estava cansado, ele dormiu cedo.",
@@ -3512,15 +3512,15 @@
     "en": "She reads while the coffee cools."
    },
    {
-    "s": "Vou esperar ___ que você volte.",
+    "s": "Fiquei lendo ___ a meia-noite.",
     "a": "até",
     "o": [
      "até",
      "embora",
      "porque",
-     "desde"
+     "enquanto"
     ],
-    "en": "I will wait until you come back."
+    "en": "I stayed reading until midnight."
    },
    {
     "s": "Eu saio ___ que terminar.",
@@ -3861,7 +3861,7 @@
     "en": "I have a little dog."
    },
    {
-    "s": "Nós moramos numa casa___.",
+    "s": "Ela me deu uma flor___.",
     "a": "zinha",
     "o": [
      "ona",
@@ -3869,7 +3869,7 @@
      "zinha",
      "zona"
     ],
-    "en": "We live in a little house."
+    "en": "She gave me a little flower."
    },
    {
     "s": "Ele comprou um carr___.",
@@ -4105,7 +4105,7 @@
     "en": "It has been two years that I live here."
    },
    {
-    "s": "Ela saiu ___ pouco tempo.",
+    "s": "Ele chegou ___ duas horas.",
     "a": "há",
     "o": [
      "em",
@@ -4113,7 +4113,7 @@
      "a",
      "à"
     ],
-    "en": "She left a short while ago."
+    "en": "He arrived two hours ago."
    },
    {
     "s": "Já ___ uma hora que espero.",
@@ -4571,7 +4571,7 @@
     "en": "They handed us the invitation."
    },
    {
-    "s": "Fazê-___-emos amanhã.",
+    "s": "Fá-___-emos amanhã.",
     "a": "lo",
     "o": [
      "lhes",
@@ -4606,7 +4606,7 @@
     "en": "It is possible for us to arrive earlier."
    },
    {
-    "s": "Depois de ___ terminado, saíram.",
+    "s": "Após ___ terminado, saíram.",
     "a": "terem",
     "o": [
      "terem",
@@ -4614,7 +4614,7 @@
      "ter",
      "têm"
     ],
-    "en": "After finishing, they left."
+    "en": "After having finished, they left."
    }
   ],
   "double-participles": [
@@ -4700,15 +4700,15 @@
     "en": "Most of the students arrived early."
    },
    {
-    "s": "Fazem dois anos? Não: ___ dois anos.",
-    "a": "faz",
+    "s": "___ três meses que eles se mudaram.",
+    "a": "Faz",
     "o": [
-     "faz",
-     "fazem",
-     "fazendo",
-     "fizeram"
+     "Faz",
+     "Fazem",
+     "Fazendo",
+     "Fizeram"
     ],
-    "en": "It has been two years."
+    "en": "It has been three months since they moved."
    },
    {
     "s": "Os alunos ___ atrasados.",
@@ -4759,37 +4759,37 @@
   ],
   "idioms": [
    {
-    "s": "Ele estava ___ nas nuvens.",
-    "a": "com a cabeça",
+    "s": "Ele ___ o pé na jaca.",
+    "a": "enfiou",
     "o": [
-     "de cabeça",
-     "sem cabeça",
-     "na cabeça",
-     "com a cabeça"
+     "comeu",
+     "guardou",
+     "lavou",
+     "enfiou"
     ],
-    "en": "He had his head in the clouds."
+    "en": "He went overboard."
    },
    {
-    "s": "Foi ___ na roda.",
-    "a": "uma mão",
+    "s": "A prova foi ___.",
+    "a": "canja",
     "o": [
-     "uma cabeça",
-     "um olho",
-     "uma mão",
-     "um pé"
+     "sopa de letras",
+     "caldo",
+     "canja",
+     "feijão"
     ],
-    "en": "It was a big help."
+    "en": "The test was a piece of cake."
    },
    {
-    "s": "Ela ___.",
-    "a": "pagou o pato",
+    "s": "Meu amigo ___ uma mancada.",
+    "a": "deu",
     "o": [
-     "pagou o gato",
-     "pagou o pato",
-     "pagou o rato",
-     "pagou o pão"
+     "fez",
+     "deu",
+     "teve",
+     "pôs"
     ],
-    "en": "She took the blame."
+    "en": "My friend made a blunder."
    }
   ],
   "discourse-markers": [
@@ -5166,11 +5166,11 @@
     "en": "Even tired, he continued."
    },
    {
-    "s": "Chovia, ___ saímos.",
+    "s": "Chovia; ___, saímos.",
     "a": "porém",
     "o": [
      "portanto",
-     "logo",
+     "assim",
      "porque",
      "porém"
     ],
@@ -5225,15 +5225,15 @@
     "en": "Where is my phone?"
    },
    {
-    "s": "Ele vai ___ casa agora.",
-    "a": "pra",
+    "s": "___, tudo bem?",
+    "a": "E aí",
     "o": [
-     "por a",
-     "pra",
-     "de",
-     "para o"
+     "E aí",
+     "E lá",
+     "Aí é",
+     "Que aí"
     ],
-    "en": "He is going home now."
+    "en": "Hey, how's it going?"
    },
    {
     "s": "Tá ___, eu vou.",
