@@ -9,7 +9,7 @@ import hashlib, json, os, re, subprocess, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import publish as PUBLISH  # noqa: E402
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..', '..'))
 REG = json.load(open(f'{ROOT}/web/teach/characters.json'))
-PIL = json.load(open(f'{ROOT}/content/video/teach2d/pilots.json'))
+PIL_F = f'{ROOT}/content/video/teach2d/pilots.json'; PIL = json.load(open(PIL_F))
 PR_SMOKE_MAX = 1   # số tập teach-video render trên pull_request (ci-policy luật 11 khoá ≤ 2)
 GOLD = {}
 GOLD_FILES = ('g0000', 'gold-curated-b')   # audited gold banks; a row id may live in only one file (teach2d-gen test)
@@ -333,7 +333,7 @@ def say_mask(s): return re.sub(r'[A-Za-z]+', lambda m: m[0][0] + '•' * (len(m[
 
 
 def react(p):   # Say it like a native (content/say-native/series.json, docs/SAY-NATIVE.md): situation hook -> reaction pose -> the phrase -> repeat -> meaning -> swap / don't -> quiz
-    S_ = next(s for s in json.load(open(f'{ROOT}/content/say-native/series.json'))['series'] if s['id'] == p['series'])
+    S_ = next(s for f in ('series', 'openers') for s in json.load(open(f'{ROOT}/content/say-native/{f}.json'))['series'] if s['id'] == p['series'])   # openers = situation reels, never on #/say
     k_ = [i['key'] for i in S_['items']]; it = S_['items'][k_.index(p['key'])]
     ipa, dfn, _ = bank(it['key'].lower()); assert ipa and dfn, ('phrase not in the audited lexicon (IPA + definition)', it['key'])   # same row as build.mjs: r[10]||r[1], r[4]
     hook = (p.get('hook') or it['when']).rstrip('.!?') + '?'; wh = {w.lower() for w in words(it['when'])}
@@ -341,6 +341,7 @@ def react(p):   # Say it like a native (content/say-native/series.json, docs/SAY
     sw, dn, q = it['swap'], it.get('dont'), it['quiz']; right = q['options'][q['answer']]
     rude = bool(dn) and dn['reg'] == 'rude'; shown = dn and (say_mask(dn['text']) if rude else dn['text'])
     ans = right if right[0].isupper() else re.split(r'(?<=[.!?])\s+', q['ask'].rstrip('…').strip())[-1] + ' ' + right   # 'You are…' + 'over the moon.'
+    short = bool(S_.get('short'))   # situation openers (owner 04/12): <= 20 s – no repeat turn, no swap card
     lines = [
         L('h', hook, 1.2, pose=True),   # the silence after the hook = the teacher's reaction pose (host.py / build.py)
         L('p', it['say']),
@@ -350,14 +351,23 @@ def react(p):   # Say it like a native (content/say-native/series.json, docs/SAY
         L('q', f"Quick quiz! {q['ask']}", 2.6, quiz=True),
         L('a', ans),
         L('c', 'Save this. Free on lexkite.com.')]
+    if short:
+        lines = [l for l in lines if l['id'] not in ('r', 's')]
+        lines[1]['pause'] = 2.2   # silent turn to say it back; real clips run ~3 s under the estimate and QC wants >= 18 s (run 47252385229: 17.4 s)
+    assert not (short and dn), ('short react has no swap/dont card', it['key'])
     if dn:   # the don't line is shown, never voiced; a rude one is masked and never in the quiz
         bad = dn['text'].lower().rstrip('!.?')
         assert not any(bad in l['text'].lower() for l in lines), ('dont line would be voiced', dn['text'])
         assert not (rude and any(bad in o.lower() for o in q['options'])), ('rude line in the quiz', dn['text'])
-    return dict(lines=lines, teacher=S_['teacher'], pose=dict(clip=it['pose'], after='h'),
-                data=dict(key=it['key'], say=it['say'], ipa=ipa, define=dfn, reg=it['reg'], mean=it['mean'], when=it['when'], swap=sw,
+    out = dict(lines=lines, teacher=S_['teacher'], pose=dict(clip=it['pose'], after='h'),
+                data=dict(**({'short': True} if short else {}), key=it['key'], say=it['say'], ipa=ipa, define=dfn, reg=it['reg'], mean=it['mean'], when=it['when'], swap=sw,
                           dont=dn and dict(text=shown, reg=dn['reg'], masked=rude), quiz=dict(stem=q['ask'], options=q['options'], answer=q['answer'])),
                 cta=cta('phrases', '#/phrases', 'Learn real phrases'), hook=dict(line='h', text=hook), src=dict(say=S_['id'], key=it['key'], item=k_.index(p['key'])))
+    if p.get('lang'):   # situation opener on an L1 page: same English lesson; the hook and the phrase also in the page language, post copy in that language
+        assert short, ('react L1 = situation openers only', p['key'])
+        T_ = opener_l1_src(it, p['lang']); assert T_, ('opener L1 texts missing', it['key'], p['lang'])
+        out['data'].update(l1=T_['say'], l1_hook=T_['hook'], right=it['key'], example=dict(text=it['say']), native=opener_native(it, p['lang'], T_))
+    return out
 
 
 # ---------------- roots: "Gốc từ" word-root family (content/video/teach2d/roots.json; IPA / definition / example from the audited bank) ----------------
@@ -365,6 +375,36 @@ ROOTS_F = f'{ROOT}/content/video/teach2d/roots.json'
 ROOTS_BIAS, ROOTS_MAX = 0.9, 27.0   # real CI shorts run ~0.9 s over short_secs (rule clips 25.7-25.9 vs 24.9 predicted); QC ceiling is 28 s, so plan against 27 with the bias
 _RB = None
 
+
+def opener_l1_src(it, lang):   # None when a page-language text is missing (the row is not planned / not rendered)
+    if lang == 'vi': h, y = it.get('vi_hook'), it.get('vi_say')
+    else:
+        LN = json.load(open(SL_L_F)); h, y = ((LN.get(f"open:{it['key']}|{x}") or {}).get(lang) for x in ('hook', 'say'))
+    return dict(hook=h, say=y) if h and y else None
+
+
+def opener_native(it, lang, T):   # post copy from the hand-written frames (slang-l1-frames.json) + the judged translations
+    F = json.load(open(SL_FR_F))['langs'][lang]; say = it['say']; hook = F['hook'].replace('{k}', it['key'])
+    tip = f'“{say}” = {T["say"]}'
+    return dict(hook=hook, tip=tip, caption=f'{T["hook"]}\n{tip}\n{F["o_cta"]}', comment=f'{F["ans"]}: {tip} {F["more"]}: {{link}}', hashtags=F['hashtags'])
+
+
+def plan_openers_l1(langs):   # one L1 row per English opener in pilots.json per page language that has its texts; verdicts like plan_slang_l1
+    P = json.load(open(PIL_F)); R_ = json.load(open(REV_F)); have = {r['id'] for r in P['pilots']}; new = []
+    S_ = {s['id']: s for s in json.load(open(f'{ROOT}/content/say-native/openers.json'))['series']}
+    for r in [r for r in P['pilots'] if r['template'] == 'react' and r['in'].get('series') in S_ and not r.get('lang')]:
+        it = next(i for i in S_[r['in']['series']]['items'] if i['key'] == r['in']['key'])
+        for lang in langs:
+            rid = f"t2o_{lang}_{re.sub('[^a-z0-9]', '', it['key'].lower())}"
+            if rid in have or not opener_l1_src(it, lang): continue
+            row = dict(r, id=rid, lang=lang, **{'in': dict(r['in'], lang=lang)}); ep = make(row); P['pilots'].append(row); new.append(rid)
+            script = {l['id']: l['text'] for l in ep['lines']}; assert script == R_['verdicts'][r['id']]['script'], ('L1 script differs from the reviewed English opener', rid)   # level + hook gates = that review
+            R_['verdicts'][rid] = dict(template='react', hook=ep['hook']['text'], hook_true=True, script_reviewed=True, machine=True,
+                                       reviewer=f"same English script as {r['id']} (reviewed) · L1: page-language texts = 2-judge translations (say-native translate.mjs), vi hand-written + hand frames, native-qa.mjs",
+                                       gates=dict(data=True, level=True, hook=True, dup=True), script=script)
+    json.dump(P, open(PIL_F, 'w'), indent=1, ensure_ascii=False); open(PIL_F, 'a').write('\n')
+    json.dump(R_, open(REV_F, 'w'), indent=1, ensure_ascii=False); open(REV_F, 'a').write('\n')
+    print(f'openers L1: +{len(new)} rows {new}')
 
 def roots_bank():
     global _RB
@@ -1295,6 +1335,7 @@ if __name__ == '__main__':
     if '--plan' in A_: plan(int(A_[A_.index('--plan') + 1])); sys.exit(0)
     if '--hand' in A_: plan_hand(); sys.exit(0)
     if '--roots' in A_: plan_roots(); sys.exit(0)
+    if '--openers-l1' in A_: plan_openers_l1(A_[A_.index('--openers-l1') + 1].split(',')); sys.exit(0)
     if '--slang-l1' in A_: plan_slang_l1(int(A_[A_.index('--slang-l1') + 1])); sys.exit(0)
     if '--slang-eps' in A_: plan_slang(int(A_[A_.index('--slang-eps') + 1]), A_[A_.index('--keys') + 1].split('|') if '--keys' in A_ else None); sys.exit(0)
     if '--progress-eps' in A_: PROG.FN['plan'](int(A_[A_.index('--progress-eps') + 1])); sys.exit(0)

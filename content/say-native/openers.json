@@ -1,0 +1,63 @@
+{
+ "_note": "15 cảnh mở đầu theo tình huống (owner 04/12) – chỉ cho video 'react' bản ngắn (≤20 s): hook → câu → nghĩa → quiz → CTA. Cùng khuôn thẻ với series.json; không hiện ở #/say.",
+ "series": [
+  {
+   "id": "open-travel",
+   "title": "Real-Life English",
+   "topic": "travel",
+   "teacher": "ama",
+   "short": true,
+   "items": [
+    {
+     "key": "check in",
+     "vi_hook": "Lần đầu ra sân bay?", "vi_say": "Chào bạn, tôi muốn làm thủ tục.", "say": "Hi, I'd like to check in.",
+     "reg": "polite",
+     "mean": "I'm here for my flight.",
+     "when": "Your first time at the airport?",
+     "swap": {
+      "text": "Can I check in here?",
+      "reg": "polite"
+     },
+     "pose": "concern",
+     "quiz": {
+      "ask": "At the desk, say…",
+      "options": [
+       "I'd like to check in.",
+       "I'd like to check up."
+      ],
+      "answer": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "open-stay",
+   "title": "Real-Life English",
+   "topic": "hotel",
+   "teacher": "carlos",
+   "short": true,
+   "items": [
+    {
+     "key": "fully booked",
+     "vi_hook": "Tối nay khách sạn hết phòng?", "vi_say": "Xin lỗi, chúng tôi đã kín phòng.", "say": "Sorry, we're fully booked.",
+     "reg": "polite",
+     "mean": "We have no rooms left tonight.",
+     "when": "No room at the hotel tonight?",
+     "swap": {
+      "text": "We have no vacancies.",
+      "reg": "neutral"
+     },
+     "pose": "surprise",
+     "quiz": {
+      "ask": "The hotel has no rooms. It's…",
+      "options": [
+       "fully booked.",
+       "fully booking."
+      ],
+      "answer": 0
+     }
+    }
+   ]
+  }
+ ]
+}

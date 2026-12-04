@@ -169,6 +169,8 @@ jobs:
         run: |
           npm i --no-save --no-audit --no-fund playwright@1.48.2 >/dev/null
           bash scripts/ci/pw-install.sh --with-deps chromium
+      - uses: ./.github/actions/apt   # before build.py: it measures native-language lines with these fonts (missing = width estimate = off-centre lines)
+        with: { packages: fonts-noto-core fonts-noto-cjk }
       - name: Host layer (TeacherRig static geom -> props) + rig render (VP9 alpha, visemes of this voice)
         run: |
           mkdir -p $O; W=$(python3 -c "import json;print(json.load(open('$E'))['teacher'])")

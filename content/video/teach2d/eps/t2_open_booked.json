@@ -1,0 +1,133 @@
+{
+ "id": "t2_open_booked",
+ "template": "react",
+ "series": "Say it like a native",
+ "part": 1,
+ "theme": "dusk",
+ "teacher": "carlos",
+ "voice": "am_fenrir",
+ "speed": 0.95,
+ "area": "phrases",
+ "lines": [
+  {
+   "id": "h",
+   "text": "No room at the hotel tonight?",
+   "pause": 1.2,
+   "pose": true
+  },
+  {
+   "id": "p",
+   "text": "Sorry, we're fully booked.",
+   "pause": 2.2
+  },
+  {
+   "id": "m",
+   "text": "We have no rooms left tonight.",
+   "pause": 0.42
+  },
+  {
+   "id": "q",
+   "text": "Quick quiz! The hotel has no rooms. It's…",
+   "pause": 2.6,
+   "quiz": true
+  },
+  {
+   "id": "a",
+   "text": "It's fully booked.",
+   "pause": 0.42
+  },
+  {
+   "id": "c",
+   "text": "Save this. Free on lexkite.com.",
+   "pause": 0.42
+  }
+ ],
+ "pose": {
+  "clip": "surprise",
+  "after": "h"
+ },
+ "data": {
+  "short": true,
+  "key": "fully booked",
+  "say": "Sorry, we're fully booked.",
+  "ipa": "/ˈfʊli ˈbʊkt/",
+  "define": "having no places, rooms or tables left",
+  "reg": "polite",
+  "mean": "We have no rooms left tonight.",
+  "when": "No room at the hotel tonight?",
+  "swap": {
+   "text": "We have no vacancies.",
+   "reg": "neutral"
+  },
+  "dont": null,
+  "quiz": {
+   "stem": "The hotel has no rooms. It's…",
+   "options": [
+    "fully booked.",
+    "fully booking."
+   ],
+   "answer": 0
+  }
+ },
+ "cta": {
+  "area": "phrases",
+  "route": "#/phrases",
+  "link": "https://lexkite.com/app/#/phrases",
+  "say": "Learn real phrases"
+ },
+ "hook": {
+  "line": "h",
+  "text": "No room at the hotel tonight?"
+ },
+ "src": {
+  "say": "open-stay",
+  "key": "fully booked",
+  "item": 0
+ },
+ "est": {
+  "words": 33,
+  "seconds": 20.9,
+  "wpm": 95
+ },
+ "publish": {
+  "title": "No room at the hotel tonight?",
+  "keyword": "fully booked",
+  "value": "\"Fully booked\" means having no places, rooms or tables left.",
+  "hashtags": [
+   "#learnenglish",
+   "#englishtips",
+   "#phrasalverbs",
+   "#englishteacher"
+  ],
+  "link": "https://lexkite.com/app/#/phrases",
+  "script_words": 24,
+  "platforms": {
+   "youtube": {
+    "title": "No room at the hotel tonight?",
+    "description": "\"Fully booked\" means having no places, rooms or tables left.\n\nLearn real phrases, free: https://lexkite.com/app/#/phrases\n\nSeries: Say it like a native · Teacher: Carlos\n\n#learnenglish #englishtips #phrasalverbs #englishteacher",
+    "tags": [
+     "fully booked",
+     "Say it like a native",
+     "learn english",
+     "english lesson"
+    ]
+   },
+   "facebook": {
+    "text": "No room at the hotel tonight?\n\n\"Fully booked\" means having no places, rooms or tables left.\n\nLearn real phrases, free: https://lexkite.com/app/#/phrases"
+   },
+   "instagram": {
+    "caption": "No room at the hotel tonight?\n\n\"Fully booked\" means having no places, rooms or tables left.\n\nLearn real phrases: link in bio.",
+    "hashtags": [
+     "#learnenglish",
+     "#englishtips",
+     "#phrasalverbs",
+     "#englishteacher"
+    ]
+   },
+   "tiktok": {
+    "caption": "No room at the hotel tonight? #learnenglish #englishtips #phrasalverbs"
+   }
+  },
+  "first_comment": "Answer: It's fully booked. \"Fully booked\" means having no places, rooms or tables left. Try the full lesson and quiz here: {link}"
+ }
+}
