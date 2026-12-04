@@ -3,11 +3,11 @@
  "rootClass": "dk:text-[#EAF2F2]",
  "recolor": {
   "text-[#141819]": "lt:text-[#141819] dk:text-[#EAF2F2]",
-  "text-[#141819]": "lt:text-[#141819] dk:text-[#EAF2F2]",
   "text-[#0F3D3E]": "lt:text-[#0F3D3E] dk:text-[#5FD0C4]",
   "text-[#4A5558]": "lt:text-[#4A5558] dk:text-[#A3B9B7]",
   "group-hover:text-[#0F3D3E]": "lt:group-hover:text-[#0F3D3E] dk:group-hover:text-[#5FD0C4]",
-  "bg-[#0F3D3E]": "lt:bg-[#0F3D3E] dk:bg-[#2BA39A]"
+  "bg-[#0F3D3E]": "lt:bg-[#0F3D3E] dk:bg-[#2BA39A]",
+  "bg-[#F2553B]": "lt:bg-[#C8432B] dk:bg-[#F2553B]"
  },
  "remove": [
   ":scope > div > header"
@@ -130,9 +130,5 @@
    }
   }
  ],
- "recolor": {
-  "bg-[#F2553B]": "lt:bg-[#C8432B] dk:bg-[#F2553B]",
-  "text-[#4A5558]": "lt:text-[#4A5558] dk:text-[#A3B9B7]"
- },
  "_contrast": "AA (4/12): nút Đọc bản sáng chữ trắng trên #C8432B; chữ phụ bản tối #A3B9B7."
 }
