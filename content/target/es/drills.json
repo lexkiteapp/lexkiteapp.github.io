@@ -1,5 +1,5 @@
 {
-"_doc": "Câu điền từ A1–B2 (W2b) – gắn id điểm ngữ pháp; dựng gói bởi scripts/target/drill-pack.mjs",
+"_doc": "Câu điền từ A1–C2 (W2b) – gắn id điểm ngữ pháp; dựng gói bởi scripts/target/drill-pack.mjs",
 "cloze": {
 "ser-identity": [
 {
@@ -5755,6 +5755,2281 @@
 "treces"
 ],
 "en": "Two thirds: \"dos tercios\"."
+}
+],
+"subj-imperfect-ra-se": [
+{
+"s": "Si ___ más dinero, viajaría por toda Sudamérica.",
+"a": "tuviese",
+"o": [
+"tendría",
+"tenga",
+"tuviese",
+"tengo"
+],
+"en": "If I had more money, I would travel all over South America."
+},
+{
+"s": "___ pedirle un favor, si no es molestia.",
+"a": "Quisiera",
+"o": [
+"Quiera",
+"Querer",
+"Quisiera",
+"Queriendo"
+],
+"en": "I would like to ask you a favour, if it is no bother."
+},
+{
+"s": "Me pidieron que ___ el informe antes del lunes.",
+"a": "entregase",
+"o": [
+"entregaría",
+"entregase",
+"entregaba",
+"entregaré"
+],
+"en": "They asked me to hand in the report before Monday."
+}
+],
+"subj-por-mas-que": [
+{
+"s": "Por más que ___, no logrará convencerme.",
+"a": "insista",
+"o": [
+"insistirá",
+"insistir",
+"insista",
+"insistiendo"
+],
+"en": "However much he insists, he will not manage to convince me."
+},
+{
+"s": "Por mucho que ___, nunca ahorraban lo suficiente.",
+"a": "trabajaran",
+"o": [
+"trabajarán",
+"trabajen",
+"trabajar",
+"trabajaran"
+],
+"en": "However much they worked, they never saved enough."
+},
+{
+"s": "No pienso volver, por más que me lo ___.",
+"a": "pidas",
+"o": [
+"pedirás",
+"pidiendo",
+"pidas",
+"pedir"
+],
+"en": "I do not intend to go back, however much you ask me."
+}
+],
+"subj-reduplication": [
+{
+"s": "Pase lo que ___, yo estaré a tu lado.",
+"a": "pase",
+"o": [
+"pasará",
+"pasa",
+"pasó",
+"pase"
+],
+"en": "Whatever happens, I will be by your side."
+},
+{
+"s": "___ como sea, tenemos que terminar hoy.",
+"a": "Sea",
+"o": [
+"Es",
+"Sea",
+"Será",
+"Fue"
+],
+"en": "One way or another, we have to finish today."
+},
+{
+"s": "Digan lo que ___, no voy a cambiar de idea.",
+"a": "digan",
+"o": [
+"dirán",
+"digan",
+"dicen",
+"decir"
+],
+"en": "Whatever they say, I am not going to change my mind."
+}
+],
+"subj-no-es-que": [
+{
+"s": "No es que no ___ ir, es que tengo un examen mañana.",
+"a": "quiera",
+"o": [
+"quiero",
+"querré",
+"querer",
+"quiera"
+],
+"en": "It is not that I do not want to go; I have an exam tomorrow."
+},
+{
+"s": "No es que la película ___ mala, es que no era para mí.",
+"a": "fuera",
+"o": [
+"sería",
+"será",
+"fuera",
+"siendo"
+],
+"en": "It is not that the film was bad; it just was not for me."
+},
+{
+"s": "No es que ellos no ___ la respuesta; prefieren callar.",
+"a": "sepan",
+"o": [
+"saben",
+"sepan",
+"sabrán",
+"saber"
+],
+"en": "It is not that they do not know the answer; they would rather keep quiet."
+}
+],
+"aunque-mood-contrast": [
+{
+"s": "Ya vi el precio: aunque ___ caro, lo voy a comprar.",
+"a": "es",
+"o": [
+"será",
+"siendo",
+"es",
+"ser"
+],
+"en": "I have already seen the price: although it is expensive, I am going to buy it."
+},
+{
+"s": "No tengo ni idea de cuánto cuesta, pero aunque ___ carísimo, lo compraría.",
+"a": "fuera",
+"o": [
+"es",
+"fue",
+"fuera",
+"siendo"
+],
+"en": "I have no idea what it costs, but even if it were extremely expensive, I would buy it."
+},
+{
+"s": "Aunque ayer ___ mucho, hoy las calles ya están secas.",
+"a": "llovió",
+"o": [
+"llueva",
+"lloverá",
+"llovió",
+"llover"
+],
+"en": "Although it rained a lot yesterday, today the streets are already dry."
+}
+],
+"si-de-plus-infinitive": [
+{
+"s": "De ___ sabido que estabas enfermo, te habría visitado.",
+"a": "haber",
+"o": [
+"haber",
+"habría",
+"habiendo",
+"hubiera"
+],
+"en": "Had I known you were ill, I would have visited you."
+},
+{
+"s": "De ___ así, tendremos que cancelar el viaje.",
+"a": "seguir",
+"o": [
+"siguiendo",
+"seguir",
+"sigue",
+"siguiera"
+],
+"en": "If things go on like this, we will have to cancel the trip."
+},
+{
+"s": "___ haber salido antes, habríamos llegado a tiempo.",
+"a": "De",
+"o": [
+"De",
+"Si",
+"Por",
+"En"
+],
+"en": "If we had left earlier, we would have arrived on time."
+}
+],
+"en-caso-de-que": [
+{
+"s": "En caso de que él ___, dile que no estoy.",
+"a": "llame",
+"o": [
+"llamará",
+"llama",
+"llamar",
+"llame"
+],
+"en": "In case he calls, tell him I am not in."
+},
+{
+"s": "Te presto el carro siempre y cuando lo ___ con cuidado.",
+"a": "manejes",
+"o": [
+"manejes",
+"manejarás",
+"manejas",
+"manejar"
+],
+"en": "I will lend you the car as long as you drive it carefully."
+},
+{
+"s": "En caso ___ incendio, use las escaleras.",
+"a": "de",
+"o": [
+"que",
+"a",
+"con",
+"de"
+],
+"en": "In case of fire, use the stairs."
+}
+],
+"conditional-conjecture-past": [
+{
+"s": "Nadie miró el reloj, pero ___ las tres cuando salimos.",
+"a": "serían",
+"o": [
+"serán",
+"serían",
+"sean",
+"ser"
+],
+"en": "Nobody looked at the clock, but it must have been about three when we left."
+},
+{
+"s": "En esa foto mi abuelo ___ unos veinte años, digo yo.",
+"a": "tendría",
+"o": [
+"tenga",
+"teniendo",
+"tendría",
+"tener"
+],
+"en": "In that photo my grandfather was probably about twenty, I reckon."
+},
+{
+"s": "Anoche no vino a la cena; supongo que ___ cansada.",
+"a": "estaría",
+"o": [
+"estaría",
+"esté",
+"estando",
+"estar"
+],
+"en": "She did not come to dinner last night; I suppose she was probably tired."
+}
+],
+"passive-se-formal": [
+{
+"s": "En este edificio se ___ fumar en todas las áreas.",
+"a": "prohíbe",
+"o": [
+"prohíben",
+"prohibido",
+"prohíbe",
+"prohibiendo"
+],
+"en": "Smoking is prohibited in all areas of this building."
+},
+{
+"s": "Se ___ departamentos amueblados.",
+"a": "alquilan",
+"o": [
+"alquila",
+"alquilando",
+"alquilado",
+"alquilan"
+],
+"en": "Furnished flats for rent."
+},
+{
+"s": "Se ___ no tocar las obras expuestas.",
+"a": "ruega",
+"o": [
+"ruegan",
+"rogados",
+"rogando",
+"ruega"
+],
+"en": "You are kindly requested not to touch the exhibits."
+}
+],
+"passive-ser-formal": [
+{
+"s": "La obra fue ___ por un joven arquitecto.",
+"a": "diseñada",
+"o": [
+"diseñado",
+"diseñar",
+"diseñada",
+"diseñando"
+],
+"en": "The work was designed by a young architect."
+},
+{
+"s": "Los acusados ___ detenidos anoche por la policía.",
+"a": "fueron",
+"o": [
+"fue",
+"fueron",
+"estuvo",
+"siendo"
+],
+"en": "The suspects were arrested last night by the police."
+},
+{
+"s": "El premio será entregado ___ la ministra de Cultura.",
+"a": "por",
+"o": [
+"por",
+"de",
+"en",
+"entre"
+],
+"en": "The prize will be presented by the Minister of Culture."
+}
+],
+"impersonal-uno": [
+{
+"s": "Cuando ___ vive solo, aprende a cocinar.",
+"a": "uno",
+"o": [
+"lo",
+"uno",
+"le",
+"cada"
+],
+"en": "When you live alone, you learn to cook."
+},
+{
+"s": "En este pueblo ___ vive muy tranquilo.",
+"a": "se",
+"o": [
+"lo",
+"le",
+"su",
+"se"
+],
+"en": "In this town people live very peacefully."
+},
+{
+"s": "___ dice que la casa está embrujada.",
+"a": "Se",
+"o": [
+"Lo",
+"Su",
+"Se",
+"Es"
+],
+"en": "It is said that the house is haunted."
+}
+],
+"impersonal-third-plural": [
+{
+"s": "___ que van a subir el precio del gas.",
+"a": "Dicen",
+"o": [
+"Dices",
+"Dicho",
+"Decir",
+"Dicen"
+],
+"en": "They say the price of gas is going to go up."
+},
+{
+"s": "Escucha, están ___ a la puerta.",
+"a": "llamando",
+"o": [
+"llamado",
+"llaman",
+"llamar",
+"llamando"
+],
+"en": "Listen, someone is knocking at the door."
+},
+{
+"s": "Me ___ la bicicleta en el parque y no sé quién fue.",
+"a": "robaron",
+"o": [
+"robé",
+"robaste",
+"robar",
+"robaron"
+],
+"en": "My bike was stolen in the park and I do not know who did it."
+}
+],
+"nominalised-infinitive": [
+{
+"s": "___ demasiado antes de dormir perjudica el descanso.",
+"a": "Comer",
+"o": [
+"Comer",
+"Comido",
+"Comas",
+"Comes"
+],
+"en": "Eating too much before sleep harms your rest."
+},
+{
+"s": "El ___ de las campanas despertó al pueblo.",
+"a": "sonar",
+"o": [
+"suena",
+"suene",
+"sonar",
+"sonó"
+],
+"en": "The ringing of the bells woke the village."
+},
+{
+"s": "Es sabido que el ___ no ocupa lugar.",
+"a": "saber",
+"o": [
+"sabe",
+"sepa",
+"sé",
+"saber"
+],
+"en": "It is well known that knowledge takes up no space."
+}
+],
+"lo-adjective-relative": [
+{
+"s": "___ bueno de esta ciudad es la comida.",
+"a": "Lo",
+"o": [
+"El",
+"La",
+"Le",
+"Lo"
+],
+"en": "The good thing about this city is the food."
+},
+{
+"s": "No te imaginas lo ___ que son esas montañas.",
+"a": "altas",
+"o": [
+"altas",
+"alto",
+"altura",
+"altamente"
+],
+"en": "You cannot imagine how high those mountains are."
+},
+{
+"s": "Eso es justo lo ___ quería decirte.",
+"a": "que",
+"o": [
+"cual",
+"que",
+"quien",
+"cuyo"
+],
+"en": "That is exactly what I wanted to tell you."
+}
+],
+"nominalisation-suffixes": [
+{
+"s": "La ___ del puente tardó dos años.",
+"a": "construcción",
+"o": [
+"construcción",
+"construimiento",
+"construidad",
+"construyente"
+],
+"en": "The construction of the bridge took two years."
+},
+{
+"s": "Todos admiran la ___ de ese paisaje.",
+"a": "belleza",
+"o": [
+"bellitud",
+"belleza",
+"bellura",
+"bellancia"
+],
+"en": "Everyone admires the beauty of that landscape."
+},
+{
+"s": "El ___ de la economía fue lento.",
+"a": "crecimiento",
+"o": [
+"crecedad",
+"crecencia",
+"crecimiento",
+"creceza"
+],
+"en": "The growth of the economy was slow."
+}
+],
+"relative-formal-quienes": [
+{
+"s": "Invitaron a veinte expertos, muchos de los ___ no asistieron.",
+"a": "cuales",
+"o": [
+"que",
+"cuales",
+"quien",
+"cuyos"
+],
+"en": "Twenty experts were invited, many of whom did not attend."
+},
+{
+"s": "Mis abuelos, ___ vivieron en Lima, me contaron esa historia.",
+"a": "quienes",
+"o": [
+"quien",
+"cuyos",
+"quienes",
+"los cual"
+],
+"en": "My grandparents, who lived in Lima, told me that story."
+},
+{
+"s": "Presentaron tres propuestas, ninguna de las ___ fue aprobada.",
+"a": "cuales",
+"o": [
+"que",
+"cual",
+"quienes",
+"cuales"
+],
+"en": "Three proposals were presented, none of which was approved."
+}
+],
+"relative-preposition-article": [
+{
+"s": "El motivo por el ___ vine es muy sencillo.",
+"a": "que",
+"o": [
+"cuyo",
+"quien",
+"donde",
+"que"
+],
+"en": "The reason why I came is very simple."
+},
+{
+"s": "La empresa para ___ que trabajo está en Bogotá.",
+"a": "la",
+"o": [
+"el",
+"la",
+"lo",
+"le"
+],
+"en": "The company I work for is in Bogotá."
+},
+{
+"s": "Ese es el amigo con ___ que viajé a Cusco.",
+"a": "el",
+"o": [
+"el",
+"la",
+"lo",
+"le"
+],
+"en": "That is the friend I travelled to Cusco with."
+}
+],
+"concessive-por-muy": [
+{
+"s": "Por muy difícil que ___, lo vamos a lograr.",
+"a": "sea",
+"o": [
+"sea",
+"será",
+"ser",
+"siendo"
+],
+"en": "However hard it may be, we will manage it."
+},
+{
+"s": "Por muy cansados que ___, siempre nos ayudaban.",
+"a": "estuvieran",
+"o": [
+"estuvieran",
+"estarán",
+"estar",
+"estando"
+],
+"en": "However tired they were, they always helped us."
+},
+{
+"s": "Por ___ rápido que corras, no vas a alcanzar el tren.",
+"a": "muy",
+"o": [
+"mucho",
+"tanto",
+"muy",
+"muchos"
+],
+"en": "However fast you run, you are not going to catch the train."
+}
+],
+"gerund-absolute": [
+{
+"s": "___ terminado el trabajo, nos fuimos a casa.",
+"a": "Habiendo",
+"o": [
+"Habiendo",
+"Haber",
+"Hemos",
+"Habido"
+],
+"en": "Having finished the work, we went home."
+},
+{
+"s": "___ así las cosas, no podemos firmar el contrato.",
+"a": "Estando",
+"o": [
+"Estado",
+"Estar",
+"Estamos",
+"Estando"
+],
+"en": "Things being as they are, we cannot sign the contract."
+},
+{
+"s": "___ él el jefe, nadie se atrevía a contradecirlo.",
+"a": "Siendo",
+"o": [
+"Sido",
+"Es",
+"Sea",
+"Siendo"
+],
+"en": "Since he was the boss, nobody dared to contradict him."
+}
+],
+"aspectual-periphrases": [
+{
+"s": "Al oír la noticia, la niña se puso ___ llorar.",
+"a": "a",
+"o": [
+"de",
+"a",
+"en",
+"por"
+],
+"en": "On hearing the news, the girl started to cry."
+},
+{
+"s": "El ladrón vio al policía y echó a ___.",
+"a": "correr",
+"o": [
+"corriendo",
+"corrido",
+"correr",
+"corre"
+],
+"en": "The thief saw the officer and broke into a run."
+},
+{
+"s": "Con mucho esfuerzo, ___ a ser directora del hospital.",
+"a": "llegó",
+"o": [
+"echó",
+"puso",
+"dio",
+"llegó"
+],
+"en": "Through great effort, she came to be director of the hospital."
+}
+],
+"probability-periphrases": [
+{
+"s": "La luz está apagada; los vecinos ___ de haber salido.",
+"a": "deben",
+"o": [
+"debe",
+"hay",
+"deben",
+"tienen"
+],
+"en": "The light is off; they must have gone out."
+},
+{
+"s": "No encuentra las llaves; tiene ___ haberlas olvidado en la oficina.",
+"a": "que",
+"o": [
+"a",
+"en",
+"que",
+"por"
+],
+"en": "He cannot find his keys; he must have left them at the office."
+},
+{
+"s": "Después de tantas horas de viaje, ___ de estar agotada.",
+"a": "ha",
+"o": [
+"ha",
+"hay",
+"tiene",
+"es"
+],
+"en": "After so many hours of travel, she must be exhausted."
+}
+],
+"haber-impersonal-tenses": [
+{
+"s": "Ayer ___ muchos problemas en el aeropuerto.",
+"a": "hubo",
+"o": [
+"hubieron",
+"estuvo",
+"hubo",
+"fueron"
+],
+"en": "Yesterday there were many problems at the airport."
+},
+{
+"s": "Si las lluvias siguen, ___ que esperar hasta el lunes.",
+"a": "habrá",
+"o": [
+"habrán",
+"estará",
+"habrá",
+"serán"
+],
+"en": "If the rains continue, we will have to wait until Monday."
+},
+{
+"s": "Antes ___ tres cines en este barrio.",
+"a": "había",
+"o": [
+"habían",
+"estaban",
+"había",
+"eran"
+],
+"en": "There used to be three cinemas in this neighbourhood."
+}
+],
+"ser-estar-set-phrases": [
+{
+"s": "Ya hice las maletas; estoy ___ irme.",
+"a": "por",
+"o": [
+"por",
+"de",
+"a",
+"en"
+],
+"en": "I have packed; I am about to leave."
+},
+{
+"s": "Ese reloj antiguo es ___ mi abuela.",
+"a": "de",
+"o": [
+"por",
+"de",
+"a",
+"en"
+],
+"en": "That old watch is my grandmother's."
+},
+{
+"s": "Perdona, hoy no estoy ___ bromas.",
+"a": "para",
+"o": [
+"para",
+"en",
+"a",
+"con"
+],
+"en": "Sorry, I am in no mood for jokes today."
+}
+],
+"clitic-redundancy": [
+{
+"s": "A mi hermana ___ regalaron una guitarra.",
+"a": "le",
+"o": [
+"la",
+"le",
+"se",
+"lo"
+],
+"en": "My sister was given a guitar."
+},
+{
+"s": "El informe ya ___ envié esta mañana.",
+"a": "lo",
+"o": [
+"le",
+"la",
+"se",
+"lo"
+],
+"en": "As for the report, I already sent it this morning."
+},
+{
+"s": "Las llaves ___ dejé sobre la mesa.",
+"a": "las",
+"o": [
+"les",
+"las",
+"los",
+"le"
+],
+"en": "The keys, I left them on the table."
+}
+],
+"leismo-recognition": [
+{
+"s": "En parte de España dicen «Le vi ayer»; en América se prefiere «___ vi ayer», hablando de Juan.",
+"a": "Lo",
+"o": [
+"Lo",
+"La",
+"Les",
+"Los"
+],
+"en": "In parts of Spain people say \"Le vi\" for \"I saw him\"; America prefers \"Lo vi\"."
+},
+{
+"s": "Si en una novela española lees «A Pedro le llamé», en América oirás «A Pedro ___ llamé».",
+"a": "lo",
+"o": [
+"lo",
+"la",
+"les",
+"los"
+],
+"en": "\"I called Pedro\": Latin America uses \"lo\" where some Spaniards use \"le\"."
+},
+{
+"s": "En «Le conozco desde niño», dicho de un hombre, «le» funciona como complemento ___.",
+"a": "directo",
+"o": [
+"indirecto",
+"de régimen",
+"circunstancial",
+"directo"
+],
+"en": "In \"I have known him since childhood\", said of a man, \"le\" works as a direct object."
+}
+],
+"ethical-dative": [
+{
+"s": "Por fin se ___ durmió el bebé; ya puedo descansar.",
+"a": "me",
+"o": [
+"yo",
+"mí",
+"me",
+"mi"
+],
+"en": "At last the baby fell asleep on me; now I can rest."
+},
+{
+"s": "A la señora se ___ escapó el perro esta mañana.",
+"a": "le",
+"o": [
+"le",
+"la",
+"lo",
+"les"
+],
+"en": "The lady's dog got away from her this morning."
+},
+{
+"s": "No te me ___ a enfermar justo antes del viaje.",
+"a": "vayas",
+"o": [
+"vayas",
+"vas",
+"irás",
+"ir"
+],
+"en": "Don't you go getting sick on me right before the trip."
+}
+],
+"speech-verbs-reporting": [
+{
+"s": "El testigo ___ que no había visto nada.",
+"a": "aseguró",
+"o": [
+"saludó",
+"preguntó",
+"agradeció",
+"aseguró"
+],
+"en": "The witness stated that he had not seen anything."
+},
+{
+"s": "Después de varias horas, admitió ___ equivocado.",
+"a": "haberse",
+"o": [
+"haberle",
+"haberlo",
+"haberse",
+"haber"
+],
+"en": "After several hours, he admitted he had been wrong."
+},
+{
+"s": "La vecina nos advirtió ___ que el piso estaba mojado.",
+"a": "de",
+"o": [
+"a",
+"de",
+"en",
+"por"
+],
+"en": "The neighbour warned us that the floor was wet."
+}
+],
+"formal-connectors": [
+{
+"s": "Hubo muchas dificultades; ___ obstante, el proyecto salió adelante.",
+"a": "no",
+"o": [
+"nada",
+"ni",
+"no",
+"sin"
+],
+"en": "There were many difficulties; nevertheless, the project went ahead."
+},
+{
+"s": "Las ventas bajaron y, en ___, habrá que reducir gastos.",
+"a": "consecuencia",
+"o": [
+"consiguiente",
+"resultante",
+"efectuado",
+"consecuencia"
+],
+"en": "Sales fell and, as a result, spending will have to be cut."
+},
+{
+"s": "El plan es caro; ___ embargo, resulta necesario.",
+"a": "sin",
+"o": [
+"sin",
+"no",
+"con",
+"en"
+],
+"en": "The plan is expensive; however, it is necessary."
+}
+],
+"hedging-stance": [
+{
+"s": "___ señalar que los datos todavía son provisionales.",
+"a": "Cabe",
+"o": [
+"Quepa",
+"Cabiendo",
+"Caber",
+"Cabe"
+],
+"en": "It should be pointed out that the data are still provisional."
+},
+{
+"s": "___ mi opinión, el plan es viable.",
+"a": "En",
+"o": [
+"En",
+"A",
+"Con",
+"De"
+],
+"en": "In my opinion, the plan is workable."
+},
+{
+"s": "Es posible que la medida ___ efectos no deseados.",
+"a": "tenga",
+"o": [
+"tiene",
+"tendrá",
+"tener",
+"tenga"
+],
+"en": "It is possible that the measure has unwanted effects."
+}
+],
+"formal-letter-register": [
+{
+"s": "___ señora Ramírez: Le escribo para solicitar información.",
+"a": "Estimada",
+"o": [
+"Oye,",
+"Estimada",
+"Queridita",
+"Qué onda,"
+],
+"en": "Dear Mrs Ramírez: I am writing to request information."
+},
+{
+"s": "Quedo atento a ___ respuesta, señor director.",
+"a": "su",
+"o": [
+"usted",
+"su",
+"ti",
+"le"
+],
+"en": "I look forward to your reply, Director."
+},
+{
+"s": "Le agradecería que me ___ los requisitos.",
+"a": "enviara",
+"o": [
+"enviara",
+"envías",
+"enviarás",
+"envía tú"
+],
+"en": "I would be grateful if you would send me the requirements."
+}
+],
+"cleft-sentences": [
+{
+"s": "Es en esta ciudad ___ nací yo.",
+"a": "donde",
+"o": [
+"cuando",
+"donde",
+"quien",
+"cual"
+],
+"en": "It is in this city that I was born."
+},
+{
+"s": "Fue mi tía ___ me enseñó a cocinar.",
+"a": "quien",
+"o": [
+"quien",
+"donde",
+"cuando",
+"cuyo"
+],
+"en": "It was my aunt who taught me to cook."
+},
+{
+"s": "Lo que más me gusta ___ viajar en tren.",
+"a": "es",
+"o": [
+"está",
+"hay",
+"es",
+"son de"
+],
+"en": "What I like most is travelling by train."
+}
+],
+"punctuation-spanish": [
+{
+"s": "___Qué sorpresa tan bonita!",
+"a": "¡",
+"o": [
+"!",
+"¿",
+"¡",
+"«"
+],
+"en": "What a lovely surprise!"
+},
+{
+"s": "Si no te molesta, ___puedes abrir la ventana?",
+"a": "¿",
+"o": [
+"?",
+"¿",
+"¡",
+":"
+],
+"en": "If you do not mind, can you open the window?"
+},
+{
+"s": "Mi padre siempre dice lo mismo___ «Paciencia».",
+"a": ":",
+"o": [
+";",
+"¿",
+":",
+"¡"
+],
+"en": "My father always says the same thing: \"Patience\"."
+}
+],
+"absolute-superlative": [
+{
+"s": "El postre estaba ___; repetí dos veces.",
+"a": "riquísimo",
+"o": [
+"muy riquísimo",
+"ricoísimo",
+"riquísimo",
+"más riquísimo"
+],
+"en": "The dessert was delicious; I had seconds twice."
+},
+{
+"s": "El examen fue ___; terminé en diez minutos.",
+"a": "facilísimo",
+"o": [
+"facilísima",
+"facilísimo",
+"muy facilísimo",
+"facilimente"
+],
+"en": "The exam was very easy; I finished in ten minutes."
+},
+{
+"s": "Después de la carrera quedamos ___.",
+"a": "cansadísimos",
+"o": [
+"cansadoísimos",
+"tan cansadísimos",
+"cansísimos",
+"cansadísimos"
+],
+"en": "After the race we were exhausted."
+}
+],
+"discourse-adverbs": [
+{
+"s": "—Usted pidió la factura, ¿verdad? —___, eso fue lo que pedí.",
+"a": "Efectivamente",
+"o": [
+"Apenas",
+"Efectivamente",
+"Tampoco",
+"Jamás"
+],
+"en": "\"You asked for the invoice, didn't you?\" \"Indeed, that is what I asked for.\""
+},
+{
+"s": "El vuelo se canceló; ___, nadie se hizo responsable.",
+"a": "lamentablemente",
+"o": [
+"lamentablemente",
+"lamentable",
+"lamentando",
+"lamentar"
+],
+"en": "The flight was cancelled; unfortunately, nobody took responsibility."
+},
+{
+"s": "Parece un detalle menor, pero, ___ hablando, es decisivo.",
+"a": "técnicamente",
+"o": [
+"técnica",
+"técnico",
+"técnicamente",
+"técnicas"
+],
+"en": "It seems a minor detail but, technically speaking, it is decisive."
+}
+],
+"comparatives-proportional": [
+{
+"s": "Cuanto más estudio, ___ aprendo.",
+"a": "más",
+"o": [
+"más",
+"muy",
+"tanta",
+"tan"
+],
+"en": "The more I study, the more I learn."
+},
+{
+"s": "El viaje fue más largo ___ lo que esperábamos.",
+"a": "de",
+"o": [
+"de",
+"que",
+"a",
+"como"
+],
+"en": "The trip was longer than we expected."
+},
+{
+"s": "Cuanto ___ duermo, peor me concentro.",
+"a": "menos",
+"o": [
+"menos",
+"poco",
+"menor",
+"apenas"
+],
+"en": "The less I sleep, the worse I concentrate."
+}
+],
+"subj-fixed-expressions": [
+{
+"s": "Me voy a la cama. —¡Que ___!",
+"a": "descanses",
+"o": [
+"descansas",
+"descansarás",
+"descansar",
+"descanses"
+],
+"en": "\"I am off to bed.\" \"Sleep well!\""
+},
+{
+"s": "¡___ la independencia!",
+"a": "Viva",
+"o": [
+"Vive",
+"Vivir",
+"Viviendo",
+"Viva"
+],
+"en": "Long live independence!"
+},
+{
+"s": "Que yo ___, nadie ha llamado esta tarde.",
+"a": "sepa",
+"o": [
+"sé",
+"sepa",
+"sabré",
+"saber"
+],
+"en": "As far as I know, nobody has called this afternoon."
+}
+],
+"future-subjunctive-recognition": [
+{
+"s": "El refrán «Adonde fueres, haz lo que vieres» significa: adonde ___, haz lo que veas.",
+"a": "vayas",
+"o": [
+"vayas",
+"vas",
+"irás",
+"ibas"
+],
+"en": "\"When in Rome, do as the Romans do\": wherever you go, do as you see."
+},
+{
+"s": "En un contrato, «quien incumpliere» equivale hoy a «quien ___».",
+"a": "incumpla",
+"o": [
+"incumpla",
+"incumplirá",
+"incumpliendo",
+"incumplió"
+],
+"en": "In a contract, an old form for \"whoever fails to comply\" equals today's subjunctive."
+},
+{
+"s": "La forma «hubiere», frecuente en textos legales, viene del verbo ___.",
+"a": "haber",
+"o": [
+"hacer",
+"haber",
+"hablar",
+"hervir"
+],
+"en": "The form \"hubiere\", common in legal texts, comes from \"haber\"."
+}
+],
+"si-concessive": [
+{
+"s": "Si ___ es cierto que mejoró, todavía falta mucho.",
+"a": "bien",
+"o": [
+"que",
+"bien",
+"mal",
+"tan"
+],
+"en": "While it is true that it improved, there is still a long way to go."
+},
+{
+"s": "Aun si ___ falso, yo no cambiaría de opinión.",
+"a": "fuera",
+"o": [
+"es",
+"será",
+"fuera",
+"sería"
+],
+"en": "Even if it were false, I would not change my mind."
+},
+{
+"s": "¡___ si te lo dije ayer!",
+"a": "Pero",
+"o": [
+"Pero",
+"Aunque",
+"Sino",
+"Porque"
+],
+"en": "But I told you yesterday!"
+}
+],
+"imperfect-courtesy": [
+{
+"s": "Disculpe, ___ preguntarle por el horario de visitas.",
+"a": "quería",
+"o": [
+"queriendo",
+"quería",
+"querer",
+"querido"
+],
+"en": "Excuse me, I wanted to ask you about visiting hours."
+},
+{
+"s": "Buenas tardes, ¿qué ___ la señora?",
+"a": "deseaba",
+"o": [
+"deseaba",
+"deseando",
+"deseado",
+"desear"
+],
+"en": "Good afternoon, what can I get you, madam?"
+},
+{
+"s": "En 1969, el ser humano ___ por primera vez en la Luna: así contaba la crónica.",
+"a": "caminaba",
+"o": [
+"camine",
+"caminar",
+"caminando",
+"caminaba"
+],
+"en": "In 1969 humans walked on the Moon for the first time, as the chronicle told it."
+}
+],
+"historic-present": [
+{
+"s": "En 1492, Colón ___ a América.",
+"a": "llega",
+"o": [
+"llegue",
+"llega",
+"llegar",
+"llegando"
+],
+"en": "In 1492 Columbus arrives in America."
+},
+{
+"s": "En 1810 ___ las primeras luchas por la independencia en varios países.",
+"a": "comienzan",
+"o": [
+"comience",
+"comenzando",
+"comenzar",
+"comienzan"
+],
+"en": "In 1810 the first struggles for independence begin in several countries."
+},
+{
+"s": "Ayer estoy tranquilo en la fila y, de repente, un señor se me ___.",
+"a": "adelanta",
+"o": [
+"adelante",
+"adelantar",
+"adelanta",
+"adelantando"
+],
+"en": "So yesterday I am standing calmly in line and suddenly a man cuts in front of me."
+}
+],
+"pret-anterior-recognition": [
+{
+"s": "En «apenas hubo terminado, salió», la forma «hubo terminado» indica una acción ___ a salir.",
+"a": "anterior",
+"o": [
+"anterior",
+"posterior",
+"ajena",
+"contraria"
+],
+"en": "In \"as soon as he had finished, he left\", the form marks an action before leaving."
+},
+{
+"s": "Hoy, en vez de «cuando hubo llegado», se suele decir «cuando ___».",
+"a": "llegó",
+"o": [
+"llegue",
+"llegará",
+"llegó",
+"llegaría"
+],
+"en": "Today, instead of the literary form for \"when he had arrived\", people simply say \"when he arrived\"."
+},
+{
+"s": "En los cuentos antiguos: «Después que ___ cenado, se acostaron».",
+"a": "hubieron",
+"o": [
+"habrán",
+"hubieron",
+"hayan",
+"habiendo"
+],
+"en": "In old tales: \"After they had had supper, they went to bed.\""
+}
+],
+"conditional-rumour": [
+{
+"s": "Según fuentes no confirmadas, el ministro ___ renunciado anoche.",
+"a": "habría",
+"o": [
+"haya",
+"habría",
+"habiendo",
+"haber"
+],
+"en": "According to unconfirmed sources, the minister reportedly resigned last night."
+},
+{
+"s": "La empresa ___ planeando cerrar dos plantas, de acuerdo con un rumor.",
+"a": "estaría",
+"o": [
+"esté",
+"estar",
+"estando",
+"estaría"
+],
+"en": "The company is reportedly planning to close two plants, according to a rumour."
+},
+{
+"s": "Los ladrones habrían ___ por una ventana, según los vecinos.",
+"a": "entrado",
+"o": [
+"entrado",
+"entrando",
+"entrar",
+"entrada"
+],
+"en": "The thieves reportedly got in through a window, according to neighbours."
+}
+],
+"passive-progressive": [
+{
+"s": "El nuevo puente está ___ construido por una empresa local.",
+"a": "siendo",
+"o": [
+"sido",
+"ser",
+"siendo",
+"estar"
+],
+"en": "The new bridge is being built by a local company."
+},
+{
+"s": "Las denuncias están siendo ___ por un juez.",
+"a": "investigadas",
+"o": [
+"investigado",
+"investigando",
+"investigar",
+"investigadas"
+],
+"en": "The complaints are being investigated by a judge."
+},
+{
+"s": "Cuando llegamos, la sala todavía estaba siendo ___.",
+"a": "limpiada",
+"o": [
+"limpiada",
+"limpiado",
+"limpiando",
+"limpiar"
+],
+"en": "When we arrived, the room was still being cleaned."
+}
+],
+"clitics-gerund-infinitive": [
+{
+"s": "Cuando entró mi hermano, yo estaba ___ el regalo a mamá.",
+"a": "envolviéndole",
+"o": [
+"envolviéndolas",
+"envolviéndoles",
+"envolviéndolos",
+"envolviéndole"
+],
+"en": "When my brother came in, I was wrapping the present for Mum."
+},
+{
+"s": "El libro es de Ana; tengo que ___ hoy.",
+"a": "devolvérselo",
+"o": [
+"devolvérlole",
+"devolvérselo",
+"devolverselo",
+"devolverlose"
+],
+"en": "The book is Ana's; I have to give it back to her today."
+},
+{
+"s": "¿La noticia? No quiso ___.",
+"a": "contármela",
+"o": [
+"contarlame",
+"contármela",
+"contármele",
+"contarme ella"
+],
+"en": "The news? He did not want to tell it to me."
+}
+],
+"laismo-loismo-recognition": [
+{
+"s": "En ciertas zonas de España se oye «La di el libro» a María; lo normal es «___ di el libro».",
+"a": "Le",
+"o": [
+"Lo",
+"Les",
+"Las",
+"Le"
+],
+"en": "In parts of Spain you hear a feminine pronoun for \"to her\"; the standard is \"le\"."
+},
+{
+"s": "«Lo pegué una patada al balón» es un caso de loísmo; la forma correcta es «___ pegué una patada».",
+"a": "Le",
+"o": [
+"La",
+"Les",
+"Los",
+"Le"
+],
+"en": "\"I gave the ball a kick\": the standard pronoun is \"le\"."
+},
+{
+"s": "En «La dije la verdad», dicho a una mujer, el primer «la» debería ser un pronombre de complemento ___.",
+"a": "indirecto",
+"o": [
+"directo",
+"indirecto",
+"de régimen",
+"circunstancial"
+],
+"en": "In \"I told her the truth\", the first pronoun should be an indirect object one."
+}
+],
+"voseo-recognition": [
+{
+"s": "Si en Buenos Aires te dicen «vos tenés razón», en México dirían «tú ___ razón».",
+"a": "tienes",
+"o": [
+"tiene",
+"tener",
+"tengas",
+"tienes"
+],
+"en": "\"You are right\" with vos in Buenos Aires is with tú in Mexico."
+},
+{
+"s": "Si te preguntan «¿Vos tenés hambre?», en México dirían «¿Tú ___ hambre?».",
+"a": "tienes",
+"o": [
+"tienes",
+"tiene",
+"tienen",
+"tengas"
+],
+"en": "\"Are you hungry?\" with vos, said with tú."
+},
+{
+"s": "Quien dice «vos podés» con voseo diría con tuteo «tú ___».",
+"a": "puedes",
+"o": [
+"puede",
+"poder",
+"puedas",
+"puedes"
+],
+"en": "\"You can\" with vos, said with tú."
+}
+],
+"dequeismo-awareness": [
+{
+"s": "Pienso ___ deberíamos salir temprano.",
+"a": "que",
+"o": [
+"que",
+"de que",
+"en que",
+"a que"
+],
+"en": "I think we should leave early."
+},
+{
+"s": "No me di cuenta ___ era tan tarde.",
+"a": "de que",
+"o": [
+"que",
+"en que",
+"de que",
+"a que"
+],
+"en": "I did not realise it was so late."
+},
+{
+"s": "Estoy segura ___ todo saldrá bien.",
+"a": "de que",
+"o": [
+"que",
+"en que",
+"de que",
+"a que"
+],
+"en": "I am sure everything will turn out well."
+}
+],
+"subject-position": [
+{
+"s": "A Marta le ___ mucho las novelas policiales.",
+"a": "encantan",
+"o": [
+"encantan",
+"encanta",
+"encanto",
+"encantas"
+],
+"en": "Marta loves detective novels."
+},
+{
+"s": "Primero llegaron ellos; después ___ el director.",
+"a": "llegó",
+"o": [
+"llegaron",
+"llegó",
+"llegamos",
+"llegué"
+],
+"en": "They arrived first; then the director arrived."
+},
+{
+"s": "No te preocupes, pago ___.",
+"a": "yo",
+"o": [
+"mí",
+"yo",
+"me",
+"conmigo"
+],
+"en": "Don't worry, I'll pay."
+}
+],
+"advanced-discourse-markers": [
+{
+"s": "El plan suena bien. ___ bien, ¿quién lo va a pagar?",
+"a": "Ahora",
+"o": [
+"Ahora",
+"Más",
+"Antes de",
+"Si no"
+],
+"en": "The plan sounds good. Now then, who is going to pay for it?"
+},
+{
+"s": "Cerraron la fábrica; ___ así las cosas, muchos buscaron empleo en otra ciudad.",
+"a": "estando",
+"o": [
+"estado",
+"estar",
+"estando",
+"están"
+],
+"en": "The factory closed; things being so, many looked for work in another city."
+},
+{
+"s": "No voy a ir; es ___, ni siquiera me invitaron.",
+"a": "más",
+"o": [
+"más",
+"mucho",
+"tanto",
+"muy"
+],
+"en": "I am not going; what's more, I was not even invited."
+}
+],
+"irony-understatement": [
+{
+"s": "¿Tu primer pastel? Pues no está nada ___.",
+"a": "mal",
+"o": [
+"mal",
+"peor",
+"pésimo",
+"malamente"
+],
+"en": "Your first cake? Well, that's not bad at all."
+},
+{
+"s": "Llevamos tres horas esperando. ¡Qué ___ tan rápido, eh!",
+"a": "servicio",
+"o": [
+"lento",
+"tarde",
+"demora",
+"servicio"
+],
+"en": "We have been waiting three hours. What fast service, huh!"
+},
+{
+"s": "Se gastó todo el sueldo en un día: muy inteligente, lo que se ___ inteligente.",
+"a": "dice",
+"o": [
+"dice",
+"dicen",
+"diga",
+"diciendo"
+],
+"en": "He spent his whole salary in a day: very clever, truly clever."
+}
+],
+"proverbs-idioms": [
+{
+"s": "A caballo regalado no se le miran los ___.",
+"a": "dientes",
+"o": [
+"ojos",
+"pies",
+"oídos",
+"dientes"
+],
+"en": "Don't look a gift horse in the mouth."
+},
+{
+"s": "Más vale tarde que ___.",
+"a": "nunca",
+"o": [
+"nada",
+"nunca",
+"nadie",
+"siempre"
+],
+"en": "Better late than never."
+},
+{
+"s": "En boca cerrada no entran ___.",
+"a": "moscas",
+"o": [
+"moscas",
+"abejas",
+"hormigas",
+"arañas"
+],
+"en": "Silence is golden (no flies enter a closed mouth)."
+}
+],
+"regional-lexical-variation": [
+{
+"s": "En México muchos llaman ___ al autobús urbano.",
+"a": "camión",
+"o": [
+"colectivo",
+"guagua",
+"camión",
+"bondi"
+],
+"en": "In Mexico many people call a city bus a \"camión\"."
+},
+{
+"s": "En Cuba y Puerto Rico, tomar la ___ significa tomar el autobús.",
+"a": "guagua",
+"o": [
+"colectivo",
+"combi",
+"buseta",
+"guagua"
+],
+"en": "In Cuba and Puerto Rico, catching the \"guagua\" means catching the bus."
+},
+{
+"s": "En Argentina, para ir al centro, mucha gente toma el ___.",
+"a": "colectivo",
+"o": [
+"camión",
+"pesero",
+"camioneta",
+"colectivo"
+],
+"en": "In Argentina many people take the \"colectivo\" downtown."
+}
+],
+"politeness-pragmatics": [
+{
+"s": "¿Le importaría que ___ la ventana?",
+"a": "cerrara",
+"o": [
+"cierro",
+"cerrara",
+"cerraré",
+"cerrar"
+],
+"en": "Would you mind if I closed the window?"
+},
+{
+"s": "No sé si ___ pedirle que baje un poco la música.",
+"a": "podría",
+"o": [
+"pudiera haber",
+"pudiendo",
+"podría",
+"poder"
+],
+"en": "I wonder if I could ask you to turn the music down a little."
+},
+{
+"s": "¿Sería tan amable de ___ su nombre?",
+"a": "repetirme",
+"o": [
+"me repita",
+"repitiéndome",
+"repetirme",
+"repítame"
+],
+"en": "Would you be so kind as to repeat your name for me?"
+}
+],
+"pseudo-cleft": [
+{
+"s": "Lo que quiero es que me ___.",
+"a": "escuches",
+"o": [
+"escuchas",
+"escucharás",
+"escuches",
+"escuchar"
+],
+"en": "What I want is for you to listen to me."
+},
+{
+"s": "Lo que más me sorprendió ___ su paciencia.",
+"a": "fue",
+"o": [
+"fue",
+"fueron",
+"estuvo",
+"hubo"
+],
+"en": "What surprised me most was his patience."
+},
+{
+"s": "Fue Ana quien ___ anoche.",
+"a": "llamó",
+"o": [
+"llamé",
+"llamaste",
+"llamó",
+"llamamos"
+],
+"en": "It was Ana who called last night."
+}
+],
+"clitic-doubling-a": [
+{
+"s": "A Juan ___ conocí en Quito hace años.",
+"a": "lo",
+"o": [
+"se",
+"lo",
+"la",
+"les"
+],
+"en": "Juan, I met him in Quito years ago."
+},
+{
+"s": "A mis vecinas ___ invité a cenar el sábado.",
+"a": "las",
+"o": [
+"les",
+"las",
+"los",
+"se"
+],
+"en": "My neighbours (women), I invited them to dinner on Saturday."
+},
+{
+"s": "A nosotros nadie ___ avisó del cambio.",
+"a": "nos",
+"o": [
+"les",
+"los",
+"se",
+"nos"
+],
+"en": "Nobody told us about the change."
+}
+],
+"lexical-periphrases": [
+{
+"s": "El niño estuvo a punto ___ caerse de la silla.",
+"a": "de",
+"o": [
+"a",
+"de",
+"en",
+"por"
+],
+"en": "The boy almost fell off the chair."
+},
+{
+"s": "Desde marzo anda ___ trabajo.",
+"a": "buscando",
+"o": [
+"buscar",
+"buscado",
+"buscando",
+"busca"
+],
+"en": "He has been going around looking for work since March."
+},
+{
+"s": "Con la práctica, poco a poco vas ___ confianza.",
+"a": "ganando",
+"o": [
+"ganado",
+"ganar",
+"gana",
+"ganando"
+],
+"en": "With practice you gradually gain confidence."
+}
+],
+"ser-estar-abstract": [
+{
+"s": "Que haya protestas después de esa decisión es de ___.",
+"a": "esperar",
+"o": [
+"esperar",
+"esperando",
+"esperado",
+"espera"
+],
+"en": "That there are protests after that decision is to be expected."
+},
+{
+"s": "La cena todavía está por ___; ¿me ayudas?",
+"a": "hacer",
+"o": [
+"hacer",
+"haciendo",
+"hecho",
+"hecha"
+],
+"en": "Dinner is still to be made; will you help me?"
+},
+{
+"s": "El problema ___ en que nadie quiere pagar.",
+"a": "está",
+"o": [
+"está",
+"es",
+"hay",
+"tiene"
+],
+"en": "The problem lies in the fact that nobody wants to pay."
+}
+],
+"haber-pronoun-impersonal": [
+{
+"s": "¿Problemas? ___ hubo siempre, no te voy a mentir.",
+"a": "Los",
+"o": [
+"Los",
+"Les",
+"Ellos",
+"Se"
+],
+"en": "Problems? There were always some, I will not lie to you."
+},
+{
+"s": "El tren no salió y ___ que esperar tres horas.",
+"a": "hubo",
+"o": [
+"hubieron",
+"estuvo",
+"habían",
+"hubo"
+],
+"en": "The train did not leave and people had to wait three hours."
+},
+{
+"s": "¿Hay entradas? —Sí, todavía ___ hay.",
+"a": "las",
+"o": [
+"las",
+"les",
+"ellas",
+"se"
+],
+"en": "\"Are there tickets?\" \"Yes, there still are.\""
+}
+],
+"gerund-two-values": [
+{
+"s": "Al salir del cine, vi a mi profesor ___ por la plaza.",
+"a": "caminando",
+"o": [
+"caminado",
+"caminando",
+"caminó",
+"camina de"
+],
+"en": "Leaving the cinema, I saw my teacher walking across the square."
+},
+{
+"s": "___ la tarde, regresamos al hotel.",
+"a": "Cayendo",
+"o": [
+"Caído de",
+"Cayendo",
+"Caer",
+"Cae"
+],
+"en": "As evening fell, we returned to the hotel."
+},
+{
+"s": "La encontraron ___ en el sofá con el libro en las manos.",
+"a": "durmiendo",
+"o": [
+"durmió",
+"dormir",
+"duerme",
+"durmiendo"
+],
+"en": "They found her sleeping on the sofa with the book in her hands."
+}
+],
+"appreciative-suffixes": [
+{
+"s": "Alquilamos un ___ sucio y oscuro, sin ventanas.",
+"a": "cuartucho",
+"o": [
+"cuartel",
+"cuarteto",
+"cuartucho",
+"cuarterón"
+],
+"en": "We rented a dirty, dark, wretched little room with no windows."
+},
+{
+"s": "La ___ es pequeña pero muy acogedora.",
+"a": "casita",
+"o": [
+"casucha",
+"casona",
+"caserío",
+"casita"
+],
+"en": "The little house is small but very cosy."
+},
+{
+"s": "El perro de al lado es un ___ enorme y bonachón.",
+"a": "grandote",
+"o": [
+"grandecito",
+"grandote",
+"grandillo",
+"grandín"
+],
+"en": "The dog next door is a huge, good-natured big fellow."
+}
+],
+"learned-word-formation": [
+{
+"s": "Algo que no se puede medir es ___.",
+"a": "inconmensurable",
+"o": [
+"desmedidor",
+"amedible",
+"inconmensurable",
+"contramedido"
+],
+"en": "Something that cannot be measured is incommensurable."
+},
+{
+"s": "El miedo a los espacios cerrados se llama ___.",
+"a": "claustrofobia",
+"o": [
+"claustrofilia",
+"claustrología",
+"claustrofobia",
+"claustrografía"
+],
+"en": "Fear of enclosed spaces is called claustrophobia."
+},
+{
+"s": "Quien habla muchas lenguas es ___.",
+"a": "políglota",
+"o": [
+"monolingüe",
+"polígrafo",
+"políglota",
+"polígono"
+],
+"en": "Someone who speaks many languages is a polyglot."
+}
+],
+"collocations": [
+{
+"s": "El jefe ___ en cuenta mis sugerencias.",
+"a": "tomó",
+"o": [
+"hizo",
+"puso",
+"dio",
+"tomó"
+],
+"en": "The boss took my suggestions into account."
+},
+{
+"s": "Por favor, ___ caso a lo que te dice el médico.",
+"a": "haz",
+"o": [
+"toma",
+"ten",
+"haz",
+"pon"
+],
+"en": "Please pay attention to what the doctor tells you."
+},
+{
+"s": "Antes de decidir, quiero ___ una pregunta.",
+"a": "hacer",
+"o": [
+"hacer",
+"dar",
+"decir",
+"tomar"
+],
+"en": "Before deciding, I want to ask a question."
+}
+],
+"participle-absolute-formal": [
+{
+"s": "Una vez ___ los documentos, puede retirarse.",
+"a": "firmados",
+"o": [
+"firmado",
+"firmadas",
+"firmados",
+"firmar"
+],
+"en": "Once the documents have been signed, you may leave."
+},
+{
+"s": "Una vez ___ la reunión, se levantó el acta.",
+"a": "terminada",
+"o": [
+"terminado",
+"terminada",
+"terminados",
+"terminando"
+],
+"en": "Once the meeting was over, the minutes were drawn up."
+},
+{
+"s": "___ las pruebas, el juez dictó sentencia.",
+"a": "Examinadas",
+"o": [
+"Examinado",
+"Examinadas",
+"Examinada",
+"Examinando"
+],
+"en": "The evidence having been examined, the judge passed sentence."
+}
+],
+"apposition-parenthetical": [
+{
+"s": "Mi mejor amigo___ un gran cocinero, preparó la cena.",
+"a": ",",
+"o": [
+";",
+":",
+".",
+","
+],
+"en": "My best friend, a great cook, made dinner."
+},
+{
+"s": "Bogotá, ___ de Colombia, está a gran altura.",
+"a": "capital",
+"o": [
+"capitales",
+"capitalino",
+"es capital",
+"capital"
+],
+"en": "Bogotá, capital of Colombia, lies at high altitude."
+},
+{
+"s": "El resultado, por ___, no sorprendió a nadie.",
+"a": "cierto",
+"o": [
+"seguro",
+"cierto",
+"verdad",
+"claro"
+],
+"en": "The result, by the way, surprised nobody."
+}
+],
+"roman-numerals-large-figures": [
+{
+"s": "El año 2000 fue el último del siglo ___.",
+"a": "XX",
+"o": [
+"XIX",
+"XXI",
+"XX",
+"XVIII"
+],
+"en": "The year 2000 was the last year of the 20th century."
+},
+{
+"s": "El país tiene tres ___ de habitantes.",
+"a": "millones",
+"o": [
+"millones",
+"millón",
+"miles de millón",
+"millonésimos"
+],
+"en": "The country has three million inhabitants."
+},
+{
+"s": "En español, «mil millones» equivale en cifras a ___.",
+"a": "1 000 000 000",
+"o": [
+"1 000 000",
+"100 000 000",
+"1 000 000 000",
+"1 000 000 000 000"
+],
+"en": "A thousand million is a one followed by nine zeros."
 }
 ]
 }
