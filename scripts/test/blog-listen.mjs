@@ -10,6 +10,12 @@ import { SR } from '../word-audio/kokoro.mjs';
 import { execFileSync } from 'node:child_process';
 // plan.mjs nạp render.mjs: tham số của plan (hàng đợi "vi", "en,vi") không được làm sập lúc nạp
 for (const a of ['vi', 'en,vi']) execFileSync(process.execPath, ['--input-type=module', '-e', "await import('./scripts/blog-listen/render.mjs')", '--', a], { stdio: 'pipe' });
+import { CANDIDATE, voiceOf, CPS } from '../blog-listen/lib.mjs';
+// ứng viên: có engine + tên giọng nhưng KHÔNG vào hàng đợi tự động (nút vẫn "Sắp có") tới khi nghe đạt
+for (const l of Object.keys(CANDIDATE)) { assert.ok(!VOICE[l], `${l}: đã duyệt thì bỏ khỏi CANDIDATE`); assert.equal(voiceOf(l), 'F1'); assert.equal(ENGINE[l], 'supertonic'); }
+assert.ok(!voiceOf('zh') && !voiceOf('th'));
+assert.deepEqual(CPS.default, [7, 25]);
+assert.equal(sentences('これは文です。次の文です！').length, 2); assert.equal(sentences('यह वाक्य है। दूसरा वाक्य।').length, 2);
 import { problems, parseMeasure } from '../blog-listen/qc.mjs';
 import { stale } from '../blog-listen/prune.mjs';
 

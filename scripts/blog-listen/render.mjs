@@ -8,13 +8,12 @@
 import { measure, problems } from './qc.mjs';
 import fs from 'node:fs'; import path from 'node:path'; import { execFileSync } from 'node:child_process'; import { createRequire } from 'node:module'; import { fileURLToPath } from 'node:url';
 import { JSDOM } from 'jsdom';
-import { PILOT, VOICE, ENGINE, SEL, norm, key, sentences, textHash, audioUrl, jsonPath, release, releaseOfSrc } from './lib.mjs';
+import { PILOT, VOICE, voiceOf, ENGINE, SEL, norm, key, sentences, textHash, audioUrl, jsonPath, release, releaseOfSrc, CPS } from './lib.mjs';
 import { loadKokoro, writeWav, SR } from '../word-audio/kokoro.mjs'; import { isMain } from '../lib/is-main.mjs';
 
 const args = process.argv.slice(2);
 const opt = (name, d) => { const i = args.indexOf(name); return i >= 0 ? args.splice(i, 2)[1] : d; };
 const OUTA = opt('--out', '.listen-out'), REL = opt('--release', ''), BUDGET_MIN = +(process.env.LISTEN_BUDGET_MIN || 0);
-const CPS = [7, 25]; // ký tự/giây hợp lý của bản đọc; ngoài khoảng = nuốt chữ / lặp / lặng dài → không phát hành
 const LANG = args[0] || 'en', SLUGS = (args[1] || (PILOT[LANG] || []).join(',')).split(',').filter(Boolean), DIST = process.env.BLOG_OUT || 'dist';
 const SENT_GAP = 0.22, BLOCK_GAP = 0.45, FADE_IN = 0.008, FADE_OUT = 0.012, THR_DB = -45;
 const BACKOFF = [2, 5, 15]; // giây – lỗi sinh tiếng tạm thời (bộ nhớ ONNX…) thử lại, hết lượt thì bài đó lỗi, bài khác vẫn làm
@@ -45,16 +44,16 @@ async function say(k, text, voice) {
 }
 /** Mọi câu của một bài → PCM 24 kHz. Kokoro chạy trong tiến trình; VieNeu qua python (một lần nạp mô hình mỗi bài). */
 async function synth(state, texts) {
-  if (ENGINE[LANG] === 'vieneu') {
+  if (ENGINE[LANG] !== 'kokoro') { // engine python: vieneu | supertonic
     const dir = fs.mkdtempSync(path.join(OUTA, 'say-'));
     try {
       const list = path.join(dir, 'in.json'); fs.writeFileSync(list, JSON.stringify(texts));
-      execFileSync('python3', [fileURLToPath(new URL('./vieneu_say.py', import.meta.url)), list, dir, VOICE[LANG]], { stdio: 'inherit' });
+      execFileSync('python3', [fileURLToPath(new URL(`./${ENGINE[LANG]}_say.py`, import.meta.url)), list, dir, voiceOf(LANG), LANG], { stdio: 'inherit' });
       return texts.map((_, i) => { const raw = execFileSync('ffmpeg', ['-v', 'error', '-i', path.join(dir, `${i}.wav`), '-ar', String(SR), '-ac', '1', '-f', 'f32le', '-'], { maxBuffer: 1 << 28 }); return new Float32Array(new Uint8Array(raw).buffer); });
     } finally { fs.rmSync(dir, { recursive: true, force: true }); }
   }
   state.k = state.k || await loadKokoro(state.require);
-  const out = []; for (const t of texts) out.push(await say(state.k, t, VOICE[LANG]));
+  const out = []; for (const t of texts) out.push(await say(state.k, t, voiceOf(LANG)));
   return out;
 }
 const aacEnc = () => { try { return /libfdk_aac/.test(execFileSync('ffmpeg', ['-hide_banner', '-encoders'], { encoding: 'utf8' })) ? ['-c:a', 'libfdk_aac', '-profile:a', 'aac_he'] : ['-c:a', 'aac']; } catch (e) { return ['-c:a', 'aac']; } };
@@ -102,12 +101,13 @@ async function main() {
       fs.rmSync(wav);
       const dur = +execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'default=nw=1:nk=1', m4a], { encoding: 'utf8' }).trim();
       const cps = blocks.reduce((s, b) => s + b.text.length, 0) / dur;
-      if (!(cps >= CPS[0] && cps <= CPS[1])) throw new Error(`nhịp đọc bất thường ${cps.toFixed(1)} ký tự/s (cần ${CPS.join('–')})`);
+      const range = CPS[LANG] || CPS.default;
+      if (!(cps >= range[0] && cps <= range[1])) throw new Error(`nhịp đọc bất thường ${cps.toFixed(1)} ký tự/s (cần ${range.join('–')})`);
       const bad = problems({ ...measure(m4a), dur, expect: n / SR, meta, sentences: texts.length });
       if (bad.length) { fs.rmSync(m4a); throw new Error(`QC trượt: ${bad.join('; ')}`); }
       const rel = releaseOfSrc(old.src) || REL || release(LANG);
       if (REL) { await upload(m4a, rel); }
-      const doc = { v: 1, h, lang: LANG, voice: `${ENGINE[LANG]}:${VOICE[LANG]}`, codec: enc.includes('aac_he') ? 'he-aac' : 'aac-lc', dur: Math.round(dur * 100) / 100, src: audioUrl(LANG, slug, rel), b: meta };
+      const doc = { v: 1, h, lang: LANG, voice: `${ENGINE[LANG]}:${voiceOf(LANG)}`, codec: enc.includes('aac_he') ? 'he-aac' : 'aac-lc', dur: Math.round(dur * 100) / 100, src: audioUrl(LANG, slug, rel), b: meta };
       fs.mkdirSync(path.dirname(jf), { recursive: true }); fs.writeFileSync(jf, JSON.stringify(doc) + '\n');
       done.push(`${slug} ${Math.round(dur)} s, ${blocks.length} khối, ${(fs.statSync(m4a).size / 1024).toFixed(0)} KB, dựng ${Math.round((Date.now() - t0) / 1000)} s`);
       if (REL) fs.rmSync(m4a);
