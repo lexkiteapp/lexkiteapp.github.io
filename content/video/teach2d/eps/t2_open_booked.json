@@ -18,11 +18,11 @@
   {
    "id": "p",
    "text": "Sorry, we're fully booked.",
-   "pause": 0.42
+   "pause": 2.2
   },
   {
    "id": "m",
-   "text": "We have no rooms left.",
+   "text": "We have no rooms left tonight.",
    "pause": 0.42
   },
   {
@@ -53,7 +53,7 @@
   "ipa": "/ˈfʊli ˈbʊkt/",
   "define": "having no places, rooms or tables left",
   "reg": "polite",
-  "mean": "We have no rooms left.",
+  "mean": "We have no rooms left tonight.",
   "when": "No room at the hotel tonight?",
   "swap": {
    "text": "We have no vacancies.",
@@ -85,9 +85,9 @@
   "item": 0
  },
  "est": {
-  "words": 32,
-  "seconds": 18.7,
-  "wpm": 103
+  "words": 33,
+  "seconds": 20.9,
+  "wpm": 95
  },
  "publish": {
   "title": "No room at the hotel tonight?",
@@ -100,7 +100,7 @@
    "#englishteacher"
   ],
   "link": "https://lexkite.com/app/#/phrases",
-  "script_words": 23,
+  "script_words": 24,
   "platforms": {
    "youtube": {
     "title": "No room at the hotel tonight?",

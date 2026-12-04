@@ -351,7 +351,9 @@ def react(p):   # Say it like a native (content/say-native/series.json, docs/SAY
         L('q', f"Quick quiz! {q['ask']}", 2.6, quiz=True),
         L('a', ans),
         L('c', 'Save this. Free on lexkite.com.')]
-    if short: lines = [l for l in lines if l['id'] not in ('r', 's')]
+    if short:
+        lines = [l for l in lines if l['id'] not in ('r', 's')]
+        lines[1]['pause'] = 2.2   # silent turn to say it back; real clips run ~3 s under the estimate and QC wants >= 18 s (run 47252385229: 17.4 s)
     assert not (short and dn), ('short react has no swap/dont card', it['key'])
     if dn:   # the don't line is shown, never voiced; a rude one is masked and never in the quiz
         bad = dn['text'].lower().rstrip('!.?')
