@@ -15,7 +15,7 @@ import { retry5xx } from '../lib/retry5xx.mjs';
 import { workflowMatches, readsAny, skipsOnPr } from './gate-relevance.mjs';
 import { dispatchOnce } from './dispatch-once.mjs';
 import { CONTEXT as RECHECK_CONTEXT, recheckVerdict } from './cheap.mjs';
-import { retestPlan, verdict as retestVerdict, tagOf, CONTEXT as RETEST_CONTEXT, WORKFLOW as RETEST_WORKFLOW } from './gate-retest.mjs';
+import { retestPlan, verdict as retestVerdict, tagOf, stillValid, mainTagOf, CONTEXT as RETEST_CONTEXT, WORKFLOW as RETEST_WORKFLOW } from './gate-retest.mjs';
 
 export const CONTEXT = 'required-gate';            // tên commit status (thứ ruleset sẽ yêu cầu)
 export const SELF_JOB = 'required-gate-eval';      // tên job của chính workflow này – không tự chờ mình (bộ canh chạy trên main nên không bám head PR)
@@ -273,12 +273,14 @@ export function api(token, repo, fetchImpl = globalThis.fetch) {
     // gate-retest (docs/CI-RUNNERS.md): drift toàn là test trong suite → chạy THẬT các test đó (bản main) trên đầu PR bằng workflow nhẹ thay vì bắt gộp main (~100 job). Trả { clear } | { wait, note } | {} (= cách cũ).
     // Mọi bất định (không phải PR cùng repo, lỗi API, dispatch lỗi, kết quả đỏ/lỗi thời) → {} = đòi gộp main như cũ; không bao giờ mở cổng khi chưa có kết quả ĐẠT cho đúng sha main hiện tại.
     retest: async (sha, drift) => {
+      // main đổi sha liên tục (commit sổ của bot): dùng lại kết quả khi phần main đổi thêm không liên quan. Lỗi/quá 300 tệp/không phải tổ tiên → chạy lại.
+      const carried = async (from, to, d) => { if (!from || from === tagOf(to)) return false; try { const c = await call(`/compare/${from}...${to}`); if (!c || c.status !== 'ahead' || !Array.isArray(c.files) || c.files.length >= 300) return false; return stillValid(c.files.flatMap(f => [f.filename, f.previous_filename].filter(Boolean)), d); } catch { return false; } };
       const suite = await call('/contents/scripts/test/suite.txt?ref=main'); if (!suite || suite.encoding !== 'base64') return {};
       let prFiles = null;
       if (drift.includes(SUITE)) { const c = await call(`/compare/main...${sha}?per_page=100`); if (c && !(c.files && c.files.length >= 100)) prFiles = (c.files || []).map(x => x.filename); }   // suite.txt trong drift: cần biết PR đụng test nào
       const plan = retestPlan(drift, Buffer.from(suite.content, 'base64').toString('utf8'), prFiles); if (!plan.ok) return {};
       const prs = await call(`/commits/${sha}/pulls`); if (!(prs || []).some(p => p.head && p.head.sha === sha && p.head.repo && p.head.repo.full_name === repo)) return {};   // chỉ PR cùng repo
-      const main = (await call('/branches/main')).commit.sha, st = ((await call(`/commits/${sha}/status?per_page=100`)).statuses || []).find(x => x.context === RETEST_CONTEXT), v = retestVerdict(st, main);
+      const main = (await call('/branches/main')).commit.sha, st = ((await call(`/commits/${sha}/status?per_page=100`)).statuses || []).find(x => x.context === RETEST_CONTEXT), v = retestVerdict(st, main, await carried(mainTagOf(st), main, drift));
       if (v === 'clear') return { clear: true };
       const note = `Chạy lại ${plan.cmds.length} test cổng đổi trên head PR (gate-retest, main@${tagOf(main)}) thay cho gộp main`;
       if (v === 'wait') return { wait: true, note };
