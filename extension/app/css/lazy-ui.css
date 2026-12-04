@@ -378,3 +378,5 @@ html.native .v2 .w-head { padding-top: env(safe-area-inset-top, 0px); height: au
 @media (pointer: coarse) {
   .streak-freeze-badge { min-height: var(--tap) !important; }
 }
+.example-box { background: var(--surface-2); border-left: 4px solid var(--accent); padding: var(--sp-3) var(--sp-4); border-radius: 0 var(--r-sm) var(--r-sm) 0; }
+[dir="rtl"] .example-box, [dir="rtl"] .md-prompt { border-left: 0; border-right: 4px solid var(--accent); border-radius: var(--r-sm) 0 0 var(--r-sm); }
