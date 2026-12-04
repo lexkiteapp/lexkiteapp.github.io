@@ -2,25 +2,25 @@
 
 Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipeline/score.budget.json` · kế hoạch `docs/CONTENT-WORLD-PLAN.md` §3.5. Điểm = độ phủ so với chuẩn × tỉ lệ qua cổng.
 
-**Tổng: 87.7 / 100**
+**Tổng: 87.8 / 100**
 
 | Mảng | Điểm | Sàn | Độ phủ | Qua cổng | Lỗi |
 |---|---|---|---|---|---|
-| Kho từ | **66.6** | 66.6 | 66.6% | 100% | 0 |
+| Kho từ | **67.2** | 67.2 | 67.2% | 100% | 0 |
 | Ngữ pháp | **80.9** | 80.9 | 80.9% | 100% | 0 |
 | Giao tiếp | **89.7** | 89.7 | 89.7% | 100% | 0 |
 | 4 kỹ năng | **99.8** | 99.8 | 99.8% | 100% | 0 |
 | Đề thi | **95.3** | 95.3 | 95.3% | 100% | 0 |
 | Chất lượng đề | **96.6** | 96.6 | 96.6% | 100% | 0 |
 | Khung Can-do | **82.9** | 82.9 | 82.9% | 100% | 0 |
-| Dễ học – dễ nhớ | **94** | 94 | 94% | 100% | 0 |
+| Dễ học – dễ nhớ | **94.2** | 94.2 | 94.2% | 100% | 0 |
 | i18n | **83.2** | 83.2 | 83.2% | 100% | 0 |
 | Đích es | **100** | 100 | 100% | 100% | 0 |
 | Đích fr | **100** | 100 | 100% | 100% | 0 |
 | Đích ja | **100** | 100 | 100% | 100% | 0 |
-| Đích ko | **89.8** | 89.8 | 89.8% | 100% | 0 |
+| Đích ko | **94.6** | 94.6 | 94.6% | 100% | 0 |
 | Đích pt | **100** | 100 | 100% | 100% | 0 |
-| Ngôn ngữ đích | **98** | 98 | 0% | 100% | 0 |
+| Ngôn ngữ đích | **98.9** | 98.9 | 0% | 100% | 0 |
 
 ## Kho từ
 
@@ -31,7 +31,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 | collocation | 10630 / 20000 | 53% | 12 |
 | đồng nghĩa | 8417 / 20000 | 42% | 8 |
 | IPA Mỹ | 10666 / 20000 | 53% | 5 |
-| ảnh theo nghĩa | 8629 / 20000 | 43% | 15 |
+| ảnh theo nghĩa | 9490 / 20000 | 47% | 15 |
 | C2 | 1351 / 1000 | 100% | 10 |
 | A1 | 872 / 1000 | 87% | 5 |
 
@@ -124,7 +124,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 |---|---|---|---|
 | Ngữ pháp | 97.4 / 100 | 97% | 25 |
 | Bài lộ trình | 100 / 100 | 100% | 25 |
-| Bộ từ | 82.5 / 100 | 83% | 25 |
+| Bộ từ | 83.3 / 100 | 83% | 25 |
 | Kỹ năng | 96.2 / 100 | 96% | 25 |
 
 ## i18n
@@ -166,7 +166,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 |---|---|---|---|
 | từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4) (chưa làm) | 3649 / 3000 | 100% | 30 |
 | điểm ngữ pháp A1–B2 (chưa làm) | 263 / 165 | 100% | 10 |
-| câu điền từ (3/điểm) (chưa làm) | 906 / 495 | 100% | 15 |
+| câu điền từ (3/điểm) (chưa làm) | 1812 / 495 | 100% | 15 |
 | mục Can-do (15 ngôn ngữ) (chưa làm) | 187 / 150 | 100% | 10 |
 | cuộc gọi AI A1→B2+ (chưa làm) | 24 / 24 | 100% | 10 |
 | chủ đề phát âm (chưa làm) | 8 / 8 | 100% | 5 |
@@ -176,7 +176,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 
 | Thành phần | Có / chuẩn | % | Trọng số |
 |---|---|---|---|
-| từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4) (chưa làm) | 2100 / 3000 | 70% | 30 |
+| từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4) (chưa làm) | 2529 / 3000 | 84% | 30 |
 | điểm ngữ pháp A1–B2 (chưa làm) | 170 / 165 | 100% | 10 |
 | câu điền từ (3/điểm) (chưa làm) | 510 / 495 | 100% | 15 |
 | mục Can-do (15 ngôn ngữ) (chưa làm) | 170 / 150 | 100% | 10 |
