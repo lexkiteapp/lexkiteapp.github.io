@@ -741,14 +741,14 @@
   },
   "target:ko": {
    "name": "Đích ko",
-   "score": 95.7,
-   "coverage": 95.7,
+   "score": 96.7,
+   "coverage": 96.7,
    "pass": 100,
    "errors": 0,
    "parts": [
     {
      "k": "từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4)",
-     "have": 2618,
+     "have": 2710,
      "std": 3000,
      "w": 30,
      "future": true
@@ -834,7 +834,7 @@
     },
     {
      "k": "cuộc gọi AI A1→B2+",
-     "have": 25,
+     "have": 29,
      "std": 24,
      "w": 10,
      "future": true
@@ -857,7 +857,7 @@
   },
   "target": {
    "name": "Ngôn ngữ đích",
-   "score": 99.1,
+   "score": 99.3,
    "coverage": 0,
    "pass": 100,
    "errors": 0,

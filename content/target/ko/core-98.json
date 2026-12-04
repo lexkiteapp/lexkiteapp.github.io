@@ -1,0 +1,661 @@
+{
+ "v": 1,
+ "tl": "ko",
+ "variant": "ko-KR",
+ "status": "reviewed",
+ "source": {
+  "name": "Wiktionary (ko) – 부록:자주 쓰이는 한국어 낱말 5800 (국립국어원 한국어 학습용 어휘) + FrequencyWords ko_full",
+  "url": "https://ko.wiktionary.org/w/index.php?title=%EB%B6%80%EB%A1%9D%3A%EC%9E%90%EC%A3%BC_%EC%93%B0%EC%9D%B4%EB%8A%94_%ED%95%9C%EA%B5%AD%EC%96%B4_%EB%82%B1%EB%A7%90_5800&action=raw",
+  "license": "CC BY-SA 4.0 (Wiktionary) – chỉ dùng danh sách/thứ hạng để chọn từ; ghi công trong spec"
+ },
+ "words": [
+  {
+   "word": "카운터",
+   "pos": "n",
+   "pron": "카운터",
+   "romaja": "kaunteo",
+   "topik": 3,
+   "ipa": "kʰauntʰʌ",
+   "gl": {
+    "vi": "quầy",
+    "en": "counter",
+    "es": "mostrador",
+    "pt": "balcão",
+    "fr": "comptoir",
+    "de": "Theke",
+    "id": "konter",
+    "th": "เคาน์เตอร์",
+    "zh": "柜台",
+    "ja": "カウンター",
+    "ko": "카운터",
+    "hi": "काउंटर",
+    "ar": "عداد",
+    "ru": "стойка",
+    "tr": "tezgah"
+   },
+   "ex": {
+    "ko": "식당에서 카운터 자리에 앉아요.",
+    "en": "I sit at a counter seat in the restaurant."
+   },
+   "rank": 3200,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "정치학",
+   "pos": "n",
+   "pron": "정치학",
+   "romaja": "jeongchihak",
+   "topik": 5,
+   "hanja": "政治學",
+   "ipa": "tɕʌŋtɕʰihak̚",
+   "gl": {
+    "vi": "khoa học chính trị",
+    "en": "political science",
+    "es": "ciencia política",
+    "pt": "ciência política",
+    "fr": "science politique",
+    "de": "Politikwissenschaft",
+    "id": "ilmu politik",
+    "th": "รัฐศาสตร์",
+    "zh": "政治学",
+    "ja": "政治学",
+    "ko": "정치학",
+    "hi": "राजनीति विज्ञान",
+    "ar": "العلوم السياسية",
+    "ru": "политология",
+    "tr": "siyaset bilimi"
+   },
+   "ex": {
+    "ko": "나는 정치학을 공부해요.",
+    "en": "I study political science."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 3529
+  },
+  {
+   "word": "성별",
+   "pos": "n",
+   "pron": "성별",
+   "romaja": "seongbyeol",
+   "topik": 2,
+   "hanja": "性別",
+   "ipa": "sʌŋbjʌl",
+   "gl": {
+    "vi": "giới tính",
+    "en": "gender",
+    "es": "género",
+    "pt": "gênero",
+    "fr": "genre",
+    "de": "Geschlecht",
+    "id": "jenis kelamin",
+    "th": "เพศ",
+    "zh": "性别",
+    "ja": "性別",
+    "ko": "성별",
+    "hi": "लिंग",
+    "ar": "جنس",
+    "ru": "пол",
+    "tr": "cinsiyet"
+   },
+   "ex": {
+    "ko": "성별에 따라 차이가 있어요.",
+    "en": "There are differences according to gender."
+   },
+   "rank": 4820,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "qwen/qwen3.8-27b"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+   }
+  },
+  {
+   "word": "어기다",
+   "pos": "v",
+   "pron": "어기다",
+   "romaja": "eogida",
+   "topik": 3,
+   "conj": "reg",
+   "ipa": "ʌɡida",
+   "gl": {
+    "ko": "어기다",
+    "en": "to break (a rule, promise)",
+    "es": "infringir",
+    "pt": "infringir",
+    "fr": "enfreindre",
+    "de": "verstoßen gegen",
+    "id": "melanggar",
+    "th": "ฝ่าฝืน",
+    "zh": "违反",
+    "ja": "破る",
+    "hi": "उल्लंघन करना",
+    "ar": "يخالف",
+    "ru": "нарушать",
+    "tr": "ihlal etmek",
+    "vi": "vi phạm"
+   },
+   "ex": {
+    "ko": "규칙을 어기면 안 돼요.",
+    "en": "You must not break the rules."
+   },
+   "exForm": "어기면",
+   "rank": 27340,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "팔꿈치",
+   "pos": "n",
+   "pron": "팔꿈치",
+   "romaja": "palkkumchi",
+   "topik": 2,
+   "ipa": "pʰalk͈umtɕʰi",
+   "gl": {
+    "ko": "팔꿈치",
+    "en": "elbow",
+    "es": "codo",
+    "pt": "cotovelo",
+    "fr": "coude",
+    "de": "Ellenbogen",
+    "id": "siku",
+    "th": "ข้อศอก",
+    "zh": "肘部",
+    "ja": "肘",
+    "hi": "कोहनी",
+    "ar": "مرفق",
+    "ru": "локоть",
+    "tr": "dirsek",
+    "vi": "khuỷu tay"
+   },
+   "ex": {
+    "ko": "팔꿈치를 다쳤어요.",
+    "en": "I hurt my elbow."
+   },
+   "rank": 29021,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "드러머",
+   "pos": "n",
+   "pron": "드러머",
+   "romaja": "deureomeo",
+   "topik": 4,
+   "ipa": "tɯɾʌmʌ",
+   "gl": {
+    "en": "drummer",
+    "es": "baterista",
+    "pt": "baterista",
+    "fr": "batteur",
+    "de": "Schlagzeuger",
+    "id": "drummer",
+    "th": "มือกลอง",
+    "zh": "鼓手",
+    "ja": "ドラマー",
+    "ko": "드러머",
+    "hi": "ड्रमर",
+    "ar": "عازف طبلة",
+    "ru": "барабанщик",
+    "tr": "davulcu",
+    "vi": "tay trống"
+   },
+   "ex": {
+    "ko": "그는 밴드에서 드러머예요.",
+    "en": "He is the drummer in the band."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "gemini-3.6-flash"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   },
+   "rank": 35051
+  },
+  {
+   "word": "파산",
+   "pos": "n",
+   "pron": "파산",
+   "romaja": "pasan",
+   "topik": 3,
+   "hanja": "破産",
+   "ipa": "pʰasan",
+   "gl": {
+    "vi": "phá sản",
+    "en": "bankruptcy",
+    "es": "bancarrota",
+    "pt": "falência",
+    "fr": "faillite",
+    "de": "Bankrott",
+    "id": "kebangkrutan",
+    "th": "ล้มละลาย",
+    "zh": "破产",
+    "ja": "破産",
+    "ko": "파산",
+    "hi": "दिवालिया",
+    "ar": "إفلاس",
+    "ru": "банкротство",
+    "tr": "iflas"
+   },
+   "ex": {
+    "ko": "그 회사는 파산했어요.",
+    "en": "That company went bankrupt."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "gemini-3.6-flash"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 35277
+  },
+  {
+   "word": "청소부",
+   "pos": "n",
+   "pron": "청소부",
+   "romaja": "cheongsobu",
+   "topik": 2,
+   "hanja": "清掃夫",
+   "ipa": "tɕʰʌŋsobu",
+   "gl": {
+    "vi": "người dọn dẹp",
+    "en": "cleaner",
+    "es": "limpiador",
+    "pt": "faxineiro",
+    "fr": "nettoyeur",
+    "de": "Reinigungskraft",
+    "id": "petugas kebersihan",
+    "th": "พนักงานทำความสะอาด",
+    "zh": "清洁工",
+    "ja": "清掃員",
+    "ko": "청소부",
+    "hi": "सफ़ाईकर्मी",
+    "ar": "عامل نظافة",
+    "ru": "уборщик",
+    "tr": "temizlikçi"
+   },
+   "ex": {
+    "ko": "청소부 아저씨는 아주 친절해요.",
+    "en": "The cleaner is very kind."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 36264
+  },
+  {
+   "word": "의제",
+   "pos": "n",
+   "pron": "의제",
+   "romaja": "uije",
+   "topik": 3,
+   "hanja": "議題",
+   "ipa": "ɰidʑe",
+   "gl": {
+    "vi": "chương trình nghị sự",
+    "en": "agenda",
+    "es": "agenda",
+    "pt": "agenda",
+    "fr": "ordre du jour",
+    "de": "Tagesordnung",
+    "id": "agenda",
+    "th": "ระเบียบวาระ",
+    "zh": "议题",
+    "ja": "議題",
+    "ko": "의제",
+    "hi": "एजेंडा",
+    "ar": "جدول الأعمال",
+    "ru": "повестка дня",
+    "tr": "gündem"
+   },
+   "ex": {
+    "ko": "회의에서 새로운 의제를 제안했어요.",
+    "en": "I suggested a new agenda at the meeting."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 36274
+  },
+  {
+   "word": "우주비행사",
+   "pos": "n",
+   "pron": "우주비행사",
+   "romaja": "ujubihaengsa",
+   "topik": 4,
+   "hanja": "宇宙飛行士",
+   "ipa": "udʑubihɛŋsa",
+   "gl": {
+    "vi": "phi hành gia",
+    "en": "astronaut",
+    "es": "astronauta",
+    "pt": "astronauta",
+    "fr": "astronaute",
+    "de": "Astronaut",
+    "id": "astronot",
+    "th": "นักบินอวกาศ",
+    "zh": "宇航员",
+    "ja": "宇宙飛行士",
+    "ko": "우주비행사",
+    "hi": "अंतरिक्ष यात्री",
+    "ar": "رائد فضاء",
+    "ru": "астронавт",
+    "tr": "astronot"
+   },
+   "ex": {
+    "ko": "우주비행사는 힘든 훈련을 받아요.",
+    "en": "Astronauts go through tough training."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 36310
+  },
+  {
+   "word": "결합",
+   "pos": "n",
+   "pron": "결합",
+   "romaja": "gyeolhap",
+   "topik": 2,
+   "hanja": "結合",
+   "ipa": "kjʌlhap̚",
+   "gl": {
+    "ko": "결합",
+    "en": "combination",
+    "es": "combinación",
+    "pt": "combinação",
+    "fr": "combinaison",
+    "de": "Kombination",
+    "id": "kombinasi",
+    "th": "การรวมกัน",
+    "zh": "结合",
+    "ja": "結合",
+    "hi": "संयोजन",
+    "ar": "تركيب",
+    "ru": "комбинация",
+    "tr": "kombinasyon",
+    "vi": "sự kết hợp"
+   },
+   "ex": {
+    "ko": "두 물질이 결합해요.",
+    "en": "Two substances combine."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   },
+   "rank": 37785
+  },
+  {
+   "word": "콕",
+   "pos": "adv",
+   "pron": "콕",
+   "romaja": "kok",
+   "topik": 4,
+   "ipa": "kʰok̚",
+   "gl": {
+    "en": "precisely (pinpointing)",
+    "es": "precisamente",
+    "pt": "precisamente",
+    "fr": "précisément",
+    "de": "präzise",
+    "id": "tepat",
+    "th": "อย่างแม่นยำ",
+    "zh": "精确地",
+    "ja": "正確に",
+    "ko": "콕",
+    "hi": "सटीक रूप से",
+    "ar": "بدقة",
+    "ru": "точно",
+    "tr": "tam olarak",
+    "vi": "chính xác"
+   },
+   "ex": {
+    "ko": "그는 문제를 콕 집어 말했어요.",
+    "en": "He pinpointed the problem exactly."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "spot": true,
+    "wikt": "từ loại adv ↔ intj"
+   },
+   "rank": 38052
+  },
+  {
+   "word": "가설",
+   "pos": "n",
+   "pron": "가설",
+   "romaja": "gaseol",
+   "topik": 3,
+   "hanja": "假說",
+   "ipa": "kasʌl",
+   "gl": {
+    "en": "hypothesis",
+    "es": "hipótesis",
+    "pt": "hipótese",
+    "fr": "hypothèse",
+    "de": "Hypothese",
+    "id": "hipotesis",
+    "th": "สมมติฐาน",
+    "zh": "假设",
+    "ja": "仮説",
+    "ko": "가설",
+    "hi": "परिकल्पना",
+    "ar": "فرضية",
+    "ru": "гипотеза",
+    "tr": "hipotez",
+    "vi": "giả thuyết"
+   },
+   "ex": {
+    "ko": "이 가설은 아직 증명되지 않았어요.",
+    "en": "This hypothesis has not yet been proven."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 38062
+  },
+  {
+   "word": "양아치",
+   "pos": "n",
+   "pron": "양아치",
+   "romaja": "yangachi",
+   "topik": 4,
+   "ipa": "jaŋatɕʰi",
+   "gl": {
+    "en": "delinquent, thug",
+    "es": "delincuente",
+    "pt": "delinquente",
+    "fr": "délinquant",
+    "de": "Gauner",
+    "id": "penjahat",
+    "th": "อาชญากร",
+    "zh": "流氓",
+    "ja": "不良少年",
+    "ko": "양아치",
+    "hi": "अपराधी",
+    "ar": "مجرم",
+    "ru": "хулиган",
+    "tr": "serseri",
+    "vi": "kẻ xấu"
+   },
+   "ex": {
+    "ko": "그는 양아치가 아니에요.",
+    "en": "He is not a thug."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 38149
+  },
+  {
+   "word": "설교",
+   "pos": "n",
+   "pron": "설교",
+   "romaja": "seolgyo",
+   "topik": 3,
+   "hanja": "說敎",
+   "ipa": "sʌlɡjo",
+   "gl": {
+    "en": "sermon",
+    "es": "sermón",
+    "pt": "sermão",
+    "fr": "sermon",
+    "de": "Predigt",
+    "id": "khotbah",
+    "th": "เทศนา",
+    "zh": "布道",
+    "ja": "説教",
+    "ko": "설교",
+    "hi": "उपदेश",
+    "ar": "عظة",
+    "ru": "проповедь",
+    "tr": "vaaz",
+    "vi": "bài giảng"
+   },
+   "ex": {
+    "ko": "목사님이 설교를 하셨어요.",
+    "en": "The pastor gave a sermon."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 38175
+  }
+ ]
+}

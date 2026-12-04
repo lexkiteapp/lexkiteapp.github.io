@@ -193,6 +193,20 @@ const Canvas = ({ T, w, h, tint, v = 0 }) => (   // Stitch Kit canvas: flat toke
   </AbsoluteFill>
 );
 
+// Situation openers: one flat SVG scene per topic behind the teacher (reusable, drawn here – no image files); one element always moves, so frame 0-2 s is never static.
+const SCENES = {
+  travel: (T, f) => (<g>
+    {[0, 1, 2, 3].map(i => <rect key={i} x={40 + i * 258} y={80} width={226} height={430} rx={36} fill={T.card} stroke={T.edge} strokeWidth={6} />)}
+    <path d="M60 430 H1020" stroke={T.edge} strokeWidth={8} />
+    <g transform={`translate(${-180 + f * 7} ${300 - f * 0.9}) rotate(-8)`} fill={T.primary}><rect x={0} y={0} width={170} height={36} rx={18} /><path d="M60 6 L110 -62 L134 -62 L112 6 Z" /><path d="M60 30 L110 96 L134 96 L112 30 Z" /><path d="M6 6 L-14 -34 L8 -34 L40 6 Z" /></g>
+    <rect x={0} y={560} width={1080} height={22} rx={11} fill={T.edge} /></g>),
+  hotel: (T, f) => (<g>
+    <rect x={120} y={60} width={840} height={520} rx={36} fill={T.card} stroke={T.edge} strokeWidth={6} />
+    {[0, 1, 2, 3, 4].map(c => [0, 1, 2].map(r => <rect key={c + '-' + r} x={178 + c * 152} y={110 + r * 130} width={116} height={92} rx={18} fill={T.accent} opacity={0.18 + 0.6 * Math.max(0, Math.sin(f / 9 + c * 1.7 + r * 2.3))} />))}
+    <rect x={420} y={500} width={240} height={80} rx={20} fill={T.primary} /><rect x={0} y={580} width={1080} height={22} rx={11} fill={T.edge} /></g>),
+};
+const Scene = ({ name, T, f, h }) => SCENES[name] ? (<svg width={1080} height={640} viewBox="0 0 1080 640" style={{ position: 'absolute', left: 0, top: h - 940, opacity: 0.55 }}>{SCENES[name](T, f)}</svg>) : null;
+
 function Host({ host, f, T }) {   // speech-gated segments; bubble layout = the same clip framed in a round Kit call window
   if (!host.bubble) {   // social camera: push / cut per shot, scale anchored at the top of the head (head never rises into the captions)
     const c = host.cam, sh = c ? c.shots.find(x => f >= x.f0 && f < x.f1) || c.shots[c.shots.length - 1] : null;
@@ -231,13 +245,14 @@ function Captions({ caps, box, t, T }) {
     </div>);
 }
 
-export const TeachShort = ({ nodes = [], caps = [], capBox = null, host = null, theme = 'dark', tint = null, canvas = 0, audio = null, w = 1080, h = 1920 }) => {
+export const TeachShort = ({ nodes = [], caps = [], capBox = null, host = null, theme = 'dark', tint = null, canvas = 0, audio = null, w = 1080, h = 1920, scene = null }) => {
   useFonts();
   const f = useCurrentFrame(), { fps } = useVideoConfig(), t = f / fps, T = THEMES[theme] || THEMES.dark;
   const kids = {}; for (const n of nodes) if (n.parent) (kids[n.parent] = kids[n.parent] || []).push(n);
   return (
     <AbsoluteFill>
       <Canvas T={T} w={w} h={h} tint={tint} v={canvas} />
+      {scene ? <Scene name={scene} T={T} f={f} h={h} /> : null}
       {host ? <Host host={host} f={f} T={T} /> : null}
       {audio ? <Audio src={staticFile(audio)} /> : null}
       <AbsoluteFill>{nodes.filter(n => !n.parent).map(n => <Node key={n.id} n={n} kids={kids} t={t} ox={0} oy={0} T={T} />)}</AbsoluteFill>
