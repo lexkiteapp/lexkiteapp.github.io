@@ -14,7 +14,7 @@
   "right-0": "",
   "border-dashed": "border-transparent"
  },
- "cls": {
+ "cls": {":scope > main > section:nth-child(2) > div:nth-child(3) > button:nth-child(1) > span:nth-child(1)": {"dk:text-[#5FD0C4]": "'dk:text-[#A8EDE5]'", "lt:text-[#2BA39A]": "'lt:text-[#A8EDE5]'"}, 
   ":scope": {
    "justify-center": "'flex-col'"
   }

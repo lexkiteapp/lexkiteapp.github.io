@@ -1,4 +1,4 @@
-/* 🇪🇸🇫🇷🇧🇷 Luyện định dạng DELE/SIELE (#/practice/esx, spanish-exam-w5.md) · DELF/DALF (#/practice/frx, french-course.md W5) · Celpe-Bras (#/practice/ptx, portuguese-course.md): MỘT engine, bảng TX theo tl: 6 cấp (A1–C2) × 2 đề × 4 phần: Đọc & dùng ngôn ngữ (điền từ), Nghe (chép), Viết, Nói.
+/* 🇪🇸🇫🇷🇧🇷🇯🇵🇰🇷 Luyện định dạng DELE/SIELE (#/practice/esx, spanish-exam-w5.md) · DELF/DALF (#/practice/frx, french-course.md W5) · Celpe-Bras (#/practice/ptx, portuguese-course.md): MỘT engine, bảng TX theo tl: 6 cấp (A1–C2) × 2 đề × 4 phần: Đọc & dùng ngôn ngữ (điền từ), Nghe (chép), Viết, Nói.
  * Câu của người viết thật từ Tatoeba (CC BY 2.0 FR, ghi công từng câu); consigna + rubric tự viết. KHÔNG phải đề thi chính thức; điểm là ước lượng luyện tập.
  * Khung Stitch có sẵn dùng chung với js/espr.js qua App.esQ / esFoot / esEnd (không CSS mới). Dữ liệu tải lười: cpack/<tl>/x-<cấp>.js + x-ui-<ngôn ngữ>.js (scripts/target/exam-es-lib.mjs, bảng EXT). */
 (function () {
@@ -23,8 +23,13 @@
       note: a => t('Cẩn thận dấu (ã, ç, é…): {a}', { a }), name: () => t('Luyện định dạng Celpe-Bras'),
       score: (d, p, pct) => d.rl ? { n: Math.round(pct * d.rl.partMax / 100), b: '' } : null,
       groups: r => [(r.rd + r.ls + r.wr) / 3, r.sp], pass: () => null }, // Celpe-Bras: phần viết/đọc/nghe tích hợp + phần nói
+    // ko (korean-course.md W5): đề tự soạn TOPIK I/II (scripts/target/exam-ko.mjs); đọc trắc nghiệm có lời giải (mc), viết không chấm máy (manual), chưa có audio → không có phần nghe; phần của mỗi cấp nằm trong gói (d.p)
+    ko: { key: 'lk.ko.x', route: '#/practice/kox', G: 'KOX', lang: 'ko', acc: 'ko-KR', XL: {}, LV: ['TOPIK1', 'TOPIK2'], names: { TOPIK1: 'TOPIK I', TOPIK2: 'TOPIK II' }, mc: true, manual: true,
+      xp: () => ({ lv: { TOPIK1: KO + 'x-TOPIK1.js', TOPIK2: KO + 'x-TOPIK2.js' }, ui: Object.fromEntries('en vi es pt fr de id th zh ja ko hi ar ru tr'.split(' ').map(l => [l, `${KO}x-ui-${l}.js`])) }),
+      name: () => t('Luyện theo định dạng TOPIK'), score: () => null },
   };
-  let C = TX.es, XP = null;
+  const KO = 'packs/tl/ko/drill/', parts = d => d.p || PARTS, name = lv => (C.names || {})[lv] || lv, nl = s => esc(s).replace(/\n/g, '<br>'), why = id => (((X().xl || {})[lang()] || {}).why || {})[id] || '';
+  let C = TX.es, TL = 'es', XP = null;
   const ls = (k, v) => { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { /* riêng tư */ } return null; };
   const X = () => (self[C.G] = self[C.G] || {});
   const fold0 = s => String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(), fold = s => (C.fold || fold0)(s);
@@ -43,7 +48,7 @@
   const scorePart = (d, p, pct) => { const r = C.score(d, p, pct); return r ? u('sr', r) : ''; };
   // Chỉ phán đạt/chưa khi quy tắc ĐÃ xác minh (C.pass trả null = không phán): DELE nhóm 1 = Đọc + Viết, nhóm 2 = Nghe + Nói; DELF/DALF: tổng ≥ 50/100 và mỗi phần ≥ 5/25
   function summary(lv, e, d) {
-    const r = (stats()[lv] || {})[e] || {}; if (!PARTS.every(p => typeof r[p] === 'number')) return '';
+    const r = (stats()[lv] || {})[e] || {}; if (!C.groups || !PARTS.every(p => typeof r[p] === 'number')) return '';
     const g = C.groups(r), ps = C.pass(d, g), v = ps == null ? u('nov') : ps ? u('okg') : u('nog');
     return `<div class="small" dir="auto"><b>${esc(u('est'))}</b><br>${g.map((x, i) => `${esc(u('grp', { n: i + 1 }))}: ${Math.round(x)}%`).join(' · ')} — ${esc(v)}<br>${PARTS.map(p => { const z = scorePart(d, p, r[p]); return z ? `${esc(u(p))}: ${esc(z)}` : ''; }).filter(Boolean).join('<br>')}</div>`;
   }
@@ -51,12 +56,12 @@
   function hub() {
     const st = stats();
     view.innerHTML = `<div class="page-head"><div><h1>${esc(u('ti'))}</h1><p class="muted" dir="auto">${esc(u('sub'))}</p></div></div>` + AV().filter(dat).map(lv => { // chỉ cấp đã nạp gói (nạp lỗi → bỏ cấp đó, không ném)
-      const d = dat(lv), sp = d.sp, au = [...new Set(d.e.flatMap(e => e.c.map(x => x[4]).concat(e.l.map(x => x[2]))))].join(', ');
-      const fmt = [['rd', 'read'], ['wr', 'write'], ['ls', 'listen'], ['sp', 'speak']].map(([p, k]) => { const q = sp[k] || {}; return `${u(p)}${q.min ? ' ' + u('mn', { n: q.min }) : ''}${q.tareas ? ' (' + u('tk', { n: q.tareas }) + ')' : ''}`; }).join(' · '); // pt: sp chia written/oral, không có read/… → chỉ tên phần
-      return `<section class="card" id="x-${lv}"><div class="row between"><h3 style="margin:0">${lv}</h3><span class="chip">${esc(u('pr'))}</span></div><p class="small muted" dir="auto">${esc(fmt)}</p>` + d.e.map((ex, i) => {
+      const d = dat(lv), sp = d.sp, au = d.p ? '' : [...new Set(d.e.flatMap(e => e.c.map(x => x[4]).concat(e.l.map(x => x[2]))))].join(', '); // đề tự soạn (d.p): không có tác giả Tatoeba
+      const fmt = [['rd', 'read'], ['wr', 'write'], ['ls', 'listen'], ['sp', 'speak']].filter(([p]) => parts(d).includes(p)).map(([p, k]) => { const q = sp[k] || {}; return `${u(p)}${q.min ? ' ' + u('mn', { n: q.min }) : ''}${q.tareas ? ' (' + u('tk', { n: q.tareas }) + ')' : ''}`; }).join(' · '); // pt: sp chia written/oral, không có read/… → chỉ tên phần
+      return `<section class="card" id="x-${lv}"><div class="row between"><h3 style="margin:0">${name(lv)}</h3><span class="chip">${esc(u('pr'))}</span></div><p class="small muted" dir="auto">${esc(fmt)}</p>` + d.e.map((ex, i) => {
         const r = (st[lv] || {})[i + 1] || {};
-        return `<div style="margin-top:.6rem"><b>${esc(u('ex', { n: i + 1 }))}</b><div class="row">${PARTS.map(p => `<a class="btn ${typeof r[p] === 'number' ? '' : 'primary'}" href="${href(lv, i + 1, p)}">${esc(u(p))}${typeof r[p] === 'number' ? ` · ${r[p]}%` : ''}</a>`).join('')}</div>${summary(lv, i + 1, d)}</div>`;
-      }).join('') + `<p class="small muted" dir="auto" style="margin-top:.6rem">${esc(u('cr', { a: au }))}</p></section>`;
+        return `<div style="margin-top:.6rem"><b>${esc(u('ex', { n: i + 1 }))}</b><div class="row">${parts(d).map(p => `<a class="btn ${typeof r[p] === 'number' ? '' : 'primary'}" href="${href(lv, i + 1, p)}">${esc(u(p))}${typeof r[p] === 'number' ? ` · ${r[p]}%` : ''}</a>`).join('')}</div>${summary(lv, i + 1, d)}</div>`;
+      }).join('') + `<p class="small muted" dir="auto" style="margin-top:.6rem">${esc(au ? u('cr', { a: au }) : u('nola'))}</p></section>`;
     }).join('');
   }
 
@@ -64,13 +69,18 @@
   function ask() {
     const it = S.items[S.i], cl = S.p === 'rd', pct = Math.round(S.i / S.items.length * 100);
     S.pick = null; S.checked = false;
-    const d = { close: C.route, title: u('ti'), pct, combo: '', chip: S.lv + ' · ' + u('ex', { n: S.e }), play: t('Nghe lại'), who: '', teacher: '', slow: t('Nghe chậm'), opts: ['off', 'on', 'off', 'off'].map((v, i) => ({ v, o: '', k: 'ABCD'[i], t: '' })) };
+    const d = { close: C.route, title: u('ti'), pct, combo: '', chip: name(S.lv) + ' · ' + u('ex', { n: S.e }), play: t('Nghe lại'), who: '', teacher: '', slow: t('Nghe chậm'), opts: ['off', 'on', 'off', 'off'].map((v, i) => ({ v, o: '', k: 'ABCD'[i], t: '' })) };
     const body = App.esQ.frame(d), chk = $('#lsnCheck'); chk.disabled = true; chk.onclick = check;
     const sk = $('.lsn-skipb'); if (sk) sk.hidden = true;
-    if (cl) {
+    if (cl && C.mc) {
+      const [q, passage, options] = it;
+      $('#lsnBub').innerHTML = ST.lsnTag(u('rd'), false) + (passage ? `<p lang="${C.lang}" dir="auto">${nl(passage)}</p>` : '') + ST.lsnSent(`<span lang="${C.lang}">${nl(q)}</span>`) + ST.lsnSub(u('qrd'), lang());
+      $('#lsnPlay').hidden = true; const sl = $('#lsnSlow'); if (sl) sl.hidden = true;
+      const paint = () => App.esQ.opts(options, S.pick, o => { S.pick = o; chk.disabled = false; paint(); }, () => S.checked, C.lang); paint();
+    } else if (cl) {
       const [a, b] = it[0].split('___'); $('#lsnBub').innerHTML = ST.lsnTag(u('rd'), false) + ST.lsnSent(`<span lang="${C.lang}">${esc(a)}</span>` + ST.GAP + `<span lang="${C.lang}">${esc(b)}</span>`) + ST.lsnSub(u('qrd'), lang());
       $('#lsnPlay').hidden = true; const sl = $('#lsnSlow'); if (sl) sl.hidden = true;
-      S.list = rnd(it[2]); const paint = () => App.esQ.opts(S.list, S.pick, o => { S.pick = o; chk.disabled = false; paint(); const g = $('#lsnGap'); if (g) g.textContent = o; }, () => S.checked); paint();
+      S.list = rnd(it[2]); const paint = () => App.esQ.opts(S.list, S.pick, o => { S.pick = o; chk.disabled = false; paint(); const g = $('#lsnGap'); if (g) g.textContent = o; }, () => S.checked, C.lang); paint();
     } else {
       $('#lsnBub').innerHTML = ST.lsnTag(u('ls'), false) + ST.lsnSent('🔊') + ST.lsnSub(u('qls'), lang());
       const play = $('#lsnPlay'), slow = $('#lsnSlow'); play.hidden = false; play.onclick = () => speak(it[0]); if (slow) { slow.hidden = false; slow.onclick = () => speak(it[0], 0.55); }
@@ -81,26 +91,28 @@
   }
 
   function check() {
-    if (S.checked) return; const it = S.items[S.i], cl = S.p === 'rd', ans = cl ? it[1] : it[0], given = cl ? S.pick : ($('#lsnIn') || {}).value || '';
+    if (S.checked) return; const it = S.items[S.i], cl = S.p === 'rd', mc = cl && C.mc, ans = mc ? it[2][it[3]] : cl ? it[1] : it[0], given = cl ? S.pick : ($('#lsnIn') || {}).value || '';
     let ok, note = '';
     if (cl) ok = given === ans;
     else { ok = QE.gradeGap({ a: [ans] }, 0, given).ok; if (!ok && fold(given).replace(C.dict, ' ').replace(/\s+/g, ' ').trim() === fold(ans).replace(C.dict, ' ').replace(/\s+/g, ' ').trim()) { ok = true; note = C.note(ans); } }
     S.checked = true; if (ok) S.ok++; S.run = ok ? S.run + 1 : 0; S.best = Math.max(S.best, S.run);
     document.querySelectorAll('#lsnBody button, #lsnIn').forEach(x => { x.disabled = true; });
     try { if (window.Sfx) (ok ? Sfx.correct : Sfx.wrong)(); } catch (e) { /* bỏ qua */ }
-    const src = `<span class="text-[13px]">Tatoeba #${it[cl ? 3 : 1]} · ${esc(it[cl ? 4 : 2])}</span>`, full = cl ? it[0].replace('___', ans) : ans;
+    const src = mc ? '' : `<span class="text-[13px]">Tatoeba #${it[cl ? 3 : 1]} · ${esc(it[cl ? 4 : 2])}</span>`, full = mc ? '' : cl ? it[0].replace('___', ans) : ans;
+    const [pre, post] = mc ? [it[0] + ' → ', ''] : cl ? it[0].split('___') : ['', ''];
     const dd = { head: ok ? t('Tuyệt!') : t('Chưa đúng'), xp: '', answer: ok ? '' : ans, tlabel: '', word: '', ipa: '', mean: '', a1: '', a2: '', acc1: '', acc2: '', url1: '', url2: '', ar1: '', ar2: '', say: '',
-      qkind: cl ? u('rd') : u('ls'), qpre: cl ? it[0].split('___')[0] : '', qpick: cl ? (ok ? ans : String(given)) : full, qpost: cl ? it[0].split('___')[1] : '', extra: (note ? `<span class="text-[13px]">${esc(note)}</span>` : '') + src, boxes: '' };
+      qkind: cl ? u('rd') : u('ls'), qpre: pre, qpick: cl ? (ok ? ans : String(given)) : full, qpost: post, extra: (note ? `<span class="text-[13px]">${esc(note)}</span>` : '') + src,
+      boxes: mc ? `<div class="lsn-fb flex flex-col gap-[0.5rem]"><div class="${ST.XP}" dir="auto" lang="${lang()}">${esc(why(it[4]))}</div></div>` : '' };
     App.esFoot(ok, dd, '', next);
     $('#lsnBody').querySelectorAll('.lsn-opt').forEach(b => { b.classList.toggle('opacity-60', b.dataset.o !== ans && b.dataset.o !== String(given)); });
-    setTimeout(() => speak(full), 150);
+    if (full) setTimeout(() => speak(full), 150);
   }
 
   function next() {
     const f = $('#lsnFoot'); if (f) f.remove();
     if (++S.i < S.items.length) return ask();
     const pct = Math.round(S.ok / S.items.length * 100); save(S.lv, S.e, S.p, pct);
-    App.esEnd({ n: S.items.length, ok: S.ok, first: S.ok, best: S.best, chip: S.lv + ' · ' + u('ex', { n: S.e }), title: u('ti'), rev: u('ti'), revHref: C.route, again: () => App.esexam(S.lv, S.e, S.p) });
+    App.esEnd({ n: S.items.length, ok: S.ok, first: S.ok, best: S.best, chip: name(S.lv) + ' · ' + u('ex', { n: S.e }), title: u('ti'), rev: u('ti'), revHref: C.route, again: () => App.esexam(S.lv, S.e, S.p, TL) });
   }
 
   // Viết / Nói: rubric trên máy (đếm từ, từ nối, ý khóa); không gửi gì đi. Nói: nhận dạng giọng (Web Speech / Whisper trên máy) điền vào ô văn bản, sửa được.
@@ -133,9 +145,23 @@
     };
   }
 
+  // Viết không chấm máy (C.manual): đủ các câu của đề, đếm ký tự, bấm mới hiện bài mẫu + lời giải; không điểm, không lưu %
+  function writing() {
+    const W = dat(S.lv).e[S.e - 1].w;
+    view.innerHTML = `<div class="page-head"><div><h1>${esc(u('ti'))}</h1><p class="muted">${name(S.lv)} · ${esc(u('ex', { n: S.e }))} · ${esc(u('wr'))}</p><p class="small muted" dir="auto">${esc(u('ng'))}</p></div><a class="btn" href="${C.route}" aria-label="close">✕</a></div>` +
+      W.map(([n, prompt, min, max, sample, id]) => `<section class="card" data-w="${n}"><h3 style="margin:0">${n}</h3><p lang="${C.lang}" dir="auto">${nl(prompt)}</p><p class="small muted" dir="auto">${esc(u('wl', { a: min, b: max }))}</p>
+        <textarea class="input" rows="${max > 300 ? 12 : 4}" lang="${C.lang}" aria-label="${n}" style="width:100%" spellcheck="false"></textarea>
+        <div class="row between" style="margin-top:.5rem"><span class="small muted">${esc(u('wc', { n: 0 }))}</span><button type="button" class="btn">${esc(u('ans'))}</button></div>
+        <div hidden><p lang="${C.lang}" dir="auto">${nl(sample)}</p><p class="small" dir="auto">${esc(why(id))}</p></div></section>`).join('');
+    view.querySelectorAll('section[data-w]').forEach(s => {
+      const tx = s.querySelector('textarea'); tx.oninput = () => { s.querySelector('span').textContent = u('wc', { n: tx.value.trim().length }); };
+      s.querySelector('button').onclick = () => { s.querySelector('div[hidden]')?.removeAttribute('hidden'); };
+    });
+  }
+
   const AV = () => (C.LV || LVS).filter(l => XP.lv[l] || C.XL[l]); // cấp đã có gói đề (fr: chỉ sau khi CI dựng nguồn Tatoeba và thêm dòng vào App.frX)
   App.esexam = async function (lv, e, p, tl) { // #/practice/esx|frx|ptx|jax[?lv=A1&e=1&p=rd|ls|wr|sp] (study.js MODES.esx / MODES.frx); không có lv → danh sách đề
-    C = TX[tl] || TX.es; XP = C.xp(); const tok = App.routeToken(), av = AV();
+    TL = TX[tl] ? tl : 'es'; C = TX[TL]; XP = C.xp(); const tok = App.routeToken(), av = AV();
     view.innerHTML = `<div class="card" role="status">${esc(t('Đang tải…'))}</div>`;
     const bad = () => { view.innerHTML = `<div class="card">${esc(t('Không tải được bài. Kiểm tra mạng rồi thử lại.'))}</div>`; };
     if (!av.length) { try { await App.need('espr'); } catch (er) { /* dùng khóa gốc */ } if (App.routeStale(tok)) return; view.innerHTML = `<div class="page-head"><div><h1>${esc(C.name())}</h1><p class="muted" dir="auto">${esc(t('Chưa có bài cho mục này.'))}</p></div></div>`; return; } // chưa có đề nào (fr trước khi dựng nguồn)
@@ -143,11 +169,12 @@
     try { await Promise.all([App.need('espr'), ...want.map(l => App.loadScript(XP.lv[l] || C.XL[l])), App.loadScript(XP.ui[lang()]), lang() === 'en' ? 0 : App.loadScript(XP.ui.en)]); } catch (er) { if (!App.routeStale(tok)) bad(); return; }
     if (App.routeStale(tok)) return;
     if (!(X().xl && X().xl[lang()] && want.every(dat))) return bad();
-    if (!av.includes(lv) || !PARTS.includes(p) || !(+e >= 1 && +e <= dat(lv).e.length)) { // link lv hợp lệ nhưng e/p sai → danh sách đề cần gói MỌI cấp (trước chỉ nạp cấp lv → hub đọc dat(cấp khác).sp ném 'reading sp')
+    if (!av.includes(lv) || !parts(dat(lv)).includes(p) || !(+e >= 1 && +e <= dat(lv).e.length)) { // link lv hợp lệ nhưng e/p sai → danh sách đề cần gói MỌI cấp (trước chỉ nạp cấp lv → hub đọc dat(cấp khác).sp ném 'reading sp')
       const miss = av.filter(l => !dat(l)); if (miss.length) { await Promise.all(miss.map(l => App.loadScript(XP.lv[l] || C.XL[l]))).catch(() => {}); if (App.routeStale(tok)) return; }
       return hub();
     }
     S = { lv, e: +e, p, i: 0, ok: 0, best: 0, run: 0 };
+    if (p === 'wr' && C.manual) return writing();
     if (p === 'wr' || p === 'sp') return freeform();
     if (!(window.ST2 && ST2['lesson-question'] && ST2['feedback-correct'] && ST2['feedback-wrong'] && ST2['lesson-complete'] && window.QE && App.esQ)) return bad();
     const ex = dat(lv).e[S.e - 1]; S.items = p === 'rd' ? ex.c : ex.l; ask();

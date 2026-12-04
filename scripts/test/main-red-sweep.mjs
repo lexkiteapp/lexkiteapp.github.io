@@ -40,12 +40,14 @@ const lc = rd('scripts/test/live-check.mjs');
 ok(/deployLagMin/.test(lc) && /SW_GRACE_MIN/.test(lc) && /GITHUB_TOKEN/.test(rd('.github/workflows/health.yml')), 'health: sw.js lệch live trong khung gom deploy 180′ chỉ cảnh báo');
 ok(/on:[\s\S]*push:\s*\n\s+branches: \[main, stitch-quality\]/.test(rd('.github/workflows/stitch-quality-qc.yml')), 'stitch-quality-qc canh main');
 ok(/console\.error\(`✗ \$\{x\.f\.rel\}: \$\{String\(e\.code/.test(rd('scripts/footage/archive.mjs')), 'footage-archive: lỗi tải không còn im lặng');
-ok(/build-extension\.sh\s*\n\s+- name: Dựng lại dữ liệu native[^\n]*\n\s+run: node scripts\/native\/gen\.mjs\s*\n\s+- name: npm test/.test(rd('.github/workflows/content-factory.yml')) && /git add -A content web extension native android ios/.test(rd('scripts/factory/open-pr.sh')) && /git add -A content web extension native android ios/.test(rd('.github/workflows/content-factory.yml')), 'content-factory: dựng lại extension/app + dữ liệu native trước npm test và đưa vào PR bot (ext-sync / native gen --check đỏ ở collect)');
+ok(/build-extension\.sh\s*\n\s+- name: Dựng lại dữ liệu native[^\n]*\n\s+run: node scripts\/native\/gen\.mjs\s*\n\s+- name: npm test/.test(rd('.github/workflows/content-factory.yml')) && /git add -A content web extension native$/m.test(rd('scripts/factory/open-pr.sh')) && /git add -A content web extension native && git diff/.test(rd('.github/workflows/content-factory.yml')), 'content-factory: dựng lại extension/app + dữ liệu native trước npm test và đưa vào PR bot (ext-sync / native gen --check đỏ ở collect)');
 // vi-lint --fix chạy THẬT trong thư mục tạm: "constructor"/"toString" (khóa Object.prototype) không được bị thay bằng mã nguồn hàm (06/11: engine.js hỏng ở Xưởng nội dung); "hoá" → "hóa"
 { const { execFileSync } = await import('node:child_process'), os = await import('node:os'), path = await import('node:path'); const abs = path.resolve('scripts/vi-lint.mjs'), d = fs.mkdtempSync(path.join(os.tmpdir(), 'vilint-'));
   fs.mkdirSync(d + '/web/js', { recursive: true }); fs.copyFileSync('web/js/dictionary.js', d + '/web/js/dictionary.js');
+  fs.mkdirSync(d + '/content/factory', { recursive: true }); fs.writeFileSync(d + '/content/factory/grammar-quiz.json', '{"items":{"a":[{"explain":"hoá đơn"}]}}');
   fs.writeFileSync(d + '/web/js/x.js', "class A { constructor(a) {} toString() {} valueOf() {} }\n// hoá đơn, khoẻ\n");
   try { execFileSync('node', [abs, '--fix'], { cwd: d, stdio: 'pipe' }); } catch (e) { /* còn lỗi khác thì thôi – chỉ kiểm nội dung */ }
   const out = fs.readFileSync(d + '/web/js/x.js', 'utf8');
+  ok(fs.readFileSync(d + '/content/factory/grammar-quiz.json', 'utf8').includes('hóa đơn'), 'vi-lint --fix sửa cả nguồn của bank-gen.js (nếu không --check đỏ)');
   ok(out.includes('constructor(a)') && out.includes('toString()') && !out.includes('native code'), 'vi-lint --fix không phá constructor/toString'); ok(out.includes('hóa đơn') && out.includes('khỏe'), 'vi-lint --fix sửa hoá→hóa, khoẻ→khỏe'); }
 console.log(`main-red-sweep: ${n} kiểm tra PASS`);

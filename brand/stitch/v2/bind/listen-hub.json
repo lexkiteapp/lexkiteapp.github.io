@@ -8,11 +8,18 @@
   "max-w-[390px]": "",
   "min-h-screen": "min-h-0",
   "border-dashed": "border-transparent",
-  "fill-icon": ""
+  "fill-icon": "",
+  "text-[#B78900]": "text-[#8A6700]"
  },
  "cls": {
+  ":scope > main > div:nth-child(2) > section:nth-child(2) > div:nth-child(2) > div:nth-child(2) > span:nth-child(2)": {
+   "text-[#372700]": "'lt:text-[#372700] dk:text-[#FFCF7A]'"
+  },
   ":scope": {
    "justify-center": "'flex-col'"
+  },
+  ":scope > main > div:nth-child(2) > section:nth-child(4) > div:nth-child(2) > div:nth-child(2) > span": {
+   "lt:text-[#2BA39A]": "'lt:text-[#00706A]'"
   }
  },
  "text": {
