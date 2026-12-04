@@ -33,7 +33,7 @@ export const wdRow = (w, tl = 'es') => { const r = [w.word, w.pos, w.ipa, w.ex[t
 
 export function buildPath(pts, px, T = ES) {
   const D = T.D, X = T.G, words = pathWords(T), calls = fs.readdirSync(D + 'calls').filter(f => /^calls-\d+\.json$/.test(f)).sort().flatMap(f => readJSON(D + 'calls/' + f)), files = {}, ui = readJSON(D + 'path-ui.json');
-  const lvRank = { A1: 0, A2: 1, B1: 2, B2: 3, C1: 4, C2: 5 }, order = [...calls].sort((a, b) => lvRank[a.lv] - lvRank[b.lv]); // cuộc gọi dễ → khó theo ngày
+  const lvRank = { A1: 0, A2: 1, B1: 2, B2: 3, C1: 4 }, order = [...calls].sort((a, b) => lvRank[a.lv] - lvRank[b.lv]); // cuộc gọi dễ → khó theo ngày
   const lvs = [...new Set(pts.map(p => p.level))], plan = { g: pts.map(p => p.id), l: lvs.map(l => [l, pts.filter(p => p.level === l).length]), t: (px && px.length ? px : [{ i: '', p: [] }]).map(t => [t.i, t.p.length ? 1 : 0]), n: words.length, k: WORDS_MAX, c: order.map(c => c.id) };
   const days = pts.map((p, i) => planDay(i, plan));
   // Từ của lộ trình (lớn dần tới 3.000 lemma/ngôn ngữ) = JSON ở web/packs/<tl>/ (khóa '@packs/'), tải như App.loadPack: cùng tên miền trên web,

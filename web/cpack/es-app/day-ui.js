@@ -34,7 +34,7 @@
   const startKey = () => 'lk.' + TL + '.start', startAt = () => Math.max(0, Math.min(DAYS.length - 1, parseInt(ls(startKey()), 10) || 0)); // điểm bắt đầu do người học chọn (không đánh dấu xong ngày nào)
   const firstOpen = () => { const k = DAYS.findIndex((d, n) => n >= startAt() && !full(n, d)); return k < 0 ? DAYS.length - 1 : k; };
   const goalOf = n => ((X().cdl || {})[lang()] || (X().cdl || {}).en || [])[n] || ''; // "Sau bài này bạn có thể …" (data cando.json của tl)
-  const gxOf = id => { const at = l => ((X().gx || {})[l] || {})[id] || ((X().gx2 || {})[l] || {})[id]; return (at(lang()) || at('en') || [id])[0]; };
+  const gxOf = id => { const g = (X().gx || {})[lang()] || (X().gx || {}).en || {}; return (g[id] || [id])[0]; };
   const route = k => ((window.Target && Target.table(TL).routes) || {})[k] || '#/practice/' + TL; // luyện (vocab) · phát âm (skills) của tl
   const home = () => (window.Target && Target.homeOf(TL)) || '#/practice/' + TL + 'd';
   // "Đánh dấu xong" bước từ mới → thẻ tl vào Sổ từ/Ôn tập (SRS sẵn có lọc theo Target.cur(); cùng dạng thẻ bộ seed ở settings.js addTlSeed)
@@ -72,7 +72,6 @@
     for (const k of l !== 'en' ? [l, 'en'] : ['en']) if (!(X().wdl || {})[k]) tl.push(get('wd-' + k).then(j => { (X().wdl = X().wdl || {})[k] = j; }));
     for (const k of l !== 'en' ? [l, 'en'] : ['en']) if (!(X().cdl || {})[k]) tl.push(get('cd-' + k).then(j => { (X().cdl = X().cdl || {})[k] = j; }).catch(() => {})); // mục tiêu từng ngày (lười; thiếu → ẩn dòng 🎯)
     tl.push(App.loadScript(c.gx()[l])); // tên điểm ngữ pháp
-    if ((self.LK_GX2 || {})[TL]) tl.push(App.loadScript(self.LK_GX2[TL] + l + '.js'));
     const px = c.px(); if (px) tl.push(App.loadScript(px.pxl[l]), App.loadScript(px.base)); // tên chủ đề phát âm
     await Promise.all(tl);
   };

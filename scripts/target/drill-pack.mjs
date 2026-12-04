@@ -60,4 +60,4 @@ if (process.env.LT_URL) {
 } else if (process.argv.includes('--lt')) E('thiếu LT_URL – cổng LanguageTool bắt buộc cho câu điền từ ' + TL);
 else console.log('(bỏ qua LanguageTool – chưa có LT_URL; CI chạy đủ)');
 if (errs.length) { console.error('✗ drill-pack:\n  - ' + errs.slice(0, 60).join('\n  - ') + (errs.length > 60 ? `\n  … +${errs.length - 60}` : '')); process.exit(1); }
-console.log(`✓ drill-pack ${TL}: ${pts.length} điểm ${LVS[0]}–${LVS.at(-1)} · ${Object.values(dr).flat().length} câu · ${GX_LANGS.length} ngôn ngữ`);
+console.log(`✓ drill-pack ${TL}: ${pts.length} điểm A1–B1 · ${Object.values(dr).flat().length} câu · ${GX_LANGS.length} ngôn ngữ`);

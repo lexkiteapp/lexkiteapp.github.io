@@ -40,11 +40,4 @@ ok(wrongSeen, 'trả lời sai → phản hồi sai'); ok(whySeen, 'phản hồi
 ok(cloze > 0 && typed > 0, `phiên xen cả điền từ (${cloze}) và chia động từ (${typed})`);
 ok(!!$('#lsnAgain') && rewards.length === 1 && rewards[0].xp >= 10, 'màn kết + ghi thưởng một lần');
 ok(spoken.length > 0 && spoken.every(s => !/___|\(/.test(s)), 'đọc câu hoàn chỉnh (không còn ___ hay (động từ))');
-// cấp phát hành ngoài cpack (C1/C2: packs/fr/dr2.js + gx2-<ngôn ngữ>.js)
-for (const lv of ['C1', 'C2']) {
-  loaded.length = 0; await App.espr(lv, undefined, 'fr'); await tick(50);
-  const D = w.FRX.dr[lv] || [], bub = ($('#lsnBub') || { textContent: '' }).textContent;
-  ok(D.length > 90 && loaded.some(s => /^packs\/fr\/gx2-\w+\.js$/.test(s)) && !!$('#lsn.lsn-v2') && !!bub, `${lv}: ${D.length} câu từ packs/fr/dr2.js + giải thích gx2`);
-  ok(D.every(it => (w.FRX.gx2.en[it[1]] || [])[1]) && $('#lsn').textContent.includes(lv + ' · '), `${lv}: mọi câu có giải thích; chip hiện tên điểm ngữ pháp`);
-}
 w.close(); process.exit(fails ? 1 : 0);

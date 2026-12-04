@@ -9,14 +9,14 @@ const rj = f => JSON.parse(fs.readFileSync(f, 'utf8'));
 
 // (a) kế hoạch
 const { pts } = build('fr'), P = buildPath(pts, T.px ? buildPx('fr').topics : [], T), W = pathWords(T);
-ok(pts.length === 233 && ['B2', 'C1', 'C2'].map(l => pts.filter(p => p.level === l).length).join() === '40,34,31' && P.days.length === pts.length && P.days.every((d, n) => d[2] === pts[n].id && d[3] === pts[n].level), `${P.days.length} ngày = ${pts.length} điểm ngữ pháp A1–C2 (B2–C2 mở vì đủ câu điền từ), mỗi điểm đúng 1 ngày, theo thứ tự cấp`);
+ok(pts.length === 168 && pts.filter(p => p.level === 'B2').length === 40 && P.days.length === pts.length && P.days.every((d, n) => d[2] === pts[n].id && d[3] === pts[n].level), `${P.days.length} ngày = ${pts.length} điểm ngữ pháp A1–B2 (B2 mở vì đủ câu điền từ), mỗi điểm đúng 1 ngày, theo thứ tự cấp`);
 ok(P.days[0][0] === 0 && P.days.at(-1)[1] === Math.min(W.length, P.days.length * 8) && P.days.every((d, n) => (n === 0 || d[0] === P.days[n - 1][1]) && d[1] >= d[0] && d[1] - d[0] <= 8), `từ phủ liên tục ${P.days.at(-1)[1]}/${W.length} từ (seed + lô đã duyệt), ≤ 8 từ/ngày; phần sau vào Ôn tập qua "Từ mở rộng" của hub – cùng luật es-path`);
 ok(P.files['dy.js'].startsWith('self.FRX=self.FRX||{};FRX.dy=') && P.files['dy.js'].includes('FRX.dyp=function planDay'), 'dy.js (biến FRX) mang đúng hàm planDay của path-lib (một nguồn, trình duyệt tính lại ngày)');
 const HP = P.plan.t[0][0] !== ''; // fr có chủ đề phát âm (W3) → mỗi ngày có bước phát âm; chưa có → bước bỏ gọn
 ok(HP ? P.days.every(d => P.plan.t.some(t => t[0] === d[4])) : (P.plan.t.length === 1 && P.days.every(d => d[4] === '')), HP ? 'mỗi ngày có 1 chủ đề phát âm fr (W3) có thật trong gói px' : 'tl chưa có chủ đề phát âm → mọi ngày bỏ bước phát âm (chủ đề rỗng, không liên kết hỏng)');
 const cids = P.days.map(d => d[6]).filter(Boolean);
 ok(new Set(cids).size === cids.length && cids.length === Math.min(P.calls.length, Math.floor(P.days.length / CALL_EVERY)) && cids.every(id => P.calls.some(c => c.id === id)) && P.days.every((d, n) => !!d[6] === (n % CALL_EVERY === 4 && n / CALL_EVERY < P.calls.length)), `cuộc gọi: ${cids.length} lần (5 ngày một cuộc), mỗi cuộc đúng 1 lần, id có thật`);
-const lvr = { A1: 0, A2: 1, B1: 2, B2: 3, C1: 4, C2: 5 }, order = cids.map(id => lvr[P.calls.find(c => c.id === id).lv]);
+const lvr = { A1: 0, A2: 1, B1: 2, B2: 3, C1: 4 }, order = cids.map(id => lvr[P.calls.find(c => c.id === id).lv]);
 ok(order.every((v, i) => !i || v >= order[i - 1]), 'cuộc gọi đi từ dễ → khó theo ngày');
 { const slots = P.days.filter((d, n) => n % CALL_EVERY === 4), hi = slots.filter(d => lvr[P.calls.find(c => c.id === d[6])?.lv] > lvr[d[3]]).map(d => d[2]);
   ok(slots.every(d => d[6]) && !hi.length, `mọi ô gọi (${slots.length}, 5 ngày một cuộc) đều có cuộc gọi, cấp cuộc gọi ≤ cấp ngày` + (hi.length ? ': vượt cấp ở ' + hi.join(', ') : '')); }
