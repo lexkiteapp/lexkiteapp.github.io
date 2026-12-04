@@ -25,7 +25,29 @@
     "drill": "ok"
    }
   ],
-  "m2": [],
+  "m2": [
+   {
+    "name": "lexkite-media-2-20261204.bundle",
+    "repo": "lexkiteapp/lexkite-media-2",
+    "at": "2026-12-04T04:11:03.410Z",
+    "head": "2b20d982179821e1aa58ee9c52272bec0c5a164c",
+    "tree": "660baa65908e27411814b6afe2eb788cd75918fa",
+    "files": 97598,
+    "sha256": "e96f05694a9282b8d11cdd547bbce708fd67a99b8b6917ce289ef2980e615449",
+    "size": 2225404050,
+    "copies": [
+     {
+      "driveId": 49,
+      "fileId": "1PE8LHO960QSrJAdEP1WcWFkEseHhIrSf"
+     },
+     {
+      "driveId": 24,
+      "fileId": "1wXOP0ZezJQJswduzTvZMoOMvApYfGzMh"
+     }
+    ],
+    "drill": "ok"
+   }
+  ],
   "m4": [
    {
     "name": "lexkite-media-4-20261203.bundle",
@@ -3513,5 +3535,5 @@
    }
   ]
  },
- "updated": "2026-12-03T23:34:40.251Z"
+ "updated": "2026-12-04T04:11:03.888Z"
 }

@@ -1,7 +1,7 @@
 // Test máy gác đúng page · ngôn ngữ · giờ (functions/api/_social_audit.js, chủ 23/11). Chạy: node scripts/test/social-audit.mjs
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { auditPosts, postViolation, clipLang, purgeWrongLang, healChanCfg, dedupePlan, dedupeYt } from '../../functions/api/_social_audit.js';
+import { auditPosts, postViolation, clipLang, purgeWrongLang, healChanCfg, dedupePlan, dedupeYt, auditDb } from '../../functions/api/_social_audit.js';
 import { peakOk, peakSlot, zonedToMs, LANG_TZ, schedule, capCfg, normCfg } from '../../functions/api/_distribution.js';
 import { slotAt, YT_SLOTS, MAIN_SLOTS } from '../../functions/api/youtube.js';
 let n = 0; const ok = (c, m) => { assert.ok(c, m); n++; };
@@ -94,4 +94,14 @@ ok(/state NOT IN \('failed', 'cancelled', 'skipped'\)/.test(fs.readFileSync('fun
   await dedupeYt(db, nowY, true); const st = (c, ch) => sql.prepare('SELECT state, err FROM dist_social WHERE clip = ? AND channel_id = ?').get(c, ch);
   ok(st('lib', 'gc-youtube-25').err === 'reup-yt' && st('lib', 'gc-youtube-26').state === 'skipped' && st('sup', 'gc-youtube-25').state === 'pushed' && st('sup', 'gc-youtube-26').state === 'skipped' && st('sup', 'gc-youtube-30').state === 'planned' && st('ok1', 'gc-youtube-25').state === 'planned' && st('pl', 'gc-youtube-26').state === 'skipped' && sql.prepare("SELECT COUNT(*) n FROM yt_plan WHERE clip = 'pl'").get().n === 1, 'reup apply: giữ bản đã tải/gửi/kế hoạch, gỡ bản GrabCast YouTube tương lai, cùng kênh không tính');
   ok((await dedupeYt(db, nowY, true)).cancelled_social === 0, 'reup chạy lại → 0 (idempotent)'); }
+{ // yt_plan + yt_queue cùng kênh cùng clip = một bài (không phải dup-clip); hai bài thật (dist_social + kế hoạch khác clip cùng tiêu đề) vẫn bị bắt
+  const { DatabaseSync } = await import('node:sqlite'); const sql = new DatabaseSync(':memory:');
+  sql.exec('CREATE TABLE yt_chan_cfg (channel_id TEXT, cfg TEXT); CREATE TABLE dist_ext (channel_id TEXT, platform TEXT, title TEXT, status TEXT); CREATE TABLE yt_channel (channel_id TEXT, title TEXT, status TEXT); CREATE TABLE dist_social (clip TEXT, channel_id TEXT, slot_ms INTEGER, state TEXT); CREATE TABLE yt_plan (clip TEXT, channel_id TEXT, slot_ms INTEGER); CREATE TABLE yt_queue (clip TEXT, channel_id TEXT, publish_at TEXT, status TEXT)');
+  const db = { prepare: q => ({ bind: (...p) => ({ all: async () => ({ results: sql.prepare(q).all(...p) }) }) }) }, t = Date.parse('2026-12-05T22:00:00Z');
+  sql.prepare("INSERT INTO yt_channel VALUES ('UC1', 'Lexkite English', 'ok')").run();
+  sql.prepare("INSERT INTO yt_queue VALUES ('a', 'UC1', ?, 'queued')").run(new Date(t).toISOString()); sql.prepare("INSERT INTO yt_plan VALUES ('a', 'UC1', ?)").run(t);
+  const one = await auditDb(db, [{ id: 'a', title: 'A' }, { id: 'b', title: 'A' }], t - 864e5);
+  ok(one.posts === 1 && !one.summary['dup-clip'] && !one.summary['dup-title'] && !one.summary['over-day'], `kế hoạch + hàng tải = một bài (${JSON.stringify(one.summary)})`);
+  sql.prepare("INSERT INTO yt_plan VALUES ('b', 'UC1', ?)").run(t + 36e5);
+  const two = await auditDb(db, [{ id: 'a', title: 'A' }, { id: 'b', title: 'A' }], t - 864e5); ok(two.posts === 2 && two.summary['dup-title'] === 1, 'bài thứ hai thật vẫn bị bắt'); }
 console.log(`✓ social-audit: ${n} kiểm`);
