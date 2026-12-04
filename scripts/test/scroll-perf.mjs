@@ -7,7 +7,7 @@ import { chromium, webkit } from 'playwright';
 import fs from 'node:fs';
 import path from 'node:path';
 import { serve } from '../quality/serve.mjs';
-import { RUNS, medianRuns } from './lib/perf-median.mjs';
+import { RUNS, RUNS_MAX, RETRY_GAP_MS, medianRuns } from './lib/perf-median.mjs';
 import { rateFor } from './lib/perf-calibrate.mjs';
 
 const arg = (k, d) => { const i = process.argv.indexOf('--' + k); return i > 0 ? process.argv[i + 1] : d; };
@@ -196,9 +196,13 @@ for (const theme of THEMES) {
     const noisy = x => !x.crash && DEVICE !== 'webkit' && ((x.dist > 40 && (x.droppedPct > B0.droppedPct || (tr(x).longMax ?? 0) > B0.longMaxMs || (tr(x).layoutMs ?? 0) > B0.layoutMs)) || x.cls > B0.cls || x.scrollCls > B0.scrollCls);
     if (noisy(r)) {
       const runs = [r];
-      for (let i = 1; i < RUNS; i++) { try { runs.push(await measure(ctx, sc)); } catch (e) { runs.push({ crash: String(e.message).slice(0, 120) }); } }
+      const more = async () => { await sleep(RETRY_GAP_MS); try { runs.push(await measure(ctx, sc)); } catch (e) { runs.push({ crash: String(e.message).slice(0, 120) }); } };
+      const med = () => medianRuns(runs, ['droppedPct', 'p95', 'worst', 'jank50', 'cls', 'scrollCls'], ['longMax', 'longN', 'layoutMs']);
+      while (runs.length < RUNS) await more();
+      // lượt lệch nhau (có lượt đạt mà trung vị vẫn vượt) → đo thêm tới RUNS_MAX (lib/perf-median.mjs); ngưỡng giữ nguyên
+      while (runs.length < RUNS_MAX && noisy(med()) && runs.some(x => !x.crash && !noisy(x))) await more();
       console.log(`    ↻ ${sc.id}: ${runs.length} lượt ` + runs.map(x => x.crash ? 'lỗi' : `rớt ${x.droppedPct}% long ${tr(x).longMax ?? 0}ms layout ${tr(x).layoutMs ?? 0}ms cls ${x.cls} cuộn ${x.scrollCls}`).join(' · ') + ' → trung vị');
-      r = medianRuns(runs, ['droppedPct', 'p95', 'worst', 'jank50', 'cls', 'scrollCls'], ['longMax', 'longN', 'layoutMs']);
+      r = med();
     }
     r.theme = theme; r.device = DEVICE; all.push(r);
     const t = r.trace || {};

@@ -1,0 +1,144 @@
+{
+ "v": 1,
+ "tl": "ko",
+ "variant": "ko-KR",
+ "status": "reviewed",
+ "source": {
+  "name": "Wiktionary (ko) – 부록:자주 쓰이는 한국어 낱말 5800 (국립국어원 한국어 학습용 어휘) + FrequencyWords ko_full",
+  "url": "https://ko.wiktionary.org/w/index.php?title=%EB%B6%80%EB%A1%9D%3A%EC%9E%90%EC%A3%BC_%EC%93%B0%EC%9D%B4%EB%8A%94_%ED%95%9C%EA%B5%AD%EC%96%B4_%EB%82%B1%EB%A7%90_5800&action=raw",
+  "license": "CC BY-SA 4.0 (Wiktionary) – chỉ dùng danh sách/thứ hạng để chọn từ; ghi công trong spec"
+ },
+ "words": [
+  {
+   "word": "운전사",
+   "pos": "n",
+   "pron": "운전사",
+   "romaja": "unjeonsa",
+   "topik": 2,
+   "hanja": "運轉士",
+   "ipa": "undʑʌnsa",
+   "gl": {
+    "vi": "tài xế",
+    "en": "driver",
+    "es": "conductor",
+    "pt": "motorista",
+    "fr": "chauffeur",
+    "de": "Fahrer",
+    "id": "pengemudi",
+    "th": "คนขับรถ",
+    "zh": "司机",
+    "ja": "運転手",
+    "ko": "운전사",
+    "hi": "ड्राइवर",
+    "ar": "سائق",
+    "ru": "водитель",
+    "tr": "sürücü"
+   },
+   "ex": {
+    "ko": "그는 버스 운전사예요.",
+    "en": "He is a bus driver."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "gemini-3.6-flash"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "spot": true
+   },
+   "rank": 2233
+  },
+  {
+   "word": "반하다",
+   "pos": "v",
+   "pron": "반하다",
+   "romaja": "banhada",
+   "topik": 3,
+   "conj": "하",
+   "ipa": "panhada",
+   "gl": {
+    "vi": "bị thu hút",
+    "en": "to be attracted to",
+    "es": "enamorarse",
+    "pt": "encantar-se",
+    "fr": "être attiré",
+    "de": "sich verlieben",
+    "id": "tertarik pada",
+    "th": "หลงใหล",
+    "zh": "倾心",
+    "ja": "惚れる",
+    "ko": "반하다",
+    "hi": "आकर्षित होना",
+    "ar": "ينجذب",
+    "ru": "влюбиться",
+    "tr": "aşık olmak"
+   },
+   "ex": {
+    "ko": "그는 그녀에게 반했어요.",
+    "en": "He fell for her."
+   },
+   "exForm": "반했어요",
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "gemini-3.6-flash"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 2536
+  },
+  {
+   "word": "예외",
+   "pos": "n",
+   "pron": "예외",
+   "romaja": "yeoe",
+   "topik": 3,
+   "hanja": "例外",
+   "ipa": "jewe",
+   "gl": {
+    "vi": "ngoại lệ",
+    "en": "exception",
+    "es": "excepción",
+    "pt": "exceção",
+    "fr": "exception",
+    "de": "Ausnahme",
+    "id": "pengecualian",
+    "th": "ข้อยกเว้น",
+    "zh": "例外",
+    "ja": "例外",
+    "ko": "예외",
+    "hi": "अपवाद",
+    "ar": "استثناء",
+    "ru": "исключение",
+    "tr": "istisna"
+   },
+   "ex": {
+    "ko": "이 규칙에는 예외가 있어요.",
+    "en": "There is an exception to this rule."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "gemini-3.6-flash"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 2750
+  }
+ ]
+}

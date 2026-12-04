@@ -360,7 +360,7 @@ def react(p):   # Say it like a native (content/say-native/series.json, docs/SAY
         assert not any(bad in l['text'].lower() for l in lines), ('dont line would be voiced', dn['text'])
         assert not (rude and any(bad in o.lower() for o in q['options'])), ('rude line in the quiz', dn['text'])
     out = dict(lines=lines, teacher=S_['teacher'], pose=dict(clip=it['pose'], after='h'),
-                data=dict(**({'short': True} if short else {}), key=it['key'], say=it['say'], ipa=ipa, define=dfn, reg=it['reg'], mean=it['mean'], when=it['when'], swap=sw,
+                data=dict(**({'short': True, 'scene': S_['topic']} if short else {}), key=it['key'], say=it['say'], ipa=ipa, define=dfn, reg=it['reg'], mean=it['mean'], when=it['when'], swap=sw,
                           dont=dn and dict(text=shown, reg=dn['reg'], masked=rude), quiz=dict(stem=q['ask'], options=q['options'], answer=q['answer'])),
                 cta=cta('phrases', '#/phrases', 'Learn real phrases'), hook=dict(line='h', text=hook), src=dict(say=S_['id'], key=it['key'], item=k_.index(p['key'])))
     if p.get('lang'):   # situation opener on an L1 page: same English lesson; the hook and the phrase also in the page language, post copy in that language
