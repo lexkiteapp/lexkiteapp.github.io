@@ -33,9 +33,12 @@ if EP['template'] in ('rule', 'band', 'progress'): o.layout = 'corner'   # rule:
 elif o.format == 'short' and not o.layout and MIX.get('layout'): o.layout = MIX['layout']
 if EP['template'] == 'slang' and o.layout == 'bubble': o.layout = 'corner'   # Slang Card: the strong expression is the hook – the teacher stays big (mix.py never picks bubble for it)
 TINT = _TJ['tints'][EP['template']]   # series colour: the big canvas blob carries it, so each series is recognisable from frame 0
+OPENER = EP['template'] == 'react' and bool(EP['data'].get('short')) and o.format == 'short'   # situation openers: big teacher, captions over the chest, scene background
+if OPENER: o.layout = 'opener'
 HG = json.load(open(f'{o.host}/geom.json')); EMBED = o.format == 'wide'
 LAYOUTS = dict(   # same cards / timing; only where the card region, captions and teacher sit (owner 29/10: varied layouts)
     corner=dict(region=[60, 324, 960, 1150], cap=[60, 1168, 960, 1282], host_h=640, host_cx=540),
+    opener=dict(region=[60, 300, 960, 1120], cap=[60, 1385, 960, 1495], host_h=820, host_cx=540),
     side=dict(region=[60, 324, 960, 1150], cap=[510, 1196, 960, 1364], cap_rows=2, host_h=760, host_cx=260),
     bubble=dict(region=[60, 324, 960, 1396], cap=[60, 1410, 610, 1496], host_h=744, host_cx=None, bubble=[632, 1440, 1032, 1840]))
 FMT = dict(short=dict(W=1080, H=1920, chip=[60, 236], safe=[48, 232, 960, 1497], **LAYOUTS[o.layout or 'corner']),
@@ -301,6 +304,7 @@ def end_card():
         c.add(dict(type='cta', lines=[cta['say']], size=S['body'], box=[PAD, 0, PAD + c.inner, 0], **{'in': cue(t_url)}), 118)
         q = 220; c.add(dict(type='img', src='qr.png', radius=24, box=[PAD + (c.inner - q) / 2, 0, PAD + (c.inner + q) / 2, 0], **{'in': cue(t_url)}), q, gap=14)
         c.text([['lexkite.com', 'muted']], S['sub'], t_url, align='c')
+        if OPENER: c.text([['+ Follow for real-life English', 'primary']], S['sub'], t_url, align='c')
     c.place(t_in, None, 'a')
 
 
@@ -1108,7 +1112,7 @@ if EP['template'] == 'guess':   # picture from content/lexicon/img.json (license
     from PIL import Image as _I; _I.open(raw_).convert('RGBA').save(f'{o.public}/pic.png'); os.remove(raw_)
 
 # ---------------- props + QC timeline ----------------
-props = dict(w=W, h=H, fps=FPS, durationInFrames=NF, theme=THEME, tint=TINT, canvas=int(MIX.get('canvas', 0)), layout=LAYOUT, format=o.format, total=TOTAL, nodes=NODES, caps=CAPS, capBox=FMT['cap'], host=HOST, audio='voice.wav')
+props = dict(w=W, h=H, fps=FPS, durationInFrames=NF, theme=THEME, tint=TINT, canvas=int(MIX.get('canvas', 0)), layout=LAYOUT, format=o.format, total=TOTAL, scene=EP['data'].get('scene') if OPENER else None, nodes=NODES, caps=CAPS, capBox=FMT['cap'], host=HOST, audio='voice.wav')
 json.dump(props, open(o.out, 'w'))
 json.dump(dict(ep=EP['id'], template=EP['template'], theme=THEME, layout=LAYOUT, format=o.format, fps=FPS, total=TOTAL, nf=NF, safe=FMT['safe'], region=FMT['region'], cap_box=FMT['cap'],
                lines={k: dict(t0=v['t0'], t1=v['t1'], text=v['text'], words=v['words'], interp=v['interp'], whisper=v['whisper'], pause=v['pause'],
