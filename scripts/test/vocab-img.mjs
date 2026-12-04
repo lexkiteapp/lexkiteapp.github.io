@@ -388,6 +388,12 @@ else:
   ok((wf.match(/GROQ_POOL: \$\{\{ secrets\.GROQ_POOL \}\}/g) || []).length >= 3 && (wf.match(/GEMINI_POOL: \$\{\{ secrets\.GEMINI_POOL \}\}/g) || []).length >= 3, 'prep/shard/fill nhận GROQ_POOL + GEMINI_POOL');
   ok(/scene\.mjs --gaps 1000000 --shard 0\/1/.test(wf) && /m=\$\(\( \(G \+ 39\) \/ 40 \)\)/.test(wf), 'plan: số việc theo số nghĩa vẽ được, 0 nghĩa → bỏ lượt (không cài giám khảo 10 máy cho 1 nghĩa)');
 }
+// 03/12: --gaps phủ mọi nghĩa trừ hư từ (cụm từ + vật cụ thể); nghĩa có thẻ cảnh → kind 'scene' (cùng giám khảo, đăng được)
+{ const sc = await import('../vocab-img/scene.mjs'), src = rd('scripts/vocab-img/scene.mjs');
+  const e = { w: 'machine', pos: 'n', level: 'A1', def: 'a device with moving parts that does a job', ex: 'The machine is working.' };
+  ok(sc.kind('machine#n', e, 'noun.artifact', { ps: 'a man loads clothes into a washing machine', v: sc.SCENE_V }) === 'scene', 'vật cụ thể đã có thẻ cảnh → scene');
+  ok(/kind\(k, e, \(sel\[k\] \|\| \[\]\)\[1\]\) !== 'concept'\)/.test(src) && !/\['n', 'v', 'adj', 'adv'\]\.includes\(e\.pos\) && kind/.test(src), '--gaps không lọc bỏ cụm từ / vật cụ thể');
+}
 // Hồi quy: bài học đọc chỉ mục ảnh v2 (`j.m`) trong khi lexicon-img.json đã là v3 (đầu + mảnh) → dạng "pic" không bao giờ sinh. Chạy trên chỉ mục v3 THẬT.
 {
   const head = J('web/js/lexicon-img.json'), store = { 'lk.vimg': '1' }, D = { theme: 'light' };

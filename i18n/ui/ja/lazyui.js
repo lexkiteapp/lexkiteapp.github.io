@@ -575,6 +575,7 @@
 "Phản ánh với quản lý phòng gym về lớp tập bị hủy":"中止になったクラスについてジム支配人への苦情",
 "Phản đối":"反対",
 "Phần nghe":"リスニングのパート",
+"Phần nghe: {n}":"リスニングのパート：{n}",
 "Phần quảng cáo chưa tải xong – thử lại sau vài giây.":"広告設定をまだ読み込んでいます。数秒後にもう一度お試しください。",
 "Phỏng vấn Senior Developer":"Senior Developer の面接",
 "Phỏng vấn vị trí Marketing":"マーケティング職の面接",

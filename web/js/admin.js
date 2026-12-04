@@ -112,7 +112,7 @@
     'Xóa vĩnh viễn dữ liệu đồng bộ?': 'Permanently delete synced data?', 'Xóa toàn bộ dữ liệu đồng bộ của {e}. Tài khoản Google không bị ảnh hưởng. Không thể hoàn tác.': 'This deletes all synced data of {e}. The Google account is not affected. This cannot be undone.',
     'Xóa vĩnh viễn': 'Delete permanently', 'Đã xóa dữ liệu của {e}': 'Deleted data of {e}', 'Không xóa được: {e}': 'Could not delete: {e}', '(không tên)': '(no name)', '👑 Quản trị': '👑 Admin', 'Người học': 'Learner', 'Quản trị': 'Admin',
     'Ngày tạo': 'Created', 'Hoạt động gần nhất': 'Last active', 'Số lần vào (đồng bộ)': 'Visits (sync)', 'Dữ liệu đồng bộ': 'Synced data', '{b} · {n} phần': ['{b} · {n} part', '{b} · {n} parts'],
-    '📚 Học tập': '📚 Learning', 'Chuỗi ngày': 'Streak', 'Ngày đã học': 'Study days', 'Lượt ôn': 'Reviews', 'Từ mới': 'New words', 'Bài luyện': 'Quizzes', 'Bài đọc': 'Readings', 'Từ đã nói': 'Words spoken', 'Huy hiệu': 'Badges',
+    '📚 Học tập': '📚 Learning', 'Chuỗi ngày': 'Streak', 'Ngày đã học': 'Study days', 'Lượt ôn': 'Reviews', 'Từ mới': 'New words', 'Bài luyện': 'Quizzes', 'Bài đọc': 'Readings', 'Phần nghe': 'Listening parts', 'Từ đã nói': 'Words spoken', 'Huy hiệu': 'Badges',
     'Ngày học gần nhất: {d}': 'Last study day: {d}', '🗂️ Tài liệu đồng bộ': '🗂️ Synced documents', 'Phần': 'Part', 'Dung lượng': 'Size', 'Cập nhật': 'Updated', '({n} gói thẻ)': ['({n} card pack)', '({n} card packs)'], 'Không có dữ liệu đồng bộ': 'No synced data',
     '🗑 Xóa dữ liệu': '🗑 Delete data', '✉️ Gửi email': '✉️ Email', 'Chi tiết người dùng': 'User details',
     'Bị khóa đồng bộ': 'Sync blocked', 'Bị khóa': 'Blocked', 'Nhãn & Ghi chú nội bộ': 'Tags & Internal notes', 'Nhập nhãn mới…': 'New tag…', '+ Thêm nhãn': '+ Add tag', 'Xóa nhãn': 'Remove tag', 'Gợi ý:': 'Suggestions:',
@@ -1083,7 +1083,7 @@
           <textarea class="u-notes-txt" id="uNotes" placeholder="${L('Ghi chú riêng của admin về người dùng này (chỉ admin thấy)…')}" maxlength="2000">${esc(u.notes || '')}</textarea>
         </div>
 
-        ${LR ? `<div class="u-section"><h4 class="u-h" style="margin-top:0">${L('📚 Học tập')}</h4><div class="u-stats">${[['⭐', 'XP', num(LR.xp)], ['🔥', L('Chuỗi ngày'), num(LR.streak)], ['📅', L('Ngày đã học'), num(LR.studyDays)], ['🃏', L('Lượt ôn'), num(LR.reviews)], ['🌱', L('Từ mới'), num(LR.newWords)], ['🎯', L('Bài luyện'), num(LR.quizzes)], ['📖', L('Bài đọc'), num(LR.readings)], ['🎙️', L('Từ đã nói'), num(LR.spoken)], ['🏅', L('Huy hiệu'), num(LR.badges)]].map(([i, k, v]) => `<div><span>${i} ${k}</span><b>${v}</b></div>`).join('')}</div>${LR.lastStudy ? `<p class="tiny muted" style="margin-top:.4rem">${L('Ngày học gần nhất: {d}', { d: esc(LR.lastStudy) })}</p>` : ''}</div>` : ''}
+        ${LR ? `<div class="u-section"><h4 class="u-h" style="margin-top:0">${L('📚 Học tập')}</h4><div class="u-stats">${[['⭐', 'XP', num(LR.xp)], ['🔥', L('Chuỗi ngày'), num(LR.streak)], ['📅', L('Ngày đã học'), num(LR.studyDays)], ['🃏', L('Lượt ôn'), num(LR.reviews)], ['🌱', L('Từ mới'), num(LR.newWords)], ['🎯', L('Bài luyện'), num(LR.quizzes)], ['📖', L('Bài đọc'), num(LR.readings)], ['🎧', L('Phần nghe'), num(LR.listens)], ['🎙️', L('Từ đã nói'), num(LR.spoken)], ['🏅', L('Huy hiệu'), num(LR.badges)]].map(([i, k, v]) => `<div><span>${i} ${k}</span><b>${v}</b></div>`).join('')}</div>${LR.lastStudy ? `<p class="tiny muted" style="margin-top:.4rem">${L('Ngày học gần nhất: {d}', { d: esc(LR.lastStudy) })}</p>` : ''}</div>` : ''}
 
         <div class="u-section">
           <h4 class="u-h" style="margin-top:0">${L('🗂️ Tài liệu đồng bộ')}</h4>

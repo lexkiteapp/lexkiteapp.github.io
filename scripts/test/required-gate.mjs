@@ -136,6 +136,7 @@ ok(!prCapable('name: a\non:\n  workflow_run:\n    workflows: [b]\njobs: {}\n'), 
   const d = (runs, now = 1001e3, shas = ['a', 'b', 'c', 'd', 'n']) => dirtyShas({ shas, runs, seen, now });
   ok(d([]).join() === 'n', 'không đổi gì → chỉ sha mới');
   ok(!d([R('a', 'completed', 'success', 1001e3), R('a', 'in_progress', null, 900e3, 'x')]).includes('a'), 'pending + lượt khác của sha còn chạy + lượt vừa xong xanh → bỏ qua (gate chỉ có thể vẫn pending)');
+  ok(d([R('a', 'completed', 'success', 1001e3), R('a', 'queued', null, 900e3, 'x')], 1000e3 + 5 * 60e3).includes('a'), 'pending đã 5 phút + lượt xong + lượt còn xếp hàng → vẫn đánh giá lại (không đóng băng status, 04/12)');
   ok(d([R('a', 'completed', 'failure', 1001e3), R('a', 'in_progress', null, 900e3, 'x')]).includes('a'), 'lượt vừa xong ĐỎ → đánh giá ngay dù còn lượt chạy');
   ok(d([R('a', 'completed', 'success', 1001e3), R('a', 'completed', 'success', 900e3, 'x')]).includes('a'), 'lượt cuối của sha xong → đánh giá (lên xanh)');
   ok(d([R('b', 'queued', null, 1001e3)]).includes('b'), 'gate xanh nhưng có lượt chạy lại mới → đánh giá (về pending)');

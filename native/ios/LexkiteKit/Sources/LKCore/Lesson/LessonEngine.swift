@@ -483,6 +483,7 @@ public struct LessonSession: Sendable {
     public private(set) var firstOk: [String] = []
     public private(set) var log: [Log] = []
     public let maxRetry: Int, ease: Bool
+    public static let seenMax = 3 // số lần tối đa một từ xuất hiện trong một bài (bài gốc + lỗi cũ)
 
     public init(_ items: [LessonItem], maxRetry: Int = 2, ease: Bool = false) { q = items; total = items.count; self.maxRetry = maxRetry; self.ease = ease }
     public var cur: LessonItem? { q.first }
@@ -512,9 +513,17 @@ public struct LessonSession: Sendable {
             return Answered(ok: true, combo: combo, requeued: nil, free: nil)
         }
         combo = 0; wrong[k, default: 0] += 1; firstOk.removeAll { $0 == k }
-        let again = it.retry < maxRetry
-        if again { var c = it; c.retry += 1; q.append(c) } else { solved += 1 }
-        return Answered(ok: false, combo: 0, requeued: again, free: nil)
+        // Lỗi cũ có giãn cách (LX-1015, như web/js/lesson/engine.js): không hỏi lại ngay cùng đề, không cạnh bài cùng từ, mỗi từ ≤ seenMax lần/bài
+        let w = LessonEngine.norm(it.word)
+        func sameW(_ x: LessonItem) -> Bool { (x.card != nil ? LessonEngine.norm(x.word) : "#" + LessonEngine.norm(x.word)) == k }
+        let seen = log.filter { LessonEngine.norm($0.word) == w }.count + q.filter(sameW).count
+        var at = -1
+        if it.retry < maxRetry && seen < LessonSession.seenMax {
+            var i = q.count
+            while i >= 1 { if !sameW(q[i - 1]) && (i == q.count || !sameW(q[i])) { at = i; break }; i -= 1 }
+        }
+        if at >= 0 { var c = it; c.retry += 1; q.insert(c, at: at) } else { solved += 1 }
+        return Answered(ok: false, combo: 0, requeued: at >= 0, free: nil)
     }
     public mutating func skip() {
         guard !q.isEmpty else { return }

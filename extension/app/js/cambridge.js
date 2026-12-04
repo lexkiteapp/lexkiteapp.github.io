@@ -111,7 +111,7 @@
     if (b[key] == null || pct > b[key]) b[key] = pct;
     $('#camRes').innerHTML = `<div class="card"><h3 style="margin-top:0">${t('Kết quả: {a}/{b} câu đúng ({p}%)', { a: right, b: total, p: pct })}</h3><p class="small muted" style="margin:0">${t('Xem lời giải dưới từng câu. Phần viết có nhận xét riêng ngay dưới bài.')}</p></div>`;
     if (window.QT) QT.record('cb', all, p === 'listening' ? null : $('.lq-wrap', body));
-    App.reward({ quizzes: 1, xp: Game.xpFor('set', { right, total }) });
+    App.reward({ quizzes: 1, [p === 'listening' ? 'listens' : 'readings']: 1, xp: Game.xpFor('set', { right, total }) }); // bài Listening/Reading & Writing → đếm vào thống kê nghe/đọc
   }
   // Phản hồi viết: số từ, ý bắt buộc, từ nối, tiêu chí cấp, bài mẫu, AI (tùy chọn)
   function writeFb(T, x, k, body) {

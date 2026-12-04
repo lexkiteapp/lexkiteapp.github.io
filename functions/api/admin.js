@@ -34,7 +34,7 @@ export const ghApi = async (env, u, f = fetch) => {
 };
 // Quảng cáo (docs/ADS.md): cờ công khai + khóa chỉ quản trị (eCPM ước tính USD/1000 lượt, ngưỡng cổng giữ chân %, cỡ mẫu tối thiểu, checklist sẵn sàng)
 const ADS_KEYS = [...ADS_PUBLIC, 'ads_ecpm_web', 'ads_ecpm_android', 'ads_ecpm_ios', 'ads_guard_pct', 'ads_guard_min', 'ads_ready', 'ads_meta_capi']; // ads_meta_capi = '1' bật chuyển lượt cài/kích hoạt sang Meta CAPI (functions/api/_meta_capi.js; KHÔNG công khai ở /api/config) // ads_ready = JSON trạng thái nhập tay của thẻ "Sẵn sàng bật quảng cáo" (duyệt AdSense/AdMob, IRS, CMP…) – không phải cờ, không tới /api/config
-const CONFIG_KEYS = ['banner', 'banner_url', 'banner_level', 'ai_user', 'ai_anon', 'ai_global', 'alert_errors', 'note', 'hit_rate', 'vocab_img', 'vocab_img_pct', 'ret', 'ret_pct', 'ux1', 'ux1_pct', 'offline_pack', 'pt_pilot', 'es_course', 'es_course_pct', 'es_kill', 'fr_course', 'fr_course_pct', 'fr_kill', 'ja_course', 'ja_course_pct', 'ja_kill', 'ko_course', 'ko_course_pct', 'ko_kill', 'importdeck', 'rem_lsn', 'ret_tmr', ...ADS_KEYS];
+const CONFIG_KEYS = ['banner', 'banner_url', 'banner_level', 'ai_user', 'ai_anon', 'ai_global', 'alert_errors', 'note', 'hit_rate', 'vocab_img', 'vocab_img_pct', 'ret', 'ret_pct', 'ux1', 'ux1_pct', 'offline_pack', 'pt_pilot', 'pt_course', 'pt_course_pct', 'pt_kill', 'es_course', 'es_course_pct', 'es_kill', 'fr_course', 'fr_course_pct', 'fr_kill', 'ja_course', 'ja_course_pct', 'ja_kill', 'ko_course', 'ko_course_pct', 'ko_kill', 'importdeck', 'rem_lsn', 'ret_tmr', ...ADS_KEYS];
 const DAY = 86400e3;
 // Ngôn ngữ giao diện quản trị: máy khách gửi ui: 'vi' | 'en' (thiếu = 'vi', tương thích cũ) – chỉ áp cho vài câu hiển thị
 const tx = (b, vi, en) => (b && b.ui === 'en' ? en : vi);
@@ -473,6 +473,7 @@ export const OPS = {
         const g = d.game || {}, tot = g.total || {}, ls = learnSummary(d); // ngày học = stats ∪ game.days (khóa ngày địa phương), chuỗi tính cả ngày đóng băng – functions/api/_streak.js
         const { studyDays, lastStudy, streak } = ls;
         learn = { xp: g.xp || 0, studyDays, lastStudy, streak, reviews: tot.reviews || 0, newWords: tot.newWords || 0, quizzes: tot.quizzes || 0, readings: tot.readings || 0, spoken: tot.spoken || 0, badges: Object.keys(g.badges || {}).length, chunks: top.chunks || 0 };
+        learn.listens = tot.listens != null ? tot.listens || 0 : Object.values(g.days || {}).reduce((a, x) => a + (+(x && x.listens) || 0), 0); // phần nghe (bản cũ chưa có total.listens → cộng theo ngày)
       }
     }
     // Ngăn chi tiết: quyền AI, báo lỗi người này gửi, thông báo đã đọc, dòng thời gian (gộp từ các mốc sẵn có – không đọc bảng lớn)

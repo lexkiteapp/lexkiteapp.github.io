@@ -83,6 +83,7 @@ node scripts/test/next-step.mjs
 node scripts/confidence/build.mjs
 node scripts/test/confidence.mjs
 node scripts/test/lesson.mjs
+node scripts/test/lesson-repeat.mjs
 node scripts/test/lesson-top1.mjs
 node scripts/test/mic-exclusive.mjs
 node scripts/factory/build-grammar-bank.mjs --check
@@ -362,6 +363,7 @@ node scripts/target/exam-es-check.mjs --tl fr
 node scripts/test/es-exam.mjs
 node scripts/test/fr-exam.mjs
 node scripts/test/pt-exam.mjs
+node scripts/test/ko-exam.mjs
 node scripts/test/pt-practice.mjs
 node scripts/test/grammar-inventory.mjs
 node scripts/grammar/build-lazy-idx.mjs
@@ -593,4 +595,5 @@ node scripts/test/social-reliability.mjs
 node scripts/test/social-import-token.mjs
 node scripts/test/first-lesson.mjs
 node scripts/test/cf-paid-deny.mjs
+node scripts/test/learn-counters.mjs
 node scripts/test/streak-tz.mjs

@@ -575,6 +575,7 @@
 "Phản ánh với quản lý phòng gym về lớp tập bị hủy":"شكوى لمدير النادي الرياضي بشأن حصة ملغاة",
 "Phản đối":"معارض",
 "Phần nghe":"أجزاء الاستماع",
+"Phần nghe: {n}":"أجزاء الاستماع: {n}",
 "Phần quảng cáo chưa tải xong – thử lại sau vài giây.":"لا يزال يتم تحميل إعدادات الإعلان – حاول مرة أخرى خلال بضع ثوانٍ.",
 "Phỏng vấn Senior Developer":"مقابلة لوظيفة Senior Developer",
 "Phỏng vấn vị trí Marketing":"مقابلة لوظيفة تسويق",
