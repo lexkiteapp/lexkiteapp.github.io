@@ -2,7 +2,7 @@
 //   BLOG_OUT=dist GITHUB_TOKEN=… node scripts/blog-listen/plan.mjs [lang] [slug,slug…]  → ghi shards/release/left vào $GITHUB_OUTPUT
 import fs from 'node:fs'; import path from 'node:path'; import { execFileSync } from 'node:child_process';
 import { loadPosts, isLive, publishTime } from '../lib/blog-content.mjs';
-import { VOICE, textHash, jsonPath, release, RELEASE_CAP, REPO } from './lib.mjs';
+import { VOICE, ENGINE, voiceOf, textHash, jsonPath, release, RELEASE_CAP, REPO } from './lib.mjs';
 import { blocksOfHtml } from './render.mjs';
 import { busyJobs, TOTAL } from '../ci/shards.mjs';
 import { isMain } from '../lib/is-main.mjs';
@@ -38,14 +38,16 @@ if (isMain(import.meta.url)) {
   // [lang,lang…] = hàng đợi (trống = mọi ngôn ngữ có giọng): làm ngôn ngữ đầu tiên còn việc, phần sau để lượt kế
   const queue = (process.argv[2] || '').split(',').filter(Boolean), only = (process.argv[3] || '').split(',').filter(Boolean);
   if (!queue.length) queue.push(...Object.keys(VOICE));
-  const bad = queue.filter(l => !VOICE[l]); if (bad.length) { console.error(`::error::chưa có giọng cho "${bad}"`); process.exit(2); }
+  const trial = process.env.TRIAL === 'true'; // chạy thử: cho ứng viên, 1 bài, không đụng Release
+  const bad = queue.filter(l => !(trial ? voiceOf(l) : VOICE[l])); if (bad.length) { console.error(`::error::chưa có giọng cho "${bad}"`); process.exit(2); }
   let lang, todo = [];
   while (!todo.length && queue.length) { lang = queue.shift(); todo = pending(lang, process.env.BLOG_OUT || 'dist').filter(s => !only.length || only.includes(s)); }
   let busy = TOTAL; try { busy = await busyJobs(process.env.GITHUB_REPOSITORY || REPO, process.env.GITHUB_TOKEN); } catch (e) { console.error(`không đọc được số job (${e.message}) → 1 shard`); }
-  const shards = split(todo, shardsFor(todo.length, busy)), rel = shards.length ? pickRelease(lang) : '';
+  if (trial) todo = todo.slice(0, 1);
+  const shards = split(todo, shardsFor(todo.length, busy)), rel = shards.length && !trial ? pickRelease(lang) : '';
   const left = todo.length - shards.reduce((s, x) => s + x.slugs.split(',').length, 0);
   const msg = `### 🎧 ${lang}: ${todo.length} bài cần dựng · ${busy} job đang chạy → ${shards.length} shard${left ? ` · ${left} bài để lượt sau` : ''}`;
   console.log(msg);
   if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, msg + '\n');
-  if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `lang=${lang}\nrest=${queue.join(',')}\nshards=${JSON.stringify(shards)}\nrelease=${rel}\ntodo=${todo.length}\n`);
+  if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `lang=${lang}\nengine=${ENGINE[lang]}\nrest=${queue.join(',')}\nshards=${JSON.stringify(shards)}\nrelease=${rel}\ntodo=${todo.length}\n`);
 }

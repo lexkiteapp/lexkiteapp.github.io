@@ -382,14 +382,14 @@ ok((await w.App.todayPlan()).some(x => x.href === '#/placement') && w.App.pathCu
   ok(sawHard && badge, 'sau 8 câu đúng liền: màn mời chế độ khó có Kit; câu sau có nhãn Câu khó');
   ok(typoOk, 'gõ sai 1 chữ ở từ ≥ 4 chữ cái → vẫn đúng, gạch chân chỗ sửa');
   ok($$('.lfx-stat').length === 3 && $('.lfx-head') && $('.celebrate [data-share]'), 'màn cuối: 3 thẻ số liệu (XP / chuỗi dài nhất / thời gian) + lời chào + nút khoe kết quả');
-  await go('#/home', 100); await go('#/practice/listen?src=topic:ngsl1.1', 400);
-  const na = $('#lfxNoAudio'); ok(na, 'câu nghe có nút tạm tắt âm thanh 15 phút'); await tick(280); click(na); await tick(40);
+  await go('#/home', 100); await go('#/practice/listen?src=topic:ngsl1.1'); await until(() => $('#lfxNoAudio'), 8000);   // chờ theo điều kiện: runner đông, quiz dựng quá 400 ms
+  const na = $('#lfxNoAudio');ok(na, 'câu nghe có nút tạm tắt âm thanh 15 phút'); await tick(280); click(na); await tick(40);
   ok(+w.localStorage.getItem('vb.noAudioUntil') > Date.now() && !$('#play') && $('#ans'), 'tạm tắt âm thanh → câu này đổi sang dạng gõ nghĩa');
-  await go('#/home', 100); await go('#/practice/listen?src=topic:ngsl1.1', 400);
+  await go('#/home', 100); await go('#/practice/listen?src=topic:ngsl1.1'); await until(() => $('.lfx-note'), 8000);
   ok($('.lfx-note') && !$('#play'), 'đang tạm tắt: lượt nghe mới có dải thông báo, không câu nghe');
   click($('.lfx-note button')); await tick(60);
   ok(!w.localStorage.getItem('vb.noAudioUntil') && $('#play'), 'Bật lại → câu nghe trở lại');
-  w.LessonFx.pauseMic(); await go('#/home', 100); await go('#/practice/speak?src=topic:ngsl1.1', 400);
+  w.LessonFx.pauseMic(); await go('#/home', 100); await go('#/practice/speak?src=topic:ngsl1.1'); await until(() => $('.lfx-note') && $$('.options .option').length === 4, 8000);
   ok($('.lfx-note') && $$('.options .option').length === 4 && !$('#mic'), 'tạm tắt micro → bài nói thay bằng trắc nghiệm nghĩa');
   w.LessonFx.resume();
 }
