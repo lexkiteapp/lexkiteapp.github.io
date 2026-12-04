@@ -580,6 +580,7 @@
 "Nói hoặc viết":"話すか書く",
 "Nói vào micro, AI nhận dạng giọng và chấm điểm ngay":"マイクに向かって話すと即座に AI スコアリングが得られます",
 "Nói, viết, tự đặt câu":"話す、書く、自分の文章を作る",
+"Nếu bạn lỡ học 1–2 ngày, hệ thống sẽ tự động dùng lượt đóng băng (1 lượt mỗi ngày) để giữ chuỗi ngày liên tiếp.":"1〜2日学習できなかった場合は、ストリークフリーズが自動で使われ（1日1回）、ストリークが続きます。",
 "Nếu bạn lỡ quên học 1 ngày, hệ thống sẽ tự động dùng 1 lượt đóng băng để giữ chuỗi ngày liên tiếp.":"1日学習を忘れても、ストリークフリーズが自動で1回使われ、連続記録が守られます。",
 "Nếu ngừng ôn <b id=\"mDays\">7</b> ngày → còn nhớ khoảng <b id=\"mPct\"></b>":"<b id=\"mDays\">7</b> 日間レビューを停止します → <b id=\"mPct\"></b> についてはまだ覚えているでしょう",
 "Nền tảng (band < 4.5)":"基礎 (バンド < 4.5)",

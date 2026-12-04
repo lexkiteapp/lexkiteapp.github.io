@@ -7,7 +7,7 @@
 import fs from 'node:fs'; import path from 'node:path';
 import { chromium } from 'playwright';
 import { noProd } from './lib/no-prod.mjs';
-import { serve, scan } from './ux-guard-lib.mjs'; // hàm quét dùng chung với ux1-guard.mjs
+import { serve, scan, settle } from './ux-guard-lib.mjs'; // hàm quét dùng chung với ux1-guard.mjs
 const [ROOT = 'web', OUT = 'out/ux-guard'] = process.argv.slice(2); fs.mkdirSync(OUT, { recursive: true });
 const ROUTES = ['home', 'path', 'skills', 'practice', 'review', 'vocab', 'library', 'tests', 'mistakes', 'quick', 'me', 'stats', 'league', 'goal', 'dict/sustainable', 'confidence', 'grammar', 'grammar/tenses', 'pron/th-sounds', 'lesson'];
 const CONFIGS = [[360, 'light', 'en'], [360, 'dark', 'vi'], [390, 'dark', 'en'], [390, 'light', 'ar'], [1366, 'light', 'en'], [1366, 'dark', 'vi']];
@@ -36,6 +36,7 @@ async function run(width, scheme, lang) {
   await page.evaluate(() => { const S = window.Sync; if (!S) return; S.user = { uid: 'guard', displayName: 'Guard', getIdToken: async () => 'x' }; S.authed = async () => {}; S.league = async () => ({ member: { tier: 0, xp: 15 }, board: [{ me: true, rank: 1, zone: 'up', name: 'Guard', xp: 15 }, { rank: 2, name: 'Mai', xp: 9 }], week: { end: Date.now() + 4.85 * 864e5 } }); }).catch(() => {});
   for (const r of ROUTES) {
     await page.goto(url(r), { waitUntil: 'load' }); await page.waitForTimeout(1600);
+    await settle(page);
     const res = await page.evaluate(scan).catch(e => ({ err: [e.message] }));
     let bad = false; for (const [k, v] of Object.entries(res)) if (v.length) { bad = true; add(`${k}`, `${tag} #/${r}: ${v.join(' | ')}`); }
     if (bad) await page.screenshot({ path: path.join(OUT, `${tag}-${r.replace(/\//g, '_')}.jpg`), type: 'jpeg', quality: 60, fullPage: true });

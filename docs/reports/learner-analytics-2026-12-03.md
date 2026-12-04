@@ -66,6 +66,8 @@ Tài khoản 270 → xong onboarding 209 (77 %) → kiểm tra trình độ 114 
 Báo lỗi (14, không spam): `lesson/go` 11 · path 1 · listening 1 · home 1; loại: nội dung 6 · lỗi 5 · âm thanh 3.
 Lỗi JS (số lần): review `Cannot set properties of null (textContent)` 96 + `currentTarget … "Đã lưu"` 15 · `Re is not a function` practice 61 + lesson 20 · settings `INTERNAL ASSERTION FAILED: Pending promise was never set` 33 · dictation `speechSynthesis is not defined` 13 + `M_ID` 10 · welcome IndexedDB `without an in-progress transaction` 11 · regex `invalid group specifier` 7 · library `#tCount` null 7 · practice `.sp` 6 · lesson `log[h].sent` 5.
 
+**Theo dõi lỗi #/review (P1-11 review-errors, đọc D1 `errors` 04/12 ~23:00 UTC, chỉ đọc):** sau bản sửa #2882 (deploy 03/12 09:16 UTC) còn 2 dòng: `Cannot set properties of null (textContent)` tại `study.js:335` (n = 47, lần cuối 03/12 11:05 UTC) và Safari `a.currentTarget.textContent="✓ "+t("Đã lưu")` (n = 12, lần cuối 03/12 16:30 UTC). Cả hai đều là mã TRƯỚC bản sửa (dòng 335 và mẫu `currentTarget.textContent` không còn trong `study.js` hiện tại) → bản cũ còn chạy trong bộ nhớ đệm / app di động. Từ 04/12 00:00 UTC: **0 lỗi route review**. Cột `ver` trống nên chưa tách được bản cũ: từ PR này lỗi JS gửi `ver` = nền tảng + mã băm `app.js`. Mốc đóng: 0 lỗi review tới 10/12 (7 ngày sau deploy).
+
 ## 8. Bộ đếm bất thường
 Không bộ đếm nào toàn 0, nhưng: `readDone` gần 0 so với `readings`; không có phút nghe; không có ngôn ngữ UI và nền tảng add-on theo tài khoản; `stats.days` không khớp `game.days`.
 

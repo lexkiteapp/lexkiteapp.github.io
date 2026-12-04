@@ -8,6 +8,16 @@ export async function serve(ctx, ROOT) {
   await ctx.route('**/*', r => { const u = new URL(r.request().url()); if (u.hostname !== 'lk.test') return r.abort(); let p = decodeURIComponent(u.pathname); if (p.startsWith('/api/')) return r.fulfill({ status: 200, body: '{}', contentType: 'application/json' }); if (p.endsWith('/')) p += 'index.html'; const f = path.join(ROOT, p); if (!fs.existsSync(f) || fs.statSync(f).isDirectory()) return r.fulfill({ status: 404, body: '' }); r.fulfill({ status: 200, body: fs.readFileSync(f), contentType: MIME[path.extname(f)] || 'application/octet-stream' }); });
 }
 
+// Chờ trang đứng yên trước khi quét: phông (kể cả phông biểu tượng Material Symbols) tải xong + hiệu ứng chạy hết (tối đa 2 s) + 2 khung vẽ.
+// Thiếu bước này, nút có biểu tượng bị đo khi chữ "arrow_forward" chưa thành hình → báo spill giả (#retNext ret-milestone).
+export const settle = page => page.evaluate(async () => {
+  const cap = ms => new Promise(r => setTimeout(r, ms));
+  if (document.fonts) await Promise.race([document.fonts.ready, cap(3000)]);
+  const an = document.getAnimations ? document.getAnimations().filter(a => a.playState === 'running' && (a.effect && a.effect.getTiming ? a.effect.getTiming().iterations !== Infinity : true)) : [];
+  await Promise.race([Promise.all(an.map(a => a.finished.catch(() => {}))), cap(2000)]);
+  await new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));
+}).catch(() => {});
+
 // Chạy trong trang. o.roots: các khung cần quét · o.layers: so chồng lấn trong từng lớp fixed/sticky (thanh dưới, chân bài học, cột phải)
 // · luôn: #view không được hẹp hơn min(560, màn − 48) px · o.cover: cuộn tới cuối rồi tìm nút/ô bị thanh cố định phía dưới che mất (không bao giờ bấm được).
 export function scan(o = {}) {

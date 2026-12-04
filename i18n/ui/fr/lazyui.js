@@ -580,6 +580,7 @@
 "Nói hoặc viết":"Parler ou écrire",
 "Nói vào micro, AI nhận dạng giọng và chấm điểm ngay":"Parlez dans le micro et obtenez un score IA instantané",
 "Nói, viết, tự đặt câu":"Parler, écrire, faire ses propres phrases",
+"Nếu bạn lỡ học 1–2 ngày, hệ thống sẽ tự động dùng lượt đóng băng (1 lượt mỗi ngày) để giữ chuỗi ngày liên tiếp.":"Si vous manquez 1 à 2 jours, un gel de série est utilisé automatiquement (1 par jour) pour préserver votre série.",
 "Nếu bạn lỡ quên học 1 ngày, hệ thống sẽ tự động dùng 1 lượt đóng băng để giữ chuỗi ngày liên tiếp.":"Si vous manquez un jour d’étude, 1 gel de série est utilisé automatiquement pour protéger votre série.",
 "Nếu ngừng ôn <b id=\"mDays\">7</b> ngày → còn nhớ khoảng <b id=\"mPct\"></b>":"Arrêtez de réviser pendant <b id=\"mDays\">7</b> jours → vous vous souviendrez encore d'environ <b id=\"mPct\"></b>",
 "Nền tảng (band < 4.5)":"Fondation (bande < 4,5)",
