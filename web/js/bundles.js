@@ -2,6 +2,8 @@
  * app.js nạp tệp này LƯỜI lần đầu có App.need(...) (và lúc rảnh); mọi tệp test/công cụ đọc qua scripts/lib/bundles.mjs. Thêm tệp nội dung → thêm vào ĐÚNG gói ở đây. Một gói một dòng. */
 (function (g) {
   const G = 'js/grammar/';
+  // Gói giải thích bổ sung của cấp phát hành ngoài cpack (drill-lib TLP.split): <tiền tố><ngôn ngữ>.js, tải cạnh gói gx gốc (espr.js, day-ui.js)
+  g.LK_GX2 = { fr: 'packs/fr/gx2-' };
   g.LK_BUNDLES = {
     demo: ['js/app-demo.js'],
     cxfb: ['js/cx-fallback.js'], // dịch nội dung hỏng ở ngôn ngữ ≠ vi/en → rơi về en, không về vi (contentTranslate, app.js)
@@ -23,6 +25,7 @@
     klocal: ['js/klocal.js'], // Kokoro trên máy cho chữ chưa có file dựng sẵn (docs/specs/kokoro-on-device.md) – tự quyết có nạp mô hình hay không
     voice: ['js/listen/kvoice.js', 'js/listen/audio-index.js', 'js/listen/audio-index-1.js', 'js/listen/audio-index-2.js', 'js/listen/audio-index-3.js'], // danh mục giọng Kokoro: mọi lần phát âm từ/câu dùng giọng chất lượng cao nếu có
     handsfree: ['js/handsfree.js'],
+    mepage: ['js/me-page.js'], // trang Tôi
     mpage: ['js/mistake-page.js'], // trang Sổ lỗi sai cổ điển (ux1 bọc lên trên)
     assist: ['js/assist.js'], // trợ lý viết: ngoài khung app; gói 'writing' mang kèm, AI chấm bài nạp khi cần
     reflex: ['js/reflex.js'],
@@ -105,7 +108,7 @@
     frpx: ['cpack/fr/px.js'], // chủ đề + cặp tối thiểu + IPA phát âm tiếng Pháp (cpack/es-app/pron-ui.js chung engine es; french-course.md W3)
     ptpx: ['packs/tl/pt/px.js'], // phát âm pt-BR (pron-ui.js bảng TLX; portuguese-course.md W3), ngoài cpack
     ptpr: ['packs/tl/pt/drill/dr.js'], // câu luyện ngữ pháp pt-BR A1–B2 (js/espr.js bảng TLC; portuguese-course.md W2), ngoài cpack
-    frpr: ['cpack/fr/dr.js'], // câu hỏi luyện tiếng Pháp (js/espr.js chung engine es; french-course.md W2)
+    frpr: ['cpack/fr/dr.js', 'packs/fr/dr2.js'], // dr2 = cấp C1/C2 ngoài cpack (drill-lib TLP.split); câu hỏi luyện tiếng Pháp (js/espr.js chung engine es; french-course.md W2)
     calles: ['cpack/es/cl.js'],
     callfr: ['cpack/fr/cl.js'], // 24 cuộc gọi AI tiếng Pháp A1–C1 (french-course.md W4; js/call.js chọn theo tl)
     callpt: ['packs/tl/pt/cl.js'], // cuộc gọi pt-BR, ngoài cpack

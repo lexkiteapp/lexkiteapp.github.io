@@ -69,7 +69,7 @@
 'Bấm để bỏ tô sáng': 'Tap to remove highlight',
 'Ghi chú': 'Note',
 'Đáp án:': 'Answer:',
-"Phần": "Section", "Thời gian": "Time", "Quản trị hệ thống": "System admin", "Quản trị": "Admin", "Người dùng": "Users", "Chỉ quản trị viên": "Admins only", "Phân tích": "Analytics", "Hộp thư": "Inbox", "Cảnh báo": "Alerts", "Chất lượng": "Quality", "Người dùng, hộp thư, phân tích, chất lượng, Gemini API": "Users, inbox, analytics, quality, Gemini API",
+"Phần": "Section", "Thời gian": "Time", "Quản trị": "Admin", "Người dùng": "Users", "Chỉ quản trị viên": "Admins only", "Phân tích": "Analytics", "Hộp thư": "Inbox", "Cảnh báo": "Alerts", "Chất lượng": "Quality", 
 "Chuẩn bị": "Preparation",
 // ---------- từ en/skills.js (khung app / add-on / trang tĩnh dùng) ----------
 'Dòng thời gian': 'Timeline',
@@ -127,7 +127,6 @@
 "Ô chữ mỗi ngày": "Daily crossword",
 "Từ của bạn đan thành ô chữ – mỗi ngày một ô mới": "Your own words woven into a crossword – a new one every day",
 'Luyện theo định dạng TOPIK': 'TOPIK-format practice', 'Đọc và viết theo cấu trúc đề thi': 'Reading and writing in the exam structure', 'Luyện tiếng Tây Ban Nha': 'Spanish practice', 'Luyện tiếng Pháp': 'French practice', 'Chữ cái tiếng Nhật': "Japanese alphabet", 'Hiragana và katakana: nhận diện, nghe, viết nét': "Hiragana and katakana: recognize, listen, write strokes", 'Nhìn chữ, chọn cách đọc': "See the character, pick the reading", 'Nghe, chọn chữ': "Listen, pick the character", 'Viết theo thứ tự nét': "Write in stroke order", 'Cặp dễ lẫn': "Easily confused pairs", 'Thứ tự nét': "Stroke order", 'Viết lại': "Write again", 'Đúng {n}/{m} nét': "{n}/{m} strokes correct", 'Luyện tiếng Nhật': 'Japanese practice', 'Luyện theo định dạng JLPT': 'JLPT-format practice', 'Từ mới, ngữ pháp và cuộc gọi AI mỗi ngày': 'New words, grammar and an AI call every day', 'Luyện định dạng DELE/SIELE': 'DELE/SIELE format practice', 'Luyện định dạng DELF/DALF': 'DELF/DALF format practice', 'Luyện định dạng Celpe-Bras': 'Celpe-Bras format practice', 'Đọc, nghe, viết, nói theo cấu trúc đề thi': 'Reading, listening, writing and speaking in the exam format', 'Chia động từ và ngữ pháp, giải thích bằng ngôn ngữ của bạn': 'Verb conjugation and grammar, explained in your language', 'Luyện tiếng Bồ Đào Nha': 'Portuguese practice',
-'Mini-test biến thể': 'Variant mini-test',
 'Ghép tranh': 'Picture match',
 'Nối 6 ảnh với đúng từ – nhìn là nhớ': 'Match 6 pictures to their words – see it, remember it',
 }); })(typeof self !== 'undefined' ? self : this);
