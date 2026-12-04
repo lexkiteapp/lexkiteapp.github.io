@@ -414,6 +414,13 @@ html[data-has-grade] { scroll-padding-bottom: 6.5rem; }
 }
 
 /* Huy hiệu đóng băng chuỗi 🧊×N */
+.streak-freeze-badge { display: inline-flex; align-items: center; justify-content: center; gap: .25rem; padding: .15rem .5rem; margin-left: .35rem; border-radius: 999px; background: var(--accent-soft); color: var(--accent-text); border: 1px solid color-mix(in srgb, var(--accent-text) 40%, transparent); font-size: .85rem; font-weight: 700; line-height: 1.2; cursor: pointer; vertical-align: middle; min-height: 28px; transition: transform .12s ease, background .15s ease, border-color .15s ease; }
+@media (hover: hover) { .streak-freeze-badge:hover { background: color-mix(in srgb, var(--accent-soft) 80%, var(--accent-text) 20%); border-color: var(--accent-text); transform: translateY(-1px); } }
+.streak-freeze-badge:focus-visible { outline: 2px solid var(--focus, #38bdf8); outline-offset: 2px; }
+[data-theme="dark"] .streak-freeze-badge { background: var(--accent-soft); color: var(--accent-text); border-color: color-mix(in srgb, var(--accent-text) 50%, transparent); }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .streak-freeze-badge { background: var(--accent-soft); color: var(--accent-text); border-color: color-mix(in srgb, var(--accent-text) 50%, transparent); }
+}
 .bars { display: flex; align-items: flex-end; gap: 4px; height: 140px; max-width: 100%; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
 .bars::-webkit-scrollbar { display: none; }
 .bars div { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 4px; height: 100%; justify-content: flex-end; min-width: 0; }
@@ -1277,13 +1284,13 @@ button.avatar { border: 0; padding: 0; cursor: pointer; font: inherit; font-weig
   :root { --tap: 2.8rem; }
   .btn, a.chip, button.chip, .lsw-b, .gsi, .goal-chip, .icon-btn, .fi-btn, .ctx-say, .me-more, .quest-line, .rings-legend a, .brand, select, summary, button.on, a.on, button.linkish, .row > a.small, .grid > a.small, .crumb a, .tabs button, .view > a.small, .page-head > div > a.small:first-child, .word-row .w { min-height: var(--tap) !important; }
   .icon-btn, .fi-btn, .ctx-say, .gsi, .lsw-b, .brand, .btn.sm, button.chip, a.chip, .streak-freeze-badge, .me-more, .crumb a, .word-row .w { min-width: var(--tap) !important; }
+  .streak-freeze-badge { min-height: var(--tap) !important; }
   button.linkish, .row > a.small, .grid > a.small, .crumb a, .view > a.small, .page-head > div > a.small:first-child, .word-row .w { display: inline-flex; align-items: center; }
   .crumb a { justify-content: center; }
   /* Liên kết-nút đứng riêng (không nằm trong câu… CSS-NOTES §29 */
   .tabs a, .set-nav button, :is(div, nav, section, header, th) > a.small, :is(div, th, dt) > a:not([class]), .deck-row a:not(.btn) { min-height: var(--tap) !important; display: inline-flex; align-items: center; }
   :is(div, th, dt) > a:not([class]), .deck-row a:not(.btn), .tabs a { min-width: var(--tap); justify-content: center; }
   .crumb a { margin-block: -12px; min-width: var(--tap); } /* "Tôi"/"Me" ngắn: rộng đủ 44 px */ summary { align-content: center; } input[type=range] { min-height: var(--tap); }
-
 }
 /* Thanh kết quả (.sheet) cố định đáy: chừa chỗ… CSS-NOTES §30 */
 html[data-has-sheet] .view { padding-bottom: calc(18rem + env(safe-area-inset-bottom)); }

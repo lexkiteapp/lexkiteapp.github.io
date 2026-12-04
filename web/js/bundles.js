@@ -23,7 +23,6 @@
     klocal: ['js/klocal.js'], // Kokoro trên máy cho chữ chưa có file dựng sẵn (docs/specs/kokoro-on-device.md) – tự quyết có nạp mô hình hay không
     voice: ['js/listen/kvoice.js', 'js/listen/audio-index.js', 'js/listen/audio-index-1.js', 'js/listen/audio-index-2.js', 'js/listen/audio-index-3.js'], // danh mục giọng Kokoro: mọi lần phát âm từ/câu dùng giọng chất lượng cao nếu có
     handsfree: ['js/handsfree.js'],
-    mepage: ['js/me-page.js'], // trang Tôi
     mpage: ['js/mistake-page.js'], // trang Sổ lỗi sai cổ điển (ux1 bọc lên trên)
     assist: ['js/assist.js'], // trợ lý viết: ngoài khung app; gói 'writing' mang kèm, AI chấm bài nạp khi cần
     reflex: ['js/reflex.js'],
