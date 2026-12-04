@@ -40,6 +40,10 @@ if (!process.env.STREAK_TZ_CHILD) {
   ok(/Core\.Streak\.active\(state\.stats, state\.game\)/.test(app) && /Core\.Streak\.count\(activeDays\(\)\)/.test(app), 'app.js: chuỗi = Core.Streak (một nguồn)');
   ok(/Core\.Streak\.grantDue\(state\.game, st\)/.test(app) && /gs\.freezeOn = todayKey\(\)/.test(app), 'app.js: tặng lượt đóng băng theo freezeOn');
   ok(/visibilitychange[^\n]*applyFreeze\(\)/.test(app), 'app.js: quay lại app (PWA nền qua đêm) → tự đóng băng');
+  // P1-11: quà bài đầu (một lần đời, kiểm cờ TRONG mutate → nhiều tab/qua đêm không tặng 2 lần, trần 2), tự đóng băng 1–2 ngày, cứu chuỗi tuần đầu
+  ok(/Core\.Streak\.welcomeDue\(state\.game, delta\)/.test(app) && /Game\.mutate\(gs => \{ if \(gs\.freezeWelcome\) return; gs\.freezeWelcome = todayKey\(\); gs\.freezes = Math\.min\(2, /.test(app), 'app.js: quà bài đầu kiểm cờ freezeWelcome trong mutate, giữ trần 2');
+  ok(/Core\.Streak\.freezeDays\(state\.game, activeDays\(\)\)/.test(app) && /\(gs\.freezes \|\| 0\) < ys\.length/.test(app) && !/Streak\.freezeDay\(/.test(app), 'app.js: tự đóng băng theo freezeDays, đủ lượt cho mọi ngày lỡ mới áp');
+  ok(/prev < \(Core\.Streak\.firstWeek\(days\) \? 1 : 2\)/.test(app), 'app.js: cứu chuỗi tuần đầu hỏi cả chuỗi 1 ngày');
   ok(/if \(freezeChecked !== todayKey\(\)\) await applyFreeze\(\)/.test(app), 'app.js: lần thưởng đầu mỗi ngày → tự đóng băng trước khi ghi hôm nay');
   ok(/await App\.load\(\);\n\s*if \(App\.applyFreeze\) await App\.applyFreeze\(\)/.test(sync), 'sync.js: gộp xong → tự đóng băng lại');
   console.log(fails ? `✗ streak-tz: ${fails}/${n} lỗi` : `✓ streak-tz: ${n} kiểm tra`);
@@ -75,17 +79,29 @@ ok(Streak.count(run, loc(2026, 12, 3, 8)) === 19, '19 ngày liền 14/11 → 2/1
     ok(sd['2026-12-02'] === 1 && sd['2026-12-03'] === 1, 'Stats.logReview 23:58 / 00:02 → 2 khóa ngày địa phương – ' + JSON.stringify(sd));
   } catch (e) { ok(false, 'Stats.logReview với đồng hồ giả: ' + e.message); }
 }
-// 3) Tự đóng băng: lỡ đúng hôm qua, hôm kia có học, còn lượt → hôm qua; hết lượt / lỡ 2 ngày / hôm qua có học → ''
-const base = new Set(['2026-11-29', '2026-11-30']);
+// 3) Tự đóng băng (P1-11): lỡ 1–2 ngày liền, trước đó có học, đủ lượt cho mọi ngày lỡ → các ngày đó; thiếu lượt / lỡ ≥ 3 ngày / hôm qua có học → []
+const base = new Set(['2026-11-29', '2026-11-30']), J = a => JSON.stringify(a);
 NOW = loc(2026, 12, 2, 0, 5);
-ok(Streak.freezeDay({ freezes: 1 }, base, NOW) === '2026-12-01', '00:05 ngày 2/12, lỡ 1/12, còn lượt → đóng băng 1/12');
-ok(Streak.freezeDay({ freezes: 0 }, base, NOW) === '', 'hết lượt → không đóng băng');
-ok(Streak.freezeDay({ freezes: 2 }, base, loc(2026, 12, 3, 9)) === '', 'lỡ 2 ngày → lượt đóng băng không cứu (luật 1 ngày)');
-ok(Streak.freezeDay({ freezes: 1 }, new Set([...base, '2026-12-01']), NOW) === '', 'hôm qua có học → không dùng lượt');
-ok(Streak.freezeDay({ freezes: 1 }, base, loc(2026, 12, 1, 23, 59)) === '', '23:59 ngày 1/12 (chưa qua nửa đêm) → chưa phải "lỡ"');
-const g1 = { freezes: 1, frozen: {} }, y = Streak.freezeDay(g1, base, NOW); g1.frozen[y] = 1; g1.freezes--;
+ok(J(Streak.freezeDays({ freezes: 1 }, base, NOW)) === J(['2026-12-01']), '00:05 ngày 2/12, lỡ 1/12, còn lượt → đóng băng 1/12');
+ok(J(Streak.freezeDays({ freezes: 0 }, base, NOW)) === '[]' && J(Streak.freezeDays({}, base, NOW)) === '[]', 'hết lượt → không đóng băng');
+ok(J(Streak.freezeDays({ freezes: 2 }, base, loc(2026, 12, 3, 9))) === J(['2026-12-01', '2026-12-02']), 'lỡ 2 ngày liền, còn 2 lượt → đóng băng cả 2 ngày (giữ chuỗi)');
+ok(J(Streak.freezeDays({ freezes: 1 }, base, loc(2026, 12, 3, 9))) === '[]', 'lỡ 2 ngày, chỉ 1 lượt → không áp (áp 1 cũng không nối được chuỗi, giữ lượt)');
+ok(J(Streak.freezeDays({ freezes: 2 }, base, loc(2026, 12, 4, 9))) === '[]', 'lỡ 3 ngày → không cứu');
+ok(J(Streak.freezeDays({ freezes: 1 }, new Set([...base, '2026-12-01']), NOW)) === '[]', 'hôm qua có học → không dùng lượt');
+ok(J(Streak.freezeDays({ freezes: 1 }, base, loc(2026, 12, 1, 23, 59))) === '[]', '23:59 ngày 1/12 (chưa qua nửa đêm) → chưa phải "lỡ"');
+ok(J(Streak.freezeDays({ freezes: 2 }, new Set(), NOW)) === '[]', 'chưa học ngày nào → không đóng băng');
+const g1 = { freezes: 1, frozen: {} }; for (const y of Streak.freezeDays(g1, base, NOW)) { g1.frozen[y] = 1; g1.freezes--; }
 const act = Streak.active({ days: { '2026-11-29': 2 } }, { days: { '2026-11-30': { xp: 5 }, '2026-12-02': { xp: 9 } }, frozen: g1.frozen });
-ok(Streak.count(act, loc(2026, 12, 2, 0, 30)) === 4 && Streak.freezeDay(g1, act, NOW) === '', 'sau đóng băng: chuỗi 4 nối liền, gọi lại không tốn thêm lượt (lũy đẳng)');
+ok(Streak.count(act, loc(2026, 12, 2, 0, 30)) === 4 && J(Streak.freezeDays(g1, act, NOW)) === '[]', 'sau đóng băng: chuỗi 4 nối liền, gọi lại không tốn thêm lượt (lũy đẳng)');
+{ const g2 = { freezes: 2, frozen: {} }, at = loc(2026, 12, 3, 23, 50); for (const y of Streak.freezeDays(g2, base, at)) { g2.frozen[y] = 1; g2.freezes--; }
+  const a2 = Streak.active({ days: { '2026-11-29': 1, '2026-11-30': 1, '2026-12-03': 2 } }, { frozen: g2.frozen });
+  ok(g2.freezes === 0 && Streak.count(a2, at) === 5 && J(Streak.freezeDays({ freezes: 2 }, a2, at)) === '[]', 'lỡ 1–2/12 (2 lượt) rồi học 3/12 → chuỗi 5 liền, gọi lại không tốn lượt'); }
+// 3b) Quà bài đầu: một lần đời (cờ freezeWelcome), chỉ khi thưởng là xong bài (quizzes) – XP lẻ không tính
+ok(Streak.welcomeDue({}, { quizzes: 1, xp: 10 }) === true && Streak.welcomeDue(undefined, { quizzes: 1 }) === true, 'bài đầu xong → tặng');
+ok(Streak.welcomeDue({ freezeWelcome: '2026-12-01' }, { quizzes: 1 }) === false, 'đã tặng (cờ freezeWelcome) → không tặng lần 2');
+ok(Streak.welcomeDue({}, { xp: 5 }) === false && Streak.welcomeDue({}, { lookups: 1 }) === false && Streak.welcomeDue({}, null) === false, 'XP lẻ / tra từ → chưa phải xong bài');
+// 3c) Tuần đầu học: ngày học sớm nhất trong 7 ngày qua
+ok(Streak.firstWeek(new Set(['2026-11-30']), loc(2026, 12, 2, 9)) === true && Streak.firstWeek(new Set(['2026-11-20', '2026-12-01']), loc(2026, 12, 2, 9)) === false && Streak.firstWeek(new Set(), NOW) === false, 'firstWeek: mới học ≤ 7 ngày → true, lâu hơn / chưa học → false');
 // 4) Tặng lượt mỗi 7 ngày: chuỗi mới chạm lại 7 vẫn được (bản cũ: freezeAt === 7 chặn mãi)
 ok(Streak.grantDue({ freezes: 0, freezeAt: 7 }, 7, NOW) === true, 'chuỗi mới chạm 7 (freezeAt cũ = 7) → vẫn được tặng');
 ok(Streak.grantDue({ freezes: 0, freezeAt: 7, freezeOn: key(NOW) }, 7, NOW) === false, 'đã tặng hôm nay → không tặng đôi');
@@ -103,6 +119,10 @@ ok(Streak.grantDue({ freezes: 2 }, 7, NOW) === false && Streak.grantDue({ freeze
     const st = M.mergeStats0(a.stats, b.stats), gm = M.mergeGame0(a.game, b.game);
     ok(Streak.count(Streak.active(st, gm), now) === 6, `gộp ${lab}: chuỗi 6 (28/11 → 3/12, gồm ngày đóng băng) – ` + Streak.count(Streak.active(st, gm), now));
     ok(gm.frozen['2026-12-01'] === 1 && gm.freezes === 0, `gộp ${lab}: giữ ngày đóng băng, lượt theo bản nhiều XP`);
+  }
+  // quà bài đầu qua 2 máy: cờ freezeWelcome giữ ở mọi chiều gộp, lượt theo bản nhiều XP (không cộng dồn → không tặng 2 lần)
+  for (const [a, b] of [[{ xp: 50, freezes: 1, freezeWelcome: '2026-12-01' }, { xp: 20, freezes: 1 }], [{ xp: 20, freezes: 1 }, { xp: 50, freezes: 1, freezeWelcome: '2026-12-01' }], [{ xp: 50, freezes: 1, freezeWelcome: '2026-12-01' }, { xp: 40, freezes: 1, freezeWelcome: '2026-12-02' }]]) {
+    const gm = M.mergeGame0(a, b); ok(!!gm.freezeWelcome && gm.freezes === 1, 'gộp: giữ cờ quà bài đầu, lượt không cộng dồn – ' + J(gm));
   }
   const lo = M.mergeStats0({ days: { '2026-12-02': 7 } }, { days: { '2026-12-02': 2 } });
   ok(lo.days['2026-12-02'] === 7, 'gộp: cùng ngày lấy max, máy ít hơn không ghi đè (không last-write-wins)');

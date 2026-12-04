@@ -10,7 +10,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { loadContent, ROOT } from '../lib/content-load.mjs';
-import { TL_RULES, ltErrors } from '../target/lib.mjs';
+import { TL_RULES, ltErrors, ltPrefetch } from '../target/lib.mjs';
 import { TL_GEN } from '../target/tl-gen.mjs';
 import { TENSES as ES_TENSES } from '../target/conjugate.mjs';
 import { TENSES as FR_TENSES } from '../target/conj-fr.mjs';
@@ -58,7 +58,7 @@ for (const p of J.points || []) {
 }
 // LanguageTool 0 lỗi trên mọi ví dụ <tl> (spanish-course.md §5.1) – CI dựng LT_URL (scripts/ci/lt-up.sh); thiếu LT_URL trên CI = lỗi, máy cục bộ = bỏ qua có ghi chú
 const LTL = TL && TL_GEN[TL]?.lt;
-if (LTL && process.env.LT_URL) { for (const p of pts.values()) if (p.example) for (const m of await ltErrors(process.env.LT_URL, LTL, p.example)) E(`điểm ${p.id}: LanguageTool – ${m}`); }
+if (LTL && process.env.LT_URL) { await ltPrefetch(process.env.LT_URL, LTL, [...pts.values()].map(p => p.example)); for (const p of pts.values()) if (p.example) for (const m of await ltErrors(process.env.LT_URL, LTL, p.example)) E(`điểm ${p.id}: LanguageTool – ${m}`); }
 else if (LTL && process.env.CI) E(`thiếu LT_URL – cổng LanguageTool bắt buộc cho ${TL}`);
 else if (LTL) console.log(`(bỏ qua LanguageTool – chưa có LT_URL; CI chạy đủ)`);
 if (TL && pts.size < MIN_TL) E(`kho ${TL}: ${pts.size} điểm < ${MIN_TL} (spec ≈ 220, không cắt)`);

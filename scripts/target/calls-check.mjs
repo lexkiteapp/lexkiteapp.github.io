@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Cổng máy cho cuộc gọi ngôn ngữ đích (W4; MỘT máy gác, bảng CK theo tl): chuẩn tl (es-419 spec §8 · fr: từ vùng/thông tục + MỘT xưng hô tu|vous mỗi cuộc) + cấu trúc nút. 0 mạng.
 // Dùng: node scripts/target/calls-check.mjs [--tl fr] [--lt]  (--lt = bắt buộc có LT_URL: LanguageTool 0 lỗi trên từng câu nói/mẫu/phản hồi, bỏ cụm ngắn; CI target-content)
-import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath } from 'node:url'; import { TL_RULES, ltErrors } from './lib.mjs'; import { TL_GEN } from './tl-gen.mjs';
+import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath } from 'node:url'; import { TL_RULES, ltErrors, ltPrefetch } from './lib.mjs'; import { TL_GEN } from './tl-gen.mjs';
 const ti = process.argv.indexOf('--tl'), TL = ti > 0 ? process.argv[ti + 1] : 'es', CK = {
   es: { name: 'es-419', extra: [/(^|[^\p{L}])(tío|tía|molar|guay|chaval|móvil|coche|patata|gilipollas)(?=$|[^\p{L}])/iu] },
   fr: { name: 'fr', extra: [] },
@@ -47,6 +47,7 @@ for (const c of all) {
 if (process.env.LT_URL || process.argv.includes('--lt')) {
   if (!process.env.LT_URL) bad.push('thiếu LT_URL – cổng LanguageTool bắt buộc cho cuộc gọi ' + TL);
   else { let n = 0; const seen = new Set();
+    await ltPrefetch(process.env.LT_URL, TL_GEN[TL].lt, all.flatMap(c => Object.values(c.nodes).flatMap(nd => [nd.m, nd.re, ...(nd.o || []), ...(nd.br || []).map(b => b[1])]).concat(c.end || [])));
     for (const c of all) for (const nd of Object.values(c.nodes)) for (const x of [nd.m, nd.re, ...(nd.o || []), ...(nd.br || []).map(b => b[1])].concat(c.end || [])) {
       if (!x || seen.has(x)) continue; seen.add(x); n++;
       for (const m of await ltErrors(process.env.LT_URL, TL_GEN[TL].lt, x)) bad.push(`${c.id}: LanguageTool – ${m}: ${x}`);

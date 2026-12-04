@@ -1,6 +1,7 @@
 // Ngôn ngữ đích (docs/specs/target-language.md): kiểm bộ từ content/target/<tl>/*.json theo schema.json + cổng nội dung,
 // dựng bản sao cho app (web/js/target-<tl>-seed.json). Dùng chung: scripts/target/build.mjs, gen.mjs, scripts/test/target-lang.mjs.
 import fs from 'node:fs';
+import { createHash } from 'node:crypto';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { INFORMAL } from '../lib/i18n-rules.mjs'; // máy gác xưng hô dùng chung với #1324 (fr: tu/toi/ton… = thân mật)
@@ -177,10 +178,36 @@ export const LANG_SWITCH = /\([a-z]{2,3}(-[a-z]+)?\)/;
 export const wiktIpa = es => es.flatMap(e => (e.sounds || []).map(x => x.ipa)).filter(x => x && !/[()]/.test(x)).map(x => x.replace(/[/[\]ˈˌ‿.]/g, '').trim()).find(x => x && IPA_OK.test(x.normalize('NFD'))) || '';
 
 // LanguageTool tự chạy trên runner (spanish-course.md §5.1; dựng bằng scripts/ci/lt-up.sh): mọi lỗi (kể cả chính tả/dấu câu) = loại; lỗi mạng = ném (dừng lượt, không bỏ cổng)
-export async function ltErrors(url, lang, text) {
-  const r = await fetch(url + '/v2/check', { method: 'POST', headers: { 'content-type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams({ text, language: lang }) });
-  if (!r.ok) throw new Error('LanguageTool ' + r.status);
-  return (await r.json()).matches.map(m => `${m.rule.id}: ${text.slice(m.offset, m.offset + m.length)} – ${m.message}`);
+// Máy chủ LT tự chạy chậm với fr (~hàng nghìn câu hỏi tuần tự → job target-content chạm hạn 40′): LT_CACHE = thư mục nhớ câu ĐÃ SẠCH
+// (băm ảnh LT + ngôn ngữ + câu; câu có lỗi không bao giờ nhớ), lỗi mạng/429/5xx lùi dần tối đa 5 lần rồi VẪN đỏ, ltPrefetch hỏi song song.
+export const LT_IMAGE = '6.8'; // khớp scripts/ci/lt-up.sh – đổi bản LT = khóa mới, kiểm lại từ đầu
+const ltMemo = new Map(), ltDisk = new Map();
+const ltKey = (lang, text) => createHash('sha256').update(`${LT_IMAGE}\0${lang}\0${text}`).digest('hex');
+function ltClean() {
+  const dir = process.env.LT_CACHE; if (!dir) return null;
+  if (!ltDisk.has(dir)) { fs.mkdirSync(dir, { recursive: true }); const file = `${dir}/clean.txt`; ltDisk.set(dir, { file, set: new Set(fs.existsSync(file) ? fs.readFileSync(file, 'utf8').split('\n') : []) }); }
+  return ltDisk.get(dir);
+}
+async function ltAsk(url, lang, text, wait) {
+  for (let t = 0; ; t++) {
+    let r = null, err = null;
+    try { r = await fetch(url + '/v2/check', { method: 'POST', headers: { 'content-type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams({ text, language: lang }) }); } catch (e) { err = e; }
+    if (r && r.ok) return (await r.json()).matches.map(m => `${m.rule.id}: ${text.slice(m.offset, m.offset + m.length)} – ${m.message}`);
+    if (t >= 4 || (r && r.status !== 429 && r.status < 500)) throw err || new Error('LanguageTool ' + r.status);
+    await new Promise(res => setTimeout(res, Math.min(16000, wait * 2 ** t)));
+  }
+}
+export async function ltErrors(url, lang, text, wait = 1000) {
+  const k = ltKey(lang, text), c = ltClean();
+  if (c && c.set.has(k)) return [];
+  const memo = `${url}\0${k}`;
+  if (!ltMemo.has(memo)) ltMemo.set(memo, ltAsk(url, lang, text, wait).then(m => { if (c && !m.length) { c.set.add(k); fs.appendFileSync(c.file, k + '\n'); } return m; }, e => { ltMemo.delete(memo); throw e; }));
+  return ltMemo.get(memo);
+}
+/** Hỏi trước song song (tối đa n lượt cùng lúc); vòng kiểm tuần tự sau đó đọc lại kết quả, thứ tự báo lỗi không đổi. */
+export async function ltPrefetch(url, lang, texts, n = 4) {
+  const q = [...new Set(texts.filter(Boolean))];
+  await Promise.all(Array.from({ length: n }, async () => { while (q.length) await ltErrors(url, lang, q.pop()); }));
 }
 
 /** Dạng → lemma từ mục Wiktionary của dạng đó (hàm thuần; gen.mjs quy dạng chia về lemma TRƯỚC khi tốn ai-pool). Trả { lemmas } (chính nó nếu dạng
