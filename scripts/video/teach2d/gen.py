@@ -398,9 +398,10 @@ def plan_openers_l1(langs):   # one L1 row per English opener in pilots.json per
             rid = f"t2o_{lang}_{re.sub('[^a-z0-9]', '', it['key'].lower())}"
             if rid in have or not opener_l1_src(it, lang): continue
             row = dict(r, id=rid, lang=lang, **{'in': dict(r['in'], lang=lang)}); ep = make(row); P['pilots'].append(row); new.append(rid)
+            script = {l['id']: l['text'] for l in ep['lines']}; assert script == R_['verdicts'][r['id']]['script'], ('L1 script differs from the reviewed English opener', rid)   # level + hook gates = that review
             R_['verdicts'][rid] = dict(template='react', hook=ep['hook']['text'], hook_true=True, script_reviewed=True, machine=True,
                                        reviewer=f"same English script as {r['id']} (reviewed) · L1: page-language texts = 2-judge translations (say-native translate.mjs), vi hand-written + hand frames, native-qa.mjs",
-                                       script={l['id']: l['text'] for l in ep['lines']})
+                                       gates=dict(data=True, level=True, hook=True, dup=True), script=script)
     json.dump(P, open(PIL_F, 'w'), indent=1, ensure_ascii=False); open(PIL_F, 'a').write('\n')
     json.dump(R_, open(REV_F, 'w'), indent=1, ensure_ascii=False); open(REV_F, 'a').write('\n')
     print(f'openers L1: +{len(new)} rows {new}')

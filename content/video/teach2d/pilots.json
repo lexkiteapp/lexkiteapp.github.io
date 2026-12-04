@@ -343,6 +343,216 @@
     "lang": "vi"
    },
    "lang": "vi"
+  },
+  {
+   "id": "t2o_ar_checkin",
+   "template": "react",
+   "teacher": "ama",
+   "theme": "dusk",
+   "speed": 0.95,
+   "part": 1,
+   "in": {
+    "series": "open-travel",
+    "key": "check in",
+    "lang": "ar"
+   },
+   "lang": "ar"
+  },
+  {
+   "id": "t2o_de_checkin",
+   "template": "react",
+   "teacher": "ama",
+   "theme": "dusk",
+   "speed": 0.95,
+   "part": 1,
+   "in": {
+    "series": "open-travel",
+    "key": "check in",
+    "lang": "de"
+   },
+   "lang": "de"
+  },
+  {
+   "id": "t2o_es_checkin",
+   "template": "react",
+   "teacher": "ama",
+   "theme": "dusk",
+   "speed": 0.95,
+   "part": 1,
+   "in": {
+    "series": "open-travel",
+    "key": "check in",
+    "lang": "es"
+   },
+   "lang": "es"
+  },
+  {
+   "id": "t2o_fr_checkin",
+   "template": "react",
+   "teacher": "ama",
+   "theme": "dusk",
+   "speed": 0.95,
+   "part": 1,
+   "in": {
+    "series": "open-travel",
+    "key": "check in",
+    "lang": "fr"
+   },
+   "lang": "fr"
+  },
+  {
+   "id": "t2o_ko_checkin",
+   "template": "react",
+   "teacher": "ama",
+   "theme": "dusk",
+   "speed": 0.95,
+   "part": 1,
+   "in": {
+    "series": "open-travel",
+    "key": "check in",
+    "lang": "ko"
+   },
+   "lang": "ko"
+  },
+  {
+   "id": "t2o_th_checkin",
+   "template": "react",
+   "teacher": "ama",
+   "theme": "dusk",
+   "speed": 0.95,
+   "part": 1,
+   "in": {
+    "series": "open-travel",
+    "key": "check in",
+    "lang": "th"
+   },
+   "lang": "th"
+  },
+  {
+   "id": "t2o_tr_checkin",
+   "template": "react",
+   "teacher": "ama",
+   "theme": "dusk",
+   "speed": 0.95,
+   "part": 1,
+   "in": {
+    "series": "open-travel",
+    "key": "check in",
+    "lang": "tr"
+   },
+   "lang": "tr"
+  },
+  {
+   "id": "t2o_zh_checkin",
+   "template": "react",
+   "teacher": "ama",
+   "theme": "dusk",
+   "speed": 0.95,
+   "part": 1,
+   "in": {
+    "series": "open-travel",
+    "key": "check in",
+    "lang": "zh"
+   },
+   "lang": "zh"
+  },
+  {
+   "id": "t2o_ar_fullybooked",
+   "template": "react",
+   "teacher": "carlos",
+   "theme": "dusk",
+   "speed": 0.95,
+   "part": 1,
+   "in": {
+    "series": "open-stay",
+    "key": "fully booked",
+    "lang": "ar"
+   },
+   "lang": "ar"
+  },
+  {
+   "id": "t2o_es_fullybooked",
+   "template": "react",
+   "teacher": "carlos",
+   "theme": "dusk",
+   "speed": 0.95,
+   "part": 1,
+   "in": {
+    "series": "open-stay",
+    "key": "fully booked",
+    "lang": "es"
+   },
+   "lang": "es"
+  },
+  {
+   "id": "t2o_fr_fullybooked",
+   "template": "react",
+   "teacher": "carlos",
+   "theme": "dusk",
+   "speed": 0.95,
+   "part": 1,
+   "in": {
+    "series": "open-stay",
+    "key": "fully booked",
+    "lang": "fr"
+   },
+   "lang": "fr"
+  },
+  {
+   "id": "t2o_id_fullybooked",
+   "template": "react",
+   "teacher": "carlos",
+   "theme": "dusk",
+   "speed": 0.95,
+   "part": 1,
+   "in": {
+    "series": "open-stay",
+    "key": "fully booked",
+    "lang": "id"
+   },
+   "lang": "id"
+  },
+  {
+   "id": "t2o_ko_fullybooked",
+   "template": "react",
+   "teacher": "carlos",
+   "theme": "dusk",
+   "speed": 0.95,
+   "part": 1,
+   "in": {
+    "series": "open-stay",
+    "key": "fully booked",
+    "lang": "ko"
+   },
+   "lang": "ko"
+  },
+  {
+   "id": "t2o_th_fullybooked",
+   "template": "react",
+   "teacher": "carlos",
+   "theme": "dusk",
+   "speed": 0.95,
+   "part": 1,
+   "in": {
+    "series": "open-stay",
+    "key": "fully booked",
+    "lang": "th"
+   },
+   "lang": "th"
+  },
+  {
+   "id": "t2o_zh_fullybooked",
+   "template": "react",
+   "teacher": "carlos",
+   "theme": "dusk",
+   "speed": 0.95,
+   "part": 1,
+   "in": {
+    "series": "open-stay",
+    "key": "fully booked",
+    "lang": "zh"
+   },
+   "lang": "zh"
   }
  ]
 }
