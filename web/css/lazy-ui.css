@@ -335,3 +335,9 @@ html.native .v2 .w-head { padding-top: env(safe-area-inset-top, 0px); height: au
 .hero-avatar { width: 72px; height: 72px; font-size: var(--fs-xl); background: var(--on-hero-bg); }
 /* path: màu chặng s1–s4 = token trộn đen (đủ tương phản chữ trắng cả sáng/tối; frame color.inline-literal) */
 .dp-stage { --stg-s1: color-mix(in srgb, var(--good), black 40%); --stg-s2: color-mix(in srgb, var(--primary), black 40%); --stg-s3: color-mix(in srgb, var(--gold-text), black 35%); --stg-s4: color-mix(in srgb, var(--again-text), black 25%); }
+.wa-box { margin-top: .8rem; }
+.wa-list { display: grid; gap: .5rem; max-height: 420px; overflow: auto; }
+.wa-it { border: 1px solid var(--line); border-radius: 12px; padding: .55rem .7rem; background: var(--surface); }
+.wa-tag { display: inline-block; color: #fff; font-size: .68rem; font-weight: 800; padding: .08rem .45rem; border-radius: 6px; text-transform: uppercase; letter-spacing: .03em; }
+.wa-bad { color: #e11d48; }
+.wa-rep { cursor: pointer; border: 1px solid #16a34a; color: var(--good-text); background: rgba(22, 163, 74, .08); }
