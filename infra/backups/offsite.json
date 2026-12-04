@@ -17,10 +17,10 @@
     "at": "2026-12-03T21:17:43.656Z"
    },
    "code/main-inc.bundle": {
-    "sha256": "0e59e5272897e1f82aba94ab4de5d77eabb2a7d3b4974ec0e7d18fd48831bd45",
-    "size": 51516881,
-    "src": "lexkite-main-20261203-2013.inc.bundle",
-    "at": "2026-12-03T21:17:53.567Z"
+    "sha256": "0ce70e59918056eb394ca1e16dd378092d1ce2931465ec03bf6dfea4f6bc0890",
+    "size": 55042943,
+    "src": "lexkite-main-20261204-1215.inc.bundle",
+    "at": "2026-12-04T13:41:23.005Z"
    },
    "releases/android-aab/lexkite-1.1.0-2362.aab": {
     "sha256": "184ad36940fe2a03575529935639ad5a8df83d9d856d962567e94f22508a8441",
@@ -39,8 +39,770 @@
     "size": 20473187,
     "src": "lexkite-addon-2.7.1306-run17.zip",
     "at": "2026-12-03T21:19:50.984Z"
+   },
+   "releases/android-aab/lexkite-1.1.0-2381.aab": {
+    "sha256": "a6e94d7744e74e8e58bd1921409551a607bd8f217b323ed9b4a47cde24dc3585",
+    "size": 85972094,
+    "src": "lexkite-1.1.0-2381.aab",
+    "at": "2026-12-04T13:42:03.759Z"
+   },
+   "releases/addon-zip/lexkite-addon-2.7.1330-run19.zip": {
+    "sha256": "1212ad07208a290414c09e99943f9767803ee67cb0f9d3dca904be67970f230c",
+    "size": 20955332,
+    "src": "lexkite-addon-2.7.1330-run19.zip",
+    "at": "2026-12-04T13:42:37.600Z"
+   },
+   "media/m1.bundle": {
+    "sha256": "f86fb94ead3abf647d57b416fd946297fe0c3d6163ce7758984268c46e8c8597",
+    "size": 1796193375,
+    "src": "lexkite-media-20261203.bundle",
+    "at": "2026-12-04T13:44:05.149Z"
+   },
+   "media/m2.bundle": {
+    "sha256": "e96f05694a9282b8d11cdd547bbce708fd67a99b8b6917ce289ef2980e615449",
+    "size": 2225404050,
+    "src": "lexkite-media-2-20261204.bundle",
+    "at": "2026-12-04T13:45:32.820Z"
+   },
+   "media/m4.bundle": {
+    "sha256": "29b9cd39ed89f1828a657b195d7a716311e267dc87ec6cba9a209fd46c0aa4d3",
+    "size": 147318629,
+    "src": "lexkite-media-4-20261203.bundle",
+    "at": "2026-12-04T13:45:48.412Z"
+   },
+   "releases/gh/ota-manifest/latest.json": {
+    "sha256": "cf4334810488aa87f0a259a635994d89383075441926f0cd26ee579a9d08094c",
+    "size": 382,
+    "src": "latest.json",
+    "at": "2026-12-04T13:45:50.894Z"
+   },
+   "releases/gh/ota-1.1.0-ota.202612032135.c01f2a2/manifest.json": {
+    "sha256": "cf4334810488aa87f0a259a635994d89383075441926f0cd26ee579a9d08094c",
+    "size": 382,
+    "src": "manifest.json",
+    "at": "2026-12-04T13:46:10.172Z"
+   },
+   "releases/gh/ota-1.1.0-ota.202612032135.c01f2a2/bundle.zip": {
+    "sha256": "6462f634e744812ef22d10a658247a6e927d670ce70d75eec333bcfa86e400d1",
+    "size": 46712283,
+    "src": "bundle.zip",
+    "at": "2026-12-04T13:46:44.713Z"
+   },
+   "releases/gh/ota-1.1.0-ota.202612032107.9624a61/manifest.json": {
+    "sha256": "451d044e7e1826d9af06babe2e7f5f6743fd4c50c0a30f5d7b41bbe389799d6d",
+    "size": 382,
+    "src": "manifest.json",
+    "at": "2026-12-04T13:46:47.460Z"
+   },
+   "releases/gh/ota-1.1.0-ota.202612032107.9624a61/bundle.zip": {
+    "sha256": "64adcc07dadece7ea113ff7301fd2e98fb30b46aea0955e09da7a217255962e1",
+    "size": 46712268,
+    "src": "bundle.zip",
+    "at": "2026-12-04T13:47:22.785Z"
+   },
+   "releases/gh/pron-model-s-20261028-1141/vocab.json": {
+    "sha256": "9094ed55b7cddf98bc77f3d0d32e8a9844b1ef440ad19a2b7291260d5f4f412a",
+    "size": 377,
+    "src": "vocab.json",
+    "at": "2026-12-04T13:47:25.232Z"
+   },
+   "releases/gh/pron-model-s-20261028-1141/train_report.json": {
+    "sha256": "ec522294eab64f0498d0b079171360892a36a7e86a0e61345911108e561aec51",
+    "size": 1790,
+    "src": "train_report.json",
+    "at": "2026-12-04T13:47:27.678Z"
+   },
+   "releases/gh/pron-model-s-20261028-1141/preprocessor_config.json": {
+    "sha256": "362ff09c31bdb4912ea71488758d536fb3ab9652345ff25be45e549ac1af9630",
+    "size": 173,
+    "src": "preprocessor_config.json",
+    "at": "2026-12-04T13:47:30.070Z"
+   },
+   "releases/gh/pron-model-s-20261028-1141/model_q8.onnx": {
+    "sha256": "aad72a0b28f13fda1c33158ed7433344eb2bec260223953ba04e7d14b60d8c59",
+    "size": 14400191,
+    "src": "model_q8.onnx",
+    "at": "2026-12-04T13:47:35.270Z"
+   },
+   "releases/gh/pron-model-s-20261028-1141/model_fp32.onnx": {
+    "sha256": "b16c331f6208808dc1302c6ff0d42aa51c618c9c6e6e83a93f8e8a068378d73f",
+    "size": 50491493,
+    "src": "model_fp32.onnx",
+    "at": "2026-12-04T13:47:42.877Z"
+   },
+   "releases/gh/pron-model-s-20261028-1141/meta.json": {
+    "sha256": "a0a57e83fe7dd5b78dd90ee3149dc6f719b5e934b3264697244f5365df5a7d11",
+    "size": 185,
+    "src": "meta.json",
+    "at": "2026-12-04T13:47:45.352Z"
+   },
+   "releases/gh/pron-model-s-20261026-0934/vocab.json": {
+    "sha256": "9094ed55b7cddf98bc77f3d0d32e8a9844b1ef440ad19a2b7291260d5f4f412a",
+    "size": 377,
+    "src": "vocab.json",
+    "at": "2026-12-04T13:47:47.520Z"
+   },
+   "releases/gh/pron-model-s-20261026-0934/train_report.json": {
+    "sha256": "1bbbaffcca67fac0c20d4e1ddd8633c6ee3f75064c05e9b06f104987d98304c4",
+    "size": 385,
+    "src": "train_report.json",
+    "at": "2026-12-04T13:47:49.978Z"
+   },
+   "releases/gh/pron-model-s-20261026-0934/preprocessor_config.json": {
+    "sha256": "362ff09c31bdb4912ea71488758d536fb3ab9652345ff25be45e549ac1af9630",
+    "size": 173,
+    "src": "preprocessor_config.json",
+    "at": "2026-12-04T13:47:52.878Z"
+   },
+   "releases/gh/pron-model-s-20261026-0934/model_q8.onnx": {
+    "sha256": "3c30c65235f57b93381882f68cea9dad4a0b7631680697493a7adc444e3cc0b3",
+    "size": 14400191,
+    "src": "model_q8.onnx",
+    "at": "2026-12-04T13:47:58.134Z"
+   },
+   "releases/gh/pron-model-s-20261026-0934/model_fp32.onnx": {
+    "sha256": "95902e5d40251a28166f76e0b8e5c47c64b41a457a93e91f5ab77d3719c35a2f",
+    "size": 50491493,
+    "src": "model_fp32.onnx",
+    "at": "2026-12-04T13:48:06.265Z"
+   },
+   "releases/gh/pron-model-s-20261026-0934/meta.json": {
+    "sha256": "eb87ff54737478e818760d94fb88134002a67f36e73bd2f4f3f99927698a7b61",
+    "size": 182,
+    "src": "meta.json",
+    "at": "2026-12-04T13:48:08.693Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-47000139198.zip": {
+    "sha256": "abdb5d11f00cba9ab2be79909ef6b37f56ead80e6059e100e3c19b3cd2d3b072",
+    "size": 130507,
+    "src": "vimg-masters-47000139198.zip",
+    "at": "2026-12-04T13:48:12.292Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-46877363148.zip": {
+    "sha256": "9233816dd7b67fa6684d45fb92234e379c818fd0a230e67e8c0b9d1b8fccad7d",
+    "size": 154076,
+    "src": "vimg-masters-46877363148.zip",
+    "at": "2026-12-04T13:48:15.845Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-46579803432.zip": {
+    "sha256": "2bf45a57d19ab1f7e0e2c362583871d4a71c815f90511a1f2704578267f664f6",
+    "size": 69587,
+    "src": "vimg-masters-46579803432.zip",
+    "at": "2026-12-04T13:48:19.213Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-46346034658.zip": {
+    "sha256": "311fdd84d76faff72e7cce77d52280467acc3d1dea5e821ab1929e0de77bcd45",
+    "size": 1598056,
+    "src": "vimg-masters-46346034658.zip",
+    "at": "2026-12-04T13:48:23.593Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-46262463859.zip": {
+    "sha256": "42824964fb3981cc5b87106ecf7c737bbfe75869b3e0d44491e049bb2561d438",
+    "size": 239345,
+    "src": "vimg-masters-46262463859.zip",
+    "at": "2026-12-04T13:48:27.163Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-46219282071.zip": {
+    "sha256": "740907083b089325e06804c0741df33f61f339a5a1b8d82503b3a15b8bc3a9a5",
+    "size": 1897213,
+    "src": "vimg-masters-46219282071.zip",
+    "at": "2026-12-04T13:48:31.632Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-46216545034.zip": {
+    "sha256": "54039553d84b1b14eacbb81d3490d060a0224ed8240a9276bcdcae04835cf90f",
+    "size": 2050629,
+    "src": "vimg-masters-46216545034.zip",
+    "at": "2026-12-04T13:48:36.291Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-46121742720.zip": {
+    "sha256": "7064c009dda7b500a0e08727bd0c0070f4704a8f7172e494552b33438460a882",
+    "size": 211660,
+    "src": "vimg-masters-46121742720.zip",
+    "at": "2026-12-04T13:48:40.342Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-46086649175.zip": {
+    "sha256": "74cf41804abc5cc313504a5d54b808589e633325e03fb1b1bc8c7a1f291cac3b",
+    "size": 13226,
+    "src": "vimg-masters-46086649175.zip",
+    "at": "2026-12-04T13:48:43.811Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-45940252840.zip": {
+    "sha256": "bbd671d82cd39fab5e11c0045c95b737b70adc207b9d74343903901a055263c4",
+    "size": 158943,
+    "src": "vimg-masters-45940252840.zip",
+    "at": "2026-12-04T13:48:47.538Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-45739086677.zip": {
+    "sha256": "3f0e0cab008cfd32cf6f05fad2d54c4908aa4b1bdc602129beed521dafe5d41d",
+    "size": 107966,
+    "src": "vimg-masters-45739086677.zip",
+    "at": "2026-12-04T13:48:50.978Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-45569460323.zip": {
+    "sha256": "fe0eba0c2326be5ad1e7bb8315865803b6e5e0c8c981c96bad5e64a224fc8850",
+    "size": 112094,
+    "src": "vimg-masters-45569460323.zip",
+    "at": "2026-12-04T13:48:54.653Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-45303200943.zip": {
+    "sha256": "34342ae99d7f270ef88012d56cf781bc1ebfb9f1d86c9b66761cfdee6c8bd520",
+    "size": 327979,
+    "src": "vimg-masters-45303200943.zip",
+    "at": "2026-12-04T13:48:58.316Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-45097298034.zip": {
+    "sha256": "07be9721a82b42695883f0beb4ebf7f0bf0d3fb4f4340234efa49225bd34b99c",
+    "size": 1471930,
+    "src": "vimg-masters-45097298034.zip",
+    "at": "2026-12-04T13:49:02.799Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-44985550983.zip": {
+    "sha256": "32bacb505472efefc9982b7b9d9581ce44e1667123ec4e67246fb6969aa71f86",
+    "size": 15522,
+    "src": "vimg-masters-44985550983.zip",
+    "at": "2026-12-04T13:49:06.880Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-44971968397.zip": {
+    "sha256": "03a3906219df37991bed6312de5df1516fce2fe432d560336e3a69f09f99e00c",
+    "size": 319431,
+    "src": "vimg-masters-44971968397.zip",
+    "at": "2026-12-04T13:49:10.540Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-44942380448.zip": {
+    "sha256": "507e34ba5302e289d243962a15b119f4a73c9d0d6bcc90c724ac7f19fb07d061",
+    "size": 229962,
+    "src": "vimg-masters-44942380448.zip",
+    "at": "2026-12-04T13:49:14.114Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-44861076839.zip": {
+    "sha256": "5f00e507210caa565a56d0134b3ff726cd4aada52a55c59fca035952f20e6f8f",
+    "size": 139629,
+    "src": "vimg-masters-44861076839.zip",
+    "at": "2026-12-04T13:49:17.635Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-44857586856.zip": {
+    "sha256": "e925fe2d2b5a3d60b0438ce7ffacc2a32cc252210bebe24e1759913e7e57a366",
+    "size": 128963,
+    "src": "vimg-masters-44857586856.zip",
+    "at": "2026-12-04T13:49:21.351Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-44757474530.zip": {
+    "sha256": "db57cdd2a4fa7f31e80e5bf06f4cd8792f20d3edd81f7be5635a39e8da6b9f59",
+    "size": 2262963,
+    "src": "vimg-masters-44757474530.zip",
+    "at": "2026-12-04T13:49:25.775Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-44491385555.zip": {
+    "sha256": "f1076c0e09a6cb24b41c89a5991cee26b0691e901fbed1962aaa588f44a42de1",
+    "size": 126,
+    "src": "vimg-masters-44491385555.zip",
+    "at": "2026-12-04T13:49:28.980Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-44468786882.zip": {
+    "sha256": "57d1e443b9b9dfd5e456a6e30c59e9beed22e04d779e8d410163d1a9513721a9",
+    "size": 177462,
+    "src": "vimg-masters-44468786882.zip",
+    "at": "2026-12-04T13:49:32.476Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-44436998125.zip": {
+    "sha256": "cf107e4116c388aa4db8c09fc753f11edd95f2839c51b5e3eb5afa316f821803",
+    "size": 49691,
+    "src": "vimg-masters-44436998125.zip",
+    "at": "2026-12-04T13:49:36.043Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-44229253651.zip": {
+    "sha256": "5003c12ad7ebeded2bbc339f3cef476df1921581a200220d804baf0d190527cf",
+    "size": 86864,
+    "src": "vimg-masters-44229253651.zip",
+    "at": "2026-12-04T13:49:39.171Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-44000359339.zip": {
+    "sha256": "31e6a213c8eac635df283090700217680cd51ea03166997b52f5e0232a73d093",
+    "size": 196734,
+    "src": "vimg-masters-44000359339.zip",
+    "at": "2026-12-04T13:49:42.842Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-43775108595.zip": {
+    "sha256": "d88ae5c359ab6c857f8f4ab602a4ae765e49a066d86b7051e452b2cab6448c18",
+    "size": 1184180,
+    "src": "vimg-masters-43775108595.zip",
+    "at": "2026-12-04T13:49:46.775Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-43774288955.zip": {
+    "sha256": "03fb99396ea780941951e2949adfab0fce2d50c45d5fa5b7bc5622a6016cbefe",
+    "size": 1099537,
+    "src": "vimg-masters-43774288955.zip",
+    "at": "2026-12-04T13:49:50.656Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-43686093463.zip": {
+    "sha256": "740b4219f8a4266e0f051d9775b0847c2ce7dc811d980ef50e6bb6f09071beb5",
+    "size": 197391,
+    "src": "vimg-masters-43686093463.zip",
+    "at": "2026-12-04T13:49:54.114Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-43534254933.zip": {
+    "sha256": "3670365ff1a6b8e0b7aeb66b04d3dbe4341a7ebb96266e7bb0fd9d52e15390fc",
+    "size": 396150,
+    "src": "vimg-masters-43534254933.zip",
+    "at": "2026-12-04T13:49:57.841Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-43338938755.zip": {
+    "sha256": "649c0feea0ce7c0e17c2449448dfed6999794f7dee90acc6ce836b1797e9f861",
+    "size": 320925,
+    "src": "vimg-masters-43338938755.zip",
+    "at": "2026-12-04T13:50:01.507Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-43135969681.zip": {
+    "sha256": "b9f210d35eb7f05c0a69c65460e43c6f1357323f6db543f83bcc231051c46540",
+    "size": 261989,
+    "src": "vimg-masters-43135969681.zip",
+    "at": "2026-12-04T13:50:04.974Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-42938997787.zip": {
+    "sha256": "e97562f2ea9ec63212feca6556001f9e3c9aabea8ddcdea0ff1260668e186776",
+    "size": 279669,
+    "src": "vimg-masters-42938997787.zip",
+    "at": "2026-12-04T13:50:08.569Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-42914298458.zip": {
+    "sha256": "6a32a6d7515749b66bd110930fbe89f70ba97632c9c5bb73e1e6048f46464148",
+    "size": 8618,
+    "src": "vimg-masters-42914298458.zip",
+    "at": "2026-12-04T13:50:11.810Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-42895943001.zip": {
+    "sha256": "f0b3a031880efe3d26e53eb517be92244ec9521ca5f15f335d2209680e85a792",
+    "size": 44192,
+    "src": "vimg-masters-42895943001.zip",
+    "at": "2026-12-04T13:50:15.136Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-42890346135.zip": {
+    "sha256": "63337491cae7e38d7953a01882775ffdc766a266afa5ce6a13ac8a9621f6e376",
+    "size": 1683999,
+    "src": "vimg-masters-42890346135.zip",
+    "at": "2026-12-04T13:50:19.079Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-42829078494.zip": {
+    "sha256": "d5aa3115ee87cd5eb24cc348a593b405a59a3fe2ad7300390566b18298b60b8c",
+    "size": 25336,
+    "src": "vimg-masters-42829078494.zip",
+    "at": "2026-12-04T13:50:22.310Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-42825472268.zip": {
+    "sha256": "5a3820b1a045c08c1b495cf3dfa4435ebe893429a850bb17ff0b2b75145da88d",
+    "size": 559188,
+    "src": "vimg-masters-42825472268.zip",
+    "at": "2026-12-04T13:50:26.388Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-42823793005.zip": {
+    "sha256": "92701cd2936dc8f276b8d34263a923f25dc2680cdb9cd1812730206e55fac015",
+    "size": 12515,
+    "src": "vimg-masters-42823793005.zip",
+    "at": "2026-12-04T13:50:29.631Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-42822276773.zip": {
+    "sha256": "b0bc68349a993cab26eaaa7839fc6a501d6ff6a2297e0e409d2c449ad8ab3b0d",
+    "size": 13029,
+    "src": "vimg-masters-42822276773.zip",
+    "at": "2026-12-04T13:50:32.943Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-42816802274.zip": {
+    "sha256": "aea19ab0facd30fb12014a8ef9560bb298ed190746ad2dcf2b965f1d98cd799c",
+    "size": 1423742,
+    "src": "vimg-masters-42816802274.zip",
+    "at": "2026-12-04T13:50:36.735Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-42811181042.zip": {
+    "sha256": "6fe0bee0d71bb1aa9067490da81d6eafa44ec23ca1933a3cc41290b44f4e41c9",
+    "size": 1861213,
+    "src": "vimg-masters-42811181042.zip",
+    "at": "2026-12-04T13:50:40.860Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-42750924567.zip": {
+    "sha256": "19073719d2f21b00567c78375c44513069f5479293eea573637dd091ce722e18",
+    "size": 20823,
+    "src": "vimg-masters-42750924567.zip",
+    "at": "2026-12-04T13:50:44.730Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-42736556174.zip": {
+    "sha256": "711c565022e8aaca8fdab5b849274cb3ca12fc54ab67b8800aa68ef9ea820151",
+    "size": 273669,
+    "src": "vimg-masters-42736556174.zip",
+    "at": "2026-12-04T13:50:48.405Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-42661747447.zip": {
+    "sha256": "2181750de983583eebc75a30de41443828e63acda55ea62e87f62dc55f4567ef",
+    "size": 16450,
+    "src": "vimg-masters-42661747447.zip",
+    "at": "2026-12-04T13:50:52.172Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-42654904589.zip": {
+    "sha256": "0c7a67e3c33b861686930901c0cbbe980c881a30fef0fb9bab3709cb8ad4907e",
+    "size": 218328,
+    "src": "vimg-masters-42654904589.zip",
+    "at": "2026-12-04T13:50:55.730Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-42588455109.zip": {
+    "sha256": "5858290e40f0e754358907a55b1b419955c2b92f0483b2d00c8e05fff0aea397",
+    "size": 126,
+    "src": "vimg-masters-42588455109.zip",
+    "at": "2026-12-04T13:50:58.971Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-42582555741.zip": {
+    "sha256": "26c5fc20276002b4b63bc94464c71dc1bfb1aa96503552be01092527b14bae50",
+    "size": 13736,
+    "src": "vimg-masters-42582555741.zip",
+    "at": "2026-12-04T13:51:02.366Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-42578883435.zip": {
+    "sha256": "780f3a4f3bea1801d7b466de43efbbdca3888fab4b79acbf55866886ae50297d",
+    "size": 17653,
+    "src": "vimg-masters-42578883435.zip",
+    "at": "2026-12-04T13:51:05.489Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-42567126266.zip": {
+    "sha256": "122130b80ab0deb18924bb120005024615eba0028f4f0b89fd76db3d634fce4b",
+    "size": 494815,
+    "src": "vimg-masters-42567126266.zip",
+    "at": "2026-12-04T13:51:09.549Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-42500385567.zip": {
+    "sha256": "92cbe016238318cdbac3e89c9a611b9f230c015e4bcef509f49072c7cf9c22a5",
+    "size": 35476,
+    "src": "vimg-masters-42500385567.zip",
+    "at": "2026-12-04T13:51:12.843Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-42499355368.zip": {
+    "sha256": "b35329fcdb64f788adddc2bec3f6c91f6e60e26dddfe023189e8679590e40b8f",
+    "size": 23457,
+    "src": "vimg-masters-42499355368.zip",
+    "at": "2026-12-04T13:51:16.111Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-42497510384.zip": {
+    "sha256": "a63a0b5f6471d26fe0a9196076be4a3f7522046fdd8d51329aa346d1ab358c85",
+    "size": 485829,
+    "src": "vimg-masters-42497510384.zip",
+    "at": "2026-12-04T13:51:19.665Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-42474744544.zip": {
+    "sha256": "613b1e96f4c09ca712d7f6b785fd648d081bc0f54f140806385554b47e8b0ba9",
+    "size": 14834,
+    "src": "vimg-masters-42474744544.zip",
+    "at": "2026-12-04T13:51:22.977Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-42473937650.zip": {
+    "sha256": "cbfa8fa74ad95543c1421ba4bf8b7c78a409504be8eead664b370b91e8d49f2b",
+    "size": 21249,
+    "src": "vimg-masters-42473937650.zip",
+    "at": "2026-12-04T13:51:26.349Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-42472934320.zip": {
+    "sha256": "c363359bdae1a09822b3bf78cf630fd8a7007a8e3ad97fb034297ffac0f7126e",
+    "size": 96076,
+    "src": "vimg-masters-42472934320.zip",
+    "at": "2026-12-04T13:51:29.778Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-42467148738.zip": {
+    "sha256": "4a13476f91d1c6b41ea4f7219382026809649ea51eca2aa2fab31f82cbbcbd15",
+    "size": 5287339,
+    "src": "vimg-masters-42467148738.zip",
+    "at": "2026-12-04T13:51:34.064Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-42448278793.zip": {
+    "sha256": "b096f18fbe2ffd9c1e5add58e8960df1bc700acab5e18eb90ab4b518014d0443",
+    "size": 13497,
+    "src": "vimg-masters-42448278793.zip",
+    "at": "2026-12-04T13:51:37.220Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-42435663000.zip": {
+    "sha256": "240f1db50112d4c27b4d24f0908dcbc797b66678a08e7dcf30746a6e3313d161",
+    "size": 53006,
+    "src": "vimg-masters-42435663000.zip",
+    "at": "2026-12-04T13:51:40.485Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-42383506212.zip": {
+    "sha256": "664175eb5c6e78dcc7334923059cfc47d52dea9939a4b554c4f372a5cb61df2c",
+    "size": 23293,
+    "src": "vimg-masters-42383506212.zip",
+    "at": "2026-12-04T13:51:43.622Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-42371535046.zip": {
+    "sha256": "dcbc7502eb18c4388dd74a53a996285264a3bab86ebd2fec6768fd3bc729f114",
+    "size": 126,
+    "src": "vimg-masters-42371535046.zip",
+    "at": "2026-12-04T13:51:46.794Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-42370782230.zip": {
+    "sha256": "21e26a90a15770792c2e4b09c0882127a737dc71f40850726238bed1a6cf8ed0",
+    "size": 6322,
+    "src": "vimg-masters-42370782230.zip",
+    "at": "2026-12-04T13:51:50.216Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-42369953159.zip": {
+    "sha256": "b5a460a96cd482a8b8698ab2a08ceaa9e655a5b2b609d86e656fae715fe46d46",
+    "size": 18880,
+    "src": "vimg-masters-42369953159.zip",
+    "at": "2026-12-04T13:51:53.416Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-42369260880.zip": {
+    "sha256": "b1af7272ba24eccc47f6edbea499e61df035a0ed98da697161c9d0588a2bf946",
+    "size": 17377,
+    "src": "vimg-masters-42369260880.zip",
+    "at": "2026-12-04T13:51:57.034Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-42368151761.zip": {
+    "sha256": "aa0f3d4970acc52d3d5c0997a4c3bda73520b9514c0ed6226213897f81cca4b4",
+    "size": 13197,
+    "src": "vimg-masters-42368151761.zip",
+    "at": "2026-12-04T13:52:00.324Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-42365118590.zip": {
+    "sha256": "e37ab1aba2977c6560703e7bdec06b7a84e6184f81719458cfcbf68e62888313",
+    "size": 1241263,
+    "src": "vimg-masters-42365118590.zip",
+    "at": "2026-12-04T13:52:21.960Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-42348207820.zip": {
+    "sha256": "162619d1d1784eed528f4520b9599ac6ee13513dabb29c70a60b41ab4b1b8e93",
+    "size": 15224,
+    "src": "vimg-masters-42348207820.zip",
+    "at": "2026-12-04T13:52:25.250Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-42345795157.zip": {
+    "sha256": "e036c74cb37b56e5f5c1058a15004084a07a8992d54200f42517763843fa09ec",
+    "size": 126,
+    "src": "vimg-masters-42345795157.zip",
+    "at": "2026-12-04T13:52:28.854Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-42342700537.zip": {
+    "sha256": "9ee0ade24f9f10f255b8ddc7760df8ac2e17f963538551923d586294566a03e1",
+    "size": 126,
+    "src": "vimg-masters-42342700537.zip",
+    "at": "2026-12-04T13:52:32.022Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-42340402468.zip": {
+    "sha256": "54ea412ef91003158c8716819624a1244a6ae55fa5f81e8edd4e498a403f3e30",
+    "size": 126,
+    "src": "vimg-masters-42340402468.zip",
+    "at": "2026-12-04T13:52:35.327Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-42337969910.zip": {
+    "sha256": "8b46cf28dd4170e66f6b075dffa4c7fd7e33ea7c1ee7f5193911bdd180960cd4",
+    "size": 438469,
+    "src": "vimg-masters-42337969910.zip",
+    "at": "2026-12-04T13:52:39.109Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-42322284048.zip": {
+    "sha256": "2641b09f5cbc0278aee66425024685a1f3cde7e607c40f014722d3e72eac6abc",
+    "size": 127507,
+    "src": "vimg-masters-42322284048.zip",
+    "at": "2026-12-04T13:52:42.664Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-42315140853.zip": {
+    "sha256": "0afb2e9ccbda09081bdb83363b50d3a2b7e47eb6aca656e599c4d1715a531c46",
+    "size": 537460,
+    "src": "vimg-masters-42315140853.zip",
+    "at": "2026-12-04T13:52:46.182Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-42314282132.zip": {
+    "sha256": "024391c6737be192ddac90c2af5945a52d3368297a525f2be05a3fadf230493a",
+    "size": 126,
+    "src": "vimg-masters-42314282132.zip",
+    "at": "2026-12-04T13:52:49.338Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-42302610533.zip": {
+    "sha256": "d5cf2cd0b8c7cd059df96f072162aada554c81dee3f7e3bea1e943174e269b73",
+    "size": 14213,
+    "src": "vimg-masters-42302610533.zip",
+    "at": "2026-12-04T13:53:22.431Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-42257319838.zip": {
+    "sha256": "33aee02fb7b622f8c0cd9c7d0e17aebddd678fe7c39755399ecb59158ed957ea",
+    "size": 13794,
+    "src": "vimg-masters-42257319838.zip",
+    "at": "2026-12-04T13:53:25.803Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-42210116547.zip": {
+    "sha256": "2385b80878e620101b05c10abfaddb195602721758ea75597e79f1cb9319e769",
+    "size": 271604,
+    "src": "vimg-masters-42210116547.zip",
+    "at": "2026-12-04T13:53:29.519Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-42197761304.zip": {
+    "sha256": "fa297e88f71f7d1bd91860f3fe90d040606034f0f757f484381401b19c67e9ba",
+    "size": 75279,
+    "src": "vimg-masters-42197761304.zip",
+    "at": "2026-12-04T13:53:33.061Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-42165019349.zip": {
+    "sha256": "373f5f1653f477875f751f730b79da7a15194e023b5233e3c409b3a2252dda35",
+    "size": 117915,
+    "src": "vimg-masters-42165019349.zip",
+    "at": "2026-12-04T13:53:36.357Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-42149329324.zip": {
+    "sha256": "c7fab48f50b7806c4e895730a6c3b64fddf878499d724f8196ed5d713375f77e",
+    "size": 668744,
+    "src": "vimg-masters-42149329324.zip",
+    "at": "2026-12-04T13:53:40.280Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-42129689900.zip": {
+    "sha256": "fd93e3747cbc73499e9db903cd7b339fb6826fe5486a74e8a8f866af3a0970cc",
+    "size": 378290,
+    "src": "vimg-masters-42129689900.zip",
+    "at": "2026-12-04T13:53:43.793Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-42123824939.zip": {
+    "sha256": "138446043f55077b84452121cb9d5dcb2c49ab59a4c681a12f0eb03be56d247c",
+    "size": 126,
+    "src": "vimg-masters-42123824939.zip",
+    "at": "2026-12-04T13:53:46.897Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-42119925546.zip": {
+    "sha256": "c14d6c81a43f46a6f033c7fef24d0950dce745105a778b3013e10a72faa095ba",
+    "size": 21701,
+    "src": "vimg-masters-42119925546.zip",
+    "at": "2026-12-04T13:53:50.148Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-42116223291.zip": {
+    "sha256": "a2609c7981ce8c066a617204882c63220b90c3ce185c098ca3a3be9c6c7fadb4",
+    "size": 20664,
+    "src": "vimg-masters-42116223291.zip",
+    "at": "2026-12-04T13:53:53.403Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-42114906598.zip": {
+    "sha256": "1e3628018935ace26e7cf578dc64c89d4b60ac65387eed3ceb096f382e054bd6",
+    "size": 126,
+    "src": "vimg-masters-42114906598.zip",
+    "at": "2026-12-04T13:53:56.747Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-42112058283.zip": {
+    "sha256": "88e8233fbd8743c7501299d1b4d6186f02b8887dfed43a18710f12a42e4d047e",
+    "size": 95698,
+    "src": "vimg-masters-42112058283.zip",
+    "at": "2026-12-04T13:54:00.288Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-42101006887.zip": {
+    "sha256": "d19ff0f72b9a87e64530fee1f9f394d55aeedb4febd5d6c12fe5c834bfbd2bb9",
+    "size": 287984,
+    "src": "vimg-masters-42101006887.zip",
+    "at": "2026-12-04T13:54:03.800Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-42082474448.zip": {
+    "sha256": "f7a328b82128430a117eee03b86544c66a5a851cd2aa08af411a17189bca7ec9",
+    "size": 2081445,
+    "src": "vimg-masters-42082474448.zip",
+    "at": "2026-12-04T13:54:08.788Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-42005512750.zip": {
+    "sha256": "87fbe3ad8a1a10194ba63f696b620095447fddbd7554b9253f56593d05804f5f",
+    "size": 5230420,
+    "src": "vimg-masters-42005512750.zip",
+    "at": "2026-12-04T13:54:12.811Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-41884971574.zip": {
+    "sha256": "4d7a448d9d2fdd5ecc5e77a525aa792b97e307e01701cecf168465484f61afef",
+    "size": 5669226,
+    "src": "vimg-masters-41884971574.zip",
+    "at": "2026-12-04T13:54:17.326Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-41821221567.zip": {
+    "sha256": "0ac8f6144a106eeb4dbc0b949ddaeba0e69ecc7d19341c84d1b5f26bebc02366",
+    "size": 12358379,
+    "src": "vimg-masters-41821221567.zip",
+    "at": "2026-12-04T13:54:22.747Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-41775450761.zip": {
+    "sha256": "98f6e90061b13d54711bad6f4ce39155a08d57b7c961cbcb12ff1cae873d6357",
+    "size": 14832389,
+    "src": "vimg-masters-41775450761.zip",
+    "at": "2026-12-04T13:54:28.383Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-41615420488.zip": {
+    "sha256": "1dfe700554051f5234ef4fb993def7d11ec578a972231d99ec9ad11a95163b61",
+    "size": 23317055,
+    "src": "vimg-masters-41615420488.zip",
+    "at": "2026-12-04T13:54:36.790Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-41569456017.zip": {
+    "sha256": "2d97ef8e1ed676fa8fa7e046fff9e1611dc67b859d483d54b1a055cc83a93386",
+    "size": 126,
+    "src": "vimg-masters-41569456017.zip",
+    "at": "2026-12-04T13:54:39.893Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-41348854493.zip": {
+    "sha256": "6677de055f98e0e9eb90e67a481d867b89986e39c179e04b8c9345d4c386b3bc",
+    "size": 12690350,
+    "src": "vimg-masters-41348854493.zip",
+    "at": "2026-12-04T13:54:44.552Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-41209455384.zip": {
+    "sha256": "7dbf1736093b5fd4ca0ebfe1302289e57a12c0fcfa3ea0dfac32ac786c8a0cfe",
+    "size": 3637350,
+    "src": "vimg-masters-41209455384.zip",
+    "at": "2026-12-04T13:54:49.602Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-41205453283.zip": {
+    "sha256": "32bbe39b0e66585f7d0931cbd1478f6b790336e747d99b2a879952b863a8abfc",
+    "size": 2857178,
+    "src": "vimg-masters-41205453283.zip",
+    "at": "2026-12-04T13:54:54.291Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-41072784169.zip": {
+    "sha256": "dcbedafbf98b350dabf4d0196aa89e23180e4901bd4dc3e5bf266bd9581d0065",
+    "size": 4662556,
+    "src": "vimg-masters-41072784169.zip",
+    "at": "2026-12-04T13:54:58.542Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-41064657720.zip": {
+    "sha256": "d2d7f01f981798f904b32b5847a60b17616dbc979dbe5fbbadd84345c2eeeaaf",
+    "size": 4214847,
+    "src": "vimg-masters-41064657720.zip",
+    "at": "2026-12-04T13:55:02.769Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-41047063580.zip": {
+    "sha256": "a07e085da493e9f29d8f2298bc551fc39a3e75ae30636006bea3239cd9883adb",
+    "size": 2067816,
+    "src": "vimg-masters-41047063580.zip",
+    "at": "2026-12-04T13:55:07.557Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-41021238560.zip": {
+    "sha256": "f1783c144ca86a119511b8367fef55dc6fdacdc4f576fa2dfdab177b621e62ce",
+    "size": 5130104,
+    "src": "vimg-masters-41021238560.zip",
+    "at": "2026-12-04T13:55:11.613Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-40997138745.zip": {
+    "sha256": "967d4230507d5ea86a3b980e0c431604520e62863865d04703bfa073f03ad021",
+    "size": 1448933,
+    "src": "vimg-masters-40997138745.zip",
+    "at": "2026-12-04T13:55:16.200Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-40897839512.zip": {
+    "sha256": "5be0a120bfd01ca9027393acf909434f4d128de8a72b413677df13bc255da2f2",
+    "size": 5265246,
+    "src": "vimg-masters-40897839512.zip",
+    "at": "2026-12-04T13:55:20.235Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-40817891210.zip": {
+    "sha256": "56735094f778d7c0664bd5134874123c37043b7db4fb90c9d227c174058298cd",
+    "size": 988303,
+    "src": "vimg-masters-40817891210.zip",
+    "at": "2026-12-04T13:55:24.532Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-40697678490.zip": {
+    "sha256": "877887f64b28c33f5533e4d6fcad729843cd0f28ebb9bfb80e2a7590942cfae8",
+    "size": 321489,
+    "src": "vimg-masters-40697678490.zip",
+    "at": "2026-12-04T13:55:28.395Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-40656848274.zip": {
+    "sha256": "054a4f3461d8677dd8424359585a47f84d6c314336d9495b01cdaec0d723a8c2",
+    "size": 2071110,
+    "src": "vimg-masters-40656848274.zip",
+    "at": "2026-12-04T13:55:33.725Z"
    }
   }
  },
- "updated": "2026-12-03T21:19:51.531Z"
+ "updated": "2026-12-04T13:58:47.201Z"
 }

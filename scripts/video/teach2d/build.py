@@ -95,15 +95,20 @@ def _seg(r, k, sz, ipa):
     return len(r) * sz * 0.62
 
 
+_TH = {}
+def thai_words(w):   # Thai has no spaces between words: ICU word boundaries (Intl.Segmenter in node), so a line never breaks inside a word
+    if w not in _TH: _TH[w] = json.loads(subprocess.run(['node', '-e', "console.log(JSON.stringify([...new Intl.Segmenter('th',{granularity:'word'}).segment(process.argv[1])].map(x=>x.segment)))", w], capture_output=True, text=True, check=True).stdout)
+    return _TH[w]
+
+
 def thai_split(w, sz, width, ipa=False):
-    """A Thai run longer than the card is cut at syllable starts (a leading vowel เแโใไ stays with its consonant; marks / following vowels never start a piece); other tokens pass through."""
-    if not re.search('[\u0e00-\u0e7f]', w) or tw(w.rstrip(), sz, ipa) <= width: return [w]
-    cl = [c for c in re.findall('[\u0e40-\u0e44]?[\u0e01-\u0e2e][\u0e30-\u0e3a\u0e45-\u0e4e]*|.', w, re.S)]
-    out, cur = [], ''
-    for c in cl:
-        if cur and tw(cur + c, sz, ipa) > width: out.append(cur); cur = ''
-        cur += c
-    return out + [cur] if cur else out
+    """A Thai token becomes its dictionary words (the greedy wrap then fills each line); punctuation / spaces stay with the word before; other tokens pass through."""
+    if not re.search('[\u0e00-\u0e7f]', w): return [w]
+    out = []
+    for x in thai_words(w):
+        if out and not re.search('[\u0e01-\u0e5b]', x): out[-1] += x
+        else: out.append(x)
+    return out
 
 
 # ---------------- timeline: lines, words, speech, pauses ----------------
@@ -154,12 +159,20 @@ class Card:
         """runs [[text, colour token]] -> lines of runs, greedy word wrap at width (balanced when 2 lines)."""
         width = width or s.inner; toks = [(w, c) for txt, c in runs for w in re.findall(TOK, txt)]
         toks = [(piece, c) for w, c in toks for piece in thai_split(w, sz, width, ipa)]
-        lines, cur, cw = [], [], 0
-        for w, c in toks:
-            ww = tw(w.rstrip(), sz, ipa)
-            if cur and cw + tw(w, sz, ipa) - (tw(w, sz, ipa) - ww) > width: lines.append(cur); cur, cw = [], 0
-            cur.append([w, c]); cw += tw(w, sz, ipa)
-        if cur: lines.append(cur)
+        def greedy(width):
+            lines, cur, cw = [], [], 0
+            for w, c in toks:
+                ww = tw(w.rstrip(), sz, ipa)
+                if cur and cw + tw(w, sz, ipa) - (tw(w, sz, ipa) - ww) > width: lines.append(cur); cur, cw = [], 0
+                cur.append([w, c]); cw += tw(w, sz, ipa)
+            if cur: lines.append(cur)
+            return lines
+        lines = greedy(width)
+        if len(lines) > 1 and any(kind(ch) not in ('lat', 'cyr') for w, _ in toks for ch in w):   # native-script lines: balance, never a one-syllable last line
+            w_ = width
+            while w_ > width * 0.5 and len(greedy(w_ - sz / 2)) == len(lines): w_ -= sz / 2
+            lines = greedy(w_)
+        lines = [[list(x) for x in ln] for ln in lines]
         for ln in lines: ln[0][0] = ln[0][0].lstrip()
         return lines
     def text(s, runs, sz, t_in, align='l', ipa=False, gap=GAP, k='soft', tag=None, extra=None):
@@ -168,6 +181,8 @@ class Card:
             ln[-1][0] = ln[-1][0].rstrip(); lw = sum(tw(x[0], sz, ipa) for x in ln); h = round(sz * 1.22)
             x = s.lp + (s.inner - lw) / 2 if align == 'c' else s.lp + s.inner - lw if align == 'r' else s.lp
             n = dict(id=nid('t'), type='text', runs=ln, size=sz, ipa=ipa, box=[x, s.y, x + lw, s.y + h], **({'in': cue(t_in, k)} if t_in is not None else {}), **(extra or {}))
+            if align == 'c' and not ln[0][0].isascii(): n['center'] = True
+            if n.get('rtl') and align == 'l': n['box'] = [s.lp, s.y, s.lp + s.inner, s.y + h]   # right-to-left lines share the card's right edge
             s.rows.append(n); out.append(n); s.y += h + 6
             CUES.append(dict(node=n['id'], t=t_in, tag=tag or ''.join(r[0] for r in ln)))
         s.y += gap - 6
@@ -314,7 +329,7 @@ def title(runs, size, y, t_in, out, hook=False, align='c', x0=RX0, x1=RX1, rtl=F
     for ln in lines:
         ln[-1][0] = ln[-1][0].rstrip(); lw = sum(tw(r[0], size) for r in ln); h = round(size * 1.18)
         xx = x0 + ((x1 - x0) - lw) / 2 if align == 'c' else x0
-        n = top('text', [xx, yy, xx + lw, yy + h], t_in, out=out, runs=ln, size=size, ipa=False, **({'rtl': True} if rtl else {}))
+        n = top('text', [xx, yy, xx + lw, yy + h], t_in, out=out, runs=ln, size=size, ipa=False, **({'rtl': True} if rtl else {}), **({'center': True} if align == 'c' and not ln[0][0].isascii() else {}))
         if hook:
             n['hook'] = True
             if SOCIAL: n['in'] = dict(t=0.0, k='punch')   # hook slams in on frame 0 (fully readable at once)
@@ -825,24 +840,33 @@ def T_react():
     D = EP['data']; series_chip(); RT = dict(polite='good', neutral='chip', casual='chip', blunt='bad', rude='bad')
     hw = EP['hook']['text'].split(); n2 = min(2, len(hw) - 1)
     title([[' '.join(hw[:-n2]) + ' ', 'ink'], [' '.join(hw[-n2:]), 'primary']], 96, RY0 + 120, None, start('p') - 0.2, hook=True)
-    t_p, t_r, t_m = start('p'), at('r', 'Repeat'), start('m')
+    rtl = EP.get('lang') == 'ar'
+    if D.get('l1_hook'): title([[D['l1_hook'], 'accent']], S['body'], RY0 + 400, None, start('p') - 0.2, rtl=rtl)   # L1 page: the situation under the English hook
+    short = D.get('short')   # situation openers: no 'r' and no 's' line
+    t_p, t_m = start('p'), start('m')
     c = Card(RY0); b = chip(c, D['reg'].upper(), t_p, tone=RT[D['reg']]); rp = 'REPEAT AFTER ME'; rw = tw(rp, S['chip']) * 1.06 + 56
-    c.rows.append(dict(id=nid('c'), type='chip', text=rp, tone='chip', size=S['chip'], box=[PAD + c.inner - rw, b['box'][1], PAD + c.inner, b['box'][3]], **{'in': cue(t_r)}))
-    CUES.append(dict(node=c.rows[-1]['id'], t=t_r, tag=rp)); c.y += 20
+    if not short:
+        t_r = at('r', 'Repeat')
+        c.rows.append(dict(id=nid('c'), type='chip', text=rp, tone='chip', size=S['chip'], box=[PAD + c.inner - rw, b['box'][1], PAD + c.inner, b['box'][3]], **{'in': cue(t_r)}))
+        CUES.append(dict(node=c.rows[-1]['id'], t=t_r, tag=rp))
+    c.y += 20
     c.text([[D['say'], 'coral']], S['big'], t_p, align='c', gap=GAP + 20)
     iw = min(c.inner, tw(D['ipa'], S['ipa'], True) + 80)
     n = c.add(dict(type='ipapill', text=D['ipa'], size=S['ipa'], box=[PAD + (c.inner - iw) / 2, 0, PAD + (c.inner + iw) / 2, 0], pairs=[[TH['ink'], TH['card'], S['ipa']]], **{'in': cue(t_p)}), 88)
     IPA.append(dict(token=D['key'].lower(), ipa=D['ipa'], node=n['id'])); c.place(t_p, t_m - 0.2, 'a')
-    t_s = start('s'); c = Card(RY0); chip(c, 'MEANING', t_m)
-    c.text([[D['say'], 'coral']], S['body'], t_m); c.text([[D['mean'], 'ink']], S['body'], t_m); c.text([[D['define'], 'muted']], S['sub'], t_m); c.place(t_m, t_s - 0.2, 'a')
+    t_s = start('q' if short else 's'); c = Card(RY0); chip(c, 'MEANING', t_m)
+    c.text([[D['say'], 'coral']], S['body'], t_m); c.text([[D['mean'], 'ink']], S['body'], t_m); c.text([[D['define'], 'muted']], S['sub'], t_m)
+    if D.get('l1'): c.text([[D['l1'], 'accent']], S['body'], t_m, extra={'rtl': True} if rtl else None)   # L1 page: the phrase in the page language
+    c.place(t_m, t_s - 0.2, 'a')
     t_q = start('q'); y = RY0
     if D['dont']:   # shown, never voiced (the spoken line says 'Not this!'); rude = first letter + dots
         dn = D['dont']; c = Card(y, tone='bubble_bad', w=RW - 70, badge='cross', t_badge=t_s); c.tail = 'l'
         badge_chip(c, f"{dn['reg'].upper()} · DON'T SAY", t_s, 'bad'); tn = c.text([[dn['text'], 'onbad']], S['big'], t_s); y = c.place(t_s, t_q - 0.2, 'a')[3] + 30
         strike_on(tn, dn['text'].rstrip('!.?'), at('s', 'this') + 0.15)
-    sw = D['swap']; t_w = at('s', 'Try') if D['dont'] else t_s
-    c = Card(y, tone='bubble_good', x0=RX0 + 70, w=RW - 70, badge='check', t_badge=t_w); c.tail = 'r'
-    badge_chip(c, f"{'SAY' if D['dont'] else 'OR SAY'} · {sw['reg'].upper()}", t_w, RT[sw['reg']]); c.text([[sw['text'], 'ongood']], S['body'], t_w); c.place(t_w, t_q - 0.2, 'b')
+    if not short:
+      sw = D['swap']; t_w = at('s', 'Try') if D['dont'] else t_s
+      c = Card(y, tone='bubble_good', x0=RX0 + 70, w=RW - 70, badge='check', t_badge=t_w); c.tail = 'r'
+      badge_chip(c, f"{'SAY' if D['dont'] else 'OR SAY'} · {sw['reg'].upper()}", t_w, RT[sw['reg']]); c.text([[sw['text'], 'ongood']], S['body'], t_w); c.place(t_w, t_q - 0.2, 'b')
     q = D['quiz']; quiz_card([[q['stem'], 'ink']], q['options'], q['answer'], t_q, start('a'), start('c') - 0.2)
     end_card()
 

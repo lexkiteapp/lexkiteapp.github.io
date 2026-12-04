@@ -1,0 +1,152 @@
+{
+ "id": "t2o_ar_fullybooked",
+ "template": "react",
+ "series": "Say it like a native",
+ "part": 1,
+ "theme": "dusk",
+ "teacher": "carlos",
+ "voice": "am_fenrir",
+ "speed": 0.95,
+ "area": "phrases",
+ "lines": [
+  {
+   "id": "h",
+   "text": "No room at the hotel tonight?",
+   "pause": 1.2,
+   "pose": true
+  },
+  {
+   "id": "p",
+   "text": "Sorry, we're fully booked.",
+   "pause": 2.2
+  },
+  {
+   "id": "m",
+   "text": "We have no rooms left tonight.",
+   "pause": 0.42
+  },
+  {
+   "id": "q",
+   "text": "Quick quiz! The hotel has no rooms. It's…",
+   "pause": 2.6,
+   "quiz": true
+  },
+  {
+   "id": "a",
+   "text": "It's fully booked.",
+   "pause": 0.42
+  },
+  {
+   "id": "c",
+   "text": "Save this. Free on lexkite.com.",
+   "pause": 0.42
+  }
+ ],
+ "pose": {
+  "clip": "surprise",
+  "after": "h"
+ },
+ "data": {
+  "short": true,
+  "key": "fully booked",
+  "say": "Sorry, we're fully booked.",
+  "ipa": "/ˈfʊli ˈbʊkt/",
+  "define": "having no places, rooms or tables left",
+  "reg": "polite",
+  "mean": "We have no rooms left tonight.",
+  "when": "No room at the hotel tonight?",
+  "swap": {
+   "text": "We have no vacancies.",
+   "reg": "neutral"
+  },
+  "dont": null,
+  "quiz": {
+   "stem": "The hotel has no rooms. It's…",
+   "options": [
+    "fully booked.",
+    "fully booking."
+   ],
+   "answer": 0
+  },
+  "l1": "عذرًا، جميع الغرف محجوزة.",
+  "l1_hook": "ما في غرفة في الفندق الليلة؟",
+  "right": "fully booked",
+  "example": {
+   "text": "Sorry, we're fully booked."
+  },
+  "native": {
+   "hook": "ما معنى “fully booked”؟",
+   "tip": "“Sorry, we're fully booked.” = عذرًا، جميع الغرف محجوزة.",
+   "caption": "ما في غرفة في الفندق الليلة؟\n“Sorry, we're fully booked.” = عذرًا، جميع الغرف محجوزة.\nتعلّم الإنجليزية المستخدمة في الحياة اليومية مجانًا مع Lexkite.",
+   "comment": "الإجابة: “Sorry, we're fully booked.” = عذرًا، جميع الغرف محجوزة. تدرّب أكثر مجانًا: {link}",
+   "hashtags": [
+    "#تعلم_الانجليزية",
+    "#اللغة_الانجليزية",
+    "#englishlearning",
+    "#lexkite"
+   ]
+  }
+ },
+ "cta": {
+  "area": "phrases",
+  "route": "#/phrases",
+  "link": "https://lexkite.com/app/#/phrases",
+  "say": "Learn real phrases"
+ },
+ "hook": {
+  "line": "h",
+  "text": "No room at the hotel tonight?"
+ },
+ "src": {
+  "say": "open-stay",
+  "key": "fully booked",
+  "item": 0
+ },
+ "lang": "ar",
+ "est": {
+  "words": 33,
+  "seconds": 20.9,
+  "wpm": 95
+ },
+ "publish": {
+  "title": "ما معنى “fully booked”؟",
+  "keyword": "fully booked",
+  "value": "“Sorry, we're fully booked.” = عذرًا، جميع الغرف محجوزة.",
+  "hashtags": [
+   "#تعلم_الانجليزية",
+   "#اللغة_الانجليزية",
+   "#englishlearning",
+   "#lexkite"
+  ],
+  "link": "https://lexkite.com/app/#/phrases",
+  "script_words": 24,
+  "platforms": {
+   "youtube": {
+    "title": "ما معنى “fully booked”؟",
+    "description": "“Sorry, we're fully booked.” = عذرًا، جميع الغرف محجوزة.\n\nما في غرفة في الفندق الليلة؟\n“Sorry, we're fully booked.” = عذرًا، جميع الغرف محجوزة.\nتعلّم الإنجليزية المستخدمة في الحياة اليومية مجانًا مع Lexkite.\n\nhttps://lexkite.com/app/#/phrases\n\n#تعلم_الانجليزية #اللغة_الانجليزية #englishlearning #lexkite",
+    "tags": [
+     "fully booked",
+     "learn english",
+     "ar"
+    ]
+   },
+   "facebook": {
+    "text": "ما في غرفة في الفندق الليلة؟\n“Sorry, we're fully booked.” = عذرًا، جميع الغرف محجوزة.\nتعلّم الإنجليزية المستخدمة في الحياة اليومية مجانًا مع Lexkite.\n\nhttps://lexkite.com/app/#/phrases"
+   },
+   "instagram": {
+    "caption": "ما معنى “fully booked”؟\n\n“Sorry, we're fully booked.” = عذرًا، جميع الغرف محجوزة.\n\nlexkite.com",
+    "hashtags": [
+     "#تعلم_الانجليزية",
+     "#اللغة_الانجليزية",
+     "#englishlearning",
+     "#lexkite"
+    ]
+   },
+   "tiktok": {
+    "caption": "ما معنى “fully booked”؟ “Sorry, we're fully booked.” = عذرًا، جميع الغرف محجوزة. #تعلم_الانجليزية #اللغة_الانجليزية #englishlearning"
+   }
+  },
+  "first_comment": "الإجابة: “Sorry, we're fully booked.” = عذرًا، جميع الغرف محجوزة. تدرّب أكثر مجانًا: {link}",
+  "lang": "ar"
+ }
+}

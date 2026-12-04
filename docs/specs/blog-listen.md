@@ -24,6 +24,16 @@
   KHÔNG dùng VieNeu-TTS bản cũ/GGUF 0.3B (dữ liệu CC-BY-NC).
 - Hàng đợi: mỗi lượt một ngôn ngữ (≤8 shard cho cả hệ thống), xong thì tự gọi ngôn ngữ kế. Ngôn ngữ chưa có giọng: nút "Sắp có".
 
+- Ứng viên (chưa bật): es pt fr de id ja ko hi ar ru tr – **Supertonic 3** `F1` (`supertonic==1.3.1`, mã MIT, mô hình OpenRAIL-M: dùng thương mại được, phải ghi rõ do máy tạo → nhãn "Giọng AI"). Thử: chạy tay `lang=de trial=true`, tải artifact `blog-listen-trial-de`, nghe đạt thì chuyển sang `VOICE`.
+- zh, th: giữ "Sắp có" (zh: Kokoro bản Python cần misaki, chưa làm; th: chưa tìm được giọng được phép).
+- Loại vì giấy phép (Piper): ru ruslan, tr dfki (CC BY-NC-SA); ru irina (không rõ); id news_tts, ar kareem (chỉ ghi "See URL").
+
+## QC và lưu trữ (đo 4/12/2026)
+- QC mỗi tệp trước khi tải lên (`qc.mjs`): thời lượng khớp bản ghép ±1 s, −18…−14 LUFS, đỉnh thật ≤ +2 dBTP, không lặng > 4 s, mốc câu đủ/tăng dần, nhịp 7–25 ký tự/s. Trượt → không phát hành.
+- Tệp: AAC-LC mono 24 kHz 32 kbps ≈ 2,8 MB/bài (49 bài en = 135 MB). Ước tính: ~690 bài đã đăng ≈ 1,9 GB; cả ~1.520 bài (gồm hẹn giờ) ≈ 4,2 GB. Release không giới hạn tổng dung lượng (mỗi tệp < 2 GB).
+- Số tệp: tối đa ~161/ngôn ngữ hiện nay, giới hạn 1000/Release; ≥900 → `listen-<lang>-2`. Git chỉ giữ JSON mốc (~5 KB/bài, ~8 MB cho tất cả).
+- Không phình: cùng tên → ghi đè; `prune.mjs` (job plan) xoá tệp của bài đã gỡ và bản thừa ở Release cũ.
+
 ## Lựa chọn khác brief (đã đo)
 - **Mốc câu không qua jsDelivr**: repo chính 1,6 GB, jsDelivr trả 403 "Package size exceeded the configured limit of 50 MB" → mốc đi cùng trang (cùng gốc, tải lười).
 - **AAC-LC thay HE-AAC**: ffmpeg tĩnh của CI (BtbN, GPL) không có `libfdk_aac` (nonfree); `render.mjs` tự dùng HE-AAC nếu bộ mã hoá có.
