@@ -363,7 +363,7 @@
       if (!r) {
         r = await fetch(url, { mode: 'cors' }); if (!r.ok) return url;
         await c.put(url, r.clone());
-        c.keys().then(ks => { if (ks.length > 400) ks.slice(0, ks.length - 400).forEach(k => c.delete(k).catch(() => {})); }).catch(() => {}); // Safari/WebKit: "Cache API operation failed" → bỏ qua, không thành lỗi trang
+        c.keys().then(ks => { if (ks.length > 400) ks.slice(0, ks.length - 400).forEach(k => c.delete(k)); });
       }
       return URL.createObjectURL(await r.blob());
     } catch (e) { return url; } // máy chủ không cho tải (CORS) → phát trực tiếp

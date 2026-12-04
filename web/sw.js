@@ -45,25 +45,23 @@ const trimAudio = cap(AUDIO, AUDIO_MAX);
 // LRU: keys() theo thứ tự ghi → trúng cache thì xóa + ghi lại (thành mới nhất), vượt trần thì xóa cũ nhất.
 const VIMG = 'lk-vimg', VIMG_MAX = 800, VIMG_RE = /^\/vimg\/[0-9a-f]{16}(@2x)?\.(avif|webp)$/;
 const trimVimg = cap(VIMG, VIMG_MAX);
-const vimgFetch = e => caches.open(VIMG).then(c => c.match(e.request).catch(() => undefined).then(hit => {
+const vimgFetch = e => caches.open(VIMG).then(c => c.match(e.request).then(hit => {
   if (hit) { bg(e, touch(VIMG, e.request)); return hit; } // làm mới thứ tự LRU
   return fetch(e.request).then(r => { if (r.ok) { const x = r.clone(); bg(e, c.put(e.request, x).then(trimVimg).catch(() => {})); } return r; });
-}), () => fetch(e.request)); // không mở được cache → đi mạng
+}));
 // Cache khung app (CACHE): SHELL luôn giữ; phần runtime (JS/CSS băm, ảnh, gói nội dung /cpack/, file lexkite.com, trang đã mở) LRU tối đa RT_MAX mục.
 // Trước: không trần – mọi file từng mở nằm lại tới lần đổi phiên bản (đo 7 ngày học: scripts/test/storage-audit.mjs, docs/PERF-SCROLL.md › Lưu trữ).
 // Đổi phiên bản → activate xóa cả cache cũ (KEEP chỉ giữ CACHE hiện hành + dữ liệu người dùng). Test: scripts/test/sw-storage.mjs
 const RT_MAX = 400, SHELL_SET = new Set(SHELL.map(u => new URL(u, location.origin).href));
 const trimRt = cap(CACHE, RT_MAX, k => SHELL_SET.has(k.url));
 const putRt = (e, res) => bg(e, caches.open(CACHE).then(x => x.put(e.request, res)).then(trimRt).catch(() => {}));
-// Safari/WebKit: Cache Storage đôi khi lỗi nội bộ ("Cache API operation failed: Internal error") → coi như chưa có trong cache, đi mạng; không để respondWith nhận promise bị từ chối (trang hỏng tải)
-const cmatch = (r, o) => caches.match(r, o).catch(() => undefined);
 const HASHED = /^\/h\/(.+)\.[0-9a-f]{10}(\.(?:js|css))$/; // bản băm của scripts/build-hash.mjs → đường dẫn gốc: '/$1$2'
 const STATIC = /\.(png|svg|jpg|jpeg|webp|avif|ico|woff2?|mp3)$|^\/cpack\/.+\.[0-9a-f]{10}\.js$/; // + gói nội dung /cpack/ (tên theo mã băm → cache-first, offline chạy lại bài đã mở) // âm thanh đặt tên theo nội dung → không bao giờ đổi
 self.addEventListener('fetch', e => {
   const url = new URL(e.request.url);
   if (LEGACY) { // phạm vi "/" (bản cài cũ): mọi thứ đi mạng như không có SW; riêng mở "/" khi mất mạng → app trong cache /app/
     if (e.request.mode === 'navigate' && url.origin === location.origin && (url.pathname === '/' || url.pathname === '/index.html'))
-      e.respondWith(fetch(e.request).catch(() => cmatch(APP, { ignoreSearch: true }).then(r => r ? Response.redirect(new URL(APP, location.origin).href, 302) : Response.error())));
+      e.respondWith(fetch(e.request).catch(() => caches.match(APP, { ignoreSearch: true }).then(r => r ? Response.redirect(new URL(APP, location.origin).href, 302) : Response.error())));
     return;
   }
   // Proxy từ điển/dịch máy (cùng nguồn trên lexkite.com, hoặc https://lexkite.com/... từ app di động/127.0.0.1): SW KHÔNG đụng vào – trình duyệt tự đi
@@ -76,7 +74,7 @@ self.addEventListener('fetch', e => {
   if (e.request.headers && e.request.headers.has && e.request.headers.has('Authorization')) return;
   // App/add-on gọi file từ lexkite.com (khác nguồn): lấy mạng trước, lưu lại để dùng khi offline
   if (e.request.method === 'GET' && url.origin !== location.origin && (url.hostname === 'lexkite.pages.dev' || url.hostname === 'lexkite.com')) {
-    e.respondWith(fetch(e.request).then(r => { if (r.ok || r.type === 'opaque') putRt(e, r.clone()); return r; }).catch(() => cmatch(e.request)).then(r => r || new Response('', { status: 503, statusText: 'offline' }))); // không có trong cache → phản hồi 503 hợp lệ (không để respondWith nhận undefined; Response.error() làm WebKit báo lỗi console)
+    e.respondWith(fetch(e.request).then(r => { if (r.ok || r.type === 'opaque') putRt(e, r.clone()); return r; }).catch(() => caches.match(e.request)).then(r => r || new Response('', { status: 503, statusText: 'offline' }))); // không có trong cache → phản hồi 503 hợp lệ (không để respondWith nhận undefined; Response.error() làm WebKit báo lỗi console)
     return;
   }
   // Âm thanh trên CDN riêng (tên file theo nội dung, không bao giờ đổi): có sẵn thì phát ngay, nghe được cả khi offline
@@ -84,7 +82,7 @@ self.addEventListener('fetch', e => {
     // Worker lỗi (mạng/5xx) → thử Pages kho media m2 rồi gốc cũ (dự phòng 1 bản phát hành, docs/STORAGE.md); lưu dưới URL gốc để lần sau trúng cache
     const alt = url.hostname === 'audio.lexkite.com' ? ['https://lexkiteapp.github.io/lexkite-media-2', 'https://lexkiteapp.github.io'].map(o => o + url.pathname) : [];
     const get = (i = -1) => fetch(i < 0 ? e.request : alt[i], i < 0 ? undefined : { mode: 'cors' }).then(r => (r.status >= 500 && i + 1 < alt.length ? get(i + 1) : r), err => (i + 1 < alt.length ? get(i + 1) : Promise.reject(err)));
-    e.respondWith(cmatch(e.request).then(hit => (hit ? (bg(e, touch(AUDIO, e.request)), hit) : get().then(r => { if (r.ok) { const c = r.clone(); bg(e, caches.open(AUDIO).then(x => x.put(e.request, c)).then(trimAudio).catch(() => {})); } return r; }))));
+    e.respondWith(caches.match(e.request).then(hit => (hit ? (bg(e, touch(AUDIO, e.request)), hit) : get().then(r => { if (r.ok) { const c = r.clone(); bg(e, caches.open(AUDIO).then(x => x.put(e.request, c)).then(trimAudio).catch(() => {})); } return r; }))));
     return;
   }
   if (e.request.method === 'GET' && url.hostname === 'media.lexkite.com' && VIMG_RE.test(url.pathname)) {
@@ -97,14 +95,14 @@ self.addEventListener('fetch', e => {
   // đã gỡ ở lần deploy mới → 404/trang HTML → lấy file gốc cùng đường dẫn (bản mới nhất) thay vì vỡ trang; mất mạng → bản gốc trong cache.
   if (HASHED.test(url.pathname)) {
     const plain = url.pathname.replace(HASHED, '/$1$2');
-    e.respondWith(cmatch(e.request).then(hit => (hit ? (bg(e, touch(CACHE, e.request)), hit) : fetch(e.request).then(r => {
+    e.respondWith(caches.match(e.request).then(hit => (hit ? (bg(e, touch(CACHE, e.request)), hit) : fetch(e.request).then(r => {
       if (!r.ok || /text\/html/.test(r.headers.get('content-type') || '')) return fetch(plain, { cache: 'no-cache' });
       putRt(e, r.clone()); return r;
-    }, () => cmatch(plain, { ignoreSearch: true }).then(x => x || Response.error())))));
+    }, () => caches.match(plain, { ignoreSearch: true }).then(x => x || Response.error())))));
     return;
   }
   if (STATIC.test(url.pathname)) {
-    e.respondWith(cmatch(e.request).then(hit => (hit ? (bg(e, touch(CACHE, e.request)), hit) : fetch(e.request).then(r => { if (r.ok) putRt(e, r.clone()); return r; }))));
+    e.respondWith(caches.match(e.request).then(hit => (hit ? (bg(e, touch(CACHE, e.request)), hit) : fetch(e.request).then(r => { if (r.ok) putRt(e, r.clone()); return r; }))));
     return;
   }
   e.respondWith(new Promise(resolve => {
@@ -112,7 +110,7 @@ self.addEventListener('fetch', e => {
     // Trang chủ index.html chỉ là phương án dự phòng khi MỞ TRANG (navigate) – không bao giờ trả HTML thay cho file JS/CSS/JSON
     // (mạng chậm > 2,5 s mà file chưa có trong bộ đệm → trước đây trả index.html → lỗi "MIME text/html", mất tính năng)
     const nav = e.request.mode === 'navigate';
-    const fallback = () => cmatch(e.request, { ignoreSearch: true }).then(r => r || (nav ? cmatch(APP) : null));
+    const fallback = () => caches.match(e.request, { ignoreSearch: true }).then(r => r || (nav ? caches.match(APP) : null));
     const t = setTimeout(() => { fallback().then(r => { if (!done && r) { done = true; resolve(r); } }); }, 2500);
     let req = e.request; try { req = new Request(e.request, { cache: 'no-cache' }); } catch (x) { /* giữ nguyên */ }
     fetch(req).then(r => {
