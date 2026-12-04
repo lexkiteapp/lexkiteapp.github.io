@@ -18,9 +18,9 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 | Đích es | **100** | 100 | 100% | 100% | 0 |
 | Đích fr | **100** | 100 | 100% | 100% | 0 |
 | Đích ja | **100** | 100 | 100% | 100% | 0 |
-| Đích ko | **95.7** | 94.6 | 95.7% | 100% | 0 |
+| Đích ko | **96.7** | 95.7 | 96.7% | 100% | 0 |
 | Đích pt | **100** | 100 | 100% | 100% | 0 |
-| Ngôn ngữ đích | **99.1** | 98.9 | 0% | 100% | 0 |
+| Ngôn ngữ đích | **99.3** | 99.1 | 0% | 100% | 0 |
 
 ## Kho từ
 
@@ -176,7 +176,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 
 | Thành phần | Có / chuẩn | % | Trọng số |
 |---|---|---|---|
-| từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4) (chưa làm) | 2618 / 3000 | 87% | 30 |
+| từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4) (chưa làm) | 2712 / 3000 | 90% | 30 |
 | điểm ngữ pháp A1–B2 (chưa làm) | 170 / 165 | 100% | 10 |
 | câu điền từ (3/điểm) (chưa làm) | 510 / 495 | 100% | 15 |
 | mục Can-do (15 ngôn ngữ) (chưa làm) | 170 / 150 | 100% | 10 |
@@ -192,7 +192,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 | điểm ngữ pháp A1–B2 (chưa làm) | 170 / 165 | 100% | 10 |
 | câu điền từ (3/điểm) (chưa làm) | 510 / 495 | 100% | 15 |
 | mục Can-do (15 ngôn ngữ) (chưa làm) | 170 / 150 | 100% | 10 |
-| cuộc gọi AI A1→B2+ (chưa làm) | 25 / 24 | 100% | 10 |
+| cuộc gọi AI A1→B2+ (chưa làm) | 29 / 24 | 100% | 10 |
 | chủ đề phát âm (chưa làm) | 8 / 8 | 100% | 5 |
 | kiểm tra cấp độ trong khóa (chưa làm) | 40 / 40 | 100% | 8 |
 
