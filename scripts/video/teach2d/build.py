@@ -38,7 +38,7 @@ if OPENER: o.layout = 'opener'
 HG = json.load(open(f'{o.host}/geom.json')); EMBED = o.format == 'wide'
 LAYOUTS = dict(   # same cards / timing; only where the card region, captions and teacher sit (owner 29/10: varied layouts)
     corner=dict(region=[60, 324, 960, 1150], cap=[60, 1168, 960, 1282], host_h=640, host_cx=540),
-    opener=dict(region=[60, 300, 960, 1145], cap=[60, 1156, 960, 1256], host_h=700, host_cx=540),
+    opener=dict(region=[60, 300, 960, 1145], cap=[60, 1156, 960, 1256], host_h=900, host_cx=540, head_top=1264),
     side=dict(region=[60, 324, 960, 1150], cap=[510, 1196, 960, 1364], cap_rows=2, host_h=760, host_cx=260),
     bubble=dict(region=[60, 324, 960, 1396], cap=[60, 1410, 610, 1496], host_h=744, host_cx=None, bubble=[632, 1440, 1032, 1840]))
 FMT = dict(short=dict(W=1080, H=1920, chip=[60, 236], safe=[48, 232, 960, 1497], **LAYOUTS[o.layout or 'corner']),
@@ -996,6 +996,7 @@ if BB:   # round call window: head + shoulders centred, head ~55 % of the window
     D = BB[2] - BB[0]; k = min(1.0, 0.55 * D / (hb[3] - hb[1])); hw = HG['w'] * k; cx, cy = (hb[0] + hb[2]) / 2 * k, (hb[1] + hb[3]) / 2 * k
     x0, y0 = (BB[0] + BB[2]) / 2 - cx, BB[1] + 0.44 * D - cy; box = [round(x0, 1), round(y0, 1), round(x0 + hw, 1), round(y0 + HG['h'] * k, 1)]
 else: box = [round(FMT['host_cx'] - hw / 2, 1), H - FMT['host_h'], round(FMT['host_cx'] + hw / 2, 1), H]
+if FMT.get('head_top'): y0 = round(FMT['head_top'] - hb[1] * k, 1); box = [box[0], y0, box[2], round(y0 + FMT['host_h'], 1)]   # opener: bigger teacher, head pinned under the captions, lap cropped by the frame edge
 HOST = dict(who=EP['teacher'], **(dict(rig='host_rig.webm') if RIG else dict(talk='host_talk.webm', listen='host_listen.webm')), box=box, segs=SEG, xfade=4, len=LEN, bubble=BB)
 if 'pose' in LEN: HOST['pose'] = 'host_pose.webm'   # react reaction pose (TeachShort.jsx plays host[seg.clip])
 # ---- camera (social shorts): push-in on the hook, then a hard cut to a new framing at every sentence start, slow push inside each shot.
