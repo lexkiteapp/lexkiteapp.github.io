@@ -58,28 +58,28 @@
 
   // Ngày có học = có ôn thẻ hoặc có XP
   function activeDays() { return Core.Streak.active(state.stats, state.game); } // khóa ngày địa phương; ngày "đóng băng" vẫn tính vào chuỗi
-  // 🧊 Đóng băng chuỗi: lỡ 1 ngày mà còn lượt → tự dùng; 7 ngày liên tiếp +1 lượt (≤ 2).
+  // 🧊 Đóng băng chuỗi: lỡ 1–2 ngày liền mà còn đủ lượt → tự dùng (1 lượt/ngày); 7 ngày liên tiếp +1 lượt, bài đầu tiên +1 lượt (một lần đời) – trần 2.
   // Chạy lúc mở app, khi quay lại app (PWA để nền qua đêm không nạp lại), sau mỗi lần gộp đồng bộ (máy này có thể còn dữ liệu cũ lúc mở)
   // và trước lần thưởng đầu tiên của mỗi ngày (tab để mở qua nửa đêm) – lũy đẳng: đã đóng băng thì hôm qua đã "có học".
   let freezeChecked = '';
   async function applyFreeze() {
     if (!state.game || !state.stats) return;
     freezeChecked = todayKey();
-    const y = Core.Streak.freezeDay(state.game, activeDays());
-    if (y) {
-      state.game = await Game.mutate(gs => { if ((gs.freezes || 0) < 1 || (gs.frozen || {})[y]) return; gs.frozen = { ...(gs.frozen || {}), [y]: 1 }; gs.freezes = (gs.freezes || 0) - 1; gs.freezeSaved = todayKey(); const ks = Object.keys(gs.frozen).sort(); while (ks.length > 30) delete gs.frozen[ks.shift()]; });
+    const ys = Core.Streak.freezeDays(state.game, activeDays());
+    if (ys.length) {
+      state.game = await Game.mutate(gs => { if ((gs.freezes || 0) < ys.length || ys.some(y => (gs.frozen || {})[y])) return; gs.frozen = { ...(gs.frozen || {}) }; ys.forEach(y => { gs.frozen[y] = 1; }); gs.freezes -= ys.length; gs.freezeSaved = todayKey(); gs.freezeSavedN = ys.length; const ks = Object.keys(gs.frozen).sort(); while (ks.length > 30) delete gs.frozen[ks.shift()]; });
       updateChrome();
-      if (!window.StreakUI) setTimeout(() => toast(`🧊 ${t('Hôm qua bạn lỡ học – đã tự dùng 1 lượt đóng băng, chuỗi 🔥{n} ngày vẫn được giữ!', { n: streak() })}`, 4500), 1200); // có streak-ui → màn "đã cứu chuỗi" thay toast
+      if (!window.StreakUI) setTimeout(() => toast(`🧊 ${ys.length > 1 ? t('Bạn lỡ học {d} ngày, nhưng Lexkite đã tự động dùng {d} lượt đóng băng để giữ chuỗi 🔥{n} ngày của bạn!', { d: ys.length, n: streak() }) : t('Hôm qua bạn lỡ học – đã tự dùng 1 lượt đóng băng, chuỗi 🔥{n} ngày vẫn được giữ!', { n: streak() })}`, 4500), 1200); // có streak-ui → màn "đã cứu chuỗi" thay toast
     }
   }
   // 🛟 Cứu chuỗi: lỡ đúng 1 ngày và đã hết lượt đóng băng → Kit hỏi một lần trong ngày.
-  // App (có quảng cáo): xem quảng cáo có thưởng; web: khiên miễn phí 1 lần/tháng. Chuỗi 0–1 ngày không hỏi.
+  // App (có quảng cáo): xem quảng cáo có thưởng; web: khiên miễn phí 1 lần/tháng. Chuỗi 0–1 ngày không hỏi – trừ tuần đầu học (chuỗi 1 ngày vẫn hỏi, P1-11).
   async function offerRescue() {
     const g = state.game, days = activeDays(), d = new Date(), today = todayKey(d); d.setDate(d.getDate() - 1);
     const y = todayKey(d); d.setDate(d.getDate() - 1);
     if (days.has(y) || g.rescueAsked === today) return;
     let prev = 0; while (days.has(todayKey(d))) { prev++; d.setDate(d.getDate() - 1); }
-    if (prev < 2) return;
+    if (prev < (Core.Streak.firstWeek(days) ? 1 : 2)) return;
     state.game = await Game.mutate(gs => { gs.rescueAsked = today; });
     const month = today.slice(0, 7), native = !!(window.Capacitor && Capacitor.isNativePlatform && Capacitor.isNativePlatform());
     const freeLeft = state.game.rescueMonth !== month;
@@ -173,6 +173,10 @@
     const r = await Game.track(delta, ctx);
     state.game = r.state;
     const st = streak();
+    if (Core.Streak.welcomeDue(state.game, delta)) { // quà bài đầu tiên: kiểm lại cờ TRONG mutate (nhiều tab / gộp đồng bộ không tặng 2 lần)
+      let got = 0; state.game = await Game.mutate(gs => { if (gs.freezeWelcome) return; gs.freezeWelcome = todayKey(); gs.freezes = Math.min(2, (gs.freezes || 0) + 1); got = 1; });
+      if (got) setTimeout(() => toast(`🧊 ${t('Quà bài học đầu tiên: 1 lượt đóng băng – lỡ học 1 ngày, chuỗi vẫn được giữ.')}`, 4500), 900);
+    }
     if (Core.Streak.grantDue(state.game, st)) {
       state.game = await Game.mutate(gs => { gs.freezes = Math.min(2, (gs.freezes || 0) + 1); gs.freezeAt = st; gs.freezeOn = todayKey(); });
       setTimeout(() => toast(`🧊 ${t('Chuỗi {n} ngày! Bạn nhận 1 lượt đóng băng – lỡ 1 ngày chuỗi vẫn được giữ (đang có {k})', { n: st, k: state.game.freezes })}`, 4500), 900);
@@ -1622,7 +1626,10 @@ App.ptGx = {}; App.ptPx = {}; for (const l of 'en vi es pt fr de id th zh ja ko 
     document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') flush(); else since = Date.now(); });
     addEventListener('pagehide', () => flush(true));
     // Bỏ nhiễu ngoài tầm sửa: add-on trình duyệt (chrome-extension://…), lỗi nội bộ Firebase Auth (popup 'Pending promise', IndexedDB getAll của bộ lưu phiên trên Safari)
-    const err = (msg, src, line) => { if (!msg || /ResizeObserver loop|^Script error\.?$|^INTERNAL ASSERTION FAILED: Pending promise|records from database without an in-progress/.test(msg) || /-extension:\/\//.test(src) || ++errs > 5) return; send({ t: 'e', msg: String(msg), src: String(src || '').replace(location.origin, ''), line, path: (location.hash.match(/^#\/([a-z-]+)/) || [, ''])[1] }); };
+    // ver = nền tảng + mã băm bản dựng của app.js (/h/js/app.<băm>.js – build-hash.mjs; app gốc/add-on không băm → 'src'): bảng errors tách được lỗi của BẢN CŨ còn chạy
+    // (bộ nhớ đệm, app di động chưa cập nhật) với bản đang live – 04/12: lỗi #/review sau bản sửa #2882 đều từ mã cũ nhưng cột ver trống nên không chứng minh được
+    let ver = ''; const verOf = () => { const u = [...document.scripts].map(x => x.src || '').find(x => /\/h\/js\/app\.[0-9a-f]{6,}\.js/.test(x)) || ''; return (plat + ':' + ((u.match(/app\.([0-9a-f]{6,})\.js/) || [])[1] || 'src')).slice(0, 30); };
+    const err = (msg, src, line) => { if (!msg || /ResizeObserver loop|^Script error\.?$|^INTERNAL ASSERTION FAILED: Pending promise|records from database without an in-progress/.test(msg) || /-extension:\/\//.test(src) || ++errs > 5) return; send({ t: 'e', msg: String(msg), src: String(src || '').replace(location.origin, ''), line, path: (location.hash.match(/^#\/([a-z-]+)/) || [, ''])[1], ver: ver || (ver = verOf()) }); };
     addEventListener('error', e => err(e.message, e.filename, e.lineno));
     addEventListener('unhandledrejection', e => { const r = e.reason; err(r && (r.message || String(r)), r && r.stack && (r.stack.split('\n')[1] || '').trim(), 0); });
     // Cấu hình công khai: đệm 1 giờ trên máy (mỗi lần mở trang không gọi Functions)

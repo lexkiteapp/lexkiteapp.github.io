@@ -555,6 +555,7 @@
 "Nói hoặc viết":"说或写",
 "Nói vào micro, AI nhận dạng giọng và chấm điểm ngay":"对着麦克风说话并获得即时 AI 评分",
 "Nói, viết, tự đặt câu":"说、写、造自己的句子",
+"Nếu bạn lỡ học 1–2 ngày, hệ thống sẽ tự động dùng lượt đóng băng (1 lượt mỗi ngày) để giữ chuỗi ngày liên tiếp.":"如果漏学 1–2 天，系统会自动使用连胜保护（每天 1 次），让你的连胜不中断。",
 "Nếu bạn lỡ quên học 1 ngày, hệ thống sẽ tự động dùng 1 lượt đóng băng để giữ chuỗi ngày liên tiếp.":"如果你漏学 1 天，系统会自动使用 1 次连胜保护，保住你的连续学习天数。",
 "Nếu ngừng ôn <b id=\"mDays\">7</b> ngày → còn nhớ khoảng <b id=\"mPct\"></b>":"停止审阅 <b id=\"mDays\">7</b> 天 → 您仍然会记得 <b id=\"mPct\"></b>",
 "Nền tảng (band < 4.5)":"基础（等级 < 4.5）",
