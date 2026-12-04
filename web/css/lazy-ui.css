@@ -367,7 +367,7 @@ html.native .v2 .w-head { padding-top: env(safe-area-inset-top, 0px); height: au
 .mb-body .mb-acts { border-top: 0; padding-top: 0; }
 @media (max-width: 420px) { .mb-rows { grid-template-columns: 1fr; gap: var(--sp-1); } .mb-row dd { margin-bottom: var(--sp-1); }
 }
-.streak-freeze-badge { display: inline-flex; align-items: center; justify-content: center; gap: .25rem; padding: .15rem .5rem; margin-left: .35rem; border-radius: 999px; background: var(--accent-soft); color: var(--accent-text); border: 1px solid color-mix(in srgb, var(--accent-text) 40%, transparent); font-size: .85rem; font-weight: 700; line-height: 1.2; cursor: pointer; vertical-align: middle; min-height: 28px; transition: transform .12s ease, background .15s ease, border-color .15s ease; }
+.streak-freeze-badge { display: inline-flex; align-items: center; justify-content: center; gap: var(--sp-1); padding: .125rem var(--sp-2); margin-left: var(--sp-1); border-radius: 999px; background: var(--accent-soft); color: var(--accent-text); border: 1px solid color-mix(in srgb, var(--accent-text) 40%, transparent); font-size: var(--fs-sm); font-weight: 700; line-height: 1.2; cursor: pointer; vertical-align: middle; min-height: 28px; transition: transform .12s ease, background .15s ease, border-color .15s ease; }
 @media (hover: hover) { .streak-freeze-badge:hover { background: color-mix(in srgb, var(--accent-soft) 80%, var(--accent-text) 20%); border-color: var(--accent-text); transform: translateY(-1px); }
 }
 .streak-freeze-badge:focus-visible { outline: 2px solid var(--focus, #38bdf8); outline-offset: 2px; }
