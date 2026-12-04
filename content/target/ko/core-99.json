@@ -1,0 +1,578 @@
+{
+ "v": 1,
+ "tl": "ko",
+ "variant": "ko-KR",
+ "status": "reviewed",
+ "source": {
+  "name": "Wiktionary (ko) – 부록:자주 쓰이는 한국어 낱말 5800 (국립국어원 한국어 학습용 어휘) + FrequencyWords ko_full",
+  "url": "https://ko.wiktionary.org/w/index.php?title=%EB%B6%80%EB%A1%9D%3A%EC%9E%90%EC%A3%BC_%EC%93%B0%EC%9D%B4%EB%8A%94_%ED%95%9C%EA%B5%AD%EC%96%B4_%EB%82%B1%EB%A7%90_5800&action=raw",
+  "license": "CC BY-SA 4.0 (Wiktionary) – chỉ dùng danh sách/thứ hạng để chọn từ; ghi công trong spec"
+ },
+ "words": [
+  {
+   "word": "점프",
+   "pos": "n",
+   "pron": "점프",
+   "romaja": "jeompeu",
+   "topik": 2,
+   "ipa": "tɕʌmpʰɯ",
+   "gl": {
+    "vi": "nhảy",
+    "en": "jump",
+    "es": "salto",
+    "pt": "pulo",
+    "fr": "saut",
+    "de": "Sprung",
+    "id": "loncatan",
+    "th": "การกระโดด",
+    "zh": "跳跃",
+    "ja": "ジャンプ",
+    "ko": "점프",
+    "hi": "छलांग",
+    "ar": "قفزة",
+    "ru": "прыжок",
+    "tr": "atlama"
+   },
+   "ex": {
+    "ko": "그는 점프를 했어요.",
+    "en": "He jumped."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   },
+   "rank": 14855
+  },
+  {
+   "word": "때마침",
+   "pos": "adv",
+   "pron": "때마침",
+   "romaja": "ttaemachim",
+   "topik": 4,
+   "ipa": "t͈ɛmatɕʰim",
+   "gl": {
+    "vi": "đúng lúc",
+    "en": "just in time",
+    "es": "justo a tiempo",
+    "pt": "na hora certa",
+    "fr": "juste à temps",
+    "de": "gerade rechtzeitig",
+    "id": "tepat waktu",
+    "th": "ทันเวลา",
+    "zh": "恰好",
+    "ja": "ちょうど",
+    "ko": "때마침",
+    "hi": "बिल्कुल सही समय पर",
+    "ar": "في الوقت المناسب",
+    "ru": "как раз вовремя",
+    "tr": "tam zamanında"
+   },
+   "ex": {
+    "ko": "때마침 비가 그쳤어요.",
+    "en": "The rain stopped just in time."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "spot": true
+   },
+   "rank": 33484
+  },
+  {
+   "word": "주식회사",
+   "pos": "n",
+   "pron": "주시쾨사",
+   "romaja": "jusikhoesa",
+   "topik": 4,
+   "hanja": "株式會社",
+   "ipa": "tɕuɕikʰwesa",
+   "gl": {
+    "ko": "주식회사",
+    "en": "joint-stock company",
+    "es": "sociedad anónima",
+    "pt": "sociedade anônima",
+    "fr": "société anonyme",
+    "de": "Aktiengesellschaft",
+    "id": "perseroan terbatas",
+    "th": "บริษัทจำกัด",
+    "zh": "股份公司",
+    "ja": "株式会社",
+    "hi": "स्टॉक कंपनी",
+    "ar": "شركة مساهمة",
+    "ru": "акционерное общество",
+    "tr": "anonim şirket",
+    "vi": "công ty cổ phần"
+   },
+   "ex": {
+    "ko": "우리 회사는 주식회사예요.",
+    "en": "Our company is a stock company."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "gemini-3.6-flash"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 34017
+  },
+  {
+   "word": "미라",
+   "pos": "n",
+   "pron": "미라",
+   "romaja": "mira",
+   "topik": 4,
+   "ipa": "miɾa",
+   "gl": {
+    "vi": "xác ướp",
+    "en": "mummy",
+    "es": "momia",
+    "pt": "mumia",
+    "fr": "momie",
+    "de": "Mumie",
+    "id": "mumi",
+    "th": "มูมี้",
+    "zh": "木乃伊",
+    "ja": "ミイラ",
+    "ko": "미라",
+    "hi": "ममी",
+    "ar": "مومياء",
+    "ru": "мумия",
+    "tr": "mumy"
+   },
+   "ex": {
+    "ko": "박물관에 미라가 있어요.",
+    "en": "There is a mummy in the museum."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 35324
+  },
+  {
+   "word": "집사람",
+   "pos": "n",
+   "pron": "집싸람",
+   "romaja": "jipsaram",
+   "topik": 3,
+   "ipa": "tɕip̚s͈aɾam",
+   "gl": {
+    "ko": "집사람",
+    "en": "wife",
+    "es": "esposa",
+    "pt": "esposa",
+    "fr": "épouse",
+    "de": "Ehefrau",
+    "id": "istri",
+    "th": "ภรรยา",
+    "zh": "妻子",
+    "ja": "妻",
+    "hi": "पत्नी",
+    "ar": "زوجة",
+    "ru": "жена",
+    "tr": "eş",
+    "vi": "vợ"
+   },
+   "ex": {
+    "ko": "우리 집사람은 요리를 잘해요.",
+    "en": "My wife cooks well."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 36388
+  },
+  {
+   "word": "동료",
+   "pos": "n",
+   "pron": "동뇨",
+   "romaja": "dongnyo",
+   "topik": 2,
+   "hanja": "同僚",
+   "ipa": "toŋnjo",
+   "gl": {
+    "vi": "đồng nghiệp",
+    "en": "colleague",
+    "es": "colega",
+    "pt": "colega",
+    "fr": "collègue",
+    "de": "Kollege",
+    "id": "rekan kerja",
+    "th": "เพื่อนร่วมงาน",
+    "zh": "同僚",
+    "ja": "同僚",
+    "ko": "동료",
+    "hi": "सहकर्मी",
+    "ar": "زميل",
+    "ru": "коллега",
+    "tr": "meslektaş"
+   },
+   "ex": {
+    "ko": "그는 내 동료인 김 선생님이에요.",
+    "en": "He is my colleague, Mr. Kim."
+   },
+   "exForm": "동료인",
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 40246
+  },
+  {
+   "word": "자두",
+   "pos": "n",
+   "pron": "자두",
+   "romaja": "jadu",
+   "topik": 4,
+   "ipa": "tɕadu",
+   "gl": {
+    "vi": "mận",
+    "en": "plum",
+    "es": "ciruela",
+    "pt": "ameixa",
+    "fr": "prune",
+    "de": "Pflaume",
+    "id": "prem",
+    "th": "ลูกพลัม",
+    "zh": "李子",
+    "ja": "プラム",
+    "ko": "자두",
+    "hi": "आलूबुखारा",
+    "ar": "برقوق",
+    "ru": "слива",
+    "tr": "erik"
+   },
+   "ex": {
+    "ko": "이 자두는 아주 달아요.",
+    "en": "This plum is very sweet."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 43786
+  },
+  {
+   "word": "발랄하다",
+   "pos": "adj",
+   "pron": "발랄하다",
+   "romaja": "ballalhada",
+   "topik": 4,
+   "conj": "하",
+   "ipa": "pallalhada",
+   "gl": {
+    "vi": "vui tươi",
+    "en": "lively",
+    "es": "animado",
+    "pt": "animado",
+    "fr": "vivace",
+    "de": "lebhaft",
+    "id": "ceria",
+    "th": "ร่าเริง",
+    "zh": "活泼",
+    "ja": "活発な",
+    "ko": "발랄하다",
+    "hi": "उत्साही",
+    "ar": "نشيط",
+    "ru": "живой",
+    "tr": "canlı"
+   },
+   "ex": {
+    "ko": "그녀는 발랄한 성격이에요.",
+    "en": "She has a lively personality."
+   },
+   "exForm": "발랄한",
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 43794
+  },
+  {
+   "word": "채권",
+   "pos": "n",
+   "pron": "채꿘",
+   "romaja": "chaegwon",
+   "topik": 5,
+   "hanja": "債券",
+   "ipa": "tɕʰɛk͈wʌn",
+   "gl": {
+    "vi": "trái phiếu",
+    "en": "bond",
+    "es": "bono",
+    "pt": "título",
+    "fr": "obligation",
+    "de": "Anleihe",
+    "id": "obligasi",
+    "th": "พันธบัตร",
+    "zh": "债券",
+    "ja": "債券",
+    "ko": "채권",
+    "hi": "बॉन्ड",
+    "ar": "سند",
+    "ru": "облигация",
+    "tr": "tahvil"
+   },
+   "ex": {
+    "ko": "그 회사는 새로운 채권을 발행했어요.",
+    "en": "The company issued new bonds."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 44450,
+   "pronX": {
+    "tense": [
+     1
+    ]
+   }
+  },
+  {
+   "word": "임산부",
+   "pos": "n",
+   "pron": "임산부",
+   "romaja": "imsanbu",
+   "topik": 4,
+   "hanja": "妊産婦",
+   "ipa": "imsanbu",
+   "gl": {
+    "ko": "임산부",
+    "en": "pregnant woman",
+    "es": "embarazada",
+    "pt": "gestante",
+    "fr": "femme enceinte",
+    "de": "schwangere Frau",
+    "id": "wanita hamil",
+    "th": "หญิงตั้งครรภ์",
+    "zh": "孕妇",
+    "ja": "妊婦",
+    "hi": "गर्भवती महिला",
+    "ar": "امرأة حامل",
+    "ru": "беременная женщина",
+    "tr": "hamile kadın",
+    "vi": "phụ nữ mang thai"
+   },
+   "ex": {
+    "ko": "임산부는 조심히 걸어야 해요.",
+    "en": "Pregnant women should walk carefully."
+   },
+   "rank": 44854,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "친환경",
+   "pos": "n",
+   "pron": "친환경",
+   "romaja": "chinhwangyeong",
+   "topik": 4,
+   "hanja": "親環境",
+   "ipa": "tɕʰinhwanɡjʌŋ",
+   "gl": {
+    "vi": "thân thiện môi trường",
+    "en": "eco-friendly",
+    "es": "ecológico",
+    "pt": "ecológico",
+    "fr": "écologique",
+    "de": "umweltfreundlich",
+    "id": "ramah lingkungan",
+    "th": "เป็นมิตรต่อสิ่งแวดล้อม",
+    "zh": "环保",
+    "ja": "環境に優しい",
+    "ko": "친환경",
+    "hi": "पर्यावरण के अनुकूल",
+    "ar": "صديق للبيئة",
+    "ru": "экологичный",
+    "tr": "çevre dostu"
+   },
+   "ex": {
+    "ko": "친환경 제품을 사용해요.",
+    "en": "I use eco-friendly products."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 45235
+  },
+  {
+   "word": "마술사",
+   "pos": "n",
+   "pron": "마술사",
+   "romaja": "masulsa",
+   "topik": 2,
+   "hanja": "魔術師",
+   "ipa": "masulsa",
+   "gl": {
+    "en": "magician",
+    "es": "mago",
+    "pt": "mágico",
+    "fr": "magicien",
+    "de": "Zauberer",
+    "id": "pesulap",
+    "th": "นักมายากล",
+    "zh": "魔术师",
+    "ja": "マジシャン",
+    "ko": "마술사",
+    "hi": "जादूगर",
+    "ar": "ساحر",
+    "ru": "фокусник",
+    "tr": "sihirbaz",
+    "vi": "ảo thuật gia"
+   },
+   "ex": {
+    "ko": "그는 유명한 마술사예요.",
+    "en": "He is a famous magician."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 45842
+  },
+  {
+   "word": "징역",
+   "pos": "n",
+   "pron": "징역",
+   "romaja": "jingyeok",
+   "topik": 5,
+   "hanja": "懲役",
+   "ipa": "tɕiŋjʌk̚",
+   "gl": {
+    "vi": "bản án tù",
+    "en": "prison sentence",
+    "es": "sentencia de prisión",
+    "pt": "pena de prisão",
+    "fr": "peine de prison",
+    "de": "Gefängnisstrafe",
+    "id": "hukuman penjara",
+    "th": "โทษจำคุก",
+    "zh": "刑期",
+    "ja": "懲役",
+    "ko": "징역",
+    "hi": "जेल की सजा",
+    "ar": "عقوبة السجن",
+    "ru": "тюремный срок",
+    "tr": "hapis cezası"
+   },
+   "ex": {
+    "ko": "그는 징역을 살고 있어요.",
+    "en": "He is serving a prison sentence."
+   },
+   "rank": 46781,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   }
+  }
+ ]
+}

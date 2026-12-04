@@ -90,23 +90,10 @@
 'Ngữ pháp': 'Grammar',
 'Dấu câu': 'Punctuation',
 'Văn phong': 'Style',
-'Lặp từ': 'Repetition',
-'Máy chủ kiểm tra đang bận – thử lại sau 1 phút.': 'The checking server is busy – try again in a minute.',
-'Không kiểm tra được lúc này.': 'Can’t check right now.',
-'Trợ lý viết': 'Writing assistant',
-'Kiểm tra ngữ pháp, chính tả, văn phong · bôi đen 1 câu để viết lại hay hơn': 'Check grammar, spelling and style · select a sentence to rewrite it better',
 'Kiểm tra ngữ pháp': 'Check grammar',
-'Viết lại câu đã chọn': 'Rewrite selected sentence',
-'Viết ít nhất 1–2 câu rồi kiểm tra nhé': 'Write at least a sentence or two before checking',
 'Đang kiểm tra…': 'Checking…',
 'Bỏ qua': 'Dismiss',
-'(xóa)': '(delete)',
-'Không có gợi ý – tự sửa lại câu': 'No suggestions – revise the sentence yourself',
-'Bôi đen 1 câu (≥ 4 từ) trong bài để viết lại': 'Select a sentence (4+ words) in your essay to rewrite it',
-'AI đang viết lại…': 'AI is rewriting…',
-'Dùng câu này': 'Use this sentence',
 'Không có kết quả.': 'No results.',
-'Đã thay câu': 'Sentence replaced',
 'Bật AI': 'Turn on AI',
 }); })(typeof self !== 'undefined' ? self : this);
 (function (g) { Object.assign(g.I18N_DICT.en, {
@@ -114,7 +101,7 @@
 'Tải AI của Chrome (~2GB, 1 lần)': 'Download Chrome’s AI (~2 GB, once)', 
 }); })(typeof self !== 'undefined' ? self : this);
 (function (g) { Object.assign(g.I18N_DICT.en, {"Chấm lại": "Re-grade"}); })(typeof self !== 'undefined' ? self : this);
-(function (g) { Object.assign(g.I18N_DICT.en, { 'Trang trọng, học thuật hơn': 'More formal and academic', 'Gọn hơn, bỏ ý thừa': 'More concise', 'Diễn đạt đầy đủ, nhiều cấu trúc hơn': 'Fuller, with richer structures', 'Gợi ý sửa từ AI trên máy': 'Suggestion from on-device AI' }); })(typeof self !== 'undefined' ? self : this);
+(function (g) { Object.assign(g.I18N_DICT.en, { }); })(typeof self !== 'undefined' ? self : this);
 (function (g) { Object.assign(g.I18N_DICT.en, { 'Luôn có': 'Always on', 'Không tải được – thử lại sau': 'Download failed – try again later',
 'Trang trọng': 'Formal', 'Bán trang trọng': 'Semi-formal', 'Thân mật': 'Informal',
 'Bạn bè, người thân: Dear/Hi + tên → Best wishes / Love / See you soon. Được dùng viết tắt (I\'m, can\'t) và câu cảm thán.': 'Friends and family: Dear/Hi + first name → Best wishes / Love / See you soon. Contractions (I\'m, can\'t) and exclamations are fine.',

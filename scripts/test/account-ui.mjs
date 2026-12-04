@@ -142,6 +142,7 @@ w.Core.Stats.freezeInfo = () => ({ left: 0, max: 2 });
 w.Game.levelOf = () => ({ level: 1, title: 'Người mới', into: 0, need: 100 });
 w.Core.Cards.dueCount = map => ({ due: Object.values(map).filter(c => c.srs.due <= Date.now() && c.srs.reps > 0).length, newCount: 0, total: 0 });
 w.eval(fs.readFileSync('web/js/hubs.js', 'utf8'));
+w.App.lazy = async () => {}; w.eval(fs.readFileSync('web/js/me-page.js', 'utf8')); // trang Tôi tải lười
 await w.App.routes.me(); await sleep(20);
 ok(d.querySelector('link[data-me-css][href="css/me.css"]'), 'trang Tôi nạp css/me.css (tải lười, không tăng khung app)');
 ok(view.querySelector('.me-empty a.btn.primary[href="#/path"]') && /Bắt đầu học 10 từ đầu tiên/.test(view.querySelector('.me-empty').textContent), 'chưa có từ: lời mời "Bắt đầu học 10 từ đầu tiên" (không còn "0 · 0 từ · 0 đã thuộc")');

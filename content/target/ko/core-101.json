@@ -1,0 +1,575 @@
+{
+ "v": 1,
+ "tl": "ko",
+ "variant": "ko-KR",
+ "status": "reviewed",
+ "source": {
+  "name": "Wiktionary (ko) – 부록:자주 쓰이는 한국어 낱말 5800 (국립국어원 한국어 학습용 어휘) + FrequencyWords ko_full",
+  "url": "https://ko.wiktionary.org/w/index.php?title=%EB%B6%80%EB%A1%9D%3A%EC%9E%90%EC%A3%BC_%EC%93%B0%EC%9D%B4%EB%8A%94_%ED%95%9C%EA%B5%AD%EC%96%B4_%EB%82%B1%EB%A7%90_5800&action=raw",
+  "license": "CC BY-SA 4.0 (Wiktionary) – chỉ dùng danh sách/thứ hạng để chọn từ; ghi công trong spec"
+ },
+ "words": [
+  {
+   "word": "오월",
+   "pos": "n",
+   "pron": "오월",
+   "romaja": "owol",
+   "topik": 2,
+   "hanja": "五月",
+   "ipa": "owʌl",
+   "gl": {
+    "vi": "tháng Năm",
+    "en": "May",
+    "es": "mayo",
+    "pt": "maio",
+    "fr": "mai",
+    "de": "Mai",
+    "id": "Mei",
+    "th": "พฤษภาคม",
+    "zh": "五月",
+    "ja": "5月",
+    "ko": "오월",
+    "hi": "मई",
+    "ar": "مايو",
+    "ru": "май",
+    "tr": "Mayıs"
+   },
+   "ex": {
+    "ko": "오월에 벚꽃이 피어요.",
+    "en": "Cherry blossoms bloom in May."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "gemini-3.6-flash"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 892
+  },
+  {
+   "word": "둥지",
+   "pos": "n",
+   "pron": "둥지",
+   "romaja": "dungji",
+   "topik": 2,
+   "ipa": "tuŋdʑi",
+   "gl": {
+    "vi": "tổ chim",
+    "en": "nest",
+    "es": "nido",
+    "pt": "ninho",
+    "fr": "nid",
+    "de": "Nest",
+    "id": "sarang",
+    "th": "รัง",
+    "zh": "巢",
+    "ja": "巣",
+    "ko": "둥지",
+    "hi": "घोंसला",
+    "ar": "عش",
+    "ru": "гнездо",
+    "tr": "yuva"
+   },
+   "ex": {
+    "ko": "새가 둥지를 만들어요.",
+    "en": "The bird builds a nest."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "gemini-3.6-flash"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 2167
+  },
+  {
+   "word": "정치권",
+   "pos": "n",
+   "pron": "정치꿘",
+   "romaja": "jeongchigwon",
+   "topik": 4,
+   "hanja": "政治圈",
+   "ipa": "tɕʌŋtɕʰik͈wʌn",
+   "gl": {
+    "vi": "lĩnh vực chính trị",
+    "en": "political sphere",
+    "es": "esfera política",
+    "pt": "esfera política",
+    "fr": "sphère politique",
+    "de": "politische Szene",
+    "id": "lingkup politik",
+    "th": "วงการการเมือง",
+    "zh": "政治圈",
+    "ja": "政治圏",
+    "ko": "정치권",
+    "hi": "राजनीतिक क्षेत्र",
+    "ar": "المجال السياسي",
+    "ru": "политическая сфера",
+    "tr": "politik alan"
+   },
+   "ex": {
+    "ko": "정치권은 많은 변화를 겪어요.",
+    "en": "The political sphere undergoes many changes."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   },
+   "rank": 2215,
+   "pronX": {
+    "tense": [
+     2
+    ]
+   }
+  },
+  {
+   "word": "디스크",
+   "pos": "n",
+   "pron": "디스크",
+   "romaja": "diseukeu",
+   "topik": 2,
+   "ipa": "tisɯkʰɯ",
+   "gl": {
+    "vi": "đĩa",
+    "en": "disk",
+    "es": "disco",
+    "pt": "disco",
+    "fr": "disque",
+    "de": "Disk",
+    "id": "disk",
+    "th": "แผ่นดิสก์",
+    "zh": "磁盘",
+    "ja": "ディスク",
+    "ko": "디스크",
+    "hi": "डिस्क",
+    "ar": "قرص",
+    "ru": "диск",
+    "tr": "disk"
+   },
+   "ex": {
+    "ko": "디스크를 구입했어요.",
+    "en": "I bought a disk."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 2778
+  },
+  {
+   "word": "뺨",
+   "pos": "n",
+   "pron": "뺨",
+   "romaja": "ppyam",
+   "topik": 3,
+   "ipa": "p͈jam",
+   "gl": {
+    "vi": "má",
+    "en": "cheek",
+    "es": "mejilla",
+    "pt": "bochecha",
+    "fr": "joue",
+    "de": "Backe",
+    "id": "pipi",
+    "th": "แก้ม",
+    "zh": "脸颊",
+    "ja": "頬",
+    "ko": "뺨",
+    "hi": "गाल",
+    "ar": "خد",
+    "ru": "щека",
+    "tr": "yanak"
+   },
+   "ex": {
+    "ko": "뺨이 아파요.",
+    "en": "My cheek hurts."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 2961
+  },
+  {
+   "word": "갑작스럽다",
+   "pos": "adj",
+   "pron": "갑짝쓰럽따",
+   "romaja": "gapjakseureopda",
+   "topik": 4,
+   "conj": "ㅂ",
+   "ipa": "kap̚t͈ɕak̚s͈ɯɾʌp̚t͈a",
+   "gl": {
+    "vi": "đột ngột",
+    "en": "sudden",
+    "es": "repentino",
+    "pt": "repentino",
+    "fr": "soudain",
+    "de": "plötzlich",
+    "id": "tiba-tiba",
+    "th": "กะทันหัน",
+    "zh": "突如其来",
+    "ja": "突然の",
+    "ko": "갑작스럽다",
+    "hi": "अचानक",
+    "ar": "مفاجئ",
+    "ru": "внезапный",
+    "tr": "ani"
+   },
+   "ex": {
+    "ko": "갑작스러운 소식이에요.",
+    "en": "It's sudden news."
+   },
+   "exForm": "갑작스러운",
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 3600
+  },
+  {
+   "word": "한눈",
+   "pos": "n",
+   "pron": "한눈",
+   "romaja": "hannun",
+   "topik": 3,
+   "ipa": "hannun",
+   "gl": {
+    "vi": "một cái nhìn",
+    "en": "a glance",
+    "es": "una mirada",
+    "pt": "um olhar",
+    "fr": "un regard",
+    "de": "ein Blick",
+    "id": "sekilas",
+    "th": "มองครั้งเดียว",
+    "zh": "一眼",
+    "ja": "一目で",
+    "ko": "한눈",
+    "hi": "एक नज़र",
+    "ar": "نظرة سريعة",
+    "ru": "один взгляд",
+    "tr": "bir bakış"
+   },
+   "ex": {
+    "ko": "마을이 한눈에 보였어요.",
+    "en": "I could see the whole village at a glance."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 3674
+  },
+  {
+   "word": "안내하다",
+   "pos": "v",
+   "pron": "안내하다",
+   "romaja": "annaehada",
+   "topik": 3,
+   "conj": "하",
+   "ipa": "annɛhada",
+   "gl": {
+    "vi": "hướng dẫn",
+    "en": "to guide",
+    "es": "guiar",
+    "pt": "guiar",
+    "fr": "guider",
+    "de": "führen",
+    "id": "memandu",
+    "th": "แนะนำ",
+    "zh": "引导",
+    "ja": "案内する",
+    "ko": "안내하다",
+    "hi": "मार्गदर्शन करना",
+    "ar": "يرشد",
+    "ru": "направлять",
+    "tr": "rehberlik etmek"
+   },
+   "ex": {
+    "ko": "그는 우리를 안내해요.",
+    "en": "He guides us."
+   },
+   "exForm": "안내해요",
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "spot": true
+   },
+   "rank": 3821
+  },
+  {
+   "word": "면담",
+   "pos": "n",
+   "pron": "면담",
+   "romaja": "myeondam",
+   "topik": 3,
+   "hanja": "面談",
+   "ipa": "mjʌndam",
+   "gl": {
+    "vi": "buổi gặp trao đổi trực tiếp",
+    "en": "face-to-face meeting; consultation",
+    "es": "entrevista",
+    "pt": "entrevista",
+    "fr": "entretien",
+    "de": "Interview",
+    "id": "wawancara",
+    "th": "สัมภาษณ์",
+    "zh": "面谈",
+    "ja": "面談",
+    "ko": "면담",
+    "hi": "साक्षात्कार",
+    "ar": "مقابلة",
+    "ru": "интервью",
+    "tr": "görüşme"
+   },
+   "ex": {
+    "ko": "선생님과 면담을 했어요.",
+    "en": "I had a meeting with my teacher."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 4057
+  },
+  {
+   "word": "마주하다",
+   "pos": "v",
+   "pron": "마주하다",
+   "romaja": "majuhada",
+   "topik": 3,
+   "conj": "하",
+   "ipa": "madʑuhada",
+   "gl": {
+    "vi": "đối mặt",
+    "en": "to face",
+    "es": "enfrentar",
+    "pt": "enfrentar",
+    "fr": "affronter",
+    "de": "gegenüberstehen",
+    "id": "menghadapi",
+    "th": "เผชิญ",
+    "zh": "面对",
+    "ja": "向き合う",
+    "ko": "마주하다",
+    "hi": "सामना करना",
+    "ar": "يواجه",
+    "ru": "сталкиваться",
+    "tr": "yüzleşmek"
+   },
+   "ex": {
+    "ko": "그 문제를 마주할 때가 왔어요.",
+    "en": "The time has come to face that problem."
+   },
+   "exForm": "마주할",
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 30261
+  },
+  {
+   "word": "다이아",
+   "pos": "n",
+   "pron": "다이아",
+   "romaja": "daia",
+   "topik": 3,
+   "ipa": "taia",
+   "gl": {
+    "vi": "kim cương",
+    "en": "diamond",
+    "es": "diamante",
+    "pt": "diamante",
+    "fr": "diamant",
+    "de": "Diamant",
+    "id": "berlian",
+    "th": "เพชร",
+    "zh": "钻石",
+    "ja": "ダイヤ",
+    "ko": "다이아",
+    "hi": "हीरा",
+    "ar": "ماسة",
+    "ru": "алмаз",
+    "tr": "elmas"
+   },
+   "ex": {
+    "ko": "다이아 목걸이를 샀어요.",
+    "en": "I bought a diamond necklace."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 33682
+  },
+  {
+   "word": "안대",
+   "pos": "n",
+   "pron": "안대",
+   "romaja": "andae",
+   "topik": 2,
+   "ipa": "andɛ",
+   "gl": {
+    "vi": "mặt nạ mắt",
+    "en": "eye mask",
+    "es": "antifaz",
+    "pt": "máscara para os olhos",
+    "fr": "masque de sommeil",
+    "de": "Schlafmaske",
+    "id": "penutup mata",
+    "th": "หน้ากากตา",
+    "zh": "眼罩",
+    "ja": "アイマスク",
+    "ko": "안대",
+    "hi": "आँखों का मास्क",
+    "ar": "قناع العين",
+    "ru": "маска для сна",
+    "tr": "göz maskesi"
+   },
+   "ex": {
+    "ko": "밤에 안대를 써요.",
+    "en": "I wear an eye mask at night."
+   },
+   "rank": 33986,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "시력",
+   "pos": "n",
+   "pron": "시력",
+   "romaja": "siryeok",
+   "topik": 2,
+   "ipa": "ɕiɾjʌk̚",
+   "gl": {
+    "vi": "thị lực",
+    "en": "vision",
+    "es": "visión",
+    "pt": "visão",
+    "fr": "vision",
+    "de": "Sehkraft",
+    "id": "penglihatan",
+    "th": "การมองเห็น",
+    "zh": "视力",
+    "ja": "視力",
+    "ko": "시력",
+    "hi": "दृष्टि",
+    "ar": "الرؤية",
+    "ru": "зрение",
+    "tr": "görme"
+   },
+   "ex": {
+    "ko": "제 시력이 안 좋아요.",
+    "en": "My eyesight is not good."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.6-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.6-flash",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 36160
+  }
+ ]
+}
