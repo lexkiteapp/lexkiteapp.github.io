@@ -1,0 +1,3133 @@
+{
+ "v": 1,
+ "tl": "ko",
+ "variant": "ko-KR",
+ "status": "reviewed",
+ "source": {
+  "name": "Wiktionary (ko) – 부록:자주 쓰이는 한국어 낱말 5800 (국립국어원 한국어 학습용 어휘) + FrequencyWords ko_full",
+  "url": "https://ko.wiktionary.org/w/index.php?title=%EB%B6%80%EB%A1%9D%3A%EC%9E%90%EC%A3%BC_%EC%93%B0%EC%9D%B4%EB%8A%94_%ED%95%9C%EA%B5%AD%EC%96%B4_%EB%82%B1%EB%A7%90_5800&action=raw",
+  "license": "CC BY-SA 4.0 (Wiktionary) – chỉ dùng danh sách/thứ hạng để chọn từ; ghi công trong spec"
+ },
+ "words": [
+  {
+   "word": "이어지다",
+   "pos": "v",
+   "pron": "이어지다",
+   "romaja": "ieojida",
+   "topik": 2,
+   "conj": "reg",
+   "ipa": "iʌdʑida",
+   "gl": {
+    "en": "to continue",
+    "ko": "이어지다",
+    "es": "continuar",
+    "pt": "continuar",
+    "fr": "continuer",
+    "de": "fortsetzen",
+    "vi": "tiếp tục",
+    "id": "lanjut",
+    "th": "ต่อเนื่อง",
+    "zh": "继续",
+    "ja": "続く",
+    "hi": "जारी रखना",
+    "ar": "يستمر",
+    "ru": "продолжать",
+    "tr": "devam etmek"
+   },
+   "ex": {
+    "ko": "이 이야기는 계속 이어져요.",
+    "en": "The story continues."
+   },
+   "exForm": "이어져요",
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "spot": true
+   },
+   "rank": 871
+  },
+  {
+   "word": "그치다",
+   "pos": "v",
+   "pron": "그치다",
+   "romaja": "geuchida",
+   "topik": 2,
+   "conj": "reg",
+   "ipa": "kɯtɕʰida",
+   "gl": {
+    "en": "to stop",
+    "ko": "그치다",
+    "es": "detenerse",
+    "pt": "parar",
+    "fr": "arrêter",
+    "de": "aufhören",
+    "vi": "dừng lại",
+    "id": "berhenti",
+    "th": "หยุด",
+    "zh": "停止",
+    "ja": "止む",
+    "hi": "रुकना",
+    "ar": "يتوقف",
+    "ru": "прекратить",
+    "tr": "durmak"
+   },
+   "ex": {
+    "ko": "비가 그쳐요.",
+    "en": "The rain stops."
+   },
+   "exForm": "그쳐요",
+   "rank": 1029,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "무용",
+   "pos": "n",
+   "pron": "무용",
+   "romaja": "muyong",
+   "topik": 2,
+   "hanja": "舞踊",
+   "ipa": "mujoŋ",
+   "gl": {
+    "en": "dance",
+    "ko": "무용",
+    "es": "baile",
+    "pt": "dança",
+    "fr": "danse",
+    "de": "Tanz",
+    "vi": "múa",
+    "id": "tari",
+    "th": "การเต้นรำ",
+    "zh": "舞蹈",
+    "ja": "舞踊",
+    "hi": "नृत्य",
+    "ar": "رقص",
+    "ru": "танец",
+    "tr": "dans"
+   },
+   "ex": {
+    "ko": "그녀는 무용을 배워요.",
+    "en": "She learns dance."
+   },
+   "rank": 1226,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "주어지다",
+   "pos": "v",
+   "pron": "주어지다",
+   "romaja": "jueojida",
+   "topik": 3,
+   "conj": "reg",
+   "ipa": "tɕuʌdʑida",
+   "gl": {
+    "en": "to be given",
+    "ko": "주어지다",
+    "es": "ser dado",
+    "pt": "ser dado",
+    "fr": "être donné",
+    "de": "gegeben werden",
+    "vi": "được cho",
+    "id": "diberikan",
+    "th": "ได้รับ",
+    "zh": "被给予",
+    "ja": "与えられる",
+    "hi": "दिया जाना",
+    "ar": "يُعطى",
+    "ru": "быть дано",
+    "tr": "verilmek"
+   },
+   "ex": {
+    "ko": "모두에게 기회가 주어져요.",
+    "en": "Everyone is given a chance."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 1324,
+   "exForm": "주어져요"
+  },
+  {
+   "word": "커지다",
+   "pos": "v",
+   "pron": "커지다",
+   "romaja": "keojida",
+   "topik": 2,
+   "conj": "reg",
+   "ipa": "kʰʌdʑida",
+   "gl": {
+    "en": "to become larger",
+    "ko": "커지다",
+    "es": "agrandarse",
+    "pt": "crescer",
+    "fr": "grossir",
+    "de": "größer werden",
+    "vi": "trở nên lớn hơn",
+    "id": "menjadi lebih besar",
+    "th": "โตขึ้น",
+    "zh": "变大",
+    "ja": "大きくなる",
+    "hi": "बड़ा होना",
+    "ar": "يكبر",
+    "ru": "увеличиваться",
+    "tr": "büyümek"
+   },
+   "ex": {
+    "ko": "소리가 커져요.",
+    "en": "The sound gets louder."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 1343,
+   "exForm": "커져요"
+  },
+  {
+   "word": "폭",
+   "pos": "n",
+   "pron": "폭",
+   "romaja": "pok",
+   "topik": 2,
+   "hanja": "幅",
+   "ipa": "pʰok̚",
+   "gl": {
+    "en": "width",
+    "ko": "폭",
+    "es": "ancho",
+    "pt": "largura",
+    "fr": "largeur",
+    "de": "Breite",
+    "vi": "độ rộng",
+    "id": "lebar",
+    "th": "ความกว้าง",
+    "zh": "宽度",
+    "ja": "幅",
+    "hi": "चौड़ाई",
+    "ar": "عرض",
+    "ru": "ширина",
+    "tr": "genişlik"
+   },
+   "ex": {
+    "ko": "그 방의 폭은 넓어요.",
+    "en": "The width of the room is wide."
+   },
+   "rank": 1373,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "물가",
+   "pos": "n",
+   "pron": "물까",
+   "romaja": "mulga",
+   "topik": 2,
+   "hanja": "物價",
+   "ipa": "mulk͈a",
+   "gl": {
+    "vi": "giá cả",
+    "en": "price level",
+    "es": "nivel de precios",
+    "pt": "nível de preços",
+    "fr": "niveau des prix",
+    "de": "Preisniveau",
+    "id": "tingkat harga",
+    "th": "ระดับราคา",
+    "zh": "物价",
+    "ja": "物価",
+    "ko": "물가",
+    "hi": "मूल्य स्तर",
+    "ar": "مستوى الأسعار",
+    "ru": "уровень цен",
+    "tr": "fiyat seviyesi"
+   },
+   "ex": {
+    "ko": "물가가 올랐어요.",
+    "en": "Prices have risen."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 1742,
+   "pronX": {
+    "tense": [
+     1
+    ]
+   }
+  },
+  {
+   "word": "외교",
+   "pos": "n",
+   "pron": "외교",
+   "romaja": "oegyo",
+   "topik": 3,
+   "hanja": "外交",
+   "ipa": "weɡjo",
+   "gl": {
+    "vi": "ngoại giao",
+    "en": "diplomacy",
+    "es": "diplomacia",
+    "pt": "diplomacia",
+    "fr": "diplomatie",
+    "de": "Diplomatie",
+    "id": "diplomasi",
+    "th": "การทูต",
+    "zh": "外交",
+    "ja": "外交",
+    "ko": "외교",
+    "hi": "राजनय",
+    "ar": "دبلوماسية",
+    "ru": "дипломатия",
+    "tr": "diplomasi"
+   },
+   "ex": {
+    "ko": "그는 외교에 관심이 많아요.",
+    "en": "He is very interested in diplomacy."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 2041
+  },
+  {
+   "word": "일행",
+   "pos": "n",
+   "pron": "일행",
+   "romaja": "ilhaeng",
+   "topik": 3,
+   "hanja": "一行",
+   "ipa": "ilhɛŋ",
+   "gl": {
+    "vi": "đoàn",
+    "en": "party (group)",
+    "es": "grupo",
+    "pt": "grupo",
+    "fr": "groupe",
+    "de": "Gruppe",
+    "id": "kelompok",
+    "th": "กลุ่ม",
+    "zh": "同行",
+    "ja": "同行者",
+    "ko": "일행",
+    "hi": "समूह",
+    "ar": "مجموعة",
+    "ru": "группа",
+    "tr": "grup"
+   },
+   "ex": {
+    "ko": "우리는 일행과 함께 여행했어요.",
+    "en": "We traveled with the party."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 2057
+  },
+  {
+   "word": "부장",
+   "pos": "n",
+   "pron": "부장",
+   "romaja": "bujang",
+   "topik": 3,
+   "hanja": "部長",
+   "ipa": "pudʑaŋ",
+   "gl": {
+    "vi": "trưởng phòng",
+    "en": "department head",
+    "es": "jefe de departamento",
+    "pt": "chefe de departamento",
+    "fr": "chef de service",
+    "de": "Abteilungsleiter",
+    "id": "kepala bagian",
+    "th": "หัวหน้าฝ่าย",
+    "zh": "部门长",
+    "ja": "部長",
+    "ko": "부장",
+    "hi": "विभाग प्रमुख",
+    "ar": "مدير القسم",
+    "ru": "начальник отдела",
+    "tr": "bölüm başkanı"
+   },
+   "ex": {
+    "ko": "그는 우리 부장님이에요.",
+    "en": "He is our department head."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 2093
+  },
+  {
+   "word": "예절",
+   "pos": "n",
+   "pron": "예절",
+   "romaja": "yejeol",
+   "topik": 3,
+   "hanja": "禮節",
+   "ipa": "jedʑʌl",
+   "gl": {
+    "vi": "lễ nghi, phép lịch sự",
+    "en": "etiquette",
+    "es": "etiqueta",
+    "pt": "etiqueta",
+    "fr": "étiquette",
+    "de": "Etikette",
+    "id": "etika",
+    "th": "มารยาท",
+    "zh": "礼节",
+    "ja": "礼儀",
+    "ko": "예절",
+    "hi": "शिष्टाचार",
+    "ar": "آداب",
+    "ru": "этикет",
+    "tr": "etiket"
+   },
+   "ex": {
+    "ko": "예절을 지켜요.",
+    "en": "Observe etiquette."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 2127
+  },
+  {
+   "word": "유교",
+   "pos": "n",
+   "pron": "유교",
+   "romaja": "yugyo",
+   "topik": 4,
+   "hanja": "儒敎",
+   "ipa": "juɡjo",
+   "gl": {
+    "ko": "유교",
+    "en": "Confucianism",
+    "es": "confucianismo",
+    "pt": "confucionismo",
+    "fr": "confucianisme",
+    "de": "Konfuzianismus",
+    "id": "Konfusianisme",
+    "th": "ขงจื๊อ",
+    "zh": "儒教",
+    "ja": "儒教",
+    "vi": "Nho giáo",
+    "hi": "कन्फ्यूशियसवाद",
+    "ar": "الكونفوشيوسية",
+    "ru": "конфуцианство",
+    "tr": "Konfüçyüsçülük"
+   },
+   "ex": {
+    "ko": "한국에는 유교 사상이 있어요.",
+    "en": "There is Confucian thought in Korea."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 2344
+  },
+  {
+   "word": "중요성",
+   "pos": "n",
+   "pron": "중요썽",
+   "romaja": "jungyoseong",
+   "topik": 3,
+   "hanja": "重要性",
+   "ipa": "tɕuŋjos͈ʌŋ",
+   "gl": {
+    "ko": "중요성",
+    "en": "importance",
+    "es": "importancia",
+    "pt": "importância",
+    "fr": "importance",
+    "de": "Wichtigkeit",
+    "id": "pentingnya",
+    "th": "ความสำคัญ",
+    "zh": "重要性",
+    "ja": "重要性",
+    "vi": "tầm quan trọng",
+    "hi": "महत्व",
+    "ar": "أهمية",
+    "ru": "важность",
+    "tr": "önem"
+   },
+   "ex": {
+    "ko": "건강의 중요성을 알아야 해요.",
+    "en": "You should understand the importance of health."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 2352,
+   "pronX": {
+    "tense": [
+     2
+    ]
+   }
+  },
+  {
+   "word": "손바닥",
+   "pos": "n",
+   "pron": "손빠닥",
+   "romaja": "sonbadak",
+   "topik": 2,
+   "ipa": "sonp͈adak̚",
+   "gl": {
+    "ko": "손바닥",
+    "en": "palm (of the hand)",
+    "es": "palma (de la mano)",
+    "pt": "palma (da mão)",
+    "fr": "paume (de la main)",
+    "de": "Handfläche",
+    "id": "telapak tangan",
+    "th": "ฝ่ามือ",
+    "zh": "手掌",
+    "ja": "手のひら",
+    "vi": "lòng bàn tay",
+    "hi": "हाथ की हथेली",
+    "ar": "راحة اليد",
+    "ru": "ладонь",
+    "tr": "avuç"
+   },
+   "ex": {
+    "ko": "손바닥에 땀이 나요.",
+    "en": "My palms are sweating."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 2385,
+   "pronX": {
+    "tense": [
+     1
+    ]
+   }
+  },
+  {
+   "word": "떼",
+   "pos": "n",
+   "pron": "떼",
+   "romaja": "tte",
+   "topik": 2,
+   "ipa": "t͈e",
+   "gl": {
+    "ko": "떼",
+    "en": "flock; herd; group",
+    "es": "grupo; manada",
+    "pt": "grupo; rebanho",
+    "fr": "groupe; troupeau",
+    "de": "Gruppe; Herde",
+    "id": "kelompok; kawanan",
+    "th": "ฝูง",
+    "zh": "群体",
+    "ja": "群れ",
+    "vi": "đàn; nhóm",
+    "hi": "समूह",
+    "ar": "سرب؛ قطيع",
+    "ru": "стая; стадо",
+    "tr": "sürü"
+   },
+   "ex": {
+    "ko": "새가 떼를 지어 날아요.",
+    "en": "The birds fly in a flock."
+   },
+   "rank": 2406,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "창조",
+   "pos": "n",
+   "pron": "창조",
+   "romaja": "changjo",
+   "topik": 4,
+   "hanja": "創造",
+   "ipa": "tɕʰaŋdʑo",
+   "gl": {
+    "ko": "창조",
+    "en": "creation",
+    "es": "creación",
+    "pt": "criação",
+    "fr": "création",
+    "de": "Schöpfung",
+    "id": "penciptaan",
+    "th": "การสร้าง",
+    "zh": "创造",
+    "ja": "創造",
+    "vi": "sự tạo ra",
+    "hi": "सृजन",
+    "ar": "خلق",
+    "ru": "создание",
+    "tr": "yaratma"
+   },
+   "ex": {
+    "ko": "예술은 창조의 과정이에요.",
+    "en": "Art is a process of creation."
+   },
+   "rank": 2394,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "동화",
+   "pos": "n",
+   "pron": "동화",
+   "romaja": "donghwa",
+   "topik": 2,
+   "hanja": "童話",
+   "ipa": "toŋhwa",
+   "gl": {
+    "ko": "동화",
+    "en": "fairy tale",
+    "es": "cuento de hadas",
+    "pt": "conto de fadas",
+    "fr": "conte de fées",
+    "de": "Märchen",
+    "id": "dongeng",
+    "th": "นิทาน",
+    "zh": "童话",
+    "ja": "童話",
+    "hi": "परियों की कहानी",
+    "ar": "قصة خيالية",
+    "ru": "сказка",
+    "tr": "masal",
+    "vi": "truyện cổ tích"
+   },
+   "ex": {
+    "ko": "아이에게 동화를 읽어 줘요.",
+    "en": "I read a fairy tale to the child."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 2431
+  },
+  {
+   "word": "정치인",
+   "pos": "n",
+   "pron": "정치인",
+   "romaja": "jeongchiin",
+   "topik": 3,
+   "hanja": "政治人",
+   "ipa": "tɕʌŋtɕʰiin",
+   "gl": {
+    "ko": "정치인",
+    "en": "politician",
+    "es": "político",
+    "pt": "político",
+    "fr": "politicien",
+    "de": "Politiker",
+    "id": "politikus",
+    "th": "นักการเมือง",
+    "zh": "政治家",
+    "ja": "政治家",
+    "hi": "राजनीतिज्ञ",
+    "ar": "سياسي",
+    "ru": "политик",
+    "tr": "politikacı",
+    "vi": "chính trị gia"
+   },
+   "ex": {
+    "ko": "그는 유명한 정치인이에요.",
+    "en": "He is a famous politician."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 2443
+  },
+  {
+   "word": "양국",
+   "pos": "n",
+   "pron": "양국",
+   "romaja": "yangguk",
+   "topik": 4,
+   "hanja": "兩國",
+   "ipa": "jaŋɡuk̚",
+   "gl": {
+    "vi": "hai quốc gia",
+    "en": "both countries",
+    "es": "ambos países",
+    "pt": "ambos os países",
+    "fr": "les deux pays",
+    "de": "beide Länder",
+    "id": "kedua negara",
+    "th": "ทั้งสองประเทศ",
+    "zh": "两国",
+    "ja": "両国",
+    "ko": "양국",
+    "hi": "दोनों देश",
+    "ar": "البلدان",
+    "ru": "обе страны",
+    "tr": "iki ülke"
+   },
+   "ex": {
+    "ko": "양국은 협상을 시작했어요.",
+    "en": "Both countries started negotiations."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 2605
+  },
+  {
+   "word": "환경오염",
+   "pos": "n",
+   "pron": "환경오염",
+   "romaja": "hwangyeongoyeom",
+   "topik": 4,
+   "hanja": "環境汚染",
+   "ipa": "hwanɡjʌŋojʌm",
+   "gl": {
+    "vi": "ô nhiễm môi trường",
+    "en": "environmental pollution",
+    "es": "contaminación ambiental",
+    "pt": "poluição ambiental",
+    "fr": "pollution environnementale",
+    "de": "Umweltverschmutzung",
+    "id": "pencemaran lingkungan",
+    "th": "มลพิษสิ่งแวดล้อม",
+    "zh": "环境污染",
+    "ja": "環境汚染",
+    "ko": "환경오염",
+    "hi": "पर्यावरण प्रदूषण",
+    "ar": "تلوث بيئي",
+    "ru": "загрязнение окружающей среды",
+    "tr": "çevre kirliliği"
+   },
+   "ex": {
+    "ko": "환경오염이 심각해요.",
+    "en": "Environmental pollution is serious."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 2617
+  },
+  {
+   "word": "향상",
+   "pos": "n",
+   "pron": "향상",
+   "romaja": "hyangsang",
+   "topik": 4,
+   "hanja": "向上",
+   "ipa": "hjaŋsaŋ",
+   "gl": {
+    "vi": "cải thiện",
+    "en": "improvement",
+    "es": "mejora",
+    "pt": "melhoria",
+    "fr": "amélioration",
+    "de": "Verbesserung",
+    "id": "peningkatan",
+    "th": "การปรับปรุง",
+    "zh": "提升",
+    "ja": "向上",
+    "ko": "향상",
+    "hi": "सुधार",
+    "ar": "تحسين",
+    "ru": "улучшение",
+    "tr": "iyileşme"
+   },
+   "ex": {
+    "ko": "성적 향상이 필요해요.",
+    "en": "Improvement in grades is needed."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 2693
+  },
+  {
+   "word": "자연히",
+   "pos": "adv",
+   "pron": "자연히",
+   "romaja": "jayeonhi",
+   "topik": 3,
+   "ipa": "tɕajʌnhi",
+   "gl": {
+    "en": "naturally",
+    "es": "naturalmente",
+    "pt": "naturalmente",
+    "fr": "naturellement",
+    "de": "natürlich",
+    "vi": "tự nhiên",
+    "id": "secara alami",
+    "th": "โดยธรรมชาติ",
+    "zh": "自然地",
+    "ja": "自然に",
+    "ko": "자연히",
+    "hi": "स्वाभाविक रूप से",
+    "ar": "بطبيعة الحال",
+    "ru": "естественно",
+    "tr": "doğal olarak"
+   },
+   "ex": {
+    "ko": "그는 자연히 웃었어요.",
+    "en": "He smiled naturally."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 3110
+  },
+  {
+   "word": "용도",
+   "pos": "n",
+   "pron": "용도",
+   "romaja": "yongdo",
+   "topik": 2,
+   "hanja": "用途",
+   "ipa": "joŋdo",
+   "gl": {
+    "vi": "công dụng",
+    "en": "use, purpose",
+    "es": "uso",
+    "pt": "uso",
+    "fr": "usage",
+    "de": "Verwendung",
+    "id": "penggunaan",
+    "th": "การใช้",
+    "zh": "用途",
+    "ja": "用途",
+    "ko": "용도",
+    "hi": "उपयोग",
+    "ar": "استخدام",
+    "ru": "назначение",
+    "tr": "kullanım"
+   },
+   "ex": {
+    "ko": "이 물건의 용도는 무엇인가요?",
+    "en": "What is the use of this item?"
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 3149
+  },
+  {
+   "word": "이리저리",
+   "pos": "adv",
+   "pron": "이리저리",
+   "romaja": "irijeori",
+   "topik": 2,
+   "ipa": "iɾidʑʌɾi",
+   "gl": {
+    "vi": "khắp nơi",
+    "en": "here and there",
+    "es": "por todas partes",
+    "pt": "aqui e ali",
+    "fr": "ici et là",
+    "de": "hier und dort",
+    "id": "di mana-mana",
+    "th": "ไปทั่ว",
+    "zh": "到处",
+    "ja": "あちこち",
+    "ko": "이리저리",
+    "hi": "इधर-उधर",
+    "ar": "هنا وهناك",
+    "ru": "всюду",
+    "tr": "her yerde"
+   },
+   "ex": {
+    "ko": "그는 이리저리 뛰어다녀요.",
+    "en": "He runs here and there."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 3322
+  },
+  {
+   "word": "전반",
+   "pos": "n",
+   "pron": "전반",
+   "romaja": "jeonban",
+   "topik": 3,
+   "hanja": "全般",
+   "ipa": "tɕʌnban",
+   "gl": {
+    "vi": "toàn bộ",
+    "en": "the whole; overall",
+    "es": "conjunto",
+    "pt": "conjunto",
+    "fr": "global",
+    "de": "insgesamt",
+    "id": "keseluruhan",
+    "th": "ทั้งหมด",
+    "zh": "整体",
+    "ja": "全体",
+    "ko": "전반",
+    "hi": "समग्र",
+    "ar": "شامل",
+    "ru": "в целом",
+    "tr": "genel"
+   },
+   "ex": {
+    "ko": "경제 전반을 살펴봐요.",
+    "en": "We look at the economy as a whole."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 3358
+  },
+  {
+   "word": "풍속",
+   "pos": "n",
+   "pron": "풍속",
+   "romaja": "pungsok",
+   "topik": 3,
+   "hanja": "風俗",
+   "ipa": "pʰuŋsok̚",
+   "gl": {
+    "vi": "phong tục",
+    "en": "custom",
+    "es": "costumbre",
+    "pt": "costume",
+    "fr": "coutume",
+    "de": "Brauch",
+    "id": "kebiasaan",
+    "th": "ประเพณี",
+    "zh": "风俗",
+    "ja": "風俗",
+    "ko": "풍속",
+    "hi": "रिवाज़",
+    "ar": "عادة",
+    "ru": "обычай",
+    "tr": "gelenek"
+   },
+   "ex": {
+    "ko": "우리 나라의 풍속을 배워요.",
+    "en": "We learn the customs of our country."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 3592
+  },
+  {
+   "word": "남매",
+   "pos": "n",
+   "pron": "남매",
+   "romaja": "nammae",
+   "topik": 2,
+   "ipa": "nammɛ",
+   "gl": {
+    "vi": "anh em",
+    "en": "siblings (brother and sister)",
+    "es": "hermanos",
+    "pt": "irmãos",
+    "fr": "frères et sœurs",
+    "de": "Geschwister",
+    "id": "saudara",
+    "th": "พี่น้อง",
+    "zh": "兄妹",
+    "ja": "兄妹",
+    "ko": "남매",
+    "hi": "भाई-बहन",
+    "ar": "أخ وأخت",
+    "ru": "брат и сестра",
+    "tr": "kardeş"
+   },
+   "ex": {
+    "ko": "우리 남매는 같이 놀아요.",
+    "en": "My brother and I play together."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 3606
+  },
+  {
+   "word": "기숙사",
+   "pos": "n",
+   "pron": "기숙싸",
+   "romaja": "gisuksa",
+   "topik": 2,
+   "hanja": "寄宿舍",
+   "ipa": "kisuk̚s͈a",
+   "gl": {
+    "vi": "kí túc xá",
+    "en": "dormitory",
+    "es": "dormitorio",
+    "pt": "dormitório",
+    "fr": "dortoir",
+    "de": "Wohnheim",
+    "id": "asrama",
+    "th": "หอพัก",
+    "zh": "宿舍",
+    "ja": "寮",
+    "ko": "기숙사",
+    "hi": "छात्रावास",
+    "ar": "سكن طلابي",
+    "ru": "общежитие",
+    "tr": "yurt"
+   },
+   "ex": {
+    "ko": "나는 기숙사에 살아요.",
+    "en": "I live in the dormitory."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 3690
+  },
+  {
+   "word": "식빵",
+   "pos": "n",
+   "pron": "식빵",
+   "romaja": "sikppang",
+   "topik": 2,
+   "ipa": "ɕik̚p͈aŋ",
+   "gl": {
+    "vi": "bánh mì gối",
+    "en": "bread (sliced)",
+    "es": "pan",
+    "pt": "pão",
+    "fr": "pain",
+    "de": "Brot",
+    "id": "roti",
+    "th": "ขนมปัง",
+    "zh": "面包",
+    "ja": "食パン",
+    "ko": "식빵",
+    "hi": "स्लाइस्ड ब्रेड",
+    "ar": "خبز",
+    "ru": "хлеб",
+    "tr": "ekmek"
+   },
+   "ex": {
+    "ko": "아침에 식빵을 먹어요.",
+    "en": "I eat sliced bread for breakfast."
+   },
+   "rank": 3658,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b",
+    "spot": true
+   }
+  },
+  {
+   "word": "도자기",
+   "pos": "n",
+   "pron": "도자기",
+   "romaja": "dojagi",
+   "topik": 2,
+   "ipa": "todʑaɡi",
+   "gl": {
+    "en": "ceramic",
+    "es": "cerámica",
+    "pt": "cerâmica",
+    "fr": "céramique",
+    "de": "Keramik",
+    "id": "keramik",
+    "th": "เครื่องปั้นดินเผา",
+    "zh": "陶瓷",
+    "ja": "陶磁器",
+    "ko": "도자기",
+    "hi": "सिरेमिक",
+    "ar": "خزف",
+    "ru": "керамика",
+    "tr": "seramik",
+    "vi": "đồ gốm"
+   },
+   "ex": {
+    "ko": "그녀는 도자기를 만들어요.",
+    "en": "She makes pottery."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 3850
+  },
+  {
+   "word": "손실",
+   "pos": "n",
+   "pron": "손실",
+   "romaja": "sonsil",
+   "topik": 3,
+   "hanja": "損失",
+   "ipa": "sonɕil",
+   "gl": {
+    "en": "loss",
+    "es": "pérdida",
+    "pt": "perda",
+    "fr": "perte",
+    "de": "Verlust",
+    "id": "kerugian",
+    "th": "การสูญเสีย",
+    "zh": "损失",
+    "ja": "損失",
+    "ko": "손실",
+    "hi": "हानि",
+    "ar": "خسارة",
+    "ru": "убыток",
+    "tr": "kayıp",
+    "vi": "lỗ"
+   },
+   "ex": {
+    "ko": "회사에 큰 손실이 있었어요.",
+    "en": "The company had a big loss."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 3864
+  },
+  {
+   "word": "휴일",
+   "pos": "n",
+   "pron": "휴일",
+   "romaja": "hyuil",
+   "topik": 1,
+   "ipa": "hjuil",
+   "gl": {
+    "en": "holiday",
+    "es": "día festivo",
+    "pt": "feriado",
+    "fr": "jour férié",
+    "de": "Feiertag",
+    "id": "hari libur",
+    "th": "วันหยุด",
+    "zh": "假日",
+    "ja": "休日",
+    "ko": "휴일",
+    "hi": "छुट्टी",
+    "ar": "عطلة",
+    "ru": "выходной",
+    "tr": "tatil",
+    "vi": "ngày nghỉ"
+   },
+   "ex": {
+    "ko": "다음 주에 휴일이 있어요.",
+    "en": "There is a holiday next week."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   },
+   "rank": 3841
+  },
+  {
+   "word": "조그마하다",
+   "pos": "adj",
+   "pron": "조그마하다",
+   "romaja": "jogeumahada",
+   "topik": 4,
+   "conj": "하",
+   "ipa": "tɕoɡɯmahada",
+   "gl": {
+    "en": "small",
+    "es": "pequeño",
+    "pt": "pequeno",
+    "fr": "petit",
+    "de": "klein",
+    "id": "kecil",
+    "th": "เล็ก",
+    "zh": "小小的",
+    "ja": "小さい",
+    "ko": "조그마하다",
+    "hi": "छोटा",
+    "ar": "صغير",
+    "ru": "маленький",
+    "tr": "küçük",
+    "vi": "nhỏ"
+   },
+   "ex": {
+    "ko": "그 방은 조그마해요.",
+    "en": "That room is small."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   },
+   "rank": 3878,
+   "exForm": "조그마해요"
+  },
+  {
+   "word": "경치",
+   "pos": "n",
+   "pron": "경치",
+   "romaja": "gyeongchi",
+   "topik": 3,
+   "hanja": "景致",
+   "ipa": "kjʌŋtɕʰi",
+   "gl": {
+    "vi": "cảnh quan",
+    "en": "scenery",
+    "es": "paisaje",
+    "pt": "paisagem",
+    "fr": "paysage",
+    "de": "Landschaft",
+    "id": "pemandangan",
+    "th": "ทิวทัศน์",
+    "zh": "景色",
+    "ja": "景色",
+    "ko": "경치",
+    "hi": "दृश्य",
+    "ar": "منظر طبيعي",
+    "ru": "пейзаж",
+    "tr": "manzara"
+   },
+   "ex": {
+    "ko": "여기 경치가 아름다워요.",
+    "en": "The scenery here is beautiful."
+   },
+   "rank": 4046,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "따라다니다",
+   "pos": "v",
+   "pron": "따라다니다",
+   "romaja": "ttaradanida",
+   "topik": 4,
+   "conj": "reg",
+   "ipa": "t͈aɾadanida",
+   "gl": {
+    "vi": "đi theo",
+    "en": "to follow around",
+    "es": "seguir alrededor",
+    "pt": "seguir por aí",
+    "fr": "suivre partout",
+    "de": "herumfolgen",
+    "id": "mengikuti ke mana-mana",
+    "th": "ตามไปเรื่อยๆ",
+    "zh": "跟随",
+    "ja": "ついて回る",
+    "ko": "따라다니다",
+    "hi": "पीछा करना",
+    "ar": "يتبع",
+    "ru": "следовать",
+    "tr": "takip etmek"
+   },
+   "ex": {
+    "ko": "그 고양이는 나를 따라다녀요.",
+    "en": "The cat follows me around."
+   },
+   "exForm": "따라다녀요",
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 4122
+  },
+  {
+   "word": "서늘하다",
+   "pos": "adj",
+   "pron": "서늘하다",
+   "romaja": "seoneulhada",
+   "topik": 3,
+   "conj": "하",
+   "ipa": "sʌnɯlhada",
+   "gl": {
+    "vi": "mát mẻ",
+    "en": "cool, chilly",
+    "es": "fresco",
+    "pt": "fresco",
+    "fr": "frais",
+    "de": "kühl",
+    "id": "sejuk",
+    "th": "เย็นสบาย",
+    "zh": "凉爽",
+    "ja": "涼しい",
+    "ko": "서늘하다",
+    "hi": "ठंडा",
+    "ar": "بارد",
+    "ru": "прохладный",
+    "tr": "serin"
+   },
+   "ex": {
+    "ko": "오늘 저녁 바람이 서늘해요.",
+    "en": "The evening breeze is cool."
+   },
+   "exForm": "서늘해요",
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 4132
+  },
+  {
+   "word": "전선",
+   "pos": "n",
+   "pron": "전선",
+   "romaja": "jeonseon",
+   "topik": 2,
+   "hanja": "電線",
+   "ipa": "tɕʌnsʌn",
+   "gl": {
+    "vi": "dây điện",
+    "en": "electric wire",
+    "es": "cable",
+    "pt": "fio",
+    "fr": "fil",
+    "de": "Draht",
+    "id": "kabel",
+    "th": "สายไฟ",
+    "zh": "电线",
+    "ja": "電線",
+    "ko": "전선",
+    "hi": "तार",
+    "ar": "سلك",
+    "ru": "провод",
+    "tr": "kablo"
+   },
+   "ex": {
+    "ko": "전선을 새로 교체했어요.",
+    "en": "I replaced the wires."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 4152
+  },
+  {
+   "word": "겨자",
+   "pos": "n",
+   "pron": "겨자",
+   "romaja": "gyeoja",
+   "topik": 2,
+   "ipa": "kjʌdʑa",
+   "gl": {
+    "vi": "mù tạt",
+    "en": "mustard",
+    "es": "mostaza",
+    "pt": "mostarda",
+    "fr": "moutarde",
+    "de": "Senf",
+    "id": "mustard",
+    "th": "มัสตาร์ด",
+    "zh": "芥末",
+    "ja": "からし",
+    "ko": "겨자",
+    "hi": "सरसों",
+    "ar": "خردل",
+    "ru": "горчица",
+    "tr": "hardal"
+   },
+   "ex": {
+    "ko": "샐러드에 겨자를 조금 넣었어요.",
+    "en": "I added a little mustard to the salad."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 4173
+  },
+  {
+   "word": "사무",
+   "pos": "n",
+   "pron": "사무",
+   "romaja": "samu",
+   "topik": 2,
+   "hanja": "事務",
+   "ipa": "samu",
+   "gl": {
+    "vi": "công việc",
+    "en": "work, affairs",
+    "es": "asuntos",
+    "pt": "assuntos",
+    "fr": "affaires",
+    "de": "Geschäft",
+    "id": "urusan",
+    "th": "งาน",
+    "zh": "事务",
+    "ja": "事務",
+    "ko": "사무",
+    "hi": "काम",
+    "ar": "شؤون",
+    "ru": "дела",
+    "tr": "iş"
+   },
+   "ex": {
+    "ko": "그는 회사에서 사무를 봐요.",
+    "en": "He does office work at the company."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 4202
+  },
+  {
+   "word": "수컷",
+   "pos": "n",
+   "pron": "수컫",
+   "romaja": "sukeot",
+   "topik": 2,
+   "ipa": "sukʰʌt̚",
+   "gl": {
+    "vi": "đực (động vật)",
+    "en": "male (animal)",
+    "es": "macho",
+    "pt": "macho",
+    "fr": "mâle",
+    "de": "Männchen",
+    "id": "jantan",
+    "th": "ตัวผู้",
+    "zh": "雄性",
+    "ja": "オス",
+    "ko": "수컷",
+    "hi": "नर",
+    "ar": "ذكر",
+    "ru": "самец",
+    "tr": "erkek"
+   },
+   "ex": {
+    "ko": "그 고양이는 수컷이에요.",
+    "en": "That cat is male."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 4358
+  },
+  {
+   "word": "내달",
+   "pos": "n",
+   "pron": "내달",
+   "romaja": "naedal",
+   "topik": 2,
+   "ipa": "nɛdal",
+   "gl": {
+    "vi": "tháng tới",
+    "en": "next month",
+    "es": "el próximo mes",
+    "pt": "próximo mês",
+    "fr": "le mois prochain",
+    "de": "nächsten Monat",
+    "id": "bulan depan",
+    "th": "เดือนหน้า",
+    "zh": "下个月",
+    "ja": "来月",
+    "ko": "내달",
+    "hi": "अगले महीने",
+    "ar": "الشهر القادم",
+    "ru": "следующий месяц",
+    "tr": "gelecek ay"
+   },
+   "ex": {
+    "ko": "내달에 여행 갈 거예요.",
+    "en": "I will travel next month."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "spot": true
+   },
+   "rank": 4409
+  },
+  {
+   "word": "솜",
+   "pos": "n",
+   "pron": "솜",
+   "romaja": "som",
+   "topik": 2,
+   "ipa": "som",
+   "gl": {
+    "vi": "bông",
+    "en": "cotton",
+    "es": "algodón",
+    "pt": "algodão",
+    "fr": "coton",
+    "de": "Baumwolle",
+    "id": "kapas",
+    "th": "ฝ้าย",
+    "zh": "棉",
+    "ja": "綿",
+    "ko": "솜",
+    "hi": "कपास",
+    "ar": "قطن",
+    "ru": "вата",
+    "tr": "pamuk"
+   },
+   "ex": {
+    "ko": "솜이 부드러워요.",
+    "en": "The cotton is soft."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 4429
+  },
+  {
+   "word": "가정교사",
+   "pos": "n",
+   "pron": "가정교사",
+   "romaja": "gajeonggyosa",
+   "topik": 3,
+   "ipa": "kadʑʌŋɡjosa",
+   "gl": {
+    "ko": "가정교사",
+    "en": "private tutor",
+    "es": "tutor particular",
+    "pt": "professor particular",
+    "fr": "tuteur privé",
+    "de": "Privatlehrer",
+    "id": "guru privat",
+    "th": "ติวเตอร์ส่วนตัว",
+    "zh": "私人教师",
+    "ja": "家庭教師",
+    "hi": "निजी ट्यूटर",
+    "ar": "معلم خاص",
+    "ru": "частный репетитор",
+    "tr": "özel öğretmen",
+    "vi": "gia sư riêng"
+   },
+   "ex": {
+    "ko": "아이를 위해 가정교사를 구했어요.",
+    "en": "I found a private tutor for my child."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   },
+   "rank": 4455
+  },
+  {
+   "word": "나빠지다",
+   "pos": "v",
+   "pron": "나빠지다",
+   "romaja": "nappajida",
+   "topik": 2,
+   "conj": "reg",
+   "ipa": "nap͈adʑida",
+   "gl": {
+    "ko": "나빠지다",
+    "en": "to get worse",
+    "es": "empeorar",
+    "pt": "piorar",
+    "fr": "empirer",
+    "de": "verschlechtern",
+    "id": "memburuk",
+    "th": "แย่ลง",
+    "zh": "恶化",
+    "ja": "悪化する",
+    "hi": "बिगड़ना",
+    "ar": "يتدهور",
+    "ru": "ухудшаться",
+    "tr": "kötüleşmek",
+    "vi": "xấu đi"
+   },
+   "ex": {
+    "ko": "날씨가 점점 나빠졌어요.",
+    "en": "The weather has gotten worse."
+   },
+   "exForm": "나빠졌어요",
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   },
+   "rank": 4462
+  },
+  {
+   "word": "이용자",
+   "pos": "n",
+   "pron": "이용자",
+   "romaja": "iyongja",
+   "topik": 2,
+   "ipa": "ijoŋdʑa",
+   "gl": {
+    "ko": "이용자",
+    "en": "user",
+    "es": "usuario",
+    "pt": "usuário",
+    "fr": "utilisateur",
+    "de": "Nutzer",
+    "id": "pengguna",
+    "th": "ผู้ใช้",
+    "zh": "用户",
+    "ja": "利用者",
+    "hi": "उपयोगकर्ता",
+    "ar": "مستخدم",
+    "ru": "пользователь",
+    "tr": "kullanıcı",
+    "vi": "người dùng"
+   },
+   "ex": {
+    "ko": "이 웹사이트의 이용자는 많아요.",
+    "en": "There are many users of this website."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b",
+    "spot": true
+   },
+   "rank": 4480
+  },
+  {
+   "word": "한잔하다",
+   "pos": "v",
+   "pron": "한잔하다",
+   "romaja": "hanjanhada",
+   "topik": 2,
+   "conj": "하",
+   "ipa": "handʑanhada",
+   "gl": {
+    "ko": "한잔하다",
+    "en": "to have a drink (one cup)",
+    "es": "tomar una taza",
+    "pt": "tomar um copo",
+    "fr": "prendre une tasse",
+    "de": "ein Glas trinken",
+    "id": "minum satu cangkir",
+    "th": "ดื่มหนึ่งแก้ว",
+    "zh": "喝一杯",
+    "ja": "一杯飲む",
+    "hi": "एक कप पीना",
+    "ar": "شرب كوب واحد",
+    "ru": "выпить один стакан",
+    "tr": "bir bardak içmek",
+    "vi": "uống một ly"
+   },
+   "ex": {
+    "ko": "친구와 차를 한잔했어요.",
+    "en": "I had a cup of tea with a friend."
+   },
+   "exForm": "한잔했어요",
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   },
+   "rank": 4486
+  },
+  {
+   "word": "여행사",
+   "pos": "n",
+   "pron": "여행사",
+   "romaja": "yeohaengsa",
+   "topik": 2,
+   "ipa": "jʌhɛŋsa",
+   "gl": {
+    "ko": "여행사",
+    "en": "travel agency",
+    "es": "agencia de viajes",
+    "pt": "agência de viagens",
+    "fr": "agence de voyage",
+    "de": "Reisebüro",
+    "id": "agen perjalanan",
+    "th": "บริษัทท่องเที่ยว",
+    "zh": "旅行社",
+    "ja": "旅行会社",
+    "hi": "यात्रा एजेंसी",
+    "ar": "وكالة سفر",
+    "ru": "туристическое агентство",
+    "tr": "seyahat acentesi",
+    "vi": "đại lý du lịch"
+   },
+   "ex": {
+    "ko": "여행사를 통해 예약했어요.",
+    "en": "I booked through a travel agency."
+   },
+   "rank": 4515,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "뛰어오르다",
+   "pos": "v",
+   "pron": "뛰어오르다",
+   "romaja": "ttwieooreuda",
+   "topik": 3,
+   "conj": "르",
+   "ipa": "t͈ɥiʌoɾɯda",
+   "gl": {
+    "vi": "nhảy lên",
+    "en": "to jump up",
+    "es": "saltar arriba",
+    "pt": "pular para cima",
+    "fr": "sauter en haut",
+    "de": "nach oben springen",
+    "id": "melompat ke atas",
+    "th": "กระโดดขึ้น",
+    "zh": "跳起来",
+    "ja": "跳び上がる",
+    "ko": "뛰어오르다",
+    "hi": "ऊपर कूदना",
+    "ar": "القفز للأعلى",
+    "ru": "прыгнуть вверх",
+    "tr": "yukarı atlamak"
+   },
+   "ex": {
+    "ko": "그는 갑자기 뛰어올랐어요.",
+    "en": "He suddenly jumped up."
+   },
+   "rank": 4547,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   },
+   "exForm": "뛰어올랐어요"
+  },
+  {
+   "word": "배달",
+   "pos": "n",
+   "pron": "배달",
+   "romaja": "baedal",
+   "topik": 2,
+   "ipa": "pɛdal",
+   "gl": {
+    "vi": "giao hàng",
+    "en": "delivery",
+    "es": "entrega",
+    "pt": "entrega",
+    "fr": "livraison",
+    "de": "Lieferung",
+    "id": "pengiriman",
+    "th": "การจัดส่ง",
+    "zh": "送货",
+    "ja": "配達",
+    "ko": "배달",
+    "hi": "डिलीवरी",
+    "ar": "توصيل",
+    "ru": "доставка",
+    "tr": "teslimat"
+   },
+   "ex": {
+    "ko": "음식을 배달해 주세요.",
+    "en": "Please deliver the food."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 4647
+  },
+  {
+   "word": "약국",
+   "pos": "n",
+   "pron": "약꾹",
+   "romaja": "yakguk",
+   "topik": 2,
+   "hanja": "藥局",
+   "ipa": "jak̚k͈uk̚",
+   "gl": {
+    "vi": "nhà thuốc",
+    "en": "pharmacy",
+    "es": "farmacia",
+    "pt": "farmácia",
+    "fr": "pharmacie",
+    "de": "Apotheke",
+    "id": "apotek",
+    "th": "ร้านขายยา",
+    "zh": "药局",
+    "ja": "薬局",
+    "ko": "약국",
+    "hi": "फ़ार्मेसी",
+    "ar": "صيدلية",
+    "ru": "аптека",
+    "tr": "eczane"
+   },
+   "ex": {
+    "ko": "근처에 약국이 있어요.",
+    "en": "There is a pharmacy nearby."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 4661
+  },
+  {
+   "word": "캄캄하다",
+   "pos": "adj",
+   "pron": "캄캄하다",
+   "romaja": "kamkamhada",
+   "topik": 4,
+   "conj": "하",
+   "ipa": "kʰamkʰamhada",
+   "gl": {
+    "vi": "tối tăm",
+    "en": "dark (deeply)",
+    "es": "oscuro",
+    "pt": "escuro",
+    "fr": "sombre",
+    "de": "dunkel",
+    "id": "gelap",
+    "th": "มืด",
+    "zh": "漆黑",
+    "ja": "暗い",
+    "ko": "캄캄하다",
+    "hi": "अंधेरा",
+    "ar": "مظلم",
+    "ru": "темный",
+    "tr": "karanlık"
+   },
+   "ex": {
+    "ko": "밤에 길이 캄캄해요.",
+    "en": "The road is dark at night."
+   },
+   "exForm": "캄캄해요",
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 4681
+  },
+  {
+   "word": "개나리",
+   "pos": "n",
+   "pron": "개나리",
+   "romaja": "gaenari",
+   "topik": 4,
+   "ipa": "kɛnaɾi",
+   "gl": {
+    "vi": "cây forsythia",
+    "en": "forsythia (yellow flower)",
+    "es": "forsythia",
+    "pt": "forsítia",
+    "fr": "forsythia",
+    "de": "Forsythie",
+    "id": "forsythia",
+    "th": "ดอกฟอรซิธียา",
+    "zh": "连翘",
+    "ja": "レンギョウ",
+    "ko": "개나리",
+    "hi": "फॉर्सिथिया",
+    "ar": "فورسيثيا",
+    "ru": "форзиция",
+    "tr": "forsithia"
+   },
+   "ex": {
+    "ko": "봄에 개나리가 피어요.",
+    "en": "Forsythias bloom in spring."
+   },
+   "rank": 4690,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "@cf/openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "노랫소리",
+   "pos": "n",
+   "pron": "노랟쏘리",
+   "romaja": "noraetsori",
+   "topik": 4,
+   "ipa": "noɾɛt̚s͈oɾi",
+   "gl": {
+    "vi": "tiếng hát",
+    "en": "sound of singing",
+    "es": "sonido de canción",
+    "pt": "som de música",
+    "fr": "son de chant",
+    "de": "Gesang",
+    "id": "suara lagu",
+    "th": "เสียงเพลง",
+    "zh": "歌声",
+    "ja": "歌声",
+    "ko": "노랫소리",
+    "hi": "गीत की आवाज़",
+    "ar": "صوت الأغنية",
+    "ru": "звуки песни",
+    "tr": "şarkı sesi"
+   },
+   "ex": {
+    "ko": "아름다운 노랫소리가 들려요.",
+    "en": "A beautiful song sound is heard."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "@cf/openai/gpt-oss-120b"
+   },
+   "rank": 4698
+  },
+  {
+   "word": "배꼽",
+   "pos": "n",
+   "pron": "배꼽",
+   "romaja": "baekkop",
+   "topik": 2,
+   "ipa": "pɛk͈op̚",
+   "gl": {
+    "vi": "rốn",
+    "en": "navel",
+    "es": "ombligo",
+    "pt": "umbigo",
+    "fr": "nombril",
+    "de": "Bauchnabel",
+    "id": "pusar",
+    "th": "สะดือ",
+    "zh": "肚脐",
+    "ja": "へそ",
+    "ko": "배꼽",
+    "hi": "नाभि",
+    "ar": "سرّة",
+    "ru": "пупок",
+    "tr": "göbek deliği"
+   },
+   "ex": {
+    "ko": "아기의 배꼽이 아파요.",
+    "en": "The baby's navel hurts."
+   },
+   "rank": 4709,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "@cf/openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "엽서",
+   "pos": "n",
+   "pron": "엽써",
+   "romaja": "yeopseo",
+   "topik": 2,
+   "ipa": "jʌp̚s͈ʌ",
+   "gl": {
+    "vi": "bưu thiếp",
+    "en": "postcard",
+    "es": "postal",
+    "pt": "postal",
+    "fr": "carte postale",
+    "de": "Postkarte",
+    "id": "kartu pos",
+    "th": "โปสการ์ด",
+    "zh": "明信片",
+    "ja": "はがき",
+    "ko": "엽서",
+    "hi": "पोस्टकार्ड",
+    "ar": "بطاقة بريدية",
+    "ru": "открытка",
+    "tr": "kartpostal"
+   },
+   "ex": {
+    "ko": "친구에게 엽서를 보냈어요.",
+    "en": "I sent a postcard to a friend."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "@cf/openai/gpt-oss-120b"
+   },
+   "rank": 4717
+  },
+  {
+   "word": "출국",
+   "pos": "n",
+   "pron": "출국",
+   "romaja": "chulguk",
+   "topik": 2,
+   "hanja": "出國",
+   "ipa": "tɕʰulɡuk̚",
+   "gl": {
+    "vi": "khởi hành ra nước ngoài",
+    "en": "departure (from a country)",
+    "es": "salida del país",
+    "pt": "partida (do país)",
+    "fr": "départ (du pays)",
+    "de": "Ausreise",
+    "id": "keberangkatan (dari negara)",
+    "th": "การออกจากประเทศ",
+    "zh": "出国",
+    "ja": "出国",
+    "ko": "출국",
+    "hi": "देश से प्रस्थान",
+    "ar": "الخروج من البلاد",
+    "ru": "выезд из страны",
+    "tr": "ülkeden çıkış"
+   },
+   "ex": {
+    "ko": "저는 내일 출국해요.",
+    "en": "I will depart tomorrow."
+   },
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 4857
+  },
+  {
+   "word": "개다",
+   "pos": "v",
+   "pron": "개다",
+   "romaja": "gaeda",
+   "topik": 2,
+   "conj": "reg",
+   "ipa": "kɛda",
+   "gl": {
+    "vi": "trời quang",
+    "en": "to clear up (weather)",
+    "es": "despejarse (el tiempo)",
+    "pt": "clarear (o tempo)",
+    "fr": "se dégager (le temps)",
+    "de": "aufklaren (Wetter)",
+    "id": "cerah (cuaca)",
+    "th": "อากาศแจ่มใส",
+    "zh": "放晴",
+    "ja": "晴れる",
+    "ko": "개다",
+    "hi": "धूप निकलना",
+    "ar": "يتضح الطقس",
+    "ru": "проясниться (погода)",
+    "tr": "hava açmak"
+   },
+   "ex": {
+    "ko": "아침에 날씨가 갰어요.",
+    "en": "The weather cleared up in the morning."
+   },
+   "rank": 4867,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "exForm": "갰어요"
+  },
+  {
+   "word": "반기다",
+   "pos": "v",
+   "pron": "반기다",
+   "romaja": "bangida",
+   "topik": 3,
+   "conj": "reg",
+   "ipa": "panɡida",
+   "gl": {
+    "vi": "đón chào",
+    "en": "to welcome",
+    "es": "dar la bienvenida",
+    "pt": "receber (com alegria)",
+    "fr": "accueillir",
+    "de": "begrüßen",
+    "id": "menyambut",
+    "th": "ต้อนรับ",
+    "zh": "迎接",
+    "ja": "迎える",
+    "ko": "반기다",
+    "hi": "स्वागत करना",
+    "ar": "يستقبل",
+    "ru": "приветствовать",
+    "tr": "karşılamak"
+   },
+   "ex": {
+    "ko": "그는 손님을 반겨요.",
+    "en": "He welcomes the guests."
+   },
+   "exForm": "반겨요",
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 4884
+  },
+  {
+   "word": "홈페이지",
+   "pos": "n",
+   "pron": "홈페이지",
+   "romaja": "hompeiji",
+   "topik": 2,
+   "ipa": "hompʰeidʑi",
+   "gl": {
+    "vi": "trang chủ",
+    "en": "homepage",
+    "es": "página principal",
+    "pt": "página inicial",
+    "fr": "page d'accueil",
+    "de": "Startseite",
+    "id": "halaman utama",
+    "th": "หน้าแรก",
+    "zh": "主页",
+    "ja": "ホームページ",
+    "ko": "홈페이지",
+    "hi": "मुख्य पृष्ठ",
+    "ar": "الصفحة الرئيسية",
+    "ru": "домашняя страница",
+    "tr": "ana sayfa"
+   },
+   "ex": {
+    "ko": "홈페이지를 봐요.",
+    "en": "I look at the homepage."
+   },
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 4928
+  },
+  {
+   "word": "유능하다",
+   "pos": "adj",
+   "pron": "유능하다",
+   "romaja": "yuneunghada",
+   "topik": 3,
+   "conj": "하",
+   "ipa": "junɯŋhada",
+   "gl": {
+    "vi": "có năng lực",
+    "en": "competent",
+    "es": "competente",
+    "pt": "competente",
+    "fr": "compétent",
+    "de": "kompetent",
+    "id": "kompeten",
+    "th": "มีความสามารถ",
+    "zh": "有能",
+    "ja": "有能な",
+    "ko": "유능하다",
+    "hi": "कुशल",
+    "ar": "كفء",
+    "ru": "компетентный",
+    "tr": "yetenekli"
+   },
+   "ex": {
+    "ko": "그는 아주 유능해요.",
+    "en": "He is very competent."
+   },
+   "rank": 4903,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   },
+   "exForm": "유능해요"
+  },
+  {
+   "word": "해물",
+   "pos": "n",
+   "pron": "해물",
+   "romaja": "haemul",
+   "topik": 2,
+   "ipa": "hɛmul",
+   "gl": {
+    "vi": "hải sản",
+    "en": "seafood",
+    "es": "mariscos",
+    "pt": "frutos do mar",
+    "fr": "fruits de mer",
+    "de": "Meeresfrüchte",
+    "id": "makanan laut",
+    "th": "อาหารทะเล",
+    "zh": "海鲜",
+    "ja": "海産物",
+    "ko": "해물",
+    "hi": "समुद्री भोजन",
+    "ar": "مأكولات بحرية",
+    "ru": "морепродукты",
+    "tr": "deniz ürünleri"
+   },
+   "ex": {
+    "ko": "저는 해물을 좋아해요.",
+    "en": "I like seafood."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 5171
+  },
+  {
+   "word": "부지런하다",
+   "pos": "adj",
+   "pron": "부지런하다",
+   "romaja": "bujireonhada",
+   "topik": 4,
+   "conj": "하",
+   "ipa": "pudʑiɾʌnhada",
+   "gl": {
+    "vi": "siêng năng",
+    "en": "diligent",
+    "es": "diligente",
+    "pt": "diligente",
+    "fr": "diligent",
+    "de": "fleißig",
+    "id": "rajin",
+    "th": "ขยัน",
+    "zh": "勤勉",
+    "ja": "勤勉な",
+    "ko": "부지런하다",
+    "hi": "परिश्रमी",
+    "ar": "مجتهد",
+    "ru": "прилежный",
+    "tr": "çalışkan"
+   },
+   "ex": {
+    "ko": "그는 부지런해요.",
+    "en": "He is diligent."
+   },
+   "exForm": "부지런해요",
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 5204
+  },
+  {
+   "word": "냉면",
+   "pos": "n",
+   "pron": "냉면",
+   "romaja": "naengmyeon",
+   "topik": 2,
+   "ipa": "nɛŋmjʌn",
+   "gl": {
+    "vi": "mì lạnh",
+    "en": "cold noodles",
+    "es": "fideos fríos",
+    "pt": "macarrão frio",
+    "fr": "nouilles froides",
+    "de": "kalte Nudeln",
+    "id": "mi dingin",
+    "th": "ก๋วยเตี๋ยวเย็น",
+    "zh": "冷面",
+    "ja": "冷麺",
+    "ko": "냉면",
+    "hi": "ठंडा नूडल्स",
+    "ar": "نودلز باردة",
+    "ru": "холодная лапша",
+    "tr": "soğuk erişte"
+   },
+   "ex": {
+    "ko": "여름에 냉면을 먹어요.",
+    "en": "I eat cold noodles in summer."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 5327
+  },
+  {
+   "word": "월세",
+   "pos": "n",
+   "pron": "월세",
+   "romaja": "wolse",
+   "topik": 2,
+   "ipa": "wʌlse",
+   "gl": {
+    "vi": "tiền thuê nhà hàng tháng",
+    "en": "monthly rent",
+    "es": "alquiler mensual",
+    "pt": "aluguel mensal",
+    "fr": "loyer mensuel",
+    "de": "Monatsmiete",
+    "id": "sewa bulanan",
+    "th": "ค่าเช่ารายเดือน",
+    "zh": "月租",
+    "ja": "月額家賃",
+    "ko": "월세",
+    "hi": "मासिक किराया",
+    "ar": "الإيجار الشهري",
+    "ru": "ежемесячная аренда",
+    "tr": "aylık kira"
+   },
+   "ex": {
+    "ko": "월세가 비싸요.",
+    "en": "The monthly rent is expensive."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 5366
+  },
+  {
+   "word": "칠십",
+   "pos": "num",
+   "pron": "칠십",
+   "romaja": "chilsip",
+   "topik": 1,
+   "ipa": "tɕʰilɕip̚",
+   "gl": {
+    "en": "seventy",
+    "es": "setenta",
+    "pt": "setenta",
+    "fr": "soixante-dix",
+    "de": "siebzig",
+    "id": "tujuh puluh",
+    "th": "เจ็ดสิบ",
+    "zh": "七十",
+    "ja": "七十",
+    "ko": "칠십",
+    "hi": "सत्तर",
+    "ar": "سبعون",
+    "ru": "семьдесят",
+    "tr": "yetmiş",
+    "vi": "bảy mươi"
+   },
+   "ex": {
+    "ko": "칠십 년이 지났어요.",
+    "en": "Seventy years have passed."
+   },
+   "rank": 5406,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "까만색",
+   "pos": "n",
+   "pron": "까만색",
+   "romaja": "kkamansaek",
+   "topik": 2,
+   "ipa": "k͈amansɛk̚",
+   "gl": {
+    "en": "black color",
+    "es": "color negro",
+    "pt": "cor preta",
+    "fr": "couleur noire",
+    "de": "schwarze Farbe",
+    "id": "warna hitam",
+    "th": "สีดำ",
+    "zh": "黑色",
+    "ja": "黒色",
+    "ko": "까만색",
+    "hi": "काला रंग",
+    "ar": "اللون الأسود",
+    "ru": "чёрный цвет",
+    "tr": "siyah renk",
+    "vi": "màu đen"
+   },
+   "ex": {
+    "ko": "까만색 옷을 샀어요.",
+    "en": "I bought black clothes."
+   },
+   "rank": 5433,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "도무지",
+   "pos": "adv",
+   "pron": "도무지",
+   "romaja": "domuji",
+   "topik": 4,
+   "ipa": "tomudʑi",
+   "gl": {
+    "vi": "hoàn toàn (không)",
+    "en": "(not) at all",
+    "es": "absolutamente",
+    "pt": "absolutamente",
+    "fr": "absolument",
+    "de": "ganz und gar",
+    "id": "sama sekali",
+    "th": "(ไม่)...เลย",
+    "zh": "根本",
+    "ja": "全く",
+    "ko": "도무지",
+    "hi": "बिल्कुल",
+    "ar": "تمامًا",
+    "ru": "совсем",
+    "tr": "tamamen"
+   },
+   "ex": {
+    "ko": "도무지 모르겠어요.",
+    "en": "I have no idea at all."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   },
+   "rank": 15822
+  },
+  {
+   "word": "깨",
+   "pos": "n",
+   "pron": "깨",
+   "romaja": "kkae",
+   "topik": 1,
+   "ipa": "k͈ɛ",
+   "gl": {
+    "vi": "vừng",
+    "en": "sesame",
+    "es": "sésamo",
+    "pt": "gergelim",
+    "fr": "sésame",
+    "de": "Sesam",
+    "id": "wijen",
+    "th": "งา",
+    "zh": "芝麻",
+    "ja": "ごま",
+    "ko": "깨",
+    "hi": "तिल",
+    "ar": "سمسم",
+    "ru": "кунжут",
+    "tr": "susam"
+   },
+   "ex": {
+    "ko": "깨를 뿌렸어요.",
+    "en": "I sprinkled sesame."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 19060
+  },
+  {
+   "word": "텐트",
+   "pos": "n",
+   "pron": "텐트",
+   "romaja": "tenteu",
+   "topik": 2,
+   "ipa": "tʰentʰɯ",
+   "gl": {
+    "vi": "lều",
+    "en": "tent",
+    "es": "tienda",
+    "pt": "barraca",
+    "fr": "tente",
+    "de": "Zelt",
+    "id": "tenda",
+    "th": "เต็นท์",
+    "zh": "帐篷",
+    "ja": "テント",
+    "ko": "텐트",
+    "hi": "टेंट",
+    "ar": "خيمة",
+    "ru": "палатка",
+    "tr": "çadır"
+   },
+   "ex": {
+    "ko": "텐트를 설치했어요.",
+    "en": "I set up the tent."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 19638
+  },
+  {
+   "word": "가만두다",
+   "pos": "v",
+   "pron": "가만두다",
+   "romaja": "gamanduda",
+   "topik": 3,
+   "conj": "reg",
+   "ipa": "kamanduda",
+   "gl": {
+    "en": "to leave as is",
+    "es": "dejar como está",
+    "fr": "laisser tel quel",
+    "de": "so lassen",
+    "pt": "deixar como está",
+    "vi": "để nguyên",
+    "id": "biarkan begitu",
+    "th": "ปล่อยให้เป็นเช่นนั้น",
+    "zh": "保持原样",
+    "ja": "そのままにする",
+    "ko": "가만두다",
+    "hi": "जैसा है वैसा छोड़ना",
+    "ar": "يترك كما هو",
+    "ru": "оставить как есть",
+    "tr": "olduğu gibi bırakmak"
+   },
+   "ex": {
+    "ko": "아기를 가만두세요.",
+    "en": "Please leave the baby alone."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 23280,
+   "exForm": "가만두세요"
+  },
+  {
+   "word": "공습",
+   "pos": "n",
+   "pron": "공습",
+   "romaja": "gongseup",
+   "topik": 4,
+   "hanja": "空襲",
+   "ipa": "koŋsɯp̚",
+   "gl": {
+    "vi": "đợt không kích",
+    "en": "air raid",
+    "es": "ataque aéreo",
+    "pt": "ataque aéreo",
+    "fr": "raid aérien",
+    "de": "Luftangriff",
+    "id": "serangan udara",
+    "th": "การโจมตีทางอากาศ",
+    "zh": "空袭",
+    "ja": "空襲",
+    "ko": "공습",
+    "hi": "वायु हमला",
+    "ar": "غارة جوية",
+    "ru": "воздушный налет",
+    "tr": "hava saldırısı"
+   },
+   "ex": {
+    "ko": "공습이 시작됐어요.",
+    "en": "The air raid has started."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 27076
+  },
+  {
+   "word": "패턴",
+   "pos": "n",
+   "pron": "패턴",
+   "romaja": "paeteon",
+   "topik": 2,
+   "ipa": "pʰɛtʰʌn",
+   "gl": {
+    "vi": "mẫu, kiểu",
+    "en": "pattern",
+    "es": "patrón",
+    "pt": "padrão",
+    "fr": "modèle",
+    "de": "Muster",
+    "id": "pola",
+    "th": "รูปแบบ",
+    "zh": "模式",
+    "ja": "パターン",
+    "ko": "패턴",
+    "hi": "पैटर्न",
+    "ar": "نمط",
+    "ru": "шаблон",
+    "tr": "desen"
+   },
+   "ex": {
+    "ko": "이 문장은 같은 패턴을 사용했어요.",
+    "en": "This sentence uses the same pattern."
+   },
+   "rank": 27862,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  }
+ ]
+}

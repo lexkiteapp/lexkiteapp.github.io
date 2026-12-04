@@ -34,6 +34,18 @@ export const EXCEPT = {
   '멈추다:past': 'rút ㅜ+ㅓ → ㅝ (chuẩn)',
   '멈추다:plainPast': 'rút ㅜ+ㅓ → ㅝ (chuẩn)',
   '멈추다:pastFormal': 'rút ㅜ+ㅓ → ㅝ (chuẩn)',
+  '꿈꾸다:past': 'rút ㅜ+ㅓ → ㅝ (chuẩn: 꿈꿨어요)',
+  '꿈꾸다:plainPast': 'rút ㅜ+ㅓ → ㅝ (chuẩn: 꿈꿨어요)',
+  '꿈꾸다:pastFormal': 'rút ㅜ+ㅓ → ㅝ (chuẩn: 꿈꿨어요)',
+  '나누다:past': 'rút ㅜ+ㅓ → ㅝ (chuẩn: 나눴어요)',
+  '나누다:plainPast': 'rút ㅜ+ㅓ → ㅝ (chuẩn: 나눴어요)',
+  '나누다:pastFormal': 'rút ㅜ+ㅓ → ㅝ (chuẩn: 나눴어요)',
+  '미루다:past': 'rút ㅜ+ㅓ → ㅝ (chuẩn: 미뤘어요)',
+  '미루다:plainPast': 'rút ㅜ+ㅓ → ㅝ (chuẩn: 미뤘어요)',
+  '미루다:pastFormal': 'rút ㅜ+ㅓ → ㅝ (chuẩn: 미뤘어요)',
+  '서늘하다:plain': 'tính từ (표준국어대사전: 형용사), Wiktionary chia như động từ',
+  '서늘하다:neunde': 'tính từ (표준국어대사전: 형용사), Wiktionary chia như động từ',
+  '서늘하다:detPres': 'tính từ (표준국어대사전: 형용사), Wiktionary chia như động từ',
 };
 const P = [['first-person', 'singular'], ['second-person', 'singular'], ['third-person', 'singular'], ['first-person', 'plural'], ['third-person', 'plural']];
 const ROWS = { pres: ['indicative', 'present'], pret: ['indicative', 'preterite'], impf: ['indicative', 'imperfect'], fut: ['indicative', 'future'], cond: ['conditional'], subj: ['subjunctive', 'present'], subjImpf: ['subjunctive', 'imperfect'], subjFut: ['subjunctive', 'future'] };
