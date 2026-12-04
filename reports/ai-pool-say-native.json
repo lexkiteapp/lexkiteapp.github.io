@@ -1,6 +1,6 @@
 {
  "job": "say-native",
- "at": "2026-12-04T03:39:04.961Z",
+ "at": "2026-12-04T03:49:12.897Z",
  "used": {
   "lexai": 0,
   "gc": 0,
@@ -8,7 +8,7 @@
   "cfLeak": 0,
   "cf2Dead": [],
   "gem": 0,
-  "groq": 126
+  "groq": 57
  },
  "budget": {
   "lexai": 400,
@@ -17,12 +17,12 @@
  },
  "by": {
   "groq|openai/gpt-oss-120b": {
-   "ok": 84,
+   "ok": 38,
    "fail": 0,
    "bad": 0
   },
   "groq|qwen/qwen3.8-27b": {
-   "ok": 42,
+   "ok": 19,
    "fail": 0,
    "bad": 0
   }
@@ -35,10 +35,8 @@
   },
   "groq": {
    "size": 109,
-   "live": 108,
-   "parked": {
-    "auth": 1
-   }
+   "live": 109,
+   "parked": {}
   }
  }
 }

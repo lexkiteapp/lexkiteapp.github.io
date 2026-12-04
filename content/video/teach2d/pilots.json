@@ -553,6 +553,118 @@
     "lang": "zh"
    },
    "lang": "zh"
+  },
+  {
+   "id": "t2o_hi_checkin",
+   "template": "react",
+   "teacher": "ama",
+   "theme": "dusk",
+   "speed": 0.95,
+   "part": 1,
+   "in": {
+    "series": "open-travel",
+    "key": "check in",
+    "lang": "hi"
+   },
+   "lang": "hi"
+  },
+  {
+   "id": "t2o_id_checkin",
+   "template": "react",
+   "teacher": "ama",
+   "theme": "dusk",
+   "speed": 0.95,
+   "part": 1,
+   "in": {
+    "series": "open-travel",
+    "key": "check in",
+    "lang": "id"
+   },
+   "lang": "id"
+  },
+  {
+   "id": "t2o_ja_checkin",
+   "template": "react",
+   "teacher": "ama",
+   "theme": "dusk",
+   "speed": 0.95,
+   "part": 1,
+   "in": {
+    "series": "open-travel",
+    "key": "check in",
+    "lang": "ja"
+   },
+   "lang": "ja"
+  },
+  {
+   "id": "t2o_ru_checkin",
+   "template": "react",
+   "teacher": "ama",
+   "theme": "dusk",
+   "speed": 0.95,
+   "part": 1,
+   "in": {
+    "series": "open-travel",
+    "key": "check in",
+    "lang": "ru"
+   },
+   "lang": "ru"
+  },
+  {
+   "id": "t2o_de_fullybooked",
+   "template": "react",
+   "teacher": "carlos",
+   "theme": "dusk",
+   "speed": 0.95,
+   "part": 1,
+   "in": {
+    "series": "open-stay",
+    "key": "fully booked",
+    "lang": "de"
+   },
+   "lang": "de"
+  },
+  {
+   "id": "t2o_hi_fullybooked",
+   "template": "react",
+   "teacher": "carlos",
+   "theme": "dusk",
+   "speed": 0.95,
+   "part": 1,
+   "in": {
+    "series": "open-stay",
+    "key": "fully booked",
+    "lang": "hi"
+   },
+   "lang": "hi"
+  },
+  {
+   "id": "t2o_ja_fullybooked",
+   "template": "react",
+   "teacher": "carlos",
+   "theme": "dusk",
+   "speed": 0.95,
+   "part": 1,
+   "in": {
+    "series": "open-stay",
+    "key": "fully booked",
+    "lang": "ja"
+   },
+   "lang": "ja"
+  },
+  {
+   "id": "t2o_ru_fullybooked",
+   "template": "react",
+   "teacher": "carlos",
+   "theme": "dusk",
+   "speed": 0.95,
+   "part": 1,
+   "in": {
+    "series": "open-stay",
+    "key": "fully booked",
+    "lang": "ru"
+   },
+   "lang": "ru"
   }
  ]
 }

@@ -1,0 +1,152 @@
+{
+ "id": "t2o_ja_fullybooked",
+ "template": "react",
+ "series": "Say it like a native",
+ "part": 1,
+ "theme": "dusk",
+ "teacher": "carlos",
+ "voice": "am_fenrir",
+ "speed": 0.95,
+ "area": "phrases",
+ "lines": [
+  {
+   "id": "h",
+   "text": "No room at the hotel tonight?",
+   "pause": 1.2,
+   "pose": true
+  },
+  {
+   "id": "p",
+   "text": "Sorry, we're fully booked.",
+   "pause": 2.2
+  },
+  {
+   "id": "m",
+   "text": "We have no rooms left tonight.",
+   "pause": 0.42
+  },
+  {
+   "id": "q",
+   "text": "Quick quiz! The hotel has no rooms. It's…",
+   "pause": 2.6,
+   "quiz": true
+  },
+  {
+   "id": "a",
+   "text": "It's fully booked.",
+   "pause": 0.42
+  },
+  {
+   "id": "c",
+   "text": "Save this. Free on lexkite.com.",
+   "pause": 0.42
+  }
+ ],
+ "pose": {
+  "clip": "surprise",
+  "after": "h"
+ },
+ "data": {
+  "short": true,
+  "key": "fully booked",
+  "say": "Sorry, we're fully booked.",
+  "ipa": "/ˈfʊli ˈbʊkt/",
+  "define": "having no places, rooms or tables left",
+  "reg": "polite",
+  "mean": "We have no rooms left tonight.",
+  "when": "No room at the hotel tonight?",
+  "swap": {
+   "text": "We have no vacancies.",
+   "reg": "neutral"
+  },
+  "dont": null,
+  "quiz": {
+   "stem": "The hotel has no rooms. It's…",
+   "options": [
+    "fully booked.",
+    "fully booking."
+   ],
+   "answer": 0
+  },
+  "l1": "残念ながら、全ての部屋が埋まっております。",
+  "l1_hook": "今晩、泊まれる部屋はありますか？",
+  "right": "fully booked",
+  "example": {
+   "text": "Sorry, we're fully booked."
+  },
+  "native": {
+   "hook": "「fully booked」ってどういう意味？",
+   "tip": "“Sorry, we're fully booked.” = 残念ながら、全ての部屋が埋まっております。",
+   "caption": "今晩、泊まれる部屋はありますか？\n“Sorry, we're fully booked.” = 残念ながら、全ての部屋が埋まっております。\nLexkiteで日常英会話を無料で学ぼう。",
+   "comment": "答え: “Sorry, we're fully booked.” = 残念ながら、全ての部屋が埋まっております。 無料でもっと練習: {link}",
+   "hashtags": [
+    "#英語学習",
+    "#英会話",
+    "#英語勉強",
+    "#lexkite"
+   ]
+  }
+ },
+ "cta": {
+  "area": "phrases",
+  "route": "#/phrases",
+  "link": "https://lexkite.com/app/#/phrases",
+  "say": "Learn real phrases"
+ },
+ "hook": {
+  "line": "h",
+  "text": "No room at the hotel tonight?"
+ },
+ "src": {
+  "say": "open-stay",
+  "key": "fully booked",
+  "item": 0
+ },
+ "lang": "ja",
+ "est": {
+  "words": 33,
+  "seconds": 20.9,
+  "wpm": 95
+ },
+ "publish": {
+  "title": "「fully booked」ってどういう意味？",
+  "keyword": "fully booked",
+  "value": "“Sorry, we're fully booked.” = 残念ながら、全ての部屋が埋まっております。",
+  "hashtags": [
+   "#英語学習",
+   "#英会話",
+   "#英語勉強",
+   "#lexkite"
+  ],
+  "link": "https://lexkite.com/app/#/phrases",
+  "script_words": 24,
+  "platforms": {
+   "youtube": {
+    "title": "「fully booked」ってどういう意味？",
+    "description": "“Sorry, we're fully booked.” = 残念ながら、全ての部屋が埋まっております。\n\n今晩、泊まれる部屋はありますか？\n“Sorry, we're fully booked.” = 残念ながら、全ての部屋が埋まっております。\nLexkiteで日常英会話を無料で学ぼう。\n\nhttps://lexkite.com/app/#/phrases\n\n#英語学習 #英会話 #英語勉強 #lexkite",
+    "tags": [
+     "fully booked",
+     "learn english",
+     "ja"
+    ]
+   },
+   "facebook": {
+    "text": "今晩、泊まれる部屋はありますか？\n“Sorry, we're fully booked.” = 残念ながら、全ての部屋が埋まっております。\nLexkiteで日常英会話を無料で学ぼう。\n\nhttps://lexkite.com/app/#/phrases"
+   },
+   "instagram": {
+    "caption": "「fully booked」ってどういう意味？\n\n“Sorry, we're fully booked.” = 残念ながら、全ての部屋が埋まっております。\n\nlexkite.com",
+    "hashtags": [
+     "#英語学習",
+     "#英会話",
+     "#英語勉強",
+     "#lexkite"
+    ]
+   },
+   "tiktok": {
+    "caption": "「fully booked」ってどういう意味？ “Sorry, we're fully booked.” = 残念ながら、全ての部屋が埋まっております。 #英語学習 #英会話 #英語勉強"
+   }
+  },
+  "first_comment": "答え: “Sorry, we're fully booked.” = 残念ながら、全ての部屋が埋まっております。 無料でもっと練習: {link}",
+  "lang": "ja"
+ }
+}
