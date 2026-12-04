@@ -43,8 +43,10 @@ export async function auditDb(db, clipsArr, now = Date.now(), days = 14, back = 
   for (const c of await all("SELECT channel_id, title FROM yt_channel WHERE status = 'ok'")) chans.set(c.channel_id, { platform: 'youtube', title: c.title, cfg: cfg.get(c.channel_id) || {} });
   const lo = now - back * 864e5, hi = now + (days + 1) * 864e5, iso = new Date(lo).toISOString(), isoHi = new Date(hi).toISOString(), posts = [];
   for (const r of await all("SELECT clip, channel_id, slot_ms FROM dist_social WHERE slot_ms BETWEEN ? AND ? AND state NOT IN ('failed', 'cancelled', 'skipped')", lo, hi)) posts.push({ clip: r.clip, channel_id: r.channel_id, ms: r.slot_ms });
-  for (const r of await all('SELECT clip, channel_id, slot_ms FROM yt_plan WHERE slot_ms BETWEEN ? AND ?', lo, hi)) posts.push({ clip: r.clip, channel_id: r.channel_id, ms: r.slot_ms });
-  for (const r of await all("SELECT clip, channel_id, publish_at FROM yt_queue WHERE channel_id IS NOT NULL AND status IN ('queued', 'uploading', 'done') AND publish_at BETWEEN ? AND ?", iso, isoHi)) { const ms = Date.parse(r.publish_at); if (ms) posts.push({ clip: r.clip, channel_id: r.channel_id, ms }); }
+  // yt_plan + yt_queue cùng kênh của CÙNG clip là MỘT bài (plan_run xếp slot cho chính hàng tải; cả hai bảng khóa theo clip) → đếm một lần, giờ của hàng tải thắng; khác kênh vẫn đếm đủ
+  const queued = new Set();
+  for (const r of await all("SELECT clip, channel_id, publish_at FROM yt_queue WHERE channel_id IS NOT NULL AND status IN ('queued', 'uploading', 'done') AND publish_at BETWEEN ? AND ?", iso, isoHi)) { const ms = Date.parse(r.publish_at); if (ms) { queued.add(r.clip + '|' + r.channel_id); posts.push({ clip: r.clip, channel_id: r.channel_id, ms }); } }
+  for (const r of await all('SELECT clip, channel_id, slot_ms FROM yt_plan WHERE slot_ms BETWEEN ? AND ?', lo, hi)) if (!queued.has(r.clip + '|' + r.channel_id)) posts.push({ clip: r.clip, channel_id: r.channel_id, ms: r.slot_ms });
   return auditPosts({ posts, chans, clips: new Map((clipsArr || []).map(i => [i.id, i])), now, days, back });
 }
 
