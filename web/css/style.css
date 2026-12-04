@@ -2,7 +2,6 @@
 :root {
   /* @tokens brand/tokens.json */ --bg: #FBF7F1; --surface: #FFFFFF; --chip: #F8F4EC; --surface-2: #F5EFE6; --surface-3: #ECE4D7; --text: #162124; --heading: #0F3D3E; --muted: #45555A; --line: #ECE5D9; --line-2: #DED4C4; --faint: #74817F; --ledge: #E6DCCB; --teal-1: #1F7A75; --teal-2: #2BA39A; --done: #1F7A75; --done-ink: #17595A; --on-done: #ffffff; --cta-1: #FFB054; --cta-2: #F2553B; --cta-ink: #1A0E0B; --cta-lip: #B53A22; --sun: #A26E00; --primary: #CC3F1C; --primary-2: #FF7A4D; --primary-ink: #FFFFFF; --primary-soft: #FFEBE4; --accent: #0D6964; --accent-soft: #DDF1EE; --gold: #F5A524; --gold-soft: #FFF3DA; --again: #D1343A; --hard: #F59E0B; --good: #15803D; --easy: #2563EB; --good-soft: #E3F4E8; --again-soft: #FCE9E7; --primary-text: #B03718; --accent-text: #0D6964; --good-text: #166534; --again-text: #B42318; --gold-text: #92400E; --shadow-sm: 0 1px 2px rgba(15, 61, 62, .06); --shadow: 0 1px 2px rgba(15, 61, 62, .05), 0 8px 24px rgba(15, 61, 62, .07); --shadow-lg: 0 20px 56px rgba(15, 61, 62, .16);
   --brand-ink: #0F3D3E;
-  --on-color: #fff; --wa-bad: #e11d48; --wa-ok: #16a34a; --wa-ok-bg: rgba(22, 163, 74, .08); /* nhãn gợi ý trợ lý viết (.wa-*) – cùng màu cả 2 giao diện */
   --radius: var(--r-lg);
   --radius-sm: var(--r-sm);
   --font: "Be Vietnam Pro", "Be Vietnam Pro Fallback", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
