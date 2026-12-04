@@ -9,7 +9,7 @@
   // sửa ngữ pháp / nhầm cặp âm là luật riêng của tiếng Anh nên bỏ qua; độ trôi chảy dùng bảng đệm/liên từ của ngôn ngữ đó.
   const fold = s => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
   const foldT = (s, tl) => (TLX[tl] && TLX[tl].fold ? TLX[tl].fold(s) : fold(s)), foldRe = (s, tl) => (TLX[tl] && TLX[tl].foldRe ? TLX[tl].foldRe(s) : fold(s)); // tl chưa khai fold → như cũ từng byte
-  const TLX = { es: { fill: /\b(e+h+|e+m+|m{2,}|o sea)\b/g, link: /\b(porque|pero|entonces|aunque|ademas|tambien|por ejemplo|cuando|mientras|sin embargo|por eso|ya que|asi que|ademas)\b/ }, fr: { fill: /\b(e+u+h+|heu+|m{2,}|bah|ben)\b/g, link: /\b(parce que|puisque|car|mais|donc|alors|pourtant|cependant|quand|lorsque|pendant que|par exemple|aussi|ensuite|ainsi|d'abord|en effet|d'ailleurs|par contre|c'est pourquoi|bien que|meme si)\b/ } };
+  const TLX = { pt: { fill: /\b(a+h+|e+h+|h?u+m{2,}|m{2,}|tipo assim)\b/g, link: /\b(porque|pois|mas|entao|embora|alem disso|tambem|por exemplo|quando|enquanto|no entanto|por isso|ja que)\b/ }, es: { fill: /\b(e+h+|e+m+|m{2,}|o sea)\b/g, link: /\b(porque|pero|entonces|aunque|ademas|tambien|por ejemplo|cuando|mientras|sin embargo|por eso|ya que|asi que|ademas)\b/ }, fr: { fill: /\b(e+u+h+|heu+|m{2,}|bah|ben)\b/g, link: /\b(parce que|puisque|car|mais|donc|alors|pourtant|cependant|quand|lorsque|pendant que|par exemple|aussi|ensuite|ainsi|d'abord|en effet|d'ailleurs|par contre|c'est pourquoi|bien que|meme si)\b/ } };
 
   // ---------- Đồ thị ----------
   function prep(c) {
