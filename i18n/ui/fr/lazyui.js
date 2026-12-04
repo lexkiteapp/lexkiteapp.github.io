@@ -979,5 +979,7 @@
 "Ước tính tự động dựa trên mật độ từ học thuật, collocation, từ nối, độ đa dạng và lặp từ – chỉ để tham khảo, không thay thế giám khảo.":"Estimation automatique basée sur la densité des mots académiques, les collocations, les mots de liaison, la variété lexicale et la répétition – à titre de référence uniquement et ne remplace pas un examinateur.",
 "Ủng hộ":"Pour",
 "“Quên” = không nhớ ra → thẻ quay lại bước học (1 phút), độ ổn định giảm. “Khó” = nhớ ra nhưng vất vả → khoảng ôn tăng ít. Hãy trả lời trung thực – FSRS dựa vào đó để tính lịch tối ưu cho riêng bạn.":"« Encore » = impossible de le rappeler → la carte repasse à l'étape d'apprentissage (1 min) et sa stabilité chute. « Difficile » = vous l'avez rappelé avec effort → l'intervalle ne s'allonge qu'un peu. Répondez honnêtement : le FSRS utilise cela pour établir le meilleur horaire pour vous.",
+"Mới lưu gần đây":"Enregistrés récemment",
+"Cần luyện thêm":"À travailler",
 });
 })(typeof self !== 'undefined' ? self : this);

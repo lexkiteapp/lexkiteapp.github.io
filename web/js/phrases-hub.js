@@ -21,7 +21,7 @@
       return { coral: !!(ctx && ctx.title), badge: ctx && ctx.title ? ctx.title : t('Cụm từ'), when: rel(c.added), word: c.word, mean: App.meanOf(c), pre: ex.pre, hit: ex.mid || c.word, post: ex.post,
         note: c.note || t('Cụm từ'), essays: u ? t('Dùng trong {n} bài mẫu', { n: u }) : t('Xem bài mẫu band 8'), dots: App.masteryDots(c.srs), listen: t('Phát âm') + ' ' + c.word };
     });
-    const SORTS = [['new', t('Mới nhất')], ['used', t('Dùng nhiều trong bài mẫu')], ['need', t('Cần luyện thêm')]];
+    const SORTS = [['new', t('Mới lưu gần đây')], ['used', t('Dùng nhiều trong bài mẫu')], ['need', t('Cần luyện thêm')]];
     const empty = all.length ? '' : `<div class="empty" style="margin-top:1rem"><div class="em">🧩</div>${t('Chưa có cụm từ nào. Bôi đen một cụm trong bài đọc, bài mẫu hay ví dụ từ điển rồi bấm “🧩 Lưu cụm này”, hoặc thêm thủ công.')}</div>`;
     const extra = `<a class="card hover hub-card" href="#/models" style="margin-top:1rem"><span class="hub-ic" aria-hidden="true">${UI.icon('file-text')}</span><span class="hub-tx"><b>${t('Bài mẫu band 8 có đánh dấu cụm từ')}</b><small>${t('Đọc bài mẫu, bấm vào cụm hay để lưu vào sổ này')}</small></span><span class="hub-meta">${models.length ? t('{n} bài', { n: models.length }) : ''} ›</span></a>`
       + `<details class="card" id="pbook" style="margin-top:1rem"><summary><b>🗣️ ${t('Sổ mẫu câu theo chức năng')}</b><div class="muted small">${t('Biết nói gì khi gọi điện, nhờ giúp, xin lỗi… – 3 mức trang trọng, câu đáp, hội thoại mẫu.')}</div></summary><div id="pbHost" style="margin-top:.8rem"></div></details>`;

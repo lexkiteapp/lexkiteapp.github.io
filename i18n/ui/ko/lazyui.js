@@ -979,5 +979,7 @@
 "Ước tính tự động dựa trên mật độ từ học thuật, collocation, từ nối, độ đa dạng và lặp từ – chỉ để tham khảo, không thay thế giám khảo.":"학문적 단어 밀도, 연어, 연결 단어, 어휘 다양성 및 반복을 기반으로 한 자동 추정 – 참고용일 뿐 시험관을 대신할 수는 없습니다.",
 "Ủng hộ":"찬성",
 "“Quên” = không nhớ ra → thẻ quay lại bước học (1 phút), độ ổn định giảm. “Khó” = nhớ ra nhưng vất vả → khoảng ôn tăng ít. Hãy trả lời trung thực – FSRS dựa vào đó để tính lịch tối ưu cho riêng bạn.":"“다시” = 기억할 수 없음 → 카드가 학습 단계(1분)로 돌아가고 안정성이 떨어집니다. “어려움” = 노력해서 기억해낸 것 → 간격이 약간만 늘어납니다. 솔직하게 답변하세요. FSRS는 이를 활용하여 귀하에게 가장 적합한 일정을 계획합니다.",
+"Mới lưu gần đây":"최근 저장순",
+"Cần luyện thêm":"연습 필요",
 });
 })(typeof self !== 'undefined' ? self : this);
