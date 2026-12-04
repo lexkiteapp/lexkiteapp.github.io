@@ -5,6 +5,43 @@
 
 Một nguồn duy nhất cho mục tiêu này. SEO chi tiết: docs/SEO-GROWTH-PLAN.md. Video: docs/VIDEO.md. File này chỉ giữ **con số, kênh, người phụ trách, mốc tuần**. Điều phối đọc file này mỗi nhịp.
 
+## 0. Kế hoạch 30 ngày (03/12/2026 → 02/01/2027)
+
+Chủ muốn 1 triệu lượt người dùng sau 1 tháng. **Nói thẳng: với $0 và số đo hiện tại thì gần như không thể.** Đích này vẫn giữ ở §1 (90 ngày); 30 ngày này đo bằng kịch bản dưới, không hứa.
+
+**Số đo thật (03/12):**
+
+| Chỉ số | Giá trị | Nguồn |
+|---|---|---|
+| Tài khoản | ~270 | điều phối |
+| Google 28 ngày | 82 bấm / 225 hiển thị; index ~0,9 % mẫu | `reports/seo/gsc-2026-11-30.md`, seo-gsc 30/11 |
+| YouTube | 289 video, 14.954 view, 5.648/7 ngày | social-metrics 03/12 |
+| Máy mới vào app từ link kênh | 0–9/ngày, **0 người xong bài đầu** | issue #1462 (23/11→02/12) |
+| Trang `/go` | 0 lượt xem 10 ngày (không link bài nào trỏ tới) | #1462 |
+| Social | 30/34 kênh đủ lịch 30 ngày; TikTok + IG 0 bài/24 h; còn bài trùng YouTube | social-coverage 03/12 |
+
+**Kịch bản người mới thật cộng dồn 30 ngày** (ước lượng, chỉnh sau tuần 1; xác suất là phán đoán):
+
+| Kịch bản | Điều kiện | Cộng dồn |
+|---|---|---|
+| Nền (dễ xảy ra nhất) | sửa xong lịch, chưa clip nào lan | 3k–10k |
+| Tốt | 2–5 clip ≥ 200k view, Product Hunt + thư mục đăng đủ | 15k–50k |
+| Đột phá (hiếm) | nhiều clip triệu view hoặc báo/cộng đồng lớn nhắc | 100k–300k |
+| 1M | không có đường $0 đáng tin | gần 0 |
+
+Ở tỉ lệ bấm link 0,3 % (§1), riêng 1M từ video cần ~330 triệu view/tháng; hiện ~25k/tháng.
+
+| Tuần | Việc | Cổng đo (thứ Hai) |
+|---|---|---|
+| 1 (03–09/12) | Gộp #2932 (TikTok/IG, reup, giờ cao điểm) và #2949 (lastmod); link social → `/go/<lang>/`; chủ làm danh sách dưới | mọi nền tảng có bài/24 h; `go_view` > 0; có số bài đầu |
+| 2 (10–16/12) | Thêm clip vi native; 3 kênh tốt nhất thử 2–3 clip/ngày (chỉ clip khác nhau, đạt QC); Product Hunt | view 7 ngày ≥ 2× (≥ 11k); go_start/go_view ≥ 40 % |
+| 3 (17–23/12) | Nhân loạt thuộc 20 % đầu, sửa hook 30 % cuối; thẻ chia sẻ ở màn xong bài (đo `share`) | view 7 ngày ≥ 30k; bài đầu/máy mới ≥ 20 % |
+| 4 (24/12–02/01) | Dồn sức vào kênh có UTM tốt nhất; ASO theo số store | đối chiếu bảng kịch bản, ghi §7 |
+
+**Việc chỉ chủ làm được** (chữ soạn sẵn): TikTok refresh token (Content Posting API) · nối lại YouTube có scope `yt-analytics.readonly` (đang mù tỉ lệ xem hết) · Product Hunt + AlternativeTo (`docs/PR-PLATFORMS.md` §4) · Zenodo/Kaggle/giáo viên (`docs/BACKLINKS.md` §4) · Search Console (`docs/SEO-GROWTH-PLAN.md` §5) · số cài App Store Connect/Play/CWS mỗi thứ Hai.
+
+**Cấm:** view/tài khoản giả, mua link, spam, trang doorway, nội dung hàng loạt mỏng, trái chính sách nền tảng.
+
 ## 1. Định nghĩa và phép tính
 
 - **1 người dùng** = 1 người thật (loại bot nhà mình: `bot` rỗng) có ≥1 phiên ≥10 s trên web/app/add-on. Đếm luỹ kế, không trùng thiết bị (`uid` hoặc `lk_id`).
@@ -103,3 +140,4 @@ Người dùng ở lại thì 1M mới có nghĩa, và mới tạo vòng mời b
 | Tuần | Luỹ kế thật | Mục tiêu | Người mới/ngày | Kênh tốt nhất | Quyết định |
 |---|---|---|---|---|---|
 | 0 (23/11) | đo trong tuần 1 | 0 | ~vài trăm | – | Lập kế hoạch, giao việc |
+| 1 (03/12) | ~270 tài khoản | T1 23/12: 60k (lệch xa) | máy mới từ link kênh ≤ 9 | YouTube (5,6k view/7 ngày) | Theo kịch bản §0; sửa lịch đăng + trang đáp trước |
