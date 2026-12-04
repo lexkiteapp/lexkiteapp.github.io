@@ -2,6 +2,7 @@
 // Mỗi kind: mục hợp lệ → nhận · phạm luật → loại · điểm thấp → hàng duyệt · soát mẫu sai → loại cả lô · apply() ghi vào THƯ MỤC TẠM · pick() chia shard không trùng.
 // Không đụng tệp dữ liệu thật (apply nhận { root } trỏ tới thư mục tạm).
 import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { runBatch, pick, MAX_TRIES } from '../factory/lib.mjs';
 import { KINDS as COMM } from '../factory/comm.mjs';
 import { KINDS as GRAM } from '../factory/grammar.mjs';
@@ -148,7 +149,7 @@ const mk = { ...MQ, seeds: () => [mseed] };
 
 // ---------- đường dẫn `git add` / push-main của bước gom phải tồn tại (01–03/12: 'android' không có → exit 128, mất cả lô đêm) ----------
 {
-  const root = new URL('../../', import.meta.url).pathname.replace(/%20/g, ' ');
+  const root = fileURLToPath(new URL('../../', import.meta.url));
   const src = ['scripts/factory/open-pr.sh', '.github/workflows/content-factory.yml'].map(f => fs.readFileSync(root + f, 'utf8')).join('\n');
   const L = [...src.matchAll(/(?:git add -A|push-main\.sh "[^"]*") ([a-z0-9 /_-]+)/g)].flatMap(x => x[1].trim().split(/ +/));
   t(L.length >= 8, 'gom lô: không đọc được danh sách git add');
