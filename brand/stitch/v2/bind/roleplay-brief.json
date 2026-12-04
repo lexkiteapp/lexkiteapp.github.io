@@ -1,6 +1,5 @@
 {
  "_doc": "Brief hội thoại (#/roleplay/<id>, cờ ux1) – d do web/js/roleplay-hub.js dựng từ một kịch bản window.ROLEPLAY: vai AI (tên, nghề, tính cách, giọng), mục tiêu (cando + you), từ vựng chủ đề (bấm lưu flashcard), trình độ, nút Bắt đầu / Chọn tình huống khác. Thanh trên Stitch (Back + loa thử) = thanh trên chung của app; ô 'Simulated Voice', '3 milestones', 'Standard mode', dòng nhịp nói + ghi chú không-hẹn-giờ (không có trong app) bỏ; thanh dưới nối tiếp trang (không dính đáy, tránh đè thanh tab).",
- "styles": true,
  "remove": [
   ":scope > main > div:nth-child(2) > section:nth-child(2) > div:nth-child(1) > span:nth-child(2)",
   ":scope > main > div:nth-child(2) > section:nth-child(2) > div:nth-child(3)",
@@ -133,5 +132,9 @@
     }
    }
   }
- ]
+ ],
+ "recolor": {
+  "tactile-btn-coral": "tactile-btn-coral bg-[#C8432B] shadow-[0_4px_0_#8F2A17]"
+ },
+ "_contrast": "AA (4/12): CTA chữ trắng có nền san hô #C8432B (class <style> của mẫu không vào app → trước đây không có nền)."
 }
