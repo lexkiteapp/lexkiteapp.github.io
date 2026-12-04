@@ -1,0 +1,152 @@
+{
+ "id": "t2o_pt_fullybooked",
+ "template": "react",
+ "series": "Say it like a native",
+ "part": 1,
+ "theme": "dusk",
+ "teacher": "carlos",
+ "voice": "am_fenrir",
+ "speed": 0.95,
+ "area": "phrases",
+ "lines": [
+  {
+   "id": "h",
+   "text": "No room at the hotel tonight?",
+   "pause": 1.2,
+   "pose": true
+  },
+  {
+   "id": "p",
+   "text": "Sorry, we're fully booked.",
+   "pause": 2.2
+  },
+  {
+   "id": "m",
+   "text": "We have no rooms left tonight.",
+   "pause": 0.42
+  },
+  {
+   "id": "q",
+   "text": "Quick quiz! The hotel has no rooms. It's…",
+   "pause": 2.6,
+   "quiz": true
+  },
+  {
+   "id": "a",
+   "text": "It's fully booked.",
+   "pause": 0.42
+  },
+  {
+   "id": "c",
+   "text": "Save this. Free on lexkite.com.",
+   "pause": 0.42
+  }
+ ],
+ "pose": {
+  "clip": "surprise",
+  "after": "h"
+ },
+ "data": {
+  "short": true,
+  "key": "fully booked",
+  "say": "Sorry, we're fully booked.",
+  "ipa": "/ˈfʊli ˈbʊkt/",
+  "define": "having no places, rooms or tables left",
+  "reg": "polite",
+  "mean": "We have no rooms left tonight.",
+  "when": "No room at the hotel tonight?",
+  "swap": {
+   "text": "We have no vacancies.",
+   "reg": "neutral"
+  },
+  "dont": null,
+  "quiz": {
+   "stem": "The hotel has no rooms. It's…",
+   "options": [
+    "fully booked.",
+    "fully booking."
+   ],
+   "answer": 0
+  },
+  "l1": "Desculpe, estamos lotados.",
+  "l1_hook": "Não há quartos no hotel esta noite?",
+  "right": "fully booked",
+  "example": {
+   "text": "Sorry, we're fully booked."
+  },
+  "native": {
+   "hook": "O que significa “fully booked”?",
+   "tip": "“Sorry, we're fully booked.” = Desculpe, estamos lotados.",
+   "caption": "Não há quartos no hotel esta noite?\n“Sorry, we're fully booked.” = Desculpe, estamos lotados.\nAprenda inglês do dia a dia de graça com o Lexkite.",
+   "comment": "Resposta: “Sorry, we're fully booked.” = Desculpe, estamos lotados. Pratique mais de graça: {link}",
+   "hashtags": [
+    "#aprenderingles",
+    "#inglesfacil",
+    "#inglesonline",
+    "#lexkite"
+   ]
+  }
+ },
+ "cta": {
+  "area": "phrases",
+  "route": "#/phrases",
+  "link": "https://lexkite.com/app/#/phrases",
+  "say": "Learn real phrases"
+ },
+ "hook": {
+  "line": "h",
+  "text": "No room at the hotel tonight?"
+ },
+ "src": {
+  "say": "open-stay",
+  "key": "fully booked",
+  "item": 0
+ },
+ "lang": "pt",
+ "est": {
+  "words": 33,
+  "seconds": 20.9,
+  "wpm": 95
+ },
+ "publish": {
+  "title": "O que significa “fully booked”?",
+  "keyword": "fully booked",
+  "value": "“Sorry, we're fully booked.” = Desculpe, estamos lotados.",
+  "hashtags": [
+   "#aprenderingles",
+   "#inglesfacil",
+   "#inglesonline",
+   "#lexkite"
+  ],
+  "link": "https://lexkite.com/app/#/phrases",
+  "script_words": 24,
+  "platforms": {
+   "youtube": {
+    "title": "O que significa “fully booked”?",
+    "description": "“Sorry, we're fully booked.” = Desculpe, estamos lotados.\n\nNão há quartos no hotel esta noite?\n“Sorry, we're fully booked.” = Desculpe, estamos lotados.\nAprenda inglês do dia a dia de graça com o Lexkite.\n\nhttps://lexkite.com/app/#/phrases\n\n#aprenderingles #inglesfacil #inglesonline #lexkite",
+    "tags": [
+     "fully booked",
+     "learn english",
+     "pt"
+    ]
+   },
+   "facebook": {
+    "text": "Não há quartos no hotel esta noite?\n“Sorry, we're fully booked.” = Desculpe, estamos lotados.\nAprenda inglês do dia a dia de graça com o Lexkite.\n\nhttps://lexkite.com/app/#/phrases"
+   },
+   "instagram": {
+    "caption": "O que significa “fully booked”?\n\n“Sorry, we're fully booked.” = Desculpe, estamos lotados.\n\nlexkite.com",
+    "hashtags": [
+     "#aprenderingles",
+     "#inglesfacil",
+     "#inglesonline",
+     "#lexkite"
+    ]
+   },
+   "tiktok": {
+    "caption": "O que significa “fully booked”? “Sorry, we're fully booked.” = Desculpe, estamos lotados. #aprenderingles #inglesfacil #inglesonline"
+   }
+  },
+  "first_comment": "Resposta: “Sorry, we're fully booked.” = Desculpe, estamos lotados. Pratique mais de graça: {link}",
+  "lang": "pt"
+ }
+}
