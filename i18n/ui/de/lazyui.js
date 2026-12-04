@@ -470,6 +470,7 @@
 "Mỗi từ có chỉ số <b>{ic} % còn nhớ</b> tính theo FSRS. Từ tụt dưới mục tiêu vào danh sách <b>Sắp quên</b>.":"Jedes Wort hat einen mit FSRS berechneten <b>{ic} % Erinnerungswert</b>. Wörter, die unter Ihrem Zielwert liegen, werden in die Liste <b>Fading</b> aufgenommen.",
 "Mỗi từ có chỉ số <b>🧠 % còn nhớ</b> tính theo FSRS. Từ tụt dưới mục tiêu vào danh sách <b>Sắp quên</b>.":"Jedes Wort hat einen mit FSRS berechneten <b>🧠 % Erinnerungswert</b>. Wörter, die unter Ihrem Zielwert liegen, werden in die Liste <b>Fading</b> aufgenommen.",
 "Một số từ bị lặp nhiều lần – xem gợi ý thay thế bên dưới.":"Einige Wörter werden häufig wiederholt – siehe unten die vorgeschlagenen Alternativen.",
+"Mới":"Neu",
 "Mới lưu gần đây":"Zuletzt gespeichert",
 "Mới {n} từ – cần ít nhất 150 từ.":"Nur {n} Wörter – Sie benötigen mindestens 150.",
 "Mời bạn dự tiệc tân gia":"Einen Freund zur Einweihungsparty einladen",

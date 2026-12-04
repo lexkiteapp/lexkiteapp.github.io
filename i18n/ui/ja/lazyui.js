@@ -470,6 +470,7 @@
 "Mỗi từ có chỉ số <b>{ic} % còn nhớ</b> tính theo FSRS. Từ tụt dưới mục tiêu vào danh sách <b>Sắp quên</b>.":"すべての単語には、FSRS で計算された <b>{ic} % 再現率 </b> スコアがあります。目標を下回った単語は <b>フェードアウト</b> リストに移動します。",
 "Mỗi từ có chỉ số <b>🧠 % còn nhớ</b> tính theo FSRS. Từ tụt dưới mục tiêu vào danh sách <b>Sắp quên</b>.":"すべての単語には、FSRS で計算された <b>🧠 % 再現率 </b> スコアがあります。目標を下回った単語は <b>フェードアウト</b> リストに移動します。",
 "Một số từ bị lặp nhiều lần – xem gợi ý thay thế bên dưới.":"一部の単語は何度も繰り返されます。以下の代替案を参照してください。",
+"Mới":"新規",
 "Mới lưu gần đây":"最近保存した順",
 "Mới {n} từ – cần ít nhất 150 từ.":"{n} 語のみ – 少なくとも 150 語必要です。",
 "Mời bạn dự tiệc tân gia":"友人を新居のお披露目パーティーに招待",

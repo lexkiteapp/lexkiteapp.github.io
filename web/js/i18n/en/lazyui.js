@@ -1019,4 +1019,5 @@ Khóa khung app cần ngay → để ở nhóm gốc hoặc en/xcore.js; scripts
 '{n} phần': '{n} parts',
 "Mới lưu gần đây":"Recently saved",
 "Cần luyện thêm":"Needs practice",
+"Mới":"New",
 }); })(typeof self !== 'undefined' ? self : this);

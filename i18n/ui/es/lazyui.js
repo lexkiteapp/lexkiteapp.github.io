@@ -470,6 +470,7 @@
 "Mỗi từ có chỉ số <b>{ic} % còn nhớ</b> tính theo FSRS. Từ tụt dưới mục tiêu vào danh sách <b>Sắp quên</b>.":"Cada palabra tiene una puntuación de <b>{ic} % de recuperación</b> calculada con FSRS. Las palabras que caen por debajo de tu objetivo van a la lista <b>Desvanecimiento</b>.",
 "Mỗi từ có chỉ số <b>🧠 % còn nhớ</b> tính theo FSRS. Từ tụt dưới mục tiêu vào danh sách <b>Sắp quên</b>.":"Cada palabra tiene una puntuación de <b>🧠 % de recuperación</b> calculada con FSRS. Las palabras que caen por debajo de tu objetivo van a la lista <b>Desvanecimiento</b>.",
 "Một số từ bị lặp nhiều lần – xem gợi ý thay thế bên dưới.":"Algunas palabras se repiten mucho; consulta las alternativas sugeridas a continuación.",
+"Mới":"Nuevo",
 "Mới lưu gần đây":"Guardado recientemente",
 "Mới {n} từ – cần ít nhất 150 từ.":"Solo {n} palabras; necesitas al menos 150.",
 "Mời bạn dự tiệc tân gia":"Invitar a un amigo a la fiesta de inauguración de tu casa",

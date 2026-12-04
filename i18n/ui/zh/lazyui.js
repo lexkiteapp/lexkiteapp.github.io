@@ -470,6 +470,7 @@
 "Mỗi từ có chỉ số <b>{ic} % còn nhớ</b> tính theo FSRS. Từ tụt dưới mục tiêu vào danh sách <b>Sắp quên</b>.":"每个单词都有一个使用 FSRS 计算的 <b>{ic} % 召回率</b> 分数。低于目标的单词将进入 <b>Fading</b> 列表。",
 "Mỗi từ có chỉ số <b>🧠 % còn nhớ</b> tính theo FSRS. Từ tụt dưới mục tiêu vào danh sách <b>Sắp quên</b>.":"每个单词都有一个使用 FSRS 计算的 <b>🧠 % 召回率</b> 分数。低于目标的单词将进入 <b>Fading</b> 列表。",
 "Một số từ bị lặp nhiều lần – xem gợi ý thay thế bên dưới.":"有些词被多次重复——请参阅下面建议的替代词。",
+"Mới":"新提交",
 "Mới lưu gần đây":"最近保存",
 "Mới {n} từ – cần ít nhất 150 từ.":"只有 {n} 个字 – 您至少需要 150 个。",
 "Mời bạn dự tiệc tân gia":"邀请朋友参加乔迁派对",

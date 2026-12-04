@@ -470,6 +470,7 @@
 "Mỗi từ có chỉ số <b>{ic} % còn nhớ</b> tính theo FSRS. Từ tụt dưới mục tiêu vào danh sách <b>Sắp quên</b>.":"Her kelimenin FSRS ile hesaplanan bir <b>{ic} %hatırlama</b> puanı vardır. Hedefinizin altına düşen kelimeler <b>Solan</b> listesine gider.",
 "Mỗi từ có chỉ số <b>🧠 % còn nhớ</b> tính theo FSRS. Từ tụt dưới mục tiêu vào danh sách <b>Sắp quên</b>.":"Her kelimenin FSRS ile hesaplanan bir <b>🧠 %hatırlama</b> puanı vardır. Hedefinizin altına düşen kelimeler <b>Solan</b> listesine gider.",
 "Một số từ bị lặp nhiều lần – xem gợi ý thay thế bên dưới.":"Bazı kelimeler çok fazla tekrarlanıyor; aşağıda önerilen alternatiflere bakın.",
+"Mới":"Yeni",
 "Mới lưu gần đây":"Son kaydedilenler",
 "Mới {n} từ – cần ít nhất 150 từ.":"Yalnızca {n} kelime – en az 150 kelimeye ihtiyacınız var.",
 "Mời bạn dự tiệc tân gia":"Arkadaşı ev ısınma partisine davet etme",

@@ -470,6 +470,7 @@
 "Mỗi từ có chỉ số <b>{ic} % còn nhớ</b> tính theo FSRS. Từ tụt dưới mục tiêu vào danh sách <b>Sắp quên</b>.":"모든 단어에는 FSRS로 계산된 <b>{ic} % 회상</b> 점수가 있습니다. 목표 아래로 떨어지는 단어는 <b>페이딩</b> 목록으로 이동됩니다.",
 "Mỗi từ có chỉ số <b>🧠 % còn nhớ</b> tính theo FSRS. Từ tụt dưới mục tiêu vào danh sách <b>Sắp quên</b>.":"모든 단어에는 FSRS로 계산된 <b>🧠 % 회상</b> 점수가 있습니다. 목표 아래로 떨어지는 단어는 <b>페이딩</b> 목록으로 이동됩니다.",
 "Một số từ bị lặp nhiều lần – xem gợi ý thay thế bên dưới.":"일부 단어는 많이 반복됩니다. 아래 제안된 대안을 참조하세요.",
+"Mới":"새 신고",
 "Mới lưu gần đây":"최근 저장순",
 "Mới {n} từ – cần ít nhất 150 từ.":"{n} 단어만 – 최소 150개가 필요합니다.",
 "Mời bạn dự tiệc tân gia":"친구를 집들이에 초대",

@@ -470,6 +470,7 @@
 "Mỗi từ có chỉ số <b>{ic} % còn nhớ</b> tính theo FSRS. Từ tụt dưới mục tiêu vào danh sách <b>Sắp quên</b>.":"Setiap kata memiliki skor <b>{ic} % recall</b> yang dihitung dengan FSRS. Kata-kata yang berada di bawah target Anda akan masuk ke daftar <b>Fading</b>.",
 "Mỗi từ có chỉ số <b>🧠 % còn nhớ</b> tính theo FSRS. Từ tụt dưới mục tiêu vào danh sách <b>Sắp quên</b>.":"Setiap kata memiliki skor <b>🧠 % recall</b> yang dihitung dengan FSRS. Kata-kata yang berada di bawah target Anda akan masuk ke daftar <b>Fading</b>.",
 "Một số từ bị lặp nhiều lần – xem gợi ý thay thế bên dưới.":"Beberapa kata sering diulang – lihat alternatif yang disarankan di bawah.",
+"Mới":"Baru",
 "Mới lưu gần đây":"Baru disimpan",
 "Mới {n} từ – cần ít nhất 150 từ.":"Hanya {n} kata – Anda memerlukan setidaknya 150.",
 "Mời bạn dự tiệc tân gia":"Mengundang teman ke acara syukuran rumah baru",
