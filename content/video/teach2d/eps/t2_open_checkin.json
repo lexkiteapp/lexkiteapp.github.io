@@ -22,7 +22,7 @@
   },
   {
    "id": "m",
-   "text": "I want to register for my flight.",
+   "text": "I'm here for my flight.",
    "pause": 0.42
   },
   {
@@ -53,7 +53,7 @@
   "ipa": "/ˌtʃek ˈɪn/",
   "define": "to go to a desk at an airport or hotel to say you have arrived",
   "reg": "polite",
-  "mean": "I want to register for my flight.",
+  "mean": "I'm here for my flight.",
   "when": "Your first time at the airport?",
   "swap": {
    "text": "Can I check in here?",
@@ -85,9 +85,9 @@
   "item": 0
  },
  "est": {
-  "words": 36,
-  "seconds": 20.3,
-  "wpm": 106
+  "words": 34,
+  "seconds": 19.5,
+  "wpm": 105
  },
  "publish": {
   "title": "Your first time at the airport?",
@@ -100,7 +100,7 @@
    "#englishteacher"
   ],
   "link": "https://lexkite.com/app/#/phrases",
-  "script_words": 29,
+  "script_words": 27,
   "platforms": {
    "youtube": {
     "title": "Your first time at the airport?",
