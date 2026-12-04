@@ -1,4 +1,5 @@
 // Luyện theo định dạng TOPIK I/II (korean-course.md W5): đề TỰ SOẠN ở content/exams/ko/sets/. Kiểm: node scripts/target/exam-ko.mjs --check [--all-langs]
+// Đóng gói cho UI (web/cpack/es-app/exam-ui.js, TX.ko): node scripts/target/exam-ko.mjs --write; --check cũng bắt gói cũ.
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -61,8 +62,34 @@ export function check(sets = load(), { allLangs = false } = {}) {
   return e;
 }
 
-if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url) && process.argv.includes('--check')) {
-  const e = check(load(), { allLangs: process.argv.includes('--all-langs') });
+// Gói tải lười: x-TOPIK1/2.js (câu đọc + câu viết) + x-ui-<ngôn ngữ>.js (nhãn + lời giải của ngôn ngữ đó). Phần nghe CHƯA đóng gói vì chưa có audio.
+export const OUT = 'web/packs/tl/ko/drill/';
+export function pack(sets = load()) {
+  const ui = JSON.parse(fs.readFileSync(D + 'ui.json', 'utf8')), files = {};
+  const js = (k, key, v) => `self.KOX=self.KOX||{};(KOX.${k}=KOX.${k}||{})[${JSON.stringify(key)}]=${JSON.stringify(v)};\n`;
+  for (const n of [1, 2]) {
+    const e = SETS.filter(s => s.startsWith(`topik${n}-`)).map(s => ({
+      c: sets[s].items.filter(i => i.section === 'read').map(i => [i.q, i.passage || '', i.options, i.answer, i.id]),
+      w: (sets[s].writing || []).map(w => [w.n, w.prompt, w.min, w.max, w.sample, `${s}-w${w.n}`]),
+    }));
+    files[`x-TOPIK${n}.js`] = js('x', `TOPIK${n}`, { p: e[0].w.length ? ['rd', 'wr'] : ['rd'], sp: {}, e });
+  }
+  for (const l of L15) {
+    const why = {};
+    for (const s of SETS) {
+      for (const i of sets[s].items) if (i.section === 'read') why[i.id] = i.why[l];
+      for (const w of sets[s].writing || []) why[`${s}-w${w.n}`] = w.why[l];
+    }
+    files[`x-ui-${l}.js`] = js('xl', l, { ...ui[l], why });
+  }
+  return files;
+}
+export const stale = () => Object.entries(pack()).filter(([f, s]) => !fs.existsSync(OUT + f) || fs.readFileSync(OUT + f, 'utf8') !== s).map(([f]) => `${OUT}${f} cũ – chạy: node scripts/target/exam-ko.mjs --write`);
+
+const main = process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
+if (main && process.argv.includes('--write')) { fs.mkdirSync(OUT, { recursive: true }); for (const [f, s] of Object.entries(pack())) fs.writeFileSync(OUT + f, s); }
+if (main && process.argv.includes('--check')) {
+  const e = check(load(), { allLangs: process.argv.includes('--all-langs') }); if (!e.length) e.push(...stale());
   if (e.length) { console.error(e.map(x => '✗ ' + x).join('\n')); process.exit(1); }
   console.log(`✓ exam-ko: ${SETS.length} bộ đạt`);
 }

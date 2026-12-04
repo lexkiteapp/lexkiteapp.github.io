@@ -12,14 +12,32 @@ permissions:
   issues: write
 concurrency: { group: health, cancel-in-progress: true }
 # 24/11 (#1680): MỘT job tuần tự (npm test 19' + e2e 22' + leak 4' + Drive 14'+) vượt timeout 60' → lượt 22–23/11 bị huỷ lúc hết giờ, không báo cáo gì. Tách 3 job SONG SONG (unit · e2e · drive) + job báo cáo; mọi bước và ngưỡng giữ nguyên.
+# 4/12 (#1680): npm test tuần tự + leak lại vượt timeout 45' (lượt 30/11, 2/12 bị huỷ) → npm test tách job `suite` (làn nhanh + 8 shard như npm-test.yml, đủ mọi lệnh, KHÔNG cache); không bỏ bước nào.
+# ci-policy: matrix – 9 phần của một bộ npm test, chỉ chạy theo lịch/tay
 jobs:
+  suite:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        part: ['--fast', '--shard=1/8', '--shard=2/8', '--shard=3/8', '--shard=4/8', '--shard=5/8', '--shard=6/8', '--shard=7/8', '--shard=8/8']
+    env:
+      GEN_REGEN: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci --no-audit --no-fund
+      - run: git fetch --no-tags --depth=1 origin main:refs/remotes/origin/main || true
+      - name: Kiểm thử đầy đủ (npm test)
+        run: node scripts/test/run-suite.mjs ${{ matrix.part }}
   unit:
     runs-on: ${{ vars.PW_RUNNER || 'ubuntu-24.04' }}
     timeout-minutes: 45
     env:
       GEN_REGEN: '1'   # 26/11: health chạy trên MAIN lúc bot gen-sync chưa kịp commit bản sinh → ext-sync "extension/app lệch web/"; npm ci dựng lại bản sinh từ nguồn như PR (regen-generated.mjs)
     outputs:
-      test: ${{ steps.test.outcome }}
       leak: ${{ steps.leak.outcome }}
       tsc: ${{ steps.tsc.outcome }}
       yaml: ${{ steps.yaml.outcome }}
@@ -29,10 +47,6 @@ jobs:
         with:
           node-version: 22
       - run: npm ci --no-audit --no-fund
-      - name: Kiểm thử đầy đủ (npm test)
-        id: test
-        continue-on-error: true
-        run: npm test
       - name: Lẫn tiếng – đủ 14 ngôn ngữ
         id: leak
         continue-on-error: true
@@ -99,7 +113,7 @@ jobs:
         env: { LEXKITE_DRIVE_CLI_KEY: '${{ secrets.LEXKITE_DRIVE_CLI_KEY }}' }
         run: node scripts/video/library.mjs drive-health
   report:
-    needs: [unit, e2e, drive]
+    needs: [suite, unit, e2e, drive]
     if: always()
     runs-on: ubuntu-latest
     timeout-minutes: 10
@@ -108,7 +122,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
-          R: "test=${{ needs.unit.outputs.test || 'thiếu' }} leak=${{ needs.unit.outputs.leak || 'thiếu' }} tsc=${{ needs.unit.outputs.tsc || 'thiếu' }} yaml=${{ needs.unit.outputs.yaml || 'thiếu' }} live=${{ needs.e2e.outputs.live || 'thiếu' }} e2e=${{ needs.e2e.outputs.e2e || 'thiếu' }} toeicread=${{ needs.e2e.outputs.toeicread || 'thiếu' }} drive=${{ needs.drive.outputs.drive || 'thiếu' }}"
+          R: "test=${{ needs.suite.result }} leak=${{ needs.unit.outputs.leak || 'thiếu' }} tsc=${{ needs.unit.outputs.tsc || 'thiếu' }} yaml=${{ needs.unit.outputs.yaml || 'thiếu' }} live=${{ needs.e2e.outputs.live || 'thiếu' }} e2e=${{ needs.e2e.outputs.e2e || 'thiếu' }} toeicread=${{ needs.e2e.outputs.toeicread || 'thiếu' }} drive=${{ needs.drive.outputs.drive || 'thiếu' }}"
         run: |
           RUN="${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"
           BAD=$(echo "$R" | tr ' ' '\n' | grep -v '=success' || true)
