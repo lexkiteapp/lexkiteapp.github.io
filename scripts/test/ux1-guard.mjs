@@ -8,7 +8,7 @@
 import fs from 'node:fs'; import path from 'node:path';
 import { chromium } from 'playwright';
 import { noProd } from './lib/no-prod.mjs';
-import { serve, scan } from './ux-guard-lib.mjs';
+import { serve, scan, settle } from './ux-guard-lib.mjs';
 import { pathGeom } from './lib/path-geom.mjs';
 const args = process.argv.slice(2), flags = args.filter(a => a.startsWith('--')), pos = args.filter((a, i) => !a.startsWith('--') && !(args[i - 1] || '').startsWith('--part'));
 const [ROOT = 'web', OUT = 'out/ux1-guard'] = pos, SHOTS = flags.includes('--shots');
@@ -34,6 +34,7 @@ async function run(width, scheme, lang) {
   const click = sel => page.evaluate(s => { const b = document.querySelector(s); if (b) b.click(); return !!b; }, sel);
   const check = async step => {
     seen.push(`${tag} ${step}`);
+    await settle(page);
     const res = await page.evaluate(scan, OPT).catch(e => ({ err: [e.message] }));
     let bad = false; for (const [k, v] of Object.entries(res)) if (v.length) { bad = true; (found[k] ||= []).push(`${tag} ${step}: ${v.join(' | ')}`); }
     if (bad || SHOTS) await page.screenshot({ path: path.join(OUT, `${tag}-${step.replace(/[/?=]/g, '_')}.jpg`), type: 'jpeg', quality: 60, fullPage: true });
