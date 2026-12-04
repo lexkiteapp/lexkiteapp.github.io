@@ -1,0 +1,185 @@
+{
+ "v": 1,
+ "tl": "ko",
+ "variant": "ko-KR",
+ "status": "reviewed",
+ "source": {
+  "name": "Wiktionary (ko) – 부록:자주 쓰이는 한국어 낱말 5800 (국립국어원 한국어 학습용 어휘) + FrequencyWords ko_full",
+  "url": "https://ko.wiktionary.org/w/index.php?title=%EB%B6%80%EB%A1%9D%3A%EC%9E%90%EC%A3%BC_%EC%93%B0%EC%9D%B4%EB%8A%94_%ED%95%9C%EA%B5%AD%EC%96%B4_%EB%82%B1%EB%A7%90_5800&action=raw",
+  "license": "CC BY-SA 4.0 (Wiktionary) – chỉ dùng danh sách/thứ hạng để chọn từ; ghi công trong spec"
+ },
+ "words": [
+  {
+   "word": "보호하다",
+   "pos": "v",
+   "pron": "보호하다",
+   "romaja": "bohohada",
+   "topik": 3,
+   "conj": "하",
+   "ipa": "pohohada",
+   "gl": {
+    "vi": "bảo vệ",
+    "en": "to protect",
+    "es": "proteger",
+    "pt": "proteger",
+    "fr": "protéger",
+    "de": "schützen",
+    "id": "melindungi",
+    "th": "ปกป้อง",
+    "zh": "保护",
+    "ja": "保護する",
+    "ko": "보호하다",
+    "hi": "सुरक्षित रखना",
+    "ar": "يحمي",
+    "ru": "защищать",
+    "tr": "korumak"
+   },
+   "ex": {
+    "ko": "우리는 숲을 보호해요.",
+    "en": "We protect the forest."
+   },
+   "exForm": "보호해요",
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "gemini-3.6-flash"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 1457
+  },
+  {
+   "word": "반장",
+   "pos": "n",
+   "pron": "반장",
+   "romaja": "banjang",
+   "topik": 2,
+   "hanja": "班長",
+   "ipa": "pandʑaŋ",
+   "gl": {
+    "vi": "trưởng lớp",
+    "en": "class president",
+    "es": "presidente de clase",
+    "pt": "presidente da classe",
+    "fr": "président de classe",
+    "de": "Klassenpräsident",
+    "id": "ketua kelas",
+    "th": "หัวหน้าชั้นเรียน",
+    "zh": "班长",
+    "ja": "クラス委員長",
+    "ko": "반장",
+    "hi": "क्लास अध्यक्ष",
+    "ar": "رئيس الصف",
+    "ru": "классный староста",
+    "tr": "sınıf başkanı"
+   },
+   "ex": {
+    "ko": "우리 반의 반장은 친절해요.",
+    "en": "The class president of our class is kind."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "gemini-3.6-flash"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 2016
+  },
+  {
+   "word": "반찬",
+   "pos": "n",
+   "pron": "반찬",
+   "romaja": "banchan",
+   "topik": 1,
+   "ipa": "pantɕʰan",
+   "gl": {
+    "vi": "món ăn kèm",
+    "en": "side dish",
+    "es": "guarnición",
+    "pt": "acompanhamento",
+    "fr": "accompagnement",
+    "de": "Beilage",
+    "id": "lauk pauk",
+    "th": "อาหารเคียง",
+    "zh": "配菜",
+    "ja": "おかず",
+    "ko": "반찬",
+    "hi": "साइड डिश",
+    "ar": "طبق جانبي",
+    "ru": "гарнир",
+    "tr": "yan yemek"
+   },
+   "ex": {
+    "ko": "오늘 저녁에 반찬을 만들었어요.",
+    "en": "I made side dishes for dinner today."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "scores": [
+     5,
+     5
+    ],
+    "spot": true
+   },
+   "rank": 2838
+  },
+  {
+   "word": "야단",
+   "pos": "n",
+   "pron": "야단",
+   "romaja": "yadan",
+   "topik": 2,
+   "ipa": "jadan",
+   "gl": {
+    "vi": "la mắng",
+    "en": "scolding",
+    "es": "regaño",
+    "pt": "repreensão",
+    "fr": "réprimande",
+    "de": "Zurechtweisung",
+    "id": "teguran",
+    "th": "การดุ",
+    "zh": "斥责",
+    "ja": "叱責",
+    "ko": "야단",
+    "hi": "डांट",
+    "ar": "توبيخ",
+    "ru": "выговор",
+    "tr": "azarlama"
+   },
+   "ex": {
+    "ko": "아이에게 야단을 쳤어요.",
+    "en": "I scolded the child."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 3474
+  }
+ ]
+}

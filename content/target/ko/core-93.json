@@ -1,0 +1,757 @@
+{
+ "v": 1,
+ "tl": "ko",
+ "variant": "ko-KR",
+ "status": "reviewed",
+ "source": {
+  "name": "Wiktionary (ko) – 부록:자주 쓰이는 한국어 낱말 5800 (국립국어원 한국어 학습용 어휘) + FrequencyWords ko_full",
+  "url": "https://ko.wiktionary.org/w/index.php?title=%EB%B6%80%EB%A1%9D%3A%EC%9E%90%EC%A3%BC_%EC%93%B0%EC%9D%B4%EB%8A%94_%ED%95%9C%EA%B5%AD%EC%96%B4_%EB%82%B1%EB%A7%90_5800&action=raw",
+  "license": "CC BY-SA 4.0 (Wiktionary) – chỉ dùng danh sách/thứ hạng để chọn từ; ghi công trong spec"
+ },
+ "words": [
+  {
+   "word": "둘러싸다",
+   "pos": "v",
+   "pron": "둘러싸다",
+   "romaja": "dulleossada",
+   "topik": 5,
+   "conj": "reg",
+   "ipa": "tullʌs͈ada",
+   "gl": {
+    "vi": "bao quanh",
+    "en": "to surround",
+    "es": "rodear",
+    "pt": "cercar",
+    "fr": "entourer",
+    "de": "umgeben",
+    "id": "mengelilingi",
+    "th": "ล้อมรอบ",
+    "zh": "包围",
+    "ja": "囲む",
+    "ko": "둘러싸다",
+    "hi": "घेरना",
+    "ar": "يطوق",
+    "ru": "окружать",
+    "tr": "çevrelemek"
+   },
+   "ex": {
+    "ko": "산이 마을을 둘러싸고 있어요.",
+    "en": "The mountains surround the village."
+   },
+   "exForm": "둘러싸고",
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "gemini-3.6-flash"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 1633
+  },
+  {
+   "word": "철학",
+   "pos": "n",
+   "pron": "철학",
+   "romaja": "cheolhak",
+   "topik": 5,
+   "hanja": "哲學",
+   "ipa": "tɕʰʌlhak̚",
+   "gl": {
+    "vi": "triết học",
+    "en": "philosophy",
+    "es": "filosofía",
+    "pt": "filosofia",
+    "fr": "philosophie",
+    "de": "Philosophie",
+    "id": "filosofi",
+    "th": "ปรัชญา",
+    "zh": "哲学",
+    "ja": "哲学",
+    "ko": "철학",
+    "hi": "दर्शनशास्त्र",
+    "ar": "فلسفة",
+    "ru": "философия",
+    "tr": "felsefe"
+   },
+   "ex": {
+    "ko": "철학은 인간 존재에 대해 탐구해요.",
+    "en": "Philosophy explores human existence."
+   },
+   "rank": 1405,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "소득",
+   "pos": "n",
+   "pron": "소득",
+   "romaja": "sodeuk",
+   "topik": 5,
+   "hanja": "所得",
+   "ipa": "sodɯk̚",
+   "gl": {
+    "vi": "thu nhập",
+    "en": "income",
+    "es": "ingreso",
+    "pt": "renda",
+    "fr": "revenu",
+    "de": "Einkommen",
+    "id": "pendapatan",
+    "th": "รายได้",
+    "zh": "收入",
+    "ja": "所得",
+    "ko": "소득",
+    "hi": "आय",
+    "ar": "دخل",
+    "ru": "доход",
+    "tr": "gelir"
+   },
+   "ex": {
+    "ko": "그는 높은 소득을 가지고 있어요.",
+    "en": "He has a high income."
+   },
+   "rank": 1479,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b",
+    "spot": true
+   }
+  },
+  {
+   "word": "창밖",
+   "pos": "n",
+   "pron": "창박",
+   "romaja": "changbak",
+   "topik": 2,
+   "ipa": "tɕʰaŋbak̚",
+   "gl": {
+    "ko": "창밖",
+    "en": "outside the window",
+    "es": "fuera de la ventana",
+    "pt": "fora da janela",
+    "fr": "dehors de la fenêtre",
+    "de": "außerhalb des Fensters",
+    "id": "di luar jendela",
+    "th": "นอกหน้าต่าง",
+    "zh": "窗外",
+    "ja": "窓の外",
+    "hi": "खिड़की के बाहर",
+    "ar": "خارج النافذة",
+    "ru": "за окном",
+    "tr": "pencere dışı",
+    "vi": "bên ngoài cửa sổ"
+   },
+   "ex": {
+    "ko": "창밖을 보니 눈이 많이 왔어요.",
+    "en": "Looking out the window, a lot of snow has fallen."
+   },
+   "exForm": "창밖을",
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.7-flash",
+     "qwen/qwen3.8-27b"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 2154
+  },
+  {
+   "word": "기기",
+   "pos": "n",
+   "pron": "기기",
+   "romaja": "gigi",
+   "topik": 2,
+   "hanja": "機器",
+   "ipa": "kiɡi",
+   "gl": {
+    "ko": "기기",
+    "en": "device",
+    "es": "dispositivo",
+    "pt": "aparelho",
+    "fr": "appareil",
+    "de": "Gerät",
+    "id": "perangkat",
+    "th": "อุปกรณ์",
+    "zh": "设备",
+    "ja": "機器",
+    "hi": "उपकरण",
+    "ar": "جهاز",
+    "ru": "устройство",
+    "tr": "cihaz",
+    "vi": "thiết bị"
+   },
+   "ex": {
+    "ko": "새로운 기기를 구입했어요.",
+    "en": "I bought a new device."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.7-flash",
+     "qwen/qwen3.8-27b"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 2768
+  },
+  {
+   "word": "오랜만",
+   "pos": "n",
+   "pron": "오랜만",
+   "romaja": "oraenman",
+   "topik": 2,
+   "ipa": "oɾɛnman",
+   "gl": {
+    "ko": "오랜만",
+    "en": "after a long time",
+    "es": "después de mucho tiempo",
+    "pt": "depois de muito tempo",
+    "fr": "après longtemps",
+    "de": "nach langer Zeit",
+    "id": "setelah lama",
+    "th": "หลังจากนาน",
+    "zh": "久别",
+    "ja": "久しぶり",
+    "hi": "बहुत समय बाद",
+    "ar": "بعد وقت طويل",
+    "ru": "долго не виделись",
+    "tr": "uzun zamandan sonra",
+    "vi": "sau một thời gian dài"
+   },
+   "ex": {
+    "ko": "오랜만에 뵙게 되어 기뻐요.",
+    "en": "I am glad to meet you after a long time."
+   },
+   "exForm": "오랜만에",
+   "rank": 2072,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "gemini-3.7-flash"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "전개",
+   "pos": "n",
+   "pron": "전개",
+   "romaja": "jeongae",
+   "topik": 4,
+   "hanja": "展開",
+   "ipa": "tɕʌnɡɛ",
+   "gl": {
+    "ko": "전개",
+    "en": "development",
+    "es": "desarrollo",
+    "pt": "desenvolvimento",
+    "fr": "développement",
+    "de": "Entwicklung",
+    "id": "pengembangan",
+    "th": "การพัฒนา",
+    "zh": "展开",
+    "ja": "展開",
+    "hi": "विकास",
+    "ar": "تطوير",
+    "ru": "развитие",
+    "tr": "gelişme",
+    "vi": "phát triển"
+   },
+   "ex": {
+    "ko": "프로젝트가 순조롭게 전개돼요.",
+    "en": "The project is progressing smoothly."
+   },
+   "rank": 2196,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "gemini-3.7-flash"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "결심",
+   "pos": "n",
+   "pron": "결심",
+   "romaja": "gyeolsim",
+   "topik": 3,
+   "hanja": "決心",
+   "ipa": "kjʌlɕim",
+   "gl": {
+    "vi": "quyết tâm",
+    "en": "determination",
+    "es": "determinación",
+    "pt": "determinação",
+    "fr": "détermination",
+    "de": "Entschlossenheit",
+    "id": "tekad",
+    "th": "ความมุ่งมั่น",
+    "zh": "决心",
+    "ja": "決意",
+    "ko": "결심",
+    "hi": "संकल्प",
+    "ar": "عزم",
+    "ru": "решимость",
+    "tr": "kararlılık"
+   },
+   "ex": {
+    "ko": "새해에 큰 결심을 했어요.",
+    "en": "I made a big resolution for the new year."
+   },
+   "exForm": "결심을",
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 3683
+  },
+  {
+   "word": "연구원",
+   "pos": "n",
+   "pron": "연구원",
+   "romaja": "yeonguwon",
+   "topik": 3,
+   "hanja": "研究員",
+   "ipa": "jʌnɡuwʌn",
+   "gl": {
+    "vi": "nhà nghiên cứu",
+    "en": "researcher",
+    "es": "investigador",
+    "pt": "pesquisador",
+    "fr": "chercheur",
+    "de": "Forscher",
+    "id": "peneliti",
+    "th": "นักวิจัย",
+    "zh": "研究员",
+    "ja": "研究員",
+    "ko": "연구원",
+    "hi": "शोधकर्ता",
+    "ar": "باحث",
+    "ru": "исследователь",
+    "tr": "araştırmacı"
+   },
+   "ex": {
+    "ko": "그는 연구원이에요.",
+    "en": "He is a researcher."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 3713
+  },
+  {
+   "word": "돌멩이",
+   "pos": "n",
+   "pron": "돌멩이",
+   "romaja": "dolmengi",
+   "topik": 2,
+   "ipa": "tolmeŋi",
+   "gl": {
+    "vi": "đá cuội",
+    "en": "pebble",
+    "es": "guijarro",
+    "pt": "seixo",
+    "fr": "caillou",
+    "de": "Kiesel",
+    "id": "batu kecil",
+    "th": "ก้อนหินเล็ก",
+    "zh": "小石子",
+    "ja": "小石",
+    "ko": "돌멩이",
+    "hi": "कंकड़",
+    "ar": "حصاة",
+    "ru": "галька",
+    "tr": "çakıl"
+   },
+   "ex": {
+    "ko": "돌멩이를 주워요.",
+    "en": "I pick up a pebble."
+   },
+   "exForm": "돌멩이를",
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 3851
+  },
+  {
+   "word": "소망",
+   "pos": "n",
+   "pron": "소망",
+   "romaja": "somang",
+   "topik": 3,
+   "hanja": "所望",
+   "ipa": "somaŋ",
+   "gl": {
+    "vi": "ước muốn",
+    "en": "wish",
+    "es": "deseo",
+    "pt": "desejo",
+    "fr": "souhait",
+    "de": "Wunsch",
+    "id": "harapan",
+    "th": "ความปรารถนา",
+    "zh": "愿望",
+    "ja": "願い",
+    "ko": "소망",
+    "hi": "इच्छा",
+    "ar": "أمنية",
+    "ru": "желание",
+    "tr": "dilek"
+   },
+   "ex": {
+    "ko": "소망이 이루어졌어요.",
+    "en": "My wish came true."
+   },
+   "exForm": "소망이",
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 4073
+  },
+  {
+   "word": "소지품",
+   "pos": "n",
+   "pron": "소지품",
+   "romaja": "sojipum",
+   "topik": 3,
+   "hanja": "所持品",
+   "ipa": "sodʑipʰum",
+   "gl": {
+    "vi": "đồ dùng cá nhân",
+    "en": "personal belongings",
+    "es": "pertenencias",
+    "pt": "pertences",
+    "fr": "effets personnels",
+    "de": "persönliche Gegenstände",
+    "id": "barang bawaan",
+    "th": "ของใช้ส่วนตัว",
+    "zh": "随身物品",
+    "ja": "所持品",
+    "ko": "소지품",
+    "hi": "व्यक्तिगत सामान",
+    "ar": "متعلقات شخصية",
+    "ru": "личные вещи",
+    "tr": "kişisel eşyalar"
+   },
+   "ex": {
+    "ko": "여행할 때 소지품을 챙기세요.",
+    "en": "Please pack your belongings when traveling."
+   },
+   "exForm": "소지품을",
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.6-flash",
+     "qwen/qwen3.8-27b"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     4
+    ]
+   },
+   "rank": 4355
+  },
+  {
+   "word": "친절",
+   "pos": "n",
+   "pron": "친절",
+   "romaja": "chinjeol",
+   "topik": 2,
+   "hanja": "親切",
+   "ipa": "tɕʰindʑʌl",
+   "gl": {
+    "vi": "sự tử tế",
+    "en": "kindness",
+    "es": "amabilidad",
+    "pt": "gentileza",
+    "fr": "gentillesse",
+    "de": "Freundlichkeit",
+    "id": "keramahan",
+    "th": "ความเมตตา",
+    "zh": "亲切",
+    "ja": "親切",
+    "ko": "친절",
+    "hi": "दयालुता",
+    "ar": "لطف",
+    "ru": "доброта",
+    "tr": "naziklik"
+   },
+   "ex": {
+    "ko": "친절에 감사해요.",
+    "en": "Thank you for your kindness."
+   },
+   "exForm": "친절에",
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.6-flash",
+     "qwen/qwen3.8-27b"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     4
+    ]
+   },
+   "rank": 4448
+  },
+  {
+   "word": "기도",
+   "pos": "n",
+   "pron": "기도",
+   "romaja": "gido",
+   "topik": 2,
+   "hanja": "祈禱",
+   "ipa": "kido",
+   "gl": {
+    "vi": "lời cầu nguyện",
+    "en": "prayer",
+    "es": "oración",
+    "pt": "oração",
+    "fr": "prière",
+    "de": "Gebet",
+    "id": "doa",
+    "th": "คำอธิษฐาน",
+    "zh": "祈祷",
+    "ja": "祈り",
+    "ko": "기도",
+    "hi": "प्रार्थना",
+    "ar": "صلاة",
+    "ru": "молитва",
+    "tr": "dua"
+   },
+   "ex": {
+    "ko": "아침에 기도를 해요.",
+    "en": "I pray in the morning."
+   },
+   "exForm": "기도를",
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.6-flash",
+     "qwen/qwen3.8-27b"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     4
+    ]
+   },
+   "rank": 4539
+  },
+  {
+   "word": "지폐",
+   "pos": "n",
+   "pron": "지폐",
+   "romaja": "jipye",
+   "topik": 2,
+   "hanja": "紙幣",
+   "ipa": "tɕipʰje",
+   "gl": {
+    "ko": "지폐",
+    "en": "banknote",
+    "es": "billete",
+    "pt": "cédula",
+    "fr": "billet de banque",
+    "de": "Banknote",
+    "id": "uang kertas",
+    "th": "ธนบัตร",
+    "zh": "纸币",
+    "ja": "紙幣",
+    "hi": "नोट",
+    "ar": "ورقة نقدية",
+    "ru": "банкнота",
+    "tr": "banknot",
+    "vi": "tờ tiền"
+   },
+   "ex": {
+    "ko": "새 지폐를 받았어요.",
+    "en": "I received a new banknote."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.7-flash",
+     "qwen/qwen3.8-27b"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   },
+   "rank": 4986
+  },
+  {
+   "word": "사생활",
+   "pos": "n",
+   "pron": "사생활",
+   "romaja": "sasaenghwal",
+   "topik": 2,
+   "hanja": "私生活",
+   "ipa": "sasɛŋhwal",
+   "gl": {
+    "ko": "사생활",
+    "en": "private life",
+    "es": "vida privada",
+    "pt": "vida privada",
+    "fr": "vie privée",
+    "de": "Privatleben",
+    "id": "kehidupan pribadi",
+    "th": "ชีวิตส่วนตัว",
+    "zh": "私生活",
+    "ja": "私生活",
+    "hi": "निजी जीवन",
+    "ar": "الحياة الخاصة",
+    "ru": "частная жизнь",
+    "tr": "özel hayat",
+    "vi": "cuộc sống riêng tư"
+   },
+   "ex": {
+    "ko": "그는 사생활을 보호해요.",
+    "en": "He protects his private life."
+   },
+   "rank": 5116,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.7-flash",
+     "qwen/qwen3.8-27b"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "위아래",
+   "pos": "n",
+   "pron": "위아래",
+   "romaja": "wiarae",
+   "topik": 3,
+   "ipa": "ɥiaɾɛ",
+   "gl": {
+    "ko": "위아래",
+    "en": "top and bottom",
+    "es": "arriba y abajo",
+    "pt": "cima e baixo",
+    "fr": "haut et bas",
+    "de": "oben und unten",
+    "id": "atas bawah",
+    "th": "บนและล่าง",
+    "zh": "上下",
+    "ja": "上下",
+    "hi": "ऊपर नीचे",
+    "ar": "أعلى وأسفل",
+    "ru": "вверх и вниз",
+    "tr": "yukarı aşağı",
+    "vi": "trên dưới"
+   },
+   "ex": {
+    "ko": "위아래가 뒤바뀌었어요.",
+    "en": "The top and bottom got switched."
+   },
+   "rank": 5139,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.7-flash",
+     "qwen/qwen3.8-27b"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   }
+  }
+ ]
+}

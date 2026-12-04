@@ -1,8 +1,9 @@
 # 🚀 Cổng deploy Cloudflare Pages duy nhất (docs/FREE-TIER.md §7) – trần Free 500 build/tháng, tháng 10/2026 đã 936+.
 # Mọi commit máy có [CF-Pages-Skip] (scripts/test/pages-skip.mjs chặn quên); workflow cần lên site thì GỌI workflow này
 # (`gh workflow run pages-deploy.yml -f urgent=… -f reason=…`), KHÔNG tự curl deploy hook.
-# Gom: concurrency cancel-in-progress + chờ yên `quiet` phút → chuỗi push/yêu cầu liền nhau chỉ còn 1 deploy; cron 3 giờ bù commit máy đã skip
+# Gom: chờ yên `quiet` phút + 1 lượt đang chạy + 1 lượt MỚI NHẤT chờ (KHÔNG huỷ lượt đang chạy: push dồn < 15' từng huỷ mãi, live đứng >2 giờ, 04/12); cron 3 giờ bù commit máy đã skip
 # (push bằng GITHUB_TOKEN không kích hoạt workflow khác). Quyết định: scripts/pages/deploy.mjs (chế độ = biến repo PAGES_DEPLOY: git|hook|direct).
+# ci-policy: queue – deploy không được huỷ giữa chừng (huỷ dồn dập = không bao giờ lên live)
 name: Pages deploy
 on:
   push:
@@ -15,7 +16,7 @@ on:
   workflow_dispatch:
     inputs:
       urgent: { description: 'Bỏ qua giãn cách tối thiểu (bài blog đến giờ, chế độ shed)', type: boolean, default: false }
-      quiet: { description: 'Chờ yên (phút) trước khi deploy – yêu cầu mới trong lúc chờ sẽ huỷ lượt này', type: number, default: 10 }
+      quiet: { description: 'Chờ yên (phút) trước khi deploy – yêu cầu mới xếp sau lượt này', type: number, default: 10 }
       force: { description: 'Deploy dù HEAD không đổi', type: boolean, default: false }
       reason: { description: 'Ai gọi / vì sao (ghi log)', type: string, default: 'tay' }
 permissions:
@@ -27,7 +28,7 @@ jobs:
     # gấp tách nhóm: yêu cầu thường mới đến không huỷ deploy bài blog đến giờ
     concurrency:
       group: pages-deploy-${{ inputs.urgent && 'urgent' || 'normal' }}
-      cancel-in-progress: true
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 40
     env:
@@ -36,7 +37,7 @@ jobs:
       - name: Chờ yên (debounce)
         run: |
           case "${{ github.event_name }}" in push) q=15;; schedule) q=0;; *) q="$LX_IN1";; esac
-          echo "· ${{ github.event_name }} · $LX_IN2 · chờ ${q:-0} phút (lượt mới hơn sẽ huỷ lượt này)"
+          echo "· ${{ github.event_name }} · $LX_IN2 · chờ ${q:-0} phút"
           sleep $(( ${q:-0} * 60 ))
         env:
           LX_IN1: ${{ inputs.quiet }}

@@ -1,0 +1,314 @@
+{
+ "v": 1,
+ "tl": "ko",
+ "variant": "ko-KR",
+ "status": "reviewed",
+ "source": {
+  "name": "Wiktionary (ko) – 부록:자주 쓰이는 한국어 낱말 5800 (국립국어원 한국어 학습용 어휘) + FrequencyWords ko_full",
+  "url": "https://ko.wiktionary.org/w/index.php?title=%EB%B6%80%EB%A1%9D%3A%EC%9E%90%EC%A3%BC_%EC%93%B0%EC%9D%B4%EB%8A%94_%ED%95%9C%EA%B5%AD%EC%96%B4_%EB%82%B1%EB%A7%90_5800&action=raw",
+  "license": "CC BY-SA 4.0 (Wiktionary) – chỉ dùng danh sách/thứ hạng để chọn từ; ghi công trong spec"
+ },
+ "words": [
+  {
+   "word": "흘러내리다",
+   "pos": "v",
+   "pron": "흘러내리다",
+   "romaja": "heulleonaerida",
+   "topik": 4,
+   "conj": "reg",
+   "ipa": "hɯllʌnɛɾida",
+   "gl": {
+    "vi": "chảy xuống",
+    "en": "to flow down",
+    "es": "fluir hacia abajo",
+    "pt": "escorrer",
+    "fr": "s'écouler vers le bas",
+    "de": "nach unten fließen",
+    "id": "mengalir ke bawah",
+    "th": "ไหลลง",
+    "zh": "向下流",
+    "ja": "流れ落ちる",
+    "ko": "흘러내리다",
+    "hi": "नीचे बहना",
+    "ar": "يتدفق إلى الأسفل",
+    "ru": "течь вниз",
+    "tr": "aşağı akmak"
+   },
+   "ex": {
+    "ko": "강물이 바위 위로 흘러내려요.",
+    "en": "The water flows down over the rocks."
+   },
+   "exForm": "흘러내려요",
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.7-flash",
+     "qwen/qwen3.8-27b"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 3639
+  },
+  {
+   "word": "주차장",
+   "pos": "n",
+   "pron": "주차장",
+   "romaja": "juchajang",
+   "topik": 2,
+   "hanja": "駐車場",
+   "ipa": "tɕutɕʰadʑaŋ",
+   "gl": {
+    "vi": "bãi đỗ xe",
+    "en": "parking lot",
+    "es": "estacionamiento",
+    "pt": "estacionamento",
+    "fr": "parking",
+    "de": "Parkplatz",
+    "id": "tempat parkir",
+    "th": "ที่จอดรถ",
+    "zh": "停车场",
+    "ja": "駐車場",
+    "ko": "주차장",
+    "hi": "पार्किंग लॉट",
+    "ar": "موقف سيارات",
+    "ru": "парковка",
+    "tr": "otopark"
+   },
+   "ex": {
+    "ko": "여기 주차장이 없어요.",
+    "en": "There is no parking lot here."
+   },
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.7-flash",
+     "qwen/qwen3.8-27b"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 3879
+  },
+  {
+   "word": "카레",
+   "pos": "n",
+   "pron": "카레",
+   "romaja": "kare",
+   "topik": 2,
+   "ipa": "kʰaɾe",
+   "gl": {
+    "vi": "cà ri",
+    "en": "curry",
+    "es": "curry",
+    "pt": "curry",
+    "fr": "curry",
+    "de": "Curry",
+    "id": "kari",
+    "th": "แกงกะหรี่",
+    "zh": "咖喱",
+    "ja": "カレー",
+    "ko": "카레",
+    "hi": "करी",
+    "ar": "كاري",
+    "ru": "карри",
+    "tr": "köri"
+   },
+   "ex": {
+    "ko": "카레를 먹어요.",
+    "en": "I eat curry."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.6-flash",
+     "qwen/qwen3.8-27b"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 5160
+  },
+  {
+   "word": "강북",
+   "pos": "n",
+   "pron": "강북",
+   "romaja": "gangbuk",
+   "topik": 2,
+   "hanja": "江北",
+   "ipa": "kaŋbuk̚",
+   "gl": {
+    "vi": "Gangbuk",
+    "en": "Gangbuk (north of the Han River)",
+    "es": "Gangbuk",
+    "pt": "Gangbuk",
+    "fr": "Gangbuk",
+    "de": "Gangbuk",
+    "id": "Gangbuk",
+    "th": "กังบุก",
+    "zh": "江北",
+    "ja": "カンブク",
+    "ko": "강북",
+    "hi": "गांगबुक",
+    "ar": "غانغبوك",
+    "ru": "Канбук",
+    "tr": "Gangbuk"
+   },
+   "ex": {
+    "ko": "강북에 살아요.",
+    "en": "I live in Gangbuk."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.6-flash",
+     "qwen/qwen3.8-27b"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 5175
+  },
+  {
+   "word": "비둘기",
+   "pos": "n",
+   "pron": "비둘기",
+   "romaja": "bidulgi",
+   "topik": 2,
+   "ipa": "pidulɡi",
+   "gl": {
+    "vi": "bồ câu",
+    "en": "pigeon",
+    "es": "paloma",
+    "pt": "pombo",
+    "fr": "pigeon",
+    "de": "Taube",
+    "id": "merpati",
+    "th": "นกพิราบ",
+    "zh": "鸽子",
+    "ja": "ハト",
+    "ko": "비둘기",
+    "hi": "कबूतर",
+    "ar": "حمامة",
+    "ru": "голубь",
+    "tr": "güvercin"
+   },
+   "ex": {
+    "ko": "비둘기가 나무에 앉아 있어요.",
+    "en": "A pigeon is sitting on the tree."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.6-flash",
+     "qwen/qwen3.8-27b"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 5265
+  },
+  {
+   "word": "초순",
+   "pos": "n",
+   "pron": "초순",
+   "romaja": "chosun",
+   "topik": 3,
+   "hanja": "初旬",
+   "ipa": "tɕʰosun",
+   "gl": {
+    "vi": "đầu tháng",
+    "en": "early part of the month",
+    "es": "principios del mes",
+    "pt": "início do mês",
+    "fr": "début du mois",
+    "de": "Monatsanfang",
+    "id": "awal bulan",
+    "th": "ต้นเดือน",
+    "zh": "月初",
+    "ja": "月初め",
+    "ko": "초순",
+    "hi": "महीने की शुरुआत",
+    "ar": "بداية الشهر",
+    "ru": "начало месяца",
+    "tr": "ayın başı"
+   },
+   "ex": {
+    "ko": "이번 달 초순에 여행을 갈 거예요.",
+    "en": "I will travel in the early part of this month."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.6-flash",
+     "qwen/qwen3.8-27b"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 5306
+  },
+  {
+   "word": "삼십",
+   "pos": "num",
+   "pron": "삼십",
+   "romaja": "samsip",
+   "topik": 1,
+   "hanja": "三十",
+   "ipa": "samɕip̚",
+   "gl": {
+    "vi": "ba mươi",
+    "en": "thirty",
+    "es": "treinta",
+    "pt": "trinta",
+    "fr": "trente",
+    "de": "dreißig",
+    "id": "tiga puluh",
+    "th": "สามสิบ",
+    "zh": "三十",
+    "ja": "三十",
+    "ko": "삼십",
+    "hi": "तीस",
+    "ar": "ثلاثون",
+    "ru": "тридцать",
+    "tr": "otuz"
+   },
+   "ex": {
+    "ko": "삼십 분 걸려요.",
+    "en": "It takes thirty minutes."
+   },
+   "rank": 5395,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.6-flash",
+     "qwen/qwen3.8-27b"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "spot": true
+   }
+  }
+ ]
+}
