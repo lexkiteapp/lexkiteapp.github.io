@@ -95,15 +95,20 @@ def _seg(r, k, sz, ipa):
     return len(r) * sz * 0.62
 
 
+_TH = {}
+def thai_words(w):   # Thai has no spaces between words: ICU word boundaries (Intl.Segmenter in node), so a line never breaks inside a word
+    if w not in _TH: _TH[w] = json.loads(subprocess.run(['node', '-e', "console.log(JSON.stringify([...new Intl.Segmenter('th',{granularity:'word'}).segment(process.argv[1])].map(x=>x.segment)))", w], capture_output=True, text=True, check=True).stdout)
+    return _TH[w]
+
+
 def thai_split(w, sz, width, ipa=False):
-    """A Thai run longer than the card is cut at syllable starts (a leading vowel เแโใไ stays with its consonant; marks / following vowels never start a piece); other tokens pass through."""
-    if not re.search('[\u0e00-\u0e7f]', w) or tw(w.rstrip(), sz, ipa) <= width: return [w]
-    cl = [c for c in re.findall('[\u0e40-\u0e44]?[\u0e01-\u0e2e][\u0e30-\u0e3a\u0e45-\u0e4e]*|.', w, re.S)]
-    out, cur = [], ''
-    for c in cl:
-        if cur and tw(cur + c, sz, ipa) > width: out.append(cur); cur = ''
-        cur += c
-    return out + [cur] if cur else out
+    """A Thai token becomes its dictionary words (the greedy wrap then fills each line); punctuation / spaces stay with the word before; other tokens pass through."""
+    if not re.search('[\u0e00-\u0e7f]', w): return [w]
+    out = []
+    for x in thai_words(w):
+        if out and not re.search('[\u0e01-\u0e5b]', x): out[-1] += x
+        else: out.append(x)
+    return out
 
 
 # ---------------- timeline: lines, words, speech, pauses ----------------
@@ -168,6 +173,8 @@ class Card:
             ln[-1][0] = ln[-1][0].rstrip(); lw = sum(tw(x[0], sz, ipa) for x in ln); h = round(sz * 1.22)
             x = s.lp + (s.inner - lw) / 2 if align == 'c' else s.lp + s.inner - lw if align == 'r' else s.lp
             n = dict(id=nid('t'), type='text', runs=ln, size=sz, ipa=ipa, box=[x, s.y, x + lw, s.y + h], **({'in': cue(t_in, k)} if t_in is not None else {}), **(extra or {}))
+            if align == 'c' and not ln[0][0].isascii(): n['center'] = True
+            if n.get('rtl') and align == 'l': n['box'] = [s.lp, s.y, s.lp + s.inner, s.y + h]   # right-to-left lines share the card's right edge
             s.rows.append(n); out.append(n); s.y += h + 6
             CUES.append(dict(node=n['id'], t=t_in, tag=tag or ''.join(r[0] for r in ln)))
         s.y += gap - 6
@@ -314,7 +321,7 @@ def title(runs, size, y, t_in, out, hook=False, align='c', x0=RX0, x1=RX1, rtl=F
     for ln in lines:
         ln[-1][0] = ln[-1][0].rstrip(); lw = sum(tw(r[0], size) for r in ln); h = round(size * 1.18)
         xx = x0 + ((x1 - x0) - lw) / 2 if align == 'c' else x0
-        n = top('text', [xx, yy, xx + lw, yy + h], t_in, out=out, runs=ln, size=size, ipa=False, **({'rtl': True} if rtl else {}))
+        n = top('text', [xx, yy, xx + lw, yy + h], t_in, out=out, runs=ln, size=size, ipa=False, **({'rtl': True} if rtl else {}), **({'center': True} if align == 'c' and not ln[0][0].isascii() else {}))
         if hook:
             n['hook'] = True
             if SOCIAL: n['in'] = dict(t=0.0, k='punch')   # hook slams in on frame 0 (fully readable at once)
