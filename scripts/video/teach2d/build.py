@@ -159,12 +159,20 @@ class Card:
         """runs [[text, colour token]] -> lines of runs, greedy word wrap at width (balanced when 2 lines)."""
         width = width or s.inner; toks = [(w, c) for txt, c in runs for w in re.findall(TOK, txt)]
         toks = [(piece, c) for w, c in toks for piece in thai_split(w, sz, width, ipa)]
-        lines, cur, cw = [], [], 0
-        for w, c in toks:
-            ww = tw(w.rstrip(), sz, ipa)
-            if cur and cw + tw(w, sz, ipa) - (tw(w, sz, ipa) - ww) > width: lines.append(cur); cur, cw = [], 0
-            cur.append([w, c]); cw += tw(w, sz, ipa)
-        if cur: lines.append(cur)
+        def greedy(width):
+            lines, cur, cw = [], [], 0
+            for w, c in toks:
+                ww = tw(w.rstrip(), sz, ipa)
+                if cur and cw + tw(w, sz, ipa) - (tw(w, sz, ipa) - ww) > width: lines.append(cur); cur, cw = [], 0
+                cur.append([w, c]); cw += tw(w, sz, ipa)
+            if cur: lines.append(cur)
+            return lines
+        lines = greedy(width)
+        if len(lines) > 1 and any(kind(ch) not in ('lat', 'cyr') for w, _ in toks for ch in w):   # native-script lines: balance, never a one-syllable last line
+            w_ = width
+            while w_ > width * 0.5 and len(greedy(w_ - sz / 2)) == len(lines): w_ -= sz / 2
+            lines = greedy(w_)
+        lines = [[list(x) for x in ln] for ln in lines]
         for ln in lines: ln[0][0] = ln[0][0].lstrip()
         return lines
     def text(s, runs, sz, t_in, align='l', ipa=False, gap=GAP, k='soft', tag=None, extra=None):
