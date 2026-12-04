@@ -4,7 +4,7 @@
 // Dùng: node scripts/target/drill-pack.mjs          (ghi gói)
 //       node scripts/target/drill-pack.mjs --check [--lt]  (--lt = bắt buộc có LT_URL, CI target-content; gói khớp nguồn + bất biến; có LT_URL thì LanguageTool 0 lỗi trên mọi câu điền từ; CI trượt nếu lỗi)
 import fs from 'node:fs';
-import { readJSON, TL_RULES, ltErrors } from './lib.mjs';
+import { readJSON, TL_RULES, ltErrors, ltPrefetch } from './lib.mjs';
 import { TL_GEN } from './tl-gen.mjs';
 import { LV, GX_LANGS, TLP, build, sayText } from './drill-lib.mjs';
 
@@ -54,6 +54,7 @@ for (const p of pts) {
 for (const l of LVS) for (const it of dr[l]) if (it[0] === 'c' && (!it[3] || /undefined/.test(it[3] + it[2]))) E(`chia động từ hỏng: ${it}`);
 if (process.env.LT_URL) {
   const L = TL_GEN[TL].lt; let n = 0;
+  await ltPrefetch(process.env.LT_URL, L, pts.flatMap(p => (cloze[p.id] || []).map(it => it.s.replace('___', it.a))));
   for (const p of pts) for (const it of cloze[p.id] || []) { n++; for (const m of await ltErrors(process.env.LT_URL, L, it.s.replace('___', it.a))) E(`${p.id}: LanguageTool – ${m}: ${it.s.replace('___', it.a)}`); }
   console.log(`LanguageTool: ${n} câu điền từ`);
 } else if (process.argv.includes('--lt')) E('thiếu LT_URL – cổng LanguageTool bắt buộc cho câu điền từ ' + TL);
