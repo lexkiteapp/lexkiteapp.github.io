@@ -1,11 +1,15 @@
 // 🎧 "Nghe bài viết" (blog) – kiểm không cần mạng/mô hình: chia câu + khóa, chọn khối trên trang build thật, gọt lặng/fade,
 // nút + loader chỉ ở bài có tiếng (0 byte bài khác), nhãn đủ 15 ngôn ngữ, CSP cho Release, trình phát không bao giờ dùng giọng máy mặc định.
 // e2e có tiếng thật (WebKit/iPhone/Pixel): scripts/test/blog-listen-e2e.mjs trong blog-listen.yml. Chạy: node scripts/test/blog-listen.mjs
+import { JSDOM } from 'jsdom';
 import fs from 'node:fs'; import vm from 'node:vm'; import assert from 'node:assert/strict';
-import { sentences, key, norm, textHash, listenOf, labels, I18N, SEL, PILOT, LISTEN_LOADER, audioUrl, jsonPath, release, releaseOfSrc } from '../blog-listen/lib.mjs';
+import { VOICE, VOICE_NAME, ENGINE, sentences, key, norm, textHash, listenOf, labels, I18N, SEL, PILOT, LISTEN_LOADER, audioUrl, jsonPath, release, releaseOfSrc } from '../blog-listen/lib.mjs';
 import { blocksOfHtml, trimPcm } from '../blog-listen/render.mjs';
 import { pending, shardsFor, split, PER_SHARD } from '../blog-listen/plan.mjs';
 import { SR } from '../word-audio/kokoro.mjs';
+import { execFileSync } from 'node:child_process';
+// plan.mjs nạp render.mjs: tham số của plan (hàng đợi "vi", "en,vi") không được làm sập lúc nạp
+for (const a of ['vi', 'en,vi']) execFileSync(process.execPath, ['--input-type=module', '-e', "await import('./scripts/blog-listen/render.mjs')", '--', a], { stdio: 'pipe' });
 
 // chia câu: vị trí ký tự trên chữ đã chuẩn hoá, câu dài cắt ≤ 280
 const t = 'Hello   there. Is it "OK"? Yes… fine';
@@ -29,9 +33,9 @@ assert.ok(tr.length < SR * 1.2 && tr.length > SR * 0.95, `gọt lặng: ${tr.len
 assert.ok(Math.abs(tr[0]) < 1e-3 && Math.abs(tr[tr.length - 1]) < 1e-3, 'fade đầu/cuối');
 
 // nút chỉ ở bài có tiếng; thời lượng "~N min"; nhãn đúng ngôn ngữ; loader tạo <audio> trong cú chạm
-assert.equal(listenOf({ lang: 'en', slug: 'x' }, () => null), null, 'bài chưa có tiếng → không có nút');
+for (const bad of [null, '{', '{}']) { const s = listenOf({ lang: 'vi', slug: 'x' }, () => bad); assert.match(s.button, /disabled/); assert.match(s.button, /Sắp có/); assert.doesNotMatch(s.button, /data-listen|data-src/); assert.equal(s.json, null, 'chưa có tiếng → không mốc, không loader'); }
 const doc = JSON.stringify({ v: 1, src: audioUrl('en', 'x'), dur: 437, b: [] }), ls = listenOf({ lang: 'vi', slug: 'x' }, () => doc);
-assert.match(ls.button, /data-listen/); assert.match(ls.button, /~7 phút/); assert.match(ls.button, /Nghe bài viết/);
+assert.match(ls.button, /data-listen/); assert.match(ls.button, /~7 phút/); assert.match(ls.button, /Nghe bài/);
 assert.match(ls.button, /data-src="https:\/\/github\.com\/lexkiteapp\/lexkiteapp\.github\.io\/releases\/download\/listen-en\/x\.m4a"/);
 assert.ok(ls.button.includes(`data-sel="${SEL.replace(/>/g, '&gt;').replace(/&gt;/g, '>')}"`) || ls.button.includes('data-sel="article.post>h1'), 'bộ chọn khối truyền cho trình phát');
 assert.match(LISTEN_LOADER, /new Audio\(\)/); assert.match(LISTEN_LOADER, /\.play\(\)/); assert.match(LISTEN_LOADER, /blog-listen\.js/);
@@ -39,10 +43,35 @@ assert.ok(LISTEN_LOADER.indexOf('.play()') < LISTEN_LOADER.indexOf('createElemen
 const LANGS = ['vi', 'en', 'es', 'pt', 'fr', 'de', 'id', 'th', 'zh', 'ja', 'ko', 'hi', 'ar', 'ru', 'tr'];
 for (const l of LANGS) for (const k of Object.keys(I18N.en)) assert.ok(I18N[l] && I18N[l][k], `thiếu nhãn ${l}.${k}`);
 assert.equal(labels('xx').listen, 'Listen');
+for (const l of LANGS) assert.ok(I18N[l].left.includes('{t}') && I18N[l].voice.includes('{n}'), `nhãn ${l}: thiếu chỗ điền {t}/{n}`);
+for (const l of Object.keys(VOICE)) assert.ok(VOICE_NAME[l], `thiếu tên giọng hiển thị cho ${l}`);
+assert.ok(ls.button.includes('data-voice="Hải Đăng"'), 'trình phát hiện đúng tên giọng');
+for (const l of Object.keys(VOICE)) assert.ok(ENGINE[l], `thiếu engine cho ${l}`);
+assert.equal(textHash('en', ['a']), '8a3423d65504142a', 'thêm ngôn ngữ không được làm dựng lại bài en');
+
+// trình phát (jsdom + âm thanh giả): "Nghe lại từ đầu" về 0:00, xoá vị trí đã lưu, phát luôn; nghe hết rồi bấm play cũng từ đầu
+{
+  const dom = new JSDOM('<article class="post"><h1>Title here</h1></article><button data-listen data-sel="article.post>h1" data-lang="vi" data-json="listen.json"><span class="lk-lbl"></span></button>', { url: 'https://lexkite.com/vi/blog/x/', runScripts: 'outside-only' });
+  const w = dom.window; w.fetch = () => Promise.resolve({ ok: false });
+  w.eval(fs.readFileSync('web/js/blog-listen.js', 'utf8'));
+  const btn = w.document.querySelector('[data-listen]'), on = {};
+  let plays = 0;
+  const a = btn._a = { paused: false, ended: false, currentTime: 200, duration: 600, readyState: 0, addEventListener: (n, f) => { (on[n] ||= []).push(f); }, play() { plays++; this.paused = false; this.ended = false; return Promise.resolve(); }, pause() { this.paused = true; } };
+  btn.setAttribute('data-l', JSON.stringify(labels('vi')));
+  w.LKListen(btn);
+  const again = w.document.querySelector('.lk-restart');
+  assert.equal(again.getAttribute('aria-label'), 'Nghe lại từ đầu');
+  w.localStorage.setItem('lk.listen:/vi/blog/x/', '200'); a.paused = true;
+  again.click();
+  assert.deepEqual([a.currentTime, a.paused, plays, w.localStorage.getItem('lk.listen:/vi/blog/x/')], [0, false, 1, null]);
+  Object.assign(a, { paused: true, ended: true, currentTime: 600 });
+  w.document.querySelector('.lk-pp').click();
+  assert.deepEqual([a.currentTime, a.paused, plays], [0, false, 2], 'nghe hết → play phát lại từ đầu');
+}
 
 // build-blog nối đủ: nút, CSS, loader, chép listen.json
 const bb = fs.readFileSync('scripts/build-blog.mjs', 'utf8');
-for (const s of ['listenOf(p)', "listen ? listen.button : ''", 'LISTEN_CSS', 'LISTEN_LOADER', "'listen.json'"]) assert.ok(bb.includes(s), `build-blog thiếu ${s}`);
+for (const s of ['listenOf(p)', 'listen.button', 'listen.css', 'listen.json ? LISTEN_LOADER', 'LISTEN_LOADER', "'listen.json'"]) assert.ok(bb.includes(s), `build-blog thiếu ${s}`);
 for (const s of PILOT.en) assert.ok(fs.existsSync(`content/blog/en/${s}.md`), `bài thử nghiệm không tồn tại: ${s}`);
 assert.equal(jsonPath('en', 'a'), 'content/blog/listen/en/a.json');
 
