@@ -406,9 +406,8 @@ ok(S.key && S.webhook && S.cfg.daily_calls === 10 && S.budget_left === 2 && S.up
 
 // ---------- 0) Bài cũ ngoài 100 bài mới nhất vẫn được đối soát (04/12: kẹt 'pushed' dù đã công khai) ----------
 {
-  const m = new DatabaseSync(':memory:'), wrap = { prepare(q) { const mk = args => ({ bind: (...a) => mk(a), async run() { const i = m.prepare(q).run(...args); return { results: [], meta: { changes: Number(i.changes) } }; }, async all() { return { results: m.prepare(q).all(...args) }; }, async first() { return m.prepare(q).get(...args) || null; } }); return mk([]); }, async batch(l) { const o = []; for (const x of l) o.push(await x.run()); return o; } };
-  await MGR.setupMgr(wrap);
-  m.exec('CREATE TABLE IF NOT EXISTS dist_social (clip TEXT, channel_id TEXT, platform TEXT, slot_ms INTEGER, source TEXT, rule INTEGER, state TEXT, post_id TEXT, err TEXT, updated INTEGER, PRIMARY KEY (clip, channel_id))');
+  const m = sql, wrap = DB; // dùng DB của bài test: setupMgr chỉ tạo bảng 1 lần/tiến trình nên DB mới sẽ thiếu soc_board
+  m.exec('DELETE FROM dist_social');
   const t = Date.now(), add = (clip, pid, upd) => m.prepare("INSERT INTO dist_social (clip, channel_id, platform, slot_ms, state, post_id, updated) VALUES (?, 'gc-youtube-1', 'youtube', ?, 'pushed', ?, ?)").run(clip, t - 9 * 864e5, pid, upd);
   add('old-live', 'p-live', 1); add('old-wait', 'p-wait', 2); add('in-list', 'p-seen', 0); add('by-meta', 'meta_fb_1', 0); add('next-run', 'p-next', 3);
   const asked = [], call = async (_m, path) => { asked.push(path); return { status: 200, data: { post: { id: path.slice(6), status: path === 'posts/p-live' ? 'published' : 'scheduled', targets: [] } } }; };
