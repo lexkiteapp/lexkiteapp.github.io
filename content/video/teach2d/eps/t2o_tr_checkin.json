@@ -1,0 +1,152 @@
+{
+ "id": "t2o_tr_checkin",
+ "template": "react",
+ "series": "Say it like a native",
+ "part": 1,
+ "theme": "dusk",
+ "teacher": "ama",
+ "voice": "af_bella",
+ "speed": 0.95,
+ "area": "phrases",
+ "lines": [
+  {
+   "id": "h",
+   "text": "Your first time at the airport?",
+   "pause": 1.2,
+   "pose": true
+  },
+  {
+   "id": "p",
+   "text": "Hi, I'd like to check in.",
+   "pause": 2.2
+  },
+  {
+   "id": "m",
+   "text": "I'm here for my flight.",
+   "pause": 0.42
+  },
+  {
+   "id": "q",
+   "text": "Quick quiz! At the desk, say…",
+   "pause": 2.6,
+   "quiz": true
+  },
+  {
+   "id": "a",
+   "text": "I'd like to check in.",
+   "pause": 0.42
+  },
+  {
+   "id": "c",
+   "text": "Save this. Free on lexkite.com.",
+   "pause": 0.42
+  }
+ ],
+ "pose": {
+  "clip": "concern",
+  "after": "h"
+ },
+ "data": {
+  "short": true,
+  "key": "check in",
+  "say": "Hi, I'd like to check in.",
+  "ipa": "/ˌtʃek ˈɪn/",
+  "define": "to go to a desk at an airport or hotel to say you have arrived",
+  "reg": "polite",
+  "mean": "I'm here for my flight.",
+  "when": "Your first time at the airport?",
+  "swap": {
+   "text": "Can I check in here?",
+   "reg": "polite"
+  },
+  "dont": null,
+  "quiz": {
+   "stem": "At the desk, say…",
+   "options": [
+    "I'd like to check in.",
+    "I'd like to check up."
+   ],
+   "answer": 0
+  },
+  "l1": "Merhaba, biniş kaydımı yapmak istiyorum.",
+  "l1_hook": "Havaalanına ilk kez mi geliyorsun?",
+  "right": "check in",
+  "example": {
+   "text": "Hi, I'd like to check in."
+  },
+  "native": {
+   "hook": "“check in” ne demek?",
+   "tip": "“Hi, I'd like to check in.” = Merhaba, biniş kaydımı yapmak istiyorum.",
+   "caption": "Havaalanına ilk kez mi geliyorsun?\n“Hi, I'd like to check in.” = Merhaba, biniş kaydımı yapmak istiyorum.\nLexkite ile günlük İngilizceyi ücretsiz öğren.",
+   "comment": "Cevap: “Hi, I'd like to check in.” = Merhaba, biniş kaydımı yapmak istiyorum. Ücretsiz daha fazla pratik: {link}",
+   "hashtags": [
+    "#ingilizceöğren",
+    "#ingilizcekonuşma",
+    "#ingilizce",
+    "#lexkite"
+   ]
+  }
+ },
+ "cta": {
+  "area": "phrases",
+  "route": "#/phrases",
+  "link": "https://lexkite.com/app/#/phrases",
+  "say": "Learn real phrases"
+ },
+ "hook": {
+  "line": "h",
+  "text": "Your first time at the airport?"
+ },
+ "src": {
+  "say": "open-travel",
+  "key": "check in",
+  "item": 0
+ },
+ "lang": "tr",
+ "est": {
+  "words": 34,
+  "seconds": 21.3,
+  "wpm": 96
+ },
+ "publish": {
+  "title": "“check in” ne demek?",
+  "keyword": "check in",
+  "value": "“Hi, I'd like to check in.” = Merhaba, biniş kaydımı yapmak istiyorum.",
+  "hashtags": [
+   "#ingilizceöğren",
+   "#ingilizcekonuşma",
+   "#ingilizce",
+   "#lexkite"
+  ],
+  "link": "https://lexkite.com/app/#/phrases",
+  "script_words": 27,
+  "platforms": {
+   "youtube": {
+    "title": "“check in” ne demek?",
+    "description": "“Hi, I'd like to check in.” = Merhaba, biniş kaydımı yapmak istiyorum.\n\nHavaalanına ilk kez mi geliyorsun?\n“Hi, I'd like to check in.” = Merhaba, biniş kaydımı yapmak istiyorum.\nLexkite ile günlük İngilizceyi ücretsiz öğren.\n\nhttps://lexkite.com/app/#/phrases\n\n#ingilizceöğren #ingilizcekonuşma #ingilizce #lexkite",
+    "tags": [
+     "check in",
+     "learn english",
+     "tr"
+    ]
+   },
+   "facebook": {
+    "text": "Havaalanına ilk kez mi geliyorsun?\n“Hi, I'd like to check in.” = Merhaba, biniş kaydımı yapmak istiyorum.\nLexkite ile günlük İngilizceyi ücretsiz öğren.\n\nhttps://lexkite.com/app/#/phrases"
+   },
+   "instagram": {
+    "caption": "“check in” ne demek?\n\n“Hi, I'd like to check in.” = Merhaba, biniş kaydımı yapmak istiyorum.\n\nlexkite.com",
+    "hashtags": [
+     "#ingilizceöğren",
+     "#ingilizcekonuşma",
+     "#ingilizce",
+     "#lexkite"
+    ]
+   },
+   "tiktok": {
+    "caption": "“check in” ne demek? “Hi, I'd like to check in.” = Merhaba, biniş kaydımı yapmak istiyorum. #ingilizceöğren #ingilizcekonuşma #ingilizce"
+   }
+  },
+  "first_comment": "Cevap: “Hi, I'd like to check in.” = Merhaba, biniş kaydımı yapmak istiyorum. Ücretsiz daha fazla pratik: {link}",
+  "lang": "tr"
+ }
+}

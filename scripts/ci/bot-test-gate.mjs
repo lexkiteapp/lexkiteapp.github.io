@@ -30,15 +30,21 @@ export function ungated(src) {
   return ['commit [skip ci] không qua máy gác (gọi scripts/ci/bot-test-gate.mjs trước lệnh đẩy, hoặc dùng push-main.sh; sổ chỉ-ghi: `# ci-policy: bot-test – <lý do>`)'];
 }
 
+/** Test đỏ chỉ vì job bot chưa cài gói (04/12: review-done thiếu jsdom → đỏ ở CẢ bản bot lẫn gốc → cổng cho qua, mù). */
+export const missingDeps = out => /Cannot find (package|module) '(?![./])/.test(out);
+const npmCi = cwd => spawnSync('npm', ['ci', '--no-audit', '--no-fund'], { cwd, stdio: 'inherit', timeout: TEST_TIMEOUT_MS });
+
 const sh = (cmd, cwd) => spawnSync('bash', ['-c', cmd], { cwd, encoding: 'utf8', timeout: TEST_TIMEOUT_MS, maxBuffer: 1 << 26 });
 
-export function run({ base, cwd = process.cwd(), log = console.log } = {}) {
+export function run({ base, cwd = process.cwd(), log = console.log, install = npmCi } = {}) {
   const git = (...a) => execFileSync('git', a, { cwd, encoding: 'utf8', maxBuffer: 1 << 28 }).trim();
   const files = git('diff', '--name-only', '--no-renames', base).split('\n').filter(Boolean);
   const rules = JSON.parse(fs.readFileSync(path.join(cwd, MAP), 'utf8')).rules;
   const tests = pickTests(files, rules);
   if (!tests.length) { log(`bot-test-gate: ${files.length} tệp đổi, không luật test nào khớp – đẩy`); return 0; }
-  const red = tests.filter(t => { const r = sh(t, cwd); if (r.status === 0) return false; log(`✗ ${t}\n${`${r.stdout}${r.stderr}`.split('\n').filter(l => !l.startsWith('✓')).slice(0, 15).join('\n')}`); return true; });
+  let installed = false;
+  const attempt = t => { let r = sh(t, cwd); if (r.status !== 0 && !installed && missingDeps(`${r.stdout}${r.stderr}`) && fs.existsSync(path.join(cwd, 'package-lock.json'))) { installed = true; log('bot-test-gate: thiếu gói – npm ci rồi chạy lại'); install(cwd); r = sh(t, cwd); } return r; };
+  const red = tests.filter(t => { const r = attempt(t); if (r.status === 0) return false; log(`✗ ${t}\n${`${r.stdout}${r.stderr}`.split('\n').filter(l => !l.startsWith('✓')).slice(0, 15).join('\n')}`); return true; });
   if (!red.length) { log(`bot-test-gate: ${tests.length} test xanh – đẩy`); return 0; }
   // đỏ: so với bản gốc – chỉ chặn khi chính bản bot làm đỏ
   const wt = fs.mkdtempSync(path.join(os.tmpdir(), 'botgate-'));
