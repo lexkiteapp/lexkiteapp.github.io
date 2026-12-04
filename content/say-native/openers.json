@@ -10,7 +10,7 @@
    "items": [
     {
      "key": "check in",
-     "say": "Hi, I'd like to check in.",
+     "vi_hook": "Lần đầu ra sân bay?", "vi_say": "Chào bạn, tôi muốn làm thủ tục.", "say": "Hi, I'd like to check in.",
      "reg": "polite",
      "mean": "I'm here for my flight.",
      "when": "Your first time at the airport?",
@@ -39,7 +39,7 @@
    "items": [
     {
      "key": "fully booked",
-     "say": "Sorry, we're fully booked.",
+     "vi_hook": "Tối nay khách sạn hết phòng?", "vi_say": "Xin lỗi, chúng tôi đã kín phòng.", "say": "Sorry, we're fully booked.",
      "reg": "polite",
      "mean": "We have no rooms left tonight.",
      "when": "No room at the hotel tonight?",

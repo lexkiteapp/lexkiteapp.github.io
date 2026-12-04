@@ -825,6 +825,8 @@ def T_react():
     D = EP['data']; series_chip(); RT = dict(polite='good', neutral='chip', casual='chip', blunt='bad', rude='bad')
     hw = EP['hook']['text'].split(); n2 = min(2, len(hw) - 1)
     title([[' '.join(hw[:-n2]) + ' ', 'ink'], [' '.join(hw[-n2:]), 'primary']], 96, RY0 + 120, None, start('p') - 0.2, hook=True)
+    rtl = EP.get('lang') == 'ar'
+    if D.get('l1_hook'): title([[D['l1_hook'], 'accent']], S['body'], RY0 + 400, None, start('p') - 0.2, rtl=rtl)   # L1 page: the situation under the English hook
     short = D.get('short')   # situation openers: no 'r' and no 's' line
     t_p, t_m = start('p'), start('m')
     c = Card(RY0); b = chip(c, D['reg'].upper(), t_p, tone=RT[D['reg']]); rp = 'REPEAT AFTER ME'; rw = tw(rp, S['chip']) * 1.06 + 56
@@ -838,7 +840,9 @@ def T_react():
     n = c.add(dict(type='ipapill', text=D['ipa'], size=S['ipa'], box=[PAD + (c.inner - iw) / 2, 0, PAD + (c.inner + iw) / 2, 0], pairs=[[TH['ink'], TH['card'], S['ipa']]], **{'in': cue(t_p)}), 88)
     IPA.append(dict(token=D['key'].lower(), ipa=D['ipa'], node=n['id'])); c.place(t_p, t_m - 0.2, 'a')
     t_s = start('q' if short else 's'); c = Card(RY0); chip(c, 'MEANING', t_m)
-    c.text([[D['say'], 'coral']], S['body'], t_m); c.text([[D['mean'], 'ink']], S['body'], t_m); c.text([[D['define'], 'muted']], S['sub'], t_m); c.place(t_m, t_s - 0.2, 'a')
+    c.text([[D['say'], 'coral']], S['body'], t_m); c.text([[D['mean'], 'ink']], S['body'], t_m); c.text([[D['define'], 'muted']], S['sub'], t_m)
+    if D.get('l1'): c.text([[D['l1'], 'accent']], S['body'], t_m, extra={'rtl': True} if rtl else None)   # L1 page: the phrase in the page language
+    c.place(t_m, t_s - 0.2, 'a')
     t_q = start('q'); y = RY0
     if D['dont']:   # shown, never voiced (the spoken line says 'Not this!'); rude = first letter + dots
         dn = D['dont']; c = Card(y, tone='bubble_bad', w=RW - 70, badge='cross', t_badge=t_s); c.tail = 'l'
