@@ -86,7 +86,7 @@
             chipC: CHIP[pr == null || pr >= 85 ? 'good' : pr >= 60 ? 'mid' : 'bad'], dueL: t('Đến hạn {date}', { date: new Date(c.srs.due).toLocaleDateString(lang) }),
           };
         }),
-        noteH: !rows.length ? `<div class="${EMPTY}" data-deck-empty><div class="text-[22px] pb-2" aria-hidden="true">📒</div>${list.length ? t('Không có từ phù hợp bộ lọc.') : t('Sổ từ đang trống. Hãy thêm từ từ <a href="#/library">thư viện</a> hoặc <a href="#/dict">tra từ</a>.')}</div>`
+        noteH: !rows.length ? `<div class="${EMPTY}" data-deck-empty><div class="text-[22px] pb-2" aria-hidden="true">📒</div>${list.length ? t('Không có từ phù hợp bộ lọc.') : t('Sổ từ đang trống. Hãy thêm từ từ <a href="#/library">thư viện</a> hoặc <a href="#/dict">tra từ</a>.').replace(/<a /g, '<a style="text-decoration:underline" ')}</div>`
           : rows.length > CAP ? `<p class="${NOTE}">${t('Hiển thị 400/{n} từ – dùng bộ lọc để thu hẹp.', { n: rows.length })}</p>` : '',
       };
     };

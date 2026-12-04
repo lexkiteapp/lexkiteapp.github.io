@@ -943,9 +943,23 @@ export async function driveWhere(sha, deps = {}) {
   const j = await driveApi('where', { q: sha, gstate: 'ok' }, deps);
   return (j.copies || []).filter(c => c.sha256 === sha).map(c => ({ driveId: c.drive_id, email_masked: c.email_masked || '', fileId: c.file_id, sha256: c.sha256, at: today() }));
 }
+const VIEW_OVER = 512 << 20;
+/** Tệp trên đĩa dưới dạng {length, subarray} cho putSession (đường chia khúc, > 64 MB): mỗi lần chỉ đọc 1 khúc. */
+export function fileView(file) {
+  const length = fs.statSync(file).size;
+  return { length, subarray(start, end = length) {
+    const b = Buffer.allocUnsafe(Math.max(0, Math.min(end, length) - start)), fd = fs.openSync(file, 'r');
+    try { for (let n = 0; n < b.length;) { const r = fs.readSync(fd, b, n, b.length - n, start + n); if (!r) throw new Error('tệp ngắn đi khi đang đọc'); n += r; } } finally { fs.closeSync(fd); }
+    return b;
+  } };
+}
+const sha256View = v => { const h = crypto.createHash('sha256'); for (let o = 0; o < v.length; o += 8 << 20) h.update(v.subarray(o, o + (8 << 20))); return h.digest('hex'); };
 /** Tải 1 file lên Kho Drive: máy chủ chọn đủ số bản sao trên các Drive KHÁC NHAU (bỏ qua bản đã có). → {driveId, fileId, copies, want, short?}. */
 export async function driveUpload(file, { name, folder, sha, mimeType, replicas, cls, assetId }, deps = {}) {
-  const fetcher = deps.fetcher || fetch, buf = fs.readFileSync(file), sh = sha || sha256(buf), ct = mimeType || mime(file);
+  const fetcher = deps.fetcher || fetch, ct = mimeType || mime(file);
+  // tệp lớn (bundle kho media > 2 GiB): readFileSync ném ERR_FS_FILE_TOO_LARGE → đọc từng khúc từ đĩa
+  const buf = fs.statSync(file).size > (deps.viewOver ?? VIEW_OVER) ? fileView(file) : fs.readFileSync(file);
+  const sh = sha || (Buffer.isBuffer(buf) ? sha256(buf) : sha256View(buf));
   const run = process.env.GITHUB_RUN_ID || undefined;
   const s0 = await driveApi('upload_session', { name, mime: ct, size: buf.length, sha256: sh, folder, replicas, cls, asset_id: assetId, run }, deps);
   let existed = !!s0.done, first = s0.done ? { driveId: s0.drive_id, fileId: s0.file_id } : null;

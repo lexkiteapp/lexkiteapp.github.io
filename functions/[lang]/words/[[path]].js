@@ -61,11 +61,29 @@ export async function onRequest(context) {
     if (!obj) return (rest.length === 1 && await fromShard(context, url, String(params.lang), rest[0], cache, ck)) || context.next();
     const headers = { 'content-type': 'text/html; charset=utf-8', 'cache-control': CACHE_CONTROL, ...SECURITY_HEADERS };
     if (obj.httpEtag) headers.etag = obj.httpEtag;
-    const body = await withTimeout(obj.arrayBuffer(), R2_TIMEOUT_MS);
+    let body = await withTimeout(obj.arrayBuffer(), R2_TIMEOUT_MS);
+    if (rest.length === 1 && env.ASSETS) { const fixed = await withEnAlternate(env, url, rest[0], body); if (fixed) { body = fixed; delete headers.etag; } }
     const res = new Response(body, { status: 200, headers });
     if (cache && context.waitUntil) context.waitUntil(cache.put(ck, res.clone()).catch(() => {}));
     return request.method === 'HEAD' ? new Response(null, { status: 200, headers }) : res;
   } catch (e) { return context.next(); }                        // R2 lỗi/chậm → Pages như cũ
+}
+
+/** P1-8 (03/12): bản R2 cũ (R2 đóng băng, không ghi lại được) của vài trang thiếu hreflang "en" và để x-default trỏ ngôn ngữ khác,
+ *  lệch sitemap (đo live 4/12: 3/100 trang vi). Thêm link en + đưa x-default về en như build hiện nay. null = không cần/không sửa được. */
+export function addEnAlternate(html, slug) {
+  if (/hreflang="en"/.test(html)) return null;
+  const re = /<link rel="alternate" hreflang="x-default" href="[^"]*">/, en = `https://lexkite.com/en/words/${slug}`;
+  return re.test(html) ? html.replace(re, `<link rel="alternate" hreflang="en" href="${en}">\n<link rel="alternate" hreflang="x-default" href="${en}">`) : null;
+}
+/** Chỉ thêm khi trang en có thật (asset tĩnh Pages, không tốn R2). Lỗi/chậm → giữ nguyên thân R2. */
+async function withEnAlternate(env, url, slug, buf) {
+  try {
+    const out = addEnAlternate(new TextDecoder().decode(buf), slug);
+    if (!out) return null;
+    const r = await withTimeout(env.ASSETS.fetch(new Request(`${url.origin}/en/words/${slug}`, { method: 'HEAD' })), R2_TIMEOUT_MS);
+    return r && r.ok ? new TextEncoder().encode(out) : null;
+  } catch (e) { return null; }
 }
 
 /** Trang noindex từ shard tĩnh (không có trên R2). Thiếu ASSETS/shard/dòng → null (→ next() = 404 như cũ). */

@@ -69,6 +69,19 @@ const PL = { id: 'x', platform: 'dev.to', url: 'https://dev.to/u/post-1', status
   const seen = []; r = await P.checkPlacement(p, async (url, o) => { seen.push([url, o && o.accept]); return api({ description: '<a href="https://lexkite.com/">x</a>' }); });
   ok(r.state === 'ok' && seen.length === 1 && seen[0][0] === 'https://api.figshare.com/v2/articles/34789332' && seen[0][1] === 'application/json', 'checkPlacement: Figshare đi API, không cào HTML');
 }
+// ---------- 3c) Zenodo qua API công khai (HTML chặn máy → 03/12 báo nhầm link-gone 4 lượt, #2399) ----------
+{
+  const u = 'https://zenodo.org/records/23662627', p = { ...PL, url: u, platform: 'Zenodo', type: 'listing' };
+  ok(P.zenodoId(u) === 23662627 && P.zenodoId('https://zenodo.org/record/23662627/') === 23662627 && P.zenodoId('https://sandbox.zenodo.org/records/123') === 123 && P.zenodoId('https://zenodo.org/communities/x') === null && P.zenodoId('https://evil.example/records/23662627') === null, 'nhận id bản ghi Zenodo');
+  const api = m => res(200, JSON.stringify({ id: 23662627, links: { self_html: u }, metadata: { title: 'Commonly Confused English Words', ...m } }));
+  let r = P.evaluateZenodo(p, api({ description: '<p>Latest version: <a href="https://lexkite.com/en/research/confused-words/">x</a></p>' }));
+  ok(r.state === 'ok' && r.link && r.links[0] === 'https://lexkite.com/en/research/confused-words/' && r.via === 'api', 'Zenodo: link trong mô tả → ok');
+  ok(P.evaluateZenodo(p, api({ description: '<p>x</p>', related_identifiers: [{ identifier: '10.5281/zenodo.1', scheme: 'doi' }, { identifier: 'https://lexkite.com/en/research/', scheme: 'url' }] })).state === 'ok', 'Zenodo: link trong related_identifiers → ok (bỏ qua DOI)');
+  ok(P.evaluateZenodo(p, api({ description: '<p>no link</p>', related_identifiers: [{ identifier: '10.5281/zenodo.1' }] })).state === 'link-missing', 'Zenodo: mất link thật → link-missing (vẫn bắt được link-gone thật)');
+  ok(P.evaluateZenodo(p, res(410, '{}')).state === 'removed' && P.evaluateZenodo(p, res(403, '')).state === 'blocked' && P.evaluateZenodo(p, res(200, '{"id":1}')).state === 'error', 'Zenodo: 410 → gỡ · 403 → chặn · JSON thiếu metadata → không kết luận');
+  const seen = []; r = await P.checkPlacement(p, async (url, o) => { seen.push([url, o && o.accept]); return api({ description: '<a href="https://lexkite.com/">x</a>' }); });
+  ok(r.state === 'ok' && seen.length === 1 && seen[0][0] === 'https://zenodo.org/api/records/23662627' && seen[0][1] === 'application/json', 'checkPlacement: Zenodo đi API, không cào HTML');
+}
 // ---------- 4) Phân loại ----------
 {
   const live = { ...PL }, okR = { state: 'ok', link: true, rel: 'follow', noindex: false };
