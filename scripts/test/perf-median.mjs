@@ -30,7 +30,8 @@ assert.match(sp, /medianRuns\(runs, \[[^\]]*'droppedPct'[^\]]*\], \[[^\]]*'longM
 assert.doesNotMatch(sp, /r2\.droppedPct <= r\.droppedPct/, 'không còn đo lại 1 lượt chỉ xét rớt khung');
 assert.match(sp, /runs\.length < RUNS_MAX && noisy\(med\(\)\)/, 'scroll-perf đo thêm khi các lượt lệch nhau');
 const mq = fs.readFileSync('scripts/test/mobile-qa.mjs', 'utf8');
-assert.match(mq, /p\.inp > BUDGET\.inp_ms[\s\S]{0,400}k < RUNS[\s\S]{0,900}median\(runs\)/, 'mobile-qa: INP vượt ngưỡng → đo lại trên ngữ cảnh mới, chấm trung vị');
+assert.match(mq, /if \(p\.inp == null\) continue;[\s\S]{0,200}k < RUNS[\s\S]{0,900}median\(runs\) : Math\.max/, 'mobile-qa: MỌI màn INP đo đủ RUNS lượt, chấm trung vị (thiếu lượt → lượt tệ nhất)');
+assert.doesNotMatch(mq, /p\.inp > BUDGET\.inp_ms\)\) continue/, 'mobile-qa: không đo lại riêng lượt đỏ (thiên lệch)');
 assert.match(mq, /n >= Math\.ceil\(p\.n \* 0\.8\)/, 'mobile-qa: lượt đo lại thiếu tương tác không được tính');
 const mqb = JSON.parse(fs.readFileSync('scripts/test/mobile-qa.budget.json', 'utf8'));
 assert.ok(mqb.inp_ms <= 200, 'ngưỡng INP không nới');

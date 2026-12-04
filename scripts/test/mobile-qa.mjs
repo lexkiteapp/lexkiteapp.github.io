@@ -244,10 +244,11 @@ for (const vp of VPS) {
   await ctx.close();
 }
 // ---- INP chập chờn (05/12: main dfa4f2b5 216 ms, #3050 208 ms > 200 – cùng luồng quiz 160–208 ms giữa 3 vp, phần "vẽ" dao động theo runner):
-// lượt đầu vượt ngưỡng → đo lại trên ngữ cảnh MỚI (đủ chi phí lần đầu/lạnh, cách quãng RETRY_GAP_MS) tới đủ RUNS lượt, chấm TRUNG VỊ (lib/perf-median.mjs).
-// Khựng thật lặp lại ở đa số lượt vẫn đỏ; lượt đo lại phải có đủ tương tác (≥80% lượt đầu) mới được tính. Ngưỡng inp_ms giữ nguyên.
+// ĐỐI XỨNG: MỌI màn đo INP luôn đo đủ RUNS lượt (lượt chính + lượt trên ngữ cảnh MỚI, đủ chi phí lần đầu/lạnh, cách quãng RETRY_GAP_MS), chấm TRUNG VỊ
+// (lib/perf-median.mjs) – lượt xanh và lượt đỏ như nhau, không cho riêng lượt đỏ thêm cơ hội. Lượt thiếu tương tác (<80% lượt chính) không tính;
+// không đủ RUNS lượt hợp lệ → lấy lượt TỆ nhất. Ngưỡng inp_ms giữ nguyên; trung vị vẫn > ngưỡng = khựng thật, phải sửa mã.
 for (const p of perf) {
-  if (!(p.inp > BUDGET.inp_ms)) continue;
+  if (p.inp == null) continue;
   const vp = VPS.find(v => v.w === p.vp), runs = [p.inp];
   for (let k = 1; k < RUNS && vp; k++) {
     await new Promise(r => setTimeout(r, RETRY_GAP_MS));
