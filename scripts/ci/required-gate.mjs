@@ -209,6 +209,8 @@ export function dirtyShas({ shas, runs, seen, now, recheckMs = 10 * 60e3, probes
       continue;
     }
     if (s.state !== 'pending' || changed.some(DONE_BAD) || !own.some(r => r.status !== 'completed')) mark(sha, 'changed');
+    // 04/12 (#3056, #3058: status đứng 15–40'): một lượt đã đổi (updated_at > lần chấm) + một lượt còn xếp hàng → rơi vào đây mãi, bỏ qua cả lưới recheck.
+    else if (now - s.at >= staleMs) mark(sha, 'recheck');
   }
   return out;
 }
