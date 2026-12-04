@@ -207,6 +207,7 @@
 "Cấp độ hiện tại":"현재 레벨",
 "Cấu trúc 4 đoạn":"4단락 구조",
 "Cần cải thiện":"개선할 점",
+"Cần luyện thêm":"연습 필요",
 "Cần trạng từ (-ly)":"부사 필요(-ly)",
 "Cần đăng nhập để nhận email":"이메일을 받으려면 로그인하세요",
 "Cập nhật kế hoạch":"계획 업데이트",
@@ -469,6 +470,7 @@
 "Mỗi từ có chỉ số <b>{ic} % còn nhớ</b> tính theo FSRS. Từ tụt dưới mục tiêu vào danh sách <b>Sắp quên</b>.":"모든 단어에는 FSRS로 계산된 <b>{ic} % 회상</b> 점수가 있습니다. 목표 아래로 떨어지는 단어는 <b>페이딩</b> 목록으로 이동됩니다.",
 "Mỗi từ có chỉ số <b>🧠 % còn nhớ</b> tính theo FSRS. Từ tụt dưới mục tiêu vào danh sách <b>Sắp quên</b>.":"모든 단어에는 FSRS로 계산된 <b>🧠 % 회상</b> 점수가 있습니다. 목표 아래로 떨어지는 단어는 <b>페이딩</b> 목록으로 이동됩니다.",
 "Một số từ bị lặp nhiều lần – xem gợi ý thay thế bên dưới.":"일부 단어는 많이 반복됩니다. 아래 제안된 대안을 참조하세요.",
+"Mới lưu gần đây":"최근 저장순",
 "Mới {n} từ – cần ít nhất 150 từ.":"{n} 단어만 – 최소 150개가 필요합니다.",
 "Mời bạn dự tiệc tân gia":"친구를 집들이에 초대",
 "Mở Lexkite để ôn flashcard hôm nay: {url}":"Lexkite를 열어 오늘의 플래시카드를 검토하세요: {url}",
@@ -979,7 +981,5 @@
 "Ước tính tự động dựa trên mật độ từ học thuật, collocation, từ nối, độ đa dạng và lặp từ – chỉ để tham khảo, không thay thế giám khảo.":"학문적 단어 밀도, 연어, 연결 단어, 어휘 다양성 및 반복을 기반으로 한 자동 추정 – 참고용일 뿐 시험관을 대신할 수는 없습니다.",
 "Ủng hộ":"찬성",
 "“Quên” = không nhớ ra → thẻ quay lại bước học (1 phút), độ ổn định giảm. “Khó” = nhớ ra nhưng vất vả → khoảng ôn tăng ít. Hãy trả lời trung thực – FSRS dựa vào đó để tính lịch tối ưu cho riêng bạn.":"“다시” = 기억할 수 없음 → 카드가 학습 단계(1분)로 돌아가고 안정성이 떨어집니다. “어려움” = 노력해서 기억해낸 것 → 간격이 약간만 늘어납니다. 솔직하게 답변하세요. FSRS는 이를 활용하여 귀하에게 가장 적합한 일정을 계획합니다.",
-"Mới lưu gần đây":"최근 저장순",
-"Cần luyện thêm":"연습 필요",
 });
 })(typeof self !== 'undefined' ? self : this);

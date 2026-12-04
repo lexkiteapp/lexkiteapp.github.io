@@ -207,6 +207,7 @@
 "Cấp độ hiện tại":"Level saat ini",
 "Cấu trúc 4 đoạn":"Struktur 4 paragraf",
 "Cần cải thiện":"Perlu ditingkatkan",
+"Cần luyện thêm":"Perlu latihan",
 "Cần trạng từ (-ly)":"Perlu kata keterangan (-ly)",
 "Cần đăng nhập để nhận email":"Masuk untuk menerima email",
 "Cập nhật kế hoạch":"Perbarui rencana",
@@ -469,6 +470,7 @@
 "Mỗi từ có chỉ số <b>{ic} % còn nhớ</b> tính theo FSRS. Từ tụt dưới mục tiêu vào danh sách <b>Sắp quên</b>.":"Setiap kata memiliki skor <b>{ic} % recall</b> yang dihitung dengan FSRS. Kata-kata yang berada di bawah target Anda akan masuk ke daftar <b>Fading</b>.",
 "Mỗi từ có chỉ số <b>🧠 % còn nhớ</b> tính theo FSRS. Từ tụt dưới mục tiêu vào danh sách <b>Sắp quên</b>.":"Setiap kata memiliki skor <b>🧠 % recall</b> yang dihitung dengan FSRS. Kata-kata yang berada di bawah target Anda akan masuk ke daftar <b>Fading</b>.",
 "Một số từ bị lặp nhiều lần – xem gợi ý thay thế bên dưới.":"Beberapa kata sering diulang – lihat alternatif yang disarankan di bawah.",
+"Mới lưu gần đây":"Baru disimpan",
 "Mới {n} từ – cần ít nhất 150 từ.":"Hanya {n} kata – Anda memerlukan setidaknya 150.",
 "Mời bạn dự tiệc tân gia":"Mengundang teman ke acara syukuran rumah baru",
 "Mở Lexkite để ôn flashcard hôm nay: {url}":"Buka Lexkite untuk meninjau kartu flash hari ini: {url}",
@@ -979,7 +981,5 @@
 "Ước tính tự động dựa trên mật độ từ học thuật, collocation, từ nối, độ đa dạng và lặp từ – chỉ để tham khảo, không thay thế giám khảo.":"Perkiraan otomatis berdasarkan kepadatan kata akademis, kolokasi, kata penghubung, variasi leksikal, dan pengulangan – hanya untuk referensi, bukan pengganti penguji.",
 "Ủng hộ":"Mendukung",
 "“Quên” = không nhớ ra → thẻ quay lại bước học (1 phút), độ ổn định giảm. “Khó” = nhớ ra nhưng vất vả → khoảng ôn tăng ít. Hãy trả lời trung thực – FSRS dựa vào đó để tính lịch tối ưu cho riêng bạn.":"“Lagi” = Anda tidak dapat mengingatnya → kartu kembali ke langkah pembelajaran (1 menit) dan stabilitasnya menurun. “Sulit” = Anda mengingatnya dengan susah payah → intervalnya hanya bertambah sedikit. Jawab dengan jujur ​​– FSRS menggunakan ini untuk membuat jadwal terbaik untuk Anda.",
-"Mới lưu gần đây":"Baru disimpan",
-"Cần luyện thêm":"Perlu latihan",
 });
 })(typeof self !== 'undefined' ? self : this);

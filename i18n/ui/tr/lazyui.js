@@ -207,6 +207,7 @@
 "Cấp độ hiện tại":"Mevcut seviye",
 "Cấu trúc 4 đoạn":"4 paragraf yapısı",
 "Cần cải thiện":"Geliştirilecekler",
+"Cần luyện thêm":"Çalışma gerekli",
 "Cần trạng từ (-ly)":"Zarf gerekli (-ly)",
 "Cần đăng nhập để nhận email":"E-posta almak için giriş yap",
 "Cập nhật kế hoạch":"Planı güncelle",
@@ -469,6 +470,7 @@
 "Mỗi từ có chỉ số <b>{ic} % còn nhớ</b> tính theo FSRS. Từ tụt dưới mục tiêu vào danh sách <b>Sắp quên</b>.":"Her kelimenin FSRS ile hesaplanan bir <b>{ic} %hatırlama</b> puanı vardır. Hedefinizin altına düşen kelimeler <b>Solan</b> listesine gider.",
 "Mỗi từ có chỉ số <b>🧠 % còn nhớ</b> tính theo FSRS. Từ tụt dưới mục tiêu vào danh sách <b>Sắp quên</b>.":"Her kelimenin FSRS ile hesaplanan bir <b>🧠 %hatırlama</b> puanı vardır. Hedefinizin altına düşen kelimeler <b>Solan</b> listesine gider.",
 "Một số từ bị lặp nhiều lần – xem gợi ý thay thế bên dưới.":"Bazı kelimeler çok fazla tekrarlanıyor; aşağıda önerilen alternatiflere bakın.",
+"Mới lưu gần đây":"Son kaydedilenler",
 "Mới {n} từ – cần ít nhất 150 từ.":"Yalnızca {n} kelime – en az 150 kelimeye ihtiyacınız var.",
 "Mời bạn dự tiệc tân gia":"Arkadaşı ev ısınma partisine davet etme",
 "Mở Lexkite để ôn flashcard hôm nay: {url}":"Bugünün bilgi kartlarını incelemek için Lexkite'ı açın: {url}",
@@ -979,7 +981,5 @@
 "Ước tính tự động dựa trên mật độ từ học thuật, collocation, từ nối, độ đa dạng và lặp từ – chỉ để tham khảo, không thay thế giám khảo.":"Akademik kelime yoğunluğuna, sıralamalara, bağlantılı kelimelere, sözcük çeşitliliğine ve tekrara dayalı otomatik tahmin; yalnızca referans amaçlıdır, sınav yapan kişinin yerine geçmez.",
 "Ủng hộ":"Lehte",
 "“Quên” = không nhớ ra → thẻ quay lại bước học (1 phút), độ ổn định giảm. “Khó” = nhớ ra nhưng vất vả → khoảng ôn tăng ít. Hãy trả lời trung thực – FSRS dựa vào đó để tính lịch tối ưu cho riêng bạn.":"\"Tekrar\" = hatırlayamadınız → kart öğrenme adımına (1 dakika) geri döner ve kararlılığı düşer. “Zor” = çaba harcayarak hatırladınız → aralık sadece biraz uzuyor. Dürüstçe cevap verin – FSRS bunu sizin için en iyi programı oluşturmak için kullanır.",
-"Mới lưu gần đây":"Son kaydedilenler",
-"Cần luyện thêm":"Çalışma gerekli",
 });
 })(typeof self !== 'undefined' ? self : this);

@@ -207,6 +207,7 @@
 "Cấp độ hiện tại":"Aktuelles Level",
 "Cấu trúc 4 đoạn":"4-Absatz-Struktur",
 "Cần cải thiện":"Verbesserungen",
+"Cần luyện thêm":"Mehr üben",
 "Cần trạng từ (-ly)":"Adverb nötig (-ly)",
 "Cần đăng nhập để nhận email":"Melden Sie sich an, um E-Mails zu erhalten",
 "Cập nhật kế hoạch":"Plan aktualisieren",
@@ -469,6 +470,7 @@
 "Mỗi từ có chỉ số <b>{ic} % còn nhớ</b> tính theo FSRS. Từ tụt dưới mục tiêu vào danh sách <b>Sắp quên</b>.":"Jedes Wort hat einen mit FSRS berechneten <b>{ic} % Erinnerungswert</b>. Wörter, die unter Ihrem Zielwert liegen, werden in die Liste <b>Fading</b> aufgenommen.",
 "Mỗi từ có chỉ số <b>🧠 % còn nhớ</b> tính theo FSRS. Từ tụt dưới mục tiêu vào danh sách <b>Sắp quên</b>.":"Jedes Wort hat einen mit FSRS berechneten <b>🧠 % Erinnerungswert</b>. Wörter, die unter Ihrem Zielwert liegen, werden in die Liste <b>Fading</b> aufgenommen.",
 "Một số từ bị lặp nhiều lần – xem gợi ý thay thế bên dưới.":"Einige Wörter werden häufig wiederholt – siehe unten die vorgeschlagenen Alternativen.",
+"Mới lưu gần đây":"Zuletzt gespeichert",
 "Mới {n} từ – cần ít nhất 150 từ.":"Nur {n} Wörter – Sie benötigen mindestens 150.",
 "Mời bạn dự tiệc tân gia":"Einen Freund zur Einweihungsparty einladen",
 "Mở Lexkite để ôn flashcard hôm nay: {url}":"Öffnen Sie Lexkite, um die heutigen Lernkarten zu überprüfen: {url}",
@@ -979,7 +981,5 @@
 "Ước tính tự động dựa trên mật độ từ học thuật, collocation, từ nối, độ đa dạng và lặp từ – chỉ để tham khảo, không thay thế giám khảo.":"Automatische Schätzung basierend auf akademischer Wortdichte, Kollokationen, Verknüpfungswörtern, lexikalischer Vielfalt und Wiederholung – nur als Referenz, kein Ersatz für einen Prüfer.",
 "Ủng hộ":"Dafür",
 "“Quên” = không nhớ ra → thẻ quay lại bước học (1 phút), độ ổn định giảm. “Khó” = nhớ ra nhưng vất vả → khoảng ôn tăng ít. Hãy trả lời trung thực – FSRS dựa vào đó để tính lịch tối ưu cho riêng bạn.":"„Noch einmal“ = Sie konnten sich nicht daran erinnern → die Karte geht zurück zum Lernschritt (1 Minute) und ihre Stabilität sinkt. „Schwer“ = Sie haben sich mühsam daran erinnert → das Intervall vergrößert sich nur wenig. Antworten Sie ehrlich – FSRS nutzt dies, um den besten Zeitplan für Sie zu erstellen.",
-"Mới lưu gần đây":"Zuletzt gespeichert",
-"Cần luyện thêm":"Mehr üben",
 });
 })(typeof self !== 'undefined' ? self : this);

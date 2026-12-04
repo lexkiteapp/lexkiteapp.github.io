@@ -207,6 +207,7 @@
 "Cấp độ hiện tại":"Niveau actuel",
 "Cấu trúc 4 đoạn":"Structure en 4 paragraphes",
 "Cần cải thiện":"À améliorer",
+"Cần luyện thêm":"À travailler",
 "Cần trạng từ (-ly)":"Adverbe requis (-ly)",
 "Cần đăng nhập để nhận email":"Connectez-vous pour recevoir des e-mails",
 "Cập nhật kế hoạch":"Mettre à jour le plan",
@@ -469,6 +470,7 @@
 "Mỗi từ có chỉ số <b>{ic} % còn nhớ</b> tính theo FSRS. Từ tụt dưới mục tiêu vào danh sách <b>Sắp quên</b>.":"Chaque mot a un score de <b>{ic} % de rappel</b> calculé avec FSRS. Les mots qui tombent en dessous de votre objectif vont dans la liste <b>Fading</b>.",
 "Mỗi từ có chỉ số <b>🧠 % còn nhớ</b> tính theo FSRS. Từ tụt dưới mục tiêu vào danh sách <b>Sắp quên</b>.":"Chaque mot a un score de <b>🧠 % de rappel</b> calculé avec FSRS. Les mots qui tombent en dessous de votre objectif vont dans la liste <b>Fading</b>.",
 "Một số từ bị lặp nhiều lần – xem gợi ý thay thế bên dưới.":"Certains mots sont beaucoup répétés – voir les alternatives suggérées ci-dessous.",
+"Mới lưu gần đây":"Enregistrés récemment",
 "Mới {n} từ – cần ít nhất 150 từ.":"Seulement {n} mots – il vous en faut au moins 150.",
 "Mời bạn dự tiệc tân gia":"Inviter un ami à une pendaison de crémaillère",
 "Mở Lexkite để ôn flashcard hôm nay: {url}":"Ouvrez Lexkite pour consulter les flashcards du jour : {url}",
@@ -979,7 +981,5 @@
 "Ước tính tự động dựa trên mật độ từ học thuật, collocation, từ nối, độ đa dạng và lặp từ – chỉ để tham khảo, không thay thế giám khảo.":"Estimation automatique basée sur la densité des mots académiques, les collocations, les mots de liaison, la variété lexicale et la répétition – à titre de référence uniquement et ne remplace pas un examinateur.",
 "Ủng hộ":"Pour",
 "“Quên” = không nhớ ra → thẻ quay lại bước học (1 phút), độ ổn định giảm. “Khó” = nhớ ra nhưng vất vả → khoảng ôn tăng ít. Hãy trả lời trung thực – FSRS dựa vào đó để tính lịch tối ưu cho riêng bạn.":"« Encore » = impossible de le rappeler → la carte repasse à l'étape d'apprentissage (1 min) et sa stabilité chute. « Difficile » = vous l'avez rappelé avec effort → l'intervalle ne s'allonge qu'un peu. Répondez honnêtement : le FSRS utilise cela pour établir le meilleur horaire pour vous.",
-"Mới lưu gần đây":"Enregistrés récemment",
-"Cần luyện thêm":"À travailler",
 });
 })(typeof self !== 'undefined' ? self : this);

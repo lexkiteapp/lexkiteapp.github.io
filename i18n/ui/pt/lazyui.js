@@ -207,6 +207,7 @@
 "Cấp độ hiện tại":"Nível atual",
 "Cấu trúc 4 đoạn":"Estrutura de 4 parágrafos",
 "Cần cải thiện":"A melhorar",
+"Cần luyện thêm":"Precisa praticar",
 "Cần trạng từ (-ly)":"Falta advérbio (-ly)",
 "Cần đăng nhập để nhận email":"Entre na conta para receber e-mails",
 "Cập nhật kế hoạch":"Atualizar plano",
@@ -469,6 +470,7 @@
 "Mỗi từ có chỉ số <b>{ic} % còn nhớ</b> tính theo FSRS. Từ tụt dưới mục tiêu vào danh sách <b>Sắp quên</b>.":"Cada palavra tem uma pontuação de <b>{ic}% de recall</b> calculada com FSRS. As palavras que ficam abaixo do seu alvo vão para a lista <b>Fading</b>.",
 "Mỗi từ có chỉ số <b>🧠 % còn nhớ</b> tính theo FSRS. Từ tụt dưới mục tiêu vào danh sách <b>Sắp quên</b>.":"Cada palavra tem uma pontuação de <b>🧠% de recall</b> calculada com FSRS. As palavras que ficam abaixo do seu alvo vão para a lista <b>Fading</b>.",
 "Một số từ bị lặp nhiều lần – xem gợi ý thay thế bên dưới.":"Algumas palavras são muito repetidas – veja as alternativas sugeridas abaixo.",
+"Mới lưu gần đây":"Salvos recentemente",
 "Mới {n} từ – cần ít nhất 150 từ.":"Apenas {n} palavras – você precisa de pelo menos 150.",
 "Mời bạn dự tiệc tân gia":"Convidar um amigo para a festa de inauguração da casa",
 "Mở Lexkite để ôn flashcard hôm nay: {url}":"Abra o Lexkite para revisar os flashcards de hoje: {url}",
@@ -979,7 +981,5 @@
 "Ước tính tự động dựa trên mật độ từ học thuật, collocation, từ nối, độ đa dạng và lặp từ – chỉ để tham khảo, không thay thế giám khảo.":"Estimativa automática baseada na densidade de palavras acadêmicas, colocações, palavras de ligação, variedade lexical e repetição – apenas para referência, não um substituto para um examinador.",
 "Ủng hộ":"A favor",
 "“Quên” = không nhớ ra → thẻ quay lại bước học (1 phút), độ ổn định giảm. “Khó” = nhớ ra nhưng vất vả → khoảng ôn tăng ít. Hãy trả lời trung thực – FSRS dựa vào đó để tính lịch tối ưu cho riêng bạn.":"“De novo” = você não conseguiu lembrar → o cartão volta para a etapa de aprendizagem (1 min) e sua estabilidade cai. “Difícil” = você lembrou com esforço → o intervalo aumenta apenas um pouco. Responda honestamente – o FSRS usa isso para criar o melhor cronograma para você.",
-"Mới lưu gần đây":"Salvos recentemente",
-"Cần luyện thêm":"Precisa praticar",
 });
 })(typeof self !== 'undefined' ? self : this);

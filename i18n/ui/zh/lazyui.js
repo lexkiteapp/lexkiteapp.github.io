@@ -207,6 +207,7 @@
 "Cấp độ hiện tại":"当前等级",
 "Cấu trúc 4 đoạn":"四段式结构",
 "Cần cải thiện":"待改进",
+"Cần luyện thêm":"需要加强",
 "Cần trạng từ (-ly)":"需要副词（-ly）",
 "Cần đăng nhập để nhận email":"登录后才能接收邮件",
 "Cập nhật kế hoạch":"更新计划",
@@ -469,6 +470,7 @@
 "Mỗi từ có chỉ số <b>{ic} % còn nhớ</b> tính theo FSRS. Từ tụt dưới mục tiêu vào danh sách <b>Sắp quên</b>.":"每个单词都有一个使用 FSRS 计算的 <b>{ic} % 召回率</b> 分数。低于目标的单词将进入 <b>Fading</b> 列表。",
 "Mỗi từ có chỉ số <b>🧠 % còn nhớ</b> tính theo FSRS. Từ tụt dưới mục tiêu vào danh sách <b>Sắp quên</b>.":"每个单词都有一个使用 FSRS 计算的 <b>🧠 % 召回率</b> 分数。低于目标的单词将进入 <b>Fading</b> 列表。",
 "Một số từ bị lặp nhiều lần – xem gợi ý thay thế bên dưới.":"有些词被多次重复——请参阅下面建议的替代词。",
+"Mới lưu gần đây":"最近保存",
 "Mới {n} từ – cần ít nhất 150 từ.":"只有 {n} 个字 – 您至少需要 150 个。",
 "Mời bạn dự tiệc tân gia":"邀请朋友参加乔迁派对",
 "Mở Lexkite để ôn flashcard hôm nay: {url}":"打开 Lexkite 复习今天的抽认卡：{url}",
@@ -979,7 +981,5 @@
 "Ước tính tự động dựa trên mật độ từ học thuật, collocation, từ nối, độ đa dạng và lặp từ – chỉ để tham khảo, không thay thế giám khảo.":"基于学术单词密度、搭配、连接词、词汇多样性和重复的自动估计——仅供参考，不能替代考官。",
 "Ủng hộ":"支持",
 "“Quên” = không nhớ ra → thẻ quay lại bước học (1 phút), độ ổn định giảm. “Khó” = nhớ ra nhưng vất vả → khoảng ôn tăng ít. Hãy trả lời trung thực – FSRS dựa vào đó để tính lịch tối ưu cho riêng bạn.":"“再次”=你无法回忆起它→卡片返回到学习步骤（1分钟）并且其稳定性下降。 “难”=你费了很大力气才回忆起来→间隔只增长了一点点。诚实回答 – FSRS 使用此为您制定最佳时间表。",
-"Mới lưu gần đây":"最近保存",
-"Cần luyện thêm":"需要加强",
 });
 })(typeof self !== 'undefined' ? self : this);

@@ -207,6 +207,7 @@
 "Cấp độ hiện tại":"Nivel actual",
 "Cấu trúc 4 đoạn":"Estructura de 4 párrafos",
 "Cần cải thiện":"A mejorar",
+"Cần luyện thêm":"Necesita práctica",
 "Cần trạng từ (-ly)":"Falta adverbio (-ly)",
 "Cần đăng nhập để nhận email":"Inicia sesión para recibir correos",
 "Cập nhật kế hoạch":"Actualizar plan",
@@ -469,6 +470,7 @@
 "Mỗi từ có chỉ số <b>{ic} % còn nhớ</b> tính theo FSRS. Từ tụt dưới mục tiêu vào danh sách <b>Sắp quên</b>.":"Cada palabra tiene una puntuación de <b>{ic} % de recuperación</b> calculada con FSRS. Las palabras que caen por debajo de tu objetivo van a la lista <b>Desvanecimiento</b>.",
 "Mỗi từ có chỉ số <b>🧠 % còn nhớ</b> tính theo FSRS. Từ tụt dưới mục tiêu vào danh sách <b>Sắp quên</b>.":"Cada palabra tiene una puntuación de <b>🧠 % de recuperación</b> calculada con FSRS. Las palabras que caen por debajo de tu objetivo van a la lista <b>Desvanecimiento</b>.",
 "Một số từ bị lặp nhiều lần – xem gợi ý thay thế bên dưới.":"Algunas palabras se repiten mucho; consulta las alternativas sugeridas a continuación.",
+"Mới lưu gần đây":"Guardado recientemente",
 "Mới {n} từ – cần ít nhất 150 từ.":"Solo {n} palabras; necesitas al menos 150.",
 "Mời bạn dự tiệc tân gia":"Invitar a un amigo a la fiesta de inauguración de tu casa",
 "Mở Lexkite để ôn flashcard hôm nay: {url}":"Abre Lexkite para revisar las flashcards de hoy: {url}",
@@ -979,7 +981,5 @@
 "Ước tính tự động dựa trên mật độ từ học thuật, collocation, từ nối, độ đa dạng và lặp từ – chỉ để tham khảo, không thay thế giám khảo.":"Estimación automática basada en la densidad de palabras académicas, colocaciones, palabras de enlace, variedad léxica y repetición, solo como referencia, no como sustituto de un examinador.",
 "Ủng hộ":"A favor",
 "“Quên” = không nhớ ra → thẻ quay lại bước học (1 phút), độ ổn định giảm. “Khó” = nhớ ra nhưng vất vả → khoảng ôn tăng ít. Hãy trả lời trung thực – FSRS dựa vào đó để tính lịch tối ưu cho riêng bạn.":"“Otra vez” = no pudiste recordarla → la tarjeta vuelve al paso de aprendizaje (1 min) y su estabilidad cae. “Difícil” = lo recordaste con esfuerzo → el intervalo crece sólo un poco. Responde honestamente: FSRS utiliza esto para crear el mejor cronograma para ti.",
-"Mới lưu gần đây":"Guardado recientemente",
-"Cần luyện thêm":"Necesita práctica",
 });
 })(typeof self !== 'undefined' ? self : this);
