@@ -13,7 +13,7 @@
 2. Băm (`RENDER_VER` + giọng + chữ từng khối) trùng JSON cũ → bỏ qua. Đổi cách dựng → tăng `RENDER_VER`.
 3. Tệp → Release `listen-<lang>` ngay sau mỗi bài (`--clobber`, thử lại 4 lần; ≥900 tệp → `listen-<lang>-2`…). Job `publish` gộp mốc → `content/blog/listen/<lang>/<slug>.json` → main (`push-main.sh`).
    JSON: `{v,h,lang,voice,codec,dur,src,b:[[khóa khối,[[a,b,t0,t1],…]],…]}` – a/b = vị trí ký tự trong chữ đã chuẩn hoá của khối, t = 1/100 s.
-4. `build-blog.mjs`: bài có JSON → nút + CSS + loader nhỏ, chép JSON thành `/<lang>/blog/<slug>/listen.json`. Bài không có → 0 byte.
+4. `build-blog.mjs`: bài có JSON → nút + CSS + loader nhỏ, chép JSON thành `/<lang>/blog/<slug>/listen.json`. Bài chưa có → nút tắt "Sắp có" (chỉ CSS nút, không script).
 5. Bấm nút: loader tạo `<audio>` và `play()` NGAY trong cú chạm (iOS), rồi nạp `/js/blog-listen.js`: thanh cố định dưới màn hình (lùi/tới theo câu, phát/dừng, tua, "còn m:ss", tốc độ giữ cao độ, tên "Giọng AI …" – mỗi ngôn ngữ một giọng nên không có danh sách chọn, nút đóng),
    tô câu bằng CSS Custom Highlight (trình duyệt cũ: tô cả khối), nhớ vị trí (`localStorage lk.listen:<path>`).
    Tệp lỗi → chỉ giọng tự nhiên của máy (tên Natural/Neural/Premium/Enhanced), không có → "Audio coming soon". Không dùng giọng máy mặc định.
@@ -22,7 +22,7 @@
 ## Ngôn ngữ và giấy phép
 - en: Kokoro-82M `af_heart` (Apache-2.0). vi: VieNeu-TTS **v3 Turbo** `Hải Đăng` (Apache-2.0; model card cho phép dùng thương mại giọng preset).
   KHÔNG dùng VieNeu-TTS bản cũ/GGUF 0.3B (dữ liệu CC-BY-NC).
-- Hàng đợi: mỗi lượt một ngôn ngữ (≤8 shard cho cả hệ thống), xong thì tự gọi ngôn ngữ kế. Ngôn ngữ chưa có giọng: nút ẩn.
+- Hàng đợi: mỗi lượt một ngôn ngữ (≤8 shard cho cả hệ thống), xong thì tự gọi ngôn ngữ kế. Ngôn ngữ chưa có giọng: nút "Sắp có".
 
 ## Lựa chọn khác brief (đã đo)
 - **Mốc câu không qua jsDelivr**: repo chính 1,6 GB, jsDelivr trả 403 "Package size exceeded the configured limit of 50 MB" → mốc đi cùng trang (cùng gốc, tải lười).

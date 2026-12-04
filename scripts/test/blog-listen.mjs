@@ -29,7 +29,7 @@ assert.ok(tr.length < SR * 1.2 && tr.length > SR * 0.95, `gọt lặng: ${tr.len
 assert.ok(Math.abs(tr[0]) < 1e-3 && Math.abs(tr[tr.length - 1]) < 1e-3, 'fade đầu/cuối');
 
 // nút chỉ ở bài có tiếng; thời lượng "~N min"; nhãn đúng ngôn ngữ; loader tạo <audio> trong cú chạm
-assert.equal(listenOf({ lang: 'en', slug: 'x' }, () => null), null, 'bài chưa có tiếng → không có nút');
+for (const bad of [null, '{', '{}']) { const s = listenOf({ lang: 'vi', slug: 'x' }, () => bad); assert.match(s.button, /disabled/); assert.match(s.button, /Sắp có/); assert.doesNotMatch(s.button, /data-listen|data-src/); assert.equal(s.json, null, 'chưa có tiếng → không mốc, không loader'); }
 const doc = JSON.stringify({ v: 1, src: audioUrl('en', 'x'), dur: 437, b: [] }), ls = listenOf({ lang: 'vi', slug: 'x' }, () => doc);
 assert.match(ls.button, /data-listen/); assert.match(ls.button, /~7 phút/); assert.match(ls.button, /Nghe bài/);
 assert.match(ls.button, /data-src="https:\/\/github\.com\/lexkiteapp\/lexkiteapp\.github\.io\/releases\/download\/listen-en\/x\.m4a"/);
@@ -47,7 +47,7 @@ assert.equal(textHash('en', ['a']), '8a3423d65504142a', 'thêm ngôn ngữ khôn
 
 // build-blog nối đủ: nút, CSS, loader, chép listen.json
 const bb = fs.readFileSync('scripts/build-blog.mjs', 'utf8');
-for (const s of ['listenOf(p)', "listen ? listen.button : ''", 'LISTEN_CSS', 'LISTEN_LOADER', "'listen.json'"]) assert.ok(bb.includes(s), `build-blog thiếu ${s}`);
+for (const s of ['listenOf(p)', 'listen.button', 'listen.css', 'listen.json ? LISTEN_LOADER', 'LISTEN_LOADER', "'listen.json'"]) assert.ok(bb.includes(s), `build-blog thiếu ${s}`);
 for (const s of PILOT.en) assert.ok(fs.existsSync(`content/blog/en/${s}.md`), `bài thử nghiệm không tồn tại: ${s}`);
 assert.equal(jsonPath('en', 'a'), 'content/blog/listen/en/a.json');
 
