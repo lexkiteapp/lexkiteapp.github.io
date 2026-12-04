@@ -1,0 +1,46 @@
+{
+ "_doc": "Bảng tối cho phrases (ref tối cũ là bản sao bản sáng): màu theo token tối brand/tokens.json; dựng bằng dark-from-light.mjs phrases.",
+ "config": {},
+ "hex": {},
+ "cls": {
+  "bg-canvas": "bg-[#0E191C]",
+  "bg-canvas/95": "bg-[#0E191C]/95",
+  "from-canvas": "from-[#0E191C]",
+  "via-canvas/95": "via-[#0E191C]/95",
+  "bg-canvas-subtle": "bg-[#1D2F33]",
+  "bg-canvas-subtle/80": "bg-[#1D2F33]/80",
+  "hover:bg-canvas-subtle": "hover:bg-[#263A3F]",
+  "bg-card": "bg-[#162528]",
+  "bg-card/95": "bg-[#162528]/95",
+  "hover:bg-white": "hover:bg-[#263A3F]",
+  "border-border-warm": "border-[#2A3F44]",
+  "border-border-warm/60": "border-[#2A3F44]/60",
+  "border-border-warm/70": "border-[#2A3F44]/70",
+  "border-border-warm/80": "border-[#2A3F44]/80",
+  "text-ink": "text-[#EAF2F2]",
+  "text-ink-muted": "text-[#A3B9B7]",
+  "text-ink-subtle": "text-[#A3B9B7]",
+  "text-deep-teal": "text-[#EAF2F2]",
+  "selection:text-deep-teal": "selection:text-[#EAF2F2]",
+  "text-teal-accent": "text-[#5FD0C4]",
+  "hover:text-teal-accent": "hover:text-[#5FD0C4]",
+  "bg-teal-soft": "bg-[#10302F]",
+  "hover:bg-teal-soft": "hover:bg-[#10302F]",
+  "selection:bg-teal-soft": "selection:bg-[#10302F]",
+  "border-teal-border": "border-[#2A3F44]",
+  "hover:border-teal-border": "hover:border-[#2BA39A]",
+  "border-deep-teal/20": "border-[#2BA39A]/20",
+  "bg-deep-teal": "bg-[#1F7A75]",
+  "hover:bg-[#10302F]": "hover:bg-[#17595A]",
+  "bg-coral-soft": "bg-[#3A221C]",
+  "text-coral": "text-[#FF8466]",
+  "shadow-tactile-sm": "shadow-[0_2px_0_0_#0A1517]",
+  "shadow-tactile-card": "shadow-[0_4px_0_0_#0A1517]"
+ },
+ "raw": [
+  [
+   "background-color: #FBF7F1;\n      color: #1A292C;",
+   "background-color: #0E191C;\n      color: #EAF2F2;"
+  ]
+ ]
+}
