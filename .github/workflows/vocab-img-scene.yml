@@ -524,8 +524,10 @@ jobs:
           ACC=$(node -p "require('./m/fill-report.json').accepted" 2>/dev/null || echo 0)
           echo "chuỗi: còn $G nghĩa vẽ được (cần ≥ $VIMG_MIN_GAPS) · lượt vừa nhận $ACC ảnh (cần ≥ $VIMG_MIN_ACC)"
           [ "$G" -ge "$VIMG_MIN_GAPS" ] && [ "$ACC" -ge "$VIMG_MIN_ACC" ] || { echo "⏹ dừng chuỗi: hết việc thật (cron kế tiếp)"; exit 0; }
-          bash scripts/ci/gh-retry.sh gh workflow run vocab-img-scene.yml -R ${{ github.repository }} --ref main -f mode=fill -f shards=10 -f max_gc=6000 -f variants=6 -f provider=cf
-          echo "↻ đã gọi lượt fill kế tiếp"
+          # free-tier guard có thể tắt workflow giữa lượt (04/12: 422 → đỏ dù 935 ảnh đã công bố) → dừng chuỗi, không đỏ; lỗi khác vẫn đỏ
+          if out=$(bash scripts/ci/gh-retry.sh gh workflow run vocab-img-scene.yml -R ${{ github.repository }} --ref main -f mode=fill -f shards=10 -f max_gc=6000 -f variants=6 -f provider=cf 2>&1); then echo "↻ đã gọi lượt fill kế tiếp"
+          elif grep -q 'disabled workflow' <<<"$out"; then echo "::warning::workflow đang bị tắt (free-tier guard) – dừng chuỗi, cron/guard bật lại sẽ nối"
+          else echo "$out"; exit 1; fi
   labfeat:
     # đặc trưng giám khảo CẢNH (CLIP↔câu, chú thích↔câu, thị giác có/không) cho ảnh của lượt cũ đã gán nhãn – đầu vào calibrate_scene.py
     needs: plan
