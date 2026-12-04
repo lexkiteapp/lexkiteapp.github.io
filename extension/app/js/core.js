@@ -445,7 +445,7 @@
     },
     // Đóng băng chuỗi: NGUỒN DUY NHẤT = game (app.js applyFreeze/offerRescue): freezes = lượt còn (≤ 2, +1/7 ngày chuỗi),
     // frozen = { 'YYYY-MM-DD': 1 } ngày được giữ chuỗi, freezeSaved = ngày tự dùng gần nhất (streak-ui.js).
-    freezeInfo(g) { g = g || {}; return { left: +g.freezes || 0, max: 2, used: Object.keys(g.frozen || {}).sort().slice(-7), lastSave: g.freezeSaved || '' }; },
+    freezeInfo(g) { g = g || {}; return { left: +g.freezes || 0, max: 2, used: Object.keys(g.frozen || {}).sort().slice(-7), lastSave: g.freezeSaved || '', savedN: +g.freezeSavedN || 1 }; }, // savedN = số ngày tự đóng băng lần gần nhất (1–2)
   };
 
   // ---------- Cụm hay gặp tải lười (col) ----------
@@ -486,13 +486,18 @@
       while (days.has(todayKey(d))) { n++; d.setDate(d.getDate() - 1); }
       return n;
     },
-    /** Ngày cần tự đóng băng (lỡ đúng hôm qua, hôm kia có học, còn lượt) → khóa ngày, không thì '' */
-    freezeDay(game, days, now) {
-      if (!((game && game.freezes) > 0)) return '';
-      const d = new Date(now == null ? Date.now() : now); d.setDate(d.getDate() - 1);
-      const y = todayKey(d); d.setDate(d.getDate() - 1);
-      return !days.has(y) && days.has(todayKey(d)) ? y : '';
+    /** Ngày cần tự đóng băng (P1-11, 04/12): lỡ 1–2 ngày LIỀN ngay trước hôm nay, trước đó có học, còn ĐỦ lượt cho mọi ngày lỡ → [khóa ngày cũ → mới];
+     *  thiếu lượt / lỡ ≥ 3 ngày / hôm qua có học → []. Bản cũ chỉ cứu đúng 1 ngày (lỡ 2 ngày dù còn 2 lượt vẫn mất chuỗi). */
+    freezeDays(game, days, now) {
+      const left = +(game && game.freezes) || 0, d = new Date(now == null ? Date.now() : now), miss = [];
+      if (!left) return [];
+      for (let i = 0; i < 3; i++) { d.setDate(d.getDate() - 1); const k = todayKey(d); if (days.has(k)) return miss.length && miss.length <= left ? miss.reverse() : []; miss.push(k); }
+      return [];
     },
+    /** Quà bài đầu tiên: 1 lượt đóng băng, MỘT LẦN ĐỜI (cờ game.freezeWelcome, đồng bộ qua game) khi xong bài đầu (thưởng có quizzes) */
+    welcomeDue: (game, delta) => !(game && game.freezeWelcome) && !!(delta && delta.quizzes > 0),
+    /** Tuần đầu học (ngày học sớm nhất trong 7 ngày qua) → hộp cứu chuỗi hỏi cả khi chuỗi trước chỉ 1 ngày */
+    firstWeek(days, now) { const d = new Date(now == null ? Date.now() : now); d.setDate(d.getDate() - 7); const lim = todayKey(d); let min = ''; for (const k of days) if (!min || k < min) min = k; return !!min && min >= lim; },
     /** Đến mốc 7/14/21… → +1 lượt (≤ 2). Đã tặng cho mốc này của CHUỖI NÀY ⇔ freezeOn = hôm nay (mốc n của một chuỗi rơi đúng 1 ngày).
      *  Trước đây so freezeAt === n → chuỗi MỚI chạm lại 7 ngày (sau khi đứt) không bao giờ được tặng nữa. */
     grantDue(game, st, now) {

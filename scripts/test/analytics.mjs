@@ -84,6 +84,12 @@ ok(!sql.prepare("SELECT 1 FROM errors WHERE msg LIKE 'dev %'").get(), 'lỗi JS 
 await hit({ t: 'e', msg: 'devref', src: 'x.js' }, { headers: { Referer: 'https://fix-x.lexkite.pages.dev/app/#/say' } }); ok(!sql.prepare("SELECT 1 FROM errors WHERE msg = 'devref'").get(), 'lỗi JS có Referer preview không ghi');
 for (const o of ['https://lexkite.com', 'https://lexkite.pages.dev', 'chrome-extension://lgjmmabcdefghijklmnopabcdefghijk', 'https://localhost', 'capacitor://localhost']) await hit({ t: 'e', msg: 'prod ' + o, src: 'x.js' }, { headers: { Origin: o } });
 ok(sql.prepare("SELECT COUNT(*) AS n FROM errors WHERE msg LIKE 'prod %'").get().n === 5, 'lỗi JS từ lexkite.com / add-on / app native vẫn ghi');
+// 04/12 (P1-11 review-errors): lỗi JS mang ver = nền tảng:mã băm bản dựng → bảng errors tách lỗi bản cũ (bộ nhớ đệm/app chưa cập nhật) với bản live
+await hit({ t: 'e', msg: 'verx', src: 'x.js', ver: 'web:0123abcd45' }, { headers: { Origin: 'https://lexkite.com' } });
+ok((sql.prepare("SELECT ver FROM errors WHERE msg = 'verx'").get() || {}).ver === 'web:0123abcd45', 'lỗi JS: ghi cột ver (nền tảng + mã băm bản dựng)');
+{ const appS = (await import('node:fs')).readFileSync(new URL('../../web/js/app.js', import.meta.url), 'utf8'), { hashedName } = await import('../build-hash.mjs');
+  const re = /find\(x => \/(.+?)\/\.test\(x\)\)/.exec(appS.slice(appS.indexOf('const verOf')));
+  ok(/ver: ver \|\| \(ver = verOf\(\)\)/.test(appS) && re && new RegExp(re[1]).test('/' + hashedName('js/app.js', '0123abcd45')), 'app.js gửi ver; mẫu nhận tên app.js theo mã băm khớp build-hash.mjs (hashedName)'); }
 await hit({ t: 'x', vid: 'extciaaaaaa', ev: { install: 1 } }, { asn: 8075 }); ok(!sql.prepare("SELECT 1 FROM ext_events WHERE kind = 'install'").get(), 'add-on cài trên CI không tính lượt cài');
 
 // ---------- 3) Gộp trùng theo sid · bot không "hoá người" · trang quản trị ----------
