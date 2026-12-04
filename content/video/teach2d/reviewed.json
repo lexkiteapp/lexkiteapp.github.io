@@ -74082,6 +74082,586 @@
     "w": "Same sentence. Just a little practice every day.",
     "c": "Save this. Free on lexkite.com."
    }
+  },
+  "t2_open_checkin": {
+   "template": "react",
+   "hook": "Your first time at the airport?",
+   "hook_true": true,
+   "script_reviewed": true,
+   "reviewer": "Claude (independent American English review 04/12: hook, lines, meaning, quiz; check-in meaning line fixed as advised; audio not heard)",
+   "script": {
+    "h": "Your first time at the airport?",
+    "p": "Hi, I'd like to check in.",
+    "m": "I'm here for my flight.",
+    "q": "Quick quiz! At the desk, say…",
+    "a": "I'd like to check in.",
+    "c": "Save this. Free on lexkite.com."
+   }
+  },
+  "t2_open_booked": {
+   "template": "react",
+   "hook": "No room at the hotel tonight?",
+   "hook_true": true,
+   "script_reviewed": true,
+   "reviewer": "Claude (independent American English review 04/12: hook, lines, meaning, quiz; check-in meaning line fixed as advised; audio not heard)",
+   "script": {
+    "h": "No room at the hotel tonight?",
+    "p": "Sorry, we're fully booked.",
+    "m": "We have no rooms left tonight.",
+    "q": "Quick quiz! The hotel has no rooms. It's…",
+    "a": "It's fully booked.",
+    "c": "Save this. Free on lexkite.com."
+   }
+  },
+  "t2o_vi_checkin": {
+   "template": "react",
+   "hook": "Your first time at the airport?",
+   "hook_true": true,
+   "script_reviewed": true,
+   "machine": true,
+   "reviewer": "same English script as t2_open_checkin (reviewed) · L1: page-language texts = 2-judge translations (say-native translate.mjs), vi hand-written + hand frames, native-qa.mjs",
+   "script": {
+    "h": "Your first time at the airport?",
+    "p": "Hi, I'd like to check in.",
+    "m": "I'm here for my flight.",
+    "q": "Quick quiz! At the desk, say…",
+    "a": "I'd like to check in.",
+    "c": "Save this. Free on lexkite.com."
+   },
+   "gates": {
+    "data": true,
+    "level": true,
+    "hook": true,
+    "dup": true
+   }
+  },
+  "t2o_vi_fullybooked": {
+   "template": "react",
+   "hook": "No room at the hotel tonight?",
+   "hook_true": true,
+   "script_reviewed": true,
+   "machine": true,
+   "reviewer": "same English script as t2_open_booked (reviewed) · L1: page-language texts = 2-judge translations (say-native translate.mjs), vi hand-written + hand frames, native-qa.mjs",
+   "script": {
+    "h": "No room at the hotel tonight?",
+    "p": "Sorry, we're fully booked.",
+    "m": "We have no rooms left tonight.",
+    "q": "Quick quiz! The hotel has no rooms. It's…",
+    "a": "It's fully booked.",
+    "c": "Save this. Free on lexkite.com."
+   },
+   "gates": {
+    "data": true,
+    "level": true,
+    "hook": true,
+    "dup": true
+   }
+  },
+  "t2o_ar_checkin": {
+   "template": "react",
+   "hook": "Your first time at the airport?",
+   "hook_true": true,
+   "script_reviewed": true,
+   "machine": true,
+   "reviewer": "same English script as t2_open_checkin (reviewed) · L1: page-language texts = 2-judge translations (say-native translate.mjs), vi hand-written + hand frames, native-qa.mjs",
+   "gates": {
+    "data": true,
+    "level": true,
+    "hook": true,
+    "dup": true
+   },
+   "script": {
+    "h": "Your first time at the airport?",
+    "p": "Hi, I'd like to check in.",
+    "m": "I'm here for my flight.",
+    "q": "Quick quiz! At the desk, say…",
+    "a": "I'd like to check in.",
+    "c": "Save this. Free on lexkite.com."
+   }
+  },
+  "t2o_de_checkin": {
+   "template": "react",
+   "hook": "Your first time at the airport?",
+   "hook_true": true,
+   "script_reviewed": true,
+   "machine": true,
+   "reviewer": "same English script as t2_open_checkin (reviewed) · L1: page-language texts = 2-judge translations (say-native translate.mjs), vi hand-written + hand frames, native-qa.mjs",
+   "gates": {
+    "data": true,
+    "level": true,
+    "hook": true,
+    "dup": true
+   },
+   "script": {
+    "h": "Your first time at the airport?",
+    "p": "Hi, I'd like to check in.",
+    "m": "I'm here for my flight.",
+    "q": "Quick quiz! At the desk, say…",
+    "a": "I'd like to check in.",
+    "c": "Save this. Free on lexkite.com."
+   }
+  },
+  "t2o_es_checkin": {
+   "template": "react",
+   "hook": "Your first time at the airport?",
+   "hook_true": true,
+   "script_reviewed": true,
+   "machine": true,
+   "reviewer": "same English script as t2_open_checkin (reviewed) · L1: page-language texts = 2-judge translations (say-native translate.mjs), vi hand-written + hand frames, native-qa.mjs",
+   "gates": {
+    "data": true,
+    "level": true,
+    "hook": true,
+    "dup": true
+   },
+   "script": {
+    "h": "Your first time at the airport?",
+    "p": "Hi, I'd like to check in.",
+    "m": "I'm here for my flight.",
+    "q": "Quick quiz! At the desk, say…",
+    "a": "I'd like to check in.",
+    "c": "Save this. Free on lexkite.com."
+   }
+  },
+  "t2o_fr_checkin": {
+   "template": "react",
+   "hook": "Your first time at the airport?",
+   "hook_true": true,
+   "script_reviewed": true,
+   "machine": true,
+   "reviewer": "same English script as t2_open_checkin (reviewed) · L1: page-language texts = 2-judge translations (say-native translate.mjs), vi hand-written + hand frames, native-qa.mjs",
+   "gates": {
+    "data": true,
+    "level": true,
+    "hook": true,
+    "dup": true
+   },
+   "script": {
+    "h": "Your first time at the airport?",
+    "p": "Hi, I'd like to check in.",
+    "m": "I'm here for my flight.",
+    "q": "Quick quiz! At the desk, say…",
+    "a": "I'd like to check in.",
+    "c": "Save this. Free on lexkite.com."
+   }
+  },
+  "t2o_ko_checkin": {
+   "template": "react",
+   "hook": "Your first time at the airport?",
+   "hook_true": true,
+   "script_reviewed": true,
+   "machine": true,
+   "reviewer": "same English script as t2_open_checkin (reviewed) · L1: page-language texts = 2-judge translations (say-native translate.mjs), vi hand-written + hand frames, native-qa.mjs",
+   "gates": {
+    "data": true,
+    "level": true,
+    "hook": true,
+    "dup": true
+   },
+   "script": {
+    "h": "Your first time at the airport?",
+    "p": "Hi, I'd like to check in.",
+    "m": "I'm here for my flight.",
+    "q": "Quick quiz! At the desk, say…",
+    "a": "I'd like to check in.",
+    "c": "Save this. Free on lexkite.com."
+   }
+  },
+  "t2o_th_checkin": {
+   "template": "react",
+   "hook": "Your first time at the airport?",
+   "hook_true": true,
+   "script_reviewed": true,
+   "machine": true,
+   "reviewer": "same English script as t2_open_checkin (reviewed) · L1: page-language texts = 2-judge translations (say-native translate.mjs), vi hand-written + hand frames, native-qa.mjs",
+   "gates": {
+    "data": true,
+    "level": true,
+    "hook": true,
+    "dup": true
+   },
+   "script": {
+    "h": "Your first time at the airport?",
+    "p": "Hi, I'd like to check in.",
+    "m": "I'm here for my flight.",
+    "q": "Quick quiz! At the desk, say…",
+    "a": "I'd like to check in.",
+    "c": "Save this. Free on lexkite.com."
+   }
+  },
+  "t2o_tr_checkin": {
+   "template": "react",
+   "hook": "Your first time at the airport?",
+   "hook_true": true,
+   "script_reviewed": true,
+   "machine": true,
+   "reviewer": "same English script as t2_open_checkin (reviewed) · L1: page-language texts = 2-judge translations (say-native translate.mjs), vi hand-written + hand frames, native-qa.mjs",
+   "gates": {
+    "data": true,
+    "level": true,
+    "hook": true,
+    "dup": true
+   },
+   "script": {
+    "h": "Your first time at the airport?",
+    "p": "Hi, I'd like to check in.",
+    "m": "I'm here for my flight.",
+    "q": "Quick quiz! At the desk, say…",
+    "a": "I'd like to check in.",
+    "c": "Save this. Free on lexkite.com."
+   }
+  },
+  "t2o_zh_checkin": {
+   "template": "react",
+   "hook": "Your first time at the airport?",
+   "hook_true": true,
+   "script_reviewed": true,
+   "machine": true,
+   "reviewer": "same English script as t2_open_checkin (reviewed) · L1: page-language texts = 2-judge translations (say-native translate.mjs), vi hand-written + hand frames, native-qa.mjs",
+   "gates": {
+    "data": true,
+    "level": true,
+    "hook": true,
+    "dup": true
+   },
+   "script": {
+    "h": "Your first time at the airport?",
+    "p": "Hi, I'd like to check in.",
+    "m": "I'm here for my flight.",
+    "q": "Quick quiz! At the desk, say…",
+    "a": "I'd like to check in.",
+    "c": "Save this. Free on lexkite.com."
+   }
+  },
+  "t2o_ar_fullybooked": {
+   "template": "react",
+   "hook": "No room at the hotel tonight?",
+   "hook_true": true,
+   "script_reviewed": true,
+   "machine": true,
+   "reviewer": "same English script as t2_open_booked (reviewed) · L1: page-language texts = 2-judge translations (say-native translate.mjs), vi hand-written + hand frames, native-qa.mjs",
+   "gates": {
+    "data": true,
+    "level": true,
+    "hook": true,
+    "dup": true
+   },
+   "script": {
+    "h": "No room at the hotel tonight?",
+    "p": "Sorry, we're fully booked.",
+    "m": "We have no rooms left tonight.",
+    "q": "Quick quiz! The hotel has no rooms. It's…",
+    "a": "It's fully booked.",
+    "c": "Save this. Free on lexkite.com."
+   }
+  },
+  "t2o_es_fullybooked": {
+   "template": "react",
+   "hook": "No room at the hotel tonight?",
+   "hook_true": true,
+   "script_reviewed": true,
+   "machine": true,
+   "reviewer": "same English script as t2_open_booked (reviewed) · L1: page-language texts = 2-judge translations (say-native translate.mjs), vi hand-written + hand frames, native-qa.mjs",
+   "gates": {
+    "data": true,
+    "level": true,
+    "hook": true,
+    "dup": true
+   },
+   "script": {
+    "h": "No room at the hotel tonight?",
+    "p": "Sorry, we're fully booked.",
+    "m": "We have no rooms left tonight.",
+    "q": "Quick quiz! The hotel has no rooms. It's…",
+    "a": "It's fully booked.",
+    "c": "Save this. Free on lexkite.com."
+   }
+  },
+  "t2o_fr_fullybooked": {
+   "template": "react",
+   "hook": "No room at the hotel tonight?",
+   "hook_true": true,
+   "script_reviewed": true,
+   "machine": true,
+   "reviewer": "same English script as t2_open_booked (reviewed) · L1: page-language texts = 2-judge translations (say-native translate.mjs), vi hand-written + hand frames, native-qa.mjs",
+   "gates": {
+    "data": true,
+    "level": true,
+    "hook": true,
+    "dup": true
+   },
+   "script": {
+    "h": "No room at the hotel tonight?",
+    "p": "Sorry, we're fully booked.",
+    "m": "We have no rooms left tonight.",
+    "q": "Quick quiz! The hotel has no rooms. It's…",
+    "a": "It's fully booked.",
+    "c": "Save this. Free on lexkite.com."
+   }
+  },
+  "t2o_id_fullybooked": {
+   "template": "react",
+   "hook": "No room at the hotel tonight?",
+   "hook_true": true,
+   "script_reviewed": true,
+   "machine": true,
+   "reviewer": "same English script as t2_open_booked (reviewed) · L1: page-language texts = 2-judge translations (say-native translate.mjs), vi hand-written + hand frames, native-qa.mjs",
+   "gates": {
+    "data": true,
+    "level": true,
+    "hook": true,
+    "dup": true
+   },
+   "script": {
+    "h": "No room at the hotel tonight?",
+    "p": "Sorry, we're fully booked.",
+    "m": "We have no rooms left tonight.",
+    "q": "Quick quiz! The hotel has no rooms. It's…",
+    "a": "It's fully booked.",
+    "c": "Save this. Free on lexkite.com."
+   }
+  },
+  "t2o_ko_fullybooked": {
+   "template": "react",
+   "hook": "No room at the hotel tonight?",
+   "hook_true": true,
+   "script_reviewed": true,
+   "machine": true,
+   "reviewer": "same English script as t2_open_booked (reviewed) · L1: page-language texts = 2-judge translations (say-native translate.mjs), vi hand-written + hand frames, native-qa.mjs",
+   "gates": {
+    "data": true,
+    "level": true,
+    "hook": true,
+    "dup": true
+   },
+   "script": {
+    "h": "No room at the hotel tonight?",
+    "p": "Sorry, we're fully booked.",
+    "m": "We have no rooms left tonight.",
+    "q": "Quick quiz! The hotel has no rooms. It's…",
+    "a": "It's fully booked.",
+    "c": "Save this. Free on lexkite.com."
+   }
+  },
+  "t2o_th_fullybooked": {
+   "template": "react",
+   "hook": "No room at the hotel tonight?",
+   "hook_true": true,
+   "script_reviewed": true,
+   "machine": true,
+   "reviewer": "same English script as t2_open_booked (reviewed) · L1: page-language texts = 2-judge translations (say-native translate.mjs), vi hand-written + hand frames, native-qa.mjs",
+   "gates": {
+    "data": true,
+    "level": true,
+    "hook": true,
+    "dup": true
+   },
+   "script": {
+    "h": "No room at the hotel tonight?",
+    "p": "Sorry, we're fully booked.",
+    "m": "We have no rooms left tonight.",
+    "q": "Quick quiz! The hotel has no rooms. It's…",
+    "a": "It's fully booked.",
+    "c": "Save this. Free on lexkite.com."
+   }
+  },
+  "t2o_zh_fullybooked": {
+   "template": "react",
+   "hook": "No room at the hotel tonight?",
+   "hook_true": true,
+   "script_reviewed": true,
+   "machine": true,
+   "reviewer": "same English script as t2_open_booked (reviewed) · L1: page-language texts = 2-judge translations (say-native translate.mjs), vi hand-written + hand frames, native-qa.mjs",
+   "gates": {
+    "data": true,
+    "level": true,
+    "hook": true,
+    "dup": true
+   },
+   "script": {
+    "h": "No room at the hotel tonight?",
+    "p": "Sorry, we're fully booked.",
+    "m": "We have no rooms left tonight.",
+    "q": "Quick quiz! The hotel has no rooms. It's…",
+    "a": "It's fully booked.",
+    "c": "Save this. Free on lexkite.com."
+   }
+  },
+  "t2o_hi_checkin": {
+   "template": "react",
+   "hook": "Your first time at the airport?",
+   "hook_true": true,
+   "script_reviewed": true,
+   "machine": true,
+   "reviewer": "same English script as t2_open_checkin (reviewed) · L1: page-language texts = 2-judge translations (say-native translate.mjs), vi hand-written + hand frames, native-qa.mjs",
+   "gates": {
+    "data": true,
+    "level": true,
+    "hook": true,
+    "dup": true
+   },
+   "script": {
+    "h": "Your first time at the airport?",
+    "p": "Hi, I'd like to check in.",
+    "m": "I'm here for my flight.",
+    "q": "Quick quiz! At the desk, say…",
+    "a": "I'd like to check in.",
+    "c": "Save this. Free on lexkite.com."
+   }
+  },
+  "t2o_id_checkin": {
+   "template": "react",
+   "hook": "Your first time at the airport?",
+   "hook_true": true,
+   "script_reviewed": true,
+   "machine": true,
+   "reviewer": "same English script as t2_open_checkin (reviewed) · L1: page-language texts = 2-judge translations (say-native translate.mjs), vi hand-written + hand frames, native-qa.mjs",
+   "gates": {
+    "data": true,
+    "level": true,
+    "hook": true,
+    "dup": true
+   },
+   "script": {
+    "h": "Your first time at the airport?",
+    "p": "Hi, I'd like to check in.",
+    "m": "I'm here for my flight.",
+    "q": "Quick quiz! At the desk, say…",
+    "a": "I'd like to check in.",
+    "c": "Save this. Free on lexkite.com."
+   }
+  },
+  "t2o_ja_checkin": {
+   "template": "react",
+   "hook": "Your first time at the airport?",
+   "hook_true": true,
+   "script_reviewed": true,
+   "machine": true,
+   "reviewer": "same English script as t2_open_checkin (reviewed) · L1: page-language texts = 2-judge translations (say-native translate.mjs), vi hand-written + hand frames, native-qa.mjs",
+   "gates": {
+    "data": true,
+    "level": true,
+    "hook": true,
+    "dup": true
+   },
+   "script": {
+    "h": "Your first time at the airport?",
+    "p": "Hi, I'd like to check in.",
+    "m": "I'm here for my flight.",
+    "q": "Quick quiz! At the desk, say…",
+    "a": "I'd like to check in.",
+    "c": "Save this. Free on lexkite.com."
+   }
+  },
+  "t2o_ru_checkin": {
+   "template": "react",
+   "hook": "Your first time at the airport?",
+   "hook_true": true,
+   "script_reviewed": true,
+   "machine": true,
+   "reviewer": "same English script as t2_open_checkin (reviewed) · L1: page-language texts = 2-judge translations (say-native translate.mjs), vi hand-written + hand frames, native-qa.mjs",
+   "gates": {
+    "data": true,
+    "level": true,
+    "hook": true,
+    "dup": true
+   },
+   "script": {
+    "h": "Your first time at the airport?",
+    "p": "Hi, I'd like to check in.",
+    "m": "I'm here for my flight.",
+    "q": "Quick quiz! At the desk, say…",
+    "a": "I'd like to check in.",
+    "c": "Save this. Free on lexkite.com."
+   }
+  },
+  "t2o_de_fullybooked": {
+   "template": "react",
+   "hook": "No room at the hotel tonight?",
+   "hook_true": true,
+   "script_reviewed": true,
+   "machine": true,
+   "reviewer": "same English script as t2_open_booked (reviewed) · L1: page-language texts = 2-judge translations (say-native translate.mjs), vi hand-written + hand frames, native-qa.mjs",
+   "gates": {
+    "data": true,
+    "level": true,
+    "hook": true,
+    "dup": true
+   },
+   "script": {
+    "h": "No room at the hotel tonight?",
+    "p": "Sorry, we're fully booked.",
+    "m": "We have no rooms left tonight.",
+    "q": "Quick quiz! The hotel has no rooms. It's…",
+    "a": "It's fully booked.",
+    "c": "Save this. Free on lexkite.com."
+   }
+  },
+  "t2o_hi_fullybooked": {
+   "template": "react",
+   "hook": "No room at the hotel tonight?",
+   "hook_true": true,
+   "script_reviewed": true,
+   "machine": true,
+   "reviewer": "same English script as t2_open_booked (reviewed) · L1: page-language texts = 2-judge translations (say-native translate.mjs), vi hand-written + hand frames, native-qa.mjs",
+   "gates": {
+    "data": true,
+    "level": true,
+    "hook": true,
+    "dup": true
+   },
+   "script": {
+    "h": "No room at the hotel tonight?",
+    "p": "Sorry, we're fully booked.",
+    "m": "We have no rooms left tonight.",
+    "q": "Quick quiz! The hotel has no rooms. It's…",
+    "a": "It's fully booked.",
+    "c": "Save this. Free on lexkite.com."
+   }
+  },
+  "t2o_ja_fullybooked": {
+   "template": "react",
+   "hook": "No room at the hotel tonight?",
+   "hook_true": true,
+   "script_reviewed": true,
+   "machine": true,
+   "reviewer": "same English script as t2_open_booked (reviewed) · L1: page-language texts = 2-judge translations (say-native translate.mjs), vi hand-written + hand frames, native-qa.mjs",
+   "gates": {
+    "data": true,
+    "level": true,
+    "hook": true,
+    "dup": true
+   },
+   "script": {
+    "h": "No room at the hotel tonight?",
+    "p": "Sorry, we're fully booked.",
+    "m": "We have no rooms left tonight.",
+    "q": "Quick quiz! The hotel has no rooms. It's…",
+    "a": "It's fully booked.",
+    "c": "Save this. Free on lexkite.com."
+   }
+  },
+  "t2o_ru_fullybooked": {
+   "template": "react",
+   "hook": "No room at the hotel tonight?",
+   "hook_true": true,
+   "script_reviewed": true,
+   "machine": true,
+   "reviewer": "same English script as t2_open_booked (reviewed) · L1: page-language texts = 2-judge translations (say-native translate.mjs), vi hand-written + hand frames, native-qa.mjs",
+   "gates": {
+    "data": true,
+    "level": true,
+    "hook": true,
+    "dup": true
+   },
+   "script": {
+    "h": "No room at the hotel tonight?",
+    "p": "Sorry, we're fully booked.",
+    "m": "We have no rooms left tonight.",
+    "q": "Quick quiz! The hotel has no rooms. It's…",
+    "a": "It's fully booked.",
+    "c": "Save this. Free on lexkite.com."
+   }
   }
  }
 }

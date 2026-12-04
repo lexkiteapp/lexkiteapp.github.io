@@ -1,0 +1,152 @@
+{
+ "id": "t2o_es_fullybooked",
+ "template": "react",
+ "series": "Say it like a native",
+ "part": 1,
+ "theme": "dusk",
+ "teacher": "carlos",
+ "voice": "am_fenrir",
+ "speed": 0.95,
+ "area": "phrases",
+ "lines": [
+  {
+   "id": "h",
+   "text": "No room at the hotel tonight?",
+   "pause": 1.2,
+   "pose": true
+  },
+  {
+   "id": "p",
+   "text": "Sorry, we're fully booked.",
+   "pause": 2.2
+  },
+  {
+   "id": "m",
+   "text": "We have no rooms left tonight.",
+   "pause": 0.42
+  },
+  {
+   "id": "q",
+   "text": "Quick quiz! The hotel has no rooms. It's…",
+   "pause": 2.6,
+   "quiz": true
+  },
+  {
+   "id": "a",
+   "text": "It's fully booked.",
+   "pause": 0.42
+  },
+  {
+   "id": "c",
+   "text": "Save this. Free on lexkite.com.",
+   "pause": 0.42
+  }
+ ],
+ "pose": {
+  "clip": "surprise",
+  "after": "h"
+ },
+ "data": {
+  "short": true,
+  "key": "fully booked",
+  "say": "Sorry, we're fully booked.",
+  "ipa": "/ˈfʊli ˈbʊkt/",
+  "define": "having no places, rooms or tables left",
+  "reg": "polite",
+  "mean": "We have no rooms left tonight.",
+  "when": "No room at the hotel tonight?",
+  "swap": {
+   "text": "We have no vacancies.",
+   "reg": "neutral"
+  },
+  "dont": null,
+  "quiz": {
+   "stem": "The hotel has no rooms. It's…",
+   "options": [
+    "fully booked.",
+    "fully booking."
+   ],
+   "answer": 0
+  },
+  "l1": "Lo siento, no quedan habitaciones.",
+  "l1_hook": "¿No hay habitaciones disponibles esta noche?",
+  "right": "fully booked",
+  "example": {
+   "text": "Sorry, we're fully booked."
+  },
+  "native": {
+   "hook": "¿Qué significa “fully booked”?",
+   "tip": "“Sorry, we're fully booked.” = Lo siento, no quedan habitaciones.",
+   "caption": "¿No hay habitaciones disponibles esta noche?\n“Sorry, we're fully booked.” = Lo siento, no quedan habitaciones.\nAprende inglés de la vida real gratis con Lexkite.",
+   "comment": "Respuesta: “Sorry, we're fully booked.” = Lo siento, no quedan habitaciones. Practica más gratis: {link}",
+   "hashtags": [
+    "#aprenderingles",
+    "#inglesfacil",
+    "#vocabulario",
+    "#lexkite"
+   ]
+  }
+ },
+ "cta": {
+  "area": "phrases",
+  "route": "#/phrases",
+  "link": "https://lexkite.com/app/#/phrases",
+  "say": "Learn real phrases"
+ },
+ "hook": {
+  "line": "h",
+  "text": "No room at the hotel tonight?"
+ },
+ "src": {
+  "say": "open-stay",
+  "key": "fully booked",
+  "item": 0
+ },
+ "lang": "es",
+ "est": {
+  "words": 33,
+  "seconds": 20.9,
+  "wpm": 95
+ },
+ "publish": {
+  "title": "¿Qué significa “fully booked”?",
+  "keyword": "fully booked",
+  "value": "“Sorry, we're fully booked.” = Lo siento, no quedan habitaciones.",
+  "hashtags": [
+   "#aprenderingles",
+   "#inglesfacil",
+   "#vocabulario",
+   "#lexkite"
+  ],
+  "link": "https://lexkite.com/app/#/phrases",
+  "script_words": 24,
+  "platforms": {
+   "youtube": {
+    "title": "¿Qué significa “fully booked”?",
+    "description": "“Sorry, we're fully booked.” = Lo siento, no quedan habitaciones.\n\n¿No hay habitaciones disponibles esta noche?\n“Sorry, we're fully booked.” = Lo siento, no quedan habitaciones.\nAprende inglés de la vida real gratis con Lexkite.\n\nhttps://lexkite.com/app/#/phrases\n\n#aprenderingles #inglesfacil #vocabulario #lexkite",
+    "tags": [
+     "fully booked",
+     "learn english",
+     "es"
+    ]
+   },
+   "facebook": {
+    "text": "¿No hay habitaciones disponibles esta noche?\n“Sorry, we're fully booked.” = Lo siento, no quedan habitaciones.\nAprende inglés de la vida real gratis con Lexkite.\n\nhttps://lexkite.com/app/#/phrases"
+   },
+   "instagram": {
+    "caption": "¿Qué significa “fully booked”?\n\n“Sorry, we're fully booked.” = Lo siento, no quedan habitaciones.\n\nlexkite.com",
+    "hashtags": [
+     "#aprenderingles",
+     "#inglesfacil",
+     "#vocabulario",
+     "#lexkite"
+    ]
+   },
+   "tiktok": {
+    "caption": "¿Qué significa “fully booked”? “Sorry, we're fully booked.” = Lo siento, no quedan habitaciones. #aprenderingles #inglesfacil #vocabulario"
+   }
+  },
+  "first_comment": "Respuesta: “Sorry, we're fully booked.” = Lo siento, no quedan habitaciones. Practica más gratis: {link}",
+  "lang": "es"
+ }
+}

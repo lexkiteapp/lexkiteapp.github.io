@@ -1,0 +1,152 @@
+{
+ "id": "t2o_zh_fullybooked",
+ "template": "react",
+ "series": "Say it like a native",
+ "part": 1,
+ "theme": "dusk",
+ "teacher": "carlos",
+ "voice": "am_fenrir",
+ "speed": 0.95,
+ "area": "phrases",
+ "lines": [
+  {
+   "id": "h",
+   "text": "No room at the hotel tonight?",
+   "pause": 1.2,
+   "pose": true
+  },
+  {
+   "id": "p",
+   "text": "Sorry, we're fully booked.",
+   "pause": 2.2
+  },
+  {
+   "id": "m",
+   "text": "We have no rooms left tonight.",
+   "pause": 0.42
+  },
+  {
+   "id": "q",
+   "text": "Quick quiz! The hotel has no rooms. It's…",
+   "pause": 2.6,
+   "quiz": true
+  },
+  {
+   "id": "a",
+   "text": "It's fully booked.",
+   "pause": 0.42
+  },
+  {
+   "id": "c",
+   "text": "Save this. Free on lexkite.com.",
+   "pause": 0.42
+  }
+ ],
+ "pose": {
+  "clip": "surprise",
+  "after": "h"
+ },
+ "data": {
+  "short": true,
+  "key": "fully booked",
+  "say": "Sorry, we're fully booked.",
+  "ipa": "/ˈfʊli ˈbʊkt/",
+  "define": "having no places, rooms or tables left",
+  "reg": "polite",
+  "mean": "We have no rooms left tonight.",
+  "when": "No room at the hotel tonight?",
+  "swap": {
+   "text": "We have no vacancies.",
+   "reg": "neutral"
+  },
+  "dont": null,
+  "quiz": {
+   "stem": "The hotel has no rooms. It's…",
+   "options": [
+    "fully booked.",
+    "fully booking."
+   ],
+   "answer": 0
+  },
+  "l1": "抱歉，已无空房。",
+  "l1_hook": "今晚酒店没有房间吗？",
+  "right": "fully booked",
+  "example": {
+   "text": "Sorry, we're fully booked."
+  },
+  "native": {
+   "hook": "“fully booked”是什么意思？",
+   "tip": "“Sorry, we're fully booked.” = 抱歉，已无空房。",
+   "caption": "今晚酒店没有房间吗？\n“Sorry, we're fully booked.” = 抱歉，已无空房。\n在 Lexkite 免费学习生活英语。",
+   "comment": "答案: “Sorry, we're fully booked.” = 抱歉，已无空房。 免费多练习: {link}",
+   "hashtags": [
+    "#学英语",
+    "#英语口语",
+    "#英语学习",
+    "#lexkite"
+   ]
+  }
+ },
+ "cta": {
+  "area": "phrases",
+  "route": "#/phrases",
+  "link": "https://lexkite.com/app/#/phrases",
+  "say": "Learn real phrases"
+ },
+ "hook": {
+  "line": "h",
+  "text": "No room at the hotel tonight?"
+ },
+ "src": {
+  "say": "open-stay",
+  "key": "fully booked",
+  "item": 0
+ },
+ "lang": "zh",
+ "est": {
+  "words": 33,
+  "seconds": 20.9,
+  "wpm": 95
+ },
+ "publish": {
+  "title": "“fully booked”是什么意思？",
+  "keyword": "fully booked",
+  "value": "“Sorry, we're fully booked.” = 抱歉，已无空房。",
+  "hashtags": [
+   "#学英语",
+   "#英语口语",
+   "#英语学习",
+   "#lexkite"
+  ],
+  "link": "https://lexkite.com/app/#/phrases",
+  "script_words": 24,
+  "platforms": {
+   "youtube": {
+    "title": "“fully booked”是什么意思？",
+    "description": "“Sorry, we're fully booked.” = 抱歉，已无空房。\n\n今晚酒店没有房间吗？\n“Sorry, we're fully booked.” = 抱歉，已无空房。\n在 Lexkite 免费学习生活英语。\n\nhttps://lexkite.com/app/#/phrases\n\n#学英语 #英语口语 #英语学习 #lexkite",
+    "tags": [
+     "fully booked",
+     "learn english",
+     "zh"
+    ]
+   },
+   "facebook": {
+    "text": "今晚酒店没有房间吗？\n“Sorry, we're fully booked.” = 抱歉，已无空房。\n在 Lexkite 免费学习生活英语。\n\nhttps://lexkite.com/app/#/phrases"
+   },
+   "instagram": {
+    "caption": "“fully booked”是什么意思？\n\n“Sorry, we're fully booked.” = 抱歉，已无空房。\n\nlexkite.com",
+    "hashtags": [
+     "#学英语",
+     "#英语口语",
+     "#英语学习",
+     "#lexkite"
+    ]
+   },
+   "tiktok": {
+    "caption": "“fully booked”是什么意思？ “Sorry, we're fully booked.” = 抱歉，已无空房。 #学英语 #英语口语 #英语学习"
+   }
+  },
+  "first_comment": "答案: “Sorry, we're fully booked.” = 抱歉，已无空房。 免费多练习: {link}",
+  "lang": "zh"
+ }
+}

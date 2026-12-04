@@ -1,0 +1,152 @@
+{
+ "id": "t2o_th_checkin",
+ "template": "react",
+ "series": "Say it like a native",
+ "part": 1,
+ "theme": "dusk",
+ "teacher": "ama",
+ "voice": "af_bella",
+ "speed": 0.95,
+ "area": "phrases",
+ "lines": [
+  {
+   "id": "h",
+   "text": "Your first time at the airport?",
+   "pause": 1.2,
+   "pose": true
+  },
+  {
+   "id": "p",
+   "text": "Hi, I'd like to check in.",
+   "pause": 2.2
+  },
+  {
+   "id": "m",
+   "text": "I'm here for my flight.",
+   "pause": 0.42
+  },
+  {
+   "id": "q",
+   "text": "Quick quiz! At the desk, say…",
+   "pause": 2.6,
+   "quiz": true
+  },
+  {
+   "id": "a",
+   "text": "I'd like to check in.",
+   "pause": 0.42
+  },
+  {
+   "id": "c",
+   "text": "Save this. Free on lexkite.com.",
+   "pause": 0.42
+  }
+ ],
+ "pose": {
+  "clip": "concern",
+  "after": "h"
+ },
+ "data": {
+  "short": true,
+  "key": "check in",
+  "say": "Hi, I'd like to check in.",
+  "ipa": "/ˌtʃek ˈɪn/",
+  "define": "to go to a desk at an airport or hotel to say you have arrived",
+  "reg": "polite",
+  "mean": "I'm here for my flight.",
+  "when": "Your first time at the airport?",
+  "swap": {
+   "text": "Can I check in here?",
+   "reg": "polite"
+  },
+  "dont": null,
+  "quiz": {
+   "stem": "At the desk, say…",
+   "options": [
+    "I'd like to check in.",
+    "I'd like to check up."
+   ],
+   "answer": 0
+  },
+  "l1": "สวัสดีครับ/ค่ะ อยากทำการลงทะเบียนที่เคาน์เตอร์",
+  "l1_hook": "เดินทางโดยเครื่องบินเป็นครั้งแรกหรือเปล่า?",
+  "right": "check in",
+  "example": {
+   "text": "Hi, I'd like to check in."
+  },
+  "native": {
+   "hook": "“check in” แปลว่าอะไร?",
+   "tip": "“Hi, I'd like to check in.” = สวัสดีครับ/ค่ะ อยากทำการลงทะเบียนที่เคาน์เตอร์",
+   "caption": "เดินทางโดยเครื่องบินเป็นครั้งแรกหรือเปล่า?\n“Hi, I'd like to check in.” = สวัสดีครับ/ค่ะ อยากทำการลงทะเบียนที่เคาน์เตอร์\nเรียนภาษาอังกฤษที่ใช้จริงฟรีกับ Lexkite",
+   "comment": "คำตอบ: “Hi, I'd like to check in.” = สวัสดีครับ/ค่ะ อยากทำการลงทะเบียนที่เคาน์เตอร์ ฝึกเพิ่มฟรี: {link}",
+   "hashtags": [
+    "#เรียนภาษาอังกฤษ",
+    "#ภาษาอังกฤษ",
+    "#พูดอังกฤษ",
+    "#lexkite"
+   ]
+  }
+ },
+ "cta": {
+  "area": "phrases",
+  "route": "#/phrases",
+  "link": "https://lexkite.com/app/#/phrases",
+  "say": "Learn real phrases"
+ },
+ "hook": {
+  "line": "h",
+  "text": "Your first time at the airport?"
+ },
+ "src": {
+  "say": "open-travel",
+  "key": "check in",
+  "item": 0
+ },
+ "lang": "th",
+ "est": {
+  "words": 34,
+  "seconds": 21.3,
+  "wpm": 96
+ },
+ "publish": {
+  "title": "“check in” แปลว่าอะไร?",
+  "keyword": "check in",
+  "value": "“Hi, I'd like to check in.” = สวัสดีครับ/ค่ะ อยากทำการลงทะเบียนที่เคาน์เตอร์",
+  "hashtags": [
+   "#เรียนภาษาอังกฤษ",
+   "#ภาษาอังกฤษ",
+   "#พูดอังกฤษ",
+   "#lexkite"
+  ],
+  "link": "https://lexkite.com/app/#/phrases",
+  "script_words": 27,
+  "platforms": {
+   "youtube": {
+    "title": "“check in” แปลว่าอะไร?",
+    "description": "“Hi, I'd like to check in.” = สวัสดีครับ/ค่ะ อยากทำการลงทะเบียนที่เคาน์เตอร์\n\nเดินทางโดยเครื่องบินเป็นครั้งแรกหรือเปล่า?\n“Hi, I'd like to check in.” = สวัสดีครับ/ค่ะ อยากทำการลงทะเบียนที่เคาน์เตอร์\nเรียนภาษาอังกฤษที่ใช้จริงฟรีกับ Lexkite\n\nhttps://lexkite.com/app/#/phrases\n\n#เรียนภาษาอังกฤษ #ภาษาอังกฤษ #พูดอังกฤษ #lexkite",
+    "tags": [
+     "check in",
+     "learn english",
+     "th"
+    ]
+   },
+   "facebook": {
+    "text": "เดินทางโดยเครื่องบินเป็นครั้งแรกหรือเปล่า?\n“Hi, I'd like to check in.” = สวัสดีครับ/ค่ะ อยากทำการลงทะเบียนที่เคาน์เตอร์\nเรียนภาษาอังกฤษที่ใช้จริงฟรีกับ Lexkite\n\nhttps://lexkite.com/app/#/phrases"
+   },
+   "instagram": {
+    "caption": "“check in” แปลว่าอะไร?\n\n“Hi, I'd like to check in.” = สวัสดีครับ/ค่ะ อยากทำการลงทะเบียนที่เคาน์เตอร์\n\nlexkite.com",
+    "hashtags": [
+     "#เรียนภาษาอังกฤษ",
+     "#ภาษาอังกฤษ",
+     "#พูดอังกฤษ",
+     "#lexkite"
+    ]
+   },
+   "tiktok": {
+    "caption": "“check in” แปลว่าอะไร? “Hi, I'd like to check in.” = สวัสดีครับ/ค่ะ อยากทำการลงทะเบียนที่เคาน์เตอร์ #เรียนภาษาอังกฤษ #ภาษาอังกฤษ #พูดอังกฤษ"
+   }
+  },
+  "first_comment": "คำตอบ: “Hi, I'd like to check in.” = สวัสดีครับ/ค่ะ อยากทำการลงทะเบียนที่เคาน์เตอร์ ฝึกเพิ่มฟรี: {link}",
+  "lang": "th"
+ }
+}

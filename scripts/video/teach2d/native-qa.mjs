@@ -65,7 +65,7 @@ for (const r of rows) {
 // Slang Card L1 clips (gen.py --slang-l1, docs/SAY-NATIVE.md): native hook / tip / caption / comment come from the hand frames (slang-l1-frames.json) + 2-judge
 // translations (meaning, hook, example – say-native translate.mjs); the same static gates as the rows above, read from the generated episode (eps/t2s_<lang>_*.json).
 const EPS = ROOT + 'content/video/teach2d/eps/';
-for (const f of (fs.existsSync(EPS) ? fs.readdirSync(EPS) : []).filter(f => /^t2s_[a-z]{2}_/.test(f)).sort()) {
+for (const f of (fs.existsSync(EPS) ? fs.readdirSync(EPS) : []).filter(f => /^t2[so]_[a-z]{2}_/.test(f)).sort()) {
   const ep = J('content/video/teach2d/eps/' + f); if (!ep.lang || (ONLY.length && !ONLY.includes(ep.id))) continue;
   const L = ep.lang, D = ep.data, N = D.native, tags = N.hashtags, post = `${N.caption}\n\n${tags.join(' ')}\n\nlexkite.com`, all = [N.hook, N.tip, N.caption, N.comment, D.l1_hook, D.l1_ex];
   const g = {

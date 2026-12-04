@@ -10,8 +10,14 @@ export const PILOT = { en: ['active-recall-for-vocabulary', 'articles-a-an-the-r
 // một giọng cho cả bài. en: Kokoro-82M (giọng chính của app, scripts/word-audio/lib.mjs VOICES) · vi: VieNeu v3 Turbo "Hải Đăng"
 // (chủ đã chọn cho video; không dùng "Thiện Minh"). Thêm ngôn ngữ = thêm dòng ở đây (+ ENGINE).
 export const VOICE = { en: 'af_heart', vi: 'Hải Đăng' };
-export const ENGINE = { en: 'kokoro', vi: 'vieneu' };
-export const VOICE_NAME = { en: 'Heart', vi: 'Hải Đăng' }; // tên hiện ở trình phát ("Giọng AI …") – mỗi ngôn ngữ đúng một giọng thật
+// ỨNG VIÊN (chưa vào hàng đợi tự động, bài vẫn "Sắp có"): chạy thử bằng workflow_dispatch trial=true → tệp nằm ở artifact, không phát hành.
+// Nghe đạt → chuyển dòng sang VOICE. Supertonic 3 (OpenRAIL-M). zh, th: chưa có engine/giọng đã duyệt → không có ở đây.
+export const CANDIDATE = Object.fromEntries(['es', 'pt', 'fr', 'de', 'id', 'ja', 'ko', 'hi', 'ar', 'ru', 'tr'].map(l => [l, 'F1']));
+export const voiceOf = lang => VOICE[lang] || CANDIDATE[lang];
+export const ENGINE = { en: 'kokoro', vi: 'vieneu', ...Object.fromEntries(Object.keys(CANDIDATE).map(l => [l, 'supertonic'])) };
+// nhịp hợp lệ (ký tự/giây): chữ Nhật/Hàn mỗi ký tự là một âm tiết nên chậm hơn chữ Latin
+export const CPS = { default: [7, 25], ja: [3, 15], ko: [3, 16] };
+export const VOICE_NAME = { en: 'Heart', vi: 'Hải Đăng', ...CANDIDATE }; // tên hiện ở trình phát ("Giọng AI …") – mỗi ngôn ngữ đúng một giọng thật
 export const RENDER_VER = 'r1'; // đổi cách dựng (khoảng lặng, mã hoá…) → tăng để dựng lại mọi bài
 // GitHub giới hạn 1000 tệp/Release → đầy ~900 thì mở listen-<lang>-2, -3…; tên Release nằm trong JSON src (trình phát không cần biết)
 export const RELEASE_CAP = 900;
@@ -28,7 +34,7 @@ export const key = s => norm(s).toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '').sl
 
 /** Câu của một khối: [[a, b], …] = vị trí ký tự trong norm(text). Câu > 280 ký tự cắt ở khoảng trắng (giới hạn token Kokoro). */
 export function sentences(text) {
-  const s = norm(text), out = [], re = /[^.!?…]+(?:[.!?…]+["'”’)\]]*)?\s*/g;
+  const s = norm(text), out = [], re = /[^.!?…。！？।؟]+(?:[.!?…。！？।؟]+["'”’)\]」』）]*)?\s*/g;
   let m;
   while ((m = re.exec(s))) {
     let a = m.index, b = m.index + m[0].trimEnd().length;
@@ -40,7 +46,7 @@ export function sentences(text) {
 }
 
 /** Băm nội dung đọc: đổi chữ / giọng / cách dựng → dựng lại; không đổi → bỏ qua (bộ đệm băm). */
-export const textHash = (lang, texts) => crypto.createHash('sha1').update([RENDER_VER, VOICE[lang], ...texts.map(norm)].join('\n')).digest('hex').slice(0, 16);
+export const textHash = (lang, texts) => crypto.createHash('sha1').update([RENDER_VER, voiceOf(lang), ...texts.map(norm)].join('\n')).digest('hex').slice(0, 16);
 
 // Nhãn nút (15 ngôn ngữ giao diện). "soon" = không có tiếng tự nhiên trên máy và tệp lỗi – KHÔNG bao giờ dùng giọng máy mặc định.
 export const I18N = {
