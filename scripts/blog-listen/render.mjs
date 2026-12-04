@@ -5,6 +5,7 @@
 // Mỗi bài: đọc trang ĐÃ BUILD (cùng bộ chọn khối với trình phát – lib.mjs SEL), Kokoro đọc từng câu (cùng một giọng), gọt lặng đầu/cuối,
 // fade 8 ms vào / 12 ms ra, nghỉ 0,22 s giữa câu và 0,45 s giữa khối → MỘT tệp liền mạch, chuẩn hoá −16 LUFS một lượt, AAC 32 kbps .m4a.
 // Mốc thời gian đo chính xác lúc ghép (không ước lượng). Băm nội dung trùng JSON cũ → bỏ qua (chỉ dựng lại bài đổi chữ).
+import { measure, problems } from './qc.mjs';
 import fs from 'node:fs'; import path from 'node:path'; import { execFileSync } from 'node:child_process'; import { createRequire } from 'node:module'; import { fileURLToPath } from 'node:url';
 import { JSDOM } from 'jsdom';
 import { PILOT, VOICE, ENGINE, SEL, norm, key, sentences, textHash, audioUrl, jsonPath, release, releaseOfSrc } from './lib.mjs';
@@ -102,6 +103,8 @@ async function main() {
       const dur = +execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'default=nw=1:nk=1', m4a], { encoding: 'utf8' }).trim();
       const cps = blocks.reduce((s, b) => s + b.text.length, 0) / dur;
       if (!(cps >= CPS[0] && cps <= CPS[1])) throw new Error(`nhịp đọc bất thường ${cps.toFixed(1)} ký tự/s (cần ${CPS.join('–')})`);
+      const bad = problems({ ...measure(m4a), dur, expect: n / SR, meta, sentences: texts.length });
+      if (bad.length) { fs.rmSync(m4a); throw new Error(`QC trượt: ${bad.join('; ')}`); }
       const rel = releaseOfSrc(old.src) || REL || release(LANG);
       if (REL) { await upload(m4a, rel); }
       const doc = { v: 1, h, lang: LANG, voice: `${ENGINE[LANG]}:${VOICE[LANG]}`, codec: enc.includes('aac_he') ? 'he-aac' : 'aac-lc', dur: Math.round(dur * 100) / 100, src: audioUrl(LANG, slug, rel), b: meta };

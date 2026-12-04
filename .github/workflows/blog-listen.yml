@@ -37,6 +37,11 @@ jobs:
       - id: p
         env: { GH_TOKEN: '${{ github.token }}', GITHUB_TOKEN: '${{ github.token }}' }
         run: BLOG_OUT=.blog-dist node scripts/blog-listen/plan.mjs "$QUEUE" "$SLUGS"
+      - name: Dọn tệp thừa trên Release (bài đã gỡ / bản đã chuyển Release)
+        if: github.ref == 'refs/heads/main' && steps.p.outputs.lang != ''
+        continue-on-error: true
+        env: { GH_TOKEN: '${{ github.token }}', L: '${{ steps.p.outputs.lang }}' }
+        run: node scripts/blog-listen/prune.mjs "$L"
   render:
     needs: plan
     if: needs.plan.outputs.shards != '[]'

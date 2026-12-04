@@ -10,6 +10,18 @@ import { SR } from '../word-audio/kokoro.mjs';
 import { execFileSync } from 'node:child_process';
 // plan.mjs nạp render.mjs: tham số của plan (hàng đợi "vi", "en,vi") không được làm sập lúc nạp
 for (const a of ['vi', 'en,vi']) execFileSync(process.execPath, ['--input-type=module', '-e', "await import('./scripts/blog-listen/render.mjs')", '--', a], { stdio: 'pipe' });
+import { problems, parseMeasure } from '../blog-listen/qc.mjs';
+import { stale } from '../blog-listen/prune.mjs';
+
+// QC: bản tốt qua; lệch thời lượng, độ to, lặng, mốc → trượt
+const good = { lufs: -16.2, tp: 1.1, silence: 1.2, dur: 10, expect: 10.05, meta: [['k', [[0, 5, 0, 400], [6, 9, 420, 990]]]], sentences: 2 };
+assert.deepEqual(problems(good), []);
+for (const bad of [{ dur: 12 }, { lufs: -30 }, { lufs: NaN }, { tp: 4 }, { silence: 9 }, { sentences: 3 }, { meta: [['k', [[0, 5, 500, 400], [6, 9, 420, 990]]]] }, { meta: [['k', [[0, 5, 0, 400], [6, 9, 420, 1200]]]] }]) assert.equal(problems({ ...good, ...bad }).length, 1, JSON.stringify(bad));
+assert.deepEqual(parseMeasure('silence_duration: 1.5\n    I:         -16.2 LUFS\n    Peak:        1.1 dBFS\nsilence_duration: 2.25'), { lufs: -16.2, tp: 1.1, silence: 2.25 });
+// dọn Release: chỉ bài đã gỡ hoặc bản thừa ở Release cũ; danh sách bài rỗng → không xoá
+const as = [{ name: 'a.m4a', rel: 'listen-en' }, { name: 'gone.m4a', rel: 'listen-en' }, { name: 'b.m4a', rel: 'listen-en' }, { name: 'c.m4a', rel: 'listen-en' }];
+assert.deepEqual(stale(as, new Set(['a', 'b', 'c']), s => ({ a: 'listen-en', b: 'listen-en-2', c: null })[s]).map(a => a.name), ['gone.m4a', 'b.m4a']);
+assert.deepEqual(stale(as, new Set(), () => null), []);
 
 // chia câu: vị trí ký tự trên chữ đã chuẩn hoá, câu dài cắt ≤ 280
 const t = 'Hello   there. Is it "OK"? Yes… fine';
