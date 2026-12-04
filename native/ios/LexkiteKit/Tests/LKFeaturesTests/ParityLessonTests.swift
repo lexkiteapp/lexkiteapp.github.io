@@ -54,13 +54,16 @@ final class ParityLessonTests: XCTestCase {
         XCTAssertTrue(m.cur?.type == "gap" || m.cur?.type == "mean", "a choice exercise comes up")
         // wrong answer: sheet shows, combo 0, the item is requeued as a past mistake
         if let it = m.cur, it.type == "gap" || it.type == "mean" {
+            let wid = it.id
             m.pick = it.options?.first { $0 != it.answer }
             XCTAssertTrue(m.canCheck); m.submit()
             XCTAssertEqual(m.phase, .feedback); XCTAssertFalse(m.lastOK); XCTAssertEqual(m.session.combo, 0); XCTAssertTrue(m.requeued)
             XCTAssertEqual(m.wrongTick, 1)
             XCTAssertTrue(m.needsConfirmToExit == false || m.session.solved > 0)
             m.next()
-            XCTAssertEqual(m.session.q.last?.retry, 1, "wrong answers come back")
+            // LX-1015: lỗi cũ quay lại có giãn cách (không bắt buộc ở cuối hàng, không liền câu cùng từ)
+            XCTAssertTrue(m.session.q.contains { $0.id == wid && $0.retry == 1 }, "wrong answers come back")
+            XCTAssertNotEqual(m.cur?.id, wid, "never re-asked immediately")
         }
         // hints: fifty-fifty hides a wrong option, never the answer; first tile; letter + bank
         if let g = m.items.first(where: { $0.type == "gap" }) {

@@ -237,6 +237,7 @@
   }
 
   /** Phiên: hàng đợi + lỗi cũ (tối đa 2 lần gặp lại/bài) + COMBO + tiến độ (chỉ tăng khi đúng) */
+  const SEEN_MAX = 3; // số lần tối đa một từ xuất hiện trong một bài (bài gốc + lỗi cũ)
   class Session {
     constructor(items, opts = {}) {
       this.q = items.slice(); this.total = items.length; this.solved = 0; this.combo = 0; this.best = 0; this.n = 0; this.ok1 = 0;
@@ -256,8 +257,13 @@
       if (!ok && this.ease && this.miss >= 2 && this.q.length > 1 && HARD(this.q[0])) { const j = this.q.findIndex(x => !HARD(x) && !x.free); if (j > 0) { const [e] = this.q.splice(j, 1); this.q.unshift(e); } }
       if (ok) { this.solved++; this.combo++; this.best = Math.max(this.best, this.combo); if (!it.retry) { this.ok1++; if (!this.wrong.has(k)) this.firstOk.add(k); } return { ok, combo: this.combo }; }
       this.combo = 0; this.wrong.set(k, (this.wrong.get(k) || 0) + 1); this.firstOk.delete(k);
-      if (it.retry < this.maxRetry) this.q.push(Object.assign({}, it, { retry: it.retry + 1 })); else this.solved++; // hết lượt gặp lại → vẫn tính xong (không kẹt bài)
-      return { ok, combo: 0, requeued: it.retry < this.maxRetry };
+      // Lỗi cũ có giãn cách (LX-1015 "too much same question"): không bao giờ hỏi lại NGAY câu vừa sai (cùng đề liền nhau), không đặt cạnh bài cùng từ,
+      // và mỗi từ gặp tối đa SEEN_MAX lần cả bài (gồm cả bài gốc còn trong hàng). Không còn chỗ giãn → từ vẫn ghi Quên (FSRS ôn lại sau), bài đi tiếp.
+      const sameW = x => x && (x.card ? norm(x.word) : '#' + norm(x.word)) === k, seen = this.log.filter(x => norm(x.word) === norm(it.word)).length + this.q.filter(sameW).length;
+      let at = -1;
+      if (it.retry < this.maxRetry && seen < SEEN_MAX) for (let i = this.q.length; i >= 1; i--) if (!sameW(this.q[i - 1]) && !sameW(this.q[i])) { at = i; break; }
+      if (at >= 0) this.q.splice(at, 0, Object.assign({}, it, { retry: it.retry + 1 })); else this.solved++; // hết lượt gặp lại → vẫn tính xong (không kẹt bài)
+      return { ok, combo: 0, requeued: at >= 0 };
     }
     skip() { const it = this.q.shift(); if (it) { this.solved++; this.log.push({ id: it.id, type: it.type, word: it.word, skip: true }); } }
     replace(fn) { this.q = this.q.map(fn); }

@@ -47,7 +47,7 @@ const clip = { id: 'cine-news-shopping-stop-8cf065-en', first_comment: TPL, lang
   ok(F.parseGo('/api/go/fb/cine-a-123') && F.parseGo('/api/go/fb/cine-a-123').plat === 'facebook_page' && F.parseGo('/api/go/ig/bio', '?l=vi').lang === 'vi' && !F.parseGo('/api/go/zz/cine-a') && !F.parseGo('/api/go/fb/../../x') && !F.parseGo('/api/go/fb/A%2F'), 'đường /api/go: chỉ mã nền tảng biết + id clip hợp lệ');
   const t1 = F.goTarget({ plat: 'facebook_page', clip: 'cine-a-123', lang: 'en' }, 'look-for-a59145'), t2 = F.goTarget({ plat: 'tiktok', clip: '', lang: 'vi' }), t3 = F.goTarget({ plat: 'youtube', clip: 'cine-b' }, 'evil.com/x');
   ok(t1 === 'https://lexkite.com/video/look-for-a59145/?utm_source=facebook_page&utm_medium=social&utm_campaign=cine-a-123&utm_content=first_comment&utm_term=en', 'đích = trang video + UTM (source nền tảng, medium social, campaign id bài)');
-  ok(t2 === 'https://lexkite.com/vi/?utm_source=tiktok&utm_medium=social&utm_campaign=bio&utm_content=bio&utm_term=vi' && t3.startsWith('https://lexkite.com/app/?'), 'bio → landing nhẹ /<lang>/; slug lạ → /app/ (không chuyển hướng ra ngoài)');
+  ok(t2 === 'https://lexkite.com/go/vi/?utm_source=tiktok&utm_medium=social&utm_campaign=bio&utm_content=bio&utm_term=vi' && t3.startsWith('https://lexkite.com/go/en/?'), 'bio và clip không có trang video → /go/<lang>/; slug lạ không chuyển hướng ra ngoài');
   ok(F.isBot('facebookexternalhit/1.1') && F.isBot('Twitterbot/1.0') && F.isBot('') && !F.isBot('Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Instagram 300'), 'bot xem trước link không tính click');
   const cs = F.clickStats([{ kind: 'soc:facebook_page:fc', n: 5 }, { kind: 'soc:youtube:fc', n: 2 }, { kind: 'soc:instagram:bio', n: 3 }, { kind: 'socc:facebook_page:cine-a', n: 4 }, { kind: 'socc:facebook_page:cine-b', n: 1 }, { kind: 'land:x', n: 99 }]);
   ok(cs.total === 10 && cs.kinds.fc === 7 && cs.kinds.bio === 3 && cs.plats[0].k === 'facebook_page' && cs.top[0].clip === 'cine-a' && cs.top[0].n === 4, 'số liệu Quản trị: tổng, theo nền tảng, bình luận/bio, top clip');
@@ -66,8 +66,8 @@ const clip = { id: 'cine-news-shopping-stop-8cf065-en', first_comment: TPL, lang
   ok(cnt('soc:facebook_page:fc') === 1 && cnt('socc:facebook_page:cine-news-shopping-stop-8cf065-en') === 1, 'đếm click theo nền tảng + theo clip');
   await go('/api/go/fb/cine-news-shopping-stop-8cf065-en', { ua: 'facebookexternalhit/1.1' }); await go('/api/go/fb/cine-news-shopping-stop-8cf065-en', { method: 'HEAD' });
   ok(cnt('soc:facebook_page:fc') === 1, 'bot xem trước link + HEAD: chuyển hướng nhưng không đếm');
-  const r2 = await go('/api/go/tt/bio?l=es'); ok(r2.status === 302 && r2.headers.get('Location').startsWith('https://lexkite.com/es/?utm_source=tiktok') && cnt('soc:tiktok:bio') === 1, 'link bio TikTok → landing /es/ + đếm');
-  const r3 = await go('/api/go/fb/cine-x-zzzzzz-en'); ok(r3.headers.get('Location').startsWith('https://lexkite.com/app/?utm_source=facebook_page'), 'clip chưa có trang → /app/');
+  const r2 = await go('/api/go/tt/bio?l=es'); ok(r2.status === 302 && r2.headers.get('Location').startsWith('https://lexkite.com/go/es/?utm_source=tiktok') && cnt('soc:tiktok:bio') === 1, 'link bio TikTok → trang đáp /go/es/ + đếm');
+  const r3 = await go('/api/go/fb/cine-x-zzzzzz-en'); ok(r3.headers.get('Location').startsWith('https://lexkite.com/go/en/?utm_source=facebook_page'), 'clip chưa có trang → /go/<ngôn ngữ clip>/');
   ok((await go('/api/go/fb/..%2Fevil')).status === 404 && (await go('/api/go/qq/abc')).status === 404, 'đường sai → 404 (không mở chuyển hướng)');
   for (let i = 0; i < 25; i++) await go('/api/go/yt/cine-news-shopping-stop-8cf065-en', { ip: '9.9.9.9' });
   ok(cnt('soc:youtube:fc') === 20, 'chặn đếm dồn: ≤ 20 lượt/IP/giờ (vẫn chuyển hướng)');
