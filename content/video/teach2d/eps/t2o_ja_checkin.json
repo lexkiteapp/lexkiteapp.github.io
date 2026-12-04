@@ -1,0 +1,152 @@
+{
+ "id": "t2o_ja_checkin",
+ "template": "react",
+ "series": "Say it like a native",
+ "part": 1,
+ "theme": "dusk",
+ "teacher": "ama",
+ "voice": "af_bella",
+ "speed": 0.95,
+ "area": "phrases",
+ "lines": [
+  {
+   "id": "h",
+   "text": "Your first time at the airport?",
+   "pause": 1.2,
+   "pose": true
+  },
+  {
+   "id": "p",
+   "text": "Hi, I'd like to check in.",
+   "pause": 2.2
+  },
+  {
+   "id": "m",
+   "text": "I'm here for my flight.",
+   "pause": 0.42
+  },
+  {
+   "id": "q",
+   "text": "Quick quiz! At the desk, say…",
+   "pause": 2.6,
+   "quiz": true
+  },
+  {
+   "id": "a",
+   "text": "I'd like to check in.",
+   "pause": 0.42
+  },
+  {
+   "id": "c",
+   "text": "Save this. Free on lexkite.com.",
+   "pause": 0.42
+  }
+ ],
+ "pose": {
+  "clip": "concern",
+  "after": "h"
+ },
+ "data": {
+  "short": true,
+  "key": "check in",
+  "say": "Hi, I'd like to check in.",
+  "ipa": "/ˌtʃek ˈɪn/",
+  "define": "to go to a desk at an airport or hotel to say you have arrived",
+  "reg": "polite",
+  "mean": "I'm here for my flight.",
+  "when": "Your first time at the airport?",
+  "swap": {
+   "text": "Can I check in here?",
+   "reg": "polite"
+  },
+  "dont": null,
+  "quiz": {
+   "stem": "At the desk, say…",
+   "options": [
+    "I'd like to check in.",
+    "I'd like to check up."
+   ],
+   "answer": 0
+  },
+  "l1": "チェックインをしたいんですが。",
+  "l1_hook": "空港は初めてですか？",
+  "right": "check in",
+  "example": {
+   "text": "Hi, I'd like to check in."
+  },
+  "native": {
+   "hook": "「check in」ってどういう意味？",
+   "tip": "“Hi, I'd like to check in.” = チェックインをしたいんですが。",
+   "caption": "空港は初めてですか？\n“Hi, I'd like to check in.” = チェックインをしたいんですが。\nLexkiteで日常英会話を無料で学ぼう。",
+   "comment": "答え: “Hi, I'd like to check in.” = チェックインをしたいんですが。 無料でもっと練習: {link}",
+   "hashtags": [
+    "#英語学習",
+    "#英会話",
+    "#英語勉強",
+    "#lexkite"
+   ]
+  }
+ },
+ "cta": {
+  "area": "phrases",
+  "route": "#/phrases",
+  "link": "https://lexkite.com/app/#/phrases",
+  "say": "Learn real phrases"
+ },
+ "hook": {
+  "line": "h",
+  "text": "Your first time at the airport?"
+ },
+ "src": {
+  "say": "open-travel",
+  "key": "check in",
+  "item": 0
+ },
+ "lang": "ja",
+ "est": {
+  "words": 34,
+  "seconds": 21.3,
+  "wpm": 96
+ },
+ "publish": {
+  "title": "「check in」ってどういう意味？",
+  "keyword": "check in",
+  "value": "“Hi, I'd like to check in.” = チェックインをしたいんですが。",
+  "hashtags": [
+   "#英語学習",
+   "#英会話",
+   "#英語勉強",
+   "#lexkite"
+  ],
+  "link": "https://lexkite.com/app/#/phrases",
+  "script_words": 27,
+  "platforms": {
+   "youtube": {
+    "title": "「check in」ってどういう意味？",
+    "description": "“Hi, I'd like to check in.” = チェックインをしたいんですが。\n\n空港は初めてですか？\n“Hi, I'd like to check in.” = チェックインをしたいんですが。\nLexkiteで日常英会話を無料で学ぼう。\n\nhttps://lexkite.com/app/#/phrases\n\n#英語学習 #英会話 #英語勉強 #lexkite",
+    "tags": [
+     "check in",
+     "learn english",
+     "ja"
+    ]
+   },
+   "facebook": {
+    "text": "空港は初めてですか？\n“Hi, I'd like to check in.” = チェックインをしたいんですが。\nLexkiteで日常英会話を無料で学ぼう。\n\nhttps://lexkite.com/app/#/phrases"
+   },
+   "instagram": {
+    "caption": "「check in」ってどういう意味？\n\n“Hi, I'd like to check in.” = チェックインをしたいんですが。\n\nlexkite.com",
+    "hashtags": [
+     "#英語学習",
+     "#英会話",
+     "#英語勉強",
+     "#lexkite"
+    ]
+   },
+   "tiktok": {
+    "caption": "「check in」ってどういう意味？ “Hi, I'd like to check in.” = チェックインをしたいんですが。 #英語学習 #英会話 #英語勉強"
+   }
+  },
+  "first_comment": "答え: “Hi, I'd like to check in.” = チェックインをしたいんですが。 無料でもっと練習: {link}",
+  "lang": "ja"
+ }
+}

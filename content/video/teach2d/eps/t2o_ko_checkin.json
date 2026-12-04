@@ -1,0 +1,152 @@
+{
+ "id": "t2o_ko_checkin",
+ "template": "react",
+ "series": "Say it like a native",
+ "part": 1,
+ "theme": "dusk",
+ "teacher": "ama",
+ "voice": "af_bella",
+ "speed": 0.95,
+ "area": "phrases",
+ "lines": [
+  {
+   "id": "h",
+   "text": "Your first time at the airport?",
+   "pause": 1.2,
+   "pose": true
+  },
+  {
+   "id": "p",
+   "text": "Hi, I'd like to check in.",
+   "pause": 2.2
+  },
+  {
+   "id": "m",
+   "text": "I'm here for my flight.",
+   "pause": 0.42
+  },
+  {
+   "id": "q",
+   "text": "Quick quiz! At the desk, say…",
+   "pause": 2.6,
+   "quiz": true
+  },
+  {
+   "id": "a",
+   "text": "I'd like to check in.",
+   "pause": 0.42
+  },
+  {
+   "id": "c",
+   "text": "Save this. Free on lexkite.com.",
+   "pause": 0.42
+  }
+ ],
+ "pose": {
+  "clip": "concern",
+  "after": "h"
+ },
+ "data": {
+  "short": true,
+  "key": "check in",
+  "say": "Hi, I'd like to check in.",
+  "ipa": "/ˌtʃek ˈɪn/",
+  "define": "to go to a desk at an airport or hotel to say you have arrived",
+  "reg": "polite",
+  "mean": "I'm here for my flight.",
+  "when": "Your first time at the airport?",
+  "swap": {
+   "text": "Can I check in here?",
+   "reg": "polite"
+  },
+  "dont": null,
+  "quiz": {
+   "stem": "At the desk, say…",
+   "options": [
+    "I'd like to check in.",
+    "I'd like to check up."
+   ],
+   "answer": 0
+  },
+  "l1": "안녕하세요, 체크인하고 싶어요.",
+  "l1_hook": "공항에 처음 오셨나요?",
+  "right": "check in",
+  "example": {
+   "text": "Hi, I'd like to check in."
+  },
+  "native": {
+   "hook": "“check in” 무슨 뜻일까요?",
+   "tip": "“Hi, I'd like to check in.” = 안녕하세요, 체크인하고 싶어요.",
+   "caption": "공항에 처음 오셨나요?\n“Hi, I'd like to check in.” = 안녕하세요, 체크인하고 싶어요.\nLexkite에서 실생활 영어를 무료로 배워요.",
+   "comment": "정답: “Hi, I'd like to check in.” = 안녕하세요, 체크인하고 싶어요. 무료로 더 연습하기: {link}",
+   "hashtags": [
+    "#영어공부",
+    "#영어회화",
+    "#영어독학",
+    "#lexkite"
+   ]
+  }
+ },
+ "cta": {
+  "area": "phrases",
+  "route": "#/phrases",
+  "link": "https://lexkite.com/app/#/phrases",
+  "say": "Learn real phrases"
+ },
+ "hook": {
+  "line": "h",
+  "text": "Your first time at the airport?"
+ },
+ "src": {
+  "say": "open-travel",
+  "key": "check in",
+  "item": 0
+ },
+ "lang": "ko",
+ "est": {
+  "words": 34,
+  "seconds": 21.3,
+  "wpm": 96
+ },
+ "publish": {
+  "title": "“check in” 무슨 뜻일까요?",
+  "keyword": "check in",
+  "value": "“Hi, I'd like to check in.” = 안녕하세요, 체크인하고 싶어요.",
+  "hashtags": [
+   "#영어공부",
+   "#영어회화",
+   "#영어독학",
+   "#lexkite"
+  ],
+  "link": "https://lexkite.com/app/#/phrases",
+  "script_words": 27,
+  "platforms": {
+   "youtube": {
+    "title": "“check in” 무슨 뜻일까요?",
+    "description": "“Hi, I'd like to check in.” = 안녕하세요, 체크인하고 싶어요.\n\n공항에 처음 오셨나요?\n“Hi, I'd like to check in.” = 안녕하세요, 체크인하고 싶어요.\nLexkite에서 실생활 영어를 무료로 배워요.\n\nhttps://lexkite.com/app/#/phrases\n\n#영어공부 #영어회화 #영어독학 #lexkite",
+    "tags": [
+     "check in",
+     "learn english",
+     "ko"
+    ]
+   },
+   "facebook": {
+    "text": "공항에 처음 오셨나요?\n“Hi, I'd like to check in.” = 안녕하세요, 체크인하고 싶어요.\nLexkite에서 실생활 영어를 무료로 배워요.\n\nhttps://lexkite.com/app/#/phrases"
+   },
+   "instagram": {
+    "caption": "“check in” 무슨 뜻일까요?\n\n“Hi, I'd like to check in.” = 안녕하세요, 체크인하고 싶어요.\n\nlexkite.com",
+    "hashtags": [
+     "#영어공부",
+     "#영어회화",
+     "#영어독학",
+     "#lexkite"
+    ]
+   },
+   "tiktok": {
+    "caption": "“check in” 무슨 뜻일까요? “Hi, I'd like to check in.” = 안녕하세요, 체크인하고 싶어요. #영어공부 #영어회화 #영어독학"
+   }
+  },
+  "first_comment": "정답: “Hi, I'd like to check in.” = 안녕하세요, 체크인하고 싶어요. 무료로 더 연습하기: {link}",
+  "lang": "ko"
+ }
+}

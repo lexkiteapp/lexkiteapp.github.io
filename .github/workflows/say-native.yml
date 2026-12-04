@@ -11,7 +11,7 @@ on:
     - cron: '11 13 * * *'   # 23/11: lượt bù trên main khi lượt trước gặp hết quota AI (translate chỉ làm phần còn thiếu; không còn nghĩa thiếu = gần như 0 lượt gọi)
   push:   # feature branches: a series edit re-runs only the missing meanings
     branches-ignore: [main]
-    paths: ['content/say-native/series.json', 'content/say-native/slang.json', 'scripts/say-native/translate.mjs', '.github/workflows/say-native.yml']
+    paths: ['content/say-native/series.json', 'content/say-native/slang.json', 'content/say-native/openers.json', 'scripts/say-native/translate.mjs', '.github/workflows/say-native.yml']
   workflow_dispatch:
     inputs:
       langs: { description: 'comma list (empty = all 14)', default: '' }
@@ -40,7 +40,7 @@ jobs:
           run=1
           if [ "$EV" = push ] && [ "$REF" != refs/heads/main ]; then
             git fetch -q origin main
-            own=$(git diff --name-only "$(git merge-base HEAD origin/main)" HEAD -- content/say-native/series.json content/say-native/slang.json scripts/say-native/translate.mjs .github/workflows/say-native.yml)
+            own=$(git diff --name-only "$(git merge-base HEAD origin/main)" HEAD -- content/say-native/series.json content/say-native/slang.json content/say-native/openers.json scripts/say-native/translate.mjs .github/workflows/say-native.yml)
             if [ -z "$own" ]; then run=0; echo "::notice title=bỏ qua::nhánh không đổi file của say-native (chỉ gộp main) – không gọi AI"; fi
           fi
           echo "run=$run" >> "$GITHUB_OUTPUT"

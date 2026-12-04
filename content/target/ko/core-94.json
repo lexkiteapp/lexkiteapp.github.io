@@ -1,0 +1,705 @@
+{
+ "v": 1,
+ "tl": "ko",
+ "variant": "ko-KR",
+ "status": "reviewed",
+ "source": {
+  "name": "Wiktionary (ko) – 부록:자주 쓰이는 한국어 낱말 5800 (국립국어원 한국어 학습용 어휘) + FrequencyWords ko_full",
+  "url": "https://ko.wiktionary.org/w/index.php?title=%EB%B6%80%EB%A1%9D%3A%EC%9E%90%EC%A3%BC_%EC%93%B0%EC%9D%B4%EB%8A%94_%ED%95%9C%EA%B5%AD%EC%96%B4_%EB%82%B1%EB%A7%90_5800&action=raw",
+  "license": "CC BY-SA 4.0 (Wiktionary) – chỉ dùng danh sách/thứ hạng để chọn từ; ghi công trong spec"
+ },
+ "words": [
+  {
+   "word": "정당",
+   "pos": "n",
+   "pron": "정당",
+   "romaja": "jeongdang",
+   "topik": 2,
+   "hanja": "政黨",
+   "ipa": "tɕʌŋdaŋ",
+   "gl": {
+    "vi": "đảng chính trị",
+    "en": "political party",
+    "es": "partido político",
+    "pt": "partido político",
+    "fr": "parti politique",
+    "de": "Partei",
+    "id": "partai politik",
+    "th": "พรรคการเมือง",
+    "zh": "政党",
+    "ja": "政党",
+    "ko": "정당",
+    "hi": "राजनीतिक पार्टी",
+    "ar": "حزب سياسي",
+    "ru": "политическая партия",
+    "tr": "siyasi parti"
+   },
+   "ex": {
+    "ko": "그 정당은 이번 선거에 참여했어요.",
+    "en": "The party participated in this election."
+   },
+   "rank": 1264,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "gemini-3.6-flash"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "민주",
+   "pos": "n",
+   "pron": "민주",
+   "romaja": "minju",
+   "topik": 2,
+   "hanja": "民主",
+   "ipa": "mindʑu",
+   "gl": {
+    "vi": "dân chủ",
+    "en": "democracy",
+    "es": "democracia",
+    "pt": "democracia",
+    "fr": "démocratie",
+    "de": "Demokratie",
+    "id": "demokrasi",
+    "th": "ประชาธิปไตย",
+    "zh": "民主",
+    "ja": "民主",
+    "ko": "민주",
+    "hi": "लोकतंत्र",
+    "ar": "ديمقراطية",
+    "ru": "демократия",
+    "tr": "demokrasi"
+   },
+   "ex": {
+    "ko": "민주 사회에서 살아요.",
+    "en": "I live in a democratic society."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "gemini-3.6-flash"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 1812
+  },
+  {
+   "word": "대문",
+   "pos": "n",
+   "pron": "대문",
+   "romaja": "daemun",
+   "topik": 2,
+   "hanja": "大門",
+   "ipa": "tɛmun",
+   "gl": {
+    "vi": "cổng chính",
+    "en": "main gate",
+    "es": "puerta principal",
+    "pt": "portão principal",
+    "fr": "porte principale",
+    "de": "Haupteingang",
+    "id": "gerbang utama",
+    "th": "ประตูใหญ่",
+    "zh": "大门",
+    "ja": "正門",
+    "ko": "대문",
+    "hi": "मुख्य द्वार",
+    "ar": "الباب الرئيسي",
+    "ru": "главные ворота",
+    "tr": "ana kapı"
+   },
+   "ex": {
+    "ko": "집 대문이 커요.",
+    "en": "The front gate of the house is big."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "gemini-3.6-flash"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 2032
+  },
+  {
+   "word": "초반",
+   "pos": "n",
+   "pron": "초반",
+   "romaja": "choban",
+   "topik": 2,
+   "hanja": "初半",
+   "ipa": "tɕʰoban",
+   "gl": {
+    "vi": "đầu giai đoạn",
+    "en": "beginning part",
+    "es": "parte inicial",
+    "pt": "parte inicial",
+    "fr": "début",
+    "de": "Anfangsteil",
+    "id": "bagian awal",
+    "th": "ช่วงต้น",
+    "zh": "初期",
+    "ja": "初めの部分",
+    "ko": "초반",
+    "hi": "प्रारम्भिक भाग",
+    "ar": "الجزء الأول",
+    "ru": "начальная часть",
+    "tr": "başlangıç kısmı"
+   },
+   "ex": {
+    "ko": "시험의 초반은 쉬워요.",
+    "en": "The beginning of the exam is easy."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 2903
+  },
+  {
+   "word": "파랗다",
+   "pos": "adj",
+   "pron": "파라타",
+   "romaja": "parata",
+   "topik": 2,
+   "conj": "ㅎ",
+   "ipa": "pʰaɾatʰa",
+   "gl": {
+    "vi": "màu xanh",
+    "en": "blue (color)",
+    "es": "azul",
+    "pt": "azul",
+    "fr": "bleu",
+    "de": "blau",
+    "id": "biru",
+    "th": "สีฟ้า",
+    "zh": "蓝色",
+    "ja": "青い",
+    "ko": "파랗다",
+    "hi": "नीला",
+    "ar": "أزرق",
+    "ru": "синий",
+    "tr": "mavi"
+   },
+   "ex": {
+    "ko": "하늘이 파래요.",
+    "en": "The sky is blue."
+   },
+   "exForm": "파래요",
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 2944
+  },
+  {
+   "word": "이동하다",
+   "pos": "v",
+   "pron": "이동하다",
+   "romaja": "idonghada",
+   "topik": 2,
+   "conj": "하",
+   "ipa": "idoŋhada",
+   "gl": {
+    "vi": "di chuyển",
+    "en": "to move",
+    "es": "moverse",
+    "pt": "mover-se",
+    "fr": "se déplacer",
+    "de": "sich bewegen",
+    "id": "bergerak",
+    "th": "เคลื่อนที่",
+    "zh": "移动",
+    "ja": "移動する",
+    "ko": "이동하다",
+    "hi": "स्थान बदलना",
+    "ar": "يتنقل",
+    "ru": "перемещаться",
+    "tr": "hareket etmek"
+   },
+   "ex": {
+    "ko": "버스가 여기로 이동해요.",
+    "en": "The bus moves here."
+   },
+   "exForm": "이동해요",
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 3151
+  },
+  {
+   "word": "수명",
+   "pos": "n",
+   "pron": "수명",
+   "romaja": "sumyeong",
+   "topik": 3,
+   "hanja": "壽命",
+   "ipa": "sumjʌŋ",
+   "gl": {
+    "vi": "tuổi thọ",
+    "en": "lifespan",
+    "es": "longevidad",
+    "pt": "longevidade",
+    "fr": "espérance de vie",
+    "de": "Lebenserwartung",
+    "id": "harapan hidup",
+    "th": "อายุขัย",
+    "zh": "寿命",
+    "ja": "寿命",
+    "ko": "수명",
+    "hi": "आयु",
+    "ar": "العمر المتوقع",
+    "ru": "продолжительность жизни",
+    "tr": "ömür"
+   },
+   "ex": {
+    "ko": "사람의 평균 수명은 늘고 있어요.",
+    "en": "The average human lifespan is increasing."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 3225
+  },
+  {
+   "word": "컬러",
+   "pos": "n",
+   "pron": "컬러",
+   "romaja": "keolleo",
+   "topik": 2,
+   "ipa": "kʰʌllʌ",
+   "gl": {
+    "vi": "màu",
+    "en": "color",
+    "es": "color",
+    "pt": "cor",
+    "fr": "couleur",
+    "de": "Farbe",
+    "id": "warna",
+    "th": "สี",
+    "zh": "颜色",
+    "ja": "色",
+    "ko": "컬러",
+    "hi": "रंग",
+    "ar": "لون",
+    "ru": "цвет",
+    "tr": "renk"
+   },
+   "ex": {
+    "ko": "이 셔츠는 컬러가 예뻐요.",
+    "en": "The color of this shirt is pretty."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "gemini-3.7-flash"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 3634
+  },
+  {
+   "word": "타락",
+   "pos": "n",
+   "pron": "타락",
+   "romaja": "tarak",
+   "topik": 4,
+   "hanja": "墮落",
+   "ipa": "tʰaɾak̚",
+   "gl": {
+    "vi": "sự sa ngã",
+    "en": "moral corruption",
+    "es": "corrupción",
+    "pt": "corrupção",
+    "fr": "corruption",
+    "de": "Korruption",
+    "id": "kemerosotan moral",
+    "th": "ความเสื่อมทราม",
+    "zh": "堕落",
+    "ja": "堕落",
+    "ko": "타락",
+    "hi": "भ्रष्टाचार",
+    "ar": "فساد",
+    "ru": "разложение",
+    "tr": "çürüme"
+   },
+   "ex": {
+    "ko": "그 사건은 타락의 증거예요.",
+    "en": "The case is evidence of corruption."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "gemini-3.7-flash"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 3730
+  },
+  {
+   "word": "기대되다",
+   "pos": "v",
+   "pron": "기대되다",
+   "romaja": "gidaedoeda",
+   "topik": 3,
+   "conj": "reg",
+   "ipa": "kidɛdweda",
+   "gl": {
+    "vi": "mong đợi",
+    "en": "to look forward to",
+    "es": "esperar con ansias",
+    "pt": "esperar ansiosamente",
+    "fr": "attendre avec impatience",
+    "de": "sich freuen auf",
+    "id": "menantikan",
+    "th": "คาดหวัง",
+    "zh": "期待",
+    "ja": "期待する",
+    "ko": "기대되다",
+    "hi": "उत्सुकता से प्रतीक्षा करना",
+    "ar": "يتطلع إلى",
+    "ru": "ожидать с нетерпением",
+    "tr": "sabırsızlıkla beklemek"
+   },
+   "ex": {
+    "ko": "새 영화가 기대돼요.",
+    "en": "I'm looking forward to the new movie."
+   },
+   "exForm": "기대돼요",
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "gemini-3.7-flash"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 3788
+  },
+  {
+   "word": "알루미늄",
+   "pos": "n",
+   "pron": "알루미늄",
+   "romaja": "alluminyum",
+   "topik": 4,
+   "ipa": "alluminjum",
+   "gl": {
+    "vi": "nhôm",
+    "en": "aluminum",
+    "es": "aluminio",
+    "pt": "alumínio",
+    "fr": "aluminium",
+    "de": "Aluminium",
+    "id": "aluminium",
+    "th": "อะลูมิเนียม",
+    "zh": "铝",
+    "ja": "アルミニウム",
+    "ko": "알루미늄",
+    "hi": "एल्यूमिनियम",
+    "ar": "الألمنيوم",
+    "ru": "алюминий",
+    "tr": "alüminyum"
+   },
+   "ex": {
+    "ko": "알루미늄은 가볍고 강해요.",
+    "en": "Aluminum is light and strong."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "gemini-3.7-flash"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 3932
+  },
+  {
+   "word": "로터리",
+   "pos": "n",
+   "pron": "로터리",
+   "romaja": "roteori",
+   "topik": 4,
+   "ipa": "ɾotʰʌɾi",
+   "gl": {
+    "vi": "vòng xuyến",
+    "en": "roundabout, rotary",
+    "es": "rotonda",
+    "pt": "rotatória",
+    "fr": "rond-point",
+    "de": "Kreisverkehr",
+    "id": "bundaran",
+    "th": "รอบแยก",
+    "zh": "环形交叉口",
+    "ja": "ラウンドアバウト",
+    "ko": "로터리",
+    "hi": "राउंडअबाउट",
+    "ar": "دوار",
+    "ru": "кольцевая развязка",
+    "tr": "dönel kavşak"
+   },
+   "ex": {
+    "ko": "우리 동네에 큰 로터리가 있어요.",
+    "en": "There is a big rotary in our neighborhood."
+   },
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "gemini-3.8-flash"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 5021
+  },
+  {
+   "word": "화나다",
+   "pos": "v",
+   "pron": "화나다",
+   "romaja": "hwanada",
+   "topik": 2,
+   "conj": "reg",
+   "ipa": "hwanada",
+   "gl": {
+    "vi": "tức giận",
+    "en": "to get angry",
+    "es": "enojarse",
+    "pt": "ficar irritado",
+    "fr": "se fâcher",
+    "de": "sich ärgern",
+    "id": "marah",
+    "th": "โกรธ",
+    "zh": "生气",
+    "ja": "怒る",
+    "ko": "화나다",
+    "hi": "गुस्सा होना",
+    "ar": "يغضب",
+    "ru": "злиться",
+    "tr": "sinirlenmek"
+   },
+   "ex": {
+    "ko": "그는 작은 일에도 쉽게 화나요.",
+    "en": "He gets angry easily, even over small things."
+   },
+   "exForm": "화나요",
+   "rank": 4998,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b",
+    "spot": true
+   }
+  },
+  {
+   "word": "이발소",
+   "pos": "n",
+   "pron": "이발소",
+   "romaja": "ibalso",
+   "topik": 3,
+   "hanja": "理髮所",
+   "ipa": "ibalso",
+   "gl": {
+    "vi": "tiệm cắt tóc",
+    "en": "barbershop",
+    "es": "barbería",
+    "pt": "barbearia",
+    "fr": "barbier",
+    "de": "Friseursalon (Männer)",
+    "id": "barbershop",
+    "th": "ร้านตัดผมชาย",
+    "zh": "理发店",
+    "ja": "理髪店",
+    "ko": "이발소",
+    "hi": "नाई की दुकान",
+    "ar": "محل حلاقة",
+    "ru": "парикмахерская",
+    "tr": "berber dükkanı"
+   },
+   "ex": {
+    "ko": "주말에 이발소에 갈 거예요.",
+    "en": "I will go to the barbershop on the weekend."
+   },
+   "rank": 5143,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "보라",
+   "pos": "n",
+   "pron": "보라",
+   "romaja": "bora",
+   "topik": 2,
+   "ipa": "poɾa",
+   "gl": {
+    "vi": "màu tím",
+    "en": "purple",
+    "es": "púrpura",
+    "pt": "roxo",
+    "fr": "violet",
+    "de": "lila",
+    "id": "ungu",
+    "th": "สีม่วง",
+    "zh": "紫色",
+    "ja": "紫",
+    "ko": "보라",
+    "hi": "बैंगनी",
+    "ar": "أرجواني",
+    "ru": "фиолетовый",
+    "tr": "mor"
+   },
+   "ex": {
+    "ko": "보라색이 예뻐요.",
+    "en": "The purple color is pretty."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 13485,
+   "exForm": "보라색이"
+  },
+  {
+   "word": "고정",
+   "pos": "n",
+   "pron": "고정",
+   "romaja": "gojeong",
+   "topik": 3,
+   "hanja": "固定",
+   "ipa": "kodʑʌŋ",
+   "gl": {
+    "vi": "cố định",
+    "en": "fixed; fixation",
+    "es": "fijo; fijación",
+    "pt": "fixo; fixação",
+    "fr": "fixe; fixation",
+    "de": "fest; Fixierung",
+    "id": "tetap",
+    "th": "คงที่",
+    "zh": "固定",
+    "ja": "固定",
+    "ko": "고정",
+    "hi": "स्थिर",
+    "ar": "ثابت",
+    "ru": "фиксированный",
+    "tr": "sabit"
+   },
+   "ex": {
+    "ko": "우리 가게는 고정 손님이 많아요.",
+    "en": "We have many regular customers."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 16258
+  }
+ ]
+}
