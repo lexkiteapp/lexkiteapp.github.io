@@ -1,0 +1,15 @@
+{
+ "id": "cf-mcq-2026-12-05-s0",
+ "source": "content-factory",
+ "kind": "mcq",
+ "n": 12,
+ "checked": [
+  {
+   "id": "this-that-possessive-a1#1",
+   "ok": false,
+   "note": "q4: wrong level. The question is about distance and countability, which is B1+ · q5: wrong grammar point. The question is about possessives, not this/that/these/those.",
+   "by": "@cf/mistralai/mistral-small-3.1-24b-instruct"
+  }
+ ],
+ "status": "rejected"
+}

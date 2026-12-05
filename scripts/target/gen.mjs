@@ -9,7 +9,7 @@
 // Chạy: node scripts/target/gen.mjs --tl es --n 300 [--dry]   (--dry: chỉ dựng danh sách ứng viên, không gọi AI)
 import fs from 'node:fs';
 import path from 'node:path';
-import { ROOT, MEAN_LANGS, validate, readJSON, seedPath, coreFiles, nextCoreFile, ltErrors as ltErr, kaikki, lemmaFromEntries, FIELDS, derive, TL_RULES, viUntranslated } from './lib.mjs';
+import { ROOT, MEAN_LANGS, validate, readJSON, seedPath, coreFiles, nextCoreFile, ltErrors as ltErr, kaikki, lemmaFromEntries, FIELDS, derive, TL_RULES, viUntranslated, readReport, writeReport } from './lib.mjs';
 import { TL_GEN } from './tl-gen.mjs';
 
 const arg = (k, d) => { const i = process.argv.indexOf('--' + k); return i > 0 ? process.argv[i + 1] : d; };
@@ -20,7 +20,7 @@ export const SOURCE = G.source;
 // --shard k/K: nhiều job CI song song chia ứng viên theo thứ hạng (i % K = k), mỗi shard 1 tệp core-NN (NN = số lô kế + k); trùng lemma giữa shard → scripts/target/dedupe.mjs
 const [SK, SN] = (arg('shard', '0/1')).split('/').map(Number);
 const T0 = Date.now(), MAX_MS = (+process.env.GEN_MAX_MIN || 100) * 60e3; // job 150 phút (cả kaikki + IPA + Wiktionary sau bước này): ghi lô trước khi hết giờ – hết giờ giữa chừng = mất cả lô
-const OUT = path.join(ROOT, 'content/target', TL), outFile = nextCoreFile(TL, SK), repFile = outFile.replace(/\.json$/, '.report.json');
+const OUT = path.join(ROOT, 'content/target', TL), outFile = nextCoreFile(TL, SK);
 const LT = G.lt && process.env.LT_URL; if (G.lt && !DRY && !LT) { console.error('✗ thiếu LT_URL – cổng LanguageTool bắt buộc cho ' + TL); process.exit(2); }
 const ltErrors = text => ltErr(LT, G.lt, text); // LanguageTool: mọi lỗi = loại (lib.mjs)
 const R = TL_RULES[TL] || {}; // R.derive(mục, gợi ý nguồn): trường SINH từ trường gốc (ja: romaji/IPA từ kana, cách đọc + cấp JLPT theo danh sách nguồn) – trước cổng
@@ -33,7 +33,7 @@ const prev = coreFiles(TL).flatMap(f => readJSON(f).words); // lô trước: ch�
 const have = new Set([...seed, ...prev.map(w => w.word.toLowerCase())]);
 // dạng đã từng bị loại/đã quy về lemma có trong report các lô trước → không gửi lại (tiết kiệm hạn mức ai-pool)
 // …trừ dạng chỉ rớt vì ai-pool không trả/không chấm hoặc trùng lemma trong cùng lượt (không phải lỗi nội dung) → lượt sau thử lại; lemma đã có vẫn bị lọc bởi `have`
-const reports = coreFiles(TL).map(f => f.replace(/\.json$/, '.report.json')).filter(rf => fs.existsSync(rf)).map(rf => readJSON(rf));
+const reports = coreFiles(TL).map(readReport).filter(Boolean);
 const TRANSIENT = /không trả|không chấm|ai-pool hết|^trùng lemma$/;
 const keysOf = x => [x.form, x.word].filter(Boolean).map(v => String(v).toLowerCase()), rej = reports.flatMap(r => r.rejected || []);
 const isTransient = x => [].concat(x.why || []).every(w => TRANSIENT.test(w));
@@ -163,10 +163,10 @@ const deck = { v: 1, tl: TL, variant: G.variant, status: 'pending-review', sourc
 const yld = { accepted: fresh.length, rejected: rejected.length, tried: tried.size, stop: poolStop || null, perCall: AI.stats ? +(fresh.length / Math.max(1, Object.values(AI.stats().by || {}).reduce((n, v) => n + v.ok + v.fail + v.bad, 0))).toFixed(3) : null };
 console.log('yield/lượt:', JSON.stringify(yld));
 if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, `**gen ${TL} shard ${SK}/${SN}**: nhận ${yld.accepted}, loại ${yld.rejected}, thử ${yld.tried}${yld.stop ? ', dừng vì ai-pool: ' + yld.stop : ''}\n`);
-if (!fresh.length && poolStop) { fs.mkdirSync(OUT, { recursive: true }); fs.writeFileSync(repFile, JSON.stringify({ at: new Date().toISOString(), accepted: 0, rejected, tried: [...tried], yield: yld, stats: AI.stats ? AI.stats() : null }, null, 1) + '\n'); console.log(`⏸ 0 mục vì ai-pool hết tuyến (${poolStop}) – không phải lỗi cổng; lượt sau nối tiếp`); process.exit(0); } // đỏ 'words rỗng' làm lẫn với lỗi chất lượng
+if (!fresh.length && poolStop) { fs.mkdirSync(OUT, { recursive: true }); writeReport(outFile, { at: new Date().toISOString(), accepted: 0, rejected, tried: [...tried], yield: yld, stats: AI.stats ? AI.stats() : null }); console.log(`⏸ 0 mục vì ai-pool hết tuyến (${poolStop}) – không phải lỗi cổng; lượt sau nối tiếp`); process.exit(0); } // đỏ 'words rỗng' làm lẫn với lỗi chất lượng
 const err = validate(deck); if (err.length) { console.error('✗ cổng cả bộ:', err.slice(0, 10)); process.exit(1); }
 fs.mkdirSync(OUT, { recursive: true });
 fs.writeFileSync(outFile, JSON.stringify(deck, null, 1) + '\n');
-fs.writeFileSync(repFile, JSON.stringify({ at: new Date().toISOString(), accepted: fresh.length, rejected, tried: [...tried], spot: fresh.filter(w => w.qa.spot).map(w => w.word), fixed: fixedN, yield: yld, skipped, gem: gemUsed(), stats: AI.stats ? AI.stats() : null }, null, 1) + '\n');
+writeReport(outFile, { at: new Date().toISOString(), accepted: fresh.length, rejected, tried: [...tried], spot: fresh.filter(w => w.qa.spot).map(w => w.word), fixed: fixedN, yield: yld, skipped, gem: gemUsed(), stats: AI.stats ? AI.stats() : null });
 console.log(`✓ ${fresh.length} mục mới (tổng ${accepted.length}; ${fixedN} qua vòng sửa), loại ${rejected.length}, bỏ trước AI ${skipped.dup} dạng trùng lemma + ${skipped.name} tên riêng, mẫu soát ${spotN} → ${path.relative(ROOT, outFile)}`);
 process.exit(fresh.length ? 0 : 1); // 0 mục → đỏ (việc nền phải tự đỏ); lượt AI bị hạn cứng cắt vẫn treo timer/socket → thoát dứt khoát sau khi ghi
