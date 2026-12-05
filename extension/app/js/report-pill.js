@@ -1,4 +1,4 @@
-/* ⚑ Báo lỗi – LÕI < 3 KB (size-guard): 20 lỗi console+nút+route. CSS: style.css § report-pill. Lười: report-pill-ui.js, report.js. docs/REPORTS.md */
+/* ⚑ Báo lỗi – LÕI < 3 KB (size-guard): 20 lỗi console + nút + route. CSS: style.css § report-pill. Lười: report-pill-ui.js, report.js. docs/REPORTS.md */
 (function (w, d) {
   var E = w.__lkErrs = [], P;
   var push = function (m) { m = String(m || '').slice(0, 300); if (m && !/ResizeObserver loop|^Script error/.test(m)) { E.push(m); if (E.length > 20) E.shift(); } };
@@ -8,7 +8,7 @@
   var js = function (f, y, n) { var s = d.createElement('script'); s.src = 'js/' + f; s.onload = y; s.onerror = function () { s.remove(); n(); }; d.head.appendChild(s); };
   var load = w.LexReportLoad = function () { return P || (P = new Promise(function (y, n) { js('report.js', function () { y(w.LexReport); }, function () { P = 0; n(); }); })); };
   if (w.App && App.routes) App.routes.report = function (a, q) { return load().then(function (R) { return R.page(a, q); }); };
-  var HIDE = /^#\/(practice\/|say\/.+\/|review|mock|toeic-test|toeic-r|toeic-sw|listen-test|toefl-p|dictation|rtype|call|handsfree|reflex|welcome|report)/;
+  var HIDE = /^#\/(practice\/|review|mock|toeic-test|toeic-r|toeic-sw|listen-test|toefl-p|dictation|rtype|call|handsfree|reflex|welcome|report)/;
   d.addEventListener('DOMContentLoaded', function () {
     var b = d.createElement('button'), L = w.t ? t('Báo lỗi') : 'Report', html = d.documentElement, wide = w.matchMedia ? w.matchMedia('(min-width: 901px)') : null;
     b.type = 'button'; b.className = 'lk-rep'; b.id = 'lkRep'; b.title = L; b.setAttribute('data-i18n-title', 'Báo lỗi');

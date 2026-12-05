@@ -53,8 +53,6 @@ jobs:
         with: { node-version: 22 }
       - name: Dựng dist + phục vụ có nén
         timeout-minutes: 10
-        # 05/12: chỉ đo /app/ → không sinh hàng nghìn trang SEO tĩnh (/<lang>/words, động từ, hộp từ blog – công tắc có sẵn SEO_PAGES=0); dist trước đó 333–606 s, sát trần 10' (đỏ giả #3215)
-        env: { SEO_PAGES: '0' }
         run: |
           npm ci --no-audit --no-fund >/dev/null && bash scripts/build-web.sh >/dev/null
           npm i --no-save --no-audit --no-fund playwright@1.48.2 >/dev/null

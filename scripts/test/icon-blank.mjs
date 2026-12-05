@@ -62,12 +62,8 @@ for (const eng of engines) {
       for (const ms of [4000, 15000]) { try { same = await measure(el, ms); break; } catch (e) { if (ms === 15000) skippedWhy.push(String(e.message).split('\n')[0].slice(0, 90)); } }
       if (same === null) { if (await el.count().catch(() => 0)) skipped.push(i); continue; } // biến mất giữa chừng (vẽ lại) = không tính
       if (same === 'covered') continue;
-      // 05/12: icon bị VẼ LẠI giữa lượt đo (vd. #streakPill: app.js thay innerHTML khi cập nhật số) → [data-icb] mất → evaluate chờ 30 s rồi văng, cả lượt chết (đỏ giả, các màn sau không đo).
-      // Giờ: phần tử không còn trong DOM = không đo được → vào skipped (vẫn tính trần 10 % như cũ); còn trong DOM mà đo lỗi = vẫn tính RỖNG (giữ nghiêm như cũ).
-      const gone = async () => !(await el.count().catch(() => 0));
       if (same) { await pg.waitForTimeout(500); same = (await measure(el, 15000).catch(() => true)) === true; } // xác nhận: rỗng phải còn rỗng sau 500 ms (vùng chưa kịp vẽ sau cuộn ≠ icon rỗng)
-      if (same && await gone()) { skipped.push(i); skippedWhy.push('vẽ lại giữa lượt đo'); continue; }
-      if (same) blank.push(await el.evaluate(e => (e.textContent || '').trim() || (e.querySelector('use') && e.querySelector('use').getAttribute('href')) || e.getAttribute('aria-label') || e.tagName, null, { timeout: 5000 }).catch(() => `#${i} (vẽ lại)`));
+      if (same) blank.push(await el.evaluate(e => (e.textContent || '').trim() || (e.querySelector('use') && e.querySelector('use').getAttribute('href')) || e.getAttribute('aria-label') || e.tagName));
     }
     if (SHOTS) await pg.evaluate(() => scrollTo(0, 0)).then(() => pg.screenshot({ path: `${SHOTS}/${eng}-${ui}-${theme}-${route}.png` })).catch(() => {});
     total++;
