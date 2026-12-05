@@ -5,8 +5,10 @@
   // CSS câu hỏi .lq-* (chuyển từ style.css 25/10 – giữ khung app ≤377 KB gz); nạp 1 lần khi tải gói đề
   try { if (!document.getElementById('lqCss')) { const st = document.createElement('style'); st.id = 'lqCss'; st.textContent = `
 .lq-group { margin-bottom: 1.3rem; }
+[dir="rtl"] .lq-group { direction: ltr; unicode-bidi: isolate; text-align: left; } /* đề tiếng Anh trong giao diện RTL: không đảo dấu câu (".answer") */
 .lq-instr { background: var(--primary-soft); border-radius: 10px; padding: .6rem .8rem; margin-bottom: .6rem; font-size: .92rem; }
 .lq-item { padding: .45rem .3rem; border-radius: 10px; }
+.lq-item.qe-fi { padding-inline-end: calc(var(--sp-6) + var(--sp-3) + var(--sp-1)); min-height: calc(var(--sp-6) + var(--sp-3) + var(--sp-2)); } /* chừa chỗ cờ 44 px: chữ/ô câu hỏi không chạy dưới nút (mọi độ dài, cỡ chữ, RTL) */
 .lq-item.ok { background: rgba(22, 163, 74, .08); } .lq-item.no { background: rgba(229, 72, 77, .08); } .lq-item.half { background: rgba(245, 158, 11, .1); }
 .lq-gap { line-height: 2.3; }
 .lq-gap .gap { min-width: 8rem; }
@@ -142,13 +144,13 @@
     if (!bar) { root.insertAdjacentHTML('afterbegin', '<div class="qe-rv" role="region" aria-live="polite"></div>'); bar = $('.qe-rv', root); }
     const chips = (arr, cls) => arr.map(n => `<button type="button" class="qe-n ${cls}" data-rvq="${n.split('–')[0]}" aria-label="${esc(t('Đi tới câu {n}', { n }))}">${n}</button>`).join('');
     bar.setAttribute('aria-label', t('Câu cần xem lại'));
-    bar.innerHTML = `<span class="qe-rv-g"><b>🚩 ${t('Xem lại sau')}</b> ${fl.length ? chips(fl, 'fl') : '<span class="muted">–</span>'}</span><span class="qe-rv-g"><b>${t('Chưa làm')}</b> ${unans.length ? chips(unans, '') : '<span class="muted">0</span>'}</span>`;
+    bar.innerHTML = `<span class="qe-rv-g"><b>${g.UI && g.UI.icon ? g.UI.icon('flag') : '🚩'} ${t('Xem lại sau')}</b> ${fl.length ? chips(fl, 'fl') : '<span class="muted">–</span>'}</span><span class="qe-rv-g"><b>${t('Chưa làm')}</b> ${unans.length ? chips(unans, '') : '<span class="muted">0</span>'}</span>`;
   }
   function reviewBind(root) {
     if (!root || !root.querySelectorAll || root._qeRv) return; root._qeRv = 1;
     $$('.lq-item', root).forEach(item => {
       const n = qLabel(item), b = document.createElement('button');
-      b.type = 'button'; b.className = 'qe-flag'; b.textContent = '🚩';
+      b.type = 'button'; b.className = 'qe-flag'; b.innerHTML = g.UI && g.UI.icon ? g.UI.icon('flag') : '🚩'; item.classList.add('qe-fi'); // icon DS; câu chừa lề cuối cho cờ (chữ dài/cỡ lớn không bị che)
       const sync = () => { const on = item.classList.contains('qe-flagged'); b.setAttribute('aria-pressed', on); b.setAttribute('aria-label', t(on ? 'Bỏ đánh dấu câu {n}' : 'Đánh dấu câu {n} để xem lại', { n })); b.title = t('Xem lại sau'); };
       b.onclick = () => { item.classList.toggle('qe-flagged'); sync(); reviewBar(root); };
       sync(); if (!item.style.position) item.style.position = 'relative'; item.appendChild(b); // cờ đặt tuyệt đối trong câu (không thêm luật .lq-item vào CSS lười)
