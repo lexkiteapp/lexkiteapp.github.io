@@ -1,0 +1,145 @@
+{
+ "v": 1,
+ "tl": "ko",
+ "variant": "ko-KR",
+ "status": "reviewed",
+ "source": {
+  "name": "Wiktionary (ko) – 부록:자주 쓰이는 한국어 낱말 5800 (국립국어원 한국어 학습용 어휘) + FrequencyWords ko_full",
+  "url": "https://ko.wiktionary.org/w/index.php?title=%EB%B6%80%EB%A1%9D%3A%EC%9E%90%EC%A3%BC_%EC%93%B0%EC%9D%B4%EB%8A%94_%ED%95%9C%EA%B5%AD%EC%96%B4_%EB%82%B1%EB%A7%90_5800&action=raw",
+  "license": "CC BY-SA 4.0 (Wiktionary) – chỉ dùng danh sách/thứ hạng để chọn từ; ghi công trong spec"
+ },
+ "words": [
+  {
+   "word": "상대성",
+   "pos": "n",
+   "pron": "상대성",
+   "romaja": "sangdaeseong",
+   "topik": 6,
+   "hanja": "相對性",
+   "ipa": "saŋdɛsʌŋ",
+   "gl": {
+    "ko": "상대성",
+    "en": "relativity",
+    "es": "relatividad",
+    "pt": "relatividade",
+    "fr": "relativité",
+    "de": "Relativität",
+    "id": "relativitas",
+    "th": "สัมพัทธ์",
+    "zh": "相对性",
+    "ja": "相対性",
+    "hi": "सापेक्षता",
+    "ar": "النسبية",
+    "ru": "относительность",
+    "tr": "görecelik",
+    "vi": "tính tương đối"
+   },
+   "ex": {
+    "ko": "상대성 이론은 물리학에서 중요한 개념이에요.",
+    "en": "The theory of relativity is an important concept in physics."
+   },
+   "qa": {
+    "gen": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "judges": [
+     "openai/gpt-oss-120b",
+     "gemini-3.8-flash"
+    ],
+    "bt": "openai/gpt-oss-120b",
+    "scores": [
+     4,
+     5
+    ],
+    "fixed": "review",
+    "spot": true
+   },
+   "rank": 3513
+  },
+  {
+   "word": "사진기",
+   "pos": "n",
+   "pron": "사진기",
+   "romaja": "sajingi",
+   "topik": 3,
+   "hanja": "寫眞機",
+   "ipa": "sadʑinɡi",
+   "gl": {
+    "ko": "사진기",
+    "en": "camera",
+    "es": "cámara",
+    "pt": "câmera",
+    "fr": "appareil photo",
+    "de": "Kamera",
+    "id": "kamera",
+    "th": "กล้องถ่ายรูป",
+    "zh": "相机",
+    "ja": "カメラ",
+    "hi": "कैमरा",
+    "ar": "كاميرا",
+    "ru": "камера",
+    "tr": "kamera",
+    "vi": "máy ảnh"
+   },
+   "ex": {
+    "ko": "새 사진기를 샀어요.",
+    "en": "I bought a new camera."
+   },
+   "qa": {
+    "gen": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "judges": [
+     "openai/gpt-oss-120b",
+     "gemini-3.8-flash"
+    ],
+    "bt": "openai/gpt-oss-120b",
+    "scores": [
+     4,
+     5
+    ],
+    "spot": true,
+    "fixed": "review"
+   },
+   "rank": 5031
+  },
+  {
+   "word": "쿠폰",
+   "pos": "n",
+   "pron": "쿠폰",
+   "romaja": "kupon",
+   "topik": 2,
+   "ipa": "kʰupʰon",
+   "gl": {
+    "vi": "phiếu giảm giá",
+    "en": "coupon",
+    "es": "cupón",
+    "pt": "cupom",
+    "fr": "coupon",
+    "de": "Gutschein",
+    "id": "kupon",
+    "th": "คูปอง",
+    "zh": "优惠券",
+    "ja": "クーポン",
+    "ko": "쿠폰",
+    "hi": "कूपन",
+    "ar": "قسيمة",
+    "ru": "купон",
+    "tr": "kupon"
+   },
+   "ex": {
+    "ko": "쿠폰을 사용했어요.",
+    "en": "I used the coupon."
+   },
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 60367
+  }
+ ]
+}
