@@ -268,7 +268,7 @@
     on('menu', () => App.accountMenu()); // một menu tài khoản chung (app.js)
     const src = el('notifBadge'), dots = root.querySelectorAll('[data-notif-badge]'); if (src && dots.length) { const sync = () => dots.forEach(d => { d.textContent = src.textContent; d.className = src.hidden ? 'hidden' : 'notif-dot'; }); sync(); const o = new MutationObserver(sync); o.observe(src, { attributes: true, childList: true, characterData: true, subtree: true }); if (App.onCleanup) App.onCleanup(() => o.disconnect()); } };
   const langBtn = root => root.querySelectorAll('[data-act="lang"]').forEach(b => b.addEventListener('click', e => { e.preventDefault(); UI.modal(`<div class="ux1-lang"><h2>${t('Chọn ngôn ngữ giao diện')}</h2><p>${App.langPicker ? App.langPicker() : ''}</p></div>`); }));
-  // Gắn khung Hôm nay MỘT chỗ (EN home2 + lộ trình ngày ngôn ngữ đích App.todayTL): mẫu + bong bóng + thanh tab chung + đầu trang + cờ tl + móc nút chính
+  // Gắn khung Hôm nay MỘT chỗ (home2 + App.todayTL)
   function mountToday(d, k, lost, mood) {
     k = k || (DSK() && ST2['today-desk'] ? 'today-desk' : 'today');
     const root = ST2.mount(view, k, d, null);
@@ -280,18 +280,11 @@
     root.querySelectorAll(`[data-href="${(d.k || {}).href}"]`).forEach(x => x.classList.add('lsn-start', 'ux1-go')); // nút Bắt đầu chính = móc chung (lộ trình v1 cũng có) cho test/gác bố cục
     return root;
   }
-  // 🌍 Hôm nay của ngôn ngữ đích (web/cpack/es-app/day-ui.js): CÙNG khung + số liệu đầu trang (chuỗi, XP, mục tiêu ngày, tuần) với tiếng Anh; bên gọi chỉ đưa thẻ bài (k), kế hoạch (p), lộ trình (pathHtml), số từ đến hạn của tl.
-  // Không có ST2.today (cờ ux1 tắt / add-on cũ) → null, bên gọi vẽ bản cũ.
+  // 🌍 Hôm nay ngôn ngữ đích (day-ui.js): CÙNG khung + homeBase (chuỗi, XP, mục tiêu, tuần); bên gọi đưa k/p/r/q/say/teacher/pathHtml. Không ST2.today → null (bản cũ)
   App.todayTL = async o => {
     if (!on() || !self.ST2 || !ST2.today) return null;
     const tok = location.hash, b = await homeBase(); if (location.hash !== tok) return null;
-    const h = new Date().getHours(), greet = h < 12 ? t('Chào buổi sáng!') : h < 18 ? t('Chào buổi chiều!') : t('Chào buổi tối!'), left = o.p.left;
-    const say = left ? t('{g} Hôm nay còn {a} việc trong kế hoạch.', { g: greet, a: left }) : t('{g} Bạn đã xong kế hoạch hôm nay – tuyệt vời!', { g: greet });
-    const d = Object.assign(b, { ini: ((state.user && (state.user.displayName || state.user.email)) || 'L').trim()[0].toUpperCase(), say: `“${say}”`, xpReady: '', teacher: Chars.slot('ama', { pose: 'happy', idle: true, size: 'm', hip: true, lazy: false, style: 'margin-left:auto' }),
-      k: o.k, p: o.p, pathHtml: o.pathHtml, x: { p: null }, s: [], mock: '', story: '', unitName: o.k.unit,
-      r: { due: o.due, title: t('{n} từ đang phai dần', { n: o.due }), sub: t('Ôn ngay ({m} phút)', { m: Math.max(1, Math.ceil(o.due / 6)) }) }, q: { mistN: 0, dueN: 0, mist: '', due: '', mistHref: '#/mistakes', dueHref: '#/review' } });
-    Object.assign(d.c, o.c || {});
-    return mountToday(d, null, 0, left ? 'plan' : 'goal');
+    return mountToday(Object.assign(b, o, { c: Object.assign(b.c, o.c), x: { p: null }, s: [], xpReady: '' }), null, 0, o.mood);
   };
   async function home2(o) {
     const tok = location.hash, { demo, fresh, Q, P, at, n, u, nodes, tp, xpTo, nxMin } = o;

@@ -170,7 +170,10 @@
     let due = 0; try { const Co = window.Core; if (Co && Co.Cards) due = Co.Cards.dueList(await Co.Cards.all()).filter(c => c.tl === TL).length; } catch (e) { /* chưa có thẻ */ }
     const href = `${home()}?d=${cur + 1}`, all = DAYS.every((x, n) => full(n, x)), first = S.findIndex(x => !x.ok);
     const items = S.map((x, i) => ({ v: i === first ? 'cur' : x.s === 'p' ? 'lis' : 'row', t: x.label, sub: x.ok ? '✓ ' + t('Đã xong') : i === first ? t('Đang làm') + ' · ' + x.mn : x.mn, tag: x.ok ? '✓' : i === first ? t('Việc hiện tại') : x.mn, href })); // phát âm = hàng tai nghe của mẫu (như bài nghe EN), từ/ngữ pháp = hàng sách; mỗi bước bấm được (vùng chạm cả hàng) → trang ngày
-    const root = await App.todayTL({ due,
+    const h = new Date().getHours(), left = ns - nd, g = h < 12 ? t('Chào buổi sáng!') : h < 18 ? t('Chào buổi chiều!') : t('Chào buổi tối!'); // cùng câu chào/bong bóng với Hôm nay EN (ux1.js home2)
+    const root = await App.todayTL({ mood: left ? 'plan' : 'goal', say: `“${left ? t('{g} Hôm nay còn {a} việc trong kế hoạch.', { g, a: left }) : t('{g} Bạn đã xong kế hoạch hôm nay – tuyệt vời!', { g })}”`,
+      teacher: window.Chars ? Chars.slot('ama', { pose: 'happy', idle: true, size: 'm', hip: true, lazy: false, style: 'margin-left:auto' }) : '', ini: (((App.state.user || {}).displayName || (App.state.user || {}).email || 'L') + '').trim()[0].toUpperCase(),
+      r: { due, title: t('{n} từ đang phai dần', { n: due }), sub: t('Ôn ngay ({m} phút)', { m: Math.max(1, Math.ceil(due / 6)) }) }, q: { mistN: 0, dueN: 0, mist: '', due: '', mistHref: '#/mistakes', dueHref: '#/review' },
       c: { tg: d[3], tgHref: route('tests') + '?lv=' + d[3] },
       k: { unit: (n => n[0].toUpperCase() + n.slice(1))(lname()), of: fmt(u('dy'), { n: cur + 1 }) + ' / ' + D.length, title: gxOf(d[2]), mins: fmt(u('mn'), { n: minOf(d) }), lvl: d[3], pct: Math.round(nd / ns * 100), href, words: goalOf(cur) ? esc(goalOf(cur)) : esc(u('sub')) },
       p: { items, count: t('{n} việc', { n: ns }), done: `${nd}/${ns}`, ring: `${(88 * nd / ns).toFixed(1)}, 88`, left: ns - nd },

@@ -26,7 +26,7 @@ ok(/'css\/tlpath\.css'/.test(ui) && fs.existsSync('web/css/tlpath.css'), 'hub t�
 // Khung CHUNG với Hôm nay tiếng Anh (owner 05/12): hub gọi App.todayTL (ux1.js), App.todayTL và home2 gắn qua CÙNG mountToday (không bản song song); lộ trình ngày không phải màn focus; icon design system thay emoji
 const ux = rd('web/js/ux1.js'), app = rd('web/js/app.js');
 ok(/App\.todayTL\(\{/.test(ui) && /App\.need\('u1home'\)/.test(ui), 'day-ui.js: hub vẽ bằng App.todayTL (khung Hôm nay tiếng Anh), nạp gói u1home');
-ok((ux.match(/mountToday\(d, /g) || []).length === 3 && /App\.todayTL = async/.test(ux) && (ux.match(/ST2\.mount\(view, k, d, null\)/g) || []).length === 1, 'ux1.js: home2 + App.todayTL dùng chung mountToday (một chỗ ST2.mount Hôm nay)');
+ok((ux.match(/mountToday\(/g) || []).length === 3 && /return mountToday\(Object\.assign\(b, o/.test(ux) && /App\.todayTL = async/.test(ux) && (ux.match(/ST2\.mount\(view, k, d, null\)/g) || []).length === 1, 'ux1.js: home2 + App.todayTL dùng chung mountToday (một chỗ ST2.mount Hôm nay)');
 ok(/App\.todayTL = async o => \{[\s\S]{0,300}?await homeBase\(\)/.test(ux) && /x\.s === 'p' \? 'lis'/.test(ui), 'ux1.js: App.todayTL lấy chuỗi/XP/mục tiêu từ CÙNG homeBase với Hôm nay EN; bước phát âm dùng hàng tai nghe');
 ok(/name === 'practice' && !!arg && !\/\^\[a-z\]\{2\}d\$\/\.test\(arg\)/.test(app), 'app.js: #/practice/<tl>d không bật focus (có thanh tab, chuỗi, XP như Hôm nay)');
 ok(!/[🔤📘🎧📞🏅🎯🔒▶↺🔥]/u.test(ui.replace(/\/\*[\s\S]*?\*\/|\/\/[^\n]*|emoji: '[^']*'/g, '')), 'day-ui.js: không emoji trong giao diện hub (Material Symbols)');
