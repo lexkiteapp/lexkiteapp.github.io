@@ -44,6 +44,7 @@ ok(/permissions: \{ contents: read \}/.test(y), 'backup-health.yml: chỉ đọc
   ok(d.put.map(x => x.path).join() === 'b' && d.rm.join() === 'c', 'offsite-hf: chỉ tải mục đổi sha, xoá mục không còn trong kế hoạch');
   const y = fs.readFileSync('.github/workflows/offsite-sync.yml', 'utf8'), py = fs.readFileSync('scripts/ops/hf_put.py', 'utf8');
   ok(/private=True/.test(py) && /KHÔNG private/.test(py) && /super_squash_history/.test(py), 'hf_put.py: repo PRIVATE (dừng nếu không) + gộp lịch sử');
+  ok(/except EntryNotFoundError:/.test(py), 'hf_put.py rm: file đã không còn = đã xoá (idempotent)');
   ok(/HF_TOKEN: '\$\{\{ secrets\.HF_TOKEN \}\}'/.test(y) && !/echo[^\n]*HF_TOKEN/.test(y), 'offsite-sync.yml: token chỉ qua secret, không in');
 }
 console.log(bad ? `✗ backup-health: ${bad}/${n} lỗi` : `✓ backup-health: ${n} kiểm tra`);

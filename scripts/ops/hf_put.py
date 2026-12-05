@@ -7,6 +7,7 @@ python3 scripts/ops/hf_put.py squash <repo_id>             -> gộp lịch sử 
 Token: HF_TOKEN (fine-grained, ghi repo của chính chủ). Không in token."""
 import os, sys
 from huggingface_hub import HfApi, hf_hub_download
+from huggingface_hub.errors import EntryNotFoundError
 
 api = HfApi(token=os.environ.get('HF_TOKEN') or None)
 cmd, args = sys.argv[1], sys.argv[2:]
@@ -20,7 +21,8 @@ elif cmd == 'put':
 elif cmd == 'get':
     print(hf_hub_download(args[0], args[1], repo_type='dataset', local_dir=args[2], token=os.environ.get('HF_TOKEN') or None))
 elif cmd == 'rm':
-    api.delete_file(args[1], repo_id=args[0], repo_type='dataset', commit_message='backup: bỏ ' + args[1])
+    try: api.delete_file(args[1], repo_id=args[0], repo_type='dataset', commit_message='backup: bỏ ' + args[1])
+    except EntryNotFoundError: print(args[1] + ' đã không còn trên repo')  # lượt trước xoá rồi nhưng sổ chưa ghi; repo/quyền sai vẫn lỗi
 elif cmd == 'squash':
     api.super_squash_history(repo_id=args[0], repo_type='dataset', commit_message='backup: gộp lịch sử')
 else: sys.exit('lệnh lạ ' + cmd)
