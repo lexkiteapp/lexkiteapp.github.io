@@ -44,6 +44,16 @@ for (const e of backlog) {
     if (/\.route\('\*\*\/\*'[\s\S]{0,600}?r\.continue\(\)/.test(src)) bad.push(`${p}: route '**/*' gọi continue() → vượt noProd; dùng fallback()`);
   }
 }
+// #3076: script trình duyệt của workflow chạy trên PR phải chặn /api prod (apiOffline/blockApi/noProd) – trang localhost gọi https://lexkite.com/api là lượt Pages Functions thật.
+const LIVE_SCRIPT = new Set(['report-shot-bench', 'app-lcp-probe', 'characters-shots', 'icon-blank', 'nav-render', 'route-vitals'].map(n => `scripts/test/${n}.mjs`).concat('scripts/test/ux-shots.mjs', 'scripts/report-shot-bench.mjs')); // đo live có chủ ý; ux-shots tự route '**/*'
+for (const f of fs.readdirSync('.github/workflows').filter(f => /\.ya?ml$/.test(f))) {
+  const code = stripComments(wfText(f));
+  if (!/pull_request/.test(code) || /actions\/no-prod|etc\/hosts/.test(code)) continue;
+  for (const [p] of code.matchAll(/scripts\/[\w./-]+\.mjs/g))
+    if (!LIVE_SCRIPT.has(p) && !HERMETIC.has(p) && fs.existsSync(p) && /\.launch(PersistentContext)?\(/.test(fs.readFileSync(p, 'utf8')) && !/apiOffline\(|blockApi\(|noProd\(/.test(fs.readFileSync(p, 'utf8'))) bad.push(`${p} (${f}): trình duyệt chưa chặn /api prod – bọc apiOffline(await …launch()) (scripts/test/lib/api-offline.mjs)`);
+}
+{ const { apiOffline } = await import('./lib/api-offline.mjs'); const hits = [], b = apiOffline({ newContext: async () => ({ route: async (re, fn) => hits.push([re, fn]), newPage: async () => ({ on() {} }), close: async () => {} }) });
+  await b.newPage(); assert.equal(hits.length, 1); assert.ok(hits[0][0].test('https://lexkite.com/api/push')); assert.ok(!hits[0][0].test('https://lexkite.com/packs/es.json')); }
 // Mọi workflow: gọi URL prod trong lệnh chạy → phải nằm trong PROD_OK (kèm ước tính lượt) và không được là việc ci-filler
 const filler = new Set(backlog.map(e => e.workflow));
 for (const f of fs.readdirSync('.github/workflows').filter(f => /\.ya?ml$/.test(f))) {

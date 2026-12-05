@@ -8,6 +8,7 @@ import { chromium } from 'playwright';
 import fs from 'fs';
 import path from 'path';
 import { rateFor } from './lib/perf-calibrate.mjs';
+import { apiOffline } from './lib/api-offline.mjs';
 
 const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
 const RUN_MS = +arg('--run-ms', 330000);
@@ -80,7 +81,7 @@ const INIT = cfg => {
   requestAnimationFrame(loop);
 };
 
-const browser = await chromium.launch({ args: ['--use-fake-ui-for-media-stream', '--autoplay-policy=no-user-gesture-required'] });
+const browser = apiOffline(await chromium.launch({ args: ['--use-fake-ui-for-media-stream', '--autoplay-policy=no-user-gesture-required'] }));
 const fails = [], ok = (cond, msg) => { console.log(`${cond ? '✓' : '✗'} ${msg}`); if (!cond) fails.push(msg); };
 const pct = (a, q) => { if (!a.length) return NaN; const s = [...a].sort((x, y) => x - y); return s[Math.min(s.length - 1, Math.floor(q * s.length))]; };
 const WAVS = fs.readdirSync(FX).filter(f => /^a\d+\.wav$/.test(f)).sort();

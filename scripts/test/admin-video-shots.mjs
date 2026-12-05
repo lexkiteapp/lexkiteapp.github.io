@@ -7,8 +7,9 @@ import { fileURLToPath } from 'node:url';
 //      node scripts/test/admin-video-shots.mjs --compare out/admin-video   → compare-*.png (before | after, side by side)
 import fs from 'node:fs';
 import path from 'node:path';
+import { apiOffline } from './lib/api-offline.mjs';
 let pw; try { pw = await import('playwright'); } catch (e) { console.log('admin-video-shots: playwright not installed – skipped'); process.exit(0); }
-const browser = await pw.chromium.launch().catch(e => { console.log('admin-video-shots: no browser – skipped (' + String(e).split('\n')[0] + ')'); return null; });
+const browser = apiOffline(await pw.chromium.launch().catch(e => { console.log('admin-video-shots: no browser – skipped (' + String(e).split('\n')[0] + ')'); return null; }));
 if (!browser) process.exit(0);
 
 if (process.argv[2] === '--compare') { // side-by-side sheets: before (left) | after (right)

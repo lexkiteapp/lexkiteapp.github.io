@@ -7,12 +7,13 @@ import { chromium } from 'playwright';
 import fs from 'fs';
 import path from 'path';
 import { pathToFileURL, fileURLToPath } from 'url';
+import { apiOffline } from './lib/api-offline.mjs';
 if (!process.env.CI) { console.error('figure-layout: chỉ chạy trên CI (Chromium) – dispatch figure-layout.yml'); process.exit(2); }
 const here = path.dirname(fileURLToPath(import.meta.url));
 const url = pathToFileURL(path.join(here, 'fixtures/figure-layout.html')).href;
 const OUT = 'figure-layout-report'; fs.mkdirSync(OUT, { recursive: true });
 const VIEWS = [{ name: 'mobile360', width: 360, height: 780, isMobile: true }, { name: 'desktop1280', width: 1280, height: 900 }];
-const browser = await chromium.launch();
+const browser = apiOffline(await chromium.launch());
 const found = []; let figs = 0;
 for (const v of VIEWS) for (const theme of ['light', 'dark']) for (const font of ['bvp', 'fallback']) {
   const ctx = await browser.newContext({ viewport: { width: v.width, height: v.height }, isMobile: !!v.isMobile, deviceScaleFactor: 1, colorScheme: theme });

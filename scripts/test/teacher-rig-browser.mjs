@@ -2,6 +2,7 @@
 // fps/jank (CPU 1× và 4×) · so khung liên tiếp lúc chuyển trạng thái (không nhảy hình) · alpha nền sạch (không quầng xanh, không bẩn nền, không cắt đỉnh)
 // · giảm chuyển động · 0 lỗi JS · 0 thay đổi DOM mỗi khung. Ảnh mỗi trạng thái → qa/teacher-rig/*.png (artifact).
 import { chromium } from 'playwright'; import fs from 'node:fs'; import path from 'node:path';
+import { apiOffline } from './lib/api-offline.mjs';
 const ROOT = path.resolve('web'), OUT = process.argv.includes('--out') ? process.argv[process.argv.indexOf('--out') + 1] : 'qa/teacher-rig';
 fs.mkdirSync(OUT, { recursive: true });
 const TYPES = { js: 'text/javascript', json: 'application/json', webp: 'image/webp', png: 'image/png', html: 'text/html', css: 'text/css' };
@@ -10,7 +11,7 @@ const res = [], ok = (c, m) => { res.push((c ? '✓ ' : '✗ ') + m); if (!c) pr
 const PAGE = who => `<!doctype html><meta charset=utf-8><body style="margin:0;background:var(--bg,#fff)"><div id=t style="width:320px;margin:20px"></div>
 <script src="js/characters.js"></script><script src="js/call/cues.js"></script><script src="js/teacher-rig.js"></script>
 <script>window.rig=TeacherRig.mount(document.getElementById('t'),'${who}');window.mut=0;new MutationObserver(m=>{window.mut+=m.length}).observe(document.getElementById('t'),{subtree:true,childList:true,attributes:true});</script>`;
-const browser = await chromium.launch();
+const browser = apiOffline(await chromium.launch());
 async function open(who, o = {}) {
   const ctx = await browser.newContext({ viewport: { width: 390, height: 520 }, deviceScaleFactor: 2, reducedMotion: o.reduce ? 'reduce' : 'no-preference' });
   await ctx.route('**/*', r => {

@@ -3,11 +3,12 @@
 // Dùng: node scripts/test/theme-default.mjs [dist|web] [--shots dir]   (CI: theme-qa.yml)
 import fs from 'node:fs'; import path from 'node:path';
 import { chromium } from 'playwright';
+import { apiOffline } from './lib/api-offline.mjs';
 const args = process.argv.slice(2), ROOT = path.resolve(args.find(a => !a.startsWith('--') && a !== args[args.indexOf('--shots') + 1]) || 'dist');
 const SHOTS = args.includes('--shots') ? args[args.indexOf('--shots') + 1] : null; if (SHOTS) fs.mkdirSync(SHOTS, { recursive: true });
 const BASE = 'http://lexkite.test', TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.svg': 'image/svg+xml', '.png': 'image/png', '.webp': 'image/webp', '.json': 'application/json', '.webmanifest': 'application/json', '.woff2': 'font/woff2' };
 const file = u => { let p = decodeURIComponent(new URL(u).pathname); if (p.endsWith('/')) p += 'index.html'; const f = path.join(ROOT, p); return f.startsWith(ROOT) && fs.existsSync(f) && fs.statSync(f).isFile() ? f : null; };
-const browser = await chromium.launch({ args: ['--disable-blink-features=AutomationControlled'] });
+const browser = apiOffline(await chromium.launch({ args: ['--disable-blink-features=AutomationControlled'] }));
 const bad = []; let n = 0; const ok = (c, m) => { n++; if (!c) { bad.push(m); console.error('✗ ' + m); } };
 const ctxOf = async (seed = {}, vp = { width: 390, height: 844 }, scheme = 'light') => {
   const ctx = await browser.newContext({ viewport: vp, colorScheme: scheme, serviceWorkers: 'block', locale: 'vi' });
