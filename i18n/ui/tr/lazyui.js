@@ -959,6 +959,7 @@
 "Đã thêm {n} từ tiếng Nhật vào Sổ từ":"{n} Japonca kelime kelime listene eklendi",
 "Đã thêm {n} từ tiếng Pháp vào Sổ từ":"{n} Fransızca kelime kelime listene eklendi",
 "Đã thêm {n} từ tiếng Tây Ban Nha vào Sổ từ":"{n} İspanyolca kelime kelime listene eklendi",
+"Đã thêm {n} từ tiếng Đức vào Sổ từ":"{n} Almanca kelime listene eklendi",
 "Đã tạo bộ “{d}” với {n} thẻ":"{n} kartlarla “{d}” destesi oluşturuldu",
 "Đã tải {done}/{total} · {mb} MB":"İndirildi {done}/{total} · {mb} MB",
 "Đã tắt tô sáng":"Vurgulama kapalı",
