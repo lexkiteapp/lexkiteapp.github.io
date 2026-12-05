@@ -5,6 +5,7 @@
 // Dùng: node scripts/test/stitch-web-diff.mjs [dist] [out/stitch-web]   (CI: .github/workflows/stitch-web.yml; cần playwright + pngjs + axe-core + imagemagick)
 import fs from 'node:fs'; import path from 'node:path'; import http from 'node:http'; import { execFileSync } from 'node:child_process'; import { createRequire } from 'node:module';
 import { chromium } from 'playwright'; import { PNG } from 'pngjs';
+import { apiOffline } from './lib/api-offline.mjs';
 const [ROOT = 'dist', OUT = 'out/stitch-web'] = process.argv.slice(2); fs.mkdirSync(path.join(OUT, 'png'), { recursive: true });
 const SRC = 'brand/stitch/web', LIM = fs.existsSync('scripts/test/stitch-web-diff.json') ? JSON.parse(fs.readFileSync('scripts/test/stitch-web-diff.json', 'utf8')) : {};
 const AXE = createRequire(path.resolve('package.json')).resolve('axe-core/axe.min.js');
@@ -40,7 +41,7 @@ const AUDIT = () => { const OWN = /^https?:\/\/(([a-z0-9-]+\.)?lexkite\.com|127\
   const imgs = [...document.images].filter(i => i.complete && !i.naturalWidth && i.loading !== 'lazy').map(i => i.getAttribute('src')), ext = [...document.querySelectorAll('img[src^="http"]')].filter(i => !OWN.test(i.src)).map(i => i.src);
   return { small: small.slice(0, 12), nSmall: small.length, broken: imgs, ext, hscroll: document.documentElement.scrollWidth > innerWidth + 1, ph: /TEACHER SLOT|\[teacher\]|placeholder/i.test(document.body.innerText), v2: !!document.querySelector('[class^="v2s-web-"]') }; };
 
-const browser = await chromium.launch(), res = {}, bad = [], sheets = [];
+const browser = apiOffline(await chromium.launch()), res = {}, bad = [], sheets = [];
 async function shot(url, vp, scheme, file) {
   const ctx = await browser.newContext({ bypassCSP: true, viewport: vp, deviceScaleFactor: 1, reducedMotion: 'reduce', colorScheme: scheme }), page = await ctx.newPage();
   await page.addInitScript(() => { window.__cls = 0; new PerformanceObserver(l => { for (const e of l.getEntries()) if (!e.hadRecentInput) window.__cls += e.value; }).observe({ type: 'layout-shift', buffered: true }); });

@@ -6,6 +6,7 @@
 import { chromium } from 'playwright';
 import fs from 'fs';
 import path from 'path';
+import { apiOffline } from './lib/api-offline.mjs';
 
 const arg = k => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : null; };
 const OUT = path.resolve(arg('--out') || 'qa/lip'), ROOT = path.resolve(arg('--root') || 'web');
@@ -49,7 +50,7 @@ const MOCK = () => {
   try { const ss = window.speechSynthesis; ss.speak = u => setTimeout(() => { if (u.onstart) u.onstart({}); if (u.onend) u.onend({}); }, 40); ss.getVoices = () => []; } catch (e) { /* */ }
 };
 
-const browser = await chromium.launch({ args: ['--use-fake-ui-for-media-stream', '--use-fake-device-for-media-stream', '--autoplay-policy=no-user-gesture-required'] });
+const browser = apiOffline(await chromium.launch({ args: ['--use-fake-ui-for-media-stream', '--use-fake-device-for-media-stream', '--autoplay-policy=no-user-gesture-required'] }));
 const report = {};
 
 async function open({ vp, theme, who }) {

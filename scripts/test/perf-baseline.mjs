@@ -2,7 +2,8 @@
 import { chromium } from 'playwright';
 import fs from 'node:fs';
 import { benchMs } from './lib/perf-calibrate.mjs';
-const b = await chromium.launch(); const p = await b.newPage();
+import { apiOffline } from './lib/api-offline.mjs';
+const b = apiOffline(await chromium.launch()); const p = await b.newPage();
 const t = []; for (let i = 0; i < 3; i++) t.push(Math.round(await benchMs(p)));
 await b.close();
 const out = { bench: t, min: Math.min(...t), runner: process.env.RUNNER_NAME || '', image: process.env.ImageVersion || '', cpus: (await import('node:os')).cpus().length, model: (await import('node:os')).cpus()[0].model };

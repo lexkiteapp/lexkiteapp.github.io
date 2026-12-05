@@ -2,6 +2,7 @@
 //   node scripts/test/story-stage.mjs [--browser] [--out out/story-stage]
 import { rateFor } from './lib/perf-calibrate.mjs';
 import fs from 'node:fs'; import path from 'node:path'; import { createRequire } from 'node:module';
+import { apiOffline } from './lib/api-offline.mjs';
 const FPS_MIN = 50; // ngưỡng fps – KHÔNG hạ (scripts/test/ci-policy.mjs chặn); phép đo bền hơn thay vì nới ngưỡng
 const A = process.argv.slice(2), BROWSER = A.includes('--browser'), OUT = A.includes('--out') ? A[A.indexOf('--out') + 1] : 'out/story-stage';
 const errs = [], rd = f => fs.readFileSync(f, 'utf8'), ok = (c, m) => { if (!c) errs.push(m); };
@@ -51,7 +52,7 @@ async function browser() {
   const boot = async (br, scheme, vp, extra = {}) => { const ctx = await br.newContext(Object.assign({ viewport: vp, colorScheme: scheme, serviceWorkers: 'block', deviceScaleFactor: 2 }, extra)); await ctx.addInitScript(() => { try { localStorage.setItem('lk.ux1', '1'); localStorage.setItem('lk.ret', '1'); localStorage.setItem('lk.lesson_mix', '1'); window.__plays = 0; const P = HTMLMediaElement.prototype.play; HTMLMediaElement.prototype.play = function () { if (!this.muted && this.volume > 0) { window.__plays++; (window.__playSrc = window.__playSrc || []).push(String(this.currentSrc || this.src).slice(-60) + ' ' + (new Error().stack || '').split('\n').slice(2, 4).join('|').slice(0, 160)); } /* bước mở khóa iOS của LKAudio phát câu rỗng volume 0 = không có tiếng */ return P.apply(this, arguments); }; } catch (e) { /* */ } }); await serve(ctx, 'web'); return ctx; };
   const overlap = (a, b) => !(a.right <= b.left + 1 || b.right <= a.left + 1 || a.bottom <= b.top + 1 || b.bottom <= a.top + 1);
   for (const eng of ['chromium', 'webkit']) {
-    let br; try { br = await pw[eng].launch(); } catch (e) { lines.push(`${eng}: không chạy được (${e.message.split('\n')[0]})`); continue; }
+    let br; try { br = apiOffline(await pw[eng].launch()); } catch (e) { lines.push(`${eng}: không chạy được (${e.message.split('\n')[0]})`); continue; }
     for (const scheme of ['light', 'dark']) {
       const dev = eng === 'webkit' ? pw.devices['iPhone 13'] : { viewport: { width: 360, height: 780 } };
       const ctx = await boot(br, scheme, dev.viewport, eng === 'webkit' ? { userAgent: dev.userAgent, hasTouch: true, isMobile: true } : {}), page = await ctx.newPage(), tag = `${eng}-${scheme}`;

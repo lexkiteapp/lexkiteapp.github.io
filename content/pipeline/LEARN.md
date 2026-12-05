@@ -8,8 +8,8 @@ Tiêu chí & nguồn nghiên cứu: `docs/specs/learnability.md` · kế hoạch
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Ngữ pháp | 112 | **97.3** | 99.7 | 100 | 99.8 | 96.7 | 100 | 99.6 | 92.5 | 100 | 97.4 | 100 | 100 | 70.7 |
 | Bài lộ trình | 5 | **100** | 100 | – | 100 | 100 | – | 100 | 100 | – | 100 | 100 | – | 100 |
-| Bộ từ | 120 | **83.3** | – | – | – | 96.7 | 87.1 | 84.5 | – | – | 98.9 | – | 4.8 | – |
-| Kỹ năng | 487 | **96.2** | 86.2 | – | 98.8 | 99.6 | 99.5 | 96.1 | 99.1 | – | 100 | 86.1 | – | 100 |
+| Bộ từ | 120 | **83.3** | – | – | – | 96.7 | 87.1 | 84.6 | – | – | 98.9 | – | 4.8 | – |
+| Kỹ năng | 499 | **96.3** | 86.2 | – | 98.8 | 99.6 | 99.5 | 96.1 | 99.1 | – | 100 | 86.5 | – | 100 |
 
 a = Truy hồi chủ động · b = Lặp lại giãn cách · c = Tải nhận thức · d = i+1 (từ không vượt cấp) · e = Ví dụ + cặp ✗/✓ · f = Mã hoá kép (audio + hình) · g = Phản hồi "vì sao" · h = Xen kẽ luật cũ · i = Ngữ cảnh (câu gốc) · j = Đầu ra nói/viết · k = Mẹo nhớ · l = Thời lượng vừa vòng 30′
 
@@ -43,10 +43,10 @@ a = Truy hồi chủ động · b = Lặp lại giãn cách · c = Tải nhận 
 | 24 | Bộ từ | xw-body | B2 | 77.6 | mã hoá kép 66% (ảnh/audio từ/audio câu) · mẹo nhớ cho từ dễ nhầm (gold "why"): 0% |
 | 25 | Bộ từ | dom-mkt | B2 | 77.8 | mẹo nhớ cho từ dễ nhầm (gold "why"): 11% · ví dụ: thiếu collocation/đồng nghĩa |
 | 26 | Bộ từ | technology | C1 | 77.9 | mã hoá kép 70% (ảnh/audio từ/audio câu) · mẹo nhớ cho từ dễ nhầm (gold "why"): 0% |
-| 27 | Bộ từ | xw-religion-history | C1 | 78.3 | mã hoá kép 63% (ảnh/audio từ/audio câu) · mẹo nhớ cho từ dễ nhầm (gold "why"): 0% |
-| 28 | Bộ từ | office-it | B1 | 78.4 | mẹo nhớ cho từ dễ nhầm (gold "why"): 0% |
-| 29 | Bộ từ | dom-it | B2 | 78.4 | mẹo nhớ cho từ dễ nhầm (gold "why"): 10% · ví dụ: thiếu collocation/đồng nghĩa |
-| 30 | Bộ từ | xw-people | B2 | 78.4 | mã hoá kép 63% (ảnh/audio từ/audio câu) · mẹo nhớ cho từ dễ nhầm (gold "why"): 0% |
+| 27 | Bộ từ | office-it | B1 | 78.4 | mẹo nhớ cho từ dễ nhầm (gold "why"): 0% |
+| 28 | Bộ từ | dom-it | B2 | 78.4 | mẹo nhớ cho từ dễ nhầm (gold "why"): 10% · ví dụ: thiếu collocation/đồng nghĩa |
+| 29 | Bộ từ | xw-people | B2 | 78.4 | mã hoá kép 63% (ảnh/audio từ/audio câu) · mẹo nhớ cho từ dễ nhầm (gold "why"): 0% |
+| 30 | Bộ từ | office-interview | B1 | 78.5 | ví dụ: thiếu collocation/đồng nghĩa |
 
 ## Lỗi theo tiêu chí (số đơn vị < 60 điểm ở tiêu chí đó)
 
@@ -56,11 +56,11 @@ a = Truy hồi chủ động · b = Lặp lại giãn cách · c = Tải nhận 
 | b Lặp lại giãn cách | 0/112 | – | – | – |
 | c Tải nhận thức | 0/112 | 0/5 | – | 0/150 |
 | d i+1 (từ không vượt cấp) | 3/112 | 0/5 | 0/120 | 0/189 |
-| e Ví dụ + cặp ✗/✓ | 0/112 | – | 10/120 | 0/298 |
+| e Ví dụ + cặp ✗/✓ | 0/112 | – | 10/120 | 0/310 |
 | f Mã hoá kép (audio + hình) | 1/112 | 0/5 | 4/120 | 10/259 |
-| g Phản hồi "vì sao" | 0/112 | 0/5 | – | 0/417 |
+| g Phản hồi "vì sao" | 0/112 | 0/5 | – | 0/429 |
 | h Xen kẽ luật cũ | 0/112 | – | – | – |
 | i Ngữ cảnh (câu gốc) | 2/112 | 0/5 | 0/120 | 0/189 |
-| j Đầu ra nói/viết | 0/112 | 0/5 | – | 109/407 |
+| j Đầu ra nói/viết | 0/112 | 0/5 | – | 109/419 |
 | k Mẹo nhớ | 0/112 | – | 107/107 | – |
 | l Thời lượng vừa vòng 30′ | 22/112 | 0/5 | – | 0/189 |

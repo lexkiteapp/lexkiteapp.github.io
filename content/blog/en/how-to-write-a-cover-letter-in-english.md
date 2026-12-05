@@ -9,7 +9,7 @@ tags: [cover-letter, job-search, writing]
 keyword: "how to write a cover letter in english"
 cover: write
 coverAlt: "Lexkite IELTS Task 2 writing room with topic prompts, idea hints, suggested vocabulary, an essay outline and band 8 model answers"
-publishAt:
+publishAt: 2027-03-17T21:15:00+05:30
 factChecked: 2026-12-03
 qualityScore: 93
 author: Lexkite

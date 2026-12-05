@@ -5,6 +5,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { bundlesIn } from '../lib/bundles.mjs';
+import { apiOffline } from './lib/api-offline.mjs';
 let pw; try { pw = await import('playwright'); } catch (e) { console.log('play-rhythm-shots: playwright chưa cài – bỏ qua'); process.exit(0); }
 const out = path.resolve(process.argv[2] || 'out/play-rhythm'), web = path.resolve(process.argv[3] || 'web');
 fs.mkdirSync(out, { recursive: true });
@@ -34,7 +35,7 @@ let last=-1; setInterval(()=>{const on=document.querySelector('#rhW .rh-w.on'); 
 const file = path.join(out, 'harness.html'); fs.writeFileSync(file, html);
 const errs = [], fails = [];
 const launch = process.env.PW_CHROME ? { executablePath: process.env.PW_CHROME } : {};
-const browser = await pw.chromium.launch(launch);
+const browser = apiOffline(await pw.chromium.launch(launch));
 for (const [name, scheme, rtl] of [['light', 'light', false], ['dark', 'dark', false], ['rtl', 'light', true]]) {
   const ctx = await browser.newContext({ viewport: { width: 375, height: 812 }, deviceScaleFactor: 2, colorScheme: scheme });
   await ctx.addInitScript(() => { const o = performance.now.bind(performance); performance.now = () => o() * 3; }); // 3× nhanh để vòng đầy đủ chạy trong vài giây
