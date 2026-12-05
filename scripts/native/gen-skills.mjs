@@ -152,9 +152,18 @@ async function content() {
 }
 const BASE = ['web/js/lexis.js', 'web/js/qengine.js', 'web/js/qtips.js', 'web/js/listen/kvoice.js'];
 /** page env on the cut-down data: LISTENING/READINGS = data.* (what the ports get) */
+/** The web writes #lNow with innerHTML (UI.glyph icon + escaped label, #3247) and sometimes with textContent; a browser keeps both views in step, the recording DOM does not.
+ * Keep them in step for that element so the vector records what the learner reads (an icon has no text: UI.glyph → '' like UI.icon in this env). */
+function liveText(e) {
+  let html = e.innerHTML || '', text = e.textContent || '';
+  Object.defineProperty(e, 'innerHTML', { configurable: true, get: () => html, set: v => { html = String(v ?? ''); text = strip(html); } });
+  Object.defineProperty(e, 'textContent', { configurable: true, get: () => text, set: v => { text = String(v ?? ''); html = text.replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]); } });
+  return e;
+}
 async function page(o = {}) {
   const D = await content();
-  return mk({ ...o, files: BASE, sets: sb => { sb.LISTENING = clone(o.listening || D.listening); sb.READINGS = clone(o.readings || D.readings); if (o.sets) o.sets(sb); }, late: ['web/js/listening.js', 'web/cpack/readings/hl.js', 'web/js/reading.js'] });
+  const P = await mk({ ...o, files: BASE, sets: sb => { sb.LISTENING = clone(o.listening || D.listening); sb.READINGS = clone(o.readings || D.readings); if (o.sets) o.sets(sb); }, late: ['web/js/listening.js', 'web/cpack/readings/hl.js', 'web/js/reading.js'] });
+  liveText(P.$('#lNow')); return P;
 }
 
 // ---------- HTML → data parsers (the web pages emit HTML; the vector keeps what it says) ----------
