@@ -494,6 +494,12 @@ const load = (sb, f) => vm.runInContext(rd(f), sb, { filename: f });
   ok(JSON.stringify(L('traje', [{ pos: 'noun', senses: [{ glosses: ['suit'] }] }, { pos: 'verb', senses: [fo('traer')] }]).lemmas) === '["traje"]', 'dạng vừa là mục từ thật vừa là dạng chia → chỉ chính nó (traje; traer đến từ dạng của nó, đúng thứ hạng)');
   ok(L('york', [{ pos: 'name', senses: [{ glosses: ['York'] }] }]).name === true, 'trang chỉ tên riêng → bỏ trước AI');
   ok(JSON.stringify(L('xyz', []).lemmas) === '["xyz"]', 'không có trang → vẫn gửi AI (cổng phía sau giữ nguyên)'); }
+{ const { lemmaCap: C } = await import('../target/lib.mjs');
+  const noun = [{ pos: 'noun', senses: [{ glosses: ['x'] }] }], verb = [{ pos: 'verb', senses: [{ glosses: ['x'] }] }], fo = [{ pos: 'verb', senses: [{ form_of: [{ word: 'gehen' }], tags: ['form-of'] }] }];
+  ok(C('haus', [], noun).lemmas[0] === 'Haus', 'de: danh từ → lemma viết hoa');
+  ok(C('essen', verb, noun).lemmas[0] === 'essen', 'de: mục thật chữ thường giữ nguyên');
+  ok(C('gehe', fo, []).lemmas[0] === 'gehen', 'de: dạng chia → lemma');
+  ok(C('frau', [{ pos: 'pron', senses: [{ tags: ['rare'] }] }], noun).lemmas[0] === 'Frau', 'de: mục thường hiếm không che danh từ'); }
 
 // LanguageTool: cache chỉ nhớ câu sạch, câu lỗi vẫn đỏ ở mọi lượt; lùi dần có trần
 { const { ltErrors, ltPrefetch } = await import('../target/lib.mjs');
