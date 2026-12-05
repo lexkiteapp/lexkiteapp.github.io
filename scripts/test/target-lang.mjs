@@ -4,8 +4,9 @@
 import fs from 'node:fs';
 import vm from 'node:vm';
 import { execFileSync } from 'node:child_process';
+import os from 'node:os';
 import path from 'node:path';
-import { validate, readJSON, seedPath, imgKeys, MEAN_LANGS, TL_RULES, coreFiles, nextCoreFile } from '../target/lib.mjs';
+import { validate, readJSON, seedPath, imgKeys, MEAN_LANGS, TL_RULES, coreFiles, nextCoreFile, reportFile, readReport, writeReport } from '../target/lib.mjs';
 
 let n = 0, fails = 0; const ok = (c, m) => { n++; if (!c) { fails++; console.log('✗', m); } };
 const rd = f => fs.readFileSync(f, 'utf8');
@@ -206,6 +207,12 @@ const load = (sb, f) => vm.runInContext(rd(f), sb, { filename: f });
   ok(TL_GEN.es.variant === 'es-419' && TL_GEN.pt.variant === readJSON(seedPath('pt')).variant && TL_GEN.es.lt === 'es' && TL_GEN.es.kaikki === 'Spanish' && /es_50k/.test(TL_GEN.es.source.url), 'tl-gen.mjs: dòng es (es-419, LanguageTool, kaikki, FrequencyWords es)');
   const gsrc = rd('scripts/target/gen.mjs'); ok(!/Brazilian|pt-BR'|pt_br/.test(gsrc) && /TL_GEN\[TL\]/.test(gsrc) && /LT_URL/.test(gsrc) && /nextCoreFile/.test(gsrc), 'gen.mjs: chỉ đọc bảng TL_GEN, cổng LanguageTool bắt buộc, ghi lô core-NN');
   ok(/^core-01\.json$/.test(path.basename(nextCoreFile('es'))) || coreFiles('es').length > 0, 'nextCoreFile es');
+  // #3122: báo cáo lô lưu gzip – ghi/đọc không mất dữ liệu, bản thô cũ vẫn đọc được rồi được thay bằng .gz
+  const td = fs.mkdtempSync(path.join(os.tmpdir(), 'rep-')), core = path.join(td, 'core-01.json'), raw = core.replace(/\.json$/, '.report.json'), rep = { accepted: 1, rejected: [{ form: 'là', why: ['x'] }], tried: ['là'] };
+  fs.writeFileSync(raw, JSON.stringify(rep)); ok(JSON.stringify(readReport(core)) === JSON.stringify(rep), 'đọc được báo cáo thô cũ');
+  writeReport(core, rep); ok(!fs.existsSync(raw) && fs.existsSync(reportFile(core)) && JSON.stringify(readReport(core)) === JSON.stringify(rep), 'ghi gzip, bỏ bản thô, đọc lại khớp');
+  fs.rmSync(td, { recursive: true, force: true });
+  for (const tl of fs.readdirSync('content/target')) for (const c of coreFiles(tl)) if (fs.existsSync(reportFile(c))) ok(Array.isArray(readReport(c).rejected || []), 'báo cáo hỏng ' + c);
   const sc = structuredClone(deck); sc.words[0].gl.ja = 'casa'; sc.words[1].gl.vi = sc.words[1].word; const e3 = validate(sc);
   ok(e3.some(e => /ja sai chữ viết/.test(e)) && e3.some(e => /nghĩa vi = nguyên từ/.test(e)), 'cổng bắt nghĩa sai chữ viết + vi = nguyên từ');
   ok(/lexai: 0/.test(gsrc), 'gen.mjs không đi tuyến /api/lexai (chế độ cùng tên = lời nhắc tiếng Anh)');
