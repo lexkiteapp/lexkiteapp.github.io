@@ -49,7 +49,7 @@ ok(fetched.some(u => /packs\/es\/wd\.json\?v=/.test(u)) && fetched.some(u => /wd
 const WKS = Math.ceil(P.days.length / 7), DAYK = 'lk.es.day', WKK = 'lk.es.wk';
 ok($('.tp .tp-ring[role=progressbar]') && $('.tp-hero h1') && $('.tp-today a.tp-go[href="#/practice/esd?d=1"]') && $$('.tp-today li').length >= 2, 'hub: hero có vòng tiến độ, thẻ Hôm nay liệt kê các phần + nút Bắt đầu ngày 1');
 ok($$('details.tp-w').length === WKS && $$('details.tp-w[open]').length === 1 && $$('.tp-d').length === 7 && !$('a.chip[href*="esd?d="]') && !$$('details.tp-w:not([open]) .tp-d').length, `hub: ${WKS} tuần, chỉ tuần hiện tại mở (7 ngày), tuần sau chưa vẽ hàng, không còn lưới ô số`);
-ok($('.tp-d.today[aria-current=step]') && $$('.tp-d.lock').length === 6 && $$('.tp-d.done').length === 0 && $('.tp-d.today .tp-st').textContent.includes('▶') && $('.tp-d.lock .tp-st').textContent.includes('🔒'), 'hub: trạng thái hôm nay / chưa tới (mờ + khoá)');
+ok($('.tp-d.today[aria-current=step]') && $$('.tp-d.lock').length === 6 && $$('.tp-d.done').length === 0 && $('.tp-d.today .tp-st .material-symbols-outlined').textContent === 'play_arrow' && $('.tp-d.lock .tp-st .material-symbols-outlined').textContent === 'lock' && !/[▶🔒↺🏅🎯🔤📘🎧📞🔥]/u.test(App.view.textContent), 'hub: trạng thái hôm nay / chưa tới (mờ + khoá) – icon design system, không emoji');
 // Đợt 3: thẻ Ôn tập (số từ đến hạn của ngôn ngữ này → #/review) + kết quả kiểm tra cấp lấy từ điểm đề thi đã lưu (≥ 70 = đạt)
 { await tick(40); const rv = $('#tpRev');
   ok(rv && !rv.hidden && /\S/.test(rv.textContent) && !/\{n\}/.test(rv.textContent), 'hub: thẻ Ôn tập hiện (chưa có từ đến hạn → "không có gì để ôn")');
@@ -61,7 +61,7 @@ ok($('.tp-d.today[aria-current=step]') && $$('.tp-d.lock').length === 6 && $$('.
 // Đợt 2: mỗi ngày có mục tiêu "làm được gì" (cando.json, 15 ngôn ngữ) hiện ở thẻ Hôm nay; thẻ chặng có nút kiểm tra cấp (đề DELE/SIELE sẵn có)
 { const cd = JSON.parse(fs.readFileSync('content/target/es/cando.json', 'utf8')), LG = Object.keys(JSON.parse(fs.readFileSync('content/target/es/path-ui.json', 'utf8')));
   ok(LG.length === 15 && LG.every(l => P.days.every((d, n) => (cd[l] || {})[pts[n].id] && cd[l][pts[n].id].length <= 160)), 'cando.json: mục tiêu mỗi ngày đủ 15 ngôn ngữ, ≤ 160 ký tự');
-  ok(/^🎯 /.test($('.tp-today .tp-goal').textContent) && $$('.tp-stg a.tp-btn[href^="#/practice/esx?lv="]').length >= 3, 'hub: thẻ Hôm nay có mục tiêu 🎯; mỗi chặng có nút kiểm tra cấp (esx?lv=)'); }
+  ok($('.tp-today .tp-goal > .material-symbols-outlined:first-child').textContent === 'flag' && $('.tp-today .tp-goal').textContent.length > 10 && $$('.tp-stg a.tp-btn[href^="#/practice/esx?lv="]').length >= 3, 'hub: thẻ Hôm nay có mục tiêu (icon flag); mỗi chặng có nút kiểm tra cấp (esx?lv=)'); }
 // Khung chặng CEFR (đợt 1 khung khóa đa ngôn ngữ): thẻ 4 chặng A1/A2/B1/B2 (B2 mở khi đủ câu điền từ) có tên + mục tiêu + tiến độ; lần đầu hỏi trình độ → điểm bắt đầu, không đánh dấu xong ngày nào
 { const A1n = P.days.filter(d => d[3] === 'A1').length, A2at = P.days.findIndex(d => d[3] === 'A2');
   ok($$('.tp-stg li').length === 4 && $$('.tp-stg li.on').length === 1 && $$('.tp-stg li.soon').length === 0 && /0\/\d+/.test($('.tp-stg li.on small').textContent) && /Español|Spanish/.test($('.tp-stg li.on .tp-sgc').textContent) && !/\{[a-zA-Z]\}/.test($('.tp-stg').textContent), 'hub: thẻ 4 chặng A1/A2/B1/B2 (B2 mở theo dữ liệu, không .soon), có mục tiêu "làm được gì" (tên ngôn ngữ thay {L}) và tiến độ x/y ngày');
@@ -90,6 +90,9 @@ ok(JSON.parse(w.localStorage.getItem('lk.es.day'))['0'] === 'wg' && !w.sessionSt
 { w.localStorage.removeItem('lk.es.day'); await App.esday('1'); await tick(60);
   const d0 = P.days[0], W1 = w.ESX.wd.slice(d0[0], d0[1]), G1 = w.ESX.wdl.en.slice(d0[0], d0[1]); let mean = 0, cloze = 0, n = 0, wrongOk = true, markOk = false, missW = '';
   ok($('#dsPr') && $('#dsMk'), 'ngày 1: bước từ mới có nút Luyện tập (+ giữ Đánh dấu xong)');
+  // số liệu đầu trang CHUNG (Hôm nay EN + hub tl, ux1.js homeBase): chuỗi cũ 2 ngày (hôm qua, hôm kia), hôm nay chưa học → xong bài tl phải tăng mục tiêu ngày, XP, chuỗi ≥ 3 (2 ngày cũ + hôm nay, không mất chuỗi cũ)
+  const Co = w.Core, kd = n => { const d = new Date(); d.setDate(d.getDate() - n); return Co.todayKey(d); }, st0 = await Co.Stats.get(); st0.days = { ...st0.days, [kd(1)]: 20, [kd(2)]: 20 }; delete st0.days[kd(0)];
+  await Co.Store.set('stats', st0); App.state.stats = st0; const sk0 = App.streak(), xp0 = (App.state.game || {}).xp || 0;
   $('#dsPr').click(); for (let k = 0; k < 60 && !$('#lsnBub'); k++) await tick(50);
   for (let q = 0; q < 12 && $('#lsnBub') && !$('#lsnAgain'); q++) {
     const bub = $('#lsnBub'), sp = bub.querySelector('span[lang="es"]'), isM = /Chọn nghĩa đúng|Choose the correct meaning/i.test(bub.textContent) && sp;
@@ -104,6 +107,8 @@ ok(JSON.parse(w.localStorage.getItem('lk.es.day'))['0'] === 'wg' && !w.sessionSt
   ok(n === W1.length && mean > 0 && mean + cloze === n && wrongOk, `luyện từ: ${n}/${W1.length} câu (chọn nghĩa ${mean}, điền từ ${cloze}), phương án nghĩa theo ngôn ngữ người học, câu điền có ô trống`);
   await tick(40); ok(!!$('#lsnAgain') && (JSON.parse(w.localStorage.getItem('lk.es.day') || '{}')['0'] || '').includes('w'), 'xong luyện từ → màn kết + đánh dấu bước w');
   ok(/7\/8/.test(App.view.textContent), 'màn kết: đúng lần đầu 7/8 (không còn 0/N)');
+  { const rv = ((App.state.stats || {}).days || {})[kd(0)] || 0, sk = App.streak(), xp = (App.state.game || {}).xp || 0;
+    ok(sk0 >= 2 && rv === W1.length && sk >= 3 && sk >= sk0 && xp > xp0, `xong bài từ mới tl: mục tiêu ngày +${rv} (= ${W1.length} từ), XP ${xp0}→${xp}, chuỗi ${sk0}→${sk} (giữ chuỗi cũ) – đúng nguồn header chung đọc`); }
   { const ch = $$('.lsn-learned [data-say]'), wk = $('.lsn-learned').textContent, rv = $('#lsnAgain + a');
     ok(ch.length === W1.length && ch.every(b => b.lang === 'es') && wk.includes(missW), `màn kết: thẻ có ${ch.length} từ vừa học (chạm nghe, lang=es) + dòng cần ôn lại (${missW}) – không còn khung trống`);
     ok((!rv || rv.hidden) && /Tiếp tục|Continue/i.test($('#lsnAgain').textContent) && !/Bài tiếp theo|Next lesson/i.test($('#lsnAgain').textContent), 'màn kết: một hành động chính "Tiếp tục", không còn hai nút cùng nghĩa'); }
