@@ -7,10 +7,11 @@
 // Dùng: node scripts/test/teacher-motion-webkit.mjs [web=web] [out=out/teacher-motion] [--report]   (--report: chỉ chụp + báo, không chặn – ảnh "trước")
 import fs from 'node:fs'; import path from 'node:path';
 import { webkit } from 'playwright';
+import { apiOffline } from './lib/api-offline.mjs';
 const args = process.argv.slice(2), REPORT = args.includes('--report'), [WEB = 'web', OUT = 'out/teacher-motion'] = args.filter(a => !a.startsWith('--'));
 fs.mkdirSync(OUT, { recursive: true });
 const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.webp': 'image/webp', '.mp4': 'video/mp4', '.webm': 'video/webm', '.woff2': 'font/woff2', '.webmanifest': 'application/manifest+json' };
-const browser = await webkit.launch();
+const browser = apiOffline(await webkit.launch());
 const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 3, colorScheme: 'dark', serviceWorkers: 'block' });
 await ctx.route('**/*', r => { const u = new URL(r.request().url()); if (u.hostname !== 'lk.test') return r.abort(); let p = decodeURIComponent(u.pathname); if (p.startsWith('/api/')) return r.fulfill({ status: 200, body: '{}', contentType: 'application/json' }); if (p.endsWith('/')) p += 'index.html'; const f = path.join(WEB, p); if (!fs.existsSync(f) || fs.statSync(f).isDirectory()) return r.fulfill({ status: 404, body: '' }); const buf = fs.readFileSync(f), ct = MIME[path.extname(f)] || 'application/octet-stream', rg = /^bytes=(\d*)-(\d*)$/.exec(r.request().headers().range || '');
     // WebKit chỉ phát video khi máy chủ trả 206 theo Range (200 nguyên tệp → không phát, không có .tslot.live canvas)

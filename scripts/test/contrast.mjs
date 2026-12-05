@@ -4,6 +4,7 @@
 import { chromium } from 'playwright';
 import fs from 'fs';
 import { createRequire } from 'module';
+import { apiOffline } from './lib/api-offline.mjs';
 const require = createRequire(import.meta.url);
 const AXE = fs.readFileSync(require.resolve('axe-core'), 'utf8');
 let BASE = process.argv[2];
@@ -37,7 +38,7 @@ const toggles = page => page.evaluate(() => {
   }
   return n;
 });
-const browser = await chromium.launch();
+const browser = apiOffline(await chromium.launch());
 for (const scheme of ['light', 'dark']) for (const lang of ['vi', 'en']) {
   const ctx = await browser.newContext({ bypassCSP: true, viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, deviceScaleFactor: 1, colorScheme: scheme, locale: lang });
   const page = await ctx.newPage();

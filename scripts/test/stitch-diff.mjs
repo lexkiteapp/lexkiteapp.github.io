@@ -5,6 +5,7 @@
 // CI: .github/workflows/stitch-diff.yml (cần playwright + pngjs + imagemagick). docs/DESIGN-SYSTEM.md §0.
 import fs from 'node:fs'; import path from 'node:path'; import zlib from 'node:zlib'; import { execFileSync } from 'node:child_process';
 import { chromium } from 'playwright'; import { SCREENS, V2REF, DRIVE, DRIVEN, READY, SEED_STREAK, FIX_CLOCK, SEED_LEAGUE, SEED_SCREEN, MIME, shardScreens, inShard } from './stitch-screens.mjs'; import { PNG } from 'pngjs'; import { createRequire } from 'node:module';
+import { apiOffline } from './lib/api-offline.mjs';
 const AXE = createRequire(path.resolve('package.json')).resolve('axe-core/axe.min.js'), a11y = {}; // WCAG 2.2 AA (axe-core) trong vùng màn Stitch (.st)
 const [ROOT = 'web', OUT = 'out/stitch-diff'] = process.argv.slice(2); fs.mkdirSync(OUT, { recursive: true });
 const LIM = JSON.parse(fs.readFileSync('scripts/test/stitch-diff.json', 'utf8'));
@@ -86,7 +87,7 @@ function score(refFile, ourBuf) { const r = gray(toPng(refFile)), o = gray(ourBu
   return { reg, ssim: +ssim(R.o, O.o, R.w, R.h).toFixed(3), rows: +corr(rows(R.o, R.w, R.h), rows(O.o, O.w, O.h)).toFixed(3) }; }
 
 // ---- vẽ app ----
-const browser = await chromium.launch(), res = {}, errs = [];
+const browser = apiOffline(await chromium.launch()), res = {}, errs = [];
 // Ảnh trạng thái Lộ trình (điều phối duyệt trước khi gộp): mở rộng + tấm chi tiết. Lái bằng thao tác thật; không tới được trạng thái = ĐỎ.
 const shotPath = async (page, scheme) => { const R = ':is(.v2-today, .v2-today-desk) ', px = R + '[data-act="pathx"]', full = async n => { const h = await page.evaluate(() => Math.max(document.documentElement.scrollHeight, 844)); await page.setViewportSize({ width: W, height: Math.min(2600, Math.ceil(h)) }); await page.waitForTimeout(300); fs.writeFileSync(path.join(OUT, `app-${n}-${scheme}.png`), await page.screenshot()); await page.setViewportSize({ width: W, height: 844 }); };
   const sheet = async (sel, n) => { const b = await page.$(R + sel); if (!b) { errs.push(`${n}: không có nút ${sel}`); return; } await b.click(); if (!(await page.waitForSelector('#modalBox [data-act="pgo"]', { timeout: 6000 }).catch(() => null))) { errs.push(`${n}: tấm chi tiết không mở`); return; } await page.waitForTimeout(400); fs.writeFileSync(path.join(OUT, `app-${n}-${scheme}.png`), await page.screenshot()); await page.evaluate(() => UI.closeModal()); await page.waitForTimeout(200); };

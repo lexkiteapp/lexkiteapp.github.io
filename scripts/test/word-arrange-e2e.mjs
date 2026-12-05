@@ -4,6 +4,7 @@
 import fs from 'node:fs'; import path from 'node:path';
 import * as pw from 'playwright';
 import { serve } from './ux-guard-lib.mjs';
+import { apiOffline } from './lib/api-offline.mjs';
 const [ROOT = 'web', OUT = 'out/word-arrange'] = process.argv.slice(2), NAME = process.env.PW_BROWSER || 'chromium';
 fs.mkdirSync(OUT, { recursive: true });
 const WORDS = ['Hi', 'can', 'I', 'have', 'a', 'large', 'iced', 'coffee', 'with', 'extra', 'milk', 'please'], EXTRA = ['seven', 'day'];
@@ -12,7 +13,7 @@ const MID = 6; // "iced": từ còn thiếu, chèn vào giữa
 const CONFIGS = NAME === 'webkit'
   ? [[390, 'dark', 'vi', false], [1366, 'light', 'en', false]]
   : [[390, 'dark', 'vi', true], [390, 'light', 'ar', true], [1366, 'light', 'en', false], [1366, 'dark', 'ar', false]];
-const browser = await pw[NAME].launch();
+const browser = apiOffline(await pw[NAME].launch());
 let total = 0, fails = 0;
 const ok = (c, m) => { total++; if (c) console.log('✓', m); else { fails++; console.log('✗', m); } };
 const lum = ([r, g, b]) => { const f = v => { v /= 255; return v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4; }; return 0.2126 * f(r) + 0.7152 * f(g) + 0.0722 * f(b); };

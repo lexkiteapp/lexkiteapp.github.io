@@ -8,8 +8,9 @@ import path from 'node:path';
 import { createRequire } from 'node:module';
 import { buildRows, readFixture, unitMap } from '../ads/report.mjs';
 import { stats, guardOf, revPack } from '../../functions/api/_ads.js';
+import { apiOffline } from './lib/api-offline.mjs';
 let pw; try { pw = await import('playwright'); } catch (e) { console.log('admin-ads-shots: playwright not installed – skipped'); process.exit(0); }
-const browser = await pw.chromium.launch().catch(e => { console.log('admin-ads-shots: no browser – skipped (' + String(e).split('\n')[0] + ')'); return null; });
+const browser = apiOffline(await pw.chromium.launch().catch(e => { console.log('admin-ads-shots: no browser – skipped (' + String(e).split('\n')[0] + ')'); return null; }));
 if (!browser) process.exit(0);
 const VPS = [['desktop', { width: 1280, height: 900 }], ['mobile', { width: 360, height: 780 }]], SECS = ['overview', 'places'];
 if (process.argv[2] === '--compare') { // TRƯỚC (trái) | SAU (phải), cùng trạng thái/mục/giao diện/khổ
