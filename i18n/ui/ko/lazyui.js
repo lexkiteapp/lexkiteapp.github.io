@@ -959,6 +959,7 @@
 "Đã thêm {n} từ tiếng Nhật vào Sổ từ":"일본어 단어 {n}개를 단어장에 추가했어요",
 "Đã thêm {n} từ tiếng Pháp vào Sổ từ":"프랑스어 단어 {n}개를 단어장에 추가했어요",
 "Đã thêm {n} từ tiếng Tây Ban Nha vào Sổ từ":"스페인어 단어 {n}개를 단어장에 추가했어요",
+"Đã thêm {n} từ tiếng Đức vào Sổ từ":"독일어 단어 {n}개를 단어장에 추가했어요",
 "Đã tạo bộ “{d}” với {n} thẻ":"{n}개의 카드로 “{d}” 덱을 만들었습니다.",
 "Đã tải {done}/{total} · {mb} MB":"다운로드됨 {done}/{total} · {mb}MB",
 "Đã tắt tô sáng":"강조 끔",
