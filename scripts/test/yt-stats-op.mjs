@@ -52,4 +52,9 @@ const forged = await Y.onRequestPost({ request: new Request('https://lexkite.com
 ok(forged.status !== 200, 'không chữ ký → không đọc được');
 { const src = (await import('node:fs')).readFileSync('functions/api/youtube.js', 'utf8'), st = src.slice(src.indexOf('async stats(db'), src.indexOf('async purged(db'));
   ok(/Promise\.all\(\(await channelsOk\(db\)\)\.map\(one_\)\)/.test(st) && /db\.batch\(/.test(st) && !/for \(const v of videos\) if \(!v\.missing\) await run\(/.test(st), 'stats: kênh chạy song song + ghi snapshot theo lô (không tuần tự → không 524 > 100 s)'); }
+// 05/12 social-metrics 524: ghi 300 video phải gói lô (số lượt đi D1 không tăng theo từng video)
+{ const M = await import('../../functions/api/_social_mgr.js'); await M.setupMgr(DB); let trips = 0;
+  const spy = { prepare: q => { const wrap = a => ({ args: a, bind: (...x) => wrap(x), run: async () => { trips++; return DB.prepare(q).bind(...a).run(); }, all: async () => { trips++; return DB.prepare(q).bind(...a).all(); }, first: async () => { trips++; return DB.prepare(q).bind(...a).first(); }, plain: () => DB.prepare(q).bind(...a) }); return wrap([]); }, batch: async l => { trips++; for (const x of l) await x.plain().run(); return []; } };
+  const vids = Array.from({ length: 300 }, (_, i) => ({ video_id: 'V' + i, channel_id: 'UCx', clip: 'c-' + i, views: i, likes: 0, comments: 0 }));
+  const r = await M.ingestYouTube(spy, vids); ok(r.n === 300 && trips < 30, `ingestYouTube 300 video: ${trips} lượt D1 (< 30)`); }
 if (fails) process.exit(1); console.log('yt-stats-op ok', n);

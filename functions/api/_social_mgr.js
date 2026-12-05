@@ -431,9 +431,10 @@ export const OPS = {
   },
   'GET weights': async ({ db }) => ({ weights: await getMeta(db, 'weights', null) }),
 };
-async function upMetric(db, m) {
-  await run(db, `INSERT INTO soc_metrics (k, post_id, platform, account_id, clip, template, hook, cefr, views, likes, comments, saves, shares, watch_s, src, at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
-    ON CONFLICT(k) DO UPDATE SET views = excluded.views, likes = excluded.likes, comments = excluded.comments, saves = excluded.saves, shares = excluded.shares, watch_s = excluded.watch_s, template = excluded.template, hook = excluded.hook, cefr = excluded.cefr, src = excluded.src, at = excluded.at`,
+const upMetric = (db, m) => metricStmt(db, m).run();
+function metricStmt(db, m) {
+  return db.prepare(`INSERT INTO soc_metrics (k, post_id, platform, account_id, clip, template, hook, cefr, views, likes, comments, saves, shares, watch_s, src, at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+    ON CONFLICT(k) DO UPDATE SET views = excluded.views, likes = excluded.likes, comments = excluded.comments, saves = excluded.saves, shares = excluded.shares, watch_s = excluded.watch_s, template = excluded.template, hook = excluded.hook, cefr = excluded.cefr, src = excluded.src, at = excluded.at`).bind(
   m.k, m.post_id, m.platform, m.account_id, m.clip, m.template, m.hook, m.cefr, m.views | 0, m.likes | 0, m.comments | 0, m.saves | 0, m.shares | 0, m.watch_s | 0, m.src, Date.now());
 }
 /** Cảnh báo phân tích (hàm thuần): kênh 0 view mới ≥ 3 ngày, video bị gỡ/hạn chế, quota ≥ 80 %. Hiện ở Quản trị › Phân tích; CI mở thêm issue cho coordinator. */
@@ -449,16 +450,19 @@ export async function saveAlerts(db, alerts) { await setMeta(db, 'ana_alerts', a
 /** YouTube (op stats): mỗi video → 1 dòng soc_metrics (platform youtube, account = kênh) + yt_vmeta (độ dài, giờ đăng, bị gỡ) cho bảng Phân tích; trọng số tính lại. */
 export async function ingestYouTube(db, videos, now = Date.now()) {
   await run(db, 'CREATE TABLE IF NOT EXISTS yt_vmeta (video_id TEXT PRIMARY KEY, channel_id TEXT, clip TEXT, secs REAL, publish_at TEXT, missing INTEGER, seen INTEGER)');
-  let n = 0;
+  // 05/12 (social-metrics 524): ~3 lượt D1 mỗi video × 313 video > 100 s → đọc bảng duyệt MỘT lần, ghi theo lô 50.
+  const board = new Map(); for (const r of await all(db, 'SELECT clip, template, hook, cefr FROM soc_board WHERE clip IS NOT NULL')) if (!board.has(r.clip)) board.set(r.clip, r);
+  const meta = db.prepare('INSERT INTO yt_vmeta (video_id, channel_id, clip, secs, publish_at, missing, seen) VALUES (?, ?, ?, ?, ?, ?, ?) ON CONFLICT(video_id) DO UPDATE SET channel_id = excluded.channel_id, clip = excluded.clip, secs = excluded.secs, publish_at = excluded.publish_at, missing = excluded.missing, seen = excluded.seen');
+  const stmts = []; let n = 0;
   for (const v of videos || []) {
     if (!v || !v.video_id) continue;
-    await run(db, 'INSERT INTO yt_vmeta (video_id, channel_id, clip, secs, publish_at, missing, seen) VALUES (?, ?, ?, ?, ?, ?, ?) ON CONFLICT(video_id) DO UPDATE SET channel_id = excluded.channel_id, clip = excluded.clip, secs = excluded.secs, publish_at = excluded.publish_at, missing = excluded.missing, seen = excluded.seen',
-      v.video_id, v.channel_id || '', v.clip || '', Number.isFinite(+v.secs) ? +v.secs : null, v.publish_at || null, v.missing ? 1 : 0, now);
+    stmts.push(meta.bind(v.video_id, v.channel_id || '', v.clip || '', Number.isFinite(+v.secs) ? +v.secs : null, v.publish_at || null, v.missing ? 1 : 0, now));
     if (v.missing) continue;
-    const bd = (v.clip && await one(db, 'SELECT template, hook, cefr FROM soc_board WHERE clip = ? LIMIT 1', v.clip)) || {};
-    await upMetric(db, { k: 'youtube:' + v.video_id, post_id: v.video_id, platform: 'youtube', account_id: v.channel_id || '', clip: v.clip || '', template: bd.template || '', hook: bd.hook || '', cefr: bd.cefr || '',
-      ...mapMetrics('youtube', { viewCount: v.views, likeCount: v.likes, commentCount: v.comments }), src: 'youtube' }); n++;
+    const bd = (v.clip && board.get(v.clip)) || {};
+    stmts.push(metricStmt(db, { k: 'youtube:' + v.video_id, post_id: v.video_id, platform: 'youtube', account_id: v.channel_id || '', clip: v.clip || '', template: bd.template || '', hook: bd.hook || '', cefr: bd.cefr || '',
+      ...mapMetrics('youtube', { viewCount: v.views, likeCount: v.likes, commentCount: v.comments }), src: 'youtube' })); n++;
   }
+  for (let i = 0; i < stmts.length; i += 50) await db.batch(stmts.slice(i, i + 50));
   return { n, weights: await recompute(db) };
 }
 async function recompute(db) { const w = weightsFrom((await all(db, "SELECT * FROM soc_metrics WHERE platform != 'web'"))); w.at = Date.now(); await setMeta(db, 'weights', w); return w; }
