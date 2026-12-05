@@ -2,9 +2,10 @@
 // Đỏ khi: lỗi JS, mục không nạp được, tràn ngang, hoặc không có ảnh. Dùng: node scripts/test/phrasebook-shots.mjs <base> [out=out/phrasebook]
 import fs from 'node:fs';
 import { chromium } from 'playwright';
+import { apiOffline } from './lib/api-offline.mjs';
 const BASE = (process.argv[2] || 'http://localhost:8080').replace(/\/$/, ''), OUT = process.argv[3] || 'out/phrasebook';
 fs.mkdirSync(OUT, { recursive: true });
-const browser = await chromium.launch(), errs = []; let shots = 0;
+const browser = apiOffline(await chromium.launch()), errs = []; let shots = 0;
 const CASES = [...['light', 'dark'].flatMap(c => ['vi', 'en'].map(l => [c, l, 390])), ['light', 'de', 360]];
 for (const [colorScheme, lang, width] of CASES) {
   const ctx = await browser.newContext({ viewport: { width, height: 844 }, deviceScaleFactor: 2, isMobile: true, colorScheme }), page = await ctx.newPage(), tag = `${colorScheme}-${lang}-${width}`;

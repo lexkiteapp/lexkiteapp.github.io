@@ -7,6 +7,7 @@
 // Chạy: node scripts/test/teacher-quality.mjs [--static]   (trình duyệt: cần playwright; thiếu → chỉ phần tĩnh)
 import assert from 'node:assert/strict'; import fs from 'node:fs'; import path from 'node:path'; import http from 'node:http'; import { fileURLToPath } from 'node:url';
 import { rateFor } from './lib/perf-calibrate.mjs';
+import { apiOffline } from './lib/api-offline.mjs';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..'), WEB = path.join(ROOT, 'web');
 const errs = [], R = JSON.parse(fs.readFileSync(path.join(WEB, 'teach/characters.json'), 'utf8'));
 const CAP = { clip: 260 * 1024, webm: 150 * 1024, still: 48 * 1024, page: 120 * 1024 };
@@ -53,7 +54,7 @@ const PROBE = `(() => { const o = document.createElement('canvas'), x = o.getCon
     return { haze, hzNear, band, dark, op }; }); })()`;
 const results = {};
 for (const name of ['chromium', 'webkit']) {
-  const br = await (name === 'chromium' ? pw.chromium.launch({ channel: 'chrome' }).catch(() => pw.chromium.launch()) : pw[name].launch()).catch(e => { console.log(`teacher-quality: không mở được ${name} – ${String(e).split('\n')[0]}`); return null; }); if (!br) { if (name === 'chromium') process.exit(1); continue; }
+  const br = apiOffline(await (name === 'chromium' ? pw.chromium.launch({ channel: 'chrome' }).catch(() => pw.chromium.launch()) : pw[name].launch()).catch(e => { console.log(`teacher-quality: không mở được ${name} – ${String(e).split('\n')[0]}`); return null; })); if (!br) { if (name === 'chromium') process.exit(1); continue; }
   const page = await br.newPage({ viewport: { width: 390, height: 844 } });
   // đọc lại canvas WebGL ở task khác (PROBE) cần giữ buffer: không có thì trình duyệt trả buffer đã xoá → "0 điểm đục" giả. Chỉ trong harness.
   await page.addInitScript(() => { const gc = HTMLCanvasElement.prototype.getContext; HTMLCanvasElement.prototype.getContext = function (t, o) { return gc.call(this, t, /webgl/.test(t) ? { ...(o || {}), preserveDrawingBuffer: true } : o); }; });

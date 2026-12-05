@@ -8,6 +8,7 @@
 import fs from 'node:fs'; import path from 'node:path'; import { execFileSync } from 'node:child_process';
 import { chromium } from 'playwright';
 import { SCREENS, DRIVE, DRIVEN, SEED, SEED_STREAK, FIX_CLOCK, SEED_LEAGUE, SEED_SCREEN, FINAL as FINAL_ALL, serve, inShard } from './stitch-screens.mjs';
+import { apiOffline } from './lib/api-offline.mjs';
 const FINAL = FINAL_ALL.filter(f => inShard(f.k));   // CI chia shard theo màn (SHARD=i/n, stitch-screens.mjs); không đặt SHARD = đủ 13 màn
 const [ROOT = 'web', SD = 'out/stitch-diff', OUT = 'out/final-qc'] = process.argv.slice(2); fs.mkdirSync(OUT, { recursive: true });
 const REF = process.env.STITCH_V2_PNG || 'out/stitch-v2/png', LIM = JSON.parse(fs.readFileSync('scripts/test/stitch-diff.json', 'utf8'));
@@ -114,7 +115,7 @@ const LAYOUT = () => { const W = innerWidth, over = [], clip = []; const CLIPPED
   const bidi = [...document.querySelectorAll('#view *')].filter(el => { if (el.children.length > 2) return false; const tx = [...el.childNodes].filter(n => n.nodeType === 3).map(n => n.textContent).join('').trim(); if (!/^[A-Za-z][^\u0600-\u06FF]*[?.!…]$/.test(tx) || tx.length < 8) return false; const cs = getComputedStyle(el); return cs.direction === 'rtl' && !/isolate|plaintext/.test(cs.unicodeBidi) && el.closest('[dir="auto"],[dir="ltr"],bdi') == null; }).map(el => (el.textContent || '').trim().slice(0, 30)).slice(0, 4);
   return { bidi, dir: document.documentElement.dir, hscroll: document.documentElement.scrollWidth > W + 1, over: over.slice(0, 4), clip: clip.slice(0, 4), vi: [...new Set(vi)].slice(0, 5) }; };
 
-const browser = await chromium.launch(); const url = (h, hl) => `https://lk.test/app/?sandbox=1&hl=${hl}#/${h}`;
+const browser = apiOffline(await chromium.launch()); const url = (h, hl) => `https://lk.test/app/?sandbox=1&hl=${hl}#/${h}`;
 async function visit(page, k, errs) {
   await page.goto(url(SCREENS[k], page.__hl), { waitUntil: 'load' }); await page.reload({ waitUntil: 'load' }); await page.waitForTimeout(1600);
   { await FIX_CLOCK(page); await page.evaluate(SEED_STREAK); await page.evaluate(() => App.route()); await page.waitForTimeout(600); }

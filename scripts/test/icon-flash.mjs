@@ -5,10 +5,11 @@
 // Dùng: node scripts/test/icon-flash.mjs <base> [--strict] [route…]   (không --strict: chỉ đo/in; có: khung lộ chữ sau lần nạp icon đầu hoặc > MAX_MS → thoát 1)
 import { chromium } from 'playwright';
 import { rateFor } from './lib/perf-calibrate.mjs';
+import { apiOffline } from './lib/api-offline.mjs';
 const A = process.argv.slice(2), STRICT = A.includes('--strict'), rest = A.filter(a => !a.startsWith('--'));
 const base = rest[0] || 'http://localhost:8080', ROUTES = rest.length > 1 ? rest.slice(1) : ['welcome', 'home', 'review', 'vocab', 'study', 'me'];
 const MAX_MS = +(process.env.MAX_MS || 0);   // thời gian lộ chữ cho phép / route (ms); mặc định 0 = không khung nào
-const b = await chromium.launch(); let bad = 0, total = 0;
+const b = apiOffline(await chromium.launch()); let bad = 0, total = 0;
 for (const lang of ['en', 'vi']) for (const route of ROUTES) {
   const ctx = await b.newContext({ viewport: { width: 412, height: 823 }, deviceScaleFactor: 1.75, isMobile: true, hasTouch: true });
   const pg = await ctx.newPage(), cdp = await ctx.newCDPSession(pg);

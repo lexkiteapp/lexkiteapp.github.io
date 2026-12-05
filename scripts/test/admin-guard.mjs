@@ -11,8 +11,9 @@ import { tableScan, checkMapColors } from '../lib/admin-table-scan.mjs';
 import { FX, BFX, VFX, VIT, NOW } from './fixtures/admin-fx.mjs';
 import { buildRows, readFixture, unitMap } from '../ads/report.mjs';
 import { stats, guardOf, revPack } from '../../functions/api/_ads.js';
+import { apiOffline } from './lib/api-offline.mjs';
 let pw; try { pw = await import('playwright'); } catch (e) { console.log('admin-guard: playwright chưa cài – bỏ qua'); process.exit(0); }
-const browser = await pw.chromium.launch(process.env.PW_CHANNEL ? { channel: process.env.PW_CHANNEL } : {}); // PW_CHANNEL=chrome: chạy thử nhanh bằng Chrome có sẵn
+const browser = apiOffline(await pw.chromium.launch(process.env.PW_CHANNEL ? { channel: process.env.PW_CHANNEL } : {})); // PW_CHANNEL=chrome: chạy thử nhanh bằng Chrome có sẵn
 const SHOTS = [['users', 390, 'dark'], ['users', 360, 'light'], ['users~sheet', 390, 'dark'], ['users~bulk', 390, 'light'], ['users~menu', 360, 'dark'], ['backlinks', 390, 'dark'], ['dist', 360, 'light'], ['growth', 390, 'light'], ['video/overview', 1736, 'dark'], ['video/overview', 390, 'light'], ['overview', 1440, 'dark'], ['analytics', 1280, 'light'], ['ads', 1920, 'light'], ['growth', 820, 'dark'], ['analytics', 360, 'dark'], ['quota', 390, 'light'], ['reports', 1280, 'light'], ['reports', 1440, 'dark'], ['reports', 390, 'light'], ['reports', 390, 'dark']];
 
 if (process.argv[2] === '--compare') { // TRƯỚC | SAU cạnh nhau, thu nhỏ để soát nhanh
