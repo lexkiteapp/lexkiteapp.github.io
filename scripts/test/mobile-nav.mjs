@@ -24,6 +24,11 @@ async function open(scheme, ux1, { hangIdb = false, fresh = false } = {}) {
       localStorage.setItem('lk.ux1', ux1 ? '1' : '0'); localStorage.setItem('vb.nudgeAt', String(Date.now()));
       if (!fresh && !localStorage.getItem('sbx.settings')) localStorage.setItem('sbx.settings', JSON.stringify({ onboarded: true, goalPick: 1 }));
     } catch (e) { /* */ }
+    // Chẩn đoán (05/12): WebKit thỉnh thoảng ném "Cache API operation failed: Internal error" KHÔNG kèm stack (main 81745687, 0cc2b59a) → không biết lời gọi nào chưa bắt lỗi.
+    // Bọc phương thức Cache/CacheStorage: lỗi vẫn ném lại y nguyên (không nuốt), chỉ ghi kèm nơi gọi → báo cáo 'lỗi JS' chỉ đúng dòng cần sửa.
+    try { const S = window.__lkCacheSites = []; const wrap = (P, m) => { const f = P && P[m]; if (!f) return; P[m] = function (...a) { const site = (new Error().stack || '').split('\n').slice(1, 5).join(' ← '); return f.apply(this, a).catch(err => { S.push(`${m}: ${site}`); throw err; }); }; };
+      for (const m of ['open', 'keys', 'match', 'has', 'delete']) wrap(window.CacheStorage && CacheStorage.prototype, m);
+      for (const m of ['match', 'matchAll', 'keys', 'put', 'add', 'addAll', 'delete']) wrap(window.Cache && Cache.prototype, m); } catch (e) { /* */ }
     if (hangIdb) { // yêu cầu mở CSDL "lexkite" không bao giờ trả lời (không success/error/blocked) – như lỗi IndexedDB của Safari iOS
       const o = indexedDB.open.bind(indexedDB);
       indexedDB.open = function (name, v) { return name === 'lexkite' ? { set onsuccess(f) {}, set onerror(f) {}, set onblocked(f) {}, set onupgradeneeded(f) {} } : o(name, v); };
@@ -136,7 +141,8 @@ async function run(scheme, ux1) {
     }
     if (await tapSel('#view [href="#/goal"], #view [data-href="#/goal"]', 'hàng "Mục tiêu & kế hoạch"') && !(await page.waitForFunction(() => location.hash.startsWith('#/goal'), null, { timeout: 5000 }).then(() => true, () => false))) bad(k, '#/me: chạm "Mục tiêu & kế hoạch" không chuyển trang');
   } else if (await tapSel('#view a[href="#/settings"], #view a[href="#/stats"]', 'liên kết trong trang Tôi') && !(await page.waitForFunction(() => /^#\/(settings|stats)/.test(location.hash), null, { timeout: 5000 }).then(() => true, () => false))) bad(k, '#/me: chạm liên kết không chuyển trang');
-  if (errs.length) bad(k, 'lỗi JS: ' + errs.slice(0, 3).join(' | '));
+  if (errs.some(e => /Cache API/.test(e))) { const sites = await page.evaluate(() => window.__lkCacheSites || []).catch(() => []); errs.push('nơi gọi Cache lỗi: ' + (sites.slice(-3).join(' || ') || '(không qua window – service worker?)')); }
+  if (errs.length) bad(k, 'lỗi JS: ' + errs.slice(0, 4).join(' | '));
   await browser.close();
 }
 
