@@ -956,6 +956,7 @@
 "Đã thêm {n} từ hợp trình độ {cefr} vào bộ thẻ.":"Adicionamos {n} palavras do seu nível {cefr} ao seu baralho.",
 "Đã thêm {n} từ tiếng Bồ Đào Nha vào Sổ từ":"{n} palavras em português adicionadas à sua lista de palavras",
 "Đã thêm {n} từ tiếng Hàn vào Sổ từ":"{n} palavras em coreano adicionadas à sua lista de palavras",
+"Đã thêm {n} từ tiếng Đức vào Sổ từ":"{n} palavras em alemão adicionadas à sua lista de palavras",
 "Đã thêm {n} từ tiếng Nhật vào Sổ từ":"{n} palavras em japonês adicionadas à sua lista de palavras",
 "Đã thêm {n} từ tiếng Pháp vào Sổ từ":"{n} palavras em francês adicionadas à sua lista de palavras",
 "Đã thêm {n} từ tiếng Tây Ban Nha vào Sổ từ":"{n} palavras em espanhol adicionadas à sua lista de palavras",

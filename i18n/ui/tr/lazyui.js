@@ -956,6 +956,7 @@
 "Đã thêm {n} từ hợp trình độ {cefr} vào bộ thẻ.":"Destene {cefr} seviyende {n} kelime eklendi.",
 "Đã thêm {n} từ tiếng Bồ Đào Nha vào Sổ từ":"Kelime listene {n} Portekizce kelime eklendi",
 "Đã thêm {n} từ tiếng Hàn vào Sổ từ":"{n} Korece kelime kelime listene eklendi",
+"Đã thêm {n} từ tiếng Đức vào Sổ từ":"{n} Almanca kelime listene eklendi",
 "Đã thêm {n} từ tiếng Nhật vào Sổ từ":"{n} Japonca kelime kelime listene eklendi",
 "Đã thêm {n} từ tiếng Pháp vào Sổ từ":"{n} Fransızca kelime kelime listene eklendi",
 "Đã thêm {n} từ tiếng Tây Ban Nha vào Sổ từ":"{n} İspanyolca kelime kelime listene eklendi",

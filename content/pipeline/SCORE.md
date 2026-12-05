@@ -18,9 +18,10 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 | Đích es | **100** | 100 | 100% | 100% | 0 |
 | Đích fr | **100** | 100 | 100% | 100% | 0 |
 | Đích ja | **100** | 100 | 100% | 100% | 0 |
-| Đích ko | **98.4** | 96.7 | 98.4% | 100% | 0 |
+| Đích ko | **98.4** | 98.4 | 98.4% | 100% | 0 |
+| Đích de | **0.3** | – | 0.3% | 100% | 0 |
 | Đích pt | **100** | 100 | 100% | 100% | 0 |
-| Ngôn ngữ đích | **99.7** | 99.3 | 0% | 100% | 0 |
+| Ngôn ngữ đích | **99.7** | 99.7 | 0% | 100% | 0 |
 
 ## Kho từ
 
@@ -31,7 +32,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 | collocation | 10630 / 20000 | 53% | 12 |
 | đồng nghĩa | 8418 / 20000 | 42% | 8 |
 | IPA Mỹ | 10670 / 20000 | 53% | 5 |
-| ảnh theo nghĩa | 9490 / 20000 | 47% | 15 |
+| ảnh theo nghĩa | 9492 / 20000 | 47% | 15 |
 | C2 | 1355 / 1000 | 100% | 10 |
 | A1 | 872 / 1000 | 87% | 5 |
 
@@ -183,6 +184,18 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 | cuộc gọi AI A1→B2+ (chưa làm) | 25 / 24 | 100% | 10 |
 | chủ đề phát âm (chưa làm) | 8 / 8 | 100% | 5 |
 | kiểm tra cấp độ trong khóa (chưa làm) | 40 / 40 | 100% | 8 |
+
+## Đích de
+
+| Thành phần | Có / chuẩn | % | Trọng số |
+|---|---|---|---|
+| từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4) (chưa làm) | 30 / 3000 | 1% | 30 |
+| điểm ngữ pháp A1–B2 (chưa làm) | 0 / 165 | 0% | 10 |
+| câu điền từ (3/điểm) (chưa làm) | 0 / 495 | 0% | 15 |
+| mục Can-do (15 ngôn ngữ) (chưa làm) | 0 / 150 | 0% | 10 |
+| cuộc gọi AI A1→B2+ (chưa làm) | 0 / 24 | 0% | 10 |
+| chủ đề phát âm (chưa làm) | 0 / 8 | 0% | 5 |
+| kiểm tra cấp độ trong khóa (chưa làm) | 0 / 40 | 0% | 8 |
 
 ## Đích pt
 
