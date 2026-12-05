@@ -51,6 +51,22 @@ export const TL_GEN = {
     audit: 'IPA not standard German; noun not capitalised; gender or plural wrong; example uses Austrian/Swiss-only words, wrong case or verb position, or is unnatural',
     rules: 'Use ONLY standard German of Germany. Capitalise every noun. "gender" must be m, f or n. Return {"skip": "vulgar"} for vulgar words.',
   },
+  // chinese-course.md: phổ thông thoại, giản thể
+  zh: {
+    variant: 'zh-CN', lang: 'Standard Mandarin Chinese (Putonghua, simplified characters)', short: 'Chinese', exLevel: 'HSK 1–2 (higher only if the word itself is higher)', level: 'HSK 1–6 (A1–C1)', source: FW('zh_cn', 'zh_cn_50k'), kaikki: 'Chinese', lt: 'zh-CN', one: /^\p{Script=Han}$/u,
+    ipa: 'standard Mandarin IPA with Chao tone letters (˥˦˧˨˩), syllables separated by spaces, without slashes',
+    extra: ', "pinyin": Hanyu pinyin with tone marks, no digits',
+    audit: 'not simplified characters; pinyin or tones wrong; IPA not standard Mandarin; example unnatural or contains Latin letters or digits',
+    rules: 'Use ONLY simplified characters. Write numbers in the example with Chinese characters. Return {"skip": "vulgar"} for vulgar words.',
+  },
+  // finnish-course.md: kirjakieli; LanguageTool không có tiếng Phần Lan (không có lt) – cổng còn lại giữ nguyên
+  fi: {
+    variant: 'fi-FI', lang: 'standard Finnish (kirjakieli, Finland)', short: 'Finnish', exLevel: 'A1–A2 (B1 only if the word itself is B1+)', level: 'A1–B2 (YKI)', source: FW('fi', 'fi_50k'), kaikki: 'Finnish', one: /^$/,
+    ipa: 'standard Finnish IPA without slashes (stress mark ˈ on the first syllable, long sounds with ː)',
+    extra: ', "plural": nominative plural ONLY for nouns',
+    audit: 'IPA not standard Finnish; plural wrong; example uses spoken-language (puhekieli) forms, wrong case or is unnatural',
+    rules: 'Use ONLY standard written Finnish. Return {"skip": "vulgar"} for vulgar words.',
+  },
   pt: {
     variant: 'pt-BR', lang: 'Brazilian Portuguese', short: 'Portuguese', exLevel: 'A1–A2 (B1 only if the word itself is B1+)', level: 'A1–B2 (CAPLE)', source: FW('pt_br', 'pt_br_50k'), kaikki: 'Portuguese', one: /^[aeéoà]$/, lt: 'pt-BR',
     ipa: 'Brazilian Portuguese IPA without slashes (São Paulo/Rio neutral: final r = ʁ, ti/di = tʃi/dʒi)',
