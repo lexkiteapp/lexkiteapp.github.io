@@ -564,7 +564,7 @@ App.ptGx = {}; App.ptPx = {}; for (const l of 'en vi es pt fr de id th zh ja ko 
     if (!state.game) { await dataReadyP; if (my !== routeSeq) return; }
     const { name, arg, query } = parseHash();
     const tlr = window.Target && Target.routeFor(name); if (tlr) { location.replace(tlr); return; }
-    if (name === 'welcome' && welcomeGate(arg)) return; // đã có dữ liệu → thay bằng trang đúng, không tải gói trang giới thiệu
+    if (name === 'welcome' && welcomeGate(arg, query)) return; // đã có dữ liệu → thay bằng trang đúng, không tải gói trang giới thiệu
     const STUDY = /^#\/(practice\/|review)/;
     if (STUDY.test(location.hash) && curHash && !STUDY.test(curHash)) backHash = /^#\/welcome/.test(curHash) ? '#/home' : curHash;
     else if (!STUDY.test(location.hash)) backHash = '';
@@ -623,7 +623,7 @@ App.ptGx = {}; App.ptPx = {}; for (const l of 'en vi es pt fr de id th zh ja ko 
       if (!(name === 'lesson' && arg)) setTimeout(() => { if (my === routeSeq) document.body.classList.remove('v2pre'); }, 1500); // bài học: v2pre thuộc về route (lượt sau tự đặt lại); gỡ trễ co #view 1280→1080 (CLS 0,07)
       if (backY && my === routeSeq) Scroll.restore(backY, () => my === routeSeq);
       if (late.length) App.calm(() => App.need(...late).catch(() => {}), 2500); // sau lần vẽ đầu (kể cả khi đã sang trang khác: gói dùng chung)
-      if (my === routeSeq) { drawn = { tok: my, hash: location.hash }; markActivity(name, arg); a11yRoute(name, preTitle, my); if (App.afterRoute) App.afterRoute(name); if (drawnRes) { const r = drawnRes; drawnRes = null; afterPaint(() => { r(); dispatchEvent(new Event('lk:drawn')); }); } }
+      if (my === routeSeq) { drawn = { tok: my, hash: location.hash }; markActivity(name, arg); a11yRoute(name, preTitle, my); if (App.afterRoute) App.afterRoute(name); if (!name || name === 'home') planAsk(); if (drawnRes) { const r = drawnRes; drawnRes = null; afterPaint(() => { r(); dispatchEvent(new Event('lk:drawn')); }); } }
       if (sf.length) afterPaint(() => (name === 'review' ? later : idle)(() => App.need(...sf).then(() => dispatchEvent(new Event('lk:soft'))).catch(() => {})));
     };
     // Không dùng View Transitions (Chrome vẽ lệch ảnh trang cũ khi Quay lại).
@@ -1387,11 +1387,7 @@ App.ptGx = {}; App.ptPx = {}; for (const l of 'en vi es pt fr de id th zh ja ko 
     view.innerHTML = `<div class="onb" style="max-width:600px;margin:0 auto" aria-busy="true"><div class="skel skel-l"></div><div class="skel skel-l"></div><div class="skel skel-l"></div></div>`;
     await App.need('pathx', 'onb').catch(() => {});
     if (!window.Onboard) return errState(true);
-    // Người mới, vào đầu thiết lập (chưa có ?s=): nếm 1 bài 60 giây TRƯỚC khi hỏi mục tiêu/trình độ (bỏ qua được; xong 1 lần/máy)
-    if (!s && !hasData() && !state.user) {
-      await App.need('firstlesson').catch(() => {});
-      if (window.FirstLesson && FirstLesson.enabled()) return FirstLesson.run(view, () => Onboard.run(s, { view, TOPICS, topicOf, inDeck, addWord, saveSettings, finish: finishOnboarding, login: loginOnboard }));
-    }
+    // P1-11 (04/12): KHÔNG còn bài thử 60 giây trước thiết lập – trình độ xong là vào thẳng Bài 1 thật (#/day/go), không chồng 2 bài thử; firstlesson.js giữ cho cứu chuỗi
     Onboard.run(s, { view, TOPICS, topicOf, inDeck, addWord, saveSettings, finish: finishOnboarding, login: loginOnboard });
   }
 
@@ -1403,9 +1399,10 @@ App.ptGx = {}; App.ptPx = {}; for (const l of 'en vi es pt fr de id th zh ja ko 
   App.replaceHash = h => location.replace(location.pathname + location.search + h);
   // Người có dữ liệu không thấy lại màn chào; replace để Back không kẹt vòng lặp. #/welcome/login: đã đăng nhập → #/me (lk.acct = gợi ý lúc Firebase chưa trả lời), chưa thì ở lại trang giới thiệu để đăng nhập gộp dữ liệu
   let setupTo = ''; // finishOnboarding đang lùi về đầu thiết lập → trang đích
-  function welcomeGate(step) {
+  function welcomeGate(step, q) {
     if (!hasData()) return false;
     if (setupTo) { const x = setupTo; setupTo = ''; App.replaceHash(x); return true; }
+    if (step === 'setup' && state.settings.onboarded && /^(target|pace|ready)$/.test((q && q.get('s')) || '')) return false; // chỉnh kế hoạch (mục tiêu/cường độ) từ thẻ hỏi lại ở Hôm nay
     let acct = state.user; if (!acct) try { acct = !Store.sandbox && localStorage.getItem('lk.acct'); } catch (e) { /* bỏ qua */ }
     if (step === 'login' && !acct) return false;
     App.replaceHash(step === 'login' ? '#/me' : '#/home');
@@ -1428,6 +1425,16 @@ App.ptGx = {}; App.ptPx = {}; for (const l of 'en vi es pt fr de id th zh ja ko 
     })().finally(() => { loginP = null; }));
   }
   App.loginOnboard = loginOnboard;
+  // Thiết lập bỏ qua mục tiêu/cường độ (onboard.js gắn planAsk) → sau bài đầu (có XP), hỏi lại ĐÚNG 1 lần ở Hôm nay; chỉnh ở luồng mục tiêu → cường độ → tóm tắt
+  function planAsk() {
+    const S = state.settings; if (!S.planAsk || !((state.game || {}).xp > 0)) return;
+    setTimeout(() => { // sau khi Hôm nay vẽ xong; đang có hộp thoại khác (cứu chuỗi, nhắc học…) hoặc đã rời Hôm nay → giữ cờ, hỏi ở lần sau
+    if (!S.planAsk || !$('#modal').hidden || !/^#\/(home)?(\?|$)/.test(location.hash || '#/')) return;
+    delete S.planAsk; saveSettings();
+    const box = modal(`<h2>${t('Chỉnh mục tiêu và cường độ học?')}</h2><p class="muted">${t('Mình đang để mặc định: mục tiêu {t} · {m} phút/ngày. Chỉnh trong 20 giây, hoặc để sau – lúc nào cũng đổi được ở Cài đặt.', { t: esc(S.examTarget || ''), m: { 10: 5, 40: 15 }[S.pace] || 10 })}</p><div class="row center"><button type="button" class="btn ghost" id="paLater">${t('Để sau')}</button><a class="btn primary" id="paGo" href="#/welcome/setup?s=target">${t('Chỉnh ngay')}</a></div>`);
+    box.querySelector('#paLater').onclick = closeModal; box.querySelector('#paGo').onclick = () => closeModal();
+    }, 900);
+  }
   async function finishOnboarding(celebrate, to = '#/home') {
     state.settings.onboarded = true;
     let back = 0;

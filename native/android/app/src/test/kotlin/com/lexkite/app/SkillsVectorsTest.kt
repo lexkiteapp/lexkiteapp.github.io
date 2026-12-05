@@ -416,7 +416,7 @@ class SkillsVectorsTest {
                     "countdownAt29" to "⏳ " + t("{n} giây đọc câu hỏi", "n" to 1), "afterStart" to "⏳ " + t("Đang tải…"), "firstSpeak" to firstSpeak,
                     "waits" to (r.io.waits.distinct() + ListenTest.STUCK_MS).distinct().sorted(), "answers" to w["answers"]))
                 if (ended) check("$id.part$k.listened", w["whenListened"], obj("count" to "✓ " + t("Hết phần nghe – kiểm tra lại đáp án"), "nextDisabled" to false, "now" to ""))
-                else check("$id.part$k.stuck", w["whenListened"], obj("count" to "🔊 " + t("Đang phát – chỉ nghe 1 lần"), "nextDisabled" to true, "now" to "🎙️ " + t("Lời dẫn")))
+                else check("$id.part$k.stuck", w["whenListened"], obj("count" to "🔊 " + t("Đang phát – chỉ nghe 1 lần"), "nextDisabled" to true, "now" to t("Lời dẫn"))) // web #3247: mic = UI.glyph icon (no text) + label
                 if (held && k == 0) check("$id.part$k.fallback", w["stuck"], obj("fallbackMs" to ListenTest.STUCK_MS, "nextDisabledBefore" to true, "nextDisabledAfter" to false))
                 for ((q, res) in Qx.collect(p, answers(w.o("answers")))) results[q] = res to p.id
             }
