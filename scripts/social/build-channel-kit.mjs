@@ -35,6 +35,7 @@ const sizedSvg = (svg, sfx, attrs) => scopeIds(svg, sfx).replace(/<svg([^>]*?)\s
 // ---------- Nội dung theo ngôn ngữ: en = bản chung mọi nước; vi/es/pt/de/fr/ru/tr/ar/hi = page bản địa (cùng bố cục, chỉ đổi chữ). Nguồn: scripts/social/channel-copy.mjs ----------
 import { COPY, KIT_LANGS, RTL, SCRIPT } from './channel-copy.mjs';
 import { readIndex, buildIndex, writeIndex } from '../lib/channel-kit-media.mjs';   // ảnh kit ở kho media ngoài (26/11): chỉ mục thay cho tệp trên đĩa
+import { apiOffline } from '../test/lib/api-offline.mjs';
 export { COPY };
 
 // ---------- Nền tảng: kích thước + vùng an toàn (tài liệu chính thức, xem README) ----------
@@ -249,7 +250,7 @@ async function build() {
   if (!process.env.CI && !process.argv.includes('--allow-local')) { console.error('✗ chỉ chạy trên CI (docs/METHODS.md §4) – máy cá nhân dùng --check'); process.exit(2); }
   const { chromium } = await import('playwright');
   const sharp = (await import('sharp')).default;
-  const browser = await chromium.launch();
+  const browser = apiOffline(await chromium.launch());
   const report = [], fails = [];
   const tmp = fs.mkdtempSync(path.join(process.env.RUNNER_TEMP || '/tmp', 'ck-'));
   for (const a of ASSETS) {

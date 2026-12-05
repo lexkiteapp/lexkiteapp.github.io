@@ -5,13 +5,14 @@
 // Dùng: node scripts/test/teacher-native-shots.mjs [web=web] [out=out/teacher-native]   (CI: .github/workflows/teacher-native.yml)
 import fs from 'node:fs'; import path from 'node:path';
 import { chromium } from 'playwright';
+import { apiOffline } from './lib/api-offline.mjs';
 const [WEB = 'web', OUT = 'out/teacher-native'] = process.argv.slice(2); fs.mkdirSync(OUT, { recursive: true });
 const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.mp4': 'video/mp4', '.webm': 'video/webm', '.webmanifest': 'application/manifest+json', '.woff2': 'font/woff2' };
 const ROUTES = [['learn', '?ux1=1#/learn'], ['streak', '?ux1=1#/streak'], ['lesson', '?ux1=1#/lesson/go?demo=1'], ['call', '?ux1=1#/call'], ['goal', '?ux1=1#/goal']];
 const THEMES = ['light', 'dark'], SIZES = [72, 112, 152, 208];
 let RT_OK = []; try { RT_OK = JSON.parse(fs.readFileSync('scripts/test/teacher-native.known.json', 'utf8')).runtime || []; } catch (e) { /* trống */ }
 let KNOWN = {}; try { KNOWN = JSON.parse(fs.readFileSync('scripts/test/teacher-native.known.json', 'utf8')).raw || {}; } catch (e) { /* không có → mọi chỗ trần chỉ cảnh báo */ }
-const browser = await chromium.launch();
+const browser = apiOffline(await chromium.launch());
 const rows = [], warns = [], jsErrs = []; let total = 0;
 
 // Chạy trong trang: thu thập số liệu mọi phần tử giáo viên đang hiển thị
