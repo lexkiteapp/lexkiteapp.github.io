@@ -58,6 +58,8 @@ ja: { noGender: true, sub: true, kana: true, derive: deriveJa, end: /(です|ま
 // câu ví dụ chính = 해요체 lịch sự (end …요. / …요?), chữ Hàn thuần (lint: không Latin, không Hán tự trong câu, không jamo rời/NFD)
 // pt-BR (target-language.md): chuẩn Brazil — câu chính không dùng từ/cấu trúc riêng Bồ Đào Nha (autocarro, telemóvel, casa de banho, "estou a + inf"…); danh từ có giống + số nhiều
 TL_RULES.pt = { lint: [/(?<!\p{L})(autocarros?|telem[óo]ve(l|is)|casa(s)? de banho|pequeno-almo[çc]os?|raparigas?|mi[úu]d[oa]s?|comboios?|ecr[ãa]s?|equipas?|frigor[íi]fic[oa]s?|estou a|estás a|est[aá] a|estamos a|estão a)(?!\p{L})/iu] };
+// de (german-course.md): chuẩn Đức (Hochdeutsch) – giống der/die/das + số nhiều bắt buộc, danh từ viết hoa; lint = dạng riêng Áo/Thụy Sĩ trong câu chính
+TL_RULES.de = { plural: true, genders: ['m', 'f', 'n'], nounCap: true, lint: [/(?<!\p{L})(Jänner|Feber|Paradeiser|Erdapfel|Erdäpfel|Marille[n]?|Velo|parkieren|grillieren|heuer)(?!\p{L})/iu] };
 TL_RULES.ko = { noGender: true, sub: 'lead', hangul: true, end: /요[.?]$/u, lint: [/[A-Za-z]/u, /\p{Script=Han}/u, /[\u1100-\u11ff\u3131-\u318e]/u] };
 // gen.mjs (W1): cách đọc + cấp JLPT theo DANH SÁCH NGUỒN khi người soạn giữ đúng mục từ (hint = { kana, jlpt, en }); romaji + IPA SINH từ kana (không tin chữ AI gõ);
 // cao độ AI trả chỉ là chỗ giữ – bước CI tl_ja_fill.py ghi đè bằng OpenJTalk (khớp NHK 30/30 trên seed), ngoài 0…mora → 0 + qa.pitchAi để cổng không loại oan trước bước đó.
@@ -102,11 +104,12 @@ export function validate(deck, o = {}) {
     const key = String(w.word || '').toLowerCase() + '#' + w.pos;
     if (seen.has(key)) bad('trùng'); seen.add(key);
     if (!POS.includes(w.pos)) bad('pos sai');
+    if (R.nounCap && w.pos === 'n' && !/^\p{Lu}/u.test(w.word || '')) bad('danh từ phải viết hoa');
     if (R.noGender) { if (w.gender !== undefined) bad('ngôn ngữ không có giống – bỏ gender'); }
-    else if (w.pos === 'n' && !['m', 'f', 'mf'].includes(w.gender)) bad('danh từ thiếu giống (gender m/f/mf)');
+    else if (w.pos === 'n' && !(R.genders || ['m', 'f', 'mf']).includes(w.gender)) bad(`danh từ thiếu giống (gender ${(R.genders || ['m', 'f', 'mf']).join('/')})`);
     if (w.pos !== 'n' && w.gender !== undefined) bad('gender chỉ cho danh từ');
     // số nhiều (bảng TL_RULES): bắt buộc cho danh từ, chỉ cho danh từ
-    if (R.plural && w.pos === 'n' && !/^\p{L}[\p{L}' -]*$/u.test(w.plural || '')) bad('danh từ es thiếu số nhiều (plural)');
+    if (R.plural && w.pos === 'n' && !/^\p{L}[\p{L}' -]*$/u.test(w.plural || '')) bad('danh từ thiếu số nhiều (plural)');
     if (w.pos !== 'n' && w.plural !== undefined) bad('plural chỉ cho danh từ');
     // h muet / h aspiré (fr): từ mở đầu bằng h phải có cờ; từ khác không được có
     if (w.h !== undefined && !['muet', 'aspire'].includes(w.h)) bad('h phải là muet|aspire');
@@ -142,7 +145,7 @@ export function validate(deck, o = {}) {
       if (vb ? !KO.CONJ.includes(w.conj) || !KO.conjShape(w.word, w.conj) : w.conj !== undefined) bad('conj (lớp chia vị từ …다) sai/thiếu: ' + w.conj);
       if (w.hanja !== undefined && !(/^\p{Script=Han}+$/u.test(w.hanja) && [...w.hanja].length === n)) bad('hanja phải là Hán tự, đủ số âm tiết: ' + w.hanja);
     }
-    if (!IPA_OK.test(String(w.ipa || '').normalize('NFD')) || /[/[\]]/.test(w.ipa || '')) bad('IPA sai ký tự: ' + w.ipa);
+    if (!IPA_OK.test(String(w.ipa || '').normalize('NFD').replace(/c\u0327/g, 'ç')) || /[/[\]]/.test(w.ipa || '')) bad('IPA sai ký tự: ' + w.ipa);
     const gl = w.gl || {};
     for (const L of MEAN_LANGS) if (typeof gl[L] !== 'string' || !gl[L].trim()) bad('thiếu nghĩa ' + L);
     for (const L of Object.keys(gl)) { if (!MEAN_LANGS.includes(L)) bad('ngôn ngữ nghĩa lạ ' + L); else if (L !== 'vi' && (VI_ONLY.test(gl[L]) || (gl[L] === gl.vi && /[^\x20-\x7e]/.test(gl.vi)))) bad('lẫn tiếng Việt ở ' + L); }

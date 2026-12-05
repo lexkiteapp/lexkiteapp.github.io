@@ -5,7 +5,7 @@ import { chain, MAX_BACK, fixForwardOnly } from '../ci/cheap-revert.mjs';
 import { revertNames, duplicate, revertable, openRevertPr } from '../ci/revert-pr.mjs';
 import { mainRed, pickRetry } from '../ci/main-red-retry.mjs';
 import { dupActive, dispatchOnce, fillerAllowed, yieldsToPr, queueAlert, FILLER_MAX_BUSY } from '../ci/dispatch-once.mjs';
-import { redSince, stale, issueTitle, hasIssue, redCount, firstRedRun, reportable, autoRuns } from '../ci/main-red-age.mjs';
+import { redSince, stale, issueTitle, hasIssue, redCount, firstRedRun, reportable, autoRuns, fullSweepDue, toCheck } from '../ci/main-red-age.mjs';
 import { heavyFiles } from '../ci/heavy-rerun.mjs';
 let n = 0; const ok = (c, m) => { assert.ok(c, m); n++; };
 const suite = fs.readFileSync('scripts/test/suite.txt', 'utf8').split('\n').map(l => l.trim());
@@ -106,4 +106,9 @@ ok(queueAlert({ running: 17, queued: 37 }) && /KHÔNG phải thiếu runner/.tes
 { const { quotaSkip } = await import('../ci/guards.mjs'); const rl = { status: 403, message: 'GET /issues → 403 API rate limit exceeded for installation' };
   ok(quotaSkip('main-red', rl) && quotaSkip('budget', rl), 'hết hạn mức: main-red/budget chỉ cảnh báo');
   ok(!quotaSkip('wip', rl) && !quotaSkip('budget', { status: 403, message: 'Resource not accessible by integration' }) && !quotaSkip('budget', new Error('x')), 'lỗi khác vẫn đỏ'); }
+// 05/12: quét sức khoẻ không được hỏi API cho từng workflow ở mọi lượt (hạn mức GITHUB_TOKEN)
+{ const w = [{ id: 1, name: 'a' }, { id: 2, name: 'b' }, { id: 3, name: 'c' }];
+  ok(toCheck(w, [{ workflow_id: 2 }], [{ title: 'main đỏ: c' }], false).map(x => x.id).join() === '2,3', 'lượt thường: chỉ workflow có lượt đỏ + có issue mở');
+  ok(toCheck(w, [], [], true).length === 3, 'quét đủ: mọi workflow');
+  ok(fullSweepDue(Date.parse('2026-12-05T06:05:00Z')) && !fullSweepDue(Date.parse('2026-12-05T07:05:00Z')) && !fullSweepDue(Date.parse('2026-12-05T06:30:00Z')), 'quét đủ 4 lần/ngày'); }
 console.log(`✓ main-guards: ${n} kiểm tra đạt (tự revert check rẻ, kiểm lại trên main mới, không đốt runner khi main đỏ, chống dispatch trùng)`);
