@@ -1,0 +1,15 @@
+{
+ "id": "cf-mcq-2026-12-05-s1",
+ "source": "content-factory",
+ "kind": "mcq",
+ "n": 10,
+ "checked": [
+  {
+   "id": "verb-types#0",
+   "ok": false,
+   "note": "q: The question tests vocabulary, not verb types.",
+   "by": "@cf/mistralai/mistral-small-3.1-24b-instruct"
+  }
+ ],
+ "status": "rejected"
+}

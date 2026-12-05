@@ -1,0 +1,15 @@
+{
+ "id": "cf-mcq-2026-12-05-s2",
+ "source": "content-factory",
+ "kind": "mcq",
+ "n": 7,
+ "checked": [
+  {
+   "id": "gerund-infinitive#0",
+   "ok": false,
+   "note": "q: wrong grammar point. This is not about gerund vs infinitive, but about the difference between stop doing and stop to do. · explain: The explanation is wrong. It should be 'Sau stop, dùng to V để nói rằng cô ấy ngừng làm việc khác để làm việc đó.'",
+   "by": "@cf/mistralai/mistral-small-3.1-24b-instruct"
+  }
+ ],
+ "status": "rejected"
+}
