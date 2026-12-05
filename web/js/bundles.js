@@ -8,7 +8,7 @@
     demo: ['js/app-demo.js'],
     cxfb: ['js/cx-fallback.js'], // dịch nội dung hỏng ở ngôn ngữ ≠ vi/en → rơi về en, không về vi (contentTranslate, app.js)
     mvar: ['js/mistake-variant.js'], // Mini-test biến thể từ Sổ lỗi sai (#/mistakes?variant=1 + gợi ý trên Hôm nay)
-    grammar: ['js/i18n/en/arrange.js', 'js/word-arrange.js', 'js/structures.js', ...['cpack/grammar/tenses.js', 'cpack/grammar/verbs.js', 'cpack/grammar/sentences.js', 'cpack/grammar/foundation.js', 'cpack/grammar/starter.js', 'cpack/grammar/lazy-a1.js', 'cpack/grammar/academic.js', 'cpack/grammar/lazy-c2.js', 'cpack/grammar/chapters.js', 'cpack/grammar/book2.js', 'cpack/grammar/c1plus.js', 'cpack/grammar/c1plus2.js', 'drills-a', 'drills-b', 'cpack/grammar/drills-c.js', 'cpack/grammar/drills-own.js', 'cpack/grammar/drills-d.js', 'cpack/grammar/toeic-mc.js', 'cpack/grammar/toeic-mc2.js', 'bank-gen', 'cpack/grammar/check.js'].map(f => f.startsWith('cpack/') ? f : G + f + '.js'), 'js/grammar.js'],
+    grammar: ['js/i18n/en/arrange.js', 'js/word-arrange.js', 'js/structures.js', ...['cpack/grammar/tenses.js', 'cpack/grammar/verbs.js', 'cpack/grammar/sentences.js', 'cpack/grammar/foundation.js', 'cpack/grammar/starter.js', 'cpack/grammar/lazy-a1.js', 'cpack/grammar/academic.js', 'cpack/grammar/lazy-c2.js', 'cpack/grammar/chapters.js', 'cpack/grammar/book2.js', 'cpack/grammar/c1plus.js', 'cpack/grammar/c1plus2.js', 'drills-a', 'drills-b', 'cpack/grammar/drills-c.js', 'cpack/grammar/drills-own.js', 'cpack/grammar/drills-d.js', 'cpack/grammar/toeic-mc.js', 'cpack/grammar/toeic-mc2.js', 'cpack/grammar/xbank-g1.js', 'bank-gen', 'cpack/grammar/check.js'].map(f => f.startsWith('cpack/') ? f : G + f + '.js'), 'js/grammar.js'],
     // 12 bài A1 / 10 bài C2 (~29 KB nén mỗi gói): chỉ tải khi mở bài của cấp đó; gói 'grammar' mang mục lục gọn lazy-a1/c2.js (scripts/grammar/build-lazy-idx.mjs)
     grammarA1: ['cpack/grammar/starter2.js'],
     grammarC2: ['cpack/grammar/mastery.js'],
@@ -66,6 +66,7 @@
     // 🏫 Lớp học (giáo viên/học sinh)
     nxs: ['js/i18n/en/nextstep.js', 'js/next-step.js'],
     league: ['js/league.js'],
+    sync: ['js/firebase-config.js', 'js/sync.js'], // tài khoản & đồng bộ: ngoài khung app, nạp ngay sau lần vẽ đầu (đã đăng nhập) hoặc lúc rảnh (khách) – docs/specs/byte-diet.md
     classroom: ['js/i18n/en/classroom.js', 'js/classroom.js'],
     criteria: ['js/i18n/en/criteria.js', 'js/criteria.js'],
     resources: ['js/i18n/en/resources.js', 'js/resources.js'], // 🌐 Tài nguyên miễn phí (tách khỏi khung)

@@ -2586,6 +2586,8 @@ public enum L10nKey: String, CaseIterable, Sendable {
     case learnGrammarChuaThayCauTruc = "learn.grammar.chuaThayCauTruc"
     case learnGrammarBaiTapTuLuan = "learn.grammar.baiTapTuLuan"
     case learnGrammarCacDangBaiQuen = "learn.grammar.cacDangBaiQuen"
+    case learnGrammarLuyenThemTuyChon = "learn.grammar.luyenThemTuyChon"
+    case learnGrammarKhongBatBuocKhong = "learn.grammar.khongBatBuocKhong"
     case learnGrammarThuThachTuDat = "learn.grammar.thuThachTuDat"
     case learnGrammarDatMotCauHoan = "learn.grammar.datMotCauHoan"
     case learnGrammarGoCauTiengAnh = "learn.grammar.goCauTiengAnh"
