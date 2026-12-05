@@ -9,7 +9,7 @@ tags: [small-talk, is-ingilizcesi, konusma, iletisim]
 keyword: "iş yerinde ingilizce small talk"
 cover: path
 coverAlt: "İş yerinde İngilizce small talk ve ofis sohbeti kalıpları infografiği"
-publishAt: 2026-12-19T12:56:00+03:00
+publishAt: 2027-01-18T19:10:00+03:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

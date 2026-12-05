@@ -9,7 +9,7 @@ tags: [small-talk, networking, conversation, speaking]
 keyword: "english small talk phrases"
 cover: path
 coverAlt: "Strategic guide for mastering English small talk phrases and corporate networking"
-publishAt: 2027-01-06T19:42:00+05:30
+publishAt: 2027-02-07T12:21:00+05:30
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

@@ -9,7 +9,7 @@ tags: [conflict-resolution, business-english, workplace-communication, speaking]
 keyword: "حل النزاعات بالإنجليزية في العمل"
 cover: path
 coverAlt: "Lexkite مهندسو الطاقة والبتروكيماويات يناقشون حل النزاعات بالإنجليزية في العمل ونموذج TKI"
-publishAt: 2026-12-11T21:25:00+03:00
+publishAt: 2026-12-25T07:21:00+03:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

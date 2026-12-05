@@ -9,7 +9,7 @@ tags: [toeic, lo-trinh]
 keyword: "lộ trình tự học toeic"
 cover: toeic
 coverAlt: "Màn hình TOEIC của Lexkite gồm thi thử có chấm điểm tự động và luyện riêng từng Part"
-publishAt: 2026-12-10T08:23:00+07:00
+publishAt: 2026-12-20T09:37:00+07:00
 factChecked: 2026-10-15
 author: Lexkite
 status: ready

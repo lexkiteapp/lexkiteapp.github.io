@@ -9,7 +9,7 @@ tags: [phonetics, pronunciation, grammar, ipa]
 keyword: "قواعد نطق نهايات ed و s في الإنجليزية"
 cover: dict
 coverAlt: "شاشة القاموس في Lexkite: كلمة resilient مع النطق البريطاني والأمريكي والمعنى والأمثلة والمتلازمات"
-publishAt: 2026-12-24T08:05:00+03:00
+publishAt: 2027-02-02T19:17:00+03:00
 factChecked: 2026-11-11
 author: Lexkite
 qualityScore: 91

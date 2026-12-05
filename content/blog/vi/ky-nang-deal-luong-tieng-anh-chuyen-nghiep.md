@@ -9,7 +9,7 @@ tags: [salary-negotiation, business-english, workplace-communication, speaking]
 keyword: "kỹ năng deal lương tiếng anh"
 cover: path
 coverAlt: "Lexkite chuyên gia công nghệ và nhân sự thảo luận kỹ năng deal lương tiếng Anh chuyên nghiệp"
-publishAt: 2027-01-26T12:11:00+07:00
+publishAt: 2027-05-10T12:58:00+07:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

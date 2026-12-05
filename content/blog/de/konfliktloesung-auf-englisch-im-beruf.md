@@ -9,7 +9,7 @@ tags: [conflict-resolution, business-english, workplace-communication, speaking]
 keyword: "konfliktlösung auf englisch im beruf"
 cover: path
 coverAlt: "Lexkite Leitfaden für professionelle Konfliktlösung auf Englisch im Beruf und kollaborative Verhandlungsstrategien"
-publishAt: 2026-12-18T12:39:00+01:00
+publishAt: 2027-01-15T12:50:00+01:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

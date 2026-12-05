@@ -9,7 +9,7 @@ tags: [star-method, interview-skills, business-english, speaking]
 keyword: "metode star dalam interview bahasa inggris"
 cover: path
 coverAlt: "Kandidat profesional menjawab pertanyaan perilaku secara meyakinkan dengan metode STAR di hadapan panel pewawancara multinasional"
-publishAt: 2026-12-19T19:12:00+07:00
+publishAt: 2027-01-18T19:10:00+07:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

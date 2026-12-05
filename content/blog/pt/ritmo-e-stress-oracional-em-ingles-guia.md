@@ -9,7 +9,7 @@ tags: [sentence-stress, intonation, pronunciation, speaking]
 keyword: "stress oracional em inglês"
 cover: path
 coverAlt: "Profissional praticando o ritmo e o stress oracional em inglês com apoio de ondas sonoras"
-publishAt: 2027-01-01T21:40:00-03:00
+publishAt: 2027-02-26T08:15:00-03:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

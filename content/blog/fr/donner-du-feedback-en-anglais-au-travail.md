@@ -9,7 +9,7 @@ tags: [feedback, anglais-professionnel, management, speaking]
 keyword: "donner du feedback en anglais"
 cover: path
 coverAlt: "Parcours d'apprentissage pour donner du feedback professionnel en anglais sur Lexkite"
-publishAt: 2026-12-12T19:58:00+01:00
+publishAt: 2026-12-28T19:53:00+01:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

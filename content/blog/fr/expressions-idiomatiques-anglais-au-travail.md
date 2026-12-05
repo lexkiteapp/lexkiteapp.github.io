@@ -9,7 +9,7 @@ tags: [idiomes, business-english, travail, vocabulaire]
 keyword: "expressions idiomatiques anglais au travail"
 cover: path
 coverAlt: "Infographie sur les expressions idiomatiques anglais au travail et le vocabulaire corporate"
-publishAt: 2026-12-13T08:14:00+01:00
+publishAt: 2026-12-31T09:25:00+01:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

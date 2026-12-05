@@ -14,7 +14,7 @@ factChecked: 2026-11-03
 author: Lexkite
 status: ready
 coverArt: {mood: cheer, icon: mic}
-publishAt: 2026-12-13T20:24:00+05:30
+publishAt: 2026-12-31T09:25:00+05:30
 quiz: [
   {
     q: "IELTS Speaking Part 3 और Part 1 में मुख्य संरचनात्मक अंतर क्या है?",

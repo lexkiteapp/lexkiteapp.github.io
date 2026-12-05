@@ -12,7 +12,7 @@ coverAlt: "LexkiteのTOEFL iBT対策画面：2026年新形式テスト構造と�
 qualityScore: 91
 factChecked: 2026-11-05
 author: Lexkite
-publishAt: 2027-01-14T12:11:00+09:00
+publishAt: 2027-04-06T19:36:00+09:00
 status: ready
 quiz: [
   {

@@ -9,7 +9,7 @@ tags: [mufawadat, aamal-injiliziyya, speaking, uqud]
 keyword: "عبارات التفاوض باللغة الإنجليزية"
 cover: path
 coverAlt: "دليل عبارات التفاوض باللغة الإنجليزية للأعمال وتوقيع العقود التجارية"
-publishAt: 2026-12-07T07:21:00+03:00
+publishAt: 2026-12-13T08:44:00+03:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

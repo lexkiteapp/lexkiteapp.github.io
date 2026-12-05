@@ -9,7 +9,7 @@ tags: [time-management, business-english, productivity, speaking]
 keyword: "직장인 영어 시간관리 표현"
 cover: path
 coverAlt: "Lexkite 의료 인공지능 연구진이 논의하는 직장인 영어 시간관리 표현과 우선순위 조율 회의"
-publishAt: 2026-12-18T21:00:00+09:00
+publishAt: 2027-01-13T09:41:00+09:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

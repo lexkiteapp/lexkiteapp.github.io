@@ -12,7 +12,7 @@ coverAlt: "लेक्सकाइट पर तोफेल तैयारी
 qualityScore: 91
 factChecked: 2026-11-05
 author: Lexkite
-publishAt: 2026-12-31T07:36:00+05:30
+publishAt: 2027-02-23T21:06:00+05:30
 status: ready
 quiz: [
   {

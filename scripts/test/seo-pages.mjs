@@ -63,6 +63,7 @@ for (const f of files) {
   }
   // 8) hộp blog → /words/
   if (BLOG_WORDS_LANGS.includes(lang)) for (const bx of h.matchAll(/<aside class="tool-links dict-links"[\s\S]*?<\/aside>/g)) { blogBox.add(lang); for (const m of bx[0].matchAll(/href="([^"]+)"/g)) { if (!m[1].startsWith(`/${lang}/words/`)) B(`${rel}: hộp từ của blog link ra ngoài /${lang}/words/ → ${m[1]}`); blogWordLinks.push([rel, norm(m[1])]); } }
+  if (lang === 'en' || lang === 'vi') for (const bx of h.matchAll(/<aside class="tool-links dict-links"[\s\S]*?<\/aside>/g)) for (const m of bx[0].matchAll(/href="(\/(?:en|vi)\/words\/[^"]+)"/g)) blogWordLinks.push([rel, norm(m[1])]);
   for (const m of h.matchAll(/<a\s[^>]*href=["']([^"'#][^"']*)["']/gi)) { const t = norm(m[1]); if (t && t !== u) inbound.set(t, (inbound.get(t) || 0) + 1); }
 }
 for (const [f, t] of blogWordLinks) { const q = pages.get(t); if (!q) B(`${f}: hộp từ link tới trang không có → ${t}`); else if (q.noindex) B(`${f}: hộp từ link tới trang noindex → ${q.f}`); }

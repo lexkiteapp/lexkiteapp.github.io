@@ -12,7 +12,7 @@ coverAlt: "Lexkite 토익 모의고사 및 파트별 실전 연습 화면"
 qualityScore: 90
 factChecked: 2026-11-05
 author: Lexkite
-publishAt: 2027-01-05T08:14:00+09:00
+publishAt: 2027-03-08T07:09:00+09:00
 status: ready
 quiz: [
   {

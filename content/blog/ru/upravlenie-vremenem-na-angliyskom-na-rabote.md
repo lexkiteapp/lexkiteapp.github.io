@@ -9,7 +9,7 @@ tags: [time-management, business-english, productivity, speaking]
 keyword: "тайм-менеджмент на английском на работе"
 cover: path
 coverAlt: "Lexkite Инженеры Smart Grid обсуждают тайм-менеджмент на английском на работе и согласование приоритетов"
-publishAt: 2026-12-20T07:23:00+03:00
+publishAt: 2027-01-21T07:33:00+03:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

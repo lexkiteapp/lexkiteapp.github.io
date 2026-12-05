@@ -59,7 +59,7 @@ quiz: [
     explain: "IELTS Reading memberi satu poin untuk setiap jawaban benar dan tidak mengurangi apa pun untuk jawaban salah, jadi kotak kosong hanya bisa merugikan."
   }
 ]
-publishAt: 2027-01-05T12:11:00+07:00
+publishAt: 2027-03-10T12:21:00+07:00
 ---
 
 Untuk naik dari Band 6,0 ke Band 7,5 atau lebih, membaca dengan baik saja tidak cukup: Anda juga perlu **manajemen waktu IELTS Reading** yang baik. Berbeda dengan bagian mendengarkan (*Listening*) di mana audio menentukan tempo pengerjaan soal secara otomatis, dalam tes membaca Anda sendiri yang membagi 60 menit untuk tiga bagian dan 40 soal. Di Academic ada tiga teks panjang dengan total sekitar 2.150 hingga 2.750 kata; di General Training ada beberapa teks yang lebih pendek ditambah satu teks panjang, total sekitar 2.150 hingga 2.375 kata (Cambridge). Anggaran 15-20-25 di bawah ini disusun dengan Academic sebagai acuan.

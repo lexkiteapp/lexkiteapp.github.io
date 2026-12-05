@@ -9,7 +9,7 @@ tags: [telephoning, business-english, itissalat, speaking]
 keyword: "اتصالات هاتفية بالإنجليزية في العمل"
 cover: path
 coverAlt: "مسار إتقان مهارات الاتصالات الهاتفية بالإنجليزية في بيئة العمل الدولية على ليكسكايت"
-publishAt: 2026-12-13T19:17:00+03:00
+publishAt: 2026-12-31T09:25:00+03:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

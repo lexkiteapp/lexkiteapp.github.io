@@ -9,7 +9,7 @@ tags: [networking, business-english, workplace-communication, speaking]
 keyword: "konferanslarda ingilizce networking"
 cover: path
 coverAlt: "Lexkite havacılık ve yazılım mühendisleri uluslararası konferanslarda İngilizce networking uygularken"
-publishAt: 2026-12-20T19:05:00+03:00
+publishAt: 2027-01-21T07:33:00+03:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

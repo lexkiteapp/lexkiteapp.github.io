@@ -59,7 +59,7 @@ quiz: [
     explain: "IELTS Reading her doğru cevaba bir puan verir, yanlışlar için puan düşürmez; boş kutu yalnızca zarar verebilir."
   }
 ]
-publishAt: 2026-12-29T19:01:00+03:00
+publishAt: 2027-02-17T08:15:00+03:00
 ---
 
 6,0 bandından 7,5 veya üzerine çıkmak için iyi okumak yetmez, **IELTS Reading zaman yönetimi** de gerekir. Ses kaydının akışı belirlediği Dinleme (*Listening*) bölümünün aksine, Okuma'da 60 dakikayı üç bölüm ve 40 soru arasında siz paylaştırırsınız. Academic'te bunlar toplamı yaklaşık 2.150 ile 2.750 kelime olan üç uzun metindir; General Training'de birkaç kısa metin ve bir uzun metinden oluşan, toplamı 2.150 ile 2.375 kelime olan üç bölümdür (Cambridge). Aşağıdaki 15-20-25 bütçesi Academic'i esas alır.

@@ -9,7 +9,7 @@ tags: [business-proposal, business-english, workplace-communication, writing]
 keyword: "how to write a business proposal in english"
 cover: path
 coverAlt: "Technology solutions architect and corporate partners reviewing how to write a business proposal in English"
-publishAt: 2027-01-08T08:35:00+05:30
+publishAt: 2027-02-11T19:19:00+05:30
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

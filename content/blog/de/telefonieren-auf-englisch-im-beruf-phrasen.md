@@ -9,7 +9,7 @@ tags: [telephoning, business-englisch, beruf, speaking]
 keyword: "telefonieren auf englisch im beruf"
 cover: path
 coverAlt: "Lernpfad für professionelle englische Telefongespräche im Beruf auf Lexkite"
-publishAt: 2026-12-23T08:08:00+01:00
+publishAt: 2027-01-30T12:20:00+01:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

@@ -13,7 +13,7 @@ coverArt: {mood: cheer, icon: chat}
 factChecked: 2026-11-16
 qualityScore: 91
 author: Lexkite
-publishAt: 2027-01-09T19:03:00+01:00
+publishAt: 2027-03-22T12:41:00+01:00
 status: ready
 shots: [
   {id: s1, route: '#/confidence', crop: main},

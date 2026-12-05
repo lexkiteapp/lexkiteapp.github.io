@@ -9,7 +9,7 @@ tags: [feedback, bahasa-inggris-bisnis, kepemimpinan, speaking]
 keyword: "cara memberikan feedback bahasa inggris"
 cover: path
 coverAlt: "Alur belajar cara memberikan feedback bahasa Inggris profesional di Lexkite"
-publishAt: 2026-12-12T12:23:00+07:00
+publishAt: 2026-12-28T19:53:00+07:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

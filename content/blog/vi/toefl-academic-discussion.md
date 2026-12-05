@@ -42,7 +42,7 @@ quiz: [
     explain: "Câu mở đầu tốt nêu quan điểm và lý do ngay. Câu mở chung chung tốn thời gian và không thêm ý."
   }
 ]
-publishAt: 2027-01-09T07:22:00+07:00
+publishAt: 2027-03-20T20:08:00+07:00
 ---
 **TOEFL Academic Discussion** (tên đầy đủ: *Write for an Academic Discussion*) là phần viết ngắn nhưng đòi hỏi tư duy nhanh: trong 10 phút, bạn đọc câu hỏi của giảng viên trên một diễn đàn lớp học, đọc ý kiến của hai sinh viên, rồi viết đóng góp của riêng mình. Không cần mở bài dài, không cần kết luận kiểu bài luận. Cần một quan điểm rõ, một lý do thuyết phục và một ví dụ cụ thể. Bài này hướng dẫn khung viết, cách phản hồi bạn học, lỗi người Việt hay mắc và một bài mẫu tự viết.
 

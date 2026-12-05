@@ -9,7 +9,7 @@ tags: [vocabulary, speaking, phrases, daily-life, b1]
 keyword: "अंग्रेज़ी में जवाब कैसे दें"
 cover: speaking
 coverAlt: "Lexkite का Speaking कक्ष: Part 1, 2 और 3 के विषय, नमूना सवाल और उपयोगी शब्दावली"
-publishAt: 2026-12-25T09:04:00+05:30
+publishAt: 2027-02-05T21:51:00+05:30
 factChecked: 2026-11-11
 author: Lexkite
 qualityScore: 90

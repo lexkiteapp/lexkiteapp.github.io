@@ -9,7 +9,7 @@ tags: [raingan-thurakit, phasa-angkrit-thurakit, khian-raingan, thamma-ngan]
 keyword: "วิธีเขียนรายงานภาษาอังกฤษ"
 cover: path
 coverAlt: "คู่มือวิธีเขียนรายงานภาษาอังกฤษธุรกิจและโครงสร้างรายงานมาตรฐานสากล"
-publishAt: 2026-12-23T09:55:00+07:00
+publishAt: 2027-01-30T12:20:00+07:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

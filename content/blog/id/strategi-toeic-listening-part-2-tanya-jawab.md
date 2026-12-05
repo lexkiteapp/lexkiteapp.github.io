@@ -12,7 +12,7 @@ coverAlt: "Antarmuka latihan ujian TOEIC di Lexkite dengan simulasi lengkap dan 
 qualityScore: 90
 factChecked: 2026-11-05
 author: Lexkite
-publishAt: 2027-01-07T08:14:00+07:00
+publishAt: 2027-03-16T19:19:00+07:00
 status: ready
 quiz: [
   {

@@ -9,7 +9,7 @@ tags: [pronunciacion, speaking, fonetica, acento]
 keyword: "cómo mejorar la pronunciación en inglés"
 cover: pron
 coverAlt: "Biblioteca de pronunciación de Lexkite con grupos de vocales simples, diptongos y consonantes, palabras de ejemplo y práctica de cada sonido"
-publishAt: 2027-01-02T19:01:00-06:00
+publishAt: 2027-03-01T19:28:00-06:00
 factChecked: 2026-11-05
 author: Lexkite
 status: ready

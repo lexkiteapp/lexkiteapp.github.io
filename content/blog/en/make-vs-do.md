@@ -42,7 +42,7 @@ quiz: [
     explain: "Decisions are made (a result you create), while homework is something you do (a task)."
   }
 ]
-publishAt: 2026-12-12T19:57:00+05:30
+publishAt: 2026-12-19T07:21:00+05:30
 ---
 **Make vs do** is one of the first vocabulary problems every learner meets, and one of the last to disappear. Both verbs can translate as the same word in many languages (*hacer* in Spanish, *fazer* in Portuguese, *faire* in French), and in Hindi many make-expressions use *karna*, the verb for *do*, so learners guess. The short rule: **make** is for **creating or producing** something, and **do** is for **performing an activity or task**. The longer truth is that many combinations are fixed collocations you simply have to learn. This guide gives you both: the logic and the lists.
 

@@ -1,8 +1,8 @@
 // 4 máy gác CI (23/11, docs/CI-RUNNERS.md › Máy gác main đỏ): tự revert check rẻ · kiểm lại trên main mới · không đốt runner khi main đỏ · chống dispatch trùng. Thoát 1 nếu sai.
 import assert from 'node:assert/strict'; import fs from 'node:fs'; import path from 'node:path';
 import { CHEAP, firstBad, statusOf, recheckVerdict, TOLERANCE, CONTEXT } from '../ci/cheap.mjs';
-import { chain, MAX_BACK } from '../ci/cheap-revert.mjs';
-import { revertNames, duplicate, revertable } from '../ci/revert-pr.mjs';
+import { chain, MAX_BACK, fixForwardOnly } from '../ci/cheap-revert.mjs';
+import { revertNames, duplicate, revertable, openRevertPr } from '../ci/revert-pr.mjs';
 import { mainRed, pickRetry } from '../ci/main-red-retry.mjs';
 import { dupActive, dispatchOnce, fillerAllowed, yieldsToPr, queueAlert, FILLER_MAX_BUSY } from '../ci/dispatch-once.mjs';
 import { redSince, stale, issueTitle, hasIssue, redCount, firstRedRun, reportable, autoRuns } from '../ci/main-red-age.mjs';
@@ -20,6 +20,24 @@ for (let len = 2; len <= 11; len++) for (let bad = 1; bad < len; bad++) {   // w
 ok(chain(['c', 'b', 'a']).join() === 'a,b,c' && MAX_BACK === 10, 'chuỗi cũ→mới, ≤ 10 commit');
 ok(revertNames('0123456789abcdef', 'Tiêu đề dài\nthân', 'main đỏ check rẻ').branch === 'revert/01234567' && /^Revert Tiêu đề dài \(main đỏ check rẻ\)$/.test(revertNames('0123456789abcdef', 'Tiêu đề dài\nthân', 'main đỏ check rẻ').title), 'tên nhánh/tiêu đề revert');
 ok(duplicate([{ head: { ref: 'revert/01234567' } }], 'revert/01234567') && !duplicate([], 'revert/x') && !duplicate(null, 'x'), 'không mở PR revert lặp');
+ok(fixForwardOnly(['docs-budget']) && !fixForwardOnly(['docs-budget', 'size-budget']) && !fixForwardOnly([]), 'docs-budget một mình → sửa tiếp, không revert');
+{ // chạy lại idempotent (3cce8122, 05/12): nhánh đã đẩy / PR đã có / Actions không được mở PR
+  const run = async ({ prs = [], remote = '', create = 201, issues = [] }) => { const calls = [], gits = [];
+    const api = async (p, init = {}) => { calls.push((init.method || 'GET') + ' ' + p.split('?')[0]);
+      if (p.startsWith('/pulls?')) return { status: 200, json: prs };
+      if (p === '/pulls') return { status: create, json: { number: 7, html_url: 'u7' } };
+      if (p.startsWith('/issues?')) return { status: 200, json: issues };
+      return { status: 201, json: { html_url: 'i1' } }; };
+    const r = await openRevertPr(api, { sha: 'abcdef0123', subject: 'x', suffix: 's', body: 'b' }, () => {}, (...a) => { gits.push(a[0]); return a[0] === 'ls-remote' ? remote : ''; });
+    return { r, calls, gits }; };
+  const fresh = await run({}), again = await run({ remote: 'sha\trefs/heads/revert/abcdef01' });
+  ok(fresh.gits.includes('push') && fresh.r.number === 7, 'lần đầu: đẩy nhánh + mở PR');
+  ok(!again.gits.includes('push') && again.r.number === 7, 'nhánh đã có: không đẩy lại, mở PR còn thiếu');
+  const had = await run({ prs: [{ number: 3, state: 'closed', html_url: 'u3', head: { ref: 'revert/abcdef01' } }] });
+  ok(had.r.existed && !had.gits.length && !had.calls.includes('POST /pulls'), 'PR đã có (kể cả đã đóng): không mở lại');
+  const no = await run({ create: 403 }), no2 = await run({ create: 403, remote: 'x', issues: [{ title: 'revert chờ mở PR tay: revert/abcdef01', html_url: 'i0' }] });
+  ok(no.r.pending && no.r.created && no2.r.pending && !no2.r.created && !no2.calls.includes('POST /issues'), '403 mở PR: 1 issue giữ link, không lặp');
+}
 ok(!revertable('Revert "x"') && revertable('Thêm gói nghĩa'), 'không revert commit Revert (vòng lặp)');
 { const w = fs.readFileSync('.github/workflows/main-red-revert.yml', 'utf8');
   ok(/branches: \[main\]/.test(w) && /BOT_DEPLOY_KEY/.test(w) && /cheap-revert\.mjs/.test(w) && /pull-requests: write/.test(w), 'workflow main-red-revert: push main + khoá deploy + quyền PR'); }

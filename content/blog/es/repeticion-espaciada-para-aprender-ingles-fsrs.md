@@ -9,7 +9,7 @@ tags: [spaced-repetition, fsrs, vocabulario, metodo]
 keyword: "repetición espaciada para aprender inglés"
 cover: method
 coverAlt: "Método Lexkite: rutina diaria de unos 30 minutos, curva del olvido y equilibrio de las cuatro destrezas"
-publishAt: 2027-01-06T08:14:00-06:00
+publishAt: 2027-03-13T07:25:00-06:00
 factChecked: 2026-11-05
 author: Lexkite
 status: ready

@@ -13,7 +13,7 @@ coverArt: {mood: happy, icon: mic}
 factChecked: 2026-11-16
 qualityScore: 92
 author: Lexkite
-publishAt: 2027-01-12T09:32:00+01:00
+publishAt: 2027-03-31T07:47:00+02:00
 status: ready
 shots: [
   {id: s1, route: '#/speaking', crop: main}

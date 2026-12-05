@@ -9,7 +9,7 @@ tags: [speaking, part-3, ielts]
 keyword: "ielts speaking part 3"
 cover: speaking
 coverAlt: "غرفة تدريب المحادثة في Lexkite مع أسئلة نقاشية معمقة للجزء الثالث ونماذج إجابات عالية الدرجات"
-publishAt: 2026-12-12T09:40:00+03:00
+publishAt: 2026-12-28T19:53:00+03:00
 factChecked: 2026-11-03
 author: Lexkite
 status: ready

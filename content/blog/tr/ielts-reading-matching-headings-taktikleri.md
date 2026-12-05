@@ -9,7 +9,7 @@ tags: [ielts, ielts-reading, matching-headings, exam-tips]
 keyword: "ielts reading matching headings taktikleri"
 cover: mock
 coverAlt: "Lexkite deneme sınavı ekranında Listening, Reading, Writing ve Speaking seçimi, deneme seçimi ve sınav yapısı"
-publishAt: 2026-12-22T20:02:00+03:00
+publishAt: 2027-01-27T08:09:00+03:00
 factChecked: 2026-11-11
 author: Lexkite
 qualityScore: 91
