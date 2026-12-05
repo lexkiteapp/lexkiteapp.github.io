@@ -9,7 +9,7 @@ tags: [negociation, business-english, commerce, speaking]
 keyword: "négociation en anglais phrases"
 cover: path
 coverAlt: "Parcours d'apprentissage de l'anglais des affaires et de la négociation commerciale sur Lexkite"
-publishAt: 2026-12-08T21:52:00+01:00
+publishAt: 2026-12-16T19:20:00+01:00
 factChecked: 2026-11-01
 author: Lexkite
 status: ready

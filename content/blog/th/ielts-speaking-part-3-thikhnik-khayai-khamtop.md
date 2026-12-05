@@ -9,7 +9,7 @@ tags: [speaking, part-3, ielts]
 keyword: "ielts speaking part 3"
 cover: speaking
 coverAlt: "ห้องฝึกสนทนา IELTS Speaking บนแอป Lexkite พร้อมคำถามวิเคราะห์เชิงลึก Part 3 และตัวอย่างคำตอบระดับสูง"
-publishAt: 2026-12-11T09:11:00+07:00
+publishAt: 2026-12-25T07:21:00+07:00
 factChecked: 2026-11-03
 author: Lexkite
 status: ready

@@ -10,7 +10,7 @@ keyword: "duolingo english test vs ielts"
 cover: goal
 coverAlt: "Lexkite goal and study plan screen with exam choice, target score, test date, weekly hours and weekly targets"
 coverArt: {mood: think, icon: target}
-publishAt: 2027-03-14T12:59:00+05:30
+publishAt: 2027-06-21T19:29:00+05:30
 factChecked: 2026-12-03
 qualityScore: 92
 author: Lexkite

@@ -9,7 +9,7 @@ tags: [small-talk, networking, kou-yu, shang-wu-ying-yu]
 keyword: "商务英语 寒暄"
 cover: path
 coverAlt: "跨国职场商务英语寒暄与茶水间破冰闲聊沟通图解"
-publishAt: 2026-12-14T07:13:00+08:00
+publishAt: 2027-01-01T09:25:00+08:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

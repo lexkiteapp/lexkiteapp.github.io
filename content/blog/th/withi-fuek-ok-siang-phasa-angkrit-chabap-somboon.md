@@ -9,7 +9,7 @@ tags: [pronunciation, phonetics, ipa, speaking, b1]
 keyword: "แผนฝึกออกเสียงภาษาอังกฤษ 4 สัปดาห์"
 cover: goal
 coverAlt: "หน้าเป้าหมายและแผนการเรียนใน Lexkite เลือกการสอบ คะแนนเป้าหมาย วันสอบ ชั่วโมงต่อสัปดาห์ และเป้าหมายรายสัปดาห์"
-publishAt: 2026-12-28T21:47:00+07:00
+publishAt: 2027-02-14T08:34:00+07:00
 factChecked: 2026-11-11
 author: Lexkite
 qualityScore: 91

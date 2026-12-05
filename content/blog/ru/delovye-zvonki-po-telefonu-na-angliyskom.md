@@ -9,7 +9,7 @@ tags: [telephoning, delovoy-angliyskiy, zvonki, speaking]
 keyword: "деловые звонки на английском"
 cover: path
 coverAlt: "Пошаговый план обучения деловым звонкам на английском языке на платформе Lexkite"
-publishAt: 2026-12-09T07:14:00+03:00
+publishAt: 2026-12-19T09:37:00+03:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

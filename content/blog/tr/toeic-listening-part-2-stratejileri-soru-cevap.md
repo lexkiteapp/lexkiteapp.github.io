@@ -12,7 +12,7 @@ coverAlt: "Lexkite TOEIC deneme sınavları ve soru bazlı pratik arayüzü"
 qualityScore: 90
 factChecked: 2026-11-05
 author: Lexkite
-publishAt: 2027-01-01T07:36:00+03:00
+publishAt: 2027-02-26T08:15:00+03:00
 status: ready
 quiz: [
   {

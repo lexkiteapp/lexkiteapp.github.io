@@ -9,7 +9,7 @@ tags: [salary-negotiation, business-english, workplace-communication, speaking]
 keyword: "薪资谈判英语技巧"
 cover: path
 coverAlt: "芯片设计资深工程师与跨国集团人力资源总监在薪资谈判英语技巧交流中深入探讨薪酬方案"
-publishAt: 2026-12-19T09:42:00+08:00
+publishAt: 2027-01-16T12:50:00+08:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

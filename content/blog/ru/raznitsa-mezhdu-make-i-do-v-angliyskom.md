@@ -9,7 +9,7 @@ tags: [collocations, make-do, vocabulary, english-verbs]
 keyword: "разница между make и do"
 cover: practice-learn
 coverAlt: "Умное обучение в Lexkite: карточка с выражением, значением, примером и подсказкой для запоминания"
-publishAt: 2026-12-26T08:39:00+03:00
+publishAt: 2027-02-08T21:02:00+03:00
 factChecked: 2026-11-11
 author: Lexkite
 qualityScore: 90

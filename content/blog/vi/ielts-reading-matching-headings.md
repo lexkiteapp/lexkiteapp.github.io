@@ -42,7 +42,7 @@ quiz: [
     explain: "Làm đoạn dễ trước sẽ loại bớt tiêu đề; lúc quay lại, danh sách ngắn hơn nên dễ chọn hơn. Không bao giờ bỏ trống vì sai không bị trừ điểm."
   }
 ]
-publishAt: 2027-01-05T19:12:00+07:00
+publishAt: 2027-03-08T07:09:00+07:00
 ---
 **Matching headings IELTS** là dạng bài nhiều bạn sợ nhất trong Reading: danh sách 8–10 tiêu đề, 6–7 đoạn văn, tiêu đề nào cũng "na ná" đúng. Thực ra dạng này kiểm tra một kỹ năng duy nhất: **nhận ra ý chính của cả đoạn**, chứ không phải tìm một từ khóa. Khi bạn đổi cách đọc từ "săn chữ" sang "tóm ý", tỷ lệ đúng tăng rất rõ. Dưới đây là quy trình 5 bước, các kiểu bẫy, lỗi riêng của người Việt và bài tập tự kiểm tra.
 

@@ -118,3 +118,12 @@ Vòng "main đổi tệp cổng → mọi PR mở phải gộp lại" vẫn đ�
 
 - **Làn nhanh trước làn nặng – bổ sung 24/11 (hàng chờ 236 lượt, 13 chạy; 24 giờ: 582 lượt huỷ ≈ 1.800 phút-runner chạy rồi bị huỷ, npm test 439, QA bot 267, Native iOS 209):** (1) `npm test`: 8 shard `needs: fast` – lint/chính sách đỏ (~2 phút) thì 8 job shard skipped thay vì đốt 8 runner; job tổng vẫn đỏ. (2) `native-ios.yml` (5 job macOS) và `native-android.yml` mang `# ci-policy: npm-gate`: job `gate` chờ check-run `npm test` cùng sha (≤ 25 phút, 30 s/lần); đỏ → job nặng skipped, xanh → chạy; push main/dispatch chạy ngay. Luật 19 trong `scripts/test/ci-policy.mjs` (job macOS trên PR phải có npm-gate/heavy-gate). (3) Phần huỷ còn lại là concurrency nhường lượt (lượt chờ thay lượt chờ, 0 phút máy: gate-impact 187/216 lượt, required-gate dispatch theo PR, Prod release/size-guard/Pages deploy push main) – bộ canh required-gate đã coi `cancelled` của sha cũ không phải lỗi và tự chạy lại lượt huỷ của sha hiện tại ≤ 4 lần; gate-impact là tư vấn (neutral).
 - **Baseline-gate (30/11):** PR sửa baseline ratchet phải chạy cổng của nó dù không nhãn (#2427 hạ baseline tay khi cổng skipped). Bảng duy nhất `scripts/ci/baseline-gate.mjs` (`BASELINES`): frame-consistency, qa-bot (+nav-sweep.known), web-sweep, teacher-native. Job `gate` 4 workflow đó chạy mọi PR (marker `# ci-policy: baseline-gate`); step `b` hỏi bảng: không đổi baseline + không nhãn → việc nặng skipped; đổi baseline hoặc API lỗi → mở cổng. Ngoài bảng: admin-tabs (trong npm test), chrome-fit (fast-lane). Test: luật 18 + khối baseline-gate trong `ci-policy.mjs`.
+
+## Hạn mức GITHUB_TOKEN (05/12)
+
+Mọi workflow dùng chung 5.000 lệnh/giờ. Đo 09:10–11:30 VN (403 "rate limit exceeded for installation", PR xanh kẹt pending): bộ canh `required-gate` 7.700–7.850 lượt gọi/~6 giờ và chạy **hai chuỗi a/b song song**; `main-red-retry` ~157 lệnh/lượt (~1.200/giờ); `ci-autopilot` ~80 lệnh/lượt (~480/giờ).
+
+- Bộ canh cũ nhường khi bộ canh mới hơn đã chạy ≥ 2 phút (lượt mới còn queued → canh tiếp).
+- `main-red-retry` liệt kê lượt đỏ cả repo một lần; chỉ đọc job của lượt có thể chạy lại.
+- Còn < 1.500 lệnh: `main-red-retry`, `ci-autopilot` bỏ lượt (`yieldToGate`, `scripts/lib/retry5xx.mjs`), nhường cổng.
+- `required-gate` hết hạn mức thì chờ tới reset rồi gọi lại (`GH_RL_BUDGET_MS`), không bỏ cuộc sau 100 s.

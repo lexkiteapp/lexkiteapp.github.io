@@ -9,7 +9,7 @@ tags: [business-report, business-yeongeo, jakseongbeop, hoesa]
 keyword: "비즈니스 영어 보고서 작성법"
 cover: path
 coverAlt: "비즈니스 영어 보고서 작성법과 영문 보고서 표준 구성 가이드 인포그래픽"
-publishAt: 2026-12-17T20:07:00+09:00
+publishAt: 2027-01-10T19:04:00+09:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

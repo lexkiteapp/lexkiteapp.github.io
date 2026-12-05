@@ -9,7 +9,7 @@ tags: [telephoning, business-eigo, denwa, speaking]
 keyword: "ビジネス英語 電話対応"
 cover: path
 coverAlt: "Lexkiteで学ぶビジネス英語の電話対応マスター学習ロードマップ"
-publishAt: 2026-12-22T20:52:00+09:00
+publishAt: 2027-01-27T08:09:00+09:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

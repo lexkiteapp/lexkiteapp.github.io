@@ -12,7 +12,7 @@ coverAlt: "Perpustakaan pelafalan IPA di Lexkite dengan vokal tunggal, diftong, 
 qualityScore: 91
 factChecked: 2026-11-05
 author: Lexkite
-publishAt: 2027-01-03T19:01:00+07:00
+publishAt: 2027-03-04T20:25:00+07:00
 status: ready
 quiz: [
   {

@@ -9,7 +9,7 @@ tags: [time-management, business-english, productivity, speaking]
 keyword: "iş hayatında ingilizce zaman yönetimi"
 cover: path
 coverAlt: "Lexkite Havacılık operasyon ve uçuş planlama mühendisleri iş hayatında İngilizce zaman yönetimi tartışıyor"
-publishAt: 2026-12-18T20:02:00+03:00
+publishAt: 2027-01-15T12:50:00+03:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

@@ -9,7 +9,7 @@ tags: [salary-negotiation, business-english, workplace-communication, speaking]
 keyword: "переговоры о зарплате на английском"
 cover: path
 coverAlt: "Архитектор промышленной безопасности и директор по подбору персонала обсуждают условия оффера"
-publishAt: 2026-12-17T12:45:00+03:00
+publishAt: 2027-01-12T09:41:00+03:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

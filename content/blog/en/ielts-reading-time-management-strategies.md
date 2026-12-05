@@ -9,7 +9,7 @@ tags: [ielts-reading, time-management, reading-skills, test-prep]
 keyword: "ielts reading time management"
 cover: reading
 coverAlt: "The Lexkite reading library with IELTS-style passages from A2 to C1"
-publishAt: 2027-01-26T19:51:00+05:30
+publishAt: 2027-03-19T12:58:00+05:30
 factChecked: 2026-11-05
 author: Lexkite
 status: ready

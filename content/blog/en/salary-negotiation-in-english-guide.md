@@ -9,7 +9,7 @@ tags: [salary-negotiation, business-english, workplace-communication, speaking]
 keyword: "salary negotiation in english"
 cover: path
 coverAlt: "Lexkite corporate talent partner and software engineering candidate discussing salary negotiation in English"
-publishAt: 2027-01-11T12:37:00+05:30
+publishAt: 2027-02-17T09:14:00+05:30
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

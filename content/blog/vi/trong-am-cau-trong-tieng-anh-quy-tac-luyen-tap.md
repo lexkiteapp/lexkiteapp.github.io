@@ -9,7 +9,7 @@ tags: [sentence-stress, intonation, pronunciation, speaking]
 keyword: "trọng âm câu trong tiếng anh"
 cover: path
 coverAlt: "Người học tiếng Anh đang luyện tập nhịp điệu và trọng âm câu trước biểu đồ sóng âm thanh"
-publishAt: 2027-02-01T19:58:00+07:00
+publishAt: 2027-05-28T07:37:00+07:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

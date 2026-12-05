@@ -9,7 +9,7 @@ tags: [business-report, business-english, schreiben, beruf]
 keyword: "business report auf englisch schreiben"
 cover: path
 coverAlt: "Leitfaden für Business Report auf Englisch schreiben und Berichtsstruktur im Beruf"
-publishAt: 2026-12-12T19:20:00+01:00
+publishAt: 2026-12-28T19:53:00+01:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

@@ -9,7 +9,7 @@ tags: [business-proposal, business-english, technical-writing, executive-summary
 keyword: "英語での提案書の書き方"
 cover: path
 coverAlt: "半導体製造クリーンルームでエンジニアがAI外観検査システムの提案書を検討している様子"
-publishAt: 2026-12-30T07:00:00+09:00
+publishAt: 2027-02-20T07:05:00+09:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

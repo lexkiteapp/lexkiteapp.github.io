@@ -42,7 +42,7 @@ quiz: [
     explain: "Phương tiện công cộng lớn có thể đứng, đi lại bên trong (bus, train, plane, ship) dùng on. Xe con, taxi dùng in."
   }
 ]
-publishAt: 2027-01-08T19:45:00+07:00
+publishAt: 2027-03-17T19:19:00+07:00
 ---
 Ba **giới từ in on at** xuất hiện trong gần như mọi câu tiếng Anh nói về thời gian và nơi chốn, và cũng là ba từ người Việt dùng sai nhiều nhất trong bài thi TOEIC Part 5 lẫn khi giao tiếp. Quy tắc cốt lõi chỉ có một: **in cho khoảng lớn, on cho bề mặt hoặc ngày, at cho điểm**. Phần khó nằm ở các trường hợp đặc biệt và ở thói quen dịch từ "trong, trên, ở" của tiếng Việt. Bài này giải thích cả hai, kèm bài tập tự kiểm tra.
 

@@ -13,7 +13,7 @@ coverArt: {mood: think, icon: bulb}
 diagrams: [
   {id: d1, type: compare, title: "Tra rồi bỏ và tra rồi giữ câu", cols: ["Tra rồi bỏ", "Tra rồi giữ câu"], rows: [["Nhớ nghĩa vài phút", "Nhớ cả tình huống gặp từ"], ["Không biết từ đi với từ nào", "Thấy luôn cụm từ đi kèm"], ["Lần sau gặp lại vẫn phải tra", "Lần sau gặp lại nhận ra ngay"]]}
 ]
-publishAt: 2027-01-02T08:27:00+07:00
+publishAt: 2027-02-27T08:15:00+07:00
 factChecked: 2026-10-24
 author: Lexkite
 status: ready

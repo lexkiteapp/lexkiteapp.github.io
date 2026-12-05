@@ -9,7 +9,7 @@ tags: [sentence-stress, intonation, pronunciation, speaking]
 keyword: "英語の文ストレス"
 cover: path
 coverAlt: "音響波形を見ながら英語の文ストレスと抑揚のリズムをトレーニングする学習者"
-publishAt: 2027-01-01T21:01:00+09:00
+publishAt: 2027-02-26T08:15:00+09:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

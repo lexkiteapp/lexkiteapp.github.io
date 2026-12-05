@@ -9,7 +9,7 @@ tags: [conflict-resolution, business-english, workplace-communication, speaking]
 keyword: "직장인 영어 갈등해결 표현"
 cover: path
 coverAlt: "Lexkite 의료 인공지능 연구진이 논의하는 직장인 영어 갈등해결 표현과 토마스킬만 TKI 조율 회의"
-publishAt: 2026-12-14T12:52:00+09:00
+publishAt: 2027-01-01T09:25:00+09:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

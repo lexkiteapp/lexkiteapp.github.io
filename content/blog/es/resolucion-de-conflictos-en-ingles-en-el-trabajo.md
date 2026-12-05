@@ -9,7 +9,7 @@ tags: [conflict-resolution, business-english, workplace-communication, speaking]
 keyword: "resolución de conflictos en inglés en el trabajo"
 cover: path
 coverAlt: "Lexkite Guía profesional de resolución de conflictos en inglés en el trabajo y negociación colaborativa"
-publishAt: 2026-12-23T20:48:00-06:00
+publishAt: 2027-01-30T12:20:00-06:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

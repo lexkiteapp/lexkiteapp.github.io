@@ -9,7 +9,7 @@ tags: [salary-negotiation, business-english, workplace-communication, speaking]
 keyword: "영어 연봉 협상 기술"
 cover: path
 coverAlt: "의료 AI 시니어 머신러닝 엔지니어와 인사 책임자가 영어 연봉 협상 기술을 활용해 처우 조건을 조율하는 모습"
-publishAt: 2026-12-22T20:13:00+09:00
+publishAt: 2027-01-25T09:00:00+09:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

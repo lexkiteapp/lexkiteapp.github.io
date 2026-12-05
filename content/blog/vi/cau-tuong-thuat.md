@@ -9,7 +9,7 @@ tags: [ngu-phap, grammar-gaps-vi-plus, reported-speech, thpt]
 keyword: "câu tường thuật"
 cover: grammar
 coverAlt: "Lộ trình ngữ pháp IELTS trong Lexkite: các chương, 12 thì, cấp A1–B2 và bài luyện tổng hợp"
-publishAt: 2027-01-17T07:09:00+07:00
+publishAt: 2027-04-13T09:51:00+07:00
 factChecked: 2026-10-26
 qualityScore: 90
 author: Lexkite

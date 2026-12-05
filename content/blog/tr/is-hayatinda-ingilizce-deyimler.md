@@ -9,7 +9,7 @@ tags: [deyimler, business-english, is-hayati, kelime]
 keyword: "iş hayatında ingilizce deyimler"
 cover: path
 coverAlt: "İş hayatında İngilizce deyimler ve kurumsal iletişim kalıpları rehberi"
-publishAt: 2026-12-17T20:13:00+03:00
+publishAt: 2027-01-12T09:41:00+03:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

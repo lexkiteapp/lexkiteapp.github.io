@@ -9,7 +9,7 @@ tags: [small-talk, networking, hoehwa, malhagi]
 keyword: "직장 영어 스몰토크"
 cover: path
 coverAlt: "직장 영어 스몰토크와 비즈니스 잡담 커뮤니케이션 가이드 인포그래픽"
-publishAt: 2026-12-21T21:52:00+09:00
+publishAt: 2027-01-22T07:33:00+09:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

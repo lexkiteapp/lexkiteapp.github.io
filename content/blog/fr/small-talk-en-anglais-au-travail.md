@@ -9,7 +9,7 @@ tags: [small-talk, networking, conversation, parler]
 keyword: "small talk en anglais"
 cover: path
 coverAlt: "Guide illustré du small talk en anglais et de la conversation informelle en entreprise"
-publishAt: 2026-12-21T12:01:00+01:00
+publishAt: 2027-01-24T09:00:00+01:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

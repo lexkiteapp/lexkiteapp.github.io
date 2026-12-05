@@ -42,7 +42,7 @@ quiz: [
     explain: "The CEFR describes each skill separately. Many learners have a 'profile' rather than one level, for example stronger reading than speaking."
   }
 ]
-publishAt: 2026-12-09T19:13:00+05:30
+publishAt: 2026-12-13T19:20:00+05:30
 ---
 **CEFR levels** are the six-step scale used across the world to describe how well someone uses a foreign language: **A1 and A2** (basic user), **B1 and B2** (independent user), **C1 and C2** (proficient user). The scale comes from the *Common European Framework of Reference for Languages*, published by the Council of Europe in 2001 and updated with a Companion Volume in 2020. Schools, employers, visa systems and exam boards use it because it describes what you can **do** with the language, not just how many grammar rules you know.
 

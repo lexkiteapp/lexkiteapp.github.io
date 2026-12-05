@@ -9,7 +9,7 @@ tags: [negosiasi, business-english, karier, speaking]
 keyword: "negosiasi bahasa inggris"
 cover: path
 coverAlt: "Panduan belajar negosiasi bisnis bahasa Inggris dan komunikasi profesional di Lexkite"
-publishAt: 2026-12-11T20:40:00+07:00
+publishAt: 2026-12-25T07:21:00+07:00
 factChecked: 2026-11-01
 author: Lexkite
 status: ready

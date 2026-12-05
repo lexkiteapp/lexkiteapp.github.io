@@ -9,7 +9,7 @@ tags: [dam-phan, negotiation, tieng-anh-cong-so, speaking]
 keyword: "tiếng anh đàm phán"
 cover: path
 coverAlt: "Lộ trình học tiếng Anh thương mại và kỹ năng đàm phán hợp đồng chuyên nghiệp trên Lexkite"
-publishAt: 2027-01-19T19:10:00+07:00
+publishAt: 2027-04-19T20:08:00+07:00
 factChecked: 2026-11-01
 author: Lexkite
 status: ready

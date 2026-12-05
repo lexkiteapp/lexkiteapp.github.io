@@ -1,26 +1,26 @@
 {
- "at": "2026-12-05T04:29:16.025Z",
+ "at": "2026-12-05T05:44:00.772Z",
  "workflows": {
   "npm-test": {
    "conclusion": "success",
-   "at": "2026-12-05T04:27:32Z",
-   "id": 47478254597
+   "at": "2026-12-05T05:43:14Z",
+   "id": 47484541888
   },
   "visual-qa": {
    "conclusion": "success",
-   "at": "2026-12-05T02:52:23Z",
-   "id": 47465414088
+   "at": "2026-12-05T05:12:04Z",
+   "id": 47481762167
   },
   "new-ui-qa": null,
   "mobile-qa": {
-   "conclusion": "failure",
-   "at": "2026-12-05T03:08:39Z",
-   "id": 47465414154
+   "conclusion": "success",
+   "at": "2026-12-05T05:26:59Z",
+   "id": 47481762153
   },
   "journey-e2e": {
    "conclusion": "success",
-   "at": "2026-12-05T03:11:30Z",
-   "id": 47465414124
+   "at": "2026-12-05T05:36:23Z",
+   "id": 47481762249
   },
   "stitch-quality-qc": {
    "conclusion": "success",
@@ -37,17 +37,13 @@
    "at": "2026-12-04T00:10:03Z",
    "id": 47221687543
   },
-  "qa-bot": {
-   "conclusion": "success",
-   "at": "2026-12-05T03:18:26Z",
-   "id": 47469428392
-  }
+  "qa-bot": null
  },
  "mobile": {
-  "maxLcp": 2413,
-  "maxCls": 0.0025,
-  "maxInp": 176,
-  "maxTbt": 50,
-  "at": "2026-12-05T03:02:57.001Z"
+  "maxLcp": 2417,
+  "maxCls": 0.0022,
+  "maxInp": 96,
+  "maxTbt": 0,
+  "at": "2026-12-05T05:21:11.400Z"
  }
 }

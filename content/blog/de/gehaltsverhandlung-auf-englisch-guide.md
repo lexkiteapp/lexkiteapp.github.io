@@ -9,7 +9,7 @@ tags: [salary-negotiation, business-english, workplace-communication, speaking]
 keyword: "gehaltsverhandlung auf englisch"
 cover: path
 coverAlt: "Automotive Software Ingenieur und Personalchefin während einer Gehaltsverhandlung auf Englisch"
-publishAt: 2026-12-16T20:38:00+01:00
+publishAt: 2027-01-09T19:04:00+01:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

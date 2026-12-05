@@ -14,7 +14,7 @@ factChecked: 2026-11-03
 author: Lexkite
 status: ready
 coverArt: {mood: cheer, icon: pen}
-publishAt: 2026-12-11T20:24:00-06:00
+publishAt: 2026-12-25T07:21:00-06:00
 quiz: [
   {
     q: "¿Qué significa con exactitud la abreviatura EOD en los plazos de entrega laborales?",

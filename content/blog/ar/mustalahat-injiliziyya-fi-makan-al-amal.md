@@ -9,7 +9,7 @@ tags: [mustalahat, business-english, makan-al-amal, mufradat]
 keyword: "مصطلحات إنجليزية في مكان العمل"
 cover: path
 coverAlt: "دليل مصطلحات إنجليزية في مكان العمل والتواصل المؤسسي للشركات"
-publishAt: 2026-12-17T09:05:00+03:00
+publishAt: 2027-01-12T09:41:00+03:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

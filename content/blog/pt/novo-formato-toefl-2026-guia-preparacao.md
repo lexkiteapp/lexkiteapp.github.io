@@ -9,7 +9,7 @@ tags: [toefl, toefl-ibt, exam-prep, academic, b2]
 keyword: "novo toefl 2026 tarefa por tarefa"
 cover: toefl
 coverAlt: "Módulo TOEFL iBT do Lexkite com o formato novo de 21/01/2026, tempo de cerca de 1,5 hora, escala de 1 a 6, tabela de estrutura e tarefas Complete the Words, Read in Daily Life e Read an Academic Passage"
-publishAt: 2027-01-05T19:01:00-03:00
+publishAt: 2027-03-10T12:21:00-03:00
 factChecked: 2026-11-11
 author: Lexkite
 qualityScore: 90

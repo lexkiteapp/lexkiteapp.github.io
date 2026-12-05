@@ -9,7 +9,7 @@ tags: [networking, business-english, workplace-communication, speaking]
 keyword: "अंतर्राष्ट्रीय सम्मेलनों में अंग्रेजी नेटवर्किंग"
 cover: path
 coverAlt: "Lexkite 5G टेलीकॉम और नेटवर्क इंजीनियर अंतर्राष्ट्रीय सम्मेलनों में अंग्रेजी नेटवर्किंग का अभ्यास करते हुए"
-publishAt: 2026-12-14T20:20:00+05:30
+publishAt: 2027-01-03T07:18:00+05:30
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

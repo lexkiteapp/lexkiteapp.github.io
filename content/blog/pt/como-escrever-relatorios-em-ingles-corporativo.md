@@ -9,7 +9,7 @@ tags: [relatorios, business-english, escrita, corporativo]
 keyword: "como escrever relatórios em inglês"
 cover: path
 coverAlt: "Guia completo sobre como escrever relatórios em inglês corporativo e estruturas formais"
-publishAt: 2026-12-23T19:05:00-03:00
+publishAt: 2027-01-30T12:20:00-03:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

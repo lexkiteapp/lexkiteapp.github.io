@@ -9,7 +9,7 @@ tags: [toeic, part-7, reading, time-management]
 keyword: "toeic part 7"
 cover: toeic
 coverAlt: "صفحة TOEIC في Lexkite: اختبارات تجريبية وتدريب حسب الجزء ومفردات TSL"
-publishAt: 2027-01-01T08:45:00+03:00
+publishAt: 2027-02-26T08:15:00+03:00
 factChecked: 2026-11-05
 author: Lexkite
 status: ready

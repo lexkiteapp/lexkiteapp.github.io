@@ -9,7 +9,7 @@ tags: [speaking, part-3, ielts]
 keyword: "ielts speaking part 3 strategies"
 cover: speaking
 coverAlt: "Lexkite Speaking practice room featuring IELTS Part 3 in-depth discussion questions and band 8 model responses"
-publishAt: 2027-01-09T12:32:00+05:30
+publishAt: 2027-02-13T20:08:00+05:30
 factChecked: 2026-11-03
 author: Lexkite
 status: ready

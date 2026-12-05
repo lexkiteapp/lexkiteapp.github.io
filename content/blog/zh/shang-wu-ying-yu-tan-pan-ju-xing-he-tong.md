@@ -9,7 +9,7 @@ tags: [tan-pan, shang-wu-ying-yu, speaking, he-tong]
 keyword: "商务英语 谈判 句型"
 cover: path
 coverAlt: "跨国商业谈判与合同磋商全流程英语技能图谱"
-publishAt: 2026-12-09T21:26:00+08:00
+publishAt: 2026-12-17T19:20:00+08:00
 factChecked: 2026-11-01
 author: Lexkite
 status: ready

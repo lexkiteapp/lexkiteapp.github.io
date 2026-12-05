@@ -9,7 +9,7 @@ tags: [star-method, interview-skills, business-english, speaking]
 keyword: "star method in english interviews"
 cover: path
 coverAlt: "Job candidate confidently answering behavioral interview questions using the STAR method before a corporate panel"
-publishAt: 2027-01-13T07:45:00+05:30
+publishAt: 2027-02-21T07:47:00+05:30
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

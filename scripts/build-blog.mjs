@@ -386,6 +386,7 @@ CURP = null;
 // Danh sách: /blog/, chuyên mục, thẻ (phân trang)
 const langs = [...new Set(all.filter(p => p.status !== 'draft').map(p => p.lang))]; // ngôn ngữ đã có bài (kể cả chờ lịch) → có /<lang>/blog/ + RSS ngay (noindex khi chưa có bài)
 if (!langs.includes(DEF)) langs.unshift(DEF);
+const VERBS = JSON.parse(fs.readFileSync('content/verbs/seo.json', 'utf8'));
 const liveLangs = [];
 for (const lang of langs) {
   const t = T(lang), b = base(lang), sg = SEG(lang), list = posts.filter(p => p.lang === lang);
@@ -406,8 +407,11 @@ for (const lang of langs) {
 <nav class="cats" aria-label="${t.cat}"><a href="${b}"${g.kind === 'all' ? ' aria-current="page"' : ''}>${t.all}</a>${Object.keys(CATEGORIES).filter(k => list.some(p => p.category === k)).map(k => [k, catName(k, lang)]).map(([k, v]) => `<a href="${b}${sg.cat}/${k}/"${g.cat === k ? ' aria-current="page"' : ''}>${esc(v)}</a>`).join('')}</nav>
 ${items.length ? `<div class="grid">${(u => items.map((p, i) => card(p, 'h2', n === 1 && i < 2, u)))(new Set()).join('')}</div>` : `<p>${lang === 'vi' ? 'Bài viết đầu tiên sắp ra mắt.' : 'First posts coming soon.'}</p>`}
 ${pages > 1 ? `<nav class="pager" aria-label="${t.page}">${n > 1 ? `<a rel="prev" href="${n === 2 ? g.u : `${g.u}${sg.page}/${n - 1}/`}">${t.newer}</a>` : '<span></span>'}${n < pages ? `<a rel="next" href="${g.u}${sg.page}/${n + 1}/">${t.older}</a>` : ''}</nav>` : ''}`;
+      // Trang chủ blog liên kết MỌI bài (+ bảng động từ bất quy tắc): bài cũ nếu chỉ nằm ở trang phân trang noindex thì Google "unknown" (GSC 5/12). Chỉ thẻ <a>, không ảnh.
+      const rest = idx ? g.items.slice(PER) : [], verbs = idx && process.env.SEO_PAGES !== '0' && VERBS[lang];
+      const more = rest.length || verbs ? `<nav class="tool-links all-posts" aria-label="${t.all}"><ul>${verbs ? `<li><a href="/${lang}/irregular-verbs/">${esc(verbs.h1)}</a></li>` : ''}${rest.map(p => `<li><a href="${postUrl(p)}">${esc(p.title)}</a></li>`).join('')}</ul></nav>` : '';
       const jsonld = [crumbsLd(crumbs), { '@context': 'https://schema.org', '@type': g.kind === 'all' ? 'Blog' : 'CollectionPage', name: title, description: g.desc, url: SITE + u, inLanguage: lang, ...(g.kind === 'all' ? { publisher: { '@type': 'Organization', name: 'Lexkite', url: SITE + '/' } } : {}), hasPart: items.map(p => ({ '@type': 'BlogPosting', headline: p.title, url: SITE + postUrl(p), datePublished: iso(when(p)) })) }];
-      write(u, layout({ lang, title: `${title} | Lexkite`, desc: n > 1 ? `${g.desc} (${t.page} ${n})` : g.desc, url: u, body, jsonld, to: g.kind === 'cat' ? l => posts.some(p => p.lang === l && p.category === g.cat) ? `${base(l)}${SEG(l).cat}/${g.cat}/` : null : undefined, robots: idx ? 'index,follow' : 'noindex,follow', img: items[0] ? imgUrl(coverOf(items[0]).id) : undefined, script: copyJs(lang) }));
+      write(u, layout({ lang, title: `${title} | Lexkite`, desc: n > 1 ? `${g.desc} (${t.page} ${n})` : g.desc, url: u, body: body + more, jsonld, to: g.kind === 'cat' ? l => posts.some(p => p.lang === l && p.category === g.cat) ? `${base(l)}${SEG(l).cat}/${g.cat}/` : null : undefined, robots: idx ? 'index,follow' : 'noindex,follow', img: items[0] ? imgUrl(coverOf(items[0]).id) : undefined, script: copyJs(lang) }));
       if (idx) sm.push({ loc: u, lastmod: iso(Math.max(...items.map(p => p.updated ? Date.parse(p.updated) : when(p)))) });
     }
   }

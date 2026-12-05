@@ -13,7 +13,7 @@ coverArt: {mood: sad, icon: pen}
 factChecked: 2026-11-16
 author: Lexkite
 status: ready
-publishAt: 2027-01-13T12:46:00+01:00
+publishAt: 2027-04-03T09:47:00+02:00
 qualityScore: 92
 shots: [
   {id: s1, route: '#/mistakes', crop: main}

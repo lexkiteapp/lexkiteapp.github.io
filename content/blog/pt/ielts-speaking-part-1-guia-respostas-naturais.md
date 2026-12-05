@@ -12,7 +12,7 @@ coverAlt: "Sala de Speaking do Lexkite com perguntas de Part 1 organizadas por t
 qualityScore: 90
 factChecked: 2026-11-05
 author: Lexkite
-publishAt: 2027-01-11T19:51:00-03:00
+publishAt: 2027-03-28T19:03:00-03:00
 status: ready
 quiz: [
   {

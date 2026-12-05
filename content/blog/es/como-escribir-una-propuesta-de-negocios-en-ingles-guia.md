@@ -9,7 +9,7 @@ tags: [business-proposal, business-english, workplace-communication, writing]
 keyword: "cómo escribir una propuesta de negocios en inglés"
 cover: path
 coverAlt: "Consultores y directivos de empresas tecnológicas analizando cómo escribir una propuesta de negocios en inglés"
-publishAt: 2026-12-14T07:42:00-06:00
+publishAt: 2027-01-03T07:18:00-06:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

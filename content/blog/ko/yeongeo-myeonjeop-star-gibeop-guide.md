@@ -9,7 +9,7 @@ tags: [star-method, interview-skills, business-english, speaking]
 keyword: "영어 면접 star 기법"
 cover: path
 coverAlt: "글로벌 테크 기업 인터뷰에서 STAR 기법을 활용해 논리적으로 답변하는 전문직 지원자"
-publishAt: 2026-12-24T21:40:00+09:00
+publishAt: 2027-01-31T12:20:00+09:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

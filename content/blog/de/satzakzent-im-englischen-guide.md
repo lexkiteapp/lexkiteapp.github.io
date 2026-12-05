@@ -9,7 +9,7 @@ tags: [sentence-stress, intonation, pronunciation, speaking]
 keyword: "satzakzent im englischen"
 cover: path
 coverAlt: "Englischlernender trainiert Satzakzent und Sprechrhythmus mit akustischer Wellenformdarstellung"
-publishAt: 2026-12-20T21:26:00+01:00
+publishAt: 2027-01-21T07:33:00+01:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready
