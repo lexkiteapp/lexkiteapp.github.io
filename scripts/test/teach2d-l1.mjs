@@ -32,4 +32,6 @@ for (const [l, tz] of Object.entries(TZ)) {
   }
   ok(slots.length > 0 && Object.values(per).every(n => n <= 2), `${l}: quá 2 bài/ngày ${JSON.stringify(per)}`);
 }
-if (fails) { console.log(`teach2d-l1: ${fails} lỗi`); process.exit(1); } console.log('teach2d-l1: ok');
+if (fails) { console.log(`teach2d-l1: ${fails} lỗi`); process.exit(1); } // 05/12: 28 tập mở đầu bản ngữ vào kho nhưng bị chặn đăng 'native-qa' vì quên --write → mọi tập t2o_* phải có dòng xanh trong l1-qa.json
+for (const f of fs.readdirSync('content/video/teach2d/eps').filter(f => f.startsWith('t2o_'))) { const id = f.slice(0, -5), l = id.split('_')[1]; ok(qa[id] && qa[id].ok && qa[id].lang === l, `${id}: l1-qa.json chưa xanh (node scripts/video/teach2d/native-qa.mjs --write ${id})`); }
+console.log('teach2d-l1: ok');

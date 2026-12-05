@@ -1,5 +1,5 @@
 {
- "total": 90.9,
+ "total": 91.3,
  "areas": {
   "vocab": {
    "name": "Kho từ",
@@ -10,15 +10,15 @@
    "parts": [
     {
      "k": "từ#loại duy nhất",
-     "have": 10683,
+     "have": 10685,
      "std": 13000,
      "w": 25,
      "future": false
     },
     {
      "k": "IPA·nghĩa·định nghĩa·ví dụ·CEFR",
-     "have": 10683,
-     "std": 10683,
+     "have": 10685,
+     "std": 10685,
      "w": 20,
      "future": false
     },
@@ -38,7 +38,7 @@
     },
     {
      "k": "IPA Mỹ",
-     "have": 10670,
+     "have": 10672,
      "std": 13000,
      "w": 5,
      "future": false
@@ -52,7 +52,7 @@
     },
     {
      "k": "C2",
-     "have": 1355,
+     "have": 1357,
      "std": 1000,
      "w": 10,
      "future": false
@@ -147,8 +147,8 @@
   },
   "comm": {
    "name": "Giao tiếp",
-   "score": 91.5,
-   "coverage": 91.5,
+   "score": 93.4,
+   "coverage": 93.4,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -175,7 +175,7 @@
     },
     {
      "k": "mục gold (giải thích cách dùng)",
-     "have": 577,
+     "have": 668,
      "std": 1000,
      "w": 20,
      "future": false
@@ -284,8 +284,8 @@
   },
   "exam": {
    "name": "Đề thi",
-   "score": 98.5,
-   "coverage": 98.5,
+   "score": 100,
+   "coverage": 100,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -298,14 +298,14 @@
     },
     {
      "k": "IELTS Reading AC",
-     "have": 640,
+     "have": 800,
      "std": 800,
      "w": 5,
      "future": false
     },
     {
      "k": "IELTS Reading GT",
-     "have": 360,
+     "have": 400,
      "std": 400,
      "w": 5,
      "future": false
@@ -433,14 +433,14 @@
     },
     {
      "k": "lời giải riêng từng câu (rập khuôn ≤ 2 %)",
-     "have": 96.1,
+     "have": 96.2,
      "std": 100,
      "w": 15,
      "future": false
     },
     {
      "k": "không trùng câu / đáp án nhiễu trùng",
-     "have": 94.5,
+     "have": 94.6,
      "std": 100,
      "w": 15,
      "future": false
@@ -477,8 +477,8 @@
     },
     {
      "k": "nội dung có lo hợp lệ",
-     "have": 12412,
-     "std": 12412,
+     "have": 12419,
+     "std": 12419,
      "w": 35,
      "future": false
     },
@@ -493,8 +493,8 @@
   },
   "learn": {
    "name": "Dễ học – dễ nhớ",
-   "score": 94.3,
-   "coverage": 94.3,
+   "score": 94.4,
+   "coverage": 94.4,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -514,7 +514,7 @@
     },
     {
      "k": "Bộ từ",
-     "have": 83.3,
+     "have": 83.5,
      "std": 100,
      "w": 25,
      "future": false

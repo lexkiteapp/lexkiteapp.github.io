@@ -2,12 +2,12 @@
  "_note": "Sàn điểm content:score (scripts/content-score.mjs). CHỈ ĐƯỢC TĂNG: nâng bằng node scripts/content-score.mjs --bump; CI (content-qa.yml) đỏ khi điểm < sàn hoặc sàn bị hạ so với main.",
  "vocab": 85,
  "grammar": 86.1,
- "comm": 91.5,
+ "comm": 93.4,
  "skills": 99.8,
- "exam": 98.5,
+ "exam": 100,
  "quality": 96.6,
  "lkf": 82.9,
- "learn": 94.3,
+ "learn": 94.4,
  "i18n": 83.2,
  "target:es": 100,
  "target:fr": 100,
@@ -22,5 +22,5 @@
  "parity:pt": 40,
  "target": 99.8,
  "parity": 42.2,
- "total": 90.9
+ "total": 91.3
 }

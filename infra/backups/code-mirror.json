@@ -4,6 +4,48 @@
  "repo": "lexkiteapp/lexkiteapp.github.io",
  "items": [
   {
+   "name": "lexkite-main-20261205-1257.inc.bundle",
+   "at": "2026-12-05T12:58:20.024Z",
+   "sha256": "f41ca0029e7c3a12af46560d2ed7a7dc4f8d9656c6405247497ee3144075c16e",
+   "size": 86189466,
+   "base": "a734886d464d546e28afb379bf7581c277c08152",
+   "baseName": "lexkite-repo-20261129.bundle",
+   "main": "2beed051ec197ec352ab7a8b726d7b16175a9c4d",
+   "commits": 1340,
+   "copies": [
+    {
+     "driveId": 45,
+     "fileId": "1l4zfPJUmwvnMEhK6j0f8MF3Xdfu2xDNK"
+    },
+    {
+     "driveId": 43,
+     "fileId": "1wg95eRL_Dj0TukSovNGt4vRMvttjl9AE"
+    }
+   ],
+   "drill": "ok"
+  },
+  {
+   "name": "lexkite-main-20261205-1147.inc.bundle",
+   "at": "2026-12-05T11:48:17.005Z",
+   "sha256": "8d208cda171b5d97b9dc066b004cb69cbad54e268b386a5d8d528429c1e41a19",
+   "size": 86150520,
+   "base": "a734886d464d546e28afb379bf7581c277c08152",
+   "baseName": "lexkite-repo-20261129.bundle",
+   "main": "61526307681790f628d07719411f333782d2663b",
+   "commits": 1327,
+   "copies": [
+    {
+     "driveId": 50,
+     "fileId": "1f4_otpKGUC-MIP0Ix8DKI9zkFZcj8wxC"
+    },
+    {
+     "driveId": 28,
+     "fileId": "1jBwwhhgEVvIQl91bfVu4d4I4XP28MEpd"
+    }
+   ],
+   "drill": "ok"
+  },
+  {
    "name": "lexkite-main-20261205-1044.inc.bundle",
    "at": "2026-12-05T10:45:23.051Z",
    "sha256": "b732cbbf7abc8824f31e9e985914feea5d973f7909b6d450b494ef3a5f9ffeb9",
@@ -86,54 +128,12 @@
     }
    ],
    "drill": "ok"
-  },
-  {
-   "name": "lexkite-main-20261205-0815.inc.bundle",
-   "at": "2026-12-05T08:15:31.238Z",
-   "sha256": "7ad389f8260c1da9f58e5ffa3fa3da3d237d4f1e46edddc752a8d9f1f6d93201",
-   "size": 84503463,
-   "base": "a734886d464d546e28afb379bf7581c277c08152",
-   "baseName": "lexkite-repo-20261129.bundle",
-   "main": "1ff602ccc80c881dc03bf29ab5d83e9e90e326c3",
-   "commits": 1279,
-   "copies": [
-    {
-     "driveId": 25,
-     "fileId": "1lpdFAEPKHwnsJoOgIWrSRuKBaIVeLq7y"
-    },
-    {
-     "driveId": 6,
-     "fileId": "1WfjQXM-P8Ou30SelfqBvWbb12yv3H7dk"
-    }
-   ],
-   "drill": "ok"
-  },
-  {
-   "name": "lexkite-main-20261205-0629.inc.bundle",
-   "at": "2026-12-05T06:29:57.297Z",
-   "sha256": "653eb5a71304ec3d62624b989b37f79997389793e41e7c6ea8268bc08d00843b",
-   "size": 83331590,
-   "base": "a734886d464d546e28afb379bf7581c277c08152",
-   "baseName": "lexkite-repo-20261129.bundle",
-   "main": "0ad479d178bf1c72b0ab67dd1c5b905fe8672bb1",
-   "commits": 1247,
-   "copies": [
-    {
-     "driveId": 20,
-     "fileId": "10jZHO2q3RWWw9-_b6Nc1hYI6Gz4qVnJ3"
-    },
-    {
-     "driveId": 36,
-     "fileId": "1uz0Us5N_-aMwHQFJS3aAcQC9URfrvFso"
-    }
-   ],
-   "drill": "ok"
   }
  ],
- "updated": "2026-12-05T10:45:23.051Z",
+ "updated": "2026-12-05T12:58:20.024Z",
  "gitlab": {
   "project": "vintagezulilyjewelry/lexkite-mirror",
-  "main": "ece38cdb830476737df9aed9e8716905bef0801b",
-  "at": "2026-12-05T10:45:59.170Z"
+  "main": "c222ef8d605d1b37a0dd7abd2be148848b473095",
+  "at": "2026-12-05T13:55:15.385Z"
  }
 }

@@ -85,4 +85,9 @@ ok(V({ chapters: [{}, {}], series: 's', episode: 3 }).chapters === 2 && V({ type
 ok(T.TOPICS.every(t => t.sub.length && t.vi && t.en) && T.SKILLS.length === 5, 'taxonomy shape');
 { const D = await import(new URL('../../functions/api/_distribution.js', import.meta.url)); // tên kênh kiểu "Aprende Inglés" (12/11): phải ra đúng ngôn ngữ, không rơi về 'en'
   for (const [t, l] of [['Lexkite – Aprende Inglés', 'es'], ["Lexkite – Apprendre l'anglais", 'fr'], ['Lexkite – Aprenda Inglês', 'pt'], ['Lexkite - Englisch lernen', 'de'], ['Lexkite - İngilizce Öğren', 'tr'], ['Lexkite – Học Tiếng Anh', 'vi'], ['Lexkite – Learn English', 'en']]) ok(D.langOfChannel(t) === l, 'langOfChannel ' + t + ' = ' + l); }
+{ const D = await import(new URL('../../functions/api/_distribution.js', import.meta.url)), A = await import(new URL('../../functions/api/_social_audit.js', import.meta.url)); // 05/12: kênh YouTube tiếng Ả Rập lưu 'en' → nhận video tiếng Anh, máy gác mù
+  for (const [t, l] of [['Lexkite – تعلّم الإنجليزية', 'ar'], ['Lexkite - अंग्रेज़ी सीखें', 'hi'], ['Lexkite - Английский язык', 'ru']]) { ok(D.langOfChannel(t) === l, 'langOfChannel ' + l); ok(D.channelLang('en', t) === l && D.channelLang('', t) === l, 'channelLang: tên thắng cấu hình en ' + l); }
+  ok(D.channelLang('vi', 'Lexkite – Learn English') === 'vi' && D.channelLang('en', 'Lexkite app') === 'en' && D.channelLang('', 'Lexkite app') === '', 'channelLang: còn lại cấu hình thắng');
+  const bad = A.auditPosts({ posts: [], chans: new Map([['gc-youtube-39', { title: 'Lexkite – تعلّم الإنجليزية', platform: 'youtube', cfg: { lang: 'en' } }]]), clips: new Map() });
+  ok(JSON.stringify(bad).includes('map-lang') || JSON.stringify(bad).includes('map-tz'), 'máy gác báo kênh lưu sai ngôn ngữ'); }
 console.log(`distribution: ${n - fails}/${n} ok`); process.exit(fails ? 1 : 0);

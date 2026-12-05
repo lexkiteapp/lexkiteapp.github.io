@@ -125,7 +125,8 @@
   // Toast có nút: con trỏ/focus ở trên → không tự ẩn (WCAG 2.2.1)
   function watchToast() { const t = $('#toast'); if (!t) return; const hold = () => { if (t._msg && t._msg[2] && t._msg[2].action) clearTimeout(toast._t); }, go = () => { if (t._msg && t._msg[2] && t._msg[2].action) toastTimer(t, t._msg[1]); }; t.addEventListener('pointerenter', hold); t.addEventListener('focusin', hold); t.addEventListener('pointerleave', go); t.addEventListener('focusout', go); }
   // Cờ trạng thái trên <html> thay `html/body:has(.x)` (:has() bị tính lại mỗi lần DOM đổi): 1 observer, chỉ ghi khi cờ đổi.
-  const FLAGS = { learn: '.learn-bar', grade: '.grade-bar', sheet: '.sheet-up', overlay: '.sel-bar,.install-nudge,#modal:not([hidden]),dialog[open],.acct-pop' };
+  // .sel-bar luôn nằm sẵn trong DOM (ẩn bằng [hidden], js/sel-pop.js) → chỉ tính khi đang HIỆN; thiếu :not([hidden]) thì nút ⚑ Báo lỗi bị ẩn vĩnh viễn trên di động (05/12, scroll-perf webkit 'thanh dính đổi cỡ 44px').
+  const FLAGS = { learn: '.learn-bar', grade: '.grade-bar', sheet: '.sheet-up', overlay: '.sel-bar:not([hidden]),.install-nudge,#modal:not([hidden]),dialog[open],.acct-pop' };
   function watchFlags() {
     const R = document.documentElement;
     const sync = () => { for (const k in FLAGS) { const on = !!document.querySelector(FLAGS[k]); if (R.hasAttribute('data-has-' + k) !== on) R.toggleAttribute('data-has-' + k, on); } };

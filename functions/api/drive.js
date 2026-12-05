@@ -560,14 +560,18 @@ const POOL_OPS = {
   async repair(db, b, who, env) {
     const drives = await all(db, 'SELECT * FROM drives'), s = await replicaState(db, drives, { fresh: true });
     const maxF = Math.min(Math.max(1, +b.max_files || 5), 20), maxB = Math.min(+b.max_bytes || 2 * GB, 4 * GB), plan = [];
-    for (const g of s.under) { const holders = (await all(db, "SELECT drive_id FROM drive_files WHERE sha256 = ? AND status IN ('ok', 'pending')", g.sha)).map(r => r.drive_id); const to = pickDrive(drives, g.size, { exclude: holders }); plan.push({ ...brief(g), to: to ? to.id : null }); }
+    // Drive đang giữ mỗi sha: bản ok (g.ok + g.dead) + bản pending lấy 1 truy vấn. KHÔNG hỏi D1 từng file (5/12: 861 file thiếu bản → Worker quá hạn, 524).
+    const pend = new Map();
+    for (const r of await all(db, "SELECT sha256, drive_id FROM drive_files WHERE status = 'pending'")) pend.set(r.sha256, [...(pend.get(r.sha256) || []), r.drive_id]);
+    const holdersOf = g => [...g.ok, ...g.dead].map(r => r.drive_id).concat(pend.get(g.sha) || []);
+    for (const g of s.under) { const to = pickDrive(drives, g.size, { exclude: holdersOf(g) }); plan.push({ ...brief(g), to: to ? to.id : null }); }
     if (b.dry_run) return { dry_run: true, plan, lost_only: s.lost_only.map(brief), counts: { under: s.n.under, lost_only: s.n.lost_only } };
     const done = [], failed = []; let bytes = 0;
     for (const g of s.under) {
       if (done.length >= maxF || bytes + g.size > maxB) break;
       if (b.max_file && g.size > +b.max_file) continue; // file lớn: Worker không chép nổi, CI chép (scripts/ops/drive-repair.mjs)
-      const src = drives.find(d => d.id === g.ok[0].drive_id), holders = (await all(db, "SELECT drive_id FROM drive_files WHERE sha256 = ? AND status IN ('ok', 'pending')", g.sha)).map(r => r.drive_id);
-      const dst = pickDrive(drives, g.size, { exclude: holders });
+      const src = drives.find(d => d.id === g.ok[0].drive_id);
+      const dst = pickDrive(drives, g.size, { exclude: holdersOf(g) });
       if (!dst) { failed.push({ sha: g.sha, name: g.name, error: 'no-drive' }); continue; }
       try { const r = await copyAcross(env, db, src, dst, g.ok[0], who.email === 'cli' ? 'cli' : who.email, 'repair'); done.push({ sha: g.sha, name: g.name, ...r }); bytes += g.size; }
       catch (e) { failed.push({ sha: g.sha, name: g.name, error: e.code || 'error' }); await logAudit(db, { who: who.email, act: 'repair', d: dst, name: g.name, sha256: g.sha, size: g.size, ok: 0, note: e.code || 'error' }); }
