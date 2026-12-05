@@ -14,7 +14,7 @@ const tick = (ms = 20) => new Promise(r => setTimeout(r, ms)); await tick(150);
 ok(!errors.length, 'nạp mã + bundle espr không lỗi' + (errors.length ? ': ' + errors.join(' | ') : ''));
 const { App, UI } = w, $ = s => w.document.querySelector(s);
 const loaded = []; App.loadScript = async src => { loaded.push(src); w.eval(fs.readFileSync(path.join(WEB, src.replace(/^cpack\/es\/(.*)$/, 'cpack/es/$1')), 'utf8')); };
-let spoken = [], rewards = []; UI.tts = t => { spoken.push(t); }; App.reward = async d => { rewards.push(d); };
+let spoken = [], rewards = []; UI.tts = t => { spoken.push(t); }; App.reward = async d => { rewards.push(d); }; const logs = []; w.Core.Stats.logReview = async n => { logs.push(n); return { days: { x: logs.length } }; };
 ok(typeof App.espr === 'function', 'App.espr có');
 await App.espr('A1'); await tick(50);
 ok(w.ESX && w.ESX.dr && loaded.some(s => /gx-/.test(s)), 'dữ liệu cpack/es: câu hỏi (trong gói espr) + giải thích theo ngôn ngữ');
@@ -47,6 +47,7 @@ for (let q = 0; q < 10; q++) {
 ok(wrongSeen, 'trả lời sai → phản hồi sai'); ok(whySeen, 'phản hồi có giải thích của điểm ngữ pháp (ngôn ngữ người học)');
 ok(cloze > 0 && typed > 0 && built > 0, `phiên xen điền từ (${cloze}), xếp câu (${built}) và chia động từ (${typed})`);
 ok(!!$('#lsnAgain') && rewards.length === 1 && rewards[0].xp >= 10, 'màn kết + ghi thưởng một lần');
+ok(logs.length >= 10 && logs.every(x => x === false), `mỗi câu = 1 lượt ôn vào mục tiêu ngày (${logs.length})`);
 ok(spoken.length > 0 && spoken.every(s => !/___|\(/.test(s)), 'đọc câu hoàn chỉnh (không còn ___ hay (động từ))');
 // Thẻ ghi nhớ trước bài khi mở theo điểm ngữ pháp (p=…): quy tắc + ví dụ có nghe → Bắt đầu → câu hỏi
 { const pid = w.ESX.dr.A1.find(i => i[0] === 'g')[1]; spoken = []; await App.espr('A1', pid, 'es'); await tick(50);

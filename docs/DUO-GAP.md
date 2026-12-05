@@ -33,7 +33,7 @@ Tác động giữ chân: C cao · V vừa · T thấp. Token: $ nhỏ (≤ 1 PR
 | Bạn bè / streak bạn bè | Duolingo Friend Streak (+22 % xong bài, quan sát) | V–C | cần spec + D1 (giữ như trên) |
 
 ## Nâng cấp đã làm từ bảng này
-- 05/12: bài học tính vào mục tiêu ngày (PR 1 ở trên; test `scripts/test/lesson.mjs`).
+- 05/12: bài học EN + bài ngữ pháp/phát âm đích (`espr.js`) tính vào mục tiêu ngày (PR 1; test `lesson.mjs`, `es-practice.mjs`).
 - Ngọn lửa chuỗi xám + đứng yên tới khi học hôm nay (1 dòng `app.js` + 1 dòng CSS lười; không thêm chuỗi i18n; test `scripts/test/streak-ui.mjs`).
 
 ## Nâng cấp kế (rẻ → đắt, chỉ làm sau khi CI learn-walk có số)
