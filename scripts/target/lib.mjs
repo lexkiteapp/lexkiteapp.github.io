@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import { createHash } from 'node:crypto';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import zlib from 'node:zlib';
 import { INFORMAL } from '../lib/i18n-rules.mjs'; // máy gác xưng hô dùng chung với #1324 (fr: tu/toi/ton… = thân mật)
 import * as JA from './ja-kana.mjs'; // chữ viết tiếng Nhật (kana → romaji/IPA, mora, furigana) – chỉ dùng khi bảng có kana: true
 import * as KO from './ko-hangul.mjs'; // chữ viết + ngữ pháp nền tiếng Hàn (biến âm chuẩn, RR, IPA, lớp chia) – chỉ dùng khi bảng có hangul: true
@@ -18,6 +19,17 @@ const IPA_OK = /^[a-zɐɑɒæɓʙβɔɕçɗɖðʤəɘɚɛɜɝɞɟʄɡɠɢʛɦɧ�
 export const seedPath = tl => path.join(ROOT, 'content/target', tl, 'seed.json');
 // Lô lõi do gen.mjs sinh: content/target/<tl>/core-NN.json (mỗi lượt CI 1 tệp, ≤ 300 mục) – tệp .report.json đi kèm KHÔNG phải bộ từ
 export const coreFiles = tl => { const d = path.join(ROOT, 'content/target', tl); return fs.existsSync(d) ? fs.readdirSync(d).filter(f => /^core(-\d{2,})?\.json$/.test(f)).sort().map(f => path.join(d, f)) : []; };
+// Báo cáo lô lưu gzip (core-NN.report.json.gz, không mất dữ liệu – #3122: bản thô chiếm 65 MB cây repo); đọc được cả bản thô cũ
+export const reportFile = core => core.replace(/\.json$/, '.report.json.gz');
+export function readReport(core) {
+  const gz = reportFile(core), raw = gz.slice(0, -3);
+  if (fs.existsSync(gz)) return JSON.parse(zlib.gunzipSync(fs.readFileSync(gz)).toString('utf8'));
+  return fs.existsSync(raw) ? JSON.parse(fs.readFileSync(raw, 'utf8')) : null;
+}
+export function writeReport(core, rep) {
+  const gz = reportFile(core);
+  fs.writeFileSync(gz, zlib.gzipSync(JSON.stringify(rep, null, 1) + '\n', { level: 9 })); fs.rmSync(gz.slice(0, -3), { force: true });
+}
 export const nextCoreFile = (tl, k = 0) => { const n = coreFiles(tl).map(f => +((/core-(\d+)\.json$/.exec(f) || [])[1] || 0)); return path.join(ROOT, 'content/target', tl, `core-${String(Math.max(0, ...n) + 1 + k).padStart(2, '0')}.json`); };
 export const webSeedPath = tl => path.join(ROOT, 'web/js', `target-${tl}-seed.json`);
 export const readJSON = f => JSON.parse(fs.readFileSync(f, 'utf8'));
