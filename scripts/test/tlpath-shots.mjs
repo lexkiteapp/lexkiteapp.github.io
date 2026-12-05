@@ -30,10 +30,10 @@ async function shot(tag, base, tl, w, scheme, lang, extra) {
   await page.screenshot({ path: `${OUT}/${name}`, fullPage: true }); report.shots.push(name);
   if (tag === 'after') {
     const st = await page.evaluate(() => ({ shell: !!document.querySelector(':is(.v2s-today, .v2s-today-desk) > .tp-hub') && !document.body.classList.contains('focus') && document.querySelectorAll('nav a[data-tab]').length >= 5, cta: !!document.querySelector('.tp-hub [data-cont]'), plan: document.querySelectorAll('.tp-hub [data-blk="plan"] a, .tp-hub [data-blk="plan"] [data-href]').length, emoji: /[🔤📘🎧📞🏅🎯🔒▶↺]/u.test((document.querySelector('.tp-hub') || document.body).innerText), weeks: document.querySelectorAll('details.tp-w').length, openWeeks: document.querySelectorAll('details.tp-w[open]').length, grid: document.querySelectorAll('a.chip[href*="d?d="]').length, over: document.documentElement.scrollWidth - window.innerWidth }));
-    if (!st.shell || !st.cta || st.plan < 2 || st.emoji || st.weeks < 2 || !st.openWeeks) report.missing.push(`${name}: ${JSON.stringify(st)}`);
-    if (w >= 1024) { // cột phải desktop theo ngôn ngữ đích: kế hoạch của lộ trình ngày, không thẻ/tên kỳ thi tiếng Anh
-      const rl = await page.evaluate(() => { const r = document.getElementById('ux1Rail'), x = r ? r.innerText : ''; return { plan: !!(r && r.querySelector('[data-blk="plan"]')), exam: !!(r && r.querySelector('[data-blk="exam"]')), en: /IELTS|TOEIC|TOEFL/.test(x), same: !!(r && [...document.querySelectorAll('.tp-hub [data-blk="plan"] [data-href], .tp-hub [data-blk="plan"] a')].some(a => a.innerText.trim() && x.includes(a.innerText.trim().split('\n')[0]))) }; });
-      if (!rl.plan || rl.exam || rl.en || !rl.same) report.missing.push(`${name} cột phải: ${JSON.stringify(rl)}`);
+    if (!st.shell || !st.cta || (w < 1024 && st.plan < 2) || st.emoji || st.weeks < 2 || !st.openWeeks) report.missing.push(`${name}: ${JSON.stringify(st)}`);
+    if (w >= 1024) { // cột phải desktop theo ngôn ngữ đích: kế hoạch của lộ trình ngày (có bài trên thẻ chính), không thẻ/tên kỳ thi tiếng Anh
+      const rl = await page.evaluate(() => { const r = document.getElementById('ux1Rail'), x = r ? r.innerText : ''; return { plan: !!(r && r.querySelector('[data-blk="plan"]')), exam: !!(r && r.querySelector('[data-blk="exam"]')), en: /IELTS|TOEIC|TOEFL/.test(x), rows: r ? r.querySelectorAll('[data-blk="plan"] :is(a,[data-href])').length : 0, same: !!(r && [...document.querySelectorAll('.tp-hub h2')].some(h => h.innerText.trim() && x.includes(h.innerText.trim())))}; });
+      if (!rl.plan || rl.rows < 2 || rl.exam || rl.en || !rl.same) report.missing.push(`${name} cột phải: ${JSON.stringify(rl)}`);
     }
     if (st.grid) report.legacyGrid.push(`${name}: ${st.grid} ô cũ`);
     if (w === 390 && st.over > 2) report.overflow.push(`${name}: +${st.over}px`);
