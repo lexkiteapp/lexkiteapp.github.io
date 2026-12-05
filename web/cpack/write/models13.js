@@ -297,7 +297,7 @@ In conclusion, young people do not learn traditional crafts because of low salar
         TR: `Đồng ý có điều kiện, nhất quán; lợi ích và rủi ro (đổ trộm, gia đình đông) đều được xử lý bằng biện pháp cụ thể.`,
         CC: `So sánh mở đầu với tiền điện dẫn vào lập luận; "Nonetheless" chuyển từ rủi ro sang cách khắc phục.`,
         LR: `Cụm chính xác: "direct incentive", "flat fee", "basic allowance", "consistent enforcement".`,
-        GRA: `Câu đảo chủ ngữ giả "There are, however", "Once each extra bag carries…", mệnh đề quan hệ; chính xác.`
+        GRA: `Cấu trúc chủ ngữ giả "There are, however", "Once each extra bag carries…", mệnh đề quan hệ; chính xác.`
       },
       band7: { words: 271,
         text: `The amount of household waste is increasing in many places, and some people suggest that families should pay according to how much they throw away. I mostly agree with this idea, but some rules are needed to make it fair.
@@ -337,7 +337,7 @@ In conclusion, I think paying for rubbish by the amount is a good idea because i
 
 <<Thân bài 1>> <<Câu chủ đề>> Advocates of offering traditional remedies emphasise [[trust and choice|niềm tin và quyền lựa chọn]]. <<Giải thích>> Patients who feel that their customs are respected may be more willing to visit a clinic and to mention what they are already taking. This openness helps doctors to spot [[harmful combinations|những sự kết hợp gây hại]] with prescribed drugs. Supporters {{also}} note that some modern medicines were originally derived from plants, so older knowledge should not be [[dismissed out of hand|gạt bỏ ngay lập tức]].
 
-<<Thân bài 2>> <<Câu chủ đề>> {{Others, however}}, argue that a public service has a duty to provide only what has been properly tested, and I share this view. <<Giải thích>> Tradition shows that a remedy has been popular, not that it is safe or effective. <<Ví dụ>> A patient with a serious infection who relies on an unproven tonic, {{for example}}, might delay treatment until it becomes far harder. Offering such products in a hospital would [[lend them official approval|ngầm trao cho chúng sự chính thức công nhận]], and every sum spent on them is unavailable for nurses or equipment. This does not require hostility towards tradition. Promising remedies should be studied carefully, and any that [[pass rigorous trials|vượt qua các thử nghiệm nghiêm ngặt]] can be adopted, at which point they are [[simply good medicine|đơn giản là y học tốt]].
+<<Thân bài 2>> <<Câu chủ đề>> {{Others, however}}, argue that a public service has a duty to provide only what has been properly tested, and I share this view. <<Giải thích>> Tradition shows that a remedy has been popular, not that it is safe or effective. <<Ví dụ>> A patient with a serious infection who relies on an unproven tonic, {{for example}}, might delay treatment until it becomes far harder. Offering such products in a hospital would [[lend them official approval|ngầm trao cho chúng sự công nhận chính thức]], and every sum spent on them is unavailable for nurses or equipment. This does not require hostility towards tradition. Promising remedies should be studied carefully, and any that [[pass rigorous trials|vượt qua các thử nghiệm nghiêm ngặt]] can be adopted, at which point they are [[simply good medicine|đơn giản là y học tốt]].
 
 <<Kết bài>> {{In conclusion}}, doctors should listen respectfully to patients' beliefs, but public money and professional endorsement ought to be reserved for therapies whose benefits and risks have been scientifically established.`,
       notes: {

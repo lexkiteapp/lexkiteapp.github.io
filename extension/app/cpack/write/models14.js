@@ -350,7 +350,7 @@ To limit the problems, councils should keep some spaces for disabled people and 
 In conclusion, although turning parking spaces into public areas can be inconvenient for drivers, I think it is a positive change overall because it benefits many more people and makes cities more enjoyable.`,
         notes: {
           TR: `Trả lời đúng dạng đề, hai mặt cân đối, có biện pháp hạn chế; ý phát triển vừa phải.`,
-          CC: `Bố cục rõ, từ nối "In addition", "However", "Furthermore".`,
+          CC: `Bố cục rõ, từ nối "In addition", "Even so", "Furthermore".`,
           LR: `Từ vựng phù hợp ("residential", "attractive", "pollution").`,
           GRA: `Câu điều kiện, mệnh đề quan hệ đúng; mức phức tạp khá.`
         } },
