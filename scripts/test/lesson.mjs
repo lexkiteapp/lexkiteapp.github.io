@@ -241,6 +241,7 @@ UI.recognize = (target, acc, cb) => { setTimeout(() => cb.result({ heard: target
 Core.Cards.update = async c => { updates.push(JSON.parse(JSON.stringify(c))); };
 App.addWord = async e => { added.push(e.word); App.state.cards[Core.keyOf(e.word)] = { word: e.word, vi: e.vi, srs: Core.SRS.newState() }; };
 App.reward = async d => { rewards.push(d); };
+const logs = []; Core.Stats.logReview = async n => { logs.push(n); const d = { ...((App.state.stats || {}).days || {}) }; d[Core.todayKey()] = (d[Core.todayKey()] || 0) + 1; return { ...(App.state.stats || {}), days: d }; };
 const $ = s => w.document.querySelector(s);
 const st = () => App.lessonState();
 
@@ -484,6 +485,7 @@ await tick(60);
 const up = updates.find(c => c.word === target);
 ok(up && up.srs.lapses === 1 && up.srs.reps === 0, `thật: từ sai (${target}) → FSRS Quên, vào hàng ôn`);
 ok(rewards.length === 1 && rewards[0].quizzes === 1, 'thật: ghi XP 1 lần');
+ok(logs.length > 0 && logs.length <= updates.length && logs.every(x => x === false) && (App.state.stats.days[Core.todayKey()] || 0) >= logs.length, `thật: mỗi từ chấm = 1 lượt ôn vào mục tiêu ngày (${logs.length}/${updates.length})`);
 ok(!consoleErr.length, '0 lỗi console' + (consoleErr.length ? ': ' + consoleErr.slice(0, 3).join(' | ') : ''));
 w.localStorage.removeItem('lk.lsn.off');
 
