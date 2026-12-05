@@ -8,7 +8,7 @@
 import { measure, problems, encodeWithinPeak } from './qc.mjs';
 import fs from 'node:fs'; import path from 'node:path'; import { execFileSync } from 'node:child_process'; import { createRequire } from 'node:module'; import { fileURLToPath } from 'node:url';
 import { JSDOM } from 'jsdom';
-import { PILOT, VOICE, voiceOf, ENGINE, SEL, norm, key, sentences, textHash, audioUrl, jsonPath, release, releaseOfSrc, CPS } from './lib.mjs';
+import { PILOT, VOICE, voiceOf, ENGINE, SEL, norm, key, sentences, textHash, INVISIBLE, audioUrl, jsonPath, release, releaseOfSrc, CPS } from './lib.mjs';
 import { loadKokoro, writeWav, SR } from '../word-audio/kokoro.mjs'; import { isMain } from '../lib/is-main.mjs';
 
 const args = process.argv.slice(2);
@@ -78,7 +78,7 @@ async function main() {
     let old = {}; try { old = JSON.parse(fs.readFileSync(jf, 'utf8')); } catch (e) { /* chưa có */ }
     if (old.h === h) { console.log(`= ${slug}: chữ không đổi (băm ${h}) – bỏ qua`); continue; }
     try {
-      const texts = blocks.flatMap(b => b.s.map(([a, e]) => b.text.slice(a, e).replace(/[\u200B-\u200F\u2060\uFEFF]/g, ''))); // bỏ ký tự ẩn (dấu bản quyền); vị trí ký tự giữ nguyên
+      const texts = blocks.flatMap(b => b.s.map(([a, e]) => b.text.slice(a, e).replace(INVISIBLE, ''))); // bỏ ký tự ẩn (dấu bản quyền); vị trí ký tự giữ nguyên
       const t0 = Date.now(), parts = [], meta = []; let n = 0, next = 0;
       const audio = await synth(state, texts);
       const gap = s => { const z = new Float32Array(Math.round(s * SR)); parts.push(z); n += z.length; };

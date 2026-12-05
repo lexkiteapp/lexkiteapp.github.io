@@ -1,7 +1,7 @@
 {
  "_note": "Sinh bởi scripts/vocab-img/wiki.mjs (Wikidata P18 → Wikimedia Commons; chỉ CC0/CC BY/CC BY-SA/PD) – KHÔNG sửa tay; chặn nghĩa sai ở vimg-wiki-block.json. Chỉ dùng ở trang từ điển + /words/ (trường photo của img.json), ghi công ở /credits/.",
  "v": 1,
- "at": "2026-10-24",
+ "at": "2026-12-06",
  "items": {
   "adapter#n": {
    "qid": "Q4576564",
@@ -792,6 +792,16 @@
    "by": "Kreuzschnabel",
    "ref": "https://commons.wikimedia.org/wiki/File:Dog_tail_erect.jpg",
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Dog_tail_erect.jpg/960px-Dog_tail_erect.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "temple#n": {
+   "qid": "Q44539",
+   "label": "temple",
+   "desc": "structure reserved for religious or spiritual activities",
+   "file": "Temple - Places of Worship (PSF).png",
+   "lic": "PD",
+   "by": "Pearson Scott Foresman",
+   "ref": "https://commons.wikimedia.org/wiki/File:Temple_-_Places_of_Worship_(PSF).png",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Temple_-_Places_of_Worship_%28PSF%29.png/960px-Temple_-_Places_of_Worship_%28PSF%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   "tile#n": {
    "qid": "Q468402",
