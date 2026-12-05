@@ -239,7 +239,7 @@
         $$('.tl.now', trans).forEach(x => x.classList.remove('now'));
         const el = $(`.tl[data-line="${i}"]`, trans);
         if (el) { el.classList.add('now'); if (!trans.classList.contains('blur')) el.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); }
-        const l = p.script[i]; $('#lNow').textContent = !l ? '' : l.pause != null ? '… (' + t('khoảng lặng') + ')' : l.say ? '🎙️ ' + t('Lời dẫn') : '🗣️ ' + ((p.speakers[l.s] || {}).name || l.s);
+        const l = p.script[i]; $('#lNow').innerHTML = !l ? '' : l.pause != null ? '… (' + esc(t('khoảng lặng')) + ')' : l.say ? UI.glyph('🎙') + ' ' + esc(t('Lời dẫn')) : UI.glyph('🗣') + ' ' + esc(((p.speakers[l.s] || {}).name || l.s));
       },
       onState: on => { $('#lPlay').textContent = on ? '⏸ ' + t('Tạm dừng') : (plays ? '▶ ' + t('Nghe tiếp') : '▶ ' + t('Nghe')); },
       onEnd: () => { $('#lPlay').textContent = exam ? '✓ ' + t('Đã nghe xong') : '↺ ' + t('Nghe lại từ đầu'); if (exam) $('#lPlay').disabled = true; else player.stop(); $('#lNow').textContent = exam && !submitted ? t('Hết bài nghe – kiểm tra lại đáp án rồi nộp bài.') : ''; },
@@ -337,7 +337,7 @@
         player = Player(p, {
           onSound: () => { if (c()) c().textContent = '🔊 ' + t('Đang phát – chỉ nghe 1 lần'); },
           onBlocked: () => { if (!c()) return; c().innerHTML = `<button class="btn primary" id="tTap">▶ ${t('Chạm ▶ để nghe')}</button> <span class="small muted">${t('Âm thanh chưa phát được – chạm để nghe (chưa tính lượt nghe)')}</span>`; $('#tTap').onclick = () => { c().textContent = '⏳ ' + t('Đang tải…'); player.play(); }; },
-          onLine: i => { const l = p.script[i]; $('#lNow') && ($('#lNow').textContent = !l ? '' : l.say ? '🎙️ ' + t('Lời dẫn') : l.pause != null ? '' : '🗣️ ' + ((p.speakers[l.s] || {}).name || '')); },
+          onLine: i => { const l = p.script[i]; $('#lNow') && ($('#lNow').innerHTML = !l ? '' : l.say ? UI.glyph('🎙') + ' ' + esc(t('Lời dẫn')) : l.pause != null ? '' : UI.glyph('🗣') + ' ' + esc((p.speakers[l.s] || {}).name || '')); },
           onEnd: () => { if (!$('#tCount')) return; $('#tCount').textContent = '✓ ' + t('Hết phần nghe – kiểm tra lại đáp án'); $('#tNext').disabled = false; $('#tNextWhy')?.remove(); },
         });
         player.play(0);

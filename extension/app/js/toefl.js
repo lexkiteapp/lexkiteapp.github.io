@@ -442,11 +442,11 @@ Return ONLY JSON: {"score": number (holistic task score on a 0-5 scale, may use 
     let si = STAGES.findIndex(st => !(st.task in res)); // màn kế chưa làm
     if (si < 0) si = STAGES.length;
     const players = [], timers = []; let clk = null, ob = null, curSec = null;
-    document.body.classList.add('bare');
+    document.body.classList.add('bare', 'mk-on');
     window.onbeforeunload = () => t('Bạn đang làm bài thi – rời trang sẽ mất kết quả.');
-    App.cleanup = () => { players.forEach(p => p && p.stop()); timers.forEach(clearInterval); if (clk) clk.stop(); if (ob) ob.disconnect(); stopRec(); UI.stopSpeak(); if (UI.stopRecognize) UI.stopRecognize(); document.body.classList.remove('bare'); window.onbeforeunload = null; mock = null; };
+    App.cleanup = () => { players.forEach(p => p && p.stop()); timers.forEach(clearInterval); if (clk) clk.stop(); if (ob) ob.disconnect(); stopRec(); UI.stopSpeak(); if (UI.stopRecognize) UI.stopRecognize(); document.body.classList.remove('bare', 'mk-on'); window.onbeforeunload = null; mock = null; };
     const persist = () => store.set(runKey(n), JSON.stringify({ at: Date.now(), res }));
-    const bar = (right) => `<div class="mk-bar"><div class="row nowrap"><b>🎓 TOEFL Mock · ${t('Đề {n}', { n })}</b></div><div class="row nowrap">${right || ''}<a class="btn sm ghost" href="#/toefl/mock" data-confirm="${esc(t('Thoát bài thi?'))}">${t('Thoát')}</a></div></div>`;
+    const bar = (right) => `<div class="mk-bar"><div class="row nowrap"><b>${UI.glyph('🎓')} TOEFL Mock · ${t('Đề {n}', { n })}</b></div><div class="row nowrap">${right || ''}<a class="btn sm ghost" href="#/toefl/mock" data-confirm="${esc(t('Thoát bài thi?'))}">${t('Thoát')}</a></div></div>`;
     const secIdx = key => SECTIONS.findIndex(x => x.key === key);
     const stagePct = r => (r && r.pct) || 0;
     const startSection = () => {
