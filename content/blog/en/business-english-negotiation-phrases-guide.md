@@ -9,7 +9,7 @@ tags: [business-english, negotiation, bargaining, workplace-communication]
 keyword: "business english negotiation phrases"
 cover: path
 coverAlt: "Commercial negotiation learning path and business communication skills on Lexkite"
-publishAt: 2027-01-02T12:12:00+05:30
+publishAt: 2027-01-30T08:15:00+05:30
 factChecked: 2026-11-01
 author: Lexkite
 status: ready

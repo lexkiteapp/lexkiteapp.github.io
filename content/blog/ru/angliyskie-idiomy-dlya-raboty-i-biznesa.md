@@ -9,7 +9,7 @@ tags: [idiomy, business-english, rabota, slova]
 keyword: "английские идиомы для работы"
 cover: path
 coverAlt: "Инфографика об английских идиомах для работы и делового общения"
-publishAt: 2026-12-07T19:24:00+03:00
+publishAt: 2026-12-13T08:44:00+03:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

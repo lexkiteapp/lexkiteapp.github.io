@@ -9,7 +9,7 @@ tags: [conflict-resolution, business-english, workplace-communication, speaking]
 keyword: "iş hayatında ingilizce çatışma çözme"
 cover: path
 coverAlt: "Lexkite Havacılık operasyon ekibi iş hayatında İngilizce çatışma çözme teknikleri ve uzlaşma stratejilerini tartışıyor"
-publishAt: 2026-12-16T19:36:00+03:00
+publishAt: 2027-01-09T19:04:00+03:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

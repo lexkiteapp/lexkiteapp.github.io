@@ -9,7 +9,7 @@ tags: [star-method, interview-skills, business-english, speaking]
 keyword: "ingilizce mülakatta star tekniği"
 cover: path
 coverAlt: "Aday uluslararası bir mülakat panelinde STAR tekniğini kullanarak davranışsal sorulara güvenle yanıt veriyor"
-publishAt: 2026-12-13T12:33:00+03:00
+publishAt: 2026-12-31T09:25:00+03:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

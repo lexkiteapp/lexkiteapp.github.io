@@ -9,7 +9,7 @@ tags: [cam-xuc, tu-vung]
 keyword: "từ vựng tiếng anh về cảm xúc"
 cover: library
 coverAlt: "“Vocabulary library” trong Lexkite: các tab nguồn từ và những bộ từ cốt lõi có nhãn cấp độ"
-publishAt: 2026-12-27T21:26:00+07:00
+publishAt: 2027-02-09T21:02:00+07:00
 factChecked: 2026-10-15
 author: Lexkite
 status: ready

@@ -10,7 +10,7 @@ keyword: "customer service english phrases"
 cover: dict
 coverAlt: "Lexkite English dictionary entry with UK and US pronunciation, meaning, example sentence and a save to flashcards button"
 coverArt: {mood: cheer, icon: chat}
-publishAt: 2027-03-16T19:17:00+05:30
+publishAt: 2027-06-25T12:58:00+05:30
 factChecked: 2026-12-03
 qualityScore: 94
 author: Lexkite

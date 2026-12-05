@@ -9,7 +9,7 @@ tags: [ielts, reading, matching-headings, academic, b2]
 keyword: "ielts matching headings"
 cover: read-article
 coverAlt: "Texto de leitura do Lexkite com palavras-chave destacadas e lista de palavras ao lado"
-publishAt: 2027-01-04T19:42:00-03:00
+publishAt: 2027-03-07T07:09:00-03:00
 factChecked: 2026-11-11
 author: Lexkite
 qualityScore: 91

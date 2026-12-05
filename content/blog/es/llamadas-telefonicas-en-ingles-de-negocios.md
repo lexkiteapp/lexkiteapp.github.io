@@ -9,7 +9,7 @@ tags: [telephoning, ingles-de-negocios, llamadas, speaking]
 keyword: "llamadas telefónicas en inglés"
 cover: path
 coverAlt: "Ruta de aprendizaje para dominar las llamadas telefónicas de negocios en inglés en Lexkite"
-publishAt: 2026-12-18T21:43:00-06:00
+publishAt: 2027-01-15T12:50:00-06:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

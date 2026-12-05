@@ -9,7 +9,7 @@ tags: [idioms, business-english, office, vocabulary]
 keyword: "business english idioms in hindi"
 cover: path
 coverAlt: "ऑफिस और कॉर्पोरेट संचार के लिए आवश्यक Business English Idioms गाइड"
-publishAt: 2026-12-09T21:16:00+05:30
+publishAt: 2026-12-19T09:37:00+05:30
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

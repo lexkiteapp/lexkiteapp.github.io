@@ -14,7 +14,7 @@ factChecked: 2026-11-03
 author: Lexkite
 status: ready
 coverArt: {mood: cheer, icon: pen}
-publishAt: 2026-12-24T08:31:00+08:00
+publishAt: 2027-01-31T12:20:00+08:00
 quiz: [
   {
     q: "在项目截止日期中，缩写「EOD」通常指代什么具体含义？",

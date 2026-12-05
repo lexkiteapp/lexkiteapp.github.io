@@ -9,7 +9,7 @@ tags: [seyahat, pratik, diyaloglar, speaking]
 keyword: "seyahatte ingilizce kibar kalıplar"
 cover: phrases
 coverAlt: "Lexkite kalıp defterinde kaydedilen kalıplar ve örnek yapılar"
-publishAt: 2026-12-27T07:41:00+03:00
+publishAt: 2027-02-11T09:50:00+03:00
 factChecked: 2026-11-11
 author: Lexkite
 qualityScore: 90

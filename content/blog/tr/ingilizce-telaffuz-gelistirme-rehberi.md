@@ -9,7 +9,7 @@ tags: [telaffuz, phonetics, speaking, ipa]
 keyword: "ingilizce telaffuz için 4 haftalık plan"
 cover: practice-speak
 coverAlt: "Lexkite konuşma pratiği ekranında cut down on ifadesi ve mikrofon düğmesi"
-publishAt: 2026-12-26T12:56:00+03:00
+publishAt: 2027-02-08T21:02:00+03:00
 factChecked: 2026-11-11
 author: Lexkite
 qualityScore: 90

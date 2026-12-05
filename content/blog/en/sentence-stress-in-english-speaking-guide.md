@@ -9,7 +9,7 @@ tags: [sentence-stress, intonation, pronunciation, speaking]
 keyword: "sentence stress in english"
 cover: path
 coverAlt: "English learner practicing sentence stress and rhythm with acoustic waveform feedback"
-publishAt: 2027-01-12T09:02:00+05:30
+publishAt: 2027-02-19T19:03:00+05:30
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

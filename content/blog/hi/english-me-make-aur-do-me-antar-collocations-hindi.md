@@ -9,7 +9,7 @@ tags: [grammar, collocations, vocabulary, verbs]
 keyword: "make और do में अंतर"
 cover: practice
 coverAlt: "Lexkite खेल और अभ्यास: स्मार्ट लर्निंग, कार्ड मिलान, उच्चारण अभ्यास, क्विज़, डिक्टेशन और टेस्ट"
-publishAt: 2026-12-23T19:53:00+05:30
+publishAt: 2027-01-30T12:20:00+05:30
 factChecked: 2026-11-11
 author: Lexkite
 qualityScore: 90

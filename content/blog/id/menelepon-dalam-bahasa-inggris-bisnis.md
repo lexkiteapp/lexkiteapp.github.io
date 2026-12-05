@@ -9,7 +9,7 @@ tags: [telephoning, bahasa-inggris-bisnis, kantor, speaking]
 keyword: "menelepon dalam bahasa inggris bisnis"
 cover: path
 coverAlt: "Alur belajar percakapan telepon bisnis bahasa Inggris profesional di Lexkite"
-publishAt: 2026-12-18T12:46:00+07:00
+publishAt: 2027-01-15T12:50:00+07:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

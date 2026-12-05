@@ -14,7 +14,7 @@ factChecked: 2026-11-16
 author: Lexkite
 status: ready
 qualityScore: 92
-publishAt: 2027-02-16T07:48:00+07:00
+publishAt: 2027-07-12T07:52:00+07:00
 shots: [
   {id: s1, route: '#/dict/affect', crop: main},
   {id: s2, route: '#/usage/make', crop: main}

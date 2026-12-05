@@ -12,7 +12,7 @@ coverAlt: "صفحة TOEIC في Lexkite: تدريب حسب الجزء، واخت�
 qualityScore: 90
 factChecked: 2026-11-05
 author: Lexkite
-publishAt: 2027-01-02T08:24:00+03:00
+publishAt: 2027-03-01T19:28:00+03:00
 status: ready
 quiz: [
   {

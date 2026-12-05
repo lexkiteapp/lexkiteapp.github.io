@@ -9,7 +9,7 @@ tags: [business-report, business-eigo, report-kakikata, shokuba]
 keyword: "ビジネス英語レポートの書き方"
 cover: path
 coverAlt: "ビジネス英語レポートの書き方と英文報告書の標準構成インフォグラフィック"
-publishAt: 2026-12-27T19:49:00+09:00
+publishAt: 2027-02-11T09:50:00+09:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

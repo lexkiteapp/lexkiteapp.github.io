@@ -9,7 +9,7 @@ tags: [sentence-stress, intonation, pronunciation, speaking]
 keyword: "영어 문장 강세"
 cover: path
 coverAlt: "음향 파형 분석기를 확인하며 영어 문장 강세와 리듬을 집중 훈련하는 학습자"
-publishAt: 2026-12-23T08:15:00+09:00
+publishAt: 2027-01-28T08:09:00+09:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

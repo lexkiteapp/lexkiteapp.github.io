@@ -9,7 +9,7 @@ tags: [toeic, part-7, reading, time-management]
 keyword: "toeic part 7"
 cover: toeic
 coverAlt: "หน้า TOEIC ใน Lexkite: ข้อสอบจำลอง ฝึกแยกตาม Part และคำศัพท์ TSL"
-publishAt: 2027-01-03T07:36:00+07:00
+publishAt: 2027-03-04T20:25:00+07:00
 factChecked: 2026-11-05
 author: Lexkite
 status: ready

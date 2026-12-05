@@ -9,7 +9,7 @@ tags: [sentence-stress, intonation, pronunciation, speaking]
 keyword: "ingilizce cümle vurgusu"
 cover: path
 coverAlt: "Ses dalgaları eşliğinde İngilizce cümle vurgusu ve ritim çalışması yapan öğrenci"
-publishAt: 2026-12-09T20:34:00+03:00
+publishAt: 2026-12-19T09:37:00+03:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

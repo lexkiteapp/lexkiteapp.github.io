@@ -9,7 +9,7 @@ tags: [idioms, business-english, beruf, wortschatz]
 keyword: "englische redewendungen im beruf"
 cover: path
 coverAlt: "Infografik über englische Redewendungen im Beruf und Business-Vokabular"
-publishAt: 2026-12-14T07:45:00+01:00
+publishAt: 2027-01-03T07:18:00+01:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

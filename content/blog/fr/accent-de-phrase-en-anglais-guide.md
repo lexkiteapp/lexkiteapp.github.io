@@ -9,7 +9,7 @@ tags: [sentence-stress, intonation, pronunciation, speaking]
 keyword: "accent de phrase en anglais"
 cover: path
 coverAlt: "Apprenant travaillant le rythme et l'accent de phrase en anglais devant un spectre acoustique"
-publishAt: 2026-12-10T12:23:00+01:00
+publishAt: 2026-12-22T19:53:00+01:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

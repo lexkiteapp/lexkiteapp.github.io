@@ -9,7 +9,7 @@ tags: [grammar, collocations, vocabulary, verbs]
 keyword: "英语make和do的区别"
 cover: practice-match
 coverAlt: "Lexkite 配对页面：计时，把英文单词与词义配对"
-publishAt: 2026-12-29T09:17:00+08:00
+publishAt: 2027-02-15T08:34:00+08:00
 factChecked: 2026-11-11
 author: Lexkite
 qualityScore: 90

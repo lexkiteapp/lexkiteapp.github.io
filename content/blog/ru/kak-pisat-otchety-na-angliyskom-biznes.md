@@ -9,7 +9,7 @@ tags: [otchet, business-english, pismo, rabota]
 keyword: "как писать отчеты на английском"
 cover: path
 coverAlt: "Инфографика о том, как писать отчеты на английском языке в деловой среде"
-publishAt: 2026-12-14T19:04:00+03:00
+publishAt: 2027-01-03T07:18:00+03:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

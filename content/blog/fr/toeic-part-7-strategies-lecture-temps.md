@@ -9,7 +9,7 @@ tags: [toeic, part-7, reading, time-management]
 keyword: "toeic part 7"
 cover: path
 coverAlt: "Candidat s'entraînant pour le TOEIC Part 7 avec chronomètre et méthode de balayage visuel"
-publishAt: 2026-12-23T12:12:00+01:00
+publishAt: 2027-01-30T12:20:00+01:00
 factChecked: 2026-11-03
 author: Lexkite
 status: ready

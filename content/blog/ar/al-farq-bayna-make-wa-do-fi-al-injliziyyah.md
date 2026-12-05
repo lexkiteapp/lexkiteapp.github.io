@@ -9,7 +9,7 @@ tags: [grammar, collocations, vocabulary, verbs]
 keyword: "الفرق بين make و do في الإنجليزية"
 cover: mistakes
 coverAlt: "شاشة سجل الأخطاء في Lexkite: تجميع الأخطاء حسب المفردات والقواعد والقراءة والاستماع"
-publishAt: 2026-12-20T08:13:00+03:00
+publishAt: 2027-01-21T07:33:00+03:00
 factChecked: 2026-11-11
 author: Lexkite
 qualityScore: 90

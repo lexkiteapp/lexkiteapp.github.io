@@ -9,7 +9,7 @@ tags: [star-method, interview-skills, business-english, speaking]
 keyword: "英语面试star法则"
 cover: path
 coverAlt: "职场精英在跨国企业面试中运用STAR法则自信陈述项目经验与关键成果"
-publishAt: 2026-12-22T08:23:00+08:00
+publishAt: 2027-01-25T09:00:00+08:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

@@ -9,7 +9,7 @@ tags: [koshou, business-eigo, speaking, keiyaku]
 keyword: "英語 交渉 フレーズ"
 cover: path
 coverAlt: "ビジネス英語交渉と海外取引コミュニケーションスキルの学習ロードマップ"
-publishAt: 2026-12-21T20:38:00+09:00
+publishAt: 2027-01-24T09:00:00+09:00
 factChecked: 2026-11-01
 author: Lexkite
 status: ready

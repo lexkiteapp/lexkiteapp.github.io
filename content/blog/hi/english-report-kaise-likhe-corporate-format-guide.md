@@ -9,7 +9,7 @@ tags: [report-writing, business-english, office-skills, corporate]
 keyword: "english report kaise likhe"
 cover: path
 coverAlt: "English report kaise likhe: corporate format aur standard structure ka complete guide"
-publishAt: 2026-12-12T12:18:00+05:30
+publishAt: 2026-12-28T19:53:00+05:30
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

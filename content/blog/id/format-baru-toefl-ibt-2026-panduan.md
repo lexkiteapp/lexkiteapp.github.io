@@ -12,7 +12,7 @@ coverAlt: "Halaman latihan modul TOEFL iBT di Lexkite dengan tabel struktur tes 
 qualityScore: 91
 factChecked: 2026-11-05
 author: Lexkite
-publishAt: 2027-01-04T19:51:00+07:00
+publishAt: 2027-03-07T07:09:00+07:00
 status: ready
 quiz: [
   {

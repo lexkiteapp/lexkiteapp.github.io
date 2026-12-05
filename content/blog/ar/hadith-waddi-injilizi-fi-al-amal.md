@@ -9,7 +9,7 @@ tags: [small-talk, injiliziyyat-al-amal, muhadatha, tawasul]
 keyword: "small talk بالإنجليزية"
 cover: path
 coverAlt: "إنفوجرافيك لعبارات وإرشادات small talk بالإنجليزية في العمل"
-publishAt: 2026-12-10T21:55:00+03:00
+publishAt: 2026-12-22T19:53:00+03:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

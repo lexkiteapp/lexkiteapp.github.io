@@ -9,7 +9,7 @@ tags: [toeic, part-7, reading, time-management]
 keyword: "toeic part 7"
 cover: path
 coverAlt: "考生借助倒计时秒表与文本定位技巧训练TOEIC Part 7阅读理解"
-publishAt: 2026-12-18T20:29:00+08:00
+publishAt: 2027-01-13T09:41:00+08:00
 factChecked: 2026-11-03
 author: Lexkite
 status: ready

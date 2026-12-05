@@ -9,7 +9,7 @@ tags: [toeic, part-7, reading, time-management]
 keyword: "toeic part 7"
 cover: path
 coverAlt: "Candidato preparando-se para o TOEIC Part 7 com cronômetro e marcação de dados em textos"
-publishAt: 2027-01-02T08:58:00-03:00
+publishAt: 2027-03-01T19:28:00-03:00
 factChecked: 2026-11-03
 author: Lexkite
 status: ready

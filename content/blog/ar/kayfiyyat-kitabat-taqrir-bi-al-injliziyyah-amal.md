@@ -9,7 +9,7 @@ tags: [kitabat-taqrir, injiliziyyat-al-amal, kitaba, amal]
 keyword: "كيفية كتابة تقرير بالإنجليزية"
 cover: path
 coverAlt: "إنفوجرافيك يوضح كيفية كتابة تقرير بالإنجليزية في بيئة العمل وهيكل التقارير المؤسسية"
-publishAt: 2026-12-15T12:18:00+03:00
+publishAt: 2027-01-06T09:32:00+03:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

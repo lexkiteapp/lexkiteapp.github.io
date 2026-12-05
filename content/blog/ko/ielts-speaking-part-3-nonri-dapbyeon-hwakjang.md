@@ -9,7 +9,7 @@ tags: [speaking, part-3, ielts]
 keyword: "ielts speaking part 3"
 cover: speaking
 coverAlt: "Lexkite 스피킹 실전 연습실의 IELTS Part 3 심층 토론 질문과 고득점 모범 답안"
-publishAt: 2026-12-19T19:11:00+09:00
+publishAt: 2027-01-16T12:50:00+09:00
 factChecked: 2026-11-03
 author: Lexkite
 status: ready

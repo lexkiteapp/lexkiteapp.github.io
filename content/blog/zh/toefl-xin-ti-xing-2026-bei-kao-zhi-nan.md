@@ -12,7 +12,7 @@ coverAlt: "Lexkite托福备考界面：2026年新题型考试结构与各科目�
 qualityScore: 91
 factChecked: 2026-11-05
 author: Lexkite
-publishAt: 2027-01-01T19:01:00+08:00
+publishAt: 2027-02-24T21:06:00+08:00
 status: ready
 quiz: [
   {

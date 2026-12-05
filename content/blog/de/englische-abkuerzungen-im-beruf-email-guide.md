@@ -14,7 +14,7 @@ factChecked: 2026-11-03
 author: Lexkite
 status: ready
 coverArt: {mood: cheer, icon: pen}
-publishAt: 2026-12-13T19:03:00+01:00
+publishAt: 2026-12-31T09:25:00+01:00
 quiz: [
   {
     q: "Was bedeutet das Akronym EOD bei geschäftlichen Arbeitsfristen ganz genau?",

@@ -9,7 +9,7 @@ tags: [telephoning, is-ingilizcesi, telefon, speaking]
 keyword: "ingilizce telefon görüşmesi kalıpları"
 cover: path
 coverAlt: "Lexkite iş hayatında İngilizce telefon görüşmesi ustalık çalışma planı"
-publishAt: 2026-12-15T08:50:00+03:00
+publishAt: 2027-01-06T09:32:00+03:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

@@ -9,7 +9,7 @@ tags: [star-method, interview-skills, business-english, speaking]
 keyword: "เทคนิค star ภาษาอังกฤษ"
 cover: path
 coverAlt: "ผู้สมัครงานตอบคำถามสัมภาษณ์เชิงพฤติกรรมอย่างมั่นใจด้วยเทคนิค STAR ต่อหน้าคณะกรรมการบริษัทข้ามชาติ"
-publishAt: 2026-12-19T08:58:00+07:00
+publishAt: 2027-01-18T19:10:00+07:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

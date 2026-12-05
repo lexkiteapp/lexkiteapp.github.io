@@ -9,7 +9,7 @@ tags: [negociacion, business-english, ventas, speaking]
 keyword: "negociación en inglés frases"
 cover: path
 coverAlt: "Ruta de aprendizaje de negociación comercial y habilidades de comunicación profesional en Lexkite"
-publishAt: 2026-12-10T08:18:00-06:00
+publishAt: 2026-12-22T19:53:00-06:00
 factChecked: 2026-11-01
 author: Lexkite
 status: ready

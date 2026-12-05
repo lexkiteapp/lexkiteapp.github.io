@@ -9,7 +9,7 @@ tags: [grammar, relative-clauses, writing, b1]
 keyword: "relative clauses"
 cover: grammar
 coverAlt: "Jalur tata bahasa IELTS di Lexkite: bab, 12 tenses, level A1–B2, dan latihan campuran"
-publishAt: 2026-12-28T20:50:00+07:00
+publishAt: 2027-02-14T08:34:00+07:00
 factChecked: 2026-11-11
 author: Lexkite
 qualityScore: 91

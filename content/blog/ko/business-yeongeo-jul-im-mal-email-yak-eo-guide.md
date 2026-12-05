@@ -14,7 +14,7 @@ factChecked: 2026-11-05
 author: Lexkite
 status: ready
 coverArt: {mood: cheer, icon: pen}
-publishAt: 2027-01-01T19:01:00+09:00
+publishAt: 2027-02-24T21:06:00+09:00
 quiz: [
   {
     q: "서울 본사 직원이 뉴욕 동료에게 \"Please send it by EOD Friday.\"라고 썼습니다. 오해를 가장 확실히 줄이는 방법은 무엇인가요?",

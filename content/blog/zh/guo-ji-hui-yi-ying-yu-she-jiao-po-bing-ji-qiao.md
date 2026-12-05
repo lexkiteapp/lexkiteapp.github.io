@@ -9,7 +9,7 @@ tags: [networking, business-english, workplace-communication, speaking]
 keyword: "国际会议与行业峰会英语社交破冰技巧"
 cover: path
 coverAlt: "Lexkite 芯片与半导体工程师在国际技术峰会上实践英语社交破冰技巧"
-publishAt: 2026-12-10T07:25:00+08:00
+publishAt: 2026-12-20T09:37:00+08:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

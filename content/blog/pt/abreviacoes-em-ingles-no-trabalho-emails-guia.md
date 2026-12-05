@@ -14,7 +14,7 @@ factChecked: 2026-11-03
 author: Lexkite
 status: ready
 coverArt: {mood: cheer, icon: pen}
-publishAt: 2026-12-20T08:42:00-03:00
+publishAt: 2027-01-21T07:33:00-03:00
 quiz: [
   {
     q: "O que significa com precisão a sigla EOD em prazos de entrega corporativos?",

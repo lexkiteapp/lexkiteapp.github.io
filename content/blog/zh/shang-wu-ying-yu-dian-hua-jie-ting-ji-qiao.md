@@ -9,7 +9,7 @@ tags: [telephoning, shang-wu-ying-yu, dian-hua, speaking]
 keyword: "商务英语电话接听技巧"
 cover: path
 coverAlt: "Lexkite商务英语电话沟通技巧全套进阶学习路径"
-publishAt: 2026-12-13T20:28:00+08:00
+publishAt: 2026-12-29T19:53:00+08:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

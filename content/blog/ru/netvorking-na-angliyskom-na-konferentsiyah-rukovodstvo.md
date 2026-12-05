@@ -9,7 +9,7 @@ tags: [networking, business-english, workplace-communication, speaking]
 keyword: "нетворкинг на английском на конференциях"
 cover: path
 coverAlt: "Lexkite инженеры умных сетей и промышленной автоматизации обсуждают нетворкинг на английском на конференциях"
-publishAt: 2026-12-16T20:22:00+03:00
+publishAt: 2027-01-09T19:04:00+03:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

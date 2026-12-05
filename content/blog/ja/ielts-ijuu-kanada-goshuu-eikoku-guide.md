@@ -9,7 +9,7 @@ tags: [ielts, ijuu, ielts-general, working-holiday]
 keyword: "ielts 移住"
 cover: goal
 coverAlt: "Lexkiteの目標設定画面。試験の種類、目標スコア、試験日、週あたりの学習時間を設定できる"
-publishAt: 2027-01-05T21:21:00+09:00
+publishAt: 2027-03-10T12:21:00+09:00
 factChecked: 2026-11-05
 qualityScore: 93
 author: Lexkite

@@ -9,7 +9,7 @@ tags: [modismos, business-english, trabajo, vocabulario]
 keyword: "modismos en inglés para el trabajo"
 cover: path
 coverAlt: "Infografía sobre modismos en inglés para el trabajo y comunicación corporativa"
-publishAt: 2026-12-20T21:45:00-06:00
+publishAt: 2027-01-21T07:33:00-06:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

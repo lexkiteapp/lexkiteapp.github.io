@@ -9,7 +9,7 @@ tags: [negociacao, business-english, carreira, speaking]
 keyword: "negociação em inglês frases"
 cover: path
 coverAlt: "Roteiro de estudos de negociação empresarial em inglês e comunicação corporativa no Lexkite"
-publishAt: 2026-12-19T09:25:00-03:00
+publishAt: 2027-01-18T19:10:00-03:00
 factChecked: 2026-11-01
 author: Lexkite
 status: ready

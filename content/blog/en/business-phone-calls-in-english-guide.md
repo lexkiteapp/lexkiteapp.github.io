@@ -9,7 +9,7 @@ tags: [telephoning, business-english, workplace, speaking]
 keyword: "business phone calls in english"
 cover: path
 coverAlt: "Learning path for mastering professional workplace phone communication on Lexkite"
-publishAt: 2027-01-04T07:20:00+05:30
+publishAt: 2027-02-03T20:25:00+05:30
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

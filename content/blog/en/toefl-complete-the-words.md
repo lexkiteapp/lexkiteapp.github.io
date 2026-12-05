@@ -42,7 +42,7 @@ quiz: [
     explain: "An answer counts only when the word is spelled correctly. Knowing the word is not enough; you must produce every letter."
   }
 ]
-publishAt: 2026-12-11T07:29:00+05:30
+publishAt: 2026-12-17T19:53:00+05:30
 ---
 **TOEFL Complete the Words** is the first task in the Reading section of the TOEFL iBT format used since 21 January 2026. You see a short academic paragraph in which some words are cut in half: the first part of the word is shown, and you type the missing letters. It looks like a spelling game, but it actually tests three things at once: grammar in context, active vocabulary and accurate spelling. Because it is new, many prep books ignore it, and many test takers lose easy points.
 

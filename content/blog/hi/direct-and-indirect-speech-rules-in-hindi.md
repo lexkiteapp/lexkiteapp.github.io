@@ -9,7 +9,7 @@ tags: [grammar, reported-speech, narration, tenses, b1]
 keyword: "direct and indirect speech in hindi"
 cover: grammar
 coverAlt: "Lexkite व्याकरण मॉड्यूल: IELTS व्याकरण के अध्याय, 12 tense और मिश्रित अभ्यास"
-publishAt: 2026-12-21T21:31:00+05:30
+publishAt: 2027-01-24T09:00:00+05:30
 factChecked: 2026-11-11
 author: Lexkite
 qualityScore: 91
