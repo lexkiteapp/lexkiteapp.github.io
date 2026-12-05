@@ -2,11 +2,12 @@
 // KHÔNG nằm trong npm test. CI: .github/workflows/ads-demo.yml (workflow_dispatch + hằng tuần). Không bao giờ dùng ô thật ở đây.
 // Kiểm: rewardedSlotReady (có fill) · lớp phủ hiện · ghi lại granted (demo có thể cần xem hết) · CLS = 0 · đi đúng đường vỏ Ads.rewarded → run.js → GPT.
 import fs from 'node:fs';
+import { apiOffline } from './lib/api-offline.mjs';
 const OUT = process.env.ADS_DEMO_OUT || 'ads-demo-out';
 fs.mkdirSync(OUT, { recursive: true });
 const pw = await import('playwright');
 // Google Chrome thật (channel 'chrome'): Chromium của Playwright thiếu codec H.264 → video demo không chạy, không bao giờ tới rewardedSlotGranted
-const browser = await pw.chromium.launch({ channel: 'chrome', args: ['--autoplay-policy=no-user-gesture-required'] });
+const browser = apiOffline(await pw.chromium.launch({ channel: 'chrome', args: ['--autoplay-policy=no-user-gesture-required'] }));
 let fails = 0, n = 0; const ok = (c, m) => { n++; console.log((c ? '✓ ' : '✗ ') + m); if (!c) fails++; };
 const page = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="/css/style.css"></head>
 <body><main id="view"><h1>Result</h1><p>${'You got 7 of 10 right. '.repeat(30)}</p><button id="go" class="btn primary">Watch video to retry</button><p id="below">${'Keep going with your review queue. '.repeat(30)}</p></main>

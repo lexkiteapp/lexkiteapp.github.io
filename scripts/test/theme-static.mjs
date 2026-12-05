@@ -5,6 +5,7 @@
 import fs from 'node:fs'; import path from 'node:path'; import { createRequire } from 'node:module';
 import { chromium } from 'playwright';
 import { THEME_COLOR } from '../lib/site-layout.mjs';
+import { apiOffline } from './lib/api-offline.mjs';
 const require = createRequire(import.meta.url), AXE = fs.readFileSync(require.resolve('axe-core'), 'utf8');
 const args = process.argv.slice(2), opt = k => args.includes(k) ? args[args.indexOf(k) + 1] : null;
 const ROOT = path.resolve(args.find((a, i) => !a.startsWith('--') && !/^--/.test(args[i - 1] || '')) || (fs.existsSync('dist') ? 'dist' : 'web'));
@@ -22,7 +23,7 @@ const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 
 // Phục vụ file qua page.route (không mở cổng mạng – chạy được cả trong sandbox); mọi host khác bị chặn (0 mạng ngoài: quảng cáo/phân tích/CDN)
 const BASE = 'http://lexkite.test', fileOf = u => { let p = decodeURIComponent(new URL(u).pathname); if (p.endsWith('/')) p += 'index.html'; let f = path.join(ROOT, p); if (!fs.existsSync(f) && fs.existsSync(f + '.html')) f += '.html'; return f.startsWith(ROOT) && fs.existsSync(f) && !fs.statSync(f).isDirectory() ? f : null; };
 const serve = (ctx, base = BASE) => ctx.route('**/*', r => { const u = r.request().url(); if (!u.startsWith(base)) return r.abort(); const f = fileOf(u); return f ? r.fulfill({ status: 200, contentType: TYPES[path.extname(f)] || 'application/octet-stream', body: fs.readFileSync(f) }) : r.fulfill({ status: 404, body: '' }); });
-const browser = await chromium.launch(args.includes('--chrome') ? { channel: 'chrome' } : {});
+const browser = apiOffline(await chromium.launch(args.includes('--chrome') ? { channel: 'chrome' } : {}));
 // Tràn ngang: số px + phần tử sâu nhất thò ra ngoài (để sửa đúng chỗ)
 const OVER = () => { const W = document.documentElement.clientWidth, d = document.documentElement.scrollWidth - W; if (d <= 0) return ''; const o = [...document.body.querySelectorAll('*')].filter(e => { const r = e.getBoundingClientRect(); return r.width && r.right > W + 1 && ![...e.children].some(c => c.getBoundingClientRect().right > W + 1); }).slice(0, 3).map(e => `${e.tagName.toLowerCase()}${e.className && typeof e.className === 'string' ? '.' + e.className.trim().split(/\s+/).join('.') : ''}→${Math.round(e.getBoundingClientRect().right)}`); return `tràn ngang ${d}px (${o.join(', ')})`; };
 const bad = [], lum = c => { const m = (c.match(/[\d.]+/g) || []).map(Number); const [r, g, b] = m.slice(0, 3).map(v => { v /= 255; return v <= .03928 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4; }); return .2126 * r + .7152 * g + .0722 * b; };

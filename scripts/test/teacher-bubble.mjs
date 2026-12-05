@@ -8,6 +8,7 @@
 import fs from 'node:fs'; import path from 'node:path'; import { createRequire } from 'node:module';
 const require = createRequire(import.meta.url);
 import { fileURLToPath } from 'node:url';
+import { apiOffline } from './lib/api-offline.mjs';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..'), W = p => path.join(ROOT, 'web', p);
 const STATIC = process.argv.includes('--static'), OUT = process.argv.includes('--out') ? process.argv[process.argv.indexOf('--out') + 1] : 'out/teacher-bubble';
 const res = []; let bad = 0;
@@ -68,7 +69,7 @@ body{margin:0;background:var(--bg);font-family:system-ui,sans-serif}#row{display
 window.__cls=0;window.__clsSrc=[];new PerformanceObserver(l=>{for(const e of l.getEntries())if(!e.hadRecentInput){window.__cls+=e.value;for(const s of e.sources||[])window.__clsSrc.push((s.node&&(s.node.id||s.node.className||s.node.nodeName))+' '+JSON.stringify([s.previousRect.x,s.previousRect.y,s.previousRect.width,s.previousRect.height])+'→'+JSON.stringify([s.currentRect.x,s.currentRect.y,s.currentRect.width,s.currentRect.height]))}}).observe({type:'layout-shift',buffered:true});</script>
 <script src="js/characters.js"></script><script src="js/teacher-slot.js"></script><script src="js/call/cues.js"></script><script src="js/teacher-bubble.js"></script>
 <script>document.querySelector('[data-tch]').innerHTML=Chars.slot('ama',{size:'m',hip:true,lazy:false,style:'margin-left:auto'});</script>`;
-  const browser = await chromium.launch({ args: ['--autoplay-policy=no-user-gesture-required'] });
+  const browser = apiOffline(await chromium.launch({ args: ['--autoplay-policy=no-user-gesture-required'] }));
   const open = async (o = {}) => {
     const ctx = await browser.newContext({ viewport: { width: o.w || 360, height: 640 }, deviceScaleFactor: 2, reducedMotion: o.reduce ? 'reduce' : 'no-preference', colorScheme: o.dark ? 'dark' : 'light' });
     await ctx.addInitScript(() => { try { localStorage.setItem('lk.tb', '1'); } catch (e) { /* bỏ qua */ } }); // bật gõ chữ/rig trong trình duyệt tự động hóa (mặc định tắt để các cổng khác ổn định)

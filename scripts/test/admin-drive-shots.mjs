@@ -3,8 +3,9 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { createRequire } from 'node:module';
+import { apiOffline } from './lib/api-offline.mjs';
 let pw; try { pw = await import('playwright'); } catch (e) { console.log('admin-drive-shots: playwright not installed – skipped'); process.exit(0); }
-const browser = await pw.chromium.launch().catch(e => { console.log('admin-drive-shots: no browser – skipped (' + String(e).split('\n')[0] + ')'); return null; });
+const browser = apiOffline(await pw.chromium.launch().catch(e => { console.log('admin-drive-shots: no browser – skipped (' + String(e).split('\n')[0] + ')'); return null; }));
 if (!browser) process.exit(0);
 const VPS = [['desktop', { width: 1280, height: 900 }], ['phone', { width: 390, height: 844 }]], STATES = ['list', 'clean'], THEMES = ['light', 'dark'];
 if (process.argv[2] === '--compare') {
