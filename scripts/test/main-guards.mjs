@@ -103,4 +103,7 @@ ok(queueAlert({ running: 17, queued: 37 }) && /KHÔNG phải thiếu runner/.tes
     ok(reportable(three, now3) && !reportable([F('failure', '2026-11-24T11:00:00Z'), F('success', '2026-11-24T10:00:00Z')], now3) && reportable([F('failure', '2026-11-20T00:00:00Z')], now3), 'reportable: ≥2 lượt đỏ liền (frame-consistency 24/11) hoặc > 24 giờ; 1 lượt đỏ mới thì chưa');
     ok(hasIssue([{ title: 'main đỏ > 24 giờ: x' }], 'x'), 'issue cũ (tiêu đề > 24 giờ) vẫn khớp – không mở lặp'); }
   const y = fs.readFileSync('.github/workflows/main-red-retry.yml', 'utf8'); ok(/main-red-age\.mjs/.test(y) && /issues: write/.test(y), 'workflow chạy sweep với quyền issues:write'); }
+{ const { quotaSkip } = await import('../ci/guards.mjs'); const rl = { status: 403, message: 'GET /issues → 403 API rate limit exceeded for installation' };
+  ok(quotaSkip('main-red', rl) && quotaSkip('budget', rl), 'hết hạn mức: main-red/budget chỉ cảnh báo');
+  ok(!quotaSkip('wip', rl) && !quotaSkip('budget', { status: 403, message: 'Resource not accessible by integration' }) && !quotaSkip('budget', new Error('x')), 'lỗi khác vẫn đỏ'); }
 console.log(`✓ main-guards: ${n} kiểm tra đạt (tự revert check rẻ, kiểm lại trên main mới, không đốt runner khi main đỏ, chống dispatch trùng)`);

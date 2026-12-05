@@ -161,4 +161,9 @@ async function main() {
     const r = await staleCiRun((p, o) => api(p, o)); console.log(r.md);
   } else { console.error('dùng: guards.mjs lane|main-red|budget|wip|web-daily|yield-streak|stale-ci'); process.exit(2); }
 }
-if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) main().catch(e => { console.error('::error::guards: ' + e.message); process.exit(1); });
+/** Hết hạn mức API ở máy gác báo cáo cuối lượt (main-red/budget) → chỉ cảnh báo: không làm đỏ Prod release, lượt push sau đồng bộ lại issue. Lỗi khác (kể cả 403 thiếu quyền) vẫn đỏ. */
+export const quotaSkip = (cmd, e) => ['main-red', 'budget'].includes(cmd) && [403, 429].includes(e?.status) && /rate limit/i.test(e.message);
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) main().catch(e => {
+  if (quotaSkip(process.argv[2], e)) return console.log(`::warning::guards ${process.argv[2]}: hết hạn mức GitHub API – bỏ lượt này, lượt sau đồng bộ lại`);
+  console.error('::error::guards: ' + e.message); process.exit(1);
+});
