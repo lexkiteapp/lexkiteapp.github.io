@@ -5,13 +5,14 @@
 // CI: .github/workflows/admin-guard.yml (bước "Thẻ Nền tảng").
 import fs from 'node:fs'; import path from 'node:path'; import { createRequire } from 'node:module';
 import { FX } from './fixtures/admin-fx.mjs';
+import { apiOffline } from './lib/api-offline.mjs';
 let pw; try { pw = await import('playwright'); } catch (e) { console.log('admin-plat-shots: playwright chưa cài – bỏ qua'); process.exit(0); }
 const require = createRequire(import.meta.url);
 let AXE = ''; try { AXE = fs.readFileSync(require.resolve('axe-core/axe.min.js'), 'utf8'); } catch (e) { /* thiếu axe-core → báo lỗi ở tag=after */ }
 const CONFIGS = [[360, 'light', 'vi'], [360, 'dark', 'vi'], [390, 'light', 'en'], [390, 'dark', 'en']];
 // Khổ web (máy tính): chỉ chụp + gác biểu đồ 14 ngày & tràn ngang (thẻ Nền tảng nằm trong lưới nhiều cột – gác 1 cột chỉ ở điện thoại)
 const DESK = [[1280, 'dark', 'vi'], [1280, 'light', 'en']];
-const browser = await pw.chromium.launch();
+const browser = apiOffline(await pw.chromium.launch());
 const name = (w, th, l) => `plat-${w}-${th}-${l}.png`;
 
 if (process.argv[2] === '--compare') {
