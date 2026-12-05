@@ -42,6 +42,8 @@
 
 - **Đo 4–5/12 (#3076, 23 giờ, zone `httpRequestsAdaptiveGroups`)**: `/api/*` 30,8k – dictlookup 13,1k · notices 5,5k · push 4,7k · hit 2,4k · drive 1,9k. 13,6k (44 %) là UA HeadlessChrome: trang localhost trong CI gọi `https://lexkite.com/api`. Sửa: script trình duyệt chạy trên PR bọc `apiOffline()` (`scripts/test/lib/api-offline.mjs`, cổng `no-prod-hosts.mjs`); không chặn DNS apex vì trang còn tải `packs/`, `i18n/content/` từ đó. Pages Functions báo 90,7k cùng kỳ: phần chênh ≈ 58k không tách được theo đường dẫn (dataset không có path; đo bằng `wrangler pages deployment tail <id>`).
 
+- **R2 đo 5/12** (9,96 GB; chỉ XOÁ khi chủ duyệt): words 4,66 (đang phục vụ, giữ) · audio-cdn 2,42 · media-cdn 1,89 · kl-print-files 0,50 (dự án khác, là bucket duy nhất còn tăng: 0,01 → 0,50 GB từ 30/11) · report-shots 0,49. Không có PUT vào các bucket LexKite sau 2/12. Ứng viên: `audio/l` + `audio/w` trong audio-cdn 2,15 GB (bản chép của kho GitHub, hiện không gắn tên miền) · media-cdn tới 1,89 GB (cần đối chiếu từng thư mục với nguồn GitHub trước, `blog/p` có thể chỉ ở R2) · report-shots `ci-shots/pr*` tới 0,49 GB (đóng băng nên cũng ngừng tự dọn). **KHÔNG xoá** `audio-cdn/kokoro/` (258 MB, chỉ có ở R2); hiện `audio.lexkite.com/kokoro/…` trả 404 vì tên miền đã về Worker (Worker chỉ phục vụ `/audio/*.mp3`).
+
 ## 4. Ngưỡng nâng gói & việc của chủ (guard KHÔNG tự nâng)
 | Khi | Việc |
 |---|---|
