@@ -5,10 +5,10 @@
   "repo": "mrquyenbkpro/lexkite-backup",
   "files": {
    "d1/lexkite-d1-main.bak.ndjson": {
-    "sha256": "90155502f94fe2742b9171091f7f5eed79ab42110d8c2409bc1cce864212d41f",
-    "size": 4183573,
-    "src": "lexkite-d1-main-20261203.bak.ndjson",
-    "at": "2026-12-03T21:15:41.041Z"
+    "sha256": "9685c310dc3696704c5b9d236c1ee45654ec71d46124fe3d1eb0d29ee27d8dfe",
+    "size": 4268997,
+    "src": "lexkite-d1-main-20261205.bak.ndjson",
+    "at": "2026-12-05T09:01:34.448Z"
    },
    "code/full.bundle": {
     "sha256": "6e3b14cb331780346ec2dd97777ce4c550e6bebba1d524213f91abd40a51aedf",
@@ -17,10 +17,10 @@
     "at": "2026-12-03T21:17:43.656Z"
    },
    "code/main-inc.bundle": {
-    "sha256": "0ce70e59918056eb394ca1e16dd378092d1ce2931465ec03bf6dfea4f6bc0890",
-    "size": 55042943,
-    "src": "lexkite-main-20261204-1215.inc.bundle",
-    "at": "2026-12-04T15:16:05.603Z"
+    "sha256": "4ed05b078efc185f7002a425c689e6e8a707ff573842870f15f0993c2f0973dd",
+    "size": 84610437,
+    "src": "lexkite-main-20261205-0818.inc.bundle",
+    "at": "2026-12-05T09:01:45.554Z"
    },
    "releases/android-aab/lexkite-1.1.0-2362.aab": {
     "sha256": "184ad36940fe2a03575529935639ad5a8df83d9d856d962567e94f22508a8441",
@@ -39,12 +39,6 @@
     "size": 20473187,
     "src": "lexkite-addon-2.7.1306-run17.zip",
     "at": "2026-12-03T21:19:50.984Z"
-   },
-   "releases/android-aab/lexkite-1.1.0-2381.aab": {
-    "sha256": "a6e94d7744e74e8e58bd1921409551a607bd8f217b323ed9b4a47cde24dc3585",
-    "size": 85972094,
-    "src": "lexkite-1.1.0-2381.aab",
-    "at": "2026-12-04T15:16:48.055Z"
    },
    "releases/addon-zip/lexkite-addon-2.7.1330-run19.zip": {
     "sha256": "1212ad07208a290414c09e99943f9767803ee67cb0f9d3dca904be67970f230c",
@@ -1155,8 +1149,14 @@
     "size": 130651,
     "src": "2026-11-01-age-be-cover.jpg",
     "at": "2026-12-04T15:30:37.839Z"
+   },
+   "releases/android-aab/lexkite-1.1.0-2404.aab": {
+    "sha256": "434386a6a46664ad4b5d5b26b7e9e9408348efdfe8503cc5e448c3754c9d66ed",
+    "size": 86300432,
+    "src": "lexkite-1.1.0-2404.aab",
+    "at": "2026-12-05T09:02:19.965Z"
    }
   }
  },
- "updated": "2026-12-04T15:30:39.298Z"
+ "updated": "2026-12-05T09:02:21.374Z"
 }

@@ -959,6 +959,7 @@
 "Đã thêm {n} từ tiếng Nhật vào Sổ từ":"{n} kata bahasa Jepang ditambahkan ke daftar katamu",
 "Đã thêm {n} từ tiếng Pháp vào Sổ từ":"{n} kata bahasa Prancis ditambahkan ke daftar katamu",
 "Đã thêm {n} từ tiếng Tây Ban Nha vào Sổ từ":"{n} kata bahasa Spanyol ditambahkan ke daftar katamu",
+"Đã thêm {n} từ tiếng Đức vào Sổ từ":"{n} kata bahasa Jerman ditambahkan ke daftar katamu",
 "Đã tạo bộ “{d}” với {n} thẻ":"Membuat dek “{d}” dengan kartu {n}.",
 "Đã tải {done}/{total} · {mb} MB":"Terunduh {done}/{total} · {mb} MB",
 "Đã tắt tô sáng":"Sorotan dimatikan",

@@ -959,6 +959,7 @@
 "Đã thêm {n} từ tiếng Nhật vào Sổ từ":"Se añadieron {n} palabras en japonés a tu lista de palabras",
 "Đã thêm {n} từ tiếng Pháp vào Sổ từ":"Se añadieron {n} palabras en francés a tu lista de palabras",
 "Đã thêm {n} từ tiếng Tây Ban Nha vào Sổ từ":"Se añadieron {n} palabras en español a tu lista de palabras",
+"Đã thêm {n} từ tiếng Đức vào Sổ từ":"Se añadieron {n} palabras en alemán a tu lista de palabras",
 "Đã tạo bộ “{d}” với {n} thẻ":"Creó el mazo “{d}” con {n} cartas",
 "Đã tải {done}/{total} · {mb} MB":"Descargado {done}/{total} · {mb} MB",
 "Đã tắt tô sáng":"Resaltado desactivado",
