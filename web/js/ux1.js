@@ -284,8 +284,7 @@
   App.todayTL = async o => {
     if (!on() || !self.ST2 || !ST2.today) return null;
     const tok = location.hash, b = await homeBase(); if (location.hash !== tok) return null;
-    const d = Object.assign(b, o, { c: Object.assign(b.c, o.c), x: { p: null }, s: [], xpReady: '', noEx: 1 }); tlD = [tok, d]; rail(); // cột phải desktop cũng theo ngôn ngữ đích
-    return mountToday(d, null, 0, o.mood);
+    return mountToday(Object.assign(b, o, { c: Object.assign(b.c, o.c), x: { p: null }, s: [], xpReady: '' }), null, 0, o.mood);
   };
   async function home2(o) {
     const tok = location.hash, { demo, fresh, Q, P, at, n, u, nodes, tp, xpTo, nxMin } = o;
@@ -331,7 +330,6 @@
   try { matchMedia('(min-width: 1024px)').addEventListener('change', () => { if (on() && document.querySelector('.v2s-today, .v2s-today-desk') && App.route) (matchMedia('(min-width: 1024px)').matches && !ST2['today-desk'] ? App.need('u1home').catch(() => {}) : Promise.resolve()).then(() => App.route()); }); } catch (e) { /* trình duyệt cũ */ }
 
   // ---------- Cột phải (máy tính ≥ 1024 px) ----------
-  let tlD = null; // [hash, dữ liệu] Hôm nay ngôn ngữ đích gần nhất
   function rail() {
     const r = document.getElementById('ux1Rail'); if (!r) return;
     if (document.body.classList.contains('focus') || !matchMedia('(min-width: 1024px)').matches) { r.innerHTML = ''; return; }
@@ -339,10 +337,10 @@
     const tail = () => { if (App.getApp) App.getApp(r).then(() => { if (window.LKExt) LKExt.scan(r); }).catch(() => {}); };
     if (self.ST2 && ST2['today-rail']) { // 🎨 Stitch v2 cột phải (desk Home v2)
       const tok = r.dataset.tok = String(Date.now() + Math.random());
-      (tlD && tlD[0] === location.hash ? Promise.resolve(tlD[1]) : homeBase()).then(b => { if (r.dataset.tok !== tok || !document.body.contains(r)) return;
+      homeBase().then(b => { if (r.dataset.tok !== tok || !document.body.contains(r)) return;
         const o = ST2['today-rail'](b);
         r.innerHTML = `<div class="v2s-today-rail"><div class="${o.root.replace(/\bmin-h-screen\b/, '')}">${o.main}</div></div><div id="ux1League"></div>${promo}`;
-        const v = r.firstElementChild; ST2.css && ST2.css('today-rail', v); if (b.noEx) v.querySelectorAll('[data-blk="exam"]').forEach(x => x.remove()); prune(v); fillLeague(v, document.getElementById('ux1League')); tail();
+        const v = r.firstElementChild; ST2.css && ST2.css('today-rail', v); prune(v); fillLeague(v, document.getElementById('ux1League')); tail();
       }).catch(() => {});
       return;
     }
