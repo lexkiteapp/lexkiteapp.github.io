@@ -16,4 +16,6 @@ const mk = (shaOf, plan) => { const ups = []; return { ups, deps: { dir, api: as
   ok((await retryRead(slow, { wait: 0 })) === 'ok' && n === 3, 'lời gọi đọc quá giờ được thử lại');
   let bad = false; await retryRead(() => { throw Object.assign(new Error('x'), { name: 'TimeoutError' }); }, { wait: 0 }).catch(() => { bad = true; }); ok(bad, 'hết lượt thử vẫn ném lỗi'); }
 ok(/g\.size > \+b\.max_file/.test(fs.readFileSync('functions/api/drive.js', 'utf8')), 'máy chủ bỏ qua file lớn khi có max_file');
+{ const src = fs.readFileSync('functions/api/drive.js', 'utf8'), body = src.slice(src.indexOf('async repair(db, b'), src.indexOf('async render_link('));
+  ok(body.length > 0 && !/WHERE sha256 = \?/.test(body), 'repair không hỏi D1 từng file (861 file → 524)'); }
 if (fails) { console.error(fails + ' lỗi'); process.exit(1); } console.log('✓ drive-repair: chép bù file lớn qua CI, kiểm sha256'); process.exit(0);
