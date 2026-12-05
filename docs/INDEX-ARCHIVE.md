@@ -85,3 +85,8 @@
 - [chon-cta-khu-b](specs/chon-cta-khu-b.md) — Một kiểu chọn (.on) + một CTA chính/màn (khu B rà soát 23/11); đọc khi: sửa chip/tab/thẻ chọn hoặc nút chính
 - [research/vocab-top1-2311.md](research/vocab-top1-2311.md) — Kế hoạch kho từ vựng EN + ảnh theo nghĩa lên top-1 (23/11), số đo vocab-stats; đọc khi: làm kho từ/ảnh nghĩa
 - [Vượt Duolingo về giữ chân](research/beat-duolingo-retention.md) — nghiên cứu các đòn giữ chân người học (streak, mục tiêu ngày, thích ứng); đọc khi nâng UX học/giữ chân
+
+## Đặc tả (chuyển nguyên văn từ INDEX.md 05/12)
+- [audio-quality](specs/audio-quality.md) — Chất lượng giọng đọc/phát âm/nghe: điểm hiện tại theo mảng (~64/100), 5 nâng cấp $0 lên 100, có nên dùng ElevenLabs (giá, điều khoản); đọc khi: sửa giọng đọc, chấm phát âm, nghe hoặc cân nhắc TTS trả phí
+- [ci-fast-lane](specs/ci-fast-lane.md) — CI làn nhanh + nặng một lần: PR chỉ chạy làn nhanh (≤10 phút), việc nặng chạy một lần trong merge queue, không bỏ check nào; đọc khi: sửa merge-queue.yml, required-gate, heavy-gate, thêm workflow nặng
+- [media-one-source](specs/media-one-source.md) — Một kịch bản → 4 đầu ra (video nhúng, dọc, podcast MP3+RSS, truyện đọc): ánh xạ, QC, chỗ đặt trong app, thước đo; đọc khi thêm đầu ra media từ kịch bản
