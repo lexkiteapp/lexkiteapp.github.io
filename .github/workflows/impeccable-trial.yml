@@ -1,0 +1,36 @@
+# Thử máy dò UI impeccable (chỉ báo cáo, không phải cổng, không gộp main).
+name: Thử impeccable
+on:
+  push:
+    branches: [claude/impeccable-trial]
+permissions:
+  contents: read
+env:
+  DO_NOT_TRACK: '1'
+  IMPECCABLE_NO_TELEMETRY: '1'
+  IMPECCABLE_NO_UPDATE_CHECK: '1'
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm i --prefix "$RUNNER_TEMP/imp" --ignore-scripts impeccable@4.13.2
+      - name: Quét mã nguồn web/
+        shell: bash {0}
+        run: |
+          mkdir -p out
+          "$RUNNER_TEMP/imp/node_modules/.bin/impeccable" detect --json web/ > out/source.json 2> out/source.err; echo "source exit $?" | tee out/exit.txt
+      - name: Quét trang chạy thật 390x844
+        shell: bash {0}
+        run: |
+          python3 -m http.server 8080 -d web >/dev/null 2>&1 & sleep 2
+          for p in "" en/ app/; do n=${p%/}; n=${n:-home}; timeout 240 "$RUNNER_TEMP/imp/node_modules/.bin/impeccable" detect --json --viewport 390x844 "http://127.0.0.1:8080/$p" > out/url-$n.json 2> out/url-$n.err; echo "$n exit $?" | tee -a out/exit.txt; done
+      - name: Tóm tắt
+        run: |
+          head -c 1500 out/*.err; for f in out/*.json; do echo "== $f $(wc -c < $f)B"; head -c 1500 $f; echo; done
+      - uses: actions/upload-artifact@v4
+        with: { name: impeccable, path: out, retention-days: 7 }
