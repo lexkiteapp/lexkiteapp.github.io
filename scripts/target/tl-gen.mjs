@@ -45,7 +45,7 @@ export async function koCands(get = u => fetchRetry(u)) {
 export const TL_GEN = {
   // german-course.md: tiếng Đức chuẩn (Hochdeutsch); danh từ viết hoa + giống m/f/n + số nhiều
   de: {
-    variant: 'de-DE', lang: 'standard German (Hochdeutsch, Germany, neutral register)', short: 'German', exLevel: 'A1–A2 (B1 only if the word itself is B1+)', level: 'A1–B2 (Goethe-Zertifikat)', source: FW('de', 'de_50k'), kaikki: 'German', lt: 'de-DE', one: /^$/,
+    variant: 'de-DE', lang: 'standard German (Hochdeutsch, Germany, neutral register)', short: 'German', exLevel: 'A1–A2 (B1 only if the word itself is B1+)', level: 'A1–B2 (Goethe-Zertifikat)', source: FW('de', 'de_50k'), kaikki: 'German', cap: true, mass: ['Milch', 'Butter', 'Obst', 'Hunger', 'Durst', 'Glück'], /* không đếm được: số nhiều = chính từ đó (spec), dù Wiktionary liệt kê dạng hiếm */ lt: 'de-DE', one: /^$/,
     ipa: 'standard German IPA without slashes (final-obstruent devoicing, ç/x, ʁ or r, ɐ for final -er, ə, vowel length ː, stress mark ˈ before the stressed syllable)',
     extra: ', "plural": nominative plural ONLY for nouns (same as word if uncountable or invariable, e.g. "Milch", "Computer"); nouns are capitalised; "gender" is m|f|n (der/die/das)',
     audit: 'IPA not standard German; noun not capitalised; gender or plural wrong; example uses Austrian/Swiss-only words, wrong case or verb position, or is unnatural',
