@@ -1,5 +1,5 @@
 {
- "total": 87.8,
+ "total": 87.9,
  "areas": {
   "vocab": {
    "name": "Kho từ",
@@ -45,7 +45,7 @@
     },
     {
      "k": "ảnh theo nghĩa",
-     "have": 9490,
+     "have": 9492,
      "std": 20000,
      "w": 15,
      "future": false
@@ -68,8 +68,8 @@
   },
   "grammar": {
    "name": "Ngữ pháp",
-   "score": 80.9,
-   "coverage": 80.9,
+   "score": 81,
+   "coverage": 81,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -117,7 +117,7 @@
     },
     {
      "k": "trắc nghiệm",
-     "have": 1615,
+     "have": 1640,
      "std": 3000,
      "w": 20,
      "future": false
@@ -268,7 +268,7 @@
     },
     {
      "k": "Viết: bài mẫu",
-     "have": 418,
+     "have": 442,
      "std": 400,
      "w": 18,
      "future": false
@@ -284,8 +284,8 @@
   },
   "exam": {
    "name": "Đề thi",
-   "score": 95.3,
-   "coverage": 95.3,
+   "score": 96.6,
+   "coverage": 96.6,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -312,14 +312,14 @@
     },
     {
      "k": "IELTS Writing Task 2",
-     "have": 116,
+     "have": 136,
      "std": 200,
      "w": 5,
      "future": false
     },
     {
      "k": "IELTS Writing Task 1 Academic",
-     "have": 68,
+     "have": 80,
      "std": 80,
      "w": 5,
      "future": false
@@ -433,14 +433,14 @@
     },
     {
      "k": "lời giải riêng từng câu (rập khuôn ≤ 2 %)",
-     "have": 95,
+     "have": 95.1,
      "std": 100,
      "w": 15,
      "future": false
     },
     {
      "k": "không trùng câu / đáp án nhiễu trùng",
-     "have": 95.4,
+     "have": 95.6,
      "std": 100,
      "w": 15,
      "future": false
@@ -477,8 +477,8 @@
     },
     {
      "k": "nội dung có lo hợp lệ",
-     "have": 12254,
-     "std": 12258,
+     "have": 12282,
+     "std": 12282,
      "w": 35,
      "future": false
     },
@@ -500,7 +500,7 @@
    "parts": [
     {
      "k": "Ngữ pháp",
-     "have": 97.4,
+     "have": 97.3,
      "std": 100,
      "w": 25,
      "future": false
@@ -521,7 +521,7 @@
     },
     {
      "k": "Kỹ năng",
-     "have": 96.2,
+     "have": 96.3,
      "std": 100,
      "w": 25,
      "future": false
@@ -855,9 +855,377 @@
     }
    ]
   },
+  "parity:es": {
+   "name": "Ngang EN es",
+   "score": 40.1,
+   "coverage": 40.1,
+   "pass": 100,
+   "errors": 0,
+   "parts": [
+    {
+     "k": "từ qua cổng (C1)",
+     "have": 3068,
+     "std": 5000,
+     "w": 15,
+     "future": false
+    },
+    {
+     "k": "điểm ngữ pháp A1–C2",
+     "have": 230,
+     "std": 230,
+     "w": 8,
+     "future": false
+    },
+    {
+     "k": "bài tập ngữ pháp (10/điểm)",
+     "have": 690,
+     "std": 2300,
+     "w": 15,
+     "future": false
+    },
+    {
+     "k": "giải thích ngữ pháp sâu (≥ 400 ký tự)",
+     "have": 0,
+     "std": 230,
+     "w": 12,
+     "future": true
+    },
+    {
+     "k": "câu ví dụ dịch 15 ngôn ngữ",
+     "have": 0,
+     "std": 5000,
+     "w": 10,
+     "future": true
+    },
+    {
+     "k": "truyện ngắn có câu hỏi",
+     "have": 0,
+     "std": 30,
+     "w": 10,
+     "future": true
+    },
+    {
+     "k": "cuộc gọi AI",
+     "have": 29,
+     "std": 48,
+     "w": 10,
+     "future": false
+    },
+    {
+     "k": "chủ đề phát âm",
+     "have": 8,
+     "std": 12,
+     "w": 5,
+     "future": false
+    },
+    {
+     "k": "mục Can-do A1–C2",
+     "have": 230,
+     "std": 230,
+     "w": 5,
+     "future": false
+    }
+   ]
+  },
+  "parity:fr": {
+   "name": "Ngang EN fr",
+   "score": 46.4,
+   "coverage": 46.4,
+   "pass": 100,
+   "errors": 0,
+   "parts": [
+    {
+     "k": "từ qua cổng (C1)",
+     "have": 3063,
+     "std": 5000,
+     "w": 15,
+     "future": false
+    },
+    {
+     "k": "điểm ngữ pháp A1–C2",
+     "have": 233,
+     "std": 230,
+     "w": 8,
+     "future": false
+    },
+    {
+     "k": "bài tập ngữ pháp (10/điểm)",
+     "have": 699,
+     "std": 2300,
+     "w": 15,
+     "future": false
+    },
+    {
+     "k": "giải thích ngữ pháp sâu (≥ 400 ký tự)",
+     "have": 0,
+     "std": 230,
+     "w": 12,
+     "future": true
+    },
+    {
+     "k": "câu ví dụ dịch 15 ngôn ngữ",
+     "have": 0,
+     "std": 5000,
+     "w": 10,
+     "future": true
+    },
+    {
+     "k": "truyện ngắn có câu hỏi",
+     "have": 0,
+     "std": 30,
+     "w": 10,
+     "future": true
+    },
+    {
+     "k": "cuộc gọi AI",
+     "have": 51,
+     "std": 48,
+     "w": 10,
+     "future": false
+    },
+    {
+     "k": "chủ đề phát âm",
+     "have": 12,
+     "std": 12,
+     "w": 5,
+     "future": false
+    },
+    {
+     "k": "mục Can-do A1–C2",
+     "have": 233,
+     "std": 230,
+     "w": 5,
+     "future": false
+    }
+   ]
+  },
+  "parity:ja": {
+   "name": "Ngang EN ja",
+   "score": 49.7,
+   "coverage": 49.7,
+   "pass": 100,
+   "errors": 0,
+   "parts": [
+    {
+     "k": "từ qua cổng (C1)",
+     "have": 3649,
+     "std": 5000,
+     "w": 15,
+     "future": false
+    },
+    {
+     "k": "điểm ngữ pháp A1–C2",
+     "have": 302,
+     "std": 230,
+     "w": 8,
+     "future": false
+    },
+    {
+     "k": "bài tập ngữ pháp (10/điểm)",
+     "have": 1812,
+     "std": 2300,
+     "w": 15,
+     "future": false
+    },
+    {
+     "k": "giải thích ngữ pháp sâu (≥ 400 ký tự)",
+     "have": 30,
+     "std": 230,
+     "w": 12,
+     "future": true
+    },
+    {
+     "k": "câu ví dụ dịch 15 ngôn ngữ",
+     "have": 0,
+     "std": 5000,
+     "w": 10,
+     "future": true
+    },
+    {
+     "k": "truyện ngắn có câu hỏi",
+     "have": 0,
+     "std": 30,
+     "w": 10,
+     "future": true
+    },
+    {
+     "k": "cuộc gọi AI",
+     "have": 24,
+     "std": 48,
+     "w": 10,
+     "future": false
+    },
+    {
+     "k": "chủ đề phát âm",
+     "have": 8,
+     "std": 12,
+     "w": 5,
+     "future": false
+    },
+    {
+     "k": "mục Can-do A1–C2",
+     "have": 187,
+     "std": 230,
+     "w": 5,
+     "future": false
+    }
+   ]
+  },
+  "parity:ko": {
+   "name": "Ngang EN ko",
+   "score": 34.6,
+   "coverage": 34.6,
+   "pass": 100,
+   "errors": 0,
+   "parts": [
+    {
+     "k": "từ qua cổng (C1)",
+     "have": 2855,
+     "std": 5000,
+     "w": 15,
+     "future": false
+    },
+    {
+     "k": "điểm ngữ pháp A1–C2",
+     "have": 170,
+     "std": 230,
+     "w": 8,
+     "future": false
+    },
+    {
+     "k": "bài tập ngữ pháp (10/điểm)",
+     "have": 510,
+     "std": 2300,
+     "w": 15,
+     "future": false
+    },
+    {
+     "k": "giải thích ngữ pháp sâu (≥ 400 ký tự)",
+     "have": 21,
+     "std": 230,
+     "w": 12,
+     "future": true
+    },
+    {
+     "k": "câu ví dụ dịch 15 ngôn ngữ",
+     "have": 0,
+     "std": 5000,
+     "w": 10,
+     "future": true
+    },
+    {
+     "k": "truyện ngắn có câu hỏi",
+     "have": 0,
+     "std": 30,
+     "w": 10,
+     "future": true
+    },
+    {
+     "k": "cuộc gọi AI",
+     "have": 25,
+     "std": 48,
+     "w": 10,
+     "future": false
+    },
+    {
+     "k": "chủ đề phát âm",
+     "have": 8,
+     "std": 12,
+     "w": 5,
+     "future": false
+    },
+    {
+     "k": "mục Can-do A1–C2",
+     "have": 170,
+     "std": 230,
+     "w": 5,
+     "future": false
+    }
+   ]
+  },
+  "parity:pt": {
+   "name": "Ngang EN pt",
+   "score": 40,
+   "coverage": 40,
+   "pass": 100,
+   "errors": 0,
+   "parts": [
+    {
+     "k": "từ qua cổng (C1)",
+     "have": 4569,
+     "std": 5000,
+     "w": 15,
+     "future": false
+    },
+    {
+     "k": "điểm ngữ pháp A1–C2",
+     "have": 170,
+     "std": 230,
+     "w": 8,
+     "future": false
+    },
+    {
+     "k": "bài tập ngữ pháp (10/điểm)",
+     "have": 510,
+     "std": 2300,
+     "w": 15,
+     "future": false
+    },
+    {
+     "k": "giải thích ngữ pháp sâu (≥ 400 ký tự)",
+     "have": 0,
+     "std": 230,
+     "w": 12,
+     "future": true
+    },
+    {
+     "k": "câu ví dụ dịch 15 ngôn ngữ",
+     "have": 0,
+     "std": 5000,
+     "w": 10,
+     "future": true
+    },
+    {
+     "k": "truyện ngắn có câu hỏi",
+     "have": 0,
+     "std": 30,
+     "w": 10,
+     "future": true
+    },
+    {
+     "k": "cuộc gọi AI",
+     "have": 29,
+     "std": 48,
+     "w": 10,
+     "future": false
+    },
+    {
+     "k": "chủ đề phát âm",
+     "have": 8,
+     "std": 12,
+     "w": 5,
+     "future": false
+    },
+    {
+     "k": "mục Can-do A1–C2",
+     "have": 170,
+     "std": 230,
+     "w": 5,
+     "future": false
+    }
+   ]
+  },
   "target": {
    "name": "Ngôn ngữ đích",
    "score": 99.7,
+   "coverage": 0,
+   "pass": 100,
+   "errors": 0,
+   "parts": []
+  },
+  "parity": {
+   "name": "Đích ngang tiếng Anh",
+   "score": 42.2,
    "coverage": 0,
    "pass": 100,
    "errors": 0,
