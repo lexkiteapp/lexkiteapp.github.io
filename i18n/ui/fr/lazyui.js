@@ -959,6 +959,7 @@
 "Đã thêm {n} từ tiếng Nhật vào Sổ từ":"{n} mots japonais ajoutés à votre liste de mots",
 "Đã thêm {n} từ tiếng Pháp vào Sổ từ":"{n} mots français ajoutés à votre liste de mots",
 "Đã thêm {n} từ tiếng Tây Ban Nha vào Sổ từ":"{n} mots espagnols ajoutés à votre liste de mots",
+"Đã thêm {n} từ tiếng Đức vào Sổ từ":"{n} mots allemands ajoutés à votre liste de mots",
 "Đã tạo bộ “{d}” với {n} thẻ":"Création du deck « {d} » avec {n} cartes",
 "Đã tải {done}/{total} · {mb} MB":"Téléchargé {done}/{total} · {mb} Mo",
 "Đã tắt tô sáng":"Surlignage désactivé",

@@ -147,6 +147,15 @@ await window.App.routes.league();
 assert.ok(document.getElementById('view').innerHTML.includes('leagueSignInBtn'), 'Thật sự chưa đăng nhập → vẫn có nút đăng nhập');
 console.log('✓ League: chờ phiên đã nhớ, không hiện nhầm nút đăng nhập');
 
+// sync.js nạp lười (#3238): mở Giải đấu trước khi có window.Sync → nạp gói 'sync' rồi mới vẽ, không lỗi JS
+const realSync = window.Sync, needed = [];
+window.Sync = undefined; window.App.need = async k => { needed.push(k); window.Sync = realSync; };
+await window.App.routes.league();
+assert.ok(needed.includes('sync') && document.getElementById('view').innerHTML.includes('leagueSignInBtn'), 'chưa có Sync → nạp gói sync rồi hiện nút đăng nhập');
+window.Sync = undefined; window.App.need = async () => { throw new Error('offline'); };
+await window.App.routes.league(); // nạp hỏng → vẫn vẽ, không ném lỗi
+window.Sync = realSync;
+
 
 // ---- Stitch v2 (cờ ux1 bật): CÙNG các hành vi trên khung tự sinh (web/js/st/v2/leagues.js) ----
 window.t = global.t; window.I18N = { lang: () => 'vi' }; window.Core = { todayKey: () => '2026-01-01' };

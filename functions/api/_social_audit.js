@@ -1,6 +1,6 @@
 /* Máy gác ĐÚNG page · ĐÚNG ngôn ngữ · ĐÚNG giờ cao điểm (chủ 23/11: lịch đăng loạn, sai page/kênh, sai giờ). Hàm thuần `auditPosts` (test: scripts/test/social-audit.mjs) + op 'audit' của /api/social-auto (chỉ ĐỌC D1,
  * 0 lượt GrabCast) + CI social-coverage.yml (đỏ khi còn lệch) + cổng trước khi xếp/đẩy bài (`postViolation`). Một nguồn giờ cao điểm: PEAK_WINDOWS (_distribution.js). */
-import { localDate, localHM, normCfg, capCfg, langOfChannel, LANG_TZ, foreignAccount, isMainLang, MAIN_DAY, PEAK_WINDOWS, peakOk } from './_distribution.js';
+import { localDate, localHM, normCfg, capCfg, langOfChannel, channelLang, LANG_TZ, foreignAccount, isMainLang, MAIN_DAY, PEAK_WINDOWS, peakOk } from './_distribution.js';
 
 const norm = t => String(t || '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
 /** ngôn ngữ của clip: trường lang của manifest, không có thì suy từ id t2_l1_<lang>_… (clip bản ngữ), còn lại 'en'. */
@@ -15,7 +15,7 @@ export function postViolation(chan, clip, atMs) {
 /** posts: [{platform, channel_id, clip, ms, state}], chans: Map(channel_id → {title, platform, cfg}), clips: Map(id → {lang,title}). */
 export function auditPosts({ posts, chans, clips, now = Date.now(), days = 14, back = 0 }) {
   const bad = [], add = (p, code, detail, ch) => bad.push({ platform: ch.platform, channel_id: p.channel_id, title: ch.title, clip: p.clip, at: new Date(p.ms).toISOString(), code, detail }), lim = now + days * 864e5, from = now - back * 864e5;
-  const info = new Map(); for (const [id, c] of chans) { const cfg = normCfg(c.cfg || {}), lang = cfg.lang || langOfChannel(c.title) || 'en'; info.set(id, { ...c, lang, tz: capCfg({ ...cfg, lang }).tz, rawTz: c.cfg && c.cfg.tz, declared: cfg.lang, titleLang: langOfChannel(c.title) }); }
+  const info = new Map(); for (const [id, c] of chans) { const cfg = normCfg(c.cfg || {}), lang = channelLang(cfg.lang, c.title) || 'en'; info.set(id, { ...c, lang, tz: capCfg({ ...cfg, lang }).tz, rawTz: c.cfg && c.cfg.tz, declared: cfg.lang, titleLang: langOfChannel(c.title) }); }
   const per = new Map(), seenClip = new Set(), seenTitle = new Set(), xch = new Map();
   for (const [id, ch] of info) {
     const p0 = { channel_id: id, clip: '', ms: now };
@@ -53,13 +53,13 @@ export async function auditDb(db, clipsArr, now = Date.now(), days = 14, back = 
 /** 24/11 (chủ: đăng sai ngôn ngữ page): GỠ bài TƯƠNG LAI lên SAI NGÔN NGỮ kênh khỏi lịch để bộ lấp (autofill/fill) thay bằng tập đúng ngôn ngữ.
  *  Chỉ chạm bài chưa lên nền tảng: dist_social 'planned' → 'skipped' (err purge-wrong-lang), yt_plan xoá, yt_queue 'queued'/'failed' xoá.
  *  Bài ĐÃ đẩy GrabCast ('pushed') hoặc ĐÃ tải lên YouTube ('done'/'uploading') chỉ ĐẾM (cần API nền tảng để gỡ/dời), không đụng. apply=false → chỉ đếm (dry-run). */
-export async function purgeWrongLang(db, clipsArr, now = Date.now(), apply = false) {
+export async function purgeWrongLang(db, clipsArr, now = Date.now(), apply = false, only = null) {   // only = Set channel_id: chỉ gỡ trên các kênh đó
   const all = async (sql, ...p) => ((await db.prepare(sql).bind(...p).all()) || {}).results || [], run = (sql, ...p) => db.prepare(sql).bind(...p).run();
   const cfg = new Map(); for (const r of await all('SELECT channel_id, cfg FROM yt_chan_cfg')) { try { cfg.set(r.channel_id, JSON.parse(r.cfg || '{}')); } catch (e) { /* mặc định */ } }
   const lang = new Map();
-  for (const c of await all("SELECT channel_id, title FROM dist_ext WHERE status = 'ok'")) lang.set(c.channel_id, (normCfg(cfg.get(c.channel_id) || {}).lang || langOfChannel(c.title) || 'en'));
-  for (const c of await all("SELECT channel_id, title FROM yt_channel WHERE status = 'ok'")) lang.set(c.channel_id, (normCfg(cfg.get(c.channel_id) || {}).lang || langOfChannel(c.title) || 'en'));
-  const clips = new Map((clipsArr || []).map(i => [i.id, i])), wrong = r => lang.has(r.channel_id) && clipLang(clips.get(r.clip) || { id: r.clip }) !== lang.get(r.channel_id), lo = now + 15 * 60e3;
+  for (const c of await all("SELECT channel_id, title FROM dist_ext WHERE status = 'ok'")) lang.set(c.channel_id, (channelLang(normCfg(cfg.get(c.channel_id) || {}).lang, c.title) || 'en'));
+  for (const c of await all("SELECT channel_id, title FROM yt_channel WHERE status = 'ok'")) lang.set(c.channel_id, (channelLang(normCfg(cfg.get(c.channel_id) || {}).lang, c.title) || 'en'));
+  const clips = new Map((clipsArr || []).map(i => [i.id, i])), wrong = r => lang.has(r.channel_id) && (!only || only.has(r.channel_id)) && clipLang(clips.get(r.clip) || { id: r.clip }) !== lang.get(r.channel_id), lo = now + 15 * 60e3;
   const out = { apply: !!apply, cancelled_social: 0, removed_plan: 0, removed_queue: 0, kept_pushed: 0, kept_uploaded: 0, by_lang: {} }, seen = (r, k) => { out[k]++; const key = clipLang(clips.get(r.clip) || { id: r.clip }) + '→' + lang.get(r.channel_id); out.by_lang[key] = (out.by_lang[key] || 0) + 1; };
   for (const r of (await all("SELECT clip, channel_id, state FROM dist_social WHERE slot_ms > ? AND state IN ('planned', 'pushed')", lo)).filter(wrong)) {
     if (r.state === 'pushed') { out.kept_pushed++; continue; }
@@ -91,13 +91,13 @@ export async function dedupePlan(db, now = Date.now(), apply = false) {
 /** 25/11 (chủ: lịch đúng giờ cao điểm theo múi giờ thị trường): cấu hình kênh phải LƯU đúng ngôn ngữ + múi giờ thị trường (audit map-tz). Lịch đã ép múi giờ qua capCfg nhưng bản ghi thô (trống → mặc định NY, hoặc Taipei cho zh)
  *  làm báo lệch và dễ bị công cụ khác đọc sai → ghi lại cfg = capCfg(normCfg({ ...cũ, lang })) cho mọi kênh còn lệch (giữ nguyên các trường khác: active, cửa sổ, vai trò). apply=false → chỉ đếm. */
 export async function healChanCfg(db, apply = false) {
-  const all = async (sql, ...p) => ((await db.prepare(sql).bind(...p).all()) || {}).results || [], out = { apply: !!apply, fixed: 0, ids: [] };
+  const all = async (sql, ...p) => ((await db.prepare(sql).bind(...p).all()) || {}).results || [], out = { apply: !!apply, fixed: 0, ids: [], relang: [] };   // relang = kênh vừa ĐỔI ngôn ngữ đã lưu → bài đã xếp theo ngôn ngữ cũ phải gỡ
   const raw = new Map(); for (const r of await all('SELECT channel_id, cfg FROM yt_chan_cfg')) { try { raw.set(r.channel_id, JSON.parse(r.cfg || '{}')); } catch (e) { raw.set(r.channel_id, {}); } }
   const chans = [...(await all("SELECT channel_id, title FROM dist_ext WHERE status = 'ok'")).filter(c => !foreignAccount({ title: c.title })), ...(await all("SELECT channel_id, title FROM yt_channel WHERE status = 'ok'"))];
   for (const c of chans) {
-    const cur = raw.get(c.channel_id) || {}, lang = normCfg(cur).lang || langOfChannel(c.title) || 'en', want = LANG_TZ[lang];
+    const cur = raw.get(c.channel_id) || {}, lang = channelLang(normCfg(cur).lang, c.title) || 'en', want = LANG_TZ[lang];
     if (!want || (cur.tz === want && cur.lang === lang)) continue;
-    const next = capCfg(normCfg({ ...cur, lang, tz: want })); out.fixed++; out.ids.push(c.channel_id);
+    const next = capCfg(normCfg({ ...cur, lang, tz: want })); out.fixed++; out.ids.push(c.channel_id); if (cur.lang && cur.lang !== lang) out.relang.push(c.channel_id);
     if (apply) await db.prepare('INSERT INTO yt_chan_cfg (channel_id, cfg, paused_reason, updated) VALUES (?, ?, ?, ?) ON CONFLICT(channel_id) DO UPDATE SET cfg = excluded.cfg, updated = excluded.updated').bind(c.channel_id, JSON.stringify(next), '', Date.now()).run();
   }
   return out;

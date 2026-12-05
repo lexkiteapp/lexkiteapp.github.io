@@ -1,5 +1,5 @@
 {
- "total": 90,
+ "total": 90.9,
  "areas": {
   "vocab": {
    "name": "Kho từ",
@@ -68,8 +68,8 @@
   },
   "grammar": {
    "name": "Ngữ pháp",
-   "score": 81,
-   "coverage": 81,
+   "score": 86.1,
+   "coverage": 86.1,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -117,14 +117,14 @@
     },
     {
      "k": "trắc nghiệm",
-     "have": 1640,
+     "have": 2072,
      "std": 3000,
      "w": 20,
      "future": false
     },
     {
      "k": "tự luận",
-     "have": 1643,
+     "have": 2075,
      "std": 3000,
      "w": 20,
      "future": false
@@ -147,8 +147,8 @@
   },
   "comm": {
    "name": "Giao tiếp",
-   "score": 89.7,
-   "coverage": 89.7,
+   "score": 91.5,
+   "coverage": 91.5,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -175,7 +175,7 @@
     },
     {
      "k": "mục gold (giải thích cách dùng)",
-     "have": 484,
+     "have": 577,
      "std": 1000,
      "w": 20,
      "future": false
@@ -268,7 +268,7 @@
     },
     {
      "k": "Viết: bài mẫu",
-     "have": 506,
+     "have": 570,
      "std": 400,
      "w": 18,
      "future": false
@@ -284,8 +284,8 @@
   },
   "exam": {
    "name": "Đề thi",
-   "score": 97.4,
-   "coverage": 97.4,
+   "score": 98.5,
+   "coverage": 98.5,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -298,7 +298,7 @@
     },
     {
      "k": "IELTS Reading AC",
-     "have": 600,
+     "have": 640,
      "std": 800,
      "w": 5,
      "future": false
@@ -312,7 +312,7 @@
     },
     {
      "k": "IELTS Writing Task 2",
-     "have": 168,
+     "have": 200,
      "std": 200,
      "w": 5,
      "future": false
@@ -368,7 +368,7 @@
     },
     {
      "k": "TOEFL Speaking",
-     "have": 296,
+     "have": 300,
      "std": 300,
      "w": 5,
      "future": false
@@ -433,14 +433,14 @@
     },
     {
      "k": "lời giải riêng từng câu (rập khuôn ≤ 2 %)",
-     "have": 95.1,
+     "have": 96.1,
      "std": 100,
      "w": 15,
      "future": false
     },
     {
      "k": "không trùng câu / đáp án nhiễu trùng",
-     "have": 95.6,
+     "have": 94.5,
      "std": 100,
      "w": 15,
      "future": false
@@ -477,8 +477,8 @@
     },
     {
      "k": "nội dung có lo hợp lệ",
-     "have": 12346,
-     "std": 12346,
+     "have": 12412,
+     "std": 12412,
      "w": 35,
      "future": false
     },
@@ -521,7 +521,7 @@
     },
     {
      "k": "Kỹ năng",
-     "have": 96.5,
+     "have": 96.7,
      "std": 100,
      "w": 25,
      "future": false
@@ -791,6 +791,64 @@
     {
      "k": "kiểm tra cấp độ trong khóa",
      "have": 40,
+     "std": 40,
+     "w": 8,
+     "future": true
+    }
+   ]
+  },
+  "target:de": {
+   "name": "Đích de",
+   "score": 0.3,
+   "coverage": 0.3,
+   "pass": 100,
+   "errors": 0,
+   "parts": [
+    {
+     "k": "từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4)",
+     "have": 30,
+     "std": 3000,
+     "w": 30,
+     "future": true
+    },
+    {
+     "k": "điểm ngữ pháp A1–B2",
+     "have": 0,
+     "std": 165,
+     "w": 10,
+     "future": true
+    },
+    {
+     "k": "câu điền từ (3/điểm)",
+     "have": 0,
+     "std": 495,
+     "w": 15,
+     "future": true
+    },
+    {
+     "k": "mục Can-do (15 ngôn ngữ)",
+     "have": 0,
+     "std": 150,
+     "w": 10,
+     "future": true
+    },
+    {
+     "k": "cuộc gọi AI A1→B2+",
+     "have": 0,
+     "std": 24,
+     "w": 10,
+     "future": true
+    },
+    {
+     "k": "chủ đề phát âm",
+     "have": 0,
+     "std": 8,
+     "w": 5,
+     "future": true
+    },
+    {
+     "k": "kiểm tra cấp độ trong khóa",
+     "have": 0,
      "std": 40,
      "w": 8,
      "future": true

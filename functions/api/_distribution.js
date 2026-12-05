@@ -73,7 +73,7 @@ export function routeAll(rules, cfgs, clip, fallback) {
  *  Khớp tên riêng ngôn ngữ (endonym), tên tiếng Anh, tên tiếng Việt, hoặc mã trong ngoặc/sau gạch: "Lexkite Español", "Lexkite (VI)", "Lexkite – Japanese". */
 const LANG_NAMES = { vi: ['tiếng việt', 'việt nam', 'vietnam', 'vietnamese'], es: ['español', 'espanol', 'spanish', 'tây ban nha', 'aprende inglés', 'aprender inglés', 'aprende ingles'], pt: ['português', 'portugues', 'portuguese', 'brasil', 'bồ đào nha', 'aprenda inglês', 'aprender inglês', 'aprenda ingles'],
   fr: ['français', 'francais', 'french', 'tiếng pháp', "apprendre l'anglais", 'apprendre l’anglais'], de: ['deutsch', 'german', 'tiếng đức', 'englisch lernen'], id: ['indonesia', 'bahasa'], th: ['ไทย', 'thai', 'thái lan', 'เรียนภาษาอังกฤษ', 'ภาษาอังกฤษ'], zh: ['中文', '汉语', '漢語', '学英语', '學英語', '英语', 'chinese', 'trung quốc', 'tiếng trung'],
-  ja: ['日本語', '英語学習', 'japanese', 'nhật bản', 'tiếng nhật'], ko: ['한국어', '영어 공부', '영어', 'korean', 'hàn quốc', 'tiếng hàn'], hi: ['हिन्दी', 'हिंदी', 'hindi'], ar: ['العربية', 'arabic', 'ả rập'], ru: ['русский', 'russian', 'tiếng nga'],
+  ja: ['日本語', '英語学習', 'japanese', 'nhật bản', 'tiếng nhật'], ko: ['한국어', '영어 공부', '영어', 'korean', 'hàn quốc', 'tiếng hàn'], hi: ['हिन्दी', 'हिंदी', 'hindi', 'अंग्रेज़ी', 'अंग्रेजी'], ar: ['العربية', 'arabic', 'ả rập', 'الإنجليزية'], ru: ['русский', 'russian', 'tiếng nga', 'английск'],
   tr: ['türkçe', 'turkce', 'turkish', 'thổ nhĩ kỳ', 'ngilizce öğren', 'ngilizce ogren'], en: ['english', 'global', 'tiếng anh'] };
 export const SOCIAL_LANGS = Object.keys(LANG_NAMES);
 /** Múi giờ bản địa của người học theo ngôn ngữ kênh – dùng khi kênh CHƯA lưu cfg.tz (mặc định America/New_York làm kênh Thái/Hàn/Nhật… lên lịch theo giờ New York, 16/11). */
@@ -84,9 +84,11 @@ export function langOfChannel(title) {
   const t = String(title || '').toLowerCase().normalize('NFC'), code = /(?:\(|\[|[-–—|·]\s*)([a-z]{2})(?:\)|\]|\s*$)/.exec(t);
   if (code && LANG_NAMES[code[1]]) return code[1];
   if (LEARNER_VI.test(t)) return 'vi';
-  for (const [k, names] of Object.entries(LANG_NAMES)) if (names.some(n => t.includes(n))) return k;
+  for (const [k, names] of Object.entries(LANG_NAMES)) if (names.some(n => t.includes(n.normalize('NFC')))) return k;
   return '';
 }
+/** Ngôn ngữ kênh dùng để xếp / chặn / kiểm bài. Cấu hình thắng, TRỪ 'en' trên page mà tên ghi rõ người học ngôn ngữ khác: 05/12 kênh YouTube tiếng Ả Rập bị lưu 'en' (tên không nhận ra lúc lưu) → nhận video tiếng Anh, máy gác map-lang cũng mù. */
+export function channelLang(cfgLang, title) { const c = String(cfgLang || '').toLowerCase(), n = langOfChannel(title); return n && n !== 'en' && (!c || c === 'en') ? n : c || n || ''; }
 /** Kênh social (gc-*) đang ok mà NỀN TẢNG chưa có luật nào (kể cả luật đã tắt – tắt là chủ ý dừng) → luật ngầm cho TỪNG ngôn ngữ của nền tảng đó:
  *  mỗi kênh nhận clip cùng ngôn ngữ (cond.lang = cfg.lang, mặc định 'en'); nhiều kênh cùng ngôn ngữ → kênh đầu theo id. Nối kênh xong là có lịch, không phải tạo luật tay,
  *  và clip EN không bao giờ rơi vào page tiếng Tây Ban Nha chỉ vì id đứng đầu bảng chữ cái (lỗi cũ: 1 kênh/nền tảng, bất kể ngôn ngữ). */
