@@ -344,6 +344,10 @@ export function nextWait({ remaining = Infinity, reset = 0, now = 0, busy = fals
   return Math.max(base, byRate, backup ? 180e3 : 0);
 }
 export const PACED = { 'ci-filler.yml': 10, 'ci-autopilot.yml': 10, 'd1-usage-watch.yml': 20, 'tr-packs.yml': 1440, 'words-r2-sync.yml': 1440, 'say-native.yml': 1440, 'teacher-motion.yml': 1440, 'video-junk.yml': 10080, 'main-red-retry.yml': 10 };
+/** 05/12 (403 "rate limit exceeded for installation", PR xanh kẹt pending): lượt kế tiếp dispatch sang ô kia nên hai chuỗi a/b chạy SONG SONG suốt (~1.300 lệnh/giờ mỗi chuỗi, đánh giá trùng).
+ *  Chỉ giữ MỘT: lượt nhường khi có bộ canh MỚI hơn đã chạy thật ≥ YIELD_AFTER_MS (thuần). Lượt mới còn xếp hàng → lượt cũ canh tiếp (không hở). */
+export const YIELD_AFTER_MS = 2 * 60e3, YIELD_CHECK_MS = 5 * 60e3;
+export const newerWatcher = (runs, self, now) => (runs || []).find(r => r.status === 'in_progress' && Number(r.id) > Number(self) && now - Date.parse(r.run_started_at || r.created_at) >= YIELD_AFTER_MS) || null;
 /** Tới nhịp chưa (thuần): không có lượt đang chờ/chạy thật và lượt cuối đã quá khoảng lịch. */
 export const paceDue = (last, gapMin, now) => !last || (last.status === 'completed' || isZombie(last, now)) && now - Date.parse(last.created_at) >= gapMin * 6e4;
 /** Chạy lại các lượt workflow bị huỷ (res.cancelled); mỗi runId:attempt chỉ 1 lần mỗi lượt canh. */
@@ -420,7 +424,13 @@ export async function run(argv, env = process.env, A = null, log = console.log, 
     // lượt `schedule` (lưới 17,47) mà đã có bộ canh khác sống (chạy hoặc đang xếp hàng) → thoát ngay, không chạy bộ canh thứ hai song song
     if (env.GATE_EVENT === 'schedule' && A.otherWatchers && !dry) { try { const o = await A.otherWatchers(env.GITHUB_RUN_ID); if (o.length) { log(`• đã có bộ canh khác sống (${o.map(r => r.id + ':' + r.status).join(', ')}) – lượt lịch thoát`); return out; } } catch (e) { log('::warning::kiểm bộ canh khác: ' + e.message); } }
     const paceAt = new Map(); let chainAt = 0, chainTries = 0, nextAlive = false;   // nextAlive: lượt canh kế tiếp đã sống → lượt này chỉ còn là dự phòng (hỏi API thưa hơn)
+    let yieldAt = clock.now() + YIELD_CHECK_MS;
     while (clock.now() < end) {
+      if (longWatch && !dry && env.GITHUB_RUN_ID && A.otherWatchers && clock.now() >= yieldAt) {
+        yieldAt = clock.now() + YIELD_CHECK_MS;
+        try { const n = newerWatcher(await A.otherWatchers(env.GITHUB_RUN_ID), env.GITHUB_RUN_ID, clock.now()); if (n) { log(`• bộ canh mới hơn (${n.id}) đang chạy – lượt này nhường, tránh đánh giá trùng`); chainAt = 0; break; } }
+        catch (e) { log('::warning::kiểm bộ canh mới hơn: ' + e.message); }
+      }
       if (chainAt && A.dispatchRuns && clock.now() - chainAt >= CHAIN_CHECK_MS) try {
         if (chainAlive(await A.dispatchRuns(), chainAt)) { chainAt = 0; nextAlive = true; log('↻ lượt canh kế tiếp đã sống – lượt này chuyển sang nhịp thưa (dự phòng)'); }
         else if (chainTries++ < CHAIN_RETRIES) { await A.dispatchSelf(env.GATE_CHAIN_REF, nextSlot); chainAt = clock.now(); log(`::warning::lượt nối kẹt queued → dispatch lại (${chainTries}/${CHAIN_RETRIES})`); }

@@ -50,6 +50,7 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
           IN_PR: ${{ inputs.pr }}
+          GH_RL_BUDGET_MS: '3700000'   # 05/12: hết hạn mức → CHỜ tới reset rồi gọi lại (≤ 1 giờ), không bỏ cuộc sau 100 s để PR kẹt pending
           CRON_WATCH: '1'   # canh lịch cron mỗi lượt – không phụ thuộc cron của ci-triage (02/11 chết 13 giờ)
           GATE_CHAIN_REF: ${{ github.event.repository.default_branch }}
           GATE_SLOT: ${{ inputs.slot }}
