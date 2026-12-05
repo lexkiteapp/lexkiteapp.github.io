@@ -13,6 +13,14 @@ export function parseMeasure(log) {
   const last = re => { const m = [...log.matchAll(re)].pop(); return m ? +m[1] : NaN; };
   return { lufs: last(/^\s*I:\s*(-?[\d.]+) LUFS/gm), tp: last(/^\s*Peak:\s*(-?[\d.]+) dBFS/gm), silence: Math.max(0, ...[...log.matchAll(/silence_duration: ([\d.]+)/g)].map(m => +m[1])) };
 }
+/** Trần loudnorm thử lần lượt: AAC 32k có thể đội đỉnh thật sau mã hoá (6/12: 3,1 dBTP) → mã hoá lại với trần thấp hơn. Ngưỡng MAX_TP giữ nguyên; vẫn vượt thì problems() báo lỗi. */
+export const TP_STEPS = [-1.5, -3.5, -6];
+/** encode(trần) ghi tệp, measureFn() đo tệp vừa ghi → số đo của lượt cuối. */
+export function encodeWithinPeak(encode, measureFn) {
+  let m;
+  for (const tp of TP_STEPS) { encode(tp); m = measureFn(); if (m.tp <= MAX_TP) break; }
+  return m;
+}
 /** Danh sách lỗi (rỗng = đạt). meta = [[khóa, [[a,b,t0,t1]…]]…] mốc 1/100 s; expect = số giây PCM đã ghép; sentences = số câu. */
 export function problems({ lufs, tp, silence, dur, expect, meta, sentences }) {
   const out = [];

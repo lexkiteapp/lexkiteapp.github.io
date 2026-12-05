@@ -16,7 +16,7 @@ for (const l of Object.keys(CANDIDATE)) { assert.ok(!VOICE[l], `${l}: đã duy�
 assert.ok(!voiceOf('zh') && !voiceOf('th'));
 assert.deepEqual(CPS.default, [7, 25]);
 assert.equal(sentences('これは文です。次の文です！').length, 2); assert.equal(sentences('यह वाक्य है। दूसरा वाक्य।').length, 2);
-import { problems, parseMeasure } from '../blog-listen/qc.mjs';
+import { problems, parseMeasure, encodeWithinPeak, TP_STEPS, MAX_TP } from '../blog-listen/qc.mjs';
 import { stale } from '../blog-listen/prune.mjs';
 
 // QC: bản tốt qua; lệch thời lượng, độ to, lặng, mốc → trượt
@@ -113,4 +113,10 @@ new vm.Script(pj); // cú pháp
 assert.match(pj, /NAT = \/natural\|neural\|premium\|enhanced\/i/); assert.match(pj, /NAT\.test\(v\.name\)/);
 assert.match(pj, /L\.soon/); assert.match(pj, /preservesPitch = /); assert.match(pj, /localStorage/); assert.match(pj, /utt = new SpeechSynthesisUtterance/);
 assert.ok(!/speechSynthesis\.speak\(new SpeechSynthesisUtterance/.test(pj), 'không đọc bằng giọng mặc định');
+{ // đỉnh thật sau mã hoá vượt trần → mã hoá lại thấp hơn; đạt ngay thì không làm lại; vẫn vượt thì trả số đo để QC trượt
+  const run = tps => { const used = []; let k = 0; const m = encodeWithinPeak(t => used.push(t), () => ({ tp: tps[k++] })); return [used, m.tp]; };
+  assert.deepEqual(run([1]), [[TP_STEPS[0]], 1]);
+  assert.deepEqual(run([3.1, 0.5]), [TP_STEPS.slice(0, 2), 0.5]);
+  assert.deepEqual(run([3, 3, 3]), [TP_STEPS, 3]); assert.equal(MAX_TP, 2);
+}
 console.log(`✓ blog-listen: chia câu/khóa/băm, chọn khối trang build, gọt lặng + fade, nút chỉ ở bài có tiếng, ${LANGS.length} ngôn ngữ nhãn, CSP Release, không giọng máy mặc định`);
