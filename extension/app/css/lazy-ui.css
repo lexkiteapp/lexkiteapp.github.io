@@ -131,7 +131,9 @@ body.cbt-mode .view { max-width: none; padding: 0; }
 .lplayer.mk-lp { position: static; } /* thanh dính chỉ một hàng; thẻ trình phát (trạng thái + người nói, hiện đủ chữ) cuộn theo nội dung */
 @media (max-width: 900px) {
   html body.mk-on.bare #view.view { padding-top: 0; } /* thanh thi chạm mép trên, tự chừa safe-area bằng padding → không có dải chữ cuộn lộ dưới đồng hồ/pin */
-  .view .mk-bar { flex-wrap: nowrap; gap: var(--sp-2); margin-inline: calc(-1 * var(--sp-4)); border-width: 0 0 1px; border-radius: 0; padding: calc(var(--sp-1) + var(--sat, env(safe-area-inset-top, 0px))) var(--sp-3) var(--sp-1); }
+  /* khung chung (frame-consistency): hộp thanh giữ lề 16 px như mọi màn; nền + vạch dưới tràn mép bằng bóng hai bên (không đổi hộp) → chữ cuộn không lộ ở hai mép */
+  .view .mk-bar { flex-wrap: nowrap; gap: var(--sp-2); border-width: 0; border-radius: 0; padding: calc(var(--sp-1) + var(--sat, env(safe-area-inset-top, 0px))) 0 var(--sp-1); box-shadow: calc(-1 * var(--sp-4)) 0 0 var(--surface), var(--sp-4) 0 0 var(--surface), calc(-1 * var(--sp-4)) 1px 0 var(--line), var(--sp-4) 1px 0 var(--line), 0 1px 0 var(--line); }
+  .mk-bar #mkQuit { flex: none; }
   .mk-bar .mk-brand { display: none; }
   .mk-bar .mk-id { flex: 0 1 auto; min-width: 0; gap: var(--sp-2); }
   .mk-bar .mk-id .chip { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
