@@ -1,5 +1,5 @@
 // Độ phủ giọng Kokoro dựng sẵn cho MỌI nhóm nội dung tĩnh mà app đọc to (một giọng thống nhất – docs/WORD-AUDIO.md mục "Độ phủ").
-// Nhóm câu: scripts/sentence-audio/corpus.mjs (khóa = KVoice.lineKey(giọng, câu) đúng như UI.tts tra) ∩ web/js/listen/audio-index.js.
+// Nhóm câu: scripts/sentence-audio/corpus.mjs (khóa = KVoice.lineKey(giọng, câu) đúng như UI.tts tra) ∩ web/cpack/audio/audio-index.js.
 // Nhóm từ: kho từ của scripts/word-audio/lib.mjs, mỗi giọng; có giọng nếu s3.tsv "ok" (audio/w) HOẶC có khóa câu cùng giọng (UI.speak → UI.tts).
 // Thiếu = app rơi về speechSynthesis của máy (mỗi máy một giọng) → mục tiêu 0.
 //   node scripts/audio/coverage.mjs            → in bảng, ghi GITHUB_STEP_SUMMARY nếu có

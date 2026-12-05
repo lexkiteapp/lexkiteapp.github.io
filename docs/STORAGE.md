@@ -17,7 +17,7 @@ Nặng nhất trong cây repo chính trước khi chuyển: `web/audio/l` 475,7 
 `web/i18n/explain` 10,8 MB · `web/i18n/content` 8,1 MB · `web/js/i18n` 7,9 MB · `web/audio/w` 5,9 MB / 1.811 mp3 (giọng từ). Ảnh (`web/img`, `store`, `mobile/icons`) < 12 MB tổng.
 
 ## 2. Âm thanh ở kho media (đã làm)
-- mp3 `audio/l/*` + `audio/w/*` ở **lexkite-media-2** (Pages legacy `main /`, `.nojekyll`, robots chặn). Repo chính chỉ giữ chỉ mục: `web/js/listen/audio-index.js`, `web/audio/w/index.txt`.
+- mp3 `audio/l/*` + `audio/w/*` ở **lexkite-media-2** (Pages legacy `main /`, `.nojekyll`, robots chặn). Repo chính chỉ giữ chỉ mục: `web/cpack/audio/audio-index.js`, `web/audio/w/index.txt`.
 - Phục vụ: `https://audio.lexkite.com/audio/<l|w>/<khoá>.mp3` – Worker `lexkite-audio` (`workers/audio/index.js`) dò `ORIGINS` theo thứ tự (m2 → gốc cũ `lexkiteapp.github.io/audio`), trả bản 200 đầu, header `X-Origin`. Cache 1 năm.
 - Dự phòng phía máy khách: `AUDIO_BASES`/`UI.audioUrl` (web/js/ui.js), `listening.js`, `site-layout.mjs` (trang SEO), `extension/newtab.js`, `web/sw.js`: CDN → `lexkiteapp.github.io/lexkite-media-2/audio/l/` → gốc cũ.
 - Sinh mới (CI): `gen-audio.mjs` / `gen-word-audio.mjs` ghi `.media-out/` (gitignore) → `scripts/media/push.mjs` (clone nông+thưa+không blob, deploy key secret `MEDIA2_DEPLOY_KEY`) → **đẩy thành công** mới commit chỉ mục. `pages.yml` giờ chỉ KIỂM (`audio-cdn-check.mjs --media` + mẫu HTTP), không deploy.
