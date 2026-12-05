@@ -60,6 +60,10 @@ ja: { noGender: true, sub: true, kana: true, derive: deriveJa, end: /(です|ま
 TL_RULES.pt = { lint: [/(?<!\p{L})(autocarros?|telem[óo]ve(l|is)|casa(s)? de banho|pequeno-almo[çc]os?|raparigas?|mi[úu]d[oa]s?|comboios?|ecr[ãa]s?|equipas?|frigor[íi]fic[oa]s?|estou a|estás a|est[aá] a|estamos a|estão a)(?!\p{L})/iu] };
 // de (german-course.md): chuẩn Đức (Hochdeutsch) – giống der/die/das + số nhiều bắt buộc, danh từ viết hoa; lint = dạng riêng Áo/Thụy Sĩ trong câu chính
 TL_RULES.de = { plural: true, genders: ['m', 'f', 'n'], nounCap: true, lint: [/(?<!\p{L})(Jänner|Feber|Paradeiser|Erdapfel|Erdäpfel|Marille[n]?|Velo|parkieren|grillieren|heuer)(?!\p{L})/iu] };
+// zh (chinese-course.md): giản thể, không giống/số nhiều, chữ không cách từ (sub), pinyin có dấu thanh bắt buộc, IPA kèm chữ thanh điệu (tone); lint = chữ Latin/số trong câu
+TL_RULES.zh = { noGender: true, sub: true, pinyin: true, tone: true, lint: [/[A-Za-z0-9]/u] };
+// fi (finnish-course.md): không giống, danh từ bắt buộc số nhiều (nominatif); biến cách → exForm
+TL_RULES.fi = { noGender: true, plural: true };
 TL_RULES.ko = { noGender: true, sub: 'lead', hangul: true, end: /요[.?]$/u, lint: [/[A-Za-z]/u, /\p{Script=Han}/u, /[\u1100-\u11ff\u3131-\u318e]/u] };
 // gen.mjs (W1): cách đọc + cấp JLPT theo DANH SÁCH NGUỒN khi người soạn giữ đúng mục từ (hint = { kana, jlpt, en }); romaji + IPA SINH từ kana (không tin chữ AI gõ);
 // cao độ AI trả chỉ là chỗ giữ – bước CI tl_ja_fill.py ghi đè bằng OpenJTalk (khớp NHK 30/30 trên seed), ngoài 0…mora → 0 + qa.pitchAi để cổng không loại oan trước bước đó.
@@ -75,7 +79,7 @@ function deriveJa(e, hint) {
 const VCLASS = { ichidan: /[いきしちにひみりぎじびぴえけせてでねへめれげぜべぺ]る$/u, godan: /[うくぐすつぬぶむる]$/u, irregular: /^(する|くる)$|する$/u };
 
 // trường hợp lệ của một mục (mọi tl; trường riêng bị chặn theo bảng trong validate) – gen.mjs lấy đúng các trường này từ người soạn
-export const FIELDS = ['word', 'pos', 'gender', 'plural', 'h', 'kana', 'romaji', 'pitch', 'jlpt', 'vclass', 'aclass', 'pron', 'romaja', 'topik', 'conj', 'hanja', 'pronX', 'ipa', 'emoji', 'img', 'gl', 'ex', 'exForm', 'rank', 'qa'];
+export const FIELDS = ['word', 'pos', 'gender', 'plural', 'h', 'kana', 'romaji', 'pitch', 'jlpt', 'vclass', 'aclass', 'pron', 'romaja', 'topik', 'conj', 'hanja', 'pronX', 'pinyin', 'ipa', 'emoji', 'img', 'gl', 'ex', 'exForm', 'rank', 'qa'];
 /** Trường SINH từ chữ theo bảng (một quy ước, không tin người soạn): hangul (ko) → pron/romaja/ipa bằng ko-hangul.mjs (giữ pronX hợp lệ của người soạn).
  *  Giá trị người soạn lệch → qa.<trường>Ai (gắn cờ, giám khảo/soát tay xem). Trả mục mới; chữ không hợp lệ → giữ nguyên để validate() báo lỗi. */
 export function derive(e, tl) {
@@ -145,7 +149,12 @@ export function validate(deck, o = {}) {
       if (vb ? !KO.CONJ.includes(w.conj) || !KO.conjShape(w.word, w.conj) : w.conj !== undefined) bad('conj (lớp chia vị từ …다) sai/thiếu: ' + w.conj);
       if (w.hanja !== undefined && !(/^\p{Script=Han}+$/u.test(w.hanja) && [...w.hanja].length === n)) bad('hanja phải là Hán tự, đủ số âm tiết: ' + w.hanja);
     }
-    if (!IPA_OK.test(String(w.ipa || '').normalize('NFD').replace(/c\u0327/g, 'ç')) || /[/[\]]/.test(w.ipa || '')) bad('IPA sai ký tự: ' + w.ipa);
+    if (!R.pinyin) { if (w.pinyin !== undefined) bad('pinyin chỉ cho tiếng Trung'); }
+    else {
+      if (!/^\p{Script=Han}+$/u.test(w.word || '')) bad('từ phải là chữ Hán');
+      if (!/^[a-züāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ' ]+$/iu.test(w.pinyin || '')) bad('thiếu/sai pinyin (dấu thanh): ' + w.pinyin);
+    }
+    if (!IPA_OK.test(String(w.ipa || '').replace(R.tone ? /[˥˦˧˨˩]/g : /(?!)/g, '').normalize('NFD').replace(/c\u0327/g, 'ç')) || /[/[\]]/.test(w.ipa || '')) bad('IPA sai ký tự: ' + w.ipa);
     const gl = w.gl || {};
     for (const L of MEAN_LANGS) if (typeof gl[L] !== 'string' || !gl[L].trim()) bad('thiếu nghĩa ' + L);
     for (const L of Object.keys(gl)) { if (!MEAN_LANGS.includes(L)) bad('ngôn ngữ nghĩa lạ ' + L); else if (L !== 'vi' && (VI_ONLY.test(gl[L]) || (gl[L] === gl.vi && /[^\x20-\x7e]/.test(gl.vi)))) bad('lẫn tiếng Việt ở ' + L); }
@@ -168,7 +177,7 @@ export function validate(deck, o = {}) {
 }
 
 /** Bản sao cho app: chỉ trường app dùng (settings.js addTlSeed) – dựng bởi scripts/target/build.mjs, test so khớp. */
-export const webSeed = deck => ({ v: 1, tl: deck.tl, words: deck.words.map(w => ({ word: w.word, pos: w.pos, ...(w.gender ? { gender: w.gender } : {}), ...(w.plural ? { plural: w.plural } : {}), ...(w.h ? { h: w.h } : {}), ...(w.kana ? { kana: w.kana, romaji: w.romaji, pitch: w.pitch, jlpt: w.jlpt, ...(w.vclass ? { vclass: w.vclass } : {}), ...(w.aclass ? { aclass: w.aclass } : {}) } : {}), ...(w.pron ? { pron: w.pron, romaja: w.romaja, topik: w.topik, ...(w.conj ? { conj: w.conj } : {}), ...(w.hanja ? { hanja: w.hanja } : {}) } : {}), ipa: w.ipa, emoji: w.emoji, ...(w.img ? { img: w.img } : {}), gl: w.gl, ex: w.ex })) });
+export const webSeed = deck => ({ v: 1, tl: deck.tl, words: deck.words.map(w => ({ word: w.word, pos: w.pos, ...(w.gender ? { gender: w.gender } : {}), ...(w.plural ? { plural: w.plural } : {}), ...(w.h ? { h: w.h } : {}), ...(w.pinyin ? { pinyin: w.pinyin } : {}), ...(w.kana ? { kana: w.kana, romaji: w.romaji, pitch: w.pitch, jlpt: w.jlpt, ...(w.vclass ? { vclass: w.vclass } : {}), ...(w.aclass ? { aclass: w.aclass } : {}) } : {}), ...(w.pron ? { pron: w.pron, romaja: w.romaja, topik: w.topik, ...(w.conj ? { conj: w.conj } : {}), ...(w.hanja ? { hanja: w.hanja } : {}) } : {}), ipa: w.ipa, emoji: w.emoji, ...(w.img ? { img: w.img } : {}), gl: w.gl, ex: w.ex })) });
 export const webSeedText = deck => JSON.stringify(webSeed(deck)) + '\n';
 
 // Mục Wiktionary (kaikki.org, CC BY-SA) của 1 từ – tệp nhỏ /meaning/… (không tải bản 1,1 GB). CHỈ dùng để kiểm chéo trên CI (wikt-check, conj-check),

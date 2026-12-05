@@ -958,6 +958,8 @@
 "Đã thêm {n} từ tiếng Hàn vào Sổ từ":"{n} palavras em coreano adicionadas à sua lista de palavras",
 "Đã thêm {n} từ tiếng Nhật vào Sổ từ":"{n} palavras em japonês adicionadas à sua lista de palavras",
 "Đã thêm {n} từ tiếng Pháp vào Sổ từ":"{n} palavras em francês adicionadas à sua lista de palavras",
+"Đã thêm {n} từ tiếng Phần Lan vào Sổ từ":"{n} palavras em finlandês adicionadas à sua lista de palavras",
+"Đã thêm {n} từ tiếng Trung vào Sổ từ":"{n} palavras em chinês adicionadas à sua lista de palavras",
 "Đã thêm {n} từ tiếng Tây Ban Nha vào Sổ từ":"{n} palavras em espanhol adicionadas à sua lista de palavras",
 "Đã thêm {n} từ tiếng Đức vào Sổ từ":"{n} palavras em alemão adicionadas à sua lista de palavras",
 "Đã tạo bộ “{d}” với {n} thẻ":"Criou o baralho “{d}” com {n} cartas",
