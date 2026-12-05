@@ -34,6 +34,13 @@ const t = 'Hello   there. Is it "OK"? Yes… fine';
 assert.deepEqual(sentences(t).map(([a, b]) => norm(t).slice(a, b)), ['Hello there.', 'Is it "OK"?', 'Yes…', 'fine']);
 const long = ('word '.repeat(120) + 'end.').trim();
 assert.ok(sentences(long).every(([a, b]) => b - a <= 280) && sentences(long).length >= 2, 'câu dài phải cắt ≤ 280 ký tự');
+{ // dấu bản quyền ẩn dài giữa hai câu không được thành "câu" riêng (không có tiếng → mốc câu rỗng)
+  const wm = '\u2060' + '\u200B\u2063'.repeat(300) + '\u2060', x = `Run nghĩa là chạy.${wm} Nhưng câu này khác.${wm}`;
+  assert.deepEqual(sentences(x).map(([a, b]) => x.slice(a, b)), ['Run nghĩa là chạy.', `${wm} Nhưng câu này khác.`.slice(wm.length + 1)]);
+  assert.deepEqual(sentences(wm), []);
+  const y = 'However*, it can blur.* As a result*.*';
+  assert.deepEqual(sentences(y).map(([a, b]) => y.slice(a, b)), ['However*, it can blur.', '* As a result*.*']); assert.deepEqual(sentences('* …'), []);
+}
 assert.equal(key(' A, an​ & The! '), 'aanthe'); // bỏ dấu, khoảng trắng, ký tự ẩn (dấu bản quyền)
 assert.notEqual(textHash('en', ['a']), textHash('en', ['b'])); assert.equal(textHash('en', ['a  b']), textHash('en', ['a b']));
 

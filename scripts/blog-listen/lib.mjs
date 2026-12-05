@@ -30,11 +30,22 @@ export const jsonPath = (lang, slug) => `content/blog/listen/${lang}/${slug}.jso
 // (build ghi vào data-sel của nút) → chỉ số khối khớp nhau. Bỏ meta/ảnh/mục lục/hộp liên kết/bản quyền/CTA.
 export const SEL = 'article.post>h1,article.post>h2,article.post>h3,article.post>p:not(.copy),article.post>blockquote,article.post>ul>li,article.post>ol>li';
 export const norm = s => String(s || '').replace(/\s+/g, ' ').trim();
+export const INVISIBLE = /[\u200B-\u200F\u2060-\u2064\uFEFF]/g; // ký tự ẩn (dấu bản quyền)
 export const key = s => norm(s).toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '').slice(0, 24);
 
 /** Câu của một khối: [[a, b], …] = vị trí ký tự trong norm(text). Câu > 280 ký tự cắt ở khoảng trắng (giới hạn token Kokoro). */
 export function sentences(text) {
-  const s = norm(text), out = [], re = /[^.!?…。！？।؟]+(?:[.!?…。！？।؟]+["'”’)\]」』）]*)?\s*/g;
+  // Chia trên chữ đã bỏ ký tự ẩn (dấu bản quyền dài hàng trăm ký tự từng thành "câu" không có tiếng, 6/12) rồi quy vị trí về chuỗi gốc.
+  const raw = norm(text), at = [];
+  for (let i = 0; i < raw.length; i++) if (!raw[i].match(INVISIBLE)) at.push(i);
+  const t = at.map(i => raw[i]).join(''), spans = [];
+  for (const [a, b] of split(t)) { // đoạn không có chữ/số (vd "*" sau dấu chấm) không đọc được → gộp vào câu trước, không có câu trước thì bỏ
+    if (/[\p{L}\p{N}]/u.test(t.slice(a, b))) spans.push([a, b]); else if (spans.length) spans.at(-1)[1] = b;
+  }
+  return spans.map(([a, b]) => [at[a], at[b - 1] + 1]);
+}
+function split(s) {
+  const out = [], re = /[^.!?…。！？।؟]+(?:[.!?…。！？।؟]+["'”’)\]」』）]*)?\s*/g;
   let m;
   while ((m = re.exec(s))) {
     let a = m.index, b = m.index + m[0].trimEnd().length;
@@ -42,7 +53,7 @@ export function sentences(text) {
     while (b - a > 280) { let c = s.lastIndexOf(' ', a + 260); if (c <= a + 60) c = a + 260; out.push([a, c]); a = c + 1; }
     out.push([a, b]);
   }
-  return out.length || !s ? out : [[0, s.length]];
+  return out.length || !s.trim() ? out : [[0, s.length]];
 }
 
 /** Băm nội dung đọc: đổi chữ / giọng / cách dựng → dựng lại; không đổi → bỏ qua (bộ đệm băm). */
