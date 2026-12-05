@@ -268,6 +268,31 @@
     on('menu', () => App.accountMenu()); // một menu tài khoản chung (app.js)
     const src = el('notifBadge'), dots = root.querySelectorAll('[data-notif-badge]'); if (src && dots.length) { const sync = () => dots.forEach(d => { d.textContent = src.textContent; d.className = src.hidden ? 'hidden' : 'notif-dot'; }); sync(); const o = new MutationObserver(sync); o.observe(src, { attributes: true, childList: true, characterData: true, subtree: true }); if (App.onCleanup) App.onCleanup(() => o.disconnect()); } };
   const langBtn = root => root.querySelectorAll('[data-act="lang"]').forEach(b => b.addEventListener('click', e => { e.preventDefault(); UI.modal(`<div class="ux1-lang"><h2>${t('Chọn ngôn ngữ giao diện')}</h2><p>${App.langPicker ? App.langPicker() : ''}</p></div>`); }));
+  // Gắn khung Hôm nay MỘT chỗ (EN home2 + lộ trình ngày ngôn ngữ đích App.todayTL): mẫu + bong bóng + thanh tab chung + đầu trang + cờ tl + móc nút chính
+  function mountToday(d, k, lost, mood) {
+    k = k || (DSK() && ST2['today-desk'] ? 'today-desk' : 'today');
+    const root = ST2.mount(view, k, d, null);
+    sayIn(root, d.say, lost, mood);
+    if (ST2.shell) root.insertAdjacentHTML('beforeend', ST2.shell(Object.assign({ hdr: ST2.hdr(), tabs: ST2.tabs('home') }, d)).nav); // thanh tab CHUNG (5 tab), thay thanh tab riêng của mẫu
+    if (k === 'today-desk') { const lb = document.getElementById('langBtn'); if (lb && lb.offsetParent) root.querySelectorAll('[data-act="lang"]').forEach(x => x.remove()); }
+    prune(root); langBtn(root); headBtns(root);
+    if (window.Target && Target.LANGS.length > 1) App.need('tlpick').then(() => window.TLPick && TLPick.head(root)).catch(() => {}); // cờ ngôn ngữ đang học cạnh nút ngôn ngữ giao diện
+    root.querySelectorAll(`[data-href="${(d.k || {}).href}"]`).forEach(x => x.classList.add('lsn-start', 'ux1-go')); // nút Bắt đầu chính = móc chung (lộ trình v1 cũng có) cho test/gác bố cục
+    return root;
+  }
+  // 🌍 Hôm nay của ngôn ngữ đích (web/cpack/es-app/day-ui.js): CÙNG khung + số liệu đầu trang (chuỗi, XP, mục tiêu ngày, tuần) với tiếng Anh; bên gọi chỉ đưa thẻ bài (k), kế hoạch (p), lộ trình (pathHtml), số từ đến hạn của tl.
+  // Không có ST2.today (cờ ux1 tắt / add-on cũ) → null, bên gọi vẽ bản cũ.
+  App.todayTL = async o => {
+    if (!on() || !self.ST2 || !ST2.today) return null;
+    const tok = location.hash, b = await homeBase(); if (location.hash !== tok) return null;
+    const h = new Date().getHours(), greet = h < 12 ? t('Chào buổi sáng!') : h < 18 ? t('Chào buổi chiều!') : t('Chào buổi tối!'), left = o.p.left;
+    const say = left ? t('{g} Hôm nay còn {a} việc trong kế hoạch.', { g: greet, a: left }) : t('{g} Bạn đã xong kế hoạch hôm nay – tuyệt vời!', { g: greet });
+    const d = Object.assign(b, { ini: ((state.user && (state.user.displayName || state.user.email)) || 'L').trim()[0].toUpperCase(), say: `“${say}”`, xpReady: '', teacher: Chars.slot('ama', { pose: 'happy', idle: true, size: 'm', hip: true, lazy: false, style: 'margin-left:auto' }),
+      k: o.k, p: o.p, pathHtml: o.pathHtml, x: { p: null }, s: [], mock: '', story: '', unitName: o.k.unit,
+      r: { due: o.due, title: t('{n} từ đang phai dần', { n: o.due }), sub: t('Ôn ngay ({m} phút)', { m: Math.max(1, Math.ceil(o.due / 6)) }) }, q: { mistN: 0, dueN: 0, mist: '', due: '', mistHref: '#/mistakes', dueHref: '#/review' } });
+    Object.assign(d.c, o.c || {});
+    return mountToday(d, null, 0, left ? 'plan' : 'goal');
+  };
   async function home2(o) {
     const tok = location.hash, { demo, fresh, Q, P, at, n, u, nodes, tp, xpTo, nxMin } = o;
     const b = await homeBase(); if (location.hash !== tok) return;
@@ -299,15 +324,8 @@
       d.pathSec = picked() ? `<section class="v2-hpath" data-blk="path">${pathHtml}</section>` : ''; // chưa chọn mục tiêu → chưa có lộ trình (bước 1)
     }
     if (!fresh) oneReview(d);
-    const k = fresh ? 'today-new' : DSK() && ST2['today-desk'] ? 'today-desk' : 'today';
-    const root = ST2.mount(view, k, d, null);
-    sayIn(root, d.say, lost, fresh ? 'greet' : lost ? 'review' : !b.p.left && !due ? 'goal' : due ? 'review' : 'plan'); // người mới chào · xong kế hoạch khen · có từ cần ôn khuyến khích (không dọa) · còn việc chỉ nút Bắt đầu
-    if (ST2.shell) root.insertAdjacentHTML('beforeend', ST2.shell(Object.assign({ hdr: ST2.hdr(), tabs: ST2.tabs('home') }, d)).nav); // thanh tab CHUNG (5 tab), thay thanh tab riêng của mẫu
-    if (k === 'today-desk') { const lb = document.getElementById('langBtn'); if (lb && lb.offsetParent) root.querySelectorAll('[data-act="lang"]').forEach(x => x.remove()); }
-    prune(root); langBtn(root); headBtns(root);
+    const root = mountToday(d, fresh ? 'today-new' : null, lost, fresh ? 'greet' : lost ? 'review' : !b.p.left && !due ? 'goal' : due ? 'review' : 'plan'); // người mới chào · xong kế hoạch khen · có từ cần ôn khuyến khích (không dọa) · còn việc chỉ nút Bắt đầu
     if (!fresh && !demo && !/[?&]sandbox=1/.test(location.href)) { const mn = root.querySelector('main'); if (mn) mn.insertAdjacentHTML('beforeend', `<a class="btn ux1-sc30" href="#/score" data-sc30 style="display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;margin:12px 16px 0">${ic('mic')} ${t('Thử thách nói 30 giây')}</a>`); } // 🎤 lối vào gọn cuối Hôm nay (docs/specs/score-card.md): chỉ người đã học, không chen vào người mới/bài thử
-    if (window.Target && Target.LANGS.length > 1) App.need('tlpick').then(() => window.TLPick && TLPick.head(root)).catch(() => {}); // cờ ngôn ngữ đang học cạnh nút ngôn ngữ giao diện
-    root.querySelectorAll(`[data-href="${(d.k || {}).href}"]`).forEach(x => x.classList.add('lsn-start', 'ux1-go')); // nút Bắt đầu chính = móc chung (lộ trình v1 cũng có) cho test/gác bố cục
     root.querySelectorAll('[data-act="path"]').forEach(x => x.addEventListener('click', e => { e.preventDefault(); const c = root.querySelector('[data-cur]'); if (c) try { c.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); } catch (er) { /* bỏ qua */ } }));
     o.demoNote(root); o.guide(root);
     const pathSet = PathTrail.wire(root, tp, trail);

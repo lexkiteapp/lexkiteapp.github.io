@@ -3,7 +3,7 @@
 // Route lấy TỪ bảng Target (mọi tl có `home` = #/practice/<tl>d) → thêm ngôn ngữ mới tự được chụp. Mỗi route: 390 + 768 × sáng/tối, trạng thái giả lập
 // (9 ngày xong → có Xong / Hôm nay / Chưa tới, tuần 2 mở) + 1 ảnh RTL (ar, 390 tối) + 1 ảnh tuần sau mở.
 // Dùng: node scripts/test/tlpath-shots.mjs <base-sau> <base-trước> [out=out/tlpath]   → <out>/{before,after}-<tl>-<rộng>-<sáng|tối>[-ar|-wk].png + report.json
-// Đỏ khi: lỗi JS, cuộn ngang ở 390, hub mới thiếu hero/thẻ Hôm nay/tuần, còn lưới ô cũ, hoặc không chụp được ảnh nào.
+// Đỏ khi: lỗi JS, cuộn ngang ở 390 (cả cỡ chữ 125 %), hub không nằm trong khung Hôm nay chung (thanh tab, nút chính, kế hoạch), còn emoji, thiếu tuần, còn lưới ô cũ, hoặc không chụp được ảnh nào.
 import fs from 'node:fs';
 import { chromium } from 'playwright';
 import { apiOffline } from './lib/api-offline.mjs';
@@ -19,16 +19,19 @@ async function shot(tag, base, tl, w, scheme, lang, extra) {
   const day = Object.fromEntries(Array.from({ length: 9 }, (_, n) => [n, 'wgpc']));
   await ctx.addInitScript(([tl, day]) => { try { localStorage.setItem('lk.' + tl, '1'); localStorage.setItem('lk.' + tl + '.day', JSON.stringify(day)); localStorage.setItem('lk.theme', 'auto'); localStorage.setItem('lk.onboarded', '1'); } catch (e) { /* riêng tư */ } }, [tl, day]);
   const page = await ctx.newPage();
+  if (tag === 'en') await ctx.addInitScript(() => { try { localStorage.removeItem('lk.tl'); } catch (e) { /* riêng tư */ } });
   if (tag === 'after') page.on('pageerror', e => report.errors.push(`${tl}-${w}-${scheme}: ${e.message}`));
-  await page.goto(`${base}/app/?sandbox=1&hl=${lang}#/practice/${tl}d`, { waitUntil: 'networkidle' }).catch(() => {});
-  await page.waitForSelector(tag === 'after' ? '.tp-today' : 'a.chip[href*="d?d="]', { timeout: 15000 }).catch(() => {});
+  if (extra === 'fs125') await page.addStyleTag({ content: 'html{font-size:125%!important}' }).catch(() => {});
+  await page.goto(`${base}/app/?sandbox=1&hl=${lang}#/${tag === 'en' ? 'home' : 'practice/' + tl + 'd'}`, { waitUntil: 'networkidle' }).catch(() => {});
+  await page.waitForSelector(tag === 'after' ? '.tp-hub .tp-in, .tp-today' : tag === 'en' ? '.v2s-today, .v2s-today-desk' : '.tp-today, a.chip[href*="d?d="]', { timeout: 15000 }).catch(() => {});
   await page.waitForTimeout(800);
   if (tag === 'after' && extra === 'wk') { await page.evaluate(() => { const d = document.querySelectorAll('details.tp-w')[2]; if (d) { d.open = true; d.dispatchEvent(new Event('toggle')); } }); await page.waitForTimeout(300); }
   const name = `${tag}-${tl}-${w}-${scheme === 'dark' ? 'toi' : 'sang'}${lang === 'en' ? '' : '-' + lang}${extra ? '-' + extra : ''}.png`;
   await page.screenshot({ path: `${OUT}/${name}`, fullPage: true }); report.shots.push(name);
   if (tag === 'after') {
-    const st = await page.evaluate(() => ({ ring: !!document.querySelector('.tp-ring'), today: !!document.querySelector('.tp-today a.tp-go'), weeks: document.querySelectorAll('details.tp-w').length, openWeeks: document.querySelectorAll('details.tp-w[open]').length, grid: document.querySelectorAll('a.chip[href*="d?d="]').length, over: document.documentElement.scrollWidth - window.innerWidth }));
-    if (!st.ring || !st.today || st.weeks < 2 || !st.openWeeks) report.missing.push(`${name}: ${JSON.stringify(st)}`);
+    if (extra === 'fs125') await page.evaluate(() => { document.documentElement.style.fontSize = '125%'; });
+    const st = await page.evaluate(() => ({ shell: !!document.querySelector('.tp-hub.v2s-today, .tp-hub.v2s-today-desk') && !document.body.classList.contains('focus'), cta: !!document.querySelector('.tp-hub [data-cont]'), plan: document.querySelectorAll('.tp-hub [data-blk="plan"] a, .tp-hub [data-blk="plan"] [data-href]').length, emoji: /[🔤📘🎧📞🏅🎯🔒▶↺]/u.test((document.querySelector('.tp-hub') || document.body).innerText), weeks: document.querySelectorAll('details.tp-w').length, openWeeks: document.querySelectorAll('details.tp-w[open]').length, grid: document.querySelectorAll('a.chip[href*="d?d="]').length, over: document.documentElement.scrollWidth - window.innerWidth }));
+    if (!st.shell || !st.cta || st.plan < 2 || st.emoji || st.weeks < 2 || !st.openWeeks) report.missing.push(`${name}: ${JSON.stringify(st)}`);
     if (st.grid) report.legacyGrid.push(`${name}: ${st.grid} ô cũ`);
     if (w === 390 && st.over > 2) report.overflow.push(`${name}: +${st.over}px`);
   }
@@ -41,7 +44,9 @@ for (const tl of TLS) {
   }
   await shot('after', AFTER, tl, 390, 'dark', 'en', 'wk');
   await shot('after', AFTER, tl, 390, 'dark', 'ar');
+  await shot('after', AFTER, tl, 390, 'light', 'vi', 'fs125'); // cỡ chữ 125 % + chế độ sáng + câu tiếng Việt (tên ngôn ngữ theo giao diện)
 }
+for (const scheme of ['light', 'dark']) await shot('en', AFTER, 'en', 390, scheme, 'en'); // ảnh đặt cạnh: Hôm nay tiếng Anh cùng khung
 await browser.close();
 fs.writeFileSync(`${OUT}/report.json`, JSON.stringify(report, null, 2));
 console.log(`tl ${TLS.join(',')} · ảnh ${report.shots.length} · lỗi JS ${report.errors.length} · thiếu ${report.missing.length} · lưới cũ ${report.legacyGrid.length} · tràn ngang ${report.overflow.length}`);
