@@ -129,6 +129,6 @@ ${window.Sync && Sync.renderBox ? `<section class="card me-acct" id="meAcct" ari
       + (I18N.lang() === 'vi' ? [['samples', UI.icon('file-text'), 'Bài mẫu Writing Task 2'], ['speaking', UI.icon('message-circle'), 'Chủ đề Speaking'], ['tu-vung', UI.icon('library'), 'Từ vựng theo chủ đề'], ['ngu-phap', UI.icon('brain'), 'Ngữ pháp tiếng Anh'], ['viet-thu', UI.icon('mail'), 'Thư mẫu IELTS General']].map(([p, ic, l]) => row('https://lexkite.com/' + p + '/', ic, l, '', true)).join('') : '')
       + `</div></div>`;
     if (App.getApp) App.getApp(view);
-    const acct = view.querySelector('#meAcct'); if (acct) App.need('sync').then(() => Sync.renderBox(acct)).catch(() => {}); // thẻ tài khoản dùng chung với Cài đặt (sync.js) – tự cập nhật trạng thái
+    const acct = view.querySelector('#meAcct'); if (acct) (window.Sync ? Promise.resolve() : App.need('sync')).then(() => Sync.renderBox(acct)).catch(() => {}); // thẻ tài khoản dùng chung với Cài đặt (sync.js) – tự cập nhật trạng thái
   };
 })();

@@ -120,8 +120,8 @@
       else if (a === 'exam') App.examPicker();
       else if (a === 'notif') { s.reminderOn = !s.reminderOn; App.saveSettings(); if (window.Sync) Sync.schedule(); paint(); }
       else if (a === 'sfx') { s.sfx = s.sfx === false; Core.sfxOff = !s.sfx; App.saveSettings(); if (window.Sync) Sync.schedule(); if (s.sfx && window.Sfx) Sfx.correct(); paint(); }
-      else if (a === 'acct') { const box = UI.modal('<section class="card me-acct" id="meAcct"></section>'); const el = (box && box.querySelector && box.querySelector('#meAcct')) || document.querySelector('#modal #meAcct'); if (el) App.need('sync').then(() => Sync.renderBox(el)).catch(() => {}); }
-      else if (a === 'out') { App.need('sync').then(() => { if (state.user) Sync.ui('out', b); else Sync.signIn(); }).catch(() => {}); }
+      else if (a === 'acct') { const box = UI.modal('<section class="card me-acct" id="meAcct"></section>'); const el = (box && box.querySelector && box.querySelector('#meAcct')) || document.querySelector('#modal #meAcct'); if (el) (window.Sync ? Promise.resolve() : App.need('sync')).then(() => Sync.renderBox(el)).catch(() => {}); }
+      else if (a === 'out') { (window.Sync ? Promise.resolve() : App.need('sync')).then(() => { if (state.user) Sync.ui('out', b); else Sync.signIn(); }).catch(() => {}); }
     });
   });
   document.addEventListener('click', e => { const b = e.target.closest && e.target.closest('[data-lang]'); if (!b || !b.closest('#modal')) return; UI.closeModal(); I18N.set(b.getAttribute('data-lang')); });
