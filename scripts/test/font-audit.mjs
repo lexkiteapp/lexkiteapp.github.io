@@ -7,6 +7,7 @@ import fs from 'fs';
 import path from 'path';
 import http from 'http';
 import { srOnlyHidden } from '../lib/qa-classify.mjs';
+import { apiOffline } from './lib/api-offline.mjs';
 
 const args = process.argv.slice(2);
 const PART = args.find((a, i) => !a.startsWith('--') && args[i - 1] !== '--base') || 'all';
@@ -128,7 +129,7 @@ function inPage(srOnlyHidden) {   // srOnlyHidden: scripts/lib/qa-classify.mjs (
 
 async function browserScan(part, base) {
   const { chromium } = await import('playwright');
-  const browser = await chromium.launch();
+  const browser = apiOffline(await chromium.launch());
   const pages = PARTS[part](base);
   const results = [];
   const VPS = [{ name: 'mobile', viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true }, { name: 'desktop', viewport: { width: 1280, height: 860 } }];
