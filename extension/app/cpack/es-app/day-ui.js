@@ -172,7 +172,7 @@
     const items = S.map((x, i) => ({ v: i === first ? 'cur' : 'row', t: x.label, sub: x.ok ? '✓ ' + t('Đã xong') : i === first ? t('Đang làm') + ' · ' + x.mn : x.mn, tag: x.ok ? '✓' : i === first ? t('Việc hiện tại') : x.mn, href })); // mỗi bước bấm được (vùng chạm cả hàng) → trang ngày
     const root = await App.todayTL({ due,
       c: { tg: d[3], tgHref: route('tests') + '?lv=' + d[3] },
-      k: { unit: u('ti'), of: fmt(u('dy'), { n: cur + 1 }) + ' / ' + D.length, title: gxOf(d[2]), mins: fmt(u('mn'), { n: minOf(d) }), lvl: d[3], pct: Math.round(nd / ns * 100), href, words: goalOf(cur) ? esc(goalOf(cur)) : esc(u('sub')) },
+      k: { unit: (n => n[0].toUpperCase() + n.slice(1))(lname()), of: fmt(u('dy'), { n: cur + 1 }) + ' / ' + D.length, title: gxOf(d[2]), mins: fmt(u('mn'), { n: minOf(d) }), lvl: d[3], pct: Math.round(nd / ns * 100), href, words: goalOf(cur) ? esc(goalOf(cur)) : esc(u('sub')) },
       p: { items, count: t('{n} việc', { n: ns }), done: `${nd}/${ns}`, ring: `${(88 * nd / ns).toFixed(1)}, 88`, left: ns - nd },
       pathHtml: `<div class="tp tp-in">${path}</div>` });
     if (!root) return null; if (App.routeStale(tok)) return false;

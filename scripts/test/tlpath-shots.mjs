@@ -17,20 +17,19 @@ const report = { shots: [], errors: [], overflow: [], missing: [], legacyGrid: [
 async function shot(tag, base, tl, w, scheme, lang, extra) {
   const vp = SIZES[w], ctx = await browser.newContext({ bypassCSP: true, viewport: { width: vp.width, height: vp.height }, deviceScaleFactor: vp.deviceScaleFactor, isMobile: !!vp.isMobile, colorScheme: scheme, locale: lang });
   const day = Object.fromEntries(Array.from({ length: 9 }, (_, n) => [n, 'wgpc']));
-  await ctx.addInitScript(([tl, day]) => { try { localStorage.setItem('lk.' + tl, '1'); localStorage.setItem('lk.' + tl + '.day', JSON.stringify(day)); localStorage.setItem('lk.theme', 'auto'); localStorage.setItem('lk.onboarded', '1'); } catch (e) { /* riêng tư */ } }, [tl, day]);
+  await ctx.addInitScript(([tl, day]) => { try { localStorage.setItem('lk.' + tl, '1'); if (tl !== 'en') localStorage.setItem('lk.tl', tl); localStorage.setItem('lk.ux1.pk', '1'); localStorage.setItem('lk.' + tl + '.day', JSON.stringify(day)); localStorage.setItem('lk.theme', 'auto'); localStorage.setItem('lk.onboarded', '1'); } catch (e) { /* riêng tư */ } }, [tl, day]);
   const page = await ctx.newPage();
-  if (tag === 'en') await ctx.addInitScript(() => { try { localStorage.removeItem('lk.tl'); } catch (e) { /* riêng tư */ } });
   if (tag === 'after') page.on('pageerror', e => report.errors.push(`${tl}-${w}-${scheme}: ${e.message}`));
-  if (extra === 'fs125') await page.addStyleTag({ content: 'html{font-size:125%!important}' }).catch(() => {});
   await page.goto(`${base}/app/?sandbox=1&hl=${lang}#/${tag === 'en' ? 'home' : 'practice/' + tl + 'd'}`, { waitUntil: 'networkidle' }).catch(() => {});
   await page.waitForSelector(tag === 'after' ? '.tp-hub .tp-in, .tp-today' : tag === 'en' ? '.v2s-today, .v2s-today-desk' : '.tp-today, a.chip[href*="d?d="]', { timeout: 15000 }).catch(() => {});
+  if (tag === 'en') { await page.evaluate(async () => { App.state.game = App.state.game || {}; App.state.game.xp = 225; await App.route(); }).catch(() => {}); await page.waitForSelector('.v2s-today', { timeout: 15000 }).catch(() => {}); } // người học cũ: Hôm nay đầy đủ (không phải màn chào người mới)
+  if (extra === 'fs125') await page.evaluate(() => { document.documentElement.style.fontSize = '125%'; });
   await page.waitForTimeout(800);
   if (tag === 'after' && extra === 'wk') { await page.evaluate(() => { const d = document.querySelectorAll('details.tp-w')[2]; if (d) { d.open = true; d.dispatchEvent(new Event('toggle')); } }); await page.waitForTimeout(300); }
   const name = `${tag}-${tl}-${w}-${scheme === 'dark' ? 'toi' : 'sang'}${lang === 'en' ? '' : '-' + lang}${extra ? '-' + extra : ''}.png`;
   await page.screenshot({ path: `${OUT}/${name}`, fullPage: true }); report.shots.push(name);
   if (tag === 'after') {
-    if (extra === 'fs125') await page.evaluate(() => { document.documentElement.style.fontSize = '125%'; });
-    const st = await page.evaluate(() => ({ shell: !!document.querySelector('.tp-hub.v2s-today, .tp-hub.v2s-today-desk') && !document.body.classList.contains('focus'), cta: !!document.querySelector('.tp-hub [data-cont]'), plan: document.querySelectorAll('.tp-hub [data-blk="plan"] a, .tp-hub [data-blk="plan"] [data-href]').length, emoji: /[🔤📘🎧📞🏅🎯🔒▶↺]/u.test((document.querySelector('.tp-hub') || document.body).innerText), weeks: document.querySelectorAll('details.tp-w').length, openWeeks: document.querySelectorAll('details.tp-w[open]').length, grid: document.querySelectorAll('a.chip[href*="d?d="]').length, over: document.documentElement.scrollWidth - window.innerWidth }));
+    const st = await page.evaluate(() => ({ shell: !!document.querySelector(':is(.v2s-today, .v2s-today-desk) > .tp-hub') && !document.body.classList.contains('focus') && document.querySelectorAll('nav a[data-tab]').length >= 5, cta: !!document.querySelector('.tp-hub [data-cont]'), plan: document.querySelectorAll('.tp-hub [data-blk="plan"] a, .tp-hub [data-blk="plan"] [data-href]').length, emoji: /[🔤📘🎧📞🏅🎯🔒▶↺]/u.test((document.querySelector('.tp-hub') || document.body).innerText), weeks: document.querySelectorAll('details.tp-w').length, openWeeks: document.querySelectorAll('details.tp-w[open]').length, grid: document.querySelectorAll('a.chip[href*="d?d="]').length, over: document.documentElement.scrollWidth - window.innerWidth }));
     if (!st.shell || !st.cta || st.plan < 2 || st.emoji || st.weeks < 2 || !st.openWeeks) report.missing.push(`${name}: ${JSON.stringify(st)}`);
     if (st.grid) report.legacyGrid.push(`${name}: ${st.grid} ô cũ`);
     if (w === 390 && st.over > 2) report.overflow.push(`${name}: +${st.over}px`);
