@@ -56,4 +56,7 @@ assert.match(qs, /name: qs-report/, 'quality-sweep lưu artifact qs-report cho l
 assert.match(ws, /scripts\/top1\/score\.mjs --qs-latest[^\n]*--raise/, 'world-scorecard nâng sàn Top-1 hằng tuần');
 assert.match(ws, /(git add|push-main\.sh "[^"]*") [^\n]*content\/pipeline\/top1\.budget\.json/, 'world-scorecard commit sàn Top-1');
 for (const [n, y] of [['quality-sweep', qs], ['world-scorecard', ws]]) assert.ok(!/^\s+pull_request/m.test(y), n + ' không chạy trên PR');
+{ const { splitBoards, MARK } = await import('../top1/score.mjs'), I = (number, body = MARK, x = {}) => ({ number, body, ...x });
+  const r = splitBoards([I(2), I(9), I(9), I(5), I(11, 'khác'), I(12, MARK, { pull_request: {} })]);
+  assert.equal(r.keep.number, 9, 'giữ bảng mới nhất'); assert.deepEqual(r.close.map(i => i.number), [5, 2], 'đóng bản trùng, không đụng issue/PR khác'); assert.equal(splitBoards([]).keep, null); }
 console.log(`✓ top1-score: ${AXES.length} trục (tổng trọng số 100), Top 10 theo lợi ích/công sức, sàn chỉ tăng${main ? ' (so origin/main)' : ''}, gắn đêm + tuần`);

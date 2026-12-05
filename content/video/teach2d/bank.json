@@ -14959,6 +14959,36 @@
    ],
    "tries": 0
   },
+  "t2_open_booked": {
+   "run": "47413018402",
+   "at": "2026-12-05T01:44Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "f320612282161fbe",
+    "wide": "76a8c514cafc86a7"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2_open_checkin": {
+   "run": "47413018402",
+   "at": "2026-12-05T01:44Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "2099b767a0d842fd",
+    "wide": "7dcab03934ab136e"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
   "t2_pair_raise": {
    "run": "44491319374",
    "at": "2026-11-19T11:31Z",
@@ -23250,6 +23280,510 @@
    },
    "why": [],
    "state": "banked",
+   "tries": 0
+  },
+  "t2o_ar_checkin": {
+   "run": "47413018402",
+   "at": "2026-12-05T01:44Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "d29249fa46891fb3",
+    "wide": "4121ba533137e8fe"
+   },
+   "why": [],
+   "state": "banked",
+   "publish_block": [
+    "native-qa"
+   ],
+   "tries": 0
+  },
+  "t2o_ar_fullybooked": {
+   "run": "47413018402",
+   "at": "2026-12-05T01:44Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "ecd6fd76067859ba",
+    "wide": "3396309e3897d69d"
+   },
+   "why": [],
+   "state": "banked",
+   "publish_block": [
+    "native-qa"
+   ],
+   "tries": 0
+  },
+  "t2o_de_checkin": {
+   "run": "47413018402",
+   "at": "2026-12-05T01:44Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "3e184f39297656c4",
+    "wide": "9540827d57116c64"
+   },
+   "why": [],
+   "state": "banked",
+   "publish_block": [
+    "native-qa"
+   ],
+   "tries": 0
+  },
+  "t2o_de_fullybooked": {
+   "run": "47413018402",
+   "at": "2026-12-05T01:44Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "f06cd8386bf2b097",
+    "wide": "d03c33dca56e8202"
+   },
+   "why": [],
+   "state": "banked",
+   "publish_block": [
+    "native-qa"
+   ],
+   "tries": 0
+  },
+  "t2o_es_checkin": {
+   "run": "47413018402",
+   "at": "2026-12-05T01:44Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "aac1be0dbd11af9a",
+    "wide": "84fd1cb70a1d7657"
+   },
+   "why": [],
+   "state": "banked",
+   "publish_block": [
+    "native-qa"
+   ],
+   "tries": 0
+  },
+  "t2o_es_fullybooked": {
+   "run": "47413018402",
+   "at": "2026-12-05T01:44Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "a8f5bdf71947175a",
+    "wide": "92a07cfa65c7b0d4"
+   },
+   "why": [],
+   "state": "banked",
+   "publish_block": [
+    "native-qa"
+   ],
+   "tries": 0
+  },
+  "t2o_fr_checkin": {
+   "run": "47413018402",
+   "at": "2026-12-05T01:44Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "f8be49c4d0ecc4b6",
+    "wide": "0e83a93e6b11128f"
+   },
+   "why": [],
+   "state": "banked",
+   "publish_block": [
+    "native-qa"
+   ],
+   "tries": 0
+  },
+  "t2o_fr_fullybooked": {
+   "run": "47413018402",
+   "at": "2026-12-05T01:44Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "955e6ed1f66d6c8a",
+    "wide": "e734b689334ba704"
+   },
+   "why": [],
+   "state": "banked",
+   "publish_block": [
+    "native-qa"
+   ],
+   "tries": 0
+  },
+  "t2o_hi_checkin": {
+   "run": "47413018402",
+   "at": "2026-12-05T01:44Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "d0aaabd49d26682b",
+    "wide": "e5e8c5c5ae9286e3"
+   },
+   "why": [],
+   "state": "banked",
+   "publish_block": [
+    "native-qa"
+   ],
+   "tries": 0
+  },
+  "t2o_hi_fullybooked": {
+   "run": "47413018402",
+   "at": "2026-12-05T01:44Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "ccdadc44ef5c7e1e",
+    "wide": "272c437a43ef5786"
+   },
+   "why": [],
+   "state": "banked",
+   "publish_block": [
+    "native-qa"
+   ],
+   "tries": 0
+  },
+  "t2o_id_checkin": {
+   "run": "47413018402",
+   "at": "2026-12-05T01:44Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "16f3b30e96db8065",
+    "wide": "d2acdb8ad8e34e65"
+   },
+   "why": [],
+   "state": "banked",
+   "publish_block": [
+    "native-qa"
+   ],
+   "tries": 0
+  },
+  "t2o_id_fullybooked": {
+   "run": "47413018402",
+   "at": "2026-12-05T01:44Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "fe3aeb6ded1c598c",
+    "wide": "39cd1a2de192713b"
+   },
+   "why": [],
+   "state": "banked",
+   "publish_block": [
+    "native-qa"
+   ],
+   "tries": 0
+  },
+  "t2o_ja_checkin": {
+   "run": "47413018402",
+   "at": "2026-12-05T01:44Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "aaeaca0112e1020c",
+    "wide": "74d20020f09c01a2"
+   },
+   "why": [],
+   "state": "banked",
+   "publish_block": [
+    "native-qa"
+   ],
+   "tries": 0
+  },
+  "t2o_ja_fullybooked": {
+   "run": "47413018402",
+   "at": "2026-12-05T01:44Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "7629ffa89c07c706",
+    "wide": "abc0811def34d62a"
+   },
+   "why": [],
+   "state": "banked",
+   "publish_block": [
+    "native-qa"
+   ],
+   "tries": 0
+  },
+  "t2o_ko_checkin": {
+   "run": "47413018402",
+   "at": "2026-12-05T01:44Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "d60f3505e6e32b19",
+    "wide": "64d70ba95f432742"
+   },
+   "why": [],
+   "state": "banked",
+   "publish_block": [
+    "native-qa"
+   ],
+   "tries": 0
+  },
+  "t2o_ko_fullybooked": {
+   "run": "47413018402",
+   "at": "2026-12-05T01:44Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "8b2be571621a4a7c",
+    "wide": "ea27f595c93ffdaa"
+   },
+   "why": [],
+   "state": "banked",
+   "publish_block": [
+    "native-qa"
+   ],
+   "tries": 0
+  },
+  "t2o_pt_checkin": {
+   "run": "47413018402",
+   "at": "2026-12-05T01:44Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "cf53aa9b71508758",
+    "wide": "7bd21633df2d73ac"
+   },
+   "why": [],
+   "state": "banked",
+   "publish_block": [
+    "native-qa"
+   ],
+   "tries": 0
+  },
+  "t2o_pt_fullybooked": {
+   "run": "47413018402",
+   "at": "2026-12-05T01:44Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "646ce2bc33c0dc06",
+    "wide": "79e53210b9a97934"
+   },
+   "why": [],
+   "state": "banked",
+   "publish_block": [
+    "native-qa"
+   ],
+   "tries": 0
+  },
+  "t2o_ru_checkin": {
+   "run": "47413018402",
+   "at": "2026-12-05T01:44Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "aba338dbf075036e",
+    "wide": "22ed0f9ed9e76258"
+   },
+   "why": [],
+   "state": "banked",
+   "publish_block": [
+    "native-qa"
+   ],
+   "tries": 0
+  },
+  "t2o_ru_fullybooked": {
+   "run": "47413018402",
+   "at": "2026-12-05T01:44Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "8053e90c6b32a0c1",
+    "wide": "7d387f8ebf2f7149"
+   },
+   "why": [],
+   "state": "banked",
+   "publish_block": [
+    "native-qa"
+   ],
+   "tries": 0
+  },
+  "t2o_th_checkin": {
+   "run": "47413018402",
+   "at": "2026-12-05T01:44Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "a8d745b3a8e13b49",
+    "wide": "21f5dd54d52eb154"
+   },
+   "why": [],
+   "state": "banked",
+   "publish_block": [
+    "native-qa"
+   ],
+   "tries": 0
+  },
+  "t2o_th_fullybooked": {
+   "run": "47413018402",
+   "at": "2026-12-05T01:44Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "6f6296c3c074c755",
+    "wide": "6e045b0fac208673"
+   },
+   "why": [],
+   "state": "banked",
+   "publish_block": [
+    "native-qa"
+   ],
+   "tries": 0
+  },
+  "t2o_tr_checkin": {
+   "run": "47413018402",
+   "at": "2026-12-05T01:44Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "61f74d641ad2c3b2",
+    "wide": "6449f861c700e6d3"
+   },
+   "why": [],
+   "state": "banked",
+   "publish_block": [
+    "native-qa"
+   ],
+   "tries": 0
+  },
+  "t2o_tr_fullybooked": {
+   "run": "47413018402",
+   "at": "2026-12-05T01:44Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "030dfa4eba9cd1cd",
+    "wide": "af207b6fce8892b1"
+   },
+   "why": [],
+   "state": "banked",
+   "publish_block": [
+    "native-qa"
+   ],
+   "tries": 0
+  },
+  "t2o_vi_checkin": {
+   "run": "47413018402",
+   "at": "2026-12-05T01:44Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "b77007e93f8079fc",
+    "wide": "0e8c193fd27b8bcc"
+   },
+   "why": [],
+   "state": "banked",
+   "publish_block": [
+    "native-qa"
+   ],
+   "tries": 0
+  },
+  "t2o_vi_fullybooked": {
+   "run": "47413018402",
+   "at": "2026-12-05T01:44Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "bc3d871964a46412",
+    "wide": "3ba4637a2e471fb6"
+   },
+   "why": [],
+   "state": "banked",
+   "publish_block": [
+    "native-qa"
+   ],
+   "tries": 0
+  },
+  "t2o_zh_checkin": {
+   "run": "47413018402",
+   "at": "2026-12-05T01:44Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "102981765cead475",
+    "wide": "602cf3dae53d5293"
+   },
+   "why": [],
+   "state": "banked",
+   "publish_block": [
+    "native-qa"
+   ],
+   "tries": 0
+  },
+  "t2o_zh_fullybooked": {
+   "run": "47413018402",
+   "at": "2026-12-05T01:44Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "03cf402509258dc1",
+    "wide": "099c5ec1a695e915"
+   },
+   "why": [],
+   "state": "banked",
+   "publish_block": [
+    "native-qa"
+   ],
    "tries": 0
   },
   "t2s_ace": {

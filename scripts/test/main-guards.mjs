@@ -5,7 +5,7 @@ import { chain, MAX_BACK } from '../ci/cheap-revert.mjs';
 import { revertNames, duplicate, revertable } from '../ci/revert-pr.mjs';
 import { mainRed, pickRetry } from '../ci/main-red-retry.mjs';
 import { dupActive, dispatchOnce, fillerAllowed, yieldsToPr, queueAlert, FILLER_MAX_BUSY } from '../ci/dispatch-once.mjs';
-import { redSince, stale, issueTitle, hasIssue, redCount, firstRedRun, reportable } from '../ci/main-red-age.mjs';
+import { redSince, stale, issueTitle, hasIssue, redCount, firstRedRun, reportable, autoRuns } from '../ci/main-red-age.mjs';
 import { heavyFiles } from '../ci/heavy-rerun.mjs';
 let n = 0; const ok = (c, m) => { assert.ok(c, m); n++; };
 const suite = fs.readFileSync('scripts/test/suite.txt', 'utf8').split('\n').map(l => l.trim());
@@ -74,6 +74,8 @@ ok(queueAlert({ running: 17, queued: 37 }) && /KHÔNG phải thiếu runner/.tes
   const runs = [R('failure', '2026-11-23T10:00:00Z'), R('cancelled', '2026-11-22T09:00:00Z'), R('failure', '2026-11-20T11:49:27Z'), R('success', '2026-11-19T00:00:00Z')];
   ok(redSince(runs) === '2026-11-20T11:49:27Z', 'redSince: mốc lượt đỏ đầu của chuỗi (bỏ huỷ)');
   ok(redSince([R('success', '2026-11-23T10:00:00Z'), R('failure', '2026-11-20T00:00:00Z')]) === null && redSince([]) === null && redSince([R(null, '2026-11-23T10:00:00Z', 'in_progress')]) === null, 'xanh/không có lượt/đang chạy → không đỏ');
+  { const E = (c, event) => ({ ...R(c, '2026-11-23T00:00:00Z'), event });
+    ok(redSince(autoRuns([E('success', 'schedule'), E('failure', 'push')])) === null && redSince(autoRuns([E('success', 'workflow_dispatch'), E('failure', 'push')])) !== null, 'lượt lịch xanh gỡ đỏ; lượt tay không tính'); }
   ok(stale('2026-11-20T11:49:27Z', now2) && !stale('2026-11-23T00:00:00Z', now2) && !stale(null, now2), 'stale: > 24 giờ mới mở issue');
   ok(hasIssue([{ title: issueTitle('teacher-motion') }], 'teacher-motion') && !hasIssue([], 'teacher-motion') && !hasIssue([{ title: issueTitle('x') }], 'teacher-motion'), 'không mở issue lặp');
   { const F = (c, t, sha) => ({ status: 'completed', conclusion: c, created_at: t, head_sha: sha || 'a'.repeat(40) }), now3 = Date.parse('2026-11-24T12:00:00Z');

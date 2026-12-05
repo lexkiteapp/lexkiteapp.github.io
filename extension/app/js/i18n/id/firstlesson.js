@@ -1,0 +1,2 @@
+/* SINH từ i18n/ui/id/firstlesson.js – đừng sửa tay (scripts/i18n-pack.mjs) */
+(function(g){const D=g.I18N_DICT=g.I18N_DICT||{};D.id=Object.assign(D.id||{},{_u946:"Pilih gambar yang cocok dengan kata",_qwrl:"Kerjakan pelajaran 5 soal (±1 menit) untuk memulihkan streak {n} hari 🔥",_i8gn:"Kerjakan pelajaran 5 soal untuk menyelamatkan streak",_vaup:"Dengarkan dan pilih gambar yang benar"});})(typeof self!=='undefined'?self:this);
