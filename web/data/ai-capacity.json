@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T09:27:44.909Z",
+ "updated": "2026-12-05T21:36:06.916Z",
  "measured": {
   "_at": "2026-10-24",
   "gemini": {
@@ -44,8 +44,8 @@
    "judgeB": 0
   },
   "explain": {
-   "gen": 4044,
-   "genGeminiOnly": 4044,
+   "gen": 3807,
+   "genGeminiOnly": 3807,
    "judgeA": 3255,
    "judgeB": 3255,
    "items": 2157
@@ -61,8 +61,8 @@
    "perDay": 400
   },
   "total": {
-   "gen": 5111,
-   "genGeminiOnly": 4044,
+   "gen": 4874,
+   "genGeminiOnly": 3807,
    "judge": 7577
   }
  },
