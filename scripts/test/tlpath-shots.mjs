@@ -6,12 +6,13 @@
 // Đỏ khi: lỗi JS, cuộn ngang ở 390, hub mới thiếu hero/thẻ Hôm nay/tuần, còn lưới ô cũ, hoặc không chụp được ảnh nào.
 import fs from 'node:fs';
 import { chromium } from 'playwright';
+import { apiOffline } from './lib/api-offline.mjs';
 const AFTER = (process.argv[2] || 'http://localhost:8080').replace(/\/$/, ''), BEFORE = (process.argv[3] || '').replace(/\/$/, ''), OUT = process.argv[4] || 'out/tlpath';
 fs.mkdirSync(OUT, { recursive: true });
 const TLS = [...fs.readFileSync('web/js/target.js', 'utf8').matchAll(/^ {4}([a-z]{2}): \{ em: [^\n]*?home: '#\/practice\/([a-z]{2})d'/gm)].map(m => m[1]);
 if (!TLS.length) { console.error('✗ không đọc được ngôn ngữ nào có home trong web/js/target.js'); process.exit(1); }
 const SIZES = { 390: { width: 390, height: 844, isMobile: true, deviceScaleFactor: 2 }, 768: { width: 768, height: 1024, deviceScaleFactor: 1 } };
-const browser = await chromium.launch();
+const browser = apiOffline(await chromium.launch());
 const report = { shots: [], errors: [], overflow: [], missing: [], legacyGrid: [] };
 async function shot(tag, base, tl, w, scheme, lang, extra) {
   const vp = SIZES[w], ctx = await browser.newContext({ bypassCSP: true, viewport: { width: vp.width, height: vp.height }, deviceScaleFactor: vp.deviceScaleFactor, isMobile: !!vp.isMobile, colorScheme: scheme, locale: lang });

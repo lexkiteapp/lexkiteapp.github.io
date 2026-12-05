@@ -2,9 +2,10 @@
 // first paint < 800 ms · video hub (#video/library) first card < 800 ms · section switch < 300 ms · scroll without long tasks (> 50 ms) · filter change < 200 ms · select all 5 000 < 100 ms · layout shift ≈ 0 (fixed thumbnail boxes) · DOM < 300 nodes.
 // Run: node scripts/test/clips-perf.mjs   (needs `npm i playwright` + `npx playwright install chromium`; PW_CHANNEL=chrome uses installed Chrome)
 import fs from 'node:fs';
+import { apiOffline } from './lib/api-offline.mjs';
 let pw; try { pw = await import('playwright'); } catch (e) { console.log('clips-perf: playwright not installed – skipped'); process.exit(0); }
 const budget = { paint: 800, filter: 200, selectAll: 100, nodes: 300, cls: 0.02, hub: 800, nav: 300 };
-const browser = await pw.chromium.launch(process.env.PW_CHANNEL ? { channel: process.env.PW_CHANNEL } : {}).catch(e => { console.log('clips-perf: no browser – skipped (' + String(e).split('\n')[0] + ')'); return null; });
+const browser = apiOffline(await pw.chromium.launch(process.env.PW_CHANNEL ? { channel: process.env.PW_CHANNEL } : {}).catch(e => { console.log('clips-perf: no browser – skipped (' + String(e).split('\n')[0] + ')'); return null; }));
 if (!browser) process.exit(0);
 const page = await browser.newPage({ viewport: { width: 1280, height: 800 } }); page.setDefaultTimeout(60000);
 const PNG = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==', 'base64');

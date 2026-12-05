@@ -55,7 +55,7 @@ assert.equal(wipVerdict({ openCount: 40, labels: ['main-red'] }).freeze, false, 
 assert.equal(wipVerdict({ openCount: 40, labels: ['p0'] }).freeze, false, 'p0 miễn trừ');
 assert.equal(wipVerdict({ openCount: 40, labels: ['main-red-fix'] }).freeze, false, 'main-red-fix miễn trừ (24/11)');
 const wg = wf('wip-guard.yml');
-assert.ok(/pull_request_target/.test(wg) && !/ref: \$\{\{ *github\.(head_ref|event\.pull_request\.head)/.test(wg), 'wip-guard không checkout mã PR');
+assert.ok(/^  pull_request:$/m.test(wg) && !/^  pull_request_target:/m.test(wg) && /ref: main/.test(wg) && !/ref: \$\{\{ *github\.(head_ref|event\.pull_request\.head)/.test(wg), 'wip-guard chạy bằng pull_request (pull_request_target bị GitHub chặn → startup_failure), chỉ checkout main');
 
 // 5) chỉ số hằng ngày
 assert.equal(touchesWeb(['docs/a.md', 'web/js/app.js']), true); assert.equal(touchesWeb(['docs/a.md']), false);
