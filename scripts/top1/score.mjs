@@ -3,6 +3,7 @@
 // mốc Duolingo), ngưỡng SSIM Stitch (scripts/test/stitch-diff.json), kết luận CI trên main (qa-bot, journey-e2e, frame-consistency, mobile-qa),
 // vài test nhanh (bất biến logic, Thoát/Back, nhắc học). Chạy đêm trong quality-sweep, tuần trong world-scorecard (nâng sàn).
 // Dùng: node scripts/top1/score.mjs [--qs <qs-report>] [--lh <lh.json>] [--qs-latest] [--ci] [--check] [--raise] [--write] [--issue] [--summary]
+import { ghFetch } from '../lib/retry5xx.mjs';
 import { sample } from '../lib/floor-seen.mjs';
 import fs from 'node:fs';
 import os from 'node:os';
@@ -180,7 +181,8 @@ export function measure({ items, lh, ci, world, journey }) {
 
 // ---------- GitHub (CI) ----------
 const T = process.env.GITHUB_TOKEN || process.env.GH_TOKEN;
-const api = (p, o = {}) => fetch(p.startsWith('http') ? p : `https://api.github.com/repos/${REPO}/${p}`, { ...o, headers: { Authorization: `Bearer ${T}`, Accept: 'application/vnd.github+json', 'User-Agent': 'lexkite-top1', ...(o.body ? { 'Content-Type': 'application/json' } : {}) } });
+// ghFetch: thử lại "fetch failed" – socket keep-alive chết sau các bước đo đồng bộ dài làm đọc danh sách issue hỏng (gốc issue Top-1 trùng)
+const api = (p, o = {}) => ghFetch(p.startsWith('http') ? p : `https://api.github.com/repos/${REPO}/${p}`, { ...o, headers: { Authorization: `Bearer ${T}`, Accept: 'application/vnd.github+json', 'User-Agent': 'lexkite-top1', ...(o.body ? { 'Content-Type': 'application/json' } : {}) } });
 const apiJ = async (p, o) => { const r = await api(p, o).catch(() => null); return r && r.ok ? r.json() : null; };
 async function ciStatus() { // lượt gần nhất trên main không phải PR, bỏ huỷ/bỏ qua
   const out = { workflows: {}, mobile: (J(P('reports/world/ci.json')) || {}).mobile || null };
