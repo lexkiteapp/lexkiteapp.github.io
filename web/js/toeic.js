@@ -132,10 +132,10 @@
     const save = x => { try { localStorage.setItem(SK, JSON.stringify({ ...x, res, at: Date.now() })); } catch (e) { /* bỏ qua */ } };
     const saved = (() => { try { const x = JSON.parse(localStorage.getItem(SK) || 'null'); return x && Date.now() - x.at < 864e5 ? x : null; } catch (e) { return null; } })();
     const clearRun = () => { try { localStorage.removeItem(SK); } catch (e) { /* bỏ qua */ } if (App.listening.runDrop) App.listening.runDrop(KL); if (window.ExamClock) ExamClock.clear(KR); };
-    document.body.classList.add('bare');
+    document.body.classList.add('bare', 'mk-on');
     window.onbeforeunload = () => t('Bạn đang làm bài thi – rời trang sẽ mất kết quả.');
-    App.cleanup = () => { if (player) player.stop(); if (run) run.stop(); if (clk) clk.stop(); clearInterval(timer); document.body.classList.remove('bare'); window.onbeforeunload = null; };
-    const bar = (title, right = '') => `<div class="mk-bar"><div class="row nowrap"><b>💼 TOEIC Mock · Test ${n}</b><span class="chip">${esc(title)}</span></div><div class="row nowrap">${right}<a class="btn sm ghost" href="#/toeic" data-confirm="${esc(t('Thoát bài thi?'))}">${t('Thoát')}</a></div></div>`;
+    App.cleanup = () => { if (player) player.stop(); if (run) run.stop(); if (clk) clk.stop(); clearInterval(timer); document.body.classList.remove('bare', 'mk-on'); window.onbeforeunload = null; };
+    const bar = (title, right = '') => `<div class="mk-bar"><div class="row nowrap"><b class="mk-brand">${UI.glyph('💼')} TOEIC Mock · Test ${n}</b><span class="chip">${esc(title)}</span></div><div class="row nowrap">${right}<a class="btn sm ghost" href="#/toeic" data-confirm="${esc(t('Thoát bài thi?'))}">${t('Thoát')}</a></div></div>`;
     const enrich = (p, r) => { Object.keys(r).forEach(q => { r[q].part = p.part; { const i0 = p.groups.flatMap(g => g.items || []).find(i => i.n === +q) || {}; r[q].explain = QE.exT(i0.explain, i0._mv); } }); return r; };
     // Listening như thi thật: chuẩn bị 5 giây rồi TỰ PHÁT từng Part, chỉ nghe 1 lần, hết Part tự sang Part kế, hết giờ/hết Part cuối → sang Reading
     const lPart = k => {
