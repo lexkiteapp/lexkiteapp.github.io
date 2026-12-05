@@ -2,15 +2,15 @@
 
 Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipeline/score.budget.json` · kế hoạch `docs/CONTENT-WORLD-PLAN.md` §3.5. Điểm = độ phủ so với chuẩn × tỉ lệ qua cổng.
 
-**Tổng: 90.9 / 100**
+**Tổng: 91 / 100**
 
 | Mảng | Điểm | Sàn | Độ phủ | Qua cổng | Lỗi |
 |---|---|---|---|---|---|
 | Kho từ | **85** | 85 | 85% | 100% | 0 |
-| Ngữ pháp | **86.1** | 81 | 86.1% | 100% | 0 |
-| Giao tiếp | **91.5** | 89.7 | 91.5% | 100% | 0 |
+| Ngữ pháp | **86.1** | 86.1 | 86.1% | 100% | 0 |
+| Giao tiếp | **91.5** | 91.5 | 91.5% | 100% | 0 |
 | 4 kỹ năng | **99.8** | 99.8 | 99.8% | 100% | 0 |
-| Đề thi | **98.5** | 98.2 | 98.5% | 100% | 0 |
+| Đề thi | **99.5** | 99.5 | 99.5% | 100% | 0 |
 | Chất lượng đề | **96.6** | 96.6 | 96.6% | 100% | 0 |
 | Khung Can-do | **82.9** | 82.9 | 82.9% | 100% | 0 |
 | Dễ học – dễ nhớ | **94.3** | 94.3 | 94.3% | 100% | 0 |
@@ -19,7 +19,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 | Đích fr | **100** | 100 | 100% | 100% | 0 |
 | Đích ja | **100** | 100 | 100% | 100% | 0 |
 | Đích ko | **99** | 99 | 99% | 100% | 0 |
-| Đích de | **0.3** | – | 0.3% | 100% | 0 |
+| Đích de | **0.3** | 0.3 | 0.3% | 100% | 0 |
 | Đích pt | **100** | 100 | 100% | 100% | 0 |
 | Ngang EN es | **40.1** | 40.1 | 40.1% | 100% | 0 |
 | Ngang EN fr | **46.4** | 46.4 | 46.4% | 100% | 0 |
@@ -33,13 +33,13 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 
 | Thành phần | Có / chuẩn | % | Trọng số |
 |---|---|---|---|
-| từ#loại duy nhất | 10683 / 13000 | 82% | 25 |
-| IPA·nghĩa·định nghĩa·ví dụ·CEFR | 10683 / 10683 | 100% | 20 |
+| từ#loại duy nhất | 10685 / 13000 | 82% | 25 |
+| IPA·nghĩa·định nghĩa·ví dụ·CEFR | 10685 / 10685 | 100% | 20 |
 | collocation | 10630 / 13000 | 82% | 12 |
 | đồng nghĩa | 8418 / 13000 | 65% | 8 |
-| IPA Mỹ | 10670 / 13000 | 82% | 5 |
+| IPA Mỹ | 10672 / 13000 | 82% | 5 |
 | ảnh theo nghĩa | 9492 / 13000 | 73% | 15 |
-| C2 | 1355 / 1000 | 100% | 10 |
+| C2 | 1357 / 1000 | 100% | 10 |
 | A1 | 872 / 1000 | 87% | 5 |
 
 ## Ngữ pháp
@@ -89,8 +89,8 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 | Thành phần | Có / chuẩn | % | Trọng số |
 |---|---|---|---|
 | IELTS Listening | 800 / 800 | 100% | 5 |
-| IELTS Reading AC | 640 / 800 | 80% | 5 |
-| IELTS Reading GT | 360 / 400 | 90% | 5 |
+| IELTS Reading AC | 720 / 800 | 90% | 5 |
+| IELTS Reading GT | 400 / 400 | 100% | 5 |
 | IELTS Writing Task 2 | 200 / 200 | 100% | 5 |
 | IELTS Writing Task 1 Academic | 80 / 80 | 100% | 5 |
 | TOEIC Listening | 1000 / 1000 | 100% | 5 |
@@ -113,7 +113,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 | đáp án cân bằng vị trí (lệch ≤ 3 %) | 100 / 100 | 100% | 15 |
 | đáp án đúng không lộ qua độ dài (≤ 10 %) | 100 / 100 | 100% | 20 |
 | lời giải riêng từng câu (rập khuôn ≤ 2 %) | 96.1 / 100 | 96% | 15 |
-| không trùng câu / đáp án nhiễu trùng | 94.5 / 100 | 95% | 15 |
+| không trùng câu / đáp án nhiễu trùng | 94.6 / 100 | 95% | 15 |
 | qua giám khảo LLM (mẫu ≥ 1.500) (chưa làm) | 94.4 / 100 | 94% | 35 |
 
 ## Khung Can-do
@@ -122,7 +122,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 |---|---|---|---|
 | mục tiêu LKF tự soạn | 585 / 600 | 98% | 25 |
 | ô kỹ năng × cấp đủ ≥ 15 | 36 / 36 | 100% | 15 |
-| nội dung có lo hợp lệ | 12412 / 12412 | 100% | 35 |
+| nội dung có lo hợp lệ | 12417 / 12417 | 100% | 35 |
 | mục tiêu đã có nội dung luyện | 205 / 600 | 34% | 25 |
 
 ## Dễ học – dễ nhớ
