@@ -1,26 +1,26 @@
 {
- "at": "2026-12-05T05:44:00.772Z",
+ "at": "2026-12-05T07:14:11.339Z",
  "workflows": {
   "npm-test": {
    "conclusion": "success",
-   "at": "2026-12-05T05:43:14Z",
-   "id": 47484541888
+   "at": "2026-12-05T07:08:13Z",
+   "id": 47491472604
   },
   "visual-qa": {
    "conclusion": "success",
-   "at": "2026-12-05T05:12:04Z",
-   "id": 47481762167
+   "at": "2026-12-05T07:07:54Z",
+   "id": 47491472589
   },
   "new-ui-qa": null,
   "mobile-qa": {
    "conclusion": "success",
-   "at": "2026-12-05T05:26:59Z",
-   "id": 47481762153
+   "at": "2026-12-05T06:51:12Z",
+   "id": 47489043813
   },
   "journey-e2e": {
    "conclusion": "success",
-   "at": "2026-12-05T05:36:23Z",
-   "id": 47481762249
+   "at": "2026-12-05T06:57:59Z",
+   "id": 47489043919
   },
   "stitch-quality-qc": {
    "conclusion": "success",
@@ -40,10 +40,10 @@
   "qa-bot": null
  },
  "mobile": {
-  "maxLcp": 2417,
+  "maxLcp": 2414,
   "maxCls": 0.0022,
-  "maxInp": 96,
-  "maxTbt": 0,
-  "at": "2026-12-05T05:21:11.400Z"
+  "maxInp": 184,
+  "maxTbt": 48,
+  "at": "2026-12-05T06:45:12.736Z"
  }
 }
