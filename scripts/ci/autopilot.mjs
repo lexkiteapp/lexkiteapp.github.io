@@ -13,7 +13,7 @@ import fs from 'node:fs';
 import { pathToFileURL } from 'node:url';
 import { execFileSync } from 'node:child_process';
 import { measure } from './filler.mjs';
-import { retry5xx } from '../lib/retry5xx.mjs';
+import { retry5xx, yieldToGate } from '../lib/retry5xx.mjs';
 import { TAKE_MAIN } from '../pr-unconflict.mjs';
 
 export const TOTAL = 40, KEEP_FREE = 16, BUSY_MAX = TOTAL - KEEP_FREE;   // 24: dưới mức này mới nạp thêm việc
@@ -187,6 +187,7 @@ function kick(branch) {
 
 export async function main({ dry = process.argv.includes('--dry') } = {}) {
   const token = process.env.GITHUB_TOKEN, mergeToken = process.env.AUTOPILOT_MERGE_TOKEN || '', now = Date.now(), ts = new Date(now).toISOString().slice(0, 16) + 'Z';
+  if (!dry && await yieldToGate(token)) return;
   const uc = await import('../pr-unconflict.mjs');
   const m = await measure(), prs = (await listPRs(token)).filter(p => !p.draft), events = [], log = [];
   const issues = (await call(token, 'GET', `/repos/${REPO}/issues?labels=${ISSUE_LABEL}&state=open&per_page=5`)).body || [];

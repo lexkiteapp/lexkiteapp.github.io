@@ -68,6 +68,15 @@ export async function retry5xx(fn, { backoff = BACKOFF_MS, sleep = ms => new Pro
     await sleep(backoff[i]);
   }
 }
+/** Ưu tiên hạn mức cho required-gate: script bảo trì (không phải cổng) bỏ lượt khi GITHUB_TOKEN còn < GATE_RESERVE (nhịp sau chạy lại). GET /rate_limit không tính hạn mức; lỗi đọc → chạy bình thường. */
+export const GATE_RESERVE = 1500;
+export async function yieldToGate(token, { fetcher = fetch, min = GATE_RESERVE, log = console.log } = {}) {
+  try {
+    const j = await (await fetcher('https://api.github.com/rate_limit', { headers: { Authorization: 'Bearer ' + token, Accept: 'application/vnd.github+json' } })).json(), c = j.resources?.core || j.rate;
+    if (!c || !(c.remaining < min)) return false;
+    log(`::warning::hạn mức GitHub API còn ${c.remaining}/${c.limit} < ${min} – nhường cho required-gate, bỏ lượt này (nhịp sau chạy lại)`); return true;
+  } catch { return false; }
+}
 export const fetchRetry = (url, opts = {}, ro) => retry5xx(async () => {
   const r = await fetch(url, opts);
   const body = await r.arrayBuffer();   // đọc trọn trong vòng thử: socket đứt giữa body cũng được thử lại
