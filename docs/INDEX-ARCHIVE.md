@@ -73,6 +73,7 @@
 - [SEO-AUDIT-1211.md](archive/SEO-AUDIT-1211.md) — Audit trang từ × 15 ngôn ngữ: quy mô index, lastmod, liên kết /go; đọc khi: chọn việc SEO cho thị trường CPM cao.
 - [SEO-AUDIT-1511.md](archive/SEO-AUDIT-1511.md) — Soát live blog/từ R2/đề thi: lỗi + mức ưu tiên, đã sửa gì; đọc khi: làm SEO, sitemap, lastmod hoặc trang từ R2.
 - [SEO-GROWTH-PLAN-1710.md](archive/SEO-GROWTH-PLAN-1710.md) — Lưu trữ: kế hoạch SEO 17/10 (nhịp đăng, nội dung theo nước) + kế hoạch lên top 14/11; đọc khi: tra lại kế hoạch cũ
+- [CI-RUNNERS-BOCANH-0311.md](archive/CI-RUNNERS-BOCANH-0311.md) — Lưu trữ: số đo bộ canh ci-triage 3/11 (thay workflow_run ×38); đọc khi: tra lại lý do bỏ workflow_run.
 
 ## Tài liệu hiện hành chuyển từ INDEX.md (nguyên văn, giữ INDEX ≤ 45 KB)
 - [specs/native-apps.md](specs/native-apps.md) — Spec app iOS (SwiftUI) + Android (Compose) native thay bản Capacitor: 29 mục parity (native/shared/parity.json), một nguồn sinh tokens/chuỗi/khung/luật chấm (scripts/native/gen.mjs), MVVM + SwiftData/Room, lộ trình M0–M6; đọc khi: sửa native/, thêm route web, thay app trên store
@@ -85,3 +86,6 @@
 - [chon-cta-khu-b](specs/chon-cta-khu-b.md) — Một kiểu chọn (.on) + một CTA chính/màn (khu B rà soát 23/11); đọc khi: sửa chip/tab/thẻ chọn hoặc nút chính
 - [research/vocab-top1-2311.md](research/vocab-top1-2311.md) — Kế hoạch kho từ vựng EN + ảnh theo nghĩa lên top-1 (23/11), số đo vocab-stats; đọc khi: làm kho từ/ảnh nghĩa
 - [Vượt Duolingo về giữ chân](research/beat-duolingo-retention.md) — nghiên cứu các đòn giữ chân người học (streak, mục tiêu ngày, thích ứng); đọc khi nâng UX học/giữ chân
+- [AUDIT-2026-10.md](AUDIT-2026-10.md) — Audit 17/10: SEO, pháp lý, khung trang, bảo mật + sửa đã làm; đọc khi: tra vì sao một lỗi/chính sách được sửa
+- [CONTENT-AUDIT-2026-10-25.md](CONTENT-AUDIT-2026-10-25.md) — Kiểm định nội dung học 25/10: mẫu ngẫu nhiên, lớp lỗi toàn kho 9.588 dòng, sửa tại nguồn, cổng mới và hàng sinh lại; đọc khi: tra lịch sử sửa lỗi nội dung
+- [i18n-review-2026-10-16.md](i18n-review-2026-10-16.md) — Nhật ký rà soát bản dịch 16/10/2026 cho các chuỗi bị back-translation gắn cờ (OK/WRONG); đọc khi: tra quyết định dịch cũ
