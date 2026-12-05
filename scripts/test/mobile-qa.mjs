@@ -10,6 +10,7 @@ import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { chromium } from 'playwright';
 import { rateFor } from './lib/perf-calibrate.mjs';
+import { median, RUNS, RETRY_GAP_MS } from './lib/perf-median.mjs';
 import { noProd } from './lib/no-prod.mjs';
 
 const BASE = process.argv[2] || 'http://localhost:8080', OUT = process.argv[3] || 'out/mobile-qa';
@@ -179,6 +180,18 @@ async function langSwitch(page) {
 const inpOf = ev => { const by = new Map(); for (const [id, d] of ev) by.set(id, Math.max(by.get(id) || 0, d)); const v = [...by.values()].sort((a, b) => b - a); return v.length ? v[Math.min(v.length - 1, Math.floor(v.length / 50))] : 0; };
 
 const browser = await chromium.launch({ args: ['--disable-dev-shm-usage'] });
+// Chuỗi tương tác đo INP (CPU 4× hiệu chuẩn): ôn tập = lật + chấm 6 thẻ; luyện tập = trả lời hết quiz. Trả về true nếu quiz tới thẻ kết quả.
+async function interact(page, cdp, route, onSheet) {
+  await cdp.send('Emulation.setCPUThrottlingRate', { rate: (await rateFor(browser, 4)).rate }); // hiệu chuẩn theo tốc độ thật của runner (lib/perf-calibrate.mjs)
+  await page.evaluate(() => { window.__ev = []; });
+  let done = false;
+  if (route === 'review') {
+    for (let i = 0; i < 6; i++) { const b = page.locator('#view .flash, #view .btn.primary').first(); if (!(await b.count())) break; await b.tap().catch(() => {}); await page.waitForTimeout(500); const g = page.locator('#view [data-grade="2"], #view .option').first(); if (await g.count()) { await g.tap().catch(() => {}); await page.waitForTimeout(500); } }
+  } else done = await playQuiz(page, onSheet);
+  await cdp.send('Emulation.setCPUThrottlingRate', { rate: 1 });
+  return done;
+}
+
 const hasOffer = fs.existsSync(WEB + '/js/ad-offers.js');
 for (const vp of VPS) {
   const { ctx, page } = await open(browser, vp);
@@ -194,13 +207,7 @@ for (const vp of VPS) {
       if (!learn) { const l = await langSwitch(page); if (l) errs.push(`${vp.w} #/${route}: nút ngôn ngữ ${l}`); }
       else { const x = await page.evaluate(() => { const b = document.querySelector('#view [data-exit]'); if (!b) return 'không có'; const q = b.getBoundingClientRect(); if (q.width < 20 || q.height < 20) return 'bị ẩn'; const h = document.elementFromPoint(q.left + q.width / 2, q.top + q.height / 2); return h && (h === b || b.contains(h)) ? '' : 'bị che'; }).catch(e => 'lỗi ' + String(e.message).slice(0, 60)); if (x) errs.push(`${vp.w} #/${route}: nút Thoát màn học ${x}`); }
       if (route.startsWith('practice/') || route === 'review') {
-        await cdp.send('Emulation.setCPUThrottlingRate', { rate: (await rateFor(browser, 4)).rate }); // hiệu chuẩn theo tốc độ thật của runner (lib/perf-calibrate.mjs)
-        await page.evaluate(() => { window.__ev = []; });
-        let done = false;
-        if (route === 'review') {
-          for (let i = 0; i < 6; i++) { const b = page.locator('#view .flash, #view .btn.primary').first(); if (!(await b.count())) break; await b.tap().catch(() => {}); await page.waitForTimeout(500); const g = page.locator('#view [data-grade="2"], #view .option').first(); if (await g.count()) { await g.tap().catch(() => {}); await page.waitForTimeout(500); } }
-        } else done = await playQuiz(page, async () => { await cdp.send('Emulation.setCPUThrottlingRate', { rate: 1 }); add(vp.w, route + ' [đáp án]', await page.evaluate(detect)); await cdp.send('Emulation.setCPUThrottlingRate', { rate: (await rateFor(browser, 4)).rate }); });
-        await cdp.send('Emulation.setCPUThrottlingRate', { rate: 1 });
+        const done = await interact(page, cdp, route, async () => { await cdp.send('Emulation.setCPUThrottlingRate', { rate: 1 }); add(vp.w, route + ' [đáp án]', await page.evaluate(detect)); await cdp.send('Emulation.setCPUThrottlingRate', { rate: (await rateFor(browser, 4)).rate }); });
         const m = await page.evaluate(() => ({ cls: window.__cls, ev: window.__ev, sh: window.__sh }));
         perf.push({ vp: vp.w, route, cls: +m.cls.toFixed(4), shifts: m.sh.sort((a, b) => b[0] - a[0]).slice(0, 3), inp: Math.round(inpOf(m.ev)), n: new Set(m.ev.map(e => e[0])).size, worst: m.ev.sort((a, b) => b[1] - a[1])[0] || null });
         if (route.startsWith('practice/')) {
@@ -235,6 +242,26 @@ for (const vp of VPS) {
     await page.evaluate(() => { try { localStorage.setItem('lk.ux1', '0'); } catch (e) { /* bỏ qua */ } }); // về lượt v1 tường minh
   }
   await ctx.close();
+}
+// ---- INP chập chờn (05/12: main dfa4f2b5 216 ms, #3050 208 ms > 200 – cùng luồng quiz 160–208 ms giữa 3 vp, phần "vẽ" dao động theo runner):
+// ĐỐI XỨNG: MỌI màn đo INP luôn đo đủ RUNS lượt (lượt chính + lượt trên ngữ cảnh MỚI, đủ chi phí lần đầu/lạnh, cách quãng RETRY_GAP_MS), chấm TRUNG VỊ
+// (lib/perf-median.mjs) – lượt xanh và lượt đỏ như nhau, không cho riêng lượt đỏ thêm cơ hội. Lượt thiếu tương tác (<80% lượt chính) không tính;
+// không đủ RUNS lượt hợp lệ → lấy lượt TỆ nhất. Ngưỡng inp_ms giữ nguyên; trung vị vẫn > ngưỡng = khựng thật, phải sửa mã.
+for (const p of perf) {
+  if (p.inp == null) continue;
+  const vp = VPS.find(v => v.w === p.vp), runs = [p.inp];
+  for (let k = 1; k < RUNS && vp; k++) {
+    await new Promise(r => setTimeout(r, RETRY_GAP_MS));
+    const { ctx, page } = await open(browser, vp);
+    try {
+      const cdp = await ctx.newCDPSession(page);
+      await visit(page, p.route); await interact(page, cdp, p.route);
+      const ev = await page.evaluate(() => window.__ev), n = new Set(ev.map(e => e[0])).size;
+      if (n >= Math.ceil(p.n * 0.8)) runs.push(Math.round(inpOf(ev)));
+    } catch (e) { /* lượt hỏng không tính */ }
+    await ctx.close();
+  }
+  p.inpRuns = runs; p.inp = runs.length >= RUNS ? median(runs) : Math.max(...runs);
 }
 // ---- Chẩn đoán LCP trang sâu (22/11, path lưỡng cực 1,9 s/8 s): MỖI lần đo ghi mọi ứng viên LCP (phần tử · cỡ · url · startTime/renderTime/loadTime), TTFB, FCP,
 // byte đã tải trước LCP – dưới mạng 4G chậm + CPU 4× thật (CDP). In cả lần nhanh lẫn lần chậm để so (thủ phạm lộ ở lần chậm). Không đổi ngưỡng/đỏ-xanh.
@@ -311,7 +338,7 @@ const md = [`# Mobile QA – ${pages} trang × ${VPS.map(v => v.w).join('/')} px
   `| CLS tối đa (đổi màn + tương tác${LH ? ' + LH' : ''}) | ${maxCls} | ${BUDGET.cls} |`, `| INP (CPU 4×) | ${maxInp} ms | ${BUDGET.inp_ms} ms |`,
   ...(LH ? [`| LCP Lighthouse home | ${(lh.find(l => l.route === 'home') || {}).lcp} ms | ${BUDGET.lcp_ms} ms |`, `| LCP Lighthouse trang sâu tối đa | ${Math.max(0, ...lh.filter(l => l.route !== 'home').map(l => l.lcp))} ms | ${BUDGET.lcp_deep_ms} ms |`, `| TBT Lighthouse tối đa | ${maxTbt} ms | ${BUDGET.tbt_ms} ms |`] : []), '',
   ...(lh.length ? ['## Lighthouse mobile', '| route | perf | a11y | LCP | CLS | TBT |', '|---|---|---|---|---|---|', ...lh.map(l => `| ${l.route} | ${l.perf} | ${l.a11y} | ${l.lcp} | ${l.cls} | ${l.tbt} |`), ''] : []),
-  '## INP / CLS theo màn', '| vp | route | CLS | INP | tương tác | chậm nhất | nguồn CLS |', '|---|---|---|---|---|---|---|', ...perf.map(p => `| ${p.vp} | ${p.route} | ${p.cls} | ${p.inp ?? ''} | ${p.n ?? ''} | ${p.worst ? Math.round(p.worst[1]) + ' ms ' + p.worst[2] + ' ' + String(p.worst[3]).slice(0, 70) : ''} | ${(p.shifts || []).filter(x => x[0] >= 0.005).map(x => x[0] + ' ' + x[1]).join('; ').replace(/\|/g, '/')} |`), '',
+  '## INP / CLS theo màn', '| vp | route | CLS | INP | tương tác | chậm nhất | nguồn CLS |', '|---|---|---|---|---|---|---|', ...perf.map(p => `| ${p.vp} | ${p.route} | ${p.cls} | ${p.inp ?? ''}${p.inpRuns ? ' (' + p.inpRuns.join('·') + ')' : ''} | ${p.n ?? ''} | ${p.worst ? Math.round(p.worst[1]) + ' ms ' + p.worst[2] + ' ' + String(p.worst[3]).slice(0, 70) : ''} | ${(p.shifts || []).filter(x => x[0] >= 0.005).map(x => x[0] + ' ' + x[1]).join('; ').replace(/\|/g, '/')} |`), '',
   `## Lỗi (${issues.length})`, '| loại | phần tử | vp | route | chi tiết |', '|---|---|---|---|---|', ...issues.slice(0, 150).map(i => `| ${i.t} | \`${i.k.replace(/\|/g, '/')}\` | ${i.vp} | ${i.route} | ${String(i.x).replace(/\|/g, '/')} |`), '',
   ...(errs.length ? ['## Lỗi chạy', ...errs.slice(0, 30).map(e => '- ' + e)] : []), `\nÔ Cơ hội thứ 2/x2 XP: ${hasOffer ? offerSeen + ' lần soát' : 'chưa có trong bản dựng'}`].join('\n');
 fs.writeFileSync(`${OUT}/REPORT.md`, md);

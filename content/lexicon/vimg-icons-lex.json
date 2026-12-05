@@ -20,6 +20,20 @@
    "g": "transport-air",
    "m": "over"
   },
+  "ambulance#n": {
+   "cp": "1f691",
+   "e": "🚑",
+   "name": "ambulance",
+   "g": "transport-ground",
+   "m": "exact"
+  },
+  "ant#n": {
+   "cp": "1f41c",
+   "e": "🐜",
+   "name": "ant",
+   "g": "animal-bug",
+   "m": "exact"
+  },
   "apple#n": {
    "cp": "1f34e",
    "e": "🍎",
@@ -48,6 +62,13 @@
    "g": "transport-ground",
    "m": "exact"
   },
+  "axe#n": {
+   "cp": "1fa93",
+   "e": "🪓",
+   "name": "axe",
+   "g": "tool",
+   "m": "exact"
+  },
   "baby#n": {
    "cp": "1f476",
    "e": "👶",
@@ -60,6 +81,13 @@
    "e": "🎒",
    "name": "backpack",
    "g": "clothing",
+   "m": "exact"
+  },
+  "badminton#n": {
+   "cp": "1f3f8",
+   "e": "🏸",
+   "name": "badminton",
+   "g": "sport",
    "m": "exact"
   },
   "bag#n": {
@@ -88,6 +116,20 @@
    "e": "🗳️",
    "name": "ballot box with ballot",
    "g": "mail",
+   "m": "kw"
+  },
+  "banana#n": {
+   "cp": "1f34c",
+   "e": "🍌",
+   "name": "banana",
+   "g": "food-fruit",
+   "m": "exact"
+  },
+  "bandage#n": {
+   "cp": "1fa79",
+   "e": "🩹",
+   "name": "adhesive bandage",
+   "g": "medical",
    "m": "kw"
   },
   "bank#n": {
@@ -146,6 +188,13 @@
    "g": "food-vegetable",
    "m": "exact"
   },
+  "bear#n": {
+   "cp": "1f43b",
+   "e": "🐻",
+   "name": "bear",
+   "g": "animal-mammal",
+   "m": "exact"
+  },
   "bed#n": {
    "cp": "1f6cf",
    "e": "🛏️",
@@ -202,12 +251,26 @@
    "g": "medical",
    "m": "over"
   },
+  "blossom#n": {
+   "cp": "1f33c",
+   "e": "🌼",
+   "name": "blossom",
+   "g": "plant-flower",
+   "m": "exact"
+  },
   "blue#adj": {
    "cp": "1f535",
    "e": "🔵",
    "name": "blue circle",
    "g": "geometric",
    "m": "over"
+  },
+  "boar#n": {
+   "cp": "1f417",
+   "e": "🐗",
+   "name": "boar",
+   "g": "animal-mammal",
+   "m": "exact"
   },
   "boat#n": {
    "cp": "1f6e5",
@@ -237,6 +300,13 @@
    "g": "book-paper",
    "m": "exact"
   },
+  "bookmark#n": {
+   "cp": "1f516",
+   "e": "🔖",
+   "name": "bookmark",
+   "g": "book-paper",
+   "m": "exact"
+  },
   "boot#n": {
    "cp": "1f97e",
    "e": "🥾",
@@ -250,6 +320,13 @@
    "name": "baby bottle",
    "g": "drink",
    "m": "mod"
+  },
+  "bouquet#n": {
+   "cp": "1f490",
+   "e": "💐",
+   "name": "bouquet",
+   "g": "plant-flower",
+   "m": "exact"
   },
   "bowl#n": {
    "cp": "1f35c",
@@ -342,6 +419,13 @@
    "g": "food-prepared",
    "m": "exact"
   },
+  "butterfly#n": {
+   "cp": "1f98b",
+   "e": "🦋",
+   "name": "butterfly",
+   "g": "animal-bug",
+   "m": "exact"
+  },
   "cabinet#n": {
    "cp": "1f5c4",
    "e": "🗄️",
@@ -363,10 +447,24 @@
    "g": "office",
    "m": "over"
   },
+  "camel#n": {
+   "cp": "1f42a",
+   "e": "🐪",
+   "name": "camel",
+   "g": "animal-mammal",
+   "m": "exact"
+  },
   "camera#n": {
    "cp": "1f4f7",
    "e": "📷",
    "name": "camera",
+   "g": "light & video",
+   "m": "exact"
+  },
+  "candle#n": {
+   "cp": "1f56f",
+   "e": "🕯️",
+   "name": "candle",
    "g": "light & video",
    "m": "exact"
   },
@@ -425,6 +523,13 @@
    "name": "cook",
    "g": "person-role",
    "m": "over"
+  },
+  "cherry#n": {
+   "cp": "1f352",
+   "e": "🍒",
+   "name": "cherries",
+   "g": "food-fruit",
+   "m": "exact"
   },
   "chicken#n": {
    "cp": "1f414",
@@ -496,12 +601,26 @@
    "g": "clothing",
    "m": "exact"
   },
+  "coconut#n": {
+   "cp": "1f965",
+   "e": "🥥",
+   "name": "coconut",
+   "g": "food-fruit",
+   "m": "exact"
+  },
   "coffee#n": {
    "cp": "2615",
    "e": "☕",
    "name": "hot beverage",
    "g": "drink",
    "m": "over"
+  },
+  "coffin#n": {
+   "cp": "26b0",
+   "e": "⚰️",
+   "name": "coffin",
+   "g": "other-object",
+   "m": "exact"
   },
   "coin#n": {
    "cp": "1fa99",
@@ -524,6 +643,13 @@
    "g": "computer",
    "m": "mod"
   },
+  "cook#n": {
+   "cp": "1f9d1_200d_1f373",
+   "e": "🧑‍🍳",
+   "name": "cook",
+   "g": "person-role",
+   "m": "exact"
+  },
   "cookie#n": {
    "cp": "1f36a",
    "e": "🍪",
@@ -545,6 +671,27 @@
    "g": "animal-mammal",
    "m": "exact"
   },
+  "cricket#n": {
+   "cp": "1f997",
+   "e": "🦗",
+   "name": "cricket",
+   "g": "animal-bug",
+   "m": "exact"
+  },
+  "crocodile#n": {
+   "cp": "1f40a",
+   "e": "🐊",
+   "name": "crocodile",
+   "g": "animal-reptile",
+   "m": "exact"
+  },
+  "crown#n": {
+   "cp": "1f451",
+   "e": "👑",
+   "name": "crown",
+   "g": "clothing",
+   "m": "exact"
+  },
   "cup#n": {
    "cp": "2615",
    "e": "☕",
@@ -552,11 +699,25 @@
    "g": "drink",
    "m": "over"
   },
+  "deer#n": {
+   "cp": "1f98c",
+   "e": "🦌",
+   "name": "deer",
+   "g": "animal-mammal",
+   "m": "exact"
+  },
   "desert#n": {
    "cp": "1f3dc",
    "e": "🏜️",
    "name": "desert",
    "g": "place-geographic",
+   "m": "exact"
+  },
+  "detective#n": {
+   "cp": "1f575",
+   "e": "🕵️",
+   "name": "detective",
+   "g": "person-role",
    "m": "exact"
   },
   "diamond#n": {
@@ -587,6 +748,13 @@
    "g": "animal-mammal",
    "m": "exact"
   },
+  "donkey#n": {
+   "cp": "1facf",
+   "e": "🫏",
+   "name": "donkey",
+   "g": "animal-mammal",
+   "m": "exact"
+  },
   "door#n": {
    "cp": "1f6aa",
    "e": "🚪",
@@ -606,6 +774,20 @@
    "e": "🥁",
    "name": "drum",
    "g": "musical-instrument",
+   "m": "exact"
+  },
+  "duck#n": {
+   "cp": "1f986",
+   "e": "🦆",
+   "name": "duck",
+   "g": "animal-bird",
+   "m": "exact"
+  },
+  "eagle#n": {
+   "cp": "1f985",
+   "e": "🦅",
+   "name": "eagle",
+   "g": "animal-bird",
    "m": "exact"
   },
   "ear#n": {
@@ -671,6 +853,13 @@
    "g": "person-role",
    "m": "exact"
   },
+  "feather#n": {
+   "cp": "1fab6",
+   "e": "🪶",
+   "name": "feather",
+   "g": "animal-bird",
+   "m": "exact"
+  },
   "ferry#n": {
    "cp": "26f4",
    "e": "⛴️",
@@ -713,6 +902,13 @@
    "g": "plant-flower",
    "m": "over"
   },
+  "flute#n": {
+   "cp": "1fa88",
+   "e": "🪈",
+   "name": "flute",
+   "g": "musical-instrument",
+   "m": "exact"
+  },
   "fog#n": {
    "cp": "1f32b",
    "e": "🌫️",
@@ -734,6 +930,20 @@
    "g": "place-other",
    "m": "exact"
   },
+  "fox#n": {
+   "cp": "1f98a",
+   "e": "🦊",
+   "name": "fox",
+   "g": "animal-mammal",
+   "m": "exact"
+  },
+  "frog#n": {
+   "cp": "1f438",
+   "e": "🐸",
+   "name": "frog",
+   "g": "animal-amphibian",
+   "m": "exact"
+  },
   "ghost#n": {
    "cp": "1f47b",
    "e": "👻",
@@ -747,6 +957,13 @@
    "name": "wrapped gift",
    "g": "event",
    "m": "over"
+  },
+  "giraffe#n": {
+   "cp": "1f992",
+   "e": "🦒",
+   "name": "giraffe",
+   "g": "animal-mammal",
+   "m": "exact"
   },
   "girl#n": {
    "cp": "1f467",
@@ -774,6 +991,13 @@
    "e": "🐐",
    "name": "goat",
    "g": "animal-mammal",
+   "m": "exact"
+  },
+  "goose#n": {
+   "cp": "1fabf",
+   "e": "🪿",
+   "name": "goose",
+   "g": "animal-bird",
    "m": "exact"
   },
   "green#adj": {
@@ -804,12 +1028,26 @@
    "g": "food-prepared",
    "m": "exact"
   },
+  "hammer#n": {
+   "cp": "1f528",
+   "e": "🔨",
+   "name": "hammer",
+   "g": "tool",
+   "m": "exact"
+  },
   "hand#n": {
    "cp": "270b",
    "e": "✋",
    "name": "raised hand",
    "g": "hand-fingers-open",
    "m": "over"
+  },
+  "handbag#n": {
+   "cp": "1f45c",
+   "e": "👜",
+   "name": "handbag",
+   "g": "clothing",
+   "m": "exact"
   },
   "hat#n": {
    "cp": "1f3a9",
@@ -831,6 +1069,13 @@
    "name": "anatomical heart",
    "g": "body-parts",
    "m": "over"
+  },
+  "hedgehog#n": {
+   "cp": "1f994",
+   "e": "🦔",
+   "name": "hedgehog",
+   "g": "animal-mammal",
+   "m": "exact"
   },
   "helicopter#n": {
    "cp": "1f681",
@@ -986,6 +1231,27 @@
    "g": "body-parts",
    "m": "exact"
   },
+  "leopard#n": {
+   "cp": "1f406",
+   "e": "🐆",
+   "name": "leopard",
+   "g": "animal-mammal",
+   "m": "exact"
+  },
+  "lipstick#n": {
+   "cp": "1f484",
+   "e": "💄",
+   "name": "lipstick",
+   "g": "clothing",
+   "m": "exact"
+  },
+  "locomotive#n": {
+   "cp": "1f682",
+   "e": "🚂",
+   "name": "locomotive",
+   "g": "transport-ground",
+   "m": "exact"
+  },
   "luggage#n": {
    "cp": "1f9f3",
    "e": "🧳",
@@ -1026,6 +1292,13 @@
    "e": "🧑‍🔧",
    "name": "mechanic",
    "g": "person-role",
+   "m": "exact"
+  },
+  "metro#n": {
+   "cp": "1f687",
+   "e": "🚇",
+   "name": "metro",
+   "g": "transport-ground",
    "m": "exact"
   },
   "microphone#n": {
@@ -1077,6 +1350,13 @@
    "g": "sky & weather",
    "m": "over"
   },
+  "mosque#n": {
+   "cp": "1f54c",
+   "e": "🕌",
+   "name": "mosque",
+   "g": "place-religious",
+   "m": "exact"
+  },
   "mosquito#n": {
    "cp": "1f99f",
    "e": "🦟",
@@ -1119,11 +1399,25 @@
    "g": "book-paper",
    "m": "exact"
   },
+  "nib#n": {
+   "cp": "2712",
+   "e": "✒️",
+   "name": "black nib",
+   "g": "writing",
+   "m": "mod"
+  },
   "nose#n": {
    "cp": "1f443",
    "e": "👃",
    "name": "nose",
    "g": "body-parts",
+   "m": "exact"
+  },
+  "notebook#n": {
+   "cp": "1f4d3",
+   "e": "📓",
+   "name": "notebook",
+   "g": "book-paper",
    "m": "exact"
   },
   "nurse#n": {
@@ -1140,6 +1434,13 @@
    "g": "sky & weather",
    "m": "over"
   },
+  "octopus#n": {
+   "cp": "1f419",
+   "e": "🐙",
+   "name": "octopus",
+   "g": "animal-marine",
+   "m": "exact"
+  },
   "orange#n": {
    "cp": "1f34a",
    "e": "🍊",
@@ -1147,11 +1448,32 @@
    "g": "food-fruit",
    "m": "over"
   },
+  "otter#n": {
+   "cp": "1f9a6",
+   "e": "🦦",
+   "name": "otter",
+   "g": "animal-mammal",
+   "m": "exact"
+  },
+  "owl#n": {
+   "cp": "1f989",
+   "e": "🦉",
+   "name": "owl",
+   "g": "animal-bird",
+   "m": "exact"
+  },
   "package#n": {
    "cp": "1f4e6",
    "e": "📦",
    "name": "package",
    "g": "mail",
+   "m": "exact"
+  },
+  "pancake#n": {
+   "cp": "1f95e",
+   "e": "🥞",
+   "name": "pancakes",
+   "g": "food-prepared",
    "m": "exact"
   },
   "park#n": {
@@ -1161,11 +1483,39 @@
    "g": "place-geographic",
    "m": "mod"
   },
+  "peacock#n": {
+   "cp": "1f99a",
+   "e": "🦚",
+   "name": "peacock",
+   "g": "animal-bird",
+   "m": "exact"
+  },
+  "pear#n": {
+   "cp": "1f350",
+   "e": "🍐",
+   "name": "pear",
+   "g": "food-fruit",
+   "m": "exact"
+  },
   "pen#n": {
    "cp": "1f58a",
    "e": "🖊️",
    "name": "pen",
    "g": "writing",
+   "m": "exact"
+  },
+  "pencil#n": {
+   "cp": "270f",
+   "e": "✏️",
+   "name": "pencil",
+   "g": "writing",
+   "m": "exact"
+  },
+  "penguin#n": {
+   "cp": "1f427",
+   "e": "🐧",
+   "name": "penguin",
+   "g": "animal-bird",
    "m": "exact"
   },
   "pepper#n": {
@@ -1294,6 +1644,13 @@
    "g": "plant-other",
    "m": "exact"
   },
+  "princess#n": {
+   "cp": "1f478",
+   "e": "👸",
+   "name": "princess",
+   "g": "person-role",
+   "m": "exact"
+  },
   "printer#n": {
    "cp": "1f5a8",
    "e": "🖨️",
@@ -1315,6 +1672,13 @@
    "g": "clothing",
    "m": "exact"
   },
+  "rabbit#n": {
+   "cp": "1f407",
+   "e": "🐇",
+   "name": "rabbit",
+   "g": "animal-mammal",
+   "m": "exact"
+  },
   "rain#n": {
    "cp": "1f327",
    "e": "🌧️",
@@ -1322,11 +1686,25 @@
    "g": "sky & weather",
    "m": "over"
   },
+  "rainbow#n": {
+   "cp": "1f308",
+   "e": "🌈",
+   "name": "rainbow",
+   "g": "sky & weather",
+   "m": "exact"
+  },
   "rat#n": {
    "cp": "1f400",
    "e": "🐀",
    "name": "rat",
    "g": "animal-mammal",
+   "m": "exact"
+  },
+  "razor#n": {
+   "cp": "1fa92",
+   "e": "🪒",
+   "name": "razor",
+   "g": "household",
    "m": "exact"
   },
   "receipt#n": {
@@ -1342,6 +1720,13 @@
    "name": "red circle",
    "g": "geometric",
    "m": "over"
+  },
+  "rhinoceros#n": {
+   "cp": "1f98f",
+   "e": "🦏",
+   "name": "rhinoceros",
+   "g": "animal-mammal",
+   "m": "exact"
   },
   "rice#n": {
    "cp": "1f35a",
@@ -1391,6 +1776,13 @@
    "name": "salt",
    "g": "food-prepared",
    "m": "exact"
+  },
+  "sandal#n": {
+   "cp": "1fa74",
+   "e": "🩴",
+   "name": "thong sandal",
+   "g": "clothing",
+   "m": "kw"
   },
   "sandwich#n": {
    "cp": "1f96a",
@@ -1448,6 +1840,20 @@
    "g": "transport-air",
    "m": "over"
   },
+  "seedling#n": {
+   "cp": "1f331",
+   "e": "🌱",
+   "name": "seedling",
+   "g": "plant-other",
+   "m": "exact"
+  },
+  "shark#n": {
+   "cp": "1f988",
+   "e": "🦈",
+   "name": "shark",
+   "g": "animal-marine",
+   "m": "exact"
+  },
   "sheep#n": {
    "cp": "1f411",
    "e": "🐑",
@@ -1497,6 +1903,13 @@
    "g": "household",
    "m": "exact"
   },
+  "shrine#n": {
+   "cp": "26e9",
+   "e": "⛩️",
+   "name": "shinto shrine",
+   "g": "place-religious",
+   "m": "kw"
+  },
   "singer#n": {
    "cp": "1f9d1_200d_1f3a4",
    "e": "🧑‍🎤",
@@ -1509,6 +1922,20 @@
    "e": "🛹",
    "name": "skateboard",
    "g": "transport-ground",
+   "m": "exact"
+  },
+  "skunk#n": {
+   "cp": "1f9a8",
+   "e": "🦨",
+   "name": "skunk",
+   "g": "animal-mammal",
+   "m": "exact"
+  },
+  "snail#n": {
+   "cp": "1f40c",
+   "e": "🐌",
+   "name": "snail",
+   "g": "animal-bug",
    "m": "exact"
   },
   "snake#n": {
@@ -1560,6 +1987,13 @@
    "g": "food-prepared",
    "m": "over"
   },
+  "spoon#n": {
+   "cp": "1f944",
+   "e": "🥄",
+   "name": "spoon",
+   "g": "dishware",
+   "m": "exact"
+  },
   "square#n": {
    "cp": "1f7e5",
    "e": "🟥",
@@ -1595,6 +2029,20 @@
    "g": "food-prepared",
    "m": "over"
   },
+  "stethoscope#n": {
+   "cp": "1fa7a",
+   "e": "🩺",
+   "name": "stethoscope",
+   "g": "medical",
+   "m": "exact"
+  },
+  "stopwatch#n": {
+   "cp": "23f1",
+   "e": "⏱️",
+   "name": "stopwatch",
+   "g": "time",
+   "m": "exact"
+  },
   "storm#n": {
    "cp": "26c8",
    "e": "⛈️",
@@ -1616,12 +2064,33 @@
    "g": "sky & weather",
    "m": "exact"
   },
+  "sunflower#n": {
+   "cp": "1f33b",
+   "e": "🌻",
+   "name": "sunflower",
+   "g": "plant-flower",
+   "m": "exact"
+  },
+  "swan#n": {
+   "cp": "1f9a2",
+   "e": "🦢",
+   "name": "swan",
+   "g": "animal-bird",
+   "m": "exact"
+  },
   "sword#n": {
    "cp": "2694",
    "e": "⚔️",
    "name": "crossed swords",
    "g": "tool",
    "m": "kw"
+  },
+  "synagogue#n": {
+   "cp": "1f54d",
+   "e": "🕍",
+   "name": "synagogue",
+   "g": "place-religious",
+   "m": "exact"
   },
   "taxi#n": {
    "cp": "1f695",
@@ -1693,6 +2162,13 @@
    "g": "event",
    "m": "exact"
   },
+  "tiger#n": {
+   "cp": "1f405",
+   "e": "🐅",
+   "name": "tiger",
+   "g": "animal-mammal",
+   "m": "exact"
+  },
   "tomato#n": {
    "cp": "1f345",
    "e": "🍅",
@@ -1712,6 +2188,20 @@
    "e": "🦷",
    "name": "tooth",
    "g": "body-parts",
+   "m": "exact"
+  },
+  "toothbrush#n": {
+   "cp": "1faa5",
+   "e": "🪥",
+   "name": "toothbrush",
+   "g": "household",
+   "m": "exact"
+  },
+  "tornado#n": {
+   "cp": "1f32a",
+   "e": "🌪️",
+   "name": "tornado",
+   "g": "sky & weather",
    "m": "exact"
   },
   "track#n": {
@@ -1756,6 +2246,20 @@
    "g": "transport-ground",
    "m": "over"
   },
+  "trumpet#n": {
+   "cp": "1f3ba",
+   "e": "🎺",
+   "name": "trumpet",
+   "g": "musical-instrument",
+   "m": "exact"
+  },
+  "turtle#n": {
+   "cp": "1f422",
+   "e": "🐢",
+   "name": "turtle",
+   "g": "animal-reptile",
+   "m": "exact"
+  },
   "umbrella#n": {
    "cp": "2602",
    "e": "☂️",
@@ -1782,6 +2286,13 @@
    "e": "🏐",
    "name": "volleyball",
    "g": "sport",
+   "m": "exact"
+  },
+  "watch#n": {
+   "cp": "231a",
+   "e": "⌚",
+   "name": "watch",
+   "g": "time",
    "m": "exact"
   },
   "wave#n": {
