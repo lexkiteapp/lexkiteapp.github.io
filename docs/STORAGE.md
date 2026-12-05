@@ -38,6 +38,9 @@ Tệp đã đặt không bao giờ dời; Worker dò mọi kho nên URL không �
 - `native/snapshots.lock.json` ghim repo + commit + số ảnh + sha256 danh sách. `node scripts/native/pull-baselines.mjs` tải về đường dẫn cũ (bỏ qua nếu đã khớp; `--check` kiểm cục bộ; `--push` đẩy ảnh mới lên kho + cập nhật lock). native-ios/android/visual gọi nó đầu job.
 - Lịch sử git không viết lại (§3): blob PNG cũ vẫn trong lịch sử.
 
+## 2c. Báo cáo lô nội dung nén gzip (05/12, #3122)
+- Cây chạm 599 MB: `content/target/<tl>/core-NN.report.json` (65 MB, 214 tệp) → `.report.json.gz` (17 MB, sha256 giải nén khớp bản gốc). Đọc/ghi qua `readReport`/`writeReport` (`scripts/target/lib.mjs`); xem tay: `gzip -dc <tệp> | less`. Script mới KHÔNG ghi báo cáo thô vào repo.
+
 ## 3. Lịch sử git repo chính – KHÔNG viết lại
 - Lịch sử bắt đầu 15/10/2026 (gốc gộp), ~1.920 commit. API size 945 MB ≈ cây đầu nhánh cũ (~711 MB, mp3 không nén được) + các bản sửa JSON/JS lớn (`web/i18n/*` ~1.357 phiên bản blob, `extension/app` ~2.922, `content/blog` ~1.402). Nhị phân đã xoá trong lịch sử chỉ ~60 ảnh nhỏ (store/brand).
 - Xoá mp3 khỏi cây KHÔNG làm giảm API size (blob còn trong lịch sử) – nhưng dừng tăng: mp3 mới không vào repo chính (+~143 MB âm thanh từ 20k đi m2).
