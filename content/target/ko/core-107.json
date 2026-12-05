@@ -1,0 +1,790 @@
+{
+ "v": 1,
+ "tl": "ko",
+ "variant": "ko-KR",
+ "status": "reviewed",
+ "source": {
+  "name": "Wiktionary (ko) – 부록:자주 쓰이는 한국어 낱말 5800 (국립국어원 한국어 학습용 어휘) + FrequencyWords ko_full",
+  "url": "https://ko.wiktionary.org/w/index.php?title=%EB%B6%80%EB%A1%9D%3A%EC%9E%90%EC%A3%BC_%EC%93%B0%EC%9D%B4%EB%8A%94_%ED%95%9C%EA%B5%AD%EC%96%B4_%EB%82%B1%EB%A7%90_5800&action=raw",
+  "license": "CC BY-SA 4.0 (Wiktionary) – chỉ dùng danh sách/thứ hạng để chọn từ; ghi công trong spec"
+ },
+ "words": [
+  {
+   "word": "수비",
+   "pos": "n",
+   "pron": "수비",
+   "romaja": "subi",
+   "topik": 3,
+   "hanja": "守備",
+   "ipa": "subi",
+   "gl": {
+    "vi": "phòng thủ",
+    "en": "defense",
+    "es": "defensa",
+    "pt": "defesa",
+    "fr": "défense",
+    "de": "Verteidigung",
+    "id": "pertahanan",
+    "th": "การป้องกัน",
+    "zh": "防守",
+    "ja": "守備",
+    "ko": "수비",
+    "hi": "रक्षा",
+    "ar": "دفاع",
+    "ru": "защита",
+    "tr": "savunma"
+   },
+   "ex": {
+    "ko": "그 팀의 수비가 강해요.",
+    "en": "The team's defense is strong."
+   },
+   "rank": 27850,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "프로덕션",
+   "pos": "n",
+   "pron": "프로덕쎤",
+   "romaja": "peurodeoksyeon",
+   "topik": 4,
+   "ipa": "pʰɯɾodʌk̚ɕ͈jʌn",
+   "gl": {
+    "vi": "sản xuất",
+    "en": "production",
+    "es": "producción",
+    "pt": "produção",
+    "fr": "production",
+    "de": "Produktion",
+    "id": "produksi",
+    "th": "การผลิต",
+    "zh": "制作",
+    "ja": "プロダクション",
+    "ko": "프로덕션",
+    "hi": "उत्पादन",
+    "ar": "إنتاج",
+    "ru": "производство",
+    "tr": "prodüksiyon"
+   },
+   "ex": {
+    "ko": "그 영화의 프로덕션은 아주 훌륭했어요.",
+    "en": "The production of that movie was excellent."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 34218
+  },
+  {
+   "word": "영화사",
+   "pos": "n",
+   "pron": "영화사",
+   "romaja": "yeonghwasa",
+   "topik": 2,
+   "hanja": "映畵社",
+   "ipa": "jʌŋhwasa",
+   "gl": {
+    "vi": "công ty phim",
+    "en": "film company",
+    "es": "compañía cinematográfica",
+    "pt": "empresa de cinema",
+    "fr": "société de cinéma",
+    "de": "Filmgesellschaft",
+    "id": "perusahaan film",
+    "th": "บริษัทภาพยนตร์",
+    "zh": "电影公司",
+    "ja": "映画会社",
+    "ko": "영화사",
+    "hi": "फ़िल्म कंपनी",
+    "ar": "شركة أفلام",
+    "ru": "киностудия",
+    "tr": "film şirketi"
+   },
+   "ex": {
+    "ko": "그 영화사는 최근에 큰 영화를 만들었어요.",
+    "en": "That film company recently made a big movie."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 34360
+  },
+  {
+   "word": "숨쉬다",
+   "pos": "v",
+   "pron": "숨쉬다",
+   "romaja": "sumswida",
+   "topik": 2,
+   "conj": "reg",
+   "ipa": "sumɕɥida",
+   "gl": {
+    "ko": "숨쉬다",
+    "en": "to breathe",
+    "es": "respirar",
+    "pt": "respirar",
+    "fr": "respirer",
+    "de": "atmen",
+    "id": "bernapas",
+    "th": "หายใจ",
+    "zh": "呼吸",
+    "ja": "呼吸する",
+    "hi": "सांस लेना",
+    "ar": "يتنفس",
+    "ru": "дышать",
+    "tr": "nefes almak",
+    "vi": "hít thở"
+   },
+   "ex": {
+    "ko": "천천히 숨쉬어 주세요.",
+    "en": "Please breathe slowly."
+   },
+   "exForm": "숨쉬어 주세요",
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 36889
+  },
+  {
+   "word": "망고",
+   "pos": "n",
+   "pron": "망고",
+   "romaja": "manggo",
+   "topik": 2,
+   "ipa": "maŋɡo",
+   "gl": {
+    "ko": "망고",
+    "en": "mango",
+    "es": "mango",
+    "pt": "manga",
+    "fr": "mangue",
+    "de": "Mango",
+    "id": "mangga",
+    "th": "มะม่วง",
+    "zh": "芒果",
+    "ja": "マンゴー",
+    "hi": "आम",
+    "ar": "مانجو",
+    "ru": "манго",
+    "tr": "mango",
+    "vi": "xoài"
+   },
+   "ex": {
+    "ko": "망고를 좋아해요.",
+    "en": "I like mango."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 37137
+  },
+  {
+   "word": "수호",
+   "pos": "n",
+   "pron": "수호",
+   "romaja": "suho",
+   "topik": 4,
+   "hanja": "守護",
+   "ipa": "suho",
+   "gl": {
+    "ko": "수호",
+    "en": "protection",
+    "es": "protección",
+    "pt": "proteção",
+    "fr": "protection",
+    "de": "Schutz",
+    "id": "perlindungan",
+    "th": "การปกป้อง",
+    "zh": "守护",
+    "ja": "守護",
+    "hi": "रक्षा",
+    "ar": "حماية",
+    "ru": "защита",
+    "tr": "koruma",
+    "vi": "bảo vệ"
+   },
+   "ex": {
+    "ko": "그는 나라의 수호를 맡았어요.",
+    "en": "He took on the protection of the country."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "spot": true
+   },
+   "rank": 37284
+  },
+  {
+   "word": "감마선",
+   "pos": "n",
+   "pron": "감마선",
+   "romaja": "gammaseon",
+   "topik": 3,
+   "ipa": "kammasʌn",
+   "gl": {
+    "ko": "감마선",
+    "en": "gamma ray",
+    "es": "rayo gamma",
+    "pt": "raio gama",
+    "fr": "rayon gamma",
+    "de": "Gammastrahlung",
+    "id": "sinar gamma",
+    "th": "รังสีแกมมา",
+    "zh": "伽马射线",
+    "ja": "ガンマ線",
+    "hi": "गामा किरण",
+    "ar": "أشعة غاما",
+    "ru": "гамма-излучение",
+    "tr": "gama ışını",
+    "vi": "tia gamma"
+   },
+   "ex": {
+    "ko": "감마선은 높은 에너지를 가지고 있어요.",
+    "en": "Gamma rays have high energy."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   },
+   "rank": 37246
+  },
+  {
+   "word": "상실",
+   "pos": "n",
+   "pron": "상실",
+   "romaja": "sangsil",
+   "topik": 3,
+   "hanja": "喪失",
+   "ipa": "saŋɕil",
+   "gl": {
+    "en": "loss",
+    "es": "pérdida",
+    "pt": "perda",
+    "fr": "perte",
+    "de": "Verlust",
+    "id": "kehilangan",
+    "th": "การสูญเสีย",
+    "zh": "失去",
+    "ja": "喪失",
+    "ko": "상실",
+    "hi": "हानि",
+    "ar": "فقدان",
+    "ru": "потеря",
+    "tr": "kayıp",
+    "vi": "mất mát"
+   },
+   "ex": {
+    "ko": "그는 큰 상실을 겪었어요.",
+    "en": "He experienced a great loss."
+   },
+   "rank": 38601,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "시치미",
+   "pos": "n",
+   "pron": "시치미",
+   "romaja": "sichimi",
+   "topik": 3,
+   "ipa": "ɕitɕʰimi",
+   "gl": {
+    "en": "feigned ignorance",
+    "es": "fingir no saber",
+    "pt": "fingir não saber",
+    "fr": "ignorance feinte",
+    "de": "gespielte Ahnungslosigkeit",
+    "id": "pura-pura tidak tahu",
+    "th": "การแสร้งทำเป็นไม่รู้",
+    "zh": "装傻",
+    "ja": "しらを切ること",
+    "ko": "시치미",
+    "hi": "अनजान बनने का दिखावा",
+    "ar": "التظاهر بالجهل",
+    "ru": "притворное неведение",
+    "tr": "bilmezlikten gelme",
+    "vi": "sự giả vờ không biết"
+   },
+   "ex": {
+    "ko": "그는 시치미를 뗐어요.",
+    "en": "He pretended not to know."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 40626
+  },
+  {
+   "word": "마주치다",
+   "pos": "v",
+   "pron": "마주치다",
+   "romaja": "majuchida",
+   "topik": 2,
+   "conj": "reg",
+   "ipa": "madʑutɕʰida",
+   "gl": {
+    "en": "to encounter",
+    "es": "encontrarse con",
+    "pt": "encontrar",
+    "fr": "rencontrer",
+    "de": "treffen",
+    "id": "menemui",
+    "th": "เจอ",
+    "zh": "相遇",
+    "ja": "出会う",
+    "ko": "마주치다",
+    "hi": "मिलना",
+    "ar": "يصادف",
+    "ru": "встретить",
+    "tr": "karşılaşmak",
+    "vi": "gặp"
+   },
+   "ex": {
+    "ko": "길에서 친구를 마주쳤어요.",
+    "en": "I ran into a friend on the street."
+   },
+   "exForm": "마주쳤어요",
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 40652
+  },
+  {
+   "word": "진술서",
+   "pos": "n",
+   "pron": "진술서",
+   "romaja": "jinsulseo",
+   "topik": 3,
+   "hanja": "陳述書",
+   "ipa": "tɕinsulsʌ",
+   "gl": {
+    "en": "statement (written)",
+    "es": "declaración escrita",
+    "pt": "declaração escrita",
+    "fr": "déclaration écrite",
+    "de": "schriftliche Aussage",
+    "id": "pernyataan tertulis",
+    "th": "คำให้การเป็นลายลักษณ์อักษร",
+    "zh": "陈述书",
+    "ja": "陳述書",
+    "ko": "진술서",
+    "hi": "लिखित बयान",
+    "ar": "بيان مكتوب",
+    "ru": "письменное заявление",
+    "tr": "yazılı beyan",
+    "vi": "bản khai"
+   },
+   "ex": {
+    "ko": "경찰에게 진술서를 제출했어요.",
+    "en": "I submitted the statement to the police."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 40673
+  },
+  {
+   "word": "생강",
+   "pos": "n",
+   "pron": "생강",
+   "romaja": "saenggang",
+   "topik": 2,
+   "hanja": "生薑",
+   "ipa": "sɛŋɡaŋ",
+   "gl": {
+    "en": "ginger",
+    "es": "jengibre",
+    "pt": "gengibre",
+    "fr": "gingembre",
+    "de": "Ingwer",
+    "id": "jahe",
+    "th": "ขิง",
+    "zh": "姜",
+    "ja": "しょうが",
+    "ko": "생강",
+    "hi": "अदरक",
+    "ar": "زنجبيل",
+    "ru": "имбирь",
+    "tr": "zencefil",
+    "vi": "gừng"
+   },
+   "ex": {
+    "ko": "생강 차를 마셨어요.",
+    "en": "I drank ginger tea."
+   },
+   "rank": 40531,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "지체",
+   "pos": "n",
+   "pron": "지체",
+   "romaja": "jiche",
+   "topik": 3,
+   "hanja": "遲滯",
+   "ipa": "tɕitɕʰe",
+   "gl": {
+    "vi": "trì hoãn",
+    "en": "delay",
+    "es": "retraso",
+    "pt": "atraso",
+    "fr": "retard",
+    "de": "Verzögerung",
+    "id": "penundaan",
+    "th": "ความล่าช้า",
+    "zh": "延迟",
+    "ja": "遅延",
+    "ko": "지체",
+    "hi": "विलंब",
+    "ar": "تأخير",
+    "ru": "задержка",
+    "tr": "gecikme"
+   },
+   "ex": {
+    "ko": "지체 없이 시작해요.",
+    "en": "Let's start without delay."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 43352
+  },
+  {
+   "word": "마인드",
+   "pos": "n",
+   "pron": "마인드",
+   "romaja": "maindeu",
+   "topik": 4,
+   "ipa": "maindɯ",
+   "gl": {
+    "en": "mind",
+    "es": "mente",
+    "fr": "esprit",
+    "de": "Geist",
+    "pt": "mente",
+    "vi": "tâm trí",
+    "id": "pikiran",
+    "th": "จิตใจ",
+    "zh": "心智",
+    "ja": "マインド",
+    "ko": "마인드",
+    "hi": "मन",
+    "ar": "عقل",
+    "ru": "разум",
+    "tr": "zihin"
+   },
+   "ex": {
+    "ko": "그는 긍정적인 마인드를 가지고 있어요.",
+    "en": "He has a positive mind."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 44233
+  },
+  {
+   "word": "부활",
+   "pos": "n",
+   "pron": "부활",
+   "romaja": "buhwal",
+   "topik": 4,
+   "hanja": "復活",
+   "ipa": "puhwal",
+   "gl": {
+    "en": "resurrection",
+    "es": "resurrección",
+    "fr": "résurrection",
+    "de": "Auferstehung",
+    "pt": "ressurreição",
+    "vi": "sự phục sinh",
+    "id": "kebangkitan",
+    "th": "การฟื้นคืนชีพ",
+    "zh": "复活",
+    "ja": "復活",
+    "ko": "부활",
+    "hi": "पुनरुत्थान",
+    "ar": "بعث",
+    "ru": "воскресение",
+    "tr": "diriliş"
+   },
+   "ex": {
+    "ko": "그 이야기는 부활을 다루고 있어요.",
+    "en": "The story deals with resurrection."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 44279
+  },
+  {
+   "word": "클릭",
+   "pos": "n",
+   "pron": "클릭",
+   "romaja": "keullik",
+   "topik": 4,
+   "ipa": "kʰɯllik̚",
+   "gl": {
+    "vi": "nhấp chuột",
+    "en": "click",
+    "es": "clic",
+    "pt": "clique",
+    "fr": "clic",
+    "de": "Klick",
+    "id": "klik",
+    "th": "คลิก",
+    "zh": "点击",
+    "ja": "クリック",
+    "ko": "클릭",
+    "hi": "क्लिक",
+    "ar": "نقرة",
+    "ru": "клик",
+    "tr": "tıklama"
+   },
+   "ex": {
+    "ko": "마우스를 클릭하세요.",
+    "en": "Please click the mouse."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 45952
+  },
+  {
+   "word": "지원자",
+   "pos": "n",
+   "pron": "지원자",
+   "romaja": "jiwonja",
+   "topik": 2,
+   "hanja": "志願者",
+   "ipa": "tɕiwʌndʑa",
+   "gl": {
+    "vi": "người nộp đơn",
+    "en": "applicant",
+    "es": "solicitante",
+    "pt": "candidato",
+    "fr": "candidat",
+    "de": "Bewerber",
+    "id": "pelamar",
+    "th": "ผู้สมัคร",
+    "zh": "申请人",
+    "ja": "応募者",
+    "ko": "지원자",
+    "hi": "आवेदक",
+    "ar": "متقدم",
+    "ru": "кандидат",
+    "tr": "başvuran"
+   },
+   "ex": {
+    "ko": "많은 지원자가 있었어요.",
+    "en": "There were many applicants."
+   },
+   "rank": 45880,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "헤치다",
+   "pos": "v",
+   "pron": "헤치다",
+   "romaja": "hechida",
+   "topik": 3,
+   "conj": "reg",
+   "ipa": "hetɕʰida",
+   "gl": {
+    "vi": "rẽ, vạch ra",
+    "en": "to push through; to part",
+    "es": "abrirse paso entre",
+    "pt": "abrir caminho por",
+    "fr": "se frayer un passage",
+    "de": "sich durchkämpfen",
+    "id": "menyibak",
+    "th": "แหวก",
+    "zh": "拨开",
+    "ja": "かき分ける",
+    "ko": "헤치다",
+    "hi": "चीरकर रास्ता बनाना",
+    "ar": "يشق طريقه",
+    "ru": "раздвигать, пробираться",
+    "tr": "yararak ilerlemek"
+   },
+   "ex": {
+    "ko": "그는 풀을 헤치고 나아갔어요.",
+    "en": "He pushed through the grass and moved forward."
+   },
+   "exForm": "헤치고",
+   "rank": 45923,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   }
+  }
+ ]
+}
