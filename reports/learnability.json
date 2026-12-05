@@ -1,5 +1,5 @@
 {
- "total": 94.3,
+ "total": 94.4,
  "areas": {
   "grammar": {
    "name": "Ngữ pháp",
@@ -42,7 +42,7 @@
   "vocab": {
    "name": "Bộ từ",
    "units": 120,
-   "score": 83.3,
+   "score": 83.5,
    "crit": {
     "a": null,
     "b": null,
@@ -54,7 +54,7 @@
     "h": null,
     "i": 98.9,
     "j": null,
-    "k": 5.8,
+    "k": 7.1,
     "l": null
    }
   },
@@ -2922,7 +2922,7 @@
    "id": "ngsl1",
    "title": "ngsl1",
    "level": "A1",
-   "score": 75.1,
+   "score": 75.5,
    "crit": {
     "a": null,
     "b": null,
@@ -2934,11 +2934,11 @@
     "h": null,
     "i": 0.99,
     "j": null,
-    "k": 0.38,
+    "k": 0.42,
     "l": null
    },
    "fix": [
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 38%",
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 42%",
     "ví dụ: thiếu collocation/đồng nghĩa"
    ]
   },
@@ -2947,7 +2947,7 @@
    "id": "ngsl2",
    "title": "ngsl2",
    "level": "A2",
-   "score": 77.1,
+   "score": 77.2,
    "crit": {
     "a": null,
     "b": null,
@@ -2959,11 +2959,11 @@
     "h": null,
     "i": 0.99,
     "j": null,
-    "k": 0.3,
+    "k": 0.32,
     "l": null
    },
    "fix": [
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 30%",
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 32%",
     "ví dụ: thiếu collocation/đồng nghĩa"
    ]
   },
@@ -2972,7 +2972,7 @@
    "id": "ngsl3",
    "title": "ngsl3",
    "level": "A2",
-   "score": 76.9,
+   "score": 77.1,
    "crit": {
     "a": null,
     "b": null,
@@ -2980,6 +2980,31 @@
     "d": 0.94,
     "e": 0.58,
     "f": 0.91,
+    "g": null,
+    "h": null,
+    "i": 0.98,
+    "j": null,
+    "k": 0.23,
+    "l": null
+   },
+   "fix": [
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 23%",
+    "ví dụ: thiếu collocation/đồng nghĩa"
+   ]
+  },
+  {
+   "area": "vocab",
+   "id": "ngsl4",
+   "title": "ngsl4",
+   "level": "A2",
+   "score": 76.7,
+   "crit": {
+    "a": null,
+    "b": null,
+    "c": null,
+    "d": 0.95,
+    "e": 0.54,
+    "f": 0.93,
     "g": null,
     "h": null,
     "i": 0.98,
@@ -2994,35 +3019,10 @@
   },
   {
    "area": "vocab",
-   "id": "ngsl4",
-   "title": "ngsl4",
-   "level": "A2",
-   "score": 76.5,
-   "crit": {
-    "a": null,
-    "b": null,
-    "c": null,
-    "d": 0.95,
-    "e": 0.54,
-    "f": 0.93,
-    "g": null,
-    "h": null,
-    "i": 0.98,
-    "j": null,
-    "k": 0.2,
-    "l": null
-   },
-   "fix": [
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 20%",
-    "ví dụ: thiếu collocation/đồng nghĩa"
-   ]
-  },
-  {
-   "area": "vocab",
    "id": "ngsl5",
    "title": "ngsl5",
    "level": "B1",
-   "score": 77.4,
+   "score": 77.7,
    "crit": {
     "a": null,
     "b": null,
@@ -3034,11 +3034,11 @@
     "h": null,
     "i": 0.99,
     "j": null,
-    "k": 0.18,
+    "k": 0.21,
     "l": null
    },
    "fix": [
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 18%",
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 21%",
     "ví dụ: thiếu collocation/đồng nghĩa"
    ]
   },
@@ -3047,7 +3047,7 @@
    "id": "ngsl6",
    "title": "ngsl6",
    "level": "B1",
-   "score": 77.1,
+   "score": 77.7,
    "crit": {
     "a": null,
     "b": null,
@@ -3055,6 +3055,56 @@
     "d": 0.99,
     "e": 0.57,
     "f": 0.93,
+    "g": null,
+    "h": null,
+    "i": 0.99,
+    "j": null,
+    "k": 0.15,
+    "l": null
+   },
+   "fix": [
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 15%",
+    "ví dụ: thiếu collocation/đồng nghĩa"
+   ]
+  },
+  {
+   "area": "vocab",
+   "id": "ngsl7",
+   "title": "ngsl7",
+   "level": "B1",
+   "score": 77,
+   "crit": {
+    "a": null,
+    "b": null,
+    "c": null,
+    "d": 0.98,
+    "e": 0.55,
+    "f": 0.95,
+    "g": null,
+    "h": null,
+    "i": 0.98,
+    "j": null,
+    "k": 0.11,
+    "l": null
+   },
+   "fix": [
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 11%",
+    "ví dụ: thiếu collocation/đồng nghĩa"
+   ]
+  },
+  {
+   "area": "vocab",
+   "id": "ngsl8",
+   "title": "ngsl8",
+   "level": "B1",
+   "score": 76.7,
+   "crit": {
+    "a": null,
+    "b": null,
+    "c": null,
+    "d": 0.97,
+    "e": 0.56,
+    "f": 0.95,
     "g": null,
     "h": null,
     "i": 0.99,
@@ -3069,60 +3119,10 @@
   },
   {
    "area": "vocab",
-   "id": "ngsl7",
-   "title": "ngsl7",
-   "level": "B1",
-   "score": 76.6,
-   "crit": {
-    "a": null,
-    "b": null,
-    "c": null,
-    "d": 0.98,
-    "e": 0.55,
-    "f": 0.95,
-    "g": null,
-    "h": null,
-    "i": 0.98,
-    "j": null,
-    "k": 0.07,
-    "l": null
-   },
-   "fix": [
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 7%",
-    "ví dụ: thiếu collocation/đồng nghĩa"
-   ]
-  },
-  {
-   "area": "vocab",
-   "id": "ngsl8",
-   "title": "ngsl8",
-   "level": "B1",
-   "score": 76.6,
-   "crit": {
-    "a": null,
-    "b": null,
-    "c": null,
-    "d": 0.97,
-    "e": 0.56,
-    "f": 0.95,
-    "g": null,
-    "h": null,
-    "i": 0.99,
-    "j": null,
-    "k": 0.08,
-    "l": null
-   },
-   "fix": [
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 8%",
-    "ví dụ: thiếu collocation/đồng nghĩa"
-   ]
-  },
-  {
-   "area": "vocab",
    "id": "ngsl9",
    "title": "ngsl9",
    "level": "B2",
-   "score": 76.7,
+   "score": 77,
    "crit": {
     "a": null,
     "b": null,
@@ -3134,11 +3134,11 @@
     "h": null,
     "i": 0.96,
     "j": null,
-    "k": 0.03,
+    "k": 0.07,
     "l": null
    },
    "fix": [
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 3%",
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 7%",
     "ví dụ: thiếu collocation/đồng nghĩa"
    ]
   },
@@ -3147,7 +3147,7 @@
    "id": "ngsl10",
    "title": "ngsl10",
    "level": "B2",
-   "score": 86.3,
+   "score": 86.6,
    "crit": {
     "a": null,
     "b": null,
@@ -3159,11 +3159,11 @@
     "h": null,
     "i": 0.99,
     "j": null,
-    "k": 0.05,
+    "k": 0.08,
     "l": null
    },
    "fix": [
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 5%"
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 8%"
    ]
   },
   {
@@ -3487,7 +3487,7 @@
    "id": "sport",
    "title": "sport",
    "level": "B2",
-   "score": 82.9,
+   "score": 83.9,
    "crit": {
     "a": null,
     "b": null,
@@ -3499,11 +3499,11 @@
     "h": null,
     "i": 1,
     "j": null,
-    "k": 0,
+    "k": 0.1,
     "l": null
    },
    "fix": [
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 0%"
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 10%"
    ]
   },
   {
@@ -3797,7 +3797,7 @@
    "id": "describe",
    "title": "describe",
    "level": "B2",
-   "score": 91.1,
+   "score": 93.2,
    "crit": {
     "a": null,
     "b": null,
@@ -3809,11 +3809,11 @@
     "h": null,
     "i": 1,
     "j": null,
-    "k": 0.2,
+    "k": 0.4,
     "l": null
    },
    "fix": [
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 20%"
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 40%"
    ]
   },
   {
@@ -4349,7 +4349,7 @@
    "id": "awl3",
    "title": "awl3",
    "level": "B2",
-   "score": 85.5,
+   "score": 87.1,
    "crit": {
     "a": null,
     "b": null,
@@ -4361,11 +4361,11 @@
     "h": null,
     "i": 1,
     "j": null,
-    "k": 0.05,
+    "k": 0.2,
     "l": null
    },
    "fix": [
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 5%"
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 20%"
    ]
   },
   {
@@ -4397,7 +4397,7 @@
    "id": "awl5",
    "title": "awl5",
    "level": "B2",
-   "score": 87,
+   "score": 87.6,
    "crit": {
     "a": null,
     "b": null,
@@ -4409,11 +4409,11 @@
     "h": null,
     "i": 1,
     "j": null,
-    "k": 0.05,
+    "k": 0.1,
     "l": null
    },
    "fix": [
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 5%"
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 10%"
    ]
   },
   {
@@ -4445,7 +4445,7 @@
    "id": "awl7",
    "title": "awl7",
    "level": "B2",
-   "score": 88.2,
+   "score": 89.5,
    "crit": {
     "a": null,
     "b": null,
@@ -4457,11 +4457,11 @@
     "h": null,
     "i": 1,
     "j": null,
-    "k": 0.06,
+    "k": 0.19,
     "l": null
    },
    "fix": [
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 6%"
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 19%"
    ]
   },
   {
@@ -4493,7 +4493,7 @@
    "id": "awl9",
    "title": "awl9",
    "level": "B2",
-   "score": 89.1,
+   "score": 89.6,
    "crit": {
     "a": null,
     "b": null,
@@ -4505,11 +4505,11 @@
     "h": null,
     "i": 1,
     "j": null,
-    "k": 0.15,
+    "k": 0.2,
     "l": null
    },
    "fix": [
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 15%"
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 20%"
    ]
   },
   {
@@ -4661,7 +4661,7 @@
    "id": "toeic1",
    "title": "toeic1",
    "level": "B1",
-   "score": 80.1,
+   "score": 80.4,
    "crit": {
     "a": null,
     "b": null,
@@ -4673,11 +4673,11 @@
     "h": null,
     "i": 1,
     "j": null,
-    "k": 0.03,
+    "k": 0.07,
     "l": null
    },
    "fix": [
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 3%"
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 7%"
    ]
   },
   {
@@ -4685,7 +4685,7 @@
    "id": "toeic2",
    "title": "toeic2",
    "level": "B1",
-   "score": 82.6,
+   "score": 82.9,
    "crit": {
     "a": null,
     "b": null,
@@ -4697,11 +4697,11 @@
     "h": null,
     "i": 1,
     "j": null,
-    "k": 0.03,
+    "k": 0.06,
     "l": null
    },
    "fix": [
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 3%"
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 6%"
    ]
   },
   {
@@ -4733,7 +4733,7 @@
    "id": "toeic4",
    "title": "toeic4",
    "level": "B2",
-   "score": 82.5,
+   "score": 83,
    "crit": {
     "a": null,
     "b": null,
@@ -4745,11 +4745,11 @@
     "h": null,
     "i": 1,
     "j": null,
-    "k": 0.04,
+    "k": 0.08,
     "l": null
    },
    "fix": [
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 4%"
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 8%"
    ]
   },
   {
@@ -4877,7 +4877,7 @@
    "id": "toeic10",
    "title": "toeic10",
    "level": "B2",
-   "score": 83.6,
+   "score": 84,
    "crit": {
     "a": null,
     "b": null,
@@ -4889,11 +4889,11 @@
     "h": null,
     "i": 1,
     "j": null,
-    "k": 0.04,
+    "k": 0.08,
     "l": null
    },
    "fix": [
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 4%"
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 8%"
    ]
   },
   {
@@ -5139,7 +5139,7 @@
    "id": "bsl2",
    "title": "bsl2",
    "level": "B2",
-   "score": 85.4,
+   "score": 86.2,
    "crit": {
     "a": null,
     "b": null,
@@ -5151,11 +5151,11 @@
     "h": null,
     "i": 0.99,
     "j": null,
-    "k": 0,
+    "k": 0.07,
     "l": null
    },
    "fix": [
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 0%"
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 7%"
    ]
   },
   {
@@ -5211,7 +5211,7 @@
    "id": "bsl5",
    "title": "bsl5",
    "level": "B2",
-   "score": 86.2,
+   "score": 86.6,
    "crit": {
     "a": null,
     "b": null,
@@ -5223,11 +5223,11 @@
     "h": null,
     "i": 1,
     "j": null,
-    "k": 0,
+    "k": 0.04,
     "l": null
    },
    "fix": [
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 0%"
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 4%"
    ]
   },
   {
@@ -5333,7 +5333,7 @@
    "id": "dom-eng",
    "title": "dom-eng",
    "level": "B2",
-   "score": 80.2,
+   "score": 80.7,
    "crit": {
     "a": null,
     "b": null,
@@ -5345,11 +5345,11 @@
     "h": null,
     "i": 1,
     "j": null,
-    "k": 0.08,
+    "k": 0.13,
     "l": null
    },
    "fix": [
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 8%",
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 13%",
     "ví dụ: thiếu collocation/đồng nghĩa"
    ]
   },
@@ -5607,7 +5607,7 @@
    "id": "xw-qualities",
    "title": "xw-qualities",
    "level": "B2",
-   "score": 82.3,
+   "score": 82.9,
    "crit": {
     "a": null,
     "b": null,
@@ -5619,12 +5619,12 @@
     "h": null,
     "i": 0.99,
     "j": null,
-    "k": 0.06,
+    "k": 0.11,
     "l": null
    },
    "fix": [
     "mã hoá kép 68% (ảnh/audio từ/audio câu)",
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 6%"
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 11%"
    ]
   },
   {
