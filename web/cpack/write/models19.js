@@ -47,7 +47,7 @@ In conclusion, both ways can teach responsibility to young people. However, I be
           TR: `Có bàn hai phía và nêu ý kiến; lý lẽ đơn giản, ý về tiền tiết kiệm hơi lệch khỏi trọng tâm trách nhiệm.`,
           CC: `Dùng từ nối cơ bản ("First", "Second", "Moreover"); "In my opinion, I think" bị thừa.`,
           LR: `Lặp "responsibility", "job", "people"; "by their own", "every things" dùng sai.`,
-          GRA: `Lỗi "more better", "both side", "must watching", thiếu -s ở động từ ("a small child play", "the older sister need"), "many different customer", "by themself".`
+          GRA: `Lỗi "more better", "the two side", "must watching", thiếu -s ở động từ ("a small child play", "the older sister need"), "many different customer", "by themself".`
         } },
       outline: ['Mở bài: trách nhiệm đến khi có người phụ thuộc vào mình; hai quan điểm; nghiêng về việc làm thêm', 'Thân 1: trông em – rủi ro trực tiếp, kiên nhẫn, đặt người khác lên trước', 'Thân 2: làm thêm – chịu trách nhiệm trước người ngoài, đúng giờ, ví dụ tiệm bánh', 'Quan điểm: hậu quả ở chỗ làm rõ hơn; trông em cũng tốt nếu được tin giao thật', 'Kết bài: lòng trắc ẩn và sự đáng tin; việc làm dạy mạnh hơn, nên có cả hai'],
       vocab: [['sense of duty', 'ý thức bổn phận'], ['anticipate', 'lường trước'], ['accountability', 'tinh thần chịu trách nhiệm'], ['punctuality', 'sự đúng giờ'], ['formative', 'có tác dụng rèn giũa'], ['unreliable', 'không đáng tin cậy']] },

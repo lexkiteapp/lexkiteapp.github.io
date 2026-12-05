@@ -4,7 +4,7 @@
     { id: 't2-p171', task: 2, ref: 'p171', band: '8.0', words: 285,
       text: `<<Mở bài>> When transport budgets are limited, ministers often face a choice between laying track and pouring tarmac. I largely agree that railways deserve priority, although this should not mean that road building [[stops altogether|dừng hẳn]].
 
-<<Thân bài 1>> <<Câu chủ đề>> The chief reason for favouring rail is its capacity to move large numbers of people [[efficiently and cleanly|một cách hiệu quả và sạch]]. <<Giải thích>> A single line can carry as many commuters as several lanes of traffic, while using far less land and producing fewer emissions per passenger. New motorways, {{by contrast}}, tend to [[generate their own demand|tự tạo ra nhu cầu mới]]: as journeys become quicker, more people choose to drive, and within a few years the congestion returns. <<Ví dụ>> A city that widens its ring road may find that the extra lane is full again before the loans have been repaid, whereas a frequent train service would have taken cars [[off the road|khỏi lòng đường]] permanently.
+<<Thân bài 1>> <<Câu chủ đề>> The chief reason for favouring rail is its capacity to move large numbers of people [[efficiently and cleanly|một cách hiệu quả và sạch]]. <<Giải thích>> A single line can carry as many commuters as several lanes of traffic, while using far less land and producing fewer emissions per passenger. New motorways, {{by contrast}}, tend to [[generate their own demand|tự tạo ra nhu cầu mới]]: as journeys become quicker, more people choose to drive, and within a few years the congestion returns. <<Ví dụ>> A city that widens its ring road may find that the extra lane is full again before the loans have been repaid, whereas a frequent train service would have taken cars [[off the road|khỏi lòng đường]] for good.
 
 <<Thân bài 2>> <<Câu chủ đề>> {{That said}}, rail cannot serve every journey. <<Giải thích>> Farmers, tradespeople and delivery drivers often need to reach places that no station will ever be near, and in thinly populated regions a train might run almost empty. {{In such areas}}, a modest, well-designed road can be [[a lifeline|huyết mạch sống còn]], connecting villages to hospitals and markets at a fraction of the cost of a new line. A rigid rule that denied all road funding would therefore penalise rural communities.
 
@@ -67,7 +67,7 @@ In conclusion, I agree that railways are more important than motorways because t
       notes: {
           TR: `Bàn đủ hai quan điểm với lý do và minh họa, nêu ý kiến rõ ở mở bài, đoạn quan điểm và kết bài; đề xuất chia nhóm linh hoạt trả lời được mối lo của phía bên kia.`,
           CC: `Hai thân bài đối xứng, "however" chuyển phía tự nhiên; "On balance" dẫn sang đánh giá cá nhân mạch lạc.`,
-          LR: `Cụm tốt: "pitch a lesson", "late developers" (Late developers), "consolidate their understanding", "lasting stigma".`,
+          LR: `Cụm tốt: "pitch a lesson", "late developers", "consolidate their understanding", "lasting stigma".`,
           GRA: `Mệnh đề quan hệ, phân từ ("A teacher facing…", "A child placed…"), "provided teaching is adapted"; chính xác cao.`
         },
       band7: { words: 264,
@@ -206,7 +206,7 @@ In conclusion, putting collections online have some bad points, but the good poi
       vocab: [['collection', 'bộ sưu tập'], ['exhibit', 'hiện vật trưng bày'], ['revenue', 'doanh thu'], ['accessibility', 'khả năng tiếp cận'], ['whet the appetite', 'khơi gợi hứng thú'], ['safeguard', 'bảo vệ']] },
 
     { id: 't2-p175', task: 2, ref: 'p175', band: '8.0', words: 268,
-      text: `<<Mở bài>> Blood sugar, cholesterol and even food sensitivities can now be checked at the kitchen table with a kit that arrives by post. In my view, this is [[broadly a positive development|nhìn chung là bước phát triển tích cực]], although it brings dangers that should not be dismissed.
+      text: `<<Mở bài>> Blood sugar, cholesterol and even vitamin levels can now be checked at the kitchen table with a kit that arrives by post. In my view, this is [[broadly a positive development|nhìn chung là bước phát triển tích cực]], although it brings dangers that should not be dismissed.
 
 <<Thân bài 1>> <<Câu chủ đề>> The principal benefit is that testing becomes easy for people who would otherwise avoid it. <<Giải thích>> Many adults postpone seeing a doctor because they are busy, embarrassed or live far from a clinic. A private test removes these obstacles and may reveal a problem [[at an early stage|ở giai đoạn sớm]], when it is easier to treat. <<Ví dụ>> Someone who discovers a worrying reading at home, {{for example}}, is likely to book an appointment he had been putting off for years. Regular self-monitoring can also encourage people to [[take ownership of|làm chủ]] their health.
 
@@ -400,7 +400,7 @@ Besides, people can ask the farmer about how they grow the food. If they use too
 In conclusion, although selling directly takes a lot of time and has less choices, I believe it brings more benefits for both farmers and customers. The local government should give them a place for the market, so more farmers can join.`,
         notes: {
           TR: `Có lập trường và hai mặt; ví dụ cá nhân, ý an toàn thực phẩm suy luận hơi vội.`,
-          CC: `Từ nối cơ bản ("On the one hand", "First", "Besides"); đủ rõ.`,
+          CC: `Từ nối cơ bản ("On the other hand", "First", "Besides"); đủ rõ.`,
           LR: `Lặp "farmers", "supermarket"; "spend many time", "sell it expensive" sai.`,
           GRA: `Lỗi số nhiều, chia động từ ("many farmer", "nobody come", "the market only open", "my mother often buy", "the food do not").`
         } },

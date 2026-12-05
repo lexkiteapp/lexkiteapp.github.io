@@ -359,9 +359,9 @@ In my opinion, schools can solve the problems. They can open early for students 
 In conclusion, starting school later have some problems but it bring many benefit for students. So I believe the advantages outweigh the disadvantages and more school should try to do it in the future.`,
         notes: {
           TR: `Có lập trường, hai mặt và giải pháp; ví dụ cá nhân, phát triển ở mức cơ bản.`,
-          CC: `Từ nối cơ bản ("On the one hand", "Firstly", "Secondly"); đủ mạch.`,
+          CC: `Từ nối cơ bản ("On the other hand", "Firstly", "Secondly"); đủ mạch.`,
           LR: `Lặp "late", "sleep", "students"; "bring their children to school" dùng chưa chính xác.`,
-          GRA: `Lỗi số nhiều và chia động từ ("some school", "this have", "the school start", "it bring", "many benefit"), "more late", "more safe".`
+          GRA: `Lỗi số nhiều và chia động từ ("some school", "this bring", "the school start", "it bring", "many benefit"), "more late", "more safe".`
         } },
       outline: ['Mở bài: học sinh phải dậy sớm; lùi giờ học lợi hơn bất tiện', 'Thân 1: tan muộn, ảnh hưởng hoạt động, đưa đón, xe buýt, thức khuya hơn', 'Thân 2: đồng hồ sinh học muộn hơn; tập trung, trí nhớ, tâm trạng, đúng giờ', 'Quan điểm: phòng tự học sớm, rút giờ nghỉ, hỏi ý kiến gia đình, hạn chế màn hình', 'Kết bài: phải sắp xếp lại nhưng thiếu niên khỏe và chú ý hơn là đáng'],
       vocab: [['adolescent', 'thiếu niên'], ['body clock', 'đồng hồ sinh học'], ['concentration', 'sự tập trung'], ['punctually', 'đúng giờ'], ['timetable', 'thời khóa biểu'], ['doze', 'ngủ gật']] },
