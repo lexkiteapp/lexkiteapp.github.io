@@ -180,7 +180,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: target-${{ github.event.inputs.tl }}-shard-${{ matrix.k }}
-          path: content/target/${{ github.event.inputs.tl }}/core-*.json
+          path: content/target/${{ github.event.inputs.tl }}/core-*.json*
           retention-days: 30
   merge:
     needs: [plan, gen]
@@ -197,7 +197,7 @@ jobs:
       - name: Gộp shard (chỉ tệp lô MỚI của từng shard) + bỏ trùng lemma giữa shard
         run: |
           before=$(ls content/target/$TL/ | wc -l)
-          for d in /tmp/shards/*/; do for f in "$d"core-*.json; do [ -e "content/target/$TL/$(basename "$f")" ] || cp "$f" "content/target/$TL/"; done; done
+          for d in /tmp/shards/*/; do for f in "$d"core-*.json*; do [ -e "content/target/$TL/$(basename "$f")" ] || cp "$f" "content/target/$TL/"; done; done
           [ "$(ls content/target/$TL/ | wc -l)" -gt "$before" ] || { echo '✗ không shard nào ra lô mới'; exit 1; }
           node scripts/target/dedupe.mjs --tl "$TL"
       - name: Kiểm cả bộ sau lô

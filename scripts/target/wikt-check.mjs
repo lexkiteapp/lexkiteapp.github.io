@@ -1,10 +1,10 @@
 // Kiểm chéo lemma / giống / số nhiều với Wiktionary (kaikki.org, CC BY-SA) – spanish-course.md §3, §5.1. CHỈ đọc để kiểm trên CI (target-content.yml,
 // sau gen.mjs + tl_ipa_fill.py); KHÔNG ghi dữ liệu Wiktionary vào repo (chỉ ghi kết quả đạt/loại). Mỗi từ 1 tệp nhỏ /meaning/… (không tải bản 1,1 GB).
 // Luật: không có trang lemma → LOẠI; danh từ sai giống hoặc số nhiều không nằm trong dạng số nhiều Wiktionary → LOẠI; từ loại khác Wiktionary → gắn cờ qa.wikt.
-// Lỗi mạng/5xx sau 3 lần → thoát 3 (dừng lượt, không bỏ cổng). Từ bị loại chuyển sang <lô>.report.json (rejected, why "wiktionary: …").
+// Lỗi mạng/5xx sau 3 lần → thoát 3 (dừng lượt, không bỏ cổng). Từ bị loại chuyển sang <lô>.report.json.gz (rejected, why "wiktionary: …").
 // Chạy: node scripts/target/wikt-check.mjs --tl es [tệp core-NN.json]   · --self: chỉ kiểm seed.json (phải đạt 100 %)
 import fs from 'node:fs';
-import { readJSON, coreFiles, seedPath, kaikki, LANG_SWITCH, wiktIpa } from './lib.mjs';
+import { readJSON, coreFiles, seedPath, kaikki, LANG_SWITCH, wiktIpa, readReport, writeReport } from './lib.mjs';
 import { TL_GEN } from './tl-gen.mjs';
 import { longFold } from './ja-kana.mjs';
 
@@ -50,6 +50,6 @@ console.log(txt); if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process
 if (SELF) process.exit(out.length ? 1 : 0); // seed soát tay phải đạt 100 %
 for (const w of keep.filter(w => !(w.qa && w.qa.spot)).slice(0, Math.max(0, Math.ceil(keep.length * 0.05) - keep.filter(w => w.qa && w.qa.spot).length))) w.qa.spot = true; // giữ mẫu soát ≥ 5 % sau khi loại
 deck.words = keep; fs.writeFileSync(f, JSON.stringify(deck, null, 1) + '\n');
-const rf = f.replace(/\.json$/, '.report.json');
-if (fs.existsSync(rf)) { const rep = readJSON(rf); rep.rejected = [...(rep.rejected || []), ...out]; rep.accepted = keep.length; rep.wiktFlags = flags; rep.spot = keep.filter(w => w.qa && w.qa.spot).map(w => w.word); fs.writeFileSync(rf, JSON.stringify(rep, null, 1) + '\n'); }
+const rep = readReport(f);
+if (rep) { rep.rejected = [...(rep.rejected || []), ...out]; rep.accepted = keep.length; rep.wiktFlags = flags; rep.spot = keep.filter(w => w.qa && w.qa.spot).map(w => w.word); writeReport(f, rep); }
 if (!keep.length) process.exit(1);
