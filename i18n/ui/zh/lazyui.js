@@ -959,6 +959,7 @@
 "Đã thêm {n} từ tiếng Nhật vào Sổ từ":"已将 {n} 个日语单词加入你的单词本",
 "Đã thêm {n} từ tiếng Pháp vào Sổ từ":"已将 {n} 个法语单词加入你的单词本",
 "Đã thêm {n} từ tiếng Tây Ban Nha vào Sổ từ":"已将 {n} 个西班牙语单词加入你的单词本",
+"Đã thêm {n} từ tiếng Đức vào Sổ từ":"已将 {n} 个德语单词加入你的单词本",
 "Đã tạo bộ “{d}” với {n} thẻ":"用{n}张牌创建了牌组“{d}”",
 "Đã tải {done}/{total} · {mb} MB":"已下载 {done}/{total} · {mb} MB",
 "Đã tắt tô sáng":"已关闭高亮",
