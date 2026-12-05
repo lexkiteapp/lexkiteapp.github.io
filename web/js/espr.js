@@ -159,7 +159,7 @@
       ok = QE.gradeGap({ a: [ans] }, 0, given).ok;
       if (!ok && noAcc(given).trim() === noAcc(ans)) { ok = true; note = C().acc(ans); }
     } else ok = given === ans;
-    S.checked = true; S.last = given; S.run = ok ? S.run + 1 : 0; S.best = Math.max(S.best, S.run); if (ok) S.ok++;
+    S.checked = true; S.last = given; S.run = ok ? S.run + 1 : 0; S.best = Math.max(S.best, S.run); if (ok) { S.ok++; S.first++; } // không làm lại câu trong phiên → đúng lần đầu = đúng (trước đây first luôn 0: màn kết hiện "0/N")
     document.querySelectorAll('#lsnBody button, #lsnIn').forEach(x => { x.disabled = true; });
     try { if (window.Sfx) (ok ? Sfx.correct : Sfx.wrong)(); } catch (e) { /* bỏ qua */ }
     const mean = it[0] === 'm', full = build ? ans : mean ? it[2] : it[2].replace('___', ans).replace(/\s*\([^)]*\)/, '');
@@ -179,7 +179,7 @@
     if (++S.i < S.items.length) return ask();
     finish();
   }
-  const finish = () => S.wo ? (Promise.resolve().then(() => S.wo.done && S.wo.done(S.ok, S.items.length)).catch(() => {}), end({ tl: S.tl, n: S.items.length, ok: S.ok, first: S.first, best: S.best, chip: S.lv, rev: t('Tiếp tục'), revHref: S.wo.back, again: () => App.espr(S.lv, undefined, S.tl, S.wo) })) : end({ tl: S.tl, n: S.items.length, ok: S.ok, first: S.first, best: S.best, chip: S.lv, rev: t('Cấp {l}', { l: nx() }), revHref: '#/practice/' + S.tl + '?lv=' + nx(), again: () => App.espr(S.lv, undefined, S.tl) });
+  const finish = () => S.wo ? (Promise.resolve().then(() => S.wo.done && S.wo.done(S.ok, S.items.length)).catch(() => {}), end({ tl: S.tl, n: S.items.length, ok: S.ok, first: S.first, best: S.best, chip: S.lv, rev: t('Tiếp tục'), revHref: S.wo.back, again: S.wo.next || (() => App.espr(S.lv, undefined, S.tl, S.wo)) })) : end({ tl: S.tl, n: S.items.length, ok: S.ok, first: S.first, best: S.best, chip: S.lv, rev: t('Cấp {l}', { l: nx() }), revHref: '#/practice/' + S.tl + '?lv=' + nx(), again: () => App.espr(S.lv, undefined, S.tl) });
   const nx = () => LVS()[(LVS().indexOf(S.lv) + 1) % LVS().length];
   // Màn kết Stitch (lesson-complete) dùng chung với cpack/es-app/pron-ui.js qua App.esEnd: o = { n, ok, first, best, chip, title, rev, revHref, again }
   async function end(o) {

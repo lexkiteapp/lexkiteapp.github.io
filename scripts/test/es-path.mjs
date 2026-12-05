@@ -98,7 +98,9 @@ ok(JSON.parse(w.localStorage.getItem('lk.es.day'))['0'] === 'wg' && !w.sessionSt
     if (isM) { mean++; wrongOk = wrongOk && o.every(x => x.lang === 'en'); } else { cloze++; wrongOk = wrongOk && !!bub.querySelector('#lsnGap'); }
     const pick = o.find(x => x.dataset.o === ans); if (!pick) break; pick.click(); $('#lsnCheck').click(); await tick(); n++; $('#lsnNext').click(); await tick(); }
   ok(n === W1.length && mean > 0 && mean + cloze === n && wrongOk, `luyện từ: ${n}/${W1.length} câu (chọn nghĩa ${mean}, điền từ ${cloze}), phương án nghĩa theo ngôn ngữ người học, câu điền có ô trống`);
-  await tick(40); ok(!!$('#lsnAgain') && (JSON.parse(w.localStorage.getItem('lk.es.day') || '{}')['0'] || '').includes('w'), 'xong luyện từ → màn kết + đánh dấu bước w'); }
+  await tick(40); ok(!!$('#lsnAgain') && (JSON.parse(w.localStorage.getItem('lk.es.day') || '{}')['0'] || '').includes('w'), 'xong luyện từ → màn kết + đánh dấu bước w');
+  ok(/8\/8/.test(App.view.textContent) && $('a[href="#/practice/esd"]'), 'màn kết: đúng lần đầu 8/8 (không còn 0/N), Tiếp tục → trang lộ trình');
+  $('#lsnAgain').click(); await tick(40); ok($('#ds-w') && /^✓/.test($('#ds-w h3').textContent.trim()) && $('#dsPr'), 'Bài tiếp theo → vẽ lại ngày, bước từ mới ✓'); }
 await App.esday('5'); await tick(60);
 ok($('a[href="#/call/' + P.days[4][6] + '"]'), 'ngày 5 có cuộc gọi ' + P.days[4][6]);
 ok(w.CALLS.filter(c => c.tl === 'es').length === P.calls.length && P.calls.length >= 29 && w.CALLS.every(c => (c.tl === 'es') === /^es-/.test(c.id)), `gói cl.js: ${P.calls.length} cuộc gọi gắn tl:es, cuộc gọi tiếng Anh không có tl`);

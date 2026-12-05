@@ -180,9 +180,9 @@
     view.querySelectorAll('[data-sp]').forEach(x => { x.onclick = () => speak(x.dataset.sp); });
     view.querySelectorAll('a[data-s]').forEach(x => { x.onclick = () => ls(CTX(), JSON.stringify({ d: n, s: x.dataset.s }), 1); });
     // Luyện từ mới (docs/TARGET-PARITY.md P2): bài trắc nghiệm trong khung bài học (js/espr.js) – chọn nghĩa + điền từ vào câu ví dụ; xong → đánh dấu bước w + đưa từ vào Ôn tập (như "Đánh dấu xong")
-    const pr = $('#dsPr'); if (pr) pr.onclick = async () => { const gl = (X().wdl || {})[lang()] ? lang() : 'en', back = location.hash; ls(CTX(), null, 1);
+    const pr = $('#dsPr'); if (pr) pr.onclick = async () => { const gl = (X().wdl || {})[lang()] ? lang() : 'en'; ls(CTX(), null, 1);
       try { await App.need('espr'); } catch (e) { return; }
-      App.espr(lv, undefined, TL, { words: W.map((w, k) => ({ w: w[0], g: G[k], ex: w[3] })), lang: gl, back, done: async () => { mark(n, 'w'); try { await toDeck(d[0], d[1]); } catch (e) { /* lưu thẻ lỗi: bước vẫn ghi */ } } }); };
+      App.espr(lv, undefined, TL, { words: W.map((w, k) => ({ w: w[0], g: G[k], ex: w[3] })), lang: gl, back: home(), next: () => day(n, d), done: async () => { mark(n, 'w'); try { await toDeck(d[0], d[1]); } catch (e) { /* lưu thẻ lỗi: bước vẫn ghi */ } } }); };
     const mk = $('#dsMk'); if (mk) mk.onclick = async () => { mark(n, 'w'); let k = 0; try { k = await toDeck(d[0], d[1]); } catch (e) { /* lưu thẻ lỗi: bước vẫn ghi */ } day(n, d); if (k && UI.toast) UI.toast(fmt(u('sv'), { n: k })); };
   }
 })();
