@@ -27,6 +27,7 @@ async function shot(tag, base, tl, w, scheme, lang, extra) {
   await page.waitForTimeout(800);
   if (tag === 'after' && extra === 'wk') { await page.evaluate(() => { const d = document.querySelectorAll('details.tp-w')[2]; if (d) { d.open = true; d.dispatchEvent(new Event('toggle')); } }); await page.waitForTimeout(300); }
   const name = `${tag}-${tl}-${w}-${scheme === 'dark' ? 'toi' : 'sang'}${lang === 'en' ? '' : '-' + lang}${extra ? '-' + extra : ''}.png`;
+  if (tag === 'after') await page.waitForSelector(':is(.v2s-today, .v2s-today-desk) > .tp-hub', { timeout: 15000 }).catch(() => {}); // desktop: khung có thể vẽ lại một lần (nạp mẫu desk) – chụp khi khung đã có
   await page.screenshot({ path: `${OUT}/${name}`, fullPage: true }); report.shots.push(name);
   if (tag === 'after') {
     const st = await page.evaluate(() => ({ shell: !!document.querySelector(':is(.v2s-today, .v2s-today-desk) > .tp-hub') && !document.body.classList.contains('focus') && document.querySelectorAll('nav a[data-tab]').length >= 5, cta: !!document.querySelector('.tp-hub [data-cont]'), plan: document.querySelectorAll('.tp-hub [data-blk="plan"] a, .tp-hub [data-blk="plan"] [data-href]').length, emoji: /[🔤📘🎧📞🏅🎯🔒▶↺]/u.test((document.querySelector('.tp-hub') || document.body).innerText), weeks: document.querySelectorAll('details.tp-w').length, openWeeks: document.querySelectorAll('details.tp-w[open]').length, grid: document.querySelectorAll('a.chip[href*="d?d="]').length, over: document.documentElement.scrollWidth - window.innerWidth }));
