@@ -33,12 +33,25 @@
     var mo = d.getElementById('modal'); if (mo && w.MutationObserver) new MutationObserver(function () { if (!mo.hidden) close(); }).observe(mo, { attributes: true, attributeFilter: ['hidden'] });
   } else if (f) f.classList.add('sf-ok');
   // Cuộn xuống → ẩn (nhường chỗ đọc), cuộn lên/về đầu trang → hiện lại; đổi trang → mốc cuộn mới
-  var off = false, lastY = w.scrollY || 0;
-  var setOff = function (v) { if (v !== off) { off = v; b.classList.toggle('off', v); } };
+  var off = false, cov = false, lastY = w.scrollY || 0;
+  var paint = function () { b.classList.toggle('off', off || cov); };
+  var setOff = function (v) { if (v !== off) { off = v; paint(); } };
+  // Né nút của trang (05/12, journey-matrix #3050: ⚑ đè "Học tiếp →"): nút nổi không bao giờ che nút bấm – có nút dưới chỗ ⚑ thì ẩn, chỗ trống lại thì hiện.
+  // Đo bằng elementsFromPoint 9 điểm trên hộp gốc (offset*, bỏ qua transform .off) – chỉ lúc vẽ xong / dừng cuộn / đổi cỡ, không đo trong lúc cuộn.
+  var CT = 'button,a.btn,a.chip,[role=button],.option,input[type=submit]', F = [0.04, 0.5, 0.96];
+  var covers = function () {
+    if (b.hidden || b.classList.contains('in-side') || !b.offsetWidth || !d.elementsFromPoint) return false;
+    var x = b.offsetLeft, y = b.offsetTop, W = b.offsetWidth, H = b.offsetHeight;
+    for (var i = 0; i < 3; i++) for (var j = 0; j < 3; j++) if (d.elementsFromPoint(x + W * F[i], y + H * F[j]).some(function (e) { return e !== b && !b.contains(e) && e.closest && e.closest('#view') && e.closest(CT); })) return true;
+    return false;
+  };
+  var check = function () { var c = covers(); if (c !== cov) { cov = c; paint(); } }, st = 0, soon = function () { clearTimeout(st); st = setTimeout(check, 150); };
+  var later = function () { cov = false; [80, 700, 2000].forEach(function (ms) { setTimeout(check, ms); }); };
+  w.addEventListener('lk:drawn', later); w.addEventListener('hashchange', later); w.addEventListener('resize', soon); w.addEventListener('scroll', soon, { passive: true }); later();
   // Đổi trang: mốc cuộn về 0 ngay (route() cuộn lên đầu); không đọc scrollY trong rAF (buộc bố cục 51 ms, hồ sơ CPU quality-sweep #53)
   w.addEventListener('hashchange', function () { off = false; lastY = 0; });
   w.addEventListener('scroll', function () { var y = w.scrollY || 0, dy = y - lastY; if (Math.abs(dy) < 8) return; setOff(dy > 0 && y > 80); lastY = y; }, { passive: true });
-  b.addEventListener('focus', function () { setOff(false); }); // phím Tab tới nút → luôn hiện
+  b.addEventListener('focus', function () { cov = false; setOff(false); paint(); }); // phím Tab tới nút → luôn hiện
   // Đang gõ (bàn phím ảo che nửa màn hình) → ẩn, không đè ô nhập
   var typing = function (el) { return !!(el && el !== b && el.matches && el.matches('input:not([type=checkbox]):not([type=radio]):not([type=button]):not([type=submit]),textarea,select,[contenteditable=""],[contenteditable=true]')); };
   d.addEventListener('focusin', function (e) { b.classList.toggle('kb', typing(e.target)); });
