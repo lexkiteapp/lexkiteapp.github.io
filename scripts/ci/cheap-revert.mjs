@@ -14,6 +14,9 @@ import { openRevertPr, revertable } from './revert-pr.mjs';
 import { isMain } from '../lib/is-main.mjs';
 
 export const MAX_BACK = 10, LABEL = 'main-red-fix';
+// Check chỉ sửa được bằng cách sửa tiếp (trần cỡ tài liệu): gỡ cả tính năng không đáng. Cổng giữ nguyên – main vẫn đỏ tới khi sửa.
+export const FIX_FORWARD = new Set(['docs-budget']);
+export const fixForwardOnly = red => red.length > 0 && red.every(id => FIX_FORWARD.has(id));
 
 /** Hàm thuần: chuỗi first-parent mới→cũ (shas) → danh sách cũ→mới gồm [cha xanh giả định = phần tử đầu, …, head]. */
 export const chain = shas => [...shas].reverse();
@@ -27,6 +30,7 @@ async function main() {
   const red = head.filter(r => !r.ok).map(r => r.id);
   if (!red.length) { console.log(`cheap-revert: ${sha.slice(0, 8)} xanh cả ${head.length} check rẻ`); return; }
   console.log(`::error::main ĐỎ check rẻ sau ${sha.slice(0, 8)}: ${red.join(', ')}`);
+  if (fixForwardOnly(red)) { console.log(`::warning::chỉ ${red.join(', ')} đỏ → không tự revert, chủ main-red sửa tiếp (npm test sau-push vẫn đỏ)`); return; }
   const shas = g('rev-list', '--first-parent', `--max-count=${MAX_BACK + 1}`, sha).split('\n'), w = chain(shas), tmp = [];
   const bad = i => {   // đo commit w[i] trong worktree tạm (đỏ nếu BẤT KỲ check đỏ ở head vẫn đỏ ở đó)
     if (i === w.length - 1) return true;
@@ -46,6 +50,8 @@ async function main() {
     await api('/labels', { method: 'POST', body: JSON.stringify({ name: LABEL, color: 'b60205' }) });   // đã có → 422, bỏ qua
     const pr = await openRevertPr(api, { sha: culprit, subject, suffix: 'main đỏ check rẻ', body, labels: [LABEL] });
     if (!pr) process.exit(1);
+    if (pr.existed || (pr.pending && !pr.created)) return;   // chạy lại: đã xử lý ở lượt trước
+    if (pr.pending) { if (orig) await api(`/issues/${orig.number}/comments`, { method: 'POST', body: JSON.stringify({ body: `⚠️ Commit \`${culprit.slice(0, 8)}\` của PR này làm main đỏ check rẻ **${red.join(', ')}**. Nhánh revert đã đẩy, chờ mở PR tay: ${pr.url}` }) }); return; }
     try { execFileSync('gh', ['pr', 'merge', String(pr.number), '--auto', '--squash'], { stdio: 'inherit', env: { ...process.env, GH_TOKEN: tok } }); }
     catch { console.log('::warning::không bật được tự gộp (quyền/ruleset) – điều phối gộp tay khi xanh'); }
     if (orig) await api(`/issues/${orig.number}/comments`, { method: 'POST', body: JSON.stringify({ body: `⚠️ Commit \`${culprit.slice(0, 8)}\` của PR này làm main đỏ check rẻ **${red.join(', ')}**. Đã mở PR revert ${pr.url} (nhãn ${LABEL}). Sửa gốc rồi mở lại PR.` }) });
