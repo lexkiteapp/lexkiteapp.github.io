@@ -51,9 +51,9 @@ let d = null; for (let i = 0; i < 130; i++) d = addYield(d, { n: i }, 'w'); asse
 { const rs = [run('failure', 1), run('failure', 25), run('failure', 49)], of = file => kinds(classify({ wf: { name: 'X', file, state: 'active' }, runs: rs, now }));
   assert.deepEqual(of('health-board.yml'), []); assert.deepEqual(of('x.yml'), ['critical:đỏ']); }
 console.log('health-board OK');
-// pace (kho từ → 20k)
+// pace (kho từ → đích 13k, owner 5/12)
 const { pace } = await import('../lexicon/expand/pace.mjs'), t0 = Date.parse('2026-11-17T00:00:00Z');
-assert.deepEqual(pace([{ day: '20261116', n: 70 }, { day: '20261001', n: 100 }], 10000, { now: t0 }), { live: 10170, need: 9830, perDay7: 10, etaDays: 983, etaDate: '2029-07-27', requiredPerDay: 328 });
-assert.equal(pace([], 19990, { now: t0 }).etaDays, null);
-assert.equal(pace([], 20001, { now: t0 }).etaDays, 0);
+assert.deepEqual(pace([{ day: '20261116', n: 70 }, { day: '20261001', n: 100 }], 10000, { now: t0 }), { live: 10170, need: 2830, perDay7: 10, etaDays: 283, etaDate: '2027-08-27', requiredPerDay: 95 });
+assert.equal(pace([], 12990, { now: t0 }).etaDays, null);
+assert.equal(pace([], 13001, { now: t0 }).etaDays, 0);
 console.log('pace OK');
