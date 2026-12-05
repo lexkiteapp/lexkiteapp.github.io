@@ -1,0 +1,2 @@
+/* SINH từ i18n/ui/fr/firstlesson.js – đừng sửa tay (scripts/i18n-pack.mjs) */
+(function(g){const D=g.I18N_DICT=g.I18N_DICT||{};D.fr=Object.assign(D.fr||{},{_u946:"Choisissez l'image qui correspond au mot",_qwrl:"Faites une leçon de 5 questions (≈1 minute) pour retrouver votre série de {n} jours 🔥",_i8gn:"Faites une leçon de 5 questions pour sauver votre série",_vaup:"Écoutez et choisissez la bonne image"});})(typeof self!=='undefined'?self:this);
