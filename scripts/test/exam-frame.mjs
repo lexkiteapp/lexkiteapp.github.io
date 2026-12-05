@@ -42,8 +42,9 @@ const barState = (page, sat) => page.evaluate(sat => {
   const bg = getComputedStyle(b).backgroundColor, a = (bg.match(/[\d.]+/g) || [])[3];
   // chữ nội dung (ngoài thanh) đang hiện trong vùng đồng hồ/pin mà KHÔNG bị thanh che
   const leak = [...document.querySelectorAll('#lQs .lq-item, .lplayer, .mk-steps span')].filter(e => { const k = e.getBoundingClientRect(); return k.bottom > 0 && k.top < sat && k.width > 0 && (r.top > 0 || r.bottom < Math.min(k.bottom, sat)); }).length;
+  const chip = b.querySelector('.chip'), chipCut = chip ? chip.scrollWidth - chip.clientWidth : 0;
   const fs = parseFloat(getComputedStyle(document.documentElement).fontSize) / 16; // cỡ chữ người dùng (125 % → 1.25): nút/đồng hồ cao theo rem
-  return { top: r.top, bottom: r.bottom, h: r.height, kids, opaque: a == null || +a >= 0.95, overflow: b.scrollWidth - b.clientWidth, leak, sat, fs };
+  return { top: r.top, bottom: r.bottom, h: r.height, kids, opaque: a == null || +a >= 0.95, overflow: b.scrollWidth - b.clientWidth, leak, sat, fs, chipCut, w: innerWidth };
 }, sat);
 function checkBar(s, tag) {
   check(s.top <= 0.5, `${tag}: thanh dính chạm mép trên (top ${s.top.toFixed(1)}) – phủ vùng đồng hồ/pin`);
@@ -52,6 +53,7 @@ function checkBar(s, tag) {
   check(s.leak === 0, `${tag}: không có chữ nội dung lộ trong vùng đồng hồ/pin (${s.leak})`);
   check(s.overflow <= 1, `${tag}: thanh không tràn ngang (${s.overflow}px)`);
   const oneRow = s.kids.length > 0 && Math.max(...s.kids.map(k => k.top)) < Math.min(...s.kids.map(k => k.bottom)); // mọi phần tử chồng nhau theo chiều dọc = cùng một hàng
+  if (s.w > 360) check(s.chipCut <= 1, `${tag}: nhãn phần thi đủ chữ (bị cắt ${s.chipCut}px) – người nói co trước`);
   check(oneRow, `${tag}: thanh MỘT hàng (logo/phần thi/người nói/đồng hồ/Thoát cùng hàng: ${s.kids.map(k => k.s + '@' + Math.round(k.top)).join(' ')})`);
   check(s.h <= s.sat + 60 * s.fs, `${tag}: thanh gọn (cao ${s.h.toFixed(0)} px ≤ safe-area + 60 px × cỡ chữ ${s.fs})`);
 }
