@@ -24,14 +24,6 @@ ok(/\n {4}pt: \{[^\n]*App\.espr\(q\.get\('lv'\), q\.get\('p'\), 'pt'\)/.test(stu
 const loaded = []; App.loadScript = async src => { loaded.push(src); w.eval(fs.readFileSync(path.join(WEB, src), 'utf8')); };
 const spoken = [], accents = [], rewards = []; UI.tts = (t, a) => { spoken.push(t); accents.push(a); }; App.reward = async d => { rewards.push(d); };
 
-// Xếp câu (b, docs/TARGET-PARITY.md P1): tìm câu theo bản dịch + bộ thẻ, xếp đúng (hoặc giữ thứ tự xáo khi cố sai)
-const fullOf = it => it[2].replace('___', it[3]).replace(/\s*\([^)]*\)/, '').trim(), sortT = a => a.slice().sort().join('|');
-const solveBuild = (DR, wrong) => {
-  const bub = $('#lsnBub').textContent, tiles = [...w.document.querySelectorAll('#lsnBank [data-i]')], bank = sortT(tiles.map(x => x.textContent.trim()));
-  const it = DR.find(i => i[0] === 'g' && i[5] && bub.includes(i[5]) && sortT(fullOf(i).split(/\s+/)) === bank); if (!it) return null;
-  const used = new Set(), order = wrong ? tiles : fullOf(it).split(/\s+/).map(x => tiles.find(b => !used.has(b) && b.textContent.trim() === x && used.add(b)));
-  order.forEach(b => b && b.click()); $('#lsnCheck').click(); return it;
-};
 // (b) ngữ pháp: A1 rồi B2 (pt có thêm B2 so với es/fr)
 for (const lv of ['A1', 'B2']) {
   rewards.length = 0; spoken.length = 0; accents.length = 0;
@@ -39,21 +31,16 @@ for (const lv of ['A1', 'B2']) {
   ok(w.PTX && w.PTX.dr && w.PTX.dr[lv] && $('#lsn.lsn-v2') && $('#lsnBub') && $('#lsnCheck'), `${lv}: gói câu pt + khung Stitch lesson-question`);
   // khớp CẢ câu (vế trước rồi vế sau ___) + đúng bộ phương án đang hiện: có câu khuyết ở đầu/cuối (vế rỗng khớp mọi câu) và câu cùng khung khác đáp án ("São ___ horas.")
   const DR = w.PTX.dr[lv], sq = x => x.replace(/\s+/g, ''), find = () => { const txt = sq($('#lsnBub').textContent), shown = $$('#lsnBody .lsn-opt').map(o => o.dataset.o).sort().join('|'); return DR.find(it => { const [a, b] = it[2].split('___'), i = txt.indexOf(sq(a)); return i >= 0 && txt.indexOf(sq(b), i + sq(a).length) >= 0 && [...it[4]].sort().join('|') === shown; }); };
-  let wrongSeen = false, whySeen = false, built = 0;
+  let wrongSeen = false, whySeen = false;
   for (let q = 0; q < 10; q++) {
-    const wrong = q === 3;
-    if ($('#lsnBank')) { const it = solveBuild(DR, wrong); ok(!!it && $('#lsnAns').lang === 'pt', `${lv} câu ${q + 1}: xếp câu (thẻ lang=pt) tìm thấy trong dữ liệu`); if (!it) break; built++; await tick();
-      const fb = $('#lsnFoot'); ok(!!fb && !!$('#lsnNext'), `${lv} câu ${q + 1}: phản hồi + Tiếp tục`); if (wrong) { wrongSeen = /bad/.test(fb.className); whySeen = fb.textContent.includes(w.PTX.gx.en[it[1]][1].slice(0, 20)); }
-      $('#lsnNext').click(); await tick(); continue; }
     const it = find(); ok(!!it, `${lv} câu ${q + 1}: tìm thấy trong dữ liệu`); if (!it) break;
-    const opts = $$('#lsnBody .lsn-opt'); ok(opts.length >= 3, `${lv} câu ${q + 1}: ≥ 3 phương án`);
+    const opts = $$('#lsnBody .lsn-opt'), wrong = q === 3; ok(opts.length >= 3, `${lv} câu ${q + 1}: ≥ 3 phương án`);
     (wrong ? opts.find(o => o.dataset.o !== it[3]) : opts.find(o => o.dataset.o === it[3])).click(); $('#lsnCheck').click(); await tick();
     const fb = $('#lsnFoot'); ok(!!fb && !!$('#lsnNext'), `${lv} câu ${q + 1}: phản hồi + Tiếp tục`);
     if (wrong) { wrongSeen = /bad/.test(fb.className); whySeen = fb.textContent.includes(w.PTX.gx.en[it[1]][1].slice(0, 20)); }
     $('#lsnNext').click(); await tick();
   }
   ok(wrongSeen && whySeen, `${lv}: sai → phản hồi sai + giải thích điểm ngữ pháp`);
-  ok(built > 0, `${lv}: phiên có bài xếp câu (${built})`);
   ok(!!$('#lsnAgain') && rewards.length === 1, `${lv}: màn kết + thưởng một lần`);
   ok(accents.every(a => a === 'pt-BR'), `${lv}: đọc câu bằng giọng pt-BR`);
 }

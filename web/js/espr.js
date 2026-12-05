@@ -20,19 +20,14 @@
   const X = () => (self[C().G] = self[C().G] || {});
   const speak = x => { try { UI.tts(x, window.Target ? Target.speechLang(TL) : 'es-419', 0.95); } catch (e) { /* không có giọng */ } };
 
-  // Xếp câu (b, docs/TARGET-PARITY.md P1): câu điền từ đã điền đáp án → nghe + xếp thẻ; chỉ ngôn ngữ cách chữ bằng dấu cách (es/fr/pt), 4–10 thẻ
-  const toks = s => s.split(/\s+/).filter(Boolean);
-  const fullOf = it => it[2].replace('___', it[3]).replace(/\s*\([^)]*\)/, '').trim();
-  const canBuild = it => it[0] === 'g' && TL !== 'ja' && TL !== 'ko' && it[5] && (n => n >= 4 && n <= 10)(toks(fullOf(it)).length);
-  const asBuild = (it, rnd) => { const f = fullOf(it), w = toks(f); let order = rnd(w.map((_, i) => i)); if (order.every((v, i) => v === i)) order = order.reverse(); return ['b', it[1], f, f, order.map(i => w[i]), it[5], w]; };
-  // Chọn N câu của cấp: xen điền từ (g), xếp câu (b) và chia động từ (c), mỗi điểm ngữ pháp tối đa 2 câu
+  // Chọn N câu của cấp: xen điền từ (g) và chia động từ (c), mỗi điểm ngữ pháp tối đa 2 câu
   function pick(lv, only) {
     const all = X().dr[lv].filter(i => !only || i[1] === only), rnd = a => a.map(v => [Math.random(), v]).sort((p, q) => p[0] - q[0]).map(p => p[1]);
     const g = rnd(all.filter(i => i[0] === 'g')), c = rnd(all.filter(i => i[0] === 'c')), per = {}, out = [];
     for (let k = 0; out.length < Math.min(N, all.length) && (g.length || c.length); k++) {
       const it = (k % 3 === 2 && c.length ? c : g.length ? g : c).shift(); if (!it) continue;
       if ((per[it[1]] = (per[it[1]] || 0) + 1) > (only ? 99 : 2)) continue;
-      out.push(it[0] === 'g' ? (out.length % 3 === 1 && canBuild(it) ? asBuild(it, rnd) : it.map((v, j) => (j === 4 ? rnd(v) : v))) : it); // dữ liệu lưu đáp án đúng đứng đầu → trộn phương án mỗi lượt; câu thứ 2, 5, 8 → xếp câu
+      out.push(it[0] === 'g' ? it.map((v, j) => (j === 4 ? rnd(v) : v)) : it); // dữ liệu lưu đáp án đúng đứng đầu → trộn phương án mỗi lượt
     }
     return out;
   }
@@ -50,29 +45,15 @@
     const items = pick(lv, pid);
     if (!items.length) { view.innerHTML = `<div class="card">${esc(t('Chưa có bài cho mục này.'))}</div>`; return; }
     S = { tl: TL, lv, items, i: 0, ok: 0, first: 0, t0: Date.now(), best: 0, run: 0 }; tpl = null;
-    if (pid && (gx(pid).t || gx(pid).x)) intro(pid); else ask();
+    ask();
   };
-
-  // Thẻ ghi nhớ trước bài (docs/TARGET-PARITY.md P1, như bước "Hình dung" của ngữ pháp tiếng Anh): quy tắc + câu ví dụ có nghe, rồi mới làm bài – trong khung lesson-question sẵn có
-  function intro(pid) {
-    const g = gx(pid), ex = [...new Map(X().dr[S.lv].filter(i => i[1] === pid && i[0] === 'g').map(i => [fullOf(i), i[5] || ''])).entries()].slice(0, 3);
-    frame({ close: '#/practice', title: C().title, pct: 0, combo: '', chip: S.lv + (g.t ? ' · ' + g.t : ''), play: t('Nghe lại'), who: '', teacher: '', slow: '', opts: ['off', 'on', 'off', 'off'].map((v, i) => ({ v, o: '', k: LET[i], t: '' })) });
-    $('#lsnBub').innerHTML = `${ST.lsnTag(t('Mẹo nhớ:'), true)}${ST.lsnSent(esc(g.t))}<p class="m-0 mt-2 font-body-md text-body-md text-on-surface-variant" dir="auto" lang="${lang()}">${esc(g.x)}</p>`;
-    const body = $('#lsnBody'); body.className = 'flex flex-col gap-2 mb-[1rem]';
-    body.innerHTML = ex.length ? `<div class="${ST.XP}"><b>${esc(t('Ví dụ:'))}</b></div>` + ex.map(([s2, tr], k) => `<button type="button" class="lsn-exs flex items-start gap-2 w-full text-start p-3 rounded-xl bg-surface-container-high lt:bg-surface-container text-on-surface" data-k="${k}"><span class="material-symbols-outlined text-secondary" aria-hidden="true">volume_up</span><span><span class="block font-body-lg text-body-lg" lang="${TL}">${esc(s2)}</span>${tr ? `<span class="block text-[13px] opacity-90" lang="en">${esc(tr)}</span>` : ''}</span></button>`).join('') : '';
-    body.querySelectorAll('.lsn-exs').forEach(b => { b.onclick = () => speak(ex[+b.dataset.k][0]); });
-    ['#lsnPlay', '#lsnSlow', '.lsn-skipb', '#lsnRep'].forEach(q => { const x = $(q); if (x) x.hidden = true; });
-    const chk = $('#lsnCheck'); chk.disabled = false; const lb = chk.querySelector('span:last-child'); if (lb) lb.textContent = t('Bắt đầu'); chk.onclick = () => { const r = $('#lsnRep'); if (r) r.hidden = false; ask(); };
-    if (ex[0]) setTimeout(() => speak(ex[0][0]), 300);
-  }
 
   function ask() {
     const it = S.items[S.i], typed = it[0] === 'c', g = gx(it[1]);
-    S.pick = null; S.checked = false; S.tiles = []; if (S.arrange) { S.arrange.destroy(); S.arrange = null; }
+    S.pick = null; S.checked = false;
     const d = { close: '#/practice', title: C().title, pct: Math.round(S.i / S.items.length * 100), combo: '', chip: S.lv + (g.t ? ' · ' + g.t : ''), play: t('Nghe lại'), who: '', teacher: '', slow: '',
       opts: ['off', 'on', 'off', 'off'].map((v, i) => ({ v, o: '', k: LET[i], t: '' })) };
     const body = frame(d);
-    if (it[0] === 'b') return askBuild(it, body);
     const [a, b] = split(it[2]), kind = typed ? t('Chia động từ') : t('Điền từ còn thiếu');
     $('#lsnBub').innerHTML = `${ST.lsnTag(kind, false)}${ST.lsnSent(esc(a) + ST.GAP + esc(b))}${typed ? ST.lsnSub(it[4], TL) : ''}`;
     $('#lsnPlay').hidden = true; const sl = $('#lsnSlow'); if (sl) sl.hidden = true; const sk = $('.lsn-skipb'); if (sk) sk.hidden = true;
@@ -82,17 +63,6 @@
       const inp = $('#lsnIn'); inp.lang = TL; inp.oninput = () => { chk.disabled = !inp.value.trim(); }; inp.onkeydown = e => { if (e.key === 'Enter' && inp.value.trim()) check(); }; setTimeout(() => inp.focus(), 50);
     } else paint(it);
     $('#lsnRep').onclick = () => window.open('#/report/new', '_blank');
-  }
-  // Xếp câu: thẻ + word-arrange.js dùng chung với bài học tiếng Anh (ST.lsnBuild/lsnTile, kéo-thả, bàn phím, aria-live)
-  function askBuild(it, body) {
-    $('#lsnBub').innerHTML = `${ST.lsnTag(t('Nghe rồi xếp thành câu'), false)}${ST.lsnSub(it[5], 'en')}`;
-    const pl = $('#lsnPlay'); if (pl) { pl.hidden = false; pl.onclick = () => speak(it[3]); } const sl = $('#lsnSlow'); if (sl) sl.hidden = true; const sk = $('.lsn-skipb'); if (sk) sk.hidden = true;
-    body.className = 'flex flex-col gap-3 mb-[1rem]'; body.innerHTML = ST.lsnBuild(it[4]);
-    const ans = $('#lsnAns'), bank = $('#lsnBank'), chk = $('#lsnCheck'), need = it[4].length; ans.lang = TL; bank.lang = TL; ans.setAttribute('aria-label', t('Câu trả lời của bạn'));
-    const draw = () => { ans.innerHTML = S.tiles.map(i => ST.lsnTile(it[4][i], `data-a="${i}"`)).join('') + '<span class="lsn-slot" aria-hidden="true"></span>'.repeat(Math.max(0, need - S.tiles.length)); chk.disabled = S.tiles.length < need; const lb = chk.querySelector('span:last-child'); if (lb) lb.textContent = chk.disabled ? t('Còn {n} từ', { n: need - S.tiles.length }) : t('Kiểm tra đáp án'); };
-    S.arrange = window.WordArrange ? WordArrange.bind({ ans, bank, get: () => S.tiles, set: o => { S.tiles = o; }, draw, locked: () => S.checked, word: i => it[4][i], t, onPlace: () => { if (window.Sfx) Sfx.pop(); } }) : null;
-    draw(); chk.onclick = check; $('#lsnRep').onclick = () => window.open('#/report/new', '_blank');
-    setTimeout(() => speak(it[3]), 250);
   }
   // Khung câu hỏi Stitch (lesson-question) + lấy mẫu nút phương án; dùng chung với cpack/es-app/pron-ui.js qua App.esQ
   function frame(d) {
@@ -133,25 +103,23 @@
   App.esFoot = foot;
 
   function check() {
-    if (S.checked) return; const it = S.items[S.i], typed = it[0] === 'c', build = it[0] === 'b', ans = it[3];
-    let ok, note = '', given = build ? S.tiles.map(i => it[4][i]).join(' ') : typed ? ($('#lsnIn') || {}).value || '' : S.pick;
-    if (build) ok = given === ans; // thẻ = đúng các chữ của câu → so nguyên văn
-    else if (typed) {
+    if (S.checked) return; const it = S.items[S.i], typed = it[0] === 'c', ans = it[3];
+    let ok, note = '', given = typed ? ($('#lsnIn') || {}).value || '' : S.pick;
+    if (typed) {
       ok = QE.gradeGap({ a: [ans] }, 0, given).ok;
       if (!ok && noAcc(given).trim() === noAcc(ans)) { ok = true; note = C().acc(ans); }
     } else ok = given === ans;
     S.checked = true; S.last = given; S.run = ok ? S.run + 1 : 0; S.best = Math.max(S.best, S.run); if (ok) S.ok++;
     document.querySelectorAll('#lsnBody button, #lsnIn').forEach(x => { x.disabled = true; });
     try { if (window.Sfx) (ok ? Sfx.correct : Sfx.wrong)(); } catch (e) { /* bỏ qua */ }
-    const full = build ? ans : it[2].replace('___', ans).replace(/\s*\([^)]*\)/, '');
+    const full = it[2].replace('___', ans).replace(/\s*\([^)]*\)/, '');
     const g = gx(it[1]);
     const why = (g.t || g.x) ? `<div class="lsn-fb flex flex-col gap-[0.5rem]"><div class="${ST.XP}" dir="auto" lang="${lang()}"><b>${esc(g.t)}</b><br>${esc(g.x)}</div></div>` : '';
-    const tr = !typed && !build && it[5] ? `<span class="text-[13px] opacity-90" lang="en">${esc(it[5])}</span>` : '';
+    const tr = !typed && it[5] ? `<span class="text-[13px] opacity-90" lang="en">${esc(it[5])}</span>` : '';
     const dd = { head: ok ? t('Tuyệt!') : t('Chưa đúng'), xp: '', answer: ok ? '' : ans, tlabel: '', word: '', ipa: '', mean: '', a1: '', a2: '', acc1: '', acc2: '', url1: '', url2: '', ar1: '', ar2: '', say: '',
-      qkind: build ? t('Nghe rồi xếp thành câu') : typed ? t('Chia động từ') : t('Điền từ còn thiếu'), qpre: build ? '' : split(it[2])[0], qpick: ok ? ans : String(given), qpost: build ? '' : split(it[2])[1], extra: note ? `<span class="text-[13px]">${esc(note)}</span>` : '', boxes: why };
+      qkind: typed ? t('Chia động từ') : t('Điền từ còn thiếu'), qpre: split(it[2])[0], qpick: ok ? ans : String(given), qpost: split(it[2])[1], extra: note ? `<span class="text-[13px]">${esc(note)}</span>` : '', boxes: why };
     foot(ok, dd, tr, next);
     $('#lsnBody').querySelectorAll('.lsn-opt').forEach(b => { b.classList.toggle('opacity-60', b.dataset.o !== ans && b.dataset.o !== String(given)); });
-    if (build) { const bk = $('#lsnBank'); if (bk) bk.style.display = 'none'; }
     if (!typed || ok) setTimeout(() => speak(full), 150);
   }
 
