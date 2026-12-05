@@ -40,6 +40,8 @@ async function shot(tag, base, tl, w, scheme, lang, extra) {
       const rl = await page.evaluate(() => { const r = document.getElementById('ux1Rail'), x = r ? r.innerText : ''; return { plan: !!(r && r.querySelector('[data-blk="plan"]')), exam: !!(r && r.querySelector('[data-blk="exam"]')), en: /IELTS|TOEIC|TOEFL/.test(x), rows: r ? r.querySelectorAll('[data-blk="plan"] :is(a,[data-href])').length : 0, same: !!(r && [...document.querySelectorAll('.tp-hub h2')].some(h => h.innerText.trim() && x.includes(h.innerText.trim())))}; });
       if (!rl.plan || rl.rows < 2 || rl.exam || rl.en || !rl.same) report.missing.push(`${name} cột phải: ${JSON.stringify(rl)}`);
     }
+    const ch = await page.evaluate(() => { const c = document.getElementById('examChip'), on = [...document.querySelectorAll('[data-tab][aria-current="page"]')].map(x => x.dataset.tab); return { exam: !!(c && c.offsetParent), tab: on.length && on.every(x => x === 'home') ? 'home' : on.join() }; }); // thanh đầu/thanh tab: không nút kỳ thi tiếng Anh; tab sáng = Hôm nay
+    if (ch.exam || ch.tab !== 'home') report.missing.push(`${name} khung: ${JSON.stringify(ch)}`);
     if (st.grid) report.legacyGrid.push(`${name}: ${st.grid} ô cũ`);
     if (w === 390 && st.over > 2) report.overflow.push(`${name}: +${st.over}px`);
   }
