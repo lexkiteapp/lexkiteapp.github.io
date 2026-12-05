@@ -226,6 +226,7 @@ await ok('đóng băng: mirror + media-store ngừng ghi R2', () => {
   fs.writeFileSync(f, '{"mode":"normal"}'); assert.equal(r2Frozen(f), false); assert.ok(r2Config({ R2_ACCESS_KEY_ID: 'a', R2_SECRET_ACCESS_KEY: 'b' }, { stateFile: f }));
   assert.equal(r2Frozen('/không/có'), false);
   assert.match(fs.readFileSync('scripts/cdn/mirror.mjs', 'utf8'), /if \(r2Frozen\(\) && !DRY\)/);
+  for (const f of ['scripts/dict/r2-sync.mjs', 'scripts/cdn/kokoro-model.mjs']) assert.match(fs.readFileSync(f, 'utf8'), /if \(r2Frozen\(\)/, f + ': bên ghi R2 phải dừng khi đóng băng');
   assert.match(fs.readFileSync('.github/workflows/cdn-mirror.yml', 'utf8'), /web\/free-tier-state\.json/);
   assert.match(fs.readFileSync('.github/workflows/free-tier-guard.yml', 'utf8'), /CLOUDFLARE_API_TOKEN/);
 });

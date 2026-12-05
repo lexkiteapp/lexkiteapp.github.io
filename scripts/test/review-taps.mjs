@@ -6,6 +6,7 @@
 import fs from 'node:fs'; import path from 'node:path';
 import { chromium, webkit, devices } from 'playwright';
 import { serve } from './stitch-screens.mjs';
+import { apiOffline } from './lib/api-offline.mjs';
 const ROOT = path.resolve(process.argv[2] || 'web'), OUT = process.argv[3] || 'out/review-taps'; fs.mkdirSync(OUT, { recursive: true });
 let fails = 0, total = 0; const ok = (c, m) => { total++; if (!c) { fails++; console.error('✗', m); } else console.log('✓', m); };
 const HUB = '#/review?hub=1';
@@ -50,7 +51,7 @@ const ringCheck = async (page, tag) => { const f = await page.evaluate(RING);
 const LANGS = ['vi', 'en', ...fs.readFileSync(path.resolve(ROOT, '../scripts/i18n-langs.txt'), 'utf8').split('\n').map(x => x.trim()).filter(x => /^[a-z]{2}$/.test(x))];
 
 async function run(type, name, opts, scheme) {
-  const browser = await type.launch(), ctx = await browser.newContext({ ...opts, colorScheme: scheme, serviceWorkers: 'block' }); await serve(ctx, ROOT);
+  const browser = apiOffline(await type.launch()), ctx = await browser.newContext({ ...opts, colorScheme: scheme, serviceWorkers: 'block' }); await serve(ctx, ROOT);
   const page = await ctx.newPage(), errs = []; page.on('pageerror', e => errs.push(e.message));
   // Đếm request đang bay: chuyển trang khi fetch (lex-index.json, packs/<lang>.json) còn dở làm WebKit báo "access control checks" (không phải lỗi app) → chỉ đi tiếp khi mạng đã lặng.
   let inflight = 0; page.on('request', () => inflight++); page.on('requestfinished', () => inflight--); page.on('requestfailed', () => inflight--);
