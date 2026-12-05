@@ -31,6 +31,8 @@ async function shot(tag, base, tl, w, scheme, lang, extra) {
   if (tag === 'after') {
     const st = await page.evaluate(() => ({ shell: !!document.querySelector(':is(.v2s-today, .v2s-today-desk) > .tp-hub') && !document.body.classList.contains('focus') && document.querySelectorAll('nav a[data-tab]').length >= 5, cta: !!document.querySelector('.tp-hub [data-cont]'), plan: document.querySelectorAll('.tp-hub [data-blk="plan"] a, .tp-hub [data-blk="plan"] [data-href]').length, emoji: /[🔤📘🎧📞🏅🎯🔒▶↺]/u.test((document.querySelector('.tp-hub') || document.body).innerText), weeks: document.querySelectorAll('details.tp-w').length, openWeeks: document.querySelectorAll('details.tp-w[open]').length, grid: document.querySelectorAll('a.chip[href*="d?d="]').length, over: document.documentElement.scrollWidth - window.innerWidth }));
     if (!st.shell || !st.cta || st.plan < 2 || st.emoji || st.weeks < 2 || !st.openWeeks) report.missing.push(`${name}: ${JSON.stringify(st)}`);
+    const ch = await page.evaluate(() => { const c = document.getElementById('examChip'), on = [...document.querySelectorAll('[data-tab][aria-current="page"]')].map(x => x.dataset.tab); return { exam: !!(c && c.offsetParent), tab: on.length && on.every(x => x === 'home') ? 'home' : on.join() }; }); // thanh đầu/thanh tab: không nút kỳ thi tiếng Anh; tab sáng = Hôm nay
+    if (ch.exam || ch.tab !== 'home') report.missing.push(`${name} khung: ${JSON.stringify(ch)}`);
     if (st.grid) report.legacyGrid.push(`${name}: ${st.grid} ô cũ`);
     if (w === 390 && st.over > 2) report.overflow.push(`${name}: +${st.over}px`);
   }
