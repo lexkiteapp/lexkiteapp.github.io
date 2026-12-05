@@ -9,7 +9,7 @@ tags: [speaking, part-3, ielts]
 keyword: "雅思口语part 3答题技巧"
 cover: speaking
 coverAlt: "Lexkite 口语练习室深度解析 Part 3 探讨题目与高分范文范例"
-publishAt: 2026-12-20T08:31:00+08:00
+publishAt: 2027-01-19T19:10:00+08:00
 factChecked: 2026-11-03
 author: Lexkite
 status: ready

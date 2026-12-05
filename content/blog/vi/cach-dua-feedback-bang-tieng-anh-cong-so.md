@@ -9,7 +9,7 @@ tags: [feedback, gop-y, tieng-anh-cong-so, speaking]
 keyword: "cách đưa feedback bằng tiếng anh"
 cover: path
 coverAlt: "Lộ trình rèn luyện kỹ năng đưa phản hồi và góp ý tiếng Anh công sở trên Lexkite"
-publishAt: 2027-01-21T08:21:00+07:00
+publishAt: 2027-04-25T12:35:00+07:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

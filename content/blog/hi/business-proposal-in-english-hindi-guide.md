@@ -9,7 +9,7 @@ tags: [business-proposal, business-english, technical-writing, executive-summary
 keyword: "अंग्रेजी में बिजनेस प्रपोजल कैसे लिखें"
 cover: path
 coverAlt: "फार्मास्युटिकल इंजीनियरिंग टीम मीटिंग रूम में अंग्रेजी में बिजनेस प्रपोजल का अवलोकन करते हुए"
-publishAt: 2026-12-10T07:46:00+05:30
+publishAt: 2026-12-22T19:53:00+05:30
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

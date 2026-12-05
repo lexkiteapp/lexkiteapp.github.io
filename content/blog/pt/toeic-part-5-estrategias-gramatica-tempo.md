@@ -9,7 +9,7 @@ tags: [toeic, part-5, gramatica, vocabulario, exame]
 keyword: "toeic part 5"
 cover: toeic
 coverAlt: "Página TOEIC do Lexkite com simulados, treino por Part e vocabulário TSL"
-publishAt: 2027-01-14T08:14:00-03:00
+publishAt: 2027-04-06T19:36:00-03:00
 factChecked: 2026-11-05
 author: Lexkite
 status: ready

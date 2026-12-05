@@ -9,7 +9,7 @@ tags: [networking, business-english, workplace-communication, speaking]
 keyword: "국제 콘퍼런스 영어 네트워킹"
 cover: path
 coverAlt: "Lexkite AI 연구원과 엔지니어들이 국제 콘퍼런스 영어 네트워킹을 실천하는 모습"
-publishAt: 2026-12-20T08:23:00+09:00
+publishAt: 2027-01-19T19:10:00+09:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

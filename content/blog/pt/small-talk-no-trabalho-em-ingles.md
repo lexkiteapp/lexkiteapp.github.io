@@ -9,7 +9,7 @@ tags: [small-talk, networking, speaking, business-english, b1]
 keyword: "small talk no trabalho em inglês"
 cover: phrases
 coverAlt: "Caderno de frases e estruturas do Lexkite, com frases adicionadas e modelos de redação"
-publishAt: 2027-01-06T07:11:00-03:00
+publishAt: 2027-03-13T07:25:00-03:00
 factChecked: 2026-11-11
 author: Lexkite
 qualityScore: 90

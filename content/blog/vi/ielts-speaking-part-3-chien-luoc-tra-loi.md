@@ -9,7 +9,7 @@ tags: [speaking, part-3, ielts]
 keyword: "chiến lược trả lời ielts speaking part 3"
 cover: speaking
 coverAlt: "Phòng luyện Speaking của Lexkite với câu hỏi thảo luận chuyên sâu Part 3 và bài mẫu band cao"
-publishAt: 2027-01-25T08:23:00+07:00
+publishAt: 2027-05-07T19:56:00+07:00
 factChecked: 2026-11-03
 author: Lexkite
 status: ready

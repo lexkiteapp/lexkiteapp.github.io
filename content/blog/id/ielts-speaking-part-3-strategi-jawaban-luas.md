@@ -9,7 +9,7 @@ tags: [speaking, part-3, ielts]
 keyword: "ielts speaking part 3"
 cover: speaking
 coverAlt: "Ruang latihan Speaking Lexkite dengan pertanyaan diskusi mendalam Part 3 dan contoh jawaban band tinggi"
-publishAt: 2026-12-16T07:51:00+07:00
+publishAt: 2027-01-09T19:04:00+07:00
 factChecked: 2026-11-03
 author: Lexkite
 status: ready

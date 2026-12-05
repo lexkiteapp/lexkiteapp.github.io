@@ -9,7 +9,7 @@ tags: [salary-negotiation, business-english, workplace-communication, speaking]
 keyword: "ingilizce maaş pazarlığı"
 cover: path
 coverAlt: "Havacılık telemetri lideri ve insan kaynakları direktörü İngilizce maaş pazarlığı görüşmesinde şartları müzakere ediyor"
-publishAt: 2026-12-12T19:33:00+03:00
+publishAt: 2026-12-28T19:53:00+03:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

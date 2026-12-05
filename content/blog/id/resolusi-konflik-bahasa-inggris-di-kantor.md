@@ -9,7 +9,7 @@ tags: [conflict-resolution, business-english, workplace-communication, speaking]
 keyword: "resolusi konflik bahasa inggris di kantor"
 cover: path
 coverAlt: "Lexkite Panduan resolusi konflik bahasa Inggris di kantor dan strategi negosiasi kolaboratif"
-publishAt: 2026-12-22T09:35:00+07:00
+publishAt: 2027-01-27T08:09:00+07:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

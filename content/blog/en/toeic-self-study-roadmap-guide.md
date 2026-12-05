@@ -12,7 +12,7 @@ coverAlt: "Lexkite TOEIC exam practice interface showing mock exams and section-
 qualityScore: 91
 factChecked: 2026-11-05
 author: Lexkite
-publishAt: 2027-01-28T07:36:00+05:30
+publishAt: 2027-03-23T09:56:00+05:30
 status: ready
 quiz: [
   {

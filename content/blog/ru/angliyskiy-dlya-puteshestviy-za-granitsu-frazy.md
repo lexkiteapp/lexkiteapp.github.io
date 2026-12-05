@@ -9,7 +9,7 @@ tags: [travel-english, airport-phrases, hotel-english, conversation]
 keyword: "вежливые просьбы на английском"
 cover: phrases
 coverAlt: "Блокнот фраз и конструкций в Lexkite: добавление фраз, образцы текстов со структурами, метки"
-publishAt: 2026-12-21T07:16:00+03:00
+publishAt: 2027-01-24T09:00:00+03:00
 factChecked: 2026-11-11
 author: Lexkite
 qualityScore: 90

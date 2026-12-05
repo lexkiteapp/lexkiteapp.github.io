@@ -9,7 +9,7 @@ tags: [feedback, delovoy-angliyskiy, leadership, speaking]
 keyword: "обратная связь на английском"
 cover: path
 coverAlt: "Lexkite конструктивная обратная связь на английском языке в международной команде"
-publishAt: 2026-12-12T20:31:00+03:00
+publishAt: 2026-12-28T19:53:00+03:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

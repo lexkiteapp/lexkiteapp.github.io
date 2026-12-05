@@ -9,7 +9,7 @@ tags: [tu-vung, grammar-gaps-vi-plus, collocation, make-do]
 keyword: "phân biệt make và do"
 cover: practice-learn
 coverAlt: "Thẻ Học thông minh giới thiệu cụm come up with: nghĩa, định nghĩa tiếng Anh, ví dụ và mẹo nhớ"
-publishAt: 2027-01-24T20:28:00+07:00
+publishAt: 2027-05-04T08:33:00+07:00
 factChecked: 2026-10-26
 qualityScore: 90
 author: Lexkite

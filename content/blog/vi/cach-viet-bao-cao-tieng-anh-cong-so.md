@@ -9,7 +9,7 @@ tags: [bao-cao, business-english, viet-thu, cong-so]
 keyword: "cách viết báo cáo tiếng anh công sở"
 cover: path
 coverAlt: "Hướng dẫn cách viết báo cáo tiếng Anh công sở và cấu trúc văn bản doanh nghiệp"
-publishAt: 2027-01-22T07:19:00+07:00
+publishAt: 2027-04-28T21:47:00+07:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

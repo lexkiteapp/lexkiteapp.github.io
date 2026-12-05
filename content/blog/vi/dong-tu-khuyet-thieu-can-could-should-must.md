@@ -42,7 +42,7 @@ quiz: [
     explain: "Should have + V3 diễn tả tiếc nuối về việc đã không làm trong quá khứ."
   }
 ]
-publishAt: 2027-01-07T20:02:00+07:00
+publishAt: 2027-03-14T07:25:00+07:00
 ---
 **Động từ khuyết thiếu** (modal verbs) như *can, could, may, might, should, must* là những từ nhỏ nhưng thay đổi hẳn nghĩa và giọng điệu của câu. *You must call her* là mệnh lệnh; *You should call her* là lời khuyên; *You could call her* chỉ là một gợi ý. Người Việt thường nắm công thức rất nhanh nhưng dùng sai nghĩa, vì tiếng Việt gom nhiều nghĩa vào một chữ như "có thể" hay "phải". Bài này giúp bạn tách bạch từng nghĩa, kèm bài tập tự kiểm tra.
 

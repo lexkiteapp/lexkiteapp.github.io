@@ -9,7 +9,7 @@ tags: [networking, business-english, workplace-communication, speaking]
 keyword: "networking em inglês em conferências"
 cover: path
 coverAlt: "Lexkite profissionais de tecnologia discutindo networking em inglês em conferências internacionais"
-publishAt: 2026-12-30T20:48:00-03:00
+publishAt: 2027-02-20T07:05:00-03:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

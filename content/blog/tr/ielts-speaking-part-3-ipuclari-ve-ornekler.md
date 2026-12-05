@@ -9,7 +9,7 @@ tags: [ielts, ielts-speaking, part-3, exam-tips]
 keyword: "ielts speaking part 3 soru tipleri"
 cover: speaking
 coverAlt: "Lexkite Speaking odasında Part 1, 2 ve 3 konuları ve örnek sorular"
-publishAt: 2026-12-23T08:31:00+03:00
+publishAt: 2027-01-30T12:20:00+03:00
 factChecked: 2026-11-11
 author: Lexkite
 qualityScore: 90

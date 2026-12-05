@@ -9,7 +9,7 @@ tags: [small-talk, phasa-angkrit-thurakit, sonthana, thamma-ngan]
 keyword: "small talk ภาษาอังกฤษ"
 cover: path
 coverAlt: "ประโยคคุยเล่น small talk ภาษาอังกฤษ ในที่ทำงานและบริบทธุรกิจ"
-publishAt: 2026-12-16T20:29:00+07:00
+publishAt: 2027-01-09T19:04:00+07:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

@@ -9,7 +9,7 @@ tags: [small-talk, networking, conversacion, hablar]
 keyword: "small talk en inglés"
 cover: path
 coverAlt: "Infografía de small talk en inglés y conversación informal en el trabajo"
-publishAt: 2026-12-24T20:29:00-06:00
+publishAt: 2027-02-02T19:17:00-06:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

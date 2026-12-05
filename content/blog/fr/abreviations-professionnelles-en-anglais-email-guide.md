@@ -14,7 +14,7 @@ factChecked: 2026-11-03
 author: Lexkite
 status: ready
 coverArt: {mood: cheer, icon: pen}
-publishAt: 2026-12-09T12:57:00+01:00
+publishAt: 2026-12-19T09:37:00+01:00
 quiz: [
   {
     q: "Que signifie précisément l acronyme EOD dans la gestion des échéances professionnelles ?",

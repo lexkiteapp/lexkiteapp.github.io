@@ -14,7 +14,7 @@ factChecked: 2026-11-05
 author: Lexkite
 status: ready
 coverArt: {mood: cheer, icon: pen}
-publishAt: 2026-12-28T19:01:00+03:00
+publishAt: 2027-02-14T08:34:00+03:00
 quiz: [
   {
     q: "Коллега из Нью-Йорка пишет вам в Москву: «Please send the report by EOD Friday». Что надёжнее всего уточнить?",

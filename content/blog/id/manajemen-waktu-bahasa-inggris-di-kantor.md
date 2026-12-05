@@ -9,7 +9,7 @@ tags: [time-management, bahasa-inggris-bisnis, productivity, speaking]
 keyword: "manajemen waktu bahasa inggris di kantor"
 cover: path
 coverAlt: "Lexkite panduan praktis manajemen waktu bahasa Inggris di kantor dan negosiasi prioritas kerja"
-publishAt: 2026-12-17T20:51:00+07:00
+publishAt: 2027-01-12T09:41:00+07:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

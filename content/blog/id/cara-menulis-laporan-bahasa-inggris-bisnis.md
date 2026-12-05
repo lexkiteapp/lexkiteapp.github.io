@@ -9,7 +9,7 @@ tags: [laporan, business-english, menulis, kantor]
 keyword: "cara menulis laporan bahasa inggris"
 cover: path
 coverAlt: "Panduan cara menulis laporan bahasa Inggris bisnis dan struktur laporan korporat"
-publishAt: 2026-12-14T08:57:00+07:00
+publishAt: 2027-01-03T07:18:00+07:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

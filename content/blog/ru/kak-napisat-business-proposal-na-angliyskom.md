@@ -9,7 +9,7 @@ tags: [business-proposal, business-english, technical-writing, executive-summary
 keyword: "коммерческое предложение на английском"
 cover: path
 coverAlt: "Инженеры и руководители проектов обсуждают на совещании коммерческое предложение на английском языке"
-publishAt: 2026-12-13T08:19:00+03:00
+publishAt: 2026-12-31T09:25:00+03:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

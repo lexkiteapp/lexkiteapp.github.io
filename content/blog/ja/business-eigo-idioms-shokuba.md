@@ -9,7 +9,7 @@ tags: [idioms, business-english, shokuba, eitango]
 keyword: "ビジネス英語 イディオム"
 cover: path
 coverAlt: "職場で役立つビジネス英語イディオムとコーポレートコミュニケーション解説図"
-publishAt: 2026-12-24T07:10:00+09:00
+publishAt: 2027-02-02T19:17:00+09:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

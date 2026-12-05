@@ -9,7 +9,7 @@ tags: [conflict-resolution, business-english, workplace-communication, speaking]
 keyword: "कार्यस्थल पर अंग्रेजी में विवाद समाधान"
 cover: path
 coverAlt: "Lexkite टेलीकॉम और नेटवर्क इंजीनियर कार्यस्थल पर अंग्रेजी में विवाद समाधान और TKI मॉडल पर चर्चा करते हुए"
-publishAt: 2026-12-15T09:32:00+05:30
+publishAt: 2027-01-06T09:32:00+05:30
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

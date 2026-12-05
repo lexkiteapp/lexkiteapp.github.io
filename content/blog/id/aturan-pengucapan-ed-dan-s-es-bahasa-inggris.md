@@ -9,7 +9,7 @@ tags: [pronunciation, phonetics, ipa, speaking, b1]
 keyword: "pengucapan -ed dan -s/-es"
 cover: practice-speak
 coverAlt: "Latihan pelafalan berskor di Lexkite: satu frasa, tombol mikrofon untuk berbicara, dan penilaian berdasarkan suara"
-publishAt: 2026-12-27T12:39:00+07:00
+publishAt: 2027-02-11T09:50:00+07:00
 factChecked: 2026-11-11
 author: Lexkite
 qualityScore: 91

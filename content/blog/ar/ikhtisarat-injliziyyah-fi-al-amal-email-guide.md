@@ -9,7 +9,7 @@ tags: [business-english, workplace-communication, email-acronyms, vocabulary]
 keyword: "اختصارات إنجليزية في العمل"
 cover: phrases
 coverAlt: "دفتر العبارات والتراكيب في Lexkite: مكان لإضافة العبارات والجمل المفيدة وحفظها، ومنها جمل البريد التي تحتوي على اختصارات"
-publishAt: 2026-12-30T07:36:00+03:00
+publishAt: 2027-02-20T07:05:00+03:00
 factChecked: 2026-11-05
 author: Lexkite
 status: ready

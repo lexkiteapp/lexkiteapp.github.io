@@ -9,7 +9,7 @@ tags: [toeic, part-7, reading, time-management]
 keyword: "toeic part 7"
 cover: path
 coverAlt: "Peserta ujian melatih teknik membaca cepat TOEIC Part 7 dengan stopwatch dan pemindaian teks"
-publishAt: 2026-12-26T20:37:00+07:00
+publishAt: 2027-02-08T21:02:00+07:00
 factChecked: 2026-11-03
 author: Lexkite
 status: ready

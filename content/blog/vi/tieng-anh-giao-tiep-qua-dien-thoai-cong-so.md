@@ -9,7 +9,7 @@ tags: [dien-thoai, telephoning, tieng-anh-cong-so, speaking]
 keyword: "tiếng anh giao tiếp qua điện thoại"
 cover: path
 coverAlt: "Lộ trình học tiếng Anh giao tiếp qua điện thoại nơi công sở chuyên nghiệp trên Lexkite"
-publishAt: 2027-01-31T09:38:00+07:00
+publishAt: 2027-05-25T20:13:00+07:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

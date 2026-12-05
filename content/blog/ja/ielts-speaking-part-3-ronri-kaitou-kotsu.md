@@ -9,7 +9,7 @@ tags: [speaking, part-3, ielts]
 keyword: "ielts speaking part 3"
 cover: speaking
 coverAlt: "Lexkite SpeakingルームのIELTS Part 3深い議論質問と高得点模範解答"
-publishAt: 2027-01-03T19:55:00+09:00
+publishAt: 2027-03-04T20:25:00+09:00
 factChecked: 2026-11-03
 author: Lexkite
 status: ready

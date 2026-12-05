@@ -9,7 +9,7 @@ tags: [idioms, business-english, workplace, speaking]
 keyword: "business english idioms"
 cover: path
 coverAlt: "Comprehensive roadmap for mastering business English idioms and corporate jargon"
-publishAt: 2027-01-03T21:48:00+05:30
+publishAt: 2027-02-01T19:28:00+05:30
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

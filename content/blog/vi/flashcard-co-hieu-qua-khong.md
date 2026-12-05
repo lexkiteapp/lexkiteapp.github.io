@@ -13,7 +13,7 @@ coverArt: {mood: think, icon: pen}
 diagrams: [
   {id: d1, type: boxes, title: "Ba mức biết một từ", parts: [{t: "Nhận ra", r: "thấy là hiểu"}, {t: "Gợi lại", r: "tự nghĩ ra từ"}, {t: "Viết đúng", r: "gõ đủ từng chữ"}]}
 ]
-publishAt: 2027-01-03T09:03:00+07:00
+publishAt: 2027-03-02T19:28:00+07:00
 factChecked: 2026-10-24
 author: Lexkite
 status: ready

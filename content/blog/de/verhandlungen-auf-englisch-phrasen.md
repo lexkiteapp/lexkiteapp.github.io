@@ -9,7 +9,7 @@ tags: [verhandlungen, business-english, vertrieb, speaking]
 keyword: "verhandlungen auf englisch phrasen"
 cover: path
 coverAlt: "Lernpfad für Geschäftsverhandlungen auf Englisch und professionelle Kommunikation auf Lexkite"
-publishAt: 2026-12-10T12:06:00+01:00
+publishAt: 2026-12-22T19:53:00+01:00
 factChecked: 2026-11-01
 author: Lexkite
 status: ready

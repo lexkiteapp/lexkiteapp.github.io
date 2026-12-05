@@ -9,7 +9,7 @@ tags: [business-proposal, business-english, workplace-communication, writing]
 keyword: "cách viết business proposal tiếng anh"
 cover: path
 coverAlt: "Chuyên gia phát triển dự án công nghệ thảo luận cách viết Business Proposal tiếng Anh chuyên nghiệp cùng đối tác"
-publishAt: 2027-01-23T08:24:00+07:00
+publishAt: 2027-05-01T21:49:00+07:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

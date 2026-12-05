@@ -9,7 +9,7 @@ tags: [sentence-stress, intonation, pronunciation, speaking]
 keyword: "अंग्रेजी में सेंटेंस स्ट्रेस"
 cover: path
 coverAlt: "ध्वनि तरंग ग्राफिक्स की सहायता से अंग्रेजी में सेंटेंस स्ट्रेस और रिदम का अभ्यास करता छात्र"
-publishAt: 2026-12-20T12:46:00+05:30
+publishAt: 2027-01-21T07:33:00+05:30
 factChecked: 2026-11-02
 author: Lexkite
 status: ready
