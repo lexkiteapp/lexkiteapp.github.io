@@ -32,7 +32,7 @@
     if (old[1] && /^skill-/.test(old[1]) && name !== 'skill') parts.push(`<a href="#/skill/${old[1].slice(6)}">${SKN()[old[1].slice(6)] || t('Kỹ năng')}</a>`);
     return `<nav class="crumb small" aria-label="${t('Đường dẫn')}">${parts.join('<span aria-hidden="true">›</span>')}</nav>`;
   };
-  // Chuyển tab mượt bằng View Transitions API (0 KB, trình duyệt có sẵn); không hỗ trợ / giảm chuyển động → đổi trang thường
+  // View Transitions khi đổi tab (0 KB)
   let vtDone = null;
   App.afterRoute = name => { if (after0) after0(name); if (on()) rail(); if (vtDone) { vtDone(); vtDone = null; } };
   addEventListener('click', e => {
@@ -84,7 +84,7 @@
   // IELTS: điểm thi thử 4 kỹ năng mới nhất (kho mocks) thay cho ước tính trình độ
   const fillMock = root => { const ex = exam(); if ((ex !== 'ielts' && ex !== 'ieltsgt') || !window.Core || !Core.Store) return; Core.Store.get('mocks', []).then(m => { const x = (m || [])[0]; if (!x || x.overall == null) return; root.querySelectorAll('[data-ux1-exam] small').forEach(s => { s.textContent = s.textContent.replace(/^[^·]*/, t('Dự đoán ~{s}', { s: x.overall }) + ' '); }); }).catch(() => {}); };
 
-  // Chọn mục tiêu 1 chạm: chạm thẻ = kỳ thi + điểm phổ biến; chạm điểm = kỳ thi + điểm đó → vào bản đồ
+  // chọn mục tiêu 1 chạm
   function pick() {
     const ex = (App.EXAMS || {}), D = { ielts: t('Du học, định cư – 4 kỹ năng, band 0–9'), toeic: t('Công sở – Nghe & Đọc, 10–990 điểm'), toefl: t('Du học Mỹ – bản 2026, band 1–6'), general: t('Giao tiếp & nền tảng, chưa thi chứng chỉ') };
     const name = k => (k === 'general' ? t('Giao tiếp') : (ex[k] || {}).short || k);
@@ -191,7 +191,7 @@
         fillMock(box || document); }); };
       const demoNote = root => { if (!demo) return; const s = document.createElement('p'); s.className = 'sr-only'; s.setAttribute('role', 'status'); s.textContent = t('Bài thử (không lưu tiến độ)'); root.prepend(s); if (App.toast) App.toast(t('Bài thử (không lưu tiến độ)')); };
       const toCur = root => { const cur = root.querySelector('[data-cur]'); if (cur && cur.getBoundingClientRect().bottom > innerHeight - 160) try { cur.scrollIntoView({ block: 'center' }); } catch (e) { /* bỏ qua */ } };
-      const TCH = { pose: 'point', size: 'm', lazy: false, hip: true, ground: false }; // ground:false → bệ = var(--bg); thẻ hiện tại đặt --bg = --surface (path.json) → bệ cùng màu mặt thẻ, không lộ bệ xám
+      const TCH = { pose: 'point', size: 'm', lazy: false, hip: true, ground: false }; // ground:false → bệ = var(--bg)
       const tp = { P, at, n, Q, unitAt, check, can: CAN(), kmin: KMIN, tch: () => Chars.slot('ama', TCH), guide, toCur, render: x => ST2.path(Object.assign({ hdr: ST2.hdr(), tabs: [] }, x)).main };
       // 🏠 Home v2 "Hôm nay": lộ trình = đúng một component PathTrail (thu gọn chặng hiện tại, mở rộng thêm hàng)
       if (ST2.today) return home2({ demo, fresh, Q, P, at, n, u, nodes, tp, xpTo, nxMin, guide, demoNote, toCur });
@@ -222,9 +222,9 @@
   const goalLeftOf = (rv, goal, total) => (rv >= goal ? t('Đã đạt mục tiêu ngày') : total >= goal - rv ? t('Còn {n} thẻ', { n: goal - rv }) : total > 0 ? t('{n} đến hạn', { n: total }) : t('Không còn thẻ đến hạn'));
   // </goal-left>
   const mockOverall = async () => { const ex = exam(); if ((ex !== 'ielts' && ex !== 'ieltsgt') || !window.Core || !Core.Store) return ''; try { const m = await Core.Store.get('mocks', []), x = (m || [])[0]; return x && x.overall != null ? String(x.overall) : ''; } catch (e) { return ''; } };
-  const lgInvite = () => ({ tier: t('Giải đấu'), rank: t('Tham gia ngay'), zone: '', left: '' }); // chưa tham gia: thẻ vẫn hiện (lối vào duy nhất của Giải đấu trên Hôm nay), giữ chỗ để không nhảy bố cục
+  const lgInvite = () => ({ tier: t('Giải đấu'), rank: t('Tham gia ngay'), zone: '', left: '' }); // chưa tham gia: thẻ vẫn hiện, giữ chỗ
   const lgGet = () => { try { return JSON.parse(ls.get('lk.ux1.lg') || 'null'); } catch (e) { return null; } };
-  // Dữ liệu dùng chung cho Hôm nay + cột phải: số liệu đầu trang, kỳ thi, kế hoạch hôm nay, chuỗi 7 ngày, giải đấu (bộ nhớ đệm lần trước)
+  // dữ liệu chung Hôm nay + cột phải
   async function homeBase() {
     const st = state, se = st.settings || {}, g = st.game || {}, k = window.Core && Core.todayKey ? Core.todayKey() : '', rv = ((st.stats || {}).days || {})[k] || 0, goal = se.dailyGoal || 20;
     const ex = exam(), Xe = (App.EXAMS || {})[ex] || { short: 'IELTS' }, tg = target(), cur = (await mockOverall()) || current(ex), pc = pctOf(ex, cur, tg), left = se.goal && se.goal.date ? Core.daysTo(se.goal.date) : 0;
@@ -268,19 +268,19 @@
     on('menu', () => App.accountMenu()); // một menu tài khoản chung (app.js)
     const src = el('notifBadge'), dots = root.querySelectorAll('[data-notif-badge]'); if (src && dots.length) { const sync = () => dots.forEach(d => { d.textContent = src.textContent; d.className = src.hidden ? 'hidden' : 'notif-dot'; }); sync(); const o = new MutationObserver(sync); o.observe(src, { attributes: true, childList: true, characterData: true, subtree: true }); if (App.onCleanup) App.onCleanup(() => o.disconnect()); } };
   const langBtn = root => root.querySelectorAll('[data-act="lang"]').forEach(b => b.addEventListener('click', e => { e.preventDefault(); UI.modal(`<div class="ux1-lang"><h2>${t('Chọn ngôn ngữ giao diện')}</h2><p>${App.langPicker ? App.langPicker() : ''}</p></div>`); }));
-  // Gắn khung Hôm nay MỘT chỗ (home2 + App.todayTL)
+  // khung Hôm nay chung (home2 + todayTL)
   function mountToday(d, k, lost, mood) {
     k = k || (DSK() && ST2['today-desk'] ? 'today-desk' : 'today');
     const root = ST2.mount(view, k, d, null);
     sayIn(root, d.say, lost, mood);
-    if (ST2.shell) root.insertAdjacentHTML('beforeend', ST2.shell(Object.assign({ hdr: ST2.hdr(), tabs: ST2.tabs('home') }, d)).nav); // thanh tab CHUNG (5 tab), thay thanh tab riêng của mẫu
+    if (ST2.shell) root.insertAdjacentHTML('beforeend', ST2.shell(Object.assign({ hdr: ST2.hdr(), tabs: ST2.tabs('home') }, d)).nav);
     if (k === 'today-desk') { const lb = document.getElementById('langBtn'); if (lb && lb.offsetParent) root.querySelectorAll('[data-act="lang"]').forEach(x => x.remove()); }
     prune(root); langBtn(root); headBtns(root);
-    if (window.Target && Target.LANGS.length > 1) App.need('tlpick').then(() => window.TLPick && TLPick.head(root)).catch(() => {}); // cờ ngôn ngữ đang học cạnh nút ngôn ngữ giao diện
-    root.querySelectorAll(`[data-href="${(d.k || {}).href}"]`).forEach(x => x.classList.add('lsn-start', 'ux1-go')); // nút Bắt đầu chính = móc chung (lộ trình v1 cũng có) cho test/gác bố cục
+    if (window.Target && Target.LANGS.length > 1) App.need('tlpick').then(() => window.TLPick && TLPick.head(root)).catch(() => {});
+    root.querySelectorAll(`[data-href="${(d.k || {}).href}"]`).forEach(x => x.classList.add('lsn-start', 'ux1-go'));
     return root;
   }
-  // 🌍 Hôm nay ngôn ngữ đích (day-ui.js): CÙNG khung + homeBase (chuỗi, XP, mục tiêu, tuần); bên gọi đưa k/p/r/q/say/teacher/pathHtml. Không ST2.today → null (bản cũ)
+  // 🌍 Hôm nay ngôn ngữ đích (day-ui.js), cùng khung + homeBase
   App.todayTL = async o => {
     if (!on() || !self.ST2 || !ST2.today) return null;
     const tok = location.hash, b = await homeBase(); if (location.hash !== tok) return null;
@@ -302,10 +302,10 @@
     const lost = !fresh && App.streakLost ? App.streakLost() : 0;
     const say = lost ? t('{g} Không sao đâu, ai cũng có ngày bận. Hôm nay mình bắt đầu lại cùng nhau nhé!', { g: greet }) : b.p.left ? t('{g} Hôm nay còn {a} việc trong kế hoạch.', { g: greet, a: b.p.left }) : all ? t('{g} Hôm nay có {b} từ cần ôn.', { g: greet, b: all }) : t('{g} Bạn đã xong kế hoạch hôm nay – tuyệt vời!', { g: greet });
     // teacher-pose-map: Ama sau bệ – người mới vẫy chào (wave), đang học vòng nghỉ (idle, happy)
-    const tch = fresh => Chars.slot('ama', Object.assign(fresh ? { pose: 'wave', clip: true, loop: 6000 } : lost ? { pose: 'empathy' } : { pose: 'happy', idle: true }, { size: 'm', hip: true, lazy: false, style: 'margin-left:auto' })); // hip: lộ tới hông như mẫu streak (chủ 06/11) · sát bong bóng: khung cắt rộng 1,4 khung-cao lòi mép màn 360 px nếu căn giữa ô 120 px
+    const tch = fresh => Chars.slot('ama', Object.assign(fresh ? { pose: 'wave', clip: true, loop: 6000 } : lost ? { pose: 'empathy' } : { pose: 'happy', idle: true }, { size: 'm', hip: true, lazy: false, style: 'margin-left:auto' })); // hip: lộ tới hông (chủ 06/11)
     const d = Object.assign(b, { ini, say: `“${say}”`, xpReady: xpTo ? t('+{x} XP tới mốc kiểm tra', { x: xpTo }) : '', teacher: tch(fresh), pathHtml, unitName: u.name,
       k: { unit: t('Chặng học {n}', { n: u.no }) + ' · ' + u.name, of: t('Bài {a}/{b}', { a: Math.min(at + 1, P.length), b: P.length }), title: (trail.rows.find(r => r.v === 'cur') || nodes[at] || {}).label || t('Bài học'), mins: t('{n} phút', { n: nxMin }), lvl: u.id === 'start' ? 'A1–A2' : CEFR[Math.max(2, Math.min(4, level()))], pct: Math.round(at / P.length * 100), href: `#/lesson/go${Q}`,
-        words: ws.length ? `${esc(t('Bạn sẽ học {n} từ:', { n: ws.length }))} ${ws.map(w => `<span class="font-black lt:text-[#17595A] dk:text-[#2BA39A]">${esc(w.word)}</span>`).join(', ')}` : KDESC[kind] ? esc(t(KDESC[kind])) : '' }, // bài không dạy danh sách từ (truyện/radio/kiểm tra) vẫn có 1 dòng nói rõ sẽ làm gì – thẻ đủ cấu trúc mẫu Stitch
+        words: ws.length ? `${esc(t('Bạn sẽ học {n} từ:', { n: ws.length }))} ${ws.map(w => `<span class="font-black lt:text-[#17595A] dk:text-[#2BA39A]">${esc(w.word)}</span>`).join(', ')}` : KDESC[kind] ? esc(t(KDESC[kind])) : '' }, // bài không có từ vẫn có 1 dòng mô tả
       r: { due, title: t('{n} từ đang phai dần', { n: due }), sub: t('Ôn ngay ({m} phút)', { m: Math.max(1, Math.ceil(due / 6)) }) },
       q: { mistN: mist, mist: t('{n} cần sửa', { n: mist }), mistHref: mist ? '#/mistakes?retry=1' : '#/mistakes', dueN: due, due: t('{n} đến hạn', { n: due }), dueHref: all ? '#/review' : '#/quick' },
       s: stories.slice(0, DSK() ? 3 : 2), mock: MOCK[b.ex] || '#/mock', story: stories[0] ? stories[0].href : '#/lesson/go' });
@@ -317,7 +317,7 @@
       d.pathSec = picked() ? `<section class="v2-hpath" data-blk="path">${pathHtml}</section>` : ''; // chưa chọn mục tiêu → chưa có lộ trình (bước 1)
     }
     if (!fresh) oneReview(d);
-    const root = mountToday(d, fresh ? 'today-new' : null, lost, fresh ? 'greet' : lost ? 'review' : !b.p.left && !due ? 'goal' : due ? 'review' : 'plan'); // người mới chào · xong kế hoạch khen · có từ cần ôn khuyến khích (không dọa) · còn việc chỉ nút Bắt đầu
+    const root = mountToday(d, fresh ? 'today-new' : null, lost, fresh ? 'greet' : lost ? 'review' : !b.p.left && !due ? 'goal' : due ? 'review' : 'plan'); // mood theo trạng thái
     if (!fresh && !demo && !/[?&]sandbox=1/.test(location.href)) { const mn = root.querySelector('main'); if (mn) mn.insertAdjacentHTML('beforeend', `<a class="btn ux1-sc30" href="#/score" data-sc30 style="display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;margin:12px 16px 0">${ic('mic')} ${t('Thử thách nói 30 giây')}</a>`); } // 🎤 lối vào gọn cuối Hôm nay (docs/specs/score-card.md): chỉ người đã học, không chen vào người mới/bài thử
     root.querySelectorAll('[data-act="path"]').forEach(x => x.addEventListener('click', e => { e.preventDefault(); const c = root.querySelector('[data-cur]'); if (c) try { c.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); } catch (er) { /* bỏ qua */ } }));
     o.demoNote(root); o.guide(root);
@@ -335,7 +335,7 @@
     if (document.body.classList.contains('focus') || !matchMedia('(min-width: 1024px)').matches) { r.innerHTML = ''; return; }
     const promo = `<section class="card ux1-promo"><a class="btn sm" data-get-app="rail" hidden href="#/me">${ic('smartphone')} ${t('Tải app')}</a><a class="btn sm" data-ext-cta="rail" hidden href="#/me">${ic('puzzle')} ${t('Thêm vào Chrome')}</a></section>`;
     const tail = () => { if (App.getApp) App.getApp(r).then(() => { if (window.LKExt) LKExt.scan(r); }).catch(() => {}); };
-    if (self.ST2 && ST2['today-rail']) { // 🎨 Stitch v2 cột phải (mẫu desk Home v2): số liệu · kế hoạch hôm nay · kỳ thi · giải đấu · chuỗi 7 ngày + thẻ giải đấu cũ (khách/chưa tham gia) + tải app/tiện ích
+    if (self.ST2 && ST2['today-rail']) { // 🎨 Stitch v2 cột phải (desk Home v2)
       const tok = r.dataset.tok = String(Date.now() + Math.random());
       homeBase().then(b => { if (r.dataset.tok !== tok || !document.body.contains(r)) return;
         const o = ST2['today-rail'](b);
