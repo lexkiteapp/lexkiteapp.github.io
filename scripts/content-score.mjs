@@ -88,7 +88,7 @@ const pen = (v, free, k) => Math.max(0, 100 - Math.max(0, v - free) * k); // ≤
 // ---------- Ngôn ngữ đích (content/target/<tl>): chuẩn A1→B2 cố định, độ phủ × tỉ lệ từ qua cổng (đủ 15 nghĩa + IPA + ví dụ + điểm giám khảo ≥ 4) ----------
 // Trục này KHÔNG vào "Tổng" (tránh kéo sàn Tổng cũ); có sàn riêng "target" (+ "target:<tl>") chỉ tăng. Mọi ngôn ngữ cùng một chuẩn → ja/ko/pt thua es/fr là đo thật.
 // TL_AVG = ngôn ngữ vào trung bình "target" (sàn cũ giữ nguyên nghĩa); khóa mới có sàn riêng target:<tl>, vào trung bình khi đã đạt
-const TL_AVG = ['es', 'fr', 'ja', 'ko', 'pt'], TLS = [...TL_AVG, 'de'], TSTD = { words: 3000, grammar: 165, drills: 495, cando: 150, calls: 24, pron: 8, placement: 40 };
+const TL_AVG = ['es', 'fr', 'ja', 'ko', 'pt'], TLS = [...TL_AVG, 'de', 'zh', 'fi'], TSTD = { words: 3000, grammar: 165, drills: 495, cando: 150, calls: 24, pron: 8, placement: 40 };
 const jr = p => { try { return JSON.parse(rd(p)); } catch { return null; } };
 const TLM = {};
 for (const tl of TLS) {
@@ -164,6 +164,8 @@ const AREAS = {
   'target:ja': { name: 'Đích ja', err: 0, items: Math.max(1, TLM.ja.wordsAll), parts: tlParts('ja') },
   'target:ko': { name: 'Đích ko', err: 0, items: Math.max(1, TLM.ko.wordsAll), parts: tlParts('ko') },
   'target:de': { name: 'Đích de', err: 0, items: Math.max(1, TLM.de.wordsAll), parts: tlParts('de') },
+  'target:zh': { name: 'Đích zh', err: 0, items: Math.max(1, TLM.zh.wordsAll), parts: tlParts('zh') },
+  'target:fi': { name: 'Đích fi', err: 0, items: Math.max(1, TLM.fi.wordsAll), parts: tlParts('fi') },
   'target:pt': { name: 'Đích pt', err: 0, items: Math.max(1, TLM.pt.wordsAll), parts: tlParts('pt') },
   'parity:es': { name: 'Ngang EN es', err: 0, items: Math.max(1, TLM.es.wordsAll), parts: parityParts('es') },
   'parity:fr': { name: 'Ngang EN fr', err: 0, items: Math.max(1, TLM.fr.wordsAll), parts: parityParts('fr') },

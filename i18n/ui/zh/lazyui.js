@@ -958,6 +958,8 @@
 "Đã thêm {n} từ tiếng Hàn vào Sổ từ":"已将 {n} 个韩语单词加入你的单词本",
 "Đã thêm {n} từ tiếng Nhật vào Sổ từ":"已将 {n} 个日语单词加入你的单词本",
 "Đã thêm {n} từ tiếng Pháp vào Sổ từ":"已将 {n} 个法语单词加入你的单词本",
+"Đã thêm {n} từ tiếng Phần Lan vào Sổ từ":"已将 {n} 个芬兰语单词添加到你的单词本",
+"Đã thêm {n} từ tiếng Trung vào Sổ từ":"已将 {n} 个中文单词添加到你的单词本",
 "Đã thêm {n} từ tiếng Tây Ban Nha vào Sổ từ":"已将 {n} 个西班牙语单词加入你的单词本",
 "Đã thêm {n} từ tiếng Đức vào Sổ từ":"已将 {n} 个德语单词加入你的单词本",
 "Đã tạo bộ “{d}” với {n} thẻ":"用{n}张牌创建了牌组“{d}”",
