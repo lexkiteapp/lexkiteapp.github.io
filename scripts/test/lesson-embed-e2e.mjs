@@ -6,6 +6,7 @@
 import fs from 'node:fs'; import path from 'node:path';
 import { chromium } from 'playwright';
 import { serve, scan, settle, MIME } from './ux-guard-lib.mjs';
+import { apiOffline } from './lib/api-offline.mjs';
 const [ROOT = 'web', FIX = 'out/lv-fixture', OUT = 'out/lesson-embed'] = process.argv.slice(2);
 fs.mkdirSync(OUT, { recursive: true });
 const EMB = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/videos.json'), 'utf8')).embeds || [];
@@ -13,7 +14,7 @@ if (!EMB.length) { console.log('✗ web/data/videos.json không có embeds'); pr
 const ID = EMB[0].id;
 const CONFIGS = [[390, 'light', 'vi'], [360, 'dark', 'ar'], [1366, 'light', 'en'], [1920, 'dark', 'ja']];
 const OPT = { roots: ['#view', '#lsnFoot'], layers: true, cover: true };
-const browser = await chromium.launch({ channel: process.env.PW_CHANNEL || 'chrome' });
+const browser = apiOffline(await chromium.launch({ channel: process.env.PW_CHANNEL || 'chrome' }));
 const found = {}, errs = [], seen = [];
 
 // mp4 cần Range (tua) → 206; CORS cho <video crossorigin> + fetch chương

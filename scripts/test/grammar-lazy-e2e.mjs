@@ -1,7 +1,8 @@
 // Trình duyệt thật: bài A1/C2 nạp lười (web/cpack/grammar) – danh sách có bài, mở thẳng #/grammar/<id> khi nguội thì có nội dung, không lỗi JS, không tải gói khi chỉ mở danh sách.
 // Dùng: node scripts/test/grammar-lazy-e2e.mjs <base>   (.github/workflows/grammar-lazy-e2e.yml)
 import { chromium } from 'playwright';
-const BASE = (process.argv[2] || 'http://localhost:8080').replace(/\/$/, ''), errs = [], browser = await chromium.launch();
+import { apiOffline } from './lib/api-offline.mjs';
+const BASE = (process.argv[2] || 'http://localhost:8080').replace(/\/$/, ''), errs = [], browser = apiOffline(await chromium.launch());
 const open = async () => { const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, isMobile: true }), page = await ctx.newPage(), reqs = []; page.on('pageerror', e => errs.push(e.message)); page.on('request', r => reqs.push(r.url())); return { ctx, page, reqs }; };
 const url = r => `${BASE}/app/?sandbox=1&hl=vi#/${r}`, lazy = (reqs, f) => reqs.some(u => u.includes('cpack/grammar/' + f));
 const list = await open();

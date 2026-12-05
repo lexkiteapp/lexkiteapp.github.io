@@ -9,6 +9,7 @@
 // Dùng: node scripts/test/stitch-refs-qc.mjs [brand/stitch/v2q] [out/stitch-quality-qc]   (CI: .github/workflows/stitch-quality-qc.yml)
 import fs from 'node:fs'; import path from 'node:path'; import { execFileSync } from 'node:child_process'; import { chromium } from 'playwright';
 import { textBoxes, contrastMiss, brightShare } from '../lib/pixel-contrast.mjs';
+import { apiOffline } from './lib/api-offline.mjs';
 const [SRC = 'brand/stitch/v2q', OUT = 'out/stitch-quality-qc'] = process.argv.slice(2).filter(a => !a.startsWith('--'));
 // --strict-layout (kho v3): tràn ngang + vùng chạm < 44px là LỖI; kho cũ chỉ ghi vào info (cảnh báo) cho tới khi sửa xong.
 const STRICT = process.argv.includes('--strict-layout'), TAP = 44;
@@ -23,7 +24,7 @@ for (const s of SURF) { const f = path.join(SRC, s, '.index.txt'); if (!fs.exist
     if (!/^\S+ [0-9a-f]{32} [0-9a-f]{32} (DESKTOP|MOBILE) /.test(l)) { console.error(`✗ ${s}/.index.txt: dòng hỏng (ghi chú có xuống dòng?) "${l.slice(0, 60)}" – sửa bằng scripts/stitch/import-v3.mjs`); process.exitCode = 1; continue; }
     const [head] = l.split(' | '), [page, , , dev, verdict, ...flags] = head.split(/\s+/);
     if (GATED(verdict) || ALL) rows.push({ s, page, gated: GATED(verdict), w: dev === 'DESKTOP' ? 1280 : 390, teacher: flags.includes('teacher-slot') }); } }
-const browser = await chromium.launch(), report = [];
+const browser = apiOffline(await chromium.launch()), report = [];
 for (const r of rows) { const res = { surface: r.s, page: r.page, gated: r.gated, fails: [], info: {} }, words = {};
   for (const m of ['light', 'dark']) { const f = path.join(SRC, r.s, `${r.page}-${m}.html`); if (!fs.existsSync(f)) { res.fails.push(`${m}: thiếu file`); continue; }
     const sv = fs.readFileSync(f, 'utf8').match(/<svg[^>]*?\swidth="(\d+)"[^>]*?\sheight="(\d+)"/); // ảnh tĩnh SVG: khung = đúng cỡ ảnh (không tính lề trắng)

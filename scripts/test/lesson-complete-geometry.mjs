@@ -6,6 +6,7 @@
 import fs from 'node:fs'; import path from 'node:path';
 import { chromium } from 'playwright';
 import { serve, SEED } from './stitch-screens.mjs';
+import { apiOffline } from './lib/api-offline.mjs';
 const ROOT = path.resolve(process.argv[2] || 'web'), OUT = process.argv[3] || 'out/lesson-complete'; fs.mkdirSync(OUT, { recursive: true });
 let fails = 0, total = 0; const ok = (c, m) => { total++; if (!c) { fails++; console.error('✗', m); } else console.log('✓', m); };
 
@@ -62,7 +63,7 @@ const CASES = [ // [tên, khung nhìn, giao diện, ngôn ngữ, sai mỗi n câ
   ['m375-sang-vi-banphim', { width: 375, height: 812 }, 'light', 'vi', 0, true],
 ];
 
-const browser = await chromium.launch();
+const browser = apiOffline(await chromium.launch());
 for (const [name, vp, scheme, lang, wrongEvery, kbd] of CASES) {
   const ctx = await browser.newContext({ viewport: vp, deviceScaleFactor: 1, colorScheme: scheme, serviceWorkers: 'block' }); await serve(ctx, ROOT);
   await ctx.addInitScript(() => { window.__cls = 0; window.__armed = false; // CLS chỉ tính từ lúc màn kết hiện

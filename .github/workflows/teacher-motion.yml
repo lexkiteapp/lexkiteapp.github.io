@@ -87,6 +87,8 @@ jobs:
           sparse-checkout: |
             web
             scripts/test
+            scripts/media
+            scripts/lib
       - name: Ảnh trước (không chặn)
         if: inputs.before != '' || github.event_name == 'pull_request'
         continue-on-error: true
