@@ -11,7 +11,7 @@ const AFTER = (process.argv[2] || 'http://localhost:8080').replace(/\/$/, ''), B
 fs.mkdirSync(OUT, { recursive: true });
 const TLS = [...fs.readFileSync('web/js/target.js', 'utf8').matchAll(/^ {4}([a-z]{2}): \{ em: [^\n]*?home: '#\/practice\/([a-z]{2})d'/gm)].map(m => m[1]);
 if (!TLS.length) { console.error('✗ không đọc được ngôn ngữ nào có home trong web/js/target.js'); process.exit(1); }
-const SIZES = { 390: { width: 390, height: 844, isMobile: true, deviceScaleFactor: 2 }, 768: { width: 768, height: 1024, deviceScaleFactor: 1 } };
+const SIZES = { 390: { width: 390, height: 844, isMobile: true, deviceScaleFactor: 2 }, 768: { width: 768, height: 1024, deviceScaleFactor: 1 }, 1280: { width: 1280, height: 900, deviceScaleFactor: 1 } };
 const browser = apiOffline(await chromium.launch());
 const report = { shots: [], errors: [], overflow: [], missing: [], legacyGrid: [] };
 async function shot(tag, base, tl, w, scheme, lang, extra) {
@@ -31,6 +31,10 @@ async function shot(tag, base, tl, w, scheme, lang, extra) {
   if (tag === 'after') {
     const st = await page.evaluate(() => ({ shell: !!document.querySelector(':is(.v2s-today, .v2s-today-desk) > .tp-hub') && !document.body.classList.contains('focus') && document.querySelectorAll('nav a[data-tab]').length >= 5, cta: !!document.querySelector('.tp-hub [data-cont]'), plan: document.querySelectorAll('.tp-hub [data-blk="plan"] a, .tp-hub [data-blk="plan"] [data-href]').length, emoji: /[🔤📘🎧📞🏅🎯🔒▶↺]/u.test((document.querySelector('.tp-hub') || document.body).innerText), weeks: document.querySelectorAll('details.tp-w').length, openWeeks: document.querySelectorAll('details.tp-w[open]').length, grid: document.querySelectorAll('a.chip[href*="d?d="]').length, over: document.documentElement.scrollWidth - window.innerWidth }));
     if (!st.shell || !st.cta || st.plan < 2 || st.emoji || st.weeks < 2 || !st.openWeeks) report.missing.push(`${name}: ${JSON.stringify(st)}`);
+    if (w >= 1024) { // cột phải desktop theo ngôn ngữ đích: kế hoạch của lộ trình ngày, không thẻ/tên kỳ thi tiếng Anh
+      const rl = await page.evaluate(() => { const r = document.getElementById('ux1Rail'), x = r ? r.innerText : ''; return { plan: !!(r && r.querySelector('[data-blk="plan"]')), exam: !!(r && r.querySelector('[data-blk="exam"]')), en: /IELTS|TOEIC|TOEFL/.test(x), same: !!(r && [...document.querySelectorAll('.tp-hub [data-blk="plan"] [data-href], .tp-hub [data-blk="plan"] a')].some(a => a.innerText.trim() && x.includes(a.innerText.trim().split('\n')[0]))) }; });
+      if (!rl.plan || rl.exam || rl.en || !rl.same) report.missing.push(`${name} cột phải: ${JSON.stringify(rl)}`);
+    }
     if (st.grid) report.legacyGrid.push(`${name}: ${st.grid} ô cũ`);
     if (w === 390 && st.over > 2) report.overflow.push(`${name}: +${st.over}px`);
   }
@@ -43,9 +47,12 @@ for (const tl of TLS) {
   }
   await shot('after', AFTER, tl, 390, 'dark', 'en', 'wk');
   await shot('after', AFTER, tl, 390, 'dark', 'ar');
+  if (BEFORE) await shot('before', BEFORE, tl, 1280, 'dark', 'vi');
+  await shot('after', AFTER, tl, 1280, 'dark', 'vi'); // desktop: cột phải theo ngôn ngữ đích
   await shot('after', AFTER, tl, 390, 'light', 'vi', 'fs125'); // cỡ chữ 125 % + chế độ sáng + câu tiếng Việt (tên ngôn ngữ theo giao diện)
 }
-for (const scheme of ['light', 'dark']) await shot('en', AFTER, 'en', 390, scheme, 'en'); // ảnh đặt cạnh: Hôm nay tiếng Anh cùng khung
+for (const scheme of ['light', 'dark']) await shot('en', AFTER, 'en', 390, scheme, 'en');
+await shot('en', AFTER, 'en', 1280, 'dark', 'vi'); // ảnh đặt cạnh: Hôm nay tiếng Anh cùng khung
 await browser.close();
 fs.writeFileSync(`${OUT}/report.json`, JSON.stringify(report, null, 2));
 console.log(`tl ${TLS.join(',')} · ảnh ${report.shots.length} · lỗi JS ${report.errors.length} · thiếu ${report.missing.length} · lưới cũ ${report.legacyGrid.length} · tràn ngang ${report.overflow.length}`);
