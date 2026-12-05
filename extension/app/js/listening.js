@@ -48,7 +48,7 @@
 
   // ================= TRÌNH PHÁT =================
   // Hàng đợi: mỗi phần tử là 1 dòng thoại / lời dẫn / khoảng lặng; onLine(i) để tô sáng transcript
-  // Giọng Kokoro tạo sẵn (js/listen/kvoice.js + cpack/audio/audio-index*.js): ưu tiên file mp3 chất lượng cao, thiếu file/lỗi mạng → giọng của máy
+  // Giọng Kokoro tạo sẵn (js/listen/kvoice.js + audio-index.js): ưu tiên file mp3 chất lượng cao, thiếu file/lỗi mạng → giọng của máy
   // mp3 ở kho media ngoài (infra/media-repos.json) qua audio.lexkite.com; UI.audioUrl tự lùi về Pages kho m2 rồi gốc cũ sau lỗi (audioFail)
   const aUrl = k => window.audioUrl ? window.audioUrl(k) : 'https://audio.lexkite.com/audio/l/' + k + '.mp3';
   let audioDown = 0;
