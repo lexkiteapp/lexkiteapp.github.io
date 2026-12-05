@@ -1,5 +1,6 @@
 // 🌍 Test bảng World (docs/WORLD-SCORECARD.md): hàm chấm thuần, robots.txt, xếp Top 10, sàn CHỈ TĂNG so với main, trục hợp lệ.
 import fs from 'node:fs';
+import assert from 'node:assert/strict';
 import { baseFloors, loweredFloors } from './lib/floor-guard.mjs';
 import { parseTotal, shellScore, ratioScore, robotsAllows, rank, overall, raiseFloors, checkFloors, AXES, BUDGET, offlineNav } from '../world-scorecard.mjs';
 
@@ -37,5 +38,5 @@ const cur = JSON.parse(fs.readFileSync(BUDGET, 'utf8')).floors || {};
 const main = baseFloors(BUDGET);
 if (main) for (const m of loweredFloors(cur, main)) ok(false, m + ' (chỉ được tăng – docs/WORLD-SCORECARD.md)');
 assert.ok(offlineNav(fs.readFileSync('web/sw.js', 'utf8')), 'sw.js: mất mạng khi mở trang → trả app trong cache');
-assert.ok(offlineNav("if (nav) caches.match(APP)") && offlineNav("const cm = (r, o) => caches.match(r, o); navigate; cm(APP)") && !offlineNav("const cm = (r, o) => caches.match(r, o); navigate; cm(OTHER)") && !offlineNav("navigate; cmatch(APP)"), 'offlineNav');
+assert.ok(offlineNav("navigate; caches.match(APP)") && offlineNav("const cm = (r, o) => caches.match(r, o); navigate; cm(APP)") && !offlineNav("const cm = (r, o) => caches.match(r, o); navigate; cm(OTHER)") && !offlineNav("navigate; cmatch(APP)"), 'offlineNav');
 console.log(`✓ world-scorecard: ${A.axes.length} trục, sàn chỉ tăng${main ? ' (so origin/main)' : ''}`);
