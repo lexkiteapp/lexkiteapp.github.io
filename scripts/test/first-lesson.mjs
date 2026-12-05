@@ -46,4 +46,9 @@ for (let i = 0; i < 5; i++) {
   await tick(760);
 }
 ok(won === 1, 'xong 5 câu → save đúng 1 lần'); ok(!w.localStorage.getItem('vb.firstLessonDone'), 'không đặt cờ bài đầu');
+// 05/12: bundle 'firstlesson' nạp js/i18n/<lang>/firstlesson.js nhưng nhóm chưa khai trong LAZY và chưa có nguồn dịch → 404 trên live cho 13 ngôn ngữ (health e2e #1680)
+{ const fs = await import('node:fs'), { LANGS, LAZY, loadSrc, loadDictFile } = await import('../lib/i18n-pack.mjs'), keys = Object.keys(loadDictFile('web/js/i18n/en/firstlesson.js')).sort();
+  if (!LAZY.includes('firstlesson')) throw new Error('firstlesson thiếu trong LAZY (scripts/build-i18n.sh)');
+  for (const l of LANGS) { const have = Object.keys(loadSrc(l, 'firstlesson')).sort(); if (keys.join('|') !== have.join('|')) throw new Error(`i18n/ui/${l}/firstlesson.js thiếu/thừa khóa`); }
+  console.log(`✓ first-lesson: ${LANGS.length} ngôn ngữ đủ ${keys.length} chuỗi`); }
 console.log(fails ? `✗ ${fails}/${n}` : `✓ first-lesson ${n} kiểm tra`); process.exit(fails ? 1 : 0);
