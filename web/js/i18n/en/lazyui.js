@@ -400,6 +400,8 @@ Khóa khung app cần ngay → để ở nhóm gốc hoặc en/xcore.js; scripts
 'Đã thêm {n} từ tiếng Nhật vào Sổ từ': 'Added {n} Japanese words to your word list',
 'Đã thêm {n} từ tiếng Hàn vào Sổ từ': 'Added {n} Korean words to your word list',
 'Đã thêm {n} từ tiếng Đức vào Sổ từ': 'Added {n} German words to your word list',
+'Đã thêm {n} từ tiếng Phần Lan vào Sổ từ': 'Added {n} Finnish words to your word list',
+'Đã thêm {n} từ tiếng Trung vào Sổ từ': 'Added {n} Chinese words to your word list',
 'Không tải được bộ từ, thử lại sau': 'Could not load the word set. Please try again later.',
 'Định nghĩa tiếng Anh': 'English definitions',
 'Giọng đọc tự nhiên cho bài nghe & giám khảo (tải âm thanh từ mạng)': 'Natural voices for listening & examiner (streams audio)',
