@@ -202,10 +202,25 @@ async function latestQs(dir) { // artifact qs-report của lượt quality-sweep
   }
   return '';
 }
+/** Thuần: issue mở nào là bảng Top-1 (có MARK, không phải PR) → { keep: bản mới nhất, close: các bản trùng }. */
+export function splitBoards(list) {
+  const seen = new Map();
+  for (const i of list || []) if (i && !i.pull_request && (i.body || '').includes(MARK)) seen.set(i.number, i);
+  const all = [...seen.values()].sort((a, b) => b.number - a.number);
+  return { keep: all[0] || null, close: all.slice(1) };
+}
 async function upsertIssue(title, body) {
-  const iss = (await apiJ(`issues?state=open&labels=${LABEL}&per_page=10`)) || [], cur = iss.find(i => !i.pull_request && (i.body || '').includes(MARK));
+  // 05/12: 42 issue trùng — đọc danh sách lỗi bị coi là "chưa có" nên lượt nào cũng mở mới. Đọc lỗi → KHÔNG mở; tra thêm theo người tạo; đóng bản trùng.
+  const found = [];
+  for (const q of [`labels=${LABEL}`, 'creator=github-actions%5Bbot%5D']) {
+    const r = await api(`issues?state=open&${q}&per_page=100`).catch(e => ({ ok: false, status: e.message }));
+    if (!r.ok) { console.log(`::warning::top1-score: không đọc được danh sách issue (${r.status}) – không mở issue mới`); return ''; }
+    const l = await r.json(); console.log(`top1-score: ${q} → ${l.length} issue mở`); found.push(...l);
+  }
+  const { keep, close } = splitBoards(found);
   if (!(await apiJ(`labels/${LABEL}`))) await api('labels', { method: 'POST', body: JSON.stringify({ name: LABEL, color: '0e8a16', description: 'Bảng Top-1 score (scripts/top1/score.mjs) – cập nhật tại chỗ' }) }).catch(() => {});
-  const r = cur ? await apiJ(`issues/${cur.number}`, { method: 'PATCH', body: JSON.stringify({ title, body }) }) : await apiJ('issues', { method: 'POST', body: JSON.stringify({ title, body, labels: [LABEL] }) });
+  const r = keep ? await apiJ(`issues/${keep.number}`, { method: 'PATCH', body: JSON.stringify({ title, body, labels: [LABEL] }) }) : await apiJ('issues', { method: 'POST', body: JSON.stringify({ title, body, labels: [LABEL] }) });
+  if (r) for (const i of close) await apiJ(`issues/${i.number}`, { method: 'PATCH', body: JSON.stringify({ state: 'closed', state_reason: 'not_planned' }) });
   return r ? r.html_url : '';
 }
 
