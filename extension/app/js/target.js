@@ -14,6 +14,11 @@
     // de (german-course.md): Kokoro-82M không có giọng Đức → giọng máy de-DE tới khi giọng dựng sẵn qua cổng word-audio-de
     de: { em: '🇩🇪', name: 'Deutsch', speech: 'de-DE', rec: 'de-DE', fallback: ['de-AT', 'de-CH'], prefix: 'de', kokoro: {}, voices: {}, wordFiles: false,
       ready: false, home: '#/tlprep/de', flag: 'de_course', pct: 'de_course_pct', kill: 'de_kill', ls: 'lk.de', label: 'Deutsch (Beta)' },
+    // zh/fi (chinese-course.md, finnish-course.md): chưa có giọng dựng sẵn qua cổng → giọng máy
+    zh: { em: '🇨🇳', name: '中文', speech: 'zh-CN', rec: 'zh-CN', fallback: [], prefix: 'zh', kokoro: {}, voices: {}, wordFiles: false,
+      ready: false, home: '#/tlprep/zh', flag: 'zh_course', pct: 'zh_course_pct', kill: 'zh_kill', ls: 'lk.zh', label: '中文 (测试版)' },
+    fi: { em: '🇫🇮', name: 'Suomi', speech: 'fi-FI', rec: 'fi-FI', fallback: [], prefix: 'fi', kokoro: {}, voices: {}, wordFiles: false,
+      ready: false, home: '#/tlprep/fi', flag: 'fi_course', pct: 'fi_course_pct', kill: 'fi_kill', ls: 'lk.fi', label: 'Suomi (beta)' },
     // ko (korean-course.md §3/§7): Kokoro-82M không có giọng Hàn → kokoro rỗng (giọng file/giọng máy ko-KR); giọng giáo viên chốt sau lượt mẫu word-audio-ko
     ko: { em: '🇰🇷', name: '한국어', speech: 'ko-KR', rec: 'ko-KR', fallback: [], prefix: 'ko', kokoro: {}, voices: {}, wordFiles: false,
       ready: false, home: '#/tlprep/ko', flag: 'ko_course', pct: 'ko_course_pct', kill: 'ko_kill', ls: 'lk.ko', label: '한국어 (베타)' },
