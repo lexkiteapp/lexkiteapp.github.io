@@ -515,6 +515,25 @@ tip: 'Câu hỏi giả định: dùng "I would…" và trình tự "First, Then,
 ],
 });
 
+TF.speaking.push({
+id: 'tf10-iv3', set: 10, task: 'interview', title: 'Getting Around Town', seconds: 45, accent: 'en-US',
+context: 'A researcher is interviewing residents about local travel. Answer each question. You will have about 45 seconds for each answer.',
+questions: [
+{ q: 'How do you usually travel to the places you visit during a normal week?',
+model: 'Most days I take the bus to campus, because the stop is right outside my building and the ride lasts only about twenty minutes. For shorter trips, such as going to the grocery store, I usually walk. I rarely drive, since parking near the center of town is expensive.',
+tip: 'Nêu phương tiện chính, lý do và một trường hợp khác (quãng ngắn) để đủ ý trong 45 giây.' },
+{ q: 'Tell me about a trip that took much longer than you expected. What happened?',
+model: 'Last winter I was going to a job interview, and a water pipe burst on the main road. My bus had to take a long detour, so a half-hour trip took more than an hour. Luckily, I had left early and called the office to explain, so I arrived just in time.',
+tip: 'Kể chuyện bằng thì quá khứ: bối cảnh, sự cố, cách xử lý, kết quả.' },
+{ q: 'Do you think city centers should limit the number of private cars? Why or why not?',
+model: 'I think they should, at least during busy hours, because fewer cars would mean cleaner air. It would also make the streets safer for people on foot. However, the city would need to improve public transportation first, or people who live far away would be treated unfairly.',
+tip: 'Nêu quan điểm, hai lợi ích rồi một điều kiện đi kèm bắt đầu bằng "However".' },
+{ q: 'What is one change that would make traveling in your area easier?',
+model: 'I would like buses to run more often in the evening. Right now, if I miss one after nine o\'clock, I have to wait forty minutes for the next. More frequent service would help students and night workers, and it might also encourage people to leave their cars at home.',
+tip: 'Dùng "I would like…" hoặc "If…, …would…" rồi giải thích ai được lợi.' },
+],
+});
+
 /* ===================================================================
 * Xoay vị trí đáp án đúng (chỉ các unit của bộ 10) (mỗi câu giữ lv riêng, đã chấm theo nội dung).
 * Dữ liệu soạn với a = 0; xoay theo mẫu cố định cho từng dạng bài → A/B/C/D đều, không chuỗi dài.
