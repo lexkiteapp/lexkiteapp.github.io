@@ -9,7 +9,7 @@
 // Chạy: node scripts/target/gen.mjs --tl es --n 300 [--dry]   (--dry: chỉ dựng danh sách ứng viên, không gọi AI)
 import fs from 'node:fs';
 import path from 'node:path';
-import { ROOT, MEAN_LANGS, validate, readJSON, seedPath, coreFiles, nextCoreFile, ltErrors as ltErr, kaikki, lemmaFromEntries, FIELDS, derive, TL_RULES, viUntranslated, readReport, writeReport } from './lib.mjs';
+import { ROOT, MEAN_LANGS, validate, readJSON, seedPath, coreFiles, nextCoreFile, ltErrors as ltErr, kaikki, lemmaFromEntries, lemmaCap, FIELDS, derive, TL_RULES, viUntranslated, readReport, writeReport } from './lib.mjs';
 import { TL_GEN } from './tl-gen.mjs';
 
 const arg = (k, d) => { const i = process.argv.indexOf('--' + k); return i > 0 ? process.argv[i + 1] : d; };
@@ -51,17 +51,18 @@ const lemmaQ = [], qSeen = new Set(); let ci = 0, skipped = { dup: 0, name: 0 };
 // bảng có strip (ko: tiểu từ dính sau danh từ) → bóc khi gốc cũng là dạng đứng riêng trong 50k dạng đầu (우리가 → 우리; 고양이 giữ nguyên vì 고양 không đứng riêng)
 const TOP = G.strip ? new Set(fromList.slice(0, 50000).map(x => x.form)) : null;
 const stripOf = (form, top = TOP) => { if (!G.strip) return form; const b = form.replace(G.strip, ''); return b && b !== form && top.has(b) ? b : form; };
-const lemmaOf = async (form, x = {}) => { if (x.lemma) return { lemmas: [form] }; const f = stripOf(form); return G.lemma === false ? { lemmas: [f] } : lemmaFromEntries(f, G.kaikki ? await kaikki(G.kaikki, f) : []); }; // lemma:false (bảng) / x.lemma (ứng viên) = nguồn đã là mục từ (JLPT, danh sách từ cơ bản ko) – không bóc tiểu từ, không tra kaikki
+const lemmaOf = async (form, x = {}) => { if (x.lemma) return { lemmas: [form] }; const f = stripOf(form); if (G.cap && G.kaikki) return lemmaCap(f, await kaikki(G.kaikki, f, true), await kaikki(G.kaikki, f.charAt(0).toUpperCase() + f.slice(1), true));
+  return G.lemma === false ? { lemmas: [f] } : lemmaFromEntries(f, G.kaikki ? await kaikki(G.kaikki, f) : []); }; // lemma:false (bảng) / x.lemma (ứng viên) = nguồn đã là mục từ (JLPT, danh sách từ cơ bản ko) – không bóc tiểu từ, không tra kaikki
 async function fillQ(min) { // kéo dạng theo thứ hạng tới khi hàng lemma mới đủ min (6 yêu cầu kaikki song song)
   while (lemmaQ.length < min && ci < cand.length) {
     const part = cand.slice(ci, ci + 6); ci += 6;
     const res = await Promise.all(part.map(x => lemmaOf(x.form.toLowerCase(), x)));
     part.forEach((x, j) => {
-      const L = res[j].lemmas.find(l => !seen.has(l) && !qSeen.has(l) && !tried.has(l)); // lemma đã thử ở lô trước (bị loại) → không gửi lại
+      const L = res[j].lemmas.find(l => { const k = l.toLowerCase(); return !seen.has(k) && !qSeen.has(k) && !tried.has(k); }); // lemma đã thử ở lô trước (bị loại) → không gửi lại
       tried.add(x.form.toLowerCase());
       if (res[j].name) { skipped.name++; rejected.push({ form: x.form, why: 'skip: tên riêng (Wiktionary)' }); return; }
       if (!L) { skipped.dup++; return; }
-      qSeen.add(L); lemmaQ.push({ k: L, form: L, rank: x.rank, ...(x.hint ? { hint: x.hint } : {}), ...(L !== x.form.toLowerCase() ? { seenAs: x.form } : {}) });
+      qSeen.add(L.toLowerCase()); lemmaQ.push({ k: L, form: L, rank: x.rank, ...(x.hint ? { hint: x.hint } : {}), ...(L.toLowerCase() !== x.form.toLowerCase() ? { seenAs: x.form } : {}) });
     });
   }
   return lemmaQ.splice(0, min);

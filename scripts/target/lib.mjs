@@ -173,8 +173,8 @@ export const webSeedText = deck => JSON.stringify(webSeed(deck)) + '\n';
 
 // Mục Wiktionary (kaikki.org, CC BY-SA) của 1 từ – tệp nhỏ /meaning/… (không tải bản 1,1 GB). CHỈ dùng để kiểm chéo trên CI (wikt-check, conj-check),
 // không ghi dữ liệu Wiktionary vào repo. 404 → []; lỗi mạng/5xx sau 3 lần → thoát 3 (dừng lượt, không bỏ cổng).
-export async function kaikki(lang, w) {
-  const l = w.toLowerCase(), c = [...l], u = `https://kaikki.org/dictionary/${lang}/meaning/${encodeURIComponent(c[0])}/${encodeURIComponent(c.slice(0, 2).join(''))}/${encodeURIComponent(l)}.jsonl`;
+export async function kaikki(lang, w, keepCase) { // keepCase (de): trang kaikki phân biệt hoa/thường (Haus ≠ haus)
+  const l = keepCase ? w : w.toLowerCase(), c = [...l], u = `https://kaikki.org/dictionary/${lang}/meaning/${encodeURIComponent(c[0])}/${encodeURIComponent(c.slice(0, 2).join(''))}/${encodeURIComponent(l)}.jsonl`;
   for (let t = 1; t <= 3; t++) {
     try {
       const r = await fetch(u); if (r.status === 404) return [];
@@ -227,11 +227,22 @@ export async function ltPrefetch(url, lang, texts, n = 4) {
 
 /** Dạng → lemma từ mục Wiktionary của dạng đó (hàm thuần; gen.mjs quy dạng chia về lemma TRƯỚC khi tốn ai-pool). Trả { lemmas } (chính nó nếu dạng
  *  cũng là một mục từ thật, không thì các lemma theo form_of) hoặc { name: true } khi trang chỉ có tên riêng. Không có trang → [form]. */
-export function lemmaFromEntries(form, E) {
+export function lemmaFromEntries(form, E, keepCase) {
   if (!E || !E.length) return { lemmas: [form] };
   const isForm = x => (x.form_of || []).length > 0 || (x.tags || []).includes('form-of');
   const self = E.some(e => e.pos !== 'name' && (e.senses || []).some(x => !isForm(x)));
-  const of = E.flatMap(e => (e.senses || []).flatMap(x => (x.form_of || []).map(f => String(f.word || '').toLowerCase()))).filter(w => /^\p{L}+$/u.test(w));
+  const of = E.flatMap(e => (e.senses || []).flatMap(x => (x.form_of || []).map(f => keepCase ? String(f.word || '') : String(f.word || '').toLowerCase()))).filter(w => /^\p{L}+$/u.test(w));
   if (!self && !of.length) return E.every(e => e.pos === 'name') ? { name: true, lemmas: [] } : { lemmas: [form] };
   return { lemmas: self ? [form] : [...new Set(of)] }; // dạng là mục từ thật (casa, traje) → chỉ chính nó; lemma kia (casar, traer) tự đến từ dạng của nó, đúng thứ hạng
+}
+
+/** Ngôn ngữ viết hoa danh từ (bảng cap: de): FrequencyWords toàn chữ thường → tra cả trang thường (lower) lẫn trang viết hoa (cap). Mục từ thật ở trang
+ *  thường (sie, essen) giữ nguyên; chỉ trang hoa có mục thật (Haus) → lemma viết hoa; còn lại theo form_of (giữ chữ hoa). */
+export function lemmaCap(form, lower, cap) {
+  const Cap = form.charAt(0).toUpperCase() + form.slice(1);
+  const real = (E, pos) => E.some(e => (pos ? e.pos === pos : e.pos !== 'name') && (e.senses || []).some(x => !(x.form_of || []).length && !(x.tags || []).some(t => t === 'form-of' || t === 'rare'))); // rare: 'frau' (đại từ lóng hiếm) không được che 'Frau'
+  if (real(lower)) return { lemmas: [form] };
+  if (real(cap, 'noun')) return { lemmas: [Cap] };
+  const E = [...lower, ...cap], r = lemmaFromEntries(form, E, true);
+  return r.lemmas.length === 1 && r.lemmas[0] === form && real(cap) ? { lemmas: [Cap] } : r;
 }

@@ -12,8 +12,8 @@ const arg = (k, d) => { const i = process.argv.indexOf('--' + k); return i > 0 ?
 const TL = arg('tl', 'es'), G = TL_GEN[TL], SELF = process.argv.includes('--self');
 if (!G || !G.kaikki) { console.error(`✗ tl "${TL}" chưa có kaikki trong tl-gen.mjs`); process.exit(2); }
 const POS = { n: ['noun'], v: ['verb'], adj: ['adj'], adv: ['adv'], pron: ['pron'], prep: ['prep'], conj: ['conj'], num: ['num'], interj: ['intj'], det: ['det', 'article'] };
-const entries = w => kaikki(G.kaikki, w);
-const genderOf = e => { const s = new Set(); for (const h of e.head_templates || []) for (const v of Object.values(h.args || {})) if (/^(m|f|mf|mfbysense|m-p|f-p)$/.test(v)) s.add(v.replace(/-p$/, '').replace('mfbysense', 'mf')); for (const x of e.senses || []) for (const t of x.tags || []) { if (t === 'masculine') s.add('m'); if (t === 'feminine') s.add('f'); } if (s.has('m') && s.has('f')) s.add('mf'); return s; };
+const entries = w => kaikki(G.kaikki, w, G.cap);
+const genderOf = e => { const s = new Set(); for (const h of e.head_templates || []) for (const v of Object.values(h.args || {})) if (/^(m|f|mf|mfbysense|m-p|f-p)$/.test(v)) s.add(v.replace(/-p$/, '').replace('mfbysense', 'mf')); for (const x of e.senses || []) for (const t of x.tags || []) { if (t === 'masculine') s.add('m'); if (t === 'feminine') s.add('f'); } if (G.cap) { for (const h of e.head_templates || []) { const m = /^([mfn])(?=,|$)/.exec(String((h.args || {})['1'] || '')); if (m) s.add(m[1]); } for (const t of [...(e.tags || []), ...(e.senses || []).flatMap(x => x.tags || [])]) if (t === 'neuter') s.add('n'); } if (s.has('m') && s.has('f')) s.add('mf'); return s; };
 const pluralsOf = e => new Set((e.forms || []).filter(f => (f.tags || []).includes('plural')).map(f => f.form.toLowerCase()));
 
 async function check(w) {
@@ -34,7 +34,7 @@ async function check(w) {
   if (w.pos !== 'n') return {};
   const g = new Set(mine.flatMap(e => [...genderOf(e)])), pl = new Set(mine.flatMap(e => [...pluralsOf(e)]));
   if (g.size && !g.has(w.gender)) return { bad: `giống ${w.gender} ↔ ${[...g].join('/')}` };
-  if (pl.size && w.plural !== undefined && !pl.has(String(w.plural).toLowerCase()) && !(w.plural === w.word && /invariable/.test(JSON.stringify(mine.map(e => e.head_templates))))) return { bad: `số nhiều ${w.plural} ↔ ${[...pl].join('/')}` };
+  if (pl.size && w.plural !== undefined && !pl.has(String(w.plural).toLowerCase()) && !(w.plural === w.word && (G.mass || []).includes(w.word)) && !(w.plural === w.word && /invariable/.test(JSON.stringify(mine.map(e => e.head_templates))))) return { bad: `số nhiều ${w.plural} ↔ ${[...pl].join('/')}` };
   return {};
 }
 
