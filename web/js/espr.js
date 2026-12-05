@@ -45,6 +45,10 @@
       if ((per[it[1]] = (per[it[1]] || 0) + 1) > (only ? 99 : 2)) continue;
       out.push(it[0] === 'g' ? (out.length % 3 === 1 && canBuild(it) ? asBuild(it, rnd) : it.map((v, j) => (j === 4 ? rnd(v) : v))) : it); // dữ liệu lưu đáp án đúng đứng đầu → trộn phương án mỗi lượt; câu thứ 2, 5, 8 → xếp câu
     }
+    if (!out.some(i => i[0] === 'b')) { // các lượt 2, 5, 8 rơi đúng câu không xếp được → đổi một câu điền từ để phiên luôn có xếp câu
+      const alt = all.find(canBuild), at = out.findIndex(i => i[0] === 'g' && canBuild(i)), k = at >= 0 ? at : out.findIndex(i => i[0] === 'g' && alt && i[1] === alt[1]), j = k >= 0 ? k : out.findIndex(i => i[0] === 'g');
+      if (j >= 0 && (at >= 0 || alt)) out[j] = asBuild(at >= 0 ? out[j] : alt, rnd);
+    }
     return out;
   }
   const gx = pid => { const at = l => ((X().gx || {})[l] || {})[pid] || ((X().gx2 || {})[l] || {})[pid], r = at(lang()) || at('en'); return r ? { t: r[0], x: r[1] } : { t: '', x: '' }; };
