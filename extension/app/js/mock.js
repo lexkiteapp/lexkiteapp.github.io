@@ -142,8 +142,8 @@
       intro('listening', `<p class="muted">${t('Test {n} · 4 phần · 40 câu. Mỗi phần có 30 giây đọc câu hỏi, sau đó nghe <b>một lần</b>. Đáp án được lưu khi chuyển phần.', { n: M.lt })}</p>`, () => part(0));
       function part(k) {
         const p = parts[k];
-        view.innerHTML = `${bar(t('Nghe hiểu'), `<span class="mk-now small muted" id="lNow"></span><span class="mk-clock" id="mkClock" role="timer" aria-live="off">00:30</span>`)}
-          <div class="card lplayer mk-lp"><b id="mkState">${UI.glyph('⏳')} ${t('Đọc câu hỏi Part {n}', { n: p.part })}</b><button class="btn sm ghost" id="mkSkip">${t('Nghe ngay')}</button></div>
+        view.innerHTML = `${bar(t('Nghe hiểu'), `<span class="mk-clock" id="mkClock" role="timer" aria-live="off">00:30</span>`)}
+          <div class="card lplayer mk-lp"><b id="mkState">${UI.glyph('⏳')} ${t('Đọc câu hỏi Part {n}', { n: p.part })}</b><button class="btn sm ghost" id="mkSkip">${t('Nghe ngay')}</button><span class="lnow small muted" id="lNow" lang="en" dir="ltr"></span></div>
           <div class="card" id="lQs"><div class="tiny muted">Part ${p.part} · ${t('Câu {a}–{b}', { a: App.listening.qNums(p)[0], b: App.listening.qNums(p).slice(-1)[0] })}</div>${QE.questionsHtml(p)}
           <div class="row" style="margin-top:1rem"><button class="btn primary" id="mkNext" aria-describedby="mkNextWhy" disabled>${k < parts.length - 1 ? t('Sang phần tiếp') + ' →' : t('Kết thúc Listening') + ' →'}</button><p class="next-why" id="mkNextWhy">${t('Nghe hết phần này để mở nút tiếp')}</p></div></div>`;
         bindQuit(); QE.bind($('#lQs'));

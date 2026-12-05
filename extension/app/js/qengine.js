@@ -5,6 +5,7 @@
   // CSS câu hỏi .lq-* (chuyển từ style.css 25/10 – giữ khung app ≤377 KB gz); nạp 1 lần khi tải gói đề
   try { if (!document.getElementById('lqCss')) { const st = document.createElement('style'); st.id = 'lqCss'; st.textContent = `
 .lq-group { margin-bottom: 1.3rem; }
+[dir="rtl"] .lq-group { direction: ltr; unicode-bidi: isolate; text-align: left; } /* đề tiếng Anh trong giao diện RTL: không đảo dấu câu (".answer") */
 .lq-instr { background: var(--primary-soft); border-radius: 10px; padding: .6rem .8rem; margin-bottom: .6rem; font-size: .92rem; }
 .lq-item { padding: .45rem .3rem; border-radius: 10px; }
 .lq-item.qe-fi { padding-inline-end: calc(var(--sp-6) + var(--sp-3) + var(--sp-1)); min-height: calc(var(--sp-6) + var(--sp-3) + var(--sp-2)); } /* chừa chỗ cờ 44 px: chữ/ô câu hỏi không chạy dưới nút (mọi độ dài, cỡ chữ, RTL) */
