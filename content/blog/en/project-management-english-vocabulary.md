@@ -10,7 +10,7 @@ keyword: "project management english vocabulary"
 cover: dict
 coverAlt: "Lexkite dictionary entry with UK and US pronunciation, meaning, example sentences, collocations and synonyms"
 coverArt: {mood: win, icon: target}
-publishAt:
+publishAt: 2027-04-06T19:29:00+05:30
 factChecked: 2026-12-03
 qualityScore: 93
 author: Lexkite
