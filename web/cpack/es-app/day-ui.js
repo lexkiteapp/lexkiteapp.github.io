@@ -89,20 +89,21 @@
   App.esday = dq => App.tlday('es', dq); App.frday = dq => App.tlday('fr', dq); App.ptday = dq => App.tlday('pt', dq);
 
   // ---- Hub (#/practice/esd · frd): hero + thẻ Hôm nay + tuần (chỉ tuần hiện tại mở; các tuần sau vẽ lười khi mở) ----
-  const WK_N = 7, XP = 50, MIN = { w: 3, g: 4, p: 3, c: 5 }, ICON = { w: '🔤', g: '📘', p: '🎧', c: '📞' }, RING = 2 * Math.PI * 42;
+  const WK_N = 7, XP = 50, MIN = { w: 3, g: 4, p: 3, c: 5 }, ICON = { w: 'translate', g: 'menu_book', p: 'headphones', c: 'call' }, RING = 2 * Math.PI * 42;
+  const ms = n => `<span class="material-symbols-outlined tp-ms" aria-hidden="true">${n}</span>`; // icon design system (không emoji)
   const wkKey = () => 'lk.' + TL + '.wk';
   const claimed = () => { try { return JSON.parse(ls(wkKey()) || '{}') || {}; } catch (e) { return {}; } };
   const stOf = (k, d, cur) => full(k, d) ? 'done' : k === cur ? 'today' : doneOf(k, d).length ? 'part' : 'lock'; // lock = "chưa tới": mờ + ổ khóa nhưng vẫn bấm được (ai muốn học vượt vẫn vào)
   const minOf = d => steps(d).split('').reduce((n, k) => n + MIN[k], 0);
   function dayRow(k, d, cur) {
     const s = stOf(k, d, cur), part = doneOf(k, d).length + '/' + steps(d).length;
-    const st = s === 'done' ? '↺ ' + u('rv') : s === 'today' ? '▶ ' + u('td') : s === 'part' ? part : '🔒 ' + u('lk');
+    const st = s === 'done' ? u('rv') : s === 'today' ? u('td') : s === 'part' ? part : u('lk'), si = { done: 'replay', today: 'play_arrow', lock: 'lock' }[s];
     return `<a class="tp-d ${s}" href="${home()}?d=${k + 1}"${s === 'today' ? ' aria-current="step"' : ''} aria-label="${esc(fmt(u('dy'), { n: k + 1 }) + ' · ' + gxOf(d[2]) + ' · ' + (s === 'done' ? u('ok') : st))}">
-      <span class="tp-n" aria-hidden="true">${s === 'done' ? '✓' : k + 1}</span><span class="tp-tx"><b dir="auto">${esc(gxOf(d[2]))}</b><small>${esc(d[3])} · ${esc(fmt(u('mn'), { n: minOf(d) }))}</small></span><span class="tp-st" aria-hidden="true">${esc(st)}</span></a>`;
+      <span class="tp-n" aria-hidden="true">${s === 'done' ? ms('check') : k + 1}</span><span class="tp-tx"><b dir="auto">${esc(gxOf(d[2]))}</b><small>${esc(d[3])} · ${esc(fmt(u('mn'), { n: minOf(d) }))}</small></span><span class="tp-st" aria-hidden="true">${si ? ms(si) : ''}${esc(st)}</span></a>`;
   }
   function weekBody(wi, D, cur) {
     const a = wi * WK_N, days = D.slice(a, a + WK_N), all = days.every((d, j) => full(a + j, d)), got = claimed()[wi];
-    return days.map((d, j) => dayRow(a + j, d, cur)).join('') + `<div class="tp-rw"><span class="tp-em" aria-hidden="true">🏅</span><b>${esc(fmt(u('rw'), { n: wi + 1 }))} · <bdi>+${XP} XP</bdi></b>${all ? `<button type="button" class="tp-btn ${got ? '' : 'p'}" data-claim="${wi}"${got ? ' disabled' : ''}>${esc(got ? u('cd') : fmt(u('cl'), { n: XP }))}</button>` : ''}</div>`;
+    return days.map((d, j) => dayRow(a + j, d, cur)).join('') + `<div class="tp-rw"><span class="tp-em">${ms('military_tech')}</span><b>${esc(fmt(u('rw'), { n: wi + 1 }))} · <bdi>+${XP} XP</bdi></b>${all ? `<button type="button" class="tp-btn ${got ? '' : 'p'}" data-claim="${wi}"${got ? ' disabled' : ''}>${esc(got ? u('cd') : fmt(u('cl'), { n: XP }))}</button>` : ''}</div>`;
   }
   function weekHtml(wi, D, cur) {
     const a = wi * WK_N, days = D.slice(a, a + WK_N), dn = days.filter((d, j) => full(a + j, d)).length, open = cur >= a && cur < a + WK_N, lv = [...new Set([days[0][3], days.at(-1)[3]])].join('→');
@@ -127,7 +128,7 @@
     const b = root.querySelector('#tpMoreGo'); if (b) b.onclick = async () => { b.disabled = true; let n = 0; try { n = await toDeck(MORE.next, Math.min(tot, MORE.next + 8)); } catch (e) { /* bỏ */ } await moreInit(D, root); if (n && UI.toast) UI.toast(fmt(u('sv'), { n })); };
   }
   // ---- Chặng CEFR (khung chung với lộ trình tiếng Anh: tên · mục tiêu "làm được gì" · tiến độ · học từ cấp này) ----
-  const LV = ['A1', 'A2', 'B1', 'B2'], lname = () => (window.Target && Target.table(TL).name) || TL;
+  const LV = ['A1', 'A2', 'B1', 'B2'], lname = () => { const ui = window.I18N && I18N.lang ? I18N.lang() : 'en'; let n = ''; try { n = new Intl.DisplayNames([ui], { type: 'language' }).of(TL) || ''; } catch (e) { /* trình duyệt cũ */ } if (!n || n === TL) return (window.Target && Target.table(TL).name) || TL; return ui === 'vi' ? n[0].toLowerCase() + n.slice(1) : n; }; // giữa câu: "bằng tiếng Tây Ban Nha" (vi viết thường như es/fr/pt; de/en giữ hoa)
   const stages = D => LV.map((lv, i) => { const ix = D.map((d, n) => (d[3] === lv ? n : -1)).filter(n => n >= 0); return { lv, i: i + 1, from: ix[0], n: ix.length, done: ix.filter(n => full(n, D[n])).length }; });
   // kết quả kiểm tra cấp = điểm cao nhất đã lưu ở đề thi (exam-ui: lk.<tl>.x[cấp][đề][phần] = %); ≥ 70 = đạt
   const PASS = 70, bestOf = lv => { let m = -1; try { const x = (JSON.parse(ls('lk.' + TL + '.x') || '{}') || {})[lv] || {}; for (const e of Object.values(x)) for (const v of Object.values(e || {})) if (+v > m) m = +v; } catch (e) { /* bỏ */ } return m; };
@@ -144,24 +145,49 @@
     const sg = stages(D);
     return `<section class="tp-card tp-ask" id="tpAsk" aria-labelledby="tpAq"><h3 id="tpAq">${esc(fmt(u('ob'), { L: lname() }))}</h3><div class="tp-ask-b">${[['o1', 0], ['o2', (sg[1] || {}).from], ['o3', (sg[2] || {}).from]].map(([k, at]) => `<button type="button" class="tp-btn" data-start="${at || 0}">${esc(u(k))}</button>`).join('')}</div></section>`;
   }
-  function hub(D) {
+  async function hub(D) {
     const cur = firstOpen(), d = D[cur], done = D.filter((x, n) => full(n, x)).length, pct = Math.round(done / D.length * 100), all = done === D.length, sk = App.streak ? App.streak() : 0;
     const call = d[6] && (window.CALLS || []).find(c => c.id === d[6]);
-    const row = (s, label, det) => { const ok = doneOf(cur, d).includes(s); return `<li${ok ? ' class="ok"' : ''}><span class="tp-ic" aria-hidden="true">${ok ? '✓' : ICON[s]}</span><span class="tp-t" dir="auto">${esc(label)}</span><em>${esc(det)}</em></li>`; };
-    const list = steps(d).split('').map(s => s === 'w' ? row('w', fmt(u('nw'), { n: d[1] - d[0] }), fmt(u('mn'), { n: MIN.w })) : s === 'g' ? row('g', u('g') + ' · ' + gxOf(d[2]), fmt(u('mn'), { n: MIN.g })) : s === 'p' ? row('p', u('p') + ' · ' + pxOf(d[4]), fmt(u('mn'), { n: MIN.p })) : row('c', u('c') + (call ? ' · ' + call.title : ''), fmt(u('mn'), { n: MIN.c }))).join('');
+    const S = steps(d).split('').map(s => ({ s, ok: doneOf(cur, d).includes(s), mn: fmt(u('mn'), { n: MIN[s] }), label: s === 'w' ? fmt(u('nw'), { n: d[1] - d[0] }) : s === 'g' ? u('g') + ' · ' + gxOf(d[2]) : s === 'p' ? u('p') + ' · ' + pxOf(d[4]) : u('c') + (call ? ' · ' + call.title : '') })); // bước hôm nay: một nguồn cho khung chung + bản cũ
+    const list = S.map(x => `<li${x.ok ? ' class="ok"' : ''}><span class="tp-ic">${ms(x.ok ? 'check' : ICON[x.s])}</span><span class="tp-t" dir="auto">${esc(x.label)}</span><em>${esc(x.mn)}</em></li>`).join('');
+    const nd = doneOf(cur, d).length, ns = steps(d).length, path = `${askHtml(D)}${stagesHtml(D, cur)}<div class="tp-weeks">${Array.from({ length: Math.ceil(D.length / WK_N) }, (_, wi) => weekHtml(wi, D, cur)).join('')}</div>${moreHtml(D)}`;
+    const shared = await sharedHub(D, cur, d, nd, ns, S, path); if (shared === false) return; if (shared) return wire(shared, D, cur, false);
     view.innerHTML = `<div class="tp">${window.Target ? Target.chip(TL) : ''}
       <section class="tp-card tp-hero"><div class="tp-ring" role="progressbar" aria-valuenow="${pct}" aria-valuemin="0" aria-valuemax="100" aria-label="${esc(fmt(u('pr'), { d: cur + 1, t: D.length, p: doneOf(cur, d).length }))}"><svg viewBox="0 0 100 100" aria-hidden="true"><circle class="bg" cx="50" cy="50" r="42"/><circle class="fg" cx="50" cy="50" r="42" stroke-dasharray="${RING.toFixed(1)}" stroke-dashoffset="${(RING * (1 - done / D.length)).toFixed(1)}"/></svg><b>${all ? '✓' : cur + 1}<small dir="ltr">/ ${D.length}</small></b></div>
-        <div><h1>${esc(u('ti'))}</h1><div class="tp-meta"><span class="tp-pill">${esc(d[3])}</span><span class="tp-pill">${esc(fmt(u('mn'), { n: minOf(d) }))}</span>${sk ? `<span class="tp-pill warm">🔥 ${esc(fmt(u('sk'), { n: sk }))}</span>` : ''}</div><p class="tp-sub">${esc(u('sub'))}</p></div></section>
-      <section class="tp-card tp-today" aria-labelledby="tpTd"><div class="tp-k"><span id="tpTd">${esc(u('td'))} · ${esc(fmt(u('dy'), { n: cur + 1 }))}</span><span>${esc(fmt(u('wt'), { a: doneOf(cur, d).length, b: steps(d).length }).replace(/ .*$/, ''))}</span></div>${goalOf(cur) ? `<p class="tp-goal" dir="auto">🎯 ${esc(goalOf(cur))}</p>` : ''}<ul>${list}</ul><a class="tp-go" href="${home()}?d=${cur + 1}">${esc(all ? u('fin') : u('go'))}</a></section>
+        <div><h1>${esc(u('ti'))}</h1><div class="tp-meta"><span class="tp-pill">${esc(d[3])}</span><span class="tp-pill">${esc(fmt(u('mn'), { n: minOf(d) }))}</span>${sk ? `<span class="tp-pill warm">${ms('local_fire_department')}${esc(fmt(u('sk'), { n: sk }))}</span>` : ''}</div><p class="tp-sub">${esc(u('sub'))}</p></div></section>
+      <section class="tp-card tp-today" aria-labelledby="tpTd"><div class="tp-k"><span id="tpTd">${esc(u('td'))} · ${esc(fmt(u('dy'), { n: cur + 1 }))}</span><span>${esc(fmt(u('wt'), { a: doneOf(cur, d).length, b: steps(d).length }).replace(/ .*$/, ''))}</span></div>${goalOf(cur) ? `<p class="tp-goal" dir="auto">${ms('flag')}${esc(goalOf(cur))}</p>` : ''}<ul>${list}</ul><a class="tp-go" href="${home()}?d=${cur + 1}">${esc(all ? u('fin') : u('go'))}</a></section>
       ${askHtml(D)}${stagesHtml(D, cur)}
       <section class="tp-card tp-rev" id="tpRev" hidden></section>
       <div class="tp-weeks">${Array.from({ length: Math.ceil(D.length / WK_N) }, (_, wi) => weekHtml(wi, D, cur)).join('')}</div>
       ${moreHtml(D)}</div>`;
-    const root = view.querySelector('.tp');
+    wire(view.querySelector('.tp'), D, cur, true);
+  }
+  // Khung Hôm nay CHUNG với tiếng Anh (ux1.js App.todayTL: đầu trang chuỗi/XP/mục tiêu, thẻ bài + nút chính, kế hoạch hôm nay, chuỗi tuần, thanh tab) – null = không có khung (ux1 tắt/add-on cũ) → bản cũ; false = đã rời trang
+  async function sharedHub(D, cur, d, nd, ns, S, path) {
+    const tok = App.routeToken();
+    try { if (App.ux1On && App.ux1On()) await App.need('u1home'); } catch (e) { return null; }
+    if (App.routeStale(tok)) return false; if (!App.todayTL) return null;
+    let due = 0; try { const Co = window.Core; if (Co && Co.Cards) due = Co.Cards.dueList(await Co.Cards.all()).filter(c => c.tl === TL).length; } catch (e) { /* chưa có thẻ */ }
+    const href = `${home()}?d=${cur + 1}`, all = DAYS.every((x, n) => full(n, x)), first = S.findIndex(x => !x.ok);
+    const items = S.map((x, i) => ({ v: i === first ? 'cur' : x.s === 'p' ? 'lis' : 'row', t: x.label, sub: x.ok ? '✓ ' + t('Đã xong') : i === first ? t('Đang làm') + ' · ' + x.mn : x.mn, tag: x.ok ? '✓' : i === first ? t('Việc hiện tại') : x.mn, href })); // phát âm = hàng tai nghe của mẫu (như bài nghe EN), từ/ngữ pháp = hàng sách; mỗi bước bấm được (vùng chạm cả hàng) → trang ngày
+    const h = new Date().getHours(), left = ns - nd, g = h < 12 ? t('Chào buổi sáng!') : h < 18 ? t('Chào buổi chiều!') : t('Chào buổi tối!'); // cùng câu chào/bong bóng với Hôm nay EN (ux1.js home2)
+    const root = await App.todayTL({ mood: left ? 'plan' : 'goal', say: `“${left ? t('{g} Hôm nay còn {a} việc trong kế hoạch.', { g, a: left }) : t('{g} Bạn đã xong kế hoạch hôm nay – tuyệt vời!', { g })}”`,
+      teacher: window.Chars ? Chars.slot('ama', { pose: 'happy', idle: true, size: 'm', hip: true, lazy: false, style: 'margin-left:auto' }) : '', ini: (((App.state.user || {}).displayName || (App.state.user || {}).email || 'L') + '').trim()[0].toUpperCase(),
+      r: { due, title: t('{n} từ đang phai dần', { n: due }), sub: t('Ôn ngay ({m} phút)', { m: Math.max(1, Math.ceil(due / 6)) }) }, q: { mistN: 0, dueN: 0, mist: '', due: '', mistHref: '#/mistakes', dueHref: '#/review' },
+      c: { tg: d[3], tgHref: route('tests') + '?lv=' + d[3] },
+      k: { unit: (n => n[0].toUpperCase() + n.slice(1))(lname()), of: fmt(u('dy'), { n: cur + 1 }) + ' / ' + D.length, title: gxOf(d[2]), mins: fmt(u('mn'), { n: minOf(d) }), lvl: d[3], pct: Math.round(nd / ns * 100), href, words: goalOf(cur) ? esc(goalOf(cur)) : esc(u('sub')) },
+      p: { items, count: t('{n} việc', { n: ns }), done: `${nd}/${ns}`, ring: `${(88 * nd / ns).toFixed(1)}, 88`, left: ns - nd },
+      pathHtml: `<div class="tp tp-in">${path}</div>` });
+    if (!root) return null; if (App.routeStale(tok)) return false;
+    const go = root.querySelector('[data-cont] span'); if (go) go.textContent = all ? u('fin') : nd ? t('Tiếp tục') : u('go'); // chưa làm bước nào = Bắt đầu · đang dở = Tiếp tục · xong lộ trình = nhãn kết
+    const gl = root.querySelector('p.line-clamp-1[data-show]'); if (gl) gl.style.webkitLineClamp = '2'; // câu mục tiêu bài ("Sau bài này bạn có thể …") hiện đủ 2 dòng
+    root.classList.add('tp-hub'); return root.querySelector('.tp');
+  }
+  function wire(root, D, cur, old) {
     root.addEventListener('toggle', e => { const w = e.target; if (w.open && w.matches('details[data-w]')) { const box = w.querySelector('.tp-days'); if (box && !box.firstChild) box.innerHTML = weekBody(+w.dataset.w, D, cur); } }, true); // tuần sau vẽ lười: không dựng 125 hàng lúc vào
     root.addEventListener('click', e => { const sb = e.target.closest('[data-start]'); if (sb) { ls(startKey(), String(+sb.dataset.start || 0)); hub(D); return; } const b = e.target.closest('[data-claim]'); if (!b || b.disabled) return; const wi = +b.dataset.claim, c = claimed(); if (c[wi]) return;
-      c[wi] = 1; ls(wkKey(), JSON.stringify(c)); try { App.reward({ xp: XP }); } catch (er) { /* không có kho XP */ } const box = b.closest('.tp-days'); if (box) box.innerHTML = weekBody(wi, D, cur); if (UI.toast) UI.toast('🏅 +' + XP + ' XP'); });
-    reviewInit(root).catch(() => {});
+      c[wi] = 1; ls(wkKey(), JSON.stringify(c)); try { App.reward({ xp: XP }); } catch (er) { /* không có kho XP */ } const box = b.closest('.tp-days'); if (box) box.innerHTML = weekBody(wi, D, cur); if (UI.toast) UI.toast('+' + XP + ' XP'); });
+    if (old) reviewInit(root).catch(() => {});
     moreInit(D, root).catch(() => {});
   }
 
@@ -169,9 +195,9 @@
     const [a, b, gid, lv, tp, m, cid] = d, W = X().wd.slice(a, b), G = (X().wdl[lang()] || X().wdl.en).slice(a, b), have = prog()[n] || '', art = C().art, has = k => steps(d).includes(k);
     const call = cid && (window.CALLS || []).find(c => c.id === cid);
     const row = (s, title, body, href) => `<section class="card" id="ds-${s}"><div class="row between"><h3 style="margin:0">${have.includes(s) ? '✓ ' : ''}${esc(title)}</h3>${href ? `<a class="btn ${have.includes(s) ? '' : 'primary'}" href="${href}" data-s="${s}">${esc(u('go'))}</a>` : ''}</div>${body}</section>`;
-    const words = W.map((w, k) => `<div class="row" style="align-items:flex-start;gap:.6rem;padding:.35rem 0"><button type="button" class="icon-btn sm" data-sp="${esc(w[0])}" aria-label="${esc(w[0])}">🔊</button>
+    const words = W.map((w, k) => `<div class="row" style="align-items:flex-start;gap:.6rem;padding:.35rem 0"><button type="button" class="icon-btn sm" data-sp="${esc(w[0])}" aria-label="${esc(w[0])}">${ms('volume_up')}</button>
       <div><b lang="${TL}">${art(w) ? `<span class="muted">${esc(art(w).trim())}</span>${/'$/.test(art(w)) ? '' : ' '}` : ''}${esc(w[0])}</b>${w[5] ? ` <span class="small muted" lang="${TL}">(${esc(w[5])})</span>` : ''} <span class="ipa">/${esc(w[2])}/</span> <span class="muted small">${esc(w[1])}</span><div dir="auto">${esc(G[k])}</div><div class="small muted" lang="${TL}">${esc(w[3])} <button type="button" class="icon-btn sm" data-sp="${esc(w[3])}" aria-label="${esc(w[3])}">🔊</button></div></div></div>`).join('');
-    view.innerHTML = `${window.Target ? Target.chip(TL) : ''}<div class="page-head"><div><h1>${esc(fmt(u('dy'), { n: n + 1 }))}</h1><p class="muted"><span class="chip">${lv}</span> ${esc(fmt(u('pr'), { d: n + 1, t: DAYS.length, p: doneOf(n, d).length }))}</p>${goalOf(n) ? `<p dir="auto" class="tp-goal">🎯 ${esc(goalOf(n))}</p>` : ''}</div><a class="btn ghost" href="${home()}">${esc(u('ti'))}</a></div>
+    view.innerHTML = `${window.Target ? Target.chip(TL) : ''}<div class="page-head"><div><h1>${esc(fmt(u('dy'), { n: n + 1 }))}</h1><p class="muted"><span class="chip">${lv}</span> ${esc(fmt(u('pr'), { d: n + 1, t: DAYS.length, p: doneOf(n, d).length }))}</p>${goalOf(n) ? `<p dir="auto" class="tp-goal">${ms('flag')}${esc(goalOf(n))}</p>` : ''}</div><a class="btn ghost" href="${home()}">${esc(u('ti'))}</a></div>
       ${has('w') ? row('w', u('w'), words + `<div class="row" style="gap:.5rem;flex-wrap:wrap"><button type="button" class="btn ${have.includes('w') ? '' : 'primary'}" id="dsPr">${esc(t('Luyện tập'))}</button><button type="button" class="btn" id="dsMk">${esc(u('mk'))}</button></div>`) : ''}
       ${row('g', u('g') + ' · ' + gxOf(gid), '', `${route('vocab')}?lv=${lv}&p=${encodeURIComponent(gid)}`)}
       ${has('p') ? row('p', u('p') + ' · ' + pxOf(tp), '', `${route('skills')}?tp=${tp}&m=${m}`) : ''}
