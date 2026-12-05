@@ -1,10 +1,11 @@
 #!/usr/bin/env node
-// Tốc độ kho từ → 20k word#pos (docs/LEXICON.md "Mục tiêu & tốc độ"): số SỐNG = từ#loại trong kho (dist/lexicon.json hoặc --base) + mục đã xuất (content/lexicon/expand/<lô>.json),
-// tốc độ 7 ngày gần nhất theo ngày của tên lô, ngày dự kiến đủ 20k, và tốc độ CẦN để kịp hạn (mặc định 30 ngày). Chỉ đọc, 0 AI.
+// Tốc độ kho từ → đích word#pos (../target.mjs) (docs/LEXICON.md "Mục tiêu & tốc độ"): số SỐNG = từ#loại trong kho (dist/lexicon.json hoặc --base) + mục đã xuất (content/lexicon/expand/<lô>.json),
+// tốc độ 7 ngày gần nhất theo ngày của tên lô, ngày dự kiến đủ đích, và tốc độ CẦN để kịp hạn (mặc định 30 ngày). Chỉ đọc, 0 AI.
 //   node scripts/lexicon/expand/pace.mjs [--base 8230] [--days 30] [--json]
 import fs from 'node:fs';
+import { WORD_TARGET } from '../target.mjs';
 const A = process.argv.slice(2), opt = (k, d) => { const i = A.indexOf(k); return i >= 0 ? +A[i + 1] : d; };
-export const TARGET = 20000;
+export const TARGET = WORD_TARGET;
 /** Thuần: batches = [{ day:'YYYYMMDD', n }], base = số word#pos có sẵn ở kho → { live, perDay7, need, etaDays, etaDate, requiredPerDay }. */
 export function pace(batches, base, { now = Date.now(), horizon = 30 } = {}) {
   const live = base + batches.reduce((s, b) => s + b.n, 0), cut = new Date(now - 7 * 864e5).toISOString().slice(0, 10).replace(/-/g, '');
