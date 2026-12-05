@@ -57,7 +57,7 @@ const known = w => LEX.has(String(w).toLowerCase());
 const K = loadContent();
 for (const x of K.GRAMMAR || []) {
   if (!lvOk(x.level)) C('grammar', 'cefr', x.id);
-  for (const [i, q] of (x.quiz || []).entries()) {
+  for (const [i, q] of [...(x.quiz || []), ...(x.extra?.quiz || [])].entries()) {
     const opts = q.options || [];
     if (!q.q || opts.length < 2 || !(q.answer >= 0 && q.answer < opts.length) || new Set(opts.map(norm)).size !== opts.length) C('grammar', 'schema', `${x.id}#${i}`);
     if (!q.explain || !String(q.explain).trim()) C('grammar', 'explain', `${x.id}#${i}`);

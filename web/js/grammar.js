@@ -392,6 +392,36 @@ ${dk(':root[data-theme="dark"]')}@media (prefers-color-scheme:dark){${dk(':root:
     return lessonSteps(id);
   }
 
+  // ➕ Luyện thêm: kho câu tùy chọn (x.extra) – đóng sẵn, bài lõi/tiến độ/XP không đòi; chỉ ghi Sổ lỗi sai
+  const extraHtml = x => x.extra ? `<div class="card" id="gExtra" style="margin-top:1rem"><button type="button" class="btn" id="gxOpen" aria-expanded="false" aria-controls="gxBody">➕ ${t('Luyện thêm (tùy chọn)')}</button><p class="small muted" style="margin:.5rem 0 0">${t('Không bắt buộc, không tính vào tiến độ bài. Câu sai vẫn vào Sổ lỗi sai.')}</p><div id="gxBody" class="stack" style="margin-top:.8rem" hidden></div></div>` : '';
+  function bindExtra(x) {
+    const open = $('#gxOpen'); if (!open) return;
+    const body = $('#gxBody'), qs = x.extra.quiz || [], ds = x.extra.drills || [];
+    const miss = m => { if (App.logMistake) App.logMistake({ kind: 'grammar', ref: x.id, ...m }); };
+    const render = () => {
+      body.innerHTML = qs.map((q, k) => `<div class="q-item" data-xq="${k}" role="group" aria-labelledby="gxq${k}"><b id="gxq${k}" lang="en"><span>${k + 1}. </span>${esc(q.q)}</b><div class="opts" lang="en">${q.options.map((o, j) => `<button type="button" data-v="${j}">${esc(o)}</button>`).join('')}</div><div class="small" data-explain hidden aria-live="polite" style="margin-top:.4rem"></div></div>`).join('') + ds.map(drillItem).join('');
+      $$('[data-xq]', body).forEach(item => $$('.opts button', item).forEach(btn => btn.onclick = () => {
+        if (item.dataset.locked) return;
+        item.dataset.locked = 1;
+        const q = qs[+item.dataset.xq], v = +btn.dataset.v, ok = v === q.answer;
+        $$('.opts button', item).forEach(b => { b.disabled = true; if (+b.dataset.v === q.answer) b.classList.add('right'); });
+        if (!ok) { btn.classList.add('wrong'); miss({ q: q.q, answer: q.options[q.answer], given: q.options[v], explain: q.explain }); }
+        Sfx.answer(ok, { el: btn, answer: q.options[q.answer] });
+        const ex = $('[data-explain]', item); ex.hidden = false; ex.innerHTML = ok ? `${UI.icon('circle-check')} ${esc(q.explain)}` : `❌ ${t('Đáp án: <b>{a}</b>', { a: esc(q.options[q.answer]) })}<div>${esc(q.explain)}</div>`;
+      }));
+      $$('.dr', body).forEach(item => {
+        const d = ds[+item.dataset.d];
+        const go = picked => { if (item.dataset.locked) return; const r = gradeDrill(item, d, picked, x); if (r && !r.ok) miss({ q: d.t === 'error' ? d.parts.join(' ') : d.q, answer: r.answer, given: r.given, explain: d.ex || '' }); };
+        if (d.t === 'error') $$('.dr-part', item).forEach(b => b.onclick = () => go(+b.dataset.j));
+        else { $('.dr-chk', item).onclick = () => go(null); $('.dr-in', item).addEventListener('keydown', e => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); go(null); } }); }
+      });
+    };
+    open.onclick = () => {
+      body.hidden = !body.hidden; open.setAttribute('aria-expanded', String(!body.hidden));
+      if (!body.hidden && !body.firstChild) render();
+    };
+  }
+
   // ---------- Chế độ xem toàn bài ----------
   // ✍️ Thử thách tự đặt câu: nhận diện cấu trúc mục tiêu trên máy (grammar/check.js + structures.js), đúng → tô xanh, +XP theo luật chung (Game.xpFor), lưu câu
   const challengeHtml = x => (window.GRAMMAR_CHECK || {})[x.id] ? `<div class="g-block g-chal" id="gChal"><h3>${UI.icon('pen-line')} ${t('Thử thách tự đặt câu')}</h3>
@@ -432,11 +462,13 @@ ${dk(':root[data-theme="dark"]')}@media (prefers-color-scheme:dark){${dk(':root:
       <div style="margin-top:1rem">${quizHtml(x)}</div>
       ${drillsOf(x).length ? `<div style="margin-top:1rem">${drillsHtml(x)}</div>` : ''}
       <div style="margin-top:1rem">${challengeHtml(x)}</div>
+      ${extraHtml(x)}
       <div class="row between" style="margin-top:1rem">${prev ? `<a class="btn" href="#/grammar/${prev.id}?view=full">← ${esc(TTL(prev))}</a>` : '<span></span>'}${next ? `<a class="btn primary" href="#/grammar/${next.id}?view=full">${esc(TTL(next))} →</a>` : `<a class="btn primary" href="#/grammar">${t('Hoàn thành chủ điểm')} 🎉</a>`}</div>`;
     App.bindCommon();
     bindQuiz(x, next, () => lessonFull(id));
     if (drillsOf(x).length) bindDrills(x);
     bindChallenge(x);
+    bindExtra(x);
     fillL1(x);
     App.lazy('lvideo').then(() => window.LessonVideo && LessonVideo.scan(view)).catch(() => {}); // 🎬 video khớp chủ điểm (ẩn nếu không có)
   }
@@ -496,7 +528,7 @@ ${dk(':root[data-theme="dark"]')}@media (prefers-color-scheme:dark){${dk(':root:
       }) });
     if (drillsOf(x).length) steps.push({ name: t('Tự luận'), em: '✍️', html: () => drillsHtml(x), bind: () => bindDrills(x) });
     if ((window.GRAMMAR_CHECK || {})[x.id]) steps.push({ name: t('Tự đặt câu'), em: '✍️', html: () => challengeHtml(x), bind: () => bindChallenge(x) });
-    steps.push({ name: t('Luyện tập'), em: '✏️', html: () => quizHtml(x), bind: () => bindQuiz(x, next, () => lessonSteps(id)) });
+    steps.push({ name: t('Luyện tập'), em: '✏️', html: () => quizHtml(x) + extraHtml(x), bind: () => { bindQuiz(x, next, () => lessonSteps(id)); bindExtra(x); } });
 
     let cur = 0, gateOk = false;
     function stepOk() { gateOk = true; const n = $('#sNext'); if (n) n.disabled = false; }

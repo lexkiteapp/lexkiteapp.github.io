@@ -249,7 +249,7 @@
       if (btn) btn.onclick = async () => {
         if (!await LXDialog.confirm(t('Rời bảng xếp hạng tuần này? Điểm XP tuần này sẽ bị xóa khỏi giải đấu.'))) return;
         try {
-          await Sync.league('leave');
+          if (!window.Sync) await App.need('sync'); await Sync.league('leave');
           toast(t('Đã rời bảng xếp hạng tuần'));
           routes.settings();
         } catch (e) {
