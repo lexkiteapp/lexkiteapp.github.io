@@ -2,19 +2,37 @@
 "_note": "Sinh bởi scripts/vocab-img/imageability.py – KHÔNG sửa tay. items: \"từ#loại\" → [điểm, lexname WordNet, synset, bộ đầu tiên]. Chỉ mục ≥ ngưỡng.",
 "v": 1,
 "threshold": 0.6,
-"total": 8230,
-"imageable": 1116,
+"total": 10685,
+"imageable": 1634,
 "by_pos": {
-"n": 973,
-"adj": 66,
-"v": 77
+"n": 1478,
+"adj": 70,
+"v": 86
 },
 "items": {
+"abdomen#n": [
+0.9,
+"body",
+"abdomen.n.01",
+"xw-body"
+],
+"abortifacient#n": [
+0.85,
+"artifact",
+"abortifacient.n.01",
+"health"
+],
 "abstract art#n": [
 0.85,
 "artifact",
 "abstractionism.n.01",
 "ex-toefl"
+],
+"abyss#n": [
+0.85,
+"object",
+"abyss.n.01",
+"xw-objects"
 ],
 "access#n": [
 0.85,
@@ -46,11 +64,35 @@
 "additive.n.01",
 "food"
 ],
+"adornment#n": [
+0.85,
+"artifact",
+"adornment.n.01",
+"xw-arts"
+],
 "adult#n": [
 0.65,
 "person",
 "adult.n.01",
 "ngsl4"
+],
+"aerial#n": [
+0.95,
+"artifact",
+"antenna.n.01",
+"technology"
+],
+"aerodrome#n": [
+0.85,
+"artifact",
+"airport.n.01",
+"travel"
+],
+"aeroplane#n": [
+0.85,
+"artifact",
+"airplane.n.01",
+"technology"
 ],
 "aerosol#n": [
 0.95,
@@ -118,11 +160,35 @@
 "alga.n.01",
 "ex-toefl"
 ],
+"altimeter#n": [
+0.95,
+"artifact",
+"altimeter.n.01",
+"technology"
+],
+"ambulance#n": [
+0.95,
+"artifact",
+"ambulance.n.01",
+"xw-objects"
+],
+"ammunition#n": [
+0.85,
+"artifact",
+"ammunition.n.01",
+"crime"
+],
 "amphibian#n": [
 0.95,
 "artifact",
 "amphibian.n.01",
 "ex-toefl"
+],
+"analgesic#n": [
+0.85,
+"artifact",
+"analgesic.n.01",
+"health"
 ],
 "anatomy#n": [
 0.65,
@@ -142,11 +208,83 @@
 "angry.a.01",
 "ngsl7"
 ],
+"ankle#n": [
+0.9,
+"body",
+"ankle.n.01",
+"xw-body"
+],
+"annelid#n": [
+1,
+"animal",
+"annelid.n.01",
+"wildlife"
+],
+"ant#n": [
+1,
+"animal",
+"ant.n.01",
+"wildlife"
+],
+"anther#n": [
+1,
+"plant",
+"anther.n.01",
+"science"
+],
 "antibiotic#n": [
 0.85,
 "artifact",
 "antibiotic.n.01",
 "dom-med"
+],
+"anticoagulant#n": [
+0.85,
+"artifact",
+"anticoagulant.n.01",
+"health"
+],
+"anticonvulsant#n": [
+0.85,
+"artifact",
+"anticonvulsant.n.01",
+"xw-everyday"
+],
+"antidepressant#n": [
+0.85,
+"artifact",
+"antidepressant.n.01",
+"health"
+],
+"antidote#n": [
+0.85,
+"artifact",
+"antidote.n.01",
+"health"
+],
+"antiemetic#n": [
+0.85,
+"artifact",
+"antiemetic.n.01",
+"health"
+],
+"antihistamine#n": [
+0.85,
+"artifact",
+"antihistamine.n.01",
+"health"
+],
+"antiparticle#n": [
+0.85,
+"object",
+"antiparticle.n.01",
+"science"
+],
+"antiproton#n": [
+0.85,
+"object",
+"antiproton.n.01",
+"science"
 ],
 "antique#n": [
 0.95,
@@ -154,11 +292,29 @@
 "antique.n.02",
 "toeic7"
 ],
+"antler#n": [
+1,
+"animal",
+"antler.n.01",
+"wildlife"
+],
+"aorta#n": [
+0.9,
+"body",
+"aorta.n.01",
+"health"
+],
 "apartment#n": [
 0.95,
 "artifact",
 "apartment.n.01",
 "ngsl8"
+],
+"ape#n": [
+1,
+"animal",
+"ape.n.01",
+"wildlife"
 ],
 "appendix#n": [
 0.9,
@@ -184,6 +340,18 @@
 "appliance.n.02",
 "toeic1"
 ],
+"apron#n": [
+0.95,
+"artifact",
+"apron.n.01",
+"work"
+],
+"aquarium#n": [
+0.95,
+"artifact",
+"aquarium.n.01",
+"wildlife"
+],
 "aquifer#n": [
 0.85,
 "object",
@@ -208,6 +376,18 @@
 "arm.n.01",
 "ngsl3"
 ],
+"armament#n": [
+0.85,
+"artifact",
+"armament.n.01",
+"xw-military"
+],
+"armor#n": [
+0.85,
+"artifact",
+"armor.n.01",
+"xw-military"
+],
 "arrest#v": [
 0.7,
 "contact",
@@ -219,6 +399,12 @@
 "artifact",
 "arrow.n.02",
 "nawl3"
+],
+"artery#n": [
+0.9,
+"body",
+"artery.n.01",
+"health"
 ],
 "artist#n": [
 0.85,
@@ -298,17 +484,47 @@
 "car.n.01",
 "toeic2"
 ],
+"avenue#n": [
+0.85,
+"artifact",
+"avenue.n.02",
+"urban"
+],
 "awning#n": [
 0.85,
 "artifact",
 "awning.n.01",
 "ex-toeic-l"
 ],
+"axe#n": [
+0.95,
+"artifact",
+"ax.n.01",
+"xw-objects"
+],
+"axil#n": [
+0.95,
+"plant",
+"axil.n.01",
+"environment"
+],
+"axle#n": [
+0.85,
+"artifact",
+"axle.n.01",
+"technology"
+],
 "baby#n": [
 0.85,
 "person",
 "baby.n.01",
 "ngsl4"
+],
+"back#n": [
+1,
+"body",
+"back.n.01",
+"xw-body"
 ],
 "backpack#n": [
 0.95,
@@ -321,6 +537,12 @@
 "artifact",
 "backup.n.04",
 "office-it"
+],
+"backyard#n": [
+0.85,
+"artifact",
+"backyard.n.01",
+"xw-home"
 ],
 "bacteria#n": [
 1,
@@ -364,6 +586,12 @@
 "balcony.n.02",
 "toeic6"
 ],
+"bald#adj": [
+0.75,
+"all",
+"bald.s.02",
+"xw-body"
+],
 "ball#n": [
 0.95,
 "artifact",
@@ -382,6 +610,18 @@
 "ballroom.n.01",
 "toeic9"
 ],
+"banana#n": [
+1,
+"food",
+"banana.n.02",
+"food"
+],
+"bandage#n": [
+0.85,
+"artifact",
+"bandage.n.01",
+"health"
+],
 "bandstand#n": [
 0.85,
 "artifact",
@@ -399,6 +639,18 @@
 "food",
 "barbecue.n.01",
 "toeic7"
+],
+"barn#n": [
+0.95,
+"artifact",
+"barn.n.01",
+"environment"
+],
+"barometer#n": [
+0.95,
+"artifact",
+"barometer.n.01",
+"science"
 ],
 "barrel#n": [
 0.95,
@@ -448,6 +700,12 @@
 "battery.n.02",
 "toeic2"
 ],
+"bazooka#n": [
+0.85,
+"artifact",
+"bazooka.n.01",
+"xw-military"
+],
 "beach#n": [
 0.85,
 "object",
@@ -466,6 +724,18 @@
 "bean.n.01",
 "toeic7"
 ],
+"bear#n": [
+1,
+"animal",
+"bear.n.01",
+"wildlife"
+],
+"beard#n": [
+0.9,
+"body",
+"beard.n.01",
+"xw-body"
+],
 "bearing#n": [
 0.85,
 "artifact",
@@ -483,6 +753,12 @@
 "artifact",
 "bedroom.n.01",
 "ngsl6"
+],
+"beef#n": [
+1,
+"animal",
+"beef.n.01",
+"food"
 ],
 "beer#n": [
 1,
@@ -508,11 +784,23 @@
 "belt.n.02",
 "ngsl10"
 ],
+"beltway#n": [
+0.85,
+"artifact",
+"beltway.n.01",
+"urban"
+],
 "bench#n": [
 0.85,
 "artifact",
 "bench.n.01",
 "toeic3"
+],
+"berry#n": [
+1,
+"food",
+"berry.n.01",
+"food"
 ],
 "beverage#n": [
 1,
@@ -538,6 +826,12 @@
 "motorcycle.n.01",
 "ngsl8"
 ],
+"bile#n": [
+0.9,
+"body",
+"bile.n.01",
+"xw-body"
+],
 "billboard#n": [
 0.85,
 "artifact",
@@ -555,6 +849,18 @@
 "animal",
 "bird.n.01",
 "ngsl5"
+],
+"birthplace#n": [
+0.65,
+"location",
+"birthplace.n.01",
+"xw-people"
+],
+"biscuit#n": [
+0.95,
+"food",
+"cookie.n.01",
+"food"
 ],
 "bite#v": [
 0.7,
@@ -580,6 +886,12 @@
 "blanket.n.01",
 "toeic7"
 ],
+"blender#n": [
+0.95,
+"artifact",
+"blender.n.01",
+"technology"
+],
 "block#n": [
 0.95,
 "artifact",
@@ -591,6 +903,18 @@
 "body",
 "blood.n.01",
 "ngsl4"
+],
+"bloodstream#n": [
+1,
+"body",
+"bloodstream.n.01",
+"health"
+],
+"blossom#n": [
+1,
+"plant",
+"flower.n.02",
+"xw-objects"
 ],
 "blow#v": [
 0.7,
@@ -604,11 +928,23 @@
 "blue.s.01",
 "ngsl4"
 ],
+"boar#n": [
+1,
+"animal",
+"wild_boar.n.01",
+"wildlife"
+],
 "board#n": [
 0.85,
 "artifact",
 "display_panel.n.01",
 "ngsl3"
+],
+"boardinghouse#n": [
+0.85,
+"artifact",
+"boarding_house.n.01",
+"us-housing"
 ],
 "boardroom#n": [
 0.95,
@@ -628,6 +964,12 @@
 "body.n.03",
 "ngsl2"
 ],
+"bodywork#n": [
+0.95,
+"artifact",
+"bodywork.n.01",
+"technology"
+],
 "boiler#n": [
 0.95,
 "artifact",
@@ -646,6 +988,12 @@
 "bomb.n.01",
 "ngsl6"
 ],
+"bomber#n": [
+0.85,
+"artifact",
+"bomber.n.01",
+"military"
+],
 "bone#n": [
 0.65,
 "substance",
@@ -657,6 +1005,18 @@
 "artifact",
 "bookcase.n.01",
 "toeic10"
+],
+"bookmark#n": [
+0.85,
+"artifact",
+"bookmark.n.01",
+"xw-objects"
+],
+"bookshelf#n": [
+0.85,
+"artifact",
+"bookshelf.n.01",
+"xw-objects"
 ],
 "bookstore#n": [
 0.85,
@@ -688,6 +1048,12 @@
 "bounce.v.01",
 "bsl5"
 ],
+"bouquet#n": [
+0.85,
+"artifact",
+"bouquet.n.01",
+"culture"
+],
 "bowl#n": [
 0.95,
 "artifact",
@@ -711,6 +1077,12 @@
 "person",
 "male_child.n.01",
 "ngsl2"
+],
+"bracelet#n": [
+0.85,
+"artifact",
+"bracelet.n.02",
+"xw-objects"
 ],
 "brain#n": [
 0.9,
@@ -742,11 +1114,23 @@
 "breast.n.02",
 "ngsl7"
 ],
+"brewery#n": [
+0.95,
+"artifact",
+"brewery.n.01",
+"food"
+],
 "brick#n": [
 0.95,
 "artifact",
 "brick.n.01",
 "bsl4"
+],
+"bride#n": [
+0.85,
+"person",
+"bride.n.01",
+"xw-people"
 ],
 "bridge#n": [
 0.85,
@@ -765,6 +1149,18 @@
 "all",
 "bright.a.01",
 "ngsl6"
+],
+"bronc#n": [
+1,
+"animal",
+"bronco.n.01",
+"wildlife"
+],
+"bronchus#n": [
+0.9,
+"body",
+"bronchus.n.01",
+"health"
 ],
 "broom#n": [
 0.85,
@@ -832,17 +1228,41 @@
 "bulletin_board.n.02",
 "ex-toeic-l"
 ],
+"bullfight#n": [
+0.85,
+"artifact",
+"bullfight.n.01",
+"culture"
+],
+"bulwark#n": [
+0.85,
+"artifact",
+"rampart.n.01",
+"xw-objects"
+],
 "bus#n": [
 0.95,
 "artifact",
 "bus.n.01",
 "ngsl3"
 ],
+"bush#n": [
+1,
+"plant",
+"shrub.n.01",
+"environment"
+],
 "butter#n": [
 1,
 "food",
 "butter.n.01",
 "toeic9"
+],
+"butterfly#n": [
+1,
+"animal",
+"butterfly.n.01",
+"wildlife"
 ],
 "button#n": [
 0.95,
@@ -904,17 +1324,53 @@
 "calculator.n.02",
 "toeic3"
 ],
+"calf#n": [
+1,
+"animal",
+"calf.n.01",
+"wildlife"
+],
+"camel#n": [
+1,
+"animal",
+"camel.n.01",
+"wildlife"
+],
 "camera#n": [
 0.95,
 "artifact",
 "camera.n.01",
 "ngsl5"
 ],
+"camshaft#n": [
+0.85,
+"artifact",
+"camshaft.n.01",
+"technology"
+],
+"canal#n": [
+0.85,
+"artifact",
+"canal.n.03",
+"travel"
+],
+"candle#n": [
+0.85,
+"artifact",
+"candle.n.01",
+"xw-objects"
+],
 "candy#n": [
 1,
 "food",
 "candy.n.01",
 "toeic6"
+],
+"cannon#n": [
+0.85,
+"artifact",
+"cannon.n.01",
+"technology"
 ],
 "canopy#n": [
 0.85,
@@ -939,6 +1395,18 @@
 "artifact",
 "detonator.n.01",
 "ngsl9"
+],
+"cape#n": [
+0.95,
+"object",
+"cape.n.01",
+"environment"
+],
+"capillary#n": [
+0.9,
+"body",
+"capillary.n.02",
+"health"
 ],
 "captain#n": [
 0.95,
@@ -1012,6 +1480,12 @@
 "cartridge.n.01",
 "toeic2"
 ],
+"cascade#n": [
+0.85,
+"object",
+"cascade.n.01",
+"xw-nature"
+],
 "cashier#n": [
 0.85,
 "person",
@@ -1023,6 +1497,12 @@
 "artifact",
 "casino.n.01",
 "bsl4"
+],
+"cassette#n": [
+0.85,
+"artifact",
+"cassette.n.01",
+"technology"
 ],
 "casting#n": [
 0.85,
@@ -1042,11 +1522,23 @@
 "cat.n.01",
 "ngsl6"
 ],
+"catch#v": [
+0.7,
+"contact",
+"catch.v.04",
+"ngsl3"
+],
 "caterer#n": [
 0.65,
 "person",
 "caterer.n.01",
 "toeic4"
+],
+"catheter#n": [
+0.85,
+"artifact",
+"catheter.n.01",
+"health"
 ],
 "cattle#n": [
 1,
@@ -1060,11 +1552,23 @@
 "ceiling.n.01",
 "toeic5"
 ],
+"celery#n": [
+0.95,
+"plant",
+"celery.n.01",
+"food"
+],
 "cell membrane#n": [
 0.9,
 "body",
 "cell_membrane.n.01",
 "ex-toefl"
+],
+"cellar#n": [
+0.95,
+"artifact",
+"basement.n.01",
+"xw-everyday"
 ],
 "cellphone#n": [
 0.85,
@@ -1072,11 +1576,41 @@
 "cellular_telephone.n.01",
 "toeic1"
 ],
+"centrifuge#n": [
+0.95,
+"artifact",
+"centrifuge.n.01",
+"technology"
+],
+"centroid#n": [
+0.65,
+"location",
+"centroid.n.01",
+"science"
+],
+"centrosome#n": [
+0.9,
+"body",
+"centrosome.n.01",
+"science"
+],
+"cerebellum#n": [
+0.9,
+"body",
+"cerebellum.n.01",
+"health"
+],
 "chair#n": [
 0.95,
 "artifact",
 "chair.n.01",
 "ngsl4"
+],
+"chalkboard#n": [
+0.85,
+"artifact",
+"blackboard.n.01",
+"education"
 ],
 "chamber#n": [
 0.95,
@@ -1090,11 +1624,23 @@
 "channel.n.07",
 "ngsl6"
 ],
+"chapel#n": [
+0.85,
+"artifact",
+"chapel.n.01",
+"xw-religion-history"
+],
 "chase#v": [
 0.7,
 "motion",
 "chase.v.01",
 "ngsl10"
+],
+"chasm#n": [
+0.85,
+"object",
+"chasm.n.01",
+"environment"
 ],
 "checkout#n": [
 0.85,
@@ -1126,6 +1672,12 @@
 "chef.n.01",
 "toeic1"
 ],
+"cherry#n": [
+1,
+"plant",
+"cherry.n.02",
+"food"
+],
 "chest#n": [
 0.9,
 "body",
@@ -1144,6 +1696,18 @@
 "child.n.01",
 "ngsl1"
 ],
+"chimney#n": [
+0.95,
+"artifact",
+"chimney.n.01",
+"architecture"
+],
+"chin#n": [
+0.9,
+"body",
+"chin.n.01",
+"xw-body"
+],
 "chlorophyll#n": [
 1,
 "animal",
@@ -1156,11 +1720,29 @@
 "chocolate.n.02",
 "ngsl10"
 ],
+"chrism#n": [
+0.85,
+"artifact",
+"chrism.n.01",
+"xw-religion-history"
+],
+"chromatin#n": [
+0.9,
+"body",
+"chromatin.n.01",
+"science"
+],
 "chromosome#n": [
 0.9,
 "body",
 "chromosome.n.01",
 "ex-toefl-lecture"
+],
+"cigar#n": [
+0.85,
+"artifact",
+"cigar.n.01",
+"culture"
 ],
 "cigarette#n": [
 0.85,
@@ -1180,11 +1762,53 @@
 "circuit_breaker.n.01",
 "dom-eng"
 ],
+"circuitry#n": [
+0.7,
+"artifact",
+"circuitry.n.01",
+"technology"
+],
+"citadel#n": [
+0.85,
+"artifact",
+"bastion.n.02",
+"architecture"
+],
+"clam#n": [
+1,
+"animal",
+"clam.n.01",
+"wildlife"
+],
+"classic#n": [
+0.85,
+"artifact",
+"classic.n.01",
+"xw-arts"
+],
 "classroom#n": [
 0.95,
 "artifact",
 "classroom.n.01",
 "nawl5"
+],
+"clast#n": [
+0.85,
+"object",
+"clast.n.01",
+"science"
+],
+"clavicle#n": [
+0.9,
+"body",
+"clavicle.n.01",
+"xw-body"
+],
+"claw#n": [
+1,
+"animal",
+"claw.n.01",
+"wildlife"
 ],
 "clean#adj": [
 0.75,
@@ -1197,6 +1821,12 @@
 "artifact",
 "cleansing_agent.n.01",
 "toeic2"
+],
+"cliff#n": [
+0.85,
+"object",
+"cliff.n.01",
+"environment"
 ],
 "climb#v": [
 0.7,
@@ -1215,6 +1845,12 @@
 "artifact",
 "clip.n.03",
 "toeic5"
+],
+"cloak#n": [
+0.95,
+"artifact",
+"cloak.n.02",
+"culture"
 ],
 "cloakroom#n": [
 0.95,
@@ -1276,11 +1912,47 @@
 "coat.n.01",
 "ngsl7"
 ],
+"cochlea#n": [
+0.9,
+"body",
+"cochlea.n.01",
+"health"
+],
+"cockatoo#n": [
+1,
+"animal",
+"cockatoo.n.01",
+"wildlife"
+],
+"coconut#n": [
+1,
+"food",
+"coconut.n.02",
+"food"
+],
+"cocoon#n": [
+1,
+"animal",
+"cocoon.n.01",
+"wildlife"
+],
 "coffee#n": [
 1,
 "food",
 "coffee.n.01",
 "ngsl5"
+],
+"coffin#n": [
+0.95,
+"artifact",
+"coffin.n.01",
+"xw-everyday"
+],
+"col#n": [
+0.85,
+"object",
+"col.n.01",
+"environment"
 ],
 "cold#adj": [
 0.75,
@@ -1288,17 +1960,35 @@
 "cold.a.01",
 "ngsl4"
 ],
+"colliery#n": [
+0.85,
+"artifact",
+"colliery.n.01",
+"energy"
+],
 "colorful#adj": [
 0.75,
 "all",
 "colorful.a.01",
 "toeic5"
 ],
+"colostrum#n": [
+0.9,
+"body",
+"colostrum.n.01",
+"health"
+],
 "comb#n": [
 0.95,
 "artifact",
 "comb.n.01",
 "toeic9"
+],
+"comb#v": [
+0.7,
+"body",
+"comb.v.03",
+"health"
 ],
 "comet#n": [
 0.85,
@@ -1390,6 +2080,12 @@
 "constellation.n.02",
 "ex-toefl-lecture"
 ],
+"constituent#n": [
+0.85,
+"artifact",
+"component.n.03",
+"science"
+],
 "container#n": [
 0.95,
 "artifact",
@@ -1419,6 +2115,12 @@
 "artifact",
 "conveyer_belt.n.01",
 "ex-toeic-travel"
+],
+"cook#n": [
+0.95,
+"person",
+"cook.n.01",
+"food"
 ],
 "cook#v": [
 0.6,
@@ -1474,6 +2176,18 @@
 "corn.n.01",
 "bsl3"
 ],
+"corpse#n": [
+0.9,
+"body",
+"cadaver.n.01",
+"xw-body"
+],
+"corridor#n": [
+0.85,
+"artifact",
+"corridor.n.01",
+"architecture"
+],
 "cortex#n": [
 0.9,
 "body",
@@ -1498,6 +2212,12 @@
 "cotton.n.01",
 "bsl4"
 ],
+"cotyledon#n": [
+1,
+"plant",
+"cotyledon.n.01",
+"science"
+],
 "cough#v": [
 0.7,
 "body",
@@ -1516,17 +2236,29 @@
 "messenger.n.01",
 "toeic2"
 ],
-"course#n": [
-0.85,
-"object",
-"path.n.04",
-"ngsl1"
-],
 "court#n": [
 0.85,
 "artifact",
 "court.n.04",
 "ngsl3"
+],
+"courthouse#n": [
+0.95,
+"artifact",
+"courthouse.n.02",
+"government"
+],
+"courtroom#n": [
+0.95,
+"artifact",
+"court.n.02",
+"dom-law"
+],
+"courtyard#n": [
+0.85,
+"artifact",
+"court.n.10",
+"architecture"
 ],
 "cow#n": [
 0.65,
@@ -1534,11 +2266,23 @@
 "cow.n.03",
 "ngsl10"
 ],
+"crag#n": [
+0.85,
+"object",
+"crag.n.01",
+"xw-nature"
+],
 "crane#n": [
 0.95,
 "artifact",
 "crane.n.04",
 "toeic7"
+],
+"crankshaft#n": [
+0.85,
+"artifact",
+"crankshaft.n.01",
+"technology"
 ],
 "crate#n": [
 0.95,
@@ -1558,6 +2302,18 @@
 "cream.n.03",
 "ngsl9"
 ],
+"cricket#n": [
+1,
+"animal",
+"cricket.n.01",
+"wildlife"
+],
+"crocodile#n": [
+1,
+"animal",
+"crocodile.n.01",
+"wildlife"
+],
 "crop#n": [
 0.85,
 "plant",
@@ -1569,6 +2325,30 @@
 "motion",
 "crouch.v.01",
 "ex-toeic-l"
+],
+"crow#n": [
+1,
+"animal",
+"crow.n.01",
+"wildlife"
+],
+"crown#n": [
+0.85,
+"artifact",
+"crown.n.04",
+"culture"
+],
+"crumb#n": [
+0.75,
+"food",
+"crumb.n.03",
+"food"
+],
+"crusher#n": [
+0.95,
+"artifact",
+"crusher.n.01",
+"technology"
 ],
 "crust#n": [
 0.85,
@@ -1588,6 +2368,12 @@
 "booth.n.02",
 "ex-toeic-l"
 ],
+"cuisine#n": [
+0.85,
+"food",
+"cuisine.n.01",
+"food"
+],
 "cup#n": [
 0.95,
 "artifact",
@@ -1599,6 +2385,18 @@
 "artifact",
 "remedy.n.02",
 "nawl1"
+],
+"curry#n": [
+1,
+"food",
+"curry.n.01",
+"food"
+],
+"cursor#n": [
+0.85,
+"artifact",
+"cursor.n.01",
+"office-it"
 ],
 "curtain#n": [
 0.95,
@@ -1618,11 +2416,41 @@
 "cut.v.01",
 "ngsl2"
 ],
+"cyanobacteria#n": [
+1,
+"animal",
+"cyanobacteria.n.01",
+"science"
+],
+"cyclist#n": [
+0.85,
+"person",
+"cyclist.n.01",
+"sport"
+],
+"daisy#n": [
+1,
+"plant",
+"daisy.n.01",
+"wildlife"
+],
+"dam#n": [
+0.85,
+"artifact",
+"dam.n.01",
+"environment"
+],
 "dance#v": [
 0.7,
 "motion",
 "dance.v.01",
 "ngsl4"
+],
+"dandelion#n": [
+1,
+"plant",
+"dandelion.n.01",
+"xw-nature"
 ],
 "dark#adj": [
 0.75,
@@ -1642,6 +2470,18 @@
 "deck.n.01",
 "toeic6"
 ],
+"deer#n": [
+1,
+"animal",
+"deer.n.01",
+"wildlife"
+],
+"defibrillator#n": [
+0.95,
+"artifact",
+"defibrillator.n.01",
+"health"
+],
 "deliverable#n": [
 0.95,
 "artifact",
@@ -1659,6 +2499,12 @@
 "person",
 "dentist.n.01",
 "toeic1"
+],
+"denture#n": [
+0.85,
+"artifact",
+"denture.n.01",
+"health"
 ],
 "departure gate#n": [
 0.85,
@@ -1684,6 +2530,12 @@
 "dessert.n.01",
 "toeic2"
 ],
+"detector#n": [
+0.95,
+"artifact",
+"detector.n.01",
+"technology"
+],
 "detour#n": [
 0.85,
 "artifact",
@@ -1701,6 +2553,24 @@
 "artifact",
 "diagram.n.01",
 "toeic9"
+],
+"diaper#n": [
+0.95,
+"artifact",
+"diaper.n.01",
+"health"
+],
+"diatom#n": [
+1,
+"animal",
+"diatom.n.01",
+"science"
+],
+"dice#n": [
+0.85,
+"artifact",
+"die.n.01",
+"culture"
 ],
 "diet#n": [
 1,
@@ -1725,6 +2595,12 @@
 "food",
 "dinner.n.01",
 "ngsl4"
+],
+"dinosaur#n": [
+1,
+"animal",
+"dinosaur.n.01",
+"wildlife"
 ],
 "dirty#adj": [
 0.75,
@@ -1768,11 +2644,29 @@
 "dog.n.01",
 "ngsl4"
 ],
+"doll#n": [
+0.95,
+"artifact",
+"doll.n.01",
+"xw-objects"
+],
+"dolphin#n": [
+1,
+"animal",
+"dolphin.n.02",
+"wildlife"
+],
 "dome#n": [
 0.85,
 "artifact",
 "dome.n.03",
 "ex-toefl"
+],
+"donkey#n": [
+1,
+"animal",
+"domestic_ass.n.01",
+"wildlife"
 ],
 "donut#n": [
 0.95,
@@ -1809,6 +2703,12 @@
 "artifact",
 "dose.n.01",
 "toeic9"
+],
+"dovecote#n": [
+0.85,
+"artifact",
+"dovecote.n.01",
+"wildlife"
 ],
 "drag#v": [
 0.7,
@@ -1864,11 +2764,23 @@
 "drop.v.01",
 "ngsl3"
 ],
+"dropper#n": [
+0.95,
+"artifact",
+"dropper.n.01",
+"health"
+],
 "drug#n": [
 0.85,
 "artifact",
 "drug.n.01",
 "ngsl3"
+],
+"drugstore#n": [
+0.85,
+"artifact",
+"drugstore.n.01",
+"consumerism"
 ],
 "drum#n": [
 0.95,
@@ -1888,11 +2800,23 @@
 "divided_highway.n.01",
 "ex-ielts-listen"
 ],
+"duck#n": [
+1,
+"animal",
+"duck.n.01",
+"wildlife"
+],
 "dump#n": [
 0.85,
 "artifact",
 "dump.n.04",
 "bsl2"
+],
+"dungeon#n": [
+0.85,
+"artifact",
+"dungeon.n.02",
+"xw-military"
 ],
 "duplicate#n": [
 0.85,
@@ -1900,17 +2824,35 @@
 "duplicate.n.02",
 "toeic5"
 ],
+"dustbin#n": [
+0.95,
+"artifact",
+"ashcan.n.01",
+"xw-home"
+],
 "dwelling#n": [
 0.85,
 "artifact",
 "dwelling.n.01",
 "architecture"
 ],
+"eagle#n": [
+1,
+"animal",
+"eagle.n.01",
+"wildlife"
+],
 "ear#n": [
 0.9,
 "body",
 "ear.n.01",
 "ngsl6"
+],
+"earring#n": [
+0.95,
+"artifact",
+"earring.n.01",
+"xw-objects"
 ],
 "earth#n": [
 0.85,
@@ -1936,11 +2878,29 @@
 "egg.n.02",
 "ngsl5"
 ],
+"elbow#n": [
+0.9,
+"body",
+"elbow.n.01",
+"xw-body"
+],
 "elderly#adj": [
 0.75,
 "all",
 "aged.s.01",
 "ngsl8"
+],
+"electrode#n": [
+0.85,
+"artifact",
+"electrode.n.01",
+"science"
+],
+"electromagnet#n": [
+0.85,
+"artifact",
+"electromagnet.n.01",
+"technology"
 ],
 "electron#n": [
 0.85,
@@ -1960,11 +2920,35 @@
 "elevator.n.01",
 "toeic1"
 ],
+"embankment#n": [
+0.85,
+"artifact",
+"embankment.n.01",
+"environment"
+],
 "embassy#n": [
 0.95,
 "artifact",
 "embassy.n.01",
 "toeic5"
+],
+"ember#n": [
+0.95,
+"object",
+"ember.n.01",
+"xw-objects"
+],
+"embryo#n": [
+1,
+"animal",
+"embryo.n.02",
+"science"
+],
+"emerald#n": [
+0.65,
+"substance",
+"emerald.n.01",
+"xw-objects"
 ],
 "emergency exit#n": [
 0.95,
@@ -2020,11 +3004,23 @@
 "envelope.n.01",
 "ngsl10"
 ],
+"epithelium#n": [
+0.9,
+"body",
+"epithelium.n.01",
+"science"
+],
 "equipment#n": [
 0.85,
 "artifact",
 "equipment.n.01",
 "ngsl4"
+],
+"erythrocyte#n": [
+0.9,
+"body",
+"red_blood_cell.n.01",
+"health"
 ],
 "estuary#n": [
 0.85,
@@ -2032,11 +3028,29 @@
 "estuary.n.01",
 "ex-toefl"
 ],
+"eucalypt#n": [
+1,
+"plant",
+"eucalyptus.n.02",
+"xw-nature"
+],
 "exit#n": [
 0.7,
 "artifact",
 "exit.n.01",
 "toeic1"
+],
+"exoskeleton#n": [
+1,
+"body",
+"exoskeleton.n.01",
+"science"
+],
+"explosive#n": [
+0.85,
+"artifact",
+"explosive.n.01",
+"science"
 ],
 "export#n": [
 0.85,
@@ -2056,6 +3070,30 @@
 "eye.n.01",
 "ngsl2"
 ],
+"eyebrow#n": [
+0.9,
+"body",
+"eyebrow.n.01",
+"xw-body"
+],
+"eyelash#n": [
+0.9,
+"body",
+"eyelash.n.01",
+"xw-body"
+],
+"eyelid#n": [
+0.9,
+"body",
+"eyelid.n.01",
+"xw-everyday"
+],
+"eyeliner#n": [
+0.85,
+"artifact",
+"eyeliner.n.01",
+"xw-objects"
+],
 "fabric#n": [
 0.85,
 "artifact",
@@ -2074,6 +3112,12 @@
 "face.n.01",
 "ngsl1"
 ],
+"facsimile#n": [
+0.85,
+"artifact",
+"facsimile.n.01",
+"technology"
+],
 "factory#n": [
 0.95,
 "artifact",
@@ -2083,7 +3127,7 @@
 "fall#v": [
 0.7,
 "motion",
-"fall.v.01",
+"descend.v.01",
 "ngsl2"
 ],
 "fan#n": [
@@ -2110,6 +3154,12 @@
 "cultivated_land.n.01",
 "ex-ielts-write"
 ],
+"fascicle#n": [
+0.9,
+"body",
+"fiber_bundle.n.01",
+"science"
+],
 "fastener#n": [
 0.65,
 "person",
@@ -2134,6 +3184,12 @@
 "facsimile.n.02",
 "toeic1"
 ],
+"feather#n": [
+1,
+"animal",
+"feather.n.01",
+"wildlife"
+],
 "feed#v": [
 0.7,
 "consumption",
@@ -2157,6 +3213,12 @@
 "food",
 "roughage.n.01",
 "nawl2"
+],
+"fibre#n": [
+0.65,
+"substance",
+"fiber.n.01",
+"technology"
 ],
 "fieldwork#n": [
 0.85,
@@ -2200,11 +3262,35 @@
 "finger.n.01",
 "ngsl6"
 ],
+"fingernail#n": [
+0.9,
+"body",
+"fingernail.n.01",
+"xw-body"
+],
+"firebrick#n": [
+0.85,
+"artifact",
+"firebrick.n.01",
+"technology"
+],
 "firefighter#n": [
 0.85,
 "person",
 "fireman.n.04",
 "toeic5"
+],
+"firehouse#n": [
+0.95,
+"artifact",
+"fire_station.n.01",
+"urban"
+],
+"fireplace#n": [
+0.85,
+"artifact",
+"fireplace.n.01",
+"xw-home"
 ],
 "firewall#n": [
 0.6,
@@ -2226,9 +3312,15 @@
 ],
 "fish#n": [
 1,
-"animal",
-"fish.n.01",
+"food",
+"fish.n.02",
 "ngsl3"
+],
+"fisherman#n": [
+0.95,
+"person",
+"fisherman.n.01",
+"work"
 ],
 "fitting#n": [
 0.85,
@@ -2253,6 +3345,18 @@
 "artifact",
 "flag.n.01",
 "ngsl10"
+],
+"flatfish#n": [
+1,
+"animal",
+"flatfish.n.02",
+"wildlife"
+],
+"flax#n": [
+1,
+"plant",
+"flax.n.02",
+"food"
 ],
 "flesh#n": [
 1,
@@ -2284,11 +3388,29 @@
 "flower.n.01",
 "ngsl5"
 ],
+"flue#n": [
+0.85,
+"artifact",
+"flue_pipe.n.01",
+"technology"
+],
+"flute#n": [
+0.95,
+"artifact",
+"flute.n.01",
+"culture"
+],
 "fly#v": [
 0.7,
 "motion",
 "fly.v.01",
 "ngsl4"
+],
+"flywheel#n": [
+0.95,
+"artifact",
+"flywheel.n.01",
+"technology"
 ],
 "fob#n": [
 0.95,
@@ -2326,6 +3448,36 @@
 "footwear.n.01",
 "toeic10"
 ],
+"foramen#n": [
+0.9,
+"body",
+"foramen.n.01",
+"xw-body"
+],
+"forebrain#n": [
+0.9,
+"body",
+"forebrain.n.01",
+"science"
+],
+"forehead#n": [
+0.9,
+"body",
+"brow.n.01",
+"xw-body"
+],
+"foreleg#n": [
+1,
+"animal",
+"foreleg.n.01",
+"wildlife"
+],
+"forewing#n": [
+1,
+"animal",
+"forewing.n.01",
+"science"
+],
 "fork#n": [
 0.95,
 "artifact",
@@ -2337,6 +3489,12 @@
 "artifact",
 "forklift.n.01",
 "ex-toeic-travel"
+],
+"fortress#n": [
+0.85,
+"artifact",
+"fortress.n.01",
+"architecture"
 ],
 "fossil#n": [
 0.95,
@@ -2355,6 +3513,12 @@
 "artifact",
 "fountain.n.01",
 "toeic3"
+],
+"fox#n": [
+1,
+"animal",
+"fox.n.01",
+"wildlife"
 ],
 "foyer#n": [
 0.95,
@@ -2410,6 +3574,12 @@
 "fresh.a.01",
 "ngsl5"
 ],
+"frog#n": [
+1,
+"animal",
+"frog.n.01",
+"wildlife"
+],
 "front#n": [
 0.65,
 "location",
@@ -2421,6 +3591,12 @@
 "plant",
 "fruit.n.01",
 "ngsl6"
+],
+"fulcrum#n": [
+0.85,
+"artifact",
+"fulcrum.n.01",
+"science"
 ],
 "full#adj": [
 0.75,
@@ -2440,6 +3616,12 @@
 "fungus.n.01",
 "nawl4"
 ],
+"fur#n": [
+1,
+"animal",
+"fur.n.02",
+"xw-body"
+],
 "furnace#n": [
 0.85,
 "artifact",
@@ -2457,6 +3639,18 @@
 "artifact",
 "gallery.n.03",
 "ngsl9"
+],
+"gallstone#n": [
+0.85,
+"object",
+"gallstone.n.01",
+"health"
+],
+"gametophyte#n": [
+1,
+"plant",
+"gametophyte.n.01",
+"science"
 ],
 "gap#n": [
 0.85,
@@ -2506,6 +3700,12 @@
 "gate.n.01",
 "ngsl8"
 ],
+"gateau#n": [
+0.95,
+"food",
+"gateau.n.01",
+"food"
+],
 "gauge#n": [
 0.95,
 "artifact",
@@ -2548,6 +3748,24 @@
 "elephantine.s.01",
 "ngsl8"
 ],
+"ginger#n": [
+0.95,
+"food",
+"ginger.n.02",
+"food"
+],
+"ginkgo#n": [
+1,
+"plant",
+"ginkgo.n.01",
+"science"
+],
+"giraffe#n": [
+1,
+"animal",
+"giraffe.n.01",
+"wildlife"
+],
 "girl#n": [
 0.85,
 "person",
@@ -2559,6 +3777,18 @@
 "object",
 "glacier.n.01",
 "ex-toefl-lecture"
+],
+"glass#n": [
+0.95,
+"artifact",
+"glass.n.02",
+"ngsl4"
+],
+"glasshouse#n": [
+0.95,
+"artifact",
+"greenhouse.n.01",
+"architecture"
 ],
 "globe#n": [
 0.85,
@@ -2581,8 +3811,26 @@
 "golden#adj": [
 0.75,
 "all",
-"gold.s.01",
+"aureate.s.02",
 "ngsl10"
+],
+"goose#n": [
+1,
+"animal",
+"goose.n.01",
+"wildlife"
+],
+"gorilla#n": [
+1,
+"animal",
+"gorilla.n.01",
+"wildlife"
+],
+"gourmet#n": [
+0.65,
+"person",
+"epicure.n.01",
+"food"
 ],
 "grain#n": [
 1,
@@ -2631,6 +3879,12 @@
 "artifact",
 "greenhouse.n.01",
 "ex-ielts-listen"
+],
+"grenade#n": [
+0.85,
+"artifact",
+"grenade.n.01",
+"xw-military"
 ],
 "grid#n": [
 0.85,
@@ -2686,6 +3940,12 @@
 "gun.n.01",
 "ngsl6"
 ],
+"gusher#n": [
+0.85,
+"artifact",
+"gusher.n.01",
+"energy"
+],
 "gut#n": [
 1,
 "body",
@@ -2704,6 +3964,12 @@
 "gymnasium.n.02",
 "toeic10"
 ],
+"gyroscope#n": [
+0.95,
+"artifact",
+"gyroscope.n.01",
+"technology"
+],
 "habitat#n": [
 0.65,
 "location",
@@ -2715,6 +3981,12 @@
 "body",
 "hair.n.01",
 "ngsl4"
+],
+"hairdresser#n": [
+0.85,
+"person",
+"hairdresser.n.01",
+"work"
 ],
 "hall#n": [
 0.95,
@@ -2734,6 +4006,12 @@
 "hamburger.n.01",
 "toeic8"
 ],
+"hammer#n": [
+0.95,
+"artifact",
+"hammer.n.02",
+"work"
+],
 "hand luggage#n": [
 0.85,
 "artifact",
@@ -2745,6 +4023,24 @@
 "body",
 "hand.n.01",
 "ngsl1"
+],
+"handbag#n": [
+0.95,
+"artifact",
+"bag.n.04",
+"consumerism"
+],
+"handle#n": [
+0.95,
+"artifact",
+"handle.n.01",
+"technology"
+],
+"handrail#n": [
+0.85,
+"artifact",
+"bannister.n.02",
+"architecture"
 ],
 "handset#n": [
 0.85,
@@ -2770,6 +4066,12 @@
 "hardware.n.02",
 "toeic4"
 ],
+"harvest#v": [
+0.7,
+"contact",
+"reap.v.01",
+"food"
+],
 "hat#n": [
 0.85,
 "artifact",
@@ -2788,11 +4090,23 @@
 "hawk.n.01",
 "nawl4"
 ],
+"hay#n": [
+0.95,
+"food",
+"hay.n.01",
+"environment"
+],
 "head#n": [
 0.9,
 "body",
 "head.n.01",
 "ngsl1"
+],
+"headland#n": [
+0.85,
+"object",
+"promontory.n.01",
+"environment"
 ],
 "headphone#n": [
 0.95,
@@ -2824,11 +4138,23 @@
 "heater.n.01",
 "toeic8"
 ],
+"heather#n": [
+1,
+"plant",
+"heather.n.01",
+"xw-nature"
+],
 "heavy#adj": [
 0.75,
 "all",
 "heavy.a.01",
 "ngsl4"
+],
+"hedgehog#n": [
+1,
+"animal",
+"hedgehog.n.02",
+"wildlife"
 ],
 "helicopter#n": [
 0.85,
@@ -2842,17 +4168,35 @@
 "helmet.n.01",
 "toeic8"
 ],
+"helmsman#n": [
+0.65,
+"person",
+"helmsman.n.01",
+"travel"
+],
 "herbivore#n": [
 1,
 "animal",
 "herbivore.n.01",
 "ex-toefl"
 ],
+"herring#n": [
+1,
+"animal",
+"herring.n.02",
+"food"
+],
 "hibernate#v": [
 0.7,
 "body",
 "hibernate.v.01",
 "wildlife"
+],
+"highland#n": [
+0.85,
+"object",
+"highland.n.01",
+"environment"
 ],
 "highway#n": [
 0.85,
@@ -2890,6 +4234,12 @@
 "hole.n.01",
 "ngsl6"
 ],
+"honey#n": [
+0.95,
+"food",
+"honey.n.01",
+"food"
+],
 "hook#n": [
 0.95,
 "artifact",
@@ -2908,6 +4258,12 @@
 "horse.n.02",
 "ngsl5"
 ],
+"horsemeat#n": [
+0.95,
+"food",
+"horsemeat.n.01",
+"food"
+],
 "hostel#n": [
 0.85,
 "artifact",
@@ -2925,6 +4281,12 @@
 "artifact",
 "hotel.n.01",
 "ngsl3"
+],
+"hound#n": [
+1,
+"animal",
+"hound.n.01",
+"wildlife"
 ],
 "house#n": [
 0.95,
@@ -2950,6 +4312,18 @@
 "huge.s.01",
 "ngsl4"
 ],
+"humanity#n": [
+1,
+"animal",
+"world.n.08",
+"xw-people"
+],
+"humankind#n": [
+1,
+"animal",
+"world.n.08",
+"xw-people"
+],
 "hungry#adj": [
 0.75,
 "all",
@@ -2974,17 +4348,53 @@
 "icy.s.03",
 "toeic5"
 ],
+"idol#n": [
+0.85,
+"artifact",
+"idol.n.01",
+"xw-religion-history"
+],
 "immune system#n": [
 0.9,
 "body",
 "immune_system.n.01",
 "dom-med"
 ],
+"implement#n": [
+0.95,
+"artifact",
+"implement.n.01",
+"xw-objects"
+],
 "import#n": [
 0.85,
 "artifact",
 "import.n.01",
 "dom-biz"
+],
+"incinerator#n": [
+0.85,
+"artifact",
+"incinerator.n.01",
+"environment"
+],
+"incisor#n": [
+0.9,
+"body",
+"incisor.n.01",
+"xw-body"
+],
+"inductor#n": [
+0.85,
+"artifact",
+"inductor.n.01",
+"technology"
+],
+"infirmary#n": [
+0.85,
+"artifact",
+"hospital.n.01",
+"health"
 ],
 "information system#n": [
 0.6,
@@ -3003,6 +4413,12 @@
 "artifact",
 "ingredient.n.01",
 "toeic2"
+],
+"inn#n": [
+0.95,
+"artifact",
+"hostel.n.01",
+"travel"
 ],
 "innovation#n": [
 0.85,
@@ -3034,6 +4450,12 @@
 "insulin.n.01",
 "dom-med"
 ],
+"interferometer#n": [
+0.95,
+"artifact",
+"interferometer.n.01",
+"science"
+],
 "internet#n": [
 0.85,
 "artifact",
@@ -3064,6 +4486,24 @@
 "jail.n.01",
 "ngsl10"
 ],
+"jasmine#n": [
+0.95,
+"plant",
+"jasmine.n.01",
+"environment"
+],
+"jaw#n": [
+0.9,
+"body",
+"jaw.n.01",
+"xw-body"
+],
+"jawbone#n": [
+0.9,
+"body",
+"lower_jaw.n.01",
+"xw-body"
+],
 "jeans#n": [
 0.95,
 "artifact",
@@ -3076,6 +4516,12 @@
 "jet.n.01",
 "toeic4"
 ],
+"jewel#n": [
+0.95,
+"artifact",
+"jewel.n.01",
+"xw-objects"
+],
 "jewelry#n": [
 0.85,
 "artifact",
@@ -3087,6 +4533,12 @@
 "motion",
 "jog.v.03",
 "toeic4"
+],
+"joint#n": [
+0.9,
+"body",
+"joint.n.01",
+"xw-body"
 ],
 "juice#n": [
 1,
@@ -3105,6 +4557,24 @@
 "artifact",
 "junction.n.01",
 "ex-ielts-listen"
+],
+"juniper#n": [
+1,
+"plant",
+"juniper.n.02",
+"environment"
+],
+"kangaroo#n": [
+1,
+"animal",
+"kangaroo.n.01",
+"wildlife"
+],
+"kettle#n": [
+0.85,
+"artifact",
+"kettle.n.01",
+"food"
 ],
 "key#n": [
 0.95,
@@ -3172,6 +4642,12 @@
 "knife.n.01",
 "ngsl10"
 ],
+"knit#v": [
+0.6,
+"creation",
+"knit.v.01",
+"xw-actions"
+],
 "knock#v": [
 0.7,
 "contact",
@@ -3190,6 +4666,18 @@
 "lab.n.01",
 "ngsl9"
 ],
+"labyrinth#n": [
+0.85,
+"artifact",
+"maze.n.01",
+"architecture"
+],
+"lacquerware#n": [
+0.95,
+"artifact",
+"lacquerware.n.01",
+"culture"
+],
 "ladder#n": [
 0.95,
 "artifact",
@@ -3201,6 +4689,18 @@
 "object",
 "lake.n.01",
 "ngsl7"
+],
+"lakeside#n": [
+0.85,
+"object",
+"lakeside.n.01",
+"environment"
+],
+"lamina#n": [
+0.9,
+"body",
+"lamina.n.01",
+"science"
 ],
 "lamp#n": [
 0.95,
@@ -3298,6 +4798,12 @@
 "lawn.n.01",
 "toeic5"
 ],
+"laxative#n": [
+0.85,
+"artifact",
+"laxative.n.01",
+"health"
+],
 "leaf#n": [
 1,
 "plant",
@@ -3328,11 +4834,41 @@
 "leather.n.01",
 "ngsl10"
 ],
+"leatherback#n": [
+1,
+"animal",
+"leatherback_turtle.n.01",
+"wildlife"
+],
+"leek#n": [
+1,
+"plant",
+"leek.n.01",
+"food"
+],
 "leg#n": [
 1,
 "body",
 "leg.n.01",
 "ngsl4"
+],
+"lemonade#n": [
+1,
+"food",
+"lemonade.n.01",
+"food"
+],
+"leopard#n": [
+1,
+"animal",
+"leopard.n.02",
+"wildlife"
+],
+"leukocyte#n": [
+0.9,
+"body",
+"leukocyte.n.01",
+"health"
 ],
 "lever#n": [
 0.85,
@@ -3351,6 +4887,18 @@
 "artifact",
 "library.n.01",
 "ngsl5"
+],
+"lick#v": [
+0.7,
+"contact",
+"lick.v.02",
+"xw-body"
+],
+"lid#n": [
+0.95,
+"artifact",
+"lid.n.02",
+"xw-objects"
 ],
 "life jacket#n": [
 0.85,
@@ -3394,11 +4942,29 @@
 "linen.n.01",
 "dom-hosp"
 ],
+"lioness#n": [
+1,
+"animal",
+"lioness.n.01",
+"wildlife"
+],
+"lionfish#n": [
+1,
+"animal",
+"lionfish.n.01",
+"wildlife"
+],
 "lip#n": [
 0.9,
 "body",
 "lip.n.01",
 "ngsl9"
+],
+"lipstick#n": [
+0.85,
+"artifact",
+"lipstick.n.01",
+"culture"
 ],
 "little#adj": [
 0.75,
@@ -3436,11 +5002,23 @@
 "anteroom.n.01",
 "toeic1"
 ],
+"lock#n": [
+0.95,
+"artifact",
+"lock.n.01",
+"xw-home"
+],
 "locker#n": [
 0.85,
 "artifact",
 "cabinet.n.03",
 "ex-ielts-gt-life"
+],
+"locomotive#n": [
+0.85,
+"artifact",
+"locomotive.n.01",
+"travel"
 ],
 "lodging#n": [
 0.85,
@@ -3496,6 +5074,12 @@
 "lung.n.01",
 "nawl3"
 ],
+"lymphocyte#n": [
+0.9,
+"body",
+"lymphocyte.n.01",
+"health"
+],
 "machine tool#n": [
 0.95,
 "artifact",
@@ -3513,6 +5097,18 @@
 "artifact",
 "machinery.n.01",
 "ex-toeic-travel"
+],
+"macrophage#n": [
+0.9,
+"body",
+"macrophage.n.01",
+"health"
+],
+"maggot#n": [
+1,
+"animal",
+"maggot.n.01",
+"xw-nature"
 ],
 "mainland#n": [
 0.85,
@@ -3544,11 +5140,35 @@
 "man.n.01",
 "ngsl1"
 ],
+"mangosteen#n": [
+1,
+"food",
+"mangosteen.n.02",
+"food"
+],
 "mangrove#n": [
 1,
 "plant",
 "mangrove.n.01",
 "dom-env"
+],
+"mankind#n": [
+1,
+"animal",
+"world.n.08",
+"society"
+],
+"manse#n": [
+0.85,
+"artifact",
+"mansion.n.02",
+"society"
+],
+"mansion#n": [
+0.85,
+"artifact",
+"mansion.n.02",
+"architecture"
 ],
 "mantle#n": [
 0.85,
@@ -3562,17 +5182,35 @@
 "map.n.01",
 "ngsl5"
 ],
+"maple#n": [
+1,
+"plant",
+"maple.n.02",
+"wildlife"
+],
 "march#v": [
 0.7,
 "motion",
 "march.v.03",
 "ngsl9"
 ],
+"mariner#n": [
+0.65,
+"person",
+"mariner.n.01",
+"xw-everyday"
+],
 "marker#n": [
 0.85,
 "artifact",
 "marker.n.01",
 "nawl1"
+],
+"marketplace#n": [
+0.85,
+"artifact",
+"marketplace.n.02",
+"economy"
 ],
 "marquee#n": [
 0.85,
@@ -3586,11 +5224,29 @@
 "marrow.n.01",
 "nawl5"
 ],
+"mascot#n": [
+0.65,
+"person",
+"mascot.n.01",
+"sport"
+],
 "mask#n": [
 0.85,
 "artifact",
 "mask.n.01",
 "toeic4"
+],
+"massif#n": [
+0.85,
+"object",
+"massif.n.01",
+"science"
+],
+"mast#n": [
+0.95,
+"artifact",
+"mast.n.01",
+"travel"
 ],
 "masterpiece#n": [
 0.85,
@@ -3609,6 +5265,18 @@
 "substance",
 "material.n.01",
 "ngsl3"
+],
+"mausoleum#n": [
+0.95,
+"artifact",
+"mausoleum.n.01",
+"architecture"
+],
+"maze#n": [
+0.85,
+"artifact",
+"maze.n.01",
+"xw-objects"
 ],
 "meal#n": [
 1,
@@ -3646,6 +5314,12 @@
 "membrane.n.01",
 "nawl4"
 ],
+"meninges#n": [
+0.9,
+"body",
+"meninx.n.01",
+"health"
+],
 "merchandise#n": [
 0.85,
 "artifact",
@@ -3658,17 +5332,35 @@
 "mercury.n.01",
 "nawl5"
 ],
+"meristem#n": [
+1,
+"plant",
+"meristem.n.01",
+"science"
+],
 "meteorite#n": [
 0.95,
 "object",
 "meteorite.n.01",
 "ex-toefl"
 ],
+"metro#n": [
+0.65,
+"artifact",
+"metro.n.01",
+"urban"
+],
 "mice#n": [
 1,
 "animal",
 "mouse.n.01",
 "dom-hosp"
+],
+"microcomputer#n": [
+0.85,
+"artifact",
+"personal_computer.n.01",
+"technology"
 ],
 "microfilm#n": [
 0.85,
@@ -3688,11 +5380,23 @@
 "microphone.n.01",
 "toeic4"
 ],
+"microprocessor#n": [
+0.85,
+"artifact",
+"microprocessor.n.01",
+"technology"
+],
 "microscope#n": [
 0.95,
 "artifact",
 "microscope.n.01",
 "toeic5"
+],
+"microtubule#n": [
+0.9,
+"body",
+"microtubule.n.01",
+"science"
 ],
 "microwave#n": [
 0.95,
@@ -3712,11 +5416,23 @@
 "milling.n.01",
 "dom-eng"
 ],
+"mine#n": [
+0.85,
+"artifact",
+"mine.n.01",
+"energy"
+],
 "minibar#n": [
 0.95,
 "artifact",
 "minibar.n.01",
 "dom-hosp"
+],
+"minicomputer#n": [
+0.85,
+"artifact",
+"minicomputer.n.01",
+"technology"
 ],
 "mirror#n": [
 0.85,
@@ -3729,6 +5445,12 @@
 "artifact",
 "missile.n.01",
 "nawl2"
+],
+"mitochondrion#n": [
+0.9,
+"body",
+"mitochondrion.n.01",
+"science"
 ],
 "mock-up#n": [
 0.85,
@@ -3760,11 +5482,23 @@
 "molecule.n.01",
 "dom-env"
 ],
+"monastery#n": [
+0.85,
+"artifact",
+"monastery.n.01",
+"xw-religion-history"
+],
 "monkey#n": [
 1,
 "animal",
 "monkey.n.01",
 "nawl1"
+],
+"monocyte#n": [
+0.9,
+"body",
+"monocyte.n.01",
+"health"
 ],
 "monument#n": [
 0.85,
@@ -3784,11 +5518,23 @@
 "mosaic.n.01",
 "ex-toefl"
 ],
+"mosque#n": [
+0.95,
+"artifact",
+"mosque.n.01",
+"xw-religion-history"
+],
 "mosquito#n": [
 1,
 "animal",
 "mosquito.n.01",
 "toeic10"
+],
+"moss#n": [
+1,
+"plant",
+"moss.n.01",
+"wildlife"
 ],
 "mother#n": [
 0.85,
@@ -3808,6 +5554,18 @@
 "motorcycle.n.01",
 "toeic5"
 ],
+"motorist#n": [
+0.65,
+"person",
+"motorist.n.01",
+"travel"
+],
+"motorway#n": [
+0.85,
+"artifact",
+"expressway.n.01",
+"travel"
+],
 "mountain#n": [
 0.95,
 "object",
@@ -3820,6 +5578,12 @@
 "mouse.n.04",
 "ngsl7"
 ],
+"moustache#n": [
+0.9,
+"body",
+"mustache.n.01",
+"culture"
+],
 "mouth#n": [
 0.9,
 "body",
@@ -3831,6 +5595,12 @@
 "artifact",
 "lawn_mower.n.01",
 "toeic10"
+],
+"mucosa#n": [
+0.9,
+"body",
+"mucous_membrane.n.01",
+"health"
 ],
 "mural#n": [
 0.85,
@@ -3867,6 +5637,12 @@
 "all",
 "naked.s.05",
 "nawl2"
+],
+"nape#n": [
+0.9,
+"body",
+"nape.n.01",
+"xw-body"
 ],
 "narrow#adj": [
 0.75,
@@ -3928,6 +5704,12 @@
 "nerve_cell.n.01",
 "nawl5"
 ],
+"neutrophil#n": [
+0.9,
+"body",
+"neutrophil.n.01",
+"health"
+],
 "new#adj": [
 0.75,
 "all",
@@ -3940,11 +5722,35 @@
 "newsstand.n.01",
 "toeic5"
 ],
+"nib#n": [
+0.85,
+"artifact",
+"nib.n.01",
+"education"
+],
+"nightclub#n": [
+0.95,
+"artifact",
+"cabaret.n.01",
+"urban"
+],
 "nose#n": [
 0.9,
 "body",
 "nose.n.01",
 "ngsl8"
+],
+"nostril#n": [
+0.9,
+"body",
+"nostril.n.01",
+"xw-body"
+],
+"nucleolus#n": [
+0.9,
+"body",
+"nucleolus.n.01",
+"science"
 ],
 "nucleus#n": [
 0.9,
@@ -3964,11 +5770,29 @@
 "nursery.n.01",
 "ex-ielts-listen"
 ],
+"oak#n": [
+1,
+"plant",
+"oak.n.01",
+"wildlife"
+],
+"observatory#n": [
+0.95,
+"artifact",
+"observatory.n.01",
+"space"
+],
 "ocean#n": [
 0.85,
 "object",
 "ocean.n.01",
 "ngsl10"
+],
+"octopus#n": [
+1,
+"animal",
+"octopus.n.02",
+"wildlife"
 ],
 "office#n": [
 0.95,
@@ -3988,6 +5812,18 @@
 "young.n.01",
 "ex-toefl"
 ],
+"oil#n": [
+0.95,
+"food",
+"vegetable_oil.n.01",
+"ngsl4"
+],
+"ointment#n": [
+0.85,
+"artifact",
+"ointment.n.01",
+"health"
+],
 "old#adj": [
 0.75,
 "all",
@@ -4000,11 +5836,23 @@
 "one-way_street.n.02",
 "ex-ielts-listen"
 ],
+"open#adj": [
+0.75,
+"all",
+"open.a.01",
+"architecture"
+],
 "operating room#n": [
 0.95,
 "artifact",
 "operating_room.n.01",
 "dom-med"
+],
+"opium#n": [
+0.85,
+"artifact",
+"opium.n.01",
+"health"
 ],
 "orbit#n": [
 0.65,
@@ -4024,6 +5872,42 @@
 "organ.n.01",
 "nawl2"
 ],
+"ornament#n": [
+0.85,
+"artifact",
+"decoration.n.01",
+"culture"
+],
+"oscilloscope#n": [
+0.95,
+"artifact",
+"oscilloscope.n.01",
+"technology"
+],
+"osteoblast#n": [
+0.9,
+"body",
+"osteoblast.n.01",
+"science"
+],
+"osteoclast#n": [
+0.9,
+"body",
+"osteoclast.n.01",
+"health"
+],
+"otter#n": [
+1,
+"animal",
+"otter.n.02",
+"xw-everyday"
+],
+"outbuilding#n": [
+0.95,
+"artifact",
+"outbuilding.n.01",
+"architecture"
+],
 "outfit#n": [
 0.85,
 "artifact",
@@ -4035,6 +5919,12 @@
 "artifact",
 "mercantile_establishment.n.01",
 "toeic3"
+],
+"outpost#n": [
+0.85,
+"artifact",
+"outpost.n.03",
+"xw-military"
 ],
 "output#n": [
 0.6,
@@ -4048,11 +5938,35 @@
 "oven.n.01",
 "toeic3"
 ],
+"overcoat#n": [
+0.85,
+"artifact",
+"greatcoat.n.01",
+"xw-everyday"
+],
 "override#n": [
 0.85,
 "artifact",
 "override.n.01",
 "ex-toefl-campus"
+],
+"ovule#n": [
+1,
+"plant",
+"ovule.n.01",
+"xw-nature"
+],
+"ovum#n": [
+0.9,
+"body",
+"ovum.n.01",
+"science"
+],
+"owl#n": [
+1,
+"animal",
+"owl.n.01",
+"wildlife"
 ],
 "ozone layer#n": [
 0.85,
@@ -4090,6 +6004,12 @@
 "analgesic.n.01",
 "dom-med"
 ],
+"paint#n": [
+0.85,
+"artifact",
+"paint.n.01",
+"xw-objects"
+],
 "paint#v": [
 0.7,
 "contact",
@@ -4101,6 +6021,12 @@
 "person",
 "painter.n.01",
 "toeic3"
+],
+"palanquin#n": [
+0.85,
+"artifact",
+"palanquin.n.01",
+"culture"
 ],
 "pale#adj": [
 0.75,
@@ -4120,6 +6046,12 @@
 "pan.n.01",
 "toeic6"
 ],
+"pancake#n": [
+0.95,
+"food",
+"pancake.n.01",
+"food"
+],
 "pant#n": [
 0.95,
 "artifact",
@@ -4131,6 +6063,12 @@
 "artifact",
 "paperback_book.n.01",
 "toeic7"
+],
+"parachute#n": [
+0.95,
+"artifact",
+"parachute.n.01",
+"technology"
 ],
 "parasite#n": [
 1,
@@ -4204,6 +6142,30 @@
 "patient.n.01",
 "ngsl3"
 ],
+"peacock#n": [
+1,
+"animal",
+"peacock.n.02",
+"wildlife"
+],
+"pear#n": [
+1,
+"food",
+"pear.n.01",
+"food"
+],
+"pebble#n": [
+0.85,
+"object",
+"pebble.n.01",
+"nature"
+],
+"pedal#n": [
+0.95,
+"artifact",
+"pedal.n.02",
+"technology"
+],
 "pedestrian crossing#n": [
 0.85,
 "artifact",
@@ -4216,17 +6178,47 @@
 "pedestrian.n.01",
 "urban"
 ],
+"peel#n": [
+1,
+"food",
+"peel.n.02",
+"food"
+],
 "peg#n": [
 0.85,
 "artifact",
 "peg.n.01",
 "bsl4"
 ],
+"pelvis#n": [
+0.9,
+"body",
+"pelvis.n.01",
+"xw-body"
+],
 "pen#n": [
 0.85,
 "artifact",
 "pen.n.01",
 "ngsl9"
+],
+"pencil#n": [
+0.95,
+"artifact",
+"pencil.n.01",
+"education"
+],
+"penguin#n": [
+1,
+"animal",
+"penguin.n.01",
+"wildlife"
+],
+"peninsula#n": [
+0.95,
+"object",
+"peninsula.n.01",
+"environment"
 ],
 "pepper#n": [
 1,
@@ -4257,6 +6249,18 @@
 "animal",
 "pet.n.01",
 "toeic3"
+],
+"petiole#n": [
+0.95,
+"plant",
+"petiole.n.01",
+"xw-nature"
+],
+"phagocyte#n": [
+0.9,
+"body",
+"phagocyte.n.01",
+"health"
 ],
 "phone#n": [
 0.95,
@@ -4293,6 +6297,12 @@
 "person",
 "photographer.n.01",
 "toeic2"
+],
+"phytoplankton#n": [
+1,
+"animal",
+"phytoplankton.n.01",
+"science"
 ],
 "piano#n": [
 0.95,
@@ -4342,6 +6352,12 @@
 "hog.n.03",
 "ngsl9"
 ],
+"pigeon#n": [
+1,
+"animal",
+"pigeon.n.01",
+"wildlife"
+],
 "pigment#n": [
 0.85,
 "artifact",
@@ -4366,6 +6382,12 @@
 "pilot.n.02",
 "ngsl7"
 ],
+"pine#n": [
+1,
+"plant",
+"pine.n.01",
+"xw-nature"
+],
 "pink#adj": [
 0.75,
 "all",
@@ -4378,11 +6400,23 @@
 "pipe.n.02",
 "ngsl10"
 ],
+"pistol#n": [
+0.85,
+"artifact",
+"pistol.n.01",
+"crime"
+],
 "pit#n": [
 0.85,
 "object",
 "pit.n.01",
 "bsl5"
+],
+"pituitary#n": [
+0.9,
+"body",
+"pituitary.n.01",
+"health"
 ],
 "pixel#n": [
 0.85,
@@ -4426,6 +6460,12 @@
 "plankton.n.01",
 "ex-toefl"
 ],
+"plasterboard#n": [
+0.85,
+"artifact",
+"plasterboard.n.01",
+"architecture"
+],
 "plate#n": [
 0.95,
 "artifact",
@@ -4438,17 +6478,41 @@
 "platform.n.01",
 "ngsl8"
 ],
+"playground#n": [
+0.85,
+"artifact",
+"playground.n.02",
+"xw-objects"
+],
+"pleura#n": [
+0.9,
+"body",
+"pleura.n.01",
+"health"
+],
 "plot#n": [
 0.65,
 "location",
 "plot.n.02",
 "ngsl7"
 ],
+"ploughshare#n": [
+0.85,
+"artifact",
+"plowshare.n.01",
+"xw-objects"
+],
 "plow#n": [
 0.95,
 "artifact",
 "plow.n.01",
 "toeic10"
+],
+"plumage#n": [
+1,
+"animal",
+"feather.n.01",
+"wildlife"
 ],
 "plumber#n": [
 0.85,
@@ -4486,6 +6550,12 @@
 "pollinator.n.01",
 "ex-toefl"
 ],
+"polychaete#n": [
+1,
+"animal",
+"polychaete.n.01",
+"wildlife"
+],
 "pool#n": [
 0.95,
 "artifact",
@@ -4497,6 +6567,18 @@
 "plant",
 "popcorn.n.01",
 "toeic8"
+],
+"porcelain#n": [
+0.85,
+"artifact",
+"porcelain.n.01",
+"xw-objects"
+],
+"porch#n": [
+0.95,
+"artifact",
+"porch.n.01",
+"architecture"
 ],
 "portion#n": [
 0.85,
@@ -4552,6 +6634,12 @@
 "prescription_drug.n.01",
 "ex-ielts-gt-life"
 ],
+"preservative#n": [
+0.65,
+"substance",
+"preservative.n.01",
+"food"
+],
 "prey#n": [
 1,
 "animal",
@@ -4575,6 +6663,12 @@
 "artifact",
 "press.n.03",
 "ex-toefl"
+],
+"priory#n": [
+0.85,
+"artifact",
+"priory.n.01",
+"culture"
 ],
 "prison#n": [
 0.85,
@@ -4606,17 +6700,53 @@
 "projector.n.02",
 "ex-toeic-travel"
 ],
+"promontory#n": [
+0.85,
+"object",
+"promontory.n.01",
+"environment"
+],
+"prostate#n": [
+0.9,
+"body",
+"prostate_gland.n.01",
+"health"
+],
 "proton#n": [
 0.85,
 "object",
 "proton.n.01",
 "nawl5"
 ],
+"protozoan#n": [
+1,
+"animal",
+"protozoan.n.01",
+"science"
+],
+"protractor#n": [
+0.95,
+"artifact",
+"protractor.n.01",
+"education"
+],
+"pterosaur#n": [
+1,
+"animal",
+"pterosaur.n.01",
+"science"
+],
 "pub#n": [
 0.95,
 "artifact",
 "public_house.n.01",
 "ngsl8"
+],
+"pubis#n": [
+0.9,
+"body",
+"pubis.n.01",
+"xw-body"
 ],
 "public transport#n": [
 0.6,
@@ -4630,6 +6760,12 @@
 "pull.v.01",
 "ngsl3"
 ],
+"pulpit#n": [
+0.85,
+"artifact",
+"dais.n.01",
+"xw-religion-history"
+],
 "pump#n": [
 0.95,
 "artifact",
@@ -4642,11 +6778,29 @@
 "punch.v.01",
 "nawl1"
 ],
+"pupa#n": [
+1,
+"animal",
+"pupa.n.01",
+"wildlife"
+],
 "pupil#n": [
 0.85,
 "person",
 "schoolchild.n.01",
 "ngsl8"
+],
+"puppy#n": [
+1,
+"animal",
+"puppy.n.01",
+"wildlife"
+],
+"purple#adj": [
+0.75,
+"all",
+"purple.s.01",
+"xw-qualities"
 ],
 "purse#n": [
 0.95,
@@ -4666,11 +6820,41 @@
 "push.v.01",
 "ngsl4"
 ],
+"python#n": [
+1,
+"animal",
+"python.n.01",
+"wildlife"
+],
+"quarry#n": [
+0.85,
+"artifact",
+"pit.n.09",
+"environment"
+],
+"rabbit#n": [
+1,
+"animal",
+"rabbit.n.01",
+"wildlife"
+],
+"racehorse#n": [
+1,
+"animal",
+"racehorse.n.01",
+"sport"
+],
 "rack#n": [
 0.85,
 "artifact",
 "rack.n.01",
 "toeic5"
+],
+"racket#n": [
+0.95,
+"artifact",
+"racket.n.04",
+"sport"
 ],
 "radar#n": [
 0.6,
@@ -4702,6 +6886,12 @@
 "railway.n.01",
 "toeic10"
 ],
+"rainbow#n": [
+0.65,
+"object",
+"rainbow.n.01",
+"xw-nature"
+],
 "raincoat#n": [
 0.85,
 "artifact",
@@ -4720,11 +6910,35 @@
 "random-access_memory.n.01",
 "dom-it"
 ],
+"ramp#n": [
+0.85,
+"artifact",
+"ramp.n.01",
+"xw-everyday"
+],
+"rampart#n": [
+0.85,
+"artifact",
+"rampart.n.01",
+"architecture"
+],
+"raptor#n": [
+1,
+"animal",
+"bird_of_prey.n.01",
+"wildlife"
+],
 "rat#n": [
 1,
 "animal",
 "rat.n.01",
 "ngsl10"
+],
+"razor#n": [
+0.85,
+"artifact",
+"razor.n.01",
+"xw-body"
 ],
 "reach#n": [
 0.65,
@@ -4816,6 +7030,30 @@
 "regulator.n.01",
 "bsl1"
 ],
+"rein#n": [
+0.85,
+"artifact",
+"rein.n.01",
+"sport"
+],
+"relic#n": [
+0.85,
+"artifact",
+"relic.n.01",
+"culture"
+],
+"repast#n": [
+0.95,
+"food",
+"meal.n.01",
+"food"
+],
+"replica#n": [
+0.85,
+"artifact",
+"replica.n.01",
+"xw-objects"
+],
 "repository#n": [
 0.85,
 "artifact",
@@ -4852,6 +7090,30 @@
 "public_toilet.n.01",
 "toeic7"
 ],
+"retina#n": [
+0.9,
+"body",
+"retina.n.01",
+"health"
+],
+"rhinoceros#n": [
+1,
+"animal",
+"rhinoceros.n.01",
+"wildlife"
+],
+"rhizome#n": [
+0.95,
+"plant",
+"rhizome.n.01",
+"xw-nature"
+],
+"rib#n": [
+0.9,
+"body",
+"rib.n.02",
+"xw-body"
+],
 "rice#n": [
 1,
 "food",
@@ -4870,6 +7132,12 @@
 "rider.n.01",
 "toeic9"
 ],
+"rifle#n": [
+0.85,
+"artifact",
+"rifle.n.01",
+"technology"
+],
 "rig#n": [
 0.85,
 "artifact",
@@ -4882,6 +7150,12 @@
 "ring.n.08",
 "ngsl4"
 ],
+"ripe#adj": [
+0.75,
+"all",
+"ripe.a.01",
+"food"
+],
 "river#n": [
 0.85,
 "object",
@@ -4893,6 +7167,12 @@
 "artifact",
 "road.n.01",
 "ngsl2"
+],
+"roadside#n": [
+0.85,
+"artifact",
+"wayside.n.01",
+"xw-objects"
 ],
 "robot#n": [
 0.95,
@@ -4942,6 +7222,12 @@
 "rose.n.01",
 "ngsl10"
 ],
+"rouge#n": [
+0.85,
+"artifact",
+"rouge.n.01",
+"xw-everyday"
+],
 "rough#adj": [
 0.75,
 "all",
@@ -4960,6 +7246,12 @@
 "traffic_circle.n.01",
 "ex-ielts-listen"
 ],
+"roundworm#n": [
+1,
+"animal",
+"nematode.n.01",
+"science"
+],
 "route#n": [
 0.6,
 "artifact",
@@ -4972,6 +7264,18 @@
 "router.n.02",
 "dom-it"
 ],
+"row#v": [
+0.7,
+"motion",
+"row.v.01",
+"sport"
+],
+"rower#n": [
+0.65,
+"person",
+"oarsman.n.01",
+"xw-everyday"
+],
 "rub#v": [
 0.7,
 "contact",
@@ -4983,6 +7287,12 @@
 "artifact",
 "rug.n.01",
 "toeic9"
+],
+"ruin#n": [
+0.95,
+"artifact",
+"ruin.n.02",
+"architecture"
 ],
 "ruler#n": [
 0.85,
@@ -5014,6 +7324,12 @@
 "sail.v.03",
 "ngsl8"
 ],
+"sailplane#n": [
+0.85,
+"artifact",
+"glider.n.01",
+"travel"
+],
 "salad#n": [
 1,
 "food",
@@ -5032,11 +7348,41 @@
 "salt.n.02",
 "ngsl9"
 ],
+"sanctuary#n": [
+0.85,
+"artifact",
+"refuge.n.03",
+"society"
+],
+"sandal#n": [
+0.95,
+"artifact",
+"sandal.n.01",
+"xw-objects"
+],
+"sandalwood#n": [
+0.95,
+"plant",
+"sandalwood.n.01",
+"culture"
+],
+"sandstone#n": [
+0.65,
+"substance",
+"sandstone.n.01",
+"science"
+],
 "sandwich#n": [
 1,
 "food",
 "sandwich.n.01",
 "toeic1"
+],
+"sap#n": [
+0.65,
+"substance",
+"sap.n.01",
+"science"
 ],
 "satellite#n": [
 0.95,
@@ -5050,6 +7396,18 @@
 "sauna.n.01",
 "toeic6"
 ],
+"sausage#n": [
+1,
+"food",
+"sausage.n.01",
+"food"
+],
+"scabbard#n": [
+0.85,
+"artifact",
+"scabbard.n.01",
+"xw-objects"
+],
 "scaffolding#n": [
 0.85,
 "artifact",
@@ -5061,6 +7419,12 @@
 "artifact",
 "scale.n.07",
 "ngsl5"
+],
+"scalp#n": [
+0.9,
+"body",
+"scalp.n.01",
+"xw-body"
 ],
 "scarf#n": [
 0.95,
@@ -5110,6 +7474,12 @@
 "seafood.n.01",
 "toeic9"
 ],
+"seaplane#n": [
+0.85,
+"artifact",
+"seaplane.n.01",
+"technology"
+],
 "seaside#n": [
 0.85,
 "object",
@@ -5121,6 +7491,18 @@
 "artifact",
 "seat.n.04",
 "ngsl4"
+],
+"seaweed#n": [
+1,
+"animal",
+"seaweed.n.01",
+"environment"
+],
+"secretion#n": [
+0.9,
+"body",
+"secretion.n.02",
+"health"
 ],
 "section#n": [
 0.85,
@@ -5134,6 +7516,12 @@
 "sedan.n.01",
 "toeic10"
 ],
+"sedative#n": [
+0.85,
+"artifact",
+"sedative.n.01",
+"health"
+],
 "sediment#n": [
 0.85,
 "object",
@@ -5146,6 +7534,18 @@
 "seed.n.01",
 "ngsl7"
 ],
+"seedling#n": [
+1,
+"plant",
+"seedling.n.01",
+"environment"
+],
+"seesaw#n": [
+0.85,
+"artifact",
+"seesaw.n.01",
+"xw-everyday"
+],
 "segment#n": [
 0.85,
 "artifact",
@@ -5157,6 +7557,12 @@
 "artifact",
 "detector.n.01",
 "dom-eng"
+],
+"serpent#n": [
+1,
+"animal",
+"snake.n.01",
+"wildlife"
 ],
 "server#n": [
 0.95,
@@ -5188,6 +7594,12 @@
 "shake.v.01",
 "ngsl6"
 ],
+"shark#n": [
+1,
+"animal",
+"shark.n.01",
+"wildlife"
+],
 "sharp#adj": [
 0.75,
 "all",
@@ -5209,7 +7621,7 @@
 "sheet#n": [
 0.95,
 "artifact",
-"sail.n.01",
+"sheet.n.03",
 "ngsl6"
 ],
 "shelf#n": [
@@ -5235,6 +7647,12 @@
 "artifact",
 "ship.n.01",
 "ngsl4"
+],
+"shipowner#n": [
+0.65,
+"person",
+"shipowner.n.01",
+"economy"
 ],
 "shirt#n": [
 0.95,
@@ -5278,6 +7696,18 @@
 "showroom.n.01",
 "toeic4"
 ],
+"shrew#n": [
+1,
+"animal",
+"shrew.n.02",
+"wildlife"
+],
+"shrine#n": [
+0.85,
+"artifact",
+"shrine.n.01",
+"xw-religion-history"
+],
 "shuttle bus#n": [
 0.85,
 "artifact",
@@ -5296,17 +7726,23 @@
 "ill.a.01",
 "ngsl7"
 ],
-"side#n": [
-0.65,
-"location",
-"side.n.04",
-"ngsl1"
-],
 "sidewalk#n": [
 0.85,
 "artifact",
 "sidewalk.n.01",
 "toeic3"
+],
+"sierra#n": [
+0.85,
+"object",
+"sierra.n.01",
+"environment"
+],
+"sinew#n": [
+0.9,
+"body",
+"tendon.n.01",
+"xw-body"
 ],
 "singer#n": [
 0.85,
@@ -5350,6 +7786,12 @@
 "skateboard.n.01",
 "toeic8"
 ],
+"skeleton#n": [
+1,
+"body",
+"skeletal_system.n.01",
+"xw-body"
+],
 "sketch#n": [
 0.85,
 "artifact",
@@ -5368,11 +7810,23 @@
 "hide.n.02",
 "ngsl6"
 ],
+"skipper#n": [
+0.65,
+"person",
+"master.n.07",
+"travel"
+],
 "skirt#n": [
 0.95,
 "artifact",
 "skirt.n.02",
 "ngsl9"
+],
+"skunk#n": [
+1,
+"animal",
+"skunk.n.04",
+"wildlife"
 ],
 "sky#n": [
 0.85,
@@ -5434,6 +7888,12 @@
 "slender.s.04",
 "bsl5"
 ],
+"slit#n": [
+0.85,
+"artifact",
+"slit.n.01",
+"xw-objects"
+],
 "slope#n": [
 0.85,
 "object",
@@ -5443,14 +7903,26 @@
 "small#adj": [
 0.75,
 "all",
-"little.s.01",
+"little.s.03",
 "ngsl1"
+],
+"smithy#n": [
+0.85,
+"artifact",
+"forge.n.02",
+"xw-objects"
 ],
 "smoke alarm#n": [
 0.95,
 "artifact",
 "fire_alarm.n.02",
 "ex-ielts-gt-life"
+],
+"smokestack#n": [
+0.85,
+"artifact",
+"smokestack.n.01",
+"architecture"
 ],
 "smooth#adj": [
 0.75,
@@ -5464,11 +7936,23 @@
 "bite.n.04",
 "toeic2"
 ],
+"snail#n": [
+1,
+"animal",
+"snail.n.01",
+"wildlife"
+],
 "snake#n": [
 0.95,
 "object",
 "hydra.n.02",
 "nawl1"
+],
+"snapshot#n": [
+0.85,
+"artifact",
+"snapshot.n.01",
+"media"
 ],
 "sneeze#v": [
 0.7,
@@ -5476,10 +7960,16 @@
 "sneeze.v.01",
 "nawl5"
 ],
+"snout#n": [
+1,
+"animal",
+"snout.n.01",
+"xw-body"
+],
 "snowy#adj": [
 0.75,
 "all",
-"white.s.02",
+"white.s.04",
 "toeic7"
 ],
 "soap#n": [
@@ -5548,6 +8038,12 @@
 "keepsake.n.01",
 "travel"
 ],
+"soy#n": [
+0.95,
+"food",
+"soy_sauce.n.01",
+"food"
+],
 "space#n": [
 0.6,
 "shape",
@@ -5560,17 +8056,47 @@
 "spacecraft.n.01",
 "space"
 ],
+"spaceship#n": [
+0.95,
+"artifact",
+"starship.n.01",
+"space"
+],
 "spare part#n": [
 0.85,
 "artifact",
 "spare_part.n.01",
 "dom-eng"
 ],
+"sparrow#n": [
+1,
+"animal",
+"sparrow.n.01",
+"wildlife"
+],
 "sperm#n": [
 0.9,
 "body",
 "sperm.n.01",
 "nawl5"
+],
+"spermicide#n": [
+0.85,
+"artifact",
+"spermicide.n.01",
+"health"
+],
+"spice#n": [
+1,
+"food",
+"spice.n.02",
+"food"
+],
+"spider#n": [
+1,
+"animal",
+"spider.n.01",
+"wildlife"
 ],
 "spill#v": [
 0.7,
@@ -5584,11 +8110,29 @@
 "spin.v.01",
 "ngsl9"
 ],
+"spleen#n": [
+0.9,
+"body",
+"spleen.n.01",
+"xw-body"
+],
 "splice#n": [
 0.85,
 "artifact",
 "lap_joint.n.01",
 "nawl5"
+],
+"spoon#n": [
+0.85,
+"artifact",
+"spoon.n.01",
+"food"
+],
+"spore#n": [
+1,
+"plant",
+"spore.n.01",
+"science"
 ],
 "stacks#n": [
 0.85,
@@ -5601,12 +8145,6 @@
 "artifact",
 "stadium.n.01",
 "toeic2"
-],
-"stage#n": [
-0.85,
-"artifact",
-"stage.n.03",
-"ngsl2"
 ],
 "stair#n": [
 0.85,
@@ -5644,6 +8182,12 @@
 "stand.v.01",
 "ngsl2"
 ],
+"staphylococcus#n": [
+1,
+"animal",
+"staphylococcus.n.01",
+"health"
+],
 "staple#n": [
 0.85,
 "artifact",
@@ -5667,6 +8211,12 @@
 "artifact",
 "statue.n.01",
 "toeic5"
+],
+"statuette#n": [
+0.95,
+"artifact",
+"figurine.n.01",
+"culture"
 ],
 "steak#n": [
 0.95,
@@ -5692,11 +8242,23 @@
 "stereo.n.01",
 "toeic9"
 ],
+"stethoscope#n": [
+0.95,
+"artifact",
+"stethoscope.n.01",
+"health"
+],
 "still life#n": [
 0.95,
 "artifact",
 "still_life.n.01",
 "ex-toefl"
+],
+"stimulant#n": [
+0.85,
+"artifact",
+"stimulant.n.02",
+"xw-objects"
 ],
 "stock exchange#n": [
 0.85,
@@ -5721,6 +8283,18 @@
 "object",
 "rock.n.01",
 "ngsl5"
+],
+"stool#n": [
+0.85,
+"artifact",
+"stool.n.01",
+"dom-home"
+],
+"stopwatch#n": [
+0.85,
+"artifact",
+"stopwatch.n.01",
+"technology"
 ],
 "store#n": [
 0.85,
@@ -5751,6 +8325,12 @@
 "artifact",
 "strand.n.02",
 "nawl4"
+],
+"stratosphere#n": [
+0.85,
+"object",
+"stratosphere.n.01",
+"science"
 ],
 "stream#n": [
 0.85,
@@ -5806,6 +8386,18 @@
 "stuff.n.02",
 "ngsl3"
 ],
+"sturgeon#n": [
+1,
+"animal",
+"sturgeon.n.01",
+"wildlife"
+],
+"subcontinent#n": [
+0.85,
+"object",
+"subcontinent.n.01",
+"xw-time-place"
+],
 "subject#n": [
 0.85,
 "artifact",
@@ -5817,6 +8409,12 @@
 "artifact",
 "metro.n.01",
 "toeic1"
+],
+"succulent#n": [
+1,
+"plant",
+"succulent.n.01",
+"wildlife"
 ],
 "sugar#n": [
 0.95,
@@ -5842,11 +8440,35 @@
 "suite.n.02",
 "ex-toeic-travel"
 ],
+"sulcus#n": [
+0.9,
+"body",
+"sulcus.n.01",
+"health"
+],
 "sun#n": [
 0.85,
 "object",
 "sun.n.01",
 "ngsl5"
+],
+"sunbathe#v": [
+0.7,
+"body",
+"sun.v.01",
+"health"
+],
+"sundial#n": [
+0.95,
+"artifact",
+"sundial.n.01",
+"xw-objects"
+],
+"sunflower#n": [
+1,
+"plant",
+"sunflower.n.01",
+"xw-nature"
 ],
 "sunny#adj": [
 0.75,
@@ -5859,6 +8481,18 @@
 "artifact",
 "sunscreen.n.01",
 "toeic10"
+],
+"supercomputer#n": [
+0.85,
+"artifact",
+"supercomputer.n.01",
+"technology"
+],
+"supergiant#n": [
+0.85,
+"object",
+"supergiant.n.01",
+"space"
 ],
 "supermarket#n": [
 0.95,
@@ -5896,6 +8530,24 @@
 "suture.n.03",
 "dom-med"
 ],
+"swamp#n": [
+0.85,
+"object",
+"swamp.n.01",
+"environment"
+],
+"swan#n": [
+1,
+"animal",
+"swan.n.01",
+"wildlife"
+],
+"sweat#n": [
+0.9,
+"body",
+"perspiration.n.01",
+"xw-body"
+],
 "sweater#n": [
 0.95,
 "artifact",
@@ -5914,11 +8566,29 @@
 "swim.v.01",
 "ngsl5"
 ],
+"swimmer#n": [
+0.85,
+"person",
+"swimmer.n.02",
+"sport"
+],
+"switch#n": [
+0.95,
+"artifact",
+"switch.n.01",
+"technology"
+],
 "sword#n": [
 0.95,
 "artifact",
 "sword.n.01",
 "nawl1"
+],
+"synagogue#n": [
+0.85,
+"artifact",
+"synagogue.n.01",
+"xw-religion-history"
 ],
 "system#n": [
 0.85,
@@ -5950,6 +8620,12 @@
 "tail.n.01",
 "ngsl10"
 ],
+"tailor#n": [
+0.85,
+"person",
+"tailor.n.01",
+"work"
+],
 "takeaway#n": [
 0.95,
 "food",
@@ -5968,17 +8644,41 @@
 "tank.n.02",
 "ngsl8"
 ],
+"tanker#n": [
+0.95,
+"artifact",
+"oil_tanker.n.01",
+"travel"
+],
 "tape#n": [
 0.85,
 "artifact",
 "magnetic_tape.n.01",
 "ngsl5"
 ],
+"tapeworm#n": [
+1,
+"animal",
+"tapeworm.n.01",
+"health"
+],
+"tattoo#n": [
+0.85,
+"artifact",
+"tattoo.n.02",
+"xw-body"
+],
 "taxi#n": [
 0.95,
 "artifact",
 "cab.n.03",
 "ngsl5"
+],
+"taxiway#n": [
+0.85,
+"artifact",
+"taxiway.n.01",
+"travel"
 ],
 "tea#n": [
 1,
@@ -5998,6 +8698,12 @@
 "tear.n.01",
 "ngsl6"
 ],
+"telegraph#n": [
+0.95,
+"artifact",
+"telegraph.n.01",
+"technology"
+],
 "telephone#n": [
 0.95,
 "artifact",
@@ -6016,6 +8722,12 @@
 "tempera.n.01",
 "ex-toefl-lecture"
 ],
+"temple#n": [
+0.95,
+"artifact",
+"temple.n.01",
+"xw-religion-history"
+],
 "tenant#n": [
 0.65,
 "person",
@@ -6028,11 +8740,29 @@
 "tent.n.01",
 "ngsl10"
 ],
+"tentacle#n": [
+1,
+"animal",
+"tentacle.n.02",
+"wildlife"
+],
 "terminal#n": [
 0.95,
 "artifact",
 "terminal.n.01",
 "ex-toeic-travel"
+],
+"termite#n": [
+1,
+"animal",
+"termite.n.01",
+"wildlife"
+],
+"terrace#n": [
+0.85,
+"artifact",
+"patio.n.01",
+"architecture"
 ],
 "terraced house#n": [
 0.85,
@@ -6040,11 +8770,35 @@
 "terraced_house.n.01",
 "ex-ielts-listen"
 ],
+"testicle#n": [
+0.9,
+"body",
+"testis.n.01",
+"xw-body"
+],
+"testis#n": [
+0.9,
+"body",
+"testis.n.01",
+"health"
+],
+"tetra#n": [
+1,
+"animal",
+"tetra.n.01",
+"wildlife"
+],
 "textile#n": [
 0.85,
 "artifact",
 "fabric.n.01",
 "ex-toefl"
+],
+"thalamus#n": [
+0.9,
+"body",
+"thalamus.n.01",
+"health"
 ],
 "theater#n": [
 0.85,
@@ -6052,11 +8806,29 @@
 "theater.n.01",
 "ngsl5"
 ],
+"thermometer#n": [
+0.95,
+"artifact",
+"thermometer.n.01",
+"science"
+],
+"thermosphere#n": [
+0.85,
+"object",
+"thermosphere.n.01",
+"science"
+],
 "thick#adj": [
 0.75,
 "all",
-"thick.s.01",
+"thick.s.02",
 "ngsl8"
+],
+"thigh#n": [
+0.9,
+"body",
+"thigh.n.01",
+"xw-body"
 ],
 "thin#adj": [
 0.75,
@@ -6076,6 +8848,12 @@
 "throat.n.01",
 "ngsl9"
 ],
+"throne#n": [
+0.85,
+"artifact",
+"throne.n.01",
+"government"
+],
 "throughput#n": [
 0.6,
 "artifact",
@@ -6088,11 +8866,29 @@
 "throw.v.01",
 "ngsl4"
 ],
+"thruway#n": [
+0.85,
+"artifact",
+"expressway.n.01",
+"travel"
+],
 "thumb#n": [
 0.9,
 "body",
 "thumb.n.01",
 "nawl4"
+],
+"thylacine#n": [
+1,
+"animal",
+"thylacine.n.01",
+"wildlife"
+],
+"thyme#n": [
+1,
+"plant",
+"thyme.n.01",
+"food"
 ],
 "tidy#adj": [
 0.75,
@@ -6105,6 +8901,12 @@
 "contact",
 "connect.v.01",
 "ngsl6"
+],
+"tiger#n": [
+1,
+"animal",
+"tiger.n.02",
+"wildlife"
 ],
 "tile#n": [
 0.95,
@@ -6137,7 +8939,7 @@
 "ngsl6"
 ],
 "tire#n": [
-0.85,
+0.95,
 "artifact",
 "tire.n.01",
 "ngsl5"
@@ -6148,11 +8950,29 @@
 "tissue.n.02",
 "ngsl10"
 ],
+"toast#n": [
+0.95,
+"food",
+"toast.n.01",
+"food"
+],
 "tobacco#n": [
 0.95,
 "artifact",
 "tobacco.n.01",
 "bsl3"
+],
+"toe#n": [
+0.9,
+"body",
+"toe.n.01",
+"xw-body"
+],
+"toenail#n": [
+0.9,
+"body",
+"toenail.n.01",
+"xw-body"
 ],
 "toiletry#n": [
 0.85,
@@ -6166,6 +8986,12 @@
 "tomato.n.01",
 "toeic4"
 ],
+"tomb#n": [
+0.85,
+"artifact",
+"grave.n.02",
+"culture"
+],
 "tool#n": [
 0.95,
 "artifact",
@@ -6177,6 +9003,24 @@
 "body",
 "tooth.n.01",
 "ngsl8"
+],
+"toothbrush#n": [
+0.85,
+"artifact",
+"toothbrush.n.01",
+"health"
+],
+"toothpaste#n": [
+0.85,
+"artifact",
+"toothpaste.n.01",
+"health"
+],
+"torso#n": [
+1,
+"body",
+"torso.n.01",
+"health"
 ],
 "tourist#n": [
 0.85,
@@ -6201,6 +9045,12 @@
 "artifact",
 "miniature.n.02",
 "ngsl8"
+],
+"trachea#n": [
+0.9,
+"body",
+"trachea.n.01",
+"health"
 ],
 "track#n": [
 0.85,
@@ -6238,6 +9088,12 @@
 "transportation_system.n.01",
 "awl5"
 ],
+"transmitter#n": [
+0.95,
+"artifact",
+"transmitter.n.03",
+"technology"
+],
 "trap#n": [
 0.95,
 "artifact",
@@ -6250,17 +9106,47 @@
 "tray.n.01",
 "toeic4"
 ],
+"trebuchet#n": [
+0.85,
+"artifact",
+"catapult.n.03",
+"technology"
+],
 "tree#n": [
 1,
 "plant",
 "tree.n.01",
 "ngsl3"
 ],
+"trematode#n": [
+1,
+"animal",
+"fluke.n.05",
+"science"
+],
+"trigger#n": [
+0.85,
+"artifact",
+"gun_trigger.n.01",
+"technology"
+],
+"troposphere#n": [
+0.85,
+"object",
+"troposphere.n.01",
+"science"
+],
 "truck#n": [
 0.95,
 "artifact",
 "truck.n.01",
 "ngsl8"
+],
+"trumpet#n": [
+0.95,
+"artifact",
+"cornet.n.01",
+"xw-arts"
 ],
 "tube#n": [
 0.95,
@@ -6292,11 +9178,35 @@
 "turbine.n.01",
 "dom-eng"
 ],
+"turtle#n": [
+1,
+"animal",
+"turtle.n.02",
+"wildlife"
+],
+"tyrannosaurus#n": [
+1,
+"animal",
+"tyrannosaur.n.01",
+"science"
+],
+"umbilicus#n": [
+0.9,
+"body",
+"navel.n.01",
+"xw-body"
+],
 "umbrella#n": [
 0.95,
 "artifact",
 "umbrella.n.01",
 "toeic1"
+],
+"undercarriage#n": [
+0.95,
+"artifact",
+"undercarriage.n.01",
+"xw-everyday"
 ],
 "uniform#n": [
 0.85,
@@ -6315,6 +9225,30 @@
 "contact",
 "unload.v.02",
 "toeic8"
+],
+"ureter#n": [
+0.9,
+"body",
+"ureter.n.01",
+"health"
+],
+"urethra#n": [
+0.9,
+"body",
+"urethra.n.01",
+"xw-body"
+],
+"urinal#n": [
+0.85,
+"artifact",
+"urinal.n.01",
+"health"
+],
+"utensil#n": [
+0.95,
+"artifact",
+"utensil.n.01",
+"xw-objects"
 ],
 "utilities#n": [
 0.85,
@@ -6382,6 +9316,12 @@
 "vegetarian.n.01",
 "food"
 ],
+"vegetarianism#n": [
+0.8,
+"food",
+"vegetarianism.n.01",
+"food"
+],
 "vehicle#n": [
 0.95,
 "artifact",
@@ -6400,6 +9340,24 @@
 "vending_machine.n.01",
 "ex-ielts-listen"
 ],
+"venom#n": [
+0.65,
+"substance",
+"venom.n.01",
+"wildlife"
+],
+"verandah#n": [
+0.95,
+"artifact",
+"veranda.n.01",
+"xw-everyday"
+],
+"vertebra#n": [
+0.9,
+"body",
+"vertebra.n.01",
+"health"
+],
 "vertebrate#n": [
 1,
 "animal",
@@ -6411,6 +9369,12 @@
 "body",
 "vessel.n.01",
 "ngsl10"
+],
+"vineyard#n": [
+0.85,
+"artifact",
+"vineyard.n.01",
+"food"
 ],
 "violin#n": [
 0.95,
@@ -6472,11 +9436,29 @@
 "ward.n.02",
 "toeic9"
 ],
+"ware#n": [
+0.85,
+"artifact",
+"merchandise.n.01",
+"consumerism"
+],
 "warehouse#n": [
 0.95,
 "artifact",
 "warehouse.n.01",
 "ex-toeic-travel"
+],
+"warhead#n": [
+0.85,
+"artifact",
+"warhead.n.01",
+"xw-military"
+],
+"warship#n": [
+0.95,
+"artifact",
+"warship.n.01",
+"xw-military"
 ],
 "wash#v": [
 0.7,
@@ -6484,17 +9466,59 @@
 "wash.v.02",
 "ngsl5"
 ],
+"watch#n": [
+0.95,
+"artifact",
+"watch.n.01",
+"technology"
+],
+"waterfall#n": [
+0.85,
+"object",
+"waterfall.n.01",
+"xw-nature"
+],
+"wave#v": [
+0.7,
+"contact",
+"brandish.v.01",
+"xw-actions"
+],
 "weapon#n": [
 0.85,
 "artifact",
 "weapon.n.01",
 "ngsl5"
 ],
+"weaponry#n": [
+0.85,
+"artifact",
+"weaponry.n.01",
+"xw-military"
+],
+"wearer#n": [
+0.65,
+"person",
+"wearer.n.01",
+"xw-people"
+],
 "web#n": [
 0.85,
 "object",
 "web.n.01",
 "ngsl8"
+],
+"weed#n": [
+1,
+"plant",
+"weed.n.01",
+"environment"
+],
+"weft#n": [
+0.85,
+"artifact",
+"woof.n.01",
+"technology"
 ],
 "weight#n": [
 0.85,
@@ -6562,6 +9586,18 @@
 "wide.a.01",
 "ngsl3"
 ],
+"willow#n": [
+1,
+"plant",
+"willow.n.01",
+"xw-nature"
+],
+"winch#n": [
+0.95,
+"artifact",
+"winch.n.01",
+"technology"
+],
 "wind turbine#n": [
 0.85,
 "artifact",
@@ -6579,6 +9615,12 @@
 "artifact",
 "window.n.07",
 "ngsl3"
+],
+"windshield#n": [
+0.95,
+"artifact",
+"windshield.n.01",
+"technology"
 ],
 "windy#adj": [
 0.75,
@@ -6616,6 +9658,12 @@
 "woman.n.01",
 "ngsl1"
 ],
+"womb#n": [
+0.9,
+"body",
+"uterus.n.01",
+"xw-body"
+],
 "wood#n": [
 0.65,
 "substance",
@@ -6640,11 +9688,29 @@
 "forest.n.02",
 "ex-ielts-listen"
 ],
+"woofer#n": [
+0.85,
+"artifact",
+"woofer.n.01",
+"technology"
+],
 "wool#n": [
 0.85,
 "artifact",
 "wool.n.01",
 "toeic9"
+],
+"workbench#n": [
+0.85,
+"artifact",
+"workbench.n.01",
+"work"
+],
+"workpiece#n": [
+0.95,
+"artifact",
+"workpiece.n.01",
+"technology"
 ],
 "workplace#n": [
 0.85,
@@ -6670,6 +9736,18 @@
 "wrap.v.01",
 "ngsl9"
 ],
+"wreath#n": [
+0.85,
+"artifact",
+"wreath.n.01",
+"xw-arts"
+],
+"wrist#n": [
+0.9,
+"body",
+"wrist.n.01",
+"xw-body"
+],
 "wristwatch#n": [
 0.85,
 "artifact",
@@ -6688,17 +9766,47 @@
 "yard.n.02",
 "ngsl6"
 ],
+"yawn#v": [
+0.7,
+"body",
+"yawn.v.01",
+"xw-body"
+],
 "yellow#adj": [
 0.75,
 "all",
 "yellow.s.01",
 "ngsl7"
 ],
+"yoghurt#n": [
+1,
+"food",
+"yogurt.n.01",
+"food"
+],
+"yogurt#n": [
+0.95,
+"food",
+"yogurt.n.01",
+"food"
+],
 "young#adj": [
 0.75,
 "all",
-"new.s.08",
+"new.s.10",
 "ngsl1"
+],
+"zebra#n": [
+1,
+"animal",
+"zebra.n.01",
+"wildlife"
+],
+"zinc#n": [
+0.65,
+"substance",
+"zinc.n.01",
+"science"
 ],
 "zoo#n": [
 0.85,
