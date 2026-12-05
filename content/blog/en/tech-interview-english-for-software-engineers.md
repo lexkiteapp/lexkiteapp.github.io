@@ -10,7 +10,7 @@ keyword: "tech interview english"
 cover: dict
 coverAlt: "Lexkite dictionary entry with UK and US pronunciation, meaning, example sentences, collocations and synonyms"
 coverArt: {mood: think, icon: chat}
-publishAt:
+publishAt: 2027-03-24T21:08:00+05:30
 factChecked: 2026-12-03
 qualityScore: 93
 author: Lexkite
