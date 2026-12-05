@@ -85,3 +85,7 @@
 .tp-sg a.tp-btn{justify-self:start;text-decoration:none;display:inline-flex;align-items:center}
 .tp-sgt{font-size:var(--fs-xs);font-weight:800;color:rgb(var(--st-on-surface-variant))}.tp-sgt.ok{color:rgb(var(--st-secondary))}
 .tp-rev h3{margin:0 0 var(--sp-1);font-size:var(--fs-base);font-weight:800}.tp-rev p{margin:0 0 var(--sp-3);font-size:var(--fs-sm);color:rgb(var(--st-on-surface-variant))}.tp-rev a.tp-btn{text-decoration:none;display:inline-flex;align-items:center}
+/* Icon design system (Material Symbols) thay emoji · hub nằm trong khung Hôm nay chung (ux1.js App.todayTL): khối lộ trình = mục data-blk="path" của mẫu */
+.tp-ms{font-size:1.15em;line-height:1;vertical-align:-.15em}
+.tp-in{padding:var(--sp-4);gap:var(--sp-3)}
+.tp-in>.tp-card{background:transparent;border:0;padding:0}
